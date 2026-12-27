@@ -21,24 +21,23 @@
   {
    "id": "G3_Measure_in_kilometres_and_metres-exit-1",
    "n": 1,
-   "prompt": "Complete.",
-   "kind": "number",
-   "answer_line": "There are ___ meters in 1 kilometer.",
-   "read_aloud": "Say: \"Complete.\"",
+   "prompt": "Convert.",
+   "kind": "text",
+   "answer_line": "8,400 m\n= ⟦8⟧ km ⟦400⟧ m",
+   "read_aloud": "Say: \"Convert.\"",
    "ccss": "4.MD.A.1",
    "source_lesson": {
     "title": "Measure in kilometers and meters",
     "url": "lessons/g3-measure-in-kilometres-and-metres/",
     "problem": "Exit 1"
    },
-   "answer": "1,000",
-   "answer_full": "1,000",
-   "work": "<p class=\"frame\">There are <span class=\"box\"></span> meters in 1 kilometer.</p>",
-   "boxes": 4,
+   "answer": "8 km 400 m",
+   "answer_full": "8 km 400 m",
+   "work": "<p class=\"frame\">8,400 m</p><p class=\"frame\">= <span class=\"box\" data-an=\"8\"></span> km <span class=\"box\" data-an=\"400\"></span> m</p>",
    "teacher": {
-    "introduce": "In this problem we recall the fact.",
-    "ell": "Read the question aloud.",
-    "tier2": "Read aloud; no prompting."
+    "introduce": "In this problem we change meters to kilometers and meters.",
+    "ell": "Students say: “The *thousands* are kilometers. | 8,400 m = / [8] km [400] m.”",
+    "tier2": "Exit: no change to the task. Read it aloud; answer by pointing or saying."
    }
   },
   {

@@ -184,10 +184,10 @@
   {
    "n": 21,
    "say": "Do the exit ticket on your own.",
-   "ask": "What does 1 circle stand for?",
+   "ask": "What does the scale go up in?",
    "look_for": {
-    "right": "1: 8 · 2: False, 1 circle = 2 children.",
-    "mistake": "Writes 4: counts the circles, not 2 children for each."
+    "right": "1: 7 · 2: False, 1 circle = 2 children.",
+    "mistake": "Writes 6 for tennis: reads the line under the top of the bar."
    }
   },
   {

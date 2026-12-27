@@ -1,0 +1,237 @@
+{
+ "id": "G4_Fraction_of_an_amount",
+ "module": "g4_fraction_of_an_amount",
+ "gap": "Exit 2 compared 2 amounts, which no I Do shows, and the 1-star You Do had only a unit fraction.",
+ "swap": [
+  [
+   "youdo-0",
+   "youdo-1"
+  ]
+ ],
+ "new": {
+  "exit-1": {
+   "item": "dict(OLD, prompt=\"True or false? 3/4 of 32 = 8. Circle. Explain.\", a=\"False: 32 ÷ 4 = 8 and 8 × 3 = 24.\")",
+   "g": {
+    "intro": "In this problem we decide true or false. Then we explain.",
+    "teach": "32 ÷ 4 = 8 is only 1 part. 3 fourths is 3 parts: 8 × 3 = 24. It is false.",
+    "how": [
+     "Divide by the denominator: 32 ÷ 4 = 8.",
+     "Multiply by the numerator: 8 × 3 = 24.",
+     "24 is not 8. It is false."
+    ],
+    "say": "1 part is [8]. | 3 fourths is *3 parts*. / 8 × 3 = [24]. | It is [false].",
+    "tier": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+    "watch": "Circling True because 32 ÷ 4 = 8. Note it; reteach the second step.",
+    "concrete": [
+     "Share 32 counters into 4 parts: 8 in each.",
+     "Count 3 parts: 24."
+    ],
+    "visual": [
+     "Draw a bar for 32 in 4 parts.",
+     "Write 8 in each part.",
+     "Shade 3 parts: 24."
+    ],
+    "words": "8 is how many parts? How many parts do we want?",
+    "best": [
+     {
+      "k": "barmodel",
+      "mode": "share",
+      "total": 32,
+      "groups": 4,
+      "each": "?",
+      "answer": 8
+     },
+     {
+      "k": "fractionofset",
+      "total": 32,
+      "num": 3,
+      "den": 4
+     },
+     {
+      "k": "fractionbar",
+      "den": 4,
+      "shaded": 3,
+      "labelParts": true
+     }
+    ]
+   },
+   "g3": {
+    "say": "Work alone and show me what you learned today.",
+    "ask": "What is 4/5 of 40? Is 3/4 of 32 equal to 8?",
+    "right": "1: 8. 32. · 2: False: 3/4 of 32 = 24.",
+    "mistake": "Writes 8 for 4/5 of 40: forgets to multiply by 4."
+   },
+   "steps": {
+    "goal": "We decide: is 3/4 of 32 equal to 8?",
+    "steps": [
+     "Draw a bar for 32 in 4 equal parts.",
+     "Find 1 part: 32 ÷ 4 = 8.",
+     "3/4 is 3 parts: 3 × 8 = 24.",
+     "So 3/4 of 32 = 24, not 8. Circle False."
+    ],
+    "why": "8 is only 1 part. 3/4 is 3 parts.",
+    "say": [
+     "1 part: 32 ÷ 4 = 8.",
+     "3 parts: 3 × 8 = 24.",
+     "It is false."
+    ],
+    "answer": "False. 3/4 of 32 = 24.",
+    "keep": [
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "parts": [
+         [
+          1,
+          "?",
+          "w"
+         ],
+         [
+          1,
+          "?",
+          "w"
+         ],
+         [
+          1,
+          "?",
+          "w"
+         ],
+         [
+          1,
+          "?",
+          "w"
+         ]
+        ],
+        "top": "32"
+       }
+      ]
+     },
+     [
+      {
+       "k": "bar",
+       "rows": [
+        {
+         "parts": [
+          [
+           1,
+           "8",
+           "o"
+          ],
+          [
+           1,
+           "",
+           "w"
+          ],
+          [
+           1,
+           "",
+           "w"
+          ],
+          [
+           1,
+           "",
+           "w"
+          ]
+         ],
+         "top": "32"
+        }
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "32 ÷ 4 = 8"
+       ]
+      }
+     ],
+     [
+      {
+       "k": "bar",
+       "rows": [
+        {
+         "parts": [
+          [
+           1,
+           "8",
+           "o"
+          ],
+          [
+           1,
+           "8",
+           "o"
+          ],
+          [
+           1,
+           "8",
+           "o"
+          ],
+          [
+           1,
+           "",
+           "w"
+          ]
+         ],
+         "top": "32"
+        }
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "3 × 8 = 24"
+       ]
+      }
+     ],
+     [
+      {
+       "k": "bar",
+       "rows": [
+        {
+         "parts": [
+          [
+           1,
+           "8",
+           "o"
+          ],
+          [
+           1,
+           "8",
+           "o"
+          ],
+          [
+           1,
+           "8",
+           "o"
+          ],
+          [
+           1,
+           "",
+           "w"
+          ]
+         ],
+         "top": "32"
+        }
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "3/4 of 32 = 24"
+       ]
+      }
+     ]
+    ],
+    "pic": {
+     "first": true,
+     "see": []
+    }
+   },
+   "line": "Finds the mistake: 8 is only 1 fourth. 3/4 of 32 = 24.",
+   "materials": "32 counters, 4 cups",
+   "pick": [
+    1
+   ]
+  }
+ }
+}

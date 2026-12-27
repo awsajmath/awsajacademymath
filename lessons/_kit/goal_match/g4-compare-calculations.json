@@ -1,0 +1,269 @@
+{
+ "id": "G4_Compare_calculations",
+ "module": "g4_compare_calculations",
+ "gap": "We Do 3 and the challenge need “1 less and 1 more: the same total”. No I Do showed it.",
+ "new": {
+  "ido-1": {
+   "item": "dict(OLD, work=AN(cmp(\"47 + 28\", \"37 + 28\") + cmp(\"64 + 91\", \"91 + 64\") + cmp(\"50 + 30\", \"49 + 31\"), \"&gt;\", \"=\", \"=\"), a=\"&gt;; =; =\")",
+   "g": {
+    "intro": "In this problem we write <, > or =.",
+    "teach": "28 is in both: 47 > 37, so >. A new order gives the same total. 1 less and 1 more also gives the same total.",
+    "how": [
+     "28 is the same. 47 > 37: write >.",
+     "64 and 91 change places: write =.",
+     "50 to 49 is 1 less. 30 to 31 is 1 more: write =."
+    ],
+    "say": "28 is the same. / 47 + 28 is [greater]. | A new order: the *same* total. / 1 less and 1 more: / the *same* total.",
+    "tier": "Fewer: do 47 + 28 and 37 + 28 only. Cover the 28 in both.",
+    "watch": "Writing > for 50 + 30 because 50 > 49. Response: “What happened to the 30?”",
+    "concrete": [
+     "Make 50 and 30 with cubes in tens.",
+     "Move 1 cube from the 50 to the 30: 49 and 31.",
+     "No cube came or went: the same total."
+    ],
+    "visual": [
+     "Draw 1 bar: 50 and 30.",
+     "Under it draw 49 and 31. The bars are the same length."
+    ],
+    "words": "What is the same? What changes?",
+    "best": [
+     {
+      "k": "barmodel",
+      "mode": "partwhole",
+      "whole": "?",
+      "parts": [
+       50,
+       30
+      ]
+     },
+     {
+      "k": "compare",
+      "a": 47,
+      "b": 37
+     },
+     {
+      "k": "numberline",
+      "from": 0,
+      "to": 100,
+      "step": 10,
+      "labels": "all",
+      "jumps": [
+       [
+        49,
+        80,
+        "+31"
+       ]
+      ]
+     }
+    ]
+   },
+   "g3": {
+    "say": "I do not add. I look at what is the same and what changes.",
+    "ask": "50 is 1 less now. What happened to 30?",
+    "right": ">, =, =. 30 is 1 more, so the total is the same.",
+    "mistake": "Writes 50 + 30 > 49 + 31: looks at only the first number."
+   },
+   "steps": {
+    "goal": "We compare 3 pairs. We do not work them out.",
+    "steps": [
+     "28 is in both. 47 is greater than 37: 47 + 28 > 37 + 28.",
+     "64 and 91 change places. The total is the same: 64 + 91 = 91 + 64.",
+     "50 to 49 is 1 less. 30 to 31 is 1 more.",
+     "So the total does not change: 50 + 30 = 49 + 31."
+    ],
+    "why": "When 1 moves from one number to the other, the total stays the same.",
+    "say": [
+     "47 is greater than 37.",
+     "A new order, the same total.",
+     "1 less and 1 more: the same total."
+    ],
+    "answer": "47 + 28 > 37 + 28. 64 + 91 = 91 + 64. 50 + 30 = 49 + 31.",
+    "boxes": [
+     ">",
+     "=",
+     "="
+    ],
+    "keep": [
+     [
+      {
+       "k": "bar",
+       "rows": [
+        {
+         "parts": [
+          [
+           47,
+           "47",
+           "b"
+          ],
+          [
+           28,
+           "28",
+           "y"
+          ]
+         ]
+        },
+        {
+         "parts": [
+          [
+           37,
+           "37",
+           "b"
+          ],
+          [
+           28,
+           "28",
+           "y"
+          ]
+         ]
+        }
+       ]
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "eq",
+         "47 + 28 {b:>} 37 + 28",
+         34
+        ]
+       ]
+      }
+     ],
+     [
+      {
+       "k": "bar",
+       "rows": [
+        {
+         "parts": [
+          [
+           64,
+           "64",
+           "b"
+          ],
+          [
+           91,
+           "91",
+           "g"
+          ]
+         ]
+        },
+        {
+         "parts": [
+          [
+           91,
+           "91",
+           "g"
+          ],
+          [
+           64,
+           "64",
+           "b"
+          ]
+         ]
+        }
+       ]
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "eq",
+         "64 + 91 {b:=} 91 + 64",
+         34
+        ]
+       ]
+      }
+     ],
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "parts": [
+         [
+          50,
+          "50",
+          "b"
+         ],
+         [
+          30,
+          "30",
+          "g"
+         ]
+        ]
+       },
+       {
+        "parts": [
+         [
+          49,
+          "49",
+          "b"
+         ],
+         [
+          31,
+          "31",
+          "g"
+         ]
+        ]
+       }
+      ]
+     },
+     [
+      {
+       "k": "bar",
+       "rows": [
+        {
+         "parts": [
+          [
+           50,
+           "50",
+           "b"
+          ],
+          [
+           30,
+           "30",
+           "g"
+          ]
+         ]
+        },
+        {
+         "parts": [
+          [
+           49,
+           "49",
+           "b"
+          ],
+          [
+           31,
+           "31",
+           "g"
+          ]
+         ]
+        }
+       ]
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "eq",
+         "50 + 30 {b:=} 49 + 31",
+         34
+        ]
+       ]
+      }
+     ]
+    ],
+    "pic": {
+     "first": true,
+     "see": []
+    }
+   },
+   "show": [
+    ">",
+    "=",
+    "="
+   ],
+   "materials": "80 cubes in tens"
+  }
+ }
+}

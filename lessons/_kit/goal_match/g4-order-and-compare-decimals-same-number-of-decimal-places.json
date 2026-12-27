@@ -1,0 +1,388 @@
+{
+ "id": "G4_Order_and_compare_decimals_same_number_of_decimal_places",
+ "module": "g4_order_and_compare_decimals_same_number_of_decimal_places",
+ "gap": "I Do 2 (0.5 and 0.500) and Exit 1 (0.4 and 0.40) use different numbers of decimal places, which is the next lesson.",
+ "new": {
+  "ido-1": {
+   "item": "dict(wide=True, prompt=\"Write &gt; or &lt;. Then write the 4 numbers in ascending order.\", svg=pvrows([\"0.520\", \"0.518\", \"0.481\", \"0.516\"], cw=130, rh=32, fs=24), work=AN((fr(\"0.518 {B} 0.516\") + fr(\"{B}, {B}, {B}, {B}\")).replace(\"<p class=\\\"frame\\\"\", \"<p class=\\\"frame\\\" style=\\\"line-height:10mm;font-size:12pt\\\"\"), \"&gt;\", \"0.481\", \"0.516\", \"0.518\", \"0.520\"), a=\"0.518 &gt; 0.516. 0.481, 0.516, 0.518, 0.520\", notes=\"0.518 and 0.516: the tenths and hundredths are the same. 8 thousandths are more than 6. Order: 0.481 has 4 tenths, so it is first. 0.520 has 2 hundredths, so it is last.\")",
+   "g": {
+    "intro": "In this problem we compare 2 decimals. Then we order 4 decimals.",
+    "teach": "Start at the left. The first column that is different decides.",
+    "how": [
+     "0.518 and 0.516: tenths and hundredths are the same. 8 thousandths are more than 6.",
+     "Tenths: 0.481 has 4, so it is the smallest.",
+     "Hundredths: 0.520 has 2, so it is the greatest.",
+     "Order: 0.481, 0.516, 0.518, 0.520."
+    ],
+    "say": "*Ascending* means / smallest first. | 0.518 is [greater than] 0.516. | [0.481], [0.516], / [0.518], [0.520].",
+    "tier": "Fewer: order 0.520, 0.481 and 0.518 first. Then put in 0.516.",
+    "watch": "Putting 0.520 before 0.518 because 0 is less than 8. Response: “Look at the hundredths first: 2 and 1.”",
+    "concrete": [
+     "Write the 4 numbers on cards.",
+     "Sort by the tenths. Then by the hundredths.",
+     "Last, look at the thousandths of 0.518 and 0.516."
+    ],
+    "visual": [
+     "Draw the chart. Write 1 number in each row.",
+     "Number line 0.48 to 0.52: mark all 4."
+    ],
+    "words": "Which is the first column that is different?",
+    "best": [
+     {
+      "k": "datatable",
+      "cols": [
+       "O",
+       "t",
+       "h",
+       "th"
+      ],
+      "rows": [
+       "0.520",
+       "0.518",
+       "0.481",
+       "0.516"
+      ],
+      "data": [
+       [
+        0,
+        5,
+        2,
+        0
+       ],
+       [
+        0,
+        5,
+        1,
+        8
+       ],
+       [
+        0,
+        4,
+        8,
+        1
+       ],
+       [
+        0,
+        5,
+        1,
+        6
+       ]
+      ]
+     },
+     {
+      "k": "numberline",
+      "from": 0.48,
+      "to": 0.52,
+      "step": 0.01,
+      "marks": [
+       0.481,
+       0.516,
+       0.518,
+       0.52
+      ],
+      "decimals": 3
+     },
+     {
+      "k": "pvchart",
+      "cols": [
+       "O",
+       "t",
+       "h",
+       "th"
+      ],
+      "digits": "0.518"
+     }
+    ]
+   },
+   "g3": {
+    "say": "I start at the left. The first different column decides.",
+    "ask": "Which column do I look at first?",
+    "right": "0.518 > 0.516. 0.481, 0.516, 0.518, 0.520",
+    "mistake": "Puts 0.520 before 0.518: looks at the thousandths first."
+   },
+   "steps": {
+    "goal": "We find: > or < for 0.518 and 0.516, then the order.",
+    "steps": [
+     "0.518 and 0.516: same tenths, same hundredths. 8 thousandths are more than 6: 0.518 > 0.516.",
+     "Compare the tenths of all 4: 0.481 has 4 tenths. It is the smallest.",
+     "Compare the hundredths of the other 3: 0.520 has 2. It is the greatest.",
+     "So the order is 0.481, 0.516, 0.518, 0.520."
+    ],
+    "why": "Start at the left. When the digits are the same, go to the next column.",
+    "say": [
+     "Start at the left.",
+     "Same digits? Go to the next column."
+    ],
+    "answer": "0.518 > 0.516. The order is 0.481, 0.516, 0.518, 0.520.",
+    "keep": [
+     [
+      {
+       "k": "pv",
+       "cols": "O . t h th",
+       "rows": [
+        "0.518",
+        "0.516"
+       ],
+       "hl": [
+        "th"
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "0.518 > 0.516"
+       ]
+      }
+     ],
+     {
+      "k": "pv",
+      "cols": "O . t h th",
+      "rows": [
+       "0.520",
+       "0.518",
+       "0.481",
+       "0.516"
+      ],
+      "hl": [
+       "t"
+      ]
+     },
+     {
+      "k": "pv",
+      "cols": "O . t h th",
+      "rows": [
+       "0.520",
+       "0.518",
+       "0.516"
+      ],
+      "hl": [
+       "h"
+      ]
+     },
+     [
+      {
+       "k": "pv",
+       "cols": "O . t h th",
+       "rows": [
+        "0.481",
+        "0.516",
+        "0.518",
+        "0.520"
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "0.481 < 0.516 < 0.518 < 0.520"
+       ],
+       "size": 30
+      }
+     ]
+    ],
+    "pic": {
+     "first": true,
+     "see": []
+    },
+    "boxes": [
+     ">",
+     "0.481",
+     "0.516",
+     "0.518",
+     "0.520"
+    ]
+   },
+   "materials": "4 number cards: 0.520, 0.518, 0.481, 0.516",
+   "show": [
+    ">"
+   ]
+  },
+  "exit-0": {
+   "item": "dict(OLD, prompt=\"Write &gt; or &lt;.\", work=AN(frs(\"0.756 {B} 0.719\", \"2.416 {B} 2.461\"), \"&gt;\", \"&lt;\"), a=\"&gt;. &lt;.\")",
+   "g": {
+    "intro": "In this problem we compare 2 pairs.",
+    "teach": "The first column that is different decides. 5 hundredths are more than 1. 1 hundredth is less than 6.",
+    "how": [
+     "0.756 and 0.719: same tenths. Hundredths: 5 and 1.",
+     "2.416 and 2.461: same ones and tenths. Hundredths: 1 and 6."
+    ],
+    "say": "I start at the *left*. / The first different digit decides. | 0.756 is [greater than] 0.719. | 2.416 is [less than] 2.461.",
+    "tier": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+    "watch": "Writing 2.416 > 2.461 because 6 is more than 1. Note it; reteach “hundredths before thousandths”.",
+    "concrete": [
+     "Build 0.756 and 0.719 with counters. Compare the hundredths.",
+     "Build 2.416 and 2.461. Compare the hundredths."
+    ],
+    "visual": [
+     "Write each pair in a chart, one under the other.",
+     "Ring the first column that is different."
+    ],
+    "words": "Which is the first column that is different?",
+    "best": [
+     {
+      "k": "datatable",
+      "cols": [
+       "O",
+       "t",
+       "h",
+       "th"
+      ],
+      "rows": [
+       "0.756",
+       "0.719",
+       "2.416",
+       "2.461"
+      ],
+      "data": [
+       [
+        0,
+        7,
+        5,
+        6
+       ],
+       [
+        0,
+        7,
+        1,
+        9
+       ],
+       [
+        2,
+        4,
+        1,
+        6
+       ],
+       [
+        2,
+        4,
+        6,
+        1
+       ]
+      ]
+     },
+     {
+      "k": "pvchart",
+      "cols": [
+       "O",
+       "t",
+       "h",
+       "th"
+      ],
+      "digits": "2.416"
+     },
+     {
+      "k": "numberline",
+      "from": 2.41,
+      "to": 2.47,
+      "step": 0.01,
+      "marks": [
+       2.416,
+       2.461
+      ],
+      "decimals": 3
+     }
+    ]
+   },
+   "g3": {
+    "say": "Work alone and show me what you learned today.",
+    "ask": "Which column decides? What is the order from smallest?",
+    "right": "1: >. <. · 2: 0.172, 0.209, 0.379, 0.693",
+    "mistake": "1: Writes 2.416 > 2.461: looks at the thousandths first."
+   },
+   "steps": {
+    "goal": "We find: < or > for each pair.",
+    "steps": [
+     "0.756 and 0.719: the ones and tenths are the same. Look at the hundredths: 5 and 1.",
+     "5 is more than 1: 0.756 > 0.719.",
+     "2.416 and 2.461: the ones and tenths are the same. Look at the hundredths: 1 and 6.",
+     "So 0.756 > 0.719 and 2.416 < 2.461."
+    ],
+    "why": "In each pair, the first different column decides.",
+    "say": [
+     "Start at the left.",
+     "Find the first different column."
+    ],
+    "answer": "0.756 > 0.719 and 2.416 < 2.461.",
+    "keep": [
+     [
+      {
+       "k": "pv",
+       "cols": "O . t h th",
+       "rows": [
+        "0.756",
+        "0.719"
+       ],
+       "hl": [
+        "h"
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "0.756 ? 0.719"
+       ]
+      }
+     ],
+     [
+      {
+       "k": "pv",
+       "cols": "O . t h th",
+       "rows": [
+        "0.756",
+        "0.719"
+       ],
+       "hl": [
+        "h"
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "0.756 > 0.719"
+       ]
+      }
+     ],
+     [
+      {
+       "k": "pv",
+       "cols": "O . t h th",
+       "rows": [
+        "2.416",
+        "2.461"
+       ],
+       "hl": [
+        "h"
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "2.416 ? 2.461"
+       ]
+      }
+     ],
+     {
+      "k": "eq",
+      "rows": [
+       "0.756 [>] 0.719",
+       "2.416 [<] 2.461"
+      ]
+     }
+    ],
+    "pic": {
+     "first": true,
+     "see": []
+    },
+    "boxes": [
+     ">",
+     "<"
+    ]
+   },
+   "line": "Compares from the left: 0.756 > 0.719, 2.416 < 2.461.",
+   "show": [
+    ">",
+    "<"
+   ],
+   "materials": "decimal place value counters"
+  }
+ }
+}

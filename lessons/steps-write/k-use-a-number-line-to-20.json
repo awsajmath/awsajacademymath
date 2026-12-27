@@ -142,20 +142,21 @@
   "answer": "The arrow points to 8."
  },
  "ido-2": {
-  "asks": {"n": 3, "1": "Count on from 14. What comes next?"},
-  "goal": "We find: the missing numbers.",
+  "asks": {"n": 4, "3": "What number is 8 jumps after 10?"},
+  "goal": "We find: the number the arrow points to.",
   "steps": [
    "Each mark is 1 more.",
-   "Count on from 14: 15, 16, 17.",
-   "So the missing numbers are 15, 16 and 17."
+   "Start at 10. Count on 1 for each mark: 11, 12, 13, ...",
+   "Stop at the arrow: 8 jumps.",
+   "So the arrow points to 18."
   ],
-  "why": "Each mark is 1 more than the mark before it.",
+  "why": "18 is 8 marks after 10.",
   "say": [
    "Each mark is 1 more.",
-   "Count on from 14.",
-   "15, 16 and 17."
+   "Start at 10. Count on.",
+   "The arrow points to 18."
   ],
-  "answer": "The missing numbers are 15, 16 and 17."
+  "answer": "The arrow points to 18."
  },
  "wedo-0": {
   "asks": {"n": 4, "2": "What numbers come after 4?"},
@@ -174,21 +175,20 @@
   "answer": "The arrow points to 6."
  },
  "wedo-2": {
-  "asks": {"n": 4, "3": "What number is 8 jumps after 10?"},
-  "goal": "We find: the number the arrow points to.",
+  "asks": {"n": 3, "1": "Count on from 14. What comes next?"},
+  "goal": "We find: the missing numbers.",
   "steps": [
    "Each mark is 1 more.",
-   "Start at 10. Count on 1 for each mark: 11, 12, 13, ...",
-   "Stop at the arrow: 8 jumps.",
-   "So the arrow points to 18."
+   "Count on from 14: 15, 16, 17.",
+   "So the missing numbers are 15, 16 and 17."
   ],
-  "why": "18 is 8 marks after 10.",
+  "why": "Each mark is 1 more than the mark before it.",
   "say": [
    "Each mark is 1 more.",
-   "Start at 10. Count on.",
-   "The arrow points to 18."
+   "Count on from 14.",
+   "15, 16 and 17."
   ],
-  "answer": "The arrow points to 18."
+  "answer": "The missing numbers are 15, 16 and 17."
  },
  "wedo-4": {
   "goal": "We decide: does the arrow point to 7?",
@@ -245,21 +245,22 @@
   "answer": "The arrow points to 3."
  },
  "exit-0": {
-  "asks": {"n": 4, "3": "Where are you after 7 jumps?"},
-  "goal": "We find: the number the arrow points to.",
+  "goal": "We find: the number at the arrow, and 1 more.",
   "steps": [
-   "Each mark is 1 more.",
-   "Start at 0. Count on 1 for each mark: 1, 2, 3, ...",
-   "Stop at the arrow: 7 jumps.",
-   "So the arrow points to 7."
+   "The line starts at 10. Each mark is 1 more.",
+   "Count on to the arrow: 11, 12, 13, 14, 15.",
+   "The arrow points to 15.",
+   "So 1 more is 1 jump forward: 16."
   ],
-  "why": "7 is 7 marks after 0.",
+  "why": "15 is 5 marks after 10. 16 comes just after 15.",
   "say": [
-   "Each mark is 1 more.",
-   "Start at 0. Count on.",
-   "The arrow points to 7."
+   "Start at 10. Count on.",
+   "The arrow points to 15.",
+   "1 more is 16."
   ],
-  "answer": "The arrow points to 7."
+  "answer": "The arrow points to 15. 1 more is 16.",
+  "keep": [{"k": "line", "lo": 10, "hi": 20, "step": 1, "lab": [10, 20], "ring": [10]}, {"k": "line", "lo": 10, "hi": 20, "step": 1, "lab": [10, 20], "ring": [10], "jumps": [[10, 11, "11"], [11, 12, "12"], [12, 13, "13"], [13, 14, "14"], [14, 15, "?"]]}, {"k": "line", "lo": 10, "hi": 20, "step": 1, "lab": [10, 15, 20], "ring": [15]}, {"k": "line", "lo": 10, "hi": 20, "step": 1, "lab": [10, 15, 16, 20], "ring": [15, 16], "jumps": [[15, 16, "+1"]]}],
+  "pic": {"first": true, "see": []}
  },
  "youdo-1": {
   "asks": {"n": 3, "2": "What number is 1 more than 10?"},

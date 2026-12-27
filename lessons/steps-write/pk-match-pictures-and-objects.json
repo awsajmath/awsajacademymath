@@ -436,10 +436,10 @@
   }
  },
  "exit-0": {
-  "goal": "We find: the match for the ball.",
+  "goal": "We find: the match.",
   "steps": [
-   "Look at the top. It is a ball.",
-   "It is round. It is yellow.",
+   "Look at the top. What is it?",
+   "It is a ball. It is round.",
    "Which card shows the same thing?",
    "So this card matches the ball. Circle it."
   ],
@@ -449,17 +449,11 @@
    "The ball matches the picture."
   ],
   "answer": "The ball matches the ball card.",
-  "pic": {
-   "fp": "1263ful",
-   "first": true,
-   "see": [],
-   "write": [
-    {"k": "own", "crop": [-7.0, -7.0, 388.0, 294.0], "marks": [["path", "M132.0 -0.1h109.99999999999999a17.1 17.1 0 0 1 17.1 17.1v109.99999999999999a17.1 17.1 0 0 1 -17.1 17.1h-109.99999999999999a17.1 17.1 0 0 1 -17.1 -17.1v-109.99999999999999a17.1 17.1 0 0 1 17.1 -17.1Z", "y"]]},
-    {"k": "own", "crop": [-7.0, -7.0, 388.0, 294.0], "marks": [["oval", 138, 23, 98, 98]]},
-    {"k": "own", "crop": [-7.0, -7.0, 388.0, 294.0], "marks": [["path", "M17.0 169.9h76.0a17.1 17.1 0 0 1 17.1 17.1v76.0a17.1 17.1 0 0 1 -17.1 17.1h-76.0a17.1 17.1 0 0 1 -17.1 -17.1v-76.0a17.1 17.1 0 0 1 17.1 -17.1Z", "y"], ["path", "M149.0 169.9h76.0a17.1 17.1 0 0 1 17.1 17.1v76.0a17.1 17.1 0 0 1 -17.1 17.1h-76.0a17.1 17.1 0 0 1 -17.1 -17.1v-76.0a17.1 17.1 0 0 1 17.1 -17.1Z", "y"], ["path", "M281.0 169.9h76.0a17.1 17.1 0 0 1 17.1 17.1v76.0a17.1 17.1 0 0 1 -17.1 17.1h-76.0a17.1 17.1 0 0 1 -17.1 -17.1v-76.0a17.1 17.1 0 0 1 17.1 -17.1Z", "y"]]},
-    {"k": "own", "crop": [-7.0, -7.0, 388.0, 294.0], "marks": [["path", "M281.0 169.9h76.0a17.1 17.1 0 0 1 17.1 17.1v76.0a17.1 17.1 0 0 1 -17.1 17.1h-76.0a17.1 17.1 0 0 1 -17.1 -17.1v-76.0a17.1 17.1 0 0 1 17.1 -17.1Z", "b"]]}
-   ]
-  }
+  "keep": [{"k": "own", "marks": [["ring", 118, 3, 138, 138]]}, {"k": "own", "marks": [["oval", 130, 14, 114, 114]]}, {"k": "own", "marks": [["ring", 3, 173, 104, 104], ["ring", 135, 173, 104, 104], ["ring", 267, 173, 104, 104]]}, {"k": "own", "marks": [["ring", 267, 173, 104, 104, "b"]]}],
+  "boxes": [
+   "ball"
+  ],
+  "pic": {"first": true, "see": []}
  },
  "youdo-4": {
   "goal": "We find: the shadow for each picture.",

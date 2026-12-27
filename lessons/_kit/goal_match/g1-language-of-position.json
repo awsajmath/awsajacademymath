@@ -1,0 +1,201 @@
+{
+ "id": "G1_Language_of_position",
+ "module": "g1_language_of_position",
+ "gap": "The goal has 5 position words. The Exit asked only left or right, with a True or False choice.",
+ "new": {
+  "exit-0": {
+   "item": "dict(wide=True, prompt=\"Which is left of the ball? Which is below it? Write the letters.\", svg=(lambda s: s.rsplit(\"</svg>\",1)[0]+\"\".join('<text x=\"%d\" y=\"%d\" font-family=\"Andika, sans-serif\" font-size=\"24\" font-weight=\"700\" fill=\"#222\">%s</text>' % t for t in [(110,28,\"A\"),(10,128,\"B\"),(210,128,\"C\"),(110,228,\"D\")])+\"</svg>\")(__import__(\"defs._yb38\",fromlist=[\"grid3\"]).grid3({(0,1):\"cup\",(1,0):\"car\",(1,1):\"ball\",(1,2):\"apple\",(2,1):\"book\"},cell=100,write=False)), work=AN(fr(\"left {B}\")+fr(\"below {B}\"),\"B\",\"D\"), a=\"left: B (the car) · below: D (the book)\")",
+   "g": {
+    "intro": "In this problem we find what is left of the ball and what is below the ball.",
+    "teach": "Left is the side of the L hand. Below is lower down.",
+    "how": [
+     "Put a finger on the ball.",
+     "Go left: the car. Write B.",
+     "Go back to the ball. Go down: the book. Write D."
+    ],
+    "say": "Start at the ball. / *Left* is the car: [B]. | *Below* is lower down. / It is the book: [D].",
+    "tier": "First task: point left, then point down from the ball.",
+    "watch": "Writing C (mixes up left and right). Response: “Which hand makes the L?”",
+    "concrete": [
+     "Put a ball on the table. Put 4 things around it.",
+     "Hold up the left hand: it makes an L.",
+     "Touch the thing left of the ball, then the thing below it."
+    ],
+    "visual": [
+     "Draw an arrow from the ball to the left.",
+     "Draw an arrow from the ball down.",
+     "Say the thing at the end of each arrow."
+    ],
+    "words": "Start at the ball. Which way is left? Which way is below?",
+    "best": [
+     {
+      "k": "gridmap",
+      "cols": 3,
+      "rows": 3,
+      "items": [
+       [
+        1,
+        2,
+        "cup"
+       ],
+       [
+        0,
+        1,
+        "car"
+       ],
+       [
+        1,
+        1,
+        "ball"
+       ],
+       [
+        2,
+        1,
+        "apple"
+       ],
+       [
+        1,
+        0,
+        "book"
+       ]
+      ],
+      "char": "none"
+     },
+     {
+      "k": "position",
+      "obj": "ball"
+     },
+     {
+      "k": "sorter",
+      "items": [
+       "car",
+       "apple"
+      ],
+      "groups": [
+       "left",
+       "right"
+      ],
+      "answers": [
+       0,
+       1
+      ]
+     }
+    ]
+   },
+   "g3": {
+    "say": "Show me what you learned today on your own.",
+    "ask": "Where do we start? Which way is left?",
+    "right": "left: B · below: D",
+    "mistake": "Writes C for left: mixes up left and right."
+   },
+   "steps": {
+    "goal": "We find: what is left of the ball, and what is below it.",
+    "steps": [
+     "Put your finger on the ball.",
+     "Left is the side of your L hand. Go left: the car, B.",
+     "Go back to the ball. Below means lower down: the book, D.",
+     "So left of the ball is B. Below the ball is D."
+    ],
+    "why": "We start at the ball each time.",
+    "say": [
+     "Start at the ball.",
+     "Left: the car, B.",
+     "Below: the book, D."
+    ],
+    "answer": "Left: B. Below: D.",
+    "keep": [
+     {
+      "k": "own",
+      "marks": [
+       [
+        "ring",
+        106,
+        106,
+        96,
+        96,
+        "r"
+       ]
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "ring",
+        106,
+        106,
+        96,
+        96,
+        "r"
+       ],
+       [
+        "arrow",
+        116,
+        186,
+        70,
+        186,
+        "b"
+       ]
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "ring",
+        106,
+        106,
+        96,
+        96,
+        "r"
+       ],
+       [
+        "arrow",
+        190,
+        168,
+        190,
+        226,
+        "b"
+       ]
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "ring",
+        22,
+        132,
+        76,
+        62,
+        "b"
+       ],
+       [
+        "ring",
+        126,
+        220,
+        52,
+        66,
+        "b"
+       ]
+      ]
+     }
+    ],
+    "pic": {
+     "first": true,
+     "see": []
+    },
+    "boxes": [
+     "B",
+     "D"
+    ]
+   },
+   "line": "Starts at the ball. Left: B. Below: D.",
+   "materials": "1 ball, 1 cup, 1 toy car, 1 apple, 1 book",
+   "show": [
+    "B",
+    "D"
+   ]
+  }
+ }
+}

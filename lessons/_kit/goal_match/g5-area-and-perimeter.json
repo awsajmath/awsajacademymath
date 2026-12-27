@@ -1,0 +1,228 @@
+{
+ "id": "G5_Area_and_perimeter",
+ "module": "g5_area_and_perimeter",
+ "gap": "The goal names rectilinear shapes, but the Exit had only 1 rectangle.",
+ "new": {
+  "exit-0": {
+   "item": "dict(OLD, prompt=\"Find the area and the perimeter.\", svg=shape([(0, 0), (4, 0), (4, 5), (10, 5), (10, 7), (0, 7)], {0: \"4 cm\", 1: \"5 cm\", 2: \"6 cm\", 3: \"2 cm\", 4: \"10 cm\", 5: \"7 cm\"}, unit=30, corners=True, fs=26, write=True), work=AN(AP(), \"40\", \"34\"), a=\"Area 40 square cm. Perimeter 34 cm.\")",
+   "g": {
+    "intro": "In this problem we find the area and the perimeter of a rectilinear shape.",
+    "teach": "Split it into 2 rectangles for the area: 28 + 12 = 40. Add all 6 sides for the perimeter: 34.",
+    "how": [
+     "Draw a split line.",
+     "4 × 7 = 28 and 6 × 2 = 12. Area: 40 square cm.",
+     "4 + 5 + 6 + 2 + 10 + 7 = 34. Perimeter: 34 cm."
+    ],
+    "say": "I *split* the shape / into 2 rectangles. / Each side counts once. | 28 + 12 = [40] square cm. / The 6 sides / add to [34] cm.",
+    "tier": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+    "watch": "70 for the area (10 × 7). Note it: re-teach the split line.",
+    "concrete": [
+     "Build the shape with square tiles: 7 rows of 4, then 2 rows of 6.",
+     "Count the tiles: 28 + 12 = 40. That is the area.",
+     "Lay string around the edge. Add the 6 sides: 34."
+    ],
+    "visual": [
+     "Draw a split line on the shape.",
+     "Write each area: 28 + 12 = 40.",
+     "Check off each side as you add: 34."
+    ],
+    "words": "Split for the area. Check off every side for the perimeter.",
+    "best": [
+     {
+      "k": "perimeter",
+      "sides": [
+       4,
+       5,
+       6,
+       2,
+       10,
+       7
+      ],
+      "show": "both",
+      "units": true
+     },
+     {
+      "k": "grid",
+      "cols": 11,
+      "rows": 8
+     },
+     {
+      "k": "array",
+      "rows": 7,
+      "cols": 4,
+      "showTotal": true
+     }
+    ]
+   },
+   "g3": {
+    "ask": "Where can we split the shape?",
+    "right": "Area: 40 square cm. Perimeter: 34 cm.",
+    "mistake": "Writes 70 for the area: does 10 × 7, as if it is 1 full rectangle."
+   },
+   "steps": {
+    "goal": "We find: the area and the perimeter of the shape.",
+    "steps": [
+     "Split the shape into 2 rectangles.",
+     "4 × 7 = 28 and 6 × 2 = 12. Add these for the area.",
+     "Perimeter: add the 6 sides, 4 + 5 + 6 + 2 + 10 + 7.",
+     "So the area is 28 + 12 = 40 square cm. The perimeter is 34 cm."
+    ],
+    "why": "Area is the space inside. Perimeter is the length around the outside. The split line is inside, and we do not count it.",
+    "say": [
+     "Split the shape into 2 rectangles.",
+     "Add the 2 areas.",
+     "Add all 6 sides once."
+    ],
+    "answer": "Area = 40 square cm. Perimeter = 34 cm.",
+    "pic": {
+     "first": true,
+     "see": []
+    },
+    "keep": [
+     {
+      "k": "own",
+      "marks": [
+       [
+        "line",
+        203.5,
+        188,
+        203.5,
+        248,
+        "r"
+       ]
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "line",
+        203.5,
+        188,
+        203.5,
+        248,
+        "r"
+       ],
+       [
+        "t",
+        143.5,
+        143.0,
+        "28",
+        "n",
+        28
+       ],
+       [
+        "t",
+        293.5,
+        218,
+        "12",
+        "n",
+        28
+       ]
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "line",
+        83.5,
+        38,
+        203.5,
+        38,
+        "r"
+       ],
+       [
+        "line",
+        203.5,
+        38,
+        203.5,
+        188,
+        "r"
+       ],
+       [
+        "line",
+        203.5,
+        188,
+        383.5,
+        188,
+        "r"
+       ],
+       [
+        "line",
+        383.5,
+        188,
+        383.5,
+        248,
+        "r"
+       ],
+       [
+        "line",
+        383.5,
+        248,
+        83.5,
+        248,
+        "r"
+       ],
+       [
+        "line",
+        83.5,
+        248,
+        83.5,
+        38,
+        "r"
+       ]
+      ]
+     },
+     [
+      {
+       "k": "own",
+       "marks": [
+        [
+         "line",
+         203.5,
+         188,
+         203.5,
+         248,
+         "r"
+        ],
+        [
+         "t",
+         143.5,
+         143.0,
+         "28",
+         "n",
+         28
+        ],
+        [
+         "t",
+         293.5,
+         218,
+         "12",
+         "n",
+         28
+        ]
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "28 + 12 = 40"
+       ],
+       "size": 34
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "4 + 5 + 6 + 2 + 10 + 7 = 34"
+       ],
+       "size": 30
+      }
+     ]
+    ]
+   },
+   "line": "40 square cm and 34 cm: splits for the area, adds all 6 sides.",
+   "materials": "40 square tiles, string"
+  }
+ }
+}

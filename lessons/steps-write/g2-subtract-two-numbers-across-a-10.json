@@ -102,22 +102,21 @@
   "answer": "36 + 48 = 84."
  },
  "exit-0": {
-  "goal": "We find: 62 − 18.",
+  "goal": "We find: 462 − 218.",
   "steps": [
-   "Write 62 over 18, ones under ones. Ones: 2 is less than 8.",
-   "Exchange 1 ten for 10 ones. Ones: 12 − 8 = 4.",
-   "Tens: 6 is now 5. 5 − 1 = 4.",
-   "So 62 − 18 = 44."
+   "Ones: 2 is less than 8. Not enough ones.",
+   "Exchange 1 ten for 10 ones. Now 5 tens and 12 ones.",
+   "Ones: 12 − 8 = 4. Tens: 5 − 1 = 4.",
+   "Hundreds: 4 − 2 = 2.",
+   "So 462 − 218 = 244."
   ],
   "why": "Exchanging 1 ten for 10 ones keeps the number the same, so we can take away.",
   "say": [
    "Not enough ones: exchange.",
-   "Ones: 12 − 8 = 4.",
-   "Tens: 5 − 1 = 4.",
-   "62 − 18 = 44."
+   "12 − 8 = 4. 5 − 1 = 4.",
+   "462 − 218 = 244."
   ],
-  "answer": "62 − 18 = 44.",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+  "answer": "462 − 218 = 244."
  },
  "ido-0": {
   "goal": "We find: 451 − 325.",

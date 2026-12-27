@@ -338,44 +338,22 @@
   }
  },
  "wedo-3": {
-  "goal": "We find: how many more stickers Khadija needs.",
+  "goal": "We find: how many shells Khadija has now.",
   "steps": [
-   "Khadija has 5, then gets 2: 5 + 2 = 7.",
-   "Khadija needs 9.",
-   "Start at 7. Jump to 9. Count the jumps.",
-   "So 7 + 2 = 9. Khadija needs 2 more stickers."
+   "Read it two times. Khadija has 3. Then 6 more.",
+   "Draw a bar. The parts are 3 and 6.",
+   "Start at 3. Jump 6 times.",
+   "So 3 + 6 = 9. Khadija has 9 shells now."
   ],
-  "why": "How many more means add on until you reach 9.",
+  "why": "More shells come, so we add the parts.",
   "say": [
-   "5 add 2 is 7.",
-   "Start at 7. Jump to 9.",
-   "Khadija needs 2 more."
+   "The parts are 3 and 6.",
+   "3 + 6 = 9.",
+   "Khadija has 9 shells now."
   ],
-  "answer": "5 + 2 = 7. 7 + 2 = 9. Khadija needs 2 more stickers.",
-  "pic": {
-   "fp": "1tftie3",
-   "make": [
-    ["Put 5 red counters for Khadija's stickers.", {"k": "gk", "p": [["cu", [[5, "r"]], {"per": 11}]]}],
-    ["Put 2 more. How many now?", {"k": "gk", "p": [["row", ["cu", [[5, "r"], [2, "b"]], {"per": 11}], ["eq", "[?]", 36]]]}],
-    ["Now there are 7.", {"k": "gk", "p": [["row", ["cu", [[5, "r"], [2, "b"]], {"per": 11}], ["eq", "[7]", 36]]]}],
-    ["Khadija needs 9. Add 1 at a time. Stop at 9.", {"k": "gk", "p": [["cu", [[5, "r"], [2, "b"], [1, "g"]], {"lab": "8, ...", "per": 11}]]}],
-    ["Count only the green counters. How many did you add?", {"k": "gk", "p": [["row", ["cu", [[5, "r"], [2, "b"], [1, "g"]], {"per": 11, "lab": "8, ..."}], ["eq", "[?]", 36]], ["eq", "7 + [?] = 9", 44]]}]
-   ],
-   "see": [
-    ["Read it two times. Teacher reads, class says it back. Point to 5 and 9 on the line.", {"k": "own", "crop": [0, -12, 504, 156]}],
-    ["Point to 5. This is the start.", {"k": "own", "crop": [0, -12, 504, 156], "marks": [["dot", 252, 80, "b"]]}],
-    ["Jump 2. Where do you land?", {"k": "own", "crop": [0, -12, 504, 156], "marks": [["dot", 252, 80, "b"]]}],
-    ["You land on 7.", {"k": "own", "crop": [0, -12, 504, 156], "marks": [["dot", 344, 80, "b"], ["ring", 324, 92, 40, 41]]}],
-    ["Look from 7 to 9. How many more jumps?", {"k": "own", "crop": [0, -12, 504, 156], "marks": [["ring", 324, 92, 40, 41], ["path", "M347,60 V50 H433 V60", "b"], ["t", 390, 24, "?", "b", 34]]}],
-    ["So write how many more in the box.", [{"k": "own", "crop": [0, -12, 504, 156]}, {"k": "gk", "p": [["eq", "7 + [?] = 9", 44]]}]]
-   ],
-   "write": [
-    {"k": "own", "crop": [0, -12, 504, 156], "marks": [["dot", 344, 80, "b"], ["ring", 324, 92, 40, 41]]},
-    {"k": "own", "marks": [["ring", 324, 92, 40, 41], ["ring", 416, 92, 40, 41]], "crop": [0, -12, 504, 156]},
-    {"k": "own", "crop": [0, -12, 504, 156], "marks": [["ring", 324, 92, 40, 41], ["path", "M347,60 V50 H433 V60", "b"], ["t", 390, 24, "?", "b", 34]]},
-    [{"k": "own", "marks": [["path", "M347,66 Q367,22 387,66 M375,57 L387,66 L388,51", "b"], ["path", "M393,66 Q413,22 433,66 M421,57 L433,66 L434,51", "b"], ["t", 367, 26, "1", "b", 24], ["t", 413, 26, "2", "b", 24]], "crop": [0, -12, 504, 156]}, {"k": "gk", "p": [["eq", "7 + {b:2} = 9", 44]]}]
-   ]
-  }
+  "answer": "3 + 6 = 9 shells.",
+  "keep": [{"k": "story", "nums": ["3 shells", "6 more"], "q": "How many now?"}, [{"k": "bar", "rows": [{"lab": "", "parts": [[3, "3", "r"], [6, "6", "b"]], "top": "?"}]}, {"k": "gk", "p": [["eq", "3 + 6 = [?]", 38]]}], {"k": "own", "marks": [["path", "M163,66 Q183,22 203,66", "r"], ["path", "M209,66 Q229,22 249,66", "r"], ["path", "M255,66 Q275,22 295,66", "r"], ["path", "M301,66 Q321,22 341,66", "r"], ["path", "M347,66 Q367,22 387,66", "r"], ["path", "M393,66 Q413,22 433,66", "r"], ["t", 183, 28, "1", "r", 22], ["t", 229, 28, "2", "r", 22], ["t", 275, 28, "3", "r", 22], ["t", 321, 28, "4", "r", 22], ["t", 367, 28, "5", "r", 22], ["t", 413, 28, "6", "r", 22]], "crop": [0, -12, 504, 156]}, [{"k": "bar", "rows": [{"lab": "", "parts": [[3, "3", "r"], [6, "6", "b"]], "top": "9"}]}, {"k": "gk", "p": [["eq", "3 + 6 = {b:9}", 38]]}]],
+  "pic": {"first": true, "see": []}
  },
  "youdo-0": {
   "goal": "We find: how many candies in total.",

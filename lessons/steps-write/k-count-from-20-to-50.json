@@ -199,38 +199,44 @@
   "answer": "Rami turns around at 40. Counting back, after 40 comes 39."
  },
  "youdo-0": {
+  "asks": {"n": 4, "3": "What is 1 less than 27?"},
   "goal": "We find: the missing numbers on the track.",
   "steps": [
-   "Read the track: 26, 27.",
-   "Each box is 1 more. Jump +1.",
-   "Count on: 28, 29.",
-   "After 29 comes a new ten: 30. Then 31.",
-   "So the boxes are 28, 29, 30, 31."
+   "Read the track: 28, 27. It counts back.",
+   "Each box is 1 less.",
+   "Start at 27. Jump back 1 each time.",
+   "So write 26, 25, 24, 23."
   ],
-  "why": "Each box is 1 more. 1 more than 29 is 30.",
+  "why": "When we count back, each box is 1 less.",
   "say": [
-   "I count forward past 30.",
-   "After 29 comes a new ten.",
-   "28, 29, 30, 31."
+   "1 less each time.",
+   "28, 27, 26, 25, 24, 23."
   ],
-  "answer": "The missing numbers are 28, 29, 30 and 31."
+  "answer": "The missing numbers are 26, 25, 24, 23.",
+  "pic": {"fp": "1wk8auj", "make": [["Build 28: 2 rods and 8 cubes.", {"k": "gk", "p": [["b10", 0, 2, 8, {"lab": "28"}]]}], ["Take 1 cube away. Say 27.", {"k": "gk", "p": [["b10", 0, 2, 8, {"x": [0, 0, 1], "lab": "27"}]]}], ["Take 1 more away. Say the number.", {"k": "gk", "p": [["b10", 0, 2, 8, {"x": [0, 0, 2], "lab": "?"}]]}], ["Take 1 away 3 more times. Say each number.", {"k": "gk", "p": [["b10", 0, 2, 8, {"x": [0, 0, 5], "lab": "?"}]]}]], "see": [["Point to 28, 27. Say them. We count back.", {"k": "own", "crop": [-4, -54, 388, 124], "marks": [["path", "M41.0,0 Q66.0,-36 91.0,0 M91.0,0 l-11,-4 M91.0,0 l-2,-12", "b"], ["t", 66.0, -32, "−1", "b", 22]]}], ["Each jump is 1 less. Jump from 27.", {"k": "own", "crop": [-4, -54, 388, 124], "marks": [["path", "M41.0,0 Q66.0,-36 91.0,0 M91.0,0 l-11,-4 M91.0,0 l-2,-12", "b"], ["t", 66.0, -32, "−1", "b", 22], ["path", "M103.0,0 Q128.0,-36 153.0,0 M153.0,0 l-11,-4 M153.0,0 l-2,-12", "b"], ["t", 128.0, -32, "−1", "b", 22], ["t", 159.0, 32, "?", "b", 32]]}], ["Keep jumping 1 less. Say each number.", {"k": "own", "crop": [-4, -54, 388, 124], "marks": [["path", "M41.0,0 Q66.0,-36 91.0,0 M91.0,0 l-11,-4 M91.0,0 l-2,-12", "b"], ["t", 66.0, -32, "−1", "b", 22], ["path", "M103.0,0 Q128.0,-36 153.0,0 M153.0,0 l-11,-4 M153.0,0 l-2,-12", "b"], ["t", 128.0, -32, "−1", "b", 22], ["path", "M165.0,0 Q190.0,-36 215.0,0 M215.0,0 l-11,-4 M215.0,0 l-2,-12", "b"], ["t", 190.0, -32, "−1", "b", 22], ["path", "M227.0,0 Q252.0,-36 277.0,0 M277.0,0 l-11,-4 M277.0,0 l-2,-12", "b"], ["t", 252.0, -32, "−1", "b", 22], ["path", "M289.0,0 Q314.0,-36 339.0,0 M339.0,0 l-11,-4 M339.0,0 l-2,-12", "b"], ["t", 314.0, -32, "−1", "b", 22], ["t", 159.0, 32, "?", "b", 32], ["t", 221.0, 32, "?", "b", 32], ["t", 283.0, 32, "?", "b", 32], ["t", 345.0, 32, "?", "b", 32]]}], ["So write the 4 missing numbers.", {"k": "own", "crop": [-4, -54, 388, 124], "marks": [["t", 159.0, 32, "?", "b", 32], ["t", 221.0, 32, "?", "b", 32], ["t", 283.0, 32, "?", "b", 32], ["t", 345.0, 32, "?", "b", 32]]}]], "w": [0, 1, 2, 3]},
+  "fill": [
+   "26",
+   "25",
+   "24",
+   "23"
+  ]
  },
  "exit-0": {
-  "goal": "We find: the missing numbers on the track.",
+  "goal": "We find: the missing numbers on both tracks.",
   "steps": [
-   "Read the track: 38, 39.",
-   "Each box is 1 more. Jump +1.",
-   "After 39 comes a new ten: 40. Then 41.",
-   "Check: 1 more than 41 is 42.",
-   "So the boxes are 40 and 41."
+   "Read the first track: 47, 48. It is 1 more each time.",
+   "After 48 come 49 and 50.",
+   "Read the second track: 42, 41. It is 1 less each time.",
+   "So the numbers are 49, 50 and then 40, 39."
   ],
-  "why": "1 more than 39 is 40, and 1 more than 40 is 41.",
+  "why": "1 less than 40 is 39. It has 3 tens and 9 ones.",
   "say": [
-   "1 more each time.",
-   "A new ten starts.",
-   "38, 39, 40, 41, 42."
+   "Forward: 47, 48, 49, 50.",
+   "Backward: 42, 41, 40, 39."
   ],
-  "answer": "The missing numbers are 40 and 41."
+  "answer": "Forward: 49, 50. Backward: 40, 39.",
+  "keep": [{"k": "gk", "p": [["trk", ["47", "48", "?", "?"], {"now": 1}], ["t", "+1 each time", "r", 26]]}, {"k": "gk", "p": [["trk", ["47", "48", "49", "50"], {"now": 3}]]}, {"k": "gk", "p": [["trk", ["42", "41", "?", "?"], {"now": 1}], ["t", "−1 each time", "r", 26]]}, {"k": "gk", "p": [["trk", ["47", "48", "49", "50"], {"now": 3}], ["trk", ["42", "41", "40", "39"], {"now": 3}]]}],
+  "pic": {"first": true, "see": []}
  },
  "youdo-1": {
   "goal": "We find: the missing numbers on the track.",
@@ -264,42 +270,21 @@
   "answer": "The missing numbers are 35, 36, 37 and 38."
  },
  "youdo-3": {
-  "asks": {"n": 4, "3": "What is 1 less than 27?"},
   "goal": "We find: the missing numbers on the track.",
   "steps": [
-   "Read the track: 28, 27. It counts back.",
-   "Each box is 1 less.",
-   "Start at 27. Jump back 1 each time.",
-   "So write 26, 25, 24, 23."
+   "Read the track: 26, 27.",
+   "Each box is 1 more. Jump +1.",
+   "Count on: 28, 29.",
+   "After 29 comes a new ten: 30. Then 31.",
+   "So the boxes are 28, 29, 30, 31."
   ],
-  "why": "When we count back, each box is 1 less.",
+  "why": "Each box is 1 more. 1 more than 29 is 30.",
   "say": [
-   "1 less each time.",
-   "28, 27, 26, 25, 24, 23."
+   "I count forward past 30.",
+   "After 29 comes a new ten.",
+   "28, 29, 30, 31."
   ],
-  "answer": "The missing numbers are 26, 25, 24, 23.",
-  "pic": {
-   "fp": "1wk8auj",
-   "make": [
-    ["Build 28: 2 rods and 8 cubes.", {"k": "gk", "p": [["b10", 0, 2, 8, {"lab": "28"}]]}],
-    ["Take 1 cube away. Say 27.", {"k": "gk", "p": [["b10", 0, 2, 8, {"x": [0, 0, 1], "lab": "27"}]]}],
-    ["Take 1 more away. Say the number.", {"k": "gk", "p": [["b10", 0, 2, 8, {"x": [0, 0, 2], "lab": "?"}]]}],
-    ["Take 1 away 3 more times. Say each number.", {"k": "gk", "p": [["b10", 0, 2, 8, {"x": [0, 0, 5], "lab": "?"}]]}]
-   ],
-   "see": [
-    ["Point to 28, 27. Say them. We count back.", {"k": "own", "crop": [-4, -54, 388, 124], "marks": [["path", "M41.0,0 Q66.0,-36 91.0,0 M91.0,0 l-11,-4 M91.0,0 l-2,-12", "b"], ["t", 66.0, -32, "−1", "b", 22]]}],
-    ["Each jump is 1 less. Jump from 27.", {"k": "own", "crop": [-4, -54, 388, 124], "marks": [["path", "M41.0,0 Q66.0,-36 91.0,0 M91.0,0 l-11,-4 M91.0,0 l-2,-12", "b"], ["t", 66.0, -32, "−1", "b", 22], ["path", "M103.0,0 Q128.0,-36 153.0,0 M153.0,0 l-11,-4 M153.0,0 l-2,-12", "b"], ["t", 128.0, -32, "−1", "b", 22], ["t", 159.0, 32, "?", "b", 32]]}],
-    ["Keep jumping 1 less. Say each number.", {"k": "own", "crop": [-4, -54, 388, 124], "marks": [["path", "M41.0,0 Q66.0,-36 91.0,0 M91.0,0 l-11,-4 M91.0,0 l-2,-12", "b"], ["t", 66.0, -32, "−1", "b", 22], ["path", "M103.0,0 Q128.0,-36 153.0,0 M153.0,0 l-11,-4 M153.0,0 l-2,-12", "b"], ["t", 128.0, -32, "−1", "b", 22], ["path", "M165.0,0 Q190.0,-36 215.0,0 M215.0,0 l-11,-4 M215.0,0 l-2,-12", "b"], ["t", 190.0, -32, "−1", "b", 22], ["path", "M227.0,0 Q252.0,-36 277.0,0 M277.0,0 l-11,-4 M277.0,0 l-2,-12", "b"], ["t", 252.0, -32, "−1", "b", 22], ["path", "M289.0,0 Q314.0,-36 339.0,0 M339.0,0 l-11,-4 M339.0,0 l-2,-12", "b"], ["t", 314.0, -32, "−1", "b", 22], ["t", 159.0, 32, "?", "b", 32], ["t", 221.0, 32, "?", "b", 32], ["t", 283.0, 32, "?", "b", 32], ["t", 345.0, 32, "?", "b", 32]]}],
-    ["So write the 4 missing numbers.", {"k": "own", "crop": [-4, -54, 388, 124], "marks": [["t", 159.0, 32, "?", "b", 32], ["t", 221.0, 32, "?", "b", 32], ["t", 283.0, 32, "?", "b", 32], ["t", 345.0, 32, "?", "b", 32]]}]
-   ],
-   "w": [
-    0,
-    1,
-    2,
-    3
-   ]
-  },
-  "fill": ["26", "25", "24", "23"]
+  "answer": "The missing numbers are 28, 29, 30 and 31."
  },
  "youdo-4": {
   "asks": {"n": 4, "3": "What is 1 less than 41?"},

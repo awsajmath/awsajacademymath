@@ -29,6 +29,7 @@
   "a9c353d80b": "Fewer: do the left side only. Count the rows in 10s: 10, 20, 30, 40.",
   "688512579b": "Fewer: count the full columns only: 10, 20. Then count on the extra squares in 1s.",
   "8f303dfcc8": "Show 2 answers: 1 that works and 1 that does not. Ask, which one works? Then find 1 more.",
-  "4296a99ba7": "Show 2 answers: 1 that works and 1 that does not. Ask, which one works? Then find 1 more."
+  "4296a99ba7": "Show 2 answers: 1 that works and 1 that does not. Ask, which one works? Then find 1 more.",
+  "e5cf47b649": "Count only the full columns first: 10, 20, 30."
  }
 }

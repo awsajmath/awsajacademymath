@@ -1,0 +1,262 @@
+{
+ "id": "G2_Measure_in_metres_and_centimetres",
+ "module": "g2_measure_in_metres_and_centimetres",
+ "gap": "The goal is centimeters, and meters and centimeters. The Exit asked only a line in centimeters.",
+ "new": {
+  "exit-0": {
+   "item": "dict(wide=True, prompt=\"Find the length of A. Find the height of B.\", svg=__import__(\"defs._yb24\", fromlist=[\"hstack\"]).hstack(on_ruler(4, color=\"purple\", n=10, ppc=32), tall(170, \"plant\"), gap=24).replace(\"</svg>\", '<text x=\"90\" y=\"82\" font-size=\"30\" font-weight=\"700\" text-anchor=\"middle\">A</text><text x=\"424\" y=\"34\" font-size=\"30\" font-weight=\"700\" text-anchor=\"middle\">B</text></svg>'), work=AN(frame(f\"A: {BOX} cm\"), \"4\") + AN(frame(f\"B: {BOX} m and {BOX} cm\"), \"1\", \"70\"), a=\"A is 4 cm. B is 1 m and 70 cm.\")",
+   "g": {
+    "intro": "In this problem we measure a line in cm, and a plant in m and cm.",
+    "teach": "A starts at 0 and ends at 4: 4 cm. B is past 1 m by 7 tens of cm: 1 m and 70 cm.",
+    "how": [
+     "A: start at 0. Read the number at the end: 4.",
+     "B: find 1 m on the stick.",
+     "Count on in 10s to the red line: 10, 20, 30, 40, 50, 60, 70."
+    ],
+    "say": "I start at *0*. / I read the end. | A is [4] cm long. / B is [1] m and [70] cm tall.",
+    "tier": "Do A first. For B, point to 1 m, then count in 10s.",
+    "watch": "Writing 1 m and 7 cm. Response: “Each small mark is 10 cm. Count in 10s.”",
+    "concrete": [
+     "Lay a paper strip on a cm ruler, one end at 0.",
+     "Read the cm at the other end.",
+     "Stand 2 meter sticks by a wall. Find 1 m, then count on in 10s."
+    ],
+    "visual": [
+     "Point to 0 and to the end of line A.",
+     "Follow the red line from plant B to the stick.",
+     "Count the marks after 1 m in 10s."
+    ],
+    "words": "Short things: read cm. Tall things: find 1 m, then count on in 10s.",
+    "best": [
+     {
+      "k": "ruler",
+      "unit": "cm",
+      "length": 15,
+      "start": 0,
+      "end": 4,
+      "object": "ribbon"
+     },
+     {
+      "k": "numberline",
+      "from": 0,
+      "to": 200,
+      "step": 10,
+      "labels": [
+       0,
+       100,
+       170,
+       200
+      ],
+      "marks": [
+       170
+      ]
+     },
+     {
+      "k": "convert",
+      "pair": "m-cm",
+      "rows": [
+       1,
+       2
+      ]
+     }
+    ]
+   },
+   "g3": {
+    "say": "Work alone, then check how you feel.",
+    "ask": "Where does the line end? How far past 1 m is the plant?",
+    "right": "A: 4 cm · B: 1 m and 70 cm",
+    "mistake": "Writes 1 m and 7 cm: counts the marks but forgets each is 10 cm."
+   },
+   "steps": {
+    "goal": "We find: how long A is, and how tall B is.",
+    "steps": [
+     "A starts at 0.",
+     "A ends at 4. A is 4 cm long.",
+     "B is taller than 1 m. Find 1 m on the stick.",
+     "Count on in 10s to the red line: 10, 20, 30, 40, 50, 60, 70.",
+     "So A is 4 cm. B is 1 m and 70 cm."
+    ],
+    "why": "On the ruler each space is 1 cm. On the tall stick each space is 10 cm.",
+    "say": [
+     "A is 4 cm long.",
+     "Find 1 m. Count on in 10s.",
+     "B is 1 m and 70 cm tall."
+    ],
+    "answer": "A is 4 cm long. B is 1 m and 70 cm tall.",
+    "keep": [
+     {
+      "k": "own",
+      "marks": [
+       [
+        "ring",
+        12,
+        150,
+        28,
+        30
+       ]
+      ],
+      "crop": [
+       -6,
+       60,
+       384,
+       140
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "ring",
+        140,
+        150,
+        28,
+        30
+       ],
+       [
+        "arrow",
+        154,
+        106,
+        154,
+        124,
+        "r"
+       ]
+      ],
+      "crop": [
+       -6,
+       60,
+       384,
+       140
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "ring",
+        556,
+        120,
+        58,
+        30
+       ]
+      ],
+      "crop": [
+       384,
+       0,
+       300,
+       268
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "t",
+        628,
+        123.5,
+        "10",
+        "r",
+        24
+       ],
+       [
+        "t",
+        628,
+        112.0,
+        "20",
+        "r",
+        24
+       ],
+       [
+        "t",
+        628,
+        100.5,
+        "30",
+        "r",
+        24
+       ],
+       [
+        "t",
+        628,
+        89.0,
+        "40",
+        "r",
+        24
+       ],
+       [
+        "t",
+        628,
+        77.5,
+        "50",
+        "r",
+        24
+       ],
+       [
+        "t",
+        628,
+        66.0,
+        "60",
+        "r",
+        24
+       ],
+       [
+        "t",
+        628,
+        54.5,
+        "70",
+        "r",
+        24
+       ]
+      ],
+      "crop": [
+       384,
+       0,
+       300,
+       150
+      ]
+     },
+     [
+      {
+       "k": "own",
+       "marks": [
+        [
+         "ring",
+         140,
+         150,
+         28,
+         30
+        ]
+       ],
+       "crop": [
+        -6,
+        60,
+        384,
+        140
+       ],
+       "h": 130
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "eq",
+         "A = {b:4 cm}",
+         32
+        ],
+        [
+         "eq",
+         "B = {b:1 m and 70 cm}",
+         32
+        ]
+       ]
+      }
+     ]
+    ],
+    "pic": {
+     "first": true,
+     "see": []
+    }
+   },
+   "line": "Reads a ruler from 0, and reads m and cm on a tall stick.",
+   "materials": "1 cm ruler, 2 meter sticks, 1 paper strip"
+  }
+ }
+}

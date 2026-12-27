@@ -1,0 +1,239 @@
+{
+ "id": "K_Add_equal_groups",
+ "module": "k_add_equal_groups",
+ "gap": "The Exit showed the same 3 plates of 2 as I Do 1.",
+ "new": {
+  "exit-0": {
+   "item": "dict(wide=True, prompt=\"Write the number sentence.\", svg=nc(svgw(560, 122, '<g transform=\"translate(134,0)\">' + P([4, 4], kind=\"cookie\", s=38) + '</g>')), work=AN(fr(\"{B} + {B} = {B}\"), \"4\", \"4\", \"8\"), a=\"4 + 4 = 8\")",
+   "g": {
+    "intro": "In this problem we write the number sentence.",
+    "teach": "2 groups of 4: 4 + 4 = 8.",
+    "how": [
+     "Write 4 for each plate.",
+     "Count all the cookies.",
+     "Write 8."
+    ],
+    "say": "One 4 / for each plate. | 2 groups of 4. / 4 + 4 = [8].",
+    "tier": "2 plates of 1 first: 1 + 1 = 2.",
+    "watch": "Writing 2 + 4 = 6 (adds the plates). Response: “How many on this plate? And on this plate?”",
+    "concrete": [
+     "Put 4 counters on each of 2 plates.",
+     "Say 4 for each plate.",
+     "Count all the counters: 8."
+    ],
+    "visual": [
+     "Draw 2 circles with 4 dots in each.",
+     "Write 4 under each circle.",
+     "Count all the dots: 8."
+    ],
+    "words": "One number for each plate: 4 and 4.",
+    "best": [
+     {
+      "k": "equalgroups",
+      "groups": 2,
+      "each": 4,
+      "total": "?",
+      "item": "cookies",
+      "answer": 8
+     },
+     {
+      "k": "numberline",
+      "from": 0,
+      "to": 8,
+      "step": 4,
+      "jumps": [
+       [
+        0,
+        4,
+        "+4"
+       ],
+       [
+        4,
+        8,
+        "+4"
+       ]
+      ],
+      "labels": "all"
+     },
+     {
+      "k": "counters",
+      "n": 8,
+      "rows": 4
+     }
+    ]
+   },
+   "g3": {
+    "say": "Show me what you learned today.",
+    "ask": "What is the number sentence?",
+    "right": "4 + 4 = 8",
+    "mistake": "Writes 2 + 4 = 6: adds the plates to one group."
+   },
+   "steps": {
+    "goal": "We find: the number sentence for the plates.",
+    "steps": [
+     "There are 2 plates. Each plate has 4.",
+     "Write one 4 for each plate: 4 + 4.",
+     "Count on from 4: 5, 6, 7, 8.",
+     "So 4 + 4 = 8."
+    ],
+    "why": "Each 4 is one plate, so 4 + 4 counts all the cookies.",
+    "say": [
+     "One 4 for each plate.",
+     "2 groups of 4.",
+     "4 + 4 = 8."
+    ],
+    "answer": "4 + 4 = 8",
+    "pic": {
+     "first": true,
+     "see": []
+    },
+    "keep": [
+     {
+      "k": "own",
+      "marks": [
+       [
+        "ring",
+        136,
+        2,
+        118,
+        118
+       ],
+       [
+        "ring",
+        266,
+        2,
+        118,
+        118
+       ]
+      ],
+      "crop": [
+       100,
+       0,
+       360,
+       156
+      ]
+     },
+     [
+      {
+       "k": "own",
+       "marks": [
+        [
+         "t",
+         195,
+         146,
+         "4",
+         "b",
+         26
+        ],
+        [
+         "t",
+         325,
+         146,
+         "4",
+         "b",
+         26
+        ]
+       ],
+       "crop": [
+        100,
+        0,
+        360,
+        156
+       ]
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "eq",
+         "4 + 4 = [?]",
+         38
+        ]
+       ]
+      }
+     ],
+     [
+      {
+       "k": "own",
+       "marks": [
+        [
+         "t",
+         195,
+         146,
+         "4",
+         "b",
+         26
+        ],
+        [
+         "t",
+         325,
+         146,
+         "5, 6, 7, 8",
+         "b",
+         26
+        ]
+       ],
+       "crop": [
+        100,
+        0,
+        360,
+        156
+       ]
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "eq",
+         "4 + 4 = [?]",
+         38
+        ]
+       ]
+      }
+     ],
+     [
+      {
+       "k": "own",
+       "marks": [
+        [
+         "t",
+         195,
+         146,
+         "4",
+         "b",
+         26
+        ],
+        [
+         "t",
+         325,
+         146,
+         "4",
+         "b",
+         26
+        ]
+       ],
+       "crop": [
+        100,
+        0,
+        360,
+        156
+       ]
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "eq",
+         "4 + 4 = {b:8}",
+         38
+        ]
+       ]
+      }
+     ]
+    ]
+   },
+   "line": "Writes one 4 for each plate and adds: 4 + 4 = 8.",
+   "materials": "2 plates, 8 counters"
+  }
+ }
+}

@@ -47,7 +47,7 @@
    "n": 2,
    "prompt": "Find the missing lengths a and b.",
    "kind": "text",
-   "answer_line": "a = ___ cm\nb = ___ cm",
+   "answer_line": "a = ⟦7⟧ cm\nb = ⟦6⟧ cm",
    "read_aloud": "Say: \"Find the missing lengths a and b.\" Point to the picture.",
    "ccss": "4.G.A.2, 4.MD.C.7",
    "source_lesson": {
@@ -55,14 +55,14 @@
     "url": "lessons/g4-lengths-and-angles-in-shapes/",
     "problem": "Exit 2"
    },
-   "answer": "5; 4",
-   "answer_full": "5; 4",
-   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 569.32 401\" width=\"569\" height=\"401\"><g transform=\"translate(2.6,-77.0)\"><polygon points=\"139.2,139.2 319.2,139.2 319.2,289.2 499.2,289.2 499.2,409.2 139.2,409.2\" fill=\"#e3eefa\" stroke=\"#222\" stroke-width=\"4\" stroke-linejoin=\"round\" data-cell=\"0\"/><path d=\"M139.2,160.3 L160.3,160.3 L160.3,139.2\" fill=\"none\" stroke=\"#2f6fd1\" stroke-width=\"3\"/><path d=\"M298.1,139.2 L298.1,160.3 L319.2,160.3\" fill=\"none\" stroke=\"#2f6fd1\" stroke-width=\"3\"/><path d=\"M478.1,289.2 L478.1,310.3 L499.2,310.3\" fill=\"none\" stroke=\"#2f6fd1\" stroke-width=\"3\"/><path d=\"M499.2,388.1 L478.1,388.1 L478.1,409.2\" fill=\"none\" stroke=\"#2f6fd1\" stroke-width=\"3\"/><path d=\"M160.3,409.2 L160.3,388.1 L139.2,388.1\" fill=\"none\" stroke=\"#2f6fd1\" stroke-width=\"3\"/><text x=\"229.2\" y=\"120.2\" font-family=\"Andika, sans-serif\" font-size=\"44\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">4 cm</text><text x=\"402.0\" y=\"229.6\" font-family=\"Andika, sans-serif\" font-size=\"44\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">2 cm</text><text x=\"409.2\" y=\"339.0\" font-family=\"Andika, sans-serif\" font-size=\"44\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">a</text><text x=\"545.7\" y=\"364.6\" font-family=\"Andika, sans-serif\" font-size=\"44\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">b</text><text x=\"319.2\" y=\"459.0\" font-family=\"Andika, sans-serif\" font-size=\"44\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">9 cm</text><text x=\"56.4\" y=\"289.6\" font-family=\"Andika, sans-serif\" font-size=\"44\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">6 cm</text></g></svg>",
-   "work": "<p class=\"frame\">a = <span class=\"box\"></span> cm</p><p class=\"frame\">b = <span class=\"box\"></span> cm</p>",
+   "answer": "7; 6",
+   "answer_full": "7; 6",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 605.96 419\" width=\"605\" height=\"419\"><g transform=\"translate(-21.6,-101.2)\"><polygon points=\"163.4,163.4 307.4,163.4 307.4,235.4 559.4,235.4 559.4,451.4 163.4,451.4\" fill=\"#e3eefa\" stroke=\"#222\" stroke-width=\"4\" stroke-linejoin=\"round\" data-cell=\"0\"/><path d=\"M163.4,184.5 L184.5,184.5 L184.5,163.4\" fill=\"none\" stroke=\"#2f6fd1\" stroke-width=\"3\"/><path d=\"M286.3,163.4 L286.3,184.5 L307.4,184.5\" fill=\"none\" stroke=\"#2f6fd1\" stroke-width=\"3\"/><path d=\"M538.3,235.4 L538.3,256.5 L559.4,256.5\" fill=\"none\" stroke=\"#2f6fd1\" stroke-width=\"3\"/><path d=\"M559.4,430.3 L538.3,430.3 L538.3,451.4\" fill=\"none\" stroke=\"#2f6fd1\" stroke-width=\"3\"/><path d=\"M184.5,451.4 L184.5,430.3 L163.4,430.3\" fill=\"none\" stroke=\"#2f6fd1\" stroke-width=\"3\"/><text x=\"235.4\" y=\"144.4\" font-family=\"Andika, sans-serif\" font-size=\"44\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">4 cm</text><text x=\"373.4\" y=\"215.4\" font-family=\"Andika, sans-serif\" font-size=\"44\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">2 cm</text><text x=\"433.4\" y=\"279.4\" font-family=\"Andika, sans-serif\" font-size=\"44\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">a</text><text x=\"605.9\" y=\"358.8\" font-family=\"Andika, sans-serif\" font-size=\"44\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">b</text><text x=\"361.4\" y=\"501.2\" font-family=\"Andika, sans-serif\" font-size=\"44\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">11 cm</text><text x=\"80.6\" y=\"322.8\" font-family=\"Andika, sans-serif\" font-size=\"44\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">8 cm</text></g></svg>",
+   "work": "<p class=\"frame\">a = <span class=\"box\" data-an=\"7\"></span> cm</p><p class=\"frame\">b = <span class=\"box\" data-an=\"6\"></span> cm</p>",
    "teacher": {
-    "introduce": "In this problem we find lengths.",
-    "ell": "Read the question aloud.",
-    "tier2": "Read aloud."
+    "introduce": "In this problem we find 2 missing lengths.",
+    "ell": "Students say: “*Whole − part* / for each length. | a: 11 − 4 = [7] cm. / b: 8 − 2 = [6] cm.”",
+    "tier2": "Find a only. Color 11 red, 4 orange and a green."
    }
   }
  ]

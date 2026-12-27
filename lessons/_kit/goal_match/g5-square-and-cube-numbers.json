@@ -1,0 +1,479 @@
+{
+ "id": "G5_Square_and_cube_numbers",
+ "module": "g5_square_and_cube_numbers",
+ "gap": "The goal is also to write numbers with ² and ³. The Exit never asks it, and 4² is already in I Do 1. You Do 4 has a small 4 that is not taught.",
+ "new": {
+  "ido-2": {
+   "item": "dict(OLD, prompt=\"Write with a small ³. Then find it.\", work=AN(big(\"3 × 3 × 3 = {B} = {B}\"), \"3³\", \"27\"), a=\"3³ = 27\")",
+   "g": {
+    "intro": "In this problem we write 3 × 3 × 3 a short way.",
+    "teach": "3 threes are multiplied, so we write a small 3 above: 3³. It is 27.",
+    "how": [
+     "Count the threes: 3 of them.",
+     "Write 3 with a small 3: 3³.",
+     "1 layer: 3 × 3 = 9. 3 layers: 9 × 3 = 27."
+    ],
+    "say": "3 × 3 × 3: *3 times* the same number. / I write [3³]. | 3 cubed is [27].",
+    "tier": "Do 3 × 3 first: 2 threes, so 3² = 9.",
+    "watch": "Writing 3 × 3 = 9 for 3³. Response: “That is 1 layer. How many layers?”",
+    "concrete": [
+     "Build 1 layer of cubes: 3 by 3 = 9.",
+     "Stack 3 layers: 9 × 3 = 27."
+    ],
+    "visual": [
+     "Draw a cube with 3 layers.",
+     "Write 3 × 3 × 3 = 3³ = 27."
+    ],
+    "words": "How many threes do we multiply? That is the small number.",
+    "best": [
+     {
+      "k": "volume",
+      "l": 3,
+      "w": 3,
+      "h": 3,
+      "unit": "cubes",
+      "layers": true
+     },
+     {
+      "k": "array",
+      "rows": 3,
+      "cols": 3
+     },
+     {
+      "k": "equalgroups",
+      "groups": 3,
+      "each": 9,
+      "total": "?",
+      "answer": 27
+     }
+    ]
+   },
+   "g3": {
+    "say": "I count the threes. 3 of them: I write a small 3.",
+    "ask": "How many threes do we multiply?",
+    "right": "3. We write 3³. It is 27.",
+    "mistake": "Writes 3² or finds 9: uses only 2 threes."
+   },
+   "steps": {
+    "goal": "We write 3 × 3 × 3 with a small number, then find it.",
+    "steps": [
+     "Count the threes: 3 × 3 × 3 has 3 threes.",
+     "Write 3 with a small 3: 3³.",
+     "1 layer is 3 × 3 = 9.",
+     "So 3 layers are 9 × 3 = 27. 3³ = 27."
+    ],
+    "why": "The small number tells how many times we multiply the same number.",
+    "say": [
+     "Count the threes: 3.",
+     "Write 3 cubed.",
+     "3 cubed is 27."
+    ],
+    "answer": "3 × 3 × 3 = 3³ = 27.",
+    "keep": [
+     [
+      {
+       "k": "box",
+       "l": 3,
+       "w": 3,
+       "h": 3,
+       "cubes": true,
+       "labs": [
+        "3",
+        "3",
+        "3"
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "3 × 3 × 3"
+       ],
+       "size": 40
+      }
+     ],
+     [
+      {
+       "k": "box",
+       "l": 3,
+       "w": 3,
+       "h": 3,
+       "cubes": true,
+       "labs": [
+        "3",
+        "3",
+        "3"
+       ]
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "eq",
+         "3 × 3 × 3 = {b:3³}",
+         40
+        ]
+       ]
+      }
+     ],
+     [
+      {
+       "k": "box",
+       "l": 3,
+       "w": 3,
+       "h": 1,
+       "cubes": true,
+       "t": "1 layer: 3 × 3 = 9 cubes"
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "3 × 3 = 9"
+       ],
+       "size": 36
+      }
+     ],
+     [
+      {
+       "k": "box",
+       "l": 3,
+       "w": 3,
+       "h": 3,
+       "cubes": true,
+       "labs": [
+        "3",
+        "3",
+        "3"
+       ]
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "eq",
+         "3³ = 9 × 3 = {b:27}",
+         40
+        ]
+       ]
+      }
+     ]
+    ],
+    "boxes": [
+     "3³",
+     "27"
+    ]
+   },
+   "show": [
+    "3³"
+   ],
+   "materials": "27 cubes"
+  },
+  "youdo-3": {
+   "item": "dict(OLD, work=AN(big(\"3² {B} 2³\") + big(\"4² {B} 3³\"), \"&gt;\", \"&lt;\"), a=\"9 &gt; 8; 16 &lt; 27\")",
+   "g": {
+    "intro": "In this problem we compare squares and cubes.",
+    "teach": "★★ Find each number first. Then compare.",
+    "how": [
+     "3² = 9 and 2³ = 8. 9 > 8.",
+     "4² = 16 and 3³ = 27. 16 < 27."
+    ],
+    "say": "I find each number *first*. / 9 is [greater than] 8. | 16 is [less than] 27.",
+    "tier": "Write 9 and 8 under the first pair. Then compare.",
+    "watch": "Writing 4² > 3³ because 4 > 3. Response: “Find both numbers first.”",
+    "concrete": [
+     "Make 3 rows of 3 counters: 9. Build a 2 by 2 by 2 cube: 8.",
+     "Make 4 rows of 4: 16. Build a 3 by 3 by 3 cube: 27."
+    ],
+    "visual": [
+     "Write the value under each number.",
+     "Then write <, > or =."
+    ],
+    "words": "What is each number worth?",
+    "best": [
+     {
+      "k": "array",
+      "rows": 4,
+      "cols": 4,
+      "showTotal": true
+     },
+     {
+      "k": "volume",
+      "l": 3,
+      "w": 3,
+      "h": 3,
+      "unit": "cubes",
+      "layers": true
+     },
+     {
+      "k": "volume",
+      "l": 2,
+      "w": 2,
+      "h": 2,
+      "unit": "cubes",
+      "layers": true
+     }
+    ]
+   },
+   "g3": {
+    "say": "Find each number first. Then compare.",
+    "ask": "What is 4²? What is 3³?",
+    "right": "9 > 8; 16 < 27",
+    "mistake": "Writes 4² > 3³ because 4 > 3."
+   },
+   "steps": {
+    "goal": "We compare: 3² and 2³, then 4² and 3³.",
+    "steps": [
+     "3² = 3 × 3 = 9. 2³ = 2 × 2 × 2 = 8.",
+     "9 is greater than 8: 3² > 2³.",
+     "4² = 4 × 4 = 16. 3³ = 3 × 3 × 3 = 27.",
+     "So 16 is less than 27: 4² < 3³."
+    ],
+    "why": "We compare the values, not the big digits.",
+    "say": [
+     "Find each number first.",
+     "9 is greater than 8.",
+     "16 is less than 27."
+    ],
+    "answer": "3² > 2³ and 4² < 3³.",
+    "keep": [
+     {
+      "k": "eq",
+      "rows": [
+       "3² = 3 × 3 = 9",
+       "2³ = 2 × 2 × 2 = 8"
+      ],
+      "size": 34
+     },
+     {
+      "k": "gk",
+      "p": [
+       [
+        "eq",
+        "9 > 8",
+        40
+       ],
+       [
+        "eq",
+        "3² {b:>} 2³",
+        40
+       ]
+      ]
+     },
+     {
+      "k": "eq",
+      "rows": [
+       "4² = 4 × 4 = 16",
+       "3³ = 3 × 3 × 3 = 27"
+      ],
+      "size": 34
+     },
+     {
+      "k": "gk",
+      "p": [
+       [
+        "eq",
+        "16 < 27",
+        40
+       ],
+       [
+        "eq",
+        "4² {b:<} 3³",
+        40
+       ]
+      ]
+     }
+    ],
+    "boxes": [
+     ">",
+     "<"
+    ],
+    "pic": {
+     "make": [
+      [
+       "Make 3 rows of 3 counters.",
+       {
+        "k": "arr",
+        "r": 3,
+        "c": 3
+       }
+      ],
+      [
+       "Make a 2 by 2 by 2 cube with cubes.",
+       {
+        "k": "box",
+        "l": 2,
+        "w": 2,
+        "h": 2,
+        "cubes": true,
+        "labs": [
+         "2",
+         "2",
+         "2"
+        ]
+       }
+      ]
+     ],
+     "see": [
+      [
+       "Which has more: the square for 3² or the cube for 2³?",
+       [
+        {
+         "k": "arr",
+         "r": 3,
+         "c": 3,
+         "as": "sq"
+        },
+        {
+         "k": "box",
+         "l": 2,
+         "w": 2,
+         "h": 2,
+         "cubes": true
+        }
+       ]
+      ],
+      [
+       "Now look at the square for 4² and the cube for 3³.",
+       [
+        {
+         "k": "arr",
+         "r": 4,
+         "c": 4,
+         "as": "sq"
+        },
+        {
+         "k": "box",
+         "l": 3,
+         "w": 3,
+         "h": 3,
+         "cubes": true
+        }
+       ]
+      ]
+     ]
+    }
+   },
+   "show": [
+    ">",
+    "<"
+   ],
+   "materials": "16 counters, 27 cubes"
+  },
+  "exit-1": {
+   "like": "exit-0",
+   "item": "dict(wide=True, prompt=\"Write with a small ² or ³.\", work=AN(big(\"9 × 9 × 9 = {B}\") + big(\"12 × 12 = {B}\"), \"9³\", \"12²\"), a=\"9³ and 12²\")",
+   "g": {
+    "intro": "In this problem we write with a small ² or ³.",
+    "teach": "Count how many times the number is multiplied. 3 nines: 9³. 2 twelves: 12².",
+    "how": [
+     "Count the nines: 3. Write 9³.",
+     "Count the twelves: 2. Write 12²."
+    ],
+    "say": "I *count* the same numbers. / 3 nines: [9³]. | 2 twelves: [12²].",
+    "tier": "Do 5 × 5 first: 2 fives, so 5².",
+    "watch": "Writing 9 × 3. Response: “How many nines do we multiply?”",
+    "concrete": [
+     "Write each number on a card: 9, 9, 9.",
+     "Count the cards: 3. Write the small 3.",
+     "Do the same with 12, 12."
+    ],
+    "visual": [
+     "Ring each nine: 3 rings, so 9³.",
+     "Ring each twelve: 2 rings, so 12²."
+    ],
+    "words": "How many times do we multiply the same number?",
+    "best": [
+     {
+      "k": "volume",
+      "l": 9,
+      "w": 9,
+      "h": 9,
+      "unit": "cubes",
+      "layers": true
+     },
+     {
+      "k": "array",
+      "rows": 12,
+      "cols": 12,
+      "showTotal": true
+     },
+     {
+      "k": "multchart",
+      "col": 12
+     }
+    ]
+   },
+   "g3": {
+    "ask": "How many nines do we multiply?",
+    "right": "1: 64 and 216 · 2: 9³ and 12²",
+    "mistake": "Writes 16 for 8²: does 8 × 2."
+   },
+   "steps": {
+    "goal": "We write 9 × 9 × 9 and 12 × 12 with a small number.",
+    "steps": [
+     "Count the nines in 9 × 9 × 9: 3.",
+     "Write 9 with a small 3: 9³.",
+     "Count the twelves in 12 × 12: 2.",
+     "So 9 × 9 × 9 = 9³ and 12 × 12 = 12²."
+    ],
+    "why": "The small number tells how many times we multiply the same number.",
+    "say": [
+     "3 nines: 9 cubed.",
+     "2 twelves: 12 squared."
+    ],
+    "answer": "9 × 9 × 9 = 9³ and 12 × 12 = 12².",
+    "keep": [
+     {
+      "k": "cards",
+      "items": [
+       "9",
+       "9",
+       "9"
+      ]
+     },
+     {
+      "k": "gk",
+      "p": [
+       [
+        "eq",
+        "9 × 9 × 9 = {b:9³}",
+        40
+       ]
+      ]
+     },
+     {
+      "k": "cards",
+      "items": [
+       "12",
+       "12"
+      ]
+     },
+     {
+      "k": "gk",
+      "p": [
+       [
+        "eq",
+        "9 × 9 × 9 = {b:9³}",
+        40
+       ],
+       [
+        "eq",
+        "12 × 12 = {b:12²}",
+        40
+       ]
+      ]
+     }
+    ],
+    "boxes": [
+     "9³",
+     "12²"
+    ]
+   },
+   "show": [
+    "9³",
+    "12²"
+   ],
+   "line": "9³ and 12²: writes with ² and ³.",
+   "materials": "5 number cards"
+  }
+ }
+}

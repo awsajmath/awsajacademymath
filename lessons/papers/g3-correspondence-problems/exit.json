@@ -43,23 +43,24 @@
   {
    "id": "G3_Correspondence_problems-exit-2",
    "n": 2,
-   "prompt": "Aisha: 3 bands, 5 clips. Kim: 2 bands, 6 clips. Who has more combinations?",
+   "prompt": "Write the missing meals. How many?",
    "kind": "text",
-   "answer_line": "Aisha: 3 × 5 Kim: 2 × 6",
-   "read_aloud": "Say: \"Aisha: 3 bands, 5 clips. Kim: 2 bands, 6 clips. Who has more combinations?\"",
+   "answer_line": "⟦6⟧ meals in all",
+   "read_aloud": "Say: \"Write the missing meals. How many?\" Point to the picture.",
    "ccss": "3.OA.A.3, 3.OA.D.8",
    "source_lesson": {
     "title": "Correspondence problems",
     "url": "lessons/g3-correspondence-problems/",
     "problem": "Exit 2"
    },
-   "answer": "Aisha (3 × 5 = 15; 2 × 6 = 12)",
-   "answer_full": "Aisha (3 × 5 = 15; 2 × 6 = 12)",
-   "work": "<p class=\"choices\"><span class=\"ch\">Aisha: 3 × 5</span><span class=\"ch\">Kim: 2 × 6</span></p>",
+   "answer": "rice + egg, corn + fish, corn + beef. 6 meals",
+   "answer_full": "rice + egg, corn + fish, corn + beef. 6 meals",
+   "svg": "<svg data-write=\"1\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 486 170\" width=\"486\" height=\"170\"><rect x=\"4\" y=\"4\" width=\"76\" height=\"54\" fill=\"#eee\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"42.0\" y=\"37.0\" font-family=\"Andika, sans-serif\" font-size=\"15\" text-anchor=\"middle\"></text><rect x=\"80\" y=\"4\" width=\"134\" height=\"54\" fill=\"#cfe3f7\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"147.0\" y=\"38.0\" font-family=\"Andika, sans-serif\" font-size=\"25\" font-weight=\"700\" text-anchor=\"middle\">fish</text><rect x=\"214\" y=\"4\" width=\"134\" height=\"54\" fill=\"#cfe3f7\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"281.0\" y=\"38.0\" font-family=\"Andika, sans-serif\" font-size=\"25\" font-weight=\"700\" text-anchor=\"middle\">egg</text><rect x=\"348\" y=\"4\" width=\"134\" height=\"54\" fill=\"#cfe3f7\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"415.0\" y=\"38.0\" font-family=\"Andika, sans-serif\" font-size=\"25\" font-weight=\"700\" text-anchor=\"middle\">beef</text><rect x=\"4\" y=\"58\" width=\"76\" height=\"54\" fill=\"#fdeebd\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"42.0\" y=\"92.0\" font-family=\"Andika, sans-serif\" font-size=\"25\" font-weight=\"700\" text-anchor=\"middle\">rice</text><rect x=\"80\" y=\"58\" width=\"134\" height=\"54\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"147.0\" y=\"91.0\" font-family=\"Andika, sans-serif\" font-size=\"22\" text-anchor=\"middle\">rice + fish</text><rect x=\"214\" y=\"58\" width=\"134\" height=\"54\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"348\" y=\"58\" width=\"134\" height=\"54\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"415.0\" y=\"91.0\" font-family=\"Andika, sans-serif\" font-size=\"22\" text-anchor=\"middle\">rice + beef</text><rect x=\"4\" y=\"112\" width=\"76\" height=\"54\" fill=\"#fdeebd\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"42.0\" y=\"146.0\" font-family=\"Andika, sans-serif\" font-size=\"25\" font-weight=\"700\" text-anchor=\"middle\">corn</text><rect x=\"80\" y=\"112\" width=\"134\" height=\"54\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"214\" y=\"112\" width=\"134\" height=\"54\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"281.0\" y=\"145.0\" font-family=\"Andika, sans-serif\" font-size=\"22\" text-anchor=\"middle\">corn + egg</text><rect x=\"348\" y=\"112\" width=\"134\" height=\"54\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"/></svg>",
+   "work": "<p class=\"frame\"><span class=\"box\" data-an=\"6\"></span> meals in all</p>",
    "teacher": {
-    "introduce": "In this problem we compare Aisha and Kim.",
-    "ell": "Read the prompt aloud.",
-    "tier2": "Allow the multiplication chart."
+    "introduce": "In this problem we finish a table of meals.",
+    "ell": "Students say: “One from the side, / one from the top: / 1 *combination*. | rice + [egg]. / corn + [fish]. / corn + [beef]. / [6] meals.”",
+    "tier2": "Point to the row word and the column word. Student says the pair, then writes it."
    }
   }
  ]

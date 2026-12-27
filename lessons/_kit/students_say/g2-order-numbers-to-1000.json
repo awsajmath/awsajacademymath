@@ -30,6 +30,7 @@
   "739d317144": "Most to least. / I compare the *hundreds*, / then the tens. | [520], [250], [205] riyals.",
   "061519bfbf": "Same hundreds: / I compare the *tens*. / 1 ten is less than 3 tens. | 341, [413], [431].",
   "9a67a30b60": "Look at the hundreds first. | [258] , [528] , [852]",
-  "1be1a24c81": "Both numbers are between 405 and 429. | 405 , [412] , [420] , 429"
+  "1be1a24c81": "Both numbers are between 405 and 429. | 405 , [412] , [420] , 429",
+  "e35e4fc69d": "I compare the *hundreds*, / then the *tens*. | Smallest first: / [405], [412], [718]. | Greatest first: / [718], [412], [405]."
  }
 }

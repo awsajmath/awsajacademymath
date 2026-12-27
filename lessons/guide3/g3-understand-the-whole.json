@@ -166,10 +166,10 @@
   {
    "n": 19,
    "say": "Do the exit ticket on your own.",
-   "ask": "What is each part worth?",
+   "ask": "How many equal parts make 1 whole? How many are white?",
    "look_for": {
-    "right": "1 fifth",
-    "mistake": "Writes 5: gives the number of parts."
+    "right": "9 equal parts; shade 7/9 more",
+    "mistake": "Writes 2/9: gives the part that is shaded."
    }
   },
   {

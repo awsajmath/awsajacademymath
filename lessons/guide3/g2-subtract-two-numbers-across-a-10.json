@@ -157,10 +157,10 @@
   {
    "n": 18,
    "say": "Work alone, then check how you feel.",
-   "ask": "What is 62 − 18?",
+   "ask": "What is 462 − 218?",
    "look_for": {
-    "right": "5 tens 12 ones · 12 − 8 = 4 · 5 − 1 = 4 · 44",
-    "mistake": "Writing 56: doing 8 − 2."
+    "right": "5 tens 12 ones · 12 − 8 = 4 · 5 − 1 = 4 · 4 − 2 = 2 · 244",
+    "mistake": "Writes 256: does 8 − 2, no exchange."
    }
   },
   {

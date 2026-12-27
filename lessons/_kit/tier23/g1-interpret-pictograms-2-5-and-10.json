@@ -28,6 +28,8 @@
   "a4ca46aa74": "Smaller: 5 − 4 first (1 jump). Then 7 − 4: 3 jumps.",
   "fa4b13ba8b": "Smaller: cover all but 2 triangles (5, 10). Then uncover and count on in 5s.",
   "aaf738debc": "Show 2 answers: 1 that works and 1 that does not. Ask, which one works? Then find 1 more.",
-  "bba56d78b3": "Show 2 answers: 1 that works and 1 that does not. Ask, which one works? Then find 1 more."
+  "bba56d78b3": "Show 2 answers: 1 that works and 1 that does not. Ask, which one works? Then find 1 more.",
+  "a89d4ab98f": "Fewer: read the apple row only. Count 10, 20, 30, then 5 more.",
+  "0685fa3aba": "First task: count the juice row in 10s to 40."
  }
 }

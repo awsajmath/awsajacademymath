@@ -284,22 +284,22 @@
   "seePics": [-1, -1, -1, -1, -1, {"k": "angle", "angles": [{"parts": [[85, "?"]], "t": "smaller"}, {"parts": [[90, "90°"]], "t": "square corner"}]}, {"k": "angle", "parts": [[85, "?"]], "from": 0, "prot": true}]
  },
  "exit-1": {
-  "goal": "We find: the size of the angle in degrees.",
+  "asks": {"n": 4, "1": "Can an angle bigger than 90° be 30°?"},
+  "goal": "We decide: is the angle 30°?",
   "steps": [
-   "Put the middle of the protractor on the vertex. Lay its 0 line along one arm.",
-   "Find the 0 on the right. Use the scale that starts at that 0.",
-   "Count up in 10s along that scale to the other arm.",
-   "Check: the angle is bigger than a square corner: obtuse. The number is more than 90.",
-   "So the angle is 120°."
+   "The angle is bigger than a right angle. It is more than 90°.",
+   "30° is less than 90°. It cannot be 30°.",
+   "Start at the 0 on the right arm. Use the blue numbers.",
+   "So the angle is 150°. Circle No. Amna read the other numbers."
   ],
-  "why": "We read the scale that starts at the 0 on the arm. Obtuse tells us we used the right scale.",
+  "why": "A protractor has 2 rows of numbers. Use the row that starts with 0 on the arm.",
   "say": [
-   "I start at the 0.",
-   "I count up in 10s.",
-   "It is obtuse: more than 90°.",
-   "The angle is 120°."
+   "The angle is obtuse.",
+   "It is more than 90 degrees.",
+   "It is 150 degrees, not 30."
   ],
-  "answer": "The angle is 120°."
+  "answer": "No. The angle is 150°. I know because it is obtuse. Amna read the wrong scale.",
+  "pic": {"fp": "1jbm2wu", "make": [["Make this angle with 2 pencils. The dot is the corner of the angle.", {"k": "angle", "parts": [[150, "", "o"]]}], ["Put a paper corner in the angle. Is the angle bigger or smaller than the paper corner?", {"k": "own", "marks": [["path", "M224,224 L224,154 L294,154 L294,224 Z", "g"]]}], ["Put the protractor on the angle: the middle on the red dot, the line on the right arm.", {"k": "own", "marks": [["ring", 206, 206, 36, 28]]}], ["Find the blue 0 on the right arm. Count from this 0 in 10s. Stop at the other arm.", {"k": "own", "marks": [["ring", 355, 206, 24, 15], ["path", "M335.9,220.1 L334.9,208.3 L332.6,196.6 L329.1,185.2 L324.4,174.3 L318.5,164.0 L311.7,154.3 L303.8,145.4 L295.0,137.4 L285.4,130.3 L275.1,124.4 L264.3,119.5 L253.0,115.8 L241.4,113.4 L229.5,112.1 L217.7,112.2 L205.8,113.5 L194.2,116.0 L183.0,119.8 L172.1,124.7 L161.9,130.8 L152.4,137.9 L143.7,146.0 L135.8,154.9 L129.0,164.6", "r"]]}]], "see": [["Read what Amna says. Look at the angle and the protractor.", {"k": "own", "marks": []}], ["Put a paper corner in the angle. Is the angle smaller or bigger than 90°?", {"k": "own", "marks": [["path", "M224,224 L224,154 L294,154 L294,224 Z", "g"], ["t", 272, 171, "90°", "g", 19]]}], ["It is bigger than 90°. It is obtuse. Can it be 30°?", {"k": "own", "marks": [["path", "M224,224 L224,154 L294,154 L294,224 Z", "g"], ["t", 272, 171, "90°", "g", 19], ["path", "M308.0,224.0 L307.5,215.2 L306.2,206.5 L303.9,198.0 L300.7,189.8 L296.7,182.0 L292.0,174.6 L286.4,167.8 L280.2,161.6 L273.4,156.0 L266.0,151.3 L258.2,147.3 L250.0,144.1 L241.5,141.8 L232.8,140.5 L224.0,140.0 L215.2,140.5 L206.5,141.8 L198.0,144.1 L189.8,147.3 L182.0,151.3 L174.6,156.0 L167.8,161.6 L161.6,167.8 L156.0,174.6 L151.3,182.0", "r"]]}], ["Look at the right arm. Find the 0 on this arm. It is a small blue number.", {"k": "own", "marks": [["ring", 355, 206, 24, 15]]}], ["Start at the blue 0. Count on the blue numbers: 10, 20, 30, ... Stop at the other arm.", {"k": "own", "marks": [["ring", 355, 206, 24, 15], ["path", "M335.9,220.1 L334.9,208.3 L332.6,196.6 L329.1,185.2 L324.4,174.3 L318.5,164.0 L311.7,154.3 L303.8,145.4 L295.0,137.4 L285.4,130.3 L275.1,124.4 L264.3,119.5 L253.0,115.8 L241.4,113.4 L229.5,112.1 L217.7,112.2 L205.8,113.5 L194.2,116.0 L183.0,119.8 L172.1,124.7 L161.9,130.8 L152.4,137.9 L143.7,146.0 L135.8,154.9 L129.0,164.6", "r"]]}], ["So find the number at the other arm. The arm covers it, so count on in 10s. Circle Yes or No.", [{"k": "own", "marks": [["ring", 355, 206, 24, 15], ["path", "M335.9,220.1 L334.9,208.3 L332.6,196.6 L329.1,185.2 L324.4,174.3 L318.5,164.0 L311.7,154.3 L303.8,145.4 L295.0,137.4 L285.4,130.3 L275.1,124.4 L264.3,119.5 L253.0,115.8 L241.4,113.4 L229.5,112.1 L217.7,112.2 L205.8,113.5 L194.2,116.0 L183.0,119.8 L172.1,124.7 L161.9,130.8 L152.4,137.9 L143.7,146.0 L135.8,154.9 L129.0,164.6", "r"]]}, {"k": "cards", "items": ["Yes", "No"]}]]]}
  },
  "youdo-2": {
   "asks": {"n": 3, "1": "Is the angle bigger or smaller than the paper corner?"},
@@ -389,38 +389,22 @@
   }
  },
  "ido-2": {
-  "asks": {"n": 4, "1": "Can an angle bigger than 90° be 30°?"},
-  "goal": "We decide: is the angle 30°?",
+  "goal": "We find: the size of the angle in degrees.",
   "steps": [
-   "The angle is bigger than a right angle. It is more than 90°.",
-   "30° is less than 90°. It cannot be 30°.",
-   "Start at the 0 on the right arm. Use the blue numbers.",
-   "So the angle is 150°. Circle No. Amna read the other numbers."
+   "Put the middle of the protractor on the vertex. Lay its 0 line along one arm.",
+   "Find the 0 on the right. Use the scale that starts at that 0.",
+   "Count up in 10s along that scale to the other arm.",
+   "Check: the angle is bigger than a square corner: obtuse. The number is more than 90.",
+   "So the angle is 120°."
   ],
-  "why": "A protractor has 2 rows of numbers. Use the row that starts with 0 on the arm.",
+  "why": "We read the scale that starts at the 0 on the arm. Obtuse tells us we used the right scale.",
   "say": [
-   "The angle is obtuse.",
-   "It is more than 90 degrees.",
-   "It is 150 degrees, not 30."
+   "I start at the 0.",
+   "I count up in 10s.",
+   "It is obtuse: more than 90°.",
+   "The angle is 120°."
   ],
-  "answer": "No. The angle is 150°. I know because it is obtuse. Amna read the wrong scale.",
-  "pic": {
-   "fp": "1jbm2wu",
-   "make": [
-    ["Make this angle with 2 pencils. The dot is the corner of the angle.", {"k": "angle", "parts": [[150, "", "o"]]}],
-    ["Put a paper corner in the angle. Is the angle bigger or smaller than the paper corner?", {"k": "own", "marks": [["path", "M224,224 L224,154 L294,154 L294,224 Z", "g"]]}],
-    ["Put the protractor on the angle: the middle on the red dot, the line on the right arm.", {"k": "own", "marks": [["ring", 206, 206, 36, 28]]}],
-    ["Find the blue 0 on the right arm. Count from this 0 in 10s. Stop at the other arm.", {"k": "own", "marks": [["ring", 355, 206, 24, 15], ["path", "M335.9,220.1 L334.9,208.3 L332.6,196.6 L329.1,185.2 L324.4,174.3 L318.5,164.0 L311.7,154.3 L303.8,145.4 L295.0,137.4 L285.4,130.3 L275.1,124.4 L264.3,119.5 L253.0,115.8 L241.4,113.4 L229.5,112.1 L217.7,112.2 L205.8,113.5 L194.2,116.0 L183.0,119.8 L172.1,124.7 L161.9,130.8 L152.4,137.9 L143.7,146.0 L135.8,154.9 L129.0,164.6", "r"]]}]
-   ],
-   "see": [
-    ["Read what Amna says. Look at the angle and the protractor.", {"k": "own", "marks": []}],
-    ["Put a paper corner in the angle. Is the angle smaller or bigger than 90°?", {"k": "own", "marks": [["path", "M224,224 L224,154 L294,154 L294,224 Z", "g"], ["t", 272, 171, "90°", "g", 19]]}],
-    ["It is bigger than 90°. It is obtuse. Can it be 30°?", {"k": "own", "marks": [["path", "M224,224 L224,154 L294,154 L294,224 Z", "g"], ["t", 272, 171, "90°", "g", 19], ["path", "M308.0,224.0 L307.5,215.2 L306.2,206.5 L303.9,198.0 L300.7,189.8 L296.7,182.0 L292.0,174.6 L286.4,167.8 L280.2,161.6 L273.4,156.0 L266.0,151.3 L258.2,147.3 L250.0,144.1 L241.5,141.8 L232.8,140.5 L224.0,140.0 L215.2,140.5 L206.5,141.8 L198.0,144.1 L189.8,147.3 L182.0,151.3 L174.6,156.0 L167.8,161.6 L161.6,167.8 L156.0,174.6 L151.3,182.0", "r"]]}],
-    ["Look at the right arm. Find the 0 on this arm. It is a small blue number.", {"k": "own", "marks": [["ring", 355, 206, 24, 15]]}],
-    ["Start at the blue 0. Count on the blue numbers: 10, 20, 30, ... Stop at the other arm.", {"k": "own", "marks": [["ring", 355, 206, 24, 15], ["path", "M335.9,220.1 L334.9,208.3 L332.6,196.6 L329.1,185.2 L324.4,174.3 L318.5,164.0 L311.7,154.3 L303.8,145.4 L295.0,137.4 L285.4,130.3 L275.1,124.4 L264.3,119.5 L253.0,115.8 L241.4,113.4 L229.5,112.1 L217.7,112.2 L205.8,113.5 L194.2,116.0 L183.0,119.8 L172.1,124.7 L161.9,130.8 L152.4,137.9 L143.7,146.0 L135.8,154.9 L129.0,164.6", "r"]]}],
-    ["So find the number at the other arm. The arm covers it, so count on in 10s. Circle Yes or No.", [{"k": "own", "marks": [["ring", 355, 206, 24, 15], ["path", "M335.9,220.1 L334.9,208.3 L332.6,196.6 L329.1,185.2 L324.4,174.3 L318.5,164.0 L311.7,154.3 L303.8,145.4 L295.0,137.4 L285.4,130.3 L275.1,124.4 L264.3,119.5 L253.0,115.8 L241.4,113.4 L229.5,112.1 L217.7,112.2 L205.8,113.5 L194.2,116.0 L183.0,119.8 L172.1,124.7 L161.9,130.8 L152.4,137.9 L143.7,146.0 L135.8,154.9 L129.0,164.6", "r"]]}, {"k": "cards", "items": ["Yes", "No"]}]]
-   ]
-  }
+  "answer": "The angle is 120°."
  },
  "wedo-2": {
   "asks": {"n": 4, "1": "Is our angle wider or narrower than a right angle?"},

@@ -118,16 +118,19 @@
   "answer": "The time is 6:10 a.m."
  },
  "ido-1": {
-  "asks": {"n": 5, "1": "The short hand is not at the next number. What is the hour?"},
-  "goal": "We find: the digital time.",
+  "asks": {"n": 4, "1": "Which hour has the short hand gone past?"},
+  "boxes": [
+   "7:55",
+   "p.m."
+  ],
+  "goal": "We find: the digital time, and a.m. or p.m.",
   "steps": [
    "Count in 5s from 12 to the long hand: 5, 10, 15, 20, 25, 30, 35, 40, 45, 50, 55.",
    "The short hand is nearly at 8, but not there yet. It has gone past 7. That is the hour.",
-   "Write the hour, then :, then the minutes. The minutes always have 2 digits.",
-   "It is in the evening, so write p.m.",
-   "So the time is 7:55 p.m."
+   "Write the hour, then :, then the minutes: 7:55.",
+   "So it is 7:55. Evening is after 12 noon: write p.m."
   ],
-  "why": "The long hand shows 55 minutes, and the short hand has gone past 7.",
+  "why": "The long hand shows 55 minutes, and the short hand has gone past 7. Evening is after noon.",
   "say": [
    "Count in 5s to the long hand.",
    "The short hand is past 7.",
@@ -259,24 +262,27 @@
   "answer": "9:15 p.m."
  },
  "exit-0": {
-  "asks": {"n": 5, "1": "Look at the short hand. What is the hour?"},
-  "goal": "We find: the digital time.",
-  "steps": [
-   "Count in 5s from 12 to the long hand: 5, 10, 15.",
-   "The short hand is between 5 and 6. It has gone past 5. That is the hour.",
-   "Write the hour, then :, then the minutes. The minutes always have 2 digits.",
-   "It is in the evening, so write p.m.",
-   "So the time is 5:15 p.m."
+  "asks": {"n": 4, "1": "Which hour has the short hand gone past?"},
+  "boxes": [
+   "9:35",
+   "a.m."
   ],
-  "why": "The long hand shows 15 minutes, and the short hand has gone past 5.",
+  "goal": "We find: the digital time, and a.m. or p.m.",
+  "steps": [
+   "Count in 5s from 12 to the long hand: 5, 10, 15, 20, 25, 30, 35.",
+   "The short hand is between 9 and 10. It has gone past 9. That is the hour.",
+   "Write the hour, then :, then the minutes: 9:35.",
+   "So it is 9:35. Morning is before 12 noon: write a.m."
+  ],
+  "why": "The long hand shows 35 minutes, and the short hand has gone past 9. Morning is before noon.",
   "say": [
    "Count in 5s to the long hand.",
-   "The short hand is past 5.",
-   "It is 5:15 p.m."
+   "The short hand is past 9.",
+   "It is 9:35 a.m."
   ],
-  "answer": "The time is 5:15 p.m.",
-  "note": "Exit key is empty on the card; the time 5:15 is read from the card’s clock.",
-  "keep": [{"k": "own", "crop": [-22, -16, 244, 232], "marks": [["t", 153.5, 7.3, "5", "o", 24], ["t", 192.7, 46.5, "10", "o", 24], ["t", 207.0, 100.0, "15", "o", 24]]}, {"k": "own", "crop": [-22, -16, 244, 232], "marks": [["ring", 121, 145, 24, 24], ["ring", 88, 154, 24, 24]]}, [{"k": "own", "crop": [-22, -16, 244, 232], "h": 230, "marks": [["t", 153.5, 7.3, "5", "o", 24], ["t", 192.7, 46.5, "10", "o", 24], ["t", 207.0, 100.0, "15", "o", 24]]}, {"k": "gk", "p": [["dig", "5:15"]]}], [{"k": "own", "crop": [-22, -16, 244, 232], "h": 230}, {"k": "eq", "rows": ["evening → p.m."]}], [{"k": "own", "crop": [-22, -16, 244, 232], "h": 230, "marks": [["t", 153.5, 7.3, "5", "o", 24], ["t", 192.7, 46.5, "10", "o", 24], ["t", 207.0, 100.0, "15", "o", 24]]}, {"k": "eq", "rows": ["5:15 p.m."]}]]
+  "answer": "The time is 9:35 a.m.",
+  "pic": {"first": true, "see": []},
+  "keep": [{"k": "own", "marks": [["t", 153.5, 7.3, "5", "o", 24], ["t", 192.7, 46.5, "10", "o", 24], ["t", 207.0, 100.0, "15", "o", 24], ["t", 192.7, 153.5, "20", "o", 24], ["t", 153.5, 192.7, "25", "o", 24], ["t", 100.0, 207.0, "30", "o", 24], ["t", 46.5, 192.7, "35", "o", 24]], "crop": [-22, -16, 244, 232]}, {"k": "own", "marks": [["ring", 22.0, 88.0, 24, 24], ["ring", 30.8, 55.0, 24, 24]], "crop": [-22, -16, 244, 232]}, [{"k": "own", "marks": [["t", 153.5, 7.3, "5", "o", 24], ["t", 192.7, 46.5, "10", "o", 24], ["t", 207.0, 100.0, "15", "o", 24], ["t", 192.7, 153.5, "20", "o", 24], ["t", 153.5, 192.7, "25", "o", 24], ["t", 100.0, 207.0, "30", "o", 24], ["t", 46.5, 192.7, "35", "o", 24]], "crop": [-22, -16, 244, 232], "h": 230}, {"k": "gk", "p": [["dig", "9:35"]]}], [{"k": "own", "crop": [-22, -16, 244, 232], "h": 230}, {"k": "gk", "p": [["eq", "9:35 a.m.", 44]]}]]
  },
  "youdo-5": {
   "asks": {"n": 5, "1": "It is just after midnight. What is the hour?"},

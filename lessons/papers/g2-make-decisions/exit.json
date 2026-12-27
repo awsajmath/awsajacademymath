@@ -21,24 +21,24 @@
   {
    "id": "G2_Make_decisions-exit-1",
    "n": 1,
-   "prompt": "A machine packs 46 boxes, then 37 more. Complete the bar. Then complete the number sentence.",
+   "prompt": "Noor has 73 riyals. Noor spends 49 riyals. How much is left? Show a quick way.",
    "kind": "text",
-   "answer_line": "I need to add / subtract\n___ ___ ___ = ___",
-   "read_aloud": "Say: \"A machine packs 46 boxes, then 37 more. Complete the bar. Then complete the number sentence.\" Point to the picture.",
+   "answer_line": "73 ___ 49 = ⟦24⟧",
+   "read_aloud": "Say: \"Noor has 73 riyals. Noor spends 49 riyals. How much is left? Show a quick way.\" Point to the picture.",
    "ccss": "2.NBT.B.5, 2.NBT.B.7",
    "source_lesson": {
     "title": "Make decisions",
     "url": "lessons/g2-make-decisions/",
     "problem": "Exit 1"
    },
-   "answer": "Bar: whole ?, parts 46 and 37. Add: 46 + 37 = 83",
-   "answer_full": "Bar: whole ?, parts 46 and 37. Add: 46 + 37 = 83",
-   "svg": "<svg data-write=\"1\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 308 100\" width=\"308\" height=\"100\"><rect x=\"4.0\" y=\"4\" width=\"300.0\" height=\"46\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.4\"/><rect x=\"4.0\" y=\"50\" width=\"150.0\" height=\"46\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.4\"/><rect x=\"154.0\" y=\"50\" width=\"150.0\" height=\"46\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.4\"/></svg>",
-   "work": "<div class=\"vis\"></div><p class=\"frame\">I need to <span style=\"display:inline-block;border:1.5px solid #8a939d;border-radius:3mm;padding:0 2.6mm;margin:0 0.8mm;line-height:1.5;font-weight:700\">add</span> / <span style=\"display:inline-block;border:1.5px solid #8a939d;border-radius:3mm;padding:0 2.6mm;margin:0 0.8mm;line-height:1.5;font-weight:700\">subtract</span></p><p class=\"frame\"><span class=\"box\"></span> <span class=\"box sm\"></span> <span class=\"box\"></span> = <span class=\"box\"></span></p>",
+   "answer": "Subtract. A quick way: 73 − 50 = 23, + 1 = 24. 24 riyals",
+   "answer_full": "Subtract. A quick way: 73 − 50 = 23, + 1 = 24. 24 riyals",
+   "svg": "<svg data-write=\"1\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 378 76\" width=\"378\" height=\"76\"><rect x=\"4\" y=\"20\" width=\"62\" height=\"50\" rx=\"8\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.2\"/><text x=\"35.0\" y=\"54.0\" font-family=\"Andika, sans-serif\" font-size=\"26\" text-anchor=\"middle\">73</text><line x1=\"72\" y1=\"45.0\" x2=\"142\" y2=\"45.0\" stroke=\"#1f8a8a\" stroke-width=\"3.5\"/><polygon points=\"140,37.0 154,45.0 140,53.0\" fill=\"#1f8a8a\"/><text x=\"112.0\" y=\"33.0\" font-family=\"Andika, sans-serif\" font-size=\"16\" font-weight=\"700\" fill=\"#1f8a8a\" text-anchor=\"middle\"></text><rect x=\"158\" y=\"20\" width=\"62\" height=\"50\" rx=\"8\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.2\"/><line x1=\"226\" y1=\"45.0\" x2=\"296\" y2=\"45.0\" stroke=\"#1f8a8a\" stroke-width=\"3.5\"/><polygon points=\"294,37.0 308,45.0 294,53.0\" fill=\"#1f8a8a\"/><text x=\"266.0\" y=\"33.0\" font-family=\"Andika, sans-serif\" font-size=\"16\" font-weight=\"700\" fill=\"#1f8a8a\" text-anchor=\"middle\"></text><rect x=\"312\" y=\"20\" width=\"62\" height=\"50\" rx=\"8\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.2\"/></svg>",
+   "work": "<p class=\"frame\">73 <span class=\"box\" data-an=\"−\"></span> 49 = <span class=\"box\" data-an=\"24\"></span></p>",
    "teacher": {
-    "introduce": "In this problem a machine packs boxes.",
-    "ell": "Read aloud. Point to the ? on the bar.",
-    "tier2": "Give the bar with the parts already labeled."
+    "introduce": "In this problem Noor spends money. We choose the sign and a quick way.",
+    "ell": "Students say: “73 is the *whole*. / I [subtract]. | 49 is close to 50. / 73 − 50 = [23]. / Put 1 back: [24].”",
+    "tier2": "Exit: no change to the task. Read it aloud; answer by pointing or saying."
    }
   },
   {

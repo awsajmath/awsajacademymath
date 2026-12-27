@@ -1,0 +1,330 @@
+{
+ "id": "G5_Line_graphs",
+ "module": "g5_line_graphs",
+ "gap": "The goal says draw a line graph from a table, but no I Do drew one and the Exit only read one point.",
+ "swap": [
+  [
+   "ido-1",
+   "wedo-3"
+  ]
+ ],
+ "new": {
+  "exit-0": {
+   "item": "dict(wide=True, prompt=\"1. Fill in the table.<br>2. Draw the last 2 points. Join them.\", svg=finish([\"1\", \"2\", \"3\", \"4\", \"5\"], [2, 3, 6, 7, 9], 10, 1, 2, \"Week\", \"Height (cm)\", \"Week\", \"Height (cm)\", 1, 84, 160), work=\"\", a=\"Week 2 is 3 cm. Points at (4, 7) and (5, 9), joined in order.\")",
+   "g": {
+    "intro": "In this problem we read a line graph and finish it.",
+    "teach": "Each row of the table is 1 point on the graph.",
+    "how": [
+     "Go up from Week 2 to the point. Go across: 3 cm. Write 3.",
+     "Draw Week 4 at 7 and Week 5 at 9.",
+     "Join the points in order with a ruler."
+    ],
+    "say": "Each row / is *1 point*. | Week 2 is [3] cm. / Week 4: I go up to [7]. / Week 5: I go up to [9].",
+    "tier": "Do 1 point only: find Week 4 at the bottom and go up to 7.",
+    "watch": "Writing 2 or 4 for Week 2. Response: “Is the point on the line for 2, or 1 more?”",
+    "concrete": [
+     "Put a ruler upright on Week 2. Slide a finger up to the point, then across: 3.",
+     "Put a counter at Week 4, 7 cm. Put a counter at Week 5, 9 cm.",
+     "Lay string from counter to counter in order."
+    ],
+    "visual": [
+     "Draw a dashed line up from Week 2 and across to 3.",
+     "Mark 7 above Week 4 and 9 above Week 5. Join with a ruler."
+    ],
+    "words": "Which week? Go up. How many centimeters? Go across.",
+    "best": [
+     {
+      "k": "coordgrid",
+      "xmax": 6,
+      "ymax": 10,
+      "points": [
+       [
+        1,
+        2,
+        ""
+       ],
+       [
+        2,
+        3,
+        ""
+       ],
+       [
+        3,
+        6,
+        ""
+       ],
+       [
+        4,
+        7,
+        ""
+       ],
+       [
+        5,
+        9,
+        ""
+       ]
+      ],
+      "plot": true
+     },
+     {
+      "k": "datatable",
+      "cols": [
+       "Week",
+       "Height (cm)"
+      ],
+      "data": [
+       [
+        1,
+        2
+       ],
+       [
+        2,
+        "?"
+       ],
+       [
+        3,
+        6
+       ],
+       [
+        4,
+        7
+       ],
+       [
+        5,
+        9
+       ]
+      ],
+      "answers": [
+       "3"
+      ]
+     },
+     {
+      "k": "linegraph",
+      "xs": [
+       "1",
+       "2",
+       "3",
+       "4",
+       "5"
+      ],
+      "ys": [
+       2,
+       3,
+       6,
+       7,
+       9
+      ],
+      "step": 2,
+      "xlabel": "Week",
+      "ylabel": "Height (cm)"
+     }
+    ]
+   },
+   "g3": {
+    "say": "Read 1 point. Then draw 2 points from the table.",
+    "ask": "How high is Week 2? Where does Week 4 go?",
+    "right": "Week 2: 3 cm. Points at (4, 7) and (5, 9), joined in order.",
+    "mistake": "Draws Week 4 at 8: uses only the numbers on the side, not the lines between."
+   },
+   "steps": {
+    "goal": "We find: the height in week 2, and the last 2 points.",
+    "steps": [
+     "Find Week 2 on the graph. Go up to the point, then across. It is 3 cm.",
+     "Write 3 in the table.",
+     "Week 4 is 7 cm. Go up from Week 4 to 7. Draw a point.",
+     "Week 5 is 9 cm. Go up from Week 5 to 9. Draw a point.",
+     "So join the last 2 points in order with a ruler."
+    ],
+    "why": "Each row of the table is 1 point on the graph.",
+    "say": [
+     "Week 2 is 3 cm.",
+     "Each row is 1 point.",
+     "Join the points in order."
+    ],
+    "answer": "Week 2 is 3 cm. Points at (4, 7) and (5, 9), joined in order.",
+    "keep": [
+     {
+      "k": "own",
+      "marks": [
+       [
+        "line",
+        483,
+        264,
+        483,
+        189,
+        "o"
+       ],
+       [
+        "line",
+        483,
+        189,
+        354,
+        189,
+        "o"
+       ],
+       [
+        "dot",
+        483,
+        189,
+        "r"
+       ]
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "t",
+        168,
+        138,
+        "3",
+        "b",
+        28
+       ]
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "t",
+        168,
+        138,
+        "3",
+        "b",
+        28
+       ],
+       [
+        "line",
+        655,
+        264,
+        655,
+        89,
+        "o"
+       ],
+       [
+        "line",
+        655,
+        89,
+        354,
+        89,
+        "o"
+       ],
+       [
+        "dot",
+        655,
+        89,
+        "r"
+       ],
+       [
+        "ring",
+        6,
+        208,
+        240,
+        42
+       ]
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "t",
+        168,
+        138,
+        "3",
+        "b",
+        28
+       ],
+       [
+        "dot",
+        655,
+        89,
+        "r"
+       ],
+       [
+        "line",
+        741,
+        264,
+        741,
+        39,
+        "o"
+       ],
+       [
+        "line",
+        741,
+        39,
+        354,
+        39,
+        "o"
+       ],
+       [
+        "dot",
+        741,
+        39,
+        "r"
+       ],
+       [
+        "ring",
+        6,
+        254,
+        240,
+        42
+       ]
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "t",
+        168,
+        138,
+        "3",
+        "b",
+        28
+       ],
+       [
+        "dot",
+        655,
+        89,
+        "r"
+       ],
+       [
+        "dot",
+        741,
+        39,
+        "r"
+       ],
+       [
+        "line",
+        569,
+        114,
+        655,
+        89,
+        "r"
+       ],
+       [
+        "line",
+        655,
+        89,
+        741,
+        39,
+        "r"
+       ]
+      ]
+     }
+    ],
+    "pic": {
+     "first": true,
+     "see": []
+    }
+   },
+   "show": [
+    "3"
+   ],
+   "line": "Week 2 is 3 cm, points at (4, 7) and (5, 9). Shows: reads and draws a line graph.",
+   "materials": "1 ruler, 1 pencil"
+  }
+ }
+}

@@ -75,11 +75,11 @@
   },
   {
    "n": 9,
-   "say": "The smallest is furthest left.",
-   "ask": "Which is smallest, 64, 58 or 68?",
+   "say": "Same tens, so look at the ones.",
+   "ask": "Which is greatest, 68, 64 or 61?",
    "look_for": {
-    "right": "58, 64, 68",
-    "mistake": "Writes 64 first: copies the order in the question."
+    "right": "68, 64, 61",
+    "mistake": "Writes 61 first: writes smallest first, not greatest."
    }
   },
   {
@@ -147,11 +147,11 @@
   },
   {
    "n": 17,
-   "say": "Count the tens, then the ones.",
-   "ask": "Which group has the most tens?",
+   "say": "Read the order first: greatest comes first.",
+   "ask": "Which is the greatest?",
    "look_for": {
-    "right": "A = 36, B = 29, C = 43. 29, 36, 43",
-    "mistake": "Writes 36, 29, 43: orders by the ones digit."
+    "right": "50, 35, 15",
+    "mistake": "Writes 15 first, smallest first."
    }
   },
   {
@@ -168,7 +168,7 @@
    "say": "Mark your own work with a colored pen.",
    "ask": "Which is smallest, 36, 29 or 43?",
    "look_for": {
-    "right": "1: A = 22, B = 17, C = 26. 17, 22, 26 · 2: A = 36, B = 29, C = 43. 29, 36, 43 · 3: 61 < 64 < 68. Any 3 numbers from 61 to 69 in order.",
+    "right": "1: A = 22, B = 17, C = 26. 17, 22, 26 · 2: 50, 35, 15 · 3: 61 < 64 < 68. Any 3 numbers from 61 to 69 in order.",
     "mistake": "Writes 36 first, the first group."
    }
   },
@@ -201,11 +201,11 @@
   },
   {
    "n": 23,
-   "say": "Read the order first: greatest comes first.",
-   "ask": "Which is the greatest?",
+   "say": "Count the tens, then the ones.",
+   "ask": "Which group has the most tens?",
    "look_for": {
-    "right": "50, 35, 15",
-    "mistake": "Writes 15 first, smallest first."
+    "right": "A = 36, B = 29, C = 43. 29, 36, 43",
+    "mistake": "Writes 36, 29, 43: orders by the ones digit."
    }
   },
   {
@@ -219,11 +219,11 @@
   },
   {
    "n": 25,
-   "say": "Same tens, so look at the ones.",
-   "ask": "Which is greatest, 68, 64 or 61?",
+   "say": "The smallest is furthest left.",
+   "ask": "Which is smallest, 64, 58 or 68?",
    "look_for": {
-    "right": "68, 64, 61",
-    "mistake": "Writes 61 first: writes smallest first, not greatest."
+    "right": "58, 64, 68",
+    "mistake": "Writes 64 first: copies the order in the question."
    }
   },
   {

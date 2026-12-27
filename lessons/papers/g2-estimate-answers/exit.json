@@ -21,23 +21,23 @@
   {
    "id": "G2_Estimate_answers-exit-1",
    "n": 1,
-   "prompt": "Estimate 806 − 291.",
+   "prompt": "Estimate 806 − 291. Then work it out exactly.",
    "kind": "text",
-   "answer_line": "Estimate: ___ − ___ = ___",
-   "read_aloud": "Say: \"Estimate 806 − 291.\"",
+   "answer_line": "Estimate: ⟦800⟧ − ⟦300⟧ = ⟦500⟧\nExact: 806 − 291 = ⟦515⟧",
+   "read_aloud": "Say: \"Estimate 806 − 291. Then work it out exactly.\"",
    "ccss": "2.NBT.B.7, 3.NBT.A.1",
    "source_lesson": {
     "title": "Estimate answers",
     "url": "lessons/g2-estimate-answers/",
     "problem": "Exit 1"
    },
-   "answer": "800 − 300 = 500",
-   "answer_full": "800 − 300 = 500",
-   "work": "<p class=\"frame\">Estimate: <span class=\"box sm\"></span> − <span class=\"box sm\"></span> = <span class=\"box sm\"></span></p>",
+   "answer": "Estimate: 800 − 300 = 500 · Exact: 515, close to 500",
+   "answer_full": "Estimate: 800 − 300 = 500 · Exact: 515, close to 500",
+   "work": "<p class=\"frame\">Estimate: <span class=\"box sm\" data-an=\"800\"></span> − <span class=\"box sm\" data-an=\"300\"></span> = <span class=\"box sm\" data-an=\"500\"></span></p><p class=\"frame\">Exact: 806 − 291 = <span class=\"box\" data-an=\"515\"></span></p>",
    "teacher": {
-    "introduce": "In this problem we estimate 806 − 291.",
-    "ell": "Read the task aloud once.",
-    "tier2": "Number lines on the desk; no adult prompting."
+    "introduce": "In this problem we estimate 806 − 291. Then we find the exact answer.",
+    "ell": "Students say: “806 is *close to* [800]. / 291 is close to [300]. / 800 − 300 = [500]. | Exact: [515]. / 515 is close to 500.”",
+    "tier2": "Exit: no change to the task. Read it aloud; answer by pointing or saying."
    }
   },
   {

@@ -1,0 +1,301 @@
+{
+ "id": "K_Count_from_50_to_100",
+ "module": "k_count_from_50_to_100",
+ "gap": "The Exit counted only forward, and no I Do counted backward.",
+ "swap": [
+  [
+   "ido-2",
+   "wedo-4"
+  ]
+ ],
+ "new": {
+  "exit-0": {
+   "item": "dict(wide=True, prompt=\"Count forward and backward.\", svg=stack(trk([57, 58, None, None, None], **T), trk([88, 87, None, None, None], **T), gap=26, write=True), work=\"\", a=\"59, 60, 61. 86, 85, 84\")",
+   "g": {
+    "intro": "In this problem we count forward, then backward.",
+    "teach": "Forward is 1 more each time. Backward is 1 less each time.",
+    "how": [
+     "Read 57, 58. Go on: 59, 60, 61.",
+     "Read 88, 87. Go back: 86, 85, 84."
+    ],
+    "say": "*Forward*: 1 more. / 57, 58, [59], [60], [61]. | *Backward*: 1 less. / 88, 87, [86], [85], [84].",
+    "tier": "Count 7, 8, 9, 10. Then 10, 9, 8, 7.",
+    "watch": "Writing 88 after 87. Response: “88, 87. Do the numbers get bigger or smaller?”",
+    "concrete": [
+     "Build 58 with rods and cubes. Add 1 cube each time.",
+     "At 10 cubes, exchange them for a rod: 60.",
+     "Build 87. Take away 1 cube each time."
+    ],
+    "visual": [
+     "Point to the 2 numbers. Bigger or smaller?",
+     "Jump 1 box at a time.",
+     "Write the number in each box."
+    ],
+    "words": "Do the numbers go up or down?",
+    "best": [
+     {
+      "k": "numbertrack",
+      "from": 57,
+      "to": 61,
+      "hide": [
+       59,
+       60,
+       61
+      ],
+      "marker": 57
+     },
+     {
+      "k": "numberline",
+      "from": 84,
+      "to": 88,
+      "labels": "all",
+      "marks": [
+       {
+        "at": 84,
+        "show": "?",
+        "answer": 84
+       },
+       {
+        "at": 85,
+        "show": "?",
+        "answer": 85
+       },
+       {
+        "at": 86,
+        "show": "?",
+        "answer": 86
+       }
+      ]
+     },
+     {
+      "k": "numcards",
+      "from": 57,
+      "to": 61,
+      "hide": [
+       59,
+       60,
+       61
+      ]
+     }
+    ]
+   },
+   "g3": {
+    "say": "Show me what you learned today.",
+    "ask": "What numbers are missing?",
+    "right": "59, 60, 61 · 86, 85, 84",
+    "mistake": "Writes 88, 89, 90 after 87: counts forward again."
+   },
+   "steps": {
+    "goal": "We find: the missing numbers on the 2 tracks.",
+    "steps": [
+     "Read 57, 58. The numbers go up: 1 more.",
+     "Count forward: 59, then a new ten: 60. Then 61.",
+     "Read 88, 87. The numbers go down: 1 less.",
+     "Count backward: 86, 85, 84.",
+     "So write 59, 60, 61 and 86, 85, 84."
+    ],
+    "why": "Forward is 1 more. Backward is 1 less.",
+    "say": [
+     "Forward: 57, 58, 59, 60, 61.",
+     "Backward: 88, 87, 86, 85, 84."
+    ],
+    "answer": "59, 60, 61 and 86, 85, 84",
+    "keep": [
+     {
+      "k": "own",
+      "marks": [
+       [
+        "ring",
+        4,
+        4,
+        124,
+        56
+       ]
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "t",
+        159,
+        32,
+        "59",
+        "b",
+        27
+       ],
+       [
+        "t",
+        221,
+        32,
+        "60",
+        "b",
+        27
+       ],
+       [
+        "t",
+        283,
+        32,
+        "61",
+        "b",
+        27
+       ]
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "t",
+        159,
+        32,
+        "59",
+        "b",
+        27
+       ],
+       [
+        "t",
+        221,
+        32,
+        "60",
+        "b",
+        27
+       ],
+       [
+        "t",
+        283,
+        32,
+        "61",
+        "b",
+        27
+       ],
+       [
+        "ring",
+        4,
+        94,
+        124,
+        56
+       ]
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "t",
+        159,
+        32,
+        "59",
+        "b",
+        27
+       ],
+       [
+        "t",
+        221,
+        32,
+        "60",
+        "b",
+        27
+       ],
+       [
+        "t",
+        283,
+        32,
+        "61",
+        "b",
+        27
+       ],
+       [
+        "t",
+        159,
+        122,
+        "86",
+        "b",
+        27
+       ],
+       [
+        "t",
+        221,
+        122,
+        "85",
+        "b",
+        27
+       ],
+       [
+        "t",
+        283,
+        122,
+        "84",
+        "b",
+        27
+       ]
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "t",
+        159,
+        32,
+        "59",
+        "b",
+        27
+       ],
+       [
+        "t",
+        221,
+        32,
+        "60",
+        "b",
+        27
+       ],
+       [
+        "t",
+        283,
+        32,
+        "61",
+        "b",
+        27
+       ],
+       [
+        "t",
+        159,
+        122,
+        "86",
+        "b",
+        27
+       ],
+       [
+        "t",
+        221,
+        122,
+        "85",
+        "b",
+        27
+       ],
+       [
+        "t",
+        283,
+        122,
+        "84",
+        "b",
+        27
+       ]
+      ]
+     }
+    ]
+   },
+   "line": "Counts forward past 60 and counts backward from 88.",
+   "materials": "9 rods, 10 cubes",
+   "show": [
+    "59",
+    "60",
+    "61",
+    "86",
+    "85",
+    "84"
+   ]
+  }
+ }
+}

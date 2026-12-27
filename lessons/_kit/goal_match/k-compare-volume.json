@@ -1,0 +1,205 @@
+{
+ "id": "K_Compare_volume",
+ "module": "k_compare_volume",
+ "gap": "The Exit gave the answer in its words and only asked more. No I Do showed a wide glass and a thin glass.",
+ "swap": [
+  [
+   "ido-2",
+   "youdo-6"
+  ],
+  [
+   "youdo-2",
+   "youdo-4"
+  ]
+ ],
+ "new": {
+  "exit-0": {
+   "item": "dict(wide=True, prompt=\"A or B: circle more water. C or D: circle less water.\", svg=__import__(\"svg\").side_by_side(glasses_ab([0.45, 0.9], s=0.9, gap=30), __import__(\"svg\").side_by_side(*[__import__(\"defs._yb52\", fromlist=[\"lab_glass\"]).lab_glass(l, w, \"glass\", 0.9, 30) for l, w in ((0.3, \"C\"), (0.65, \"D\"))], gap=30), gap=90), work=\"\", a=\"More: B. Less: C.\")",
+   "g": {
+    "intro": "In this problem we find more water. Then we find less water.",
+    "teach": "The glasses are the same. Higher water is more. Lower water is less.",
+    "how": [
+     "Look at A and B. B is higher.",
+     "B has more. Circle B.",
+     "Look at C and D. C is lower.",
+     "C has less. Circle C."
+    ],
+    "say": "*Higher* water is more. / Circle [B]. | *Lower* water is less. / Circle [C].",
+    "tier": "First task: look at A and B only.",
+    "watch": "Circling D for less. Response: “Less water: is it higher or lower?”",
+    "concrete": [
+     "Pour water in 2 same clear cups.",
+     "Make 1 high and 1 low.",
+     "Point to more. Point to less."
+    ],
+    "visual": [
+     "Draw 2 same glasses.",
+     "Draw a high line and a low line.",
+     "Write more and less."
+    ],
+    "words": "Which water is higher? Which water is lower?",
+    "best": [
+     {
+      "k": "jug",
+      "scale": false,
+      "jugs": [
+       0.45,
+       0.9
+      ]
+     },
+     {
+      "k": "jug",
+      "scale": false,
+      "jugs": [
+       0.3,
+       0.65
+      ]
+     },
+     {
+      "k": "pour",
+      "containers": [
+       "glass",
+       "glass"
+      ],
+      "levels": [
+       0.45,
+       0.9
+      ],
+      "mode": "pour"
+     }
+    ]
+   },
+   "g3": {
+    "say": "Show me what you learned today.",
+    "ask": "Which has more: A or B? Which has less: C or D?",
+    "right": "B has more. C has less.",
+    "mistake": "Circles D: finds more again, not less."
+   },
+   "steps": {
+    "goal": "We find: more water in A or B, less water in C or D.",
+    "steps": [
+     "Look at A and B. The water in B is higher.",
+     "Higher is more. Circle B.",
+     "Look at C and D. The water in C is lower.",
+     "So C has less. Circle C."
+    ],
+    "why": "In the same glasses, higher water is more and lower water is less.",
+    "say": [
+     "B is higher. B has more.",
+     "C is lower. C has less."
+    ],
+    "answer": "B has more water. C has less water.",
+    "pic": {
+     "first": true,
+     "see": []
+    },
+    "keep": [
+     {
+      "k": "own",
+      "marks": [
+       [
+        "line",
+        0,
+        84,
+        240,
+        84,
+        "r"
+       ],
+       [
+        "line",
+        0,
+        29,
+        240,
+        29,
+        "b"
+       ]
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "ring",
+        136,
+        0,
+        104,
+        186,
+        "b"
+       ]
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "ring",
+        136,
+        0,
+        104,
+        186,
+        "b"
+       ],
+       [
+        "line",
+        326,
+        100,
+        572,
+        100,
+        "r"
+       ],
+       [
+        "line",
+        326,
+        58,
+        572,
+        58,
+        "b"
+       ]
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "ring",
+        136,
+        0,
+        104,
+        186,
+        "b"
+       ],
+       [
+        "ring",
+        331,
+        0,
+        104,
+        186,
+        "b"
+       ]
+      ]
+     }
+    ]
+   },
+   "line": "Circles more water (B) and less water (C).",
+   "materials": "2 same clear cups, water",
+   "draw": [
+    [
+     "ring",
+     136,
+     0,
+     104,
+     186,
+     "r"
+    ],
+    [
+     "ring",
+     331,
+     0,
+     104,
+     186,
+     "r"
+    ]
+   ]
+  }
+ }
+}

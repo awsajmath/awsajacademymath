@@ -84,11 +84,11 @@
   },
   {
    "n": 10,
-   "say": "I split every fourth into 3, not only the shaded one.",
-   "ask": "How many parts are there in all?",
+   "say": "I can choose the split. I split every part in the same way.",
+   "ask": "How else can we split each fourth?",
    "look_for": {
-    "right": "3/12",
-    "mistake": "Splits only the shaded fourth and writes 3/6."
+    "right": "For example 2/8 and 3/12",
+    "mistake": "Writes 2/5: adds 1 to the top and the bottom."
    }
   },
   {
@@ -175,10 +175,10 @@
   {
    "n": 20,
    "say": "Do the exit ticket on your own.",
-   "ask": "How many ninths are shaded?",
+   "ask": "How did you split each sixth?",
    "look_for": {
-    "right": "1: 2/3 = 6/9 · 2: 2/3 or 8/12",
-    "mistake": "Writes 5/7 for box 2: adds 1 to the top and bottom."
+    "right": "1: 2/3 = 6/9 · 2: any 2 of 2/3, 8/12, 12/18",
+    "mistake": "Writes 5/7 for 2: adds 1 to the top and the bottom."
    }
   },
   {

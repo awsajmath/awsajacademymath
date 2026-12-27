@@ -75,11 +75,11 @@
   },
   {
    "n": 9,
-   "say": "Each foot is 12 inches.",
-   "ask": "What is 10 × 12?",
+   "say": "Change the feet to inches, then add the inches.",
+   "ask": "How many inches tall is Omar?",
    "look_for": {
-    "right": "120",
-    "mistake": "Writing 22 by adding."
+    "right": "60; 68",
+    "mistake": "Writing 58 by using 10 inches in a foot."
    }
   },
   {
@@ -102,11 +102,11 @@
   },
   {
    "n": 12,
-   "say": "Change the feet to inches, then add the inches.",
-   "ask": "How many inches tall is Omar?",
+   "say": "Each foot is 12 inches.",
+   "ask": "What is 10 × 12?",
    "look_for": {
-    "right": "60; 68",
-    "mistake": "Writing 58 by using 10 inches in a foot."
+    "right": "120",
+    "mistake": "Writing 22 by adding."
    }
   },
   {

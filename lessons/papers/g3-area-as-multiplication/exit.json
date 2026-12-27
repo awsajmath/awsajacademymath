@@ -45,23 +45,24 @@
   {
    "id": "G3_Area_as_multiplication-exit-2",
    "n": 2,
-   "prompt": "A rug is 9 feet wide and 8 feet long. Find its area.",
+   "prompt": "A room is 6 m by 8 m. Find the area.",
    "kind": "text",
-   "answer_line": "Area = ___ square feet",
-   "read_aloud": "Say: \"A rug is 9 feet wide and 8 feet long. Find its area.\"",
+   "answer_line": "Area = ⟦48⟧ square m",
+   "read_aloud": "Say: \"A room is 6 m by 8 m. Find the area.\" Point to the picture.",
    "ccss": "3.MD.C.7, 3.MD.C.7.A, 3.MD.C.7.B",
    "source_lesson": {
     "title": "Area as multiplication",
     "url": "lessons/g3-area-as-multiplication/",
     "problem": "Exit 2"
    },
-   "answer": "9 × 8 = 72 square feet",
-   "answer_full": "9 × 8 = 72 square feet",
-   "work": "<p class=\"frame\">Area = <span class=\"box\"></span> square feet</p>",
+   "answer": "6 × 8 = 48 square m",
+   "answer_full": "6 × 8 = 48 square m",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 236\" width=\"320\" height=\"236\"><rect x=\"70\" y=\"46\" width=\"30\" height=\"30\" fill=\"white\"/><rect x=\"100\" y=\"46\" width=\"30\" height=\"30\" fill=\"white\"/><rect x=\"130\" y=\"46\" width=\"30\" height=\"30\" fill=\"white\"/><rect x=\"160\" y=\"46\" width=\"30\" height=\"30\" fill=\"white\"/><rect x=\"190\" y=\"46\" width=\"30\" height=\"30\" fill=\"white\"/><rect x=\"220\" y=\"46\" width=\"30\" height=\"30\" fill=\"white\"/><rect x=\"250\" y=\"46\" width=\"30\" height=\"30\" fill=\"white\"/><rect x=\"280\" y=\"46\" width=\"30\" height=\"30\" fill=\"white\"/><rect x=\"70\" y=\"76\" width=\"30\" height=\"30\" fill=\"white\"/><rect x=\"100\" y=\"76\" width=\"30\" height=\"30\" fill=\"white\"/><rect x=\"130\" y=\"76\" width=\"30\" height=\"30\" fill=\"white\"/><rect x=\"160\" y=\"76\" width=\"30\" height=\"30\" fill=\"white\"/><rect x=\"190\" y=\"76\" width=\"30\" height=\"30\" fill=\"white\"/><rect x=\"220\" y=\"76\" width=\"30\" height=\"30\" fill=\"white\"/><rect x=\"250\" y=\"76\" width=\"30\" height=\"30\" fill=\"white\"/><rect x=\"280\" y=\"76\" width=\"30\" height=\"30\" fill=\"white\"/><rect x=\"70\" y=\"106\" width=\"30\" height=\"30\" fill=\"white\"/><rect x=\"100\" y=\"106\" width=\"30\" height=\"30\" fill=\"white\"/><rect x=\"130\" y=\"106\" width=\"30\" height=\"30\" fill=\"white\"/><rect x=\"160\" y=\"106\" width=\"30\" height=\"30\" fill=\"white\"/><rect x=\"190\" y=\"106\" width=\"30\" height=\"30\" fill=\"white\"/><rect x=\"220\" y=\"106\" width=\"30\" height=\"30\" fill=\"white\"/><rect x=\"250\" y=\"106\" width=\"30\" height=\"30\" fill=\"white\"/><rect x=\"280\" y=\"106\" width=\"30\" height=\"30\" fill=\"white\"/><rect x=\"70\" y=\"136\" width=\"30\" height=\"30\" fill=\"white\"/><rect x=\"100\" y=\"136\" width=\"30\" height=\"30\" fill=\"white\"/><rect x=\"130\" y=\"136\" width=\"30\" height=\"30\" fill=\"white\"/><rect x=\"160\" y=\"136\" width=\"30\" height=\"30\" fill=\"white\"/><rect x=\"190\" y=\"136\" width=\"30\" height=\"30\" fill=\"white\"/><rect x=\"220\" y=\"136\" width=\"30\" height=\"30\" fill=\"white\"/><rect x=\"250\" y=\"136\" width=\"30\" height=\"30\" fill=\"white\"/><rect x=\"280\" y=\"136\" width=\"30\" height=\"30\" fill=\"white\"/><rect x=\"70\" y=\"166\" width=\"30\" height=\"30\" fill=\"white\"/><rect x=\"100\" y=\"166\" width=\"30\" height=\"30\" fill=\"white\"/><rect x=\"130\" y=\"166\" width=\"30\" height=\"30\" fill=\"white\"/><rect x=\"160\" y=\"166\" width=\"30\" height=\"30\" fill=\"white\"/><rect x=\"190\" y=\"166\" width=\"30\" height=\"30\" fill=\"white\"/><rect x=\"220\" y=\"166\" width=\"30\" height=\"30\" fill=\"white\"/><rect x=\"250\" y=\"166\" width=\"30\" height=\"30\" fill=\"white\"/><rect x=\"280\" y=\"166\" width=\"30\" height=\"30\" fill=\"white\"/><rect x=\"70\" y=\"196\" width=\"30\" height=\"30\" fill=\"white\"/><rect x=\"100\" y=\"196\" width=\"30\" height=\"30\" fill=\"white\"/><rect x=\"130\" y=\"196\" width=\"30\" height=\"30\" fill=\"white\"/><rect x=\"160\" y=\"196\" width=\"30\" height=\"30\" fill=\"white\"/><rect x=\"190\" y=\"196\" width=\"30\" height=\"30\" fill=\"white\"/><rect x=\"220\" y=\"196\" width=\"30\" height=\"30\" fill=\"white\"/><rect x=\"250\" y=\"196\" width=\"30\" height=\"30\" fill=\"white\"/><rect x=\"280\" y=\"196\" width=\"30\" height=\"30\" fill=\"white\"/><rect x=\"70\" y=\"46\" width=\"240\" height=\"180\" fill=\"none\" stroke=\"#222\" stroke-width=\"3.5\"/><text x=\"190.0\" y=\"32.0\" font-family=\"Andika, sans-serif\" font-size=\"26\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">8 m</text><text x=\"60.0\" y=\"145.0\" font-family=\"Andika, sans-serif\" font-size=\"26\" font-weight=\"700\" fill=\"#222\" text-anchor=\"end\">6 m</text></svg>",
+   "work": "<p class=\"frame\">Area = <span class=\"box\" data-an=\"48\"></span> square m</p>",
    "teacher": {
-    "introduce": "In this problem there is no picture. We use the 2 side lengths to find the area of the rug.",
-    "ell": "Read aloud. Show “feet” on a ruler. Frame: “The area is ___ square feet.”",
-    "tier2": "Read aloud; let them sketch a rectangle on grid paper."
+    "introduce": "In this problem we use the 2 side lengths to find the area of a room.",
+    "ell": "Students say: “The *side lengths* / tell the rows. / 6 rows of 8. | 6 × 8 = [48] / square m.”",
+    "tier2": "Exit: no change to the task. Read it aloud; answer by pointing or saying."
    }
   }
  ]

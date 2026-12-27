@@ -291,23 +291,22 @@
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  },
  "exit-0": {
-  "asks": {"n": 4, "2": "What does the first digit tell us?"},
-  "goal": "We find: 19 = ? ten and ? ones.",
+  "goal": "We find: how many ones and how many beads.",
   "steps": [
-   "Point to the full frame: it is the ten.",
-   "Count the counters in the next frame: they are the ones.",
-   "The first digit of 19 tells the ten. The last tells the ones.",
-   "So 19 is 1 ten and 9 ones."
+   "The 10 red beads are 1 ten.",
+   "Count the white beads. They are the ones: 7.",
+   "1 ten and 7 ones. Write the ten first, then the ones.",
+   "So there are 17 beads: 1 ten and 7 ones."
   ],
-  "why": "10 and 9 more is 19.",
+  "why": "10 and 7 more is 17.",
   "say": [
-   "The full frame is 1 ten.",
-   "Count the ones.",
-   "19 is 1 ten, 9 ones."
+   "10 red beads: 1 ten.",
+   "7 white beads: 7 ones.",
+   "1 ten and 7 ones is 17."
   ],
-  "answer": "19 is 1 ten and 9 ones.",
-  "note": "The numbers are only in the card's picture and the Exit key is empty; they are taken from the guide.",
-  "keep": [{"k": "own", "marks": [["ring", 0, 0, 238, 100]]}, {"k": "own", "marks": [["t", 27, 149, "1", "k", 22], ["t", 73, 149, "2", "k", 22], ["t", 119, 149, "3", "k", 22], ["t", 165, 149, "4", "k", 22], ["t", 211, 149, "5", "k", 22], ["t", 27, 195, "6", "k", 22], ["t", 73, 195, "7", "k", 22], ["t", 119, 195, "8", "k", 22], ["t", 165, 195, "?", "k", 22]]}, [{"k": "own", "h": 170}, {"k": "gk", "p": [["pv", ["Tens", "Ones"], [["1", "9"]]]]}], [{"k": "own", "h": 170}, {"k": "gk", "p": [["pv", ["Tens", "Ones"], [["1", "9"]]], ["eq", "19 = {b:1} ten and {b:9} ones", 32]]}]]
+  "answer": "1 ten and 7 ones is 17.",
+  "keep": [{"k": "own", "marks": [["ring", 3, -2, 357, 52], ["t", 178.5, 72, "1 ten", "b", 26]], "crop": [0, -6, 628, 92]}, {"k": "own", "marks": [["ring", 3, -2, 357, 52], ["t", 178.5, 72, "1 ten", "b", 26], ["t", 388, 72, "1", "b", 24], ["t", 423, 72, "2", "b", 24], ["t", 458, 72, "3", "b", 24], ["t", 493, 72, "4", "b", 24], ["t", 528, 72, "5", "b", 24], ["t", 563, 72, "6", "b", 24], ["t", 598, 72, "7", "b", 24]], "crop": [0, -6, 628, 92]}, [{"k": "own", "marks": [["ring", 3, -2, 357, 52], ["t", 178.5, 72, "1 ten", "b", 26]], "crop": [0, -6, 628, 92], "h": 110}, {"k": "gk", "p": [["pv", ["Tens", "Ones"], [["1", "7"]]]]}], [{"k": "own", "marks": [["ring", 3, -2, 357, 52], ["t", 178.5, 72, "1 ten", "b", 26]], "crop": [0, -6, 628, 92], "h": 110}, {"k": "gk", "p": [["pv", ["Tens", "Ones"], [["1", "7"]]], ["eq", "10 + 7 = {b:17}", 34]]}]],
+  "pic": {"first": true, "see": []}
  },
  "youdo-3": {
   "asks": {"n": 4, "1": "Say 10. What numbers come next?"},

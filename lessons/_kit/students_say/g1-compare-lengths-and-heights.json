@@ -30,6 +30,8 @@
   "afd0830304": "Look at the *unit*. / A meter is much longer / than a centimeter. | 3 m is longer / than 14 cm. / It is [False].",
   "a458d8a951": "Same unit, / from 0. / Then I *compare*. | A is [8 cm]. / B is [5 cm]. / 8 cm [>] 5 cm.",
   "5db0558b9b": "Look at the ruler between 8 / and 12. | Line B could be 9, / 10 or [11] cm.",
-  "09995c929e": "Draw A first. / Measure it. | A [9] cm > B [7] cm"
+  "09995c929e": "Draw A first. / Measure it. | A [9] cm > B [7] cm",
+  "c9a5346357": "A is [6] cm tall. / B is [8] cm tall. | 6 is *less* than 8. / A is [shorter] than B.",
+  "54db0d46e1": "A is [11] cm. / B is [7] cm. | 11 is *greater* than 7. / [11 cm] [>] [7 cm]."
  }
 }

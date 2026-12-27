@@ -29,6 +29,7 @@
   "56181a71bb": "A *reflection* flips. / The nearest vertex / stays nearest the line. | B is a slide, not a flip. / I circle [A].",
   "1ddac7a28c": "The line is *vertical*, / so A moves across. | A′ is [(9, 6)]. / The [y]-coordinate / stays the same.",
   "5d2be95597": "The image is the same distance / from the line. | line x = [6] A′ ([8], [3])",
-  "06169ee390": "Count squares to the line. / Count the same past it. | ([2], [3]) → ([2], [7])"
+  "06169ee390": "Count squares to the line. / Count the same past it. | ([2], [3]) → ([2], [7])",
+  "d841fa849e": "The line is *horizontal*. / I count up and down. | 2 above, so [2] below. / 1 above, so [1] below."
  }
 }

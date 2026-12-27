@@ -28,6 +28,9 @@
   "343fd524fe": "A *column* goes down. / I add down the column. | 3 + 6 = [9]. / It is [true].",
   "b84fa081ef": "Find the *row*. / Find the *column*. / Read where they meet. | Football and Boys / is [12].",
   "cb5715cc32": "Pick the first number. / Then use the *totals*. | Cats: boys [5], girls [4]. / Dogs: boys [2], girls [5].",
-  "9f6f6cae90": "Pick the 2 *totals* first. | Apple: [5] + [4] = [9] Banana: / [2] + [4] = [6]"
+  "9f6f6cae90": "Pick the 2 *totals* first. | Apple: [5] + [4] = [9] Banana: / [2] + [4] = [6]",
+  "3b9ac56869": "The *total* is the whole. / Across: 10 − 5 = [5]. | *Down* the column: / 5 + 4 = [9].",
+  "ca7e26a8f4": "I add *across* the row. | 25 + 14 = [39]. / 39 − 18 = [21] more.",
+  "a23d307ba1": "I go *down* the column. | 25 + 12 = [37]."
  }
 }

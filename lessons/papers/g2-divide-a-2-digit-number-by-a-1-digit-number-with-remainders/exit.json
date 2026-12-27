@@ -43,23 +43,23 @@
   {
    "id": "G2_Divide_2digit_by_1digit_with_remainders-exit-2",
    "n": 2,
-   "prompt": "1. Can 23 ÷ 5 have a remainder of 5? Circle Yes or No. 2. Find 23 ÷ 5.",
+   "prompt": "1. Can 19 ÷ 5 have a remainder of 5? Circle Yes or No. 2. Find 19 ÷ 5.",
    "kind": "text",
-   "answer_line": "Yes No\n23 ÷ 5 = ___ r ___",
-   "read_aloud": "Say: \"1. Can 23 ÷ 5 have a remainder of 5? Circle Yes or No. 2. Find 23 ÷ 5.\"",
+   "answer_line": "Yes No\n19 ÷ 5 = ⟦3⟧ r ⟦4⟧",
+   "read_aloud": "Say: \"1. Can 19 ÷ 5 have a remainder of 5? Circle Yes or No. 2. Find 19 ÷ 5.\"",
    "ccss": "3.OA.A.2, 4.NBT.B.6",
    "source_lesson": {
     "title": "Divide a 2-digit number by a 1-digit number - with remainders",
     "url": "lessons/g2-divide-a-2-digit-number-by-a-1-digit-number-with-remainders/",
     "problem": "Exit 2"
    },
-   "answer": "No. 5 makes 1 more group. 23 ÷ 5 = 4 r 3.",
-   "answer_full": "No. 5 makes 1 more group. 23 ÷ 5 = 4 r 3.",
-   "work": "<p class=\"frame\"><span class=\"pick\">Yes</span> <span class=\"pick\">No</span></p><p class=\"frame\">23 ÷ 5 = <span class=\"box\"></span> r <span class=\"box\"></span></p>",
+   "answer": "No. 5 makes 1 more group. 19 ÷ 5 = 3 r 4.",
+   "answer_full": "No. 5 makes 1 more group. 19 ÷ 5 = 3 r 4.",
+   "work": "<p class=\"frame\"><span class=\"pick\">Yes</span> <span class=\"pick\">No</span></p><p class=\"frame\">19 ÷ 5 = <span class=\"box\" data-an=\"3\"></span> r <span class=\"box\" data-an=\"4\"></span></p>",
    "teacher": {
-    "introduce": "In this problem we check a remainder.",
-    "ell": "Read the question aloud.",
-    "tier2": "Read aloud."
+    "introduce": "In this problem we check a remainder. Then we divide.",
+    "ell": "Students say: “5 left makes / *1 more group*. | The remainder is / less than 5. / 19 ÷ 5 = [3] r [4].”",
+    "tier2": "Exit: no change to the task. Read it aloud; answer by pointing or saying."
    }
   }
  ]

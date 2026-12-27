@@ -15,23 +15,21 @@
   "answer": "The next number is 8."
  },
  "exit-0": {
-  "asks": {"n": 4, "2": "How many counters are in 1 group?"},
-  "goal": "We find: a fourth of 20.",
+  "goal": "We find: which shows fourths, A or B.",
   "steps": [
-   "Count all the counters: 20.",
-   "Look at the 4 equal groups.",
-   "Count 1 group: 5.",
-   "So a fourth of 20 is 5."
+   "Count each plate in A: 5, 5, 5, 5. Equal.",
+   "Count each plate in B: 6, 4, 6, 4. Not equal.",
+   "4 equal groups are fourths. Circle A.",
+   "So a fourth of 20 is 5: 1 plate."
   ],
-  "why": "20 in 4 equal groups is 5 in each group, and 1 group is a fourth.",
+  "why": "Fourths are 4 equal groups, and only A has equal groups.",
   "say": [
-   "A fourth is 1 group.",
-   "5 on each plate.",
+   "Fourths are 4 equal groups.",
+   "I circle A.",
    "A fourth of 20 is 5."
   ],
-  "answer": "A fourth of 20 is 5.",
-  "note": "The answer key is empty; the answer 5 is from the guide.",
-  "keep": [{"k": "own", "marks": [["t", 285, 154, "20 counters", "b", 26]], "crop": [0, 0, 570, 170]}, {"k": "own", "marks": [["t", 69, 154, "1", "b", 26], ["t", 213, 154, "2", "b", 26], ["t", 357, 154, "3", "b", 26], ["t", 501, 154, "4", "b", 26]], "crop": [0, 0, 570, 170]}, {"k": "own", "marks": [["ring", 1, 1, 136, 136], ["t", 69, 154, "?", "b", 26]], "crop": [0, 0, 570, 170]}, [{"k": "own", "marks": [["ring", 1, 1, 136, 136], ["t", 69, 154, "5", "b", 26]], "crop": [0, 0, 570, 170], "h": 170}, {"k": "gk", "p": [["eq", "A fourth of 20 is {b:5}", 34]]}]]
+  "answer": "A. A fourth of 20 is 5.",
+  "keep": [{"k": "own", "marks": [["t", 622, 62, "5, 5, 5, 5", "b", 28]], "crop": [0, 0, 700, 254]}, {"k": "own", "marks": [["t", 622, 62, "5, 5, 5, 5", "b", 28], ["t", 622, 192, "6, 4, 6, 4", "r", 28]], "crop": [0, 0, 700, 254]}, {"k": "own", "marks": [["t", 622, 62, "5, 5, 5, 5", "b", 28], ["t", 622, 192, "6, 4, 6, 4", "r", 28], ["ring", 4, 36, 48, 52, "r"]], "crop": [0, 0, 700, 254]}, [{"k": "own", "marks": [["ring", 62, 6, 112, 112]], "crop": [0, 0, 700, 124]}, {"k": "gk", "p": [["eq", "A fourth of 20 is {b:5}", 34]]}]]
  },
  "exit-1": {
   "asks": {"n": 3, "2": "Can fourths be 2, 2, 3 and 1?"},
@@ -64,22 +62,23 @@
   }
  },
  "ido-0": {
-  "asks": {"n": 5, "4": "How many apples are in one fourth?"},
-  "goal": "We find: a fourth of 12.",
+  "goal": "We find: which shows fourths, A or B.",
   "steps": [
-   "Count the plates: 4.",
-   "Count each plate: 3, 3, 3, 3. They are equal.",
-   "Count all the apples: 12.",
-   "1 plate is one fourth (quarter).",
+   "A has 4 groups: 2, 4, 3, 3. They are not equal.",
+   "B has 4 groups: 3, 3, 3, 3. They are equal.",
+   "4 equal groups are fourths. Circle B.",
+   "Count 1 group in B.",
    "So a fourth of 12 is 3."
   ],
-  "why": "The 12 apples are in 4 equal groups of 3, and 1 group is a fourth.",
+  "why": "Fourths are 4 equal groups, and only B has equal groups.",
   "say": [
-   "4 plates, 3 on each.",
-   "4 equal groups are fourths.",
+   "Fourths are 4 equal groups.",
+   "I circle B.",
    "A fourth of 12 is 3."
   ],
-  "answer": "A fourth of 12 is 3."
+  "answer": "B. A fourth of 12 is 3.",
+  "pic": {"first": true, "see": []},
+  "keep": [{"k": "own", "marks": [["t", 762, 38, "2, 4, 3, 3", "r", 28]], "crop": [0, 0, 850, 158]}, {"k": "own", "marks": [["t", 762, 38, "2, 4, 3, 3", "r", 28], ["t", 762, 118, "3, 3, 3, 3", "b", 28]], "crop": [0, 0, 850, 158]}, {"k": "own", "marks": [["t", 762, 38, "2, 4, 3, 3", "r", 28], ["t", 762, 118, "3, 3, 3, 3", "b", 28], ["ring", 4, 96, 46, 48, "r"]], "crop": [0, 0, 850, 158]}, {"k": "own", "marks": [["ring", 60, 88, 148, 60]], "crop": [0, 0, 850, 158]}, [{"k": "own", "marks": [["ring", 60, 88, 148, 60]], "crop": [0, 82, 850, 74]}, {"k": "gk", "p": [["eq", "A fourth of 12 is {b:3}", 34]]}]]
  },
  "wedo-0": {
   "asks": {"n": 4, "2": "Are the 4 groups equal?"},

@@ -1,0 +1,336 @@
+{
+ "id": "G1_Draw_2D_shapes",
+ "module": "g1_draw_2d_shapes",
+ "gap": "The Exit asked for the word pentagon, and You Do 3 for octagon. No I Do teaches these names and the goal is to draw.",
+ "swap": [
+  [
+   "youdo-6",
+   "youdo-4"
+  ]
+ ],
+ "new": {
+  "exit-0": {
+   "item": "dict(OLD, prompt=\"Draw a shape with 5 straight sides. Count the vertices.\", work=AN(frame(f\"It has {BOX} vertices\"), \"5\"), a=\"It has 5 vertices (a pentagon)\")",
+   "g": {
+    "intro": "In this problem we draw a shape with 5 straight sides.",
+    "teach": "5 straight sides meet at 5 vertices. The last side joins the start.",
+    "how": [
+     "Draw 5 straight sides. Count: 1, 2, 3, 4, 5.",
+     "Join the last side to the start.",
+     "Count the vertices: 5.",
+     "Write 5."
+    ],
+    "say": "I draw *5 sides*. / I join to the start. | It has [5] vertices.",
+    "tier": "First task: draw a triangle. Count 3 sides and 3 vertices.",
+    "watch": "Leaving a gap. Response: “Does the last side touch the start?”",
+    "concrete": [
+     "Make a shape with 5 straight sides on a geoboard.",
+     "Touch and count each side: 1 to 5.",
+     "Put a counter on each vertex. Count them."
+    ],
+    "visual": [
+     "Draw 5 straight sides on the grid.",
+     "Make a check mark on each side.",
+     "Put a dot on each vertex. Count the dots."
+    ],
+    "words": "How many sides did you draw? How many vertices do you see?",
+    "best": [
+     {
+      "k": "geoboard",
+      "size": 5,
+      "shapes": [
+       [
+        [
+         2,
+         0
+        ],
+        [
+         4,
+         1
+        ],
+        [
+         3,
+         4
+        ],
+        [
+         1,
+         4
+        ],
+        [
+         0,
+         1
+        ]
+       ]
+      ],
+      "show": [
+       "sides",
+       "vertices"
+      ]
+     },
+     {
+      "k": "shapes2d",
+      "shapes": [
+       "pentagon"
+      ],
+      "show": [
+       "sides",
+       "vertices"
+      ]
+     },
+     {
+      "k": "grid",
+      "cols": 10,
+      "rows": 6
+     }
+    ]
+   },
+   "g3": {
+    "say": "Show me what you learned today on your own.",
+    "ask": "How many sides do you need?",
+    "right": "A closed shape with 5 straight sides. It has 5 vertices.",
+    "mistake": "Writes 4: does not count the vertex where the shape starts."
+   },
+   "steps": {
+    "goal": "We find: a shape with 5 straight sides, and its vertices.",
+    "steps": [
+     "Use a ruler. Draw the first straight side: 1.",
+     "Draw more sides: 2, 3, 4.",
+     "Side 5 joins back to the start.",
+     "So count the vertices: 1, 2, 3, 4, 5. It has 5 vertices."
+    ],
+    "why": "5 straight sides meet at 5 vertices.",
+    "say": [
+     "5 straight sides.",
+     "Join to the start.",
+     "It has 5 vertices."
+    ],
+    "answer": "A shape with 5 straight sides. It has 5 vertices.",
+    "keep": [
+     {
+      "k": "own",
+      "marks": [
+       [
+        "line",
+        162,
+        42,
+        252,
+        102,
+        "r"
+       ]
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "line",
+        162,
+        42,
+        252,
+        102,
+        "r"
+       ],
+       [
+        "line",
+        252,
+        102,
+        222,
+        162,
+        "r"
+       ],
+       [
+        "line",
+        222,
+        162,
+        102,
+        162,
+        "r"
+       ],
+       [
+        "line",
+        102,
+        162,
+        72,
+        102,
+        "r"
+       ]
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "line",
+        162,
+        42,
+        252,
+        102,
+        "r"
+       ],
+       [
+        "line",
+        252,
+        102,
+        222,
+        162,
+        "r"
+       ],
+       [
+        "line",
+        222,
+        162,
+        102,
+        162,
+        "r"
+       ],
+       [
+        "line",
+        102,
+        162,
+        72,
+        102,
+        "r"
+       ],
+       [
+        "line",
+        72,
+        102,
+        162,
+        42,
+        "r"
+       ]
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "line",
+        162,
+        42,
+        252,
+        102,
+        "r"
+       ],
+       [
+        "line",
+        252,
+        102,
+        222,
+        162,
+        "r"
+       ],
+       [
+        "line",
+        222,
+        162,
+        102,
+        162,
+        "r"
+       ],
+       [
+        "line",
+        102,
+        162,
+        72,
+        102,
+        "r"
+       ],
+       [
+        "line",
+        72,
+        102,
+        162,
+        42,
+        "r"
+       ],
+       [
+        "dot",
+        162,
+        42,
+        "b"
+       ],
+       [
+        "dot",
+        252,
+        102,
+        "b"
+       ],
+       [
+        "dot",
+        222,
+        162,
+        "b"
+       ],
+       [
+        "dot",
+        102,
+        162,
+        "b"
+       ],
+       [
+        "dot",
+        72,
+        102,
+        "b"
+       ],
+       [
+        "t",
+        162,
+        30,
+        "1",
+        "b",
+        24
+       ],
+       [
+        "t",
+        266,
+        102,
+        "2",
+        "b",
+        24
+       ],
+       [
+        "t",
+        232,
+        186,
+        "3",
+        "b",
+        24
+       ],
+       [
+        "t",
+        92,
+        186,
+        "4",
+        "b",
+        24
+       ],
+       [
+        "t",
+        56,
+        102,
+        "5",
+        "b",
+        24
+       ]
+      ]
+     }
+    ],
+    "pic": {
+     "first": true,
+     "see": []
+    }
+   },
+   "line": "Draws 5 straight sides that join. Counts 5 vertices.",
+   "materials": "1 ruler, 1 geoboard, 1 rubber band",
+   "draw": [
+    [
+     "path",
+     "M162,42 L252,102 L222,162 L102,162 L72,102 Z",
+     "r"
+    ]
+   ]
+  }
+ }
+}

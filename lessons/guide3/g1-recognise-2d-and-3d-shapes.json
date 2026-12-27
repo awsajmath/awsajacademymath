@@ -75,11 +75,11 @@
   },
   {
    "n": 9,
-   "say": "A turned hexagon is still a hexagon.",
-   "ask": "How many sides does a hexagon have?",
+   "say": "A cone has a point.",
+   "ask": "Which one has a point?",
    "look_for": {
-    "right": "A, B and C (6 sides each). D is a pentagon (5 sides).",
-    "mistake": "Leaves out C: it does not look like a usual hexagon."
+    "right": "cylinder C · sphere A · cone B",
+    "mistake": "Mixes up the cone and the cylinder."
    }
   },
   {
@@ -93,11 +93,11 @@
   },
   {
    "n": 11,
-   "say": "A cone has a point.",
-   "ask": "Which one has a point?",
+   "say": "A turned hexagon is still a hexagon.",
+   "ask": "How many sides does a hexagon have?",
    "look_for": {
-    "right": "cylinder C · sphere A · cone B",
-    "mistake": "Mixes up the cone and the cylinder."
+    "right": "A, B and C (6 sides each). D is a pentagon (5 sides).",
+    "mistake": "Leaves out C: it does not look like a usual hexagon."
    }
   },
   {
@@ -157,10 +157,10 @@
   {
    "n": 18,
    "say": "Show me what you learned today on your own.",
-   "ask": "Is a cube 2D or 3D?",
+   "ask": "Which shape is a cone? Which shapes are 2D?",
    "look_for": {
-    "right": "1: True. A cube is solid. · 2: 2D: A, C · 3D: B, D",
-    "mistake": "Says False because a cube has squares."
+    "right": "1: cone B, square C, cube A · 2: 2D: A, C · 3D: B, D",
+    "mistake": "Writes A for the square: names the cube by its face."
    }
   },
   {

@@ -18,7 +18,7 @@
   {"n": 16, "say": "Now try this one on your own.", "ask": "What are the 2 parts?", "look_for": {"right": "7", "mistake": "Circles 1 part."}},
   {"n": 17, "say": "Draw 2 loops in each box. Use all the dots.", "ask": "What 2 parts do you see?", "look_for": {"right": "4 and 3 make 7, and 2 and 5 make 7. 6 and 1 also works.", "mistake": "Leaves some dots outside the loops."}},
   {"n": 18, "say": "Let's check our answers.", "ask": "What are 5 and 2 in all?", "look_for": {"right": "1: 6 (5 and 1) · 2: 7 (5 and 2) · 3: 4 and 3 make 7, and 2 and 5 make 7. 6 and 1 also works.", "mistake": "Circles 8: counts a dot twice."}},
-  {"n": 19, "say": "Say the parts, then show 7 another way.", "ask": "What is the whole?", "look_for": {"right": "6 and 1: the whole is 7; then like 4 and 3.", "mistake": "Counts in ones before speaking."}},
+  {"n": 19, "say": "Say the parts. Then draw 7 with new parts.", "ask": "What is the whole? What is a different way?", "look_for": {"right": "6 and 1: the whole is 7. Draws 5 and 2, or 4 and 3.", "mistake": "Draws 6 and 1 again: the same parts."}},
   {"n": 20, "say": "Now try this one on your own.", "ask": "What are the 2 parts?", "look_for": {"right": "8", "mistake": "Circles 1 part."}},
   {"n": 21, "say": "Draw a loop around each part.", "ask": "How many in each part?", "look_for": {"right": "A loop around the 4 and a loop around the 2.", "mistake": "Draws one loop around all."}},
   {"n": 22, "say": "Color 7 in 2 parts: red and blue.", "ask": "How many red, how many blue?", "look_for": {"right": "7 in 2 parts, like 4 red and 3 blue.", "mistake": "Colors all 7 red: makes only 1 part."}},

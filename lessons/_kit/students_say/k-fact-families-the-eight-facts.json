@@ -30,6 +30,7 @@
   "e44933d0dc": "In subtract, / the *whole* comes first. | 3 − 8 does [not] work. / It is [false]. / 8 − 3 = [5].",
   "b89932243f": "The *whole* can be / at the bottom. | 3 + 7 = [10]. / [10] − 3 = [7].",
   "472ab84e07": "Pick 2 *parts* that make 10. / Use them again. | [6] + [4] / = 10 · 10 − [6] = [4]",
-  "c7745c95c1": "Pick a *whole*. / Take away 3 to find the part. | [8] − 3 / = [5] · [8] − [5] = 3"
+  "c7745c95c1": "Pick a *whole*. / Take away 3 to find the part. | [8] − 3 / = [5] · [8] − [5] = 3",
+  "2b0579a0cb": "2 and 5 are *parts*. / 7 is the *whole*. | 2 + 5 = [7]. / 7 − 2 = [5]."
  }
 }

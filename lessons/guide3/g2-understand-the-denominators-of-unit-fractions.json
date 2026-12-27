@@ -175,10 +175,10 @@
   {
    "n": 20,
    "say": "Work alone, then check how you feel.",
-   "ask": "How do you split a circle into 4 equal parts?",
+   "ask": "How many equal parts are fourths?",
    "look_for": {
-    "right": "A circle cut by 2 lines through the middle into 4 equal parts.",
-    "mistake": "Draws 4 parts that are not the same size."
+    "right": "A circle cut by 2 lines through the middle into 4 equal parts. Denominator 4",
+    "mistake": "Writes 2: counts the lines, not the equal parts."
    }
   },
   {

@@ -44,24 +44,23 @@
   {
    "id": "G5_Mixed_questions_with_fractions-exit-2",
    "n": 2,
-   "prompt": "Find the answer. Do × before +.",
-   "kind": "number",
-   "answer_line": "3/4 + 3/4 × 4 = ___",
-   "read_aloud": "Say: \"Find the answer. Do × before +.\"",
+   "prompt": "Milk: 1 3/4 cups. Mona makes 1/2 of the recipe. How much milk does she need?",
+   "kind": "text",
+   "answer_line": "⟦7⟧ / ⟦8⟧ cup",
+   "read_aloud": "Say: \"Milk: 1 3/4 cups. Mona makes 1/2 of the recipe. How much milk does she need?\"",
    "ccss": "5.NF.B.6",
    "source_lesson": {
     "title": "Mixed questions with fractions",
     "url": "lessons/g5-mixed-questions-with-fractions/",
     "problem": "Exit 2"
    },
-   "answer": "3 3/4",
-   "answer_full": "3 3/4",
-   "work": "<p class=\"frame\">3/4 + 3/4 × 4 = <span class=\"box\" data-an=\"3 3/4\"></span></p>",
-   "boxes": 1,
+   "answer": "7/8 cup (1/2 × 7/4)",
+   "answer_full": "7/8 cup (1/2 × 7/4)",
+   "work": "<p class=\"frame\"><span class=\"sfrac fbox\"><span class=\"fn\"><span class=\"box\" data-an=\"7\"></span></span><span class=\"fd\"><span class=\"box\" data-an=\"8\"></span></span></span> cup</p>",
    "teacher": {
-    "introduce": "In this problem we use the order of operations.",
-    "ell": "Read it aloud. Point to the box.",
-    "tier2": "Allow an order of operations card."
+    "introduce": "In this problem we choose the operation, then solve.",
+    "ell": "Students say: “Half *of* the recipe: / I [multiply]. | 1 and 3 fourths = [7 fourths]. / 1 half × 7 fourths / = [7 eighths] cup.”",
+    "tier2": "Smaller: half of 1 cup, then half of 3 fourths of a cup."
    }
   }
  ]

@@ -1,0 +1,383 @@
+{
+ "id": "K_Count_within_20",
+ "module": "k_count_within_20",
+ "gap": "The Exit did not count objects. We Do 2 and You Do 3 counted back, and no I Do shows it.",
+ "new": {
+  "wedo-1": {
+   "item": "dict(wide=True, prompt=\"Count on. Fill in the track.\", svg=T([14, 15, None, None, 18]), work=\"\", a=\"16 and 17\")",
+   "g": {
+    "intro": "In this problem we count on and fill in the track.",
+    "teach": "Each box is 1 more. After 15 comes 16, then 17.",
+    "how": [
+     "Start at 14. Say each number.",
+     "1 more than 15 is 16. Write 16.",
+     "1 more is 17. Write 17.",
+     "Check: 17, then 18."
+    ],
+    "say": "I *count on*. / Each box is 1 more. | 14, 15, [16], [17], 18.",
+    "tier": "Say 14, 15 together. Find only the next number.",
+    "watch": "Writing 14 after 15 (counts back). Response: “The numbers get bigger. What is 1 more than 15?”",
+    "concrete": [
+     "Lay number cards 14 to 18 in a row.",
+     "Turn over 16 and 17.",
+     "Step along the cards. Say each number."
+    ],
+    "visual": [
+     "Point to each box. Say the number.",
+     "Draw a jump to each empty box.",
+     "Write 16 and 17."
+    ],
+    "words": "What comes after 15?",
+    "best": [
+     {
+      "k": "numbertrack",
+      "from": 14,
+      "to": 18,
+      "hide": [
+       16,
+       17
+      ]
+     },
+     {
+      "k": "numberline",
+      "from": 14,
+      "to": 18,
+      "labels": "all",
+      "marks": [
+       {
+        "at": 16,
+        "show": "?",
+        "answer": 16
+       },
+       {
+        "at": 17,
+        "show": "?",
+        "answer": 17
+       }
+      ]
+     },
+     {
+      "k": "numcards",
+      "from": 14,
+      "to": 18,
+      "hide": [
+       16,
+       17
+      ]
+     }
+    ]
+   },
+   "g3": {
+    "say": "Count on. Each box is 1 more.",
+    "ask": "What comes after 15?",
+    "right": "16 and 17",
+    "mistake": "Writes 14: counts back, not on."
+   },
+   "steps": {
+    "goal": "We find: the missing numbers. 14, 15, ?, ?, 18",
+    "steps": [
+     "Each box is 1 more.",
+     "1 more than 15 is 16. Write 16.",
+     "1 more than 16 is 17. Write 17.",
+     "Check: 17, then 18.",
+     "So the missing numbers are 16 and 17."
+    ],
+    "why": "14, 15, 16, 17, 18: each number is 1 more.",
+    "say": [
+     "Each box is 1 more.",
+     "14, 15, 16, 17, 18."
+    ],
+    "answer": "The missing numbers are 16 and 17."
+   },
+   "materials": "number cards 14 to 18",
+   "draw": [
+    [
+     "t",
+     164,
+     36,
+     "16",
+     "r",
+     30
+    ],
+    [
+     "t",
+     228,
+     36,
+     "17",
+     "r",
+     30
+    ]
+   ]
+  },
+  "youdo-2": {
+   "item": "dict(wide=True, stars=1, prompt=\"Count on. Fill in the track.\", svg=T([12, 13, None, None, 16]), work=\"\", a=\"14 and 15\")",
+   "g": {
+    "intro": "In this problem we count on and fill in the track.",
+    "teach": "Each box is 1 more. After 13 comes 14, then 15.",
+    "how": [
+     "Start at 12. Say each number.",
+     "1 more than 13 is 14. Write 14.",
+     "1 more is 15. Write 15.",
+     "Check: 15, then 16."
+    ],
+    "say": "I *count on*. / Each box is 1 more. | 12, 13, [14], [15], 16.",
+    "tier": "Say 12, 13 together. Find only the next number.",
+    "watch": "Writing 12 after 13 (counts back). Response: “The numbers get bigger. What is 1 more than 13?”",
+    "concrete": [
+     "Lay number cards 12 to 16 in a row.",
+     "Turn over 14 and 15.",
+     "Step along the cards. Say each number."
+    ],
+    "visual": [
+     "Point to each box. Say the number.",
+     "Draw a jump to each empty box.",
+     "Write 14 and 15."
+    ],
+    "words": "What comes after 13?",
+    "best": [
+     {
+      "k": "numbertrack",
+      "from": 12,
+      "to": 16,
+      "hide": [
+       14,
+       15
+      ]
+     },
+     {
+      "k": "numberline",
+      "from": 12,
+      "to": 16,
+      "labels": "all",
+      "marks": [
+       {
+        "at": 14,
+        "show": "?",
+        "answer": 14
+       },
+       {
+        "at": 15,
+        "show": "?",
+        "answer": 15
+       }
+      ]
+     },
+     {
+      "k": "numcards",
+      "from": 12,
+      "to": 16,
+      "hide": [
+       14,
+       15
+      ]
+     }
+    ]
+   },
+   "g3": {
+    "say": "Count on. Each box is 1 more.",
+    "ask": "What comes after 13?",
+    "right": "14 and 15",
+    "mistake": "Writes 12: counts back, not on."
+   },
+   "steps": {
+    "goal": "We find: the missing numbers. 12, 13, ?, ?, 16",
+    "steps": [
+     "Each box is 1 more.",
+     "1 more than 13 is 14. Write 14.",
+     "1 more than 14 is 15. Write 15.",
+     "Check: 15, then 16.",
+     "So the missing numbers are 14 and 15."
+    ],
+    "why": "12, 13, 14, 15, 16: each number is 1 more.",
+    "say": [
+     "Each box is 1 more.",
+     "12, 13, 14, 15, 16."
+    ],
+    "answer": "The missing numbers are 14 and 15."
+   },
+   "materials": "number cards 12 to 16",
+   "draw": [
+    [
+     "t",
+     164,
+     36,
+     "14",
+     "r",
+     30
+    ],
+    [
+     "t",
+     228,
+     36,
+     "15",
+     "r",
+     30
+    ]
+   ]
+  },
+  "exit-0": {
+   "item": "dict(wide=True, prompt=\"Count. Write the next 2 numbers.\", svg=frames20(17, cell=40), work=AN(fr(\"There are {B}.\") + fr(\"Next: {B}, {B}\"), \"17\", \"18\", \"19\"), a=\"There are 17. Next: 18, 19\")",
+   "g": {
+    "intro": "In this problem we count the counters. Then we count on 2 more.",
+    "teach": "The full frame is 10. Count on to 17. Each next number is 1 more: 18, 19.",
+    "how": [
+     "Say 10 for the full frame.",
+     "Count on: 11 to 17. Write 17.",
+     "1 more is 18. Write 18.",
+     "1 more is 19. Write 19."
+    ],
+    "say": "The full frame is *10*. / I count on to [17]. | *Next* comes [18], / then [19].",
+    "tier": "Count the counters only. Then find 1 next number.",
+    "watch": "Writing 71. Response: “Seventeen: 1 ten and 7 ones. Write the 1 first.”",
+    "concrete": [
+     "Fill 1 ten frame. Put 7 counters on a second frame.",
+     "Say 10. Touch each next counter: 11 to 17.",
+     "Put 1 more, then 1 more: 18, 19."
+    ],
+    "visual": [
+     "Point to the full frame: 10.",
+     "Write 11 to 17 under the next counters.",
+     "Write the next 2 numbers: 18, 19."
+    ],
+    "words": "How many counters? What number comes next?",
+    "best": [
+     {
+      "k": "tenframe",
+      "count": 10,
+      "count2": 7,
+      "frames": 2
+     },
+     {
+      "k": "numbertrack",
+      "from": 15,
+      "to": 20,
+      "marker": 17
+     },
+     {
+      "k": "rekenrek",
+      "beads": 20,
+      "show": 17
+     }
+    ]
+   },
+   "g3": {
+    "say": "Show me what you learned today.",
+    "ask": "How many counters? What comes next?",
+    "right": "There are 17. Next: 18, 19",
+    "mistake": "Writes 71: writes the 7 first."
+   },
+   "steps": {
+    "goal": "We find: how many counters, and the next 2 numbers.",
+    "steps": [
+     "The full frame is 10. Start at 10.",
+     "Count on: 11, 12, 13, 14, 15, 16, 17.",
+     "1 more than 17 is 18. 1 more is 19.",
+     "So there are 17 counters. Next: 18, 19."
+    ],
+    "why": "Each next number is 1 more.",
+    "say": [
+     "The full frame is 10.",
+     "I count on to 17.",
+     "Next: 18, 19."
+    ],
+    "answer": "There are 17 counters. The next 2 numbers are 18 and 19.",
+    "keep": [
+     {
+      "k": "gk",
+      "p": [
+       [
+        "tf",
+        10,
+        7
+       ],
+       [
+        "eq",
+        "10",
+        38
+       ]
+      ]
+     },
+     {
+      "k": "gk",
+      "p": [
+       [
+        "tf",
+        10,
+        7
+       ],
+       [
+        "trk",
+        [
+         "10",
+         "11",
+         "12",
+         "13",
+         "14",
+         "15",
+         "16",
+         "17"
+        ],
+        {
+         "per": 8,
+         "now": 7
+        }
+       ]
+      ]
+     },
+     {
+      "k": "gk",
+      "p": [
+       [
+        "tf",
+        10,
+        7
+       ],
+       [
+        "trk",
+        [
+         "16",
+         "17",
+         "?",
+         "?"
+        ],
+        {
+         "per": 4,
+         "now": 1
+        }
+       ]
+      ]
+     },
+     {
+      "k": "gk",
+      "p": [
+       [
+        "tf",
+        10,
+        7
+       ],
+       [
+        "trk",
+        [
+         "16",
+         "17",
+         "18",
+         "19"
+        ],
+        {
+         "per": 4,
+         "now": 3
+        }
+       ]
+      ]
+     }
+    ],
+    "pic": {
+     "first": true,
+     "see": []
+    }
+   },
+   "line": "Counts 17 counters and says the next numbers in order: 18, 19.",
+   "materials": "2 ten frames, 17 counters"
+  }
+ }
+}

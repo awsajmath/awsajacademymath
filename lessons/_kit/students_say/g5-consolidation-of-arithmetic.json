@@ -34,6 +34,7 @@
   "8bb8a97348": "First × the *ones*. / Then × the *tens*. | 64 × 5 = [320]. / 64 × 30 = [1,920]. / The total is [2,240]. / 64 × 35 = [2,240].",
   "5ceedb6ba0": "*Parentheses* first, / then ×, then −. | 3 + 5 = [8]. / [8] × 2 = [16]. / 20 − [16] = [4].",
   "9425575efb": "Do the *parentheses* first. | ([6] + [2]) × [5] = 40",
-  "056641c202": "Small tens digits make a small product. | [13] × [24] = [312]"
+  "056641c202": "Small tens digits make a small product. | [13] × [24] = [312]",
+  "6d401c8f79": "I divide from the *left*. / What is left, I *exchange*. | 972 ÷ 4 = [243]. / My estimate is 250."
  }
 }

@@ -21,23 +21,23 @@
   {
    "id": "G4_Use_known_facts_to_add_and_subtract_decimals_within_1-exit-1",
    "n": 1,
-   "prompt": "I know 56 + 12 = 68. Use it to add.",
+   "prompt": "I know 52 + 37 = 89 and 86 − 32 = 54. Use them.",
    "kind": "text",
-   "answer_line": "0.56 + 0.12 = ___",
-   "read_aloud": "Say: \"I know 56 + 12 = 68. Use it to add.\"",
+   "answer_line": "0.52 + 0.37 = ⟦0.89⟧\n0.86 − 0.32 = ⟦0.54⟧",
+   "read_aloud": "Say: \"I know 52 + 37 = 89 and 86 − 32 = 54. Use them.\"",
    "ccss": "4.NBT.B.4, 5.NBT.B.7",
    "source_lesson": {
     "title": "Use known facts to add and subtract decimals within 1",
     "url": "lessons/g4-use-known-facts-to-add-and-subtract-decimals-within-1/",
     "problem": "Exit 1"
    },
-   "answer": "0.68",
-   "answer_full": "0.68",
-   "work": "<p class=\"frame\">0.56 + 0.12 = <span class=\"box\"></span></p>",
+   "answer": "0.89; 0.54",
+   "answer_full": "0.89; 0.54",
+   "work": "<p class=\"frame\">0.52 + 0.37 = <span class=\"box\" data-an=\"0.89\"></span></p><p class=\"frame\">0.86 − 0.32 = <span class=\"box\" data-an=\"0.54\"></span></p>",
    "teacher": {
-    "introduce": "In this problem we use a known fact.",
-    "ell": "Read the question aloud.",
-    "tier2": "Read aloud; no prompting."
+    "introduce": "In this problem we use 2 facts we know. One adds. One subtracts.",
+    "ell": "Students say: “*Same digits*, same places. | 0.52 + 0.37 = [0.89]. | 0.86 − 0.32 = [0.54].”",
+    "tier2": "Exit: no change to the task. Read it aloud; answer by pointing or saying."
    }
   },
   {

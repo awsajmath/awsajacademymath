@@ -96,23 +96,23 @@
   "answer": "70 − 35 = 35."
  },
  "exit-0": {
-  "asks": {"n": 5, "3": "Move 1 letter clockwise from N. Which letter is it?"},
-  "goal": "We find: where Aisha faces now.",
+  "asks": {"n": 4, "2": "Do clock hands go this way?"},
+  "goal": "We decide: the size and the direction of the turn.",
   "steps": [
-   "Aisha starts facing N. Each quarter turn moves 1 letter.",
-   "Clockwise is the way clock hands go: N, E, S, W.",
-   "Move 1 letter clockwise: N to E.",
-   "So Aisha faces E."
+   "The gray arrow points E: the start. The red arrow points N: the end.",
+   "Go around the short way: E to N. Count the quarters: 1.",
+   "It goes the other way from clock hands: counterclockwise.",
+   "So circle b) quarter turn counterclockwise."
   ],
-  "why": "N, E, S and W go around the circle, and each quarter turn moves 1 letter.",
+  "why": "From E to N is 1 quarter, and it goes the other way from a clock.",
   "say": [
-   "Start at N.",
-   "Quarter turn clockwise: 1 letter.",
-   "Aisha faces E."
+   "Size first, then direction.",
+   "E to N is 1 quarter.",
+   "A quarter turn counterclockwise."
   ],
-  "answer": "Aisha faces E.",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
-  "keep": [{"k": "gk", "p": [["opt", ["N", "E", "S", "W"], {"per": 4}]]}, {"k": "grid", "x": [-3, 3], "y": [-3, 3], "noax": true, "pts": [[0, 2, "N", "b"], [2, 0, "E", "b"], [0, -2, "S", "b"], [-2, 0, "W", "b"]], "arrows": [[0, 0, 0, 1.6, ""]]}, {"k": "grid", "x": [-3, 3], "y": [-3, 3], "noax": true, "pts": [[0, 2, "N", "b"], [2, 0, "E", "b"], [0, -2, "S", "b"], [-2, 0, "W", "b"]], "arrows": [[0.4, 2, 2, 0.4, ""], [2, -0.4, 0.4, -2, ""], [-0.4, -2, -2, -0.4, ""], [-2, 0.4, -0.4, 2, ""]]}, {"k": "grid", "x": [-3, 3], "y": [-3, 3], "noax": true, "pts": [[0, 2, "N", "b"], [2, 0, "E", "b"], [0, -2, "S", "b"], [-2, 0, "W", "b"]], "arrows": [[0, 0, 0, 1.6, ""], [0.4, 2, 2, 0.4, ""]]}, [{"k": "grid", "x": [-3, 3], "y": [-3, 3], "noax": true, "pts": [[0, 2, "N", "b"], [2, 0, "E", "b"], [0, -2, "S", "b"], [-2, 0, "W", "b"]], "arrows": [[0, 0, 1.6, 0, ""]], "h": 230}, {"k": "gk", "p": [["opt", ["N", ["E", "now"], "S", "W"], {"per": 4}]]}]]
+  "answer": "b) quarter turn counterclockwise.",
+  "keep": [{"k": "own", "marks": [["ring", 244, 122, 40, 40, "r"], ["ring", 122, 1, 40, 40, "r"]]}, {"k": "own", "marks": [["t", 226, 68, "1", "r", 34]]}, [{"k": "own", "marks": [["t", 226, 68, "1", "r", 34]], "h": 230}, {"k": "gk", "p": [["t", "the other way from a clock", "b", 26]]}], [{"k": "own", "marks": [["t", 226, 68, "1", "r", 34]], "h": 230}, {"k": "gk", "p": [["t", "quarter turn counterclockwise", "b", 26]]}]],
+  "pic": {"first": true, "see": []}
  },
  "exit-1": {
   "asks": {"n": 4, "2": "How many quarters did we count from 12 to 9?"},

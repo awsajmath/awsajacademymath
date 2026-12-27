@@ -165,23 +165,28 @@
   "seePics": [-1, -1, -1, {"k": "cards", "items": ["1/3", "1/3", "1/3", "1/3", "1/3", "1/3"], "w": 6}, {"k": "frac", "items": [[6, 3]]}, [{"k": "bar", "rows": [{"n": [3, 1, "?", "o"], "shade": 1, "top": "6", "under": [[0, 0, "?"]]}]}, {"k": "eq", "rows": ["1/3 × 6 = ?"]}]]
  },
  "ido-1": {
-  "goal": "We find: 2/3 × 6 and 2/3 of 6.",
+  "goal": "We find: 2/3 of 6 and 2/3 × 6. Which way is easier?",
   "steps": [
-   "2/3 of 6: draw a bar for 6. Split it into 3 equal parts.",
-   "Each part is 6 ÷ 3 = 2. Shade 2 parts.",
-   "2/3 × 6 is 6 groups of 2/3: 2 × 6 = 12 thirds.",
-   "3 thirds make 1 whole. Divide by 3.",
-   "So 2 parts are 4. 2/3 × 6 = 12/3 = 4. They are the same."
+   "2/3 of 6: split 6 into 3 equal parts. 6 ÷ 3 = 2. 2 parts are 2 × 2 = 4.",
+   "2/3 × 6: 2 × 6 = 12 thirds. 12 ÷ 3 = 4.",
+   "Both answers are 4. Now choose the easier way.",
+   "3 is a factor of 6. We can divide first, and the numbers stay small.",
+   "So 2/3 of 6 = 4 and 2/3 × 6 = 4. Circle 2/3 of 6."
   ],
-  "why": "2/3 of 6 and 2/3 × 6 give the same answer. Both share 6 into 3 equal parts.",
+  "why": "When the denominator is a factor of the number, dividing first is easier. When it is not, multiply.",
   "say": [
-   "Split 6 into 3 parts.",
-   "Take 2 parts.",
-   "They are the same."
+   "Both ways give 4.",
+   "3 is a factor of 6.",
+   "I divide first."
   ],
-  "answer": "2/3 of 6 is 4. 2/3 × 6 is 12/3 = 4.",
-  "keep": [1, 2, 3, 4, [{"k": "bar", "rows": [{"n": [3, 1, "2", "o"], "shade": 2, "top": "6", "under": [[0, 1, "4"]]}]}, {"k": "eq", "rows": ["2/3 × 6 = 12/3 = 4"]}]],
-  "seePics": [-1, -1, -1, {"k": "cards", "items": ["2/3", "2/3", "2/3", "2/3", "2/3", "2/3"], "w": 6}, {"k": "frac", "items": [[12, 3]]}, [{"k": "bar", "rows": [{"n": [3, 1, "?", "o"], "shade": 2, "top": "6", "under": [[0, 1, "?"]]}]}, {"k": "eq", "rows": ["2/3 × 6 = ?"]}]]
+  "answer": "2/3 of 6 = 4. 2/3 × 6 = 4. 2/3 of 6 is easier.",
+  "keep": [[{"k": "bar", "rows": [{"n": [3, 2, "2", "o"], "shade": 2, "top": "6"}], "h": 210}, {"k": "eq", "rows": ["6 ÷ 3 = 2", "2 × 2 = 4"]}], {"k": "eq", "rows": ["2/3 × 6 = 12/3", "12 ÷ 3 = 4"]}, {"k": "eq", "rows": ["2/3 of 6 = 4", "2/3 × 6 = 4"]}, [{"k": "eq", "rows": ["2/3 of 6:  6 ÷ 3,  then  2 × 2", "2/3 × 6:  2 × 6,  then  12 ÷ 3"], "size": 28}, {"k": "eq", "rows": ["6 = 3 × 2"]}], [{"k": "eq", "rows": ["2/3 of 6 = 4", "2/3 × 6 = 4"]}, {"k": "gk", "p": [["opt", [["2/3 of 6", "now"], "2/3 × 6"], {"per": 2}]]}]],
+  "pic": {"first": true, "see": []},
+  "boxes": [
+   "4",
+   "4",
+   "3"
+  ]
  },
  "wedo-0": {
   "goal": "We find: 1/4 × 12 and 1/4 of 12.",
@@ -463,32 +468,22 @@
   "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["1/? of 40 = ? sold ? left"]}]], "write": [{"k": "eq", "rows": ["1/? of 40 = ? sold ? left"]}, {"k": "eq", "rows": ["1/4 of 40 = 10 sold ? left"]}, {"k": "eq", "rows": ["1/4 of 40 = 10 sold 30 left"]}, {"k": "eq", "rows": ["1/4 of 40 = 10 sold 30 left"]}, {"k": "eq", "rows": ["1/4 of 40 = 10 sold 30 left", "1/5 of 40 = 8 sold 32 left", "1/8 of 40 = 5 sold 35 left"]}]}
  },
  "exit-0": {
-  "goal": "We find: 3/5 of 10 and 10 × 3/5. Are they the same?",
+  "goal": "We find: 3/5 of 10 and 10 × 3/5. Which way is easier?",
   "steps": [
-   "3/5 of 10: split 10 into 5 equal parts. 10 ÷ 5 = 2.",
-   "Take 3 of the parts: 2 × 3.",
-   "10 × 3/5 is 10 groups of 3 fifths. That is 30 fifths.",
-   "5 fifths make 1 whole. Find 30 ÷ 5.",
-   "So 3/5 of 10 = 6 and 10 × 3/5 = 6. Circle same."
+   "3/5 of 10: split 10 into 5 equal parts. 10 ÷ 5 = 2. 3 parts are 2 × 3 = 6.",
+   "10 × 3/5 is 10 groups of 3 fifths: 30 fifths. 30 ÷ 5 = 6.",
+   "Both answers are 6. Now choose the easier way.",
+   "So 3/5 of 10 is easier: 5 is a factor of 10. The numbers stay small."
   ],
-  "why": "“Of” means the same as ×, so both ways give the same number.",
+  "why": "Both ways give 6. When the denominator is a factor, dividing first uses small numbers.",
   "say": [
-   "10 ÷ 5 = 2. 2 × 3 = 6.",
-   "10 × 3/5 = 30/5 = 6.",
-   "They are the same."
+   "Both ways give 6.",
+   "5 is a factor of 10.",
+   "I divide first."
   ],
-  "answer": "3/5 of 10 = 6. 10 × 3/5 = 6. They are the same.",
-  "keep": [[{"k": "bar", "rows": [{"n": [5, 2, "2", "o"], "shade": 0, "top": "10"}], "h": 210}, {"k": "eq", "rows": ["10 ÷ 5 = 2"]}], [{"k": "bar", "rows": [{"n": [5, 2, "2", "o"], "shade": 3, "top": "10", "under": [[0, 2, "3/5 of 10"]]}], "h": 210}, {"k": "eq", "rows": ["2 × 3 = ?"]}], [{"k": "cards", "items": ["3/5", "3/5", "3/5", "3/5", "3/5", "3/5", "3/5", "3/5", "3/5", "3/5"], "w": 5, "h": 210}, {"k": "eq", "rows": ["10 × 3/5 = 30/5"]}], {"k": "eq", "rows": ["30/5 = 30 ÷ 5", "30 ÷ 5 = ?"]}, [{"k": "eq", "rows": ["3/5 of 10 = 6", "10 × 3/5 = 6"], "h": 210}, {"k": "gk", "p": [["opt", [["same", "now"], "different"], {"per": 2}]]}]],
-  "pic": {"fp": "1vrpmom", "make": [
-    ["Take 10 counters. Share them into 5 equal groups. How many in each?", {"k": "grp", "n": 5, "each": 2, "done": 0, "left": 10}],
-    ["2 in each group. 3/5 is 3 groups. How many counters is that?", {"k": "grp", "n": 5, "each": 2, "ring": [0, 1, 2]}],
-    ["Now 10 × 3/5. Make 10 strips. Color 3 fifths on each one.", {"k": "frac", "items": [[3, 5, ""], [3, 5, ""], [3, 5, ""], [3, 5, ""], [3, 5, ""], [3, 5, ""], [3, 5, ""], [3, 5, ""], [3, 5, ""], [3, 5, ""]]}],
-    ["Cut off the 30 colored fifths. Put 5 in each row. How many wholes?", [{"k": "arr", "r": 6, "c": 5, "as": "sq", "top": "5 fifths = 1 whole"}, {"k": "eq", "rows": ["30 ÷ 5 = ?"]}]]], "see": [
-    ["3/5 of 10: draw a bar of 10 in 5 equal parts. How much is 1 part?", [{"k": "bar", "rows": [{"n": [5, 2, "?", "o"], "shade": 0, "top": "10"}]}, {"k": "eq", "rows": ["10 ÷ 5 = ?"]}]],
-    ["1 part is 2. Shade 3 parts. How much is 3/5 of 10?", [{"k": "bar", "rows": [{"n": [5, 2, "2", "o"], "shade": 3, "top": "10", "under": [[0, 2, "3/5 of 10 = ?"]]}]}, {"k": "eq", "rows": ["3 × 2 = ?"]}]],
-    ["10 × 3/5: jump 3/5 ten times. How many fifths is that?", [{"k": "line", "lo": 0, "hi": 7, "step": 0.2, "lab": [0, 1, 2], "jumps": [[0.0, 0.6, "3/5"], [0.6, 1.2, "3/5"], [1.2, 1.8, "3/5"], [1.8, 2.4, "3/5"], [2.4, 3.0, "3/5"], [3.0, 3.6, "3/5"], [3.6, 4.2, "3/5"], [4.2, 4.8, "3/5"], [4.8, 5.4, "3/5"], [5.4, 6.0, "3/5"]]}, {"k": "eq", "rows": ["10 × 3/5 = ?/5"]}]],
-    ["It is 30 fifths. 5 fifths make 1 whole. Where do you land?", [{"k": "line", "lo": 0, "hi": 7, "step": 0.2, "lab": [0, 1, 2, 3], "jumps": [[0.0, 0.6, "3/5"], [0.6, 1.2, "3/5"], [1.2, 1.8, "3/5"], [1.8, 2.4, "3/5"], [2.4, 3.0, "3/5"], [3.0, 3.6, "3/5"], [3.6, 4.2, "3/5"], [4.2, 4.8, "3/5"], [4.8, 5.4, "3/5"], [5.4, 6.0, "3/5"]], "ask": [6]}, {"k": "eq", "rows": ["30 ÷ 5 = ?"]}]],
-    ["So write both answers. Are they the same or different? Circle.", [{"k": "eq", "rows": ["3/5 of 10 = ?", "10 × 3/5 = ?"]}, {"k": "gk", "p": [["opt", ["same", "different"], {"per": 2}]]}]]]}
+  "answer": "3/5 of 10 = 6. 10 × 3/5 = 6. 3/5 of 10 is easier.",
+  "keep": [[{"k": "bar", "rows": [{"n": [5, 2, "2", "o"], "shade": 3, "top": "10"}], "h": 210}, {"k": "eq", "rows": ["10 ÷ 5 = 2", "2 × 3 = 6"]}], {"k": "eq", "rows": ["10 × 3/5 = 30/5", "30 ÷ 5 = 6"]}, {"k": "eq", "rows": ["3/5 of 10 = 6", "10 × 3/5 = 6"]}, [{"k": "eq", "rows": ["3/5 of 10:  10 ÷ 5,  then  2 × 3", "10 × 3/5:  10 × 3,  then  30 ÷ 5"], "size": 28}, {"k": "gk", "p": [["opt", [["3/5 of 10", "now"], "10 × 3/5"], {"per": 2}]]}]],
+  "pic": {"first": true, "see": []}
  },
  "youdo-8": {
   "goal": "We find: 3 ways that work.",

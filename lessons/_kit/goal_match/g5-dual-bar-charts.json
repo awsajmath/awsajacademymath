@@ -1,0 +1,238 @@
+{
+ "id": "G5_Dual_bar_charts",
+ "module": "g5_dual_bar_charts",
+ "gap": "The goal says read and compare, but the Exit only read 1 bar. We Do 4 and You Do 4 draw bars, and no I Do drew one.",
+ "swap": [
+  [
+   "ido-1",
+   "wedo-3"
+  ]
+ ],
+ "new": {
+  "exit-0": {
+   "item": "dict(OLD, prompt=\"Look at Thursday. How many had school lunch? How many more than home lunch?\", work=AN(fr(\"{B} children\") + fr(\"{B} more children\"), \"15\", \"10\"), a=\"15 children; 10 more children (15 − 5)\")",
+   "g": {
+    "intro": "In this problem we read 2 bars and compare them.",
+    "teach": "Read both bars for Thursday. The extra part is how many more.",
+    "how": [
+     "Blue is school lunch: 15.",
+     "Orange is home lunch: 5.",
+     "How many more: 15 − 5 = 10."
+    ],
+    "say": "Blue is *school lunch*. / It is [15]. | Home lunch is [5]. / 15 − 5 = [10]. / [10] more had school lunch.",
+    "tier": "Read the 2 Thursday bars only. Write the number on each bar.",
+    "watch": "Writing 14 or 16 for school lunch. Response: “It is halfway between 14 and 16.”",
+    "concrete": [
+     "Build a tower of 15 blue cubes and a tower of 5 orange cubes.",
+     "Stand them side by side. Count the extra blue cubes: 10."
+    ],
+    "visual": [
+     "Lay a ruler from the top of each Thursday bar to the scale.",
+     "Write 15 and 5 on the bars. Mark the extra part: 10."
+    ],
+    "words": "Read the key. Read both bars. How many more?",
+    "best": [
+     {
+      "k": "barchart",
+      "cats": [
+       "Sun",
+       "Mon",
+       "Tue",
+       "Wed",
+       "Thu"
+      ],
+      "vals": [
+       12,
+       9,
+       13,
+       10,
+       15
+      ],
+      "step": 2,
+      "max": 16,
+      "vals2": [
+       8,
+       11,
+       7,
+       10,
+       5
+      ],
+      "series": [
+       "School lunch",
+       "Home lunch"
+      ],
+      "axis": "Children"
+     },
+     {
+      "k": "barmodel",
+      "mode": "compare",
+      "bars": [
+       {
+        "label": "School lunch",
+        "value": 15
+       },
+       {
+        "label": "Home lunch",
+        "value": 5
+       }
+      ],
+      "diff": "?"
+     },
+     {
+      "k": "numberline",
+      "from": 0,
+      "to": 16,
+      "step": 1,
+      "labels": "all"
+     }
+    ]
+   },
+   "g3": {
+    "say": "Read both Thursday bars first. Then compare.",
+    "ask": "What is each Thursday bar? How many more is 15 than 5?",
+    "right": "15 children · 10 more children",
+    "mistake": "Writes 5 more: reads the home lunch bar and does not subtract."
+   },
+   "steps": {
+    "goal": "We find: school lunch on Thursday, and how many more than home lunch.",
+    "steps": [
+     "Look at the key. Blue is school lunch. Orange is home lunch. Find the 2 Thu bars.",
+     "The blue bar is halfway between 14 and 16. It is 15.",
+     "The orange bar is halfway between 4 and 6. It is 5.",
+     "The blue bar is taller. Find the extra part: 15 − 5.",
+     "So 15 children had school lunch. 15 − 5 = 10, so it is 10 more."
+    ],
+    "why": "The part of the taller bar above the shorter bar shows how many more.",
+    "say": [
+     "School lunch is 15.",
+     "Home lunch is 5.",
+     "15 − 5 = 10 more."
+    ],
+    "answer": "15 children had school lunch. It is 10 more than home lunch.",
+    "keep": [
+     {
+      "k": "own",
+      "marks": [
+       [
+        "ring",
+        532,
+        68,
+        40,
+        190
+       ],
+       [
+        "ring",
+        571,
+        188,
+        40,
+        70
+       ]
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "ring",
+        532,
+        68,
+        40,
+        190
+       ],
+       [
+        "line",
+        552,
+        75.9,
+        70,
+        75.9,
+        "r"
+       ]
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "ring",
+        571,
+        188,
+        40,
+        70
+       ],
+       [
+        "line",
+        590,
+        194.8,
+        70,
+        194.8,
+        "b"
+       ]
+      ]
+     },
+     [
+      {
+       "k": "own",
+       "marks": [
+        [
+         "line",
+         534,
+         194.8,
+         612,
+         194.8,
+         "b"
+        ],
+        [
+         "ring",
+         534,
+         72,
+         36,
+         122
+        ]
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "15 − 5 = ?"
+       ]
+      }
+     ],
+     [
+      {
+       "k": "own",
+       "marks": [
+        [
+         "line",
+         534,
+         194.8,
+         612,
+         194.8,
+         "b"
+        ],
+        [
+         "ring",
+         534,
+         72,
+         36,
+         122
+        ]
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "15 − 5 = 10"
+       ]
+      }
+     ]
+    ],
+    "pic": {
+     "first": true,
+     "see": []
+    }
+   },
+   "line": "15 children, 10 more. Shows: reads a bar and compares 2 bars.",
+   "materials": "15 blue cubes, 5 orange cubes, 1 ruler"
+  }
+ }
+}

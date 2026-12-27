@@ -1,0 +1,175 @@
+{
+ "id": "PK_Explore_length",
+ "module": "pk_explore_length",
+ "gap": "The Exit answer asked for a dough worm. The slide does not ask for it.",
+ "new": {
+  "exit-0": {
+   "item": "dict(OLD, a=\"“The scarf is long. The clip is short.”\")",
+   "g": {
+    "intro": "In this problem we point to the long one and the short one.",
+    "teach": "Long goes far from end to end. Short stops soon.",
+    "how": [
+     "Look from end to end.",
+     "The scarf goes far. It is long.",
+     "The clip stops soon. It is short."
+    ],
+    "say": "I look / from *end to end*. | The [scarf] is long. / The [clip] is short.",
+    "tier": "Use a real scarf and a real clip.",
+    "watch": "Saying big and small. Response: “Look from end to end. Is it long or short?”",
+    "concrete": [
+     "Lay a scarf and a paper clip side by side.",
+     "Run a finger from end to end.",
+     "The scarf goes far. The clip stops first."
+    ],
+    "visual": [
+     "Run a finger from end to end on each one.",
+     "Point to the long one, then the short one."
+    ],
+    "words": "Which one is long? Which one is short?",
+    "best": [
+     {
+      "k": "unitmeasure",
+      "mode": "length",
+      "label": "Long and short",
+      "items": [
+       {
+        "name": "scarf",
+        "len": 12,
+        "color": "red"
+       },
+       {
+        "name": "clip",
+        "len": 2,
+        "color": "blue"
+       }
+      ]
+     },
+     {
+      "k": "matchline",
+      "a": 12,
+      "b": 2,
+      "mode": "lengths"
+     },
+     {
+      "k": "cube",
+      "towers": [
+       12,
+       2
+      ]
+     }
+    ]
+   },
+   "g3": {
+    "say": "Point to the long one, then the short one.",
+    "ask": "Which one is long? Which one is short?",
+    "right": "The scarf is long. The clip is short.",
+    "mistake": "Swaps long and short."
+   },
+   "steps": {
+    "goal": "We find: the long one and the short one.",
+    "steps": [
+     "Look at the scarf and the clip.",
+     "Go from end to end. Which goes far?",
+     "So the scarf is long. The clip is short."
+    ],
+    "why": "Long goes far from end to end. Short does not.",
+    "say": [
+     "The scarf goes far.",
+     "The clip stops first.",
+     "Scarf long. Clip short."
+    ],
+    "answer": "The scarf is long. The clip is short.",
+    "pic": {
+     "first": true,
+     "see": []
+    },
+    "keep": [
+     {
+      "k": "own",
+      "marks": [],
+      "crop": [
+       -8,
+       -8,
+       496,
+       174.4
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "arrow",
+        4,
+        54,
+        476,
+        54,
+        "r"
+       ],
+       [
+        "arrow",
+        4,
+        128,
+        98,
+        128,
+        "r"
+       ]
+      ],
+      "crop": [
+       -8,
+       -8,
+       496,
+       174.4
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "t",
+        240,
+        66,
+        "long",
+        "b",
+        34
+       ],
+       [
+        "t",
+        50,
+        146,
+        "short",
+        "b",
+        34
+       ]
+      ],
+      "crop": [
+       -8,
+       -8,
+       496,
+       174.4
+      ]
+     }
+    ]
+   },
+   "materials": "1 scarf, 1 paper clip",
+   "draw": [
+    [
+     "t",
+     240,
+     66,
+     "long",
+     "r",
+     34
+    ],
+    [
+     "t",
+     50,
+     146,
+     "short",
+     "r",
+     34
+    ]
+   ],
+   "line": "Points to the scarf for long and the clip for short."
+  }
+ }
+}

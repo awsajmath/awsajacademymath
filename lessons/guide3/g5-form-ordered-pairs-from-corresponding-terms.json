@@ -175,10 +175,10 @@
   {
    "n": 20,
    "say": "Do the exit ticket on your own, then check how you feel.",
-   "ask": "How many times x is each y?",
+   "ask": "For (3, 4), which way do we go first?",
    "look_for": {
-    "right": "1: (0, 0), (2, 6), (4, 12), (6, 18) · 2: 3 times",
-    "mistake": "Item 1: writes (6, 2): puts the y term first."
+    "right": "1: (0, 0), (2, 6), (4, 12), (6, 18) · 2: dots at (0, 0), (3, 4), (6, 8) on a straight line",
+    "mistake": "Plots (3, 4) at (4, 3): goes up first."
    }
   },
   {

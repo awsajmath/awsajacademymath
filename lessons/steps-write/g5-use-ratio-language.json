@@ -354,38 +354,22 @@
   "fill": ["1", "3"]
  },
  "wedo-1": {
-  "goal": "We find: how many birds go with 2 horses and 3 horses.",
+  "goal": "We find: how many blue counters go with 20 yellow.",
   "steps": [
-   "1 horse goes with 4 birds.",
-   "Each new horse brings 4 more birds.",
-   "2 horses: 4 + 4 = 8.",
-   "So 3 horses: 8 + 4 = 12. The missing numbers are 8 and 12."
+   "1 group has 1 blue and 4 yellow.",
+   "There are 20 yellow. How many groups of 4?",
+   "20 ÷ 4 = 5. There are 5 groups.",
+   "So put 1 blue with each group. There are 5 blue counters."
   ],
-  "why": "The 2 lines go up together. 1 more horse always means 4 more birds.",
+  "why": "Every group has 1 blue, so the number of groups is the number of blue.",
   "say": [
-   "1 horse, 4 birds.",
-   "2 horses, 8 birds.",
-   "3 horses, 12 birds."
+   "1 blue for 4 yellow.",
+   "20 yellow make 5 groups.",
+   "5 groups: 5 blue."
   ],
-  "answer": "The missing numbers are 8 and 12.",
-  "pic": {
-   "fp": "1h6646f",
-   "make": [
-    ["Take 1 card for 1 horse. Put 4 counters on it for the birds.", {"k": "grp", "n": 1, "each": 4, "names": ["1 horse"]}],
-    ["Put down a card for horse 2. How many more birds must it get?", {"k": "grp", "n": 2, "each": 4, "names": ["horse 1", "horse 2"], "done": 1}],
-    ["Each horse gets 4 birds. Put 4 more. Count all the birds for 2 horses.", {"k": "grp", "n": 2, "each": 4, "names": ["horse 1", "horse 2"]}],
-    ["Put down a card for horse 3. Give it its birds. Count all the birds for 3 horses.", {"k": "grp", "n": 3, "each": 4, "names": ["horse 1", "horse 2", "horse 3"], "done": 2}]
-   ],
-   "see": [
-    ["Look at the 2 lines. The top line counts horses. The bottom line counts birds.", {"k": "own", "marks": [], "crop": [0, -44, 560, 312]}],
-    ["Find 1 on the top line. Look straight down. How many birds go with 1 horse?", {"k": "own", "marks": [["ring", 253.39999999999998, 2, 44, 44], ["arrow", 275.4, 66, 275.4, 128]], "crop": [0, -44, 560, 312]}],
-    ["4 birds go with 1 horse. Now go to 2 horses. How many more birds?", {"k": "own", "marks": [["ring", 241.39999999999998, 2, 68, 204], ["path", "M275.4,8 Q335.95,-30 396.5,8", "o"], ["t", 335.95, -28, "+ 1", "r", 22], ["path", "M275.4,206 Q335.95,240 396.5,206", "o"], ["t", 335.95, 246, "?", "r", 22]], "crop": [0, -44, 560, 312]}],
-    ["1 more horse brings 4 more birds. Add 4 to find the first empty box.", {"k": "own", "marks": [["path", "M275.4,8 Q335.95,-30 396.5,8", "o"], ["t", 335.95, -28, "+ 1", "r", 22], ["path", "M275.4,206 Q335.95,240 396.5,206", "o"], ["t", 335.95, 246, "+ 4", "r", 22], ["ring", 359.5, 150, 74, 58]], "crop": [0, -44, 560, 312]}],
-    ["Do the same each time: 1 more horse, 4 more birds.", {"k": "own", "marks": [["path", "M275.4,8 Q335.95,-30 396.5,8", "o"], ["t", 335.95, -28, "+ 1", "r", 22], ["path", "M275.4,206 Q335.95,240 396.5,206", "o"], ["t", 335.95, 246, "+ 4", "r", 22], ["path", "M396.5,8 Q457.1,-30 517.7,8", "o"], ["t", 457.1, -28, "+ 1", "r", 22], ["path", "M396.5,206 Q457.1,240 517.7,206", "o"], ["t", 457.1, 246, "+ 4", "r", 22]], "crop": [0, -44, 560, 312]}],
-    ["So write the missing numbers of birds, one box at a time.", {"k": "own", "marks": [["t", 396.5, 179, "?", "r", 28], ["t", 517.7, 179, "?", "r", 28]], "crop": [0, -44, 560, 312]}]
-   ]
-  },
-  "fill": ["8", "12"]
+  "answer": "20 ÷ 4 = 5 groups. There are 5 blue counters.",
+  "keep": [{"k": "tab", "head": ["blue", "yellow"], "rows": [["1", "4"]]}, [{"k": "tab", "head": ["blue", "yellow"], "rows": [["1", "4"], ["?", "20"]]}, {"k": "eq", "rows": ["20 ÷ 4 = ?"], "size": 36}], [{"k": "gk", "p": [["row", ["col", ["cu", [[1, "e"]], {"per": 2}], ["cu", [[4, "y"]], {"per": 2}]], ["col", ["cu", [[1, "e"]], {"per": 2}], ["cu", [[4, "y"]], {"per": 2}]], ["col", ["cu", [[1, "e"]], {"per": 2}], ["cu", [[4, "y"]], {"per": 2}]], ["col", ["cu", [[1, "e"]], {"per": 2}], ["cu", [[4, "y"]], {"per": 2}]], ["col", ["cu", [[1, "e"]], {"per": 2}], ["cu", [[4, "y"]], {"per": 2}]]]]}, {"k": "eq", "rows": ["20 ÷ 4 = 5 groups"], "size": 36}], [{"k": "gk", "p": [["row", ["col", ["cu", [[1, "b"]], {"per": 2}], ["cu", [[4, "y"]], {"per": 2}]], ["col", ["cu", [[1, "b"]], {"per": 2}], ["cu", [[4, "y"]], {"per": 2}]], ["col", ["cu", [[1, "b"]], {"per": 2}], ["cu", [[4, "y"]], {"per": 2}]], ["col", ["cu", [[1, "b"]], {"per": 2}], ["cu", [[4, "y"]], {"per": 2}]], ["col", ["cu", [[1, "b"]], {"per": 2}], ["cu", [[4, "y"]], {"per": 2}]]]]}, {"k": "eq", "rows": ["5 groups: 5 blue"], "size": 36}]],
+  "pic": {"first": true, "see": []}
  },
  "youdo-4": {
   "goal": "We find: how many green go with 2, 3 and 4 red.",

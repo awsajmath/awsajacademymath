@@ -75,11 +75,11 @@
   },
   {
    "n": 9,
-   "say": "Count the bottom row, then go up.",
-   "ask": "How many cubes are there?",
+   "say": "The pieces must cover the hexagon with no gaps.",
+   "ask": "Where does the rhombus go?",
    "look_for": {
-    "right": "4 cubes",
-    "mistake": "Misses a cube at the back and writes 3."
+    "right": "2 lines make the rhombus, then 3 more lines make 4 triangles.",
+    "mistake": "Draws 5 triangles and no rhombus."
    }
   },
   {
@@ -111,20 +111,20 @@
   },
   {
    "n": 13,
-   "say": "The pieces must cover the hexagon with no gaps.",
-   "ask": "Where does the rhombus go?",
+   "say": "Count the bottom row, then go up.",
+   "ask": "How many cubes are there?",
    "look_for": {
-    "right": "2 lines make the rhombus, then 3 more lines make 4 triangles.",
-    "mistake": "Draws 5 triangles and no rhombus."
+    "right": "4 cubes",
+    "mistake": "Misses a cube at the back and writes 3."
    }
   },
   {
    "n": 14,
-   "say": "Count the bottom row, then go up.",
-   "ask": "How many cubes are there?",
+   "say": "New shapes can join to make another shape.",
+   "ask": "What do the 2 triangles make? What do 2 of those make?",
    "look_for": {
-    "right": "5 cubes",
-    "mistake": "Misses a hidden cube and writes 4."
+    "right": "2 triangles make B (rectangle) · 2 rectangles make C (square)",
+    "mistake": "Writes B two times: does not join the 2 rectangles."
    }
   },
   {
@@ -186,8 +186,8 @@
    "say": "Show me what you learned today on your own.",
    "ask": "What shape do the 2 triangles make?",
    "look_for": {
-    "right": "square",
-    "mistake": "Circles circle: does not see the 4 straight sides of the new shape."
+    "right": "2 triangles make B (square) · 2 squares make A (rectangle)",
+    "mistake": "Writes B two times: thinks 2 squares make a square."
    }
   },
   {

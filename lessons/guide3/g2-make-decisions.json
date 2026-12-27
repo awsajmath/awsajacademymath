@@ -75,11 +75,11 @@
   },
   {
    "n": 9,
-   "say": "64 is the whole and 26 is a part, so I subtract.",
-   "ask": "How many cookies are left?",
+   "say": "First I choose the sign. Then I look for a close ten.",
+   "ask": "What ten is close to 29?",
    "look_for": {
-    "right": "Subtract: 64 − 26 = 38",
-    "mistake": "Adding 64 + 26 = 90."
+    "right": "−. 34, 35. 64 − 29 = 35",
+    "mistake": "Writes 33: takes 1 more away. We put 1 back."
    }
   },
   {
@@ -166,10 +166,10 @@
   {
    "n": 19,
    "say": "Work alone, then check how you feel.",
-   "ask": "How many boxes does the machine pack?",
+   "ask": "Add or subtract? What is your quick way?",
    "look_for": {
-    "right": "Bar: whole ?, parts 46 and 37. Add: 46 + 37 = 83",
-    "mistake": "Writes 9: subtracts 46 − 37 instead of adding."
+    "right": "− · 73 − 50 = 23, 23 + 1 = 24 · 24. Other quick ways are right too.",
+    "mistake": "Writes 22: takes 50, then 1 more away."
    }
   },
   {

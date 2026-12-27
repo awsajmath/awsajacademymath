@@ -1,0 +1,230 @@
+{
+ "id": "G5_Calculate_angles",
+ "module": "g5_calculate_angles",
+ "gap": "The Exit asked only the straight line (180°), not the angles around a point (360°).",
+ "new": {
+  "exit-0": {
+   "item": "dict(wide=True, prompt=\"Find a and b.\", svg=__import__(\"defs._yb24\", fromlist=[\"hstack\"]).hstack(on_line([58], [\"58°\", \"a\"], R=150), at_point([0, 140, 245], [\"140°\", \"105°\", \"b\"], R=130), gap=50), work=AN(fr(\"a = {B} °\") + fr(\"b = {B} °\"), \"122\", \"115\"), a=\"a = 180° − 58° = 122°; b = 360° − 245° = 115°\")",
+   "g": {
+    "intro": "In this problem we use a straight line and a full turn.",
+    "teach": "Angles on a straight line make 180°. Angles around a point make 360°.",
+    "how": [
+     "a: straight line, 180 − 58 = 122°.",
+     "b: 140 + 105 = 245.",
+     "b: full turn, 360 − 245 = 115°."
+    ],
+    "say": "A straight line is *180°*. / 180 − 58 = [122]. | A full turn is *360°*. / 140 + 105 = [245]. / 360 − 245 = [115].",
+    "tier": "Find a only. The fact 180° is written.",
+    "watch": "Writing 32 for a (used 90). Response: “Is it a square corner or a straight line?”",
+    "concrete": [
+     "Lay a ruler: the edge is a straight line, 180°. Open 58°. The rest is a: 122°.",
+     "Turn all the way around a point: 360°. Put down 140° and 105°. The gap is b: 115°."
+    ],
+    "visual": [
+     "Draw a bar of 180: 58 and a. 180 − 58 = 122.",
+     "Draw a bar of 360: 140, 105 and b. 360 − 245 = 115."
+    ],
+    "words": "Is it a straight line or a full turn?",
+    "best": [
+     {
+      "k": "barmodel",
+      "mode": "partwhole",
+      "whole": 360,
+      "parts": [
+       140,
+       105,
+       "?"
+      ],
+      "answer": 115
+     },
+     {
+      "k": "barmodel",
+      "mode": "partwhole",
+      "whole": 180,
+      "parts": [
+       58,
+       "?"
+      ],
+      "answer": 122
+     },
+     {
+      "k": "angle",
+      "deg": 180,
+      "split": 58
+     }
+    ]
+   },
+   "g3": {
+    "say": "First say the fact: 180° or 360°.",
+    "ask": "Which one is a straight line? Which one is a full turn?",
+    "right": "a = 122° · b = 115°",
+    "mistake": "Writes a = 32°: takes 58 from 90, not from 180."
+   },
+   "steps": {
+    "goal": "We find: angle a and angle b.",
+    "steps": [
+     "58° and a are on a straight line. A straight line is 180°.",
+     "180° − 58° = 122°. a = 122°.",
+     "140°, 105° and b go around a point. A full turn is 360°.",
+     "Add the angles you know: 140° + 105° = 245°.",
+     "So 360° − 245° = 115°. b = 115°."
+    ],
+    "why": "A straight line is half a turn, 180°. A full turn is 360°.",
+    "say": [
+     "Straight line: 180 − 58 = 122.",
+     "140 + 105 = 245.",
+     "Full turn: 360 − 245 = 115."
+    ],
+    "answer": "a = 122° and b = 115°.",
+    "keep": [
+     [
+      {
+       "k": "angle",
+       "from": 0,
+       "parts": [
+        [
+         58,
+         "58°",
+         "b"
+        ],
+        [
+         122,
+         "a",
+         "y"
+        ]
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "straight line = 180°"
+       ],
+       "size": 32
+      }
+     ],
+     [
+      {
+       "k": "angle",
+       "from": 0,
+       "parts": [
+        [
+         58,
+         "58°",
+         "b"
+        ],
+        [
+         122,
+         "122°",
+         "y"
+        ]
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "180° − 58° = 122°"
+       ],
+       "size": 32
+      }
+     ],
+     [
+      {
+       "k": "angle",
+       "from": 0,
+       "parts": [
+        [
+         140,
+         "140°",
+         "b"
+        ],
+        [
+         105,
+         "105°",
+         "g"
+        ],
+        [
+         115,
+         "b",
+         "y"
+        ]
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "full turn = 360°"
+       ],
+       "size": 32
+      }
+     ],
+     [
+      {
+       "k": "angle",
+       "from": 0,
+       "parts": [
+        [
+         140,
+         "140°",
+         "b"
+        ],
+        [
+         105,
+         "105°",
+         "g"
+        ],
+        [
+         115,
+         "b",
+         "y"
+        ]
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "140° + 105° = 245°"
+       ],
+       "size": 32
+      }
+     ],
+     [
+      {
+       "k": "angle",
+       "from": 0,
+       "parts": [
+        [
+         140,
+         "140°",
+         "b"
+        ],
+        [
+         105,
+         "105°",
+         "g"
+        ],
+        [
+         115,
+         "115°",
+         "y"
+        ]
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "360° − 245° = 115°"
+       ],
+       "size": 32
+      }
+     ]
+    ],
+    "pic": {
+     "first": true,
+     "see": []
+    }
+   },
+   "line": "a = 122°, b = 115°. Shows: uses 180° and 360°.",
+   "materials": "1 protractor, 2 paper strips"
+  }
+ }
+}

@@ -84,11 +84,11 @@
   },
   {
    "n": 10,
-   "say": "2 is a small number, so count on.",
-   "ask": "Which number do we start with?",
+   "say": "I look at both numbers before I pick a way.",
+   "ask": "Is 1 of the numbers small?",
    "look_for": {
-    "right": "9 + 2 = 11",
-    "mistake": "Starts at 2 and counts on 9."
+    "right": "count on; 2 + 9 = 11",
+    "mistake": "Starts at 2 and counts on 9: slow, and easy to miss 1."
    }
   },
   {
@@ -165,10 +165,10 @@
   },
   {
    "n": 19,
-   "say": "9 is close to 10, so make 10 first.",
-   "ask": "What does 9 need to make 10?",
+   "say": "Work alone, then check how you feel.",
+   "ask": "Which number is close to 10?",
    "look_for": {
-    "right": "9 + 1 + 5 = 15",
+    "right": "make 10; 9 + 6 = 15",
     "mistake": "Writes 16: adds all of 6 to 10."
    }
   },

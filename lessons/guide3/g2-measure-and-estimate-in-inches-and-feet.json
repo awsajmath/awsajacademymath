@@ -84,11 +84,11 @@
   },
   {
    "n": 10,
-   "say": "A ruler is 1 foot long.",
-   "ask": "How many inches is 1 foot?",
+   "say": "The ribbon starts at 1, so count the gaps.",
+   "ask": "How many inches long is the ribbon?",
    "look_for": {
-    "right": "12 inches",
-    "mistake": "Writes 10: stops counting at 10, not at the end of the ruler."
+    "right": "4 inches (from 1 to 5)",
+    "mistake": "Writing 5: the end number."
    }
   },
   {
@@ -120,11 +120,11 @@
   },
   {
    "n": 14,
-   "say": "The ribbon starts at 1, so count the gaps.",
-   "ask": "How many inches long is the ribbon?",
+   "say": "A ruler is 1 foot long.",
+   "ask": "How many inches is 1 foot?",
    "look_for": {
-    "right": "4 inches (from 1 to 5)",
-    "mistake": "Writing 5: the end number."
+    "right": "12 inches",
+    "mistake": "Writes 10: stops counting at 10, not at the end of the ruler."
    }
   },
   {
@@ -220,10 +220,10 @@
   {
    "n": 25,
    "say": "Work alone, then check how you feel.",
-   "ask": "About how long is a bed?",
+   "ask": "Where does the spoon start?",
    "look_for": {
-    "right": "c) 6 feet",
-    "mistake": "Circles 6 inches: that is about as long as a pencil."
+    "right": "1: 7 inches · 2: 6 feet",
+    "mistake": "2: circles 6 inches: that is about as long as a hand."
    }
   },
   {

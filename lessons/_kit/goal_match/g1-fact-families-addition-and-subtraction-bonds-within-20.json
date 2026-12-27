@@ -1,0 +1,11 @@
+{
+ "id": "G1_Fact_families_addition_and_subtraction_bonds_within_20",
+ "module": "g1_fact_families_addition_and_subtraction_bonds_within_20",
+ "gap": "The goal and the Exit ask for all 4 facts. No You Do asked for a whole fact family.",
+ "swap": [
+  [
+   "youdo-0",
+   "youdo-9"
+  ]
+ ]
+}

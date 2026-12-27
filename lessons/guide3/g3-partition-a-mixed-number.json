@@ -193,10 +193,10 @@
   {
    "n": 22,
    "say": "Do the exit ticket on your own.",
-   "ask": "What is the fraction part of 4 2/3?",
+   "ask": "You take 2 wholes from 3 and 4 ninths. What is left?",
    "look_for": {
-    "right": "4 and 2/3",
-    "mistake": "Writes 4 and 2: drops the denominator."
+    "right": "4/9 and 1 4/9",
+    "mistake": "Writes 4/9 in both: forgets the whole that is left."
    }
   },
   {

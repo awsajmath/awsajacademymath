@@ -111,11 +111,11 @@
   },
   {
    "n": 13,
-   "say": "Let's draw the other half of the triangle.",
-   "ask": "What does the other half look like?",
+   "say": "Fold it in your head. Do the 2 parts match?",
+   "ask": "Which circle has 2 equal parts?",
    "look_for": {
-    "right": "A matching half. Its corner is 2 squares from the line.",
-    "mistake": "Draws a bigger half: the 2 sides do not match."
+    "right": "B",
+    "mistake": "Circles A or C: does not check that the parts are equal."
    }
   },
   {
@@ -165,11 +165,11 @@
   },
   {
    "n": 19,
-   "say": "Now try this one on your own.",
-   "ask": "What will the 2 halves look like together?",
+   "say": "Let's show a half in 3 different ways.",
+   "ask": "How else can you split it in half?",
    "look_for": {
-    "right": "a matching half on the right",
-    "mistake": "Draws a half that does not match."
+    "right": "for example: up and down, across, corner to corner",
+    "mistake": "Draws the same line 3 times: not 3 ways."
    }
   },
   {
@@ -177,7 +177,7 @@
    "say": "Mark your work with a colored pen.",
    "ask": "Which problems did you get right?",
    "look_for": {
-    "right": "1: any line through the middle · 2: a line through the middle: up and down, across or corner to · 3: color one of the 2 parts · 4: color one of the 2 triangles · 5: a line from the top dip straight down to the point · 6: a matching half on the right",
+    "right": "1: any line through the middle · 2: a line through the middle: up and down, across or corner to · 3: color one of the 2 parts · 4: color one of the 2 triangles · 5: a line from the top dip straight down to the point · 6: for example: up and down, across, corner to corner",
     "mistake": "Box 1: draws near the edge: the parts are not equal."
    }
   },
@@ -210,11 +210,11 @@
   },
   {
    "n": 24,
-   "say": "Let's show a half in 3 different ways.",
-   "ask": "How else can you split it in half?",
+   "say": "Now try this one on your own.",
+   "ask": "What will the 2 halves look like together?",
    "look_for": {
-    "right": "for example: up and down, across, corner to corner",
-    "mistake": "Draws the same line 3 times: not 3 ways."
+    "right": "a matching half on the right",
+    "mistake": "Draws a half that does not match."
    }
   }
  ]

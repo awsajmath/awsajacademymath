@@ -1,0 +1,11 @@
+{
+ "id": "G4_Measure_angles_up_to_180",
+ "module": "g4_measure_angles_up_to_180",
+ "gap": "The protractor was already in place in every I Do. Students place it alone in You Do 3. One I Do now shows how to place it.",
+ "swap": [
+  [
+   "ido-2",
+   "exit-1"
+  ]
+ ]
+}

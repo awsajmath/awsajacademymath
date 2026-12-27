@@ -23,7 +23,7 @@
    "n": 1,
    "prompt": "Multiply or divide.",
    "kind": "text",
-   "answer_line": "5 × 7 = ___  24 ÷ 8 = ___\n12 × 10 = ___  90 ÷ 9 = ___",
+   "answer_line": "12 × 10 = ⟦120⟧\n60 ÷ 12 = ⟦5⟧",
    "read_aloud": "Say: \"Multiply or divide.\"",
    "ccss": "3.OA.B.6, 3.OA.C.7",
    "source_lesson": {
@@ -31,13 +31,13 @@
     "url": "lessons/g3-12-times-table-and-division-facts/",
     "problem": "Exit 1"
    },
-   "answer": "35, 3, 120, 10",
-   "answer_full": "35, 3, 120, 10",
-   "work": "<p class=\"frame\">5 × 7 = <span class=\"box\"></span>&emsp;24 ÷ 8 = <span class=\"box\"></span></p><p class=\"frame\">12 × 10 = <span class=\"box\"></span>&emsp;90 ÷ 9 = <span class=\"box\"></span></p>",
+   "answer": "120, 5",
+   "answer_full": "120, 5",
+   "work": "<p class=\"frame\">12 × 10 = <span class=\"box\" data-an=\"120\"></span></p><p class=\"frame\">60 ÷ 12 = <span class=\"box\" data-an=\"5\"></span></p>",
    "teacher": {
-    "introduce": "In this problem we check mixed facts.",
-    "ell": "Read each fact aloud.",
-    "tier2": "Read aloud."
+    "introduce": "In this problem we multiply 12 and divide by 12.",
+    "ell": "Students say: “I read the *sign* first. | 12 × 10 = [120]. / 5 groups of 12 is 60. / 60 ÷ 12 = [5].”",
+    "tier2": "Do 24 ÷ 12 first: 12, 24. That is 2."
    }
   },
   {

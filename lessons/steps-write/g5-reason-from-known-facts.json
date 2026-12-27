@@ -224,38 +224,23 @@
   "fill": ["60", "80", "480"]
  },
  "wedo-2": {
-  "asks": {"n": 4, "1": "Both numbers are 1 less. Does the difference change?"},
-  "goal": "We decide: is each number sentence True or False?",
+  "goal": "We decide: is each new fact true or false?",
   "steps": [
-   "6,000 − 2,000 = 4,000.",
-   "5,999 − 1,999: both numbers are 1 less. The difference is still 4,000. True.",
-   "6,000 − 1,999: only 1 number is 1 less. 1 + 4,000 = 4,001. False.",
-   "So the first is True and the second is False: 6,000 − 1,999 = 4,001."
+   "Start with the fact: 9 × 7 = 63. So 63 ÷ 7 = 9.",
+   "630 is 63 tens. 63 tens ÷ 7 = 9 tens = 90.",
+   "So the first one is True. Now look at 0.9 × 7.",
+   "0.9 is 9 tenths. 9 tenths × 7 = 63 tenths = 6.3.",
+   "So 0.9 × 7 = 6.3, not 63. The second one is False."
   ],
-  "why": "When both numbers change the same way, the difference stays the same.",
+  "why": "630 is 10 times 63. 0.9 is 10 times smaller than 9. The answers change in the same way.",
   "say": [
-   "Both numbers are 1 less.",
-   "The difference stays the same.",
-   "Only one number changed.",
-   "The difference is 1 more."
+   "I know 9 × 7 = 63.",
+   "630 ÷ 7 = 90 is true.",
+   "0.9 × 7 is 6.3."
   ],
-  "answer": "The first is True. The second is False: 6,000 − 1,999 = 4,001.",
-  "pic": {
-   "fp": "w6dset",
-   "make": [
-    ["Make 2 pieces of number line with tape. One is near 2,000 and one is near 6,000.", [{"k": "line", "lo": 1997, "hi": 2003, "step": 1, "pts": [[2000, null]]}, {"k": "line", "lo": 5997, "hi": 6003, "step": 1, "pts": [[6000, null]]}]],
-    ["Sentence 1: slide both counters to 1,999 and 5,999. Did both move the same way?", [{"k": "line", "lo": 1997, "hi": 2003, "step": 1, "pts": [[1999, null]], "jumps": [[2000, 1999, "1 left"]]}, {"k": "line", "lo": 5997, "hi": 6003, "step": 1, "pts": [[5999, null]], "jumps": [[6000, 5999, "1 left"]]}]],
-    ["Sentence 2: put them back. Slide only one, to 1,999. What happens to the gap between them?", [{"k": "line", "lo": 1997, "hi": 2003, "step": 1, "pts": [[1999, null]], "jumps": [[2000, 1999, "1 left"]]}, {"k": "line", "lo": 5997, "hi": 6003, "step": 1, "pts": [[6000, null]]}]]
-   ],
-   "see": [
-    ["Show 6,000 − 2,000 on a number line. The gap is 4,000.", {"k": "line", "lo": 0, "hi": 7000, "step": 1000, "lab": [0, 2000, 4000, 6000], "pts": [[2000, null], [6000, null]], "jumps": [[2000, 6000, "4,000"]]}],
-    ["Sentence 1: 2,000 and 6,000 both move 1 left. The gap keeps its size.", [{"k": "line", "lo": 1997, "hi": 2003, "step": 1, "pts": [[1999, null]], "jumps": [[2000, 1999, "1 left"]]}, {"k": "line", "lo": 5997, "hi": 6003, "step": 1, "pts": [[5999, null]], "jumps": [[6000, 5999, "1 left"]]}]],
-    ["Sentence 2: only 2,000 moves 1 left. 6,000 stays. The gap gets 1 longer.", [{"k": "line", "lo": 1997, "hi": 2003, "step": 1, "pts": [[1999, null]], "jumps": [[2000, 1999, "1 left"]]}, {"k": "line", "lo": 5997, "hi": 6003, "step": 1, "pts": [[6000, null]]}]],
-    ["Count on from 1,999 to 6,000: first 1, then 4,000. Is this gap 4,000?", {"k": "open", "stops": ["1,999", "2,000", "6,000"], "at": [0, 20, 100], "jumps": [[0, 1, "+ 1"], [1, 2, "+ 4,000"]]}],
-    ["So circle True or False for each sentence.", {"k": "cards", "items": [["5,999 − 1,999 = 6,000 − 2,000", "True or False?"], ["6,000 − 1,999 = 4,000", "True or False?"]], "w": 1}]
-   ]
-  },
-  "fill": ["=True", "=False"]
+  "answer": "630 ÷ 7 = 90 is True. 0.9 × 7 = 63 is False: it is 6.3.",
+  "keep": [[{"k": "arr", "r": 9, "c": 7, "as": "dot", "top": "7", "side": "9", "h": 230}, {"k": "eq", "rows": ["63 ÷ 7 = 9"], "size": 36}], {"k": "bar", "rows": [{"n": [7, 9, "9 tens", "b"], "top": "63 tens"}]}, {"k": "eq", "rows": ["630 ÷ 7 = 90 ✓", "0.9 × 7 = ?"], "size": 36}, {"k": "pv", "cols": "T O t", "rows": [["9 × 7", "63"], ["0.9 × 7", "6.3"]]}, {"k": "eq", "rows": ["630 ÷ 7 = 90 ✓", "0.9 × 7 = 6.3, not 63"], "size": 32}],
+  "pic": {"first": true, "see": []}
  },
  "youdo-1": {
   "goal": "We find: 360 ÷ 4 and 360 ÷ 9. We use 9 × 4 = 36.",

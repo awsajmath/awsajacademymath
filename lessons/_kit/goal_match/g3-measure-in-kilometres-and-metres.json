@@ -1,0 +1,475 @@
+{
+ "id": "G3_Measure_in_kilometres_and_metres",
+ "module": "g3_measure_in_kilometres_and_metres",
+ "gap": "We Do and You Do change meters to kilometers, but no I Do shows it, and the Exit asks only for the fact 1 km = 1,000 m.",
+ "new": {
+  "ido-1": {
+   "item": "dict(OLD, prompt=\"Change the units. Then circle the greater distance.\", work=AN(frs(\"6 km 200 m = {B} m\", \"6,020 m = {B} km {B} m\"), \"6,200\", \"6\", \"20\"), a=\"6,200 m; 6 km 20 m. 6 km 200 m is greater.\", notes=\"Souq: 6 km = 6,000 m. 6,000 + 200 = 6,200 m. Beach: 6,020 m is 6,000 m and 20 m. 6,000 m = 6 km, so it is 6 km 20 m. 200 m is more than 20 m.\")",
+   "g": {
+    "intro": "In this problem we change km to m, and m to km. Then we compare.",
+    "teach": "1 km is 1,000 m. The thousands tell the kilometers. The rest is meters.",
+    "how": [
+     "6 km 200 m = 6,000 m + 200 m = 6,200 m.",
+     "6,020 m = 6,000 m + 20 m = 6 km 20 m.",
+     "200 m is more than 20 m. Circle 6 km 200 m."
+    ],
+    "say": "6 km 200 m = [6,200] m. | 6,020 m is / 6,000 m and 20 m. / That is [6] km [20] m. | [6 km 200 m] is greater.",
+    "tier": "Do 6,000 m = 6 km first. Then add the 20 m.",
+    "watch": "Writing 6 km 200 m for 6,020 m. Response: “Look at the hundreds. 6,020 has 0 hundreds.”",
+    "concrete": [
+     "Build 6,020 with place value counters: 6 thousands, 2 tens.",
+     "Exchange each thousand for a 1 km card: 6 km.",
+     "The 2 tens are 20 m."
+    ],
+    "visual": [
+     "Draw 6 bars of 1,000 m. Write 1 km on each.",
+     "Draw a small bar: 20 m.",
+     "Write 6 km 20 m."
+    ],
+    "words": "How many thousands? That is the kilometers. What is left? That is the meters.",
+    "best": [
+     {
+      "k": "convert",
+      "pair": "km-m"
+     },
+     {
+      "k": "partwhole",
+      "whole": 6020,
+      "parts": [
+       6000,
+       20
+      ]
+     },
+     {
+      "k": "base10",
+      "a": 6200,
+      "b": 6020,
+      "op": "show"
+     }
+    ]
+   },
+   "g3": {
+    "say": "The thousands tell me the kilometers. The rest is meters.",
+    "ask": "How many thousands are in 6,020?",
+    "right": "6,200 m; 6 km 20 m. 6 km 200 m is greater.",
+    "mistake": "Writes 6 km 200 m for 6,020 m: does not see the 0 hundreds."
+   },
+   "steps": {
+    "goal": "We find: 6 km 200 m in meters, and 6,020 m in km and m. Then we compare.",
+    "steps": [
+     "1 km = 1,000 m, so 6 km 200 m = 6,000 + 200 = 6,200 m.",
+     "6,020 m is 6,000 m and 20 m.",
+     "6,000 m = 6 km, so 6,020 m = 6 km 20 m.",
+     "So circle 6 km 200 m. 200 m is more than 20 m."
+    ],
+    "why": "Every 1,000 m makes 1 km. The meters that are left stay meters.",
+    "say": [
+     "The thousands are kilometers.",
+     "The rest is meters.",
+     "6 km 200 m is greater."
+    ],
+    "answer": "6,200 m. 6,020 m = 6 km 20 m. Circle 6 km 200 m.",
+    "keep": [
+     [
+      {
+       "k": "bar",
+       "rows": [
+        {
+         "parts": [
+          [
+           1000,
+           "1 km",
+           "b"
+          ],
+          [
+           1000,
+           "1 km",
+           "b"
+          ],
+          [
+           1000,
+           "1 km",
+           "b"
+          ],
+          [
+           1000,
+           "1 km",
+           "b"
+          ],
+          [
+           1000,
+           "1 km",
+           "b"
+          ],
+          [
+           1000,
+           "1 km",
+           "b"
+          ],
+          [
+           200,
+           "",
+           "g"
+          ]
+         ],
+         "top": "6 km 200 m"
+        }
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "6,000 + 200 = 6,200 m"
+       ]
+      }
+     ],
+     [
+      {
+       "k": "bar",
+       "rows": [
+        {
+         "parts": [
+          [
+           6000,
+           "6,000 m",
+           "b"
+          ],
+          [
+           600,
+           "20 m",
+           "g"
+          ]
+         ],
+         "top": "6,020 m"
+        }
+       ]
+      }
+     ],
+     [
+      {
+       "k": "bar",
+       "rows": [
+        {
+         "parts": [
+          [
+           1000,
+           "1 km",
+           "b"
+          ],
+          [
+           1000,
+           "1 km",
+           "b"
+          ],
+          [
+           1000,
+           "1 km",
+           "b"
+          ],
+          [
+           1000,
+           "1 km",
+           "b"
+          ],
+          [
+           1000,
+           "1 km",
+           "b"
+          ],
+          [
+           1000,
+           "1 km",
+           "b"
+          ],
+          [
+           600,
+           "20 m",
+           "g"
+          ]
+         ],
+         "top": "6,020 m"
+        }
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "6,020 m = 6 km 20 m"
+       ]
+      }
+     ],
+     [
+      {
+       "k": "eq",
+       "rows": [
+        "6 km 200 m > 6 km 20 m"
+       ]
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "opt",
+         [
+          [
+           "6 km 200 m",
+           "now"
+          ],
+          "6,020 m"
+         ],
+         {
+          "per": 4
+         }
+        ]
+       ]
+      }
+     ]
+    ],
+    "pic": {
+     "first": true,
+     "see": []
+    }
+   },
+   "materials": "place value counters, 6 cards that say 1 km",
+   "draw": [
+    [
+     "ring",
+     1,
+     3,
+     366,
+     86,
+     "r"
+    ]
+   ]
+  },
+  "exit-0": {
+   "item": "dict(prompt=\"Convert.\", work=AN(frs(\"8,400 m\", \"= {B} km {B} m\"), \"8\", \"400\"), a=\"8 km 400 m\")",
+   "g": {
+    "intro": "In this problem we change meters to kilometers and meters.",
+    "teach": "1,000 m is 1 km. 8,400 m is 8 thousands and 400 more: 8 km 400 m.",
+    "how": [
+     "Look at the thousands: 8. That is 8 km.",
+     "Look at what is left: 400. That is 400 m.",
+     "Write 8 km 400 m."
+    ],
+    "say": "The *thousands* are kilometers. | 8,400 m = / [8] km [400] m.",
+    "tier": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+    "watch": "Writing 84 km or 8 km 4 m. Note it.",
+    "concrete": [
+     "Build 8,400 with place value counters: 8 thousands, 4 hundreds.",
+     "Exchange each thousand for a 1 km card: 8 km.",
+     "Count the hundreds: 400 m."
+    ],
+    "visual": [
+     "Draw 8 bars of 1,000 m. Write 1 km on each.",
+     "Draw a small bar: 400 m.",
+     "Write 8 km 400 m."
+    ],
+    "words": "How many thousands? What is left?",
+    "best": [
+     {
+      "k": "convert",
+      "pair": "km-m"
+     },
+     {
+      "k": "partwhole",
+      "whole": 8400,
+      "parts": [
+       8000,
+       400
+      ]
+     },
+     {
+      "k": "base10",
+      "a": 8400,
+      "op": "show"
+     }
+    ]
+   },
+   "g3": {
+    "say": "Do the exit ticket on your own.",
+    "ask": "How many kilometers are in 8,400 m?",
+    "right": "1: 8 km 400 m · 2: a) 5 km 600 m (5,600 m)",
+    "mistake": "Writes 8 km 4 m: reads the 4 hundreds as 4."
+   },
+   "steps": {
+    "goal": "We find: 8,400 m = ? km ? m.",
+    "steps": [
+     "1,000 m = 1 km. Look for the thousands.",
+     "8,400 is 8,000 and 400.",
+     "8,000 m = 8 km. 400 m are left.",
+     "So 8,400 m = 8 km 400 m."
+    ],
+    "why": "Every 1,000 m makes 1 km. The meters that are left stay meters.",
+    "say": [
+     "The thousands are kilometers.",
+     "The rest is meters.",
+     "8 km 400 m."
+    ],
+    "answer": "8,400 m = 8 km 400 m.",
+    "keep": [
+     {
+      "k": "pv",
+      "cols": "Th H T O",
+      "rows": [
+       [
+        "8,400 m",
+        "8,400"
+       ]
+      ],
+      "hl": [
+       "Th"
+      ]
+     },
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "parts": [
+         [
+          8000,
+          "8,000 m",
+          "b"
+         ],
+         [
+          1300,
+          "400 m",
+          "g"
+         ]
+        ],
+        "top": "8,400 m"
+       }
+      ]
+     },
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "parts": [
+         [
+          1000,
+          "1 km",
+          "b"
+         ],
+         [
+          1000,
+          "1 km",
+          "b"
+         ],
+         [
+          1000,
+          "1 km",
+          "b"
+         ],
+         [
+          1000,
+          "1 km",
+          "b"
+         ],
+         [
+          1000,
+          "1 km",
+          "b"
+         ],
+         [
+          1000,
+          "1 km",
+          "b"
+         ],
+         [
+          1000,
+          "1 km",
+          "b"
+         ],
+         [
+          1000,
+          "1 km",
+          "b"
+         ],
+         [
+          1300,
+          "400 m",
+          "g"
+         ]
+        ],
+        "top": "8,400 m"
+       }
+      ]
+     },
+     [
+      {
+       "k": "bar",
+       "rows": [
+        {
+         "parts": [
+          [
+           1000,
+           "1 km",
+           "b"
+          ],
+          [
+           1000,
+           "1 km",
+           "b"
+          ],
+          [
+           1000,
+           "1 km",
+           "b"
+          ],
+          [
+           1000,
+           "1 km",
+           "b"
+          ],
+          [
+           1000,
+           "1 km",
+           "b"
+          ],
+          [
+           1000,
+           "1 km",
+           "b"
+          ],
+          [
+           1000,
+           "1 km",
+           "b"
+          ],
+          [
+           1000,
+           "1 km",
+           "b"
+          ],
+          [
+           1300,
+           "400 m",
+           "g"
+          ]
+         ],
+         "top": "8,400 m"
+        }
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "8,400 m = 8 km 400 m"
+       ]
+      }
+     ]
+    ],
+    "pic": {
+     "first": true,
+     "see": []
+    }
+   },
+   "line": "Changes meters to kilometers and meters.",
+   "materials": "place value counters",
+   "pick": [
+    0
+   ]
+  }
+ }
+}

@@ -31,6 +31,7 @@
   "51755ea8a5": "3 thousands, 2 hundreds, / 1 ten, 5 ones. / The *comma* goes after the thousands. | The number is [3,215].",
   "d7d8859d47": "The digit's *place* / gives its value. | The 6 is in the [hundreds]. / It is worth [600].",
   "fd1b8fbc88": "5 hundreds are 500. | [3],[5][0][7]",
-  "e4921a5b1e": "A counter / is worth more in a bigger place. | [3,210]"
+  "e4921a5b1e": "A counter / is worth more in a bigger place. | [3,210]",
+  "963a4af44a": "I *count* each place. | The number is [4,263]. / The 2 is worth [200]."
  }
 }

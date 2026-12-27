@@ -75,11 +75,11 @@
   },
   {
    "n": 9,
-   "say": "IV is 5 − 1, and VI is 5 + 1.",
-   "ask": "What is VI?",
+   "say": "Before: take away. After: add.",
+   "ask": "Is the I before or after the V?",
    "look_for": {
-    "right": "4 · 6",
-    "mistake": "Mixing up IV and VI."
+    "right": "IV = 4 · 6 = VI",
+    "mistake": "Writes IV for 6: puts the I before the V."
    }
   },
   {
@@ -183,11 +183,11 @@
   },
   {
    "n": 21,
-   "say": "Work alone, then check how you feel.",
-   "ask": "What is IX?",
+   "say": "Show me what you learned today on your own.",
+   "ask": "What is XI? How do we write 9?",
    "look_for": {
-    "right": "9 · 11",
-    "mistake": "Writes 11 for IX: adds the I instead of taking it away."
+    "right": "XI = 11 · 9 = IX",
+    "mistake": "Writes XI for 9: puts the I after the X."
    }
   },
   {

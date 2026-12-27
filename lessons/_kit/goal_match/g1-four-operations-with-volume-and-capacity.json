@@ -1,0 +1,382 @@
+{
+ "id": "G1_Four_operations_with_volume_and_capacity",
+ "module": "g1_four_operations_with_volume_and_capacity",
+ "gap": "The goal says divide. The Exit never asked it and no I Do showed it.",
+ "new": {
+  "exit-1": {
+   "item": "dict(wide=True, prompt=\"6 bottles hold 10 L each. Find the total. Then share it equally into 2 tanks.\", svg=\"\", work=AN(fr(\"6 × 10 L = {B} L\") + fr(\"Each tank: {B} L\"), \"60\", \"30\"), a=\"60 L; 30 L\")",
+   "g": {
+    "intro": "In this problem we multiply. Then we share equally.",
+    "teach": "6 bottles of 10 L is 6 × 10 = 60 L. Share 60 L into 2 equal parts: 30 L in each tank.",
+    "how": [
+     "Read it two times. Class echo: teacher reads, class says it back.",
+     "Count in 10s, 6 times: 60 L.",
+     "Share 6 tens into 2 tanks: 3 tens in each.",
+     "Write 60 and 30."
+    ],
+    "say": "6 bottles, 10 L each. / 6 × 10 = [60] L. | *Share equally* into 2. / Each tank has [30] L.",
+    "tier": "Use 6 ten rods. Count them. Then share them into 2 cups.",
+    "watch": "Writing 16 (adds). Response: “Each bottle has 10 L. Count in 10s.”",
+    "concrete": [
+     "Put out 6 ten rods. 1 rod is one bottle of 10 L.",
+     "Count in 10s: 60.",
+     "Share the rods into 2 cups: 3 rods in each. That is 30."
+    ],
+    "visual": [
+     "Draw 6 boxes. Write 10 in each.",
+     "Draw a bar of 60. Cut it into 2 equal parts: 30 and 30."
+    ],
+    "words": "Equal bottles: multiply. Share equally: divide.",
+    "best": [
+     {
+      "k": "barmodel",
+      "mode": "equal",
+      "groups": 6,
+      "each": 10,
+      "total": "?"
+     },
+     {
+      "k": "sharemat",
+      "total": 6,
+      "groups": 2,
+      "mode": "share",
+      "answer": 3
+     },
+     {
+      "k": "barmodel",
+      "mode": "share",
+      "groups": 2,
+      "each": "?",
+      "total": 60
+     }
+    ]
+   },
+   "steps": {
+    "goal": "We find: how much is in all. Then how much is in each tank.",
+    "steps": [
+     "There are 6 bottles. Each has 10 L.",
+     "Count in 10s: 10, 20, 30, 40, 50, 60. The total is 60 L.",
+     "60 is 6 tens. Share 6 tens into 2 equal parts.",
+     "So each tank has 3 tens. That is 30 L."
+    ],
+    "why": "30 and 30 make 60, so the 2 tanks are equal.",
+    "say": [
+     "6 × 10 = 60 L.",
+     "Share 6 tens into 2.",
+     "Each tank has 30 L."
+    ],
+    "answer": "The total is 60 L. Each tank has 30 L.",
+    "keep": [
+     {
+      "k": "gk",
+      "p": [
+       [
+        "grp",
+        6,
+        1,
+        {
+         "k": "box",
+         "t": "10 L",
+         "lab": "bottle"
+        }
+       ]
+      ]
+     },
+     [
+      {
+       "k": "gk",
+       "p": [
+        [
+         "grp",
+         6,
+         1,
+         {
+          "k": "box",
+          "t": "10 L",
+          "lab": [
+           "10",
+           "20",
+           "30",
+           "40",
+           "50",
+           "60"
+          ]
+         }
+        ]
+       ]
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "eq",
+         "6 × 10 L = {b:60 L}",
+         36
+        ]
+       ]
+      }
+     ],
+     {
+      "k": "gk",
+      "p": [
+       [
+        "b10",
+        0,
+        6,
+        0,
+        {
+         "lab": "6 tens: share into 2"
+        }
+       ]
+      ]
+     },
+     {
+      "k": "gk",
+      "p": [
+       [
+        "bar",
+        [
+         [
+          "tank 1",
+          [
+           [
+            10,
+            "10",
+            "r"
+           ],
+           [
+            10,
+            "10",
+            "r"
+           ],
+           [
+            10,
+            "10",
+            "r"
+           ]
+          ]
+         ],
+         [
+          "tank 2",
+          [
+           [
+            10,
+            "10",
+            "b"
+           ],
+           [
+            10,
+            "10",
+            "b"
+           ],
+           [
+            10,
+            "10",
+            "b"
+           ]
+          ]
+         ]
+        ],
+        {}
+       ],
+       [
+        "eq",
+        "each tank: {b:30 L}",
+        36
+       ]
+      ]
+     }
+    ]
+   },
+   "g3": {
+    "say": "Show me what you learned today on your own.",
+    "ask": "Add or subtract? Then: how much is in each tank?",
+    "right": "1: 85 mL; 15 mL · 2: 60 L; 30 L",
+    "mistake": "Writes 16 L for 6 × 10 L, adding."
+   },
+   "line": "Multiplies, then shares equally.",
+   "materials": "6 ten rods, 2 cups"
+  },
+  "ido-2": {
+   "item": "dict(prompt=\"4 bottles hold 10 L each. Find the total. Then share it equally into 2 tanks.\", svg=bottles(4, \"10 L\"), work=AN(fr(\"4 × 10 L = {B} L\") + fr(\"Each tank: {B} L\"), \"40\", \"20\"), a=\"40 L; 20 L\", notes=\"4 equal bottles of 10 L: count 10, 20, 30, 40. The total is 40 L. Share 4 tens into 2 tanks: 2 tens in each. Each tank has 20 L.\")",
+   "g": {
+    "intro": "In this problem we multiply. Then we share equally.",
+    "teach": "4 bottles of 10 L is 4 × 10 = 40 L. Share 40 L into 2 equal parts: 20 L in each tank.",
+    "how": [
+     "Read it two times. Class echo: teacher reads, class says it back.",
+     "Count in 10s, 4 times: 40 L.",
+     "Share 4 tens into 2 tanks: 2 tens in each.",
+     "Write 40 and 20."
+    ],
+    "say": "4 bottles, 10 L each. / 4 × 10 = [40] L. | *Share equally* into 2. / Each tank has [20] L.",
+    "tier": "Use 4 ten rods. Count them. Then share them into 2 cups.",
+    "watch": "Writing 14 (adds). Response: “Each bottle has 10 L. Count in 10s.”",
+    "concrete": [
+     "Put out 4 ten rods. 1 rod is one bottle of 10 L.",
+     "Count in 10s: 40.",
+     "Share the rods into 2 cups: 2 rods in each. That is 20."
+    ],
+    "visual": [
+     "Draw 4 boxes. Write 10 in each.",
+     "Draw a bar of 40. Cut it into 2 equal parts: 20 and 20."
+    ],
+    "words": "Equal bottles: multiply. Share equally: divide.",
+    "best": [
+     {
+      "k": "barmodel",
+      "mode": "equal",
+      "groups": 4,
+      "each": 10,
+      "total": "?"
+     },
+     {
+      "k": "sharemat",
+      "total": 4,
+      "groups": 2,
+      "mode": "share",
+      "answer": 2
+     },
+     {
+      "k": "barmodel",
+      "mode": "share",
+      "groups": 2,
+      "each": "?",
+      "total": 40
+     }
+    ]
+   },
+   "steps": {
+    "goal": "We find: how much is in all. Then how much is in each tank.",
+    "steps": [
+     "There are 4 bottles. Each has 10 L.",
+     "Count in 10s: 10, 20, 30, 40. The total is 40 L.",
+     "40 is 4 tens. Share 4 tens into 2 equal parts.",
+     "So each tank has 2 tens. That is 20 L."
+    ],
+    "why": "20 and 20 make 40, so the 2 tanks are equal.",
+    "say": [
+     "4 × 10 = 40 L.",
+     "Share 4 tens into 2.",
+     "Each tank has 20 L."
+    ],
+    "answer": "The total is 40 L. Each tank has 20 L.",
+    "keep": [
+     {
+      "k": "gk",
+      "p": [
+       [
+        "grp",
+        4,
+        1,
+        {
+         "k": "box",
+         "t": "10 L",
+         "lab": "bottle"
+        }
+       ]
+      ]
+     },
+     [
+      {
+       "k": "gk",
+       "p": [
+        [
+         "grp",
+         4,
+         1,
+         {
+          "k": "box",
+          "t": "10 L",
+          "lab": [
+           "10",
+           "20",
+           "30",
+           "40"
+          ]
+         }
+        ]
+       ]
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "eq",
+         "4 × 10 L = {b:40 L}",
+         36
+        ]
+       ]
+      }
+     ],
+     {
+      "k": "gk",
+      "p": [
+       [
+        "b10",
+        0,
+        4,
+        0,
+        {
+         "lab": "4 tens: share into 2"
+        }
+       ]
+      ]
+     },
+     {
+      "k": "gk",
+      "p": [
+       [
+        "bar",
+        [
+         [
+          "tank 1",
+          [
+           [
+            10,
+            "10",
+            "r"
+           ],
+           [
+            10,
+            "10",
+            "r"
+           ]
+          ]
+         ],
+         [
+          "tank 2",
+          [
+           [
+            10,
+            "10",
+            "b"
+           ],
+           [
+            10,
+            "10",
+            "b"
+           ]
+          ]
+         ]
+        ],
+        {}
+       ],
+       [
+        "eq",
+        "each tank: {b:20 L}",
+        36
+       ]
+      ]
+     }
+    ]
+   },
+   "g3": {
+    "say": "Equal bottles: I count in 10s. Then I share equally into 2.",
+    "ask": "How many tens does each tank get?",
+    "right": "40 L; 20 L",
+    "mistake": "Writes 14 L: adds 4 and 10."
+   },
+   "materials": "4 ten rods, 2 cups"
+  }
+ }
+}

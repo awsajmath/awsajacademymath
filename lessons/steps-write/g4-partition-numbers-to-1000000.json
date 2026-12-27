@@ -79,21 +79,22 @@
   "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
  },
  "exit-1": {
-  "goal": "We find: the number for 70,000 + 500 + 9.",
+  "goal": "We find: the missing part of 58,274.",
   "steps": [
-   "70,000 is 7 ten thousands. 500 is 5 hundreds. 9 is 9 ones.",
-   "The thousands and the tens are empty. What digit holds an empty place?",
-   "So write 0 in the thousands and the tens. 70,000 + 500 + 9 = 70,509."
+   "58,274 has 8 thousands and 2 hundreds. Only 7,000 is written.",
+   "Exchange the other 1 thousand for 10 hundreds.",
+   "10 hundreds + 2 hundreds = 12 hundreds.",
+   "So 12 hundreds is 1,200. The missing part is 1,200."
   ],
-  "why": "Each part fills one place; 0 holds the thousands and tens.",
+  "why": "An exchange does not change the value: 7,000 + 1,200 = 8,200.",
   "say": [
-   "Each part fills one place.",
-   "Write 0 in an empty place.",
-   "70,509."
+   "Exchange 1 thousand.",
+   "Now I have 12 hundreds.",
+   "12 hundreds is 1,200."
   ],
-  "answer": "70,000 + 500 + 9 = 70,509.",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
-  "keep": [{"k": "tab", "head": ["TTh", "Th", "H", "T", "O"], "rows": [["7", "", "5", "", "9"]]}, {"k": "tab", "head": ["TTh", "Th", "H", "T", "O"], "rows": [["7", "?", "5", "?", "9"]], "hc": [1, 3]}, [{"k": "tab", "head": ["TTh", "Th", "H", "T", "O"], "rows": [["7", "0", "5", "0", "9"]], "hc": [1, 3]}, {"k": "eq", "rows": ["70,000 + 500 + 9 = 70,509"]}]]
+  "answer": "58,274 = 50,000 + 7,000 + 1,200 + 70 + 4.",
+  "keep": [{"k": "tab", "head": ["TTh", "Th", "H", "T", "O"], "rows": [["5", "8", "2", "7", "4"]], "hc": [1]}, {"k": "tab", "head": ["", "TTh", "Th", "H", "T", "O"], "rows": [["start", "5", "8", "2", "7", "4"], ["exchange", "5", "7", "10 + 2", "7", "4"]], "first": true, "hc": [2, 3]}, [{"k": "tab", "head": ["", "TTh", "Th", "H", "T", "O"], "rows": [["start", "5", "8", "2", "7", "4"], ["exchange", "5", "7", "12", "7", "4"]], "first": true, "hc": [3]}, {"k": "eq", "rows": ["12 hundreds = ?"]}], [{"k": "tab", "head": ["TTh", "Th", "H", "T", "O"], "rows": [["5", "7", "12", "7", "4"], ["50,000", "7,000", "1,200", "70", "4"]], "hc": [2]}, {"k": "eq", "rows": ["7,000 + 1,200 = 8,200"]}]],
+  "pic": {"first": true, "see": []}
  },
  "ido-0": {
   "asks": {"n": 5, "3": "The hundreds digit is 0. Does it get a part?"},
@@ -182,21 +183,22 @@
   "answer": "134,923 = 100,000 + 30,000 + 4,000 + 900 + 20 + 3."
  },
  "wedo-2": {
-  "asks": {"n": 4, "1": "Which word do we say after 134?"},
-  "goal": "We find: 134,923 in words.",
+  "goal": "We find: the missing part of 62,350.",
   "steps": [
-   "Split 134,923 at the comma: 134 and 923.",
-   "134 is one hundred thirty-four: say thousand.",
-   "923 is nine hundred twenty-three.",
-   "So 134,923 is one hundred thirty-four thousand, nine hundred twenty-three."
+   "62,350 has 6 ten thousands and 2 thousands. We keep only 5 ten thousands.",
+   "Exchange the other 1 ten thousand for 10 thousands.",
+   "10 thousands + 2 thousands = 12 thousands.",
+   "So 12 thousands is 12,000. The missing part is 12,000."
   ],
-  "why": "Read each group of 3, then say its name.",
+  "why": "An exchange does not change the value: 50,000 + 12,000 = 62,000.",
   "say": [
-   "Split at the comma.",
-   "Read each group.",
-   "Say thousand."
+   "Exchange 1 ten thousand.",
+   "Now I have 12 thousands.",
+   "12 thousands is 12,000."
   ],
-  "answer": "one hundred thirty-four thousand, nine hundred twenty-three"
+  "answer": "62,350 = 50,000 + 12,000 + 300 + 50.",
+  "keep": [{"k": "tab", "head": ["TTh", "Th", "H", "T", "O"], "rows": [["6", "2", "3", "5", "0"]], "hc": [0]}, {"k": "tab", "head": ["", "TTh", "Th", "H", "T", "O"], "rows": [["start", "6", "2", "3", "5", "0"], ["exchange", "5", "10 + 2", "3", "5", "0"]], "first": true, "hc": [1, 2]}, [{"k": "tab", "head": ["", "TTh", "Th", "H", "T", "O"], "rows": [["start", "6", "2", "3", "5", "0"], ["exchange", "5", "12", "3", "5", "0"]], "first": true, "hc": [2]}, {"k": "eq", "rows": ["12 thousands = ?"]}], [{"k": "tab", "head": ["TTh", "Th", "H", "T"], "rows": [["5", "12", "3", "5"], ["50,000", "12,000", "300", "50"]], "hc": [1]}, {"k": "eq", "rows": ["50,000 + 12,000 + 300 + 50"], "size": 30}]],
+  "pic": {"first": true, "see": []}
  },
  "wedo-3": {
   "goal": "We find: the number for 80,000 + 2,000 + 100 + 60 + 3.",
@@ -293,21 +295,25 @@
   "answer": "351,640 = 300,000 + 50,000 + 1,000 + 600 + 40."
  },
  "youdo-2": {
-  "asks": {"n": 4, "2": "How much is the 1 in 52,318 worth?"},
-  "goal": "We find: the missing parts of 52,318.",
+  "goal": "We find: the missing part of 35,462.",
   "steps": [
-   "Write 52,318 in a place value chart.",
-   "The 2 is in the thousands: 2 thousands is 2,000.",
-   "The 1 is in the tens: 1 ten is 10.",
-   "So 52,318 = 50,000 + 2,000 + 300 + 10 + 8."
+   "35,462 = 30,000 + 5,000 + 400 + 60 + 2.",
+   "The card has 4,000. That is 1,000 less than 5,000.",
+   "The 1,000 goes with the 400.",
+   "So 1,000 + 400 = 1,400. The missing part is 1,400."
   ],
-  "why": "Each digit is worth its place: 2 thousands, 1 ten.",
+  "why": "The whole stays 35,462. We only moved 1,000 to another part.",
   "say": [
-   "Find each digit.",
-   "Say its place.",
-   "Write what it is worth."
+   "5,000 is 4,000 and 1,000.",
+   "The 1,000 joins the 400.",
+   "The whole stays the same."
   ],
-  "answer": "The missing parts are 2,000 and 10."
+  "answer": "The missing part is 1,400.",
+  "pic": {"fp": "cwet8m", "make": [["Build 35,462 with counters.", {"k": "pv", "cols": "TTh Th H T O", "cnt": [{"TTh": 3, "Th": 5, "H": 4, "T": 6, "O": 2}]}], ["The card has 4,000, not 5,000. Take 1 thousand counter off the chart.", {"+": 1, "gone": {"Th": 1}}], ["Exchange it: put 10 hundred counters in the H column.", {"k": "pv", "cols": "TTh Th H T O", "cnt": [{"TTh": 3, "Th": 4, "H": 14, "T": 6, "O": 2}], "add": {"H": 10}}], ["Count all the hundreds. How much are they worth?", {"+": 1, "add": {}, "hl": ["H"]}]], "see": [["Write each digit's value for 35,462.", {"k": "tab", "head": ["", "TTh", "Th", "H", "T", "O"], "rows": [["35,462", "30,000", "5,000", "400", "60", "2"]], "first": true}], ["Write the card's parts under it. The Th part is 4,000, not 5,000.", {"k": "tab", "head": ["", "TTh", "Th", "H", "T", "O"], "rows": [["35,462", "30,000", "5,000", "400", "60", "2"], ["card", "30,000", "4,000", "?", "60", "2"]], "first": true, "hc": [2, 3]}], ["Draw the Th and H parts. Both bars must be the same length.", {"k": "bar", "rows": [{"lab": "35,462", "parts": [[5000, "5,000", "o"], [400, "400", "g"]]}, {"lab": "card", "parts": [[4000, "4,000", "o"], [1400, "?", "y"]]}]}], ["5,000 is 4,000 and 1,000 more. The 1,000 goes with the 400.", {"k": "bar", "rows": [{"lab": "35,462", "parts": [[5000, "5,000", "o"], [400, "400", "g"]]}, {"lab": "card", "parts": [[4000, "4,000", "o"], [1000, "1,000", "o"], [400, "400", "g"]], "under": [[1, 2, "?"]]}]}], ["So add the 1,000 and the 400. Write the missing part.", [{"k": "bar", "rows": [{"lab": "35,462", "parts": [[5000, "5,000", "o"], [400, "400", "g"]]}, {"lab": "card", "parts": [[4000, "4,000", "o"], [1000, "1,000", "o"], [400, "400", "g"]], "under": [[1, 2, "?"]]}]}, {"k": "eq", "rows": ["1,000 + 400 = ?"]}]]]},
+  "fill": [
+   "1,400",
+   "1,400"
+  ]
  },
  "youdo-3": {
   "asks": {"n": 4, "1": "What is the thousands part? What is the hundreds part?"},
@@ -377,37 +383,21 @@
   }
  },
  "youdo-6": {
-  "goal": "We find: the missing part of 35,462.",
+  "asks": {"n": 4, "2": "How much is the 1 in 52,318 worth?"},
+  "goal": "We find: the missing parts of 52,318.",
   "steps": [
-   "35,462 = 30,000 + 5,000 + 400 + 60 + 2.",
-   "The card has 4,000. That is 1,000 less than 5,000.",
-   "The 1,000 goes with the 400.",
-   "So 1,000 + 400 = 1,400. The missing part is 1,400."
+   "Write 52,318 in a place value chart.",
+   "The 2 is in the thousands: 2 thousands is 2,000.",
+   "The 1 is in the tens: 1 ten is 10.",
+   "So 52,318 = 50,000 + 2,000 + 300 + 10 + 8."
   ],
-  "why": "The whole stays 35,462. We only moved 1,000 to another part.",
+  "why": "Each digit is worth its place: 2 thousands, 1 ten.",
   "say": [
-   "5,000 is 4,000 and 1,000.",
-   "The 1,000 joins the 400.",
-   "The whole stays the same."
+   "Find each digit.",
+   "Say its place.",
+   "Write what it is worth."
   ],
-  "answer": "The missing part is 1,400.",
-  "pic": {
-   "fp": "cwet8m",
-   "make": [
-    ["Build 35,462 with counters.", {"k": "pv", "cols": "TTh Th H T O", "cnt": [{"TTh": 3, "Th": 5, "H": 4, "T": 6, "O": 2}]}],
-    ["The card has 4,000, not 5,000. Take 1 thousand counter off the chart.", {"+": 1, "gone": {"Th": 1}}],
-    ["Exchange it: put 10 hundred counters in the H column.", {"k": "pv", "cols": "TTh Th H T O", "cnt": [{"TTh": 3, "Th": 4, "H": 14, "T": 6, "O": 2}], "add": {"H": 10}}],
-    ["Count all the hundreds. How much are they worth?", {"+": 1, "add": {}, "hl": ["H"]}]
-   ],
-   "see": [
-    ["Write each digit's value for 35,462.", {"k": "tab", "head": ["", "TTh", "Th", "H", "T", "O"], "rows": [["35,462", "30,000", "5,000", "400", "60", "2"]], "first": true}],
-    ["Write the card's parts under it. The Th part is 4,000, not 5,000.", {"k": "tab", "head": ["", "TTh", "Th", "H", "T", "O"], "rows": [["35,462", "30,000", "5,000", "400", "60", "2"], ["card", "30,000", "4,000", "?", "60", "2"]], "first": true, "hc": [2, 3]}],
-    ["Draw the Th and H parts. Both bars must be the same length.", {"k": "bar", "rows": [{"lab": "35,462", "parts": [[5000, "5,000", "o"], [400, "400", "g"]]}, {"lab": "card", "parts": [[4000, "4,000", "o"], [1400, "?", "y"]]}]}],
-    ["5,000 is 4,000 and 1,000 more. The 1,000 goes with the 400.", {"k": "bar", "rows": [{"lab": "35,462", "parts": [[5000, "5,000", "o"], [400, "400", "g"]]}, {"lab": "card", "parts": [[4000, "4,000", "o"], [1000, "1,000", "o"], [400, "400", "g"]], "under": [[1, 2, "?"]]}]}],
-    ["So add the 1,000 and the 400. Write the missing part.", [{"k": "bar", "rows": [{"lab": "35,462", "parts": [[5000, "5,000", "o"], [400, "400", "g"]]}, {"lab": "card", "parts": [[4000, "4,000", "o"], [1000, "1,000", "o"], [400, "400", "g"]], "under": [[1, 2, "?"]]}]}, {"k": "eq", "rows": ["1,000 + 400 = ?"]}]]
-   ]
-  },
-  "fill": ["1,400", "1,400"]
+  "answer": "The missing parts are 2,000 and 10."
  },
  "youdo-7": {
   "asks": {"n": 5, "3": "Which digits get no part?"},

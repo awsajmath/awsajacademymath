@@ -1,0 +1,230 @@
+{
+ "id": "K_Order_numbers_to_20",
+ "module": "k_order_numbers_to_20",
+ "gap": "The Exit asked smallest first only. The goal is also greatest first, and no You Do asked it.",
+ "swap": [
+  [
+   "youdo-2",
+   "youdo-5"
+  ]
+ ],
+ "new": {
+  "exit-0": {
+   "item": "dict(wide=True, prompt=\"Write the numbers in order.\", svg=nc(svg.stack(cards([18, 14, 20]), *[__import__('defs._yb24', fromlist=['hstack']).hstack(svg._svg(210, 60, f'<text x=\"204\" y=\"40\" font-family=\"Andika, sans-serif\" font-size=\"28\" text-anchor=\"end\">{w}</text>'), __import__('re').search(r'<svg.*</svg>', slots(), 16)[0]) for w in (\"Smallest first\", \"Greatest first\")], gap=14)), work=\"\", a=\"14, 18, 20 · 20, 18, 14\")",
+   "g": {
+    "intro": "In this problem we order 18, 14 and 20 both ways.",
+    "teach": "Compare the tens first: 20 has 2 tens. Then compare the ones: 14 is less than 18.",
+    "how": [
+     "20 has 2 tens. It is the greatest.",
+     "14 is less than 18. 14 is the smallest.",
+     "Smallest first: 14, 18, 20.",
+     "Greatest first: 20, 18, 14."
+    ],
+    "say": "20 has *2 tens*. / It is the greatest. | [14], [18], [20]. / [20], [18], [14].",
+    "tier": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+    "watch": "Writing 20 first both times. Response: “Smallest first. Which is the smallest?”",
+    "concrete": [
+     "Show each number with ten frame cards.",
+     "20 has 2 full cards.",
+     "Put them in order. Then turn the row around."
+    ],
+    "visual": [
+     "Draw a 0 to 20 line. Circle 14, 18 and 20.",
+     "Read left to right: smallest first.",
+     "Read right to left: greatest first."
+    ],
+    "words": "Which is the smallest? Which is the greatest? Now turn it around.",
+    "best": [
+     {
+      "k": "numberline",
+      "from": 0,
+      "to": 20,
+      "marks": [
+       18,
+       14,
+       20
+      ]
+     },
+     {
+      "k": "cube",
+      "towers": [
+       18,
+       14,
+       20
+      ]
+     },
+     {
+      "k": "numcards",
+      "from": 14,
+      "to": 20,
+      "order": "shuffle"
+     }
+    ]
+   },
+   "g3": {
+    "say": "Show me what you learned today.",
+    "ask": "Which is the smallest? Which is the greatest?",
+    "right": "14, 18, 20 and 20, 18, 14",
+    "mistake": "Writes 18, 14, 20: copies the cards, does not sort."
+   },
+   "steps": {
+    "goal": "We find: 18, 14 and 20 in order, both ways.",
+    "steps": [
+     "Look at the 3 numbers: 18, 14 and 20.",
+     "20 has 2 tens. 20 is the greatest.",
+     "14 is less than 18. 14 is the smallest.",
+     "Smallest first: 14, 18, 20.",
+     "So greatest first is 20, 18, 14."
+    ],
+    "why": "The same 3 numbers turn around. 18 stays in the middle.",
+    "say": [
+     "Smallest first: 14, 18, 20.",
+     "Greatest first: 20, 18, 14."
+    ],
+    "answer": "Smallest first: 14, 18, 20. Greatest first: 20, 18, 14.",
+    "keep": [
+     {
+      "k": "line",
+      "lo": 10,
+      "hi": 20,
+      "step": 1,
+      "ring": [
+       14,
+       18,
+       20
+      ],
+      "lab": 1
+     },
+     {
+      "k": "gk",
+      "p": [
+       [
+        "b10",
+        0,
+        2,
+        0,
+        {
+         "lab": "20"
+        }
+       ]
+      ]
+     },
+     {
+      "k": "gk",
+      "p": [
+       [
+        "row",
+        [
+         "b10",
+         0,
+         1,
+         4,
+         {
+          "lab": "14"
+         }
+        ],
+        [
+         "b10",
+         0,
+         1,
+         8,
+         {
+          "lab": "18"
+         }
+        ],
+        {
+         "gap": 50
+        }
+       ]
+      ]
+     },
+     {
+      "k": "gk",
+      "p": [
+       [
+        "t",
+        "smallest first",
+        "k",
+        26
+       ],
+       [
+        "trk",
+        [
+         "14",
+         "18",
+         "20"
+        ],
+        {
+         "per": 3
+        }
+       ]
+      ]
+     },
+     {
+      "k": "gk",
+      "p": [
+       [
+        "t",
+        "smallest first",
+        "k",
+        24
+       ],
+       [
+        "trk",
+        [
+         "14",
+         "18",
+         "20"
+        ],
+        {
+         "per": 3
+        }
+       ],
+       [
+        "t",
+        "greatest first",
+        "k",
+        24
+       ],
+       [
+        "trk",
+        [
+         "20",
+         "18",
+         "14"
+        ],
+        {
+         "per": 3
+        }
+       ]
+      ]
+     }
+    ],
+    "pic": {
+     "first": true,
+     "see": []
+    }
+   },
+   "line": "Puts 3 numbers in order both ways.",
+   "materials": "3 number cards (18, 14, 20), base-ten blocks",
+   "show": {
+    "v": [
+     "14",
+     "18",
+     "20",
+     "20",
+     "18",
+     "14"
+    ],
+    "at": {
+     "3": "14",
+     "4": "18",
+     "5": "20",
+     "6": "20",
+     "7": "18",
+     "8": "14"
+    }
+   }
+  }
+ }
+}

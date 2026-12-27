@@ -1,0 +1,108 @@
+{
+ "id": "K_Count_in_2s",
+ "module": "k_count_in_2s",
+ "gap": "Exit question 2 had the same numbers as We Do 3 and We Do 4 (20, 18, 16, 14, 12).",
+ "new": {
+  "exit-1": {
+   "item": "dict(wide=True, prompt=\"Count back in 2s. Complete the track.\", svg=T([24, 22, None, None, 16], cell=70), work=\"\", a=\"20, 18\")",
+   "g": {
+    "intro": "In this problem we count back in 2s.",
+    "teach": "Count back: each number is 2 less.",
+    "how": [
+     "Read 24, 22.",
+     "2 less than 22 is 20. Write 20.",
+     "2 less than 20 is 18. Write 18.",
+     "Check: 2 less than 18 is 16."
+    ],
+    "say": "Each number is *2 less*. | 24, 22, [20], / [18], 16.",
+    "tier": "First task: 6, 4, then what?",
+    "watch": "Writing 21 (counts 1 less). Response: “We count in 2s. Take away 2.”",
+    "concrete": [
+     "Put 22 cubes in pairs.",
+     "Take 1 pair away: 20.",
+     "Take 1 more pair away: 18."
+    ],
+    "visual": [
+     "Draw a line from 16 to 24.",
+     "Start at 24. Jump back 2 each time.",
+     "Write each number."
+    ],
+    "words": "What is 2 less than 22? What is 2 less than 20?",
+    "best": [
+     {
+      "k": "numberline",
+      "from": 0,
+      "to": 24,
+      "jumps": [
+       [
+        24,
+        22,
+        "−2"
+       ],
+       [
+        22,
+        20,
+        "−2"
+       ],
+       [
+        20,
+        18,
+        "−2"
+       ],
+       [
+        18,
+        16,
+        "−2"
+       ]
+      ]
+     },
+     {
+      "k": "numberline",
+      "from": 16,
+      "to": 24,
+      "step": 2,
+      "labels": "all"
+     },
+     {
+      "k": "hundred",
+      "window": [
+       1,
+       30
+      ],
+      "multiples": 2
+     }
+    ]
+   },
+   "g3": {
+    "say": "Show me what you learned today.",
+    "ask": "What numbers are missing on each track?",
+    "right": "1: 12, 14, 18 · 2: 20, 18",
+    "mistake": "Writes 21 after 22: counts back 1, not 2."
+   },
+   "steps": {
+    "goal": "We find: the missing numbers when we count back in 2s.",
+    "steps": [
+     "24 to 22 is 2 less. Go back 2 each time.",
+     "2 less than 22 is 20.",
+     "2 less than 20 is 18.",
+     "So the missing numbers are 20 and 18."
+    ],
+    "why": "Each jump back is 2 less: 24, 22, 20, 18, 16.",
+    "say": [
+     "Each number is 2 less.",
+     "24, 22, 20, 18, 16."
+    ],
+    "answer": "The missing numbers are 20 and 18."
+   },
+   "line": "Counts on and back in 2s: 12, 14, 18 and 20, 18.",
+   "materials": "24 cubes or counters in pairs",
+   "show": [
+    "12",
+    "14",
+    "18",
+    "20",
+    "18"
+   ]
+  }
+ }
+}

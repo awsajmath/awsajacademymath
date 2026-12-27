@@ -165,11 +165,11 @@
   },
   {
    "n": 19,
-   "say": "The whole is missing, so add.",
-   "ask": "What is 8 + 7?",
+   "say": "Show me what you learned today on your own.",
+   "ask": "Is the ? the whole or a part?",
    "look_for": {
-    "right": "8 + 7 = 15 things",
-    "mistake": "Writes 1, taking away."
+    "right": "13 + 4 = 17 · 7 + 6 = 13",
+    "mistake": "Writes 20 blue cars: adds 13 and 7."
    }
   },
   {

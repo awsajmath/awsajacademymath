@@ -275,37 +275,26 @@
   }
  },
  "ido-2": {
-  "asks": {"n": 4, "2": "Put 4 ones in pairs. How many are left over?"},
-  "goal": "We decide: is 194 a multiple of 2?",
+  "asks": {"n": 4, "2": "Make pairs with 4 ones. How many are left over?"},
+  "goal": "We decide: is 194 even?",
   "steps": [
-   "194 = 100 + 90 + 4.",
-   "Hundreds and tens always make pairs. Look at the ones.",
-   "The ones digit is 4. 4 ones make 2 pairs. 0 are left over.",
-   "So yes, 194 is a multiple of 2."
+   "194: look at the ones digit. It is 4.",
+   "Hundreds and tens always make pairs. So only the ones matter.",
+   "Make pairs with 4 ones. 0 are left over.",
+   "So yes, 194 is even. It is a multiple of 2."
   ],
   "why": "Hundreds and tens always split into 2s. Only the ones digit can leave 1 over.",
   "say": [
    "Look at the ones digit: 4.",
    "4 is even.",
-   "194 is a multiple of 2."
+   "194 is even."
   ],
-  "answer": "The ones digit is 4. Yes, 194 is a multiple of 2.",
-  "pic": {
-   "fp": "6vg9qf",
-   "make": [
-    ["Build 194: 1 flat, 9 rods and 4 cubes.", {"k": "gk", "p": [["b10", 1, 9, 4, {"lab": "194"}]]}],
-    ["1 rod is 10. Take 10 counters. Make pairs. Is 1 left over?", {"k": "gk", "p": [["b10", 0, 1, 0, {"lab": "1 rod"}], ["cu", [[10, "r"]], {"per": 11}], ["t", "left over: ?", "n", 24]]}],
-    ["0 are left over. A rod always makes pairs. A flat is 10 rods. It makes pairs too.", {"k": "gk", "p": [["b10", 0, 1, 0, {"lab": "1 rod"}], ["grp", 5, 2, {"k": "ring"}], ["t", "left over: 0", "n", 24]]}],
-    ["We only need to check the 4 ones. Put the 4 cubes in pairs. Is 1 left over?", {"k": "gk", "p": [["b10", 1, 9, 4, {"lab": "194"}], ["t", "4 ones: pairs?", "n", 24]]}]
-   ],
-   "see": [
-    ["Read the number: 194. Point to the ones digit.", {"k": "own", "marks": [["ring", 116, 12, 46, 62]]}],
-    ["Hundreds and tens always make pairs. Cover them. Look only at the ones.", {"k": "own", "marks": [["fill", 12, 12, 102, 60, "w"]]}],
-    ["Draw 1 dot for each one. Make pairs. How many dots are left over?", [{"k": "own", "marks": [["fill", 12, 12, 102, 60, "w"]], "h": 150}, {"k": "gk", "p": [["cu", [[4, "r"]], {"per": 11}], ["t", "left over: ?", "n", 24]]}]],
-    ["2 pairs. 0 dots are left over.", [{"k": "own", "marks": [["fill", 12, 12, 102, 60, "w"]], "h": 150}, {"k": "gk", "p": [["grp", 2, 2, {"k": "ring"}], ["t", "left over: 0", "n", 24]]}]],
-    ["So write the ones digit. Then circle Yes or No.", [{"k": "own", "h": 150}, {"k": "cards", "items": ["Yes", "No"]}]]
-   ]
-  }
+  "answer": "The ones digit is 4. Yes, 194 is even.",
+  "keep": [{"k": "own", "marks": [["ring", 116, 12, 46, 62]]}, {"k": "own", "marks": [["fill", 12, 12, 102, 60, "w"]]}, {"k": "gk", "p": [["grp", 2, 2, {"k": "ring"}], ["t", "left over: 0", "n", 24]]}, [{"k": "own", "h": 170}, {"k": "gk", "p": [["opt", [["Yes", "now"], "No"]]]}]],
+  "pic": {"first": true, "see": []},
+  "boxes": [
+   "4"
+  ]
  },
  "wedo-1": {
   "asks": {"n": 5, "3": "Look down a shaded column. What stays the same?"},
@@ -536,21 +525,26 @@
   }
  },
  "exit-0": {
-  "asks": {"n": 4, "3": "What is 2 more than 30? What is 2 less?"},
-  "goal": "We find: the next multiple of 2 after 30, and the one before 30.",
+  "goal": "We find: the next multiple of 2 after 138. We tell if 257 is even.",
   "steps": [
-   "Start at 30. Multiples of 2 go up in 2s.",
-   "Next: count on 2 from 30.",
-   "Before: count back 2 from 30.",
-   "So the next multiple is 32. The one before is 28."
+   "138: count on 2. 138 + 2 = 140.",
+   "257: look at the ones digit. It is 7.",
+   "Make pairs with 7 ones. 1 is left over. 7 is odd.",
+   "So the next multiple is 140, and 257 is not even. Circle No."
   ],
-  "why": "Multiples of 2 are 2 apart. 30 + 2 = 32 and 30 − 2 = 28.",
+  "why": "Even numbers end in 0, 2, 4, 6 or 8.",
   "say": [
-   "Count on 2: 32.",
-   "Count back 2: 28."
+   "2 more than 138 is 140.",
+   "257 ends in 7.",
+   "257 is not even."
   ],
-  "answer": "Next: 32. Before: 28.",
-  "keep": [{"k": "line", "lo": 26, "hi": 34, "step": 2, "lab": [30], "pts": [[30, "start", "r"]]}, {"k": "line", "lo": 26, "hi": 34, "step": 2, "lab": [30], "ask": [32], "jumps": [[30, 32, "+2"]], "pts": [[30, "start", "r"]]}, {"k": "line", "lo": 26, "hi": 34, "step": 2, "lab": [30, 32], "ask": [28], "jumps": [[30, 32, "+2"], [30, 28, "−2"]], "pts": [[30, "start", "r"]]}, [{"k": "line", "lo": 26, "hi": 34, "step": 2, "lab": 2, "jumps": [[30, 32, "+2"], [30, 28, "−2"]], "ring": [28, 32]}, {"k": "gk", "p": [["eq", "Next: {b:32}   Before: {b:28}", 34]]}]]
+  "answer": "The next multiple of 2 is 140. 257 is not even. It ends in 7.",
+  "keep": [{"k": "gk", "p": [["nl", 134, 142, 2, {"m": {"138": "r", "140": "b"}, "l": 2, "j": [[138, 140, "+2", 1]]}], ["eq", "138, {b:140}", 36]]}, {"k": "gk", "p": [["pv", ["Hundreds", "Tens", "Ones"], [["2", "5", "7"]], {"hl": 2}]]}, {"k": "gk", "p": [["grp", 3, 2, {"k": "ring"}], ["cu", [[1, "r"]], {"per": 11, "lab": "1 left over"}]]}, {"k": "gk", "p": [["eq", "138, {b:140}", 36], ["eq", "257 ends in {b:7}", 36], ["opt", ["Yes", ["No", "now"]]]]}],
+  "pic": {"first": true, "see": []},
+  "boxes": [
+   "140",
+   "7"
+  ]
  },
  "youdo-8": {
   "goal": "We find: how many groups of 2 in 16 counters.",

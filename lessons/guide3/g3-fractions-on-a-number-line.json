@@ -75,11 +75,11 @@
   },
   {
    "n": 9,
-   "say": "I count the marks between 0 and 1, then the spaces.",
-   "ask": "How many spaces do 4 marks make?",
+   "say": "Draw marks at the dots to make 4 equal intervals.",
+   "ask": "How many marks make 4 spaces?",
    "look_for": {
-    "right": "4 marks, 5 intervals: each is 1/5.",
-    "mistake": "Writes 1/4: counts the marks."
+    "right": "3 marks, one at each dot.",
+    "mistake": "Draws 4 marks and makes 5 spaces."
    }
   },
   {
@@ -102,11 +102,11 @@
   },
   {
    "n": 12,
-   "say": "Draw marks at the dots to make 4 equal intervals.",
-   "ask": "How many marks make 4 spaces?",
+   "say": "I count the marks between 0 and 1, then the spaces.",
+   "ask": "How many spaces do 4 marks make?",
    "look_for": {
-    "right": "3 marks, one at each dot.",
-    "mistake": "Draws 4 marks and makes 5 spaces."
+    "right": "4 marks, 5 intervals: each is 1/5.",
+    "mistake": "Writes 1/4: counts the marks."
    }
   },
   {
@@ -166,10 +166,10 @@
   {
    "n": 19,
    "say": "Do the exit ticket on your own.",
-   "ask": "How many equal intervals make the whole?",
+   "ask": "How many marks did you draw? How many intervals are there?",
    "look_for": {
-    "right": "1 seventh",
-    "mistake": "Writes 1 eighth: counts the 8 marks, not the 7 spaces."
+    "right": "6 marks. Each interval is 1/7.",
+    "mistake": "Writes 1/6: counts the marks, not the intervals."
    }
   },
   {

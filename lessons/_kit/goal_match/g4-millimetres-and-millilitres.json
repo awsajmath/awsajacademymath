@@ -1,0 +1,160 @@
+{
+ "id": "G4_Millimetres_and_millilitres",
+ "module": "g4_millimetres_and_millilitres",
+ "gap": "The Exit asks for a decimal number of meters. I Do 2 shows it, but no We Do or You Do practiced it.",
+ "new": {
+  "youdo-1": {
+   "item": "dict(OLD, work=AN(fr(\"3,500 mm = {B} m\"), \"3.5\"), a=\"3.5 m\")",
+   "g": {
+    "intro": "In this problem we convert mm to m. The answer is a decimal.",
+    "teach": "3,000 mm is 3 m. 500 mm more is half a meter. So 3,500 mm is 3.5 m.",
+    "how": [
+     "Small to big: ÷ 1,000.",
+     "Every digit moves 3 places to the right.",
+     "3,500 ÷ 1,000 = 3.5."
+    ],
+    "say": "Small unit to big unit, / I *divide* by 1,000. | 3,500 ÷ 1,000 = [3.5]. / 3,500 mm = [3.5] m.",
+    "tier": "Do 3,000 mm = 3 m first. Then add the 500 mm.",
+    "watch": "Writing 35. Response: “Divide by 1,000: move 3 places, not 2.”",
+    "concrete": [
+     "Lay 3 meter sticks. That is 3,000 mm.",
+     "Find 500 mm on the next stick: halfway, 0.5 m.",
+     "3 sticks and 1 half stick: 3.5 m."
+    ],
+    "visual": [
+     "Write 3,500 on a place value chart.",
+     "Move every digit 3 places to the right: 3.5."
+    ],
+    "words": "How many full meters? How much of the next meter?",
+    "best": [
+     {
+      "k": "pvchart",
+      "cols": [
+       "Th",
+       "H",
+       "T",
+       "O",
+       "t"
+      ],
+      "digits": 3500
+     },
+     {
+      "k": "convert",
+      "from": "m",
+      "to": "mm",
+      "factor": 1000,
+      "rows": [
+       1,
+       2,
+       3,
+       4
+      ]
+     },
+     {
+      "k": "ratiotable",
+      "rows": [
+       "m",
+       "mm"
+      ],
+      "pairs": [
+       [
+        1,
+        1000
+       ],
+       [
+        2,
+        2000
+       ],
+       [
+        3,
+        3000
+       ]
+      ]
+     }
+    ]
+   },
+   "g3": {
+    "say": "Small to big: divide by 1,000.",
+    "ask": "How many full meters are in 3,500 mm?",
+    "right": "3.5 m",
+    "mistake": "Writes 35: moves the digits 2 places, not 3."
+   },
+   "steps": {
+    "goal": "We find: 3,500 mm = ? m.",
+    "steps": [
+     "1,000 mm = 1 m. Small to big: divide by 1,000.",
+     "Write 3,500 in a place value chart.",
+     "÷ 1,000: every digit moves 3 places to the right.",
+     "So 3,500 mm = 3.5 m."
+    ],
+    "why": "3 m is 3,000 mm. 500 mm more is half a meter. Check: 3.5 × 1,000 = 3,500.",
+    "say": [
+     "1,000 mm = 1 m.",
+     "Small to big: divide.",
+     "3,500 mm = 3.5 m."
+    ],
+    "answer": "3,500 mm = 3.5 m.",
+    "keep": [
+     {
+      "k": "tab",
+      "head": [
+       "m",
+       "mm"
+      ],
+      "rows": [
+       [
+        "1",
+        "1,000"
+       ],
+       [
+        "?",
+        "3,500"
+       ]
+      ],
+      "side": [],
+      "top": [
+       [
+        1,
+        0,
+        "÷ 1,000"
+       ]
+      ]
+     },
+     {
+      "k": "pv",
+      "cols": "Th H T O . t",
+      "rows": [
+       "3,500",
+       ""
+      ],
+      "same": true
+     },
+     {
+      "k": "pv",
+      "cols": "Th H T O . t",
+      "rows": [
+       "3,500",
+       "3.5"
+      ],
+      "same": true,
+      "move": [
+       0,
+       1
+      ]
+     },
+     {
+      "k": "eq",
+      "rows": [
+       "3,500 mm = 3.5 m"
+      ]
+     }
+    ],
+    "pic": {
+     "first": true,
+     "see": []
+    }
+   },
+   "materials": "4 meter sticks"
+  }
+ }
+}

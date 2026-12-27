@@ -1,0 +1,332 @@
+{
+ "id": "G3_One_step_multiplication_and_division_word_problems",
+ "module": "g3_one_step_multiplication_division_word_problems",
+ "gap": "The goal is × or ÷. The only I Do and the exit are both ×, and no You Do is ÷.",
+ "swap": [
+  [
+   "youdo-3",
+   "youdo-1"
+  ]
+ ],
+ "new": {
+  "ido-0": {
+   "item": "dict(wide=True, prompt=\"1. Sara has 4 bags of 5 dates. How many dates?<br>2. Omar shares 27 pens between 3 friends. How many pens each?\", svg=side(bar(4, \"5\", \"n\", W=330), bar(3, \"n\", \"27\", W=330), gap=40), work=AN(frame(f\"{BOX} × {BOX} = {BOX} dates\") + frame(f\"{BOX} ÷ {BOX} = {BOX} pens each\"), \"4\", \"5\", \"20\", \"27\", \"3\", \"9\"), a=\"1. 4 × 5 = 20 dates. 2. 27 ÷ 3 = 9 pens each.\")",
+   "g": {
+    "intro": "In this problem we choose: multiply or divide.",
+    "teach": "No total: multiply. We know the total and we share it: divide.",
+    "how": [
+     "Story 1: 4 groups of 5. 4 × 5 = 20.",
+     "Story 2: 27 shared by 3. 27 ÷ 3 = 9."
+    ],
+    "say": "Do we know the *total*? / No: multiply. / Yes: divide. | 4 × 5 = [20]. / 27 ÷ 3 = [9].",
+    "tier": "Do story 1 first. Use counters and cups. Do story 2 after a short break.",
+    "watch": "Multiplying in story 2 (27 × 3). Response: “Do we know the total? Point to it on the bar.”",
+    "concrete": [
+     "Story 1: put 5 counters in each of 4 cups. Count them all.",
+     "Story 2: share 27 counters into 3 cups.",
+     "Count 1 cup: 9."
+    ],
+    "visual": [
+     "Point to n on each bar.",
+     "n is the total: multiply.",
+     "n is 1 part: divide."
+    ],
+    "words": "Is n the total, or 1 part?",
+    "best": [
+     {
+      "k": "barmodel",
+      "mode": "equal",
+      "groups": 4,
+      "each": 5,
+      "total": "?",
+      "unit": "dates"
+     },
+     {
+      "k": "barmodel",
+      "mode": "share",
+      "groups": 3,
+      "each": "?",
+      "total": 27
+     },
+     {
+      "k": "sharemat",
+      "total": 27,
+      "groups": 3,
+      "mode": "share"
+     }
+    ]
+   },
+   "g3": {
+    "say": "I look for the total. In story 1, I do not know it: multiply. In story 2, I know it: divide.",
+    "ask": "Do we know the total?",
+    "right": "1: 4 × 5 = 20 dates · 2: 27 ÷ 3 = 9 pens each",
+    "mistake": "Multiplies in story 2: does not see that 27 is the total."
+   },
+   "steps": {
+    "boxes": [
+     "4",
+     "5",
+     "20",
+     "27",
+     "3",
+     "9"
+    ],
+    "goal": "We find: how many dates, and how many pens each friend gets.",
+    "steps": [
+     "Story 1: 4 equal groups of 5. We do not know the total. Multiply.",
+     "4 × 5 = 20. There are 20 dates.",
+     "Story 2: we know the total, 27. 3 friends share it. Divide.",
+     "So 27 ÷ 3 = 9. Each friend gets 9 pens."
+    ],
+    "why": "We multiply to find the total. We divide when we know the total and share it.",
+    "say": [
+     "No total: multiply.",
+     "We know the total: divide.",
+     "20 dates. 9 pens each."
+    ],
+    "answer": "4 × 5 = 20 dates. 27 ÷ 3 = 9 pens each.",
+    "keep": [
+     {
+      "k": "own",
+      "marks": [
+       [
+        "ring",
+        143,
+        -2,
+        44,
+        38
+       ]
+      ],
+      "crop": [
+       -2,
+       -6,
+       334,
+       134
+      ]
+     },
+     [
+      {
+       "k": "own",
+       "marks": [],
+       "crop": [
+        -2,
+        -6,
+        334,
+        134
+       ],
+       "h": 170
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "4 × 5 = 20"
+       ]
+      }
+     ],
+     {
+      "k": "own",
+      "marks": [
+       [
+        "ring",
+        513,
+        -2,
+        44,
+        38
+       ]
+      ],
+      "crop": [
+       366,
+       -6,
+       334,
+       134
+      ]
+     },
+     [
+      {
+       "k": "own",
+       "marks": [],
+       "crop": [
+        366,
+        -6,
+        334,
+        134
+       ],
+       "h": 170
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "27 ÷ 3 = 9"
+       ]
+      }
+     ]
+    ],
+    "pic": {
+     "first": true,
+     "see": []
+    }
+   },
+   "materials": "27 counters, 4 cups"
+  },
+  "exit-0": {
+   "item": "dict(wide=True, prompt=\"1. 3 boxes have 8 pencils each. How many pencils?<br>2. Huda shares 35 cards between 5 friends. How many cards each?\", svg=__import__(\"defs._g4_fractions_b\", fromlist=[\"col\"]).col(bar(3, \"8\", \"n\", W=330, h=44), bar(5, \"n\", \"35\", W=330, h=44), gap=8), work=AN(frame(f\"{BOX} × {BOX} = {BOX} pencils\") + frame(f\"{BOX} ÷ {BOX} = {BOX} cards each\"), \"3\", \"8\", \"24\", \"35\", \"5\", \"7\"), a=\"1. 3 × 8 = 24 pencils. 2. 35 ÷ 5 = 7 cards each.\")",
+   "g": {
+    "intro": "In this problem we choose: multiply or divide.",
+    "teach": "No total: multiply. We know the total and we share it: divide.",
+    "how": [
+     "Story 1: 3 groups of 8. 3 × 8 = 24.",
+     "Story 2: 35 shared by 5. 35 ÷ 5 = 7."
+    ],
+    "say": "Do we know the *total*? / No: multiply. / Yes: divide. | 3 × 8 = [24]. / 35 ÷ 5 = [7].",
+    "tier": "Assessment: no change. Read the problem aloud once.",
+    "watch": "Multiplying in story 2 (35 × 5). Response: “Do we know the total? Point to it on the bar.”",
+    "concrete": [
+     "Story 1: put 8 counters in each of 3 cups. Count them all.",
+     "Story 2: share 35 counters into 5 cups.",
+     "Count 1 cup: 7."
+    ],
+    "visual": [
+     "Point to n on each bar.",
+     "n is the total: multiply.",
+     "n is 1 part: divide."
+    ],
+    "words": "Is n the total, or 1 part?",
+    "best": [
+     {
+      "k": "barmodel",
+      "mode": "equal",
+      "groups": 3,
+      "each": 8,
+      "total": "?",
+      "unit": "pencils"
+     },
+     {
+      "k": "barmodel",
+      "mode": "share",
+      "groups": 5,
+      "each": "?",
+      "total": 35
+     },
+     {
+      "k": "sharemat",
+      "total": 35,
+      "groups": 5,
+      "mode": "share"
+     }
+    ]
+   },
+   "g3": {
+    "say": "Do the exit ticket on your own.",
+    "ask": "Do you know the total?",
+    "right": "1: 3 × 8 = 24 pencils · 2: 35 ÷ 5 = 7 cards each",
+    "mistake": "Writes 11 for the pencils: adds 3 and 8."
+   },
+   "steps": {
+    "boxes": [
+     "3",
+     "8",
+     "24",
+     "35",
+     "5",
+     "7"
+    ],
+    "goal": "We find: how many pencils, and how many cards each friend gets.",
+    "steps": [
+     "Story 1: 3 equal groups of 8. We do not know the total. Multiply.",
+     "3 × 8 = 24. There are 24 pencils.",
+     "Story 2: we know the total, 35. 5 friends share it. Divide.",
+     "So 35 ÷ 5 = 7. Each friend gets 7 cards."
+    ],
+    "why": "We multiply to find the total. We divide when we know the total and share it.",
+    "say": [
+     "No total: multiply.",
+     "We know the total: divide.",
+     "24 pencils. 7 cards each."
+    ],
+    "answer": "3 × 8 = 24 pencils. 35 ÷ 5 = 7 cards each.",
+    "keep": [
+     {
+      "k": "own",
+      "marks": [
+       [
+        "ring",
+        143,
+        -2,
+        44,
+        38
+       ]
+      ],
+      "crop": [
+       -2,
+       -6,
+       334,
+       116
+      ]
+     },
+     [
+      {
+       "k": "own",
+       "marks": [],
+       "crop": [
+        -2,
+        -6,
+        334,
+        116
+       ],
+       "h": 170
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "3 × 8 = 24"
+       ]
+      }
+     ],
+     {
+      "k": "own",
+      "marks": [
+       [
+        "ring",
+        143,
+        110,
+        44,
+        38
+       ]
+      ],
+      "crop": [
+       -2,
+       106,
+       334,
+       116
+      ]
+     },
+     [
+      {
+       "k": "own",
+       "marks": [],
+       "crop": [
+        -2,
+        106,
+        334,
+        116
+       ],
+       "h": 170
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "35 ÷ 5 = 7"
+       ]
+      }
+     ]
+    ],
+    "pic": {
+     "first": true,
+     "see": []
+    }
+   },
+   "line": "Multiplies for the total (24). Divides to share (7).",
+   "materials": "35 counters, 5 cups"
+  }
+ }
+}

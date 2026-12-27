@@ -21,24 +21,24 @@
   {
    "id": "G1_Find_change-exit-1",
    "n": 1,
-   "prompt": "Tariq has QR 1. He spends 80 dh. How much change does he get?",
-   "kind": "number",
-   "answer_line": "100 dh − 80 dh = ___ dh",
-   "read_aloud": "Say: \"Tariq has QR 1. He spends 80 dh. How much change does he get?\"",
+   "prompt": "Tariq buys 2 things. Find the change.",
+   "kind": "text",
+   "answer_line": "Pear: he pays QR 1. Change: ⟦46⟧ dh\nCap: he pays QR 10. Change: QR ⟦7⟧",
+   "read_aloud": "Say: \"Tariq buys 2 things. Find the change.\" Point to the picture.",
    "ccss": "2.MD.C.8",
    "source_lesson": {
     "title": "Find change (riyals and dirhams)",
     "url": "lessons/g1-find-change-us-dollars-cents/",
     "problem": "Exit 1"
    },
-   "answer": "20 dh",
-   "answer_full": "20 dh",
-   "work": "<p class=\"frame\">100 dh − 80 dh = <span class=\"box\"></span> dh</p>",
-   "boxes": 2,
+   "answer": "46 dh; QR 7",
+   "answer_full": "46 dh; QR 7",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 218 138\" width=\"218\" height=\"138\"><ellipse cx=\"51.0\" cy=\"51.4\" rx=\"22.32\" ry=\"27.0\" fill=\"#9ccc3c\" stroke=\"#222\" stroke-width=\"1.8\"/><circle data-cell=\"0\" cx=\"51.0\" cy=\"33.4\" r=\"15.12\" fill=\"#9ccc3c\" stroke=\"#222\" stroke-width=\"1.8\"/><ellipse cx=\"51.0\" cy=\"51.4\" rx=\"21.599999999999998\" ry=\"25.919999999999998\" fill=\"#9ccc3c\"/><line x1=\"51.0\" y1=\"24.400000000000002\" x2=\"54.6\" y2=\"11.800000000000004\" stroke=\"#5a3b1a\" stroke-width=\"2.5\"/><ellipse cx=\"62.519999999999996\" cy=\"16.48\" rx=\"9.0\" ry=\"4.32\" fill=\"#3f9b3a\"/><rect x=\"6.0\" y=\"94\" width=\"90\" height=\"38\" rx=\"6\" fill=\"#fff3a6\" stroke=\"#222\" stroke-width=\"2\" data-cell=\"0\"/><text x=\"51.0\" y=\"121.0\" font-family=\"Andika, sans-serif\" font-size=\"22\" font-weight=\"700\" text-anchor=\"middle\">54 dh</text><path d=\"M135.0,58.0 A32.0,32.0 0 0 1 199.0,58.0 Z\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"2.2\"/><rect data-cell=\"0\" x=\"183.0\" y=\"54.8\" width=\"30.0\" height=\"7.199999999999999\" rx=\"4\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"122.0\" y=\"94\" width=\"90\" height=\"38\" rx=\"6\" fill=\"#fff3a6\" stroke=\"#222\" stroke-width=\"2\" data-cell=\"0\"/><text x=\"167.0\" y=\"121.0\" font-family=\"Andika, sans-serif\" font-size=\"22\" font-weight=\"700\" text-anchor=\"middle\">QR 3</text></svg>",
+   "work": "<p class=\"frame\">Pear: he pays QR 1. Change: <span class=\"box\" data-an=\"46\"></span> dh</p><p class=\"frame\">Cap: he pays QR 10. Change: QR <span class=\"box\" data-an=\"7\"></span></p>",
    "teacher": {
-    "introduce": "In this problem Tariq spends 80 dh.",
-    "ell": "Read the question aloud.",
-    "tier2": "Read aloud; no prompting."
+    "introduce": "In this problem we find the change 2 times.",
+    "ell": "Students say: “I *count on* from the price. | 54 to 60 is 6. / 60 to 100 is 40. / The change is [46] dh. | 3 to 10 is 7. / The change is [QR 7].”",
+    "tier2": "Do the cap first with 10 counters. Give the first jump for the pear: 54 to 60."
    }
   },
   {

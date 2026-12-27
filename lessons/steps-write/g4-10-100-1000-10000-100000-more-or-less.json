@@ -268,13 +268,9 @@
    "1,000 less is 19,417.",
    "10 less is 20,407."
   ],
-  "answer": "1,000 less than 20,417 is 19,417, and 20,407 is 10 less than 20,417.",
+  "answer": "1,000 less than 20,417 is 19,417, and 10 less than 20,417 is 20,407.",
   "note": "Exit answer key is empty; 19,417 and 20,407 are from the guide.",
-  "pic": {
-   "fp": "jhrbwk",
-   "first": true,
-   "see": []
-  },
+  "pic": {"first": true, "see": []},
   "keep": [{"k": "tab", "rows": [["start", "2", "0", "4", "1", "7"]], "first": true, "head": ["", "TTh", "Th", "H", "T", "O"], "hc": [2]}, {"k": "tab", "rows": [["start", "2", "0", "4", "1", "7"], ["exchange", "1", "10", "4", "1", "7"], ["− 1,000", "1", "9", "4", "1", "7"]], "first": true, "head": ["", "TTh", "Th", "H", "T", "O"], "hc": [1, 2]}, {"k": "tab", "rows": [["start", "2", "0", "4", "1", "7"], ["− 10", "2", "0", "4", "0", "7"]], "first": true, "head": ["", "TTh", "Th", "H", "T", "O"], "hc": [4]}, {"k": "tab", "rows": [["start", "2", "0", "4", "1", "7"], ["− 1,000", "1", "9", "4", "1", "7"], ["− 10", "2", "0", "4", "0", "7"]], "first": true, "head": ["", "TTh", "Th", "H", "T", "O"], "hc": [3, 5]}, [{"k": "tab", "rows": [["start", "2", "0", "4", "1", "7"], ["− 1,000", "1", "9", "4", "1", "7"], ["− 10", "2", "0", "4", "0", "7"]], "first": true, "head": ["", "TTh", "Th", "H", "T", "O"]}, {"k": "gk", "p": [["eq", "1,000 less: {b:19,417}   10 less: {b:20,407}", 30]]}]]
  },
  "exit-1": {

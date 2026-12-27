@@ -75,11 +75,11 @@
   },
   {
    "n": 9,
-   "say": "3D shapes make a pattern.",
-   "ask": "Which 2 shapes come next?",
+   "say": "I say the shapes. I find the part that repeats.",
+   "ask": "Which part repeats? What comes next?",
    "look_for": {
-    "right": "A (pyramid, sphere)",
-    "mistake": "Chooses B (cube, pyramid): skips the sphere after the pyramid."
+    "right": "circle, circle, square repeats. Next: circle, circle.",
+    "mistake": "Draws circle, square: thinks 1 circle comes before each square."
    }
   },
   {
@@ -93,11 +93,11 @@
   },
   {
    "n": 11,
-   "say": "Let's find the part that repeats.",
-   "ask": "Can you draw the next shape?",
+   "say": "Say the shapes with me.",
+   "ask": "What comes after the cube?",
    "look_for": {
-    "right": "circle (circle, circle, square repeats)",
-    "mistake": "Draws a square: thinks 1 circle comes before each square."
+    "right": "A (pyramid, sphere)",
+    "mistake": "Picks B: starts with the cube again."
    }
   },
   {
@@ -175,10 +175,10 @@
   {
    "n": 20,
    "say": "Show me what you learned today.",
-   "ask": "Can you draw the next 2 shapes?",
+   "ask": "Which part repeats? What comes next?",
    "look_for": {
-    "right": "circle, circle",
-    "mistake": "Draws circle, square: thinks 1 circle comes before each square."
+    "right": "triangle, square, square repeats. Next: triangle, square.",
+    "mistake": "Draws square, triangle: does not start the part again."
    }
   },
   {

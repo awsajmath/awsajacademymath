@@ -1,0 +1,11 @@
+{
+ "id": "G1_Minutes_in_an_hour",
+ "module": "g1_minutes_in_an_hour",
+ "gap": "You Do 5 (85 minutes is 1 hour and how many minutes?) is not the goal, and no I Do shows it. A half an hour problem takes its place.",
+ "swap": [
+  [
+   "youdo-4",
+   "youdo-8"
+  ]
+ ]
+}

@@ -172,22 +172,21 @@
   "answer": "The car is heavier than the ball."
  },
  "exit-0": {
-  "asks": {"n": 4, "2": "Is the ball side up or down?"},
-  "goal": "We decide: is the bucket heavier or lighter than the ball?",
+  "goal": "We find: the heavier one on A, the lighter one on B.",
   "steps": [
-   "Look at the scale. Down is heavier. Up is lighter.",
-   "The bucket side is down.",
-   "The ball side is up.",
-   "So circle heavier. The bucket is heavier than the ball."
+   "Scale A: the bottle side is down.",
+   "Down is heavier. Circle the bottle.",
+   "Scale B: the ball side is up.",
+   "So the ball is lighter. Circle the ball."
   ],
-  "why": "Down is heavier. Up is lighter.",
+  "why": "Heavier goes down. Lighter goes up.",
   "say": [
-   "The side that goes down is heavier.",
-   "The bucket is heavier than the ball."
+   "Down is heavier: the bottle.",
+   "Up is lighter: the ball."
   ],
-  "answer": "The bucket is heavier than the ball.",
-  "note": "Empty Exit key; the answer is from the guide.",
-  "keep": [-1, -1, -1, -1]
+  "answer": "A: the bottle is heavier. B: the ball is lighter.",
+  "pic": {"first": true, "see": []},
+  "keep": [{"k": "own", "marks": [["arrow", 210, 20, 210, 84, "r"]]}, {"k": "own", "marks": [["ring", 165, 90, 90, 84, "b"]]}, {"k": "own", "marks": [["ring", 165, 90, 90, 84, "b"], ["arrow", 348, 215, 348, 162, "r"]]}, {"k": "own", "marks": [["ring", 165, 90, 90, 84, "b"], ["ring", 303, 46, 90, 84, "b"]]}]
  },
  "ido-2": {
   "asks": {"n": 4, "0": "Look at the scale. Is a side down?"},

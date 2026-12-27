@@ -423,22 +423,22 @@
     ["So write the last 2 bonds. Each bond makes 5.", {"k": "own", "marks": [["t", 210, 70, "?", "r", 30], ["t", 280, 70, "?", "r", 30], ["t", 350, 70, "?", "r", 30], ["t", 210, 114, "?", "r", 30], ["t", 280, 114, "?", "r", 30], ["t", 350, 114, "?", "r", 30]]}]]}
  },
  "exit-1": {
-  "goal": "We decide: Badr wrote 3 + 1, 2 + 2, 1 + 3 for 4. Has Badr found them all?",
+  "goal": "We decide: has Badr found all the bonds to 6?",
   "steps": [
-   "Is 4 + 0 there, all red?",
-   "3 + 1, 2 + 2, 1 + 3 are there.",
-   "Is 0 + 4 there, all yellow?",
-   "So circle No. Badr is missing 4 + 0 and 0 + 4."
+   "Start with all red: 6 + 0. Badr does not have it.",
+   "Look at Badr's bonds: 5 + 1 to 1 + 5.",
+   "End with all yellow: 0 + 6. Badr does not have it.",
+   "So circle No. 6 + 0 and 0 + 6 are missing."
   ],
-  "why": "There are 5 bonds to 4, and Badr has only 3.",
+  "why": "There are 7 bonds to 6, and Badr has only 5.",
   "say": [
    "All means none missing.",
-   "4 + 0 is missing.",
-   "0 + 4 is missing.",
+   "6 + 0 is missing.",
+   "0 + 6 is missing.",
    "I circle No."
   ],
-  "answer": "No. Badr is missing 4 + 0 = 4 and 0 + 4 = 4.",
-  "keep": [{"k": "gk", "p": [["trk", ["4 + 0 ?", "3 + 1", "2 + 2", "1 + 3"], {"now": 0, "per": 5}]]}, {"k": "gk", "p": [["trk", ["4 + 0 ?", "3 + 1", "2 + 2", "1 + 3"], {"per": 5}], ["cu", [[3, "r"], [1, "y"]]], ["cu", [[2, "r"], [2, "y"]]], ["cu", [[1, "r"], [3, "y"]]]]}, {"k": "gk", "p": [["trk", ["4 + 0 ?", "3 + 1", "2 + 2", "1 + 3", "0 + 4 ?"], {"now": 4, "per": 5}]]}, {"k": "gk", "p": [["cu", [[4, "r"]]], ["eq", "{b:4 + 0} = 4", 30], ["cu", [[4, "y"]]], ["eq", "{b:0 + 4} = 4", 30], ["opt", [["Yes", "dim"], ["No", "now"]]]]}]
+  "answer": "No. Badr is missing 6 + 0 and 0 + 6.",
+  "keep": [{"k": "gk", "p": [["cu", [[6, "r"]], {"per": 11}], ["eq", "{b:6 + 0} = 6", 34], ["trk", ["5 + 1", "4 + 2", "3 + 3", "2 + 4", "1 + 5"], {"per": 5}]]}, {"k": "gk", "p": [["trk", ["5 + 1", "4 + 2", "3 + 3", "2 + 4", "1 + 5"], {"per": 5}], ["cu", [[5, "r"], [1, "y"]], {"per": 11}], ["cu", [[1, "r"], [5, "y"]], {"per": 11}]]}, {"k": "gk", "p": [["cu", [[6, "y"]], {"per": 11}], ["eq", "{b:0 + 6} = 6", 34], ["trk", ["5 + 1", "4 + 2", "3 + 3", "2 + 4", "1 + 5"], {"per": 5}]]}, {"k": "gk", "p": [["trk", ["6 + 0 ?", "0 + 6 ?"], {"per": 5}], ["opt", ["Yes", ["No", "now"]], {"per": 2}]]}]
  },
  "youdo-5": {
   "asks": {"n": 5, "3": "All are yellow. Does Ali have it?"},

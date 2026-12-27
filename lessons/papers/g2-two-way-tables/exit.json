@@ -21,48 +21,47 @@
   {
    "id": "G2_Two_way_tables-exit-1",
    "n": 1,
-   "prompt": "How many more children chose Football than Rugby?",
+   "prompt": "1. Write the Football total. 2. How many more chose Football than Rugby?",
    "kind": "number",
-   "answer_line": "___ more",
-   "read_aloud": "Say: \"How many more children chose Football than Rugby?\" Point to the picture.",
+   "answer_line": "⟦21⟧ more",
+   "read_aloud": "Say: \"1. Write the Football total. 2. How many more chose Football than Rugby?\" Point to the picture.",
    "ccss": "2.MD.D.10",
    "source_lesson": {
     "title": "Two-way tables",
     "url": "lessons/g2-two-way-tables/",
     "problem": "Exit 1"
    },
-   "answer": "20",
-   "answer_full": "20",
-   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 484 166\" width=\"484\" height=\"166\"><rect x=\"2\" y=\"2\" width=\"150\" height=\"54\" fill=\"#dcebfa\" stroke=\"#222\" stroke-width=\"2.2\"/><text x=\"77.0\" y=\"38.4\" font-family=\"Andika, sans-serif\" font-size=\"26\" font-weight=\"700\" text-anchor=\"middle\"></text><rect x=\"152\" y=\"2\" width=\"110\" height=\"54\" fill=\"#dcebfa\" stroke=\"#222\" stroke-width=\"2.2\"/><text x=\"207.0\" y=\"38.4\" font-family=\"Andika, sans-serif\" font-size=\"26\" font-weight=\"700\" text-anchor=\"middle\">Class 3</text><rect x=\"262\" y=\"2\" width=\"110\" height=\"54\" fill=\"#dcebfa\" stroke=\"#222\" stroke-width=\"2.2\"/><text x=\"317.0\" y=\"38.4\" font-family=\"Andika, sans-serif\" font-size=\"26\" font-weight=\"700\" text-anchor=\"middle\">Class 4</text><rect x=\"372\" y=\"2\" width=\"110\" height=\"54\" fill=\"#dcebfa\" stroke=\"#222\" stroke-width=\"2.2\"/><text x=\"427.0\" y=\"38.4\" font-family=\"Andika, sans-serif\" font-size=\"26\" font-weight=\"700\" text-anchor=\"middle\">Total</text><rect x=\"2\" y=\"56\" width=\"150\" height=\"54\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.2\"/><text x=\"77.0\" y=\"92.4\" font-family=\"Andika, sans-serif\" font-size=\"26\" font-weight=\"700\" text-anchor=\"middle\">Football</text><rect x=\"152\" y=\"56\" width=\"110\" height=\"54\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.2\"/><text x=\"207.0\" y=\"92.4\" font-family=\"Andika, sans-serif\" font-size=\"26\" text-anchor=\"middle\">22</text><rect x=\"262\" y=\"56\" width=\"110\" height=\"54\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.2\"/><text x=\"317.0\" y=\"92.4\" font-family=\"Andika, sans-serif\" font-size=\"26\" text-anchor=\"middle\">18</text><rect x=\"372\" y=\"56\" width=\"110\" height=\"54\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.2\"/><text x=\"427.0\" y=\"92.4\" font-family=\"Andika, sans-serif\" font-size=\"26\" text-anchor=\"middle\">40</text><rect x=\"2\" y=\"110\" width=\"150\" height=\"54\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.2\"/><text x=\"77.0\" y=\"146.4\" font-family=\"Andika, sans-serif\" font-size=\"26\" font-weight=\"700\" text-anchor=\"middle\">Rugby</text><rect x=\"152\" y=\"110\" width=\"110\" height=\"54\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.2\"/><text x=\"207.0\" y=\"146.4\" font-family=\"Andika, sans-serif\" font-size=\"26\" text-anchor=\"middle\">12</text><rect x=\"262\" y=\"110\" width=\"110\" height=\"54\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.2\"/><text x=\"317.0\" y=\"146.4\" font-family=\"Andika, sans-serif\" font-size=\"26\" text-anchor=\"middle\">8</text><rect x=\"372\" y=\"110\" width=\"110\" height=\"54\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.2\"/><text x=\"427.0\" y=\"146.4\" font-family=\"Andika, sans-serif\" font-size=\"26\" text-anchor=\"middle\">20</text></svg>",
-   "work": "<p class=\"big\"><span class=\"box sm\"></span> more</p>",
+   "answer": "39 · 21 more",
+   "answer_full": "39 · 21 more",
+   "svg": "<svg data-write=\"1\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 484 166\" width=\"484\" height=\"166\"><rect x=\"2\" y=\"2\" width=\"150\" height=\"54\" fill=\"#dcebfa\" stroke=\"#222\" stroke-width=\"2.2\"/><text x=\"77.0\" y=\"38.4\" font-family=\"Andika, sans-serif\" font-size=\"26\" font-weight=\"700\" text-anchor=\"middle\"></text><rect x=\"152\" y=\"2\" width=\"110\" height=\"54\" fill=\"#dcebfa\" stroke=\"#222\" stroke-width=\"2.2\"/><text x=\"207.0\" y=\"38.4\" font-family=\"Andika, sans-serif\" font-size=\"26\" font-weight=\"700\" text-anchor=\"middle\">Class 3</text><rect x=\"262\" y=\"2\" width=\"110\" height=\"54\" fill=\"#dcebfa\" stroke=\"#222\" stroke-width=\"2.2\"/><text x=\"317.0\" y=\"38.4\" font-family=\"Andika, sans-serif\" font-size=\"26\" font-weight=\"700\" text-anchor=\"middle\">Class 4</text><rect x=\"372\" y=\"2\" width=\"110\" height=\"54\" fill=\"#dcebfa\" stroke=\"#222\" stroke-width=\"2.2\"/><text x=\"427.0\" y=\"38.4\" font-family=\"Andika, sans-serif\" font-size=\"26\" font-weight=\"700\" text-anchor=\"middle\">Total</text><rect x=\"2\" y=\"56\" width=\"150\" height=\"54\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.2\"/><text x=\"77.0\" y=\"92.4\" font-family=\"Andika, sans-serif\" font-size=\"26\" font-weight=\"700\" text-anchor=\"middle\">Football</text><rect x=\"152\" y=\"56\" width=\"110\" height=\"54\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.2\"/><text x=\"207.0\" y=\"92.4\" font-family=\"Andika, sans-serif\" font-size=\"26\" text-anchor=\"middle\">25</text><rect x=\"262\" y=\"56\" width=\"110\" height=\"54\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.2\"/><text x=\"317.0\" y=\"92.4\" font-family=\"Andika, sans-serif\" font-size=\"26\" text-anchor=\"middle\">14</text><rect x=\"372\" y=\"56\" width=\"110\" height=\"54\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.2\"/><rect x=\"378\" y=\"62\" width=\"98\" height=\"42\" fill=\"white\" stroke=\"#222\" stroke-width=\"1.2\" stroke-dasharray=\"4 4\" data-cell=\"1\"/><rect x=\"2\" y=\"110\" width=\"150\" height=\"54\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.2\"/><text x=\"77.0\" y=\"146.4\" font-family=\"Andika, sans-serif\" font-size=\"26\" font-weight=\"700\" text-anchor=\"middle\">Rugby</text><rect x=\"152\" y=\"110\" width=\"110\" height=\"54\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.2\"/><text x=\"207.0\" y=\"146.4\" font-family=\"Andika, sans-serif\" font-size=\"26\" text-anchor=\"middle\">12</text><rect x=\"262\" y=\"110\" width=\"110\" height=\"54\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.2\"/><text x=\"317.0\" y=\"146.4\" font-family=\"Andika, sans-serif\" font-size=\"26\" text-anchor=\"middle\">6</text><rect x=\"372\" y=\"110\" width=\"110\" height=\"54\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.2\"/><text x=\"427.0\" y=\"146.4\" font-family=\"Andika, sans-serif\" font-size=\"26\" text-anchor=\"middle\">18</text></svg>",
+   "work": "<p class=\"big\"><span class=\"box sm\" data-an=\"21\"></span> more</p>",
    "boxes": 2,
    "teacher": {
-    "introduce": "In this problem we compare totals.",
-    "ell": "Read the question aloud.",
-    "tier2": "Read aloud; no prompting."
+    "introduce": "In this problem we find a row total. Then we compare the totals.",
+    "ell": "Students say: “I add *across* the row. | 25 + 14 = [39]. / 39 − 18 = [21] more.”",
+    "tier2": "Exit: no change to the task. Read it aloud; answer by pointing or saying."
    }
   },
   {
    "id": "G2_Two_way_tables-exit-2",
    "n": 2,
-   "prompt": "A row total is 12. One part is 7. Find the missing part.",
-   "kind": "number",
-   "answer_line": "12 − 7 = ___",
-   "read_aloud": "Say: \"A row total is 12. One part is 7. Find the missing part.\"",
+   "prompt": "Use the same table. How many children in Class 3?",
+   "kind": "text",
+   "answer_line": "___ + ___ = ___",
+   "read_aloud": "Say: \"Use the same table. How many children in Class 3?\"",
    "ccss": "2.MD.D.10",
    "source_lesson": {
     "title": "Two-way tables",
     "url": "lessons/g2-two-way-tables/",
     "problem": "Exit 2"
    },
-   "answer": "5",
-   "answer_full": "5",
-   "work": "<p class=\"big\">12 − 7 = <span class=\"box sm\"></span></p>",
-   "boxes": 1,
+   "answer": "25 + 12 = 37",
+   "answer_full": "25 + 12 = 37",
+   "work": "<p class=\"big\"><span class=\"box sm\"></span> + <span class=\"box sm\"></span> = <span class=\"box sm\"></span></p>",
    "teacher": {
-    "introduce": "In this problem a part is missing.",
-    "ell": "Read the question aloud.",
-    "tier2": "Read aloud."
+    "introduce": "In this problem we find a column total.",
+    "ell": "Students say: “I go *down* the column. | 25 + 12 = [37].”",
+    "tier2": "Exit: no change to the task. Read it aloud; answer by pointing or saying."
    }
   }
  ]

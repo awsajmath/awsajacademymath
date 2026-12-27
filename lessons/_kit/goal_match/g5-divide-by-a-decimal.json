@@ -1,0 +1,211 @@
+{
+ "id": "G5_Divide_by_a_decimal",
+ "module": "g5_divide_by_a_decimal",
+ "gap": "We Do 1 and We Do 4 need × 100, and no I Do shows when to use 100.",
+ "swap": [],
+ "new": {
+  "ido-2": {
+   "item": "dict(OLD, prompt=\"Make the divisor a whole number: 3.6 ÷ 0.4. Then 0.36 ÷ 0.04.\", work=AN(S(\"3.6 ÷ 0.4 = 36 ÷ 4 = □\",\"0.36 ÷ 0.04 = 36 ÷ 4 = □\"),\"9\",\"9\"), a=\"9; 9\", notes=\"SAY: “Tenths: multiply BOTH numbers by 10. Hundredths: multiply BOTH by 100.” 3.6 ÷ 0.4 = 36 ÷ 4 = 9. 0.36 ÷ 0.04 = 36 ÷ 4 = 9.\")",
+   "g": {
+    "intro": "In this problem we make the divisor a whole number, 2 times.",
+    "teach": "0.4 is tenths: × 10 both. 0.04 is hundredths: × 100 both. Each one is 36 ÷ 4 = 9.",
+    "how": [
+     "0.4 × 10 = 4 and 3.6 × 10 = 36.",
+     "36 ÷ 4 = 9.",
+     "0.04 × 100 = 4 and 0.36 × 100 = 36.",
+     "36 ÷ 4 = 9 again."
+    ],
+    "say": "Tenths: *times 10*, both. / Hundredths: *times 100*, both. | 3.6 ÷ 0.4 = [9]. / 0.36 ÷ 0.04 = [9].",
+    "tier": "Fewer: do 3.6 ÷ 0.4 only. Then 0.36 ÷ 0.04.",
+    "watch": "Making only the divisor bigger (3.6 ÷ 4 = 0.9). Response: “Both numbers, or the answer changes.”",
+    "concrete": [
+     "Put 3.6 on a place value chart with counters.",
+     "Make each counter 10 times bigger: 36. Make 0.4 into 4.",
+     "Make groups of 4: 9 groups."
+    ],
+    "visual": [
+     "Number line: 9 jumps of 0.4 reach 3.6.",
+     "9 jumps of 4 reach 36. The same number of jumps.",
+     "9 jumps of 0.04 reach 0.36."
+    ],
+    "words": "Is the divisor in tenths or hundredths? Multiply both by 10 or by 100.",
+    "best": [
+     {
+      "k": "column",
+      "op": "÷",
+      "a": 36,
+      "b": 4
+     },
+     {
+      "k": "pvchart",
+      "cols": [
+       "T",
+       "O",
+       "t",
+       "h"
+      ],
+      "digits": 3.6
+     },
+     {
+      "k": "barmodel",
+      "mode": "group",
+      "total": 36,
+      "each": 4,
+      "groups": "?",
+      "answer": 9
+     }
+    ]
+   },
+   "g3": {
+    "say": "0.4 is tenths, so × 10. 0.04 is hundredths, so × 100. I do it to both numbers.",
+    "ask": "What do I multiply 0.04 by to make 4?",
+    "right": "9 and 9",
+    "mistake": "Writes 0.9: makes only 0.4 bigger, so works 3.6 ÷ 4."
+   },
+   "steps": {
+    "goal": "We find: 3.6 ÷ 0.4, then 0.36 ÷ 0.04.",
+    "steps": [
+     "The divisor 0.4 is in tenths. Multiply both numbers by 10: 36 ÷ 4.",
+     "36 ÷ 4 = 9, so 3.6 ÷ 0.4 = 9.",
+     "The divisor 0.04 is in hundredths. Multiply both numbers by 100: 36 ÷ 4.",
+     "So 3.6 ÷ 0.4 = 9 and 0.36 ÷ 0.04 = 9."
+    ],
+    "why": "Both numbers get bigger the same way, so the number of groups does not change.",
+    "say": [
+     "Tenths: × 10 both.",
+     "Hundredths: × 100 both.",
+     "The answer is 9 each time."
+    ],
+    "answer": "3.6 ÷ 0.4 = 9 and 0.36 ÷ 0.04 = 9.",
+    "keep": [
+     {
+      "k": "pv",
+      "cols": "T O . t",
+      "rows": [
+       [
+        "3.6",
+        "3.6"
+       ],
+       [
+        "× 10",
+        "36"
+       ],
+       [
+        "0.4",
+        "0.4"
+       ],
+       [
+        "× 10",
+        "4"
+       ]
+      ]
+     },
+     [
+      {
+       "k": "line",
+       "lo": 0,
+       "hi": 36,
+       "step": 4,
+       "jumps": [
+        [
+         0,
+         4,
+         "1"
+        ],
+        [
+         4,
+         8,
+         "2"
+        ],
+        [
+         8,
+         12,
+         "3"
+        ],
+        [
+         12,
+         16,
+         "4"
+        ],
+        [
+         16,
+         20,
+         "5"
+        ],
+        [
+         20,
+         24,
+         "6"
+        ],
+        [
+         24,
+         28,
+         "7"
+        ],
+        [
+         28,
+         32,
+         "8"
+        ],
+        [
+         32,
+         36,
+         "9"
+        ]
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "36 ÷ 4 = 9"
+       ],
+       "size": 34
+      }
+     ],
+     {
+      "k": "pv",
+      "cols": "T O . t h",
+      "rows": [
+       [
+        "0.36",
+        "0.36"
+       ],
+       [
+        "× 100",
+        "36"
+       ],
+       [
+        "0.04",
+        "0.04"
+       ],
+       [
+        "× 100",
+        "4"
+       ]
+      ]
+     },
+     {
+      "k": "gk",
+      "p": [
+       [
+        "eq",
+        "3.6 ÷ 0.4 = 36 ÷ 4 = {b:9}",
+        36
+       ],
+       [
+        "eq",
+        "0.36 ÷ 0.04 = 36 ÷ 4 = {b:9}",
+        36
+       ]
+      ]
+     }
+    ],
+    "pic": {
+     "first": true,
+     "see": []
+    }
+   },
+   "materials": "1 place value chart, 9 counters"
+  }
+ }
+}

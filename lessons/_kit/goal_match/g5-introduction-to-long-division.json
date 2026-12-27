@@ -1,0 +1,321 @@
+{
+ "id": "G5_Introduction_to_long_division",
+ "module": "g5_introduction_to_long_division",
+ "gap": "Exit 2 asked for a pattern that no I Do shows. A You Do had a 0 in the answer, which no I Do shows.",
+ "swap": [
+  [
+   "youdo-5",
+   "youdo-11"
+  ]
+ ],
+ "new": {
+  "exit-1": {
+   "item": "dict(OLD, prompt=\"Find the missing number.\", work=AN(fr(\"812 ÷ {B} = 29\"), \"28\"), a=\"28 (812 ÷ 29)\")",
+   "g": {
+    "intro": "In this problem we find the missing number.",
+    "teach": "812 ÷ ☐ = 29 means ☐ × 29 = 812. So 812 ÷ 29 gives the missing number.",
+    "how": [
+     "81 ÷ 29 = 2. 29 × 2 = 58. 81 − 58 = 23.",
+     "Bring down 2: 232.",
+     "232 ÷ 29 = 8. 812 ÷ 29 = 28.",
+     "Check: 28 × 29 = 812."
+    ],
+    "say": "To find the *missing number*, / I divide 812 by 29. | 81 ÷ 29 = [2], [23] left. / 232 ÷ 29 = [8]. / The missing number is [28].",
+    "tier": "Smaller: 12 ÷ ☐ = 4 first. 12 ÷ 4 = 3.",
+    "watch": "Multiplying 812 × 29. Response: “812 is the whole. Divide it.”",
+    "concrete": [
+     "Put 12 counters in groups of 3: 4 groups. Now in groups of 4: 3 groups.",
+     "12 ÷ 3 = 4 and 12 ÷ 4 = 3 use the same numbers.",
+     "For 812 ÷ ? = 29, use 812 ÷ 29."
+    ],
+    "visual": [
+     "Write the multiples of 29: 29, 58, 87 ...",
+     "Divide 812 by 29 on squared paper."
+    ],
+    "words": "The whole is 812. We know 1 factor, 29. How do we find the other factor?",
+    "best": [
+     {
+      "k": "column",
+      "op": "÷",
+      "a": 812,
+      "b": 29,
+      "mode": "steps"
+     },
+     {
+      "k": "numberline",
+      "from": 0,
+      "to": 290,
+      "step": 29,
+      "labels": "all"
+     },
+     {
+      "k": "pvchart",
+      "digits": "812",
+      "cols": [
+       "H",
+       "T",
+       "O"
+      ]
+     }
+    ]
+   },
+   "g3": {
+    "say": "Do the exit ticket on your own, then check how you feel.",
+    "ask": "What is 714 ÷ 42? How do you find the missing number in 2?",
+    "right": "1: 17 · 2: 28 (812 ÷ 29)",
+    "mistake": "Writes 23,548 for 2: multiplies 812 × 29."
+   },
+   "steps": {
+    "goal": "We find: the missing number in 812 ÷ ? = 29.",
+    "steps": [
+     "812 ÷ ? = 29 means ? × 29 = 812. Divide 812 by 29.",
+     "81 ÷ 29: 2 × 29 = 58. Write 2 in the tens place.",
+     "81 − 58 = 23. Bring down the 2: 232.",
+     "232 ÷ 29: 8 × 29 = 232. Write 8 in the ones place.",
+     "So 812 ÷ 29 = 28, and 812 ÷ 28 = 29."
+    ],
+    "why": "Division facts come in pairs: 12 ÷ 3 = 4 and 12 ÷ 4 = 3. Check: 28 × 29 = 812.",
+    "say": [
+     "The whole is 812.",
+     "Divide it by 29.",
+     "The missing number is 28."
+    ],
+    "answer": "The missing number is 28: 812 ÷ 28 = 29.",
+    "keep": [
+     {
+      "k": "eq",
+      "rows": [
+       "812 ÷ ? = 29",
+       "812 ÷ 29 = ?"
+      ],
+      "size": 36
+     },
+     {
+      "k": "tab",
+      "head": [
+       "groups of 29",
+       "total"
+      ],
+      "rows": [
+       [
+        "1 × 29",
+        "29"
+       ],
+       [
+        "2 × 29",
+        "58"
+       ],
+       [
+        "3 × 29",
+        "87"
+       ]
+      ],
+      "hl": [
+       [
+        1,
+        0
+       ],
+       [
+        1,
+        1
+       ]
+      ]
+     },
+     {
+      "k": "eq",
+      "rows": [
+       "81 − 58 = 23",
+       "Bring down 2: 232"
+      ],
+      "size": 36
+     },
+     {
+      "k": "tab",
+      "head": [
+       "groups of 29",
+       "total"
+      ],
+      "rows": [
+       [
+        "1 × 29",
+        "29"
+       ],
+       [
+        "2 × 29",
+        "58"
+       ],
+       [
+        "3 × 29",
+        "87"
+       ],
+       [
+        "4 × 29",
+        "116"
+       ],
+       [
+        "5 × 29",
+        "145"
+       ],
+       [
+        "6 × 29",
+        "174"
+       ],
+       [
+        "7 × 29",
+        "203"
+       ],
+       [
+        "8 × 29",
+        "232"
+       ]
+      ],
+      "hl": [
+       [
+        7,
+        0
+       ],
+       [
+        7,
+        1
+       ]
+      ]
+     },
+     {
+      "k": "eq",
+      "rows": [
+       "812 ÷ 29 = 28",
+       "812 ÷ 28 = 29"
+      ],
+      "size": 36
+     }
+    ]
+   },
+   "line": "28: divides the whole by the number we know, with long division.",
+   "materials": "squared paper, 12 counters",
+   "draw": {
+    "0": [
+     [
+      "t",
+      134,
+      134,
+      "4",
+      "r",
+      45.0
+     ],
+     [
+      "t",
+      186,
+      134,
+      "2",
+      "r",
+      45.0
+     ],
+     [
+      "t",
+      134,
+      186,
+      "2",
+      "r",
+      45.0
+     ],
+     [
+      "t",
+      186,
+      186,
+      "9",
+      "r",
+      45.0
+     ],
+     [
+      "t",
+      238,
+      186,
+      "4",
+      "r",
+      45.0
+     ],
+     [
+      "t",
+      134,
+      238,
+      "2",
+      "r",
+      45.0
+     ],
+     [
+      "t",
+      186,
+      238,
+      "9",
+      "r",
+      45.0
+     ],
+     [
+      "t",
+      238,
+      238,
+      "4",
+      "r",
+      45.0
+     ],
+     [
+      "t",
+      238,
+      290,
+      "0",
+      "r",
+      45.0
+     ],
+     [
+      "t",
+      186,
+      30,
+      "1",
+      "r",
+      45.0
+     ],
+     [
+      "t",
+      238,
+      30,
+      "7",
+      "r",
+      45.0
+     ],
+     [
+      "t",
+      82,
+      134,
+      "−",
+      "r",
+      45.0
+     ],
+     [
+      "t",
+      82,
+      238,
+      "−",
+      "r",
+      45.0
+     ],
+     [
+      "line",
+      108,
+      160,
+      212,
+      160,
+      "r"
+     ],
+     [
+      "line",
+      108,
+      264,
+      264,
+      264,
+      "r"
+     ]
+    ]
+   }
+  }
+ }
+}

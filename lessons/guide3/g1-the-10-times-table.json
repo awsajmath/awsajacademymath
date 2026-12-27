@@ -75,11 +75,11 @@
   },
   {
    "n": 9,
-   "say": "10 times as old means × 10, not add 10.",
-   "ask": "What does 10 times as old mean?",
+   "say": "How many 10s make 50? Count the jumps.",
+   "ask": "Do we count the jumps or the marks?",
    "look_for": {
-    "right": "3 × 10 = 30. 30 years old.",
-    "mistake": "Writes 13: adds 10 to 3."
+    "right": "5",
+    "mistake": "Writes 6: counts the marks."
    }
   },
   {
@@ -120,11 +120,11 @@
   },
   {
    "n": 14,
-   "say": "10 times as old means 7 × 10.",
-   "ask": "What is 7 × 10?",
+   "say": "10 boxes. 10 in each box. Count in 10s.",
+   "ask": "How many groups of 10?",
    "look_for": {
-    "right": "70 years old",
-    "mistake": "Writes 17, adding."
+    "right": "100",
+    "mistake": "Writes 20: adds 10 and 10."
    }
   },
   {
@@ -175,10 +175,10 @@
   {
    "n": 20,
    "say": "Show me what you learned today on your own.",
-   "ask": "What is 9 × 10?",
+   "ask": "How many 10s make 40?",
    "look_for": {
-    "right": "1: 90 · 2: 60 years old",
-    "mistake": "Writes 16 for Grandma, adding."
+    "right": "1: 90 · 2: 4",
+    "mistake": "2: writes 30, taking away 10."
    }
   },
   {

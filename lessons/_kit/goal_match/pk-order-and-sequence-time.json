@@ -1,0 +1,374 @@
+{
+ "id": "PK_Order_and_sequence_time",
+ "module": "pk_order_and_sequence_time",
+ "gap": "The Exit was the same sandwich as I Do 1. You Do 2 was about tall and short towers, not about first, then, finally.",
+ "new": {
+  "youdo-2": {
+   "item": "dict(stars=2, prompt=\"Order the pictures of 1 day. Write 1, 2, 3.\", svg=_w(cards([\"noon\", \"night\", \"sunrise\"], s=100, gap=20, blanks=True, bs=70)), a=\"2, 3, 1 (first the sun comes up, then the sun is high, finally it is night)\")",
+   "g": {
+    "intro": "In this problem we order 1 day.",
+    "teach": "A day starts when the sun comes up. It ends at night.",
+    "how": [
+     "First: the sun comes up. Write 1.",
+     "Then: the sun is high. Write 2.",
+     "Finally: it is night. Write 3."
+    ],
+    "say": "Things happen / in *order*. | First [the sun comes up]. / Then [the sun is high]. / Finally [it is night].",
+    "tier": "2 pictures first: the sun comes up, then night.",
+    "watch": "Starting with night. Response: “We wake up. What do we see?”",
+    "concrete": [
+     "Lay 3 picture cards on the table, mixed up.",
+     "Move them in order: first, then, finally.",
+     "Say it with a finger on each card."
+    ],
+    "visual": [
+     "Point to each picture.",
+     "Write 1, 2, 3 under them."
+    ],
+    "words": "How does the day start?",
+    "best": [
+     {
+      "k": "sequencecards",
+      "cards": [
+       "sunrise",
+       "noon",
+       "night"
+      ],
+      "slots": [
+       "First",
+       "Then",
+       "Finally"
+      ]
+     }
+    ]
+   },
+   "g3": {
+    "say": "Look at all 3 pictures.",
+    "ask": "What happens first? Then? Finally?",
+    "right": "2, 3, 1: first the sun comes up, then the sun is high, finally it is night.",
+    "mistake": "Writes 1, 2, 3 from left to right: does not look at the pictures."
+   },
+   "steps": {
+    "goal": "We find: the order of the 3 pictures.",
+    "steps": [
+     "What happens first?",
+     "First the sun comes up. Write 1. Then?",
+     "Then the sun is high. Write 2.",
+     "So finally it is night. Write 3."
+    ],
+    "why": "A day starts when the sun comes up. It ends at night.",
+    "say": [
+     "First the sun comes up.",
+     "Then the sun is high.",
+     "Finally it is night."
+    ],
+    "answer": "First the sun comes up, then the sun is high, finally it is night.",
+    "keep": [
+     {
+      "k": "own",
+      "marks": []
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "ring",
+        276,
+        0,
+        118,
+        118
+       ],
+       [
+        "t",
+        335,
+        167,
+        "1",
+        "b",
+        52
+       ]
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "ring",
+        0,
+        0,
+        118,
+        118
+       ],
+       [
+        "t",
+        335,
+        167,
+        "1",
+        "b",
+        52
+       ],
+       [
+        "t",
+        59,
+        167,
+        "2",
+        "b",
+        52
+       ]
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "ring",
+        138,
+        0,
+        118,
+        118
+       ],
+       [
+        "t",
+        335,
+        167,
+        "1",
+        "b",
+        52
+       ],
+       [
+        "t",
+        59,
+        167,
+        "2",
+        "b",
+        52
+       ],
+       [
+        "t",
+        197,
+        167,
+        "3",
+        "b",
+        52
+       ]
+      ]
+     }
+    ],
+    "pic": {
+     "first": true,
+     "see": []
+    }
+   },
+   "draw": [
+    [
+     "t",
+     59,
+     167,
+     "2",
+     "r",
+     52
+    ],
+    [
+     "t",
+     197,
+     167,
+     "3",
+     "r",
+     52
+    ],
+    [
+     "t",
+     335,
+     167,
+     "1",
+     "r",
+     52
+    ]
+   ],
+   "materials": "3 picture cards"
+  },
+  "exit-0": {
+   "item": "dict(OLD, prompt=\"1. Order the pictures: 1, 2, 3. 2. Explain: “First, then, finally.”\", svg=(lambda S,F,B:(lambda A:side(*[stack(frame(S._svg(100,100,A[i]),pad=6),B(70,70),gap=10) for i in [2, 0, 1]],gap=24))(['<path d=\"M50 26Q36 16 22 26Q8 40 16 62Q24 88 38 90Q46 90 50 87Q54 90 62 90Q76 88 84 62Q92 40 78 26Q64 16 50 26Z\" fill=\"#d9362f\" stroke=\"#222\" stroke-width=\"2.4\"/><path d=\"M50 24Q50 14 56 8\" fill=\"none\" stroke=\"#5a3a1a\" stroke-width=\"4\" stroke-linecap=\"round\"/><path d=\"M54 16Q66 4 76 12Q66 22 54 16Z\" fill=\"#3f9b3a\" stroke=\"#222\" stroke-width=\"1.6\"/>','<path d=\"M50 26Q36 16 22 26Q8 40 16 62Q24 88 38 90Q46 90 50 87Q54 90 62 90Q70 88 76 78Q62 76 64 64Q52 58 60 48Q58 36 74 34Q80 32 80 28Q64 16 50 26Z\" fill=\"#d9362f\" stroke=\"#222\" stroke-width=\"2.4\" stroke-linejoin=\"round\"/><path d=\"M76 78Q62 76 64 64Q52 58 60 48Q58 36 74 34L80 29\" fill=\"none\" stroke=\"#fff3c4\" stroke-width=\"7\" stroke-linejoin=\"round\"/><path d=\"M50 24Q50 14 56 8\" fill=\"none\" stroke=\"#5a3a1a\" stroke-width=\"4\" stroke-linecap=\"round\"/><path d=\"M54 16Q66 4 76 12Q66 22 54 16Z\" fill=\"#3f9b3a\" stroke=\"#222\" stroke-width=\"1.6\"/>','<path d=\"M30 26Q50 20 70 26Q66 36 58 42Q54 56 58 72Q66 80 70 88Q50 94 30 88Q34 80 42 72Q46 56 42 42Q34 36 30 26Z\" fill=\"#fff3c4\" stroke=\"#222\" stroke-width=\"2.4\" stroke-linejoin=\"round\"/><path d=\"M30 26Q50 20 70 26L67 33Q50 27 33 33ZM33 81Q50 88 67 81L70 88Q50 94 30 88Z\" fill=\"#d9362f\"/><ellipse cx=\"47\" cy=\"55\" rx=\"2.6\" ry=\"5\" fill=\"#5a3a1a\"/><ellipse cx=\"53\" cy=\"62\" rx=\"2.6\" ry=\"5\" fill=\"#5a3a1a\"/><path d=\"M50 24Q50 14 56 8\" fill=\"none\" stroke=\"#5a3a1a\" stroke-width=\"4\" stroke-linecap=\"round\"/><path d=\"M54 16Q66 4 76 12Q66 22 54 16Z\" fill=\"#3f9b3a\" stroke=\"#222\" stroke-width=\"1.6\"/>']))(cards.__globals__[\"svg\"],frame,cards.__globals__[\"_box\"]), work=\"\", a=\"3, 1, 2: first the whole apple, then a bite, finally only the core is left\")",
+   "g": {
+    "intro": "In this problem we order 3 apple pictures.",
+    "teach": "The apple is whole before we eat it. The core is left at the end.",
+    "how": [
+     "First: the whole apple. Write 1.",
+     "Then: a bite. Write 2.",
+     "Finally: the core. Write 3."
+    ],
+    "say": "Things happen / in *order*. | First [the whole apple]. / Then [a bite]. / Finally [the core].",
+    "tier": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+    "watch": "Writing 1, 2, 3 from left to right. Note it; do not correct during the exit ticket.",
+    "concrete": [
+     "Lay 3 picture cards on the table, mixed up.",
+     "Move them in order: first, then, finally.",
+     "Say it with a finger on each card."
+    ],
+    "visual": [
+     "Point to each picture.",
+     "Write 1, 2, 3 under them."
+    ],
+    "words": "What do we have first? What is left?",
+    "best": [
+     {
+      "k": "sequencecards",
+      "cards": [
+       "whole apple",
+       "1 bite",
+       "apple core"
+      ],
+      "slots": [
+       "First",
+       "Then",
+       "Finally"
+      ]
+     }
+    ]
+   },
+   "g3": {
+    "say": "Look at all 3 pictures.",
+    "ask": "What happens first? Then? Finally?",
+    "right": "3, 1, 2: first the whole apple, then a bite, finally the core.",
+    "mistake": "Writes 1, 2, 3 from left to right: does not look at the pictures."
+   },
+   "steps": {
+    "goal": "We find: the order of the 3 pictures.",
+    "steps": [
+     "What happens first?",
+     "First the whole apple. Write 1. Then?",
+     "Then a bite. Write 2.",
+     "So finally the core. Write 3."
+    ],
+    "why": "The apple is whole before we eat it. The core is left at the end.",
+    "say": [
+     "First the whole apple.",
+     "Then a bite.",
+     "Finally the core."
+    ],
+    "answer": "First the whole apple, then a bite, finally the core.",
+    "keep": [
+     {
+      "k": "own",
+      "marks": []
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "ring",
+        142,
+        0,
+        118,
+        118
+       ],
+       [
+        "t",
+        201,
+        167,
+        "1",
+        "b",
+        52
+       ]
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "ring",
+        284,
+        0,
+        118,
+        118
+       ],
+       [
+        "t",
+        201,
+        167,
+        "1",
+        "b",
+        52
+       ],
+       [
+        "t",
+        343,
+        167,
+        "2",
+        "b",
+        52
+       ]
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "ring",
+        0,
+        0,
+        118,
+        118
+       ],
+       [
+        "t",
+        201,
+        167,
+        "1",
+        "b",
+        52
+       ],
+       [
+        "t",
+        343,
+        167,
+        "2",
+        "b",
+        52
+       ],
+       [
+        "t",
+        59,
+        167,
+        "3",
+        "b",
+        52
+       ]
+      ]
+     }
+    ],
+    "pic": {
+     "first": true,
+     "see": []
+    }
+   },
+   "draw": [
+    [
+     "t",
+     59,
+     167,
+     "3",
+     "r",
+     52
+    ],
+    [
+     "t",
+     201,
+     167,
+     "1",
+     "r",
+     52
+    ],
+    [
+     "t",
+     343,
+     167,
+     "2",
+     "r",
+     52
+    ]
+   ],
+   "materials": "3 picture cards",
+   "line": "Orders 3 pictures and says first, then, finally. Note who writes 1, 2, 3 from left to right."
+  }
+ }
+}

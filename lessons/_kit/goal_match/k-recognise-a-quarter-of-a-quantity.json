@@ -1,0 +1,416 @@
+{
+ "id": "K_Recognise_a_quarter_of_a_quantity",
+ "module": "k_recognise_a_quarter_of_a_quantity",
+ "gap": "The goal is to tell when groups are fourths. The I Do and the Exit did not ask it.",
+ "new": {
+  "ido-0": {
+   "item": "dict(wide=True, prompt=\"Which shows fourths? Circle A or B.\", svg=__import__(\"defs._yb38\", fromlist=[\"lettered_v\"]).lettered_v([ringed([2, 4, 3, 3], \"apple\", s=36), ringed([3, 3, 3, 3], \"apple\", s=36)], gap=10), work=choices([\"A\", \"B\"]) + AN(fr(\"A fourth of 12 is {B}.\"), \"3\"), a=\"B. A fourth of 12 is 3.\", notes=\"Fourths are 4 equal groups. A has 4 groups, but they are not equal. B has 4 equal groups of 3. 1 group is a fourth.\")",
+   "g": {
+    "intro": "In this problem we find the fourths.",
+    "teach": "Fourths are 4 equal groups. 1 group is a fourth. A fourth of 12 is 3.",
+    "how": [
+     "Count the groups: 4 in A, 4 in B.",
+     "Count each group. Are they equal?",
+     "Circle B: 3, 3, 3, 3.",
+     "Count 1 group: 3."
+    ],
+    "say": "Fourths are / 4 *equal* groups. | I circle [B]. / A fourth of 12 / is [3].",
+    "tier": "Use 4 counters. Make 4 groups of 1. Say: fourths.",
+    "watch": "Circling A because it has 4 groups. Response: “4 groups. Are they equal?”",
+    "concrete": [
+     "Make 4 groups: 2, 4, 3 and 3 counters.",
+     "Line up the groups. They are not equal.",
+     "Move 1 counter: 3, 3, 3, 3. Now they are fourths."
+    ],
+    "visual": [
+     "Count the groups in A and B.",
+     "Write how many are in each group.",
+     "Circle B. Circle 1 group: 3."
+    ],
+    "words": "4 groups. Are they equal? Then 1 group is a fourth.",
+    "best": [
+     {
+      "k": "equalgroups",
+      "groups": 4,
+      "each": 3,
+      "total": 12,
+      "item": "counters"
+     },
+     {
+      "k": "fractionofset",
+      "total": 12,
+      "num": 1,
+      "den": 4,
+      "answer": 3
+     },
+     {
+      "k": "barmodel",
+      "mode": "partwhole",
+      "whole": 12,
+      "parts": [
+       3,
+       3,
+       3,
+       3
+      ]
+     }
+    ]
+   },
+   "g3": {
+    "say": "I count the groups. I check that they are equal.",
+    "ask": "Are the 4 groups equal?",
+    "right": "B. A fourth of 12 is 3.",
+    "mistake": "Circles A: sees 4 groups and does not check that they are equal."
+   },
+   "steps": {
+    "goal": "We find: which shows fourths, A or B.",
+    "steps": [
+     "A has 4 groups: 2, 4, 3, 3. They are not equal.",
+     "B has 4 groups: 3, 3, 3, 3. They are equal.",
+     "4 equal groups are fourths. Circle B.",
+     "Count 1 group in B.",
+     "So a fourth of 12 is 3."
+    ],
+    "why": "Fourths are 4 equal groups, and only B has equal groups.",
+    "say": [
+     "Fourths are 4 equal groups.",
+     "I circle B.",
+     "A fourth of 12 is 3."
+    ],
+    "answer": "B. A fourth of 12 is 3.",
+    "pic": {
+     "first": true,
+     "see": []
+    },
+    "keep": [
+     {
+      "k": "own",
+      "marks": [
+       [
+        "t",
+        762,
+        38,
+        "2, 4, 3, 3",
+        "r",
+        28
+       ]
+      ],
+      "crop": [
+       0,
+       0,
+       850,
+       158
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "t",
+        762,
+        38,
+        "2, 4, 3, 3",
+        "r",
+        28
+       ],
+       [
+        "t",
+        762,
+        118,
+        "3, 3, 3, 3",
+        "b",
+        28
+       ]
+      ],
+      "crop": [
+       0,
+       0,
+       850,
+       158
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "t",
+        762,
+        38,
+        "2, 4, 3, 3",
+        "r",
+        28
+       ],
+       [
+        "t",
+        762,
+        118,
+        "3, 3, 3, 3",
+        "b",
+        28
+       ],
+       [
+        "ring",
+        4,
+        96,
+        46,
+        48,
+        "r"
+       ]
+      ],
+      "crop": [
+       0,
+       0,
+       850,
+       158
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "ring",
+        60,
+        88,
+        148,
+        60
+       ]
+      ],
+      "crop": [
+       0,
+       0,
+       850,
+       158
+      ]
+     },
+     [
+      {
+       "k": "own",
+       "marks": [
+        [
+         "ring",
+         60,
+         88,
+         148,
+         60
+        ]
+       ],
+       "crop": [
+        0,
+        82,
+        850,
+        74
+       ]
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "eq",
+         "A fourth of 12 is {b:3}",
+         34
+        ]
+       ]
+      }
+     ]
+    ]
+   },
+   "materials": "12 counters, 4 plates",
+   "pick": [
+    1
+   ]
+  },
+  "exit-0": {
+   "item": "dict(wide=True, prompt=\"Which shows fourths? Circle A or B.\", svg=__import__(\"defs._yb38\", fromlist=[\"lettered_v\"]).lettered_v([plates([5, 5, 5, 5], \"counter\", s=24, r=52), plates([6, 4, 6, 4], \"counter\", s=24, r=52)], gap=14), work=choices([\"A\", \"B\"]) + AN(fr(\"A fourth of 20 is {B}.\"), \"5\"), a=\"A. A fourth of 20 is 5.\")",
+   "g": {
+    "intro": "In this problem we find the fourths.",
+    "teach": "4 equal groups of 5 are fourths. 1 plate is a fourth: 5.",
+    "how": [
+     "Count each plate in A and in B.",
+     "Circle the one with equal groups: A.",
+     "Count 1 plate in A: 5."
+    ],
+    "say": "Fourths are / 4 *equal* groups. | I circle [A]. / A fourth of 20 / is [5].",
+    "tier": "Make 4 groups of 2 counters first. Say: fourths.",
+    "watch": "Writing 4 (counts the plates). Response: “How many are on 1 plate?”",
+    "concrete": [
+     "Put 5 counters on each of 4 plates.",
+     "Check: 5, 5, 5, 5. Equal.",
+     "Count 1 plate: 5."
+    ],
+    "visual": [
+     "Count each plate. Write the number.",
+     "Circle the row with equal numbers.",
+     "Circle 1 plate: a fourth."
+    ],
+    "words": "Are the 4 groups equal? How many in 1 group?",
+    "best": [
+     {
+      "k": "equalgroups",
+      "groups": 4,
+      "each": 5,
+      "total": 20,
+      "item": "counters"
+     },
+     {
+      "k": "fractionofset",
+      "total": 20,
+      "num": 1,
+      "den": 4,
+      "answer": 5
+     },
+     {
+      "k": "barmodel",
+      "mode": "partwhole",
+      "whole": 20,
+      "parts": [
+       5,
+       5,
+       5,
+       5
+      ]
+     }
+    ]
+   },
+   "g3": {
+    "say": "Show me what you learned today.",
+    "ask": "Which has 4 equal groups? What is a fourth of 20?",
+    "right": "A. A fourth of 20 is 5.",
+    "mistake": "Writes 4: counts the groups, not 1 group."
+   },
+   "steps": {
+    "goal": "We find: which shows fourths, A or B.",
+    "steps": [
+     "Count each plate in A: 5, 5, 5, 5. Equal.",
+     "Count each plate in B: 6, 4, 6, 4. Not equal.",
+     "4 equal groups are fourths. Circle A.",
+     "So a fourth of 20 is 5: 1 plate."
+    ],
+    "why": "Fourths are 4 equal groups, and only A has equal groups.",
+    "say": [
+     "Fourths are 4 equal groups.",
+     "I circle A.",
+     "A fourth of 20 is 5."
+    ],
+    "answer": "A. A fourth of 20 is 5.",
+    "keep": [
+     {
+      "k": "own",
+      "marks": [
+       [
+        "t",
+        622,
+        62,
+        "5, 5, 5, 5",
+        "b",
+        28
+       ]
+      ],
+      "crop": [
+       0,
+       0,
+       700,
+       254
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "t",
+        622,
+        62,
+        "5, 5, 5, 5",
+        "b",
+        28
+       ],
+       [
+        "t",
+        622,
+        192,
+        "6, 4, 6, 4",
+        "r",
+        28
+       ]
+      ],
+      "crop": [
+       0,
+       0,
+       700,
+       254
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "t",
+        622,
+        62,
+        "5, 5, 5, 5",
+        "b",
+        28
+       ],
+       [
+        "t",
+        622,
+        192,
+        "6, 4, 6, 4",
+        "r",
+        28
+       ],
+       [
+        "ring",
+        4,
+        36,
+        48,
+        52,
+        "r"
+       ]
+      ],
+      "crop": [
+       0,
+       0,
+       700,
+       254
+      ]
+     },
+     [
+      {
+       "k": "own",
+       "marks": [
+        [
+         "ring",
+         62,
+         6,
+         112,
+         112
+        ]
+       ],
+       "crop": [
+        0,
+        0,
+        700,
+        124
+       ]
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "eq",
+         "A fourth of 20 is {b:5}",
+         34
+        ]
+       ]
+      }
+     ]
+    ]
+   },
+   "line": "Finds the 4 equal groups and counts 1 group: 5.",
+   "materials": "4 plates, 20 counters",
+   "pick": [
+    0
+   ]
+  }
+ }
+}

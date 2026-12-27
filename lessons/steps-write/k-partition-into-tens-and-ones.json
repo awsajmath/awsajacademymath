@@ -175,23 +175,22 @@
   "answer": "The parts are 20 and 8."
  },
  "exit-0": {
-  "asks": {"n": 4, "3": "How many are in each part?"},
-  "goal": "We find: the parts of 35, in tens and ones.",
+  "goal": "We find: the parts of 37, in tens and ones.",
   "steps": [
-   "35 is the whole.",
+   "37 is the whole.",
    "Put the rods in one part. Count the rods in 10s.",
    "Put the cubes in the other part. Count the cubes.",
-   "So the parts are 30 and 5: 3 tens and 5 ones."
+   "So the parts are 30 and 7: 3 tens and 7 ones."
   ],
-  "why": "35 is 3 tens and 5 ones. 3 tens is 30.",
+  "why": "37 is 3 tens and 7 ones. 3 tens is 30.",
   "say": [
-   "The whole is 35.",
+   "The whole is 37.",
    "The tens part is 30.",
-   "The ones part is 5."
+   "The ones part is 7."
   ],
-  "answer": "The parts are 30 and 5: 3 tens and 5 ones.",
+  "answer": "The parts are 30 and 7: 3 tens and 7 ones.",
   "note": "Exit answer key is empty; the answer is worked out from the guide.",
-  "keep": [{"k": "gk", "p": [["b10", 0, 3, 5, {"lab": "35"}], ["pw", "35", ["?", "?"]]]}, {"k": "gk", "p": [["b10", 0, 3, 0, {"lab": "30"}], ["pw", "35", ["30", "?"]]]}, {"k": "gk", "p": [["b10", 0, 3, 5, {}], ["pw", "35", ["30", "?"]], ["t", "Count the cubes.", "k", 22]]}, {"k": "gk", "p": [["b10", 0, 3, 5, {}], ["pw", "35", ["30", "5"]], ["eq", "{b:3} tens and {b:5} ones", 32]]}]
+  "keep": [{"k": "gk", "p": [["b10", 0, 3, 7, {"lab": "37"}], ["pw", "37", ["?", "?"]]]}, {"k": "gk", "p": [["b10", 0, 3, 0, {"lab": "30"}], ["pw", "37", ["30", "?"]]]}, {"k": "gk", "p": [["b10", 0, 3, 7, {}], ["pw", "37", ["30", "?"]], ["t", "Count the cubes.", "k", 22]]}, {"k": "gk", "p": [["b10", 0, 3, 7, {}], ["pw", "37", ["30", "7"]], ["eq", "{b:3} tens and {b:7} ones", 32]]}]
  },
  "youdo-1": {
   "goal": "We find: the parts of 41.",

@@ -166,10 +166,10 @@
   {
    "n": 19,
    "say": "Show me what you learned today on your own.",
-   "ask": "What is 9 + 9?",
+   "ask": "What does double mean? What does half mean?",
    "look_for": {
-    "right": "9 + 9 = 18, double 9 = 18",
-    "mistake": "Writes 11, adding 2."
+    "right": "Double 9 = 18 · Half of 20 = 10",
+    "mistake": "Writes 18 for half of 20: takes away 2."
    }
   },
   {

@@ -75,11 +75,11 @@
   },
   {
    "n": 9,
-   "say": "The water is 1 of 4 equal parts, so multiply by 4.",
-   "ask": "What is the capacity of the tank?",
+   "say": "Look first. How full is the tank? Then find the full tank.",
+   "ask": "How full does the tank look?",
    "look_for": {
     "right": "8,000 mL = 8 L",
-    "mistake": "Writes 4,000 mL: doubles, as if it is half full."
+    "mistake": "Writes 4,000 mL: thinks the tank is half full."
    }
   },
   {
@@ -166,10 +166,10 @@
   {
    "n": 19,
    "say": "Work alone and show me what you learned today.",
-   "ask": "What is the capacity of the glass?",
+   "ask": "How full does the pitcher look?",
    "look_for": {
-    "right": "1: 1,000 mL (1 L) · 2: 600 mL",
-    "mistake": "Writes 500 mL: gives the volume, not the capacity."
+    "right": "1: 700 mL · 2: 600 mL",
+    "mistake": "Writes 350 mL: gives the volume, not the capacity."
    }
   },
   {

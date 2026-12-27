@@ -175,10 +175,10 @@
   {
    "n": 20,
    "say": "Show me what you learned today on your own.",
-   "ask": "How many 2s make 12?",
+   "ask": "What does half a circle show?",
    "look_for": {
-    "right": "1: tennis 2, football 5 circles · 2: 6 circles",
-    "mistake": "Draws 12 circles: one for each, not one for 2."
+    "right": "1: tennis 2, football 5 circles · 2: 4 circles and a half circle",
+    "mistake": "Draws 9 circles: one for each day, not one for 2."
    }
   },
   {

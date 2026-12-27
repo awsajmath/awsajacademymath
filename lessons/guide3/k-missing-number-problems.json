@@ -147,11 +147,11 @@
   },
   {
    "n": 17,
-   "say": "Let's use the number line to find the start.",
-   "ask": "What is the missing number?",
+   "say": "Let's find how many birds flew away.",
+   "ask": "What goes in the box?",
    "look_for": {
-    "right": "7. 7 − 2 = 5",
-    "mistake": "Writes 3: takes 2 from 5."
+    "right": "2. 9 − 2 = 7",
+    "mistake": "Writes 16: adds 9 + 7."
    }
   },
   {
@@ -168,7 +168,7 @@
    "say": "Mark your work with a colored pen.",
    "ask": "Which problems did you get right?",
    "look_for": {
-    "right": "1: 2 · 2: 2 · 3: 6 · 4: 7 · 5: 8 − 3 = 5 · 6 − 1 = 5. 7 − 2, 9 − 4 and 10 − 5 also work.",
+    "right": "1: 2 · 2: 2 · 3: 6 · 4: 2. 9 − 2 = 7 · 5: 8 − 3 = 5 · 6 − 1 = 5. 7 − 2, 9 − 4 and 10 − 5 also work.",
     "mistake": "Writes 8 for 1: adds 3 + 5."
    }
   },
@@ -192,11 +192,11 @@
   },
   {
    "n": 22,
-   "say": "Let's find how many birds flew away.",
-   "ask": "What goes in the box?",
+   "say": "Let's use the number line to find the start.",
+   "ask": "What is the missing number?",
    "look_for": {
-    "right": "2. 9 − 2 = 7",
-    "mistake": "Writes 16: adds 9 + 7."
+    "right": "7. 7 − 2 = 5",
+    "mistake": "Writes 3: takes 2 from 5."
    }
   },
   {

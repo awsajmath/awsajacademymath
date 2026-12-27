@@ -43,23 +43,23 @@
   {
    "id": "G3_Checking_strategies-exit-2",
    "n": 2,
-   "prompt": "Mo says 3,412 − 1,195 = 2,317. Check: add 2,317 + 1,195. Is Mo right? Circle.",
+   "prompt": "Noor says 3,912 − 1,895 = 1,017. Estimate to check. Is Noor right?",
    "kind": "text",
-   "answer_line": "Yes No",
-   "read_aloud": "Say: \"Mo says 3,412 − 1,195 = 2,317. Check: add 2,317 + 1,195. Is Mo right? Circle.\"",
+   "answer_line": "3,900 − 1,900 = ⟦2,000⟧\nYes No",
+   "read_aloud": "Say: \"Noor says 3,912 − 1,895 = 1,017. Estimate to check. Is Noor right?\"",
    "ccss": "3.NBT.A.2",
    "source_lesson": {
     "title": "Checking strategies",
     "url": "lessons/g3-checking-strategies/",
     "problem": "Exit 2"
    },
-   "answer": "3,512, not 3,412. No. The answer is 2,217.",
-   "answer_full": "3,512, not 3,412. No. The answer is 2,217.",
-   "work": "<p class=\"choices\"><span class=\"ch\">Yes</span><span class=\"ch\">No</span></p>",
+   "answer": "2,000. No. 1,017 is too small. The answer is 2,017.",
+   "answer_full": "2,000. No. 1,017 is too small. The answer is 2,017.",
+   "work": "<p class=\"frame\">3,900 − 1,900 = <span class=\"box\" data-an=\"2,000\"></span></p><p class=\"choices\"><span class=\"ch\">Yes</span><span class=\"ch\">No</span></p>",
    "teacher": {
-    "introduce": "In this problem we check Mo's answer with the inverse.",
-    "ell": "Point to “inverse”.",
-    "tier2": "Allow a Th H T O grid."
+    "introduce": "In this problem we check Noor's answer with an estimate.",
+    "ell": "Students say: “I *estimate* to check. | 3,900 − 1,900 = [2,000]. / 1,017 is too [small]. / Noor is [not right].”",
+    "tier2": "Do 39 − 19 = 20 first. Then 3,900 − 1,900."
    }
   }
  ]

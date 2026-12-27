@@ -75,11 +75,11 @@
   },
   {
    "n": 9,
-   "say": "Multiply 18 by 10, then halve.",
-   "ask": "What is half of 180?",
+   "say": "Both ways are right. I choose the way with easier steps, and I say why.",
+   "ask": "Which way is easier for you? Why?",
    "look_for": {
-    "right": "180, 90",
-    "mistake": "Writes 180: multiplies by 10 but forgets to halve."
+    "right": "90 both ways. 9 × 10 is 1 easy fact.",
+    "mistake": "Halves both numbers and writes 9 × 2."
    }
   },
   {
@@ -175,10 +175,10 @@
   {
    "n": 20,
    "say": "Do the exit ticket on your own.",
-   "ask": "What is half of 260?",
+   "ask": "Which way did you choose? Why?",
    "look_for": {
-    "right": "1: 40 + 28 = 68 · 2: 260, half is 130",
-    "mistake": "Writes 40 + 7 = 47 for box 1: adds 7, not 7 × 4."
+    "right": "1: 40 + 28 = 68 · 2: 130, with a reason",
+    "mistake": "Writes 65 for 2: halves 26 but does not double 5."
    }
   },
   {

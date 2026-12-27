@@ -75,11 +75,11 @@
   },
   {
    "n": 9,
-   "say": "Let's find the front of the bus.",
-   "ask": "Forward or backward, and how many squares?",
+   "say": "The car moves backward.",
+   "ask": "Where does the car stop?",
    "look_for": {
-    "right": "backward; 2",
-    "mistake": "Circles forward: thinks moving right is forward."
+    "right": "a dot in the 2nd square",
+    "mistake": "Draws the dot to the right: goes the way the car faces."
    }
   },
   {
@@ -102,11 +102,11 @@
   },
   {
    "n": 12,
-   "say": "The car moves backward.",
-   "ask": "Where does the car stop?",
+   "say": "Let's find the front of the bus.",
+   "ask": "Forward or backward, and how many squares?",
    "look_for": {
-    "right": "a dot in the 2nd square",
-    "mistake": "Draws the dot to the right: goes the way the car faces."
+    "right": "backward; 2",
+    "mistake": "Circles forward: thinks moving right is forward."
    }
   },
   {
@@ -166,10 +166,10 @@
   {
    "n": 19,
    "say": "Show me what you learned today.",
-   "ask": "Is it forward or backward?",
+   "ask": "Forward or backward? Where does the bus stop?",
    "look_for": {
-    "right": "forward",
-    "mistake": "Circles backward: does not look where the car faces."
+    "right": "1. backward, 3 squares · 2. a dot in the 5th square",
+    "mistake": "Circles forward: does not look where the car faces."
    }
   },
   {

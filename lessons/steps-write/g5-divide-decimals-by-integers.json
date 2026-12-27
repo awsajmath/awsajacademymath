@@ -77,21 +77,21 @@
   "answer": "24 ÷ 2 = 12."
  },
  "exit-1": {
-  "goal": "We find: 82.4 ÷ 4. We know 8.24 ÷ 4 = 2.06.",
+  "goal": "We find: 8.24 ÷ 4. We know 824 ÷ 4 = 206.",
   "steps": [
-   "We know 8.24 ÷ 4 = 2.06. We want 82.4 ÷ 4.",
-   "82.4 is 10 times 8.24. Every digit moves 1 place to the left.",
-   "The answer is 10 times bigger too. Work out 2.06 × 10.",
-   "So 2.06 × 10 = 20.6. 82.4 ÷ 4 = 20.6."
+   "We know 824 ÷ 4 = 206. We want 8.24 ÷ 4.",
+   "8.24 is 100 times smaller than 824. Every digit moves 2 places to the right.",
+   "The answer is 100 times smaller too. Work out 206 ÷ 100.",
+   "So 206 ÷ 100 = 2.06. 8.24 ÷ 4 = 2.06."
   ],
-  "why": "10 times bigger number, 10 times bigger answer. Check: 20.6 × 4 = 82.4.",
+  "why": "100 times smaller number, 100 times smaller answer. Check: 2.06 × 4 = 8.24.",
   "say": [
-   "8.24 ÷ 4 = 2.06.",
-   "82.4 ÷ 4 = 20.6."
+   "824 ÷ 4 = 206.",
+   "100 times smaller.",
+   "8.24 ÷ 4 = 2.06."
   ],
-  "answer": "82.4 ÷ 4 = 20.6, because 82.4 is 10 times 8.24.",
-  "note": "Empty Exit answer key; the answer is from the guide.",
-  "keep": [{"k": "gk", "p": [["eq", "8.24 ÷ 4 = 2.06", 46], ["eq", "82.4 ÷ 4 = [?]", 46]]}, {"k": "pv", "cols": "T O . t h", "rows": [["start", "8.24"], ["× 10", "82.4"]], "same": true, "move": [0, 1]}, [{"k": "pv", "cols": "T O . t h", "rows": [["start", "2.06"], ["× 10", "??.?"]], "same": true, "move": [0, 1]}, {"k": "gk", "p": [["eq", "2.06 × 10 = [?]", 38]]}], [{"k": "pv", "cols": "T O . t h", "rows": [["start", "2.06"], ["× 10", "20.6"]], "same": true, "move": [0, 1]}, {"k": "gk", "p": [["eq", "82.4 ÷ 4 = {b:20.6}", 38]]}]]
+  "answer": "8.24 ÷ 4 = 2.06, because 8.24 is 100 times smaller than 824.",
+  "keep": [{"k": "gk", "p": [["eq", "824 ÷ 4 = 206", 46], ["eq", "8.24 ÷ 4 = [?]", 46]]}, {"k": "pv", "cols": "H T O . t h", "rows": [["start", "824"], ["÷ 100", "8.24"]], "same": true, "move": [0, 1]}, [{"k": "pv", "cols": "H T O . t h", "rows": [["start", "206"], ["÷ 100", "?.??"]], "same": true, "move": [0, 1]}, {"k": "gk", "p": [["eq", "206 ÷ 100 = [?]", 38]]}], [{"k": "pv", "cols": "H T O . t h", "rows": [["start", "206"], ["÷ 100", "2.06"]], "same": true, "move": [0, 1]}, {"k": "gk", "p": [["eq", "8.24 ÷ 4 = {b:2.06}", 38]]}]]
  },
  "ido-0": {
   "goal": "We find: 2.4 ÷ 2 and 0.24 ÷ 2. We know 24 ÷ 2 = 12.",
@@ -111,22 +111,24 @@
   "answer": "2.4 ÷ 2 = 1.2 and 0.24 ÷ 2 = 0.12."
  },
  "ido-2": {
-  "goal": "We find: 5.28 ÷ 4. We exchange what is left over.",
+  "goal": "We find: 8.52 ÷ 6. We exchange what is left over.",
   "steps": [
-   "Write 4 outside and 5.28 inside. Put the decimal point on top, over the point inside.",
-   "Ones: 5 ÷ 4 = 1 r 1.",
-   "Exchange the 1 one left for 10 tenths: 10 + 2 = 12 tenths.",
-   "Tenths: 12 ÷ 4 = 3.",
-   "Hundredths: 8 ÷ 4 = 2.",
-   "So 5.28 ÷ 4 = 1.32."
+   "Write 6 outside and 8.52 inside. Put the decimal point on top, over the point inside.",
+   "Ones: 8 ÷ 6 = 1 r 2.",
+   "Exchange the 2 ones left for 20 tenths: 20 + 5 = 25 tenths.",
+   "Tenths: 25 ÷ 6 = 4 r 1. Exchange the 1 tenth left for 10 hundredths: 10 + 2 = 12.",
+   "Hundredths: 12 ÷ 6 = 2.",
+   "So 8.52 ÷ 6 = 1.42."
   ],
-  "why": "Check: 1.32 × 4 = 5.28.",
+  "why": "Check: 1.42 × 6 = 8.52.",
   "say": [
-   "1 one is left.",
-   "Exchange for 10 tenths.",
-   "5.28 ÷ 4 = 1.32."
+   "2 ones are left: exchange.",
+   "1 tenth is left: exchange.",
+   "8.52 ÷ 6 = 1.42."
   ],
-  "answer": "5.28 ÷ 4 = 1.32."
+  "answer": "8.52 ÷ 6 = 1.42.",
+  "pic": {"first": true, "see": []},
+  "keep": [{"k": "tab", "head": ["", "O", ".", "t", "h"], "rows": [["answer", "", ".", "", ""], ["6 )", "8", ".", "5", "2"]], "first": true}, {"k": "tab", "head": ["", "O", ".", "t", "h"], "rows": [["answer", "1", ".", "", ""], ["6 )", "8", ".", "5", "2"]], "first": true}, {"k": "tab", "head": ["", "O", ".", "t", "h"], "rows": [["answer", "1", ".", "", ""], ["6 )", "8", ".", "25", "2"]], "first": true}, {"k": "tab", "head": ["", "O", ".", "t", "h"], "rows": [["answer", "1", ".", "4", ""], ["6 )", "8", ".", "25", "12"]], "first": true}, {"k": "tab", "head": ["", "O", ".", "t", "h"], "rows": [["answer", "1", ".", "4", "2"], ["6 )", "8", ".", "25", "12"]], "first": true}, [{"k": "tab", "head": ["", "O", ".", "t", "h"], "rows": [["answer", "1", ".", "4", "2"], ["6 )", "8", ".", "25", "12"]], "first": true}, {"k": "eq", "rows": ["8.52 ÷ 6 = 1.42"], "size": 34}]]
  },
  "wedo-0": {
   "goal": "We find: 4.08 ÷ 4.",

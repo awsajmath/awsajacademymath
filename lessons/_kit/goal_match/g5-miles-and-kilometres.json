@@ -1,0 +1,426 @@
+{
+ "id": "G5_Miles_and_kilometres",
+ "module": "g5_miles_and_kilometres",
+ "gap": "Exit 1 (20 miles to km) was the same as Extra Practice 1.",
+ "new": {
+  "exit-0": {
+   "item": "dict(OLD, prompt=\"5 miles ≈ 8 km. Convert 35 miles to km.\", work=fr(\"35 miles ≈ {B} km\"), a=\"56\")",
+   "g": {
+    "intro": "In this problem we convert miles to km.",
+    "teach": "35 = 5 × 7, so the km is 8 × 7 = 56.",
+    "how": [
+     "How many 5s make 35? 7.",
+     "Do the same to 8: 8 × 7 = 56."
+    ],
+    "say": "35 is 5 × 7. / I *multiply both* by 7. | 8 × 7 = [56]. / 35 miles is about [56] km.",
+    "tier": "Smaller: 10 miles first. 10 is 5 × 2, so 8 × 2 = 16 km.",
+    "watch": "Writing 38 (adds 3). Response: “Every 5 miles is 8 km. How many 5s are in 35?”",
+    "concrete": [
+     "Lay 7 pairs of strips: 5 miles on top, 8 km under it.",
+     "Count the miles in 5s: 35.",
+     "Count the km in 8s: 56."
+    ],
+    "visual": [
+     "Double number line: 7 jumps of 5 miles make 35.",
+     "Under it, 7 jumps of 8 km make 56."
+    ],
+    "words": "7 jumps of 5 miles is 7 jumps of 8 km.",
+    "best": [
+     {
+      "k": "doublenumberline",
+      "top": {
+       "from": 0,
+       "to": 35,
+       "step": 5,
+       "label": "miles"
+      },
+      "bottom": {
+       "from": 0,
+       "to": 56,
+       "step": 8,
+       "label": "km"
+      },
+      "pairs": [
+       [
+        5,
+        8
+       ],
+       [
+        35,
+        56
+       ]
+      ]
+     },
+     {
+      "k": "convert",
+      "from": "miles",
+      "to": "km",
+      "factor": 1.6,
+      "rows": [
+       5,
+       35
+      ]
+     },
+     {
+      "k": "ratiotable",
+      "rows": [
+       "miles",
+       "km"
+      ],
+      "pairs": [
+       [
+        5,
+        8
+       ],
+       [
+        35,
+        56
+       ]
+      ],
+      "moves": true
+     }
+    ]
+   },
+   "g3": {
+    "say": "Do the exit ticket on your own, then check how you feel.",
+    "ask": "What is 35 miles in km?",
+    "right": "1: 56 · 2: 45",
+    "mistake": "Writes 38 for 1: adds 3."
+   },
+   "steps": {
+    "goal": "We find: 35 miles ≈ ? km.",
+    "steps": [
+     "Use the fact: 5 miles ≈ 8 km.",
+     "35 miles is 7 times 5 miles.",
+     "Do the same to 8 km.",
+     "So 35 miles ≈ 8 × 7 = 56 km."
+    ],
+    "why": "Both sides change by the same factor: × 7.",
+    "say": [
+     "5 miles ≈ 8 km.",
+     "Do the same to both.",
+     "35 miles ≈ 56 km."
+    ],
+    "answer": "35 miles ≈ 56 km.",
+    "keep": [
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "lab": "miles",
+        "parts": [
+         [
+          1,
+          "5",
+          "b"
+         ]
+        ]
+       },
+       {
+        "lab": "km",
+        "parts": [
+         [
+          1,
+          "8",
+          "y"
+         ]
+        ]
+       }
+      ]
+     },
+     [
+      {
+       "k": "bar",
+       "rows": [
+        {
+         "lab": "miles",
+         "parts": [
+          [
+           1,
+           "5",
+           "b"
+          ],
+          [
+           1,
+           "5",
+           "b"
+          ],
+          [
+           1,
+           "5",
+           "b"
+          ],
+          [
+           1,
+           "5",
+           "b"
+          ],
+          [
+           1,
+           "5",
+           "b"
+          ],
+          [
+           1,
+           "5",
+           "b"
+          ],
+          [
+           1,
+           "5",
+           "b"
+          ]
+         ]
+        },
+        {
+         "lab": "km",
+         "parts": [
+          [
+           1,
+           "",
+           "w"
+          ],
+          [
+           1,
+           "",
+           "w"
+          ],
+          [
+           1,
+           "",
+           "w"
+          ],
+          [
+           1,
+           "",
+           "w"
+          ],
+          [
+           1,
+           "",
+           "w"
+          ],
+          [
+           1,
+           "",
+           "w"
+          ],
+          [
+           1,
+           "",
+           "w"
+          ]
+         ]
+        }
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "7 × 5 = 35 miles"
+       ],
+       "size": 36
+      }
+     ],
+     [
+      {
+       "k": "bar",
+       "rows": [
+        {
+         "lab": "miles",
+         "parts": [
+          [
+           1,
+           "5",
+           "b"
+          ],
+          [
+           1,
+           "5",
+           "b"
+          ],
+          [
+           1,
+           "5",
+           "b"
+          ],
+          [
+           1,
+           "5",
+           "b"
+          ],
+          [
+           1,
+           "5",
+           "b"
+          ],
+          [
+           1,
+           "5",
+           "b"
+          ],
+          [
+           1,
+           "5",
+           "b"
+          ]
+         ]
+        },
+        {
+         "lab": "km",
+         "parts": [
+          [
+           1,
+           "8",
+           "y"
+          ],
+          [
+           1,
+           "8",
+           "y"
+          ],
+          [
+           1,
+           "8",
+           "y"
+          ],
+          [
+           1,
+           "8",
+           "y"
+          ],
+          [
+           1,
+           "8",
+           "y"
+          ],
+          [
+           1,
+           "8",
+           "y"
+          ],
+          [
+           1,
+           "8",
+           "y"
+          ]
+         ]
+        }
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "7 groups of 8 km"
+       ],
+       "size": 36
+      }
+     ],
+     [
+      {
+       "k": "bar",
+       "rows": [
+        {
+         "lab": "miles",
+         "parts": [
+          [
+           1,
+           "5",
+           "b"
+          ],
+          [
+           1,
+           "5",
+           "b"
+          ],
+          [
+           1,
+           "5",
+           "b"
+          ],
+          [
+           1,
+           "5",
+           "b"
+          ],
+          [
+           1,
+           "5",
+           "b"
+          ],
+          [
+           1,
+           "5",
+           "b"
+          ],
+          [
+           1,
+           "5",
+           "b"
+          ]
+         ]
+        },
+        {
+         "lab": "km",
+         "parts": [
+          [
+           1,
+           "8",
+           "y"
+          ],
+          [
+           1,
+           "8",
+           "y"
+          ],
+          [
+           1,
+           "8",
+           "y"
+          ],
+          [
+           1,
+           "8",
+           "y"
+          ],
+          [
+           1,
+           "8",
+           "y"
+          ],
+          [
+           1,
+           "8",
+           "y"
+          ],
+          [
+           1,
+           "8",
+           "y"
+          ]
+         ]
+        }
+       ]
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "eq",
+         "8 × 7 = {b:56} km",
+         36
+        ]
+       ]
+      }
+     ]
+    ],
+    "pic": {
+     "first": true,
+     "see": []
+    }
+   },
+   "line": "56: multiplies both numbers by 7.",
+   "materials": "7 pairs of paper strips"
+  }
+ }
+}

@@ -1,0 +1,136 @@
+{
+ "id": "PK_Identify_more_complex_patterns",
+ "module": "pk_identify_more_complex_patterns",
+ "gap": "The Exit was the same pattern as I Do 1: clap, clap, stamp.",
+ "new": {
+  "exit-0": {
+   "item": "dict(OLD, svg=acts([\"jump\", \"clap\", \"clap\"] * 2, s=70, gap=10), a=\"jump, clap, clap (the first 3 cards)\")",
+   "g": {
+    "intro": "In this problem we find the part that repeats.",
+    "teach": "Say each card until it starts again. That part repeats.",
+    "how": [
+     "Do it: jump, clap, clap, jump, clap, clap.",
+     "Find where it starts again: jump.",
+     "Circle the first 3 cards."
+    ],
+    "say": "Jump, clap, clap / *repeats*. | The part is / [jump, clap, clap].",
+    "tier": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+    "watch": "Circling only jump, clap. Note it; do not correct during the exit ticket.",
+    "concrete": [
+     "Do it: jump, clap, clap.",
+     "Put down cubes: red, blue, blue. Do it again."
+    ],
+    "visual": [
+     "Point to each card and say it.",
+     "Put a finger where it starts again."
+    ],
+    "words": "Where does it start again?",
+    "best": [
+     {
+      "k": "actionpattern",
+      "pattern": "ABB",
+      "actions": [
+       "jump",
+       "clap",
+       "clap"
+      ],
+      "repeats": 2,
+      "show": "letters"
+     },
+     {
+      "k": "patternmaker",
+      "pattern": "ABB",
+      "items": "colors",
+      "repeats": 2,
+      "blanks": 0
+     },
+     {
+      "k": "cube",
+      "towers": [
+       6
+      ],
+      "work": {
+       "do": "parts",
+       "row": [
+        "jump",
+        "clap",
+        "clap",
+        "jump",
+        "clap",
+        "clap"
+       ],
+       "u": 3
+      }
+     }
+    ]
+   },
+   "g3": {
+    "say": "Say and do each card.",
+    "ask": "What part repeats?",
+    "right": "jump, clap, clap",
+    "mistake": "Circles jump, clap: leaves out 1 clap."
+   },
+   "steps": {
+    "goal": "We find: the part that repeats.",
+    "steps": [
+     "Say each card. Do it.",
+     "Find where it starts again.",
+     "So jump, clap, clap repeats. Circle it."
+    ],
+    "why": "The part jump, clap, clap comes again and again.",
+    "say": [
+     "Jump, clap, clap.",
+     "Then it starts again."
+    ],
+    "answer": "The part that repeats is jump, clap, clap.",
+    "keep": [
+     {
+      "k": "own",
+      "marks": []
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "ring",
+        297,
+        1,
+        98,
+        98
+       ]
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "ring",
+        0,
+        0,
+        294,
+        100,
+        "b"
+       ]
+      ]
+     }
+    ],
+    "pic": {
+     "first": true,
+     "see": []
+    }
+   },
+   "draw": [
+    [
+     "ring",
+     0,
+     0,
+     294,
+     100,
+     "r"
+    ]
+   ],
+   "line": "Circles the whole part: jump, clap, clap. Note who circles only 2 cards.",
+   "materials": "hands and feet, 6 cubes"
+  }
+ }
+}

@@ -21,24 +21,24 @@
   {
    "id": "K_Count_in_10s-exit-1",
    "n": 1,
-   "prompt": "Fill the track. Count in 10s.",
+   "prompt": "Count in 10s. Then count back in 10s.",
    "kind": "text",
    "answer_line": "",
-   "read_aloud": "Say: \"Fill the track. Count in 10s.\" Point to the picture.",
+   "read_aloud": "Say: \"Count in 10s. Then count back in 10s.\" Point to the picture.",
    "ccss": "K.CC.A.1, 2.NBT.A.2",
    "source_lesson": {
     "title": "Count in 10s",
     "url": "lessons/k-count-in-10s/",
     "problem": "Exit 1"
    },
-   "answer": "20, 30",
-   "answer_full": "20, 30",
-   "svg": "<svg data-write=\"1\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 358 68\" width=\"358\" height=\"68\"><rect x=\"4\" y=\"4\" width=\"70\" height=\"60\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.2\"/><text x=\"39.0\" y=\"44.8\" font-family=\"Andika, sans-serif\" font-size=\"30\" text-anchor=\"middle\">10</text><rect x=\"74\" y=\"4\" width=\"70\" height=\"60\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.2\"/><rect x=\"144\" y=\"4\" width=\"70\" height=\"60\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.2\"/><rect x=\"214\" y=\"4\" width=\"70\" height=\"60\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.2\"/><text x=\"249.0\" y=\"44.8\" font-family=\"Andika, sans-serif\" font-size=\"30\" text-anchor=\"middle\">40</text><rect x=\"284\" y=\"4\" width=\"70\" height=\"60\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.2\"/><text x=\"319.0\" y=\"44.8\" font-family=\"Andika, sans-serif\" font-size=\"30\" text-anchor=\"middle\">50</text></svg>",
+   "answer": "20, 40 · 40, 30",
+   "answer_full": "20, 40 · 40, 30",
+   "svg": "<svg data-write=\"1\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 358.0 162.0\" width=\"358.0\" height=\"162.0\"><svg x=\"0\" y=\"0\" width=\"358.0\" height=\"68.0\" viewBox=\"0 0 358 68\"><rect x=\"4\" y=\"4\" width=\"70\" height=\"60\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.2\"/><text x=\"39.0\" y=\"44.8\" font-family=\"Andika, sans-serif\" font-size=\"30\" text-anchor=\"middle\">10</text><rect x=\"74\" y=\"4\" width=\"70\" height=\"60\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.2\"/><rect x=\"144\" y=\"4\" width=\"70\" height=\"60\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.2\"/><text x=\"179.0\" y=\"44.8\" font-family=\"Andika, sans-serif\" font-size=\"30\" text-anchor=\"middle\">30</text><rect x=\"214\" y=\"4\" width=\"70\" height=\"60\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.2\"/><rect x=\"284\" y=\"4\" width=\"70\" height=\"60\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.2\"/><text x=\"319.0\" y=\"44.8\" font-family=\"Andika, sans-serif\" font-size=\"30\" text-anchor=\"middle\">50</text></svg><svg x=\"0\" y=\"94.0\" width=\"358.0\" height=\"68.0\" viewBox=\"0 0 358 68\"><rect x=\"4\" y=\"4\" width=\"70\" height=\"60\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.2\"/><text x=\"39.0\" y=\"44.8\" font-family=\"Andika, sans-serif\" font-size=\"30\" text-anchor=\"middle\">50</text><rect x=\"74\" y=\"4\" width=\"70\" height=\"60\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.2\"/><rect x=\"144\" y=\"4\" width=\"70\" height=\"60\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.2\"/><rect x=\"214\" y=\"4\" width=\"70\" height=\"60\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.2\"/><text x=\"249.0\" y=\"44.8\" font-family=\"Andika, sans-serif\" font-size=\"30\" text-anchor=\"middle\">20</text><rect x=\"284\" y=\"4\" width=\"70\" height=\"60\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.2\"/><text x=\"319.0\" y=\"44.8\" font-family=\"Andika, sans-serif\" font-size=\"30\" text-anchor=\"middle\">10</text></svg></svg>",
    "inline_answer": true,
    "teacher": {
-    "introduce": "In this problem we count in 10s.",
-    "ell": "Read the question aloud.",
-    "tier2": "Read aloud; allow ten frames."
+    "introduce": "In this problem we count in 10s to 50. Then we count back.",
+    "ell": "Students say: “Count in *10s*: / 10, [20], 30, [40], 50. | Count *back*: / 50, [40], [30], 20, 10.”",
+    "tier2": "First task: say 10, 20, 30, 40, 50 with ten rods."
    }
   },
   {

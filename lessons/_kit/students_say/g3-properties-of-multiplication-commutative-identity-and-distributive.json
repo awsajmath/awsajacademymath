@@ -31,6 +31,7 @@
   "e4b152a30b": "The factors change places. / The *product stays* the same. | 3 × 8 = 24, / so 8 × 3 = [24].",
   "988a513494": "I *split* 6 rows / into 4 rows and 2 rows. | (4 + 2) × 3 = 18. / Same dots, same answer: [18].",
   "00986eccba": "The rows and columns change. / The total does not. | [3] × [4] / = 12 [4] × [3] = 12",
-  "a19380d68e": "5 rows / and 3 rows make 8 rows. | 8 × 6 / = ([5] × 6) / + ([3] × 6) = [48]"
+  "a19380d68e": "5 rows / and 3 rows make 8 rows. | 8 × 6 / = ([5] × 6) / + ([3] × 6) = [48]",
+  "7d4efb674a": "I *switch* the factors. / The product is the same. | 8 × 6 = [48]. / 37 × 1 = [37]."
  }
 }

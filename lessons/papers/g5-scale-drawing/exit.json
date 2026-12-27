@@ -21,24 +21,24 @@
   {
    "id": "G5_Scale_drawing-exit-1",
    "n": 1,
-   "prompt": "Each square represents 2 cm. A square has sides of 8 cm. Find the squares on each side.",
-   "kind": "number",
-   "answer_line": "___ squares",
-   "read_aloud": "Say: \"Each square represents 2 cm. A square has sides of 8 cm. Find the squares on each side.\"",
+   "prompt": "Each square represents 3 m. How long is wall A? Draw wall B. It is 9 m long.",
+   "kind": "text",
+   "answer_line": "A = ⟦18⟧ m",
+   "read_aloud": "Say: \"Each square represents 3 m. How long is wall A? Draw wall B. It is 9 m long.\" Point to the picture.",
    "ccss": "6.RP.A.3",
    "source_lesson": {
     "title": "Scale drawing",
     "url": "lessons/g5-scale-drawing/",
     "problem": "Exit 1"
    },
-   "answer": "4",
-   "answer_full": "4",
-   "work": "<p class=\"frame\"><span class=\"box\"></span> squares</p>",
-   "boxes": 1,
+   "answer": "A = 18 m. B is 3 squares long.",
+   "answer_full": "A = 18 m. B is 3 squares long.",
+   "svg": "<svg data-write=\"1\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 314 178\" width=\"314\" height=\"178\"><rect x=\"4\" y=\"4\" width=\"306\" height=\"170\" fill=\"white\"/><rect x=\"38\" y=\"38\" width=\"34\" height=\"34\" fill=\"#bfe0f5\"/><rect x=\"72\" y=\"38\" width=\"34\" height=\"34\" fill=\"#bfe0f5\"/><rect x=\"106\" y=\"38\" width=\"34\" height=\"34\" fill=\"#bfe0f5\"/><rect x=\"140\" y=\"38\" width=\"34\" height=\"34\" fill=\"#bfe0f5\"/><rect x=\"174\" y=\"38\" width=\"34\" height=\"34\" fill=\"#bfe0f5\"/><rect x=\"208\" y=\"38\" width=\"34\" height=\"34\" fill=\"#bfe0f5\"/><line x1=\"4\" y1=\"4\" x2=\"4\" y2=\"174\" stroke=\"#b9c7d6\" stroke-width=\"1.3\"/><line x1=\"38\" y1=\"4\" x2=\"38\" y2=\"174\" stroke=\"#b9c7d6\" stroke-width=\"1.3\"/><line x1=\"72\" y1=\"4\" x2=\"72\" y2=\"174\" stroke=\"#b9c7d6\" stroke-width=\"1.3\"/><line x1=\"106\" y1=\"4\" x2=\"106\" y2=\"174\" stroke=\"#b9c7d6\" stroke-width=\"1.3\"/><line x1=\"140\" y1=\"4\" x2=\"140\" y2=\"174\" stroke=\"#b9c7d6\" stroke-width=\"1.3\"/><line x1=\"174\" y1=\"4\" x2=\"174\" y2=\"174\" stroke=\"#b9c7d6\" stroke-width=\"1.3\"/><line x1=\"208\" y1=\"4\" x2=\"208\" y2=\"174\" stroke=\"#b9c7d6\" stroke-width=\"1.3\"/><line x1=\"242\" y1=\"4\" x2=\"242\" y2=\"174\" stroke=\"#b9c7d6\" stroke-width=\"1.3\"/><line x1=\"276\" y1=\"4\" x2=\"276\" y2=\"174\" stroke=\"#b9c7d6\" stroke-width=\"1.3\"/><line x1=\"310\" y1=\"4\" x2=\"310\" y2=\"174\" stroke=\"#b9c7d6\" stroke-width=\"1.3\"/><line x1=\"4\" y1=\"4\" x2=\"310\" y2=\"4\" stroke=\"#b9c7d6\" stroke-width=\"1.3\"/><line x1=\"4\" y1=\"38\" x2=\"310\" y2=\"38\" stroke=\"#b9c7d6\" stroke-width=\"1.3\"/><line x1=\"4\" y1=\"72\" x2=\"310\" y2=\"72\" stroke=\"#b9c7d6\" stroke-width=\"1.3\"/><line x1=\"4\" y1=\"106\" x2=\"310\" y2=\"106\" stroke=\"#b9c7d6\" stroke-width=\"1.3\"/><line x1=\"4\" y1=\"140\" x2=\"310\" y2=\"140\" stroke=\"#b9c7d6\" stroke-width=\"1.3\"/><line x1=\"4\" y1=\"174\" x2=\"310\" y2=\"174\" stroke=\"#b9c7d6\" stroke-width=\"1.3\"/><path d=\"M174,38 H208 M174,72 H208 M38,38 H72 M38,72 H72 M38,38 V72 M106,38 H140 M106,72 H140 M140,38 H174 M140,72 H174 M208,38 H242 M208,72 H242 M242,38 V72 M72,38 H106 M72,72 H106 \" stroke=\"#222\" stroke-width=\"3.4\" stroke-linecap=\"square\" fill=\"none\"/><text x=\"140.0\" y=\"30.4\" font-family=\"Andika, sans-serif\" font-size=\"26\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">A</text></svg>",
+   "work": "<p class=\"frame\">A = <span class=\"box\" data-an=\"18\"></span> m</p>",
    "teacher": {
-    "introduce": "In this problem we find squares.",
-    "ell": "Read the question aloud.",
-    "tier2": "Read aloud; no prompting."
+    "introduce": "In this problem we read wall A. Then we draw wall B.",
+    "ell": "Students say: “Each square / *represents* 3 m. | 6 × 3 = [18] m. / 9 ÷ 3 = [3] squares.”",
+    "tier2": "Exit: no change to the task. Read it aloud; answer by pointing or saying."
    }
   },
   {

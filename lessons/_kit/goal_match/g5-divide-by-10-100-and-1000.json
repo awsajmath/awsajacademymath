@@ -1,0 +1,231 @@
+{
+ "id": "G5_Divide_by_10_100_and_1000",
+ "module": "g5_divide_by_10_100_1000",
+ "gap": "The Exit divides a decimal (2.4 ÷ 100) and asks to explain. No I Do divides a decimal, or needs a 0 just after the point.",
+ "new": {
+  "ido-1": {
+   "item": "dict(OLD, prompt=\"Find 3.2 ÷ 100. How do you know?\", svg=pv_shift(\"3.2\", -2, op=\"÷ 100\", show=False), work=AN(S(\"3.2 ÷ 100 = □\"), \"0.032\"), a=\"0.032. Every digit moves 2 places to the right.\", notes=\"Write 3 and 2. ÷ 100: the 3 and the 2 move 2 places right. The ones and the tenths are empty: write 0 in each. 0.032.\")",
+   "g": {
+    "intro": "In this problem we divide a decimal by 100 and explain.",
+    "teach": "÷ 100: each digit moves 2 places right. 3.2 ÷ 100 = 0.032. A 0 holds the ones and the tenths.",
+    "how": [
+     "Write 3.2 on the chart.",
+     "Move the 3 and the 2 two places right.",
+     "The ones and the tenths are empty. Write 0 in each.",
+     "Read: 0.032."
+    ],
+    "say": "÷ 100: every digit moves / *2 places right*. / 0 holds the empty places. | 3.2 ÷ 100 = [0.032].",
+    "tier": "Smaller: 3.2 ÷ 10 = 0.32 first. Then move 1 more place: 0.032.",
+    "watch": "Writing 0.32. Response: “Count the jumps: 2. Which places are empty now?”",
+    "concrete": [
+     "Put 3.2 on a place value chart with counters.",
+     "Slide every counter 2 places to the right.",
+     "Put a 0 card in the empty ones and tenths. Read: 0.032."
+    ],
+    "visual": [
+     "Write 3.2 on a chart.",
+     "Draw an arrow from each digit, 2 places right.",
+     "Write 0 in the ones and in the tenths: 0.032."
+    ],
+    "words": "The digits move. The point stays. 0 holds each empty place.",
+    "best": [
+     {
+      "k": "pvslide",
+      "n": "3.2",
+      "op": "÷",
+      "by": 100,
+      "steps": true
+     },
+     {
+      "k": "pvchart",
+      "digits": "3.2",
+      "cols": [
+       "O",
+       "t",
+       "h",
+       "th"
+      ]
+     },
+     {
+      "k": "arrowcards",
+      "n": "3.2"
+     }
+    ]
+   },
+   "g3": {
+    "say": "÷ 100: every digit moves 2 places right. Write 0 in the empty places.",
+    "ask": "Which places are empty?",
+    "right": "0.032. Every digit moves 2 places to the right.",
+    "mistake": "Writes 0.32: moves the digits only 1 place."
+   },
+   "steps": {
+    "goal": "We find: 3.2 ÷ 100.",
+    "steps": [
+     "Write 3.2 in a place value chart: 3 ones and 2 tenths.",
+     "÷ 100: every digit moves 2 places to the right.",
+     "3 ones become 3 hundredths. 2 tenths become 2 thousandths.",
+     "The ones and the tenths are empty. Write 0 in each.",
+     "So 3.2 ÷ 100 = 0.032."
+    ],
+    "why": "Every digit moves 2 places right, so the number is 100 times smaller. Check: 0.032 × 100 = 3.2.",
+    "say": [
+     "÷ 100: 2 places right.",
+     "0 holds the empty places.",
+     "3.2 ÷ 100 = 0.032."
+    ],
+    "answer": "3.2 ÷ 100 = 0.032, because every digit moves 2 places to the right."
+   },
+   "materials": "place value chart, 5 counters, two 0 cards"
+  },
+  "wedo-2": {
+   "item": "dict(wide=True, prompt=\"Faisal says: “4.5 ÷ 100 = 0.45.” Is Faisal right? Explain.\", svg=\"\", work=yes_no() + AN(S(\"4.5 ÷ 100 = □\"), \"0.045\"), a=\"No. 0.045: every digit moves 2 places right, not 1.\")",
+   "g": {
+    "intro": "In this problem we check what Faisal says.",
+    "teach": "÷ 100 moves every digit 2 places right. 4.5 ÷ 100 = 0.045. Faisal moved the digits only 1 place.",
+    "how": [
+     "Write 4.5 on a chart.",
+     "Move the 4 and the 5 two places right.",
+     "Write 0 in the empty ones and tenths: 0.045.",
+     "Circle No. Say why."
+    ],
+    "say": "÷ 100: every digit moves / *2 places right*. | 4.5 ÷ 100 = [0.045]. / Faisal is [not] right.",
+    "tier": "Give the first step: 4.5 ÷ 10 = 0.45 is written. Student moves 1 more place.",
+    "watch": "Circling Yes. Response: “Count the places. How many for ÷ 100?”",
+    "concrete": [
+     "Put 4.5 on a place value chart with counters.",
+     "Slide every counter 2 places to the right.",
+     "Put a 0 card in the empty ones and tenths: 0.045."
+    ],
+    "visual": [
+     "Write 4.5 on a chart.",
+     "Draw an arrow from each digit, 2 places right.",
+     "Write 0 in the ones and in the tenths."
+    ],
+    "words": "How many places for ÷ 100? Which places are empty?",
+    "best": [
+     {
+      "k": "pvslide",
+      "n": "4.5",
+      "op": "÷",
+      "by": 100,
+      "steps": true
+     },
+     {
+      "k": "pvchart",
+      "digits": "4.5",
+      "cols": [
+       "O",
+       "t",
+       "h",
+       "th"
+      ]
+     },
+     {
+      "k": "arrowcards",
+      "n": "4.5"
+     }
+    ]
+   },
+   "g3": {
+    "say": "Do not guess. Move the digits, then compare.",
+    "ask": "How many places do the digits move for ÷ 100?",
+    "right": "No. 0.045: every digit moves 2 places right, not 1.",
+    "mistake": "Circles Yes: moves the digits only 1 place."
+   },
+   "steps": {
+    "goal": "We decide: is 4.5 ÷ 100 = 0.45?",
+    "steps": [
+     "Write 4.5 in a place value chart: 4 ones and 5 tenths.",
+     "÷ 100: every digit moves 2 places to the right.",
+     "The ones and the tenths are empty. Write 0 in each: 0.045.",
+     "So circle No. 4.5 ÷ 100 = 0.045."
+    ],
+    "why": "0.45 is 4.5 ÷ 10. Faisal moved the digits only 1 place.",
+    "say": [
+     "÷ 100: 2 places right.",
+     "0 holds the empty places.",
+     "4.5 ÷ 100 = 0.045."
+    ],
+    "answer": "No. 4.5 ÷ 100 = 0.045. Every digit moves 2 places to the right.",
+    "pic": {
+     "first": true,
+     "see": []
+    },
+    "keep": [
+     {
+      "k": "pv",
+      "cols": "O . t h th",
+      "rows": [
+       "4.5",
+       ""
+      ],
+      "same": true
+     },
+     {
+      "k": "pv",
+      "cols": "O . t h th",
+      "rows": [
+       "4.5",
+       "?.???"
+      ],
+      "same": true,
+      "move": [
+       0,
+       1
+      ]
+     },
+     {
+      "k": "pv",
+      "cols": "O . t h th",
+      "rows": [
+       "4.5",
+       "0.045"
+      ],
+      "same": true,
+      "move": [
+       0,
+       1
+      ]
+     },
+     [
+      {
+       "k": "pv",
+       "cols": "O . t h th",
+       "rows": [
+        "4.5",
+        "0.045"
+       ],
+       "same": true,
+       "move": [
+        0,
+        1
+       ]
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "opt",
+         [
+          "Yes",
+          [
+           "No",
+           "now"
+          ]
+         ],
+         {
+          "per": 4
+         }
+        ]
+       ]
+      }
+     ]
+    ]
+   },
+   "pick": [
+    1
+   ],
+   "materials": "place value chart, 9 counters, two 0 cards"
+  }
+ }
+}

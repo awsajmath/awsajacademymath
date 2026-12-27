@@ -84,11 +84,11 @@
   },
   {
    "n": 10,
-   "say": "3 cups each hold 1/2 liter.",
-   "ask": "What is 3 × 1/2?",
+   "say": "Each X is 1 cup. We use the X's to answer 2 questions.",
+   "ask": "Which cup has the most? Which has the least?",
    "look_for": {
-    "right": "3 × 1/2 = 1 1/2 liters",
-    "mistake": "Writes 3/6: multiplies the top and the bottom by 3."
+    "right": "1: 1 1/2 liters · 2: 3/4 liter",
+    "mistake": "Writes 3 for 1: counts the X's and stops."
    }
   },
   {
@@ -166,10 +166,10 @@
   {
    "n": 19,
    "say": "Do the exit ticket on your own, then check how you feel.",
-   "ask": "How many strings are 3/4 inch?",
+   "ask": "How many X's go above 3/4?",
    "look_for": {
-    "right": "3 strings",
-    "mistake": "Writes 7: counts all the X's, not just the ones above 3/4."
+    "right": "2 X's at 1/4, 1 at 1/2, 3 at 3/4 · 2 1/4 liters",
+    "mistake": "Writes 3 liters: counts the X's above 3/4, not the milk."
    }
   },
   {

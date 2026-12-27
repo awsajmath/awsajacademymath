@@ -21,25 +21,24 @@
   {
    "id": "G5_Read_and_interpret_pie_charts-exit-1",
    "n": 1,
-   "prompt": "100 children said how many TVs they have. How many children have 1 TV?",
-   "kind": "number",
-   "answer_line": "3/5 of 100 = ___",
-   "read_aloud": "Say: \"100 children said how many TVs they have. How many children have 1 TV?\" Point to the picture.",
+   "prompt": "100 children counted the TVs at home. What fraction have 1 TV? How many children is that?",
+   "kind": "text",
+   "answer_line": "⟦3⟧ / ⟦5⟧ of 100 = ⟦60⟧",
+   "read_aloud": "Say: \"100 children counted the TVs at home. What fraction have 1 TV? How many children is that?\" Point to the picture.",
    "ccss": "5.NF.B.4",
    "source_lesson": {
     "title": "Read and interpret pie charts",
     "url": "lessons/g5-read-and-interpret-pie-charts/",
     "problem": "Exit 1"
    },
-   "answer": "60",
-   "answer_full": "60",
+   "answer": "3/5 of 100 = 60",
+   "answer_full": "3/5 of 100 = 60",
    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 476 276\" width=\"476\" height=\"276\"><path d=\"M138,138 L138.0,8.0 A130,130 0 1 1 61.6,243.2 Z\" fill=\"#5fb5ee\" stroke=\"#222\" stroke-width=\"3\" stroke-linejoin=\"round\" data-cell=\"0\"/><path d=\"M138,138 L61.6,243.2 A130,130 0 0 1 14.4,97.8 Z\" fill=\"#f6a04d\" stroke=\"#222\" stroke-width=\"3\" stroke-linejoin=\"round\" data-cell=\"0\"/><path d=\"M138,138 L14.4,97.8 A130,130 0 0 1 138.0,8.0 Z\" fill=\"#8fd18a\" stroke=\"#222\" stroke-width=\"3\" stroke-linejoin=\"round\" data-cell=\"0\"/><line x1=\"138\" y1=\"138\" x2=\"138.0\" y2=\"8.0\" stroke=\"#222\" stroke-width=\"1.6\"/><line x1=\"138\" y1=\"138\" x2=\"261.6\" y2=\"97.8\" stroke=\"#222\" stroke-width=\"1.6\"/><line x1=\"138\" y1=\"138\" x2=\"214.4\" y2=\"243.2\" stroke=\"#222\" stroke-width=\"1.6\"/><line x1=\"138\" y1=\"138\" x2=\"61.6\" y2=\"243.2\" stroke=\"#222\" stroke-width=\"1.6\"/><line x1=\"138\" y1=\"138\" x2=\"14.4\" y2=\"97.8\" stroke=\"#222\" stroke-width=\"1.6\"/><line x1=\"138\" y1=\"138\" x2=\"138.0\" y2=\"8.0\" stroke=\"#222\" stroke-width=\"3\"/><line x1=\"138\" y1=\"138\" x2=\"61.6\" y2=\"243.2\" stroke=\"#222\" stroke-width=\"3\"/><line x1=\"138\" y1=\"138\" x2=\"14.4\" y2=\"97.8\" stroke=\"#222\" stroke-width=\"3\"/><circle cx=\"138\" cy=\"138\" r=\"5\" fill=\"#222\" data-cell=\"0\"/><rect x=\"300\" y=\"64.0\" width=\"40\" height=\"40\" rx=\"4\" fill=\"#5fb5ee\" stroke=\"#222\" stroke-width=\"2.4\" data-cell=\"0\"/><text x=\"352.0\" y=\"98.4\" font-family=\"Andika, sans-serif\" font-size=\"40\" font-weight=\"700\" fill=\"#222\" text-anchor=\"start\">1 TV</text><rect x=\"300\" y=\"118.0\" width=\"40\" height=\"40\" rx=\"4\" fill=\"#f6a04d\" stroke=\"#222\" stroke-width=\"2.4\" data-cell=\"0\"/><text x=\"352.0\" y=\"152.4\" font-family=\"Andika, sans-serif\" font-size=\"40\" font-weight=\"700\" fill=\"#222\" text-anchor=\"start\">2 TVs</text><rect x=\"300\" y=\"172.0\" width=\"40\" height=\"40\" rx=\"4\" fill=\"#8fd18a\" stroke=\"#222\" stroke-width=\"2.4\" data-cell=\"0\"/><text x=\"352.0\" y=\"206.4\" font-family=\"Andika, sans-serif\" font-size=\"40\" font-weight=\"700\" fill=\"#222\" text-anchor=\"start\">0 TVs</text></svg>",
-   "work": "<p class=\"frame\">3/5 of 100 = <span class=\"box\"></span></p>",
-   "boxes": 2,
+   "work": "<p class=\"frame\"><span class=\"sfrac fbox\"><span class=\"fn\"><span class=\"box\" data-an=\"3\"></span></span><span class=\"fd\"><span class=\"box\" data-an=\"5\"></span></span></span> of 100 = <span class=\"box\" data-an=\"60\"></span></p>",
    "teacher": {
-    "introduce": "In this problem we find a fraction of 100.",
-    "ell": "Read the question aloud.",
-    "tier2": "Read aloud; no prompting."
+    "introduce": "In this problem we read a fraction from a pie chart.",
+    "ell": "Students say: “5 *equal parts*. / 1 TV is [3] parts: [3/5]. | 100 ÷ 5 = [20]. / 3 × 20 = [60].”",
+    "tier2": "Count the parts first: 1 TV is ___ of 5 parts. Then find 1 part."
    }
   },
   {

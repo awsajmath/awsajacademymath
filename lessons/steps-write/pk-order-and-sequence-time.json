@@ -290,32 +290,22 @@
   }
  },
  "exit-0": {
-  "boxes": ["the bread", "the cheese", "the sandwich"],
-  "goal": "We find: the order of the sandwich pictures.",
+  "goal": "We find: the order of the 3 pictures.",
   "steps": [
-   "Look at the 3 sandwich pictures.",
    "What happens first?",
-   "First, the bread. What comes next?",
-   "So first bread, then cheese, finally sandwich."
+   "First the whole apple. Write 1. Then?",
+   "Then a bite. Write 2.",
+   "So finally the core. Write 3."
   ],
-  "why": "We need the bread first to make a sandwich.",
+  "why": "The apple is whole before we eat it. The core is left at the end.",
   "say": [
-   "First the bread.",
-   "Then the cheese.",
-   "Finally the sandwich."
+   "First the whole apple.",
+   "Then a bite.",
+   "Finally the core."
   ],
-  "answer": "First the bread, then the cheese, finally the sandwich.",
-  "pic": {
-   "fp": "17j0tv5",
-   "first": true,
-   "see": [],
-   "write": [
-    {"k": "own", "crop": [-6, -5, 476, 288]},
-    {"k": "own", "crop": [-6, -5, 476, 288], "marks": [["paint", "M3 136h122v110h-122Z", "w", 1], ["paint", "M171 136h122v110h-122Z", "w", 1], ["paint", "M339 136h122v110h-122Z", "w", 1], ["t", 64.0, 191.0, "?", "k", 30], ["t", 64.0, 261.2564102564103, "1", "k", 32], ["t", 232.0, 261.2564102564103, "2", "k", 32], ["t", 400.0, 261.2564102564103, "3", "k", 32]]},
-    {"k": "own", "crop": [-6, -5, 476, 288], "marks": [["paint", "M3 136h122v110h-122Z", "w", 1], ["paint", "M171 136h122v110h-122Z", "w", 1], ["paint", "M339 136h122v110h-122Z", "w", 1], ["paint", "M31.5 230.0L31.5 187.4Q21.5 156.5 48.5 156.5Q64.0 147.2 79.5 156.5Q106.5 156.5 96.5 187.4L96.5 230.0Z", "y"], ["t", 232.0, 191.0, "?", "k", 30], ["t", 64.0, 261.2564102564103, "1", "k", 32], ["t", 232.0, 261.2564102564103, "2", "k", 32], ["t", 400.0, 261.2564102564103, "3", "k", 32]]},
-    {"k": "own", "crop": [-6, -5, 476, 288], "marks": [["paint", "M3 136h122v110h-122Z", "w", 1], ["paint", "M171 136h122v110h-122Z", "w", 1], ["paint", "M339 136h122v110h-122Z", "w", 1], ["paint", "M31.5 230.0L31.5 187.4Q21.5 156.5 48.5 156.5Q64.0 147.2 79.5 156.5Q106.5 156.5 96.5 187.4L96.5 230.0Z", "y"], ["paint", "M199.5 230.0L199.5 187.4Q189.5 156.5 216.5 156.5Q232.0 147.2 247.5 156.5Q274.5 156.5 264.5 187.4L264.5 230.0Z", "y"], ["paint", "M211.1 178.5L255.0 178.5L252.9 209.8L213.2 209.8Z", "y", 1], ["paint", "M361.3 201.4L438.7 201.4L438.7 216.1L361.3 216.1Z", "y"], ["paint", "M359.2 201.4L440.8 201.4L436.6 194.1L419.3 199.4L400.0 193.1L380.7 199.4L363.4 194.1Z", "y", 1], ["paint", "M361.3 194.1L361.3 184.7Q361.3 170.1 400.0 170.1Q438.7 170.1 438.7 184.7L438.7 194.1Z", "y"], ["path", "M380.7 180.6L384.5 178.5", "o"], ["path", "M407.7 182.6L412.4 180.6", "o"], ["t", 64.0, 261.2564102564103, "1", "b", 32], ["t", 232.0, 261.2564102564103, "2", "b", 32], ["t", 400.0, 261.2564102564103, "3", "b", 32]]}
-   ]
-  }
+  "answer": "First the whole apple, then a bite, finally the core.",
+  "keep": [{"k": "own", "marks": []}, {"k": "own", "marks": [["ring", 142, 0, 118, 118], ["t", 201, 167, "1", "b", 52]]}, {"k": "own", "marks": [["ring", 284, 0, 118, 118], ["t", 201, 167, "1", "b", 52], ["t", 343, 167, "2", "b", 52]]}, {"k": "own", "marks": [["ring", 0, 0, 118, 118], ["t", 201, 167, "1", "b", 52], ["t", 343, 167, "2", "b", 52], ["t", 59, 167, "3", "b", 52]]}],
+  "pic": {"first": true, "see": []}
  },
  "youdo-0": {
   "goal": "We find: what comes first.",
@@ -342,31 +332,22 @@
   }
  },
  "youdo-2": {
-  "goal": "We find: the towers from short to tall.",
+  "goal": "We find: the order of the 3 pictures.",
   "steps": [
-   "Look at the towers. Which is shortest?",
-   "1 cube is shortest. Write 1. Next?",
-   "3 cubes is next. Write 2. Last?",
-   "So the tallest is last. Write 3."
+   "What happens first?",
+   "First the sun comes up. Write 1. Then?",
+   "Then the sun is high. Write 2.",
+   "So finally it is night. Write 3."
   ],
-  "why": "From short to tall: 1 cube, 3 cubes, 5 cubes.",
+  "why": "A day starts when the sun comes up. It ends at night.",
   "say": [
-   "1 cube is first.",
-   "3 cubes is second.",
-   "5 cubes is third."
+   "First the sun comes up.",
+   "Then the sun is high.",
+   "Finally it is night."
   ],
-  "answer": "The order is 3, 1, 2. The tower of 1 is first, then 3, then 5.",
-  "pic": {
-   "fp": "22vlyc",
-   "first": true,
-   "see": [],
-   "write": [
-    {"k": "own", "crop": [-8, -8, 338, 206]},
-    {"k": "own", "crop": [-8, -8, 338, 206], "marks": [["path", "M155 63h12a8 8 0 0 1 8 8v12a8 8 0 0 1 -8 8h-12a8 8 0 0 1 -8 -8v-12a8 8 0 0 1 8 -8Z", "y"], ["t", 161, 149, "1", "b", 56]]},
-    {"k": "own", "crop": [-8, -8, 338, 206], "marks": [["path", "M267 37h12a8 8 0 0 1 8 8v38a8 8 0 0 1 -8 8h-12a8 8 0 0 1 -8 -8v-38a8 8 0 0 1 8 -8Z", "y"], ["t", 161, 149, "1", "b", 56], ["t", 273, 149, "2", "b", 56]]},
-    {"k": "own", "crop": [-8, -8, 338, 206], "marks": [["t", 161, 149, "1", "b", 56], ["t", 273, 149, "2", "b", 56], ["t", 49, 149, "3", "b", 56]]}
-   ]
-  }
+  "answer": "First the sun comes up, then the sun is high, finally it is night.",
+  "keep": [{"k": "own", "marks": []}, {"k": "own", "marks": [["ring", 276, 0, 118, 118], ["t", 335, 167, "1", "b", 52]]}, {"k": "own", "marks": [["ring", 0, 0, 118, 118], ["t", 335, 167, "1", "b", 52], ["t", 59, 167, "2", "b", 52]]}, {"k": "own", "marks": [["ring", 138, 0, 118, 118], ["t", 335, 167, "1", "b", 52], ["t", 59, 167, "2", "b", 52], ["t", 197, 167, "3", "b", 52]]}],
+  "pic": {"first": true, "see": []}
  },
  "youdo-1": {
   "goal": "We find: what happens next.",

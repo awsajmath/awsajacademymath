@@ -77,19 +77,22 @@
   "answer": "9 × 8 = 72."
  },
  "ido-2": {
-  "goal": "We find: the area of the square, then the area of the triangle.",
+  "goal": "We find: about how many square cm are in the triangle.",
   "steps": [
-   "The square is 4 by 4: 4 × 4 = 16.",
-   "The diagonal cuts the square into 2 equal triangles.",
-   "The triangle is half: 16 ÷ 2 = 8.",
-   "So the square is 16 square cm. The triangle is 8 square cm."
+   "Count the full squares: 3 + 2 = 5.",
+   "5 squares are more than half inside. Count each one as 1.",
+   "5 squares are less than half inside. Leave them out.",
+   "So 5 + 5 = 10. The area is about 10 square cm."
   ],
-  "why": "The triangle is half of the square.",
+  "why": "The big parts are a little less than 1 square. The small parts we leave out balance them.",
   "say": [
-   "4 × 4 = 16.",
-   "16 ÷ 2 = 8 square cm."
+   "5 full squares.",
+   "5 are more than half inside.",
+   "5 plus 5 is 10."
   ],
-  "answer": "16 square cm. 8 square cm."
+  "answer": "The area is about 10 square cm.",
+  "pic": {"fp": "a3cpnt", "make": [["Cut 1 cm paper squares. Cover the 3 full squares in the bottom row. Then cover the other full squares.", {"k": "grid", "x": [0, 7.2], "y": [0, 4], "noax": true, "polys": [{"p": [[0, 0], [5, 0], [2, 4]], "c": "b"}, {"p": [[1, 0], [2, 0], [2, 1], [1, 1]], "c": "g"}, {"p": [[2, 0], [3, 0], [3, 1], [2, 1]], "c": "g"}, {"p": [[3, 0], [4, 0], [4, 1], [3, 1]], "c": "g"}, {"p": [[6.0, 0], [7.0, 0], [7.0, 1], [6.0, 1]], "c": "g"}]}], ["Look at each cut square. Is more than half inside? Cover it. The yellow one is an example.", {"k": "grid", "x": [0, 7.2], "y": [0, 4], "noax": true, "polys": [{"p": [[0, 0], [5, 0], [2, 4]], "c": "b"}, {"p": [[1, 0], [2, 0], [2, 1], [1, 1]], "c": "g"}, {"p": [[2, 0], [3, 0], [3, 1], [2, 1]], "c": "g"}, {"p": [[3, 0], [4, 0], [4, 1], [3, 1]], "c": "g"}, {"p": [[1, 2], [2, 2], [2, 3], [1, 3]], "c": "y"}, {"p": [[6.0, 0], [7.0, 0], [7.0, 1], [6.0, 1]], "c": "y"}]}], ["Is less than half inside? Leave it. The red square is an example. Then count your paper squares.", {"k": "grid", "x": [0, 7.2], "y": [0, 4], "noax": true, "polys": [{"p": [[0, 0], [5, 0], [2, 4]], "c": "b"}, {"p": [[1, 0], [2, 0], [2, 1], [1, 1]], "c": "g"}, {"p": [[2, 0], [3, 0], [3, 1], [2, 1]], "c": "g"}, {"p": [[3, 0], [4, 0], [4, 1], [3, 1]], "c": "g"}, {"p": [[1, 2], [2, 2], [2, 3], [1, 3]], "c": "y"}, {"p": [[0, 1], [1, 1], [1, 2], [0, 2]], "c": "r", "dash": true}]}]], "see": [["Put a dot in each full square. The bottom row has 3. Do the other rows.", {"k": "own", "marks": [["dot", 60.0, 162.0, "b"], ["dot", 96.0, 162.0, "b"], ["dot", 132.0, 162.0, "b"]]}], ["Find a cut square with more than half inside, like the green one. Count it as 1.", {"k": "own", "marks": [["dot", 60.0, 162.0, "b"], ["dot", 96.0, 162.0, "b"], ["dot", 132.0, 162.0, "b"], ["path", "M42,108 L78,108 L78,72 L42,72 Z", "g"]]}], ["Find a cut square with less than half inside. Cross it out. Do not count it.", {"k": "own", "marks": [["dot", 60.0, 162.0, "b"], ["dot", 96.0, 162.0, "b"], ["dot", 132.0, 162.0, "b"], ["path", "M42,108 L78,108 L78,72 L42,72 Z", "g"], ["x", 13, 115, 22, 22]]}], ["Look at all the other cut squares. Put a dot or a cross in each one.", {"k": "own", "marks": [["dot", 60.0, 162.0, "b"], ["dot", 96.0, 162.0, "b"], ["dot", 132.0, 162.0, "b"], ["path", "M42,108 L78,108 L78,72 L42,72 Z", "g"], ["x", 13, 115, 22, 22]]}], ["So count the full squares and the squares more than half inside. Write the total.", [{"k": "own", "marks": [["dot", 60.0, 162.0, "b"], ["dot", 96.0, 162.0, "b"], ["dot", 132.0, 162.0, "b"], ["path", "M42,108 L78,108 L78,72 L42,72 Z", "g"], ["x", 13, 115, 22, 22]]}, {"k": "eq", "rows": ["full + more than half = about ? square cm"]}]]], "write": [{"k": "own", "marks": [["dot", 60, 126.0, "b"], ["dot", 60, 162.0, "b"], ["dot", 96, 126.0, "b"], ["dot", 96, 162.0, "b"], ["dot", 132, 162.0, "b"]]}, {"k": "own", "marks": [["dot", 60, 126.0, "b"], ["dot", 60, 162.0, "b"], ["dot", 96, 126.0, "b"], ["dot", 96, 162.0, "b"], ["dot", 132, 162.0, "b"], ["path", "M8,146 h32 v32 h-32 Z", "g"], ["path", "M44,74 h32 v32 h-32 Z", "g"], ["path", "M80,74 h32 v32 h-32 Z", "g"], ["path", "M116,110 h32 v32 h-32 Z", "g"], ["path", "M152,146 h32 v32 h-32 Z", "g"]]}, {"k": "own", "marks": [["dot", 60, 126.0, "b"], ["dot", 60, 162.0, "b"], ["dot", 96, 126.0, "b"], ["dot", 96, 162.0, "b"], ["dot", 132, 162.0, "b"], ["path", "M8,146 h32 v32 h-32 Z", "g"], ["path", "M44,74 h32 v32 h-32 Z", "g"], ["path", "M80,74 h32 v32 h-32 Z", "g"], ["path", "M116,110 h32 v32 h-32 Z", "g"], ["path", "M152,146 h32 v32 h-32 Z", "g"], ["x", 15, 117.0, 18, 18], ["x", 51, 45.0, 18, 18], ["x", 87, 45.0, 18, 18], ["x", 123, 81.0, 18, 18], ["x", 159, 117.0, 18, 18]]}, [{"k": "own", "marks": [["dot", 60, 126.0, "b"], ["dot", 60, 162.0, "b"], ["dot", 96, 126.0, "b"], ["dot", 96, 162.0, "b"], ["dot", 132, 162.0, "b"], ["path", "M8,146 h32 v32 h-32 Z", "g"], ["path", "M44,74 h32 v32 h-32 Z", "g"], ["path", "M80,74 h32 v32 h-32 Z", "g"], ["path", "M116,110 h32 v32 h-32 Z", "g"], ["path", "M152,146 h32 v32 h-32 Z", "g"], ["x", 15, 117.0, 18, 18], ["x", 51, 45.0, 18, 18], ["x", 87, 45.0, 18, 18], ["x", 123, 81.0, 18, 18], ["x", 159, 117.0, 18, 18]]}, {"k": "gk", "p": [["eq", "5 + 5 = {b:10}", 30], ["eq", "about {b:10} square cm", 30]]}]]},
+  "note": "Accept 9 to 11 square cm."
  },
  "warm-2": {
   "asks": {"n": 6, "2": "Look at 6. Is it 4 or less, or 5 or more?"},
@@ -504,42 +507,19 @@
   }
  },
  "wedo-2": {
-  "goal": "We find: about how many square cm are in the triangle.",
+  "goal": "We find: the area of the square, then the area of the triangle.",
   "steps": [
-   "Count the full squares: 3 + 2 = 5.",
-   "5 squares are more than half inside. Count each one as 1.",
-   "5 squares are less than half inside. Leave them out.",
-   "So 5 + 5 = 10. The area is about 10 square cm."
+   "The square is 4 by 4: 4 × 4 = 16.",
+   "The diagonal cuts the square into 2 equal triangles.",
+   "The triangle is half: 16 ÷ 2 = 8.",
+   "So the square is 16 square cm. The triangle is 8 square cm."
   ],
-  "why": "The big parts are a little less than 1 square. The small parts we leave out balance them.",
+  "why": "The triangle is half of the square.",
   "say": [
-   "5 full squares.",
-   "5 are more than half inside.",
-   "5 plus 5 is 10."
+   "4 × 4 = 16.",
+   "16 ÷ 2 = 8 square cm."
   ],
-  "answer": "The area is about 10 square cm.",
-  "pic": {
-   "fp": "a3cpnt",
-   "make": [
-    ["Cut 1 cm paper squares. Cover the 3 full squares in the bottom row. Then cover the other full squares.", {"k": "grid", "x": [0, 7.2], "y": [0, 4], "noax": true, "polys": [{"p": [[0, 0], [5, 0], [2, 4]], "c": "b"}, {"p": [[1, 0], [2, 0], [2, 1], [1, 1]], "c": "g"}, {"p": [[2, 0], [3, 0], [3, 1], [2, 1]], "c": "g"}, {"p": [[3, 0], [4, 0], [4, 1], [3, 1]], "c": "g"}, {"p": [[6.0, 0], [7.0, 0], [7.0, 1], [6.0, 1]], "c": "g"}]}],
-    ["Look at each cut square. Is more than half inside? Cover it. The yellow one is an example.", {"k": "grid", "x": [0, 7.2], "y": [0, 4], "noax": true, "polys": [{"p": [[0, 0], [5, 0], [2, 4]], "c": "b"}, {"p": [[1, 0], [2, 0], [2, 1], [1, 1]], "c": "g"}, {"p": [[2, 0], [3, 0], [3, 1], [2, 1]], "c": "g"}, {"p": [[3, 0], [4, 0], [4, 1], [3, 1]], "c": "g"}, {"p": [[1, 2], [2, 2], [2, 3], [1, 3]], "c": "y"}, {"p": [[6.0, 0], [7.0, 0], [7.0, 1], [6.0, 1]], "c": "y"}]}],
-    ["Is less than half inside? Leave it. The red square is an example. Then count your paper squares.", {"k": "grid", "x": [0, 7.2], "y": [0, 4], "noax": true, "polys": [{"p": [[0, 0], [5, 0], [2, 4]], "c": "b"}, {"p": [[1, 0], [2, 0], [2, 1], [1, 1]], "c": "g"}, {"p": [[2, 0], [3, 0], [3, 1], [2, 1]], "c": "g"}, {"p": [[3, 0], [4, 0], [4, 1], [3, 1]], "c": "g"}, {"p": [[1, 2], [2, 2], [2, 3], [1, 3]], "c": "y"}, {"p": [[0, 1], [1, 1], [1, 2], [0, 2]], "c": "r", "dash": true}]}]
-   ],
-   "see": [
-    ["Put a dot in each full square. The bottom row has 3. Do the other rows.", {"k": "own", "marks": [["dot", 60.0, 162.0, "b"], ["dot", 96.0, 162.0, "b"], ["dot", 132.0, 162.0, "b"]]}],
-    ["Find a cut square with more than half inside, like the green one. Count it as 1.", {"k": "own", "marks": [["dot", 60.0, 162.0, "b"], ["dot", 96.0, 162.0, "b"], ["dot", 132.0, 162.0, "b"], ["path", "M42,108 L78,108 L78,72 L42,72 Z", "g"]]}],
-    ["Find a cut square with less than half inside. Cross it out. Do not count it.", {"k": "own", "marks": [["dot", 60.0, 162.0, "b"], ["dot", 96.0, 162.0, "b"], ["dot", 132.0, 162.0, "b"], ["path", "M42,108 L78,108 L78,72 L42,72 Z", "g"], ["x", 13, 115, 22, 22]]}],
-    ["Look at all the other cut squares. Put a dot or a cross in each one.", {"k": "own", "marks": [["dot", 60.0, 162.0, "b"], ["dot", 96.0, 162.0, "b"], ["dot", 132.0, 162.0, "b"], ["path", "M42,108 L78,108 L78,72 L42,72 Z", "g"], ["x", 13, 115, 22, 22]]}],
-    ["So count the full squares and the squares more than half inside. Write the total.", [{"k": "own", "marks": [["dot", 60.0, 162.0, "b"], ["dot", 96.0, 162.0, "b"], ["dot", 132.0, 162.0, "b"], ["path", "M42,108 L78,108 L78,72 L42,72 Z", "g"], ["x", 13, 115, 22, 22]]}, {"k": "eq", "rows": ["full + more than half = about ? square cm"]}]]
-   ],
-   "write": [
-    {"k": "own", "marks": [["dot", 60, 126.0, "b"], ["dot", 60, 162.0, "b"], ["dot", 96, 126.0, "b"], ["dot", 96, 162.0, "b"], ["dot", 132, 162.0, "b"]]},
-    {"k": "own", "marks": [["dot", 60, 126.0, "b"], ["dot", 60, 162.0, "b"], ["dot", 96, 126.0, "b"], ["dot", 96, 162.0, "b"], ["dot", 132, 162.0, "b"], ["path", "M8,146 h32 v32 h-32 Z", "g"], ["path", "M44,74 h32 v32 h-32 Z", "g"], ["path", "M80,74 h32 v32 h-32 Z", "g"], ["path", "M116,110 h32 v32 h-32 Z", "g"], ["path", "M152,146 h32 v32 h-32 Z", "g"]]},
-    {"k": "own", "marks": [["dot", 60, 126.0, "b"], ["dot", 60, 162.0, "b"], ["dot", 96, 126.0, "b"], ["dot", 96, 162.0, "b"], ["dot", 132, 162.0, "b"], ["path", "M8,146 h32 v32 h-32 Z", "g"], ["path", "M44,74 h32 v32 h-32 Z", "g"], ["path", "M80,74 h32 v32 h-32 Z", "g"], ["path", "M116,110 h32 v32 h-32 Z", "g"], ["path", "M152,146 h32 v32 h-32 Z", "g"], ["x", 15, 117.0, 18, 18], ["x", 51, 45.0, 18, 18], ["x", 87, 45.0, 18, 18], ["x", 123, 81.0, 18, 18], ["x", 159, 117.0, 18, 18]]},
-    [{"k": "own", "marks": [["dot", 60, 126.0, "b"], ["dot", 60, 162.0, "b"], ["dot", 96, 126.0, "b"], ["dot", 96, 162.0, "b"], ["dot", 132, 162.0, "b"], ["path", "M8,146 h32 v32 h-32 Z", "g"], ["path", "M44,74 h32 v32 h-32 Z", "g"], ["path", "M80,74 h32 v32 h-32 Z", "g"], ["path", "M116,110 h32 v32 h-32 Z", "g"], ["path", "M152,146 h32 v32 h-32 Z", "g"], ["x", 15, 117.0, 18, 18], ["x", 51, 45.0, 18, 18], ["x", 87, 45.0, 18, 18], ["x", 123, 81.0, 18, 18], ["x", 159, 117.0, 18, 18]]}, {"k": "gk", "p": [["eq", "5 + 5 = {b:10}", 30], ["eq", "about {b:10} square cm", 30]]}]
-   ]
-  },
-  "note": "Accept 9 to 11 square cm."
+  "answer": "16 square cm. 8 square cm."
  },
  "youdo-7": {
   "goal": "We find: about how many square cm are in the triangle.",

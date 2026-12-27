@@ -27,6 +27,8 @@
   "88555e721d": "Choice of 2: m or km. Ask, a short walk or a long drive?",
   "8a815e725a": "Give the first step: 6 km = 6,000 m is written. Student adds 200, then compares.",
   "979e9a3c69": "Give the first number. The student finds the rest, then tries a different first number.",
-  "3d5f310020": "Give the first number. The student finds the rest, then tries a different first number."
+  "3d5f310020": "Give the first number. The student finds the rest, then tries a different first number.",
+  "c78ba5496b": "Do 6,000 m = 6 km first. Then add the 20 m.",
+  "121a3afe30": "Exit: no change to the task. Read it aloud; answer by pointing or saying."
  }
 }

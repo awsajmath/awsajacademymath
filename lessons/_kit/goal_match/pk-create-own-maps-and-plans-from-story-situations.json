@@ -1,0 +1,478 @@
+{
+ "id": "PK_Create_own_maps_and_plans_from_story_situations",
+ "module": "pk_create_own_maps_and_plans_from_story_situations",
+ "gap": "The goal is to make a map of a story. The Exit asked only for the end of a path, and no I Do drew a place on a map.",
+ "new": {
+  "ido-1": {
+   "item": "dict(prompt=\"First a river. Next a cave. Draw the story map.\", svg=_sm([\"house\", \"gap\", \"gap\", \"granny\"], W=660, H=320, walker=\"girl\"), a=\"a river in the first box, a cave in the next box. “First, the river. Next, the cave. Finally, Grandma's house.”\")",
+   "g": {
+    "intro": "In this problem we make a map of a story: a river, then a cave.",
+    "teach": "A story map shows the places in order. First is near the start.",
+    "how": [
+     "Put a finger on the start.",
+     "First box: draw a river.",
+     "Next box: draw a cave.",
+     "Follow the path and tell the story."
+    ],
+    "say": "I draw the places / *in order*. | First, the [river]. / Next, the [cave]. / Finally, Grandma's house.",
+    "tier": "Lay a paper path. Put 2 toys or cards on it in order first.",
+    "watch": "Drawing the cave first. Response: “What comes first in the story?”",
+    "concrete": [
+     "Lay a paper path on the floor.",
+     "Put a card for the river first, then the cave.",
+     "Walk along it and tell the story."
+    ],
+    "visual": [
+     "Put a finger on the start.",
+     "Go to the first box: the river.",
+     "Go on to the next box: the cave."
+    ],
+    "words": "What comes first? What comes next? Tell me the story.",
+    "best": [
+     {
+      "k": "gridmap",
+      "job": "map",
+      "cols": 4,
+      "rows": 3,
+      "road": 1,
+      "items": [
+       [
+        0,
+        1,
+        "house"
+       ],
+       [
+        1,
+        1,
+        "river"
+       ],
+       [
+        2,
+        1,
+        "cave"
+       ],
+       [
+        3,
+        1,
+        "grandma"
+       ]
+      ],
+      "path": [
+       "house",
+       "river",
+       "cave",
+       "grandma"
+      ],
+      "hide": true,
+      "words": "First *the river*. Next *the cave*. Then Grandma's house."
+     },
+     {
+      "k": "topview",
+      "job": "trip",
+      "items": [
+       "house",
+       "river",
+       "cave",
+       "Grandma"
+      ],
+      "hide": true,
+      "words": "First *the river*. Next *the cave*. Then Grandma's house."
+     },
+     {
+      "k": "placescene",
+      "scene": "park",
+      "items": [
+       [
+        "house",
+        "on",
+        "path"
+       ],
+       [
+        "river",
+        "on",
+        "path"
+       ],
+       [
+        "cave",
+        "on",
+        "path"
+       ],
+       [
+        "Grandma",
+        "on",
+        "path"
+       ]
+      ],
+      "hide": true,
+      "above": true,
+      "path": [
+       "house",
+       "Grandma"
+      ]
+     }
+    ]
+   },
+   "g3": {
+    "say": "Listen to the story. Draw the map.",
+    "ask": "What comes first? What comes next?",
+    "right": "First the river, then the cave.",
+    "mistake": "Draws the cave first: not in order."
+   },
+   "steps": {
+    "goal": "We find: where to draw each place in the story.",
+    "steps": [
+     "Put your finger on Red Riding Hood.",
+     "Follow the path. What comes first?",
+     "First a river. Draw it. What is next?",
+     "So next is a cave. Draw it."
+    ],
+    "why": "The map shows the story in order.",
+    "say": [
+     "First, the river.",
+     "Next, the cave.",
+     "Finally, Grandma's house."
+    ],
+    "answer": "First the river, next the cave. The path ends at Grandma's house.",
+    "keep": [
+     {
+      "k": "own",
+      "marks": [
+       [
+        "ring",
+        64,
+        168,
+        60,
+        86
+       ]
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "t",
+        233,
+        208,
+        "?",
+        "k",
+        40
+       ]
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "paint",
+        "M217.6 164Q244 186 222 208Q202.2 230 228.6 252L248.4 252Q222 230 241.8 208Q263.8 186 237.4 164Z",
+        "b",
+        1
+       ],
+       [
+        "t",
+        427,
+        125,
+        "?",
+        "k",
+        40
+       ]
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "paint",
+        "M217.6 164Q244 186 222 208Q202.2 230 228.6 252L248.4 252Q222 230 241.8 208Q263.8 186 237.4 164Z",
+        "b",
+        1
+       ],
+       [
+        "paint",
+        "M383 154.4Q387.4 92.8 427 95Q466.6 92.8 471 154.4Z",
+        "o",
+        1
+       ],
+       [
+        "paint",
+        "M407.2 154.4Q409.4 119.2 427 119.2Q444.6 119.2 446.8 154.4Z",
+        "n",
+        1
+       ]
+      ]
+     }
+    ],
+    "pic": {
+     "first": true,
+     "see": []
+    }
+   },
+   "materials": "a paper path, 4 picture cards",
+   "draw": [
+    [
+     "paint",
+     "M217.6 164Q244 186 222 208Q202.2 230 228.6 252L248.4 252Q222 230 241.8 208Q263.8 186 237.4 164Z",
+     "b",
+     1
+    ],
+    [
+     "paint",
+     "M383 154.4Q387.4 92.8 427 95Q466.6 92.8 471 154.4Z",
+     "o",
+     1
+    ],
+    [
+     "paint",
+     "M407.2 154.4Q409.4 119.2 427 119.2Q444.6 119.2 446.8 154.4Z",
+     "n",
+     1
+    ]
+   ]
+  },
+  "exit-0": {
+   "item": "dict(wide=True, prompt=\"First a tree. Next a house. Draw the story map.\", svg=_sm([\"school\", \"gap\", \"gap\", \"park\"], W=660, H=300, start=True), work=\"\", a=\"a tree in the first box, a house in the next box. “First, the tree. Next, the house. Finally, the park.”\")",
+   "g": {
+    "intro": "In this problem we make a map of a story: a tree, then a house.",
+    "teach": "A story map shows the places in order. First is near the start.",
+    "how": [
+     "Put a finger on the start.",
+     "First box: draw a tree.",
+     "Next box: draw a house.",
+     "Follow the path and tell the story."
+    ],
+    "say": "I draw the places / *in order*. | First, the [tree]. / Next, the [house]. / Finally, the park.",
+    "tier": "Lay a paper path. Put 2 toys or cards on it in order first.",
+    "watch": "Drawing the house first. Response: “What comes first in the story?”",
+    "concrete": [
+     "Lay a paper path on the floor.",
+     "Put a card for the tree first, then the house.",
+     "Walk along it and tell the story."
+    ],
+    "visual": [
+     "Put a finger on the start.",
+     "Go to the first box: the tree.",
+     "Go on to the next box: the house."
+    ],
+    "words": "What comes first? What comes next? Tell me the story.",
+    "best": [
+     {
+      "k": "gridmap",
+      "job": "map",
+      "cols": 4,
+      "rows": 3,
+      "road": 1,
+      "items": [
+       [
+        0,
+        1,
+        "school"
+       ],
+       [
+        1,
+        1,
+        "tree"
+       ],
+       [
+        2,
+        1,
+        "house"
+       ],
+       [
+        3,
+        1,
+        "park"
+       ]
+      ],
+      "path": [
+       "school",
+       "tree",
+       "house",
+       "park"
+      ],
+      "hide": true,
+      "words": "First *the tree*. Next *the house*. Then the park."
+     },
+     {
+      "k": "topview",
+      "job": "trip",
+      "items": [
+       "school",
+       "tree",
+       "house",
+       "park"
+      ],
+      "hide": true,
+      "words": "First *the tree*. Next *the house*. Then the park."
+     },
+     {
+      "k": "placescene",
+      "scene": "park",
+      "items": [
+       [
+        "school",
+        "on",
+        "path"
+       ],
+       [
+        "tree",
+        "on",
+        "path"
+       ],
+       [
+        "house",
+        "on",
+        "path"
+       ],
+       [
+        "park",
+        "on",
+        "path"
+       ]
+      ],
+      "hide": true,
+      "above": true,
+      "path": [
+       "school",
+       "park"
+      ]
+     }
+    ]
+   },
+   "g3": {
+    "say": "Listen to the story. Draw the map.",
+    "ask": "What comes first? What comes next?",
+    "right": "First the tree, then the house.",
+    "mistake": "Draws the house first: not in order."
+   },
+   "steps": {
+    "goal": "We find: where to draw each place in the story.",
+    "steps": [
+     "Put your finger on the green dot.",
+     "Follow the path. What comes first?",
+     "First a tree. Draw it. What is next?",
+     "So next is a house. Draw it."
+    ],
+    "why": "The map shows the story in order.",
+    "say": [
+     "First, the tree.",
+     "Next, the house.",
+     "Finally, the park."
+    ],
+    "answer": "First the tree, next the house. The path ends at the park.",
+    "keep": [
+     {
+      "k": "own",
+      "marks": [
+       [
+        "ring",
+        20,
+        162,
+        66,
+        44
+       ]
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "t",
+        233,
+        196,
+        "?",
+        "k",
+        40
+       ]
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "paint",
+        "M227.5 200h11v43.7h-11Z",
+        "o",
+        1
+       ],
+       [
+        "paint",
+        "M200.8 188.5a32.2 32.2 0 1 0 64.4 0a32.2 32.2 0 1 0 -64.4 0Z",
+        "g",
+        1
+       ],
+       [
+        "t",
+        427,
+        116,
+        "?",
+        "k",
+        40
+       ]
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "paint",
+        "M227.5 200h11v43.7h-11Z",
+        "o",
+        1
+       ],
+       [
+        "paint",
+        "M200.8 188.5a32.2 32.2 0 1 0 64.4 0a32.2 32.2 0 1 0 -64.4 0Z",
+        "g",
+        1
+       ],
+       [
+        "paint",
+        "M394.8 113.4h64.4v41.4h-64.4Z",
+        "y",
+        1
+       ],
+       [
+        "paint",
+        "M385.6 113.4L427 78.9L468.4 113.4Z",
+        "r",
+        1
+       ]
+      ]
+     }
+    ],
+    "pic": {
+     "first": true,
+     "see": []
+    }
+   },
+   "materials": "a paper path, 4 picture cards",
+   "draw": [
+    [
+     "paint",
+     "M227.5 200h11v43.7h-11Z",
+     "o",
+     1
+    ],
+    [
+     "paint",
+     "M200.8 188.5a32.2 32.2 0 1 0 64.4 0a32.2 32.2 0 1 0 -64.4 0Z",
+     "g",
+     1
+    ],
+    [
+     "paint",
+     "M394.8 113.4h64.4v41.4h-64.4Z",
+     "y",
+     1
+    ],
+    [
+     "paint",
+     "M385.6 113.4L427 78.9L468.4 113.4Z",
+     "r",
+     1
+    ]
+   ],
+   "line": "Draws the tree first and the house next, and tells the story in order."
+  }
+ }
+}

@@ -120,11 +120,11 @@
   },
   {
    "n": 14,
-   "say": "For 12, the number must pass the rule for 3 and the rule for 4.",
-   "ask": "Is 93 divisible by 4?",
+   "say": "For 6 we need 2 rules: even, and the digit sum is in the 3s.",
+   "ask": "Is 93 divisible by 6? How do you know?",
    "look_for": {
-    "right": "36: ÷3 ✓, ÷4 ✓, ÷12 ✓. 93: ÷3 ✓, ÷4 ✗, ÷12 ✗.",
-    "mistake": "Tick marks 93 for 12 because it divides by 3."
+    "right": "36: yes, yes, yes. 93: no, yes, no.",
+    "mistake": "Checks ÷ 6 for 93: uses only the rule for 3."
    }
   },
   {

@@ -21,27 +21,25 @@
   {
    "id": "G4_Number_line_to_1000000-exit-1",
    "n": 1,
-   "prompt": "Find the value of each interval.",
+   "prompt": "Write the number at the arrow. Then draw an arrow at 720,000.",
    "kind": "number",
-   "answer_line": "Each interval is worth ___ .",
-   "read_aloud": "Say: \"Find the value of each interval.\" Point to the picture.",
+   "answer_line": "Red arrow: ⟦760,000⟧",
+   "read_aloud": "Say: \"Write the number at the arrow. Then draw an arrow at 720,000.\" Point to the picture.",
    "ccss": "4.NBT.A.2",
    "source_lesson": {
     "title": "Number line to 1,000,000",
     "url": "lessons/g4-number-line-to-1000000/",
     "problem": "Exit 1"
    },
-   "answer": "20,000",
-   "answer_full": "20,000",
-   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 700 165\" width=\"700\" height=\"165\"><line x1=\"30.6\" y1=\"86\" x2=\"669.4\" y2=\"86\" stroke=\"#222\" stroke-width=\"3.2\"/><polygon points=\"20.6,86 34.6,78 34.6,94\" fill=\"#222\"/><polygon points=\"679.4,86 665.4,78 665.4,94\" fill=\"#222\"/><line x1=\"60.6\" y1=\"70\" x2=\"60.6\" y2=\"102\" stroke=\"#222\" stroke-width=\"3\"/><text x=\"60.6\" y=\"139.0\" font-family=\"Andika, sans-serif\" font-size=\"27\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">0</text><line x1=\"205.3\" y1=\"70\" x2=\"205.3\" y2=\"102\" stroke=\"#222\" stroke-width=\"3\"/><line x1=\"350.0\" y1=\"70\" x2=\"350.0\" y2=\"102\" stroke=\"#222\" stroke-width=\"3\"/><line x1=\"494.7\" y1=\"70\" x2=\"494.7\" y2=\"102\" stroke=\"#222\" stroke-width=\"3\"/><line x1=\"639.4\" y1=\"70\" x2=\"639.4\" y2=\"102\" stroke=\"#222\" stroke-width=\"3\"/><text x=\"639.4\" y=\"139.0\" font-family=\"Andika, sans-serif\" font-size=\"27\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">80,000</text></svg>",
-   "work": "<p class=\"frame\">Each interval is worth <span class=\"box\" data-aw=\"8\"></span>.</p>",
-   "boxes": 5,
+   "answer": "760,000; arrow at the first mark after 700,000",
+   "answer_full": "760,000; arrow at the first mark after 700,000",
+   "svg": "<svg data-write=\"1\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 700 165\" width=\"700\" height=\"165\"><line x1=\"38.69999999999999\" y1=\"86\" x2=\"661.3\" y2=\"86\" stroke=\"#222\" stroke-width=\"3.2\"/><polygon points=\"28.69999999999999,86 42.69999999999999,78 42.69999999999999,94\" fill=\"#222\"/><polygon points=\"671.3,86 657.3,78 657.3,94\" fill=\"#222\"/><line x1=\"68.7\" y1=\"70\" x2=\"68.7\" y2=\"102\" stroke=\"#222\" stroke-width=\"3\"/><text x=\"68.7\" y=\"139.0\" font-family=\"Andika, sans-serif\" font-size=\"27\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">700,000</text><line x1=\"181.2\" y1=\"70\" x2=\"181.2\" y2=\"102\" stroke=\"#222\" stroke-width=\"3\"/><line x1=\"293.7\" y1=\"70\" x2=\"293.7\" y2=\"102\" stroke=\"#222\" stroke-width=\"3\"/><line x1=\"406.3\" y1=\"70\" x2=\"406.3\" y2=\"102\" stroke=\"#222\" stroke-width=\"3\"/><line x1=\"518.8\" y1=\"70\" x2=\"518.8\" y2=\"102\" stroke=\"#222\" stroke-width=\"3\"/><line x1=\"631.3\" y1=\"70\" x2=\"631.3\" y2=\"102\" stroke=\"#222\" stroke-width=\"3\"/><text x=\"631.3\" y=\"139.0\" font-family=\"Andika, sans-serif\" font-size=\"27\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">800,000</text><line x1=\"406.3\" y1=\"30\" x2=\"406.3\" y2=\"62\" stroke=\"#d62828\" stroke-width=\"4\"/><polygon points=\"406.3,68 397.3,54 415.3,54\" fill=\"#d62828\"/></svg>",
+   "work": "<p class=\"frame\">Red arrow: <span class=\"box\" data-an=\"760,000\"></span></p>",
+   "boxes": 6,
    "teacher": {
-    "introduce": "In this problem we find one interval.",
-    "say": "“Read it yourself. Count the spaces.”",
-    "ell": "Read the question aloud.",
-    "tier2": "Read aloud; no prompting.",
-    "if_stuck": "Reteach the prerequisite: count the spaces, not the marks. Use a 0 to 100 line in 10s: 10 spaces, 11 marks."
+    "introduce": "In this problem we read a number and place a number on the same line.",
+    "ell": "Students say: “Each interval is [20,000]. | 3 *intervals* on is [760,000]. / 1 interval on is [720,000].”",
+    "tier2": "Give the first step: each interval is 20,000. Count on from 700,000."
    }
   },
   {

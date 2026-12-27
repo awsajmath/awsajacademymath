@@ -1,0 +1,113 @@
+{
+ "id": "G2_Represent_numbers_to_100",
+ "module": "g2_represent_numbers_to_100",
+ "gap": "We Do 3 exchanged 1 ten for 10 ones. No I Do shows it, and it is the goal of the next lesson.",
+ "new": {
+  "wedo-2": {
+   "item": "dict(wide=True, prompt=\"Count the tens and ones. Complete.\", svg=tens_rods(7, 4, s=20), work=AN(fr(\"74 = {B} tens\") + fr(\"and {B} ones\"), \"7\", \"4\"), a=\"7 tens and 4 ones\")",
+   "g": {
+    "intro": "In this problem we find the tens and ones in 74.",
+    "teach": "The first digit is the tens. The second digit is the ones. 74 is 7 tens and 4 ones.",
+    "how": [
+     "Count the rods: 7 tens.",
+     "Count the cubes: 4 ones.",
+     "Write 7 and 4."
+    ],
+    "say": "I count the *tens* first, / then the *ones*. | 74 is [7] tens / and [4] ones.",
+    "tier": "Start with 24: 2 rods and 4 cubes.",
+    "watch": "Writing 4 tens and 7 ones. Response: “Count the rods. How many tens?”",
+    "concrete": [
+     "Build 74 with 7 rods and 4 cubes.",
+     "Count the rods in 10s: 70.",
+     "Count on the cubes: 71, 72, 73, 74."
+    ],
+    "visual": [
+     "Draw 7 lines and 4 dots.",
+     "Count the lines, then the dots."
+    ],
+    "words": "How many tens? How many ones?",
+    "best": [
+     {
+      "k": "bundles",
+      "tens": 7,
+      "ones": 4
+     },
+     {
+      "k": "base10",
+      "a": 74,
+      "op": "show"
+     },
+     {
+      "k": "pvchart",
+      "cols": [
+       "T",
+       "O"
+      ],
+      "digits": "74"
+     }
+    ]
+   },
+   "g3": {
+    "say": "Count the tens first.",
+    "ask": "Which digit shows the tens?",
+    "right": "74 = 7 tens and 4 ones",
+    "mistake": "Writes 4 tens and 7 ones: mixes up the digits."
+   },
+   "steps": {
+    "goal": "We find: the tens and ones in 74.",
+    "steps": [
+     "Count the rods in 10s: 10, 20, 30, 40, 50, 60, 70. That is 7 tens.",
+     "Count on the cubes: 71, 72, 73, 74. That is 4 ones.",
+     "So 74 = 7 tens and 4 ones."
+    ],
+    "why": "70 and 4 make 74.",
+    "say": [
+     "7 tens is 70.",
+     "4 ones more: 74."
+    ],
+    "answer": "74 = 7 tens and 4 ones.",
+    "keep": [
+     {
+      "k": "gk",
+      "p": [
+       [
+        "b10",
+        0,
+        7,
+        0,
+        {
+         "lab": "7 tens"
+        }
+       ]
+      ]
+     },
+     {
+      "k": "gk",
+      "p": [
+       [
+        "b10",
+        0,
+        7,
+        4,
+        {
+         "lab": "74"
+        }
+       ]
+      ]
+     },
+     {
+      "k": "eq",
+      "rows": [
+       "74 = 7 tens and 4 ones"
+      ]
+     }
+    ],
+    "pic": {
+     "first": true,
+     "see": []
+    }
+   },
+   "materials": "7 rods, 4 cubes"
+  }
+ }
+}

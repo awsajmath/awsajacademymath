@@ -1,0 +1,163 @@
+{
+ "id": "G4_Numbers_to_10000",
+ "module": "g4_numbers_to_10000",
+ "gap": "The Exit only asked for the value of a digit already in a chart. The goal is also to read a number that is shown and write it.",
+ "new": {
+  "exit-0": {
+   "item": "dict(wide=True, prompt=\"What number is shown?\", svg=pvc(4263, C4), work=AN(frs(\"The number is {B}\", \"The 2 is worth {B}\"), \"4,263\", \"200\"), a=\"4,263; 200\")",
+   "g": {
+    "intro": "In this problem we read a number from a chart. Then we find the value of a digit.",
+    "teach": "Count the counters in each place: 4, 2, 6, 3. The number is 4,263. The 2 is 2 hundreds: 200.",
+    "how": [
+     "Count the counters in each column.",
+     "Write the 4 digits: 4,263.",
+     "Find the 2. It is in the hundreds: 200."
+    ],
+    "say": "I *count* each place. | The number is [4,263]. / The 2 is worth [200].",
+    "tier": "Show 263 first: 2 hundreds, 6 tens, 3 ones. Then add 4 thousands.",
+    "watch": "Writing 2 for the value. Response: “2 what? Read the column name.”",
+    "concrete": [
+     "Put 4 counters in Th, 2 in H, 6 in T, 3 in O.",
+     "Count each column. Write 4,263.",
+     "Count the 2 hundreds: 100, 200."
+    ],
+    "visual": [
+     "Draw the chart with the counters.",
+     "Write a digit under each column: 4, 2, 6, 3.",
+     "Write 200 under the 2."
+    ],
+    "words": "How many are in each place? Which place is the 2 in?",
+    "best": [
+     {
+      "k": "pvchart",
+      "digits": 4263,
+      "show": "hidden",
+      "cols": [
+       "Th",
+       "H",
+       "T",
+       "O"
+      ]
+     },
+     {
+      "k": "arrowcards",
+      "n": 4263,
+      "split": true
+     },
+     {
+      "k": "partwhole",
+      "whole": 4263,
+      "parts": [
+       4000,
+       200,
+       60,
+       3
+      ]
+     }
+    ]
+   },
+   "g3": {
+    "say": "Work alone and show me what you learned today.",
+    "ask": "What number is shown? What is the 2 worth?",
+    "right": "4,263; 200",
+    "mistake": "Writes 2 for the value: gives the digit, not what it is worth."
+   },
+   "steps": {
+    "goal": "We find: the number in the chart and the value of the 2.",
+    "steps": [
+     "Count the counters in each column.",
+     "4 thousands, 2 hundreds, 6 tens and 3 ones: 4,263.",
+     "Find the 2. It is in the hundreds column.",
+     "So the number is 4,263 and the 2 is worth 200."
+    ],
+    "why": "Each column tells one digit. The place of the digit gives its value.",
+    "say": [
+     "Count each place.",
+     "The 2 is 2 hundreds.",
+     "2 hundreds is 200."
+    ],
+    "answer": "The number is 4,263. The 2 is worth 200.",
+    "keep": [
+     {
+      "k": "pv",
+      "cols": "Th H T O",
+      "cnt": [
+       {
+        "Th": 4,
+        "H": 2,
+        "T": 6,
+        "O": 3
+       }
+      ]
+     },
+     [
+      {
+       "k": "pv",
+       "cols": "Th H T O",
+       "cnt": [
+        {
+         "Th": 4,
+         "H": 2,
+         "T": 6,
+         "O": 3
+        }
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "4,263"
+       ]
+      }
+     ],
+     {
+      "k": "pv",
+      "cols": "Th H T O",
+      "rows": [
+       "4,263"
+      ],
+      "ring": [
+       [
+        0,
+        "H"
+       ]
+      ],
+      "hl": [
+       "H"
+      ]
+     },
+     [
+      {
+       "k": "pv",
+       "cols": "Th H T O",
+       "rows": [
+        "4,263"
+       ],
+       "ring": [
+        [
+         0,
+         "H"
+        ]
+       ],
+       "hl": [
+        "H"
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "2 hundreds = 200"
+       ]
+      }
+     ]
+    ],
+    "pic": {
+     "first": true,
+     "see": []
+    }
+   },
+   "line": "Reads a chart and gives the value of a digit: 4,263; 200.",
+   "materials": "1 place value chart, 15 counters"
+  }
+ }
+}

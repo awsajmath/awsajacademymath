@@ -1,0 +1,751 @@
+{
+ "id": "G1_Make_tally_charts",
+ "module": "g1_make_tally_charts",
+ "gap": "The goal is a tally chart. The Exit only asked for tally marks for 14.",
+ "new": {
+  "exit-0": {
+   "item": "dict(wide=True, prompt=\"Count the shapes. Complete the tally chart.\", svg=svg.stack(mixed([(\"square\", 9), (\"circle\", 6)], per=8, s=44), dtable(TCOLS, [[\"square\", None, None], [\"circle\", None, None]], widths=TW), gap=24).replace(\"<svg \", '<svg data-write=\"1\" ', 1), work=\"\", a=\"square 9 (1 gate and 4 marks), circle 6 (1 gate and 1 mark)\")",
+   "g": {
+    "intro": "In this problem we count shapes and make a tally chart.",
+    "teach": "1 mark for each shape. The 5th mark goes across. Then write the total.",
+    "how": [
+     "Cross out 1 square. Draw 1 mark.",
+     "Do it for all the squares: 9.",
+     "Do the same for the circles: 6.",
+     "Write the totals."
+    ],
+    "say": "*1 mark* for each shape. / The 5th mark / goes across. | Square: [9]. / Circle: [6].",
+    "tier": "Do the squares only first. Then do the circles.",
+    "watch": "Drawing 9 single marks. Response: “Stop at 4. The 5th mark goes across.”",
+    "concrete": [
+     "Put 1 cube on each square. Then take the cubes off, 1 at a time.",
+     "Draw 1 mark for each cube.",
+     "Do the same for the circles."
+    ],
+    "visual": [
+     "Cross out each shape when you count it.",
+     "Draw a gate for each 5.",
+     "Write the total: 5, 6, 7, 8, 9."
+    ],
+    "words": "Cross it out, draw 1 mark. The 5th mark closes the gate.",
+    "best": [
+     {
+      "k": "tally",
+      "cats": [
+       "square",
+       "circle"
+      ],
+      "counts": [
+       0,
+       0
+      ]
+     },
+     {
+      "k": "pictogram",
+      "cats": [
+       "square",
+       "circle"
+      ],
+      "vals": [
+       0,
+       0
+      ],
+      "key": 1
+     },
+     {
+      "k": "counters",
+      "n": 15
+     }
+    ]
+   },
+   "g3": {
+    "say": "Show me what you learned today on your own.",
+    "ask": "How many marks are in 1 gate?",
+    "right": "square 9 (1 gate, 4 marks) · circle 6 (1 gate, 1 mark)",
+    "mistake": "Draws 9 single marks: no gate for 5."
+   },
+   "steps": {
+    "goal": "We find: how many squares and how many circles there are.",
+    "steps": [
+     "Cross out a square. Draw 1 mark in its row.",
+     "At 5, draw the mark across. That is 1 gate.",
+     "Go on to the last square: 1 gate and 4 marks. That is 9.",
+     "Do the circles: 1 gate and 1 mark. That is 6.",
+     "So the totals are: square 9, circle 6."
+    ],
+    "why": "1 mark is 1 shape. We cross out each shape, so we count it only 1 time.",
+    "say": [
+     "1 mark for each shape.",
+     "The 5th mark goes across.",
+     "Square 9, circle 6."
+    ],
+    "answer": "Square 9, circle 6.",
+    "keep": [
+     {
+      "k": "own",
+      "marks": [
+       [
+        "x",
+        124,
+        8,
+        44,
+        44
+       ],
+       [
+        "line",
+        172,
+        207,
+        172,
+        237,
+        "r"
+       ]
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "x",
+        124,
+        8,
+        44,
+        44
+       ],
+       [
+        "x",
+        298,
+        8,
+        44,
+        44
+       ],
+       [
+        "x",
+        356,
+        8,
+        44,
+        44
+       ],
+       [
+        "x",
+        414,
+        8,
+        44,
+        44
+       ],
+       [
+        "x",
+        8,
+        66,
+        44,
+        44
+       ],
+       [
+        "line",
+        172,
+        207,
+        172,
+        237,
+        "r"
+       ],
+       [
+        "line",
+        184,
+        207,
+        184,
+        237,
+        "r"
+       ],
+       [
+        "line",
+        196,
+        207,
+        196,
+        237,
+        "r"
+       ],
+       [
+        "line",
+        208,
+        207,
+        208,
+        237,
+        "r"
+       ],
+       [
+        "line",
+        162,
+        231,
+        218,
+        213,
+        "r"
+       ]
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "x",
+        124,
+        8,
+        44,
+        44
+       ],
+       [
+        "x",
+        298,
+        8,
+        44,
+        44
+       ],
+       [
+        "x",
+        356,
+        8,
+        44,
+        44
+       ],
+       [
+        "x",
+        414,
+        8,
+        44,
+        44
+       ],
+       [
+        "x",
+        8,
+        66,
+        44,
+        44
+       ],
+       [
+        "x",
+        124,
+        66,
+        44,
+        44
+       ],
+       [
+        "x",
+        182,
+        66,
+        44,
+        44
+       ],
+       [
+        "x",
+        240,
+        66,
+        44,
+        44
+       ],
+       [
+        "x",
+        356,
+        66,
+        44,
+        44
+       ],
+       [
+        "line",
+        172,
+        207,
+        172,
+        237,
+        "r"
+       ],
+       [
+        "line",
+        184,
+        207,
+        184,
+        237,
+        "r"
+       ],
+       [
+        "line",
+        196,
+        207,
+        196,
+        237,
+        "r"
+       ],
+       [
+        "line",
+        208,
+        207,
+        208,
+        237,
+        "r"
+       ],
+       [
+        "line",
+        162,
+        231,
+        218,
+        213,
+        "r"
+       ],
+       [
+        "line",
+        236,
+        207,
+        236,
+        237,
+        "r"
+       ],
+       [
+        "line",
+        248,
+        207,
+        248,
+        237,
+        "r"
+       ],
+       [
+        "line",
+        260,
+        207,
+        260,
+        237,
+        "r"
+       ],
+       [
+        "line",
+        272,
+        207,
+        272,
+        237,
+        "r"
+       ],
+       [
+        "t",
+        407,
+        222,
+        "9",
+        "r",
+        30
+       ]
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "x",
+        124,
+        8,
+        44,
+        44
+       ],
+       [
+        "x",
+        298,
+        8,
+        44,
+        44
+       ],
+       [
+        "x",
+        356,
+        8,
+        44,
+        44
+       ],
+       [
+        "x",
+        414,
+        8,
+        44,
+        44
+       ],
+       [
+        "x",
+        8,
+        66,
+        44,
+        44
+       ],
+       [
+        "x",
+        124,
+        66,
+        44,
+        44
+       ],
+       [
+        "x",
+        182,
+        66,
+        44,
+        44
+       ],
+       [
+        "x",
+        240,
+        66,
+        44,
+        44
+       ],
+       [
+        "x",
+        356,
+        66,
+        44,
+        44
+       ],
+       [
+        "x",
+        8,
+        8,
+        44,
+        44
+       ],
+       [
+        "x",
+        66,
+        8,
+        44,
+        44
+       ],
+       [
+        "x",
+        182,
+        8,
+        44,
+        44
+       ],
+       [
+        "x",
+        240,
+        8,
+        44,
+        44
+       ],
+       [
+        "x",
+        66,
+        66,
+        44,
+        44
+       ],
+       [
+        "x",
+        298,
+        66,
+        44,
+        44
+       ],
+       [
+        "line",
+        172,
+        207,
+        172,
+        237,
+        "r"
+       ],
+       [
+        "line",
+        184,
+        207,
+        184,
+        237,
+        "r"
+       ],
+       [
+        "line",
+        196,
+        207,
+        196,
+        237,
+        "r"
+       ],
+       [
+        "line",
+        208,
+        207,
+        208,
+        237,
+        "r"
+       ],
+       [
+        "line",
+        162,
+        231,
+        218,
+        213,
+        "r"
+       ],
+       [
+        "line",
+        236,
+        207,
+        236,
+        237,
+        "r"
+       ],
+       [
+        "line",
+        248,
+        207,
+        248,
+        237,
+        "r"
+       ],
+       [
+        "line",
+        260,
+        207,
+        260,
+        237,
+        "r"
+       ],
+       [
+        "line",
+        272,
+        207,
+        272,
+        237,
+        "r"
+       ],
+       [
+        "t",
+        407,
+        222,
+        "9",
+        "r",
+        30
+       ],
+       [
+        "line",
+        172,
+        259,
+        172,
+        289,
+        "r"
+       ],
+       [
+        "line",
+        184,
+        259,
+        184,
+        289,
+        "r"
+       ],
+       [
+        "line",
+        196,
+        259,
+        196,
+        289,
+        "r"
+       ],
+       [
+        "line",
+        208,
+        259,
+        208,
+        289,
+        "r"
+       ],
+       [
+        "line",
+        162,
+        283,
+        218,
+        265,
+        "r"
+       ],
+       [
+        "line",
+        236,
+        259,
+        236,
+        289,
+        "r"
+       ],
+       [
+        "t",
+        407,
+        274,
+        "6",
+        "r",
+        30
+       ]
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "line",
+        172,
+        207,
+        172,
+        237,
+        "r"
+       ],
+       [
+        "line",
+        184,
+        207,
+        184,
+        237,
+        "r"
+       ],
+       [
+        "line",
+        196,
+        207,
+        196,
+        237,
+        "r"
+       ],
+       [
+        "line",
+        208,
+        207,
+        208,
+        237,
+        "r"
+       ],
+       [
+        "line",
+        162,
+        231,
+        218,
+        213,
+        "r"
+       ],
+       [
+        "line",
+        236,
+        207,
+        236,
+        237,
+        "r"
+       ],
+       [
+        "line",
+        248,
+        207,
+        248,
+        237,
+        "r"
+       ],
+       [
+        "line",
+        260,
+        207,
+        260,
+        237,
+        "r"
+       ],
+       [
+        "line",
+        272,
+        207,
+        272,
+        237,
+        "r"
+       ],
+       [
+        "t",
+        407,
+        222,
+        "9",
+        "r",
+        30
+       ],
+       [
+        "line",
+        172,
+        259,
+        172,
+        289,
+        "r"
+       ],
+       [
+        "line",
+        184,
+        259,
+        184,
+        289,
+        "r"
+       ],
+       [
+        "line",
+        196,
+        259,
+        196,
+        289,
+        "r"
+       ],
+       [
+        "line",
+        208,
+        259,
+        208,
+        289,
+        "r"
+       ],
+       [
+        "line",
+        162,
+        283,
+        218,
+        265,
+        "r"
+       ],
+       [
+        "line",
+        236,
+        259,
+        236,
+        289,
+        "r"
+       ],
+       [
+        "t",
+        407,
+        274,
+        "6",
+        "r",
+        30
+       ],
+       [
+        "ring",
+        384,
+        203,
+        46,
+        40,
+        "b"
+       ],
+       [
+        "ring",
+        384,
+        255,
+        46,
+        40,
+        "b"
+       ]
+      ]
+     }
+    ],
+    "pic": {
+     "first": true,
+     "see": []
+    }
+   },
+   "line": "Makes the chart: square 9, circle 6, with gates of 5.",
+   "materials": "15 cubes, pencil",
+   "show": [
+    "tally 9",
+    "9",
+    "tally 6",
+    "6"
+   ]
+  }
+ }
+}

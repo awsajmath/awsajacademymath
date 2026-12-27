@@ -102,11 +102,11 @@
   },
   {
    "n": 12,
-   "say": "Look at how each number changes.",
-   "ask": "Is 6,000 − 1,999 equal to 4,000?",
+   "say": "Use the fact you know.",
+   "ask": "Is 0.9 more or less than 1?",
    "look_for": {
-    "right": "True: both numbers are 1 less. False: 6,000 − 1,999 = 4,001.",
-    "mistake": "Says true: thinks the difference stays the same when only 1 number changes."
+    "right": "True. False: 0.9 × 7 = 6.3.",
+    "mistake": "Circles True for both: does not see that 0.9 is 10 times smaller than 9."
    }
   },
   {

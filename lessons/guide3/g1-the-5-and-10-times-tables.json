@@ -120,20 +120,20 @@
   },
   {
    "n": 14,
-   "say": "Find the answer you know, then match it.",
-   "ask": "What is 2 × 5?",
+   "say": "Count 8 fives. Then count 8 tens.",
+   "ask": "What do you notice about 40 and 80?",
    "look_for": {
-    "right": "1 · 10",
-    "mistake": "Writes 5 in the box: copies the 5, not double 5."
+    "right": "40 · 80",
+    "mistake": "Writes 13 and 18: adds."
    }
   },
   {
    "n": 15,
-   "say": "Multiples of 5 end in 5 or 0.",
-   "ask": "Which numbers end in 5 or 0?",
+   "say": "Each ten is 2 fives.",
+   "ask": "How many fives make 1 ten?",
    "look_for": {
-    "right": "25, 30, 45, 50",
-    "mistake": "Circles 12 or 41: does not look at the ones digit."
+    "right": "1 · 10",
+    "mistake": "Writes 5 for the second: copies the 5."
    }
   },
   {
@@ -150,7 +150,7 @@
    "say": "Mark your own work with a colored pen.",
    "ask": "What is 3 × 5?",
    "look_for": {
-    "right": "1: 1 · 10 · 2: 25, 30, 45, 50 · 3: 4 pens and 2 books = 40 dh · 2 pens and 3 books = 40 dh. 6 pens and 1 book also works.",
+    "right": "1: 40 · 80 · 2: 1 · 10 · 3: 4 pens and 2 books = 40 dh · 2 pens and 3 books = 40 dh. 6 pens and 1 book also works.",
     "mistake": "Leaves out 50 as a multiple of 5."
    }
   },

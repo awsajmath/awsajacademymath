@@ -1,0 +1,524 @@
+{
+ "id": "PK_Talk_about_time",
+ "module": "pk_talk_about_time",
+ "gap": "The Exit asked only for yesterday, on the same day as I Do 2. The goal has tomorrow too. No We Do had yesterday or tomorrow; We Do 4 was about toast.",
+ "new": {
+  "wedo-3": {
+   "item": "dict(wide=True, prompt=\"Today is Monday. Find yesterday. Find tomorrow.\", svg=week({}, s=96, hl=1), work=\"\", a=\"Yesterday was Sunday. Tomorrow is Tuesday.\", notes=\"Point to the yellow day: 'Today is Monday.' A child steps 1 day back: 'Yesterday was Sunday.' A child steps 1 day on: 'Tomorrow is Tuesday.' Children point back over the shoulder for yesterday and forward for tomorrow.\")",
+   "g": {
+    "intro": "Today is Monday. In this problem we find yesterday and tomorrow.",
+    "teach": "Yesterday is the day before today. Tomorrow is the day after today.",
+    "how": [
+     "Find today: Monday, the yellow day.",
+     "Go 1 day back: Sunday. That is yesterday.",
+     "Go 1 day on: Tuesday. That is tomorrow."
+    ],
+    "say": "*Yesterday* is 1 day back. / *Tomorrow* is 1 day on. | Yesterday was [Sunday]. / Tomorrow is [Tuesday].",
+    "tier": "Find yesterday only. Then tomorrow.",
+    "watch": "Saying Tuesday for yesterday. Response: “Yesterday is done. Go 1 day back.”",
+    "concrete": [
+     "Lay 7 day cards in a row. Put a teddy on Monday.",
+     "Move the teddy 1 day back: yesterday.",
+     "Go back to today. Move 1 day on: tomorrow."
+    ],
+    "visual": [
+     "Point to Monday on the week strip.",
+     "Draw 1 jump back and 1 jump on."
+    ],
+    "words": "Point back for yesterday. Point on for tomorrow.",
+    "best": [
+     {
+      "k": "sequencecards",
+      "cards": [
+       "Sunday",
+       "Monday",
+       "Tuesday",
+       "Wednesday",
+       "Thursday",
+       "Friday",
+       "Saturday"
+      ],
+      "mode": "week",
+      "find": "Monday"
+     },
+     {
+      "k": "timeline",
+      "start": "7:00",
+      "end": "19:00",
+      "ticks": 60,
+      "task": {
+       "t": "line",
+       "a": 0,
+       "b": 6,
+       "tick": 1,
+       "pts": [
+        [
+         1,
+         "Mon",
+         "today",
+         "y"
+        ],
+        [
+         0,
+         "Sun",
+         "yesterday",
+         "o"
+        ],
+        [
+         2,
+         "Tue",
+         "tomorrow",
+         "g"
+        ]
+       ],
+       "hops": [
+        [
+         0,
+         1,
+         "",
+         "o"
+        ],
+        [
+         1,
+         2,
+         "",
+         "g"
+        ]
+       ],
+       "steps": [
+        {
+         "say": "Today is [y:Monday].",
+         "p": 1,
+         "j": 0
+        },
+        {
+         "say": "Go 1 day back. Yesterday was [o:Sunday].",
+         "p": 2,
+         "j": 1
+        },
+        {
+         "say": "Go 1 day on. Tomorrow is [g:Tuesday].",
+         "p": 3,
+         "j": 2,
+         "on": 1,
+         "why": "Yesterday is 1 day back. Tomorrow is 1 day on.",
+         "echo": "Yesterday was *Sunday*. Tomorrow is *Tuesday*."
+        }
+       ],
+       "ans": [
+        "sunday"
+       ],
+       "h": "Yesterday:",
+       "show": "Sunday"
+      }
+     }
+    ]
+   },
+   "g3": {
+    "say": "Today is Monday.",
+    "ask": "Which day is yesterday? Which day is tomorrow?",
+    "right": "Yesterday: Sunday. Tomorrow: Tuesday.",
+    "mistake": "Picks Tuesday for yesterday: mixes up the 2 words."
+   },
+   "steps": {
+    "goal": "We find: yesterday and tomorrow.",
+    "steps": [
+     "Today is Monday. Find Monday.",
+     "Go back 1 day. That is yesterday.",
+     "So yesterday was Sunday and tomorrow is Tuesday."
+    ],
+    "why": "Yesterday is before today. Tomorrow is after today.",
+    "say": [
+     "Today is Monday.",
+     "Yesterday was Sunday.",
+     "Tomorrow is Tuesday."
+    ],
+    "answer": "Yesterday was Sunday. Tomorrow is Tuesday.",
+    "keep": [
+     {
+      "k": "own",
+      "marks": [
+       [
+        "ring",
+        101,
+        2,
+        94,
+        142
+       ]
+      ],
+      "crop": [
+       -6,
+       -52,
+       692,
+       204
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "ring",
+        101,
+        2,
+        94,
+        142
+       ],
+       [
+        "path",
+        "M148 -2Q100.0 -46 62 -8",
+        "o"
+       ],
+       [
+        "path",
+        "M70 -20L58 -5L76 -4",
+        "o"
+       ],
+       [
+        "ring",
+        5,
+        2,
+        94,
+        142,
+        "b"
+       ]
+      ],
+      "crop": [
+       -6,
+       -52,
+       692,
+       204
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "path",
+        "M148 -2Q100.0 -46 62 -8",
+        "o"
+       ],
+       [
+        "path",
+        "M70 -20L58 -5L76 -4",
+        "o"
+       ],
+       [
+        "path",
+        "M148 -2Q196.0 -46 234 -8",
+        "o"
+       ],
+       [
+        "path",
+        "M226 -20L238 -5L220 -4",
+        "o"
+       ],
+       [
+        "ring",
+        5,
+        2,
+        94,
+        142,
+        "b"
+       ],
+       [
+        "ring",
+        197,
+        2,
+        94,
+        142,
+        "b"
+       ]
+      ],
+      "crop": [
+       -6,
+       -52,
+       692,
+       204
+      ]
+     }
+    ],
+    "pic": {
+     "first": true,
+     "see": []
+    }
+   },
+   "materials": "7 day cards, 1 teddy",
+   "draw": [
+    [
+     "ring",
+     5,
+     2,
+     94,
+     142,
+     "r"
+    ],
+    [
+     "ring",
+     197,
+     2,
+     94,
+     142,
+     "r"
+    ]
+   ]
+  },
+  "exit-0": {
+   "item": "dict(OLD, prompt=\"Today is Thursday. 1. Circle yesterday. 2. Draw an X on tomorrow.\", svg=week({}, s=96, hl=4), work=\"\", a=\"circle: Wednesday (yesterday); X: Friday (tomorrow)\")",
+   "g": {
+    "intro": "Today is Thursday. In this problem we find yesterday and tomorrow.",
+    "teach": "Yesterday is the day before today. Tomorrow is the day after today.",
+    "how": [
+     "Find today: Thursday, the yellow day.",
+     "Go 1 day back: Wednesday. That is yesterday.",
+     "Go 1 day on: Friday. That is tomorrow."
+    ],
+    "say": "*Yesterday* is 1 day back. / *Tomorrow* is 1 day on. | Yesterday was [Wednesday]. / Tomorrow is [Friday].",
+    "tier": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+    "watch": "Mixing up yesterday and tomorrow. Note it; do not correct during the exit ticket.",
+    "concrete": [
+     "Lay 7 day cards in a row. Put a teddy on Thursday.",
+     "Move the teddy 1 day back: yesterday.",
+     "Go back to today. Move 1 day on: tomorrow."
+    ],
+    "visual": [
+     "Point to Thursday on the week strip.",
+     "Draw 1 jump back and 1 jump on."
+    ],
+    "words": "Point back for yesterday. Point on for tomorrow.",
+    "best": [
+     {
+      "k": "sequencecards",
+      "cards": [
+       "Sunday",
+       "Monday",
+       "Tuesday",
+       "Wednesday",
+       "Thursday",
+       "Friday",
+       "Saturday"
+      ],
+      "mode": "week",
+      "find": "Thursday"
+     },
+     {
+      "k": "timeline",
+      "start": "7:00",
+      "end": "19:00",
+      "ticks": 60,
+      "task": {
+       "t": "line",
+       "a": 0,
+       "b": 6,
+       "tick": 1,
+       "pts": [
+        [
+         4,
+         "Thu",
+         "today",
+         "y"
+        ],
+        [
+         3,
+         "Wed",
+         "yesterday",
+         "o"
+        ],
+        [
+         5,
+         "Fri",
+         "tomorrow",
+         "g"
+        ]
+       ],
+       "hops": [
+        [
+         3,
+         4,
+         "",
+         "o"
+        ],
+        [
+         4,
+         5,
+         "",
+         "g"
+        ]
+       ],
+       "steps": [
+        {
+         "say": "Today is [y:Thursday].",
+         "p": 1,
+         "j": 0
+        },
+        {
+         "say": "Go 1 day back. Yesterday was [o:Wednesday].",
+         "p": 2,
+         "j": 1
+        },
+        {
+         "say": "Go 1 day on. Tomorrow is [g:Friday].",
+         "p": 3,
+         "j": 2,
+         "on": 1,
+         "why": "Yesterday is 1 day back. Tomorrow is 1 day on.",
+         "echo": "Yesterday was *Wednesday*. Tomorrow is *Friday*."
+        }
+       ],
+       "ans": [
+        "wednesday"
+       ],
+       "h": "Yesterday:",
+       "show": "Wednesday"
+      }
+     }
+    ]
+   },
+   "g3": {
+    "say": "Today is Thursday.",
+    "ask": "Which day is yesterday? Which day is tomorrow?",
+    "right": "Yesterday: Wednesday. Tomorrow: Friday.",
+    "mistake": "Picks Friday for yesterday: mixes up the 2 words."
+   },
+   "steps": {
+    "goal": "We find: yesterday and tomorrow.",
+    "steps": [
+     "Today is Thursday. Find Thursday.",
+     "Go back 1 day. That is yesterday.",
+     "So yesterday was Wednesday and tomorrow is Friday."
+    ],
+    "why": "Yesterday is before today. Tomorrow is after today.",
+    "say": [
+     "Today is Thursday.",
+     "Yesterday was Wednesday.",
+     "Tomorrow is Friday."
+    ],
+    "answer": "Yesterday was Wednesday. Tomorrow is Friday.",
+    "keep": [
+     {
+      "k": "own",
+      "marks": [
+       [
+        "ring",
+        389,
+        2,
+        94,
+        142
+       ]
+      ],
+      "crop": [
+       -6,
+       -52,
+       692,
+       204
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "ring",
+        389,
+        2,
+        94,
+        142
+       ],
+       [
+        "path",
+        "M436 -2Q388.0 -46 350 -8",
+        "o"
+       ],
+       [
+        "path",
+        "M358 -20L346 -5L364 -4",
+        "o"
+       ],
+       [
+        "ring",
+        293,
+        2,
+        94,
+        142,
+        "b"
+       ]
+      ],
+      "crop": [
+       -6,
+       -52,
+       692,
+       204
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "path",
+        "M436 -2Q388.0 -46 350 -8",
+        "o"
+       ],
+       [
+        "path",
+        "M358 -20L346 -5L364 -4",
+        "o"
+       ],
+       [
+        "path",
+        "M436 -2Q484.0 -46 522 -8",
+        "o"
+       ],
+       [
+        "path",
+        "M514 -20L526 -5L508 -4",
+        "o"
+       ],
+       [
+        "ring",
+        293,
+        2,
+        94,
+        142,
+        "b"
+       ],
+       [
+        "x",
+        500,
+        62,
+        64,
+        64
+       ]
+      ],
+      "crop": [
+       -6,
+       -52,
+       692,
+       204
+      ]
+     }
+    ],
+    "pic": {
+     "first": true,
+     "see": []
+    }
+   },
+   "materials": "7 day cards, 1 teddy",
+   "draw": [
+    [
+     "ring",
+     293,
+     2,
+     94,
+     142,
+     "r"
+    ],
+    [
+     "x",
+     500,
+     62,
+     64,
+     64
+    ]
+   ],
+   "line": "Finds the day before and the day after today. Note who mixes up yesterday and tomorrow."
+  }
+ }
+}

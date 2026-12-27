@@ -111,11 +111,11 @@
   },
   {
    "n": 13,
-   "say": "Find the shortest first.",
-   "ask": "Which one is the shortest?",
+   "say": "Heights go up. Read the ruler at the top of each tower.",
+   "ask": "Which tower is taller?",
    "look_for": {
-    "right": "B, A, C",
-    "mistake": "Starts with the longest."
+    "right": "6 cm < 8 cm",
+    "mistake": "Writes 6 cm > 8 cm: turns the sign the wrong way."
    }
   },
   {
@@ -129,11 +129,11 @@
   },
   {
    "n": 15,
-   "say": "Compare the numbers.",
-   "ask": "Which one is shorter, A or B?",
+   "say": "Start at 0.",
+   "ask": "Which is longer, 9 cm or 6 cm?",
    "look_for": {
-    "right": "shorter",
-    "mistake": "Circles longer."
+    "right": ">",
+    "mistake": "Starts at 1 and gets each length wrong by 1."
    }
   },
   {
@@ -159,17 +159,17 @@
    "say": "Mark your own work with a colored pen.",
    "ask": "Which one is the tallest?",
    "look_for": {
-    "right": "1: shorter · 2: = · 3: 9, 10 and 11. Do not count 8 and 12.",
+    "right": "1: > · 2: = · 3: 9, 10 and 11. Do not count 8 and 12.",
     "mistake": "Writes > when the lengths are the same."
    }
   },
   {
    "n": 19,
    "say": "Show me what you learned today on your own.",
-   "ask": "Which is longer, 11 cm or 7 cm?",
+   "ask": "Where does A end? Where does B end?",
    "look_for": {
-    "right": ">",
-    "mistake": "Writes <, pointing the sign the wrong way."
+    "right": "11 cm > 7 cm",
+    "mistake": "Writes 11 cm < 7 cm: turns the sign the wrong way."
    }
   },
   {
@@ -192,11 +192,11 @@
   },
   {
    "n": 22,
-   "say": "Start at 0.",
-   "ask": "Which is longer, 9 cm or 6 cm?",
+   "say": "Compare the numbers.",
+   "ask": "Which one is shorter, A or B?",
    "look_for": {
-    "right": ">",
-    "mistake": "Starts at 1 and gets each length wrong by 1."
+    "right": "shorter",
+    "mistake": "Circles longer."
    }
   },
   {

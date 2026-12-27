@@ -75,11 +75,11 @@
   },
   {
    "n": 9,
-   "say": "Find the number that is the same, then compare the others.",
-   "ask": "Which signs go in the 2 boxes?",
+   "say": "I do not add. I look at what is the same and what changes.",
+   "ask": "50 is 1 less now. What happened to 30?",
    "look_for": {
-    "right": ">; =",
-    "mistake": "Writes > for 64 + 91 and 91 + 64: does not see the same numbers."
+    "right": ">, =, =. 30 is 1 more, so the total is the same.",
+    "mistake": "Writes 50 + 30 > 49 + 31: looks at only the first number."
    }
   },
   {

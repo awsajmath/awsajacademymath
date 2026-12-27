@@ -29,6 +29,7 @@
   "548660511c": "I count *back* in 6s. / Each jump takes away 6. | 60, 54, [48], / [42], 36, [30].",
   "6e58f4c6aa": "Divide *undoes* multiply. | 6 × [4] = 24. / 24 ÷ 6 = [4]. / [24] ÷ 4 = 6.",
   "7f447d7c0f": "Count in 6s. / Look for the digits on the cards. | The numbers are 24, 36 and [42].",
-  "aa9a33041d": "12 groups can be split / in many ways. | [10] × 6 + [2] × 6 / = 72"
+  "aa9a33041d": "12 groups can be split / in many ways. | [10] × 6 + [2] × 6 / = 72",
+  "14eefe5e90": "*Divide undoes multiply*. | 6 × [6] = 36. / [18] ÷ 6 = 3."
  }
 }

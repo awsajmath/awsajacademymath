@@ -100,23 +100,22 @@
   "answer": "0.137 = 0.1 + 0.03 + 0.007."
  },
  "wedo-1": {
-  "asks": {"n": 6, "2": "Take away 2 hundredths. How many hundredths are left?"},
-  "goal": "We find: the missing part in 0.137 = 0.1 + 0.02 + ?.",
+  "goal": "We find: the number with 4 ones, 6 hundredths and 3 thousandths.",
   "steps": [
-   "Write 0.137 in a place value chart. Write 0.1 and 0.02 under it.",
-   "Tenths: 1 take away 1 leaves 0.",
-   "Hundredths: 3 take away 2 leaves 1.",
-   "Thousandths: nothing to take away. 7 are left.",
-   "Write what is left as a decimal.",
-   "So 0.137 = 0.1 + 0.02 + 0.017."
+   "4 ones: write 4 in the ones column.",
+   "No tenths: write 0. The 0 holds the place.",
+   "6 hundredths: write 6 in the hundredths column.",
+   "So write 3 in the thousandths column. The number is 4.063."
   ],
-  "why": "The parts together make the whole. What is left after we take away 0.1 and 0.02 is the missing part.",
+  "why": "The 0 keeps the 6 in the hundredths place.",
   "say": [
-   "Take away the parts you know.",
-   "Column by column.",
-   "The missing part is 0.017."
+   "One digit in each column.",
+   "0 holds the empty place.",
+   "The number is 4.063."
   ],
-  "answer": "0.137 = 0.1 + 0.02 + 0.017."
+  "answer": "The number is 4.063.",
+  "keep": [{"k": "pv", "cols": "O . t h th", "rows": ["4.???"], "hl": ["O"]}, {"k": "pv", "cols": "O . t h th", "rows": ["4.0??"], "hl": ["t"]}, {"k": "pv", "cols": "O . t h th", "rows": ["4.06?"], "hl": ["h"]}, [{"k": "pv", "cols": "O . t h th", "rows": ["4.063"], "hl": ["th"]}, {"k": "eq", "rows": ["4.063"]}]],
+  "pic": {"first": true, "see": []}
  },
  "wedo-2": {
   "goal": "We find: 7/10 + 3/100 + 9/1000 as a decimal.",

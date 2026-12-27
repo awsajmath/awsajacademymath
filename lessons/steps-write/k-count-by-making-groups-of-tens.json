@@ -230,52 +230,42 @@
   "fill": ["23"]
  },
  "youdo-0": {
-  "goal": "We find: how many tens, how many ones, and how many in all.",
+  "asks": {"n": 4, "2": "How many frogs have no circle?"},
+  "goal": "We find: how many frogs in all.",
   "steps": [
-   "Each loop has 10 balls. Count the loops.",
-   "The balls with no loop are ones. Count them.",
-   "Count the tens: 10, 20 ... Then count on the ones.",
-   "So 3 tens and 3 ones is 33 in all."
+   "Count 10 frogs. Circle them: 1 ten.",
+   "Do it again until you cannot make a ten.",
+   "2 frogs have no circle. They are ones.",
+   "So count 10, 20, 30, then 31, 32. There are 32 in all."
   ],
-  "why": "3 tens is 30. 3 more ones make 33.",
+  "why": "3 tens is 30. 2 more ones make 32.",
   "say": [
-   "Each loop is 1 ten.",
-   "10, 20, 30, 31, 32, 33.",
-   "3 tens and 3 ones is 33."
+   "10 ones make 1 ten.",
+   "10, 20, 30, 31, 32.",
+   "3 tens and 2 ones is 32."
   ],
-  "answer": "3 tens and 3 ones is 33 in all.",
-  "pic": {
-   "fp": "t95u8c",
-   "make": [
-    ["Count out 10 cubes. Make a ten rod.", {"k": "gk", "p": [["row", ["b10", 0, 0, 10, {"lab": "10 cubes"}], ["b10", 0, 1, 0, {"lab": "1 ten rod"}]]]}],
-    ["Make 1 rod for each loop of 10 balls.", [{"k": "own", "marks": [["path", "M20,2 h150 a18,18 0 0 1 18,18 v42 a18,18 0 0 1 -18,18 h-150 a18,18 0 0 1 -18,-18 v-42 a18,18 0 0 1 18,-18 Z", "r"], ["path", "M224,2 h150 a18,18 0 0 1 18,18 v42 a18,18 0 0 1 -18,18 h-150 a18,18 0 0 1 -18,-18 v-42 a18,18 0 0 1 18,-18 Z", "r"], ["path", "M20,98 h150 a18,18 0 0 1 18,18 v42 a18,18 0 0 1 -18,18 h-150 a18,18 0 0 1 -18,-18 v-42 a18,18 0 0 1 18,-18 Z", "r"]]}, {"k": "gk", "p": [["b10", 0, 3, 0]]}]],
-    ["Take 1 cube for each ball with no loop.", [{"k": "own", "marks": [["path", "M208,102 h74 v72 h-74 Z", "r"]]}, {"k": "gk", "p": [["b10", 0, 3, 3]]}]],
-    ["Count the rods in tens. Count on the cubes.", {"k": "gk", "p": [["b10", 0, 3, 3, {"lab": "?"}]]}]
-   ],
-   "see": [
-    ["Look at 1 loop. Count the balls. It is 1 ten.", {"k": "own", "crop": [-66, -8, 528, 196], "marks": [["path", "M20,2 h150 a18,18 0 0 1 18,18 v42 a18,18 0 0 1 -18,18 h-150 a18,18 0 0 1 -18,-18 v-42 a18,18 0 0 1 18,-18 Z", "r"]]}],
-    ["Count the loops in tens: 10, 20 ...", {"k": "own", "crop": [-66, -8, 528, 196], "marks": [["t", -32, 41, "10", "b", 30], ["t", 428, 41, "20", "b", 30], ["t", -32, 137, "?", "b", 30]]}],
-    ["Look at the balls with no loop. They are ones.", {"k": "own", "crop": [-66, -8, 528, 196], "marks": [["t", -32, 41, "10", "b", 30], ["t", 428, 41, "20", "b", 30], ["t", -32, 137, "?", "b", 30], ["path", "M208,102 h74 v72 h-74 Z", "r"]]}],
-    ["So write the tens, the ones and how many in all.", [{"k": "own", "crop": [-66, -8, 528, 196]}, {"k": "gk", "p": [["eq", "[?] tens and [?] ones", 34], ["eq", "[?] in all", 34]]}]]
-   ]
-  },
-  "fill": ["3", "3", "33"]
+  "answer": "There are 32 frogs in all.",
+  "pic": {"fp": "w9ppr5", "make": [["Take 1 cube for each frog. Snap 10 together.", [{"k": "own", "marks": [["path", "M3,3 h430 v40 h-430 Z", "r"]]}, {"k": "gk", "p": [["b10", 0, 1, 22]]}]], ["Make more ten rods until you cannot make one.", [{"k": "own", "marks": [["path", "M3,3 h430 v40 h-430 Z", "r"], ["path", "M3,45 h430 v40 h-430 Z", "r"], ["path", "M3,87 h430 v40 h-430 Z", "r"]]}, {"k": "gk", "p": [["b10", 0, 3, 2]]}]], ["Count the rods in tens. Count on the cubes.", {"k": "gk", "p": [["b10", 0, 3, 2, {"lab": "?"}]]}]], "see": [["Count 10 frogs. Circle them. This is 1 ten.", {"k": "own", "crop": [-8, -6, 508, 186], "marks": [["path", "M3,3 h430 v40 h-430 Z", "r"], ["t", 462, 23, "10", "b", 26]]}], ["Do it again. Circle each group of 10.", {"k": "own", "crop": [-8, -6, 508, 186], "marks": [["path", "M3,3 h430 v40 h-430 Z", "r"], ["t", 462, 23, "10", "b", 26], ["path", "M3,45 h430 v40 h-430 Z", "r"], ["t", 462, 65, "20", "b", 26], ["path", "M3,87 h430 v40 h-430 Z", "r"], ["t", 462, 107, "?", "b", 26]]}], ["Look at the frogs with no circle. They are ones.", {"k": "own", "crop": [-8, -6, 508, 186], "marks": [["path", "M3,3 h430 v40 h-430 Z", "r"], ["t", 462, 23, "10", "b", 26], ["path", "M3,45 h430 v40 h-430 Z", "r"], ["t", 462, 65, "20", "b", 26], ["path", "M3,87 h430 v40 h-430 Z", "r"], ["t", 462, 107, "?", "b", 26], ["path", "M3,129 h82 v40 h-82 Z", "b"]]}], ["So write how many frogs in all.", {"k": "own", "crop": [-8, -6, 508, 186], "marks": [["path", "M3,3 h430 v40 h-430 Z", "r"], ["path", "M3,45 h430 v40 h-430 Z", "r"], ["path", "M3,87 h430 v40 h-430 Z", "r"], ["t", 150, 150, "? in all", "b", 26]]}]]},
+  "fill": [
+   "32"
+  ]
  },
  "exit-0": {
   "goal": "We find: how many tens, how many ones, and how many in all?",
   "steps": [
    "Count 10. Circle them: 1 ten.",
-   "Do it again until 3 groups of ten are circled.",
-   "4 are left: 4 ones.",
-   "Count: 10, 20, 30, then 31, 32, 33, 34.",
-   "So 3 tens and 4 ones is 34 in all."
+   "Circle 10 more: 2 tens.",
+   "8 are left: 8 ones.",
+   "So 2 tens and 8 ones is 28 in all."
   ],
-  "why": "3 tens is 30. 4 more ones make 34.",
+  "why": "2 tens is 20. 8 more ones make 28.",
   "say": [
    "10 ones make 1 ten.",
-   "3 tens and 4 ones is 34."
+   "2 tens and 8 ones is 28."
   ],
-  "answer": "3 tens and 4 ones is 34 in all."
+  "answer": "2 tens and 8 ones is 28 in all.",
+  "keep": [{"k": "own", "marks": [["ring", 1, 1, 230, 95, "r"]], "crop": [-4, -4, 486, 220.0]}, {"k": "own", "marks": [["ring", 1, 1, 230, 95, "r"], ["ring", 247, 1, 230, 95, "r"]], "crop": [-4, -4, 486, 220.0]}, {"k": "own", "marks": [["ring", 1, 1, 230, 95, "r"], ["ring", 247, 1, 230, 95, "r"], ["t", 320, 161.0, "8 ones", "b", 28]], "crop": [-4, -4, 486, 220.0]}, [{"k": "own", "marks": [["ring", 1, 1, 230, 95, "r"], ["ring", 247, 1, 230, 95, "r"], ["t", 320, 161.0, "8 ones", "b", 28]], "crop": [-4, -4, 486, 220.0], "h": 190}, {"k": "gk", "p": [["eq", "2 tens and 8 ones is {b:28}", 32]]}]],
+  "pic": {"first": true, "see": []}
  },
  "youdo-1": {
   "goal": "We find: how many groups of ten.",
@@ -375,36 +365,26 @@
   "fill": ["43"]
  },
  "youdo-4": {
-  "asks": {"n": 4, "2": "How many frogs have no circle?"},
-  "goal": "We find: how many frogs in all.",
+  "goal": "We find: how many tens, how many ones, and how many in all.",
   "steps": [
-   "Count 10 frogs. Circle them: 1 ten.",
-   "Do it again until you cannot make a ten.",
-   "2 frogs have no circle. They are ones.",
-   "So count 10, 20, 30, then 31, 32. There are 32 in all."
+   "Each loop has 10 balls. Count the loops.",
+   "The balls with no loop are ones. Count them.",
+   "Count the tens: 10, 20 ... Then count on the ones.",
+   "So 3 tens and 3 ones is 33 in all."
   ],
-  "why": "3 tens is 30. 2 more ones make 32.",
+  "why": "3 tens is 30. 3 more ones make 33.",
   "say": [
-   "10 ones make 1 ten.",
-   "10, 20, 30, 31, 32.",
-   "3 tens and 2 ones is 32."
+   "Each loop is 1 ten.",
+   "10, 20, 30, 31, 32, 33.",
+   "3 tens and 3 ones is 33."
   ],
-  "answer": "There are 32 frogs in all.",
-  "pic": {
-   "fp": "w9ppr5",
-   "make": [
-    ["Take 1 cube for each frog. Snap 10 together.", [{"k": "own", "marks": [["path", "M3,3 h430 v40 h-430 Z", "r"]]}, {"k": "gk", "p": [["b10", 0, 1, 22]]}]],
-    ["Make more ten rods until you cannot make one.", [{"k": "own", "marks": [["path", "M3,3 h430 v40 h-430 Z", "r"], ["path", "M3,45 h430 v40 h-430 Z", "r"], ["path", "M3,87 h430 v40 h-430 Z", "r"]]}, {"k": "gk", "p": [["b10", 0, 3, 2]]}]],
-    ["Count the rods in tens. Count on the cubes.", {"k": "gk", "p": [["b10", 0, 3, 2, {"lab": "?"}]]}]
-   ],
-   "see": [
-    ["Count 10 frogs. Circle them. This is 1 ten.", {"k": "own", "crop": [-8, -6, 508, 186], "marks": [["path", "M3,3 h430 v40 h-430 Z", "r"], ["t", 462, 23, "10", "b", 26]]}],
-    ["Do it again. Circle each group of 10.", {"k": "own", "crop": [-8, -6, 508, 186], "marks": [["path", "M3,3 h430 v40 h-430 Z", "r"], ["t", 462, 23, "10", "b", 26], ["path", "M3,45 h430 v40 h-430 Z", "r"], ["t", 462, 65, "20", "b", 26], ["path", "M3,87 h430 v40 h-430 Z", "r"], ["t", 462, 107, "?", "b", 26]]}],
-    ["Look at the frogs with no circle. They are ones.", {"k": "own", "crop": [-8, -6, 508, 186], "marks": [["path", "M3,3 h430 v40 h-430 Z", "r"], ["t", 462, 23, "10", "b", 26], ["path", "M3,45 h430 v40 h-430 Z", "r"], ["t", 462, 65, "20", "b", 26], ["path", "M3,87 h430 v40 h-430 Z", "r"], ["t", 462, 107, "?", "b", 26], ["path", "M3,129 h82 v40 h-82 Z", "b"]]}],
-    ["So write how many frogs in all.", {"k": "own", "crop": [-8, -6, 508, 186], "marks": [["path", "M3,3 h430 v40 h-430 Z", "r"], ["path", "M3,45 h430 v40 h-430 Z", "r"], ["path", "M3,87 h430 v40 h-430 Z", "r"], ["t", 150, 150, "? in all", "b", 26]]}]
-   ]
-  },
-  "fill": ["32"]
+  "answer": "3 tens and 3 ones is 33 in all.",
+  "pic": {"fp": "t95u8c", "make": [["Count out 10 cubes. Make a ten rod.", {"k": "gk", "p": [["row", ["b10", 0, 0, 10, {"lab": "10 cubes"}], ["b10", 0, 1, 0, {"lab": "1 ten rod"}]]]}], ["Make 1 rod for each loop of 10 balls.", [{"k": "own", "marks": [["path", "M20,2 h150 a18,18 0 0 1 18,18 v42 a18,18 0 0 1 -18,18 h-150 a18,18 0 0 1 -18,-18 v-42 a18,18 0 0 1 18,-18 Z", "r"], ["path", "M224,2 h150 a18,18 0 0 1 18,18 v42 a18,18 0 0 1 -18,18 h-150 a18,18 0 0 1 -18,-18 v-42 a18,18 0 0 1 18,-18 Z", "r"], ["path", "M20,98 h150 a18,18 0 0 1 18,18 v42 a18,18 0 0 1 -18,18 h-150 a18,18 0 0 1 -18,-18 v-42 a18,18 0 0 1 18,-18 Z", "r"]]}, {"k": "gk", "p": [["b10", 0, 3, 0]]}]], ["Take 1 cube for each ball with no loop.", [{"k": "own", "marks": [["path", "M208,102 h74 v72 h-74 Z", "r"]]}, {"k": "gk", "p": [["b10", 0, 3, 3]]}]], ["Count the rods in tens. Count on the cubes.", {"k": "gk", "p": [["b10", 0, 3, 3, {"lab": "?"}]]}]], "see": [["Look at 1 loop. Count the balls. It is 1 ten.", {"k": "own", "crop": [-66, -8, 528, 196], "marks": [["path", "M20,2 h150 a18,18 0 0 1 18,18 v42 a18,18 0 0 1 -18,18 h-150 a18,18 0 0 1 -18,-18 v-42 a18,18 0 0 1 18,-18 Z", "r"]]}], ["Count the loops in tens: 10, 20 ...", {"k": "own", "crop": [-66, -8, 528, 196], "marks": [["t", -32, 41, "10", "b", 30], ["t", 428, 41, "20", "b", 30], ["t", -32, 137, "?", "b", 30]]}], ["Look at the balls with no loop. They are ones.", {"k": "own", "crop": [-66, -8, 528, 196], "marks": [["t", -32, 41, "10", "b", 30], ["t", 428, 41, "20", "b", 30], ["t", -32, 137, "?", "b", 30], ["path", "M208,102 h74 v72 h-74 Z", "r"]]}], ["So write the tens, the ones and how many in all.", [{"k": "own", "crop": [-66, -8, 528, 196]}, {"k": "gk", "p": [["eq", "[?] tens and [?] ones", 34], ["eq", "[?] in all", 34]]}]]]},
+  "fill": [
+   "3",
+   "3",
+   "33"
+  ]
  },
  "youdo-5": {
   "goal": "We decide: which number shows the tens and the ones?",

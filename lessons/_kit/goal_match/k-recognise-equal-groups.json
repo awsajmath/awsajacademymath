@@ -1,0 +1,260 @@
+{
+ "id": "K_Recognise_equal_groups",
+ "module": "k_recognise_equal_groups",
+ "gap": "The Exit was only Yes or No, so half of the guesses are right. Now students also write how many are in each group.",
+ "new": {
+  "exit-0": {
+   "item": "dict(OLD, prompt=\"Count each group. Are the groups equal?\", work=AN(fr(\"{B} {B} {B}\"), \"5\", \"4\", \"5\") + YN, a=\"5, 4, 5. No, the groups are not equal.\")",
+   "g": {
+    "intro": "In this problem we count each group. Then we say if they are equal.",
+    "teach": "Equal groups have the same number in each group.",
+    "how": [
+     "Count each plate: 5, 4, 5.",
+     "Write the numbers.",
+     "4 is not the same as 5. Circle No."
+    ],
+    "say": "I count: [5], [4], [5]. | *Equal* is the same number. / I circle [No].",
+    "tier": "First task: count 2 plates. Same or not the same?",
+    "watch": "Circling Yes. Response: “Is the number the same on each plate?”",
+    "concrete": [
+     "Copy each plate with counters.",
+     "Make a cube tower for each plate.",
+     "Are the towers the same?"
+    ],
+    "visual": [
+     "Write the number under each plate.",
+     "Look: 5, 4, 5.",
+     "Circle the one that is not the same."
+    ],
+    "words": "How many on each plate? Are the numbers the same?",
+    "best": [
+     {
+      "k": "cube",
+      "towers": [
+       5,
+       4,
+       5
+      ]
+     },
+     {
+      "k": "sharemat",
+      "mode": "fair",
+      "start": [
+       5,
+       4,
+       5
+      ],
+      "total": 14,
+      "groups": 3,
+      "item": "counter"
+     },
+     {
+      "k": "counters",
+      "n": 14,
+      "rows": 5
+     }
+    ]
+   },
+   "g3": {
+    "say": "Show me what you learned today.",
+    "ask": "How many in each group? Are they equal?",
+    "right": "5, 4, 5. No.",
+    "mistake": "Circles Yes: does not count the middle plate."
+   },
+   "steps": {
+    "goal": "We decide: are the groups equal?",
+    "steps": [
+     "Count each plate.",
+     "Write the numbers: 5, 4, 5.",
+     "4 is not the same as 5.",
+     "So the groups are not equal. Circle No."
+    ],
+    "why": "Equal groups have the same number in each group.",
+    "say": [
+     "I count: 5, 4, 5.",
+     "The groups are not equal."
+    ],
+    "answer": "5, 4, 5. No, the groups are not equal.",
+    "pic": {
+     "first": true,
+     "see": []
+    },
+    "keep": [
+     {
+      "k": "own",
+      "marks": [
+       [
+        "t",
+        87,
+        194,
+        "?",
+        "b",
+        32
+       ],
+       [
+        "t",
+        267,
+        194,
+        "?",
+        "b",
+        32
+       ],
+       [
+        "t",
+        447,
+        194,
+        "?",
+        "b",
+        32
+       ]
+      ],
+      "crop": [
+       0,
+       0,
+       534,
+       214
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "t",
+        87,
+        194,
+        "5",
+        "b",
+        32
+       ],
+       [
+        "t",
+        267,
+        194,
+        "4",
+        "b",
+        32
+       ],
+       [
+        "t",
+        447,
+        194,
+        "5",
+        "b",
+        32
+       ]
+      ],
+      "crop": [
+       0,
+       0,
+       534,
+       214
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "t",
+        87,
+        194,
+        "5",
+        "b",
+        32
+       ],
+       [
+        "t",
+        267,
+        194,
+        "4",
+        "b",
+        32
+       ],
+       [
+        "t",
+        447,
+        194,
+        "5",
+        "b",
+        32
+       ],
+       [
+        "ring",
+        182,
+        2,
+        170,
+        170
+       ]
+      ],
+      "crop": [
+       0,
+       0,
+       534,
+       214
+      ]
+     },
+     [
+      {
+       "k": "own",
+       "marks": [
+        [
+         "t",
+         87,
+         194,
+         "5",
+         "b",
+         32
+        ],
+        [
+         "t",
+         267,
+         194,
+         "4",
+         "b",
+         32
+        ],
+        [
+         "t",
+         447,
+         194,
+         "5",
+         "b",
+         32
+        ]
+       ],
+       "crop": [
+        0,
+        0,
+        534,
+        214
+       ],
+       "h": 180
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "opt",
+         [
+          "Yes",
+          [
+           "No",
+           "now"
+          ]
+         ],
+         {
+          "per": 2
+         }
+        ]
+       ]
+      }
+     ]
+    ]
+   },
+   "line": "Counts 5, 4, 5 and circles No.",
+   "materials": "14 counters, 3 paper plates",
+   "pick": [
+    1
+   ]
+  }
+ }
+}

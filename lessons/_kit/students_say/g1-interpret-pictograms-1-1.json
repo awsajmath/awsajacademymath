@@ -29,6 +29,8 @@
   "88c73b4f50": "Cheese *or* chicken / means add both rows. | 7 + 3 = [10]. / [10] children.",
   "571a950c60": "The longest row / is the *most*. | [Cheese] is the most popular.",
   "7a570c7dfd": "Count both rows. / Look for 7. | [yellow] and [green] = 7 children",
-  "a7a7de041c": "Draw blue first. / Then red is 2 more. | red [5] children · blue [3] children"
+  "a7a7de041c": "Draw blue first. / Then red is 2 more. | red [5] children · blue [3] children",
+  "b8e5f26dce": "*How many more?* I subtract. / 7 − 5 = [2]. | *In all?* I add every row. / 7 + 5 + 3 + 0 = [15].",
+  "c4f09a049c": "*How many more?* I subtract. / 6 − 2 = [4]. | *In all?* I add every row. / 3 + 6 + 2 = [11]."
  }
 }

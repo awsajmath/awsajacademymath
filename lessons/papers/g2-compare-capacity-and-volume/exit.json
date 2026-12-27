@@ -21,24 +21,24 @@
   {
    "id": "G2_Compare_capacity_and_volume-exit-1",
    "n": 1,
-   "prompt": "Write <, > or =.",
-   "kind": "number",
-   "answer_line": "5 L ___ 200 mL",
-   "read_aloud": "Say: \"Write <, > or =.\"",
+   "prompt": "Read the pitcher. Write <, > or =.",
+   "kind": "text",
+   "answer_line": "⟦800⟧ mL\nVolume ___ 2 L",
+   "read_aloud": "Say: \"Read the pitcher. Write <, > or =.\" Point to the picture.",
    "ccss": "K.MD.A.2, 2.NBT.A.4",
    "source_lesson": {
     "title": "Compare capacity and volume",
     "url": "lessons/g2-compare-capacity-and-volume/",
     "problem": "Exit 1"
    },
-   "answer": "5 L > 200 mL",
-   "answer_full": "5 L > 200 mL",
-   "work": "<p class=\"big\">5&nbsp;L <span class=\"box sm\"></span> 200&nbsp;mL</p>",
-   "boxes": 1,
+   "answer": "800 mL; volume < 2 L",
+   "answer_full": "800 mL; volume < 2 L",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 250 340\" width=\"250\" height=\"340\"><path d=\"M186 60 C246 60 246 174.0 186 188.0\" fill=\"none\" stroke=\"#222\" stroke-width=\"10\"/><path d=\"M186 60 C246 60 246 174.0 186 188.0\" fill=\"none\" stroke=\"#eef3f8\" stroke-width=\"5\"/><rect data-cell=\"0\" x=\"76\" y=\"100.0\" width=\"110\" height=\"200.0\" fill=\"#9fd0f2\"/><line x1=\"76\" y1=\"100.0\" x2=\"186\" y2=\"100.0\" stroke=\"#2f7fc0\" stroke-width=\"3\"/><path d=\"M68 20 L76 40 L76 300 L186 300 L186 20\" fill=\"none\" stroke=\"#222\" stroke-width=\"3.5\"/><line x1=\"76\" y1=\"275.0\" x2=\"92\" y2=\"275.0\" stroke=\"#222\" stroke-width=\"1.6\"/><line x1=\"76\" y1=\"250.0\" x2=\"106\" y2=\"250.0\" stroke=\"#222\" stroke-width=\"3\"/><text x=\"66.0\" y=\"258.0\" font-family=\"Andika, sans-serif\" font-size=\"24\" font-weight=\"700\" fill=\"#222\" text-anchor=\"end\">200</text><line x1=\"76\" y1=\"225.0\" x2=\"92\" y2=\"225.0\" stroke=\"#222\" stroke-width=\"1.6\"/><line x1=\"76\" y1=\"200.0\" x2=\"106\" y2=\"200.0\" stroke=\"#222\" stroke-width=\"3\"/><text x=\"66.0\" y=\"208.0\" font-family=\"Andika, sans-serif\" font-size=\"24\" font-weight=\"700\" fill=\"#222\" text-anchor=\"end\">400</text><line x1=\"76\" y1=\"175.0\" x2=\"92\" y2=\"175.0\" stroke=\"#222\" stroke-width=\"1.6\"/><line x1=\"76\" y1=\"150.0\" x2=\"106\" y2=\"150.0\" stroke=\"#222\" stroke-width=\"3\"/><text x=\"66.0\" y=\"158.0\" font-family=\"Andika, sans-serif\" font-size=\"24\" font-weight=\"700\" fill=\"#222\" text-anchor=\"end\">600</text><line x1=\"76\" y1=\"125.0\" x2=\"92\" y2=\"125.0\" stroke=\"#222\" stroke-width=\"1.6\"/><line x1=\"76\" y1=\"100.0\" x2=\"106\" y2=\"100.0\" stroke=\"#222\" stroke-width=\"3\"/><text x=\"66.0\" y=\"108.0\" font-family=\"Andika, sans-serif\" font-size=\"24\" font-weight=\"700\" fill=\"#222\" text-anchor=\"end\">800</text><line x1=\"76\" y1=\"75.0\" x2=\"92\" y2=\"75.0\" stroke=\"#222\" stroke-width=\"1.6\"/><line x1=\"76\" y1=\"50.0\" x2=\"106\" y2=\"50.0\" stroke=\"#222\" stroke-width=\"3\"/><text x=\"66.0\" y=\"58.0\" font-family=\"Andika, sans-serif\" font-size=\"24\" font-weight=\"700\" fill=\"#222\" text-anchor=\"end\">1000</text><text x=\"131.0\" y=\"330.0\" font-family=\"Andika, sans-serif\" font-size=\"22\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">mL</text></svg>",
+   "work": "<p class=\"frame\"><span class=\"box\" data-an=\"800\"></span> mL</p><p class=\"big\">Volume <span class=\"box sm\" data-an=\"&lt;\"></span> 2 L</p>",
    "teacher": {
-    "introduce": "In this problem the units are different.",
-    "ell": "Read the question aloud.",
-    "tier2": "Read aloud; no prompting."
+    "introduce": "In this problem we read a pitcher. Then we compare.",
+    "ell": "Students say: “The *volume* / is [800] mL. | 2 L is [2,000] mL. / 800 mL [<] 2 L.”",
+    "tier2": "Read the pitcher first. Then compare 800 mL and 1 L."
    }
   },
   {

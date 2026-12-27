@@ -44,23 +44,23 @@
   {
    "id": "G5_Find_pairs_of_values-exit-2",
    "n": 2,
-   "prompt": "ab = 24. Write 3 pairs.",
+   "prompt": "ab = 14. Find every pair of whole numbers. Go in order.",
    "kind": "text",
-   "answer_line": "___ × ___     ___ × ___     ___ × ___",
-   "read_aloud": "Say: \"ab = 24. Write 3 pairs.\"",
+   "answer_line": "⟦1⟧ × ⟦14⟧     ⟦2⟧ × ⟦7⟧\n⟦7⟧ × ⟦2⟧     ⟦14⟧ × ⟦1⟧",
+   "read_aloud": "Say: \"ab = 14. Find every pair of whole numbers. Go in order.\"",
    "ccss": "4.OA.B.4, 6.EE.B.6",
    "source_lesson": {
     "title": "Find pairs of values",
     "url": "lessons/g5-find-pairs-of-values/",
     "problem": "Exit 2"
    },
-   "answer": "e.g. 1 × 24, 2 × 12, 3 × 8, 4 × 6 (more than one answer)",
-   "answer_full": "e.g. 1 × 24, 2 × 12, 3 × 8, 4 × 6 (more than one answer)",
-   "work": "<p class=\"frame\"><span class=\"box\"></span> × <span class=\"box\"></span>&nbsp;&nbsp;&nbsp;<span class=\"box\"></span> × <span class=\"box\"></span>&nbsp;&nbsp;&nbsp;<span class=\"box\"></span> × <span class=\"box\"></span></p>",
+   "answer": "1 × 14, 2 × 7, 7 × 2, 14 × 1",
+   "answer_full": "1 × 14, 2 × 7, 7 × 2, 14 × 1",
+   "work": "<p class=\"frame\"><span class=\"box\" data-an=\"1\"></span> × <span class=\"box\" data-an=\"14\"></span>&nbsp;&nbsp;&nbsp;<span class=\"box\" data-an=\"2\"></span> × <span class=\"box\" data-an=\"7\"></span></p><p class=\"frame\"><span class=\"box\" data-an=\"7\"></span> × <span class=\"box\" data-an=\"2\"></span>&nbsp;&nbsp;&nbsp;<span class=\"box\" data-an=\"14\"></span> × <span class=\"box\" data-an=\"1\"></span></p>",
    "teacher": {
-    "introduce": "In this problem ab = 24.",
-    "ell": "Read the question aloud.",
-    "tier2": "Read aloud."
+    "introduce": "In this problem ab = 14. We find every pair.",
+    "ell": "Students say: “*ab means a × b*. / I go in order from 1. | 1 × [14], 2 × [7], / 7 × [2], 14 × [1].”",
+    "tier2": "Exit: no change to the task. Read it aloud; answer by pointing or saying."
    }
   }
  ]

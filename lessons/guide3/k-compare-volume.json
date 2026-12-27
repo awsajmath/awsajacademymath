@@ -84,11 +84,11 @@
   },
   {
    "n": 10,
-   "say": "Let's find half full.",
-   "ask": "Which glass is half full?",
+   "say": "Tariq thinks the same height is the same water.",
+   "ask": "Is Tariq right?",
    "look_for": {
-    "right": "B",
-    "mistake": "Circles C (full)."
+    "right": "False. A is wider, so A has more water.",
+    "mistake": "Thinks they have the same water."
    }
   },
   {
@@ -147,11 +147,11 @@
   },
   {
    "n": 17,
-   "say": "Now try this one on your own.",
-   "ask": "Where is the middle of the glass?",
+   "say": "Let's compare 2 pitchers.",
+   "ask": "Does pitcher B have more or less water?",
    "look_for": {
-    "right": "B",
-    "mistake": "Picks the full glass."
+    "right": "less",
+    "mistake": "Circles more: talks about pitcher A, not pitcher B."
    }
   },
   {
@@ -177,17 +177,17 @@
    "say": "Mark your work with a colored pen.",
    "ask": "Which problems did you get right?",
    "look_for": {
-    "right": "1: more · 2: less · 3: B · 4: B · 5: A has the least and C has the most. The water must go up from A to B to C.",
+    "right": "1: more · 2: less · 3: less · 4: B · 5: A has the least and C has the most. The water must go up from A to B to C.",
     "mistake": "Circles less: looks at the empty part of the glass."
    }
   },
   {
    "n": 21,
    "say": "Show me what you learned today.",
-   "ask": "Does glass A have more or less water?",
+   "ask": "Which has more: A or B? Which has less: C or D?",
    "look_for": {
-    "right": "more",
-    "mistake": "Circles less: mixes up more and less."
+    "right": "B has more. C has less.",
+    "mistake": "Circles D: finds more again, not less."
    }
   },
   {
@@ -201,20 +201,20 @@
   },
   {
    "n": 23,
+   "say": "Now try this one on your own.",
+   "ask": "Where is the middle of the glass?",
+   "look_for": {
+    "right": "B",
+    "mistake": "Picks the full glass."
+   }
+  },
+  {
+   "n": 24,
    "say": "Let's draw water in glass B.",
    "ask": "Is B's water higher or lower than A's?",
    "look_for": {
     "right": "any water higher than A's",
     "mistake": "Draws B's water lower than A's."
-   }
-  },
-  {
-   "n": 24,
-   "say": "Let's compare 2 pitchers.",
-   "ask": "Does pitcher B have more or less water?",
-   "look_for": {
-    "right": "less",
-    "mistake": "Circles more: talks about pitcher A, not pitcher B."
    }
   },
   {
@@ -237,11 +237,11 @@
   },
   {
    "n": 27,
-   "say": "Tariq thinks the same height is the same water.",
-   "ask": "Is Tariq right?",
+   "say": "Let's find half full.",
+   "ask": "Which glass is half full?",
    "look_for": {
-    "right": "False. A is wider, so A has more water.",
-    "mistake": "Thinks they have the same water."
+    "right": "B",
+    "mistake": "Circles C (full)."
    }
   }
  ]

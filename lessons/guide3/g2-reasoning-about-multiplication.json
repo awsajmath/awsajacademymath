@@ -175,10 +175,10 @@
   {
    "n": 20,
    "say": "Work alone, then check how you feel.",
-   "ask": "Which sign goes between 4 × 5 and 5 × 4?",
+   "ask": "Which has bigger parts, 30 ÷ 5 or 30 ÷ 3?",
    "look_for": {
-    "right": "=. The factors are the same, swapped (20 = 20)",
-    "mistake": "Writes >: thinks the array with longer rows has more."
+    "right": "= (20 = 20) · < (6 < 10). More parts, so each part is smaller.",
+    "mistake": "Writes 30 ÷ 5 > 30 ÷ 3: thinks 5 parts are bigger than 3 parts."
    }
   },
   {

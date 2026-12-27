@@ -102,11 +102,11 @@
   },
   {
    "n": 12,
-   "say": "Break 1 ten into 10 ones and add them to the 1 one.",
-   "ask": "What is 41 = 3 tens and how many ones?",
+   "say": "Count the tens first.",
+   "ask": "Which digit shows the tens?",
    "look_for": {
-    "right": "1; 11",
-    "mistake": "Writes 1 in the second line: forgets to add the 10 new ones."
+    "right": "74 = 7 tens and 4 ones",
+    "mistake": "Writes 4 tens and 7 ones: mixes up the digits."
    }
   },
   {

@@ -175,9 +175,9 @@
   {
    "n": 20,
    "say": "Do the exit ticket on your own, then check how you feel.",
-   "ask": "What is x?",
+   "ask": "What do the 3 angles add to?",
    "look_for": {
-    "right": "x = 85°",
+    "right": "x = 85° because angles in a triangle add to 180°.",
     "mistake": "Taking only 58 from 180: 122°."
    }
   },

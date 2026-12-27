@@ -76,22 +76,22 @@
   "answer": "45 − 9 = 36."
  },
  "exit-0": {
-  "goal": "We find: the output for input 50 and rule × 2.",
+  "goal": "We find: the output of A and the input of B.",
   "steps": [
-   "The input is 50. It goes into the machine.",
-   "The machine does × 2.",
-   "Work out 50 × 2.",
-   "So 50 × 2 = 100. 100 comes out."
+   "Machine A: 50 goes in. Do the rule: 50 × 2 = 100.",
+   "Machine B: we know the output, 34. Start there and go back.",
+   "The inverse of − 8 is + 8. Work out 34 + 8.",
+   "So the output of A is 100 and the input of B is 42. Check: 42 − 8 = 34."
   ],
-  "why": "The machine does × 2 to every input.",
+  "why": "Forward, we do the rule. Backward, we do the inverse.",
   "say": [
-   "The input is 50.",
-   "The machine does × 2.",
-   "100 comes out."
+   "Forward: do the rule.",
+   "Backward: do the inverse.",
+   "100 and 42."
   ],
-  "answer": "50 × 2 = 100. The output is 100.",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
-  "keep": [{"k": "mach", "in": "50", "ops": ["?"], "out": "?"}, {"k": "mach", "in": "50", "ops": ["× 2"], "out": "?"}, [{"k": "mach", "in": "50", "ops": ["× 2"], "out": "?", "h": 210}, {"k": "bar", "rows": [{"parts": [[50, "50", "b"], [50, "50", "b"]], "top": "?"}]}], [{"k": "mach", "in": "50", "ops": ["× 2"], "out": "100", "h": 210}, {"k": "eq", "rows": ["50 × 2 = 100"]}]]
+  "answer": "A: the output is 100. B: the input is 42.",
+  "keep": [{"k": "mach", "in": "50", "ops": ["× 2"], "out": "100"}, {"k": "mach", "in": "?", "ops": ["− 8"], "out": "34"}, [{"k": "mach", "in": "?", "ops": ["− 8"], "out": "34", "back": ["+ 8"], "h": 230}, {"k": "eq", "rows": ["34 + 8 = ?"], "size": 34}], [{"k": "mach", "in": "50", "ops": ["× 2"], "out": "100", "h": 150}, {"k": "mach", "in": "42", "ops": ["− 8"], "out": "34", "h": 150}, {"k": "gk", "p": [["eq", "output = {b:100}", 30], ["eq", "input = {b:42}", 30]]}]],
+  "pic": {"first": true, "see": []}
  },
  "exit-1": {
   "goal": "We find: the input for rule + 9 and output 45.",
@@ -377,38 +377,26 @@
   }
  },
  "ido-0": {
-  "goal": "We find: the legs for 3, 5 and 10 dogs, and the rule.",
+  "goal": "We find: the legs for 3, 5 and 10 goats, and the rule.",
   "steps": [
-   "Each dog has 4 legs. Legs = groups of 4.",
-   "3 dogs: 3 × 4 = 12.",
-   "5 dogs: 5 × 4 = 20.",
-   "10 dogs: 10 × 4 = 40.",
+   "Each goat has 4 legs. Legs = groups of 4.",
+   "3 goats: 3 × 4 = 12.",
+   "5 goats: 5 × 4 = 20.",
+   "10 goats: 10 × 4 = 40.",
    "So the legs are 12, 20 and 40. The rule is × 4."
   ],
-  "why": "The rule must work for every number of dogs. Each new dog brings 4 more legs.",
+  "why": "The rule must work for every number of goats. Each new goat brings 4 more legs.",
   "say": [
-   "Each dog has 4 legs.",
-   "We multiply the dogs by 4.",
+   "Each goat has 4 legs.",
+   "We multiply the goats by 4.",
    "The rule is times 4."
   ],
   "answer": "The missing numbers are 12, 20 and 40. The rule is × 4.",
-  "pic": {
-   "fp": "19dbtzi",
-   "make": [
-    ["Take 1 dog card. Put 4 cubes on it for the legs.", {"k": "grp", "n": 1, "each": 4, "as": "cube", "names": ["1 dog"]}],
-    ["Take 2 dog cards. Put 4 cubes on each card. Count: 4, 8.", {"k": "grp", "n": 2, "each": 4, "as": "cube", "names": "dog"}],
-    ["Take 3 dog cards. Put 4 cubes on the last card too. How many legs now?", {"k": "grp", "n": 3, "each": 4, "as": "cube", "names": "dog", "done": 2}]
-   ],
-   "see": [
-    ["Look at the table. 1 dog has 4 legs. 2 dogs have 8 legs.", {"k": "own", "marks": [["path", "M114,6 H246 V118 H114 Z", "y"], ["t", 282, 92, "?", "r", 30], ["t", 350, 92, "?", "r", 30], ["t", 418, 92, "?", "r", 30]], "crop": [0, 0, 530, 124]}],
-    ["Go down from dogs to legs. Find × ? that works for 1 and for 2.", {"k": "own", "marks": [["path", "M114,6 H246 V118 H114 Z", "y"], ["arrow", 470, 34, 470, 92, "r"], ["t", 500, 62, "× ?", "r", 24], ["t", 282, 92, "?", "r", 30], ["t", 350, 92, "?", "r", 30], ["t", 418, 92, "?", "r", 30]], "crop": [0, 0, 530, 124]}],
-    ["3 dogs is 3 groups of 4 legs. Count in fours.", [{"k": "own", "h": 150, "marks": [["path", "M250,6 H314 V118 H250 Z", "y"], ["arrow", 470, 34, 470, 92, "r"], ["t", 500, 62, "× ?", "r", 24], ["t", 282, 92, "?", "r", 30], ["t", 350, 92, "?", "r", 30], ["t", 418, 92, "?", "r", 30]], "crop": [0, 0, 530, 124]}, {"k": "bar", "rows": [{"parts": [[4, "4"], [4, "4"], [4, "4"]], "top": "?", "lab": "3 dogs"}]}]],
-    ["Do the same for 5 dogs and 10 dogs.", [{"k": "own", "h": 150, "marks": [["path", "M318,6 H450 V118 H318 Z", "y"], ["arrow", 470, 34, 470, 92, "r"], ["t", 500, 62, "× ?", "r", 24], ["t", 282, 92, "?", "r", 30], ["t", 350, 92, "?", "r", 30], ["t", 418, 92, "?", "r", 30]], "crop": [0, 0, 530, 124]}, {"k": "bar", "rows": [{"lab": "5 dogs", "n": [5, 4, "4"]}, {"lab": "10 dogs", "n": [10, 4, "4"]}]}]],
-    ["So fill the 3 empty boxes. Then write the rule.", {"k": "own", "marks": [["path", "M250,6 H450 V118 H250 Z", "y"], ["arrow", 470, 34, 470, 92, "r"], ["t", 500, 62, "× ?", "r", 24], ["t", 282, 92, "?", "r", 30], ["t", 350, 92, "?", "r", 30], ["t", 418, 92, "?", "r", 30]], "crop": [0, 0, 530, 124]}]
-   ]
-  },
-  "fill": ["4", "12", "20", "40"],
-  "mid": {"4": [null, "40", "40", "40"]}
+  "boxes": [
+   "×"
+  ],
+  "keep": [{"k": "own", "marks": [["path", "M114,6 H246 V118 H114 Z", "y"], ["t", 282, 92, "?", "r", 30], ["t", 350, 92, "?", "r", 30], ["t", 418, 92, "?", "r", 30]]}, [{"k": "own", "marks": [["t", 282, 92, "12", "r", 30], ["t", 350, 92, "?", "r", 30], ["t", 418, 92, "?", "r", 30]], "h": 150}, {"k": "bar", "rows": [{"lab": "3 goats", "n": [3, 4, "4"], "top": "12"}]}], [{"k": "own", "marks": [["t", 282, 92, "12", "r", 30], ["t", 350, 92, "20", "r", 30], ["t", 418, 92, "?", "r", 30]], "h": 150}, {"k": "bar", "rows": [{"lab": "5 goats", "n": [5, 4, "4"], "top": "20"}]}], [{"k": "own", "marks": [["t", 282, 92, "12", "r", 30], ["t", 350, 92, "20", "r", 30], ["t", 418, 92, "40", "r", 30]], "h": 150}, {"k": "bar", "rows": [{"lab": "10 goats", "n": [10, 4, "4"], "top": "40"}]}], [{"k": "own", "marks": [["t", 282, 92, "12", "r", 30], ["t", 350, 92, "20", "r", 30], ["t", 418, 92, "40", "r", 30]], "h": 150}, {"k": "gk", "p": [["eq", "The rule is {b:×} 4", 38]]}]],
+  "pic": {"first": true, "see": []}
  },
  "wedo-3": {
   "asks": {"n": 4, "2": "How many jumps of 5 make 15?"},

@@ -173,43 +173,47 @@
   "answer": "QR 57; QR 76"
  },
  "wedo-3": {
-  "goal": "We find: QR 64 − QR 28 = ?",
+  "goal": "We find: QR 40 + QR 25, then take away QR 30.",
   "steps": [
-   "Write 64 above 28. Line up the ones.",
-   "Ones: 4 − 8? Not enough. Exchange 1 ten for 10 ones.",
-   "Ones: 14 − 8 = 6.",
-   "Tens: 5 − 2 = 3.",
-   "So QR 64 − QR 28 = QR 36. Joud has QR 36 left."
+   "Draw a bar. The parts are QR 40 and QR 25.",
+   "Add: QR 40 + QR 25 = QR 65. That is all the money.",
+   "Joud spends QR 30. Take away QR 30 from QR 65.",
+   "So QR 65 − QR 30 = QR 35. Joud has QR 35 now."
   ],
-  "why": "There were not enough ones. 1 ten is 10 ones, and the exchange gives more ones.",
+  "why": "First we add the money Joud has. Then we take away the money spent.",
   "say": [
-   "4 take 8: not enough.",
-   "Exchange 1 ten for 10 ones.",
-   "QR 36 is left."
+   "Add first: QR 65.",
+   "Take away QR 30.",
+   "Joud has QR 35."
   ],
-  "answer": "QR 36",
-  "keep": [{"k": "col", "op": "−", "rows": ["64", "28"], "ans": "??", "heads": true}, {"k": "col", "op": "−", "rows": ["64", "28"], "ans": "??", "heads": true, "hi": [0, 1], "ex": {"0": "14", "1": "5"}}, {"k": "col", "op": "−", "rows": ["64", "28"], "ans": "?6", "heads": true, "hi": [0], "ex": {"0": "14", "1": "5"}}, {"k": "col", "op": "−", "rows": ["64", "28"], "ans": "?6", "heads": true, "hi": [1], "ex": {"0": "14", "1": "5"}}, {"k": "col", "op": "−", "rows": ["64", "28"], "ans": "36", "heads": true, "ex": {"0": "14", "1": "5"}}],
-  "seePics": [-1, {"k": "col", "op": "−", "rows": ["64", "28"], "ans": "??", "heads": true, "hi": [0], "ex": {"0": "14", "1": "5"}}, {"k": "col", "op": "−", "rows": ["64", "28"], "ans": "?6", "heads": true, "hi": [1], "ex": {"0": "14", "1": "5"}}],
-  "makePics": [{"k": "gk", "p": [["mon", ["n10", "n10", "n10", "n10", "n10", "n10", "n1", "n1", "n1", "n1"], {}]]}, {"k": "gk", "p": [["mon", ["n10", "n10", "n10", "n10", "n10", "n10", "n1", "n1", "n1", "n1"], {}]]}, {"k": "gk", "p": [["mon", ["n10", "n10", "n10", "n10", "n10", "n1", "n1", "n1", "n1", "n1", "n1", "n1", "n1", "n1", "n1", "n1", "n1", "n1", "n1"], {}]]}, {"k": "gk", "p": [["mon", ["n10", "n10", "n10", "n10", "n10", "n1", "n1", "n1", "n1", "n1", "n1", "n1", "n1", "n1", "n1", "n1", "n1", "n1", "n1"], {"x": [11, 12, 13, 14, 15, 16, 17, 18]}]]}, {"k": "gk", "p": [["mon", ["n10", "n10", "n10", "n10", "n10", "n1", "n1", "n1", "n1", "n1", "n1"], {"x": [3, 4]}]]}, {"k": "gk", "p": [["mon", ["n10", "n10", "n10", "n1", "n1", "n1", "n1", "n1", "n1"], {}]]}]
+  "answer": "QR 65; QR 35",
+  "keep": [{"k": "bar", "rows": [{"lab": "", "parts": [[40, "QR 40", "r"], [25, "QR 25", "b"]], "top": "?"}]}, [{"k": "bar", "rows": [{"lab": "", "parts": [[40, "QR 40", "r"], [25, "QR 25", "b"]], "top": "QR 65"}]}, {"k": "gk", "p": [["eq", "40 + 25 = {b:65}", 38]]}], [{"k": "bar", "rows": [{"lab": "", "parts": [[40, "QR 40", "r"], [25, "QR 25", "b"]], "top": "QR 65"}, {"lab": "", "parts": [[30, "spends QR 30", "y"], [35, "?", "d"]]}]}, {"k": "gk", "p": [["eq", "65 − 30 = ?", 38]]}], [{"k": "bar", "rows": [{"lab": "", "parts": [[40, "QR 40", "r"], [25, "QR 25", "b"]], "top": "QR 65"}, {"lab": "", "parts": [[30, "spends QR 30", "y"], [35, "QR 35", "g"]]}]}, {"k": "gk", "p": [["eq", "65 − 30 = {b:35}", 38]]}]],
+  "pic": {"first": true, "see": []},
+  "boxes": [
+   "65",
+   "65",
+   "35"
+  ]
  },
  "youdo-1": {
-  "boxes": ["25", "25", "15"],
-  "goal": "We find: QR 20 + QR 5, then take away QR 10.",
+  "goal": "We find: the missing part of QR 50.",
   "steps": [
-   "Draw a bar model. The parts are QR 20 and QR 5.",
-   "Add: QR 20 + QR 5 = QR 25. That is all the money.",
-   "Sara spends QR 10. Take away QR 10 from QR 25.",
-   "So QR 25 − QR 10 = QR 15. Sara has QR 15 now."
+   "20 + 20 = 40.",
+   "The whole is QR 50. Take away the 2 parts we know.",
+   "So 50 − 40 = 10. The missing part is QR 10."
   ],
-  "why": "First we add the money Sara has. Then we take away the money spent.",
+  "why": "All the parts together make the whole.",
   "say": [
-   "Add first: QR 25.",
-   "Take away QR 10.",
-   "Sara has QR 15."
+   "20 and 20 make 40.",
+   "40 and 10 make 50.",
+   "The missing part is QR 10."
   ],
-  "answer": "QR 25; QR 15",
-  "keep": [{"k": "bar", "rows": [{"parts": [[2000, "QR 20", "r"], [500, "QR 5", "b"]]}]}, 1, 2, {"k": "bar", "rows": [{"parts": [[2000, "QR 20", "r"], [500, "QR 5", "b"]], "top": "QR 25"}, {"parts": [[1000, "QR 10", "g", "x"], [1500, "QR 15", "y"]]}]}],
-  "seePics": [-1, {"k": "bar", "rows": [{"parts": [[2000, "QR 20", "r"], [500, "QR 5", "b"]], "top": "?"}]}, {"k": "bar", "rows": [{"parts": [[2000, "QR 20", "r"], [500, "QR 5", "b"]], "top": "QR 25"}, {"parts": [[1000, "QR 10", "g", "x"], [1500, "?", "y", "d"]]}]}]
+  "answer": "The missing part is QR 10.",
+  "pic": {"fp": "aw3xkc", "make": [["Put out 2 notes of QR 10 for each QR 20.", {"k": "gk", "p": [["row", ["mon", ["n10", "n10"], {"lab": "QR 20"}], ["mon", ["n10", "n10"], {"lab": "QR 20"}], {"gap": 40}]]}], ["Put them together. 20 + 20 = ?", {"k": "gk", "p": [["mon", ["n10", "n10", "n10", "n10"], {"lab": "QR ?"}]]}], ["20 + 20 = 40. We have QR 40.", {"k": "gk", "p": [["mon", ["n10", "n10", "n10", "n10"], {"lab": "QR 40"}]]}], ["We need QR 50. What is missing?", {"k": "gk", "p": [["mon", ["n10", "n10", "n10", "n10"], {"q": 1, "lab": "QR 50"}]]}]], "see": [["Look at the bar. The whole is QR 50.", {"k": "own", "marks": [["ring", 8, 8, 356, 56]]}], ["Point to the 2 parts we know. 20 + 20 = ?", {"k": "own", "marks": [["path", "M8 68H292V124H8Z", "o"], ["t", 150, 146, "?", "b", 24]], "crop": [0, 0, 372, 166]}], ["20 + 20 = 40.", {"k": "own", "marks": [["path", "M8 68H292V124H8Z", "o"], ["t", 150, 146, "QR 40", "b", 24]], "crop": [0, 0, 372, 166]}], ["Put QR 40 on the line. Look at 50, the whole.", [{"k": "own", "h": 150}, {"k": "line", "lo": 0, "hi": 50, "step": 10, "jumps": [[0, 40, "QR 40"]], "ring": [50]}]], ["So count on from 40 to 50. Write the missing part.", [{"k": "own", "marks": [["ring", 296, 68, 68, 56]], "h": 150}, {"k": "line", "lo": 0, "hi": 50, "step": 10, "jumps": [[0, 40, "QR 40"], [40, 50, "?"]]}]]]},
+  "fill": [
+   "10",
+   "10"
+  ]
  },
  "youdo-2": {
   "goal": "We find: QR 6 + QR 3, then the change from QR 10.",
@@ -231,20 +235,24 @@
   "makePics": [-1, -1, -1, {"k": "open", "stops": ["QR 9", "QR 10"], "jumps": []}, {"k": "gk", "p": [["mon", ["n1"], {}], ["t", "QR 9 → QR 10", "b", 30]]}, {"k": "gk", "p": [["mon", ["n1"], {}], ["t", "?", "r", 40]]}]
  },
  "youdo-3": {
-  "goal": "We find: QR 47 + QR 26 = ?",
+  "goal": "We find: 25 dh + 30 dh, then what is left of 80 dh.",
   "steps": [
-   "Write 47 above 26. Line up the ones.",
-   "Ones: 7 + 6 = 13. Write 3. Exchange 10 ones for 1 ten.",
-   "Tens: 4 + 2 + 1 = 7.",
-   "So QR 47 + QR 26 = QR 73. The total is QR 73."
+   "Draw a bar model. The whole is 80 dh.",
+   "Add the money spent: 25 dh + 30 dh = 55 dh.",
+   "Jump from 55 dh to 60 dh: 5 dh.",
+   "Jump from 60 dh to 80 dh: 20 dh.",
+   "So 5 dh + 20 dh = 25 dh. Circle b) 25 dh."
   ],
-  "why": "10 ones make 1 ten. The new ten goes in the tens column.",
+  "why": "First we find the money spent. Then we count up to the money at the start.",
   "say": [
-   "Start with the ones.",
-   "10 ones make 1 ten.",
-   "The total is QR 73."
+   "Add the prices first.",
+   "Count up to 80 dh.",
+   "Circle 25 dh."
   ],
-  "answer": "QR 73"
+  "answer": "b) 25 dh",
+  "keep": [0, {"k": "bar", "rows": [{"parts": [[25, "25 dh", "r"], [30, "30 dh", "b"], [25, "?", "y", "d"]], "top": "80 dh", "under": [[0, 1, "?"]]}]}, {"k": "open", "stops": ["55 dh", "60 dh", "80 dh"], "jumps": [[0, 1, "5 dh"]]}, {"k": "open", "stops": ["55 dh", "60 dh", "80 dh"], "jumps": [[0, 1, "5 dh"], [1, 2, "20 dh"]]}, {"k": "cards", "items": ["a) 55 dh", "b) 25 dh", "c) 35 dh", "d) 135 dh"], "now": [1]}],
+  "seePics": [-1, {"k": "bar", "rows": [{"parts": [[25, "25 dh", "r"], [30, "30 dh", "b"], [25, "?", "y", "d"]], "top": "80 dh", "under": [[0, 1, "?"]]}]}, -1, {"k": "cards", "items": ["a) 55 dh", "b) 25 dh", "c) 35 dh", "d) 135 dh"]}],
+  "makePics": [-1, -1, -1, {"k": "open", "stops": ["55 dh", "80 dh"], "jumps": []}, {"k": "gk", "p": [["mon", ["c1", "c1", "c1", "c1", "c1"], {}], ["t", "55 dh → 60 dh", "b", 30]]}, {"k": "gk", "p": [["mon", ["c1", "c1", "c1", "c1", "c1", "c10", "c10"], {}], ["t", "55 dh → 80 dh", "b", 30]]}, {"k": "gk", "p": [["mon", ["c1", "c1", "c1", "c1", "c1", "c10", "c10"], {}], ["t", "?", "r", 40]]}]
  },
  "youdo-5": {
   "goal": "We find: how much money is left in the box.",
@@ -282,24 +290,20 @@
   "makePics": [-1, -1, {"k": "open", "stops": ["QR 12", "QR 20"], "jumps": []}, {"k": "gk", "p": [["mon", ["n1", "n1", "n1", "n1", "n1", "n1", "n1", "n1"], {}], ["t", "QR 12 → QR 20", "b", 30]]}, {"k": "gk", "p": [["mon", ["n1", "n1", "n1", "n1", "n1", "n1", "n1", "n1"], {}], ["t", "?", "r", 40]]}]
  },
  "youdo-4": {
-  "goal": "We find: 25 dh + 30 dh, then what is left of 80 dh.",
+  "goal": "We find: QR 47 + QR 26 = ?",
   "steps": [
-   "Draw a bar model. The whole is 80 dh.",
-   "Add the money spent: 25 dh + 30 dh = 55 dh.",
-   "Jump from 55 dh to 60 dh: 5 dh.",
-   "Jump from 60 dh to 80 dh: 20 dh.",
-   "So 5 dh + 20 dh = 25 dh. Circle b) 25 dh."
+   "Write 47 above 26. Line up the ones.",
+   "Ones: 7 + 6 = 13. Write 3. Exchange 10 ones for 1 ten.",
+   "Tens: 4 + 2 + 1 = 7.",
+   "So QR 47 + QR 26 = QR 73. The total is QR 73."
   ],
-  "why": "First we find the money spent. Then we count up to the money at the start.",
+  "why": "10 ones make 1 ten. The new ten goes in the tens column.",
   "say": [
-   "Add the prices first.",
-   "Count up to 80 dh.",
-   "Circle 25 dh."
+   "Start with the ones.",
+   "10 ones make 1 ten.",
+   "The total is QR 73."
   ],
-  "answer": "b) 25 dh",
-  "keep": [0, {"k": "bar", "rows": [{"parts": [[25, "25 dh", "r"], [30, "30 dh", "b"], [25, "?", "y", "d"]], "top": "80 dh", "under": [[0, 1, "?"]]}]}, {"k": "open", "stops": ["55 dh", "60 dh", "80 dh"], "jumps": [[0, 1, "5 dh"]]}, {"k": "open", "stops": ["55 dh", "60 dh", "80 dh"], "jumps": [[0, 1, "5 dh"], [1, 2, "20 dh"]]}, {"k": "cards", "items": ["a) 55 dh", "b) 25 dh", "c) 35 dh", "d) 135 dh"], "now": [1]}],
-  "seePics": [-1, {"k": "bar", "rows": [{"parts": [[25, "25 dh", "r"], [30, "30 dh", "b"], [25, "?", "y", "d"]], "top": "80 dh", "under": [[0, 1, "?"]]}]}, -1, {"k": "cards", "items": ["a) 55 dh", "b) 25 dh", "c) 35 dh", "d) 135 dh"]}],
-  "makePics": [-1, -1, -1, {"k": "open", "stops": ["55 dh", "80 dh"], "jumps": []}, {"k": "gk", "p": [["mon", ["c1", "c1", "c1", "c1", "c1"], {}], ["t", "55 dh → 60 dh", "b", 30]]}, {"k": "gk", "p": [["mon", ["c1", "c1", "c1", "c1", "c1", "c10", "c10"], {}], ["t", "55 dh → 80 dh", "b", 30]]}, {"k": "gk", "p": [["mon", ["c1", "c1", "c1", "c1", "c1", "c10", "c10"], {}], ["t", "?", "r", 40]]}]
+  "answer": "QR 73"
  },
  "warm-2": {
   "asks": {"n": 3, "1": "How many jumps are there from 13 to 20?"},
@@ -415,36 +419,27 @@
   "fill": ["25 dh"]
  },
  "youdo-0": {
-  "goal": "We find: the missing part of QR 50.",
+  "boxes": [
+   "25",
+   "25",
+   "15"
+  ],
+  "goal": "We find: QR 20 + QR 5, then take away QR 10.",
   "steps": [
-   "20 + 20 = 40.",
-   "The whole is QR 50. Take away the 2 parts we know.",
-   "So 50 − 40 = 10. The missing part is QR 10."
+   "Draw a bar model. The parts are QR 20 and QR 5.",
+   "Add: QR 20 + QR 5 = QR 25. That is all the money.",
+   "Sara spends QR 10. Take away QR 10 from QR 25.",
+   "So QR 25 − QR 10 = QR 15. Sara has QR 15 now."
   ],
-  "why": "All the parts together make the whole.",
+  "why": "First we add the money Sara has. Then we take away the money spent.",
   "say": [
-   "20 and 20 make 40.",
-   "40 and 10 make 50.",
-   "The missing part is QR 10."
+   "Add first: QR 25.",
+   "Take away QR 10.",
+   "Sara has QR 15."
   ],
-  "answer": "The missing part is QR 10.",
-  "pic": {
-   "fp": "aw3xkc",
-   "make": [
-    ["Put out 2 notes of QR 10 for each QR 20.", {"k": "gk", "p": [["row", ["mon", ["n10", "n10"], {"lab": "QR 20"}], ["mon", ["n10", "n10"], {"lab": "QR 20"}], {"gap": 40}]]}],
-    ["Put them together. 20 + 20 = ?", {"k": "gk", "p": [["mon", ["n10", "n10", "n10", "n10"], {"lab": "QR ?"}]]}],
-    ["20 + 20 = 40. We have QR 40.", {"k": "gk", "p": [["mon", ["n10", "n10", "n10", "n10"], {"lab": "QR 40"}]]}],
-    ["We need QR 50. What is missing?", {"k": "gk", "p": [["mon", ["n10", "n10", "n10", "n10"], {"q": 1, "lab": "QR 50"}]]}]
-   ],
-   "see": [
-    ["Look at the bar. The whole is QR 50.", {"k": "own", "marks": [["ring", 8, 8, 356, 56]]}],
-    ["Point to the 2 parts we know. 20 + 20 = ?", {"k": "own", "marks": [["path", "M8 68H292V124H8Z", "o"], ["t", 150, 146, "?", "b", 24]], "crop": [0, 0, 372, 166]}],
-    ["20 + 20 = 40.", {"k": "own", "marks": [["path", "M8 68H292V124H8Z", "o"], ["t", 150, 146, "QR 40", "b", 24]], "crop": [0, 0, 372, 166]}],
-    ["Put QR 40 on the line. Look at 50, the whole.", [{"k": "own", "h": 150}, {"k": "line", "lo": 0, "hi": 50, "step": 10, "jumps": [[0, 40, "QR 40"]], "ring": [50]}]],
-    ["So count on from 40 to 50. Write the missing part.", [{"k": "own", "marks": [["ring", 296, 68, 68, 56]], "h": 150}, {"k": "line", "lo": 0, "hi": 50, "step": 10, "jumps": [[0, 40, "QR 40"], [40, 50, "?"]]}]]
-   ]
-  },
-  "fill": ["10", "10"]
+  "answer": "QR 25; QR 15",
+  "keep": [{"k": "bar", "rows": [{"parts": [[2000, "QR 20", "r"], [500, "QR 5", "b"]]}]}, 1, 2, {"k": "bar", "rows": [{"parts": [[2000, "QR 20", "r"], [500, "QR 5", "b"]], "top": "QR 25"}, {"parts": [[1000, "QR 10", "g", "x"], [1500, "QR 15", "y"]]}]}],
+  "seePics": [-1, {"k": "bar", "rows": [{"parts": [[2000, "QR 20", "r"], [500, "QR 5", "b"]], "top": "?"}]}, {"k": "bar", "rows": [{"parts": [[2000, "QR 20", "r"], [500, "QR 5", "b"]], "top": "QR 25"}, {"parts": [[1000, "QR 10", "g", "x"], [1500, "?", "y", "d"]]}]}]
  },
  "youdo-8": {
   "goal": "We find: QR 73 − QR 46 = ?",

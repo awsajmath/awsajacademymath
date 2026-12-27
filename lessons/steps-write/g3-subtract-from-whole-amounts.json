@@ -428,39 +428,23 @@
   }
  },
  "wedo-3": {
-  "goal": "We find: the missing fraction in 2 − ? = 1 5/8.",
+  "goal": "We find: 5 − 3/4.",
   "steps": [
-   "Start at 2. Each jump back is 1/8.",
-   "Count the jumps back to 1 5/8.",
-   "So it is 3 jumps. 2 − 3/8 = 1 5/8. The missing fraction is 3/8."
+   "Draw 5 bars for 5 wholes. Split each bar into 4 equal parts: 20 fourths.",
+   "Each whole is 4/4. Cross out 3/4, from the end.",
+   "Count the full bars that are not crossed out: 4.",
+   "Count the other parts that are not crossed out: 1 fourth.",
+   "So 5 − 3/4 = 4 1/4."
   ],
-  "why": "The missing fraction is how far it is from 2 back to 1 5/8.",
+  "why": "1 whole is 4 fourths. We can take fourths away from it.",
   "say": [
-   "I start at 2.",
-   "I count back in eighths.",
-   "3 jumps is 3 eighths."
+   "1 whole is 4 fourths.",
+   "Cross out 3 fourths.",
+   "Count what is left."
   ],
-  "answer": "The missing fraction is 3/8.",
-  "pic": {
-   "fp": "1tjkgmo",
-   "make": [
-    ["Take 2 whole strips. You want 1 5/8 left.", {"k": "frac", "items": [[2, 1, "2"]]}],
-    ["Cut the last strip into 8 equal parts. Each part is 1/8.", {"k": "frac", "items": [[1, 1, "1"], [8, 8, "8/8", "g"]]}],
-    ["Keep 5 of these parts. Take the other parts away. How many do you take?", {"k": "frac", "items": [[1, 1, "1"], [8, 8, "8/8", "g"], [5, 8, "keep", "y"]]}]
-   ],
-   "see": [
-    ["Look at the number line. The blue dot is the start: 2. The arrow ends at 1 5/8.", {"k": "own"}],
-    ["Look at the small spaces from 1 to 2. How many equal spaces are there?", {"k": "own", "marks": [["line", 30, 40, 470, 40, "p"], ["t", 250, 24, "? spaces", "p", 26]], "crop": [8, 14, 484, 154]}],
-    ["There are 8 equal spaces. How long is 1 space?", {"k": "own", "marks": [["line", 30, 40, 470, 40, "p"], ["t", 250, 24, "8 spaces", "p", 26]], "crop": [8, 14, 484, 154]}],
-    ["1 space is 1/8. Look at the first jump back from 2.", {"k": "own", "marks": [["t", 442, 46, "1/8", "r", 26]], "crop": [8, 14, 484, 154]}],
-    ["So count all the jumps from 2 back to 1 5/8. Write the missing fraction.", {"k": "own", "marks": [["t", 442, 46, "1/8", "r", 26], ["t", 387, 46, "?", "r", 20], ["t", 332, 46, "?", "r", 20]], "crop": [8, 14, 484, 154]}]
-   ],
-   "write": [
-    {"k": "own", "marks": [["t", 442, 46, "1/8", "r", 26]], "crop": [8, 14, 484, 154]},
-    {"k": "own", "marks": [["t", 442, 46, "1/8", "r", 26], ["t", 387, 46, "?", "r", 20], ["t", 332, 46, "?", "r", 20]], "crop": [8, 14, 484, 154]},
-    [{"k": "own", "marks": [["t", 640.7, 60.4, "3", "b", 27], ["t", 640.7, 106, "8", "b", 27]], "h": 90, "crop": [526, 30, 278, 112]}, {"k": "own", "marks": [["t", 442, 46, "1/8", "r", 26], ["t", 387, 46, "1/8", "r", 26], ["t", 332, 46, "1/8", "r", 26]], "crop": [8, 14, 484, 154], "h": 190}]
-   ]
-  }
+  "answer": "5 − 3/4 = 4 1/4.",
+  "pic": {"first": true, "see": []},
+  "keep": [[{"k": "bar", "rows": [{"parts": [[1, "4/4", "b"], [1, "4/4", "b"], [1, "4/4", "b"], [1, "4/4", "b"], [1, "4/4", "b"]], "top": "5 wholes"}]}, {"k": "eq", "rows": ["5 = 20/4"]}], {"k": "bar", "rows": [{"parts": [[1, "4/4", "b"], [1, "4/4", "b"], [1, "4/4", "b"], [1, "4/4", "b"], [0.25, "1/4", "g"], [0.25, "1/4", "g", "x"], [0.25, "1/4", "g", "x"], [0.25, "1/4", "g", "x"]], "top": "5 wholes"}]}, {"k": "bar", "rows": [{"parts": [[1, "4/4", "b"], [1, "4/4", "b"], [1, "4/4", "b"], [1, "4/4", "b"], [0.25, "1/4", "g"], [0.25, "1/4", "g", "x"], [0.25, "1/4", "g", "x"], [0.25, "1/4", "g", "x"]], "under": [[0, 3, "4 wholes"]]}]}, {"k": "bar", "rows": [{"parts": [[1, "4/4", "b"], [1, "4/4", "b"], [1, "4/4", "b"], [1, "4/4", "b"], [0.25, "1/4", "g"], [0.25, "1/4", "g", "x"], [0.25, "1/4", "g", "x"], [0.25, "1/4", "g", "x"]], "under": [[0, 3, "4 wholes"], [4, 4, "1/4"]]}]}, [{"k": "bar", "rows": [{"parts": [[1, "4/4", "b"], [1, "4/4", "b"], [1, "4/4", "b"], [1, "4/4", "b"], [0.25, "1/4", "g"], [0.25, "1/4", "g", "x"], [0.25, "1/4", "g", "x"], [0.25, "1/4", "g", "x"]], "under": [[0, 3, "4 wholes"], [4, 4, "1/4"]]}]}, {"k": "eq", "rows": ["5 − 3/4 = 4 1/4"]}]]
  },
  "youdo-6": {
   "goal": "We find: 2 ways that work.",

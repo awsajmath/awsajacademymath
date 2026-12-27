@@ -28,6 +28,7 @@
   "8d4bc042f7": "The big radius / is the small radius / *plus* the gap. | 5 + 2 = [7] cm. / 2 × [7] = [14] cm.",
   "feb01efef8": "A *radius* starts at the center / and ends at the edge. | B does not. / I circle [A] and [C].",
   "d762488711": "The *diameter* is 2 times the radius. | radius [7] cm, diameter [14] cm",
-  "53244134bf": "The line is 1 *diameter* / and then 1 more diameter. | diameters: [8] cm and [12] cm radii: / [4] cm and [6] cm"
+  "53244134bf": "The line is 1 *diameter* / and then 1 more diameter. | diameters: [8] cm and [12] cm radii: / [4] cm and [6] cm",
+  "541a0a1416": "Line A is a [radius]. / Line B is a *diameter*. | 2 × 9 = [18]. / Line B is [18] cm."
  }
 }

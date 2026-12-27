@@ -29,6 +29,9 @@
   "deb48aecaf": "The full frame is *10*. / I count on: 11 to 16. | 10 and 6 more / is [16].",
   "9846c3704e": "The full frame is *10*. / I count on. | [11], [12], [13]. | 10 and 3 more / is [13].",
   "61bf05a142": "Fill 1 ten frame. / Start to *count* at 10. | 10 and [3] more is [13].",
-  "c98a8f114e": "Put 15 in any box. / Then fill the track. | [17], [16], [15], [14]"
+  "c98a8f114e": "Put 15 in any box. / Then fill the track. | [17], [16], [15], [14]",
+  "e6790ef467": "I *count on*. / Each box is 1 more. | 14, 15, [16], [17], 18.",
+  "242c15a30a": "I *count on*. / Each box is 1 more. | 12, 13, [14], [15], 16.",
+  "d58e7f3a2c": "The full frame is *10*. / I count on to [17]. | *Next* comes [18], / then [19]."
  }
 }
