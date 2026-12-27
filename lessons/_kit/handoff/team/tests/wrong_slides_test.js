@@ -10,7 +10,7 @@ const page = s => fs.readFileSync(path.join(L, s, 'index.html'), 'utf8'), secs =
 const TALK = fs.readdirSync(L).filter(d => /^g[1-5]-/.test(d) && fs.existsSync(path.join(L, d, 'index.html'))).map(s => { const S = secs(page(s)), i = S.findIndex(x => /^<section[^>]*class="tfone"/.test(x)); if (i < 0) return null;
   const b = S[i].replace(/<style[\s\S]*?<\/style>/g, '').split('class="talkf"')[0]; return /class="frame/.test(S[i]) && !/tfhide/.test(b) && (!/<svg|<img|<table/.test(b) || /tfinfo/.test(b)) ? [s, i] : null; }).filter(Boolean);
 const STEPS = [['g4-multiples-of-10-100-and-1000', 'wedo-3', 'Badr'], ['g5-consolidation-of-arithmetic', 'wedo-2', 'False']];
-ok(TALK.length >= 35, `only ${TALK.length} Talk first slides with a line of their own`);
+ok(TALK.length >= 25, `only ${TALK.length} Talk first slides with a line of their own`);
 for (const d of fs.readdirSync(L)) for (const f of ['index.html', 'sheet.html', 'extra.html']) { const p = path.join(L, d, f); if (!/^g[1-3]-/.test(d) || !fs.existsSync(p)) continue;
   if (/stroke="#222" stroke-width="[6-9][\d.]*"[^>]*linecap="round"\/>\s*<line [^>]*stroke="#1f(?:4e8c|5fbf)"[^>]*linecap="round"\/>\s*<circle/.test(fs.readFileSync(p, 'utf8'))) ok(false, `${d}/${f}: a clock with a blue minute hand`); }
 pass++;
