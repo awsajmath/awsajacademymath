@@ -1681,6 +1681,9 @@
     const main = flat(noParen(a)), sq = s => String(s).replace(/\s+/g, '').toLowerCase();
     const pills = [...p.querySelectorAll('.sch, .spick')].filter(x => !x.closest('.wansv'));
     if (pills.length) { const right = rightPills(pills, a); right.forEach(c => c.classList.add('mg-pick')); return right.length > 0; }
+    // new numbers in the box (newnums.js): each space holds its own answer
+    const own = p.classList.contains('nn-on') ? [...p.querySelectorAll('.sbox, svg [data-cell="1"]')] : [];
+    if (own.length && own.every(b => b.hasAttribute('data-an'))) { own.forEach(b => { if (!b.hasAttribute('data-mg-on')) showSlot(b, b.getAttribute('data-an'), true); b.setAttribute('data-mg-rev', '1'); }); return true; }
     if (wholeFrac(slotsIn(p), main)) return true;
     const R = solve(p, a, false), all = [...R.boxes, ...R.cells]; if (!all.length) return false;
     let v = all.map(s => R.vals.get(s) || ''), unit = false;

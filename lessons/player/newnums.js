@@ -576,6 +576,7 @@
     const toc = [].concat(...(((window.AwsajNav || {}).toc) || []).map(x => x.items || [])).filter(x => x.key === m.q); toc.forEach(x => put(X, () => x.text, v => { x.text = v; }, plainText(p)));
     const it = window.AwsajSteps && AwsajSteps._item && AwsajSteps._item(m.q); if (it && it.ans) put(X, () => it.ans, v => { it.ans = v; }, ans.join('; '));
     const w4 = m.slide.el.matches('.wcell') && Array.isArray(L.warm4) && L.warm4[cellAt(m, i)]; if (w4) put(X, () => w4.a, v => { w4.a = v; }, ans.join('; '));     // Show answer reads it (magic.js)
+    const wl = m.slide.el.querySelector('.wansv'); if (wl) put(X, () => wl.innerHTML, v => { wl.innerHTML = v; }, p.answerHTML || ans.join('; '));     // the answer beside a box with no space to write in (warmans.js)
     // Talk first asks about the lesson's own numbers
     const tf = sec.querySelector(':scope > .talkf'); if (tf && m.slide.kind === 'slide') { put(X, () => sec.classList.contains('tfone'), v => { sec.classList.toggle('tfone', v); }, false); put(X, () => tf.style.display, v => { tf.style.display = v; }, 'none'); }
     // the sentence start of an "explain" problem gives the lesson's own reason (whystart.js)

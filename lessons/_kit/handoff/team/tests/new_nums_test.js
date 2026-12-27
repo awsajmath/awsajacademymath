@@ -33,15 +33,18 @@ const READ = q => {
   const m = AwsajRegen.list.find(m => m.q === q), el = m.slide.el, hid = [...el.querySelectorAll('.kd')].map(k => getComputedStyle(k).visibility === 'hidden' || getComputedStyle(k).opacity === '0'), c = el.cloneNode(true);
   c.querySelectorAll('.kd').forEach((k, i) => { if (hid[i]) k.textContent = ''; });      // an answer digit that does not show yet
   c.querySelectorAll('svg, .pm, .nnb, .answer, .talkf, .badge, .bar, .goal, style, script, .wtag, .wansv').forEach(e => e.remove());
+  c.querySelectorAll('.jp.ans, .gdp').forEach(e => { e.textContent = '.'; });
   c.querySelectorAll('.sfrac').forEach(f => { const n = f.querySelector('.fn'), d = f.querySelector('.fd'); if (n && d) f.textContent = ' ' + n.textContent.trim() + '/' + d.textContent.trim() + ' '; });
   let t = '', miss = false;
   const walk = (n, live) => { for (const x of n.childNodes) { if (x.nodeType === 3) t += x.nodeValue; else if (x.nodeType === 1) { if (x.matches('.sch, .spick')) { t += ' ; '; walk(x); t += ' ; '; } else if (x.matches('.jbox, .sbox')) { t += ' ' + (x.textContent.trim() || '□') + ' '; if (/^\s*([×÷]|=\s*\d)/.test((x.nextSibling || {}).textContent || '')) miss = true; else if (/^\s*=/.test((x.nextSibling || {}).textContent || '')) miss = true; } else { walk(x); if (/^(DIV|BR|P|LI|TR)$/.test(x.tagName)) t += ' ; '; } } } };
   walk(c); return { t: t.replace(/\u00a0/g, ' ').replace(/\s+/g, ' ').trim(), miss };
 };
 // its pictures (a problem can change only there)
-const PIC = q => { const c = AwsajRegen.list.find(m => m.q === q).slide.el.cloneNode(true); c.querySelectorAll('.pm, .nnb, [data-mg], .mg-ring').forEach(e => e.remove()); return [...c.querySelectorAll('svg')].map(s => s.innerHTML).join('|'); };
+const PIC = q => { const c = AwsajRegen.list.find(m => m.q === q).slide.el.cloneNode(true); c.querySelectorAll('.pm, .nnb, [data-mg], .mg-ring').forEach(e => e.remove()); return [...c.querySelectorAll('svg')].map(s => s.innerHTML.replace(/ class=""/g, '')).join('|'); };
 // what the Show me window says on this step, its picture's words too
 const STEP = () => { const x = document.querySelector('.ps-layer'); return x ? [...x.querySelectorAll('.ps-scroll, .ps-q, .ps-parts, .ps-big')].map(e => e.innerText + ' ' + [...e.querySelectorAll('svg text')].map(t => t.textContent).join(' ')).join(' ').replace(/\s+/g, ' ') + ' ' + (/Step \d+ of \d+/.exec(x.innerText) || [''])[0] : ''; };
+// the teacher's own Show answer button (a warm-up shows its answers another way than AwsajMagic.ans)
+const ANSWER = () => { const b = [...document.querySelectorAll('button')].filter(b => /^(Show|Hide) answer$/.test(b.textContent.trim()) && b.offsetWidth)[0]; if (!b) throw new Error('no Show answer button'); b.click(); };
 const GUIDE = () => (document.querySelector('#guide, .guide, #apGuide') || document.body).innerText.replace(/\s+/g, ' ');
 const HTML = q => { const m = AwsajRegen.list.find(m => m.q === q), c = m.slide.el.cloneNode(true); c.querySelectorAll('.pm, .nnb, .pvis svg, [data-mg]').forEach(e => e.remove()); return c.textContent.replace(/\s+/g, ' ') + '|' + [...m.slide.el.querySelectorAll('svg')].filter(s => !s.closest('.pm, .nnb')).map(s => s.querySelectorAll('circle').length).join(); };
 
@@ -57,7 +60,7 @@ const HTML = q => { const m = AwsajRegen.list.find(m => m.q === q), c = m.slide.
     for (const q of ALL ? pick : [pick[Math.floor(rnd() * pick.length)]]) { const top = await p.evaluate(q => !AwsajNewNums.has(AwsajRegen.list.find(m => m.q === q), 'harder'), q), id = slug + ' ' + q, bad = m => fails.push(id + ': ' + m); made++;
     await p.evaluate(q => { const m = AwsajRegen.list.find(m => m.q === q), sec = m.slide.el.closest('section'); AwsajPlayer.nav.go(AwsajPlayer.slides.indexOf(sec), [...sec.querySelectorAll('.wcell, .ccell, .ecell')].indexOf(m.slide.el)); }, q); await wait(500);
     const was = await p.evaluate(READ, q), wasHtml = await p.evaluate(HTML, q), wasPic = await p.evaluate(PIC, q), wasGuide = await p.evaluate(GUIDE);
-    await p.evaluate(() => AwsajMagic.ans.toggle()); await wait(250); const wasA = await p.evaluate(READ, q), RING = q => { const e = AwsajRegen.list.find(m => m.q === q).slide.el; return !e.querySelector('.sch, .spick') || !!e.querySelector('.mg-pick, .mg-circ'); }, wasRing = await p.evaluate(RING, q); await p.evaluate(() => AwsajMagic.ans.toggle()); await wait(200);
+    await p.evaluate(ANSWER); await wait(250); const wasA = await p.evaluate(READ, q), RING = q => { const e = AwsajRegen.list.find(m => m.q === q).slide.el; return !e.querySelector('.sch, .spick') || !!e.querySelector('.mg-pick, .mg-circ'); }, wasRing = await p.evaluate(RING, q); await p.evaluate(ANSWER); await wait(200);
     // a pen line of the teacher's on the lesson's own problem
     const pen = async dy => {
       const box = await p.evaluate(([q, dy]) => { const m = AwsajRegen.list.find(m => m.q === q), r = m.slide.el.getBoundingClientRect(); AwsajPlayer.setTool('pen'); return [Math.max(r.left, 80) + 60, r.top + r.height * dy]; }, [q, dy]); await wait(150);
@@ -71,20 +74,22 @@ const HTML = q => { const m = AwsajRegen.list.find(m => m.q === q), c = m.slide.
     const now = await p.evaluate(READ, q); if (now.t === was.t && await p.evaluate(PIC, q) === wasPic) bad('the slide did not change'); if (/□|▢/.test(was.t) && !/□/.test(now.t)) bad('an answer shows before Show answer: ' + now.t);
     const guide = await p.evaluate(GUIDE), ans = await p.evaluate(q => AwsajNewNums.core.answers(AwsajNewNums.problem(q)), q);
     const [i0, i1] = await pen(.62); if (i1 !== i0 + 1) bad(`the pen did not write (${i0} to ${i1})`); if (i0 !== ink0[1] - 1 && i0 !== 0) bad('the old pen line is still on the new problem');
-    try { await p.evaluate(() => AwsajMagic.ans.toggle()); } catch (e) { bad('Show answer crashed: ' + e.message.slice(0, 120)); } await wait(350);
+    try { await p.evaluate(ANSWER); } catch (e) { bad('Show answer crashed: ' + e.message.slice(0, 120)); } await wait(350);
     const shown = await p.evaluate(READ, q); if (SHOTS) await p.screenshot({ path: `${SHOTS}/${slug}-${q}.png` });
     if (/□/.test(shown.t)) bad('an answer box is empty: ' + shown.t);
     const tr = truths(shown.t); if (!KIT && !tr.length && !/rows of/.test(shown.t)) bad('no number sentence: ' + shown.t); const claims = await p.evaluate(q => (AwsajNewNums.problem(q).claims || []).map(c => String(c).replace(/[\s,]/g, '')), q);      // a sentence that is false on purpose (True or False)
     tr.filter(x => !x[1] && !claims.some(c => c.includes(x[0].replace(/\s/g, '')) || x[0].replace(/\s/g, '').includes(c))).forEach(x => bad('not true: ' + x[0]));
-    if (!ans.every(a => guide.includes(a)) || !guide.includes(ans.join('; '))) bad('the Guide does not have the new answers ' + ans);
+    const bare = s => String(s).replace(/<\/?[a-z][^>]*>/gi, '').replace(/[\s/]/g, ''); if (!bare(guide).includes(bare(ans.join('; ')))) bad('the Guide does not have the new answers ' + ans);
     const oldEq = (wasA.t.match(/\d+ [×÷] \d+ = \d+/g) || []).filter(e => !shown.t.includes(e)); oldEq.forEach(e => { if (guide.includes(e)) bad('the Guide still says ' + e); });
     const own = KIT ? await p.evaluate(q => { const x = AwsajNewNums.problem(q); return x.harder == null ? null : [x.harder0, x.harder]; }, q) : null;
     const h0 = KIT ? (own || [0])[0] : hard(wasA.t, was.miss), h1 = KIT ? (own || [0, 1])[1] : hard(shown.t, now.miss), harder = top ? null : h1 > h0 + .001;
+    const line = await p.evaluate(q => { const e = AwsajRegen.list.find(m => m.q === q).slide.el.querySelector('.wansv'); return e && e.offsetWidth ? e.textContent.replace(/\s/g, '') : null; }, q); if (line !== null && line !== ans.map(a => String(a).replace(/<[^>]*>/g, '')).join(';').replace(/\s/g, '')) bad('the answer in the warm-up box says ' + line + ', not ' + ans.join('; '));
+    const wide = await p.evaluate(q => [...AwsajRegen.list.find(m => m.q === q).slide.el.querySelectorAll('.sbox .mg-a')].filter(e => e.getBoundingClientRect().width > e.closest('.sbox').getBoundingClientRect().width + 2 || parseFloat(getComputedStyle(e).fontSize) < 26).map(e => e.textContent), q); if (wide.length) bad('the answer is too small or too wide for its box: ' + wide);
     if (wasRing && !await p.evaluate(RING, q)) bad('no choice is ringed when the answer shows');
-    await p.evaluate(() => AwsajMagic.ans.toggle()); await wait(200);
+    await p.evaluate(ANSWER); await wait(200);
     // Show me
     await p.evaluate(q => AwsajSteps.open(q), q).catch(() => { }); await wait(500);
-    let st = await p.evaluate(STEP); const steps = +((/of (\d+)/.exec(st) || [])[1] || 1); for (let k = 1; k < steps; k++) { await p.keyboard.press('ArrowRight'); await wait(200); st += ' ' + await p.evaluate(STEP); }
+    let st = await p.evaluate(STEP); const steps = +((/Step \d+ of (\d+)/.exec(st) || [])[1] || 1); for (let k = 1; k < steps; k++) { await p.keyboard.press('ArrowRight'); await wait(200); st += ' ' + await p.evaluate(STEP); }
     const plain = s => s.replace(/(\d)[,\s](?=\d{3}(?!\d))/g, '$1'), nums = plain(now.t).match(/\d+/g) || [], flat = plain(st), gone = nums.filter(n => !flat.includes(n));
     if (!st || gone.length) bad('Show me does not have the new numbers ' + gone + ': ' + st.slice(0, 200)); if (/undefined|NaN/.test(st)) bad('Show me says undefined'); if (/First problem/.test(st)) bad('Show me reads the buttons'); await p.keyboard.press('Escape'); await wait(200);
     // back
