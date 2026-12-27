@@ -1,0 +1,421 @@
+{
+ "wedo-0": {
+  "goal": "We find: how many fingers.",
+  "steps": [
+   "Each hand is 5. Count in 5s.",
+   "5, 10, 15, 20, 25, 30, 35.",
+   "7 hands have 35 fingers."
+  ],
+  "why": "Every hand has the same number, so we can count in 5s.",
+  "say": [
+   "Count in 5s.",
+   "Say 1 number for each hand.",
+   "There are 35 fingers."
+  ],
+  "answer": "There are 35 fingers.",
+  "keep": [
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "5, 10, 15 ..."
+     ]
+    }
+   ],
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "5, 10, 15, 20, 25, 30, 35"
+     ]
+    }
+   ],
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "7 hands: [35] fingers"
+     ]
+    }
+   ]
+  ]
+ },
+ "wedo-1": {
+  "goal": "We find: 13 − 5.",
+  "steps": [
+   "Take away 3 to get to 10.",
+   "Break apart 5: 3 and 2. Take away 2 more.",
+   "10 − 2 = 8. So 13 − 5 = 8."
+  ],
+  "why": "It is easy to subtract from 10.",
+  "say": [
+   "Get to 10 first.",
+   "Then take away 2 more.",
+   "13 − 5 = 8."
+  ],
+  "answer": "13 − 5 = 8.",
+  "keep": [
+   {
+    "k": "gk",
+    "p": [
+     [
+      "tf",
+      13,
+      0,
+      {
+       "x": 3
+      }
+     ],
+     [
+      "eq",
+      "13 − 3 = 10"
+     ]
+    ]
+   },
+   {
+    "k": "gk",
+    "p": [
+     [
+      "tf",
+      13,
+      0,
+      {
+       "x": 3
+      }
+     ],
+     [
+      "eq",
+      "5 = 3 + 2"
+     ]
+    ]
+   },
+   {
+    "k": "gk",
+    "p": [
+     [
+      "tf",
+      13,
+      0,
+      {
+       "x": 5
+      }
+     ],
+     [
+      "eq",
+      "13 − 5 = [8]"
+     ]
+    ]
+   }
+  ]
+ },
+ "wedo-2": {
+  "goal": "We find: the shape with equal parts.",
+  "steps": [
+   "Equal parts are all the same size.",
+   "A and C have small parts and big parts.",
+   "B has 3 equal parts. The answer is B."
+  ],
+  "why": "Equal means the same size.",
+  "say": [
+   "Equal parts: the same size.",
+   "Look at every part.",
+   "The answer is shape B."
+  ],
+  "answer": "The answer is shape B.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   {
+    "k": "own"
+   },
+   {
+    "k": "own",
+    "marks": [
+     [
+      "ring",
+      280.1,
+      131.3,
+      41.8,
+      45.2,
+      "r"
+     ]
+    ]
+   }
+  ]
+ },
+ "wedo-3": {
+  "goal": "We find: how long the ribbon is.",
+  "steps": [
+   "The cubes start and stop with the ribbon.",
+   "Count the cubes: 1, 2, 3, 4, 5, 6, 7, 8, 9.",
+   "The ribbon is 9 cubes long."
+  ],
+  "why": "The cubes touch. There are no gaps.",
+  "say": [
+   "Start at the end.",
+   "Count each cube.",
+   "It is 9 cubes long."
+  ],
+  "answer": "It is 9 cubes long.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "1, 2, 3, 4, 5, 6, 7, 8, 9"
+     ]
+    }
+   ],
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "[9] cubes long"
+     ]
+    }
+   ]
+  ]
+ },
+ "youdo-0": {
+  "goal": "We find: how many frogs are left.",
+  "steps": [
+   "Take away 5 to get to 10.",
+   "Break apart 9: 5 and 4. Take away 4 more.",
+   "10 − 4 = 6. So 15 − 9 = 6."
+  ],
+  "why": "It is easy to subtract from 10.",
+  "say": [
+   "Get to 10 first.",
+   "Then take away 4 more.",
+   "15 − 9 = 6."
+  ],
+  "answer": "15 − 9 = 6.",
+  "keep": [
+   {
+    "k": "gk",
+    "p": [
+     [
+      "tf",
+      15,
+      0,
+      {
+       "x": 5
+      }
+     ],
+     [
+      "eq",
+      "15 − 5 = 10"
+     ]
+    ]
+   },
+   {
+    "k": "gk",
+    "p": [
+     [
+      "tf",
+      15,
+      0,
+      {
+       "x": 5
+      }
+     ],
+     [
+      "eq",
+      "9 = 5 + 4"
+     ]
+    ]
+   },
+   {
+    "k": "gk",
+    "p": [
+     [
+      "tf",
+      15,
+      0,
+      {
+       "x": 9
+      }
+     ],
+     [
+      "eq",
+      "15 − 9 = [6]"
+     ]
+    ]
+   }
+  ]
+ },
+ "youdo-1": {
+  "goal": "We find: how long the brush is.",
+  "steps": [
+   "The clips start and stop with the brush.",
+   "Count the clips: 1, 2, 3, 4, 5.",
+   "The brush is 5 paper clips long."
+  ],
+  "why": "All the clips are the same size.",
+  "say": [
+   "The clips touch.",
+   "Count each clip.",
+   "It is 5 paper clips long."
+  ],
+  "answer": "It is 5 paper clips long.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "1, 2, 3, 4, 5"
+     ]
+    }
+   ],
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "[5] paper clips long"
+     ]
+    }
+   ]
+  ]
+ },
+ "youdo-2": {
+  "goal": "We find: the 2 missing numbers.",
+  "steps": [
+   "Count in 10s: each number is 10 more.",
+   "10 more than 37 is 47.",
+   "10 more than 57 is 67."
+  ],
+  "why": "When we add 10, only the tens digit changes.",
+  "say": [
+   "Add 10 each time.",
+   "The ones stay the same: 7.",
+   "The numbers are 47 and 67."
+  ],
+  "answer": "The numbers are 47 and 67.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   {
+    "k": "gk",
+    "p": [
+     [
+      "trk",
+      [
+       27,
+       37,
+       47,
+       57,
+       "?"
+      ],
+      {
+       "now": 2
+      }
+     ]
+    ]
+   },
+   {
+    "k": "own",
+    "marks": [
+     [
+      "t",
+      270,
+      44,
+      "47",
+      "b",
+      65.9
+     ],
+     [
+      "t",
+      486,
+      44,
+      "67",
+      "b",
+      65.9
+     ]
+    ]
+   }
+  ]
+ },
+ "youdo-3": {
+  "goal": "We find: how many equal parts there are.",
+  "steps": [
+   "All the parts are the same size.",
+   "Make a mark on each part: 1, 2, 3, 4, 5, 6.",
+   "There are 6 equal parts."
+  ],
+  "why": "Count each part 1 time.",
+  "say": [
+   "The parts are the same size.",
+   "Count each part.",
+   "There are 6 equal parts."
+  ],
+  "answer": "There are 6 equal parts.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   {
+    "k": "gk",
+    "p": [
+     [
+      "pie",
+      [
+       [
+        0,
+        6,
+        "1, 2, 3, 4, 5, 6"
+       ]
+      ]
+     ]
+    ]
+   },
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "[6] equal parts"
+     ]
+    }
+   ]
+  ]
+ }
+}

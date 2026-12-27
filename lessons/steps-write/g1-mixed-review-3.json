@@ -1,0 +1,401 @@
+{
+ "wedo-0": {
+  "goal": "We find: the sign.",
+  "steps": [
+   "Both numbers have 5 tens.",
+   "Look at the ones: 7 is more than 3.",
+   "So 57 > 53."
+  ],
+  "why": "The open side of the sign looks at the greater number.",
+  "say": [
+   "Look at the tens first.",
+   "Same tens? Look at the ones.",
+   "57 is greater than 53."
+  ],
+  "answer": "57 is greater than 53.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "7 ones and 3 ones"
+     ]
+    }
+   ],
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "57 [>] 53"
+     ]
+    }
+   ]
+  ]
+ },
+ "wedo-1": {
+  "goal": "We find: the 2 subtraction facts.",
+  "steps": [
+   "17 is the whole. 8 and 9 are the parts.",
+   "Take away 8. The other part is left: 17 − 8 = 9.",
+   "Take away 9. The other part is left: 17 − 9 = 8."
+  ],
+  "why": "Whole take away 1 part leaves the other part.",
+  "say": [
+   "17 is the whole.",
+   "17 − 8 = 9.",
+   "17 − 9 is 8."
+  ],
+  "answer": "17 − 9 is 8.",
+  "keep": [
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "8 + 9 = 17"
+     ]
+    }
+   ],
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "17 − 8 = [9]"
+     ]
+    }
+   ],
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "17 − 8 = 9",
+      "17 − 9 = [8]"
+     ]
+    }
+   ]
+  ]
+ },
+ "wedo-2": {
+  "goal": "We find: how many faces the box has.",
+  "steps": [
+   "Count the top and the bottom: 2 faces.",
+   "Count the 4 faces around the box.",
+   "2 + 4 = 6. The box has 6 faces."
+  ],
+  "why": "A face is a flat part. Some faces are at the back.",
+  "say": [
+   "Top and bottom: 2 faces.",
+   "4 faces go around.",
+   "The box has 6 faces."
+  ],
+  "answer": "The box has 6 faces.",
+  "keep": [
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "2 faces"
+     ]
+    }
+   ],
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "2 + 4"
+     ]
+    }
+   ],
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "2 + 4 = [6]"
+     ]
+    }
+   ]
+  ]
+ },
+ "wedo-3": {
+  "goal": "We find: how many more children like milk.",
+  "steps": [
+   "Find the rows. Milk is 11. Juice is 5.",
+   "How many more? Find 11 − 5.",
+   "11 − 5 = 6. 6 more children like milk."
+  ],
+  "why": "How many more means find the difference.",
+  "say": [
+   "Milk is 11. Juice is 5.",
+   "Find the difference.",
+   "6 more children like milk."
+  ],
+  "answer": "6 more children like milk.",
+  "keep": [
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "11 and 5"
+     ]
+    }
+   ],
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "11 − 5 = ?"
+     ]
+    }
+   ],
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "11 − 5 = [6]"
+     ]
+    }
+   ]
+  ]
+ },
+ "youdo-0": {
+  "goal": "We find: how many faces the block has.",
+  "steps": [
+   "Count the triangles: 2 faces.",
+   "Count the rectangles: 3 faces.",
+   "2 + 3 = 5. There are 5 stickers."
+  ],
+  "why": "Count the front, the back and all the sides.",
+  "say": [
+   "2 triangle faces.",
+   "3 rectangle faces.",
+   "There are 5 stickers."
+  ],
+  "answer": "There are 5 stickers.",
+  "keep": [
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "2 triangles"
+     ]
+    }
+   ],
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "2 + 3"
+     ]
+    }
+   ],
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "2 + 3 = [5]"
+     ]
+    }
+   ]
+  ]
+ },
+ "youdo-1": {
+  "goal": "We find: the sign.",
+  "steps": [
+   "29 has 2 tens. 41 has 4 tens.",
+   "2 tens is less than 4 tens.",
+   "So 29 < 41."
+  ],
+  "why": "The open side of the sign looks at the greater number.",
+  "say": [
+   "Look at the tens first.",
+   "More tens is a greater number.",
+   "29 is less than 41."
+  ],
+  "answer": "29 is less than 41.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "2 tens and 4 tens"
+     ]
+    }
+   ],
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "29 [<] 41"
+     ]
+    }
+   ]
+  ]
+ },
+ "youdo-2": {
+  "goal": "We find: how many children there are in all.",
+  "steps": [
+   "Read the 3 numbers: 3, 9 and 5.",
+   "In all means add: 9 + 3 = 12.",
+   "12 + 5 = 17. There are 17 children in all."
+  ],
+  "why": "In all means we add every row.",
+  "say": [
+   "Add all 3 rows.",
+   "9 + 3 = 12.",
+   "There are 17 children in all."
+  ],
+  "answer": "There are 17 children in all.",
+  "keep": [
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "3, 9, 5"
+     ]
+    }
+   ],
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "9 + 3 = 12"
+     ]
+    }
+   ],
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "12 + 5 = [17]"
+     ]
+    }
+   ]
+  ]
+ },
+ "youdo-3": {
+  "goal": "We find: the missing numbers.",
+  "steps": [
+   "14 is the whole. 5 and 9 are the parts.",
+   "5 and 9 make 14, so 5 + 9 = 14.",
+   "Take away 5 from 14. 9 is left: 14 − 5 = 9."
+  ],
+  "why": "The same 3 numbers make adding and subtracting facts.",
+  "say": [
+   "14 is the whole.",
+   "5 + 9 = 14.",
+   "14 − 5 is 9."
+  ],
+  "answer": "14 − 5 is 9.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "5 + [9] = 14"
+     ]
+    }
+   ],
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "5 + 9 = 14",
+      "14 − 5 = [9]"
+     ]
+    }
+   ]
+  ]
+ }
+}

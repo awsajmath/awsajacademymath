@@ -1,0 +1,95 @@
+{
+ "slug": "g1-mixed-review-3",
+ "slides": [
+  {
+   "n": 1,
+   "say": "Today we solve 8 new problems from 4 old lessons.",
+   "ask": "What do we do first with a new problem?",
+   "look_for": {
+    "right": "We read it and say what we need to find.",
+    "mistake": "Adds the numbers before reading."
+   }
+  },
+  {
+   "n": 2,
+   "say": "We need to find the sign.",
+   "ask": "Which has more tens?",
+   "look_for": {
+    "right": "57 > 53",
+    "mistake": "Writes <: the small side must look at 53."
+   }
+  },
+  {
+   "n": 3,
+   "say": "We need to find the 2 subtraction facts.",
+   "ask": "Which number is the whole?",
+   "look_for": {
+    "right": "17 − 8 = 9; 17 − 9 = 8",
+    "mistake": "Writes 8 − 17: puts a part first."
+   }
+  },
+  {
+   "n": 4,
+   "say": "We need to find how many faces the box has.",
+   "ask": "Can we see all the faces?",
+   "look_for": {
+    "right": "6 faces",
+    "mistake": "Counts only the faces we can see: 3."
+   }
+  },
+  {
+   "n": 5,
+   "say": "We need to find how many more children like milk.",
+   "ask": "Which 2 rows do we need?",
+   "look_for": {
+    "right": "6 more",
+    "mistake": "Adds: 11 + 5 = 16."
+   }
+  },
+  {
+   "n": 6,
+   "say": "We need to find how many faces the block has.",
+   "ask": "What shapes are the faces?",
+   "look_for": {
+    "right": "5 stickers",
+    "mistake": "Counts only the faces we can see."
+   }
+  },
+  {
+   "n": 7,
+   "say": "We need to find the sign.",
+   "ask": "Which has more tens?",
+   "look_for": {
+    "right": "29 < 41",
+    "mistake": "Writes >: the small side must look at 29."
+   }
+  },
+  {
+   "n": 8,
+   "say": "We need to find how many children there are in all.",
+   "ask": "Do we need 1 row or all the rows?",
+   "look_for": {
+    "right": "17 children",
+    "mistake": "Reads only 1 row: 9."
+   }
+  },
+  {
+   "n": 9,
+   "say": "We need to find the missing numbers.",
+   "ask": "Which number is the whole?",
+   "look_for": {
+    "right": "9; 9",
+    "mistake": "Adds 14 + 5 = 19: the whole is 14."
+   }
+  },
+  {
+   "n": 10,
+   "say": "Check your work and fix 1 problem with a colored pen.",
+   "ask": "Which problem was hard for you?",
+   "look_for": {
+    "right": "5: 5 stickers · 6: 29 < 41 · 7: 17 children · 8: 9; 9",
+    "mistake": "Misses 2 problems from the same old lesson: teach that lesson again."
+   }
+  }
+ ]
+}

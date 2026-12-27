@@ -1,0 +1,540 @@
+{
+ "wedo-0": {
+  "goal": "We find: the number at the arrow.",
+  "steps": [
+   "The line starts at 40. Each mark is 1.",
+   "Count on from 40: 41, 42, 43, 44, 45, 46, 47.",
+   "40 + 7 = 47. The number is 47."
+  ],
+  "why": "Start with the tens. Then count the ones.",
+  "say": [
+   "Start at 40.",
+   "Count each mark. It is 1.",
+   "The number is 47."
+  ],
+  "answer": "The number is 47.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   {
+    "k": "gk",
+    "p": [
+     [
+      "nl",
+      40,
+      50,
+      1,
+      {
+       "j": [
+        [
+         40,
+         41,
+         ""
+        ],
+        [
+         41,
+         42,
+         ""
+        ],
+        [
+         42,
+         43,
+         ""
+        ],
+        [
+         43,
+         44,
+         ""
+        ],
+        [
+         44,
+         45,
+         ""
+        ],
+        [
+         45,
+         46,
+         ""
+        ],
+        [
+         46,
+         47,
+         ""
+        ]
+       ],
+       "l": [
+        40,
+        45,
+        50
+       ]
+      }
+     ]
+    ]
+   },
+   {
+    "k": "gk",
+    "p": [
+     [
+      "nl",
+      40,
+      50,
+      1,
+      {
+       "m": {
+        "47": "g"
+       },
+       "l": [
+        40,
+        47,
+        50
+       ]
+      }
+     ],
+     [
+      "eq",
+      "40 + 7 = [47]"
+     ]
+    ]
+   }
+  ]
+ },
+ "wedo-1": {
+  "goal": "We find: how many more bees there are.",
+  "steps": [
+   "There are more bees: 17. There are 9 ants.",
+   "Find the difference: 17 − 9.",
+   "17 − 9 = 8. There are 8 more bees."
+  ],
+  "why": "Match them. The bees with no partner are more.",
+  "say": [
+   "17 bees and 9 ants.",
+   "Find the difference.",
+   "There are 8 more bees."
+  ],
+  "answer": "There are 8 more bees.",
+  "keep": [
+   [
+    {
+     "k": "own",
+     "h": 190
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "17 and 9"
+     ]
+    }
+   ],
+   [
+    {
+     "k": "own",
+     "h": 190
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "17 − 9 = ?"
+     ]
+    }
+   ],
+   [
+    {
+     "k": "own",
+     "h": 190
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "17 − 9 = [8]"
+     ]
+    }
+   ]
+  ]
+ },
+ "wedo-2": {
+  "goal": "We find: how many vertices the shape has.",
+  "steps": [
+   "A vertex is a corner. Put a dot on 1 corner.",
+   "Go around the shape: 1, 2, 3, 4, 5, 6.",
+   "The shape has 6 vertices."
+  ],
+  "why": "2 sides meet at a vertex.",
+  "say": [
+   "A vertex is a corner.",
+   "Go all the way around.",
+   "It has 6 vertices."
+  ],
+  "answer": "It has 6 vertices.",
+  "keep": [
+   {
+    "k": "gk",
+    "p": [
+     [
+      "sh",
+      [
+       [
+        0,
+        0
+       ],
+       [
+        50,
+        0
+       ],
+       [
+        50,
+        50
+       ],
+       [
+        100,
+        50
+       ],
+       [
+        100,
+        100
+       ],
+       [
+        0,
+        100
+       ]
+      ],
+      {
+       "c": "g",
+       "z": 190
+      }
+     ]
+    ]
+   },
+   {
+    "k": "gk",
+    "p": [
+     [
+      "sh",
+      [
+       [
+        0,
+        0
+       ],
+       [
+        50,
+        0
+       ],
+       [
+        50,
+        50
+       ],
+       [
+        100,
+        50
+       ],
+       [
+        100,
+        100
+       ],
+       [
+        0,
+        100
+       ]
+      ],
+      {
+       "c": "g",
+       "z": 190,
+       "v": 1
+      }
+     ]
+    ]
+   },
+   {
+    "k": "gk",
+    "p": [
+     [
+      "sh",
+      [
+       [
+        0,
+        0
+       ],
+       [
+        50,
+        0
+       ],
+       [
+        50,
+        50
+       ],
+       [
+        100,
+        50
+       ],
+       [
+        100,
+        100
+       ],
+       [
+        0,
+        100
+       ]
+      ],
+      {
+       "c": "g",
+       "z": 170,
+       "v": 1
+      }
+     ],
+     [
+      "eq",
+      "[6] vertices"
+     ]
+    ]
+   }
+  ]
+ },
+ "wedo-3": {
+  "goal": "We find: how long the worm is.",
+  "steps": [
+   "The cubes start and stop with the worm.",
+   "Count the cubes: 1 to 13.",
+   "The worm is 13 cubes long."
+  ],
+  "why": "The cubes touch. There are no gaps.",
+  "say": [
+   "Start at the end.",
+   "Count each cube.",
+   "It is 13 cubes long."
+  ],
+  "answer": "It is 13 cubes long.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "1, 2, 3 ... 13"
+     ]
+    }
+   ],
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "[13] cubes long"
+     ]
+    }
+   ]
+  ]
+ },
+ "youdo-0": {
+  "goal": "We find: how many cars Sara has.",
+  "steps": [
+   "Omar has 7. Sara has 7 and 6 more.",
+   "Add: 7 + 6.",
+   "7 + 6 = 13. Sara has 13 cars."
+  ],
+  "why": "6 more means the same as Omar and 6 more.",
+  "say": [
+   "Sara has 6 more than Omar.",
+   "Add 7 and 6.",
+   "Sara has 13 cars."
+  ],
+  "answer": "Sara has 13 cars.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   [
+    {
+     "k": "own",
+     "h": 200
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "7 + 6 = ?"
+     ]
+    }
+   ],
+   [
+    {
+     "k": "own",
+     "h": 200
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "7 + 6 = [13]"
+     ]
+    }
+   ]
+  ]
+ },
+ "youdo-1": {
+  "goal": "We find: how tall the plant is.",
+  "steps": [
+   "The tower starts at the table.",
+   "Count the cubes up to the top of the plant: 7.",
+   "The plant is 7 cubes tall."
+  ],
+  "why": "The plant and the tower end at the same place.",
+  "say": [
+   "Start at the table.",
+   "Count up to the top.",
+   "It is 7 cubes tall."
+  ],
+  "answer": "It is 7 cubes tall.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   [
+    {
+     "k": "own",
+     "h": 270
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "1, 2, 3, 4, 5, 6, 7"
+     ]
+    }
+   ],
+   [
+    {
+     "k": "own",
+     "h": 270
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "[7] cubes tall"
+     ]
+    }
+   ]
+  ]
+ },
+ "youdo-2": {
+  "goal": "We find: the number at the arrow.",
+  "steps": [
+   "The line starts at 90. Each mark is 1.",
+   "Count on from 90: 3 marks.",
+   "90 + 3 = 93. The number is 93."
+  ],
+  "why": "Start with the tens. Then count the ones.",
+  "say": [
+   "Start at 90.",
+   "Count each mark. It is 1.",
+   "The number is 93."
+  ],
+  "answer": "The number is 93.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   {
+    "k": "gk",
+    "p": [
+     [
+      "nl",
+      90,
+      100,
+      1,
+      {
+       "j": [
+        [
+         90,
+         91,
+         ""
+        ],
+        [
+         91,
+         92,
+         ""
+        ],
+        [
+         92,
+         93,
+         ""
+        ]
+       ],
+       "l": [
+        90,
+        95,
+        100
+       ]
+      }
+     ]
+    ]
+   },
+   {
+    "k": "gk",
+    "p": [
+     [
+      "nl",
+      90,
+      100,
+      1,
+      {
+       "m": {
+        "93": "g"
+       },
+       "l": [
+        90,
+        93,
+        100
+       ]
+      }
+     ],
+     [
+      "eq",
+      "90 + 3 = [93]"
+     ]
+    ]
+   }
+  ]
+ },
+ "youdo-3": {
+  "goal": "We find: the shape with 5 vertices.",
+  "steps": [
+   "Count the corners of each shape.",
+   "B has 4 vertices. C has 6 vertices.",
+   "A has 5 vertices. The answer is A."
+  ],
+  "why": "A vertex is a corner.",
+  "say": [
+   "Count the corners.",
+   "We need 5 corners.",
+   "The answer is shape A."
+  ],
+  "answer": "The answer is shape A.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   {
+    "k": "own"
+   },
+   {
+    "k": "own",
+    "marks": [
+     [
+      "ring",
+      51.1,
+      139.3,
+      41.8,
+      45.2,
+      "r"
+     ]
+    ]
+   }
+  ]
+ }
+}

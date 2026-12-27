@@ -1,0 +1,556 @@
+{
+ "wedo-0": {
+  "goal": "We find: the number at the arrow.",
+  "steps": [
+   "The line goes from 0 to 100. Each mark is 10.",
+   "Count in 10s: 10, 20, 30, 40, 50, 60, 70.",
+   "The arrow is at 70."
+  ],
+  "why": "The spaces are equal. Each space is 10.",
+  "say": [
+   "Start at 0.",
+   "Count in 10s.",
+   "The number is 70."
+  ],
+  "answer": "The number is 70.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   {
+    "k": "gk",
+    "p": [
+     [
+      "nl",
+      0,
+      100,
+      10,
+      {
+       "j": [
+        [
+         0,
+         10,
+         ""
+        ],
+        [
+         10,
+         20,
+         ""
+        ],
+        [
+         20,
+         30,
+         ""
+        ],
+        [
+         30,
+         40,
+         ""
+        ],
+        [
+         40,
+         50,
+         ""
+        ],
+        [
+         50,
+         60,
+         ""
+        ],
+        [
+         60,
+         70,
+         ""
+        ]
+       ],
+       "l": [
+        0,
+        100
+       ]
+      }
+     ]
+    ]
+   },
+   {
+    "k": "gk",
+    "p": [
+     [
+      "nl",
+      0,
+      100,
+      10,
+      {
+       "j": [
+        [
+         0,
+         10,
+         ""
+        ],
+        [
+         10,
+         20,
+         ""
+        ],
+        [
+         20,
+         30,
+         ""
+        ],
+        [
+         30,
+         40,
+         ""
+        ],
+        [
+         40,
+         50,
+         ""
+        ],
+        [
+         50,
+         60,
+         ""
+        ],
+        [
+         60,
+         70,
+         ""
+        ]
+       ],
+       "l": [
+        0,
+        70,
+        100
+       ]
+      }
+     ],
+     [
+      "eq",
+      "[70]"
+     ]
+    ]
+   }
+  ]
+ },
+ "wedo-1": {
+  "goal": "We find: the sign.",
+  "steps": [
+   "Find the left side: 7 + 2 = 9.",
+   "Find the right side: 5 + 6 = 11.",
+   "9 < 11. So 7 + 2 < 5 + 6."
+  ],
+  "why": "Find both totals. Then compare them.",
+  "say": [
+   "7 + 2 is 9.",
+   "5 + 6 is 11.",
+   "9 is less than 11."
+  ],
+  "answer": "9 is less than 11.",
+  "keep": [
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "7 + 2 = 9"
+     ]
+    }
+   ],
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "5 + 6 = 11"
+     ]
+    }
+   ],
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "9 [<] 11"
+     ]
+    }
+   ]
+  ]
+ },
+ "wedo-2": {
+  "goal": "We find: the whole.",
+  "steps": [
+   "The whole has 2 equal parts.",
+   "Each part is 7: 7 + 7.",
+   "7 + 7 = 14. The whole is 14."
+  ],
+  "why": "All the equal parts together make the whole.",
+  "say": [
+   "There are 2 equal parts.",
+   "Each part is 7.",
+   "The whole is 14."
+  ],
+  "answer": "The whole is 14.",
+  "keep": [
+   [
+    {
+     "k": "own",
+     "h": 190
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "2 equal parts"
+     ]
+    }
+   ],
+   [
+    {
+     "k": "own",
+     "h": 190
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "7 + 7"
+     ]
+    }
+   ],
+   [
+    {
+     "k": "own",
+     "h": 190
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "7 + 7 = [14]"
+     ]
+    }
+   ]
+  ]
+ },
+ "wedo-3": {
+  "goal": "We find: how many vertices the shape has.",
+  "steps": [
+   "Count the corners at the bottom: 4.",
+   "Count the point at the top: 1.",
+   "4 + 1 = 5. The shape has 5 vertices."
+  ],
+  "why": "A vertex is a corner. Edges meet there.",
+  "say": [
+   "Count the vertices at the bottom.",
+   "Then count the others.",
+   "It has 5 vertices."
+  ],
+  "answer": "It has 5 vertices.",
+  "keep": [
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "4 vertices"
+     ]
+    }
+   ],
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "4 + 1"
+     ]
+    }
+   ],
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "4 + 1 = [5]"
+     ]
+    }
+   ]
+  ]
+ },
+ "youdo-0": {
+  "goal": "We find: the sign.",
+  "steps": [
+   "Find the left side: 3 + 8 = 11.",
+   "Find the right side: 9 + 2 = 11.",
+   "11 = 11. So 3 + 8 = 9 + 2."
+  ],
+  "why": "= means both sides are the same.",
+  "say": [
+   "3 + 8 is 11.",
+   "9 + 2 is 11.",
+   "11 is equal to 11."
+  ],
+  "answer": "11 is equal to 11.",
+  "keep": [
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "3 + 8 = 11"
+     ]
+    }
+   ],
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "9 + 2 = 11"
+     ]
+    }
+   ],
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "11 [=] 11"
+     ]
+    }
+   ]
+  ]
+ },
+ "youdo-1": {
+  "goal": "We find: the number at the arrow.",
+  "steps": [
+   "The line goes from 50 to 100. Each mark is 10.",
+   "Count in 10s: 60, 70, 80, 90.",
+   "The arrow is at 90."
+  ],
+  "why": "The spaces are equal. Each space is 10.",
+  "say": [
+   "Start at 50.",
+   "Count in 10s.",
+   "The number is 90."
+  ],
+  "answer": "The number is 90.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   {
+    "k": "gk",
+    "p": [
+     [
+      "nl",
+      50,
+      100,
+      10,
+      {
+       "j": [
+        [
+         50,
+         60,
+         ""
+        ],
+        [
+         60,
+         70,
+         ""
+        ],
+        [
+         70,
+         80,
+         ""
+        ],
+        [
+         80,
+         90,
+         ""
+        ]
+       ],
+       "l": [
+        50,
+        100
+       ]
+      }
+     ]
+    ]
+   },
+   {
+    "k": "gk",
+    "p": [
+     [
+      "nl",
+      50,
+      100,
+      10,
+      {
+       "j": [
+        [
+         50,
+         60,
+         ""
+        ],
+        [
+         60,
+         70,
+         ""
+        ],
+        [
+         70,
+         80,
+         ""
+        ],
+        [
+         80,
+         90,
+         ""
+        ]
+       ],
+       "l": [
+        50,
+        90,
+        100
+       ]
+      }
+     ],
+     [
+      "eq",
+      "[90]"
+     ]
+    ]
+   }
+  ]
+ },
+ "youdo-2": {
+  "goal": "We find: how many vertices the shape has.",
+  "steps": [
+   "Count the corners at the bottom: 4.",
+   "Count the corners at the top: 4.",
+   "4 + 4 = 8. The shape has 8 vertices."
+  ],
+  "why": "A vertex is a corner. Edges meet there.",
+  "say": [
+   "Count the vertices at the bottom.",
+   "Then count the others.",
+   "It has 8 vertices."
+  ],
+  "answer": "It has 8 vertices.",
+  "keep": [
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "4 vertices"
+     ]
+    }
+   ],
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "4 + 4"
+     ]
+    }
+   ],
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "4 + 4 = [8]"
+     ]
+    }
+   ]
+  ]
+ },
+ "youdo-3": {
+  "goal": "We find: the whole.",
+  "steps": [
+   "The whole has 4 equal parts.",
+   "Each part is 5: 5 + 5 + 5 + 5.",
+   "5 + 5 + 5 + 5 = 20. The whole is 20."
+  ],
+  "why": "All the equal parts together make the whole.",
+  "say": [
+   "There are 4 equal parts.",
+   "Each part is 5.",
+   "The whole is 20."
+  ],
+  "answer": "The whole is 20.",
+  "keep": [
+   [
+    {
+     "k": "own",
+     "h": 190
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "4 equal parts"
+     ]
+    }
+   ],
+   [
+    {
+     "k": "own",
+     "h": 190
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "5 + 5 + 5 + 5"
+     ]
+    }
+   ],
+   [
+    {
+     "k": "own",
+     "h": 190
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "5 + 5 + 5 + 5 = [20]"
+     ]
+    }
+   ]
+  ]
+ }
+}

@@ -1,0 +1,13 @@
+{
+ "slug": "g1-mixed-review-6",
+ "lines": {
+  "44e2124b18": "Pattern first: say 7, 8, 9, 10. Then 97, 98, 99, 100.",
+  "36fae02332": "Point to the empty boxes. Count them.",
+  "bd466e7fd2": "Choice of 2: look at only A and B. Which parts are equal?",
+  "cc8b63a547": "Fewer: look only at the ends. Which one goes on more?",
+  "e7dce9fcac": "Point to the empty spaces. Count them.",
+  "6ddfd4f198": "Pattern first: say 13, 14, 15. Then 113, 114, 115.",
+  "1037517738": "Give the first step: write 11 for red and 6 for blue.",
+  "e6c1399e23": "Give the first step: there are 2 equal parts."
+ }
+}
