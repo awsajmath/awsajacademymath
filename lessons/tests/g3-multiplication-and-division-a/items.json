@@ -1690,6 +1690,16 @@
      "tested": true
     },
     {
+     "id": "G2_Link_multiplication_and_division",
+     "title": "Link multiplication and division",
+     "week": "W05",
+     "codes": [
+      "3.OA.B.6",
+      "3.OA.C.7"
+     ],
+     "tested": false
+    },
+    {
      "id": "G3_Multiply_by_10",
      "title": "Multiply by 10",
      "week": "W06",
@@ -1853,7 +1863,7 @@
    ],
    "gate": {
     "fail": 0,
-    "warn": 27,
+    "warn": 28,
     "findings": [
      {
       "level": "WARN",
@@ -1998,6 +2008,12 @@
       "where": "G3.OA.1 Priority",
       "rule": "sampled",
       "msg": "\"Introduce the multiplication symbol\" (G1_Introduce_the_multiplication_symbol, W04) has no item: the 8-minute test samples the lessons"
+     },
+     {
+      "level": "WARN",
+      "where": "G3.OA.1 Priority",
+      "rule": "sampled",
+      "msg": "\"Link multiplication and division\" (G2_Link_multiplication_and_division, W05) has no item: the 8-minute test samples the lessons"
      },
      {
       "level": "WARN",
