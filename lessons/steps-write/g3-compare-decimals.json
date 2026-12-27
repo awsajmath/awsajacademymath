@@ -247,7 +247,7 @@
   "goal": "We decide: is each one true or false?",
   "steps": [
    "Line up the digits. Start at the left.",
-   "0.5 and 0.72: write 0.5 as 0.50. Tenths: 5 and 7. 0.5 is less. True.",
+   "0.4 and 0.63: write 0.4 as 0.40. Tenths: 4 and 6. 0.4 is less. True.",
    "3.08 and 3.8: write 3.8 as 3.80. Tenths: 0 and 8. 3.08 is less. False.",
    "So circle True, then False."
   ],

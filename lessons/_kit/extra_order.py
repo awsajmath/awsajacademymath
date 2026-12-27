@@ -8,11 +8,11 @@ on the paper too"). In each lesson:
   3. extra.html has every one of these problems, in that order, with the same numbers. A problem that was only on the board is
      built from the def files. Rows get the room they need, pages are filled again, and extra.pdf is printed
 
-  python3 extra_order.py [slug ...]          python3 extra_order.py --check      1 if a lesson is out of order or its paper is different
+  python3 extra_order.py [slug ...]          python3 extra_order.py --check      1 if a lesson is out of order, its paper is different or its Guide words are on another slide
   --slides: only the slides. --paper: only the papers whose order or numbers are not those of the slides. --print: only the PDFs of the lessons named.
   --fit: the lessons named: pictures fill their room, problems that run over as the printer lays them out get more, then the PDFs
 Run add_keys.py after it (the answer key goes by the problem ids)."""
-import collections, glob, json, os, re, subprocess, sys
+import collections, difflib, glob, html, json, os, re, subprocess, sys
 from concurrent.futures import ProcessPoolExecutor, ThreadPoolExecutor
 
 B = os.path.dirname(os.path.abspath(__file__)); LES = os.path.dirname(B); sys.path[:0] = [os.path.join(B, 'lesson_challenge'), B]
@@ -89,6 +89,26 @@ def materials(moves):
             for k in ('none', 'guessed'):
                 if k in e: e[k] = [new(q) for q in e[k]]
         write(f, json.dumps(d, ensure_ascii=False, separators=(',', ':')) + '\n')
+
+
+def guide_off(slug, t):
+    """the slides whose guide3 words belong to another Extra Practice slide: "right" is the answer of that slide and not at all their own
+    (27 Dec: a merge had left 63 lessons with the words in the old order). One alone can be chance (two problems with nearly the same answer)"""
+    p = os.path.join(LES, 'guide3', slug + '.json')
+    if not os.path.exists(p): return []
+    word = lambda x: re.sub(r'\W+', '', html.unescape(re.sub(r'<[^>]+>', '', x or ''))).lower(); like = lambda a, b: difflib.SequenceMatcher(None, a, b).ratio()
+    E = {e['n']: word(e.get('look_for', {}).get('right')) for e in json.loads(read(p))['slides']}
+    A = {r['i'] + 1: word(a[1]).removeprefix('answer') for r in slides(slug, t) for a in [re.search(r'class="answer"[^>]*>(.*?)</div>', r['html'], re.S)] if a}
+    off = [n for n, a in A.items() if E.get(n) and like(a, E[n]) < .6 and any(o != n and b == E[n] for o, b in A.items())]
+    return off if len(off) > 1 else []
+
+
+def no_line(slug, L, M={}):
+    """the Extra Practice slides without a Materials line (or a "none")"""
+    g = slug.split('-')[0]; f = os.path.join(LES, 'materials', 'problems', g + '.json')
+    if g not in M: M[g] = json.loads(read(f))['lessons'] if os.path.exists(f) else {}
+    e = M[g].get(slug); have = ' '.join([*e['problems'], *e.get('none', [])]) if e else ''
+    return [r['i'] + 1 for r in L if e and f"(slide {r['i'] + 1})" not in have]
 
 
 # ---- the paper
@@ -373,8 +393,8 @@ def main():
     if '--check' in a:
         bad = []
         for s in S:
-            L = slides(s, read(os.path.join(LES, s, 'index.html'))); why = ('no star' if any(not r['s'] for r in L) else 'order' if [r['s'] for r in L] != sorted(r['s'] for r in L)
-                                                                            else 'numbers' if [r['n'] for r in L] != list(range(1, len(L) + 1)) else 'the paper' if not same(s) else 'a page is too long' if long(read(path(s))) else '')
+            t = read(os.path.join(LES, s, 'index.html')); L = slides(s, t); why = ('no star' if any(not r['s'] for r in L) else 'order' if [r['s'] for r in L] != sorted(r['s'] for r in L)
+                                                                            else 'numbers' if [r['n'] for r in L] != list(range(1, len(L) + 1)) else 'the paper' if not same(s) else 'a page is too long' if long(read(path(s))) else 'the Guide words are on another slide' if guide_off(s, t) else 'no Materials line' if no_line(s, L) else '')
             if why: bad.append(f'{s} ({why})')
         print(f'{len(bad)} of {len(S)} lessons: Extra Practice is not in order', *bad[:12], sep='\n  '); return bool(bad)
     if '--paper' not in a:

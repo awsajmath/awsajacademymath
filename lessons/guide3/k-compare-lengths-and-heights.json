@@ -174,20 +174,20 @@
   },
   {
    "n": 20,
-   "say": "Let's say it both ways.",
-   "ask": "Is B longer or shorter than A?",
-   "look_for": {
-    "right": "B is longer than A. (A is shorter than B.)",
-    "mistake": "Circles shorter: mixes up longer and shorter."
-   }
-  },
-  {
-   "n": 21,
    "say": "Let's find the longer ribbon.",
    "ask": "Which ribbon is longer?",
    "look_for": {
     "right": "B",
     "mistake": "Circles A: mixes up longer and shorter."
+   }
+  },
+  {
+   "n": 21,
+   "say": "Let's say it both ways.",
+   "ask": "Is B longer or shorter than A?",
+   "look_for": {
+    "right": "B is longer than A. (A is shorter than B.)",
+    "mistake": "Circles shorter: mixes up longer and shorter."
    }
   },
   {
@@ -210,15 +210,6 @@
   },
   {
    "n": 24,
-   "say": "Let's draw a longer ribbon.",
-   "ask": "Can you draw a longer ribbon?",
-   "look_for": {
-    "right": "A ribbon from the start line, longer than the first one.",
-    "mistake": "Starts after the line, so the ends do not compare."
-   }
-  },
-  {
-   "n": 25,
    "say": "Let's compare a crayon and a pencil.",
    "ask": "Is the crayon longer or shorter?",
    "look_for": {
@@ -227,12 +218,21 @@
    }
   },
   {
-   "n": 26,
+   "n": 25,
    "say": "The pencils are not lined up.",
    "ask": "Which is longer?",
    "look_for": {
     "right": "A. Lined up, A is longer.",
     "mistake": "Circles B because its end sticks out."
+   }
+  },
+  {
+   "n": 26,
+   "say": "Let's draw a longer ribbon.",
+   "ask": "Can you draw a longer ribbon?",
+   "look_for": {
+    "right": "A ribbon from the start line, longer than the first one.",
+    "mistake": "Starts after the line, so the ends do not compare."
    }
   }
  ]

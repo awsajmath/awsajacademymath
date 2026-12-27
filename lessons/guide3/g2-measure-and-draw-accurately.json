@@ -165,33 +165,6 @@
   },
   {
    "n": 19,
-   "say": "Put your pencil at 0 and draw to 7.",
-   "ask": "How long is your line?",
-   "look_for": {
-    "right": "a 7 cm line",
-    "mistake": "Starts at the edge of the ruler, so the line is too long."
-   }
-  },
-  {
-   "n": 20,
-   "say": "Put your pencil at 0 and draw to 5.",
-   "ask": "How long is your line?",
-   "look_for": {
-    "right": "a 5 cm line",
-    "mistake": "Starts at 1, so the line is only 4 cm."
-   }
-  },
-  {
-   "n": 21,
-   "say": "6 cm and 4 cm make 10 cm.",
-   "ask": "If line A is 6 cm, how long is line B?",
-   "look_for": {
-    "right": "6 cm + 4 cm = 10 cm. Not 5 cm and 5 cm. The lengths are different.",
-    "mistake": "Draws each line 10 cm long."
-   }
-  },
-  {
-   "n": 22,
    "say": "Line up the end with 0.",
    "ask": "How long is the line?",
    "look_for": {
@@ -200,7 +173,25 @@
    }
   },
   {
-   "n": 23,
+   "n": 20,
+   "say": "Put your pencil at 0 and draw to 7.",
+   "ask": "How long is your line?",
+   "look_for": {
+    "right": "a 7 cm line",
+    "mistake": "Starts at the edge of the ruler, so the line is too long."
+   }
+  },
+  {
+   "n": 21,
+   "say": "Put your pencil at 0 and draw to 5.",
+   "ask": "How long is your line?",
+   "look_for": {
+    "right": "a 5 cm line",
+    "mistake": "Starts at 1, so the line is only 4 cm."
+   }
+  },
+  {
+   "n": 22,
    "say": "Change 90 mm to cm before you draw.",
    "ask": "How long is your line in cm?",
    "look_for": {
@@ -209,7 +200,7 @@
    }
   },
   {
-   "n": 24,
+   "n": 23,
    "say": "Find where the line starts and where it ends.",
    "ask": "How long is the line?",
    "look_for": {
@@ -218,12 +209,21 @@
    }
   },
   {
-   "n": 25,
+   "n": 24,
    "say": "Change 80 mm to cm before you draw.",
    "ask": "How long is your line in cm?",
    "look_for": {
     "right": "an 8 cm line (80 mm = 8 cm)",
     "mistake": "Drawing an 80 cm line."
+   }
+  },
+  {
+   "n": 25,
+   "say": "6 cm and 4 cm make 10 cm.",
+   "ask": "If line A is 6 cm, how long is line B?",
+   "look_for": {
+    "right": "6 cm + 4 cm = 10 cm. Not 5 cm and 5 cm. The lengths are different.",
+    "mistake": "Draws each line 10 cm long."
    }
   }
  ]

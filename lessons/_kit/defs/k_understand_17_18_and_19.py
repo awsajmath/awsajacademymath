@@ -66,7 +66,7 @@ L = dict(
         dict(stars=1, prompt="Complete the sentence.", svg=teen_v(18), work=fr("18 is 1 ten and {B} ones."), a="8"),
         dict(stars=2, prompt="Complete the number sentence.", svg=frames([10, 9], cell=44), work=fr(PLUS), a="10 + 9 = 19"),
         dict(stars=2, prompt="Circle the number.", svg=rod_cubes(17, s=30), work=mc(["71", "17", "107"]), a="b) 17"),
-        dict(stars=2, prompt="Draw 18. Fill the first ten frame. Draw the ones in the next frame.", svg=teen_v(18, write=True),
+        dict(stars=2, prompt="Draw 18. The first ten frame is full. Draw the ones in the next frame.", svg=teen_v(18, write=True),
              a="10 counters in the first frame and 8 in the second frame"),
         dict(stars=3, prompt="Khawla says: “This shows 108.” Circle True or False.", svg=teen_v(18), work=TF + fr("It shows {B}."),
              a="False. It shows 18."),
