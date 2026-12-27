@@ -1043,7 +1043,7 @@
     inn.querySelectorAll('.ylist > li svg[data-fillmh]').forEach(e => { e.style.maxHeight = ''; delete e.dataset.fillmh; });
     const set = () => { inn.style.zoom = k; inn.style.width = (A.w / k) + 'px'; inn.style.height = (A.h / k) + 'px'; };
     const rows = [...inn.querySelectorAll('.ylist > li')];
-    const over = li => { const i = inkBox(li), r = slideRect(li); return i && i.h > r.h + 4 ? Math.max(0.01, r.h / i.h) : 0; };   // never 0 for a row pressed flat: its words would sit on the next row (27 Dec)
+    const over = li => { const i = inkBox(li), r = slideRect(li); return i && i.h > r.h + 4 ? r.h / i.h : 0; };
     set();
     inn.querySelectorAll('.ylist .yw').forEach(e => { const r = slideRect(e); if (r.w > A.w) { e.style.whiteSpace = 'normal'; e.dataset.fillws = '1'; } });
     // a row whose drawing grows with the row's width (a number line drawn at 100%) never fits by zoom alone: its drawings
@@ -1051,17 +1051,17 @@
     const cap = () => rows.forEach(li => { for (let n = 0; n < 3; n++) { const f = over(li); if (!f) break;
       li.querySelectorAll('svg').forEach(sv => { if (sv.parentElement.closest('svg')) return; const h = sv.getBoundingClientRect().height / (stage.getBoundingClientRect().width / 1600 || 1) / k;
         if (h > 8) { sv.style.maxHeight = Math.floor(h * f * 0.94) + 'px'; sv.dataset.fillmh = '1'; } }); } });
-    let capped = false; inn.classList.remove('filltight', 'fillnopic');
-    for (let n = 0; n < 40 && k > FILL_MIN; n++) {
+    let capped = false; inn.classList.remove('filltight');
+    for (let n = 0; n < 24 && k > FILL_MIN; n++) {
       // too big: a row's ink taller than the row, or the list's ink past the area (ink, not scroll sizes: line boxes overhang)
       const all = inkBox(inn);
-      const tall = (all && (all.y + all.h > A.y + A.h + 2 || all.w > A.w + 2 || all.x + all.w > A.x + A.w + 2)) || rows.some(over);
+      const tall = (all && (all.y + all.h > A.y + A.h + 2 || all.w > A.w + 2)) || rows.some(over);
       if (!tall) break;
       // before the words get too small to read from the back of the room: wider answers, and a fair share of the height for
       // the rows with a drawing (their own height counts as 0), then again from full size (final audit, 23 Dec: one
       // drawing shrank the whole answers list to a third of its size)
       if (!capped && k < 0.66) { capped = true; inn.classList.add('filltight'); k = 1; set(); continue; }
-      if (capped === true && k < 0.5) { capped = 2; if (inn.querySelector('.ylist.ans .ymini')) { inn.classList.add('fillnopic'); k = 1; set(); } else { k = 0.75; set(); cap(); } continue; }   // still too tall: the drawings give way (an answers list goes without them: they are on the You Do slides)
+      if (capped === true && k < 0.5) { capped = 2; k = 0.75; set(); cap(); continue; }   // still too tall: the drawings give way
       k *= 0.93; set();
     }
     cap();
@@ -1114,7 +1114,7 @@
   }
   // one problem box (warm-up, check, exit, answers): its problem grows in the box, clear of its badge, label and answer
   function fillCell(c) {
-    c.classList.add('fillcell'); const a = fillWrap(c, '.badge, .wtag, .aval, .wansv, template, style, script, .rgb, .psb, .pm, .ps-layer'); if (!a) return;
+    c.classList.add('fillcell'); const a = fillWrap(c, '.badge, .wtag, .aval, template, style, script, .rgb, .psb, .pm, .ps-layer'); if (!a) return;
     const av = c.querySelector(':scope > .aval');        // an answer stays pinned at the bottom: the question centers above it
     if (av) {                                            // a long answer ("= the heart (on the right): ...") takes at most 30% of the box
       av.style.zoom = ''; const lim = 0.3 * slideRect(c).h, h = slideRect(av).h;
