@@ -1,6 +1,6 @@
 /* Number Fluency strategy cards (Tim, 25 Dec 2026, choice A: three steps on one screen).
    Before a class round the board shows how the round's skill is done: three short steps with pictures, a Class echo, Start.
-   window.AwsajNFCards = { get(skill, round) -> {title, q, steps: [[words, picture and numbers] x 3], echo, t} or null, ids }
+   window.AwsajNFCards = { get(skill, round) -> {title, q, steps: [[words, picture and numbers] x 3], echo, t} or null, way, ids }
      skill: a skill id of lessons/player/fluency/<grade>.json; round: the round's facts, so the example is never one of them.
    A card is made from numbers, so its pictures, sums and words always agree. Loaded by numfluency.js (stratCard).
    Test: lessons/_kit/handoff/team/tests/nf_cards_test.js (every skill on every level has a card, its math, its size). */
@@ -234,11 +234,40 @@
   Object.assign(S, { 'PK-1': S['PK-c-hm3'], 'PK-2': S['K-c-add5'], 'PK-3': S['K-c-add5'], 'PK-4': S['PK-c-hm8'], 'PK-6': S['K-c-make10'], 'PK-m-bond5': ['part', [5, 2]], 'PK-m-subit': S['PK-c-hm5'], 'PK-m-double': S['K-w-dbl'], 'K-11': S['K-c-tens'], 'K-m-bond10': S['K-c-make10'], 'K-4': S['K-w-as10'], 'K-5': S['K-w-as10'], 'K-8': ['countOn', [5, 2], [6, 2], [7, 2]], 'K-9': S['K-w-as10'],
     'G1-m-dblhalf': ['dbl', [6], [8], [7]], 'G1-12': ['dbl', [6], [7]], 'G1-m-countgap': ['next', [30, 10], [40, 10]], 'G1-m-bond20': S['G1-c-make10'], 'G1-4': S['K-c-teen'], 'G1-13': S['G3-c-x10'], 'G1-14': S['G3-c-t510'], 'G1-11': S['G1-c-tens'], 'G2-1': S['G1-c-tens'], 'G2-m-compare': S['G2-w-cmp'], 'G2-m-bond100': S['G2-c-bond'], 'G2-8': S['G3-c-x10'], 'G2-9': S['G3-c-t510'], 'G2-2': S['G1-w-2d1d'], 'G2-3': S['G2-c-as110'], 'G2-10': ['xbreak', [6, 3, 5], [7, 3, 5]], 'G2-4': S['G2-c-across'], 'G2-11': S['G3-c-t248'], 'G2-12': ['xdbl', [6, 8], [7, 8]] });
 
+  /* ---- the ways of "today's skill first" (fluency/today-G1.json, build_nf_today.py): each names its way and examples there */
+  Object.assign(W, {
+    next10(a) { const o = a % 10, u = 10 - o, t = a + u; return { t: `${a} + □ = ${t}`, q: `${a} + □ = ${t}`, echo: 'Look at the ones. / Make 10.', steps: [[`${a} has ${cnt(o, 'one')}.`, blocks((a - o) / 10, o, { oo: 1 })], [`${o} and ${u} make 10.`, frame(o, u) + E(`${o} + ${O(u)} = 10`)], [`Add ${u}. Get to ${t}.`, line([a, t], [[0, 1, '+' + u]], { ans: 1 }) + E(`${a} + ${A(u)} = ${t}`)]] }; },
+    related(a, b) { const n = a + b; return { t: `${a * 10} + ${b * 10}`, q: `${a} + ${b}, then ${a * 10} + ${b * 10}`, echo: 'Use the small fact. / Then say tens.', steps: [[`Start with ${a} + ${b}.`, frame(a, b) + E(`${a} + ${b} = ${n}`)], ['Now add tens.', blocks(a, 0, { plus: b })], [`${n} tens is ${n * 10}.`, E(`${a * 10} + ${b * 10} = ${A(n * 10)}`)]] }; },
+    family(a, b) { const w = a + b; return { t: `${a} + ${b}`, q: `The family of ${a}, ${b} and ${w}`, echo: 'Add the parts: the whole. / Take a part: the other part.', steps: [[`The parts are ${a} and ${b}. The whole is ${w}.`, parts(w, a, b, a, b)], ['Add the parts. Get the whole.', E(`${B(a)} + ${O(b)} = ${A(w)}`) + E(`${O(b)} + ${B(a)} = ${A(w)}`)], ['Take away a part. Get the other part.', E(`${w} − ${B(a)} = ${A(b)}`) + E(`${w} − ${O(b)} = ${A(a)}`)]] }; },
+    countBack(a, b) { const L = list(a - b, a).split(', ').map(Number), J = Array.from({ length: b }, (_, i) => [b - i, b - i - 1]); return { t: `${a} − ${b}`, q: `${a} − ${b}`, echo: `Start at ${a}. / Count back ${b}.`, steps: [[`Start at ${a}.`, line(L, [], { hide: 0 })], [`Jump back ${b}.`, line(L, J, { hide: 0 })], ['Where do you land?', line(L, J, { ans: 0 }) + E(`${a} − ${b} = ${A(a - b)}`)]] }; },
+    balance(a, b, c) { const n = a + b, z = n - c, q = `${a} + ${b} = ${c} + □`; return { t: q, q, echo: 'Find the total. / Make the other side the same.', steps: [['Find the total you can see.', E(`${a} + ${b} = ${O(n)}`)], [`The other side makes ${n} too.`, parts(n, c, z, c, '?')], [`${c} and ${z} make ${n}.`, E(`${a} + ${b} = ${c} + ${A(z)}`)]] }; },
+    moreBy(a, b) { return { t: `${a} is □ more than ${b}`, q: `${a} is □ more than ${b}`, echo: 'Match them. / Count the extra.', steps: [['Show both numbers.', rows2(a, b)], ['Match one to one.', rows2(a, b, 1)], [`Count the extra: ${a - b}.`, rows2(a, b, 1) + E(`${a} − ${b} = ${A(a - b)}`)]] }; },
+    cmpAdds(a, b, c, d) { const s = a + b, n = c + d, g = s > n ? '>' : '<', q = `${a} + ${b} □ ${c} + ${d}`; return { t: q, q, echo: 'Find both totals. / Then compare.', steps: [['Find both totals.', E(`${a} + ${b} = ${B(s)}`) + E(`${c} + ${d} = ${O(n)}`)], [`Compare ${s} and ${n}.`, rows2(s, n, 1)], [`${s} is ${s > n ? 'greater' : 'less'}. Write the sign.`, E(`${a} + ${b} ${A(g)} ${c} + ${d}`)]] }; },
+    dblHalf(n) { return { t: `Double ${n}`, also: `Half of ${2 * n}`, q: `Double ${n}, half of ${2 * n}`, echo: `Double: two the same. / Half: take one of them.`, steps: [[`Double ${n}: see ${n} two times.`, dots(2, n, i => i ? OR : BL)], [`${n} and ${n} is ${2 * n}.`, E(`${n} + ${n} = ${2 * n}`) + E(`Double ${n} = ${A(2 * n)}`)], [`Half of ${2 * n} is one row.`, dots(2, n, i => i ? '#fff' : BL) + E(`Half of ${2 * n} = ${A(n)}`)]] }; },
+    fromTen(a, b) { const t = a / 10 - 1; return { t: `${a} − ${b}`, q: `${a} − ${b}`, echo: 'Take from one ten. / Use the bond to 10.', steps: [[`Use one ten: 10 − ${b} = ${10 - b}.`, frame(10, 0, { cross: b })], [`${cnt(t, 'ten')} ${t === 1 ? 'stays' : 'stay'}.`, blocks(t, 0)], [`${cnt(t, 'ten')} and ${cnt(10 - b, 'one')}.`, blocks(t, 10 - b) + E(`${a} − ${b} = ${A(a - b)}`)]] }; },
+    back(a, b) { const o = a % 10, r = b - o, t = a - o; return { t: `${a} − ${b}`, q: `${a} − ${b}`, echo: 'Go back to the ten. / Take the rest.', steps: [[`Break ${b} into ${o} and ${r}.`, parts(b, o, r, o, r)], [`Take ${o}. Get to ${t}.`, line([a - b, t, a], [[2, 1, '−' + o]], { real: 1, hide: 0 }) + E(`${a} − ${o} = ${t}`)], [`Take ${r} more.`, line([a - b, t, a], [[2, 1, '−' + o], [1, 0, '−' + r]], { real: 1, ans: 0 }) + E(`${a} − ${b} = ${A(a - b)}`)]] }; },
+    back2(a, b) { const o = b % 10, t = b - o; return { t: `${a} − ${b}`, q: `${a} − ${b}`, echo: 'Take the tens. / Then take the ones.', steps: [[`Break ${b} into ${t} and ${o}.`, parts(b, t, o, t, o)], [`Take the tens: ${t}.`, line([a - b, a - t, a], [[2, 1, '−' + t]], { hide: 0 }) + E(`${a} − ${t} = ${a - t}`)], [`Take the ones: ${o}.`, line([a - b, a - t, a], [[2, 1, '−' + t], [1, 0, '−' + o]], { ans: 0 }) + E(`${a} − ${b} = ${A(a - b)}`)]] }; },
+  });
+
   const norm = s => String(s || '').replace(/ = □$| □$/, '').replace(/\s+/g, ' ');
   function get(id, round) {
     const s = S[id]; if (!s) return null;
     const has = new Set((round || []).map(f => norm(f.t))), all = s.slice(1).map(a => W[s[0]](...a)), turn = c => { const m = /^(\d+) ([+×]) (\d+)$/.exec(norm(c.t)); return m ? `${m[3]} ${m[2]} ${m[1]}` : ''; };
     return all.find(c => !c.t || (!has.has(norm(c.t)) && !has.has(turn(c)))) || all[all.length - 1];
   }
-  window.AwsajNFCards = { get, ids: Object.keys(S), all: id => S[id].slice(1).map(a => W[S[id][0]](...a)) };
+  // a way with its own examples ([way, [numbers], ...]): the first example whose numbers are in no problem of the round
+  // (a card with words or a picture in place of a sum gives its numbers in c.k)
+  function way(spec, round) {
+    const key = t => (String(t).match(/\d+/g) || []).map(Number).sort((a, b) => a - b).join(), has = new Set(round.map(f => key(f.g ? JSON.stringify(f.g) + f.t : f.t)));
+    const all = spec.slice(1).map(a => W[spec[0]](...a)); return all.find(c => { const k = key(c.k ? c.k.join(' ') : c.t); return !(k && has.has(k)) && !(c.also && has.has(key(c.also))); }) || null;
+  }
+  // a lesson of fluency/today-<grade>.json as it is saved (build_nf_today.py pack: a text used often is a number in d.s) -> {name, card, sets}
+  const unpack = d => { const S = d.s || [], u = x => typeof x === 'number' ? S[x] : x;
+    return { name: d.name, card: d.card, sets: d.sets.map(L => L.map(([t, a, x]) => { const p = [u(t), a]; if (x) { if (Array.isArray(x)) { const g = { k: 'pic', n: u(x[0]), v: x[1] }; if (x[2] != null && x[2] !== '') g.say = u(x[2]); if (x[3] != null && x[3] !== '') g.how = u(x[3]); p.push({ g }); } else p.push(x); } return p; })) }; };
+  /* pictures for a problem of today's skill: {g: {k: 'pic', n: name, v: [numbers]}} (numfluency.js gPic). A grade adds its own
+     ways and pictures in nftoday-<grade>.js: AwsajNFCards.add(kit => ({ways: {...}, pics: {...}})) */
+  const PIC = { frame, twoFrames, dots, rows2, line, blocks, bar, parts, grid, table };
+  const kit = { BL, OR, INK, DB, DO, N, sum, rnd, fr, fx, E, A, B, O, svg, T, R, C, X, jumpHead, frame, twoFrames, dots, rows2, line, blocks, bar, parts, grid, area, split, table, PL, ONE, lg, cnt, list, W };
+  const add = f => { const x = f(kit); Object.keys(x.ways || {}).concat(Object.keys(x.pics || {})).forEach(k => { if (W[k] || PIC[k]) throw new Error('nfcards: the name ' + k + ' is taken'); }); Object.assign(W, x.ways); Object.assign(PIC, x.pics); };
+  window.AwsajNFCards = { get, way, add, unpack, has: k => !!W[k], pic: (n, v) => PIC[n] ? PIC[n](...v) : '', hasPic: n => !!PIC[n], ids: Object.keys(S), all: id => S[id].slice(1).map(a => W[S[id][0]](...a)) };
 })();
