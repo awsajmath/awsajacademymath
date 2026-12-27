@@ -90,7 +90,7 @@
     }
     return null;
   }
-  // One of the first three tools stays as it was when the new steps do not say every number, yes, no, true or false of the answer (no steps are better than half the steps).
+  // One of the first three tools stays as it was when the new steps do not say every number, yes, no, true or false of the answer, or when the answer is not on the page (no steps are better than half the steps).
   // Called once, by the last of these files
   const own = new Map(Object.values(TK.defs).map(d => [d, d.demo])), digits = t => String(t).replace(/<[^>]*>/g, ' ').replace(/(\d),(?=\d{3})/g, '$1').match(/\d+(?:\.\d+)?/g) || [];
   // (a sharing tool opens as equal groups, _noRedirect: it is the same button)
@@ -101,7 +101,7 @@
     const r = now.call(this, ctx, P); if (!r || ctx.part || !P || P.again || !inRow(ctx.loaded)) return r;
     try {
       const all = r.steps.map(x => x.say).join(' ') + ' ' + (typeof r.eq === 'function' ? r.eq(true) : ''), said = digits(all), at = infoOf(P).at.replace(/\([^)]*\)/g, ' ');
-      if (digits(at).every(n => said.includes(n)) && (at.toLowerCase().match(/\b(?:yes|no|true|false|always|sometimes|never)\b/g) || []).every(w => new RegExp('\\b' + w + '\\b').test(all.toLowerCase()))) return r;
+      if (at.trim() && digits(at).every(n => said.includes(n)) && (at.toLowerCase().match(/\b(?:yes|no|true|false|always|sometimes|never)\b/g) || []).every(w => new RegExp('\\b' + w + '\\b').test(all.toLowerCase()))) return r;
     } catch (e) { return r; }
     return was ? was.call(this, ctx, P) : null; }; });
   const seen = new Set();
