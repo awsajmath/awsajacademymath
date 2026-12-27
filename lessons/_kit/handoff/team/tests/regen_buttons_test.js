@@ -25,7 +25,7 @@ const sbPress = id => { const b = document.querySelector(`#sbar [data-sb="${id}"
 const PORT = +(process.argv[2] || 8977), SHOTS = process.argv[3] || '';
 let fails = 0, passes = 0;
 const ok = (c, m) => { if (c) passes++; else { fails++; console.log('  FAIL', m); } };
-const CASES = [['g2-compare-numbers-to-1000', 'g2'], ['g3-round-to-the-nearest-10', 'g3']];
+const CASES = [['g2-compare-numbers-to-1000', 'g2'], ['g3-6-times-table-and-division-facts', 'g3']];
 const wait = ms => new Promise(r => setTimeout(r, ms));
 
 // in the page: every visible cluster on the slide shown (or the sheet): size, and what it covers (its own check, not the module's)
