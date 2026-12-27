@@ -33,8 +33,9 @@
     sticker: c => `<path d="M50 8 l11 26 l28 2 l-21 18 l7 28 l-25 -15 l-25 15 l7 -28 l-21 -18 l28 -2z" fill="${c}" ${SW}/>`,
   };
   const COL = { bird: '#4a90e2', sweet: '#ec4f9b', balloon: '#e53935', sticker: '#f5c518' };
-  function pic(kind, x, y, s) {
+  function pic(kind, x, y, s, col) {
     const k = String(kind || 'counter').toLowerCase();
+    const sa = window.AwsajSlide && window.AwsajSlide.art(k, col); if (sa) return `<svg x="${x}" y="${y}" width="${s}" height="${s}" viewBox="0 0 100 100" overflow="visible">${sa}</svg>`;
     if (OWN[k] && !P1.hasKind(k)) return `<svg x="${x}" y="${y}" width="${s}" height="${s}" viewBox="0 0 100 100" overflow="visible">${OWN[k](COL[k])}</svg>`;
     return P1.pic(k, P1.kindCol(k), x, y, s);
   }
@@ -98,7 +99,8 @@
       let nb = false;
       if (qb && !Number.isFinite(ans)) { let t = ''; try { t = TK.textOf(TK.probEl()); } catch (e) { t = ''; } const r = nowOf(cfg._words || t); if (r != null && (act === 'leave' ? r <= a : r >= a)) b = Math.abs(r - a); else nb = true; }
       if (act === 'leave') b = Math.min(b, a); else b = Math.min(b, 20 - a);
-      const s = { scene: String(cfg.scene || 'plate'), item: String(cfg.item || 'counter'), a, b, act, qa, qb, nb, ph: 0, cnt: 0, rev: {} };
+      const SL = window.AwsajSlide, own = SL ? SL.story(cfg.item || 'counter', a, b) : {};      // the slide's own thing: 3 strawberries, not 3 apples
+      const s = { scene: String(cfg.scene || 'plate'), item: String(own.item || cfg.item || 'counter'), cols: act === 'leave' ? null : own.cols || null, a, b, act, qa, qb, nb, ph: 0, cnt: 0, rev: {} };
       s.in = itemsAt(s, 0);
       if (!cfg.hideNow) s.rev.n = true;
       if (!qb) s.rev.b = true;
@@ -195,7 +197,7 @@
         const hideQ = mover && s.qb && !ctx.shown('b') && s.ph > 0 && show;
         g += `<g data-it="${i}" class="sm-it"><rect class="w2-hit" x="${x - 4}" y="${y - 4}" width="${z + 8}" height="${z + 8}" rx="12" fill="transparent"/>` +
           (ring && inn ? `<circle cx="${x + z / 2}" cy="${y + z / 2}" r="${z * 0.6}" fill="${ring[0]}" stroke="${ring[1]}" stroke-width="3"/>` : '') +
-          `<g opacity="${!inn ? 0.55 : 1}">${pic(s.item, x, y, z)}</g>` + (hideQ && !inn ? '' : '') + '</g>';
+          `<g opacity="${!inn ? 0.55 : 1}">${pic(s.item, x, y, z, s.cols && s.cols[i < s.a ? 0 : 1])}</g>` + (hideQ && !inn ? '' : '') + '</g>';
         if (s.cb && mover && ctx.mode === 'show') { const c = s.qb ? i - (leave ? s.a - s.b : s.a) + 1 : i + 1, last = s.qb ? c === s.b : i === tot - 1; g += `<g data-cb="${c}" pointer-events="none"><circle cx="${x + z / 2}" cy="${inn ? y - 4 : y + z + 6}" r="${inn ? 16 : 11}" fill="#fff" stroke="#1d2733" stroke-width="2"/><text x="${x + z / 2}" y="${inn ? y + 3 : y + z + 11}" text-anchor="middle" font-size="${inn ? 22 : 15}" font-weight="800" fill="${last ? '#1857b8' : '#1d2733'}">${c}</text></g>`; }
         if (inn && s.cnt) { k++; if (k <= s.cnt) g += `<g data-cn="${k}" pointer-events="none"><circle cx="${x + z / 2}" cy="${y - 6}" r="16" fill="#fff" stroke="#1d2733" stroke-width="2"/><text x="${x + z / 2}" y="${y + 1}" text-anchor="middle" font-size="22" font-weight="800" fill="${k === s.cnt && ctx.shown('n') ? '#1857b8' : '#1d2733'}">${k}</text></g>`; }
       }
