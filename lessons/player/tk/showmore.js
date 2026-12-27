@@ -4,7 +4,7 @@
    Q = { g the grade, k the tool, c its set-up, W the problem's words, X the words with the picture's writing, K the answer key }.
    A rule reads one kind of problem, works the answer out itself, and gives up when the answer key says something else. Rules are tried
    in order. The rules of each tool stand in tk/more/<tool>.js and are put in with AwsajShowMore.add(tool, rules, { g: ['g4'], first: 1 }): g = only in
-   these grades, first = before the ones that are there. AwsajShowMore.kit = the helpers below. A step: { s words, J jumps, n jumps on show, hi numbers to color }. In the words
+   these grades, first = before the ones that are there. AwsajShowMore.kit = the helpers below. A step: { s words, J jumps, n jumps on show, hi numbers to color, qt 1: only those numbers are written }. In the words
    {y:} {o:} {g:} are colored numbers and {a:} is the answer. Test: lessons/_kit/handoff/team/tests/showmore_test.js */
 (function () {
   'use strict';
@@ -54,7 +54,7 @@
   { s: `{a:10} jumps of ${fn(small)} make ${fn(big)}. So ${fn(big)} is {a:10} times ${fn(small)}, and ${fn(small)} is {a:1/10} of ${fn(big)}.`, why: 'Each place is worth 10 times the place on its right.', echo: `${fn(big)} is {b:10 times} ${fn(small)}.`, J: counted(J), lb: 1, hi: on([0, big], Y) }); };
   // z shared into n equal jumps: each is q
   const share = (z, n, q, sum, d, w) => { const F = v => d ? fr(v, d) : fn(v), J = run(0, q, n, 0, ''), cfg = d ? { from: 0, to: Math.max(1, Math.ceil(z - 1e-9)), den: d, labels: 'ends' } : { from: 0, to: z, step: q, labels: [0, z] };
-    return line(cfg, [{ s: `${sum}. The line goes from {y:0} to {y:${F(z)}}.`, J, n: 0, hi: on([0, z], Y) }, { s: `Make ${n} equal jumps to ${F(z)}. How long is 1 jump?`, J: J.map((j, i) => Object.assign({}, j, i ? {} : { t: '?', ans: F(q) })), hi: on([0, z], Y) }],
+    return line(cfg, [{ s: `${sum}. The line goes from {y:0} to {y:${F(z)}}.`, J, n: 0, hi: on([0, z], Y), qt: 1 }, { s: `Make ${n} equal jumps to ${F(z)}. How long is 1 jump?`, J: J.map((j, i) => Object.assign({}, j, i ? {} : { t: '?', ans: F(q) })), hi: on([0, z], Y), qt: 1 }],
       { s: `Each jump is {a:${F(q)}}. So ${sum} = {a:${F(q)}}.${w || ''}`, why: `Check: ${n} jumps of ${F(q)} make ${F(z)}.`, echo: `${n} equal jumps. Each jump is {b:${F(q)}}.`, J: run(0, q, n, 0, F(q)).map((j, i) => i && n > 6 ? Object.assign(j, { t: '' }) : j), hi: on([0, z], Y), lb: 1 }); };
   // n jumps of s from 0 make z. ask 'n': how many jumps; else where we land
   const jumps = (n, s, ask, o) => { o = o || {}; const F = o.d ? v => fr(v, o.d) : o.F || fn, z = rnd(n * s), J = run(0, s, n, 0, n > 8 ? '' : '+' + F(s)), cfg = o.d ? { from: 0, to: Math.max(1, Math.ceil(z - 1e-9)), den: o.d, labels: 'ends' } : { from: 0, to: z, step: s, labels: [0, s, z] };
@@ -63,7 +63,7 @@
     return line(cfg, st, ask === 'n' ? { s: `Count the jumps: {a:${n}}. ${o.end || `So ${F(z)} ÷ ${F(s)} = {a:${n}}.`}`, why: o.why || `${pl(n, 'jump')} of ${F(s)} make ${F(z)}.`, echo: o.echo || `How many jumps of ${F(s)}? {b:${n}}.`, J: counted(J), lb: 1, hi: on([0, z], Y) }
       : { s: `We land on {a:${F(z)}}. ${o.end || `So ${n} × ${F(s)} = {a:${F(z)}}.`}`, why: o.why || `${pl(n, 'equal jump')} of ${F(s)} make ${F(z)}.`, echo: o.echo || `${pl(n, 'jump')} of ${F(s)}. Land on {b:${F(z)}}.`, J, hi: Object.assign(on([0], Y), on([z], A)) }, ask === 'n' ? null : { q: [z] }); };
   // jumps that go on or back one after the other: L = [[size with its sign, words for the step]]; a jump too small to see: null
-  const chain = (a, L, end, o) => { o = o || {}; let x = a; const J = L.map(([d], i) => { const j = jump(x, x + d, i % 3, o.d ? (d < 0 ? '−' : '+') + fr(Math.abs(d), o.d) : null); x = j.b; return j; }), at = J.flatMap(j => [j.a, j.b]), lo = Math.min(...at), hi = Math.max(...at), F = o.d ? v => fr(v, o.d) : fn;
+  const chain = (a, L, end, o) => { o = o || {}; let x = a; const J = L.map(([d], i) => { const j = jump(x, x + d, [0, 1, 0][i % 3], o.d ? (d < 0 ? '−' : '+') + fr(Math.abs(d), o.d) : null); x = j.b; return j; }), at = J.flatMap(j => [j.a, j.b]), lo = Math.min(...at), hi = Math.max(...at), F = o.d ? v => fr(v, o.d) : fn;
     if (hi <= lo || lo < 0 && !o.neg || J.some(j => Math.abs(j.b - j.a) < (hi - lo) * 0.018)) return null;
     const cfg = o.cfg || (o.d ? { from: Math.max(0, Math.floor(lo)), to: Math.max(1, Math.ceil(hi - 1e-9)), den: o.d, labels: 'ends' } : { from: a === 0 || lo < (hi - lo) * 0.3 ? 0 : rnd(lo - (hi - lo) * 0.06), to: rnd(hi + (hi - lo) * 0.06), open: true });
     return line(cfg, [{ s: o.lead || `Start at {y:${F(a)}}.`, J, n: 0, hi: on([a], Y) }].concat(L.map(([d, w], i) => ({ s: w || `Jump ${d < 0 ? 'back' : 'on'} {${'ogo'[i % 3]}:${F(Math.abs(d))}}.`, J, n: i + 1, hi: on([a], Y) }))), Object.assign({ J, hi: Object.assign(on([a], Y), on([x], A)) }, end), { q: [x], names: o.d ? Object.fromEntries(at.map(v => [rnd(v), fr(v, o.d)])) : null }); };
