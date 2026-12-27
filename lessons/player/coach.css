@@ -168,9 +168,18 @@ html.ly44 #coachRow #partbar.ly-t6 .pb-nx{display:none}
 html.coach.ly44 #coachRow #partbar.ly-t6 .pb-part{padding:0 4px;gap:4px}
 html.coach.ly44 #coachRow #partbar.ly-t6 .pb-name{font-size:13px}
 html.coach.ly44 #coachRow #partbar.ly-t6 .pb-dot{width:8px;height:8px}
+/* a 1280 px screen: less room round the groups, then "Core" and "Then" alone, so Homework is never cut off at the end */
+html.coach.ly44 #coachRow #partbar.ly-t8 .pb-gb{padding:0 3px}
+html.coach.ly44 #coachRow #partbar.ly-t8 .pb-hwy{padding-left:4px;padding-right:4px}
+html.coach.ly44 #coachRow #partbar.ly-t9 .pb-chip{padding:0 4px}
+html.coach.ly44 #coachRow #partbar.ly-t9 .pb-part{padding:0 3px}
+html.coach.ly44 #coachRow #partbar.ly-t9 .pb-chip>span+span{display:none}
 /* the lesson clock, the Stations timer and the fold button at the right end */
 html.ly44 #coachRow #stChip{height:38px;margin:0;border:2px solid var(--ly-ink);background:#fff}
 html.ly44 #coachRow #stChip.off{width:40px}
+/* the row is 38 px high; a finger gets 46: the tap area goes 4 px over the button's edge */
+html.ly44 #coachRow :is(#flFin,#stChip,#coachChip,#coachTopT){position:relative}
+html.ly44 #coachRow :is(#flFin,#stChip,#coachChip,#coachTopT)::before{content:'';position:absolute;left:-2px;right:-2px;top:-6px;bottom:-6px}
 html.ly44 #coachChip{height:38px;margin:0;padding:0 10px 4px 8px;border:2px solid var(--ly-ink);border-radius:7px;background:#fff;gap:6px}
 html.ly44 #coachChip .ch-t{display:flex;flex-direction:column;align-items:flex-start;line-height:1}
 html.ly44 #coachChip .ch-k{font:700 12px/1 Archivo,Lexend,sans-serif;letter-spacing:0;text-transform:none;color:#5d544c;margin-bottom:2px}

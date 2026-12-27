@@ -7,6 +7,14 @@
 //          the piece and its color goes with it; pen, eraser, Undo and Clear; the step buttons work and each step keeps its own ink
 // fluency  Number Fluency rounds: the pen rail, Magic on a number, pen, eraser, Undo, Clear; the buttons under the pen work
 require('./teacher_view.js');
+// a round starts with 4 problems on today's skill (27 Dec): play them, then the time is asked
+const pastToday = async p => {
+  const q = s => p.locator('#nfRoot ' + s), ask = q('[data-act=asksec]').first();
+  for (let i = 0; i < 8 && !await ask.isVisible(); i++) {
+    const b = q('[data-act=cardgo]:visible, [data-act=next]:visible, [data-act=fnext]:visible').first(); if (!await b.count()) { await p.waitForTimeout(500); continue; }
+    await b.click(); await p.waitForTimeout(400);
+  }
+};
 require('./tools_ready.js');
 const { chromium } = require('playwright');
 const PORT = process.argv[2] || '8000', BASE = `http://127.0.0.1:${PORT}/`, ONLY = (process.argv[3] || '').split(',').filter(Boolean);
@@ -115,7 +123,7 @@ const parts = {
     const p = await open(b, 'g2-add-fractions'), R = f => p.evaluate(`(${f})(document.getElementById('nfRoot').shadowRoot)`), st = () => p.evaluate(() => AwsajNFPens.state()), rail = k => p.click(`#nfRoot .nfp [data-p=${k}]`);
     await p.evaluate(() => document.querySelector('[data-sw=nf]').click()); await wait(1800);
     ok(await R(r => r.querySelector('.nfp').hidden), 'fluency: no pen rail beside the Number Fluency menus');
-    await R(r => [...r.querySelectorAll('[data-act=rddrill]')][1].click()); await wait(300); await R(r => r.querySelector('.fdgo').click()); await wait(700); await p.locator('#nfRoot [data-act=asksec][data-v="7"]').click(); await wait(900);
+    await R(r => [...r.querySelectorAll('[data-act=rddrill]')][1].click()); await wait(300); await R(r => r.querySelector('.fdgo').click()); await wait(700); await pastToday(p); await p.locator('#nfRoot [data-act=asksec][data-v="7"]').click(); await wait(900);
     await R(r => { const c = r.querySelector('[data-act=cardgo]'); if (c) c.click(); });
     await p.waitForFunction(() => document.getElementById('nfRoot').shadowRoot.querySelector('.nf.full .box .fact'), null, { timeout: 9000 }); await wait(300);
     ok(await R(r => !r.querySelector('.nfp').hidden), 'fluency: the pen rail stands beside a round');
@@ -130,7 +138,7 @@ const parts = {
     await rail('eraser'); await drag(p, 360, 690, 0, 50); ok((await st()).ink === 0, 'fluency: the eraser rubs the line out');
     await rail('undo'); ok((await st()).ink === 1, 'fluency: Undo brings it back'); await rail('clear'); s = await st(); ok(!s.ink && !Object.keys(s.marks).length, 'fluency: Clear clears the ink and the colors');
     for (const t of ['pen', 'magic']) { await rail(t); const on = (await st()).tool; await rail(t); ok(on === t && (await st()).tool === 'point', `fluency: a second tap turns ${t} off`); }
-    await R(r => r.querySelector('[data-act=fnext]').click()); await wait(300); await R(r => r.querySelector('[data-act=stop]').click()); await wait(300);
+    await R(r => r.querySelector('[data-act=fnext], [data-act=done]').click()); await wait(300); await R(r => { const c = r.querySelector('[data-act=stop]'); if (c) c.click(); }); await wait(300);
     ok(await R(r => r.querySelector('.nfp').hidden), 'fluency: the rail goes when the round stops');
     ok(!p.errs.length, 'fluency: no page errors ' + p.errs.join(' | ').slice(0, 200));
   }
