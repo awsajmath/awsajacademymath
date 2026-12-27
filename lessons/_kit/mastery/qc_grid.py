@@ -47,9 +47,9 @@ class Gr:
         X, Y = g.X, g.Y; o = ''
         n = (lambda x, y, t, a='middle': lt(x, y, t, g.z, '#333', a).replace('stroke-width="4"', 'stroke-width="2.5"')) if g.neg else (lambda x, y, t, a='middle': tx(round(x, 1), round(y, 1), t, g.z, '#333', a))
         for i in range(g.x0, g.x1 + 1):
-            if i or not g.neg: v = n(X(i), Y(0) + g.z + (1.5 if g.neg else 3), m(i)); o += n(X(i), Y(0) - 4, m(i)) if g.neg and on(v, dots) and not on(n(X(i), Y(0) - 4, m(i)), dots) else v
+            if i or not g.neg: v = n(X(i), Y(0) + g.z + (.6 if g.neg and g.s < 16 else 1.5 if g.neg else 3), m(i)); o += n(X(i), Y(0) - 4, m(i)) if g.neg and on(v, dots) and not on(n(X(i), Y(0) - 4, m(i)), dots) else v
         for j in range(g.y0, g.y1 + 1):
-            if j: v = n(X(0) - (3.5 if g.neg else 5), Y(j) + g.z * .36, m(j), 'end'); w = n(X(0) + 3.5, Y(j) + g.z * .36, m(j), 'start'); o += w if g.neg and on(v, dots) and not on(w, dots) else v
+            if j: v = n(X(0) - (3.5 if g.neg else 5), Y(j) + g.z * .36 + (.9 if j == -1 and g.neg and g.s < 16 else 0), m(j), 'end'); w = n(X(0) + 3.5, Y(j) + g.z * .36, m(j), 'start'); o += w if g.neg and on(v, dots) and not on(w, dots) else v
         return o
     def dot(g, p, n='', c='#111', mid=None):
         """a point and its letter; mid = the middle of its shape: the letter stands outside"""
@@ -285,7 +285,7 @@ def tshape(s, done=0, draw=False, tell=False):
     """tell: write the new vertices; else draw the new shape; on squares only, a plain picture asks for the move"""
     X = None
     while not X: k, S = s.shape(('triangle', 'rectangle')); X = fit(s, S)
-    (dx, dy), T = X; g = s.g(); W = way(dx, dy); o = mid(S); N = 'ABCD'[:len(S)]; let = lambda R, c, u='': ''.join(g.dot(p, n + u, c, mid(R)) for p, n in zip(R, N)); fig = g.svg(g.poly(S, '#111', '#9993') + (let(S, '#111') if s.axes else '')); key = g.svg(g.poly(S, '#111', '#9993') + g.move(S[0], dx, dy) + g.poly(T, GR, HH) + (let(S, '#111') if s.axes else ''))
+    (dx, dy), T = X; g = s.g(); W = way(dx, dy); o = mid(S); N = 'ABCD'[:len(S)]; let = lambda R, c, u='': ''.join(g.dot(p, n + u, c, mid(R)) for p, n in zip(R, N)); fig = g.svg(g.poly(S, '#111', '#9993') + (let(S, '#111') if s.axes else '')); key = g.svg(g.poly(S, '#111', '#9993') + g.poly(T, GR, HH) + g.move(S[0], dx, dy) + (let(S, '#111') if s.axes else ''))
     t = [qg(list(zip(S, N)), mv='slide', dx=dx, dy=dy, **(dict(wd='math') if s.axes else dict(plain=True)))]; L3 = [nc(q, 'the new ' + n) for q, n in zip(T, N)]
     if s.axes:
         F = AND([C(q) for q in T]); how = [f'Move 1 corner: A [[w|{C(T[0])}]]', 'Move every corner: ' + ', '.join(N[1:]), 'Join them: ' + ', '.join(f'{n} [[{C(q)}]]' for q, n in zip(T[1:], N[1:]))]; say = (f'Every vertex goes {W}.', f'The new vertices are [{F}].'); st = C(T[-1]); t[0]['fin'] = dict(say=f'Join them. The new vertices are [{F}].')
