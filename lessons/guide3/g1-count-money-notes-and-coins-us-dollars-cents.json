@@ -219,20 +219,20 @@
   },
   {
    "n": 25,
-   "say": "Add the 2 notes. The coins make QR 1.",
-   "ask": "How many riyals do the 2 coins make?",
-   "look_for": {
-    "right": "QR 10 + QR 5 + 50 dh + 50 dh = QR 16 · QR 10 + QR 1 + 50 dh + 50 dh = QR 12 · QR 50 + QR 5 + 50 dh + 50 dh = QR 56. The totals can be QR 7, 12, 16, 52, 56 or 61.",
-    "mistake": "Adds 50 and 50 to the riyals."
-   }
-  },
-  {
-   "n": 26,
    "say": "Count the notes first, then the coins.",
    "ask": "What do 2 coins of 50 dh make?",
    "look_for": {
     "right": "QR 21 and 25 dh",
     "mistake": "Writes QR 20 and 125 dh, not making QR 1 with the coins."
+   }
+  },
+  {
+   "n": 26,
+   "say": "Add the 2 notes. The coins make QR 1.",
+   "ask": "How many riyals do the 2 coins make?",
+   "look_for": {
+    "right": "QR 10 + QR 5 + 50 dh + 50 dh = QR 16 · QR 10 + QR 1 + 50 dh + 50 dh = QR 12 · QR 50 + QR 5 + 50 dh + 50 dh = QR 56. The totals can be QR 7, 12, 16, 52, 56 or 61.",
+    "mistake": "Adds 50 and 50 to the riyals."
    }
   }
  ]

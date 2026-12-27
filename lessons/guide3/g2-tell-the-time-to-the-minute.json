@@ -219,15 +219,6 @@
   },
   {
    "n": 25,
-   "say": "The hour hand is going to the next hour.",
-   "ask": "Which hour is the hour hand going to?",
-   "look_for": {
-    "right": "3; 3",
-    "mistake": "Writes 2: names the hour just gone."
-   }
-  },
-  {
-   "n": 26,
    "say": "Count the marks from the hand on to the 12.",
    "ask": "What time is it?",
    "look_for": {
@@ -236,12 +227,21 @@
    }
   },
   {
-   "n": 27,
+   "n": 26,
    "say": "Read the time on the card, then draw the minute hand first.",
    "ask": "Where does the minute hand go?",
    "look_for": {
     "right": "minute hand on 10; hour hand between 4 and 5",
     "mistake": "Puts the minute hand on 5: reads the 50 as 5."
+   }
+  },
+  {
+   "n": 27,
+   "say": "The hour hand is going to the next hour.",
+   "ask": "Which hour is the hour hand going to?",
+   "look_for": {
+    "right": "3; 3",
+    "mistake": "Writes 2: names the hour just gone."
    }
   },
   {

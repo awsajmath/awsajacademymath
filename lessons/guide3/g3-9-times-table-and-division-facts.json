@@ -183,15 +183,6 @@
   },
   {
    "n": 21,
-   "say": "Count in 9s to check each number.",
-   "ask": "Is 59 in the 9s count?",
-   "look_for": {
-    "right": "a) 45, c) 63 and d) 81",
-    "mistake": "Circles 59: thinks a number with a 9 in it is a multiple of 9."
-   }
-  },
-  {
-   "n": 22,
    "say": "Think of the 9s fact for each one.",
    "ask": "How many 9s make 45?",
    "look_for": {
@@ -200,12 +191,21 @@
    }
   },
   {
-   "n": 23,
+   "n": 22,
    "say": "Count in 9s to fill the track.",
    "ask": "What is 27 + 9?",
    "look_for": {
     "right": "9; 36; 54",
     "mistake": "Writes 35: adds 8, not 9."
+   }
+  },
+  {
+   "n": 23,
+   "say": "Count in 9s to check each number.",
+   "ask": "Is 59 in the 9s count?",
+   "look_for": {
+    "right": "a) 45, c) 63 and d) 81",
+    "mistake": "Circles 59: thinks a number with a 9 in it is a multiple of 9."
    }
   },
   {

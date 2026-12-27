@@ -192,6 +192,15 @@
   },
   {
    "n": 22,
+   "say": "Now try this one on your own.",
+   "ask": "How far is 1 km?",
+   "look_for": {
+    "right": "m (about 100 m). A km is 1,000 m: too long.",
+    "mistake": "Circles km: thinks a big thing needs the biggest unit."
+   }
+  },
+  {
+   "n": 23,
    "say": "Think about each object.",
    "ask": "Is a door about 2 km tall?",
    "look_for": {
@@ -200,7 +209,7 @@
    }
   },
   {
-   "n": 23,
+   "n": 24,
    "say": "Match each object to a unit.",
    "ask": "What unit is best for a road?",
    "look_for": {
@@ -209,21 +218,12 @@
    }
   },
   {
-   "n": 24,
+   "n": 25,
    "say": "Hamad picks a unit for the mass of a car.",
    "ask": "Is Hamad right?",
    "look_for": {
     "right": "No. A gram is very light, so the number is huge (about 1,000,000 g). Use t (about 1 t) or kg.",
     "mistake": "Says yes: thinks the smallest unit is always the best one."
-   }
-  },
-  {
-   "n": 25,
-   "say": "Now try this one on your own.",
-   "ask": "How far is 1 km?",
-   "look_for": {
-    "right": "m (about 100 m). A km is 1,000 m: too long.",
-    "mistake": "Circles km: thinks a big thing needs the biggest unit."
    }
   },
   {

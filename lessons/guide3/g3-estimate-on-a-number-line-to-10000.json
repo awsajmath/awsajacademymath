@@ -201,6 +201,24 @@
   },
   {
    "n": 23,
+   "say": "The arrow is just past the middle.",
+   "ask": "Is the arrow closer to 5,000 or 10,000?",
+   "look_for": {
+    "right": "Closer to 5,000: about 6,000.",
+    "mistake": "Writes 10,000 because it is past the middle."
+   }
+  },
+  {
+   "n": 24,
+   "say": "Match each number to an arrow.",
+   "ask": "Which number is nearly 10,000?",
+   "look_for": {
+    "right": "A = 1,100 · B = 3,200 · C = 9,800",
+    "mistake": "Mixes up A and B: does not see the smaller number is further left."
+   }
+  },
+  {
+   "n": 25,
    "say": "Use the midpoint 3,500 to place each number.",
    "ask": "How far is 3,450 from 3,500?",
    "look_for": {
@@ -209,30 +227,12 @@
    }
   },
   {
-   "n": 24,
+   "n": 26,
    "say": "Only the midpoint is marked, so estimate each arrow.",
    "ask": "Which arrow is nearly at the end?",
    "look_for": {
     "right": "About A = 1,000, B = 7,000, C = 9,900",
     "mistake": "Says B is about 5,000: reads the nearest number marked."
-   }
-  },
-  {
-   "n": 25,
-   "say": "The 2 halves of the line are equal.",
-   "ask": "How far is it from the midpoint to the end?",
-   "look_for": {
-    "right": "0, midpoint 2,500, end 5,000 · 0, midpoint 2,200, end 4,400 · 0, midpoint 2,900, end 5,800. The end is double the midpoint.",
-    "mistake": "Adds 1,000 to the midpoint to find the end."
-   }
-  },
-  {
-   "n": 26,
-   "say": "The arrow is just past the middle.",
-   "ask": "Is the arrow closer to 5,000 or 10,000?",
-   "look_for": {
-    "right": "Closer to 5,000: about 6,000.",
-    "mistake": "Writes 10,000 because it is past the middle."
    }
   },
   {
@@ -246,11 +246,11 @@
   },
   {
    "n": 28,
-   "say": "Match each number to an arrow.",
-   "ask": "Which number is nearly 10,000?",
+   "say": "The 2 halves of the line are equal.",
+   "ask": "How far is it from the midpoint to the end?",
    "look_for": {
-    "right": "A = 1,100 · B = 3,200 · C = 9,800",
-    "mistake": "Mixes up A and B: does not see the smaller number is further left."
+    "right": "0, midpoint 2,500, end 5,000 · 0, midpoint 2,200, end 4,400 · 0, midpoint 2,900, end 5,800. The end is double the midpoint.",
+    "mistake": "Adds 1,000 to the midpoint to find the end."
    }
   }
  ]

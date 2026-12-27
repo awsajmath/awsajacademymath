@@ -16,7 +16,7 @@ const TYPE = { '.html': 'text/html', '.css': 'text/css', '.js': 'text/javascript
 // the test of fit_cells.js (null when a problem fits its box), read from there so that both agree
 const F = fs.readFileSync(path.join(__dirname, 'fit_cells.js'), 'utf8'), INSIDE = F.slice(F.indexOf('  const textRects = el'), F.indexOf('  const px = e =>'));
 
-const PICK = 'padding:.6mm 4mm;font-size:13pt;line-height:1.2', LINE = 'margin:0;font-size:16pt;line-height:1.35';   // True / False boxes on a page with little room
+const PICK = 'padding:1.2mm 5mm;font-size:13pt;line-height:1.2;min-height:0', LINE = 'margin:1mm 0;font-size:16pt;line-height:1.35';   // True / False boxes on a page with little room
 
 const balance = `((ids, ROOM, GROW) => {
   const mm = 96 / 25.4, out = { rows: [], svg: {}, vis: {}, lch: {}, grid: [], pick: [], left: [] };
@@ -73,9 +73,10 @@ ${INSIDE}
     if (h.some((v, i) => v !== H[i])) out.rows.push({ bi: B.map(b => b.dataset.bi), H, R: h.map(r => +r.toFixed(3)) });
     if (GROW) for (const c of mine) {
       const P = pics(c), v = P.length === 1 && P[0].closest('.vis'); if (!v || bad(c)) continue;
-      const s = P[0], S = R(s), n = parseFloat(s.getAttribute('width')) || s.viewBox.baseVal.width, had = s.style.cssText;
-      const k = Math.min((R(v).height - 8) / S.height, R(c).width * .9 / S.width, n * 1.05 / S.width); if (!(k > 1.15)) continue;
-      size(s, k); if (bad(c) || R(s).bottom > R(v).bottom + 1) { s.style.cssText = had; delete out.svg[s.dataset.wp]; }
+      const s = P[0], n = parseFloat(s.getAttribute('width')) || s.viewBox.baseVal.width, W0 = R(s).width, had = s.style.cssText, row = R(c.closest('.blk') || c).height;
+      const most = Math.min(Math.max(n * 1.05, R(c).width * .75), R(c).width * .9, R((v.closest('.mleft, td, [style*="table-cell"]') || c)).width - 6); let W = W0;
+      while (W * 1.06 <= most && R(s).height * 1.06 <= row * .55) { const st = s.style.cssText; size(s, 1.06); if (bad(c)) { s.style.cssText = st; break; } W = R(s).width; }
+      if (W < W0 * 1.12) { s.style.cssText = had; delete out.svg[s.dataset.wp]; } else out.svg[s.dataset.wp] = [R(s).width, R(s).height];
     }
     if (!GROW) for (const c of mine) {                                            // a small picture grows, up to its own size
       const P = pics(c); if (P.length !== 1 || bad(c)) continue;
@@ -84,7 +85,7 @@ ${INSIDE}
       if (W < W0 * 1.12 && W > W0) back();
     }
     // the PDF printer does not make a wide picture narrower to fit: every picture says its real size
-    if (!GROW) for (const c of mine) for (const s of pics(c)) { const w = R(s); if (!out.svg[s.dataset.wp] && Math.abs((/px$/.test(s.style.width) ? parseFloat(s.style.width) : 0) - w.width) > 2) out.svg[s.dataset.wp] = [w.width, w.height]; }
+    for (const c of mine) for (const s of pics(c)) { const w = R(s); if (!out.svg[s.dataset.wp] && Math.abs((/px$/.test(s.style.width) ? parseFloat(s.style.width) : 0) - w.width) > 2) out.svg[s.dataset.wp] = [w.width, w.height]; }
   });
   function size(s, k) { const r = R(s), w = r.width * k, t = r.height * k; ['width', 'height', 'min-height', 'max-width', 'max-height'].forEach((p, i) => s.style.setProperty(p, [w + 'px', t + 'px', '0', 'none', 'none'][i], 'important')); if (k < 1 && s.closest('.vis')) { s.closest('.vis').style.minHeight = '0'; out.vis[s.dataset.wp] = 1; } out.svg[s.dataset.wp] = [w, t]; }
   return out;

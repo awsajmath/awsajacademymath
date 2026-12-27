@@ -193,6 +193,15 @@
   {
    "n": 22,
    "say": "Use the bar model on your own.",
+   "ask": "Is 34 the whole or a part?",
+   "look_for": {
+    "right": "26 (check: 26 + 8 = 34)",
+    "mistake": "Does the same operation, not the inverse: n = 42."
+   }
+  },
+  {
+   "n": 23,
+   "say": "Use the bar model on your own.",
    "ask": "Is 42 the whole or a part?",
    "look_for": {
     "right": "7 (check: 6 × 7 = 42)",
@@ -200,7 +209,7 @@
    }
   },
   {
-   "n": 23,
+   "n": 24,
    "say": "Use the bar model on your own.",
    "ask": "Is n the whole or a part?",
    "look_for": {
@@ -209,7 +218,7 @@
    }
   },
   {
-   "n": 24,
+   "n": 25,
    "say": "n is the whole bar. The 2 parts are eaten and left.",
    "ask": "If Ali eats 5, how do you find n?",
    "look_for": {
@@ -218,21 +227,12 @@
    }
   },
   {
-   "n": 25,
+   "n": 26,
    "say": "Use the bar model on your own.",
    "ask": "Is 16 + 6 = 10?",
    "look_for": {
     "right": "4 (False: the inverse of + 6 is − 6, n = 10 − 6 = 4)",
     "mistake": "Circles True: does not put 16 back in."
-   }
-  },
-  {
-   "n": 26,
-   "say": "Use the bar model on your own.",
-   "ask": "Is 34 the whole or a part?",
-   "look_for": {
-    "right": "26 (check: 26 + 8 = 34)",
-    "mistake": "Does the same operation, not the inverse: n = 42."
    }
   }
  ]

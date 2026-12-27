@@ -192,6 +192,15 @@
   },
   {
    "n": 22,
+   "say": "Count the sides to name the shape.",
+   "ask": "What is the name of the shape?",
+   "look_for": {
+    "right": "hexagon",
+    "mistake": "Writes pentagon: misses one side when counting."
+   }
+  },
+  {
+   "n": 23,
    "say": "Put 6 vertices on dots, then join them with a ruler.",
    "ask": "How many sides does a hexagon have?",
    "look_for": {
@@ -200,7 +209,7 @@
    }
   },
   {
-   "n": 23,
+   "n": 24,
    "say": "A polygon is closed and has only straight sides.",
    "ask": "Which shapes are polygons?",
    "look_for": {
@@ -209,21 +218,12 @@
    }
   },
   {
-   "n": 24,
+   "n": 25,
    "say": "A polygon has only straight sides.",
    "ask": "Why is this shape not a polygon?",
    "look_for": {
     "right": "straight (it has a curved side)",
     "mistake": "Writes closed: but the shape is closed; the curved side is the problem."
-   }
-  },
-  {
-   "n": 25,
-   "say": "Count the sides to name the shape.",
-   "ask": "What is the name of the shape?",
-   "look_for": {
-    "right": "hexagon",
-    "mistake": "Writes pentagon: misses one side when counting."
    }
   },
   {

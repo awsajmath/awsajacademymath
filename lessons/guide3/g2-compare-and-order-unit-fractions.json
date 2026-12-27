@@ -201,20 +201,20 @@
   },
   {
    "n": 23,
-   "say": "Mo says 1/10 is greater than 1/6, so let's look at the bars.",
-   "ask": "Why is Mo wrong?",
-   "look_for": {
-    "right": "1/10 is smaller than 1/6 because tenths are smaller parts than sixths.",
-    "mistake": "Saying 1 tenth is bigger because 10 is bigger."
-   }
-  },
-  {
-   "n": 24,
    "say": "The biggest denominator is the smallest fraction.",
    "ask": "Which fraction is the smallest?",
    "look_for": {
     "right": "1/9 , 1/7 , 1/3 , 1/2",
     "mistake": "Ordering by the denominators: 1 half first."
+   }
+  },
+  {
+   "n": 24,
+   "say": "Mo says 1/10 is greater than 1/6, so let's look at the bars.",
+   "ask": "Why is Mo wrong?",
+   "look_for": {
+    "right": "1/10 is smaller than 1/6 because tenths are smaller parts than sixths.",
+    "mistake": "Saying 1 tenth is bigger because 10 is bigger."
    }
   },
   {

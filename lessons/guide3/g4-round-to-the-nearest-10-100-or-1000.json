@@ -192,24 +192,6 @@
   },
   {
    "n": 22,
-   "say": "Halfway goes to the next multiple.",
-   "ask": "Which numbers round to 830?",
-   "look_for": {
-    "right": "828, 825, 831",
-    "mistake": "Circles 835: forgets that halfway rounds up, so 835 goes to 840."
-   }
-  },
-  {
-   "n": 23,
-   "say": "Find the 2 multiples of 1,000 that 7,638 is between.",
-   "ask": "Is Khalid right?",
-   "look_for": {
-    "right": "False. 7,638 rounds to 8,000.",
-    "mistake": "Circles True: changes only one digit."
-   }
-  },
-  {
-   "n": 24,
    "say": "Only the rounding place changes; the rest become zeros.",
    "ask": "What is 326,482 to the nearest 10, 100 and 1,000?",
    "look_for": {
@@ -218,7 +200,7 @@
    }
   },
   {
-   "n": 25,
+   "n": 23,
    "say": "Round to each place, one at a time.",
    "ask": "What is 9,867 to the nearest 10, 100 and 1,000?",
    "look_for": {
@@ -227,7 +209,34 @@
    }
   },
   {
+   "n": 24,
+   "say": "8,500 is exactly halfway, so it rounds up to 9,000.",
+   "ask": "Which 2 thousands is 8,500 between?",
+   "look_for": {
+    "right": "c) 9,000",
+    "mistake": "Circles a) 8,000: thinks halfway rounds down."
+   }
+  },
+  {
+   "n": 25,
+   "say": "Halfway goes to the next multiple.",
+   "ask": "Which numbers round to 830?",
+   "look_for": {
+    "right": "828, 825, 831",
+    "mistake": "Circles 835: forgets that halfway rounds up, so 835 goes to 840."
+   }
+  },
+  {
    "n": 26,
+   "say": "Find the 2 multiples of 1,000 that 7,638 is between.",
+   "ask": "Is Khalid right?",
+   "look_for": {
+    "right": "False. 7,638 rounds to 8,000.",
+    "mistake": "Circles True: changes only one digit."
+   }
+  },
+  {
+   "n": 27,
    "say": "Halfway goes to the next multiple.",
    "ask": "Which numbers round to 5,400?",
    "look_for": {
@@ -236,7 +245,7 @@
    }
   },
   {
-   "n": 27,
+   "n": 28,
    "say": "The answer must be a multiple of 1,000.",
    "ask": "What is 21,075 to the nearest 1,000?",
    "look_for": {
@@ -245,7 +254,7 @@
    }
   },
   {
-   "n": 28,
+   "n": 29,
    "say": "Find the 2 multiples of 1,000 and the halfway point.",
    "ask": "About how many people come?",
    "look_for": {
@@ -254,7 +263,7 @@
    }
   },
   {
-   "n": 29,
+   "n": 30,
    "say": "37 is between 0 and 100.",
    "ask": "Is Omar right?",
    "look_for": {
@@ -263,21 +272,12 @@
    }
   },
   {
-   "n": 30,
+   "n": 31,
    "say": "375 is halfway to 380.",
    "ask": "What are the smallest and greatest numbers?",
    "look_for": {
     "right": "365 and 374",
     "mistake": "Writes 375 as the greatest: forgets that 375 rounds up to 380."
-   }
-  },
-  {
-   "n": 31,
-   "say": "8,500 is exactly halfway, so it rounds up to 9,000.",
-   "ask": "Which 2 thousands is 8,500 between?",
-   "look_for": {
-    "right": "c) 9,000",
-    "mistake": "Circles a) 8,000: thinks halfway rounds down."
    }
   },
   {

@@ -192,20 +192,20 @@
   },
   {
    "n": 22,
-   "say": "Same numerators, so look at the size of each part.",
-   "ask": "Which is bigger, 1/4 or 1/6?",
-   "look_for": {
-    "right": "No. Fourths are bigger than sixths, so 11/4 > 11/6.",
-    "mistake": "Says yes: sees 11 on top of both and thinks they are equal."
-   }
-  },
-  {
-   "n": 23,
    "say": "Look at the whole numbers first.",
    "ask": "Who has more juice?",
    "look_for": {
     "right": "Omar: 3 wholes is more than 2 wholes.",
     "mistake": "Says Ali: compares 5/8 and 1/8 only."
+   }
+  },
+  {
+   "n": 23,
+   "say": "Same numerators, so look at the size of each part.",
+   "ask": "Which is bigger, 1/4 or 1/6?",
+   "look_for": {
+    "right": "No. Fourths are bigger than sixths, so 11/4 > 11/6.",
+    "mistake": "Says yes: sees 11 on top of both and thinks they are equal."
    }
   },
   {
@@ -228,20 +228,20 @@
   },
   {
    "n": 26,
-   "say": "A bigger top number can still be a smaller fraction.",
-   "ask": "Is 9/8 greater than 5/3?",
-   "look_for": {
-    "right": "9/8 = 1 1/8 and 5/3 = 1 2/3, so 9/8 < 5/3 even though 9 > 5.",
-    "mistake": "Agrees with Omar because 9 is greater than 5."
-   }
-  },
-  {
-   "n": 27,
    "say": "Change 3/7 to 6/14, then compare.",
    "ask": "Which is greater, 2 3/7 or 2 9/14?",
    "look_for": {
     "right": "3/7 = 6/14, so 2 3/7 < 2 9/14",
     "mistake": "Writes > without changing 3/7 to fourteenths."
+   }
+  },
+  {
+   "n": 27,
+   "say": "A bigger top number can still be a smaller fraction.",
+   "ask": "Is 9/8 greater than 5/3?",
+   "look_for": {
+    "right": "9/8 = 1 1/8 and 5/3 = 1 2/3, so 9/8 < 5/3 even though 9 > 5.",
+    "mistake": "Agrees with Omar because 9 is greater than 5."
    }
   },
   {

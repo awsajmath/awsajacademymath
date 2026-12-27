@@ -183,6 +183,15 @@
   },
   {
    "n": 21,
+   "say": "Ask if it is in the house.",
+   "ask": "Is the ball part of the house?",
+   "look_for": {
+    "right": "roof, door, window",
+    "mistake": "Circles the ball as a part of the house."
+   }
+  },
+  {
+   "n": 22,
    "say": "Look at the parts only.",
    "ask": "Which is bigger, 4 or 16?",
    "look_for": {
@@ -191,7 +200,7 @@
    }
   },
   {
-   "n": 22,
+   "n": 23,
    "say": "More than one is right.",
    "ask": "Is a shoe part of a hand?",
    "look_for": {
@@ -200,21 +209,12 @@
    }
   },
   {
-   "n": 23,
+   "n": 24,
    "say": "A part belongs to the whole thing.",
    "ask": "What can you see on it?",
    "look_for": {
     "right": "The whole is a tree · The parts are leaf and branch. A bird works too: wing and leg are parts.",
     "mistake": "Writes a thing next to it, like the sun, not a part."
-   }
-  },
-  {
-   "n": 24,
-   "say": "Ask if it is in the house.",
-   "ask": "Is the ball part of the house?",
-   "look_for": {
-    "right": "roof, door, window",
-    "mistake": "Circles the ball as a part of the house."
    }
   }
  ]

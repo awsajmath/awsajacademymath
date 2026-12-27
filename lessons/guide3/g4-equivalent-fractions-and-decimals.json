@@ -192,20 +192,20 @@
   },
   {
    "n": 22,
-   "say": "Change each fraction to hundredths first.",
-   "ask": "Which decimal matches each fraction?",
-   "look_for": {
-    "right": "3/4 = 0.75, 3/5 = 0.6, 3/10 = 0.3",
-    "mistake": "Matches 3/5 with 0.3: copies the numerator."
-   }
-  },
-  {
-   "n": 23,
    "say": "1 fifth is 0.2, so 4 fifths is 4 × 0.2.",
    "ask": "What is 4/5 as a decimal?",
    "look_for": {
     "right": "80/100 = 0.8",
     "mistake": "Writes 0.45: copies the digits."
+   }
+  },
+  {
+   "n": 23,
+   "say": "Change each fraction to hundredths first.",
+   "ask": "Which decimal matches each fraction?",
+   "look_for": {
+    "right": "3/4 = 0.75, 3/5 = 0.6, 3/10 = 0.3",
+    "mistake": "Matches 3/5 with 0.3: copies the numerator."
    }
   },
   {
@@ -228,20 +228,20 @@
   },
   {
    "n": 26,
-   "say": "Let's make 1/4 into hundredths.",
-   "ask": "What is 1/4 as a decimal?",
-   "look_for": {
-    "right": "1/4 = 25/100 = 0.25. Khadija read the denominator as the decimal.",
-    "mistake": "Agrees with Khadija: writes 0.4."
-   }
-  },
-  {
-   "n": 27,
    "say": "Count the equal intervals from 0 to 1.",
    "ask": "What are the fraction and decimal for the first mark?",
    "look_for": {
     "right": "1/5 = 0.2",
     "mistake": "Writes 1/6 or 0.5: counts the marks, not the intervals."
+   }
+  },
+  {
+   "n": 27,
+   "say": "Let's make 1/4 into hundredths.",
+   "ask": "What is 1/4 as a decimal?",
+   "look_for": {
+    "right": "1/4 = 25/100 = 0.25. Khadija read the denominator as the decimal.",
+    "mistake": "Agrees with Khadija: writes 0.4."
    }
   },
   {

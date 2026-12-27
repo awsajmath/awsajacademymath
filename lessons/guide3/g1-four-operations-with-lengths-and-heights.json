@@ -174,24 +174,6 @@
   },
   {
    "n": 20,
-   "say": "Share 20 into 5 equal blocks.",
-   "ask": "What is 20 ÷ 5?",
-   "look_for": {
-    "right": "4 cm",
-    "mistake": "Writes 5 cm, giving the number of blocks."
-   }
-  },
-  {
-   "n": 21,
-   "say": "Write cm on your answer.",
-   "ask": "What is 15 − 9?",
-   "look_for": {
-    "right": "6 cm",
-    "mistake": "Writes 24 cm, adding."
-   }
-  },
-  {
-   "n": 22,
    "say": "Double means 2 of them.",
    "ask": "What is 7 + 7?",
    "look_for": {
@@ -200,25 +182,16 @@
    }
   },
   {
-   "n": 23,
-   "say": "Choose the operation first, then work it out.",
-   "ask": "What is 20 − 12?",
+   "n": 21,
+   "say": "How much taller means subtract.",
+   "ask": "What is 20 − 14?",
    "look_for": {
-    "right": "subtract: 20 − 12 = 8 cm",
-    "mistake": "Circles add and writes 32 cm."
+    "right": "6 cm",
+    "mistake": "Writes 34 cm, adding."
    }
   },
   {
-   "n": 24,
-   "say": "Add 5 cm for each cube.",
-   "ask": "What is 5 + 5 + 5 + 5?",
-   "look_for": {
-    "right": "True: 5 + 5 + 5 + 5 = 20",
-    "mistake": "Says False, adding 4 and 5."
-   }
-  },
-  {
-   "n": 25,
+   "n": 22,
    "say": "Pick a cube. Count on to 20.",
    "ask": "How many cubes to get to 20 cm?",
    "look_for": {
@@ -227,12 +200,39 @@
    }
   },
   {
-   "n": 26,
-   "say": "How much taller means subtract.",
-   "ask": "What is 20 − 14?",
+   "n": 23,
+   "say": "Write cm on your answer.",
+   "ask": "What is 15 − 9?",
    "look_for": {
     "right": "6 cm",
-    "mistake": "Writes 34 cm, adding."
+    "mistake": "Writes 24 cm, adding."
+   }
+  },
+  {
+   "n": 24,
+   "say": "Share 20 into 5 equal blocks.",
+   "ask": "What is 20 ÷ 5?",
+   "look_for": {
+    "right": "4 cm",
+    "mistake": "Writes 5 cm, giving the number of blocks."
+   }
+  },
+  {
+   "n": 25,
+   "say": "Choose the operation first, then work it out.",
+   "ask": "What is 20 − 12?",
+   "look_for": {
+    "right": "subtract: 20 − 12 = 8 cm",
+    "mistake": "Circles add and writes 32 cm."
+   }
+  },
+  {
+   "n": 26,
+   "say": "Add 5 cm for each cube.",
+   "ask": "What is 5 + 5 + 5 + 5?",
+   "look_for": {
+    "right": "True: 5 + 5 + 5 + 5 = 20",
+    "mistake": "Says False, adding 4 and 5."
    }
   }
  ]
