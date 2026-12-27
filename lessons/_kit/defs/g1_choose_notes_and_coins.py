@@ -17,6 +17,8 @@ M = lambda coins=(), notes=(), price=None: [{"k": "coins", **({"coins": list(coi
 
 
 WAYS = fr("Way 1: {S} + {S} + {S} + {S}") + fr("Way 2: {S} + {S} + {S} + {S}")
+WAYS_40 = fr("Way 1: {S} + {S} + {S}") + fr("Way 2: {S} + {S} + {S} + {S}")   # as many boxes as the answer has
+WAYS_QR10 = fr("Way 1: {S}") + fr("Way 2: {S} + {S}")
 
 
 def sets(*groups, per=3):
@@ -55,7 +57,7 @@ L = dict(
              a="QR 10 and QR 5", notes="Read each value: QR 10, QR 5, QR 5, QR 1. Biggest first: QR 10. 10 and 5 more make 15. Circle QR 10 and one QR 5."),
         dict(prompt="Circle coins that make 35 dh.", svg=C(25, 10, 10, 5, 1, per=3), work=fr("{B} dh + {B} dh = 35 dh"),
              a="25 dh and 10 dh", notes="Biggest first: 25. Count on: 25, 35. Stop. SAY: “I choose 25 dh and 10 dh because their values make 35 dh.”"),
-        dict(prompt="Find 2 ways to make 40 dh.", svg=C(25, 10, 10, 10, 10, 5, per=6, k=2.4), work=WAYS,
+        dict(prompt="Find 2 ways to make 40 dh.", svg=C(25, 10, 10, 10, 10, 5, per=6, k=2.4), work=WAYS_40,
              a="25 + 10 + 5; 10 + 10 + 10 + 10", notes="Way 1: 25, 35, 40. Way 2: 10, 20, 30, 40. Both are right: there is more than one way."),
     ],
     wedo=[
@@ -70,7 +72,7 @@ L = dict(
         dict(stars=1, prompt="Circle notes that make QR 6.", svg=C(500, 100, 100, 1000, per=2), work=big("QR {B} + QR {B} = QR 6"), a="QR 5 and QR 1"),
         dict(stars=1, prompt="Circle coins that make 50 dh.", svg=C(25, 25, 10, 5, per=4, k=2.2), a="25 + 25"),
         dict(stars=2, wide=True, prompt="Circle all the sets that make 75 dh.", svg=sets((50, 25), (25, 25, 25), (50, 10, 10)), a="A and B (C makes 70 dh)"),
-        dict(stars=2, prompt="Find 2 ways to make 20 dh.", svg=C(10, 10, 5, 5, 5, 5, per=6, k=2.4), work=WAYS,
+        dict(stars=2, prompt="Find 2 ways to make 20 dh.", svg=C(10, 10, 5, 5, 5, 5, per=6, k=2.4), work=WAYS_40,
              a="10 + 10; 10 + 5 + 5; 5 + 5 + 5 + 5 (any 2)"),
         dict(stars=2, prompt="Jassim says: “These 3 coins make 3 dh.” Circle True or False.", svg=C(25, 5, 1), work=TF + fr("The coins make {B} dh."),
              a="False. 25 + 5 + 1 = 31 dh."),
@@ -80,7 +82,7 @@ L = dict(
     ],
     exit=[
         dict(wide=True, prompt="Circle coins that make 35 dh.", svg=C(25, 10, 5, 5, 1, per=5), a="25 + 10, or 25 + 5 + 5"),
-        dict(wide=True, prompt="Find 2 ways to make QR 10.", svg=C(1000, 500, 500, 100, 100, per=5), work=WAYS,
+        dict(wide=True, prompt="Find 2 ways to make QR 10.", svg=C(1000, 500, 500, 100, 100, per=5), work=WAYS_QR10,
              a="QR 10; QR 5 + QR 5"),
     ],
 )
@@ -291,7 +293,7 @@ set_nopencil(L, {
     "ido": [
         dict(mode='tap', card='word', prompt='Point to the right amount.', choices=['QR 4', 'QR 5', 'QR 6'], answer='QR 5', correct_when='Points to or taps QR 5: QR 10 and QR 5', tool={'k': 'coins', 'notes': [10, 5, 5, 1], 'price': 'QR 15'}),
         dict(mode='build', prompt='Put coins that make 35 dh together.', correct_when='Builds it: 25 dh and 10 dh', tool={'k': 'coins', 'coins': [25, 10, 10, 5, 1]}),
-        dict(mode='say', prompt='Tell me the answers, then show each number with your cards.', frame='Way 1: ___ + ___ + ___ + ___, Way 2: ___ + ___ + ___ + ___', correct_when='Says 25 + 10 + 5; 10 + 10 + 10 + 10 (or holds up the cards): 25 + 10 + 5; 10 + 10 + 10 + 10', tool={'k': 'coins', 'coins': [25, 10, 10, 10, 10, 5], 'price': '40 dh'}),
+        dict(mode='say', prompt='Tell me the answers, then show each number with your cards.', frame='Way 1: ___ + ___ + ___, Way 2: ___ + ___ + ___ + ___', correct_when='Says 25 + 10 + 5; 10 + 10 + 10 + 10 (or holds up the cards): 25 + 10 + 5; 10 + 10 + 10 + 10', tool={'k': 'coins', 'coins': [25, 10, 10, 10, 10, 5], 'price': '40 dh'}),
     ],
     "wedo": [
         dict(mode='build', prompt='Put coins that make 30 dh together.', correct_when='Builds it: 25 + 5, or 10 + 10 + 10', tool={'k': 'coins', 'coins': [25, 10, 10, 10, 5, 1]}),
