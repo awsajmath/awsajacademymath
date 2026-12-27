@@ -123,7 +123,7 @@ async function openLessons(slugs, each, opt = {}) {
           for (const q of opt.only ? keys.filter(k => opt.only(slug).includes(k)) : keys) { const r = await p.evaluate(readProblem, q); if (!r) continue; r.said = (says[q] && says[q].answer) || ''; problems.push(r); }
           res = { problems, errors };
         } catch (e) { res = { fail: String(e).slice(0, 200), errors }; }
-        await x.close();
+        await x.close().catch(() => { /* closed already */ });
       }
       await each(slug, res);
     }
