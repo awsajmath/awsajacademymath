@@ -1,0 +1,53 @@
+# Check only: plays the Show me steps of this branch in a real browser. It publishes nothing and has no secrets.
+# It stands only on the branch claude/show-me-gaps-check and never goes to main.
+name: Steps check (no publish)
+on:
+  push:
+    branches: [claude/show-me-gaps-check]
+permissions:
+  contents: read
+concurrency:
+  group: steps-check
+  cancel-in-progress: false
+jobs:
+  plan:
+    runs-on: ubuntu-latest
+    outputs:
+      shards: ${{ steps.s.outputs.shards }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: steps-check
+          persist-credentials: false
+      - id: s
+        run: echo "shards=$(cat steps-check/shards.json)" >> "$GITHUB_OUTPUT"
+  play:
+    needs: plan
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    strategy:
+      fail-fast: false
+      matrix:
+        shard: ${{ fromJSON(needs.plan.outputs.shards) }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Browser
+        run: |
+          npm install --silent --no-save --prefix "$RUNNER_TEMP/pw" playwright@1
+          "$RUNNER_TEMP/pw/node_modules/.bin/playwright" install --with-deps --only-shell chromium
+      - name: Play
+        env:
+          NODE_PATH: ${{ runner.temp }}/pw/node_modules
+          SHARD: ${{ matrix.shard }}
+        run: mkdir -p out && node steps-check/run.js
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: out-${{ matrix.shard }}
+          path: out
+          retention-days: 3
