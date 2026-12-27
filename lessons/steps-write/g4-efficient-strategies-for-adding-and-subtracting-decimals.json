@@ -83,7 +83,7 @@
   "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["8 − ? = 5.4"]}]], "write": [{"k": "eq", "rows": ["8 − ? = 5.4"]}, {"k": "eq", "rows": ["8 − ? = 5.4"]}, {"k": "eq", "rows": ["8 − ? = 5.4"]}, {"k": "eq", "rows": ["8 − 2.6 = 5.4", "10 − 4.6 = 5.4", "7 − 1.6 = 5.4"]}]}
  },
  "warm-1": {
-  "goal": "We find: 845 − 321 = .",
+  "goal": "We find: 845 − 321 = ?",
   "steps": [
    "Write 845 and 321 in columns, ones under ones.",
    "Ones: 5 − 1 = 4.",
@@ -100,7 +100,7 @@
   "answer": "845 − 321 = 524."
  },
  "warm-3": {
-  "goal": "We find: 406 + 295 = .",
+  "goal": "We find: 406 + 295 = ?",
   "steps": [
    "Write 406 over 295, ones under ones.",
    "Ones: 6 + 5 = 11. Exchange 10 ones for 1 ten. 1 one left.",

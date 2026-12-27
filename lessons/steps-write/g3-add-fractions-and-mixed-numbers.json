@@ -14,7 +14,7 @@
   "answer": "7 × 6 = 42."
  },
  "warm-2": {
-  "goal": "We find: 356 + 248 = .",
+  "goal": "We find: 356 + 248 = ?",
   "steps": [
    "Write 356 over 248, ones under ones.",
    "Ones: 6 + 8 = 14. Exchange 10 ones for 1 ten: 4 ones left.",
@@ -5392,7 +5392,7 @@
    "5, 6, 7 and 8."
   ],
   "answer": "4, 5, 6, 7 and 8. 3 makes exactly 2.",
-  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["1 5/8 + ?/8 > 2"]}]], "write": [{"k": "eq", "rows": ["1 5/8 + ?/8 > 2"]}, {"k": "eq", "rows": ["1 5/8 + ?/8 > 2"]}, {"k": "eq", "rows": ["1 5/8 + ?/8 > 2"]}, {"k": "eq", "rows": ["1 5/8 + ?/8 > 2"]}]}
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["1 5/8 + ?/8 > 2"]}]], "write": [{"k": "eq", "rows": ["1 5/8 + ?/8 > 2"]}, {"k": "eq", "rows": ["1 5/8 + ?/8 > 2"]}, {"k": "eq", "rows": ["1 5/8 + ?/8 > 2"]}, {"k": "eq", "rows": ["1 5/8 + 4/8 > 2", "1 5/8 + 5/8 > 2", "1 5/8 + 6/8 > 2", "1 5/8 + 7/8 > 2", "1 5/8 + 8/8 > 2"]}]}
  },
  "youdo-4": {
   "goal": "We decide: which choice is 4 3/6 + 5/6?",

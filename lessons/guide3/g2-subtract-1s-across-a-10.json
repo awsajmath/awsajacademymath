@@ -139,10 +139,10 @@
   {
    "n": 16,
    "say": "Let's check your You Do answers.",
-   "ask": "How much money does Omar have left?",
+   "ask": "Problem 1: What is 63 − 5?",
    "look_for": {
     "right": "1: 58 · 2: −6 to 520, −3 to 517. 517. · 3: 42 − 5 = 37 · 45 − 8 = 37 · 41 − 4 = 37. 43 − 6, 44 − 7 and 46 − 9 work too.",
-    "mistake": "Writes 67 dh: takes away the pen but not the ruler."
+    "mistake": "Problem 1: Writes 68: adds 5, not taking it away."
    }
   },
   {

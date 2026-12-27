@@ -83,7 +83,7 @@
   "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["? − ? = ?"]}]], "write": [{"k": "eq", "rows": ["? − ? = ?"]}, {"k": "eq", "rows": ["? − ? = ?"]}, {"k": "eq", "rows": ["? − ? = ?"]}, {"k": "eq", "rows": ["523 − 268 = 255"]}]}
  },
  "exit-0": {
-  "goal": "We find: 634 − 275 = .",
+  "goal": "We find: 634 − 275 = ?",
   "steps": [
    "Write 634 over 275, ones under ones.",
    "Ones: 4 is less than 5. Exchange 1 ten for 10 ones.",
@@ -102,7 +102,7 @@
   "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
  },
  "exit-1": {
-  "goal": "We find: 702 − 128 = .",
+  "goal": "We find: 702 − 128 = ?",
   "steps": [
    "Write 702 over 128, ones under ones.",
    "Ones: 2 is less than 8, and there are no tens.",
@@ -121,7 +121,7 @@
   "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
  },
  "ido-0": {
-  "goal": "We find: 435 − 268 = .",
+  "goal": "We find: 435 − 268 = ?",
   "steps": [
    "Write 435 over 268, ones under ones.",
    "Ones: 5 is less than 8. Exchange 1 ten for 10 ones.",
@@ -139,7 +139,7 @@
   "answer": "435 − 268 = 167."
  },
  "ido-1": {
-  "goal": "We find: 402 − 119 = .",
+  "goal": "We find: 402 − 119 = ?",
   "steps": [
    "Write 402 over 119, ones under ones.",
    "Ones: 2 is less than 9, and there are no tens.",
@@ -157,7 +157,7 @@
   "answer": "402 − 119 = 283."
  },
  "ido-2": {
-  "goal": "We find: 500 − 174 = .",
+  "goal": "We find: 500 − 174 = ?",
   "steps": [
    "Write 500 over 174, ones under ones.",
    "Ones: 0 is less than 4, and there are no tens.",
@@ -175,7 +175,7 @@
   "answer": "500 − 174 = 326."
  },
  "wedo-0": {
-  "goal": "We find: 461 − 278 = .",
+  "goal": "We find: 461 − 278 = ?",
   "steps": [
    "Write 461 over 278, ones under ones.",
    "Ones: 1 is less than 8. Exchange 1 ten for 10 ones.",
@@ -193,7 +193,7 @@
   "answer": "461 − 278 = 183."
  },
  "youdo-0": {
-  "goal": "We find: 725 − 436 = .",
+  "goal": "We find: 725 − 436 = ?",
   "steps": [
    "Write 725 over 436, ones under ones.",
    "Ones: 5 is less than 6. Exchange 1 ten for 10 ones.",
@@ -211,7 +211,7 @@
   "answer": "725 − 436 = 289."
  },
  "youdo-1": {
-  "goal": "We find: 712 − 398 = .",
+  "goal": "We find: 712 − 398 = ?",
   "steps": [
    "Write 712 over 398, ones under ones.",
    "Ones: 2 is less than 8. Exchange 1 ten for 10 ones.",
@@ -229,7 +229,7 @@
   "answer": "712 − 398 = 314."
  },
  "youdo-2": {
-  "goal": "We find: 654 − 178 = .",
+  "goal": "We find: 654 − 178 = ?",
   "steps": [
    "Write 654 over 178, ones under ones.",
    "Ones: 4 is less than 8. Exchange 1 ten for 10 ones.",
@@ -247,7 +247,7 @@
   "answer": "654 − 178 = 476."
  },
  "youdo-3": {
-  "goal": "We find: 502 − 263 = .",
+  "goal": "We find: 502 − 263 = ?",
   "steps": [
    "Write 502 over 263, ones under ones.",
    "Ones: 2 is less than 3, and there are no tens.",
@@ -265,7 +265,7 @@
   "answer": "502 − 263 = 239."
  },
  "youdo-4": {
-  "goal": "We find: 910 − 456 = .",
+  "goal": "We find: 910 − 456 = ?",
   "steps": [
    "Write 910 over 456, ones under ones.",
    "Ones: 0 is less than 6. Exchange 1 ten for 10 ones.",

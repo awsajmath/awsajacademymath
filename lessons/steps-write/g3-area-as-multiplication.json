@@ -303,7 +303,7 @@
    "7 m and 8 m."
   ],
   "answer": "6 m, 7 m and 8 m. 5 m makes exactly 20.",
-  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["? m"]}]], "write": [{"k": "eq", "rows": ["? m"]}, {"k": "eq", "rows": ["? m"]}, {"k": "eq", "rows": ["? m"]}, {"k": "eq", "rows": ["? m"]}, {"k": "eq", "rows": ["? m"]}]}
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["? m"]}]], "write": [{"k": "eq", "rows": ["? m"]}, {"k": "eq", "rows": ["? m"]}, {"k": "eq", "rows": ["? m"]}, {"k": "eq", "rows": ["? m"]}, {"k": "eq", "rows": ["6 m", "7 m", "8 m"]}]}
  },
  "warm-0": {
   "goal": "We find: 48 ÷ 4 = ?",

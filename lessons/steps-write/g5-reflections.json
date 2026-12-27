@@ -236,7 +236,7 @@
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  },
  "warm-3": {
-  "goal": "We find: 6,005 − 2,348 = .",
+  "goal": "We find: 6,005 − 2,348 = ?",
   "steps": [
    "Write 6,005 over 2,348, ones under ones.",
    "Ones: 5 is less than 8. No tens or hundreds, so exchange 1 thousand.",

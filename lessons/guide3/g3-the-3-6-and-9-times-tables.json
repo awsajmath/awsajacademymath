@@ -184,10 +184,10 @@
   {
    "n": 21,
    "say": "Let's check your answers.",
-   "ask": "How many muffins are in 7 boxes?",
+   "ask": "Problem 1: What is 2 × 3?",
    "look_for": {
     "right": "1: 12; 18 · 2: 42; 27 · 3: 60; 90 · 4: 6; 7 · 5: b) 6 × 6 · 6: True; False (36); True · 7: 8 × 3 = 4 × 6 · 10 × 3 = 5 × 6 · 6 × 3 = 3 × 6. The first number is double the second number.",
-    "mistake": "Writes 42 for 7: forgets to take away 12."
+    "mistake": "Problem 1: Writes 3."
    }
   },
   {

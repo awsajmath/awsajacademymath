@@ -243,7 +243,7 @@
    "6, 7, 8 and 9."
   ],
   "answer": "5, 6, 7, 8 and 9. With 4, the product is 568.",
-  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["1?2 × 4 > 600"]}]], "write": [{"k": "eq", "rows": ["1?2 × 4 > 600"]}, {"k": "eq", "rows": ["1?2 × 4 > 600"]}, {"k": "eq", "rows": ["1?2 × 4 > 600"]}, {"k": "eq", "rows": ["1?2 × 4 > 600"]}]}
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["1?2 × 4 > 600"]}]], "write": [{"k": "eq", "rows": ["1?2 × 4 > 600"]}, {"k": "eq", "rows": ["1?2 × 4 > 600"]}, {"k": "eq", "rows": ["1?2 × 4 > 600"]}, {"k": "eq", "rows": ["152 × 4 > 600", "162 × 4 > 600", "172 × 4 > 600", "182 × 4 > 600", "192 × 4 > 600"]}]}
  },
  "youdo-7": {
   "goal": "We find: 2 ways that work.",
@@ -263,7 +263,7 @@
   "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["? × 5 = ?"]}]], "write": [{"k": "eq", "rows": ["? × 5 = ?"]}, {"k": "eq", "rows": ["124 × 5 = ?"]}, {"k": "eq", "rows": ["124 × 5 = ?"]}, {"k": "eq", "rows": ["124 × 5 = 620", "160 × 5 = 800"]}]}
  },
  "warm-0": {
-  "goal": "We find: 305 − 128 = .",
+  "goal": "We find: 305 − 128 = ?",
   "steps": [
    "Write 305 over 128, ones under ones.",
    "Ones: 5 is less than 8, and there are no tens.",

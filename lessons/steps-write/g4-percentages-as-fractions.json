@@ -444,7 +444,7 @@
   "answer": "7 × 8 = 56."
  },
  "warm-3": {
-  "goal": "We find: 532 − 164 = .",
+  "goal": "We find: 532 − 164 = ?",
   "steps": [
    "Write 532 over 164, ones under ones.",
    "Ones: 2 − 4? Exchange 1 ten for 10 ones. 12 − 4 = 8.",
@@ -495,6 +495,6 @@
    "4, 5 and 6."
   ],
   "answer": "3, 4, 5 and 6. 2 tenths is exactly 20%.",
-  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["20% < ?/10 < 70%"]}]], "write": [{"k": "eq", "rows": ["20% < ?/10 < 70%"]}, {"k": "eq", "rows": ["20% < ?/10 < 70%"]}, {"k": "eq", "rows": ["20% < ?/10 < 70%"]}, {"k": "eq", "rows": ["20% < ?/10 < 70%"]}]}
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["20% < ?/10 < 70%"]}]], "write": [{"k": "eq", "rows": ["20% < ?/10 < 70%"]}, {"k": "eq", "rows": ["20% < ?/10 < 70%"]}, {"k": "eq", "rows": ["20% < ?/10 < 70%"]}, {"k": "eq", "rows": ["20% < 3/10 < 70%", "20% < 4/10 < 70%", "20% < 5/10 < 70%", "20% < 6/10 < 70%"]}]}
  }
 }

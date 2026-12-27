@@ -166,10 +166,10 @@
   {
    "n": 19,
    "say": "Let's check your You Do answers.",
-   "ask": "How many stickers does each child get?",
+   "ask": "Problem 1: What is 68 ÷ 2?",
    "look_for": {
     "right": "1: 34 · 2: 20 + 3 = 23 · 3: 32 (90 ÷ 3 = 30, 6 ÷ 3 = 2) · 4: 62 ÷ 2 = 31 · 68 ÷ 2 = 34 · 84 ÷ 2 = 42. Also 64 ÷ 2, 82 ÷ 2 and 86 ÷ 2.",
-    "mistake": "Dividing by 2: forgetting Omar."
+    "mistake": "Problem 1: Writes 30: forgets to share the 8 ones."
    }
   },
   {

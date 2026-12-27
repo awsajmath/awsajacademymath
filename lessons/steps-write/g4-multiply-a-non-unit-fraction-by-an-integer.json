@@ -572,6 +572,6 @@
    "The numbers are 4, 5 and 6."
   ],
   "answer": "4, 5 and 6. With 7, the answer is exactly 2.",
-  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["1 < 2/7 × ? < 2"]}]], "write": [{"k": "eq", "rows": ["1 < 2/7 × ? < 2"]}, {"k": "eq", "rows": ["1 < 2/7 × ? < 2"]}, {"k": "eq", "rows": ["1 < 2/7 × ? < 2"]}, {"k": "eq", "rows": ["1 < 2/7 × ? < 2"]}]}
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["1 < 2/7 × ? < 2"]}]], "write": [{"k": "eq", "rows": ["1 < 2/7 × ? < 2"]}, {"k": "eq", "rows": ["1 < 2/7 × ? < 2"]}, {"k": "eq", "rows": ["1 < 2/7 × ? < 2"]}, {"k": "eq", "rows": ["1 < 2/7 × 4 < 2", "1 < 2/7 × 5 < 2", "1 < 2/7 × 6 < 2"]}]}
  }
 }

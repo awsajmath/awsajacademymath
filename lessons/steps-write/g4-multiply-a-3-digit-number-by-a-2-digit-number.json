@@ -503,6 +503,6 @@
    "1, 2 and 3."
   ],
   "answer": "0, 1, 2 and 3. With 4, the product is 4,104.",
-  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["3?2 × 12 < 4,000"]}]], "write": [{"k": "eq", "rows": ["3?2 × 12 < 4,000"]}, {"k": "eq", "rows": ["3?2 × 12 < 4,000"]}, {"k": "eq", "rows": ["3?2 × 12 < 4,000"]}, {"k": "eq", "rows": ["3?2 × 12 < 4,000"]}]}
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["3?2 × 12 < 4,000"]}]], "write": [{"k": "eq", "rows": ["3?2 × 12 < 4,000"]}, {"k": "eq", "rows": ["3?2 × 12 < 4,000"]}, {"k": "eq", "rows": ["3?2 × 12 < 4,000"]}, {"k": "eq", "rows": ["302 × 12 < 4,000", "312 × 12 < 4,000", "322 × 12 < 4,000", "332 × 12 < 4,000"]}]}
  }
 }

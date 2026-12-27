@@ -166,10 +166,10 @@
   {
    "n": 19,
    "say": "Check your answers and fix any mistakes.",
-   "ask": "What is 140 ÷ 2?",
+   "ask": "Problem 1: Which angle is opposite a?",
    "look_for": {
     "right": "1: a = 48° · 2: a = 105° · 3: a = 116°, b = 64°, c = 116° · 4: 70°, 110°, 70°, 110°. Check: opposite angles are equal. Angles side by side add to 180°.",
-    "mistake": "Writing a = 140° for 4: forgets there are 2 angles."
+    "mistake": "Problem 1: Subtracts from 180°: uses the wrong angle."
    }
   },
   {

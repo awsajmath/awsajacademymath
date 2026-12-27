@@ -148,10 +148,10 @@
   {
    "n": 17,
    "say": "Mark your own work with a colored pen.",
-   "ask": "How much does Khadija have if Mo has QR 27?",
+   "ask": "Problem 1: In the table, what is 10 less than 24?",
    "look_for": {
     "right": "1: 14, 34 · 51, 71 · 2: 25 · 62 · 3: 10 less: 47 · My number: 57 · 10 more: 67. 35, 37, 53, 73 and 75 also work.",
-    "mistake": "Writes Khadija QR 28, adding 1 instead of 10."
+    "mistake": "Problem 1: Writes 23 and 25, using 1 less and 1 more."
    }
   },
   {

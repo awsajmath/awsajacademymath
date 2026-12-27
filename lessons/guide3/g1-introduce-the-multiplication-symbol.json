@@ -124,7 +124,7 @@
    "ask": "How many groups are there?",
    "look_for": {
     "right": "4 groups of 5 · 4 × 5 = 20",
-    "mistake": "Writes 3 + 10 for 3 × 10."
+    "mistake": "Writes 4 + 5 for 4 × 5."
    }
   },
   {

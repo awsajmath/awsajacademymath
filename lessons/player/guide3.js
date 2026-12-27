@@ -843,7 +843,8 @@
     return keep.length < S.length ? keep.join(' ') : ok;
   }
   function mustCard(L, h, lab) {
-    const M = mustLines(L, h), d = document.createElement('div'); d.className = 'g3own g3must'; d.dataset.words = M.words;
+    const M = mustLines(L, h), bareSay = x => String(x || '').replace(/^Say:\s*["“'](.*)["”']\.?$/, '$1'), d = document.createElement('div'); d.className = 'g3own g3must'; if (M.say) M.say = bareSay(M.say);      // an assessment's words come as Say: "...", under the word Say already
+    d.dataset.words = M.words;
     let first = true; const box = (c, name, body) => { const t = `<div class="g3l g3m-${c}"><span class="g3k">${name}</span>${first ? lab : ''}${body}</div>`; first = false; return t; };
     d.innerHTML = (L.stepLab ? `<div class="g3stepl" aria-live="polite">${esc(L.stepLab)}</div>` : '') +
       (M.say ? box('say', 'Say', `<p>“${frHtml(sayDec(M.say))}”</p>`) : '') +

@@ -505,6 +505,6 @@
    "5, 7 and 11."
   ],
   "answer": "1, 5, 7 and 11. You can simplify all the others.",
-  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["?/12"]}]], "write": [{"k": "eq", "rows": ["?/12"]}, {"k": "eq", "rows": ["?/12"]}, {"k": "eq", "rows": ["?/12"]}, {"k": "eq", "rows": ["?/12"]}]}
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["?/12"]}]], "write": [{"k": "eq", "rows": ["?/12"]}, {"k": "eq", "rows": ["?/12"]}, {"k": "eq", "rows": ["?/12"]}, {"k": "eq", "rows": ["1/12", "5/12", "7/12", "11/12"]}]}
  }
 }

@@ -650,7 +650,7 @@
    "Start after 35.",
    "40, 50, 60, 70"
   ],
-  "answer": "40, 50, 60, 70. 40, 50, 60 and 70. Any order is right.",
+  "answer": "40, 50, 60 and 70. Any order is right.",
   "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["40, ?, ?, ?"]}]], "write": [{"k": "eq", "rows": ["40, ?, ?, ?"]}, {"k": "eq", "rows": ["40, ?, ?, ?"]}, {"k": "eq", "rows": ["40, 50, 60, 70"]}, {"k": "eq", "rows": ["40, 50, 60, 70"]}]}
  }
 }

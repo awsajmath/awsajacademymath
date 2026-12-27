@@ -59,7 +59,7 @@
   "answer": "7/5 = 14/10."
  },
  "warm-3": {
-  "goal": "We find: 576 + 249 = .",
+  "goal": "We find: 576 + 249 = ?",
   "steps": [
    "Write 576 over 249, ones under ones.",
    "Ones: 6 + 9 = 15. Exchange 10 ones for 1 ten. 5 ones left.",
@@ -547,7 +547,7 @@
    "16, 17, 18 or 19."
   ],
   "answer": "15, 16, 17, 18 and 19.",
-  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["7/4 < ?/8 < 5/2"]}]], "write": [{"k": "eq", "rows": ["7/4 < ?/8 < 5/2"]}, {"k": "eq", "rows": ["7/4 < ?/8 < 5/2"]}, {"k": "eq", "rows": ["7/4 < ?/8 < 5/2"]}, {"k": "eq", "rows": ["7/4 < ?/8 < 5/2"]}]}
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["7/4 < ?/8 < 5/2"]}]], "write": [{"k": "eq", "rows": ["7/4 < ?/8 < 5/2"]}, {"k": "eq", "rows": ["7/4 < ?/8 < 5/2"]}, {"k": "eq", "rows": ["7/4 < ?/8 < 5/2"]}, {"k": "eq", "rows": ["7/4 < 15/8 < 5/2", "7/4 < 16/8 < 5/2", "7/4 < 17/8 < 5/2", "7/4 < 18/8 < 5/2", "7/4 < 19/8 < 5/2"]}]}
  },
  "youdo-10": {
   "asks": {"n": 4, "2": "How many fourths are more than 1 half but less than 1 whole?"},

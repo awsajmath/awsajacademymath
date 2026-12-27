@@ -341,7 +341,7 @@
   "answer": "4 × 5 = 20."
  },
  "warm-1": {
-  "goal": "We find: 75 − 32 = .",
+  "goal": "We find: 75 − 32 = ?",
   "steps": [
    "Write 75 and 32 in columns, ones under ones.",
    "Ones: 5 − 2 = 3.",

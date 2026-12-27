@@ -139,10 +139,10 @@
   {
    "n": 16,
    "say": "Let's check your You Do answers.",
-   "ask": "How many pens are left now?",
+   "ask": "Problem 1: What is 32 × 3?",
    "look_for": {
     "right": "1: 6; 90; 96 · 2: b) 99 · 3: 21 × 3 = 63 · 12 × 4 = 48 · 34 × 2 = 68. Check: ones and tens both stay less than 10.",
-    "mistake": "Writes 39 for 3: forgets to take away the 9 pens."
+    "mistake": "Problem 1: Writes 9 for 3 × 30: forgets the 3 is 3 tens."
    }
   },
   {

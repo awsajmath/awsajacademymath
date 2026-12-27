@@ -403,7 +403,7 @@
   "answer": "7 × 3 = 21."
  },
  "warm-2": {
-  "goal": "We find: 526 − 318 = .",
+  "goal": "We find: 526 − 318 = ?",
   "steps": [
    "Write 526 over 318, ones under ones.",
    "Ones: 6 is less than 8. Exchange 1 ten for 10 ones.",
@@ -481,6 +481,6 @@
    "The numerators are 5, 6 and 7."
   ],
   "answer": "5, 6 and 7. With 4, the answer is exactly 20.",
-  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["?/8 of 40 > 20"]}]], "write": [{"k": "eq", "rows": ["?/8 of 40 > 20"]}, {"k": "eq", "rows": ["?/8 of 40 > 20"]}, {"k": "eq", "rows": ["?/8 of 40 > 20"]}, {"k": "eq", "rows": ["?/8 of 40 > 20"]}]}
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["?/8 of 40 > 20"]}]], "write": [{"k": "eq", "rows": ["?/8 of 40 > 20"]}, {"k": "eq", "rows": ["?/8 of 40 > 20"]}, {"k": "eq", "rows": ["?/8 of 40 > 20"]}, {"k": "eq", "rows": ["5/8 of 40 > 20", "6/8 of 40 > 20", "7/8 of 40 > 20"]}]}
  }
 }

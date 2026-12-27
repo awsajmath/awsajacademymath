@@ -45,7 +45,7 @@
   "answer": "12 × 3 = 36."
  },
  "warm-3": {
-  "goal": "We find: 5,204 − 1,867 = .",
+  "goal": "We find: 5,204 − 1,867 = ?",
   "steps": [
    "Write 5,204 over 1,867, ones under ones.",
    "Ones: 4 is less than 7, and there are no tens.",

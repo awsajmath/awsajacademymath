@@ -120,11 +120,11 @@
   },
   {
    "n": 14,
-   "say": "Shorter means not as high.",
-   "ask": "What is your answer?",
+   "say": "Taller means higher.",
+   "ask": "Which flower is taller?",
    "look_for": {
     "right": "B",
-    "mistake": "Circling the taller tree."
+    "mistake": "Circles A: picks the shorter flower."
    }
   },
   {

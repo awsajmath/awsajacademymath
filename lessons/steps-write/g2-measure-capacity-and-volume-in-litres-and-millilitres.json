@@ -284,7 +284,7 @@
   "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["? mL"]}]]], "write": [[{"k": "own", "marks": [["arrow", 299.1, 262.8, 299.1, 209.5, "o"], ["t", 363.1, 236.1, "200 mL", "k", 30]]}, {"k": "eq", "rows": ["? mL"]}], [{"k": "own", "marks": [["ring", 137.6, 131.4, 106.5, 35.5], ["ring", 137.6, 188.2, 106.5, 35.5]]}, {"k": "eq", "rows": ["? mL"]}], [{"k": "own", "marks": [["arrow", 299.1, 205.9, 299.1, 181.1, "o"], ["t", 366.6, 191.7, "100 mL", "k", 30], ["ring", 137.6, 188.2, 106.5, 35.5]]}, {"k": "eq", "rows": ["? mL"]}], [{"k": "own", "marks": [["fill", 252, 178.0, 186, 140.0, "b"], ["line", 253, 178.0, 437, 178.0, "b"]]}, {"k": "eq", "rows": ["300 mL", "500 mL", "900 mL"]}]]}
  },
  "warm-2": {
-  "goal": "We find: 64 + 29 = .",
+  "goal": "We find: 64 + 29 = ?",
   "steps": [
    "Write 64 over 29, ones under ones.",
    "Ones: 4 + 9 = 13. Exchange 10 ones for 1 ten. 3 ones left.",

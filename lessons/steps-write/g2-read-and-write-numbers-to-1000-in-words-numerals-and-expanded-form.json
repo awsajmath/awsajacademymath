@@ -443,7 +443,7 @@
   "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["? = ? + ?"]}]], "write": [{"k": "eq", "rows": ["? = ? + ?"]}, {"k": "eq", "rows": ["306 = ? + ?"]}, {"k": "eq", "rows": ["306 = ? + 6"]}, {"k": "eq", "rows": ["306 = 300 + 6", "470 = 400 + 70", "902 = 900 + 2"]}]}
  },
  "warm-3": {
-  "goal": "We find: 56 − 23 = .",
+  "goal": "We find: 56 − 23 = ?",
   "steps": [
    "Write 56 and 23 in columns, ones under ones.",
    "Ones: 6 − 3 = 3.",

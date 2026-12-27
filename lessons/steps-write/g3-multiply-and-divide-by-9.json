@@ -317,7 +317,7 @@
    "8, 9 and 10."
   ],
   "answer": "7, 8, 9 and 10.",
-  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["? × 9 > 60"]}]], "write": [{"k": "eq", "rows": ["? × 9 > 60"]}, {"k": "eq", "rows": ["? × 9 > 60"]}, {"k": "eq", "rows": ["? × 9 > 60"]}, {"k": "eq", "rows": ["? × 9 > 60"]}]}
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["? × 9 > 60"]}]], "write": [{"k": "eq", "rows": ["? × 9 > 60"]}, {"k": "eq", "rows": ["? × 9 > 60"]}, {"k": "eq", "rows": ["? × 9 > 60"]}, {"k": "eq", "rows": ["7 × 9 > 60", "8 × 9 > 60", "9 × 9 > 60", "10 × 9 > 60"]}]}
  },
  "youdo-7": {
   "goal": "We decide: is Majid right that 7 × 9 = 70 − 7?",

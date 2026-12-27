@@ -621,7 +621,7 @@
    "The arrow could be on 50,",
    "60, 70 or 80."
   ],
-  "answer": "The arrow could be on 50, 60, 70 or 80. 50, 60, 70, 80. Do not count 40 and 90.",
+  "answer": "The arrow could be on 50, 60, 70 or 80. Do not count 40 and 90.",
   "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["The arrow could be on ?."]}]]], "write": [[{"k": "own", "marks": [["ring", 239.7, 88.8, 46.2, 35.5], ["ring", 525.5, 88.8, 46.2, 35.5]]}, {"k": "eq", "rows": ["The arrow could be on ?."]}], [{"k": "own", "marks": [["arrow", 320.0, 12, 320.0, 58, "r"], ["arrow", 377.2, 12, 377.2, 58, "r"], ["arrow", 434.4, 12, 434.4, 58, "r"], ["arrow", 491.6, 12, 491.6, 58, "r"]]}, {"k": "eq", "rows": ["The arrow could be on ?."]}], [{"k": "own", "marks": [["arrow", 320.0, 12, 320.0, 58, "r"], ["arrow", 377.2, 12, 377.2, 58, "r"], ["arrow", 434.4, 12, 434.4, 58, "r"], ["arrow", 491.6, 12, 491.6, 58, "r"], ["ring", 525.5, 88.8, 46.2, 35.5]]}, {"k": "eq", "rows": ["The arrow could be on ?."]}], [{"k": "own", "marks": [["arrow", 320.0, 12, 320.0, 58, "r"], ["arrow", 377.2, 12, 377.2, 58, "r"], ["arrow", 434.4, 12, 434.4, 58, "r"], ["arrow", 491.6, 12, 491.6, 58, "r"]]}, {"k": "eq", "rows": ["The arrow could be on ?."]}]]}
  }
 }

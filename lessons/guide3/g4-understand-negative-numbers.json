@@ -147,11 +147,11 @@
   },
   {
    "n": 17,
-   "say": "Count back 6 degrees from 4, past 0.",
-   "ask": "What is the new temperature?",
+   "say": "Count back 1 each time, past 0.",
+   "ask": "What comes after 0 when we count back?",
    "look_for": {
-    "right": "−2 °C",
-    "mistake": "Writes 2 °C: does not go past 0."
+    "right": "−1, −2",
+    "mistake": "Writes 1, 2: does not go past 0."
    }
   },
   {

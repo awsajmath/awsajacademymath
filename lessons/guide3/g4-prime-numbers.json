@@ -174,11 +174,11 @@
   },
   {
    "n": 20,
-   "say": "Think about the factors of 2.",
-   "ask": "Do you agree with Mo?",
+   "say": "Find all the factors of 14.",
+   "ask": "How many factors does 14 have?",
    "look_for": {
     "right": "1, 2, 7, 14. No, 14 is composite.",
-    "mistake": "Agrees with Mo: forgets that 2 is prime."
+    "mistake": "Circles Yes: finds only 1 and 14."
    }
   },
   {
@@ -192,11 +192,11 @@
   },
   {
    "n": 22,
-   "say": "Think about the factors of 2.",
-   "ask": "Do you agree with Mo?",
+   "say": "A prime number has exactly 2 factors.",
+   "ask": "What are the factors of 2?",
    "look_for": {
-    "right": "Disagree. 2 is prime and even.",
-    "mistake": "Agrees with Mo: forgets that 2 is prime."
+    "right": "2 (factors 1 and 2)",
+    "mistake": "Circles 10: only checks that it is even."
    }
   },
   {

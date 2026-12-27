@@ -271,7 +271,7 @@
   }
  },
  "warm-3": {
-  "goal": "We find: 500 − 125 = .",
+  "goal": "We find: 500 − 125 = ?",
   "steps": [
    "Write 500 over 125, ones under ones.",
    "Ones: 0 is less than 5, and there are no tens.",
@@ -290,7 +290,7 @@
   "answer": "500 − 125 = 375."
  },
  "warm-2": {
-  "goal": "We find: 250 + 350 = .",
+  "goal": "We find: 250 + 350 = ?",
   "steps": [
    "Write 250 over 350, ones under ones.",
    "Ones: 0 + 0 = 0.",

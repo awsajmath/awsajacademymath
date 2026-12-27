@@ -219,7 +219,7 @@
   "answer": "30 g"
  },
  "warm-3": {
-  "goal": "We find: 36 + 22 = .",
+  "goal": "We find: 36 + 22 = ?",
   "steps": [
    "Write 36 and 22 in columns, ones under ones.",
    "Ones: 6 + 2 = 8.",

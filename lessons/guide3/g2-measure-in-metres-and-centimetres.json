@@ -157,10 +157,10 @@
   {
    "n": 18,
    "say": "Let's check your You Do answers.",
-   "ask": "What is the best estimate for a door?",
+   "ask": "Problem 1: How long is the red line?",
    "look_for": {
     "right": "1: 5 cm · 2: 11 cm · 3: Eraser: 5 cm · board: 1 m and 80 cm. Check with a ruler and a meter stick.",
-    "mistake": "Circling 20 m: the bigger number."
+    "mistake": "Problem 1: Writes 8 cm for 1: reads the end of the ruler, not the line."
    }
   },
   {

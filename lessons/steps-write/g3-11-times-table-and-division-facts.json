@@ -387,7 +387,7 @@
    "55, 66 and 77."
   ],
   "answer": "44, 55, 66 and 77.",
-  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["Players: ?"]}]], "write": [{"k": "eq", "rows": ["Players: ?"]}, {"k": "eq", "rows": ["Players: ?"]}, {"k": "eq", "rows": ["Players: ?"]}, {"k": "eq", "rows": ["Players: ?"]}]}
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["Players: ?"]}]], "write": [{"k": "eq", "rows": ["Players: ?"]}, {"k": "eq", "rows": ["Players: ?"]}, {"k": "eq", "rows": ["Players: ?"]}, {"k": "eq", "rows": ["Players: 44", "Players: 55", "Players: 66", "Players: 77"]}]}
  },
  "youdo-7": {
   "goal": "We decide: how does 10 × 11 help us find 11 × 11?",

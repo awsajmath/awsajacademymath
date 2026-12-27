@@ -163,3 +163,7 @@
 .rg-page.rg-wpp .rg-wp-bar>svg{max-height:34mm;max-width:105mm}
 .rg-page.rg-wpp .rg-keynote{font-size:12px}
 .rg-page.rg-wpp .rg-wp-pics .rg-wp-bar>svg{height:24mm;max-height:none;max-width:100%}
+
+/* the Guide and the Support tab while the big view shows a new problem (regenbtns.js guideAside) */
+#guide.rg-new > #guideBody, #apSupport.rg-new > .doc { display: none !important; }
+.rg-aside { margin: 14px; padding: 14px 16px; border: 2px solid #1565C0; border-radius: 12px; background: #EAF3FD; color: #1A1614; font: 400 17px/1.45 Lexend, Andika, Arial, sans-serif; }

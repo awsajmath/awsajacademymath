@@ -124,7 +124,7 @@
    "ask": "What is 38 − 15?",
    "look_for": {
     "right": "38 − 15 = 23",
-    "mistake": "For 3 stars, picks digits that are not 3 apart."
+    "mistake": "Writes 53: adds, but does not subtract."
    }
   },
   {

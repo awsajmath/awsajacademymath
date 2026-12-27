@@ -702,7 +702,7 @@
   }
  },
  "warm-3": {
-  "goal": "We find: 400 − 136 = .",
+  "goal": "We find: 400 − 136 = ?",
   "steps": [
    "Write 400 over 136, ones under ones.",
    "Ones: 0 is less than 6. No tens: exchange 1 hundred for 10 tens.",

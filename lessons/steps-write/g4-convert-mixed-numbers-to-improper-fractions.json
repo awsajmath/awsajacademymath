@@ -490,7 +490,7 @@
    "It can be 1, 2 or 3."
   ],
   "answer": "1, 2 and 3. With 4, the 2 sides are equal.",
-  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["3 ?/5 < 19/5"]}]], "write": [{"k": "eq", "rows": ["3 ?/5 < 19/5"]}, {"k": "eq", "rows": ["3 ?/5 < 19/5"]}, {"k": "eq", "rows": ["3 ?/5 < 19/5"]}, {"k": "eq", "rows": ["3 ?/5 < 19/5"]}]}
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["3 ?/5 < 19/5"]}]], "write": [{"k": "eq", "rows": ["3 ?/5 < 19/5"]}, {"k": "eq", "rows": ["3 ?/5 < 19/5"]}, {"k": "eq", "rows": ["3 ?/5 < 19/5"]}, {"k": "eq", "rows": ["3 1/5 < 19/5", "3 2/5 < 19/5", "3 3/5 < 19/5"]}]}
  },
  "youdo-8": {
   "goal": "We find: 3 ways that work.",

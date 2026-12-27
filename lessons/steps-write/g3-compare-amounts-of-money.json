@@ -272,7 +272,7 @@
    "and QR 4."
   ],
   "answer": "QR 3, QR 3 and 50 dh, and QR 4.",
-  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["QR 2 and 70 dh < QR ? and ? dh < QR 4 and 40 dh"]}]], "write": [{"k": "eq", "rows": ["QR 2 and 70 dh < QR ? and ? dh < QR 4 and 40 dh"]}, {"k": "eq", "rows": ["QR 2 and 70 dh < QR ? and ? dh < QR 4 and 40 dh"]}, {"k": "eq", "rows": ["QR 2 and 70 dh < QR ? and ? dh < QR 4 and 40 dh"]}, {"k": "eq", "rows": ["QR 2 and 70 dh < QR ? and ? dh < QR 4 and 40 dh"]}]}
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["QR 2 and 70 dh < QR ? and ? dh < QR 4 and 40 dh"]}]], "write": [{"k": "eq", "rows": ["QR 2 and 70 dh < QR ? and ? dh < QR 4 and 40 dh"]}, {"k": "eq", "rows": ["QR 2 and 70 dh < QR ? and ? dh < QR 4 and 40 dh"]}, {"k": "eq", "rows": ["QR 2 and 70 dh < QR ? and ? dh < QR 4 and 40 dh"]}, {"k": "eq", "rows": ["QR 2 and 70 dh < QR 3 < QR 4 and 40 dh", "QR 2 and 70 dh < QR 3 and 50 dh < QR 4 and 40 dh", "QR 2 and 70 dh < QR 4 < QR 4 and 40 dh"]}]}
  },
  "ido-1": {
   "asks": {"n": 4, "1": "B and D both have QR 3. Which is less?"},

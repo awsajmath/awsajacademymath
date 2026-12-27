@@ -465,6 +465,6 @@
    "5 or 6 m."
   ],
   "answer": "4, 5 and 6 m. The volumes are 48, 60 and 72.",
-  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["height = ? m"]}]], "write": [{"k": "eq", "rows": ["height = ? m"]}, {"k": "eq", "rows": ["height = ? m"]}, {"k": "eq", "rows": ["height = ? m"]}, {"k": "eq", "rows": ["height = ? m"]}]}
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["height = ? m"]}]], "write": [{"k": "eq", "rows": ["height = ? m"]}, {"k": "eq", "rows": ["height = ? m"]}, {"k": "eq", "rows": ["height = ? m"]}, {"k": "eq", "rows": ["height = 4 m", "height = 5 m", "height = 6 m"]}]}
  }
 }

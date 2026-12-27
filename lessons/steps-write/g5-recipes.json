@@ -275,7 +275,7 @@
    "8, 12 or 16 cakes."
   ],
   "answer": "4, 8, 12 or 16 cakes. She has only 8 eggs.",
-  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["Sara could make ? cakes."]}]], "write": [{"k": "eq", "rows": ["Sara could make ? cakes."]}, {"k": "eq", "rows": ["Sara could make ? cakes."]}, {"k": "eq", "rows": ["Sara could make ? cakes."]}, {"k": "eq", "rows": ["Sara could make ? cakes."]}]}
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["Sara could make ? cakes."]}]], "write": [{"k": "eq", "rows": ["Sara could make ? cakes."]}, {"k": "eq", "rows": ["Sara could make ? cakes."]}, {"k": "eq", "rows": ["Sara could make ? cakes."]}, {"k": "eq", "rows": ["Sara could make 4 cakes.", "Sara could make 8 cakes.", "Sara could make 12 cakes.", "Sara could make 16 cakes."]}]}
  },
  "pre-2": {
   "goal": "We find: double 150 g.",

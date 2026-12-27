@@ -166,10 +166,10 @@
   {
    "n": 19,
    "say": "Check your answers and fix any mistakes.",
-   "ask": "How many parts is 240 g?",
+   "ask": "Problem 1: What is left when you take away the 5 more?",
    "look_for": {
     "right": "1: 12; 6; 11 · 2: 8; 8; 16 · 3: 40 − 12 = 28, 28 ÷ 2 = 14: 14 and 26 · 4: Pen QR 2, ruler QR 5 · pen QR 4, ruler QR 4 · pen QR 8, ruler QR 2. The ruler can be QR 1 to QR 5.",
-    "mistake": "Writes 20 and 32 for 3: halves 40 first, then adds the 12."
+    "mistake": "Problem 1: Shares 17 into 2 equal parts."
    }
   },
   {

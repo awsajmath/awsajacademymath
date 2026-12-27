@@ -129,20 +129,20 @@
   },
   {
    "n": 15,
-   "say": "Compare the top angle with a bottom angle.",
-   "ask": "Is this shape regular?",
+   "say": "Check the sides. Then check the angles.",
+   "ask": "Are all the sides and all the angles equal?",
    "look_for": {
     "right": "regular",
-    "mistake": "Says regular: checks only the sides."
+    "mistake": "Circles irregular: does not check that every side and angle is equal."
    }
   },
   {
    "n": 16,
-   "say": "Compare the top angle with a bottom angle.",
-   "ask": "Is this shape regular?",
+   "say": "Check the sides. Then check the angles.",
+   "ask": "Are all the sides equal?",
    "look_for": {
-    "right": "Irregular. The sides are equal but the angles are not.",
-    "mistake": "Says regular: checks only the sides."
+    "right": "Irregular. The angles are equal but the sides are not.",
+    "mistake": "Circles regular: checks only the angles."
    }
   },
   {

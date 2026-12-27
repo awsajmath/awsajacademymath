@@ -33,7 +33,7 @@
   "answer": "4.7 rounds to 5."
  },
  "warm-3": {
-  "goal": "We find: 400 − 135 = .",
+  "goal": "We find: 400 − 135 = ?",
   "steps": [
    "Write 400 over 135, ones under ones.",
    "Ones: 0 is less than 5, and there are no tens.",

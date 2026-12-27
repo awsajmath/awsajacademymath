@@ -358,7 +358,7 @@
   "answer": "8 × 6 = 48."
  },
  "warm-3": {
-  "goal": "We find: 700 − 365 = .",
+  "goal": "We find: 700 − 365 = ?",
   "steps": [
    "Write 700 over 365, ones under ones.",
    "Ones: 0 − 5? There are no tens to exchange.",

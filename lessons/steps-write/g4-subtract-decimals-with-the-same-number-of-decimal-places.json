@@ -119,7 +119,7 @@
   "pic": {"first": true, "see": []}
  },
  "warm-3": {
-  "goal": "We find: 425 − 168 = .",
+  "goal": "We find: 425 − 168 = ?",
   "steps": [
    "Write 425 over 168, ones under ones.",
    "Ones: 5 is less than 8. Exchange 1 ten: 15 − 8 = 7.",

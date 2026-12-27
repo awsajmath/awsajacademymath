@@ -204,7 +204,7 @@
    "say": "Check all 4 calculations.",
    "ask": "Which calculations have the answer 2.5?",
    "look_for": {
-    "right": "a), c) and d)",
+    "right": "a), c) and d) · (4.75 − 2.20 = 2.55)",
     "mistake": "Circles b) too: misses the 5 hundredths, as 4.75 − 2.20 = 2.55."
    }
   },

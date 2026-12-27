@@ -359,7 +359,7 @@
    "68, 72 and 76."
   ],
   "answer": "64, 68, 72 and 76. The answers are 16, 17, 18, 19.",
-  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["15 < ? ÷ 4 < 20"]}]], "write": [{"k": "eq", "rows": ["15 < ? ÷ 4 < 20"]}, {"k": "eq", "rows": ["15 < ? ÷ 4 < 20"]}, {"k": "eq", "rows": ["15 < ? ÷ 4 < 20"]}, {"k": "eq", "rows": ["15 < ? ÷ 4 < 20"]}]}
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["15 < ? ÷ 4 < 20"]}]], "write": [{"k": "eq", "rows": ["15 < ? ÷ 4 < 20"]}, {"k": "eq", "rows": ["15 < ? ÷ 4 < 20"]}, {"k": "eq", "rows": ["15 < ? ÷ 4 < 20"]}, {"k": "eq", "rows": ["15 < 64 ÷ 4 < 20", "15 < 68 ÷ 4 < 20", "15 < 72 ÷ 4 < 20", "15 < 76 ÷ 4 < 20"]}]}
  },
  "youdo-7": {
   "goal": "We find: an answer that works.",

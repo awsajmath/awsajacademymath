@@ -96,7 +96,7 @@
    "say": "Sort the shapes: 4 sides or not 4 sides.",
    "ask": "Where does the turned square go?",
    "look_for": {
-    "right": "4 sides: the rectangle and the turned square.",
+    "right": "4 sides: the rectangle and the turned square · Not 4 sides: the circle and the triangle",
     "mistake": "Puts the turned square in not 4 sides."
    }
   },

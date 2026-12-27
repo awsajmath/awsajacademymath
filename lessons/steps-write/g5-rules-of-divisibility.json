@@ -331,7 +331,7 @@
    "75 or 90 books."
   ],
   "answer": "60, 75 or 90 books. There are 3 answers.",
-  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["There could be ? books."]}]], "write": [{"k": "eq", "rows": ["There could be ? books."]}, {"k": "eq", "rows": ["There could be ? books."]}, {"k": "eq", "rows": ["There could be ? books."]}, {"k": "eq", "rows": ["There could be ? books."]}]}
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["There could be ? books."]}]], "write": [{"k": "eq", "rows": ["There could be ? books."]}, {"k": "eq", "rows": ["There could be ? books."]}, {"k": "eq", "rows": ["There could be ? books."]}, {"k": "eq", "rows": ["There could be 60 books.", "There could be 75 books.", "There could be 90 books."]}]}
  },
  "ido-0": {
   "goal": "We find: the ones digits of multiples of 10 and of 5.",

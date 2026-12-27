@@ -176,7 +176,7 @@
    "The numerators are 2, 3 and 4."
   ],
   "answer": "2, 3 and 4. 1 fifth of 40 is only 8.",
-  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["?/5 of 40 > 10"]}]], "write": [{"k": "eq", "rows": ["?/5 of 40 > 10"]}, {"k": "eq", "rows": ["?/5 of 40 > 10"]}, {"k": "eq", "rows": ["?/5 of 40 > 10"]}, {"k": "eq", "rows": ["?/5 of 40 > 10"]}]}
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["?/5 of 40 > 10"]}]], "write": [{"k": "eq", "rows": ["?/5 of 40 > 10"]}, {"k": "eq", "rows": ["?/5 of 40 > 10"]}, {"k": "eq", "rows": ["?/5 of 40 > 10"]}, {"k": "eq", "rows": ["2/5 of 40 > 10", "3/5 of 40 > 10", "4/5 of 40 > 10"]}]}
  },
  "exit-0": {
   "goal": "We find: 3/4 of 16.",
@@ -360,7 +360,7 @@
   "answer": "The time is 7:30."
  },
  "warm-2": {
-  "goal": "We find: 45 + 32 = .",
+  "goal": "We find: 45 + 32 = ?",
   "steps": [
    "Write 45 and 32 in columns, ones under ones.",
    "Ones: 5 + 2 = 7.",

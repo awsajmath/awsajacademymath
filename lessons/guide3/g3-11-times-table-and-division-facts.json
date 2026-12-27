@@ -121,10 +121,10 @@
   {
    "n": 14,
    "say": "In this problem we use 10 and 1.",
-   "ask": "What is 1.10 × 3?",
+   "ask": "What is 10 × 3?",
    "look_for": {
     "right": "30; 3; 33",
-    "mistake": "Writes 30."
+    "mistake": "Writes 30 for 11 × 3: forgets to add 1 × 3."
    }
   },
   {

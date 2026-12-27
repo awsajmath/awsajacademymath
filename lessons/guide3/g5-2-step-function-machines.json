@@ -132,7 +132,7 @@
    "say": "Now try this one on your own.",
    "ask": "Which step do you undo first?",
    "look_for": {
-    "right": "19 − 4 = 15, 15 ÷ 3 = 5",
+    "right": "19 − 4 = 15, 15 ÷ 3 = 5 · The input is 5",
     "mistake": "Works forward from the output, not backward."
    }
   },

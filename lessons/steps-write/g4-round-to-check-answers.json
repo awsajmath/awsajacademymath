@@ -418,7 +418,7 @@
    "6, 7, 8 and 9."
   ],
   "answer": "5, 6, 7, 8 and 9. With 4, the estimate is 7,000.",
-  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["5,?20 + 2,100"]}]], "write": [{"k": "eq", "rows": ["5,?20 + 2,100"]}, {"k": "eq", "rows": ["5,?20 + 2,100"]}, {"k": "eq", "rows": ["5,?20 + 2,100"]}, {"k": "eq", "rows": ["5,?20 + 2,100"]}]}
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["5,?20 + 2,100"]}]], "write": [{"k": "eq", "rows": ["5,?20 + 2,100"]}, {"k": "eq", "rows": ["5,?20 + 2,100"]}, {"k": "eq", "rows": ["5,?20 + 2,100"]}, {"k": "eq", "rows": ["5,520 + 2,100", "5,620 + 2,100", "5,720 + 2,100", "5,820 + 2,100", "5,920 + 2,100"]}]}
  },
  "warm-1": {
   "asks": {"n": 6, "3": "Do we say 14 when we count in 3s?"},
@@ -462,7 +462,7 @@
   "answer": "9 × 6 = 54."
  },
  "warm-2": {
-  "goal": "We find: 538 + 274 = .",
+  "goal": "We find: 538 + 274 = ?",
   "steps": [
    "Write 538 over 274, ones under ones.",
    "Ones: 8 + 4 = 12. Exchange 10 ones for 1 ten. 2 ones left.",

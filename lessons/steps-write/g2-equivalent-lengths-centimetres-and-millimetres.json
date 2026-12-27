@@ -293,7 +293,7 @@
    "83 or 84 mm."
   ],
   "answer": "81, 82, 83 and 84.",
-  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["? mm"]}]], "write": [{"k": "eq", "rows": ["? mm"]}, {"k": "eq", "rows": ["? mm"]}, {"k": "eq", "rows": ["? mm"]}, {"k": "eq", "rows": ["? mm"]}]}
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["? mm"]}]], "write": [{"k": "eq", "rows": ["? mm"]}, {"k": "eq", "rows": ["? mm"]}, {"k": "eq", "rows": ["? mm"]}, {"k": "eq", "rows": ["81 mm", "82 mm", "83 mm", "84 mm"]}]}
  },
  "warm-0": {
   "goal": "We find: 7 × 10 = ?",
@@ -325,7 +325,7 @@
   "answer": "60 ÷ 10 = 6."
  },
  "warm-2": {
-  "goal": "We find: 86 − 43 = .",
+  "goal": "We find: 86 − 43 = ?",
   "steps": [
    "Write 86 and 43 in columns, ones under ones.",
    "Ones: 6 − 3 = 3.",

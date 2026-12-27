@@ -446,7 +446,7 @@
   "answer": "3 × 4 × 2 = 24."
  },
  "warm-3": {
-  "goal": "We find: 1,250 × 4 = .",
+  "goal": "We find: 1,250 × 4 = ?",
   "steps": [
    "Write 1,250 with 4 under the ones.",
    "Ones: 0 × 4 = 0. Write 0.",
@@ -567,6 +567,6 @@
    "4, 5, 6 and 7."
   ],
   "answer": "3, 4, 5, 6 and 7. There are 5 numbers.",
-  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["2³ < ?² < 4³"]}]], "write": [{"k": "eq", "rows": ["2³ < ?² < 4³"]}, {"k": "eq", "rows": ["2³ < ?² < 4³"]}, {"k": "eq", "rows": ["2³ < ?² < 4³"]}, {"k": "eq", "rows": ["2³ < ?² < 4³"]}]}
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["2³ < ?² < 4³"]}]], "write": [{"k": "eq", "rows": ["2³ < ?² < 4³"]}, {"k": "eq", "rows": ["2³ < ?² < 4³"]}, {"k": "eq", "rows": ["2³ < ?² < 4³"]}, {"k": "eq", "rows": ["2³ < 3² < 4³", "2³ < 4² < 4³", "2³ < 5² < 4³", "2³ < 6² < 4³", "2³ < 7² < 4³"]}]}
  }
 }

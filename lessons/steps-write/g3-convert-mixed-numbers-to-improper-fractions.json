@@ -44,7 +44,7 @@
   "answer": "8 × 4 = 32."
  },
  "warm-3": {
-  "goal": "We find: 5,236 − 1,415 = .",
+  "goal": "We find: 5,236 − 1,415 = ?",
   "steps": [
    "Write 5,236 over 1,415, ones under ones.",
    "Ones: 6 − 5 = 1. Tens: 3 − 1 = 2.",

@@ -174,11 +174,11 @@
   },
   {
    "n": 20,
-   "say": "Let's find the front of the car and the bus.",
-   "ask": "Do they go the same way?",
+   "say": "Let's move the car forward to the dot.",
+   "ask": "How many squares does the car move?",
    "look_for": {
     "right": "3",
-    "mistake": "Circles Yes: thinks forward is always the same way."
+    "mistake": "Writes 4: counts the square where the car starts."
    }
   },
   {

@@ -124,7 +124,7 @@
    "ask": "What is 514 × 10?",
    "look_for": {
     "right": "5,140; 5,140 + 5,140 + 514 = 10,794",
-    "mistake": "Writing QR 6,000 for 3: forgets to adjust."
+    "mistake": "Writes 5,654: multiplies by 11, not 21."
    }
   },
   {

@@ -105,7 +105,7 @@
    "say": "Now try this one on your own.",
    "ask": "How many are on each tray?",
    "look_for": {
-    "right": "3 trays",
+    "right": "3 trays · 30 muffins",
     "mistake": "Counts each tray as 1."
    }
   },
@@ -114,7 +114,7 @@
    "say": "Now try this one on your own.",
    "ask": "How many are in each group?",
    "look_for": {
-    "right": "2 groups of 10",
+    "right": "2 groups of 10 · 20 in all",
     "mistake": "Counts each group as 1."
    }
   },

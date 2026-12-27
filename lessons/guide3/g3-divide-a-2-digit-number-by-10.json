@@ -166,10 +166,10 @@
   {
    "n": 19,
    "say": "Let's check your answers.",
-   "ask": "Why is 4.05 not equal to 4.5?",
+   "ask": "Problem 1: What is 8 ÷ 10?",
    "look_for": {
     "right": "1: 8 and 0.8 · 2: 2.4 · 3: 3.7, 4.8 and 9.9 · 4: 43 ÷ 10 = 4.3 · 73 ÷ 10 = 7.3 · 93 ÷ 10 = 9.3. Any 2-digit number with 3 ones works.",
-    "mistake": "Circles 4.05 in box 3: does not see the 5 in the hundredths."
+    "mistake": "Problem 1: Writes 0.8 for both."
    }
   },
   {
@@ -240,7 +240,7 @@
    "say": "The ribbon is 10 times as long as 1 piece.",
    "ask": "How long is the ribbon if 1 piece is 6 cm?",
    "look_for": {
-    "right": "The ribbon can be 61, 62, 63 or 64 cm. 61 cm, 62 cm, 63 cm and 64 cm.",
+    "right": "The ribbon can be 61, 62, 63 or 64 cm.",
     "mistake": "Writes the length of 1 piece, 6.1 cm."
    }
   }

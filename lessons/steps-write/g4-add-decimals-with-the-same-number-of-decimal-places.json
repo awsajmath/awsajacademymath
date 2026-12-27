@@ -138,7 +138,7 @@
   }
  },
  "warm-1": {
-  "goal": "We find: 632 − 258 = .",
+  "goal": "We find: 632 − 258 = ?",
   "steps": [
    "Write 632 over 258, ones under ones.",
    "Ones: 2 − 8? Exchange 1 ten for 10 ones. 12 − 8 = 4.",
@@ -156,7 +156,7 @@
   "answer": "632 − 258 = 374."
  },
  "pre-0": {
-  "goal": "We find: 457 + 286 = .",
+  "goal": "We find: 457 + 286 = ?",
   "steps": [
    "Write 457 over 286, ones under ones.",
    "Ones: 7 + 6 = 13. Exchange 10 ones for 1 ten. 3 ones left.",

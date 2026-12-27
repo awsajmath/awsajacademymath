@@ -133,7 +133,7 @@
    "ask": "What is 1/2 in eighths?",
    "look_for": {
     "right": "4/8 > 3/8 , so 1/2 > 3/8",
-    "mistake": "Item 2: writes 2/5 < 3/10: compares only the numerators 2 and 3."
+    "mistake": "Writes <: compares only the numerators 1 and 3."
    }
   },
   {

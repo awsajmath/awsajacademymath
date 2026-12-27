@@ -150,7 +150,7 @@
    "say": "Now try this one on your own.",
    "ask": "Is a factor of 10 bigger than 10?",
    "look_for": {
-    "right": "They are multiples of 10, not factors",
+    "right": "They are multiples of 10, not factors · The factors of 10 are 1, 2, 5 and 10",
     "mistake": "Mixes up factors and multiples."
    }
   },
@@ -204,7 +204,7 @@
    "say": "Now try this one on your own.",
    "ask": "2 times what makes 12?",
    "look_for": {
-    "right": "2 × 6, 3 × 4",
+    "right": "2 × 6, 3 × 4 · Factors: 1, 2, 3, 4, 6, 12",
     "mistake": "Forgets 1 × 12 in the list."
    }
   },

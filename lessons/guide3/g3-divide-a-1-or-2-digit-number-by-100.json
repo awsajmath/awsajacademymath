@@ -130,10 +130,10 @@
   {
    "n": 15,
    "say": "Let's check your answers.",
-   "ask": "Why is 4 ÷ 100 not 0.4?",
+   "ask": "Problem 1: What is 5 ÷ 100?",
    "look_for": {
     "right": "1: 0.05 · 2: 50 and 29 · 3: 52 ÷ 100 = 0.52 · 57 ÷ 100 = 0.57 · 72 ÷ 100 = 0.72. Also 75 ÷ 100 = 0.75.",
-    "mistake": "Writes 5 for ___ ÷ 100 = 0.5: moves the digit only 1 place."
+    "mistake": "Problem 1: Writes 0.5."
    }
   },
   {

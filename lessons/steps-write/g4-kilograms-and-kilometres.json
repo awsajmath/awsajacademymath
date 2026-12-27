@@ -446,7 +446,7 @@
   "answer": "4,000 ÷ 1,000 = 4."
  },
  "warm-3": {
-  "goal": "We find: 504 − 167 = .",
+  "goal": "We find: 504 − 167 = ?",
   "steps": [
    "Write 504 over 167, ones under ones.",
    "Ones: 4 is less than 7. No tens: exchange 1 hundred for 10 tens.",

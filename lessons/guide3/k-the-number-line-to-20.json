@@ -240,7 +240,7 @@
    "say": "Count on from 15. Stop before 20.",
    "ask": "Which number comes just after 15?",
    "look_for": {
-    "right": "16, 17, 18, 19. 16, 17, 18 and 19. Any order is right.",
+    "right": "16, 17, 18 and 19. Any order is right.",
     "mistake": "Writes 15 or 20 too."
    }
   }

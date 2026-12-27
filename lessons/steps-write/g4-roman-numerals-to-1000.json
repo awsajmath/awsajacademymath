@@ -45,7 +45,7 @@
   "answer": "7 × 8 = 56."
  },
  "warm-3": {
-  "goal": "We find: 605 − 287 = .",
+  "goal": "We find: 605 − 287 = ?",
   "steps": [
    "Write 605 over 287, ones under ones.",
    "Ones: 5 is less than 7, and there are no tens.",

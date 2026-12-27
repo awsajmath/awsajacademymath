@@ -115,7 +115,7 @@
    "ask": "What is 47 + 6?",
    "look_for": {
     "right": "50; 53. 47 + 6 = 53.",
-    "mistake": "Writes 63 dh: stops after adding the 6 dh."
+    "mistake": "Writes 43: does not make a new ten."
    }
   },
   {

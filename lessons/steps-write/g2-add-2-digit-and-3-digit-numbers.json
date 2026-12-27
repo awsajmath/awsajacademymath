@@ -102,7 +102,7 @@
   "seePics": [{"k": "gk", "p": ["t", "Find how many beads Mona has now.", "k", 26]}, {"k": "story", "nums": ["286", "69"], "q": "Find how many beads Mona has now."}, {"k": "bar", "rows": [{"parts": [[286, "286", "r"], [69, "69", "b"]], "top": "?"}]}, [{"k": "bar", "rows": [{"parts": [[286, "286", "r"], [69, "69", "b"]], "top": "?"}]}, {"k": "eq", "rows": ["286 + 69 = ?"]}], {"k": "col", "op": "+", "rows": ["286", "69"], "ans": "?", "heads": true, "hi": [0]}, [{"k": "bar", "rows": [{"parts": [[286, "286", "r"], [69, "69", "b"]], "top": "?"}]}, {"k": "eq", "rows": ["286 + 69 = ?"]}]]
  },
  "ido-0": {
-  "goal": "We find: 252 + 23 = .",
+  "goal": "We find: 252 + 23 = ?",
   "steps": [
    "Write 252 and 23 in a place value chart, ones under ones.",
    "Ones: 2 + 3 = 5.",
@@ -120,7 +120,7 @@
   "answer": "252 + 23 = 275."
  },
  "exit-0": {
-  "goal": "We find: 156 + 63 = .",
+  "goal": "We find: 156 + 63 = ?",
   "steps": [
    "Write 156 over 63, ones under ones.",
    "Ones: 6 + 3 = 9.",
@@ -138,7 +138,7 @@
   "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
  },
  "pre-2": {
-  "goal": "We find: 156 + 263 = .",
+  "goal": "We find: 156 + 263 = ?",
   "steps": [
    "Write 156 over 263, ones under ones.",
    "Ones: 6 + 3 = 9.",
@@ -155,7 +155,7 @@
   "answer": "156 + 263 = 419."
  },
  "wedo-1": {
-  "goal": "We find: 328 + 36 = .",
+  "goal": "We find: 328 + 36 = ?",
   "steps": [
    "Write 328 over 36, ones under ones.",
    "Ones: 8 + 6 = 14. Exchange 10 ones for 1 ten: 4 ones left.",
@@ -172,7 +172,7 @@
   "answer": "328 + 36 = 364."
  },
  "wedo-3": {
-  "goal": "We find: 234 + 57 = .",
+  "goal": "We find: 234 + 57 = ?",
   "steps": [
    "57 is 50 and 7.",
    "Start at 234. Jump on the tens: 234 + 50 = 284.",
@@ -187,7 +187,7 @@
   "answer": "234 + 50 = 284. 284 + 7 = 291. So 234 + 57 = 291."
  },
  "youdo-1": {
-  "goal": "We find: 147 + 38 = .",
+  "goal": "We find: 147 + 38 = ?",
   "steps": [
    "Write 147 over 38, ones under ones.",
    "Ones: 7 + 8 = 15. Exchange 10 ones for 1 ten: 5 ones left.",
@@ -204,7 +204,7 @@
   "answer": "147 + 38 = 185."
  },
  "youdo-2": {
-  "goal": "We find: 845 + 72 = .",
+  "goal": "We find: 845 + 72 = ?",
   "steps": [
    "Write 845 over 72, ones under ones.",
    "Ones: 5 + 2 = 7.",
@@ -496,7 +496,7 @@
   "pic": {"fp": "x", "make": [["Build 275 and 35.", {"k": "gk", "p": [["row", ["b10", 2, 7, 5, {"lab": "275"}], ["b10", 0, 3, 5, {"lab": "35"}]]]}], ["Push the cubes together: 5 + 5 = 10. Exchange 10 cubes for 1 rod.", {"k": "gk", "p": [["row", ["b10", 2, 7, 0, {"lab": "270"}], ["b10", 0, 3, 0, {"lab": "30"}], ["b10", 0, 1, 0, {"lab": "10 cubes = 1 rod"}]]]}], ["Now 11 rods. Exchange 10 rods for 1 flat. Count: 3 flats and 1 rod.", {"k": "gk", "p": [["b10", 3, 1, 0, {"lab": "310"}]]}]], "see": [["The library has 275 books. It gets 35 more.", {"k": "bar", "rows": [{"top": "?", "parts": [[275, "275", "g"], [90, "35", "o"]]}]}], ["The whole is missing. Add the parts: 275 + 35.", {"k": "bar", "rows": [{"top": "275 + 35 = ?", "parts": [[275, "275", "g"], [90, "35", "o"]]}]}], ["275 + 35 = 310. The whole is 310 books.", {"k": "bar", "rows": [{"top": "310", "parts": [[275, "275", "g"], [90, "35", "o"]]}]}]]}
  },
  "youdo-9": {
-  "goal": "We find: 346 + 48 = .",
+  "goal": "We find: 346 + 48 = ?",
   "steps": [
    "48 is 40 and 8.",
    "Start at 346. Jump on the tens: 346 + 40 = 386.",

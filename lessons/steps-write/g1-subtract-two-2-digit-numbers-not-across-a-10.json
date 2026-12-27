@@ -69,7 +69,7 @@
   "seePics": [{"k": "gk", "p": ["t", "Find how many stickers Tamim has now.", "k", 26]}, {"k": "story", "nums": ["47", "16"], "q": "Find how many stickers Tamim has now."}, {"k": "bar", "rows": [{"parts": [[16, "16", "r"], [31, "?", "o", "d"]], "top": "47"}]}, [{"k": "bar", "rows": [{"parts": [[16, "16", "r"], [31, "?", "o", "d"]], "top": "47"}]}, {"k": "eq", "rows": ["47 − 16 = ?"]}], {"k": "col", "op": "−", "rows": ["47", "16"], "ans": "?", "heads": true, "hi": [0]}, [{"k": "bar", "rows": [{"parts": [[16, "16", "r"], [31, "?", "o", "d"]], "top": "47"}]}, {"k": "eq", "rows": ["47 − 16 = ?"]}]]
  },
  "exit-0": {
-  "goal": "We find: 47 − 12 = .",
+  "goal": "We find: 47 − 12 = ?",
   "steps": [
    "Write 47 and 12 in a place value chart, ones under ones.",
    "Ones: 7 − 2 = 5.",
@@ -88,7 +88,7 @@
   "keep": [{"k": "col", "op": "−", "rows": ["47", "12"], "ans": "??", "heads": true}, {"k": "col", "op": "−", "rows": ["47", "12"], "ans": "?5", "heads": true, "hi": [0]}, {"k": "col", "op": "−", "rows": ["47", "12"], "ans": "?5", "heads": true, "hi": [1]}, {"k": "col", "op": "−", "rows": ["47", "12"], "ans": "35", "heads": true}]
  },
  "ido-0": {
-  "goal": "We find: 57 − 25 = .",
+  "goal": "We find: 57 − 25 = ?",
   "steps": [
    "Write 57 and 25 in a place value chart, ones under ones.",
    "Ones: 7 − 5 = 2.",
@@ -106,7 +106,7 @@
   "keep": [{"k": "col", "op": "−", "rows": ["57", "25"], "ans": "??", "heads": true}, {"k": "col", "op": "−", "rows": ["57", "25"], "ans": "?2", "heads": true, "hi": [0]}, {"k": "col", "op": "−", "rows": ["57", "25"], "ans": "?2", "heads": true, "hi": [1]}, {"k": "col", "op": "−", "rows": ["57", "25"], "ans": "32", "heads": true}]
  },
  "wedo-0": {
-  "goal": "We find: 76 − 43 = .",
+  "goal": "We find: 76 − 43 = ?",
   "steps": [
    "Write 76 and 43 in a place value chart, ones under ones.",
    "Ones: 6 − 3 = 3.",
@@ -124,7 +124,7 @@
   "keep": [{"k": "col", "op": "−", "rows": ["76", "43"], "ans": "??", "heads": true}, {"k": "col", "op": "−", "rows": ["76", "43"], "ans": "?3", "heads": true, "hi": [0]}, {"k": "col", "op": "−", "rows": ["76", "43"], "ans": "?3", "heads": true, "hi": [1]}, {"k": "col", "op": "−", "rows": ["76", "43"], "ans": "33", "heads": true}]
  },
  "wedo-1": {
-  "goal": "We find: the missing part, 68 − 47 = .",
+  "goal": "We find: the missing part, 68 − 47 = ?",
   "steps": [
    "68 is the whole. 47 is a part. Subtract.",
    "Write 68 and 47 in a place value chart, ones under ones.",
@@ -142,7 +142,7 @@
   "answer": "68 − 47 = 21."
  },
  "wedo-2": {
-  "goal": "We find: the missing part, 97 − 62 = .",
+  "goal": "We find: the missing part, 97 − 62 = ?",
   "steps": [
    "97 is the whole. 62 is a part. Subtract.",
    "Write 97 and 62 in a place value chart, ones under ones.",
@@ -160,7 +160,7 @@
   "answer": "97 − 62 = 35."
  },
  "youdo-2": {
-  "goal": "We find: 48 − 11 = .",
+  "goal": "We find: 48 − 11 = ?",
   "steps": [
    "Write 48 and 11 in a place value chart, ones under ones.",
    "Ones: 8 − 1 = 7.",
@@ -178,7 +178,7 @@
   "keep": [{"k": "col", "op": "−", "rows": ["48", "11"], "ans": "??", "heads": true}, {"k": "col", "op": "−", "rows": ["48", "11"], "ans": "?7", "heads": true, "hi": [0]}, {"k": "col", "op": "−", "rows": ["48", "11"], "ans": "?7", "heads": true, "hi": [1]}, {"k": "col", "op": "−", "rows": ["48", "11"], "ans": "37", "heads": true}]
  },
  "youdo-3": {
-  "goal": "We find: the whole, 43 + 25 = .",
+  "goal": "We find: the whole, 43 + 25 = ?",
   "steps": [
    "The whole is missing, so add the parts.",
    "Write 43 and 25 in a place value chart, ones under ones.",
@@ -196,7 +196,7 @@
   "answer": "43 + 25 = 68."
  },
  "youdo-4": {
-  "goal": "We find: the missing part, 87 − 53 = .",
+  "goal": "We find: the missing part, 87 − 53 = ?",
   "steps": [
    "87 is the whole. 53 is a part. Subtract.",
    "Write 87 and 53 in a place value chart, ones under ones.",

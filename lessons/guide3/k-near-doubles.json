@@ -123,7 +123,7 @@
    "say": "Now try this one on your own.",
    "ask": "What is 1 more than the double?",
    "look_for": {
-    "right": "1 + 1 = 2",
+    "right": "1 + 1 = 2 · 1 more: 1 + 2 = 3",
     "mistake": "Forgets the 1 more."
    }
   },
@@ -141,7 +141,7 @@
    "say": "Now try this one on your own.",
    "ask": "What is 1 more than the double?",
    "look_for": {
-    "right": "8 + 8 = 16",
+    "right": "8 + 8 = 16 · 1 more: 8 + 9 = 17",
     "mistake": "Forgets the 1 more."
    }
   },

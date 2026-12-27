@@ -166,10 +166,10 @@
   {
    "n": 19,
    "say": "Let's check your answers.",
-   "ask": "Why did Amira and Omar shade the same?",
+   "ask": "Problem 1: What fraction of the area is the shaded part?",
    "look_for": {
     "right": "1: 1/6 · 2: 1/8 · 3: Equal: 4 squares each, each is 1/3 · 4: 1 part is 1 fourth of each square. Check: every part has 4 small squares.",
-    "mistake": "Writes 1/7 for problem 2: counts only the white parts."
+    "mistake": "Problem 1: Writes 1 fifth (counts the lines inside)."
    }
   },
   {

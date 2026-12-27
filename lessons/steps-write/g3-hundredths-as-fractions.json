@@ -373,7 +373,7 @@
   "answer": "36 ÷ 4 = 9."
  },
  "warm-2": {
-  "goal": "We find: 452 − 138 = .",
+  "goal": "We find: 452 − 138 = ?",
   "steps": [
    "Write 452 over 138, ones under ones.",
    "Ones: 2 is less than 8.",

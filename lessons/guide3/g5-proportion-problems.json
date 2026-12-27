@@ -166,10 +166,10 @@
   {
    "n": 19,
    "say": "Check your answers and fix any mistakes.",
-   "ask": "How much sugar for 3 cakes?",
+   "ask": "Problem 1: What do 5 notebooks cost?",
    "look_for": {
     "right": "1: QR 15 · 2: 15 liters · 3: QR 75 · 4: 2 pens cost QR 5 · 6 pens cost QR 15 · 10 pens cost QR 25. Any even number of pens works.",
-    "mistake": "Writes 0.3 g for 4: finds 0.3 kg but does not change it to grams."
+    "mistake": "Problem 1: Writes QR 8 for 1: adds 3 + 5 instead of multiplying."
    }
   },
   {

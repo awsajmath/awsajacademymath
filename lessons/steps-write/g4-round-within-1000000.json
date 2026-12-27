@@ -362,7 +362,7 @@
    "1, 2, 3 and 4."
   ],
   "answer": "0, 1, 2, 3 and 4. 653,000 rounds to 700,000.",
-  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["6?3,000"]}]], "write": [{"k": "eq", "rows": ["6?3,000"]}, {"k": "eq", "rows": ["6?3,000"]}, {"k": "eq", "rows": ["6?3,000"]}, {"k": "eq", "rows": ["6?3,000"]}]}
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["6?3,000"]}]], "write": [{"k": "eq", "rows": ["6?3,000"]}, {"k": "eq", "rows": ["6?3,000"]}, {"k": "eq", "rows": ["6?3,000"]}, {"k": "eq", "rows": ["603,000", "613,000", "623,000", "633,000", "643,000"]}]}
  },
  "pre-2": {
   "goal": "We find: the number halfway between 20,000 and 30,000.",
@@ -451,7 +451,7 @@
   }
  },
  "warm-1": {
-  "goal": "We find: 245 + 368 = .",
+  "goal": "We find: 245 + 368 = ?",
   "steps": [
    "Write 245 over 368, ones under ones.",
    "Ones: 5 + 8 = 13. Exchange 10 ones for 1 ten. 3 ones left.",

@@ -204,7 +204,7 @@
   "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["?/8 + ?/8 + ?/8 = 7/8"]}]], "write": [{"k": "eq", "rows": ["?/8 + ?/8 + ?/8 = 7/8"]}, {"k": "eq", "rows": ["?/8 + ?/8 + ?/8 = 7/8"]}, {"k": "eq", "rows": ["1/8 + 2/8 + 4/8 = 7/8"]}, {"k": "eq", "rows": ["1/8 + 2/8 + 4/8 = 7/8", "3/8 + 3/8 + 1/8 = 7/8"]}]}
  },
  "warm-1": {
-  "goal": "We find: 45 + 38 = .",
+  "goal": "We find: 45 + 38 = ?",
   "steps": [
    "Write 45 over 38, ones under ones.",
    "Ones: 5 + 8 = 13. Exchange 10 ones for 1 ten. 3 ones left.",

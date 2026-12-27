@@ -175,10 +175,10 @@
   {
    "n": 20,
    "say": "Let's check your You Do answers.",
-   "ask": "What fraction drink juice?",
+   "ask": "Problem 1: What is the missing part?",
    "look_for": {
     "right": "1: 2/6 · 2: 6/9 · 3: 3/10 · 4: 5/7 · 5: Mona 5/8 Omar 3/8 · Mona 6/8 Omar 2/8 · Mona 7/8 Omar 1/8. These are the only 3 ways if both eat some.",
-    "mistake": "Writes 21/28 for 5: adds milk and water and stops."
+    "mistake": "Problem 1: Writes 4/6: gives the shaded part, not the rest."
    }
   },
   {

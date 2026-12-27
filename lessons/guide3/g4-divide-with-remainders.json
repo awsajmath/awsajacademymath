@@ -138,11 +138,11 @@
   },
   {
    "n": 16,
-   "say": "Check if each remainder is less than the divisor.",
-   "ask": "Which answer is definitely wrong?",
+   "say": "Share the thousands first. Exchange what is left over.",
+   "ask": "What is 3 ÷ 3?",
    "look_for": {
-    "right": "B: a remainder of 5 is too big when dividing by 3 (A and C could be correct)",
-    "mistake": "Picks A or C: does not compare the remainder with the divisor."
+    "right": "3,947 ÷ 3 = 1,315 r 2",
+    "mistake": "Leaves out the remainder 2."
    }
   },
   {

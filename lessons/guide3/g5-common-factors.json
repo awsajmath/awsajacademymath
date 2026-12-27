@@ -141,7 +141,7 @@
    "say": "Now try this one on your own.",
    "ask": "Which numbers are factors of both?",
    "look_for": {
-    "right": "8 only: 4, 8",
+    "right": "8 only: 4, 8 · Both: 1, 2 · 10 only: 5, 10",
     "mistake": "Puts 1 and 2 in one circle, not in the middle."
    }
   },
@@ -150,7 +150,7 @@
    "say": "Now try this one on your own.",
    "ask": "Which factors are on both lists?",
    "look_for": {
-    "right": "20: 1, 2, 4, 5, 10, 20",
+    "right": "20: 1, 2, 4, 5, 10, 20 · 50: 1, 2, 5, 10, 25, 50 · Common: 1, 2, 5, 10",
     "mistake": "Lists the factors of 20 only."
    }
   },

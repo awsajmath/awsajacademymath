@@ -244,7 +244,7 @@
    "20 or 40 votes."
   ],
   "answer": "8, 20 and 40 votes. 1 answer for each key.",
-  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["Red could have ? votes."]}]], "write": [{"k": "eq", "rows": ["Red could have ? votes."]}, {"k": "eq", "rows": ["Red could have ? votes."]}, {"k": "eq", "rows": ["Red could have ? votes."]}, {"k": "eq", "rows": ["Red could have ? votes."]}]}
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["Red could have ? votes."]}]], "write": [{"k": "eq", "rows": ["Red could have ? votes."]}, {"k": "eq", "rows": ["Red could have ? votes."]}, {"k": "eq", "rows": ["Red could have ? votes."]}, {"k": "eq", "rows": ["Red could have 8 votes.", "Red could have 20 votes.", "Red could have 40 votes."]}]}
  },
  "ido-0": {
   "asks": {"n": 4, "1": "Count in 5s for rugby. How many circles is that?"},

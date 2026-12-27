@@ -148,10 +148,10 @@
   {
    "n": 17,
    "say": "Let's check your You Do answers.",
-   "ask": "Which sums are equal to 60?",
+   "ask": "Problem 1: What is 12 + 23 + 31?",
    "look_for": {
     "right": "1: Tens 60, ones 6. 66 · 2: Tens 40. Ones 7 + 3 = 10, + 5 = 15. 40 + 15 = 55 · 3: 10 + 20 + 30 = 60 · 14 + 16 + 30 = 60 · 16 + 20 + 24 = 60. The order can change.",
-    "mistake": "3: circles 25 + 25 + 5: reads the 5 as 5 tens."
+    "mistake": "Problem 1: Writes 12: adds 6 tens and 6 ones as 6 + 6."
    }
   },
   {

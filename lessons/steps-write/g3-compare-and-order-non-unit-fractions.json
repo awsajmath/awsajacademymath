@@ -350,7 +350,7 @@
    "The denominators are 5, 6 and 7."
   ],
   "answer": "5, 6 and 7. They are between 4 and 8.",
-  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["3/8 < 3/? < 3/4"]}]], "write": [{"k": "eq", "rows": ["3/8 < 3/? < 3/4"]}, {"k": "eq", "rows": ["3/8 < 3/? < 3/4"]}, {"k": "eq", "rows": ["3/8 < 3/? < 3/4"]}, {"k": "eq", "rows": ["3/8 < 3/? < 3/4"]}]}
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["3/8 < 3/? < 3/4"]}]], "write": [{"k": "eq", "rows": ["3/8 < 3/? < 3/4"]}, {"k": "eq", "rows": ["3/8 < 3/? < 3/4"]}, {"k": "eq", "rows": ["3/8 < 3/? < 3/4"]}, {"k": "eq", "rows": ["3/8 < 3/5 < 3/4", "3/8 < 3/6 < 3/4", "3/8 < 3/7 < 3/4"]}]}
  },
  "youdo-7": {
   "asks": {"n": 6, "1": "The missing numerator is between which 2 numbers?"},

@@ -546,7 +546,7 @@
         nb('a'), nb('b'), ...s.more.map((x, i) => nt(i)),
         s.op === '+' ? { t: 'step', k: 'howmany', label: 'How many numbers', val: s.more.length + 2, min: 2, max: 6, opt: true, inc: () => { if (s.more.length > 3) return false; s.more.push('10'); def.rebuild(s); }, dec: () => { if (!s.more.length) return false; s.more.pop(); def.rebuild(s); } } : null,
         s.op === '÷' ? { t: 'seg', k: 'lay', label: 'Division', val: s.layout, opt: true, opts: [['long', 'Long'], ['short', 'Short']], pick: v => { s.layout = v; def.rebuild(s); } } : null,
-        s.op === '+' ? { t: 'seg', k: 'cy', label: 'Regroup', val: s.carry, opt: true, opts: [['below', 'Below the line'], ['above', 'Above the numbers']], pick: v => { s.carry = v; def.rebuild(s); } } : null,
+        s.op === '+' ? { t: 'seg', k: 'cy', label: 'Exchange', val: s.carry, opt: true, opts: [['below', 'Below the line'], ['above', 'Above the numbers']], pick: v => { s.carry = v; def.rebuild(s); } } : null,
       ];
     },
     // what the model shows (tools_touch_test): the two numbers (in the columns) and, at the last step, the answer
@@ -570,7 +570,7 @@
         const st = m.steps[s.k];
         if (m.legend) o += dmsb(st) + '<br>';
         o += `${st.tag ? `<span class="cm-tag">${st.tag}</span>` : ''}<span class="cm-cap">${esc(st.cap)}</span><span class="cm-n">Step ${s.k + 1} of ${m.steps.length}</span>`;
-      } else if (!ctx.dplan || s.note || s.hdr != null) o += `<span class="cm-cap">${esc(s.note || (ctx.dplan ? '' : 0) || (m.cross ? 'Tap a square, then a digit. Tap a top digit and Cross out to exchange.' : 'Tap a square, then a digit. Small squares are for regrouping.'))}</span>`;
+      } else if (!ctx.dplan || s.note || s.hdr != null) o += `<span class="cm-cap">${esc(s.note || (ctx.dplan ? '' : 0) || (m.cross ? 'Tap a square, then a digit. Tap a top digit and Cross out to exchange.' : 'Tap a square, then a digit. Small squares are for exchanging.'))}</span>`;
       return o;
     },
     answer(ctx, on) {
@@ -716,7 +716,7 @@
       { demo: 'tap', say: 'Tap a heading (H, T, O) to hear what the place means.', show: ctx => ({ tap: true, pts: [elC(ctx, '[data-h]') || elC(ctx, '.wy-svg svg')] }) },
       { demo: 'field', say: 'Write it myself (in the gear): tap a square, then a digit. Check marks your work.', show: ctx => ({ tap: true, pts: [elC(ctx, '[data-t="gear"]')] }) },
     ],
-    tips: ['Step by step reads the school words (regroup, exchange, DMSB); pause on a step and ask what comes next.',
+    tips: ['Step by step reads the school words (exchange, DMSB); pause on a step and ask what comes next.',
       'Hide a digit (tap it) to make a "what goes here?" question from any step.',
       'Write it myself turns the same problem into practice with Check (red squares to fix).',
       'Color a place column with the pen\'s Color parts to link it to bundles or the place value chart.'],

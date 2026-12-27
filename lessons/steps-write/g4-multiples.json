@@ -505,7 +505,7 @@
   "answer": "372 rounds to 400."
  },
  "warm-1": {
-  "goal": "We find: 506 − 248 = .",
+  "goal": "We find: 506 − 248 = ?",
   "steps": [
    "Write 506 over 248, ones under ones.",
    "Ones: 6 is less than 8, and there are no tens.",

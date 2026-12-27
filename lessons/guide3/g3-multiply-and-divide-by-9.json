@@ -175,10 +175,10 @@
   {
    "n": 20,
    "say": "Let's check your answers.",
-   "ask": "How many pens does Sara have now?",
+   "ask": "Problem 1: What is 2 × 9?",
    "look_for": {
     "right": "1: 18 · 2: 63 · 3: 10 · 4: 45 · 5: 9 · 6: c) 99 · 7: 7, 8, 9 and 10.",
-    "mistake": "Stops at 36 pens: forgets Sara gives 6 away."
+    "mistake": "Problem 1: Writes 20."
    }
   },
   {

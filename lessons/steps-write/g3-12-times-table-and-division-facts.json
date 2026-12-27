@@ -376,7 +376,7 @@
    "26, 14 or 2."
   ],
   "answer": "QR 38, QR 26, QR 14 and QR 2.",
-  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["QR ?"]}]], "write": [{"k": "eq", "rows": ["QR ?"]}, {"k": "eq", "rows": ["QR ?"]}, {"k": "eq", "rows": ["QR ?"]}, {"k": "eq", "rows": ["QR ?"]}, {"k": "eq", "rows": ["QR ?"]}]}
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["QR ?"]}]], "write": [{"k": "eq", "rows": ["QR ?"]}, {"k": "eq", "rows": ["QR ?"]}, {"k": "eq", "rows": ["QR ?"]}, {"k": "eq", "rows": ["QR ?"]}, {"k": "eq", "rows": ["QR 38", "QR 26", "QR 14", "QR 2"]}]}
  },
  "exit-0": {
   "goal": "We find: 12 × 10 and 60 ÷ 12.",

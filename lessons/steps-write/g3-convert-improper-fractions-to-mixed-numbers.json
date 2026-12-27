@@ -15,7 +15,7 @@
   "answer": "6 × 8 = 48."
  },
  "warm-2": {
-  "goal": "We find: 503 − 278 = .",
+  "goal": "We find: 503 − 278 = ?",
   "steps": [
    "Write 503 over 278, ones under ones.",
    "Ones: 3 is less than 8, and there are no tens.",
@@ -395,7 +395,7 @@
    "The numerators are 9, 10 and 11."
   ],
   "answer": "9, 10 and 11. 8 and 12 make whole cakes only.",
-  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["Omar has ?/4 cakes."]}]], "write": [{"k": "eq", "rows": ["Omar has ?/4 cakes."]}, {"k": "eq", "rows": ["Omar has ?/4 cakes."]}, {"k": "eq", "rows": ["Omar has ?/4 cakes."]}, {"k": "eq", "rows": ["Omar has ?/4 cakes."]}]}
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["Omar has ?/4 cakes."]}]], "write": [{"k": "eq", "rows": ["Omar has ?/4 cakes."]}, {"k": "eq", "rows": ["Omar has ?/4 cakes."]}, {"k": "eq", "rows": ["Omar has ?/4 cakes."]}, {"k": "eq", "rows": ["Omar has 9/4 cakes.", "Omar has 10/4 cakes.", "Omar has 11/4 cakes."]}]}
  },
  "youdo-2": {
   "goal": "We find: 11/3 as a mixed number.",

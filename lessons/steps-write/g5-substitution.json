@@ -529,6 +529,6 @@
    "7, 8 or 9."
   ],
   "answer": "6, 7, 8 and 9. They cost QR 23, 26, 29, 32.",
-  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["k = ?"]}]], "write": [{"k": "eq", "rows": ["k = ?"]}, {"k": "eq", "rows": ["k = ?"]}, {"k": "eq", "rows": ["k = ?"]}, {"k": "eq", "rows": ["k = ?"]}]}
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["k = ?"]}]], "write": [{"k": "eq", "rows": ["k = ?"]}, {"k": "eq", "rows": ["k = ?"]}, {"k": "eq", "rows": ["k = ?"]}, {"k": "eq", "rows": ["k = 6", "k = 7", "k = 8", "k = 9"]}]}
  }
 }

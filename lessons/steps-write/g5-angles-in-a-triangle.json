@@ -255,7 +255,7 @@
   "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["90° + ?° + ?° = 180°"]}]], "write": [{"k": "eq", "rows": ["90° + ?° + ?° = 180°"]}, {"k": "eq", "rows": ["90° + ?° + ?° = 180°"]}, {"k": "eq", "rows": ["90° + 30° + 60° = 180°"]}, {"k": "eq", "rows": ["90° + 30° + 60° = 180°", "90° + 45° + 45° = 180°", "90° + 20° + 70° = 180°"]}]}
  },
  "pre-0": {
-  "goal": "We find: 92 + 47 = .",
+  "goal": "We find: 92 + 47 = ?",
   "steps": [
    "Write 92 over 47, ones under ones.",
    "Ones: 2 + 7 = 9.",
@@ -273,7 +273,7 @@
   "answer": "92 + 47 = 139."
  },
  "pre-1": {
-  "goal": "We find: 180 − 139 = .",
+  "goal": "We find: 180 − 139 = ?",
   "steps": [
    "Write 180 over 139, ones under ones.",
    "Ones: 0 is less than 9.",

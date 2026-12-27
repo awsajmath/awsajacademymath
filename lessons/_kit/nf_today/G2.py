@@ -243,7 +243,7 @@ def estimate():
     a, b, c, d, e, f = n3(), n2(), n3(), n2(), n3(), n3()
     if max(a, c, e, f) > 830 or e == f or r(e) <= r(f):
         return estimate()
-    return [[f'Estimate {a} + {b}', str(r(a) + r(b))], [f'Estimate {c} − {d}', str(r(c) - r(d))], [f'Estimate {e} + {f}', str(r(e) + r(f))] if r(e) + r(f) < 1000 else [f'Estimate {e} + {b}', str(r(e) + r(b))], [f'Estimate {e} − {f}', str(r(e) - r(f))]]
+    return [[f'Nearest 10: {a} + {b} is about □', str(r(a) + r(b))], [f'Nearest 10: {c} − {d} is about □', str(r(c) - r(d))], [f'Nearest 10: {e} + {f} is about □', str(r(e) + r(f))] if r(e) + r(f) < 1000 else [f'Nearest 10: {e} + {b} is about □', str(r(e) + r(b))], [f'Nearest 10: {e} − {f} is about □', str(r(e) - r(f))]]
 
 
 def fast20():
@@ -1609,7 +1609,7 @@ SPEC = {
     'g2-equivalent-lengths-centimetres-and-millimetres': S('Centimeters and millimeters', ['g2Change', [5, 2, 'cm', 'mm', 10], [3, 6, 'cm', 'mm', 10], [4, 7, 'cm', 'mm', 10]], conv('cm', 'mm', 10), '7 cm = □ mm', '64 mm = 6 cm □ mm'),
     'g2-equivalent-lengths-metres-and-centimetres': S('Meters and centimeters', ['g2Change', [3, 16, 'm', 'cm', 100], [2, 45, 'm', 'cm', 100], [4, 30, 'm', 'cm', 100]], conv('m', 'cm', 100), '9 m = □ cm', '265 cm = 2 m □ cm'),
     'g2-equivalent-masses-kilograms-and-grams': S('Make 1 kilogram', ['bond', [400, 1000, 100], [600, 1000, 100]], kilo('g', 'kg', [['Half a kilogram = □ g', '500'], ['500 g + 200 g + 200 g + □ g = 1 kg', '100'], ['500 g + 500 g = □ kg', '1'], ['500 g + 300 g + □ g = 1 kg', '200'], ['1 kg = □ g', '1000']]), '400 g + □ g = 1 kg'),
-    'g2-estimate-answers': S('Estimate the answer', ['g2Est', [119, 486, '+'], [207, 391, '+'], [312, 188, '+']], estimate, 'Estimate 806 − 291'),
+    'g2-estimate-answers': S('Estimate the answer', ['g2Est', [198, 402, '+'], [203, 397, '+'], [301, 199, '+']], estimate, 'Nearest 10: 806 − 291 is about □'),
     'g2-estimate-on-a-number-line-to-1000': S('Which hundred is closer?', ['g2Closer', [670, 600, 700], [330, 300, 400], [220, 200, 300]], near1000, 'Is 934 closer to 900 or 1,000? □'),
     'g2-find-1-10-or-100-more-or-less': S('1, 10 or 100 more or less', ['pv', [245, 10, True], [364, 10, True], [527, 10, True]], more_less, '10 less than 109', '1 less than 699'),
     'g2-find-change-us-dollars-cents': S('Find the change', ['g2Pay', [5, 2, 60]], change, 'Pay QR 10 for QR 3. Change: QR □', ['Pay: QR 5', 'Cost: QR 1 and 30 dh'], ['Pay: QR 5', 'Cost: QR 2 and 60 dh']),

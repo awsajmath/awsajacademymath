@@ -367,7 +367,7 @@
   "answer": "3,762 rounds to 3,800."
  },
  "pre-0": {
-  "goal": "We find: 28 × 3 = .",
+  "goal": "We find: 28 × 3 = ?",
   "steps": [
    "Write 28 with 3 under the ones.",
    "Ones: 8 × 3 = 24. Write 4, exchange 2 tens.",
@@ -506,7 +506,7 @@
    "5 or 6 jars."
   ],
   "answer": "4, 5 or 6 jars: 13, 16.25 or 19.5 kg.",
-  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["There could be ? jars."]}]], "write": [{"k": "eq", "rows": ["There could be ? jars."]}, {"k": "eq", "rows": ["There could be ? jars."]}, {"k": "eq", "rows": ["There could be ? jars."]}, {"k": "eq", "rows": ["There could be ? jars."]}]}
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["There could be ? jars."]}]], "write": [{"k": "eq", "rows": ["There could be ? jars."]}, {"k": "eq", "rows": ["There could be ? jars."]}, {"k": "eq", "rows": ["There could be ? jars."]}, {"k": "eq", "rows": ["There could be 4 jars.", "There could be 5 jars.", "There could be 6 jars."]}]}
  },
  "youdo-8": {
   "goal": "We find: 2.4 × 3.",

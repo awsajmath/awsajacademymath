@@ -175,7 +175,7 @@
    "1,232, 1,233 and 1,234."
   ],
   "answer": "1,231, 1,232, 1,233 and 1,234. The remainders are 1 to 4.",
-  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["? ÷ 5 = 246 r ?"]}]], "write": [{"k": "eq", "rows": ["? ÷ 5 = 246 r ?"]}, {"k": "eq", "rows": ["? ÷ 5 = 246 r ?"]}, {"k": "eq", "rows": ["? ÷ 5 = 246 r ?"]}, {"k": "eq", "rows": ["? ÷ 5 = 246 r ?"]}]}
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["? ÷ 5 = 246 r ?"]}]], "write": [{"k": "eq", "rows": ["? ÷ 5 = 246 r ?"]}, {"k": "eq", "rows": ["? ÷ 5 = 246 r ?"]}, {"k": "eq", "rows": ["? ÷ 5 = 246 r ?"]}, {"k": "eq", "rows": ["1,231 ÷ 5 = 246 r 1", "1,232 ÷ 5 = 246 r 2", "1,233 ÷ 5 = 246 r 3", "1,234 ÷ 5 = 246 r 4"]}]}
  },
  "exit-0": {
   "goal": "We find: 8,407 ÷ 4 = ? r ?",

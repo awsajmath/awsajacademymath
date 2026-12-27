@@ -662,7 +662,7 @@
    "7, 8 and 9."
   ],
   "answer": "6, 7, 8 and 9.",
-  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["1 < ?/5 < 2"]}]], "write": [{"k": "eq", "rows": ["1 < ?/5 < 2"]}, {"k": "eq", "rows": ["1 < ?/5 < 2"]}, {"k": "eq", "rows": ["1 < ?/5 < 2"]}, {"k": "eq", "rows": ["1 < ?/5 < 2"]}]}
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["1 < ?/5 < 2"]}]], "write": [{"k": "eq", "rows": ["1 < ?/5 < 2"]}, {"k": "eq", "rows": ["1 < ?/5 < 2"]}, {"k": "eq", "rows": ["1 < ?/5 < 2"]}, {"k": "eq", "rows": ["1 < 6/5 < 2", "1 < 7/5 < 2", "1 < 8/5 < 2", "1 < 9/5 < 2"]}]}
  },
  "exit-1": {
   "asks": {"n": 4, "2": "Which numerators are the same as or more than the denominator?"},

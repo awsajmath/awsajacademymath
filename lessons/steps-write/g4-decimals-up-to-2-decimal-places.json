@@ -176,7 +176,7 @@
   "answer": "8 × 7 = 56."
  },
  "warm-3": {
-  "goal": "We find: 406 − 258 = .",
+  "goal": "We find: 406 − 258 = ?",
   "steps": [
    "Write 406 over 258, ones under ones.",
    "Ones: 6 is less than 8, and there are no tens.",
@@ -195,7 +195,7 @@
   "answer": "406 − 258 = 148."
  },
  "warm-2": {
-  "goal": "We find: 35 × 4 = .",
+  "goal": "We find: 35 × 4 = ?",
   "steps": [
    "Write 35 with 4 under the ones.",
    "Ones: 5 × 4 = 20. Write 0, exchange 2 tens.",

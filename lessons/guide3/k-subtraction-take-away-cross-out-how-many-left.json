@@ -150,7 +150,7 @@
    "say": "Now try this one on your own.",
    "ask": "How many apples do you cross out?",
    "look_for": {
-    "right": "Cross out 4",
+    "right": "Cross out 4 · First 9, then 4 taken away, now 5",
     "mistake": "Counts the apples that are crossed out too."
    }
   },

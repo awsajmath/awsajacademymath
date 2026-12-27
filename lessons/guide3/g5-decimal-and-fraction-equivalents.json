@@ -195,7 +195,7 @@
    "say": "Now try this one on your own.",
    "ask": "Is it tenths or hundredths?",
    "look_for": {
-    "right": "0.3",
+    "right": "0.3 · 0.09 · 0.41",
     "mistake": "Writes the numerator in the wrong place."
    }
   },

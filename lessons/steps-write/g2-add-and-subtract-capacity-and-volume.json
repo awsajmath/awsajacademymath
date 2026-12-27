@@ -81,7 +81,7 @@
   "answer": "400 mL"
  },
  "warm-3": {
-  "goal": "We find: 65 − 21 = .",
+  "goal": "We find: 65 − 21 = ?",
   "steps": [
    "Write 65 and 21 in columns, ones under ones.",
    "Ones: 5 − 1 = 4.",
@@ -97,7 +97,7 @@
   "answer": "65 − 21 = 44."
  },
  "exit-0": {
-  "goal": "We find: 2 L 600 mL + 1 L 300 mL = .",
+  "goal": "We find: 2 L 600 mL + 1 L 300 mL = ?",
   "steps": [
    "Write the amounts in a chart: L and mL.",
    "Milliliters: 600 + 300 = 900 mL.",
@@ -152,7 +152,7 @@
   "seePics": [{"k": "bar", "rows": [{"parts": [[300, "300 mL", "r"], [600, "600 mL", "b"]], "top": "?"}]}, {"k": "gk", "p": [["b10", 3, 0, 0, {"a": [6, 0, 0], "lab": "3 hundreds and 6 hundreds"}]]}, {"k": "eq", "rows": ["300 mL + 600 mL = ? mL"]}]
  },
  "ido-1": {
-  "goal": "We find: 3 L 500 mL + 2 L 400 mL = .",
+  "goal": "We find: 3 L 500 mL + 2 L 400 mL = ?",
   "steps": [
    "Write the amounts in a chart: L and mL.",
    "Milliliters: 500 + 400 = 900 mL.",
@@ -210,7 +210,7 @@
   "seePics": [{"k": "bar", "rows": [{"parts": [[450, "450 mL", "r"], [250, "250 mL", "b"]], "top": "?"}]}, {"k": "col", "op": "+", "rows": ["450", "250"], "ans": "???", "heads": true}, {"k": "eq", "rows": ["450 mL + 250 mL = ? mL"]}]
  },
  "wedo-1": {
-  "goal": "We find: 2 L 300 mL + 4 L 200 mL = .",
+  "goal": "We find: 2 L 300 mL + 4 L 200 mL = ?",
   "steps": [
    "Write the amounts in a chart: L and mL.",
    "Milliliters: 300 + 200 = 500 mL.",
@@ -283,7 +283,7 @@
   "seePics": [{"k": "bar", "rows": [{"parts": [[1, "1 L", "b"]], "lab": "L"}, {"parts": [[1, "1,000 mL", "g"]], "lab": "mL"}], "fit": true}, {"k": "bar", "rows": [{"parts": [[800, "800 mL", "b"], [200, "?", "y", "d"]], "top": "1,000 mL"}]}, {"k": "col", "op": "−", "rows": ["1000", "800"], "ans": "_???", "heads": true, "ex": {"2": "10", "3": "0"}}, {"k": "eq", "rows": ["1,000 mL − 800 mL = ? mL"]}]
  },
  "youdo-2": {
-  "goal": "We find: 1 L 200 mL + 3 L 500 mL = .",
+  "goal": "We find: 1 L 200 mL + 3 L 500 mL = ?",
   "steps": [
    "Write the amounts in a chart: L and mL.",
    "Milliliters: 200 + 500 = 700 mL.",
@@ -302,7 +302,7 @@
   "makePics": [{"k": "gk", "p": [["row", ["grp", 1, 1, {"k": "box", "t": "1 L"}], ["grp", 1, 1, {"k": "box", "t": "200 mL"}]], ["row", ["grp", 3, 1, {"k": "box", "t": "1 L"}], ["grp", 1, 1, {"k": "box", "t": "500 mL"}]]]}, {"k": "gk", "p": [["grp", 4, 1, {"k": "box", "t": "1 L"}], ["row", ["grp", 1, 1, {"k": "box", "t": "200 mL"}], ["grp", 1, 1, {"k": "box", "t": "500 mL"}]]]}, {"k": "gk", "p": [["grp", 4, 1, {"k": "box", "t": "1 L"}], ["row", ["grp", 1, 1, {"k": "box", "t": "200 mL"}], ["grp", 1, 1, {"k": "box", "t": "500 mL"}]], ["t", "? L ? mL", "r", 36]]}]
  },
  "youdo-3": {
-  "goal": "We find: 3 L 600 mL − 2 L 400 mL = .",
+  "goal": "We find: 3 L 600 mL − 2 L 400 mL = ?",
   "steps": [
    "Write the amounts in a chart: L and mL.",
    "Milliliters: 600 − 400 = 200 mL.",

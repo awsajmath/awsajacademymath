@@ -231,7 +231,7 @@
    "say": "A hexagon has 6 equal sides.",
    "ask": "What is 6 × 3?",
    "look_for": {
-    "right": "1 side is 4, 5, 6, 7 or 8 cm. 4, 5, 6, 7 and 8.",
+    "right": "1 side is 4, 5, 6, 7 or 8 cm.",
     "mistake": "Uses 5 sides, not 6."
    }
   }

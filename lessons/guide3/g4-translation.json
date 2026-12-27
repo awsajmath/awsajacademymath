@@ -129,11 +129,11 @@
   },
   {
    "n": 15,
-   "say": "Check if B is to the left or right of A.",
-   "ask": "How far, and which way?",
+   "say": "Start at A. Go across first, then down.",
+   "ask": "Where is the point now?",
    "look_for": {
-    "right": "3 left; 1 up",
-    "mistake": "Circles right: reads the way wrong."
+    "right": "the point 3 right and 1 down from A",
+    "mistake": "Moves 3 left or 1 up: goes the wrong way."
    }
   },
   {
@@ -156,20 +156,20 @@
   },
   {
    "n": 18,
-   "say": "Compare A and B, and check how far each vertex moves.",
-   "ask": "Is Dawood right?",
+   "say": "Move each vertex, one at a time, then join them.",
+   "ask": "How far does each vertex move?",
    "look_for": {
-    "right": "No. B is bigger. Every vertex must move 3 squares.",
-    "mistake": "Circles Yes: does not check the size."
+    "right": "Each vertex moves 3 right and 2 up.",
+    "mistake": "Moves 2 right and 3 up: mixes up the two numbers."
    }
   },
   {
    "n": 19,
-   "say": "Compare A and B, and check how far each vertex moves.",
-   "ask": "Is Lulwa right?",
+   "say": "Pick one vertex on A. Find the same vertex on B.",
+   "ask": "How far, and which way?",
    "look_for": {
-    "right": "No. B is bigger. Every vertex must move 3 squares.",
-    "mistake": "Circles Yes: does not check the size."
+    "right": "2 left; 3 down",
+    "mistake": "Counts the gap between the shapes, not from vertex to vertex."
    }
   },
   {
@@ -192,11 +192,11 @@
   },
   {
    "n": 22,
-   "say": "Compare A and B, and check how far each vertex moves.",
-   "ask": "Is Hamad right?",
+   "say": "Now go the opposite way, from B back to A.",
+   "ask": "Which way do we go to get back to A?",
    "look_for": {
-    "right": "No. B is bigger. Every vertex must move 3 squares.",
-    "mistake": "Circles Yes: does not check the size."
+    "right": "3 left; 2 up. Same squares, opposite way.",
+    "mistake": "Writes 3 right and 2 down: goes the same way again."
    }
   },
   {

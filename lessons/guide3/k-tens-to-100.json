@@ -150,7 +150,7 @@
    "say": "Count in tens. Start after 35.",
    "ask": "Which multiple of 10 comes after 35?",
    "look_for": {
-    "right": "40, 50, 60, 70. 40, 50, 60 and 70. Any order is right.",
+    "right": "40, 50, 60 and 70. Any order is right.",
     "mistake": "Writes 30. 30 is less than 35."
    }
   },
@@ -159,7 +159,7 @@
    "say": "Mark your work with a colored pen.",
    "ask": "Which problems did you get right?",
    "look_for": {
-    "right": "1: 5 tens · 2: 4 tens · 3: 6 tens · 4: 40, 50, 60, 70. 40, 50, 60 and 70. Any order is right.",
+    "right": "1: 5 tens · 2: 4 tens · 3: 6 tens · 4: 40, 50, 60 and 70. Any order is right.",
     "mistake": "Writes 5 for the number, not 50."
    }
   },

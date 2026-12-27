@@ -405,7 +405,7 @@
   "answer": "9 × 6 = 54."
  },
  "warm-3": {
-  "goal": "We find: 500 − 236 = .",
+  "goal": "We find: 500 − 236 = ?",
   "steps": [
    "Write 500 over 236, ones under ones.",
    "Ones: 0 − 6? There are no tens to exchange.",

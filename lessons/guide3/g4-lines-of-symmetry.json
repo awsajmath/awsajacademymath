@@ -138,11 +138,11 @@
   },
   {
    "n": 16,
-   "say": "Fold on the slanted line in your mind.",
+   "say": "Fold on the dashed line in your mind.",
    "ask": "Is the dashed line a line of symmetry?",
    "look_for": {
     "right": "Yes",
-    "mistake": "Circles Yes: thinks any line in the middle works."
+    "mistake": "Circles No: does not check that the two halves match."
    }
   },
   {

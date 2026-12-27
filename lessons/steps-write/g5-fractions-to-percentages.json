@@ -438,6 +438,6 @@
    "12, 13 and 14."
   ],
   "answer": "11, 12, 13 and 14. They are 55%, 60%, 65% and 70%.",
-  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["50% < ?/20 < 75%"]}]], "write": [{"k": "eq", "rows": ["50% < ?/20 < 75%"]}, {"k": "eq", "rows": ["50% < ?/20 < 75%"]}, {"k": "eq", "rows": ["50% < ?/20 < 75%"]}, {"k": "eq", "rows": ["50% < ?/20 < 75%"]}]}
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["50% < ?/20 < 75%"]}]], "write": [{"k": "eq", "rows": ["50% < ?/20 < 75%"]}, {"k": "eq", "rows": ["50% < ?/20 < 75%"]}, {"k": "eq", "rows": ["50% < ?/20 < 75%"]}, {"k": "eq", "rows": ["50% < 11/20 < 75%", "50% < 12/20 < 75%", "50% < 13/20 < 75%", "50% < 14/20 < 75%"]}]}
  }
 }

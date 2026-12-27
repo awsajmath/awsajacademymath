@@ -279,7 +279,7 @@
   "answer": "a = 40°."
  },
  "pre-0": {
-  "goal": "We find: 180 − 98 = .",
+  "goal": "We find: 180 − 98 = ?",
   "steps": [
    "Write 180 over 98, ones under ones.",
    "Ones: 0 is less than 8. Exchange 1 ten: 10 − 8 = 2.",
@@ -296,7 +296,7 @@
   "answer": "180 − 98 = 82."
  },
  "pre-1": {
-  "goal": "We find: 360 − 275 = .",
+  "goal": "We find: 360 − 275 = ?",
   "steps": [
    "Write 360 over 275, ones under ones.",
    "Ones: 0 is less than 5. Exchange 1 ten: 10 − 5 = 5.",

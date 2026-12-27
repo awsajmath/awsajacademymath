@@ -240,7 +240,7 @@
    "say": "0 cannot be the hundreds digit.",
    "ask": "Which cards can go first?",
    "look_for": {
-    "right": "307 , 370 , 703 , 730. 307, 370, 703 and 730.",
+    "right": "307, 370, 703 and 730.",
     "mistake": "Starts with 0: 037 is only 37."
    }
   },

@@ -166,10 +166,10 @@
   {
    "n": 19,
    "say": "Let's check your answers.",
-   "ask": "Why is 0.05 not equal to 0.5?",
+   "ask": "Problem 1: What is 6 ÷ 10?",
    "look_for": {
     "right": "1: 0.6 · 2: 0.2 · 3: 0.7 and 8 · 4: 4, 5, 6 and 7.",
-    "mistake": "Circles 0.05 for box 4: thinks 5 tenths is 0.05."
+    "mistake": "Problem 1: Writes 60 for 6 ÷ 10: moves the digit left."
    }
   },
   {

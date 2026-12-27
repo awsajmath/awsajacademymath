@@ -18552,7 +18552,7 @@
 "q": "youdo-3",
 "write": {
 "answer": "7 + 3 = 10. 17 + 13 + 25 = 55. Tens: 40. Ones: 15.",
-"goal": "We find: 17 + 13 + 25 = .",
+"goal": "We find: 17 + 13 + 25 = ?",
 "say": [
 "7 and 3 make 10.",
 "Ones: 15. Tens: 40.",
@@ -116333,7 +116333,7 @@
 "q": "youdo-3",
 "write": {
 "answer": "7 + 3 = 10. 17 + 13 + 25 = 55. Tens: 40. Ones: 15.",
-"goal": "We find: 17 + 13 + 25 = .",
+"goal": "We find: 17 + 13 + 25 = ?",
 "say": [
 "7 and 3 make 10.",
 "Ones: 15. Tens: 40.",

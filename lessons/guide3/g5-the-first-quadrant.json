@@ -124,7 +124,7 @@
    "ask": "How far across is A?",
    "look_for": {
     "right": "A (4, 7) · B (8, 2)",
-    "mistake": "Plotting E at (5, 0) for 2: on the wrong axis."
+    "mistake": "Writes (7, 4) for A: goes up before across."
    }
   },
   {

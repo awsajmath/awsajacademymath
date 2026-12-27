@@ -270,7 +270,7 @@
   "answer": "4,362 rounds to 4,400."
  },
  "pre-1": {
-  "goal": "We find: 2 × 14 = .",
+  "goal": "We find: 2 × 14 = ?",
   "steps": [
    "Break apart 14: 10 + 4.",
    "10 × 2 = 20.",
@@ -287,7 +287,7 @@
   "answer": "2 × 14 = 28."
  },
  "warm-2": {
-  "goal": "We find: 43 × 3 = .",
+  "goal": "We find: 43 × 3 = ?",
   "steps": [
    "Break apart 43: 40 + 3.",
    "40 × 3 = 120.",

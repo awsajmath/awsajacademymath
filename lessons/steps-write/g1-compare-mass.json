@@ -285,7 +285,7 @@
    "5 or 6 cubes."
   ],
   "answer": "4, 5 and 6 cubes. Do not count 3 and 7.",
-  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["The can could balance ? cubes."]}]], "write": [{"k": "eq", "rows": ["The can could balance ? cubes."]}, {"k": "eq", "rows": ["The can could balance ? cubes."]}, {"k": "eq", "rows": ["The can could balance ? cubes."]}]}
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["The can could balance ? cubes."]}]], "write": [{"k": "eq", "rows": ["The can could balance ? cubes."]}, {"k": "eq", "rows": ["The can could balance ? cubes."]}, {"k": "eq", "rows": ["The can could balance 4 cubes.", "The can could balance 5 cubes.", "The can could balance 6 cubes."]}]}
  },
  "exit-0": {
   "asks": {"n": 4, "1": "The cup side is up. What does that tell us?"},

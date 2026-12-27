@@ -49,7 +49,7 @@
   "answer": "A right angle is 90 degrees."
  },
  "warm-3": {
-  "goal": "We find: 400 − 125 = .",
+  "goal": "We find: 400 − 125 = ?",
   "steps": [
    "Write 400 over 125, ones under ones.",
    "Ones: 0 is less than 5, and there are no tens.",

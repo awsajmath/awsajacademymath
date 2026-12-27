@@ -111,11 +111,11 @@
   },
   {
    "n": 13,
-   "say": "Start at the first star and go as far as you can.",
-   "ask": "How many children have a dog?",
+   "say": "Find the rabbit bar. Go across from the top to the scale.",
+   "ask": "How many children have a rabbit?",
    "look_for": {
     "right": "7",
-    "mistake": "Writing 6 for the dog bar."
+    "mistake": "Writes 6 for the rabbit bar: reads the line below the top."
    }
   },
   {

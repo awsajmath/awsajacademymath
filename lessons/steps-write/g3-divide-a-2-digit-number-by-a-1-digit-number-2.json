@@ -184,7 +184,7 @@
    "51 or 57 eggs."
   ],
   "answer": "45, 51 and 57 eggs.",
-  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["? eggs"]}]], "write": [{"k": "eq", "rows": ["? eggs"]}, {"k": "eq", "rows": ["? eggs"]}, {"k": "eq", "rows": ["? eggs"]}, {"k": "eq", "rows": ["? eggs"]}]}
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["? eggs"]}]], "write": [{"k": "eq", "rows": ["? eggs"]}, {"k": "eq", "rows": ["? eggs"]}, {"k": "eq", "rows": ["? eggs"]}, {"k": "eq", "rows": ["45 eggs", "51 eggs", "57 eggs"]}]}
  },
  "exit-0": {
   "goal": "We find: 47 ÷ 3 = ? r ?",

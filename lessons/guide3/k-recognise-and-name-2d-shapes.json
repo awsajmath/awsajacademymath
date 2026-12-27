@@ -150,7 +150,7 @@
    "say": "Now try this one on your own.",
    "ask": "How many sides does each shape have?",
    "look_for": {
-    "right": "Red: 3 triangles",
+    "right": "Red: 3 triangles · Blue: 3 squares (2 turned) · Green: 2 rectangles (1 standing up) · Yellow: 2 circles",
     "mistake": "Misses a shape that is turned."
    }
   },

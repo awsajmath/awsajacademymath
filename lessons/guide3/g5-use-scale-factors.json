@@ -141,7 +141,7 @@
    "say": "Now try this one on your own.",
    "ask": "What do you multiply each side by?",
    "look_for": {
-    "right": "21 cm",
+    "right": "21 cm · 6 cm",
     "mistake": "Adds 3 to each side."
    }
   },

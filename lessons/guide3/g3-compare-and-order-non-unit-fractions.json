@@ -175,10 +175,10 @@
   {
    "n": 20,
    "say": "Let's check your answers.",
-   "ask": "Why is 3/10 the smallest?",
+   "ask": "Problem 1: What do you do first?",
    "look_for": {
     "right": "1: 5/8 > 3/8 · 2: 2/6 < 5/6 · 3: 1/9, 2/9, 4/9, 7/9 · 4: 3/4 > 3/5 · 5: 5, 6 and 7. They are between 4 and 8.",
-    "mistake": "Writes 3/4 first in box 5: thinks fourths are small."
+    "mistake": "Problem 1: Writes <."
    }
   },
   {

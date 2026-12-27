@@ -340,7 +340,7 @@
   "keep": [{"k": "bar", "rows": [{"parts": [[5000, "5,000", "r"], [1000, "1,000", "b"], [400, "400", "b"]], "top": "6,400"}]}, {"k": "pv", "cols": "Th H T O", "rows": [["", "6,400"], ["+ 20", "20"], ["+ 9", "9"], ["total", "????"]]}, {"k": "pv", "cols": "Th H T O", "rows": [["1,400", "1,400"]], "hl": ["Th", "H"]}, {"k": "gk", "p": [["eq", "5,000 + 1,400 + 20 + 9", 32], ["eq", "= {r:6,429}"], ["t", "not 51,429"]]}]
  },
  "warm-3": {
-  "goal": "We find: 602 − 245 = .",
+  "goal": "We find: 602 − 245 = ?",
   "steps": [
    "Write 602 over 245, ones under ones.",
    "Ones: 2 is less than 5, and there are no tens.",

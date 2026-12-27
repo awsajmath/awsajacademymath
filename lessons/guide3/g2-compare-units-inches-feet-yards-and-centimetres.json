@@ -166,10 +166,10 @@
   {
    "n": 19,
    "say": "Let's check your You Do answers.",
-   "ask": "How long is Mariam's ribbon in feet?",
+   "ask": "Problem 1: How long is the eraser in inches?",
    "look_for": {
     "right": "1: 2 inches · about 5 cm · 2: 6 small cubes · 3 big cubes · 3: 3 inches · about 8 cm · 4: 1 foot > 1 inch · 1 yard > 1 foot · 1 inch > 1 centimeter. Order: centimeter, inch, foot, yard. There are 6 ways.",
-    "mistake": "2: writes 3 small cubes and 6 big cubes."
+    "mistake": "Problem 1: Writing 3 inches: reading the next mark."
    }
   },
   {

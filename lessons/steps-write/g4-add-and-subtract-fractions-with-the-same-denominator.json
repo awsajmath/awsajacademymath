@@ -204,7 +204,7 @@
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  },
  "warm-0": {
-  "goal": "We find: 23 × 4 = .",
+  "goal": "We find: 23 × 4 = ?",
   "steps": [
    "Write 23 with 4 under the ones.",
    "Ones: 3 × 4 = 12. Write 2, exchange 1 ten.",
@@ -506,7 +506,7 @@
    "2, 3 and 4."
   ],
   "answer": "1, 2, 3 and 4. With 5, the answer is exactly 1.",
-  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["13/8 − ?/8 > 1"]}]], "write": [{"k": "eq", "rows": ["13/8 − ?/8 > 1"]}, {"k": "eq", "rows": ["13/8 − ?/8 > 1"]}, {"k": "eq", "rows": ["13/8 − ?/8 > 1"]}, {"k": "eq", "rows": ["13/8 − ?/8 > 1"]}]}
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["13/8 − ?/8 > 1"]}]], "write": [{"k": "eq", "rows": ["13/8 − ?/8 > 1"]}, {"k": "eq", "rows": ["13/8 − ?/8 > 1"]}, {"k": "eq", "rows": ["13/8 − ?/8 > 1"]}, {"k": "eq", "rows": ["13/8 − 1/8 > 1", "13/8 − 2/8 > 1", "13/8 − 3/8 > 1", "13/8 − 4/8 > 1"]}]}
  },
  "wedo-3": {
   "goal": "We decide: is Majid right?",

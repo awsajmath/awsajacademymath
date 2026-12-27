@@ -370,7 +370,7 @@
   "answer": "405 < 450."
  },
  "warm-3": {
-  "goal": "We find: 47 − 25 = .",
+  "goal": "We find: 47 − 25 = ?",
   "steps": [
    "Write 47 and 25 in columns, ones under ones.",
    "Ones: 7 − 5 = 2.",

@@ -156,11 +156,11 @@
   },
   {
    "n": 18,
-   "say": "Picture a cube and touch each flat face as you count.",
-   "ask": "How many faces does a cube have?",
+   "say": "Touch each edge of the cube as you count.",
+   "ask": "How many edges does a cube have?",
    "look_for": {
-    "right": "b) 6",
-    "mistake": "Picks c) 8: counts the vertices, not the faces."
+    "right": "12 edges; 6 vertices",
+    "mistake": "Writes 8 for the edges: counts the vertices."
    }
   },
   {

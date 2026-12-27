@@ -59,7 +59,7 @@
   "answer": "6/8 = 3/4"
  },
  "warm-2": {
-  "goal": "We find: 4,600 − 1,250 = .",
+  "goal": "We find: 4,600 − 1,250 = ?",
   "steps": [
    "Write 4,600 over 1,250, ones under ones.",
    "Ones: 0 − 0 = 0.",

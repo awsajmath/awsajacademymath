@@ -105,7 +105,7 @@
    "say": "For each point, go across first, then up.",
    "ask": "What are the coordinates of A and B?",
    "look_for": {
-    "right": "A (2, 4), B (2, 8)",
+    "right": "A (2, 4), B (2, 8) · B is 4 more up",
     "mistake": "Writes B (8, 2): swaps x and y."
    }
   },
@@ -166,10 +166,10 @@
   {
    "n": 19,
    "say": "Start at the origin: go across first, then up.",
-   "ask": "Where is B?",
+   "ask": "What changes from one point to the next?",
    "look_for": {
-    "right": "B on the y-axis at 7.",
-    "mistake": "Plots (7, 0) on the x-axis."
+    "right": "A straight line. Next: (7, 8).",
+    "mistake": "Writes (6, 7): adds 1, not 2."
    }
   },
   {

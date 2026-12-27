@@ -505,6 +505,6 @@
    "48, 52 or 56."
   ],
   "answer": "44, 48, 52 and 56. There are 4 totals.",
-  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["Total = ? children"]}]], "write": [{"k": "eq", "rows": ["Total = ? children"]}, {"k": "eq", "rows": ["Total = ? children"]}, {"k": "eq", "rows": ["Total = ? children"]}, {"k": "eq", "rows": ["Total = ? children"]}]}
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["Total = ? children"]}]], "write": [{"k": "eq", "rows": ["Total = ? children"]}, {"k": "eq", "rows": ["Total = ? children"]}, {"k": "eq", "rows": ["Total = ? children"]}, {"k": "eq", "rows": ["Total = 44 children", "Total = 48 children", "Total = 52 children", "Total = 56 children"]}]}
  }
 }

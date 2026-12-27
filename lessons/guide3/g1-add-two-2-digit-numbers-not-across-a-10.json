@@ -124,7 +124,7 @@
    "ask": "What is 32 + 15?",
    "look_for": {
     "right": "32 + 15 = 47",
-    "mistake": "Agrees with Saad that 31 + 14 = 54."
+    "mistake": "Writes 74: mixes up the tens and the ones."
    }
   },
   {

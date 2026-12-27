@@ -82,7 +82,7 @@
   "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["685 − 432 = ?"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["685 − 432 = ?"]}], [{"k": "own"}, {"k": "eq", "rows": ["685 − 432 = ?"]}], [{"k": "own"}, {"k": "eq", "rows": ["685 − 432 = ?"]}], [{"k": "own"}, {"k": "eq", "rows": ["685 − 432 = 253", "571 − 211 = 360", "432 − 211 = 221"]}]]}
  },
  "exit-0": {
-  "goal": "We find: 678 − 345 = .",
+  "goal": "We find: 678 − 345 = ?",
   "steps": [
    "Write 678 and 345 in columns, ones under ones.",
    "Ones: 8 − 5 = 3.",
@@ -100,7 +100,7 @@
   "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
  },
  "ido-0": {
-  "goal": "We find: 438 − 325 = .",
+  "goal": "We find: 438 − 325 = ?",
   "steps": [
    "Write 438 and 325 in columns, ones under ones.",
    "Ones: 8 − 5 = 3.",
@@ -117,7 +117,7 @@
   "answer": "438 − 325 = 113."
  },
  "ido-1": {
-  "goal": "We find: 652 − 340 = .",
+  "goal": "We find: 652 − 340 = ?",
   "steps": [
    "Write 652 and 340 in columns, ones under ones.",
    "Ones: 2 − 0 = 2.",
@@ -134,7 +134,7 @@
   "answer": "652 − 340 = 312."
  },
  "pre-2": {
-  "goal": "We find: 79 − 24 = .",
+  "goal": "We find: 79 − 24 = ?",
   "steps": [
    "Write 79 and 24 in columns, ones under ones.",
    "Ones: 9 − 4 = 5.",
@@ -150,7 +150,7 @@
   "answer": "79 − 24 = 55."
  },
  "warm-1": {
-  "goal": "We find: 41 + 36 = .",
+  "goal": "We find: 41 + 36 = ?",
   "steps": [
    "Write 41 and 36 in columns, ones under ones.",
    "Ones: 1 + 6 = 7.",
@@ -166,7 +166,7 @@
   "answer": "41 + 36 = 77."
  },
  "wedo-0": {
-  "goal": "We find: 586 − 243 = .",
+  "goal": "We find: 586 − 243 = ?",
   "steps": [
    "Write 586 and 243 in columns, ones under ones.",
    "Ones: 6 − 3 = 3.",

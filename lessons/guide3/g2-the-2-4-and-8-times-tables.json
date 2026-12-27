@@ -139,10 +139,10 @@
   {
    "n": 16,
    "say": "Let's check your You Do answers.",
-   "ask": "How many stickers are left in problem 3?",
+   "ask": "Problem 1: What is 4 × 8?",
    "look_for": {
     "right": "1: 16; 32 · 2: b) 6 × 8 · 3: 16 = 8 × 2 = 4 × 4 = 2 × 8 · 24 = 12 × 2 = 6 × 4 = 3 × 8 · 40 = 20 × 2 = 10 × 4 = 5 × 8. Every number in the 8s works: 8, 16, 24, 32.",
-    "mistake": "Writes 48 for 3: forgets the 20 she used."
+    "mistake": "Problem 1: Writes 24 for 4 × 8: adds 8 to 16, not doubles."
    }
   },
   {

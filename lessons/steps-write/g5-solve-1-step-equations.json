@@ -31,7 +31,7 @@
   "answer": "56 ÷ 8 = 7."
  },
  "warm-3": {
-  "goal": "We find: 5,031 − 2,784 = .",
+  "goal": "We find: 5,031 − 2,784 = ?",
   "steps": [
    "Write 5,031 over 2,784. Ones: exchange 1 ten. 11 − 4 = 7.",
    "Tens: 2 is less than 8, and there are no hundreds.",
@@ -420,7 +420,7 @@
    "28, 32 and 36."
   ],
   "answer": "24, 28, 32 and 36. x is 6, 7, 8, 9.",
-  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["4x = ?"]}]], "write": [{"k": "eq", "rows": ["4x = ?"]}, {"k": "eq", "rows": ["4x = ?"]}, {"k": "eq", "rows": ["4x = ?"]}, {"k": "eq", "rows": ["4x = ?"]}]}
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["4x = ?"]}]], "write": [{"k": "eq", "rows": ["4x = ?"]}, {"k": "eq", "rows": ["4x = ?"]}, {"k": "eq", "rows": ["4x = ?"]}, {"k": "eq", "rows": ["4x = 24", "4x = 28", "4x = 32", "4x = 36"]}]}
  },
  "pre-0": {
   "goal": "We find: what undoes × 3.",

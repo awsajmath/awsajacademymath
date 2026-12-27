@@ -672,6 +672,6 @@
    "42, 43 or 44 km."
   ],
   "answer": "41, 42, 43 or 44 km. There are 4 answers.",
-  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["It could drive ? km in 1 week."]}]], "write": [{"k": "eq", "rows": ["It could drive ? km in 1 week."]}, {"k": "eq", "rows": ["It could drive ? km in 1 week."]}, {"k": "eq", "rows": ["It could drive ? km in 1 week."]}, {"k": "eq", "rows": ["It could drive ? km in 1 week."]}]}
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["It could drive ? km in 1 week."]}]], "write": [{"k": "eq", "rows": ["It could drive ? km in 1 week."]}, {"k": "eq", "rows": ["It could drive ? km in 1 week."]}, {"k": "eq", "rows": ["It could drive ? km in 1 week."]}, {"k": "eq", "rows": ["It could drive 41 km in 1 week.", "It could drive 42 km in 1 week.", "It could drive 43 km in 1 week.", "It could drive 44 km in 1 week."]}]}
  }
 }

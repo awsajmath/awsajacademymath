@@ -157,10 +157,10 @@
   {
    "n": 18,
    "say": "The big bar must be copies of the small bar.",
-   "ask": "Which bars show 12 is 3 times as many as 4?",
+   "ask": "What is 3 more than 4?",
    "look_for": {
     "right": "False. 3 more than 4 is 7. 12 is 3 times as many as 4.",
-    "mistake": "Picks B because it has a 3."
+    "mistake": "Circles True: mixes up 3 more and 3 times as many."
    }
   },
   {

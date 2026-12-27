@@ -141,7 +141,7 @@
    "say": "Now try this one on your own.",
    "ask": "How much too much did you add?",
    "look_for": {
-    "right": "QR 130",
+    "right": "QR 130 · QR 130 − QR 2 = QR 128",
     "mistake": "Adds 2 at the end, not takes it away."
    }
   },

@@ -240,7 +240,7 @@
    "say": "Start at the counter each time.",
    "ask": "Did you try all 4 directions?",
    "look_for": {
-    "right": "4 dots: 1 left, 1 right, 1 up, 1 down.",
+    "right": "4 dots: 2 squares left, 2 right, 2 up, 2 down",
     "mistake": "Starts the next move from a dot, not from the counter."
    }
   }
