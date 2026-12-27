@@ -1,0 +1,556 @@
+{
+ "wedo-0": {
+  "goal": "We find: the fraction at the arrow.",
+  "steps": [
+   "From 0 to 1 there are 4 equal spaces. Each space is 1/4.",
+   "Count the spaces from 0: 3.",
+   "3 spaces of 1/4 is 3/4."
+  ],
+  "why": "Count the spaces, not the marks.",
+  "say": [
+   "4 equal spaces.",
+   "Count the spaces from 0.",
+   "The arrow is at 3/4."
+  ],
+  "answer": "The arrow is at 3/4.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   {
+    "k": "line",
+    "lo": 0,
+    "hi": 1,
+    "step": 0.25,
+    "lab": "ends",
+    "fmt": "f4",
+    "jumps": [
+     [
+      0,
+      0.25,
+      "1"
+     ],
+     [
+      0.25,
+      0.5,
+      "2"
+     ],
+     [
+      0.5,
+      0.75,
+      "3"
+     ]
+    ]
+   },
+   {
+    "k": "line",
+    "lo": 0,
+    "hi": 1,
+    "step": 0.25,
+    "lab": "ends",
+    "fmt": "f4",
+    "jumps": [
+     [
+      0,
+      0.25,
+      "1"
+     ],
+     [
+      0.25,
+      0.5,
+      "2"
+     ],
+     [
+      0.5,
+      0.75,
+      "3"
+     ]
+    ],
+    "pts": [
+     [
+      0.75,
+      "3/4",
+      "b"
+     ]
+    ]
+   }
+  ]
+ },
+ "wedo-1": {
+  "goal": "We find: the number that goes with 9 to make 81.",
+  "steps": [
+   "9 groups of a number make 81.",
+   "Think of division: 81 ÷ 9.",
+   "9 × 9 = 81. The missing number is 9."
+  ],
+  "why": "A missing number in × is a division question.",
+  "say": [
+   "9 times what makes 81?",
+   "81 ÷ 9 = 9.",
+   "The missing number is 9."
+  ],
+  "answer": "The missing number is 9.",
+  "keep": [
+   [
+    {
+     "k": "arr",
+     "r": 9,
+     "c": 9
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "9 × ? = 81"
+     ]
+    }
+   ],
+   [
+    {
+     "k": "arr",
+     "r": 9,
+     "c": 9
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "81 ÷ 9 = ?"
+     ]
+    }
+   ],
+   [
+    {
+     "k": "arr",
+     "r": 9,
+     "c": 9
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "81 ÷ 9 = [9]"
+     ]
+    }
+   ]
+  ]
+ },
+ "wedo-2": {
+  "goal": "We find: how many days there are.",
+  "steps": [
+   "1 week is 7 days.",
+   "3 weeks: 3 × 7 = 21 days.",
+   "Add the 2 days: 21 + 2 = 23. That is 23 days."
+  ],
+  "why": "Every week has 7 days.",
+  "say": [
+   "1 week is 7 days.",
+   "3 weeks: count in 7s.",
+   "There are 23 days."
+  ],
+  "answer": "There are 23 days.",
+  "keep": [
+   {
+    "k": "bar",
+    "rows": [
+     {
+      "parts": [
+       [
+        7,
+        "7",
+        "o"
+       ],
+       [
+        7,
+        "7",
+        "b"
+       ],
+       [
+        7,
+        "7",
+        "g"
+       ],
+       [
+        2,
+        "2",
+        "p"
+       ]
+      ],
+      "top": "?"
+     }
+    ]
+   },
+   {
+    "k": "bar",
+    "rows": [
+     {
+      "parts": [
+       [
+        7,
+        "7",
+        "o"
+       ],
+       [
+        7,
+        "7",
+        "b"
+       ],
+       [
+        7,
+        "7",
+        "g"
+       ],
+       [
+        2,
+        "2",
+        "p"
+       ]
+      ],
+      "top": "?"
+     }
+    ]
+   },
+   {
+    "k": "bar",
+    "rows": [
+     {
+      "parts": [
+       [
+        7,
+        "7",
+        "o"
+       ],
+       [
+        7,
+        "7",
+        "b"
+       ],
+       [
+        7,
+        "7",
+        "g"
+       ],
+       [
+        2,
+        "2",
+        "p"
+       ]
+      ],
+      "top": "23"
+     }
+    ]
+   }
+  ]
+ },
+ "wedo-3": {
+  "goal": "We find: 15 × 6.",
+  "steps": [
+   "6 is 2 × 3, so multiply by 2 first.",
+   "15 × 2 = 30.",
+   "Then multiply by 3: 30 × 3 = 90. So 15 × 6 = 90."
+  ],
+  "why": "We can use a factor pair to make 2 easy steps.",
+  "say": [
+   "6 is 2 × 3.",
+   "15 × 2 = 30.",
+   "15 × 6 = 90."
+  ],
+  "answer": "15 × 6 = 90.",
+  "keep": [
+   {
+    "k": "eq",
+    "rows": [
+     "15 × 6",
+     "15 × 2 × 3"
+    ]
+   },
+   [
+    {
+     "k": "bar",
+     "rows": [
+      {
+       "n": [
+        2,
+        15,
+        "15"
+       ],
+       "top": "30"
+      }
+     ]
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "15 × 2 = 30"
+     ]
+    }
+   ],
+   [
+    {
+     "k": "bar",
+     "rows": [
+      {
+       "n": [
+        3,
+        30,
+        "30"
+       ],
+       "top": "90"
+      }
+     ]
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "30 × 3 = [90]"
+     ]
+    }
+   ]
+  ]
+ },
+ "youdo-0": {
+  "goal": "We find: how many players there are in all.",
+  "steps": [
+   "There are 8 equal groups of 9.",
+   "Equal groups, so multiply: 8 × 9.",
+   "8 × 9 = 72. There are 72 players."
+  ],
+  "why": "Every group has the same number, so we can multiply.",
+  "say": [
+   "8 groups of 9.",
+   "Equal groups, so multiply.",
+   "There are 72 players."
+  ],
+  "answer": "There are 72 players."
+ },
+ "youdo-1": {
+  "goal": "We find: the place of 2/6 on the line.",
+  "steps": [
+   "From 0 to 1 there are 6 equal spaces. Each space is 1/6.",
+   "Count the spaces from 0: 2.",
+   "2 spaces of 1/6 is 2/6. It is letter B."
+  ],
+  "why": "Count the spaces, not the marks.",
+  "say": [
+   "6 equal spaces.",
+   "Count the spaces from 0.",
+   "B shows 2/6."
+  ],
+  "answer": "B shows 2/6.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   {
+    "k": "line",
+    "lo": 0,
+    "hi": 1,
+    "step": 0.16666666666666666,
+    "lab": "ends",
+    "fmt": "f6",
+    "jumps": [
+     [
+      0,
+      0.16666666666666666,
+      "1"
+     ],
+     [
+      0.16666666666666666,
+      0.3333333333333333,
+      "2"
+     ]
+    ]
+   },
+   [
+    {
+     "k": "line",
+     "lo": 0,
+     "hi": 1,
+     "step": 0.16666666666666666,
+     "lab": "ends",
+     "fmt": "f6",
+     "jumps": [
+      [
+       0,
+       0.16666666666666666,
+       "1"
+      ],
+      [
+       0.16666666666666666,
+       0.3333333333333333,
+       "2"
+      ]
+     ],
+     "pts": [
+      [
+       0.3333333333333333,
+       "2/6",
+       "b"
+      ]
+     ]
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "letter [B]"
+     ]
+    }
+   ]
+  ]
+ },
+ "youdo-2": {
+  "goal": "We find: 14 × 4.",
+  "steps": [
+   "4 is 2 × 2, so multiply by 2 first.",
+   "14 × 2 = 28.",
+   "Then multiply by 2: 28 × 2 = 56. So 14 × 4 = 56."
+  ],
+  "why": "We can use a factor pair to make 2 easy steps.",
+  "say": [
+   "4 is 2 × 2.",
+   "14 × 2 = 28.",
+   "14 × 4 = 56."
+  ],
+  "answer": "14 × 4 = 56.",
+  "keep": [
+   {
+    "k": "eq",
+    "rows": [
+     "14 × 4",
+     "14 × 2 × 2"
+    ]
+   },
+   [
+    {
+     "k": "bar",
+     "rows": [
+      {
+       "n": [
+        2,
+        14,
+        "14"
+       ],
+       "top": "28"
+      }
+     ]
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "14 × 2 = 28"
+     ]
+    }
+   ],
+   [
+    {
+     "k": "bar",
+     "rows": [
+      {
+       "n": [
+        2,
+        28,
+        "28"
+       ],
+       "top": "56"
+      }
+     ]
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "28 × 2 = [56]"
+     ]
+    }
+   ]
+  ]
+ },
+ "youdo-3": {
+  "goal": "We find: how many months there are.",
+  "steps": [
+   "1 year is 12 months.",
+   "3 years: 3 × 12 = 36 months.",
+   "There are 36 months in 3 years."
+  ],
+  "why": "Every year has 12 months.",
+  "say": [
+   "1 year is 12 months.",
+   "3 years: count in 12s.",
+   "There are 36 months."
+  ],
+  "answer": "There are 36 months.",
+  "keep": [
+   {
+    "k": "bar",
+    "rows": [
+     {
+      "parts": [
+       [
+        12,
+        "12",
+        "o"
+       ],
+       [
+        12,
+        "12",
+        "b"
+       ],
+       [
+        12,
+        "12",
+        "g"
+       ]
+      ],
+      "top": "?"
+     }
+    ]
+   },
+   {
+    "k": "bar",
+    "rows": [
+     {
+      "parts": [
+       [
+        12,
+        "12",
+        "o"
+       ],
+       [
+        12,
+        "12",
+        "b"
+       ],
+       [
+        12,
+        "12",
+        "g"
+       ]
+      ],
+      "top": "?"
+     }
+    ]
+   },
+   {
+    "k": "bar",
+    "rows": [
+     {
+      "parts": [
+       [
+        12,
+        "12",
+        "o"
+       ],
+       [
+        12,
+        "12",
+        "b"
+       ],
+       [
+        12,
+        "12",
+        "g"
+       ]
+      ],
+      "top": "36"
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -44,6 +44,46 @@ def solve(q, svg, body):
     N, has = nums(q), lambda p: re.search(p, q, re.I)
     F = [tuple(map(int, x.split('/'))) for x in re.findall(r'\d+/\d+', body)]
     clocks = re.findall(r'clock showing (\d+):(\d\d)', svg)
+    # days 25 to 29
+    if has(r'packs of \d+ stickers'): g, e, k = N; return [g, e, g * e, g * e, k, g * e - k]
+    if has(r'\d+ more students stand'): g, e, k = N; return [g, e, g * e, g * e, k, g * e + k]
+    if has(r'^There are \d+ plates'): assert len(re.findall(r'<g transform', svg)) == N[0]; return [N[0], N[1], N[0] * N[1]]
+    if has(r'fraction wall'):
+        R = [(round(at(g, 'y')) + round(float(re.search(r'translate\([-\d.]+,([-\d.]+)', G)[1])), fill(g)) for G in re.split(r'(?=<g transform="translate)', svg)[1:] for g in re.findall(r'<rect data-cell[^>]*>', G)]
+        ys = sorted({y for y, _ in R}); W = [Fr(sum(y == z and c not in UNSHADED for y, c in R), sum(y == z for y, c in R)) for z in ys]; D = [sum(y == z for y, c in R) for z in ys]
+        assert len(W) == 3 and len(set(W)) == 1, (W, D); return [z for d in D for z in (int(W[0] * d), d)]
+    if has(r'What time does it end'): h, m, d = map(int, re.search(r'(\d+):(\d\d).*?(\d+) minutes', q).groups()); assert tuple(map(int, clocks[0])) == (h, m); m += d; return f'{h + m // 60}:{m % 60:02d}'
+    if has(r'from \d+:\d\d to \d+:\d\d'): a, b, c, d = map(int, re.search(r'(\d+):(\d\d) to (\d+):(\d\d)', q).groups()); return (c - a) * 60 + d - b
+    if has(r'^Find the 2 answers'): return [z for a, o, b in re.findall(r'(\d+) ([×÷]) (\d+)', body) for z in [int(a), int(b), int(a) * int(b) if o == '×' else int(a) // int(b)]]
+    if has(r'How long is the'):
+        D = sorted({at(e, 'x1') for e in re.findall(r'<line[^>]*dasharray[^>]*>', svg)}); I = sorted((int(v), x) for x, y, v in T(svg) if v.isdigit()); u = (I[-1][1] - I[0][1]) / (I[-1][0] - I[0][0]); q4 = (D[1] - D[0]) / u * 4
+        assert near(D[0], I[0][1]) and I[0][0] == 0 and near(q4, round(q4), .05); f = Fr(round(q4), 4); w = f'{int(f)} {f - int(f)} inches'; assert w in body; return w
+    if has(r'^Complete the factor pairs'): return [z for a in map(int, re.findall(r'(\d+) ×', body)) for z in (a, N[0] // a, N[0]) if N[0] % a == 0]
+    if has(r'^Circle all the factors'): return [n for n in map(int, re.findall(r'\d+', body.split(q)[1])) if N[0] % n == 0]
+    if has(r'^Find the area. Add|^Break \d+ into \d+ and \d+. Find \d+ ×'):
+        R = [e for e in re.findall(r'<rect[^>]*>', svg)]; R = [e for e in R if at(e, 'width') == at(R[0], 'width') == at(e, 'height')]; r = len({at(e, 'y') for e in R}); C = [fill(e) for e in R if at(e, 'y') == at(R[0], 'y')]; a = C.count(C[0]); b = len(C) - a; assert len(R) == r * (a + b)
+        assert f'{r} × {a} =' in body and f'{r} × {b} =' in body and (len(N) < 4 or [a + b, a, b, r] == N[:4]); return [r, a, r * a, r, b, r * b, r * a, r * b, r * (a + b)]
+    if has(r'12-hour clock'): h, m = map(int, T(svg)[0][2].split(':')); assert 12 < h < 24 and ('22:35' not in q or (h, m) == (22, 35)); return f'{h - 12}:{m:02d}'
+    if has(r'sits on each chair'): return [N[0], 1, N[0]]
+    if has(r'^An ant has'): e, g = N; return [g, e, g * e]
+    if has(r'players are there'): g, e = N; return [g, e, g * e]
+    if has(r'^Which fraction is the arrow|^Which letter shows'):
+        L = [e for e in re.findall(r'<line[^>]*>', svg)]; X = sorted(at(e, 'x1') for e in L if at(e, 'x1') == at(e, 'x2') and near(at(e, 'y1'), 71, 6)); d = len(X) - 1
+        assert max(b - a for a, b in zip(X, X[1:])) - min(b - a for a, b in zip(X, X[1:])) < .3
+        if has('letter'): n, D = F[0]; assert D == d; return next(v for x, y, v in T(svg) if v in 'ABC' and near(x, X[n]))
+        a = [float(p.split(',')[0].split()[0]) for p in re.findall(r'<(?:path d="M|polygon points=")([^"]+)"', svg)][-1]; k = min(range(d + 1), key=lambda i: abs(X[i] - a)); assert near(a, X[k], 14); return f'{k}/{d}'
+    if has(r'weeks and \d+ days'): return N[0] * 7 + N[1]
+    if has(r'years old today. How many months'): return N[0] * 12
+    if has(r'^Find \d+ × \d+. Use'): a, b, _, p, q_ = N; assert p * q_ == b; return [a, p, a * p, a * p, q_, a * b]
+    if has(r'^Use \d+ × 20 to find'): a, _, _, b = N; return [a, 20, a * 20, a * 20, a, a * b]
+    if has(r'perimeter of the regular|^A regular'):
+        P = [tuple(map(float, p.split(','))) for p in re.search(r'<polygon points="([^"]+)"', svg).group(1).split()]; S = [math.dist(P[i], P[i - 1]) for i in range(len(P))]; assert max(S) - min(S) < .5 and len(P) == {'pentagon': 5, 'hexagon': 6}[re.search('pentagon|hexagon', q)[0]]
+        if has('^A regular'): return [N[0], len(P), N[0] // len(P)]
+        s, = labels(svg); return [len(P), s, len(P) * s]
+    if has(r'mass of the rice'):
+        cx, cy = [(at(e, 'cx'), at(e, 'cy')) for e in re.findall(r'<circle[^>]*>', svg)][0]; ang = lambda x, y: math.degrees(math.atan2(x - cx, cy - y)) % 360
+        V = [(ang(x, y - 8), int(v.replace(',', '').split()[0])) for x, y, v in T(svg) if re.match(r'[\d,]+', v)]; nd = max((e for e in re.findall(r'<line[^>]*>', svg)), key=lambda e: math.hypot(at(e, 'x2') - at(e, 'x1'), at(e, 'y2') - at(e, 'y1')))
+        e = max(((at(nd, 'x1'), at(nd, 'y1')), (at(nd, 'x2'), at(nd, 'y2'))), key=lambda p: math.dist(p, (cx, cy))); A = ang(*e); return min(V, key=lambda v: abs(v[0] - A))[1]
     if has(r'^Add \d'): return N[0] + N[1]
     if has(r'^Subtract \d'): return N[0] - N[1]
     if has(r'^Round \d'): n, to = N; return (n + to // 2) // to * to
@@ -90,7 +130,7 @@ def solve(q, svg, body):
     if has(r'the arrow points to'):
         L = [e for e in re.findall(r'<line[^>]*>', svg)]; base = max(L, key=lambda e: at(e, 'x2') - at(e, 'x1')); y = at(base, 'y1'); X = sorted(at(e, 'x1') for e in L if at(e, 'x1') == at(e, 'x2') and at(e, 'y1') < y < at(e, 'y2')); a, = [at(e, 'x1') for e in L if at(e, 'x1') == at(e, 'x2') and at(e, 'y2') < y]
         hi = max(int(v.replace(',', '')) for _, _, v in T(svg)); assert near(a, X[[round(x) for x in X].index(round(a))]); return hi * [round(x) for x in X].index(round(a)) // (len(X) - 1)
-    if has(r'How many circles do we draw'):
+    if has(r'How many dots do we draw'):
         k = int(re.search(r'= (\d+)', ' '.join(v for *_, v in T(svg)))[1]); assert N[0] % k == 0; return N[0] // k
     if has(r'minutes are in \d+ hours'): return N[0] * 60
     if has(r'hours and \d+ minutes long'): return N[0] * 60 + N[1]

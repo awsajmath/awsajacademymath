@@ -21,11 +21,11 @@
   },
   {
    "n": 3,
-   "say": "We need to find how many circles we draw.",
-   "ask": "What is 1 circle worth?",
+   "say": "We need to find how many dots we draw.",
+   "ask": "What is 1 dot worth?",
    "look_for": {
-    "right": "6 circles",
-    "mistake": "Draws 30 circles: does not read the key."
+    "right": "6 dots",
+    "mistake": "Draws 30 dots: does not read the key."
    }
   },
   {
@@ -48,11 +48,11 @@
   },
   {
    "n": 6,
-   "say": "We need to find how many circles we draw.",
-   "ask": "What is 1 circle worth?",
+   "say": "We need to find how many dots we draw.",
+   "ask": "What is 1 dot worth?",
    "look_for": {
-    "right": "7 circles",
-    "mistake": "Draws 70 circles: does not read the key."
+    "right": "7 dots",
+    "mistake": "Draws 70 dots: does not read the key."
    }
   },
   {
@@ -87,7 +87,7 @@
    "say": "Check your work and fix 1 problem with a colored pen.",
    "ask": "Which problem was hard for you?",
    "look_for": {
-    "right": "5: 7 circles · 6: 160 ÷ 10 = 16 bags · 7: 5 × 8 = 40 arms · 8: 800",
+    "right": "5: 7 dots · 6: 160 ÷ 10 = 16 bags · 7: 5 × 8 = 40 arms · 8: 800",
     "mistake": "Misses 2 problems from the same old lesson: teach that lesson again."
    }
   }

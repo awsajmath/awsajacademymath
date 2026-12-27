@@ -59,19 +59,19 @@
   ]
  },
  "wedo-1": {
-  "goal": "We find: how many circles we draw.",
+  "goal": "We find: how many dots we draw.",
   "steps": [
-   "Read the key: 1 circle is 5 children.",
+   "Read the key: 1 dot is 5 children.",
    "Make groups of 5, so divide: 30 ÷ 5.",
-   "30 ÷ 5 = 6. Draw 6 circles."
+   "30 ÷ 5 = 6. Draw 6 dots."
   ],
-  "why": "Each circle is 5 children, not 1.",
+  "why": "Each dot is 5 children, not 1.",
   "say": [
-   "1 circle is 5.",
+   "1 dot is 5.",
    "Count in 5s to 30.",
-   "We draw 6 circles."
+   "We draw 6 dots."
   ],
-  "answer": "We draw 6 circles.",
+  "answer": "We draw 6 dots.",
   "keep": [
    {
     "k": "own"
@@ -80,7 +80,7 @@
     "k": "tab",
     "head": [
      "",
-     "Circles"
+     "Dots"
     ],
     "rows": [
      [
@@ -103,7 +103,7 @@
      "k": "tab",
      "head": [
       "",
-      "Circles"
+      "Dots"
      ],
      "rows": [
       [
@@ -265,19 +265,19 @@
   ]
  },
  "youdo-0": {
-  "goal": "We find: how many circles we draw.",
+  "goal": "We find: how many dots we draw.",
   "steps": [
-   "Read the key: 1 circle is 10 votes.",
+   "Read the key: 1 dot is 10 votes.",
    "Make groups of 10, so divide: 70 ÷ 10.",
-   "70 ÷ 10 = 7. Draw 7 circles."
+   "70 ÷ 10 = 7. Draw 7 dots."
   ],
-  "why": "Each circle is 10 votes, not 1.",
+  "why": "Each dot is 10 votes, not 1.",
   "say": [
-   "1 circle is 10.",
+   "1 dot is 10.",
    "Count in 10s to 70.",
-   "We draw 7 circles."
+   "We draw 7 dots."
   ],
-  "answer": "We draw 7 circles.",
+  "answer": "We draw 7 dots.",
   "keep": [
    {
     "k": "own"
@@ -286,7 +286,7 @@
     "k": "tab",
     "head": [
      "",
-     "Circles"
+     "Dots"
     ],
     "rows": [
      [
@@ -309,7 +309,7 @@
      "k": "tab",
      "head": [
       "",
-      "Circles"
+      "Dots"
      ],
      "rows": [
       [
