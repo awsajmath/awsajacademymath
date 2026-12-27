@@ -1,0 +1,95 @@
+{
+ "slug": "g2-mixed-review-10",
+ "slides": [
+  {
+   "n": 1,
+   "say": "Today we solve 8 new problems from 4 old lessons.",
+   "ask": "What do we do first with a new problem?",
+   "look_for": {
+    "right": "We read it and say what we need to find.",
+    "mistake": "Adds the numbers before reading."
+   }
+  },
+  {
+   "n": 2,
+   "say": "We need to find the number of tens and ones.",
+   "ask": "Which ones are the tens?",
+   "look_for": {
+    "right": "7 tens and 3 ones; 73",
+    "mistake": "Writes 37: mixes up the tens and the ones."
+   }
+  },
+  {
+   "n": 3,
+   "say": "We need to find 357 + 38.",
+   "ask": "Which column do we add first?",
+   "look_for": {
+    "right": "395",
+    "mistake": "Forgets to add the exchanged 1."
+   }
+  },
+  {
+   "n": 4,
+   "say": "We need to find how long the pencil is.",
+   "ask": "Where does it start?",
+   "look_for": {
+    "right": "5 inches",
+    "mistake": "Writes 5 cm: does not look at the unit."
+   }
+  },
+  {
+   "n": 5,
+   "say": "We need to find how many cubes there are in all.",
+   "ask": "Are the groups equal?",
+   "look_for": {
+    "right": "5 groups of 3; 15 in all",
+    "mistake": "Adds the 2 numbers: 5 + 3 = 8."
+   }
+  },
+  {
+   "n": 6,
+   "say": "We need to find how long the crayon is.",
+   "ask": "Where does it start?",
+   "look_for": {
+    "right": "4 inches",
+    "mistake": "Writes 7: reads only the end."
+   }
+  },
+  {
+   "n": 7,
+   "say": "We need to find how many dirhams there are in all.",
+   "ask": "Are the groups equal?",
+   "look_for": {
+    "right": "7 groups of 5; 35 in all",
+    "mistake": "Adds the 2 numbers: 7 + 5 = 12."
+   }
+  },
+  {
+   "n": 8,
+   "say": "We need to find the number of tens and ones.",
+   "ask": "Which ones are the tens?",
+   "look_for": {
+    "right": "5 tens and 9 ones; 59",
+    "mistake": "Counts lines and dots together: 14."
+   }
+  },
+  {
+   "n": 9,
+   "say": "We need to find how many pens the shop has now.",
+   "ask": "Do we put together or take away?",
+   "look_for": {
+    "right": "528 pens",
+    "mistake": "Forgets to add the exchanged 1."
+   }
+  },
+  {
+   "n": 10,
+   "say": "Check your work and fix 1 problem with a colored pen.",
+   "ask": "Which problem was hard for you?",
+   "look_for": {
+    "right": "5: 4 inches · 6: 7 groups of 5; 35 in all · 7: 5 tens and 9 ones; 59 · 8: 528 pens",
+    "mistake": "Misses 2 problems from the same old lesson: teach that lesson again."
+   }
+  }
+ ]
+}

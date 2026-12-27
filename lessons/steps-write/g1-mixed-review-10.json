@@ -1,0 +1,377 @@
+{
+ "wedo-0": {
+  "goal": "We find: the number.",
+  "steps": [
+   "The first ten frame is full: 10.",
+   "There is 1 more.",
+   "10 + 1 = 11. The number is 11."
+  ],
+  "why": "The numbers 11 to 19 are 1 ten and some ones.",
+  "say": [
+   "1 full frame is 10.",
+   "1 more.",
+   "The number is 11."
+  ],
+  "answer": "The number is 11.",
+  "keep": [
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "10"
+     ]
+    }
+   ],
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "10 and 1"
+     ]
+    }
+   ],
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "10 + 1 = [11]"
+     ]
+    }
+   ]
+  ]
+ },
+ "wedo-1": {
+  "goal": "We find: 35 + 40.",
+  "steps": [
+   "40 is 4 tens. Add 4 tens.",
+   "3 tens and 4 tens are 7 tens.",
+   "The ones stay the same: 5. 35 + 40 = 75."
+  ],
+  "why": "Only the tens change. The ones stay the same.",
+  "say": [
+   "40 is 4 tens.",
+   "The ones stay the same.",
+   "The answer is 75."
+  ],
+  "answer": "The answer is 75.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "3 tens + 4 tens = 7 tens"
+     ]
+    }
+   ],
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "35 + 40 = [75]"
+     ]
+    }
+   ]
+  ]
+ },
+ "wedo-2": {
+  "asks": {"n": 3, "1": "Are the 4 parts the same size?"},
+  "goal": "We find: the shape that shows 1 fourth.",
+  "steps": [
+   "1 fourth is 1 of 4 equal parts.",
+   "A has 3 equal parts. B has parts that are not equal.",
+   "C shows 1 fourth. The answer is C."
+  ],
+  "why": "1 fourth is 1 of 4 equal parts.",
+  "say": [
+   "We need 4 equal parts.",
+   "1 part is colored.",
+   "The answer is shape C."
+  ],
+  "answer": "The answer is shape C.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   {
+    "k": "own"
+   },
+   {
+    "k": "own",
+    "marks": [
+     [
+      "ring",
+      459.1,
+      131.3,
+      41.8,
+      45.2,
+      "r"
+     ]
+    ]
+   }
+  ]
+ },
+ "wedo-3": {
+  "asks": {"n": 3, "1": "Which one goes on the most?"},
+  "goal": "We find: the longest one.",
+  "steps": [
+   "All start at the same line.",
+   "A is 5 cubes. B is 11 cubes. C is 7 cubes.",
+   "11 is the most. The answer is B."
+  ],
+  "why": "Longest means longer than all the others.",
+  "say": [
+   "Start at the same line.",
+   "Count the cubes.",
+   "The answer is B."
+  ],
+  "answer": "The answer is B.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   [
+    {
+     "k": "own",
+     "h": 270
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "5, 11, 7"
+     ]
+    }
+   ],
+   {
+    "k": "own",
+    "marks": [
+     [
+      "ring",
+      -3.8,
+      93.8,
+      43.8,
+      47.9,
+      "r"
+     ]
+    ]
+   }
+  ]
+ },
+ "youdo-0": {
+  "goal": "We find: the fraction.",
+  "steps": [
+   "The square has 4 equal parts.",
+   "1 part is colored.",
+   "1 of 4 equal parts is 1 fourth: 1/4."
+  ],
+  "why": "1 fourth is 1 of 4 equal parts.",
+  "say": [
+   "4 equal parts.",
+   "1 part is colored.",
+   "The fraction is 1/4."
+  ],
+  "answer": "The fraction is 1/4.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "4 equal parts"
+     ]
+    }
+   ],
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "[1/4]"
+     ]
+    }
+   ]
+  ]
+ },
+ "youdo-1": {
+  "asks": {"n": 3, "1": "Which one has the fewest cubes?"},
+  "goal": "We find: the ribbons in order.",
+  "steps": [
+   "Count the cubes: A is 9, B is 3, C is 5.",
+   "3 is the fewest. B is the shortest.",
+   "5 is next, then 9. In order: 3, 5, 9."
+  ],
+  "why": "The shortest has the fewest cubes.",
+  "say": [
+   "Count the cubes.",
+   "Start with the fewest.",
+   "The order is 3, 5, 9."
+  ],
+  "answer": "The order is 3, 5, 9.",
+  "keep": [
+   [
+    {
+     "k": "own",
+     "h": 270
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "9, 3, 5"
+     ]
+    }
+   ],
+   [
+    {
+     "k": "own",
+     "h": 270
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "first: 3"
+     ]
+    }
+   ],
+   [
+    {
+     "k": "own",
+     "h": 270
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "[3], [5], [9]"
+     ]
+    }
+   ]
+  ]
+ },
+ "youdo-2": {
+  "goal": "We find: how many pencils there are.",
+  "steps": [
+   "1 pack is 10 pencils.",
+   "There are 9 more.",
+   "10 + 9 = 19. There are 19 pencils."
+  ],
+  "why": "The numbers 11 to 19 are 1 ten and some ones.",
+  "say": [
+   "1 pack is 10.",
+   "9 more.",
+   "There are 19 pencils."
+  ],
+  "answer": "There are 19 pencils.",
+  "keep": [
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "1 pack = 10"
+     ]
+    }
+   ],
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "10 and 9"
+     ]
+    }
+   ],
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "10 + 9 = [19]"
+     ]
+    }
+   ]
+  ]
+ },
+ "youdo-3": {
+  "goal": "We find: how many books are left.",
+  "steps": [
+   "40 is 4 tens. Take away 4 tens.",
+   "8 tens take away 4 tens leaves 4 tens.",
+   "The ones stay the same: 7. 87 − 40 = 47."
+  ],
+  "why": "Only the tens change. The ones stay the same.",
+  "say": [
+   "40 is 4 tens.",
+   "The ones stay the same.",
+   "The answer is 47 books."
+  ],
+  "answer": "The answer is 47 books.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "8 tens − 4 tens = 4 tens"
+     ]
+    }
+   ],
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "87 − 40 = [47]"
+     ]
+    }
+   ]
+  ]
+ }
+}

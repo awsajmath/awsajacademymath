@@ -1,0 +1,13 @@
+{
+ "slug": "g1-mixed-review-15",
+ "scripts": {
+  "da6b9a2969": "40 is 4 tens. / 1 ten and 3 ones are left. | The missing part is [13].",
+  "a5e02830fb": "Start at 9. / Count back 4. | 9 − 4 is [5].",
+  "c0bf959774": "Count the edges at the front. / Then count the others. | It has [9] edges.",
+  "4a30e6502c": "100 is 10 tens. / 7 and 3 make 10. | The missing number is [30].",
+  "70cb58babc": "Count the edges at the bottom. / Then count the others. | It has [8] edges.",
+  "19fedb563f": "100 is 10 tens. / 1 and 9 make 10. | The missing number is [90].",
+  "4e5bc32616": "50 is 5 tens. / 2 tens and 1 one is left. | The missing part is [21].",
+  "5b3f95f4a6": "Start at 7. / Count back 3. | [4] frogs are left."
+ }
+}

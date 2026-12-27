@@ -366,7 +366,7 @@ def not_a_review(P, log):
             for w in G['weeks']:
                 for s in (L.T(w, tr) or {}).get('st', []):
                     if L.is_fixed(s) or not s.get('n'): continue
-                    if s.get('rv') and s['n'] not in seen:
+                    if s.get('rv') and s['n'] not in seen and not s['n'].startswith('Mixed review '):
                         del s['rv']; log.append(f'{g} {tr} {w["wk"]}: "{s["n"]}" is a new lesson, not a review')
                     seen.add(s['n'])
 

@@ -1,0 +1,95 @@
+{
+ "slug": "g3-mixed-review-4",
+ "slides": [
+  {
+   "n": 1,
+   "say": "Today we solve 8 new problems from 4 old lessons.",
+   "ask": "What do we do first with a new problem?",
+   "look_for": {
+    "right": "We read it and say what we need to find.",
+    "mistake": "Adds the numbers before reading."
+   }
+  },
+  {
+   "n": 2,
+   "say": "We need to find the name of the shape.",
+   "ask": "Are all the sides equal?",
+   "look_for": {
+    "right": "rhombus",
+    "mistake": "Says rectangle: does not check the angles."
+   }
+  },
+  {
+   "n": 3,
+   "say": "We need to find the perimeter.",
+   "ask": "Around the shape, or inside the shape?",
+   "look_for": {
+    "right": "16 cm",
+    "mistake": "Finds the area: 5 × 3 = 15."
+   }
+  },
+  {
+   "n": 4,
+   "say": "We need to find the fraction with 8 parts that is the same as 3/4.",
+   "ask": "Is the same amount shaded?",
+   "look_for": {
+    "right": "6/8",
+    "mistake": "Shades 3 parts: keeps the same top number."
+   }
+  },
+  {
+   "n": 5,
+   "say": "We need to find how many pens Omar has now.",
+   "ask": "What do we find first?",
+   "look_for": {
+    "right": "3 × 5 = 15; 15 − 4 = 11 pens",
+    "mistake": "Stops at 15: does only the first step."
+   }
+  },
+  {
+   "n": 6,
+   "say": "We need to find the perimeter of the shape.",
+   "ask": "Around the shape, or inside the shape?",
+   "look_for": {
+    "right": "14 cm",
+    "mistake": "Writes 8: counts the squares inside."
+   }
+  },
+  {
+   "n": 7,
+   "say": "We need to find all the shapes with 4 sides.",
+   "ask": "How many sides does a quadrilateral have?",
+   "look_for": {
+    "right": "B and D",
+    "mistake": "Circles only the square."
+   }
+  },
+  {
+   "n": 8,
+   "say": "We need to find the fraction with 10 parts that is the same as 1/2.",
+   "ask": "Is the same amount shaded?",
+   "look_for": {
+    "right": "5/10",
+    "mistake": "Shades 1 part: keeps the same top number."
+   }
+  },
+  {
+   "n": 9,
+   "say": "We need to find how much money Sara has left.",
+   "ask": "What do we find first?",
+   "look_for": {
+    "right": "4 × 9 = 36; 50 − 36 = 14 riyals",
+    "mistake": "Subtracts only 1 book: 50 − 9 = 41."
+   }
+  },
+  {
+   "n": 10,
+   "say": "Check your work and fix 1 problem with a colored pen.",
+   "ask": "Which problem was hard for you?",
+   "look_for": {
+    "right": "5: 14 cm · 6: B and D · 7: 5/10 · 8: 4 × 9 = 36; 50 − 36 = 14 riyals",
+    "mistake": "Misses 2 problems from the same old lesson: teach that lesson again."
+   }
+  }
+ ]
+}

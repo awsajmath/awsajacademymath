@@ -1,0 +1,13 @@
+{
+ "slug": "k-mixed-review-8",
+ "scripts": {
+  "f2114647a8": "The whole is 8. / The red part is 5. | 8 take away 5 is [3].",
+  "ef54b21276": "Start at 10. / Count on. | The missing numbers are [12,] [15,] [19].",
+  "7a052fb653": "Count in 10s. / Then count the ones. | There are [24] sticks.",
+  "b77d2904e3": "Look for the water. / The water is close to the top. | The glass is [nearly full].",
+  "f8fa1d8ed6": "Look for the water. / There is no water. | The glass is [empty].",
+  "bef8427881": "Count in 10s. / Then count the ones. | There are [32] sticks.",
+  "5cd02308c2": "Start at 8. / Count on. | The missing numbers are [11,] [14,] [16].",
+  "a4d13e3a2a": "The whole is 10. / The blue part is 7. | 10 take away 7 is [3]."
+ }
+}

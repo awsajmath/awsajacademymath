@@ -1,0 +1,13 @@
+{
+ "slug": "g2-mixed-review-25",
+ "lines": {
+  "67434a1108": "Fewer: count the squares in the top row first: 3. Then count on.",
+  "fa4dfb8374": "Fewer: count in 5s together from 20. Stop at the first empty box.",
+  "930209a0bf": "Fewer: do only the ones first. Then stop and check.",
+  "265757a493": "Fewer: write only the hour first. Then count in 5s for the minutes.",
+  "e6a5974081": "Give the first step: write 382 + 245 in the H, T, O chart.",
+  "1164da584b": "Fewer: write only the hour first. Then count in 5s for the minutes.",
+  "4210353a35": "Fewer: count in 2s together from 26. Stop at the first empty box.",
+  "5a3cce6127": "Fewer: count the squares in the top row first: 4. Then count on."
+ }
+}

@@ -1,0 +1,13 @@
+{
+ "slug": "g2-mixed-review-5",
+ "scripts": {
+  "a3950978ad": "Count the hundreds first. / Then the tens, then the ones. | The number is [325].",
+  "5400e718fa": "Add the ones first. / 10 ones or tens? Exchange. | The total is [837].",
+  "78454fe801": "The hour comes first. / Then the minutes. | The time is [9]:[25].",
+  "6e9459f7a8": "Put together, so add. / 10 ones or tens? Exchange. | The total is [62] cards.",
+  "b64587901b": "The hour comes first. / Then the minutes. | The time is [5]:[10].",
+  "726f65720d": "Compare the 2 bars. / Find the difference, so subtract. | Noor has [25] more beads.",
+  "b81dc860a1": "Count the hundreds first. / Then the tens, then the ones. | The number is [503].",
+  "6ee3026ae0": "Put together, so add. / 10 ones or tens? Exchange. | The total is [645] blocks."
+ }
+}

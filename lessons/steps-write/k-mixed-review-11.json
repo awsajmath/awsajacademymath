@@ -1,0 +1,693 @@
+{
+ "wedo-0": {
+  "goal": "We find: 5 + 4.",
+  "steps": [
+   "Start at 5. Make 4 jumps on.",
+   "You land on 9. 5 + 4 = 9."
+  ],
+  "why": "Adding goes on on the line.",
+  "say": [
+   "Start at 5.",
+   "Jump on 4.",
+   "5 plus 4 is 9."
+  ],
+  "answer": "5 plus 4 is 9.",
+  "keep": [
+   {
+    "k": "own",
+    "marks": [
+     [
+      "ring",
+      298,
+      70,
+      44,
+      44,
+      "y"
+     ]
+    ]
+   },
+   [
+    {
+     "k": "own",
+     "marks": [
+      [
+       "ring",
+       298,
+       70,
+       44,
+       44,
+       "y"
+      ],
+      [
+       "path",
+       "M320.0 42Q348.5 -10 377.0 42",
+       "r"
+      ],
+      [
+       "path",
+       "M377.0 42Q405.5 -10 434.0 42",
+       "r"
+      ],
+      [
+       "path",
+       "M434.0 42Q462.5 -10 491.0 42",
+       "r"
+      ],
+      [
+       "path",
+       "M491.0 42Q519.5 -10 548.0 42",
+       "r"
+      ],
+      [
+       "ring",
+       526,
+       70,
+       44,
+       44,
+       "b"
+      ]
+     ],
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "5 + 4 = [9]"
+     ]
+    }
+   ]
+  ]
+ },
+ "wedo-1": {
+  "asks": {"n": 2, "0": "How many counters are there?"},
+  "goal": "We find: the word for the number.",
+  "steps": [
+   "Count the counters: 5.",
+   "The word for 5 is five. Circle five."
+  ],
+  "why": "Each number has a word.",
+  "say": [
+   "Count the counters.",
+   "Read the words.",
+   "The word is five."
+  ],
+  "answer": "The word is five.",
+  "keep": [
+   {
+    "k": "own",
+    "marks": [
+     [
+      "t",
+      37,
+      37,
+      "1",
+      "r",
+      30
+     ],
+     [
+      "t",
+      101,
+      37,
+      "2",
+      "r",
+      30
+     ],
+     [
+      "t",
+      165,
+      37,
+      "3",
+      "r",
+      30
+     ],
+     [
+      "t",
+      229,
+      37,
+      "4",
+      "r",
+      30
+     ],
+     [
+      "t",
+      293,
+      37,
+      "5",
+      "r",
+      30
+     ]
+    ]
+   },
+   [
+    {
+     "k": "own",
+     "marks": [
+      [
+       "t",
+       37,
+       37,
+       "1",
+       "r",
+       30
+      ],
+      [
+       "t",
+       101,
+       37,
+       "2",
+       "r",
+       30
+      ],
+      [
+       "t",
+       165,
+       37,
+       "3",
+       "r",
+       30
+      ],
+      [
+       "t",
+       229,
+       37,
+       "4",
+       "r",
+       30
+      ],
+      [
+       "t",
+       293,
+       37,
+       "5",
+       "r",
+       30
+      ]
+     ],
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "5 = [five]"
+     ]
+    }
+   ]
+  ]
+ },
+ "wedo-2": {
+  "goal": "We find: the order of the numbers.",
+  "steps": [
+   "The smallest number is 9. Write it first.",
+   "The next is 14. The greatest is 18. Write 9, 14, 18."
+  ],
+  "why": "On a number line, smaller numbers come first.",
+  "say": [
+   "Find the smallest.",
+   "Then find the next one.",
+   "The order is 9, 14, 18."
+  ],
+  "answer": "The order is 9, 14, 18.",
+  "keep": [
+   {
+    "k": "gk",
+    "p": [
+     [
+      "nl",
+      0,
+      20,
+      1,
+      {
+       "m": {
+        "9": "b"
+       },
+       "l": [
+        0,
+        9,
+        14,
+        18,
+        20
+       ]
+      }
+     ]
+    ]
+   },
+   {
+    "k": "gk",
+    "p": [
+     [
+      "nl",
+      0,
+      20,
+      1,
+      {
+       "m": {
+        "9": "b",
+        "14": "b",
+        "18": "b"
+       },
+       "l": [
+        0,
+        9,
+        14,
+        18,
+        20
+       ]
+      }
+     ],
+     [
+      "eq",
+      "[9] , [14] , [18]"
+     ]
+    ]
+   }
+  ]
+ },
+ "wedo-3": {
+  "asks": {"n": 2, "0": "Where do we start to count?"},
+  "goal": "We find: how many sides the shape has.",
+  "steps": [
+   "Start at 1 side. Touch each side 1 time.",
+   "Count to 4. The shape has 4 sides."
+  ],
+  "why": "A side is a straight line.",
+  "say": [
+   "Touch each side 1 time.",
+   "Stop where you started.",
+   "It has 4 sides."
+  ],
+  "answer": "It has 4 sides.",
+  "keep": [
+   {
+    "k": "own",
+    "marks": [
+     [
+      "line",
+      30,
+      30,
+      198,
+      30,
+      "r"
+     ]
+    ]
+   },
+   [
+    {
+     "k": "own",
+     "marks": [
+      [
+       "line",
+       30,
+       30,
+       198,
+       30,
+       "r"
+      ],
+      [
+       "line",
+       198,
+       30,
+       198,
+       198,
+       "r"
+      ],
+      [
+       "line",
+       198,
+       198,
+       30,
+       198,
+       "r"
+      ],
+      [
+       "line",
+       30,
+       198,
+       30,
+       30,
+       "r"
+      ],
+      [
+       "t",
+       114,
+       52.7,
+       "1",
+       "r",
+       24
+      ],
+      [
+       "t",
+       175.3,
+       114,
+       "2",
+       "r",
+       24
+      ],
+      [
+       "t",
+       114,
+       175.3,
+       "3",
+       "r",
+       24
+      ],
+      [
+       "t",
+       52.7,
+       114,
+       "4",
+       "r",
+       24
+      ]
+     ],
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "[4] sides"
+     ]
+    }
+   ]
+  ]
+ },
+ "youdo-0": {
+  "asks": {"n": 2, "0": "Where do we start to count?"},
+  "goal": "We find: how many sides the shape has.",
+  "steps": [
+   "Start at 1 side. Touch each side 1 time.",
+   "Count to 6. The shape has 6 sides."
+  ],
+  "why": "A side is a straight line.",
+  "say": [
+   "Touch each side 1 time.",
+   "Stop where you started.",
+   "It has 6 sides."
+  ],
+  "answer": "It has 6 sides.",
+  "keep": [
+   {
+    "k": "own",
+    "marks": [
+     [
+      "line",
+      68,
+      34,
+      160,
+      34,
+      "r"
+     ]
+    ]
+   },
+   [
+    {
+     "k": "own",
+     "marks": [
+      [
+       "line",
+       68,
+       34,
+       160,
+       34,
+       "r"
+      ],
+      [
+       "line",
+       160,
+       34,
+       206,
+       114,
+       "r"
+      ],
+      [
+       "line",
+       206,
+       114,
+       160,
+       194,
+       "r"
+      ],
+      [
+       "line",
+       160,
+       194,
+       68,
+       194,
+       "r"
+      ],
+      [
+       "line",
+       68,
+       194,
+       22,
+       114,
+       "r"
+      ],
+      [
+       "line",
+       22,
+       114,
+       68,
+       34,
+       "r"
+      ],
+      [
+       "t",
+       114,
+       55.6,
+       "1",
+       "r",
+       24
+      ],
+      [
+       "t",
+       164.4,
+       84.8,
+       "2",
+       "r",
+       24
+      ],
+      [
+       "t",
+       164.4,
+       143.2,
+       "3",
+       "r",
+       24
+      ],
+      [
+       "t",
+       114,
+       172.4,
+       "4",
+       "r",
+       24
+      ],
+      [
+       "t",
+       63.6,
+       143.2,
+       "5",
+       "r",
+       24
+      ],
+      [
+       "t",
+       63.6,
+       84.8,
+       "6",
+       "r",
+       24
+      ]
+     ],
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "[6] sides"
+     ]
+    }
+   ]
+  ]
+ },
+ "youdo-1": {
+  "goal": "We find: the order of the numbers.",
+  "steps": [
+   "The smallest number is 11. Write it first.",
+   "The next is 17. The greatest is 20. Write 11, 17, 20."
+  ],
+  "why": "On a number line, smaller numbers come first.",
+  "say": [
+   "Find the smallest.",
+   "Then find the next one.",
+   "The order is 11, 17, 20."
+  ],
+  "answer": "The order is 11, 17, 20.",
+  "keep": [
+   {
+    "k": "gk",
+    "p": [
+     [
+      "nl",
+      0,
+      20,
+      1,
+      {
+       "m": {
+        "11": "b"
+       },
+       "l": [
+        0,
+        11,
+        17,
+        20
+       ]
+      }
+     ]
+    ]
+   },
+   {
+    "k": "gk",
+    "p": [
+     [
+      "nl",
+      0,
+      20,
+      1,
+      {
+       "m": {
+        "11": "b",
+        "17": "b",
+        "20": "b"
+       },
+       "l": [
+        0,
+        11,
+        17,
+        20
+       ]
+      }
+     ],
+     [
+      "eq",
+      "[11] , [17] , [20]"
+     ]
+    ]
+   }
+  ]
+ },
+ "youdo-2": {
+  "asks": {"n": 3, "1": "How many are in a full row?"},
+  "goal": "We find: the ten frame that shows eight.",
+  "steps": [
+   "Eight is the number 8.",
+   "A full top row is 5. Count on from 5.",
+   "Frame B has 8 counters. Circle B."
+  ],
+  "why": "A full row in a ten frame is 5.",
+  "say": [
+   "A full row is 5.",
+   "Count on from 5.",
+   "B shows eight."
+  ],
+  "answer": "B shows eight.",
+  "keep": [
+   {
+    "k": "gk",
+    "p": [
+     [
+      "t",
+      "eight = 8",
+      "b",
+      48
+     ]
+    ]
+   },
+   {
+    "k": "own"
+   },
+   {
+    "k": "own",
+    "marks": [
+     [
+      "ring",
+      301.2,
+      -2.7,
+      51.7,
+      52.5,
+      "r"
+     ]
+    ]
+   }
+  ]
+ },
+ "youdo-3": {
+  "goal": "We find: 7 + 2.",
+  "steps": [
+   "Start at 7. Make 2 jumps on.",
+   "You land on 9. 7 + 2 = 9."
+  ],
+  "why": "Adding goes on on the line.",
+  "say": [
+   "Start at 7.",
+   "Jump on 2.",
+   "7 plus 2 is 9."
+  ],
+  "answer": "7 plus 2 is 9.",
+  "keep": [
+   {
+    "k": "own",
+    "marks": [
+     [
+      "ring",
+      412,
+      70,
+      44,
+      44,
+      "y"
+     ]
+    ]
+   },
+   [
+    {
+     "k": "own",
+     "marks": [
+      [
+       "ring",
+       412,
+       70,
+       44,
+       44,
+       "y"
+      ],
+      [
+       "path",
+       "M434.0 42Q462.5 -10 491.0 42",
+       "r"
+      ],
+      [
+       "path",
+       "M491.0 42Q519.5 -10 548.0 42",
+       "r"
+      ],
+      [
+       "ring",
+       526,
+       70,
+       44,
+       44,
+       "b"
+      ]
+     ],
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "7 + 2 = [9]"
+     ]
+    }
+   ]
+  ]
+ }
+}

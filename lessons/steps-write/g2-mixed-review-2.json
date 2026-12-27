@@ -1,0 +1,395 @@
+{
+ "wedo-0": {
+  "asks": {"n": 3, "0": "Which place do we look at first?"},
+  "goal": "We find: which sign goes between 375 and 357.",
+  "steps": [
+   "Look at the hundreds: 3 and 3. They are the same.",
+   "Look at the tens: 7 and 5. 7 tens is more.",
+   "375 is greater than 357, so write 375 > 357."
+  ],
+  "why": "Compare the hundreds first, then the tens, then the ones.",
+  "say": [
+   "The hundreds are the same.",
+   "7 tens is more than 5.",
+   "375 is greater than 357."
+  ],
+  "answer": "375 is greater than 357.",
+  "keep": [
+   {
+    "k": "pv",
+    "cols": "H T O",
+    "rows": [
+     "375",
+     "357"
+    ],
+    "hl": [
+     "H"
+    ]
+   },
+   {
+    "k": "pv",
+    "cols": "H T O",
+    "rows": [
+     "375",
+     "357"
+    ],
+    "hl": [
+     "T"
+    ]
+   },
+   {
+    "k": "own",
+    "marks": [
+     [
+      "t",
+      239,
+      65,
+      ">",
+      "b",
+      55.5
+     ]
+    ]
+   }
+  ]
+ },
+ "wedo-1": {
+  "goal": "We find: 53 − 28.",
+  "steps": [
+   "3 ones are not enough to take 8. Exchange: 13 − 8 = 5.",
+   "4 tens − 2 tens = 2 tens. The answer is 25."
+  ],
+  "why": "When the top digit is too small, exchange 1 from the next column.",
+  "say": [
+   "Start with the ones.",
+   "Not enough? Exchange.",
+   "The answer is 25."
+  ],
+  "answer": "The answer is 25.",
+  "keep": [
+   {
+    "k": "col",
+    "op": "−",
+    "rows": [
+     "53",
+     "28"
+    ],
+    "heads": true,
+    "hi": [
+     0
+    ],
+    "ans": "_5",
+    "ex": {
+     "0": "13",
+     "1": "4"
+    }
+   },
+   {
+    "k": "col",
+    "op": "−",
+    "rows": [
+     "53",
+     "28"
+    ],
+    "heads": true,
+    "hi": [
+     1
+    ],
+    "ans": "25",
+    "ex": {
+     "0": "13",
+     "1": "4"
+    }
+   }
+  ]
+ },
+ "wedo-2": {
+  "asks": {"n": 3, "1": "Is the long hand on the past side or the to side?"},
+  "goal": "We find: the time on the clock.",
+  "steps": [
+   "The short hand is just past 7.",
+   "Count in 5s from 12 to the long hand: 20.",
+   "The time is 20 minutes past 7."
+  ],
+  "why": "Each number on the clock is 5 minutes for the long hand.",
+  "say": [
+   "Short hand: the hour.",
+   "Long hand: count in 5s.",
+   "20 minutes past 7."
+  ],
+  "answer": "20 minutes past 7.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   {
+    "k": "clock",
+    "times": [
+     "7:20"
+    ],
+    "names": [
+     "20 minutes"
+    ],
+    "shade": [
+     0,
+     20
+    ]
+   },
+   {
+    "k": "clock",
+    "times": [
+     "7:20"
+    ],
+    "names": [
+     "20 minutes past 7"
+    ],
+    "shade": [
+     0,
+     20
+    ]
+   }
+  ]
+ },
+ "wedo-3": {
+  "asks": {"n": 3, "1": "Which faces can we not see?"},
+  "goal": "We find: the number of flat faces and the name.",
+  "steps": [
+   "A flat face can lie on the table.",
+   "Count the flat faces, also the ones we cannot see: 6.",
+   "It has 6 flat faces. It is a rectangular prism."
+  ],
+  "why": "The faces help us name a solid shape.",
+  "say": [
+   "Count the flat faces.",
+   "Some are at the back.",
+   "6 flat faces: a rectangular prism."
+  ],
+  "answer": "6 flat faces: a rectangular prism.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   {
+    "k": "own"
+   },
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "[6] flat faces: rectangular prism"
+     ]
+    }
+   ]
+  ]
+ },
+ "youdo-0": {
+  "asks": {"n": 3, "1": "Is the long hand on the past side or the to side?"},
+  "goal": "We find: the time on the clock.",
+  "steps": [
+   "The short hand is nearly at 4.",
+   "Count in 5s from the long hand up to 12: 25.",
+   "The time is 25 minutes to 4."
+  ],
+  "why": "Each number on the clock is 5 minutes for the long hand.",
+  "say": [
+   "Short hand: the hour.",
+   "Long hand: count in 5s.",
+   "25 minutes to 4."
+  ],
+  "answer": "25 minutes to 4.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   {
+    "k": "clock",
+    "times": [
+     "3:35"
+    ],
+    "names": [
+     "25 minutes"
+    ],
+    "shade": [
+     35,
+     60
+    ]
+   },
+   {
+    "k": "clock",
+    "times": [
+     "3:35"
+    ],
+    "names": [
+     "25 minutes to 4"
+    ],
+    "shade": [
+     35,
+     60
+    ]
+   }
+  ]
+ },
+ "youdo-1": {
+  "asks": {"n": 3, "1": "Which faces can we not see?"},
+  "goal": "We find: the number of flat faces and the name.",
+  "steps": [
+   "A flat face can lie on the table.",
+   "Count the flat faces, also the ones we cannot see: 2.",
+   "It has 2 flat faces. It is a cylinder."
+  ],
+  "why": "The faces help us name a solid shape.",
+  "say": [
+   "Count the flat faces.",
+   "Some are at the back.",
+   "2 flat faces: a cylinder."
+  ],
+  "answer": "2 flat faces: a cylinder.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   {
+    "k": "own"
+   },
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "[2] flat faces: cylinder"
+     ]
+    }
+   ]
+  ]
+ },
+ "youdo-2": {
+  "asks": {"n": 3, "0": "Which place do we look at first?"},
+  "goal": "We find: which sign goes between 519 and 591.",
+  "steps": [
+   "Look at the hundreds: 5 and 5. They are the same.",
+   "Look at the tens: 1 and 9. 9 tens is more.",
+   "519 is less than 591, so write 519 < 591."
+  ],
+  "why": "Compare the hundreds first, then the tens, then the ones.",
+  "say": [
+   "The hundreds are the same.",
+   "9 tens is more than 1.",
+   "591 is greater than 519."
+  ],
+  "answer": "591 is greater than 519.",
+  "keep": [
+   {
+    "k": "pv",
+    "cols": "H T O",
+    "rows": [
+     "519",
+     "591"
+    ],
+    "hl": [
+     "H"
+    ]
+   },
+   {
+    "k": "pv",
+    "cols": "H T O",
+    "rows": [
+     "519",
+     "591"
+    ],
+    "hl": [
+     "T"
+    ]
+   },
+   {
+    "k": "own",
+    "marks": [
+     [
+      "t",
+      239,
+      65,
+      "<",
+      "b",
+      55.5
+     ]
+    ]
+   }
+  ]
+ },
+ "youdo-3": {
+  "goal": "We find: how many stickers are left.",
+  "steps": [
+   "Some go away, so subtract: 91 − 47.",
+   "1 one is not enough to take 7. Exchange: 11 − 7 = 4.",
+   "8 tens − 4 tens = 4 tens. 44 stickers are left."
+  ],
+  "why": "When the top digit is too small, exchange 1 from the next column.",
+  "say": [
+   "Some go away, so subtract.",
+   "Not enough? Exchange.",
+   "The answer is 44 stickers."
+  ],
+  "answer": "The answer is 44 stickers.",
+  "keep": [
+   {
+    "k": "bar",
+    "rows": [
+     {
+      "parts": [
+       [
+        47,
+        "47",
+        "o"
+       ],
+       [
+        44,
+        "?",
+        "b"
+       ]
+      ],
+      "top": "91"
+     }
+    ]
+   },
+   {
+    "k": "col",
+    "op": "−",
+    "rows": [
+     "91",
+     "47"
+    ],
+    "heads": true,
+    "hi": [
+     0
+    ],
+    "ans": "_4",
+    "ex": {
+     "0": "11",
+     "1": "8"
+    }
+   },
+   {
+    "k": "col",
+    "op": "−",
+    "rows": [
+     "91",
+     "47"
+    ],
+    "heads": true,
+    "hi": [
+     1
+    ],
+    "ans": "44",
+    "ex": {
+     "0": "11",
+     "1": "8"
+    }
+   }
+  ]
+ }
+}

@@ -1,0 +1,95 @@
+{
+ "slug": "g4-mixed-review-5",
+ "slides": [
+  {
+   "n": 1,
+   "say": "Today we solve 8 new problems from 4 old lessons.",
+   "ask": "What do we do first with a new problem?",
+   "look_for": {
+    "right": "We read it and say what we need to find.",
+    "mistake": "Adds the numbers before reading."
+   }
+  },
+  {
+   "n": 2,
+   "say": "We need to find how many vans are needed.",
+   "ask": "What do we do with the rest?",
+   "look_for": {
+    "right": "50 ÷ 8 = 6 r 2; 7 vans",
+    "mistake": "Writes 6: forgets the 2 that are left."
+   }
+  },
+  {
+   "n": 3,
+   "say": "We need to find 2/5 × 4.",
+   "ask": "Are the groups equal?",
+   "look_for": {
+    "right": "8/5 = 1 3/5",
+    "mistake": "Multiplies the bottom number too: 8/20."
+   }
+  },
+  {
+   "n": 4,
+   "say": "We need to find the whole angle.",
+   "ask": "Do we know the whole angle?",
+   "look_for": {
+    "right": "85°",
+    "mistake": "Subtracts: 48 − 37 = 11."
+   }
+  },
+  {
+   "n": 5,
+   "say": "We need to find 3/10 + 24/100.",
+   "ask": "Are the parts the same size?",
+   "look_for": {
+    "right": "54/100",
+    "mistake": "Adds tops and bottoms: 27/110."
+   }
+  },
+  {
+   "n": 6,
+   "say": "We need to find the missing angle.",
+   "ask": "Do we know the whole angle?",
+   "look_for": {
+    "right": "45°",
+    "mistake": "Adds: 120 + 75 = 195."
+   }
+  },
+  {
+   "n": 7,
+   "say": "We need to find how far Omar walks in all.",
+   "ask": "Are the parts the same size?",
+   "look_for": {
+    "right": "77/100 km",
+    "mistake": "Adds tops and bottoms: 23/110."
+   }
+  },
+  {
+   "n": 8,
+   "say": "We need to find how many shirts Noor can finish.",
+   "ask": "What do we do with the rest?",
+   "look_for": {
+    "right": "45 ÷ 6 = 7 r 3; 7 shirts",
+    "mistake": "Writes 8: counts a group that is not full."
+   }
+  },
+  {
+   "n": 9,
+   "say": "We need to find how many cups of sugar 5 cakes need.",
+   "ask": "Are the groups equal?",
+   "look_for": {
+    "right": "15/8 = 1 7/8 cups",
+    "mistake": "Multiplies the bottom number too: 15/40."
+   }
+  },
+  {
+   "n": 10,
+   "say": "Check your work and fix 1 problem with a colored pen.",
+   "ask": "Which problem was hard for you?",
+   "look_for": {
+    "right": "5: 45° · 6: 77/100 km · 7: 45 ÷ 6 = 7 r 3; 7 shirts · 8: 15/8 = 1 7/8 cups",
+    "mistake": "Misses 2 problems from the same old lesson: teach that lesson again."
+   }
+  }
+ ]
+}

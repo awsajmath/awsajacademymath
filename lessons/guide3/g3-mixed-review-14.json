@@ -1,0 +1,95 @@
+{
+ "slug": "g3-mixed-review-14",
+ "slides": [
+  {
+   "n": 1,
+   "say": "Today we solve 8 new problems from 4 old lessons.",
+   "ask": "What do we do first with a new problem?",
+   "look_for": {
+    "right": "We read it and say what we need to find.",
+    "mistake": "Adds the numbers before reading."
+   }
+  },
+  {
+   "n": 2,
+   "say": "We need to find the fraction that makes 1 whole.",
+   "ask": "How many equal parts make 1 whole?",
+   "look_for": {
+    "right": "3/7",
+    "mistake": "Writes 4/7: counts the shaded parts."
+   }
+  },
+  {
+   "n": 3,
+   "say": "We need to find 524 − 258.",
+   "ask": "Are there enough ones?",
+   "look_for": {
+    "right": "266",
+    "mistake": "Takes the small digit from the big digit in each column."
+   }
+  },
+  {
+   "n": 4,
+   "say": "We need to find how many different outfits there are.",
+   "ask": "What can we put together?",
+   "look_for": {
+    "right": "3 × 4 = 12 outfits",
+    "mistake": "Adds: 3 + 4 = 7."
+   }
+  },
+  {
+   "n": 5,
+   "say": "We need to find the 2 division facts for 3 × 9 = 27.",
+   "ask": "Which number is the total?",
+   "look_for": {
+    "right": "27 ÷ 3 = 9; 27 ÷ 9 = 3",
+    "mistake": "Writes 3 ÷ 27: puts the total last."
+   }
+  },
+  {
+   "n": 6,
+   "say": "We need to find how many different ways there are.",
+   "ask": "What can we put together?",
+   "look_for": {
+    "right": "4 × 5 = 20 ways",
+    "mistake": "Adds: 4 + 5 = 9."
+   }
+  },
+  {
+   "n": 7,
+   "say": "We need to find how many wheels there are in all.",
+   "ask": "Are the groups equal?",
+   "look_for": {
+    "right": "8 × 3 = 24 wheels",
+    "mistake": "Adds the 2 numbers: 8 + 3 = 11."
+   }
+  },
+  {
+   "n": 8,
+   "say": "We need to find how many pages are left.",
+   "ask": "Do we put together or take away?",
+   "look_for": {
+    "right": "366 pages",
+    "mistake": "Takes the small digit from the big digit in each column."
+   }
+  },
+  {
+   "n": 9,
+   "say": "We need to find the fraction that is left.",
+   "ask": "What is 1 whole here?",
+   "look_for": {
+    "right": "3/8",
+    "mistake": "Writes 5/8: the part they ate."
+   }
+  },
+  {
+   "n": 10,
+   "say": "Check your work and fix 1 problem with a colored pen.",
+   "ask": "Which problem was hard for you?",
+   "look_for": {
+    "right": "5: 4 × 5 = 20 ways · 6: 8 × 3 = 24 wheels · 7: 366 pages · 8: 3/8",
+    "mistake": "Misses 2 problems from the same old lesson: teach that lesson again."
+   }
+  }
+ ]
+}

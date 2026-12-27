@@ -1,0 +1,411 @@
+{
+ "wedo-0": {
+  "goal": "We find: the missing numbers when we count in 5s.",
+  "steps": [
+   "Each number is 5 more than the one before.",
+   "40 and 5 more is 45. 45 and 5 more is 50.",
+   "55 and 5 more is 60. The missing numbers are 45, 50 and 60."
+  ],
+  "why": "Add 5 each time.",
+  "say": [
+   "Count in 5s.",
+   "Add 5 each time.",
+   "45, 50, 60."
+  ],
+  "answer": "45, 50, 60.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   {
+    "k": "own"
+   },
+   {
+    "k": "own",
+    "marks": [
+     [
+      "t",
+      215,
+      41,
+      "45",
+      "b",
+      67.9
+     ],
+     [
+      "t",
+      301,
+      41,
+      "50",
+      "b",
+      67.9
+     ],
+     [
+      "t",
+      473,
+      41,
+      "60",
+      "b",
+      67.9
+     ]
+    ]
+   }
+  ]
+ },
+ "wedo-1": {
+  "goal": "We find: 537 − 264.",
+  "steps": [
+   "7 ones − 4 ones = 3 ones.",
+   "3 tens are not enough to take 6. Exchange: 13 − 6 = 7.",
+   "4 hundreds − 2 hundreds = 2 hundreds. The answer is 273."
+  ],
+  "why": "When the top digit is too small, exchange 1 from the next column.",
+  "say": [
+   "Start with the ones.",
+   "Not enough? Exchange.",
+   "The answer is 273."
+  ],
+  "answer": "The answer is 273.",
+  "keep": [
+   {
+    "k": "col",
+    "op": "−",
+    "rows": [
+     "537",
+     "264"
+    ],
+    "heads": true,
+    "hi": [
+     0
+    ],
+    "ans": "__3"
+   },
+   {
+    "k": "col",
+    "op": "−",
+    "rows": [
+     "537",
+     "264"
+    ],
+    "heads": true,
+    "hi": [
+     1
+    ],
+    "ans": "_73",
+    "ex": {
+     "1": "13",
+     "2": "4"
+    }
+   },
+   {
+    "k": "col",
+    "op": "−",
+    "rows": [
+     "537",
+     "264"
+    ],
+    "heads": true,
+    "hi": [
+     2
+    ],
+    "ans": "273",
+    "ex": {
+     "1": "13",
+     "2": "4"
+    }
+   }
+  ]
+ },
+ "wedo-2": {
+  "goal": "We find: how many squares there are in all.",
+  "steps": [
+   "Count the rows: 5.",
+   "Count 1 row: 3. Every row has 3.",
+   "3 + 3 + 3 + 3 + 3 = 15. There are 15 in all."
+  ],
+  "why": "The rows are equal, so we can add the same number.",
+  "say": [
+   "5 rows of 3.",
+   "Count in 3s.",
+   "There are 15 in all."
+  ],
+  "answer": "There are 15 in all.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   {
+    "k": "own"
+   },
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "3 + 3 + 3 + 3 + 3 = [15]"
+     ]
+    }
+   ]
+  ]
+ },
+ "wedo-3": {
+  "goal": "We find: the change.",
+  "steps": [
+   "The price is 7 riyals. Noor pays 10 riyals.",
+   "Count up from 7 to 10: 8, 9, 10.",
+   "10 − 7 = 3. The change is 3 riyals."
+  ],
+  "why": "The change is the difference between the money you pay and the price.",
+  "say": [
+   "Start at the price.",
+   "Count up to 10.",
+   "The change is 3 riyals."
+  ],
+  "answer": "The change is 3 riyals.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   {
+    "k": "own"
+   },
+   {
+    "k": "bar",
+    "rows": [
+     {
+      "parts": [
+       [
+        7,
+        "7",
+        "o"
+       ],
+       [
+        3,
+        "3",
+        "b"
+       ]
+      ],
+      "top": "10"
+     }
+    ]
+   }
+  ]
+ },
+ "youdo-0": {
+  "goal": "We find: how many squares there are in all.",
+  "steps": [
+   "Count the rows: 5.",
+   "Count 1 row: 5. Every row has 5.",
+   "5 + 5 + 5 + 5 + 5 = 25. There are 25 in all."
+  ],
+  "why": "The rows are equal, so we can add the same number.",
+  "say": [
+   "5 rows of 5.",
+   "Count in 5s.",
+   "There are 25 in all."
+  ],
+  "answer": "There are 25 in all.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   {
+    "k": "own"
+   },
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "5 + 5 + 5 + 5 + 5 = [25]"
+     ]
+    }
+   ]
+  ]
+ },
+ "youdo-1": {
+  "goal": "We find: the change.",
+  "steps": [
+   "The price is 55 dirhams. Ali pays 100 dirhams.",
+   "Count up: 55 and 5 more is 60. 60 and 40 more is 100.",
+   "100 − 55 = 45. The change is 45 dirhams."
+  ],
+  "why": "The change is the difference between the money you pay and the price.",
+  "say": [
+   "Start at the price.",
+   "Count up to 100.",
+   "The change is 45 dirhams."
+  ],
+  "answer": "The change is 45 dirhams.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   {
+    "k": "own"
+   },
+   {
+    "k": "bar",
+    "rows": [
+     {
+      "parts": [
+       [
+        55,
+        "55",
+        "o"
+       ],
+       [
+        45,
+        "45",
+        "b"
+       ]
+      ],
+      "top": "100"
+     }
+    ]
+   }
+  ]
+ },
+ "youdo-2": {
+  "goal": "We find: the missing numbers when we count in 10s.",
+  "steps": [
+   "Each number is 10 more than the one before.",
+   "25 and 10 more is 35. 45 and 10 more is 55.",
+   "55 and 10 more is 65. The missing numbers are 35, 55 and 65."
+  ],
+  "why": "Add 10 each time.",
+  "say": [
+   "Count in 10s.",
+   "Add 10 each time.",
+   "35, 55, 65."
+  ],
+  "answer": "35, 55, 65.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   {
+    "k": "own"
+   },
+   {
+    "k": "own",
+    "marks": [
+     [
+      "t",
+      215,
+      41,
+      "35",
+      "b",
+      67.9
+     ],
+     [
+      "t",
+      387,
+      41,
+      "55",
+      "b",
+      67.9
+     ],
+     [
+      "t",
+      473,
+      41,
+      "65",
+      "b",
+      67.9
+     ]
+    ]
+   }
+  ]
+ },
+ "youdo-3": {
+  "goal": "We find: how many books are left.",
+  "steps": [
+   "Some go away, so subtract: 715 − 342.",
+   "5 ones − 2 ones = 3 ones.",
+   "1 ten is not enough to take 4. Exchange: 11 − 4 = 7.",
+   "6 hundreds − 3 hundreds = 3 hundreds. 373 books are left."
+  ],
+  "why": "When the top digit is too small, exchange 1 from the next column.",
+  "say": [
+   "Some go away, so subtract.",
+   "Not enough? Exchange.",
+   "The answer is 373 books."
+  ],
+  "answer": "The answer is 373 books.",
+  "keep": [
+   {
+    "k": "bar",
+    "rows": [
+     {
+      "parts": [
+       [
+        342,
+        "342",
+        "o"
+       ],
+       [
+        373,
+        "?",
+        "b"
+       ]
+      ],
+      "top": "715"
+     }
+    ]
+   },
+   {
+    "k": "col",
+    "op": "−",
+    "rows": [
+     "715",
+     "342"
+    ],
+    "heads": true,
+    "hi": [
+     0
+    ],
+    "ans": "__3"
+   },
+   {
+    "k": "col",
+    "op": "−",
+    "rows": [
+     "715",
+     "342"
+    ],
+    "heads": true,
+    "hi": [
+     1
+    ],
+    "ans": "_73",
+    "ex": {
+     "1": "11",
+     "2": "6"
+    }
+   },
+   {
+    "k": "col",
+    "op": "−",
+    "rows": [
+     "715",
+     "342"
+    ],
+    "heads": true,
+    "hi": [
+     2
+    ],
+    "ans": "373",
+    "ex": {
+     "1": "11",
+     "2": "6"
+    }
+   }
+  ]
+ }
+}

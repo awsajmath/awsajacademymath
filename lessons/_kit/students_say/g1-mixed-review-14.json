@@ -1,0 +1,13 @@
+{
+ "slug": "g1-mixed-review-14",
+ "scripts": {
+  "40ac983c6c": "Count in 3s. / Say 1 number for each plate. | There are [21] pears.",
+  "31269fc9f3": "10 more is 1 ten more. / The ones stay the same. | The answer is [67].",
+  "11618c3ecd": "There are 6 equal parts. / 1 part is colored. | The fraction is [1/6].",
+  "ae68a70c6c": "Start at 7. / Count on 3 more. | The sum is [10].",
+  "ef38912ed4": "10 less is 1 ten less. / The ones stay the same. | The answer is [81].",
+  "a4a3a60cb0": "Start at 5. / Count on 3 more. | The sum is [8].",
+  "5d0d130931": "Add 3 each time. / 48 and 3 more is 51. | The numbers are [51] and [57].",
+  "ea8c4daf66": "There are 8 equal parts. / 1 part is colored. | The fraction is [1/8]."
+ }
+}

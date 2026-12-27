@@ -1,0 +1,500 @@
+{
+ "wedo-0": {
+  "goal": "We find: how many dirhams QR 4 and 26 dh is.",
+  "steps": [
+   "1 riyal is 100 dirhams.",
+   "4 riyals is 400 dirhams.",
+   "400 + 26 = 426. That is 426 dh."
+  ],
+  "why": "Each riyal is 1 hundred dirhams.",
+  "say": [
+   "1 riyal is 100 dirhams.",
+   "4 riyals is 400 dirhams.",
+   "It is 426 dh."
+  ],
+  "answer": "It is 426 dh.",
+  "keep": [
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "QR 1 = 100 dh"
+     ]
+    }
+   ],
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "QR 4 = [400] dh"
+     ]
+    }
+   ],
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "400 + 26 = [426] dh"
+     ]
+    }
+   ]
+  ]
+ },
+ "wedo-1": {
+  "asks": {"n": 2, "0": "Does every dot have a partner?"},
+  "goal": "We find: if 18 is odd or even.",
+  "steps": [
+   "Ring the dots in 2s. There are 9 pairs.",
+   "No dot is left over, so 18 is even."
+  ],
+  "why": "Even numbers make pairs. Odd numbers have 1 left over.",
+  "say": [
+   "Put the dots in pairs.",
+   "Nothing is left over.",
+   "18 is even. It has 9 pairs."
+  ],
+  "answer": "18 is even. It has 9 pairs.",
+  "keep": [
+   {
+    "k": "arr",
+    "r": 2,
+    "c": 9,
+    "hc": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ]
+   },
+   {
+    "k": "eq",
+    "rows": [
+     "18 = 9 + 9",
+     "[even]"
+    ]
+   }
+  ]
+ },
+ "wedo-2": {
+  "goal": "We find: 284 − 57.",
+  "steps": [
+   "4 ones is not enough to take 7. Exchange: 14 − 7 = 7.",
+   "7 − 5 = 2 tens.",
+   "2 hundreds stay. The answer is 227."
+  ],
+  "why": "When there are not enough, exchange 1 from the next column.",
+  "say": [
+   "Start with the ones.",
+   "Not enough? Exchange.",
+   "The answer is 227."
+  ],
+  "answer": "The answer is 227.",
+  "keep": [
+   {
+    "k": "col",
+    "op": "−",
+    "rows": [
+     "284",
+     "57"
+    ],
+    "heads": true,
+    "hi": [
+     0
+    ],
+    "ans": "__7",
+    "ex": {
+     "0": "14",
+     "1": "7"
+    }
+   },
+   {
+    "k": "col",
+    "op": "−",
+    "rows": [
+     "284",
+     "57"
+    ],
+    "heads": true,
+    "hi": [
+     1
+    ],
+    "ans": "_27",
+    "ex": {
+     "0": "14",
+     "1": "7"
+    }
+   },
+   {
+    "k": "col",
+    "op": "−",
+    "rows": [
+     "284",
+     "57"
+    ],
+    "heads": true,
+    "hi": [
+     2
+    ],
+    "ans": "227",
+    "ex": {
+     "0": "14",
+     "1": "7"
+    }
+   }
+  ]
+ },
+ "wedo-3": {
+  "goal": "We find: how much longer the brush is.",
+  "steps": [
+   "Find the 2 rows: the brush is 18 cm and the pen is 14 cm.",
+   "Find the difference, so subtract: 18 − 14.",
+   "18 − 14 = 4. The brush is 4 cm longer."
+  ],
+  "why": "Read across the row to find the length.",
+  "say": [
+   "Read the 2 rows.",
+   "Find the difference.",
+   "It is 4 cm longer."
+  ],
+  "answer": "It is 4 cm longer.",
+  "keep": [
+   {
+    "k": "tab",
+    "head": [
+     "Object",
+     "Length (cm)"
+    ],
+    "rows": [
+     [
+      "pen",
+      "14"
+     ],
+     [
+      "brush",
+      "18"
+     ],
+     [
+      "stick",
+      "12"
+     ],
+     [
+      "straw",
+      "18"
+     ]
+    ],
+    "hr": [
+     0,
+     1
+    ]
+   },
+   {
+    "k": "bar",
+    "rows": [
+     {
+      "lab": "brush",
+      "parts": [
+       [
+        18,
+        "18",
+        "b"
+       ]
+      ]
+     },
+     {
+      "lab": "pen",
+      "parts": [
+       [
+        14,
+        "14",
+        "o"
+       ],
+       [
+        4,
+        "?",
+        "w",
+        "d"
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "k": "eq",
+    "rows": [
+     "18 − 14 = [4]",
+     "[4] cm longer"
+    ]
+   }
+  ]
+ },
+ "youdo-0": {
+  "asks": {"n": 2, "0": "Does every dot have a partner?"},
+  "goal": "We find: if 17 is odd or even.",
+  "steps": [
+   "Ring the dots in 2s. There are 8 pairs.",
+   "1 dot is left over, so 17 is odd."
+  ],
+  "why": "Even numbers make pairs. Odd numbers have 1 left over.",
+  "say": [
+   "Put the dots in pairs.",
+   "1 is left over.",
+   "17 is odd. It has 8 pairs."
+  ],
+  "answer": "17 is odd. It has 8 pairs.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   {
+    "k": "eq",
+    "rows": [
+     "17 = 8 + 8 + 1",
+     "[odd]"
+    ]
+   }
+  ]
+ },
+ "youdo-1": {
+  "asks": {"n": 3, "0": "How many hundreds do you see?"},
+  "goal": "We find: how many riyals and dirhams 638 dh is.",
+  "steps": [
+   "100 dirhams is 1 riyal.",
+   "638 has 6 hundreds. That is 6 riyals.",
+   "38 dirhams are left. It is 6 riyals and 38 dirhams."
+  ],
+  "why": "Every 1 hundred dirhams makes 1 riyal.",
+  "say": [
+   "100 dirhams is 1 riyal.",
+   "6 hundreds is 6 riyals.",
+   "6 riyals and 38 dirhams."
+  ],
+  "answer": "6 riyals and 38 dirhams.",
+  "keep": [
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "100 dh = QR 1"
+     ]
+    }
+   ],
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "600 dh = [6] riyals"
+     ]
+    }
+   ],
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "[6] riyals and [38] dirhams"
+     ]
+    }
+   ]
+  ]
+ },
+ "youdo-2": {
+  "asks": {"n": 3, "0": "What does each row show?"},
+  "goal": "We find: how many pencils are 8 inches long.",
+  "steps": [
+   "Look down the length column for 8.",
+   "Ali has 8. Omar has 8. That is 2 rows.",
+   "2 pencils are 8 inches long."
+  ],
+  "why": "Each row is 1 pencil.",
+  "say": [
+   "Look for 8 in the table.",
+   "Count the rows with 8.",
+   "There are 2 pencils."
+  ],
+  "answer": "There are 2 pencils.",
+  "keep": [
+   {
+    "k": "tab",
+    "head": [
+     "Name",
+     "Length (in)"
+    ],
+    "rows": [
+     [
+      "Ali",
+      "8"
+     ],
+     [
+      "Mona",
+      "6"
+     ],
+     [
+      "Omar",
+      "8"
+     ],
+     [
+      "Huda",
+      "5"
+     ]
+    ],
+    "hc": [
+     1
+    ]
+   },
+   {
+    "k": "tab",
+    "head": [
+     "Name",
+     "Length (in)"
+    ],
+    "rows": [
+     [
+      "Ali",
+      "8"
+     ],
+     [
+      "Mona",
+      "6"
+     ],
+     [
+      "Omar",
+      "8"
+     ],
+     [
+      "Huda",
+      "5"
+     ]
+    ],
+    "ring": [
+     [
+      0,
+      1
+     ],
+     [
+      2,
+      1
+     ]
+    ]
+   },
+   {
+    "k": "eq",
+    "rows": [
+     "[2] pencils"
+    ]
+   }
+  ]
+ },
+ "youdo-3": {
+  "goal": "We find: how long the rope is now.",
+  "steps": [
+   "Some go away, so subtract: 436 − 72.",
+   "6 − 2 = 4 ones.",
+   "3 tens is not enough to take 7. Exchange: 13 − 7 = 6.",
+   "3 hundreds stay. The answer is 364 cm."
+  ],
+  "why": "When there are not enough, exchange 1 from the next column.",
+  "say": [
+   "Start with the ones.",
+   "Not enough? Exchange.",
+   "The answer is 364 cm."
+  ],
+  "answer": "The answer is 364 cm.",
+  "keep": [
+   {
+    "k": "bar",
+    "rows": [
+     {
+      "parts": [
+       [
+        72,
+        "72",
+        "o"
+       ],
+       [
+        364,
+        "?",
+        "b"
+       ]
+      ],
+      "top": "436"
+     }
+    ]
+   },
+   {
+    "k": "col",
+    "op": "−",
+    "rows": [
+     "436",
+     "72"
+    ],
+    "heads": true,
+    "hi": [
+     0
+    ],
+    "ans": "__4"
+   },
+   {
+    "k": "col",
+    "op": "−",
+    "rows": [
+     "436",
+     "72"
+    ],
+    "heads": true,
+    "hi": [
+     1
+    ],
+    "ans": "_64",
+    "ex": {
+     "1": "13",
+     "2": "3"
+    }
+   },
+   {
+    "k": "col",
+    "op": "−",
+    "rows": [
+     "436",
+     "72"
+    ],
+    "heads": true,
+    "hi": [
+     2
+    ],
+    "ans": "364",
+    "ex": {
+     "1": "13",
+     "2": "3"
+    }
+   }
+  ]
+ }
+}
