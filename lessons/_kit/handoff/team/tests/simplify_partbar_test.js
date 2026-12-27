@@ -71,8 +71,12 @@ const manifest = (slug, today) => ({ format: 'awsaj-parts/1', lesson: slug, part
       ring: [...document.querySelectorAll('#partbar .pb-part.here .pb-dot')].findIndex(d => d.classList.contains('c')), filled: document.querySelectorAll('#partbar .pb-dot.f').length }));
     ok(w.sec === 'We Do' && w.here === 'We Do' && /^slide 1 of \d+$/.test(w.badge) && w.ring === 0, `${tag}: tap We Do -> its first slide, ringed, badge ${w.badge}`);
     ok(w.filled === want['Warm-up'] + want['I Do'], `${tag}: the earlier dots are filled (${w.filled})`);
-    await p.click('#partbar .pb-part.here .pb-dot:nth-child(2)'); await p.waitForTimeout(400);
-    ok(await p.$eval('#partbar .pb-badge', e => e.textContent) === 'slide 2 of ' + want['We Do'], `${tag}: tap a dot -> that slide`);
+    await p.click('#partbar .pb-part.here .pb-name'); await p.waitForTimeout(300);       // audit #38: the part you are in opens its slides as big numbers
+    const pk = await p.evaluate(() => [...document.querySelectorAll('#pbPick button')].map(x => { const r = x.getBoundingClientRect(); return Math.min(r.width, r.height); }));
+    ok(pk.length === want['We Do'] && pk.every(x => x >= 44), `${tag}: a tap on We Do again -> ${pk.length} numbers, ${Math.min(...pk)} px`);
+    await p.keyboard.press('Escape'); ok(!(await p.$('#pbPick')), `${tag}: Escape closes the numbers`);
+    await p.click('#partbar .pb-part.here .pb-name'); await p.click('#pbPick button:nth-child(2)'); await p.waitForTimeout(400);
+    ok(await p.$eval('#partbar .pb-badge', e => e.textContent) === 'slide 2 of ' + want['We Do'], `${tag}: tap a number -> that slide, the numbers close`);
     await p.click('#sbar [data-sb=next]'); await p.waitForTimeout(300);
     ok(await p.evaluate(() => document.querySelectorAll('#partbar .pb-dot.c').length) === 1, `${tag}: Next moves the ring`);
     // the slide keeps its full size: same stage height as without the bar
