@@ -10,7 +10,7 @@ on the paper too"). In each lesson:
 
   python3 extra_order.py [slug ...]          python3 extra_order.py --check      1 if a lesson is out of order or its paper is different
   --slides: only the slides. --paper: only the papers whose order or numbers are not those of the slides. --print: only the PDFs of the lessons named.
-  --fit: papers that run over as the printer lays them out get room
+  --fit: the lessons named: pictures fill their room, problems that run over as the printer lays them out get more, then the PDFs
 Run add_keys.py after it (the answer key goes by the problem ids)."""
 import collections, glob, json, os, re, subprocess, sys
 from concurrent.futures import ProcessPoolExecutor, ThreadPoolExecutor
@@ -193,8 +193,59 @@ def split(s, need, k=(1, .9)):
     write(path(s), shell(x, paginate(R, need, k, room(x))))
 
 
+def norm(x):
+    """every picture of the paper has its own number (data-wp, for balance_rows.js and printed_over) and a size with its own shape"""
+    d = 0; top = []
+    for m in re.finditer(r'<svg\b[^>]*>|</svg>', x):
+        if m[0] == '</svg>': d -= 1; continue
+        if not d: top.append(m)
+        d += not m[0].endswith('/>')
+    n = max([int(v) for v in re.findall(r'data-wp="(\d+)"', x)] or [0]); out = []; at = 0; had = set()
+    for m in top:
+        s = m[0]; vb = re.search(r'viewBox="([-\d. ]+)"', s)
+        wp = re.search(r' data-wp="(\d+)"', s)
+        if not wp or wp[1] in had: n += 1; s = f'<svg data-wp="{n}"' + (s.replace(wp[0], '', 1) if wp else s)[4:]
+        had.add(wp[1] if wp else str(n))
+        w, h = (re.search(rf'[;" ]{k}:([\d.]+)px', s) for k in ('width', 'height'))
+        if vb and w and h:
+            _, _, a, b = map(float, vb[1].split()); W, H = float(w[1]), float(h[1])
+            if abs(W / H / (a / b) - 1) > .06:                         # a size left from another picture
+                cls = re.findall(r'<div\b[^>]*data-q="[^>]*class="([^"]*)"', x[:m.start()]); cap = 600 if cls and 'full' in cls[-1] else 310
+                W2 = min(max(W, H * a / b), cap); H2 = W2 * b / a
+                if H2 > max(H, 200): H2 = max(H, 200); W2 = H2 * a / b
+                s = re.sub(r'([;" ]width:)[\d.]+px', rf'\g<1>{W2:.1f}px', s, count=1); s = re.sub(r'([;" ]height:)[\d.]+px', rf'\g<1>{H2:.1f}px', s, count=1)
+        out += [x[at:m.start()], s]; at = m.end()
+    return whole(''.join(out) + x[at:])
+
+
+def whole(x):
+    """a number at the top of a picture is drawn whole (the printer cuts it at the edge of the picture)"""
+    def one(m):
+        s = m[0]; vb = re.search(r'viewBox="([-\d.]+) ([-\d.]+) ([\d.]+) ([\d.]+)"', s); w, h = (re.search(rf'([;" ]{k}:)([\d.]+)px', s[:s.index('>')]) for k in ('width', 'height'))
+        if 'transform' in s or s.count('<svg') > 1 or not (vb and w and h): return s
+        tops = [float(y[1]) - .8 * float(z[1]) for a in re.findall(r'<text\b([^>]*)>', s) if 'baseline' not in a for y, z in [(re.search(r' y="([-\d.]+)"', a), re.search(r'font-size="([\d.]+)', a))] if y and z]
+        up = float(vb[2]) - min(tops, default=1e9)
+        if up < 1.5: return s
+        up += 2; H = float(vb[4])
+        s = s.replace(vb[0], f'viewBox="{vb[1]} {float(vb[2]) - up:g} {vb[3]} {H + up:g}"', 1); return s.replace(h[0], f'{h[1]}{float(h[2]) * (H + up) / H:.1f}px', 1)
+    return re.sub(r'<svg\b[^>]*>.*?</svg>', one, x, flags=re.S)
+
+
+WHY = '<div class="why" style="margin:1.5mm 1.5mm .5mm;text-align:left;font:400 13pt/1.3 Andika,sans-serif">{}<p style="margin:.5mm 0 0;border:.5mm solid #111;border-radius:2mm;height:12mm;background:#fff"></p><!--/why--></div>'
+
+
+def reasons(x):
+    """a reason gets a box to write in, not a blank of three letters; the stars stand beside the number; True and False stay together"""
+    x = re.sub(r'(<span class="num">\d+</span>)(<span class="stars">★+</span>)<div class="cpr">', r'\1<div class="cpr">\2 ', x)
+    x = re.sub(r'(<p class="frame"[^>]*>(?!<span class="pick")(?:(?!</p>|class="pick"|class="nw">\s*$).)*?[^<>\s](?:(?!</p>|class="pick").)*?)(<span class="pick"[^>]*>(?:True|Yes)</span>) (<span class="pick"[^>]*>(?:False|No)</span>)(?=</p>)',
+               r'\1<span style="white-space:nowrap">\2 \3</span>', x)                # both choices stay side by side
+    x = re.sub(r'<p class="frame"[^>]*>([^<>]*because) ___\.</p>(?:<div class="wline"></div>)*', lambda m: WHY.format(m[1]), x)
+    return re.sub(r'because (<span class="box"[^>]*></span>)((?:</span>)*)\.?</p>', lambda m: m[2] + '</p>' + WHY.format('because'), x)
+
+
 def settle(todo, need):
     """prints the papers; the printer can need more room than the browser: those problems get it, then again"""
+    for s in todo: write(path(s), reasons(norm(read(path(s)))))
     late = todo
     for turn in range(5):
         with ProcessPoolExecutor(4) as ex: seen = dict(zip(late, ex.map(printed_over, late, chunksize=4)))
@@ -207,19 +258,25 @@ def settle(todo, need):
                 x = re.sub(rf'(<svg\b[^>]*data-wp="{wp}"[^>]*?[; "]width:)([\d.]+)(px[^>]*?;height:)([\d.]+)', lambda m: f'{m[1]}{float(m[2]) * k:.1f}{m[3]}{float(m[4]) * k:.1f}', x, count=1)
             write(path(s), x); Q = [re.findall(r'data-q="([\w-]+)"', b) for b in re.split(r'(?=<div style="height:[\d.]+px" data-bi=)', read(path(s)))[1:]]
             need[s] = [h + max([o[q] * 1.25 + 4 for q in row if q in o] + [0]) for h, row in zip(need[s], Q)]
+            if turn > 1:                                               # more room did not help: the picture gets smaller
+                x = read(path(s))
+                for q in o: a, b = XN.cell_at(x, q); x = x[:a] + re.sub(r'(<svg\b[^>]*data-wp="[^>]*?[; "]width:)([\d.]+)(px[^>]*?;height:)([\d.]+)', lambda m: f'{m[1]}{float(m[2]) * .9:.1f}{m[3]}{float(m[4]) * .9:.1f}', x[a:b]) + x[b:]
+                write(path(s), x)
             for i in reversed([i for i, row in enumerate(Q) if len(row) == 2 and set(row) & broad and not small]):      # words or boxes that do not fit in half a row: each problem gets a row
                 x = read(path(s)); a, b = (XN.cell_at(x, q) for q in Q[i]); x = x[:a[0]] + wide(x[slice(*a)]) + '</div></div><div style="height:9px" data-bi="99" class="blk  grow"><div class="row ">' + wide(x[slice(*b)]) + x[b[1]:]
                 write(path(s), x); need[s][i:i + 1] = [need[s][i]] * 2
             split(s, need[s], (1,))
-        list(node('balance_rows.js', [f'{path(s)}@{ids(s)}' for s in late], *(['--grow'] if not turn else [])))
+        list(node('balance_rows.js', [f'{path(s)}@{ids(s)}' for s in late], *(['--grow'] if turn < 2 else [])))
     for s in late: print('  NOT PRINTED', s, seen[s])
 
 
 def fit(slugs):
-    """papers that do not fit as the printer lays them out are put right"""
-    with ProcessPoolExecutor(4) as ex: bad = [s for s, r in zip(slugs, ex.map(printed_over, slugs, chunksize=4)) if r]
-    print(len(bad), 'papers to put right', flush=True)
-    if bad: settle(bad, {os.path.basename(os.path.dirname(d['f'])): d['need'] for d in map(json.loads, node('measure_rows.js', [path(s) for s in bad]))})
+    """the papers are put right as the printer lays them out, every picture fills its room, and they are printed"""
+    for i in range(0, len(slugs), 80):
+        S = slugs[i:i + 80]; print(f'{i} of {len(slugs)}', flush=True)
+        for s in S: write(path(s), reasons(norm(read(path(s)))))
+        list(node('balance_rows.js', [f'{path(s)}@{ids(s)}' for s in S], '--grow'))
+        settle(S, {os.path.basename(os.path.dirname(d['f'])): d['need'] for d in map(json.loads, node('measure_rows.js', [path(s) for s in S]))})
 
 
 def papers(slugs):
@@ -263,6 +320,12 @@ def printed_over(slug):
             e = getattr(c, 'element', None)
             if e is not None and e.get('data-wp') and isinstance(c.width, (int, float)): yield e.get('data-wp'), c
             else: yield from pics(c)
+    def texts(b):                                                          # words and answer boxes, not the ones inside a picture
+        for c in getattr(b, 'children', None) or []:
+            e = getattr(c, 'element', None)
+            if e is not None and e.get('data-wp'): continue
+            if hasattr(c, 'text') or (e is not None and 'box' in RW._classes(e)): yield c.border_box_x() if hasattr(c, 'border_box_x') else c.position_x, c.position_y, c.width, c.height
+            yield from texts(c)
     for pg in doc.pages:
         B = list(RW._first_boxes(pg._page_box))
         for b, el, _ in B:
@@ -271,13 +334,21 @@ def printed_over(slug):
             if q is None: continue
             L, R, top, end = b.border_box_x(), b.border_box_x() + b.border_width(), b.border_box_y(), b.border_box_y() + b.border_height()
             o = RW._bottom(b) - end
+            for c, e, _ in B:                                          # its box runs over the problem below it
+                if e.get('data-q') and top + 3 < c.border_box_y() < end - 3 and c.border_box_x() < R - 3 and c.border_box_x() + c.border_width() > L + 3: o = max(o, end - c.border_box_y())
             row = [c for c, e, _ in B if e.get('data-q') is not None and abs(c.border_box_y() - top) < 3]; room_ = body.width / max(1, len(row)) - (6 if len(row) > 1 else 0)
             if R > body.position_x + body.width + 8 or b.border_width() > room_ + 20: broad.add(q)
             words = [c.position_y + c.height for c, e, _ in B if 'qh' in RW._classes(e) and top - 1 < c.position_y < end and L - 1 < c.position_x < R]
+            paper = min([c.border_box_x() for c, e, _ in B if 'mgrid' in RW._classes(e) and top - 1 < c.border_box_y() < end], default=1e9)      # squared paper beside the words
+            T = [t for t in texts(b) if all(isinstance(v, (int, float)) for v in t)]
             for wp, p in pics(b):
+                x = p.content_box_x(); y = p.content_box_y()
+                if x < paper - 20 and x + p.width > paper + 2: small[wp] = max(.3, min(.95, (paper - L - 14) / p.width)); continue
                 if p.width > room_ - 10: small[wp] = min(.95, (room_ - 24) / p.width); broad.discard(q); continue
-                if p.width > b.border_width() - 6 or p.position_x < L - 1 or p.position_x + p.width > R + 1: small[wp] = min(.95, (b.border_width() - 20) / p.width) if p.width > b.border_width() - 6 else .8
-                if words and p.position_y < max(words) - 8 and p.width > 160: o = max(o, 2 * (max(words) - p.position_y))
+                if p.width > b.border_width() - 6 or x < L + 2 or x + p.width > R - 2: small[wp] = min(.95, (b.border_width() - 20) / p.width) if p.width > b.border_width() - 6 else .8
+                side = [t for t in T if t[0] > x + p.width / 2 and t[0] < x + p.width - 3 and y + 6 < t[1] + t[3] / 2 < y + p.height - 6]      # words beside it: the picture runs into them
+                if side and p.width > 60: small[wp] = max(.6, min(small.get(wp, 1), .95, (min(t[0] for t in side) - x - 8) / p.width)); continue
+                if words and p.position_y < max(words) - 3 and p.width > 60: o = max(o, 1.5 * (max(words) - p.position_y))
             if high: o = max(o, b.border_height() - min(c.border_height() for c in row))                     # a problem that made its own box higher than the row
             if o > 2: out[q] = o
     return (out, small, broad) if bad or out or small or broad else None
@@ -291,7 +362,7 @@ def prints(slugs):
 def main():
     a = sys.argv[1:]; S = [s for s in a if s[0] != '-'] or sorted(os.path.basename(os.path.dirname(f)) for f in glob.glob(os.path.join(LES, '*', 'extra.html')))
     if '--print' in a: return prints(S)
-    if '--fit' in a: return fit(S)
+    if '--fit' in a: return fit(S) if any(s[0] != '-' for s in a) else print('--fit needs the lessons')
     if '--check' in a:
         bad = []
         for s in S:
