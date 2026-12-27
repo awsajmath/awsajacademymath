@@ -49,6 +49,8 @@ The published copy is then at http://localhost:8123, packed as on the live site.
 - "Find all" problems keep one empty box on purpose. Their answers are in the green bar.
 - Before you say a tool has no Show me, or that something is missing in many places, open 20 of them by hand. A script of audit 2 reported 1,324 missing that were there.
 - Many old tests fail for reasons known before. Run a failing test on audit 2's version too, before you call it a new fault.
+- The copy check can miss a mistake in newly written Steps and Guide notes. Read those by eye.
+- Printed teacher guides and training pages may still show old screens. Check their pictures against the site.
 - Do not send a real Feedback note. Do not play sound on the owner's computer or make groups in their browser.
 
 ## Job 1: check all the new changes
