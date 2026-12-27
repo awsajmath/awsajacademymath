@@ -1,0 +1,360 @@
+{
+ "wedo-0": {
+  "goal": "We find: the number of tens and ones.",
+  "steps": [
+   "Count the tens: 7.",
+   "Count the ones: 3.",
+   "7 tens and 3 ones is 73."
+  ],
+  "why": "The first digit counts the tens. The next digit counts the ones.",
+  "say": [
+   "Count the tens first.",
+   "Then count the ones.",
+   "The number is 73."
+  ],
+  "answer": "The number is 73.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   {
+    "k": "own"
+   },
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "70 + 3 = [73]"
+     ]
+    }
+   ]
+  ]
+ },
+ "wedo-1": {
+  "goal": "We find: 357 + 38.",
+  "steps": [
+   "7 + 8 = 15 ones. Write 5. Exchange 10 ones for 1 ten.",
+   "5 + 3 + 1 = 9 tens.",
+   "3 hundreds stay. The answer is 395."
+  ],
+  "why": "10 in a column make 1 in the next column.",
+  "say": [
+   "Add the ones first.",
+   "10 ones or tens? Exchange.",
+   "The total is 395."
+  ],
+  "answer": "The total is 395.",
+  "keep": [
+   {
+    "k": "col",
+    "op": "+",
+    "rows": [
+     "357",
+     "38"
+    ],
+    "heads": true,
+    "hi": [
+     0
+    ],
+    "ans": "__5",
+    "carry": {
+     "1": "1"
+    }
+   },
+   {
+    "k": "col",
+    "op": "+",
+    "rows": [
+     "357",
+     "38"
+    ],
+    "heads": true,
+    "hi": [
+     1
+    ],
+    "ans": "_95",
+    "carry": {
+     "1": "1"
+    }
+   },
+   {
+    "k": "col",
+    "op": "+",
+    "rows": [
+     "357",
+     "38"
+    ],
+    "heads": true,
+    "hi": [
+     2
+    ],
+    "ans": "395",
+    "carry": {
+     "1": "1"
+    }
+   }
+  ]
+ },
+ "wedo-2": {
+  "goal": "We find: how long the pencil is.",
+  "steps": [
+   "The pencil starts at 0.",
+   "It ends at 5.",
+   "The pencil is 5 inches long."
+  ],
+  "why": "The length is the number of inches from the start to the end.",
+  "say": [
+   "It starts at 0.",
+   "Count the inches to the end.",
+   "It is 5 inches long."
+  ],
+  "answer": "It is 5 inches long.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   {
+    "k": "own"
+   },
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "[5] inches"
+     ]
+    }
+   ]
+  ]
+ },
+ "wedo-3": {
+  "goal": "We find: how many cubes there are in all.",
+  "steps": [
+   "Count the towers: 5.",
+   "Count 1 of the towers: 3 cubes. Every one has 3.",
+   "3 + 3 + 3 + 3 + 3 = 15. There are 15 cubes."
+  ],
+  "why": "Every group has the same number, so the groups are equal.",
+  "say": [
+   "5 groups of 3.",
+   "Count in 3s.",
+   "There are 15 in all."
+  ],
+  "answer": "There are 15 in all.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   {
+    "k": "own"
+   },
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "3 + 3 + 3 + 3 + 3 = [15]"
+     ]
+    }
+   ]
+  ]
+ },
+ "youdo-0": {
+  "goal": "We find: how long the crayon is.",
+  "steps": [
+   "The crayon starts at 3.",
+   "It ends at 7.",
+   "Count the inches from 3 to 7: 4. The crayon is 4 inches long."
+  ],
+  "why": "The length is the number of inches from the start to the end.",
+  "say": [
+   "It starts at 3.",
+   "Count the inches to the end.",
+   "It is 4 inches long."
+  ],
+  "answer": "It is 4 inches long.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   {
+    "k": "own"
+   },
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "7 − 3 = [4] inches"
+     ]
+    }
+   ]
+  ]
+ },
+ "youdo-1": {
+  "goal": "We find: how many dirhams there are in all.",
+  "steps": [
+   "Count the coins: 7.",
+   "Count 1 of the coins: 5 dirhams. Every one has 5.",
+   "Count in 5s: 5, 10, 15, 20, 25, 30, 35. There are 35 dirhams."
+  ],
+  "why": "Every group has the same number, so the groups are equal.",
+  "say": [
+   "7 groups of 5.",
+   "Count in 5s.",
+   "There are 35 in all."
+  ],
+  "answer": "There are 35 in all.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   {
+    "k": "own"
+   },
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "5 + 5 + 5 + 5 + 5 + 5 + 5 = [35]"
+     ]
+    }
+   ]
+  ]
+ },
+ "youdo-2": {
+  "goal": "We find: the number of tens and ones.",
+  "steps": [
+   "Count the lines. Each line is 1 ten: 5 tens.",
+   "Count the ones: 9.",
+   "5 tens and 9 ones is 59."
+  ],
+  "why": "The first digit counts the tens. The next digit counts the ones.",
+  "say": [
+   "Count the tens first.",
+   "Then count the ones.",
+   "The number is 59."
+  ],
+  "answer": "The number is 59.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   {
+    "k": "own"
+   },
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "50 + 9 = [59]"
+     ]
+    }
+   ]
+  ]
+ },
+ "youdo-3": {
+  "goal": "We find: how many pens the shop has now.",
+  "steps": [
+   "The 2 groups go together, so add: 475 + 53.",
+   "5 + 3 = 8 ones.",
+   "7 + 5 = 12 tens. Write 2. Exchange 10 tens for 1 hundred.",
+   "4 + 1 = 5 hundreds. The shop has 528 pens."
+  ],
+  "why": "10 in a column make 1 in the next column.",
+  "say": [
+   "Put together, so add.",
+   "10 ones or tens? Exchange.",
+   "The total is 528 pens."
+  ],
+  "answer": "The total is 528 pens.",
+  "keep": [
+   {
+    "k": "bar",
+    "rows": [
+     {
+      "parts": [
+       [
+        475,
+        "475",
+        "o"
+       ],
+       [
+        53,
+        "53",
+        "b"
+       ]
+      ],
+      "top": "?"
+     }
+    ]
+   },
+   {
+    "k": "col",
+    "op": "+",
+    "rows": [
+     "475",
+     "53"
+    ],
+    "heads": true,
+    "hi": [
+     0
+    ],
+    "ans": "__8"
+   },
+   {
+    "k": "col",
+    "op": "+",
+    "rows": [
+     "475",
+     "53"
+    ],
+    "heads": true,
+    "hi": [
+     1
+    ],
+    "ans": "_28",
+    "carry": {
+     "2": "1"
+    }
+   },
+   {
+    "k": "col",
+    "op": "+",
+    "rows": [
+     "475",
+     "53"
+    ],
+    "heads": true,
+    "hi": [
+     2
+    ],
+    "ans": "528",
+    "carry": {
+     "2": "1"
+    }
+   }
+  ]
+ }
+}

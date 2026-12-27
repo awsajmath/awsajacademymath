@@ -1,0 +1,13 @@
+{
+ "slug": "g2-mixed-review-16",
+ "scripts": {
+  "5c471219ca": "Halfway is 750. / 730 is before halfway. | It is closer to [700].",
+  "c792c6fb6d": "400 is 4 hundreds. / Only the hundreds change. | The answer is [757].",
+  "ee3fa4bbbe": "Some go away, so subtract. / Not enough? Exchange. | The answer is [27] cm.",
+  "75c2f1bf90": "1 day is 24 hours. / 24 + 3 = [27]. | It is [27] hours.",
+  "8bd632699f": "600 is 6 hundreds. / Only the hundreds change. | The answer is [335].",
+  "3829d57859": "1 day is 24 hours. / 24 − 9 = [15]. | It is [15] hours.",
+  "e32722345d": "From 500 to 700 is 200. / Half of it is 100. | Halfway is [600].",
+  "d56ea7a629": "It starts at 3. / Subtract: 10 − 3. | It is [7] cm long."
+ }
+}

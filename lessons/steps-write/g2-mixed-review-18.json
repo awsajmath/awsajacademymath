@@ -1,0 +1,326 @@
+{
+ "wedo-0": {
+  "goal": "We find: 330 − 50.",
+  "steps": [
+   "Start at 330. Break 50 into 30 and 20.",
+   "Jump back 30: 330 − 30 = 300.",
+   "Jump back 20 more: 300 − 20 = 280. The answer is 280."
+  ],
+  "why": "50 is the same as 30 and 20.",
+  "say": [
+   "First jump 30, to 300.",
+   "Then jump 20 more.",
+   "The answer is 280."
+  ],
+  "answer": "The answer is 280.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   {
+    "k": "own"
+   },
+   [
+    {
+     "k": "line",
+     "lo": 280,
+     "hi": 330,
+     "step": 10,
+     "lab": [
+      330,
+      300,
+      280
+     ],
+     "jumps": [
+      [
+       330,
+       300,
+       "−30"
+      ],
+      [
+       300,
+       280,
+       "−20"
+      ]
+     ],
+     "ring": [
+      280
+     ]
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "330 − 50 = [280]"
+     ]
+    }
+   ]
+  ]
+ },
+ "wedo-1": {
+  "goal": "We find: the money in riyals and dirhams.",
+  "steps": [
+   "Count the coins: 50, 100, 150, 175. That is 175 dirhams.",
+   "100 dirhams make 1 riyal.",
+   "175 is 100 and 75. That is 1 riyal and 75 dirhams."
+  ],
+  "why": "100 dirhams make 1 riyal.",
+  "say": [
+   "There are 175 dirhams.",
+   "100 dirhams make 1 riyal.",
+   "1 riyal and 75 dirhams."
+  ],
+  "answer": "1 riyal and 75 dirhams.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   {
+    "k": "own"
+   },
+   [
+    {
+     "k": "own",
+     "h": 240
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "[1] riyal and [75] dirhams"
+     ]
+    }
+   ]
+  ]
+ },
+ "wedo-2": {
+  "goal": "We find: how many children chose dog.",
+  "steps": [
+   "Find the row for Dog.",
+   "1 group of 5 and 4 more: 5 + 4 = 9.",
+   "9 children chose dog."
+  ],
+  "why": "The mark that goes across makes a group of 5.",
+  "say": [
+   "1 group is 5.",
+   "Count on 4 more.",
+   "9 children chose dog."
+  ],
+  "answer": "9 children chose dog.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   {
+    "k": "own"
+   },
+   [
+    {
+     "k": "own",
+     "h": 260
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "5 + 4 = [9]"
+     ]
+    }
+   ]
+  ]
+ },
+ "wedo-3": {
+  "goal": "We find: how many cubes make the shape.",
+  "steps": [
+   "Count the rows of cubes: 3.",
+   "Count the cubes in 1 row: 3.",
+   "3 + 3 + 3 = 9. The shape has 9 cubes."
+  ],
+  "why": "Every row has the same number of cubes. No cube is hidden.",
+  "say": [
+   "There are 3 rows.",
+   "Each row has 3 cubes.",
+   "There are 9 cubes."
+  ],
+  "answer": "There are 9 cubes.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   {
+    "k": "own"
+   },
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "3 + 3 + 3 = [9]"
+     ]
+    }
+   ]
+  ]
+ },
+ "youdo-0": {
+  "goal": "We find: the money in dirhams.",
+  "steps": [
+   "1 riyal is 100 dirhams.",
+   "3 riyals is 300 dirhams.",
+   "300 + 5 = 305. There are 305 dirhams."
+  ],
+  "why": "1 riyal is 100 dirhams.",
+  "say": [
+   "1 riyal is 100 dirhams.",
+   "3 riyals is 300 dirhams.",
+   "There are 305 dirhams."
+  ],
+  "answer": "There are 305 dirhams.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   {
+    "k": "own"
+   },
+   [
+    {
+     "k": "own",
+     "h": 240
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "300 + 5 = [305]"
+     ]
+    }
+   ]
+  ]
+ },
+ "youdo-1": {
+  "goal": "We find: how many children there are in all.",
+  "steps": [
+   "Count each row: 5, 7 and 3.",
+   "Add the first 2 rows: 5 + 7 = 12.",
+   "12 + 3 = 15. There are 15 children in all."
+  ],
+  "why": "The mark that goes across makes a group of 5.",
+  "say": [
+   "Count every row.",
+   "In all, so add.",
+   "There are 15 children."
+  ],
+  "answer": "There are 15 children.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   {
+    "k": "own"
+   },
+   [
+    {
+     "k": "own",
+     "h": 260
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "5 + 7 + 3 = [15]"
+     ]
+    }
+   ]
+  ]
+ },
+ "youdo-2": {
+  "goal": "We find: how many cubes make the shape.",
+  "steps": [
+   "Count the bottom row: 5.",
+   "Count the top row: 2.",
+   "5 + 2 = 7. The shape has 7 cubes."
+  ],
+  "why": "Count 1 row at a time. Count each cube 1 time.",
+  "say": [
+   "The bottom row has 5 cubes.",
+   "The top row has 2 cubes.",
+   "There are 7 cubes."
+  ],
+  "answer": "There are 7 cubes.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   {
+    "k": "own"
+   },
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "5 + 2 = [7]"
+     ]
+    }
+   ]
+  ]
+ },
+ "youdo-3": {
+  "goal": "We find: 515 − 40.",
+  "steps": [
+   "Start at 515. Break 40 into 10 and 30.",
+   "Jump back 10: 515 − 10 = 505.",
+   "Jump back 30 more: 505 − 30 = 475. The answer is 475."
+  ],
+  "why": "40 is the same as 10 and 30.",
+  "say": [
+   "First jump 10, to 505.",
+   "Then jump 30 more.",
+   "The answer is 475."
+  ],
+  "answer": "The answer is 475.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   {
+    "k": "own"
+   },
+   [
+    {
+     "k": "line",
+     "lo": 475,
+     "hi": 515,
+     "step": 10,
+     "lab": [
+      515,
+      505,
+      475
+     ],
+     "jumps": [
+      [
+       515,
+       505,
+       "−10"
+      ],
+      [
+       505,
+       475,
+       "−30"
+      ]
+     ],
+     "ring": [
+      475
+     ]
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "515 − 40 = [475]"
+     ]
+    }
+   ]
+  ]
+ }
+}

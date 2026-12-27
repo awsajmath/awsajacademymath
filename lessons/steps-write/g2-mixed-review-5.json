@@ -1,0 +1,421 @@
+{
+ "wedo-0": {
+  "goal": "We find: the number in the picture.",
+  "steps": [
+   "Count the hundreds: 3.",
+   "Count the tens: 2. Count the ones: 5.",
+   "3 hundreds, 2 tens and 5 ones is 325."
+  ],
+  "why": "Each digit has its own place: hundreds, tens, ones.",
+  "say": [
+   "Count the hundreds first.",
+   "Then the tens, then the ones.",
+   "The number is 325."
+  ],
+  "answer": "The number is 325.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   {
+    "k": "own"
+   },
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "300 + 20 + 5 = [325]"
+     ]
+    }
+   ]
+  ]
+ },
+ "wedo-1": {
+  "goal": "We find: 573 + 264.",
+  "steps": [
+   "3 + 4 = 7 ones.",
+   "7 + 6 = 13 tens. Write 3. Exchange 10 tens for 1 hundred.",
+   "5 + 2 + 1 = 8 hundreds. The answer is 837."
+  ],
+  "why": "10 in a column make 1 in the next column.",
+  "say": [
+   "Add the ones first.",
+   "10 ones or tens? Exchange.",
+   "The total is 837."
+  ],
+  "answer": "The total is 837.",
+  "keep": [
+   {
+    "k": "col",
+    "op": "+",
+    "rows": [
+     "573",
+     "264"
+    ],
+    "heads": true,
+    "hi": [
+     0
+    ],
+    "ans": "__7"
+   },
+   {
+    "k": "col",
+    "op": "+",
+    "rows": [
+     "573",
+     "264"
+    ],
+    "heads": true,
+    "hi": [
+     1
+    ],
+    "ans": "_37",
+    "carry": {
+     "2": "1"
+    }
+   },
+   {
+    "k": "col",
+    "op": "+",
+    "rows": [
+     "573",
+     "264"
+    ],
+    "heads": true,
+    "hi": [
+     2
+    ],
+    "ans": "837",
+    "carry": {
+     "2": "1"
+    }
+   }
+  ]
+ },
+ "wedo-2": {
+  "goal": "We find: the time on the clock.",
+  "steps": [
+   "The short hand is just past 9. The hour is 9.",
+   "Count in 5s to the long hand: 25 minutes.",
+   "Write the hour first, then the minutes: 9:25."
+  ],
+  "why": "A digital clock shows the hour, then the minutes.",
+  "say": [
+   "The hour comes first.",
+   "Then the minutes.",
+   "The time is 9:25."
+  ],
+  "answer": "The time is 9:25.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   {
+    "k": "clock",
+    "times": [
+     "9:25"
+    ],
+    "names": [
+     "25 minutes"
+    ],
+    "shade": [
+     0,
+     25
+    ]
+   },
+   {
+    "k": "clock",
+    "times": [
+     "9:25"
+    ],
+    "names": [
+     "9:25"
+    ],
+    "shade": [
+     0,
+     25
+    ]
+   }
+  ]
+ },
+ "wedo-3": {
+  "goal": "We find: how many cards Omar has now.",
+  "steps": [
+   "The 2 groups go together, so add: 35 + 27.",
+   "5 + 7 = 12 ones. Write 2. Exchange 10 ones for 1 ten.",
+   "3 + 2 + 1 = 6 tens. Omar has 62 cards."
+  ],
+  "why": "10 in a column make 1 in the next column.",
+  "say": [
+   "Put together, so add.",
+   "10 ones or tens? Exchange.",
+   "The total is 62 cards."
+  ],
+  "answer": "The total is 62 cards.",
+  "keep": [
+   {
+    "k": "bar",
+    "rows": [
+     {
+      "parts": [
+       [
+        35,
+        "35",
+        "o"
+       ],
+       [
+        27,
+        "27",
+        "b"
+       ]
+      ],
+      "top": "?"
+     }
+    ]
+   },
+   {
+    "k": "col",
+    "op": "+",
+    "rows": [
+     "35",
+     "27"
+    ],
+    "heads": true,
+    "hi": [
+     0
+    ],
+    "ans": "_2",
+    "carry": {
+     "1": "1"
+    }
+   },
+   {
+    "k": "col",
+    "op": "+",
+    "rows": [
+     "35",
+     "27"
+    ],
+    "heads": true,
+    "hi": [
+     1
+    ],
+    "ans": "62",
+    "carry": {
+     "1": "1"
+    }
+   }
+  ]
+ },
+ "youdo-0": {
+  "goal": "We find: the time on the clock.",
+  "steps": [
+   "The short hand is just past 5. The hour is 5.",
+   "Count in 5s to the long hand: 10 minutes.",
+   "Write the hour first, then the minutes: 5:10."
+  ],
+  "why": "A digital clock shows the hour, then the minutes.",
+  "say": [
+   "The hour comes first.",
+   "Then the minutes.",
+   "The time is 5:10."
+  ],
+  "answer": "The time is 5:10.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   {
+    "k": "clock",
+    "times": [
+     "5:10"
+    ],
+    "names": [
+     "10 minutes"
+    ],
+    "shade": [
+     0,
+     10
+    ]
+   },
+   {
+    "k": "clock",
+    "times": [
+     "5:10"
+    ],
+    "names": [
+     "5:10"
+    ],
+    "shade": [
+     0,
+     10
+    ]
+   }
+  ]
+ },
+ "youdo-1": {
+  "goal": "We find: how many more beads Noor has.",
+  "steps": [
+   "Compare the 2 bars. Noor has more.",
+   "Find the difference, so subtract: 73 − 48.",
+   "73 − 48 = 25. Noor has 25 more beads."
+  ],
+  "why": "How many more is the difference between the 2 bars.",
+  "say": [
+   "Compare the 2 bars.",
+   "Find the difference, so subtract.",
+   "Noor has 25 more beads."
+  ],
+  "answer": "Noor has 25 more beads.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   {
+    "k": "own"
+   },
+   {
+    "k": "bar",
+    "rows": [
+     {
+      "parts": [
+       [
+        48,
+        "48",
+        "o"
+       ],
+       [
+        25,
+        "25",
+        "b"
+       ]
+      ],
+      "top": "73"
+     }
+    ]
+   }
+  ]
+ },
+ "youdo-2": {
+  "goal": "We find: how many pencils there are.",
+  "steps": [
+   "Count the boxes of 100: 5.",
+   "Count the tens: 0. Count the ones: 3.",
+   "5 hundreds, 0 tens and 3 ones is 503."
+  ],
+  "why": "Each digit has its own place: hundreds, tens, ones.",
+  "say": [
+   "Count the hundreds first.",
+   "Then the tens, then the ones.",
+   "The number is 503."
+  ],
+  "answer": "The number is 503.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   {
+    "k": "own"
+   },
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "500 + 3 = [503]"
+     ]
+    }
+   ]
+  ]
+ },
+ "youdo-3": {
+  "goal": "We find: how many blocks there are in all.",
+  "steps": [
+   "The 2 groups go together, so add: 391 + 254.",
+   "1 + 4 = 5 ones.",
+   "9 + 5 = 14 tens. Write 4. Exchange 10 tens for 1 hundred.",
+   "3 + 2 + 1 = 6 hundreds. There are 645 blocks."
+  ],
+  "why": "10 in a column make 1 in the next column.",
+  "say": [
+   "Put together, so add.",
+   "10 ones or tens? Exchange.",
+   "The total is 645 blocks."
+  ],
+  "answer": "The total is 645 blocks.",
+  "keep": [
+   {
+    "k": "bar",
+    "rows": [
+     {
+      "parts": [
+       [
+        391,
+        "391",
+        "o"
+       ],
+       [
+        254,
+        "254",
+        "b"
+       ]
+      ],
+      "top": "?"
+     }
+    ]
+   },
+   {
+    "k": "col",
+    "op": "+",
+    "rows": [
+     "391",
+     "254"
+    ],
+    "heads": true,
+    "hi": [
+     0
+    ],
+    "ans": "__5"
+   },
+   {
+    "k": "col",
+    "op": "+",
+    "rows": [
+     "391",
+     "254"
+    ],
+    "heads": true,
+    "hi": [
+     1
+    ],
+    "ans": "_45",
+    "carry": {
+     "2": "1"
+    }
+   },
+   {
+    "k": "col",
+    "op": "+",
+    "rows": [
+     "391",
+     "254"
+    ],
+    "heads": true,
+    "hi": [
+     2
+    ],
+    "ans": "645",
+    "carry": {
+     "2": "1"
+    }
+   }
+  ]
+ }
+}

@@ -1,0 +1,334 @@
+{
+ "wedo-0": {
+  "goal": "We find: the number at the arrow.",
+  "steps": [
+   "The line goes from 30 to 40. It has 10 equal spaces.",
+   "10 in 10 spaces: each space is 1.",
+   "Count back from 40: 39, 38, 37. The arrow is at 37."
+  ],
+  "why": "Every space on the line is worth the same.",
+  "say": [
+   "Each space is 1.",
+   "Count back in 1s.",
+   "The arrow is at 37."
+  ],
+  "answer": "The arrow is at 37.",
+  "keep": [
+   {
+    "k": "line",
+    "lo": 30,
+    "hi": 40,
+    "step": 1,
+    "lab": "ends"
+   },
+   {
+    "k": "line",
+    "lo": 30,
+    "hi": 40,
+    "step": 1,
+    "lab": "ends",
+    "jumps": [
+     [
+      30,
+      31,
+      "+1"
+     ]
+    ]
+   },
+   {
+    "k": "line",
+    "lo": 30,
+    "hi": 40,
+    "step": 1,
+    "lab": "ends",
+    "pts": [
+     [
+      37,
+      "37",
+      "b"
+     ]
+    ]
+   }
+  ]
+ },
+ "wedo-1": {
+  "goal": "We find: 9 + 10.",
+  "steps": [
+   "9 and 10 are neighbors. Use double 9.",
+   "9 + 9 = 18.",
+   "1 more than 18 is 19. 9 + 10 = 19."
+  ],
+  "why": "A double is easy to remember. A near double is 1 more.",
+  "say": [
+   "Double 9 is 18.",
+   "Then 1 more.",
+   "9 + 10 is 19."
+  ],
+  "answer": "9 + 10 is 19.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "9 + 9 = 18"
+     ]
+    }
+   ],
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "18 + 1 = [19]"
+     ]
+    }
+   ]
+  ]
+ },
+ "wedo-2": {
+  "goal": "We find: how much money there is in all.",
+  "steps": [
+   "Add the riyals: 3 + 5 = 8.",
+   "Add the dirhams: 35 + 40 = 75.",
+   "The total is 8 riyals and 75 dirhams."
+  ],
+  "why": "Riyals go with riyals. Dirhams go with dirhams.",
+  "say": [
+   "Add the riyals first.",
+   "Then add the dirhams.",
+   "8 riyals and 75 dirhams."
+  ],
+  "answer": "8 riyals and 75 dirhams.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   {
+    "k": "own"
+   },
+   [
+    {
+     "k": "own",
+     "h": 260
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "[8] riyals and [75] dirhams"
+     ]
+    }
+   ]
+  ]
+ },
+ "wedo-3": {
+  "goal": "We find: how many pencils are 7 inches long.",
+  "steps": [
+   "Each X is 1 pencil.",
+   "Find 7 inches on the line. Look up.",
+   "Count the Xs over 7: 4. 4 pencils are 7 inches long."
+  ],
+  "why": "Each X shows 1 thing. The number under it is its length.",
+  "say": [
+   "Each X is 1 pencil.",
+   "Count the Xs over 7.",
+   "There are 4 pencils."
+  ],
+  "answer": "There are 4 pencils.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   {
+    "k": "own"
+   },
+   [
+    {
+     "k": "own",
+     "h": 260
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "[4] pencils"
+     ]
+    }
+   ]
+  ]
+ },
+ "youdo-0": {
+  "goal": "We find: 7 + 8.",
+  "steps": [
+   "7 and 8 are neighbors. Use double 7.",
+   "7 + 7 = 14.",
+   "1 more than 14 is 15. 7 + 8 = 15."
+  ],
+  "why": "A double is easy to remember. A near double is 1 more.",
+  "say": [
+   "Double 7 is 14.",
+   "Then 1 more.",
+   "7 + 8 is 15."
+  ],
+  "answer": "7 + 8 is 15.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "7 + 7 = 14"
+     ]
+    }
+   ],
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "14 + 1 = [15]"
+     ]
+    }
+   ]
+  ]
+ },
+ "youdo-1": {
+  "goal": "We find: how much money there is in all.",
+  "steps": [
+   "Add the riyals: 5 + 1 = 6.",
+   "Add the dirhams: 15 + 50 = 65.",
+   "The total is 6 riyals and 65 dirhams."
+  ],
+  "why": "Riyals go with riyals. Dirhams go with dirhams.",
+  "say": [
+   "Add the riyals first.",
+   "Then add the dirhams.",
+   "6 riyals and 65 dirhams."
+  ],
+  "answer": "6 riyals and 65 dirhams.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   {
+    "k": "own"
+   },
+   [
+    {
+     "k": "own",
+     "h": 260
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "[6] riyals and [65] dirhams"
+     ]
+    }
+   ]
+  ]
+ },
+ "youdo-2": {
+  "goal": "We find: how many ribbons there are in all.",
+  "steps": [
+   "Each X is 1 ribbon.",
+   "Count the Xs over each number: 2, 1, 3, 1, 2.",
+   "2 + 1 + 3 + 1 + 2 = 9. There are 9 ribbons."
+  ],
+  "why": "Each X shows 1 thing. The number under it is its length.",
+  "say": [
+   "Each X is 1 ribbon.",
+   "Count every X.",
+   "There are 9 ribbons."
+  ],
+  "answer": "There are 9 ribbons.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   {
+    "k": "own"
+   },
+   [
+    {
+     "k": "own",
+     "h": 260
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "2 + 1 + 3 + 1 + 2 = [9]"
+     ]
+    }
+   ]
+  ]
+ },
+ "youdo-3": {
+  "goal": "We find: the number at the arrow.",
+  "steps": [
+   "The line goes from 0 to 50. It has 10 equal spaces.",
+   "50 in 10 spaces: each space is 5.",
+   "Count back from 50: 45. The arrow is at 45."
+  ],
+  "why": "Every space on the line is worth the same.",
+  "say": [
+   "Each space is 5.",
+   "Count back in 5s.",
+   "The arrow is at 45."
+  ],
+  "answer": "The arrow is at 45.",
+  "keep": [
+   {
+    "k": "line",
+    "lo": 0,
+    "hi": 50,
+    "step": 5,
+    "lab": "ends"
+   },
+   {
+    "k": "line",
+    "lo": 0,
+    "hi": 50,
+    "step": 5,
+    "lab": "ends",
+    "jumps": [
+     [
+      0,
+      5,
+      "+5"
+     ]
+    ]
+   },
+   {
+    "k": "line",
+    "lo": 0,
+    "hi": 50,
+    "step": 5,
+    "lab": "ends",
+    "pts": [
+     [
+      45,
+      "45",
+      "b"
+     ]
+    ]
+   }
+  ]
+ }
+}

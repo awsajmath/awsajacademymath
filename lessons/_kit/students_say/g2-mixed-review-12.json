@@ -1,0 +1,13 @@
+{
+ "slug": "g2-mixed-review-12",
+ "scripts": {
+  "85e6fc3732": "There are 5 hundreds. / Count in 100s. | 5 hundreds is [500].",
+  "e567588d30": "Start with the ones. / Every top digit is enough. | The answer is [434].",
+  "ea9d968b01": "Do step 1 first. / Use the answer in step 2. | [28] people are on the bus.",
+  "1f05a0ecda": "Use the corner of a book. / Does it fit? | [B] and [D] are right angles.",
+  "bf03ab44c3": "Do step 1 first. / Use the answer in step 2. | They have [39] cards in all.",
+  "c264f49b53": "Check all 4 corners. / Use the corner of a book. | It has [2] right angles.",
+  "455b703cda": "10 tens make 1 hundred. / 3 tens are left. | 1 hundred and [3] tens.",
+  "1f02ef22bf": "Some go away, so subtract. / Every top digit is enough. | The answer is [334] dates."
+ }
+}

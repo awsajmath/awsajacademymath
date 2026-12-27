@@ -1,0 +1,448 @@
+{
+ "wedo-0": {
+  "goal": "We find: the number for five hundred seventy-three.",
+  "steps": [
+   "Five hundred: write 5 in the hundreds place.",
+   "Seventy is 7 tens. Write 7.",
+   "Three is 3 ones. The number is 573."
+  ],
+  "why": "Say the hundreds first, then the tens, then the ones.",
+  "say": [
+   "5 hundreds.",
+   "7 tens and 3 ones.",
+   "The number is 573."
+  ],
+  "answer": "The number is 573.",
+  "keep": [
+   {
+    "k": "pv",
+    "cols": "H T O",
+    "rows": [
+     "5__"
+    ],
+    "hl": [
+     "H"
+    ]
+   },
+   {
+    "k": "pv",
+    "cols": "H T O",
+    "rows": [
+     "57_"
+    ],
+    "hl": [
+     "T"
+    ]
+   },
+   {
+    "k": "own",
+    "marks": [
+     [
+      "t",
+      54,
+      89,
+      "5",
+      "b",
+      98.4
+     ],
+     [
+      "t",
+      154,
+      89,
+      "7",
+      "b",
+      98.4
+     ],
+     [
+      "t",
+      254,
+      89,
+      "3",
+      "b",
+      98.4
+     ]
+    ]
+   }
+  ]
+ },
+ "wedo-1": {
+  "goal": "We find: 523 + 164.",
+  "steps": [
+   "3 + 4 = 7 ones.",
+   "2 + 6 = 8 tens.",
+   "5 + 1 = 6 hundreds. The answer is 687."
+  ],
+  "why": "Every column makes 9 or less, so we do not exchange.",
+  "say": [
+   "Add the ones first.",
+   "Then the tens and the hundreds.",
+   "The total is 687."
+  ],
+  "answer": "The total is 687.",
+  "keep": [
+   {
+    "k": "col",
+    "op": "+",
+    "rows": [
+     "523",
+     "164"
+    ],
+    "heads": true,
+    "hi": [
+     0
+    ],
+    "ans": "__7"
+   },
+   {
+    "k": "col",
+    "op": "+",
+    "rows": [
+     "523",
+     "164"
+    ],
+    "heads": true,
+    "hi": [
+     1
+    ],
+    "ans": "_87"
+   },
+   {
+    "k": "col",
+    "op": "+",
+    "rows": [
+     "523",
+     "164"
+    ],
+    "heads": true,
+    "hi": [
+     2
+    ],
+    "ans": "687"
+   }
+  ]
+ },
+ "wedo-2": {
+  "goal": "We find: how many more children chose apple.",
+  "steps": [
+   "Count the row for apple: 7.",
+   "Count the row for banana: 3.",
+   "Find the difference: 7 − 3 = 4. That is 4 more."
+  ],
+  "why": "1 picture is 1 child. Match the 2 rows. The extra pictures are the difference.",
+  "say": [
+   "Count the 2 rows.",
+   "Find the difference.",
+   "That is 4 more."
+  ],
+  "answer": "That is 4 more.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   {
+    "k": "own"
+   },
+   [
+    {
+     "k": "own",
+     "h": 280
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "7 − 3 = [4]"
+     ]
+    }
+   ]
+  ]
+ },
+ "wedo-3": {
+  "goal": "We find: how many more sides the pentagon needs.",
+  "steps": [
+   "A pentagon has 5 sides.",
+   "Count the sides that are drawn: 3.",
+   "5 − 3 = 2. Draw 2 more sides and close the shape."
+  ],
+  "why": "A pentagon has 5 straight sides, and it is closed.",
+  "say": [
+   "A pentagon has 5 sides.",
+   "3 sides are drawn.",
+   "Draw 2 more sides."
+  ],
+  "answer": "Draw 2 more sides.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   {
+    "k": "own"
+   },
+   [
+    {
+     "k": "shape",
+     "shapes": [
+      {
+       "p": [
+        [
+         0,
+         2
+        ],
+        [
+         2,
+         4
+        ],
+        [
+         4,
+         2
+        ],
+        [
+         3,
+         0
+        ],
+        [
+         1,
+         0
+        ]
+       ],
+       "trace": [
+        3,
+        4
+       ]
+      }
+     ]
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "5 − 3 = [2]"
+     ]
+    }
+   ]
+  ]
+ },
+ "youdo-0": {
+  "goal": "We find: how many pets there are in all.",
+  "steps": [
+   "Count each row: 5, 3 and 7.",
+   "Put the first 2 rows together: 5 + 3 = 8.",
+   "Add the last row: 8 + 7 = 15. There are 15 pets."
+  ],
+  "why": "In all means every row. Count each row 1 time.",
+  "say": [
+   "Count every row.",
+   "In all, so add.",
+   "There are 15 pets."
+  ],
+  "answer": "There are 15 pets.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   [
+    {
+     "k": "own",
+     "h": 280
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "5 + 3 = 8"
+     ]
+    }
+   ],
+   [
+    {
+     "k": "own",
+     "h": 280
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "8 + 7 = [15]"
+     ]
+    }
+   ]
+  ]
+ },
+ "youdo-1": {
+  "goal": "We find: how many more sides the hexagon needs.",
+  "steps": [
+   "A hexagon has 6 sides.",
+   "Count the sides that are drawn: 3.",
+   "6 − 3 = 3. Draw 3 more sides and close the shape."
+  ],
+  "why": "A hexagon has 6 straight sides, and it is closed.",
+  "say": [
+   "A hexagon has 6 sides.",
+   "3 sides are drawn.",
+   "Draw 3 more sides."
+  ],
+  "answer": "Draw 3 more sides.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   {
+    "k": "own"
+   },
+   [
+    {
+     "k": "shape",
+     "shapes": [
+      {
+       "p": [
+        [
+         1,
+         4
+        ],
+        [
+         3,
+         4
+        ],
+        [
+         4,
+         2
+        ],
+        [
+         3,
+         0
+        ],
+        [
+         1,
+         0
+        ],
+        [
+         0,
+         2
+        ]
+       ],
+       "trace": [
+        3,
+        4,
+        5
+       ]
+      }
+     ]
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "6 − 3 = [3]"
+     ]
+    }
+   ]
+  ]
+ },
+ "youdo-2": {
+  "goal": "We find: the expanded form of 719.",
+  "steps": [
+   "7 is in the hundreds place: 700.",
+   "1 is in the tens place: 10. 9 is in the ones place: 9.",
+   "719 = 700 + 10 + 9."
+  ],
+  "why": "Expanded form shows what each digit is worth.",
+  "say": [
+   "7 hundreds is 700.",
+   "1 ten is 10.",
+   "700 + 10 + 9."
+  ],
+  "answer": "700 + 10 + 9.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   {
+    "k": "own"
+   },
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "719 = [700] + [10] + [9]"
+     ]
+    }
+   ]
+  ]
+ },
+ "youdo-3": {
+  "goal": "We find: how many km the truck drives.",
+  "steps": [
+   "The 2 groups go together, so add: 315 + 243.",
+   "5 + 3 = 8 ones.",
+   "1 + 4 = 5 tens.",
+   "3 + 2 = 5 hundreds. It drives 558 km."
+  ],
+  "why": "Every column makes 9 or less, so we do not exchange.",
+  "say": [
+   "Put together, so add.",
+   "Then the tens and the hundreds.",
+   "The total is 558 km."
+  ],
+  "answer": "The total is 558 km.",
+  "keep": [
+   {
+    "k": "bar",
+    "rows": [
+     {
+      "parts": [
+       [
+        315,
+        "315",
+        "o"
+       ],
+       [
+        243,
+        "243",
+        "b"
+       ]
+      ],
+      "top": "?"
+     }
+    ]
+   },
+   {
+    "k": "col",
+    "op": "+",
+    "rows": [
+     "315",
+     "243"
+    ],
+    "heads": true,
+    "hi": [
+     0
+    ],
+    "ans": "__8"
+   },
+   {
+    "k": "col",
+    "op": "+",
+    "rows": [
+     "315",
+     "243"
+    ],
+    "heads": true,
+    "hi": [
+     1
+    ],
+    "ans": "_58"
+   },
+   {
+    "k": "col",
+    "op": "+",
+    "rows": [
+     "315",
+     "243"
+    ],
+    "heads": true,
+    "hi": [
+     2
+    ],
+    "ans": "558"
+   }
+  ]
+ }
+}

@@ -1,0 +1,13 @@
+{
+ "slug": "g2-mixed-review-4",
+ "scripts": {
+  "6abd08aa49": "10 more: add 1 ten. / 10 tens make 1 hundred. | 10 more is [405].",
+  "5d25a61354": "Start with the ones. / Not enough? Exchange. | The answer is [326].",
+  "1791b4409d": "3 rows of 5. / Count in 5s. | There are [15] in all.",
+  "af488eeb86": "Start with 25. / Count on with each coin. | There are [51] dirhams.",
+  "8ccdc41e95": "5 rows of 4. / Count in 4s. | There are [20] in all.",
+  "f9dc53280c": "Start with 50. / Count on with each coin. | There are [75] dirhams.",
+  "528313d590": "100 less: take away 1 hundred. / The hundreds digit changes. | 100 less is [613].",
+  "dc5b5ed282": "Some go away, so subtract. / Not enough? Exchange. | The answer is [225] dates."
+ }
+}

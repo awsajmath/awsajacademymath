@@ -1,0 +1,95 @@
+{
+ "slug": "g2-mixed-review-18",
+ "slides": [
+  {
+   "n": 1,
+   "say": "Today we solve 8 new problems from 4 old lessons.",
+   "ask": "What do we do first with a new problem?",
+   "look_for": {
+    "right": "We read it and say what we need to find.",
+    "mistake": "Adds the numbers before reading."
+   }
+  },
+  {
+   "n": 2,
+   "say": "We need to find 330 − 50.",
+   "ask": "Which hundred do we cross?",
+   "look_for": {
+    "right": "280",
+    "mistake": "Writes 380: adds 5 tens."
+   }
+  },
+  {
+   "n": 3,
+   "say": "We need to find the money in riyals and dirhams.",
+   "ask": "How many dirhams make 1 riyal?",
+   "look_for": {
+    "right": "1 riyal and 75 dirhams",
+    "mistake": "Writes 175 riyals: the coins are dirhams."
+   }
+  },
+  {
+   "n": 4,
+   "say": "We need to find how many children chose dog.",
+   "ask": "How many marks are in 1 group?",
+   "look_for": {
+    "right": "9 children",
+    "mistake": "Counts the group of 5 as 4: writes 8."
+   }
+  },
+  {
+   "n": 5,
+   "say": "We need to find how many cubes make the shape.",
+   "ask": "How many cubes are in 1 row?",
+   "look_for": {
+    "right": "9 cubes",
+    "mistake": "Counts the squares on the top and the side too. Count each cube 1 time."
+   }
+  },
+  {
+   "n": 6,
+   "say": "We need to find the money in dirhams.",
+   "ask": "How many dirhams is 1 riyal?",
+   "look_for": {
+    "right": "305 dirhams",
+    "mistake": "Writes 35: 1 riyal is 100 dirhams, not 10."
+   }
+  },
+  {
+   "n": 7,
+   "say": "We need to find how many children there are in all.",
+   "ask": "How many marks are in 1 group?",
+   "look_for": {
+    "right": "15 children",
+    "mistake": "Adds only 2 rows: 12."
+   }
+  },
+  {
+   "n": 8,
+   "say": "We need to find how many cubes make the shape.",
+   "ask": "How many cubes are in each row?",
+   "look_for": {
+    "right": "7 cubes",
+    "mistake": "Counts the squares on the top and the side too. Count each cube 1 time."
+   }
+  },
+  {
+   "n": 9,
+   "say": "We need to find 515 − 40.",
+   "ask": "Which hundred do we cross?",
+   "look_for": {
+    "right": "475",
+    "mistake": "Writes 511: takes 4 from the ones."
+   }
+  },
+  {
+   "n": 10,
+   "say": "Check your work and fix 1 problem with a colored pen.",
+   "ask": "Which problem was hard for you?",
+   "look_for": {
+    "right": "5: 305 dirhams · 6: 15 children · 7: 7 cubes · 8: 475",
+    "mistake": "Misses 2 problems from the same old lesson: teach that lesson again."
+   }
+  }
+ ]
+}
