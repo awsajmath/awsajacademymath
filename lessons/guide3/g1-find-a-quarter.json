@@ -201,20 +201,20 @@
   },
   {
    "n": 23,
-   "say": "Check that the 4 groups make the whole.",
-   "ask": "What is 5 + 5 + 5 + 5?",
-   "look_for": {
-    "right": "Mona. 5 + 5 + 5 + 5 = 20, so a fourth of 20 is 5.",
-    "mistake": "Picks Ali because 4 sounds like fourth."
-   }
-  },
-  {
-   "n": 24,
    "say": "A fourth of the number is 3.",
    "ask": "What is 3 + 3 + 3 + 3?",
    "look_for": {
     "right": "12",
     "mistake": "Writes 6, doubling only once."
+   }
+  },
+  {
+   "n": 24,
+   "say": "Check that the 4 groups make the whole.",
+   "ask": "What is 5 + 5 + 5 + 5?",
+   "look_for": {
+    "right": "Mona. 5 + 5 + 5 + 5 = 20, so a fourth of 20 is 5.",
+    "mistake": "Picks Ali because 4 sounds like fourth."
    }
   },
   {

@@ -183,20 +183,20 @@
   },
   {
    "n": 21,
-   "say": "Count the parts first, then check Fatima's 100 mL.",
-   "ask": "Is Fatima right?",
-   "look_for": {
-    "right": "200 · False: each interval is 200 mL, so the volume is 800 mL",
-    "mistake": "Circles True: counts each mark as 100 mL without sharing 1,000."
-   }
-  },
-  {
-   "n": 22,
    "say": "Share 1,000 mL into 5 equal parts.",
    "ask": "What is each interval worth?",
    "look_for": {
     "right": "200 mL",
     "mistake": "Writes 5: gives the number of parts, not the mL in each."
+   }
+  },
+  {
+   "n": 22,
+   "say": "Count the parts first, then check Fatima's 100 mL.",
+   "ask": "Is Fatima right?",
+   "look_for": {
+    "right": "200 · False: each interval is 200 mL, so the volume is 800 mL",
+    "mistake": "Circles True: counts each mark as 100 mL without sharing 1,000."
    }
   },
   {
@@ -219,20 +219,20 @@
   },
   {
    "n": 25,
-   "say": "The first mark after 100 is 120 mL.",
-   "ask": "What is the first mark after 100 mL?",
-   "look_for": {
-    "right": "120, 140, 160 and 180 mL.",
-    "mistake": "Counts in 10s and writes 110."
-   }
-  },
-  {
-   "n": 26,
    "say": "The liquid is halfway between 60 and 80.",
    "ask": "What is the volume?",
    "look_for": {
     "right": "70 mL (halfway between 60 and 80)",
     "mistake": "Writes 60: reads the mark below, not halfway to 80."
+   }
+  },
+  {
+   "n": 26,
+   "say": "The first mark after 100 is 120 mL.",
+   "ask": "What is the first mark after 100 mL?",
+   "look_for": {
+    "right": "120, 140, 160 and 180 mL.",
+    "mistake": "Counts in 10s and writes 110."
    }
   }
  ]

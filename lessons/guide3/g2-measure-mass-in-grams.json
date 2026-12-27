@@ -192,6 +192,15 @@
   },
   {
    "n": 22,
+   "say": "Find the number halfway between the two masses.",
+   "ask": "What is the mass?",
+   "look_for": {
+    "right": "650 g",
+    "mistake": "Writes 700: picks the next hundred, not halfway."
+   }
+  },
+  {
+   "n": 23,
    "say": "Some is eaten, so we take away a part.",
    "ask": "How many grams of dates are left?",
    "look_for": {
@@ -200,7 +209,7 @@
    }
   },
   {
-   "n": 23,
+   "n": 24,
    "say": "Look at where the arrow points.",
    "ask": "Is Talal right?",
    "look_for": {
@@ -209,21 +218,12 @@
    }
   },
   {
-   "n": 24,
+   "n": 25,
    "say": "Add 2 bags. Then check the total.",
    "ask": "Is your total more than 200 and less than 350?",
    "look_for": {
     "right": "90 g + 140 g = 230 g · 90 g + 160 g = 250 g · 140 g + 160 g = 300 g. 90 g + 250 g = 340 g also works.",
     "mistake": "Uses 140 g and 250 g. That is 390 g, too much."
-   }
-  },
-  {
-   "n": 25,
-   "say": "Find the number halfway between the two masses.",
-   "ask": "What is the mass?",
-   "look_for": {
-    "right": "650 g",
-    "mistake": "Writes 700: picks the next hundred, not halfway."
    }
   }
  ]

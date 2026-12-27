@@ -192,6 +192,15 @@
   },
   {
    "n": 22,
+   "say": "Count the gates in 5s, then the extra marks.",
+   "ask": "How many gates are there?",
+   "look_for": {
+    "right": "11",
+    "mistake": "Writes 3: counts each gate as 1."
+   }
+  },
+  {
+   "n": 23,
    "say": "Put together: add every row.",
    "ask": "What is 6 + 8 + 4?",
    "look_for": {
@@ -200,7 +209,7 @@
    }
   },
   {
-   "n": 23,
+   "n": 24,
    "say": "Take away to find how many more.",
    "ask": "What is 6 − 4?",
    "look_for": {
@@ -209,21 +218,12 @@
    }
   },
   {
-   "n": 24,
+   "n": 25,
    "say": "Count the marks in the gate, then the extra mark.",
    "ask": "What is 5 + 1?",
    "look_for": {
     "right": "No. The gate is 5. 5 + 1 = 6.",
     "mistake": "Agrees with Saad that it is 5."
-   }
-  },
-  {
-   "n": 25,
-   "say": "Count the gates in 5s, then the extra marks.",
-   "ask": "How many gates are there?",
-   "look_for": {
-    "right": "11",
-    "mistake": "Writes 3: counts each gate as 1."
    }
   },
   {

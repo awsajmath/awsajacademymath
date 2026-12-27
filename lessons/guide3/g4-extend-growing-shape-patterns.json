@@ -210,20 +210,20 @@
   },
   {
    "n": 24,
-   "say": "Draw the old shape. Then add 3 squares.",
-   "ask": "Where will your 3 new squares go?",
-   "look_for": {
-    "right": "Step 1: 4 Step 2: 7 Step 3: 10. Check: the new squares go in the same places each time.",
-    "mistake": "Adds 3, then 4, then 5."
-   }
-  },
-  {
-   "n": 25,
    "say": "Fill the table step by step.",
    "ask": "How many squares are in step 5?",
    "look_for": {
     "right": "11 (3, 5, 7, 9, 11)",
     "mistake": "Writes 13: adds 2 five times to 3."
+   }
+  },
+  {
+   "n": 25,
+   "say": "Draw the old shape. Then add 3 squares.",
+   "ask": "Where will your 3 new squares go?",
+   "look_for": {
+    "right": "Step 1: 4 Step 2: 7 Step 3: 10. Check: the new squares go in the same places each time.",
+    "mistake": "Adds 3, then 4, then 5."
    }
   }
  ]

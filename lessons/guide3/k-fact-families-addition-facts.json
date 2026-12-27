@@ -183,20 +183,20 @@
   },
   {
    "n": 21,
-   "say": "Find 2 parts and their whole.",
-   "ask": "Which 2 cards make another card?",
-   "look_for": {
-    "right": "5 = 2 + 3 · 8 = 3 + 5. The parts can change places: 5 = 3 + 2.",
-    "mistake": "Puts a part first: 2 = 5 + 3."
-   }
-  },
-  {
-   "n": 22,
    "say": "Let's check 3 = 5 + 2.",
    "ask": "Is 3 = 5 + 2 right?",
    "look_for": {
     "right": "No. 5 is the whole. 5 = 3 + 2",
     "mistake": "Says Yes because the numbers are the same."
+   }
+  },
+  {
+   "n": 22,
+   "say": "Find 2 parts and their whole.",
+   "ask": "Which 2 cards make another card?",
+   "look_for": {
+    "right": "5 = 2 + 3 · 8 = 3 + 5. The parts can change places: 5 = 3 + 2.",
+    "mistake": "Puts a part first: 2 = 5 + 3."
    }
   }
  ]

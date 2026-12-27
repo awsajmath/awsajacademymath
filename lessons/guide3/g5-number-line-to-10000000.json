@@ -201,60 +201,6 @@
   },
   {
    "n": 23,
-   "say": "The difference is 1,000,000 in 10 intervals.",
-   "ask": "What are the 2 marks?",
-   "look_for": {
-    "right": "2,200,000 and 2,600,000",
-    "mistake": "Writes 2,020,000 and 2,060,000: thinks each interval is 10,000."
-   }
-  },
-  {
-   "n": 24,
-   "say": "There are 4 intervals.",
-   "ask": "Where does the arrow point?",
-   "look_for": {
-    "right": "2,500,000; 7,500,000",
-    "mistake": "Writes 6,000,000: uses 2,000,000 for each interval, not 2,500,000."
-   }
-  },
-  {
-   "n": 25,
-   "say": "Find 4,000,000 and 5,000,000 on the line first.",
-   "ask": "Where do you draw the arrow?",
-   "look_for": {
-    "right": "Halfway between 4,000,000 and 5,000,000",
-    "mistake": "Draws it at 4,000,000: leaves out the 500,000."
-   }
-  },
-  {
-   "n": 26,
-   "say": "Each interval is worth 100,000.",
-   "ask": "Which estimate is best?",
-   "look_for": {
-    "right": "c) 6,800,000",
-    "mistake": "Chooses b): guesses the middle without counting the intervals."
-   }
-  },
-  {
-   "n": 27,
-   "say": "The midpoint is the same distance from both ends.",
-   "ask": "How far is your start from 5,000,000?",
-   "look_for": {
-    "right": "Start 4,000,000, end 6,000,000 · start 2,000,000, end 8,000,000 · start 3,500,000, end 6,500,000. The start and the end add to 10,000,000.",
-    "mistake": "Moves only 1 end of the line."
-   }
-  },
-  {
-   "n": 28,
-   "say": "The end is the same distance past 6,000,000.",
-   "ask": "What is the end?",
-   "look_for": {
-    "right": "8,000,000",
-    "mistake": "Writing 10,000,000 by adding the 2 numbers."
-   }
-  },
-  {
-   "n": 29,
    "say": "Find the difference, then halve it.",
    "ask": "What is the midpoint?",
    "look_for": {
@@ -263,7 +209,43 @@
    }
   },
   {
-   "n": 30,
+   "n": 24,
+   "say": "The difference is 1,000,000 in 10 intervals.",
+   "ask": "What are the 2 marks?",
+   "look_for": {
+    "right": "2,200,000 and 2,600,000",
+    "mistake": "Writes 2,020,000 and 2,060,000: thinks each interval is 10,000."
+   }
+  },
+  {
+   "n": 25,
+   "say": "There are 4 intervals.",
+   "ask": "Where does the arrow point?",
+   "look_for": {
+    "right": "2,500,000; 7,500,000",
+    "mistake": "Writes 6,000,000: uses 2,000,000 for each interval, not 2,500,000."
+   }
+  },
+  {
+   "n": 26,
+   "say": "Find 4,000,000 and 5,000,000 on the line first.",
+   "ask": "Where do you draw the arrow?",
+   "look_for": {
+    "right": "Halfway between 4,000,000 and 5,000,000",
+    "mistake": "Draws it at 4,000,000: leaves out the 500,000."
+   }
+  },
+  {
+   "n": 27,
+   "say": "Each interval is worth 100,000.",
+   "ask": "Which estimate is best?",
+   "look_for": {
+    "right": "c) 6,800,000",
+    "mistake": "Chooses b): guesses the middle without counting the intervals."
+   }
+  },
+  {
+   "n": 28,
    "say": "6,000,000 ÷ 4 = 1,500,000.",
    "ask": "Is the arrow at 4,000,000?",
    "look_for": {
@@ -272,12 +254,30 @@
    }
   },
   {
-   "n": 31,
+   "n": 29,
    "say": "Let's find halfway between 5,000,000 and 6,000,000.",
    "ask": "Is Noor right?",
    "look_for": {
     "right": "False. 5,500,000",
     "mistake": "Says true: thinks halfway adds 50,000, not 500,000."
+   }
+  },
+  {
+   "n": 30,
+   "say": "The midpoint is the same distance from both ends.",
+   "ask": "How far is your start from 5,000,000?",
+   "look_for": {
+    "right": "Start 4,000,000, end 6,000,000 · start 2,000,000, end 8,000,000 · start 3,500,000, end 6,500,000. The start and the end add to 10,000,000.",
+    "mistake": "Moves only 1 end of the line."
+   }
+  },
+  {
+   "n": 31,
+   "say": "The end is the same distance past 6,000,000.",
+   "ask": "What is the end?",
+   "look_for": {
+    "right": "8,000,000",
+    "mistake": "Writing 10,000,000 by adding the 2 numbers."
    }
   }
  ]

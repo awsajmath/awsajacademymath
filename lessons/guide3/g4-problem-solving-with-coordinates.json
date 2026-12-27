@@ -210,20 +210,20 @@
   },
   {
    "n": 24,
-   "say": "Go across. The y-coordinate stays the same.",
-   "ask": "What stays the same when you go straight across?",
-   "look_for": {
-    "right": "(6, 1) and (6, 5) · (9, 1) and (9, 5). Both x-coordinates are the same. The y-coordinates stay 1 and 5.",
-    "mistake": "Uses 2 different x-coordinates. The side is not vertical."
-   }
-  },
-  {
-   "n": 25,
    "say": "Start at (2, 2) and add 4 each way.",
    "ask": "What is the top right vertex?",
    "look_for": {
     "right": "(6, 6)",
     "mistake": "Writes (4, 4): does not start at (2, 2)."
+   }
+  },
+  {
+   "n": 25,
+   "say": "Go across. The y-coordinate stays the same.",
+   "ask": "What stays the same when you go straight across?",
+   "look_for": {
+    "right": "(6, 1) and (6, 5) · (9, 1) and (9, 5). Both x-coordinates are the same. The y-coordinates stay 1 and 5.",
+    "mistake": "Uses 2 different x-coordinates. The side is not vertical."
    }
   }
  ]

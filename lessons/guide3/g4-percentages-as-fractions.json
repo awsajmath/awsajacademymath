@@ -165,15 +165,6 @@
   },
   {
    "n": 19,
-   "say": "Change each one to a percent first.",
-   "ask": "What is the order from smallest?",
-   "look_for": {
-    "right": "58%, 6/10 (60%), 64/100 (64%), 67%.",
-    "mistake": "Puts 6/10 first: thinks 6 is the smallest."
-   }
-  },
-  {
-   "n": 20,
    "say": "Count in tens down the columns.",
    "ask": "What is the shaded part as a fraction and a percent?",
    "look_for": {
@@ -182,12 +173,21 @@
    }
   },
   {
-   "n": 21,
+   "n": 20,
    "say": "Make the denominator 100 first.",
    "ask": "What is 9/10 as a percent?",
    "look_for": {
     "right": "9/10 = 90/100 = 90%",
     "mistake": "Writes 9%: writes % after the top number."
+   }
+  },
+  {
+   "n": 21,
+   "say": "Change each one to a percent first.",
+   "ask": "What is the order from smallest?",
+   "look_for": {
+    "right": "58%, 6/10 (60%), 64/100 (64%), 67%.",
+    "mistake": "Puts 6/10 first: thinks 6 is the smallest."
    }
   },
   {

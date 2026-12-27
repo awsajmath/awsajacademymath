@@ -210,24 +210,6 @@
   },
   {
    "n": 24,
-   "say": "Find 3 cards that make an add fact.",
-   "ask": "Which 2 cards add to another card?",
-   "look_for": {
-    "right": "12 + 3 = 15 · 15 + 2 = 17. 13 + 2 and 12 + 5 also work.",
-    "mistake": "Puts the greatest card first."
-   }
-  },
-  {
-   "n": 25,
-   "say": "Let's use 10.",
-   "ask": "What goes in the box?",
-   "look_for": {
-    "right": "9",
-    "mistake": "Writes 19: writes the total, not the missing part."
-   }
-  },
-  {
-   "n": 26,
    "say": "Let's find a missing part.",
    "ask": "What is the missing number?",
    "look_for": {
@@ -236,12 +218,30 @@
    }
   },
   {
-   "n": 27,
+   "n": 25,
    "say": "Let's circle all the additions that make 18.",
    "ask": "Which additions make 18?",
    "look_for": {
     "right": "11 + 7, 10 + 8 and 14 + 4",
     "mistake": "Circles 11 + 8, but 11 + 8 = 19."
+   }
+  },
+  {
+   "n": 26,
+   "say": "Find 3 cards that make an add fact.",
+   "ask": "Which 2 cards add to another card?",
+   "look_for": {
+    "right": "12 + 3 = 15 · 15 + 2 = 17. 13 + 2 and 12 + 5 also work.",
+    "mistake": "Puts the greatest card first."
+   }
+  },
+  {
+   "n": 27,
+   "say": "Let's use 10.",
+   "ask": "What goes in the box?",
+   "look_for": {
+    "right": "9",
+    "mistake": "Writes 19: writes the total, not the missing part."
    }
   }
  ]

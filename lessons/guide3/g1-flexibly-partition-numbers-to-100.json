@@ -183,6 +183,24 @@
   },
   {
    "n": 21,
+   "say": "85 has 8 tens, and we use 7 tens.",
+   "ask": "Where is the 8th ten?",
+   "look_for": {
+    "right": "15",
+    "mistake": "Writes 5, forgetting the other ten."
+   }
+  },
+  {
+   "n": 22,
+   "say": "Count every cube.",
+   "ask": "How many ones are there?",
+   "look_for": {
+    "right": "14",
+    "mistake": "Writes 4, counting only the loose ones."
+   }
+  },
+  {
+   "n": 23,
    "say": "1 ten less means 10 more ones.",
    "ask": "What goes with 30 to make 45?",
    "look_for": {
@@ -191,7 +209,7 @@
    }
   },
   {
-   "n": 22,
+   "n": 24,
    "say": "Count it all back to 63.",
    "ask": "What goes with 40 to make 63?",
    "look_for": {
@@ -200,7 +218,7 @@
    }
   },
   {
-   "n": 23,
+   "n": 25,
    "say": "Check every card.",
    "ask": "What is 50 + 20?",
    "look_for": {
@@ -209,30 +227,12 @@
    }
   },
   {
-   "n": 24,
+   "n": 26,
    "say": "Count it, do not just write the digits.",
    "ask": "What is 20 + 15?",
    "look_for": {
     "right": "b) 35",
     "mistake": "Circles 215, writing the digits side by side."
-   }
-  },
-  {
-   "n": 25,
-   "say": "Pick a tens card. Find the rest of 75.",
-   "ask": "60 and what make 75?",
-   "look_for": {
-    "right": "75 = 60 + 15 · 75 = 40 + 35 · 75 = 20 + 55. Card 25 does not fit. You need 50.",
-    "mistake": "Uses 60 and 25. That makes 85."
-   }
-  },
-  {
-   "n": 26,
-   "say": "Count it all.",
-   "ask": "What is 20 + 13?",
-   "look_for": {
-    "right": "False. It is 33.",
-    "mistake": "Says True: writes the 2 and the 13 side by side to get 213."
    }
   },
   {
@@ -246,20 +246,20 @@
   },
   {
    "n": 28,
-   "say": "85 has 8 tens, and we use 7 tens.",
-   "ask": "Where is the 8th ten?",
+   "say": "Pick a tens card. Find the rest of 75.",
+   "ask": "60 and what make 75?",
    "look_for": {
-    "right": "15",
-    "mistake": "Writes 5, forgetting the other ten."
+    "right": "75 = 60 + 15 · 75 = 40 + 35 · 75 = 20 + 55. Card 25 does not fit. You need 50.",
+    "mistake": "Uses 60 and 25. That makes 85."
    }
   },
   {
    "n": 29,
-   "say": "Count every cube.",
-   "ask": "How many ones are there?",
+   "say": "Count it all.",
+   "ask": "What is 20 + 13?",
    "look_for": {
-    "right": "14",
-    "mistake": "Writes 4, counting only the loose ones."
+    "right": "False. It is 33.",
+    "mistake": "Says True: writes the 2 and the 13 side by side to get 213."
    }
   }
  ]

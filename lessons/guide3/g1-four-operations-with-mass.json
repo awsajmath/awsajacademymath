@@ -174,15 +174,6 @@
   },
   {
    "n": 20,
-   "say": "The cube is 35 g. We cut it into 5 equal parts.",
-   "ask": "How many groups of 5 make 35?",
-   "look_for": {
-    "right": "7 g",
-    "mistake": "Writes 30 g: takes away 5 instead of sharing."
-   }
-  },
-  {
-   "n": 21,
    "say": "How much heavier means subtract.",
    "ask": "What is 50 − 20?",
    "look_for": {
@@ -191,12 +182,21 @@
    }
   },
   {
-   "n": 22,
+   "n": 21,
    "say": "Count in 2s.",
    "ask": "What is 2 + 2 + 2 + 2 + 2?",
    "look_for": {
     "right": "10 kg",
     "mistake": "Writes 7 kg, adding 5 and 2."
+   }
+  },
+  {
+   "n": 22,
+   "say": "The cube is 35 g. We cut it into 5 equal parts.",
+   "ask": "How many groups of 5 make 35?",
+   "look_for": {
+    "right": "7 g",
+    "mistake": "Writes 30 g: takes away 5 instead of sharing."
    }
   },
   {
@@ -219,20 +219,20 @@
   },
   {
    "n": 25,
-   "say": "Count in 5s to find the total mass.",
-   "ask": "Is 2 bags enough? Count in 5s.",
-   "look_for": {
-    "right": "3 bags = 15 kg · 4 bags = 20 kg. Any number of bags from 3 up works.",
-    "mistake": "Writes 2 bags. 10 kg is less than 12 kg."
-   }
-  },
-  {
-   "n": 26,
    "say": "Start with the ones.",
    "ask": "What is 6 − 4?",
    "look_for": {
     "right": "32 g",
     "mistake": "Writes 60 g, adding."
+   }
+  },
+  {
+   "n": 26,
+   "say": "Count in 5s to find the total mass.",
+   "ask": "Is 2 bags enough? Count in 5s.",
+   "look_for": {
+    "right": "3 bags = 15 kg · 4 bags = 20 kg. Any number of bags from 3 up works.",
+    "mistake": "Writes 2 bags. 10 kg is less than 12 kg."
    }
   },
   {

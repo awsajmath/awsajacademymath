@@ -210,15 +210,6 @@
   },
   {
    "n": 24,
-   "say": "Convert both numbers, then find one between them.",
-   "ask": "How many sevenths are in 3 5/7?",
-   "look_for": {
-    "right": "26/7 and 37/7, so any of 27/7 to 36/7, like 30/7",
-    "mistake": "Writes 26/7 or 37/7: picks an end, not a number between."
-   }
-  },
-  {
-   "n": 25,
    "say": "Talal says 3 1/4 = 5/4.",
    "ask": "How many fourths are in 3 wholes?",
    "look_for": {
@@ -227,7 +218,7 @@
    }
   },
   {
-   "n": 26,
+   "n": 25,
    "say": "Convert all 3 mixed numbers.",
    "ask": "How many fifths are in 2 4/5?",
    "look_for": {
@@ -236,12 +227,21 @@
    }
   },
   {
-   "n": 27,
+   "n": 26,
    "say": "Hamad says 5/4 and Yousef says 8/4.",
    "ask": "Where are the extra 3 fourths?",
    "look_for": {
     "right": "Neither. 11/4.",
     "mistake": "Picks Yousef: 8 fourths is only the 2 wholes."
+   }
+  },
+  {
+   "n": 27,
+   "say": "Convert both numbers, then find one between them.",
+   "ask": "How many sevenths are in 3 5/7?",
+   "look_for": {
+    "right": "26/7 and 37/7, so any of 27/7 to 36/7, like 30/7",
+    "mistake": "Writes 26/7 or 37/7: picks an end, not a number between."
    }
   }
  ]

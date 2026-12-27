@@ -201,20 +201,20 @@
   },
   {
    "n": 23,
-   "say": "Share 1 to each group. Are any left?",
-   "ask": "Is each group the same?",
-   "look_for": {
-    "right": "9 ÷ 3 = 3 · 12 ÷ 3 = 4 · 15 ÷ 3 = 5. 10 and 14 do not work. Some are left.",
-    "mistake": "Uses 10. The groups have 3, 3 and 4."
-   }
-  },
-  {
-   "n": 24,
    "say": "Write the total first.",
    "ask": "What is the total?",
    "look_for": {
     "right": "30 ÷ 5 = 6",
     "mistake": "Writes 5 ÷ 30: puts the vases first, not the flowers."
+   }
+  },
+  {
+   "n": 24,
+   "say": "Share 1 to each group. Are any left?",
+   "ask": "Is each group the same?",
+   "look_for": {
+    "right": "9 ÷ 3 = 3 · 12 ÷ 3 = 4 · 15 ÷ 3 = 5. 10 and 14 do not work. Some are left.",
+    "mistake": "Uses 10. The groups have 3, 3 and 4."
    }
   }
  ]

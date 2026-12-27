@@ -192,15 +192,6 @@
   },
   {
    "n": 22,
-   "say": "Look at the minute hand first, then the hour hand.",
-   "ask": "What time does the clock show?",
-   "look_for": {
-    "right": "half past 10",
-    "mistake": "Circles 10 o'clock: looks only at the hour hand."
-   }
-  },
-  {
-   "n": 23,
    "say": "Look at where the hour hand points.",
    "ask": "What time does the clock show?",
    "look_for": {
@@ -209,7 +200,25 @@
    }
   },
   {
+   "n": 23,
+   "say": "Think about which numbers are 1 before and 1 after V.",
+   "ask": "What is 4 in Roman numerals?",
+   "look_for": {
+    "right": "IV · VI",
+    "mistake": "Writes IIII for 4: adds 4 Is, not 1 before V."
+   }
+  },
+  {
    "n": 24,
+   "say": "Look at the minute hand first, then the hour hand.",
+   "ask": "What time does the clock show?",
+   "look_for": {
+    "right": "half past 10",
+    "mistake": "Circles 10 o'clock: looks only at the hour hand."
+   }
+  },
+  {
+   "n": 25,
    "say": "Count along the number line, then write each numeral.",
    "ask": "What are the missing Roman numerals?",
    "look_for": {
@@ -218,7 +227,7 @@
    }
   },
   {
-   "n": 25,
+   "n": 26,
    "say": "Look at the minute hand first, then the hour hand.",
    "ask": "What time does the clock show?",
    "look_for": {
@@ -227,21 +236,12 @@
    }
   },
   {
-   "n": 26,
+   "n": 27,
    "say": "Count the letters: I, V and X.",
    "ask": "How many letters are in VI? Add 1 more I.",
    "look_for": {
     "right": "3 = III · 7 = VII · 12 = XII. VIII has 4 letters. These are the only 3.",
     "mistake": "Writes VIII. It has 4 letters."
-   }
-  },
-  {
-   "n": 27,
-   "say": "Think about which numbers are 1 before and 1 after V.",
-   "ask": "What is 4 in Roman numerals?",
-   "look_for": {
-    "right": "IV · VI",
-    "mistake": "Writes IIII for 4: adds 4 Is, not 1 before V."
    }
   }
  ]

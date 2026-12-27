@@ -192,33 +192,6 @@
   },
   {
    "n": 22,
-   "say": "Count back 5 from 486: 485, 484, 483, 482, 481.",
-   "ask": "Where do you end?",
-   "look_for": {
-    "right": "481",
-    "mistake": "Ending on 482 by counting 486."
-   }
-  },
-  {
-   "n": 23,
-   "say": "Check each one: only the ones digit should change.",
-   "ask": "Which number sentences are true?",
-   "look_for": {
-    "right": "a) and c)",
-    "mistake": "Circles d) too: thinks 532 − 2 = 53 because 2 − 2 is nothing."
-   }
-  },
-  {
-   "n": 24,
-   "say": "A number that ends in 0 plus 5 ends in 5.",
-   "ask": "Was Omar's number odd or even?",
-   "look_for": {
-    "right": "even · it ends in 0, because 0 + 5 = 5",
-    "mistake": "Saying odd because 5 is odd."
-   }
-  },
-  {
-   "n": 25,
    "say": "Take 1 one away from 461.",
    "ask": "What is 461 − 1?",
    "look_for": {
@@ -227,12 +200,39 @@
    }
   },
   {
-   "n": 26,
+   "n": 23,
+   "say": "Count back 5 from 486: 485, 484, 483, 482, 481.",
+   "ask": "Where do you end?",
+   "look_for": {
+    "right": "481",
+    "mistake": "Ending on 482 by counting 486."
+   }
+  },
+  {
+   "n": 24,
+   "say": "Check each one: only the ones digit should change.",
+   "ask": "Which number sentences are true?",
+   "look_for": {
+    "right": "a) and c)",
+    "mistake": "Circles d) too: thinks 532 − 2 = 53 because 2 − 2 is nothing."
+   }
+  },
+  {
+   "n": 25,
    "say": "Look at the ones digit to see what changed.",
    "ask": "What is the missing number in 759 − ___ = 753?",
    "look_for": {
     "right": "6 · 7",
     "mistake": "Writes 753 in the box: copies the answer, not the change."
+   }
+  },
+  {
+   "n": 26,
+   "say": "A number that ends in 0 plus 5 ends in 5.",
+   "ask": "Was Omar's number odd or even?",
+   "look_for": {
+    "right": "even · it ends in 0, because 0 + 5 = 5",
+    "mistake": "Saying odd because 5 is odd."
    }
   },
   {

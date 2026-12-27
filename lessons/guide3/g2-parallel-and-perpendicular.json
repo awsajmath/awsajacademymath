@@ -210,20 +210,20 @@
   },
   {
    "n": 24,
-   "say": "Draw 2 parallel lines first. Then join the ends.",
-   "ask": "Which 2 sides never meet?",
-   "look_for": {
-    "right": "Both shapes have parallel sides. Squares, rectangles and other shapes with parallel sides are right.",
-    "mistake": "Draws a triangle. It has no parallel sides."
-   }
-  },
-  {
-   "n": 25,
    "say": "Parallel lines never meet; perpendicular lines meet at a right angle.",
    "ask": "What makes 2 lines perpendicular?",
    "look_for": {
     "right": "Parallel: same distance apart, never meet. Perpendicular: meet at a right angle.",
     "mistake": "Drawing lines that meet at a slant."
+   }
+  },
+  {
+   "n": 25,
+   "say": "Draw 2 parallel lines first. Then join the ends.",
+   "ask": "Which 2 sides never meet?",
+   "look_for": {
+    "right": "Both shapes have parallel sides. Squares, rectangles and other shapes with parallel sides are right.",
+    "mistake": "Draws a triangle. It has no parallel sides."
    }
   }
  ]

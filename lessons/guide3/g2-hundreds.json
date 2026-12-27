@@ -201,42 +201,6 @@
   },
   {
    "n": 23,
-   "say": "Now we count back in 100s.",
-   "ask": "What number goes between 900 and 700?",
-   "look_for": {
-    "right": "800, 600",
-    "mistake": "Writes 1,000 after 900: counts on, not back."
-   }
-  },
-  {
-   "n": 24,
-   "say": "Make one group of 10 tens and see what is left.",
-   "ask": "How many tens are left?",
-   "look_for": {
-    "right": "1 hundred (1 group of 100) · 5 tens left",
-    "mistake": "Writes 15 tens left: forgets 10 tens made the hundred."
-   }
-  },
-  {
-   "n": 25,
-   "say": "Mona says 100, 200, 300 and so on.",
-   "ask": "Which numbers does Mona say?",
-   "look_for": {
-    "right": "500, 900, 1,000",
-    "mistake": "Circles 50: counts in 50s, not in 100s."
-   }
-  },
-  {
-   "n": 26,
-   "say": "10 tens make 1 group of 100.",
-   "ask": "How many tens make 2 groups of 100?",
-   "look_for": {
-    "right": "23 tens = 2 groups of 100 and 3 tens left · 25 tens = 2 groups of 100 and 5 tens left · 28 tens = 2 groups of 100 and 8 tens left. Any number from 21 to 29 tens.",
-    "mistake": "Writes 30 tens. That makes 3 groups of 100."
-   }
-  },
-  {
-   "n": 27,
    "say": "Ten hundreds is a new number.",
    "ask": "What is 10 hundreds?",
    "look_for": {
@@ -245,16 +209,7 @@
    }
   },
   {
-   "n": 28,
-   "say": "Noor has 3 hundreds, and she gets 5 more hundreds.",
-   "ask": "How many counters does Noor have now?",
-   "look_for": {
-    "right": "800 counters (3 hundreds + 5 hundreds = 8 hundreds)",
-    "mistake": "Writing 8, not 800."
-   }
-  },
-  {
-   "n": 29,
+   "n": 24,
    "say": "Each box has 100 crayons, so we count the boxes in 100s.",
    "ask": "How many crayons are in 9 boxes?",
    "look_for": {
@@ -263,12 +218,57 @@
    }
   },
   {
-   "n": 30,
+   "n": 25,
    "say": "After 9 hundred comes 10 hundred.",
    "ask": "What is 10 hundred?",
    "look_for": {
     "right": "1,000",
     "mistake": "Writing 10 hundred as 10,000 or 100."
+   }
+  },
+  {
+   "n": 26,
+   "say": "Now we count back in 100s.",
+   "ask": "What number goes between 900 and 700?",
+   "look_for": {
+    "right": "800, 600",
+    "mistake": "Writes 1,000 after 900: counts on, not back."
+   }
+  },
+  {
+   "n": 27,
+   "say": "Make one group of 10 tens and see what is left.",
+   "ask": "How many tens are left?",
+   "look_for": {
+    "right": "1 hundred (1 group of 100) · 5 tens left",
+    "mistake": "Writes 15 tens left: forgets 10 tens made the hundred."
+   }
+  },
+  {
+   "n": 28,
+   "say": "Mona says 100, 200, 300 and so on.",
+   "ask": "Which numbers does Mona say?",
+   "look_for": {
+    "right": "500, 900, 1,000",
+    "mistake": "Circles 50: counts in 50s, not in 100s."
+   }
+  },
+  {
+   "n": 29,
+   "say": "Noor has 3 hundreds, and she gets 5 more hundreds.",
+   "ask": "How many counters does Noor have now?",
+   "look_for": {
+    "right": "800 counters (3 hundreds + 5 hundreds = 8 hundreds)",
+    "mistake": "Writing 8, not 800."
+   }
+  },
+  {
+   "n": 30,
+   "say": "10 tens make 1 group of 100.",
+   "ask": "How many tens make 2 groups of 100?",
+   "look_for": {
+    "right": "23 tens = 2 groups of 100 and 3 tens left · 25 tens = 2 groups of 100 and 5 tens left · 28 tens = 2 groups of 100 and 8 tens left. Any number from 21 to 29 tens.",
+    "mistake": "Writes 30 tens. That makes 3 groups of 100."
    }
   }
  ]

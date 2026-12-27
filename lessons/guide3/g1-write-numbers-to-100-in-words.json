@@ -201,15 +201,24 @@
   },
   {
    "n": 23,
-   "say": "Think about what comes after 49.",
-   "ask": "Is Hamad right?",
+   "say": "Read the word, then write the digits.",
+   "ask": "What is ninety-one as a numeral?",
    "look_for": {
-    "right": "False. fifty",
-    "mistake": "Says True, thinking 9 ones and 1 more is ten ones."
+    "right": "91",
+    "mistake": "Writes 901, writing ninety as 90 then 1."
    }
   },
   {
    "n": 24,
+   "say": "Write forty. Then write the ones word.",
+   "ask": "How do we spell the tens word?",
+   "look_for": {
+    "right": "43 = forty-three · 46 = forty-six. Check: forty has no u.",
+    "mistake": "Writes fourty with a u."
+   }
+  },
+  {
+   "n": 25,
    "say": "Read the word, then write the digits.",
    "ask": "What is sixty-four as a numeral?",
    "look_for": {
@@ -218,7 +227,16 @@
    }
   },
   {
-   "n": 25,
+   "n": 26,
+   "say": "Think about what comes after 49.",
+   "ask": "Is Hamad right?",
+   "look_for": {
+    "right": "False. fifty",
+    "mistake": "Says True, thinking 9 ones and 1 more is ten ones."
+   }
+  },
+  {
+   "n": 27,
    "say": "Count the tens first, then the ones.",
    "ask": "How many cubes are there?",
    "look_for": {
@@ -227,30 +245,12 @@
    }
   },
   {
-   "n": 26,
+   "n": 28,
    "say": "87 is 80 and 7.",
    "ask": "How do we write 87 in words?",
    "look_for": {
     "right": "eighty-seven",
     "mistake": "Writes eight-seven, not eighty."
-   }
-  },
-  {
-   "n": 27,
-   "say": "Forty means 4 tens.",
-   "ask": "Which numeral is forty-two?",
-   "look_for": {
-    "right": "b) 42",
-    "mistake": "Circles a) 402, writing forty as 40 then 2."
-   }
-  },
-  {
-   "n": 28,
-   "say": "Write forty. Then write the ones word.",
-   "ask": "How do we spell the tens word?",
-   "look_for": {
-    "right": "43 = forty-three · 46 = forty-six. Check: forty has no u.",
-    "mistake": "Writes fourty with a u."
    }
   },
   {
@@ -264,11 +264,11 @@
   },
   {
    "n": 30,
-   "say": "Read the word, then write the digits.",
-   "ask": "What is ninety-one as a numeral?",
+   "say": "Forty means 4 tens.",
+   "ask": "Which numeral is forty-two?",
    "look_for": {
-    "right": "91",
-    "mistake": "Writes 901, writing ninety as 90 then 1."
+    "right": "b) 42",
+    "mistake": "Circles a) 402, writing forty as 40 then 2."
    }
   }
  ]
