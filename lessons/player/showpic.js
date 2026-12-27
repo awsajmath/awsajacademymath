@@ -129,7 +129,7 @@
   function ringWord(p, core) {
     const at = []; let t = '', f = null; const put = (s, n, i) => { for (let k = 0; k < s.length; k++) { t += s[k]; at.push([n, i + k]); } };
     const w = document.createTreeWalker(p, NodeFilter.SHOW_TEXT);
-    for (let n = w.nextNode(); n; n = w.nextNode()) { const e = n.parentElement; if (e.closest(UI + ', svg, style, script, template, .aval, .jbox, .sbox, .mg-blank') || !e.offsetParent) { if (n.data.trim() && !/[/ ]$/.test(t)) put(' ', n, 0); continue; }
+    for (let n = w.nextNode(); n; n = w.nextNode()) { const e = n.parentElement; if (e.closest(UI + ', svg, style, script, template, .aval, .ylist .a, .jbox, .sbox, .mg-blank') || !e.offsetParent) { if (n.data.trim() && !/[/ ]$/.test(t)) put(' ', n, 0); continue; }
       const q = e.closest('.sfrac'); if (q && q === f && n.data.trim()) put('/', n, 0); else if (t && !/\s$/.test(t) && (q !== f || e.closest('div') !== at[at.length - 1][0].parentElement.closest('div'))) put(' ', n, 0); f = q || null; if (!q || n.data.trim()) put(n.data, n, 0); }
     const T = t.toLowerCase().replace(/[’‘`]/g, "'").replace(/[−]/g, '-').replace(/\s/g, ' '), hits = [];
     const re = new RegExp('(?<![\\w/-]|\\d[.,])' + esc(core).replace(/ /g, ' +') + '(?![\\w/-]|[.,]\\d)', 'g');
@@ -152,7 +152,7 @@
   }
   // the picture's choice: its letter (A), its number or word, or its place ("the triangle (in the middle)")
   function ringPic(p, all, core) {
-    const V = pics(p), v = V[0], ask = low([...p.querySelectorAll('.ctxt, .wtxt')].map(e => e.textContent).join(' ')); if (V.length !== 1 || !v.getScreenCTM()) return false;
+    const V = pics(p), v = V[0], ask = low([...p.querySelectorAll('.ctxt, .wtxt, .yq')].map(e => e.textContent).join(' ')); if (V.length !== 1 || !v.getScreenCTM()) return false;
     const I = v.getScreenCTM().inverse(), box = e => { const r = e.getBoundingClientRect(), X = [r.left, r.right].map(x => I.a * x + I.e), Y = [r.top, r.bottom].map(y => I.d * y + I.f); return { e, x: X[0], y: Y[0], r: X[1], b: Y[1] }; };
     const D = [...v.querySelectorAll(DRAWN)].filter(e => !e.closest('defs, clipPath, [data-mg]') && getComputedStyle(e).visibility !== 'hidden').map(box).filter(q => q.r - q.x + q.b - q.y > 1);
     const S = D.reduce((s, q) => [Math.min(s[0], q.x), Math.min(s[1], q.y), Math.max(s[2], q.r), Math.max(s[3], q.b)], [1e9, 1e9, -1e9, -1e9]), W = S[2] - S[0], H = S[3] - S[1];

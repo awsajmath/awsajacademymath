@@ -1663,6 +1663,9 @@
     // "a) 2 × 7" for the choice 2 × 7 or the choice a, and "(0, 0)": the answer names one choice exactly
     const m = /^([a-e])\)\s*(.+)$/.exec(String(a).trim()), one = [m ? m[2] : String(a), m ? m[1] : ''].map(w => w && pills.filter((c, i) => txt[i] === norm(w))).find(r => r && r.length === 1);
     if (one) return one;
+    // "wheel, door, window": every part names a choice, so all of them are right
+    const list = main.split(/\s*,(?!\d{3})\s*|\s+and\s+/i).filter(Boolean).map(w => pills.filter((c, i) => txt[i] === norm(w)));
+    if (list.length > 1 && list.every(r => r.length === 1) && new Set(list.map(r => r[0])).size === list.length) return list.map(r => r[0]);
     // the same words said another way: "the egg, at the top" for egg, "5 quarters" for 5 fourths (quarters)
     const plain = t => norm(String(t).replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/\(.*$|,(?!\d{3}).*$/, '')).replace(/^the /, '').replace(/quarter/g, 'fourth'), same = pills.filter(c => plain(textOf(c)) === plain(a));
     if (same.length === 1) return same;
@@ -1708,9 +1711,16 @@
   }
   // the answers slides again: the drawn boxes of the problem fill in while its answer shows (boxes with a place for each digit hold theirs already)
   function keyFill(v, on) {
-    const c = v.matches('.aval') && v.closest('.acell, .ccell'); if (!c) return;
+    const c = v.matches('.aval') ? v.closest('.acell, .ccell') : v.closest('.ylist.ans > li'); if (!c) return;
     if (!on) { hideIn(c); return; }
     if (c.querySelector('.ringa')) return;
+    if (c.matches('li')) {      // You Do answers: the red ring round the right choice
+      const pills = [...c.querySelectorAll('.q .sch, .q .spick')]; let right = pills.length ? rightPills(pills, textOf(v).trim().replace(/^=\s*/, '')) : [];
+      // "No. 40 hundredths is more", "False: ...": the first word is the choice, when the problem asks it once
+      const w = !right.length && pills.length === 2 && /^(yes|no|true|false)\b/i.exec(textOf(v).trim()); if (w) right = pills.filter(x => norm(textOf(x)) === norm(w[1]));
+      if (pills.length) { if (right.length && right.length < pills.length) { right.forEach(x => x.classList.add('mg-pick')); c.setAttribute('data-mg-red', '1'); } return; }
+      if (ringOne(c, textOf(v).trim())) { c.setAttribute('data-mg-red', '1'); return; }      // choices in the drawing
+    }
     const held = [...c.querySelectorAll('.jbox')].some(b => b.getClientRects().length);
     try { const t = textOf(v).trim().replace(/^=\s*/, ''); if (seenFill(c, t) || (!held && cellFill(c, t))) c.setAttribute('data-mg-red', '1'); } catch (e) { }
   }
