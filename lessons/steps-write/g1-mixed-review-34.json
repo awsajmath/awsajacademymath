@@ -1,0 +1,555 @@
+{
+ "wedo-0": {
+  "goal": "We find: the group with more straws.",
+  "steps": [
+   "Group A has 2 tens and 4 ones. That is 24.",
+   "Group B has 3 tens and 1 ones. That is 31.",
+   "31 is more. Group B has more."
+  ],
+  "why": "Count the tens first. More tens is more.",
+  "say": [
+   "Count the tens in A.",
+   "Count the tens in B.",
+   "Group B has more."
+  ],
+  "answer": "Group B has more.",
+  "keep": [
+   {
+    "k": "gk",
+    "p": [
+     [
+      "b10",
+      0,
+      2,
+      4,
+      {
+       "lab": "A: 24"
+      }
+     ]
+    ]
+   },
+   {
+    "k": "gk",
+    "p": [
+     [
+      "row",
+      [
+       "b10",
+       0,
+       2,
+       4,
+       {
+        "lab": "A: 24"
+       }
+      ],
+      [
+       "b10",
+       0,
+       3,
+       1,
+       {
+        "lab": "B: 31"
+       }
+      ],
+      {
+       "gap": 80
+      }
+     ]
+    ]
+   },
+   {
+    "k": "own",
+    "marks": [
+     [
+      "ring",
+      440.6,
+      105.8,
+      41.9,
+      38.4,
+      "r"
+     ]
+    ]
+   }
+  ]
+ },
+ "wedo-1": {
+  "goal": "We find: how many more make 100.",
+  "steps": [
+   "4 rows are yellow. That is 40.",
+   "4 and 6 make 10. 6 rows are white.",
+   "40 + 60 = 100. The answer is 60."
+  ],
+  "why": "The 2 parts make 100.",
+  "say": [
+   "10 tens make 100.",
+   "We have 40.",
+   "60 more make 100."
+  ],
+  "answer": "60 more make 100.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   {
+    "k": "gk",
+    "p": [
+     [
+      "b10",
+      0,
+      4,
+      0,
+      {
+       "a": [
+        0,
+        6,
+        0
+       ]
+      }
+     ]
+    ]
+   },
+   [
+    {
+     "k": "gk",
+     "p": [
+      [
+       "b10",
+       0,
+       4,
+       0,
+       {
+        "a": [
+         0,
+         6,
+         0
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "k": "gk",
+     "p": [
+      [
+       "eq",
+       "40 + [60] = 100",
+       34
+      ]
+     ]
+    }
+   ]
+  ]
+ },
+ "wedo-2": {
+  "goal": "We find: the fraction that is shaded.",
+  "steps": [
+   "Count the equal parts: 4.",
+   "3 parts are shaded.",
+   "3 of 4 equal parts is 3/4."
+  ],
+  "why": "The bottom number is all the equal parts. The top number is the shaded parts.",
+  "say": [
+   "There are 4 equal parts.",
+   "3 parts are shaded.",
+   "It is 3/4."
+  ],
+  "answer": "It is 3/4.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   {
+    "k": "gk",
+    "p": [
+     [
+      "fr",
+      [
+       [
+        3,
+        4,
+        ""
+       ]
+      ]
+     ]
+    ]
+   },
+   {
+    "k": "gk",
+    "p": [
+     [
+      "fr",
+      [
+       [
+        3,
+        4,
+        "3/4"
+       ]
+      ]
+     ]
+    ]
+   }
+  ]
+ },
+ "wedo-3": {
+  "goal": "We find: how many hours are left in the day.",
+  "steps": [
+   "The whole day is 24 hours. 12 are gone.",
+   "Count on from 12 to 24. That is 12.",
+   "24 − 12 = 12. There are 12 hours left."
+  ],
+  "why": "12 hours is half of a day.",
+  "say": [
+   "A day is 24 hours.",
+   "12 hours are gone.",
+   "There are 12 hours left."
+  ],
+  "answer": "There are 12 hours left.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   {
+    "k": "gk",
+    "p": [
+     [
+      "nl",
+      0,
+      24,
+      1,
+      {
+       "j": [
+        [
+         12,
+         24,
+         "+12"
+        ]
+       ],
+       "l": [
+        0,
+        12,
+        24
+       ]
+      }
+     ]
+    ]
+   },
+   [
+    {
+     "k": "gk",
+     "p": [
+      [
+       "bar",
+       [
+        [
+         "",
+         [
+          [
+           12,
+           12,
+           "b"
+          ],
+          [
+           12,
+           12,
+           "g"
+          ]
+         ]
+        ]
+       ],
+       {
+        "top": "24"
+       }
+      ]
+     ]
+    },
+    {
+     "k": "gk",
+     "p": [
+      [
+       "eq",
+       "24 − 12 = [12]",
+       34
+      ]
+     ]
+    }
+   ]
+  ]
+ },
+ "youdo-0": {
+  "goal": "We find: how many more make 100.",
+  "steps": [
+   "8 rows are yellow. That is 80.",
+   "8 and 2 make 10. 2 rows are white.",
+   "80 + 20 = 100. The answer is 20."
+  ],
+  "why": "The 2 parts make 100.",
+  "say": [
+   "10 tens make 100.",
+   "We have 80.",
+   "20 more make 100."
+  ],
+  "answer": "20 more make 100.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   {
+    "k": "gk",
+    "p": [
+     [
+      "b10",
+      0,
+      8,
+      0,
+      {
+       "a": [
+        0,
+        2,
+        0
+       ]
+      }
+     ]
+    ]
+   },
+   [
+    {
+     "k": "gk",
+     "p": [
+      [
+       "b10",
+       0,
+       8,
+       0,
+       {
+        "a": [
+         0,
+         2,
+         0
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "k": "gk",
+     "p": [
+      [
+       "eq",
+       "80 + [20] = 100",
+       34
+      ]
+     ]
+    }
+   ]
+  ]
+ },
+ "youdo-1": {
+  "goal": "We find: how many parts to color.",
+  "steps": [
+   "The square has 4 equal parts.",
+   "The top number of 3/4 tells how many parts to color.",
+   "Color 3 parts."
+  ],
+  "why": "The top number is the parts we color.",
+  "say": [
+   "There are 4 equal parts.",
+   "The top number is 3.",
+   "Color 3 parts."
+  ],
+  "answer": "Color 3 parts.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   {
+    "k": "gk",
+    "p": [
+     [
+      "fr",
+      [
+       [
+        0,
+        4,
+        ""
+       ]
+      ]
+     ]
+    ]
+   },
+   {
+    "k": "gk",
+    "p": [
+     [
+      "fr",
+      [
+       [
+        3,
+        4,
+        "3/4"
+       ]
+      ]
+     ]
+    ]
+   }
+  ]
+ },
+ "youdo-2": {
+  "goal": "We find: how many hours are in 2 days.",
+  "steps": [
+   "1 day is 24 hours. 2 days are 24 and 24.",
+   "2 tens and 2 tens is 4 tens. 4 ones and 4 ones is 8 ones.",
+   "24 + 24 = 48. There are 48 hours."
+  ],
+  "why": "Add the hours of the 2 days.",
+  "say": [
+   "1 day is 24 hours.",
+   "Add 24 and 24.",
+   "2 days are 48 hours."
+  ],
+  "answer": "2 days are 48 hours.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   {
+    "k": "gk",
+    "p": [
+     [
+      "row",
+      [
+       "b10",
+       0,
+       2,
+       4,
+       {
+        "lab": "24"
+       }
+      ],
+      [
+       "b10",
+       0,
+       2,
+       4,
+       {
+        "lab": "24"
+       }
+      ],
+      {
+       "gap": 60
+      }
+     ]
+    ]
+   },
+   [
+    {
+     "k": "gk",
+     "p": [
+      [
+       "b10",
+       0,
+       4,
+       8,
+       {}
+      ]
+     ]
+    },
+    {
+     "k": "gk",
+     "p": [
+      [
+       "eq",
+       "24 + 24 = [48]",
+       34
+      ]
+     ]
+    }
+   ]
+  ]
+ },
+ "youdo-3": {
+  "goal": "We find: which number is greater, 32 or 29.",
+  "steps": [
+   "Look at the tens first: 3 tens and 2 tens.",
+   "32 has more tens. 32 > 29."
+  ],
+  "why": "The number with more tens is greater. If the tens are the same, look at the ones.",
+  "say": [
+   "Look at the tens first.",
+   "32 is more than 29.",
+   "32 is greater than 29."
+  ],
+  "answer": "32 is greater than 29.",
+  "keep": [
+   {
+    "k": "gk",
+    "p": [
+     [
+      "row",
+      [
+       "b10",
+       0,
+       3,
+       2,
+       {
+        "lab": "32"
+       }
+      ],
+      [
+       "b10",
+       0,
+       2,
+       9,
+       {
+        "lab": "29"
+       }
+      ],
+      {
+       "gap": 80
+      }
+     ]
+    ]
+   },
+   [
+    {
+     "k": "gk",
+     "p": [
+      [
+       "row",
+       [
+        "b10",
+        0,
+        3,
+        2,
+        {
+         "lab": "32"
+        }
+       ],
+       [
+        "b10",
+        0,
+        2,
+        9,
+        {
+         "lab": "29"
+        }
+       ],
+       {
+        "gap": 80
+       }
+      ]
+     ]
+    },
+    {
+     "k": "gk",
+     "p": [
+      [
+       "eq",
+       "32 [>] 29",
+       34
+      ]
+     ]
+    }
+   ]
+  ]
+ }
+}

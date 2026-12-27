@@ -1,0 +1,565 @@
+{
+ "wedo-0": {
+  "goal": "We find: the tens and ones of 74.",
+  "steps": [
+   "The tens: 7 tens is 70.",
+   "The ones: 4.",
+   "74 = 70 + 4."
+  ],
+  "why": "The first digit tells how many tens.",
+  "say": [
+   "7 tens is 70.",
+   "4 ones is 4.",
+   "74 is 70 + 4."
+  ],
+  "answer": "74 is 70 + 4.",
+  "keep": [
+   {
+    "k": "gk",
+    "p": [
+     [
+      "b10",
+      0,
+      7,
+      0,
+      {}
+     ]
+    ]
+   },
+   {
+    "k": "gk",
+    "p": [
+     [
+      "b10",
+      0,
+      7,
+      4,
+      {}
+     ]
+    ]
+   },
+   [
+    {
+     "k": "gk",
+     "p": [
+      [
+       "b10",
+       0,
+       7,
+       4,
+       {}
+      ]
+     ]
+    },
+    {
+     "k": "gk",
+     "p": [
+      [
+       "eq",
+       "74 = [70] + [4]",
+       34
+      ]
+     ]
+    }
+   ]
+  ]
+ },
+ "wedo-1": {
+  "goal": "We find: the cone.",
+  "steps": [
+   "Look at each shape.",
+   "A: 2 circle faces. B: 1 circle face and a point. C: a flat shape.",
+   "Circle B."
+  ],
+  "why": "A cone has 1 circle face and a point.",
+  "say": [
+   "A cone has a point.",
+   "It has 1 circle face.",
+   "Circle B."
+  ],
+  "answer": "Circle B.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   {
+    "k": "gk",
+    "p": [
+     [
+      "tbl",
+      [
+       [
+        "Shape",
+        "What we see"
+       ],
+       [
+        "A",
+        "2 circle faces"
+       ],
+       [
+        "B",
+        "1 circle face and a point"
+       ],
+       [
+        "C",
+        "a flat shape"
+       ]
+      ],
+      {
+       "hl": [
+        [
+         2,
+         1
+        ]
+       ]
+      }
+     ]
+    ]
+   },
+   {
+    "k": "own",
+    "marks": [
+     [
+      "ring",
+      217.6,
+      166.8,
+      41.9,
+      38.4,
+      "r"
+     ]
+    ]
+   }
+  ]
+ },
+ "wedo-2": {
+  "goal": "We find: the missing number.",
+  "steps": [
+   "Find the first side: 8 + 6 = 14.",
+   "The other side must be 14 too. 10 and what make 14?",
+   "10 + 4 = 14. The missing number is 4."
+  ],
+  "why": "The 2 sides have the same total.",
+  "say": [
+   "The first side is 14.",
+   "The other side is 14.",
+   "The number is 4."
+  ],
+  "answer": "The number is 4.",
+  "keep": [
+   {
+    "k": "gk",
+    "p": [
+     [
+      "eq",
+      "8 + 6 = [14]",
+      34
+     ]
+    ]
+   },
+   {
+    "k": "own"
+   },
+   [
+    {
+     "k": "gk",
+     "p": [
+      [
+       "bar",
+       [
+        [
+         "",
+         [
+          [
+           8,
+           8,
+           "b"
+          ],
+          [
+           6,
+           6,
+           "b"
+          ]
+         ]
+        ],
+        [
+         "",
+         [
+          [
+           10,
+           10,
+           "g"
+          ],
+          [
+           4,
+           4,
+           "g"
+          ]
+         ]
+        ]
+       ]
+      ]
+     ]
+    },
+    {
+     "k": "gk",
+     "p": [
+      [
+       "eq",
+       "8 + 6 = 10 + [4]",
+       34
+      ]
+     ]
+    }
+   ]
+  ]
+ },
+ "wedo-3": {
+  "goal": "We find: how many circles to draw.",
+  "steps": [
+   "1 circle is 1 vote.",
+   "Find blue. It has 6 votes.",
+   "Draw 6 circles for blue."
+  ],
+  "why": "Find the right row first. Then find the number.",
+  "say": [
+   "1 circle is 1 vote.",
+   "Blue has 6 votes.",
+   "Draw 6 circles."
+  ],
+  "answer": "Draw 6 circles.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   {
+    "k": "gk",
+    "p": [
+     [
+      "tbl",
+      [
+       [
+        "Color",
+        "Number"
+       ],
+       [
+        "red",
+        "4"
+       ],
+       [
+        "blue",
+        "6"
+       ]
+      ],
+      {
+       "hl": [
+        [
+         2,
+         1
+        ]
+       ]
+      }
+     ]
+    ]
+   },
+   {
+    "k": "gk",
+    "p": [
+     [
+      "cu",
+      [
+       [
+        6,
+        "y"
+       ]
+      ],
+      {
+       "lab": "blue: 6"
+      }
+     ]
+    ]
+   }
+  ]
+ },
+ "youdo-0": {
+  "goal": "We find: the missing number.",
+  "steps": [
+   "Find the first side: 12 + 5 = 17.",
+   "The other side must be 17 too. 7 and what make 17?",
+   "7 + 10 = 17. The missing number is 10."
+  ],
+  "why": "The 2 sides have the same total.",
+  "say": [
+   "The first side is 17.",
+   "The other side is 17.",
+   "The number is 10."
+  ],
+  "answer": "The number is 10.",
+  "keep": [
+   {
+    "k": "gk",
+    "p": [
+     [
+      "eq",
+      "12 + 5 = [17]",
+      34
+     ]
+    ]
+   },
+   {
+    "k": "own"
+   },
+   [
+    {
+     "k": "gk",
+     "p": [
+      [
+       "bar",
+       [
+        [
+         "",
+         [
+          [
+           12,
+           12,
+           "b"
+          ],
+          [
+           5,
+           5,
+           "b"
+          ]
+         ]
+        ],
+        [
+         "",
+         [
+          [
+           10,
+           10,
+           "g"
+          ],
+          [
+           7,
+           7,
+           "g"
+          ]
+         ]
+        ]
+       ]
+      ]
+     ]
+    },
+    {
+     "k": "gk",
+     "p": [
+      [
+       "eq",
+       "12 + 5 = [10] + 7",
+       34
+      ]
+     ]
+    }
+   ]
+  ]
+ },
+ "youdo-1": {
+  "goal": "We find: how many circles to draw.",
+  "steps": [
+   "Birds need 7 circles. There are 4 now.",
+   "Count on from 4 to 7: 5, 6, 7.",
+   "4 + 3 = 7. Draw 3 more circles."
+  ],
+  "why": "Find the right row first. Then find the number.",
+  "say": [
+   "Birds need 7.",
+   "There are 4 now.",
+   "Draw 3 more circles."
+  ],
+  "answer": "Draw 3 more circles.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   {
+    "k": "gk",
+    "p": [
+     [
+      "cu",
+      [
+       [
+        4,
+        "y"
+       ],
+       [
+        3,
+        "e"
+       ]
+      ]
+     ]
+    ]
+   },
+   [
+    {
+     "k": "gk",
+     "p": [
+      [
+       "cu",
+       [
+        [
+         4,
+         "y"
+        ],
+        [
+         3,
+         "b"
+        ]
+       ]
+      ]
+     ]
+    },
+    {
+     "k": "gk",
+     "p": [
+      [
+       "eq",
+       "4 + [3] = 7",
+       34
+      ]
+     ]
+    }
+   ]
+  ]
+ },
+ "youdo-2": {
+  "goal": "We find: the flat shape.",
+  "steps": [
+   "Look at each shape.",
+   "A: solid, like a ball. B: solid, like a box. C: flat.",
+   "Circle C."
+  ],
+  "why": "We can draw a flat shape on paper.",
+  "say": [
+   "Flat or solid?",
+   "A triangle is flat.",
+   "Circle C."
+  ],
+  "answer": "Circle C.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   {
+    "k": "gk",
+    "p": [
+     [
+      "tbl",
+      [
+       [
+        "Shape",
+        "What we see"
+       ],
+       [
+        "A",
+        "solid, like a ball"
+       ],
+       [
+        "B",
+        "solid, like a box"
+       ],
+       [
+        "C",
+        "flat"
+       ]
+      ],
+      {
+       "hl": [
+        [
+         3,
+         1
+        ]
+       ]
+      }
+     ]
+    ]
+   },
+   {
+    "k": "own",
+    "marks": [
+     [
+      "ring",
+      437,
+      148.8,
+      42.2,
+      38.4,
+      "r"
+     ]
+    ]
+   }
+  ]
+ },
+ "youdo-3": {
+  "goal": "We find: the number for 60 + 8.",
+  "steps": [
+   "The tens: 6 tens is 60.",
+   "The ones: 8.",
+   "60 + 8 = 68."
+  ],
+  "why": "The first digit tells how many tens.",
+  "say": [
+   "6 tens is 60.",
+   "8 ones is 8.",
+   "60 + 8 is 68."
+  ],
+  "answer": "60 + 8 is 68.",
+  "keep": [
+   {
+    "k": "gk",
+    "p": [
+     [
+      "b10",
+      0,
+      6,
+      0,
+      {}
+     ]
+    ]
+   },
+   {
+    "k": "gk",
+    "p": [
+     [
+      "b10",
+      0,
+      6,
+      8,
+      {}
+     ]
+    ]
+   },
+   [
+    {
+     "k": "gk",
+     "p": [
+      [
+       "b10",
+       0,
+       6,
+       8,
+       {}
+      ]
+     ]
+    },
+    {
+     "k": "gk",
+     "p": [
+      [
+       "eq",
+       "60 + 8 = [68]",
+       34
+      ]
+     ]
+    }
+   ]
+  ]
+ }
+}

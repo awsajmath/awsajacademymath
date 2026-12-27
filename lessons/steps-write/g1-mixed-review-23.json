@@ -1,0 +1,618 @@
+{
+ "wedo-0": {
+  "goal": "We find: the next 2 numbers.",
+  "steps": [
+   "Read the numbers: 106, 107, 108.",
+   "1 more than 108 is 109.",
+   "1 more than 109 is 110. Next come 109 and 110."
+  ],
+  "why": "Count on 1 each time.",
+  "say": [
+   "Count on in 1s.",
+   "After 108 comes 109.",
+   "Next come 109 and 110."
+  ],
+  "answer": "Next come 109 and 110.",
+  "keep": [
+   {
+    "k": "gk",
+    "p": [
+     [
+      "trk",
+      [
+       106,
+       107,
+       108,
+       "?",
+       "?"
+      ]
+     ]
+    ]
+   },
+   {
+    "k": "gk",
+    "p": [
+     [
+      "trk",
+      [
+       106,
+       107,
+       108,
+       109,
+       "?"
+      ],
+      {
+       "now": 3
+      }
+     ]
+    ]
+   },
+   {
+    "k": "gk",
+    "p": [
+     [
+      "trk",
+      [
+       106,
+       107,
+       108,
+       109,
+       110
+      ],
+      {
+       "now": [
+        3,
+        4
+       ]
+      }
+     ]
+    ]
+   }
+  ]
+ },
+ "wedo-1": {
+  "goal": "We find: 8 + 5 + 2.",
+  "steps": [
+   "Find 2 numbers that make 10: 8 + 2 = 10.",
+   "Then add the other number, 5.",
+   "10 + 5 = 15. The answer is 15."
+  ],
+  "why": "We can add in any order.",
+  "say": [
+   "Make 10 first.",
+   "8 + 2 = 10.",
+   "10 and 5 more is 15."
+  ],
+  "answer": "10 and 5 more is 15.",
+  "keep": [
+   {
+    "k": "gk",
+    "p": [
+     [
+      "cu",
+      [
+       [
+        8,
+        "r"
+       ],
+       [
+        2,
+        "b"
+       ]
+      ]
+     ]
+    ]
+   },
+   {
+    "k": "gk",
+    "p": [
+     [
+      "cu",
+      [
+       [
+        8,
+        "r"
+       ],
+       [
+        2,
+        "b"
+       ],
+       [
+        5,
+        "y"
+       ]
+      ]
+     ]
+    ]
+   },
+   [
+    {
+     "k": "gk",
+     "p": [
+      [
+       "cu",
+       [
+        [
+         8,
+         "r"
+        ],
+        [
+         2,
+         "b"
+        ],
+        [
+         5,
+         "y"
+        ]
+       ]
+      ]
+     ]
+    },
+    {
+     "k": "gk",
+     "p": [
+      [
+       "eq",
+       "10 + 5 = [15]",
+       34
+      ]
+     ]
+    }
+   ]
+  ]
+ },
+ "wedo-2": {
+  "goal": "We find: the bar that shows 1/4.",
+  "steps": [
+   "Look at the parts of each shape.",
+   "A: 1 of 2 parts. B: 3 of 4 parts. C: 1 of 4 parts.",
+   "1/4 is 1 of 4 equal parts. Circle C."
+  ],
+  "why": "1/4 is 1 of 4 equal parts.",
+  "say": [
+   "Count the equal parts.",
+   "We want 1 of 4.",
+   "Circle C."
+  ],
+  "answer": "Circle C.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   {
+    "k": "gk",
+    "p": [
+     [
+      "tbl",
+      [
+       [
+        "Shape",
+        "The parts"
+       ],
+       [
+        "A",
+        "1 of 2 parts"
+       ],
+       [
+        "B",
+        "3 of 4 parts"
+       ],
+       [
+        "C",
+        "1 of 4 parts"
+       ]
+      ],
+      {
+       "hl": [
+        [
+         3,
+         1
+        ]
+       ]
+      }
+     ]
+    ]
+   },
+   {
+    "k": "own",
+    "marks": [
+     [
+      "ring",
+      598,
+      71.8,
+      42.2,
+      38.4,
+      "r"
+     ]
+    ]
+   }
+  ]
+ },
+ "wedo-3": {
+  "goal": "We find: how many cubes taller tower A is.",
+  "steps": [
+   "Tower A has 10 cubes. Tower B has 6 cubes.",
+   "Compare, so subtract: 10 − 6.",
+   "10 − 6 = 4. Tower A is 4 cubes taller."
+  ],
+  "why": "Taller asks for the difference.",
+  "say": [
+   "Count the 2 towers.",
+   "10 − 6 = 4.",
+   "A is 4 cubes taller."
+  ],
+  "answer": "A is 4 cubes taller.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   {
+    "k": "gk",
+    "p": [
+     [
+      "bar",
+      [
+       [
+        "A",
+        [
+         [
+          10,
+          10,
+          "g"
+         ]
+        ]
+       ],
+       [
+        "B",
+        [
+         [
+          6,
+          6,
+          "y"
+         ],
+         [
+          4,
+          "?",
+          "e"
+         ]
+        ]
+       ]
+      ]
+     ]
+    ]
+   },
+   [
+    {
+     "k": "gk",
+     "p": [
+      [
+       "bar",
+       [
+        [
+         "A",
+         [
+          [
+           10,
+           10,
+           "g"
+          ]
+         ]
+        ],
+        [
+         "B",
+         [
+          [
+           6,
+           6,
+           "y"
+          ],
+          [
+           4,
+           4,
+           "e"
+          ]
+         ]
+        ]
+       ]
+      ]
+     ]
+    },
+    {
+     "k": "gk",
+     "p": [
+      [
+       "eq",
+       "10 − 6 = [4]",
+       34
+      ]
+     ]
+    }
+   ]
+  ]
+ },
+ "youdo-0": {
+  "goal": "We find: 4 + 3 + 6.",
+  "steps": [
+   "Find 2 numbers that make 10: 4 + 6 = 10.",
+   "Then add the other number, 3.",
+   "10 + 3 = 13. The answer is 13."
+  ],
+  "why": "We can add in any order.",
+  "say": [
+   "Make 10 first.",
+   "4 + 6 = 10.",
+   "10 and 3 more is 13."
+  ],
+  "answer": "10 and 3 more is 13.",
+  "keep": [
+   {
+    "k": "gk",
+    "p": [
+     [
+      "cu",
+      [
+       [
+        4,
+        "r"
+       ],
+       [
+        6,
+        "b"
+       ]
+      ]
+     ]
+    ]
+   },
+   {
+    "k": "gk",
+    "p": [
+     [
+      "cu",
+      [
+       [
+        4,
+        "r"
+       ],
+       [
+        6,
+        "b"
+       ],
+       [
+        3,
+        "y"
+       ]
+      ]
+     ]
+    ]
+   },
+   [
+    {
+     "k": "gk",
+     "p": [
+      [
+       "cu",
+       [
+        [
+         4,
+         "r"
+        ],
+        [
+         6,
+         "b"
+        ],
+        [
+         3,
+         "y"
+        ]
+       ]
+      ]
+     ]
+    },
+    {
+     "k": "gk",
+     "p": [
+      [
+       "eq",
+       "10 + 3 = [13]",
+       34
+      ]
+     ]
+    }
+   ]
+  ]
+ },
+ "youdo-1": {
+  "goal": "We find: the next 2 numbers.",
+  "steps": [
+   "Read the numbers: 96, 97, 98.",
+   "1 more than 98 is 99.",
+   "1 more than 99 is 100. Next come 99 and 100."
+  ],
+  "why": "Count on 1 each time.",
+  "say": [
+   "Count on in 1s.",
+   "After 98 comes 99.",
+   "Next come 99 and 100."
+  ],
+  "answer": "Next come 99 and 100.",
+  "keep": [
+   {
+    "k": "gk",
+    "p": [
+     [
+      "trk",
+      [
+       96,
+       97,
+       98,
+       "?",
+       "?"
+      ]
+     ]
+    ]
+   },
+   {
+    "k": "gk",
+    "p": [
+     [
+      "trk",
+      [
+       96,
+       97,
+       98,
+       99,
+       "?"
+      ],
+      {
+       "now": 3
+      }
+     ]
+    ]
+   },
+   {
+    "k": "gk",
+    "p": [
+     [
+      "trk",
+      [
+       96,
+       97,
+       98,
+       99,
+       100
+      ],
+      {
+       "now": [
+        3,
+        4
+       ]
+      }
+     ]
+    ]
+   }
+  ]
+ },
+ "youdo-2": {
+  "goal": "We find: the longest thing.",
+  "steps": [
+   "They all start at the same line.",
+   "Count the squares: A is 6, B is 8, C is 5.",
+   "8 is the most. B is the longest."
+  ],
+  "why": "Start at the same line. Then look at the ends.",
+  "say": [
+   "They start at the same line.",
+   "Look at the ends.",
+   "B is the longest."
+  ],
+  "answer": "B is the longest.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   {
+    "k": "gk",
+    "p": [
+     [
+      "bar",
+      [
+       [
+        "A",
+        [
+         [
+          6,
+          6,
+          "r"
+         ]
+        ]
+       ],
+       [
+        "B",
+        [
+         [
+          8,
+          8,
+          "b"
+         ]
+        ]
+       ],
+       [
+        "C",
+        [
+         [
+          5,
+          5,
+          "g"
+         ]
+        ]
+       ]
+      ]
+     ]
+    ]
+   },
+   {
+    "k": "own",
+    "marks": [
+     [
+      "ring",
+      5.1,
+      62.4,
+      45.8,
+      42.2,
+      "r"
+     ]
+    ]
+   }
+  ]
+ },
+ "youdo-3": {
+  "goal": "We find: the fraction that is shaded.",
+  "steps": [
+   "Count the equal parts: 4.",
+   "1 part is shaded.",
+   "1 of 4 equal parts is 1/4."
+  ],
+  "why": "The bottom number is all the equal parts. The top number is the shaded parts.",
+  "say": [
+   "There are 4 equal parts.",
+   "1 part is shaded.",
+   "It is 1/4."
+  ],
+  "answer": "It is 1/4.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   {
+    "k": "gk",
+    "p": [
+     [
+      "fr",
+      [
+       [
+        1,
+        4,
+        ""
+       ]
+      ]
+     ]
+    ]
+   },
+   {
+    "k": "gk",
+    "p": [
+     [
+      "fr",
+      [
+       [
+        1,
+        4,
+        "1/4"
+       ]
+      ]
+     ]
+    ]
+   }
+  ]
+ }
+}

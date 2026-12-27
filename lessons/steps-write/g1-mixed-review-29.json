@@ -1,0 +1,627 @@
+{
+ "wedo-0": {
+  "goal": "We find: how many counters there are.",
+  "steps": [
+   "1 frame is full. That is 10.",
+   "There are 2 more.",
+   "10 + 2 = 12. There are 12 counters."
+  ],
+  "why": "A full ten frame is 10.",
+  "say": [
+   "A full frame is 10.",
+   "2 more than 10.",
+   "There are 12 counters."
+  ],
+  "answer": "There are 12 counters.",
+  "keep": [
+   {
+    "k": "gk",
+    "p": [
+     [
+      "tf",
+      10,
+      0,
+      {
+       "f": 2
+      }
+     ]
+    ]
+   },
+   {
+    "k": "gk",
+    "p": [
+     [
+      "tf",
+      10,
+      2
+     ]
+    ]
+   },
+   [
+    {
+     "k": "gk",
+     "p": [
+      [
+       "tf",
+       10,
+       2
+      ]
+     ]
+    },
+    {
+     "k": "gk",
+     "p": [
+      [
+       "eq",
+       "10 + 2 = [12]",
+       34
+      ]
+     ]
+    }
+   ]
+  ]
+ },
+ "wedo-1": {
+  "goal": "We find: the shapes with a curved surface.",
+  "steps": [
+   "Look at each shape.",
+   "A: it has a curved surface. B: all flat. C: it has a curved surface.",
+   "Circle A and C."
+  ],
+  "why": "A curved surface is round. It can roll.",
+  "say": [
+   "Look for a round part.",
+   "Round parts are curved.",
+   "Circle A and C."
+  ],
+  "answer": "Circle A and C.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   {
+    "k": "gk",
+    "p": [
+     [
+      "tbl",
+      [
+       [
+        "Shape",
+        "What we see"
+       ],
+       [
+        "A",
+        "it has a curved surface"
+       ],
+       [
+        "B",
+        "all flat"
+       ],
+       [
+        "C",
+        "it has a curved surface"
+       ]
+      ],
+      {
+       "hl": [
+        [
+         1,
+         1
+        ],
+        [
+         3,
+         1
+        ]
+       ]
+      }
+     ]
+    ]
+   },
+   {
+    "k": "own",
+    "marks": [
+     [
+      "ring",
+      69.1,
+      5.1,
+      40.9,
+      35.8,
+      "r"
+     ],
+     [
+      "ring",
+      427.1,
+      5.1,
+      40.9,
+      35.8,
+      "r"
+     ]
+    ]
+   }
+  ]
+ },
+ "wedo-2": {
+  "goal": "We find: which side is more.",
+  "steps": [
+   "Work out the left side: 8 + 4 = 12.",
+   "Work out the right side: 10 + 3 = 13.",
+   "12 < 13, so 8 + 4 < 10 + 3."
+  ],
+  "why": "Find the 2 answers first. Then compare them.",
+  "say": [
+   "The left side is 12.",
+   "The right side is 13.",
+   "12 is less than 13."
+  ],
+  "answer": "12 is less than 13.",
+  "keep": [
+   {
+    "k": "gk",
+    "p": [
+     [
+      "bar",
+      [
+       [
+        "8 + 4",
+        [
+         [
+          12,
+          12,
+          "b"
+         ]
+        ]
+       ]
+      ]
+     ]
+    ]
+   },
+   {
+    "k": "gk",
+    "p": [
+     [
+      "bar",
+      [
+       [
+        "8 + 4",
+        [
+         [
+          12,
+          12,
+          "b"
+         ]
+        ]
+       ],
+       [
+        "10 + 3",
+        [
+         [
+          13,
+          13,
+          "g"
+         ]
+        ]
+       ]
+      ]
+     ]
+    ]
+   },
+   [
+    {
+     "k": "gk",
+     "p": [
+      [
+       "bar",
+       [
+        [
+         "8 + 4",
+         [
+          [
+           12,
+           12,
+           "b"
+          ]
+         ]
+        ],
+        [
+         "10 + 3",
+         [
+          [
+           13,
+           13,
+           "g"
+          ]
+         ]
+        ]
+       ]
+      ]
+     ]
+    },
+    {
+     "k": "gk",
+     "p": [
+      [
+       "eq",
+       "8 + 4 [<] 10 + 3",
+       34
+      ]
+     ]
+    }
+   ]
+  ]
+ },
+ "wedo-3": {
+  "goal": "We find: how many children chose milk.",
+  "steps": [
+   "Each circle is 1 child.",
+   "Find milk. Count the circles: 6.",
+   "6 children chose milk."
+  ],
+  "why": "Find the right row first. Then find the number.",
+  "say": [
+   "1 circle is 1 child.",
+   "Count the circles for milk.",
+   "6 children chose milk."
+  ],
+  "answer": "6 children chose milk.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   {
+    "k": "gk",
+    "p": [
+     [
+      "cu",
+      [
+       [
+        6,
+        "y"
+       ]
+      ],
+      {
+       "lab": "milk"
+      }
+     ]
+    ]
+   },
+   [
+    {
+     "k": "gk",
+     "p": [
+      [
+       "cu",
+       [
+        [
+         6,
+         "y"
+        ]
+       ],
+       {
+        "lab": "milk"
+       }
+      ]
+     ]
+    },
+    {
+     "k": "gk",
+     "p": [
+      [
+       "eq",
+       "[6] children",
+       34
+      ]
+     ]
+    }
+   ]
+  ]
+ },
+ "youdo-0": {
+  "goal": "We find: which side is more.",
+  "steps": [
+   "Work out the left side: 16 − 4 = 12.",
+   "Work out the right side: 10 + 2 = 12.",
+   "12 = 12, so 16 − 4 = 10 + 2."
+  ],
+  "why": "Find the 2 answers first. Then compare them.",
+  "say": [
+   "The left side is 12.",
+   "The right side is 12.",
+   "12 is the same as 12."
+  ],
+  "answer": "12 is the same as 12.",
+  "keep": [
+   {
+    "k": "gk",
+    "p": [
+     [
+      "bar",
+      [
+       [
+        "16 − 4",
+        [
+         [
+          12,
+          12,
+          "b"
+         ]
+        ]
+       ]
+      ]
+     ]
+    ]
+   },
+   {
+    "k": "gk",
+    "p": [
+     [
+      "bar",
+      [
+       [
+        "16 − 4",
+        [
+         [
+          12,
+          12,
+          "b"
+         ]
+        ]
+       ],
+       [
+        "10 + 2",
+        [
+         [
+          12,
+          12,
+          "g"
+         ]
+        ]
+       ]
+      ]
+     ]
+    ]
+   },
+   [
+    {
+     "k": "gk",
+     "p": [
+      [
+       "bar",
+       [
+        [
+         "16 − 4",
+         [
+          [
+           12,
+           12,
+           "b"
+          ]
+         ]
+        ],
+        [
+         "10 + 2",
+         [
+          [
+           12,
+           12,
+           "g"
+          ]
+         ]
+        ]
+       ]
+      ]
+     ]
+    },
+    {
+     "k": "gk",
+     "p": [
+      [
+       "eq",
+       "16 − 4 [=] 10 + 2",
+       34
+      ]
+     ]
+    }
+   ]
+  ]
+ },
+ "youdo-1": {
+  "goal": "We find: the shape that rolls.",
+  "steps": [
+   "Look at each shape.",
+   "A: all flat. B: all flat. C: round, it rolls.",
+   "Circle C."
+  ],
+  "why": "A sphere is round.",
+  "say": [
+   "Look at each shape.",
+   "Flat or round?",
+   "Circle C."
+  ],
+  "answer": "Circle C.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   {
+    "k": "gk",
+    "p": [
+     [
+      "tbl",
+      [
+       [
+        "Shape",
+        "What we see"
+       ],
+       [
+        "A",
+        "all flat"
+       ],
+       [
+        "B",
+        "all flat"
+       ],
+       [
+        "C",
+        "round, it rolls"
+       ]
+      ],
+      {
+       "hl": [
+        [
+         3,
+         1
+        ]
+       ]
+      }
+     ]
+    ]
+   },
+   {
+    "k": "own",
+    "marks": [
+     [
+      "ring",
+      439.6,
+      5.1,
+      40.9,
+      35.8,
+      "r"
+     ]
+    ]
+   }
+  ]
+ },
+ "youdo-2": {
+  "goal": "We find: the missing number.",
+  "steps": [
+   "Count: 12, 13.",
+   "1 more than 13 is 14.",
+   "The missing number is 14."
+  ],
+  "why": "Each number is 1 more.",
+  "say": [
+   "Count on in 1s.",
+   "After 13 comes 14.",
+   "The number is 14."
+  ],
+  "answer": "The number is 14.",
+  "keep": [
+   {
+    "k": "gk",
+    "p": [
+     [
+      "trk",
+      [
+       12,
+       13,
+       "?",
+       15
+      ]
+     ]
+    ]
+   },
+   {
+    "k": "gk",
+    "p": [
+     [
+      "trk",
+      [
+       12,
+       13,
+       "?",
+       15
+      ],
+      {
+       "j": "+1"
+      }
+     ]
+    ]
+   },
+   {
+    "k": "gk",
+    "p": [
+     [
+      "trk",
+      [
+       12,
+       13,
+       14,
+       15
+      ],
+      {
+       "now": 2
+      }
+     ]
+    ]
+   }
+  ]
+ },
+ "youdo-3": {
+  "goal": "We find: how many children chose red or blue.",
+  "steps": [
+   "Count the circles: red 4, blue 5.",
+   "Put them together: 4 + 5.",
+   "4 + 5 = 9. 9 children chose red or blue."
+  ],
+  "why": "Find the right row first. Then find the number.",
+  "say": [
+   "Count red and blue.",
+   "Put them together.",
+   "4 + 5 is 9."
+  ],
+  "answer": "4 + 5 is 9.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   {
+    "k": "gk",
+    "p": [
+     [
+      "cu",
+      [
+       [
+        4,
+        "r"
+       ],
+       [
+        5,
+        "b"
+       ]
+      ]
+     ]
+    ]
+   },
+   [
+    {
+     "k": "gk",
+     "p": [
+      [
+       "cu",
+       [
+        [
+         4,
+         "r"
+        ],
+        [
+         5,
+         "b"
+        ]
+       ]
+      ]
+     ]
+    },
+    {
+     "k": "gk",
+     "p": [
+      [
+       "eq",
+       "4 + 5 = [9]",
+       34
+      ]
+     ]
+    }
+   ]
+  ]
+ }
+}

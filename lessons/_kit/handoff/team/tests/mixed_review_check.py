@@ -185,7 +185,7 @@ def same(r, key):
     return n == [int(x) for x in r] if isinstance(r, list) else n[-1:] == [int(r)] and len(n) == 1
 
 
-def name(t): return re.sub(r'\W+', ' ', t.replace('litre', 'liter').replace('ecognis', 'ecogniz')).lower()
+def name(t): return re.sub(r'\W+', ' ', t.lower().replace('litre', 'liter').replace('ecognis', 'ecogniz'))
 
 
 def solvers():
