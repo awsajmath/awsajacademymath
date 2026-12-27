@@ -216,7 +216,7 @@
         // the slide's one color, split into two parts by the tool (5 and 4 of the 9 red dots): both parts are red
         if (t.length === 2 && s.length === 1 && t[0].k + t[1].k === s[0].k) take({ P: t.map(g => [g, s[0]]), score: 4, left: [] }); }));
       if (one) [d, q].forEach(t => { if (t.length === 1) take({ P: [[t[0], one]], score: 1, left: [] }); });
-      if (isL) [q.length > 1 ? q : b].forEach(t => { if (t.length < 2 || t.length > 6) return; const L = longs(S, t.length), like = Z => Z.length && t.every((g, i) => { const m = Math.max(...t.map(q => q.k)), M = Math.max(...Z.map(q => q.k)); return Z.some(q => Math.abs(q.k / M - g.k / m) < .12); }), by = isCmp || like(L); if (!by) return; if (take(L.length ? rank(t, L, L.stand) : null) || S.bar.length > 1 && take(rank(t, S.bar, true)) || t.length !== 2) return;
+      if (isL) [q.length > 1 ? q : b].forEach(t => { if (t.length < 2 || t.length > 6) return; const L = longs(S, t.length), like = Z => Z.length && t.every((g, i) => { const m = Math.max(...t.map(q => q.k)), M = Math.max(...Z.map(q => q.k)); return Z.some(q => Math.abs(q.k / M - g.k / m) < .12); }), by = isCmp || like(L); if (!by) return; if (take(L.length ? rank(t, L, L.stand || ctx.def.key === 'cube' && !/\blong/i.test(text)) : null) || S.bar.length > 1 && take(rank(t, S.bar, true)) || t.length !== 2) return;
         // "Draw a longer worm": the slide has only the one to beat
         const g = longs(S, 1)[0], up = /\b(?:draw|show|make|build)\b[^.?]*\b(longer|taller|shorter)\b[^.?]*\bthan\b/i.exec(S.el.textContent || ''), w = t[0].k > t[1].k ? 1 : 0; if (g && g.n && up && t[0].k !== t[1].k) { const i = /short/i.test(up[1]) ? 1 - w : w; take({ P: [[t[i], g]], score: 5, left: [t[1 - i]] }); } });
     });
