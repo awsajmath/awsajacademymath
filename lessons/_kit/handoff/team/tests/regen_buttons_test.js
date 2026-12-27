@@ -14,6 +14,7 @@
 //   that did not change; Lesson puts it back; Print set opens the set and its key.
 //   node lessons/_kit/handoff/team/tests/regen_buttons_test.js PORT [screenshot dir]
 // Serve the repo root first: python3 -m http.server PORT
+require('./teacher_view.js');
 const PW = ['/opt/node22/lib/node_modules/playwright', '/opt/node-tools/node_modules/playwright', 'playwright'].find(p => { try { require.resolve(p); return true; } catch (e) { return false; } });
 const { chromium } = require(PW);
 const path = require('path');
@@ -101,7 +102,9 @@ const MEASURE = sel => {
     if (SHOTS && g === 'g2') { await p.evaluate(() => window.AwsajPlayer.nav.go(3)); await wait(1300); await p.screenshot({ path: path.join(SHOTS, `7-regen-buttons-g2-slide-${lay}.png`) }); }
 
     // Easier (or Same, where there is no Easier) -> the big view with its code; Same -> v2; Harder
-    const first = info.want.find(w => !w.hide.includes('e')) || info.want[0];
+    // (a problem that newnums.js covers changes in the slide itself, with no big view: new_nums_test.js)
+    const inSlide = await p.evaluate(() => window.AwsajRegen.list.filter(m => window.AwsajNewNums && m.slide && window.AwsajNewNums.can(m)).map(m => m.q)), big = info.want.filter(w => !inSlide.includes(w.q));
+    const first = big.find(w => !w.hide.includes('e')) || big[0] || info.want[0];
     const si = await p.evaluate(q => { const c = document.querySelector(`#stage .pm[data-q="${q}"]`); return window.AwsajPlayer.slides.indexOf(c.closest('section')); }, first.q);
     await p.evaluate(i => window.AwsajPlayer.nav.go(i), si); await wait(1200);
     const sel = `#stage section.on .pm[data-q="${first.q}"]`;
@@ -131,7 +134,7 @@ const MEASURE = sel => {
     {
       // a problem with 3 or more levels below and above (an I Do or We Do problem first)
       const lqs = await p.evaluate(qs => Promise.all(qs.map(q => window.AwsajRegen.ladder(q).then(L => ({ q, ok: L && L.at >= 3 && L.levels.length - 1 - L.at >= 3 })))), info.want.map(w => w.q));
-      const lq = info.want.find(w => /^(ido|wedo)-/.test(w.q) && lqs.find(x => x.q === w.q).ok) || info.want.find(w => lqs.find(x => x.q === w.q).ok) || first;
+      const lq = big.find(w => /^(ido|wedo)-/.test(w.q) && lqs.find(x => x.q === w.q).ok) || big.find(w => lqs.find(x => x.q === w.q).ok) || first;
       const ls = await p.evaluate(q => window.AwsajPlayer.slides.indexOf(document.querySelector(`#stage .pm[data-q="${q}"]`).closest('section')), lq.q);
       await p.evaluate(i => window.AwsajPlayer.nav.go(i), ls); await wait(1000);
       const L = await p.evaluate(q => window.AwsajRegen.ladder(q), lq.q);
@@ -176,16 +179,17 @@ const MEASURE = sel => {
         ans: [...window.AwsajPlayer.slides].filter(s => s.querySelector('.w4ans')).map(s => s.querySelectorAll('.rgw-p').length)[0] || 0,
         cells: document.querySelectorAll('#stage section.on .w4grid > .wcell').length, tags: document.querySelectorAll('#stage section.on .w4grid > .wcell > .rgw-same').length,
         sheetTags: document.querySelectorAll('#sheet .rgw-ssame').length }));
-      ok(st.s.made && st.s.k === 1 && st.s.cur.length > 0 && st.boxes === st.s.cur.length && /^Harder set: each problem 1 level up/.test(st.t), `${tag}: whole set Harder: every warm-up problem one level up, on the slide (${st.boxes}, "${st.t}")`);
+      ok(st.s.made && st.s.k === 1 && st.s.cur.length + st.s.inSlide.length > 0 && st.boxes === st.s.cur.length && /^Harder set: each problem 1 level up/.test(st.t), `${tag}: whole set Harder: every warm-up problem one level up, on the slide (${st.boxes}, "${st.t}")`);
       ok(+st.ln.split(' ')[1] === +lv0.split(' ')[1] + 1, `${tag}: whole set Harder: the set's level goes up one (${lv0} -> ${st.ln})`);
       ok(st.ans === st.s.cur.length, `${tag}: whole set Harder: the answers slide shows the new key (${st.ans})`);
-      const changed = st.s.cur.filter(c => !c.same).length;
+      const changed = st.s.cur.concat(st.s.inSlide).filter(c => !c.same).length;      // inSlide: new numbers in the lesson's own box (new_nums_test.js)
       ok(st.tags === st.cells - changed, `${tag}: whole set Harder: a "same" tag on each box that did not change (${st.tags} tags, ${st.cells} boxes, ${changed} changed)`);
       const L0 = await p.evaluate(qs => Promise.all(qs.map(q => window.AwsajRegen.ladder(q))), st.s.cur.map(c => c.q));
       ok(st.s.cur.every((c, i) => c.level === L0[i].at + 2), `${tag}: whole set Harder: each problem is one level above its own (${st.s.cur.map((c, i) => c.level + '/' + (L0[i].at + 1)).join(' ')})`);
       if (SHOTS && g === 'g3' && lay === 'aplus') await p.screenshot({ path: path.join(SHOTS, 'warmup-set-harder-g3.png') });
       // a box made again on its own shows in the set
       await p.keyboard.press('Escape'); await wait(300);
+      if (st.s.cur.length) {
       const wq = st.s.cur[0].q;
       await press(`#stage section.on .pm[data-q="${wq}"]`, 'same'); await wait(1500); await p.keyboard.press('Escape'); await wait(500);
       const one = await p.evaluate(q => ({ code: window.AwsajRegen.warm.state().cur.find(c => c.q === q).code, box: (document.querySelector(`#stage section.on .pm[data-q="${q}"]`).closest('.wcell').querySelector('.rgw-p') || { dataset: {} }).dataset.code }), wq);
@@ -197,11 +201,12 @@ const MEASURE = sel => {
       const lv4 = await np4.evaluate(() => +document.getElementById('pages').dataset.ladderLevel), want4 = await p.evaluate(q => window.AwsajRegen.warm.state().cur.find(c => c.q === q).level, wq);
       ok(lv4 === want4, `${tag}: Practice from a changed warm-up box is at the level it shows (${lv4}, shown ${want4})`);
       await np4.close();
+      }
       // the student sheet: the set over the sheet's warm-up, labelled, and it prints
       await p.evaluate(() => window.AwsajPlayer.setMode('sheet'));
       await p.waitForFunction(() => document.querySelectorAll('#sheet .rgw-sheet').length > 0, null, { timeout: 15000 }).catch(() => { }); await wait(2000);
       const sw = await p.evaluate(() => ({ n: document.querySelectorAll('#sheet .rgw-sheet').length, lbl: (document.querySelector('#sheet .rgw-slbl') || {}).textContent || '', same: document.querySelectorAll('#sheet .rgw-ssame').length }));
-      ok(sw.n === st.s.cur.length && /^Warm-up: Harder set/.test(sw.lbl), `${tag}: the student sheet shows the set, labelled (${JSON.stringify(sw)})`);
+      ok(sw.n === st.s.cur.length + st.s.inSlide.length && /^Warm-up: Harder set/.test(sw.lbl), `${tag}: the student sheet shows the set, labelled (${JSON.stringify(sw)})`);
       ok(sw.same === st.tags, `${tag}: the student sheet has the same "same" tags (${sw.same} of ${st.tags})`);
       if (SHOTS && g === 'g3' && lay === 'aplus') { await p.evaluate(() => { const m = (window.AwsajPlayer.sheetMap || []).find(x => x.q === 'warm-0'); if (m) window.AwsajPlayer.nav.sheet(m); }); await wait(1500); await p.screenshot({ path: path.join(SHOTS, 'warmup-set-sheet-g3.png') }); }
       await p.emulateMedia({ media: 'print' });
@@ -230,7 +235,7 @@ const MEASURE = sel => {
       ok(back.t === 'Lesson set' && back.left === 0 && JSON.stringify(back.txt) === JSON.stringify(before), `${tag}: Lesson puts the lesson's own warm-up back (${back.t}, ${back.left})`);
       await p.evaluate(i => window.AwsajPlayer.nav.go(i), si); await wait(800);
     }
-    const hq = info.want.find(w => !w.hide.includes('h'));
+    const hq = big.find(w => !w.hide.includes('h'));
     if (hq) {
       const hs = await p.evaluate(q => window.AwsajPlayer.slides.indexOf(document.querySelector(`#stage .pm[data-q="${q}"]`).closest('section')), hq.q);
       await p.evaluate(i => window.AwsajPlayer.nav.go(i), hs); await wait(1000);

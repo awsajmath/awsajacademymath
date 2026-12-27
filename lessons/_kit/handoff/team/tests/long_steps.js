@@ -1,5 +1,6 @@
 // Tests of the long Steps window use this in place of require('playwright'): every page they open gets the long version
 // (the shorter Steps, since 25 Dec, are what a teacher sees first; short_steps_test.js tests those).
+require('./teacher_view.js');
 const pw = require('playwright');
 const LONG = () => { window.AWSAJ_STEPS_LONG = true; };
 const launch = pw.chromium.launch.bind(pw.chromium);

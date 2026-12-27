@@ -799,7 +799,8 @@
    "1 place to the left",
    "is worth 10 times as much.",
    "The 4 in 2,418",
-   "is worth 10 times the 4"
+   "is worth 10 times the 4",
+   "in 3,142."
   ],
   "answer": "The 4 in 2,418 is worth 10 times the 4 in 3,142 · The 4 in 4,175 is worth 10 times the 4 in 1,436. Check: the first 4 is 1 place to the left.",
   "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["The 4 in 2,418 is worth 10 times the 4 in ?."]}]], "write": [{"k": "eq", "rows": ["The 4 in 2,418 is worth 10 times the 4 in ?."]}, {"k": "eq", "rows": ["The 4 in 2,418 is worth 10 times the 4 in ?."]}, {"k": "eq", "rows": ["The 4 in 2,418 is worth 10 times the 4 in 3,142."]}, {"k": "eq", "rows": ["The 4 in 2,418 is worth 10 times the 4 in 3,142.", "The 4 in 4,175 is worth 10 times the 4 in 1,436."]}]}

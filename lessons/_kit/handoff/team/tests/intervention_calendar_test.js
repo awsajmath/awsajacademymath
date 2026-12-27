@@ -5,6 +5,7 @@
 // #24 Grade 4 Geometry: the strand assessment is before the first lesson; the Intervention pathway's own dates.
 // #26 the title slide shows the grade of the class's calendar, and no grade when the lesson was opened from search.
 'use strict';
+require('./teacher_view.js');
 const { chromium } = require('playwright');
 const B = `http://127.0.0.1:${process.argv[2] || 8741}/`;
 let pass = 0, fail = 0; const ok = (c, m) => { if (c) pass++; else { fail++; console.log('  FAIL ' + m); } };

@@ -4,6 +4,7 @@
 // button, flips both ways, the slide keeps its place, a round pauses and goes on, the end card has Back to the lesson);
 // the End of lesson card (Finish lesson opens it on any slide, Next after the last slide opens it, Mark as taught writes
 // My Teaching's mark, Not yet closes, groups on this lesson's grade first, no groups = no mark but the tiles stay).
+require('./teacher_view.js');
 const { chromium } = require('playwright');
 const port = process.argv[2] || '8752', slug = process.argv[3] || 'g2-multiplication-equal-groups', shots = process.argv[4] || '';
 const B = `http://127.0.0.1:${port}/lessons/${slug}/index.html?layout=aplus&bar=simple`;

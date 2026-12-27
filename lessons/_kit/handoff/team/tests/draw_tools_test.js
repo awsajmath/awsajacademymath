@@ -18,6 +18,7 @@
    - Clear: nothing left after Clear on the slide, a box or picture shown big, the Steps pop-up, a PDF view page and the
      PDF view's Regenerate pop-up */
 'use strict';
+require('./teacher_view.js');
 const PW = ['/opt/node22/lib/node_modules/playwright', '/opt/node-tools/node_modules/playwright', 'playwright'].find(p => { try { require.resolve(p); return true; } catch (e) { return false; } });
 const { chromium } = require('./long_steps');
 const PORT = +(process.argv.slice(2).find(a => /^\d+$/.test(a)) || 8982);

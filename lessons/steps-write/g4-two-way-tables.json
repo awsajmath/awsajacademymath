@@ -457,11 +457,11 @@
   "why": "Every row and column must add to its total.",
   "say": [
    "Check across and down.",
-   "Boys: 8 cat, 10 dog Girls:",
-   "6 cat, 6 dog"
+   "Boys: 8 cat, 10 dog",
+   "Girls: 6 cat, 6 dog"
   ],
   "answer": "Boys: 8 cat, 10 dog Girls: 6 cat, 6 dog · Boys: 5 cat, 13 dog Girls: 9 cat, 3 dog. Pick 1 number. The totals give the other 3.",
-  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["Boys: 8 cat, ? dog Girls: ? cat, ? dog"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["Boys: 8 cat, ? dog Girls: ? cat, ? dog"]}], [{"k": "own"}, {"k": "eq", "rows": ["Boys: 8 cat, 10 dog Girls: ? cat, ? dog"]}], {"k": "own"}, {"k": "own"}, [{"k": "own", "marks": [["t", 255.0, 87, 8, "r", 32], ["t", 395.0, 87, 10, "r", 32], ["t", 255.0, 143, 6, "r", 32], ["t", 395.0, 143, 6, "r", 32]]}, {"k": "eq", "rows": ["Boys: 8 cat, 10 dog Girls: 6 cat, 6 dog", "Boys: 5 cat, 13 dog Girls: 9 cat, 3 dog"]}]]}
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["Boys: 8 cat, ? dog Girls: ? cat, ? dog"]}]]], "write": [[{"k": "own", "marks": [["t", 255.0, 87, 8, "r", 32]]}, {"k": "eq", "rows": ["Boys: 8 cat, ? dog Girls: ? cat, ? dog"]}], [{"k": "own", "marks": [["t", 255.0, 87, 8, "r", 32], ["t", 395.0, 87, 10, "r", 32], ["ring", 239, 64, 31.9, 46], ["ring", 512.2, 69.3, 46.2, 35.5]]}, {"k": "eq", "rows": ["Boys: 8 cat, 10 dog Girls: ? cat, ? dog"]}], [{"k": "own", "marks": [["t", 255.0, 87, 8, "r", 32], ["t", 395.0, 87, 10, "r", 32], ["t", 255.0, 143, 6, "r", 32], ["ring", 239, 64, 31.9, 46], ["ring", 231.7, 181.2, 46.2, 35.5]]}, {"k": "eq", "rows": ["Boys: 8 cat, 10 dog Girls: ? cat, ? dog"]}], [{"k": "own", "marks": [["t", 255.0, 87, 8, "r", 32], ["t", 395.0, 87, 10, "r", 32], ["t", 255.0, 143, 6, "r", 32], ["t", 395.0, 143, 6, "r", 32], ["ring", 239, 120, 31.9, 46], ["ring", 512.2, 126.1, 46.2, 35.5]]}, {"k": "eq", "rows": ["Boys: 8 cat, 10 dog Girls: ? cat, ? dog"]}], [{"k": "own", "marks": [["t", 255.0, 87, 8, "r", 32], ["t", 395.0, 87, 10, "r", 32], ["t", 255.0, 143, 6, "r", 32], ["t", 395.0, 143, 6, "r", 32]]}, {"k": "eq", "rows": ["Boys: 8 cat, 10 dog Girls: 6 cat, 6 dog", "Boys: 5 cat, 13 dog Girls: 9 cat, 3 dog"]}]]}
  },
  "youdo-7": {
   "goal": "We find: the grand total, and what Mo did wrong.",

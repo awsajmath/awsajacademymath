@@ -14,7 +14,7 @@
   {"n": 12, "say": "Let's act it out: 5 frogs.", "ask": "How many on the log?", "look_for": {"right": "1 and 4 are the parts; the whole is 5.", "mistake": "Counts a child twice."}},
   {"n": 13, "say": "Now there are 4 frogs.", "ask": "How many in the pool?", "look_for": {"right": "3 and 1 are the parts; the whole is 4.", "mistake": "Says the whole is 5."}},
   {"n": 14, "say": "Build a tower of 4 with 2 colors.", "ask": "What are your 2 parts?", "look_for": {"right": "2 and 2, 1 and 3, 3 and 1: all make 4.", "mistake": "Builds 5 cubes."}},
-  {"n": 15, "say": "Look at the 5 frogs.", "ask": "How many frogs in the pool?", "look_for": {"right": "3", "mistake": "Circles 3: counts the log."}},
+  {"n": 15, "say": "Look at the 4 frogs.", "ask": "How many frogs in the pool?", "look_for": {"right": "3", "mistake": "Circles 4: counts the frog on the log too."}},
   {"n": 16, "say": "Now try this one on your own.", "ask": "Which frogs are on the log?", "look_for": {"right": "4", "mistake": "Counts the frogs in the pool too."}},
   {"n": 17, "say": "Your line makes 2 parts. The whole is 5.", "ask": "How many frogs on each side of the line?", "look_for": {"right": "1 and 4 make 5, and 3 and 2 make 5. 2 and 3, and 4 and 1, also work.", "mistake": "Draws the line in the same place 2 times."}},
   {"n": 18, "say": "Let's check our answers.", "ask": "How many frogs on the log?", "look_for": {"right": "1: 3 · 2: 4 · 3: 1 and 4 make 5, and 3 and 2 make 5. 2 and 3, and 4 and 1, also work.", "mistake": "Circles 1: counts the pool."}},

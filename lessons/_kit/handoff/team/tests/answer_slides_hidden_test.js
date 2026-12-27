@@ -1,6 +1,7 @@
 // Answer slides start hidden (Tim 23 Dec): Warm-up answers, Check answers and You Do answers show no answer (green line, red
 // box digits) on arrival, forward, by a jump or coming back. Next never shows one (Tim 26 Dec); Show answer shows all, then hides all.
 //   python3 -m http.server PORT (repo root)   then   node lessons/_kit/handoff/team/tests/answer_slides_hidden_test.js PORT [lesson,lesson]
+require('./teacher_view.js');
 const { chromium } = require('playwright');
 const PORT = process.argv[2] || '8000', BASE = `http://127.0.0.1:${PORT}/`;
 const LESSONS = ['g5-understand-percentages', 'g3-divide-a-1-digit-number-by-10', 'k-find-a-quarter-of-an-object-or-a-shape', 'pk-sharing', 'g5-compare-and-order-any-integers', 'g3-patterns-on-the-multiplication-table']
@@ -44,8 +45,8 @@ const ok = (c, m) => { if (c) { passes++; console.log('ok   ' + m); } else { fai
       if (W && list[0][1] === 'Warm-up answers') {
         await p.waitForTimeout(1500); await go(list[0][0] - 1); await go(list[0][0]);
         const cards = () => p.evaluate(() => [...document.querySelectorAll('#stage section.on .acell .rgw-p')].map(d => [...d.querySelectorAll('.rgw-cw')].map(c => c.offsetParent ? 1 : 0).join('')).join());
-        const c0 = await cards(); ok(/^(10)(,10)*$/.test(c0), `${id} new warm-up set: the cards show no answer (${c0})`);
-        await press(); ok(/^(01)(,01)*$/.test(await cards()), `${id} new warm-up set: Show answer shows the answers`);
+        const c0 = await cards(), own = await st(), hid = '0'.repeat(own.length); ok(own.length > 0 && (c0 ? /^(10)(,10)*$/.test(c0) : own === hid), `${id} new warm-up set: the cards show no answer (${c0})`);
+        await press(); const c1 = await cards(); ok(c1 ? /^(01)(,01)*$/.test(c1) : await st() === '1'.repeat(own.length), `${id} new warm-up set: Show answer shows the answers`);
       }
       ok(!errs.length, `${id}: no page errors ${errs.join(' | ').slice(0, 200)}`);
       await p.close();

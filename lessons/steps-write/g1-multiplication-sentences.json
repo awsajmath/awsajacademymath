@@ -359,7 +359,7 @@
    "3 × 5 = 15"
   ],
   "answer": "3 × 5 = 15 · 4 × 5 = 20. 5 × 3 = 15 and 5 × 4 = 20 work too.",
-  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["3 × 5 = ?"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["3 × 5 = ?"]}], {"k": "own"}, {"k": "own"}, [{"k": "own"}, {"k": "eq", "rows": ["3 × 5 = 15", "4 × 5 = 20"]}]]}
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["3 × 5 = ?"]}]]], "write": [[{"k": "own", "marks": [["ring", 245, -1.6, 76.3, 88.8], ["ring", 394.1, -1.6, 76.3, 88.8]]}, {"k": "eq", "rows": ["3 × 5 = ?"]}], [{"k": "own"}, {"k": "eq", "rows": ["5, 10, 15"]}], [{"k": "own"}, {"k": "eq", "rows": ["15 > 12"]}], [{"k": "own", "marks": []}, {"k": "eq", "rows": ["3 × 5 = 15", "4 × 5 = 20"]}]]}
  },
  "warm-2": {
   "asks": {"n": 4, "2": "10 is more than 5. Which coin is more than 10?"},

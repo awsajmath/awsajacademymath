@@ -4,6 +4,7 @@
 // open tools on the second row only while Tools is chosen, counted on the switch; Add; closing the last tool goes back to the
 // page of tools; the folded deck opens again; nothing in the bar overlaps, in the three looks and at four sizes.
 'use strict';
+require('./teacher_view.js');
 const { chromium } = require(['/opt/node22/lib/node_modules/playwright', '/opt/node-tools/node_modules/playwright', 'playwright'].find(p => { try { require.resolve(p); return true; } catch (e) { return false; } }));
 const PORT = process.argv[2] || 8841, SLUG = 'g3-area-as-multiplication';
 let pass = 0, fail = 0; const ok = (c, m) => { if (c) pass++; else { fail++; console.log('  FAIL ' + m); } };

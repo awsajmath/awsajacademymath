@@ -703,6 +703,6 @@
    "450"
   ],
   "answer": "450 · 270 · 504. Also 540, 702 and 720. There are 6 ways.",
-  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["???"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["???"]}], {"k": "own"}, {"k": "own"}, [{"k": "own"}, {"k": "eq", "rows": ["450", "270", "504"]}]]}
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["???"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["???"]}], [{"k": "own"}, {"k": "eq", "rows": ["4 + 5 + 0 = 9"]}], [{"k": "own"}, {"k": "pv", "cols": "H T O", "rows": ["__0"], "ring": [[0, "O"]]}], [{"k": "own"}, {"k": "eq", "rows": ["450", "270", "504"]}]]}
  }
 }

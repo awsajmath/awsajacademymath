@@ -1,6 +1,7 @@
 // The Google Form choice in the Assign panel, with a stand-in for Google (real sign-in only works on the live sites):
 //   python3 -m http.server PORT   (at the repo root)   then   node lessons/_kit/handoff/team/tests/form_google_test.js PORT [--shots DIR]
 'use strict';
+require('./teacher_view.js');
 const { chromium } = require('playwright'), fs = require('fs'), path = require('path'), R = path.join(__dirname, '../../../../..');
 const PORT = process.argv[2] || '8741', B = `http://127.0.0.1:${PORT}/`, si = process.argv.indexOf('--shots'), DIR = si > 0 ? process.argv[si + 1] : '';
 let pass = 0, fail = 0; const ok = (c, m) => { if (c) pass++; else { fail++; console.log('  FAIL ' + m); } };

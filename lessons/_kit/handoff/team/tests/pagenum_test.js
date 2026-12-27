@@ -10,6 +10,7 @@
 // Each page: the number alone, a 11.5 to 12 mm blue (#2b6cb0) circle, inside the page, overlapping nothing in the header
 // or the page body.
 'use strict';
+require('./teacher_view.js');
 const PW = ['/opt/node22/lib/node_modules/playwright', '/opt/node-tools/node_modules/playwright', 'playwright'].find(p => { try { require.resolve(p); return true; } catch (e) { return false; } });
 const { chromium } = require(PW);
 const path = require('path'), fs = require('fs');

@@ -1,5 +1,6 @@
 // Opens every Best tool of a lesson in the real player, plays its Show me to the end (every part) and hands back what it said.
 // Used by tool_check.js. The player runs in a headless browser from a small server on this computer; nothing outside is asked.
+require('./handoff/team/tests/teacher_view.js');
 const http = require('http'), fs = require('fs'), path = require('path');
 const ROOT = path.resolve(__dirname, '..', '..');
 const TYPES = { '.html': 'text/html; charset=utf-8', '.js': 'text/javascript; charset=utf-8', '.css': 'text/css; charset=utf-8', '.json': 'application/json; charset=utf-8', '.svg': 'image/svg+xml', '.png': 'image/png', '.jpg': 'image/jpeg', '.pdf': 'application/pdf', '.woff2': 'font/woff2' };
@@ -130,4 +131,4 @@ async function openLessons(slugs, each, opt = {}) {
   await Promise.all(Array.from({ length: Math.min(opt.workers || 8, slugs.length) }, one));
   await b.close(); srv.close();
 }
-module.exports = { openLessons, ROOT };
+module.exports = { openLessons, serve, ROOT };

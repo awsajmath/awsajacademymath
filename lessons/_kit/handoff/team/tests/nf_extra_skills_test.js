@@ -6,6 +6,7 @@
 // shows an "Extra skills" group with the black hover tip, a picked Extra says Extra, By grade tags it, and a sheet's
 // print code with an Extra skill (skill 31 and up) reads back to the same skill.
 //   node lessons/_kit/handoff/team/tests/nf_extra_skills_test.js PORT
+require('./teacher_view.js');
 const PW = ['/opt/node22/lib/node_modules/playwright', '/opt/node-tools/node_modules/playwright', 'playwright'].find(p => { try { require.resolve(p); return true; } catch (e) { return false; } });
 const { chromium } = require(PW);
 const fs = require('fs'), path = require('path');

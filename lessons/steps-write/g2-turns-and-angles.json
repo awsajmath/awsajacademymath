@@ -57,10 +57,10 @@
   "why": "You can turn 2 ways to face the same place.",
   "say": [
    "Try both ways around.",
-   "quarter turn clockwise"
+   "three-quarter turn counterclockwise"
   ],
   "answer": "Quarter turn clockwise · three-quarter turn counterclockwise. These are the only 2 ways.",
-  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["? turn clockwise"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["? turn clockwise"]}], {"k": "own"}, {"k": "own"}, [{"k": "own", "marks": [["path", "M329.06 68.4A104 104 0 0 1 423.6 162.94M407.47 146.92L423.6 162.94L432.47 139.75", "r"], ["path", "M310.94 68.4A104 104 0 1 0 423.6 181.06M407.47 197.08L423.6 181.06L432.47 204.25", "b"]]}, {"k": "eq", "rows": ["quarter turn clockwise", "three-quarter turn counterclockwise"]}]]}
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["? turn clockwise"]}]]], "write": [[{"k": "own", "marks": [["path", "M329.06 68.4A104 104 0 0 1 423.6 162.94M407.47 146.92L423.6 162.94L432.47 139.75", "r"], ["ring", 451.8, 152.8, 42.6, 39.1]]}, {"k": "eq", "rows": ["? turn clockwise"]}], [{"k": "own", "marks": [["path", "M329.06 68.4A104 104 0 0 1 423.6 162.94M407.47 146.92L423.6 162.94L432.47 139.75", "r"], ["t", 320, 226, "quarter turn", "k", 24]]}, {"k": "eq", "rows": ["? turn clockwise"]}], [{"k": "own", "marks": [["path", "M329.06 68.4A104 104 0 0 1 423.6 162.94M407.47 146.92L423.6 162.94L432.47 139.75", "r"], ["path", "M310.94 68.4A104 104 0 1 0 423.6 181.06M407.47 197.08L423.6 181.06L432.47 204.25", "b"]]}, {"k": "eq", "rows": ["? turn clockwise"]}], [{"k": "own", "marks": [["path", "M329.06 68.4A104 104 0 0 1 423.6 162.94M407.47 146.92L423.6 162.94L432.47 139.75", "r"], ["path", "M310.94 68.4A104 104 0 1 0 423.6 181.06M407.47 197.08L423.6 181.06L432.47 204.25", "b"]]}, {"k": "eq", "rows": ["quarter turn clockwise", "three-quarter turn counterclockwise"]}]]}
  },
  "warm-3": {
   "goal": "We find: 28 + 46 = .",
@@ -309,7 +309,7 @@
    "quarter turn clockwise, then quarter turn clockwise"
   ],
   "answer": "Quarter turn clockwise, then quarter turn clockwise · three-quarter turn clockwise, then quarter turn counterclockwise. 2 quarter turns counterclockwise work too.",
-  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["? turn ?, then ? turn ?"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["? turn ?, then ? turn ?"]}], {"k": "own"}, {"k": "own"}, [{"k": "own", "marks": [["path", "M329.06 68.4A104 104 0 0 1 423.6 162.94M407.47 146.92L423.6 162.94L432.47 139.75", "r"], ["path", "M423.6 181.06A104 104 0 0 1 329.06 275.6M345.08 259.47L329.06 275.6L352.25 284.47", "r"]]}, {"k": "eq", "rows": ["quarter turn clockwise, then quarter turn clockwise", "three-quarter turn clockwise, then quarter turn counterclockwise"]}]]}
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["? turn ?, then ? turn ?"]}]]], "write": [[{"k": "own", "marks": [["ring", 296.5, 1.9, 46.2, 39.1]]}, {"k": "eq", "rows": ["? turn ?, then ? turn ?"]}], [{"k": "own", "marks": [["path", "M329.06 68.4A104 104 0 0 1 423.6 162.94M407.47 146.92L423.6 162.94L432.47 139.75", "r"], ["ring", 450.9, 152.8, 42.6, 39.1]]}, {"k": "eq", "rows": ["? turn ?, then ? turn ?"]}], [{"k": "own", "marks": [["path", "M329.06 68.4A104 104 0 0 1 423.6 162.94M407.47 146.92L423.6 162.94L432.47 139.75", "r"], ["path", "M423.6 181.06A104 104 0 0 1 329.06 275.6M345.08 259.47L329.06 275.6L352.25 284.47", "r"], ["ring", 298.3, 305.4, 42.6, 39.1]]}, {"k": "eq", "rows": ["? turn ?, then ? turn ?"]}], [{"k": "own", "marks": [["path", "M329.06 68.4A104 104 0 0 1 423.6 162.94M407.47 146.92L423.6 162.94L432.47 139.75", "r"], ["path", "M423.6 181.06A104 104 0 0 1 329.06 275.6M345.08 259.47L329.06 275.6L352.25 284.47", "r"]]}, {"k": "eq", "rows": ["quarter turn clockwise,", "then quarter turn clockwise", "three-quarter turn clockwise,", "then quarter turn counterclockwise"]}]]}
  },
  "pre-0": {
   "goal": "We find: 15, 20, 25, ?",

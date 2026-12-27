@@ -502,6 +502,7 @@
   "say": [
    "2 thirds × 18",
    "is the same as 2 thirds",
+   "of 18.",
    "2/3 × 18 = 12"
   ],
   "answer": "2/3 × 18 = 12 · 3/4 × 16 = 12 · 1/2 × 24 = 12. Check: divide by the denominator. Then multiply by the numerator.",

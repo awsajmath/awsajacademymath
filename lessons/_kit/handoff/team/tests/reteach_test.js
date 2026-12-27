@@ -7,6 +7,7 @@
    WORDS=file                                      writes each question's words and steps there, to read
    For each question: its Show me gave the picture and steps, 2 different new problems, everything inside its box, words big enough.
    Needs a server at the root of the site (python3 -m http.server 8123) and Playwright. */
+require('./teacher_view.js');
 const { chromium } = require('playwright'), fs = require('fs'), path = require('path');
 const PORT = process.argv[2] || 8123, ROOT = path.resolve(__dirname, '../../../../..'), TESTS = path.join(ROOT, 'lessons/tests');
 const papers = {};   // paper -> its questions' entries, as text

@@ -1,6 +1,7 @@
 // Answers and the big view: on an answer slide, a tap on a problem opens the big view with its answer still hidden (Tim 26
 // Dec: only Show answer shows an answer); Show answer works there, and the slide behind it keeps its answers hidden.
 //   python3 -m http.server PORT (repo root)   then   node lessons/_kit/handoff/team/tests/pop_answers_test.js PORT
+require('./teacher_view.js');
 const { chromium } = require('playwright');
 const PORT = process.argv[2] || '8000', BASE = `http://127.0.0.1:${PORT}/`;
 let passes = 0, fails = 0; const failList = [];

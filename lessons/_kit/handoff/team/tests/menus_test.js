@@ -15,6 +15,7 @@
 //  - every page: no console errors, nothing past the right edge of the screen, no sideways scroll
 // Screenshots -> lessons/_kit/handoff/team/qa/menus_a/ (site, plus the A+ player's Settings sheet and Lesson menu).
 'use strict';
+require('./teacher_view.js');
 const PW = ['/opt/node22/lib/node_modules/playwright', '/opt/node-tools/node_modules/playwright', 'playwright'].find(p => { try { require.resolve(p); return true; } catch (e) { return false; } });
 const { chromium } = require(PW);
 const path = require('path'), fs = require('fs');
@@ -95,7 +96,7 @@ async function site(b, W, H) {
   ok(top.grades === 7, `${L}: 7 grade chips in the top bar (${top.grades})`);
   ok(top.aa.length === 2 && top.aa.every(([w, h]) => w >= 44 && h >= 44), `${L}: A- / A+ >= 44 px ${JSON.stringify(top.aa)}`);
   await p.click('[data-nav=school]');
-  ok(await p.evaluate(() => document.querySelectorAll('[role=menu] [data-page]').length === 5), `${L}: Whole school menu has the 5 pages`);
+  ok(await p.evaluate(() => [...document.querySelectorAll('[role=menu] [data-page]')].map(x => x.dataset.page).join() === 'assess,howto,extra'), `${L}: Whole school menu has Assessments, How we teach and Extra files`);
   await shot(p, `site-school-menu-${W}`);
   await p.keyboard.press('Escape');
   ok(await p.evaluate(() => !!document.querySelector('[data-top-pathway=grade][aria-pressed=true]')), `${L}: Grade level pathway is the default (top bar switch)`);

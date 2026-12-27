@@ -566,7 +566,7 @@
    "540,310"
   ],
   "answer": "540,310 · 270,310 · 240,340. Also 243,310, 240,610 and 240,313.",
-  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["?"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["?"]}], [{"k": "own"}, {"k": "eq", "rows": ["?"]}], [{"k": "own"}, {"k": "eq", "rows": ["?"]}], [{"k": "own", "marks": [["paint", "M17 194a17 17 0 1 0 34 0a17 17 0 1 0 -34 0z", "r"], ["paint", "M59 194a17 17 0 1 0 34 0a17 17 0 1 0 -34 0z", "r"], ["paint", "M38 236a17 17 0 1 0 34 0a17 17 0 1 0 -34 0z", "r"]]}, {"k": "eq", "rows": ["540,310", "270,310", "240,340"]}]]}
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["?"]}]]], "write": [[{"k": "own", "marks": [["ring", 8, 54.1, 92.3, 35.5]]}, {"k": "eq", "rows": ["?"]}], [{"k": "own", "marks": [["paint", "M17 194a17 17 0 1 0 34 0a17 17 0 1 0 -34 0z", "r"], ["paint", "M59 194a17 17 0 1 0 34 0a17 17 0 1 0 -34 0z", "r"], ["paint", "M38 236a17 17 0 1 0 34 0a17 17 0 1 0 -34 0z", "r"]]}, {"k": "eq", "rows": ["?"]}], [{"k": "own", "marks": [["paint", "M17 194a17 17 0 1 0 34 0a17 17 0 1 0 -34 0z", "r"], ["paint", "M59 194a17 17 0 1 0 34 0a17 17 0 1 0 -34 0z", "r"], ["paint", "M38 236a17 17 0 1 0 34 0a17 17 0 1 0 -34 0z", "r"], ["t", 34.1, 137, "1", "k", 30], ["t", 76, 137, "2", "k", 30], ["t", 34, 194, "3", "k", 25.5], ["t", 76, 194, "4", "k", 25.5], ["t", 55, 236, "5", "k", 25.5]]}, {"k": "eq", "rows": ["?"]}], [{"k": "own", "marks": [["paint", "M17 194a17 17 0 1 0 34 0a17 17 0 1 0 -34 0z", "r"], ["paint", "M59 194a17 17 0 1 0 34 0a17 17 0 1 0 -34 0z", "r"], ["paint", "M38 236a17 17 0 1 0 34 0a17 17 0 1 0 -34 0z", "r"]]}, {"k": "eq", "rows": ["540,310", "270,310", "240,340"]}]]}
  },
  "youdo-11": {
   "asks": {"n": 5, "2": "How much is a 9 in the hundreds worth?"},
@@ -585,6 +585,6 @@
    "724,900"
   ],
   "answer": "724,900 · 407,290. Check: the 4 is to the left of the 9.",
-  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["?"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["?"]}], [{"k": "own"}, {"k": "eq", "rows": ["?"]}], [{"k": "own"}, {"k": "eq", "rows": ["?"]}], [{"k": "own"}, {"k": "eq", "rows": ["?"]}], [{"k": "own"}, {"k": "eq", "rows": ["724,900", "407,290"]}]]}
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["?"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["?"]}], [{"k": "own"}, {"k": "eq", "rows": ["??4,???"]}], [{"k": "own"}, {"k": "eq", "rows": ["??4,9??"]}], [{"k": "own"}, {"k": "eq", "rows": ["724,900"]}], [{"k": "own"}, {"k": "eq", "rows": ["724,900", "407,290"]}]]}
  }
 }

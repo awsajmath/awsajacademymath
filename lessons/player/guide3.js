@@ -652,7 +652,7 @@
   }
 
   /* ---------- A+: one Teach it box (Tim, 15 Dec; mockups /mnt/project-files/teach-it/mockups/, option B) ----------
-     Guide, top to bottom: Best tools (with the tools that are not in it after Class echo), Materials, then Teach it, always open and with
+     Guide, top to bottom: Best tools (with the tools that are not in it after Class echo), then Teach it, always open and with
      no switches: This problem + The Essential Point, Say (+ Teacher words, Students say), Ask, Steps, Look for · Watch for (a Watch for
      mistake that repeats the Look for mistake shows once, its Say under the ✗), Class echo. Class and tools is split up:
      This problem goes to Teach it, Tools to the Best tools row, Prerequisite check to Support (Access, Ready check), the lesson's
@@ -685,7 +685,7 @@
     const S = window.AwsajStems; if (S && S.numTools) S.numTools(row);
     return true;
   }
-  function teachFill(card, C, best, top, bestUp, matH, L) {
+  function teachFill(card, C, best, top, bestUp, L) {
     const q = x => card.querySelector(x);
     // This problem (from For the class) and The Essential Point
     const idea = q('.g3idea'), probStu = C.stu.filter(it => it.tag === PROB);
@@ -736,7 +736,6 @@
     const okT = fill('tools', more.lastChild, C.tools, best), okB = !bestUp && bestCopy(more.lastChild);
     if (okT || okB) { more.firstChild.textContent = okB && !okT ? 'Best tools:' : top ? 'More tools:' : 'Tools:'; card.before(more); }
     if (okT && bestUp && joinTools(top, more)) more.classList.add('g3joined');
-    if (matH) { const m = document.createElement('div'); m.className = 'g3own g3matw'; m.innerHTML = matH; card.before(m); }
     // This lesson (Tim, 15 Dec): the part's notes (Teaching route, Student sheet, Partner talk, ...) under Teach it
     const les = C.stu.filter(it => it.tag !== PROB && !PRE.test(it.tag));
     if (les.length) { const b = document.createElement('div'); b.className = 'g3own g3grpbox g3c-cls g3lesson'; b.setAttribute('role', 'group'); b.setAttribute('aria-label', 'This lesson');
@@ -765,7 +764,8 @@
     SUP.insertAdjacentHTML('beforeend', `<p class="g3sup-none">${h ? 'This slide has no supports.' : 'Go to a problem (tap it, or use the arrows) to see its supports.'}</p>`);
     supBadge(0);
   }
-  function supFill(SUP, C, best, label) {
+  // mat: the problem's Materials line, only here, right above Concrete/visual (Tim, 27 Dec: "put just in the support", "above concrete")
+  function supFill(SUP, C, best, label, mat) {
     // Tim, 15 Dec: shaded groups like the Guide's (green Access, purple This lesson); Concrete/visual first; no Your groups
     // line (ELL and Tier 2-3 both always show here); Prerequisite check and the lesson's notes come from For the class
     SUP.innerHTML = ''; SUP.appendChild(supHead(label));
@@ -776,11 +776,12 @@
       s.innerHTML = `<div class="g3sech"><span class="g3secn" role="heading" aria-level="5">${esc(name)}</span></div><div class="g3secb"></div>`; return s; };
     const pre = C.stu.filter(it => it.tag !== PROB && PRE.test(it.tag));
     const acc = box('access', 'Access');
+    if (mat) acc.insertAdjacentHTML('beforeend', `<p class="g3mat"><b>Materials:</b> ${esc(mat)}</p>`);
     [['cv', 'Concrete/visual', C.cv], ['pre', 'Ready check (prerequisite)', pre], ['ell', 'ELL access', C.ell], ['tier2', 'Tier 2-3 access', C.tier2],
       ['np', 'No writing access', C.np], ['stuck', 'If stuck', C.stuck]].forEach(([k, name, items]) => {
       const s = sec(k, name, 'access'); if (fill(k === 'pre' ? 'stu' : k, s.lastChild, items, best)) { acc.appendChild(s); n++; } });
     if (acc.children.length > 1) SUP.appendChild(acc);
-    if (!n) SUP.insertAdjacentHTML('beforeend', '<p class="g3sup-none">This problem has no supports yet.</p>');
+    if (!n && !mat) SUP.insertAdjacentHTML('beforeend', '<p class="g3sup-none">This problem has no supports yet.</p>');
     if (window.AwsajTensFirst) window.AwsajTensFirst.add(SUP);      // "Say the tens first", at the top of ELL access (tensfirst.js)
     supBadge(n);
   }
@@ -839,11 +840,10 @@
     const keep = S.filter((t, i) => { const W = [...stems(t)]; return i === S.length - 1 || /^(yes|no|true|false)\b/i.test(t) || W.filter(w => said.has(w)).length < W.length * .6; });
     return keep.length < S.length ? keep.join(' ') : ok;
   }
-  // mat: the problem's Materials line, only when it needs something; mustTop puts the buttons and Best tools over it (Tim, 27 Dec)
-  function mustCard(L, h, lab, mat) {
+  function mustCard(L, h, lab) {
     const M = mustLines(L, h), d = document.createElement('div'); d.className = 'g3own g3must'; d.dataset.words = M.words;
     let first = true; const box = (c, name, body) => { const t = `<div class="g3l g3m-${c}"><span class="g3k">${name}</span>${first ? lab : ''}${body}</div>`; first = false; return t; };
-    d.innerHTML = (mat ? `<p class="g3mmat"><b>Materials</b> <span>${esc(mat)}</span></p>` : '') + (L.stepLab ? `<div class="g3stepl" aria-live="polite">${esc(L.stepLab)}</div>` : '') +
+    d.innerHTML = (L.stepLab ? `<div class="g3stepl" aria-live="polite">${esc(L.stepLab)}</div>` : '') +
       (M.say ? box('say', 'Say', `<p>“${frHtml(sayDec(M.say))}”</p>`) : '') +
       (M.ask ? box('ask', 'Ask', `<p>“${frHtml(M.ask)}”</p>`) : '') +
       (M.ok ? box('ok', 'Look for', `<p><span class="g3i" aria-label="right">✓</span>${frHtml(M.ok)}</p>`) : '') +
@@ -964,7 +964,7 @@
     const barH = (bar ? bar.replace('<!--opt-->', '') : '') + (bar && L.stepLab ? `<div class="g3stepl" aria-live="polite">${esc(L.stepLab)}</div>` : '');
     let html = AP ? '<div class="g3gh2 g3th" role="heading" aria-level="3">Teach it</div><div class="g3idea"></div>' : barH;
     let first = true; const tag = n => { const t = `<span class="g3k">${n}</span>` + (first ? lab : ''); first = false; return t; };
-    // the problem's materials first, so they are out before the teacher starts it (A+: their own line over Teach it)
+    // the problem's materials first, so they are out before the teacher starts it (A+: in the Support tab only, supFill)
     const mat = matOf(h, label), matH = mat ? `<p class="g3mat"><b>Materials:</b> ${esc(mat)}</p>` : '';
     if (!AP) html += matH;
     if (L.say) html += `<div class="g3l g3-say">${tag('Say')}<p>“${frHtml(sayDec(L.say))}”</p></div>`;
@@ -1012,9 +1012,9 @@
     C.say = C.say.map(it => { const els = it.els.filter(e => { const x = e.querySelector && e.querySelector('.tws-tell'), hide = x && norm2(txt(x)).replace(/^tell students /, '') === norm2(L.say);
       if (hide) mv(e, document.createElement('div')); return !hide; }); return els.length ? Object.assign({}, it, { els }) : null; }).filter(Boolean);
     if (AP) {        // the short view beside the full one: the class on #guide shows one or the other
-      gHead.before(viewBar(gHead.querySelector('.g3fb'))); gHead.before(mustCard(L, h, lab, mat)); guide.classList.toggle('g3mustv', isMust());
+      gHead.before(viewBar(gHead.querySelector('.g3fb'))); gHead.before(mustCard(L, h, lab)); guide.classList.toggle('g3mustv', isMust());
     }
-    if (AP) { teachFill(card, C, best, top, bestUp, matH, L); mustTop(document.querySelector('#guide .g3must'), top); supFill(SUP, C, best, label); finish(gb, card, top, guide, SUP, fk); return; }
+    if (AP) { teachFill(card, C, best, top, bestUp, L); mustTop(document.querySelector('#guide .g3must'), top); supFill(SUP, C, best, label, mat); finish(gb, card, top, guide, SUP, fk); return; }
     // the Guide part: Your groups, then each section switched on
     const up = document.createElement('div'); up.className = 'g3own g3up';
     const has = {};
@@ -1049,7 +1049,7 @@
       if (n || above.length) more.appendChild(box);
     });
     up.after(more);
-    if (SUP) supFill(SUP, C, best, label);
+    if (SUP) supFill(SUP, C, best, label, mat);
     finish(gb, card, top, guide, SUP || up, fk);
   }
   function finish(gb, card, top, guide, gw, fk) {

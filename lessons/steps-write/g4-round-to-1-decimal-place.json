@@ -284,7 +284,7 @@
    "3.47 rounds up to 3.5"
   ],
   "answer": "3.47 rounds up to 3.5 · 4.37 rounds up to 4.4. These are the only 2 ways. The hundredths digit must be 7.",
-  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["?.?? rounds up to ?"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["?.?? rounds up to ?"]}], [{"k": "own"}, {"k": "eq", "rows": ["?.?7 rounds up to ?"]}], [{"k": "own"}, {"k": "eq", "rows": ["?.?7 rounds up to 3.5"]}], [{"k": "own"}, {"k": "eq", "rows": ["3.47 rounds up to 3.5", "4.37 rounds up to 4.4"]}]]}
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["?.?? rounds up to ?"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["?.?? rounds up to ?"]}], [{"k": "own"}, {"k": "eq", "rows": ["?.?7 rounds up to ?"]}], [{"k": "own"}, {"k": "eq", "rows": ["3.47 rounds up to ?"]}], [{"k": "own"}, {"k": "eq", "rows": ["3.47 rounds up to 3.5", "4.37 rounds up to 4.4"]}]]}
  },
  "youdo-7": {
   "asks": {"n": 6, "2": "Look at 6. Is it 4 or less, or 5 or more?"},
