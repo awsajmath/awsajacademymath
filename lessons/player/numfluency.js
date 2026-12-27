@@ -510,11 +510,12 @@ html.nf-over :is(#navResBox,#navPrintBox,#lyMap,#sbMore,#apSet,#stPanel){z-index
   let TODAY = null, tdSeen = -1;
   const loadToday = () => TODAY || !slug || !TODAY_G.includes(GID) ? Promise.resolve() : fetch(DIR + 'fluency/today-' + GID + '.json').then(r => r.ok ? r.json() : null).catch(() => null).then(d => d && Object.prototype.hasOwnProperty.call(d, slug) ? tdUse(d[slug]) : null);
   // take a lesson's problems; its card or pictures may be the grade's own: nftoday-<grade>.js, on top of nfcards.js
+  const tdOwn = {};
   function tdUse(raw) {
     return loadCards().then(() => {
       const C = window.AwsajNFCards; if (!C) return;
       const d = C.unpack(raw), own = !C.has(d.card[0]) || d.sets.flat().some(x => x[2] && x[2].g && x[2].g.k === 'pic' && !C.hasPic(x[2].g.n));
-      return (own ? new Promise(ok => { const sc = document.createElement('script'); sc.src = DIR + 'nftoday-' + GID + '.js'; sc.onload = () => ok(true); sc.onerror = () => ok(false); document.body.appendChild(sc); }) : Promise.resolve(true)).then(good => { TODAY = good ? d : null; tdSeen = -1; });
+      return (own ? tdOwn[GID] || (tdOwn[GID] = new Promise(ok => { const sc = document.createElement('script'); sc.src = DIR + 'nftoday-' + GID + '.js'; sc.onload = () => ok(true); sc.onerror = () => { delete tdOwn[GID]; ok(false); }; document.body.appendChild(sc); })) : Promise.resolve(true)).then(good => { TODAY = good ? d : null; tdSeen = -1; });
     });
   }
   const tdOn = () => !!(TODAY && SET.tfirst && picks.length === 1 && picks[0].k === 'L' && picks[0].g === GID && drillOf() !== 'chain');
