@@ -1,0 +1,702 @@
+{
+ "wedo-0": {
+  "goal": "We find: the number at the arrow.",
+  "steps": [
+   "The line starts at 0 and ends at 100. Each jump is 10.",
+   "Count the jumps in 10s: 10, 20, 30, 40, 50, 60.",
+   "The arrow is at 60."
+  ],
+  "why": "The marks go up in 10s.",
+  "say": [
+   "Each jump is 10.",
+   "Count in 10s to the arrow.",
+   "The arrow is at 60."
+  ],
+  "answer": "The arrow is at 60.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   {
+    "k": "gk",
+    "p": [
+     [
+      "nl",
+      0,
+      100,
+      10,
+      {
+       "j": [
+        [
+         0,
+         10,
+         ""
+        ],
+        [
+         10,
+         20,
+         ""
+        ],
+        [
+         20,
+         30,
+         ""
+        ],
+        [
+         30,
+         40,
+         ""
+        ],
+        [
+         40,
+         50,
+         ""
+        ],
+        [
+         50,
+         60,
+         ""
+        ]
+       ],
+       "l": [
+        0,
+        100
+       ]
+      }
+     ]
+    ]
+   },
+   {
+    "k": "gk",
+    "p": [
+     [
+      "nl",
+      0,
+      100,
+      10,
+      {
+       "j": [
+        [
+         0,
+         10,
+         ""
+        ],
+        [
+         10,
+         20,
+         ""
+        ],
+        [
+         20,
+         30,
+         ""
+        ],
+        [
+         30,
+         40,
+         ""
+        ],
+        [
+         40,
+         50,
+         ""
+        ],
+        [
+         50,
+         60,
+         ""
+        ]
+       ],
+       "m": {
+        "60": "b"
+       },
+       "l": [
+        0,
+        100
+       ]
+      }
+     ]
+    ]
+   }
+  ]
+ },
+ "wedo-1": {
+  "goal": "We find: how many more make 50.",
+  "steps": [
+   "46 has 6 ones.",
+   "6 and 4 make 10 ones.",
+   "46 + 4 = 50. The answer is 4."
+  ],
+  "why": "10 ones make the next ten.",
+  "say": [
+   "Look at the ones: 6.",
+   "6 and 4 make 10.",
+   "4 more make 50."
+  ],
+  "answer": "4 more make 50.",
+  "keep": [
+   {
+    "k": "gk",
+    "p": [
+     [
+      "b10",
+      0,
+      4,
+      6,
+      {}
+     ]
+    ]
+   },
+   {
+    "k": "gk",
+    "p": [
+     [
+      "b10",
+      0,
+      4,
+      6,
+      {
+       "a": [
+        0,
+        0,
+        4
+       ]
+      }
+     ]
+    ]
+   },
+   [
+    {
+     "k": "gk",
+     "p": [
+      [
+       "nl",
+       40,
+       50,
+       1,
+       {
+        "j": [
+         [
+          46,
+          50,
+          "+4"
+         ]
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "k": "gk",
+     "p": [
+      [
+       "eq",
+       "46 + [4] = 50",
+       34
+      ]
+     ]
+    }
+   ]
+  ]
+ },
+ "wedo-2": {
+  "goal": "We find: the shape with equal parts.",
+  "steps": [
+   "Look at the parts of each shape.",
+   "A: not equal. B: 4 equal parts. C: not equal.",
+   "Equal parts are the same size. Circle B."
+  ],
+  "why": "Equal parts are the same size.",
+  "say": [
+   "Look at the parts.",
+   "Equal means the same size.",
+   "Circle B."
+  ],
+  "answer": "Circle B.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   {
+    "k": "gk",
+    "p": [
+     [
+      "tbl",
+      [
+       [
+        "Shape",
+        "The parts"
+       ],
+       [
+        "A",
+        "not equal"
+       ],
+       [
+        "B",
+        "4 equal parts"
+       ],
+       [
+        "C",
+        "not equal"
+       ]
+      ],
+      {
+       "hl": [
+        [
+         2,
+         1
+        ]
+       ]
+      }
+     ]
+    ]
+   },
+   {
+    "k": "own",
+    "marks": [
+     [
+      "ring",
+      297.1,
+      111.8,
+      41.9,
+      38.4,
+      "r"
+     ]
+    ]
+   }
+  ]
+ },
+ "wedo-3": {
+  "goal": "We find: how many children like tennis.",
+  "steps": [
+   "Find the word tennis.",
+   "Count the blocks over it: 6.",
+   "6 children like tennis."
+  ],
+  "why": "Find the right row first. Then find the number.",
+  "say": [
+   "Find the word tennis.",
+   "Count the blocks.",
+   "6 children like tennis."
+  ],
+  "answer": "6 children like tennis.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   {
+    "k": "gk",
+    "p": [
+     [
+      "bar",
+      [
+       [
+        "tennis",
+        [
+         [
+          1,
+          "",
+          "y"
+         ],
+         [
+          1,
+          "",
+          "y"
+         ],
+         [
+          1,
+          "",
+          "y"
+         ],
+         [
+          1,
+          "",
+          "y"
+         ],
+         [
+          1,
+          "",
+          "y"
+         ],
+         [
+          1,
+          "",
+          "y"
+         ]
+        ]
+       ]
+      ]
+     ]
+    ]
+   },
+   [
+    {
+     "k": "gk",
+     "p": [
+      [
+       "bar",
+       [
+        [
+         "tennis",
+         [
+          [
+           1,
+           "",
+           "y"
+          ],
+          [
+           1,
+           "",
+           "y"
+          ],
+          [
+           1,
+           "",
+           "y"
+          ],
+          [
+           1,
+           "",
+           "y"
+          ],
+          [
+           1,
+           "",
+           "y"
+          ],
+          [
+           1,
+           "",
+           "y"
+          ]
+         ]
+        ]
+       ]
+      ]
+     ]
+    },
+    {
+     "k": "gk",
+     "p": [
+      [
+       "eq",
+       "[6] children",
+       34
+      ]
+     ]
+    }
+   ]
+  ]
+ },
+ "youdo-0": {
+  "goal": "We find: how many more make 80.",
+  "steps": [
+   "72 has 2 ones.",
+   "2 and 8 make 10 ones.",
+   "72 + 8 = 80. The answer is 8."
+  ],
+  "why": "10 ones make the next ten.",
+  "say": [
+   "Look at the ones: 2.",
+   "2 and 8 make 10.",
+   "8 more make 80."
+  ],
+  "answer": "8 more make 80.",
+  "keep": [
+   {
+    "k": "gk",
+    "p": [
+     [
+      "b10",
+      0,
+      7,
+      2,
+      {}
+     ]
+    ]
+   },
+   {
+    "k": "gk",
+    "p": [
+     [
+      "b10",
+      0,
+      7,
+      2,
+      {
+       "a": [
+        0,
+        0,
+        8
+       ]
+      }
+     ]
+    ]
+   },
+   [
+    {
+     "k": "gk",
+     "p": [
+      [
+       "nl",
+       70,
+       80,
+       1,
+       {
+        "j": [
+         [
+          72,
+          80,
+          "+8"
+         ]
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "k": "gk",
+     "p": [
+      [
+       "eq",
+       "72 + [8] = 80",
+       34
+      ]
+     ]
+    }
+   ]
+  ]
+ },
+ "youdo-1": {
+  "goal": "We find: how many children like cake or fruit.",
+  "steps": [
+   "Read the graph: cake 4, fruit 8.",
+   "Put them together: 4 + 8.",
+   "4 + 8 = 12. 12 children like cake or fruit."
+  ],
+  "why": "Find the right row first. Then find the number.",
+  "say": [
+   "Read the 2 numbers.",
+   "Put them together.",
+   "4 + 8 is 12."
+  ],
+  "answer": "4 + 8 is 12.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   {
+    "k": "gk",
+    "p": [
+     [
+      "bar",
+      [
+       [
+        "",
+        [
+         [
+          4,
+          4,
+          "y"
+         ],
+         [
+          8,
+          8,
+          "o"
+         ]
+        ]
+       ]
+      ],
+      {
+       "top": "?"
+      }
+     ]
+    ]
+   },
+   [
+    {
+     "k": "gk",
+     "p": [
+      [
+       "bar",
+       [
+        [
+         "",
+         [
+          [
+           4,
+           4,
+           "y"
+          ],
+          [
+           8,
+           8,
+           "o"
+          ]
+         ]
+        ]
+       ],
+       {
+        "top": "12"
+       }
+      ]
+     ]
+    },
+    {
+     "k": "gk",
+     "p": [
+      [
+       "eq",
+       "4 + 8 = [12]",
+       34
+      ]
+     ]
+    }
+   ]
+  ]
+ },
+ "youdo-2": {
+  "goal": "We find: the 2 missing numbers.",
+  "steps": [
+   "The numbers go up in 10s: 20, 30.",
+   "30 and 10 more is 40.",
+   "40 and 10 more is 50. The numbers are 40 and 50."
+  ],
+  "why": "Each mark is 10 more.",
+  "say": [
+   "Count in 10s.",
+   "After 30 comes 40.",
+   "The numbers are 40 and 50."
+  ],
+  "answer": "The numbers are 40 and 50.",
+  "keep": [
+   {
+    "k": "gk",
+    "p": [
+     [
+      "nl",
+      20,
+      60,
+      10,
+      {
+       "j": [
+        [
+         20,
+         30,
+         "+10"
+        ]
+       ],
+       "m": {
+        "40": "?",
+        "50": "?"
+       }
+      }
+     ]
+    ]
+   },
+   {
+    "k": "gk",
+    "p": [
+     [
+      "nl",
+      20,
+      60,
+      10,
+      {
+       "j": [
+        [
+         30,
+         40,
+         "+10"
+        ]
+       ],
+       "m": {
+        "40": "b",
+        "50": "?"
+       }
+      }
+     ]
+    ]
+   },
+   {
+    "k": "gk",
+    "p": [
+     [
+      "nl",
+      20,
+      60,
+      10,
+      {
+       "j": [
+        [
+         30,
+         40,
+         "+10"
+        ],
+        [
+         40,
+         50,
+         "+10"
+        ]
+       ],
+       "m": {
+        "40": "b",
+        "50": "b"
+       }
+      }
+     ]
+    ]
+   }
+  ]
+ },
+ "youdo-3": {
+  "goal": "We find: how many equal parts there are.",
+  "steps": [
+   "Look: all the parts are the same size.",
+   "Count around: 1, 2, 3, 4.",
+   "There are 4 equal parts."
+  ],
+  "why": "Equal parts are the same size.",
+  "say": [
+   "The parts are the same size.",
+   "Count each part once.",
+   "There are 4 equal parts."
+  ],
+  "answer": "There are 4 equal parts.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   {
+    "k": "gk",
+    "p": [
+     [
+      "pie",
+      [
+       4,
+       4,
+       "4 parts",
+       "o"
+      ]
+     ]
+    ]
+   },
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "gk",
+     "p": [
+      [
+       "eq",
+       "[4] equal parts",
+       34
+      ]
+     ]
+    }
+   ]
+  ]
+ }
+}

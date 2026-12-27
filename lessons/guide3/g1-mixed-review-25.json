@@ -1,0 +1,95 @@
+{
+ "slug": "g1-mixed-review-25",
+ "slides": [
+  {
+   "n": 1,
+   "say": "Today we solve 8 new problems from 4 old lessons.",
+   "ask": "What do we do first with a new problem?",
+   "look_for": {
+    "right": "We read it and say what we need to find.",
+    "mistake": "Adds the numbers before reading."
+   }
+  },
+  {
+   "n": 2,
+   "say": "We need to find the number in the picture.",
+   "ask": "What makes 1 ten?",
+   "look_for": {
+    "right": "5 tens and 4 ones. 54",
+    "mistake": "Writes 45: puts the ones first."
+   }
+  },
+  {
+   "n": 3,
+   "say": "We need to find the missing number.",
+   "ask": "Do we know the whole?",
+   "look_for": {
+    "right": "5",
+    "mistake": "Adds: 8 + 13 = 21."
+   }
+  },
+  {
+   "n": 4,
+   "say": "We need to find all the shapes with 4 sides.",
+   "ask": "What do we count on each shape?",
+   "look_for": {
+    "right": "A and C",
+    "mistake": "Picks by the size or the color."
+   }
+  },
+  {
+   "n": 5,
+   "say": "We need to find the time on the clock.",
+   "ask": "Which hand tells the hour?",
+   "look_for": {
+    "right": "4 o’clock",
+    "mistake": "Writes 12 o’clock: reads the long hand."
+   }
+  },
+  {
+   "n": 6,
+   "say": "We need to find the time on the clock.",
+   "ask": "Which hand tells the hour?",
+   "look_for": {
+    "right": "half past 8",
+    "mistake": "Writes half past 9: reads the next hour."
+   }
+  },
+  {
+   "n": 7,
+   "say": "We need to find all the shapes with 3 sides.",
+   "ask": "What do we count on each shape?",
+   "look_for": {
+    "right": "B and C",
+    "mistake": "Picks by the size or the color."
+   }
+  },
+  {
+   "n": 8,
+   "say": "We need to find the number in the picture.",
+   "ask": "What makes 1 ten?",
+   "look_for": {
+    "right": "3 tens and 6 ones. 36",
+    "mistake": "Writes 63: puts the ones first."
+   }
+  },
+  {
+   "n": 9,
+   "say": "We need to find the missing number.",
+   "ask": "Do we know the whole?",
+   "look_for": {
+    "right": "12",
+    "mistake": "Subtracts: 8 − 4 = 4."
+   }
+  },
+  {
+   "n": 10,
+   "say": "Check your work and fix 1 problem with a colored pen.",
+   "ask": "Which problem was hard for you?",
+   "look_for": {
+    "right": "5: half past 8 · 6: B and C · 7: 3 tens and 6 ones. 36 · 8: 12",
+    "mistake": "Misses 2 problems from the same old lesson: teach that lesson again."
+   }
+  }
+ ]
+}

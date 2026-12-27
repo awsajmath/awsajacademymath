@@ -1,0 +1,672 @@
+{
+ "wedo-0": {
+  "goal": "We find: the number at the arrow.",
+  "steps": [
+   "The line starts at 40. Each jump is 1.",
+   "Count on from 40: 41, 42, 43, 44, 45, 46.",
+   "The arrow is at 46."
+  ],
+  "why": "From 40 to 50 there are 10 small jumps.",
+  "say": [
+   "Start at 40.",
+   "Count on in 1s.",
+   "The arrow is at 46."
+  ],
+  "answer": "The arrow is at 46.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   {
+    "k": "gk",
+    "p": [
+     [
+      "nl",
+      40,
+      50,
+      1,
+      {
+       "j": [
+        [
+         40,
+         41,
+         ""
+        ],
+        [
+         41,
+         42,
+         ""
+        ],
+        [
+         42,
+         43,
+         ""
+        ],
+        [
+         43,
+         44,
+         ""
+        ],
+        [
+         44,
+         45,
+         ""
+        ],
+        [
+         45,
+         46,
+         ""
+        ]
+       ],
+       "l": [
+        40,
+        50
+       ]
+      }
+     ]
+    ]
+   },
+   {
+    "k": "gk",
+    "p": [
+     [
+      "nl",
+      40,
+      50,
+      1,
+      {
+       "j": [
+        [
+         40,
+         41,
+         ""
+        ],
+        [
+         41,
+         42,
+         ""
+        ],
+        [
+         42,
+         43,
+         ""
+        ],
+        [
+         43,
+         44,
+         ""
+        ],
+        [
+         44,
+         45,
+         ""
+        ],
+        [
+         45,
+         46,
+         ""
+        ]
+       ],
+       "l": [
+        40,
+        50
+       ],
+       "m": {
+        "46": "b"
+       }
+      }
+     ]
+    ]
+   }
+  ]
+ },
+ "wedo-1": {
+  "goal": "We find: how many triangles make the shape.",
+  "steps": [
+   "Look at the lines inside the shape.",
+   "Count the triangles: 1, 2, 3, 4, 5, 6.",
+   "6 triangles make the hexagon."
+  ],
+  "why": "Small shapes can make a big shape.",
+  "say": [
+   "Look at the lines inside.",
+   "Count the triangles.",
+   "6 triangles make the hexagon."
+  ],
+  "answer": "6 triangles make the hexagon.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   {
+    "k": "gk",
+    "p": [
+     [
+      "cu",
+      [
+       [
+        6,
+        "g"
+       ]
+      ],
+      {
+       "lab": "6 triangles"
+      }
+     ]
+    ]
+   },
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "gk",
+     "p": [
+      [
+       "eq",
+       "[6] triangles",
+       34
+      ]
+     ]
+    }
+   ]
+  ]
+ },
+ "wedo-2": {
+  "goal": "We find: how many more make 10.",
+  "steps": [
+   "There are 6 counters.",
+   "Count the empty boxes: 4.",
+   "6 + 4 = 10. The answer is 4."
+  ],
+  "why": "The 2 parts make 10.",
+  "say": [
+   "A full frame is 10.",
+   "We have 6.",
+   "4 more make 10."
+  ],
+  "answer": "4 more make 10.",
+  "keep": [
+   {
+    "k": "gk",
+    "p": [
+     [
+      "tf",
+      6,
+      0
+     ]
+    ]
+   },
+   {
+    "k": "gk",
+    "p": [
+     [
+      "tf",
+      6,
+      4
+     ]
+    ]
+   },
+   [
+    {
+     "k": "gk",
+     "p": [
+      [
+       "tf",
+       6,
+       4
+      ]
+     ]
+    },
+    {
+     "k": "gk",
+     "p": [
+      [
+       "eq",
+       "6 + [4] = 10",
+       34
+      ]
+     ]
+    }
+   ]
+  ]
+ },
+ "wedo-3": {
+  "goal": "We find: the lengths from shortest to longest.",
+  "steps": [
+   "Read the lengths: A is 6, B is 4, C is 9.",
+   "The shortest is B: 4. The longest is C: 9.",
+   "The order is 4, 6, 9."
+  ],
+  "why": "Compare the numbers to put the lines in order.",
+  "say": [
+   "4 is the shortest.",
+   "9 is the longest.",
+   "4, 6, 9."
+  ],
+  "answer": "4, 6, 9.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   {
+    "k": "gk",
+    "p": [
+     [
+      "bar",
+      [
+       [
+        "B",
+        [
+         [
+          4,
+          4,
+          "b"
+         ]
+        ]
+       ],
+       [
+        "A",
+        [
+         [
+          6,
+          6,
+          "b"
+         ]
+        ]
+       ],
+       [
+        "C",
+        [
+         [
+          9,
+          9,
+          "b"
+         ]
+        ]
+       ]
+      ]
+     ]
+    ]
+   },
+   [
+    {
+     "k": "gk",
+     "p": [
+      [
+       "bar",
+       [
+        [
+         "B",
+         [
+          [
+           4,
+           4,
+           "b"
+          ]
+         ]
+        ],
+        [
+         "A",
+         [
+          [
+           6,
+           6,
+           "b"
+          ]
+         ]
+        ],
+        [
+         "C",
+         [
+          [
+           9,
+           9,
+           "b"
+          ]
+         ]
+        ]
+       ]
+      ]
+     ]
+    },
+    {
+     "k": "gk",
+     "p": [
+      [
+       "eq",
+       "[4], [6], [9]",
+       34
+      ]
+     ]
+    }
+   ]
+  ]
+ },
+ "youdo-0": {
+  "goal": "We find: how many more make 10.",
+  "steps": [
+   "There are 2 counters.",
+   "Count the empty boxes: 8.",
+   "2 + 8 = 10. The answer is 8."
+  ],
+  "why": "The 2 parts make 10.",
+  "say": [
+   "A full frame is 10.",
+   "We have 2.",
+   "8 more make 10."
+  ],
+  "answer": "8 more make 10.",
+  "keep": [
+   {
+    "k": "gk",
+    "p": [
+     [
+      "tf",
+      2,
+      0
+     ]
+    ]
+   },
+   {
+    "k": "gk",
+    "p": [
+     [
+      "tf",
+      2,
+      8
+     ]
+    ]
+   },
+   [
+    {
+     "k": "gk",
+     "p": [
+      [
+       "tf",
+       2,
+       8
+      ]
+     ]
+    },
+    {
+     "k": "gk",
+     "p": [
+      [
+       "eq",
+       "2 + [8] = 10",
+       34
+      ]
+     ]
+    }
+   ]
+  ]
+ },
+ "youdo-1": {
+  "goal": "We find: the lengths from longest to shortest.",
+  "steps": [
+   "Read the lengths: A is 8, B is 10, C is 5.",
+   "The longest is B: 10. The shortest is C: 5.",
+   "The order is 10, 8, 5."
+  ],
+  "why": "Compare the numbers to put the lines in order.",
+  "say": [
+   "10 is the longest.",
+   "5 is the shortest.",
+   "10, 8, 5."
+  ],
+  "answer": "10, 8, 5.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   {
+    "k": "gk",
+    "p": [
+     [
+      "bar",
+      [
+       [
+        "B",
+        [
+         [
+          10,
+          10,
+          "b"
+         ]
+        ]
+       ],
+       [
+        "A",
+        [
+         [
+          8,
+          8,
+          "b"
+         ]
+        ]
+       ],
+       [
+        "C",
+        [
+         [
+          5,
+          5,
+          "b"
+         ]
+        ]
+       ]
+      ]
+     ]
+    ]
+   },
+   [
+    {
+     "k": "gk",
+     "p": [
+      [
+       "bar",
+       [
+        [
+         "B",
+         [
+          [
+           10,
+           10,
+           "b"
+          ]
+         ]
+        ],
+        [
+         "A",
+         [
+          [
+           8,
+           8,
+           "b"
+          ]
+         ]
+        ],
+        [
+         "C",
+         [
+          [
+           5,
+           5,
+           "b"
+          ]
+         ]
+        ]
+       ]
+      ]
+     ]
+    },
+    {
+     "k": "gk",
+     "p": [
+      [
+       "eq",
+       "[10], [8], [5]",
+       34
+      ]
+     ]
+    }
+   ]
+  ]
+ },
+ "youdo-2": {
+  "goal": "We find: how many squares make the shape.",
+  "steps": [
+   "Look at the lines inside the shape.",
+   "Count the squares: 1, 2, 3, 4.",
+   "4 squares make the shape."
+  ],
+  "why": "Small shapes can make a big shape.",
+  "say": [
+   "Look at the lines inside.",
+   "Count the squares.",
+   "4 squares make the shape."
+  ],
+  "answer": "4 squares make the shape.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   {
+    "k": "gk",
+    "p": [
+     [
+      "cu",
+      [
+       [
+        4,
+        "b"
+       ]
+      ],
+      {
+       "lab": "4 squares"
+      }
+     ]
+    ]
+   },
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "gk",
+     "p": [
+      [
+       "eq",
+       "[4] squares",
+       34
+      ]
+     ]
+    }
+   ]
+  ]
+ },
+ "youdo-3": {
+  "goal": "We find: the number at the arrow.",
+  "steps": [
+   "The line starts at 80. Each jump is 1.",
+   "Count on from 80: 81, 82, 83, 84.",
+   "The arrow is at 84."
+  ],
+  "why": "From 80 to 90 there are 10 small jumps.",
+  "say": [
+   "Start at 80.",
+   "Count on in 1s.",
+   "The arrow is at 84."
+  ],
+  "answer": "The arrow is at 84.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   {
+    "k": "gk",
+    "p": [
+     [
+      "nl",
+      80,
+      90,
+      1,
+      {
+       "j": [
+        [
+         80,
+         81,
+         ""
+        ],
+        [
+         81,
+         82,
+         ""
+        ],
+        [
+         82,
+         83,
+         ""
+        ],
+        [
+         83,
+         84,
+         ""
+        ]
+       ],
+       "l": [
+        80,
+        90
+       ]
+      }
+     ]
+    ]
+   },
+   {
+    "k": "gk",
+    "p": [
+     [
+      "nl",
+      80,
+      90,
+      1,
+      {
+       "j": [
+        [
+         80,
+         81,
+         ""
+        ],
+        [
+         81,
+         82,
+         ""
+        ],
+        [
+         82,
+         83,
+         ""
+        ],
+        [
+         83,
+         84,
+         ""
+        ]
+       ],
+       "l": [
+        80,
+        90
+       ],
+       "m": {
+        "84": "b"
+       }
+      }
+     ]
+    ]
+   }
+  ]
+ }
+}

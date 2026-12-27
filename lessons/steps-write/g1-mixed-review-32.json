@@ -1,0 +1,661 @@
+{
+ "wedo-0": {
+  "goal": "We find: the next 2 numbers.",
+  "steps": [
+   "The numbers go up in 5s.",
+   "30 + 5 = 35.",
+   "35 + 5 = 40. The numbers are 35 and 40."
+  ],
+  "why": "Add 5 each time.",
+  "say": [
+   "Count in 5s.",
+   "Add 5 each time.",
+   "Next come 35 and 40."
+  ],
+  "answer": "Next come 35 and 40.",
+  "keep": [
+   {
+    "k": "gk",
+    "p": [
+     [
+      "trk",
+      [
+       20,
+       25,
+       30,
+       "?",
+       "?"
+      ],
+      {
+       "j": "+5"
+      }
+     ]
+    ]
+   },
+   {
+    "k": "gk",
+    "p": [
+     [
+      "trk",
+      [
+       20,
+       25,
+       30,
+       35,
+       "?"
+      ],
+      {
+       "now": 3,
+       "j": "+5"
+      }
+     ]
+    ]
+   },
+   {
+    "k": "gk",
+    "p": [
+     [
+      "trk",
+      [
+       20,
+       25,
+       30,
+       35,
+       40
+      ],
+      {
+       "now": [
+        3,
+        4
+       ],
+       "j": "+5"
+      }
+     ]
+    ]
+   }
+  ]
+ },
+ "wedo-1": {
+  "goal": "We find: 20 + 60.",
+  "steps": [
+   "We know 2 + 6 = 8.",
+   "20 is 2 tens. 60 is 6 tens.",
+   "2 tens + 6 tens = 8 tens. 20 + 60 = 80."
+  ],
+  "why": "The ones fact helps with the tens fact.",
+  "say": [
+   "2 + 6 = 8.",
+   "2 tens + 6 tens.",
+   "The answer is 80."
+  ],
+  "answer": "The answer is 80.",
+  "keep": [
+   {
+    "k": "gk",
+    "p": [
+     [
+      "cu",
+      [
+       [
+        2,
+        "r"
+       ],
+       [
+        6,
+        "b"
+       ]
+      ]
+     ]
+    ]
+   },
+   {
+    "k": "gk",
+    "p": [
+     [
+      "b10",
+      0,
+      2,
+      0,
+      {
+       "a": [
+        0,
+        6,
+        0
+       ]
+      }
+     ]
+    ]
+   },
+   [
+    {
+     "k": "gk",
+     "p": [
+      [
+       "b10",
+       0,
+       2,
+       0,
+       {
+        "a": [
+         0,
+         6,
+         0
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "k": "gk",
+     "p": [
+      [
+       "eq",
+       "2 + 6 = 8",
+       34
+      ],
+      [
+       "eq",
+       "20 + 60 = [80]",
+       34
+      ]
+     ]
+    }
+   ]
+  ]
+ },
+ "wedo-2": {
+  "goal": "We find: one fourth of 16.",
+  "steps": [
+   "There are 16 counters.",
+   "One fourth means 4 equal groups.",
+   "16 in 4 equal groups is 4 in each. The answer is 4."
+  ],
+  "why": "The groups have the same number.",
+  "say": [
+   "Make 4 equal groups.",
+   "Count 1 group.",
+   "There are 4 in each group."
+  ],
+  "answer": "There are 4 in each group.",
+  "keep": [
+   {
+    "k": "gk",
+    "p": [
+     [
+      "cu",
+      [
+       [
+        16,
+        "r"
+       ]
+      ]
+     ]
+    ]
+   },
+   {
+    "k": "gk",
+    "p": [
+     [
+      "grp",
+      4,
+      4,
+      {}
+     ]
+    ]
+   },
+   {
+    "k": "gk",
+    "p": [
+     [
+      "grp",
+      4,
+      4,
+      {
+       "lab": "4"
+      }
+     ]
+    ]
+   }
+  ]
+ },
+ "wedo-3": {
+  "goal": "We find: how many minutes go by.",
+  "steps": [
+   "The long hand goes halfway around the clock.",
+   "Count in 5s: 5, 10, 15 ... 30.",
+   "Half an hour is 30 minutes."
+  ],
+  "why": "1 time around the clock is 60 minutes.",
+  "say": [
+   "The long hand goes halfway.",
+   "Count in 5s.",
+   "Half an hour is 30 minutes."
+  ],
+  "answer": "Half an hour is 30 minutes.",
+  "keep": [
+   {
+    "k": "gk",
+    "p": [
+     [
+      "clk",
+      2,
+      30,
+      {
+       "a": [
+        0,
+        30
+       ]
+      }
+     ]
+    ]
+   },
+   {
+    "k": "gk",
+    "p": [
+     [
+      "nl",
+      0,
+      60,
+      5,
+      {
+       "j": [
+        [
+         0,
+         5,
+         ""
+        ],
+        [
+         5,
+         10,
+         ""
+        ],
+        [
+         10,
+         15,
+         ""
+        ],
+        [
+         15,
+         20,
+         ""
+        ],
+        [
+         20,
+         25,
+         ""
+        ],
+        [
+         25,
+         30,
+         ""
+        ]
+       ],
+       "l": 10
+      }
+     ]
+    ]
+   },
+   {
+    "k": "gk",
+    "p": [
+     [
+      "clk",
+      2,
+      30,
+      {
+       "a": [
+        0,
+        30
+       ],
+       "lab": "30 minutes"
+      }
+     ]
+    ]
+   }
+  ]
+ },
+ "youdo-0": {
+  "goal": "We find: 80 − 20.",
+  "steps": [
+   "We know 8 − 2 = 6.",
+   "80 is 8 tens. 20 is 2 tens.",
+   "8 tens − 2 tens = 6 tens. 80 − 20 = 60."
+  ],
+  "why": "The ones fact helps with the tens fact.",
+  "say": [
+   "8 − 2 = 6.",
+   "8 tens − 2 tens.",
+   "The answer is 60."
+  ],
+  "answer": "The answer is 60.",
+  "keep": [
+   {
+    "k": "gk",
+    "p": [
+     [
+      "cu",
+      [
+       [
+        8,
+        "r"
+       ]
+      ],
+      {
+       "x": 2
+      }
+     ]
+    ]
+   },
+   {
+    "k": "gk",
+    "p": [
+     [
+      "b10",
+      0,
+      8,
+      0,
+      {
+       "x": [
+        0,
+        2,
+        0
+       ]
+      }
+     ]
+    ]
+   },
+   [
+    {
+     "k": "gk",
+     "p": [
+      [
+       "b10",
+       0,
+       8,
+       0,
+       {
+        "x": [
+         0,
+         2,
+         0
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "k": "gk",
+     "p": [
+      [
+       "eq",
+       "8 − 2 = 6",
+       34
+      ],
+      [
+       "eq",
+       "80 − 20 = [60]",
+       34
+      ]
+     ]
+    }
+   ]
+  ]
+ },
+ "youdo-1": {
+  "goal": "We find: how many minutes go by.",
+  "steps": [
+   "The long hand goes all the way around the clock.",
+   "Count in 5s: 5, 10, 15 ... 60.",
+   "1 hour is 60 minutes."
+  ],
+  "why": "1 time around the clock is 60 minutes.",
+  "say": [
+   "The long hand goes all the way.",
+   "Count in 5s.",
+   "1 hour is 60 minutes."
+  ],
+  "answer": "1 hour is 60 minutes.",
+  "keep": [
+   {
+    "k": "gk",
+    "p": [
+     [
+      "clk",
+      4,
+      0,
+      {
+       "a": [
+        0,
+        60
+       ]
+      }
+     ]
+    ]
+   },
+   {
+    "k": "gk",
+    "p": [
+     [
+      "nl",
+      0,
+      60,
+      5,
+      {
+       "j": [
+        [
+         0,
+         5,
+         ""
+        ],
+        [
+         5,
+         10,
+         ""
+        ],
+        [
+         10,
+         15,
+         ""
+        ],
+        [
+         15,
+         20,
+         ""
+        ],
+        [
+         20,
+         25,
+         ""
+        ],
+        [
+         25,
+         30,
+         ""
+        ],
+        [
+         30,
+         35,
+         ""
+        ],
+        [
+         35,
+         40,
+         ""
+        ],
+        [
+         40,
+         45,
+         ""
+        ],
+        [
+         45,
+         50,
+         ""
+        ],
+        [
+         50,
+         55,
+         ""
+        ],
+        [
+         55,
+         60,
+         ""
+        ]
+       ],
+       "l": 10
+      }
+     ]
+    ]
+   },
+   {
+    "k": "gk",
+    "p": [
+     [
+      "clk",
+      5,
+      0,
+      {
+       "a": [
+        0,
+        60
+       ],
+       "lab": "60 minutes"
+      }
+     ]
+    ]
+   }
+  ]
+ },
+ "youdo-2": {
+  "goal": "We find: the next 2 numbers.",
+  "steps": [
+   "The numbers go up in 2s.",
+   "16 + 2 = 18.",
+   "18 + 2 = 20. The numbers are 18 and 20."
+  ],
+  "why": "Add 2 each time.",
+  "say": [
+   "Count in 2s.",
+   "Add 2 each time.",
+   "Next come 18 and 20."
+  ],
+  "answer": "Next come 18 and 20.",
+  "keep": [
+   {
+    "k": "gk",
+    "p": [
+     [
+      "trk",
+      [
+       12,
+       14,
+       16,
+       "?",
+       "?"
+      ],
+      {
+       "j": "+2"
+      }
+     ]
+    ]
+   },
+   {
+    "k": "gk",
+    "p": [
+     [
+      "trk",
+      [
+       12,
+       14,
+       16,
+       18,
+       "?"
+      ],
+      {
+       "now": 3,
+       "j": "+2"
+      }
+     ]
+    ]
+   },
+   {
+    "k": "gk",
+    "p": [
+     [
+      "trk",
+      [
+       12,
+       14,
+       16,
+       18,
+       20
+      ],
+      {
+       "now": [
+        3,
+        4
+       ],
+       "j": "+2"
+      }
+     ]
+    ]
+   }
+  ]
+ },
+ "youdo-3": {
+  "goal": "We find: one fourth of 8.",
+  "steps": [
+   "There are 8 dates.",
+   "One fourth means 4 equal groups.",
+   "8 in 4 equal groups is 2 in each. The answer is 2."
+  ],
+  "why": "The groups have the same number.",
+  "say": [
+   "Make 4 equal groups.",
+   "Count 1 group.",
+   "There are 2 in each group."
+  ],
+  "answer": "There are 2 in each group.",
+  "keep": [
+   {
+    "k": "gk",
+    "p": [
+     [
+      "cu",
+      [
+       [
+        8,
+        "r"
+       ]
+      ]
+     ]
+    ]
+   },
+   {
+    "k": "gk",
+    "p": [
+     [
+      "grp",
+      4,
+      2,
+      {}
+     ]
+    ]
+   },
+   {
+    "k": "gk",
+    "p": [
+     [
+      "grp",
+      4,
+      2,
+      {
+       "lab": "2"
+      }
+     ]
+    ]
+   }
+  ]
+ }
+}

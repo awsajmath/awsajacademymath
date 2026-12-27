@@ -1,0 +1,95 @@
+{
+ "slug": "g1-mixed-review-31",
+ "slides": [
+  {
+   "n": 1,
+   "say": "Today we solve 8 new problems from 4 old lessons.",
+   "ask": "What do we do first with a new problem?",
+   "look_for": {
+    "right": "We read it and say what we need to find.",
+    "mistake": "Adds the numbers before reading."
+   }
+  },
+  {
+   "n": 2,
+   "say": "We need to find the number at the arrow.",
+   "ask": "Where does the line start?",
+   "look_for": {
+    "right": "46",
+    "mistake": "Writes 6: does not start at 40."
+   }
+  },
+  {
+   "n": 3,
+   "say": "We need to find how many triangles make the shape.",
+   "ask": "Which small shapes do you see?",
+   "look_for": {
+    "right": "6 triangles",
+    "mistake": "Writes 1: counts only the big shape."
+   }
+  },
+  {
+   "n": 4,
+   "say": "We need to find how many more make 10.",
+   "ask": "What is the whole?",
+   "look_for": {
+    "right": "4",
+    "mistake": "Writes 6: counts the counters."
+   }
+  },
+  {
+   "n": 5,
+   "say": "We need to find the lengths from shortest to longest.",
+   "ask": "Which line is the shortest?",
+   "look_for": {
+    "right": "4, 6, 9",
+    "mistake": "Writes 9, 6, 4: goes the wrong way."
+   }
+  },
+  {
+   "n": 6,
+   "say": "We need to find how many more make 10.",
+   "ask": "What is the whole?",
+   "look_for": {
+    "right": "8",
+    "mistake": "Writes 2: counts the counters."
+   }
+  },
+  {
+   "n": 7,
+   "say": "We need to find the lengths from longest to shortest.",
+   "ask": "Which line is the longest?",
+   "look_for": {
+    "right": "10, 8, 5",
+    "mistake": "Writes 5, 8, 10: goes the wrong way."
+   }
+  },
+  {
+   "n": 8,
+   "say": "We need to find how many squares make the shape.",
+   "ask": "Which small shapes do you see?",
+   "look_for": {
+    "right": "4 squares",
+    "mistake": "Writes 3: counts only the tall part."
+   }
+  },
+  {
+   "n": 9,
+   "say": "We need to find the number at the arrow.",
+   "ask": "Where does the line start?",
+   "look_for": {
+    "right": "84",
+    "mistake": "Writes 4: does not start at 80."
+   }
+  },
+  {
+   "n": 10,
+   "say": "Check your work and fix 1 problem with a colored pen.",
+   "ask": "Which problem was hard for you?",
+   "look_for": {
+    "right": "5: 8 · 6: 10, 8, 5 · 7: 4 squares · 8: 84",
+    "mistake": "Misses 2 problems from the same old lesson: teach that lesson again."
+   }
+  }
+ ]
+}

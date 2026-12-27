@@ -1,0 +1,711 @@
+{
+ "wedo-0": {
+  "goal": "We find: the order of 62, 26 and 60.",
+  "steps": [
+   "Look at the tens. 26 is the smallest.",
+   "60 comes next. 62 is the greatest.",
+   "The order is 26, 60, 62."
+  ],
+  "why": "Look at the tens first, then at the ones.",
+  "say": [
+   "Look at the tens.",
+   "Then look at the ones.",
+   "26, 60, 62."
+  ],
+  "answer": "26, 60, 62.",
+  "keep": [
+   {
+    "k": "gk",
+    "p": [
+     [
+      "row",
+      [
+       "b10",
+       0,
+       6,
+       2,
+       {
+        "lab": "62"
+       }
+      ],
+      [
+       "b10",
+       0,
+       2,
+       6,
+       {
+        "lab": "26"
+       }
+      ],
+      [
+       "b10",
+       0,
+       6,
+       0,
+       {
+        "lab": "60"
+       }
+      ],
+      {
+       "gap": 40
+      }
+     ]
+    ]
+   },
+   {
+    "k": "gk",
+    "p": [
+     [
+      "row",
+      [
+       "b10",
+       0,
+       2,
+       6,
+       {
+        "lab": "26"
+       }
+      ],
+      [
+       "b10",
+       0,
+       6,
+       0,
+       {
+        "lab": "60"
+       }
+      ],
+      [
+       "b10",
+       0,
+       6,
+       2,
+       {
+        "lab": "62"
+       }
+      ],
+      {
+       "gap": 40
+      }
+     ]
+    ]
+   },
+   {
+    "k": "gk",
+    "p": [
+     [
+      "trk",
+      [
+       26,
+       60,
+       62
+      ]
+     ]
+    ]
+   }
+  ]
+ },
+ "wedo-1": {
+  "goal": "We find: how many more dates Rami has.",
+  "steps": [
+   "Sara has 8. Rami has 12.",
+   "Compare, so subtract: 12 − 8 = 4.",
+   "Rami has 4 more dates."
+  ],
+  "why": "The long bar is the short bar and the extra part.",
+  "say": [
+   "Look at the 2 bars.",
+   "Rami has more.",
+   "Rami has 4 more dates."
+  ],
+  "answer": "Rami has 4 more dates.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   {
+    "k": "gk",
+    "p": [
+     [
+      "bar",
+      [
+       [
+        "Sara",
+        [
+         [
+          8,
+          8,
+          "b"
+         ],
+         [
+          4,
+          4,
+          "e"
+         ]
+        ]
+       ],
+       [
+        "Rami",
+        [
+         [
+          12,
+          12,
+          "g"
+         ]
+        ]
+       ]
+      ]
+     ]
+    ]
+   },
+   [
+    {
+     "k": "gk",
+     "p": [
+      [
+       "bar",
+       [
+        [
+         "Sara",
+         [
+          [
+           8,
+           8,
+           "b"
+          ],
+          [
+           4,
+           4,
+           "e"
+          ]
+         ]
+        ],
+        [
+         "Rami",
+         [
+          [
+           12,
+           12,
+           "g"
+          ]
+         ]
+        ]
+       ]
+      ]
+     ]
+    },
+    {
+     "k": "gk",
+     "p": [
+      [
+       "eq",
+       "12 − 8 = [4]",
+       34
+      ]
+     ]
+    }
+   ]
+  ]
+ },
+ "wedo-2": {
+  "goal": "We find: 40 + 30.",
+  "steps": [
+   "40 is 4 tens. 30 is 3 tens.",
+   "4 tens + 3 tens = 7 tens.",
+   "40 + 30 = 70."
+  ],
+  "why": "Count the tens. 4 + 3 = 7.",
+  "say": [
+   "4 tens + 3 tens.",
+   "That is 7 tens.",
+   "The answer is 70."
+  ],
+  "answer": "The answer is 70.",
+  "keep": [
+   {
+    "k": "gk",
+    "p": [
+     [
+      "row",
+      [
+       "b10",
+       0,
+       4,
+       0,
+       {
+        "lab": "40"
+       }
+      ],
+      [
+       "b10",
+       0,
+       3,
+       0,
+       {
+        "lab": "30"
+       }
+      ],
+      {
+       "gap": 60
+      }
+     ]
+    ]
+   },
+   {
+    "k": "gk",
+    "p": [
+     [
+      "b10",
+      0,
+      4,
+      0,
+      {
+       "a": [
+        0,
+        3,
+        0
+       ]
+      }
+     ]
+    ]
+   },
+   [
+    {
+     "k": "gk",
+     "p": [
+      [
+       "b10",
+       0,
+       4,
+       0,
+       {
+        "a": [
+         0,
+         3,
+         0
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "k": "gk",
+     "p": [
+      [
+       "eq",
+       "40 + 30 = [70]",
+       34
+      ]
+     ]
+    }
+   ]
+  ]
+ },
+ "wedo-3": {
+  "goal": "We find: how many faces the cube has.",
+  "steps": [
+   "We see 3 faces: front, top and side.",
+   "There are 3 more at the back: 3 + 3 = 6.",
+   "The cube has 6 faces."
+  ],
+  "why": "Some are at the back. We do not see them, but we count them.",
+  "say": [
+   "Count the ones we see.",
+   "Count the ones at the back.",
+   "It has 6 faces."
+  ],
+  "answer": "It has 6 faces.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   {
+    "k": "gk",
+    "p": [
+     [
+      "row",
+      [
+       "sol",
+       "cube"
+      ],
+      [
+       "eq",
+       "3 + 3 = {r:6}",
+       34
+      ]
+     ]
+    ]
+   },
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "gk",
+     "p": [
+      [
+       "eq",
+       "[6] faces",
+       34
+      ]
+     ]
+    }
+   ]
+  ]
+ },
+ "youdo-0": {
+  "goal": "We find: 80 − 50.",
+  "steps": [
+   "80 is 8 tens. 50 is 5 tens.",
+   "8 tens − 5 tens = 3 tens.",
+   "80 − 50 = 30."
+  ],
+  "why": "Count the tens. 8 − 5 = 3.",
+  "say": [
+   "8 tens − 5 tens.",
+   "That is 3 tens.",
+   "The answer is 30."
+  ],
+  "answer": "The answer is 30.",
+  "keep": [
+   {
+    "k": "gk",
+    "p": [
+     [
+      "b10",
+      0,
+      8,
+      0,
+      {
+       "lab": "80"
+      }
+     ]
+    ]
+   },
+   {
+    "k": "gk",
+    "p": [
+     [
+      "b10",
+      0,
+      8,
+      0,
+      {
+       "x": [
+        0,
+        5,
+        0
+       ]
+      }
+     ]
+    ]
+   },
+   [
+    {
+     "k": "gk",
+     "p": [
+      [
+       "b10",
+       0,
+       8,
+       0,
+       {
+        "x": [
+         0,
+         5,
+         0
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "k": "gk",
+     "p": [
+      [
+       "eq",
+       "80 − 50 = [30]",
+       34
+      ]
+     ]
+    }
+   ]
+  ]
+ },
+ "youdo-1": {
+  "goal": "We find: the order of 34, 28 and 43.",
+  "steps": [
+   "Look at the tens. 43 is the greatest.",
+   "34 comes next. 28 is the smallest.",
+   "The order is 43, 34, 28."
+  ],
+  "why": "Look at the tens first, then at the ones.",
+  "say": [
+   "Look at the tens.",
+   "Then look at the ones.",
+   "43, 34, 28."
+  ],
+  "answer": "43, 34, 28.",
+  "keep": [
+   {
+    "k": "gk",
+    "p": [
+     [
+      "row",
+      [
+       "b10",
+       0,
+       3,
+       4,
+       {
+        "lab": "34"
+       }
+      ],
+      [
+       "b10",
+       0,
+       2,
+       8,
+       {
+        "lab": "28"
+       }
+      ],
+      [
+       "b10",
+       0,
+       4,
+       3,
+       {
+        "lab": "43"
+       }
+      ],
+      {
+       "gap": 40
+      }
+     ]
+    ]
+   },
+   {
+    "k": "gk",
+    "p": [
+     [
+      "row",
+      [
+       "b10",
+       0,
+       4,
+       3,
+       {
+        "lab": "43"
+       }
+      ],
+      [
+       "b10",
+       0,
+       3,
+       4,
+       {
+        "lab": "34"
+       }
+      ],
+      [
+       "b10",
+       0,
+       2,
+       8,
+       {
+        "lab": "28"
+       }
+      ],
+      {
+       "gap": 40
+      }
+     ]
+    ]
+   },
+   {
+    "k": "gk",
+    "p": [
+     [
+      "trk",
+      [
+       43,
+       34,
+       28
+      ]
+     ]
+    ]
+   }
+  ]
+ },
+ "youdo-2": {
+  "goal": "We find: the shape with no flat faces.",
+  "steps": [
+   "Look at each shape.",
+   "A: 6 flat faces. B: no flat faces. C: 2 flat faces.",
+   "Circle B."
+  ],
+  "why": "A ball is round all over.",
+  "say": [
+   "Look for flat faces.",
+   "A ball has no flat faces.",
+   "Circle B."
+  ],
+  "answer": "Circle B.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   {
+    "k": "gk",
+    "p": [
+     [
+      "tbl",
+      [
+       [
+        "Shape",
+        "What we see"
+       ],
+       [
+        "A",
+        "6 flat faces"
+       ],
+       [
+        "B",
+        "no flat faces"
+       ],
+       [
+        "C",
+        "2 flat faces"
+       ]
+      ],
+      {
+       "hl": [
+        [
+         2,
+         1
+        ]
+       ]
+      }
+     ]
+    ]
+   },
+   {
+    "k": "own",
+    "marks": [
+     [
+      "ring",
+      255.6,
+      5.1,
+      40.9,
+      35.8,
+      "r"
+     ]
+    ]
+   }
+  ]
+ },
+ "youdo-3": {
+  "goal": "We find: how many pens Ali has.",
+  "steps": [
+   "Noor has 6. Ali has 5 more.",
+   "More, so add: 6 + 5 = 11.",
+   "Ali has 11 pens."
+  ],
+  "why": "The long bar is the short bar and the extra part.",
+  "say": [
+   "Look at the 2 bars.",
+   "Ali has more.",
+   "Ali has 11 pens."
+  ],
+  "answer": "Ali has 11 pens.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   {
+    "k": "gk",
+    "p": [
+     [
+      "bar",
+      [
+       [
+        "Noor",
+        [
+         [
+          6,
+          6,
+          "b"
+         ],
+         [
+          5,
+          5,
+          "e"
+         ]
+        ]
+       ],
+       [
+        "Ali",
+        [
+         [
+          11,
+          "?",
+          "g"
+         ]
+        ]
+       ]
+      ]
+     ]
+    ]
+   },
+   [
+    {
+     "k": "gk",
+     "p": [
+      [
+       "bar",
+       [
+        [
+         "Noor",
+         [
+          [
+           6,
+           6,
+           "b"
+          ],
+          [
+           5,
+           5,
+           "e"
+          ]
+         ]
+        ],
+        [
+         "Ali",
+         [
+          [
+           11,
+           11,
+           "g"
+          ]
+         ]
+        ]
+       ]
+      ]
+     ]
+    },
+    {
+     "k": "gk",
+     "p": [
+      [
+       "eq",
+       "6 + 5 = [11]",
+       34
+      ]
+     ]
+    }
+   ]
+  ]
+ }
+}

@@ -1,0 +1,611 @@
+{
+ "wedo-0": {
+  "goal": "We find: how many counters there are.",
+  "steps": [
+   "Each group has 3 counters.",
+   "Count in 3s: 3, 6, 9, 12, 15, 18, 21, 24.",
+   "There are 24 counters."
+  ],
+  "why": "Each group is 3 more.",
+  "say": [
+   "Each group has 3.",
+   "Count in 3s.",
+   "There are 24 counters."
+  ],
+  "answer": "There are 24 counters.",
+  "keep": [
+   {
+    "k": "gk",
+    "p": [
+     [
+      "grp",
+      8,
+      3,
+      {}
+     ]
+    ]
+   },
+   {
+    "k": "gk",
+    "p": [
+     [
+      "grp",
+      8,
+      3,
+      {
+       "lab": [
+        "3",
+        "6",
+        "9",
+        "12",
+        "15",
+        "18",
+        "21",
+        "24"
+       ]
+      }
+     ]
+    ]
+   },
+   [
+    {
+     "k": "gk",
+     "p": [
+      [
+       "grp",
+       8,
+       3,
+       {
+        "lab": [
+         "3",
+         "6",
+         "9",
+         "12",
+         "15",
+         "18",
+         "21",
+         "24"
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "k": "gk",
+     "p": [
+      [
+       "eq",
+       "[24] counters",
+       34
+      ]
+     ]
+    }
+   ]
+  ]
+ },
+ "wedo-1": {
+  "goal": "We find: double 6.",
+  "steps": [
+   "There are 6 red counters.",
+   "Double means the same again: 6 more.",
+   "6 + 6 = 12. Double 6 is 12."
+  ],
+  "why": "Double means 2 of the same number.",
+  "say": [
+   "Double means the same again.",
+   "6 and 6.",
+   "Double 6 is 12."
+  ],
+  "answer": "Double 6 is 12.",
+  "keep": [
+   {
+    "k": "gk",
+    "p": [
+     [
+      "cu",
+      [
+       [
+        6,
+        "r"
+       ]
+      ],
+      {
+       "per": 6
+      }
+     ]
+    ]
+   },
+   {
+    "k": "gk",
+    "p": [
+     [
+      "cu",
+      [
+       [
+        6,
+        "r"
+       ],
+       [
+        6,
+        "y"
+       ]
+      ],
+      {
+       "per": 6
+      }
+     ]
+    ]
+   },
+   [
+    {
+     "k": "gk",
+     "p": [
+      [
+       "cu",
+       [
+        [
+         6,
+         "r"
+        ],
+        [
+         6,
+         "y"
+        ]
+       ],
+       {
+        "per": 6
+       }
+      ]
+     ]
+    },
+    {
+     "k": "gk",
+     "p": [
+      [
+       "eq",
+       "6 + 6 = [12]",
+       34
+      ]
+     ]
+    }
+   ]
+  ]
+ },
+ "wedo-2": {
+  "goal": "We find: the whole number.",
+  "steps": [
+   "Half is 1 of 2 equal parts. This part is 6.",
+   "Each part is 6.",
+   "6 + 6 = 12. The whole is 12."
+  ],
+  "why": "All the parts are equal.",
+  "say": [
+   "There are 2 equal parts.",
+   "Each part is 6.",
+   "The whole is 12."
+  ],
+  "answer": "The whole is 12.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   {
+    "k": "gk",
+    "p": [
+     [
+      "bar",
+      [
+       [
+        "",
+        [
+         [
+          6,
+          6,
+          "b"
+         ],
+         [
+          6,
+          6,
+          "b"
+         ]
+        ]
+       ]
+      ],
+      {
+       "top": "?"
+      }
+     ]
+    ]
+   },
+   {
+    "k": "gk",
+    "p": [
+     [
+      "bar",
+      [
+       [
+        "",
+        [
+         [
+          6,
+          6,
+          "b"
+         ],
+         [
+          6,
+          6,
+          "b"
+         ]
+        ]
+       ]
+      ],
+      {
+       "top": "12"
+      }
+     ]
+    ]
+   }
+  ]
+ },
+ "wedo-3": {
+  "goal": "We find: how many vertices the box has.",
+  "steps": [
+   "Count the top: 4 vertices.",
+   "Count the bottom: 4 more. 4 + 4 = 8.",
+   "The box has 8 vertices."
+  ],
+  "why": "Some are at the back. We do not see them, but we count them.",
+  "say": [
+   "Count the ones we see.",
+   "Count the ones at the back.",
+   "It has 8 vertices."
+  ],
+  "answer": "It has 8 vertices.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   {
+    "k": "gk",
+    "p": [
+     [
+      "row",
+      [
+       "sol",
+       "cuboid"
+      ],
+      [
+       "eq",
+       "4 + 4 = {r:8}",
+       34
+      ]
+     ]
+    ]
+   },
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "gk",
+     "p": [
+      [
+       "eq",
+       "[8] vertices",
+       34
+      ]
+     ]
+    }
+   ]
+  ]
+ },
+ "youdo-0": {
+  "goal": "We find: half of 14.",
+  "steps": [
+   "There are 14 counters.",
+   "Half means 2 equal groups.",
+   "14 is 7 and 7. Half of 14 is 7."
+  ],
+  "why": "The 2 groups have the same number.",
+  "say": [
+   "Make 2 equal groups.",
+   "7 and 7 is 14.",
+   "Half of 14 is 7."
+  ],
+  "answer": "Half of 14 is 7.",
+  "keep": [
+   {
+    "k": "gk",
+    "p": [
+     [
+      "cu",
+      [
+       [
+        14,
+        "r"
+       ]
+      ]
+     ]
+    ]
+   },
+   {
+    "k": "gk",
+    "p": [
+     [
+      "arr",
+      2,
+      7,
+      {
+       "s": 1
+      }
+     ]
+    ]
+   },
+   [
+    {
+     "k": "gk",
+     "p": [
+      [
+       "arr",
+       2,
+       7,
+       {
+        "s": 1
+       }
+      ]
+     ]
+    },
+    {
+     "k": "gk",
+     "p": [
+      [
+       "eq",
+       "half of 14 = [7]",
+       34
+      ]
+     ]
+    }
+   ]
+  ]
+ },
+ "youdo-1": {
+  "goal": "We find: the shape with no vertices.",
+  "steps": [
+   "Look at each shape.",
+   "A: 5 vertices. B: 8 vertices. C: no vertices.",
+   "Circle C."
+  ],
+  "why": "A cylinder has no corners.",
+  "say": [
+   "A vertex is a corner.",
+   "Look for corners.",
+   "Circle C."
+  ],
+  "answer": "Circle C.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   {
+    "k": "gk",
+    "p": [
+     [
+      "tbl",
+      [
+       [
+        "Shape",
+        "What we see"
+       ],
+       [
+        "A",
+        "5 vertices"
+       ],
+       [
+        "B",
+        "8 vertices"
+       ],
+       [
+        "C",
+        "no vertices"
+       ]
+      ],
+      {
+       "hl": [
+        [
+         3,
+         1
+        ]
+       ]
+      }
+     ]
+    ]
+   },
+   {
+    "k": "own",
+    "marks": [
+     [
+      "ring",
+      439.6,
+      5.1,
+      40.9,
+      35.8,
+      "r"
+     ]
+    ]
+   }
+  ]
+ },
+ "youdo-2": {
+  "goal": "We find: the next 2 numbers.",
+  "steps": [
+   "The numbers go up in 3s.",
+   "18 + 3 = 21.",
+   "21 + 3 = 24. The numbers are 21 and 24."
+  ],
+  "why": "Add 3 each time.",
+  "say": [
+   "Count in 3s.",
+   "Add 3 each time.",
+   "Next come 21 and 24."
+  ],
+  "answer": "Next come 21 and 24.",
+  "keep": [
+   {
+    "k": "gk",
+    "p": [
+     [
+      "trk",
+      [
+       12,
+       15,
+       18,
+       "?",
+       "?"
+      ],
+      {
+       "j": "+3"
+      }
+     ]
+    ]
+   },
+   {
+    "k": "gk",
+    "p": [
+     [
+      "trk",
+      [
+       12,
+       15,
+       18,
+       21,
+       "?"
+      ],
+      {
+       "now": 3,
+       "j": "+3"
+      }
+     ]
+    ]
+   },
+   {
+    "k": "gk",
+    "p": [
+     [
+      "trk",
+      [
+       12,
+       15,
+       18,
+       21,
+       24
+      ],
+      {
+       "now": [
+        3,
+        4
+       ],
+       "j": "+3"
+      }
+     ]
+    ]
+   }
+  ]
+ },
+ "youdo-3": {
+  "goal": "We find: the whole number.",
+  "steps": [
+   "One fourth is 1 of 4 equal parts. This part is 2.",
+   "Each part is 2.",
+   "2 + 2 + 2 + 2 = 8. The whole is 8."
+  ],
+  "why": "All the parts are equal.",
+  "say": [
+   "There are 4 equal parts.",
+   "Each part is 2.",
+   "The whole is 8."
+  ],
+  "answer": "The whole is 8.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   {
+    "k": "gk",
+    "p": [
+     [
+      "bar",
+      [
+       [
+        "",
+        [
+         [
+          2,
+          2,
+          "b"
+         ],
+         [
+          2,
+          2,
+          "b"
+         ],
+         [
+          2,
+          2,
+          "b"
+         ],
+         [
+          2,
+          2,
+          "b"
+         ]
+        ]
+       ]
+      ],
+      {
+       "top": "?"
+      }
+     ]
+    ]
+   },
+   {
+    "k": "gk",
+    "p": [
+     [
+      "bar",
+      [
+       [
+        "",
+        [
+         [
+          2,
+          2,
+          "b"
+         ],
+         [
+          2,
+          2,
+          "b"
+         ],
+         [
+          2,
+          2,
+          "b"
+         ],
+         [
+          2,
+          2,
+          "b"
+         ]
+        ]
+       ]
+      ],
+      {
+       "top": "8"
+      }
+     ]
+    ]
+   }
+  ]
+ }
+}
