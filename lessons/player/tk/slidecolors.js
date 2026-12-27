@@ -446,7 +446,9 @@
   function tone() { const S = read(); if (!S || !S.T.length) return ''; return S.T.every(t => t.n === S.T[0].n) ? S.T[0].c : ''; }
   // a clock face with I to XII on the slide: the tool's clock has them too
   const ROMAN = ['', 'I', 'II', 'III', 'IV', 'V', 'VI', 'VII', 'VIII', 'IX', 'X', 'XI', 'XII'];
-  function hour(k) { const S = read(); if (S && S.roman == null) S.roman = S.S.some(v => { const t = [...v.querySelectorAll('text')].map(e => e.textContent.trim()); return t.includes('XII') && t.includes('VI') && t.includes('IX'); }); return S && S.roman ? ROMAN[k] : String(k); }
+  let rom = [0, false];      // asked 12 times for each draw: the slide is looked at once
+  function hour(k) { if (performance.now() - rom[0] > 400) rom = [performance.now(), isRoman()]; return rom[1] ? ROMAN[k] : String(k); }
+  function isRoman() { const S = read(); if (S && S.roman == null) S.roman = S.S.some(v => { const t = [...v.querySelectorAll('text')].map(e => e.textContent.trim()); return t.includes('XII') && t.includes('VI') && t.includes('IX'); }); return !!(S && S.roman); }
   // the colors of the slide's bar graph, by the names under its bars; null = no such graph
   function barCols(names) {
     const S = read(); if (!S || names.length < 2) return null; const lc = t => String(t).trim().toLowerCase();
