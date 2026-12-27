@@ -10,6 +10,7 @@
    frame, Frames − / +, Fill every frame, Empty every frame. Show steps: count in fives, then how many more make 10. */
 (function () {
   'use strict';
+  const CW = (ctx, w) => window.AwsajSlide && ctx.sl ? window.AwsajSlide.label(ctx, w) : w;      // a color word: the slide's color (tk/slidecolors.js)
   const TK = window.AwsajTK, W1 = window.AwsajW1; if (!TK || !W1) return;
   const { clamp, int, num, icon, NS, P2S, R2S, elC, ellipse, HELPBTN, pt, size } = TK.util;
   const B = 84, GX = 48, GY = 70, BW = 190;
@@ -481,7 +482,7 @@
     read(ctx) {
       const s = ctx.s, n = N(s), to = s.five && s.nf === 1 ? 5 : Math.max(10, Math.ceil(n / 10) * 10 || 10), more = to - n;
       const out = [{ k: 'n', label: 'How many?', val: String(n), big: true }, { k: 'm', label: `More to make ${to}`, val: String(more) }];
-      if (s.two || NC(s, 2)) out.push({ k: 'r', label: 'Red', val: String(NC(s, 1)), small: true }, { k: 'y', label: 'Yellow', val: String(NC(s, 2)), small: true });
+      if (s.two || NC(s, 2)) out.push({ k: 'r', label: CW(ctx, 'Red'), val: String(NC(s, 1)), small: true }, { k: 'y', label: CW(ctx, 'Yellow'), val: String(NC(s, 2)), small: true });
       return out;
     },
     // what the model shows (tools_touch_test: Load puts every given number on the tool, the answer hidden)

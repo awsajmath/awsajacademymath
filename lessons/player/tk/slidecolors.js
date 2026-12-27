@@ -18,6 +18,7 @@
   const light = h => { const [r, g, b] = rgb(h); return (r * .299 + g * .587 + b * .114) / 255; };
   const tint = (h, k) => '#' + rgb(h).map(v => Math.round(v + (255 - v) * k).toString(16).padStart(2, '0')).join('');
   const dark = h => '#' + rgb(h).map(v => Math.round(v * .55).toString(16).padStart(2, '0')).join('');
+  const darker = h => { let k = .6, c = h; while (light(c) > .3 && k > .1) { c = '#' + rgb(h).map(v => Math.round(v * k).toString(16).padStart(2, '0')).join(''); k -= .1; } return c; };
   // the word for a color, '' for white, black, gray and pale ones (paper, frames, ink)
   function name(h) {
     h = hex(h); if (!h) return ''; const [r, g, b] = rgb(h).map(v => v / 255), mx = Math.max(r, g, b), mn = Math.min(r, g, b), d = mx - mn, L = (mx + mn) / 2; if (d < .16 || L > .87 || L < .14) return '';
@@ -185,7 +186,9 @@
       P.forEach(s => { const r = pair(t, s, said); take(r);
         if (!mine) { if (t.length === 2 && s.length === 1 && n === s[0].k) take({ P: t.map(g => [g, s[0]]), score: 4, left: [] }); return; }
         // things of one color on the slide, in parts in the tool (6 and 4 of the 10 strawberries; 4 balls and 1 more): the parts have that color too
-        if (one && t.length > 1 && !own && (r || s.some(q => (guess ? q.k === n || q.k === n * 2 : q.k >= n) || (rows && !guess && q.k > 1) || (pw && (q.k === n || t.some(g => g.k === q.k)))))) take({ P: t.map(g => [g, one]), score: 12, left: [], ring: pw || rows ? [] : t.slice(1).map(g => g.c) });
+        if (one && t.length > 1 && !own && (r || s.some(q => (guess ? q.k === n || q.k === n * 2 : q.k >= n) || (rows && !guess && q.k > 1) || (pw && (q.k === n || t.some(g => g.k === q.k)))))) take({ P: t.map(g => [g, one]), score: 12, left: [], same: true, ring: rows ? [] : t.slice(1).map(g => g.c) });
+        // one color on the slide has as many as the tool shows in all (3 rows of 5 beside 15 red and 15 blue)
+        const g1 = !one && !own && t.length > 1 && !(r && !r.left.length) && s.find(q => q.k === n && n > 3); if (g1) take({ P: t.map(g => [g, g1]), score: 7, left: [], same: true, ring: rows ? [] : t.slice(1).map(g => g.c) });
         // two plates with 2 red and 3 yellow each: the tool shows one of them
         [2, 3, 4].forEach(m => { if (!r && t.length > 1 && t.length === s.length) { const z = pair(t.map(g => Object.assign({}, g, { k: g.k * m })), s, said); if (z && !z.left.length) take(Object.assign(z, { P: z.P.map(([g, q]) => [t.find(x => x.c === g.c), q]), score: 5 })); } }); });
       if (one && t.length === 1 && !(guess && one.k !== t[0].k) && !(S.dot.length && S.dot[0].k === t[0].k && one.k !== t[0].k && one.n !== 'black')) take({ P: [[t[0], one]], score: 1, left: [] });
@@ -199,7 +202,7 @@
       if (isL && S.bar.length > 1 && S.bar.length < 7) { if (q.length > 1) take(rank(q, S.bar)); if (b.length > 1 && !q.length) take(rank(b, S.bar)); }
     });
     if (!R.length) return; R.sort((a, b) => b.score - a.score);
-    const M = {}, W = {}, seen = new Set(), on = [], put = (g, c, n) => { if (seen.has(g.c)) return; seen.add(g.c); on.push(n); if (g.c === c) return; M[g.c] = c; if (g.n !== n) W[g.n] = n; (SOFT[g.c] || []).forEach((h, i) => { M[h] = tint(c, i === 1 ? .68 : i > 2 ? .84 : .8); }); if (ctx.def.key === 'partmat') (MAT[g.c] || []).forEach(([h, k]) => { M[h] = k ? tint(c, k) : c; }); };
+    const M = {}, W = {}, seen = new Set(), on = [], put = (g, c, n) => { if (seen.has(g.c)) return; seen.add(g.c); on.push(n); if (g.c === c) return; M[g.c] = c; if (g.n !== n) W[g.n] = n; (SOFT[g.c] || []).forEach((h, i) => { M[h] = tint(c, i === 1 ? .68 : i > 2 ? .84 : .8); }); const HT = { '#e07a1f': '#8a4308', '#1e8a4c': '#0f5a2f' }[g.c]; if (HT) M[HT] = darker(c); if (ctx.def.key === 'partmat') (MAT[g.c] || []).forEach(([h, k]) => { M[h] = k ? tint(c, k) : c; }); };
     // a row of the slide's own colors, counter by counter: the words' number boxes are gray then, not orange and green
     const rowOf = R[0].O || (R.find(q => q.O) || {}).O, inRow = () => { const of = [...new Set(R.filter(q => q.O === rowOf).flatMap(q => q.of))].filter(c => !seen.has(c)); if (!rowOf || !of.length || (!R[0].O && of.some(c => R.some(q => !q.O && q.P.some(p => p[0].c === c))))) return null;
       const z = { O: rowOf, of, box: {}, M: {} }; of.slice().forEach(h => { z.box[h] = '#7d8a99'; (SOFT[h] || []).forEach(x => { z.M[x] = '#eef1f5'; }); }); if (pw) Object.assign(z.M, { '#d9822b': '#7d8a99', '#4e9a3e': '#7d8a99' }); if (ctx.def.key === 'partmat') of.push('#f2a154', '#8cc47c', '#f9cfa0'); return z; };
@@ -211,8 +214,8 @@
     // a color the steps name and the tool draws is the set-up's own ("the yellow ball"): no change
     if (!/^(tenframe|counters|countmat|dotcards|dice|partwhole|partmat|compare)$/.test(ctx.def.key) && Object.keys(W).some(n => said.has(n))) { paintVars(ctx); return; }
     // the second part in the first part's color: a ring marks it, and "Count the green" says "Count the new ones"
-    const ring = {}, more = {}; const first = R.filter(q => q.ring).map(q => q.P[0][0].c); R.forEach(q => (q.ring || []).forEach(c => { if (first.includes(c)) return; ring[c] = 1; more[name(c)] = 1; }));
-    if (Object.keys(M).length) ctx.sl = { M, W, ring, more };
+    const ring = {}, more = {}; const first = R.filter(q => q.ring).map(q => q.P[0][0].c); R.forEach(q => (q.ring || []).forEach(c => { if (first.includes(c)) return; if (!pw) ring[c] = 1; more[name(c)] = 1; }));
+    if (Object.keys(M).length) ctx.sl = { M, W, ring, more, same: R.some(q => q.same) };
     const z = inRow(); if (z) ctx.sl = { M: Object.assign(z.M, M), W, ring, more, O: z.O, of: z.of, box: Object.assign(z.box, M) };
     paintVars(ctx); if (ctx.sl) watch(ctx);
   }
@@ -224,9 +227,21 @@
   function paintVars(ctx) {
     const M = (ctx.sl || {}).box || (ctx.sl || {}).M || {}, r = ctx.root; [['o', '#e07a1f'], ['g', '#1e8a4c'], ['p', '#7b4fd1']].forEach(([k, h]) => { r.classList.toggle('wy-sl' + k, !!M[h]); if (M[h]) { r.style.setProperty('--sl-' + k, tint(M[h], .68)); r.style.setProperty('--sl-' + k + 'b', M[h]); r.style.setProperty('--sl-' + k + 't', light(M[h]) > .55 ? '#8a6300' : M[h]); } });
   }
-  const rest = A => { const s = A[A.length - 1], i = A[A.length - 2]; return s.slice(i + A[0].length); };
+  const rest = A => A[A.length - 1].slice(A[A.length - 2] + A[0].length);
   // the tool's words: "the red tower" -> "the pink tower"
-  const words = (ctx, h) => { const W = ctx.sl && ctx.sl.W; return !W || typeof h !== 'string' ? h : h.replace(new RegExp(`(\\bCount the (?:<[^>]*>)*)(${WORDS})\\b(?=(?:<[^>]*>)*(?: ones)?(?:<[^>]*>)* ?:)|\\b(${WORDS})\\b(?=(?:<[^>]*>)* (?:<[^>]*>)*(?:tower|train|cube|block|counter)s?\\b)`, 'gi'), function (m, a, b, c) { const w0 = b || c, w = W[w0.toLowerCase()]; if (b && (ctx.sl.more || {})[b.toLowerCase()]) return a + (/^(?:<[^>]*>)* ones/.test(rest(arguments)) ? 'new' : 'new ones'); return !w ? m : (a || '') + (w0[0] < 'a' ? w[0].toUpperCase() + w.slice(1) : w); }); };
+  const COLW = new RegExp(`(\\bCount the (?:<[^>]*>)*)(${WORDS})\\b(?=(?:<[^>]*>)*(?: ones)?(?:<[^>]*>)* ?:)|\\b(${WORDS})\\b(?=(?:<[^>]*>)* (?:<[^>]*>)*(tower|train|cube|block|counter|part|row|dot)s?\\b)`, 'gi'), ORDER = { orange: 'first', green: 'second', purple: 'third' };
+  function words(ctx, h) {
+    const sl = ctx.sl, W = sl && sl.W; if (!W || typeof h !== 'string') return h;
+    return h.replace(COLW, function (m, a, b, c, d) {
+      const w0 = b || c, k = w0.toLowerCase(), cap = w => w0[0] < 'a' ? w[0].toUpperCase() + w.slice(1) : w;
+      // both parts have one color (or every counter its own): "the second part", "the new ones"
+      if ((sl.same || sl.O) && /^(part|row)$/i.test(d || '') && ORDER[k]) return cap(ORDER[k]);
+      if ((sl.more || {})[k] || (sl.O && k === 'green')) return b ? a + (/^(?:<[^>]*>)* ones/.test(rest(arguments)) ? 'new' : 'new ones') : cap('other');
+      const w = W[k]; return !w ? m : (a || '') + cap(w);
+    });
+  }
+  // a label of the tool that names a color ("Red 4, Yellow 6")
+  const label = (ctx, w) => { const sl = ctx.sl, k = w.toLowerCase(); if (!sl) return w; if (sl.same || sl.O) return k === 'red' ? 'Part 1' : 'Part 2'; const n = (sl.W || {})[k]; return n ? n[0].toUpperCase() + n.slice(1) : w; };
   // a counter of the second part, when both parts have one color: a wide dark ring (a black dot is gray)
   function mark(e, c) { if (c === BLACK) { e.style.fill = '#66717e'; return; } const r = e.getBBox().width / 2; if (r < 8) return; e.style.stroke = INK; e.style.strokeWidth = String(Math.round(r * .2 * 10) / 10); }
   // the tool's picture, after each draw
@@ -237,11 +252,13 @@
     // counter by counter, in the slide's order (a part-whole model: the whole from the first one, each part from its own)
     const O = ctx.sl.O, of = ctx.sl.of; if (O) { const at = {}, base = { w: 0 }; if (ctx.def.key === 'partwhole') { let n = 0; partsOf(ctx).forEach((g, i) => { base['p' + i] = n; n += g.k; }); }
       E.forEach(([e, f, k]) => { if (!/^(circle|rect)$/.test(e.tagName) || !of.includes(f)) return; e._sl = 1; const p = (e.closest('[data-c]') || { dataset: {} }).dataset.c || 'w', i = (base[p] || 0) + (at[p] = (at[p] || 0) + 1) - 1, c = O[i]; if (!c) return; if (e.style.fill !== c) e.style.fill = c; if (k) e.style.stroke = dark(c); if (light(c) > .55) lit.push(e); }); }
-    const ring = ctx.sl.ring || {};
-    E.forEach(([e, f, k]) => { if (e._sl) return; e._sl = 1; const an = e.matches('.pw-c.ans'); if (an) k = ''; const c = M[f]; if (c) { const w = /^(text|tspan)$/.test(e.tagName); e.style.fill = w && light(c) > .55 ? dark(c) : c; if (light(c) > .55 && !w) lit.push(e); if (k && !M[k] && name(k) && name(k) !== 'blue' && k !== f && light(k) < light(f)) e.style.stroke = dark(c); } if (M[k]) e.style.stroke = M[k]; if (ring[f] && !Object.keys(ctx.s.ring || {}).length && /^(circle|rect)$/.test(e.tagName)) mark(e, c || f); });
+    const ring = ctx.sl.ring || {}, rings = [];
+    E.forEach(([e, f, k]) => { if (e._sl) return; e._sl = 1; const an = e.matches('.pw-c.ans'); if (an) k = ''; const c = M[f]; if (c) { const w = /^(text|tspan)$/.test(e.tagName); e.style.fill = w && light(c) > .55 ? dark(c) : c; if (light(c) > .55 && !w) lit.push(e); if (k && !M[k] && name(k) && name(k) !== 'blue' && k !== f && light(k) < light(f)) e.style.stroke = dark(c); } if (M[k]) e.style.stroke = M[k]; if (ring[f] && !Object.keys(ctx.s.ring || {}).length && /^(circle|rect)$/.test(e.tagName)) rings.push([e, c || f]); });
+    // a counter with its number on it needs no ring
+    if (rings.length) { const N = [...v.querySelectorAll('text')].map(t => { const b = t.getBoundingClientRect(); return [b.left + b.width / 2, b.top + b.height / 2]; }); rings.forEach(([e, c]) => { const b = e.getBoundingClientRect(); if (c === BLACK || !N.some(([x, y]) => x > b.left && x < b.right && y > b.top && y < b.bottom)) mark(e, c); }); }
     v.querySelectorAll('text').forEach(t => { if (t._slw || t.querySelector('tspan')) return; t._slw = 1; const a = t.textContent, b = words(ctx, a); if (a !== b) t.textContent = b; });      // once for each text: a second time would turn red and blue back
     // a white number on a color that is now light is hard to read
     if (lit.length) { const B = E.filter(q => q[1] && !/^(text|tspan)$/.test(q[0].tagName)).map(q => [q[0], q[0].getBoundingClientRect()]); v.querySelectorAll('text').forEach(t => { if (hex(getComputedStyle(t).fill) !== '#ffffff') return; const b = t.getBoundingClientRect(), x = b.left + b.width / 2, y = b.top + b.height / 2; const on = B.filter(([, q]) => x > q.left && x < q.right && y > q.top && y < q.bottom).pop(); if (on && lit.includes(on[0])) { t.style.fill = INK; t.style.stroke = 'none'; } }); }
   }
-  window.AwsajSlide = { art, has, things, oneKind, main, icons, colorOf, name, read, learn, paint, words, PAINT, flat, barsOf: bars };
+  window.AwsajSlide = { art, has, things, oneKind, main, icons, colorOf, name, read, learn, paint, words, label, PAINT, flat, barsOf: bars };
 })();

@@ -891,8 +891,8 @@
     controls(ctx) {
       const s = ctx.s, n = s.it.length;
       const vis = two(s) ? [
-        { t: 'step', k: 'r', label: 'Red', val: NC(s, 1), min: 0, max: NC(s, 1) + (MAX - n), inc: () => this.add(ctx, 1), dec: () => this.takeC(ctx, 1) },
-        { t: 'step', k: 'y', label: 'Yellow', val: NC(s, 2), min: 0, max: NC(s, 2) + (MAX - n), inc: () => this.add(ctx, 2), dec: () => this.takeC(ctx, 2) },
+        { t: 'step', k: 'r', label: window.AwsajSlide ? window.AwsajSlide.label(ctx, 'Red') : 'Red', val: NC(s, 1), min: 0, max: NC(s, 1) + (MAX - n), inc: () => this.add(ctx, 1), dec: () => this.takeC(ctx, 1) },
+        { t: 'step', k: 'y', label: window.AwsajSlide ? window.AwsajSlide.label(ctx, 'Yellow') : 'Yellow', val: NC(s, 2), min: 0, max: NC(s, 2) + (MAX - n), inc: () => this.add(ctx, 2), dec: () => this.takeC(ctx, 2) },
       ] : [{ t: 'step', k: 'n', label: 'Counters', val: n, html: s.hq && !ctx.shown('n') ? '?' : String(n), min: 0, max: MAX, inc: () => this.add(ctx), dec: () => this.takeLast(ctx) }];
       return vis.concat([
         { t: 'seg', k: 'paint', label: 'New counters', val: s.paint, opt: true, opts: [[1, DOT('#e53935') + ' Red'], [2, DOT('#fdd835') + ' Yellow']], pick: v => { s.paint = +v; } },
