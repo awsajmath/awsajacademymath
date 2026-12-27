@@ -153,6 +153,15 @@
     var pre = sum(strands.slice(0, i)), n = S.length, ia = Math.min(n - 1, Math.round(pre / all * n)), iz = Math.max(ia, Math.min(n - 1, Math.round((pre + keyLessons(s)) / all * n) - 1));
     return { a: S[ia], z: S[iz], next: strands[i + 1] || null, nextDay: S[Math.min(n - 1, iz + 1)] };
   }
+  // a group's own days for its strand on the pathway itself: the strand's weeks, moved when the group began it later
+  // (My Teaching, Home and the strand page all read this one)
+  function ownSlot(g, s, strands, S) {
+    var o = slotOf(s, strands, S), a = o.a, z = o.z; if (!g || g.strand !== s.id) return { a: a, z: z };
+    var w = (g.was || []).slice(), from = g.since || "", k = w.length - 1; if (k >= 0) { while (k > 0 && w[k].path === "iv" && w[k].strand === g.strand) k--; if (w[k].strand !== g.strand || w[k].path !== "iv") from = w[k].u; }
+    var i = from ? S.findIndex(function (d) { return d >= from; }) : -1, n = S.indexOf(z) - S.indexOf(a);
+    if (i >= 0 && z < from) { a = S[i]; z = S[Math.min(S.length - 1, i + n)]; } else if (i >= 0 && a > from) a = S[i];
+    return { a: a, z: z };
+  }
   // a weekly quiz in a school week with a unit or domain assessment, or a required strand retest (not skipped) is skipped there: x.wkSkip
   function quizWeeks(all) {
     var busy = {};
@@ -236,6 +245,6 @@
   window.AwsajWhen = { RULE: RULE, WHEN_STRAND: WHEN_STRAND, strandDay: strandDay, today: today, nice: nice, wn: wn, okDay: okDay, schoolDays: schoolDays, isSchool: isSchool, daysOf: daysOf, weekOf: weekOf, weekWord: weekWord,
     daysBefore: daysBefore, nextSchoolDay: nextSchoolDay, prevSchoolDay: prevSchoolDay, whenTxt: whenTxt, countdownTxt: countdownTxt,
     distinct: distinct, placeIn: placeIn, lessonLine: lessonLine, lessonAt: lessonAt, paceFor: paceFor, groupFor: groupFor,
-    slotOf: slotOf, keyLessons: keyLessons, isReq: isReq, arrange: arrange, calTests: calTests, quizWeeks: quizWeeks, upcoming: upcoming, whereLine: whereLine,
+    slotOf: slotOf, ownSlot: ownSlot, keyLessons: keyLessons, isReq: isReq, arrange: arrange, calTests: calTests, quizWeeks: quizWeeks, upcoming: upcoming, whereLine: whereLine,
     tagHtml: tagHtml, ruleHtml: ruleHtml, whereHtml: whereHtml, Tag: Tag, Rule: Rule, Where: Where, GN: GN };
 })();
