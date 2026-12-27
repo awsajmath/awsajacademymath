@@ -555,6 +555,7 @@ def write_page(gate_rows=None):
             f'{"".join(rows)}</table></div><p>Standards taught but not tested, and why: <a href="DOMAIN_EXAMS_REPORT.md">DOMAIN_EXAMS_REPORT.md</a>.</p>'
             f'</main></body></html>')
     open(os.path.join(OUT, 'domain-exams.html'), 'w', encoding='utf-8').write(page)
+    import add_sitefb; add_sitefb.add(os.path.join(OUT, 'domain-exams.html'))     # Help and Feedback buttons: a rebuilt page keeps them
     json.dump(dict(about='CCSS domain exams (pre + post), one per grade-level domain block K-G5, all pacings. Built by '
                          'lessons/_kit/render_domain_exam.py.', generated=time.strftime('%Y-%m-%d'), exams=js),
               open(os.path.join(OUT, 'domain-exams.json'), 'w', encoding='utf-8'), indent=1, ensure_ascii=False)
