@@ -18801,6 +18801,22 @@
      "k": "hundred"
     }
    ]
+  },
+  {
+   "q": "warm-0",
+   "pre": "s&quot;: 4, &quot;ones&quot;: 0}, {&quot;k&quot;: &quot;array&quot;, &quot;rows&quot;: 4, &quot;cols&quot;: 10}]\"></div>",
+   "post": "<h4>Introduce</h4><p>Box 1: we multiply 4 by 10.</p><h4>Teaching point</h4><p>4 groups of 10 is 4 tens: 40.</p><h4>How t",
+   "items": [
+    {
+     "old": {
+      "k": "rod",
+      "n": 4
+     },
+     "new": {
+      "k": "base10"
+     }
+    }
+   ]
   }
  ],
  "g2-equivalent-capacities-and-volumes-litres-and-millilitres": [
@@ -18912,6 +18928,22 @@
    "add": [
     {
      "k": "doublenumberline"
+    }
+   ]
+  },
+  {
+   "q": "warm-3",
+   "pre": "t;: 0, &quot;to&quot;: 100, &quot;step&quot;: 10, &quot;labels&quot;: &quot;all&quot;, &quot;marks&quot;: [60]}]\"></div>",
+   "post": "<h4>Introduce</h4><p>In this box we count in 10s.</p><h4>Teaching point</h4><p>Each step adds 1 ten, so the tens digit g",
+   "items": [
+    {
+     "old": {
+      "k": "rod",
+      "n": 5
+     },
+     "new": {
+      "k": "base10"
+     }
     }
    ]
   }
@@ -19705,6 +19737,22 @@
     },
     {
      "k": "equalgroups"
+    }
+   ]
+  },
+  {
+   "q": "ido-1",
+   "pre": " &quot;answer&quot;: 30}, {&quot;k&quot;: &quot;equalgroups&quot;, &quot;groups&quot;: 3, &quot;each&quot;: 10}]\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem Rashid has 3 times as many as Amna.</p><h4>Teaching point</h4><p>3 times as many: 3",
+   "items": [
+    {
+     "old": {
+      "k": "rod",
+      "n": 3
+     },
+     "new": {
+      "k": "base10"
+     }
     }
    ]
   }
@@ -21882,6 +21930,22 @@
    "add": [
     {
      "k": "numcards"
+    }
+   ]
+  },
+  {
+   "q": "warm-2",
+   "pre": "uot;: 10, &quot;labels&quot;: &quot;all&quot;}]\"></div><h5>Teacher words</h5><p>“Each rod is 10 more: 40.”</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;tap&quot;, &quot;card&quot;: &quot;number&quot;, &quot;prompt&q",
+   "items": [
+    {
+     "old": {
+      "k": "rod",
+      "n": 4
+     },
+     "new": {
+      "k": "base10"
+     }
     }
    ]
   }
@@ -29931,6 +29995,22 @@
      "k": "fractionbar"
     }
    ]
+  },
+  {
+   "q": "warm-3",
+   "pre": "window&quot;: [1, 50], &quot;shade&quot;: [10, 20, 30]}]\"></div><h5>Teacher words</h5><p>“10, 20, 30, 40.”</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: &quot;number&quot;, &quot;prom",
+   "items": [
+    {
+     "old": {
+      "k": "rod",
+      "n": 4
+     },
+     "new": {
+      "k": "base10"
+     }
+    }
+   ]
   }
  ],
  "k-recognise-numbers-as-words": [
@@ -30110,6 +30190,22 @@
      "k": "partwhole"
     }
    ]
+  },
+  {
+   "q": "warm-3",
+   "pre": "best=\"[{&quot;k&quot;: &quot;rod&quot;, &quot;n&quot;: 7}]\"></div><h5>Teacher words</h5><p>“7 tens is 70.”</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: &quot;number&quot;, &quot;prom",
+   "items": [
+    {
+     "old": {
+      "k": "rod",
+      "n": 7
+     },
+     "new": {
+      "k": "cubes"
+     }
+    }
+   ]
   }
  ],
  "k-the-number-line-to-50": [
@@ -30139,6 +30235,102 @@
      },
      "new": {
       "k": "fingers"
+     }
+    }
+   ]
+  },
+  {
+   "q": "pre-0",
+   "pre": "r&quot;, &quot;layout&quot;: &quot;array&quot;}]\"></div><h5>Teacher words</h5><p>“A full ten frame is 10.”</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: &quot;fingers&quot;, &quot;pro",
+   "items": [
+    {
+     "old": {
+      "k": "rod",
+      "n": 1
+     },
+     "new": {
+      "k": "cubes"
+     }
+    }
+   ]
+  },
+  {
+   "q": "wedo-1",
+   "pre": "quot;: &quot;rod&quot;, &quot;n&quot;: 2}]\"></div><h5>Teacher words</h5><p>“Each rod is 10. 2 tens is 20.”</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: &quot;number&quot;, &quot;prom",
+   "items": [
+    {
+     "old": {
+      "k": "rod",
+      "n": 2
+     },
+     "new": {
+      "k": "base10"
+     }
+    }
+   ]
+  },
+  {
+   "q": "youdo-0",
+   "pre": "ot;, &quot;tens&quot;: 0, &quot;ones&quot;: 0}]\"></div><h5>Teacher words</h5><p>“Count the packs: 2 tens.”</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: &quot;fingers&quot;, &quot;pro",
+   "items": [
+    {
+     "old": {
+      "k": "rod",
+      "n": 2
+     },
+     "new": {
+      "k": "base10"
+     }
+    }
+   ]
+  },
+  {
+   "q": "youdo-1",
+   "pre": "><ol><li>Fill one ten frame with 10 counters: 1 ten.</li><li>Fill a second ten frame.</li><li>Count the full frames.</li></ol><div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;count&quot;: 10, &quot;count2&quot;: 10, &quot;frames&quot;: 2, &quot;k&quot;: &quot;tenframe&quot;}]\"></div><h5>Visual</h5><ol><li>Point to the full ten frames on the slide.</li><li>Each full frame is 1 ten.</li><li>Count the full frames.</li><li>Write how many tens.</li></ol><div class=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;k&quot;: &quot;tenframe&quot;, &quot;count&quot;: 10, &quot;count2&quot;: 10, &quot;frames&quot;: 2}]\"></div><h5>Teacher words</h5><p>“1 ten, 2 tens. 20 is 2 tens.”</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: &quot;fingers&quot;, &quot;prompt&quot;: &quot;Show how many tens with your fingers or a card.&quot;, &quot;choices&quot;: [1, 2, 3], &quot;answer&quot;: 2, &quot;correct_when&quot;: &quot;Shows 2 (fingers or the 2 card): 2&quot;, &quot;tool&quot;: {&quot;k&quot;: &quot;bundles&quot;, &quot;tens&quot;: 2, &quot;ones&quot;: 0}, &quot;key&quot;: &quot;youdo-1&quot;}\"></div></div><div class=\"gq\"><div class=\"gqh\">3 · ★</div><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;tenframe&quot;, &quot;count&quot;: 10, &quot;count2&quot;: 10, &quot;frames&quot;: 2}]\"></div><h4>Introduce</h4><p>In this problem ",
+   "items": [
+    {
+     "old": {
+      "k": "rod",
+      "n": 2
+     },
+     "new": {
+      "k": "base10"
+     }
+    }
+   ]
+  },
+  {
+   "q": "youdo-2",
+   "pre": "><ol><li>Fill one ten frame with 10 counters: 1 ten.</li><li>Fill a second ten frame.</li><li>Count the full frames.</li></ol><div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;count&quot;: 10, &quot;count2&quot;: 10, &quot;frames&quot;: 2, &quot;k&quot;: &quot;tenframe&quot;}]\"></div><h5>Visual</h5><ol><li>Point to the full ten frames on the slide.</li><li>Each full frame is 1 ten.</li><li>Count the full frames.</li><li>Write how many tens.</li></ol><div class=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;k&quot;: &quot;tenframe&quot;, &quot;count&quot;: 10, &quot;count2&quot;: 10, &quot;frames&quot;: 2}]\"></div><h5>Teacher words</h5><p>“1 ten, 2 tens. 20 is 2 tens.”</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: &quot;fingers&quot;, &quot;prompt&quot;: &quot;Show how many tens with your fingers or a card.&quot;, &quot;choices&quot;: [1, 2, 3], &quot;answer&quot;: 2, &quot;correct_when&quot;: &quot;Shows 2 (fingers or the 2 card): 2&quot;, &quot;tool&quot;: {&quot;k&quot;: &quot;tenframe&quot;, &quot;count&quot;: 10, &quot;count2&quot;: 10, &quot;frames&quot;: 2}, &quot;key&quot;: &quot;youdo-2&quot;}\"></div>",
+   "items": [
+    {
+     "old": {
+      "k": "rod",
+      "n": 2
+     },
+     "new": {
+      "k": "base10"
+     }
+    }
+   ]
+  },
+  {
+   "q": "youdo-2",
+   "pre": "><ol><li>Fill one ten frame with 10 counters: 1 ten.</li><li>Fill a second ten frame.</li><li>Count the full frames.</li></ol><div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;count&quot;: 10, &quot;count2&quot;: 10, &quot;frames&quot;: 2, &quot;k&quot;: &quot;tenframe&quot;}]\"></div><h5>Visual</h5><ol><li>Point to the full ten frames on the slide.</li><li>Each full frame is 1 ten.</li><li>Count the full frames.</li><li>Write how many tens.</li></ol><div class=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;k&quot;: &quot;tenframe&quot;, &quot;count&quot;: 10, &quot;count2&quot;: 10, &quot;frames&quot;: 2}]\"></div><h5>Teacher words</h5><p>“1 ten, 2 tens. 20 is 2 tens.”</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: &quot;fingers&quot;, &quot;prompt&quot;: &quot;Show how many tens with your fingers or a card.&quot;, &quot;choices&quot;: [1, 2, 3], &quot;answer&quot;: 2, &quot;correct_when&quot;: &quot;Shows 2 (fingers or the 2 card): 2&quot;, &quot;tool&quot;: {&quot;k&quot;: &quot;tenframe&quot;, &quot;count&quot;: 10, &quot;count2&quot;: 10, &quot;frames&quot;: 2}, &quot;key&quot;: &quot;youdo-2&quot;}\"></div></div><div class=\"gq\"><div class=\"gqh\">4 · ★★★</div><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;counters&quot;, &quot;n&quot;: 10, &quot;rows&quot;: 5}, {&quot;k&quot;: &quot;bundles&quot;, &quot;",
+   "items": [
+    {
+     "old": {
+      "k": "rod",
+      "n": 2
+     },
+     "new": {
+      "k": "base10"
      }
     }
    ]
@@ -33090,6 +33282,112 @@
     },
     {
      "k": "datatable"
+    }
+   ]
+  }
+ ],
+ "g2-add-two-numbers-across-a-100": [
+  {
+   "q": "pre-1",
+   "pre": "ot;k&quot;: &quot;rod&quot;, &quot;n&quot;: 13}]\"></div><h5>Teacher words</h5><p>“10 tens make 1 hundred.”</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: &quot;fingers&quot;, &quot;pro",
+   "items": [
+    {
+     "old": {
+      "k": "rod",
+      "n": 13
+     },
+     "new": {
+      "k": "base10"
+     }
+    }
+   ]
+  }
+ ],
+ "g3-multiply-by-100": [
+  {
+   "q": "pre-1",
+   "pre": "\"gqh\">Check 6</div><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;multchart&quot;, &quot;col&quot;: 10}]\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem we multiply 10 by 10.</p><h4>Teaching point</h4><p>10 tens are 100.</p><h4>How to d",
+   "items": [
+    {
+     "old": {
+      "k": "rod",
+      "n": 10
+     },
+     "new": {
+      "k": "bundles"
+     }
+    }
+   ]
+  }
+ ],
+ "g3-related-facts-multiplication-and-division": [
+  {
+   "q": "pre-2",
+   "pre": "<p>“10 tens make 100. 5 more tens is 50.”</p><h5>More ideas</h5><p>Count in 10s to 150 with a number line.</p></details>",
+   "post": "</div>",
+   "items": [
+    {
+     "old": {
+      "k": "rod",
+      "n": 15
+     },
+     "new": {
+      "k": "base10"
+     }
+    }
+   ]
+  }
+ ],
+ "k-tens-to-100": [
+  {
+   "q": "pre-2",
+   "pre": "quot;n&quot;: 1}, {&quot;k&quot;: &quot;cube&quot;}]\"></div><h5>Teacher words</h5><p>“10 ones make 1 ten.”</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: &quot;fingers&quot;, &quot;pro",
+   "items": [
+    {
+     "old": {
+      "k": "rod",
+      "n": 1
+     },
+     "new": {
+      "k": "base10"
+     }
+    }
+   ]
+  },
+  {
+   "q": "exit-1",
+   "pre": ": &quot;cube&quot;, &quot;n&quot;: 10}]\"></div><h5>Teacher words</h5><p>“1 ten is equal to 10 ones: True.”</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: &quot;yesno&quot;, &quot;promp",
+   "items": [
+    {
+     "old": {
+      "k": "rod",
+      "n": 1
+     },
+     "new": {
+      "k": "base10"
+     }
+    }
+   ]
+  }
+ ],
+ "k-write-number-sentences": [
+  {
+   "q": "warm-3",
+   "pre": "best=\"[{&quot;k&quot;: &quot;rod&quot;, &quot;n&quot;: 6}]\"></div><h5>Teacher words</h5><p>“6 tens is 60.”</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: &quot;number&quot;, &quot;prom",
+   "items": [
+    {
+     "old": {
+      "k": "rod",
+      "n": 6
+     },
+     "new": {
+      "k": "cubes"
+     }
     }
    ]
   }

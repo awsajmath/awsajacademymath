@@ -13,7 +13,8 @@ Do not edit a1 to b8.js. Use new file names (c1.js, c2.js, ...).
 2. **Extra Practice** problems, if scan.js finds any it does not count with the slides.
 3. **Mastery pages** (problems whose key starts with `mastery`): estimate 1,500 to 2,500 problems. scan.js skips them; put `_m: { 'mastery-1': 1, ... }` in its `want` to play them.
 4. `sharemat` (Share and group) was left out of the lists on purpose: about 9 of 10 have steps when clicked. Click them with click.js and write the rest.
-5. Old steps that helpers saw to be wrong (list at the end).
+5. lists/tools-to-mend.csv: single tools of the finished 2,727 problems that still have no Show me, or miss part of the answer.
+6. Old steps that helpers saw to be wrong (list at the end).
 
 ## How the steps work
 - `lessons/_kit/gaps/*.js`: hand-written files. They call `put / swap / add / off` (read `dsl.js`, 30 lines).
@@ -38,6 +39,7 @@ Join the newest main; no conflict marks (`git grep -lE '^(<<<<<<< |>>>>>>> )'`);
 - Problems of one lesson with the same words and answer are kept apart by their place ('youdo-3@mark').
 - `cards` steps: keep `<` outside `*...*`. `bx` marks the answer with [ ], the others with *...*.
 - Do not write a problem's picture from a guess: say only what the words, the key and the working tools say.
+- The old `rod` button has no Show me: dsl.js turns put(.., 'rod', ..) into a swap for base10.
 - The guard in extrawork.js drops steps of the older extra files for a first-three tool when the page has no answer; gapsteps.js is not touched by it.
 - A row can hold a tool the check keeps off (3 written, 2 seen): a new tool takes that place (gaprows.py does it).
 - The browser work is the slow part: do not run more than 4 pages at once on 4 cores.
