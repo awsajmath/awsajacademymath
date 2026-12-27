@@ -60,12 +60,14 @@ function faultsOf(s, slug, problems, keep) {
   const was = s.faults[slug] || [], fine = s.fine[slug] || {}, out = [], n = { tools: 0, fits: 0, none: 0, off: 0, part: 0, word: 0, read: 0, on: 0, same: 0 };
   for (const p of problems) {
     const sm = p.same === true ? 3 : p.same || 0;      // 1 the Best tools were not played again, 2 the tools after them, 3 neither
-    was.filter(f => f.q === p.q && sm & (isExtra(f) ? 2 : 1)).forEach(f => { out.push(f); n.on++; }); if (sm === 3) { n.same++; continue; }
-    const mark = probMark(p), R = judgeRow(p);
+    // (found by its words, answer and tools: a problem that moved to another place in the lesson takes its faults along)
+    const mark = probMark(p), here = f => (f.pm ? f.pm === mark : f.q === p.q);
+    was.filter(f => here(f) && sm & (isExtra(f) ? 2 : 1)).forEach(f => { if (!out.some(o => o.q === p.q && o.at === f.at && o.k === f.k)) out.push(Object.assign({}, f, { q: p.q, label: p.label || f.label })); n.on++; }); if (sm === 3) { n.same++; continue; }
+    const R = judgeRow(p);
     for (const [i, t] of p.tools.entries()) {
       n.tools++; const r = R[i], x = isExtra(t); if (r.is === 'fits' || (r.is === 'none' && !x)) { n[r.is]++; continue; }
-      if (fine[p.q + '|' + t.k] === mark) { n.fits++; continue; }
-      const old = was.find(f => f.q === p.q && f.k === t.k && f.at === t.at && f.pm === mark), last = t.parts ? t.parts[t.parts.length - 1].steps : [''];
+      if (Object.keys(fine).some(z => fine[z] === mark && z.endsWith('|' + t.k))) { n.fits++; continue; }
+      const old = was.find(f => f.k === t.k && f.at === t.at && f.pm === mark), last = ((t.parts || []).filter(Boolean).pop() || { steps: [''] }).steps;
       const off = x || (r.is === 'off' && !(old ? !old.off : keep));
       n[off ? 'off' : r.is === 'off' ? 'on' : r.is]++;
       out.push(Object.assign({ q: p.q, label: p.label, k: t.k, name: t.name, at: t.at, mark: p.mark, pm: mark, is: r.is, why: r.why }, off ? { off: 1 } : {},
@@ -75,7 +77,7 @@ function faultsOf(s, slug, problems, keep) {
   return { out, n };
 }
 const probsOf = L => Object.fromEntries(L.filter(p => p.tools.length || p.same).map(p => [p.q, probMark(p).slice(0, 8) + (p.xmark ? ' ' + moreMark(p).slice(0, 8) : '')]));
-const changed = (s, off) => lessons().filter(l => s.seen[l] !== lessonMark(l) || (off && (s.faults[l] || []).some(f => f.off && !isExtra(f))));      // (a tool after the first three is tried again when its lesson changes or is named: there are thousands)
+const changed = (s, off) => lessons().filter(l => s.seen[l] !== lessonMark(l) || (off && (s.faults[l] || []).some(f => f.off && !isExtra(f))));      // (a tool after the first three is tried again when its problem changes or its lesson is named: there are thousands)
 
 async function main(a) {
   const s = load(), flag = f => a.includes(f), names = a.filter(x => !x.startsWith('--'));
@@ -98,10 +100,10 @@ async function main(a) {
     s.seen[slug] = lessonMark(slug); s.probs[slug] = probsOf(r.problems); for (const k in n) sum[k] = (sum[k] || 0) + n[k];
     if (!flag('--publish') && done % 20 === 0) save(s);
   }, {
-    // in a changed lesson only the problems that changed are played, and those with a tool off; a lesson you name is played whole
+    // in a changed lesson only the problems that changed are played, and those with a Best tool off; a lesson you name is played whole
     same: names.length ? null : (slug, p) => {
-      const [b, x] = String((s.probs[slug] || {})[p.q] || '').split(' '), gone = e => (s.faults[slug] || []).some(f => f.q === p.q && f.off && isExtra(f) === e);
-      return (b === probMark(p).slice(0, 8) && !gone(false) ? 1 : 0) + (!p.xmark || (x === moreMark(p).slice(0, 8) && !gone(true)) ? 2 : 0); },
+      const seen = Object.values(s.probs[slug] || {}), b = probMark(p).slice(0, 8), x = b + ' ' + moreMark(p).slice(0, 8), gone = (s.faults[slug] || []).some(f => f.pm === probMark(p) && f.off && !isExtra(f));
+      return (seen.some(m => m.split(' ')[0] === b) && !gone ? 1 : 0) + (!p.xmark || seen.includes(x) ? 2 : 0); },
     stop: () => flag('--publish') && Date.now() - t0 > MINUTES * 60000 });
   if (flag('--publish')) writeOff(s); else save(s);
   const L = [`Tool check: ${done - fail.length} of ${todo.length} lessons, ${sum.tools || 0} tools.${sum.same ? ` ${sum.same} problems are unchanged and were not played again.` : ''}`, `${sum.fits || 0} end on the answer. ${sum.none || 0} have no Show me.`,
