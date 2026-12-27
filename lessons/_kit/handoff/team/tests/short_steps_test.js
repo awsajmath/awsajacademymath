@@ -21,7 +21,8 @@ const CASES = [['g2-tell-the-time-to-the-minute', 'wedo-0', 7], ['g2-interpret-p
     await p.goto(`http://127.0.0.1:${PORT}/lessons/${L}/index.html?layout=aplus&bar=simple`, { waitUntil: 'domcontentloaded' });
     await p.waitForFunction(() => window.AwsajAplus && AwsajAplus.ready && window.AwsajSteps && AwsajSteps.ready && window.AwsajCPATypes, null, { timeout: 60000 }); await wait(800); return p; };
   const look = p => p.evaluate(() => { const B = document.querySelector('.ps-short'), s = AwsajSteps.state(); if (!B) return { open: s.open }; const L = B.querySelector('.ps-cards'), g = document.querySelector('#guideBody');
-    return { open: true, at: s.short.at, of: s.short.of, ask: !!s.ask, stage: s.stage, cards: L.querySelectorAll('.ps-card').length, now: (L.querySelector('.ps-cnow') || {}).textContent || '', over: L.scrollHeight - L.clientHeight, pic: !!B.querySelector('.ps-parts svg'), know: !B.querySelector('.ps-know').hidden, guide: !g || B.getBoundingClientRect().right <= g.getBoundingClientRect().left + 4 }; });
+    return { open: true, at: s.short.at, of: s.short.of, ask: !!s.ask, stage: s.stage, cards: L.querySelectorAll('.ps-card').length, now: (L.querySelector('.ps-cnow') || {}).textContent || '', over: L.scrollHeight - L.clientHeight, pic: !!B.querySelector('.ps-parts svg'), know: !B.querySelector('.ps-know').hidden && !B.querySelector('.ps-whyonly'),   // the Why alone sits under the last step card
+       guide: !g || B.getBoundingClientRect().right <= g.getBoundingClientRect().left + 4 }; });
   const Q = CASES.slice(); await Promise.all([1, 2, 3, 4].map(async () => { while (Q.length) { const [L, q, max] = Q.shift();
     const p = await page(L); await p.evaluate(q => AwsajSteps.open(q), q); await wait(500);
     { const got = []; for (let i = 0; i < 6; i++) { await p.keyboard.press('Tab'); got.push(await p.evaluate(() => { const a = document.activeElement; return a.closest('.ps-short') ? a.className : 'outside'; })); }
