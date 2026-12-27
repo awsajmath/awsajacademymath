@@ -980,5 +980,870 @@
     }
    ]
   }
+ ],
+ "k-describe-position-above-and-below": [
+  {
+   "q": "pre-2",
+   "pre": "&quot;square&quot;]}]\"></div><h5>Teacher words</h5><p>“The circle is to the left of the square.”</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: &quot;word&quot;, &q",
+   "items": [
+    {
+     "old": {
+      "k": "position",
+      "obj": "ball",
+      "spot": "on"
+     },
+     "new": {
+      "k": "position",
+      "job": "row",
+      "ask": "word",
+      "items": [
+       "circle",
+       "square",
+       ""
+      ],
+      "thing": "circle",
+      "of": "square",
+      "boxes": true
+     },
+     "why": "the slide's own things and place"
+    }
+   ]
+  },
+  {
+   "q": "ido-0",
+   "pre": "h5>Teacher words</h5><p>“Above means higher than the other thing. The star is above the square.”</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: &quot;word&quot;, &q",
+   "items": [
+    {
+     "old": {
+      "k": "position",
+      "obj": "teddy",
+      "spot": "above"
+     },
+     "new": {
+      "k": "position",
+      "job": "stack",
+      "ask": "word",
+      "thing": "star",
+      "top": "star",
+      "bottom": "square"
+     },
+     "why": "the slide's own things and place"
+    }
+   ]
+  },
+  {
+   "q": "ido-1",
+   "pre": "h5>Teacher words</h5><p>“Below means lower than the other thing. The circle is below the heart.”</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: &quot;word&quot;, &q",
+   "items": [
+    {
+     "old": {
+      "k": "position",
+      "obj": "teddy",
+      "spot": "under"
+     },
+     "new": {
+      "k": "position",
+      "job": "stack",
+      "ask": "word",
+      "thing": "circle",
+      "top": "heart",
+      "bottom": "circle"
+     },
+     "why": "the slide's own things and place"
+    }
+   ]
+  },
+  {
+   "q": "wedo-1",
+   "pre": "iv><h5>Teacher words</h5><p>“Below means lower than the other thing. The cup is below the book.”</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: &quot;word&quot;, &q",
+   "items": [
+    {
+     "old": {
+      "k": "position",
+      "obj": "cup",
+      "spot": "under"
+     },
+     "new": {
+      "k": "position",
+      "job": "stack",
+      "ask": "word",
+      "thing": "cup",
+      "top": "book",
+      "bottom": "cup"
+     },
+     "why": "the slide's own things and place"
+    }
+   ]
+  },
+  {
+   "q": "wedo-2",
+   "pre": "&quot;]]}]\"></div><h5>Teacher words</h5><p>“The cat is lower than the table. Below, not behind.”</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: &quot;word&quot;, &q",
+   "items": [
+    {
+     "old": {
+      "k": "position",
+      "obj": "teddy"
+     },
+     "new": {
+      "k": "position",
+      "job": "which",
+      "obj": "cat",
+      "base": "table",
+      "show": [
+       "under"
+      ],
+      "want": "under",
+      "word": "below",
+      "or": [
+       "below",
+       "behind"
+      ]
+     },
+     "why": "the slide's own things and place"
+    }
+   ]
+  },
+  {
+   "q": "youdo-0",
+   "pre": ">Teacher words</h5><p>“Above means higher than the other thing. The triangle is above the star.”</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: &quot;word&quot;, &q",
+   "items": [
+    {
+     "old": {
+      "k": "position",
+      "obj": "teddy",
+      "spot": "above"
+     },
+     "new": {
+      "k": "position",
+      "job": "stack",
+      "ask": "word",
+      "thing": "triangle",
+      "top": "triangle",
+      "bottom": "star"
+     },
+     "why": "the slide's own things and place"
+    }
+   ]
+  },
+  {
+   "q": "youdo-1",
+   "pre": "v><h5>Teacher words</h5><p>“Below means lower than the other thing. The apple is below the cup.”</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: &quot;word&quot;, &q",
+   "items": [
+    {
+     "old": {
+      "k": "position",
+      "obj": "apple",
+      "spot": "under"
+     },
+     "new": {
+      "k": "position",
+      "job": "stack",
+      "ask": "word",
+      "thing": "apple",
+      "top": "cup",
+      "bottom": "apple"
+     },
+     "why": "the slide's own things and place"
+    }
+   ]
+  },
+  {
+   "q": "youdo-4",
+   "pre": "&quot;: 2}]\"></div><h5>Teacher words</h5><p>“Above means higher. The star goes over the circle.”</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;build&quot;, &quot;prompt&quot;: &quot;Use a toy to s",
+   "items": [
+    {
+     "old": {
+      "k": "position",
+      "obj": "teddy",
+      "spot": "above"
+     },
+     "new": {
+      "k": "position",
+      "job": "stack",
+      "ask": "draw",
+      "top": "star",
+      "mid": "circle"
+     },
+     "why": "the slide's own things and place"
+    }
+   ]
+  },
+  {
+   "q": "youdo-5",
+   "pre": "Teacher words</h5><p>“The heart is higher, so it is above the square. Behind means at the back.”</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: &quot;word&quot;, &q",
+   "items": [
+    {
+     "old": {
+      "k": "position",
+      "obj": "teddy"
+     },
+     "new": {
+      "k": "position",
+      "job": "stack",
+      "ask": "word",
+      "thing": "heart",
+      "top": "heart",
+      "bottom": "square"
+     },
+     "why": "the slide's own things and place"
+    }
+   ]
+  }
+ ],
+ "g1-describe-movement": [
+  {
+   "q": "pre-0",
+   "pre": "planned&quot;: true}}\"></div><h5>Teacher words</h5><p>“The circle is on the left of the square.”</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: &quot;word&quot;, &q",
+   "items": [
+    {
+     "old": {
+      "k": "position",
+      "obj": "ball",
+      "spot": "on"
+     },
+     "new": {
+      "k": "position",
+      "job": "row",
+      "ask": "word",
+      "items": [
+       "circle",
+       "square",
+       ""
+      ],
+      "thing": "circle",
+      "of": "square",
+      "boxes": true
+     },
+     "why": "the slide's own things and place"
+    }
+   ]
+  }
+ ],
+ "g1-language-of-position": [
+  {
+   "q": "youdo-4",
+   "pre": ";cat&quot;}]\"></div><h5>Teacher words</h5><p>“Below means lower down. Behind means at the back.”</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: &quot;word&quot;, &q",
+   "items": [
+    {
+     "old": {
+      "k": "position",
+      "obj": "teddy"
+     },
+     "new": {
+      "k": "position",
+      "job": "which",
+      "obj": "cat",
+      "base": "table",
+      "show": [
+       "under"
+      ],
+      "want": "under",
+      "word": "below",
+      "or": [
+       "below",
+       "behind"
+      ]
+     },
+     "why": "the slide's own things and place"
+    }
+   ]
+  },
+  {
+   "q": "pre-1",
+   "pre": "quot;: &quot;cat&quot;}]\"></div><h5>Teacher words</h5><p>“Under means lower than the table top.”</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: &quot;word&quot;, &q",
+   "items": [
+    {
+     "old": {
+      "k": "position",
+      "obj": "teddy",
+      "spot": "under"
+     },
+     "new": {
+      "k": "position",
+      "job": "which",
+      "obj": "cat",
+      "base": "table",
+      "show": [
+       "under"
+      ],
+      "want": "under",
+      "or": [
+       "on",
+       "under"
+      ]
+     },
+     "why": "the slide's own things and place"
+    }
+   ]
+  },
+  {
+   "q": "ido-1",
+   "pre": "eacher words</h5><p>“Higher up is above. Lower down is below. The triangle is above the square.”</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: &quot;word&quot;, &q",
+   "items": [
+    {
+     "old": {
+      "k": "position",
+      "obj": "cup"
+     },
+     "new": {
+      "k": "position",
+      "job": "stack",
+      "ask": "word",
+      "thing": "triangle",
+      "top": "triangle",
+      "bottom": "square"
+     },
+     "why": "the slide's own things and place"
+    }
+   ]
+  },
+  {
+   "q": "ido-2",
+   "pre": "iv><h5>Teacher words</h5><p>“Between needs 2 things. The car is between the cup and the bucket.”</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;point&quot;, &quot;prompt&quot;: &quot;Point to 2 wor",
+   "items": [
+    {
+     "old": {
+      "k": "position",
+      "obj": "car"
+     },
+     "new": {
+      "k": "position",
+      "job": "row",
+      "items": [
+       "cup",
+       "car",
+       "bucket"
+      ],
+      "boxes": true,
+      "ask": "between",
+      "of": "car"
+     },
+     "why": "the slide's own things and place"
+    }
+   ]
+  },
+  {
+   "q": "wedo-0",
+   "pre": "5>Teacher words</h5><p>“Left and right are from our hands. The cat is to the right of the frog.”</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;tap&quot;, &quot;card&quot;: &quot;word&quot;, &quot;",
+   "items": [
+    {
+     "old": {
+      "k": "position",
+      "obj": "ball"
+     },
+     "new": {
+      "k": "position",
+      "job": "row",
+      "items": [
+       "dog",
+       "frog",
+       "cat"
+      ],
+      "boxes": true,
+      "ask": "right",
+      "of": "frog"
+     },
+     "why": "the slide's own things and place"
+    }
+   ]
+  },
+  {
+   "q": "wedo-1",
+   "pre": "><h5>Teacher words</h5><p>“Higher up is above. Lower down is below. The book is above the ball.”</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: &quot;word&quot;, &q",
+   "items": [
+    {
+     "old": {
+      "k": "position",
+      "obj": "ball",
+      "spot": "above"
+     },
+     "new": {
+      "k": "position",
+      "job": "stack",
+      "ask": "word",
+      "thing": "book",
+      "top": "book",
+      "bottom": "ball"
+     },
+     "why": "the slide's own things and place"
+    }
+   ]
+  },
+  {
+   "q": "wedo-2",
+   "pre": "5>Teacher words</h5><p>“Left and right are from our hands. The pear is to the left of the ball.”</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: &quot;word&quot;, &q",
+   "items": [
+    {
+     "old": {
+      "k": "position",
+      "obj": "apple",
+      "spot": "on"
+     },
+     "new": {
+      "k": "position",
+      "job": "row",
+      "items": [
+       "pear",
+       "ball"
+      ],
+      "boxes": true,
+      "ask": "right",
+      "of": "ball",
+      "thing": "pear",
+      "claim": "right",
+      "who": "Reem"
+     },
+     "why": "the slide's own things and place"
+    }
+   ]
+  },
+  {
+   "q": "youdo-0",
+   "pre": ">Teacher words</h5><p>“Left and right are from our hands. The apple is to the left of the ball.”</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;tap&quot;, &quot;card&quot;: &quot;word&quot;, &quot;",
+   "items": [
+    {
+     "old": {
+      "k": "position",
+      "obj": "apple",
+      "spot": "on"
+     },
+     "new": {
+      "k": "position",
+      "job": "row",
+      "items": [
+       "apple",
+       "ball",
+       "car"
+      ],
+      "boxes": true,
+      "ask": "left",
+      "of": "ball"
+     },
+     "why": "the slide's own things and place"
+    }
+   ]
+  },
+  {
+   "q": "youdo-2",
+   "pre": "div><h5>Teacher words</h5><p>“Between needs 2 things. The bird is between the cat and the frog.”</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;tap&quot;, &quot;card&quot;: &quot;word&quot;, &quot;",
+   "items": [
+    {
+     "old": {
+      "k": "position",
+      "obj": "ball"
+     },
+     "new": {
+      "k": "position",
+      "job": "row",
+      "items": [
+       "cat",
+       "bird",
+       "frog"
+      ],
+      "boxes": true,
+      "ask": "between",
+      "of": "bird",
+      "find": 1
+     },
+     "why": "the slide's own things and place"
+    }
+   ]
+  }
+ ],
+ "k-recognise-and-name-3d-shapes": [
+  {
+   "q": "warm-1",
+   "pre": "Move your finger up: the orange star.</li></ol><h5>Teacher words</h5><p>“Above means higher up.”</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;point&quot;, &quot;prompt&quot;: &quot;Point to the s",
+   "items": [
+    {
+     "old": {
+      "k": "position",
+      "obj": "ball",
+      "spot": "above"
+     },
+     "new": {
+      "k": "position",
+      "job": "stack",
+      "ask": "word",
+      "thing": "star",
+      "top": "star",
+      "bottom": "circle"
+     },
+     "why": "the slide's own things and place"
+    }
+   ]
+  }
+ ],
+ "k-describe-position-left-and-right": [
+  {
+   "q": "ido-0",
+   "pre": "t;none&quot;}]\"></div><h5>Teacher words</h5><p>“The triangle is on the left side of the circle.”</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: &quot;word&quot;, &q",
+   "items": [
+    {
+     "old": {
+      "k": "position",
+      "obj": "ball",
+      "spot": "on"
+     },
+     "new": {
+      "k": "position",
+      "job": "row",
+      "ask": "word",
+      "items": [
+       "",
+       "triangle",
+       "",
+       "circle",
+       ""
+      ],
+      "thing": "triangle",
+      "of": "circle",
+      "boxes": true
+     },
+     "why": "the slide's own things and place"
+    }
+   ]
+  },
+  {
+   "q": "wedo-0",
+   "pre": ";: &quot;none&quot;}]\"></div><h5>Teacher words</h5><p>“The heart is to the right of the square.”</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: &quot;word&quot;, &q",
+   "items": [
+    {
+     "old": {
+      "k": "position",
+      "obj": "ball",
+      "spot": "on"
+     },
+     "new": {
+      "k": "position",
+      "job": "row",
+      "ask": "word",
+      "items": [
+       "square",
+       "",
+       "",
+       "heart",
+       ""
+      ],
+      "thing": "heart",
+      "of": "square",
+      "boxes": true
+     },
+     "why": "the slide's own things and place"
+    }
+   ]
+  },
+  {
+   "q": "wedo-1",
+   "pre": "uot;: [0, 0]}]\"></div><h5>Teacher words</h5><p>“Left is this side ←, the side of our left hand.”</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;build&quot;, &quot;prompt&quot;: &quot;Use counters t",
+   "items": [
+    {
+     "old": {
+      "k": "position",
+      "obj": "ball",
+      "spot": "in"
+     },
+     "new": {
+      "k": "position",
+      "job": "row",
+      "items": [
+       "",
+       "",
+       "",
+       "triangle",
+       ""
+      ],
+      "boxes": true,
+      "ask": "left",
+      "of": "triangle",
+      "put": "circle"
+     },
+     "why": "the slide's own things and place"
+    }
+   ]
+  },
+  {
+   "q": "wedo-3",
+   "pre": "</div><h5>Teacher words</h5><p>“The triangle is on the right side of the circle, so it is true.”</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: &quot;yesno&quot;, &",
+   "items": [
+    {
+     "old": {
+      "k": "position",
+      "obj": "ball",
+      "spot": "on"
+     },
+     "new": {
+      "k": "position",
+      "job": "row",
+      "items": [
+       "circle",
+       "",
+       "triangle",
+       ""
+      ],
+      "boxes": true,
+      "ask": "right",
+      "of": "circle",
+      "thing": "triangle",
+      "claim": "right"
+     },
+     "why": "the slide's own things and place"
+    }
+   ]
+  },
+  {
+   "q": "youdo-0",
+   "pre": "ot;: &quot;none&quot;}]\"></div><h5>Teacher words</h5><p>“The star is to the left of the circle.”</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: &quot;word&quot;, &q",
+   "items": [
+    {
+     "old": {
+      "k": "position",
+      "obj": "ball",
+      "spot": "on"
+     },
+     "new": {
+      "k": "position",
+      "job": "row",
+      "ask": "word",
+      "items": [
+       "star",
+       "",
+       "circle",
+       ""
+      ],
+      "thing": "star",
+      "of": "circle",
+      "boxes": true
+     },
+     "why": "the slide's own things and place"
+    }
+   ]
+  },
+  {
+   "q": "youdo-1",
+   "pre": ";: &quot;none&quot;}]\"></div><h5>Teacher words</h5><p>“The square is to the right of the heart.”</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: &quot;word&quot;, &q",
+   "items": [
+    {
+     "old": {
+      "k": "position",
+      "obj": "ball",
+      "spot": "on"
+     },
+     "new": {
+      "k": "position",
+      "job": "row",
+      "ask": "word",
+      "items": [
+       "",
+       "heart",
+       "",
+       "square"
+      ],
+      "thing": "square",
+      "of": "heart",
+      "boxes": true
+     },
+     "why": "the slide's own things and place"
+    }
+   ]
+  },
+  {
+   "q": "exit-0",
+   "pre": ";: &quot;none&quot;}]\"></div><h5>Teacher words</h5><p>“The circle is to the left of the square.”</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: &quot;word&quot;, &q",
+   "items": [
+    {
+     "old": {
+      "k": "position",
+      "obj": "ball",
+      "spot": "on"
+     },
+     "new": {
+      "k": "position",
+      "job": "row",
+      "ask": "word",
+      "items": [
+       "circle",
+       "square",
+       "",
+       ""
+      ],
+      "thing": "circle",
+      "of": "square",
+      "boxes": true
+     },
+     "why": "the slide's own things and place"
+    }
+   ]
+  },
+  {
+   "q": "youdo-8",
+   "pre": "t;}]\"></div><h5>Teacher words</h5><p>“The star is on the left side of the heart, so it is true.”</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: &quot;yesno&quot;, &",
+   "items": [
+    {
+     "old": {
+      "k": "position",
+      "obj": "ball",
+      "spot": "on"
+     },
+     "new": {
+      "k": "position",
+      "job": "row",
+      "items": [
+       "",
+       "star",
+       "",
+       "heart"
+      ],
+      "boxes": true,
+      "ask": "left",
+      "of": "heart",
+      "thing": "star",
+      "claim": "left"
+     },
+     "why": "the slide's own things and place"
+    }
+   ]
+  },
+  {
+   "q": "youdo-2",
+   "pre": "uot;start&quot;: [0, 0]}]\"></div><h5>Teacher words</h5><p>“Right is the side of our right hand.”</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;build&quot;, &quot;prompt&quot;: &quot;Use counters t",
+   "items": [
+    {
+     "old": {
+      "k": "position",
+      "obj": "ball",
+      "spot": "next to"
+     },
+     "new": {
+      "k": "position",
+      "job": "row",
+      "items": [
+       "",
+       "star",
+       "",
+       "",
+       ""
+      ],
+      "boxes": true,
+      "ask": "right",
+      "of": "star",
+      "put": "square"
+     },
+     "why": "the slide's own things and place"
+    }
+   ]
+  }
+ ],
+ "k-sort-objects": [
+  {
+   "q": "youdo-9",
+   "pre": "ot;}]\"></div><h5>Teacher words</h5><p>“The colors and holes are mixed. The shapes are the same.”</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;point&quot;, &quot;prompt&quot;: &quot;Point to the r",
+   "items": [
+    {
+     "old": {
+      "k": "objects",
+      "items": [
+       {
+        "kind": "cube",
+        "n": 1,
+        "color": "red"
+       },
+       {
+        "kind": "cube",
+        "n": 1,
+        "color": "blue"
+       },
+       {
+        "kind": "cube",
+        "n": 1,
+        "color": "green"
+       },
+       {
+        "kind": "cube",
+        "n": 1,
+        "color": "blue"
+       },
+       {
+        "kind": "cube",
+        "n": 1,
+        "color": "green"
+       },
+       {
+        "kind": "cube",
+        "n": 1,
+        "color": "red"
+       }
+      ]
+     },
+     "new": {
+      "k": "objects",
+      "own": 1,
+      "items": [
+       {
+        "kind": "heart button",
+        "n": 1,
+        "color": "red"
+       },
+       {
+        "kind": "heart button",
+        "n": 1,
+        "color": "blue"
+       },
+       {
+        "kind": "heart button",
+        "n": 1,
+        "color": "green"
+       },
+       {
+        "kind": "square button",
+        "n": 1,
+        "color": "blue"
+       },
+       {
+        "kind": "square button",
+        "n": 1,
+        "color": "green"
+       },
+       {
+        "kind": "square button",
+        "n": 1,
+        "color": "red"
+       }
+      ]
+     },
+     "why": "the slide's own things and place"
+    }
+   ]
+  }
  ]
 }

@@ -74,21 +74,22 @@
   // a thing's drawing as a list of shapes and places, without size and color: the same drawing on the slide has the same list
   const near = (a, b) => a.length === b.length && a.every((v, i) => v[0] === b[i][0] && [1, 2, 3, 4].every(j => Math.abs(v[j] - b[i][j]) < .06));
   const listB = (E, B) => { const x = Math.min(...B.map(b => b.left)), y = Math.min(...B.map(b => b.top)), W = Math.max(...B.map(b => b.right)) - x, H = Math.max(...B.map(b => b.bottom)) - y; return W && H ? B.map((b, i) => [E[i].tagName, (b.left - x) / W, (b.top - y) / H, b.width / W, b.height / H]) : null; }, shapeList = E => listB(E, E.map(e => e.getBoundingClientRect()));
+  const pen = E => E.map(e => e.tagName === 'path' ? (e.getAttribute('d') || '').replace(/[^a-z]|e-?\d/gi, '').toUpperCase() : '').join();      // how its lines go (M L Q Z): a shirt and a bowl have so few shapes that others pass for them
   const LIST = {};
   function listOf(k) {
     if (LIST[k]) return LIST[k]; const d = document.createElement('div'); d.style.cssText = 'position:absolute;left:0;top:0;width:200px;height:200px;visibility:hidden;pointer-events:none';
     d.innerHTML = `<svg viewBox="0 0 100 100" width="200" height="200">${ART[k][1].replace(/§/g, '#0a0b0c')}</svg>`; document.body.appendChild(d);
-    const E = [...d.querySelectorAll('rect,circle,ellipse,polygon,path,line')], L = shapeList(E); d.remove(); return LIST[k] = { L: L || [], at: E.findIndex(e => e.getAttribute('fill') === '#0a0b0c') };
+    const E = [...d.querySelectorAll('rect,circle,ellipse,polygon,path,line')], L = shapeList(E); d.remove(); return LIST[k] = { L: L || [], pen: pen(E), at: E.findIndex(e => e.getAttribute('fill') === '#0a0b0c') };
   }
   // 'car~2' is one more drawing of a car that some slides use: they are all a car
-  const base = k => k.replace(/~\d+$/, ''), KEYS = {}; Object.keys(ART).forEach(k => { const b = base(k); (KEYS[b] = KEYS[b] || []).push(k); }); let ORDER = null;
+  const base = k => k === 'bear' ? 'teddy' : k.replace(/~\d+$/, ''), KEYS = {}; Object.keys(ART).forEach(k => { const b = base(k); (KEYS[b] = KEYS[b] || []).push(k); }); let ORDER = null;
   // every picture of a thing on the slide, in the order they stand: { k: 'car', d: its drawing in ART, c: its color, i: number of its first shape }. R.un: the shapes that are no part of one
   function found() {
     const R = read(); if (!R) return []; if (R.fo) return R.fo; const out = []; R.un = [];
-    ORDER = ORDER || Object.keys(ART).map(k => { const q = listOf(k); return { k, L: q.L, at: q.at, tags: q.L.map(v => v[0]).join() }; }).filter(q => q.L.length > 1).sort((a, b) => b.L.length - a.L.length);
+    ORDER = ORDER || Object.keys(ART).map(k => { const q = listOf(k); return { k, L: q.L, pen: q.pen, at: q.at, tags: q.L.map(v => v[0]).join() }; }).filter(q => q.L.length > 1).sort((a, b) => b.L.length - a.L.length);
     R.S.forEach((s, si) => { const E = [...s.querySelectorAll('rect,circle,ellipse,polygon,path,line')].filter(e => !e.closest('defs, clipPath')); if (E.length > 1200) return; const used = new Set(), T = E.map(e => e.tagName), all = T.join() + ',', B = E.map(e => e.getBoundingClientRect());
-      ORDER.forEach(({ k, L, at, tags }) => { const n = L.length; if (n > E.length || !all.includes(tags + ',')) return;
-        for (let i = 0; i + n <= E.length; i++) { if (used.has(i) || T[i] !== L[0][0] || used.has(i + n - 1)) continue; if (L.some((v, j) => v[0] !== T[i + j])) continue; const G = E.slice(i, i + n), g = listB(G, B.slice(i, i + n)); if (!g || !near(g, L)) continue;
+      ORDER.forEach(({ k, L, at, tags, pen: P }) => { const n = L.length; if (n > E.length || !all.includes(tags + ',')) return;
+        for (let i = 0; i + n <= E.length; i++) { if (used.has(i) || T[i] !== L[0][0] || used.has(i + n - 1)) continue; if (L.some((v, j) => v[0] !== T[i + j])) continue; const G = E.slice(i, i + n), g = listB(G, B.slice(i, i + n)); if (!g || !near(g, L) || /^(shirt|bowl)$/.test(k) && P !== pen(G)) continue;
           out.push({ k: base(k), d: k, c: at < 0 ? '' : hex(G[at].getAttribute('fill')) || hex(getComputedStyle(G[at]).fill), i: si * 2000 + i }); for (let j = i; j < i + n; j++) used.add(j); i += n - 1; } });
       E.forEach((e, i) => { if (!used.has(i)) R.un.push(e); }); });
     return R.fo = out.sort((a, b) => a.i - b.i);
@@ -151,7 +152,7 @@
   // Two cars on the slide: i = which one
   function art(k, c, i) {
     k = String(k == null ? '' : k).toLowerCase(); if (k in ALIAS) k = ALIAS[k]; if (!ART[k]) return null;
-    c = hex(c); if (c === ART[k][0] || (DEF[k] || '').includes(c || '-')) c = ''; const L = found().filter(q => q.k === k), to = c && (kit[c] || c), q = (to && L.find(z => name(z.c) === name(to))) || (!to && L[i || 0]) || L[0], a = ART[q ? q.d : k];
+    c = hex(c); const L = found().filter(q => q.k === k); if (c === ART[k][0] || (DEF[k] || '').includes(c || '-') && !(i == null && L.some(q => name(q.c) === name(kit[c] || c)) && L.some(q => name(q.c) !== name(kit[c] || c)))) c = ''; const to = c && (kit[c] || c), q = (to && L.find(z => name(z.c) === name(to))) || (!to && L[i || 0]) || L[0], a = ART[q ? q.d : k];
     return a[0] ? dye(a, to ? (name(q && q.c) === name(to) ? q.c : to) : (q && q.c) || colorOf(k) || a[0]) : a[1];
   }
   // a 3D shape as it stands on the slide, or null
@@ -160,7 +161,7 @@
   const main = k => { k = String(k == null ? '' : k).toLowerCase(); const a = ART[k in ALIAS ? ALIAS[k] : k]; return a ? a[0] || '#c98b4a' : ''; };
   // every thing as a function of its color, like the kit's own lists; the picture counters' list (tools2.js) uses them at once
   const icons = {}; Object.keys(KEYS).forEach(k => { if (!/^solid /.test(k)) icons[k] = c => art(k, c); });
-  const I2 = (window.AwsajTools2 || {}).ICON; if (I2) Object.keys(I2).forEach(k => { if (icons[k]) I2[k] = icons[k]; });
+  const I2 = (window.AwsajTools2 || {}).ICON; if (I2) Object.keys(I2).forEach(k => { if (icons[k]) I2[k] = icons[k]; }); if (I2 && icons.bus) I2.bus = icons.bus;
   // "a red one" in a pattern of colors, as the slide has it: a red counter, a red star, a red button (100 x 100). null = a cube, or nothing red there
   const LINE = `stroke="${INK}" stroke-width="4" stroke-linejoin="round"`, FLAT = { circle: c => `<circle cx="50" cy="50" r="42" fill="${c}" ${LINE}/>`, triangle: c => `<path d="M50 10L92 86H8Z" fill="${c}" ${LINE}/>`, square: c => `<rect x="12" y="12" width="76" height="76" fill="${c}" ${LINE}/>`, rectangle: c => `<rect x="5" y="24" width="90" height="52" fill="${c}" ${LINE}/>` };
   function oneOf(col) {
@@ -187,6 +188,13 @@
     const v = l => l.map(num).sort().join(), kn = k => k === 'circle' ? 'counter' : k; if (G.length && G.length < 7 && !G.some(q => q.k === 'cube') && (v(G) === v(L) || sum(G) === n)) return G.map(q => ({ kind: kn(q.k), n: q.n, color: q.c }));
     // beads to color: as many counters as the set-up says, in the slide's red and blue
     const one = [...new Set((h.length ? h : a).map(q => q.k))]; return one.length === 1 && one[0] === 'circle' ? L.map(q => { const c = h.find(z => name(z.c) === name(kit[hex(q.color)] || PAINT[word(q.color)] || q.color)); return Object.assign({}, q, { kind: 'counter', color: c ? c.c : q.color || PAINT.red }); }) : null;
+  }
+  /* "frog" and "not frog": what stands with the frogs only to be another thing is one of the slide's other things (changes `items`).
+     The box's own things, and a slide that has them all, stay as they are */
+  function others(items, groups, ans) {
+    const g = groups.map(q => word(q)), n = g.findIndex(q => /^(not |no match|not the same|odd one out)/.test(q)); if (groups.length !== 2 || n < 0) return; const m = /^(?:not (?:an? )?|same as (?:the )?|the same as |matches the )?(\w+)$/.exec(g[1 - n]), of = m ? key(m[1]) : '', t = things().filter(q => has(q.k)); if (!of || !has(of) || !t.some(q => q.k === of)) return;
+    const on = k => t.some(q => q.k === key(k)), free = t.map(q => q.k).filter((k, i, a) => a.indexOf(k) === i && k !== of && !items.some(x => key(x) === k)); if (Array.isArray(ans) && items.some((x, i) => key(x) !== of && has(x) && +ans[i] !== n && ans[i] !== groups[n])) return;
+    items.forEach((x, i) => { if (free.length && has(x) && key(x) !== of && !on(x)) items[i] = free.shift(); });
   }
   // a story ("5 apples, 2 more"): the slide's one kind of thing, and the colors of the first ones and of the others when the slide has two
   function story(item, a, b) {
@@ -268,5 +276,5 @@
     // a white number on a color that is now light is hard to read
     if (lit.length) { const B = E.filter(q => q[1] && !/^(text|tspan)$/.test(q[0].tagName)).map(q => [q[0], q[0].getBoundingClientRect()]); v.querySelectorAll('text').forEach(t => { if (hex(getComputedStyle(t).fill) !== '#ffffff') return; const b = t.getBoundingClientRect(), x = b.left + b.width / 2, y = b.top + b.height / 2; const on = B.filter(([, q]) => x > q.left && x < q.right && y > q.top && y < q.bottom).pop(); if (on && lit.includes(on[0])) { t.style.fill = INK; t.style.stroke = 'none'; } }); }
   }
-  window.AwsajSlide = { art, has, solid, things, shapes, shapeCol, oneOf, instead, story, FLAT, found, oneKind, main, icons, colorOf, name, read, learn, paint, words, PAINT, flat, barsOf: bars };
+  window.AwsajSlide = { art, has, solid, things, shapes, shapeCol, oneOf, instead, others, story, FLAT, found, oneKind, main, icons, colorOf, name, read, learn, paint, words, PAINT, flat, barsOf: bars };
 })();

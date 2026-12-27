@@ -206,7 +206,7 @@ const pips = i => i.E[0].t === 'rect' && i.E.length > 1 && i.E.slice(1).every(e 
     init(cfg) {
       let items = Array.isArray(cfg.items) ? cfg.items : cfg.n != null ? [{ kind: cfg.kind, n: cfg.n, color: cfg.color, size: cfg.size }] : cfg.kind ? [{ kind: cfg.kind, n: 5, color: cfg.color }] :
         [{ kind: 'apple', n: 2 }, { kind: 'ball', n: 2, color: 'blue' }, { kind: 'teddy', n: 1 }, { kind: 'ball', n: 1, color: 'yellow', size: 'small' }, { kind: 'apple', n: 1, size: 'small' }];
-      if (cfg.items || cfg.kind || cfg.n != null) items = window.AwsajSlide && window.AwsajSlide.instead(items) || items;      // the slide's own cats, not the set-up's teddies
+      if (!cfg.own && (cfg.items || cfg.kind || cfg.n != null)) items = window.AwsajSlide && window.AwsajSlide.instead(items) || items;      // the slide's own cats, not the set-up's teddies
       const it = [], tray = []; let id = 0;
       items.forEach(o => { if (!o || typeof o !== 'object') return; const k = kindOf(o.kind), c = colOf(k, o.color), z = o.size === 'small' ? SMALL : BIG;
         if (!tray.some(t => t.k === k && t.c === c)) tray.push({ k, c });

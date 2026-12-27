@@ -155,6 +155,7 @@
   const pt = P => P.map(p => p.join(',')).join(' '), ng = (n, r, rot) => Array.from({ length: n }, (_, i) => { const t = (rot + i * 360 / n) * Math.PI / 180; return [+(50 + r * Math.cos(t)).toFixed(1), +(50 + r * Math.sin(t)).toFixed(1)]; });
   function art(c) {
     const SL = window.AwsajSlide, own = c.s2 && SL ? SL.shapeCol(c.s2, COL[c.col], c.at, c.of) : '', st = `stroke="${INK}" stroke-width="4" stroke-linejoin="round"`, F = own || COL[c.col] || '', f = F || (c.s3 ? '#a9d4f2' : '#ffd8a8'), poly = (P, x) => `<polygon points="${pt(P)}" fill="${x || f}" ${st}/>`, L = d => `<path d="${d}" fill="none" ${st}/>`, dash = d => `<path d="${d}" fill="none" stroke="${INK}" stroke-width="2.5" stroke-dasharray="6 5"/>`, dk = x => `<g>${x}</g>`;
+    if (SL && !own && !c.id && /^(circle|square|star|heart|round)$/.test(c.base)) { const b = c.base, bt = /circle|round/.test(b) ? 'button' : b + ' button'; if (SL.things().some(q => q.k === bt) && !(b === 'heart' || b === 'star') || SL.things().some(q => q.k === bt) && !SL.shapeCol(b)) return SL.art(bt, F, c.at); }      // the slide sorts buttons: the hearts are heart buttons
     if (c.qr != null) return `<rect x="4" y="22" width="92" height="56" rx="6" fill="#d8efd9" ${st}/><circle cx="50" cy="50" r="19" fill="#fff" stroke="${INK}" stroke-width="2.5"/><text x="50" y="52" font-size="${c.qr > 99 ? 19 : 25}" font-weight="800" fill="${INK}" text-anchor="middle" dominant-baseline="middle">${c.qr}</text>`;
     if (c.dh != null) return `<circle cx="50" cy="50" r="36" fill="${c.dh > 10 ? '#dfe5ea' : '#e9b872'}" ${st}/><circle cx="50" cy="50" r="28" fill="none" stroke="${INK}" stroke-width="2"/><text x="50" y="52" font-size="30" font-weight="800" fill="${INK}" text-anchor="middle" dominant-baseline="middle">${c.dh}</text>`;
     if (/ holes$/.test(c.t)) { const n = parseInt(c.t, 10); return `<circle cx="50" cy="50" r="40" fill="#ffd8a8" ${st}/>` + ng(n, 16, n === 4 ? 45 : 0).map(p => `<circle cx="${p[0]}" cy="${p[1]}" r="6" fill="#fff" stroke="${INK}" stroke-width="3"/>`).join(''); }
@@ -466,6 +467,7 @@
       const rule = RULES[cfg.sort] ? cfg.sort : (!Array.isArray(cfg.groups) || !cfg.groups.length ? 'ones' : null);
       const groups = Array.isArray(cfg.groups) && cfg.groups.length ? cfg.groups.slice(0, 4).map(String) : RULES[rule][0].slice();
       const items = (Array.isArray(cfg.items) && cfg.items.length ? cfg.items : [15, 20, 35, 40, 52, 65, 70, 83]).slice(0, 16).map(x => String(x).replace(/\b(?:cuboid|rectangular prism)\b/gi, 'rectangular prism'));
+      if (!rule && window.AwsajSlide) window.AwsajSlide.others(items, groups, cfg.answers);
       const s = { items, groups, answers: Array.isArray(cfg.answers) ? cfg.answers : null };
       if (!rule) s.answers = boxesOf(s, '').at;
       return { items, groups: groups.map(gName), rule, answers: rule ? null : s.answers, where: items.map(() => -1), rev: { n: true } };
