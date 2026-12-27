@@ -243,10 +243,17 @@ def reasons(x):
     return re.sub(r'because (<span class="box"[^>]*></span>)((?:</span>)*)\.?</p>', lambda m: m[2] + '</p>' + WHY.format('because'), x)
 
 
+def long(x):
+    """a page whose rows are higher than the page: its last problem would not be printed"""
+    return any(sum(map(float, re.findall(r'<div style="height:([\d.]+)px" data-bi=', p))) > room(x) + 3 for p in x.split('<div class="page">')[1:])
+
+
 def settle(todo, need):
     """prints the papers; the printer can need more room than the browser: those problems get it, then again"""
     for s in todo: write(path(s), reasons(norm(read(path(s)))))
     late = todo
+    for s in todo:
+        if long(read(path(s))): split(s, need[s], (1,))
     for turn in range(5):
         with ProcessPoolExecutor(4) as ex: seen = dict(zip(late, ex.map(printed_over, late, chunksize=4)))
         prints([s for s in late if seen[s] is None]); late = [s for s in late if seen[s] is not None]
@@ -367,7 +374,7 @@ def main():
         bad = []
         for s in S:
             L = slides(s, read(os.path.join(LES, s, 'index.html'))); why = ('no star' if any(not r['s'] for r in L) else 'order' if [r['s'] for r in L] != sorted(r['s'] for r in L)
-                                                                            else 'numbers' if [r['n'] for r in L] != list(range(1, len(L) + 1)) else '' if same(s) else 'the paper')
+                                                                            else 'numbers' if [r['n'] for r in L] != list(range(1, len(L) + 1)) else 'the paper' if not same(s) else 'a page is too long' if long(read(path(s))) else '')
             if why: bad.append(f'{s} ({why})')
         print(f'{len(bad)} of {len(S)} lessons: Extra Practice is not in order', *bad[:12], sep='\n  '); return bool(bad)
     if '--paper' not in a:
