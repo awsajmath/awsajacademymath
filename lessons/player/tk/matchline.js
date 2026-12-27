@@ -48,9 +48,9 @@
     key: ['#f5c518', c => `<path d="M44 44H92V58H84V68H74V58H66V68H56V58H44Z" fill="${c}" ${SW1}/><circle cx="28" cy="50" r="22" fill="${c}" ${SW1}/><circle cx="28" cy="50" r="8" fill="#fff" ${SW1}/>`],
     stone: ['#9aa4ae', c => `<path d="M10 66C10 44 28 28 50 28S92 46 90 68C88 82 14 84 10 66Z" fill="${c}" ${SW1}/>`],
     stick: ['#a9713d', c => `<path d="M8 74L88 22L92 30L12 84ZM50 48L46 26L54 24L60 42Z" fill="${c}" ${SW1}/>`] };
-  const pic = (k, c, x, y, z) => { const P1 = window.AwsajP1; if (OWN[k]) return `<svg x="${x}" y="${y}" width="${z}" height="${z}" viewBox="0 0 100 100" overflow="visible">${OWN[k][1](c || OWN[k][0])}</svg>`; return P1 && P1.hasKind(k) ? P1.pic(k, c || P1.kindCol(k), x, y, z) : PC.pic(PC.hasKind(k) ? k : 'counter', c || PC.kindCol(k), x, y, z); };
+  const pic = (k, c, x, y, z) => { const P1 = window.AwsajP1, sa = window.AwsajSlide && window.AwsajSlide.art(k, c); if (sa) return `<svg x="${x}" y="${y}" width="${z}" height="${z}" viewBox="0 0 100 100" overflow="visible">${sa}</svg>`; if (OWN[k]) return `<svg x="${x}" y="${y}" width="${z}" height="${z}" viewBox="0 0 100 100" overflow="visible">${OWN[k][1](c || OWN[k][0])}</svg>`; return P1 && P1.hasKind(k) ? P1.pic(k, c || P1.kindCol(k), x, y, z) : PC.pic(PC.hasKind(k) ? k : 'counter', c || PC.kindCol(k), x, y, z); };
   const drawable = k => !!OWN[k] || !!(window.AwsajP1 && window.AwsajP1.hasKind(k)) || PC.hasKind(k);
-  const picCol = k => OWN[k] ? OWN[k][0] : window.AwsajP1 && window.AwsajP1.hasKind(k) ? window.AwsajP1.kindCol(k) : PC.kindCol(k);
+  const picCol = k => (window.AwsajSlide && window.AwsajSlide.main(k)) || (OWN[k] ? OWN[k][0] : window.AwsajP1 && window.AwsajP1.hasKind(k) ? window.AwsajP1.kindCol(k) : PC.kindCol(k));
   window.AwsajMLPics = { has: k => !!OWN[k], pic, col: picCol };
   // the things the problem names, as the tool's kinds ("each child ... an apple" -> child, apple)
   const NOUN = { children: 'child', kids: 'child', candy: 'sweet', candies: 'sweet', mug: 'cup', mugs: 'cup', shoes: 'shoe', strawberries: 'strawberry', bears: 'teddy', bear: 'teddy', teddies: 'teddy', dots: 'dot', spot: 'dot', spots: 'dot', leaves: 'leaf', beanbags: 'beanbag', grapes: 'counter', fingers: 'finger' };
