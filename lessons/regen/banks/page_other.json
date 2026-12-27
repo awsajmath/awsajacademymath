@@ -1,71 +1,426 @@
 {
- "about": "Problems whose slide shows another problem than the lesson's def (warm-up and Check boxes reworded on the page), read by a person on 27 Dec: the match made from the def would give another skill, so no buttons. key = lessonId|part|n: the slide's words then. When the slide's words change, the line no longer counts. Read by lessons/player/build_regen_matches.py.",
+ "about": "Problems whose slide shows another problem than the lesson's def (warm-up and Check boxes reworded on the page), read by a person on 27 Dec: the match made from the def would give another skill. key = lessonId|part|n: slide = the slide's words then; as = [the slide's problem written like a def's warm-up box, its answer], which is matched in place of the def's problem; no \"as\" = no buttons. When the slide's words change, the problem gets no buttons and the build names it: read it again. Read by lessons/player/build_regen_matches.py.",
  "pages": {
-  "G1_Count_sides_on_2D_shapes|warm|3": "4 count in 10s 40 50 60 7 0",
-  "G1_Count_vertices_on_2D_shapes|warm|3": "4 count in 10s count in 10s 30 40 50 6 0",
-  "G1_Introduce_the_multiplication_symbol|warm|2": "3 shapes a triangle has 3 sides",
-  "G1_Recognise_tens_and_ones|warm|2": "3 place value 47 48 49 what comes after 49",
-  "G1_Subtract_1digit_from_2digit_across_10|warm|2": "3 money 25 dh + 5 dh 3 0 dirhams",
-  "G1_The_5_times_table|warm|3": "4 arrays 2 rows of 3 2 × 3 6",
-  "G2_Add_and_subtract_100s|warm|3": "4 add facts 9 + 6 1 5",
-  "G2_Add_and_subtract_10s|warm|3": "4 subtract 15 − 7 8",
-  "G2_Add_and_subtract_on_a_number_line|warm|0": "1 addition facts 9 + 7 1 6",
-  "G2_Add_and_subtract_on_a_number_line|warm|3": "4 place value 10 more than 45 is 5 5",
-  "G2_Add_money|warm|3": "4 subtract 54 − 23 3 1",
-  "G2_Add_two_numbers_across_a_100|warm|1": "2 subtract within 20 14 − 6 8",
-  "G2_Add_up_to_four_two_digit_numbers|warm|0": "1 add facts 8 + 5 1 3",
-  "G2_Apply_number_bonds_within_10|warm|0": "1 add 9 + 4 1 3",
-  "G2_Compare_numbers_to_1000|warm|1": "2 add facts 8 + 7 1 5",
-  "G2_Convert_pounds_and_pence|warm|3": "4 subtract facts 13 − 5 8",
-  "G2_Days_and_hours|warm|0": "1 subtract 65 − 21 4 4",
-  "G2_Estimate_on_a_number_line_to_1000|warm|2": "3 place value 300 + 40 + 6 3 4 6",
-  "G2_Interpret_bar_charts|warm|0": "1 place value 3 hundreds 6 tens 9 ones 3 6 9",
-  "G2_Make_decisions|warm|3": "4 subtracting tens 70 − 30 4 0",
-  "G2_Measure_and_draw_accurately|warm|0": "1 addition 36 + 27 6 3",
-  "G2_Measure_in_centimetres_and_millimetres|warm|2": "3 subtract facts 15 − 8 7",
-  "G2_Measure_in_metres_and_centimetres|warm|2": "3 addition 36 + 25 6 1",
-  "G2_Measure_in_millimetres|warm|1": "2 subtract facts 12 − 5 7",
-  "G2_Minutes_and_seconds|warm|0": "1 subtraction facts 14 − 6 8",
-  "G2_Multiply_by_3|prereq|1": "6 how many groups of 3 4",
-  "G2_Multiply_by_4|prereq|2": "7 how many groups of 4 3",
-  "G2_Number_line_to_1000|warm|2": "3 count in 5s count in 5s 5 10 15 2 0",
-  "G2_Pounds_and_pence|warm|0": "1 doubles 9 + 9 1 8",
-  "G2_Recognise_and_describe_2D_shapes|warm|0": "1 add 2 digit numbers 46 + 27 7 3",
-  "G2_Recognise_and_describe_3D_shapes|warm|0": "1 add and subtract 83 − 35 4 8",
-  "G2_Record_measurement_data_in_a_table|warm|2": "3 add facts 7 + 9 1 6",
-  "G2_Right_angles|warm|0": "1 place value 6 hundreds 0 tens 4 ones 6 0 4",
-  "G2_Subtract_two_numbers_across_a_100|warm|1": "2 add facts 6 + 7 1 3",
-  "G2_Tell_the_time_to_5_minutes|warm|0": "1 subtract 17 − 9 8",
-  "G2_Turns_and_angles|warm|0": "1 place value 400 + 70 + 3 4 7 3",
-  "G2_Units_of_time|warm|3": "4 subtract 73 − 28 4 5",
-  "G2_Use_am_and_pm|warm|0": "1 subtract 2 digit numbers 68 − 23 4 5",
-  "G3_Divide_a_number_by_1_and_itself|warm|1": "2 multiply 6 × 5 3 0",
-  "G3_Equivalent_fraction_families|warm|3": "4 place value 5 hundreds 2 tens 4 ones 5 2 4",
-  "G3_Patterns_on_the_multiplication_table|warm|2": "3 rounding round 367 to the nearest 10 3 7 0",
-  "G3_Properties_of_multiplication|warm|2": "3 multiply 9 × 4 3 6",
-  "G3_Round_to_the_nearest_10|warm|2": "3 place value 3 hundreds 4 tens and 2 ones 3 4 2",
-  "G3_Round_to_the_nearest_100|warm|2": "3 place value 300 + 40 + 2 3 4 2",
-  "G3_Subtract_two_4_digit_numbers_more_than_one_exchange|warm|0": "1 subtract 72 − 28 4 4",
-  "G3_Two_step_word_problems_with_the_four_operations|warm|2": "3 divide 40 ÷ 5 8",
-  "K_Build_and_draw_shapes|warm|0": "1 counting count the counters 8",
-  "K_Compare_capacity|warm|1": "2 count in 10s 10 20 30 4 0",
-  "K_Compare_groups_by_matching|warm|1": "2 1 more 1 more than 4 is 5",
-  "K_Compare_lengths_and_heights|warm|1": "2 1 less 1 less than 9 is 8",
-  "K_Compose_shapes|warm|0": "1 count back count back 10 9 8 7",
-  "K_Count_objects_from_a_larger_group|warm|0": "1 counting count forward 4 5 6 7",
-  "K_Describe_turns|warm|3": "4 counting count back 18 17 16 1 5",
-  "K_Estimate_on_a_number_line_to_20|warm|3": "4 count back 5 4 3 2",
-  "K_Groups_of_tens_and_ones|warm|3": "4 1 more 1 more than 19 is 2 0",
-  "K_Heavier_and_lighter|warm|2": "3 counting count backward 20 19 18 1 7",
-  "K_Partition_into_tens_and_ones|warm|3": "4 counting 1 less than 16 is 1 5",
-  "K_Represent_objects|warm|3": "4 add 3 apples and 2 apples how many in all 5",
-  "K_Sort_2D_shapes|warm|0": "1 count count the stars 8",
-  "K_The_number_line|warm|3": "4 1 more what is 1 more than 6",
-  "K_Understand_11_12_and_13|warm|2": "3 count back count back 10 9 8 7",
-  "K_Understand_14_15_and_16|warm|2": "3 1 less what comes before 7 6 7 8",
-  "K_Understand_17_18_and_19|warm|3": "4 count back count back 9 8 7 6",
-  "PK_Compare_amounts|youdo|5": "extra practice compare amounts 4 color all the plates with fewer dates than ali answer find all 3 the plate of 4 is the same",
-  "PK_Find_1_2_and_3|youdo|5": "extra practice find 1 2 and 3 3 circle a group of 2 color a group of 3 answer the ducks also show 2 the cars also show 3",
-  "PK_Subitise_1_2_and_3|youdo|5": "extra practice subitize 1 2 and 3 3 circle 2 plates with the same number of dots answer the 2 plates with 3 dots also work"
+  "G1_Count_sides_on_2D_shapes|warm|3": {
+   "slide": "4 count in 10s 40 50 60 7 0",
+   "as": [
+    "Count in 10s. What comes next? | 40, 50, 60,",
+    "70"
+   ]
+  },
+  "G1_Count_vertices_on_2D_shapes|warm|3": {
+   "slide": "4 count in 10s count in 10s 30 40 50 6 0",
+   "as": [
+    "Count in 10s. What comes next? | 30, 40, 50,",
+    "60"
+   ]
+  },
+  "G1_Recognise_tens_and_ones|warm|2": {
+   "slide": "3 place value 47 48 49 what comes after 49",
+   "as": [
+    "What comes after 49? | [PIC]",
+    "50"
+   ]
+  },
+  "G1_Subtract_1digit_from_2digit_across_10|warm|2": {
+   "slide": "3 money 25 dh + 5 dh 3 0 dirhams"
+  },
+  "G1_The_5_times_table|warm|3": {
+   "slide": "4 arrays 2 rows of 3 2 × 3 6"
+  },
+  "G2_Add_and_subtract_100s|warm|3": {
+   "slide": "4 add facts 9 + 6 1 5",
+   "as": [
+    " | 9 + 6 =",
+    "15"
+   ]
+  },
+  "G2_Add_and_subtract_10s|warm|3": {
+   "slide": "4 subtract 15 − 7 8",
+   "as": [
+    " | 15 − 7 =",
+    "8"
+   ]
+  },
+  "G2_Add_and_subtract_on_a_number_line|warm|0": {
+   "slide": "1 addition facts 9 + 7 1 6",
+   "as": [
+    " | 9 + 7 =",
+    "16"
+   ]
+  },
+  "G2_Add_and_subtract_on_a_number_line|warm|3": {
+   "slide": "4 place value 10 more than 45 is 5 5",
+   "as": [
+    "Find 10 more. | 10 more than 45 is",
+    "55"
+   ]
+  },
+  "G2_Add_money|warm|3": {
+   "slide": "4 subtract 54 − 23 3 1",
+   "as": [
+    "Subtract in columns. | 54 − 23 =",
+    "31"
+   ]
+  },
+  "G2_Add_two_numbers_across_a_100|warm|1": {
+   "slide": "2 subtract within 20 14 − 6 8",
+   "as": [
+    " | 14 − 6 =",
+    "8"
+   ]
+  },
+  "G2_Add_up_to_four_two_digit_numbers|warm|0": {
+   "slide": "1 add facts 8 + 5 1 3",
+   "as": [
+    " | 8 + 5 =",
+    "13"
+   ]
+  },
+  "G2_Apply_number_bonds_within_10|warm|0": {
+   "slide": "1 add 9 + 4 1 3",
+   "as": [
+    " | 9 + 4 =",
+    "13"
+   ]
+  },
+  "G2_Compare_numbers_to_1000|warm|1": {
+   "slide": "2 add facts 8 + 7 1 5",
+   "as": [
+    " | 8 + 7 =",
+    "15"
+   ]
+  },
+  "G2_Convert_pounds_and_pence|warm|3": {
+   "slide": "4 subtract facts 13 − 5 8",
+   "as": [
+    " | 13 − 5 =",
+    "8"
+   ]
+  },
+  "G2_Days_and_hours|warm|0": {
+   "slide": "1 subtract 65 − 21 4 4",
+   "as": [
+    "Subtract in columns. | 65 − 21 =",
+    "44"
+   ]
+  },
+  "G2_Estimate_on_a_number_line_to_1000|warm|2": {
+   "slide": "3 place value 300 + 40 + 6 3 4 6",
+   "as": [
+    "Write the number. | 300 + 40 + 6 =",
+    "346"
+   ]
+  },
+  "G2_Interpret_bar_charts|warm|0": {
+   "slide": "1 place value 3 hundreds 6 tens 9 ones 3 6 9",
+   "as": [
+    " | 3 hundreds, 6 tens and 9 ones =",
+    "369"
+   ]
+  },
+  "G2_Make_decisions|warm|3": {
+   "slide": "4 subtracting tens 70 − 30 4 0",
+   "as": [
+    " | 70 − 30 =",
+    "40"
+   ]
+  },
+  "G2_Measure_and_draw_accurately|warm|0": {
+   "slide": "1 addition 36 + 27 6 3",
+   "as": [
+    "Add in columns. | 36 + 27 =",
+    "63"
+   ]
+  },
+  "G2_Measure_in_centimetres_and_millimetres|warm|2": {
+   "slide": "3 subtract facts 15 − 8 7",
+   "as": [
+    " | 15 − 8 =",
+    "7"
+   ]
+  },
+  "G2_Measure_in_metres_and_centimetres|warm|2": {
+   "slide": "3 addition 36 + 25 6 1",
+   "as": [
+    "Add in columns. | 36 + 25 =",
+    "61"
+   ]
+  },
+  "G2_Measure_in_millimetres|warm|1": {
+   "slide": "2 subtract facts 12 − 5 7",
+   "as": [
+    " | 12 − 5 =",
+    "7"
+   ]
+  },
+  "G2_Minutes_and_seconds|warm|0": {
+   "slide": "1 subtraction facts 14 − 6 8",
+   "as": [
+    " | 14 − 6 =",
+    "8"
+   ]
+  },
+  "G2_Number_line_to_1000|warm|2": {
+   "slide": "3 count in 5s count in 5s 5 10 15 2 0",
+   "as": [
+    "Count in 5s. What comes next? | 5, 10, 15,",
+    "20"
+   ]
+  },
+  "G2_Pounds_and_pence|warm|0": {
+   "slide": "1 doubles 9 + 9 1 8",
+   "as": [
+    " | 9 + 9 =",
+    "18"
+   ]
+  },
+  "G2_Recognise_and_describe_2D_shapes|warm|0": {
+   "slide": "1 add 2 digit numbers 46 + 27 7 3",
+   "as": [
+    "Add in columns. | 46 + 27 =",
+    "73"
+   ]
+  },
+  "G2_Recognise_and_describe_3D_shapes|warm|0": {
+   "slide": "1 add and subtract 83 − 35 4 8",
+   "as": [
+    "Subtract in columns. | 83 − 35 =",
+    "48"
+   ]
+  },
+  "G2_Record_measurement_data_in_a_table|warm|2": {
+   "slide": "3 add facts 7 + 9 1 6",
+   "as": [
+    " | 7 + 9 =",
+    "16"
+   ]
+  },
+  "G2_Right_angles|warm|0": {
+   "slide": "1 place value 6 hundreds 0 tens 4 ones 6 0 4",
+   "as": [
+    " | 6 hundreds, 0 tens and 4 ones =",
+    "604"
+   ]
+  },
+  "G2_Subtract_two_numbers_across_a_100|warm|1": {
+   "slide": "2 add facts 6 + 7 1 3",
+   "as": [
+    " | 6 + 7 =",
+    "13"
+   ]
+  },
+  "G2_Tell_the_time_to_5_minutes|warm|0": {
+   "slide": "1 subtract 17 − 9 8",
+   "as": [
+    " | 17 − 9 =",
+    "8"
+   ]
+  },
+  "G2_Turns_and_angles|warm|0": {
+   "slide": "1 place value 400 + 70 + 3 4 7 3",
+   "as": [
+    "Write the number. | 400 + 70 + 3 =",
+    "473"
+   ]
+  },
+  "G2_Units_of_time|warm|3": {
+   "slide": "4 subtract 73 − 28 4 5",
+   "as": [
+    "Subtract in columns. | 73 − 28 =",
+    "45"
+   ]
+  },
+  "G2_Use_am_and_pm|warm|0": {
+   "slide": "1 subtract 2 digit numbers 68 − 23 4 5",
+   "as": [
+    "Subtract in columns. | 68 − 23 =",
+    "45"
+   ]
+  },
+  "G3_Divide_a_number_by_1_and_itself|warm|1": {
+   "slide": "2 multiply 6 × 5 3 0",
+   "as": [
+    " | 6 × 5 =",
+    "30"
+   ]
+  },
+  "G3_Equivalent_fraction_families|warm|3": {
+   "slide": "4 place value 5 hundreds 2 tens 4 ones 5 2 4",
+   "as": [
+    " | 5 hundreds, 2 tens and 4 ones =",
+    "524"
+   ]
+  },
+  "G3_Patterns_on_the_multiplication_table|warm|2": {
+   "slide": "3 rounding round 367 to the nearest 10 3 7 0",
+   "as": [
+    "Round 367 to the nearest 10. | ",
+    "370"
+   ]
+  },
+  "G3_Properties_of_multiplication|warm|2": {
+   "slide": "3 multiply 9 × 4 3 6",
+   "as": [
+    " | 9 × 4 =",
+    "36"
+   ]
+  },
+  "G3_Round_to_the_nearest_10|warm|2": {
+   "slide": "3 place value 3 hundreds 4 tens and 2 ones 3 4 2",
+   "as": [
+    " | 3 hundreds, 4 tens and 2 ones =",
+    "342"
+   ]
+  },
+  "G3_Round_to_the_nearest_100|warm|2": {
+   "slide": "3 place value 300 + 40 + 2 3 4 2",
+   "as": [
+    "Write the number. | 300 + 40 + 2 =",
+    "342"
+   ]
+  },
+  "G3_Subtract_two_4_digit_numbers_more_than_one_exchange|warm|0": {
+   "slide": "1 subtract 72 − 28 4 4",
+   "as": [
+    "Subtract in columns. | 72 − 28 =",
+    "44"
+   ]
+  },
+  "G3_Two_step_word_problems_with_the_four_operations|warm|2": {
+   "slide": "3 divide 40 ÷ 5 8",
+   "as": [
+    " | 40 ÷ 5 =",
+    "8"
+   ]
+  },
+  "K_Build_and_draw_shapes|warm|0": {
+   "slide": "1 counting count the counters 8",
+   "as": [
+    "Count the counters. | [PIC]",
+    "8"
+   ]
+  },
+  "K_Compare_capacity|warm|1": {
+   "slide": "2 count in 10s 10 20 30 4 0",
+   "as": [
+    "Count in 10s. What comes next? | 10, 20, 30,",
+    "40"
+   ]
+  },
+  "K_Compare_groups_by_matching|warm|1": {
+   "slide": "2 1 more 1 more than 4 is 5",
+   "as": [
+    "Find 1 more. | 1 more than 4 is",
+    "5"
+   ]
+  },
+  "K_Compare_lengths_and_heights|warm|1": {
+   "slide": "2 1 less 1 less than 9 is 8",
+   "as": [
+    "Find 1 less. | 1 less than 9 is",
+    "8"
+   ]
+  },
+  "K_Compose_shapes|warm|0": {
+   "slide": "1 count back count back 10 9 8 7",
+   "as": [
+    "Count back. What comes next? | 10, 9, 8,",
+    "7"
+   ]
+  },
+  "K_Count_objects_from_a_larger_group|warm|0": {
+   "slide": "1 counting count forward 4 5 6 7",
+   "as": [
+    "Count forward. What comes next? | 4, 5, 6,",
+    "7"
+   ]
+  },
+  "K_Describe_turns|warm|3": {
+   "slide": "4 counting count back 18 17 16 1 5",
+   "as": [
+    "Count back. What comes next? | 18, 17, 16,",
+    "15"
+   ]
+  },
+  "K_Estimate_on_a_number_line_to_20|warm|3": {
+   "slide": "4 count back 5 4 3 2",
+   "as": [
+    "Count back. What comes next? | 5, 4, 3,",
+    "2"
+   ]
+  },
+  "K_Groups_of_tens_and_ones|warm|3": {
+   "slide": "4 1 more 1 more than 19 is 2 0",
+   "as": [
+    "Find 1 more. | 1 more than 19 is",
+    "20"
+   ]
+  },
+  "K_Heavier_and_lighter|warm|2": {
+   "slide": "3 counting count backward 20 19 18 1 7",
+   "as": [
+    "Count back. What comes next? | 20, 19, 18,",
+    "17"
+   ]
+  },
+  "K_Partition_into_tens_and_ones|warm|3": {
+   "slide": "4 counting 1 less than 16 is 1 5",
+   "as": [
+    "Find 1 less. | 1 less than 16 is",
+    "15"
+   ]
+  },
+  "K_Represent_objects|warm|3": {
+   "slide": "4 add 3 apples and 2 apples how many in all 5",
+   "as": [
+    "3 + 2. How many in all? | [PIC]",
+    "5"
+   ]
+  },
+  "K_Sort_2D_shapes|warm|0": {
+   "slide": "1 count count the stars 8",
+   "as": [
+    "Count the stars. | [PIC]",
+    "8"
+   ]
+  },
+  "K_The_number_line|warm|3": {
+   "slide": "4 1 more what is 1 more than 6",
+   "as": [
+    "Find 1 more. | 1 more than 6 is",
+    "7"
+   ]
+  },
+  "K_Understand_11_12_and_13|warm|2": {
+   "slide": "3 count back count back 10 9 8 7",
+   "as": [
+    "Count back. What comes next? | 10, 9, 8,",
+    "7"
+   ]
+  },
+  "K_Understand_14_15_and_16|warm|2": {
+   "slide": "3 1 less what comes before 7 6 7 8",
+   "as": [
+    "What comes before 7? | [PIC]",
+    "6"
+   ]
+  },
+  "K_Understand_17_18_and_19|warm|3": {
+   "slide": "4 count back count back 9 8 7 6",
+   "as": [
+    "Count back. What comes next? | 9, 8, 7,",
+    "6"
+   ]
+  },
+  "PK_Compare_amounts|youdo|5": {
+   "slide": "extra practice compare amounts 4 color all the plates with fewer dates than ali answer find all 3 the plate of 4 is the same"
+  },
+  "PK_Find_1_2_and_3|youdo|5": {
+   "slide": "extra practice find 1 2 and 3 3 circle a group of 2 color a group of 3 answer the ducks also show 2 the cars also show 3"
+  },
+  "PK_Subitise_1_2_and_3|youdo|5": {
+   "slide": "extra practice subitize 1 2 and 3 3 circle 2 plates with the same number of dots answer the 2 plates with 3 dots also work"
+  }
  }
 }

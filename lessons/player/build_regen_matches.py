@@ -279,7 +279,7 @@ def warm_rows():
     with contextlib.redirect_stdout(io.StringIO()), contextlib.redirect_stderr(io.StringIO()):
         import lessons as LS
         import render_html as RH
-    out = []
+    out, other = [], page_other()
     clean = lambda x: re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", " ", x))).strip()
     for L in LS.LESSONS:
         g = str(L.get("grade", ""))
@@ -293,8 +293,17 @@ def warm_rows():
             q = re.sub(r"<svg.*?</svg>", "[PIC]", q, flags=re.S)
             cut = re.search(r"<(p|div)\b", q)
             head, rest = (q[:cut.start()], q[cut.start():]) if cut else ("", q)
-            out.append(dict(grade=grade, lesson=L["id"], part="warm", n=i, text=clean(head) + " | " + clean(rest), answer=html.unescape(str(w.get("a", ""))), pic=pic))
+            row = dict(grade=grade, lesson=L["id"], part="warm", n=i, text=clean(head) + " | " + clean(rest), answer=html.unescape(str(w.get("a", ""))), pic=pic)
+            shown = other.get(f"{L['id']}|warm|{i}", {}).get("as")
+            if shown:   # the slide shows another problem than the def: matched by the slide's
+                row.update(text=shown[0], answer=shown[1], pic=[])
+            out.append(row)
     return out
+
+
+def page_other():
+    """{"lesson|part|n": {"slide", "as"}}: the problems whose slide shows another problem than the def (banks/page_other.json)"""
+    return json.loads((REGEN / "banks" / "page_other.json").read_text(encoding="utf-8"))["pages"]
 
 
 def check(items):
@@ -808,7 +817,7 @@ def main():
     pages = lesson_pages()
     slots = {}
     by = defaultdict(Counter)
-    other = json.loads((REGEN / "banks" / "page_other.json").read_text(encoding="utf-8"))["pages"]
+    other = page_other()
     data = defaultdict(list)
     for (g, l, part, n, t, P, text), e in zip(items, errs):
         if isinstance(e, str):
@@ -833,8 +842,11 @@ def main():
         if len(want - have) > len(want) // 2:
             by[g]["text differs"] += 1
             continue
-        if other.get(f"{l}|{part}|{n}") == slide_words(el):
+        o = other.get(f"{l}|{part}|{n}")
+        if o and (o["slide"] != slide_words(el) or "as" not in o):
             by[g]["other problem"] += 1
+            if o["slide"] != slide_words(el):
+                print(f"  page_other.json: {l}|{part}|{n} has new words on its slide, read it again: no buttons")
             continue
         by[g]["on screen"] += 1
         # the 5th item: what to hide ("e": no Easier, the lesson problem is already the easiest kind; "h": no Harder)
