@@ -242,7 +242,7 @@
    "My line is 6 cm long."
   ],
   "answer": "My line is 6 cm long. 2 inches is about 5 cm. 6 or 7 cm works.",
-  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["My line is ? cm long."]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["My line is ? cm long."]}], [{"k": "own"}, {"k": "eq", "rows": ["My line is ? cm long."]}], [{"k": "own"}, {"k": "eq", "rows": ["My line is ? cm long."]}], [{"k": "own", "marks": [["line", 134.0, 139.0, 506.0, 139.0, "r"], ["line", 134.0, 128.0, 134.0, 150.0, "r"], ["line", 506.0, 128.0, 506.0, 150.0, "r"], ["t", 320.0, 103.0, "6 cm", "k", 28]]}, {"k": "eq", "rows": ["My line is 6 cm long."]}]]}
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["My line is ? cm long."]}]]], "write": [[{"k": "own", "marks": [["line", 133.1, 138.6, 443.8, 138.6, "o"], ["t", 289.4, 103.1, "about 5 cm", "k", 30]]}, {"k": "eq", "rows": ["My line is ? cm long."]}], [{"k": "own", "marks": [["line", 133.1, 138.6, 443.8, 138.6, "o"], ["t", 289.4, 103.1, "longer than 5 cm", "k", 30]]}, {"k": "eq", "rows": ["My line is ? cm long."]}], [{"k": "own", "marks": [["t", 321.3, 94.3, "longer than 5 cm", "k", 30], ["t", 321.3, 156.4, "shorter than 8 cm", "k", 30]]}, {"k": "eq", "rows": ["My line is ? cm long."]}], [{"k": "own", "marks": [["line", 134.0, 139.0, 506.0, 139.0, "r"], ["line", 134.0, 128.0, 134.0, 150.0, "r"], ["line", 506.0, 128.0, 506.0, 150.0, "r"], ["t", 320.0, 103.0, "6 cm", "k", 28]]}, {"k": "eq", "rows": ["My line is 6 cm long."]}]]}
  },
  "ido-0": {
   "asks": {"n": 4, "1": "How many small cubes are as long as 1 big cube?"},
@@ -502,7 +502,7 @@
    "1 foot > 1 inch"
   ],
   "answer": "1 foot > 1 inch · 1 yard > 1 foot · 1 inch > 1 centimeter. Order: centimeter, inch, foot, yard. There are 6 ways.",
-  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, [{"k": "own"}, {"k": "eq", "rows": ["1 foot > 1 inch", "1 yard > 1 foot", "1 inch > 1 centimeter"]}]]}
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own", "marks": [["t", 92, 22, "1", "r", 25], ["t", 345, 22, "2", "r", 25], ["t", 92, 118, "3", "r", 25], ["t", 345, 118, "4", "r", 25]]}, {"k": "own", "marks": [["ring", 321, 1, 251, 87], ["ring", 68, 95, 251, 88]]}, {"k": "own", "marks": [["ring", 68, 95, 251, 88]]}, [{"k": "own"}, {"k": "eq", "rows": ["1 foot > 1 inch", "1 yard > 1 foot", "1 inch > 1 centimeter"]}]]}
  },
  "exit-0": {
   "asks": {"n": 4, "2": "Where does the brush end on the centimeter ruler?"},

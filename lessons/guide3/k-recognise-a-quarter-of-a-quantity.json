@@ -183,15 +183,6 @@
   },
   {
    "n": 21,
-   "say": "Let's count each plate.",
-   "ask": "Are these fourths?",
-   "look_for": {
-    "right": "No. The groups are not equal.",
-    "mistake": "Circles Yes: sees 4 groups but does not check equal."
-   }
-  },
-  {
-   "n": 22,
    "say": "Let's look at a bar of 12 in 4 parts.",
    "ask": "What is a fourth of 12?",
    "look_for": {
@@ -200,16 +191,7 @@
    }
   },
   {
-   "n": 23,
-   "say": "Yousef says a fourth of 12 is 4.",
-   "ask": "Is Yousef right?",
-   "look_for": {
-    "right": "False. A fourth of 12 is 3.",
-    "mistake": "Circles True: counts the 4 parts, not 1 part."
-   }
-  },
-  {
-   "n": 24,
+   "n": 22,
    "say": "Now try this one on your own.",
    "ask": "Are the groups equal?",
    "look_for": {
@@ -218,12 +200,30 @@
    }
   },
   {
-   "n": 25,
+   "n": 23,
    "say": "Dawood says a fourth of 8 is 4.",
    "ask": "Is Dawood right?",
    "look_for": {
     "right": "False. A fourth of 8 is 2. Half of 8 is 4.",
     "mistake": "Circles True: mixes up half and fourth."
+   }
+  },
+  {
+   "n": 24,
+   "say": "Let's count each plate.",
+   "ask": "Are these fourths?",
+   "look_for": {
+    "right": "No. The groups are not equal.",
+    "mistake": "Circles Yes: sees 4 groups but does not check equal."
+   }
+  },
+  {
+   "n": 25,
+   "say": "Yousef says a fourth of 12 is 4.",
+   "ask": "Is Yousef right?",
+   "look_for": {
+    "right": "False. A fourth of 12 is 3.",
+    "mistake": "Circles True: counts the 4 parts, not 1 part."
    }
   },
   {

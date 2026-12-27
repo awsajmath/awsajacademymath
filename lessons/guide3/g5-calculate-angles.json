@@ -219,20 +219,20 @@
   },
   {
    "n": 25,
-   "say": "The angles go around a point.",
-   "ask": "What is a?",
-   "look_for": {
-    "right": "150 + 115 = 265; a = 360° − 265° = 95°",
-    "mistake": "Writes 265°: adds the 2 angles but does not take them from 360."
-   }
-  },
-  {
-   "n": 26,
    "say": "A right angle is 90°. A straight line is 180°.",
    "ask": "What goes with 65° to make 90°? To make 180°?",
    "look_for": {
     "right": "25° + 65° = 90° 35° + 55° = 90° · 65° + 115° = 180° 35° + 145° = 180°. You can use a card again in a new way.",
     "mistake": "Finds only the pairs that make 90°."
+   }
+  },
+  {
+   "n": 26,
+   "say": "The angles go around a point.",
+   "ask": "What is a?",
+   "look_for": {
+    "right": "150 + 115 = 265; a = 360° − 265° = 95°",
+    "mistake": "Writes 265°: adds the 2 angles but does not take them from 360."
    }
   }
  ]

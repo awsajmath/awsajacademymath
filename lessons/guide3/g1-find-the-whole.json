@@ -201,6 +201,15 @@
   },
   {
    "n": 23,
+   "say": "4 equal parts make the whole.",
+   "ask": "What do you get when you add the 4 parts?",
+   "look_for": {
+    "right": "1/4 of 8 = 2 · 1/4 of 12 = 3. 4 and 1, and 16 and 4, work too.",
+    "mistake": "Writes the number in 1 part as the whole."
+   }
+  },
+  {
+   "n": 24,
    "say": "10 m is half of the race.",
    "ask": "What is 10 + 10?",
    "look_for": {
@@ -209,7 +218,7 @@
    }
   },
   {
-   "n": 24,
+   "n": 25,
    "say": "Write 10 in each part.",
    "ask": "What is 10 + 10 + 10?",
    "look_for": {
@@ -218,7 +227,7 @@
    }
   },
   {
-   "n": 25,
+   "n": 26,
    "say": "Let's check what Tariq did with the 6.",
    "ask": "What is 6 + 6?",
    "look_for": {
@@ -227,21 +236,12 @@
    }
   },
   {
-   "n": 26,
+   "n": 27,
    "say": "4 boxes have 3 in each.",
    "ask": "What is 3 + 3 + 3 + 3?",
    "look_for": {
     "right": "12",
     "mistake": "Writes 7, adding 4 and 3."
-   }
-  },
-  {
-   "n": 27,
-   "say": "4 equal parts make the whole.",
-   "ask": "What do you get when you add the 4 parts?",
-   "look_for": {
-    "right": "1/4 of 8 = 2 · 1/4 of 12 = 3. 4 and 1, and 16 and 4, work too.",
-    "mistake": "Writes the number in 1 part as the whole."
    }
   }
  ]

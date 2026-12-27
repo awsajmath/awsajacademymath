@@ -8,6 +8,7 @@
 //  - wording: "assessment", never "test"; no em dash
 // At 390 px (every grade and domain): no sideways scroll, nothing past the right edge, buttons >= 44 px.
 'use strict';
+require('./teacher_view.js');
 const PW = ['/opt/node22/lib/node_modules/playwright', '/opt/node-tools/node_modules/playwright', 'playwright'].find(p => { try { require.resolve(p); return true; } catch (e) { return false; } });
 const { chromium } = require(PW);
 const path = require('path'), fs = require('fs');

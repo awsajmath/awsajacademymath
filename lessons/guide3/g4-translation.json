@@ -228,20 +228,20 @@
   },
   {
    "n": 26,
-   "say": "Count from the same vertex on A and B.",
-   "ask": "How far, and which way?",
-   "look_for": {
-    "right": "3 right; 4 down",
-    "mistake": "Swaps up and down."
-   }
-  },
-  {
-   "n": 27,
    "say": "Compare A and B, and check how far each vertex moves.",
    "ask": "Is Noor right?",
    "look_for": {
     "right": "No. B is bigger. Every vertex must move 5 squares.",
     "mistake": "Circles Yes: does not check the size."
+   }
+  },
+  {
+   "n": 27,
+   "say": "Count from the same vertex on A and B.",
+   "ask": "How far, and which way?",
+   "look_for": {
+    "right": "3 right; 4 down",
+    "mistake": "Swaps up and down."
    }
   },
   {

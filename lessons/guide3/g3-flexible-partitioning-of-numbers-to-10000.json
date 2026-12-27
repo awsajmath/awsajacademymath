@@ -192,20 +192,20 @@
   },
   {
    "n": 22,
-   "say": "A part can be more than 9 tens.",
-   "ask": "What part goes with 5,000, 100 and 13 to make 5,263?",
-   "look_for": {
-    "right": "150",
-    "mistake": "Writes 50: forgets 1 hundred moved into the tens."
-   }
-  },
-  {
-   "n": 23,
    "say": "Find the value of each one.",
    "ask": "What are 460 ones worth?",
    "look_for": {
     "right": "46 hundreds, 4,000 + 600, 3 thousands and 16 hundreds (460 ones is only 460)",
     "mistake": "Circles 460 ones: sees the digits 4 and 6."
+   }
+  },
+  {
+   "n": 23,
+   "say": "A part can be more than 9 tens.",
+   "ask": "What part goes with 5,000, 100 and 13 to make 5,263?",
+   "look_for": {
+    "right": "150",
+    "mistake": "Writes 50: forgets 1 hundred moved into the tens."
    }
   },
   {

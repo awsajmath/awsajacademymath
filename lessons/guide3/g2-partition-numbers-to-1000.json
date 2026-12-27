@@ -183,15 +183,6 @@
   },
   {
    "n": 21,
-   "say": "Look at the place of the 3 in 390.",
-   "ask": "What is the 3 in 390 worth?",
-   "look_for": {
-    "right": "300",
-    "mistake": "Circles 3: gives the digit, not its value."
-   }
-  },
-  {
-   "n": 22,
    "say": "Find the place of the 7 first.",
    "ask": "What is 673 = 600 + what + 3?",
    "look_for": {
@@ -200,7 +191,7 @@
    }
   },
   {
-   "n": 23,
+   "n": 22,
    "say": "Look at each digit and its place in 206.",
    "ask": "What is 206 split into parts?",
    "look_for": {
@@ -209,7 +200,7 @@
    }
   },
   {
-   "n": 24,
+   "n": 23,
    "say": "Look at the place of the 3 each time.",
    "ask": "What is the 3 in 390 worth?",
    "look_for": {
@@ -218,7 +209,7 @@
    }
   },
   {
-   "n": 25,
+   "n": 24,
    "say": "60 is 6 tens.",
    "ask": "Which digit shows the tens?",
    "look_for": {
@@ -227,12 +218,21 @@
    }
   },
   {
-   "n": 26,
+   "n": 25,
    "say": "Put each part in its place, hundreds first.",
    "ask": "What is 700 + 5?",
    "look_for": {
     "right": "705 · 462",
     "mistake": "Writes 75: forgets the 0 that holds the tens place."
+   }
+  },
+  {
+   "n": 26,
+   "say": "Look at the place of the 3 in 390.",
+   "ask": "What is the 3 in 390 worth?",
+   "look_for": {
+    "right": "300",
+    "mistake": "Circles 3: gives the digit, not its value."
    }
   }
  ]

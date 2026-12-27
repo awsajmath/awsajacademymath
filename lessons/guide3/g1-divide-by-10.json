@@ -174,6 +174,15 @@
   },
   {
    "n": 20,
+   "say": "Count the jumps of 10 on the number line to 80.",
+   "ask": "How many boxes is 80 dates?",
+   "look_for": {
+    "right": "80 ÷ 10 = 8 boxes",
+    "mistake": "Writes 70, taking away 10."
+   }
+  },
+  {
+   "n": 21,
    "say": "Put one in each box, then go around again.",
    "ask": "How many are in each box?",
    "look_for": {
@@ -182,21 +191,12 @@
    }
   },
   {
-   "n": 21,
+   "n": 22,
    "say": "Count in 10s to find the answer.",
    "ask": "How many 10s make 50?",
    "look_for": {
     "right": "5",
     "mistake": "Writes 40, taking away 10."
-   }
-  },
-  {
-   "n": 22,
-   "say": "Count the jumps of 10 on the number line to 80.",
-   "ask": "How many boxes is 80 dates?",
-   "look_for": {
-    "right": "80 ÷ 10 = 8 boxes",
-    "mistake": "Writes 70, taking away 10."
    }
   },
   {

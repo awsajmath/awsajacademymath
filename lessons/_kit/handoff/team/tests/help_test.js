@@ -10,6 +10,7 @@
 //   python3 -m http.server PORT   (repo root)   then   node lessons/_kit/handoff/team/tests/help_test.js PORT [only]
 //   SHOTS=folder saves a picture of each area; LIST=1 lists every part that is not on the screen (it shows in the middle).
 'use strict';
+require('./teacher_view.js');
 const PW = ['/opt/node22/lib/node_modules/playwright', '/opt/node-tools/node_modules/playwright', 'playwright'].find(p => { try { require.resolve(p); return true; } catch (e) { return false; } });
 const { chromium } = require(PW);
 const PORT = +(process.argv[2] || 8762), B = `http://127.0.0.1:${PORT}/`, ONLY = process.argv[3] || '', SHOTS = process.env.SHOTS || '', LIST = !!process.env.LIST;
@@ -19,6 +20,8 @@ const MT = { v: 1, name: 'Ms Noor', grades: ['G3'], groups: [
   { id: 't1', name: 'Tigers', path: 'grade', grade: 'G3', pace: 'Standard', since: '2026-12-01' },
   { id: 'f1', name: 'Falcons', path: 'iv', strand: 'counting-place-value', start: 'G1', follow: 'G3', since: '2026-12-01' }] };
 const LES = 'lessons/g3-fractions-on-a-number-line/index.html?layout=aplus&bar=simple';
+const CATCH = 'lessons/g4-factors/index.html?layout=aplus&bar=simple#slides&pw=multiplication-division-operations&catch=multiplication-division-operations';
+const shut = async p => { await p.waitForSelector('#partbar .g-cu'); await wait(p, 1500); await p.evaluate(() => window.AwsajSteps && window.AwsajSteps.close()); await wait(p, 300); };
 const wait = (p, n) => p.waitForTimeout(n);
 const route = r => p => p.addInitScript(r => { if (!sessionStorage.getItem('hr')) { sessionStorage.setItem('hr', 1); localStorage.setItem('awsaj_route', JSON.stringify(r)); } }, r);
 const nx = n => async p => { for (let i = 0; i < n; i++) { await p.click('#lyBot [data-sb=next]'); await wait(p, 350); } };
@@ -37,6 +40,8 @@ const A = [
   ['view', 'lessons/tests/view.html?paper=lessons/tests/g3-fractions/standard-pre.pdf&mode=paper&b=1&kb=1'], ['paper', 'lessons/paper/index.html?pdf=lessons/tests/g3-fractions/standard-pre.pdf'],
   ['paper', 'lessons/paper/index.html?pdf=lessons/tests/g3-fractions/standard-pre.pdf&layout=aplus&bar=simple'],
   ['testlists', 'lessons/tests/unit-tests.html'], ['key', 'lessons/tests/quiz-g2-standard/w03-key.html'], ['studentsheet', 'lessons/sheet/index.html'], ['wordcards', 'lessons/player/wordwall.html'], ['materials', 'lessons/materials/print.html?lesson=g3-fractions-on-a-number-line'],
+  // the Catch-up path has other parts than the full lesson and the Short path: its own Help (audit, 26 Dec)
+  ['catchlist', 'lessons/intervention/multiplication-division-operations/index.html', 0, p => p.click('.pw-views [data-view=catch]')], ['catchlesson', CATCH, 0, shut], ['catchend', CATCH, 0, async p => { await shut(p); await p.click('#flFin'); }],
   ['lesson', LES, 0, nx(2)],
   ['support', LES, 0, async p => { await nx(2)(p); await p.click('.ap-tab[data-id=support]'); }], ['tools', LES, 0, async p => { await nx(2)(p); await p.click('.ap-tab[data-id=tools]'); }],
   ['tool', LES, 0, async p => { await nx(3)(p); await p.locator('.g3mtb:visible').first().click(); await wait(p, 1500); }],

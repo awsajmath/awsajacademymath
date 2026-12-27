@@ -174,24 +174,6 @@
   },
   {
    "n": 20,
-   "say": "Hundredths means the bottom number is 100.",
-   "ask": "What is the bottom number for hundredths?",
-   "look_for": {
-    "right": "8/100 and 65/100",
-    "mistake": "Writes 8/10: uses tenths."
-   }
-  },
-  {
-   "n": 21,
-   "say": "Change tenths to hundredths and hundredths to tenths.",
-   "ask": "How many hundredths are in 3 tenths?",
-   "look_for": {
-    "right": "30 hundredths and 2 tenths",
-    "mistake": "Writes 3 hundredths: forgets 1 tenth is 10 hundredths."
-   }
-  },
-  {
-   "n": 22,
    "say": "Find every card equal to 9 tenths.",
    "ask": "Is it 9 squares or 9 columns?",
    "look_for": {
@@ -200,7 +182,16 @@
    }
   },
   {
-   "n": 23,
+   "n": 21,
+   "say": "Hundredths means the bottom number is 100.",
+   "ask": "What is the bottom number for hundredths?",
+   "look_for": {
+    "right": "8/100 and 65/100",
+    "mistake": "Writes 8/10: uses tenths."
+   }
+  },
+  {
+   "n": 22,
    "say": "5 full columns and 7 more squares make 57.",
    "ask": "How many tenths are 5 columns?",
    "look_for": {
@@ -209,7 +200,7 @@
    }
   },
   {
-   "n": 24,
+   "n": 23,
    "say": "Check each equation.",
    "ask": "Which is bigger, 1 square or 1 column?",
    "look_for": {
@@ -218,12 +209,21 @@
    }
   },
   {
-   "n": 25,
+   "n": 24,
    "say": "1 tenth is the same as 10 hundredths.",
    "ask": "If you use 5 tenths, how many hundredths are left?",
    "look_for": {
     "right": "68/100 = 6/10 + 8/100 · 68/100 = 5/10 + 18/100 · 68/100 = 4/10 + 28/100. Also 3 and 38, 2 and 48, or 1 and 58.",
     "mistake": "Uses 5 tenths and 8 hundredths. That is only 58 hundredths."
+   }
+  },
+  {
+   "n": 25,
+   "say": "Change tenths to hundredths and hundredths to tenths.",
+   "ask": "How many hundredths are in 3 tenths?",
+   "look_for": {
+    "right": "30 hundredths and 2 tenths",
+    "mistake": "Writes 3 hundredths: forgets 1 tenth is 10 hundredths."
    }
   }
  ]

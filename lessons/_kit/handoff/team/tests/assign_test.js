@@ -2,6 +2,7 @@
 // link, and the student page (write, type, undo, erase, reload, save as PDF; no Guide, no answers).
 //   python3 -m http.server PORT   (at the repo root)   then   node lessons/_kit/handoff/team/tests/assign_test.js PORT [--shots DIR]
 'use strict';
+require('./teacher_view.js');
 const { chromium } = require('playwright'), fs = require('fs');
 const PORT = process.argv[2] || '8741', BASE = `http://127.0.0.1:${PORT}/`, si = process.argv.indexOf('--shots'), DIR = si > 0 ? process.argv[si + 1] : '';
 const S = 'g5-multiply-fractions-by-integers';

@@ -18,6 +18,7 @@
 //     the answer row on every step; the place a step works on wider than the others; at the end the right blocks in every
 //     place of every row, no two overlapping, the answer row's digits the answer.
 'use strict';
+require('./teacher_view.js');
 require('./tools_ready.js');
 const PW = ['/opt/node22/lib/node_modules/playwright', '/opt/node-tools/node_modules/playwright', 'playwright'].find(p => { try { require.resolve(p); return true; } catch (e) { return false; } });
 const { chromium } = require(PW);

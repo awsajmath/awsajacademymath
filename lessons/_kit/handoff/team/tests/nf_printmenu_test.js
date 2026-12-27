@@ -1,5 +1,6 @@
 // Print over Number Fluency starts with its own sheets, and odd / even give nothing away (Tim 24 Dec)
 //   node lessons/_kit/handoff/team/tests/nf_printmenu_test.js PORT
+require('./teacher_view.js');
 const PW = ['/opt/node22/lib/node_modules/playwright', '/opt/node-tools/node_modules/playwright', 'playwright'].find(p => { try { require.resolve(p); return true; } catch (e) { return false; } });
 const { chromium } = require(PW), B = `http://localhost:${+(process.argv[2] || 8977)}`;
 let fails = 0, passes = 0; const ok = (c, m) => { if (c) passes++; else { fails++; console.log('  FAIL', m); } };

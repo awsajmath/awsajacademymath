@@ -177,7 +177,7 @@
    "say": "Mark your work with a colored pen.",
    "ask": "Which problems did you get right?",
    "look_for": {
-    "right": "1: B · 2: A · 3: B · 4: = · 5: < · 6: 1, 2, 3 or 4 cups are right.",
+    "right": "1: B · 2: A · 3: A · 4: = · 5: < · 6: 1, 2, 3 or 4 cups are right.",
     "mistake": "1: circles A: looks, but does not count the cups."
    }
   },

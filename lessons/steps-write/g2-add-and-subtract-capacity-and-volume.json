@@ -352,8 +352,8 @@
   "say": [
    "Add the liters.",
    "Add the milliliters.",
-   "3 L 500 mL + 2 L",
-   "400 mL = 5 L 900 mL"
+   "3 L 500 mL + 2 L 400 mL",
+   "= 5 L 900 mL"
   ],
   "answer": "3 L 500 mL + 2 L 400 mL = 5 L 900 mL · 4 L 200 mL + 1 L 700 mL = 5 L 900 mL. The liters add to 5. The milliliters add to 900.",
   "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["3 L ? mL + 2 L ? mL = 5 L 900 mL"]}]], "write": [{"k": "eq", "rows": ["3 L ? mL + 2 L ? mL = 5 L 900 mL"]}, {"k": "eq", "rows": ["3 L 500 mL + 2 L 400 mL = 5 L 900 mL"]}, {"k": "eq", "rows": ["3 L 500 mL + 2 L 400 mL = 5 L 900 mL"]}, {"k": "eq", "rows": ["3 L 500 mL + 2 L 400 mL = 5 L 900 mL", "4 L 200 mL + 1 L 700 mL = 5 L 900 mL"]}]}
@@ -418,8 +418,8 @@
   "why": "1 L is the same as 1,000 mL.",
   "say": [
    "1 L is 1,000 mL.",
-   "200 mL + 300",
-   "mL + 500 mL = 1 L"
+   "200 mL + 300 mL",
+   "+ 500 mL = 1 L"
   ],
   "answer": "200 mL + 300 mL + 500 mL = 1 L · 100 mL + 500 mL + 400 mL = 1 L. The 3 numbers add to 1,000.",
   "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["? mL + ? mL + ? mL = 1 L"]}]], "write": [{"k": "eq", "rows": ["? mL + ? mL + ? mL = 1 L"]}, {"k": "eq", "rows": ["200 mL + 300 mL + 500 mL = 1 L"]}, {"k": "eq", "rows": ["200 mL + 300 mL + 500 mL = 1 L"]}, {"k": "eq", "rows": ["200 mL + 300 mL + 500 mL = 1 L", "100 mL + 500 mL + 400 mL = 1 L"]}]}

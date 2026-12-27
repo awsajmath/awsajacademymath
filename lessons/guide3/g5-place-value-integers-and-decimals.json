@@ -174,6 +174,15 @@
   },
   {
    "n": 20,
+   "say": "Now try this one on your own.",
+   "ask": "How many hundredths is 4.5?",
+   "look_for": {
+    "right": "5",
+    "mistake": "Says more digits always means a greater number."
+   }
+  },
+  {
+   "n": 21,
    "say": "Thousandths are the third place after the point.",
    "ask": "Which number has 6 thousandths?",
    "look_for": {
@@ -182,21 +191,12 @@
    }
   },
   {
-   "n": 21,
+   "n": 22,
    "say": "Zeros at the end add nothing.",
    "ask": "Which are equal to 4.3?",
    "look_for": {
     "right": "a) and c).",
     "mistake": "Circles 4.03: thinks a 0 adds nothing, but here it moves the 3 to hundredths."
-   }
-  },
-  {
-   "n": 22,
-   "say": "Now try this one on your own.",
-   "ask": "How many hundredths is 4.5?",
-   "look_for": {
-    "right": "5",
-    "mistake": "Says more digits always means a greater number."
    }
   },
   {

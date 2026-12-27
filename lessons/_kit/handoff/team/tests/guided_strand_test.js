@@ -1,5 +1,6 @@
 // The guided strand assessment (lessons/tests/guided/, Tim 25 Dec): made-up students on all 8 strands, Forms A and B.
 // Usage: node guided_strand_test.js [port]   (a web server on the repository's root)
+require('./teacher_view.js');
 const { chromium } = require('playwright');
 const BASE = `http://127.0.0.1:${process.argv[2] || 8123}/`;
 const S = ['counting-place-value', 'addition-subtraction', 'multiplication-division-operations', 'fractions-decimals-percentages', 'measurement', 'geometry', 'statistics-data', 'operations-algebra'];

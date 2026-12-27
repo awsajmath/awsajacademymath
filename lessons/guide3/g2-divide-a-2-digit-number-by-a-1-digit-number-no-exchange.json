@@ -192,15 +192,6 @@
   },
   {
    "n": 22,
-   "say": "Think about which part of the number we share first.",
-   "ask": "Do we divide the tens or the ones first?",
-   "look_for": {
-    "right": "a) the tens",
-    "mistake": "Circles the ones: starts with the ones, like in column addition."
-   }
-  },
-  {
-   "n": 23,
    "say": "Work out each one and look for 11.",
    "ask": "Which answers are 11?",
    "look_for": {
@@ -209,7 +200,7 @@
    }
   },
   {
-   "n": 24,
+   "n": 23,
    "say": "Split 48 into 40 and 8, then share each part.",
    "ask": "How many pencils does each teacher get?",
    "look_for": {
@@ -218,12 +209,21 @@
    }
   },
   {
-   "n": 25,
+   "n": 24,
    "say": "42 has 4 tens and 2 ones.",
    "ask": "What do 2 groups of 21 make?",
    "look_for": {
     "right": "42 ÷ 2 = 21 · 63 ÷ 3 = 21 · 84 ÷ 4 = 21. 21 ÷ 1 = 21 works too.",
     "mistake": "Divides 21 again."
+   }
+  },
+  {
+   "n": 25,
+   "say": "Think about which part of the number we share first.",
+   "ask": "Do we divide the tens or the ones first?",
+   "look_for": {
+    "right": "a) the tens",
+    "mistake": "Circles the ones: starts with the ones, like in column addition."
    }
   }
  ]

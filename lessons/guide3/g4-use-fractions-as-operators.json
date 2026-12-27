@@ -192,15 +192,6 @@
   },
   {
    "n": 22,
-   "say": "Find 1 fifth of 25, then 4 fifths.",
-   "ask": "What is 4/5 of 25?",
-   "look_for": {
-    "right": "20",
-    "mistake": "Writes 5: finds only 1 part."
-   }
-  },
-  {
-   "n": 23,
    "say": "Work out each one before you circle.",
    "ask": "Which ones are true?",
    "look_for": {
@@ -209,7 +200,7 @@
    }
   },
   {
-   "n": 24,
+   "n": 23,
    "say": "Work out 3/10 × 5, then look at every choice.",
    "ask": "What is 3/10 of 5?",
    "look_for": {
@@ -218,12 +209,21 @@
    }
   },
   {
-   "n": 25,
+   "n": 24,
    "say": "The boxes sold must be fewer than 15.",
    "ask": "What is 1 half of 40?",
    "look_for": {
     "right": "1/4 of 40 = 10 sold 30 left · 1/5 of 40 = 8 sold 32 left · 1/8 of 40 = 5 sold 35 left. Also 1 tenth: 4 sold and 36 left.",
     "mistake": "Finds the boxes sold, but not the boxes left."
+   }
+  },
+  {
+   "n": 25,
+   "say": "Find 1 fifth of 25, then 4 fifths.",
+   "ask": "What is 4/5 of 25?",
+   "look_for": {
+    "right": "20",
+    "mistake": "Writes 5: finds only 1 part."
    }
   }
  ]

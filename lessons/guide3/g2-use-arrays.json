@@ -183,20 +183,20 @@
   },
   {
    "n": 21,
-   "say": "Read the rows, then read the columns.",
-   "ask": "What two facts match the array?",
-   "look_for": {
-    "right": "2 × 4 = 8 and 4 × 2 = 8",
-    "mistake": "Writes 2 × 4 = 6: adds the numbers."
-   }
-  },
-  {
-   "n": 22,
    "say": "Count each row to check for 3 rows of 7.",
    "ask": "What mistake has Hamad made?",
    "look_for": {
     "right": "The rows are not equal. 3 × 7 = 21",
     "mistake": "Circles Hamad missed some dots: does not see the last row has 6."
+   }
+  },
+  {
+   "n": 22,
+   "say": "Read the rows, then read the columns.",
+   "ask": "What two facts match the array?",
+   "look_for": {
+    "right": "2 × 4 = 8 and 4 × 2 = 8",
+    "mistake": "Writes 2 × 4 = 6: adds the numbers."
    }
   },
   {
@@ -219,20 +219,20 @@
   },
   {
    "n": 25,
-   "say": "Share 12 counters into 5 rows and check each row.",
-   "ask": "Can you make 5 equal rows with 12 counters?",
-   "look_for": {
-    "right": "No: the rows would not be equal",
-    "mistake": "Says yes: makes rows of 3, 3, 2, 2, 2."
-   }
-  },
-  {
-   "n": 26,
    "say": "Every hidden row has 4 dots too.",
    "ask": "How many rows are there in all?",
    "look_for": {
     "right": "4 × 4 = 16 · 5 × 4 = 20 · 8 × 4 = 32. Any number of rows more than 3 is right.",
     "mistake": "Hides rows that are not equal to 4."
+   }
+  },
+  {
+   "n": 26,
+   "say": "Share 12 counters into 5 rows and check each row.",
+   "ask": "Can you make 5 equal rows with 12 counters?",
+   "look_for": {
+    "right": "No: the rows would not be equal",
+    "mistake": "Says yes: makes rows of 3, 3, 2, 2, 2."
    }
   }
  ]

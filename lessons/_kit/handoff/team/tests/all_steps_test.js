@@ -2,6 +2,7 @@
 // bottom): the picture never lies over the words, every button is in sight, and only the words may scroll. Beside the slide (Slides,
 // PDF, Both) and in the large window. Also the Steps window of a problem that Focus zooms in on.
 //   NODE_PATH=$(npm root -g) node all_steps_test.js [port]
+require('./teacher_view.js');
 require('./tools_ready.js');
 const { chromium } = require('playwright');
 const PORT = process.argv[2] || 8000, SIZES = [[1238, 800], [1366, 768], [1024, 700], [1920, 1080]];

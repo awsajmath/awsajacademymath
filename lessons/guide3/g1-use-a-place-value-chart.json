@@ -201,24 +201,6 @@
   },
   {
    "n": 23,
-   "say": "1 digit in each column.",
-   "ask": "What goes in the Tens column?",
-   "look_for": {
-    "right": "6 in Tens, 0 in Ones.",
-    "mistake": "Writes 60 in the Tens column."
-   }
-  },
-  {
-   "n": 24,
-   "say": "Find the digit in Tens and in Ones.",
-   "ask": "How many tens are there?",
-   "look_for": {
-    "right": "5 tens and 8 ones. 58.",
-    "mistake": "Writes 85, mixing up tens and ones."
-   }
-  },
-  {
-   "n": 25,
    "say": "Draw a rod as a long box.",
    "ask": "How many rods show 36?",
    "look_for": {
@@ -227,7 +209,7 @@
    }
   },
   {
-   "n": 26,
+   "n": 24,
    "say": "1 digit in each column.",
    "ask": "What goes in the Tens column?",
    "look_for": {
@@ -236,7 +218,7 @@
    }
   },
   {
-   "n": 27,
+   "n": 25,
    "say": "Find the tens digit first.",
    "ask": "What is 8 tens and 1 one?",
    "look_for": {
@@ -245,7 +227,7 @@
    }
   },
   {
-   "n": 28,
+   "n": 26,
    "say": "Build it to check.",
    "ask": "What is 3 tens and 5 ones?",
    "look_for": {
@@ -254,7 +236,16 @@
    }
   },
   {
-   "n": 29,
+   "n": 27,
+   "say": "1 digit in each column.",
+   "ask": "What goes in the Tens column?",
+   "look_for": {
+    "right": "6 in Tens, 0 in Ones.",
+    "mistake": "Writes 60 in the Tens column."
+   }
+  },
+  {
+   "n": 28,
    "say": "1 digit goes in each column.",
    "ask": "What digit goes in the Tens column?",
    "look_for": {
@@ -263,12 +254,21 @@
    }
   },
   {
-   "n": 30,
+   "n": 29,
    "say": "Find the tens digit and the ones digit in 54.",
    "ask": "How many rods show 54?",
    "look_for": {
     "right": "5 rods in Tens. 4 cubes in Ones.",
     "mistake": "Draws 4 rods and 5 cubes."
+   }
+  },
+  {
+   "n": 30,
+   "say": "Find the digit in Tens and in Ones.",
+   "ask": "How many tens are there?",
+   "look_for": {
+    "right": "5 tens and 8 ones. 58.",
+    "mistake": "Writes 85, mixing up tens and ones."
    }
   },
   {

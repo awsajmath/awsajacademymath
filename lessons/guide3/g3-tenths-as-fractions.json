@@ -192,15 +192,6 @@
   },
   {
    "n": 22,
-   "say": "Count on in tenths from 8/10.",
-   "ask": "What comes after 9/10?",
-   "look_for": {
-    "right": "10 tenths",
-    "mistake": "Writes 1/10: starts again at 1."
-   }
-  },
-  {
-   "n": 23,
    "say": "Count the tenths from 0 to each arrow.",
    "ask": "How many jumps to the first arrow?",
    "look_for": {
@@ -209,7 +200,7 @@
    }
   },
   {
-   "n": 24,
+   "n": 23,
    "say": "Check each picture for 10 equal parts.",
    "ask": "Are the parts in B equal?",
    "look_for": {
@@ -218,12 +209,21 @@
    }
   },
   {
-   "n": 25,
+   "n": 24,
    "say": "5, 3 and 2 make 10 circles.",
    "ask": "How many circles are there in all?",
    "look_for": {
     "right": "Red 5/10 blue 3/10 green 2/10. The numerators add to 10. All 3 are different.",
     "mistake": "Writes the number of 1 color as the denominator."
+   }
+  },
+  {
+   "n": 25,
+   "say": "Count on in tenths from 8/10.",
+   "ask": "What comes after 9/10?",
+   "look_for": {
+    "right": "10 tenths",
+    "mistake": "Writes 1/10: starts again at 1."
    }
   }
  ]

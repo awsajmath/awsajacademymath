@@ -1,4 +1,6 @@
-/* pl1 pen checks (PLAYER.md 15): touch emulation at 1920x1080 and 3840x2160. node pl1_pen_test.js [port] */
+/* pl1 pen checks (PLAYER.md 15): touch emulation at 1920x1080 and 3840x2160. node pl1_pen_test.js [port]
+   The old layout's floating pen palette, so the address asks for it. The pens teachers have: pen_bar_test.js, pen_wand_touch_test.js. */
+require('./teacher_view.js');
 const { chromium } = require('playwright');
 const path = require('path');
 const PORT = process.argv[2] || 8770, OUT = path.join(__dirname, '..', 'qa', 'pl1') + '/';
@@ -8,7 +10,7 @@ let fails = 0; const ok = (c, m) => { if (!c) { fails++; console.log('FAIL', m);
   for (const [W, H] of [[1920, 1080], [3840, 2160]]) {
     const ctx = await b.newContext({ viewport: { width: W, height: H }, hasTouch: true, isMobile: false });
     const p = await ctx.newPage(); const errs = []; p.on('pageerror', e => errs.push(e.message));
-    await p.goto(`http://localhost:${PORT}/lessons/g4-multiples/index.html#slide=8`); await p.waitForTimeout(900);
+    await p.goto(`http://localhost:${PORT}/lessons/g4-multiples/index.html?layout=classic&bar=full#slide=8`); await p.waitForTimeout(900);
     await p.evaluate(() => { localStorage.clear(); });
     const cdp = await ctx.newCDPSession(p);
     const touch = async (type, pts) => cdp.send('Input.dispatchTouchEvent', { type, touchPoints: pts.map((q, i) => ({ x: q[0], y: q[1], id: q[2] == null ? i : q[2], radiusX: q[3] || 4, radiusY: q[3] || 4 })) });

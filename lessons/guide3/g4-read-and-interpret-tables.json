@@ -192,15 +192,6 @@
   },
   {
    "n": 22,
-   "say": "In a race, the smallest time wins.",
-   "ask": "Who won the 50 m run?",
-   "look_for": {
-    "right": "Rami (8 seconds)",
-    "mistake": "Circles Omar: picks the biggest number."
-   }
-  },
-  {
-   "n": 23,
    "say": "Check the boys and girls in every class.",
    "ask": "Which classes have more girls than boys?",
    "look_for": {
@@ -209,7 +200,7 @@
    }
   },
   {
-   "n": 24,
+   "n": 23,
    "say": "More than 3 means 4 or more.",
    "ask": "How many children saw more than 3 birds?",
    "look_for": {
@@ -218,12 +209,21 @@
    }
   },
   {
-   "n": 25,
+   "n": 24,
    "say": "Read the last row carefully.",
    "ask": "Why is Tamim wrong?",
    "look_for": {
     "right": "It could be more: we do not know the exact number.",
     "mistake": "Agrees with Tamim: reads the last row as exactly 5."
+   }
+  },
+  {
+   "n": 25,
+   "say": "In a race, the smallest time wins.",
+   "ask": "Who won the 50 m run?",
+   "look_for": {
+    "right": "Rami (8 seconds)",
+    "mistake": "Circles Omar: picks the biggest number."
    }
   },
   {

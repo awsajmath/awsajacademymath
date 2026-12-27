@@ -168,7 +168,7 @@
    "say": "Count the counters in each column.",
    "ask": "How many counters are in the hundreds?",
    "look_for": {
-    "right": "2 hundreds, 1 tens, 1 ones = 211 · 1 hundreds, 0 tens, 3 ones = 103 · 4 hundreds, 0 tens, 0 ones = 400. The hundreds need 1 or more. There are 10 numbers.",
+    "right": "2 hundreds, 1 ten, 1 one = 211 · 2 hundreds, 0 tens, 2 ones = 202 · 4 hundreds, 0 tens, 0 ones = 400. The hundreds need 1 or more. There are 10 numbers.",
     "mistake": "Forgets the 0 and writes 13, not 103."
    }
   },
@@ -177,7 +177,7 @@
    "say": "Let's check your candy answers.",
    "ask": "Which counters are missing to make 452?",
    "look_for": {
-    "right": "1: 243 · 2: 152 · 3: 2 hundreds, 0 tens, 1 one are missing. · 4: 2 hundreds, 1 tens, 1 ones = 211 · 1 hundreds, 0 tens, 3 ones = 103 · 4 hundreds, 0 tens, 0 ones = 400. The hundreds need 1 or more. There are 10 numbers.",
+    "right": "1: 243 · 2: 152 · 3: 2 hundreds, 0 tens, 1 one are missing. · 4: 2 hundreds, 1 ten, 1 one = 211 · 2 hundreds, 0 tens, 2 ones = 202 · 4 hundreds, 0 tens, 0 ones = 400. The hundreds need 1 or more. There are 10 numbers.",
     "mistake": "Writes 234 for problem 1: swaps the tens and ones."
    }
   },
@@ -210,15 +210,6 @@
   },
   {
    "n": 24,
-   "say": "In this problem we count the candies.",
-   "ask": "What do you do first?",
-   "look_for": {
-    "right": "327",
-    "mistake": "Counts each jar as 1 (writing 12)."
-   }
-  },
-  {
-   "n": 25,
    "say": "Look for an empty column.",
    "ask": "How many ones are there?",
    "look_for": {
@@ -227,7 +218,7 @@
    }
   },
   {
-   "n": 26,
+   "n": 25,
    "say": "Sort the mixed-up counters first.",
    "ask": "How many tens are there?",
    "look_for": {
@@ -236,7 +227,7 @@
    }
   },
   {
-   "n": 27,
+   "n": 26,
    "say": "Draw counters to show 606.",
    "ask": "What is each 6 worth?",
    "look_for": {
@@ -245,12 +236,21 @@
    }
   },
   {
-   "n": 28,
+   "n": 27,
    "say": "Mona says 64, Amir says 406 and Noor says 460.",
    "ask": "Who is right?",
    "look_for": {
     "right": "Amir: 4 hundreds, 0 tens, 6 ones = 406.",
     "mistake": "Picks Noor: puts the 6 ones in the tens place."
+   }
+  },
+  {
+   "n": 28,
+   "say": "In this problem we count the candies.",
+   "ask": "What do you do first?",
+   "look_for": {
+    "right": "327",
+    "mistake": "Counts each jar as 1 (writing 12)."
    }
   },
   {

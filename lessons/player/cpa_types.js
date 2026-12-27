@@ -35978,10 +35978,10 @@ const by = z.el || z.g; g += (z.t != null ? (by ? '' : k) + fdpG(z.t, x + 4, y +
   (function () { if (ghData || !/^(PK\d?|K|G[1-5])$/.test(String((window.LESSON || {}).grade || '').toUpperCase()) || typeof fetch !== 'function') return; const slug = (/\/lessons\/([^/]+)\//.exec(location.pathname) || [])[1], sc = document.currentScript; if (!slug || !sc) return;
     ghReady = fetch(sc.src.slice(0, sc.src.lastIndexOf('/') + 1) + '../steps-write/' + slug + '.json').then(r => r.ok ? r.json() : {}).catch(() => ({})).then(d => { ghData = d; }); })();
   var ghReady;
-  window.AwsajGaps = { pic: ghPic, near: ghNear, steps: ghSteps, fp: ghFp, kinds: GH, ready: () => ghReady || Promise.resolve(), card: el => { ghEl = el; }, data: el => ghData && el && ghData[el.awsajQ] || null, first: el => { const p = ghData && el && ghData[el.awsajQ] && ghData[el.awsajQ].pic; return !!(p && p.first); } };
+  window.AwsajGaps = { pic: ghPic, near: ghNear, steps: ghSteps, fp: ghFp, kinds: GH, ready: () => ghReady || Promise.resolve(), card: el => { ghEl = el; }, data: el => { const N = window.AwsajNewNums, w = el && N && N.write && N.write(el.awsajQ); return w || ghData && el && ghData[el.awsajQ] || null; }, first: el => { if (el && window.AwsajNewNums && AwsajNewNums.problem && AwsajNewNums.problem(el.awsajQ)) return false; const p = ghData && el && ghData[el.awsajQ] && ghData[el.awsajQ].pic; return !!(p && p.first); } };
   T.push({ id: 'gaps-g4-g5', match(t, ctx) {   // K to G3 too (22 Dec): any problem no type above claims, once its steps are in its steps-write file
     if (!ghData) return null; ghEl = ctx && ctx.el || null; const f = ghFp(t);
-    const q0 = ghEl && ghEl.awsajQ;   // which problem it is (probsteps.js): two cards can have the same words and other numbers in their pictures. An assessment question's entry is for that question only: no fp
+    const q0 = ghEl && ghEl.awsajQ; if (q0 && window.AwsajNewNums && AwsajNewNums.problem && AwsajNewNums.problem(q0)) return null;   // which problem it is (probsteps.js): two cards can have the same words and other numbers in their pictures. An assessment question's entry is for that question only: no fp
     for (const q in ghData) { if (q0 && ghData[q0] && q !== q0) continue; const p = ghData[q] && ghData[q].pic; if (p && (p.fp === f || (!p.fp && q === q0))) return { type: 'gaps-g4-g5', make: ghSteps(p.make), see: ghWrite(ghSteps(p.see), p.w, p.write) }; }
     return null;
   } });
@@ -35997,7 +35997,7 @@ const by = z.el || z.g; g += (z.t != null ? (by ? '' : k) + fdpG(z.t, x + 4, y +
   // the warm-up answer line, warmans.js).
   // They are not the card's picture, so the templates must not see them: take them out while the templates read the
   // problem and draw its pictures, then put them back (same nodes, so their clicks still work).
-  const RUNTIME_UI = '.pm, .ps-layer, .cpa-pill, .cpa-chips, .fbb, .ps-btn, .wansv';
+  const RUNTIME_UI = '.pm, .nnb, .ps-layer, .cpa-pill, .cpa-chips, .fbb, .ps-btn, .wansv';
   // an assessment question with help on (lessons/paper/paper.js): the types read the problem as its lesson shows it (LESSON.paper.asks:
   // the lesson's id, grade and title, and the problem in the lesson's own words), then the page's own values go back
   function forProblem(el, ctx) {

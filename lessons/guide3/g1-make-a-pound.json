@@ -174,15 +174,6 @@
   },
   {
    "n": 20,
-   "say": "Start with the greatest coin.",
-   "ask": "How much money is there in all?",
-   "look_for": {
-    "right": "100 dh",
-    "mistake": "Circles 110 dh, counting a coin twice."
-   }
-  },
-  {
-   "n": 21,
    "say": "Count on to the next ten first.",
    "ask": "What goes with 74 to make 80?",
    "look_for": {
@@ -191,12 +182,21 @@
    }
   },
   {
-   "n": 22,
+   "n": 21,
    "say": "Add the coins to check.",
    "ask": "What is 25 + 25 + 25?",
    "look_for": {
     "right": "False. 25 + 25 + 25 = 75 dh. QR 1 is 100 dh.",
     "mistake": "Says True: does not add the coins and compare with 100 dh."
+   }
+  },
+  {
+   "n": 22,
+   "say": "Start with the greatest coin.",
+   "ask": "How much money is there in all?",
+   "look_for": {
+    "right": "100 dh",
+    "mistake": "Circles 110 dh, counting a coin twice."
    }
   },
   {

@@ -59,15 +59,22 @@
       <p class="np-cw"><b>Correct when:</b> ${esc(e.correct_when)}</p>
       <div class="np-sb">${e.tool ? `<button class="np-open" type="button">${LU('toolbox')} Open ${esc(toolName(e.tool.k))}</button>` : ''}<button class="np-board" type="button">✋ On the board</button>${CARDS ? `<a class="np-cards" href="${esc(CARDS)}" target="_blank" rel="noopener">${LU('printer')} Answer cards</a>` : ''}</div>`;
     const ob = d.querySelector('.np-open'); if (ob) ob.onclick = () => openTool(e.tool);
-    d.querySelector('.np-board').onclick = () => openBoard(e.key);
+    d.querySelector('.np-board').onclick = () => openBoard(e.twins ? twin(e) : e.key);
     return d;
+  }
+  // Problems can share the same words and answer ("Point to the picture" · 9): the strip belongs to the one on this slide.
+  function twin(e) {
+    const t = e.twins || [], c = P().currentProblem && P().currentProblem();
+    if (c && t.includes(c.key)) return c.key;
+    const here = slideItems().find(i => t.includes(i.key));
+    return here ? here.key : e.key || t[0] || '';
   }
   function fillStrips(root) {
     document.querySelectorAll('.np-strip').forEach(s => { if (!s._np) s.remove(); });     // copies made by a guide re-render
     (root || document).querySelectorAll('.gnopencil').forEach(el => {
       if (el._strip && el._strip.isConnected) return;     // (a guide re-render may keep this node but drop its strip)
       const e = parse(el.dataset.np || ''); if (!e) return;
-      if (!e.key) { const k = Object.keys(NP).find(k => NP[k].prompt === e.prompt && NP[k].correct_when === e.correct_when); e.key = k || ''; }
+      if (!e.key) { e.twins = Object.keys(NP).filter(k => NP[k].prompt === e.prompt && NP[k].correct_when === e.correct_when); e.key = twin(e); }
       const s = strip(e); el._strip = s;
       // next to (not inside) the problem's Visual / concrete support card
       let a = el.parentElement, sup = null;
@@ -103,8 +110,14 @@
     if (!sl) return null;
     let host = sl;
     if (it.pick != null) host = sl.querySelectorAll('.wcell, .acell, .ccell, .ylist > li, .ecell')[it.pick] || sl;
-    const v = host.querySelector('.vis') || host.querySelector('svg, img');
+    // (the slide's own buttons hold icons too: those are never the problem's picture)
+    const v = host.querySelector('.vis') || [...host.querySelectorAll('svg, img')].find(x => !x.closest('button, .bar, .pm, .answer') && !x.classList.contains('lu'));
     return v ? v.cloneNode(true) : null;
+  }
+  // no picture: the board covers the slide, so it shows the problem's own words
+  function wordsOf(e) {
+    const t = String((itemOf(e.key) || {}).text || '').replace(/^[★\s]+/, '').trim(); if (!t || same(t, e.prompt)) return null;
+    const p = document.createElement('p'); p.className = 'np-qw'; p.textContent = t; return p;
   }
 
   /* ---------------------------------------------------------------- bar buttons */
@@ -191,6 +204,7 @@
     if (e.steps && e.steps.length) return stepped(e, body);
     const v = e.mode !== 'hold_up' || e.card === 'picture' ? visualOf(e.key) : null;
     if (v) { const pv = document.createElement('div'); pv.className = 'np-pic np-ref'; pv.appendChild(v); body.appendChild(pv); }
+    else if (e.mode !== 'hold_up') { const w = wordsOf(e); if (w) body.appendChild(w); }
     const row = document.createElement('div'); row.className = 'np-tiles';
     (e.choices || []).forEach(c => {
       const b = document.createElement('button'); b.type = 'button'; b.className = 'np-tile'; b.dataset.v = c; b.innerHTML = face(c, e);
@@ -250,7 +264,8 @@
     if (e.choices && e.at == null) return tiles(e, body);
     const v = visualOf(e.key);
     const wrap = document.createElement('div'); wrap.className = 'np-zwrap';
-    if (v) wrap.appendChild(v); else wrap.innerHTML = '<p class="np-nopic">Point to the answer on the page.</p>';
+    const w = v ? null : wordsOf(e);
+    if (v || w) wrap.appendChild(v || w); else wrap.innerHTML = '<p class="np-nopic">Point to the answer on the page.</p>';
     body.appendChild(wrap);
     if (e.at == null || !v) return adultCheck(body, 'points to the answer');
     requestAnimationFrame(() => requestAnimationFrame(() => zones(e, wrap, v)));
@@ -317,6 +332,7 @@
   function say(e, body) {
     const v = visualOf(e.key);
     if (v) { const pv = document.createElement('div'); pv.className = 'np-pic np-ref'; pv.appendChild(v); body.appendChild(pv); }
+    else { const w = wordsOf(e); if (w) body.appendChild(w); }
     const f = document.createElement('div'); f.className = 'np-frame';
     f.innerHTML = esc(e.frame || '').replace(/_{3,}/g, '<span class="np-gap"></span>');
     body.appendChild(f);

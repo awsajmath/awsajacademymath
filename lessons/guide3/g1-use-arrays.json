@@ -174,20 +174,20 @@
   },
   {
    "n": 20,
-   "say": "Count the rows, then count the eggs in a row.",
-   "ask": "How many eggs in all?",
-   "look_for": {
-    "right": "2 rows of 3. 6.",
-    "mistake": "Writes 5, adding 2 + 3."
-   }
-  },
-  {
-   "n": 21,
    "say": "Draw one row for each 2.",
    "ask": "How many 2s are there?",
    "look_for": {
     "right": "7 rows of 2. 7 × 2 = 14.",
     "mistake": "Draws 2 rows of 2, counting only 2 twos."
+   }
+  },
+  {
+   "n": 21,
+   "say": "Count the rows, then count the eggs in a row.",
+   "ask": "How many eggs in all?",
+   "look_for": {
+    "right": "2 rows of 3. 6.",
+    "mistake": "Writes 5, adding 2 + 3."
    }
   },
   {
@@ -210,6 +210,15 @@
   },
   {
    "n": 24,
+   "say": "Read the rows, then read the columns.",
+   "ask": "Can you see 5 × 4 and 4 × 5?",
+   "look_for": {
+    "right": "Yes. 4 rows of 5 and 5 columns of 4. Both 20.",
+    "mistake": "Says No, thinking 5 × 4 and 4 × 5 are different."
+   }
+  },
+  {
+   "n": 25,
    "say": "Work out each side, then circle True or False.",
    "ask": "What is 3 × 3?",
    "look_for": {
@@ -218,21 +227,12 @@
    }
   },
   {
-   "n": 25,
+   "n": 26,
    "say": "Draw 6 rows with 4 in each row.",
    "ask": "What is 6 × 4?",
    "look_for": {
     "right": "6 rows of 4. 24.",
     "mistake": "Draws 6 rows of 6, using the 6 twice."
-   }
-  },
-  {
-   "n": 26,
-   "say": "Read the rows, then read the columns.",
-   "ask": "Can you see 5 × 4 and 4 × 5?",
-   "look_for": {
-    "right": "Yes. 4 rows of 5 and 5 columns of 4. Both 20.",
-    "mistake": "Says No, thinking 5 × 4 and 4 × 5 are different."
    }
   },
   {

@@ -8,6 +8,7 @@
 // bar (Back to..., VIEW Slides | PDF | Both, TOOLS Number Fluency, Resources, Print, How this works, More; Magic answer in
 // More). Each check below says what it protects and checks it on that layout (W3 Fixes, 20 Dec); classic keeps the 7.
 //   node lessons/_kit/handoff/team/tests/simplify_bar_test.js PORT [slug ...]
+require('./teacher_view.js');
 const PW = ['/opt/node22/lib/node_modules/playwright', '/opt/node-tools/node_modules/playwright', 'playwright'].find(p => { try { require.resolve(p); return true; } catch (e) { return false; } });
 const { chromium } = require(PW);
 const argv = process.argv.slice(2);
@@ -246,9 +247,9 @@ async function lesson(b, slug, layout) {
     try { await lesson(b, slug, lay); } catch (e) { fails++; console.log('  FAIL', slug, lay, e.message.split('\n')[0]); }
     console.log(`${slug} ${lay}: ${passes} pass, ${fails} fail so far`);
   }
-  // the old bar stays for automated browsers unless asked (the older suites)
-  const p = await b.newPage(); await p.goto(`http://localhost:${PORT}/lessons/${SLUGS[0]}/index.html?layout=classic`); await p.waitForTimeout(1500);
-  ok(!(await p.$('#sbar')) && await p.$eval('#bar', e => getComputedStyle(e).visibility) === 'visible', 'webdriver without ?bar=simple keeps the old bar');
+  // the old bar is still there when the address asks for it
+  const p = await b.newPage(); await p.goto(`http://localhost:${PORT}/lessons/${SLUGS[0]}/index.html?layout=classic&bar=full`); await p.waitForTimeout(1500);
+  ok(!(await p.$('#sbar')) && await p.$eval('#bar', e => getComputedStyle(e).visibility) === 'visible', '?bar=full keeps the old bar');
   await b.close();
   console.log(`simplify_bar: ${passes} passed, ${fails} failed`);
   process.exit(fails ? 1 : 0);

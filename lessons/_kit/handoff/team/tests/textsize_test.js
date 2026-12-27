@@ -2,6 +2,7 @@
 // (70 to 150%); the Guide, Support and Contents tabs grow with it; the size is remembered site-wide (one key,
 // awsajPlayer:aplus:textSize2; Tim 14 Dec: the label 100% is the old 80%, real zoom = label x 0.8), so another lesson opens at the same size; at 150% nothing runs past the panel's edge.
 //   node textsize_test.js PORT [shotsDir]     (serve the repo root first: python3 -m http.server PORT)
+require('./teacher_view.js');
 const PW = ['/opt/node22/lib/node_modules/playwright', '/opt/node-tools/node_modules/playwright', 'playwright'].find(p => { try { require.resolve(p); return true; } catch (e) { return false; } });
 const { chromium } = require(PW);
 const PORT = +(process.argv[2] || 8977), BASE = `http://127.0.0.1:${PORT}/`, SHOTS = process.argv[3];

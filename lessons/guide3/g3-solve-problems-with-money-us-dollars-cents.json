@@ -174,24 +174,6 @@
   },
   {
    "n": 20,
-   "say": "In this problem Omar spends money.",
-   "ask": "How much is left?",
-   "look_for": {
-    "right": "QR 3 and 60 dh",
-    "mistake": "Writes QR 4 and 60 dh."
-   }
-  },
-  {
-   "n": 21,
-   "say": "4 pencils cost QR 1 and 25 dh each.",
-   "ask": "What is 4 × 25 dh?",
-   "look_for": {
-    "right": "QR 5 (QR 5 and 0 dh)",
-    "mistake": "Writes QR 4 and 100 dh: does not exchange."
-   }
-  },
-  {
-   "n": 22,
    "say": "In this problem we choose the calculation.",
    "ask": "Which calculation finds her change?",
    "look_for": {
@@ -200,12 +182,30 @@
    }
   },
   {
-   "n": 23,
+   "n": 21,
    "say": "Dana says the ball is QR 3 and 35 dh cheaper.",
    "ask": "Is Dana right?",
    "look_for": {
     "right": "Yes: QR 9 and 85 dh − QR 6 and 50 dh = QR 3 and 35 dh.",
     "mistake": "Says no: adds the prices instead of subtracting."
+   }
+  },
+  {
+   "n": 22,
+   "say": "In this problem Omar spends money.",
+   "ask": "How much is left?",
+   "look_for": {
+    "right": "QR 3 and 60 dh",
+    "mistake": "Writes QR 4 and 60 dh."
+   }
+  },
+  {
+   "n": 23,
+   "say": "4 pencils cost QR 1 and 25 dh each.",
+   "ask": "What is 4 × 25 dh?",
+   "look_for": {
+    "right": "QR 5 (QR 5 and 0 dh)",
+    "mistake": "Writes QR 4 and 100 dh: does not exchange."
    }
   },
   {

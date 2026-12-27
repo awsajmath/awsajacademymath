@@ -183,24 +183,6 @@
   },
   {
    "n": 21,
-   "say": "Try a total and use small and big coins.",
-   "ask": "What is 25 + 25?",
-   "look_for": {
-    "right": "e.g. Ali 10, 10, 10, 10, 10 dh = 50 dh; Sara 25, 25 dh = 50 dh.",
-    "mistake": "Says it cannot be the same: thinks more coins is always more money."
-   }
-  },
-  {
-   "n": 22,
-   "say": "Count every set.",
-   "ask": "How much is set A worth?",
-   "look_for": {
-    "right": "A",
-    "mistake": "Circles C: it has the most coins, but it is 45 dh."
-   }
-  },
-  {
-   "n": 23,
    "say": "Add each one and find the one that is not 40.",
    "ask": "What is 25 + 10 + 1?",
    "look_for": {
@@ -209,12 +191,30 @@
    }
   },
   {
-   "n": 24,
+   "n": 22,
    "say": "Check that each way adds to QR 15.",
    "ask": "What is QR 10 + QR 5?",
    "look_for": {
     "right": "e.g. QR 10 + QR 5; QR 5 + QR 5 + QR 5",
     "mistake": "Writes the same way twice."
+   }
+  },
+  {
+   "n": 23,
+   "say": "Try a total and use small and big coins.",
+   "ask": "What is 25 + 25?",
+   "look_for": {
+    "right": "e.g. Ali 10, 10, 10, 10, 10 dh = 50 dh; Sara 25, 25 dh = 50 dh.",
+    "mistake": "Says it cannot be the same: thinks more coins is always more money."
+   }
+  },
+  {
+   "n": 24,
+   "say": "Count every set.",
+   "ask": "How much is set A worth?",
+   "look_for": {
+    "right": "A",
+    "mistake": "Circles C: it has the most coins, but it is 45 dh."
    }
   }
  ]

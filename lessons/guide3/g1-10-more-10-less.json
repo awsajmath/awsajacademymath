@@ -192,6 +192,15 @@
   },
   {
    "n": 22,
+   "say": "Let's look at the tens and ones in 36.",
+   "ask": "What is 10 more than 36?",
+   "look_for": {
+    "right": "No. 40 is only 4 more. 10 more than 36 is 46.",
+    "mistake": "Agrees with Talal and jumps to the next ten, 40."
+   }
+  },
+  {
+   "n": 23,
    "say": "Think about what happens to the ones digit.",
    "ask": "What is 10 more than 52?",
    "look_for": {
@@ -200,7 +209,7 @@
    }
   },
   {
-   "n": 23,
+   "n": 24,
    "say": "Each price goes down by 10 dirhams.",
    "ask": "What is 10 less than 18?",
    "look_for": {
@@ -209,7 +218,7 @@
    }
   },
   {
-   "n": 24,
+   "n": 25,
    "say": "For the last two, think backward.",
    "ask": "10 more than what number is 28?",
    "look_for": {
@@ -218,21 +227,12 @@
    }
   },
   {
-   "n": 25,
+   "n": 26,
    "say": "Find the middle number first, then 10 less and 10 more.",
    "ask": "What is 10 less than 90?",
    "look_for": {
     "right": "38, 48, 58 · 70, 80, 90",
     "mistake": "Writes 89 for 10 less than 90."
-   }
-  },
-  {
-   "n": 26,
-   "say": "Let's look at the tens and ones in 36.",
-   "ask": "What is 10 more than 36?",
-   "look_for": {
-    "right": "No. 40 is only 4 more. 10 more than 36 is 46.",
-    "mistake": "Agrees with Talal and jumps to the next ten, 40."
    }
   },
   {

@@ -201,15 +201,6 @@
   },
   {
    "n": 23,
-   "say": "Multiples of 5 end in 5 or 0.",
-   "ask": "Which numbers are multiples of 5?",
-   "look_for": {
-    "right": "45 and 70",
-    "mistake": "Circles 52: sees the 5 in the tens, not the ones."
-   }
-  },
-  {
-   "n": 24,
    "say": "Look at the ones digits of 35 and 80.",
    "ask": "Is 35 a multiple of 10?",
    "look_for": {
@@ -218,7 +209,7 @@
    }
   },
   {
-   "n": 25,
+   "n": 24,
    "say": "Count the 10 dh coins first, then the 5 dh coins.",
    "ask": "How much money is there?",
    "look_for": {
@@ -227,7 +218,7 @@
    }
   },
   {
-   "n": 26,
+   "n": 25,
    "say": "Check what each coin is worth before you count.",
    "ask": "How much money is there?",
    "look_for": {
@@ -236,12 +227,21 @@
    }
   },
   {
-   "n": 27,
+   "n": 26,
    "say": "Pick one number ending in 5 and one ending in 0.",
    "ask": "What two numbers add to 65?",
    "look_for": {
     "right": "Any two of: 5 + 60, 15 + 50, 25 + 40, 35 + 30, 45 + 20, 55 + 10",
     "mistake": "Using two multiples of 10."
+   }
+  },
+  {
+   "n": 27,
+   "say": "Multiples of 5 end in 5 or 0.",
+   "ask": "Which numbers are multiples of 5?",
+   "look_for": {
+    "right": "45 and 70",
+    "mistake": "Circles 52: sees the 5 in the tens, not the ones."
    }
   }
  ]

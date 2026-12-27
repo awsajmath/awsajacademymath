@@ -210,20 +210,20 @@
   },
   {
    "n": 24,
-   "say": "Hamad says the rectangle moved 4 squares right.",
-   "ask": "Did every vertex move 4 squares?",
-   "look_for": {
-    "right": "False. The yellow shape is wider, not the same size. Every vertex must move 4 squares.",
-    "mistake": "Says true: checks only one vertex."
-   }
-  },
-  {
-   "n": 25,
    "say": "4 + 3 = 7 and 3 + 2 = 5.",
    "ask": "How can you go back from (7, 5)?",
    "look_for": {
     "right": "Start at (4, 3). Move 3 right and 2 up · Start at (6, 1). Move 1 right and 4 up · Start at (2, 4). Move 5 right and 1 up. Check: start + move makes (7, 5).",
     "mistake": "Adds to 7 and 5, not takes away."
+   }
+  },
+  {
+   "n": 25,
+   "say": "Hamad says the rectangle moved 4 squares right.",
+   "ask": "Did every vertex move 4 squares?",
+   "look_for": {
+    "right": "False. The yellow shape is wider, not the same size. Every vertex must move 4 squares.",
+    "mistake": "Says true: checks only one vertex."
    }
   }
  ]

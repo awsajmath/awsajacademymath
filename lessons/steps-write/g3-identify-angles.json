@@ -406,7 +406,7 @@
    "1 acute and 1 obtuse angle."
   ],
   "answer": "The shape has 2 right angles, 1 acute and 1 obtuse angle. The last angle must be obtuse.",
-  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, {"k": "own", "marks": [["path", "M183.64 68.55L401.82 68.55L510.91 286.73L183.64 286.73z", "b"], ["path", "M207.64 68.55v24h-24", "r"], ["path", "M207.64 286.73v-24h-24", "r"], ["t", 416.3636363636364, 264.9090909090909, "acute", "r", 24], ["t", 357.27272727272725, 93.0909090909091, "obtuse", "r", 24]]}]}
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own", "marks": [["path", "M183.64 286.73H510.91", "b"]]}, {"k": "own", "marks": [["path", "M207.64 68.55v24h-24", "r"], ["path", "M207.64 286.73v-24h-24", "r"], ["path", "M401.82 68.55H183.64V286.73H510.91", "b"]]}, {"k": "own", "marks": [["path", "M183.64 68.55L401.82 68.55L510.91 286.73L183.64 286.73z", "b"], ["path", "M207.64 68.55v24h-24", "r"], ["path", "M207.64 286.73v-24h-24", "r"]]}, {"k": "own", "marks": [["path", "M183.64 68.55L401.82 68.55L510.91 286.73L183.64 286.73z", "b"], ["path", "M207.64 68.55v24h-24", "r"], ["path", "M207.64 286.73v-24h-24", "r"], ["t", 416.3636363636364, 264.9090909090909, "acute", "r", 24], ["t", 357.27272727272725, 93.0909090909091, "obtuse", "r", 24]]}]}
  },
  "youdo-4": {
   "asks": {"n": 5, "2": "Which way must the second line go to make a right angle?"},

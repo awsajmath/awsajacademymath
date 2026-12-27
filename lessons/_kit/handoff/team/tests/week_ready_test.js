@@ -1,6 +1,7 @@
 /* "Get this week ready" (home/weekready.js, home/weekpack.js): the button on Home, the window, both sets, the saved lessons.
    node week_ready_test.js [PORT]   (a web server at the site root on that port, default 8123)
    PK4 to Grade 5 weeks change with the calendar, so the day is fixed: Sunday 17 January 2027, week 17. */
+require('./teacher_view.js');
 const { chromium } = require('playwright');
 const B = 'http://127.0.0.1:' + (process.argv[2] || 8123) + '/';
 let bad = 0; const ok = (n, v, x) => { if (!v) bad++; console.log((v ? 'ok   ' : 'FAIL ') + n + (v || x === undefined ? '' : '  got: ' + JSON.stringify(x))); };

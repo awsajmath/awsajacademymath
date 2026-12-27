@@ -183,24 +183,6 @@
   },
   {
    "n": 21,
-   "say": "Look at the flat faces on each shape.",
-   "ask": "Which shape has only square faces?",
-   "look_for": {
-    "right": "C, the cube",
-    "mistake": "Picks the rectangular prism, which has 6 faces but not all squares."
-   }
-  },
-  {
-   "n": 22,
-   "say": "A face must be flat.",
-   "ask": "Is the side flat or curved?",
-   "look_for": {
-    "right": "1 flat face (circle) and 1 curved surface",
-    "mistake": "Counts the curved surface as a face and says 2."
-   }
-  },
-  {
-   "n": 23,
    "say": "Check the faces at the back of every shape.",
    "ask": "How many faces does shape A have?",
    "look_for": {
@@ -209,7 +191,16 @@
    }
   },
   {
-   "n": 24,
+   "n": 22,
+   "say": "Find a shape with 6 faces first.",
+   "ask": "If 1 shape has 6 faces, how many more?",
+   "look_for": {
+    "right": "Cube + square-based pyramid = 11 faces · rectangular prism + triangular prism = 11 faces. One shape has 6 faces. The other has 5 faces.",
+    "mistake": "Uses 2 cubes. That is 12 stickers."
+   }
+  },
+  {
+   "n": 23,
    "say": "Count the face on the bottom too.",
    "ask": "How many faces does the pyramid have?",
    "look_for": {
@@ -218,21 +209,30 @@
    }
   },
   {
+   "n": 24,
+   "say": "Look at the flat faces on each shape.",
+   "ask": "Which shape has only square faces?",
+   "look_for": {
+    "right": "C, the cube",
+    "mistake": "Picks the rectangular prism, which has 6 faces but not all squares."
+   }
+  },
+  {
    "n": 25,
+   "say": "A face must be flat.",
+   "ask": "Is the side flat or curved?",
+   "look_for": {
+    "right": "1 flat face (circle) and 1 curved surface",
+    "mistake": "Counts the curved surface as a face and says 2."
+   }
+  },
+  {
+   "n": 26,
    "say": "The curved part is not a face.",
    "ask": "Which shape has no flat faces?",
    "look_for": {
     "right": "1 circle face: C (cone) · 2 circle faces: A (cylinder) · no faces: B (sphere)",
     "mistake": "Matches the cylinder to 1 circle face."
-   }
-  },
-  {
-   "n": 26,
-   "say": "Find a shape with 6 faces first.",
-   "ask": "If 1 shape has 6 faces, how many more?",
-   "look_for": {
-    "right": "Cube + square-based pyramid = 11 faces · rectangular prism + triangular prism = 11 faces. One shape has 6 faces. The other has 5 faces.",
-    "mistake": "Uses 2 cubes. That is 12 stickers."
    }
   }
  ]

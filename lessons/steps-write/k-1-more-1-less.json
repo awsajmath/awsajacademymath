@@ -338,7 +338,7 @@
    "36 is 1 more than 35."
   ],
   "answer": "36 is 1 more than 35. 35 and 36, or 38 and 39.",
-  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, {"k": "own", "marks": [["ring", 205.0, 1, 70, 86, "r"], ["ring", 285.0, 1, 70, 86, "r"]]}]}
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own", "marks": [["ring", 205.0, 1, 70, 86, "r"]]}, {"k": "own", "marks": [["ring", 205.0, 1, 70, 86, "r"]]}, {"k": "own", "marks": [["ring", 205.0, 1, 70, 86, "r"], ["ring", 285.0, 1, 70, 86, "r"]]}, {"k": "own", "marks": [["ring", 205.0, 1, 70, 86, "r"], ["ring", 285.0, 1, 70, 86, "r"]]}]}
  },
  "youdo-7": {
   "goal": "We find: 1 more than 36 and 1 less than 41.",
@@ -475,8 +475,9 @@
   "say": [
    "Put 2 cards together",
    "to make your number.",
-   "1 less: 33 · My number:",
-   "34 · 1 more: 35"
+   "1 less: 33",
+   "My number: 34",
+   "1 more: 35"
   ],
   "answer": "1 less: 33 · My number: 34 · 1 more: 35. There are 6 numbers: 23, 24, 32, 34, 42, 43.",
   "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["1 less: ? · My number: 34 · 1 more: ?"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["1 less: ? · My number: 34 · 1 more: ?"]}], [{"k": "own"}, {"k": "eq", "rows": ["1 less: 33 · My number: 34 · 1 more: ?"]}], {"k": "own"}, [{"k": "own"}, {"k": "eq", "rows": ["1 less: 33 · My number: 34 · 1 more: 35"]}]]}

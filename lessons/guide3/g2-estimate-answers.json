@@ -183,20 +183,20 @@
   },
   {
    "n": 21,
-   "say": "Estimate first, then work it out exactly.",
-   "ask": "What is the exact answer to 492 + 39?",
-   "look_for": {
-    "right": "500 + 40 = 540 (490 + 40 = 530 is also fine) · Exact: 531, close to the estimate",
-    "mistake": "Writes 521: forgets to exchange 11 ones for a ten."
-   }
-  },
-  {
-   "n": 22,
    "say": "Estimate the toy and the book, then check exactly.",
    "ask": "Does Sara have enough for both?",
    "look_for": {
     "right": "140 + 80 = 220 · Exact: 213 riyals · No, 213 is more than 200",
     "mistake": "Using 100 + 100 = 200 and saying yes."
+   }
+  },
+  {
+   "n": 22,
+   "say": "Estimate first, then work it out exactly.",
+   "ask": "What is the exact answer to 492 + 39?",
+   "look_for": {
+    "right": "500 + 40 = 540 (490 + 40 = 530 is also fine) · Exact: 531, close to the estimate",
+    "mistake": "Writes 521: forgets to exchange 11 ones for a ten."
    }
   },
   {

@@ -232,8 +232,8 @@
   "why": "All the parts together make 1 L.",
   "say": [
    "1 L is 1,000 mL.",
-   "200 mL + 400",
-   "mL + 400 mL = 1 L"
+   "200 mL + 400 mL",
+   "+ 400 mL = 1 L"
   ],
   "answer": "200 mL + 400 mL + 400 mL = 1 L · 350 mL + 250 mL + 400 mL = 1 L. The 2 amounts she pours out add to 600 mL.",
   "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["? mL + ? mL + 400 mL = 1 L"]}]], "write": [{"k": "eq", "rows": ["? mL + ? mL + 400 mL = 1 L"]}, {"k": "eq", "rows": ["? mL + 400 mL + 400 mL = 1 L"]}, {"k": "eq", "rows": ["200 mL + 400 mL + 400 mL = 1 L"]}, {"k": "eq", "rows": ["200 mL + 400 mL + 400 mL = 1 L", "350 mL + 250 mL + 400 mL = 1 L"]}]}

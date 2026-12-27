@@ -192,15 +192,6 @@
   },
   {
    "n": 22,
-   "say": "Compare the shaded amounts.",
-   "ask": "Is 1 third equivalent to 2 sixths?",
-   "look_for": {
-    "right": "Yes. The same amount is shaded.",
-    "mistake": "Saying no because the numbers are different."
-   }
-  },
-  {
-   "n": 23,
    "say": "Look straight down the fraction wall.",
    "ask": "Is 1 fourth equivalent to 2 tenths?",
    "look_for": {
@@ -209,7 +200,7 @@
    }
   },
   {
-   "n": 24,
+   "n": 23,
    "say": "Look straight down the fraction wall.",
    "ask": "What fraction is the same amount?",
    "look_for": {
@@ -218,12 +209,21 @@
    }
   },
   {
-   "n": 25,
+   "n": 24,
    "say": "Half of 8 parts is 4 parts.",
    "ask": "What is half of the denominator?",
    "look_for": {
     "right": "2/4 · 3/6 · 4/8. Also 6 twelfths.",
     "mistake": "Uses 3 and 4. 3 fourths is more than 1 half."
+   }
+  },
+  {
+   "n": 25,
+   "say": "Compare the shaded amounts.",
+   "ask": "Is 1 third equivalent to 2 sixths?",
+   "look_for": {
+    "right": "Yes. The same amount is shaded.",
+    "mistake": "Saying no because the numbers are different."
    }
   }
  ]

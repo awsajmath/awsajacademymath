@@ -147,6 +147,7 @@
       return ty ? { lines: [], fold: [], hold: ty.see.map(x => ({ stage: 'see', text: x.text, pic: x.pic, write: x.write, always: x.always })), mode: 'pill', type: ty.type } : null; }
     // a problem type's own Make it and See it steps and pictures (cpa_types.js), else the card's lines
     const ty = window.AwsajCPATypes ? window.AwsajCPATypes.forProblem(el, { mode: c.mode, grade: c.grade, card: { tp: c.tp, make: c.make, see: c.see } }) : null;
+    if (!ty && window.AwsajNewNums && AwsajNewNums.write && (AwsajNewNums.write(el.awsajQ) || {}).keep) { const hold = [{ stage: 'see', text: '', pic: () => '' }]; keepList(el, [], hold, null); return { lines: [], fold: [], hold, mode: 'pill', type: null }; }      // new numbers in the slide: the kit's picture for each step
     const make = (ty ? ty.make : c.make.map(text => ({ text }))).map(x => ({ stage: 'make', text: x.text, pic: x.pic, fall: x.fall })),
       see = (ty ? ty.see : c.see.map(text => ({ text }))).map(x => ({ stage: 'see', text: x.text, pic: x.pic, fall: x.fall, write: x.write, always: x.always }));
     // a problem with a picture for each written step only (an exit ticket of a lesson, asked on an assessment): the written steps with those pictures

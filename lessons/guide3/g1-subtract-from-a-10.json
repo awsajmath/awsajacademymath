@@ -174,20 +174,20 @@
   },
   {
    "n": 20,
-   "say": "Check each answer with a bond to 10.",
-   "ask": "What is 10 − 9?",
-   "look_for": {
-    "right": "30 − 9 = 39 is wrong: the answer must be smaller than 30. 30 − 9 = 21.",
-    "mistake": "Says 40 − 9 = 31 is wrong: does not see 39 is bigger than 30."
-   }
-  },
-  {
-   "n": 21,
    "say": "5 boxes of 10 is 50 pens.",
    "ask": "How many pens does Omar have at first?",
    "look_for": {
     "right": "50 − 3 = 47 pens · 50 − 1 = 49 pens. Omar can give away 1, 2, 3 or 4 pens.",
     "mistake": "Gives away 5. Then 45 are left, not more than 45."
+   }
+  },
+  {
+   "n": 21,
+   "say": "Check each answer with a bond to 10.",
+   "ask": "What is 10 − 9?",
+   "look_for": {
+    "right": "30 − 9 = 39 is wrong: the answer must be smaller than 30. 30 − 9 = 21.",
+    "mistake": "Says 40 − 9 = 31 is wrong: does not see 39 is bigger than 30."
    }
   }
  ]

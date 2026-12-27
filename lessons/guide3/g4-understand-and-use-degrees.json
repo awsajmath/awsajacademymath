@@ -210,20 +210,20 @@
   },
   {
    "n": 24,
-   "say": "Turn clockwise: north, east, south, west.",
-   "ask": "How many degrees does Sara turn?",
-   "look_for": {
-    "right": "270°",
-    "mistake": "Writes 90: turns counterclockwise."
-   }
-  },
-  {
-   "n": 25,
    "say": "Compare 360° and 300°.",
    "ask": "Is Amna right?",
    "look_for": {
     "right": "False. 360° is a full turn; 300° stops 60° short.",
     "mistake": "Circles True: thinks they are the same."
+   }
+  },
+  {
+   "n": 25,
+   "say": "Turn clockwise: north, east, south, west.",
+   "ask": "How many degrees does Sara turn?",
+   "look_for": {
+    "right": "270°",
+    "mistake": "Writes 90: turns counterclockwise."
    }
   },
   {

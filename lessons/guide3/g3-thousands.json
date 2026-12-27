@@ -201,15 +201,6 @@
   },
   {
    "n": 23,
-   "say": "Let's check each picture for 3,000.",
-   "ask": "How much is 3 hundreds?",
-   "look_for": {
-    "right": "B and C (A is only 300)",
-    "mistake": "Circles A: sees 3 counters and thinks 3,000."
-   }
-  },
-  {
-   "n": 24,
    "say": "I count the 100-counters.",
    "ask": "How many hundreds make 1 thousand?",
    "look_for": {
@@ -218,16 +209,7 @@
    }
   },
   {
-   "n": 25,
-   "say": "Let's group the hundreds into tens.",
-   "ask": "How many groups of 10 hundreds?",
-   "look_for": {
-    "right": "60 hundreds = 6 thousands",
-    "mistake": "Writes 60 thousands: does not group the hundreds."
-   }
-  },
-  {
-   "n": 26,
+   "n": 24,
    "say": "Dhiyab has 9 stickers of 1,000 points.",
    "ask": "How many stickers does Amir have?",
    "look_for": {
@@ -236,11 +218,29 @@
    }
   },
   {
+   "n": 25,
+   "say": "Let's check each picture for 3,000.",
+   "ask": "How much is 3 hundreds?",
+   "look_for": {
+    "right": "B and C (A is only 300)",
+    "mistake": "Circles A: sees 3 counters and thinks 3,000."
+   }
+  },
+  {
+   "n": 26,
+   "say": "Let's group the hundreds into tens.",
+   "ask": "How many groups of 10 hundreds?",
+   "look_for": {
+    "right": "60 hundreds = 6 thousands",
+    "mistake": "Writes 60 thousands: does not group the hundreds."
+   }
+  },
+  {
    "n": 27,
    "say": "10 hundreds make 1 thousand.",
    "ask": "How many hundreds make 1 thousand?",
    "look_for": {
-    "right": "3 thousands and 10 hundreds = 4,000 · 2 thousands and 20 hundreds = 4,000 · 1 thousands and 30 hundreds = 4,000. These are the only 3 ways.",
+    "right": "3 thousands and 10 hundreds = 4,000 · 2 thousands and 20 hundreds = 4,000 · 1 thousand and 30 hundreds = 4,000. These are the only 3 ways.",
     "mistake": "Writes 3 thousands and 1 hundred."
    }
   }

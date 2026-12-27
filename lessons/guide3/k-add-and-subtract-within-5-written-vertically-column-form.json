@@ -129,11 +129,11 @@
   },
   {
    "n": 15,
-   "say": "Let's take away 2 balloons from 4 balloons.",
-   "ask": "What is 4 − 2?",
+   "say": "Let's add 1 apple and 1 apple.",
+   "ask": "What is 1 + 1?",
    "look_for": {
     "right": "2",
-    "mistake": "Writes 6 (adds)."
+    "mistake": "Writes 11, not 2."
    }
   },
   {
@@ -147,11 +147,11 @@
   },
   {
    "n": 17,
-   "say": "Let's take away 3 marbles from 5 marbles.",
-   "ask": "What is 5 − 3?",
+   "say": "Let's take away 2 balloons from 4 balloons.",
+   "ask": "What is 4 − 2?",
    "look_for": {
     "right": "2",
-    "mistake": "Writes 8 (adds)."
+    "mistake": "Writes 6 (adds)."
    }
   },
   {

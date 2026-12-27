@@ -327,7 +327,7 @@
    "Dogs: boys 2, girls 5."
   ],
   "answer": "Cats: boys 5, girls 4. Dogs: boys 2, girls 5 · Cats: boys 3, girls 6. Dogs: boys 4, girls 3. Check: every row and every column makes its total.",
-  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["Cats: boys 5, girls ?. Dogs: boys ?, girls 5."]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["Cats: boys 5, girls ?. Dogs: boys ?, girls 5."]}], [{"k": "own"}, {"k": "eq", "rows": ["Cats: boys 5, girls 4. Dogs: boys ?, girls 5."]}], {"k": "own"}, {"k": "own"}, [{"k": "own", "marks": [["t", 265.0, 90.0, 5, "r", 32], ["t", 395.0, 90.0, 4, "r", 32], ["t", 265.0, 148.0, 2, "r", 32], ["t", 395.0, 148.0, 5, "r", 32]]}, {"k": "eq", "rows": ["Cats: boys 5, girls 4. Dogs: boys 2, girls 5.", "Cats: boys 3, girls 6. Dogs: boys 4, girls 3."]}]]}
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["Cats: boys 5, girls ?. Dogs: boys ?, girls 5."]}]]], "write": [[{"k": "own", "marks": [["t", 265.0, 90.0, 5, "r", 32]]}, {"k": "eq", "rows": ["Cats: boys 5, girls ?. Dogs: boys ?, girls ?."]}], [{"k": "own", "marks": [["t", 265.0, 90.0, 5, "r", 32], ["t", 395.0, 90.0, 4, "r", 32]]}, {"k": "eq", "rows": ["Cats: boys 5, girls 4. Dogs: boys ?, girls ?."]}], [{"k": "own", "marks": [["t", 265.0, 90.0, 5, "r", 32], ["t", 395.0, 90.0, 4, "r", 32], ["t", 265.0, 148.0, 2, "r", 32]]}, {"k": "eq", "rows": ["Cats: boys 5, girls 4. Dogs: boys 2, girls ?."]}], [{"k": "own", "marks": [["t", 265.0, 90.0, 5, "r", 32], ["t", 395.0, 90.0, 4, "r", 32], ["t", 265.0, 148.0, 2, "r", 32], ["t", 395.0, 148.0, 5, "r", 32]]}, {"k": "eq", "rows": ["Cats: boys 5, girls 4. Dogs: boys 2, girls ?."]}], [{"k": "own", "marks": [["t", 265.0, 90.0, 5, "r", 32], ["t", 395.0, 90.0, 4, "r", 32], ["t", 265.0, 148.0, 2, "r", 32], ["t", 395.0, 148.0, 5, "r", 32]]}, {"k": "eq", "rows": ["Cats: boys 5, girls 4. Dogs: boys 2, girls 5.", "Cats: boys 3, girls 6. Dogs: boys 4, girls 3."]}]]}
  },
  "warm-3": {
   "goal": "We find: 65 − 30 = ?",
@@ -480,10 +480,10 @@
   "why": "A row total is all the children in that row.",
   "say": [
    "Pick the 2 totals first.",
-   "Apple: 5 + 4 = 9 Banana:",
-   "2 + 4 = 6"
+   "Apple: 5 + 4 = 9",
+   "Banana: 2 + 4 = 6"
   ],
   "answer": "Apple: 5 + 4 = 9 Banana: 2 + 4 = 6 · Apple: 7 + 3 = 10 Banana: 6 + 1 = 7. Check: Apple total − Banana total = 3.",
-  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["Apple: ? + ? = ? Banana: ? + ? = 6"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["Apple: ? + ? = ? Banana: ? + ? = 6"]}], [{"k": "own"}, {"k": "eq", "rows": ["Apple: ? + ? = 9 Banana: ? + ? = 6"]}], {"k": "own"}, [{"k": "own", "marks": [["t", 255.0, 99.0, 5, "r", 32], ["t", 395.0, 99.0, 4, "r", 32], ["t", 535.0, 99.0, 9, "r", 32], ["t", 255.0, 163.0, 2, "r", 32], ["t", 395.0, 163.0, 4, "r", 32], ["t", 535.0, 163.0, 6, "r", 32]]}, {"k": "eq", "rows": ["Apple: 5 + 4 = 9 Banana: 2 + 4 = 6", "Apple: 7 + 3 = 10 Banana: 6 + 1 = 7"]}]]}
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["Apple: ? + ? = ? Banana: ? + ? = 6"]}]]], "write": [[{"k": "own", "marks": [["t", 535.0, 163.0, 6, "r", 32]]}, {"k": "eq", "rows": ["Apple: ? + ? = ? Banana: ? + ? = 6"]}], [{"k": "own", "marks": [["t", 535.0, 99.0, 9, "r", 32], ["t", 535.0, 163.0, 6, "r", 32]]}, {"k": "eq", "rows": ["Apple: ? + ? = 9 Banana: ? + ? = 6"]}], [{"k": "own", "marks": [["t", 255.0, 99.0, 5, "r", 32], ["t", 395.0, 99.0, 4, "r", 32], ["t", 535.0, 99.0, 9, "r", 32], ["t", 255.0, 163.0, 2, "r", 32], ["t", 395.0, 163.0, 4, "r", 32], ["t", 535.0, 163.0, 6, "r", 32]]}, {"k": "eq", "rows": ["Apple: ? + ? = 9 Banana: ? + ? = 6"]}], [{"k": "own", "marks": [["t", 255.0, 99.0, 5, "r", 32], ["t", 395.0, 99.0, 4, "r", 32], ["t", 535.0, 99.0, 9, "r", 32], ["t", 255.0, 163.0, 2, "r", 32], ["t", 395.0, 163.0, 4, "r", 32], ["t", 535.0, 163.0, 6, "r", 32]]}, {"k": "eq", "rows": ["Apple: 5 + 4 = 9 Banana: 2 + 4 = 6", "Apple: 7 + 3 = 10 Banana: 6 + 1 = 7"]}]]}
  }
 }
