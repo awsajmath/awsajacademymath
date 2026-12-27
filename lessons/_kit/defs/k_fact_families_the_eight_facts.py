@@ -319,7 +319,7 @@ add_support(L, {
           "“The whole is 5. part + part = whole: 5 = 1 + 4.”", [PW(5, 4, 1), CT(5)]),
         S(["Put 4 red and 3 yellow counters in a row.", "Cover the red with your hand: 3 are left.", "Cover the yellow: 4 are left."],
           ["Draw 7 dots: 4 and 3.", "Cross out 4: 3 left. Cross out 3: 4 left."], "“7 take away 4 is 3. 7 take away 3 is 4.”", [PW(7, 4, 3), CT(7)]),
-        S(["Make 4 fact cards for Joud's facts.", "Turn each card the other way around: whole first.", "Now there are 8 cards."],
+        S(["Make 4 fact cards for Joud's facts.", "Make 1 more card for each one: whole first.", "Now there are 8 cards."],
           ["Draw the model: 9, 1 and 8.", "Write each fact the other way: 9 = 1 + 8.", "Count all the facts: 8."], "“A fact family has 8 facts. Joud has 4, so there are 4 more.”",
           [FF(9, 1, 8), PW(9, 1, 8)]),
     ],
