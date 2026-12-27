@@ -115,6 +115,8 @@
     const key = s.key || (km ? +km[1] : null);
     let unit = s.unit || (km && km[2] && !/^(?:and|so|each)$/i.test(km[2]) ? km[2].toLowerCase() : '');
     if (/^qr$/i.test(unit)) unit = 'riyals';
+    // the slide's graph has plain circles: so has the tool
+    let plain = false; try { plain = !!(window.AwsajSlide && window.AwsajSlide.circles && window.AwsajSlide.circles()); } catch (e) { plain = false; } if (plain) return { t, key, kText: km ? +km[1] : null, unit, icon: 'dot', rows: s.cats.map((name, i) => ({ name, v: s.vals[i], q: s.q[i], icon: 'dot' })), title: s.title || '' };
     const base = s.icon || iconFromWord(unit) || iconFromWord(s.title) || 'dot';
     // fruit rows of a "children chose" graph: each row its own fruit (the key shows the asked row's)
     const fruit = name => { const f = iconFromWord(name); return f === 'pear' || f === 'apple' ? f : null; };

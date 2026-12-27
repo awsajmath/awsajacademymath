@@ -34,7 +34,9 @@
   // the picture for a card word (the lesson slides' own pictures, tk/ordercards_pics.js), or null (a word card)
   function picOf(w) {
     if (!PICS) return null; const k = lc(w), a = PICS.alias[k] || k;
-    return PICS.pics[a] || null;
+    if (PICS.pics[a]) return PICS.pics[a];
+    // a thing the slide shows (the house with the red roof): its own drawing
+    const S = window.AwsajSlide; if (!S || !S.has(k) || !S.found().some(q => q.k.replace(/~\d+$/, '') === k)) return null; const g = S.art(k); return g ? [100, 100, g] : null;
   }
   function picSVG(w, x, y, bw, bh) {
     const p = picOf(w); if (!p) return '';

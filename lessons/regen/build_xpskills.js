@@ -4,7 +4,8 @@
 // on the lesson's skill the sheet has (Core, Support); how many problems the sheet had before that were off the skill;
 // and whether the sheet is shown (6 or more on-skill problems at both levels). The sheet only: regen_matches.json is not
 // changed. A lesson whose matched types cannot make its skill may get a sheet-only type (EXTRA below).
-//   node lessons/regen/build_xpskills.js [--rows ROWS.json] [--out FILE.json] [--list LIST.tsv]
+//   node lessons/regen/build_xpskills.js [--rows ROWS.json] [--out FILE.json] [--list LIST.tsv] [--only ID,ID]
+//   (--only: build these lessons again and keep every other record as it is)
 //   (ROWS.json: the output of python3 lessons/regen/xpskills_rows.py; without it the script runs that)
 'use strict';
 const fs = require('fs'), path = require('path'), cp = require('child_process');
@@ -16,10 +17,14 @@ require(path.join(D, 'ladder.js'));
 const S = require(path.join(D, 'skillfit.js'));
 const XP = require(path.join(ROOT, 'player', 'xpsheet.js'));
 const args = process.argv.slice(2), opt = (k, d) => { const i = args.indexOf(k); return i >= 0 ? args[i + 1] : d; };
-const OUT = opt('--out', path.join(ROOT, 'player', 'xpsheet_skills.json')), LIST = opt('--list', '');
+const OUT = opt('--out', path.join(ROOT, 'player', 'xpsheet_skills.json')), LIST = opt('--list', ''), ONLY = opt('--only', '').split(',').filter(Boolean);
 
 // sheet-only types: the lesson's skill, which none of its matched types makes
 const EXTRA = {
+  G1_Subtract_two_2digit_across_10: [['addsub_sub2', { grade: 'G1', op: '−', tier: 0 }, 'only']],
+  G1_Subtract_two_2digit_not_across_10: [['addsub_sub2', { grade: 'G1', op: '−', tier: 0 }, 'only']],
+  G5_Find_a_percent_of_a_number_with_a_percent_bar: [['g6_percent', { grade: 'G5', tier: 0 }, 'only']],
+  G5_Percentage_of_an_amount_multi_step: [['g6_percent', { grade: 'G5', tier: 0 }, 'only']],
   G4_Multiply_a_unit_fraction_by_an_integer: [['fractions_times_whole', { grade: 'G4' }]],
   G4_Equivalent_fractions_and_decimals: [['fractions_dec_convert', { grade: 'G4', tier: 3 }]],
   G2_Subtract_within_20_think_of_the_add_fact: [['addsub_sub', { grade: 'G2', tier: 2 }, 'only']],
@@ -67,7 +72,9 @@ const data = JSON.parse(fs.readFileSync(path.join(ROOT, 'player', 'regen_matches
 const out = { v: 1, note: 'Built by lessons/regen/build_xpskills.js. The Extra practice sheet keeps to each lesson\'s skill (skillfit.js).', lessons: {} };
 const list = [['lesson', 'grade', 'core', 'support', 'off-skill before (core+support)', 'shown', 'why not']];
 let shown = 0, hidden = 0, offAll = 0;
+if (ONLY.length) out.lessons = JSON.parse(fs.readFileSync(path.join(ROOT, 'player', 'xpsheet_skills.json'), 'utf8')).lessons;
 for (const [id, ms] of Object.entries(data.lessons)) {
+  if (ONLY.length && !ONLY.includes(id)) continue;
   if (!XP.taught(ms, 3).length) continue;
   const M = meta[id] || { slug: '', grade: '', title: '', ican: '' };
   const rr = Object.entries(rows[id] || {}).filter(([q]) => /^(ido|wedo|youdo)-/.test(q)).map(([q, r]) => Object.assign({ q }, r));
