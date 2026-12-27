@@ -1333,7 +1333,7 @@
     let fs = Math.max(10, h * 0.78, Math.min(around * 0.8, h * 1.3)); span.style.fontSize = fs + 'px';
     // shrink a long answer to the box's width (measured on screen: the text's own width, not its box's)
     const r = span.ownerDocument.createRange(); r.selectNodeContents(span);
-    const B = host.getBoundingClientRect(), W = B.width, words = inside && /[a-z]{2}/i.test(span.textContent), max = words ? 0.94 : 1.1, to = words ? 0.92 : 1.05;
+    const B = host.getBoundingClientRect(), W = B.width, words = inside && /[a-z]{2}/i.test(span.textContent), snug = words || LIST.test(span.textContent), max = snug ? 0.94 : 1.1, to = snug ? 0.92 : 1.05;
     for (let n = 0; n < 6 && W; n++) { const tw = r.getBoundingClientRect().width; if (tw <= W * max) break; fs *= Math.max(0.5, W * to / tw); span.style.fontSize = fs + 'px'; }
     if (!words || !/\s/.test(span.textContent) || fs > h * 0.42) return;
     span.style.whiteSpace = 'normal'; span.style.textAlign = 'center';
@@ -1393,6 +1393,7 @@
     if (like && !slot.matches('.mg-blank')) growTo(slot, s, v);
     fitText(slot, s, like); slot._mg = s;
   }
+  const LIST = /\d, \d.*, |^\d+, \d+$|\d to \d/;      // 3, 4, 5 or 1,231 to 1,234: more than one answer (never 1,234)
   // a word or a long number in a small box of a sentence: the box gets wider while its answer shows, so the answer is easy to read
   function growTo(slot, s, v) {
     const r = slot.getBoundingClientRect(), k = slot.offsetWidth / (r.width || 1); if (!slot.offsetWidth || v.length < 3) return;
@@ -1400,6 +1401,19 @@
     const g = slot.ownerDocument.createRange(); g.selectNodeContents(s); const need = g.getBoundingClientRect().width * k * 1.08 + 14; if (need <= slot.offsetWidth) return;
     const old = slot.style.width, sec = slot.closest('section, .ypi') || slot.parentNode, line = slot.parentNode, S = sec.getBoundingClientRect(), top = line.getBoundingClientRect().height;
     const e = slot.ownerDocument.createRange(); slot._mgw = old;
+    // every answer of a "find all" problem in one box: the box takes the whole list, and the whole line gets smaller if it must
+    const fr = LIST.test(v) && slot.closest('.frame');
+    if (fr) {
+      const z0 = fr._mgz ? fr._mgz.at : +getComputedStyle(fr).zoom || 1, w0 = parseFloat(fr.style.width) || 0, H = fr.getBoundingClientRect().height, B = (fr.closest('.fillin') || sec).getBoundingClientRect();
+      if (!fr._mgz) fr._mgz = { zoom: fr.style.zoom, width: fr.style.width };
+      slot.style.width = need + 'px';
+      for (const z of [1, 0.93, 0.86, 0.8, 0.74, 0.68, 0.62, 0.56, 0.5, 0.45, 0.4]) {
+        fr.style.zoom = fr._mgz.at = z0 * z; if (w0) fr.style.width = w0 / z + 'px';
+        e.selectNodeContents(fr); const b = e.getBoundingClientRect();
+        if (b.right <= B.right + 4 && b.left >= B.left - 4 && b.height <= H * 1.05) return;
+      }
+      slot.style.width = old; Object.assign(fr.style, { zoom: fr._mgz.zoom, width: fr._mgz.width }); fr._mgz = null;
+    }
     for (const f of [1, 0.85, 0.7, 0.58, 0.47, 0.38]) {   // no room at full size: the widest box that fits, with smaller words
       if (need * f <= slot.offsetWidth) break;
       slot.style.width = need * f + 'px'; e.selectNodeContents(line); const b = e.getBoundingClientRect();
@@ -1410,6 +1424,7 @@
   }
   function hideSlot(slot) {
     slot.removeAttribute('data-mg-on'); if (slot._mgw !== undefined) { slot.style.width = slot._mgw; slot._mgw = undefined; }
+    const fr = slot.closest('.frame'); if (fr && fr._mgz && !fr.querySelector('[data-mg-on]')) { fr.style.zoom = fr._mgz.zoom; fr.style.width = fr._mgz.width; fr._mgz = null; }
     [].concat(slot._mg || []).forEach(x => x.remove()); slot._mg = null; (slot._mgq || []).forEach(q => { q.style.visibility = ''; }); slot._mgq = null;
     slot.querySelectorAll && slot.querySelectorAll('.mg-a').forEach(x => x.remove());
     if (slot.nextSibling && slot.nextSibling.dataset && slot.nextSibling.dataset.mg === 'txt') slot.nextSibling.remove();
@@ -1633,6 +1648,21 @@
   }
   // the spaces of one fraction or mixed number ("5 eighths − 2 eighths = [ ]": 3 eighths; "19/15 = [ ] [ ]/15": 1 and 4). True when all are filled
   const PARTS = ['', '', 'hal(?:f|ves)', 'thirds?', '(?:fourth|quarter)s?', 'fifths?', 'sixths?', 'sevenths?', 'eighths?', 'ninths?', 'tenths?', '', 'twelfths?']; PARTS[100] = 'hundredths?'; PARTS[1000] = 'thousandths?';
+  // several drawn boxes and an answer such as "1 3/4" or "4/5, 4/7": the value of each box by its PLACE (top over bottom, a whole number
+  // beside its fraction, then left to right and row by row), never by its order in the drawing. null when the places do not fit the answer
+  function byPlace(all, main) {
+    const want = []; main.replace(/(?:(\d+) )?(\d+)\s*\/\s*(\d+)|(\d[\d,]*(?:\.\d+)?)/g, (x, w, n, d, k) => { if (n) { if (w) want.push({ v: [w], by: true }); want.push({ v: [n, d] }); } else want.push({ v: [k.replace(/,$/, '')] }); });
+    const B = all.map(s => { const r = s.getBoundingClientRect(); return { s, r, x: r.left + r.width / 2, y: r.top + r.height / 2 }; }); if (B.some(b => !b.r.width || !b.r.height)) return null;
+    const under = b => B.filter(c => c !== b && Math.abs(c.x - b.x) < Math.min(b.r.width, c.r.width) * .3 && c.r.top > b.r.top + b.r.height * .7 && c.r.top - b.r.bottom < b.r.height * 1.2).sort((c, d) => c.r.top - d.r.top)[0];
+    const units = [], used = new Set(), pairs = want.some(u => u.v.length === 2);
+    B.sort((a, b) => a.r.top - b.r.top).forEach(b => { if (used.has(b)) return; used.add(b); const c = pairs && under(b); if (c && !used.has(c)) { used.add(c); units.push({ b: [b, c], x: b.x, top: b.r.top, end: c.r.bottom, l: Math.min(b.r.left, c.r.left), r: b.r.right }); } else units.push({ b: [b], x: b.x, top: b.r.top, end: b.r.bottom, l: b.r.left, r: b.r.right }); });
+    // rows: units whose heights overlap
+    const rows = []; units.sort((a, b) => a.top - b.top).forEach(u => { const m = (u.top + u.end) / 2, row = rows.find(w => m > w.top && m < w.end || (w.top + w.end) / 2 > u.top && (w.top + w.end) / 2 < u.end); if (row) { row.u.push(u); row.top = Math.min(row.top, u.top); row.end = Math.max(row.end, u.end); } else rows.push({ u: [u], top: u.top, end: u.end }); });
+    const line = rows.flatMap(w => w.u.sort((a, b) => a.x - b.x));
+    if (line.length !== want.length || line.some((u, i) => u.b.length !== want[i].v.length)) return null;
+    if (want.some((w, i) => w.by && (line[i + 1].l - line[i].r > (line[i].r - line[i].l) * 1.5 || line[i + 1].l < line[i].r - 2 || line[i].top > line[i + 1].end || line[i].end < line[i + 1].top))) return null;      // the whole number stands beside its fraction
+    const out = new Map(); line.forEach((u, i) => u.b.forEach((b, k) => out.set(b.s, want[i].v[k]))); return all.map(s => out.get(s));
+  }
   function wholeFrac(all, main) {
     main = main.replace(/[\u00bc-\u00be\u2150-\u215e]/g, c => ' ' + c.normalize('NFKD').replace('\u2044', '/')).replace(/\s+/g, ' ').trim();      // 1⅞
     const m = main.match(/^((?:(\d+) )?(\d+)\s?\/\s?(\d+))(?: = .*)?$/), w = !m && main.match(/^(\d+) ([a-z]+)(?: = .*)?$/i), wd = w ? PARTS.findIndex(x => x && new RegExp('^' + x + '$', 'i').test(w[2])) : -1;
@@ -1705,10 +1735,12 @@
     const unit = all.length === 1 && main.match(/^(\d+) ([a-z]+)$/i); if (unit && new RegExp('\\b' + unit[2] + '\\s*$', 'i').test(pic)) main = unit[1];
     // a column sum: one box for each digit, side by side under the line
     const R = all.map(s => s.getBoundingClientRect()), inRow = all.length > 1 && /^\d[\d,]*$/.test(main) && R.every((r, i) => Math.abs(r.top - R[0].top) < r.height * .2 && (!i || r.left > R[i - 1].left && r.left - R[i - 1].right < r.width * 1.2));
-    const v = pair && all.length === 2 ? [pair[1], pair[2]] : sign && !/[<>=]/.test(pic) ? [sign[2]] : rem ? [rem[1], rem[2]] : all.length === 1 && /^\d[\d,.]*$/.test(main) ? [main]
+    const v = pair && all.length === 2 ? [pair[1], pair[2]] : sign && !/[<>=]/.test(pic) ? [sign[2]] : rem ? [rem[1], rem[2]] : all.length === 1 && (/^\d[\d,.]*$/.test(main) || all[0].matches('.sbox') && /^\d+(, \d+)+$/.test(main)) ? [main]
       : inRow && main.replace(/,/g, '').length === all.length ? [...main.replace(/,/g, '')]
       : all.length > 1 && /^\d+(, \d+)+$/.test(main) && main.split(', ').length === all.length ? main.split(', ') : null;
     if (!v || all.some(partOf)) return false;
+    if (all.length > 1 && !rem && !pair && all.some(s => s instanceof SVGElement)) { const q = inRow ? v : byPlace(all, main); if (!q || q.join() !== v.join()) return false; }
+    if (pair && all.length === 2 && all.every(s => s instanceof SVGElement)) { const [x, y] = all.map(s => s.getBoundingClientRect()); if (y.left < x.right - 2 && y.top < x.bottom - 2) return false; }
     all.forEach((s, i) => { showSlot(s, v[i], true); s.setAttribute('data-mg-rev', '1'); });
     return true;
   }
@@ -1756,6 +1788,8 @@
       const line = all.length === 1 && !(all[0] instanceof SVGElement) ? flat(around(all[0]).after) : '';
       if (!(unit || rest === '' || w0 === main || (rest && line && sq(line).startsWith(sq(rest))) || (all.length > 1 && /\d/.test(main) && !/[a-z=]/i.test(main) && fracNums(main).join() === v.join()))) return false;
     }
+    if (all.some(partOf)) return false;      // a white part of a bar is no answer box
+    if (all.length > 1 && all.some(s => s instanceof SVGElement)) { v = byPlace(all, main); if (!v) return false; }
     all.forEach((s, i) => { if (!s.hasAttribute('data-mg-on')) showSlot(s, v[i], unit); s.setAttribute('data-mg-rev', '1'); });
     return true;
   }

@@ -127,10 +127,11 @@
   function remove(el, k) { if (!el) return; delete el._run[k]; const b = el.querySelector(`:scope > .pm-g > [data-pm="${k}"]`); if (b) b.remove(); el.dataset.items = [...el.querySelectorAll(':scope > .pm-g > [data-pm]')].map(x => x.dataset.pm).join(' '); label(el); }
   // the "+" button's name says what is in the group
   function label(el) {
-    const ks = [...el.querySelectorAll(':scope > .pm-g > [data-pm]')].filter(x => x.dataset.pm !== 'feedback').map(x => BTN[x.dataset.pm].word);
+    const gone = root.classList.contains('g3-showme');      // Show me is in the Guide's Must say then, and hidden here (probmenu.css)
+    const ks = [...el.querySelectorAll(':scope > .pm-g > [data-pm]')].filter(x => x.dataset.pm !== 'feedback' && !(gone && x.dataset.pm === 'steps')).map(x => BTN[x.dataset.pm].word);
     const b = el.querySelector(':scope > .pm-b'), t = 'More for this problem: ' + (ks.length ? ks.join(', ') : 'nothing yet');
     b.title = t; b.setAttribute('aria-label', t);
-    el.classList.toggle('pm-fbonly', !ks.length);          // nothing but Feedback: the bubble alone
+    el.classList.toggle('pm-fbonly', ![...el.querySelectorAll(':scope > .pm-g > [data-pm]')].some(x => x.dataset.pm !== 'feedback'));          // nothing but Feedback: the bubble alone
   }
   // Feedback on the problem (the player's feedback dialog, about this problem)
   function feedbackOn(el) {
@@ -362,6 +363,9 @@
     const mo = new MutationObserver(() => { closeAll(); setTimeout(tick, 30); });      // a new slide, the sheet view: place again
     (P.slides || []).forEach(s => mo.observe(s, { attributes: true, attributeFilter: ['class'] }));
     new MutationObserver(() => setTimeout(tick, 30)).observe(document.body, { attributes: true, attributeFilter: ['class'] });
+    // the Guide's Show me comes and goes: the "+" says what is in its group now
+    let sm = root.classList.contains('g3-showme');
+    new MutationObserver(() => { const v = root.classList.contains('g3-showme'); if (v !== sm) { sm = v; menus.forEach(m => { if (m.isConnected) label(m); }); } }).observe(root, { attributes: true, attributeFilter: ['class'] });
     window.addEventListener('resize', () => { closeAll(); setTimeout(tick, 120); });
     const sh = document.getElementById('sheet'); if (sh) sh.addEventListener('scroll', () => closeAll(), { passive: true });
     setInterval(tick, 700);

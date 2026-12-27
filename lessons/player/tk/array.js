@@ -997,6 +997,14 @@
 
   // an L shape with its sides: the picture's own rectangles (grid.js, AwsajPoly)
   const lshape = ARR.lshape = P => { const G = window.AwsajPoly; try { return G && G.plan && !/circle|true or false/i.test(P && P.text || '') && /L shape|area of each part|split the shape|find the area\. (?:split|each square|whole)|area of (?:the|this) shape\.|missing length.*find the area|split it another way/i.test(P && P.text || '') ? G.plan(P) : null; } catch (e) { return null; } };
+  /* steps told as a list (showmore.js, tk/more/array.js): _p = { st: [{ s: words, D: the picture, mv: what moves }], end: the last
+     step with why and echo, eq: [question, answer] }, or { G: a goal for ARR.plan, look }. In the words {y:} {o:} {g:} are colored numbers, {a:} the answer, {b:} bold, | a new line */
+  ARR.told = p => {
+    if (p.G) return ARR.plan(Object.assign({ pre: [], post: [], rem: 0, u: 'r' }, p.G), { look: p.look || 'dots', split: p.split });
+    ARR.looks = Object.assign(ARR.looks || {}, { table: tableScene, chain: chainScene, layers: layerScene }); if (window.AwsajPoly && window.AwsajPoly.figScene) ARR.looks.fig = window.AwsajPoly.figScene;
+    const fx = h => h.replace(/(\d+)\/(\d+)/g, (m, n, d) => TK.util.fracHTML(n, d)), w = t => fx(esc(t).replace(/\{([yogab]):([^{}]*)\}/g, (m, k, v) => k === 'b' ? `<b>${v}</b>` : `<span class="dm-${k}">${v}</span>`).replace(/ ?\| ?/g, '<br>')), L = p.st.concat(p.end);
+    return { kind: 'told', eq: p.eq ? ARR.oneLine(d => fx(`<b>${esc(p.eq[0])}</b> ${TK.EQ.a(p.eq[1], d)}`)) : null, steps: ARR.steps(L.map(x => ({ say: w(x.s) + (x.why ? TK.EQ.end(w(x.why), w(x.echo)) : ''), D: x.D, mv: x.mv }))) };
+  };
   const def = {
     key: 'array', title: 'Array', icon: '⠿', place: 'tab', kit: 'Cells', headH: 0, fluid: 'both',
     // the controls always under the picture (M18, Tim's 4th example: the side column of buttons was messy and squeezed
@@ -1008,15 +1016,15 @@
     // the problem's own kind first (AwsajArr: the sums, stories, shares, fractions of an amount ...); else the older reading of
     // a plain sum on this array
     demo(ctx, P) {
-      if (!ctx.start) return null; const S0 = JSON.parse(ctx.start), R = S0.r, C = S0.c;
+      if (!ctx.start) return null; if (ctx.loaded && ctx.loaded._p) return ARR.told(ctx.loaded._p); const S0 = JSON.parse(ctx.start), R = S0.r, C = S0.c;
       let G = null; try { G = ARR.goal(P, R, C, R * C); } catch (e) { G = null; }
       return (G && ARR.plan(G, { look: G.kind === 'area' ? 'tiles' : 'dots', split: S0.split })) || (G || ARR.known(P) || !ARR.asks(S0, P) ? null : arrDemo(ctx, P)) || lshape(P) || ARR.more(P, { look: 'dots' });
     },
     // the array is the wrong size for its problem: the problem's own rows and columns (5 + 5 + 5 on a 2 by 10 array)
-    fromProb(cfg, P) { return ARR.fitCfg(cfg, P); },
+    fromProb(cfg, P) { return cfg._p ? cfg : ARR.fitCfg(cfg, P); },
     // two 2-digit sides belong on the area model; a perimeter belongs on grid paper (walk round the edge)
     redirect(c, P) {
-      const r = num(c.rows, NaN), k = num(c.cols, NaN); if (!P) return null;
+      const r = num(c.rows, NaN), k = num(c.cols, NaN); if (!P || c._p) return null;
       // "Is 29 a prime number?" with a hidden side (1 is in the printed answer)
       const pm = !(r >= 1 && k >= 1) && (P.text || '').match(/is (\d+) (?:a )?prime/i); if (pm && +pm[1] <= 100 && [r, k].some(x => x === +pm[1])) return { k: 'factorpairs', n: +pm[1] };
       if (!(r >= 1 && k >= 1)) return null;

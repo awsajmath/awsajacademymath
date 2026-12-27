@@ -5409,8 +5409,9 @@
     return cs ? [f(cs.stem), `<span class="ps-chs">${cs.ch.map(t => `<span class="ps-ch">${esc(t)}</span>`).join('')}</span>`, f(cs.after)].filter(Boolean).join(' ') : f(src.prompt);
   }
   // the problem's number as the slide shows it
-  // the number the class sees on the slide: Extra Practice 6 is key youdo-8, and showed a blue 9 (27 Dec)
-  function shortNum(it) { const lb = /^(?:You Do|Extra Practice|Exit) (\d+)/.exec(((((window.LESSON || {}).guideProblems || {})[it.q]) || {}).label || ''); if (lb) return lb[1]; const e = it.el.querySelector((window.LESSON || {}).review ? '.badge.pb' : '.num, .qn, .pnum'), m = e && /\d+/.exec(e.textContent) || /^[a-z]+-(\d+)$/.exec(it.q); return !m ? '' : e && m[1] === undefined ? m[0] : String(+m[1] + 1); }
+  // the number the class sees on the slide: Extra Practice 6 is key youdo-8, and showed a blue 9 (27 Dec); the same for every part
+  // with its number in its label (Mastery Practice 9 showed 10, Homework 1 showed 2, Check 5 showed 1)
+  function shortNum(it) { const lb = /^[^\d]*(\d+)(?=\s|$)/.exec(((((window.LESSON || {}).guideProblems || {})[it.q]) || {}).label || ''); if (lb) return lb[1]; const e = it.el.querySelector((window.LESSON || {}).review ? '.badge.pb' : '.num, .qn, .pnum'), m = e && /\d+/.exec(e.textContent) || /^[a-z]+-(\d+)$/.exec(it.q); return !m ? '' : e && m[1] === undefined ? m[0] : String(+m[1] + 1); }
   // the part of the slide's room in sight: a slide that is zoomed in (Focus) runs on under the pens, the Guide and the bars, and the
   // window with it, so its buttons were cut off (26 Dec)
   function shortRoom(w) {
@@ -5484,7 +5485,7 @@
     if (at < P0 + st.grp.length - 1) C.push('<li class="ps-cnext" aria-hidden="true"></li>');
     L.innerHTML = C.join('');
     { const pa = box.querySelector('.ps-parts'); box.classList.toggle('ps-shnop', !pa.querySelector('svg, img, table') && !pa.textContent.trim() && !box.querySelector('.ps-cardpic')); }   // no picture: the cards in the middle
-    box.querySelector('.ps-shof').textContent = `Step ${at + 1} of ${N}`;
+    box.querySelector('.ps-shof').textContent = `Step ${at + 1} of ${N}`; st.shAt = at + 1; st.shN = N;
     const nav = box.querySelector('.ps-stepnav'), nt = nav.querySelector('.ps-nt'), end = at === N - 1 && !st.ask;
     if (nt) nt.textContent = end ? 'Done' : st.ask ? 'See the answer' : 'Next step'; nav.querySelector('.ps-next').disabled = false; nav.querySelector('.ps-back').disabled = at === 0;
     shortTies(box.querySelector('.ps-q')); shortTies(K0); shortCrop(box);
@@ -5808,6 +5809,7 @@
   window.AwsajSteps = {
     forget: q => { ['words', 'inv', 'skipped', 'rebuilt', 'picBad', 'bars', 'facts', 'unfitWhy'].forEach(k => { if (S[k] && typeof S[k] === 'object') delete S[k][q]; }); },   // the problem has new numbers (newnums.js)
     open: (q, o) => open(q, o), next, back, startOver, close: () => close(), state, go, goAt,
+    card: () => { const st = S.open; return st && st.short && st.shN ? { at: st.shAt, of: st.shN } : null; },   // the step count the shorter window shows: some of its cards hold two steps (guide3.js says the same count)
     _ask: askOf, _askMask: askMask, _col: colPic, _picTexts: picTexts, _fitQ: fitQ, _showPre: () => { if (S.open && S.open.pi >= 0) showPre(S.open); },
     _know: () => { const st = S.open; if (st && st.pre && window.AwsajCPA) showKnow(st); },   // cpa.js: the Know it chip   // cpa.js: a stage chip inside the Steps
     guide: q => guideOf(q), current,

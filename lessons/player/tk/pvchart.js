@@ -269,7 +269,7 @@
   }
   const rowVal = w => Object.keys(w.d).reduce((a, p) => a + w.d[p] * Math.pow(10, +p + 3), 0) / 1000;
   function rowTxt(w) {
-    if (!w || !w.d) return '';
+    if (!w || !w.d) return ''; if (w.l != null) return w.l;
     const ks = Object.keys(w.d).map(Number), dec = Math.max(0, -Math.min(...ks)), v = rowVal(w);
     return dec ? fmt(Math.floor(v)) + '.' + ks.filter(p => p < 0).sort((a, b) => b - a).map(p => w.d[p]).join('') : fmt(v);
   }
@@ -1200,6 +1200,19 @@
   }
   /* what moved in a step (tk/motion.js, on the end picture): counters come in one at a time; 10 exchanged slide over from
      the next column; cards that changed drop in; the lit digit is ringed */
+  /* a plan told as a list (27 Dec, tk/more/pvchart.js), carried in the set-up: _p: { cols: [highest, lowest place], tr: a row for the
+     tags, eq: [[g | a | w | o, text]], st: [step], end: step with why and echo }. A step: { s: words with {y:} {o:} {g:} {a:} {b:},
+     R: the rows [{ d: { place: digit }, gap: [empty places], l: words beside it }] or N: { place: counters } with sh: places whose digit
+     shows, lit, blue: ['row_place'], tag: [{ p, t }], out, win: rows, rank: { row: n }, sl: places the digits slide } */
+  function toldPlan(T) {
+    const E = TK.EQ, tk = x => esc(x || '').replace(/\n/g, '<br>').replace(/\{([yogab]):([^}]*)\}/g, (_, c, t) => c === 'b' ? E.b(t) : SP(c, t)), cols = range(T.cols[0], T.cols[1]);
+    const steps = T.st.concat(T.end).map(o => ({ say: tk(o.s) + (o === T.end ? E.end(tk(o.why), tk(o.echo)) : ''), hi: (o.lit || []).map(p => `.pv-col[data-col="${p}"]`), run: S => {
+      S.cols = cols.slice(); S.mode = o.N ? 'counters' : 'rows'; S.n = {}; S.rev = {}; S.blank = {}; S.col = { c: {}, d: {}, k: {} }; cols.forEach(p => { S.n[p] = (o.N && o.N[p]) || 0; });
+      if (o.N) (o.sh || cols).forEach(p => { S.rev['d' + p] = true; });
+      S.rows = o.N ? [] : JSON.parse(JSON.stringify(o.R)); S.tagRow = !!T.tr; S.lit = o.lit && o.lit.length === 1 && !o.N ? o.lit[0] : o.lit || []; S.blue = o.blue || []; S.tag = o.tag || null; S.out = o.out || []; S.win = o.win || []; S.rank = o.rank || null; S.slide = o.sl || 0;
+    }, anim: o.sl ? ctx => slideAnim(ctx) : null }));
+    return { eq: done => T.eq ? T.eq.map(([c, x]) => c === 'a' ? E.a(x, done) : c === 'w' ? `<span class="eq-w">${esc(x)}</span>` : c === 'o' ? `<span class="eq-op">${esc(x)}</span>` : E.g(x)).join('') : '', steps };
+  }
   function stepAnim(i) {
     return ctx => {
       const Mo = window.AwsajMotion, svg = ctx.v.box.querySelector('svg'), st = ctx.stp; if (!Mo || !svg || !st) return null;
@@ -1610,6 +1623,10 @@
           return { cols, n, mode: 'rows', show: 'hidden', rows: R, rev: {}, pick: !!cfg.pick };
         }
       }
+      if (cfg._p) {      // a plan told as a list
+        const T = cfg._p, o = T.st[0], cols = range(T.cols[0], T.cols[1]), n = {}; cols.forEach(p => { n[p] = (o.N && o.N[p]) || 0; });
+        ctx.def.place = cols.length >= 6 ? 'band' : 'tab'; return { cols, n, mode: o.N ? 'counters' : 'rows', show: 'hidden', rows: o.N ? [] : JSON.parse(JSON.stringify(o.R)), rev: {}, tagRow: !!T.tr };
+      }
       const has = Object.keys(cfg).length > 0;
       let dg = cfg.digits != null ? cfg.digits : cfg.n != null ? cfg.n : cfg.value;
       if (!has && dg == null && piece == null) dg = 245;
@@ -1666,7 +1683,9 @@
     // Show me: the plan that fits the problem (compare, × ÷ 10, + and −, read a number: round 2, 12 Dec; one number, one
     // question: placeRead, 22 Dec); none when the set-up cannot work it out. Every step moves (stepAnim)
     demo(ctx, P) {
+      if (ctx.loaded && ctx.loaded._p) { const T = toldPlan(ctx.loaded._p); return { eq: fitRow(ctx, T.eq), steps: T.steps.map((st, i) => Object.assign(st, { anim: st.anim || stepAnim(i) })) }; }
       if (/missing digits?/i.test(String((P && P.text) || ''))) return null;      // the set-up has the missing digits filled in
+      if (/make a division with no remainder|which is larger, \d+\s*\/\s*\d+ or \d+%/i.test(String((P && P.text) || '').replace(/\s+/g, ' '))) return null;      // the loaded number is only one part (more/pvchart.js works the problem)
       const pl = this.plan(ctx, P || {}); if (!pl) return null;
       HAND.counts(pl.steps, JSON.parse(ctx.start), CA, { ones: 'counters', given: pl.pm ? undefined : givenOf(P, pl.v == null ? milli(JSON.parse(ctx.start)) / 1000 : nv(pl.v)) });
       return Object.assign(pl, { eq: fitRow(ctx, pl.eq), steps: pl.steps.map((st, i) => Object.assign(st, { anim: st.anim || stepAnim(i) })) });
@@ -1688,7 +1707,7 @@
     },
     // a problem that compares numbers ("Which is greater? 46, 64") loads them all, one row each (spec 1)
     fromProb(c, P) {
-      if (!c || c.rows || /missing digits?/i.test(String((P && P.text) || ''))) return null;
+      if (!c || c._p || c.rows || /missing digits?/i.test(String((P && P.text) || ''))) return null;
       const L = /%/.test((P && P.text) || '') ? null : cmpNums(P && P.text, startVal(c)); if (L) return { k: c.k || 'pvchart', rows: L };
       const K = P && pickNums(P, startVal(c)); if (K) return { k: c.k || 'pvchart', rows: K, pick: true };
       const v = P && startVal(c), M = v != null && Number.isFinite(+v) && /×/.test(P.text || '') ? placeRead(P, v) : null; if (M && M.kind === 'mul' && nv(M.v) !== +v) return Object.assign({}, c, { digits: M.v });

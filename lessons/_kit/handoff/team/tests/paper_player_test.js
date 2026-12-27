@@ -419,8 +419,11 @@ const shown = p => p.evaluate(() => document.body.innerText);
     const st = () => p.evaluate(() => { const N = window.AwsajPlayer.nav, q = N.sheetQ(); return { mode: N.mode(), q: q && q.q, slide: N.cur(), sheetView: document.body.classList.contains('ap-v-sheet') }; });
     const toPdf = async () => { if ((await st()).mode !== 'sheet') { await p.locator('button:visible', { hasText: /^\s*PDF\s*$/ }).first().click(); await p.waitForTimeout(1500); } };
     const badge = i => p.evaluate(i => { const s = window.AwsajPlayer.slides[i]; return s.dataset.sec + ' ' + ((s.querySelector('.badge') || {}).textContent || '').trim(); }, i);
-    // You Do 1 (its own slide, index 12) and You Do 3 (index 14): on the PDF as youdo-0 and youdo-6
-    for (const [dot, q] of [[12, 'youdo-0'], [14, 'youdo-6']]) {
+    // the slide of a problem, by its key (slides are added to lessons, so no number is written here)
+    await p.waitForFunction(() => document.querySelector('#stage .pm[data-q="youdo-6"]'), null, { timeout: 20000 });
+    const at = q => p.evaluate(q => window.AwsajPlayer.slides.findIndex(s => s.querySelector(`.pm[data-q="${q}"]`)), q);
+    // You Do 1 and You Do 3: on the PDF as youdo-0 and youdo-6
+    for (const [dot, q] of [[await at('youdo-0'), 'youdo-0'], [await at('youdo-6'), 'youdo-6']]) {
       await toPdf();
       await p.evaluate(s => document.querySelector(s).click(), `#partbar .pb-dot[data-go="${dot}"]`); await p.waitForTimeout(1200);
       const a = await st();
@@ -436,9 +439,10 @@ const shown = p => p.evaluate(() => document.body.innerText);
     await p.evaluate(() => { const m = window.AwsajPlayer.sheetMap.find(x => x.q === 'youdo-3'); window.AwsajPlayer.nav.sheet(m); }); await p.waitForTimeout(1000);
     await p.locator('button:visible', { hasText: /^\s*Slides\s*$/ }).first().click(); await p.waitForTimeout(1200);
     const y2 = await st();
-    ok(y2.mode === 'slides' && (await badge(y2.slide)) === 'You Do 2', `${L}: You Do 2 in focus on the PDF, Slides opens the You Do 2 slide ${JSON.stringify(y2)}`);
-    // no problem on the PDF: Learn (index 5) and We Do 4, an Extra Practice problem (index 11), open their slides
-    for (const dot of [5, 11]) {
+    ok(y2.mode === 'slides' && y2.slide === await at('youdo-3'), `${L}: You Do 2 in focus on the PDF, Slides opens the You Do 2 slide ${JSON.stringify(y2)}`);
+    // no problem on the PDF: Where we are opens its slide
+    const secAt = (sec, k) => p.evaluate(([sec, k]) => window.AwsajPlayer.slides.map((s, i) => [s.dataset.sec, i]).filter(x => x[0] === sec)[k][1], [sec, k]);
+    for (const dot of [await secAt('Where we are', 0)]) {
       await toPdf();
       await p.evaluate(s => document.querySelector(s).click(), `#partbar .pb-dot[data-go="${dot}"]`); await p.waitForTimeout(1200);
       const a = await st();
