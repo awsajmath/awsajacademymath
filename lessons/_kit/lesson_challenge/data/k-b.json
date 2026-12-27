@@ -1642,7 +1642,7 @@
    ],
    "test": "v[0]-v[1]==v[2] and v[3:]==v[:3] and 0<=v[2] and v[0]<=9 and v[1]>=0",
    "find": "[(a,b) for a in range(1,10) for b in range(a+1)]",
-   "also": "The same 3 numbers go in both facts.",
+   "also": "The ones are the same in both facts.",
    "say": "Pick a small fact. Put 1 ten with the start.",
    "ask": "What stays the same in both facts?",
    "mistake": "Changes the number we take away.",
