@@ -152,7 +152,7 @@
   }
   // the picture's choice: its letter (A), its number or word, or its place ("the triangle (in the middle)")
   function ringPic(p, all, core) {
-    const V = pics(p), v = V[0], ask = low([...p.querySelectorAll('.ctxt, .wtxt, .yq')].map(e => e.textContent).join(' ')); if (V.length !== 1 || !v.getScreenCTM()) return false;
+    const V = pics(p), v = V[0], ask = low([...p.querySelectorAll('.ctxt, .wtxt, .atxt, .yq')].map(e => e.textContent).join(' ')); if (V.length !== 1 || !v.getScreenCTM()) return false;
     const I = v.getScreenCTM().inverse(), box = e => { const r = e.getBoundingClientRect(), X = [r.left, r.right].map(x => I.a * x + I.e), Y = [r.top, r.bottom].map(y => I.d * y + I.f); return { e, x: X[0], y: Y[0], r: X[1], b: Y[1] }; };
     const D = [...v.querySelectorAll(DRAWN)].filter(e => !e.closest('defs, clipPath, [data-mg]') && getComputedStyle(e).visibility !== 'hidden').map(box).filter(q => q.r - q.x + q.b - q.y > 1);
     const S = D.reduce((s, q) => [Math.min(s[0], q.x), Math.min(s[1], q.y), Math.max(s[2], q.r), Math.max(s[3], q.b)], [1e9, 1e9, -1e9, -1e9]), W = S[2] - S[0], H = S[3] - S[1];

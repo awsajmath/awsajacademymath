@@ -1765,7 +1765,7 @@
   function keyFill(v, on) {
     const c = v.matches('.aval') ? v.closest('.acell, .ccell') : v.closest('.ylist.ans > li'); if (!c) return;
     if (!on) { hideIn(c); return; }
-    if (c.querySelector('.ringa')) return;
+    if (c.querySelector('.ringa') && !c.matches('.ccell')) return;
     if (c.matches('li')) {      // You Do answers: the red ring round the right choice
       const pills = [...c.querySelectorAll('.q .sch, .q .spick')]; let right = pills.length ? rightPills(pills, textOf(v).trim().replace(/^=\s*/, '')) : [];
       // "No. 40 hundredths is more", "False: ...": the first word is the choice, when the problem asks it once ("8 · 16 · Yes, both are even": the part that says it)
@@ -1774,7 +1774,9 @@
       if (ringOne(c, textOf(v).trim())) { c.setAttribute('data-mg-red', '1'); return; }      // choices in the drawing
     }
     const held = [...c.querySelectorAll('.jbox')].some(b => b.getClientRects().length);
-    try { const t = textOf(v).trim().replace(/^=\s*/, ''); if (seenFill(c, t) || (!held && cellFill(c, t))) c.setAttribute('data-mg-red', '1'); } catch (e) { }
+    try { const t = textOf(v).trim().replace(/^=\s*/, ''), ring = !c.matches('li') && !c.querySelector('.sch, .spick') && ringOne(c, t); let did = seenFill(c, t) || (!held && cellFill(c, t));
+      const box = [...c.querySelectorAll('.sbox')]; if (!did && c.querySelector('.ringa') && box.length === 1 && /^[-−]?\d+(?:\/\d+)?$/.test(t)) { showSlot(box[0], t, true); box[0].setAttribute('data-mg-rev', '1'); did = true; }      // its picture holds the answer drawn: the space in the words
+      if (did || ring) c.setAttribute('data-mg-red', '1'); } catch (e) { }      // (the same ring as on the slide before it)
   }
   // a Check or Warm-up problem without choice boxes: the red ring round its right choice (showpic.js), only when the answer names just one
   const ringOne = (p, a) => { try { return !!window.AwsajShowPic && window.AwsajShowPic.ringOne(p, a); } catch (e) { return false; } };
