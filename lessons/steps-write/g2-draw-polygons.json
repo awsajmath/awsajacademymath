@@ -1,5 +1,6 @@
 {
  "exit-0": {
+  "asks": {"n": 5, "4": "How can we check that it is a rectangle?"},
   "goal": "We find: a rectangle 5 squares long and 2 squares wide.",
   "steps": [
    "Use a ruler. Follow the lines of the grid.",
@@ -19,6 +20,7 @@
   "keep": [{"k": "gk", "p": [["grid", 8, 4, {}]]}, {"k": "gk", "p": [["grid", 8, 4, {"a": [[1, 1, 6, 1]]}]]}, {"k": "gk", "p": [["grid", 8, 4, {"a": [[1, 1, 6, 1], [1, 1, 1, 3], [6, 1, 6, 3]]}]]}, {"k": "gk", "p": [["grid", 8, 4, {"p": [[[[1, 1], [6, 1], [6, 3], [1, 3]], "r"]]}]]}, {"k": "gk", "p": [["grid", 8, 4, {"p": [[[[1, 1], [6, 1], [6, 3], [1, 3]], "b"]]}]]}]
  },
  "exit-1": {
+  "asks": {"n": 4, "3": "What do we call a shape with 6 straight sides?"},
   "goal": "We find: the name of the shape.",
   "steps": [
    "Put a dot on one side. This is the start.",
@@ -49,6 +51,7 @@
   }
  },
  "ido-0": {
+  "asks": {"n": 6, "5": "Which 2 vertices do we join to close the square?"},
   "goal": "We find: the last side that makes a square.",
   "steps": [
    "Find the 2 open ends: bottom left and top left.",
@@ -67,6 +70,7 @@
   "answer": "I join the bottom left vertex to the top left vertex to make a square."
  },
  "ido-1": {
+  "asks": {"n": 5, "3": "How long must the last side be?"},
   "goal": "We find: a rectangle 6 squares long and 3 squares wide.",
   "steps": [
    "Use a ruler. Start on a corner of a square.",
@@ -86,6 +90,7 @@
   "pic": {"first": true, "make": [["Put a rubber band on a geoboard. Make a side of 6.", {"k": "gk", "p": [["grid", 8, 5, {"a": [[1, 1, 7, 1]]}]]}], ["Go down 3 from each end.", {"k": "gk", "p": [["grid", 8, 5, {"a": [[1, 1, 7, 1], [1, 1, 1, 4], [7, 1, 7, 4]]}]]}], ["Close the shape. Count each side.", {"k": "gk", "p": [["grid", 8, 5, {"p": [[[[1, 1], [7, 1], [7, 4], [1, 4]], "b"]]}]]}]], "see": [["Start on a corner of a square.", {"k": "gk", "p": [["grid", 8, 5, {"d": [[1, 1]]}]]}], ["Count 6 squares across. Draw the long side.", {"k": "gk", "p": [["grid", 8, 5, {"d": [[1, 1], [7, 1]], "a": [[1, 1, 7, 1]]}]]}], ["Count 3 squares down from each end.", {"k": "gk", "p": [["grid", 8, 5, {"a": [[1, 1, 7, 1], [1, 1, 1, 4], [7, 1, 7, 4]]}]]}], ["So join the ends. How long is this side?", {"k": "gk", "p": [["grid", 8, 5, {"p": [[[[1, 1], [7, 1], [7, 4], [1, 4]], "b"]]}]]}]]}
  },
  "ido-2": {
+  "asks": {"n": 6, "4": "How many sides and vertices does the shape have?"},
   "goal": "We find: the shape we make when we join the 3 crosses.",
   "steps": [
    "Use a ruler.",
@@ -119,6 +124,7 @@
   }
  },
  "pre-0": {
+  "asks": {"n": 5, "3": "We counted 2 sides. How many sides in all?"},
   "goal": "We find: how many sides a triangle has.",
   "steps": [
    "Put a finger on one side. Mark the start.",
@@ -151,6 +157,7 @@
   "answer": "B, the hexagon, is closed with straight sides."
  },
  "pre-2": {
+  "asks": {"n": 6, "4": "We counted 3 vertices. How many vertices in all?"},
   "goal": "We find: how many vertices a square has.",
   "steps": [
    "A vertex is where 2 sides meet.",
@@ -167,6 +174,7 @@
   "answer": "A square has 4 vertices."
  },
  "wedo-0": {
+  "asks": {"n": 6, "2": "How long must the bottom side be?"},
   "goal": "We find: the 2 sides that finish the rectangle.",
   "steps": [
    "Count the top side: 4 squares.",
@@ -185,6 +193,7 @@
   "answer": "I draw a bottom side 4 squares long and a left side 2 squares long."
  },
  "wedo-1": {
+  "asks": {"n": 6, "3": "How do we finish the square?"},
   "goal": "We find: a square with each side 3 squares long.",
   "steps": [
    "Mark a vertex where 2 grid lines cross.",
@@ -226,6 +235,7 @@
   }
  },
  "wedo-2": {
+  "asks": {"n": 4, "3": "What do we call a shape with 5 straight sides?"},
   "goal": "We find: the name of the shape.",
   "steps": [
    "Put a dot on one side. This is the start.",
@@ -256,6 +266,7 @@
   }
  },
  "wedo-3": {
+  "asks": {"n": 6, "3": "Can this shape be a square? Why?"},
   "goal": "We decide: if joining the 4 crosses makes a square.",
   "steps": [
    "A square has 4 equal sides.",
@@ -275,6 +286,7 @@
   "answer": "False: the 4 crosses make a rectangle, not a square."
  },
  "youdo-0": {
+  "asks": {"n": 5, "3": "How can we check that it is a triangle?"},
   "goal": "We find: the last side that makes a triangle.",
   "steps": [
    "Find the 2 open ends: the top and the bottom left.",
@@ -292,6 +304,7 @@
   "answer": "I join the top vertex to the bottom left vertex to make a triangle."
  },
  "youdo-1": {
+  "asks": {"n": 5, "3": "Can this shape be a square? Why?"},
   "goal": "We find: the name of the shape.",
   "steps": [
    "Count the sides: 4 straight sides.",
@@ -323,6 +336,7 @@
   }
  },
  "youdo-2": {
+  "asks": {"n": 6, "3": "Which 2 dots do we join to close the shape?"},
   "goal": "We find: a triangle we draw ourselves.",
   "steps": [
    "Choose 3 dots that are not in a line.",
@@ -342,6 +356,7 @@
   "answer": "I drew a triangle: 3 dots joined with 3 straight sides."
  },
  "youdo-3": {
+  "asks": {"n": 6, "4": "How can we check that it is a square?"},
   "goal": "We find: a square with each side 2 squares long.",
   "steps": [
    "Mark a vertex where 2 grid lines cross.",
@@ -383,6 +398,7 @@
   }
  },
  "youdo-4": {
+  "asks": {"n": 5, "2": "How do we close the shape?"},
   "goal": "We find: a hexagon with 6 sides.",
   "steps": [
    "Mark 6 dots in a ring.",
@@ -435,25 +451,25 @@
   }
  },
  "youdo-6": {
-  "goal": "We find: a rectangle that is not a square.",
+  "asks": {"n": 4, "1": "Must the top side be the same or different?"},
+  "goal": "We find: one that works.",
   "steps": [
-   "Use a ruler. Join the dots with straight lines.",
-   "Draw a long side, 4 squares across.",
-   "Draw 2 short sides, 2 squares down, one from each end.",
-   "Join their ends with a long side, 4 squares across.",
-   "Check: 4 sides, 4 right angles, long and short sides.",
-   "So it is a rectangle that is not a square."
+   "Draw a long side at the bottom.",
+   "Draw a shorter side above it.",
+   "Join the ends with a ruler.",
+   "So the shape has 4 sides, and it is not a rectangle."
   ],
-  "why": "It has 4 right angles, and its 2 long sides are longer than its 2 short sides.",
+  "why": "Any closed shape with 4 straight sides has 4 vertices.",
   "say": [
-   "A rectangle has",
-   "2 pairs of equal sides.",
-   "2 long sides",
-   "and 2 short sides."
+   "4 sides and 4 vertices.",
+   "The shape has 4 sides,",
+   "and it is not a rectangle."
   ],
-  "answer": "I drew a rectangle with 2 long sides and 2 short sides, for example 4 by 2."
+  "answer": "Check: 4 straight sides. The corners are not all square.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, {"k": "own", "marks": [["path", "M70 214L320 214L220 64L120 64z", "r"], ["path", "M370 214L520 214L620 64L470 64z", "b"]]}]}
  },
  "youdo-7": {
+  "asks": {"n": 4, "1": "Is every side of this shape straight?"},
   "goal": "We find: why this shape is not a polygon.",
   "steps": [
    "Trace each side with a finger.",
@@ -487,6 +503,7 @@
   "answer": "40 + 30 = 70."
  },
  "warm-1": {
+  "asks": {"n": 4, "1": "Which hour has the short hand gone past?"},
   "goal": "We find: what time the clock shows.",
   "steps": [
    "Count in 5s from 12 to the long hand: 5, 10, 15, 20, 25, 30, 35, 40, 45.",

@@ -164,6 +164,7 @@
   ]
  },
  "wedo-2": {
+  "asks": {"n": 3, "1": "How many equal groups do we make?"},
   "goal": "We find: one fourth of 16.",
   "steps": [
    "There are 16 counters.",
@@ -219,6 +220,7 @@
   ]
  },
  "wedo-3": {
+  "asks": {"n": 3, "0": "How far does the long hand go?"},
   "goal": "We find: how many minutes go by.",
   "steps": [
    "The long hand goes halfway around the clock.",
@@ -402,6 +404,7 @@
   ]
  },
  "youdo-1": {
+  "asks": {"n": 3, "0": "How far does the long hand go?"},
   "goal": "We find: how many minutes go by.",
   "steps": [
    "The long hand goes all the way around the clock.",

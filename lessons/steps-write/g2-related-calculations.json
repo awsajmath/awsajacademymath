@@ -1,5 +1,6 @@
 {
  "pre-0": {
+  "asks": {"n": 4, "2": "Keep counting in 10s from 20. Where do 6 tens end?"},
   "goal": "We find: 6 tens = ?",
   "steps": [
    "Each ten is 10.",
@@ -15,6 +16,7 @@
   "answer": "6 tens is 60."
  },
  "warm-2": {
+  "asks": {"n": 2, "0": "How many hundreds do 10 tens make?"},
   "goal": "We find: 10 tens = ?",
   "steps": [
    "Count in 10s, 1 ten at a time.",
@@ -163,6 +165,7 @@
   "keep": [{"k": "gk", "p": [["nl", 0, 18, 3, {"j": [[0, 3, "+3"], [3, 6, "+3"], [6, 9, "+3"], [9, 12, "+3"], [12, 15, "+3"], [15, 18, "+3"]], "m": {"18": "b"}, "l": 3}], ["eq", "6 × 3 = {b:18}", 38]]}, {"k": "gk", "p": [["grp", 6, 1, {"t": "3 tens", "k": "box"}], ["eq", "6 × 3 tens = {b:18} tens", 38]]}, {"k": "gk", "p": [["grp", 6, 1, {"t": "3 tens", "k": "box"}], ["eq", "6 × 3 = {b:18}", 38], ["eq", "6 × 30 = {b:180}", 38]]}]
  },
  "ido-2": {
+  "asks": {"n": 4, "1": "14 ÷ 2 is 7. What is 14 tens ÷ 2?"},
   "goal": "We find: 14 tens ÷ 2 = ? and 140 ÷ 2 = ?",
   "steps": [
    "We know 14 ÷ 2 = 7.",
@@ -197,6 +200,7 @@
   "keep": [{"k": "gk", "p": [["grp", 5, 1, {"t": "7 tens", "k": "box"}], ["eq", "5 × 70 = {b:350}", 38]]}, {"k": "gk", "p": [["bar", [["", [[1, "7 tens", "b"], [1, "7 tens", "b"], [1, "7 tens", "b"], [1, "7 tens", "b"], [1, "7 tens", "b"]]]], {"top": "35 tens"}], ["eq", "350 ÷ 5 = {b:70}", 38]]}, {"k": "gk", "p": [["bar", [["", [[1, "5 tens", "b"], [1, "5 tens", "b"], [1, "5 tens", "b"], [1, "5 tens", "b"], [1, "5 tens", "b"], [1, "5 tens", "b"], [1, "5 tens", "b"]]]], {"top": "35 tens"}], ["eq", "350 ÷ 7 = {b:50}", 38]]}, {"k": "gk", "p": [["eq", "5 × 70 = {b:350}", 38], ["eq", "350 ÷ 5 = {b:70}", 38], ["eq", "350 ÷ 7 = {b:50}", 38]]}]
  },
  "wedo-2": {
+  "asks": {"n": 4, "1": "20 is 2 tens. How many tens is 3 × 2 tens?"},
   "goal": "We decide: is 3 × 20 = 6?",
   "steps": [
    "3 × 2 = 6 is right.",
@@ -247,6 +251,7 @@
   "answer": "The missing numbers are 70 and 40."
  },
  "youdo-6": {
+  "asks": {"n": 4, "1": "120 is 12 tens. Share it by 4. Is each part 3?"},
   "goal": "We decide: true or false for each one.",
   "steps": [
    "4 × 9 tens = 36 tens = 360. True.",

@@ -107,6 +107,7 @@
   ]
  },
  "wedo-1": {
+  "asks": {"n": 2, "0": "Do the numbers get greater?"},
   "goal": "We find: the missing numbers.",
   "steps": [
    "Start at 66. Count on.",
@@ -165,6 +166,7 @@
   ]
  },
  "wedo-2": {
+  "asks": {"n": 2, "0": "Which are the tens?"},
   "goal": "We find: how many tens and ones.",
   "steps": [
    "1 bundle is 1 ten. 1 stick is 1 one.",
@@ -197,6 +199,7 @@
   ]
  },
  "wedo-3": {
+  "asks": {"n": 2, "1": "Is it flat or round?"},
   "goal": "We find: the shape that can roll.",
   "steps": [
    "Round shapes roll. Shapes with only flat faces slide.",
@@ -229,6 +232,7 @@
   ]
  },
  "youdo-0": {
+  "asks": {"n": 2, "0": "Which ones are the same?"},
   "goal": "We find: the shape that does not belong.",
   "steps": [
    "Look at the shapes: 3 of them are cones.",
@@ -261,6 +265,7 @@
   ]
  },
  "youdo-1": {
+  "asks": {"n": 2, "0": "Which are the tens?"},
   "goal": "We find: how many tens and ones.",
   "steps": [
    "1 bundle is 1 ten. 1 stick is 1 one.",
@@ -293,6 +298,7 @@
   ]
  },
  "youdo-2": {
+  "asks": {"n": 2, "0": "Do the numbers get greater?"},
   "goal": "We find: the missing numbers.",
   "steps": [
    "Start at 87. Count on.",

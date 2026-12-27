@@ -40,6 +40,7 @@
   ]
  },
  "wedo-1": {
+  "asks": {"n": 2, "0": "How many are in each group?"},
   "goal": "We find: how many tens and what number.",
   "steps": [
    "Count the bundles of 10. There are 7 tens.",
@@ -71,6 +72,7 @@
   ]
  },
  "wedo-2": {
+  "asks": {"n": 2, "0": "What number is halfway?"},
   "goal": "We find: which number 38 is closer to.",
   "steps": [
    "Halfway is 35. 38 is more than 35.",
@@ -122,6 +124,7 @@
   ]
  },
  "wedo-3": {
+  "asks": {"n": 2, "0": "Where does the arrow start?"},
   "goal": "We find: the name of the turn.",
   "steps": [
    "Start: the gray arrow points up. End: the red arrow points down.",
@@ -153,6 +156,7 @@
   ]
  },
  "youdo-0": {
+  "asks": {"n": 2, "0": "How many are in each group?"},
   "goal": "We find: how many tens and what number.",
   "steps": [
    "Count the bundles of 10. There are 9 tens.",
@@ -184,6 +188,7 @@
   ]
  },
  "youdo-1": {
+  "asks": {"n": 2, "0": "Where does the arrow start?"},
   "goal": "We find: the name of the turn.",
   "steps": [
    "Start: the gray arrow points left. End: the red arrow points up.",
@@ -255,6 +260,7 @@
   ]
  },
  "youdo-3": {
+  "asks": {"n": 2, "0": "What number is halfway?"},
   "goal": "We find: which number 42 is closer to.",
   "steps": [
    "Halfway is 45. 42 is less than 45.",

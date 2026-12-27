@@ -15,6 +15,7 @@
   "answer": "6 × 4 = 24."
  },
  "warm-1": {
+  "asks": {"n": 6, "2": "Look at 6. Is it 4 or less, or 5 or more?"},
   "goal": "We find: 462 rounded to the nearest 100.",
   "steps": [
    "Circle the hundreds digit: 4.",
@@ -102,6 +103,7 @@
   "answer": "Yes. 5 + 3 and 3 + 5 are both 8."
  },
  "warm-3": {
+  "asks": {"n": 5, "3": "How many of the 4 parts are shaded now?"},
   "goal": "We find: which fraction is equal to 1/2?",
   "steps": [
    "1/2 is 1 of 2 equal parts.",
@@ -119,6 +121,7 @@
   "keep": [{"k": "gk", "p": [["opt", ["2/4", "2/3", "1/3"], {}]]}, 0, {"k": "gk", "p": [["fr", [[1, 2, "1/2"], [0, 4, ""]]]]}, {"k": "gk", "p": [["fr", [[1, 2, "1/2"], [2, 4, "2/4", "g"]]]]}, {"k": "gk", "p": [["fr", [[1, 2, "1/2"], [2, 4, "2/4", "g"]]], ["eq", "1/2 = {b:2/4}", 36], ["opt", [["2/4", "now"], "2/3", "1/3"], {}]]}]
  },
  "wedo-0": {
+  "asks": {"n": 5, "3": "Why do the other subtractions not check it?"},
   "goal": "We find: all the subtractions that check 271 + 516 = 787.",
   "steps": [
    "787 is the whole. 271 and 516 are the parts.",
@@ -137,6 +140,7 @@
   "keep": [0, {"k": "gk", "p": [["bar", [["", [[271, "271", "r"], [516, "516", "b"]]]], {"top": "787"}], ["eq", "787 − 271 = {b:516}", 36]]}, {"k": "gk", "p": [["bar", [["", [[271, "271", "r"], [516, "516", "b"]]]], {"top": "787"}], ["eq", "787 − 516 = {b:271}", 36]]}, {"k": "gk", "p": [["bar", [["", [[271, "271", "r"], [516, "516", "b"]]]], {"top": "787"}], ["opt", ["787 − 271", ["516 − 271", "now"], ["271 − 787", "now"], "787 − 516"], {"per": 2}]]}, {"k": "gk", "p": [["bar", [["", [[271, "271", "r"], [516, "516", "b"]]]], {"top": "787"}], ["opt", ["787 − 271", "516 − 271", "271 − 787", "787 − 516"], {"per": 2}], ["eq", "787 − 271 = {b:516}", 28], ["eq", "787 − 516 = {b:271}", 28]]}]
  },
  "wedo-1": {
+  "asks": {"n": 5, "3": "Do the other 2 add only parts, or the whole again?"},
   "goal": "We find: all the additions that check 2,364 − 1,202 = 1,162.",
   "steps": [
    "2,364 is the whole. 1,202 and 1,162 are the parts.",
@@ -155,6 +159,7 @@
   "keep": [0, {"k": "gk", "p": [["bar", [["", [[1202, "1,202", "r"], [1162, "1,162", "b"]]]], {"top": "2,364"}], ["eq", "1,162 + 1,202 = {b:2,364}", 36]]}, {"k": "gk", "p": [["bar", [["", [[1202, "1,202", "r"], [1162, "1,162", "b"]]]], {"top": "2,364"}], ["eq", "1,202 + 1,162 = {b:2,364}", 36]]}, {"k": "gk", "p": [["bar", [["", [[1202, "1,202", "r"], [1162, "1,162", "b"]]]], {"top": "2,364"}], ["opt", [["2,364 + 1,202", "now"], "1,162 + 1,202", ["2,364 + 1,162", "now"], "1,202 + 1,162"], {"per": 2}]]}, {"k": "gk", "p": [["bar", [["", [[1202, "1,202", "r"], [1162, "1,162", "b"]]]], {"top": "2,364"}], ["opt", ["2,364 + 1,202", "1,162 + 1,202", "2,364 + 1,162", "1,202 + 1,162"], {"per": 2}], ["eq", "1,162 + 1,202 = {b:2,364}", 28], ["eq", "1,202 + 1,162 = {b:2,364}", 28]]}]
  },
  "youdo-2": {
+  "asks": {"n": 4, "1": "Which choice takes a part away from the whole?"},
   "goal": "We find: which subtraction checks 1,574 + 3,432 = 5,006?",
   "steps": [
    "5,006 is the whole. 1,574 and 3,432 are the parts.",
@@ -347,6 +352,7 @@
   "fill": ["2,160", "2,403", "4,563", "2,403", "2,160", "4,563", "4,563", "2,160", "2,403", "4,563", "2,403", "2,160"]
  },
  "ido-1": {
+  "asks": {"n": 5, "1": "There are 0 tens. What can we exchange?"},
   "goal": "We decide: is 1,319 + 4,484 = 5,803 correct?",
   "steps": [
    "The whole is 5,803. Take away one part: 4,484.",
@@ -414,6 +420,7 @@
   "fill": ["5,996"]
  },
  "youdo-0": {
+  "asks": {"n": 4, "1": "Can we take 6 tens from 3 tens?"},
   "goal": "We decide: is 371 + 465 = 836 correct?",
   "steps": [
    "The whole is 836. Take away one part: 465.",
@@ -446,6 +453,7 @@
   "fill": ["371"]
  },
  "youdo-1": {
+  "asks": {"n": 4, "1": "Which 2 numbers do we add to check?"},
   "goal": "We decide: is 567 − 152 = 415 correct?",
   "steps": [
    "The whole is 567. The parts are 152 and 415.",
@@ -512,6 +520,7 @@
   "keep": [{"k": "bar", "rows": [{"parts": [[2317, "2,317", "b"], [1195, "1,195", "g"]], "top": "3,412 ?"}]}, {"k": "col", "op": "+", "rows": ["2,317", "1,195"], "ans": "___2", "heads": true, "hi": [0], "carry": {"1": "1"}}, {"k": "col", "op": "+", "rows": ["2,317", "1,195"], "ans": "_512", "heads": true, "hi": [1, 2], "carry": {"1": "1", "2": "1"}}, {"k": "col", "op": "+", "rows": ["2,317", "1,195"], "ans": "3,512", "heads": true, "carry": {"1": "1", "2": "1"}}, [{"k": "eq", "rows": [["3,512", "the check"], ["3,412", "what Mo started with"]], "h": 210}, {"k": "gk", "p": [["opt", ["Yes", ["No", "now"]], {"per": 2}]]}]]
  },
  "youdo-8": {
+  "asks": {"n": 4, "2": "How do we find one part from the whole?"},
   "goal": "We find: the 4 facts for the bar.",
   "steps": [
    "The whole is 5,794. The parts are 2,740 and 3,054.",

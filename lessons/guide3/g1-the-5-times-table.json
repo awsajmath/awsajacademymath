@@ -147,11 +147,11 @@
   },
   {
    "n": 17,
-   "say": "Count in 5s. Then take away from 50.",
-   "ask": "How much do the sandwiches cost?",
+   "say": "Count in 5s. Stop at 30.",
+   "ask": "Does Ali have enough money?",
    "look_for": {
-    "right": "6 sandwiches cost 30 dh. Change: 20 dh · 9 sandwiches cost 45 dh. Change: 5 dh. Ali can buy 1 to 9 sandwiches.",
-    "mistake": "Buys 10 sandwiches. Then there is no change."
+    "right": "4 × 5 dh = 20 dh · 6 × 5 dh = 30 dh. Ali can buy 1, 2, 3, 4, 5 or 6 sandwiches.",
+    "mistake": "Writes 7 or more. That costs more than 30 dh."
    }
   },
   {
@@ -159,7 +159,7 @@
    "say": "Mark your own work with a colored pen.",
    "ask": "What is 11 × 5?",
    "look_for": {
-    "right": "1: 10 · 2: 20 · 3: 55 · 7 · 0 · 2 · 4: 6 sandwiches cost 30 dh. Change: 20 dh · 9 sandwiches cost 45 dh. Change: 5 dh. Ali can buy 1 to 9 sandwiches.",
+    "right": "1: 10 · 2: 20 · 3: 55 · 7 · 0 · 2 · 4: 4 × 5 dh = 20 dh · 6 × 5 dh = 30 dh. Ali can buy 1, 2, 3, 4, 5 or 6 sandwiches.",
     "mistake": "3: writes 50 for 11 × 5: stops at 10 fives."
    }
   },

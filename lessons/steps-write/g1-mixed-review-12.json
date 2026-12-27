@@ -53,6 +53,7 @@
   ]
  },
  "wedo-1": {
+  "asks": {"n": 3, "1": "What does 3 need to make 10?"},
   "goal": "We find: how many more make 50.",
   "steps": [
    "43 has 3 ones.",
@@ -111,6 +112,7 @@
   ]
  },
  "wedo-2": {
+  "asks": {"n": 3, "0": "Where do we start to count?"},
   "goal": "We find: how many triangles make the hexagon.",
   "steps": [
    "Put a mark on 1 small shape.",
@@ -208,6 +210,7 @@
   ]
  },
  "youdo-0": {
+  "asks": {"n": 3, "0": "How many minutes are in 1 hour?"},
   "goal": "We find: how many minutes are left.",
   "steps": [
    "1 hour is 60 minutes.",
@@ -261,6 +264,7 @@
   ]
  },
  "youdo-1": {
+  "asks": {"n": 3, "0": "Where do we start to count?"},
   "goal": "We find: how many squares make the shape.",
   "steps": [
    "Put a mark on 1 small shape.",
@@ -305,6 +309,7 @@
   ]
  },
  "youdo-2": {
+  "asks": {"n": 3, "1": "What does 5 need to make 10?"},
   "goal": "We find: how many more make 70.",
   "steps": [
    "65 has 5 ones.",

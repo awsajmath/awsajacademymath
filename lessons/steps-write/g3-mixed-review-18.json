@@ -1,5 +1,6 @@
 {
  "wedo-0": {
+  "asks": {"n": 3, "0": "How many parts make 1 whole?"},
   "goal": "We find: the fraction that is shaded.",
   "steps": [
    "1 whole bar has 4 equal parts. That is the bottom number.",

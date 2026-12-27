@@ -20,6 +20,12 @@ const done = async (p, n) => { ok(!p.errs.length, n + ': page errors ' + p.errs)
 const view = p => p.evaluate(async () => { const D = await AwsajProgressPage.loadAll(), T = AwsajTeaching; return T.store.get().groups.map(g => { const v = T.view(g, D), A = T.assess(v, D), P = T.plan(v);
   return { C: v.C.name, a: v.C.a, z: v.C.z, all: A.all.filter(x => x.req).map(x => ({ d: x.date, n: x.name, s: x.state, prev: !!x.prev })), on: Object.keys(P.on).map(d => [d, P.on[d].date]), first: (v.seq.find(q => !q.pre) || {}).date }; }); });
 const jobs = [
+  // second check, 27 Dec: the strand page counts to the same days as My Teaching, and shows only the assessments that group takes
+  async () => { for (const [own, st, day, title, dom] of [[1, 'fractions-decimals-percentages', 'Wed 3 Mar', 'End of the strand: strand retest', false], [1, 'counting-place-value', 'Sun 17 Jan', 'End of the strand: strand retest', false], [0, 'fractions-decimals-percentages', 'Tue 16 Feb', 'End of the domain, test 1: strand retest', true]]) {
+    const p = await open('2027-01-11', [G({ strand: st })], { awsaj_setup_v2: JSON.stringify({ s1: 1, s2: 1, s4: 1, sched: own ? 'pathway' : 'grade' }) });
+    await p.goto(B + 'lessons/intervention/' + st + '/'); await p.waitForSelector('.pwp-line'); await p.waitForFunction(d => (document.querySelector('[data-end-day="1"]') || {}).textContent === d, day, { timeout: 8000 }).catch(() => {});
+    const r = await p.evaluate(() => ({ d: document.querySelector('[data-end-day="1"]').textContent, t: document.querySelector('[data-end-title]').textContent, dom: !!document.querySelector('[data-domain-test]').offsetHeight, line: document.querySelector('.pwp-line').innerText }));
+    ok(r.d === day && r.t === title && r.dom === dom && r.line.includes(day), 'strand page ' + st + (own ? ' own weeks' : ' grade') + ': ' + JSON.stringify(r)); await done(p, 'strand page'); } },
   async () => { // #10: the group moved from Fractions to Geometry on 18 Feb
     const p = await open('2027-02-21', [G({ strand: 'geometry', ok: { 'd:4': 1 }, was: [{ u: '2027-02-18', path: 'iv', grade: '', pace: 'Standard', strand: 'fractions-decimals-percentages', start: 'G2', follow: 'G4' }] })]);
     const [v] = await view(p), n = v.all.map(x => x.n).join(' | ');
@@ -31,9 +37,9 @@ const jobs = [
     const k = await p.evaluate(async () => { const D = await AwsajProgressPage.loadAll(), T = AwsajTeaching, g = T.store.get().groups[0], A = T.assess(T.view(g, D), D); const x = A.all.find(x => /retest/i.test(x.name) && /Fractions/.test(x.name)); if (x) T.store.patch(g.id, { given: { [x.key]: 'g' } }); const h = T.store.get().groups[0], B = T.assess(T.view(h, D), D); return { k: x && x.key, up: B.up && B.up.name, todo: B.all.filter(y => !y.state && /retest.*Fractions/i.test(y.name)).length }; });
     ok(k.k && !k.todo && !/retest.*Fractions/i.test(k.up || ''), '#10 a retest marked given stays given: ' + JSON.stringify(k)); await done(p, '#10 given');
   },
-  async () => { // #11: no lesson is planned on a required assessment's day; no lesson before its own calendar day
+  async () => { // #11 (Bears must first give the new strand's Form A, audit #42: no lessons yet): no lesson is planned on a required assessment's day; no lesson before its own calendar day
     for (const day of ['2027-01-03', '2027-02-14']) { const p = await open(day, [G({}), G({ id: 'g2', name: 'Lions', path: 'grade', grade: 'G4', strand: '', start: '', follow: '' }), G({ id: 'g3', name: 'Bears', strand: 'multiplication-division-operations', start: 'G1', follow: 'G3' })]);
-      const V = await view(p); V.forEach((v, i) => { const T = v.all.filter(x => !x.s && x.d >= day).map(x => x.d); ok(v.on.length > 0 && !v.on.some(([d]) => T.includes(d)), `#11 ${day} group ${i + 1}: a lesson on an assessment day ${JSON.stringify(v.on.filter(([d]) => T.includes(d)))}`); ok(!v.on.some(([d, q]) => q && q > d), `#11 ${day} group ${i + 1}: a lesson before its day`); });
+      const V = await view(p); V.forEach((v, i) => { const T = v.all.filter(x => !x.s && x.d >= day).map(x => x.d); ok((v.on.length > 0 || i === 2) && !v.on.some(([d]) => T.includes(d)), `#11 ${day} group ${i + 1}: a lesson on an assessment day ${JSON.stringify(v.on.filter(([d]) => T.includes(d)))}`); ok(!v.on.some(([d, q]) => q && q > d), `#11 ${day} group ${i + 1}: a lesson before its day`); });
       await done(p, '#11 ' + day); }
   },
   async () => { // #24: Grade 4 Geometry, all three pacings

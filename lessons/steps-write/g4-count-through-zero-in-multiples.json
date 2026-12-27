@@ -46,6 +46,7 @@
   "answer": "20 ÷ 4 = 5."
  },
  "ido-1": {
+  "asks": {"n": 4, "1": "How much more is each number than the one before?"},
   "goal": "We find: the step and the next 3 numbers.",
   "steps": [
    "Read the numbers you know: −8, −6, −4.",
@@ -63,6 +64,7 @@
   "pic": {"first": 1, "make": [["Put the cards −8, −6 and −4 in a row.", {"k": "cards", "items": ["−8", "−6", "−4"], "now": [], "w": 6}], ["Go from −8 to −6. Is it more or less? How much?", {"k": "cards", "items": ["−8", "−6", "−4"], "now": [0, 1], "w": 6}], ["It is 2 more. Put 3 more cards. Go 2 more each time.", {"k": "cards", "items": ["−8", "−6", "−4", "?", "?", "?"], "now": [3, 4, 5], "w": 6}]], "see": [["Look at the line. Which 3 numbers do we know?", {"k": "line", "lo": -8, "hi": 2, "step": 2, "lab": [-8, -6, -4], "ask": [-2, 0, 2]}], ["Jump from −8 to −6. How big is the jump?", {"k": "line", "lo": -8, "hi": 2, "step": 2, "lab": [-8, -6, -4], "ask": [-2, 0, 2], "jumps": [[-8, -6, "?"]]}], ["Each jump is 2 more. Keep the same jump through 0.", {"k": "line", "lo": -8, "hi": 2, "step": 2, "lab": [-8, -6, -4], "ask": [-2, 0, 2], "jumps": [[-8, -6, "+2"], [-6, -4, "+2"], [-4, -2, "+2"], [-2, 0, "+2"], [0, 2, "+2"]]}]], "write": [{"k": "line", "lo": -8, "hi": 2, "step": 2, "lab": [-8, -6, -4], "ask": [-2, 0, 2]}, {"k": "line", "lo": -8, "hi": 2, "step": 2, "lab": [-8, -6, -4], "jumps": [[-8, -6, "+2"], [-6, -4, "+2"]], "ask": [-2, 0, 2]}, {"k": "line", "lo": -8, "hi": 2, "step": 2, "lab": [-8, -6, -4], "jumps": [[-8, -6, "+2"], [-6, -4, "+2"], [-4, -2, "+2"], [-2, 0, "+2"], [0, 2, "+2"]], "ask": [-2, 0, 2]}, {"k": "line", "lo": -8, "hi": 2, "step": 2, "lab": 2, "jumps": [[-4, -2, "+2"], [-2, 0, "+2"], [0, 2, "+2"]]}]}
  },
  "warm-2": {
+  "asks": {"n": 6, "2": "Look at 7. Is it 4 or less, or 5 or more?"},
   "goal": "We find: 347 rounded to the nearest 10.",
   "steps": [
    "Circle the tens digit: 4.",
@@ -99,6 +101,7 @@
   "answer": "653 − 248 = 405."
  },
  "exit-0": {
+  "asks": {"n": 5, "1": "How much do we go down from 8 to 4?"},
   "goal": "We find: the missing numbers counting back in 4s.",
   "steps": [
    "Read the numbers you know in order: 8, 4.",
@@ -123,6 +126,7 @@
   "keep": [{"k": "line", "lo": -12, "hi": 8, "step": 4, "lab": [4, 8], "ask": [0, -4, -8, -12], "ring": [4, 8]}, {"k": "line", "lo": -12, "hi": 8, "step": 4, "lab": [4, 8], "ask": [0, -4, -8, -12], "jumps": [[8, 4, "−4"]]}, {"k": "line", "lo": -12, "hi": 8, "step": 4, "lab": [0, 4, 8], "ask": [-4, -8, -12], "jumps": [[8, 4, "−4"], [4, 0, "−4"], [0, -4, "−4"], [-4, -8, "−4"], [-8, -12, "−4"]]}, {"k": "line", "lo": -12, "hi": 8, "step": 4, "ask": [], "jumps": [[8, 4, "−4"], [4, 0, "−4"], [0, -4, "−4"], [-4, -8, "−4"], [-8, -12, "−4"]]}, [{"k": "line", "lo": -12, "hi": 8, "step": 4, "jumps": [[8, 4, "−4"], [4, 0, "−4"], [0, -4, "−4"], [-4, -8, "−4"], [-8, -12, "−4"]], "ring": [0, -4, -8, -12]}, {"k": "gk", "p": [["eq", "8, 4, {b:0}, {b:−4}, {b:−8}, {b:−12}", 34]]}]]
  },
  "exit-1": {
+  "asks": {"n": 5, "1": "How much do the numbers go up each time?"},
   "goal": "We find: the next 3 numbers after −20, −15, −10.",
   "steps": [
    "Read the numbers you know in order: −20, −15, −10.",
@@ -142,6 +146,7 @@
   "keep": [{"k": "line", "lo": -20, "hi": 5, "step": 5, "lab": [-20, -15, -10], "ask": [-5, 0, 5]}, {"k": "line", "lo": -20, "hi": 5, "step": 5, "lab": [-20, -15, -10], "jumps": [[-20, -15, "+5"], [-15, -10, "+5"]], "ask": [-5, 0, 5]}, {"k": "line", "lo": -20, "hi": 5, "step": 5, "lab": [-20, -15, -10], "jumps": [[-20, -15, "+5"], [-15, -10, "+5"], [-10, -5, "+5"], [-5, 0, "+5"], [0, 5, "+5"]], "ask": [-5, 0, 5]}, [{"k": "line", "lo": -20, "hi": 5, "step": 5, "lab": [-20, -15, -10], "jumps": [[-20, -15, "+5"], [-15, -10, "+5"], [-10, -5, "+5"], [-5, 0, "+5"], [0, 5, "+5"]], "ask": [-5, 0, 5]}, {"k": "eq", "rows": ["below 0: use −"], "size": 30}], {"k": "line", "lo": -20, "hi": 5, "step": 5, "lab": 5, "jumps": [[-10, -5, "+5"], [-5, 0, "+5"], [0, 5, "+5"]]}]
  },
  "ido-0": {
+  "asks": {"n": 5, "3": "What sign do the numbers below 0 have?"},
   "goal": "We find: the missing numbers counting back in 2s.",
   "steps": [
    "Read the numbers you know in order: 8, 6, 4, 2, 0.",
@@ -159,6 +164,7 @@
   "answer": "−2, −4, −6, −8"
  },
  "ido-2": {
+  "asks": {"n": 5, "2": "We jump back 5 from 2. How can we stop at zero first?"},
   "goal": "We find: the next 3 numbers counting back in 5s from 2.",
   "steps": [
    "Start at 2.",
@@ -193,6 +199,7 @@
   "answer": "−1"
  },
  "wedo-0": {
+  "asks": {"n": 5, "1": "How much do the numbers go down each time?"},
   "goal": "We find: the missing numbers counting back in 3s.",
   "steps": [
    "Read the numbers you know in order: 6, 3, 0.",
@@ -210,6 +217,7 @@
   "answer": "−3, −6, −9, −12"
  },
  "youdo-0": {
+  "asks": {"n": 5, "1": "How do the numbers change from 6 to 4 to 2?"},
   "goal": "We find: the missing numbers counting back in 2s.",
   "steps": [
    "Read the numbers you know in order: 6, 4, 2, −8.",
@@ -227,6 +235,7 @@
   "answer": "0, −2, −4, −6"
  },
  "youdo-1": {
+  "asks": {"n": 5, "1": "How much do we go up for each box?"},
   "goal": "We find: the missing numbers counting on in 4s.",
   "steps": [
    "Read the numbers you know in order: −16, −12, 0, 8.",
@@ -246,6 +255,7 @@
   "seePics": [{"k": "line", "lo": -16, "hi": 8, "step": 4, "lab": [-16, -12, -8, -4, 0, 4, 8], "ask": [-8, -4, 4], "ring": [-16, -12, 0, 8]}, {"k": "line", "lo": -16, "hi": 8, "step": 4, "lab": [-16, -12, -8, -4, 0, 4, 8], "jumps": [[-16, -12, "+4"]], "ask": [-8, -4, 4]}, {"k": "line", "lo": -16, "hi": 8, "step": 4, "lab": [-16, -12, -8, -4, 0, 4, 8], "jumps": [[-12, -8, "+4"], [-8, -4, "+4"], [0, 4, "+4"]], "ask": [-8, -4, 4]}, {"k": "line", "lo": -16, "hi": 8, "step": 4, "lab": [-16, -12, -8, -4, 0, 4, 8], "jumps": [[-12, -8, "+4"], [-8, -4, "+4"], [0, 4, "+4"]], "ask": [-8, -4, 4], "shade": [[-16, 0, "b"]]}, {"k": "line", "lo": -16, "hi": 8, "step": 4, "lab": [-16, -12, -8, -4, 0, 4, 8], "jumps": [[-16, -12, "+4"], [-12, -8, "+4"], [-8, -4, "+4"], [-4, 0, "+4"], [0, 4, "+4"], [4, 8, "+4"]], "ask": [-8, -4, 4]}]
  },
  "youdo-2": {
+  "asks": {"n": 5, "1": "How much more is each number than the one before?"},
   "goal": "We find: the next 3 numbers after −16, −14, −12.",
   "steps": [
    "Read the numbers you know in order: −16, −14, −12.",
@@ -306,6 +316,7 @@
   }
  },
  "wedo-1": {
+  "asks": {"n": 4, "1": "Do the numbers get bigger or smaller each time?"},
   "goal": "We find: the next 3 numbers, and the way we count.",
   "steps": [
    "−22 to −24 is 2 less. −24 to −26 is 2 less.",
@@ -343,6 +354,7 @@
   }
  },
  "wedo-2": {
+  "asks": {"n": 5, "1": "Which number is 3 more than −1?"},
   "goal": "We decide: does −7, −4, −1, 2, 5 count forward in 3s?",
   "steps": [
    "−7 + 3 = −4. −4 + 3 = −1.",
@@ -436,6 +448,7 @@
   }
  },
  "youdo-6": {
+  "asks": {"n": 4, "1": "Which jump did Tariq get wrong?"},
   "boxes": ["−3", "−7"],
   "goal": "We find: Tariq's mistake and the correct count.",
   "steps": [

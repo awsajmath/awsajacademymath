@@ -146,6 +146,8 @@
     // Practice builds a whole page of that type at that level (no Print here: Print is only in the whole-set menu)
     const c = m.part === 'warm' && WS.cur[m.q], j = m.lad && c && c.j != null ? c.j : null;
     if (k === 'practice') return practice(m, j, c ? c.p : null);
+    // a multiply or divide fact: the new numbers go in the slide itself (newnums.js, Tim 27 Dec); the rest, and the PDF view, open big
+    const NN = window.AwsajNewNums; if (NN && P.nav.mode() === 'slides' && NN.can(m)) { if (c && !c.inl) WS.drop(m.q); if (NN.go(m, k)) return; }
     show(m, k, m.lad ? j : m.tier);              // from the problem shown: its own level
   }
   // the problem's ladder (lessons/regen/ladder.js): Prerequisite levels, its own type's levels, Enrichment levels
@@ -293,7 +295,7 @@ fitAll();addEventListener('resize',fitAll);if(document.fonts)document.fonts.read
   const warmItems = () => R.list.filter(m => m.part === 'warm' && m.slide && m.slide.el);
   // the set's name: "Lesson set", "Harder set: each problem 1 level up", "Same level, new numbers" ...
   function setName() {
-    const own = Object.keys(WS.cur).length;
+    const own = Object.keys(WS.cur).length + Object.keys(WS.inl || {}).length;
     if (!own) return 'Lesson set';
     if (!WS.made) return own + ' problem' + (own > 1 ? 's' : '') + ' made again';
     const a = Math.abs(WS.k), lv = a + ' level' + (a > 1 ? 's' : '');
@@ -327,14 +329,17 @@ fitAll();addEventListener('resize',fitAll);if(document.fonts)document.fonts.read
   }
   async function warmSet(k) {
     if (k === 'print') return printSet();
+    const NN = window.AwsajNewNums;
     let Rg; try { Rg = await engine(); } catch (e) { return toast('The problem maker did not load.'); }
-    if (k === 'reset') { WS.k = 0; WS.made = false; const old = WS.cur; WS.cur = {}; Object.keys(old).forEach(q => drawWarm(q)); return labelSet(); }
+    if (k === 'reset') { if (NN) NN.changed().filter(q => /^warm-/.test(q)).forEach(q => NN.restore(q)); WS.k = 0; WS.made = false; const old = WS.cur; WS.cur = {}; Object.keys(old).forEach(q => drawWarm(q)); return labelSet(); }
     const nk = WS.k + (k === 'easier' ? -1 : k === 'harder' ? 1 : 0), code = 'v' + (9000 + WS.n + 1), made = {};   // the set's version: v9001, v9002 ...
     const old = WS.cur;
     let moved = 0;
     for (const m of warmItems()) {
       const Ld = ladderOf(m, Rg);
       try {
+        // a multiply or divide fact gets its new numbers in the lesson's own box (newnums.js), as from its own button
+        if (NN && NN.can(m)) { if (k !== 'same' && !NN.has(m, k)) { if (WS.inl[m.q]) WS.inl[m.q].same = true; } else if (NN.go(m, k)) moved++; continue; }
         if (Ld) {
           // at the end of its ladder a problem stays as it is (Tim, 6 Dec: a small "same" tag on it)
           const j = Math.max(0, Math.min(Ld.levels.length - 1, Ld.at + nk)), was = old[m.q] ? old[m.q].j : Ld.at;
@@ -351,6 +356,15 @@ fitAll();addEventListener('resize',fitAll);if(document.fonts)document.fonts.read
     labelSet();
   }
   // a box made again on its own: it shows in the set (on the slide, the answers slide and the sheet)
+  // a box with new numbers in the slide itself (newnums.js; p null = the lesson's own again): on the student sheet too, as before
+  WS.inl = {};
+  R.inSlide = (m, p) => {
+    if (m.part !== 'warm') return;
+    if (p) { const c = m.slide.el.cloneNode(true); c.querySelectorAll('.badge, .pm, .nnb, .wtag, .rgw-same, .rgw-p, .answer, .wansv, .kd.ans').forEach(x => x.remove());
+      const t = c.querySelector('.wtxt'), v = c.querySelector('.wvis'); [t, v, ...(v ? v.querySelectorAll('svg') : [])].forEach(x => x && x.removeAttribute('style'));
+      WS.inl[m.q] = { html: (t ? t.outerHTML : '') + (v ? v.outerHTML : ''), code: 'n' + p.key }; } else delete WS.inl[m.q];
+    drawSheetWarm(m); labelSet(); };
+  WS.drop = q => { delete WS.cur[q]; drawWarm(q); labelSet(); };
   WS.put = (m, p, j) => { WS.cur[m.q] = { p, j, Ld: m.L || null }; WS.made = true; drawWarm(m.q); labelSet(); };
   function labelSet() {
     if (!WS.el) return;
@@ -364,8 +378,8 @@ fitAll();addEventListener('resize',fitAll);if(document.fonts)document.fonts.read
   }
   // Tim, 6 Dec: a small "same" tag on each box the new set did not change (the end of its ladder, or no ladder), on the
   // slide and on the student sheet (it prints); the Print set page has it too
-  const isSame = i => { if (!WS.made || !Object.keys(WS.cur).length) return false;
-    const m = R.list.find(x => x.part === 'warm' && x.n === i), c = m && WS.cur[m.q]; return !c || !!c.same; };
+  const isSame = i => { if (!WS.made || !Object.keys(WS.cur).length && !Object.keys(WS.inl).length) return false;
+    const m = R.list.find(x => x.part === 'warm' && x.n === i), c = m && WS.cur[m.q]; const n = m && WS.inl[m.q]; return n ? !!n.same : !c || !!c.same; };
   const sameTag = () => '<span class="rgw-same" title="The new set did not change this problem">same</span>';
   function tagSame() {
     const wu = P.slides.find(s => s.dataset.sec === 'Warm-up' && s.querySelector('.w4grid') && !s.querySelector('.aval'));
@@ -386,6 +400,7 @@ fitAll();addEventListener('resize',fitAll);if(document.fonts)document.fonts.read
   // one box: the new problem in place of the lesson's (the box's number and buttons stay); without one, the lesson's back
   function drawWarm(q) {
     const m = R.list.find(x => x.q === q); if (!m || !m.slide) return;
+    if (window.AwsajNewNums && AwsajNewNums.changed(q)) AwsajNewNums.restore(q);   // the set's problem takes the box: the numbers put in the slide go
     const c = WS.cur[q], i = m.n;
     const swap = (box, keep, key) => {
       if (!box) return;
@@ -407,7 +422,7 @@ fitAll();addEventListener('resize',fitAll);if(document.fonts)document.fonts.read
       box.appendChild(d);
       fitBox(box, d);
     };
-    swap(m.slide.el, k => k.matches('.badge, .pm, .rgb, .rgw-same'), false);
+    swap(m.slide.el, k => k.matches('.badge, .pm, .nnb, .rgb, .rgw-same'), false);
     swap(answersCells()[i], k => k.matches('.badge'), true);
     drawSheetWarm(m);
   }
@@ -436,13 +451,13 @@ fitAll();addEventListener('resize',fitAll);if(document.fonts)document.fonts.read
   // the set's name over the warm-up
   function drawSheetWarm(m) {
     const pages = P.sheetPages ? P.sheetPages() : [], e = (P.sheetMap || []).find(x => x.q === m.q && pages[x.p]); if (!e) return;
-    const pg = pages[e.p].el, c = WS.cur[m.q];
+    const pg = pages[e.p].el, n = WS.inl[m.q], c = WS.cur[m.q] || n;
     let o = pg.querySelector(`.rgw-sheet[data-q="${m.q}"]`);
     if (!c) { if (o) o.remove(); fitSheetWarm(); return; }
     if (!o) { o = document.createElement('div'); o.className = 'rgw-sheet'; o.dataset.q = m.q; pg.insertBefore(o, pg.querySelector('canvas.sink'));
       Object.assign(o.style, { left: (e.l * 100) + '%', top: (e.t * 100) + '%', width: ((e.r - e.l) * 100) + '%', height: ((e.b - e.t) * 100) + '%' }); }
-    o.innerHTML = `<b class="rgw-sn">${m.n + 1}</b>` + cardHTML(c.p, false);
-    o.dataset.code = c.p.code;
+    o.innerHTML = `<b class="rgw-sn">${m.n + 1}</b>` + (n ? `<div class="rgw-cw"><div class="rgv rgw-v rgw-inl"><div class="rg-body">${n.html}</div></div></div>` : cardHTML(c.p, false));
+    o.dataset.code = n ? n.code : c.p.code;
     fitSheetWarm();
   }
   // print: the page is 210 mm (794 px) wide, not its width on screen: the cards are scaled for it
@@ -474,7 +489,7 @@ fitAll();addEventListener('resize',fitAll);if(document.fonts)document.fonts.read
     const items = cells.map((cell, i) => {
       const m = ws.find(x => x.n === i), c = m && WS.cur[m.q];
       if (c) return { p: c.p, same: isSame(i) };
-      const cl = cell.cloneNode(true); cl.querySelectorAll('.badge, .pm, .rgb, .rgw-same, .wtag, .rgw-p, button, .answer, .wansv').forEach(x => x.remove());
+      const cl = cell.cloneNode(true); cl.querySelectorAll('.badge, .pm, .nnb, .rgb, .rgw-same, .wtag, .rgw-p, button, .answer, .wansv').forEach(x => x.remove());
       const fi = cl.querySelector('.fillin'); if (fi) cl.innerHTML = fi.innerHTML;   // the slide's own scaled frame stays on the slide
       cl.querySelectorAll('.wtxt, .wside, .wvis, .wvis > svg, .wvis > img').forEach(x => x.removeAttribute('style'));
       const own = cl.innerHTML.replace(/\d+<b class="gdp">\.<\/b>\d+/g, '<span class="mglue">$&</span>');   // a decimal stays on one line
@@ -527,6 +542,7 @@ fitAll();addEventListener('resize',fitAll);if(document.fonts)document.fonts.read
   }
   // the sheet view loads after the set was made (or again): each made box gets its place on the sheet
   function syncSheetWarm() {
+    Object.keys(WS.inl).forEach(q => { const m = R.list.find(x => x.q === q), e = (P.sheetMap || []).find(x => x.q === q), pg = e && (P.sheetPages ? P.sheetPages() : [])[e.p], o = pg && pg.el.querySelector(`.rgw-sheet[data-q="${q}"]`); if (pg && m && (!o || o.dataset.code !== WS.inl[q].code)) drawSheetWarm(m); });
     if (!Object.keys(WS.cur).length) return;
     const pg0 = (P.sheetPages ? P.sheetPages() : []).find(pg => pg && pg.el && pg.el.querySelector('.rgw-sheet, .rgw-slbl'));
     if (pg0 && !pg0.el.querySelector('.rgw-ssame') && [0, 1, 2, 3].some(isSame)) tagSame();

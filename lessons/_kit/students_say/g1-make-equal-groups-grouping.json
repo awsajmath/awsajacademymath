@@ -18,7 +18,6 @@
   "78c7ea687b": "I circle *2* at a time / until none are left. | 12 in groups of 2 / is [6] groups.",
   "9c3888d8fb": "I count / the *groups* of 4. | 4, 8, 12. / 12 ÷ 4 = [3].",
   "dc51159559": "Each *jump of 2* / is 1 group of 2. | [10] jumps reach 20. / 20 ÷ 2 = [10].",
-  "6e989ec7ea": "I count in *10s* to 50. / I count the groups. | 10, 20, 30, 40, 50. / [5] groups of 10 make 50. / It is [true].",
   "dc71f222a1": "*2 on each* plate. / I count the plates. | There are [6] plates. / 12 ÷ 2 = [6].",
   "50c9a762fd": "I circle *3* at a time / until none are left. | 18 in groups of 3 / is [6] groups. / 18 ÷ 3 = [6].",
   "d7caa74a64": "*2 in each* pot. / I count in 2s to 24. | There are [12] pots. / 24 ÷ 2 = [12].",
@@ -31,6 +30,7 @@
   "aedf87fef6": "30 makes *equal groups* / of many sizes. | [No]. 30 makes groups / of [2], [3], [6] / and [15] too.",
   "5667fe17fb": "I circle *3* at a time / until none are left. | 3, 6, 9, 12, 15. / There are [5] groups. / 15 ÷ 3 = [5].",
   "a26adbf093": "The card is the number / in each *group*. | 20 ÷ [2] = [10]",
-  "82a9e7a48c": "Count in 5s: / 5 cubes for each tower. | [15] ÷ 5 = [3] towers"
+  "82a9e7a48c": "Count in 5s: / 5 cubes for each tower. | [15] ÷ 5 = [3] towers",
+  "ca9b2f9568": "I count in *10s* to 50. / I count the groups. | 10, 20, 30, 40, 50. / [5] groups of 10 make 50. / It is [true]."
  }
 }

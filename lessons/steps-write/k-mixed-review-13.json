@@ -99,6 +99,7 @@
   ]
  },
  "wedo-1": {
+  "asks": {"n": 2, "0": "How many are in each box?"},
   "goal": "We find: how many dates in all.",
   "steps": [
    "Each box has 10. Count in 10s.",
@@ -130,6 +131,7 @@
   ]
  },
  "wedo-2": {
+  "asks": {"n": 2, "1": "Is anyone left out?"},
   "goal": "We find: if there are enough apples.",
   "steps": [
    "Draw a line from each child to 1 apple.",
@@ -237,6 +239,7 @@
   ]
  },
  "wedo-3": {
+  "asks": {"n": 2, "0": "Where is the front of the car?"},
   "goal": "We find: which way the car goes.",
   "steps": [
    "Find the front of the car. It faces right.",
@@ -278,6 +281,7 @@
   ]
  },
  "youdo-0": {
+  "asks": {"n": 2, "0": "Do the numbers get greater?"},
   "goal": "We find: the missing numbers.",
   "steps": [
    "Start at 10. Count on in 10s.",
@@ -328,6 +332,7 @@
   ]
  },
  "youdo-1": {
+  "asks": {"n": 2, "0": "Where is the front of the car?"},
   "goal": "We find: which way the car goes.",
   "steps": [
    "Find the front of the car. It faces left.",
@@ -500,6 +505,7 @@
   ]
  },
  "youdo-3": {
+  "asks": {"n": 2, "1": "Is anyone left out?"},
   "goal": "We find: if there are enough bones.",
   "steps": [
    "Draw a line from each dog to 1 bone.",

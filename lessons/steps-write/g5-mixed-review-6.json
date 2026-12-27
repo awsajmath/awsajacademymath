@@ -88,6 +88,7 @@
   ]
  },
  "wedo-2": {
+  "asks": {"n": 3, "0": "Do we go across or up first?"},
   "goal": "We find: the coordinates of D.",
   "steps": [
    "D is above B, so go 9 across.",
@@ -279,6 +280,7 @@
   ]
  },
  "youdo-0": {
+  "asks": {"n": 3, "0": "Where do we start?"},
   "goal": "We find: the coordinates of the shop.",
   "steps": [
    "The school is at (2, 5).",

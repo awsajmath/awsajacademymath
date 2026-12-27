@@ -1,5 +1,6 @@
 {
  "wedo-0": {
+  "asks": {"n": 3, "0": "What is 1 space worth?"},
   "goal": "We find: the number at the arrow.",
   "steps": [
    "The line goes from 30 to 40. It has 10 equal spaces.",
@@ -131,6 +132,7 @@
   ]
  },
  "wedo-3": {
+  "asks": {"n": 3, "0": "What does 1 X show?"},
   "goal": "We find: how many pencils are 7 inches long.",
   "steps": [
    "Each X is 1 pencil.",
@@ -280,6 +282,7 @@
   ]
  },
  "youdo-3": {
+  "asks": {"n": 3, "0": "What is 1 space worth?"},
   "goal": "We find: the number at the arrow.",
   "steps": [
    "The line goes from 0 to 50. It has 10 equal spaces.",

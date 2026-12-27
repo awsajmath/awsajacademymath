@@ -32,6 +32,7 @@
   "answer": "10 − 4 = 6."
  },
  "ido-1": {
+  "asks": {"n": 3, "2": "What is 1 fourth more than 1⁄4?"},
   "goal": "We find: the missing numbers on the line.",
   "steps": [
    "0 to 4/4 has 4 equal intervals. Each interval is 1 fourth.",
@@ -47,6 +48,7 @@
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  },
  "wedo-1": {
+  "asks": {"n": 4, "3": "What is 1 fourth more than 2⁄4?"},
   "goal": "We find: the missing fraction in the count.",
   "steps": [
    "The line is in fourths. Every part is a fourth. Only the count changes.",
@@ -65,6 +67,7 @@
   "keep": [0, 0, 1, {"k": "open", "stops": ["0", "1/4", "2/4", "3/4", "4/4"], "jumps": [[1, 2], [2, 3], [3, 4]]}]
  },
  "youdo-2": {
+  "asks": {"n": 4, "3": "What is 1 fifth more than 3⁄5?"},
   "goal": "We find: the missing fraction in the count.",
   "steps": [
    "The line is in fifths. Every part is a fifth. Only the count changes.",
@@ -83,6 +86,7 @@
   "keep": [0, 0, 1, {"k": "open", "stops": ["0", "1/5", "2/5", "3/5", "4/5", "5/5"], "jumps": [[1, 2], [2, 3], [3, 4], [4, 5]]}]
  },
  "youdo-3": {
+  "asks": {"n": 3, "2": "Start at 0. Where does each jump land?"},
   "goal": "We find: the missing numbers on the line.",
   "steps": [
    "0 to 3/3 has 3 equal intervals. Each interval is 1 third.",
@@ -98,6 +102,7 @@
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  },
  "warm-1": {
+  "asks": {"n": 3, "2": "1 of 4 equal parts is shaded. What is its name?"},
   "goal": "We find: the fraction that is shaded.",
   "steps": [
    "Count the equal parts: 1, 2, 3, 4.",
@@ -122,6 +127,7 @@
   "fill": ["1", "4"]
  },
  "warm-3": {
+  "asks": {"n": 3, "2": "Which number is under the arrow's mark?"},
   "goal": "We find: the number the arrow is on.",
   "steps": [
    "The line counts in 10s: 0, 10, 20.",
@@ -144,6 +150,7 @@
   }
  },
  "pre-0": {
+  "asks": {"n": 3, "1": "Which number goes on top of the 4?"},
   "goal": "We find: the fraction that is shaded.",
   "steps": [
    "Count all the equal parts: 4. Write 4 below.",
@@ -168,6 +175,7 @@
   "fill": ["1", "4"]
  },
  "pre-1": {
+  "asks": {"n": 3, "2": "Touch each part one time. How many are there?"},
   "goal": "We find: how many equal parts the circle has.",
   "steps": [
    "The parts are the same size.",
@@ -192,6 +200,7 @@
   "fill": ["2", "3"]
  },
  "pre-2": {
+  "asks": {"n": 3, "1": "Is any part of the bar white?"},
   "goal": "We decide: are the shaded parts 1 whole?",
   "steps": [
    "The bar has 2 equal parts.",
@@ -215,6 +224,7 @@
   }
  },
  "ido-0": {
+  "asks": {"n": 4, "2": "What changes from one bar to the next bar?"},
   "goal": "We find: the fraction for each bar.",
   "steps": [
    "Each bar has 4 equal parts. The bottom number is 4.",
@@ -278,6 +288,7 @@
   "fill": ["2"]
  },
  "wedo-2": {
+  "asks": {"n": 4, "1": "How many halves make 1 whole apple?"},
   "goal": "We find: how many halves and how many whole apples.",
   "steps": [
    "Count the halves: 1, 2, 3, 4, 5, 6. There are 6 halves.",
@@ -315,6 +326,7 @@
   }
  },
  "wedo-3": {
+  "asks": {"n": 4, "2": "Is any part of the bar not shaded?"},
   "goal": "We decide: is 4/4 the same as 1 whole?",
   "steps": [
    "The bar has 4 equal parts.",
@@ -345,6 +357,7 @@
   }
  },
  "youdo-0": {
+  "asks": {"n": 4, "1": "Bar 1 has no blue parts. What is its fraction?"},
   "goal": "We find: the fraction for each bar.",
   "steps": [
    "Each bar has 3 equal parts. The bottom number is 3.",
@@ -407,6 +420,7 @@
   "fill": ["3"]
  },
  "youdo-6": {
+  "asks": {"n": 4, "2": "What is 1 more fifth than 2 fifths?"},
   "goal": "We find: one that works.",
   "steps": [
    "The bar has 5 equal parts.",
@@ -421,9 +435,10 @@
    "2/5, then 3/5"
   ],
   "answer": "2/5, then 3/5. Check: both have 5 under the line. The top is 1 more.",
-  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["?/5, then ?/5"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["?/5, then ?/5"]}], [{"k": "own"}, {"k": "eq", "rows": ["2/5, then ?/5"]}], {"k": "own"}, [{"k": "own", "marks": [["paint", "M20 8h120v100h-120z", "r"], ["paint", "M140 8h120v100h-120z", "r"]]}, {"k": "eq", "rows": ["2/5, then 3/5"]}]]}
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["?/5, then ?/5"]}]]], "write": [[{"k": "own", "marks": [["t", 78.1, 58.2, "1", "k", 30], ["t", 200.6, 58.2, "2", "k", 30], ["t", 319.6, 58.2, "3", "k", 30], ["t", 438.5, 58.2, "4", "k", 30], ["t", 559.3, 58.2, "5", "k", 30]]}, {"k": "eq", "rows": ["?/5, then ?/5"]}], [{"k": "own", "marks": [["paint", "M20 8h120v100h-120z", "r"], ["paint", "M140 8h120v100h-120z", "r"]]}, {"k": "eq", "rows": ["2/5, then ?/5"]}], [{"k": "own", "marks": [["paint", "M20 8h120v100h-120z", "r"], ["paint", "M140 8h120v100h-120z", "r"], ["ring", 261, 8.5, 120.7, 99.4]]}, {"k": "eq", "rows": ["2/5, then ?/5"]}], [{"k": "own", "marks": [["paint", "M20 8h120v100h-120z", "r"], ["paint", "M140 8h120v100h-120z", "r"]]}, {"k": "eq", "rows": ["2/5, then 3/5"]}]]}
  },
  "youdo-4": {
+  "asks": {"n": 3, "2": "The top numbers are 1, 2, 3. What is next?"},
   "goal": "We find: the fraction that comes next.",
   "steps": [
    "The bottom number stays 4.",
@@ -459,6 +474,7 @@
   }
  },
  "youdo-5": {
+  "asks": {"n": 4, "2": "Does each fraction have 1 fifth more or 1 fifth less?"},
   "goal": "We decide: is the pattern counting up or down?",
   "steps": [
    "The bottom number stays 5.",
@@ -490,6 +506,7 @@
   }
  },
  "youdo-7": {
+  "asks": {"n": 4, "2": "Is there a white part in the bar?"},
   "goal": "We find: why 3/3 is 1 whole.",
   "steps": [
    "Count all the equal parts: 3.",
@@ -520,6 +537,7 @@
   }
  },
  "exit-1": {
+  "asks": {"n": 3, "2": "How many halves make 1 whole?"},
   "goal": "We find: how many halves make 1 whole.",
   "steps": [
    "The circle is cut into equal parts.",
@@ -549,6 +567,7 @@
   "fill": ["2"]
  },
  "exit-0": {
+  "asks": {"n": 3, "1": "Which number is the same at the bottom of each fraction?"},
   "goal": "We find: the fraction for each bar.",
   "steps": [
    "Count the shaded parts of each bar: 1, 2, 3, 4, 5. This is the top number.",
@@ -564,6 +583,7 @@
   "keep": [{"k": "gk", "p": [["fr", [[1, 5, "1"], [2, 5, "2"], [3, 5, "3"], [4, 5, "4"], [5, 5, "5"]]]]}, {"k": "gk", "p": [["fr", [[1, 5, "?/5"], [2, 5, "?/5"], [3, 5, "?/5"], [4, 5, "?/5"], [5, 5, "?/5"]]]]}, {"k": "gk", "p": [["fr", [[1, 5, "1/5"], [2, 5, "2/5"], [3, 5, "3/5"], [4, 5, "4/5"], [5, 5, "5/5"]]]]}]
  },
  "youdo-8": {
+  "asks": {"n": 4, "2": "Is there a part that is not shaded?"},
   "goal": "We decide: is 5/5 the same as 1 whole?",
   "steps": [
    "The bar has 5 equal parts.",
@@ -581,6 +601,7 @@
   "pic": {"fp": "1t6tqr5", "make": [["Fold a paper strip into 5 equal parts.", {"k": "frac", "items": [[0, 5]]}], ["Color 1 part, then 1 more. Keep going to 4 parts.", {"k": "frac", "items": [[4, 5, "4/5"]]}], ["Color the last part. Is any part white?", {"k": "frac", "items": [[5, 5, "5/5"]]}]], "see": [["Look at the bar. Count the equal parts.", {"k": "own", "marks": [["t", 26, 39, "1", "n", 34], ["t", 70, 39, "2", "n", 34], ["t", 114, 39, "3", "n", 34], ["t", 158, 39, "4", "n", 34], ["t", 202, 39, "5", "n", 34]]}], ["Count the shaded parts. How many are shaded?", {"k": "own"}], ["Read 5/5. The top is shaded parts. The bottom is all parts.", [{"k": "own", "h": 150}, {"k": "eq", "rows": ["5/5"]}]], ["So circle True if the whole bar is shaded. Circle False if not.", [{"k": "own", "h": 150}, {"k": "cards", "items": ["True", "False"]}]]]}
  },
  "youdo-9": {
+  "asks": {"n": 4, "2": "How many thirds make 1 whole?"},
   "goal": "We find: 3 ways that work.",
   "steps": [
    "Cut the whole into 3 equal parts.",

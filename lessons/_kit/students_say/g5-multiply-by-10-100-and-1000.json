@@ -20,7 +20,7 @@
   "45a070f653": "× 100: digits move / 2 places *left*. | 3.6 × 100 = [360]. / I circle [b].",
   "94415ebf7f": "× 100: digits move / 2 places *left*. | 0.86 × 100 = [86].",
   "db3fa30af1": "I count the *places*. / 10 is 1, 100 is 2, / 1,000 is 3. | 26.53 × 10 = [265.3]. / 6.07 × 100 = [607]. / 0.382 × 1,000 = [382].",
-  "b724b4b636": "× 200 is × 2, / then *× 100*. / [28.600] is still [28.6]. | 14.3 × 2 = [28.6]. / [28.6] × 100 = [2,860]. / Khadija is [not correct].",
+  "b724b4b636": "× 200 is × 2, / then *× 100*. / [28.600] is still [28.6]. | 14.3 × 2 = [28.6]. / [28.6] × 100 = [2,860]. / Khadija is [not correct]. / 14.3 × 200 = [2,860].",
   "5d65c6f6d4": "× 100: digits move / 2 places *left*. | 4.7 × 100 = [470]. / The digits move [2] places.",
   "961ca37886": "× 1,000: digits move / 3 places *left*. | 0.629 × 1,000 = [629]. / The digits do [not] change.",
   "ead9052f0d": "I count how many places / the digits *moved*. | 5.5 × [1,000] = 5,500. / 1.03 × 100 = [103]. / [3.044] × 10 = 30.44.",
@@ -28,6 +28,7 @@
   "3267b90203": "I count the *places*, / then check. | [True], [false], [true]. / 0.4 × 100 = [40].",
   "11e2b6bb11": "× 200 is × 2, / then *× 100*. | 4.2 × 2 = [8.4]. / [8.4] × 100 = [840].",
   "92eece1752": "The digits move left. / Count the zeros. | [2.35] × [100] = [235]",
-  "de7abaa7c2": "Think where the 5 / was before it moved. | [2.5] × 100 = [250]"
+  "de7abaa7c2": "Think where the 5 / was before it moved. | [2.5] × 100 = [250]",
+  "0c83de2000": "The digits *stay the same*. / Each time they move / 1 more place left. | [4.4], [44], / [440], [4,400]. / 4.4 × 1,000 = [4,400]."
  }
 }

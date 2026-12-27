@@ -115,6 +115,7 @@
   "answer": "2 3/7 < 2 9/14 (3/7 = 6/14, and 6/14 < 9/14)."
  },
  "ido-0": {
+  "asks": {"n": 5, "3": "Which bar has more shaded sevenths?"},
   "goal": "We decide: <, > or = to compare 11/7 and 9/7.",
   "steps": [
    "Draw 2 bars the same length, 2 wholes long, each whole in 7 parts.",
@@ -150,6 +151,7 @@
   "answer": "7/5 > 13/10 (7/5 = 14/10, and 14/10 > 13/10)."
  },
  "ido-2": {
+  "asks": {"n": 5, "3": "What is the order of the wholes, smallest first?"},
   "goal": "We find: the order of 2 1/5, 1 7/8 and 4 3/4, smallest first.",
   "steps": [
    "Draw 3 bars the same length, 5 wholes long.",
@@ -167,6 +169,7 @@
   "answer": "Smallest first: 1 7/8, 2 1/5, 4 3/4."
  },
  "pre-2": {
+  "asks": {"n": 5, "3": "Which bar has fewer shaded parts?"},
   "goal": "We decide: <, > or = to compare 9/7 and 11/7.",
   "steps": [
    "Draw 2 bars the same length, 2 wholes long, each whole in 7 parts.",
@@ -185,6 +188,7 @@
   "keep": [{"k": "bar", "rows": [{"lab": "9/7", "n": [14, 1, null, "o"], "shade": 0}, {"lab": "11/7", "n": [14, 1, null, "g"], "shade": 0, "under": [[0, 6, "1 whole"], [7, 13, "1 whole"]]}]}, {"k": "bar", "rows": [{"lab": "9/7", "n": [14, 1, null, "o"], "shade": 9}, {"lab": "11/7", "n": [14, 1, null, "g"], "shade": 11, "under": [[0, 6, "1 whole"], [7, 13, "1 whole"]]}]}, {"k": "bar", "rows": [{"lab": "9/7", "n": [14, 1, null, "o"], "shade": 9}, {"lab": "11/7", "n": [14, 1, null, "g"], "shade": 11, "under": [[0, 6, "1 whole"], [7, 13, "1 whole"]]}]}, {"k": "bar", "rows": [{"lab": "9/7", "n": [14, 1, null, "o"], "shade": 9}, {"lab": "11/7", "n": [14, 1, null, "g"], "shade": 11, "under": [[0, 6, "1 whole"], [7, 13, "1 whole"]]}]}, [{"k": "bar", "rows": [{"lab": "9/7", "n": [14, 1, null, "o"], "shade": 9}, {"lab": "11/7", "n": [14, 1, null, "g"], "shade": 11, "under": [[0, 6, "1 whole"], [7, 13, "1 whole"]]}]}, {"k": "eq", "rows": ["9/7 < 11/7"]}]]
  },
  "wedo-0": {
+  "asks": {"n": 5, "3": "Which bar has fewer shaded parts?"},
   "goal": "We decide: <, > or = to compare 7/4 and 9/4.",
   "steps": [
    "Draw 2 bars the same length, 3 wholes long, each whole in 4 parts.",
@@ -255,6 +259,7 @@
   "answer": "5/3 > 9/6 (5/3 = 10/6, and 10/6 > 9/6)."
  },
  "youdo-1": {
+  "asks": {"n": 4, "2": "Which is greater: 13 ninths or 10 ninths?"},
   "goal": "We decide: <, > or = for each pair.",
   "steps": [
    "Same denominator: the parts are the same size. Compare the numerators.",
@@ -289,6 +294,7 @@
   "answer": "7/4 < 22/12 and 18/10 = 9/5."
  },
  "pre-1": {
+  "asks": {"n": 4, "3": "How many bars are full?"},
   "goal": "We find: how many wholes are in 9/4.",
   "steps": [
    "9/4 is 9 fourths. 4 fourths make 1 whole.",
@@ -306,6 +312,7 @@
   "keep": [{"k": "frac", "items": [[4, 4, "?"], [0, 4, "?"], [0, 4, "?"]]}, {"k": "frac", "items": [[4, 4, "?"], [4, 4, "?"], [1, 4, "?"]]}, {"k": "frac", "items": [[4, 4, "?"], [4, 4, "?"], [1, 4, "?"]], "ring": [0, 1]}, {"k": "frac", "items": [[4, 4, "1"], [4, 4, "2"], [1, 4, "1/4"]], "ring": [0, 1]}]
  },
  "wedo-3": {
+  "asks": {"n": 4, "1": "Which part is bigger: 1⁄5 or 1⁄8?"},
   "goal": "We decide: is Sara right that 12/8 = 12/5?",
   "steps": [
    "Both fractions have 12 parts.",
@@ -336,6 +343,7 @@
   }
  },
  "youdo-2": {
+  "asks": {"n": 4, "2": "Does Ali have 3 full bottles?"},
   "goal": "We decide: who has more juice, Ali or Omar?",
   "steps": [
    "Ali has 2 5/8 bottles. Omar has 3 1/8 bottles.",
@@ -522,6 +530,7 @@
   }
  },
  "youdo-8": {
+  "asks": {"n": 4, "1": "Which part is bigger: 1⁄4 or 1⁄6?"},
   "goal": "We decide: is Dana right that 11/6 = 11/4?",
   "steps": [
    "Both fractions have 11 parts.",
@@ -539,6 +548,7 @@
   "pic": {"fp": "hxfa0q", "make": [["Take one 1/6 piece and one 1/4 piece. Line up the left ends. Which is longer?", {"k": "bar", "rows": [{"lab": "1/6", "parts": [[10, "1/6", "o"]]}, {"lab": "1/4", "parts": [[15, "1/4", "g"]]}, {"lab": "1", "parts": [[60, "1 whole", "y"]]}]}], ["Put down 11 sixths in a row. 6 sixths make 1 whole.", {"k": "bar", "rows": [{"parts": [[10, "", "o"], [10, "", "o"], [10, "", "o"], [10, "", "o"], [10, "", "o"], [10, "", "o"], [10, "", "o"], [10, "", "o"], [10, "", "o"], [10, "", "o"], [10, "", "o"], [10, "", "w"], [10, "", "w"], [10, "", "w"], [10, "", "w"], [10, "", "w"], [10, "", "w"], [10, "", "w"]], "lab": "11/6", "under": [[0, 5, "1 whole"], [6, 11, "1 whole"], [12, 17, "1 whole"]]}]}], ["Put down 11 fourths under it. Start at the same edge. Do the rows end together?", {"k": "bar", "rows": [{"parts": [[10, "", "o"], [10, "", "o"], [10, "", "o"], [10, "", "o"], [10, "", "o"], [10, "", "o"], [10, "", "o"], [10, "", "o"], [10, "", "o"], [10, "", "o"], [10, "", "o"], [10, "", "w"], [10, "", "w"], [10, "", "w"], [10, "", "w"], [10, "", "w"], [10, "", "w"], [10, "", "w"]], "lab": "11/6", "under": []}, {"parts": [[15, "", "g"], [15, "", "g"], [15, "", "g"], [15, "", "g"], [15, "", "g"], [15, "", "g"], [15, "", "g"], [15, "", "g"], [15, "", "g"], [15, "", "g"], [15, "", "g"], [15, "", "w"]], "lab": "11/4", "under": [[0, 3, "1 whole"], [4, 7, "1 whole"], [8, 11, "1 whole"]]}]}]], "see": [["Dana says 11/6 = 11/4. Both fractions have 11 parts.", {"k": "own", "marks": [["path", "M160,38 H352 V134 H160 Z", "g"]]}], ["Look at 1 part in each row. Are the parts the same size?", {"k": "own", "marks": [["ring", 68, 216, 29, 42], ["ring", 68, 296, 41, 42]]}], ["Put a finger at the end of the colored parts in each row.", {"k": "own", "marks": [["line", 336.7, 208, 336.7, 268, "r"], ["line", 477.0, 288, 477.0, 348, "r"]]}], ["So do 11/6 and 11/4 end at the same place? Circle Yes or No for Dana.", [{"k": "own", "marks": [["line", 336.7, 208, 336.7, 268, "r"], ["line", 477.0, 288, 477.0, 348, "r"]]}, {"k": "cards", "items": ["Yes", "No"]}]]]}
  },
  "youdo-9": {
+  "asks": {"n": 4, "2": "The numerator is between which 2 numbers?"},
   "goal": "We find: all the answers that work.",
   "steps": [
    "7 fourths is 14 eighths.",
@@ -556,6 +566,7 @@
   "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["7/4 < ?/8 < 5/2"]}]], "write": [{"k": "eq", "rows": ["7/4 < ?/8 < 5/2"]}, {"k": "eq", "rows": ["7/4 < ?/8 < 5/2"]}, {"k": "eq", "rows": ["7/4 < ?/8 < 5/2"]}, {"k": "eq", "rows": ["7/4 < ?/8 < 5/2"]}]}
  },
  "youdo-10": {
+  "asks": {"n": 4, "2": "How many fourths are more than 1 half but less than 1 whole?"},
   "goal": "We find: 3 ways that work.",
   "steps": [
    "5 halves is 2 and 1 half.",

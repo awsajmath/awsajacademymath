@@ -35,6 +35,7 @@ def marks():
     lst = os.path.join('/tmp', f'show_list_{os.getpid()}.json')
     run('node', os.path.join(P, 'build_show_pics.js'), '--list', lst, stdout=subprocess.DEVNULL, check=True)
     bad = run('node', os.path.join(P, 'review_marks.js'), lst).returncode
+    run(sys.executable, os.path.join(KIT, 'steps_ask.py'))
     run('node', os.path.join(P, 'build_show_pics.js'), check=not bad); os.remove(lst)
     run('git', 'add', '-A'); run(sys.executable, os.path.join(KIT, 'publish.py'), '--write', stdout=subprocess.DEVNULL, check=True); run('git', 'add', '-A')
     print('marks: something to look at (above)' if bad else 'marks: all right'); return bad

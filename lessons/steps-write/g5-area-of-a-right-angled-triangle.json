@@ -124,6 +124,7 @@
   "answer": "a) 6 × 8 ÷ 2 = 24 square cm."
  },
  "warm-1": {
+  "asks": {"n": 6, "2": "Look at 8. Is it 4 or less, or 5 or more?"},
   "goal": "We find: 6,482 rounded to the nearest hundred.",
   "steps": [
    "Circle the hundreds digit: 4.",
@@ -192,6 +193,7 @@
   "answer": "3,748 + 2,563 = 6,311."
  },
  "wedo-3": {
+  "asks": {"n": 4, "2": "How much of the rectangle does the triangle cover?"},
   "goal": "We decide: is the triangle 40 square cm or 20 square cm?",
   "steps": [
    "The rectangle is 10 × 4 = 40 square cm.",

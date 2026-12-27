@@ -1,5 +1,6 @@
 {
  "warm-3": {
+  "asks": {"n": 4, "1": "Does 2, 3, 4 or 5 divide 29 exactly?"},
   "goal": "We decide: is 29 a prime number?",
   "steps": [
    "Start at 1: 1 × 29 = 29.",
@@ -237,6 +238,7 @@
   "answer": "732 − 458 = 274."
  },
  "pre-0": {
+  "asks": {"n": 6, "2": "Is 3⁄4 a unit fraction? What is on top?"},
   "goal": "We find: the unit fractions.",
   "steps": [
    "A unit fraction has 1 on top.",
@@ -287,6 +289,7 @@
   "fill": ["30"]
  },
  "warm-2": {
+  "asks": {"n": 3, "1": "Which cut makes bigger parts: 3 parts or 5 parts?"},
   "goal": "We decide: which is bigger, 1 third or 1 fifth?",
   "steps": [
    "Both fractions have 1 part.",
@@ -309,6 +312,7 @@
   }
  },
  "pre-1": {
+  "asks": {"n": 3, "1": "What number do we write on the bottom?"},
   "goal": "We find: the fraction that is shaded.",
   "steps": [
    "1 part is shaded. Write 1 on top.",
@@ -333,6 +337,7 @@
   "fill": ["1", "6"]
  },
  "pre-2": {
+  "asks": {"n": 3, "1": "Where does 2⁄4 end on the bar?"},
   "goal": "We decide: is 1/2 the same amount as 2/4?",
   "steps": [
    "1/2 ends at the middle of the bar.",

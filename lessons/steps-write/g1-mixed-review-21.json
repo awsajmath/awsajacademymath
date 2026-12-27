@@ -267,6 +267,7 @@
   ]
  },
  "wedo-3": {
+  "asks": {"n": 3, "0": "Which row do we need?"},
   "goal": "We find: how many children like apples.",
   "steps": [
    "Find the row for apples.",

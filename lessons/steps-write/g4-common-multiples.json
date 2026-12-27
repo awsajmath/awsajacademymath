@@ -17,6 +17,7 @@
   "answer": "The missing numbers are 27, 36 and 45."
  },
  "warm-3": {
+  "asks": {"n": 4, "2": "How many times does the paper corner fit?"},
   "goal": "We find: how many right angles a rectangle has.",
   "steps": [
    "Find the 4 vertices of the rectangle.",
@@ -33,6 +34,7 @@
   "answer": "A rectangle has 4 right angles."
  },
  "pre-1": {
+  "asks": {"n": 5, "1": "Which numbers in the list do we say when we count in 6s?"},
   "goal": "We decide: which numbers are multiples of 6?",
   "steps": [
    "Count in 6s: 6, 12, 18, 24, 30, 36.",
@@ -99,6 +101,7 @@
   }
  },
  "ido-1": {
+  "asks": {"n": 4, "3": "Which numbers are in both lists?"},
   "goal": "We find: the common multiples of 3 and 5 in the lists.",
   "steps": [
    "List the 3s: 3, 6, 9, 12, 15, 18, 21, 24, 27, 30.",
@@ -131,6 +134,7 @@
   "answer": "The first common multiple of 8 and 12 is 24."
  },
  "wedo-0": {
+  "asks": {"n": 4, "3": "Which numbers are in both the 3s and the 7s?"},
   "goal": "We find: the common multiples of 3 and 7 in the lists.",
   "steps": [
    "List the 7s: 7, 14, 21, 28, 35, 42.",
@@ -224,6 +228,7 @@
   }
  },
  "wedo-3": {
+  "asks": {"n": 5, "3": "How many minutes pass before both buses leave together?"},
   "goal": "We find: when Bus A and Bus B next leave together.",
   "steps": [
    "Together means a common multiple of 10 and 15.",
@@ -257,6 +262,7 @@
   "fill": ["8:30"]
  },
  "youdo-0": {
+  "asks": {"n": 4, "2": "Which numbers are in the 5s and in the 10s?"},
   "goal": "We decide: which numbers are common multiples of 5 and 10?",
   "steps": [
    "A common multiple is in the 5s and the 10s.",
@@ -288,6 +294,7 @@
   }
  },
  "youdo-3": {
+  "asks": {"n": 4, "3": "Which numbers are in both rows?"},
   "boxes": ["2, 4, 6, 8, 10, 12, 14, …", "7, 14, 21, 28, 35, 42", "14", "28", "42"],
   "goal": "We find: the first three common multiples of 2 and 7.",
   "steps": [
@@ -308,6 +315,7 @@
   "makePics": [-1, {"k": "bar", "rows": [{"lab": "7s", "parts": [[7, "7", "r"], [7, "7", "r"]]}, {"lab": "2s", "parts": [[2, "2", "b"], [2, "2", "b"], [2, "2", "b"], [2, "2", "b"], [2, "2", "b"], [2, "2", "b"], [2, "2", "b"]]}]}, {"k": "bar", "rows": [{"lab": "7s", "parts": [[7, "7", "r"], [7, "7", "r"], [7, "7", "r"], [7, "7", "r"], [7, "7", "r"], [7, "7", "r"]]}, {"lab": "2s", "parts": [[2, "2", "b"], [2, "2", "b"], [2, "2", "b"], [2, "2", "b"], [2, "2", "b"], [2, "2", "b"], [2, "2", "b"], [2, "2", "b"], [2, "2", "b"], [2, "2", "b"], [2, "2", "b"], [2, "2", "b"], [2, "2", "b"], [2, "2", "b"], [2, "2", "b"], [2, "2", "b"], [2, "2", "b"], [2, "2", "b"], [2, "2", "b"], [2, "2", "b"], [2, "2", "b"]]}]}]
  },
  "youdo-6": {
+  "asks": {"n": 4, "2": "Which number is at the end of both lists?"},
   "goal": "We find: 3 ways that work.",
   "steps": [
    "Count in 3s: 3, 6, 9, 12, 15, 18, 21, 24.",
@@ -326,6 +334,7 @@
   "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["24 is a common multiple of 3 and ?."]}]], "write": [{"k": "eq", "rows": ["24 is a common multiple of 3 and ?."]}, {"k": "eq", "rows": ["24 is a common multiple of 3 and 4."]}, {"k": "eq", "rows": ["24 is a common multiple of 3 and 4."]}, {"k": "eq", "rows": ["24 is a common multiple of 3 and 4.", "24 is a common multiple of 6 and 8.", "24 is a common multiple of 2 and 12."]}]}
  },
  "exit-0": {
+  "asks": {"n": 4, "3": "Which 3 numbers are in both rows?"},
   "goal": "We find: the first 3 common multiples of 3 and 6.",
   "steps": [
    "Write the multiples of 6 in a row: 6, 12, 18.",
@@ -344,6 +353,7 @@
   "keep": [{"k": "tab", "rows": [["× 6", "", "6", "", "12", "", "18"]], "first": true}, {"k": "tab", "rows": [["× 6", "", "6", "", "12", "", "18"], ["× 3", "3", "6", "9", "12", "15", "18"]], "first": true}, {"k": "tab", "rows": [["× 6", "", "6", "", "12", "", "18"], ["× 3", "3", "6", "9", "12", "15", "18"]], "first": true, "ring": [[0, 2], [0, 4], [0, 6], [1, 2], [1, 4], [1, 6]]}, [{"k": "tab", "rows": [["× 6", "", "6", "", "12", "", "18"], ["× 3", "3", "6", "9", "12", "15", "18"]], "first": true, "ring": [[0, 2], [0, 4], [0, 6], [1, 2], [1, 4], [1, 6]]}, {"k": "gk", "p": [["eq", "common multiples: {b:6, 12, 18}", 36]]}]]
  },
  "exit-1": {
+  "asks": {"n": 5, "3": "Which number is in both rows? Does it come before 80?"},
   "goal": "We decide: is Yusuf right that the first common multiple of 8 and 10 is 80?",
   "steps": [
    "Write the 10s: 10, 20, 30, 40.",
@@ -362,6 +372,7 @@
   "keep": [{"k": "gk", "p": [["opt", ["Yes", "No"], {"per": 4}]]}, {"k": "tab", "head": ["", "1st", "2nd", "3rd", "4th", "5th"], "rows": [["10s", "10", "20", "30", "40", ""], ["8s", "", "", "", "", ""]], "first": true}, {"k": "tab", "head": ["", "1st", "2nd", "3rd", "4th", "5th"], "rows": [["10s", "10", "20", "30", "40", ""], ["8s", "8", "16", "24", "32", "40"]], "first": true}, [{"k": "tab", "head": ["", "1st", "2nd", "3rd", "4th", "5th"], "rows": [["10s", "10", "20", "30", "40", ""], ["8s", "8", "16", "24", "32", "40"]], "first": true, "ring": [[0, 4], [1, 5]]}, {"k": "gk", "p": [["eq", "40 comes before 80", 34]]}], [{"k": "tab", "head": ["", "1st", "2nd", "3rd", "4th", "5th"], "rows": [["10s", "10", "20", "30", "40", ""], ["8s", "8", "16", "24", "32", "40"]], "first": true, "ring": [[0, 4], [1, 5]]}, {"k": "gk", "p": [["opt", ["Yes", ["No", "now"]], {"per": 4}]]}]]
  },
  "youdo-1": {
+  "asks": {"n": 4, "3": "Which numbers are in both lists?"},
   "goal": "We find: the lists of 3s and 9s, and ring the common multiples.",
   "steps": [
    "Count on in 3s: 3, 6, 9, 12, 15, 18, 21, 24, 27, 30.",
@@ -394,6 +405,7 @@
   "box": ["15", "18", "21", "24", "27", "30", "27", "36", "45", "54", "63", "72", "81", "90"]
  },
  "youdo-2": {
+  "asks": {"n": 5, "2": "Is 20 in both the 4s and the 6s?"},
   "goal": "We decide: true or false for each common multiple claim.",
   "steps": [
    "A common multiple is in both times tables.",
@@ -427,6 +439,7 @@
   "fill": [" ✓", " ✓", " ✓", " ✗", " ✓", " ✓"]
  },
  "youdo-4": {
+  "asks": {"n": 4, "3": "Which numbers are both shaded and ringed?"},
   "goal": "We find: the common multiples of 6 and 9 on the hundred square.",
   "steps": [
    "Shade the multiples of 6: 6, 12, 18, 24, 30, 36 ...",
@@ -525,6 +538,7 @@
   "answer": "7 × 9 = 63."
  },
  "warm-1": {
+  "asks": {"n": 6, "2": "Look at 8. Is it 4 or less, or 5 or more?"},
   "goal": "We find: 638 rounded to the nearest 10.",
   "steps": [
    "Circle the tens digit: 3.",
@@ -562,6 +576,7 @@
   "answer": "347 + 586 = 933."
  },
  "youdo-8": {
+  "asks": {"n": 5, "3": "How many minutes pass before both buses leave together?"},
   "goal": "We find: when Bus A and Bus B next leave together.",
   "steps": [
    "Together means a common multiple of 15 and 20.",

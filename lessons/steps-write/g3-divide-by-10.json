@@ -1,5 +1,6 @@
 {
  "warm-2": {
+  "asks": {"n": 8, "6": "We counted 5 sides. One side is left. What number is next?"},
   "goal": "We find: how many sides a hexagon has.",
   "steps": [
    "Put a finger on one side. Mark it.",
@@ -98,6 +99,7 @@
   "seePics": [{"k": "pv", "cols": "H T O", "rows": [["", "150"], ["÷ 10", ""]]}, {"k": "pv", "cols": "H T O", "rows": [["", "150"], ["÷ 10", "??"]], "move": [0, 1]}, {"k": "pv", "cols": "H T O", "rows": [["", "150"], ["÷ 10", "1?"]], "hl": ["O"]}]
  },
  "wedo-2": {
+  "asks": {"n": 4, "2": "Divide by 10. What do 2 hundreds and 5 tens become?"},
   "goal": "We decide: is 250 ÷ 10 = 205?",
   "steps": [
    "Lulwa moved only the 5. The 2 is still in the hundreds.",
@@ -148,6 +150,7 @@
   "makePics": [{"k": "pv", "cols": "H T O", "cnt": [{"H": 1, "T": 3}, {}]}, {"k": "pv", "cols": "H T O", "cnt": [{"H": 1, "T": 3}, {"T": 1, "O": 1}], "gone": {"H": 1, "T": 1}}, {"k": "pv", "cols": "H T O", "cnt": [{"H": 1, "T": 3}, {"T": 1, "O": 3}], "gone": {"H": 1, "T": 3}, "hl": ["T", "O"]}, {"k": "pv", "cols": "H T O", "cnt": [{"T": 1, "O": 3}], "rows": ["??"]}]
  },
  "youdo-0": {
+  "asks": {"n": 4, "1": "Which number is 10 times 52?"},
   "goal": "We find: the missing numbers.",
   "steps": [
    "Use the inverse: × 10.",
@@ -232,6 +235,7 @@
   "answer": "230 ÷ 10 = 23."
  },
  "youdo-4": {
+  "asks": {"n": 3, "1": "Move the digits of 720 one place right. What is the number?"},
   "goal": "We find: 270 ÷ 10 and 720 ÷ 10.",
   "steps": [
    "270 ÷ 10: digits move 1 place right. 270 ÷ 10 = 27.",
@@ -268,6 +272,7 @@
   "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["690 ÷ 10 = ? ? ÷ 3 = ?"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["690 ÷ 10 = ? ? ÷ 3 = ?"]}], [{"k": "own"}, {"k": "eq", "rows": ["690 ÷ 10 = 69 69 ÷ 3 = ?"]}], {"k": "own"}, [{"k": "own"}, {"k": "eq", "rows": ["690 ÷ 10 = 69 69 ÷ 3 = 23", "930 ÷ 10 = 93 93 ÷ 3 = 31"]}]]}
  },
  "youdo-6": {
+  "asks": {"n": 4, "2": "After the exchange, how many notes and coins are there?"},
   "goal": "We find: 3 ways that work.",
   "steps": [
    "3 notes make 300 dh. 40 dh is 4 coins.",
@@ -285,6 +290,7 @@
   "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["3 notes and 4 coins"]}]], "write": [{"k": "eq", "rows": ["3 notes and 4 coins"]}, {"k": "eq", "rows": ["3 notes and 4 coins"]}, {"k": "eq", "rows": ["3 notes and 4 coins"]}, {"k": "eq", "rows": ["3 notes and 4 coins", "2 notes and 14 coins", "1 note and 24 coins"]}]}
  },
  "exit-1": {
+  "asks": {"n": 4, "1": "Which way do the digits move when we multiply by 10?"},
   "goal": "We find: the missing number.",
   "steps": [
    "? ÷ 10 = 36. Use the inverse: 36 × 10.",
@@ -394,6 +400,7 @@
   "answer": "83 − 47 = 36."
  },
  "youdo-8": {
+  "asks": {"n": 4, "1": "Which digits must move when we divide by 10?"},
   "goal": "We decide: is 460 ÷ 10 = 406?",
   "steps": [
    "Maryam moved only the 6. The 4 is still in the hundreds.",

@@ -1,5 +1,6 @@
 {
  "wedo-0": {
+  "asks": {"n": 3, "0": "Which hand shows the hour?"},
   "goal": "We find: the digital time.",
   "steps": [
    "The short hand is just past 7. The hour is 7.",
@@ -97,6 +98,7 @@
   ]
  },
  "wedo-3": {
+  "asks": {"n": 3, "0": "Do the 2 lines have the same length?"},
   "goal": "We find: the fraction with 8 on the bottom that is the same as 1/2.",
   "steps": [
    "Find 1/2 on the top line.",
@@ -145,6 +147,7 @@
   ]
  },
  "youdo-0": {
+  "asks": {"n": 3, "0": "Do the 2 lines have the same length?"},
   "goal": "We find: the fraction with 9 on the bottom that is the same as 2/3.",
   "steps": [
    "Find 2/3 on the top line.",
@@ -229,6 +232,7 @@
   ]
  },
  "youdo-2": {
+  "asks": {"n": 3, "0": "Which hand shows the hour?"},
   "goal": "We find: the digital time.",
   "steps": [
    "The short hand is nearly at 5. The hour is 4.",

@@ -281,6 +281,7 @@
   }
  },
  "youdo-3": {
+  "asks": {"n": 4, "1": "How many sides does a triangle have?"},
   "goal": "We find: one that works.",
   "steps": [
    "Draw 2 circles. They are round.",
@@ -295,7 +296,7 @@
    "2 circles and 3 triangles work."
   ],
   "answer": "2 circles and 3 triangles work. 1 and 4, 3 and 2, 4 and 1 also work.",
-  "pic": {"first": true, "see": [], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, {"k": "own", "marks": [["path", "M126 75a44 44 0 1 1 88 0a44 44 0 1 1 -88 0z", "r"], ["path", "M370 180a50 50 0 1 1 100 0a50 50 0 1 1 -100 0z", "r"], ["path", "M250 115L350 115L300 28z", "b"], ["path", "M420 105L510 105L510 28z", "b"], ["path", "M135 225L325 225L210 150z", "b"]]}]}
+  "pic": {"first": true, "see": [], "write": [{"k": "own", "marks": [["path", "M126 75a44 44 0 1 1 88 0a44 44 0 1 1 -88 0z", "r"], ["path", "M370 180a50 50 0 1 1 100 0a50 50 0 1 1 -100 0z", "r"]]}, {"k": "own", "marks": [["path", "M126 75a44 44 0 1 1 88 0a44 44 0 1 1 -88 0z", "r"], ["path", "M370 180a50 50 0 1 1 100 0a50 50 0 1 1 -100 0z", "r"], ["path", "M250 115L350 115L300 28z", "b"], ["path", "M420 105L510 105L510 28z", "b"], ["path", "M135 225L325 225L210 150z", "b"]]}, {"k": "own", "marks": [["path", "M126 75a44 44 0 1 1 88 0a44 44 0 1 1 -88 0z", "r"], ["path", "M370 180a50 50 0 1 1 100 0a50 50 0 1 1 -100 0z", "r"], ["path", "M250 115L350 115L300 28z", "b"], ["path", "M420 105L510 105L510 28z", "b"], ["path", "M135 225L325 225L210 150z", "b"], ["t", 170, 75, "1", "k", 34], ["t", 420, 180, "2", "k", 34], ["t", 300, 71.5, "3", "k", 34], ["t", 465, 66.5, "4", "k", 34], ["t", 230, 187.5, "5", "k", 34]]}, {"k": "own", "marks": [["path", "M126 75a44 44 0 1 1 88 0a44 44 0 1 1 -88 0z", "r"], ["path", "M370 180a50 50 0 1 1 100 0a50 50 0 1 1 -100 0z", "r"], ["path", "M250 115L350 115L300 28z", "b"], ["path", "M420 105L510 105L510 28z", "b"], ["path", "M135 225L325 225L210 150z", "b"]]}]}
  },
  "warm-0": {
   "goal": "We find: how many fingers are up.",
@@ -419,6 +420,7 @@
   }
  },
  "youdo-4": {
+  "asks": {"n": 4, "1": "How many straight lines make a triangle?"},
   "goal": "We find: an answer that works.",
   "steps": [
    "Pick 3 dots that are not in one line.",
@@ -433,6 +435,6 @@
    "I made 2 different triangles."
   ],
   "answer": "I made 2 different triangles. Check: 3 straight sides and 3 corners each time.",
-  "pic": {"first": true, "see": [], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, {"k": "own", "marks": [["path", "M74.55 68.55L74.55 177.64L183.64 177.64z", "r"], ["path", "M347.27 286.73L565.45 286.73L456.36 14z", "b"]]}]}
+  "pic": {"first": true, "see": [], "write": [{"k": "own", "marks": [["dot", 74.55, 68.55, "r"], ["dot", 74.55, 177.64, "r"], ["dot", 183.64, 177.64, "r"]]}, {"k": "own", "marks": [["path", "M74.55 68.55L74.55 177.64L183.64 177.64z", "r"]]}, {"k": "own", "marks": [["path", "M74.55 68.55L74.55 177.64L183.64 177.64z", "r"], ["path", "M347.27 286.73L565.45 286.73L456.36 14z", "b"]]}, {"k": "own", "marks": [["path", "M74.55 68.55L74.55 177.64L183.64 177.64z", "r"], ["path", "M347.27 286.73L565.45 286.73L456.36 14z", "b"]]}]}
  }
 }

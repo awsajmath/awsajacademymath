@@ -61,6 +61,7 @@
   "answer": "72 ÷ 8 = 9."
  },
  "warm-2": {
+  "asks": {"n": 6, "2": "Look at 8. Is it 4 or less, or 5 or more?"},
   "goal": "We find: 4.68 rounded to the nearest tenth.",
   "steps": [
    "Circle the tenths digit: 6.",
@@ -185,6 +186,7 @@
   }
  },
  "youdo-0": {
+  "asks": {"n": 5, "2": "Which is divisible by 5: 70 or 91?"},
   "goal": "We decide: which numbers are divisible by 5?",
   "steps": [
    "Divisible by 5: the ones digit is 0 or 5.",
@@ -217,6 +219,7 @@
   "note": "The card's choice list runs together in the lesson text (35527091125). The numbers 35, 52, 70, 91, 125 are read from the guide and key."
  },
  "youdo-1": {
+  "asks": {"n": 5, "2": "Look at the ones digits. Is 108 or 251 divisible by 2?"},
   "goal": "We decide: which numbers are divisible by 2?",
   "steps": [
    "Divisible by 2: the ones digit is 0, 2, 4, 6 or 8.",

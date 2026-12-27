@@ -1,5 +1,6 @@
 {
  "wedo-0": {
+  "asks": {"n": 3, "2": "What is the whole?"},
   "goal": "We find: the 2 parts of 68.",
   "steps": [
    "Look at the tens and the ones.",
@@ -431,6 +432,7 @@
   ]
  },
  "youdo-3": {
+  "asks": {"n": 3, "2": "What is the whole?"},
   "goal": "We find: the 2 parts of 42.",
   "steps": [
    "Look at the picture. 1 ten is now 10 ones.",

@@ -228,22 +228,21 @@
    "slide": 15,
    "p": "Write tens, like 10, 20, 30. Make it true. Find 2 ways.",
    "lines": [
-    "35 + {30} − {10} = 55",
-    "35 + {50} − {30} = 55"
+    "35 + 30 − {10} = 55",
+    "35 + {40} − {20} = 55"
    ],
-   "test": "35+v[0]-v[1]==55 and v[0]%10==0 and v[1]%10==0 and v[1]>0",
-   "find": "[(a,a-20) for a in range(30,70,10)]",
-   "also": "The first number is always 20 more than the second.",
-   "say": "Add too many tens. Then take some away.",
-   "ask": "How many more tens do you need to get to 55?",
-   "mistake": "Adds and takes away the same tens. That gives 35.",
+   "test": "(v[0]==10) if len(v)==1 else (v[0]-v[1]==20 and v[0]%10==0 and v[1]>0)",
+   "find": "[(a,a-20) for a in range(30,100,10)]",
+   "also": "Add 20 more than you take away.",
+   "say": "First add tens. Then take tens away.",
+   "ask": "What is 35 + 30? How many tens to go back to 55?",
+   "mistake": "Writes 20 in the first line, because 35 + 20 = 55.",
    "steps": [
-    "55 is 2 tens more than 35.",
-    "Add 3 tens: 65.",
-    "Take away 1 ten: 55.",
+    "Add first: 35 + 30 = 65.",
+    "Go back to 55. That is 1 ten less.",
     "So 35 + 30 − 10 = 55."
    ],
-   "why": "Add 2 tens more than you take away."
+   "why": "Adding 3 tens and taking away 1 ten adds 2 tens."
   },
   "e": {
    "mode": "swap",
@@ -395,35 +394,26 @@
   },
   "e": {
    "mode": "add",
-   "p": "Make your own. Draw 3 equal groups. Write the addition.",
+   "p": "Draw more dots. Make the 3 groups equal. Write the addition.",
    "lines": [
-    "{4} + {4} + {4} = {12}"
+    "{5} + {5} + {5} = {15}"
    ],
    "draw": {
-    "boxes": [
-     "Group 1",
-     "Group 2",
-     "Group 3"
-    ],
-    "fill": [
-     4,
-     4,
-     4
-    ]
+    "pic": "3 boxes with 2 dots, 5 dots and 3 dots. Finished: 3 more dots in the first box and 2 more in the last box, so each box has 5."
    },
-   "test": "v[0]==v[1]==v[2] and v[0]+v[1]+v[2]==v[3] and v[0]>0",
-   "find": "[(n,n,n,3*n) for n in range(1,11)]",
-   "also": "Check: the 3 groups have the same number of dots.",
-   "say": "Pick a number. Draw it 3 times.",
-   "ask": "Is the number the same in each group?",
-   "mistake": "Draws 3 groups with different numbers.",
+   "test": "v[0]==v[1]==v[2] and v[3]==3*v[0] and v[0]>=5",
+   "find": "[k for k in range(5,11)]",
+   "also": "6 in each group works too: 6 + 6 + 6 = 18.",
+   "say": "Equal groups have the same number.",
+   "ask": "Which group has the most dots?",
+   "mistake": "Adds the same number of dots to each group.",
    "steps": [
-    "Pick a number: 4.",
-    "Draw 4 dots in each group.",
-    "4 + 4 = 8. 8 + 4 = 12.",
-    "So 4 + 4 + 4 = 12."
+    "Find the group with the most dots: 5.",
+    "Draw 3 more dots with the 2 dots.",
+    "Draw 2 more dots with the 3 dots.",
+    "So 5 + 5 + 5 = 15."
    ],
-   "why": "Equal groups: add the same number each time."
+   "why": "Groups are equal when each one has the same number."
   }
  },
  "g1-add-three-1-digit-numbers": {
@@ -2514,24 +2504,31 @@
   "e": {
    "mode": "swap",
    "slide": 23,
-   "p": "A third of the balls are red. The rest are blue. Find 2 ways.",
+   "p": "1 third of the balls are red. Draw 3 equal groups. Find 2 ways.",
    "lines": [
-    "{2} red + {4} blue = {6} balls",
-    "{5} red + {10} blue = {15} balls"
+    "[1/3] of {6} = {2}",
+    "[1/3] of {15} = {5}"
    ],
-   "test": "v[1]==2*v[0] and v[0]+v[1]==v[2] and v[0]>0",
-   "find": "[(n,2*n,3*n) for n in range(1,11)]",
-   "also": "Check: 3 equal groups. 1 is red and 2 are blue.",
-   "say": "Draw 3 equal groups. Color 1 group red.",
-   "ask": "How many groups are blue?",
-   "mistake": "Makes red and blue the same. That is half.",
+   "draw": {
+    "boxes": [
+     "red",
+     "blue",
+     "blue"
+    ]
+   },
+   "test": "v[0]==3*v[1] and v[1]>0",
+   "find": "[(3*k,k) for k in range(1,9)]",
+   "also": "Any number works. Put the same number in each box.",
+   "say": "A third is 1 of 3 equal groups.",
+   "ask": "Do all 3 boxes have the same number of balls?",
+   "mistake": "Draws the same number of red and blue balls.",
    "steps": [
-    "Draw 3 groups with 2 balls each.",
-    "1 group is red: 2 balls.",
-    "2 groups are blue: 4 balls.",
-    "So 2 red + 4 blue = 6 balls."
+    "Draw 2 red balls in the first box.",
+    "Draw 2 blue balls in each of the other boxes.",
+    "Count all the balls: 6.",
+    "So 1 third of 6 is 2."
    ],
-   "why": "A third is 1 of 3 equal groups."
+   "why": "3 equal groups make the whole. 1 group is a third."
   }
  },
  "g1-find-change-us-dollars-cents": {
@@ -2606,24 +2603,27 @@
   "e": {
    "mode": "swap",
    "slide": 23,
-   "p": "Use the same whole in each line. Find 2 ways.",
+   "p": "Write the same number in each part. The whole is less than 20. Find 2 ways.",
    "lines": [
-    "[1/2] of {8} = {4} and [1/4] of {8} = {2}",
-    "[1/2] of {12} = {6} and [1/4] of {12} = {3}"
+    "[1/4] of {8} = {2}",
+    "[1/4] of {12} = {3}"
    ],
-   "test": "v[0]==v[2] and v[0]==2*v[1] and v[2]==4*v[3] and v[3]>0",
-   "find": "[(4*n,2*n,4*n,n) for n in range(1,11)]",
-   "also": "16 and 20 work too. 10 does not share into 4 groups.",
-   "say": "Start with 1 fourth. Make 4 equal parts.",
-   "ask": "Can you make 2 groups and 4 groups?",
-   "mistake": "Uses 2 different wholes, like 8 and 16.",
+   "draw": {
+    "pic": "2 bars, one under the other, the same length. Each has 4 equal empty parts. Finished: 2 in each part of the first bar, 3 in each part of the second bar."
+   },
+   "test": "v[0]==4*v[1] and 0<v[0]<20",
+   "find": "[(4*k,k) for k in range(1,5)]",
+   "also": "4 and 1, and 16 and 4, work too.",
+   "say": "4 equal parts make the whole.",
+   "ask": "What do you get when you add the 4 parts?",
+   "mistake": "Writes the number in 1 part as the whole.",
    "steps": [
-    "Put 2 in each of 4 parts.",
-    "2 + 2 + 2 + 2 = 8. The whole is 8.",
-    "Half of 8 is 4.",
-    "So half of 8 is 4 and a fourth of 8 is 2."
+    "Write 2 in each part.",
+    "Add the 4 parts: 2 + 2 + 2 + 2 = 8.",
+    "8 is less than 20.",
+    "So 1 fourth of 8 is 2."
    ],
-   "why": "2 fourths are the same as 1 half."
+   "why": "The 4 parts are equal, so 4 times 1 part is the whole."
   }
  },
  "g1-find-three-quarters": {
@@ -2810,24 +2810,24 @@
   },
   "e": {
    "mode": "add",
-   "p": "Bag A is 6 kg heavier than B. The total is less than 20 kg. Find 2 ways.",
+   "p": "Bag A is heavier than bag B. The total is 20 kg. Find 2 ways.",
    "lines": [
-    "A {8} kg + B {2} kg = {10} kg",
-    "A {10} kg + B {4} kg = {14} kg"
+    "A {12} kg + B {8} kg = 20 kg",
+    "A {15} kg + B {5} kg = 20 kg"
    ],
-   "test": "v[0]==v[1]+6 and v[0]+v[1]==v[2] and v[2]<20 and v[1]>0",
-   "find": "[(b+6,b,2*b+6) for b in range(1,7)]",
-   "also": "B can be 1, 2, 3, 4, 5 or 6 kg.",
-   "say": "Pick a small mass for B. Add 6.",
-   "ask": "What is the total? Is it less than 20?",
-   "mistake": "Makes B 6 kg, but does not add 6 for A.",
+   "test": "v[0]+v[1]==20 and v[0]>v[1]>0",
+   "find": "[(a,20-a) for a in range(11,20)]",
+   "also": "A can be any number from 11 to 19.",
+   "say": "Heavier means more kilograms.",
+   "ask": "Is A more than B? Do they make 20?",
+   "mistake": "Writes 10 and 10. Then A is not heavier.",
    "steps": [
-    "Pick B: 2 kg.",
-    "A is 6 kg heavier: 2 + 6 = 8 kg.",
-    "8 + 2 = 10. 10 is less than 20.",
-    "So A is 8 kg and B is 2 kg."
+    "Pick a number for A. It must be more than 10: 12.",
+    "Find how many more make 20: 8.",
+    "12 kg is heavier than 8 kg.",
+    "So A is 12 kg and B is 8 kg."
    ],
-   "why": "Heavier by 6 kg means add 6."
+   "why": "Half of 20 is 10, so the heavier bag is more than 10 kg."
   }
  },
  "g1-four-operations-with-volume-and-capacity": {
@@ -2857,24 +2857,24 @@
   },
   "e": {
    "mode": "add",
-   "p": "Some bottles hold 5 L. Some hold 2 L. Make 20 L. Find 2 ways.",
+   "p": "Use bottles of 1 L, 2 L or 5 L. Make 10 L. Find 2 ways.",
    "lines": [
-    "{2} bottles of 5 L and {5} bottles of 2 L",
-    "{4} bottles of 5 L and {0} bottles of 2 L"
+    "{5} bottles of {2} L = 10 L",
+    "{2} bottles of {5} L = 10 L"
    ],
-   "test": "5*v[0]+2*v[1]==20 and min(v)>=0",
-   "find": "[(a,(20-5*a)//2) for a in (0,2,4)]",
-   "also": "0 bottles of 5 L and 10 of 2 L also works.",
-   "say": "Start with the 5 L bottles. Count in 5s.",
-   "ask": "How many more liters to make 20?",
-   "mistake": "Uses 1 bottle of 5 L. Then 2 L bottles cannot make 20 L.",
+   "test": "v[0]*v[1]==10 and v[1] in (1,2,5)",
+   "find": "[(10//b,b) for b in (1,2,5)]",
+   "also": "10 bottles of 1 L works too.",
+   "say": "Count in 2s, or in 5s, to 10.",
+   "ask": "How many 2s make 10?",
+   "mistake": "Writes 2 bottles of 2 L. That is only 4 L.",
    "steps": [
-    "2 bottles of 5 L hold 10 L.",
-    "I need 10 L more.",
-    "Count in 2s: 2, 4, 6, 8, 10. That is 5 bottles.",
-    "So 2 bottles of 5 L and 5 bottles of 2 L hold 20 L."
+    "Pick 1 size: 2 L.",
+    "Count in 2s to 10: 2, 4, 6, 8, 10.",
+    "That is 5 bottles.",
+    "So 5 bottles of 2 L make 10 L."
    ],
-   "why": "Both groups of bottles add to 20 L."
+   "why": "Equal bottles make equal groups."
   }
  },
  "g1-hours-in-a-day": {

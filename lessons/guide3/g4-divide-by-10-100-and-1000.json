@@ -174,11 +174,11 @@
   },
   {
    "n": 20,
-   "say": "Every digit moves right when we divide.",
-   "ask": "How many places does ÷ 100 move the digits?",
+   "say": "Find one side first. Then match it.",
+   "ask": "What is 4,000 ÷ 10?",
    "look_for": {
-    "right": "450 ÷ 10 = 45 · 4,500 ÷ 100 = 45 · 45,000 ÷ 1,000 = 45. These are the only 3 ways.",
-    "mistake": "Uses 450 ÷ 100."
+    "right": "4,000 ÷ 10 = 40,000 ÷ 100 · 4,000 ÷ 100 = 40,000 ÷ 1,000. Both sides are 400, or both sides are 40.",
+    "mistake": "Writes the same number in both boxes."
    }
   },
   {
@@ -186,7 +186,7 @@
    "say": "Mark your own work with a colored pen.",
    "ask": "What did you get for each problem?",
    "look_for": {
-    "right": "1: 26 · 2: 500, 50 and 5 · 3: 36 · 4: 32, 32 and 32 · 5: False: 4,000 ÷ 100 = 40 (2 places) · 6: 600 ÷ 10, 6,000 ÷ 100 and 60,000 ÷ 1,000 · 7: 450 ÷ 10 = 45 · 4,500 ÷ 100 = 45 · 45,000 ÷ 1,000 = 45. These are the only 3 ways.",
+    "right": "1: 26 · 2: 500, 50 and 5 · 3: 36 · 4: 32, 32 and 32 · 5: False: 4,000 ÷ 100 = 40 (2 places) · 6: 600 ÷ 10, 6,000 ÷ 100 and 60,000 ÷ 1,000 · 7: 4,000 ÷ 10 = 40,000 ÷ 100 · 4,000 ÷ 100 = 40,000 ÷ 1,000. Both sides are 400, or both sides are 40.",
     "mistake": "Writes 320 for 3,200 ÷ 100: moves the digits only 1 place."
    }
   },

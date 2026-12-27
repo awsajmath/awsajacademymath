@@ -164,6 +164,7 @@
   ]
  },
  "wedo-2": {
+  "asks": {"n": 3, "0": "How much is each digit worth?"},
   "goal": "We find: the value of each digit in 278.",
   "steps": [
    "2 hundreds is 200.",

@@ -1,5 +1,6 @@
 {
  "wedo-0": {
+  "asks": {"n": 3, "0": "Which number is the smallest?"},
   "goal": "We find: the order of 62, 26 and 60.",
   "steps": [
    "Look at the tens. 26 is the smallest.",
@@ -434,6 +435,7 @@
   ]
  },
  "youdo-1": {
+  "asks": {"n": 3, "0": "Which number is the greatest?"},
   "goal": "We find: the order of 34, 28 and 43.",
   "steps": [
    "Look at the tens. 43 is the greatest.",
@@ -540,6 +542,7 @@
   ]
  },
  "youdo-2": {
+  "asks": {"n": 3, "1": "Can it stand flat on the desk?"},
   "goal": "We find: the shape with no flat faces.",
   "steps": [
    "Look at each shape.",

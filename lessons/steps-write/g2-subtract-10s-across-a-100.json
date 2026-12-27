@@ -82,6 +82,7 @@
   "answer": "247 − 70 = 177."
  },
  "wedo-1": {
+  "asks": {"n": 5, "1": "420 has 2 tens. Do we cross a hundred to take 5?"},
   "goal": "We decide: which subtractions cross a hundred.",
   "steps": [
    "450 − 30: 5 tens, take 3. No.",
@@ -272,6 +273,7 @@
   "answer": "210 − 30 = 180."
  },
  "youdo-4": {
+  "asks": {"n": 4, "1": "Count back 2 tens from 403. Where do we land?"},
   "goal": "We decide: is 403 − 20 = 383 true?",
   "steps": [
    "403 has 0 tens, so we go past 400.",
@@ -353,6 +355,7 @@
   "answer": "15 − 8 = 7."
  },
  "warm-2": {
+  "asks": {"n": 3, "1": "Start at 50. Where do 25, 10 and 5 more take us?"},
   "goal": "We find: the total of 50 dh, 25 dh, 10 dh and 5 dh.",
   "steps": [
    "Start with the biggest coin: 50 dh.",

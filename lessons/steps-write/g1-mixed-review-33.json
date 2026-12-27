@@ -1,5 +1,6 @@
 {
  "wedo-0": {
+  "asks": {"n": 3, "0": "How much are the tens?"},
   "goal": "We find: the tens and ones of 74.",
   "steps": [
    "The tens: 7 tens is 70.",
@@ -65,6 +66,7 @@
   ]
  },
  "wedo-1": {
+  "asks": {"n": 3, "1": "Is it flat or solid?"},
   "goal": "We find: the cone.",
   "steps": [
    "Look at each shape.",
@@ -214,6 +216,7 @@
   ]
  },
  "wedo-3": {
+  "asks": {"n": 3, "0": "How much is 1 circle?"},
   "goal": "We find: how many circles to draw.",
   "steps": [
    "1 circle is 1 vote.",
@@ -431,6 +434,7 @@
   ]
  },
  "youdo-2": {
+  "asks": {"n": 3, "1": "Can we pick it up like a ball or a box?"},
   "goal": "We find: the flat shape.",
   "steps": [
    "Look at each shape.",

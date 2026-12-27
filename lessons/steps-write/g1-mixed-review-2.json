@@ -1,5 +1,6 @@
 {
  "wedo-0": {
+  "asks": {"n": 8, "0": "Which side is the tens?"},
   "goal": "We find: the number.",
   "steps": [
    "Tens: 4. Ones: 9.",
@@ -142,6 +143,7 @@
   ]
  },
  "wedo-3": {
+  "asks": {"n": 8, "0": "How many marks are in 1 full group?"},
   "goal": "We find: how many tally marks there are.",
   "steps": [
    "Each group with a line across is 5.",
@@ -341,6 +343,7 @@
   ]
  },
  "youdo-3": {
+  "asks": {"n": 7, "0": "Which side is the tens?"},
   "goal": "We find: the number.",
   "steps": [
    "The tens go first: 8 tens. Then 3 ones.",

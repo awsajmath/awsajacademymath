@@ -228,11 +228,11 @@
   },
   {
    "n": 26,
-   "say": "V is 5. Add I for each 1 more.",
-   "ask": "Which numeral is 5?",
+   "say": "Count the letters: I, V and X.",
+   "ask": "How many letters are in VI? Add 1 more I.",
    "look_for": {
-    "right": "V, VI, VII, VIII. V = 5, VI = 6, VII = 7, VIII = 8.",
-    "mistake": "Uses IV or IX. They are 4 and 9."
+    "right": "3 = III · 7 = VII · 12 = XII. VIII has 4 letters. These are the only 3.",
+    "mistake": "Writes VIII. It has 4 letters."
    }
   },
   {

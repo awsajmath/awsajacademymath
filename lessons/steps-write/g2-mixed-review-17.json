@@ -237,6 +237,7 @@
   ]
  },
  "youdo-1": {
+  "asks": {"n": 3, "0": "What does 1 circle show?"},
   "goal": "We find: how many circles we draw for Juice.",
   "steps": [
    "Look at the key: 1 circle is 1 child.",

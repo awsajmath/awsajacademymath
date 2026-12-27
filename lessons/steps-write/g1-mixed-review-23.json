@@ -162,6 +162,7 @@
   ]
  },
  "wedo-2": {
+  "asks": {"n": 3, "1": "How many parts are shaded?"},
   "goal": "We find: the bar that shows 1/4.",
   "steps": [
    "Look at the parts of each shape.",
@@ -493,6 +494,7 @@
   ]
  },
  "youdo-2": {
+  "asks": {"n": 3, "0": "Do they start at the same line?"},
   "goal": "We find: the longest thing.",
   "steps": [
    "They all start at the same line.",

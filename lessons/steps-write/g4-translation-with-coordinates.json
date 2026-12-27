@@ -63,6 +63,7 @@
   "keep": [{"k": "grid", "x": [0, 10], "y": [0, 7], "pts": [[8, 6, "(8, 6)", "o"]], "arrows": [[0, 0, 8, 0, ""], [8, 0, 8, 6, ""]]}, {"k": "grid", "x": [0, 10], "y": [0, 7], "pts": [[8, 6, "(8, 6)", "o"]], "arrows": [[8, 6, 5, 6, "3 left"]]}, {"k": "grid", "x": [0, 10], "y": [0, 7], "pts": [[8, 6, "(8, 6)", "o"], [5, 1, "?", "b"]], "arrows": [[8, 6, 5, 6, "3 left"], [5, 6, 5, 1, "5 down"]]}, {"k": "grid", "x": [0, 10], "y": [0, 7], "pts": [[8, 6, "(8, 6)", "o"], [5, 1, "(5, 1)", "b"]], "arrows": [[8, 6, 5, 6, "3 left"], [5, 6, 5, 1, "5 down"]]}]
  },
  "ido-0": {
+  "asks": {"n": 4, "1": "Does a move right change x or y?"},
   "goal": "We find: the new coordinates after 4 squares right.",
   "steps": [
    "Find A: 1 across, 4 up. A is (1, 4).",
@@ -111,6 +112,7 @@
   "answer": "(8, 4)"
  },
  "wedo-1": {
+  "asks": {"n": 4, "2": "3 down: do we add 3 or subtract 3?"},
   "goal": "We find: the new coordinates after 4 right and 3 down.",
   "steps": [
    "Find (2, 7): 2 across, 7 up. The move starts here.",
@@ -126,6 +128,7 @@
   "answer": "(6, 4)"
  },
  "youdo-0": {
+  "asks": {"n": 4, "2": "There is no move up or down. What happens to y?"},
   "goal": "We find: the new coordinates after 3 squares right.",
   "steps": [
    "Find (2, 3): 2 across, 3 up. The move starts here.",
@@ -156,6 +159,7 @@
   "answer": "(6, 5)"
  },
  "youdo-4": {
+  "asks": {"n": 4, "2": "5 down: which coordinate changes?"},
   "goal": "We find: the new coordinates after 10 right and 5 down.",
   "steps": [
    "Start with (15, 20): x is 15 and y is 20.",
@@ -171,6 +175,7 @@
   "answer": "(25, 15)"
  },
  "youdo-8": {
+  "asks": {"n": 4, "1": "What is the new x-coordinate after 5 right?"},
   "goal": "We find: the new coordinates after 5 squares right.",
   "steps": [
    "Find (3, 4): 3 across, 4 up. The move starts here.",
@@ -201,6 +206,7 @@
   "answer": "(7, 6)"
  },
  "pre-0": {
+  "asks": {"n": 3, "1": "How far up is A?"},
   "goal": "We find: the coordinates of A.",
   "steps": [
    "Start at 0. Go across the x-axis to 4, right under A.",
@@ -217,6 +223,7 @@
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  },
  "pre-2": {
+  "asks": {"n": 3, "1": "How many jumps is it from A to B?"},
   "goal": "We find: how many squares from A to B.",
   "steps": [
    "Start at A, at x = 2. Count the squares right to B.",
@@ -234,6 +241,7 @@
   "keep": [{"k": "own", "marks": [["ring", 92.2, 79.6, 28, 28]]}, {"k": "own", "marks": [["ring", 212.2, 79.6, 28, 28], ["path", "M106.2,93.6 Q121.2,117.6 136.2,93.6 M129.0,97.2 L136.2,93.6 L136.1,101.6", "o"], ["t", 121.2, 119.6, "1", "r", 24], ["path", "M136.2,93.6 Q151.2,117.6 166.2,93.6 M159.0,97.2 L166.2,93.6 L166.1,101.6", "o"], ["t", 151.2, 119.6, "2", "r", 24], ["path", "M166.2,93.6 Q181.2,117.6 196.2,93.6 M189.0,97.2 L196.2,93.6 L196.1,101.6", "o"], ["t", 181.2, 119.6, "3", "r", 24], ["path", "M196.2,93.6 Q211.2,117.6 226.2,93.6 M219.0,97.2 L226.2,93.6 L226.1,101.6", "o"], ["t", 211.2, 119.6, "?", "r", 24]]}, {"k": "own", "marks": [["path", "M106.2,93.6 Q121.2,117.6 136.2,93.6 M129.0,97.2 L136.2,93.6 L136.1,101.6", "o"], ["t", 121.2, 119.6, "1", "r", 24], ["path", "M136.2,93.6 Q151.2,117.6 166.2,93.6 M159.0,97.2 L166.2,93.6 L166.1,101.6", "o"], ["t", 151.2, 119.6, "2", "r", 24], ["path", "M166.2,93.6 Q181.2,117.6 196.2,93.6 M189.0,97.2 L196.2,93.6 L196.1,101.6", "o"], ["t", 181.2, 119.6, "3", "r", 24], ["path", "M196.2,93.6 Q211.2,117.6 226.2,93.6 M219.0,97.2 L226.2,93.6 L226.1,101.6", "o"], ["t", 211.2, 119.6, "4", "r", 24]]}]
  },
  "youdo-5": {
+  "asks": {"n": 4, "2": "How many squares up is B from A?"},
   "goal": "We find: the move from A to B.",
   "steps": [
    "A is (2, 3). B is (6, 5).",
@@ -251,6 +259,7 @@
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  },
  "ido-2": {
+  "asks": {"n": 4, "2": "What does 5 up do to each y-coordinate?"},
   "goal": "We find: the new vertices after 3 right and 5 up.",
   "steps": [
    "Each vertex moves 3 right and 5 up.",
@@ -267,6 +276,7 @@
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  },
  "youdo-10": {
+  "asks": {"n": 4, "1": "2 right: do we add 2 to x or to y?"},
   "goal": "We find: the new vertices after 2 right and 3 up.",
   "steps": [
    "Each vertex moves 2 right and 3 up.",
@@ -283,6 +293,7 @@
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  },
  "youdo-2": {
+  "asks": {"n": 4, "1": "The triangle moves 4 right. What do we add 4 to?"},
   "goal": "We find: the new vertices after 4 right.",
   "steps": [
    "Each vertex moves 4 right.",
@@ -332,6 +343,7 @@
   "answer": "23 × 4 = 92."
  },
  "warm-2": {
+  "asks": {"n": 3, "1": "Is 35° more or less than a right angle?"},
   "goal": "We decide: is 35° acute, right or obtuse?",
   "steps": [
    "A right angle is 90°.",
@@ -347,6 +359,7 @@
   "answer": "35° is acute."
  },
  "pre-1": {
+  "asks": {"n": 4, "2": "Does a translation flip or turn the shape?"},
   "goal": "We decide: is a translation a slide, a flip or a turn?",
   "steps": [
    "A flip turns the shape over.",
@@ -527,6 +540,7 @@
   "fill": ["(6, 6)"]
  },
  "youdo-7": {
+  "asks": {"n": 3, "1": "Which coordinate does a move right change?"},
   "boxes": ["x", "8", "8"],
   "goal": "We find: why Ahmed is wrong, and we find the new point.",
   "steps": [
@@ -557,21 +571,22 @@
   "fill": ["(8, 8)"]
  },
  "youdo-13": {
-  "goal": "We find: an answer that works.",
+  "asks": {"n": 4, "1": "What is the new x number?"},
+  "goal": "We find: 2 ways that work.",
   "steps": [
-   "Pick a move: 4 right and 2 up.",
-   "(1, 1) goes to (5, 3).",
-   "(3, 1) goes to (7, 3).",
-   "(1, 4) goes to (5, 6).",
-   "So the new vertices are (5, 3), (7, 3) and (5, 6)."
+   "A is at (1, 1).",
+   "Go 4 right: 1 + 4 = 5.",
+   "Go 2 up: 1 + 2 = 3.",
+   "So A is at (5, 3)."
   ],
-  "why": "Add to x to go right. Add to y to go up.",
+  "why": "Every vertex moves the same distance the same way.",
   "say": [
-   "Move every vertex the same way.",
+   "Right adds to x.",
+   "Up adds to y.",
    "4 right and 2 up:",
-   "(5, 3), (7, 3), (5, 6)"
+   "A is at (5, 3)"
   ],
-  "answer": "4 right and 2 up: (5, 3), (7, 3), (5, 6). It can move 1 to 5 right and 1 or 2 up.",
-  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["4 right and 2 up: (?, ?), (?, ?), (?, ?)"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["4 right and 2 up: (?, ?), (?, ?), (?, ?)"]}], [{"k": "own"}, {"k": "eq", "rows": ["4 right and 2 up: (5, 3), (?, 3), (5, ?)"]}], [{"k": "own"}, {"k": "eq", "rows": ["4 right and 2 up: (5, 3), (7, 3), (5, ?)"]}], {"k": "own"}, [{"k": "own", "marks": [["path", "M172 303.33L277.33 303.33L172 145.33z", "b"], ["path", "M382.67 198L488 198L382.67 40z", "r"], ["arrow", 288.9608868163323, 297.51955659183386, 476.3724465170011, 203.81377674149945, "k"], ["dot", 172.0, 303.3333333333333, "b"], ["dot", 382.66666666666663, 198.0, "r"], ["t", 346.66666666666663, 216.0, "(5, 3)", "r", 23], ["dot", 277.33333333333337, 303.3333333333333, "b"], ["dot", 488.0, 198.0, "r"], ["t", 534.0, 216.0, "(7, 3)", "r", 23], ["dot", 172.0, 145.33333333333331, "b"], ["dot", 382.66666666666663, 40.0, "r"], ["t", 426.66666666666663, 40.0, "(5, 6)", "r", 23]]}, {"k": "eq", "rows": ["4 right and 2 up: (5, 3), (7, 3), (5, 6)"]}]]}
+  "answer": "4 right and 2 up: A is at (5, 3) · 2 right and 1 up: A is at (3, 2). It can move 1 to 5 right and 1 or 2 up.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["? right and ? up: A is at (?, ?)"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["? right and ? up: A is at (?, ?)"]}], [{"k": "own"}, {"k": "eq", "rows": ["4 right and ? up: A is at (5, ?)"]}], {"k": "own"}, [{"k": "own", "marks": [["path", "M390 212L510 212L390 32z", "r"], ["dot", 390.0, 212.0, "r"], ["t", 452.0, 238.0, "A (5, 3)", "r", 24], ["arrow", 161.6275534829989, 326.18622325850055, 378.3724465170011, 217.81377674149945, "k"]]}, {"k": "eq", "rows": ["4 right and 2 up: A is at (5, 3)", "2 right and 1 up: A is at (3, 2)"]}]]}
  }
 }

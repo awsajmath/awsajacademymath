@@ -262,6 +262,7 @@
   ]
  },
  "wedo-2": {
+  "asks": {"n": 2, "1": "Who has extra?"},
   "goal": "We find: what Ali has: fewer or more.",
   "steps": [
    "Match 1 to 1.",
@@ -385,6 +386,7 @@
   ]
  },
  "wedo-3": {
+  "asks": {"n": 2, "0": "What does a triangle look like?"},
   "goal": "We find: the triangle.",
   "steps": [
    "Think of a triangle: it has 3 sides.",
@@ -540,6 +542,7 @@
   ]
  },
  "youdo-1": {
+  "asks": {"n": 2, "0": "What do you see?"},
   "goal": "We find: the name of the shape.",
   "steps": [
    "Look at the shape: it has 2 long, 2 short sides.",
@@ -694,6 +697,7 @@
   ]
  },
  "youdo-3": {
+  "asks": {"n": 2, "1": "Who has extra?"},
   "goal": "We find: what Sara has: fewer or more.",
   "steps": [
    "Match 1 to 1.",

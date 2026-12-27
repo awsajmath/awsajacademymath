@@ -1,5 +1,6 @@
 {
  "pre-1": {
+  "asks": {"n": 4, "1": "Start at 5. What numbers come next?"},
   "goal": "We find: how many counters?",
   "steps": [
    "The top row is full: 5.",
@@ -16,6 +17,7 @@
   "answer": "There are 9 counters."
  },
  "warm-1": {
+  "asks": {"n": 3, "1": "Which pencil goes further?"},
   "goal": "We decide: which pencil is longer?",
   "steps": [
    "They start at the same line.",
@@ -30,6 +32,7 @@
   "answer": "The top pencil is longer."
  },
  "warm-3": {
+  "asks": {"n": 7, "6": "What number is 4 tens and 2 ones?"},
   "goal": "We find: the number the tens and ones show.",
   "steps": [
    "Count the tens in 10s: 10, 20, 30, 40.",
@@ -46,6 +49,7 @@
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  },
  "pre-2": {
+  "asks": {"n": 4, "2": "How many more from 5 to 7?"},
   "goal": "We find: the other part when the whole is 7 and one part is 5.",
   "steps": [
    "Point to the whole: 7. Point to the part: 5.",
@@ -62,6 +66,7 @@
   "answer": "The other part is 2."
  },
  "exit-1": {
+  "asks": {"n": 4, "3": "Start at 5. Count on 4. What number?"},
   "goal": "We find: the whole when the parts are 4 and 5.",
   "steps": [
    "Point to the parts: 4 and 5.",
@@ -330,6 +335,7 @@
   }
  },
  "wedo-3": {
+  "asks": {"n": 4, "2": "Is 10 too many or too few?"},
   "goal": "We find: the whole. Is Lulwa right?",
   "steps": [
    "The parts are 2 and 3.",
@@ -486,6 +492,7 @@
   }
  },
  "youdo-7": {
+  "asks": {"n": 5, "4": "What 2 parts can make 6?"},
   "goal": "We find: 2 parts that make 6.",
   "steps": [
    "The whole is 6. We use 6 boxes.",
@@ -533,6 +540,7 @@
   "note": "Many answers are possible: any 2 parts that make 6."
  },
  "youdo-8": {
+  "asks": {"n": 4, "2": "Is 12 too many or too few?"},
   "goal": "We find: the whole. Is Noor right?",
   "steps": [
    "The parts are 3 and 3.",
@@ -553,6 +561,7 @@
   ]
  },
  "youdo-9": {
+  "asks": {"n": 4, "1": "What goes with 2 to make 7?"},
   "goal": "We find: 2 ways that work.",
   "steps": [
    "Pick card 2.",

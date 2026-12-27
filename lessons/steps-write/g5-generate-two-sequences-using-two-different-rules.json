@@ -31,6 +31,7 @@
   "answer": "6 × 9 = 54."
  },
  "warm-1": {
+  "asks": {"n": 6, "2": "Look at 4. Is it 4 or less, or 5 or more?"},
   "goal": "We find: 5,349 rounded to the nearest hundred.",
   "steps": [
    "Circle the hundreds digit: 3.",
@@ -68,6 +69,7 @@
   "answer": "4,750 + 3,080 = 7,830."
  },
  "exit-0": {
+  "asks": {"n": 3, "2": "Start at 0 and add 8. What are the first 4 terms?"},
   "goal": "We find: the first 4 terms of each pattern.",
   "steps": [
    "Pattern A starts at 0. The rule is add 4: each term is 4 more than the term before.",
@@ -85,6 +87,7 @@
   "keep": [{"k": "tab", "head": ["Term", "1", "2", "3", "4"], "rows": [["Add 4", "0", "?", "?", "?"], ["Add 8", "0", "", "", ""]], "first": true, "hr": [0], "top": [[1, 2, "+ 4"], [2, 3, "+ 4"], [3, 4, "+ 4"]]}, {"k": "tab", "head": ["Term", "1", "2", "3", "4"], "rows": [["Add 4", "0", "4", "8", "12"], ["Add 8", "0", "?", "?", "?"]], "first": true, "hr": [1], "top": [[1, 2, "+ 8"], [2, 3, "+ 8"], [3, 4, "+ 8"]]}, [{"k": "tab", "head": ["Term", "1", "2", "3", "4"], "rows": [["Add 4", "0", "4", "8", "12"], ["Add 8", "0", "8", "16", "24"]], "first": true}, {"k": "gk", "p": [["eq", "A: 0, 4, 8, {b:12}", 36], ["eq", "B: 0, 8, 16, {b:24}", 36]]}]]
  },
  "ido-0": {
+  "asks": {"n": 4, "3": "Which numbers do we land on after 0?"},
   "goal": "We find: the next terms after 0 with the rule add 3.",
   "steps": [
    "Start at 0. It is the first number.",
@@ -103,6 +106,7 @@
   "makePics": [{"k": "gk", "p": [["t", "0 cubes", "k", 30]]}, {"k": "gk", "p": [["row", ["col", ["grid", 1, 3, {"f": []}], ["t", "0", "k", 26]], ["col", ["grid", 1, 3, {"f": [[0, 2, "b"], [0, 1, "b"], [0, 0, "b"]]}], ["t", "3", "k", 26]], {"gap": 30}]]}, {"k": "gk", "p": [["row", ["col", ["grid", 1, 9, {"f": []}], ["t", "0", "k", 26]], ["col", ["grid", 1, 9, {"f": [[0, 8, "b"], [0, 7, "b"], [0, 6, "b"]]}], ["t", "3", "k", 26]], ["col", ["grid", 1, 9, {"f": [[0, 8, "b"], [0, 7, "b"], [0, 6, "b"], [0, 5, "b"], [0, 4, "b"], [0, 3, "b"]]}], ["t", "6", "k", 26]], ["col", ["grid", 1, 9, {"f": [[0, 8, "b"], [0, 7, "b"], [0, 6, "b"], [0, 5, "b"], [0, 4, "b"], [0, 3, "b"], [0, 2, "b"], [0, 1, "b"], [0, 0, "b"]]}], ["t", "?", "k", 26]], {"gap": 30}]]}]
  },
  "ido-1": {
+  "asks": {"n": 3, "2": "Which numbers does Pattern B land on after 0?"},
   "goal": "We find: both patterns.",
   "steps": [
    "Pattern A starts at 0. The rule is add 3: each term is 3 more than the term before.",
@@ -148,6 +152,7 @@
   "answer": "The next number is 16."
  },
  "pre-1": {
+  "asks": {"n": 3, "2": "How big is the jump every time?"},
   "goal": "We find: the rule for 5, 10, 15, 20.",
   "steps": [
    "Look at 5 and 10. Find the jump from 5 to 10.",
@@ -195,6 +200,7 @@
   "answer": "A: 0, 1, 2, 3, 4. B: 0, 5, 10, 15, 20. Each B term is 5 times the A term."
  },
  "youdo-0": {
+  "asks": {"n": 4, "3": "Keep adding 5 from 0. Which numbers do we land on?"},
   "goal": "We find: the next terms after 0 with the rule add 5.",
   "steps": [
    "Start at 0. It is the first number.",
@@ -347,6 +353,7 @@
   "fill": ["6", "18", "8", "24"]
  },
  "youdo-6": {
+  "asks": {"n": 4, "2": "Which rule gives 0, 6, 12, 18?"},
   "goal": "We find: 3 ways that work.",
   "steps": [
    "Pick A: Add 2. The terms are 0, 2, 4, 6.",
@@ -438,6 +445,7 @@
   }
  },
  "youdo-7": {
+  "asks": {"n": 4, "1": "Add 6 each time from 0. What is the 5th term?"},
   "goal": "We find: an answer that works.",
   "steps": [
    "The 1st term is 0. The 5th term is 4 jumps later.",

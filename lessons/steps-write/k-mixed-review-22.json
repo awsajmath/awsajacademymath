@@ -190,6 +190,7 @@
   ]
  },
  "wedo-3": {
+  "asks": {"n": 2, "0": "How many sticks are there?"},
   "goal": "We find: the shape we can make.",
   "steps": [
    "1 stick is 1 side. 3 sticks make 3 sides.",
@@ -306,6 +307,7 @@
   ]
  },
  "youdo-1": {
+  "asks": {"n": 2, "0": "How many sticks are there?"},
   "goal": "We find: the shape we can make.",
   "steps": [
    "1 stick is 1 side. 6 sticks make 6 sides.",

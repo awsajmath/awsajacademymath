@@ -154,6 +154,7 @@
   ]
  },
  "wedo-3": {
+  "asks": {"n": 3, "0": "How much is 1 space?"},
   "goal": "We find: the number at the arrow.",
   "steps": [
    "The line goes from 0 to 100. It has 10 equal spaces.",
@@ -201,6 +202,7 @@
   ]
  },
  "youdo-0": {
+  "asks": {"n": 3, "0": "How much is 1 space?"},
   "goal": "We find: the number at the arrow.",
   "steps": [
    "The line goes from 40 to 60. It has 10 equal spaces.",

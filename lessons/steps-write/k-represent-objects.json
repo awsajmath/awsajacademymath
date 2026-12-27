@@ -1,5 +1,6 @@
 {
  "warm-1": {
+  "asks": {"n": 6, "5": "How many corners did we count?"},
   "goal": "We find: how many corners a square has.",
   "steps": [
    "Put a finger on 1 corner. Mark it with a dot.",
@@ -17,6 +18,7 @@
   "answer": "A square has 4 corners."
  },
  "warm-0": {
+  "asks": {"n": 3, "1": "What numbers do we say?"},
   "goal": "We find: how many stars?",
   "steps": [
    "Touch each star once.",
@@ -32,6 +34,7 @@
   "answer": "There are 7 stars."
  },
  "youdo-0": {
+  "asks": {"n": 4, "2": "Which number tells how many?"},
   "goal": "We find: how many counters?",
   "steps": [
    "Touch each counter once.",
@@ -48,6 +51,7 @@
   "answer": "There are 3 counters."
  },
  "youdo-1": {
+  "asks": {"n": 3, "1": "How do we count on from 5?"},
   "goal": "We find: how many counters?",
   "steps": [
    "The top row is full: 5.",
@@ -63,6 +67,7 @@
   "answer": "There are 7 counters."
  },
  "youdo-2": {
+  "asks": {"n": 4, "2": "Which number tells how many?"},
   "goal": "We find: how many counters?",
   "steps": [
    "Touch each counter once.",
@@ -79,6 +84,7 @@
   "answer": "There are 4 counters."
  },
  "exit-1": {
+  "asks": {"n": 4, "2": "Which number tells how many?"},
   "goal": "We find: how many counters?",
   "steps": [
    "Touch each counter once.",
@@ -95,6 +101,7 @@
   "answer": "There are 5 counters."
  },
  "ido-0": {
+  "asks": {"n": 4, "3": "How many counters match the birds?"},
   "goal": "We find: how many counters we need.",
   "steps": [
    "Start at the top left.",
@@ -134,6 +141,7 @@
   }
  },
  "wedo-0": {
+  "asks": {"n": 5, "4": "How many counters are there in all?"},
   "goal": "We find: how many counters we need.",
   "steps": [
    "3 counters are done.",
@@ -175,6 +183,7 @@
   }
  },
  "wedo-1": {
+  "asks": {"n": 4, "2": "How many apples are left over?"},
   "goal": "We find: how many counters we need.",
   "steps": [
    "Start at the top left.",
@@ -212,6 +221,7 @@
   }
  },
  "youdo-3": {
+  "asks": {"n": 4, "3": "How many counters match the stars?"},
   "goal": "We find: how many counters we need.",
   "steps": [
    "Start at the top left.",
@@ -248,6 +258,7 @@
   }
  },
  "youdo-6": {
+  "asks": {"n": 5, "4": "How many counters are there in all?"},
   "goal": "We find: how many counters we need.",
   "steps": [
    "Start at the top left.",
@@ -392,6 +403,7 @@
   }
  },
  "youdo-8": {
+  "asks": {"n": 4, "2": "How many counters match 6 pencils?"},
   "goal": "We find: an answer that works.",
   "steps": [
    "Take 6 pencils.",
@@ -406,9 +418,10 @@
    "There are 6 things."
   ],
   "answer": "There are 6 things. Count the things. Count the counters. They match.",
-  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, [{"k": "own", "marks": [["paint", "M121.76 46a30.24 30.24 0 1 0 60.48 0a30.24 30.24 0 1 0 -60.48 0z", "r"], ["paint", "M205.76 46a30.24 30.24 0 1 0 60.48 0a30.24 30.24 0 1 0 -60.48 0z", "r"], ["paint", "M289.76 46a30.24 30.24 0 1 0 60.48 0a30.24 30.24 0 1 0 -60.48 0z", "r"], ["paint", "M373.76 46a30.24 30.24 0 1 0 60.48 0a30.24 30.24 0 1 0 -60.48 0z", "r"], ["paint", "M457.76 46a30.24 30.24 0 1 0 60.48 0a30.24 30.24 0 1 0 -60.48 0z", "r"], ["paint", "M121.76 130a30.24 30.24 0 1 0 60.48 0a30.24 30.24 0 1 0 -60.48 0z", "r"]]}, {"k": "eq", "rows": ["There are 6 things."]}]]}
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own"}, {"k": "own", "marks": [["paint", "M121.76 46a30.24 30.24 0 1 0 60.48 0a30.24 30.24 0 1 0 -60.48 0z", "r"], ["paint", "M205.76 46a30.24 30.24 0 1 0 60.48 0a30.24 30.24 0 1 0 -60.48 0z", "r"], ["paint", "M289.76 46a30.24 30.24 0 1 0 60.48 0a30.24 30.24 0 1 0 -60.48 0z", "r"], ["paint", "M373.76 46a30.24 30.24 0 1 0 60.48 0a30.24 30.24 0 1 0 -60.48 0z", "r"], ["paint", "M457.76 46a30.24 30.24 0 1 0 60.48 0a30.24 30.24 0 1 0 -60.48 0z", "r"], ["paint", "M121.76 130a30.24 30.24 0 1 0 60.48 0a30.24 30.24 0 1 0 -60.48 0z", "r"]]}, {"k": "own", "marks": [["paint", "M121.76 46a30.24 30.24 0 1 0 60.48 0a30.24 30.24 0 1 0 -60.48 0z", "r"], ["paint", "M205.76 46a30.24 30.24 0 1 0 60.48 0a30.24 30.24 0 1 0 -60.48 0z", "r"], ["paint", "M289.76 46a30.24 30.24 0 1 0 60.48 0a30.24 30.24 0 1 0 -60.48 0z", "r"], ["paint", "M373.76 46a30.24 30.24 0 1 0 60.48 0a30.24 30.24 0 1 0 -60.48 0z", "r"], ["paint", "M457.76 46a30.24 30.24 0 1 0 60.48 0a30.24 30.24 0 1 0 -60.48 0z", "r"], ["paint", "M121.76 130a30.24 30.24 0 1 0 60.48 0a30.24 30.24 0 1 0 -60.48 0z", "r"], ["t", 152, 46, "1", "k", 34], ["t", 236, 46, "2", "k", 34], ["t", 320, 46, "3", "k", 34], ["t", 404, 46, "4", "k", 34], ["t", 488, 46, "5", "k", 34], ["t", 152, 130, "6", "k", 34]]}, [{"k": "own", "marks": [["paint", "M121.76 46a30.24 30.24 0 1 0 60.48 0a30.24 30.24 0 1 0 -60.48 0z", "r"], ["paint", "M205.76 46a30.24 30.24 0 1 0 60.48 0a30.24 30.24 0 1 0 -60.48 0z", "r"], ["paint", "M289.76 46a30.24 30.24 0 1 0 60.48 0a30.24 30.24 0 1 0 -60.48 0z", "r"], ["paint", "M373.76 46a30.24 30.24 0 1 0 60.48 0a30.24 30.24 0 1 0 -60.48 0z", "r"], ["paint", "M457.76 46a30.24 30.24 0 1 0 60.48 0a30.24 30.24 0 1 0 -60.48 0z", "r"], ["paint", "M121.76 130a30.24 30.24 0 1 0 60.48 0a30.24 30.24 0 1 0 -60.48 0z", "r"]]}, {"k": "eq", "rows": ["There are 6 things."]}]]}
  },
  "wedo-3": {
+  "asks": {"n": 4, "1": "Does frame A show 9?"},
   "goal": "We find: the ten frame that shows 9.",
   "steps": [
    "Frame A: the top row is 5. Count on: 6, 7, 8.",
@@ -441,6 +454,7 @@
   }
  },
  "youdo-4": {
+  "asks": {"n": 4, "2": "How many are below in frame A?"},
   "goal": "We find: the ten frame that shows 6.",
   "steps": [
    "Frame B: count 1, 2, 3, 4. That is not 6.",
@@ -473,6 +487,7 @@
   }
  },
  "exit-0": {
+  "asks": {"n": 4, "1": "How many more make 7?"},
   "goal": "We find: how to draw 7 counters.",
   "steps": [
    "Fill the top row: 1, 2, 3, 4, 5.",
@@ -491,6 +506,7 @@
   "keep": [[{"k": "own", "crop": [0, 0, 422, 62], "h": 70}, {"k": "gk", "p": [["tf", 5, 0]]}], [{"k": "own", "crop": [0, 0, 422, 62], "h": 70}, {"k": "gk", "p": [["tf", 5, 2]]}], [{"k": "own", "crop": [0, 0, 422, 62], "h": 70}, {"k": "gk", "p": [["tf", 5, 2], ["eq", "5 + 2 = [?]", 38]]}], [{"k": "own", "crop": [0, 0, 422, 62], "h": 70}, {"k": "gk", "p": [["tf", 7, 0], ["eq", "5 + 2 = {b:7}", 38]]}]]
  },
  "youdo-7": {
+  "asks": {"n": 4, "2": "What mistake did Maha make?"},
   "goal": "We decide: does the ten frame show 7?",
   "steps": [
    "The top row is full: 5.",
@@ -523,6 +539,7 @@
   }
  },
  "youdo-9": {
+  "asks": {"n": 4, "3": "Are there any empty boxes?"},
   "goal": "We decide: is the ten frame full?",
   "steps": [
    "There are 10 cookies. 1 counter for each cookie.",
@@ -539,6 +556,7 @@
   "answer": "Yes. 10 counters fill the ten frame."
  },
  "pre-1": {
+  "asks": {"n": 4, "2": "Which row is full?"},
   "goal": "We find: how many counters?",
   "steps": [
    "Touch each counter once.",
@@ -555,6 +573,7 @@
   "answer": "There are 5 counters."
  },
  "warm-3": {
+  "asks": {"n": 3, "1": "How do we count 2 more?"},
   "goal": "We find: 3 apples and 2 apples. How many in all?",
   "steps": [
    "Count the apples: 3.",
@@ -625,6 +644,7 @@
   }
  },
  "pre-2": {
+  "asks": {"n": 4, "3": "How many more make 4?"},
   "goal": "We find: how to draw 4 counters.",
   "steps": [
    "Say 1. Draw 1 counter.",
@@ -656,6 +676,7 @@
   }
  },
  "youdo-10": {
+  "asks": {"n": 4, "1": "Does frame B show 7?"},
   "goal": "We find: the ten frame that shows 7.",
   "steps": [
    "Frame B: the top row is 5. Count on: 6, 7, 8.",
@@ -673,6 +694,7 @@
   "pic": {"fp": "78b9xk", "make": [["Copy frame A with counters. How many?", {"k": "gk", "p": [["t", "A", "k", 28], ["tf", 5, 2], ["eq", "[?]", 34]]}], ["Copy frame B. Fill the top row first.", {"k": "gk", "p": [["t", "B", "k", 28], ["tf", 5, 0], ["cu", [[3, "b"]], {"per": 11}]]}], ["Put in the others. Start at 5. Count on.", {"k": "gk", "p": [["t", "B", "k", 28], ["tf", 5, 0], ["cu", [[3, "b"]], {"per": 11}], ["eq", "5, 6, [?]", 34]]}], ["Frame B has 8. Is that 7?", {"k": "gk", "p": [["t", "B", "k", 28], ["tf", 5, 3], ["eq", "8", 34]]}]], "see": [["Point to frame A. Point to frame B.", {"k": "own"}], ["Frame A: the top row is 5. Count on.", {"k": "own", "marks": [["path", "M4,4 h200 v80 h-200 Z", "b"], ["t", 184, 24, "5", "w", 24], ["t", 24, 64, "6", "w", 24], ["t", 64, 64, "?", "w", 24]]}], ["Frame B: the top row is 5. Count on.", {"k": "own", "marks": [["path", "M252,4 h200 v80 h-200 Z", "b"], ["t", 432, 24, "5", "w", 24], ["t", 272, 64, "6", "w", 24], ["t", 312, 64, "7", "w", 24], ["t", 352, 64, "?", "w", 24]]}], ["Frame B shows 8. Is it 7?", {"k": "own", "marks": [["path", "M252,4 h200 v80 h-200 Z", "b"], ["t", 432, 24, "5", "w", 24], ["t", 272, 64, "6", "w", 24], ["t", 312, 64, "7", "w", 24], ["t", 352, 64, "8", "w", 24]]}], ["So circle the frame that shows 7.", {"k": "own"}]], "first": true, "write": [{"k": "own", "marks": [["path", "M252,4 h200 v80 h-200 Z", "b"], ["t", 432, 24, "5", "w", 24], ["t", 272, 64, "6", "w", 24], ["t", 312, 64, "7", "w", 24], ["t", 352, 64, "8", "w", 24]]}, {"k": "own", "marks": [["path", "M252,4 h200 v80 h-200 Z", "b"], ["t", 432, 24, "5", "w", 24], ["t", 272, 64, "6", "w", 24], ["t", 312, 64, "7", "w", 24], ["t", 352, 64, "8", "w", 24]]}, {"k": "own", "marks": [["path", "M4,4 h200 v80 h-200 Z", "b"], ["t", 184, 24, "5", "w", 24], ["t", 24, 64, "6", "w", 24], ["t", 64, 64, "?", "w", 24]]}, {"k": "own", "crop": [-4, -4, 464, 140], "marks": [["ring", 2, 2, 204, 128, "b"], ["t", 184, 24, "5", "w", 24], ["t", 24, 64, "6", "w", 24], ["t", 64, 64, "7", "w", 24]]}]}
  },
  "youdo-11": {
+  "asks": {"n": 4, "2": "How many counters did we draw?"},
   "goal": "We find: an answer that works.",
   "steps": [
    "Pick the cars.",
@@ -687,6 +709,6 @@
    "I need 6 counters."
   ],
   "answer": "I need 6 counters. 4 for birds, 6 for cars, 9 for stars.",
-  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["I need ? counters."]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["I need ? counters."]}], [{"k": "own"}, {"k": "eq", "rows": ["I need ? counters."]}], {"k": "own"}, [{"k": "own", "marks": [["ring", 8, 74, 402, 48, "b"], ["paint", "M434 77a15 15 0 1 0 30 0a15 15 0 1 0 -30 0z", "r"], ["paint", "M476 77a15 15 0 1 0 30 0a15 15 0 1 0 -30 0z", "r"], ["paint", "M518 77a15 15 0 1 0 30 0a15 15 0 1 0 -30 0z", "r"], ["paint", "M560 77a15 15 0 1 0 30 0a15 15 0 1 0 -30 0z", "r"], ["paint", "M602 77a15 15 0 1 0 30 0a15 15 0 1 0 -30 0z", "r"], ["paint", "M434 119a15 15 0 1 0 30 0a15 15 0 1 0 -30 0z", "r"]]}, {"k": "eq", "rows": ["I need 6 counters."]}]]}
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["I need ? counters."]}]]], "write": [[{"k": "own", "marks": [["ring", 8, 74, 402, 48, "b"]]}, {"k": "eq", "rows": ["I need ? counters."]}], [{"k": "own", "marks": [["ring", 8, 74, 402, 48, "b"], ["paint", "M434 77a15 15 0 1 0 30 0a15 15 0 1 0 -30 0z", "r"], ["paint", "M476 77a15 15 0 1 0 30 0a15 15 0 1 0 -30 0z", "r"], ["paint", "M518 77a15 15 0 1 0 30 0a15 15 0 1 0 -30 0z", "r"], ["paint", "M560 77a15 15 0 1 0 30 0a15 15 0 1 0 -30 0z", "r"], ["paint", "M602 77a15 15 0 1 0 30 0a15 15 0 1 0 -30 0z", "r"], ["paint", "M434 119a15 15 0 1 0 30 0a15 15 0 1 0 -30 0z", "r"]]}, {"k": "eq", "rows": ["I need ? counters."]}], [{"k": "own", "marks": [["ring", 8, 74, 402, 48, "b"], ["paint", "M434 77a15 15 0 1 0 30 0a15 15 0 1 0 -30 0z", "r"], ["paint", "M476 77a15 15 0 1 0 30 0a15 15 0 1 0 -30 0z", "r"], ["paint", "M518 77a15 15 0 1 0 30 0a15 15 0 1 0 -30 0z", "r"], ["paint", "M560 77a15 15 0 1 0 30 0a15 15 0 1 0 -30 0z", "r"], ["paint", "M602 77a15 15 0 1 0 30 0a15 15 0 1 0 -30 0z", "r"], ["paint", "M434 119a15 15 0 1 0 30 0a15 15 0 1 0 -30 0z", "r"], ["t", 449, 77, "1", "k", 22.5], ["t", 491, 77, "2", "k", 22.5], ["t", 533, 77, "3", "k", 22.5], ["t", 575, 77, "4", "k", 22.5], ["t", 617, 77, "5", "k", 22.5], ["t", 449, 119, "6", "k", 22.5]]}, {"k": "eq", "rows": ["I need ? counters."]}], [{"k": "own", "marks": [["ring", 8, 74, 402, 48, "b"], ["paint", "M434 77a15 15 0 1 0 30 0a15 15 0 1 0 -30 0z", "r"], ["paint", "M476 77a15 15 0 1 0 30 0a15 15 0 1 0 -30 0z", "r"], ["paint", "M518 77a15 15 0 1 0 30 0a15 15 0 1 0 -30 0z", "r"], ["paint", "M560 77a15 15 0 1 0 30 0a15 15 0 1 0 -30 0z", "r"], ["paint", "M602 77a15 15 0 1 0 30 0a15 15 0 1 0 -30 0z", "r"], ["paint", "M434 119a15 15 0 1 0 30 0a15 15 0 1 0 -30 0z", "r"]]}, {"k": "eq", "rows": ["I need 6 counters."]}]]}
  }
 }

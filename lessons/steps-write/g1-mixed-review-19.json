@@ -397,6 +397,7 @@
   ]
  },
  "youdo-3": {
+  "asks": {"n": 3, "1": "Do all the sides meet?"},
   "goal": "We find: the drawing of a triangle.",
   "steps": [
    "A triangle has 3 straight sides. It is closed.",

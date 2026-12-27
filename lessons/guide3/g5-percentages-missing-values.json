@@ -25,5 +25,5 @@
   {"n": 22, "say": "Think what fraction of 400 is 100.", "ask": "What percent of 400 is 100?", "look_for": {"right": "25; 10", "mistake": "Writes 4%: sees 100 fits into 400 four times, but 100 is 1/4, so 25%."}},
   {"n": 23, "say": "Work out each one.", "ask": "Is 25% of 40 equal to 80?", "look_for": {"right": "50% of 80 = 40; 10% of 300 = 30; 75% of 40 = 30", "mistake": "Circles 25% of 40 = 80: mixes up the part and the whole."}},
   {"n": 24, "say": "Find 10% first, then find 100%.", "ask": "What is the number?", "look_for": {"right": "The number is 50. 10% = 30 ÷ 6 = 5, so 100% = 50. The whole must be bigger than 30.", "mistake": "Says 18: finds 60% of 30 instead of the whole."}},
-  {"n": 25, "say": "Find 100% for each clue.", "ask": "If 10% is 20, what is the number?", "look_for": {"right": "120 · 140 · 160. 180 works too. There are 4 numbers.", "mistake": "Uses only 1 clue."}}
+  {"n": 25, "say": "The number is 10 times its 10%.", "ask": "If 10% is 21, what is 100%?", "look_for": {"right": "10% of 210 = 21 · 10% of 250 = 25 · 10% of 280 = 28. Any number between 200 and 300 works.", "mistake": "Divides by 10 and writes 2.1."}}
  ]}

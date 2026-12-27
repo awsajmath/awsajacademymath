@@ -1,5 +1,6 @@
 {
  "warm-2": {
+  "asks": {"n": 4, "1": "How many of the 4 parts are shaded?"},
   "goal": "We find: the fraction that is shaded.",
   "steps": [
    "Count all the equal parts: 4. That is the denominator.",
@@ -16,6 +17,7 @@
   "answer": "3/4 is shaded."
  },
  "pre-1": {
+  "asks": {"n": 3, "2": "Row 1 ends on 3. Where does row 2 end?"},
   "goal": "We find: how many squares.",
   "steps": [
    "2 rows of 3 squares.",

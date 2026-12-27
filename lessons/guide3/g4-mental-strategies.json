@@ -228,11 +228,11 @@
   },
   {
    "n": 26,
-   "say": "Find 2 digits that add to 13.",
-   "ask": "Which addition facts make 13?",
+   "say": "Round and adjust. 1,999 is almost 2,000.",
+   "ask": "Which easy number is 1,999 close to?",
    "look_for": {
-    "right": "9,000 + 4,000 = 13,000 · 8,000 + 5,000 = 13,000 · 7,000 + 6,000 = 13,000. You can also turn the digits around.",
-    "mistake": "Uses digits that add to 3."
+    "right": "1,999 + 3,001 = 5,000 · 2,499 + 2,501 = 5,000. The other number always ends in 01.",
+    "mistake": "Writes 1,999 + 3,000. The total is 1 less than 5,000."
    }
   }
  ]

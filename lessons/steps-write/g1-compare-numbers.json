@@ -1,5 +1,6 @@
 {
  "warm-0": {
+  "asks": {"n": 4, "2": "How many sides does the square have?"},
   "goal": "We find: the shape with 4 sides.",
   "steps": [
    "Put a finger on one side. Count each side once.",
@@ -32,6 +33,7 @@
   "answer": "9 + 4 = 13."
  },
  "pre-1": {
+  "asks": {"n": 4, "2": "How many jumps of 1 is it from 30 to the arrow?"},
   "goal": "We find: the number the arrow points to.",
   "steps": [
    "There are 10 intervals from 30 to 40. Each interval is 1.",
@@ -48,6 +50,7 @@
   "answer": "The arrow points to 33."
  },
  "warm-3": {
+  "asks": {"n": 8, "6": "Count on 5 ones from 20. Where do you stop?"},
   "goal": "We find: 2 tens and 5 ones = ?",
   "steps": [
    "Count the tens in 10s: 10, 20.",
@@ -79,6 +82,7 @@
   "answer": "45 = 4 tens and 5 ones."
  },
  "ido-0": {
+  "asks": {"n": 4, "1": "Which do we compare first: tens or ones?"},
   "goal": "We find: <, > or = for 65 and 25.",
   "steps": [
    "Line up the digits. Start at the left.",
@@ -95,6 +99,7 @@
   "answer": "65 > 25."
  },
  "wedo-0": {
+  "asks": {"n": 4, "3": "Which sign goes between 73 and 37?"},
   "goal": "We find: <, > or = for 73 and 37.",
   "steps": [
    "Line up the digits. Start at the left.",
@@ -111,6 +116,7 @@
   "answer": "73 > 37."
  },
  "wedo-2": {
+  "asks": {"n": 5, "3": "47 and 45 have the same tens. Which is greater?"},
   "goal": "We find: <, > or = for each pair.",
   "steps": [
    "Line up the digits. Start at the left.",
@@ -128,6 +134,7 @@
   "answer": "47 < 91, 47 > 39 and 47 > 45."
  },
  "wedo-3": {
+  "asks": {"n": 5, "3": "Which is greater: 4 ones or 2 ones?"},
   "goal": "We find: <, > or = for 54 and 52.",
   "steps": [
    "Line up the digits. Start at the left.",
@@ -145,6 +152,7 @@
   "answer": "54 > 52."
  },
  "youdo-0": {
+  "asks": {"n": 4, "2": "Which is greater: 4 tens or 2 tens?"},
   "goal": "We find: <, > or = for 42 and 24.",
   "steps": [
    "Line up the digits. Start at the left.",
@@ -161,6 +169,7 @@
   "answer": "42 > 24."
  },
  "youdo-1": {
+  "asks": {"n": 5, "3": "Which is less: 6 ones or 9 ones?"},
   "goal": "We find: <, > or = for 36 and 39.",
   "steps": [
    "Line up the digits. Start at the left.",
@@ -195,6 +204,7 @@
   "answer": "56 < 65, 71 > 70 and 40 = 40."
  },
  "exit-0": {
+  "asks": {"n": 4, "2": "62 and 69 have the same tens. Which is less?"},
   "goal": "We find: <, > or = for each pair.",
   "steps": [
    "Line up the digits. Start at the left.",
@@ -213,6 +223,7 @@
   "keep": [{"k": "gk", "p": [["row", ["pv", ["Tens", "Ones"], [["9", "3"], ["3", "9"]], {}], ["pv", ["Tens", "Ones"], [["6", "2"], ["6", "9"]], {}], {"gap": 60}]]}, {"k": "gk", "p": [["row", ["pv", ["Tens", "Ones"], [["9", "3"], ["3", "9"]], {"hl": 0}], ["pv", ["Tens", "Ones"], [["6", "2"], ["6", "9"]], {}], {"gap": 60}]]}, {"k": "gk", "p": [["row", ["pv", ["Tens", "Ones"], [["9", "3"], ["3", "9"]], {}], ["pv", ["Tens", "Ones"], [["6", "2"], ["6", "9"]], {"hl": 1}], {"gap": 60}]]}, {"k": "eq", "rows": ["93 > 39", "62 < 69"]}]
  },
  "youdo-4": {
+  "asks": {"n": 5, "2": "Which has no tens: 16 or 6?"},
   "goal": "We decide: the words that make each one true.",
   "steps": [
    "Line up the digits. Start at the left.",
@@ -230,6 +241,7 @@
   "answer": "31 is less than 34, 16 is greater than 6 and 70 is greater than 17."
  },
  "ido-1": {
+  "asks": {"n": 5, "2": "The tens are the same. What do we compare next?"},
   "goal": "We find: <, > or = for 83 and 87.",
   "steps": [
    "Line up the digits. Start at the left.",
@@ -248,6 +260,7 @@
   "ask": "Write <, > or =. // 83 [<] 87"
  },
  "wedo-1": {
+  "asks": {"n": 4, "2": "Are numbers further along the line greater or less?"},
   "goal": "We find: is 41 less than, greater than or equal to 38?",
   "steps": [
    "Find 38 on the number line.",
@@ -295,6 +308,7 @@
   "answer": "60 + 7 < 87 (67 < 87) and 5 tens 1 one > 2 tens 8 ones (51 > 28)."
  },
  "youdo-3": {
+  "asks": {"n": 4, "1": "Which is further right: 23 or 27?"},
   "goal": "We find: is 27 less than, greater than or equal to 23?",
   "steps": [
    "Find 23 on the number line.",
@@ -325,6 +339,7 @@
   }
  },
  "youdo-5": {
+  "asks": {"n": 4, "2": "How many tens do 30 ones make?"},
   "goal": "We find: <, > or = for each pair.",
   "steps": [
    "19 and 90: 1 ten is less than 9 tens.",
@@ -377,6 +392,7 @@
   "answer": "50 < 57, 45 = 45 and 30 > 26."
  },
  "youdo-8": {
+  "asks": {"n": 3, "2": "Which numbers are between 32 and 35?"},
   "goal": "We find: the numbers greater than 32 and less than 35.",
   "steps": [
    "Find 32 on the number line.",
@@ -407,6 +423,7 @@
   "box": ["33", "34"]
  },
  "youdo-9": {
+  "asks": {"n": 4, "1": "What number is 2 tens and 13 ones?"},
   "goal": "We decide: is 2 tens and 13 ones less than 3 tens?",
   "steps": [
    "13 ones is 1 ten and 3 ones.",
@@ -424,6 +441,7 @@
   "keep": [0, {"k": "gk", "p": [["b10", 0, 2, 3, {"a": [0, 1, 0], "lab": "33"}]]}, {"k": "gk", "p": [["row", ["b10", 0, 2, 3, {"a": [0, 1, 0], "lab": "33"}], ["b10", 0, 3, 0, {"a": [0, 0, 0], "lab": "30"}], {"gap": 70}]]}, {"k": "gk", "p": [["row", ["b10", 0, 2, 3, {"a": [0, 1, 0], "lab": "33"}], ["b10", 0, 3, 0, {"a": [0, 0, 0], "lab": "30"}], {"gap": 70}], ["eq", "33 {b:>} 30", 38], ["opt", ["True", "False"], {}]]}]
  },
  "exit-1": {
+  "asks": {"n": 4, "2": "How many tens does 90 have? How many does 9 have?"},
   "goal": "We find: the greater amount, 9 tens or 9 ones.",
   "steps": [
    "9 tens is 90.",
@@ -441,6 +459,7 @@
   "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
  },
  "pre-2": {
+  "asks": {"n": 5, "2": "How many of the 20 dots have no partner?"},
   "goal": "We decide: which number is greater, 14 or 20.",
   "steps": [
    "Line up 14 dots and 20 dots, one under the other.",
@@ -459,6 +478,7 @@
   "keep": [{"k": "gk", "p": [["col", ["row", ["cu", [[14, "r"]], {"per": 20}], ["t", "14", "r", 30]], ["row", ["cu", [[20, "b"]], {"per": 20}], ["t", "20", "b", 30]]]]}, 0, 0, 0, {"k": "cards", "items": ["14", "20"], "now": [1]}]
  },
  "warm-2": {
+  "asks": {"n": 3, "1": "How many marks is it from 38 back to 30?"},
   "goal": "We find: the ten that 38 is closer to.",
   "steps": [
    "From 38 to 40, count the marks: 2.",
@@ -500,6 +520,7 @@
   "ask": "Write <, > or =. // 30 + 8 [<] 78 // 6 tens 2 ones [>] 4 tens 9 ones"
  },
  "youdo-11": {
+  "asks": {"n": 4, "2": "Which is less: 1 ten or 8 tens?"},
   "goal": "We decide: is Wafa right that 18 is greater than 81?",
   "steps": [
    "Wafa compared the ones. Compare the tens first.",
@@ -517,6 +538,7 @@
   "pic": {"fp": "u687qc", "make": [["Build 18: 1 rod and 8 cubes.", {"k": "gk", "p": [["row", ["b10", 0, 1, 8, {"lab": "18"}], {"gap": 60}]]}], ["Build 81: 8 rods and 1 cube.", {"k": "gk", "p": [["row", ["b10", 0, 1, 8, {"lab": "18"}], ["b10", 0, 8, 1, {"lab": "81"}], {"gap": 60}]]}], ["Count the rods first. Each rod is 10. Which number has more?", "="]], "see": [["Read Wafa's words. Wafa looks at the ones.", [{"k": "own", "marks": [["path", "M68 3H133V87H68Z", "b"], ["path", "M274 3H339V87H274Z", "b"]]}, {"k": "cards", "items": ["18 is greater than 81.", "8 ones is more than 1 one."], "w": 1}]], ["Look at the tens first: 1 ten and 8 tens.", {"k": "own", "marks": [["path", "M3 3H68V87H3Z", "b"], ["path", "M209 3H274V87H209Z", "b"]]}], ["Find 18 and 81 on the number line. Further right is greater.", [{"k": "own", "h": 120, "marks": [["ring", 40, 102, 56, 34], ["ring", 246, 102, 56, 34]], "crop": [-4, -4, 350, 146]}, {"k": "line", "lo": 0, "hi": 100, "step": 10, "lab": 1, "pts": [[18, "18", "r"], [81, "81", "b"]]}]], ["So is Wafa right? Circle True or False.", [{"k": "own"}, {"k": "cards", "items": ["True", "False"]}]]]}
  },
  "youdo-12": {
+  "asks": {"n": 5, "3": "64 and 69 have the same tens. Which is less?"},
   "goal": "We find: <, > or = for each pair.",
   "steps": [
    "Line up the digits. Start at the left.",
@@ -535,6 +557,7 @@
   "ask": "Write <, > or =. // 64 [<] 82  64 [>] 58  64 [<] 69"
  },
  "youdo-13": {
+  "asks": {"n": 4, "1": "Which is further right: 57 or 62?"},
   "goal": "We find: is 62 less than, greater than or equal to 57?",
   "steps": [
    "Find 57 on the number line.",
@@ -553,6 +576,7 @@
   "ask": "Find 62 and 57 on the number line. Compare them. // 62 is {less than|*greater than|equal to} 57."
  },
  "youdo-14": {
+  "asks": {"n": 4, "1": "Is 62 greater or less than 58?"},
   "goal": "We find: all the answers that work.",
   "steps": [
    "Try 5 tens: 52 is less than 58.",

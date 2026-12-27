@@ -18,7 +18,6 @@
   "62df0a12b8": "Prerequisite first: count in 4s to 32, then in 8s to 32. Ask, is 32 in both?",
   "3d23f8d420": "Partly done: 72 and 64 are written. Student takes away 8 for each next box.",
   "eef7bc8cc4": "Fewer: do 8 × ? = 80 only. Ask, how many 8s make 80?",
-  "2bd85ce849": "Fewer: check 6 × 8 = 8 × 6 only. The parts change places; ask, is it the same?",
   "1aad702b5a": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
   "8d7cb2a007": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
   "fced1d6a22": "Give the fact: 4 × 4 = 16 is written. Student doubles it for 4 × 8.",
@@ -31,6 +30,7 @@
   "6765e7e99d": "Smaller: 3 jumps of 8 first (24), then 7 jumps.",
   "b2593cffc8": "Do 4 × 8 only. Give the first step: 40 − 8 is written.",
   "b12b47a377": "Give the first number. The student finds the rest, then tries a different first number.",
-  "2407b197b2": "Give the first number. The student finds the rest, then tries a different first number."
+  "2407b197b2": "Give the first number. The student finds the rest, then tries a different first number.",
+  "94d63bbdfc": "Fewer: check 6 × 8 = 8 × 6 only. The parts change places; ask, is it the same?"
  }
 }

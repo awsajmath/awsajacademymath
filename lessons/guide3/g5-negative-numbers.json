@@ -178,7 +178,7 @@
    "ask": "What is your answer?",
    "look_for": {
     "right": "False (−5 is less than −3). True. True.",
-    "mistake": "Calling −5 &gt; −3 true."
+    "mistake": "Calling −5 > −3 true."
    }
   },
   {

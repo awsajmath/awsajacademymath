@@ -1,5 +1,6 @@
 {
  "warm-0": {
+  "asks": {"n": 3, "2": "How many balls did we touch?"},
   "goal": "We find: how many balls?",
   "steps": [
    "Touch each ball once.",
@@ -14,6 +15,7 @@
   "answer": "There are 8 balls."
  },
  "warm-1": {
+  "asks": {"n": 4, "2": "Which line goes further?"},
   "goal": "We find: which line is longer?",
   "steps": [
    "Line up the ends.",
@@ -45,6 +47,7 @@
   "answer": "The next number is 5."
  },
  "warm-3": {
+  "asks": {"n": 4, "2": "Which tower is taller: 4 or 7?"},
   "goal": "We find: which is greater, 4 or 7?",
   "steps": [
    "Build 4 cubes and 7 cubes.",
@@ -83,6 +86,7 @@
   "fill": ["4"]
  },
  "pre-1": {
+  "asks": {"n": 3, "1": "What is 3 more than 5?"},
   "goal": "We find: the parts are 5 and 3. What is the whole?",
   "steps": [
    "The parts are 5 and 3.",
@@ -98,6 +102,7 @@
   "answer": "The whole is 8."
  },
  "pre-2": {
+  "asks": {"n": 3, "1": "What is 3 more than 7?"},
   "goal": "We find: 3 red and 7 yellow. How many in all?",
   "steps": [
    "The parts are 3 and 7.",
@@ -145,6 +150,7 @@
   }
  },
  "ido-1": {
+  "asks": {"n": 4, "2": "How many jumps from 2 to 7?"},
   "goal": "We find: the other part. The whole is 7. One part is 2.",
   "steps": [
    "The whole is 7. One part is 2.",
@@ -268,6 +274,7 @@
   "fill": ["3", "1", "2", "2"]
  },
  "wedo-3": {
+  "asks": {"n": 5, "1": "Do 3 and 3 make 5?"},
   "goal": "We decide: which are bonds to 5? Circle them.",
   "steps": [
    "Check 1 + 4 = 5. Yes.",
@@ -370,6 +377,7 @@
   }
  },
  "youdo-2": {
+  "asks": {"n": 4, "1": "6 in all. How many are yellow?"},
   "boxes": ["5", "1", "4", "2"],
   "goal": "We find: 2 ways to make 6",
   "steps": [
@@ -417,6 +425,7 @@
   "note": "Many answers. Any 2 different bonds to 6 are right. Starting with 5 red is only an example."
  },
  "youdo-3": {
+  "asks": {"n": 5, "1": "Do 3 and 4 make 6?"},
   "goal": "We decide: which are bonds to 6? Circle them.",
   "steps": [
    "Check 0 + 6 = 6. Yes.",
@@ -453,6 +462,7 @@
   }
  },
  "youdo-4": {
+  "asks": {"n": 4, "2": "Do 6 and 2 make 9?"},
   "goal": "We decide: which are bonds to 9? Color them.",
   "steps": [
    "Check 2 + 7 = 9. Yes. 8 + 2 = 10. No.",
@@ -541,6 +551,7 @@
   "keep": [{"k": "gk", "p": [["pw", "8", ["6", "?"]]]}, {"k": "line", "lo": 0, "hi": 10, "step": 1, "ring": [6], "jumps": [[6, 7, ""], [7, 8, ""]], "lab": 1}, [{"k": "line", "lo": 0, "hi": 10, "step": 1, "ring": [6, 8], "jumps": [[6, 7, "1"], [7, 8, "?"]], "lab": 1}, {"k": "gk", "p": [["eq", "6 + [?] = 8", 38]]}], {"k": "gk", "p": [["pw", "8", ["6", "2"]], ["eq", "6 + {b:2} = 8", 38]]}]
  },
  "exit-1": {
+  "asks": {"n": 4, "2": "Is the whole more than 5?"},
   "goal": "We decide: Joud says 5 + 1 is a bond to 5. Is Joud right?",
   "steps": [
    "There are 5 red and 1 yellow.",
@@ -573,6 +584,7 @@
   "fill": ["6"]
  },
  "youdo-6": {
+  "asks": {"n": 5, "3": "Do 5 and 2 make 7?"},
   "goal": "We find: the bonds to 7.",
   "steps": [
    "Check 2 + 5 = 7. Yes.",

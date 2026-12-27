@@ -1,5 +1,6 @@
 {
  "warm-3": {
+  "asks": {"n": 5, "2": "Which shape has 4 straight sides?"},
   "goal": "We find: which shape is the square.",
   "steps": [
    "Look at each shape.",
@@ -31,6 +32,7 @@
   "answer": "1 less than 9 is 8."
  },
  "warm-0": {
+  "asks": {"n": 4, "2": "We counted 6. What numbers come next?"},
   "goal": "We find: how many balls?",
   "steps": [
    "Touch each ball once.",
@@ -47,6 +49,7 @@
   "answer": "There are 9 balls."
  },
  "pre-0": {
+  "asks": {"n": 3, "1": "Which tower reaches higher?"},
   "goal": "We decide: which tower is tall?",
   "steps": [
    "They stand on the same floor.",
@@ -61,6 +64,7 @@
   "answer": "B is taller."
  },
  "pre-1": {
+  "asks": {"n": 3, "1": "Which ribbon goes further?"},
   "goal": "We decide: which ribbon is long?",
   "steps": [
    "They start at the same line.",
@@ -75,6 +79,7 @@
   "answer": "B is longer."
  },
  "ido-0": {
+  "asks": {"n": 4, "2": "Which goes further: the pen or the pencil?"},
   "goal": "We decide: is the pen longer or shorter than the pencil?",
   "steps": [
    "The pen and the pencil start at the same line.",
@@ -90,6 +95,7 @@
   "answer": "The pen is longer than the pencil."
  },
  "ido-1": {
+  "asks": {"n": 5, "1": "Tall or short?"},
   "goal": "We find: all the words for the tree.",
   "steps": [
    "Look at the tree and the flower.",
@@ -106,6 +112,7 @@
   "answer": "The tree is tall, heavy and large."
  },
  "wedo-0": {
+  "asks": {"n": 4, "2": "Which train goes further?"},
   "goal": "We decide: which train is longer?",
   "steps": [
    "They start at the same line.",
@@ -121,6 +128,7 @@
   "answer": "A is longer."
  },
  "wedo-1": {
+  "asks": {"n": 4, "2": "Which tower reaches higher?"},
   "goal": "We decide: which tower is taller?",
   "steps": [
    "They stand on the same floor.",
@@ -136,6 +144,7 @@
   "answer": "B is taller."
  },
  "wedo-3": {
+  "asks": {"n": 4, "2": "Which goes further: A or B?"},
   "goal": "We decide: is A longer or shorter than B?",
   "steps": [
    "They start at the same line.",
@@ -151,6 +160,7 @@
   "answer": "A is longer than B."
  },
  "youdo-0": {
+  "asks": {"n": 4, "2": "Which flower reaches higher?"},
   "goal": "We decide: which flower is taller?",
   "steps": [
    "They stand on the same floor.",
@@ -166,6 +176,7 @@
   "answer": "B is taller."
  },
  "youdo-1": {
+  "asks": {"n": 4, "2": "Which tree has the lower top?"},
   "goal": "We decide: which tree is shorter?",
   "steps": [
    "They stand on the same floor.",
@@ -181,6 +192,7 @@
   "answer": "B is shorter."
  },
  "youdo-2": {
+  "asks": {"n": 4, "2": "Which ribbon goes further?"},
   "goal": "We decide: which ribbon is longer?",
   "steps": [
    "They start at the same line.",
@@ -196,6 +208,7 @@
   "answer": "B is longer."
  },
  "youdo-4": {
+  "asks": {"n": 4, "2": "Which stops first: A or B?"},
   "goal": "We decide: is A longer or shorter than B?",
   "steps": [
    "They start at the same line.",
@@ -211,6 +224,7 @@
   "answer": "A is shorter than B."
  },
  "youdo-5": {
+  "asks": {"n": 4, "2": "Which reaches higher: Ali or the tree?"},
   "goal": "We decide: which is taller, Ali or the tree?",
   "steps": [
    "They stand on the same floor.",
@@ -226,6 +240,7 @@
   "answer": "The tree is taller."
  },
  "exit-1": {
+  "asks": {"n": 4, "2": "Which stops first: the crayon or the pencil?"},
   "goal": "We decide: is the crayon longer or shorter than the pencil?",
   "steps": [
    "They start at the same line.",
@@ -241,6 +256,7 @@
   "answer": "The crayon is shorter than the pencil."
  },
  "wedo-2": {
+  "asks": {"n": 4, "1": "What must we do before we compare?"},
   "goal": "We decide: is Tamim correct that A is longer?",
   "steps": [
    "The ribbons do not start at the same line.",
@@ -271,6 +287,7 @@
   }
  },
  "youdo-3": {
+  "asks": {"n": 5, "1": "Is it heavy?"},
   "goal": "We find: all the words for the elephant.",
   "steps": [
    "Look at the elephant.",
@@ -302,6 +319,7 @@
   }
  },
  "exit-0": {
+  "asks": {"n": 5, "1": "Is it light?"},
   "goal": "We find: all the words for the butterfly.",
   "steps": [
    "Look at the butterfly.",
@@ -413,6 +431,7 @@
   "keep": [-1, {"k": "grid", "x": [0, 1000], "y": [-400, 0], "step": 100, "noax": true, "polys": [{"p": [[-259, 196], [1259, 196], [1259, -1637], [-259, -1637]], "c": "w"}, {"p": [[-259, 196], [1259, 196], [1259, -1637], [-259, -1637]], "c": "w"}, {"p": [[-259, 196], [1259, 196], [1259, -1637], [-259, -1637]], "c": "w"}, {"p": [[15, -20], [115, -20], [115, -91], [15, -91]], "c": "r", "t": "8"}, {"p": [[15, -213], [115, -213], [115, -283], [15, -283]], "c": "b", "t": "5"}], "cir": [[195, -56, 27, "r"], [295, -56, 27, "r"], [395, -56, 27, "r"], [495, -56, 27, "r"], [595, -56, 27, "r"], [735, -56, 27, "r"], [835, -56, 27, "r"], [935, -56, 27, "r"], [195, -248, 29, "b"], [295, -248, 29, "b"], [395, -248, 29, "b"], [495, -248, 29, "b"], [595, -248, 29, "b"]]}, {"k": "grid", "x": [0, 1000], "y": [-400, 0], "step": 100, "noax": true, "polys": [{"p": [[-259, 196], [1259, 196], [1259, -1637], [-259, -1637]], "c": "w"}, {"p": [[-259, 196], [1259, 196], [1259, -1637], [-259, -1637]], "c": "w"}, {"p": [[-259, 196], [1259, 196], [1259, -1637], [-259, -1637]], "c": "w"}, {"p": [[963, -17], [978, -23], [985, -39], [985, -72], [978, -88], [963, -94], [707, -94], [691, -88], [685, -72], [685, -39], [691, -23], [707, -17]], "c": "y"}, {"p": [[195, -83], [195, -220]], "c": "k"}, {"p": [[295, -83], [295, -220]], "c": "k"}, {"p": [[395, -83], [395, -220]], "c": "k"}, {"p": [[495, -83], [495, -220]], "c": "k"}, {"p": [[595, -83], [595, -220]], "c": "k"}, {"p": [[15, -20], [115, -20], [115, -91], [15, -91]], "c": "r", "t": "8"}, {"p": [[15, -213], [115, -213], [115, -283], [15, -283]], "c": "b", "t": "5"}], "cir": [[195, -56, 27, "r"], [295, -56, 27, "r"], [395, -56, 27, "r"], [495, -56, 27, "r"], [595, -56, 27, "r"], [735, -56, 27, "r"], [835, -56, 27, "r"], [935, -56, 27, "r"], [195, -248, 29, "b"], [295, -248, 29, "b"], [395, -248, 29, "b"], [495, -248, 29, "b"], [595, -248, 29, "b"]]}, {"k": "grid", "x": [0, 1000], "y": [-400, 0], "step": 100, "noax": true, "polys": [{"p": [[-259, 196], [1259, 196], [1259, -1637], [-259, -1637]], "c": "w"}, {"p": [[-259, 196], [1259, 196], [1259, -1637], [-259, -1637]], "c": "w"}, {"p": [[-259, 196], [1259, 196], [1259, -1637], [-259, -1637]], "c": "w"}, {"p": [[963, -17], [978, -23], [985, -39], [985, -72], [978, -88], [963, -94], [707, -94], [691, -88], [685, -72], [685, -39], [691, -23], [707, -17]], "c": "y"}, {"p": [[195, -83], [195, -220]], "c": "k"}, {"p": [[295, -83], [295, -220]], "c": "k"}, {"p": [[395, -83], [395, -220]], "c": "k"}, {"p": [[495, -83], [495, -220]], "c": "k"}, {"p": [[595, -83], [595, -220]], "c": "k"}, {"p": [[15, -20], [115, -20], [115, -91], [15, -91]], "c": "r", "t": "8"}, {"p": [[15, -213], [115, -213], [115, -283], [15, -283]], "c": "b", "t": "5"}], "cir": [[195, -56, 27, "r"], [295, -56, 27, "r"], [395, -56, 27, "r"], [495, -56, 27, "r"], [595, -56, 27, "r"], [735, -56, 27, "r"], [835, -56, 27, "r"], [935, -56, 27, "r"], [195, -248, 29, "b"], [295, -248, 29, "b"], [395, -248, 29, "b"], [495, -248, 29, "b"], [595, -248, 29, "b"]]}, {"k": "grid", "x": [0, 1000], "y": [-400, 0], "step": 100, "noax": true, "polys": [{"p": [[-259, 196], [1259, 196], [1259, -1637], [-259, -1637]], "c": "w"}, {"p": [[-259, 196], [1259, 196], [1259, -1637], [-259, -1637]], "c": "w"}, {"p": [[-259, 196], [1259, 196], [1259, -1637], [-259, -1637]], "c": "w"}, {"p": [[963, -17], [978, -23], [985, -39], [985, -72], [978, -88], [963, -94], [707, -94], [691, -88], [685, -72], [685, -39], [691, -23], [707, -17]], "c": "y"}, {"p": [[195, -83], [195, -220]], "c": "k"}, {"p": [[295, -83], [295, -220]], "c": "k"}, {"p": [[395, -83], [395, -220]], "c": "k"}, {"p": [[495, -83], [495, -220]], "c": "k"}, {"p": [[595, -83], [595, -220]], "c": "k"}, {"p": [[104, -7], [120, -14], [126, -30], [126, -81], [120, -97], [104, -104], [26, -104], [11, -97], [4, -81], [4, -30], [11, -14], [26, -7]], "c": "y"}, {"p": [[15, -20], [115, -20], [115, -91], [15, -91]], "c": "r", "t": "8"}, {"p": [[15, -213], [115, -213], [115, -283], [15, -283]], "c": "b", "t": "5"}], "cir": [[195, -56, 27, "r"], [295, -56, 27, "r"], [395, -56, 27, "r"], [495, -56, 27, "r"], [595, -56, 27, "r"], [735, -56, 27, "r"], [835, -56, 27, "r"], [935, -56, 27, "r"], [195, -248, 29, "b"], [295, -248, 29, "b"], [395, -248, 29, "b"], [495, -248, 29, "b"], [595, -248, 29, "b"]]}]
  },
  "pre-2": {
+  "asks": {"n": 5, "3": "Is a giraffe tall or long?"},
   "goal": "We find: the word for height.",
   "steps": [
    "Height is how high something stands.",
@@ -429,6 +448,7 @@
   "answer": "Tall is the word for height."
  },
  "youdo-8": {
+  "asks": {"n": 4, "2": "Which goes further: A or B?"},
   "goal": "We decide: is B longer or shorter than A?",
   "steps": [
    "They start at the same line.",
@@ -446,6 +466,7 @@
   "ask": "Circle the word. // B is [longer] than A. {shorter|*longer}"
  },
  "youdo-9": {
+  "asks": {"n": 4, "2": "Where do we stop drawing?"},
   "goal": "We find: one that works.",
   "steps": [
    "Start on the ground line.",
@@ -461,6 +482,6 @@
    "and shorter than B."
   ],
   "answer": "It is taller than A and shorter than B. Any height between A and B is right.",
-  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, {"k": "own", "marks": [["path", "M320 164V284", "g"], ["paint", "M320 262Q364 256 366 226Q328 226 320 262z", "g"], ["paint", "M305 113a15 15 0 1 0 30 0a15 15 0 1 0 -30 0z", "r"], ["paint", "M324.97 127.51a15 15 0 1 0 30 0a15 15 0 1 0 -30 0z", "r"], ["paint", "M317.34 150.99a15 15 0 1 0 30 0a15 15 0 1 0 -30 0z", "r"], ["paint", "M292.66 150.99a15 15 0 1 0 30 0a15 15 0 1 0 -30 0z", "r"], ["paint", "M285.03 127.51a15 15 0 1 0 30 0a15 15 0 1 0 -30 0z", "r"], ["paint", "M307 134a13 13 0 1 0 26 0a13 13 0 1 0 -26 0z", "y"]]}]}
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own", "marks": [["line", 11.5, 287.9, 631.1, 287.9, "o"]]}, {"k": "own", "marks": [["path", "M320 164V284", "g"], ["paint", "M320 262Q364 256 366 226Q328 226 320 262z", "g"]]}, {"k": "own", "marks": [["path", "M320 164V284", "g"], ["paint", "M320 262Q364 256 366 226Q328 226 320 262z", "g"], ["paint", "M305 113a15 15 0 1 0 30 0a15 15 0 1 0 -30 0z", "r"], ["paint", "M324.97 127.51a15 15 0 1 0 30 0a15 15 0 1 0 -30 0z", "r"], ["paint", "M317.34 150.99a15 15 0 1 0 30 0a15 15 0 1 0 -30 0z", "r"], ["paint", "M292.66 150.99a15 15 0 1 0 30 0a15 15 0 1 0 -30 0z", "r"], ["paint", "M285.03 127.51a15 15 0 1 0 30 0a15 15 0 1 0 -30 0z", "r"], ["paint", "M307 134a13 13 0 1 0 26 0a13 13 0 1 0 -26 0z", "y"]]}, {"k": "own", "marks": [["path", "M320 164V284", "g"], ["paint", "M320 262Q364 256 366 226Q328 226 320 262z", "g"], ["paint", "M305 113a15 15 0 1 0 30 0a15 15 0 1 0 -30 0z", "r"], ["paint", "M324.97 127.51a15 15 0 1 0 30 0a15 15 0 1 0 -30 0z", "r"], ["paint", "M317.34 150.99a15 15 0 1 0 30 0a15 15 0 1 0 -30 0z", "r"], ["paint", "M292.66 150.99a15 15 0 1 0 30 0a15 15 0 1 0 -30 0z", "r"], ["paint", "M285.03 127.51a15 15 0 1 0 30 0a15 15 0 1 0 -30 0z", "r"], ["paint", "M307 134a13 13 0 1 0 26 0a13 13 0 1 0 -26 0z", "y"]]}]}
  }
 }

@@ -246,11 +246,11 @@
   },
   {
    "n": 28,
-   "say": "If 2 parts make 6, 1 part is 3.",
-   "ask": "How many are in 1 part?",
+   "say": "1 part is always 3.",
+   "ask": "If 2 parts make 6, how much is 1 part?",
    "look_for": {
-    "right": "2/3 of 9 = 6 · 2/4 of 12 = 6 · 2/5 of 15 = 6. The second number is always 3 times the first number.",
-    "mistake": "Puts 6 in each part."
+    "right": "2/3 of 9 = 6 · 2/4 of 12 = 6 · 2/5 of 15 = 6. The whole is always 3 times the number of parts.",
+    "mistake": "Changes the number of parts but keeps 9."
    }
   }
  ]

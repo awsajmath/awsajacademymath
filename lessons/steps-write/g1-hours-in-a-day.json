@@ -15,6 +15,7 @@
   "answer": "The next number is 24."
  },
  "pre-1": {
+  "asks": {"n": 3, "1": "How do we count the minutes around the clock?"},
   "goal": "We find: the minutes in 1 hour.",
   "steps": [
    "The long hand goes around once in 1 hour.",
@@ -62,6 +63,7 @@
   }
  },
  "ido-1": {
+  "asks": {"n": 5, "3": "When does the old day end?"},
   "goal": "We decide: when a new day starts.",
   "steps": [
    "The clock shows 12 o’clock. It comes 2 times in 1 day.",
@@ -80,6 +82,7 @@
   "pic": {"make": [["Set a toy clock to 12. Act out 12 at night. We sleep.", {"k": "gk", "p": [["row", ["clk", 12, 0, {}], ["em", "🌙", "night"], {"gap": 40}]]}], ["Turn the hour hand around 1 time. It is 12 again.", {"k": "gk", "p": [["clk", 12, 0, {"a": [0, 59.9]}]]}], ["Act out 12 in the day. We eat lunch.", {"k": "gk", "p": [["row", ["clk", 12, 0, {}], ["em", "☀️", "day"], {"gap": 40}]]}], ["Turn the hour hand around 1 more time. It is 12 at night again.", {"k": "gk", "p": [["row", ["clk", 12, 0, {}], ["em", "🌙", "night"], {"gap": 40}]]}]], "see": [["Look at the clock. Read the time.", {"k": "gk", "p": [["clk", 12, 0, {}]]}], ["12 comes 2 times. Look at 1 day.", {"k": "gk", "p": [["row", ["em", "🌙", "12 at night"], ["em", "☀️", "12 in the day"], ["em", "🌙", "12 at night"], {"gap": 40}]]}], ["When does the old day end?", {"k": "gk", "p": [["row", ["clk", 12, 0, {"r": 70}], {"gap": 10}], ["opt", ["12 at night", "12 in the day", "8 in the morning"], {}]]}]], "write": [{"k": "gk", "p": [["row", ["clk", 12, 0, {"r": 70}], {"gap": 10}], ["opt", ["12 at night", "12 in the day", "8 in the morning"], {}]]}, {"k": "gk", "p": [["row", ["clk", 12, 0, {}], ["em", "☀️", "lunch"], {"gap": 40}]]}, {"k": "gk", "p": [["row", ["clk", 12, 0, {}], ["em", "🌅", "8 in the morning"], {"gap": 40}]]}, {"k": "gk", "p": [["row", ["clk", 12, 0, {}], ["em", "🌙", "we sleep"], {"gap": 40}]]}, {"k": "gk", "p": [["row", ["clk", 12, 0, {"r": 70}], {"gap": 10}], ["opt", [["12 at night", "now"], "12 in the day", "8 in the morning"], {}]]}]}
  },
  "ido-2": {
+  "asks": {"n": 4, "3": "Which 12 is noon? Which 12 is midnight?"},
   "goal": "We find: the names for 12 at night and 12 in the day.",
   "steps": [
    "There are 2 twelves in a day.",
@@ -117,6 +120,7 @@
   }
  },
  "wedo-0": {
+  "asks": {"n": 5, "1": "Does a new day start at noon?"},
   "goal": "We decide: when a new day starts.",
   "steps": [
    "a) Noon is the middle of the day. No.",
@@ -167,6 +171,7 @@
   }
  },
  "wedo-2": {
+  "asks": {"n": 5, "1": "Is sleep at night long or short?"},
   "goal": "We decide: the unit for sleep at night.",
   "steps": [
    "Sleep at night is long.",
@@ -265,6 +270,7 @@
   "keep": [{"k": "gk", "p": [["row", ["turn", 0, 360, "round 1"], ["turn", 0, 360, "round 2"], {"gap": 50}]]}, [{"k": "clock", "times": ["12:00", "12:00"], "names": ["round 1: 12 hours", "round 2: 12 hours"]}, {"k": "gk", "p": [["eq", "12 + 12 = [?]", 36]]}], [{"k": "clock", "times": ["12:00", "12:00"], "names": ["round 1: 12 hours", "round 2: 12 hours"]}, {"k": "gk", "p": [["eq", "12 + 12 = {b:24} hours", 36]]}]]
  },
  "exit-1": {
+  "asks": {"n": 4, "1": "Is noon the start or the middle of the day?"},
   "goal": "We decide: when a new day starts.",
   "steps": [
    "a) Noon is the middle of the day. No.",
@@ -280,6 +286,7 @@
   "note": "Exit answer key is empty; b) midnight is from the guide."
  },
  "youdo-1": {
+  "asks": {"n": 4, "1": "Is noon in the day or at night?"},
   "goal": "We decide: which one is noon.",
   "steps": [
    "a) 12 in the day is noon. Yes.",
@@ -294,6 +301,7 @@
   "answer": "Noon is a) 12 in the day."
  },
  "youdo-2": {
+  "asks": {"n": 5, "1": "Is 1 clap long or short?"},
   "goal": "We decide: the unit for 1 clap.",
   "steps": [
    "Clap 1 time. It is very short.",
@@ -309,6 +317,7 @@
   "answer": "Clap 1 time takes seconds."
  },
  "youdo-4": {
+  "asks": {"n": 5, "2": "At half past 10 at night, is it dark or light?"},
   "goal": "We decide: which times are at night.",
   "steps": [
    "a) 2 at night: it is dark. Yes.",
@@ -343,6 +352,7 @@
   }
  },
  "youdo-5": {
+  "asks": {"n": 5, "2": "Are seconds and minutes long or short?"},
   "goal": "We decide: the unit for a school day.",
   "steps": [
    "A school day is long.",
@@ -358,6 +368,7 @@
   "answer": "A school day is in hours."
  },
  "youdo-7": {
+  "asks": {"n": 4, "1": "How many times does the hour hand go around in 1 day?"},
   "goal": "We find: why there are 24 hours in a day.",
   "steps": [
    "The hour hand goes around once in 12 hours.",
@@ -375,6 +386,7 @@
   "keep": [0, 2, 3, {"k": "gk", "p": [["row", ["clk", 12, 0, {"a": [0, 60], "lab": "1st turn", "r": 62}], ["clk", 12, 0, {"a": [0, 60], "lab": "2nd turn", "r": 62}]], ["bar", [["", [[12, "12", "r"], [12, "12", "b"]]]], {"top": "24 hours"}], ["eq", "12 + 12 = {b:24}", 34]]}]
  },
  "pre-0": {
+  "asks": {"n": 3, "1": "Which hand shows the hour? Where does it point?"},
   "goal": "We find: what time the clock shows.",
   "steps": [
    "The long hand points to 12. That means o’clock.",
@@ -424,6 +436,7 @@
   "keep": [{"k": "gk", "p": [["b10", 0, 2, 4, {"x": [0, 1, 0]}], ["eq", "2 tens − 1 ten = 1 ten", 30]]}, {"k": "gk", "p": [["b10", 0, 2, 4, {"x": [0, 1, 0]}], ["eq", "1 ten and {r:4} ones", 30]]}, {"k": "gk", "p": [["nl", 10, 30, 1, {"j": [[24, 14, "−10", 0]], "m": {"24": "r", "14": "b"}, "l": [10, 20, 30]}], ["eq", "24 − 10 = {b:14}", 38]]}]
  },
  "pre-2": {
+  "asks": {"n": 3, "1": "What is up when it is dark?"},
   "goal": "We find: what is up at night.",
   "steps": [
    "The sun is up in the day.",
@@ -481,6 +494,7 @@
   "pic": {"fp": "2lzvaf", "first": true, "make": [["Set a clock to 12. It is midnight.", {"k": "gk", "p": [["clk", 12, 0, {"lab": "midnight", "r": 80}]]}], ["Turn the hour hand 1 time around. Now it is noon. Count the hours.", {"k": "gk", "p": [["clk", 12, 0, {"lab": "12 hours", "r": 80, "a": [0, 59.5]}]]}], ["Turn it 1 more time. Now it is midnight again.", {"k": "gk", "p": [["row", ["clk", 12, 0, {"lab": "12 hours", "r": 80, "a": [0, 59.5]}], ["clk", 12, 0, {"lab": "12 hours", "r": 80, "a": [0, 59.5]}], {"gap": 50}]]}]], "see": [["Draw a clock. Midnight to noon is 1 turn.", {"k": "gk", "p": [["clk", 12, 0, {"lab": "midnight to noon", "r": 80, "a": [0, 59.5]}]]}], ["Draw 1 more clock. Noon to midnight is 1 more turn.", {"k": "gk", "p": [["row", ["clk", 12, 0, {"lab": "midnight to noon", "r": 80, "a": [0, 59.5]}], ["clk", 12, 0, {"lab": "noon to midnight", "r": 80, "a": [0, 59.5]}], {"gap": 50}]]}], ["Write 12 hours under each clock. Add them.", {"k": "gk", "p": [["row", ["clk", 12, 0, {"lab": "12 hours", "r": 80, "a": [0, 59.5]}], ["clk", 12, 0, {"lab": "12 hours", "r": 80, "a": [0, 59.5]}], {"gap": 50}], ["eq", "12 + 12 = [?]", 38]]}], ["So is it 12 hours? Circle True or False. Write the hours.", {"k": "gk", "p": [["row", ["clk", 12, 0, {"lab": "12 hours", "r": 80, "a": [0, 59.5]}], ["clk", 12, 0, {"lab": "12 hours", "r": 80, "a": [0, 59.5]}], {"gap": 50}], ["eq", "[?] hours", 44], ["opt", ["True", "False"], {"z": 40}]]}]], "write": [{"k": "gk", "p": [["clk", 12, 0, {"lab": "midnight to noon: 12 hours", "r": 80, "a": [0, 59.5]}]]}, {"k": "gk", "p": [["row", ["clk", 12, 0, {"lab": "12 hours", "r": 80, "a": [0, 59.5]}], ["clk", 12, 0, {"lab": "12 hours", "r": 80, "a": [0, 59.5]}], {"gap": 50}], ["eq", "12 + 12 = {b:24}", 38]]}, {"k": "gk", "p": [["bar", [["1 turn", [[12, "12 hours", "b"]]], ["midnight to midnight", [[12, "12 hours", "b"], [12, "12 hours", "g"]]]]]]}, {"k": "gk", "p": [["bar", [["", [[12, "12 hours", "b"], [12, "12 hours", "g"]]]], {"top": "midnight to midnight"}], ["eq", "{b:24} hours", 40], ["opt", ["True", "False"]]]}]}
  },
  "youdo-9": {
+  "asks": {"n": 4, "3": "The clock shows 8 again. Is it morning or night?"},
   "goal": "We find: one that works.",
   "steps": [
    "Draw 8 o'clock.",
@@ -496,6 +510,6 @@
    "and 8 at night"
   ],
   "answer": "8 in the morning and 8 at night. For 12: noon and midnight.",
-  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["? and ?"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["? and ?"]}], [{"k": "own"}, {"k": "eq", "rows": ["8 in the morning and ?"]}], [{"k": "own"}, {"k": "eq", "rows": ["8 in the morning and ?"]}], [{"k": "own", "marks": [["line", 320.0, 134, 263.7083487540115, 166.50000000000003, "b"], ["line", 320.0, 134, 320.0, 32.599999999999994, "r"]]}, {"k": "eq", "rows": ["8 in the morning and 8 at night"]}]]}
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["? and ?"]}]]], "write": [[{"k": "own", "marks": [["line", 320.0, 134, 263.7083487540115, 166.50000000000003, "b"], ["line", 320.0, 134, 320.0, 32.599999999999994, "r"]]}, {"k": "eq", "rows": ["? and ?"]}], [{"k": "own", "marks": [["line", 320.0, 134, 263.7083487540115, 166.50000000000003, "b"], ["line", 320.0, 134, 320.0, 32.599999999999994, "r"]]}, {"k": "eq", "rows": ["8 in the morning and ?"]}], [{"k": "own", "marks": [["line", 320.0, 134, 263.7083487540115, 166.50000000000003, "b"], ["line", 320.0, 134, 320.0, 32.599999999999994, "r"]]}, {"k": "eq", "rows": ["8 in the morning and ?"]}], [{"k": "own", "marks": [["line", 320.0, 134, 263.7083487540115, 166.50000000000003, "b"], ["line", 320.0, 134, 320.0, 32.599999999999994, "r"]]}, {"k": "eq", "rows": ["8 in the morning and 8 at night"]}]]}
  }
 }

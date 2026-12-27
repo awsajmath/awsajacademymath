@@ -15,6 +15,7 @@
   "answer": "The next number is 10."
  },
  "warm-0": {
+  "asks": {"n": 3, "2": "Which number tells how many apples?"},
   "goal": "We find: how many apples?",
   "steps": [
    "Touch each apple once.",
@@ -30,6 +31,7 @@
   "answer": "There are 6 apples."
  },
  "pre-2": {
+  "asks": {"n": 3, "1": "Will it take one cup or many?"},
   "goal": "We decide: which holds more?",
   "steps": [
    "Think: fill the cup. Pour it into the bucket.",
@@ -44,6 +46,7 @@
   "answer": "The bucket holds more."
  },
  "wedo-3": {
+  "asks": {"n": 4, "2": "Which is more: 4 cups or 2 cups?"},
   "goal": "We decide: which has the greater capacity?",
   "steps": [
    "Count the cups that fill A, the pitcher: 4.",
@@ -59,6 +62,7 @@
   "answer": "A has the greater capacity."
  },
  "youdo-5": {
+  "asks": {"n": 4, "2": "Which is more: 9 cups or 4 cups?"},
   "goal": "We decide: which has the greater capacity?",
   "steps": [
    "Count the cups that fill A, the tank: 9.",
@@ -74,6 +78,7 @@
   "answer": "A has the greater capacity."
  },
  "youdo-7": {
+  "asks": {"n": 4, "2": "What do 3 groups of 5 make?"},
   "goal": "We find: how many cups fill the bucket?",
   "steps": [
    "1 pitcher is 5 cups.",
@@ -90,6 +95,7 @@
   "answer": "15 cups fill the bucket."
  },
  "ido-0": {
+  "asks": {"n": 3, "2": "How many cups did you count?"},
   "goal": "We find: how many cups fill the pitcher.",
   "steps": [
    "Look at the cups. Each cup is full.",
@@ -121,6 +127,7 @@
   "fill": ["4"]
  },
  "wedo-0": {
+  "asks": {"n": 3, "2": "How many full cups are there?"},
   "goal": "We find: how many cups fill the bottle.",
   "steps": [
    "Look at the cups. Each cup is full.",
@@ -152,6 +159,7 @@
   "fill": ["3"]
  },
  "youdo-0": {
+  "asks": {"n": 3, "2": "How many cups fill the pot?"},
   "goal": "We find: how many cups fill the pot.",
   "steps": [
    "Look at the cups. Each cup is full.",
@@ -183,6 +191,7 @@
   "fill": ["5"]
  },
  "youdo-1": {
+  "asks": {"n": 3, "2": "How many cups fill the glass?"},
   "goal": "We find: how many cups fill the tall glass.",
   "steps": [
    "Look at the cups. Each cup is full.",
@@ -230,6 +239,7 @@
   "pic": {"fp": "10drce", "make": [["Put 3 full cups by 1 bottle.", {"k": "own", "h": 170, "marks": [["t", 45.0, 111.30000000000001, "1", "k", 26]]}], ["Get bottle 2. Put 3 more cups by it.", [{"k": "own", "h": 170, "marks": [["t", 45.0, 111.30000000000001, "1", "k", 26]]}, {"k": "own", "h": 170, "marks": [["t", 45.0, 111.30000000000001, "2", "k", 26]]}]], ["Put 1 cube in each cup. Then count the cubes.", [{"k": "own", "h": 170, "marks": [["t", 45.0, 111.30000000000001, "1", "k", 26], ["fill", 183, 128, 22, 22, "y"], ["fill", 183, 128, 22, 22, "y"], ["path", "M183,128 h22 v22 h-22 Z", "k"], ["fill", 289, 128, 22, 22, "y"], ["fill", 289, 128, 22, 22, "y"], ["path", "M289,128 h22 v22 h-22 Z", "k"], ["fill", 395, 128, 22, 22, "y"], ["fill", 395, 128, 22, 22, "y"], ["path", "M395,128 h22 v22 h-22 Z", "k"]]}, {"k": "own", "h": 170, "marks": [["t", 45.0, 111.30000000000001, "2", "k", 26], ["fill", 183, 128, 22, 22, "y"], ["fill", 183, 128, 22, 22, "y"], ["path", "M183,128 h22 v22 h-22 Z", "k"], ["fill", 289, 128, 22, 22, "y"], ["fill", 289, 128, 22, 22, "y"], ["path", "M289,128 h22 v22 h-22 Z", "k"], ["fill", 395, 128, 22, 22, "y"], ["fill", 395, 128, 22, 22, "y"], ["path", "M395,128 h22 v22 h-22 Z", "k"]]}]]], "see": [["Point to the bottle. Point to the cups that fill it.", {"k": "own"}], ["3 cups fill bottle 1.", {"k": "own", "marks": [["t", 45.0, 111.30000000000001, "1", "k", 26], ["path", "M158,100 h306 v66 h-306 Z", "b"]]}], ["Now fill bottle 2. It needs 3 more cups.", [{"k": "own", "h": 170, "marks": [["t", 45.0, 111.30000000000001, "1", "k", 26], ["path", "M158,100 h306 v66 h-306 Z", "b"]]}, {"k": "own", "h": 170, "marks": [["t", 45.0, 111.30000000000001, "2", "k", 26], ["path", "M158,100 h306 v66 h-306 Z", "b"]]}]], ["Start at 3. Count on the cups for bottle 2.", [{"k": "own", "h": 170, "marks": [["t", 45.0, 111.30000000000001, "1", "k", 26], ["t", 406.0, 138.0, "3", "k", 28]]}, {"k": "own", "h": 170, "marks": [["t", 45.0, 111.30000000000001, "2", "k", 26], ["t", 194.0, 138.0, "4", "k", 28], ["t", 300.0, 138.0, "5", "k", 28], ["t", 406.0, 138.0, "?", "k", 28]]}]], ["So write how many cups fill 2 bottles.", [{"k": "own", "h": 150}, {"k": "gk", "p": [["eq", "{b:3} + {b:3} = [?]", 44]]}]]], "write": [{"k": "own", "marks": [["t", 45.0, 111.30000000000001, "1", "k", 26], ["path", "M158,100 h306 v66 h-306 Z", "b"]]}, [{"k": "own", "h": 170, "marks": [["t", 45.0, 111.30000000000001, "1", "k", 26], ["path", "M158,100 h306 v66 h-306 Z", "b"]]}, {"k": "own", "h": 170, "marks": [["t", 45.0, 111.30000000000001, "2", "k", 26], ["path", "M158,100 h306 v66 h-306 Z", "b"]]}], [{"k": "own", "h": 170, "marks": [["t", 45.0, 111.30000000000001, "1", "k", 26], ["t", 406.0, 138.0, "3", "k", 28]]}, {"k": "own", "h": 170, "marks": [["t", 45.0, 111.30000000000001, "2", "k", 26], ["t", 194.0, 138.0, "4", "k", 28], ["t", 300.0, 138.0, "5", "k", 28], ["t", 406.0, 138.0, "?", "k", 28]]}], [{"k": "own", "h": 150, "marks": [["t", 45.0, 111.30000000000001, "1", "k", 26], ["t", 406.0, 138.0, "3", "k", 28]]}, {"k": "own", "h": 150, "marks": [["t", 45.0, 111.30000000000001, "2", "k", 26], ["t", 194.0, 138.0, "4", "k", 28], ["t", 300.0, 138.0, "5", "k", 28], ["t", 406.0, 138.0, "6", "b", 28]]}, {"k": "gk", "p": [["eq", "3 + 3 = {b:6}", 44]]}]]}
  },
  "youdo-2": {
+  "asks": {"n": 4, "3": "Count on from 5. How many cups?"},
   "goal": "We find: how many cups fill the bucket.",
   "steps": [
    "Look at the cups. Each cup is full.",
@@ -264,6 +274,7 @@
   "fill": ["7"]
  },
  "wedo-1": {
+  "asks": {"n": 4, "2": "Does the water touch the top?"},
   "goal": "We decide: is Rashid right?",
   "steps": [
    "Rashid counts 3 cups.",
@@ -296,6 +307,7 @@
   }
  },
  "youdo-3": {
+  "asks": {"n": 4, "3": "Are the cups full?"},
   "goal": "We decide: is Rashid right?",
   "steps": [
    "Rashid counts 6 cups.",
@@ -328,6 +340,7 @@
   }
  },
  "exit-1": {
+  "asks": {"n": 4, "2": "Does the water touch the top?"},
   "goal": "We decide: is Rashid right?",
   "steps": [
    "Rashid counts 4 cups.",
@@ -397,6 +410,7 @@
   }
  },
  "youdo-4": {
+  "asks": {"n": 4, "3": "Count on from 5. How many cups?"},
   "goal": "We find: how many cups fill the bucket.",
   "steps": [
    "Look at the cups. Each cup is full.",
@@ -417,6 +431,7 @@
   ]
  },
  "warm-1": {
+  "asks": {"n": 4, "1": "What does a level scale tell us?"},
   "goal": "We find: how many cubes have the same mass as the apple.",
   "steps": [
    "The scale is level.",
@@ -469,6 +484,7 @@
   "box": ["20"]
  },
  "pre-0": {
+  "asks": {"n": 4, "2": "Where does the water stop?"},
   "goal": "We decide: is the glass full?",
   "steps": [
    "Look at the top of the glass.",
@@ -517,6 +533,7 @@
   }
  },
  "youdo-6": {
+  "asks": {"n": 4, "2": "How many cups do 3 glasses need?"},
   "goal": "We find: an answer that works.",
   "steps": [
    "Draw 3 glasses.",
@@ -532,7 +549,7 @@
    "6 cups."
   ],
   "answer": "3 glasses. 6 cups. 4 glasses are 8 cups. 5 glasses are 10 cups.",
-  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["3 glasses. ? cups."]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["3 glasses. ? cups."]}], [{"k": "own"}, {"k": "eq", "rows": ["3 glasses. ? cups."]}], {"k": "own"}, [{"k": "own", "marks": [["paint", "M136 22H220L210 138H146z", "b"], ["path", "M122.64 177.12h41.76l-4.06 41.76h-33.64zM163.82 187.56c13.92 -2.32 12.76 18.56 -2.32 18.56", "r"], ["path", "M184.64 177.12h41.76l-4.06 41.76h-33.64zM225.82 187.56c13.92 -2.32 12.76 18.56 -2.32 18.56", "r"], ["paint", "M278 22H362L352 138H288z", "b"], ["path", "M264.64 177.12h41.76l-4.06 41.76h-33.64zM305.82 187.56c13.92 -2.32 12.76 18.56 -2.32 18.56", "r"], ["path", "M326.64 177.12h41.76l-4.06 41.76h-33.64zM367.82 187.56c13.92 -2.32 12.76 18.56 -2.32 18.56", "r"], ["paint", "M420 22H504L494 138H430z", "b"], ["path", "M406.64 177.12h41.76l-4.06 41.76h-33.64zM447.82 187.56c13.92 -2.32 12.76 18.56 -2.32 18.56", "r"], ["path", "M468.64 177.12h41.76l-4.06 41.76h-33.64zM509.82 187.56c13.92 -2.32 12.76 18.56 -2.32 18.56", "r"]]}, {"k": "eq", "rows": ["3 glasses. 6 cups."]}]]}
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["3 glasses. ? cups."]}]]], "write": [[{"k": "own", "marks": [["paint", "M136 22H220L210 138H146z", "b"], ["paint", "M278 22H362L352 138H288z", "b"], ["paint", "M420 22H504L494 138H430z", "b"]]}, {"k": "eq", "rows": ["3 glasses. ? cups."]}], [{"k": "own", "marks": [["paint", "M136 22H220L210 138H146z", "b"], ["path", "M122.64 177.12h41.76l-4.06 41.76h-33.64zM163.82 187.56c13.92 -2.32 12.76 18.56 -2.32 18.56", "r"], ["path", "M184.64 177.12h41.76l-4.06 41.76h-33.64zM225.82 187.56c13.92 -2.32 12.76 18.56 -2.32 18.56", "r"], ["paint", "M278 22H362L352 138H288z", "b"], ["path", "M264.64 177.12h41.76l-4.06 41.76h-33.64zM305.82 187.56c13.92 -2.32 12.76 18.56 -2.32 18.56", "r"], ["path", "M326.64 177.12h41.76l-4.06 41.76h-33.64zM367.82 187.56c13.92 -2.32 12.76 18.56 -2.32 18.56", "r"], ["paint", "M420 22H504L494 138H430z", "b"], ["path", "M406.64 177.12h41.76l-4.06 41.76h-33.64zM447.82 187.56c13.92 -2.32 12.76 18.56 -2.32 18.56", "r"], ["path", "M468.64 177.12h41.76l-4.06 41.76h-33.64zM509.82 187.56c13.92 -2.32 12.76 18.56 -2.32 18.56", "r"]]}, {"k": "eq", "rows": ["3 glasses. ? cups."]}], [{"k": "own", "marks": [["paint", "M136 22H220L210 138H146z", "b"], ["path", "M122.64 177.12h41.76l-4.06 41.76h-33.64zM163.82 187.56c13.92 -2.32 12.76 18.56 -2.32 18.56", "r"], ["path", "M184.64 177.12h41.76l-4.06 41.76h-33.64zM225.82 187.56c13.92 -2.32 12.76 18.56 -2.32 18.56", "r"], ["paint", "M278 22H362L352 138H288z", "b"], ["path", "M264.64 177.12h41.76l-4.06 41.76h-33.64zM305.82 187.56c13.92 -2.32 12.76 18.56 -2.32 18.56", "r"], ["path", "M326.64 177.12h41.76l-4.06 41.76h-33.64zM367.82 187.56c13.92 -2.32 12.76 18.56 -2.32 18.56", "r"], ["paint", "M420 22H504L494 138H430z", "b"], ["path", "M406.64 177.12h41.76l-4.06 41.76h-33.64zM447.82 187.56c13.92 -2.32 12.76 18.56 -2.32 18.56", "r"], ["path", "M468.64 177.12h41.76l-4.06 41.76h-33.64zM509.82 187.56c13.92 -2.32 12.76 18.56 -2.32 18.56", "r"], ["t", 178.4, 80.6, "2", "k", 30], ["t", 320.4, 80.6, "4", "k", 30], ["t", 462.5, 80.6, "6", "k", 30]]}, {"k": "eq", "rows": ["3 glasses. ? cups."]}], [{"k": "own", "marks": [["paint", "M136 22H220L210 138H146z", "b"], ["path", "M122.64 177.12h41.76l-4.06 41.76h-33.64zM163.82 187.56c13.92 -2.32 12.76 18.56 -2.32 18.56", "r"], ["path", "M184.64 177.12h41.76l-4.06 41.76h-33.64zM225.82 187.56c13.92 -2.32 12.76 18.56 -2.32 18.56", "r"], ["paint", "M278 22H362L352 138H288z", "b"], ["path", "M264.64 177.12h41.76l-4.06 41.76h-33.64zM305.82 187.56c13.92 -2.32 12.76 18.56 -2.32 18.56", "r"], ["path", "M326.64 177.12h41.76l-4.06 41.76h-33.64zM367.82 187.56c13.92 -2.32 12.76 18.56 -2.32 18.56", "r"], ["paint", "M420 22H504L494 138H430z", "b"], ["path", "M406.64 177.12h41.76l-4.06 41.76h-33.64zM447.82 187.56c13.92 -2.32 12.76 18.56 -2.32 18.56", "r"], ["path", "M468.64 177.12h41.76l-4.06 41.76h-33.64zM509.82 187.56c13.92 -2.32 12.76 18.56 -2.32 18.56", "r"]]}, {"k": "eq", "rows": ["3 glasses. 6 cups."]}]]}
  },
  "exit-0": {
   "goal": "We find: how many cups fill 2 glasses.",
@@ -552,6 +569,7 @@
   "keep": [[{"k": "own", "marks": [], "h": 200}, {"k": "gk", "p": [["eq", "1 glass: 2 cups", 34]]}], [{"k": "own", "marks": [], "h": 180}, {"k": "own", "marks": [], "h": 180}], [{"k": "own", "marks": [], "h": 150}, {"k": "own", "marks": [], "h": 150}, {"k": "gk", "p": [["eq", "2 + 2 = [?]", 38]]}], [{"k": "own", "marks": [], "h": 150}, {"k": "own", "marks": [], "h": 150}, {"k": "gk", "p": [["eq", "2 + 2 = {b:4} cups", 38]]}]]
  },
  "youdo-8": {
+  "asks": {"n": 4, "2": "Which is more: 3 cups or 5 cups?"},
   "goal": "We decide: which has the greater capacity?",
   "steps": [
    "Count the cups that fill A, the bottle: 3.",
@@ -584,6 +602,7 @@
   "pic": {"fp": "nldrzl", "make": [["Put 5 full cups by 1 bucket.", {"k": "own", "marks": [["t", 67, 74, "1", "k", 26]], "h": 170}], ["Get bucket 2. Put 5 more cups by it.", [{"k": "own", "marks": [["t", 67, 74, "1", "k", 26]], "h": 170}, {"k": "own", "marks": [["t", 67, 74, "2", "k", 26]], "h": 170}]], ["Put 1 cube in each cup. Then count the cubes.", [{"k": "own", "marks": [["t", 67, 74, "1", "k", 26], ["fill", 227, 84, 22, 22, "y"], ["fill", 227, 84, 22, 22, "y"], ["path", "M227,84 h22 v22 h-22 Z", "k"], ["fill", 333, 84, 22, 22, "y"], ["fill", 333, 84, 22, 22, "y"], ["path", "M333,84 h22 v22 h-22 Z", "k"], ["fill", 439, 84, 22, 22, "y"], ["fill", 439, 84, 22, 22, "y"], ["path", "M439,84 h22 v22 h-22 Z", "k"], ["fill", 545, 84, 22, 22, "y"], ["fill", 545, 84, 22, 22, "y"], ["path", "M545,84 h22 v22 h-22 Z", "k"], ["fill", 651, 84, 22, 22, "y"], ["fill", 651, 84, 22, 22, "y"], ["path", "M651,84 h22 v22 h-22 Z", "k"]], "h": 170}, {"k": "own", "marks": [["t", 67, 74, "2", "k", 26], ["fill", 227, 84, 22, 22, "y"], ["fill", 227, 84, 22, 22, "y"], ["path", "M227,84 h22 v22 h-22 Z", "k"], ["fill", 333, 84, 22, 22, "y"], ["fill", 333, 84, 22, 22, "y"], ["path", "M333,84 h22 v22 h-22 Z", "k"], ["fill", 439, 84, 22, 22, "y"], ["fill", 439, 84, 22, 22, "y"], ["path", "M439,84 h22 v22 h-22 Z", "k"], ["fill", 545, 84, 22, 22, "y"], ["fill", 545, 84, 22, 22, "y"], ["path", "M545,84 h22 v22 h-22 Z", "k"], ["fill", 651, 84, 22, 22, "y"], ["fill", 651, 84, 22, 22, "y"], ["path", "M651,84 h22 v22 h-22 Z", "k"]], "h": 170}]]], "see": [["Point to the bucket. Point to the cups that fill it.", {"k": "own"}], ["5 cups fill bucket 1.", {"k": "own", "marks": [["t", 67, 74, "1", "k", 26], ["path", "M202,56 h518 v66 h-518 Z", "b"]]}], ["Now fill bucket 2. It needs 5 more cups.", [{"k": "own", "marks": [["t", 67, 74, "1", "k", 26], ["path", "M202,56 h518 v66 h-518 Z", "b"]], "h": 170}, {"k": "own", "marks": [["t", 67, 74, "2", "k", 26], ["path", "M202,56 h518 v66 h-518 Z", "b"]], "h": 170}]], ["Start at 5. Count on the cups for bucket 2.", [{"k": "own", "marks": [["t", 67, 74, "1", "k", 26], ["t", 662, 94, "5", "k", 28]], "h": 170}, {"k": "own", "marks": [["t", 67, 74, "2", "k", 26], ["t", 238, 94, "6", "k", 28], ["t", 344, 94, "7", "k", 28], ["t", 450, 94, "8", "k", 28], ["t", 556, 94, "9", "k", 28], ["t", 662, 94, "?", "k", 28]], "h": 170}]], ["So write how many cups fill 2 buckets.", [{"k": "own", "h": 150}, {"k": "gk", "p": [["eq", "{b:5} + {b:5} = [?]", 44]]}]]], "write": [{"k": "own", "marks": [["t", 67, 74, "1", "k", 26], ["path", "M202,56 h518 v66 h-518 Z", "b"]]}, [{"k": "own", "marks": [["t", 67, 74, "1", "k", 26], ["path", "M202,56 h518 v66 h-518 Z", "b"]], "h": 170}, {"k": "own", "marks": [["t", 67, 74, "2", "k", 26], ["path", "M202,56 h518 v66 h-518 Z", "b"]], "h": 170}], [{"k": "own", "marks": [["t", 67, 74, "1", "k", 26], ["t", 662, 94, "5", "k", 28]], "h": 170}, {"k": "own", "marks": [["t", 67, 74, "2", "k", 26], ["t", 238, 94, "6", "k", 28], ["t", 344, 94, "7", "k", 28], ["t", 450, 94, "8", "k", 28], ["t", 556, 94, "9", "k", 28], ["t", 662, 94, "?", "k", 28]], "h": 170}], [{"k": "own", "marks": [["t", 67, 74, "1", "k", 26], ["t", 662, 94, "5", "k", 28]], "h": 150}, {"k": "own", "marks": [["t", 67, 74, "2", "k", 26], ["t", 238, 94, "6", "k", 28], ["t", 344, 94, "7", "k", 28], ["t", 450, 94, "8", "k", 28], ["t", 556, 94, "9", "k", 28], ["t", 662, 94, "10", "b", 28]], "h": 150}, {"k": "gk", "p": [["eq", "5 + 5 = {b:10}", 44]]}]]}
  },
  "youdo-10": {
+  "asks": {"n": 4, "2": "How many cups are full now?"},
   "goal": "We find: an answer that works.",
   "steps": [
    "Color 5 cups.",
@@ -598,6 +617,6 @@
    "The capacity is 7 cups."
   ],
   "answer": "The capacity is 7 cups. 6, 7, 8 or 9 cups are right.",
-  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["The capacity is ? cups."]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["The capacity is ? cups."]}], [{"k": "own"}, {"k": "eq", "rows": ["The capacity is ? cups."]}], {"k": "own"}, [{"k": "own", "marks": [["paint", "M221 72H259L254 122H226z", "b"], ["paint", "M266 72H304L299 122H271z", "b"], ["paint", "M311 72H349L344 122H316z", "b"], ["paint", "M356 72H394L389 122H361z", "b"], ["paint", "M401 72H439L434 122H406z", "b"], ["paint", "M446 72H484L479 122H451z", "b"], ["paint", "M491 72H529L524 122H496z", "b"]]}, {"k": "eq", "rows": ["The capacity is 7 cups."]}]]}
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["The capacity is ? cups."]}]]], "write": [[{"k": "own", "marks": [["paint", "M221 72H259L254 122H226z", "b"], ["paint", "M266 72H304L299 122H271z", "b"], ["paint", "M311 72H349L344 122H316z", "b"], ["paint", "M356 72H394L389 122H361z", "b"], ["paint", "M401 72H439L434 122H406z", "b"]]}, {"k": "eq", "rows": ["The capacity is ? cups."]}], [{"k": "own", "marks": [["paint", "M221 72H259L254 122H226z", "b"], ["paint", "M266 72H304L299 122H271z", "b"], ["paint", "M311 72H349L344 122H316z", "b"], ["paint", "M356 72H394L389 122H361z", "b"], ["paint", "M401 72H439L434 122H406z", "b"], ["paint", "M446 72H484L479 122H451z", "b"], ["paint", "M491 72H529L524 122H496z", "b"]]}, {"k": "eq", "rows": ["The capacity is ? cups."]}], [{"k": "own", "marks": [["paint", "M221 72H259L254 122H226z", "b"], ["paint", "M266 72H304L299 122H271z", "b"], ["paint", "M311 72H349L344 122H316z", "b"], ["paint", "M356 72H394L389 122H361z", "b"], ["paint", "M401 72H439L434 122H406z", "b"], ["paint", "M446 72H484L479 122H451z", "b"], ["paint", "M491 72H529L524 122H496z", "b"], ["t", 240, 97, "1", "k", 34], ["t", 285, 97, "2", "k", 34], ["t", 330, 97, "3", "k", 34], ["t", 375, 97, "4", "k", 34], ["t", 420, 97, "5", "k", 34], ["t", 465, 97, "6", "k", 34], ["t", 510, 97, "7", "k", 34]]}, {"k": "eq", "rows": ["The capacity is ? cups."]}], [{"k": "own", "marks": [["paint", "M221 72H259L254 122H226z", "b"], ["paint", "M266 72H304L299 122H271z", "b"], ["paint", "M311 72H349L344 122H316z", "b"], ["paint", "M356 72H394L389 122H361z", "b"], ["paint", "M401 72H439L434 122H406z", "b"], ["paint", "M446 72H484L479 122H451z", "b"], ["paint", "M491 72H529L524 122H496z", "b"]]}, {"k": "eq", "rows": ["The capacity is 7 cups."]}]]}
  }
 }

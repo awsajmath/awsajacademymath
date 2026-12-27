@@ -219,11 +219,11 @@
   },
   {
    "n": 25,
-   "say": "Find the mass of each side.",
-   "ask": "What is 12 + 8?",
+   "say": "Count in 5s to find the total mass.",
+   "ask": "Is 2 bags enough? Count in 5s.",
    "look_for": {
-    "right": "True. 12 + 8 = 20 kg and 4 × 5 = 20 kg.",
-    "mistake": "Says False: uses 3 bags, 15 kg, not 4 bags."
+    "right": "3 bags = 15 kg · 4 bags = 20 kg. Any number of bags from 3 up works.",
+    "mistake": "Writes 2 bags. 10 kg is less than 12 kg."
    }
   },
   {
@@ -237,11 +237,11 @@
   },
   {
    "n": 27,
-   "say": "Pick a small mass for B. Add 6.",
-   "ask": "What is the total? Is it less than 20?",
+   "say": "Heavier means more kilograms.",
+   "ask": "Is A more than B? Do they make 20?",
    "look_for": {
-    "right": "A 8 kg + B 2 kg = 10 kg · A 10 kg + B 4 kg = 14 kg. B can be 1, 2, 3, 4, 5 or 6 kg.",
-    "mistake": "Makes B 6 kg, but does not add 6 for A."
+    "right": "A 12 kg + B 8 kg = 20 kg · A 15 kg + B 5 kg = 20 kg. A can be any number from 11 to 19.",
+    "mistake": "Writes 10 and 10. Then A is not heavier."
    }
   }
  ]

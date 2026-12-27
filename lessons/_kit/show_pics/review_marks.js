@@ -47,6 +47,7 @@ function boxesOf(i) {
         if (o.ch.length) { const want = a.split(/[;,] | and /).map(x => x.replace(/\s/g, '')), at = o.ch.map((c, i) => want.includes(c.replace(/\s/g, '')) ? i : -1).filter(i => i >= 0); if (!at.length || /^Circle all/.test(o.p) && at.length !== want.length) { bad++; console.log(`${s} ${o.q}: the choices are ${o.ch.join(' | ')}, the answer is ${a}`); } else (P[s] = P[s] || {})[o.key] = at; }
         const last = ((W[o.q] || {}).keep || []).slice(-1)[0]; if (last && last.k === 'own' && Array.isArray(last.marks)) { if (!m.length) { bad++; console.log(`${s} ${o.q}: the last picture has nothing to finish`); } last.marks = m.map(q => q[0] === 't' ? [...q.slice(0, 4), 'b', q[5]] : q); }
       }
+      for (const q in W) if (W[q] && W[q].asks) delete W[q].asks;   // steps_ask.py puts the questions back, on one line
       fs.writeFileSync(wF, JSON.stringify(W, null, 1)); } }));
   await b.close();
   // the other lines of the 2 files stay as they are

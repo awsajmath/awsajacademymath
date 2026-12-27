@@ -120,6 +120,7 @@
   ]
  },
  "wedo-2": {
+  "asks": {"n": 3, "0": "Does each one have a partner?"},
   "goal": "We find: whether 17 is odd or even.",
   "steps": [
    "Put them in pairs. Each one needs a partner.",
@@ -155,6 +156,7 @@
   ]
  },
  "wedo-3": {
+  "asks": {"n": 3, "0": "Is it before noon or after noon?"},
   "goal": "We find: the right time.",
   "steps": [
    "Look at the picture. It is in the morning.",
@@ -190,6 +192,7 @@
   ]
  },
  "youdo-0": {
+  "asks": {"n": 3, "0": "Does each one have a partner?"},
   "goal": "We find: whether 12 is odd or even.",
   "steps": [
    "Put them in pairs. Each one needs a partner.",
@@ -225,6 +228,7 @@
   ]
  },
  "youdo-1": {
+  "asks": {"n": 3, "0": "Is it before noon or after noon?"},
   "goal": "We find: the right time.",
   "steps": [
    "Look at the picture. It is at night.",

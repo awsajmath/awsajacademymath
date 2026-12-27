@@ -6,7 +6,7 @@
 (function () {
   'use strict';
   if (window.AwsajPrintPop) return;
-  var LINK = /\/lessons\/[a-z0-9-]+\/#print$/;
+  var LINK = /\/lessons\/[a-z0-9-]+\/(\?[^#]*)?#print$/;   // ?cg= is the class's grade, added when the link is pressed (home/home.js)
   var css = document.createElement('style');
   css.textContent = '.prp{position:fixed;inset:0;z-index:2147483000;background:rgba(20,16,12,.35);display:grid;place-items:center;padding:14px;color:#1A1614;font:400 16px/1.35 Archivo,"Helvetica Neue",Arial,sans-serif}' +
     '.prp *{box-sizing:border-box}.prp-b{width:min(720px,100%);height:min(730px,100%);display:flex;flex-direction:column;background:#fff;border:2px solid #1A1614;border-radius:16px;box-shadow:6px 6px 0 #1A1614;overflow:hidden}' +
@@ -46,7 +46,7 @@
       else if (e.target.closest('.prp-k') && api.back) api.back();
     });
     document.body.appendChild(box);
-    box.querySelector('iframe').src = url.replace('#print', '?printpop=1#print');
+    box.querySelector('iframe').src = url.replace('#print', (url.indexOf('?') < 0 ? '?' : '&') + 'printpop=1#print');
     box.querySelector('.prp-x').focus({ preventScroll: true });
     late = setTimeout(function () {
       var w = box && box.querySelector('.prp-w'); if (!w) return;

@@ -1,5 +1,6 @@
 {
  "wedo-0": {
+  "asks": {"n": 3, "0": "What is each mark worth?"},
   "goal": "We find: how much water there is.",
   "steps": [
    "The pitcher holds 1,000 mL. Each mark is 100 mL.",
@@ -50,6 +51,7 @@
   "answer": "The total is 575."
  },
  "wedo-2": {
+  "asks": {"n": 3, "0": "How many are in each row?"},
   "goal": "We find: a multiplication fact and a division fact.",
   "steps": [
    "There are 4 rows of 6 counters.",
@@ -109,6 +111,7 @@
   "answer": "The answer is 8 children."
  },
  "youdo-0": {
+  "asks": {"n": 3, "0": "Do we know the total?"},
   "goal": "We find: the number that makes both facts true.",
   "steps": [
    "5 times a number makes 45.",
@@ -222,6 +225,7 @@
   ]
  },
  "youdo-3": {
+  "asks": {"n": 3, "0": "What is each mark worth?"},
   "goal": "We find: how much water there is.",
   "steps": [
    "From 300 to 400 there are 2 spaces. Each mark is 50 mL.",

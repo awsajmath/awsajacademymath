@@ -313,6 +313,7 @@
   "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["1/4 + ?/8 = 7/8"]}]], "write": [{"k": "eq", "rows": ["1/4 + ?/8 = 7/8"]}, {"k": "eq", "rows": ["1/4 + ?/8 = 7/8"]}, {"k": "eq", "rows": ["1/4 + 5/8 = 7/8"]}, {"k": "eq", "rows": ["1/4 + 5/8 = 7/8", "2/4 + 3/8 = 7/8", "3/4 + 1/8 = 7/8"]}]}
  },
  "warm-2": {
+  "asks": {"n": 3, "1": "How many squares do we go up to reach C?"},
   "goal": "We find: the coordinates of C.",
   "steps": [
    "Start at 0. Go across the x-axis to 2, right under C.",

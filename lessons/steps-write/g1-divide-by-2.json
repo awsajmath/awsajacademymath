@@ -111,6 +111,7 @@
   "answer": "6 × 2 = 12."
  },
  "pre-2": {
+  "asks": {"n": 4, "1": "Does every ring have 2 counters?"},
   "goal": "We decide: are these groups of 2?",
   "steps": [
    "Look at one ring. Count: 2.",
@@ -135,6 +136,7 @@
   }
  },
  "ido-0": {
+  "asks": {"n": 5, "3": "All 8 apples are in rings. How many bags is that?"},
   "goal": "We find: how many bags?",
   "steps": [
    "We know: 8 apples. 2 apples go in each bag.",
@@ -153,6 +155,7 @@
   "answer": "8 ÷ 2 = 4. There are 4 bags."
  },
  "ido-1": {
+  "asks": {"n": 5, "3": "How many jumps of 2 did we make to 18?"},
   "goal": "We find: 18 ÷ 2 = ?",
   "steps": [
    "Start at 0.",
@@ -170,6 +173,7 @@
   "answer": "There are 9 jumps. 18 ÷ 2 = 9."
  },
  "wedo-0": {
+  "asks": {"n": 4, "2": "How many jumps of 2 are there to 12?"},
   "goal": "We find: how many jumps of 2 to 12?",
   "steps": [
    "Start at 0.",
@@ -186,6 +190,7 @@
   "answer": "There are 6 jumps. 12 ÷ 2 = 6."
  },
  "wedo-1": {
+  "asks": {"n": 4, "2": "All 14 are circled. How many groups of 2?"},
   "goal": "We find: how many groups of 2?",
   "steps": [
    "Circle 2 counters.",
@@ -221,6 +226,7 @@
   "answer": "2 × 5 = 10 and 10 ÷ 2 = 5."
  },
  "youdo-0": {
+  "asks": {"n": 5, "1": "Do we make groups of 2 or 2 groups?"},
   "goal": "We find: how many groups?",
   "steps": [
    "We know: 12 cherries. 2 in each group.",
@@ -239,6 +245,7 @@
   "answer": "There are 6 groups. 12 ÷ 2 = 6."
  },
  "youdo-1": {
+  "asks": {"n": 5, "3": "We shared all 10. How many are on 1 plate?"},
   "goal": "We find: how many on each plate when we share 10 onto 2 plates.",
   "steps": [
    "Draw 2 plates.",
@@ -272,6 +279,7 @@
   "answer": "6 ÷ 2 = 3."
  },
  "youdo-3": {
+  "asks": {"n": 5, "3": "How many groups of 2 are in 16?"},
   "goal": "We find: ? × 2 = 16 and 16 ÷ 2 = ?",
   "steps": [
    "Count 1 row: 8. There are 2 rows.",
@@ -289,6 +297,7 @@
   "answer": "8 × 2 = 16 and 16 ÷ 2 = 8."
  },
  "youdo-4": {
+  "asks": {"n": 5, "3": "We shared all 6. How many are in 1 team?"},
   "goal": "We find: how many in each team?",
   "steps": [
    "We know: 6 children. 2 equal teams.",
@@ -306,6 +315,7 @@
   "answer": "There are 3 in each team. 6 ÷ 2 = 3."
  },
  "youdo-5": {
+  "asks": {"n": 4, "1": "What is 6 × 2? Is it 14?"},
   "goal": "We decide: true or false, for each one.",
   "steps": [
    "Check 10 ÷ 2 = 5. 5 × 2 = 10. True.",
@@ -323,6 +333,7 @@
   "answer": "10 ÷ 2 = 5 is true, 14 ÷ 2 = 6 is false, and 20 ÷ 2 = 10 is true."
  },
  "youdo-6": {
+  "asks": {"n": 4, "1": "Where do 9 jumps of 2 land?"},
   "goal": "We decide: is Wafa right?",
   "steps": [
    "Wafa says 9 × 2 = 18, so 18 ÷ 2 = 9.",
@@ -408,6 +419,7 @@
   "answer": "2 × 10 = 20 and 20 ÷ 2 = 10."
  },
  "youdo-9": {
+  "asks": {"n": 4, "2": "Share 8 between 2 plates. How many on each?"},
   "goal": "We find: one that works.",
   "steps": [
    "Draw 4 counters on each plate.",
@@ -421,6 +433,6 @@
    "8 ÷ 2 = 4"
   ],
   "answer": "8 ÷ 2 = 4. Any number works if both plates are the same.",
-  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["? ÷ 2 = 4"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["? ÷ 2 = 4"]}], {"k": "own"}, {"k": "own"}, [{"k": "own", "marks": [["paint", "M86.28 67a18.72 18.72 0 1 0 37.44 0a18.72 18.72 0 1 0 -37.44 0z", "r"], ["paint", "M138.28 67a18.72 18.72 0 1 0 37.44 0a18.72 18.72 0 1 0 -37.44 0z", "r"], ["paint", "M190.28 67a18.72 18.72 0 1 0 37.44 0a18.72 18.72 0 1 0 -37.44 0z", "r"], ["paint", "M86.28 119a18.72 18.72 0 1 0 37.44 0a18.72 18.72 0 1 0 -37.44 0z", "r"], ["paint", "M412.28 67a18.72 18.72 0 1 0 37.44 0a18.72 18.72 0 1 0 -37.44 0z", "y"], ["paint", "M464.28 67a18.72 18.72 0 1 0 37.44 0a18.72 18.72 0 1 0 -37.44 0z", "y"], ["paint", "M516.28 67a18.72 18.72 0 1 0 37.44 0a18.72 18.72 0 1 0 -37.44 0z", "y"], ["paint", "M412.28 119a18.72 18.72 0 1 0 37.44 0a18.72 18.72 0 1 0 -37.44 0z", "y"]]}, {"k": "eq", "rows": ["8 ÷ 2 = 4"]}]]}
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["? ÷ 2 = 4"]}]]], "write": [[{"k": "own", "marks": [["paint", "M86.28 67a18.72 18.72 0 1 0 37.44 0a18.72 18.72 0 1 0 -37.44 0z", "r"], ["paint", "M138.28 67a18.72 18.72 0 1 0 37.44 0a18.72 18.72 0 1 0 -37.44 0z", "r"], ["paint", "M190.28 67a18.72 18.72 0 1 0 37.44 0a18.72 18.72 0 1 0 -37.44 0z", "r"], ["paint", "M86.28 119a18.72 18.72 0 1 0 37.44 0a18.72 18.72 0 1 0 -37.44 0z", "r"], ["paint", "M412.28 67a18.72 18.72 0 1 0 37.44 0a18.72 18.72 0 1 0 -37.44 0z", "y"], ["paint", "M464.28 67a18.72 18.72 0 1 0 37.44 0a18.72 18.72 0 1 0 -37.44 0z", "y"], ["paint", "M516.28 67a18.72 18.72 0 1 0 37.44 0a18.72 18.72 0 1 0 -37.44 0z", "y"], ["paint", "M412.28 119a18.72 18.72 0 1 0 37.44 0a18.72 18.72 0 1 0 -37.44 0z", "y"]]}, {"k": "eq", "rows": ["? ÷ 2 = 4"]}], [{"k": "own", "marks": [["paint", "M86.28 67a18.72 18.72 0 1 0 37.44 0a18.72 18.72 0 1 0 -37.44 0z", "r"], ["paint", "M138.28 67a18.72 18.72 0 1 0 37.44 0a18.72 18.72 0 1 0 -37.44 0z", "r"], ["paint", "M190.28 67a18.72 18.72 0 1 0 37.44 0a18.72 18.72 0 1 0 -37.44 0z", "r"], ["paint", "M86.28 119a18.72 18.72 0 1 0 37.44 0a18.72 18.72 0 1 0 -37.44 0z", "r"], ["paint", "M412.28 67a18.72 18.72 0 1 0 37.44 0a18.72 18.72 0 1 0 -37.44 0z", "y"], ["paint", "M464.28 67a18.72 18.72 0 1 0 37.44 0a18.72 18.72 0 1 0 -37.44 0z", "y"], ["paint", "M516.28 67a18.72 18.72 0 1 0 37.44 0a18.72 18.72 0 1 0 -37.44 0z", "y"], ["paint", "M412.28 119a18.72 18.72 0 1 0 37.44 0a18.72 18.72 0 1 0 -37.44 0z", "y"], ["t", 105, 67, "1", "k", 28.1], ["t", 157, 67, "2", "k", 28.1], ["t", 209, 67, "3", "k", 28.1], ["t", 105, 119, "4", "k", 28.1], ["t", 431, 67, "5", "k", 28.1], ["t", 483, 67, "6", "k", 28.1], ["t", 535, 67, "7", "k", 28.1], ["t", 431, 119, "8", "k", 28.1]]}, {"k": "eq", "rows": ["? ÷ 2 = 4"]}], [{"k": "own", "marks": [["paint", "M86.28 67a18.72 18.72 0 1 0 37.44 0a18.72 18.72 0 1 0 -37.44 0z", "r"], ["paint", "M138.28 67a18.72 18.72 0 1 0 37.44 0a18.72 18.72 0 1 0 -37.44 0z", "r"], ["paint", "M190.28 67a18.72 18.72 0 1 0 37.44 0a18.72 18.72 0 1 0 -37.44 0z", "r"], ["paint", "M86.28 119a18.72 18.72 0 1 0 37.44 0a18.72 18.72 0 1 0 -37.44 0z", "r"], ["paint", "M412.28 67a18.72 18.72 0 1 0 37.44 0a18.72 18.72 0 1 0 -37.44 0z", "y"], ["paint", "M464.28 67a18.72 18.72 0 1 0 37.44 0a18.72 18.72 0 1 0 -37.44 0z", "y"], ["paint", "M516.28 67a18.72 18.72 0 1 0 37.44 0a18.72 18.72 0 1 0 -37.44 0z", "y"], ["paint", "M412.28 119a18.72 18.72 0 1 0 37.44 0a18.72 18.72 0 1 0 -37.44 0z", "y"], ["ring", 80.3, 42.3, 153.4, 101.4], ["ring", 406.3, 42.3, 153.4, 101.4]]}, {"k": "eq", "rows": ["? ÷ 2 = 4"]}], [{"k": "own", "marks": [["paint", "M86.28 67a18.72 18.72 0 1 0 37.44 0a18.72 18.72 0 1 0 -37.44 0z", "r"], ["paint", "M138.28 67a18.72 18.72 0 1 0 37.44 0a18.72 18.72 0 1 0 -37.44 0z", "r"], ["paint", "M190.28 67a18.72 18.72 0 1 0 37.44 0a18.72 18.72 0 1 0 -37.44 0z", "r"], ["paint", "M86.28 119a18.72 18.72 0 1 0 37.44 0a18.72 18.72 0 1 0 -37.44 0z", "r"], ["paint", "M412.28 67a18.72 18.72 0 1 0 37.44 0a18.72 18.72 0 1 0 -37.44 0z", "y"], ["paint", "M464.28 67a18.72 18.72 0 1 0 37.44 0a18.72 18.72 0 1 0 -37.44 0z", "y"], ["paint", "M516.28 67a18.72 18.72 0 1 0 37.44 0a18.72 18.72 0 1 0 -37.44 0z", "y"], ["paint", "M412.28 119a18.72 18.72 0 1 0 37.44 0a18.72 18.72 0 1 0 -37.44 0z", "y"]]}, {"k": "eq", "rows": ["8 ÷ 2 = 4"]}]]}
  }
 }

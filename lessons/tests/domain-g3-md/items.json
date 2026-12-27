@@ -1303,42 +1303,41 @@
        ],
        "review": false,
        "ccss_label": "3.MD.A.2",
-       "prompt": "Find the total mass.",
-       "form_prompt": "Find the total mass. 100 g + 800 g = ___ g",
+       "prompt": "Read the jug. Then pour in 200 ml more. How much water now?",
+       "form_prompt": "Read the jug. Then pour in 200 ml more. How much water now? ___ ml",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "900",
+       "answer": "800",
        "accept": [
-        "900"
+        "800",
+        "800 ml"
        ],
-       "paper_answer": "900 g",
-       "answer_full": "900 g",
+       "paper_answer": "800",
+       "answer_full": "600 ml + 200 ml = 800 ml",
        "points": 1,
-       "help": "Say: \"Find the total mass.\" Read the answer line: \"100 g + 800 g = blank g\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Find the total mass.\" Read the answer line: \"100 g + 800 g = blank g\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Read the jug. Then pour in 200 ml more. How much water now?\" Point to the picture. Read the answer line: \"blank ml\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Read the jug. Then pour in 200 ml more. How much water now?\" Point to the picture. Read the answer line: \"blank ml\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "100 g + 800 g = ___ g",
+       "answer_line": "___ ml",
        "scoring": "auto",
-       "picture": false,
+       "picture": true,
        "image": "/lessons/tests/domain-g3-md/img/DOMAIN_G3_MD-domain-pre-10.png",
        "source_lesson": {
-        "id": "G2_Add_and_subtract_mass",
-        "title": "Add and subtract mass",
-        "url": "/lessons/g2-add-and-subtract-mass/",
-        "week": "W25",
-        "problem": "You Do 1",
+        "id": "G3_Measure_and_estimate_mass_and_liquid_volume",
+        "title": "Measure and estimate mass and liquid volume (g, kg, ml, l)",
+        "url": "/lessons/g3-measure-and-estimate-mass-and-liquid-volume-g-kg-ml-l/",
+        "week": "W24",
+        "problem": "New question",
         "helper": "",
-        "slug": "g2-add-and-subtract-mass"
+        "slug": "g3-measure-and-estimate-mass-and-liquid-volume-g-kg-ml-l"
        },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "300": "100",
-        "500": "800",
-        "800": "900"
-       },
+       "how": "written for this assessment",
+       "numbers_changed": {},
        "pacings": [
-        "S"
+        "S",
+        "P",
+        "E"
        ],
        "blocks": [
         {
@@ -2453,42 +2452,41 @@
        ],
        "review": false,
        "ccss_label": "3.MD.A.2",
-       "prompt": "Find the total mass.",
-       "form_prompt": "Find the total mass. 200 g + 700 g = ___ g",
+       "prompt": "Read the jug. Then pour in 300 ml more. How much water now?",
+       "form_prompt": "Read the jug. Then pour in 300 ml more. How much water now? ___ ml",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "900",
+       "answer": "700",
        "accept": [
-        "900"
+        "700",
+        "700 ml"
        ],
-       "paper_answer": "900 g",
-       "answer_full": "900 g",
+       "paper_answer": "700",
+       "answer_full": "400 ml + 300 ml = 700 ml",
        "points": 1,
-       "help": "Say: \"Find the total mass.\" Read the answer line: \"200 g + 700 g = blank g\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Find the total mass.\" Read the answer line: \"200 g + 700 g = blank g\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Read the jug. Then pour in 300 ml more. How much water now?\" Point to the picture. Read the answer line: \"blank ml\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Read the jug. Then pour in 300 ml more. How much water now?\" Point to the picture. Read the answer line: \"blank ml\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "200 g + 700 g = ___ g",
+       "answer_line": "___ ml",
        "scoring": "auto",
-       "picture": false,
+       "picture": true,
        "image": "/lessons/tests/domain-g3-md/img/DOMAIN_G3_MD-domain-post-10.png",
        "source_lesson": {
-        "id": "G2_Add_and_subtract_mass",
-        "title": "Add and subtract mass",
-        "url": "/lessons/g2-add-and-subtract-mass/",
-        "week": "W25",
-        "problem": "You Do 1",
+        "id": "G3_Measure_and_estimate_mass_and_liquid_volume",
+        "title": "Measure and estimate mass and liquid volume (g, kg, ml, l)",
+        "url": "/lessons/g3-measure-and-estimate-mass-and-liquid-volume-g-kg-ml-l/",
+        "week": "W24",
+        "problem": "New question",
         "helper": "",
-        "slug": "g2-add-and-subtract-mass"
+        "slug": "g3-measure-and-estimate-mass-and-liquid-volume-g-kg-ml-l"
        },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "300": "200",
-        "500": "700",
-        "800": "900"
-       },
+       "how": "written for this assessment",
+       "numbers_changed": {},
        "pacings": [
-        "S"
+        "S",
+        "P",
+        "E"
        ],
        "blocks": [
         {

@@ -15,6 +15,7 @@
   "answer": "6 + 3 is 9."
  },
  "warm-1": {
+  "asks": {"n": 3, "1": "How many of the 2 parts are shaded?"},
   "goal": "We find: the fraction that is shaded.",
   "steps": [
    "Count the equal parts: 2.",
@@ -45,6 +46,7 @@
   "answer": "4 tens and 3 ones is 43."
  },
  "warm-3": {
+  "asks": {"n": 3, "2": "Count in 10s to the arrow. Where do you stop?"},
   "goal": "We find: the number the arrow is on.",
   "steps": [
    "Each mark is 10 more.",
@@ -69,6 +71,7 @@
   "fill": ["70"]
  },
  "pre-0": {
+  "asks": {"n": 3, "2": "How many do you count from 3 to 5?"},
   "goal": "We find: how many more make 5.",
   "steps": [
    "There are 3 counters. We want 5.",
@@ -93,6 +96,7 @@
   "fill": ["2"]
  },
  "pre-1": {
+  "asks": {"n": 3, "2": "Count on 2 from 4. Where do you stop?"},
   "goal": "We find: how many counters, 4 red and 2 yellow.",
   "steps": [
    "Count the red: 4.",
@@ -117,6 +121,7 @@
   "fill": ["6"]
  },
  "pre-2": {
+  "asks": {"n": 3, "1": "Count on 2 from 10. Where do you stop?"},
   "goal": "We find: the number for 1 full ten frame and 2.",
   "steps": [
    "A full ten frame is 10.",
@@ -162,6 +167,7 @@
   }
  },
  "ido-1": {
+  "asks": {"n": 5, "2": "1 more red turns yellow. What is the new bond?"},
   "goal": "We find: the bonds to 10, starting at 10 + 0.",
   "steps": [
    "Start: 10 + 0 = 10.",
@@ -179,6 +185,7 @@
   "answer": "The missing numbers are 1, 2 and 3."
  },
  "wedo-0": {
+  "asks": {"n": 4, "1": "9 counters are in. How many squares are empty?"},
   "goal": "We find: 8 + ? = 10, ? + 9 = 10, 10 = 5 + ?",
   "steps": [
    "8 counters leave 2 empty squares. Write 2.",
@@ -197,6 +204,7 @@
   "keep": [0, 1, 2, {"k": "gk", "p": [["eq", "8 + {b:2} = 10", 40], ["eq", "{b:1} + 9 = 10", 40], ["eq", "10 = 5 + {b:5}", 40]]}]
  },
  "wedo-1": {
+  "asks": {"n": 4, "3": "1 square is full. How many squares are empty?"},
   "goal": "We find: 1 + ? = 10",
   "steps": [
    "Dalal wrote 1 + 0 = 10. But 1 + 0 is 1.",
@@ -228,6 +236,7 @@
   }
  },
  "wedo-2": {
+  "asks": {"n": 4, "1": "Is 8 the whole or a part?"},
   "goal": "We find: how many counters Khadija has.",
   "steps": [
    "The whole is 10. Khadija needs 8 more.",
@@ -283,6 +292,7 @@
   "box": ["10", "7"]
  },
  "youdo-0": {
+  "asks": {"n": 3, "1": "How many more is it from 6 to 10?"},
   "goal": "We find: 6 + ? = 10",
   "steps": [
    "The whole is 10. One part is 6.",
@@ -298,6 +308,7 @@
   "answer": "The other part is 4."
  },
  "youdo-1": {
+  "asks": {"n": 3, "1": "How many squares are empty?"},
   "goal": "We find: how many more make 10, 9 + ? = 10.",
   "steps": [
    "9 squares are full.",
@@ -346,6 +357,7 @@
   "keep": [0, 1, 2, {"k": "gk", "p": [["tf", 2, 8], ["eq", "2 + [8] = 10"]]}]
  },
  "youdo-4": {
+  "asks": {"n": 4, "1": "What is 3 + 6?"},
   "goal": "We decide: true or false, for each one.",
   "steps": [
    "Check 4 + 6. It is 10. True.",
@@ -410,7 +422,7 @@
    "7 red + 3 yellow = 10"
   ],
   "answer": "7 red + 3 yellow = 10. 6 + 4, 8 + 2 and 9 + 1 also work.",
-  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["7 red + ? yellow = 10"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["7 red + ? yellow = 10"]}], {"k": "own"}, {"k": "own"}, [{"k": "own", "marks": [["paint", "M121.76 46a30.24 30.24 0 1 0 60.48 0a30.24 30.24 0 1 0 -60.48 0z", "r"], ["paint", "M205.76 46a30.24 30.24 0 1 0 60.48 0a30.24 30.24 0 1 0 -60.48 0z", "r"], ["paint", "M289.76 46a30.24 30.24 0 1 0 60.48 0a30.24 30.24 0 1 0 -60.48 0z", "r"], ["paint", "M373.76 46a30.24 30.24 0 1 0 60.48 0a30.24 30.24 0 1 0 -60.48 0z", "r"], ["paint", "M457.76 46a30.24 30.24 0 1 0 60.48 0a30.24 30.24 0 1 0 -60.48 0z", "r"], ["paint", "M121.76 130a30.24 30.24 0 1 0 60.48 0a30.24 30.24 0 1 0 -60.48 0z", "r"], ["paint", "M205.76 130a30.24 30.24 0 1 0 60.48 0a30.24 30.24 0 1 0 -60.48 0z", "r"], ["paint", "M289.76 130a30.24 30.24 0 1 0 60.48 0a30.24 30.24 0 1 0 -60.48 0z", "y"], ["paint", "M373.76 130a30.24 30.24 0 1 0 60.48 0a30.24 30.24 0 1 0 -60.48 0z", "y"], ["paint", "M457.76 130a30.24 30.24 0 1 0 60.48 0a30.24 30.24 0 1 0 -60.48 0z", "y"]]}, {"k": "eq", "rows": ["7 red + 3 yellow = 10"]}]]}
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["7 red + ? yellow = 10"]}]]], "write": [[{"k": "own", "marks": [["paint", "M121.76 46a30.24 30.24 0 1 0 60.48 0a30.24 30.24 0 1 0 -60.48 0z", "r"], ["paint", "M205.76 46a30.24 30.24 0 1 0 60.48 0a30.24 30.24 0 1 0 -60.48 0z", "r"], ["paint", "M289.76 46a30.24 30.24 0 1 0 60.48 0a30.24 30.24 0 1 0 -60.48 0z", "r"], ["paint", "M373.76 46a30.24 30.24 0 1 0 60.48 0a30.24 30.24 0 1 0 -60.48 0z", "r"], ["paint", "M457.76 46a30.24 30.24 0 1 0 60.48 0a30.24 30.24 0 1 0 -60.48 0z", "r"], ["paint", "M121.76 130a30.24 30.24 0 1 0 60.48 0a30.24 30.24 0 1 0 -60.48 0z", "r"], ["paint", "M205.76 130a30.24 30.24 0 1 0 60.48 0a30.24 30.24 0 1 0 -60.48 0z", "r"]]}, {"k": "eq", "rows": ["7 red + ? yellow = 10"]}], [{"k": "own", "marks": [["paint", "M121.76 46a30.24 30.24 0 1 0 60.48 0a30.24 30.24 0 1 0 -60.48 0z", "r"], ["paint", "M205.76 46a30.24 30.24 0 1 0 60.48 0a30.24 30.24 0 1 0 -60.48 0z", "r"], ["paint", "M289.76 46a30.24 30.24 0 1 0 60.48 0a30.24 30.24 0 1 0 -60.48 0z", "r"], ["paint", "M373.76 46a30.24 30.24 0 1 0 60.48 0a30.24 30.24 0 1 0 -60.48 0z", "r"], ["paint", "M457.76 46a30.24 30.24 0 1 0 60.48 0a30.24 30.24 0 1 0 -60.48 0z", "r"], ["paint", "M121.76 130a30.24 30.24 0 1 0 60.48 0a30.24 30.24 0 1 0 -60.48 0z", "r"], ["paint", "M205.76 130a30.24 30.24 0 1 0 60.48 0a30.24 30.24 0 1 0 -60.48 0z", "r"], ["paint", "M289.76 130a30.24 30.24 0 1 0 60.48 0a30.24 30.24 0 1 0 -60.48 0z", "y"], ["paint", "M373.76 130a30.24 30.24 0 1 0 60.48 0a30.24 30.24 0 1 0 -60.48 0z", "y"], ["paint", "M457.76 130a30.24 30.24 0 1 0 60.48 0a30.24 30.24 0 1 0 -60.48 0z", "y"], ["t", 320, 130, "1", "k", 34], ["t", 404, 130, "2", "k", 34], ["t", 488, 130, "3", "k", 34]]}, {"k": "eq", "rows": ["7 red + ? yellow = 10"]}], [{"k": "own", "marks": [["paint", "M121.76 46a30.24 30.24 0 1 0 60.48 0a30.24 30.24 0 1 0 -60.48 0z", "r"], ["paint", "M205.76 46a30.24 30.24 0 1 0 60.48 0a30.24 30.24 0 1 0 -60.48 0z", "r"], ["paint", "M289.76 46a30.24 30.24 0 1 0 60.48 0a30.24 30.24 0 1 0 -60.48 0z", "r"], ["paint", "M373.76 46a30.24 30.24 0 1 0 60.48 0a30.24 30.24 0 1 0 -60.48 0z", "r"], ["paint", "M457.76 46a30.24 30.24 0 1 0 60.48 0a30.24 30.24 0 1 0 -60.48 0z", "r"], ["paint", "M121.76 130a30.24 30.24 0 1 0 60.48 0a30.24 30.24 0 1 0 -60.48 0z", "r"], ["paint", "M205.76 130a30.24 30.24 0 1 0 60.48 0a30.24 30.24 0 1 0 -60.48 0z", "r"], ["paint", "M289.76 130a30.24 30.24 0 1 0 60.48 0a30.24 30.24 0 1 0 -60.48 0z", "y"], ["paint", "M373.76 130a30.24 30.24 0 1 0 60.48 0a30.24 30.24 0 1 0 -60.48 0z", "y"], ["paint", "M457.76 130a30.24 30.24 0 1 0 60.48 0a30.24 30.24 0 1 0 -60.48 0z", "y"], ["t", 152, 46, "1", "k", 34], ["t", 236, 46, "2", "k", 34], ["t", 320, 46, "3", "k", 34], ["t", 404, 46, "4", "k", 34], ["t", 488, 46, "5", "k", 34], ["t", 152, 130, "6", "k", 34], ["t", 236, 130, "7", "k", 34]]}, {"k": "eq", "rows": ["7 red + ? yellow = 10"]}], [{"k": "own", "marks": [["paint", "M121.76 46a30.24 30.24 0 1 0 60.48 0a30.24 30.24 0 1 0 -60.48 0z", "r"], ["paint", "M205.76 46a30.24 30.24 0 1 0 60.48 0a30.24 30.24 0 1 0 -60.48 0z", "r"], ["paint", "M289.76 46a30.24 30.24 0 1 0 60.48 0a30.24 30.24 0 1 0 -60.48 0z", "r"], ["paint", "M373.76 46a30.24 30.24 0 1 0 60.48 0a30.24 30.24 0 1 0 -60.48 0z", "r"], ["paint", "M457.76 46a30.24 30.24 0 1 0 60.48 0a30.24 30.24 0 1 0 -60.48 0z", "r"], ["paint", "M121.76 130a30.24 30.24 0 1 0 60.48 0a30.24 30.24 0 1 0 -60.48 0z", "r"], ["paint", "M205.76 130a30.24 30.24 0 1 0 60.48 0a30.24 30.24 0 1 0 -60.48 0z", "r"], ["paint", "M289.76 130a30.24 30.24 0 1 0 60.48 0a30.24 30.24 0 1 0 -60.48 0z", "y"], ["paint", "M373.76 130a30.24 30.24 0 1 0 60.48 0a30.24 30.24 0 1 0 -60.48 0z", "y"], ["paint", "M457.76 130a30.24 30.24 0 1 0 60.48 0a30.24 30.24 0 1 0 -60.48 0z", "y"]]}, {"k": "eq", "rows": ["7 red + 3 yellow = 10"]}]]}
  },
  "youdo-7": {
   "goal": "We find: 3 ways that work.",
@@ -430,6 +442,7 @@
   "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["Eats 4. Left: ?."]}]], "write": [{"k": "eq", "rows": ["Eats 4. Left: ?."]}, {"k": "eq", "rows": ["Eats 4. Left: 6."]}, {"k": "eq", "rows": ["Eats 4. Left: 6.", "Eats 1. Left: 9.", "Eats 8. Left: 2."]}]}
  },
  "exit-0": {
+  "asks": {"n": 3, "1": "What goes with 4 to make 10?"},
   "goal": "We find: 3 + ? = 10 and 10 = ? + 4",
   "steps": [
    "3 + ? = 10. 3 and 7 make 10. Write 7.",

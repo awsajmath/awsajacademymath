@@ -77,6 +77,7 @@
   "answer": "a = 10."
  },
  "exit-0": {
+  "asks": {"n": 6, "4": "The + 4 is gone. What do we undo next?"},
   "goal": "We find: 3b and b in 3b + 4 = 19.",
   "steps": [
    "The scale is level: 3b + 4 on one side, 19 on the other.",
@@ -347,6 +348,7 @@
   "answer": "3a + 2 = 17."
  },
  "wedo-2": {
+  "asks": {"n": 6, "1": "Which do we undo first: + 1 or × 5?"},
   "goal": "We find: x in 5x + 1 = 31, then circle it.",
   "steps": [
    "The scale is level: 5x + 1 on one side, 31 on the other.",
@@ -412,6 +414,7 @@
   "fill": ["20"]
  },
  "youdo-4": {
+  "asks": {"n": 5, "2": "x is 4. What is 5 × 4 + 4?"},
   "goal": "We decide: which equations are true when x = 4?",
   "steps": [
    "2x + 1: 2 × 4 + 1 = 9. True.",

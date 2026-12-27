@@ -1,5 +1,6 @@
 {
  "wedo-0": {
+  "asks": {"n": 3, "1": "Which number has the fewest tens?"},
   "goal": "We find: the numbers in order, smallest first.",
   "steps": [
    "Look at the tens: 4 tens, 5 tens and 3 tens.",
@@ -365,6 +366,7 @@
   ]
  },
  "youdo-1": {
+  "asks": {"n": 3, "1": "Which number has the most tens?"},
   "goal": "We find: the numbers in order, greatest first.",
   "steps": [
    "Look at the tens: 1 ten, 7 tens and 7 tens.",
@@ -419,6 +421,7 @@
   ]
  },
  "youdo-2": {
+  "asks": {"n": 3, "1": "What hour comes after 12 noon?"},
   "goal": "We find: how many hours it is.",
   "steps": [
    "Start at 12 noon.",

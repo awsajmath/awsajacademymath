@@ -184,12 +184,16 @@
     ['twl', 'speech', 'Teacher wording: Lesson', 'Every problem, with the Concrete/visual access cards'],
     ['twx', 'speech', 'Teacher wording: Extra Practice', 'The Extra Practice problems'],
     ['cards', 'hand', 'Cards and manipulatives', 'Answer cards and the concrete/visual pages'],
-    ['mats', 'list', 'Materials list', 'What to get ready, and how many']];
+    ['mats', 'list', 'Materials list', 'What to get ready, and how many'],
+    ['keys', 'check', 'Answer keys', 'The answers of the student sheet and Extra Practice, in red']];
   const hasStudent = !!(L.sheet || L.sheetHtml);
-  const canPart = k => k === 'warm' || k === 'lesson' ? hasStudent : k === 'extra' ? !!(extraUrl || L.extraHtml) : k === 'twx' ? hasXpWords : k === 'cards' ? !!(L.cards || L.visual || L.visualHtml || (L.tools || []).length) : true;
+  const canPart = k => k === 'warm' || k === 'lesson' ? hasStudent : k === 'extra' ? !!(extraUrl || L.extraHtml) : k === 'twx' ? hasXpWords : k === 'keys' ? keyPages().length > 0 : k === 'cards' ? !!(L.cards || L.visual || L.visualHtml || (L.tools || []).length) : true;
+  // the lesson pages with an answer key view (sheetkey.js, ?key)
+  const keyPages = () => [[L.sheetHtml, 'Student sheet'], [L.extraHtml, 'Extra Practice']].filter(k => k[0]);
   let pick = (() => { try { const v = JSON.parse(lsGet('printPick', 'null')); if (v && typeof v === 'object') return v; } catch (e) { } return { warm: true, lesson: true, extra: false, twl: false, twx: false }; })();
   if (pick.lesson || pick.warm) pick.warm = pick.lesson = true;   // M19: one Student sheet row (warm-up + lesson)
-  const savePick = () => lsSet('printPick', JSON.stringify(pick));
+  delete pick.keys;                                          // off each time: 1 key is enough, and never in the students' copies by accident
+  const savePick = () => lsSet('printPick', JSON.stringify(Object.assign({}, pick, { keys: undefined })));
   /* ---------- student pages switches (printSt): which sections and support pages go in the document ---------- */
   const ST_SEC = [['warm', 'flame', 'Warm-up', 'The warm-up and the check'], ['ido', 'eye', 'I Do', 'The teacher shows'],
     ['wedo', 'group', 'We Do', 'We solve together'], ['youdo', 'pen-line', 'You Do', 'Students work alone'], ['exit', 'circle-check', 'Exit ticket', 'The last check']];
@@ -294,6 +298,10 @@
           `<label class="pm-chip"><input type="checkbox" data-st="mp___list" ${mpOn('__list') ? 'checked' : ''}><span>Materials list</span></label></div>` +
           (mps.length ? `<div class="pm-mh">Manipulatives for this lesson</div><div class="pm-mps">${mps.map(m => `<label class="pm-mp"><input type="checkbox" data-st="mp_${m.id}" ${mpOn(m.id) ? 'checked' : ''}><span class="pm-mpic">${MP().page(m.id, L)}</span><b>${esc(m.name)}</b><small>${esc(m.per)}</small></label>`).join('')}</div>` : ''));
     }
+    // every answer key in one place (audit #27, 26 Dec): checked = printed after the pages above; Open one = its page in a new tab
+    { const HW = window.AwsajHomework, link = (u, t) => u ? `<a class="pm-chip pm-key" href="${esc(u)}" target="_blank" rel="noopener"><span>${t}</span>${LU('external-link', 'lu-s')}</a>` : '';
+      h += row('keys', 'check', 'Answer keys', 'Student sheet and Extra Practice, answers in red. Print 1 copy', 'Open one',
+        () => `<div class="pm-chips">${keyPages().map(([u, t]) => link(u + '?key', t)).join('')}${link(L.masteryHtml ? L.masteryHtml + '&key' : '', 'Mastery Practice')}${link(HW && HW.printKey, 'Homework')}</div>`); }
     h += dd('tea', 'user', 'For the teacher', 'Teacher wording, materials list');
     if (ddOpen.tea) {
       const lay = () => `<div class="twlay" role="group" aria-label="Teacher wording layout"><button data-l="cards" class="${twLayout === 'cards' ? 'on' : ''}"><b>${LU('layout-grid')} Cards</b><small>2 per row · portrait</small></button>` +
@@ -307,8 +315,7 @@
     h += `<div class="pp-more">Open the PDF: ${open(L.sheet, 'Student sheet')}${extraUrl ? ' · ' + open(extraUrl, 'Extra Practice') : ''}</div>`;
     // the warm-up and exit ticket as papers of their own (partbar.js finds them); the lesson's own are in the Student sheet's Parts
     if (L.warmPaper || L.exitPaper) h += `<div class="pp-more">On their own: ${[open(L.warmPaper, 'Quick facts warm-up'), open(L.exitPaper, 'Exit ticket')].filter(Boolean).join(' · ')}</div>`;
-    if (L.masteryHtml) h += `<div class="pp-more">For the teacher: ${open(L.masteryHtml + '&key', 'Mastery Practice answer key')}</div>`;
-    { const HW = window.AwsajHomework; if (HW && HW.print) h += `<div class="pp-more">Homework: ${HW.support ? open(HW.support, 'Support level') + ' · ' : ''}${open(HW.printKey, 'Answer key')}</div>`; }
+    { const HW = window.AwsajHomework; if (HW && HW.print && HW.support) h += `<div class="pp-more">Homework: ${open(HW.support, 'Support level')}</div>`; }
     if (sheetMode && document.getElementById('printBtn')) h += `<div class="npi-row"><button class="npi" data-a="marked" role="menuitem"><span class="ic">${LU('pen-line')}</span><span><b>Student sheet with my writing</b><small>What is drawn on the sheet here, printed or saved as a PDF</small></span></button></div>`;
     printBox.innerHTML = h + '</div>';
   }
@@ -370,6 +377,7 @@
         try {
           const w = fr.contentWindow, d = fr.contentDocument;
           for (let i = 0; i < 100 && !w.__report && d.readyState !== 'complete'; i++) await new Promise(r => setTimeout(r, 100));
+          if (/[?&]key\b/.test(src)) for (let i = 0; i < 80 && !w.AwsajKeyReady; i++) await new Promise(r => setTimeout(r, 100));   // its answers are in and fitted (sheetkey.js)
           await new Promise(r => setTimeout(r, 150));
           const pages = [...d.querySelectorAll('#pages > .page, .page')].filter((x, i, a) => a.indexOf(x) === i).map(x => x.cloneNode(true));
           // the sheet's style: inline, or the shared file it links (lessons/styles/, publish.py share_styles, Tim 14 Dec)
@@ -460,6 +468,9 @@
           main += `<div id="xpages" data-st="extra" data-level="${esc(X.level)}">${X.pages.map(x => x.outerHTML).join('')}</div>`; }
         else (await pdfPages(extraUrl)).forEach(src => { main += `<div class="imgpage" data-st="extra"><img src="${src}" alt=""></div>`; });
       }
+      // the answer keys: the same pages with their answers, drawn by sheetkey.js in the frame
+      if (sel.keys) for (const [u] of keyPages()) { const K = await loadSheetPages(u + '?key'); if (!css.includes(K.css)) css += '\n' + K.css;
+        main += `<div class="kpages awkey" data-level="${esc(K.level)}">${K.pages.map(x => x.outerHTML).join('')}</div>`; }
       /* student pages switches: support versions appended at the end (only with student pages in the document) */
       /* manipulatives and the materials list (manip.js) */
       const M = (sel.cards || sel.mats) ? await loadManip() : null;
@@ -487,12 +498,12 @@
 @font-face{font-family:Lexend;src:url(${PLAYER_DIR}fonts/lexend-400.woff) format('woff');font-weight:400}
 @font-face{font-family:Lexend;src:url(${PLAYER_DIR}fonts/lexend-700.woff) format('woff');font-weight:700}
 .imgpage{width:210mm;height:297mm;break-after:page;page-break-after:always;overflow:hidden}.imgpage img{width:100%;height:100%;object-fit:contain;display:block}
-#pages .page,#xpages .page,#vpages .page{break-after:page;page-break-after:always}
+#pages .page,#xpages .page,#vpages .page,.kpages .page{break-after:page;page-break-after:always}
 .twdoc{break-before:page;page-break-before:always}
 #ppbar{position:sticky;top:0;z-index:9;display:flex;gap:14px;align-items:center;background:#1d1d1d;color:#fff;padding:10px 16px;font:15px Lexend,sans-serif}
 #ppbar button{font:700 17px Lexend,sans-serif;background:#ffd23f;border:0;border-radius:10px;padding:9px 18px;cursor:pointer}
 #ppbar small{color:#ccc}
-@media screen{body{background:#666}#pages .page,#xpages .page,#vpages .page,.imgpage{margin:14px auto;box-shadow:0 4px 18px rgba(0,0,0,.4);background:#fff}.twdoc{background:#fff;margin:14px auto;padding:12mm;max-width:${which && layout === 'table' ? '297mm' : '210mm'}}}
+@media screen{body{background:#666}#pages .page,#xpages .page,#vpages .page,.kpages .page,.imgpage{margin:14px auto;box-shadow:0 4px 18px rgba(0,0,0,.4);background:#fff}.twdoc{background:#fff;margin:14px auto;padding:12mm;max-width:${which && layout === 'table' ? '297mm' : '210mm'}}}
 @media print{#ppbar{display:none}body{background:#fff}}
 </style></head><body class="${esc(bodyClass)}"><div id="ppbar"><button onclick="print()">${LU('printer').replace('class="lu"', 'class="lu" width="20" height="20" style="vertical-align:-4px;margin-right:6px"')}Print / Save as PDF</button><span><b>${esc(head)}</b> · ${esc(parts)}</span>${notes.length ? '<small>' + esc(notes.join(' ')) + '</small>' : ''}</div>
 ${main}${tw}</body></html>`;

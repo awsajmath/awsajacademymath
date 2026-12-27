@@ -188,6 +188,7 @@
   ]
  },
  "wedo-3": {
+  "asks": {"n": 2, "0": "Where is the top of the water?"},
   "goal": "We find: the word for the glass.",
   "steps": [
    "Look for the top of the water.",
@@ -219,6 +220,7 @@
   ]
  },
  "youdo-0": {
+  "asks": {"n": 2, "0": "Where is the top of the water?"},
   "goal": "We find: the word for the glass.",
   "steps": [
    "Look for the top of the water.",

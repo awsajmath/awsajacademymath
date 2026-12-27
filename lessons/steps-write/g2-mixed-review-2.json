@@ -1,5 +1,6 @@
 {
  "wedo-0": {
+  "asks": {"n": 3, "0": "Which place do we look at first?"},
   "goal": "We find: which sign goes between 375 and 357.",
   "steps": [
    "Look at the hundreds: 3 and 3. They are the same.",
@@ -102,6 +103,7 @@
   ]
  },
  "wedo-2": {
+  "asks": {"n": 3, "1": "Is the long hand on the past side or the to side?"},
   "goal": "We find: the time on the clock.",
   "steps": [
    "The short hand is just past 7.",
@@ -148,6 +150,7 @@
   ]
  },
  "wedo-3": {
+  "asks": {"n": 3, "1": "Which faces can we not see?"},
   "goal": "We find: the number of flat faces and the name.",
   "steps": [
    "A flat face can lie on the table.",
@@ -183,6 +186,7 @@
   ]
  },
  "youdo-0": {
+  "asks": {"n": 3, "1": "Is the long hand on the past side or the to side?"},
   "goal": "We find: the time on the clock.",
   "steps": [
    "The short hand is nearly at 4.",
@@ -229,6 +233,7 @@
   ]
  },
  "youdo-1": {
+  "asks": {"n": 3, "1": "Which faces can we not see?"},
   "goal": "We find: the number of flat faces and the name.",
   "steps": [
    "A flat face can lie on the table.",
@@ -264,6 +269,7 @@
   ]
  },
  "youdo-2": {
+  "asks": {"n": 3, "0": "Which place do we look at first?"},
   "goal": "We find: which sign goes between 519 and 591.",
   "steps": [
    "Look at the hundreds: 5 and 5. They are the same.",

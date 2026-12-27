@@ -313,13 +313,15 @@
   function caughtUp(h, own, steps, k, answer) {
     const n = sumsIn(steps[k]).pop(); if (!n) return h; const d = document.createElement('div'), A = picNums(d, h); if (!A.includes('?') || A.includes(n)) return h;
     let h2 = ''; try { h2 = own.write(steps.slice(0, k + 2).join(' '), steps[k + 1], { k: k + 1, last: k + 1 === steps.length - 1, all: steps }); } catch (e) { return h; } if (!h2) return h;
+    // the next picture asks something new with a name ("ones: ?"): this step's number would land there ("ones: 70"), so this step keeps its own
+    const named = x => { d.innerHTML = x; return [...d.querySelectorAll('text')].map(t => t.textContent.trim()).filter(t => /[a-z]:?\s*\?$/i.test(t)); }, was = named(h); if (named(h2).some(t => !was.includes(t))) return h;
     const B = picNums(d, h2), of = (L, x) => L.filter(y => y === x).length, said = numsIn(steps.slice(0, k + 1).join(' ')), known = A.filter(x => x !== '?'); if (!B.includes(n) || known.filter(x => B.includes(x)).length < known.length * .75) return h;
     const later = steps.slice(k + 1).flatMap(sumsIn).flatMap(x => [x, ...x.split('/')]).concat(numsIn(answer)); return later.some(x => x !== '?' && x !== n && !said.includes(x) && of(B, x) > of(A, x)) ? h : h2;
   }
   // Write it with no picture of its own (a choice list, a Warm-up box): the type's last See it picture stays, so the numbers are
   // written beside the model and not beside an empty half; on the last step its gold ? turns into the answer
   function keepPic(st) {
-    const k = st.ask && st.k && st.k === st.data.plan.M - 1 ? st.k - 1 : st.k;   // the last step asks over the picture of the step before
+    const k = st.ask && st.k && (st.ask.own || st.k === st.data.plan.M - 1) ? st.k - 1 : st.k;   // the last step asks over the picture of the step before
     const host = st.box.querySelector('.ps-parts'), own = st.pre.lines.concat(st.pre.keep || [], st.pre.fold, st.pre.hold || []).filter(x => x.pic && x.stage === 'see').pop(); if (!host || !own) return;
     const all = own.always === 'all';   // 'all': the type draws every written step itself, so the slide's own picture (a table to fill in) steps aside as in See it
     if (!all && cardPicShown(st.box)) return;
@@ -443,9 +445,10 @@
     foldBtn(st, show); fitNext(box);
   }
   /* ---------------------------------------------------------------- Know it: the class echo, then the answer sentence
-     The words are the Steps pass's (lessons/steps-write/<slug>.json, kept as data.src.write: say = short chunks of at
-     most 7 words, answer = the sentence). Until
-     they are there: the last Write it step's number sentence read in words, the class says it back. */
+     The echo is the Guide's (Tim, 27 Dec: one Class echo, the Guide's words in both places): the script in the problem's
+     note, key idea line then answer line. The answer sentence (steps-write "answer") is under it when the echo does not say it.
+     A problem with no script: the Steps pass's words (lessons/steps-write/<slug>.json, kept as data.src.write: say = short
+     chunks of at most 7 words). Until they are there: the last Write it step's number sentence read in words, the class says it back. */
   const WORDS = { '×': 'times', '÷': 'divided by', '+': 'plus', '−': 'minus', '-': 'minus', '=': 'is' };
   function echo(f) {   // a number sentence as the class says it, in short chunks in the lessons' words
     const g = /^\s*(\d[\d,.]*)\s*([×÷+−-])\s*(\d[\d,.]*)\s*=\s*(\d[\d,.]*)\s*$/.exec(f);
@@ -456,7 +459,19 @@
       return [`${a} take away ${b} is ${c}.`]; }
     return [f.replace(/\s*([×÷+−=]|-(?=\s|\d))\s*/g, (q, o) => ' ' + WORDS[o] + ' ').replace(/\s+/g, ' ').trim() + '.'];
   }
+  const bare = x => String(x || '').replace(/[\s\u00a0.,;:!]+/g, '').toLowerCase();
+  function guideEcho(st) {   // the Guide's script of this problem as [{ t: its words, h: as HTML }], one for each of its lines; null when it has none
+    const SS = window.AwsajStems, g = ((window.LESSON || {}).guideProblems || {})[(st.it || {}).q]; if (!g || !g.html || !SS || !SS.sayHtml) return null;
+    const d = document.createElement('div'); d.innerHTML = g.html;
+    const h = [...d.querySelectorAll('h4')].find(x => /^\s*ELL/i.test(x.textContent)), n = h && h.nextElementSibling, q = n ? SS.sayOf(n.textContent) : '';
+    if (!q || /_{2,}/.test(q)) return null;
+    return q.split(/\s*\|\s*/).filter(Boolean).map(x => ({ t: x.replace(/[*[\]]/g, '').replace(/\s+\/\s+/g, ' ').trim(),
+      h: SS.sayHtml(x, true).replace(/<span class="st-n">(\d{1,3})<\/span>\/<span class="st-n">(\d{1,4})<\/span>/g, '<span class="st-n">$1/$2</span>')   // 3/4 is one number: it is drawn as a fraction
+        .split('<span class="st-cut"></span>').map(c => `<span class="cpa-ch">${c}</span>`).join('<span class="st-cut"></span>') }));   // an echo chunk stays on one line
+  }
   function sayOf(st) {
+    const G = guideEcho(st);
+    if (G) { const all = bare(G.map(x => x.t).join(' ')), a = String(((st.data.src || {}).write || {}).answer || '').trim(); return { say: G.map(x => x.t), html: G.map(x => x.h), ans: all.includes(bare(a)) ? '' : a }; }
     const src = st.data.src || {}, steps = src.steps || [], w = src.write || {};   // the Steps pass's own words (L5): write.say, write.answer
     let say = w.say, ans = w.answer || '';
     if (typeof say === 'string') say = say.split(/(?<=[.!?])\s+/);
@@ -469,8 +484,8 @@
       say = m ? echo(m[1].replace(/\.$/, '')) : [];
     }
     say = say.map(x => String(x).trim()).filter(Boolean); ans = String(ans).trim();
-    const bare = x => String(x || '').replace(/[\s.!]+/g, '').toLowerCase(); if (say.length && bare(say[say.length - 1]) === bare(ans)) ans = '';   // the class says the answer already: not twice
-    return { say, ans };
+    if (say.length && bare(say[say.length - 1]) === bare(ans)) ans = '';   // the class says the answer already: not twice
+    return { say, ans, html: say.map(esc) };
   }
   function fitKnow(box, lines) {   // 3 or more lines: smaller words; then shrink until the card is inside the Steps
     const note = box.querySelector('.ps-big .ps-note.cpa-know'); if (!note) return;
@@ -484,15 +499,14 @@
     return `<span class="cpa-why"><b>Why?</b> ${frs(esc(w))}</span>`; }
   function paintKnow(st, show) {
     const box = st.box; if (!box.classList.contains('ps-new')) { st.kn = false; return; }
-    const P0 = st.pre.lines.length, M = st.data.plan.M, N = P0 + M + 1, { say, ans } = sayOf(st);
+    const P0 = st.pre.lines.length, M = st.data.plan.M, N = P0 + M + 1, { say, ans, html } = sayOf(st);
     { const h = box.querySelector('.ps-parts'), ag = box.querySelector('.mo-again'); if (h && h._mo) h._mo.stop(); if (ag) ag.hidden = true; }   // tk/motion.js
     const drawn = box.dataset.stage === 'write' && box.classList.contains('cpa-ownpic');   // Write it drew over the slide's picture: Know it keeps that
     box.classList.remove('ps-all', 'ps-atend', 'cpa-nopic', 'cpa-ownpic'); box.classList.add('cpa-on', 'cpa-know'); if (drawn) box.classList.add('cpa-ownpic'); box.dataset.stage = 'know';
-    const same = (a, b) => { const z = x => String(x || '').replace(/[\s\u00a0.,;:]+/g, '').toLowerCase(); return z(a) === z(b); };   // the last echo line already says the answer: it is not printed twice
     const big = box.querySelector('.ps-big');
     big.innerHTML = `<div class="ps-note ps-now cpa-know"><span class="ps-n${N > 9 ? ' cpa-n2' : ''}">${N}</span><span class="ps-w">${tagH('know')}`
-      + (say.length ? `<span class="cpa-echo-h">Class echo</span>${say.map(x => `<span class="cpa-echo">${frs(esc(x))}</span>`).join('')}` : '')
-      + (ans && !same(say[say.length - 1], ans) ? `<span class="cpa-ans">${frs(esc(ans))}</span>` : '') + whyH(st) + `</span></div>`;
+      + (say.length ? `<span class="cpa-echo-h">Class echo</span>${html.map(x => `<span class="cpa-echo">${frs(x)}</span>`).join('')}` : '')
+      + (ans ? `<span class="cpa-ans">${frs(esc(ans))}</span>` : '') + whyH(st) + `</span></div>`;
     const prev = box.querySelector('.ps-prev'), steps = (st.data.src.steps || []).map(x => txt(String(x.text || ''))), from = Math.max(0, M - 3);
     if (prev) prev.innerHTML = steps.slice(from, M).map((y, j) => `<li><span class="ps-pn">${P0 + from + j + 1}</span> ${esc(y)}</li>`).join('');
     const prog = box.querySelector('.ps-prog'); if (prog) prog.innerHTML = progH(N - 1, N);
@@ -521,7 +535,7 @@
     window.AwsajTypesLoad = () => { if (!asked) { asked = true; const sc = document.createElement('script'); sc.src = src; sc.onload = sc.onerror = done; document.head.appendChild(sc); } return window.AwsajTypesReady; };
     if (document.readyState === 'complete') window.AwsajTypesLoad(); else window.addEventListener('load', window.AwsajTypesLoad);
   } catch (e) { } }
-  window.AwsajCPA = { get, forProblem, mode: i => mode(i), boxes: i => boxes(i), STAGES, on: ON, pre: el => ON || /^PK/.test(GRADE) && !window.AWSAJ_CPA_OFF ? pre(el) : null /* PK: only a problem with its own keep pictures */, paintPre, paintWrite, paintKnow, sayOf, pic: null };
+  window.AwsajCPA = { forget: i => { delete cache[i]; }, get, forProblem, mode: i => mode(i), boxes: i => boxes(i), STAGES, on: ON, pre: el => ON || /^PK/.test(GRADE) && !window.AWSAJ_CPA_OFF ? pre(el) : null /* PK: only a problem with its own keep pictures */, paintPre, paintWrite, paintKnow, sayOf, whyH, pic: null };
 
   let tries = 0;
   (function wait() {

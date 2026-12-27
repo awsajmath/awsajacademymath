@@ -47,6 +47,7 @@
   "fill": ["4", "2", "42"]
  },
  "ido-1": {
+  "asks": {"n": 4, "2": "How many frogs have no circle?"},
   "goal": "We find: how many frogs in all.",
   "steps": [
    "Count 10 frogs. Circle them: 1 ten.",
@@ -96,6 +97,7 @@
   "answer": "2 tens and 6 ones is 26 in all."
  },
  "wedo-1": {
+  "asks": {"n": 4, "2": "How many pencils are loose?"},
   "goal": "We find: how many pencils in all.",
   "steps": [
    "Each pack has 10 pencils: 1 ten.",
@@ -129,6 +131,7 @@
   "fill": ["34"]
  },
  "wedo-2": {
+  "asks": {"n": 4, "2": "How many balls have no circle?"},
   "goal": "We find: how many balls in all.",
   "steps": [
    "Count 10 balls. Circle them: 1 ten.",
@@ -160,6 +163,7 @@
   "fill": ["41"]
  },
  "wedo-3": {
+  "asks": {"n": 4, "2": "How many tens does Hamad have?"},
   "goal": "We decide: who has more pencils?",
   "steps": [
    "Fatima has 2 tens and 4 ones.",
@@ -192,6 +196,7 @@
   }
  },
  "wedo-4": {
+  "asks": {"n": 4, "1": "Is the second group a ten?"},
   "goal": "We decide: is Omar right? How many in all?",
   "steps": [
    "The first group has 10. It is a ten.",
@@ -336,6 +341,7 @@
   "fill": ["30"]
  },
  "youdo-3": {
+  "asks": {"n": 4, "2": "How many pencils are loose?"},
   "goal": "We find: how many pencils in all.",
   "steps": [
    "Each pack has 10 pencils: 1 ten.",
@@ -369,6 +375,7 @@
   "fill": ["43"]
  },
  "youdo-4": {
+  "asks": {"n": 4, "2": "How many frogs have no circle?"},
   "goal": "We find: how many frogs in all.",
   "steps": [
    "Count 10 frogs. Circle them: 1 ten.",
@@ -431,6 +438,7 @@
   }
  },
  "youdo-6": {
+  "asks": {"n": 4, "2": "How many cubes are loose?"},
   "goal": "We find: how many cubes in all.",
   "steps": [
    "Each rod has 10 cubes: 1 ten.",
@@ -499,6 +507,7 @@
   "answer": "The number is b) 45."
  },
  "exit-1": {
+  "asks": {"n": 4, "1": "Is the next frame a full ten?"},
   "goal": "We decide: is Reem right? How many in all?",
   "steps": [
    "The first frame has 8. It is not a ten.",
@@ -532,6 +541,7 @@
   "fill": ["21"]
  },
  "warm-1": {
+  "asks": {"n": 4, "3": "What shape has 3 straight sides?"},
   "goal": "We find: which shape is the triangle.",
   "steps": [
    "Look at each shape.",
@@ -548,6 +558,7 @@
   "answer": "The shape with 3 straight sides is the triangle."
  },
  "warm-3": {
+  "asks": {"n": 4, "3": "What number is 1 more than 17?"},
   "goal": "We find: the number after 17.",
   "steps": [
    "Say 15, 16, 17.",
@@ -578,6 +589,7 @@
   }
  },
  "warm-0": {
+  "asks": {"n": 3, "1": "Count the stars. What numbers do you say?"},
   "goal": "We find: how many stars?",
   "steps": [
    "Touch each star once.",
@@ -593,6 +605,7 @@
   "answer": "There are 7 stars."
  },
  "pre-0": {
+  "asks": {"n": 2, "1": "Is the ten frame full?"},
   "goal": "We find: how many counters?",
   "steps": [
    "The top row is full: 5.",
@@ -608,6 +621,7 @@
   "answer": "There are 10 counters. The frame is full."
  },
  "pre-2": {
+  "asks": {"n": 4, "2": "We said 6. What numbers come next?"},
   "goal": "We find: how many balls?",
   "steps": [
    "Touch each ball once.",
@@ -624,6 +638,7 @@
   "answer": "There are 10 balls."
  },
  "warm-2": {
+  "asks": {"n": 3, "1": "Which side of the scale is down?"},
   "goal": "We decide: which is heavier?",
   "steps": [
    "Look at the scale. Down is heavier. Up is lighter.",
@@ -638,6 +653,7 @@
   "answer": "The book is heavier."
  },
  "youdo-9": {
+  "asks": {"n": 4, "3": "Is 26 right? How many in all?"},
   "goal": "We decide: is Dana right? How many in all?",
   "steps": [
    "The first group has 9. It is not a ten.",
@@ -658,6 +674,7 @@
   ]
  },
  "youdo-10": {
+  "asks": {"n": 4, "2": "How many tens does Yousef have?"},
   "goal": "We decide: who has more pencils?",
   "steps": [
    "Aisha has 2 tens and 2 ones.",
@@ -675,6 +692,7 @@
   "pic": {"fp": "phcso8", "make": [["Make Aisha's pencils: a rod for each pack, a cube for each loose one.", [{"k": "own", "crop": [-6, -52, 600, 214], "marks": [["path", "M2,1 h226 v116 h-226 Z", "r"]]}, {"k": "gk", "p": [["b10", 0, 2, 2]]}]], ["Take 1 cube for each of Yousef's pencils.", [{"k": "own", "crop": [-6, -52, 600, 214], "marks": [["path", "M278 6 h284 v104 h-284 Z", "r"]]}, {"k": "gk", "p": [["b10", 0, 0, 22]]}]], ["Snap 10 of Yousef's cubes together. Make a ten rod.", [{"k": "own", "crop": [-6, -52, 600, 214], "marks": [["path", "M281 6 h127 v104 h-127 Z", "r"]]}, {"k": "gk", "p": [["b10", 0, 1, 12]]}]], ["Make 1 more rod if you can. Put it next to Aisha's.", [{"k": "gk", "p": [["t", "Aisha's", "k", 22], ["b10", 0, 2, 2]]}, {"k": "gk", "p": [["t", "Yousef's: can you make 1 more ten?", "k", 22], ["b10", 0, 1, 12]]}]]], "see": [["Look at Aisha's packs. Count in tens.", {"k": "own", "crop": [-6, -52, 600, 214], "marks": [["t", 43, -24, "10", "b", 28], ["t", 135, -28, "?", "b", 28]]}], ["Look at Aisha's loose pencils. They are ones.", {"k": "own", "crop": [-6, -52, 600, 214], "marks": [["t", 43, -24, "10", "b", 28], ["t", 135, -28, "?", "b", 28], ["path", "M187,1 h31 v116 h-31 Z", "r"]]}], ["Circle 10 of Yousef's pencils. This is 1 ten.", {"k": "own", "crop": [-6, -52, 600, 214], "marks": [["path", "M281 6 h127 v104 h-127 Z", "r"], ["t", 344, -20, "10", "b", 28]]}], ["Circle 10 more. Look at the pencils with no circle.", {"k": "own", "crop": [-6, -52, 600, 214], "marks": [["path", "M281 6 h127 v104 h-127 Z", "r"], ["path", "M409 6 h127 v104 h-127 Z", "r"], ["t", 344, -20, "10", "b", 28], ["t", 472, -24, "?", "b", 28], ["t", 564, -20, "ones", "b", 22]]}], ["So compare the tens. Compare the ones. Circle a, b or c.", [{"k": "own", "crop": [-6, -52, 600, 214], "marks": [["path", "M281 6 h127 v104 h-127 Z", "r"], ["path", "M409 6 h127 v104 h-127 Z", "r"]]}, {"k": "gk", "p": [["opt", ["a) Aisha", "b) the same", "c) Yousef"]]]}]]]}
  },
  "youdo-11": {
+  "asks": {"n": 4, "2": "How many balls have no circle?"},
   "goal": "We find: how many balls in all.",
   "steps": [
    "Count 10 balls. Circle them: 1 ten.",
@@ -695,6 +713,7 @@
   ]
  },
  "youdo-12": {
+  "asks": {"n": 4, "2": "Count on 4 from 20. What numbers?"},
   "goal": "We find: one that works.",
   "steps": [
    "Draw 2 groups of ten: 20.",
@@ -710,6 +729,6 @@
    "24 in all."
   ],
   "answer": "2 tens and 4 ones. 24 in all. Any number from 21 to 29 is right.",
-  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["2 tens and ? ones. ? in all."]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["2 tens and ? ones. ? in all."]}], [{"k": "own"}, {"k": "eq", "rows": ["2 tens and 4 ones. ? in all."]}], {"k": "own"}, [{"k": "own", "marks": [["ring", 110, 20, 236, 98, "b"], ["paint", "M128 48a14 14 0 1 0 28 0a14 14 0 1 0 -28 0z", "r"], ["paint", "M171 48a14 14 0 1 0 28 0a14 14 0 1 0 -28 0z", "r"], ["paint", "M214 48a14 14 0 1 0 28 0a14 14 0 1 0 -28 0z", "r"], ["paint", "M257 48a14 14 0 1 0 28 0a14 14 0 1 0 -28 0z", "r"], ["paint", "M300 48a14 14 0 1 0 28 0a14 14 0 1 0 -28 0z", "r"], ["paint", "M128 90a14 14 0 1 0 28 0a14 14 0 1 0 -28 0z", "r"], ["paint", "M171 90a14 14 0 1 0 28 0a14 14 0 1 0 -28 0z", "r"], ["paint", "M214 90a14 14 0 1 0 28 0a14 14 0 1 0 -28 0z", "r"], ["paint", "M257 90a14 14 0 1 0 28 0a14 14 0 1 0 -28 0z", "r"], ["paint", "M300 90a14 14 0 1 0 28 0a14 14 0 1 0 -28 0z", "r"], ["ring", 110, 128, 236, 98, "b"], ["paint", "M128 156a14 14 0 1 0 28 0a14 14 0 1 0 -28 0z", "r"], ["paint", "M171 156a14 14 0 1 0 28 0a14 14 0 1 0 -28 0z", "r"], ["paint", "M214 156a14 14 0 1 0 28 0a14 14 0 1 0 -28 0z", "r"], ["paint", "M257 156a14 14 0 1 0 28 0a14 14 0 1 0 -28 0z", "r"], ["paint", "M300 156a14 14 0 1 0 28 0a14 14 0 1 0 -28 0z", "r"], ["paint", "M128 198a14 14 0 1 0 28 0a14 14 0 1 0 -28 0z", "r"], ["paint", "M171 198a14 14 0 1 0 28 0a14 14 0 1 0 -28 0z", "r"], ["paint", "M214 198a14 14 0 1 0 28 0a14 14 0 1 0 -28 0z", "r"], ["paint", "M257 198a14 14 0 1 0 28 0a14 14 0 1 0 -28 0z", "r"], ["paint", "M300 198a14 14 0 1 0 28 0a14 14 0 1 0 -28 0z", "r"], ["paint", "M396 98a14 14 0 1 0 28 0a14 14 0 1 0 -28 0z", "r"], ["paint", "M452 98a14 14 0 1 0 28 0a14 14 0 1 0 -28 0z", "r"], ["paint", "M396 154a14 14 0 1 0 28 0a14 14 0 1 0 -28 0z", "r"], ["paint", "M452 154a14 14 0 1 0 28 0a14 14 0 1 0 -28 0z", "r"]]}, {"k": "eq", "rows": ["2 tens and 4 ones. 24 in all."]}]]}
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["2 tens and ? ones. ? in all."]}]]], "write": [[{"k": "own", "marks": [["ring", 110, 20, 236, 98, "b"], ["paint", "M128 48a14 14 0 1 0 28 0a14 14 0 1 0 -28 0z", "r"], ["paint", "M171 48a14 14 0 1 0 28 0a14 14 0 1 0 -28 0z", "r"], ["paint", "M214 48a14 14 0 1 0 28 0a14 14 0 1 0 -28 0z", "r"], ["paint", "M257 48a14 14 0 1 0 28 0a14 14 0 1 0 -28 0z", "r"], ["paint", "M300 48a14 14 0 1 0 28 0a14 14 0 1 0 -28 0z", "r"], ["paint", "M128 90a14 14 0 1 0 28 0a14 14 0 1 0 -28 0z", "r"], ["paint", "M171 90a14 14 0 1 0 28 0a14 14 0 1 0 -28 0z", "r"], ["paint", "M214 90a14 14 0 1 0 28 0a14 14 0 1 0 -28 0z", "r"], ["paint", "M257 90a14 14 0 1 0 28 0a14 14 0 1 0 -28 0z", "r"], ["paint", "M300 90a14 14 0 1 0 28 0a14 14 0 1 0 -28 0z", "r"], ["ring", 110, 128, 236, 98, "b"], ["paint", "M128 156a14 14 0 1 0 28 0a14 14 0 1 0 -28 0z", "r"], ["paint", "M171 156a14 14 0 1 0 28 0a14 14 0 1 0 -28 0z", "r"], ["paint", "M214 156a14 14 0 1 0 28 0a14 14 0 1 0 -28 0z", "r"], ["paint", "M257 156a14 14 0 1 0 28 0a14 14 0 1 0 -28 0z", "r"], ["paint", "M300 156a14 14 0 1 0 28 0a14 14 0 1 0 -28 0z", "r"], ["paint", "M128 198a14 14 0 1 0 28 0a14 14 0 1 0 -28 0z", "r"], ["paint", "M171 198a14 14 0 1 0 28 0a14 14 0 1 0 -28 0z", "r"], ["paint", "M214 198a14 14 0 1 0 28 0a14 14 0 1 0 -28 0z", "r"], ["paint", "M257 198a14 14 0 1 0 28 0a14 14 0 1 0 -28 0z", "r"], ["paint", "M300 198a14 14 0 1 0 28 0a14 14 0 1 0 -28 0z", "r"]]}, {"k": "eq", "rows": ["2 tens and ? ones. ? in all."]}], [{"k": "own", "marks": [["ring", 110, 20, 236, 98, "b"], ["paint", "M128 48a14 14 0 1 0 28 0a14 14 0 1 0 -28 0z", "r"], ["paint", "M171 48a14 14 0 1 0 28 0a14 14 0 1 0 -28 0z", "r"], ["paint", "M214 48a14 14 0 1 0 28 0a14 14 0 1 0 -28 0z", "r"], ["paint", "M257 48a14 14 0 1 0 28 0a14 14 0 1 0 -28 0z", "r"], ["paint", "M300 48a14 14 0 1 0 28 0a14 14 0 1 0 -28 0z", "r"], ["paint", "M128 90a14 14 0 1 0 28 0a14 14 0 1 0 -28 0z", "r"], ["paint", "M171 90a14 14 0 1 0 28 0a14 14 0 1 0 -28 0z", "r"], ["paint", "M214 90a14 14 0 1 0 28 0a14 14 0 1 0 -28 0z", "r"], ["paint", "M257 90a14 14 0 1 0 28 0a14 14 0 1 0 -28 0z", "r"], ["paint", "M300 90a14 14 0 1 0 28 0a14 14 0 1 0 -28 0z", "r"], ["ring", 110, 128, 236, 98, "b"], ["paint", "M128 156a14 14 0 1 0 28 0a14 14 0 1 0 -28 0z", "r"], ["paint", "M171 156a14 14 0 1 0 28 0a14 14 0 1 0 -28 0z", "r"], ["paint", "M214 156a14 14 0 1 0 28 0a14 14 0 1 0 -28 0z", "r"], ["paint", "M257 156a14 14 0 1 0 28 0a14 14 0 1 0 -28 0z", "r"], ["paint", "M300 156a14 14 0 1 0 28 0a14 14 0 1 0 -28 0z", "r"], ["paint", "M128 198a14 14 0 1 0 28 0a14 14 0 1 0 -28 0z", "r"], ["paint", "M171 198a14 14 0 1 0 28 0a14 14 0 1 0 -28 0z", "r"], ["paint", "M214 198a14 14 0 1 0 28 0a14 14 0 1 0 -28 0z", "r"], ["paint", "M257 198a14 14 0 1 0 28 0a14 14 0 1 0 -28 0z", "r"], ["paint", "M300 198a14 14 0 1 0 28 0a14 14 0 1 0 -28 0z", "r"], ["paint", "M396 98a14 14 0 1 0 28 0a14 14 0 1 0 -28 0z", "r"], ["paint", "M452 98a14 14 0 1 0 28 0a14 14 0 1 0 -28 0z", "r"], ["paint", "M396 154a14 14 0 1 0 28 0a14 14 0 1 0 -28 0z", "r"], ["paint", "M452 154a14 14 0 1 0 28 0a14 14 0 1 0 -28 0z", "r"]]}, {"k": "eq", "rows": ["2 tens and 4 ones. ? in all."]}], [{"k": "own", "marks": [["ring", 110, 20, 236, 98, "b"], ["paint", "M128 48a14 14 0 1 0 28 0a14 14 0 1 0 -28 0z", "r"], ["paint", "M171 48a14 14 0 1 0 28 0a14 14 0 1 0 -28 0z", "r"], ["paint", "M214 48a14 14 0 1 0 28 0a14 14 0 1 0 -28 0z", "r"], ["paint", "M257 48a14 14 0 1 0 28 0a14 14 0 1 0 -28 0z", "r"], ["paint", "M300 48a14 14 0 1 0 28 0a14 14 0 1 0 -28 0z", "r"], ["paint", "M128 90a14 14 0 1 0 28 0a14 14 0 1 0 -28 0z", "r"], ["paint", "M171 90a14 14 0 1 0 28 0a14 14 0 1 0 -28 0z", "r"], ["paint", "M214 90a14 14 0 1 0 28 0a14 14 0 1 0 -28 0z", "r"], ["paint", "M257 90a14 14 0 1 0 28 0a14 14 0 1 0 -28 0z", "r"], ["paint", "M300 90a14 14 0 1 0 28 0a14 14 0 1 0 -28 0z", "r"], ["ring", 110, 128, 236, 98, "b"], ["paint", "M128 156a14 14 0 1 0 28 0a14 14 0 1 0 -28 0z", "r"], ["paint", "M171 156a14 14 0 1 0 28 0a14 14 0 1 0 -28 0z", "r"], ["paint", "M214 156a14 14 0 1 0 28 0a14 14 0 1 0 -28 0z", "r"], ["paint", "M257 156a14 14 0 1 0 28 0a14 14 0 1 0 -28 0z", "r"], ["paint", "M300 156a14 14 0 1 0 28 0a14 14 0 1 0 -28 0z", "r"], ["paint", "M128 198a14 14 0 1 0 28 0a14 14 0 1 0 -28 0z", "r"], ["paint", "M171 198a14 14 0 1 0 28 0a14 14 0 1 0 -28 0z", "r"], ["paint", "M214 198a14 14 0 1 0 28 0a14 14 0 1 0 -28 0z", "r"], ["paint", "M257 198a14 14 0 1 0 28 0a14 14 0 1 0 -28 0z", "r"], ["paint", "M300 198a14 14 0 1 0 28 0a14 14 0 1 0 -28 0z", "r"], ["paint", "M396 98a14 14 0 1 0 28 0a14 14 0 1 0 -28 0z", "r"], ["paint", "M452 98a14 14 0 1 0 28 0a14 14 0 1 0 -28 0z", "r"], ["paint", "M396 154a14 14 0 1 0 28 0a14 14 0 1 0 -28 0z", "r"], ["paint", "M452 154a14 14 0 1 0 28 0a14 14 0 1 0 -28 0z", "r"], ["t", 410, 98, "21", "k", 21], ["t", 466, 98, "22", "k", 21], ["t", 410, 154, "23", "k", 21], ["t", 466, 154, "24", "k", 21]]}, {"k": "eq", "rows": ["2 tens and 4 ones. ? in all."]}], [{"k": "own", "marks": [["ring", 110, 20, 236, 98, "b"], ["paint", "M128 48a14 14 0 1 0 28 0a14 14 0 1 0 -28 0z", "r"], ["paint", "M171 48a14 14 0 1 0 28 0a14 14 0 1 0 -28 0z", "r"], ["paint", "M214 48a14 14 0 1 0 28 0a14 14 0 1 0 -28 0z", "r"], ["paint", "M257 48a14 14 0 1 0 28 0a14 14 0 1 0 -28 0z", "r"], ["paint", "M300 48a14 14 0 1 0 28 0a14 14 0 1 0 -28 0z", "r"], ["paint", "M128 90a14 14 0 1 0 28 0a14 14 0 1 0 -28 0z", "r"], ["paint", "M171 90a14 14 0 1 0 28 0a14 14 0 1 0 -28 0z", "r"], ["paint", "M214 90a14 14 0 1 0 28 0a14 14 0 1 0 -28 0z", "r"], ["paint", "M257 90a14 14 0 1 0 28 0a14 14 0 1 0 -28 0z", "r"], ["paint", "M300 90a14 14 0 1 0 28 0a14 14 0 1 0 -28 0z", "r"], ["ring", 110, 128, 236, 98, "b"], ["paint", "M128 156a14 14 0 1 0 28 0a14 14 0 1 0 -28 0z", "r"], ["paint", "M171 156a14 14 0 1 0 28 0a14 14 0 1 0 -28 0z", "r"], ["paint", "M214 156a14 14 0 1 0 28 0a14 14 0 1 0 -28 0z", "r"], ["paint", "M257 156a14 14 0 1 0 28 0a14 14 0 1 0 -28 0z", "r"], ["paint", "M300 156a14 14 0 1 0 28 0a14 14 0 1 0 -28 0z", "r"], ["paint", "M128 198a14 14 0 1 0 28 0a14 14 0 1 0 -28 0z", "r"], ["paint", "M171 198a14 14 0 1 0 28 0a14 14 0 1 0 -28 0z", "r"], ["paint", "M214 198a14 14 0 1 0 28 0a14 14 0 1 0 -28 0z", "r"], ["paint", "M257 198a14 14 0 1 0 28 0a14 14 0 1 0 -28 0z", "r"], ["paint", "M300 198a14 14 0 1 0 28 0a14 14 0 1 0 -28 0z", "r"], ["paint", "M396 98a14 14 0 1 0 28 0a14 14 0 1 0 -28 0z", "r"], ["paint", "M452 98a14 14 0 1 0 28 0a14 14 0 1 0 -28 0z", "r"], ["paint", "M396 154a14 14 0 1 0 28 0a14 14 0 1 0 -28 0z", "r"], ["paint", "M452 154a14 14 0 1 0 28 0a14 14 0 1 0 -28 0z", "r"]]}, {"k": "eq", "rows": ["2 tens and 4 ones. 24 in all."]}]]}
  }
 }

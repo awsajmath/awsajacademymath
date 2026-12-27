@@ -32,6 +32,7 @@
   "answer": "52 − 17 = 35."
  },
  "warm-0": {
+  "asks": {"n": 6, "2": "Look at 4. Is it 4 or less, or 5 or more?"},
   "goal": "We find: 74 rounded to the nearest 10.",
   "steps": [
    "Circle the tens digit: 7.",
@@ -346,6 +347,7 @@
   "answer": "837 − 659 = 178."
  },
  "warm-3": {
+  "asks": {"n": 3, "1": "Which column is the 4 in?"},
   "goal": "We find: the value of the 4 in 347.",
   "steps": [
    "Find the 4 in 347.",
@@ -483,18 +485,18 @@
  "youdo-9": {
   "goal": "We find: 2 ways that work.",
   "steps": [
-   "Pick a number for Noor: 200.",
-   "Huda has 125 more: 200 + 125 = 325.",
-   "Check the total: 325 + 200 = 525. That is less than 600.",
-   "So Huda has 325 and Noor has 200."
+   "Start with Noor: 200.",
+   "Huda has 125 more, so add.",
+   "200 + 125 = 325.",
+   "So Noor has 200 and Huda has 325."
   ],
-  "why": "The difference between the 2 bars is 125.",
+  "why": "The longer bar is the shorter bar and 125 more.",
   "say": [
-   "Huda's bar is 125 longer",
-   "than Noor's bar.",
-   "Huda 325, Noor 200"
+   "Huda has the same as Noor",
+   "and 125 more.",
+   "Noor 200, Huda 325"
   ],
-  "answer": "Huda 325, Noor 200 · Huda 275, Noor 150. Noor can have 1 to 237 stickers.",
-  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["Huda ?, Noor 200"]}]], "write": [{"k": "eq", "rows": ["Huda ?, Noor 200"]}, {"k": "eq", "rows": ["Huda 325, Noor 200"]}, {"k": "eq", "rows": ["Huda 325, Noor 200"]}, {"k": "eq", "rows": ["Huda 325, Noor 200", "Huda 275, Noor 150"]}]}
+  "answer": "Noor 200, Huda 325 · Noor 350, Huda 475. Any number works for Noor. Add 125 for Huda.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["Noor 200, Huda ?"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["Noor 200, Huda ?"]}], [{"k": "own"}, {"k": "eq", "rows": ["Noor 200, Huda ?"]}], {"k": "own"}, [{"k": "own", "marks": [["t", 255.0, 44, "200", "r", 34], ["t", 255.0, 140, "200", "r", 34], ["t", 602, 140, "325", "r", 34]]}, {"k": "eq", "rows": ["Noor 200, Huda 325", "Noor 350, Huda 475"]}]]}
  }
 }

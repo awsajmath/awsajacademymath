@@ -119749,5 +119749,628 @@
 ],
 "why": "Both lengths are in cm, so we can subtract. The answer is in cm too."
 }
+},
+"019798657d4e": {
+"ask": "<section data-sec=\"You Do\"><div class=\"bar\"><span>You Do</span><small>Recognize and describe 2D shapes</small></div><b class=\"badge pb\">1</b><div class=\"prompt\">Choose the hexagon.</div><div class=\"pvis\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 128\" width=\"330\" height=\"128\"><polygon points=\"20,48 55,14 90,48 90,92 20,92\" fill=\"#cfe0f5\" stroke=\"#222\" stroke-width=\"3.5\" stroke-linejoin=\"round\"/><text x=\"55\" y=\"122\" font-family=\"Andika, sans-serif\" font-size=\"24\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">A</text><polygon points=\"165,10 202,44 165,96 128,44\" fill=\"#d5efcf\" stroke=\"#222\" stroke-width=\"3.5\" stroke-linejoin=\"round\"/><text x=\"165\" y=\"122\" font-family=\"Andika, sans-serif\" font-size=\"24\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">B</text><polygon points=\"238,14 274,14 274,54 312,54 312,92 238,92\" fill=\"#fff0a8\" stroke=\"#222\" stroke-width=\"3.5\" stroke-linejoin=\"round\"/><text x=\"275\" y=\"122\" font-family=\"Andika, sans-serif\" font-size=\"24\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">C</text></svg></div><div class=\"answer\" hidden=\"\">Answer: C</div></section>",
+"card": "<h4>Teaching point</h4><p>A hexagon has 6 sides and 6 corners. The sides can be long or short.</p><h4>How to do it</h4><ol><li>A hexagon has 6 sides.</li><li>Count the sides: A has 5, B has 4, C has 6.</li><li>C has 6 sides. Circle C.</li></ol><h4>ELL access</h4><p>Students say: “A *hexagon* / has [6] *sides*. | It is shape [C].”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><h5>Concrete (hands-on)</h5><ol><li>Make each shape with sticks. Use 1 stick for each side.</li><li>Find the shape with 6 sticks.</li></ol><h5>Visual</h5><ol><li>Put a dot on each side when you count it.</li><li>Write the number of sides inside each shape.</li></ol><h5>Teacher words</h5><p>“It does not need to look regular. Any flat shape with 6 straight sides is a hexagon.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;patternblocks&quot;, &quot;job&quot;: &quot;count&quot;, &quot;items&quot;: [{&quot;n&quot;: &quot;house&quot;, &quot;l&quot;: &quot;A&quot;}, {&quot;n&quot;: &quot;kite&quot;, &quot;l&quot;: &quot;B&quot;}, {&quot;n&quot;: &quot;L shape&quot;, &quot;l&quot;: &quot;C&quot;}], &quot;by&quot;: &quot;sides&quot;, &quot;want&quot;: 6}, {&quot;k&quot;: &quot;datatable&quot;, &quot;cols&quot;: [&quot;Sides&quot;], &quot;rows&quot;: [&quot;A&quot;, &quot;B&quot;, &quot;C&quot;], &quot;data&quot;: [[&quot;5&quot;], [&quot;4&quot;], [&quot;6&quot;]], &quot;corner&quot;: &quot;Shape&quot;, &quot;work&quot;: {&quot;do&quot;: &quot;table&quot;, &quot;head&quot;: [&quot;Shape&quot;, &quot;Sides&quot;], &quot;rows&quot;: [[&quot;A&quot;, &quot;5@0&quot;], [&quot;B&quot;, &quot;4@0&quot;], [&quot;C&quot;, &quot;6@1&quot;]], &quot;hl&quot;: [0, 1, 2], &quot;say&quot;: [&quot;Shape A has 5 sides.&quot;, &quot;Shape B has 4 sides.&quot;, &quot;Shape C has 6 sides. A hexagon has 6 sides, so it is *C*.&quot;], &quot;eq&quot;: [&quot;Hexagon:&quot;, &quot;C&quot;]}}, {&quot;k&quot;: &quot;sorter&quot;, &quot;work&quot;: {&quot;do&quot;: &quot;shapes&quot;, &quot;of&quot;: [&quot;hexagon&quot;], &quot;ask&quot;: &quot;both&quot;}}]\"></div>",
+"l": "g2-recognise-and-describe-2d-shapes",
+"q": "youdo-0",
+"write": {
+"answer": "C is the hexagon.",
+"goal": "We find the hexagon.",
+"say": [
+"A hexagon has 6 sides.",
+"Count the sides: A has 5, B has 4, C has 6.",
+"C has 6 sides. Circle C."
+],
+"steps": [
+"A hexagon has 6 sides.",
+"Count the sides: A has 5, B has 4, C has 6.",
+"C has 6 sides. Circle C."
+],
+"why": "It has 6 sides and 6 corners."
+}
+},
+"cfa36484233e": {
+"ask": "<section data-sec=\"You Do\"><div class=\"bar\"><span>You Do</span><small>Recognize and describe 2D shapes</small></div><b class=\"badge pb\">1</b><div class=\"prompt\">Choose the pentagon.</div><div class=\"pvis\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 128\" width=\"330\" height=\"128\"><polygon points=\"32,18 78,18 100,54 78,90 32,90 10,54\" fill=\"#d5efcf\" stroke=\"#222\" stroke-width=\"3.5\" stroke-linejoin=\"round\"/><text x=\"55\" y=\"122\" font-family=\"Andika, sans-serif\" font-size=\"24\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">A</text><polygon points=\"124,60 156,16 206,26 198,84 140,94\" fill=\"#fff0a8\" stroke=\"#222\" stroke-width=\"3.5\" stroke-linejoin=\"round\"/><text x=\"165\" y=\"122\" font-family=\"Andika, sans-serif\" font-size=\"24\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">B</text><polygon points=\"254,20 298,20 322,88 230,88\" fill=\"#cfe0f5\" stroke=\"#222\" stroke-width=\"3.5\" stroke-linejoin=\"round\"/><text x=\"275\" y=\"122\" font-family=\"Andika, sans-serif\" font-size=\"24\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">C</text></svg></div><div class=\"answer\" hidden=\"\">Answer: B</div></section>",
+"card": "<h4>Teaching point</h4><p>A pentagon has 5 sides and 5 corners. The sides can be long or short.</p><h4>How to do it</h4><ol><li>A pentagon has 5 sides.</li><li>Count the sides: A has 6, B has 5, C has 4.</li><li>B has 5 sides. Circle B.</li></ol><h4>ELL access</h4><p>Students say: “A *pentagon* / has [5] *sides*. | It is shape [B].”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><h5>Concrete (hands-on)</h5><ol><li>Make each shape with sticks. Use 1 stick for each side.</li><li>Find the shape with 5 sticks.</li></ol><h5>Visual</h5><ol><li>Put a dot on each side when you count it.</li><li>Write the number of sides inside each shape.</li></ol><h5>Teacher words</h5><p>“It does not need to look regular. Any flat shape with 5 straight sides is a pentagon.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;patternblocks&quot;, &quot;job&quot;: &quot;count&quot;, &quot;items&quot;: [{&quot;n&quot;: &quot;hexagon&quot;, &quot;l&quot;: &quot;A&quot;}, {&quot;n&quot;: &quot;pentagon&quot;, &quot;l&quot;: &quot;B&quot;}, {&quot;n&quot;: &quot;trapezoid&quot;, &quot;l&quot;: &quot;C&quot;}], &quot;by&quot;: &quot;sides&quot;, &quot;want&quot;: 5}, {&quot;k&quot;: &quot;datatable&quot;, &quot;cols&quot;: [&quot;Sides&quot;], &quot;rows&quot;: [&quot;A&quot;, &quot;B&quot;, &quot;C&quot;], &quot;data&quot;: [[&quot;6&quot;], [&quot;5&quot;], [&quot;4&quot;]], &quot;corner&quot;: &quot;Shape&quot;, &quot;work&quot;: {&quot;do&quot;: &quot;table&quot;, &quot;head&quot;: [&quot;Shape&quot;, &quot;Sides&quot;], &quot;rows&quot;: [[&quot;A&quot;, &quot;6@0&quot;], [&quot;B&quot;, &quot;5@1&quot;], [&quot;C&quot;, &quot;4@0&quot;]], &quot;hl&quot;: [0, 1, 2], &quot;say&quot;: [&quot;Shape A has 6 sides.&quot;, &quot;Shape B has 5 sides.&quot;, &quot;Shape C has 4 sides. A pentagon has 5 sides, so it is *B*.&quot;], &quot;eq&quot;: [&quot;Pentagon:&quot;, &quot;B&quot;]}}, {&quot;k&quot;: &quot;sorter&quot;, &quot;work&quot;: {&quot;do&quot;: &quot;shapes&quot;, &quot;of&quot;: [&quot;pentagon&quot;], &quot;ask&quot;: &quot;both&quot;}}]\"></div>",
+"l": "g2-recognise-and-describe-2d-shapes",
+"q": "youdo-0",
+"write": {
+"answer": "B is the pentagon.",
+"goal": "We find the pentagon.",
+"say": [
+"A pentagon has 5 sides.",
+"Count the sides: A has 6, B has 5, C has 4.",
+"B has 5 sides. Circle B."
+],
+"steps": [
+"A pentagon has 5 sides.",
+"Count the sides: A has 6, B has 5, C has 4.",
+"B has 5 sides. Circle B."
+],
+"why": "It has 5 sides and 5 corners."
+}
+},
+"c3f705011111": {
+"ask": "<section data-sec=\"You Do\"><div class=\"bar\"><span>You Do</span><small>Interpret picture graphs</small></div><b class=\"badge pb\">1</b><div class=\"prompt\">Find how many children there are in all.</div><div class=\"pvis\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 156\" width=\"400\" height=\"156\"><rect x=\"2\" y=\"2\" width=\"104\" height=\"38\" fill=\"#dcebfa\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"54\" y=\"28\" font-family=\"Andika, sans-serif\" font-size=\"19\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">Apple</text><rect x=\"106\" y=\"2\" width=\"292\" height=\"38\" fill=\"#fff\" stroke=\"#222\" stroke-width=\"2\"/><circle cx=\"128\" cy=\"21\" r=\"12.5\" fill=\"#f2c200\" stroke=\"#222\" stroke-width=\"2\"/><circle cx=\"163\" cy=\"21\" r=\"12.5\" fill=\"#f2c200\" stroke=\"#222\" stroke-width=\"2\"/><circle cx=\"198\" cy=\"21\" r=\"12.5\" fill=\"#f2c200\" stroke=\"#222\" stroke-width=\"2\"/><circle cx=\"233\" cy=\"21\" r=\"12.5\" fill=\"#f2c200\" stroke=\"#222\" stroke-width=\"2\"/><circle cx=\"268\" cy=\"21\" r=\"12.5\" fill=\"#f2c200\" stroke=\"#222\" stroke-width=\"2\"/><circle cx=\"303\" cy=\"21\" r=\"12.5\" fill=\"#f2c200\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"2\" y=\"40\" width=\"104\" height=\"38\" fill=\"#dcebfa\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"54\" y=\"66\" font-family=\"Andika, sans-serif\" font-size=\"19\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">Banana</text><rect x=\"106\" y=\"40\" width=\"292\" height=\"38\" fill=\"#fff\" stroke=\"#222\" stroke-width=\"2\"/><circle cx=\"128\" cy=\"59\" r=\"12.5\" fill=\"#f2c200\" stroke=\"#222\" stroke-width=\"2\"/><circle cx=\"163\" cy=\"59\" r=\"12.5\" fill=\"#f2c200\" stroke=\"#222\" stroke-width=\"2\"/><circle cx=\"198\" cy=\"59\" r=\"12.5\" fill=\"#f2c200\" stroke=\"#222\" stroke-width=\"2\"/><circle cx=\"233\" cy=\"59\" r=\"12.5\" fill=\"#f2c200\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"2\" y=\"78\" width=\"104\" height=\"38\" fill=\"#dcebfa\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"54\" y=\"104\" font-family=\"Andika, sans-serif\" font-size=\"19\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">Dates</text><rect x=\"106\" y=\"78\" width=\"292\" height=\"38\" fill=\"#fff\" stroke=\"#222\" stroke-width=\"2\"/><circle cx=\"128\" cy=\"97\" r=\"12.5\" fill=\"#f2c200\" stroke=\"#222\" stroke-width=\"2\"/><circle cx=\"163\" cy=\"97\" r=\"12.5\" fill=\"#f2c200\" stroke=\"#222\" stroke-width=\"2\"/><circle cx=\"198\" cy=\"97\" r=\"12.5\" fill=\"#f2c200\" stroke=\"#222\" stroke-width=\"2\"/><circle cx=\"233\" cy=\"97\" r=\"12.5\" fill=\"#f2c200\" stroke=\"#222\" stroke-width=\"2\"/><circle cx=\"268\" cy=\"97\" r=\"12.5\" fill=\"#f2c200\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"2\" y=\"116\" width=\"104\" height=\"38\" fill=\"#dcebfa\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"54\" y=\"142\" font-family=\"Andika, sans-serif\" font-size=\"19\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">Pear</text><rect x=\"106\" y=\"116\" width=\"292\" height=\"38\" fill=\"#fff\" stroke=\"#222\" stroke-width=\"2\"/><circle cx=\"128\" cy=\"135\" r=\"12.5\" fill=\"#f2c200\" stroke=\"#222\" stroke-width=\"2\"/><circle cx=\"163\" cy=\"135\" r=\"12.5\" fill=\"#f2c200\" stroke=\"#222\" stroke-width=\"2\"/><circle cx=\"198\" cy=\"135\" r=\"12.5\" fill=\"#f2c200\" stroke=\"#222\" stroke-width=\"2\"/></svg></div><div class=\"frame\"><span class=\"jbox\" data-an=\"18\"><span class=\"jd\"><span class=\"kd ans\">18</span></span></span> children</div><div class=\"answer\" hidden=\"\">Answer: 18</div></section>",
+"card": "<h4>Teaching point</h4><p>In all means every row. 1 circle is 1 child.</p><h4>How to do it</h4><ol><li>Count each row: Apple 6, Banana 4, Dates 5, Pear 3.</li><li>Add: 6 + 4 = 10. 10 + 5 = 15.</li><li>15 + 3 = 18. Write 18.</li></ol><h4>ELL access</h4><p>Students say: “I count *every row*. | There are [18] children / *in all*.”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><h5>Concrete (hands-on)</h5><ol><li>Put 1 cube on each circle.</li><li>Put all the cubes in one line. Count them: 18.</li></ol><h5>Visual</h5><ol><li>Write the number at the end of each row.</li><li>Add the 4 numbers.</li></ol><h5>Teacher words</h5><p>“Each circle is one child. We want all the children, so we add all 4 rows.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;pictogram&quot;, &quot;cats&quot;: [&quot;Apple&quot;, &quot;Banana&quot;, &quot;Dates&quot;, &quot;Pear&quot;], &quot;vals&quot;: [6, 4, 5, 3], &quot;key&quot;: 1}, {&quot;k&quot;: &quot;barchart&quot;, &quot;cats&quot;: [&quot;Apple&quot;, &quot;Banana&quot;, &quot;Dates&quot;, &quot;Pear&quot;], &quot;vals&quot;: [6, 4, 5, 3], &quot;step&quot;: 1}, {&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;partwhole&quot;, &quot;whole&quot;: &quot;?&quot;, &quot;parts&quot;: [6, 4, 5, 3], &quot;answer&quot;: 18}]\"></div>",
+"l": "g2-interpret-pictograms",
+"q": "youdo-0",
+"write": {
+"answer": "6 + 4 + 5 + 3 = 18.",
+"goal": "We find how many children in all.",
+"say": [
+"Count each row: Apple 6, Banana 4, Dates 5, Pear 3.",
+"Add: 6 + 4 = 10. 10 + 5 = 15.",
+"15 + 3 = 18. Write 18."
+],
+"steps": [
+"Count each row: Apple 6, Banana 4, Dates 5, Pear 3.",
+"Add: 6 + 4 = 10. 10 + 5 = 15.",
+"15 + 3 = 18. Write 18."
+],
+"why": "There are 18 circles, and 1 circle is 1 child."
+}
+},
+"061a241defe8": {
+"ask": "<section data-sec=\"You Do\"><div class=\"bar\"><span>You Do</span><small>Interpret picture graphs</small></div><b class=\"badge pb\">1</b><div class=\"prompt\">Find how many children there are in all.</div><div class=\"pvis\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 156\" width=\"400\" height=\"156\"><rect x=\"2\" y=\"2\" width=\"104\" height=\"38\" fill=\"#dcebfa\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"54\" y=\"28\" font-family=\"Andika, sans-serif\" font-size=\"19\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">Apple</text><rect x=\"106\" y=\"2\" width=\"292\" height=\"38\" fill=\"#fff\" stroke=\"#222\" stroke-width=\"2\"/><circle cx=\"128\" cy=\"21\" r=\"12.5\" fill=\"#7cc47f\" stroke=\"#222\" stroke-width=\"2\"/><circle cx=\"163\" cy=\"21\" r=\"12.5\" fill=\"#7cc47f\" stroke=\"#222\" stroke-width=\"2\"/><circle cx=\"198\" cy=\"21\" r=\"12.5\" fill=\"#7cc47f\" stroke=\"#222\" stroke-width=\"2\"/><circle cx=\"233\" cy=\"21\" r=\"12.5\" fill=\"#7cc47f\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"2\" y=\"40\" width=\"104\" height=\"38\" fill=\"#dcebfa\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"54\" y=\"66\" font-family=\"Andika, sans-serif\" font-size=\"19\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">Banana</text><rect x=\"106\" y=\"40\" width=\"292\" height=\"38\" fill=\"#fff\" stroke=\"#222\" stroke-width=\"2\"/><circle cx=\"128\" cy=\"59\" r=\"12.5\" fill=\"#7cc47f\" stroke=\"#222\" stroke-width=\"2\"/><circle cx=\"163\" cy=\"59\" r=\"12.5\" fill=\"#7cc47f\" stroke=\"#222\" stroke-width=\"2\"/><circle cx=\"198\" cy=\"59\" r=\"12.5\" fill=\"#7cc47f\" stroke=\"#222\" stroke-width=\"2\"/><circle cx=\"233\" cy=\"59\" r=\"12.5\" fill=\"#7cc47f\" stroke=\"#222\" stroke-width=\"2\"/><circle cx=\"268\" cy=\"59\" r=\"12.5\" fill=\"#7cc47f\" stroke=\"#222\" stroke-width=\"2\"/><circle cx=\"303\" cy=\"59\" r=\"12.5\" fill=\"#7cc47f\" stroke=\"#222\" stroke-width=\"2\"/><circle cx=\"338\" cy=\"59\" r=\"12.5\" fill=\"#7cc47f\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"2\" y=\"78\" width=\"104\" height=\"38\" fill=\"#dcebfa\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"54\" y=\"104\" font-family=\"Andika, sans-serif\" font-size=\"19\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">Dates</text><rect x=\"106\" y=\"78\" width=\"292\" height=\"38\" fill=\"#fff\" stroke=\"#222\" stroke-width=\"2\"/><circle cx=\"128\" cy=\"97\" r=\"12.5\" fill=\"#7cc47f\" stroke=\"#222\" stroke-width=\"2\"/><circle cx=\"163\" cy=\"97\" r=\"12.5\" fill=\"#7cc47f\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"2\" y=\"116\" width=\"104\" height=\"38\" fill=\"#dcebfa\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"54\" y=\"142\" font-family=\"Andika, sans-serif\" font-size=\"19\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">Pear</text><rect x=\"106\" y=\"116\" width=\"292\" height=\"38\" fill=\"#fff\" stroke=\"#222\" stroke-width=\"2\"/><circle cx=\"128\" cy=\"135\" r=\"12.5\" fill=\"#7cc47f\" stroke=\"#222\" stroke-width=\"2\"/><circle cx=\"163\" cy=\"135\" r=\"12.5\" fill=\"#7cc47f\" stroke=\"#222\" stroke-width=\"2\"/><circle cx=\"198\" cy=\"135\" r=\"12.5\" fill=\"#7cc47f\" stroke=\"#222\" stroke-width=\"2\"/><circle cx=\"233\" cy=\"135\" r=\"12.5\" fill=\"#7cc47f\" stroke=\"#222\" stroke-width=\"2\"/><circle cx=\"268\" cy=\"135\" r=\"12.5\" fill=\"#7cc47f\" stroke=\"#222\" stroke-width=\"2\"/><circle cx=\"303\" cy=\"135\" r=\"12.5\" fill=\"#7cc47f\" stroke=\"#222\" stroke-width=\"2\"/></svg></div><div class=\"frame\"><span class=\"jbox\" data-an=\"19\"><span class=\"jd\"><span class=\"kd ans\">19</span></span></span> children</div><div class=\"answer\" hidden=\"\">Answer: 19</div></section>",
+"card": "<h4>Teaching point</h4><p>In all means every row. 1 circle is 1 child.</p><h4>How to do it</h4><ol><li>Count each row: Apple 4, Banana 7, Dates 2, Pear 6.</li><li>Add: 4 + 7 = 11. 11 + 2 = 13.</li><li>13 + 6 = 19. Write 19.</li></ol><h4>ELL access</h4><p>Students say: “I count *every row*. | There are [19] children / *in all*.”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><h5>Concrete (hands-on)</h5><ol><li>Put 1 cube on each circle.</li><li>Put all the cubes in one line. Count them: 19.</li></ol><h5>Visual</h5><ol><li>Write the number at the end of each row.</li><li>Add the 4 numbers.</li></ol><h5>Teacher words</h5><p>“Each circle is one child. We want all the children, so we add all 4 rows.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;pictogram&quot;, &quot;cats&quot;: [&quot;Apple&quot;, &quot;Banana&quot;, &quot;Dates&quot;, &quot;Pear&quot;], &quot;vals&quot;: [4, 7, 2, 6], &quot;key&quot;: 1}, {&quot;k&quot;: &quot;barchart&quot;, &quot;cats&quot;: [&quot;Apple&quot;, &quot;Banana&quot;, &quot;Dates&quot;, &quot;Pear&quot;], &quot;vals&quot;: [4, 7, 2, 6], &quot;step&quot;: 1}, {&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;partwhole&quot;, &quot;whole&quot;: &quot;?&quot;, &quot;parts&quot;: [4, 7, 2, 6], &quot;answer&quot;: 19}]\"></div>",
+"l": "g2-interpret-pictograms",
+"q": "youdo-0",
+"write": {
+"answer": "4 + 7 + 2 + 6 = 19.",
+"goal": "We find how many children in all.",
+"say": [
+"Count each row: Apple 4, Banana 7, Dates 2, Pear 6.",
+"Add: 4 + 7 = 11. 11 + 2 = 13.",
+"13 + 6 = 19. Write 19."
+],
+"steps": [
+"Count each row: Apple 4, Banana 7, Dates 2, Pear 6.",
+"Add: 4 + 7 = 11. 11 + 2 = 13.",
+"13 + 6 = 19. Write 19."
+],
+"why": "There are 19 circles, and 1 circle is 1 child."
+}
+},
+"34cf9aee5393": {
+"ask": "<section data-sec=\"You Do\"><div class=\"bar\"><span>You Do</span><small>Add within 20: pick a fast way</small></div><b class=\"badge pb\">1</b><div class=\"prompt\">8 + 4: make 10 first.</div><div class=\"pvis\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 484 76\" width=\"484\" height=\"76\"><rect x=\"59\" y=\"4\" width=\"34\" height=\"34\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.2\"/><circle cx=\"76.0\" cy=\"21.0\" r=\"12.9\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.8\"/><rect x=\"93\" y=\"4\" width=\"34\" height=\"34\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.2\"/><circle cx=\"110.0\" cy=\"21.0\" r=\"12.9\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.8\"/><rect x=\"127\" y=\"4\" width=\"34\" height=\"34\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.2\"/><circle cx=\"144.0\" cy=\"21.0\" r=\"12.9\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.8\"/><rect x=\"161\" y=\"4\" width=\"34\" height=\"34\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.2\"/><circle cx=\"178.0\" cy=\"21.0\" r=\"12.9\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.8\"/><rect x=\"195\" y=\"4\" width=\"34\" height=\"34\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.2\"/><circle cx=\"212.0\" cy=\"21.0\" r=\"12.9\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.8\"/><rect x=\"59\" y=\"38\" width=\"34\" height=\"34\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.2\"/><circle cx=\"76.0\" cy=\"55.0\" r=\"12.9\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.8\"/><rect x=\"93\" y=\"38\" width=\"34\" height=\"34\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.2\"/><circle cx=\"110.0\" cy=\"55.0\" r=\"12.9\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.8\"/><rect x=\"127\" y=\"38\" width=\"34\" height=\"34\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.2\"/><circle cx=\"144.0\" cy=\"55.0\" r=\"12.9\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.8\"/><rect x=\"161\" y=\"38\" width=\"34\" height=\"34\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.2\"/><rect x=\"195\" y=\"38\" width=\"34\" height=\"34\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.2\"/><rect x=\"255\" y=\"4\" width=\"34\" height=\"34\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.2\"/><circle cx=\"272.0\" cy=\"21.0\" r=\"12.9\" fill=\"#f2c300\" stroke=\"#222\" stroke-width=\"1.8\"/><rect x=\"289\" y=\"4\" width=\"34\" height=\"34\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.2\"/><circle cx=\"306.0\" cy=\"21.0\" r=\"12.9\" fill=\"#f2c300\" stroke=\"#222\" stroke-width=\"1.8\"/><rect x=\"323\" y=\"4\" width=\"34\" height=\"34\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.2\"/><circle cx=\"340.0\" cy=\"21.0\" r=\"12.9\" fill=\"#f2c300\" stroke=\"#222\" stroke-width=\"1.8\"/><rect x=\"357\" y=\"4\" width=\"34\" height=\"34\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.2\"/><circle cx=\"374.0\" cy=\"21.0\" r=\"12.9\" fill=\"#f2c300\" stroke=\"#222\" stroke-width=\"1.8\"/><rect x=\"391\" y=\"4\" width=\"34\" height=\"34\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.2\"/><rect x=\"255\" y=\"38\" width=\"34\" height=\"34\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.2\"/><rect x=\"289\" y=\"38\" width=\"34\" height=\"34\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.2\"/><rect x=\"323\" y=\"38\" width=\"34\" height=\"34\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.2\"/><rect x=\"357\" y=\"38\" width=\"34\" height=\"34\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.2\"/><rect x=\"391\" y=\"38\" width=\"34\" height=\"34\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.2\"/></svg></div><div class=\"frame\">8 + 2 + <span class=\"jbox\" data-an=\"2\"><span class=\"jd\"><span class=\"kd ans\">2</span></span></span> = <span class=\"jbox\" data-an=\"12\"><span class=\"jd\"><span class=\"kd ans\">1</span></span><span class=\"jd\"><span class=\"kd ans\">2</span></span></span></div><div class=\"answer\" hidden=\"\">Answer: 8 + 2 + 2 = 12</div></section>",
+"card": "<h4>Introduce</h4><p>In this problem we add 8 and 4.</p><h4>Teaching point</h4><p>8 is close to 10. 8 needs 2 to make 10. 4 is 2 and 2. 10 and 2 is 12.</p><h4>How to do it</h4><ol><li>8 needs 2 to make 10.</li><li>Break 4 into 2 and 2.</li><li>8 + 2 = 10.</li><li>10 + 2 = 12.</li></ol><h4>Teacher words</h4><p>“What does 8 need to make 10?”</p><h4>ELL access</h4><p>Students say: “8 needs 2 / to *make 10*. / 4 is 2 and 2. | 8 + 2 = 10. / 10 + 2 = [12].”</p><h4>Tier 2-3 access</h4><p>Give the split: 4 is 2 and 2 is written. Student does 8 + 2, then 10 + 2.</p><h4>Watch for</h4><p>Writing 14 (adds all of 4 to 10). Response: “2 are used. How many are left?”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><h5>Concrete (hands-on)</h5><ol><li>Put 8 red counters on a ten frame and 4 yellow on the next.</li><li>Move 2 yellow to fill the first frame.</li><li>Read it: 10 and 2 is 12.</li></ol><h5>Visual</h5><ol><li>Draw a number line. Jump 2 from 8 to 10.</li><li>Jump 2 more to 12.</li></ol><h5>Teacher words</h5><p>“8 and 2 make 10. 10 and 2 is 12.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;tenframe&quot;, &quot;count&quot;: 8, &quot;frames&quot;: 2, &quot;count2&quot;: 4}, {&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 0, &quot;to&quot;: 20, &quot;jumps&quot;: [[8, 10, &quot;+2&quot;], [10, 12, &quot;+2&quot;]]}, {&quot;k&quot;: &quot;partwhole&quot;, &quot;whole&quot;: 4, &quot;parts&quot;: [2, 2]}]\"></div>",
+"l": "g2-add-within-20-pick-a-fast-way",
+"q": "exit-0",
+"write": {
+"goal": "We find: 8 + 4 = ?",
+"answer": "8 + 4 = 12.",
+"steps": [
+"8 is close to 10. 8 needs 2 more.",
+"4 is 2 and 2. 8 + 2 = 10.",
+"10 and 2 more.",
+"So 8 + 4 = 12."
+],
+"why": "We only moved counters, so the total is the same. 10 and 2 is easy to see.",
+"say": [
+"8 and 2 make 10.",
+"4 is 2 and 2.",
+"10 and 2 is 12."
+],
+"pic": {
+"first": true,
+"make": [
+[
+"Put 8 red counters on a ten frame. Put 4 yellow counters on the next frame.",
+{
+"k": "gk",
+"p": [
+[
+"row",
+[
+"tf",
+8,
+0,
+{
+"c2": "y"
+}
+],
+[
+"tf",
+0,
+4,
+{
+"c2": "y"
+}
+],
+{
+"gap": 50
+}
+]
+]
+}
+],
+[
+"Fill the first frame. How many yellow counters do you move?",
+{
+"k": "gk",
+"p": [
+[
+"row",
+[
+"tf",
+8,
+0,
+{
+"c2": "y"
+}
+],
+[
+"tf",
+0,
+4,
+{
+"c2": "y"
+}
+],
+{
+"gap": 50
+}
+]
+]
+}
+],
+[
+"Now the first frame is full. 10 and how many more?",
+{
+"k": "gk",
+"p": [
+[
+"row",
+[
+"tf",
+8,
+2,
+{
+"c2": "y"
+}
+],
+[
+"tf",
+0,
+2,
+{
+"c2": "y"
+}
+],
+{
+"gap": 50
+}
+]
+]
+}
+]
+],
+"see": [
+[
+"Look at 8. How many more to make 10?",
+{
+"k": "gk",
+"p": [
+[
+"row",
+[
+"tf",
+8,
+0,
+{
+"c2": "y"
+}
+],
+[
+"tf",
+0,
+4,
+{
+"c2": "y"
+}
+],
+{
+"gap": 50
+}
+]
+]
+}
+],
+[
+"Break 4 into 2 and the rest.",
+[
+{
+"k": "gk",
+"p": [
+[
+"row",
+[
+"tf",
+8,
+2,
+{
+"c2": "y"
+}
+],
+[
+"tf",
+0,
+2,
+{
+"c2": "y"
+}
+],
+{
+"gap": 50
+}
+]
+]
+},
+{
+"k": "gk",
+"p": [
+[
+"pw",
+"4",
+[
+"2",
+"?"
+]
+]
+]
+}
+]
+],
+[
+"Jump to 10. Then jump 2 more. Where do we stop?",
+{
+"k": "line",
+"lo": 7,
+"hi": 13,
+"step": 1,
+"lab": 1,
+"jumps": [
+[
+8,
+10,
+"+2"
+],
+[
+10,
+12,
+"+2"
+]
+],
+"ring": [
+8
+],
+"ask": [
+12
+]
+}
+]
+]
+},
+"keep": [
+0,
+1,
+2,
+[
+{
+"k": "gk",
+"p": [
+[
+"row",
+[
+"tf",
+8,
+2,
+{
+"c2": "y"
+}
+],
+[
+"tf",
+0,
+2,
+{
+"c2": "y"
+}
+],
+{
+"gap": 50
+}
+]
+]
+},
+{
+"k": "eq",
+"rows": [
+"10 + 2 = 12"
+]
+}
+]
+]
+}
+},
+"436e3df8d13e": {
+"ask": "<section data-sec=\"You Do\"><div class=\"bar\"><span>You Do</span><small>Subtract within 20: think of the add fact</small></div><b class=\"badge pb\">1</b><div class=\"prompt\">Think of the add fact. Then subtract.</div><div class=\"pvis\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 548 96\" width=\"548\" height=\"96\"><rect x=\"4.0\" y=\"4\" width=\"540.0\" height=\"44\" fill=\"#fff1c9\" stroke=\"#222\" stroke-width=\"2.4\"/><text x=\"274.0\" y=\"34.6\" font-family=\"Andika, sans-serif\" font-size=\"24\" fill=\"#222\" text-anchor=\"middle\">14</text><rect x=\"4.0\" y=\"48\" width=\"192.9\" height=\"44\" fill=\"#dcebfa\" stroke=\"#222\" stroke-width=\"2.4\"/><text x=\"100.4\" y=\"78.6\" font-family=\"Andika, sans-serif\" font-size=\"24\" fill=\"#222\" text-anchor=\"middle\">5</text><rect x=\"196.9\" y=\"48\" width=\"347.1\" height=\"44\" fill=\"#e3f3dc\" stroke=\"#222\" stroke-width=\"2.4\"/><text x=\"370.4\" y=\"78.6\" font-family=\"Andika, sans-serif\" font-size=\"24\" font-weight=\"700\" fill=\"#d12f2f\" text-anchor=\"middle\">?</text></svg>, so 5 + <span class=\"jbox\" data-an=\"9\"><span class=\"jd\"><span class=\"kd ans\">9</span></span></span> = 14, so 14 − 5 = <span class=\"jbox\" data-an=\"9\"><span class=\"jd\"><span class=\"kd ans\">9</span></span></span></div><div class=\"answer\" hidden=\"\">Answer: 5 + 9 = 14 · 14 − 5 = 9</div></section>",
+"card": "<h4>Introduce</h4><p>In this problem we subtract 5 from 14.</p><h4>Teaching point</h4><p>14 is the whole and 5 is one part. 5 and 9 make 14, so 14 − 5 = 9.</p><h4>How to do it</h4><ol><li>Think: 5 and what make 14?</li><li>5 + 9 = 14.</li><li>So 14 − 5 = 9.</li></ol><h4>Teacher words</h4><p>“5 and what make 14?”</p><h4>ELL access</h4><p>Students say: “The *add fact* helps. / 5 and what make 14? | 5 + [9] = 14. / So 14 − 5 = [9].”</p><h4>Tier 2-3 access</h4><p>Smaller: 6 − 3 first: 3 and what make 6? Then 14 − 5.</p><h4>Watch for</h4><p>Writing 19 (adds). Response: “14 is the whole. The answer is a part.”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><h5>Concrete (hands-on)</h5><ol><li>Make a tower of 14 cubes: 5 red and the rest yellow.</li><li>Say it: 5 and 9 make 14.</li><li>Take off the 5 red cubes: 9 are left.</li></ol><h5>Visual</h5><ol><li>Draw the bar: 14 on top, 5 and ? below.</li><li>Jump from 5 to 14: 9.</li></ol><h5>Teacher words</h5><p>“5 and 9 make 14, so 14 − 5 = 9.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;partwhole&quot;, &quot;whole&quot;: 14, &quot;parts&quot;: [5, &quot;?&quot;]}, {&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 0, &quot;to&quot;: 20, &quot;marks&quot;: [5, 14], &quot;jumps&quot;: [[5, 14, &quot;+9&quot;]]}, {&quot;k&quot;: &quot;partwhole&quot;, &quot;whole&quot;: 14, &quot;parts&quot;: [5, &quot;?&quot;]}]\"></div>",
+"l": "g2-subtract-within-20-think-of-the-add-fact",
+"q": "exit-0",
+"write": {
+"goal": "We find: 14 − 5 = ?",
+"steps": [
+"The whole is 14. One part is 5.",
+"Think of the add fact: 5 + ? = 14.",
+"5 and what make 14? Count on if you need to.",
+"So 5 + 9 = 14 and 14 − 5 = 9."
+],
+"why": "Adding and subtracting use the same whole and the same parts.",
+"say": [
+"5 and 9 make 14.",
+"So 14 − 5 = 9."
+],
+"answer": "5 + 9 = 14, so 14 − 5 = 9.",
+"pic": {
+"first": true,
+"make": [
+[
+"Put out 14 counters. This is the whole.",
+{
+"k": "gk",
+"p": [
+[
+"cu",
+[
+[
+14,
+"b"
+]
+],
+{
+"lab": "14"
+}
+]
+]
+}
+],
+[
+"Take away 5. Move them to one side.",
+{
+"k": "gk",
+"p": [
+[
+"row",
+[
+"cu",
+[
+[
+5,
+"b"
+]
+],
+{
+"lab": "5"
+}
+],
+[
+"cu",
+[
+[
+9,
+"y"
+]
+],
+{
+"lab": "?"
+}
+],
+{
+"gap": 50
+}
+]
+]
+}
+],
+[
+"5 and what make 14? Count the other part.",
+{
+"k": "gk",
+"p": [
+[
+"row",
+[
+"cu",
+[
+[
+5,
+"b"
+]
+],
+{
+"lab": "5"
+}
+],
+[
+"cu",
+[
+[
+9,
+"y"
+]
+],
+{
+"lab": "?"
+}
+],
+{
+"gap": 50
+}
+]
+]
+}
+]
+],
+"see": [
+[
+"Look at the bar. 14 is the whole. 5 is one part.",
+{
+"k": "bar",
+"rows": [
+{
+"parts": [
+[
+5,
+"5",
+"b"
+],
+[
+9,
+"?",
+"y"
+]
+],
+"top": "14"
+}
+]
+}
+],
+[
+"Think of the add fact. 5 + ? = 14",
+[
+{
+"k": "bar",
+"rows": [
+{
+"parts": [
+[
+5,
+"5",
+"b"
+],
+[
+9,
+"?",
+"y"
+]
+],
+"top": "14"
+}
+]
+},
+{
+"k": "eq",
+"rows": [
+"5 + ? = 14"
+]
+}
+]
+],
+[
+"Start at 5. Jump to 14. How many jumps?",
+{
+"k": "line",
+"lo": 4,
+"hi": 15,
+"step": 1,
+"lab": 1,
+"jumps": [
+[
+5,
+6,
+""
+],
+[
+6,
+7,
+""
+],
+[
+7,
+8,
+""
+],
+[
+8,
+9,
+""
+],
+[
+9,
+10,
+""
+],
+[
+10,
+11,
+""
+],
+[
+11,
+12,
+""
+],
+[
+12,
+13,
+""
+],
+[
+13,
+14,
+""
+]
+],
+"ring": [
+5,
+14
+]
+}
+]
+]
+},
+"keep": [
+0,
+1,
+2,
+[
+{
+"k": "bar",
+"rows": [
+{
+"parts": [
+[
+5,
+"5",
+"b"
+],
+[
+9,
+"9",
+"y"
+]
+],
+"top": "14"
+}
+]
+},
+{
+"k": "eq",
+"rows": [
+"5 + 9 = 14",
+"14 − 5 = 9"
+]
+}
+]
+]
+}
+},
+"67697d3b56b9": {
+"l": "g2-measure-in-metres-and-centimetres",
+"q": "exit-1"
 }
 }

@@ -57,6 +57,7 @@
   ]
  },
  "wedo-1": {
+  "asks": {"n": 3, "1": "How many dirhams make 1 riyal?"},
   "goal": "We find: the money in riyals and dirhams.",
   "steps": [
    "Count the coins: 50, 100, 150, 175. That is 175 dirhams.",

@@ -15,6 +15,7 @@
   "answer": "1 fourth of 20 is 5."
  },
  "warm-1": {
+  "asks": {"n": 3, "1": "How many hundredths is 37 out of 100?"},
   "goal": "We find: 37 out of 100 as a percent.",
   "steps": [
    "Percent means out of 100.",
@@ -29,6 +30,7 @@
   "answer": "37 out of 100 = 37%."
  },
  "pre-0": {
+  "asks": {"n": 4, "2": "What is 20 and 1 more?"},
   "goal": "We find: the shaded hundredths.",
   "steps": [
    "Each small square is 1 hundredth.",
@@ -61,6 +63,7 @@
   "answer": "3 tenths = 30 hundredths."
  },
  "pre-2": {
+  "asks": {"n": 3, "1": "How many small squares are there in all?"},
   "goal": "We find: 56 shaded squares as a percent.",
   "steps": [
    "Percent means out of 100.",
@@ -124,6 +127,7 @@
   "answer": "3/10 = 30/100 = 30%."
  },
  "wedo-0": {
+  "asks": {"n": 4, "2": "How many hundredths is 41⁄100?"},
   "goal": "We find: 41% as a fraction, then compare 41% and 41/100.",
   "steps": [
    "Percent means out of 100.",
@@ -232,6 +236,7 @@
   "answer": "24% = 24/100."
  },
  "youdo-3": {
+  "asks": {"n": 4, "1": "Which is less: 25% or 50⁄100?"},
   "goal": "We find: <, > or = for each pair.",
   "steps": [
    "Change both to hundredths. 50% = 50/100. 50 > 5.",
@@ -262,6 +267,7 @@
   "fill": [">", "<", "="]
  },
  "youdo-6": {
+  "asks": {"n": 4, "1": "How many tenths are 80 hundredths?"},
   "goal": "We find: an answer that works.",
   "steps": [
    "80% is 80 out of 100.",
@@ -361,6 +367,7 @@
   "answer": "c) 25% is equal to 1 fourth."
  },
  "youdo-5": {
+  "asks": {"n": 4, "2": "Is 5⁄10 the same as 50 hundredths?"},
   "goal": "We decide: which fractions are equal to 50%?",
   "steps": [
    "50% is half: 50 hundredths.",

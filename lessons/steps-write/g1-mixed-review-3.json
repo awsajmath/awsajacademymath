@@ -1,5 +1,6 @@
 {
  "wedo-0": {
+  "asks": {"n": 3, "0": "Which has more tens?"},
   "goal": "We find: the sign.",
   "steps": [
    "Both numbers have 5 tens.",
@@ -257,6 +258,7 @@
   ]
  },
  "youdo-1": {
+  "asks": {"n": 3, "1": "Which has more tens?"},
   "goal": "We find: the sign.",
   "steps": [
    "29 has 2 tens. 41 has 4 tens.",
@@ -354,6 +356,7 @@
   ]
  },
  "youdo-3": {
+  "asks": {"n": 3, "0": "Which number is the whole?"},
   "goal": "We find: the missing numbers.",
   "steps": [
    "14 is the whole. 5 and 9 are the parts.",

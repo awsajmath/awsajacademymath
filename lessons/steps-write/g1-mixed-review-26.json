@@ -1,5 +1,6 @@
 {
  "wedo-0": {
+  "asks": {"n": 3, "0": "How big is each jump?"},
   "goal": "We find: the number at the arrow.",
   "steps": [
    "The line starts at 0 and ends at 100. Each jump is 10.",
@@ -200,6 +201,7 @@
   ]
  },
  "wedo-2": {
+  "asks": {"n": 3, "1": "Are the parts the same size?"},
   "goal": "We find: the shape with equal parts.",
   "steps": [
    "Look at the parts of each shape.",
@@ -267,6 +269,7 @@
   ]
  },
  "wedo-3": {
+  "asks": {"n": 3, "0": "Which blocks do we count?"},
   "goal": "We find: how many children like tennis.",
   "steps": [
    "Find the word tennis.",
@@ -650,6 +653,7 @@
   ]
  },
  "youdo-3": {
+  "asks": {"n": 3, "0": "Are the parts the same size?"},
   "goal": "We find: how many equal parts there are.",
   "steps": [
    "Look: all the parts are the same size.",

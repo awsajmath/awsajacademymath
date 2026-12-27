@@ -1,5 +1,6 @@
 {
  "warm-2": {
+  "asks": {"n": 3, "1": "How many dirhams do the coins make?"},
   "goal": "We find: the total of QR 5, QR 1, 50 dh and 10 dh.",
   "steps": [
    "Count on the notes: QR 5, QR 6.",
@@ -84,6 +85,7 @@
   "answer": "35 × 10 = 350."
  },
  "wedo-3": {
+  "asks": {"n": 5, "2": "What do 4 tens become when they move 1 place?"},
   "goal": "We find: 45 × 10.",
   "steps": [
    "Write 45 in a place value chart: 4 tens and 5 ones.",
@@ -152,6 +154,7 @@
   "answer": "31 × 10 = 310."
  },
  "ido-2": {
+  "asks": {"n": 4, "1": "4 × 3 = 12. So what is 4 tens × 3?"},
   "goal": "We find: 40 × 3, using 4 × 3 = 12.",
   "steps": [
    "40 is 4 tens.",
@@ -169,6 +172,7 @@
   "note": "The fact 40 × 3 is only in the picture; the key and guide give 4 tens × 3 = 12 tens."
  },
  "wedo-2": {
+  "asks": {"n": 4, "2": "What number is 42 tens?"},
   "goal": "We find: 70 × 6, using 7 × 6 = 42.",
   "steps": [
    "70 is 7 tens.",
@@ -323,6 +327,7 @@
   "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["?? × 10 = ?"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["?? × 10 = ?"]}], [{"k": "own"}, {"k": "eq", "rows": ["47 × 10 = ?"]}], {"k": "own"}, [{"k": "own"}, {"k": "eq", "rows": ["47 × 10 = 470", "42 × 10 = 420", "72 × 10 = 720"]}]]}
  },
  "pre-0": {
+  "asks": {"n": 6, "4": "We are at 40. What is one more ten?"},
   "goal": "We find: 5 tens = ?",
   "steps": [
    "Each ten is 10.",
@@ -338,6 +343,7 @@
   "answer": "5 tens is 50."
  },
  "pre-2": {
+  "asks": {"n": 3, "2": "The 4 is in the tens column. What is it worth?"},
   "goal": "We find: the value of the 4 in 142.",
   "steps": [
    "Find the 4 in 142.",
@@ -368,6 +374,7 @@
   "answer": "6 × 8 = 48."
  },
  "warm-3": {
+  "asks": {"n": 4, "1": "Which hour has the short hand gone past?"},
   "goal": "We find: what time the clock shows.",
   "steps": [
    "Count in 5s from 12 to the long hand: 5, 10, 15, 20, 25, 30, 35.",

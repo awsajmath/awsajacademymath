@@ -295,6 +295,7 @@
   "fill": ["÷ 5"]
  },
  "warm-3": {
+  "asks": {"n": 6, "2": "Look at 7. Is it 4 or less, or 5 or more?"},
   "goal": "We find: 3.47 rounded to the nearest tenth.",
   "steps": [
    "Circle the tenths digit: 4.",

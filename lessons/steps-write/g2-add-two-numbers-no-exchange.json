@@ -15,6 +15,7 @@
   "answer": "6 + 3 = 9."
  },
  "warm-1": {
+  "asks": {"n": 3, "1": "Start at 10. What do we say as we add each coin?"},
   "goal": "We find: the total of 10 dh, 10 dh, 5 dh and 1 dh.",
   "steps": [
    "Start with the biggest coin: 10 dh.",
@@ -45,6 +46,7 @@
   "answer": "4 + 5 = 9."
  },
  "warm-2": {
+  "asks": {"n": 10, "6": "We have 240. What do we say when we add a one?"},
   "goal": "We find: the number for 2 hundreds, 4 tens, 3 ones.",
   "steps": [
    "Hundreds: 2. Tens: 4. Ones: 3.",
@@ -161,6 +163,7 @@
   "answer": "34 + 53 = 87 and 711 + 140 = 851."
  },
  "youdo-3": {
+  "asks": {"n": 4, "1": "624 + 53: how many ones, tens and hundreds?"},
   "goal": "We find: 624 + 53 and 405 + 361.",
   "steps": [
    "Write each pair in columns, ones under ones.",
@@ -212,6 +215,7 @@
   "answer": "340 + 20 = 360."
  },
  "pre-0": {
+  "asks": {"n": 3, "1": "What does each digit in 345 stand for?"},
   "goal": "We find: the tens in 345.",
   "steps": [
    "Write 345 in a place value chart.",

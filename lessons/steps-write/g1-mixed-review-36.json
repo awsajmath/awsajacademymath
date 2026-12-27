@@ -1,5 +1,6 @@
 {
  "wedo-0": {
+  "asks": {"n": 3, "0": "How many are in 1 group?"},
   "goal": "We find: how many counters there are.",
   "steps": [
    "Each group has 3 counters.",
@@ -370,6 +371,7 @@
   ]
  },
  "youdo-1": {
+  "asks": {"n": 3, "1": "What is a vertex?"},
   "goal": "We find: the shape with no vertices.",
   "steps": [
    "Look at each shape.",

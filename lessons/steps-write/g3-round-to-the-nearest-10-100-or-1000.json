@@ -16,6 +16,7 @@
   "answer": "There are 13 sides in all."
  },
  "pre-1": {
+  "asks": {"n": 6, "2": "Look at 8. Is it 4 or less, or 5 or more?"},
   "goal": "We find: 628 rounded to the nearest 10.",
   "steps": [
    "Circle the tens digit: 2.",
@@ -34,6 +35,7 @@
   "answer": "628 rounds to 630."
  },
  "ido-0": {
+  "asks": {"n": 6, "2": "Look at 8. Is it 4 or less, or 5 or more?"},
   "goal": "We find: 2,478 rounded to the nearest 10.",
   "steps": [
    "Circle the tens digit: 7.",
@@ -52,6 +54,7 @@
   "answer": "2,478 rounds to 2,480."
  },
  "ido-1": {
+  "asks": {"n": 6, "2": "Look at 7. Is it 4 or less, or 5 or more?"},
   "goal": "We find: 2,478 rounded to the nearest 100.",
   "steps": [
    "Circle the hundreds digit: 4.",
@@ -70,6 +73,7 @@
   "answer": "2,478 rounds to 2,500."
  },
  "ido-2": {
+  "asks": {"n": 6, "2": "Look at 4. Is it 4 or less, or 5 or more?"},
   "goal": "We find: 2,478 rounded to the nearest 1,000.",
   "steps": [
    "Circle the thousands digit: 2.",
@@ -88,6 +92,7 @@
   "answer": "2,478 rounds to 2,000."
  },
  "wedo-0": {
+  "asks": {"n": 6, "2": "Look at 6. Is it 4 or less, or 5 or more?"},
   "goal": "We find: 5,836 rounded to the nearest 10.",
   "steps": [
    "Circle the tens digit: 3.",
@@ -106,6 +111,7 @@
   "answer": "5,836 rounds to 5,840."
  },
  "wedo-1": {
+  "asks": {"n": 6, "2": "Look at 1. Is it 4 or less, or 5 or more?"},
   "goal": "We find: 9,515 rounded to the nearest 100.",
   "steps": [
    "Circle the hundreds digit: 5.",
@@ -124,6 +130,7 @@
   "answer": "9,515 is between 9,500 and 9,600. It rounds to 9,500."
  },
  "wedo-2": {
+  "asks": {"n": 6, "2": "Look at 5. Is it 4 or less, or 5 or more?"},
   "goal": "We find: 9,515 rounded to the nearest 10.",
   "steps": [
    "Circle the tens digit: 1.",
@@ -142,6 +149,7 @@
   "answer": "9,515 rounds to 9,520."
  },
  "wedo-3": {
+  "asks": {"n": 6, "2": "Look at 5. Is it 4 or less, or 5 or more?"},
   "goal": "We find: 9,515 rounded to the nearest 1,000.",
   "steps": [
    "Circle the thousands digit: 9.",
@@ -160,6 +168,7 @@
   "answer": "9,515 rounds to 10,000."
  },
  "wedo-4": {
+  "asks": {"n": 8, "3": "The neighbor is 5. What does 3,851 round to now?"},
   "goal": "We find: 3,851 rounded to the nearest 10, 100 and 1,000.",
   "steps": [
    "Nearest 10: circle the tens digit, 5. Its neighbor is 1.",
@@ -179,6 +188,7 @@
   "answer": "3,851 rounds to 3,850 (nearest 10), 3,900 (nearest 100) and 4,000 (nearest 1,000)."
  },
  "youdo-0": {
+  "asks": {"n": 6, "2": "Look at 2. Is it 4 or less, or 5 or more?"},
   "goal": "We find: 3,452 rounded to the nearest 10.",
   "steps": [
    "Circle the tens digit: 5.",
@@ -197,6 +207,7 @@
   "answer": "3,452 rounds to 3,450."
  },
  "youdo-1": {
+  "asks": {"n": 6, "2": "Look at 2. Is it 4 or less, or 5 or more?"},
   "goal": "We find: 7,329 rounded to the nearest 100.",
   "steps": [
    "Circle the hundreds digit: 3.",
@@ -215,6 +226,7 @@
   "answer": "7,329 rounds to 7,300."
  },
  "youdo-2": {
+  "asks": {"n": 6, "2": "Look at 7. Is it 4 or less, or 5 or more?"},
   "goal": "We find: 6,700 rounded to the nearest 1,000.",
   "steps": [
    "Circle the thousands digit: 6.",
@@ -233,6 +245,7 @@
   "answer": "6,700 rounds to 7,000."
  },
  "exit-0": {
+  "asks": {"n": 5, "2": "Is 7,126 before or after halfway?"},
   "goal": "We find: 7,126 rounded to the nearest 10.",
   "steps": [
    "7,126 is between 7,120 and 7,130.",
@@ -251,6 +264,7 @@
   "note": "The Exit key is empty in the lesson data; the answer is worked out and agrees with the guide."
  },
  "exit-1": {
+  "asks": {"n": 3, "1": "Is 2,006 before or after halfway?"},
   "goal": "We find: 4,996 to the nearest 100, 2,006 to the nearest 1,000.",
   "steps": [
    "4,996 is between 4,900 and 5,000, after 4,950. It is nearer 5,000.",
@@ -268,6 +282,7 @@
   "keep": [[{"k": "line", "lo": 4900, "hi": 5000, "step": 10.0, "lab": [4900, 5000], "half": 4950.0, "pts": [[4996, "4,996", "r"]], "jumps": [[4996, 5000, ""]], "ring": [5000]}, {"k": "gk", "p": [["eq", "halfway: 4,950", 28]]}], [{"k": "line", "lo": 2000, "hi": 3000, "step": 100.0, "lab": [2000, 3000], "half": 2500.0, "pts": [[2006, "2,006", "r"]], "jumps": [[2006, 2000, ""]], "ring": [2000]}, {"k": "gk", "p": [["eq", "halfway: 2,500", 28]]}], [{"k": "tab", "head": ["Number", "Between", "Rounds to"], "rows": [["4,996", "4,900 and 5,000", "5,000"], ["2,006", "2,000 and 3,000", "2,000"]], "hc": [2]}, {"k": "gk", "p": [["eq", "4,996 → {b:5,000}", 34], ["eq", "2,006 → {b:2,000}", 34]]}]]
  },
  "youdo-3": {
+  "asks": {"n": 8, "4": "Nearest 1,000: which digit do we circle? What is its neighbor?"},
   "goal": "We find: 2,004 rounded to the nearest 10, 100 and 1,000.",
   "steps": [
    "Nearest 10: circle the tens digit, 0. Its neighbor is 4.",
@@ -287,6 +302,7 @@
   "answer": "2,004 rounds to 2,000 (nearest 10), 2,000 (nearest 100) and 2,000 (nearest 1,000)."
  },
  "youdo-4": {
+  "asks": {"n": 8, "1": "The neighbor is 6. What does 8,962 round to?"},
   "goal": "We find: 8,962 to the nearest 100, 1,705 to the nearest 1,000, 7,511 to the nearest 1,000.",
   "steps": [
    "8,962: circle the hundreds digit, 9. Its neighbor is 6.",
@@ -307,6 +323,7 @@
   "answer": "8,962 rounds to 9,000, 1,705 rounds to 2,000, 7,511 rounds to 8,000."
  },
  "youdo-5": {
+  "asks": {"n": 9, "1": "4,499: look at the digit next to the thousands. Up the score, or let it rest?"},
   "goal": "We find: the numbers that round to 5,000.",
   "steps": [
    "Round each number to the nearest 1,000.",
@@ -329,6 +346,7 @@
   "keep": [{"k": "rnd", "rd": {"kind": "list", "it": [["4,499", 3], ["4,500", 3], ["4,950", 3], ["5,050", 3], ["5,499", 3], ["5,500", 3]], "target": "5,000"}, "at": "start"}, {"k": "rnd", "rd": {"kind": "list", "it": [["4,499", 3], ["4,500", 3], ["4,950", 3], ["5,050", 3], ["5,499", 3], ["5,500", 3]], "target": "5,000"}, "at": 0}, {"k": "rnd", "rd": {"kind": "list", "it": [["4,499", 3], ["4,500", 3], ["4,950", 3], ["5,050", 3], ["5,499", 3], ["5,500", 3]], "target": "5,000"}, "at": 1}, {"k": "rnd", "rd": {"kind": "list", "it": [["4,499", 3], ["4,500", 3], ["4,950", 3], ["5,050", 3], ["5,499", 3], ["5,500", 3]], "target": "5,000"}, "at": 2}, {"k": "rnd", "rd": {"kind": "list", "it": [["4,499", 3], ["4,500", 3], ["4,950", 3], ["5,050", 3], ["5,499", 3], ["5,500", 3]], "target": "5,000"}, "at": 3}, {"k": "rnd", "rd": {"kind": "list", "it": [["4,499", 3], ["4,500", 3], ["4,950", 3], ["5,050", 3], ["5,499", 3], ["5,500", 3]], "target": "5,000"}, "at": 4}, {"k": "rnd", "rd": {"kind": "list", "it": [["4,499", 3], ["4,500", 3], ["4,950", 3], ["5,050", 3], ["5,499", 3], ["5,500", 3]], "target": "5,000"}, "at": 5}, {"k": "rnd", "rd": {"kind": "list", "it": [["4,499", 3], ["4,500", 3], ["4,950", 3], ["5,050", 3], ["5,499", 3], ["5,500", 3]], "target": "5,000"}, "at": 6}, {"k": "rnd", "rd": {"kind": "list", "it": [["4,499", 3], ["4,500", 3], ["4,950", 3], ["5,050", 3], ["5,499", 3], ["5,500", 3]], "target": "5,000"}, "at": "end"}]
  },
  "youdo-6": {
+  "asks": {"n": 7, "3": "Look at 4. Is it 4 or less, or 5 or more?"},
   "goal": "We decide: does 4,549 round to 4,600 to the nearest 100?",
   "steps": [
    "Start from 4,549, not from 4,550.",
@@ -349,6 +367,7 @@
   "keep": [{"k": "rnd", "rd": {"kind": "one", "it": [["4,549", 2]]}, "at": "start"}, {"k": "rnd", "rd": {"kind": "one", "it": [["4,549", 2]]}, "at": 0}, {"k": "rnd", "rd": {"kind": "one", "it": [["4,549", 2]]}, "at": 1}, {"k": "rnd", "rd": {"kind": "one", "it": [["4,549", 2]]}, "at": 2}, {"k": "rnd", "rd": {"kind": "one", "it": [["4,549", 2]]}, "at": 3}, {"k": "rnd", "rd": {"kind": "one", "it": [["4,549", 2]]}, "at": 4}, {"k": "rnd", "rd": {"kind": "one", "it": [["4,549", 2]]}, "at": "end"}]
  },
  "youdo-7": {
+  "asks": {"n": 4, "2": "Which numbers work for both clues?"},
   "goal": "We find: a number that rounds to 2,600 and to 3,000.",
   "steps": [
    "To the nearest 100, 2,550 up to 2,649 round to 2,600.",
@@ -366,6 +385,7 @@
   "keep": [{"k": "line", "lo": 2500, "hi": 2700, "step": 10, "lab": [2500, 2550, 2600, 2650, 2700], "shade": [[2550, 2649, "g"]], "pts": [[2550, "2,550", "o"], [2649, "2,649", "o"]]}, {"k": "line", "lo": 2000, "hi": 4000, "step": 100, "lab": 500, "shade": [[2500, 3499, "b"]]}, [{"k": "line", "lo": 2500, "hi": 2700, "step": 10, "lab": [2500, 2550, 2600, 2650, 2700], "shade": [[2550, 2649, "g"]], "pts": [[2550, "2,550", "o"], [2649, "2,649", "o"]]}, {"k": "line", "lo": 2000, "hi": 4000, "step": 100, "lab": 500, "shade": [[2500, 3499, "b"]]}], [{"k": "line", "lo": 2500, "hi": 2700, "step": 10, "lab": [2500, 2550, 2600, 2650, 2700], "shade": [[2550, 2649, "g"]], "pts": [[2600, "2,600", "b"]]}, {"k": "gk", "p": [["eq", "nearest 100: 2,600     nearest 1,000: 3,000", 26], ["eq", "It could be {b:2,600}.", 34]]}]]
  },
  "warm-3": {
+  "asks": {"n": 3, "1": "How many dirhams do the coins make?"},
   "goal": "We find: the total of QR 1, 50 dh, 25 dh and 5 dh.",
   "steps": [
    "Start with the note: QR 1.",
@@ -399,6 +419,7 @@
   "answer": "72 − 48 = 24."
  },
  "warm-1": {
+  "asks": {"n": 4, "1": "Which hour has the short hand gone past?"},
   "goal": "We find: what time the clock shows.",
   "steps": [
    "Count in 5s from 12 to the long hand: 5, 10, 15.",
@@ -415,6 +436,7 @@
   "answer": "The time is 7:15 (quarter past 7)."
  },
  "pre-2": {
+  "asks": {"n": 3, "1": "Which digit goes in each column?"},
   "goal": "We find: the hundreds in 3,851.",
   "steps": [
    "Write 3,851 in a place value chart.",
@@ -430,6 +452,7 @@
   "keep": [0, {"k": "gk", "p": [["tbl", [["Thousands", "Hundreds", "Tens", "Ones"], ["3", "8", "5", "1"], ["3 thousands", "8 hundreds", "5 tens", "1 one"]], {}]]}, {"k": "gk", "p": [["pv", ["Thousands", "Hundreds", "Tens", "Ones"], [["3", "8", "5", "1"]], {"hl": 1}], ["eq", "hundreds digit: {b:8}", 36]]}]
  },
  "pre-0": {
+  "asks": {"n": 3, "1": "How many thousands does the next thousand have?"},
   "goal": "We find: 2,478 is between 2,000 and which thousand?",
   "steps": [
    "2,478 has 2 thousands. The thousand before is 2,000.",
@@ -445,6 +468,7 @@
   "keep": [0, 1, {"k": "gk", "p": [["nl", 2000, 3000, 100, {"l": [], "m": {"2000": "b", "2478": "r", "3000": "b"}}]]}]
  },
  "youdo-8": {
+  "asks": {"n": 5, "2": "Is 4,735 before or after halfway?"},
   "goal": "We find: 4,735 rounded to the nearest 100.",
   "steps": [
    "4,735 is between 4,700 and 4,800.",
@@ -463,6 +487,7 @@
   "ask": "Round 4,735 to the nearest 100. // 4,735 is between [4,700] and [4,800]. 4,735 rounds to [4,700]."
  },
  "youdo-9": {
+  "asks": {"n": 4, "1": "Is 6,573 nearer to 6,500 or to 6,600?"},
   "goal": "We find: 6,573 rounded to the nearest 10, 100 and 1,000.",
   "steps": [
    "Nearest 10: 6,573 is between 6,570 and 6,580, before 6,575. It is nearer 6,570.",
@@ -481,6 +506,7 @@
   "ask": "Round 6,573 to the nearest 10, 100 and 1,000. // nearest 10: [6,570] , nearest 100: [6,600] , nearest 1,000: [7,000]"
  },
  "youdo-10": {
+  "asks": {"n": 5, "3": "Is 9,540 nearer to 9,000 or to 10,000?"},
   "goal": "We find: 9,540 rounded to the nearest 1,000.",
   "steps": [
    "9,540 is between 9,000 and 10,000.",
@@ -498,6 +524,7 @@
   "answer": "9,540 rounds to 10,000."
  },
  "youdo-11": {
+  "asks": {"n": 5, "3": "6,285 is exactly halfway. Which ten does it round to?"},
   "goal": "We find: 6,285 rounded to the nearest 10.",
   "steps": [
    "6,285 is between 6,280 and 6,290.",
@@ -516,6 +543,7 @@
   "answer": "6,285 rounds to 6,290."
  },
  "youdo-12": {
+  "asks": {"n": 4, "1": "What does 3,997 round to, to the nearest 100?"},
   "goal": "We find: an answer that works.",
   "steps": [
    "Try 3,997. To the nearest 10, it rounds to 4,000.",

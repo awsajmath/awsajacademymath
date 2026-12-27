@@ -1,5 +1,6 @@
 {
  "wedo-0": {
+  "asks": {"n": 3, "0": "How many fingers are on 1 hand?"},
   "goal": "We find: how many fingers.",
   "steps": [
    "Each hand is 5. Count in 5s.",
@@ -121,6 +122,7 @@
   ]
  },
  "wedo-2": {
+  "asks": {"n": 3, "1": "Are all the parts the same size?"},
   "goal": "We find: the shape with equal parts.",
   "steps": [
    "Equal parts are all the same size.",
@@ -157,6 +159,7 @@
   ]
  },
  "wedo-3": {
+  "asks": {"n": 3, "0": "Where do we start to count?"},
   "goal": "We find: how long the ribbon is.",
   "steps": [
    "The cubes start and stop with the ribbon.",
@@ -269,6 +272,7 @@
   ]
  },
  "youdo-1": {
+  "asks": {"n": 3, "0": "Do the clips have gaps?"},
   "goal": "We find: how long the brush is.",
   "steps": [
    "The clips start and stop with the brush.",
@@ -372,6 +376,7 @@
   ]
  },
  "youdo-3": {
+  "asks": {"n": 3, "0": "Are the parts the same size?"},
   "goal": "We find: how many equal parts there are.",
   "steps": [
    "All the parts are the same size.",

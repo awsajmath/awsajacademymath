@@ -34,7 +34,8 @@ def flat(t):
 
 
 def slides(slug):
-    t = flat(open(f'{LES}/{slug}/index.html', encoding='utf-8').read())
+    t = open(f'{LES}/{slug}/index.html', encoding='utf-8').read()
+    if slug.startswith('k-'): t = flat(t)               # Kindergarten draws pictures inside pictures
     out = []
     for m in re.finditer(r'<section[^>]*data-sec="(?:We Do|You Do)".*?</section>', t, re.S):
         s = m.group(0)

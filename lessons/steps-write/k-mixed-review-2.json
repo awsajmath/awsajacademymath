@@ -81,6 +81,7 @@
   ]
  },
  "wedo-1": {
+  "asks": {"n": 2, "0": "Do the numbers get greater?"},
   "goal": "We find: the missing numbers.",
   "steps": [
    "Start at 5. Count on.",
@@ -139,6 +140,7 @@
   ]
  },
  "wedo-2": {
+  "asks": {"n": 2, "0": "How many frames are full?"},
   "goal": "We find: how many ones 13 has.",
   "steps": [
    "The first frame is full. That is 1 ten.",
@@ -206,6 +208,7 @@
   ]
  },
  "wedo-3": {
+  "asks": {"n": 2, "0": "Do they start at the same line?"},
   "goal": "We find: which train is longer.",
   "steps": [
    "The 2 trains start at the same line.",
@@ -238,6 +241,7 @@
   ]
  },
  "youdo-0": {
+  "asks": {"n": 2, "0": "Do they start at the same line?"},
   "goal": "We find: which tower is taller.",
   "steps": [
    "The 2 towers start at the same line.",
@@ -301,6 +305,7 @@
   ]
  },
  "youdo-2": {
+  "asks": {"n": 2, "0": "Do the numbers get greater?"},
   "goal": "We find: the missing numbers.",
   "steps": [
    "Start at 2. Count on.",

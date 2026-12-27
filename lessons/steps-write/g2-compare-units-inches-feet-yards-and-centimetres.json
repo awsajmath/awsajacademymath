@@ -1,5 +1,6 @@
 {
  "warm-0": {
+  "asks": {"n": 8, "7": "We counted each side once. How many sides are there?"},
   "goal": "We find: how many sides the hexagon has.",
   "steps": [
    "Put a dot on one side. It is the start.",
@@ -139,6 +140,7 @@
   "keep": [{"k": "gk", "p": [["tf", 6, 7], ["eq", "6 + 7 = 13", 38]]}, {"k": "gk", "p": [["pv", ["Tens", "Ones"], [["1", ""], ["4", "6"], ["2", "7"], ["", "3"]], {"names": ["new ten", "46", "+ 27", "="], "hl": 1}]]}, {"k": "gk", "p": [["pv", ["Tens", "Ones"], [["1", ""], ["4", "6"], ["2", "7"], ["?", "3"]], {"names": ["new ten", "46", "+ 27", "="], "hl": 0}]]}, {"k": "gk", "p": [["pv", ["Tens", "Ones"], [["1", ""], ["4", "6"], ["2", "7"], ["7", "3"]], {"names": ["new ten", "46", "+ 27", "="]}], ["eq", "46 + 27 = {b:73}", 38]]}]
  },
  "pre-2": {
+  "asks": {"n": 3, "1": "How many rulers long is 1 yard?"},
   "goal": "We decide: is 12 inches 1 foot or 1 yard?",
   "steps": [
    "1 foot is 1 ruler long. Count the inches on it.",
@@ -154,6 +156,7 @@
   "keep": [{"k": "gk", "p": [["ruler", 12, {"u": "in", "o": [0, 12, "1 foot"]}]]}, 1, {"k": "gk", "p": [["ruler", 12, {"u": "in", "o": [0, 12, "1 foot"]}], ["eq", "12 inches = {b:1 foot}", 32], ["opt", ["1 foot", "1 yard"], {}]]}]
  },
  "exit-1": {
+  "asks": {"n": 5, "2": "Which is shorter: 1 centimeter or 1 inch?"},
   "goal": "We find: the unit that gives the bigger number.",
   "steps": [
    "It is the same pencil, measured 2 times.",
@@ -172,6 +175,7 @@
   "seePics": [-1, -1, -1, {"k": "gk", "p": [["bar", [["pencil", [[15, "", "y"]]], ["6 inches", [[2.5, "1", "r"], [2.5, "2", "r"], [2.5, "3", "r"], [2.5, "4", "r"], [2.5, "5", "r"], [2.5, "6", "r"]]], ["15 cm", [[1, "1", "b"], [1, "2", "b"], [1, "3", "b"], [1, "4", "b"], [1, "5", "b"], [1, "6", "b"], [1, "7", "b"], [1, "8", "b"], [1, "9", "b"], [1, "10", "b"], [1, "11", "b"], [1, "12", "b"], [1, "13", "b"], [1, "14", "b"], [1, "15", "b"]]]]]]}, -1]
  },
  "ido-2": {
+  "asks": {"n": 5, "2": "How many inches are in 1 foot?"},
   "goal": "We find: the units in order, shortest first.",
   "steps": [
    "A centimeter is about as wide as a finger. It is the shortest.",
@@ -190,6 +194,7 @@
   "keep": [{"k": "gk", "p": [["bar", [["centimeter", [[1, "1 cm", "b"]]], ["inch", [[2.5, "1 inch", "r"]]]], {}], ["t", "shown bigger here", "k", 24]]}, {"k": "gk", "p": [["bar", [["centimeter", [[1, "1 cm", "b"]]], ["inch", [[1, "1 cm", "r"], [1, "1 cm", "r"], [0.5, "half", "r"]]]], {}], ["t", "shown bigger here", "k", 24]]}, {"k": "gk", "p": [["ruler", 12, {"u": "in", "o": [0, 12, "1 foot"]}]]}, {"k": "gk", "p": [["bar", [["foot", [[1, "1 foot", "g"]]], ["yard", [[1, "1 foot", "p"], [1, "1 foot", "p"], [1, "1 foot", "p"]]]], {}]]}, {"k": "gk", "p": [["trk", ["centimeter", "inch", "foot", "yard"], {"z": 22, "per": 4}], ["bar", [["centimeter", [[1, "", "b"]]], ["inch", [[2.5, "", "r"]]], ["foot", [[30, "", "g"]]], ["yard", [[90, "", "p"]]]], {}]]}]
  },
  "wedo-3": {
+  "asks": {"n": 5, "3": "Which fits more times: a smaller unit or a bigger unit?"},
   "goal": "We decide: is Sara's number bigger or smaller?",
   "steps": [
    "Ali and Sara measure the same book.",
@@ -223,6 +228,7 @@
   "keep": [0, {"k": "gk", "p": [["bar", [["1 yard", [[3, "1 yard", "r"]]], ["feet", [[1, "1 foot", "b"], [1, "1 foot", "b"], [1, "1 foot", "b"]]]]]]}, {"k": "gk", "p": [["bar", [["yards", [[3, "1 yard", "r"], [3, "1 yard", "r"]]], ["feet", [[1, "1", "b"], [1, "2", "b"], [1, "3", "b"], [1, "4", "b"], [1, "5", "b"], [1, "6", "b"]]]]], ["eq", "3 + 3 = 6", 34]]}, {"k": "gk", "p": [["bar", [["yards", [[3, "1 yard", "r"], [3, "1 yard", "r"]]], ["feet", [[1, "1", "b"], [1, "2", "b"], [1, "3", "b"], [1, "4", "b"], [1, "5", "b"], [1, "6", "b"]]]]], ["opt", [["bigger", "now"], "smaller"]]]}]
  },
  "youdo-7": {
+  "asks": {"n": 4, "3": "Which length is longer than 5 cm and shorter than 8 cm?"},
   "goal": "We find: one that works.",
   "steps": [
    "Find 2 inches on the ruler. It is about 5 cm.",
@@ -239,6 +245,7 @@
   "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["My line is ? cm long."]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["My line is ? cm long."]}], [{"k": "own"}, {"k": "eq", "rows": ["My line is ? cm long."]}], [{"k": "own"}, {"k": "eq", "rows": ["My line is ? cm long."]}], [{"k": "own", "marks": [["line", 134.0, 139.0, 506.0, 139.0, "r"], ["line", 134.0, 128.0, 134.0, 150.0, "r"], ["line", 506.0, 128.0, 506.0, 150.0, "r"], ["t", 320.0, 103.0, "6 cm", "k", 28]]}, {"k": "eq", "rows": ["My line is 6 cm long."]}]]}
  },
  "ido-0": {
+  "asks": {"n": 4, "1": "How many small cubes are as long as 1 big cube?"},
   "goal": "We find: the length of the ribbon in small cubes and in big cubes.",
   "steps": [
    "Count the small cubes.",
@@ -276,6 +283,7 @@
   }
  },
  "wedo-0": {
+  "asks": {"n": 4, "3": "How many of each cube did we count?"},
   "goal": "We find: the length of the straw in small cubes and in big cubes.",
   "steps": [
    "Count the small cubes.",
@@ -313,6 +321,7 @@
   }
  },
  "youdo-1": {
+  "asks": {"n": 4, "1": "1 big cube is as long as how many small cubes?"},
   "goal": "We find: the length of the crayon in small cubes and in big cubes.",
   "steps": [
    "Count the small cubes.",
@@ -350,6 +359,7 @@
   }
  },
  "ido-1": {
+  "asks": {"n": 4, "1": "Where does the pencil end on the inch ruler?"},
   "goal": "We find: the length of the pencil in inches and in cm.",
   "steps": [
    "Start at 0 on both rulers.",
@@ -381,6 +391,7 @@
   }
  },
  "wedo-1": {
+  "asks": {"n": 4, "3": "Which cm mark is closest to the end of the marker?"},
   "goal": "We find: the length of the marker in inches and in cm.",
   "steps": [
    "Start at 0 on both rulers.",
@@ -412,6 +423,7 @@
   }
  },
  "youdo-0": {
+  "asks": {"n": 4, "3": "Which cm mark is closest to the end of the eraser?"},
   "goal": "We find: the length of the eraser in inches and in cm.",
   "steps": [
    "Start at 0 on both rulers.",
@@ -443,6 +455,7 @@
   }
  },
  "youdo-3": {
+  "asks": {"n": 4, "1": "Where does the glue stick end on the inch ruler?"},
   "goal": "We find: the length of the glue stick in inches and in cm.",
   "steps": [
    "Start at 0 on both rulers.",
@@ -474,6 +487,7 @@
   }
  },
  "youdo-6": {
+  "asks": {"n": 4, "2": "Which is longer: a foot or an inch?"},
   "goal": "We find: 3 ways that work.",
   "steps": [
    "Put the units in order: centimeter, inch, foot, yard.",
@@ -491,6 +505,7 @@
   "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, [{"k": "own"}, {"k": "eq", "rows": ["1 foot > 1 inch", "1 yard > 1 foot", "1 inch > 1 centimeter"]}]]}
  },
  "exit-0": {
+  "asks": {"n": 4, "2": "Where does the brush end on the centimeter ruler?"},
   "goal": "We find: the length of the brush in inches and in centimeters.",
   "steps": [
    "Look at the start of the brush. It lines up with 0 on each ruler.",

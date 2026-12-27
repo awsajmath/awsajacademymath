@@ -1,10 +1,10 @@
 {
  "slug": "g1-recognise-a-third",
  "scripts": {
-  "cceb14110b": "9 needs 1 / to *make 10*. / 6 is 1 and 5. | 9 + 1 = 10. / 10 + 5 = [15].",
+  "cceb14110b": "9 needs 1 / to *make 10*. / 6 is 1 and 5. | 9 + 1 = 10. / 10 + 5 = [15]. / 9 + 6 = [15].",
   "631e0c805c": "4 tens is 40. / 7 *ones* more. | 4 tens and 7 ones / is [47].",
   "3babb1f914": "Counting in *10s* / adds 1 ten each time. | 20, 30, [40].",
-  "dba2d01e95": "Subtract *tens* like ones. / 7 − 3 = [4]. | 7 tens − 3 tens / = [4] tens / = [40].",
+  "dba2d01e95": "Subtract *tens* like ones. / 7 − 3 = [4]. | 7 tens − 3 tens / = [4] tens / = [40]. / 70 − 30 = [40].",
   "6399a62ca8": "*Equal parts* / are the same size. | The parts / are [not equal]. / I circle [no].",
   "ee9835db0e": "A *half* is 1 / of 2 equal parts. | 1 half [is] shaded. / I circle [yes].",
   "d20713f969": "*Equal parts* / are the same size. | There are [3] / equal parts.",
