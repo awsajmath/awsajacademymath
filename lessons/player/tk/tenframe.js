@@ -10,6 +10,7 @@
    frame, Frames − / +, Fill every frame, Empty every frame. Show steps: count in fives, then how many more make 10. */
 (function () {
   'use strict';
+  const CW = (ctx, w) => window.AwsajSlide && ctx.sl ? window.AwsajSlide.label(ctx, w) : w;      // a color word: the slide's color (tk/slidecolors.js)
   const TK = window.AwsajTK, W1 = window.AwsajW1; if (!TK || !W1) return;
   const { clamp, int, num, icon, NS, P2S, R2S, elC, ellipse, HELPBTN, pt, size } = TK.util;
   const B = 84, GX = 48, GY = 70, BW = 190;
@@ -248,6 +249,7 @@
       if (b > 10) return null;
       // a + ▢ = 5: a five frame (round 2, Fable spec 12 Dec: "how many more make 5")
       st.push({ say: `Put in ${SP('o', a)} counter${a === 1 ? '' : 's'}.`, run: S => { blank(S, S0, one ? (r <= 5 ? 5 : 10) : 20, r === 5); put(S, 0, a, 'o'); } });
+      if (!b) { st.push({ say: `That is all ${SP('y', r)}. No more to put in: ${SP('a', 0)}.<br>${so}`, run: () => {} }); return st; }      // "Count the green: ." had nothing to count
       st.push({ say: r === 10 || r === 5 ? `Fill the frame. That makes ${SP('y', r)}.` : `Put in more counters to make ${SP('y', r)}.`, run: S => { put(S, a, b, 'g', 2); } });
       st.push({ say: `Count the green: ${upto(1, b, true)}.<br>${so}`, run: S => { S.num = {}; for (let x = 0; x < b; x++) S.num[a + x] = x + 1; } });
       return st;
@@ -481,7 +483,7 @@
     read(ctx) {
       const s = ctx.s, n = N(s), to = s.five && s.nf === 1 ? 5 : Math.max(10, Math.ceil(n / 10) * 10 || 10), more = to - n;
       const out = [{ k: 'n', label: 'How many?', val: String(n), big: true }, { k: 'm', label: `More to make ${to}`, val: String(more) }];
-      if (s.two || NC(s, 2)) out.push({ k: 'r', label: 'Red', val: String(NC(s, 1)), small: true }, { k: 'y', label: 'Yellow', val: String(NC(s, 2)), small: true });
+      if (s.two || NC(s, 2)) out.push({ k: 'r', label: CW(ctx, 'Red'), val: String(NC(s, 1)), small: true }, { k: 'y', label: CW(ctx, 'Yellow'), val: String(NC(s, 2)), small: true });
       return out;
     },
     // what the model shows (tools_touch_test: Load puts every given number on the tool, the answer hidden)
@@ -567,7 +569,7 @@
       s.f.forEach((c, i) => {
         if (!c) return; const [bx, by] = G.box(i), cx = bx + B / 2, cy = by + B / 2, r = B * 0.39, cc = s.col[i];
         g += `<g class="tf-ctr${sel.has(i) ? ' sel' : ''}" data-ctr="${i}"><rect class="hit" x="${bx + 4}" y="${by + 4}" width="${B - 8}" height="${B - 8}" rx="12"/>` +
-          `<circle cx="${cx}" cy="${cy}" r="${r}" class="tf-c${c}"${cc ? ` style="fill:${cc}"` : ''}/><ellipse class="tf-shine"${s._sm ? ' style="display:none"' : ''} cx="${cx - r * 0.32}" cy="${cy - r * 0.38}" rx="${r * 0.34}" ry="${r * 0.2}" transform="rotate(-30 ${cx - r * 0.32} ${cy - r * 0.38})"/></g>`;
+          `<circle cx="${cx}" cy="${cy}" r="${r}" class="tf-c${c}"${cc ? ` style="fill:${cc};stroke:rgba(0,0,0,.35)"` : ''}/><ellipse class="tf-shine"${s._sm ? ' style="display:none"' : ''} cx="${cx - r * 0.32}" cy="${cy - r * 0.38}" rx="${r * 0.34}" ry="${r * 0.2}" transform="rotate(-30 ${cx - r * 0.32} ${cy - r * 0.38})"/></g>`;
       });
       // Show me: a blue ring round a counter just put in (1 more), and the number each counter gets as it is counted
       if (s.ring) Object.keys(s.ring).forEach(k => { const i = +k; if (!s.f[i]) return; const [bx, by] = G.box(i);
