@@ -50,6 +50,8 @@
     stick: ['#a9713d', c => `<path d="M8 74L88 22L92 30L12 84ZM50 48L46 26L54 24L60 42Z" fill="${c}" ${SW1}/>`] };
   const pic = (k, c, x, y, z) => { const P1 = window.AwsajP1, sa = window.AwsajSlide && window.AwsajSlide.art(k, c); if (sa) return `<svg x="${x}" y="${y}" width="${z}" height="${z}" viewBox="0 0 100 100" overflow="visible">${sa}</svg>`; if (OWN[k]) return `<svg x="${x}" y="${y}" width="${z}" height="${z}" viewBox="0 0 100 100" overflow="visible">${OWN[k][1](c || OWN[k][0])}</svg>`; return P1 && P1.hasKind(k) ? P1.pic(k, c || P1.kindCol(k), x, y, z) : PC.pic(PC.hasKind(k) ? k : 'counter', c || PC.kindCol(k), x, y, z); };
   const drawable = k => !!OWN[k] || !!(window.AwsajP1 && window.AwsajP1.hasKind(k)) || PC.hasKind(k);
+  // 5 yellow ducks and 2 blue ones: both rows are ducks, each in its color on the slide
+  const rowCol = (D, r, n) => { const S = window.AwsajSlide; if (!S || !D.k || D.k[0] !== D.k[1]) return undefined; const L = S.things().filter(q => q.k === D.k[r] && q.c), z = L.length === 2 && L[0].n !== L[1].n && L.find(q => q.n === n); return z ? z.c : undefined; };
   const picCol = k => (window.AwsajSlide && window.AwsajSlide.main(k)) || (OWN[k] ? OWN[k][0] : window.AwsajP1 && window.AwsajP1.hasKind(k) ? window.AwsajP1.kindCol(k) : PC.kindCol(k));
   window.AwsajMLPics = { has: k => !!OWN[k], pic, col: picCol };
   // the things the problem names, as the tool's kinds ("each child ... an apple" -> child, apple)
@@ -96,7 +98,7 @@
       D.n.forEach((n, r) => { const y = Y[r], hd = D.hide && D.hide[r];
         g.push(`<rect x="${lw - 8}" y="${y - z / 2 - 6}" width="${W - lw}" height="${z + 12}" rx="16" fill="${OG[r][0]}" fill-opacity=".45" stroke="${OG[r][1]}" stroke-width="4"/>`);
         g.push(lab(r, lw / 2 - 6, y - fz * .85) + (D.num && D.num[r] ? `<g data-num="${r}">${TX(lw / 2 - 6, nm[r] ? y + fz * .65 : y, String(n), fz * 1.9, OG[r][1])}</g>` : ''));
-        if (!hd) for (let i = 0; i < n; i++) { const out = D.left && i >= Math.min(a, b), k = D.k[r]; g.push(`<g data-it="${r}-${i}">${out ? `<circle data-left="1" cx="${X(i)}" cy="${y}" r="${z * .47}" fill="#dbe8fb" stroke="${BLUE}" stroke-width="6"/>` : ''}${k === 'cube' ? `<rect x="${X(i) - p * (out ? .29 : .42)}" y="${y - p * (out ? .29 : .42)}" width="${p * (out ? .58 : .84)}" height="${p * (out ? .58 : .84)}" rx="5" fill="${r ? '#5cc48a' : '#f5a04e'}" stroke="${INK}" stroke-width="4"/>` : pic(k, D.col && D.col[r], X(i) - (out ? p * .38 : p / 2), y - (out ? p * .38 : p / 2), out ? p * .76 : p)}</g>`); }
+        if (!hd) for (let i = 0; i < n; i++) { const out = D.left && i >= Math.min(a, b), k = D.k[r]; g.push(`<g data-it="${r}-${i}">${out ? `<circle data-left="1" cx="${X(i)}" cy="${y}" r="${z * .47}" fill="#dbe8fb" stroke="${BLUE}" stroke-width="6"/>` : ''}${k === 'cube' ? `<rect x="${X(i) - p * (out ? .29 : .42)}" y="${y - p * (out ? .29 : .42)}" width="${p * (out ? .58 : .84)}" height="${p * (out ? .58 : .84)}" rx="5" fill="${r ? '#5cc48a' : '#f5a04e'}" stroke="${INK}" stroke-width="4"/>` : pic(k, D.col && D.col[r] || rowCol(D, r, n), X(i) - (out ? p * .38 : p / 2), y - (out ? p * .38 : p / 2), out ? p * .76 : p)}</g>`); }
         if (D.slot && r === 1) for (let i = n; i < D.slot; i++) g.push(`<circle data-slot="1" cx="${X(i)}" cy="${y}" r="${z * .36}" fill="none" stroke="${BLUE}" stroke-width="4" stroke-dasharray="9 8"/>`); });
       for (let i = 0; i < (D.link || 0); i++) g.push(`<path data-link="${i}" d="M${X(i)} ${Y[0] + z / 2 + 10}V${Y[1] - z / 2 - 10}" stroke="${INK}" stroke-width="7" stroke-linecap="round" fill="none"/>`);
       if (D.loop) for (let i = 0; i < D.loop; i++) g.push(`<rect data-link="${i}" x="${X(i) - z * .46}" y="${Y[0] - z / 2 + 2}" width="${z * .92}" height="${Y[1] - Y[0] + z - 4}" rx="${z * .4}" fill="none" stroke="${INK}" stroke-width="6"/>`);
@@ -236,7 +238,7 @@
     return null;
 
     function lengths() {
-      const high = s.mode === 'towers' || /tall|height|tower|flower|tree|higher/.test(Q.replace(/lengths? and heights?/g, '')); let it = (Q.match(/ribbon|pencil|line\b|worm|rod\b|train|tower|flower|tree|crayon|pen\b/) || [])[0] || (high ? '' : 'ribbon');
+      const high = s.mode === 'towers' || /tall|height|tower|flower|tree|higher/.test(Q.replace(/lengths? and heights?/g, '')); let it = (Q.match(/ribbon|pencil|line\b|worm|rod\b|train|tower|flower|tree|crayon|pen\b/) || [])[0] || (high || window.AwsajSlide && window.AwsajSlide.longs(2).length === 2 && !/ribbon|strip/i.test(Q) ? '' : 'ribbon');
       const cw = (near.match(/\b(red|blue|green|yellow|orange|purple|pink)\b/g) || []), P2 = near.match(/(?:the )?([a-z]+(?: noor| tree| ribbon| pencil| worm| rod| tower)?) (?:is|was) (?:taller|longer|shorter) than (?:the )?([a-z]+(?: noor| tree| ribbon| pencil| worm| rod| tower)?)/), sho = /short/.test(Q.replace(/longer ?shorter|taller ?shorter/g, '').replace(/show the tall.*/, '')), wn = same ? -1 : sho ? lo : hi;
       // the winner's place on the slide ("the pink worm (top)"): the row that wins must be that one
       const pos = I.exact || /\((at the |on the )?(top|bottom|left|right)|on top|\bthe (top|bottom)/.test(Q) ? (Q + ' ' + near).match(/\bon top\b|\btop\b(?! line or)|\bbottom\b|\bon the (left|right)\b/) : null; let N = n.slice(); let V = high ? ['Left', 'Right'] : ['Top', 'Bottom'], L = nm || V;

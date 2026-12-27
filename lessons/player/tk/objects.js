@@ -194,7 +194,7 @@ const pips = i => i.E[0].t === 'rect' && i.E.length > 1 && i.E.slice(1).every(e 
         if (wt) S.push({ say: `Add: ${v.join(' + ')} = ${C.SP('a', tot)}.`, D: Object.assign({}, S[S.length - 1].D, { it }) });
         return C.fromScenes({ kind: 'each', v, r: tot, wt }, S); }
       if (gr.length === 2 && (C.jobs(P, { a: gr[0].n, b: gr[1].n })[0] || {}).kind === 'more') ctx._obg = gr.map(g => [g.k, g.c]);
-      const inG = C.jobs(P).find(J => J.kind === 'count' && J.n !== n), g1 = inG && gr.find(g => g.n === inG.n && new RegExp(g.k === 'ball' ? 'ball|circle' : g.k === 'cube' ? 'cube|square' : g.k, 'i').test(t));
+      const inG = C.jobs(P).find(J => J.kind === 'count' && J.n !== n), g1 = inG && gr.find(g => g.n === inG.n && new RegExp(/^(ball|counter)$/.test(g.k) ? 'ball|counter|circle' : g.k === 'cube' ? 'cube|square' : g.k, 'i').test(t));
       if (g1) { ctx._obk = [[g1.k, g1.c]]; return C.fromScenes(inG, C.scenes(inG, w)); }
       return C.things(ctx, P, w, J => /^(count|groups)$/.test(J.kind) ? n === J.n : J.kind === 'skip' ? !(n % J.d) && (!J.last || J.last === n) && (J.n = n) : J.kind === 'ord' || J.kind === 'more' || one || n === J.r || n === J.a || n === J.w, { set: gr.length === 2 ? { a: gr[0].n, b: gr[1].n } : { n } });
     },

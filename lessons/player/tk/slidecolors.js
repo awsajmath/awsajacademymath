@@ -349,7 +349,8 @@
     const ANS = '#1857b8', split = /\b(counters?|it) green\./.test(raw);
     const TC = new Set(), match = t => { if (!split) t = t.filter(g => g.c !== ANS); if (!t.length || t.length > 4) return; t.forEach(g => TC.add(g.c)); const n = t.reduce((a, g) => a + g.k, 0), own = split || t.some(g => said.has(g.n));
       P.forEach(s => { let r = pair(t, s, said); if (guess && r && r.left.length) r = null; take(r);      // (4 arrows and 5 + 4 counters: the arrows are not the counters)
-        if (!mine) { if (t.length === 2 && s.length === 1 && n === s[0].k) take({ P: t.map(g => [g, s[0]]), score: 4, left: [] }); return; }
+        if (!mine) { if (one && !own && t.length > 1 && ctx.def.key === 'equalgroups') { take({ P: t.map(g => [g, one]), score: 12, left: [], same: true }); return; }      // groups in turn orange and green: the slide's 3 hands have one color
+          if (t.length === 2 && s.length === 1 && n === s[0].k) take({ P: t.map(g => [g, s[0]]), score: 4, left: [] }); return; }
         // things of one color on the slide, in parts in the tool (6 and 4 of the 10 strawberries; 4 balls and 1 more): the parts have that color too
         if (one && t.length > 1 && !own && (r || s.some(q => (guess ? q.k === n || q.k === n * 2 : q.k >= n) || (rows && !guess && q.k > 1) || (pw && (q.k === n || t.some(g => g.k === q.k)))))) take({ P: t.map(g => [g, one]), score: 12, left: [], same: true, ring: rows ? [] : t.slice(1).map(g => g.c) });
         // one color on the slide has as many as the tool shows in all (3 rows of 5 beside 15 red and 15 blue)
@@ -363,6 +364,7 @@
     // bars of a sum are not the two pictures of its story: only a problem about long, tall ... or the same proportions
     const isCmp = ctx.def.key === 'cube' && /\b(long|short|tall|high|height|length|bigger|smaller)/i.test(S.el.textContent || '');
     each(() => {
+      if (ctx.def.key === 'cube' && ctx.s.work && ctx.s.work.do === 'stack') return;      // its pictures come in the slide's colors already
       if (ctx.def.key === 'matchline' && !(ctx.s.dm && ctx.s.dm.m)) return;      // cards: each picture has its own color already
       const v = picOf(ctx); if (!v || v.querySelector('.sl-cut')) return; const T = flat(v); if (!T) return;
       const d = sets(T, 'disc'), q = sets(T, 'cube'), b = bars(T);
