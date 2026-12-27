@@ -1,0 +1,391 @@
+{
+ "wedo-0": {
+  "goal": "We find: the number.",
+  "steps": [
+   "Look at the first word: seventy is 70.",
+   "Look at the last word: three is 3.",
+   "70 + 3 = 73. The number is 73."
+  ],
+  "why": "The first word is the tens. The last word is the ones.",
+  "say": [
+   "Seventy is 70.",
+   "Three is 3.",
+   "The number is 73."
+  ],
+  "answer": "The number is 73.",
+  "keep": [
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "seventy = 70"
+     ]
+    }
+   ],
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "three = 3"
+     ]
+    }
+   ],
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "70 + 3 = [73]"
+     ]
+    }
+   ]
+  ]
+ },
+ "wedo-1": {
+  "goal": "We find: the missing number.",
+  "steps": [
+   "16 is the whole. 7 is 1 part.",
+   "Count on from 7 to 10: 3. Then from 10 to 16: 6.",
+   "3 + 6 = 9. So 7 + 9 = 16."
+  ],
+  "why": "Count on from 7 to 16 to find the other part.",
+  "say": [
+   "Start at 7.",
+   "Count on to 16.",
+   "The missing number is 9."
+  ],
+  "answer": "The missing number is 9.",
+  "keep": [
+   [
+    {
+     "k": "own",
+     "h": 190
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "7 + ? = 16"
+     ]
+    }
+   ],
+   [
+    {
+     "k": "own",
+     "h": 190
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "3 + 6 = 9"
+     ]
+    }
+   ],
+   [
+    {
+     "k": "own",
+     "h": 190
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "7 + [9] = 16"
+     ]
+    }
+   ]
+  ]
+ },
+ "wedo-2": {
+  "goal": "We find: the shape that can roll.",
+  "steps": [
+   "Look for a curved side.",
+   "A and C have only flat faces. They do not roll.",
+   "B has a curved side. The answer is B."
+  ],
+  "why": "A shape with a curved side can roll.",
+  "say": [
+   "Flat faces do not roll.",
+   "Look for a curved side.",
+   "The answer is shape B."
+  ],
+  "answer": "The answer is shape B.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   {
+    "k": "own"
+   },
+   {
+    "k": "own",
+    "marks": [
+     [
+      "ring",
+      233.1,
+      159.3,
+      41.8,
+      45.2,
+      "r"
+     ]
+    ]
+   }
+  ]
+ },
+ "wedo-3": {
+  "goal": "We find: how many circles to draw.",
+  "steps": [
+   "The key says 1 circle is 1 child.",
+   "Find red. The number is 7.",
+   "Draw 7 circles for red."
+  ],
+  "why": "1 circle is 1 child, so 7 children are 7 circles.",
+  "say": [
+   "1 circle is 1 child.",
+   "The number for red is 7.",
+   "Draw 7 circles."
+  ],
+  "answer": "Draw 7 circles.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   [
+    {
+     "k": "own",
+     "h": 270
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "red: 7"
+     ]
+    }
+   ],
+   [
+    {
+     "k": "own",
+     "h": 270
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "[7] circles"
+     ]
+    }
+   ]
+  ]
+ },
+ "youdo-0": {
+  "goal": "We find: the missing number.",
+  "steps": [
+   "13 is the whole. 9 is 1 part.",
+   "Count back from 13 to 9: 12, 11, 10, 9. That is 4.",
+   "So 13 − 4 = 9."
+  ],
+  "why": "Whole take away 1 part leaves the other part.",
+  "say": [
+   "13 is the whole.",
+   "Count back to 9.",
+   "The missing number is 4."
+  ],
+  "answer": "The missing number is 4.",
+  "keep": [
+   [
+    {
+     "k": "own",
+     "h": 190
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "13 − ? = 9"
+     ]
+    }
+   ],
+   [
+    {
+     "k": "own",
+     "h": 190
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "12, 11, 10, 9"
+     ]
+    }
+   ],
+   [
+    {
+     "k": "own",
+     "h": 190
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "13 − [4] = 9"
+     ]
+    }
+   ]
+  ]
+ },
+ "youdo-1": {
+  "goal": "We find: the number.",
+  "steps": [
+   "Look at the first word: ninety is 90.",
+   "Look at the last word: five is 5.",
+   "90 + 5 = 95. The number is 95."
+  ],
+  "why": "The first word is the tens. The last word is the ones.",
+  "say": [
+   "Ninety is 90.",
+   "Five is 5.",
+   "The number is 95."
+  ],
+  "answer": "The number is 95.",
+  "keep": [
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "ninety = 90"
+     ]
+    }
+   ],
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "five = 5"
+     ]
+    }
+   ],
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "90 + 5 = [95]"
+     ]
+    }
+   ]
+  ]
+ },
+ "youdo-2": {
+  "goal": "We find: how many more circles to draw.",
+  "steps": [
+   "Juice is 9. There are only 5 circles.",
+   "Count on from 5 to 9: 6, 7, 8, 9.",
+   "That is 4 more circles."
+  ],
+  "why": "The circles must be the same as the number.",
+  "say": [
+   "We need 9 circles.",
+   "We have 5. Count on.",
+   "Draw 4 more circles."
+  ],
+  "answer": "Draw 4 more circles.",
+  "keep": [
+   [
+    {
+     "k": "own",
+     "h": 270
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "5 now"
+     ]
+    }
+   ],
+   [
+    {
+     "k": "own",
+     "h": 270
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "5 + ? = 9"
+     ]
+    }
+   ],
+   [
+    {
+     "k": "own",
+     "h": 270
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "5 + [4] = 9"
+     ]
+    }
+   ]
+  ]
+ },
+ "youdo-3": {
+  "goal": "We find: how many shapes have only flat faces.",
+  "steps": [
+   "Look for the curved shapes: the cone and the sphere.",
+   "The box, the pyramid and the prism are flat.",
+   "Count them: 1, 2, 3. 3 shapes have only flat faces."
+  ],
+  "why": "A shape with only flat faces does not roll.",
+  "say": [
+   "Find the curved shapes.",
+   "Count the other shapes.",
+   "There are 3 shapes."
+  ],
+  "answer": "There are 3 shapes.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "box, pyramid, prism"
+     ]
+    }
+   ],
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "[3] shapes"
+     ]
+    }
+   ]
+  ]
+ }
+}

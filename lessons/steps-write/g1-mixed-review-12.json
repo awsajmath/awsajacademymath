@@ -1,0 +1,418 @@
+{
+ "wedo-0": {
+  "goal": "We find: how many cubes there are.",
+  "steps": [
+   "Each full row is 10. There are 6 full rows.",
+   "Count in 10s: 6 tens are 60.",
+   "60 and 3 more make 63. There are 63 cubes."
+  ],
+  "why": "It is faster to count in 10s.",
+  "say": [
+   "Make groups of 10.",
+   "6 tens are 60. Add 3.",
+   "There are 63 cubes."
+  ],
+  "answer": "There are 63 cubes.",
+  "keep": [
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "1 group = 10"
+     ]
+    }
+   ],
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "6 tens = 60"
+     ]
+    }
+   ],
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "60 + 3 = [63]"
+     ]
+    }
+   ]
+  ]
+ },
+ "wedo-1": {
+  "goal": "We find: how many more make 50.",
+  "steps": [
+   "43 has 3 ones.",
+   "3 needs 7 more to make 10.",
+   "43 + 7 = 50. The missing number is 7."
+  ],
+  "why": "10 ones make the next ten.",
+  "say": [
+   "Look at the ones: 3.",
+   "3 and 7 make 10.",
+   "We need 7 more."
+  ],
+  "answer": "We need 7 more.",
+  "keep": [
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "3 ones"
+     ]
+    }
+   ],
+   {
+    "k": "gk",
+    "p": [
+     [
+      "tf",
+      3,
+      7,
+      {
+       "f": 1
+      }
+     ],
+     [
+      "eq",
+      "3 + 7 = 10"
+     ]
+    ]
+   },
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "43 + [7] = 50"
+     ]
+    }
+   ]
+  ]
+ },
+ "wedo-2": {
+  "goal": "We find: how many triangles make the hexagon.",
+  "steps": [
+   "Put a mark on 1 small shape.",
+   "Count each small shape: 1, 2, 3, 4, 5, 6.",
+   "6 triangles make the hexagon."
+  ],
+  "why": "Small shapes can make a big shape.",
+  "say": [
+   "Mark the first small shape.",
+   "Count each one 1 time.",
+   "There are 6 triangles."
+  ],
+  "answer": "There are 6 triangles.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "1, 2, 3, 4, 5, 6"
+     ]
+    }
+   ],
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "[6] triangles"
+     ]
+    }
+   ]
+  ]
+ },
+ "wedo-3": {
+  "goal": "We find: how many minutes the movie is.",
+  "steps": [
+   "1 hour is 60 minutes.",
+   "Add 5 more minutes: 60 + 5.",
+   "60 + 5 = 65. It is 65 minutes."
+  ],
+  "why": "1 hour is 60 minutes.",
+  "say": [
+   "1 hour is 60 minutes.",
+   "Add 5 more.",
+   "It is 65 minutes."
+  ],
+  "answer": "It is 65 minutes.",
+  "keep": [
+   [
+    {
+     "k": "own",
+     "h": 190
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "1 hour = 60 minutes"
+     ]
+    }
+   ],
+   [
+    {
+     "k": "own",
+     "h": 190
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "60 + 5 = ?"
+     ]
+    }
+   ],
+   [
+    {
+     "k": "own",
+     "h": 190
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "60 + 5 = [65]"
+     ]
+    }
+   ]
+  ]
+ },
+ "youdo-0": {
+  "goal": "We find: how many minutes are left.",
+  "steps": [
+   "1 hour is 60 minutes.",
+   "Count on from 55: 56, 57, 58, 59, 60.",
+   "55 + 5 = 60. 5 minutes are left."
+  ],
+  "why": "1 hour is 60 minutes.",
+  "say": [
+   "1 hour is 60 minutes.",
+   "Count on from 55 to 60.",
+   "5 minutes are left."
+  ],
+  "answer": "5 minutes are left.",
+  "keep": [
+   [
+    {
+     "k": "own",
+     "h": 190
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "1 hour = 60 minutes"
+     ]
+    }
+   ],
+   [
+    {
+     "k": "own",
+     "h": 190
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "55 + ? = 60"
+     ]
+    }
+   ],
+   [
+    {
+     "k": "own",
+     "h": 190
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "55 + [5] = 60"
+     ]
+    }
+   ]
+  ]
+ },
+ "youdo-1": {
+  "goal": "We find: how many squares make the shape.",
+  "steps": [
+   "Put a mark on 1 small shape.",
+   "Count each small shape: 1, 2, 3, 4, 5.",
+   "5 squares make the shape."
+  ],
+  "why": "Small shapes can make a big shape.",
+  "say": [
+   "Mark the first small shape.",
+   "Count each one 1 time.",
+   "There are 5 squares."
+  ],
+  "answer": "There are 5 squares.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "1, 2, 3, 4, 5"
+     ]
+    }
+   ],
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "[5] squares"
+     ]
+    }
+   ]
+  ]
+ },
+ "youdo-2": {
+  "goal": "We find: how many more make 70.",
+  "steps": [
+   "65 has 5 ones.",
+   "5 needs 5 more to make 10.",
+   "65 + 5 = 70. The missing number is 5."
+  ],
+  "why": "10 ones make the next ten.",
+  "say": [
+   "Look at the ones: 5.",
+   "5 and 5 make 10.",
+   "We need 5 more."
+  ],
+  "answer": "We need 5 more.",
+  "keep": [
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "5 ones"
+     ]
+    }
+   ],
+   {
+    "k": "gk",
+    "p": [
+     [
+      "tf",
+      5,
+      5,
+      {
+       "f": 1
+      }
+     ],
+     [
+      "eq",
+      "5 + 5 = 10"
+     ]
+    ]
+   },
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "65 + [5] = 70"
+     ]
+    }
+   ]
+  ]
+ },
+ "youdo-3": {
+  "goal": "We find: how many apples there are.",
+  "steps": [
+   "Each bag is 10. There are 9 bags.",
+   "Count in 10s: 9 tens are 90.",
+   "90 and 5 more make 95. There are 95 apples."
+  ],
+  "why": "It is faster to count in 10s.",
+  "say": [
+   "Make groups of 10.",
+   "9 tens are 90. Add 5.",
+   "There are 95 apples."
+  ],
+  "answer": "There are 95 apples.",
+  "keep": [
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "1 group = 10"
+     ]
+    }
+   ],
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "9 tens = 90"
+     ]
+    }
+   ],
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "90 + 5 = [95]"
+     ]
+    }
+   ]
+  ]
+ }
+}

@@ -1,0 +1,400 @@
+{
+ "wedo-0": {
+  "goal": "We find: the missing part.",
+  "steps": [
+   "67 is the whole.",
+   "67 has 6 tens and 7 ones: 60 and 7.",
+   "67 = 60 + 7. The missing part is 7."
+  ],
+  "why": "The tens and the ones make the whole.",
+  "say": [
+   "67 is 6 tens and 7 ones.",
+   "We have 60.",
+   "The missing part is 7."
+  ],
+  "answer": "The missing part is 7.",
+  "keep": [
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "67 is the whole"
+     ]
+    }
+   ],
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "67 = 60 + 7"
+     ]
+    }
+   ],
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "67 = 60 + [7]"
+     ]
+    }
+   ]
+  ]
+ },
+ "wedo-1": {
+  "goal": "We find: 9 + 4 + 1.",
+  "steps": [
+   "Look for 2 numbers that make 10: 9 and 1.",
+   "9 + 1 = 10.",
+   "10 + 4 = 14. So 9 + 4 + 1 = 14."
+  ],
+  "why": "We can add in any order. Make 10 first.",
+  "say": [
+   "9 and 1 make 10.",
+   "Then add 4.",
+   "The sum is 14."
+  ],
+  "answer": "The sum is 14.",
+  "keep": [
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "9 and 1"
+     ]
+    }
+   ],
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "9 + 1 = 10"
+     ]
+    }
+   ],
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "10 + 4 = [14]"
+     ]
+    }
+   ]
+  ]
+ },
+ "wedo-2": {
+  "goal": "We find: the cylinder.",
+  "steps": [
+   "A cylinder looks like a can.",
+   "It has 2 circle faces. It can roll.",
+   "B has 2 circle faces. The answer is B."
+  ],
+  "why": "A cylinder has 2 flat circles, on the top and on the bottom.",
+  "say": [
+   "It looks like a can.",
+   "It has 2 circle faces.",
+   "The answer is shape B."
+  ],
+  "answer": "The answer is shape B.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   {
+    "k": "own"
+   },
+   {
+    "k": "own",
+    "marks": [
+     [
+      "ring",
+      219.1,
+      159.3,
+      41.8,
+      45.2,
+      "r"
+     ]
+    ]
+   }
+  ]
+ },
+ "wedo-3": {
+  "goal": "We find: how many children like blue or green.",
+  "steps": [
+   "1 circle is 1 child. Blue has 3. Green has 5.",
+   "Put the 2 groups together: 3 + 5.",
+   "3 + 5 = 8. 8 children like blue or green."
+  ],
+  "why": "Each circle stands for 1 child.",
+  "say": [
+   "Blue is 3. Green is 5.",
+   "Add the 2 numbers.",
+   "The answer is 8 children."
+  ],
+  "answer": "The answer is 8 children.",
+  "keep": [
+   [
+    {
+     "k": "own",
+     "h": 270
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "3 and 5"
+     ]
+    }
+   ],
+   [
+    {
+     "k": "own",
+     "h": 270
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "3 + 5 = ?"
+     ]
+    }
+   ],
+   [
+    {
+     "k": "own",
+     "h": 270
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "3 + 5 = [8]"
+     ]
+    }
+   ]
+  ]
+ },
+ "youdo-0": {
+  "goal": "We find: how many more children like birds.",
+  "steps": [
+   "1 circle is 1 child. Bird has 9. Cat has 4.",
+   "How many more? Find 9 − 4.",
+   "9 − 4 = 5. 5 more children like birds."
+  ],
+  "why": "How many more means find the difference.",
+  "say": [
+   "Bird is 9. Cat is 4.",
+   "Find the difference.",
+   "5 more children like birds."
+  ],
+  "answer": "5 more children like birds.",
+  "keep": [
+   [
+    {
+     "k": "own",
+     "h": 270
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "9 and 4"
+     ]
+    }
+   ],
+   [
+    {
+     "k": "own",
+     "h": 270
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "9 − 4 = ?"
+     ]
+    }
+   ],
+   [
+    {
+     "k": "own",
+     "h": 270
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "9 − 4 = [5]"
+     ]
+    }
+   ]
+  ]
+ },
+ "youdo-1": {
+  "goal": "We find: how many shapes are 3D.",
+  "steps": [
+   "2D shapes are flat. 3D shapes are solid.",
+   "The cube, the cone and the sphere are 3D.",
+   "Count them: 1, 2, 3. 3 shapes are 3D."
+  ],
+  "why": "We can pick up a 3D shape and hold it.",
+  "say": [
+   "3D shapes are solid.",
+   "Count the solid shapes.",
+   "There are 3 shapes."
+  ],
+  "answer": "There are 3 shapes.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "cube, cone, sphere"
+     ]
+    }
+   ],
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "[3] shapes"
+     ]
+    }
+   ]
+  ]
+ },
+ "youdo-2": {
+  "goal": "We find: how many counters there are in all.",
+  "steps": [
+   "Look for 2 numbers that make 10: 5 and 5.",
+   "5 + 5 = 10.",
+   "10 + 7 = 17. There are 17 counters."
+  ],
+  "why": "We can add in any order. Make 10 first.",
+  "say": [
+   "5 and 5 make 10.",
+   "Then add 7.",
+   "There are 17 counters."
+  ],
+  "answer": "There are 17 counters.",
+  "keep": [
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "5 and 5"
+     ]
+    }
+   ],
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "5 + 5 = 10"
+     ]
+    }
+   ],
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "10 + 7 = [17]"
+     ]
+    }
+   ]
+  ]
+ },
+ "youdo-3": {
+  "goal": "We find: the missing part.",
+  "steps": [
+   "95 is the whole.",
+   "95 has 9 tens and 5 ones: 90 and 5.",
+   "95 = 90 + 5. The missing part is 90."
+  ],
+  "why": "The tens and the ones make the whole.",
+  "say": [
+   "95 is 9 tens and 5 ones.",
+   "9 tens are 90.",
+   "The missing part is 90."
+  ],
+  "answer": "The missing part is 90.",
+  "keep": [
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "95 is the whole"
+     ]
+    }
+   ],
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "95 = 90 + 5"
+     ]
+    }
+   ],
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "95 = [90] + 5"
+     ]
+    }
+   ]
+  ]
+ }
+}
