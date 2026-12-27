@@ -8,7 +8,7 @@ Tim's rule: a Best tool must open with the problem's own numbers and work throug
 - 1,770 more problems (b1 to b8.js), all lessons that are not in lists/lessons-left.txt: written and checked with check.js, being published from the project thread.
 Do not edit a1 to b8.js. Use new file names (c1.js, c2.js, ...).
 
-## Done on 27 Dec, second project (c1 to c50.js)
+## Done on 27 Dec, second project (c1 to c51.js)
 - **c1 to c29.js**: the 483 lessons of lists/lessons-left.txt. Counted in a real browser: 3,132 slide problems had a first-three tool with no steps, or a short row (968 of them Extra Practice). All written, read a second time, played. Live with PR 585.
 - **c31 to c40.js**: old steps that stopped before the whole answer (the list below, lists/tools-to-mend.csv where it still held, handoff/tool-check/LEFT_27DEC.md, and what the tool check found): about 700 tools on 446 problems. `swap(id, 'tool', 'tool', work)` (the same name twice) from c31.js on gives the data `first: 1`: gapsteps.js then asks these steps before the tool's own, and the button stays as it is.
 - **c42.js**: 30 rows that showed the same tool two times: the second one is another tool now.

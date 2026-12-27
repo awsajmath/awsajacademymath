@@ -1,0 +1,8 @@
+/* Mended endings, grade 4: first-three tools whose Show me ended on a bare fact, or on only some of the answer. */
+const P = (w, p, o) => ({ P: Object.assign({ w, p }, o) }), B = (...b) => ({ B: { b } }), bar = (l, s, v, ok) => ({ l, s, v, ok }), R = (...r) => ({ r }), G = (...g) => ({ G: g }), RW = (...L) => ({ rows: L });
+const rp = (c, n) => c.repeat(n), same = (id, k, w) => swap(id, k, k, w), hw = { rg: ['w'] }, lab = L => Object.fromEntries(L.map((t, i) => [i, t]));
+const rw = (d, c, o) => { const w = Math.max(1, Math.ceil(c.length / d)); return Object.assign({ d, W: w, c: c.padEnd(w * d, 'w') }, o); };
+const I = 'g4-recognise-equivalent-fractions|pre-2', EQ = '1/2 = 2/4: [Yes], the same size', L = (j, p) => ln(4, { 0: 0, 1: '1/4', 2: '1/2', 3: '3/4', 4: 1 }, j, p);
+same(I, 'numberline', lines(EQ, [['Find ~1/2~. Cut the line in 2 equal parts. Go _1 half_.', L([[0, 2, '1 half']], [[2, '', 'O']])], ['Now find ~2/4~. Cut the line in 4 equal parts. Go _2 fourths_.', L([[0, 1, '1/4'], [1, 2, '1/4']], [[2, '', 'O']])], ['Both stop at the same place: 1/2 = 2/4. *Yes*, the shaded parts are the same size.', L([], [[2, '1/2 = 2/4', 'a']])]], 'The same place on the line is the same amount.', '*1 half* is *2 fourths*. Yes!'));
+const a = rw(2, 'ow', { lab: '1/2' }), b = rw(4, 'ggww', { lab: '2/4' });
+['fractionstrips', 'fractionbar'].forEach(k => same(I, k, bars('bar', EQ, [['Shade 1 of 2 equal parts: ~1/2~.', RW(a)], ['Shade 2 of 4 equal parts: ~2/4~.', RW(a, b)], ['The shading ends at the same place: 1/2 = 2/4. *Yes*, the shaded parts are the same size.', RW(rw(2, 'bw', { lab: '1/2' }), rw(4, 'bbww', { lab: '2/4' }))]], 'The 2 strips are the same length.', '*1 half* is *2 fourths*. Yes!')));
