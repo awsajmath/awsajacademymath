@@ -526,7 +526,7 @@
    "7 and 3 make 10,",
    "and 4 and 6 make 10."
   ],
-  "answer": "7 and 3 make 10, and 4 and 6 make 10. 9 and 1 also make 10.",
+  "answer": "3 and 7, 4 and 6. Also 9 and 1.",
   "pic": {"first": true, "see": [], "write": [{"k": "own", "marks": [["paint", "M327 3h64v82h-64z", "r"], ["t", 359, 44, "7", "k", 36]]}, {"k": "own", "marks": [["paint", "M93 3h64v82h-64z", "r"], ["t", 125, 44, "3", "k", 36], ["paint", "M327 3h64v82h-64z", "r"], ["t", 359, 44, "7", "k", 36]]}, {"k": "own", "marks": [["paint", "M93 3h64v82h-64z", "r"], ["t", 125, 44, "3", "k", 36], ["paint", "M327 3h64v82h-64z", "r"], ["t", 359, 44, "7", "k", 36], ["paint", "M249 3h64v82h-64z", "b"], ["t", 281, 44, "4", "k", 36], ["paint", "M483 3h64v82h-64z", "b"], ["t", 515, 44, "6", "k", 36]]}, {"k": "own", "marks": [["paint", "M93 3h64v82h-64z", "r"], ["t", 125, 44, "3", "k", 36], ["paint", "M327 3h64v82h-64z", "r"], ["t", 359, 44, "7", "k", 36], ["paint", "M249 3h64v82h-64z", "b"], ["t", 281, 44, "4", "k", 36], ["paint", "M483 3h64v82h-64z", "b"], ["t", 515, 44, "6", "k", 36]]}]}
  }
 }

@@ -46,5 +46,189 @@
  "pk-recognise-and-name-3-d-shapes/sheet/youdo-6": {
   "a": "Ball: sphere. Can: cylinder. Box: rectangular prism. Dice: cube.",
   "p": "circleashapedrawathingwiththatshape"
+ },
+ "g1-describe-movement/extra/youdo-10": {
+  "a": "4 dots: 2 squares left, 2 right, 2 up, 2 down",
+  "p": "thecountermoves2squaresleftrightupordowndraweverystop"
+ },
+ "g1-shape-patterns-with-turns/sheet/exit-0": {
+  "a": "quarter; the round side is on the right",
+  "p": "drawthenextshapecompletethesentencetheshapemakesaturncounterclockwiseeachtime"
+ },
+ "g1-shape-patterns-with-turns/extra/youdo-4": {
+  "a": "left, then up",
+  "p": "drawthenext2shapes"
+ },
+ "g4-two-way-tables/sheet/wedo-1": {
+  "a": "a = 13; b = 28",
+  "p": "findaandba25−12b15+"
+ },
+ "g5-angles-in-a-triangle-missing-angles/sheet/exit-0": {
+  "a": "d = 62°; angles on a straight line add to 180°",
+  "p": "finddwritethereasondbecauseanglesonastraightaddto180"
+ },
+ "k-add-by-counting-on-within-20/extra/youdo-6": {
+  "a": "5 + 2 = 7, 5 + 3 = 8, 5 + 5 = 10. Also 6 or 9.",
+  "p": "starton5wherecouldyoulandfind3ways5+5+5+"
+ },
+ "k-add-equal-groups/extra/youdo-6": {
+  "a": "2 groups of 5 and 5 groups of 2. Also 10 groups of 1.",
+  "p": "draw10dotsinequalgroupsfind2waysgroupsofgroupsof"
+ },
+ "k-add-or-subtract-1-or-2/extra/youdo-6": {
+  "a": "3 and 5, 6 and 8. Ali always has 2 more.",
+  "p": "sarahasapplesalihas2morefind2wayssara·alisara·ali"
+ },
+ "k-add-and-subtract-within-5-written-vertically-column-form/sheet/youdo-8": {
+  "a": "2 + 3 and 4 + 1. Also 3 + 2, 1 + 4 or 5 + 0.",
+  "p": "make5find2ways"
+ },
+ "k-compare-mass/sheet/youdo-9": {
+  "a": "can 2, book 5. Also can 1, book 4.",
+  "p": "thebookis3cubesheavierthanthecandrawthecubes"
+ },
+ "pk-1-less/sheet/youdo-6": {
+  "a": "5 leaves 4. Also 2 leaves 1, 3 leaves 2, 4 leaves 3.",
+  "p": "draw234or5fishcrossout1"
+ },
+ "pk-1-less/extra/youdo-5": {
+  "a": "4 is 1 less than 5. Also 1 is 1 less than 2.",
+  "p": "circle2towersoneis1lessthantheother"
+ },
+ "pk-add-more/extra/youdo-3": {
+  "a": "2 more makes 8. Also 1 more makes 7, 3 more makes 9.",
+  "p": "draw12or3moreballscirclehowmanynow"
+ },
+ "pk-bonds-to-10-2-parts/sheet/youdo-6": {
+  "a": "3 and 7, 4 and 6. Also 9 and 1.",
+  "p": "color2cardsthatmake10find2pairs"
+ },
+ "pk-build-numbers-beyond-10-10-13/sheet/youdo-6": {
+  "a": "12 is 10 and 2. 13 is 10 and 3. Also 11 is 10 and 1.",
+  "p": "color2numbersthathave10andsomemore"
+ },
+ "pk-combine-shapes-with-4-sides/sheet/youdo-4": {
+  "a": "2 squares in a row, and 2 rows of 3. Also a big square.",
+  "p": "colorsmallsquaresmake2differentrectangles"
+ },
+ "pk-compare-amounts/extra/youdo-5": {
+  "a": "The plates of 2, 3 and 1 have fewer.",
+  "p": "coloralltheplateswithfewerdatesthanali"
+ },
+ "pk-compare-length/sheet/youdo-4": {
+  "a": "The 2nd, 4th and 6th ribbons are longer.",
+  "p": "coloralltheribbonslongerthantheredone"
+ },
+ "pk-compare-mass/sheet/youdo-6": {
+  "a": "A feather and a pencil. Also a leaf, a sock or a spoon.",
+  "p": "draw2differentthingsthatarelighterthanabrick"
+ },
+ "pk-compare-mass-spring/sheet/youdo-4": {
+  "a": "The brick is low. The leaf is high. Also a book and a key.",
+  "p": "onesideislowdraw1thingoneachside"
+ },
+ "pk-compare-numbers-to-10/sheet/youdo-6": {
+  "a": "5 and 3, 4 and 4. Both have 8. Also 6 and 1, 5 and 2.",
+  "p": "draw2differentdominoeswiththesamenumberofspots"
+ },
+ "pk-compare-size/extra/youdo-3": {
+  "a": "The 1st, 3rd and 6th stars are smaller.",
+  "p": "colorallthestarssmallerthantheredstar"
+ },
+ "pk-composition/sheet/exit-0": {
+  "a": "2 red and 3 yellow. 2 is a part and 3 is a part.",
+  "p": "show2partsof5colorsomeredcolortherestyellow"
+ },
+ "pk-composition-of-1-2-and-3/sheet/exit-0": {
+  "a": "2 dots and 1 dot. 3 is made up of 2 and 1.",
+  "p": "draw3dotsinthe2hoops"
+ },
+ "pk-composition-of-1-5/sheet/youdo-5": {
+  "a": "3 inside and 2 outside. Also 4 and 1, 2 and 3, 1 and 4.",
+  "p": "draw5beanbagsdrawsomeinsideandsomeoutside"
+ },
+ "pk-create-own-maps-from-familiar-places/sheet/youdo-4": {
+  "a": "Past the trees, or past the shop. Also past the park.",
+  "p": "draw2differentwaysfromthehousetotheschool"
+ },
+ "pk-double-to-8-make-a-double/sheet/exit-0": {
+  "a": "4 more. Double 4 is 8.",
+  "p": "makethedoublecountall"
+ },
+ "pk-doubles-to-10-find-a-double/sheet/youdo-6": {
+  "a": "4 and 4. Double 4 is 8. Also 1, 2, 3 or 5 on each hand.",
+  "p": "colorthesamenumberoffingersoneachhand"
+ },
+ "pk-doubles-to-10-make-a-double/sheet/youdo-6": {
+  "a": "Double 2 is 4. Double 5 is 10. Also double 1, 3 or 4.",
+  "p": "drawadoubleoneachladybugmakethemdifferent"
+ },
+ "pk-doubles-to-10-make-a-double/extra/youdo-5": {
+  "a": "4 and 4. Double 4 is 8. Also 5 and 5.",
+  "p": "drawequaldatesfornoorandhamadmakemorethan6"
+ },
+ "pk-even-and-odd-sharing/sheet/youdo-4": {
+  "a": "7 is odd. 3 and 3, and 1 left over.",
+  "p": "sharesomecounterson2platesevenorodd"
+ },
+ "pk-find-1-2-and-3/extra/youdo-5": {
+  "a": "2 balls and 3 apples. Also 2 ducks and 3 cars.",
+  "p": "circleagroupof2coloragroupof3"
+ },
+ "pk-find-2-d-shapes-within-3-d-shapes-summer/sheet/youdo-4": {
+  "a": "Triangle: pyramid. Square: cube. Circle: can or cone.",
+  "p": "drawafacecircleashapewiththatface"
+ },
+ "pk-find-6-7-and-8/sheet/youdo-7": {
+  "a": "7 is 5 and 2. Also 6 is 5 and 1, 8 is 5 and 3.",
+  "p": "circleanumberdrawthatmanycounters678"
+ },
+ "pk-give-instructions-to-build/sheet/youdo-4": {
+  "a": "The hen is on top of the hay. Also under the tree.",
+  "p": "drawaheninthefarmsaywhereitis"
+ },
+ "pk-represent-1-2-and-3/sheet/exit-0": {
+  "a": "3 counters. There are 3 in all.",
+  "p": "put3countersonthefiveframe"
+ },
+ "pk-represent-4-and-5/sheet/youdo-6": {
+  "a": "2 and 3. Also 4 and 1.",
+  "p": "draw5shellsin2groupssayyourgroups"
+ },
+ "pk-represent-6-7-and-8/sheet/youdo-6": {
+  "a": "5 and 2 is 7. Also 5 and 1 is 6, 5 and 3 is 8.",
+  "p": "draw5thendraw12or3morehowmany5andmoreinall"
+ },
+ "pk-sharing/sheet/youdo-4": {
+  "a": "3 teddies get 2 buttons each. Also 2 teddies get 3 each.",
+  "p": "share6buttonspick2or3teddiesteddiesbuttonseach"
+ },
+ "g5-multiply-fractions-by-fractions/sheet/youdo-3": {
+  "a": "2/6 = 1/3",
+  "p": "usethegridfindtheproduct"
+ },
+ "pk-create-own-maps-and-plans-from-story-situations/sheet/exit-0": {
+  "a": "The path goes to the park.",
+  "p": "findtheendofthemappath"
+ },
+ "g2-add-lengths/extra/youdo-7": {
+  "a": "30 mm + 5 cm = 8 cm · 50 mm + 3 cm = 8 cm · 10 mm + 7 cm = 8 cm. Also 20 and 6, 40 and 4, 60 and 2, 70 and 1.",
+  "p": "addmmandcmusewholenumbersmake8cmfind3waysmm+cm8cmmm+cm8cmmm+cm8cm"
+ },
+ "g3-estimate-with-money-us-dollars-cents/extra/youdo-7": {
+  "a": "QR 11 and 70 dh · QR 12 and 20 dh · QR 11 and 95 dh. Prices from QR 11 and 51 dh to QR 12 and 50 dh work.",
+  "p": "monapayswithqr20thechangeisaboutqr8tothenearestriyalfind3possiblepricesqranddhqranddhqranddh"
+ },
+ "g5-multiply-up-to-a-4-digit-number-by-a-2-digit-number/sheet/youdo-6": {
+  "a": "2,104 × 29 = 61,016. The estimate can be 2,000 × 30, 3,000 × 20, 1,000 × 60 or 6,000 × 10.",
+  "p": "choosea4-digitnumberanda2-digitnumberyourestimatemustbe60000thenmultiply×"
+ },
+ "g4-measurement-word-problems-distance-time-mass-money-and-capacity/extra/youdo-5": {
+  "a": "6/4 = 1 1/2 km",
+  "p": "apathis34kmlongkareemrunsthepath2timesfindthetotaldistancekm"
+ },
+ "pk-double-to-8-find-a-double/sheet/exit-0": {
+  "a": "The 3 and 3 domino. Double 3 is 6.",
+  "p": "pointtothedouble"
  }
 }
