@@ -36,7 +36,7 @@
   const pairEnd = (n, x) => pairD(n, pairs(n).length, Object.assign({ list: pairs(n).map(p => cap(p.join(' × '), 'a')) }, x));
   function allFactors(n, o) {
     o = o || {}; const F = facs(n), P = pairs(n); if (n < 2 || n > 100) return null; if (prime(n)) return isPrime(n, Object.assign({ list: 1 }, o));
-    return set(pairSteps(n), [o.pairs ? `The next pairs are the same pairs, turned. |The factor pairs of ${n} are {a:${list(P.map(p => p.join(' × ')))}}.${o.end || ''}` : `${o.w || 'Read the numbers in the pairs. |'}The factors of ${n} are {a:${F.join(', ')}}.${o.end || ''}`, o.why || 'We tried the numbers in order, so we did not miss a pair.', o.echo || `${n} has {b:${o.pairs ? pl(P.length, 'factor pair') : pl(F.length, 'factor')}}.`, pairEnd(n), [['in', 'li']]], [o.pairs ? `Factor pairs of ${n}:` : `Factors of ${n}:`, o.pairs ? P.map(p => p.join(' × ')).join(', ') : F.join(', ')], { R: P[P.length - 1][0], C: P[P.length - 1][1] });
+    return set(pairSteps(n), [o.pairs ? `The next pairs are the same pairs, turned. |The factor pairs of ${n} are {a:${o.and ? P.map(p => p.join(' and ')).join(', ') : list(P.map(p => p.join(' × ')))}}.${o.end || ''}` : `${o.w || 'Read the numbers in the pairs. |'}The factors of ${n} are {a:${F.join(', ')}}.${o.end || ''}`, o.why || 'We tried the numbers in order, so we did not miss a pair.', o.echo || `${n} has {b:${o.pairs ? pl(P.length, 'factor pair') : pl(F.length, 'factor')}}.`, pairEnd(n), [['in', 'li']]], [o.pairs ? `Factor pairs of ${n}:` : `Factors of ${n}:`, o.pairs ? P.map(p => p.join(' × ')).join(', ') : F.join(', ')], { R: P[P.length - 1][0], C: P[P.length - 1][1] });
   }
   // is n prime? one more pair, or rows that never fit
   function isPrime(n, o) {
@@ -171,7 +171,7 @@
     Q => { const m = Q.W.match(/(\d+) (?:has no factors|does not have any factors)/i); if (!m || Q.K.trim() && !no(Q)) return null; const n = +m[1]; return prime(n) ? isPrime(n, { list: 1, end: ` {a:No}, the sentence is not right. ${n} has 2 factors.` }) : null; },
     // "Hamad says the factors of 52 are 1, 2, 26, 52. Is Hamad right?"
     Q => { const m = Q.W.match(/^(\w+) says the factors of (\d+) are ([\d, ]+)\. Is \1 right/); if (!m) return null; const n = +m[2], L = nums(m[3]), G = facs(n), f = forgot(G, L), ok = !f.length && L.length === G.length; if (L.some(x => n % x) || ok !== yes(Q) || !ok && !no(Q)) return null; const g = pairs(n).filter(p => p.some(x => f.includes(x)));
-      return allFactors(n, ok ? { w: '{a:Yes}. ', end: ` |${m[1]} found all ${G.length}.`, echo: `${n} has {b:${G.length} factors}. The list is right.` } : { w: '{a:No}. ', end: ` |${m[1]} forgot ${list(f.map(x => `{a:${x}}`))}.`, why: `${g.map(p => p.join(' × ')).join(' and ')} ${g.length > 1 ? 'are' : 'is'} ${n} too.`, echo: `Go in order. {b:${n}} has ${G.length} factors.` }); },
+      return allFactors(n, ok ? { w: '{a:Yes.} ', end: ` |${m[1]} found all ${G.length}.`, echo: `${n} has {b:${G.length} factors}. The list is right.` } : { w: '{a:No.} ', end: ` |${m[1]} forgot ${list(f.map(x => `{a:${x}}`))}.`, why: `${g.map(p => p.join(' × ')).join(' and ')} ${g.length > 1 ? 'are' : 'is'} ${n} too.`, echo: `Go in order. {b:${n}} has ${G.length} factors.` }); },
     // "Mo says 18, 27 and 36 are factors of 9."
     Q => { const m = Q.W.match(/says ([\d, and]+) are factors of (\d+)/); if (!m || !no(Q)) return null; const n = +m[2], L = nums(m[1]); if (!L.every(x => x > n && x % n === 0)) return null; return allFactors(n, { end: ` |{a:No}. ${list(L.map(String))} are multiples of ${n}. They are greater than ${n}.`, echo: `A factor of ${n} is {b:not greater} than ${n}.` }); },
     // "Which number has the most factor pairs: 14, 16 or 21?" "A greater number has more factor pairs": 6 and 7. The factor bugs of 20 and 19
@@ -211,7 +211,7 @@
     Q => {
       const W = Q.W; let m, n, o = { pairs: 1 }; const any = (n1, x) => { n = n1; Object.assign(o, x); };
       if ((m = W.match(/find 3 different ways/i)) && (m = W.match(/^(\d+) children stand in equal rows/i))) any(+m[1], { end: ' |{a:Any 3} of these are right.', echo: `Each factor pair is a way to make {b:equal rows}.` });
-      else if ((m = W.match(/polygon has a perimeter of (\d+) cm/i)) && /find 3 ways/i.test(W)) { const T = +m[1], G = facs(T).filter(x => x > 2 && x < T && T / x > 1).slice(0, 4); any(+m[1], { end: ` |A polygon has 3 or more sides. {a:${G.map(x => `${x} sides of ${T / x} cm`).join(', ')}}: any 3 are right.`, why: `Number of sides × length of 1 side = ${T}.`, echo: `Sides × length makes {b:${T} cm}.` }); }
+      else if ((m = W.match(/polygon has a perimeter of (\d+) cm/i)) && /find 3 ways/i.test(W)) { const T = +m[1], G = facs(T).filter(x => x > 2 && x < T && T / x > 1).slice(0, 4); any(+m[1], { end: ` |A polygon has 3 or more sides. |${G.map(x => `{a:${x} sides of ${T / x} cm}`).join(', ')}. Any 3 are right.`, why: `Number of sides × length of 1 side = ${T}.`, echo: `Sides × length makes {b:${T} cm}.` }); }
       else if ((m = W.match(/^\w+ has (\d+) dates\. She puts the same number in each bag\. Find 3 ways/i))) any(+m[1], { end: ' |Bags × dates in each bag. {a:Any 3} are right.', why: `The same number in each bag must make ${m[1]}.`, echo: `Every pair makes {b:${m[1]} dates}.` });
       else if ((m = W.match(/whole bar is (\d+)\. Cut each bar into equal parts/i))) any(+m[1], { end: ` |For example, {a:3 × 8 = 24, so n = 8}, and {a:4 × 6 = 24, so n = 6}.`, why: 'Number of parts × the size of 1 part makes the whole bar.', echo: 'Parts times size makes {b:24}.' });
       else if ((m = W.match(/missing numbers are more than 1\. Find 3 ways\. (\d+) is times as many as/i))) any(+m[1], { end: ` |Do not use 1. {a:Any 3} of the other pairs are right.`, why: `The 2 missing numbers multiply to ${m[1]}.`, echo: `The 2 numbers multiply to {b:${m[1]}}.` });
@@ -233,7 +233,7 @@
       else if ((m = W.match(/complete the factor pairs of (\d+)\..*factors/i)) || (m = W.match(/find all the factor pairs of (\d+)\. The factors of/i)) || (m = W.match(/factors of (\d+)\. .*?(?:1 × \1|2 ×)/i))) any(+m[1], { end: ` |The factors are {a:${facs(+m[1]).join(', ')}}.` });
       else if ((m = W.match(/factor pairs of (\d+)/i)) || (m = W.match(/^Factor pairs of (\d+):/i))) any(+m[1]);
       if (!n || n < 4 || n > 100 || prime(n)) return null; const P = pairs(n), key = nums(Q.K.replace(/\([^)]*\)/g, '')); if (!o.end && key.length && !P.flat().every(x => key.includes(x))) return null;
-      const L = o.lead; delete o.lead; const p = allFactors(n, o); if (L && p) p._p.st[0].s = L + p._p.st[0].s; return p;
+      const L = o.lead; delete o.lead; if (!o.end && /^\s*1 and \d+,/.test(Q.K)) o.and = 1; const p = allFactors(n, o); if (L && p) p._p.st[0].s = L + p._p.st[0].s; return p;
     },
     // "Write all the factors of 40." "Find all the factors of 36. Use a factor rainbow." "Factors of 20: 1, 2, , 5, , 20"
     Q => {
@@ -481,7 +481,7 @@
   // k times as many: 1 row, then k rows
   const timesAs = (k, e, less, more, end, why, echo, eq) => set([[`${less[0].toUpperCase() + less.slice(1)}: {y:${e}}. Put ${e} in 1 row.`, dots(k, e, { show: 1, cl: cl(e) }), [['rows']]], [`${more[0].toUpperCase() + more.slice(1)}: {o:${k * e}}. Make rows of ${e} until there are ${k * e}: ${counts(k, e)}.`, dots(k, e, { col: 'row', cl: cl(e), tot: tots(k, e) }), [['rows', '', { from: 1 }], ['count']]], [`Count the rows. How many ${e}s make ${k * e}?`, dots(k, e, { col: 'row', rl: cap('? rows', 'q'), cl: cl(e) }), [['in', 'rl,rb']]]], [end, why || `${k} rows of ${e} make ${k * e}.`, echo || `${k * e} is {b:${k} times} as many as ${e}.`, dots(k, e, { col: 'row', rl: rl(k, 'a'), cl: cl(e) }), [['in', 'rl,rb']]], eq || [`${k * e} =`, `${k} × ${e}`], { R: k, C: e });
   // what is inside ( ), then [ ], then { }: L = [[words, line, picture?]]
-  const inside = (L, end, eq) => { const T = i => ({ look: 'table', R: 3, C: 4, rows: L.slice(0, i + 1).map((l, j) => [cap(l[1], j === i ? (i === L.length - 1 ? 'a' : 'y') : 'n')]) }); return set(L.slice(0, -1).map((l, i) => [l[0], l[2] || T(i), l[2] ? [['rows'], ['in', 'cap']] : [['in', `c${i}_`]]]), [end[0], end[1], end[2], T(L.length - 1), [['in', `c${L.length - 1}_`]]], eq, { R: 3, C: 4 }); };
+  const inside = (L, end, eq) => { const T = i => ({ look: 'table', R: 3, C: 4, rows: L.slice(0, i + 1).filter((l, j) => j === i || l[1] !== L[j + 1][1]).map((l, j, A) => [cap(l[1], j === A.length - 1 ? (i === L.length - 1 ? 'a' : 'y') : 'n')]) }); const at = i => T(i).rows.length - 1; return set(L.slice(0, -1).map((l, i) => [l[0], l[2] || T(i), l[2] ? [['rows'], ['in', 'cap']] : [['in', `c${at(i)}_`]]]), [end[0], end[1], end[2], T(L.length - 1), [['in', `c${at(L.length - 1)}_`]]], eq, { R: 3, C: 4 }); };
   const rw = (r, c, k) => dots(r, c, { col: 'row', rl: rl(r), cl: cl(c), cap: cap(`${r} × ${c} = ${r * c}`, k || 'g') });
   const G5 = [
     // pictures with cubes: the picture is known by its words and its array
