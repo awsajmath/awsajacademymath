@@ -66,7 +66,7 @@ function faultsOf(s, slug, problems, keep) {
     const R = judgeRow(p);
     for (const [i, t] of p.tools.entries()) {
       n.tools++; const r = R[i], x = isExtra(t); if (r.is === 'fits' || (r.is === 'none' && !x)) { n[r.is]++; continue; }
-      if (Object.keys(fine).some(z => fine[z] === mark && z.endsWith('|' + t.k))) { n.fits++; continue; }
+      if (r.is !== 'copy' && Object.keys(fine).some(z => fine[z] === mark && z.endsWith('|' + t.k))) { n.fits++; continue; }
       const old = was.find(f => f.k === t.k && f.at === t.at && f.pm === mark), last = ((t.parts || []).filter(Boolean).pop() || { steps: [''] }).steps;
       const off = x || (r.is === 'off' && !(old ? !old.off : keep));
       n[off ? 'off' : r.is === 'off' ? 'on' : r.is]++;
