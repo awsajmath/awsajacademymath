@@ -24186,7 +24186,7 @@ const by = z.el || z.g; g += (z.t != null ? (by ? '' : k) + fdpG(z.t, x + 4, y +
     else if (/^How many beads\? 1 ten and ones\. There are \.$/.test(t)) { const r = tnBeadRead(el); if (!r) return null; K = { k: 'teen', O: r.O, ask: 'beads', beads: true }; }
     else if (/^1 ten and some ones\. How many single cubes\?$/.test(t)) { const r = toB10Read(el); if (!r || r.tens !== 1 || r.ones < 1 || r.ones > 9) return null; K = { k: 'teen', O: r.ones, ask: 'cubes', cubes: true }; }
     // draw: the card shows 1 full frame and 1 empty frame
-    else if ((m = /^Draw counters to show (1\d)\. \1 (?:has 1 ten and ones|is 10 and) ?\.$/.exec(t)) || (m = /^Draw (1\d)\. Fill the first ten frame\. Draw the ones in the next frame\.$/.exec(t))) {
+    else if ((m = /^Draw counters to show (1\d)\. \1 (?:has 1 ten and ones|is 10 and) ?\.$/.exec(t)) || (m = /^Draw (1\d)\. (?:Fill the first ten frame|The first ten frame is full)\. Draw the ones in the next frame\.$/.exec(t))) {
       const r = co(); if (!r || r.frames.length !== 2 || cnt(r.frames[0]) !== 10 || cnt(r.frames[1]) !== 0) return null;
       K = { k: 'draw', N: +m[1], ones: /has 1 ten and ones|is 10 and/.test(t), is10: /is 10 and/.test(t) };
     }

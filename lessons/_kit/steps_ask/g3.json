@@ -231,7 +231,7 @@
   "youdo-1": {"k": 2, "ask": "The ones are the same. Which has fewer tenths?", "n": 4, "step": "4.5 and 4.8: same ones. Tenths: 5 and 8. 4.5 is less.", "w": "0bb2bfb1"},
   "youdo-2": {"k": 3, "ask": "Which has more tenths: 0.5 or 0.29?", "n": 5, "step": "0.5 and 0.29: write 0.5 as 0.50. Tenths: 5 and 2. 0.5 is greater.", "w": "861454bd"},
   "youdo-4": {"k": 3, "ask": "Is 2.05 greater or less than 2.5?", "n": 6, "step": "2.05: tenths 0 and 5. Less. 3.1: ones 3 and 2. Greater.", "w": "0e6367da"},
-  "youdo-5": {"k": 2, "ask": "Which has fewer tenths: 3.08 or 3.8?", "n": 4, "step": "3.08 and 3.8: write 3.8 as 3.80. Tenths: 0 and 8. 3.08 is less. False.", "w": "f2943f15"},
+  "youdo-5": {"k": 2, "ask": "Which has fewer tenths: 3.08 or 3.8?", "n": 4, "step": "3.08 and 3.8: write 3.8 as 3.80. Tenths: 0 and 8. 3.08 is less. False.", "w": "5ed56322"},
   "youdo-7": {"k": 3, "ask": "Is 3.1 greater or less than 3.19?", "n": 5, "step": "3.1 is 3.10, and 3.10 < 3.19.", "w": "45a34337"},
   "exit-1": {"k": 4, "ask": "Both have 0 ones. What do we compare next?", "n": 7, "step": "Compare the tenths: 5 and 7.", "w": "dbdcceb2"},
   "youdo-6": {"k": 1, "ask": "Are greater numbers to the left or to the right?", "n": 5, "step": "Find 0.34. The numbers to the right are greater. The digit must be more than 4.", "w": "0bc0c99c"}

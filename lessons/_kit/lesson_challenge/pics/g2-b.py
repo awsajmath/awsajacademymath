@@ -147,6 +147,12 @@ def desk():
 P['g2-record-the-measurement-data-in-a-table.y'] = desk
 
 
+def two_lengths():
+    o, at, h = table([170, 200, 200], [['Object', 'Way 1 (in)', 'Way 2 (in)'], ['brush', '', ''], ['key', '', '']], 76)
+    return S(W, h, *o), [['t', *at(i + 1, j + 1), v, 'r', 36] for i, r in enumerate(((5, 7), (2, 4))) for j, v in enumerate(r)]
+P['g2-record-the-measurement-data-in-a-table.e'] = two_lengths
+
+
 def tens_ones(i, t, o, c):
     """t lines (tens) and o dots (ones) in box i, the number under them"""
     x, y, w, h = Blank(2).box(i); a = x + w / 2 - (28 * t + 34 * min(o, 3)) / 2 + 14; b = a + 28 * t + 6
