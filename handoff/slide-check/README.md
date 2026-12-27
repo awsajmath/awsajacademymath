@@ -34,6 +34,9 @@ Needs Node with Playwright and Chromium. If `require('playwright')` fails: `expo
    (about 1 minute), `python3 lessons/_kit/extra_order.py --check` (15 seconds). On 8eb02e9a9 all three pass: 0 copies differ, 0 lessons out of order.
    `publish.py --check` also fails on conflict marks in published files. For the rest: `git grep -lE '^(<{7}|>{7}) '` (read each hit: a
    document or test may quote them).
+   Required too: `python3 lessons/_kit/check_copies.py --pdf`. The publish does not compare the printed PDFs with their sheets, so only this finds a PDF that is out of date.
+   Required too: read a sample of the newly written Steps and Guide notes against their slides. The copy check can miss a mistake in them when the slide itself did not change.
+   A copy that differs from its slide now stops both publishes (PR 578). The error names the fix.
 2. The read. On one machine with 4 cores: `node lessons/_kit/slide_check.js --all`, about 3 to 4 hours. Run it in the background and keep the
    output in a file. If it stops, run it again without `--all`: it goes on with the lessons not read yet.
    With helpers, each on its OWN machine or its own copy of the repo and branch:
