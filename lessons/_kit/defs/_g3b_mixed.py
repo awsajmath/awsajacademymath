@@ -899,10 +899,29 @@ def d29():
             T(regular(PR, 6, 7, "cm", back=True), "Act it out: share 42 counters into 6 cups. Count 1 cup.")]
 
 
-CCB = {10: "3.NBT.A.2, 3.OA.C.7, 3.NF.A.1, 3.MD.C.5", 11: "3.MD.A.1, 3.NBT.A.2, 3.OA.C.7, 3.NF.A.3.A", 12: "3.NBT.A.3, 3.OA.A.2, 3.MD.D.8, 3.NBT.A.1", 13: "3.NBT.A.2, 3.OA.A.1, 3.OA.C.7, 3.MD.B.3", 14: "3.NF.A.1, 3.NBT.A.2, 3.OA.A.3, 3.OA.C.7",
-       15: "3.NBT.A.1, 3.OA.C.7, 3.OA.D.9, 3.MD.C.6", 16: "3.NBT.A.2, 3.OA.C.7, 3.NF.A.1, 3.MD.A.1", 17: "3.OA.C.7, 4.NBT.A.1, 2.MD.B.6, 3.MD.B.3", 18: "3.OA.C.7, 3.OA.A.3, 3.NF.A.1, 3.MD.D.8", 19: "3.OA.C.7, 3.OA.A.2, 3.G.A.2, 3.MD.A.2",
-       20: "3.OA.C.7, 3.NF.A.3.D, 3.MD.D.8", 21: "3.OA.C.7, 3.OA.D.9, 3.NF.A.3.B, 3.MD.A.1", 22: "3.OA.B.5, 3.OA.B.6, 3.MD.C.6, 3.MD.A.2", 23: "3.OA.C.7, 3.OA.B.5, 3.NF.A.3.D, 3.MD.B.3", 24: "3.OA.C.7, 3.OA.B.5, 3.MD.D.8, 3.G.A.1",
-       25: "3.OA.B.5, 3.OA.D.8, 3.NF.A.3.B, 3.MD.A.1", 26: "3.OA.C.7, 3.OA.A.4, 3.MD.D.8, 3.MD.B.4", 27: "3.OA.C.7, 3.OA.B.6, 3.MD.C.7.C, 3.MD.A.1", 28: "3.OA.C.7, 3.OA.B.5, 3.NF.A.2, 3.MD.A.1", 29: "3.OA.B.5, 3.MD.D.8, 3.MD.A.2, 3.MD.B.3"}
+CCB = {10: "3.NBT.A.2, 3.OA.C.7, 3.NF.A.1, 3.MD.C.5", 11: "3.MD.A.1, 3.NBT.A.2, 3.OA.C.7, 3.MD.B.3", 12: "3.NBT.A.3, 3.OA.A.2, 3.MD.D.8, 3.NBT.A.1", 13: "3.NBT.A.2, 3.OA.A.1, 3.OA.C.7, 3.NF.A.3.A", 14: "3.NF.A.1, 3.NBT.A.2, 3.OA.A.3, 3.OA.C.7",
+       15: "3.OA.C.7, 3.OA.D.9, 3.MD.C.6, 2.MD.B.6", 16: "3.NBT.A.2, 3.OA.C.7, 3.NF.A.1, 3.MD.A.1", 17: "3.OA.C.7, 4.NBT.A.1, 3.NBT.A.1, 3.MD.B.3", 18: "3.OA.C.7, 3.OA.A.3, 3.NF.A.1, 3.MD.D.8", 19: "3.OA.C.7, 3.OA.A.2, 3.G.A.2, 3.MD.A.2",
+       20: "3.OA.C.7, 3.MD.D.8", 21: "3.OA.C.7, 3.OA.D.9, 3.NF.A.3.B, 3.MD.A.1", 22: "3.OA.B.5, 3.OA.B.6, 3.MD.B.3, 3.MD.A.2", 23: "3.OA.C.7, 3.OA.B.5, 3.NF.A.3.D, 3.MD.C.6", 24: "3.OA.C.7, 3.OA.B.5, 3.NF.A.3.D, 3.G.A.1",
+       25: "3.OA.B.5, 3.OA.D.8, 3.NF.A.3.B, 3.MD.A.1", 26: "3.OA.C.7, 3.OA.A.4, 3.MD.D.8, 3.MD.B.4", 27: "3.OA.C.7, 3.OA.B.6, 3.MD.C.7.C, 3.MD.A.1", 28: "3.OA.C.7, 3.NF.A.2, 3.MD.A.1, 3.MD.B.3", 29: "3.OA.B.5, 3.MD.D.8, 3.MD.A.2"}
 
 
-def make(n): return day(n, "Grade 3", globals()[f"d{n}"](), CCB[n])
+# Priority has 6 of these days, and it does not teach every lesson of Standard: these pairs changed places inside their week,
+# so that a day Priority has holds only lessons it was taught (review_days.py --check). (day, its lesson, other day, its lesson)
+SWAP = [(13, "Draw bar charts", 11, "Equivalent fractions on a number line"), (15, "Estimate with money (riyals and dirhams)", 17, "Use scales"),
+        (16, "Divide by 4", 19, "The 2, 4 and 8 times-tables"), (23, "Interpret picture graphs", 22, "Make shapes"),
+        (24, "Find missing lengths in rectilinear shapes", 20, "Compare and order non-unit fractions"),
+        (28, "Use factor pairs", 29, "Draw scaled picture and bar graphs")]
+
+
+def problems(n):
+    ps = globals()[f"d{n}"]()
+    for a, x, b, y in SWAP:
+        if n not in (a, b): continue
+        if n == b: x, b, y = y, a, x
+        new = iter([p for p in globals()[f"d{b}"]() if p["_r"]["src"] == y])
+        ps = [next(new) if p["_r"]["src"] == x else p for p in ps]
+        assert next(new, None) is None, (n, x, y)
+    return ps
+
+
+def make(n): return day(n, "Grade 3", problems(n), CCB[n])

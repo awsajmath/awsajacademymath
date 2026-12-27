@@ -10993,7 +10993,7 @@
    "title": "Mixed review 14",
    "path": "lessons/g1-mixed-review-14/",
    "sheet": "lessons/g1-mixed-review-14/sheet.pdf",
-   "ccss": "1.NBT.A.1, 1.NBT.C.5, 1.G.A.3, 1.OA.C.5",
+   "ccss": "1.NBT.C.4, 1.NBT.C.5, 1.G.A.3, 1.OA.C.5",
    "week": 30
   },
   {
@@ -11002,7 +11002,7 @@
    "title": "Mixed review 15",
    "path": "lessons/g1-mixed-review-15/",
    "sheet": "lessons/g1-mixed-review-15/sheet.pdf",
-   "ccss": "1.NBT.B.2, 1.OA.C.5, 1.G.A.1, 1.NBT.C.4",
+   "ccss": "1.NBT.B.2, 1.OA.C.5, 1.G.A.1, 1.NBT.A.1",
    "week": 30
   },
   {
@@ -11623,7 +11623,7 @@
    "title": "Mixed review 11",
    "path": "lessons/g3-mixed-review-11/",
    "sheet": "lessons/g3-mixed-review-11/sheet.pdf",
-   "ccss": "3.MD.A.1, 3.NBT.A.2, 3.OA.C.7, 3.NF.A.3.A",
+   "ccss": "3.MD.A.1, 3.NBT.A.2, 3.OA.C.7, 3.MD.B.3",
    "week": 35
   },
   {
@@ -11641,7 +11641,7 @@
    "title": "Mixed review 13",
    "path": "lessons/g3-mixed-review-13/",
    "sheet": "lessons/g3-mixed-review-13/sheet.pdf",
-   "ccss": "3.NBT.A.2, 3.OA.A.1, 3.OA.C.7, 3.MD.B.3",
+   "ccss": "3.NBT.A.2, 3.OA.A.1, 3.OA.C.7, 3.NF.A.3.A",
    "week": 35
   },
   {
@@ -11659,7 +11659,7 @@
    "title": "Mixed review 15",
    "path": "lessons/g3-mixed-review-15/",
    "sheet": "lessons/g3-mixed-review-15/sheet.pdf",
-   "ccss": "3.NBT.A.1, 3.OA.C.7, 3.OA.D.9, 3.MD.C.6",
+   "ccss": "3.OA.C.7, 3.OA.D.9, 3.MD.C.6, 2.MD.B.6",
    "week": 36
   },
   {
@@ -11677,7 +11677,7 @@
    "title": "Mixed review 17",
    "path": "lessons/g3-mixed-review-17/",
    "sheet": "lessons/g3-mixed-review-17/sheet.pdf",
-   "ccss": "3.OA.C.7, 4.NBT.A.1, 2.MD.B.6, 3.MD.B.3",
+   "ccss": "3.OA.C.7, 4.NBT.A.1, 3.NBT.A.1, 3.MD.B.3",
    "week": 36
   },
   {
@@ -11704,7 +11704,7 @@
    "title": "Mixed review 20",
    "path": "lessons/g3-mixed-review-20/",
    "sheet": "lessons/g3-mixed-review-20/sheet.pdf",
-   "ccss": "3.OA.C.7, 3.NF.A.3.D, 3.MD.D.8",
+   "ccss": "3.OA.C.7, 3.MD.D.8",
    "week": 37
   },
   {
@@ -11722,7 +11722,7 @@
    "title": "Mixed review 22",
    "path": "lessons/g3-mixed-review-22/",
    "sheet": "lessons/g3-mixed-review-22/sheet.pdf",
-   "ccss": "3.OA.B.5, 3.OA.B.6, 3.MD.C.6, 3.MD.A.2",
+   "ccss": "3.OA.B.5, 3.OA.B.6, 3.MD.B.3, 3.MD.A.2",
    "week": 37
   },
   {
@@ -11731,7 +11731,7 @@
    "title": "Mixed review 23",
    "path": "lessons/g3-mixed-review-23/",
    "sheet": "lessons/g3-mixed-review-23/sheet.pdf",
-   "ccss": "3.OA.C.7, 3.OA.B.5, 3.NF.A.3.D, 3.MD.B.3",
+   "ccss": "3.OA.C.7, 3.OA.B.5, 3.NF.A.3.D, 3.MD.C.6",
    "week": 37
   },
   {
@@ -11740,7 +11740,7 @@
    "title": "Mixed review 24",
    "path": "lessons/g3-mixed-review-24/",
    "sheet": "lessons/g3-mixed-review-24/sheet.pdf",
-   "ccss": "3.OA.C.7, 3.OA.B.5, 3.MD.D.8, 3.G.A.1",
+   "ccss": "3.OA.C.7, 3.OA.B.5, 3.NF.A.3.D, 3.G.A.1",
    "week": 37
   },
   {
@@ -11776,7 +11776,7 @@
    "title": "Mixed review 28",
    "path": "lessons/g3-mixed-review-28/",
    "sheet": "lessons/g3-mixed-review-28/sheet.pdf",
-   "ccss": "3.OA.C.7, 3.OA.B.5, 3.NF.A.2, 3.MD.A.1",
+   "ccss": "3.OA.C.7, 3.NF.A.2, 3.MD.A.1, 3.MD.B.3",
    "week": 38
   },
   {
@@ -11785,7 +11785,7 @@
    "title": "Mixed review 29",
    "path": "lessons/g3-mixed-review-29/",
    "sheet": "lessons/g3-mixed-review-29/sheet.pdf",
-   "ccss": "3.OA.B.5, 3.MD.D.8, 3.MD.A.2, 3.MD.B.3",
+   "ccss": "3.OA.B.5, 3.MD.D.8, 3.MD.A.2",
    "week": 38
   },
   {

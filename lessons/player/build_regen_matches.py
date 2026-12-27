@@ -95,6 +95,7 @@ def collect():
             # the lesson problem's own level (coverage_strands.params_for: its wording and size; a CPV type in a strand's
             # rules reads its wording and number like the CPV lessons do)
             out.append((r["grade"], r["lesson"], r["part"], r["n"], t, cs.params_for(t, r["text"], r["grade"], r.get("answer", ""), r.get("pic", ())), r["text"]))
+    out += review_matches()
     # the warm-up boxes of every lesson (Tim, 5 Dec, "Regenerate buttons everywhere"): matched like lesson problems
     wrows = warm_rows()
     witems = []
@@ -120,6 +121,62 @@ def collect():
     for i, Q in zip(k, cs.tiers_for([(out[i][4], out[i][5]) for i in k])):
         out[i] = out[i][:5] + (Q,) + out[i][6:]
     return hand_tagged(wp_tagged(out)), skipped
+
+
+REVIEW_NOT = [  # read by a person, 27 Dec: the type's new problem trains another skill than the review problem, so no buttons: (type, words)
+    ("addsub_bond", r"Make 10 first"), ("addsub_missing", r"\bfirst\b"), ("addsub_tens", r"\b2 \w*\s?(?:facts|missing)|Find the missing number"),
+    ("addsub_objects", r"\bleft\b|not blue|2 facts"), ("addsub_numberline", r"not blue|\bleft\b"), ("count", r"\btens?\b|bundle|\bpack\b|full row"),
+    ("tensones", r"Circle the word|\?.*Write the tens"), ("fractions_shaded", r"1 whole"), ("multdiv_column", r"Use \d+ ="),
+    ("times10", r"Break"), ("multdiv_divide", r"Break|parts"),
+]
+REVIEW_OF = {}  # (review day, part, n) -> the old lesson the problem comes from
+
+
+def review_matches():
+    """the mixed review days (index.json "review_days"): each problem names the old lesson it comes from (_r.src), and is matched
+    with the rules of that lesson's strand"""
+    idx = json.loads((ROOT / "lessons" / "index.json").read_text(encoding="utf-8"))
+    days = [(d["grade"], d["id"]) for d in idx.get("review_days", [])]
+    if not days:
+        return []
+    lesson = {(x["grade"], html.unescape(x["title"])): x["id"] for x in idx["lessons"]}
+    cpv_ids, files = {l for g, l in cpv.cpv_lessons()}, [cs.load_rules(f) for f in cs.rules_files()]
+    strands = {s: {l for g, l in cs.strand_lessons(s)} for s, nyet, rules in files}
+    out, seen, items, rows, srows, old = [], set(), [], [], [], {}
+    import contextlib, io
+    sys.path.insert(0, str(cpv.KIT))
+    with contextlib.redirect_stdout(io.StringIO()), contextlib.redirect_stderr(io.StringIO()):
+        import lessons as LS
+    for L in LS.LESSONS:                 # the same reading as coverage.rows() and coverage_strands.strand_rows()
+        g = next((g for g, l in days if l == L["id"]), None)
+        for part, n, p in [(part, n, p) for part in ("wedo", "youdo") for n, p in enumerate(L.get(part) or [])] if g else []:
+            old[(L["id"], part, n)] = lesson.get((g, html.unescape((p.get("_r") or {}).get("src", ""))))
+            t = cs._text(p.get("prompt")) + " | " + cs._text(p.get("work") or p.get("q"))
+            svg = cs._text(p.get("svg")) + " " + " ".join(re.findall(r"<svg.*?</svg>", t, flags=re.S))
+            pic = cs.PicNums(cs.pic_numbers(svg)); pic.svg = svg
+            t = re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", " ", re.sub(r"<svg.*?</svg>", "[PIC]", t, flags=re.S)))).strip()
+            r = dict(grade=g, lesson=L["id"], part=part, n=n, text=t, answer="" if p.get("a") is None else html.unescape(str(p["a"])))
+            rows.append(dict(r, pic=bool(p.get("svg")) or "[PIC]" in t))
+            srows.append(dict(r, pic=pic, pictext=cs.PicText(cs.pic_text(svg), svg)))
+    REVIEW_OF.update(old)
+    for r in rows:
+        k = (r["lesson"], r["part"], r["n"])
+        t = cpv.classify(r["text"], r["grade"], r["answer"]) if old.get(k) in cpv_ids else None
+        if t:
+            items.append((r, t, cpv.params_for(t, r["text"], r["grade"], r["answer"])))
+    for (r, t, P), Q in zip(items, cpv.tiers_for([(t, P) for r, t, P in items])):
+        seen.add((r["lesson"], r["part"], r["n"]))
+        out.append((r["grade"], r["lesson"], r["part"], r["n"], t, Q, r["text"]))
+    for strand, nyet, rules in files:
+        for r in srows:
+            k = (r["lesson"], r["part"], r["n"])
+            if k in seen or old.get(k) not in strands[strand]:
+                continue
+            t = cs.classify(r["text"], r["grade"], nyet, rules, r.get("pictext", ""))
+            if t:
+                seen.add(k)
+                out.append((r["grade"], r["lesson"], r["part"], r["n"], t, cs.params_for(t, r["text"], r["grade"], r.get("answer", ""), r.get("pic", ())), r["text"]))
+    return [x for x in out if not any(x[4] == t and re.search(w, x[6], re.I) for t, w in REVIEW_NOT)]
 
 
 def wp_tagged(out):
@@ -236,8 +293,9 @@ def page_slots(path):
     lis = yl[0].select(".ylist > li") if yl else []
     single = [x for x in secs if x.get("data-sec") == "You Do" and x.select(":scope > .badge.pb") and not bar(x).startswith("Extra Practice")]
     yd = [k for k in GP if k.startswith("youdo-") and re.match(r"You Do \d+", GP[k]["label"])]
+    y0 = min((num(k, "You Do") for k in yd), default=0)   # a mixed review day numbers its You Do 5 to 8
     for k in yd:
-        i, n = num(k, "You Do"), int(k.split("-")[1])
+        i, n = num(k, "You Do") - y0, int(k.split("-")[1])
         if len(lis) == len(yd): at[("youdo", n)] = [lis[i]] + yl[0].select("template.ypop")[i:i + 1]   # a row shows its prompt; its big copy has the rest
         elif len(single) == len(yd): at[("youdo", n)] = single[i]
     # Exit: the exit slide's boxes ("Exit 2" is box 2)
@@ -540,14 +598,17 @@ def ladders(data, grades):
             frontier = new
         return out
 
+    # a review day teaches no new skill: it never decides another problem's levels, and its own follow the old lesson
+    days = {k[0] for k in REVIEW_OF}
+    taught = {l: ms for l, ms in data.items() if l not in days}
     cnt = Counter()
-    for l, ms in data.items():
+    for l, ms in taught.items():
         for m in ms:
             if m[0] not in ("warm", "prereq"):
                 cnt[(m[3].get("grade"), m[2], l)] += 1
     home, wps = {}, {}
     later = defaultdict(list)  # (type, grade) -> the lessons' own levels, the ones used most first (NEXT_TYPE)
-    seenp = Counter((m[2], m[3].get("grade") or grades.get(l), json.dumps(m[3], sort_keys=True)) for l, ms in data.items() for m in ms)
+    seenp = Counter((m[2], m[3].get("grade") or grades.get(l), json.dumps(m[3], sort_keys=True)) for l, ms in taught.items() for m in ms)
     for (a, b, q), _c in sorted(seenp.items(), key=lambda kv: (-kv[1], kv[0])):
         later[(a, b)].append(json.loads(q))
     for (g, t, l), c in sorted(cnt.items(), key=lambda kv: -kv[1]):
@@ -564,7 +625,7 @@ def ladders(data, grades):
                         label="Prerequisite: {label} (this lesson's Check)") for x in ms if x[0] == "prereq" and not (x[0] == part and x[1] == n)]
             # a warm-up or Check problem reviews an earlier skill: its ladder follows the lesson that teaches that skill
             # (the lesson of that grade with the most problems of its type), not this lesson
-            st = lstep.get(l)
+            st = lstep.get(REVIEW_OF.get((l, part, n)) or l)
             if part in ("warm", "prereq"):
                 h = home.get((g, t))
                 st = lstep.get(h, st) if h else (None if part == "warm" else st)
@@ -654,9 +715,30 @@ def nums(s):
     return {x.replace(",", "") for x in re.findall(r"\d[\d,]*\d|\d", s)}
 
 
+def keep_others(data, specs):
+    """--review: puts every lesson that is not a review day back as the file on disk has it. Returns the specs of both."""
+    old = json.loads(OUT.read_text(encoding="utf-8"))
+    days, rows = {k[0] for k in REVIEW_OF}, list(old["specs"])
+    at = {json.dumps(x, sort_keys=True): i for i, x in enumerate(rows)}
+    def ref(i):
+        k = json.dumps(specs[i], sort_keys=True)
+        if k not in at:
+            at[k] = len(rows); rows.append(specs[i])
+        return at[k]
+    for l in days & set(data):
+        for m in data[l]:
+            if len(m) > 5:
+                m[5] = {**m[5], "p": [ref(i) for i in m[5]["p"]], "e": [ref(i) for i in m[5]["e"]]}
+    for l in [l for l in data if l not in days]:
+        del data[l]
+    data.update({l: v for l, v in old["lessons"].items() if l not in days})
+    return rows
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--report")
+    ap.add_argument("--review", action="store_true", help="write the mixed review days only; every other lesson keeps what the file has")
     a = ap.parse_args()
     items, skipped = collect()
     errs = check(items)
@@ -701,6 +783,8 @@ def main():
         data[l][i] = data[l][i][:4] + [("" if below else "e") + ("" if above else "h"), L]
     if nolad:
         print("  no ladder:", dict(nolad.most_common(5)))
+    if a.review:
+        specs = keep_others(data, specs)
     OUT.write_text(json.dumps({"v": 2, "specs": specs, "lessons": {k: data[k] for k in sorted(data)}}, separators=(",", ":"), ensure_ascii=False) + "\n")
     order = ["PK", "K", "G1", "G2", "G3", "G4", "G5"]
     tot = Counter()
