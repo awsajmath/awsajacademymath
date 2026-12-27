@@ -204,7 +204,7 @@
   function go(to) {
     close(true);
     if (typeof to === 'object') { try { localStorage.setItem('awsaj_route', JSON.stringify(to.route)); sessionStorage.setItem('awsajSeen', '1'); } catch (e) { } location.href = BASE + 'index.html'; }
-    else if (to === 'lesson') { if (inPlayer()) return show('lesson'); try { sessionStorage.setItem(RUN, JSON.stringify({ a: 'lesson', show: 1, t: Date.now() })); } catch (e) { } location.href = BASE + W.CURR.sample; }
+    else if (to === 'lesson') { if (inPlayer()) return show(document.documentElement.classList.contains('cu-on') ? 'catchlesson' : 'lesson'); try { sessionStorage.setItem(RUN, JSON.stringify({ a: 'lesson', show: 1, t: Date.now() })); } catch (e) { } location.href = BASE + W.CURR.sample; }
     else location.href = BASE + to;
   }
 
@@ -240,7 +240,7 @@
   const SPOTS = [
     ['.prp-h > .prp-x', 'print'], ['.asg-h > .asg-x', 'assign'], ['.wkr-x', 'weekready'],
     ['.rh > .rx', 'resources'], ['.nph > .npx', 'print-lesson'], ['#stPanel .st-h > [data-st-act="setup"]', 'stations'],
-    ['.ps-layer .ps-x', 'steps'], ['.fe-grp > .fe-x', 'groupend'], ['.fe-x[data-fe="close"]', 'finish'], ['.sh-h > [data-x]', 'settings-lesson'], ['.np-top > .np-x', 'nowriting'],
+    ['.ps-layer .ps-x', 'steps'], ['.fe-grp > .fe-x', 'groupend'], ['.fe-x[data-fe="close"]', 'finish'], ['#cuEnd .cu-x', 'catchend'], ['.sh-h > [data-x]', 'settings-lesson'], ['.np-top > .np-x', 'nowriting'],
     ['.hm2-sbar > .mono', 'setup'], ['#maSetup .hm-x', 'settings'], ['.sp-h > .sp-x', 'standard'], ['.ch-h > .ch-x', 'challenge'], ['.gp-h > .gp-x', 'grouplesson'], ['.mr-h > .mr-x', 'moreresources'],
     ['.pwl-ph > .pwl-x', 'lessonlinks'], ['.tm-h > [data-tm="close"]', 'corrections'], ['.wwb-n > .wwb-x', 'whereweare'], ['.bd-top > .bd-pages', 'board'], ['.shh > .sx', 'lesson']];
   function spots() {
