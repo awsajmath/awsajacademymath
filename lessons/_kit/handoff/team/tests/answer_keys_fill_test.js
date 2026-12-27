@@ -33,7 +33,9 @@ const L = only.length ? only : all.filter((s, i) => i % every === 0);
             if (on().length) out.push(at + 'filled before Show answer');
             M.ans.toggle(); await wait(30);
             V.forEach(v => { const c = v.closest('.ccell, .acell'); if (!c) return;
-              const a = flat(v.textContent), own = a.replace(/[/|]/g, '');
+              // "5 sevenths" is written 5 over 7
+              const WORDS = { halves: 2, half: 2, thirds: 3, fourths: 4, fifths: 5, sixths: 6, sevenths: 7, eighths: 8, ninths: 9, tenths: 10, twelfths: 12 };
+              const a = flat(v.textContent).replace(/(\d)(halves|half|thirds?|fourths?|fifths?|sixths?|sevenths?|eighths?|ninths?|tenths?|twelfths?)/g, (m, d, w) => d + (WORDS[w] || WORDS[w + 's']) + w), own = a.replace(/[/|]/g, '');
               c.querySelectorAll('[data-mg-rev="1"]').forEach(q => { const t = flat([].concat(q._mg || []).map(m => m.textContent).join('') || q.textContent); n++; if (t && !own.includes(t.replace(/\//g, '')) && !q.hasAttribute('data-an')) out.push(at + `"${t}" is not in the answer ${a}`); });
               const d = c.querySelectorAll('[data-dup]').length; if (d > 1) out.push(at + 'both copies of a problem are hidden'); });
             M.ans.toggle(); await wait(30); if (on().length) out.push(at + 'still filled after the second press');

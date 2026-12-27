@@ -1703,7 +1703,10 @@
     const pic = [...p.querySelectorAll('svg text, .ctxt, .atxt, .wtxt')].filter(see).map(t => t.textContent).join(' ');
     // "[ ] tenths": 7 tenths
     const unit = all.length === 1 && main.match(/^(\d+) ([a-z]+)$/i); if (unit && new RegExp('\\b' + unit[2] + '\\s*$', 'i').test(pic)) main = unit[1];
+    // a column sum: one box for each digit, side by side under the line
+    const R = all.map(s => s.getBoundingClientRect()), inRow = all.length > 1 && /^\d[\d,]*$/.test(main) && R.every((r, i) => Math.abs(r.top - R[0].top) < r.height * .2 && (!i || r.left > R[i - 1].left && r.left - R[i - 1].right < r.width * 1.2));
     const v = pair && all.length === 2 ? [pair[1], pair[2]] : sign && !/[<>=]/.test(pic) ? [sign[2]] : rem ? [rem[1], rem[2]] : all.length === 1 && /^\d[\d,.]*$/.test(main) ? [main]
+      : inRow && main.replace(/,/g, '').length === all.length ? [...main.replace(/,/g, '')]
       : all.length > 1 && /^\d+(, \d+)+$/.test(main) && main.split(', ').length === all.length ? main.split(', ') : null;
     if (!v || all.some(partOf)) return false;
     all.forEach((s, i) => { showSlot(s, v[i], true); s.setAttribute('data-mg-rev', '1'); });
