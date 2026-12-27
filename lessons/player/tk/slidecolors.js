@@ -192,7 +192,7 @@
     const asked = mine ? (el => { const L = []; [...el.matchAll(new RegExp(`\\b(\\d+) (${WORDS})\\b`, 'gi'))].forEach(m => { const n = m[2].toLowerCase(); if (!L.some(q => q.n === n)) L.push({ c: PAINT[n], n, k: +m[1] }); }); return L; })(probText(S)) : [];
     if (asked.length) { if (!P.length) P.push(asked); else P.forEach((s, i) => { const x = asked.filter(q => !s.some(g => g.n === q.n)); if (x.length) P[i] = s.concat(x); }); }
     // everything to count on the slide has one color: then so have the tool's things, however many it shows (box A of two boxes)
-    const all = P.flat(), one = all.length && all.every(q => q.n === all[0].n) ? all[0] : null, pw = /^(partwhole|partmat|factfamily)$/.test(ctx.def.key), rows = ctx.def.key === 'array';
+    const all = P.flat(), one = all.length && all.every(q => q.n === all[0].n) ? all[0] : null, pw = /^(partwhole|partmat|factfamily)$/.test(ctx.def.key), rows = ctx.def.key === 'array' && !/\b(split|add the parts)\b/i.test(raw);      // rows are seen without a ring; 5 columns and 1 more are not
     // the slide's things one by one, in the order they are drawn: 4 red and 2 yellow stay 4 and 2 on a ten frame that counts 5 and 1
     const row = mine && !one && P.length && !/\b(each|every|equal) groups?\b/i.test(raw) ? [S.T.filter(t => t.k === 'disc'), S.T.filter(t => t.k === 'cube'), S.like, (S.each || []).filter(t => t.c).sort((a, b) => a.e.compareDocumentPosition(b.e) & 4 ? -1 : 1)].map(L => { const mx = Math.max(0, ...L.map(t => t.z || 0)); return L.filter(t => (t.z || 0) >= mx * .6).map(t => t.c); }).filter(L => L.length > 1 && L.length < 21) : [];
     // "Make 5 counters green. The blue ones are the other part.": these two need 2 colors, and here blue is not the answer's
