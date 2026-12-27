@@ -124,7 +124,7 @@ def solve(q, svg, body):
     N = [int(x.replace(',', '')) for x in re.findall(r'\d[\d,]*', q)]; has = lambda p: re.search(p, q, re.I); clock = [list(map(int, x)) for x in re.findall(r'clock showing (\d+):(\d\d)', svg)]
     # days 14 to 18
     if has(r'^Each pack has 50'): k = [n for _, _, n in nums(svg)]; assert set(k) == {50}; return sum(k)
-    if has(r'^(Add|Subtract) \d+ . \d+\.') and not has(r'\d \+ \d+ \+') and blocks(svg):
+    if has(r'^(Add|Subtract) \d+ . \d+\.') and not has(r'\d \+ \d+ \+') and len([e for e in tags(svg, 'rect') if fill(e) in ('#8cc63f', '#f2c300', '#f2b600')]) > 2:
         a, b = N; assert blocks(svg) in ((a + b,) if has('^Add') else (a,)), blocks(svg); return a + b if has('^Add') else a - b
     if has(r'^How many \w+days are in'):
         d = q.split()[2][:3]; X = next(x for x, _, t in texts(svg) if t == d); D = [n for x, _, n in nums(svg) if near(x, X, 3)]; assert all(b - a == 7 for a, b in zip(D, D[1:])); return len(D)
@@ -136,7 +136,7 @@ def solve(q, svg, body):
     if has(r'Draw jumps of 10'):
         T = sorted((x, n) for x, y, n in nums(svg)); c = at(tags(svg, 'circle')[0], 'cx'); a = T[0][1] + (c - T[0][0]) * (T[-1][1] - T[0][1]) / (T[-1][0] - T[0][0]); assert near(a, N[0], .1), a; return N[0] + N[1] if '+' in q else N[0] - N[1]
     if has(r'^Draw the bar for'):
-        w = re.search(r'for (\w+)', q).group(1); t = table(svg); g = '<g transform' + svg.split('<g transform')[2]; b = bars(g); assert len(tags(g, 'rect')) == len(t) - 1 and all(b[k] == v for k, v in t.items() if k != w), (b, t); return t[w]
+        w = re.search(r'for (\w+)', q).group(1); t = table(svg); g = svg[[m.start() for m in re.finditer('<(?:g|svg)\\b', svg)][-1]:]; b = bars(g); assert len(tags(g, 'rect')) == len(t) - 1 and all(b[k] == v for k, v in t.items() if k != w), (b, t); return t[w]
     if has(r'^\w+ has QR \d+ and \d+ dh\. (He|She)'):
         a, b = N[:2]
         if len(N) == 4: assert money(svg) == (a, b); return [a - N[2], b - N[3]]
