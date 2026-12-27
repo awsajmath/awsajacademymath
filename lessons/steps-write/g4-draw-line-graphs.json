@@ -597,7 +597,7 @@
    "The points are 2,",
    "6, 6 and 3."
   ],
-  "answer": "The points are 2, 6, 6 and 3. Example: 2, 6, 6, 3. Joined points, titles on both axes.",
+  "answer": "The points are 2, 6, 6 and 3. Joined points, titles on both axes.",
   "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own", "marks": [["dot", 175, 288, "r"], ["dot", 206, 164, "r"], ["t", 575, 351, "Time (h)", "b", 24], ["t", 78, 179.5, "Distance", "b", 24], ["t", 78, 209.5, "(km)", "b", 24], ["path", "M175 288L206 164", "r"]]}, {"k": "own", "marks": [["dot", 175, 288, "r"], ["dot", 206, 164, "r"], ["dot", 237, 164, "r"], ["t", 575, 351, "Time (h)", "b", 24], ["t", 78, 179.5, "Distance", "b", 24], ["t", 78, 209.5, "(km)", "b", 24], ["path", "M175 288L206 164H237", "r"]]}, {"k": "own", "marks": [["path", "M175 288L206 164L237 164L268 257", "r"], ["dot", 175, 288, "r"], ["dot", 206, 164, "r"], ["dot", 237, 164, "r"], ["dot", 268, 257, "r"], ["t", 575, 351, "Time (h)", "b", 24], ["t", 78, 179.5, "Distance", "b", 24], ["t", 78, 209.5, "(km)", "b", 24]]}, {"k": "own", "marks": [["path", "M175 288L206 164L237 164L268 257", "r"], ["dot", 175, 288, "r"], ["dot", 206, 164, "r"], ["dot", 237, 164, "r"], ["dot", 268, 257, "r"], ["t", 575, 351, "Time (h)", "b", 24], ["t", 78, 179.5, "Distance", "b", 24], ["t", 78, 209.5, "(km)", "b", 24]]}]}
  },
  "exit-0": {

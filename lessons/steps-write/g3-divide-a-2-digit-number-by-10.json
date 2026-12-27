@@ -212,7 +212,7 @@
    "The ribbon can be 61,",
    "62, 63 or 64 cm."
   ],
-  "answer": "The ribbon can be 61, 62, 63 or 64 cm. 61 cm, 62 cm, 63 cm and 64 cm.",
+  "answer": "The ribbon can be 61, 62, 63 or 64 cm.",
   "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["? cm"]}]], "write": [{"k": "eq", "rows": ["? cm"]}, {"k": "eq", "rows": ["? cm"]}, {"k": "eq", "rows": ["? cm"]}, {"k": "eq", "rows": ["61 cm", "62 cm", "63 cm", "64 cm"]}]}
  },
  "exit-1": {

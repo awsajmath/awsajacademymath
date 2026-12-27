@@ -520,7 +520,7 @@
    "The fractions are 5,",
    "6 and 7 eighths."
   ],
-  "answer": "The fractions are 5, 6 and 7 eighths. 5 eighths, 6 eighths and 7 eighths.",
+  "answer": "The fractions are 5, 6 and 7 eighths.",
   "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["halfway < ?/8 < 1"]}]], "write": [{"k": "eq", "rows": ["halfway < ?/8 < 1"]}, {"k": "eq", "rows": ["halfway < ?/8 < 1"]}, {"k": "eq", "rows": ["halfway < ?/8 < 1"]}, {"k": "eq", "rows": ["halfway < 5/8 < 1", "halfway < 6/8 < 1", "halfway < 7/8 < 1"]}]},
   "ask": "The line from 0 to 1 is in eighths. Find all the fractions between halfway and 1. // [5] eighths , [6] eighths , [7] eighths"
  }

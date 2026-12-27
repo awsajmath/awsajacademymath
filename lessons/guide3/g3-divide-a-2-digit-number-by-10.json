@@ -240,7 +240,7 @@
    "say": "The ribbon is 10 times as long as 1 piece.",
    "ask": "How long is the ribbon if 1 piece is 6 cm?",
    "look_for": {
-    "right": "The ribbon can be 61, 62, 63 or 64 cm. 61 cm, 62 cm, 63 cm and 64 cm.",
+    "right": "The ribbon can be 61, 62, 63 or 64 cm.",
     "mistake": "Writes the length of 1 piece, 6.1 cm."
    }
   }

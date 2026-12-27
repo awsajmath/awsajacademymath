@@ -361,7 +361,7 @@
    "Stop before 20.",
    "16, 17, 18, 19"
   ],
-  "answer": "16, 17, 18, 19. 16, 17, 18 and 19. Any order is right.",
+  "answer": "16, 17, 18 and 19. Any order is right.",
   "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["?, ?, ?, ?"]}]], "write": [{"k": "eq", "rows": ["?, ?, ?, ?"]}, {"k": "eq", "rows": ["16, 17, 18, 19"]}, {"k": "eq", "rows": ["16, 17, 18, 19"]}, {"k": "eq", "rows": ["16, 17, 18, 19"]}]}
  },
  "warm-0": {

@@ -458,7 +458,7 @@
    "0 cannot be the hundreds digit.",
    "307 , 370 , 703 , 730"
   ],
-  "answer": "307 , 370 , 703 , 730. 307, 370, 703 and 730.",
+  "answer": "307, 370, 703 and 730.",
   "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["307 , ? , ? , ?"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["307 , ? , ? , ?"]}], [{"k": "own"}, {"k": "eq", "rows": ["307 , 370 , ? , ?"]}], [{"k": "own"}, {"k": "eq", "rows": ["307 , 370 , 7?? , 7??"]}], [{"k": "own"}, {"k": "eq", "rows": ["307 , 370 , 703 , 730"]}]]}
  },
  "warm-3": {

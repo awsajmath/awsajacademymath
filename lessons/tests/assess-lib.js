@@ -36,7 +36,7 @@
       const v = u.versions[pace], f = v.files || {}, dom = String(u.unit.split('.')[1] || '').toUpperCase();
       const sl = (((d.IU || {}).units || {})[u.unit] || {}).strand_slug;
       const row = { name: u.name, strand: sl, week: wn(v.test_week), pre: f.pre && f.pre.paper, preKey: f.pre && f.pre.key, post: f.post && f.post.paper, postKey: f.post && f.post.key,
-        items: (f.post && f.post.items) || (f.pre && f.pre.items) || 0 };
+        nPre: f.pre && f.pre.items ? f.pre.items + ((u.part1 || {}).items || 0) : 0, nPost: (f.post && f.post.items) || 0 };   // the pre also has Part 1, on earlier grades
       const b = blocks.find(x => x.dom === dom);
       (b ? b.units : other).push(row);
     });
@@ -77,7 +77,7 @@
         if (b.exam && u.strand && !shown[u.strand]) { shown[u.strand] = 1; const f = AA.placement(d.T || {}, u.strand), nm = (ST.find(x => x[0] === u.strand) || [u.strand, u.strand])[1];
           h += `<div class="al-row al-c-violet"><span class="al-wk"></span><div class="al-main"><div class="al-head">${AA.chip('strand')}<span class="al-rt">Strand assessment: ${esc(nm)}</span><span class="al-rs">Start of the unit below · Form A or Form B</span></div>` +
             `${AA.block3([['Form A', f.A, f.AKey], ['Form B', f.B, f.BKey]])}</div></div>`; }
-        h += `<div class="al-row al-c-blue"><span class="al-wk">${u.week ? W2(u.week) : ''}</span><div class="al-main"><div class="al-head">${AA.chip('unit')}<span class="al-rt">Unit: ${esc(u.name)}</span><span class="al-rs">Pre on the unit's first day · post on its last day${u.items ? ' · ' + plural(u.items, 'question') : ''}</span></div>` +
+        h += `<div class="al-row al-c-blue"><span class="al-wk">${u.week ? W2(u.week) : ''}</span><div class="al-main"><div class="al-head">${AA.chip('unit')}<span class="al-rt">Unit: ${esc(u.name)}</span><span class="al-rs">Pre on the unit's first day${u.nPre ? ' (' + plural(u.nPre, 'question') + ')' : ''} · post on its last day${u.nPost ? ' (' + plural(u.nPost, 'question') + ')' : ''}</span></div>` +
           `${AA.block3([['Pre', rel(u.pre), rel(u.preKey)], ['Post', rel(u.post), rel(u.postKey)]])}</div></div>`;
       });
       if (b.quizzes.length) h += `<div class="al-row al-c-teal"><span class="al-wk"></span><div class="al-main"><div class="al-head">${AA.chip('quiz')}<span class="al-rt al-rq">Weekly quizzes</span><span class="al-rs">One each week · tap a quiz</span></div><div class="al-qw">${quizChips(b.quizzes)}</div></div></div>`;

@@ -303,7 +303,7 @@
    "say": "Point to 40. Point to 90. Look between them.",
    "ask": "Which tens are between 40 and 90?",
    "look_for": {
-    "right": "The arrow could be on 50, 60, 70 or 80. 50, 60, 70, 80. Do not count 40 and 90.",
+    "right": "The arrow could be on 50, 60, 70 or 80. Do not count 40 and 90.",
     "mistake": "Writes 40 and 90 too."
    }
   }

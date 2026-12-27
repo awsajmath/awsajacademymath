@@ -168,7 +168,7 @@
    "say": "Flat means the number does not change.",
    "ask": "What does the line look like when nothing changes?",
    "look_for": {
-    "right": "The points are 2, 6, 6 and 3. Example: 2, 6, 6, 3. Joined points, titles on both axes.",
+    "right": "The points are 2, 6, 6 and 3. Joined points, titles on both axes.",
     "mistake": "Forgets the flat part."
    }
   },
@@ -177,7 +177,7 @@
    "say": "Mark your own work with a colored pen.",
    "ask": "What did you get for each problem?",
    "look_for": {
-    "right": "1: Points (0, 2), (1, 4), (2, 7), (3, 9), (4, 12), (5, 14) joined. · 2: a) horizontal · 3: 60, 80 · 4: Points 24, 27, 30, 33, 35, 34 plotted above each time and joined. · 5: c) 100s · 6: The points are 2, 6, 6 and 3. Example: 2, 6, 6, 3. Joined points, titles on both axes.",
+    "right": "1: Points (0, 2), (1, 4), (2, 7), (3, 9), (4, 12), (5, 14) joined. · 2: a) horizontal · 3: 60, 80 · 4: Points 24, 27, 30, 33, 35, 34 plotted above each time and joined. · 5: c) 100s · 6: The points are 2, 6, 6 and 3. Joined points, titles on both axes.",
     "mistake": "Plots up first, then across."
    }
   },
