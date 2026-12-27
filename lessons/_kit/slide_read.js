@@ -102,7 +102,8 @@ function pageCode() {
     const st = document.createElement('style'); st.textContent = 'section.on *{pointer-events:auto!important}'; document.head.appendChild(st);
     const solid = x => { const c = getComputedStyle(x); if (x.closest('svg')) { if (x.tagName === 'svg' || x.tagName === 'g') return false; return c.fill !== 'none' && +c.fillOpacity * c.opacity > .85 && !/, 0\)$/.test(c.fill); } const m = /rgba?\(([^)]+)\)/.exec(c.backgroundColor); return !!m && (m[1].split(',').length < 4 || +m[1].split(',')[3] > .5); };
     for (const { e, r, t } of T) {
-      if (r.right > sr.right + 4 * k || r.left < sr.left - 4 * k || r.bottom > sr.bottom + 4 * k || r.top < sr.top - 4 * k) { out.push({ why: 'off the slide', t }); continue; }
+      const h = r.height * .2, v = e.closest('svg'), vr = v && v.getBoundingClientRect(); if (vr && getComputedStyle(v).overflow !== 'visible' && (r.left > vr.right || r.right < vr.left || r.top > vr.bottom || r.bottom < vr.top)) continue;      // cut away by its picture: never seen
+      if (r.right > sr.right + 6 * k || r.left < sr.left - 6 * k || r.bottom - h > sr.bottom + 4 * k || r.top + h < sr.top - 4 * k) { out.push({ why: 'off the slide', t }); continue; }
       let bad = 0, by = null; const X = [.2, .5, .8];
       for (const f of X) { const q = document.elementFromPoint(r.left + r.width * f, r.top + r.height * .52); if (!q || !S.contains(q) || q === e || q.contains(e) || e.contains(q) || q.closest('.ps-layer')) continue; if (q.closest('button, .pm')) { bad++; by = by || q; } else if (solid(q) && (q.closest('text') !== e.closest('text') || !q.closest('text'))) { bad++; by = q; } }
       if (bad >= 2 && !/^[?_□.…\s]+$/.test(t)) out.push({ why: 'covered', t, by: (by.closest('.talkf') ? 'Talk first box' : by.closest('.pm') ? 'the + button' : by.closest('svg') ? (by.closest('[data-mg]') ? 'the answer picture' : 'the picture') : '.' + String(by.className).split(' ')[0]) });
@@ -117,6 +118,8 @@ function pageCode() {
       const hit = document.elementsFromPoint((Math.max(a.b[0], b.b[0]) + Math.min(a.b[2], b.b[2])) / 2, (Math.max(a.b[1], b.b[1]) + Math.min(a.b[3], b.b[3])) / 2);      // both are really there (not cut away)
       if (hit.includes(a.x.e) && hit.includes(b.x.e)) out.push({ why: 'words on words', t: a.x.t + ' | ' + b.x.t });
     }
+    // a row squeezed to nothing: its words lie on the rows around it
+    S.querySelectorAll('.ylist > li').forEach(e => { if (shown(e) && e.textContent.trim() && e.getBoundingClientRect().height < 16 * k) out.push({ why: 'words on words', t: 'row ' + (e.textContent.match(/^\s*\d+/) || [''])[0].trim() + ' of the list | the words above it' }); });
     across(S).forEach(t => out.push({ why: 'covered', t, by: 'the answer picture' }));
     st.remove();
     // the Talk first box over the picture
