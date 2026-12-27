@@ -441,7 +441,7 @@
    "700, 800 and 900."
   ],
   "answer": "600, 700, 800 and 900.",
-  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["half a liter < ? mL < 1 L"]}]], "write": [{"k": "eq", "rows": ["half a liter < ? mL < 1 L"]}, {"k": "eq", "rows": ["half a liter < ? mL < 1 L"]}, {"k": "eq", "rows": ["half a liter < ? mL < 1 L"]}, {"k": "eq", "rows": ["half a liter < ? mL < 1 L"]}]}
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["half a liter < ? mL < 1 L"]}]], "write": [{"k": "eq", "rows": ["half a liter < ? mL < 1 L"]}, {"k": "eq", "rows": ["half a liter < ? mL < 1 L"]}, {"k": "eq", "rows": ["half a liter < ? mL < 1 L"]}, {"k": "eq", "rows": ["half a liter < 600 mL < 1 L", "half a liter < 700 mL < 1 L", "half a liter < 800 mL < 1 L", "half a liter < 900 mL < 1 L"]}]}
  },
  "youdo-9": {
   "asks": {"n": 4, "2": "B is 600 mL. How much water can A have?"},

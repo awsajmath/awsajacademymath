@@ -541,7 +541,7 @@
    "3 and 12, 4 and 9."
   ],
   "answer": "1 and 36, 3 and 12, 4 and 9. There are 3.",
-  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["The pairs are ?."]}]], "write": [{"k": "eq", "rows": ["The pairs are ?."]}, {"k": "eq", "rows": ["The pairs are ?."]}, {"k": "eq", "rows": ["The pairs are ?."]}, {"k": "eq", "rows": ["The pairs are ?."]}]}
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["The pairs are ?."]}]], "write": [{"k": "eq", "rows": ["The pairs are ?."]}, {"k": "eq", "rows": ["The pairs are ?."]}, {"k": "eq", "rows": ["The pairs are ?."]}, {"k": "eq", "rows": ["1 and 36", "3 and 12", "4 and 9"]}]}
  },
  "youdo-7": {
   "goal": "We decide: does adding 1 to the top and the bottom keep a fraction equal?",

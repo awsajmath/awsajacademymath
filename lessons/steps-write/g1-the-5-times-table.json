@@ -487,6 +487,6 @@
    "2, 3 and 4."
   ],
   "answer": "1, 2, 3 and 4. 5 × 5 is 25.",
-  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["? × 5 < 25"]}]], "write": [{"k": "eq", "rows": ["? × 5 < 25"]}, {"k": "eq", "rows": ["? × 5 < 25"]}, {"k": "eq", "rows": ["? × 5 < 25"]}, {"k": "eq", "rows": ["? × 5 < 25"]}]}
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["? × 5 < 25"]}]], "write": [{"k": "eq", "rows": ["? × 5 < 25"]}, {"k": "eq", "rows": ["? × 5 < 25"]}, {"k": "eq", "rows": ["? × 5 < 25"]}, {"k": "eq", "rows": ["1 × 5 < 25", "2 × 5 < 25", "3 × 5 < 25", "4 × 5 < 25"]}]}
  }
 }

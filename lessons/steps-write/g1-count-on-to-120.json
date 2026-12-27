@@ -687,6 +687,6 @@
    "There are 5 numbers."
   ],
   "answer": "There are 5 numbers. 115, 116, 117, 118 and 119. 120 has 12 tens.",
-  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["My number could be ?."]}]], "write": [{"k": "eq", "rows": ["My number could be ?."]}, {"k": "eq", "rows": ["My number could be ?."]}, {"k": "eq", "rows": ["My number could be ?."]}, {"k": "eq", "rows": ["My number could be ?."]}]}
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["My number could be ?."]}]], "write": [{"k": "eq", "rows": ["My number could be ?."]}, {"k": "eq", "rows": ["My number could be ?."]}, {"k": "eq", "rows": ["My number could be ?."]}, {"k": "eq", "rows": ["My number could be 115.", "My number could be 116.", "My number could be 117.", "My number could be 118."]}]}
  }
 }

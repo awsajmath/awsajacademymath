@@ -256,7 +256,7 @@
    "1, 2, 3 and 4 work."
   ],
   "answer": "1, 2, 3 and 4. Compare the riyals first.",
-  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["QR ? and 40 dh < QR 5 and 10 dh"]}]], "write": [{"k": "eq", "rows": ["QR ? and 40 dh < QR 5 and 10 dh"]}, {"k": "eq", "rows": ["QR ? and 40 dh < QR 5 and 10 dh"]}, {"k": "eq", "rows": ["QR ? and 40 dh < QR 5 and 10 dh"]}, {"k": "eq", "rows": ["QR ? and 40 dh < QR 5 and 10 dh"]}]}
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["QR ? and 40 dh < QR 5 and 10 dh"]}]], "write": [{"k": "eq", "rows": ["QR ? and 40 dh < QR 5 and 10 dh"]}, {"k": "eq", "rows": ["QR ? and 40 dh < QR 5 and 10 dh"]}, {"k": "eq", "rows": ["QR ? and 40 dh < QR 5 and 10 dh"]}, {"k": "eq", "rows": ["QR 1 and 40 dh < QR 5 and 10 dh", "QR 2 and 40 dh < QR 5 and 10 dh", "QR 3 and 40 dh < QR 5 and 10 dh", "QR 4 and 40 dh < QR 5 and 10 dh"]}]}
  },
  "warm-2": {
   "goal": "We find: the next 2 numbers.",

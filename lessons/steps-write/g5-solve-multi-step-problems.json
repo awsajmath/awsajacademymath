@@ -252,7 +252,7 @@
    "7 or 8 packs."
   ],
   "answer": "6, 7 or 8 packs. She has 22, 30 or 38 left.",
-  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["Noor could buy ? packs."]}]], "write": [{"k": "eq", "rows": ["Noor could buy ? packs."]}, {"k": "eq", "rows": ["Noor could buy ? packs."]}, {"k": "eq", "rows": ["Noor could buy ? packs."]}, {"k": "eq", "rows": ["Noor could buy ? packs."]}]}
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["Noor could buy ? packs."]}]], "write": [{"k": "eq", "rows": ["Noor could buy ? packs."]}, {"k": "eq", "rows": ["Noor could buy ? packs."]}, {"k": "eq", "rows": ["Noor could buy ? packs."]}, {"k": "eq", "rows": ["Noor could buy 6 packs.", "Noor could buy 7 packs.", "Noor could buy 8 packs."]}]}
  },
  "youdo-9": {
   "goal": "We find: 2 ways that work.",

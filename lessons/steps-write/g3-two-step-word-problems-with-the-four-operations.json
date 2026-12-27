@@ -2232,7 +2232,7 @@
    "2, 3 or 4 toys."
   ],
   "answer": "1, 2, 3 or 4 toys.",
-  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["? toys"]}]], "write": [{"k": "eq", "rows": ["? toys"]}, {"k": "eq", "rows": ["? toys"]}, {"k": "eq", "rows": ["? toys"]}, {"k": "eq", "rows": ["? toys"]}]}
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["? toys"]}]], "write": [{"k": "eq", "rows": ["? toys"]}, {"k": "eq", "rows": ["? toys"]}, {"k": "eq", "rows": ["? toys"]}, {"k": "eq", "rows": ["1 toy", "2 toys", "3 toys", "4 toys"]}]}
  },
  "exit-0": {
   "goal": "We find: how many dates are left.",

@@ -356,7 +356,7 @@
    "Mona could make 4 numbers."
   ],
   "answer": "Mona could make 4 numbers. 2,241, 3,141, 3,231 and 3,240.",
-  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["?"]}]], "write": [{"k": "eq", "rows": ["?"]}, {"k": "eq", "rows": ["?"]}, {"k": "eq", "rows": ["?"]}, {"k": "eq", "rows": ["?"]}, {"k": "eq", "rows": ["?"]}]}
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["?"]}]], "write": [{"k": "eq", "rows": ["?"]}, {"k": "eq", "rows": ["?"]}, {"k": "eq", "rows": ["?"]}, {"k": "eq", "rows": ["?"]}, {"k": "eq", "rows": ["2,241 or 3,141", "3,231 or 3,240"]}]}
  },
  "warm-0": {
   "goal": "We find: 9 × 4 = ?",

@@ -460,6 +460,6 @@
    "18, 23 and 28."
   ],
   "answer": "13, 18, 23 and 28.",
-  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["? ÷ 5"]}]], "write": [{"k": "eq", "rows": ["? ÷ 5"]}, {"k": "eq", "rows": ["? ÷ 5"]}, {"k": "eq", "rows": ["? ÷ 5"]}, {"k": "eq", "rows": ["? ÷ 5"]}]}
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["? ÷ 5"]}]], "write": [{"k": "eq", "rows": ["? ÷ 5"]}, {"k": "eq", "rows": ["? ÷ 5"]}, {"k": "eq", "rows": ["? ÷ 5"]}, {"k": "eq", "rows": ["13 ÷ 5", "18 ÷ 5", "23 ÷ 5", "28 ÷ 5"]}]}
  }
 }

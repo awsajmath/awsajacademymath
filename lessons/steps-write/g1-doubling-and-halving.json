@@ -457,6 +457,6 @@
    "7, 8 or 9."
   ],
   "answer": "6, 7, 8 and 9. Double 5 is 10, not more.",
-  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["My number could be ?."]}]], "write": [{"k": "eq", "rows": ["My number could be ?."]}, {"k": "eq", "rows": ["My number could be ?."]}, {"k": "eq", "rows": ["My number could be ?."]}, {"k": "eq", "rows": ["My number could be ?."]}, {"k": "eq", "rows": ["My number could be ?."]}]}
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["My number could be ?."]}]], "write": [{"k": "eq", "rows": ["My number could be ?."]}, {"k": "eq", "rows": ["My number could be ?."]}, {"k": "eq", "rows": ["My number could be ?."]}, {"k": "eq", "rows": ["My number could be ?."]}, {"k": "eq", "rows": ["My number could be 6.", "My number could be 7.", "My number could be 8.", "My number could be 9."]}]}
  }
 }

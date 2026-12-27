@@ -174,7 +174,7 @@
    "8 or 10 more girls."
   ],
   "answer": "2, 4, 6, 8 or 10 more girls.",
-  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["? more girls than boys"]}]], "write": [{"k": "eq", "rows": ["? more girls than boys"]}, {"k": "eq", "rows": ["? more girls than boys"]}, {"k": "eq", "rows": ["? more girls than boys"]}, {"k": "eq", "rows": ["? more girls than boys"]}]}
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["? more girls than boys"]}]], "write": [{"k": "eq", "rows": ["? more girls than boys"]}, {"k": "eq", "rows": ["? more girls than boys"]}, {"k": "eq", "rows": ["? more girls than boys"]}, {"k": "eq", "rows": ["2 more girls than boys", "4 more girls than boys", "6 more girls than boys", "8 more girls than boys"]}]}
  },
  "warm-1": {
   "asks": {"n": 3, "1": "We go down 5. How many more after we reach 0?"},

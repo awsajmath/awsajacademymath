@@ -471,6 +471,6 @@
    "The numerators are 5, 6 and 7."
   ],
   "answer": "5, 6 and 7. 4 tenths is equal to 40%.",
-  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["40% < ?/10 < 0.8"]}]], "write": [{"k": "eq", "rows": ["40% < ?/10 < 0.8"]}, {"k": "eq", "rows": ["40% < ?/10 < 0.8"]}, {"k": "eq", "rows": ["40% < ?/10 < 0.8"]}, {"k": "eq", "rows": ["40% < ?/10 < 0.8"]}]}
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["40% < ?/10 < 0.8"]}]], "write": [{"k": "eq", "rows": ["40% < ?/10 < 0.8"]}, {"k": "eq", "rows": ["40% < ?/10 < 0.8"]}, {"k": "eq", "rows": ["40% < ?/10 < 0.8"]}, {"k": "eq", "rows": ["40% < 5/10 < 0.8", "40% < 6/10 < 0.8", "40% < 7/10 < 0.8"]}]}
  }
 }

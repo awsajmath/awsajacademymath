@@ -243,7 +243,7 @@
    "6, 7, 8 and 9."
   ],
   "answer": "5, 6, 7, 8 and 9. With 4, the product is 568.",
-  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["1?2 × 4 > 600"]}]], "write": [{"k": "eq", "rows": ["1?2 × 4 > 600"]}, {"k": "eq", "rows": ["1?2 × 4 > 600"]}, {"k": "eq", "rows": ["1?2 × 4 > 600"]}, {"k": "eq", "rows": ["1?2 × 4 > 600"]}]}
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["1?2 × 4 > 600"]}]], "write": [{"k": "eq", "rows": ["1?2 × 4 > 600"]}, {"k": "eq", "rows": ["1?2 × 4 > 600"]}, {"k": "eq", "rows": ["1?2 × 4 > 600"]}, {"k": "eq", "rows": ["152 × 4 > 600", "162 × 4 > 600", "172 × 4 > 600", "182 × 4 > 600"]}]}
  },
  "youdo-7": {
   "goal": "We find: 2 ways that work.",

@@ -590,6 +590,6 @@
    "6, 7, 8 and 9 work."
   ],
   "answer": "6, 7, 8 and 9. 52 is less than 58.",
-  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["?2 > 58"]}]], "write": [{"k": "eq", "rows": ["?2 > 58"]}, {"k": "eq", "rows": ["?2 > 58"]}, {"k": "eq", "rows": ["?2 > 58"]}, {"k": "eq", "rows": ["?2 > 58"]}]}
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["?2 > 58"]}]], "write": [{"k": "eq", "rows": ["?2 > 58"]}, {"k": "eq", "rows": ["?2 > 58"]}, {"k": "eq", "rows": ["?2 > 58"]}, {"k": "eq", "rows": ["62 > 58", "72 > 58", "82 > 58", "92 > 58"]}]}
  }
 }

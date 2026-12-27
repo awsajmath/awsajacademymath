@@ -465,7 +465,7 @@
    "4, 5 and 6."
   ],
   "answer": "3, 4, 5 and 6. With 2, no whole is broken.",
-  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["3 2/7 − ?/7"]}]], "write": [{"k": "eq", "rows": ["3 2/7 − ?/7"]}, {"k": "eq", "rows": ["3 2/7 − ?/7"]}, {"k": "eq", "rows": ["3 2/7 − ?/7"]}, {"k": "eq", "rows": ["3 2/7 − ?/7"]}]}
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["3 2/7 − ?/7"]}]], "write": [{"k": "eq", "rows": ["3 2/7 − ?/7"]}, {"k": "eq", "rows": ["3 2/7 − ?/7"]}, {"k": "eq", "rows": ["3 2/7 − ?/7"]}, {"k": "eq", "rows": ["3 2/7 − 3/7", "3 2/7 − 4/7", "3 2/7 − 5/7", "3 2/7 − 6/7"]}]}
  },
  "youdo-7": {
   "goal": "We decide: is 5 1/8 − 3/8 more than 5?",

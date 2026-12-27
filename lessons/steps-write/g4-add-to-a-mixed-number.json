@@ -410,6 +410,6 @@
    "The numerators are 1, 2 and 3."
   ],
   "answer": "1, 2 and 3. With 4, the total is exactly 2.",
-  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["1 1/2 + ?/8 < 2"]}]], "write": [{"k": "eq", "rows": ["1 1/2 + ?/8 < 2"]}, {"k": "eq", "rows": ["1 1/2 + ?/8 < 2"]}, {"k": "eq", "rows": ["1 1/2 + ?/8 < 2"]}, {"k": "eq", "rows": ["1 1/2 + ?/8 < 2"]}]}
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["1 1/2 + ?/8 < 2"]}]], "write": [{"k": "eq", "rows": ["1 1/2 + ?/8 < 2"]}, {"k": "eq", "rows": ["1 1/2 + ?/8 < 2"]}, {"k": "eq", "rows": ["1 1/2 + ?/8 < 2"]}, {"k": "eq", "rows": ["1 1/2 + 1/8 < 2", "1 1/2 + 2/8 < 2", "1 1/2 + 3/8 < 2"]}]}
  }
 }

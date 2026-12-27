@@ -684,6 +684,6 @@
    "0, 1 and 2 work."
   ],
   "answer": "0, 1 and 2. 3 tens 8 ones is 38.",
-  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["3 tens 2 ones > ? tens 8 ones"]}]], "write": [{"k": "eq", "rows": ["3 tens 2 ones > ? tens 8 ones"]}, {"k": "eq", "rows": ["3 tens 2 ones > ? tens 8 ones"]}, {"k": "eq", "rows": ["3 tens 2 ones > ? tens 8 ones"]}, {"k": "eq", "rows": ["3 tens 2 ones > ? tens 8 ones"]}]}
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["3 tens 2 ones > ? tens 8 ones"]}]], "write": [{"k": "eq", "rows": ["3 tens 2 ones > ? tens 8 ones"]}, {"k": "eq", "rows": ["3 tens 2 ones > ? tens 8 ones"]}, {"k": "eq", "rows": ["3 tens 2 ones > ? tens 8 ones"]}, {"k": "eq", "rows": ["3 tens 2 ones > 0 tens 8 ones", "3 tens 2 ones > 1 ten 8 ones", "3 tens 2 ones > 2 tens 8 ones"]}]}
  }
 }

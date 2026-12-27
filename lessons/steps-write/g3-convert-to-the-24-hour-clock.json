@@ -311,7 +311,7 @@
    "19:45 and 20:45."
   ],
   "answer": "18:45, 19:45 and 20:45.",
-  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["?"]}]], "write": [{"k": "eq", "rows": ["?"]}, {"k": "eq", "rows": ["?"]}, {"k": "eq", "rows": ["?"]}, {"k": "eq", "rows": ["?"]}]}
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["?"]}]], "write": [{"k": "eq", "rows": ["?"]}, {"k": "eq", "rows": ["?"]}, {"k": "eq", "rows": ["?"]}, {"k": "eq", "rows": ["18:45", "19:45", "20:45"]}]}
  },
  "youdo-7": {
   "asks": {"n": 4, "2": "What time do we get if we add 12?"},

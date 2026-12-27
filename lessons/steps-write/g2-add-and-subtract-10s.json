@@ -264,7 +264,7 @@
    "20, 30 or 40."
   ],
   "answer": "QR 10, QR 20, QR 30 and QR 40.",
-  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["QR 257 − QR ? > QR 210"]}]], "write": [{"k": "eq", "rows": ["QR 257 − QR ? > QR 210"]}, {"k": "eq", "rows": ["QR 257 − QR ? > QR 210"]}, {"k": "eq", "rows": ["QR 257 − QR ? > QR 210"]}, {"k": "eq", "rows": ["QR 257 − QR ? > QR 210"]}]}
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["QR 257 − QR ? > QR 210"]}]], "write": [{"k": "eq", "rows": ["QR 257 − QR ? > QR 210"]}, {"k": "eq", "rows": ["QR 257 − QR ? > QR 210"]}, {"k": "eq", "rows": ["QR 257 − QR ? > QR 210"]}, {"k": "eq", "rows": ["QR 257 − QR 10 > QR 210", "QR 257 − QR 20 > QR 210", "QR 257 − QR 30 > QR 210", "QR 257 − QR 40 > QR 210"]}]}
  },
  "exit-1": {
   "goal": "We find: 694 − 70, and the digits that stay the same.",

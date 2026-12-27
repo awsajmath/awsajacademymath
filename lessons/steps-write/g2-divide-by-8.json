@@ -439,6 +439,6 @@
    "40, 48 and 56."
   ],
   "answer": "32, 40, 48 and 56.",
-  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["? ÷ 8"]}]], "write": [{"k": "eq", "rows": ["? ÷ 8"]}, {"k": "eq", "rows": ["? ÷ 8"]}, {"k": "eq", "rows": ["? ÷ 8"]}, {"k": "eq", "rows": ["? ÷ 8"]}]}
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["? ÷ 8"]}]], "write": [{"k": "eq", "rows": ["? ÷ 8"]}, {"k": "eq", "rows": ["? ÷ 8"]}, {"k": "eq", "rows": ["? ÷ 8"]}, {"k": "eq", "rows": ["32 ÷ 8", "40 ÷ 8", "48 ÷ 8", "56 ÷ 8"]}]}
  }
 }
