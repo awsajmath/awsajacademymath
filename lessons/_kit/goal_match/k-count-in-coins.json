@@ -1,0 +1,825 @@
+{
+ "id": "K_Count_in_coins",
+ "module": "k_count_in_coins",
+ "gap": "The Exit asked only for 10 dh coins, and the I Do showed only 5 dh coins. The goal is also 5s and 10s.",
+ "new": {
+  "exit-0": {
+   "item": "dict(wide=True, prompt=\"Count the coins in each row. Find the totals.\", svg=svg.stack(kcoins(5, 5, 5, 5, 5, gap=22), kcoins(10, 10, 10, 10, 10, gap=20), gap=30), work=AN(kfr(\"Top: {B} dh\") + kfr(\"Bottom: {B} dh\"), \"25\", \"50\"), a=\"25 dirhams · 50 dirhams\")",
+   "g": {
+    "intro": "In this problem we count 5 dh coins. Then we count 10 dh coins.",
+    "teach": "Read the coin. Count 5 dh coins in 5s. Count 10 dh coins in 10s.",
+    "how": [
+     "Top row: count in 5s. 5, 10, 15, 20, 25.",
+     "Bottom row: count in 10s. 10, 20, 30, 40, 50.",
+     "Write the last number of each count."
+    ],
+    "say": "5 dh coins: / I count *in 5s*. [25] dirhams. | 10 dh coins: / I count *in 10s*. [50] dirhams.",
+    "tier": "2 coins of 5 dh first: 5, 10.",
+    "watch": "Writing 5 and 5 (counts the coins). Response: “How much is 1 coin?”",
+    "concrete": [
+     "Put 5 paper 5 dh coins in a row.",
+     "Touch each one: 5, 10, 15, 20, 25.",
+     "Do it with 5 paper 10 dh coins: 10 to 50."
+    ],
+    "visual": [
+     "Write 5, 10, 15, 20, 25 under the top row.",
+     "Write 10, 20, 30, 40, 50 under the bottom row."
+    ],
+    "words": "What does the coin say? So we count in ...?",
+    "best": [
+     {
+      "k": "coins",
+      "coins": [
+       5,
+       5,
+       5,
+       5,
+       5,
+       10,
+       10,
+       10,
+       10,
+       10
+      ]
+     },
+     {
+      "k": "numberline",
+      "from": 0,
+      "to": 25,
+      "labels": "all",
+      "step": 5,
+      "jumps": [
+       [
+        0,
+        5,
+        "+5"
+       ],
+       [
+        5,
+        10,
+        "+5"
+       ],
+       [
+        10,
+        15,
+        "+5"
+       ],
+       [
+        15,
+        20,
+        "+5"
+       ],
+       [
+        20,
+        25,
+        "+5"
+       ]
+      ]
+     },
+     {
+      "k": "numberline",
+      "from": 0,
+      "to": 50,
+      "labels": "all",
+      "step": 10,
+      "jumps": [
+       [
+        0,
+        10,
+        "+10"
+       ],
+       [
+        10,
+        20,
+        "+10"
+       ],
+       [
+        20,
+        30,
+        "+10"
+       ],
+       [
+        30,
+        40,
+        "+10"
+       ],
+       [
+        40,
+        50,
+        "+10"
+       ]
+      ]
+     }
+    ]
+   },
+   "g3": {
+    "say": "Show me what you learned today.",
+    "ask": "How much are the 5 dh coins? The 10 dh coins?",
+    "right": "25 dirhams · 50 dirhams",
+    "mistake": "Writes 5 and 5: counts the coins, not the dirhams."
+   },
+   "steps": {
+    "goal": "We find: the total of each row.",
+    "steps": [
+     "The top coins say 5. Count in 5s: 5, 10, 15, 20, 25.",
+     "The bottom coins say 10. Count in 10s: 10, 20, 30, 40, 50.",
+     "So the 5 dh coins are 25 dirhams. The 10 dh coins are 50 dirhams."
+    ],
+    "why": "5 coins each time, but a 10 dh coin is worth more.",
+    "say": [
+     "I count in 5s: 25.",
+     "I count in 10s: 50."
+    ],
+    "answer": "25 dirhams and 50 dirhams.",
+    "keep": [
+     {
+      "k": "own",
+      "marks": [
+       [
+        "t",
+        33,
+        82,
+        "5",
+        "b",
+        24
+       ],
+       [
+        "t",
+        109,
+        82,
+        "10",
+        "b",
+        24
+       ],
+       [
+        "t",
+        185,
+        82,
+        "15",
+        "b",
+        24
+       ],
+       [
+        "t",
+        261,
+        82,
+        "20",
+        "b",
+        24
+       ],
+       [
+        "t",
+        337,
+        82,
+        "25",
+        "b",
+        24
+       ]
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "t",
+        33,
+        82,
+        "5",
+        "b",
+        24
+       ],
+       [
+        "t",
+        109,
+        82,
+        "10",
+        "b",
+        24
+       ],
+       [
+        "t",
+        185,
+        82,
+        "15",
+        "b",
+        24
+       ],
+       [
+        "t",
+        261,
+        82,
+        "20",
+        "b",
+        24
+       ],
+       [
+        "t",
+        337,
+        82,
+        "25",
+        "b",
+        24
+       ],
+       [
+        "t",
+        33,
+        184,
+        "10",
+        "b",
+        24
+       ],
+       [
+        "t",
+        109,
+        184,
+        "20",
+        "b",
+        24
+       ],
+       [
+        "t",
+        185,
+        184,
+        "30",
+        "b",
+        24
+       ],
+       [
+        "t",
+        261,
+        184,
+        "40",
+        "b",
+        24
+       ],
+       [
+        "t",
+        337,
+        184,
+        "50",
+        "b",
+        24
+       ]
+      ],
+      "crop": [
+       0,
+       0,
+       372,
+       206
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "ring",
+        310,
+        69,
+        54,
+        28,
+        "r"
+       ],
+       [
+        "ring",
+        310,
+        171,
+        54,
+        28,
+        "r"
+       ],
+       [
+        "t",
+        33,
+        82,
+        "5",
+        "b",
+        24
+       ],
+       [
+        "t",
+        109,
+        82,
+        "10",
+        "b",
+        24
+       ],
+       [
+        "t",
+        185,
+        82,
+        "15",
+        "b",
+        24
+       ],
+       [
+        "t",
+        261,
+        82,
+        "20",
+        "b",
+        24
+       ],
+       [
+        "t",
+        337,
+        82,
+        "25",
+        "b",
+        24
+       ],
+       [
+        "t",
+        33,
+        184,
+        "10",
+        "b",
+        24
+       ],
+       [
+        "t",
+        109,
+        184,
+        "20",
+        "b",
+        24
+       ],
+       [
+        "t",
+        185,
+        184,
+        "30",
+        "b",
+        24
+       ],
+       [
+        "t",
+        261,
+        184,
+        "40",
+        "b",
+        24
+       ],
+       [
+        "t",
+        337,
+        184,
+        "50",
+        "b",
+        24
+       ]
+      ],
+      "crop": [
+       0,
+       0,
+       372,
+       206
+      ]
+     }
+    ],
+    "pic": {
+     "first": true,
+     "see": []
+    }
+   },
+   "line": "Counts 5 dh coins in 5s and 10 dh coins in 10s.",
+   "materials": "5 paper 5 dh coins, 5 paper 10 dh coins",
+   "show": [
+    "25",
+    "50"
+   ]
+  },
+  "ido-0": {
+   "item": "dict(wide=True, prompt=\"Count the coins in each row. Find the totals.\", svg=svg.stack(row_track(6, 5, show=2), row_track(6, 10, show=2), gap=26), work=AN(kfr(\"Top: {B} dh\") + kfr(\"Bottom: {B} dh\"), \"30\", \"60\"), a=\"30 dirhams · 60 dirhams\", notes=\"DO: Touch each coin. SAY: “These coins are 5 dirhams. I count in 5s: 5, 10, 15, 20, 25, 30.” “These coins are 10 dirhams. I count in 10s: 10, 20, 30, 40, 50, 60.”\")",
+   "g": {
+    "intro": "In this problem we count 5 dh coins in 5s and 10 dh coins in 10s.",
+    "teach": "The coin tells us how to count. The last number is the total.",
+    "how": [
+     "Read the top coins: 5. Count in 5s to 30.",
+     "Read the bottom coins: 10. Count in 10s to 60.",
+     "Write each total."
+    ],
+    "say": "Each coin is 5 dirhams, / so I count *in 5s*. [30]. | Each coin is 10 dirhams, / so I count *in 10s*. [60].",
+    "tier": "1 row first: the 5 dh coins.",
+    "watch": "Saying 6. Response: “6 coins. How much is each coin?”",
+    "concrete": [
+     "Put 6 paper 5 dh coins in a row. Count in 5s.",
+     "Put 6 paper 10 dh coins in a row. Count in 10s.",
+     "Say the last number: the total."
+    ],
+    "visual": [
+     "Point to each coin and its box.",
+     "Write the next count in each box.",
+     "Circle the last number in each row."
+    ],
+    "words": "What does the coin say? So I count in ...",
+    "best": [
+     {
+      "k": "coins",
+      "coins": [
+       5,
+       5,
+       5,
+       5,
+       5,
+       5,
+       10,
+       10,
+       10,
+       10,
+       10,
+       10
+      ]
+     },
+     {
+      "k": "numberline",
+      "from": 0,
+      "to": 30,
+      "labels": "all",
+      "step": 5,
+      "jumps": [
+       [
+        0,
+        5,
+        "+5"
+       ],
+       [
+        5,
+        10,
+        "+5"
+       ],
+       [
+        10,
+        15,
+        "+5"
+       ],
+       [
+        15,
+        20,
+        "+5"
+       ],
+       [
+        20,
+        25,
+        "+5"
+       ],
+       [
+        25,
+        30,
+        "+5"
+       ]
+      ]
+     },
+     {
+      "k": "numberline",
+      "from": 0,
+      "to": 60,
+      "labels": "all",
+      "step": 10,
+      "jumps": [
+       [
+        0,
+        10,
+        "+10"
+       ],
+       [
+        10,
+        20,
+        "+10"
+       ],
+       [
+        20,
+        30,
+        "+10"
+       ],
+       [
+        30,
+        40,
+        "+10"
+       ],
+       [
+        40,
+        50,
+        "+10"
+       ],
+       [
+        50,
+        60,
+        "+10"
+       ]
+      ]
+     }
+    ]
+   },
+   "g3": {
+    "say": "The coin tells me how to count.",
+    "ask": "Do I count in 5s or in 10s?",
+    "right": "30 dirhams · 60 dirhams",
+    "mistake": "Says 6: counts the coins, not the dirhams."
+   },
+   "steps": {
+    "goal": "We find: the total of each row.",
+    "steps": [
+     "Read the top coins: 5 dh. Count in 5s.",
+     "5, 10, 15, 20, 25, 30. The last number is the total.",
+     "Read the bottom coins: 10 dh. Count in 10s: 10, 20, 30, 40, 50, 60.",
+     "So the 5 dh coins are 30 dirhams. The 10 dh coins are 60 dirhams."
+    ],
+    "why": "6 coins each time, but a 10 dh coin is worth more.",
+    "say": [
+     "I count in 5s: 30.",
+     "I count in 10s: 60."
+    ],
+    "answer": "30 dirhams and 60 dirhams.",
+    "keep": [
+     {
+      "k": "own",
+      "marks": [
+       [
+        "ring",
+        1,
+        3,
+        64,
+        64,
+        "r"
+       ]
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "t",
+        154,
+        107,
+        "15",
+        "b",
+        24
+       ],
+       [
+        "t",
+        214,
+        107,
+        "20",
+        "b",
+        24
+       ],
+       [
+        "t",
+        274,
+        107,
+        "25",
+        "b",
+        24
+       ],
+       [
+        "t",
+        334,
+        107,
+        "30",
+        "b",
+        24
+       ]
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "t",
+        154,
+        107,
+        "15",
+        "b",
+        24
+       ],
+       [
+        "t",
+        214,
+        107,
+        "20",
+        "b",
+        24
+       ],
+       [
+        "t",
+        274,
+        107,
+        "25",
+        "b",
+        24
+       ],
+       [
+        "t",
+        334,
+        107,
+        "30",
+        "b",
+        24
+       ],
+       [
+        "ring",
+        1,
+        165,
+        66,
+        64,
+        "r"
+       ],
+       [
+        "t",
+        154,
+        269,
+        "30",
+        "b",
+        24
+       ],
+       [
+        "t",
+        214,
+        269,
+        "40",
+        "b",
+        24
+       ],
+       [
+        "t",
+        274,
+        269,
+        "50",
+        "b",
+        24
+       ],
+       [
+        "t",
+        334,
+        269,
+        "60",
+        "b",
+        24
+       ]
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "t",
+        154,
+        107,
+        "15",
+        "b",
+        24
+       ],
+       [
+        "t",
+        214,
+        107,
+        "20",
+        "b",
+        24
+       ],
+       [
+        "t",
+        274,
+        107,
+        "25",
+        "b",
+        24
+       ],
+       [
+        "t",
+        334,
+        107,
+        "30",
+        "b",
+        24
+       ],
+       [
+        "t",
+        154,
+        269,
+        "30",
+        "b",
+        24
+       ],
+       [
+        "t",
+        214,
+        269,
+        "40",
+        "b",
+        24
+       ],
+       [
+        "t",
+        274,
+        269,
+        "50",
+        "b",
+        24
+       ],
+       [
+        "t",
+        334,
+        269,
+        "60",
+        "b",
+        24
+       ],
+       [
+        "ring",
+        302,
+        80,
+        64,
+        56,
+        "r"
+       ],
+       [
+        "ring",
+        302,
+        242,
+        64,
+        56,
+        "r"
+       ]
+      ]
+     }
+    ],
+    "pic": {
+     "first": true,
+     "see": []
+    }
+   },
+   "materials": "6 paper 5 dh coins, 6 paper 10 dh coins",
+   "show": [
+    "30",
+    "60"
+   ],
+   "draw": [
+    [
+     "t",
+     154,
+     107,
+     "15",
+     "r",
+     24
+    ],
+    [
+     "t",
+     214,
+     107,
+     "20",
+     "r",
+     24
+    ],
+    [
+     "t",
+     274,
+     107,
+     "25",
+     "r",
+     24
+    ],
+    [
+     "t",
+     334,
+     107,
+     "30",
+     "r",
+     24
+    ],
+    [
+     "t",
+     154,
+     269,
+     "30",
+     "r",
+     24
+    ],
+    [
+     "t",
+     214,
+     269,
+     "40",
+     "r",
+     24
+    ],
+    [
+     "t",
+     274,
+     269,
+     "50",
+     "r",
+     24
+    ],
+    [
+     "t",
+     334,
+     269,
+     "60",
+     "r",
+     24
+    ]
+   ]
+  }
+ }
+}

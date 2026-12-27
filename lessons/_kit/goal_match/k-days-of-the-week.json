@@ -1,0 +1,219 @@
+{
+ "id": "K_Days_of_the_week",
+ "module": "k_days_of_the_week",
+ "gap": "The goal is to say the days in order. The Exit asked only for tomorrow.",
+ "new": {
+  "exit-0": {
+   "item": "dict(wide=True, prompt=\"Say the days in order. Circle the missing day.\", svg=wstrip(n=5, blanks=(3,), s=104), work=choices([\"Friday\", \"Wednesday\", \"Saturday\"]), a=\"Wednesday\")",
+   "g": {
+    "intro": "In this problem we say the days in order. Then we find the missing day.",
+    "teach": "The days always come in the same order. After Tuesday comes Wednesday.",
+    "how": [
+     "Point and say: Sunday, Monday, Tuesday.",
+     "Say the next day: Wednesday.",
+     "Check: Thursday comes after it. Circle Wednesday."
+    ],
+    "say": "Sunday, Monday, Tuesday, / [Wednesday], Thursday. | [Wednesday] is *missing*.",
+    "tier": "3 days first: Sunday, Monday, what is next?",
+    "watch": "Circling Friday or Saturday. Response: “Say the days from Sunday. Stop at the gap.”",
+    "concrete": [
+     "Lay 7 day cards in order, Sunday first.",
+     "Turn over the card after Tuesday.",
+     "Say the days. Say the hidden day too."
+    ],
+    "visual": [
+     "Point to each day on the slide.",
+     "Say all 5 days in order.",
+     "Point to the gap. Say that day."
+    ],
+    "words": "Say the days. What comes after Tuesday?",
+    "best": [
+     {
+      "k": "sequencecards",
+      "cards": [
+       "Sunday",
+       "Monday",
+       "Tuesday",
+       "Wednesday",
+       "Thursday",
+       "Friday",
+       "Saturday"
+      ],
+      "mode": "week",
+      "find": "Wednesday"
+     },
+     {
+      "k": "calendar",
+      "month": "November",
+      "start": "Sunday",
+      "days": 30,
+      "highlight": [
+       3,
+       4,
+       5
+      ],
+      "weekStart": "Sunday",
+      "label": "Calendar: Tuesday, Wednesday, Thursday"
+     },
+     {
+      "k": "numcards",
+      "from": 1,
+      "to": 7
+     }
+    ]
+   },
+   "g3": {
+    "say": "Show me what you learned today.",
+    "ask": "Say the days. Which day is missing?",
+    "right": "Says the days in order. Wednesday",
+    "mistake": "Circles Friday: does not say the days from Sunday."
+   },
+   "steps": {
+    "goal": "We find: the missing day.",
+    "steps": [
+     "Say the days from Sunday: Sunday, Monday, Tuesday ...",
+     "Look after the gap: Thursday.",
+     "Which day comes after Tuesday and before Thursday?",
+     "So the missing day is Wednesday. Circle Wednesday."
+    ],
+    "why": "The days always come in the same order.",
+    "say": [
+     "Sunday, Monday, Tuesday.",
+     "Wednesday, Thursday.",
+     "Wednesday is missing."
+    ],
+    "answer": "Wednesday",
+    "keep": [
+     {
+      "k": "own",
+      "marks": [
+       [
+        "ring",
+        4,
+        4,
+        104,
+        66,
+        "r"
+       ],
+       [
+        "ring",
+        108,
+        4,
+        104,
+        66,
+        "r"
+       ],
+       [
+        "ring",
+        212,
+        4,
+        104,
+        66,
+        "r"
+       ]
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "ring",
+        420,
+        4,
+        104,
+        66,
+        "r"
+       ]
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "ring",
+        212,
+        4,
+        104,
+        66,
+        "r"
+       ],
+       [
+        "ring",
+        420,
+        4,
+        104,
+        66,
+        "r"
+       ],
+       [
+        "arrow",
+        264,
+        -10,
+        368,
+        -10,
+        "b"
+       ],
+       [
+        "t",
+        316,
+        -34,
+        "next day",
+        "b",
+        26
+       ]
+      ],
+      "crop": [
+       0,
+       -54,
+       528,
+       130
+      ]
+     },
+     [
+      {
+       "k": "own",
+       "marks": [
+        [
+         "t",
+         368,
+         37,
+         "Wed",
+         "b",
+         28
+        ]
+       ]
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "opt",
+         [
+          "Friday",
+          [
+           "Wednesday",
+           "now"
+          ],
+          "Saturday"
+         ]
+        ]
+       ]
+      }
+     ]
+    ],
+    "pic": {
+     "first": true,
+     "see": []
+    }
+   },
+   "line": "Says the days in order and finds Wednesday.",
+   "materials": "7 day cards",
+   "show": [
+    "Wed"
+   ],
+   "pick": [
+    1
+   ]
+  }
+ }
+}

@@ -1,0 +1,11 @@
+{
+ "id": "PK_Visualise_from_different_positions",
+ "module": "pk_visualise_from_different_positions",
+ "gap": "A You Do asked for the top view: not the goal, and no I Do shows it. Now students practice what they can see from one side.",
+ "swap": [
+  [
+   "youdo-2",
+   "youdo-1"
+  ]
+ ]
+}

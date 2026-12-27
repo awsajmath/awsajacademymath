@@ -1,0 +1,197 @@
+{
+ "id": "K_Compose_shapes",
+ "module": "k_compose_shapes",
+ "gap": "We Do 4 and You Do 5 and 7 ask students to cut a shape with 1 line. No I Do showed it.",
+ "new": {
+  "ido-1": {
+   "item": "dict(wide=True, prompt=\"Draw 1 line. Make 2 rectangles the same. Count the pieces.\", svg=tiles([(rect(0, 0, 2, 1), \"white\"), (rect(2, 0, 2, 1), \"white\")], cell=90, mode=\"outline\", out=rect(0, 0, 4, 1)), work=fr(\"{S} pieces\"), a=\"1 line down the middle · 2 pieces\", notes=\"Find the middle of the long side. Draw 1 straight line down. Touch each piece and count: 1, 2. Then say it the other way: 2 small rectangles join and make 1 large rectangle.\")",
+   "g": {
+    "intro": "In this problem we cut a rectangle into 2 smaller rectangles.",
+    "teach": "1 line makes 2 pieces. The 2 pieces join and make the large rectangle.",
+    "how": [
+     "Find the middle of the long side.",
+     "Draw 1 straight line down.",
+     "Touch each piece. Count: 1, 2."
+    ],
+    "say": "I draw 1 *line*. | I see [2] pieces. | 2 small rectangles / make 1 [large] rectangle.",
+    "tier": "Fold a paper rectangle first. Open it. Look at the line.",
+    "watch": "Counting 3 (counts the line). Response: “Count the pieces, not the line.”",
+    "concrete": [
+     "Fold a long paper rectangle in the middle. Open it.",
+     "Cut on the fold. Count: 2 pieces.",
+     "Join the 2 pieces again: 1 large rectangle."
+    ],
+    "visual": [
+     "Point to the middle of the top side.",
+     "Draw 1 line down to the other side.",
+     "Number the pieces 1 and 2."
+    ],
+    "words": "Where is the middle? How many pieces now?",
+    "best": [
+     {
+      "k": "partition",
+      "shape": "rectangle",
+      "parts": 2
+     },
+     {
+      "k": "patternblocks",
+      "pieces": [
+       "square",
+       "square"
+      ],
+      "outline": "rectangle"
+     },
+     {
+      "k": "shapes2d",
+      "shapes": [
+       "rectangle"
+      ]
+     }
+    ]
+   },
+   "g3": {
+    "say": "I find the middle. I draw 1 line.",
+    "ask": "How many pieces do I have now?",
+    "right": "1 line down the middle. 2 pieces.",
+    "mistake": "Counts 3: counts the line too."
+   },
+   "steps": {
+    "goal": "We find: where to draw the line, and how many pieces.",
+    "steps": [
+     "Find the middle of the top side and the bottom side.",
+     "Draw 1 straight line down.",
+     "Touch each piece. Count: 1, 2.",
+     "So there are 2 pieces. They join and make the large rectangle. Write 2."
+    ],
+    "why": "1 line cuts the rectangle into 2 smaller rectangles.",
+    "say": [
+     "I draw 1 line.",
+     "I see 2 pieces.",
+     "They join and make 1 rectangle."
+    ],
+    "answer": "1 line down the middle. 2 pieces.",
+    "keep": [
+     {
+      "k": "own",
+      "marks": [
+       [
+        "dot",
+        190,
+        10,
+        "r"
+       ],
+       [
+        "dot",
+        190,
+        100,
+        "r"
+       ]
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "line",
+        190,
+        10,
+        190,
+        100,
+        "r"
+       ]
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "line",
+        190,
+        10,
+        190,
+        100,
+        "r"
+       ],
+       [
+        "t",
+        100,
+        55,
+        "1",
+        "b",
+        40
+       ],
+       [
+        "t",
+        280,
+        55,
+        "2",
+        "b",
+        40
+       ]
+      ]
+     },
+     {
+      "k": "gk",
+      "p": [
+       [
+        "row",
+        [
+         "rect",
+         [
+          "",
+          "",
+          "",
+          ""
+         ],
+         {
+          "r": 1.6,
+          "t": "1"
+         }
+        ],
+        [
+         "rect",
+         [
+          "",
+          "",
+          "",
+          ""
+         ],
+         {
+          "r": 1.6,
+          "t": "2"
+         }
+        ],
+        {
+         "gap": 4
+        }
+       ],
+       [
+        "eq",
+        "{b:2} pieces",
+        40
+       ]
+      ]
+     }
+    ],
+    "pic": {
+     "first": true,
+     "see": []
+    }
+   },
+   "materials": "1 long paper rectangle, scissors",
+   "show": [
+    "2"
+   ],
+   "draw": [
+    [
+     "line",
+     190,
+     10,
+     190,
+     100,
+     "r"
+    ]
+   ]
+  }
+ }
+}

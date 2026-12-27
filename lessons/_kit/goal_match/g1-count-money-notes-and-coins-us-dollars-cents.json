@@ -1,0 +1,285 @@
+{
+ "id": "G1_Count_money_notes_and_coins",
+ "module": "g1_count_money_notes_and_coins",
+ "gap": "You Do 4 and 5 have dirhams left after QR 1. No I Do showed how to count and write them.",
+ "new": {
+  "ido-1": {
+   "item": "dict(prompt=\"How much money?\", svg=C(5000, 500, 25, 25, 25, 25, 10, per=4), work=AN(fr(QD), \"56\", \"10\"), a=\"QR 56 and 10 dh\", notes=\"Notes: 50, 55. 4 coins of 25 dh: 25, 50, 75, 100 dh, so QR 1. Count on: 56. 10 dh is left. QR 56 and 10 dh.\")",
+   "g": {
+    "intro": "In this problem 1 coin is left after we make QR 1.",
+    "teach": "4 coins of 25 dh make 100 dh. That is QR 1. The 10 dh coin is left, so we write it as 10 dh.",
+    "how": [
+     "Notes: 50, 55.",
+     "Coins: 25, 50, 75, 100 dh. That is QR 1.",
+     "Count on: QR 56.",
+     "10 dh is left. Write QR 56 and 10 dh."
+    ],
+    "say": "*Notes first*: 50, 55. / 25, 50, 75, 100 dh / make QR 1. | It is [QR 56]. / [10 dh] is left.",
+    "tier": "Fewer: QR 55 and 4 coins of 25 dh first (QR 56). Then add the 10 dh coin.",
+    "watch": "Writing QR 57 (counts the 10 dh coin as QR 1). Response: “Is 10 dh enough to make QR 1?”",
+    "concrete": [
+     "Lay out play money like the slide. Count the notes: 50, 55.",
+     "Put the 4 coins of 25 dh on a QR 1 mat.",
+     "The 10 dh coin stays off the mat."
+    ],
+    "visual": [
+     "Circle the 4 coins of 25 dh: QR 1.",
+     "Write QR 55 and QR 1 is QR 56.",
+     "Point to the coin that is left: 10 dh."
+    ],
+    "words": "Do the coins make QR 1? Which coin is left?",
+    "best": [
+     {
+      "k": "coins",
+      "bills": [
+       50,
+       5
+      ],
+      "coins": [
+       25,
+       25,
+       25,
+       25,
+       10
+      ]
+     },
+     {
+      "k": "numberline",
+      "from": 0,
+      "to": 100,
+      "step": 25,
+      "jumps": [
+       [
+        0,
+        25,
+        "+25"
+       ],
+       [
+        25,
+        50,
+        "+25"
+       ],
+       [
+        50,
+        75,
+        "+25"
+       ],
+       [
+        75,
+        100,
+        "+25"
+       ]
+      ]
+     },
+     {
+      "k": "partwhole",
+      "whole": "QR 56 and 10 dh",
+      "parts": [
+       "QR 56",
+       "10 dh"
+      ]
+     }
+    ]
+   },
+   "g3": {
+    "say": "Notes first. Make QR 1 with the coins. Then look for coins that are left.",
+    "ask": "Which coin is left?",
+    "right": "QR 56 and 10 dh",
+    "mistake": "Writes QR 57: counts the 10 dh coin as QR 1."
+   },
+   "steps": {
+    "goal": "We find: how much money in all.",
+    "steps": [
+     "Count on the notes: QR 50, QR 55.",
+     "Count the 25 dh coins: 25, 50, 75, 100 dh.",
+     "100 dh is QR 1. QR 55 and QR 1 is QR 56.",
+     "So 10 dh is left. The total is QR 56 and 10 dh."
+    ],
+    "why": "100 dh is QR 1. 10 dh is not enough for 1 more riyal.",
+    "say": [
+     "Notes first: QR 55.",
+     "4 coins make QR 1.",
+     "10 dh is left.",
+     "It is QR 56 and 10 dh."
+    ],
+    "answer": "The total is QR 56 and 10 dh.",
+    "keep": [
+     {
+      "k": "gk",
+      "p": [
+       [
+        "row",
+        [
+         "mon",
+         [
+          "n50"
+         ],
+         {
+          "lab": "QR 50"
+         }
+        ],
+        [
+         "mon",
+         [
+          "n5"
+         ],
+         {
+          "lab": "QR 55"
+         }
+        ],
+        {
+         "gap": 30
+        }
+       ]
+      ]
+     },
+     {
+      "k": "gk",
+      "p": [
+       [
+        "row",
+        [
+         "mon",
+         [
+          "c25"
+         ],
+         {
+          "lab": "25"
+         }
+        ],
+        [
+         "mon",
+         [
+          "c25"
+         ],
+         {
+          "lab": "50"
+         }
+        ],
+        [
+         "mon",
+         [
+          "c25"
+         ],
+         {
+          "lab": "75"
+         }
+        ],
+        [
+         "mon",
+         [
+          "c25"
+         ],
+         {
+          "lab": "100"
+         }
+        ],
+        {
+         "gap": 18
+        }
+       ]
+      ]
+     },
+     {
+      "k": "gk",
+      "p": [
+       [
+        "row",
+        [
+         "mon",
+         [
+          "c25",
+          "c25",
+          "c25",
+          "c25"
+         ]
+        ],
+        [
+         "t",
+         "=",
+         "k",
+         40
+        ],
+        [
+         "mon",
+         [
+          "n1"
+         ]
+        ],
+        {
+         "gap": 24
+        }
+       ],
+       [
+        "eq",
+        "QR 55 + QR 1 = QR 56",
+        34
+       ]
+      ]
+     },
+     {
+      "k": "gk",
+      "p": [
+       [
+        "row",
+        [
+         "mon",
+         [
+          "n50"
+         ],
+         {
+          "lab": "QR 50"
+         }
+        ],
+        [
+         "mon",
+         [
+          "n5"
+         ],
+         {
+          "lab": "QR 55"
+         }
+        ],
+        [
+         "mon",
+         [
+          "n1"
+         ],
+         {
+          "lab": "QR 56"
+         }
+        ],
+        [
+         "mon",
+         [
+          "c10"
+         ],
+         {
+          "lab": "10 dh"
+         }
+        ],
+        {
+         "gap": 24
+        }
+       ],
+       [
+        "eq",
+        "{b:QR 56} and {b:10 dh}",
+        36
+       ]
+      ]
+     }
+    ],
+    "pic": {
+     "first": true,
+     "see": []
+    }
+   },
+   "materials": "Play money: QR 50, QR 5, 4 coins of 25 dh, 1 coin of 10 dh",
+   "show": [
+    "56",
+    "10"
+   ]
+  }
+ }
+}

@@ -1,32 +1,32 @@
 {
  "id": "G1_Compare_mass",
  "module": "g1_compare_mass",
- "gap": "The Exit asked only for the heavier object, and asked students to explain why. No I Do shows how to explain. The goal is heavier or lighter.",
+ "gap": "The Exit asked only for the heavier object. The goal is heavier or lighter. No I Do shows how to finish “I know because ___.”",
  "new": {
   "exit-0": {
-   "item": "dict(wide=True, prompt=\"Look at the scale. Circle the words.\", svg=W(__import__(\"defs._yb49\", fromlist=[\"balance\"]).balance(\"cup\", \"book\", \"right\", W=360)), work='<p class=\"frame\">Cup: <span class=\"pick\">heavier</span> <span class=\"pick\">lighter</span></p><p class=\"frame\">Book: <span class=\"pick\">heavier</span> <span class=\"pick\">lighter</span></p>', a=\"The cup is lighter. The book is heavier.\")",
+   "item": "dict(wide=True, prompt=\"Circle the word. Explain why.\", svg=W(__import__(\"defs._yb49\", fromlist=[\"balance\"]).balance(\"cup\", \"book\", \"right\", W=360)), work='<p class=\"frame\">The cup is <span class=\"pick\">heavier</span> <span class=\"pick\">lighter</span> than the book.</p>' + fr(\"I know because ___.\"), a=\"lighter; its side is up\")",
    "g": {
-    "intro": "In this problem we read a scale.",
-    "teach": "The side that is down is heavier. The side that is up is lighter.",
+    "intro": "In this problem we read a scale and say why.",
+    "teach": "The side that is up is lighter. The scale gives us the reason.",
     "how": [
-     "Find the side that is up: the cup.",
+     "Find the cup. Its side is up.",
      "Up is lighter. Circle lighter.",
-     "Find the side that is down: the book.",
-     "Down is heavier. Circle heavier."
+     "Say why: its side is up."
     ],
-    "say": "The cup side is *up*. / The cup is [lighter]. | The book side is *down*. / The book is [heavier].",
-    "tier": "Point first: which side is down? Then circle for the book.",
-    "watch": "Circling heavier for the cup. Response: “Is the cup side up or down?”",
+    "say": "The cup is [lighter] / than the book. | I know *because* / its side is [up].",
+    "tier": "Point first: which side is up? Then circle the word.",
+    "watch": "Writing “it is small”. Response: “Look at the scale, not the size. Is its side up or down?”",
     "concrete": [
      "Hold a cup in one hand and a book in the other.",
      "Feel which hand goes down.",
-     "Put them on a real scale."
+     "Put them on a real scale. Say which side is up."
     ],
     "visual": [
-     "Draw an arrow up by the cup. Write “lighter”.",
-     "Draw an arrow down by the book. Write “heavier”."
+     "Draw an arrow up by the cup.",
+     "Draw an arrow down by the book.",
+     "Write “up” next to “because”."
     ],
-    "words": "Down is heavier. Up is lighter.",
+    "words": "Up is lighter. The side that is up is my reason.",
     "best": [
      {
       "k": "scale",
@@ -91,24 +91,24 @@
    },
    "g3": {
     "say": "Show me what you learned today on your own.",
-    "ask": "Which side is up? Which side is down?",
-    "right": "cup: lighter · book: heavier",
-    "mistake": "Circles heavier for the cup because its side is up."
+    "ask": "Is the cup side up or down?",
+    "right": "lighter; its side is up",
+    "mistake": "Circles lighter because the cup is small: uses size, not the scale."
    },
    "steps": {
-    "goal": "We decide: which is heavier and which is lighter?",
+    "goal": "We decide: is the cup heavier or lighter? How do we know?",
     "steps": [
-     "Look at the scale. Down is heavier. Up is lighter.",
-     "The cup side is up. The cup is lighter.",
-     "The book side is down. The book is heavier.",
-     "So circle lighter for the cup and heavier for the book."
+     "Look at the scale. The cup side is up.",
+     "Up is lighter, so the cup is lighter.",
+     "Now say why. Use the scale: its side is up.",
+     "So circle lighter. I know because its side is up."
     ],
-    "why": "The heavier side goes down.",
+    "why": "The lighter side goes up. The heavier side goes down.",
     "say": [
-     "The cup is up: lighter.",
-     "The book is down: heavier."
+     "The cup is lighter than the book.",
+     "I know because its side is up."
     ],
-    "answer": "The cup is lighter. The book is heavier.",
+    "answer": "The cup is lighter. I know because its side is up.",
     "keep": [
      {
       "k": "own",
@@ -122,26 +122,10 @@
         "b"
        ],
        [
-        "arrow",
-        342,
-        112,
-        342,
-        170,
-        "b"
-       ],
-       [
         "t",
         30,
         30,
         "up",
-        "b",
-        26
-       ],
-       [
-        "t",
-        322,
-        80,
-        "down",
         "b",
         26
        ]
@@ -176,6 +160,215 @@
        ]
       ]
      },
+     [
+      {
+       "k": "own",
+       "marks": [
+        [
+         "arrow",
+         18,
+         125,
+         18,
+         67,
+         "b"
+        ],
+        [
+         "t",
+         30,
+         30,
+         "up",
+         "b",
+         26
+        ]
+       ],
+       "h": 230
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "t",
+         "because its side is ?",
+         "b",
+         26
+        ]
+       ]
+      }
+     ],
+     [
+      {
+       "k": "own",
+       "marks": [
+        [
+         "arrow",
+         18,
+         125,
+         18,
+         67,
+         "b"
+        ],
+        [
+         "t",
+         75,
+         30,
+         "lighter",
+         "r",
+         28
+        ]
+       ],
+       "h": 230
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "opt",
+         [
+          "heavier",
+          [
+           "lighter",
+           "now"
+          ]
+         ],
+         {
+          "per": 2
+         }
+        ],
+        [
+         "t",
+         "because its side is up",
+         "b",
+         26
+        ]
+       ]
+      }
+     ]
+    ],
+    "pic": {
+     "first": true,
+     "see": []
+    },
+    "boxes": [
+     "its side is up"
+    ]
+   },
+   "line": "Reads the scale and gives the reason: its side is up.",
+   "materials": "1 cup, 1 book, 1 balance",
+   "pick": [
+    1
+   ],
+   "show": [
+    "its side is up"
+   ]
+  },
+  "ido-2": {
+   "item": "dict(wide=True, prompt=\"Cup: 2 cubes. Can: 4 cubes. Circle the word. Explain why.\", svg=W(__import__(\"defs._yb49\", fromlist=[\"balance\"]).balance(\"cup\", \"can\", \"right\", W=360)), work='<p class=\"frame\">The can is <span class=\"pick\">heavier</span> <span class=\"pick\">lighter</span> than the cup.</p>' + fr(\"I know because ___.\"), a=\"heavier; its side is down\", notes=\"THINK ALOUD: “The can side is down, so the can is heavier.” Finish the sentence aloud: “I know because its side is down.” Check with the cubes: 4 cubes is more than 2 cubes.\")",
+   "g": {
+    "intro": "In this problem we compare 2 objects and say why.",
+    "teach": "The can side is down, so the can is heavier. The cubes say the same: 4 is more than 2.",
+    "how": [
+     "Find the can. Its side is down.",
+     "Down is heavier. Circle heavier.",
+     "Say why: “I know because its side is down.”",
+     "Check: 4 cubes is more than 2 cubes."
+    ],
+    "say": "The can is [heavier] / than the cup. | I know *because* / its side is [down].",
+    "tier": "Partly done: say “I know because its side is ___.” Student says up or down.",
+    "watch": "Saying “because it is big”. Response: “Look at the scale. Which side is down?”",
+    "concrete": [
+     "Put a cup and a can on a real balance.",
+     "Point to the side that is down: the can.",
+     "Build towers of 2 and 4 cubes. 4 is more."
+    ],
+    "visual": [
+     "Draw an arrow down by the can.",
+     "Write “heavier” over the can.",
+     "Write “down” next to “because”."
+    ],
+    "words": "Its side is down. That is how I know.",
+    "best": [
+     {
+      "k": "scale",
+      "mode": "balance",
+      "left": [
+       "cup"
+      ],
+      "right": [
+       "cube",
+       "cube",
+       "cube",
+       "cube"
+      ],
+      "label": "Scale: cup, and 4 cubes for the can"
+     },
+     {
+      "k": "cube",
+      "towers": [
+       2,
+       4
+      ]
+     },
+     {
+      "k": "barmodel",
+      "mode": "compare",
+      "bars": [
+       {
+        "label": "can",
+        "value": 4
+       },
+       {
+        "label": "cup",
+        "value": 2
+       }
+      ],
+      "diff": "?",
+      "unit": "cubes",
+      "answer": 2
+     }
+    ]
+   },
+   "g3": {
+    "say": "I look at the scale. Then I say how I know.",
+    "ask": "Which side is down?",
+    "right": "heavier; its side is down",
+    "mistake": "Says it is heavier because it is bigger: uses size, not the scale."
+   },
+   "steps": {
+    "goal": "We decide: is the can heavier or lighter? How do we know?",
+    "steps": [
+     "Look at the scale. The can side is down.",
+     "Down is heavier, so the can is heavier.",
+     "Check with cubes: 4 cubes is more than 2 cubes.",
+     "So circle heavier. I know because its side is down."
+    ],
+    "why": "The heavier side goes down. More cubes is more mass.",
+    "say": [
+     "The can is heavier than the cup.",
+     "I know because its side is down."
+    ],
+    "answer": "The can is heavier. I know because its side is down.",
+    "keep": [
+     {
+      "k": "own",
+      "marks": [
+       [
+        "arrow",
+        342,
+        112,
+        342,
+        170,
+        "b"
+       ],
+       [
+        "t",
+        322,
+        80,
+        "down",
+        "b",
+        26
+       ]
+      ]
+     },
      {
       "k": "own",
       "marks": [
@@ -205,17 +398,59 @@
        ]
       ]
      },
+     {
+      "k": "gk",
+      "p": [
+       [
+        "row",
+        [
+         "cu",
+         [
+          [
+           2,
+           "b"
+          ]
+         ],
+         {
+          "per": 2,
+          "lab": "cup: 2 cubes"
+         }
+        ],
+        [
+         "cu",
+         [
+          [
+           4,
+           "r"
+          ]
+         ],
+         {
+          "per": 4,
+          "lab": "can: 4 cubes"
+         }
+        ],
+        {
+         "gap": 50
+        }
+       ],
+       [
+        "eq",
+        "4 > 2",
+        40
+       ]
+      ]
+     },
      [
       {
        "k": "own",
        "marks": [
         [
-         "t",
-         75,
-         30,
-         "lighter",
-         "r",
-         28
+         "arrow",
+         342,
+         112,
+         342,
+         170,
+         "b"
         ],
         [
          "t",
@@ -234,21 +469,6 @@
         [
          "opt",
          [
-          "cup:",
-          "heavier",
-          [
-           "lighter",
-           "now"
-          ]
-         ],
-         {
-          "per": 3
-         }
-        ],
-        [
-         "opt",
-         [
-          "book:",
           [
            "heavier",
            "now"
@@ -256,19 +476,33 @@
           "lighter"
          ],
          {
-          "per": 3
+          "per": 2
          }
+        ],
+        [
+         "t",
+         "because its side is down",
+         "b",
+         26
         ]
        ]
       }
      ]
+    ],
+    "pic": {
+     "first": true,
+     "see": []
+    },
+    "boxes": [
+     "its side is down"
     ]
    },
-   "line": "Reads the scale: up is lighter, down is heavier.",
-   "materials": "1 cup, 1 book, 1 balance",
+   "materials": "1 cup, 1 can, 6 cubes, 1 balance",
    "pick": [
-    1,
-    2
+    0
+   ],
+   "show": [
+    "its side is down"
    ]
   }
  }

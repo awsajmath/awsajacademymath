@@ -1,0 +1,202 @@
+{
+ "id": "PK_Explore_height",
+ "module": "pk_explore_height",
+ "gap": "No We Do or You Do asked for short. They asked for taller and the same height, which is the next lesson.",
+ "swap": [
+  [
+   "youdo-2",
+   "youdo-1"
+  ]
+ ],
+ "new": {
+  "wedo-1": {
+   "item": "dict(prompt=\"Find the short tower.\", svg=heights([(\"tower\", 6, LBLU), (\"tower\", 3, RED)], gap=90), work=\"\", a=\"the red tower. “The red tower is short.”\", notes=\"Build 2 real towers of 6 and 3 cubes. ASK: 'Which tower does not reach up high?' A child points. All say: 'The red tower is short.' ASK: 'And the blue tower?' (tall)\")",
+   "g": {
+    "intro": "In this problem we find the short tower.",
+    "teach": "Short does not reach up high. The red tower is short.",
+    "how": [
+     "Look from the bottom to the top.",
+     "Find the one that stops first.",
+     "Say: “The red tower is short.”"
+    ],
+    "say": "*Short* does not / reach up high. | The [red] tower / is short.",
+    "tier": "2 real towers: 1 cube and 6 cubes. Ask, which is short?",
+    "watch": "Saying “small”. Response: “It does not reach up high. For height we say short.”",
+    "concrete": [
+     "Build a tower of 6 and a tower of 3.",
+     "Stand them side by side.",
+     "Put a hand on top of each. The low hand is on the short one."
+    ],
+    "visual": [
+     "Draw a line across the top of each tower.",
+     "Point to the low line: short."
+    ],
+    "words": "Which tower stops first?",
+    "best": [
+     {
+      "k": "unitmeasure",
+      "mode": "height",
+      "unit": "cubes",
+      "items": [
+       {
+        "name": "blue",
+        "len": 6,
+        "color": "blue"
+       },
+       {
+        "name": "red",
+        "len": 3,
+        "color": "red"
+       }
+      ]
+     },
+     {
+      "k": "matchline",
+      "a": 6,
+      "b": 3,
+      "mode": "towers"
+     },
+     {
+      "k": "cube",
+      "towers": [
+       6,
+       3
+      ]
+     }
+    ]
+   },
+   "g3": {
+    "say": "Look at the 2 towers.",
+    "ask": "Which tower is short?",
+    "right": "the red tower",
+    "mistake": "Picks the blue tower: it is tall."
+   },
+   "steps": {
+    "goal": "We find: the short tower.",
+    "steps": [
+     "Look at the 2 towers.",
+     "Go up. Which one stops first?",
+     "So the red tower is short."
+    ],
+    "why": "A short thing does not reach up high.",
+    "say": [
+     "Blue reaches up high.",
+     "Red stops first.",
+     "The red tower is short."
+    ],
+    "answer": "The red tower is short.",
+    "keep": [
+     {
+      "k": "own",
+      "marks": [
+       [
+        "line",
+        68,
+        30,
+        130,
+        30,
+        "o"
+       ],
+       [
+        "line",
+        68,
+        150,
+        130,
+        150,
+        "o"
+       ]
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "line",
+        68,
+        30,
+        130,
+        30,
+        "o"
+       ],
+       [
+        "line",
+        68,
+        150,
+        130,
+        150,
+        "o"
+       ],
+       [
+        "arrow",
+        99,
+        258,
+        99,
+        154,
+        "o"
+       ]
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "ring",
+        130,
+        138,
+        64,
+        142,
+        "b"
+       ]
+      ]
+     }
+    ],
+    "pic": {
+     "first": true,
+     "see": []
+    }
+   },
+   "draw": [
+    [
+     "ring",
+     130,
+     138,
+     64,
+     142,
+     "r"
+    ]
+   ],
+   "materials": "9 cubes"
+  },
+  "exit-0": {
+   "item": "dict(OLD, a=\"tall: the green tower; short: the yellow tower. “The green tower is tall. The yellow tower is short.”\")",
+   "fix": [
+    [
+     "Use tall and short; build a taller tower and say why it is taller.",
+     "Tall reaches up high. Short does not."
+    ],
+    [
+     "Says tall and short correctly and builds a taller tower.",
+     "Says tall and short correctly."
+    ]
+   ],
+   "draw": [
+    [
+     "t",
+     100,
+     60,
+     "tall",
+     "r",
+     28
+    ],
+    [
+     "t",
+     184,
+     176,
+     "short",
+     "r",
+     28
+    ]
+   ]
+  }
+ }
+}

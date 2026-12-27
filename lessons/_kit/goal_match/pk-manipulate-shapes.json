@@ -1,0 +1,682 @@
+{
+ "id": "PK_Manipulate_shapes",
+ "module": "pk_manipulate_shapes",
+ "gap": "The goal is slide, turn and flip. The Exit asked only for a turn, and no You Do needed a flip.",
+ "new": {
+  "exit-0": {
+   "item": "dict(wide=True, prompt=\"Make the roof. Say how you move each shape.\", svg=side(pic([P(rect(0, 1, 4, 1.1), \"#f6e3c5\"), P(rect(0.72, 1.35, 0.56, 0.75), \"#8a5a2b\"), P(rect(2.7, 1.3, 0.6, 0.45), \"#cfe8ff\"), P([(0, 1), (2, 1), (1, 0)], PINK, kind=\"gap\"), P([(p[0] * 2 + 1, p[1] * 2) for p in PARA_F], TEAL, kind=\"gap\")], u=86), draw([P([(0, 0), (2, 0), (1, 1)], PINK)], u=86), draw([P(PARA, TEAL)], u=172), gap=36, write=True), work=\"\", a=\"Turn the triangle. Flip the blue shape.\")",
+   "g": {
+    "intro": "In this problem we move 2 shapes to make the roof.",
+    "teach": "Turn a shape or flip it over to make it fit. It is still the same shape.",
+    "how": [
+     "Look at the 2 spaces.",
+     "Turn the triangle: its point goes up.",
+     "Flip the blue shape over.",
+     "Say how you moved each one."
+    ],
+    "say": "I *turn* or *flip* / to make it fit. | I [turn] the triangle. / I [flip] the blue shape.",
+    "tier": "Do the triangle only. Turn it until it fits.",
+    "watch": "Turning the blue shape again and again. Response: “Flip it over.”",
+    "concrete": [
+     "Use real shapes and the house.",
+     "Turn the triangle. Put it in.",
+     "Flip the blue shape like a pancake. Put it in."
+    ],
+    "visual": [
+     "Point to the triangle space: the point is up.",
+     "Point to the blue space: it leans the other way.",
+     "Draw both shapes in the roof."
+    ],
+    "words": "How do you move it: turn or flip? (A flip works for the triangle too.)",
+    "best": [
+     {
+      "k": "shapes2d",
+      "shapes": [
+       "triangle",
+       "parallelogram"
+      ],
+      "task": {
+       "t": "fit",
+       "space": [
+        [
+         [
+          200,
+          30
+         ],
+         [
+          310,
+          130
+         ],
+         [
+          90,
+          130
+         ]
+        ],
+        [
+         [
+          330,
+          30
+         ],
+         [
+          458.1,
+          30
+         ],
+         [
+          511.2,
+          130
+         ],
+         [
+          383.1,
+          130
+         ]
+        ]
+       ],
+       "pieces": [
+        {
+         "o": {
+          "n": "triangle",
+          "c": "pink",
+          "rot": 0,
+          "ky": 0.525
+         },
+         "R": 110,
+         "at": [
+          170,
+          250
+         ],
+         "to": [
+          200,
+          80
+         ],
+         "r0": 180,
+         "rot": 0,
+         "how": "turn",
+         "say": "so its point is up"
+        },
+        {
+         "o": {
+          "n": "parallelogram",
+          "c": "blue",
+          "rot": 0,
+          "as": "blue shape"
+         },
+         "R": 90.6,
+         "at": [
+          450,
+          250
+         ],
+         "to": [
+          420.6,
+          80
+         ],
+         "how": "flip",
+         "kx": -1,
+         "say": "so it leans the other way"
+        }
+       ],
+       "s0": "Look at the 2 spaces.",
+       "res": "the roof",
+       "last": "We made {}",
+       "why": "The triangle turned around. The blue shape flipped over.",
+       "echo": "I <b>turn</b> the triangle. I <b>flip</b> the blue shape.",
+       "lab": "We make",
+       "free": 1
+      }
+     },
+     {
+      "k": "tangram",
+      "task": {
+       "t": "fit",
+       "space": [
+        [
+         [
+          200,
+          30
+         ],
+         [
+          310,
+          130
+         ],
+         [
+          90,
+          130
+         ]
+        ],
+        [
+         [
+          330,
+          30
+         ],
+         [
+          458.1,
+          30
+         ],
+         [
+          511.2,
+          130
+         ],
+         [
+          383.1,
+          130
+         ]
+        ]
+       ],
+       "pieces": [
+        {
+         "o": {
+          "n": "triangle",
+          "c": "pink",
+          "rot": 0,
+          "ky": 0.525
+         },
+         "R": 110,
+         "at": [
+          170,
+          250
+         ],
+         "to": [
+          200,
+          80
+         ],
+         "r0": 180,
+         "rot": 0,
+         "how": "turn",
+         "say": "so its point is up"
+        },
+        {
+         "o": {
+          "n": "parallelogram",
+          "c": "blue",
+          "rot": 0,
+          "as": "blue shape"
+         },
+         "R": 90.6,
+         "at": [
+          450,
+          250
+         ],
+         "to": [
+          420.6,
+          80
+         ],
+         "how": "flip",
+         "kx": -1,
+         "say": "so it leans the other way"
+        }
+       ],
+       "s0": "Look at the 2 spaces.",
+       "res": "the roof",
+       "last": "We made {}",
+       "why": "The triangle turned around. The blue shape flipped over.",
+       "echo": "I <b>turn</b> the triangle. I <b>flip</b> the blue shape.",
+       "lab": "We make",
+       "free": 1
+      }
+     }
+    ]
+   },
+   "g3": {
+    "say": "Make the roof with the 2 shapes.",
+    "ask": "How do you move each shape?",
+    "right": "Turn the triangle. Flip the blue shape.",
+    "mistake": "Turns the blue shape: it still leans the wrong way."
+   },
+   "steps": {
+    "goal": "We find: how to move each shape to make the roof.",
+    "steps": [
+     "Look at the 2 spaces in the roof.",
+     "The point is down. Turn the triangle.",
+     "The blue shape leans the wrong way. Flip it.",
+     "So put both in. The roof is done!"
+    ],
+    "why": "A turn or a flip changes the way a shape points. It is still the same shape.",
+    "say": [
+     "Turn the triangle.",
+     "Flip the blue shape.",
+     "Now they fit."
+    ],
+    "answer": "Turn the triangle. Flip the blue shape. Then they fit the roof.",
+    "keep": [
+     {
+      "k": "own",
+      "crop": [
+       -6,
+       -6,
+       906,
+       209
+      ],
+      "marks": [
+       [
+        "path",
+        "M8 94L180 94L94 8Z",
+        "y"
+       ],
+       [
+        "path",
+        "M94 8L266 8L352 94L180 94Z",
+        "y"
+       ]
+      ]
+     },
+     {
+      "k": "own",
+      "crop": [
+       -6,
+       -6,
+       906,
+       209
+      ],
+      "marks": [
+       [
+        "fill",
+        398,
+        50,
+        184,
+        96,
+        "w"
+       ],
+       [
+        "paint",
+        "M404 141.3L576 141.3L490 55.3Z",
+        "r",
+        1
+       ],
+       [
+        "t",
+        490,
+        172,
+        "turn",
+        "r",
+        28
+       ]
+      ]
+     },
+     {
+      "k": "own",
+      "crop": [
+       -6,
+       -6,
+       906,
+       209
+      ],
+      "marks": [
+       [
+        "fill",
+        398,
+        50,
+        184,
+        96,
+        "w"
+       ],
+       [
+        "paint",
+        "M404 141.3L576 141.3L490 55.3Z",
+        "r",
+        1
+       ],
+       [
+        "fill",
+        622,
+        50,
+        270,
+        96,
+        "w"
+       ],
+       [
+        "paint",
+        "M628 55.3L800 55.3L886 141.3L714 141.3Z",
+        "b",
+        1
+       ],
+       [
+        "t",
+        757,
+        172,
+        "flip",
+        "b",
+        28
+       ]
+      ]
+     },
+     {
+      "k": "own",
+      "crop": [
+       -6,
+       -6,
+       906,
+       209
+      ],
+      "marks": [
+       [
+        "fill",
+        398,
+        50,
+        184,
+        96,
+        "w"
+       ],
+       [
+        "fill",
+        622,
+        50,
+        270,
+        96,
+        "w"
+       ],
+       [
+        "paint",
+        "M8 94L180 94L94 8Z",
+        "r",
+        1
+       ],
+       [
+        "paint",
+        "M94 8L266 8L352 94L180 94Z",
+        "b",
+        1
+       ],
+       [
+        "arrow",
+        560,
+        98,
+        370,
+        60,
+        "o"
+       ]
+      ]
+     }
+    ],
+    "pic": {
+     "first": true,
+     "see": []
+    }
+   },
+   "materials": "real tangram pieces, a paper house",
+   "line": "Says turn for the triangle and flip for the blue shape.",
+   "draw": [
+    [
+     "paint",
+     "M8 94L180 94L94 8Z",
+     "r",
+     1
+    ],
+    [
+     "paint",
+     "M94 8L266 8L352 94L180 94Z",
+     "b",
+     1
+    ],
+    [
+     "t",
+     490,
+     172,
+     "turn",
+     "r",
+     28
+    ],
+    [
+     "t",
+     757,
+     172,
+     "flip",
+     "r",
+     28
+    ]
+   ]
+  },
+  "youdo-1": {
+   "item": "dict(stars=1, prompt=\"Circle the shape you flip to fit.\", svg=stack(pic([P([(p[0] * 2, p[1] * 2) for p in PARA_F], TEAL, kind=\"gap\")], u=80), side(*[frame(s, pad=10) for s in (shp(\"circle\", 80), draw([P(PARA, TEAL)], u=160), shp(\"square\", 76))], gap=20), gap=26, write=True), a=\"the blue shape in the middle: flip it over, then it fits\")",
+   "g": {
+    "intro": "In this problem we find the shape we flip to fit.",
+    "teach": "The space leans one way. The blue shape leans the other way. Flip it over.",
+    "how": [
+     "Look at the space: it leans.",
+     "Find the shape that leans.",
+     "Circle it.",
+     "Flip a real piece to fit."
+    ],
+    "say": "It leans / the other way. | I [flip] it over. / Now it [fits].",
+    "tier": "Give only the blue shape. Flip it like a pancake.",
+    "watch": "Circling the square. Response: “Does the square lean?”",
+    "concrete": [
+     "Hold the blue shape over the space.",
+     "Turn it: it does not fit.",
+     "Flip it over: it fits."
+    ],
+    "visual": [
+     "Trace the space with a finger.",
+     "Trace the blue shape: it leans the other way.",
+     "Circle it."
+    ],
+    "words": "Which shape leans? How will it fit?",
+    "best": [
+     {
+      "k": "shapes2d",
+      "shapes": [
+       "circle",
+       "parallelogram",
+       "square"
+      ],
+      "task": {
+       "t": "fit",
+       "space": [
+        [
+         [
+          256,
+          30
+         ],
+         [
+          384.1,
+          30
+         ],
+         [
+          437.2,
+          130
+         ],
+         [
+          309.1,
+          130
+         ]
+        ]
+       ],
+       "pieces": [
+        {
+         "o": "circle yellow",
+         "R": 42,
+         "at": [
+          100,
+          235
+         ]
+        },
+        {
+         "o": {
+          "n": "parallelogram",
+          "c": "blue",
+          "rot": 0,
+          "as": "blue shape"
+         },
+         "R": 90.6,
+         "at": [
+          320,
+          235
+         ],
+         "to": [
+          346.6,
+          80
+         ],
+         "how": "flip",
+         "kx": -1
+        },
+        {
+         "o": "square orange",
+         "R": 42,
+         "at": [
+          540,
+          235
+         ]
+        }
+       ],
+       "look": "4 sides and it leans",
+       "why": "A flip turns the shape over. Now it leans the other way.",
+       "echo": "I <b>flip</b> the shape to fit."
+      }
+     },
+     {
+      "k": "tangram",
+      "task": {
+       "t": "fit",
+       "space": [
+        [
+         [
+          256,
+          30
+         ],
+         [
+          384.1,
+          30
+         ],
+         [
+          437.2,
+          130
+         ],
+         [
+          309.1,
+          130
+         ]
+        ]
+       ],
+       "pieces": [
+        {
+         "o": "circle yellow",
+         "R": 42,
+         "at": [
+          100,
+          235
+         ]
+        },
+        {
+         "o": {
+          "n": "parallelogram",
+          "c": "blue",
+          "rot": 0,
+          "as": "blue shape"
+         },
+         "R": 90.6,
+         "at": [
+          320,
+          235
+         ],
+         "to": [
+          346.6,
+          80
+         ],
+         "how": "flip",
+         "kx": -1
+        },
+        {
+         "o": "square orange",
+         "R": 42,
+         "at": [
+          540,
+          235
+         ]
+        }
+       ],
+       "look": "4 sides and it leans",
+       "why": "A flip turns the shape over. Now it leans the other way.",
+       "echo": "I <b>flip</b> the shape to fit."
+      }
+     }
+    ]
+   },
+   "g3": {
+    "say": "Look at the space. It leans.",
+    "ask": "Which shape do you flip to fit?",
+    "right": "The blue shape in the middle.",
+    "mistake": "Circles the square: it does not lean."
+   },
+   "steps": {
+    "goal": "We find: the shape we flip to fit.",
+    "steps": [
+     "Look at the space. It leans.",
+     "Which shape leans too?",
+     "So circle the blue shape. Flip it to fit."
+    ],
+    "why": "A flip turns the shape over. Now it leans the other way.",
+    "say": [
+     "This one leans too.",
+     "Flip it over.",
+     "Now it fits."
+    ],
+    "answer": "The blue shape in the middle. Flip it over, and it fits.",
+    "keep": [
+     {
+      "k": "own",
+      "marks": [
+       [
+        "path",
+        "M161 8L321 8L401 88L241 88Z",
+        "y"
+       ]
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "path",
+        "M161 8L321 8L401 88L241 88Z",
+        "y"
+       ],
+       [
+        "path",
+        "M241 141L401 141L321 221L161 221Z",
+        "y"
+       ]
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "paint",
+        "M161 8L321 8L401 88L241 88Z",
+        "b",
+        1
+       ],
+       [
+        "ring",
+        146,
+        123,
+        276,
+        117,
+        "b"
+       ]
+      ]
+     }
+    ],
+    "pic": {
+     "first": true,
+     "see": []
+    }
+   },
+   "materials": "real tangram pieces",
+   "draw": [
+    [
+     "paint",
+     "M161 8L321 8L401 88L241 88Z",
+     "b",
+     1
+    ],
+    [
+     "ring",
+     146,
+     123,
+     276,
+     117,
+     "r"
+    ]
+   ]
+  }
+ }
+}

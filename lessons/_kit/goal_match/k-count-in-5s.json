@@ -1,0 +1,407 @@
+{
+ "id": "K_Count_in_5s",
+ "module": "k_count_in_5s",
+ "gap": "The Exit fills a number track, but the I Do had no track. We Do 3 counted back in 5s, which is not in the goal.",
+ "new": {
+  "ido-0": {
+   "item": "dict(OLD, prompt=\"Count the fingers in 5s. Write the missing numbers.\", svg=__import__(\"defs._k_w09\", fromlist=[\"_w\"])._w(__import__(\"svg\").stack(hands(4, s=0.8, gap=6), trk([5, None, 15, None], cell=96, h=66, fs=34), gap=6)), a=\"10, 20\", notes=\"1 hand is 5. Point to each hand and to the box under it: 5, 10, 15, 20.\")",
+   "g": {
+    "intro": "In this problem we count hands in 5s on a track.",
+    "teach": "1 more hand is 5 more: 5, 10, 15, 20.",
+    "how": [
+     "1 hand: 5.",
+     "2 hands: 5 more is 10. Write 10.",
+     "3 hands: 15.",
+     "4 hands: 5 more is 20. Write 20."
+    ],
+    "say": "Each hand is *5* fingers. | Count in 5s: / 5, [10], 15, [20].",
+    "tier": "First task: count 2 hands: 5, 10.",
+    "watch": "Writing 6 (counts 1 more). Response: “1 more hand is 5 more.”",
+    "concrete": [
+     "4 students each hold up 1 hand.",
+     "Touch each hand: 5, 10, 15, 20.",
+     "Put a number card under each hand."
+    ],
+    "visual": [
+     "Draw 4 boxes in a row.",
+     "Write 5 in the first box.",
+     "Add 5 each time."
+    ],
+    "words": "1 hand is 5. What is 5 more?",
+    "best": [
+     {
+      "k": "fingers",
+      "n": 5
+     },
+     {
+      "k": "numberline",
+      "from": 0,
+      "to": 20,
+      "step": 5,
+      "jumps": [
+       [
+        0,
+        5,
+        "+5"
+       ],
+       [
+        5,
+        10,
+        "+5"
+       ],
+       [
+        10,
+        15,
+        "+5"
+       ],
+       [
+        15,
+        20,
+        "+5"
+       ]
+      ]
+     },
+     {
+      "k": "countingstick",
+      "step": 5,
+      "from": 0,
+      "ask": [
+       2,
+       4
+      ]
+     }
+    ]
+   },
+   "g3": {
+    "say": "Each hand is 5. Count with me.",
+    "ask": "What comes after 5? What comes after 15?",
+    "right": "10 and 20",
+    "mistake": "Writes 6: counts 1 more, not 5 more."
+   },
+   "steps": {
+    "goal": "We find: the missing numbers when we count in 5s.",
+    "steps": [
+     "Each hand has 5 fingers. 1 hand is 5.",
+     "2 hands: 5 more than 5 is 10.",
+     "3 hands: 15. It is there.",
+     "4 hands: 5 more than 15 is 20.",
+     "So the missing numbers are 10 and 20."
+    ],
+    "why": "Each new hand is 5 more.",
+    "say": [
+     "Each hand is 5.",
+     "5, 10, 15, 20."
+    ],
+    "answer": "The missing numbers are 10 and 20.",
+    "pic": {
+     "first": true,
+     "see": []
+    },
+    "keep": [
+     {
+      "k": "own",
+      "marks": [
+       [
+        "ring",
+        2,
+        2,
+        96,
+        124
+       ]
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "ring",
+        98,
+        2,
+        96,
+        124
+       ],
+       [
+        "t",
+        148,
+        167,
+        "10",
+        "b",
+        34
+       ]
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "ring",
+        194,
+        2,
+        96,
+        124
+       ],
+       [
+        "t",
+        148,
+        167,
+        "10",
+        "b",
+        34
+       ]
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "ring",
+        290,
+        2,
+        96,
+        124
+       ],
+       [
+        "t",
+        148,
+        167,
+        "10",
+        "b",
+        34
+       ],
+       [
+        "t",
+        340,
+        167,
+        "20",
+        "b",
+        34
+       ]
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "t",
+        148,
+        167,
+        "10",
+        "b",
+        34
+       ],
+       [
+        "t",
+        340,
+        167,
+        "20",
+        "b",
+        34
+       ]
+      ]
+     }
+    ]
+   },
+   "materials": "Number cards 5, 10, 15, 20",
+   "show": [
+    "10",
+    "20"
+   ]
+  },
+  "wedo-2": {
+   "item": "dict(OLD, prompt=\"Count in 5s. Write the missing numbers.\", svg=TRK([25, 30, None, 40, None]), a=\"35, 45\", notes=\"Start at 25. Each number is 5 more: 25, 30, 35, 40, 45.\")",
+   "g": {
+    "intro": "In this problem we count in 5s from 25.",
+    "teach": "Each number is 5 more. The numbers end in 5 or 0.",
+    "how": [
+     "Read 25, 30.",
+     "5 more than 30 is 35. Write 35.",
+     "5 more than 40 is 45. Write 45."
+    ],
+    "say": "Each number is *5 more*. | 25, 30, [35], / 40, [45].",
+    "tier": "First task: 5, 10, then what?",
+    "watch": "Writing 31 (counts 1 more). Response: “We count in 5s. Add 5.”",
+    "concrete": [
+     "Make 5 sticks of 5 cubes: 25.",
+     "Add 1 stick each time.",
+     "Say 25, 30, 35, 40, 45."
+    ],
+    "visual": [
+     "Draw a line from 25 to 45.",
+     "Jump 5 each time.",
+     "Write each number."
+    ],
+    "words": "What is 5 more than 30? What is 5 more than 40?",
+    "best": [
+     {
+      "k": "numberline",
+      "from": 0,
+      "to": 50,
+      "step": 5,
+      "labels": "all",
+      "jumps": [
+       [
+        25,
+        30,
+        "+5"
+       ],
+       [
+        30,
+        35,
+        "+5"
+       ],
+       [
+        35,
+        40,
+        "+5"
+       ],
+       [
+        40,
+        45,
+        "+5"
+       ]
+      ]
+     },
+     {
+      "k": "countingstick",
+      "step": 5,
+      "from": 0,
+      "ask": [
+       7,
+       9
+      ]
+     },
+     {
+      "k": "hundred",
+      "window": [
+       1,
+       50
+      ],
+      "shade": [
+       5,
+       10,
+       15,
+       20,
+       25,
+       30,
+       35,
+       40,
+       45
+      ]
+     }
+    ]
+   },
+   "g3": {
+    "say": "Read the track. Count in 5s.",
+    "ask": "What comes after 30? What comes after 40?",
+    "right": "35 and 45",
+    "mistake": "Writes 31: counts 1 more, not 5 more."
+   },
+   "steps": {
+    "goal": "We find: the missing numbers on the track.",
+    "steps": [
+     "Start at 25. Jump +5 each time.",
+     "5 more than 30 is 35.",
+     "5 more than 40 is 45.",
+     "So the missing numbers are 35 and 45."
+    ],
+    "why": "Each jump is 5 more: 25, 30, 35, 40, 45.",
+    "say": [
+     "In 5s, each number is 5 more.",
+     "25, 30, 35, 40, 45."
+    ],
+    "answer": "The missing numbers are 35 and 45.",
+    "pic": {
+     "first": true,
+     "see": []
+    },
+    "keep": [
+     {
+      "k": "gk",
+      "p": [
+       [
+        "trk",
+        [
+         "25",
+         "30",
+         "?",
+         "40",
+         "?"
+        ],
+        {
+         "now": 0,
+         "per": 5
+        }
+       ]
+      ]
+     },
+     {
+      "k": "gk",
+      "p": [
+       [
+        "trk",
+        [
+         "25",
+         "30",
+         "35",
+         "40",
+         "?"
+        ],
+        {
+         "now": 2,
+         "per": 5
+        }
+       ]
+      ]
+     },
+     {
+      "k": "gk",
+      "p": [
+       [
+        "trk",
+        [
+         "25",
+         "30",
+         "35",
+         "40",
+         "45"
+        ],
+        {
+         "now": 4,
+         "per": 5
+        }
+       ]
+      ]
+     },
+     [
+      {
+       "k": "own",
+       "marks": [
+        [
+         "t",
+         179,
+         36,
+         "35",
+         "b",
+         30
+        ],
+        [
+         "t",
+         319,
+         36,
+         "45",
+         "b",
+         30
+        ]
+       ]
+      }
+     ]
+    ]
+   },
+   "materials": "1 number line, 0 to 50",
+   "show": [
+    "35",
+    "45"
+   ]
+  }
+ }
+}

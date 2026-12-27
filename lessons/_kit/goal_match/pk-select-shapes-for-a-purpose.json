@@ -1,0 +1,312 @@
+{
+ "id": "PK_Select_shapes_for_a_purpose",
+ "module": "pk_select_shapes_for_a_purpose",
+ "gap": "The Exit asked if a turned square is the same shape. The goal is to choose a shape and say why; no I Do chose a shape for a job.",
+ "swap": [
+  [
+   "ido-1",
+   "wedo-1"
+  ]
+ ],
+ "new": {
+  "exit-0": {
+   "item": "dict(wide=True, prompt=\"Circle the shape for the tent. Say why.\", svg=side(pic([P(tri_up(0, H3), kind=\"gap\"), P(rect(0.48, -0.5, 0.05, 0.5), \"#777\"), P([(0.53, -0.5), (0.85, -0.38), (0.53, -0.26)], RED)], u=120), opts(shp(\"circle\", 96), shp(\"tri\", 120), shp(\"square\", 96), write=False), gap=50, write=True), work=\"\", a=\"the triangle. “I chose a triangle because it fits the tent.”\")",
+   "g": {
+    "intro": "In this problem we choose a shape for the tent.",
+    "teach": "The tent space has 3 sides. A triangle has 3 sides, so it fits.",
+    "how": [
+     "Look at the tent space.",
+     "Count its sides: 3.",
+     "Circle the shape with 3 sides.",
+     "Say why."
+    ],
+    "say": "The tent has / *3 sides*. | I chose a [triangle] / because it [fits] the tent.",
+    "tier": "Give only the triangle and the circle. Which one fits?",
+    "watch": "Circling the square (4 sides). Response: “Count the sides of the tent.”",
+    "concrete": [
+     "Hold each tile over the tent space.",
+     "The triangle fits with no gaps.",
+     "Say: “I chose it because it fits.”"
+    ],
+    "visual": [
+     "Trace the tent space with a finger.",
+     "Count the sides: 1, 2, 3.",
+     "Point to the shape with 3 sides."
+    ],
+    "words": "Which shape fits the tent? Why did you choose it?",
+    "best": [
+     {
+      "k": "shapes2d",
+      "shapes": [
+       "circle",
+       "triangle",
+       "square"
+      ],
+      "task": {
+       "t": "fit",
+       "rest": [
+        {
+         "pts": [
+          [
+           318,
+           2
+          ],
+          [
+           322,
+           2
+          ],
+          [
+           322,
+           24
+          ],
+          [
+           318,
+           24
+          ]
+         ],
+         "c": "brown"
+        }
+       ],
+       "space": [
+        [
+         [
+          320,
+          24
+         ],
+         [
+          400,
+          162.6
+         ],
+         [
+          240,
+          162.6
+         ]
+        ]
+       ],
+       "pieces": [
+        {
+         "o": "circle yellow",
+         "R": 44,
+         "at": [
+          120,
+          250
+         ]
+        },
+        {
+         "o": "triangle green",
+         "R": 80,
+         "at": [
+          320,
+          250
+         ],
+         "to": [
+          320,
+          93.3
+         ],
+         "how": "slide",
+         "say": "into the space"
+        },
+        {
+         "o": "square orange",
+         "R": 44,
+         "at": [
+          520,
+          250
+         ]
+        }
+       ],
+       "abc": 1,
+       "look": "3 sides",
+       "why": "The tent has 3 sides. So does the triangle.",
+       "echo": "The <b>triangle</b> fits the tent."
+      }
+     },
+     {
+      "k": "patternblocks",
+      "pieces": [
+       "square",
+       "triangle"
+      ]
+     },
+     {
+      "k": "shapes2d",
+      "shapes": [
+       "circle",
+       "triangle",
+       "square"
+      ],
+      "show": [
+       "sides"
+      ]
+     }
+    ]
+   },
+   "g3": {
+    "say": "Choose a shape for the tent.",
+    "ask": "Which shape? Why did you choose it?",
+    "right": "The triangle: it fits the tent.",
+    "mistake": "Circles the square: does not count the sides."
+   },
+   "steps": {
+    "goal": "We find: the shape for the tent.",
+    "steps": [
+     "Look at the tent space.",
+     "Count its sides. How many?",
+     "3 sides. Which shape has 3 sides?",
+     "So the triangle fits. Circle it."
+    ],
+    "why": "The tent has 3 sides, so a triangle fits.",
+    "say": [
+     "The tent has 3 sides.",
+     "I chose a triangle because it fits."
+    ],
+    "answer": "The triangle. It fits the tent because it has 3 sides.",
+    "keep": [
+     {
+      "k": "own",
+      "crop": [
+       -6,
+       -4,
+       861,
+       192
+      ],
+      "marks": [
+       [
+        "path",
+        "M8 171.9L128 171.9L68 68Z",
+        "y"
+       ]
+      ]
+     },
+     {
+      "k": "own",
+      "crop": [
+       -6,
+       -4,
+       861,
+       192
+      ],
+      "marks": [
+       [
+        "path",
+        "M8 171.9L128 171.9L68 68Z",
+        "g"
+       ],
+       [
+        "t",
+        22,
+        112,
+        "1",
+        "k",
+        30
+       ],
+       [
+        "t",
+        114,
+        112,
+        "2",
+        "k",
+        30
+       ],
+       [
+        "t",
+        68,
+        150,
+        "?",
+        "k",
+        30
+       ]
+      ]
+     },
+     {
+      "k": "own",
+      "crop": [
+       -6,
+       -4,
+       861,
+       192
+      ],
+      "marks": [
+       [
+        "path",
+        "M8 171.9L128 171.9L68 68Z",
+        "g"
+       ],
+       [
+        "t",
+        22,
+        112,
+        "1",
+        "k",
+        30
+       ],
+       [
+        "t",
+        114,
+        112,
+        "2",
+        "k",
+        30
+       ],
+       [
+        "t",
+        68,
+        150,
+        "3",
+        "k",
+        30
+       ]
+      ]
+     },
+     {
+      "k": "own",
+      "crop": [
+       -6,
+       -4,
+       861,
+       192
+      ],
+      "marks": [
+       [
+        "paint",
+        "M8 171.9L128 171.9L68 68Z",
+        "g",
+        1
+       ],
+       [
+        "ring",
+        469,
+        18,
+        157,
+        142,
+        "b"
+       ]
+      ]
+     }
+    ],
+    "pic": {
+     "first": true,
+     "see": []
+    }
+   },
+   "materials": "1 triangle, 1 circle, 1 square tile",
+   "line": "Chooses the triangle and gives a reason: it fits the tent.",
+   "draw": [
+    [
+     "paint",
+     "M8 171.9L128 171.9L68 68Z",
+     "g",
+     1
+    ],
+    [
+     "ring",
+     469,
+     18,
+     157,
+     142,
+     "r"
+    ]
+   ]
+  }
+ }
+}

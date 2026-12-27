@@ -1,0 +1,804 @@
+{
+ "id": "K_Make_arrays",
+ "module": "k_make_arrays",
+ "gap": "The goal is to make an array. The Exit only read one, and no I Do drew one.",
+ "new": {
+  "ido-1": {
+   "item": "dict(wide=True, prompt=\"Draw 2 rows of 3. Circle the columns.\", svg=blankbox(300, 150), work=AN(fr(\"{B} columns of {B}\"), \"3\", \"2\"), a=\"2 rows of 3 dots. 3 columns of 2.\", notes=\"Rows go across. Columns go down. Draw 1 row of 3, then 1 more row of 3 under it. Loop each column.\")",
+   "g": {
+    "intro": "In this problem we draw an array: 2 rows of 3. We circle the columns.",
+    "teach": "Rows go across. Columns go down. 2 rows of 3 make 3 columns of 2.",
+    "how": [
+     "Draw 1 row of 3 dots, across.",
+     "Draw 1 more row of 3 under it.",
+     "Loop each column, down.",
+     "Count the columns: 3. Count in 1 column: 2."
+    ],
+    "say": "*Rows* go across. / 2 rows of 3. | *Columns* go down. / [3] columns of [2].",
+    "tier": "Draw 2 rows of 2 first.",
+    "watch": "Rows that are not equal. Response: “Put each dot under a dot.”",
+    "concrete": [
+     "Put 3 counters in a row.",
+     "Put 3 more under them. Match 1 to 1.",
+     "Lay a straw down each column. Count the straws."
+    ],
+    "visual": [
+     "Draw 2 rows of 3 dots.",
+     "Loop each column, down.",
+     "Write 1 to 3 under the columns."
+    ],
+    "words": "A row goes across. A column goes down.",
+    "best": [
+     {
+      "k": "array",
+      "rows": 2,
+      "cols": 3,
+      "showTotal": true
+     },
+     {
+      "k": "counters",
+      "n": 6,
+      "rows": 3
+     },
+     {
+      "k": "equalgroups",
+      "groups": 3,
+      "each": 2,
+      "total": 6,
+      "item": "counters"
+     }
+    ]
+   },
+   "g3": {
+    "say": "I draw 1 row. Then I draw 1 more row under it.",
+    "ask": "How many columns? How many in each column?",
+    "right": "2 rows of 3 dots. 3 columns of 2.",
+    "mistake": "Says 2 columns: counts the rows."
+   },
+   "steps": {
+    "goal": "We draw: 2 rows of 3. We find: how many columns.",
+    "steps": [
+     "Draw 1 row of 3 dots. A row goes across.",
+     "Draw 1 more row of 3 under it.",
+     "A column goes down. Loop the columns.",
+     "Count the dots in 1 column: 2.",
+     "So there are 3 columns of 2."
+    ],
+    "why": "The dots line up, so every column has 2.",
+    "say": [
+     "Rows go across.",
+     "Columns go down.",
+     "3 columns of 2."
+    ],
+    "answer": "2 rows of 3 dots. 3 columns of 2.",
+    "pic": {
+     "first": true,
+     "see": []
+    },
+    "keep": [
+     {
+      "k": "own",
+      "marks": [
+       [
+        "paint",
+        "M80 50a15 15 0 1 0 30 0a15 15 0 1 0 -30 0Z",
+        "r"
+       ],
+       [
+        "paint",
+        "M138 50a15 15 0 1 0 30 0a15 15 0 1 0 -30 0Z",
+        "r"
+       ],
+       [
+        "paint",
+        "M196 50a15 15 0 1 0 30 0a15 15 0 1 0 -30 0Z",
+        "r"
+       ]
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "paint",
+        "M80 50a15 15 0 1 0 30 0a15 15 0 1 0 -30 0Z",
+        "r"
+       ],
+       [
+        "paint",
+        "M138 50a15 15 0 1 0 30 0a15 15 0 1 0 -30 0Z",
+        "r"
+       ],
+       [
+        "paint",
+        "M196 50a15 15 0 1 0 30 0a15 15 0 1 0 -30 0Z",
+        "r"
+       ],
+       [
+        "paint",
+        "M80 106a15 15 0 1 0 30 0a15 15 0 1 0 -30 0Z",
+        "r"
+       ],
+       [
+        "paint",
+        "M138 106a15 15 0 1 0 30 0a15 15 0 1 0 -30 0Z",
+        "r"
+       ],
+       [
+        "paint",
+        "M196 106a15 15 0 1 0 30 0a15 15 0 1 0 -30 0Z",
+        "r"
+       ]
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "paint",
+        "M80 50a15 15 0 1 0 30 0a15 15 0 1 0 -30 0Z",
+        "r"
+       ],
+       [
+        "paint",
+        "M138 50a15 15 0 1 0 30 0a15 15 0 1 0 -30 0Z",
+        "r"
+       ],
+       [
+        "paint",
+        "M196 50a15 15 0 1 0 30 0a15 15 0 1 0 -30 0Z",
+        "r"
+       ],
+       [
+        "paint",
+        "M80 106a15 15 0 1 0 30 0a15 15 0 1 0 -30 0Z",
+        "r"
+       ],
+       [
+        "paint",
+        "M138 106a15 15 0 1 0 30 0a15 15 0 1 0 -30 0Z",
+        "r"
+       ],
+       [
+        "paint",
+        "M196 106a15 15 0 1 0 30 0a15 15 0 1 0 -30 0Z",
+        "r"
+       ],
+       [
+        "ring",
+        71,
+        18,
+        48,
+        120,
+        "b"
+       ],
+       [
+        "ring",
+        129,
+        18,
+        48,
+        120,
+        "b"
+       ],
+       [
+        "ring",
+        187,
+        18,
+        48,
+        120,
+        "b"
+       ]
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "paint",
+        "M80 50a15 15 0 1 0 30 0a15 15 0 1 0 -30 0Z",
+        "r"
+       ],
+       [
+        "paint",
+        "M138 50a15 15 0 1 0 30 0a15 15 0 1 0 -30 0Z",
+        "r"
+       ],
+       [
+        "paint",
+        "M196 50a15 15 0 1 0 30 0a15 15 0 1 0 -30 0Z",
+        "r"
+       ],
+       [
+        "paint",
+        "M80 106a15 15 0 1 0 30 0a15 15 0 1 0 -30 0Z",
+        "r"
+       ],
+       [
+        "paint",
+        "M138 106a15 15 0 1 0 30 0a15 15 0 1 0 -30 0Z",
+        "r"
+       ],
+       [
+        "paint",
+        "M196 106a15 15 0 1 0 30 0a15 15 0 1 0 -30 0Z",
+        "r"
+       ],
+       [
+        "ring",
+        71,
+        18,
+        48,
+        120,
+        "b"
+       ]
+      ]
+     },
+     [
+      {
+       "k": "own",
+       "marks": [
+        [
+         "paint",
+         "M80 50a15 15 0 1 0 30 0a15 15 0 1 0 -30 0Z",
+         "r"
+        ],
+        [
+         "paint",
+         "M138 50a15 15 0 1 0 30 0a15 15 0 1 0 -30 0Z",
+         "r"
+        ],
+        [
+         "paint",
+         "M196 50a15 15 0 1 0 30 0a15 15 0 1 0 -30 0Z",
+         "r"
+        ],
+        [
+         "paint",
+         "M80 106a15 15 0 1 0 30 0a15 15 0 1 0 -30 0Z",
+         "r"
+        ],
+        [
+         "paint",
+         "M138 106a15 15 0 1 0 30 0a15 15 0 1 0 -30 0Z",
+         "r"
+        ],
+        [
+         "paint",
+         "M196 106a15 15 0 1 0 30 0a15 15 0 1 0 -30 0Z",
+         "r"
+        ],
+        [
+         "ring",
+         71,
+         18,
+         48,
+         120,
+         "b"
+        ],
+        [
+         "ring",
+         129,
+         18,
+         48,
+         120,
+         "b"
+        ],
+        [
+         "ring",
+         187,
+         18,
+         48,
+         120,
+         "b"
+        ]
+       ]
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "eq",
+         "{b:3} columns of {b:2}",
+         34
+        ]
+       ]
+      }
+     ]
+    ]
+   },
+   "materials": "6 counters, 3 straws",
+   "draw": [
+    [
+     "c",
+     95,
+     50,
+     15,
+     "r"
+    ],
+    [
+     "c",
+     153,
+     50,
+     15,
+     "r"
+    ],
+    [
+     "c",
+     211,
+     50,
+     15,
+     "r"
+    ],
+    [
+     "c",
+     95,
+     106,
+     15,
+     "r"
+    ],
+    [
+     "c",
+     153,
+     106,
+     15,
+     "r"
+    ],
+    [
+     "c",
+     211,
+     106,
+     15,
+     "r"
+    ],
+    [
+     "ring",
+     71,
+     18,
+     48,
+     120,
+     "b"
+    ],
+    [
+     "ring",
+     129,
+     18,
+     48,
+     120,
+     "b"
+    ],
+    [
+     "ring",
+     187,
+     18,
+     48,
+     120,
+     "b"
+    ]
+   ]
+  },
+  "exit-0": {
+   "item": "dict(wide=True, prompt=\"Draw 2 rows of 4.\", svg=blankbox(560, 120), work=AN(fr(\"{B} columns of {B}\"), \"4\", \"2\"), a=\"2 rows of 4 dots. 4 columns of 2.\")",
+   "g": {
+    "intro": "In this problem we draw an array: 2 rows of 4.",
+    "teach": "Rows go across. Columns go down. 2 rows of 4 make 4 columns of 2.",
+    "how": [
+     "Draw 1 row of 4 dots, across.",
+     "Draw 1 more row of 4 under it.",
+     "Count the columns: 4. Count in 1 column: 2."
+    ],
+    "say": "*Rows* go across. / 2 rows of 4. | *Columns* go down. / [4] columns of [2].",
+    "tier": "Draw 2 rows of 2 first.",
+    "watch": "Drawing 4 rows of 2. Response: “A row goes across. How many in 1 row?”",
+    "concrete": [
+     "Put 4 counters in a row.",
+     "Put 4 more under them. Match 1 to 1.",
+     "Lay a straw down each column. Count the straws."
+    ],
+    "visual": [
+     "Draw 2 rows of 4 dots.",
+     "Loop each column, down.",
+     "Write 1 to 4 under the columns."
+    ],
+    "words": "A row goes across. A column goes down.",
+    "best": [
+     {
+      "k": "array",
+      "rows": 2,
+      "cols": 4,
+      "showTotal": true
+     },
+     {
+      "k": "counters",
+      "n": 8,
+      "rows": 4
+     },
+     {
+      "k": "equalgroups",
+      "groups": 4,
+      "each": 2,
+      "total": 8,
+      "item": "counters"
+     }
+    ]
+   },
+   "g3": {
+    "say": "Show me what you learned today.",
+    "ask": "How many columns? How many in each column?",
+    "right": "2 rows of 4 dots. 4 columns of 2.",
+    "mistake": "Draws 4 rows of 2: mixes up rows and columns."
+   },
+   "steps": {
+    "goal": "We draw: 2 rows of 4. We find: how many columns.",
+    "steps": [
+     "Draw 1 row of 4 dots. A row goes across.",
+     "Draw 1 more row of 4 under it.",
+     "A column goes down. Count the columns.",
+     "Count the dots in 1 column: 2.",
+     "So there are 4 columns of 2."
+    ],
+    "why": "The dots line up, so every column has 2.",
+    "say": [
+     "Rows go across.",
+     "Columns go down.",
+     "4 columns of 2."
+    ],
+    "answer": "2 rows of 4 dots. 4 columns of 2.",
+    "pic": {
+     "first": true,
+     "see": []
+    },
+    "keep": [
+     {
+      "k": "own",
+      "marks": [
+       [
+        "paint",
+        "M100 40a15 15 0 1 0 30 0a15 15 0 1 0 -30 0Z",
+        "r"
+       ],
+       [
+        "paint",
+        "M212 40a15 15 0 1 0 30 0a15 15 0 1 0 -30 0Z",
+        "r"
+       ],
+       [
+        "paint",
+        "M324 40a15 15 0 1 0 30 0a15 15 0 1 0 -30 0Z",
+        "r"
+       ],
+       [
+        "paint",
+        "M436 40a15 15 0 1 0 30 0a15 15 0 1 0 -30 0Z",
+        "r"
+       ]
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "paint",
+        "M100 40a15 15 0 1 0 30 0a15 15 0 1 0 -30 0Z",
+        "r"
+       ],
+       [
+        "paint",
+        "M212 40a15 15 0 1 0 30 0a15 15 0 1 0 -30 0Z",
+        "r"
+       ],
+       [
+        "paint",
+        "M324 40a15 15 0 1 0 30 0a15 15 0 1 0 -30 0Z",
+        "r"
+       ],
+       [
+        "paint",
+        "M436 40a15 15 0 1 0 30 0a15 15 0 1 0 -30 0Z",
+        "r"
+       ],
+       [
+        "paint",
+        "M100 86a15 15 0 1 0 30 0a15 15 0 1 0 -30 0Z",
+        "r"
+       ],
+       [
+        "paint",
+        "M212 86a15 15 0 1 0 30 0a15 15 0 1 0 -30 0Z",
+        "r"
+       ],
+       [
+        "paint",
+        "M324 86a15 15 0 1 0 30 0a15 15 0 1 0 -30 0Z",
+        "r"
+       ],
+       [
+        "paint",
+        "M436 86a15 15 0 1 0 30 0a15 15 0 1 0 -30 0Z",
+        "r"
+       ]
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "paint",
+        "M100 40a15 15 0 1 0 30 0a15 15 0 1 0 -30 0Z",
+        "r"
+       ],
+       [
+        "paint",
+        "M212 40a15 15 0 1 0 30 0a15 15 0 1 0 -30 0Z",
+        "r"
+       ],
+       [
+        "paint",
+        "M324 40a15 15 0 1 0 30 0a15 15 0 1 0 -30 0Z",
+        "r"
+       ],
+       [
+        "paint",
+        "M436 40a15 15 0 1 0 30 0a15 15 0 1 0 -30 0Z",
+        "r"
+       ],
+       [
+        "paint",
+        "M100 86a15 15 0 1 0 30 0a15 15 0 1 0 -30 0Z",
+        "r"
+       ],
+       [
+        "paint",
+        "M212 86a15 15 0 1 0 30 0a15 15 0 1 0 -30 0Z",
+        "r"
+       ],
+       [
+        "paint",
+        "M324 86a15 15 0 1 0 30 0a15 15 0 1 0 -30 0Z",
+        "r"
+       ],
+       [
+        "paint",
+        "M436 86a15 15 0 1 0 30 0a15 15 0 1 0 -30 0Z",
+        "r"
+       ],
+       [
+        "ring",
+        91,
+        13,
+        48,
+        100,
+        "b"
+       ],
+       [
+        "ring",
+        203,
+        13,
+        48,
+        100,
+        "b"
+       ],
+       [
+        "ring",
+        315,
+        13,
+        48,
+        100,
+        "b"
+       ],
+       [
+        "ring",
+        427,
+        13,
+        48,
+        100,
+        "b"
+       ]
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "paint",
+        "M100 40a15 15 0 1 0 30 0a15 15 0 1 0 -30 0Z",
+        "r"
+       ],
+       [
+        "paint",
+        "M212 40a15 15 0 1 0 30 0a15 15 0 1 0 -30 0Z",
+        "r"
+       ],
+       [
+        "paint",
+        "M324 40a15 15 0 1 0 30 0a15 15 0 1 0 -30 0Z",
+        "r"
+       ],
+       [
+        "paint",
+        "M436 40a15 15 0 1 0 30 0a15 15 0 1 0 -30 0Z",
+        "r"
+       ],
+       [
+        "paint",
+        "M100 86a15 15 0 1 0 30 0a15 15 0 1 0 -30 0Z",
+        "r"
+       ],
+       [
+        "paint",
+        "M212 86a15 15 0 1 0 30 0a15 15 0 1 0 -30 0Z",
+        "r"
+       ],
+       [
+        "paint",
+        "M324 86a15 15 0 1 0 30 0a15 15 0 1 0 -30 0Z",
+        "r"
+       ],
+       [
+        "paint",
+        "M436 86a15 15 0 1 0 30 0a15 15 0 1 0 -30 0Z",
+        "r"
+       ],
+       [
+        "ring",
+        91,
+        13,
+        48,
+        100,
+        "b"
+       ]
+      ]
+     },
+     [
+      {
+       "k": "own",
+       "marks": [
+        [
+         "paint",
+         "M100 40a15 15 0 1 0 30 0a15 15 0 1 0 -30 0Z",
+         "r"
+        ],
+        [
+         "paint",
+         "M212 40a15 15 0 1 0 30 0a15 15 0 1 0 -30 0Z",
+         "r"
+        ],
+        [
+         "paint",
+         "M324 40a15 15 0 1 0 30 0a15 15 0 1 0 -30 0Z",
+         "r"
+        ],
+        [
+         "paint",
+         "M436 40a15 15 0 1 0 30 0a15 15 0 1 0 -30 0Z",
+         "r"
+        ],
+        [
+         "paint",
+         "M100 86a15 15 0 1 0 30 0a15 15 0 1 0 -30 0Z",
+         "r"
+        ],
+        [
+         "paint",
+         "M212 86a15 15 0 1 0 30 0a15 15 0 1 0 -30 0Z",
+         "r"
+        ],
+        [
+         "paint",
+         "M324 86a15 15 0 1 0 30 0a15 15 0 1 0 -30 0Z",
+         "r"
+        ],
+        [
+         "paint",
+         "M436 86a15 15 0 1 0 30 0a15 15 0 1 0 -30 0Z",
+         "r"
+        ],
+        [
+         "ring",
+         91,
+         13,
+         48,
+         100,
+         "b"
+        ],
+        [
+         "ring",
+         203,
+         13,
+         48,
+         100,
+         "b"
+        ],
+        [
+         "ring",
+         315,
+         13,
+         48,
+         100,
+         "b"
+        ],
+        [
+         "ring",
+         427,
+         13,
+         48,
+         100,
+         "b"
+        ]
+       ]
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "eq",
+         "{b:4} columns of {b:2}",
+         34
+        ]
+       ]
+      }
+     ]
+    ]
+   },
+   "materials": "8 counters, 4 straws",
+   "draw": [
+    [
+     "c",
+     115,
+     40,
+     15,
+     "r"
+    ],
+    [
+     "c",
+     227,
+     40,
+     15,
+     "r"
+    ],
+    [
+     "c",
+     339,
+     40,
+     15,
+     "r"
+    ],
+    [
+     "c",
+     451,
+     40,
+     15,
+     "r"
+    ],
+    [
+     "c",
+     115,
+     86,
+     15,
+     "r"
+    ],
+    [
+     "c",
+     227,
+     86,
+     15,
+     "r"
+    ],
+    [
+     "c",
+     339,
+     86,
+     15,
+     "r"
+    ],
+    [
+     "c",
+     451,
+     86,
+     15,
+     "r"
+    ]
+   ],
+   "line": "Draws 2 equal rows of 4 and counts 4 columns of 2."
+  }
+ }
+}

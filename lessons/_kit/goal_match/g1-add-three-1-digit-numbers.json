@@ -1,0 +1,169 @@
+{
+ "id": "G1_Add_three_1digit_numbers",
+ "module": "g1_add_three_1digit_numbers",
+ "gap": "Half of the Exit asked for a missing number with 2 numbers. The goal is to add three numbers.",
+ "swap": [
+  [
+   "ido-1",
+   "youdo-1"
+  ],
+  [
+   "youdo-3",
+   "youdo-2"
+  ]
+ ],
+ "new": {
+  "exit-1": {
+   "item": "dict(OLD, prompt=\"Reem has 2 red, 9 blue and 8 green pens. How many pens?\", svg=\"\", work=AN(fr(\"{B} pens\"), \"19\"), a=\"19 pens (2 + 8 = 10, 10 + 9 = 19)\")",
+   "g": {
+    "intro": "In this problem we add 3 numbers in a story.",
+    "teach": "2 and 8 make 10. 10 + 9 = 19.",
+    "how": [
+     "Write the 3 numbers: 2, 9, 8.",
+     "Find 2 numbers that make 10: 2 and 8.",
+     "10 + 9 = 19."
+    ],
+    "say": "2 and 8 *make 10*. / Add them first. | 10 + 9 = [19]. / Reem has [19] pens.",
+    "tier": "Give the numbers: 2 + 9 + 8. Ask, which 2 make 10?",
+    "watch": "Writing 11 (adds only 2 and 9). Response: “Tick each number you use.”",
+    "concrete": [
+     "Make 2 red, 9 blue and 8 green counters.",
+     "Put the 2 and the 8 on a ten frame: full.",
+     "Add the 9. Say 10 + 9 = 19."
+    ],
+    "visual": [
+     "Draw a ten frame. Fill it with 2 and 8.",
+     "Draw 9 in the next frame.",
+     "Write 10 + 9 = 19."
+    ],
+    "words": "2 and 8 make 10. Then I add the 9.",
+    "best": [
+     {
+      "k": "tenframe",
+      "count": 10,
+      "frames": 2,
+      "count2": 9
+     },
+     {
+      "k": "partwhole",
+      "whole": 19,
+      "parts": [
+       10,
+       9
+      ]
+     },
+     {
+      "k": "partmat",
+      "whole": 19,
+      "parts": [
+       10,
+       9
+      ],
+      "start": "parts"
+     }
+    ]
+   },
+   "g3": {
+    "say": "Show me what you learned today on your own.",
+    "ask": "Which 2 numbers make 10?",
+    "right": "1: 18 (6 + 4 = 10, 10 + 8 = 18) · 2: 19 pens (2 + 8 = 10, 10 + 9 = 19)",
+    "mistake": "Writes 11 for the pens: adds only 2 and 9."
+   },
+   "steps": {
+    "goal": "We find: 2 + 9 + 8 = ?",
+    "steps": [
+     "Write the 3 numbers: 2, 9 and 8.",
+     "2 and 8 make 10. Add them first.",
+     "Then add the 9.",
+     "So 10 + 9 = 19. Reem has 19 pens."
+    ],
+    "why": "We can add in any order. We make 10 first.",
+    "say": [
+     "2 and 8 make 10.",
+     "10 + 9 = 19.",
+     "Reem has 19 pens."
+    ],
+    "answer": "Reem has 19 pens.",
+    "keep": [
+     {
+      "k": "gk",
+      "p": [
+       [
+        "eq",
+        "2 + 9 + 8 = ?",
+        44
+       ]
+      ]
+     },
+     {
+      "k": "gk",
+      "p": [
+       [
+        "tf",
+        2,
+        8
+       ],
+       [
+        "eq",
+        "{r:2} + 9 + {b:8}",
+        38
+       ]
+      ]
+     },
+     {
+      "k": "gk",
+      "p": [
+       [
+        "row",
+        [
+         "tf",
+         2,
+         8
+        ],
+        [
+         "tf",
+         9,
+         0
+        ]
+       ],
+       [
+        "eq",
+        "10 + 9 = ?",
+        38
+       ]
+      ]
+     },
+     {
+      "k": "gk",
+      "p": [
+       [
+        "row",
+        [
+         "tf",
+         2,
+         8
+        ],
+        [
+         "tf",
+         9,
+         0
+        ]
+       ],
+       [
+        "eq",
+        "10 + 9 = {b:19}",
+        38
+       ]
+      ]
+     }
+    ],
+    "pic": {
+     "first": true,
+     "see": []
+    }
+   },
+   "line": "19: makes 10 (2 + 8) and adds 9.",
+   "materials": "19 counters, 2 ten frames"
+  }
+ }
+}

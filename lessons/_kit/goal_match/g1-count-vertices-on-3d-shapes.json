@@ -1,0 +1,160 @@
+{
+ "id": "G1_Count_vertices_on_3D_shapes",
+ "module": "g1_count_vertices_on_3d_shapes",
+ "gap": "The Exit counts the vertices of a pyramid. No I Do counted a pyramid.",
+ "new": {
+  "ido-1": {
+   "like": "youdo-0",
+   "item": "dict(prompt=\"Count the vertices of a triangle-based pyramid.\", svg=mh(vsolid(\"tetra\", 190, \"orange\", dots=True), 26), work=AN(frame(f\"{SBOX} + {SBOX} = {SBOX}\"), \"3\", \"1\", \"4\"), a=\"3 at the bottom and 1 at the top. A triangle-based pyramid has 4 vertices.\", notes=\"Hold a triangle-based pyramid. Touch the 3 vertices at the bottom: 1, 2, 3. Then touch the top: 4.\")",
+   "g": {
+    "intro": "In this problem we count the vertices of a pyramid.",
+    "teach": "Count in parts: 3 at the bottom and 1 at the top is 4.",
+    "how": [
+     "Count the bottom triangle: 3.",
+     "Count the point at the top: 1.",
+     "3 and 1 make 4.",
+     "Write 3 + 1 = 4."
+    ],
+    "say": "[3] at the *bottom*, / [1] at the *top*. | 3 + 1 = [4]. / It has [4] vertices.",
+    "tier": "Fewer: count the bottom only (3). Then add the top.",
+    "watch": "Writing 3 (forgets the top). Response: “Is there a point at the top?”",
+    "concrete": [
+     "Hold a real triangle-based pyramid.",
+     "Put a sticky dot on each vertex.",
+     "Count the bottom: 3. Count the top: 1 more."
+    ],
+    "visual": [
+     "Point to the orange dots.",
+     "Count the 3 at the bottom, then the 1 at the top.",
+     "3 + 1 = 4."
+    ],
+    "words": "Count the bottom. Then count the top.",
+    "best": [
+     {
+      "k": "shapes3d",
+      "shape": "triangular pyramid",
+      "show": [
+       "vertices"
+      ]
+     },
+     {
+      "k": "nets",
+      "shape": "triangular pyramid"
+     },
+     {
+      "k": "partwhole",
+      "whole": "?",
+      "parts": [
+       3,
+       1
+      ],
+      "answer": 4
+     }
+    ]
+   },
+   "g3": {
+    "say": "I count the bottom, then the top.",
+    "ask": "How many vertices are at the bottom?",
+    "right": "3 + 1 = 4 vertices",
+    "mistake": "Writes 3: forgets the point at the top."
+   },
+   "steps": {
+    "goal": "We find: how many vertices the triangle-based pyramid has.",
+    "steps": [
+     "A vertex is a corner where edges meet. Count the corners at the back too.",
+     "Count the vertices around the bottom: 3.",
+     "Count the vertex at the top: 1.",
+     "So 3 + 1 = 4. A triangle-based pyramid has 4 vertices."
+    ],
+    "why": "Counting in parts counts each vertex once.",
+    "say": [
+     "The bottom, then the top.",
+     "3 + 1 = 4.",
+     "It has 4 vertices."
+    ],
+    "answer": "3 + 1 = 4. A triangle-based pyramid has 4 vertices."
+   },
+   "materials": "1 triangle-based pyramid, 4 sticky dots",
+   "show": [
+    "3",
+    "1",
+    "4"
+   ]
+  },
+  "youdo-0": {
+   "like": "youdo-0",
+   "item": "dict(OLD, prompt=\"How many vertices?\", svg=mh(vsolid(\"prism\", 170, \"pink\"), 26), work=verts(\"triangular prism\"), a=\"A triangular prism has 6 vertices.\")",
+   "g": {
+    "intro": "In this problem we count the vertices of a triangular prism.",
+    "teach": "Count in parts: 3 at the front and 3 at the back is 6.",
+    "how": [
+     "Count the front triangle: 3.",
+     "Count the back triangle: 3.",
+     "3 and 3 make 6."
+    ],
+    "say": "3 at the *front*, / 3 at the *back*. | 3 + 3 = [6]. / It has [6] vertices.",
+    "tier": "Fewer: count the front triangle only (3). Then the back.",
+    "watch": "Writing 3 or 5 (misses the back). Response: “Turn it around. Are there vertices at the back?”",
+    "concrete": [
+     "Hold a real triangular prism.",
+     "Put a sticky dot on each vertex.",
+     "Count the front: 3. Turn it. Count the back: 3."
+    ],
+    "visual": [
+     "Point to the pink prism.",
+     "Dot each vertex. Dot the back ones too.",
+     "Count the dots: 6."
+    ],
+    "words": "Count the front. Then count the back.",
+    "best": [
+     {
+      "k": "shapes3d",
+      "shape": "triangular prism",
+      "show": [
+       "vertices"
+      ]
+     },
+     {
+      "k": "nets",
+      "shape": "triangular prism"
+     },
+     {
+      "k": "partwhole",
+      "whole": "?",
+      "parts": [
+       3,
+       3
+      ],
+      "answer": 6
+     }
+    ]
+   },
+   "g3": {
+    "say": "Count the front, then the back.",
+    "ask": "How many vertices are at the front?",
+    "right": "6 vertices",
+    "mistake": "Writes 3: counts only the front triangle."
+   },
+   "steps": {
+    "goal": "We find: how many vertices the triangular prism has.",
+    "steps": [
+     "A vertex is a corner where edges meet. Count the corners at the back too.",
+     "Count the vertices of the front triangle: 3.",
+     "Count the vertices of the back triangle: 3.",
+     "So 3 + 3 = 6. A triangular prism has 6 vertices."
+    ],
+    "why": "Counting in parts counts each vertex once.",
+    "say": [
+     "Front, then back.",
+     "3 + 3 = 6.",
+     "It has 6 vertices."
+    ],
+    "answer": "3 + 3 = 6. A triangular prism has 6 vertices."
+   },
+   "materials": "1 triangular prism, 6 sticky dots",
+   "show": [
+    "6"
+   ]
+  }
+ }
+}

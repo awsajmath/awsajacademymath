@@ -1,0 +1,567 @@
+{
+ "id": "G1_Compare_number_sentences",
+ "module": "g1_compare_number_sentences",
+ "gap": "We Do 2 and 3 compare 2 take-away sentences and no I Do showed it. Extra Practice 5 was the same as Exit question 2.",
+ "new": {
+  "ido-1": {
+   "item": "dict(prompt=\"1. Write &lt;, &gt; or =. 2. Circle True or False.\", wide=True, work=AN(eq(\"17 − 3 {S} 17 − 8\"), \"&gt;\") + eq(\"18 − 6 = 7 + 5\") + '<p class=\"frame\"><span class=\"pick\">True</span> <span class=\"pick\">False</span></p>', a=\"17 − 3 > 17 − 8 · True (12 = 12)\", notes=\"Part 1: both sides start with 17. 17 − 3 takes away less, so more is left: 14 and 9. Part 2: work out each side. 12 and 12 are the same, so it is true.\")",
+   "g": {
+    "intro": "In this problem we compare 2 take-away sentences. Then we decide True or False.",
+    "teach": "Work out each side. Then compare the 2 numbers. = means “is the same as”.",
+    "how": [
+     "17 − 3 = 14. 17 − 8 = 9. 14 is more. Write &gt;.",
+     "Left side: 18 − 6 = 12.",
+     "Right side: 7 + 5 = 12.",
+     "12 and 12 are the same. Circle True."
+    ],
+    "say": "Take away *less*, / more is left. / 14 is [more] than 9. | 18 − 6 is [12]. / 7 + 5 is [12]. / It is [True].",
+    "tier": "Smaller: 6 − 1 = 3 + 2 first. Make 2 towers of 5. Then 18 − 6 = 7 + 5.",
+    "watch": "Writing < because 3 is less than 8. Response: “How many are left? 14 or 9?”",
+    "concrete": [
+     "Build 2 towers of 17 cubes. Take 3 off one and 8 off the other. Which is taller?",
+     "Build 18. Take 6 off: 12 left.",
+     "Join 7 and 5: 12. The same."
+    ],
+    "visual": [
+     "Draw 2 bars of 17. Cross out 3 and 8. Compare what is left.",
+     "Draw a bar of 18. Cross out 6: 12.",
+     "Draw a bar with parts 7 and 5: 12."
+    ],
+    "words": "Work out one side. Then work out the other side. Are they the same?",
+    "best": [
+     {
+      "k": "barmodel",
+      "mode": "compare",
+      "bars": [
+       {
+        "label": "17 − 3",
+        "value": 14
+       },
+       {
+        "label": "17 − 8",
+        "value": 9
+       }
+      ]
+     },
+     {
+      "k": "compare",
+      "a": 14,
+      "b": 9
+     },
+     {
+      "k": "barmodel",
+      "mode": "compare",
+      "bars": [
+       {
+        "label": "18 − 6",
+        "value": 12
+       },
+       {
+        "label": "7 + 5",
+        "value": 12
+       }
+      ]
+     }
+    ]
+   },
+   "g3": {
+    "say": "I work out each side. Then I compare.",
+    "ask": "What is 17 − 3? What is 17 − 8?",
+    "right": "17 − 3 > 17 − 8. True: 12 = 12.",
+    "mistake": "Writes < because 3 is less than 8: looks at what we take away, not at what is left."
+   },
+   "steps": {
+    "goal": "We decide: <, > or = for part 1, and True or False for part 2.",
+    "boxes": [
+     ">"
+    ],
+    "steps": [
+     "Part 1. Both sides start with 17.",
+     "17 − 3 = 14 and 17 − 8 = 9.",
+     "14 is more than 9. Write >.",
+     "Part 2. 18 − 6 = 12 and 7 + 5 = 12.",
+     "So both sides are 12. Circle True."
+    ],
+    "why": "When we take away less, more is left.",
+    "say": [
+     "14 is more than 9.",
+     "18 − 6 is 12. 7 + 5 is 12.",
+     "The same. It is true."
+    ],
+    "answer": "17 − 3 > 17 − 8. True: 18 − 6 = 12 and 7 + 5 = 12.",
+    "keep": [
+     {
+      "k": "gk",
+      "p": [
+       [
+        "bar",
+        [
+         [
+          "17 − 3",
+          [
+           [
+            14,
+            "?",
+            "r"
+           ],
+           [
+            3,
+            "− 3",
+            "k"
+           ]
+          ]
+         ],
+         [
+          "17 − 8",
+          [
+           [
+            9,
+            "?",
+            "r"
+           ],
+           [
+            8,
+            "− 8",
+            "k"
+           ]
+          ]
+         ]
+        ]
+       ]
+      ]
+     },
+     {
+      "k": "gk",
+      "p": [
+       [
+        "bar",
+        [
+         [
+          "17 − 3",
+          [
+           [
+            14,
+            "14",
+            "r"
+           ],
+           [
+            3,
+            "− 3",
+            "k"
+           ]
+          ]
+         ],
+         [
+          "17 − 8",
+          [
+           [
+            9,
+            "9",
+            "r"
+           ],
+           [
+            8,
+            "− 8",
+            "k"
+           ]
+          ]
+         ]
+        ]
+       ]
+      ]
+     },
+     [
+      {
+       "k": "gk",
+       "p": [
+        [
+         "bar",
+         [
+          [
+           "17 − 3",
+           [
+            [
+             14,
+             "14",
+             "r"
+            ],
+            [
+             3,
+             "− 3",
+             "k"
+            ]
+           ]
+          ],
+          [
+           "17 − 8",
+           [
+            [
+             9,
+             "9",
+             "r"
+            ],
+            [
+             8,
+             "− 8",
+             "k"
+            ]
+           ]
+          ]
+         ]
+        ]
+       ]
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "eq",
+         "17 − 3 {b:>} 17 − 8",
+         36
+        ]
+       ]
+      }
+     ],
+     {
+      "k": "gk",
+      "p": [
+       [
+        "bar",
+        [
+         [
+          "18",
+          [
+           [
+            12,
+            "12",
+            "r"
+           ],
+           [
+            6,
+            "− 6",
+            "k"
+           ]
+          ]
+         ],
+         [
+          "7 + 5",
+          [
+           [
+            7,
+            "7",
+            "r"
+           ],
+           [
+            5,
+            "5",
+            "b"
+           ]
+          ]
+         ]
+        ]
+       ]
+      ]
+     },
+     {
+      "k": "gk",
+      "p": [
+       [
+        "bar",
+        [
+         [
+          "18 − 6",
+          [
+           [
+            12,
+            "12",
+            "r"
+           ]
+          ]
+         ],
+         [
+          "7 + 5",
+          [
+           [
+            7,
+            "7",
+            "r"
+           ],
+           [
+            5,
+            "5",
+            "b"
+           ]
+          ]
+         ]
+        ]
+       ],
+       [
+        "eq",
+        "12 = 12",
+        38
+       ],
+       [
+        "opt",
+        [
+         [
+          "True",
+          "now"
+         ],
+         "False"
+        ],
+        {
+         "per": 4
+        }
+       ]
+      ]
+     }
+    ],
+    "pic": {
+     "first": true,
+     "see": []
+    }
+   },
+   "materials": "40 cubes in 2 colors",
+   "show": {
+    "v": [
+     ">"
+    ],
+    "pick": [
+     0
+    ]
+   }
+  },
+  "youdo-7": {
+   "item": "dict(OLD, prompt=OLD[\"prompt\"].replace(\"20\", \"19\").replace(\"7\", \"5\"), work=OLD[\"work\"].replace(\"20 − 7\", \"19 − 5\").replace(\"8 + 5\", \"8 + 6\"), a=\"True. 19 − 5 = 14 and 8 + 6 = 14.\")",
+   "num": {
+    "20": "19",
+    "7": "5",
+    "13": "14",
+    "8": "8",
+    "5": "6"
+   },
+   "best": [
+    {
+     "k": "compare",
+     "a": 14,
+     "b": 14
+    },
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 20,
+     "jumps": [
+      [
+       19,
+       14,
+       "−5"
+      ],
+      [
+       8,
+       14,
+       "+6"
+      ]
+     ]
+    },
+    {
+     "k": "cube",
+     "towers": [
+      14,
+      14
+     ]
+    }
+   ],
+   "fix": [
+    [
+     "number line 0 to 19",
+     "number line 0 to 20"
+    ]
+   ],
+   "steps": {
+    "goal": "We decide: is 19 − 5 the same as 8 + 6?",
+    "steps": [
+     "Left side: 19 − 5 = 14.",
+     "Right side: 8 + 6 = 14.",
+     "14 and 14 are the same.",
+     "So circle True."
+    ],
+    "why": "Both sides have the value 14.",
+    "say": [
+     "19 − 5 is 14.",
+     "8 + 6 is 14.",
+     "Both sides are the same."
+    ],
+    "answer": "True. 19 − 5 = 14 and 8 + 6 = 14.",
+    "keep": [
+     {
+      "k": "gk",
+      "p": [
+       [
+        "nl",
+        0,
+        20,
+        1,
+        {
+         "j": [
+          [
+           19,
+           14,
+           "−5"
+          ]
+         ],
+         "m": {
+          "19": "r",
+          "14": "b"
+         },
+         "l": [
+          0,
+          5,
+          10,
+          15,
+          20
+         ]
+        }
+       ],
+       [
+        "eq",
+        "19 − 5 = {b:14}",
+        38
+       ]
+      ]
+     },
+     {
+      "k": "gk",
+      "p": [
+       [
+        "nl",
+        0,
+        20,
+        1,
+        {
+         "j": [
+          [
+           8,
+           14,
+           "+6"
+          ]
+         ],
+         "m": {
+          "8": "r",
+          "14": "b"
+         },
+         "l": [
+          0,
+          5,
+          10,
+          15,
+          20
+         ]
+        }
+       ],
+       [
+        "eq",
+        "8 + 6 = {b:14}",
+        38
+       ]
+      ]
+     },
+     {
+      "k": "gk",
+      "p": [
+       [
+        "nl",
+        0,
+        20,
+        1,
+        {
+         "j": [
+          [
+           19,
+           14,
+           "−5"
+          ]
+         ],
+         "m": {
+          "19": "r",
+          "14": "b"
+         },
+         "l": [
+          0,
+          5,
+          10,
+          15,
+          20
+         ]
+        }
+       ],
+       [
+        "nl",
+        0,
+        20,
+        1,
+        {
+         "j": [
+          [
+           8,
+           14,
+           "+6"
+          ]
+         ],
+         "m": {
+          "8": "r",
+          "14": "b"
+         },
+         "l": [
+          0,
+          5,
+          10,
+          15,
+          20
+         ]
+        }
+       ]
+      ]
+     },
+     {
+      "k": "gk",
+      "p": [
+       [
+        "eq",
+        "19 − 5 = 8 + 6",
+        38
+       ],
+       [
+        "eq",
+        "{b:14} = {b:14}",
+        38
+       ],
+       [
+        "opt",
+        [
+         [
+          "True",
+          "now"
+         ],
+         "False"
+        ],
+        {
+         "per": 4
+        }
+       ]
+      ]
+     }
+    ],
+    "pic": {
+     "first": true,
+     "see": []
+    }
+   },
+   "show": {
+    "v": [],
+    "pick": [
+     0
+    ]
+   }
+  }
+ }
+}

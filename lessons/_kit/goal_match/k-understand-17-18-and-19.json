@@ -1,0 +1,292 @@
+{
+ "id": "K_Understand_17_18_and_19",
+ "module": "k_understand_17_18_and_19",
+ "gap": "The Exit asked 19 with the same picture and sentence as We Do 1 and You Do 2.",
+ "new": {
+  "exit-0": {
+   "item": "dict(wide=True, prompt=\"How many beads?\", svg=beadstring(17, r=16, gap=3), work=AN(fr(\"1 ten and {B} ones. There are {B}.\"), \"7\", \"17\"), a=\"7 ones. There are 17.\")",
+   "g": {
+    "intro": "In this problem we count beads: 1 ten and some ones.",
+    "teach": "10 red beads are 1 ten. The white beads are the ones: 7. 1 ten and 7 ones is 17.",
+    "how": [
+     "See the 10 red beads: 1 ten.",
+     "Count the white beads: 7. Write 7.",
+     "Say 10. Count on to 17. Write 17."
+    ],
+    "say": "10 red beads / are *1 ten*. | 1 ten and [7] ones / is [17].",
+    "tier": "Smaller: 1 ten and 2 ones first: 12.",
+    "watch": "Writing 71. Response: “Seventeen is 1 ten and 7 ones. Write the ten first.”",
+    "concrete": [
+     "Use a 20-bead string: 10 red, then white.",
+     "Slide 10 red beads. Slide 7 white beads.",
+     "Say 10. Count on the white beads."
+    ],
+    "visual": [
+     "Point to the 10 red beads: 1 ten.",
+     "Count the white beads: the ones.",
+     "Write the ones. Then write how many beads."
+    ],
+    "words": "How many red beads? How many white beads?",
+    "best": [
+     {
+      "k": "rekenrek",
+      "beads": 20,
+      "show": 17
+     },
+     {
+      "k": "tenframe",
+      "count": 10,
+      "count2": 7,
+      "frames": 2
+     },
+     {
+      "k": "bundles",
+      "tens": 1,
+      "ones": 7
+     }
+    ]
+   },
+   "g3": {
+    "say": "Show me what you learned today.",
+    "ask": "How many ones? How many beads?",
+    "right": "7 ones · 17",
+    "mistake": "Writes 71: writes the ones first."
+   },
+   "steps": {
+    "goal": "We find: how many ones and how many beads.",
+    "steps": [
+     "The 10 red beads are 1 ten.",
+     "Count the white beads. They are the ones: 7.",
+     "1 ten and 7 ones. Write the ten first, then the ones.",
+     "So there are 17 beads: 1 ten and 7 ones."
+    ],
+    "why": "10 and 7 more is 17.",
+    "say": [
+     "10 red beads: 1 ten.",
+     "7 white beads: 7 ones.",
+     "1 ten and 7 ones is 17."
+    ],
+    "answer": "1 ten and 7 ones is 17.",
+    "keep": [
+     {
+      "k": "own",
+      "marks": [
+       [
+        "ring",
+        3,
+        -2,
+        357,
+        52
+       ],
+       [
+        "t",
+        178.5,
+        72,
+        "1 ten",
+        "b",
+        26
+       ]
+      ],
+      "crop": [
+       0,
+       -6,
+       628,
+       92
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "ring",
+        3,
+        -2,
+        357,
+        52
+       ],
+       [
+        "t",
+        178.5,
+        72,
+        "1 ten",
+        "b",
+        26
+       ],
+       [
+        "t",
+        388,
+        72,
+        "1",
+        "b",
+        24
+       ],
+       [
+        "t",
+        423,
+        72,
+        "2",
+        "b",
+        24
+       ],
+       [
+        "t",
+        458,
+        72,
+        "3",
+        "b",
+        24
+       ],
+       [
+        "t",
+        493,
+        72,
+        "4",
+        "b",
+        24
+       ],
+       [
+        "t",
+        528,
+        72,
+        "5",
+        "b",
+        24
+       ],
+       [
+        "t",
+        563,
+        72,
+        "6",
+        "b",
+        24
+       ],
+       [
+        "t",
+        598,
+        72,
+        "7",
+        "b",
+        24
+       ]
+      ],
+      "crop": [
+       0,
+       -6,
+       628,
+       92
+      ]
+     },
+     [
+      {
+       "k": "own",
+       "marks": [
+        [
+         "ring",
+         3,
+         -2,
+         357,
+         52
+        ],
+        [
+         "t",
+         178.5,
+         72,
+         "1 ten",
+         "b",
+         26
+        ]
+       ],
+       "crop": [
+        0,
+        -6,
+        628,
+        92
+       ],
+       "h": 110
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "pv",
+         [
+          "Tens",
+          "Ones"
+         ],
+         [
+          [
+           "1",
+           "7"
+          ]
+         ]
+        ]
+       ]
+      }
+     ],
+     [
+      {
+       "k": "own",
+       "marks": [
+        [
+         "ring",
+         3,
+         -2,
+         357,
+         52
+        ],
+        [
+         "t",
+         178.5,
+         72,
+         "1 ten",
+         "b",
+         26
+        ]
+       ],
+       "crop": [
+        0,
+        -6,
+        628,
+        92
+       ],
+       "h": 110
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "pv",
+         [
+          "Tens",
+          "Ones"
+         ],
+         [
+          [
+           "1",
+           "7"
+          ]
+         ]
+        ],
+        [
+         "eq",
+         "10 + 7 = {b:17}",
+         34
+        ]
+       ]
+      }
+     ]
+    ],
+    "pic": {
+     "first": true,
+     "see": []
+    }
+   },
+   "line": "Shows 17 as 1 ten and 7 ones.",
+   "materials": "1 string of 20 beads",
+   "show": [
+    "7",
+    "17"
+   ]
+  }
+ }
+}

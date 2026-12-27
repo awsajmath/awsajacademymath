@@ -1,0 +1,375 @@
+{
+ "id": "G1_Make_equal_groups",
+ "module": "g1_make_equal_groups",
+ "gap": "The Exit only counted groups that were made. The goal is to make equal groups, and You Do had only a 3-star problem for it.",
+ "swap": [
+  [
+   "youdo-0",
+   "youdo-1"
+  ],
+  [
+   "youdo-3",
+   "youdo-4"
+  ]
+ ],
+ "new": {
+  "exit-0": {
+   "item": "dict(OLD, prompt=\"Ring groups of 4.\", svg=loose(20, per=8, r=20).replace('<svg ', '<svg data-write=\"1\" ', 1), work=AN(STEM, \"5\", \"4\"), a=\"5 equal groups of 4\")",
+   "g": {
+    "intro": "In this problem we make equal groups of 4.",
+    "teach": "Put 4 in every group. The first number is how many groups. The second is how many in each group.",
+    "how": [
+     "Ring 4 counters. Ring the next 4.",
+     "Keep going until all are in a ring.",
+     "Count the rings: 5.",
+     "Write 5 groups of 4."
+    ],
+    "say": "I ring [4] each time. | There are [5] equal groups / of [4].",
+    "tier": "Use real counters. Move 4 at a time onto a plate.",
+    "watch": "Writing 4 groups of 5 (swaps). Response: “Count the rings first.”",
+    "concrete": [
+     "Put out 20 counters.",
+     "Put 4 on each plate until none are left.",
+     "Count the plates: 5."
+    ],
+    "visual": [
+     "Ring 4 counters at a time.",
+     "Write 1, 2, 3, 4, 5 on the rings."
+    ],
+    "words": "How many in each ring? How many rings?",
+    "best": [
+     {
+      "k": "equalgroups",
+      "groups": 5,
+      "each": 4
+     },
+     {
+      "k": "array",
+      "rows": 5,
+      "cols": 4
+     },
+     {
+      "k": "barmodel",
+      "mode": "equal",
+      "groups": 5,
+      "each": 4,
+      "total": "?",
+      "answer": 20
+     }
+    ]
+   },
+   "g3": {
+    "say": "Show me what you learned today on your own.",
+    "ask": "How many in each ring? How many rings?",
+    "right": "5 equal groups of 4",
+    "mistake": "Writes 4 equal groups of 5: swaps the numbers."
+   },
+   "steps": {
+    "goal": "We make: groups of 4. Then we count the groups.",
+    "steps": [
+     "Ring 4 counters. That is 1 group.",
+     "Ring the next 4. Do it again and again.",
+     "Count the rings: 5 groups.",
+     "So there are 5 equal groups of 4."
+    ],
+    "why": "Every ring has 4, so the groups are equal.",
+    "say": [
+     "I ring 4 each time.",
+     "I count the rings: 5.",
+     "5 equal groups of 4."
+    ],
+    "answer": "There are 5 equal groups of 4.",
+    "keep": [
+     {
+      "k": "own",
+      "marks": [
+       [
+        "ring",
+        10,
+        10,
+        196,
+        46,
+        "b"
+       ]
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "ring",
+        10,
+        10,
+        196,
+        46,
+        "b"
+       ],
+       [
+        "ring",
+        210,
+        10,
+        196,
+        46,
+        "b"
+       ],
+       [
+        "ring",
+        10,
+        60,
+        196,
+        46,
+        "b"
+       ],
+       [
+        "ring",
+        210,
+        60,
+        196,
+        46,
+        "b"
+       ],
+       [
+        "ring",
+        10,
+        110,
+        196,
+        46,
+        "b"
+       ]
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "ring",
+        10,
+        10,
+        196,
+        46,
+        "b"
+       ],
+       [
+        "ring",
+        210,
+        10,
+        196,
+        46,
+        "b"
+       ],
+       [
+        "ring",
+        10,
+        60,
+        196,
+        46,
+        "b"
+       ],
+       [
+        "ring",
+        210,
+        60,
+        196,
+        46,
+        "b"
+       ],
+       [
+        "ring",
+        10,
+        110,
+        196,
+        46,
+        "b"
+       ],
+       [
+        "t",
+        33,
+        43,
+        "1",
+        "k",
+        28
+       ],
+       [
+        "t",
+        233,
+        43,
+        "2",
+        "k",
+        28
+       ],
+       [
+        "t",
+        33,
+        93,
+        "3",
+        "k",
+        28
+       ],
+       [
+        "t",
+        233,
+        93,
+        "4",
+        "k",
+        28
+       ],
+       [
+        "t",
+        33,
+        143,
+        "5",
+        "k",
+        28
+       ]
+      ]
+     },
+     [
+      {
+       "k": "own",
+       "marks": [
+        [
+         "ring",
+         10,
+         10,
+         196,
+         46,
+         "b"
+        ],
+        [
+         "ring",
+         210,
+         10,
+         196,
+         46,
+         "b"
+        ],
+        [
+         "ring",
+         10,
+         60,
+         196,
+         46,
+         "b"
+        ],
+        [
+         "ring",
+         210,
+         60,
+         196,
+         46,
+         "b"
+        ],
+        [
+         "ring",
+         10,
+         110,
+         196,
+         46,
+         "b"
+        ],
+        [
+         "t",
+         33,
+         43,
+         "1",
+         "k",
+         28
+        ],
+        [
+         "t",
+         233,
+         43,
+         "2",
+         "k",
+         28
+        ],
+        [
+         "t",
+         33,
+         93,
+         "3",
+         "k",
+         28
+        ],
+        [
+         "t",
+         233,
+         93,
+         "4",
+         "k",
+         28
+        ],
+        [
+         "t",
+         33,
+         143,
+         "5",
+         "k",
+         28
+        ]
+       ]
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "eq",
+         "{b:5} equal groups of {b:4}",
+         36
+        ]
+       ]
+      }
+     ]
+    ],
+    "pic": {
+     "first": true,
+     "see": []
+    }
+   },
+   "line": "Rings 4 each time: 5 equal groups of 4.",
+   "materials": "20 counters, 5 paper plates",
+   "draw": [
+    [
+     "ring",
+     10,
+     10,
+     196,
+     46,
+     "b"
+    ],
+    [
+     "ring",
+     210,
+     10,
+     196,
+     46,
+     "b"
+    ],
+    [
+     "ring",
+     10,
+     60,
+     196,
+     46,
+     "b"
+    ],
+    [
+     "ring",
+     210,
+     60,
+     196,
+     46,
+     "b"
+    ],
+    [
+     "ring",
+     10,
+     110,
+     196,
+     46,
+     "b"
+    ]
+   ]
+  }
+ }
+}

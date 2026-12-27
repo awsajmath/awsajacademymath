@@ -1,0 +1,265 @@
+{
+ "id": "G1_Find_three_quarters",
+ "module": "g1_find_three_quarters",
+ "gap": "The Exit asked three fourths of 8, the same as I Do 1, We Do 4 and Extra Practice 1.",
+ "new": {
+  "exit-0": {
+   "item": "dict(OLD, prompt=\"Find three fourths of 28.\", svg=plates([7, 7, 7, 7], r=11), work=AN(big(f\"{TQ} of 28 = {{B}}\"), \"21\"), a=\"21\")",
+   "g": {
+    "intro": "In this problem we find 3 fourths of 28.",
+    "teach": "1 fourth of 28 is 7. 3 fourths is 3 groups of 7: 21.",
+    "how": [
+     "Count the groups: 4 equal groups.",
+     "1 group is 7.",
+     "Count 3 groups: 7, 14, 21."
+    ],
+    "say": "1 fourth of 28 is 7. / *3 fourths* is 3 groups. | 7 + 7 + 7 = [21].",
+    "tier": "Find 1 fourth first: count 1 group. Then 2 groups. Then 3 groups.",
+    "watch": "Writing 7 (only 1 fourth). Response: “That is 1 group. How many groups do we need?”",
+    "concrete": [
+     "Put 7 counters in each of 4 cups: 28.",
+     "1 cup is 1 fourth: 7.",
+     "Pour 3 cups together. Count: 21."
+    ],
+    "visual": [
+     "Circle 3 of the 4 groups.",
+     "Write 7, 14, 21 under them."
+    ],
+    "words": "1 fourth is 1 group. 3 fourths is 3 groups.",
+    "best": [
+     {
+      "k": "barmodel",
+      "mode": "share",
+      "total": 28,
+      "groups": 4,
+      "each": 7
+     },
+     {
+      "k": "sharemat",
+      "total": 28,
+      "groups": 4,
+      "mode": "share"
+     },
+     {
+      "k": "equalgroups",
+      "groups": 4,
+      "each": 7,
+      "total": 28
+     }
+    ]
+   },
+   "g3": {
+    "say": "Show me what you learned today on your own.",
+    "ask": "How many groups do we count?",
+    "right": "21",
+    "mistake": "Writes 7, giving only 1 fourth."
+   },
+   "steps": {
+    "goal": "We find: three fourths of 28.",
+    "steps": [
+     "28 is in 4 equal groups.",
+     "Count 1 group: 7. One fourth of 28 is 7.",
+     "Three fourths is 3 groups: 7 + 7 + 7.",
+     "Count on: 7, 14, 21. So three fourths of 28 is 21."
+    ],
+    "why": "Each fourth of 28 is 7, and 3 groups of 7 make 21.",
+    "say": [
+     "One fourth of 28 is 7.",
+     "Three fourths is 3 groups.",
+     "7 + 7 + 7 = 21."
+    ],
+    "answer": "Three fourths of 28 is 21.",
+    "keep": [
+     {
+      "k": "own",
+      "marks": [],
+      "crop": [
+       0,
+       0,
+       570,
+       176
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "ring",
+        2,
+        2,
+        134,
+        134,
+        "r"
+       ],
+       [
+        "t",
+        69,
+        156,
+        "7",
+        "k",
+        30
+       ]
+      ],
+      "crop": [
+       0,
+       0,
+       570,
+       176
+      ]
+     },
+     [
+      {
+       "k": "own",
+       "marks": [
+        [
+         "ring",
+         2,
+         2,
+         134,
+         134,
+         "r"
+        ],
+        [
+         "ring",
+         146,
+         2,
+         134,
+         134,
+         "r"
+        ],
+        [
+         "ring",
+         290,
+         2,
+         134,
+         134,
+         "r"
+        ],
+        [
+         "t",
+         69,
+         156,
+         "7",
+         "k",
+         30
+        ],
+        [
+         "t",
+         213,
+         156,
+         "7",
+         "k",
+         30
+        ],
+        [
+         "t",
+         357,
+         156,
+         "7",
+         "k",
+         30
+        ]
+       ],
+       "crop": [
+        0,
+        0,
+        570,
+        176
+       ]
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "eq",
+         "7 + 7 + 7 = ?",
+         36
+        ]
+       ]
+      }
+     ],
+     [
+      {
+       "k": "own",
+       "marks": [
+        [
+         "ring",
+         2,
+         2,
+         134,
+         134,
+         "r"
+        ],
+        [
+         "ring",
+         146,
+         2,
+         134,
+         134,
+         "r"
+        ],
+        [
+         "ring",
+         290,
+         2,
+         134,
+         134,
+         "r"
+        ],
+        [
+         "t",
+         69,
+         156,
+         "7",
+         "k",
+         30
+        ],
+        [
+         "t",
+         213,
+         156,
+         "14",
+         "k",
+         30
+        ],
+        [
+         "t",
+         357,
+         156,
+         "21",
+         "k",
+         30
+        ]
+       ],
+       "crop": [
+        0,
+        0,
+        570,
+        176
+       ]
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "eq",
+         "7 + 7 + 7 = {b:21}",
+         36
+        ]
+       ]
+      }
+     ]
+    ],
+    "pic": {
+     "first": true,
+     "see": []
+    }
+   },
+   "line": "Counts 3 of the 4 equal groups: 21.",
+   "materials": "28 counters, 4 cups",
+   "show": [
+    "21"
+   ]
+  }
+ }
+}

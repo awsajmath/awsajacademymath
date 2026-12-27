@@ -6,17 +6,22 @@ from g1_3 import dial, beaker, jumps
 D = {}
 
 # ================================================================ mass
-D['g1-compare-mass'] = [Q('The cup is lighter. The book is heavier', 'cup lighter, book heavier', [
-    W('Cup: heavier', 'Thought up means heavy', 'Thought the side that is **up** is heavier. On a scale the heavy side goes **down**.', 'Heavy goes down. Light goes up.', [
+D['g1-compare-mass'] = [Q('The cup is lighter. Its side is up', 'lighter; its side is up', [
+    W('Circled heavier', 'Thought up means heavy', 'Thought the side that is **up** is heavier. On a scale the heavy side goes **down**.', 'Heavy goes down. Light goes up.', [
         S('Hold 2 things', E('heavy: **down**', 'light: **up**'), '“Hold a book and a paper. Which hand goes **down**? The heavy one.”'),
         S('Look at the scale', BS('cup', 'book', 'r'), '“The cup is **up**. The book is **down**.”'),
-        S('Say both', E('up: **lighter**', 'down: **heavier**'), '“The cup is **lighter**. The book is **heavier**.”')],
+        S('Say the word and why', E('The cup is **lighter**.', 'Its side is **up**.'), '“The cup is **lighter**. I know because its side is **up**.”')],
         ('On a scale a pen is up and a box is down. Which is heavier?', 'the box', 'the pen'), use='a scale, a cup, a book'),
-    W('Circled 1 word only', 'Stopped at the cup', 'Circled a word for the cup and stopped. The book needs a word too.', 'Do 1 line for each thing: cup, then book.', [
-        S('Point to the 2 things', BS('cup', 'book', 'r'), '“There are 2 things: a cup and a book. We need 2 words.”'),
-        S('Do the cup', E('cup: up', '**lighter**'), '“The cup side is up. Circle **lighter**.”'),
-        S('Do the book', E('book: down', '**heavier**'), '“The book side is down. Circle **heavier**.”')],
-        ('A key is up, a shoe is down. Say a word for each.', 'lighter, heavier', 'only: lighter'), show=0, use='a scale, a cup, a book')])]
+    W('Because it is small', 'Looked at the size', 'Used the size, not the scale. A small thing can be heavy and a big thing can be light.', 'Look at the scale, not at the size.', [
+        S('Show small and heavy', BS('small rock', 'big sponge', 'l'), '“The rock is small. But its side is **down**. It is heavier.”'),
+        S('Look at the scale', BS('cup', 'book', 'r'), '“Which side is up? The **cup** side.”'),
+        S('Say why', E('I know because', 'its side is **up**.'), '“The cup is **lighter**. I know because its side is **up**.”')],
+        ('A big sponge is up. A small rock is down. Which is lighter?', 'the sponge', 'the rock'), show=0, use='a scale, a sponge, a rock'),
+    W('Gave no reason', 'Did not say why', 'Circled a word but left “I know because” empty. The reason is what you **see** on the scale.', 'Say what you see: up or down.', [
+        S('Point to the cup side', BS('cup', 'book', 'r'), '“What do you see? Is the cup side up or down?” (up)'),
+        S('Match what we see', TB(['side is up', 'lighter'], ['side is down', 'heavier'], z=24, hi=[(0, None)]), '“Up means **lighter**. Down means **heavier**.”'),
+        S('Say all of it', E('The cup is **lighter**.', 'Its side is **up**.'), '“The cup is **lighter**. I know because its side is **up**.”')],
+        ('A key is up. A shoe is down. Why is the shoe heavier?', 'its side is down', 'no reason'), use='a scale, a cup, a book')])]
 
 K13 = lambda **o: dial(13, 20, 2, 1, 'kg', **o)
 def step13(**o): return NL(10, 16, 1, t=[(10, '10'), (12, '12'), (14, '14'), (16, '16')], **o)

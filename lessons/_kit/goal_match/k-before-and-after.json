@@ -1,0 +1,204 @@
+{
+ "id": "K_Before_and_after",
+ "module": "k_before_and_after",
+ "gap": "The Exit asked only for before. It never asked students to put events in order or to use after. You Do 2 had the same pictures as I Do 2.",
+ "swap": [
+  [
+   "youdo-3",
+   "youdo-6"
+  ]
+ ],
+ "new": {
+  "exit-0": {
+   "item": "dict(wide=True, prompt=\"Put in order: 1, 2, 3. Circle what I do <b>after</b> school.\", svg=rbox_row([\"school\", \"bed\", \"wake\"], s=130), work=choices([\"wake up\", \"go to bed\"]), a=\"school 2, bed 3, wake up 1. After school: go to bed.\")",
+   "g": {
+    "intro": "In this problem we put 3 pictures in order. Then we use after.",
+    "teach": "First I wake up. Next I go to school. Last I go to bed. Bed is after school.",
+    "how": [
+     "What is first? Write 1 under wake up.",
+     "What is next? Write 2 under school.",
+     "What is last? Write 3 under bed.",
+     "After school: circle go to bed."
+    ],
+    "say": "*First* I wake up. [1] / Then school. [2] / Last I go to bed. [3] | *After* school / I [go to bed].",
+    "tier": "2 cards first: wake up and school. Which is first?",
+    "watch": "Circling wake up (mixes up before and after). Response: “After is later. What is later than school?”",
+    "concrete": [
+     "Act out the day: wake up, school, bed.",
+     "Put the 3 cards in order, left to right.",
+     "Point to school. Which card comes after?"
+    ],
+    "visual": [
+     "Point to each picture on the slide.",
+     "Write 1, 2, 3 under the pictures.",
+     "Put a finger on 2. Look for 3."
+    ],
+    "words": "What do I do first? What is after school?",
+    "best": [
+     {
+      "k": "sequencecards",
+      "cards": [
+       "wake up",
+       "school",
+       "bed"
+      ],
+      "order": [
+       0,
+       1,
+       2
+      ],
+      "slots": [
+       "First",
+       "Then",
+       "Finally"
+      ],
+      "mode": "order"
+     },
+     {
+      "k": "numcards",
+      "from": 1,
+      "to": 3,
+      "order": "shuffle",
+      "label": "Order cards 1 to 3"
+     },
+     {
+      "k": "numbertrack",
+      "from": 1,
+      "to": 3
+     }
+    ]
+   },
+   "g3": {
+    "say": "Show me what you learned today.",
+    "ask": "What is first? What do I do after school?",
+    "right": "school 2, bed 3, wake up 1 · go to bed",
+    "mistake": "Circles wake up: mixes up before and after."
+   },
+   "steps": {
+    "goal": "We find: the order, and what I do after school.",
+    "steps": [
+     "The day starts. First I wake up. Write 1.",
+     "Next I go to school. Write 2.",
+     "At night I go to bed. Write 3.",
+     "So bed is after school. Circle go to bed."
+    ],
+    "why": "In 1 day, 3 comes after 2. Bed comes after school.",
+    "say": [
+     "First I wake up.",
+     "Then I go to school.",
+     "After school I go to bed."
+    ],
+    "answer": "Wake up 1, school 2, bed 3. After school: go to bed.",
+    "keep": [
+     {
+      "k": "own",
+      "marks": [
+       [
+        "t",
+        369,
+        186,
+        "1",
+        "b",
+        36
+       ]
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "t",
+        369,
+        186,
+        "1",
+        "b",
+        36
+       ],
+       [
+        "t",
+        69,
+        186,
+        "2",
+        "b",
+        36
+       ]
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "t",
+        369,
+        186,
+        "1",
+        "b",
+        36
+       ],
+       [
+        "t",
+        69,
+        186,
+        "2",
+        "b",
+        36
+       ],
+       [
+        "t",
+        219,
+        186,
+        "3",
+        "b",
+        36
+       ]
+      ]
+     },
+     {
+      "k": "gk",
+      "p": [
+       [
+        "trk",
+        [
+         "wake up",
+         "school",
+         "bed"
+        ],
+        {
+         "now": 2,
+         "j": [
+          "",
+          "after"
+         ]
+        }
+       ],
+       [
+        "opt",
+        [
+         "wake up",
+         [
+          "go to bed",
+          "now"
+         ]
+        ]
+       ]
+      ]
+     }
+    ],
+    "pic": {
+     "first": true,
+     "see": []
+    }
+   },
+   "line": "Orders 3 events and uses after.",
+   "materials": "3 picture cards: wake up, school, bed",
+   "show": [
+    "2",
+    "3",
+    "1"
+   ],
+   "pick": [
+    1
+   ]
+  }
+ }
+}

@@ -1,0 +1,251 @@
+{
+ "id": "PK_Combine_shapes_with_4_sides",
+ "module": "pk_combine_shapes_with_4_sides",
+ "gap": "The Exit asked only to fold. The goal is to join and to fold, and the choices did not have a square.",
+ "new": {
+  "exit-0": {
+   "item": "dict(OLD, prompt=\"Fold or join. Match the shape you make.\", svg=__import__(\"defs._pk_a\", fromlist=[\"match\"]).match([shape(\"bigsq\", 100, col=\"#f4b183\", dash=\"h\"), stack(joined([(0, 0, 2, 1)], u=46, cols=[SQ]), joined([(0, 0, 2, 1)], u=46, cols=[RC]), gap=10)], [shape(\"square\", 100, fill=False), shape(\"rect\", 90, fill=False)], gap=90, vgap=16), a=\"Fold: a rectangle. Join: a square.\")",
+   "g": {
+    "intro": "In this problem we fold 1 shape and join 2 shapes.",
+    "teach": "Fold the square: 2 long, 2 short sides. Join the 2 rectangles: 4 sides the same.",
+    "how": [
+     "Fold the square on the line. Look at the sides.",
+     "Draw a line to the rectangle.",
+     "Join the 2 rectangles. Look at the sides.",
+     "Draw a line to the square."
+    ],
+    "say": "I *fold* the square. / It makes a [rectangle]. | I *join* 2 rectangles. / They make a [square].",
+    "tier": "Use real paper. Fold only first.",
+    "watch": "Matching the fold to the square. Response: “Fold it. Are all the sides the same now?”",
+    "concrete": [
+     "Fold a paper square on its middle line.",
+     "Push 2 paper rectangles together, long sides touching.",
+     "Look at the sides of each new shape."
+    ],
+    "visual": [
+     "Shade half of the square: a rectangle.",
+     "Draw 2 rectangles that touch: a square."
+    ],
+    "words": "What do you make when you fold? What do you make when you join?",
+    "best": [
+     {
+      "k": "paperfold",
+      "shape": "square",
+      "folds": [
+       "half"
+      ]
+     },
+     {
+      "k": "shapes2d",
+      "shapes": [
+       "rectangle",
+       "rectangle",
+       "square"
+      ],
+      "show": [
+       "sides"
+      ]
+     },
+     {
+      "k": "geoboard",
+      "size": 5,
+      "shapes": [
+       [
+        [
+         0,
+         0
+        ],
+        [
+         2,
+         0
+        ],
+        [
+         2,
+         1
+        ],
+        [
+         0,
+         1
+        ]
+       ],
+       [
+        [
+         0,
+         1
+        ],
+        [
+         2,
+         1
+        ],
+        [
+         2,
+         2
+        ],
+        [
+         0,
+         2
+        ]
+       ]
+      ],
+      "show": [
+       "sides"
+      ]
+     }
+    ]
+   },
+   "g3": {
+    "say": "Fold the first one. Join the next ones.",
+    "ask": "What shape do you make?",
+    "right": "Fold: a rectangle. Join: a square.",
+    "mistake": "Matches the fold to the square: thinks it stays a square."
+   },
+   "steps": {
+    "goal": "We find: the shape we make when we fold, and when we join.",
+    "steps": [
+     "Fold the square on the line.",
+     "2 long, 2 short sides. Match the rectangle.",
+     "Now join the 2 rectangles. Look at the sides.",
+     "So they make a square. Match the square."
+    ],
+    "why": "The fold makes 2 sides short. When we join, all 4 sides are the same.",
+    "say": [
+     "Fold: a rectangle.",
+     "Join: a square."
+    ],
+    "answer": "The square folds to make a rectangle. The 2 rectangles make a square.",
+    "pic": {
+     "first": true,
+     "see": []
+    },
+    "keep": [
+     {
+      "k": "own",
+      "marks": [
+       [
+        "paint",
+        "M17 22h100v50h-100Z",
+        "o",
+        1
+       ],
+       [
+        "fill",
+        14,
+        74,
+        106,
+        52,
+        "w"
+       ]
+      ],
+      "crop": [
+       -8,
+       -8,
+       519,
+       320
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "line",
+        154,
+        72,
+        334,
+        232,
+        "b"
+       ]
+      ],
+      "crop": [
+       -8,
+       -8,
+       519,
+       320
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "line",
+        154,
+        72,
+        334,
+        232,
+        "b"
+       ],
+       [
+        "arrow",
+        71,
+        212,
+        71,
+        236,
+        "r"
+       ],
+       [
+        "arrow",
+        71,
+        298,
+        71,
+        276,
+        "r"
+       ]
+      ],
+      "crop": [
+       -8,
+       -8,
+       519,
+       320
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "line",
+        154,
+        72,
+        334,
+        232,
+        "b"
+       ],
+       [
+        "line",
+        154,
+        232,
+        334,
+        72,
+        "b"
+       ]
+      ],
+      "crop": [
+       -8,
+       -8,
+       519,
+       320
+      ]
+     }
+    ]
+   },
+   "materials": "1 paper square, 2 paper rectangles",
+   "draw": [
+    [
+     "line",
+     154,
+     72,
+     334,
+     232,
+     "r"
+    ],
+    [
+     "line",
+     154,
+     232,
+     334,
+     72,
+     "r"
+    ]
+   ],
+   "line": "Matches the fold to the rectangle and the join to the square."
+  }
+ }
+}

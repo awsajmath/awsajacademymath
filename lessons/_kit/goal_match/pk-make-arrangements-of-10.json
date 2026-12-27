@@ -1,0 +1,957 @@
+{
+ "id": "PK_Make_arrangements_of_10",
+ "module": "pk_make_arrangements_of_10",
+ "gap": "The goal is to make 10 in different ways. The Exit only counted 6 and 4, the same as We Do 3, and no I Do made 10. All You Do answers were 10.",
+ "new": {
+  "ido-1": {
+   "item": "dict(wide=True, prompt=\"Draw more dots. Make 10. “___ and ___. 10 in all.”\", svg=side(pombox([\"GB\", \"BYG\", \"YB\"], s=50), __import__(\"svg\")._svg(204,202,'<rect x=\"2\" y=\"2\" width=\"200\" height=\"198\" rx=\"16\" fill=\"#ffffff\" stroke=\"#4a6fb0\" stroke-width=\"3\"/>'), gap=40), work=\"\", a=\"Draw 3 dots. “7 and 3. 10 in all.”\", notes=\"Count the first tray: 7. SAY: 'I want 10. I start at 7.' Draw 1 dot at a time: '8, 9, 10. Stop.' Count the new dots: 3. All say: '7 and 3. 10 in all.' ASK: '5 and 5 is 10 too. Can we make 10 in different ways?' (yes)\")",
+   "g": {
+    "intro": "In this problem we start with 7. We draw more to make 10.",
+    "teach": "Start at 7. Count on and draw until 10.",
+    "how": [
+     "Count here: 7.",
+     "Draw and count on: 8, 9, 10.",
+     "Say: “7 and 3. 10 in all.”"
+    ],
+    "say": "*Count on* to 10. | [7] and [3]. / 10 in all.",
+    "tier": "Use real pom-poms. Put them in the empty tray and count on to 10.",
+    "watch": "Drawing 10 dots in the empty tray. Response: “We have 7 already. Start at 7.”",
+    "concrete": [
+     "Put 7 counters in 1 tray.",
+     "Put more in the other tray. Count on from 7 to 10.",
+     "Count the new ones: 3."
+    ],
+    "visual": [
+     "Count the dots in the first tray.",
+     "Draw dots in the empty tray. Stop at 10."
+    ],
+    "words": "We have 7. How many more make 10?",
+    "best": [
+     {
+      "k": "tenframe",
+      "count": 7,
+      "count2": 3
+     },
+     {
+      "k": "partmat",
+      "whole": 10,
+      "parts": [
+       7,
+       3
+      ]
+     },
+     {
+      "k": "countmat",
+      "n": 10,
+      "kind": "counter",
+      "layout": "scatter"
+     }
+    ]
+   },
+   "g3": {
+    "say": "Count the 7. Then draw more.",
+    "ask": "How many did you draw to make 10?",
+    "right": "Draws 3 dots. 7 and 3. 10 in all.",
+    "mistake": "Draws 10 dots: does not count the 7."
+   },
+   "steps": {
+    "goal": "We find: how many more make 10.",
+    "steps": [
+     "Count this tray. How many?",
+     "There are 7. Draw and count on. Stop at 10.",
+     "So 7 and 3 make 10."
+    ],
+    "why": "7 here and 3 here is 10 in all.",
+    "say": [
+     "7 here.",
+     "8, 9, 10.",
+     "10 in all."
+    ],
+    "answer": "7 and 3. 10 in all.",
+    "keep": [
+     {
+      "k": "own",
+      "marks": [
+       [
+        "t",
+        71,
+        41,
+        "1",
+        "k",
+        26
+       ],
+       [
+        "t",
+        131,
+        41,
+        "2",
+        "k",
+        26
+       ],
+       [
+        "t",
+        41,
+        101,
+        "3",
+        "k",
+        26
+       ],
+       [
+        "t",
+        101,
+        101,
+        "4",
+        "k",
+        26
+       ],
+       [
+        "t",
+        161,
+        101,
+        "5",
+        "k",
+        26
+       ],
+       [
+        "t",
+        71,
+        161,
+        "6",
+        "k",
+        26
+       ],
+       [
+        "t",
+        131,
+        161,
+        "7",
+        "k",
+        26
+       ]
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "t",
+        71,
+        41,
+        "1",
+        "k",
+        26
+       ],
+       [
+        "t",
+        131,
+        41,
+        "2",
+        "k",
+        26
+       ],
+       [
+        "t",
+        41,
+        101,
+        "3",
+        "k",
+        26
+       ],
+       [
+        "t",
+        101,
+        101,
+        "4",
+        "k",
+        26
+       ],
+       [
+        "t",
+        161,
+        101,
+        "5",
+        "k",
+        26
+       ],
+       [
+        "t",
+        71,
+        161,
+        "6",
+        "k",
+        26
+       ],
+       [
+        "t",
+        131,
+        161,
+        "7",
+        "k",
+        26
+       ],
+       [
+        "paint",
+        "M320,56 a24,24 0 1 0 48,0 a24,24 0 1 0 -48,0 Z",
+        "r"
+       ],
+       [
+        "paint",
+        "M268,146 a24,24 0 1 0 48,0 a24,24 0 1 0 -48,0 Z",
+        "r"
+       ],
+       [
+        "paint",
+        "M372,146 a24,24 0 1 0 48,0 a24,24 0 1 0 -48,0 Z",
+        "r"
+       ],
+       [
+        "t",
+        344,
+        56,
+        "8",
+        "w",
+        26
+       ],
+       [
+        "t",
+        292,
+        146,
+        "9",
+        "w",
+        26
+       ],
+       [
+        "t",
+        396,
+        146,
+        "10",
+        "w",
+        26
+       ]
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "paint",
+        "M320,56 a24,24 0 1 0 48,0 a24,24 0 1 0 -48,0 Z",
+        "r"
+       ],
+       [
+        "paint",
+        "M268,146 a24,24 0 1 0 48,0 a24,24 0 1 0 -48,0 Z",
+        "r"
+       ],
+       [
+        "paint",
+        "M372,146 a24,24 0 1 0 48,0 a24,24 0 1 0 -48,0 Z",
+        "r"
+       ]
+      ]
+     }
+    ],
+    "pic": {
+     "first": true,
+     "see": []
+    },
+    "boxes": [
+     "7",
+     "3"
+    ]
+   },
+   "draw": [
+    [
+     "paint",
+     "M320,56 a24,24 0 1 0 48,0 a24,24 0 1 0 -48,0 Z",
+     "r"
+    ],
+    [
+     "paint",
+     "M268,146 a24,24 0 1 0 48,0 a24,24 0 1 0 -48,0 Z",
+     "r"
+    ],
+    [
+     "paint",
+     "M372,146 a24,24 0 1 0 48,0 a24,24 0 1 0 -48,0 Z",
+     "r"
+    ]
+   ],
+   "show": [
+    "7",
+    "3"
+   ],
+   "materials": "10 counters, 2 trays"
+  },
+  "youdo-2": {
+   "item": "dict(OLD, svg=stack(_two([\"GB\", \"Y\", \"BG\"], [\"YB\", \"GB\"], s=52), numcards([8, 9, 10]), gap=26), a=\"9\")",
+   "g": {
+    "intro": "In this problem we count 5 and 4.",
+    "teach": "Count all of them. Not every answer is 10.",
+    "how": [
+     "Count this tray: 5.",
+     "Count on: 6, 7, 8, 9.",
+     "Circle 9."
+    ],
+    "say": "Count *all* of them. | 5 here and 4 here. / [9] in all.",
+    "tier": "Use 3 and 2 first. Count all: 5.",
+    "watch": "Circling 10 with no counting. Response: “Touch each one. Count again.”",
+    "concrete": [
+     "Put 5 counters in 1 tray and 4 in the other.",
+     "Touch each one and count: 9."
+    ],
+    "visual": [
+     "Count each part: 5 and 4.",
+     "Count on from 5 to 9."
+    ],
+    "words": "5 here. Count on. How many in all?",
+    "best": [
+     {
+      "k": "tenframe",
+      "count": 5,
+      "count2": 4
+     },
+     {
+      "k": "partmat",
+      "whole": 9,
+      "parts": [
+       5,
+       4
+      ],
+      "start": "whole"
+     },
+     {
+      "k": "countmat",
+      "n": 9,
+      "kind": "counter",
+      "layout": "scatter"
+     }
+    ]
+   },
+   "g3": {
+    "say": "Count each tray.",
+    "ask": "How many in all?",
+    "right": "9",
+    "mistake": "Circles 10: does not count."
+   },
+   "steps": {
+    "goal": "We find: how many in all.",
+    "steps": [
+     "Look at the 2 trays.",
+     "Count this tray. How many?",
+     "There are 5. Count on here. How many?",
+     "So 5 and 4 make 9. Circle 9."
+    ],
+    "why": "5 and 4 make 9.",
+    "say": [
+     "5 here.",
+     "4 here.",
+     "9 in all."
+    ],
+    "answer": "5 here and 4 here make 9.",
+    "keep": [
+     {
+      "k": "own",
+      "marks": []
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "t",
+        42,
+        42,
+        "1",
+        "k",
+        26
+       ],
+       [
+        "t",
+        104,
+        42,
+        "2",
+        "k",
+        26
+       ],
+       [
+        "t",
+        73,
+        104,
+        "3",
+        "k",
+        26
+       ],
+       [
+        "t",
+        42,
+        166,
+        "4",
+        "k",
+        26
+       ],
+       [
+        "t",
+        104,
+        166,
+        "5",
+        "k",
+        26
+       ]
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "t",
+        42,
+        42,
+        "1",
+        "k",
+        26
+       ],
+       [
+        "t",
+        104,
+        42,
+        "2",
+        "k",
+        26
+       ],
+       [
+        "t",
+        73,
+        104,
+        "3",
+        "k",
+        26
+       ],
+       [
+        "t",
+        42,
+        166,
+        "4",
+        "k",
+        26
+       ],
+       [
+        "t",
+        104,
+        166,
+        "5",
+        "k",
+        26
+       ],
+       [
+        "t",
+        228,
+        73,
+        "6",
+        "k",
+        26
+       ],
+       [
+        "t",
+        290,
+        73,
+        "7",
+        "k",
+        26
+       ],
+       [
+        "t",
+        228,
+        135,
+        "8",
+        "k",
+        26
+       ],
+       [
+        "t",
+        290,
+        135,
+        "?",
+        "k",
+        26
+       ]
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "t",
+        42,
+        42,
+        "1",
+        "k",
+        26
+       ],
+       [
+        "t",
+        104,
+        42,
+        "2",
+        "k",
+        26
+       ],
+       [
+        "t",
+        73,
+        104,
+        "3",
+        "k",
+        26
+       ],
+       [
+        "t",
+        42,
+        166,
+        "4",
+        "k",
+        26
+       ],
+       [
+        "t",
+        104,
+        166,
+        "5",
+        "k",
+        26
+       ],
+       [
+        "t",
+        228,
+        73,
+        "6",
+        "k",
+        26
+       ],
+       [
+        "t",
+        290,
+        73,
+        "7",
+        "k",
+        26
+       ],
+       [
+        "t",
+        228,
+        135,
+        "8",
+        "k",
+        26
+       ],
+       [
+        "t",
+        290,
+        135,
+        "9",
+        "k",
+        26
+       ],
+       [
+        "ring",
+        125,
+        232,
+        82,
+        96,
+        "b"
+       ]
+      ]
+     }
+    ],
+    "pic": {
+     "first": true,
+     "see": []
+    }
+   },
+   "draw": [
+    [
+     "t",
+     42,
+     42,
+     "1",
+     "k",
+     26
+    ],
+    [
+     "t",
+     104,
+     42,
+     "2",
+     "k",
+     26
+    ],
+    [
+     "t",
+     73,
+     104,
+     "3",
+     "k",
+     26
+    ],
+    [
+     "t",
+     42,
+     166,
+     "4",
+     "k",
+     26
+    ],
+    [
+     "t",
+     104,
+     166,
+     "5",
+     "k",
+     26
+    ],
+    [
+     "t",
+     228,
+     73,
+     "6",
+     "k",
+     26
+    ],
+    [
+     "t",
+     290,
+     73,
+     "7",
+     "k",
+     26
+    ],
+    [
+     "t",
+     228,
+     135,
+     "8",
+     "k",
+     26
+    ],
+    [
+     "t",
+     290,
+     135,
+     "9",
+     "k",
+     26
+    ],
+    [
+     "ring",
+     125,
+     232,
+     82,
+     96,
+     "r"
+    ]
+   ],
+   "materials": "9 counters, 2 trays"
+  },
+  "exit-0": {
+   "item": "dict(OLD, prompt=\"1. Draw more dots. Make 10. 2. Explain: “___ and ___. 10 in all.”\", svg=side(pombox([\"GB\", \"YG\"], s=50, pad=14), __import__(\"svg\")._svg(204,170,'<rect x=\"2\" y=\"2\" width=\"200\" height=\"166\" rx=\"16\" fill=\"#ffffff\" stroke=\"#4a6fb0\" stroke-width=\"3\"/>'), gap=40), work=\"\", a=\"Draw 6 dots. “4 and 6. 10 in all.”\")",
+   "g": {
+    "intro": "In this problem we start with 4. We draw more to make 10.",
+    "teach": "Start at 4. Count on and draw until 10.",
+    "how": [
+     "Count here: 4.",
+     "Draw and count on: 5, 6, 7, 8, 9, 10.",
+     "Say: “4 and 6. 10 in all.”"
+    ],
+    "say": "*Count on* to 10. | [4] and [6]. / 10 in all.",
+    "tier": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+    "watch": "Drawing 10 dots in the empty tray. Note it; do not correct during the exit ticket.",
+    "concrete": [
+     "Put 4 counters in 1 tray.",
+     "Put more in the other tray. Count on from 4 to 10.",
+     "Count the new ones: 6."
+    ],
+    "visual": [
+     "Count the dots in the first tray.",
+     "Draw dots in the empty tray. Stop at 10."
+    ],
+    "words": "We have 4. How many more make 10?",
+    "best": [
+     {
+      "k": "tenframe",
+      "count": 4,
+      "count2": 6
+     },
+     {
+      "k": "partmat",
+      "whole": 10,
+      "parts": [
+       4,
+       6
+      ]
+     },
+     {
+      "k": "countmat",
+      "n": 10,
+      "kind": "counter",
+      "layout": "scatter"
+     }
+    ]
+   },
+   "g3": {
+    "say": "Count the 4. Then draw more.",
+    "ask": "How many did you draw to make 10?",
+    "right": "Draws 6 dots. 4 and 6. 10 in all.",
+    "mistake": "Draws 10 dots: does not count the 4."
+   },
+   "steps": {
+    "goal": "We find: how many more make 10.",
+    "steps": [
+     "Count this tray. How many?",
+     "There are 4. Draw and count on. Stop at 10.",
+     "So 4 and 6 make 10."
+    ],
+    "why": "4 here and 6 here is 10 in all.",
+    "say": [
+     "4 here.",
+     "5, 6, 7, 8, 9, 10.",
+     "10 in all."
+    ],
+    "answer": "4 and 6. 10 in all.",
+    "keep": [
+     {
+      "k": "own",
+      "marks": [
+       [
+        "t",
+        41,
+        55,
+        "1",
+        "k",
+        26
+       ],
+       [
+        "t",
+        101,
+        55,
+        "2",
+        "k",
+        26
+       ],
+       [
+        "t",
+        41,
+        115,
+        "3",
+        "k",
+        26
+       ],
+       [
+        "t",
+        101,
+        115,
+        "4",
+        "k",
+        26
+       ]
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "t",
+        41,
+        55,
+        "1",
+        "k",
+        26
+       ],
+       [
+        "t",
+        101,
+        55,
+        "2",
+        "k",
+        26
+       ],
+       [
+        "t",
+        41,
+        115,
+        "3",
+        "k",
+        26
+       ],
+       [
+        "t",
+        101,
+        115,
+        "4",
+        "k",
+        26
+       ],
+       [
+        "paint",
+        "M194,46 a24,24 0 1 0 48,0 a24,24 0 1 0 -48,0 Z",
+        "r"
+       ],
+       [
+        "paint",
+        "M258,46 a24,24 0 1 0 48,0 a24,24 0 1 0 -48,0 Z",
+        "r"
+       ],
+       [
+        "paint",
+        "M322,46 a24,24 0 1 0 48,0 a24,24 0 1 0 -48,0 Z",
+        "r"
+       ],
+       [
+        "paint",
+        "M194,120 a24,24 0 1 0 48,0 a24,24 0 1 0 -48,0 Z",
+        "r"
+       ],
+       [
+        "paint",
+        "M258,120 a24,24 0 1 0 48,0 a24,24 0 1 0 -48,0 Z",
+        "r"
+       ],
+       [
+        "paint",
+        "M322,120 a24,24 0 1 0 48,0 a24,24 0 1 0 -48,0 Z",
+        "r"
+       ],
+       [
+        "t",
+        218,
+        46,
+        "5",
+        "w",
+        26
+       ],
+       [
+        "t",
+        282,
+        46,
+        "6",
+        "w",
+        26
+       ],
+       [
+        "t",
+        346,
+        46,
+        "7",
+        "w",
+        26
+       ],
+       [
+        "t",
+        218,
+        120,
+        "8",
+        "w",
+        26
+       ],
+       [
+        "t",
+        282,
+        120,
+        "9",
+        "w",
+        26
+       ],
+       [
+        "t",
+        346,
+        120,
+        "10",
+        "w",
+        26
+       ]
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "paint",
+        "M194,46 a24,24 0 1 0 48,0 a24,24 0 1 0 -48,0 Z",
+        "r"
+       ],
+       [
+        "paint",
+        "M258,46 a24,24 0 1 0 48,0 a24,24 0 1 0 -48,0 Z",
+        "r"
+       ],
+       [
+        "paint",
+        "M322,46 a24,24 0 1 0 48,0 a24,24 0 1 0 -48,0 Z",
+        "r"
+       ],
+       [
+        "paint",
+        "M194,120 a24,24 0 1 0 48,0 a24,24 0 1 0 -48,0 Z",
+        "r"
+       ],
+       [
+        "paint",
+        "M258,120 a24,24 0 1 0 48,0 a24,24 0 1 0 -48,0 Z",
+        "r"
+       ],
+       [
+        "paint",
+        "M322,120 a24,24 0 1 0 48,0 a24,24 0 1 0 -48,0 Z",
+        "r"
+       ]
+      ]
+     }
+    ],
+    "pic": {
+     "first": true,
+     "see": []
+    },
+    "boxes": [
+     "4",
+     "6"
+    ]
+   },
+   "draw": [
+    [
+     "paint",
+     "M194,46 a24,24 0 1 0 48,0 a24,24 0 1 0 -48,0 Z",
+     "r"
+    ],
+    [
+     "paint",
+     "M258,46 a24,24 0 1 0 48,0 a24,24 0 1 0 -48,0 Z",
+     "r"
+    ],
+    [
+     "paint",
+     "M322,46 a24,24 0 1 0 48,0 a24,24 0 1 0 -48,0 Z",
+     "r"
+    ],
+    [
+     "paint",
+     "M194,120 a24,24 0 1 0 48,0 a24,24 0 1 0 -48,0 Z",
+     "r"
+    ],
+    [
+     "paint",
+     "M258,120 a24,24 0 1 0 48,0 a24,24 0 1 0 -48,0 Z",
+     "r"
+    ],
+    [
+     "paint",
+     "M322,120 a24,24 0 1 0 48,0 a24,24 0 1 0 -48,0 Z",
+     "r"
+    ]
+   ],
+   "show": [
+    "4",
+    "6"
+   ],
+   "materials": "10 counters, 2 trays",
+   "line": "Counts on from 4 and makes 10. Note who draws 10 dots."
+  }
+ }
+}

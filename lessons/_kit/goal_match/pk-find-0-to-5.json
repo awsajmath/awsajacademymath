@@ -1,0 +1,217 @@
+{
+ "id": "PK_Find_0_to_5",
+ "module": "pk_find_0_to_5",
+ "gap": "The Exit asked only for zero. The goal is to find how many, from 0 to 5. Now students count each card and find its number.",
+ "new": {
+  "exit-0": {
+   "item": "dict(OLD, prompt=\"How many? Match each card to its number.\", svg=(lambda D: stack(side(*[stack(c, D, gap=8) for c in (dotcard(3, 104), blank(104, 104), ahand(4, 112, tone=\"brown\"))], gap=80), side(*[stack(D, numcard(n, w=64, h=72, fs=50), gap=8) for n in (0, 4, 3)], gap=120), gap=44))('<svg viewBox=\"0 0 20 20\" width=\"20\" height=\"20\" xmlns=\"http://www.w3.org/2000/svg\"><circle cx=\"10\" cy=\"10\" r=\"8\" fill=\"#1c1c1c\"/></svg>'), a=\"3 dots to 3; the empty card to 0; 4 fingers to 4\")",
+   "g": {
+    "intro": "In this problem we count each card and find its number.",
+    "teach": "The last number we say tells how many. No dots: 0.",
+    "how": [
+     "Count the dots: 1, 2, 3. Draw a line to 3.",
+     "No dots here: 0. Draw a line to 0.",
+     "Count the fingers: 4. Draw a line to 4."
+    ],
+    "say": "I *count* each card. | [3] dots. / No dots: [0]. / [4] fingers.",
+    "tier": "Do only the empty card first. How many dots?",
+    "watch": "Saying 1 for the empty card. Response: “Count the dots, not the card. None is 0.”",
+    "concrete": [
+     "Make 3 dots, an empty card and 4 fingers.",
+     "Count each one: 3, 0, 4.",
+     "Put the number card under it."
+    ],
+    "visual": [
+     "Point to each dot and count.",
+     "Draw a line to the number."
+    ],
+    "words": "How many dots? How many fingers? Find the number.",
+    "best": [
+     {
+      "k": "dotcards",
+      "n": 3,
+      "layout": "dice"
+     },
+     {
+      "k": "dotcards",
+      "n": 0,
+      "layout": "dice"
+     },
+     {
+      "k": "fingers",
+      "n": 4
+     }
+    ]
+   },
+   "g3": {
+    "say": "Count each card. Draw a line to its number.",
+    "ask": "How many are on each card?",
+    "right": "3 dots to 3. The empty card to 0. 4 fingers to 4.",
+    "mistake": "Matches the empty card to another number: thinks a card must have dots."
+   },
+   "steps": {
+    "goal": "We find: how many on each card.",
+    "steps": [
+     "Count the dots. How many?",
+     "3 dots. Look at this card. How many?",
+     "No dots is 0. Count the fingers.",
+     "So there are 4 fingers. Draw a line to 4."
+    ],
+    "why": "We count, then we find the number. None is 0.",
+    "say": [
+     "3 dots.",
+     "No dots: 0.",
+     "4 fingers."
+    ],
+    "answer": "The card with 3 dots goes to 3. The empty card goes to 0. The 4 fingers go to 4.",
+    "pic": {
+     "first": true,
+     "see": []
+    },
+    "keep": [
+     {
+      "k": "own",
+      "marks": [
+       [
+        "ring",
+        -3,
+        -1,
+        118,
+        118
+       ]
+      ],
+      "crop": [
+       -8,
+       -8,
+       488,
+       312
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "line",
+        56,
+        132,
+        428,
+        198,
+        "b"
+       ],
+       [
+        "ring",
+        189,
+        -1,
+        118,
+        118
+       ]
+      ],
+      "crop": [
+       -8,
+       -8,
+       488,
+       312
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "line",
+        56,
+        132,
+        428,
+        198,
+        "b"
+       ],
+       [
+        "line",
+        248,
+        132,
+        44,
+        198,
+        "b"
+       ],
+       [
+        "ring",
+        381,
+        -3,
+        94,
+        122
+       ]
+      ],
+      "crop": [
+       -8,
+       -8,
+       488,
+       312
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "line",
+        56,
+        132,
+        428,
+        198,
+        "b"
+       ],
+       [
+        "line",
+        248,
+        132,
+        44,
+        198,
+        "b"
+       ],
+       [
+        "line",
+        428,
+        134,
+        236,
+        198,
+        "b"
+       ]
+      ],
+      "crop": [
+       -8,
+       -8,
+       488,
+       312
+      ]
+     }
+    ]
+   },
+   "materials": "3 counters, number cards 0, 3 and 4",
+   "draw": [
+    [
+     "line",
+     56,
+     132,
+     428,
+     198,
+     "r"
+    ],
+    [
+     "line",
+     248,
+     132,
+     44,
+     198,
+     "r"
+    ],
+    [
+     "line",
+     428,
+     134,
+     236,
+     198,
+     "r"
+    ]
+   ],
+   "line": "Counts 3, 0 and 4 and matches each number."
+  }
+ }
+}

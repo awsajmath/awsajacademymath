@@ -1,0 +1,522 @@
+{
+ "id": "G1_10s_and_1s_on_the_number_line_to_100",
+ "module": "g1_10s_and_1s_on_the_number_line_to_100",
+ "gap": "The goal is to read and place numbers. The Exit only read a number, and no I Do or You Do placed one.",
+ "swap": [
+  [
+   "youdo-1",
+   "youdo-10"
+  ]
+ ],
+ "new": {
+  "ido-1": {
+   "item": "dict(OLD, prompt=\"Write the number at the arrow. Draw an arrow to show 42.\", svg=nl(40, 50, 10, room=58, draw=True, arrows=[(47, \"\")], **W), work=AN(eq(\"The arrow is on {B}.\"), \"47\"), a=\"47. Arrow for 42: 2 marks after 40.\")",
+   "g": {
+    "intro": "In this problem we read a number at an arrow. Then we draw an arrow for a number.",
+    "teach": "Each interval is 1. Start at 40 and count on in 1s, to read and to place.",
+    "how": [
+     "Start at 40. Count on: 41, 42 ... 47.",
+     "Write 47.",
+     "Start at 40 again. Count on 2: 41, 42.",
+     "Draw an arrow on that mark."
+    ],
+    "say": "Each interval is *1*. / I start at 40 / and count on. | The arrow is on [47]. / 42 is [2] marks after 40.",
+    "tier": "Read an arrow 1 mark after 40 first. Then draw an arrow for 42.",
+    "watch": "Counting 40 as 1. Response: “40 is the start. The first jump is 41.”",
+    "concrete": [
+     "Put a counter on 40 on a desk number line.",
+     "Move it 1 jump at a time to 47.",
+     "Go back to 40. Move it 2 jumps to 42."
+    ],
+    "visual": [
+     "Point to 40 and 50.",
+     "Draw 7 jumps of 1 to the arrow.",
+     "Draw 2 jumps of 1 from 40. Draw the new arrow."
+    ],
+    "words": "I start at 40 and count on in 1s. I read 47. I place 42.",
+    "best": [
+     {
+      "k": "numberline",
+      "from": 40,
+      "to": 50,
+      "step": 1,
+      "labels": "ends",
+      "marks": [
+       {
+        "at": 47,
+        "show": "?"
+       },
+       {
+        "at": 42,
+        "show": "42"
+       }
+      ],
+      "answer": 47
+     },
+     {
+      "k": "zoomline",
+      "n": 47,
+      "from": 0,
+      "to": 100,
+      "levels": 2,
+      "answer": 47
+     },
+     {
+      "k": "bundles",
+      "tens": 4,
+      "ones": 7
+     }
+    ]
+   },
+   "g3": {
+    "say": "I start at 40. I count on in 1s.",
+    "ask": "Where do I start to find 42?",
+    "right": "47. The arrow for 42 is 2 marks after 40.",
+    "mistake": "Draws the arrow on 41: counts the 40 mark as 1."
+   },
+   "steps": {
+    "goal": "We find: the number at the arrow, and where 42 goes.",
+    "steps": [
+     "Each interval is 1. Start at 40.",
+     "Count on to the arrow: 7 jumps. It is on 47.",
+     "For 42, start at 40 again. Jump 2.",
+     "So the arrow is on 47. Draw an arrow on 42."
+    ],
+    "why": "7 jumps from 40 land on 47. 2 jumps land on 42.",
+    "say": [
+     "Each interval is 1.",
+     "7 jumps: 47.",
+     "2 jumps: 42."
+    ],
+    "answer": "47. The arrow for 42 is 2 marks after 40.",
+    "keep": [
+     {
+      "k": "gk",
+      "p": [
+       [
+        "nl",
+        40,
+        50,
+        1,
+        {
+         "j": [
+          [
+           40,
+           41,
+           "+1"
+          ]
+         ],
+         "m": {
+          "40": "r",
+          "47": "?"
+         },
+         "l": [
+          40,
+          50
+         ]
+        }
+       ]
+      ]
+     },
+     {
+      "k": "gk",
+      "p": [
+       [
+        "nl",
+        40,
+        50,
+        1,
+        {
+         "j": [
+          [
+           40,
+           41,
+           "1"
+          ],
+          [
+           41,
+           42,
+           "2"
+          ],
+          [
+           42,
+           43,
+           "3"
+          ],
+          [
+           43,
+           44,
+           "4"
+          ],
+          [
+           44,
+           45,
+           "5"
+          ],
+          [
+           45,
+           46,
+           "6"
+          ],
+          [
+           46,
+           47,
+           "7"
+          ]
+         ],
+         "m": {
+          "40": "r",
+          "47": "b"
+         },
+         "l": [
+          40,
+          47,
+          50
+         ]
+        }
+       ]
+      ]
+     },
+     {
+      "k": "gk",
+      "p": [
+       [
+        "nl",
+        40,
+        50,
+        1,
+        {
+         "j": [
+          [
+           40,
+           41,
+           "1"
+          ],
+          [
+           41,
+           42,
+           "2"
+          ]
+         ],
+         "m": {
+          "40": "r",
+          "42": "?"
+         },
+         "l": [
+          40,
+          47,
+          50
+         ]
+        }
+       ]
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "arrow",
+        160.4,
+        28,
+        160.4,
+        72,
+        "r"
+       ],
+       [
+        "t",
+        160.4,
+        122,
+        "42",
+        "r",
+        26
+       ],
+       [
+        "t",
+        476.4,
+        122,
+        "47",
+        "b",
+        26
+       ]
+      ]
+     }
+    ],
+    "pic": {
+     "first": true,
+     "see": []
+    }
+   },
+   "draw": [
+    [
+     "arrow",
+     160.4,
+     28,
+     160.4,
+     72,
+     "r"
+    ]
+   ],
+   "materials": "1 number line 40 to 50, 1 counter"
+  },
+  "exit-0": {
+   "item": "dict(OLD, prompt=\"Write the number at the arrow. Draw an arrow to show 58.\", svg=nl(50, 60, 10, room=58, draw=True, arrows=[(53, \"\")], **W), work=AN(eq(\"The arrow is on {B}.\"), \"53\"), a=\"53. Arrow for 58: 2 marks before 60.\")",
+   "g": {
+    "intro": "In this problem we read a number and place a number.",
+    "teach": "Each interval is 1. The arrow is 3 jumps after 50: 53. 58 is 8 jumps after 50.",
+    "how": [
+     "Start at 50. Count on: 51, 52, 53.",
+     "Write 53.",
+     "Start at 50 again. Count on to 58.",
+     "Draw the arrow on that mark."
+    ],
+    "say": "Each interval is *1*. / I start at 50 / and count on. | The arrow is on [53]. / 58 is [8] marks after 50.",
+    "tier": "Read the arrow only. Then place 51.",
+    "watch": "Drawing the arrow on 57. Response: “50 is the start. The first jump is 51.”",
+    "concrete": [
+     "Put a counter on 50 on a desk number line.",
+     "Move it 1 jump at a time to match the arrow.",
+     "Go back to 50. Move it 8 jumps for 58."
+    ],
+    "visual": [
+     "Point to 50 and 60.",
+     "Draw 3 jumps of 1 to the arrow.",
+     "Draw 8 jumps of 1 from 50. Draw the new arrow."
+    ],
+    "words": "I start at 50 and count on in 1s. I read 53. I place 58.",
+    "best": [
+     {
+      "k": "numberline",
+      "from": 50,
+      "to": 60,
+      "step": 1,
+      "labels": "ends",
+      "marks": [
+       {
+        "at": 53,
+        "show": "?"
+       },
+       {
+        "at": 58,
+        "show": "58"
+       }
+      ],
+      "answer": 53
+     },
+     {
+      "k": "zoomline",
+      "n": 53,
+      "from": 0,
+      "to": 100,
+      "levels": 2,
+      "answer": 53
+     },
+     {
+      "k": "bundles",
+      "tens": 5,
+      "ones": 3
+     }
+    ]
+   },
+   "g3": {
+    "say": "Show me what you learned today on your own.",
+    "ask": "Is 58 closer to 50 or to 60?",
+    "right": "53. The arrow for 58 is 2 marks before 60.",
+    "mistake": "Writes 54 or draws 57: counts the 50 mark as 1."
+   },
+   "steps": {
+    "goal": "We find: the number at the arrow, and where 58 goes.",
+    "steps": [
+     "Each interval is 1. Start at 50.",
+     "Count on to the arrow: 3 jumps. It is on 53.",
+     "For 58, start at 50 again. Jump 8.",
+     "So the arrow is on 53. Draw an arrow on 58."
+    ],
+    "why": "3 jumps from 50 land on 53. 8 jumps land on 58.",
+    "say": [
+     "Each interval is 1.",
+     "3 jumps: 53.",
+     "8 jumps: 58."
+    ],
+    "answer": "53. The arrow for 58 is 8 marks after 50.",
+    "keep": [
+     {
+      "k": "gk",
+      "p": [
+       [
+        "nl",
+        50,
+        60,
+        1,
+        {
+         "j": [
+          [
+           50,
+           51,
+           "+1"
+          ]
+         ],
+         "m": {
+          "50": "r",
+          "53": "?"
+         },
+         "l": [
+          50,
+          60
+         ]
+        }
+       ]
+      ]
+     },
+     {
+      "k": "gk",
+      "p": [
+       [
+        "nl",
+        50,
+        60,
+        1,
+        {
+         "j": [
+          [
+           50,
+           51,
+           "1"
+          ],
+          [
+           51,
+           52,
+           "2"
+          ],
+          [
+           52,
+           53,
+           "3"
+          ]
+         ],
+         "m": {
+          "50": "r",
+          "53": "b"
+         },
+         "l": [
+          50,
+          53,
+          60
+         ]
+        }
+       ]
+      ]
+     },
+     {
+      "k": "gk",
+      "p": [
+       [
+        "nl",
+        50,
+        60,
+        1,
+        {
+         "j": [
+          [
+           50,
+           51,
+           "1"
+          ],
+          [
+           51,
+           52,
+           "2"
+          ],
+          [
+           52,
+           53,
+           "3"
+          ],
+          [
+           53,
+           54,
+           "4"
+          ],
+          [
+           54,
+           55,
+           "5"
+          ],
+          [
+           55,
+           56,
+           "6"
+          ],
+          [
+           56,
+           57,
+           "7"
+          ],
+          [
+           57,
+           58,
+           "8"
+          ]
+         ],
+         "m": {
+          "50": "r",
+          "58": "?"
+         },
+         "l": [
+          50,
+          53,
+          60
+         ]
+        }
+       ]
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "arrow",
+        539.6,
+        28,
+        539.6,
+        72,
+        "r"
+       ],
+       [
+        "t",
+        539.6,
+        122,
+        "58",
+        "r",
+        26
+       ],
+       [
+        "t",
+        223.6,
+        122,
+        "53",
+        "b",
+        26
+       ]
+      ]
+     }
+    ],
+    "pic": {
+     "first": true,
+     "see": []
+    }
+   },
+   "draw": [
+    [
+     "arrow",
+     539.6,
+     28,
+     539.6,
+     72,
+     "r"
+    ]
+   ],
+   "line": "Reads 53 and places 58. Counts on in 1s.",
+   "materials": "1 number line 50 to 60, 1 counter"
+  }
+ }
+}

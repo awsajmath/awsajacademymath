@@ -1,0 +1,283 @@
+{
+ "id": "K_Measure_capacity",
+ "module": "k_measure_capacity",
+ "gap": "The Exit asked for double the cups. The goal is to count the cups that fill a container.",
+ "new": {
+  "exit-0": {
+   "item": "dict(wide=True, prompt=\"Count the full cups that fill the pot.\", svg=cups_fill(\"pot\", 8, s=0.6), work=AN(fr(\"{B} cups fill the pot.\"), \"8\"), a=\"8\")",
+   "g": {
+    "intro": "In this problem we count the cups that fill a pot.",
+    "teach": "Count each full cup once. The last number is the capacity.",
+    "how": [
+     "Each cup is full.",
+     "Touch and count each cup.",
+     "The last number is 8. Write 8."
+    ],
+    "say": "Each cup is *full*. | [8] cups / fill the pot.",
+    "tier": "First task: count the 5 cups in the top row.",
+    "watch": "Writing 9 (counts the pot too). Response: “Count only the cups.”",
+    "concrete": [
+     "Fill 1 cup with water or rice.",
+     "Pour it into a pot. Put down 1 cube.",
+     "Do it again. Count the cubes."
+    ],
+    "visual": [
+     "Draw 1 circle for each cup.",
+     "Number the circles.",
+     "Write the last number: 8."
+    ],
+    "words": "Is each cup full? How many cups fill the pot?",
+    "best": [
+     {
+      "k": "pourfill",
+      "container": "pot",
+      "cups": 8,
+      "unit": "cup",
+      "answer": 8
+     },
+     {
+      "k": "cube",
+      "n": 8
+     },
+     {
+      "k": "tenframe",
+      "count": 8
+     }
+    ]
+   },
+   "g3": {
+    "say": "Show me what you learned today.",
+    "ask": "How many cups fill the pot?",
+    "right": "8",
+    "mistake": "Writes 9: counts the pot too."
+   },
+   "steps": {
+    "goal": "We find: how many cups fill the pot.",
+    "steps": [
+     "Look at the cups. Each cup is full.",
+     "Count the top row: 5 cups.",
+     "Count on: 6, 7, 8.",
+     "So 8 cups fill the pot."
+    ],
+    "why": "The capacity is how many full cups fill the pot.",
+    "say": [
+     "Each cup is full.",
+     "I count the cups.",
+     "8 cups fill the pot."
+    ],
+    "answer": "8 cups fill the pot.",
+    "pic": {
+     "first": true,
+     "see": []
+    },
+    "keep": [
+     {
+      "k": "own",
+      "marks": []
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "t",
+        248,
+        42,
+        "1",
+        "k",
+        28
+       ],
+       [
+        "t",
+        343,
+        42,
+        "2",
+        "k",
+        28
+       ],
+       [
+        "t",
+        438,
+        42,
+        "3",
+        "k",
+        28
+       ],
+       [
+        "t",
+        533,
+        42,
+        "4",
+        "k",
+        28
+       ],
+       [
+        "t",
+        628,
+        42,
+        "5",
+        "k",
+        28
+       ]
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "t",
+        248,
+        42,
+        "1",
+        "k",
+        28
+       ],
+       [
+        "t",
+        343,
+        42,
+        "2",
+        "k",
+        28
+       ],
+       [
+        "t",
+        438,
+        42,
+        "3",
+        "k",
+        28
+       ],
+       [
+        "t",
+        533,
+        42,
+        "4",
+        "k",
+        28
+       ],
+       [
+        "t",
+        628,
+        42,
+        "5",
+        "k",
+        28
+       ],
+       [
+        "t",
+        248,
+        116,
+        "6",
+        "k",
+        28
+       ],
+       [
+        "t",
+        343,
+        116,
+        "7",
+        "k",
+        28
+       ],
+       [
+        "t",
+        438,
+        116,
+        "8",
+        "k",
+        28
+       ]
+      ]
+     },
+     [
+      {
+       "k": "own",
+       "marks": [
+        [
+         "t",
+         248,
+         42,
+         "1",
+         "k",
+         28
+        ],
+        [
+         "t",
+         343,
+         42,
+         "2",
+         "k",
+         28
+        ],
+        [
+         "t",
+         438,
+         42,
+         "3",
+         "k",
+         28
+        ],
+        [
+         "t",
+         533,
+         42,
+         "4",
+         "k",
+         28
+        ],
+        [
+         "t",
+         628,
+         42,
+         "5",
+         "k",
+         28
+        ],
+        [
+         "t",
+         248,
+         116,
+         "6",
+         "k",
+         28
+        ],
+        [
+         "t",
+         343,
+         116,
+         "7",
+         "k",
+         28
+        ],
+        [
+         "t",
+         438,
+         116,
+         "8",
+         "k",
+         28
+        ]
+       ],
+       "h": 190
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "eq",
+         "{b:8} cups",
+         42
+        ]
+       ]
+      }
+     ]
+    ]
+   },
+   "line": "Counts each full cup once: 8 cups.",
+   "materials": "1 pot, 1 cup, water or rice, 8 cubes",
+   "show": [
+    "8"
+   ]
+  }
+ }
+}

@@ -1,0 +1,181 @@
+{
+ "id": "K_Heavier_and_lighter",
+ "module": "k_heavier_and_lighter",
+ "gap": "The Exit told students which side went down, and it only asked heavier. The goal is heavier and lighter.",
+ "new": {
+  "exit-0": {
+   "item": "dict(wide=True, prompt=\"Circle the heavier one on A. Circle the lighter one on B.\", svg=__import__(\"defs._yb18\", fromlist=[\"labeled\"]).labeled([balance(\"spoon\", \"bottle\", \"right\", s=78, W=270), balance(\"ball\", \"melon\", \"right\", s=78, W=270)], gap=10), work=\"\", a=\"Heavier: the bottle. Lighter: the ball.\")",
+   "g": {
+    "intro": "In this problem we look at 2 scales.",
+    "teach": "The heavier side goes down. The lighter side goes up.",
+    "how": [
+     "Look at scale A. Find the low side.",
+     "Circle the bottle. It is heavier.",
+     "Look at scale B. Find the high side.",
+     "Circle the ball. It is lighter."
+    ],
+    "say": "Down is *heavier*. / Circle the [bottle]. | Up is *lighter*. / Circle the [ball].",
+    "tier": "First task: use scale A only. Point to the low side.",
+    "watch": "Circling the spoon on scale A. Response: “Does heavier go up or down?”",
+    "concrete": [
+     "Hold a full bottle and a spoon.",
+     "Feel which hand goes down.",
+     "Put them on a real scale to check."
+    ],
+    "visual": [
+     "Draw a scale with 1 low side.",
+     "Write heavier at the low side.",
+     "Write lighter at the high side."
+    ],
+    "words": "Which side is down? Which side is up?",
+    "best": [
+     {
+      "k": "sorter",
+      "items": [
+       "bottle",
+       "spoon",
+       "melon",
+       "ball"
+      ],
+      "answers": [
+       0,
+       1,
+       0,
+       1
+      ],
+      "groups": [
+       "heavier",
+       "lighter"
+      ]
+     },
+     {
+      "k": "scale",
+      "mode": "balance",
+      "left": [
+       "ball"
+      ],
+      "right": [
+       "cup",
+       "cup"
+      ]
+     }
+    ]
+   },
+   "g3": {
+    "say": "Show me what you learned today.",
+    "ask": "A: which is heavier? B: which is lighter?",
+    "right": "A: the bottle. B: the ball.",
+    "mistake": "Circles the spoon: thinks the heavier side goes up."
+   },
+   "steps": {
+    "goal": "We find: the heavier one on A, the lighter one on B.",
+    "steps": [
+     "Scale A: the bottle side is down.",
+     "Down is heavier. Circle the bottle.",
+     "Scale B: the ball side is up.",
+     "So the ball is lighter. Circle the ball."
+    ],
+    "why": "Heavier goes down. Lighter goes up.",
+    "say": [
+     "Down is heavier: the bottle.",
+     "Up is lighter: the ball."
+    ],
+    "answer": "A: the bottle is heavier. B: the ball is lighter.",
+    "pic": {
+     "first": true,
+     "see": []
+    },
+    "keep": [
+     {
+      "k": "own",
+      "marks": [
+       [
+        "arrow",
+        210,
+        20,
+        210,
+        84,
+        "r"
+       ]
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "ring",
+        165,
+        90,
+        90,
+        84,
+        "b"
+       ]
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "ring",
+        165,
+        90,
+        90,
+        84,
+        "b"
+       ],
+       [
+        "arrow",
+        348,
+        215,
+        348,
+        162,
+        "r"
+       ]
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "ring",
+        165,
+        90,
+        90,
+        84,
+        "b"
+       ],
+       [
+        "ring",
+        303,
+        46,
+        90,
+        84,
+        "b"
+       ]
+      ]
+     }
+    ]
+   },
+   "line": "Reads 2 scales: down is heavier, up is lighter.",
+   "materials": "1 balance scale, 1 bottle, 1 spoon, 1 ball",
+   "draw": [
+    [
+     "ring",
+     165,
+     90,
+     90,
+     84,
+     "r"
+    ],
+    [
+     "ring",
+     303,
+     46,
+     90,
+     84,
+     "r"
+    ]
+   ]
+  }
+ }
+}
