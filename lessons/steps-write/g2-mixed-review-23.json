@@ -1,0 +1,419 @@
+{
+ "wedo-0": {
+  "asks": {"n": 3, "0": "Which part is missing: hundreds, tens or ones?"},
+  "goal": "We find: the missing part of 648.",
+  "steps": [
+   "648 has 6 hundreds, 4 tens and 8 ones.",
+   "The tens are missing. 4 tens is 40.",
+   "648 = 600 + 40 + 8. The missing part is 40."
+  ],
+  "why": "Each digit has its own value: hundreds, tens and ones.",
+  "say": [
+   "6 hundreds, 4 tens, 8 ones.",
+   "4 tens is 40.",
+   "The missing part is 40."
+  ],
+  "answer": "The missing part is 40.",
+  "keep": [
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "6 hundreds, 4 tens, 8 ones"
+     ]
+    }
+   ],
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "4 tens = [40]"
+     ]
+    }
+   ],
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "648 = 600 + [40] + 8"
+     ]
+    }
+   ]
+  ]
+ },
+ "wedo-1": {
+  "goal": "We find: how many apples there are.",
+  "steps": [
+   "There are 4 equal groups of 4.",
+   "Add the groups: 4 + 4 + 4 + 4.",
+   "4 + 4 + 4 + 4 = 16. There are 16 apples."
+  ],
+  "why": "Every group has the same number, so we add the same number again.",
+  "say": [
+   "4 groups of 4.",
+   "Count in 4s.",
+   "There are 16 apples."
+  ],
+  "answer": "There are 16 apples.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "4 + 4 + 4 + 4"
+     ]
+    }
+   ],
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "4 + 4 + 4 + 4 = [16]"
+     ]
+    }
+   ]
+  ]
+ },
+ "wedo-2": {
+  "goal": "We find: 246 + 38.",
+  "steps": [
+   "6 + 8 = 14 ones. Write 4. Exchange 10 ones for 1 ten.",
+   "4 + 3 + 1 = 8 tens.",
+   "2 hundreds stay. The answer is 284."
+  ],
+  "why": "10 ones make 1 ten. 10 tens make 1 hundred.",
+  "say": [
+   "Start with the ones.",
+   "10 in a column? Exchange.",
+   "The answer is 284."
+  ],
+  "answer": "The answer is 284.",
+  "keep": [
+   {
+    "k": "col",
+    "op": "+",
+    "rows": [
+     "246",
+     "38"
+    ],
+    "heads": true,
+    "hi": [
+     0
+    ],
+    "ans": "__4",
+    "carry": {
+     "1": "1"
+    }
+   },
+   {
+    "k": "col",
+    "op": "+",
+    "rows": [
+     "246",
+     "38"
+    ],
+    "heads": true,
+    "hi": [
+     1
+    ],
+    "ans": "_84",
+    "carry": {
+     "1": "1"
+    }
+   },
+   {
+    "k": "col",
+    "op": "+",
+    "rows": [
+     "246",
+     "38"
+    ],
+    "heads": true,
+    "hi": [
+     2
+    ],
+    "ans": "284",
+    "carry": {
+     "1": "1"
+    }
+   }
+  ]
+ },
+ "wedo-3": {
+  "asks": {"n": 3, "0": "Where does it start on the ruler?"},
+  "goal": "We find: the length of the pencil.",
+  "steps": [
+   "The pencil starts at 0. It ends at 8.",
+   "It starts at 0, so read the end: 8.",
+   "The pencil is 8 inches long."
+  ],
+  "why": "Count the spaces, not the marks.",
+  "say": [
+   "It starts at 0.",
+   "It ends at 8.",
+   "It is 8 inches long."
+  ],
+  "answer": "It is 8 inches long.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   {
+    "k": "rule",
+    "hi": 9,
+    "unit": "in",
+    "obj": [
+     0,
+     8,
+     "?"
+    ]
+   },
+   {
+    "k": "rule",
+    "hi": 9,
+    "unit": "in",
+    "obj": [
+     0,
+     8,
+     "8 inches"
+    ]
+   }
+  ]
+ },
+ "youdo-0": {
+  "goal": "We find: how many dates there are.",
+  "steps": [
+   "There are 2 equal groups of 5.",
+   "Add the groups: 5 + 5.",
+   "5 + 5 = 10. There are 10 dates."
+  ],
+  "why": "Every group has the same number, so we add the same number again.",
+  "say": [
+   "2 groups of 5.",
+   "Count in 5s.",
+   "There are 10 dates."
+  ],
+  "answer": "There are 10 dates.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "5 + 5"
+     ]
+    }
+   ],
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "5 + 5 = [10]"
+     ]
+    }
+   ]
+  ]
+ },
+ "youdo-1": {
+  "asks": {"n": 2, "0": "Which column is the 7 in?"},
+  "goal": "We find: the value of the 7 in 274.",
+  "steps": [
+   "Find the 7 in 274. It is in the tens column.",
+   "7 tens is 70. The value of the 7 is 70."
+  ],
+  "why": "The column tells how much a digit is worth.",
+  "say": [
+   "The 7 is in the tens.",
+   "7 tens is 70.",
+   "The 7 is worth 70."
+  ],
+  "answer": "The 7 is worth 70.",
+  "keep": [
+   {
+    "k": "pv",
+    "cols": "H T O",
+    "rows": [
+     "274"
+    ],
+    "ring": [
+     [
+      0,
+      "T"
+     ]
+    ],
+    "hl": [
+     "T"
+    ]
+   },
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "7 tens = [70]"
+     ]
+    }
+   ]
+  ]
+ },
+ "youdo-2": {
+  "asks": {"n": 3, "0": "Where does it start on the ruler?"},
+  "goal": "We find: the length of the ribbon.",
+  "steps": [
+   "The ribbon starts at 2. It ends at 7.",
+   "Count the inches from 2 to 7: 5.",
+   "The ribbon is 5 inches long."
+  ],
+  "why": "Count the spaces, not the marks.",
+  "say": [
+   "It starts at 2.",
+   "It ends at 7.",
+   "It is 5 inches long."
+  ],
+  "answer": "It is 5 inches long.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   {
+    "k": "rule",
+    "hi": 8,
+    "unit": "in",
+    "obj": [
+     2,
+     7,
+     "?"
+    ]
+   },
+   {
+    "k": "rule",
+    "hi": 8,
+    "unit": "in",
+    "obj": [
+     2,
+     7,
+     "5 inches"
+    ]
+   }
+  ]
+ },
+ "youdo-3": {
+  "goal": "We find: how many stamps Ali has now.",
+  "steps": [
+   "Put the 2 groups together, so add: 362 + 54.",
+   "2 + 4 = 6 ones.",
+   "6 + 5 = 11 tens. Write 1. Exchange 10 tens for 1 hundred.",
+   "3 + 0 + 1 = 4 hundreds. The answer is 416 stamps."
+  ],
+  "why": "10 ones make 1 ten. 10 tens make 1 hundred.",
+  "say": [
+   "Start with the ones.",
+   "10 in a column? Exchange.",
+   "The answer is 416 stamps."
+  ],
+  "answer": "The answer is 416 stamps.",
+  "keep": [
+   {
+    "k": "bar",
+    "rows": [
+     {
+      "parts": [
+       [
+        362,
+        "362",
+        "o"
+       ],
+       [
+        54,
+        "54",
+        "b"
+       ]
+      ],
+      "top": "?"
+     }
+    ]
+   },
+   {
+    "k": "col",
+    "op": "+",
+    "rows": [
+     "362",
+     "54"
+    ],
+    "heads": true,
+    "hi": [
+     0
+    ],
+    "ans": "__6"
+   },
+   {
+    "k": "col",
+    "op": "+",
+    "rows": [
+     "362",
+     "54"
+    ],
+    "heads": true,
+    "hi": [
+     1
+    ],
+    "ans": "_16",
+    "carry": {
+     "2": "1"
+    }
+   },
+   {
+    "k": "col",
+    "op": "+",
+    "rows": [
+     "362",
+     "54"
+    ],
+    "heads": true,
+    "hi": [
+     2
+    ],
+    "ans": "416",
+    "carry": {
+     "2": "1"
+    }
+   }
+  ]
+ }
+}

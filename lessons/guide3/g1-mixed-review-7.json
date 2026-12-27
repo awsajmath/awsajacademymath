@@ -1,0 +1,95 @@
+{
+ "slug": "g1-mixed-review-7",
+ "slides": [
+  {
+   "n": 1,
+   "say": "Today we solve 8 new problems from 4 old lessons.",
+   "ask": "What do we do first with a new problem?",
+   "look_for": {
+    "right": "We read it and say what we need to find.",
+    "mistake": "Adds the numbers before reading."
+   }
+  },
+  {
+   "n": 2,
+   "say": "We need to find the missing part.",
+   "ask": "How many ones are in 67?",
+   "look_for": {
+    "right": "7",
+    "mistake": "Says 67: it is the whole."
+   }
+  },
+  {
+   "n": 3,
+   "say": "We need to find 9 + 4 + 1.",
+   "ask": "Which 2 numbers make 10?",
+   "look_for": {
+    "right": "14",
+    "mistake": "Adds only 2 numbers: 9 + 4 = 13."
+   }
+  },
+  {
+   "n": 4,
+   "say": "We need to find the cylinder.",
+   "ask": "How many circle faces does it have?",
+   "look_for": {
+    "right": "B",
+    "mistake": "Picks A: a cone has only 1 circle face."
+   }
+  },
+  {
+   "n": 5,
+   "say": "We need to find how many children like blue or green.",
+   "ask": "Which 2 rows do we need?",
+   "look_for": {
+    "right": "8 children",
+    "mistake": "Reads only 1 row: 5."
+   }
+  },
+  {
+   "n": 6,
+   "say": "We need to find how many more children like birds.",
+   "ask": "Which 2 rows do we need?",
+   "look_for": {
+    "right": "5 more",
+    "mistake": "Adds: 9 + 4 = 13."
+   }
+  },
+  {
+   "n": 7,
+   "say": "We need to find how many shapes are 3D.",
+   "ask": "Is it flat, or can we hold it?",
+   "look_for": {
+    "right": "3 shapes",
+    "mistake": "Counts all 5 shapes."
+   }
+  },
+  {
+   "n": 8,
+   "say": "We need to find how many counters there are in all.",
+   "ask": "Which 2 numbers make 10?",
+   "look_for": {
+    "right": "17 counters",
+    "mistake": "Adds only 2 numbers: 5 + 7 = 12."
+   }
+  },
+  {
+   "n": 9,
+   "say": "We need to find the missing part.",
+   "ask": "How many tens are in 95?",
+   "look_for": {
+    "right": "90",
+    "mistake": "Says 9: 9 tens are 90."
+   }
+  },
+  {
+   "n": 10,
+   "say": "Check your work and fix 1 problem with a colored pen.",
+   "ask": "Which problem was hard for you?",
+   "look_for": {
+    "right": "5: 5 more · 6: 3 shapes · 7: 17 counters · 8: 90",
+    "mistake": "Misses 2 problems from the same old lesson: teach that lesson again."
+   }
+  }
+ ]
+}

@@ -1,0 +1,465 @@
+{
+ "wedo-0": {
+  "asks": {"n": 3, "0": "What does a right angle look like?"},
+  "goal": "We find: all the right angles.",
+  "steps": [
+   "A right angle is a square corner, as on a sheet of paper.",
+   "A is too small. C is too big. B and D fit.",
+   "Circle B and D."
+  ],
+  "why": "A right angle is still a right angle when we turn it.",
+  "say": [
+   "A right angle is a square corner.",
+   "Check each angle.",
+   "B and D are right angles."
+  ],
+  "answer": "B and D are right angles.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   {
+    "k": "own"
+   },
+   {
+    "k": "eq",
+    "rows": [
+     "[B] and [D] are right angles"
+    ]
+   }
+  ]
+ },
+ "wedo-1": {
+  "asks": {"n": 3, "1": "What do we have in the middle part?"},
+  "goal": "We find: the missing part of 364.",
+  "steps": [
+   "The first part is 200. The last part is 4.",
+   "The middle part is 1 hundred and 6 tens. That is 160.",
+   "364 = 200 + 160 + 4. The missing part is 160."
+  ],
+  "why": "We can break a number apart in many ways. The whole stays the same.",
+  "say": [
+   "Look at the middle part.",
+   "1 hundred and 6 tens is 160.",
+   "The missing part is 160."
+  ],
+  "answer": "The missing part is 160.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "100 + 60 = [160]"
+     ]
+    }
+   ],
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "364 = 200 + [160] + 4"
+     ]
+    }
+   ]
+  ]
+ },
+ "wedo-2": {
+  "goal": "We find: how many hours there are.",
+  "steps": [
+   "1 day is 24 hours. 2 days is 24 + 24 = 48.",
+   "Add the 10 hours: 48 + 10.",
+   "48 + 10 = 58. There are 58 hours."
+  ],
+  "why": "Change the days to hours first. Then add.",
+  "say": [
+   "2 days is 48 hours.",
+   "Add 10 more.",
+   "There are 58 hours."
+  ],
+  "answer": "There are 58 hours.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   {
+    "k": "bar",
+    "rows": [
+     {
+      "parts": [
+       [
+        24,
+        "24",
+        "o"
+       ],
+       [
+        24,
+        "24",
+        "b"
+       ],
+       [
+        10,
+        "10",
+        "g"
+       ]
+      ],
+      "top": "?"
+     }
+    ]
+   },
+   {
+    "k": "bar",
+    "rows": [
+     {
+      "parts": [
+       [
+        24,
+        "24",
+        "o"
+       ],
+       [
+        24,
+        "24",
+        "b"
+       ],
+       [
+        10,
+        "10",
+        "g"
+       ]
+      ],
+      "top": "58"
+     }
+    ]
+   }
+  ]
+ },
+ "wedo-3": {
+  "goal": "We find: 324 + 253.",
+  "steps": [
+   "4 + 3 = 7 ones.",
+   "2 + 5 = 7 tens.",
+   "3 + 2 = 5 hundreds. The answer is 577."
+  ],
+  "why": "Ones go under ones. Tens go under tens.",
+  "say": [
+   "Start with the ones.",
+   "Then do the tens.",
+   "The answer is 577."
+  ],
+  "answer": "The answer is 577.",
+  "keep": [
+   {
+    "k": "col",
+    "op": "+",
+    "rows": [
+     "324",
+     "253"
+    ],
+    "heads": true,
+    "hi": [
+     0
+    ],
+    "ans": "__7"
+   },
+   {
+    "k": "col",
+    "op": "+",
+    "rows": [
+     "324",
+     "253"
+    ],
+    "heads": true,
+    "hi": [
+     1
+    ],
+    "ans": "_77"
+   },
+   {
+    "k": "col",
+    "op": "+",
+    "rows": [
+     "324",
+     "253"
+    ],
+    "heads": true,
+    "hi": [
+     2
+    ],
+    "ans": "577"
+   }
+  ]
+ },
+ "youdo-0": {
+  "goal": "We find: how many hats there are.",
+  "steps": [
+   "Put the 2 groups together, so add: 240 + 138.",
+   "0 + 8 = 8 ones.",
+   "4 + 3 = 7 tens.",
+   "2 + 1 = 3 hundreds. The answer is 378 hats."
+  ],
+  "why": "Ones go under ones. Tens go under tens.",
+  "say": [
+   "Start with the ones.",
+   "Then do the tens.",
+   "The answer is 378 hats."
+  ],
+  "answer": "The answer is 378 hats.",
+  "keep": [
+   {
+    "k": "bar",
+    "rows": [
+     {
+      "parts": [
+       [
+        240,
+        "240",
+        "o"
+       ],
+       [
+        138,
+        "138",
+        "b"
+       ]
+      ],
+      "top": "?"
+     }
+    ]
+   },
+   {
+    "k": "col",
+    "op": "+",
+    "rows": [
+     "240",
+     "138"
+    ],
+    "heads": true,
+    "hi": [
+     0
+    ],
+    "ans": "__8"
+   },
+   {
+    "k": "col",
+    "op": "+",
+    "rows": [
+     "240",
+     "138"
+    ],
+    "heads": true,
+    "hi": [
+     1
+    ],
+    "ans": "_78"
+   },
+   {
+    "k": "col",
+    "op": "+",
+    "rows": [
+     "240",
+     "138"
+    ],
+    "heads": true,
+    "hi": [
+     2
+    ],
+    "ans": "378"
+   }
+  ]
+ },
+ "youdo-1": {
+  "goal": "We find: how many hours there are.",
+  "steps": [
+   "1 day is 24 hours.",
+   "Add the 8 hours: 24 + 8.",
+   "24 + 8 = 32. There are 32 hours."
+  ],
+  "why": "Change the days to hours first. Then add.",
+  "say": [
+   "1 day is 24 hours.",
+   "Add 8 more.",
+   "There are 32 hours."
+  ],
+  "answer": "There are 32 hours.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   {
+    "k": "bar",
+    "rows": [
+     {
+      "parts": [
+       [
+        24,
+        "24",
+        "o"
+       ],
+       [
+        8,
+        "8",
+        "b"
+       ]
+      ],
+      "top": "?"
+     }
+    ]
+   },
+   {
+    "k": "bar",
+    "rows": [
+     {
+      "parts": [
+       [
+        24,
+        "24",
+        "o"
+       ],
+       [
+        8,
+        "8",
+        "b"
+       ]
+      ],
+      "top": "32"
+     }
+    ]
+   }
+  ]
+ },
+ "youdo-2": {
+  "asks": {"n": 3, "1": "Which corners are square corners?"},
+  "goal": "We find: how many right angles the shape has.",
+  "steps": [
+   "The shape has 4 corners. Check each corner.",
+   "The 2 corners on the left are square corners. The other 2 are not.",
+   "The shape has 2 right angles."
+  ],
+  "why": "A square corner is a right angle.",
+  "say": [
+   "Check each corner.",
+   "Is it a square corner?",
+   "It has 2 right angles."
+  ],
+  "answer": "It has 2 right angles.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   {
+    "k": "shape",
+    "shapes": [
+     {
+      "p": [
+       [
+        0,
+        0
+       ],
+       [
+        5,
+        0
+       ],
+       [
+        3,
+        3
+       ],
+       [
+        0,
+        3
+       ]
+      ],
+      "right": [
+       0,
+       3
+      ]
+     }
+    ]
+   },
+   {
+    "k": "shape",
+    "shapes": [
+     {
+      "p": [
+       [
+        0,
+        0
+       ],
+       [
+        5,
+        0
+       ],
+       [
+        3,
+        3
+       ],
+       [
+        0,
+        3
+       ]
+      ],
+      "right": [
+       0,
+       3
+      ],
+      "t": "2 right angles"
+     }
+    ]
+   }
+  ]
+ },
+ "youdo-3": {
+  "asks": {"n": 3, "1": "What do we have in the middle part?"},
+  "goal": "We find: the missing part of 436.",
+  "steps": [
+   "The first part is 300. The last part is 6.",
+   "The middle part is 1 hundred and 3 tens. That is 130.",
+   "436 = 300 + 130 + 6. The missing part is 130."
+  ],
+  "why": "We can break a number apart in many ways. The whole stays the same.",
+  "say": [
+   "Look at the middle part.",
+   "1 hundred and 3 tens is 130.",
+   "The missing part is 130."
+  ],
+  "answer": "The missing part is 130.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "100 + 30 = [130]"
+     ]
+    }
+   ],
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "436 = 300 + [130] + 6"
+     ]
+    }
+   ]
+  ]
+ }
+}

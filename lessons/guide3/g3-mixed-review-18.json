@@ -1,0 +1,95 @@
+{
+ "slug": "g3-mixed-review-18",
+ "slides": [
+  {
+   "n": 1,
+   "say": "Today we solve 8 new problems from 4 old lessons.",
+   "ask": "What do we do first with a new problem?",
+   "look_for": {
+    "right": "We read it and say what we need to find.",
+    "mistake": "Adds the numbers before reading."
+   }
+  },
+  {
+   "n": 2,
+   "say": "We need to find the fraction that is shaded.",
+   "ask": "How many parts make 1 whole?",
+   "look_for": {
+    "right": "7/4",
+    "mistake": "Writes 7/8: counts the parts in all the bars."
+   }
+  },
+  {
+   "n": 3,
+   "say": "We need to find the perimeter of the shape.",
+   "ask": "How many sides does the shape have?",
+   "look_for": {
+    "right": "18 cm",
+    "mistake": "Forgets 1 side: 11."
+   }
+  },
+  {
+   "n": 4,
+   "say": "We need to find how many fingers there are in all.",
+   "ask": "Are the groups equal?",
+   "look_for": {
+    "right": "7 × 5 = 35 fingers",
+    "mistake": "Adds the 2 numbers: 7 + 5 = 12."
+   }
+  },
+  {
+   "n": 5,
+   "say": "We need to find how many cars there are.",
+   "ask": "Do we know the total?",
+   "look_for": {
+    "right": "32 ÷ 4 = 8 cars",
+    "mistake": "Subtracts: 32 − 4 = 28."
+   }
+  },
+  {
+   "n": 6,
+   "say": "We need to find the perimeter.",
+   "ask": "Around the shape, or inside the shape?",
+   "look_for": {
+    "right": "20 cm",
+    "mistake": "Finds the area: 7 × 3 = 21."
+   }
+  },
+  {
+   "n": 7,
+   "say": "We need to find how many riyals there are in all.",
+   "ask": "Are the groups equal?",
+   "look_for": {
+    "right": "7 × 9 = 63 riyals",
+    "mistake": "Adds the 2 numbers: 7 + 9 = 16."
+   }
+  },
+  {
+   "n": 8,
+   "say": "We need to find how many halves there are and the fraction.",
+   "ask": "How many halves are in 1 orange?",
+   "look_for": {
+    "right": "10 halves, 10/2",
+    "mistake": "Adds: 5 + 2 = 7."
+   }
+  },
+  {
+   "n": 9,
+   "say": "We need to find how many crayons there are in all.",
+   "ask": "Are the groups equal?",
+   "look_for": {
+    "right": "9 × 10 = 90 crayons",
+    "mistake": "Adds the 2 numbers: 9 + 10 = 19."
+   }
+  },
+  {
+   "n": 10,
+   "say": "Check your work and fix 1 problem with a colored pen.",
+   "ask": "Which problem was hard for you?",
+   "look_for": {
+    "right": "5: 20 cm · 6: 7 × 9 = 63 riyals · 7: 10 halves, 10/2 · 8: 9 × 10 = 90 crayons",
+    "mistake": "Misses 2 problems from the same old lesson: teach that lesson again."
+   }
+  }
+ ]
+}

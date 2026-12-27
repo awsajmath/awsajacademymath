@@ -1,0 +1,95 @@
+{
+ "slug": "g3-mixed-review-2",
+ "slides": [
+  {
+   "n": 1,
+   "say": "Today we solve 8 new problems from 4 old lessons.",
+   "ask": "What do we do first with a new problem?",
+   "look_for": {
+    "right": "We read it and say what we need to find.",
+    "mistake": "Adds the numbers before reading."
+   }
+  },
+  {
+   "n": 2,
+   "say": "We need to find the area.",
+   "ask": "Around the shape, or inside the shape?",
+   "look_for": {
+    "right": "4 × 6 = 24 square cm",
+    "mistake": "Finds the perimeter: 20."
+   }
+  },
+  {
+   "n": 3,
+   "say": "We need to find 368 rounded to the nearest 100.",
+   "ask": "Which 2 hundreds is 368 between?",
+   "look_for": {
+    "right": "400",
+    "mistake": "Rounds to 300: does not check halfway."
+   }
+  },
+  {
+   "n": 4,
+   "say": "We need to find the time on the clock.",
+   "ask": "Is the long hand on the past side or the to side?",
+   "look_for": {
+    "right": "23 minutes past 4",
+    "mistake": "Writes 4 minutes: mixes up the 2 hands."
+   }
+  },
+  {
+   "n": 5,
+   "say": "We need to find how many dates for each friend.",
+   "ask": "Do we make more, or do we share?",
+   "look_for": {
+    "right": "24 ÷ 4 = 6 dates",
+    "mistake": "Multiplies or subtracts: 24 − 4 = 20."
+   }
+  },
+  {
+   "n": 6,
+   "say": "We need to find how many cards in each pile.",
+   "ask": "Do we make more, or do we share?",
+   "look_for": {
+    "right": "35 ÷ 5 = 7 cards",
+    "mistake": "Multiplies or subtracts: 35 − 5 = 30."
+   }
+  },
+  {
+   "n": 7,
+   "say": "We need to find the time on the clock.",
+   "ask": "Is the long hand on the past side or the to side?",
+   "look_for": {
+    "right": "13 minutes to 9",
+    "mistake": "Writes 13 minutes to 8: uses the hour before."
+   }
+  },
+  {
+   "n": 8,
+   "say": "We need to find the area.",
+   "ask": "Around the shape, or inside the shape?",
+   "look_for": {
+    "right": "3 × 9 = 27 square m",
+    "mistake": "Finds the perimeter: 24."
+   }
+  },
+  {
+   "n": 9,
+   "say": "We need to find 250 rounded to the nearest 100.",
+   "ask": "Which 2 hundreds is 250 between?",
+   "look_for": {
+    "right": "300",
+    "mistake": "Rounds to 200: does not check halfway."
+   }
+  },
+  {
+   "n": 10,
+   "say": "Check your work and fix 1 problem with a colored pen.",
+   "ask": "Which problem was hard for you?",
+   "look_for": {
+    "right": "5: 35 ÷ 5 = 7 cards · 6: 13 minutes to 9 · 7: 3 × 9 = 27 square m · 8: 300",
+    "mistake": "Misses 2 problems from the same old lesson: teach that lesson again."
+   }
+  }
+ ]
+}

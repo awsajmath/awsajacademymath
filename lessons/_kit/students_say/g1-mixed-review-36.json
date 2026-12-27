@@ -1,0 +1,13 @@
+{
+ "slug": "g1-mixed-review-36",
+ "scripts": {
+  "36269ea951": "Each group has 3. / Count in 3s. | There are [24] counters.",
+  "0d56892097": "Double means the same again. / 6 and 6. | Double 6 is [12].",
+  "24a0302202": "There are 2 equal parts. / Each part is 6. | The whole is [12].",
+  "16afc25b06": "Count the ones we see. / Count the ones at the back. | It has [8] vertices.",
+  "f284e876b6": "Make 2 equal groups. / 7 and 7 is 14. | Half of 14 is [7].",
+  "53d1578923": "A vertex is a corner. / Look for corners. | Circle [C].",
+  "5cb2af10cb": "Count in 3s. / Add 3 each time. | Next come 21 and [24].",
+  "74aaeebbad": "There are 4 equal parts. / Each part is 2. | The whole is [8]."
+ }
+}

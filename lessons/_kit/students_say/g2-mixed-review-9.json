@@ -1,0 +1,13 @@
+{
+ "slug": "g2-mixed-review-9",
+ "scripts": {
+  "db81fbd7fb": "Count in 5s. / Add 5 each time. | [45,] [50,] [60].",
+  "1af8089756": "Start with the ones. / Not enough? Exchange. | The answer is [273].",
+  "f34ade16c7": "5 rows of 3. / Count in 3s. | There are [15] in all.",
+  "b524a59d79": "Start at the price. / Count up to 10. | The change is [3] riyals.",
+  "7c54b2915f": "5 rows of 5. / Count in 5s. | There are [25] in all.",
+  "0d52ad090b": "Start at the price. / Count up to 100. | The change is [45] dirhams.",
+  "df016c8d6c": "Count in 10s. / Add 10 each time. | [35,] [55,] [65].",
+  "3be977abf1": "Some go away, so subtract. / Not enough? Exchange. | The answer is [373] books."
+ }
+}

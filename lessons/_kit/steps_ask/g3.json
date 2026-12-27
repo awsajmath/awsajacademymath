@@ -922,6 +922,122 @@
   "youdo-5": {"k": 2, "ask": "How many parts after 3 is the arrow?", "n": 4, "step": "The arrow is 1 part after 3.", "w": "604ffb0d"},
   "youdo-7": {"k": 2, "ask": "Line B is longer than line A. How much more?", "n": 4, "step": "Go half an inch more.", "w": "f0d36954"}
  },
+ "g3-mixed-review-1": {
+  "wedo-3": {"k": 1, "ask": "Are the parts the same size?", "n": 3, "step": "Both have 3 parts. Fourths are bigger parts than eighths.", "w": "4e3eea04"},
+  "youdo-1": {"k": 1, "ask": "Are the parts the same size?", "n": 3, "step": "All the parts are sixths. 5 parts is more than 2 parts.", "w": "4bb5a3d2"}
+ },
+ "g3-mixed-review-10": {
+  "wedo-2": {"k": 0, "ask": "How many equal parts are there in all?", "n": 3, "step": "Count the equal parts: 8. That is the bottom number.", "w": "b7949396"},
+  "wedo-3": {"k": 0, "ask": "Around the shape, or inside the shape?", "n": 3, "step": "The area is the number of squares inside.", "w": "71a00d28"},
+  "youdo-3": {"k": 0, "ask": "How many equal parts are there in all?", "n": 3, "step": "Count the equal pieces: 5. That is the bottom number.", "w": "5a2cb096"}
+ },
+ "g3-mixed-review-11": {
+  "wedo-0": {"k": 0, "ask": "Which hand shows the hour?", "n": 3, "step": "The short hand is just past 7. The hour is 7.", "w": "5fb3dd1d"},
+  "wedo-3": {"k": 0, "ask": "Do the 2 lines have the same length?", "n": 3, "step": "Find 1/2 on the top line.", "w": "ee5d7491"},
+  "youdo-0": {"k": 0, "ask": "Do the 2 lines have the same length?", "n": 3, "step": "Find 2/3 on the top line.", "w": "faebb513"},
+  "youdo-2": {"k": 0, "ask": "Which hand shows the hour?", "n": 3, "step": "The short hand is nearly at 5. The hour is 4.", "w": "8245c37f"}
+ },
+ "g3-mixed-review-12": {
+  "wedo-0": {"k": 0, "ask": "Are the groups equal?", "n": 3, "step": "There are 26 equal groups of 10, so multiply: 26 × 10.", "w": "be368ee1"},
+  "wedo-3": {"k": 0, "ask": "Which 2 thousands is 3,472 between?", "n": 3, "step": "3,472 is between 3,000 and 4,000.", "w": "a2864e24"},
+  "youdo-0": {"k": 0, "ask": "Which 2 hundreds is 6,238 between?", "n": 3, "step": "6,238 is between 6,200 and 6,300.", "w": "05490437"}
+ },
+ "g3-mixed-review-15": {
+  "wedo-0": {"k": 0, "ask": "Which 2 riyals is it between?", "n": 3, "step": "QR 6 and 85 dh is between QR 6 and QR 7.", "w": "21630e62"},
+  "wedo-1": {"k": 0, "ask": "Do we know the total?", "n": 3, "step": "6 groups of a number make 42.", "w": "d9764d0b"},
+  "wedo-3": {"k": 0, "ask": "Around the shape, or inside the shape?", "n": 3, "step": "The area is the number of squares inside.", "w": "35dc4ed8"},
+  "youdo-2": {"k": 0, "ask": "Around the shape, or inside the shape?", "n": 3, "step": "The area is the number of squares inside.", "w": "92023ee8"}
+ },
+ "g3-mixed-review-16": {
+  "wedo-1": {"k": 0, "ask": "How many equal parts are there in all?", "n": 3, "step": "Count all the equal parts: 6. That is the bottom number.", "w": "129d5701"},
+  "youdo-3": {"k": 0, "ask": "How many equal parts are there in all?", "n": 3, "step": "Count all the equal pieces: 10. That is the bottom number.", "w": "ae84076c"}
+ },
+ "g3-mixed-review-17": {
+  "wedo-3": {"k": 0, "ask": "Do we make more, or do we make groups?", "n": 3, "step": "370 is 3 hundreds and 7 tens. That is 37 tens.", "w": "ef3fb632"}
+ },
+ "g3-mixed-review-18": {
+  "wedo-0": {"k": 0, "ask": "How many parts make 1 whole?", "n": 3, "step": "1 whole bar has 4 equal parts. That is the bottom number.", "w": "4aa857e0"}
+ },
+ "g3-mixed-review-19": {
+  "wedo-1": {"k": 0, "ask": "How many equal parts are there in all?", "n": 3, "step": "Count the equal parts: 4. That is the bottom number.", "w": "eb1ae8d2"}
+ },
+ "g3-mixed-review-2": {
+  "wedo-1": {"k": 0, "ask": "Which 2 hundreds is 368 between?", "n": 3, "step": "368 is between 300 and 400.", "w": "41a01f17"},
+  "wedo-2": {"k": 1, "ask": "Is the long hand on the past side or the to side?", "n": 3, "step": "Count the minutes from 12 to the long hand: 23.", "w": "f74b2a5e"},
+  "youdo-1": {"k": 0, "ask": "Is the long hand on the past side or the to side?", "n": 3, "step": "The long hand is on the left side, so we say “to”. The next hour is 9.", "w": "d76ded72"},
+  "youdo-3": {"k": 0, "ask": "Which 2 hundreds is 250 between?", "n": 3, "step": "250 is between 200 and 300.", "w": "1aafa35a"}
+ },
+ "g3-mixed-review-20": {
+  "wedo-1": {"k": 0, "ask": "What numbers do we say when we count in 3s?", "n": 3, "step": "Count in 3s: 12, 15, 18, 21, 24, 27, 30.", "w": "983bcd4c"},
+  "wedo-2": {"k": 1, "ask": "Are the parts the same size?", "n": 3, "step": "Both have 2 parts. Thirds are bigger parts than eighths.", "w": "d94cac12"},
+  "youdo-0": {"k": 1, "ask": "Are the parts the same size?", "n": 3, "step": "All the parts are eighths. 7 parts is more than 3 parts.", "w": "89d83ef4"}
+ },
+ "g3-mixed-review-21": {
+  "wedo-0": {"k": 0, "ask": "Do we know the total?", "n": 3, "step": "7 groups of a number make 49.", "w": "0606933e"}
+ },
+ "g3-mixed-review-23": {
+  "wedo-3": {"k": 1, "ask": "Are the parts the same size?", "n": 3, "step": "Both have 1 part. A third is a bigger part than an eighth.", "w": "997fbfb9"},
+  "youdo-3": {"k": 1, "ask": "Does the number of dots change?", "n": 3, "step": "Turn the array: now there are 6 rows of 4.", "w": "2546ae5b"}
+ },
+ "g3-mixed-review-24": {
+  "wedo-1": {"k": 0, "ask": "What is special about an isosceles triangle?", "n": 3, "step": "An isosceles triangle has 2 equal sides.", "w": "55635c4b"},
+  "youdo-0": {"k": 0, "ask": "What is a right angle?", "n": 3, "step": "A right triangle has 1 square corner (a right angle).", "w": "f76933b5"}
+ },
+ "g3-mixed-review-25": {
+  "wedo-1": {"k": 0, "ask": "Is the same amount shaded in each row?", "n": 3, "step": "Read straight down the wall. The same amount is 4 parts of 6: 4/6.", "w": "0f1b71d2"},
+  "youdo-0": {"k": 0, "ask": "Is the same amount shaded in each row?", "n": 3, "step": "Read straight down the wall. The same amount is 2 parts of 4: 2/4.", "w": "1a079b49"}
+ },
+ "g3-mixed-review-26": {
+  "wedo-0": {"k": 0, "ask": "Where does it start on the ruler?", "n": 3, "step": "The pencil starts at 0 and goes past 3 inches.", "w": "b863f0b8"},
+  "youdo-0": {"k": 0, "ask": "Do we know the total?", "n": 3, "step": "7 groups of a number make 35.", "w": "9d966d1f"},
+  "youdo-1": {"k": 0, "ask": "What is a factor?", "n": 3, "step": "A factor of 12 makes 12 with 0 left over.", "w": "ecbc3005"},
+  "youdo-2": {"k": 0, "ask": "Where does it start on the ruler?", "n": 3, "step": "The ribbon starts at 0 and goes past 4 inches.", "w": "605f7839"}
+ },
+ "g3-mixed-review-28": {
+  "wedo-0": {"k": 0, "ask": "How many equal spaces are there from 0 to 1?", "n": 3, "step": "From 0 to 1 there are 4 equal spaces. Each space is 1/4.", "w": "e2395c15"},
+  "wedo-1": {"k": 0, "ask": "Do we know the total?", "n": 3, "step": "9 groups of a number make 81.", "w": "cef99a6a"},
+  "youdo-1": {"k": 0, "ask": "How many equal spaces are there from 0 to 1?", "n": 3, "step": "From 0 to 1 there are 6 equal spaces. Each space is 1/6.", "w": "01f4c766"}
+ },
+ "g3-mixed-review-29": {
+  "wedo-3": {"k": 0, "ask": "What is each mark worth?", "n": 3, "step": "The dial goes up to 1,000 g. Each long mark is 100 g.", "w": "d31778db"}
+ },
+ "g3-mixed-review-3": {
+  "wedo-2": {"k": 0, "ask": "How many equal spaces are there from 0 to 1?", "n": 3, "step": "From 0 to 1 there are 6 equal spaces. Each space is 1/6.", "w": "2a72da31"},
+  "youdo-0": {"k": 0, "ask": "How many equal spaces are there from 0 to 1?", "n": 3, "step": "From 0 to 1 there are 8 equal spaces. Each space is 1/8.", "w": "fbc842f4"},
+  "youdo-1": {"k": 0, "ask": "Do we know the total?", "n": 3, "step": "6 groups of a number make 24.", "w": "133d6c5d"}
+ },
+ "g3-mixed-review-4": {
+  "wedo-0": {"k": 0, "ask": "Are all the sides equal?", "n": 3, "step": "Count the sides: 4 equal sides.", "w": "d4254f17"},
+  "youdo-1": {"k": 0, "ask": "How many sides does a quadrilateral have?", "n": 3, "step": "A quadrilateral has 4 straight sides.", "w": "b98f6634"}
+ },
+ "g3-mixed-review-5": {
+  "wedo-0": {"k": 0, "ask": "Which 2 tens is 274 between?", "n": 3, "step": "274 is between 270 and 280.", "w": "bc287fb5"},
+  "youdo-2": {"k": 0, "ask": "Which 2 tens is 485 between?", "n": 3, "step": "485 is between 480 and 490.", "w": "bf6580ff"}
+ },
+ "g3-mixed-review-6": {
+  "wedo-0": {"k": 0, "ask": "What does each X show?", "n": 2, "step": "Each X is 1 of the crayons. Find 4 1/2 on the line.", "w": "27a2779d"},
+  "wedo-3": {"k": 0, "ask": "How many equal parts are there in all?", "n": 3, "step": "Count all the equal parts: 8. That is the bottom number.", "w": "3d6b93d2"},
+  "youdo-0": {"k": 0, "ask": "Do we know the total?", "n": 3, "step": "8 groups of a number make 56.", "w": "7f9d5e77"},
+  "youdo-1": {"k": 0, "ask": "How many equal parts are there in all?", "n": 3, "step": "The pizza has 6 equal slices. That is the bottom number.", "w": "1f33d4b2"}
+ },
+ "g3-mixed-review-7": {
+  "wedo-1": {"k": 0, "ask": "What is each mark worth?", "n": 3, "step": "The dial goes up to 1,000 g. Each long mark is 100 g.", "w": "91e8a900"},
+  "wedo-3": {"k": 1, "ask": "Are the parts the same size?", "n": 3, "step": "Both have 1 part. A fourth is a bigger part than a tenth.", "w": "21949246"},
+  "youdo-1": {"k": 0, "ask": "Do we know the total?", "n": 3, "step": "9 groups of a number make 45.", "w": "c17b734c"},
+  "youdo-3": {"k": 0, "ask": "What is each mark worth?", "n": 3, "step": "The needle is past 2 kg. Each small mark is 100 g.", "w": "70992dcf"}
+ },
+ "g3-mixed-review-8": {
+  "wedo-0": {"k": 0, "ask": "Where do you start to count?", "n": 3, "step": "Count the sides one by one: 6.", "w": "206f20ed"},
+  "wedo-3": {"k": 0, "ask": "Is the same amount shaded in each row?", "n": 3, "step": "Read straight down the wall. The same amount is 2 parts of 6: 2/6.", "w": "ded9fa70"},
+  "youdo-1": {"k": 0, "ask": "Is the same amount shaded in each row?", "n": 3, "step": "Read straight down the wall. The same amount is 2 parts of 8: 2/8.", "w": "ecea3133"},
+  "youdo-2": {"k": 1, "ask": "Are all the sides straight?", "n": 3, "step": "Look at B: it is a circle. It has no straight sides.", "w": "69abcd7b"}
+ },
+ "g3-mixed-review-9": {
+  "wedo-0": {"k": 0, "ask": "What is each mark worth?", "n": 3, "step": "The pitcher holds 1,000 mL. Each mark is 100 mL.", "w": "b50cc0b3"},
+  "wedo-2": {"k": 0, "ask": "How many are in each row?", "n": 3, "step": "There are 4 rows of 6 counters.", "w": "d3fb420e"},
+  "youdo-0": {"k": 0, "ask": "Do we know the total?", "n": 3, "step": "5 times a number makes 45.", "w": "c281dcc8"},
+  "youdo-3": {"k": 0, "ask": "What is each mark worth?", "n": 3, "step": "From 300 to 400 there are 2 spaces. Each mark is 50 mL.", "w": "b3dc60bf"}
+ },
  "g3-multiples-of-3": {
   "warm-2": {"k": 2, "ask": "Which number has more tens: 468 or 486?", "n": 3, "step": "So 486 is greater. Circle 486.", "w": "be06ab1f"},
   "warm-3": {"k": 1, "ask": "Where is the short hand? What is the hour?", "n": 4, "step": "The short hand is between 4 and 5. It has gone past 4. That is the hour.", "w": "bcebd7c3"},

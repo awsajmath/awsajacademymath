@@ -1,0 +1,13 @@
+{
+ "slug": "g2-mixed-review-19",
+ "scripts": {
+  "52ead0a3ad": "Count the hundreds first. / Then count the tens and ones. | The number is [246].",
+  "4e9921b061": "Start with the ones. / 10 in a column? Exchange. | The answer is [574].",
+  "5a47b65ee5": "Long hand: count in 5s. / Short hand: the hour. | [10] minutes past [4].",
+  "16130db268": "The whole take away a part. / Start with the ones. | The answer is [18] children.",
+  "ba61768933": "Long hand: count in 5s. / Short hand: the hour. | [20] minutes to [7].",
+  "f97d3a97c5": "The whole take away a part. / Start with the ones. | The answer is [26] stickers.",
+  "0a62d0e519": "Count the hundreds first. / Then count the tens and ones. | The number is [408].",
+  "96fc60b944": "Start with the ones. / 10 in a column? Exchange. | The answer is [382] children."
+ }
+}

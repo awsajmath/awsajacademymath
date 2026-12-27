@@ -1,0 +1,95 @@
+{
+ "slug": "g1-mixed-review-29",
+ "slides": [
+  {
+   "n": 1,
+   "say": "Today we solve 8 new problems from 4 old lessons.",
+   "ask": "What do we do first with a new problem?",
+   "look_for": {
+    "right": "We read it and say what we need to find.",
+    "mistake": "Adds the numbers before reading."
+   }
+  },
+  {
+   "n": 2,
+   "say": "We need to find how many counters there are.",
+   "ask": "How many are in a full frame?",
+   "look_for": {
+    "right": "12 counters",
+    "mistake": "Writes 2: does not count the full frame."
+   }
+  },
+  {
+   "n": 3,
+   "say": "We need to find the shapes with a curved surface.",
+   "ask": "Which shapes have a round part?",
+   "look_for": {
+    "right": "A and C",
+    "mistake": "Circles only A: does not see that a cone is curved too."
+   }
+  },
+  {
+   "n": 4,
+   "say": "We need to find which side is more.",
+   "ask": "What is the answer on each side?",
+   "look_for": {
+    "right": "8 + 4 < 10 + 3",
+    "mistake": "Looks only at the first number on each side."
+   }
+  },
+  {
+   "n": 5,
+   "say": "We need to find how many children chose milk.",
+   "ask": "Which row do we count?",
+   "look_for": {
+    "right": "6 children",
+    "mistake": "Writes 8: counts the row for water."
+   }
+  },
+  {
+   "n": 6,
+   "say": "We need to find which side is more.",
+   "ask": "What is the answer on each side?",
+   "look_for": {
+    "right": "16 − 4 = 10 + 2",
+    "mistake": "Looks only at the first number on each side."
+   }
+  },
+  {
+   "n": 7,
+   "say": "We need to find the shape that rolls.",
+   "ask": "Is it round or flat?",
+   "look_for": {
+    "right": "C",
+    "mistake": "Circles B because it is long."
+   }
+  },
+  {
+   "n": 8,
+   "say": "We need to find the missing number.",
+   "ask": "What comes after 13?",
+   "look_for": {
+    "right": "14",
+    "mistake": "Writes 12: counts back."
+   }
+  },
+  {
+   "n": 9,
+   "say": "We need to find how many children chose red or blue.",
+   "ask": "Which 2 rows do we need?",
+   "look_for": {
+    "right": "9 children",
+    "mistake": "Counts all 3 rows: 16."
+   }
+  },
+  {
+   "n": 10,
+   "say": "Check your work and fix 1 problem with a colored pen.",
+   "ask": "Which problem was hard for you?",
+   "look_for": {
+    "right": "5: 16 − 4 = 10 + 2 · 6: C · 7: 14 · 8: 9 children",
+    "mistake": "Misses 2 problems from the same old lesson: teach that lesson again."
+   }
+  }
+ ]
+}

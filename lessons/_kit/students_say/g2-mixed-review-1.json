@@ -1,0 +1,13 @@
+{
+ "slug": "g2-mixed-review-1",
+ "scripts": {
+  "a9b9c84701": "Count the hundreds first. / Then the tens, then the ones. | The number is [351].",
+  "2e43a6ee75": "Add the ones first. / 10 ones or tens? Exchange. | The total is [582].",
+  "de1ee92c98": "Count the sides. / The number gives the name. | [5] sides make a pentagon.",
+  "44637228ad": "Count the notes first. / Then count on with the coins. | [6] riyals and [35] dirhams.",
+  "300303c7de": "Count the sides of each shape. / They can look different. | [B] and [D] have 4 sides.",
+  "ebb8b7a0bf": "Count the notes first. / Then count on with the coins. | [3] riyals and [56] dirhams.",
+  "188dcf3084": "Count the hundreds first. / Then the tens, then the ones. | The number is [517].",
+  "5341fbf9e6": "Put together, so add. / 10 ones or tens? Exchange. | The total is [285] animals."
+ }
+}

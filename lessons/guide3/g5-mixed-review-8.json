@@ -1,0 +1,95 @@
+{
+ "slug": "g5-mixed-review-8",
+ "slides": [
+  {
+   "n": 1,
+   "say": "Today we solve 8 new problems from 4 old lessons.",
+   "ask": "What do we do first with a new problem?",
+   "look_for": {
+    "right": "We read it and say what we need to find.",
+    "mistake": "Adds the numbers before reading."
+   }
+  },
+  {
+   "n": 2,
+   "say": "We need to find 782 ÷ 34.",
+   "ask": "What times the side is close to the area?",
+   "look_for": {
+    "right": "23",
+    "mistake": "Stops too soon: writes 20."
+   }
+  },
+  {
+   "n": 3,
+   "say": "We need to find the shaded area.",
+   "ask": "Do we add or multiply?",
+   "look_for": {
+    "right": "15/28 square m",
+    "mistake": "Adds the 2 fractions, or adds the tops and bottoms: writes 8/11."
+   }
+  },
+  {
+   "n": 4,
+   "say": "We need to find 7 feet in inches.",
+   "ask": "Which unit is bigger?",
+   "look_for": {
+    "right": "84 inches",
+    "mistake": "Divides, not multiplies."
+   }
+  },
+  {
+   "n": 5,
+   "say": "We need to find how far the car goes in 4 hours.",
+   "ask": "What do the 2 axes show?",
+   "look_for": {
+    "right": "80 km",
+    "mistake": "Reads the wrong hour: writes 60."
+   }
+  },
+  {
+   "n": 6,
+   "say": "We need to find the area of the mat.",
+   "ask": "Do we add or multiply?",
+   "look_for": {
+    "right": "5/12 square m",
+    "mistake": "Adds the sides: finds the way around the mat, not the area."
+   }
+  },
+  {
+   "n": 7,
+   "say": "We need to find how much the plant grows from week 2 to week 5.",
+   "ask": "What do the 2 axes show?",
+   "look_for": {
+    "right": "16 cm",
+    "mistake": "Reads only week 5: writes 20."
+   }
+  },
+  {
+   "n": 8,
+   "say": "We need to find 108 feet in yards.",
+   "ask": "Which unit is bigger?",
+   "look_for": {
+    "right": "36 yards",
+    "mistake": "Multiplies: writes 324."
+   }
+  },
+  {
+   "n": 9,
+   "say": "We need to find how many eggs are in each tray.",
+   "ask": "What times the side is close to the area?",
+   "look_for": {
+    "right": "24 eggs",
+    "mistake": "Stops too soon: writes 20."
+   }
+  },
+  {
+   "n": 10,
+   "say": "Check your work and fix 1 problem with a colored pen.",
+   "ask": "Which problem was hard for you?",
+   "look_for": {
+    "right": "5: 5/12 square m · 6: 16 cm · 7: 36 yards · 8: 24 eggs",
+    "mistake": "Misses 2 problems from the same old lesson: teach that lesson again."
+   }
+  }
+ ]
+}
