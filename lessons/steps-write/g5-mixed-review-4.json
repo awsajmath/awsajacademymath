@@ -58,7 +58,6 @@
   ]
  },
  "wedo-1": {
-  "asks": {"n": 3, "1": "Which place do we compare first?"},
   "goal": "We find: which number is greater.",
   "steps": [
    "Write 4.35 with 3 decimal places: 4.350.",
@@ -220,7 +219,6 @@
   ]
  },
  "youdo-0": {
-  "asks": {"n": 3, "1": "Which place do we compare first?"},
   "goal": "We find: the order from smallest to greatest.",
   "steps": [
    "Write each number with 3 decimal places: 0.900, 0.850, 0.805.",

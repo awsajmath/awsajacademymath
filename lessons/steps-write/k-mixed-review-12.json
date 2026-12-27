@@ -1,6 +1,5 @@
 {
  "wedo-0": {
-  "asks": {"n": 2, "0": "Do we know the whole?"},
   "goal": "We find: how many marbles we cannot see.",
   "steps": [
    "The whole is 9. We see 4.",
@@ -147,7 +146,6 @@
   ]
  },
  "wedo-2": {
-  "asks": {"n": 2, "1": "How many frames are full?"},
   "goal": "We find: how many tens are in 20.",
   "steps": [
    "1 full frame is 1 ten.",
@@ -238,7 +236,6 @@
   ]
  },
  "youdo-0": {
-  "asks": {"n": 2, "0": "Are both ten frames full?"},
   "goal": "We find: how many more make 20.",
   "steps": [
    "There are 18 counters. 2 boxes are empty.",
@@ -288,7 +285,6 @@
   ]
  },
  "youdo-1": {
-  "asks": {"n": 2, "0": "Do we know the whole?"},
   "goal": "We find: how many balls we cannot see.",
   "steps": [
    "The whole is 6. We see 3.",

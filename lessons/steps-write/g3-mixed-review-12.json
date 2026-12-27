@@ -1,6 +1,5 @@
 {
  "wedo-0": {
-  "asks": {"n": 3, "0": "Are the groups equal?"},
   "goal": "We find: how many pens there are in all.",
   "steps": [
    "There are 26 equal groups of 10, so multiply: 26 × 10.",
@@ -254,7 +253,6 @@
   ]
  },
  "wedo-3": {
-  "asks": {"n": 3, "0": "Which 2 thousands is 3,472 between?"},
   "goal": "We find: 3,472 rounded to the nearest 1,000.",
   "steps": [
    "3,472 is between 3,000 and 4,000.",
@@ -270,7 +268,6 @@
   "answer": "3,472 rounds to 3,000."
  },
  "youdo-0": {
-  "asks": {"n": 3, "0": "Which 2 hundreds is 6,238 between?"},
   "goal": "We find: 6,238 rounded to the nearest 100.",
   "steps": [
    "6,238 is between 6,200 and 6,300.",

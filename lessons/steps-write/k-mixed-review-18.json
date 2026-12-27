@@ -1,6 +1,5 @@
 {
  "wedo-0": {
-  "asks": {"n": 2, "0": "Do we know the whole?"},
   "goal": "We find: how many more camels came.",
   "steps": [
    "Start at 2. Now there are 7.",
@@ -129,7 +128,6 @@
   ]
  },
  "wedo-2": {
-  "asks": {"n": 2, "0": "Which small shape do you see?"},
   "goal": "We find: how many small triangles.",
   "steps": [
    "Touch each small triangle 1 time.",
@@ -205,7 +203,6 @@
   ]
  },
  "wedo-3": {
-  "asks": {"n": 2, "0": "Are the glasses the same size?"},
   "goal": "We find: the glass with the most water.",
   "steps": [
    "The glasses are the same size.",
@@ -238,7 +235,6 @@
   ]
  },
  "youdo-0": {
-  "asks": {"n": 2, "0": "Which small shape do you see?"},
   "goal": "We find: how many small squares.",
   "steps": [
    "Touch each small square 1 time.",
@@ -330,7 +326,6 @@
   ]
  },
  "youdo-1": {
-  "asks": {"n": 2, "0": "Do we need a part or the whole?"},
   "goal": "We find: the missing part.",
   "steps": [
    "The whole is 9. 1 part is 6.",
@@ -373,7 +368,6 @@
   ]
  },
  "youdo-2": {
-  "asks": {"n": 2, "0": "Are the glasses the same size?"},
   "goal": "We find: the glass with the least water.",
   "steps": [
    "The glasses are the same size.",

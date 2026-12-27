@@ -232,7 +232,6 @@
   ]
  },
  "wedo-3": {
-  "asks": {"n": 2, "0": "Where does the crayon end?"},
   "goal": "We find: how long the crayon is.",
   "steps": [
    "The crayon starts at the first cube.",
@@ -287,7 +286,6 @@
   ]
  },
  "youdo-0": {
-  "asks": {"n": 3, "1": "How many equal parts are fourths?"},
   "goal": "We find: the shape cut into fourths.",
   "steps": [
    "Look at the parts of each shape.",

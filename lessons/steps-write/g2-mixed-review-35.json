@@ -1,6 +1,5 @@
 {
  "wedo-0": {
-  "asks": {"n": 2, "0": "Where do we find the number for Car?"},
   "goal": "We find: how many counters go in the Car row.",
   "steps": [
    "Read the number for Car: 8 children.",
@@ -383,7 +382,6 @@
   ]
  },
  "youdo-3": {
-  "asks": {"n": 2, "0": "How do we find the number for Blue?"},
   "goal": "We find: how many counters go in the Blue row.",
   "steps": [
    "Count the tally marks for Blue: 7 children.",

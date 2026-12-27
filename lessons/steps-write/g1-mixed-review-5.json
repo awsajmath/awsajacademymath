@@ -1,6 +1,5 @@
 {
  "wedo-0": {
-  "asks": {"n": 3, "0": "How many tens are there?"},
   "goal": "We find: the tens part and the ones part of 57.",
   "steps": [
    "57 has 5 tens and 7 ones.",
@@ -90,7 +89,6 @@
   ]
  },
  "wedo-2": {
-  "asks": {"n": 3, "1": "How many sides does a triangle have?"},
   "goal": "We find: the shape that is not a triangle.",
   "steps": [
    "Count the sides of each shape.",
@@ -127,7 +125,6 @@
   ]
  },
  "wedo-3": {
-  "asks": {"n": 3, "1": "What does 1 block show?"},
   "goal": "We find: how many children like dogs.",
   "steps": [
    "Find the word dog.",
@@ -181,7 +178,6 @@
   ]
  },
  "youdo-0": {
-  "asks": {"n": 3, "0": "What do we count: sides or shapes?"},
   "goal": "We find: how many shapes have 4 sides.",
   "steps": [
    "Count the sides of each shape: 4, 5, 4, 3, 4.",
@@ -374,7 +370,21 @@
    [
     {
      "k": "own",
-     "h": 170
+     "h": 170,
+     "marks": [
+      [
+       "svg",
+       "<rect x=\"265.8\" y=\"92.8\" width=\"92.3\" height=\"25.8\" fill=\"#d6ecd0\"/>"
+      ],
+      [
+       "t",
+       312,
+       105.1,
+       "9 blue",
+       "b",
+       40
+      ]
+     ]
     },
     {
      "k": "eq",

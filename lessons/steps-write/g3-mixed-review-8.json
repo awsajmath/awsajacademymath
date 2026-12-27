@@ -1,6 +1,5 @@
 {
  "wedo-0": {
-  "asks": {"n": 3, "0": "Where do you start to count?"},
   "goal": "We find: the number of sides and the name.",
   "steps": [
    "Count the sides one by one: 6.",
@@ -67,7 +66,6 @@
   "answer": "The area is 11 square units."
  },
  "wedo-3": {
-  "asks": {"n": 3, "0": "Is the same amount shaded in each row?"},
   "goal": "We find: 2 more fractions that are the same as 1/3.",
   "steps": [
    "Read straight down the wall. The same amount is 2 parts of 6: 2/6.",
@@ -98,7 +96,6 @@
   "answer": "The area is 14 square units."
  },
  "youdo-1": {
-  "asks": {"n": 3, "0": "Is the same amount shaded in each row?"},
   "goal": "We find: 2 more fractions that are the same as 1/4.",
   "steps": [
    "Read straight down the wall. The same amount is 2 parts of 8: 2/8.",
@@ -114,7 +111,6 @@
   "answer": "It is also 2/8 and 3/12."
  },
  "youdo-2": {
-  "asks": {"n": 3, "1": "Are all the sides straight?"},
   "goal": "We find: all the polygons.",
   "steps": [
    "A polygon has only straight sides, and it is closed.",

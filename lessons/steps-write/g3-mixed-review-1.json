@@ -45,7 +45,6 @@
   "answer": "The answer is 265."
  },
  "wedo-3": {
-  "asks": {"n": 3, "1": "Are the parts the same size?"},
   "goal": "We find: which fraction is greater.",
   "steps": [
    "Look at the bars for 3/4 and 3/8.",
@@ -172,7 +171,6 @@
   ]
  },
  "youdo-1": {
-  "asks": {"n": 3, "1": "Are the parts the same size?"},
   "goal": "We find: which fraction is greater.",
   "steps": [
    "Look at the bars for 5/6 and 2/6.",

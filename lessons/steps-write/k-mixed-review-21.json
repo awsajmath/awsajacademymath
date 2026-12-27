@@ -318,7 +318,6 @@
   ]
  },
  "wedo-3": {
-  "asks": {"n": 2, "0": "Where do we start to count?"},
   "goal": "We find: how many corners the shape has.",
   "steps": [
    "Start at 1 corner. Touch each corner 1 time.",
@@ -727,7 +726,6 @@
   ]
  },
  "youdo-2": {
-  "asks": {"n": 2, "0": "Where do we start to count?"},
   "goal": "We find: how many corners the shape has.",
   "steps": [
    "Start at 1 corner. Touch each corner 1 time.",

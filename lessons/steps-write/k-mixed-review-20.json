@@ -42,7 +42,6 @@
   ]
  },
  "wedo-1": {
-  "asks": {"n": 2, "0": "What number is halfway?"},
   "goal": "We find: which number 13 is closer to.",
   "steps": [
    "Halfway is 15. 13 is less than 15.",
@@ -94,7 +93,6 @@
   ]
  },
  "wedo-2": {
-  "asks": {"n": 2, "0": "Where is the front?"},
   "goal": "We find: who is 4th in the line.",
   "steps": [
    "The one next to the flag is 1st.",
@@ -178,7 +176,6 @@
   ]
  },
  "wedo-3": {
-  "asks": {"n": 2, "0": "What do the cups tell us?"},
   "goal": "We find: which one holds more.",
   "steps": [
    "Count the cups: A holds 3. B holds 5.",
@@ -211,7 +208,6 @@
   ]
  },
  "youdo-0": {
-  "asks": {"n": 2, "0": "What do the cups tell us?"},
   "goal": "We find: which one holds less.",
   "steps": [
    "Count the cups: A holds 7. B holds 4.",
@@ -244,7 +240,6 @@
   ]
  },
  "youdo-1": {
-  "asks": {"n": 2, "0": "Where is the front?"},
   "goal": "We find: the place of the star.",
   "steps": [
    "Start at the front. The first one is 1st.",
@@ -320,7 +315,6 @@
   ]
  },
  "youdo-2": {
-  "asks": {"n": 2, "0": "What number is halfway?"},
   "goal": "We find: the arrow at 18.",
   "steps": [
    "Halfway is 15. 18 is after 15.",

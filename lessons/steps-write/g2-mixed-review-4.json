@@ -150,7 +150,6 @@
   ]
  },
  "wedo-3": {
-  "asks": {"n": 3, "0": "Which coin do we count first?"},
   "goal": "We find: how much money there is.",
   "steps": [
    "Start with the greatest coin: 25.",
@@ -221,7 +220,6 @@
   ]
  },
  "youdo-1": {
-  "asks": {"n": 3, "0": "Which coin do we count first?"},
   "goal": "We find: how much money there is.",
   "steps": [
    "Start with the greatest coin: 50.",

@@ -1,6 +1,5 @@
 {
  "wedo-0": {
-  "asks": {"n": 3, "1": "Which has more tens?"},
   "goal": "We find: the sign.",
   "steps": [
    "85 has 8 tens. 58 has 5 tens.",
@@ -86,7 +85,21 @@
    [
     {
      "k": "own",
-     "h": 230
+     "h": 230,
+     "marks": [
+      [
+       "svg",
+       "<rect x=\"401.6\" y=\"95.7\" width=\"24.8\" height=\"29.2\" fill=\"#fde2a7\"/>"
+      ],
+      [
+       "t",
+       414,
+       109.6,
+       "4",
+       "b",
+       44.6
+      ]
+     ]
     },
     {
      "k": "eq",
@@ -98,7 +111,6 @@
   ]
  },
  "wedo-2": {
-  "asks": {"n": 3, "0": "Where does the last arrow point?"},
   "goal": "We find: the arrow that comes next.",
   "steps": [
    "The arrows point up, right, down.",
@@ -203,7 +215,6 @@
   ]
  },
  "youdo-0": {
-  "asks": {"n": 3, "0": "Where does the last arrow point?"},
   "goal": "We find: the arrow that comes next.",
   "steps": [
    "The arrows point right, left, right, left, right.",
@@ -393,7 +404,21 @@
    [
     {
      "k": "own",
-     "h": 230
+     "h": 230,
+     "marks": [
+      [
+       "svg",
+       "<rect x=\"378.1\" y=\"95.7\" width=\"24.8\" height=\"29.2\" fill=\"#fde2a7\"/>"
+      ],
+      [
+       "t",
+       390.5,
+       109.6,
+       "5",
+       "b",
+       44.6
+      ]
+     ]
     },
     {
      "k": "eq",

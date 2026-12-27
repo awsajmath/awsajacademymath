@@ -1,6 +1,5 @@
 {
  "wedo-0": {
-  "asks": {"n": 3, "0": "Where does the line start?"},
   "goal": "We find: the number at the arrow.",
   "steps": [
    "The line starts at 40. Each jump is 1.",
@@ -122,7 +121,6 @@
   ]
  },
  "wedo-1": {
-  "asks": {"n": 3, "1": "Which small shapes do you see?"},
   "goal": "We find: how many triangles make the shape.",
   "steps": [
    "Look at the lines inside the shape.",
@@ -176,7 +174,6 @@
   ]
  },
  "wedo-2": {
-  "asks": {"n": 3, "2": "What is the whole?"},
   "goal": "We find: how many more make 10.",
   "steps": [
    "There are 6 counters.",
@@ -236,7 +233,6 @@
   ]
  },
  "wedo-3": {
-  "asks": {"n": 3, "1": "Which line is the shortest?"},
   "goal": "We find: the lengths from shortest to longest.",
   "steps": [
    "Read the lengths: A is 6, B is 4, C is 9.",
@@ -349,7 +345,6 @@
   ]
  },
  "youdo-0": {
-  "asks": {"n": 3, "2": "What is the whole?"},
   "goal": "We find: how many more make 10.",
   "steps": [
    "There are 2 counters.",
@@ -409,7 +404,6 @@
   ]
  },
  "youdo-1": {
-  "asks": {"n": 3, "1": "Which line is the longest?"},
   "goal": "We find: the lengths from longest to shortest.",
   "steps": [
    "Read the lengths: A is 8, B is 10, C is 5.",
@@ -522,7 +516,6 @@
   ]
  },
  "youdo-2": {
-  "asks": {"n": 3, "1": "Which small shapes do you see?"},
   "goal": "We find: how many squares make the shape.",
   "steps": [
    "Look at the lines inside the shape.",
@@ -576,7 +569,6 @@
   ]
  },
  "youdo-3": {
-  "asks": {"n": 3, "0": "Where does the line start?"},
   "goal": "We find: the number at the arrow.",
   "steps": [
    "The line starts at 80. Each jump is 1.",

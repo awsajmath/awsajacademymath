@@ -119,7 +119,6 @@
   ]
  },
  "wedo-2": {
-  "asks": {"n": 3, "0": "Where do we start to count?"},
   "goal": "We find: how many sides the shape has.",
   "steps": [
    "Start at 1 side. Make a mark on it.",
@@ -245,7 +244,6 @@
   ]
  },
  "wedo-3": {
-  "asks": {"n": 3, "0": "Where is the long hand?"},
   "goal": "We find: the time on the clock.",
   "steps": [
    "The long hand is on 12. So it is o’clock.",
@@ -418,7 +416,6 @@
   ]
  },
  "youdo-2": {
-  "asks": {"n": 3, "0": "Where is the long hand?"},
   "goal": "We find: the time on the clock.",
   "steps": [
    "The long hand is on 6. So it is half past.",
@@ -472,7 +469,6 @@
   ]
  },
  "youdo-3": {
-  "asks": {"n": 3, "0": "How many sides do we look for?"},
   "goal": "We find: the shape with 3 sides.",
   "steps": [
    "Count the sides of each shape.",

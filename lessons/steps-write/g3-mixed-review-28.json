@@ -1,6 +1,5 @@
 {
  "wedo-0": {
-  "asks": {"n": 3, "0": "How many equal spaces are there from 0 to 1?"},
   "goal": "We find: the fraction at the arrow.",
   "steps": [
    "From 0 to 1 there are 4 equal spaces. Each space is 1/4.",
@@ -78,7 +77,6 @@
   ]
  },
  "wedo-1": {
-  "asks": {"n": 3, "0": "Do we know the total?"},
   "goal": "We find: the number that goes with 9 to make 81.",
   "steps": [
    "9 groups of a number make 81.",
@@ -329,7 +327,6 @@
   "answer": "There are 72 players."
  },
  "youdo-1": {
-  "asks": {"n": 3, "0": "How many equal spaces are there from 0 to 1?"},
   "goal": "We find: the place of 2/6 on the line.",
   "steps": [
    "From 0 to 1 there are 6 equal spaces. Each space is 1/6.",

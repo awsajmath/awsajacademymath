@@ -1,6 +1,5 @@
 {
  "wedo-0": {
-  "asks": {"n": 2, "0": "Do we go on or back?"},
   "goal": "We find: 6 − 3.",
   "steps": [
    "Start at 6. Make 3 jumps back.",
@@ -75,7 +74,6 @@
   ]
  },
  "wedo-1": {
-  "asks": {"n": 2, "0": "How many are in each group?"},
   "goal": "We find: how many tens and what number.",
   "steps": [
    "Count the ten frames. There are 3 tens.",
@@ -296,7 +294,6 @@
   ]
  },
  "wedo-3": {
-  "asks": {"n": 2, "0": "What part repeats?"},
   "goal": "We find: what comes next in the pattern.",
   "steps": [
    "Find the part that repeats: circle, square.",
@@ -364,7 +361,6 @@
   ]
  },
  "youdo-0": {
-  "asks": {"n": 2, "0": "How many are in each group?"},
   "goal": "We find: how many tens and what number.",
   "steps": [
    "Count the ten frames. There are 5 tens.",
@@ -396,7 +392,6 @@
   ]
  },
  "youdo-1": {
-  "asks": {"n": 2, "0": "What part repeats?"},
   "goal": "We find: what comes next in the pattern.",
   "steps": [
    "Find the part that repeats: triangle, triangle, circle.",

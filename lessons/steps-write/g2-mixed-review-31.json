@@ -53,7 +53,6 @@
   ]
  },
  "wedo-1": {
-  "asks": {"n": 2, "0": "Does every dot have a partner?"},
   "goal": "We find: if 18 is odd or even.",
   "steps": [
    "Ring the dots in 2s. There are 9 pairs.",
@@ -245,7 +244,6 @@
   ]
  },
  "youdo-0": {
-  "asks": {"n": 2, "0": "Does every dot have a partner?"},
   "goal": "We find: if 17 is odd or even.",
   "steps": [
    "Ring the dots in 2s. There are 8 pairs.",
@@ -272,7 +270,6 @@
   ]
  },
  "youdo-1": {
-  "asks": {"n": 3, "0": "How many hundreds do you see?"},
   "goal": "We find: how many riyals and dirhams 638 dh is.",
   "steps": [
    "100 dirhams is 1 riyal.",
@@ -326,7 +323,6 @@
   ]
  },
  "youdo-2": {
-  "asks": {"n": 3, "0": "What does each row show?"},
   "goal": "We find: how many pencils are 8 inches long.",
   "steps": [
    "Look down the length column for 8.",

@@ -197,7 +197,6 @@
   ]
  },
  "wedo-2": {
-  "asks": {"n": 2, "0": "How many frames are full?"},
   "goal": "We find: how many ones 18 has.",
   "steps": [
    "The first frame is full. That is 1 ten.",
@@ -305,7 +304,6 @@
   ]
  },
  "wedo-3": {
-  "asks": {"n": 2, "0": "Which side is down?"},
   "goal": "We find: which one is heavier.",
   "steps": [
    "Look at the scale. The watermelon side is down.",
@@ -369,7 +367,6 @@
   ]
  },
  "youdo-1": {
-  "asks": {"n": 2, "0": "Do we need a part or the whole?"},
   "goal": "We find: the missing part.",
   "steps": [
    "The whole is 10. 1 part is 8.",
@@ -412,7 +409,6 @@
   ]
  },
  "youdo-2": {
-  "asks": {"n": 2, "0": "Which side is down?"},
   "goal": "We find: which one is lighter.",
   "steps": [
    "Look at the scale. The book side is down.",

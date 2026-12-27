@@ -15,7 +15,6 @@
   "answer": "The area is 24 square cm."
  },
  "wedo-1": {
-  "asks": {"n": 3, "0": "Which 2 hundreds is 368 between?"},
   "goal": "We find: 368 rounded to the nearest 100.",
   "steps": [
    "368 is between 300 and 400.",
@@ -31,7 +30,6 @@
   "answer": "368 rounds to 400."
  },
  "wedo-2": {
-  "asks": {"n": 3, "1": "Is the long hand on the past side or the to side?"},
   "goal": "We find: the time on the clock.",
   "steps": [
    "The short hand is just past 4.",
@@ -150,7 +148,6 @@
   ]
  },
  "youdo-1": {
-  "asks": {"n": 3, "0": "Is the long hand on the past side or the to side?"},
   "goal": "We find: the time on the clock.",
   "steps": [
    "The long hand is on the left side, so we say “to”. The next hour is 9.",
@@ -212,7 +209,6 @@
   "answer": "The area is 27 square m."
  },
  "youdo-3": {
-  "asks": {"n": 3, "0": "Which 2 hundreds is 250 between?"},
   "goal": "We find: 250 rounded to the nearest 100.",
   "steps": [
    "250 is between 200 and 300.",

@@ -191,7 +191,6 @@
   ]
  },
  "wedo-3": {
-  "asks": {"n": 3, "0": "What do the 2 axes show?"},
   "goal": "We find: how far the car goes in 4 hours.",
   "steps": [
    "Find 4 hours at the bottom.",

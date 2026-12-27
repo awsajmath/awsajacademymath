@@ -65,7 +65,6 @@
   ]
  },
  "wedo-1": {
-  "asks": {"n": 3, "0": "Do we know the whole?"},
   "goal": "We find: the missing number.",
   "steps": [
    "The whole is 13. One part is 8.",
@@ -146,7 +145,6 @@
   ]
  },
  "wedo-2": {
-  "asks": {"n": 3, "0": "What do we count on each shape?"},
   "goal": "We find: all the shapes with 4 sides.",
   "steps": [
    "Count the sides of each shape.",
@@ -230,7 +228,6 @@
   ]
  },
  "wedo-3": {
-  "asks": {"n": 3, "1": "Which hand tells the hour?"},
   "goal": "We find: the time on the clock.",
   "steps": [
    "The long hand is at 12. It is o’clock.",
@@ -283,7 +280,6 @@
   ]
  },
  "youdo-0": {
-  "asks": {"n": 3, "1": "Which hand tells the hour?"},
   "goal": "We find: the time on the clock.",
   "steps": [
    "The long hand is at 6. It is half past.",
@@ -341,7 +337,6 @@
   ]
  },
  "youdo-1": {
-  "asks": {"n": 3, "0": "What do we count on each shape?"},
   "goal": "We find: all the shapes with 3 sides.",
   "steps": [
    "Count the sides of each shape.",

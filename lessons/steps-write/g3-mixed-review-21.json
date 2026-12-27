@@ -1,6 +1,5 @@
 {
  "wedo-0": {
-  "asks": {"n": 3, "0": "Do we know the total?"},
   "goal": "We find: the number that goes with 7 to make 49.",
   "steps": [
    "7 groups of a number make 49.",

@@ -1,6 +1,5 @@
 {
  "wedo-0": {
-  "asks": {"n": 3, "0": "Which part is missing: hundreds, tens or ones?"},
   "goal": "We find: the missing part of 648.",
   "steps": [
    "648 has 6 hundreds, 4 tens and 8 ones.",
@@ -163,7 +162,6 @@
   ]
  },
  "wedo-3": {
-  "asks": {"n": 3, "0": "Where does it start on the ruler?"},
   "goal": "We find: the length of the pencil.",
   "steps": [
    "The pencil starts at 0. It ends at 8.",
@@ -248,7 +246,6 @@
   ]
  },
  "youdo-1": {
-  "asks": {"n": 2, "0": "Which column is the 7 in?"},
   "goal": "We find: the value of the 7 in 274.",
   "steps": [
    "Find the 7 in 274. It is in the tens column.",
@@ -293,7 +290,6 @@
   ]
  },
  "youdo-2": {
-  "asks": {"n": 3, "0": "Where does it start on the ruler?"},
   "goal": "We find: the length of the ribbon.",
   "steps": [
    "The ribbon starts at 2. It ends at 7.",

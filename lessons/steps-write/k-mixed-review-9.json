@@ -115,7 +115,6 @@
   ]
  },
  "wedo-1": {
-  "asks": {"n": 2, "0": "How many are in a full row?"},
   "goal": "We find: the ten frame that shows 7.",
   "steps": [
    "A full top row is 5. Count on from 5.",
@@ -148,7 +147,6 @@
   ]
  },
  "wedo-2": {
-  "asks": {"n": 2, "0": "How can we find out?"},
   "goal": "We find: the group with the most.",
   "steps": [
    "The groups have 5, 8 and 6.",
@@ -181,7 +179,6 @@
   ]
  },
  "wedo-3": {
-  "asks": {"n": 2, "0": "Which one is higher?"},
   "goal": "We find: where the cup is.",
   "steps": [
    "Find the cup. It is on the top shelf.",
@@ -404,7 +401,6 @@
   ]
  },
  "youdo-2": {
-  "asks": {"n": 2, "0": "Which one is higher?"},
   "goal": "We find: where the ball is.",
   "steps": [
    "Find the ball. It is on the bottom shelf.",
@@ -456,7 +452,6 @@
   ]
  },
  "youdo-3": {
-  "asks": {"n": 2, "0": "How many are in a full row?"},
   "goal": "We find: the ten frame that shows 9.",
   "steps": [
    "A full top row is 5. Count on from 5.",

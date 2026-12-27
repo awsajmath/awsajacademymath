@@ -1,6 +1,5 @@
 {
  "wedo-0": {
-  "asks": {"n": 2, "0": "What are the 2 parts?"},
   "goal": "We find: the other addition fact.",
   "steps": [
    "The parts are 6 and 3. The whole is 9.",
@@ -80,7 +79,6 @@
   ]
  },
  "wedo-2": {
-  "asks": {"n": 2, "1": "Who has extra?"},
   "goal": "We find: how many more stars Sara has.",
   "steps": [
    "Match 1 to 1. 5 have a match.",
@@ -466,7 +464,6 @@
   ]
  },
  "youdo-1": {
-  "asks": {"n": 2, "1": "Who has extra?"},
   "goal": "We find: how many more apples Hamad has.",
   "steps": [
    "Match 1 to 1. 2 have a match.",
@@ -629,7 +626,6 @@
   ]
  },
  "youdo-3": {
-  "asks": {"n": 2, "0": "What are the 2 parts?"},
   "goal": "We find: the other addition fact.",
   "steps": [
    "The parts are 1 and 6. The whole is 7.",

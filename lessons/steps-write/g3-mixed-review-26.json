@@ -1,6 +1,5 @@
 {
  "wedo-0": {
-  "asks": {"n": 3, "0": "Where does it start on the ruler?"},
   "goal": "We find: the length of the pencil.",
   "steps": [
    "The pencil starts at 0 and goes past 3 inches.",
@@ -296,7 +295,6 @@
   ]
  },
  "youdo-0": {
-  "asks": {"n": 3, "0": "Do we know the total?"},
   "goal": "We find: the number that goes with 7 to make 35.",
   "steps": [
    "7 groups of a number make 35.",
@@ -312,7 +310,6 @@
   "answer": "The missing number is 5."
  },
  "youdo-1": {
-  "asks": {"n": 3, "0": "What is a factor?"},
   "goal": "We find: all the factors of 12.",
   "steps": [
    "A factor of 12 makes 12 with 0 left over.",
@@ -360,7 +357,6 @@
   ]
  },
  "youdo-2": {
-  "asks": {"n": 3, "0": "Where does it start on the ruler?"},
   "goal": "We find: the length of the ribbon.",
   "steps": [
    "The ribbon starts at 0 and goes past 4 inches.",

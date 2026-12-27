@@ -1,6 +1,5 @@
 {
  "wedo-0": {
-  "asks": {"n": 3, "0": "Are all the sides equal?"},
   "goal": "We find: the name of the shape.",
   "steps": [
    "Count the sides: 4 equal sides.",
@@ -220,7 +219,6 @@
   "answer": "The perimeter is 14 cm."
  },
  "youdo-1": {
-  "asks": {"n": 3, "0": "How many sides does a quadrilateral have?"},
   "goal": "We find: all the shapes with 4 sides.",
   "steps": [
    "A quadrilateral has 4 straight sides.",

@@ -334,7 +334,6 @@
   ]
  },
  "youdo-2": {
-  "asks": {"n": 3, "0": "What is each digit worth?"},
   "goal": "We find: the expanded form of 719.",
   "steps": [
    "7 is in the hundreds place: 700.",

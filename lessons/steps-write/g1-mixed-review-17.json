@@ -1,6 +1,5 @@
 {
  "wedo-0": {
-  "asks": {"n": 3, "1": "Is the arrow before or after 50?"},
   "goal": "We find: the number at the arrow.",
   "steps": [
    "50 is in the middle of the line.",
@@ -98,7 +97,6 @@
   ]
  },
  "wedo-2": {
-  "asks": {"n": 3, "0": "How many parts are colored?"},
   "goal": "We find: the shape that shows 3 fourths.",
   "steps": [
    "3 fourths is 3 of 4 equal parts.",
@@ -320,7 +318,6 @@
   ]
  },
  "youdo-3": {
-  "asks": {"n": 3, "1": "Is the arrow before or after 50?"},
   "goal": "We find: the number at the arrow.",
   "steps": [
    "50 is in the middle of the line.",

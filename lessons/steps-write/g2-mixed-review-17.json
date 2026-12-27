@@ -168,7 +168,21 @@
    [
     {
      "k": "own",
-     "h": 250
+     "h": 250,
+     "marks": [
+      [
+       "svg",
+       "<rect x=\"431.7\" y=\"21.6\" width=\"18.1\" height=\"19.8\" fill=\"white\"/>"
+      ],
+      [
+       "t",
+       440.7,
+       31.1,
+       "18",
+       "b",
+       28.4
+      ]
+     ]
     },
     {
      "k": "eq",
@@ -237,7 +251,6 @@
   ]
  },
  "youdo-1": {
-  "asks": {"n": 3, "0": "What does 1 circle show?"},
   "goal": "We find: how many circles we draw for Juice.",
   "steps": [
    "Look at the key: 1 circle is 1 child.",
@@ -314,7 +327,21 @@
    [
     {
      "k": "own",
-     "h": 250
+     "h": 250,
+     "marks": [
+      [
+       "svg",
+       "<rect x=\"292.7\" y=\"93.3\" width=\"18.7\" height=\"20.6\" fill=\"#e3f3dc\"/>"
+      ],
+      [
+       "t",
+       302,
+       103.1,
+       "64",
+       "b",
+       29.7
+      ]
+     ]
     },
     {
      "k": "eq",
@@ -349,7 +376,21 @@
    [
     {
      "k": "own",
-     "h": 230
+     "h": 230,
+     "marks": [
+      [
+       "svg",
+       "<rect x=\"371.7\" y=\"92.3\" width=\"18.7\" height=\"20.6\" fill=\"#e3f3dc\"/>"
+      ],
+      [
+       "t",
+       381,
+       102.1,
+       "11",
+       "b",
+       29.1
+      ]
+     ]
     },
     {
      "k": "eq",

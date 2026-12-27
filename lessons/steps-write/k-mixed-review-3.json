@@ -65,7 +65,6 @@
   ]
  },
  "wedo-1": {
-  "asks": {"n": 6, "0": "Is the first frame full?"},
   "goal": "We find: how many counters there are.",
   "steps": [
    "The first frame is full. That is 10.",
@@ -141,7 +140,6 @@
   ]
  },
  "wedo-2": {
-  "asks": {"n": 2, "1": "Which side has more?"},
   "goal": "We find: the sign between 4 and 7.",
   "steps": [
    "Look at the 2 numbers: 4 and 7.",
@@ -174,7 +172,6 @@
   ]
  },
  "wedo-3": {
-  "asks": {"n": 2, "0": "What does a cone look like?"},
   "goal": "We find: the cone.",
   "steps": [
    "Think of a cone: it has a point and 1 circle.",
@@ -207,7 +204,6 @@
   ]
  },
  "youdo-0": {
-  "asks": {"n": 2, "1": "Which side has more?"},
   "goal": "We find: the sign between 9 and 6.",
   "steps": [
    "Look at the 2 numbers: 9 and 6.",
@@ -329,7 +325,6 @@
   ]
  },
  "youdo-2": {
-  "asks": {"n": 2, "0": "What do you see?"},
   "goal": "We find: the name of the shape.",
   "steps": [
    "Look at the shape: it has 2 circles like a can.",
@@ -361,7 +356,6 @@
   ]
  },
  "youdo-3": {
-  "asks": {"n": 2, "0": "Do the numbers get greater?"},
   "goal": "We find: the missing numbers.",
   "steps": [
    "Start at 12. Count on.",

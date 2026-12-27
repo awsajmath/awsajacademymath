@@ -1,6 +1,5 @@
 {
  "wedo-0": {
-  "asks": {"n": 6, "0": "What is 1 big square worth?"},
   "goal": "We find: how many small squares there are in all.",
   "steps": [
    "Count the big squares: 5.",
@@ -156,7 +155,6 @@
   ]
  },
  "wedo-3": {
-  "asks": {"n": 3, "0": "What does a right angle look like?"},
   "goal": "We find: all the right angles.",
   "steps": [
    "A right angle is a square corner, like the corner of a book.",
@@ -282,7 +280,6 @@
   ]
  },
  "youdo-1": {
-  "asks": {"n": 3, "1": "How can we check a corner?"},
   "goal": "We find: how many right angles the shape has.",
   "steps": [
    "The shape has 4 corners.",

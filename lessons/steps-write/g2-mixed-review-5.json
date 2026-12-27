@@ -97,7 +97,6 @@
   ]
  },
  "wedo-2": {
-  "asks": {"n": 3, "0": "Which hand shows the hour?"},
   "goal": "We find: the time on the clock.",
   "steps": [
    "The short hand is just past 9. The hour is 9.",
@@ -213,7 +212,6 @@
   ]
  },
  "youdo-0": {
-  "asks": {"n": 3, "0": "Which hand shows the hour?"},
   "goal": "We find: the time on the clock.",
   "steps": [
    "The short hand is just past 5. The hour is 5.",

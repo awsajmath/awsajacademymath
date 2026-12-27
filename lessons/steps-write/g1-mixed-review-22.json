@@ -1,6 +1,5 @@
 {
  "wedo-0": {
-  "asks": {"n": 2, "0": "Which part do we look at first?"},
   "goal": "We find: which number is greater, 64 or 46.",
   "steps": [
    "Look at the tens first: 6 tens and 4 tens.",
@@ -172,7 +171,6 @@
   ]
  },
  "wedo-2": {
-  "asks": {"n": 3, "0": "What is a vertex?"},
   "goal": "We find: how many vertices the shape has.",
   "steps": [
    "A vertex is a corner. Put a dot on the first one.",
@@ -344,7 +342,6 @@
   ]
  },
  "youdo-0": {
-  "asks": {"n": 3, "0": "What do we count on each shape?"},
   "goal": "We find: the shape with 6 vertices.",
   "steps": [
    "Count the vertices of each shape.",
@@ -466,7 +463,6 @@
   ]
  },
  "youdo-2": {
-  "asks": {"n": 3, "0": "Which part do we look at first?"},
   "goal": "We find: which number is greater, 56 or 59.",
   "steps": [
    "Look at the tens first: 5 tens and 5 tens.",

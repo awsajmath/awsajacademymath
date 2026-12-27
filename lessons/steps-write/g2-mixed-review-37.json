@@ -154,7 +154,21 @@
    [
     {
      "k": "own",
-     "h": 230
+     "h": 230,
+     "marks": [
+      [
+       "svg",
+       "<rect x=\"181.8\" y=\"11.3\" width=\"86.4\" height=\"22.4\" fill=\"white\"/>"
+      ],
+      [
+       "t",
+       225,
+       22,
+       "14 days",
+       "b",
+       37
+      ]
+     ]
     },
     {
      "k": "eq",
@@ -166,7 +180,6 @@
   ]
  },
  "wedo-3": {
-  "asks": {"n": 3, "0": "Which 2 numbers is the end between?"},
   "goal": "We find: the length to the nearest inch.",
   "steps": [
    "The pencil starts at 0. It ends between 5 and 6.",
@@ -269,7 +282,6 @@
   ]
  },
  "youdo-1": {
-  "asks": {"n": 3, "0": "Which 2 numbers is the end between?"},
   "goal": "We find: the length to the nearest centimeter.",
   "steps": [
    "The straw starts at 0. It ends between 10 and 11.",

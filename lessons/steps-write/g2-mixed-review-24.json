@@ -39,7 +39,6 @@
   ]
  },
  "wedo-1": {
-  "asks": {"n": 3, "0": "What does each X show?"},
   "goal": "We find: how many crayons are 6 inches long.",
   "steps": [
    "Each X is 1 crayon. Find 6 on the line.",
@@ -128,7 +127,21 @@
    [
     {
      "k": "own",
-     "h": 230
+     "h": 230,
+     "marks": [
+      [
+       "svg",
+       "<rect x=\"254.7\" y=\"22.3\" width=\"18.7\" height=\"20.6\" fill=\"#fff1c9\"/>"
+      ],
+      [
+       "t",
+       264,
+       32.1,
+       "QR 6 and 75 dh",
+       "b",
+       29.1
+      ]
+     ]
     },
     {
      "k": "eq",
@@ -140,7 +153,6 @@
   ]
  },
  "wedo-3": {
-  "asks": {"n": 3, "0": "Which column do we compare first?"},
   "goal": "We find: the order of the 3 numbers.",
   "steps": [
    "The hundreds are the same. Compare the tens: 4, 6 and 0.",
@@ -189,7 +201,6 @@
   ]
  },
  "youdo-0": {
-  "asks": {"n": 3, "0": "Which column do we compare first?"},
   "goal": "We find: the order of the 3 numbers.",
   "steps": [
    "Compare the hundreds: 3, 8 and 3. 830 has the most hundreds.",
@@ -365,7 +376,21 @@
    [
     {
      "k": "own",
-     "h": 230
+     "h": 230,
+     "marks": [
+      [
+       "svg",
+       "<rect x=\"254.7\" y=\"22.3\" width=\"18.7\" height=\"20.6\" fill=\"#fff1c9\"/>"
+      ],
+      [
+       "t",
+       264,
+       32.1,
+       "QR 14 and 75 dh",
+       "b",
+       29.1
+      ]
+     ]
     },
     {
      "k": "eq",

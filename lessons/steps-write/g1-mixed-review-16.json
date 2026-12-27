@@ -1,6 +1,5 @@
 {
  "wedo-0": {
-  "asks": {"n": 3, "0": "How much is 1 mark?"},
   "goal": "We find: the number at the arrow.",
   "steps": [
    "The line goes from 0 to 100. Each mark is 10.",
@@ -228,7 +227,21 @@
    [
     {
      "k": "own",
-     "h": 190
+     "h": 190,
+     "marks": [
+      [
+       "svg",
+       "<rect x=\"213.6\" y=\"-14.9\" width=\"24.8\" height=\"29.2\" fill=\"white\"/>"
+      ],
+      [
+       "t",
+       226,
+       -1,
+       "14",
+       "b",
+       48.1
+      ]
+     ]
     },
     {
      "k": "eq",
@@ -346,7 +359,6 @@
   ]
  },
  "youdo-1": {
-  "asks": {"n": 3, "0": "How much is 1 mark?"},
   "goal": "We find: the number at the arrow.",
   "steps": [
    "The line goes from 50 to 100. Each mark is 10.",
@@ -544,7 +556,21 @@
    [
     {
      "k": "own",
-     "h": 190
+     "h": 190,
+     "marks": [
+      [
+       "svg",
+       "<rect x=\"213.6\" y=\"-14.9\" width=\"24.8\" height=\"29.2\" fill=\"white\"/>"
+      ],
+      [
+       "t",
+       226,
+       -1,
+       "20",
+       "b",
+       48.1
+      ]
+     ]
     },
     {
      "k": "eq",

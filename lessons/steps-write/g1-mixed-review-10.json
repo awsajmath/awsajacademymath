@@ -97,7 +97,6 @@
   ]
  },
  "wedo-2": {
-  "asks": {"n": 3, "1": "Are the 4 parts the same size?"},
   "goal": "We find: the shape that shows 1 fourth.",
   "steps": [
    "1 fourth is 1 of 4 equal parts.",
@@ -134,7 +133,6 @@
   ]
  },
  "wedo-3": {
-  "asks": {"n": 3, "1": "Which one goes on the most?"},
   "goal": "We find: the longest one.",
   "steps": [
    "All start at the same line.",
@@ -224,7 +222,6 @@
   ]
  },
  "youdo-1": {
-  "asks": {"n": 3, "1": "Which one has the fewest cubes?"},
   "goal": "We find: the ribbons in order.",
   "steps": [
    "Count the cubes: A is 9, B is 3, C is 5.",

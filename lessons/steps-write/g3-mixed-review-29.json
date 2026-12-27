@@ -173,7 +173,6 @@
   ]
  },
  "wedo-3": {
-  "asks": {"n": 3, "0": "What is each mark worth?"},
   "goal": "We find: the mass of the rice.",
   "steps": [
    "The dial goes up to 1,000 g. Each long mark is 100 g.",

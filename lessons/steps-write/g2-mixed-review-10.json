@@ -100,7 +100,6 @@
   ]
  },
  "wedo-2": {
-  "asks": {"n": 3, "0": "Where does it start?"},
   "goal": "We find: how long the pencil is.",
   "steps": [
    "The pencil starts at 0.",
@@ -171,7 +170,6 @@
   ]
  },
  "youdo-0": {
-  "asks": {"n": 3, "0": "Where does it start?"},
   "goal": "We find: how long the crayon is.",
   "steps": [
    "The crayon starts at 3.",
@@ -207,7 +205,6 @@
   ]
  },
  "youdo-1": {
-  "asks": {"n": 3, "1": "Are the groups equal?"},
   "goal": "We find: how many dirhams there are in all.",
   "steps": [
    "Count the coins: 7.",

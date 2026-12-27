@@ -44,7 +44,6 @@
   ]
  },
  "wedo-1": {
-  "asks": {"n": 3, "0": "How many equal parts make the whole?"},
   "goal": "We find: how many more fourths make 1 whole.",
   "steps": [
    "The bar has 4 equal parts. Each part is 1 fourth.",
@@ -253,7 +252,6 @@
   ]
  },
  "youdo-0": {
-  "asks": {"n": 3, "0": "How many equal parts are there?"},
   "goal": "We find: how many thirds are shaded.",
   "steps": [
    "The circle has 3 equal parts. Each part is 1 third.",

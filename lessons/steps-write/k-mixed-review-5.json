@@ -65,7 +65,6 @@
   ]
  },
  "wedo-1": {
-  "asks": {"n": 2, "0": "Do the numbers get smaller?"},
   "goal": "We find: the missing numbers.",
   "steps": [
    "Start at 9. Count back.",
@@ -124,7 +123,6 @@
   ]
  },
  "wedo-2": {
-  "asks": {"n": 2, "1": "Does one side have more?"},
   "goal": "We find: the sign between 5 and 5.",
   "steps": [
    "Look at the 2 numbers: 5 and 5.",
@@ -157,7 +155,6 @@
   ]
  },
  "wedo-3": {
-  "asks": {"n": 2, "0": "Where do we start?"},
   "goal": "We find: where the star is.",
   "steps": [
    "Put a finger on the ball.",
@@ -217,7 +214,6 @@
   ]
  },
  "youdo-0": {
-  "asks": {"n": 2, "0": "Where do we start?"},
   "goal": "We find: where the cat is.",
   "steps": [
    "Put a finger on the dog.",
@@ -277,7 +273,6 @@
   ]
  },
  "youdo-1": {
-  "asks": {"n": 2, "1": "Which side has more?"},
   "goal": "We find: the sign between 8 and 4.",
   "steps": [
    "Look at the 2 numbers: 8 and 4.",
@@ -310,7 +305,6 @@
   ]
  },
  "youdo-2": {
-  "asks": {"n": 2, "0": "Do the numbers get smaller?"},
   "goal": "We find: the missing numbers.",
   "steps": [
    "Start at 7. Count back.",

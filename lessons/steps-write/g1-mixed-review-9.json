@@ -141,7 +141,21 @@
    [
     {
      "k": "own",
-     "h": 190
+     "h": 190,
+     "marks": [
+      [
+       "svg",
+       "<rect x=\"358.8\" y=\"89.8\" width=\"22.3\" height=\"25.8\" fill=\"#d6ecd0\"/>"
+      ],
+      [
+       "t",
+       370,
+       102.1,
+       "8",
+       "b",
+       39.3
+      ]
+     ]
     },
     {
      "k": "eq",
@@ -153,7 +167,6 @@
   ]
  },
  "wedo-2": {
-  "asks": {"n": 3, "0": "Where do 2 sides meet?"},
   "goal": "We find: how many vertices the shape has.",
   "steps": [
    "A vertex is a corner. Put a dot on 1 corner.",
@@ -291,7 +304,6 @@
   ]
  },
  "wedo-3": {
-  "asks": {"n": 5, "0": "Do the cubes have gaps?"},
   "goal": "We find: how long the worm is.",
   "steps": [
    "The cubes start and stop with the worm.",
@@ -380,7 +392,6 @@
   ]
  },
  "youdo-1": {
-  "asks": {"n": 3, "1": "Where do we stop to count?"},
   "goal": "We find: how tall the plant is.",
   "steps": [
    "The tower starts at the table.",
@@ -505,7 +516,6 @@
   ]
  },
  "youdo-3": {
-  "asks": {"n": 3, "1": "How many corners do we look for?"},
   "goal": "We find: the shape with 5 vertices.",
   "steps": [
    "Count the corners of each shape.",

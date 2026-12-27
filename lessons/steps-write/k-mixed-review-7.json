@@ -196,7 +196,6 @@
   ]
  },
  "wedo-2": {
-  "asks": {"n": 2, "0": "How many are in a full ten frame?"},
   "goal": "We find: who has more.",
   "steps": [
    "Ali has 10 and 3: 13. Sara has 10 and 6: 16.",
@@ -303,7 +302,6 @@
   ]
  },
  "wedo-3": {
-  "asks": {"n": 2, "0": "Which ones are the same?"},
   "goal": "We find: the shape that does not belong.",
   "steps": [
    "Look at the shapes: 3 of them are triangles.",
@@ -457,7 +455,6 @@
   ]
  },
  "youdo-1": {
-  "asks": {"n": 2, "0": "Which ones are the same?"},
   "goal": "We find: the shape that does not belong.",
   "steps": [
    "Look at the shapes: 3 of them are rectangles.",
@@ -621,7 +618,6 @@
   ]
  },
  "youdo-3": {
-  "asks": {"n": 2, "1": "Which side has more?"},
   "goal": "We find: the sign between 19 and 14.",
   "steps": [
    "Look at the 2 numbers: 19 and 14.",

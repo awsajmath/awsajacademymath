@@ -1,6 +1,5 @@
 {
  "wedo-0": {
-  "asks": {"n": 2, "0": "Do we go on or back?"},
   "goal": "We find: 8 − 4.",
   "steps": [
    "Start at 8. Make 4 jumps back.",
@@ -80,7 +79,6 @@
   ]
  },
  "wedo-1": {
-  "asks": {"n": 2, "0": "Do the numbers get greater?"},
   "goal": "We find: the missing numbers.",
   "steps": [
    "Start at 27. Count on.",
@@ -139,7 +137,6 @@
   ]
  },
  "wedo-2": {
-  "asks": {"n": 2, "0": "Is the ten frame full?"},
   "goal": "We find: how many more make 10.",
   "steps": [
    "There are 8 counters. 2 boxes are empty.",
@@ -346,7 +343,6 @@
   ]
  },
  "youdo-0": {
-  "asks": {"n": 2, "0": "Do the numbers get greater?"},
   "goal": "We find: the missing numbers.",
   "steps": [
    "Start at 43. Count on.",

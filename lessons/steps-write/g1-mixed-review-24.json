@@ -287,7 +287,6 @@
   ]
  },
  "wedo-3": {
-  "asks": {"n": 7, "0": "How many are in 1 full group?"},
   "goal": "We find: how many tally marks there are.",
   "steps": [
    "Each full group is 5.",

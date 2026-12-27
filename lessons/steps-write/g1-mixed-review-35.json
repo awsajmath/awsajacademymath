@@ -1,6 +1,5 @@
 {
  "wedo-0": {
-  "asks": {"n": 7, "0": "Which word tells the tens?"},
   "goal": "We find: the number forty-two.",
   "steps": [
    "Forty is 4 tens.",
@@ -181,7 +180,6 @@
   ]
  },
  "wedo-2": {
-  "asks": {"n": 3, "1": "What changes each time?"},
   "goal": "We find: the next picture.",
   "steps": [
    "The arrow points up, right, down.",
@@ -238,7 +236,6 @@
   ]
  },
  "wedo-3": {
-  "asks": {"n": 3, "0": "Where does the string end?"},
   "goal": "We find: the ribbon that is longer than the string.",
   "steps": [
    "They all start at the same line. Look at the end of the string.",
@@ -312,7 +309,6 @@
   ]
  },
  "youdo-0": {
-  "asks": {"n": 3, "1": "What changes each time?"},
   "goal": "We find: the next picture.",
   "steps": [
    "The house points up, down, up.",
@@ -369,7 +365,6 @@
   ]
  },
  "youdo-1": {
-  "asks": {"n": 3, "0": "Where does the string end?"},
   "goal": "We find: the ribbon that is shorter than the string.",
   "steps": [
    "They all start at the same line. Look at the end of the string.",
@@ -443,7 +438,6 @@
   ]
  },
  "youdo-2": {
-  "asks": {"n": 3, "1": "Are there tens or ones?"},
   "goal": "We find: the word for 40.",
   "steps": [
    "40 is 4 tens and 0 ones.",

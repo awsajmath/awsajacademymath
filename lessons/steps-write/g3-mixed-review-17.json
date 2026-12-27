@@ -182,7 +182,6 @@
   ]
  },
  "wedo-3": {
-  "asks": {"n": 3, "0": "Do we make more, or do we make groups?"},
   "goal": "We find: 370 ÷ 10.",
   "steps": [
    "370 is 3 hundreds and 7 tens. That is 37 tens.",

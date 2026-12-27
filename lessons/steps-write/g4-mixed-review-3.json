@@ -123,7 +123,6 @@
   ]
  },
  "wedo-2": {
-  "asks": {"n": 3, "0": "Which place do we compare first?"},
   "goal": "We find: which number is greater.",
   "steps": [
    "Look at the ones: 0 and 0. They are the same.",
@@ -517,7 +516,6 @@
   ]
  },
  "youdo-3": {
-  "asks": {"n": 3, "0": "Which place do we compare first?"},
   "goal": "We find: who jumps farther.",
   "steps": [
    "Look at the ones: 3 and 3. They are the same.",

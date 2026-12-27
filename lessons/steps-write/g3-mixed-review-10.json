@@ -75,7 +75,6 @@
   ]
  },
  "wedo-2": {
-  "asks": {"n": 3, "0": "How many equal parts are there in all?"},
   "goal": "We find: the shaded fraction.",
   "steps": [
    "Count the equal parts: 8. That is the bottom number.",
@@ -129,7 +128,6 @@
   ]
  },
  "wedo-3": {
-  "asks": {"n": 3, "0": "Around the shape, or inside the shape?"},
   "goal": "We find: the shape with an area of 7 square units.",
   "steps": [
    "The area is the number of squares inside.",
@@ -331,7 +329,6 @@
   ]
  },
  "youdo-3": {
-  "asks": {"n": 3, "0": "How many equal parts are there in all?"},
   "goal": "We find: the fraction Sara takes.",
   "steps": [
    "Count the equal pieces: 5. That is the bottom number.",

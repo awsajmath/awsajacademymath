@@ -1,6 +1,5 @@
 {
  "wedo-0": {
-  "asks": {"n": 2, "0": "What does each X show?"},
   "goal": "We find: how many crayons are 4 1/2 inches long.",
   "steps": [
    "Each X is 1 of the crayons. Find 4 1/2 on the line.",
@@ -80,7 +79,6 @@
   "answer": "There are 48 legs."
  },
  "wedo-3": {
-  "asks": {"n": 3, "0": "How many equal parts are there in all?"},
   "goal": "We find: the shaded fraction.",
   "steps": [
    "Count all the equal parts: 8. That is the bottom number.",
@@ -134,7 +132,6 @@
   ]
  },
  "youdo-0": {
-  "asks": {"n": 3, "0": "Do we know the total?"},
   "goal": "We find: the number that goes with 8 to make 56.",
   "steps": [
    "8 groups of a number make 56.",
@@ -150,7 +147,6 @@
   "answer": "The missing number is 7."
  },
  "youdo-1": {
-  "asks": {"n": 3, "0": "How many equal parts are there in all?"},
   "goal": "We find: the fraction Ali eats.",
   "steps": [
    "The pizza has 6 equal slices. That is the bottom number.",

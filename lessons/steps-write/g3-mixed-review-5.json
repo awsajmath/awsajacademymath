@@ -1,6 +1,5 @@
 {
  "wedo-0": {
-  "asks": {"n": 3, "0": "Which 2 tens is 274 between?"},
   "goal": "We find: 274 rounded to the nearest 10.",
   "steps": [
    "274 is between 270 and 280.",
@@ -91,7 +90,6 @@
   "answer": "The area is 42 square units."
  },
  "youdo-2": {
-  "asks": {"n": 3, "0": "Which 2 tens is 485 between?"},
   "goal": "We find: 485 rounded to the nearest 10.",
   "steps": [
    "485 is between 480 and 490.",

@@ -100,7 +100,6 @@
   ]
  },
  "wedo-2": {
-  "asks": {"n": 3, "0": "Where do you start to count?"},
   "goal": "We find: the number of sides and the name.",
   "steps": [
    "Put a dot on 1 side. Count all the way around: 5.",
@@ -171,7 +170,6 @@
   ]
  },
  "youdo-0": {
-  "asks": {"n": 3, "1": "How many sides does each shape have?"},
   "goal": "We find: all the shapes with 4 sides.",
   "steps": [
    "Count the sides of each shape.",

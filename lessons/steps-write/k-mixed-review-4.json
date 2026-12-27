@@ -206,7 +206,6 @@
   ]
  },
  "wedo-2": {
-  "asks": {"n": 2, "0": "How many frames are full?"},
   "goal": "We find: how many ones 16 has.",
   "steps": [
    "The first frame is full. That is 1 ten.",
@@ -298,7 +297,6 @@
   ]
  },
  "wedo-3": {
-  "asks": {"n": 2, "0": "What is the same in 1 group?"},
   "goal": "We find: how the things are sorted.",
   "steps": [
    "The left group: all red. The right group: all blue.",
@@ -445,7 +443,6 @@
   ]
  },
  "youdo-1": {
-  "asks": {"n": 2, "0": "What is the same in 1 group?"},
   "goal": "We find: how the things are sorted.",
   "steps": [
    "The left group: big bears. The right group: small bears.",

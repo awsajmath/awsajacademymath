@@ -1,6 +1,5 @@
 {
  "wedo-0": {
-  "asks": {"n": 3, "0": "How many cards are in 1 pack?"},
   "goal": "We find: how many cards there are.",
   "steps": [
    "Count the packs: 7. Each pack has 50 cards.",
@@ -71,7 +70,6 @@
   ]
  },
  "wedo-2": {
-  "asks": {"n": 3, "0": "Where is Thursday?"},
   "goal": "We find: how many Thursdays are in July.",
   "steps": [
    "Find Thursday at the top.",
@@ -107,7 +105,6 @@
   ]
  },
  "wedo-3": {
-  "asks": {"n": 3, "1": "Is each group the same?"},
   "goal": "We find: the number of equal groups.",
   "steps": [
    "Count the dice: 3.",
@@ -213,7 +210,6 @@
   ]
  },
  "youdo-2": {
-  "asks": {"n": 3, "0": "How many go in each group?"},
   "goal": "We find: how many groups of 3 there are.",
   "steps": [
    "Ring 3 counters. That is 1 group.",
