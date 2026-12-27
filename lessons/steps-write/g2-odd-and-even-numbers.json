@@ -79,24 +79,30 @@
   "answer": "47 + 38 = 85."
  },
  "exit-0": {
-  "goal": "We decide: is 15 odd or even.",
+  "asks": {"n": 4, "1": "Is there a dot with no partner? What does that tell us?"},
+  "goal": "We decide: is 15 odd or even? Then we write a double.",
   "steps": [
-   "Look at the 15 dots. They are in pairs: 2 in each column.",
-   "Draw a loop around each pair.",
-   "Count the loops: 7.",
-   "Look at the last dot. Does it have a partner?",
-   "So 7 pairs, 1 left over. 15 is odd."
+   "Draw a loop around each pair of dots. Count the loops: 7.",
+   "1 dot has no partner. 15 is odd.",
+   "Look at 17 and 18. 18 makes pairs with 0 left over. It is even.",
+   "So put 18 in 2 equal rows: 18 = 9 + 9."
   ],
-  "why": "In an even number every dot has a partner. In an odd number 1 dot is left over.",
+  "why": "An even number makes 2 equal groups, so it is a double.",
   "say": [
-   "I make pairs.",
-   "Is one left over?",
    "7 pairs, 1 left over.",
-   "15 is odd."
+   "15 is odd.",
+   "18 is even. 18 = 9 + 9."
   ],
-  "answer": "7 pairs. 1 left over. 15 is odd.",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
-  "keep": [{"k": "gk", "p": [["col", ["cu", [[8, "b"]], {"per": 11}], ["cu", [[7, "b"]], {"per": 11}]]]}, {"k": "gk", "p": [["grp", 7, 2, {"k": "ring", "c": ["b"]}], ["cu", [[1, "r"]]]]}, {"k": "gk", "p": [["grp", 7, 2, {"k": "ring", "c": ["b"], "lab": ["1", "2", "3", "4", "5", "6", "7"]}], ["cu", [[1, "r"]]]]}, {"k": "gk", "p": [["grp", 7, 2, {"k": "ring", "c": ["b"]}], ["cu", [[1, "r"]]]]}, {"k": "gk", "p": [["grp", 7, 2, {"k": "ring", "c": ["b"]}], ["cu", [[1, "r"]], {"lab": "1 left over"}]]}]
+  "answer": "7 pairs, 1 left over. 15 is odd. 18 = 9 + 9.",
+  "keep": [{"k": "gk", "p": [["grp", 7, 2, {"k": "ring", "c": ["b"], "lab": ["1", "2", "3", "4", "5", "6", "7"]}], ["cu", [[1, "r"]]]]}, {"k": "gk", "p": [["grp", 7, 2, {"k": "ring", "c": ["b"]}], ["cu", [[1, "r"]], {"lab": "1 left over"}]]}, {"k": "gk", "p": [["grp", 9, 2, {"k": "ring", "c": ["b"]}]]}, [{"k": "gk", "p": [["cu", [[9, "r"], [9, "b"]], {"per": 9}]]}, {"k": "eq", "rows": ["18 = 9 + 9"]}]],
+  "pic": {"first": true, "see": []},
+  "boxes": [
+   "7",
+   "1",
+   "18",
+   "9",
+   "9"
+  ]
  },
  "exit-1": {
   "asks": {"n": 4, "3": "Each part has the same number. What is the doubles fact?"},

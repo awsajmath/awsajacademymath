@@ -157,10 +157,10 @@
   {
    "n": 18,
    "say": "Work alone, then check how you feel.",
-   "ask": "What is 845 − 800?",
+   "ask": "Which digit changes?",
    "look_for": {
-    "right": "762 · 45",
-    "mistake": "Writes 045: keeps the 0 hundreds in front."
+    "right": "762 · 245",
+    "mistake": "Writes 785 for 845 − 600: takes away 6 tens."
    }
   },
   {

@@ -361,31 +361,22 @@
   }
  },
  "exit-0": {
-  "goal": "We find: the house on the map and the model.",
+  "goal": "We find: where the tree goes on the model.",
   "steps": [
-   "Look at the map and the model.",
-   "Look at the map. Which is the house?",
-   "Look at the model. Which is the house?",
-   "So here are the houses. Circle both."
+   "Look at the map. Find the tree.",
+   "What is the tree next to?",
+   "The house. Find the house on the model.",
+   "So draw the tree next to the house."
   ],
-  "why": "The house is next to the tree on the map and on the model.",
+  "why": "The model has the same places as the map.",
   "say": [
-   "Find the house here.",
-   "Find it here too.",
-   "Same house, same place."
+   "Look at the map.",
+   "The tree is next to the house.",
+   "Draw it in the same place."
   ],
-  "answer": "The house is next to the tree on the map and on the model.",
-  "pic": {
-   "fp": "1qkngah",
-   "first": true,
-   "see": [],
-   "write": [
-    {"k": "own", "crop": [-6, -6, 576, 208]},
-    {"k": "own", "crop": [-6, -6, 576, 208], "marks": [["path", "M45 24h29a9 9 0 0 1 9 9v40a9 9 0 0 1 -9 9h-29a9 9 0 0 1 -9 -9v-40a9 9 0 0 1 9 -9Z", "y"], ["path", "M102 20h46a9 9 0 0 1 9 9v44a9 9 0 0 1 -9 9h-46a9 9 0 0 1 -9 -9v-44a9 9 0 0 1 9 -9Z", "y"], ["oval", 142, 87, 84, 52, "y"]]},
-    {"k": "own", "crop": [-6, -6, 576, 208], "marks": [["path", "M350 26h26a9 9 0 0 1 9 9v39a9 9 0 0 1 -9 9h-26a9 9 0 0 1 -9 -9v-39a9 9 0 0 1 9 -9Z", "y"], ["path", "M400 23h44a9 9 0 0 1 9 9v42a9 9 0 0 1 -9 9h-44a9 9 0 0 1 -9 -9v-42a9 9 0 0 1 9 -9Z", "y"], ["oval", 432, 76, 84, 52, "y"]]},
-    {"k": "own", "crop": [-6, -6, 576, 208], "marks": [["path", "M102 20h46a9 9 0 0 1 9 9v44a9 9 0 0 1 -9 9h-46a9 9 0 0 1 -9 -9v-44a9 9 0 0 1 9 -9Z", "b"], ["path", "M400 23h44a9 9 0 0 1 9 9v42a9 9 0 0 1 -9 9h-44a9 9 0 0 1 -9 -9v-42a9 9 0 0 1 9 -9Z", "b"]]}
-   ]
-  }
+  "answer": "The tree goes at the top, next to the house.",
+  "keep": [{"k": "own", "crop": [-4, -4, 704, 266], "marks": [["ring", 43, 34, 62, 74]]}, {"k": "own", "crop": [-4, -4, 704, 266], "marks": [["ring", 43, 34, 62, 74], ["ring", 116, 28, 84, 82]]}, {"k": "own", "crop": [-4, -4, 704, 266], "marks": [["ring", 479, 30, 84, 82], ["t", 443, 74, "?", "k", 36]]}, {"k": "own", "crop": [-4, -4, 704, 266], "marks": [["paint", "M439.5 74h8.2v32.3h-8.2Z", "o", 1], ["paint", "M419.8 65.5a23.8 23.8 0 1 0 47.6 0a23.8 23.8 0 1 0 -47.6 0Z", "g", 1], ["ring", 411, 34, 65, 78, "b"]]}],
+  "pic": {"first": true, "see": []}
  },
  "youdo-1": {
   "goal": "We find: where the ducks go on the model.",

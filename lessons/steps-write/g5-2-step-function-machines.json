@@ -47,22 +47,22 @@
   "answer": "1,236 × 4 = 4,944."
  },
  "exit-0": {
-  "goal": "We find: the output for input 3, then × 5, then + 4.",
+  "goal": "We find: the output of A and the input of B.",
   "steps": [
-   "The input is 3. It goes into the machine.",
-   "First box: × 5. Work out 3 × 5.",
-   "Last box: + 4. Do + 4 to the answer from the first box.",
-   "So 3 × 5 = 15. 15 + 4 = 19. 19 comes out."
+   "Machine A, forward: 3 × 5 = 15. Then 15 + 4 = 19.",
+   "Machine B: start at the output, 31. Undo the last box first: 31 − 3 = 28.",
+   "Then undo × 4. The inverse is ÷ 4. Work out 28 ÷ 4.",
+   "So the output of A is 19 and the input of B is 7. Check: 7 × 4 = 28, 28 + 3 = 31."
   ],
-  "why": "The boxes work in order. The answer from the first box goes into the last box.",
+  "why": "Forward, we do the boxes in order. Backward, we undo the last box first.",
   "say": [
-   "First box, then last box.",
-   "3 × 5 = 15.",
-   "19 comes out."
+   "A: first box, next box.",
+   "B: undo the last box first.",
+   "19 and 7."
   ],
-  "answer": "3 × 5 = 15, then 15 + 4 = 19. The output is 19.",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
-  "keep": [{"k": "own"}, [{"k": "mach", "in": "3", "ops": ["× 5", "+ 4"], "out": "?", "mid": ["?"], "h": 210}, {"k": "eq", "rows": ["3 × 5 = ?"]}], [{"k": "mach", "in": "3", "ops": ["× 5", "+ 4"], "out": "?", "mid": ["15"], "h": 210}, {"k": "eq", "rows": ["15 + 4 = ?"]}], [{"k": "mach", "in": "3", "ops": ["× 5", "+ 4"], "out": "19", "mid": ["15"], "h": 210}, {"k": "eq", "rows": ["3 × 5 = 15", "15 + 4 = 19"]}]]
+  "answer": "A: the output is 19. B: the input is 7.",
+  "keep": [{"k": "mach", "in": "3", "ops": ["× 5", "+ 4"], "out": "19", "mid": ["15"]}, {"k": "mach", "in": "?", "ops": ["× 4", "+ 3"], "out": "31", "mid": ["28"], "back": ["− 3", "?"]}, [{"k": "mach", "in": "?", "ops": ["× 4", "+ 3"], "out": "31", "mid": ["28"], "back": ["− 3", "÷ 4"], "h": 230}, {"k": "eq", "rows": ["28 ÷ 4 = ?"], "size": 34}], [{"k": "mach", "in": "3", "ops": ["× 5", "+ 4"], "out": "19", "mid": ["15"], "h": 150}, {"k": "mach", "in": "7", "ops": ["× 4", "+ 3"], "out": "31", "mid": ["28"], "h": 150}, {"k": "gk", "p": [["eq", "output = {b:19}", 30], ["eq", "input = {b:7}", 30]]}]],
+  "pic": {"first": true, "see": []}
  },
  "exit-1": {
   "goal": "We find: the input for × 5, then − 4, output 51.",

@@ -1,0 +1,306 @@
+{
+ "id": "G5_Mental_calculations_and_estimation",
+ "module": "g5_mental_calculations_and_estimation",
+ "gap": "The goal is also to round and estimate. No I Do and no exit question had an estimate.",
+ "new": {
+  "ido-1": {
+   "item": "dict(OLD, prompt=\"Estimate first. Then work out 403 − 298 in your head.\", svg=card([(\"Same difference\", \"403 − 298 = 405 − 300\")], hi=\"Same difference\"), work=AN(S('<span class=\"nw\">403 − 298 ≈ □ − □ = □</span>', \"403 − 298 = □\"), \"400\", \"300\", \"100\", \"105\"), a=\"400 − 300 = 100; 105\", notes=\"SAY: “Round to the nearest 100: 400 − 300 = 100. The answer is about 100.” Then: “Add 2 to both numbers. The difference stays the same. 405 − 300 = 105.” ASK: “Is 105 close to our estimate?”\")",
+   "g": {
+    "intro": "In this problem we estimate, then we work it out in our head.",
+    "teach": "Round to estimate: 400 − 300 = 100. Same difference: add 2 to both numbers. 405 − 300 = 105. 105 is close to 100.",
+    "how": [
+     "Round to the nearest 100: 400 − 300 = 100.",
+     "Add 2 to both numbers: 405 and 300.",
+     "405 − 300 = 105.",
+     "Check: 105 is close to 100."
+    ],
+    "say": "First I *estimate*: / [400] − [300] = [100]. | *Same difference*: / I add 2 to both. / 405 − 300 = [105].",
+    "tier": "Pattern first: 4 − 2, then 5 − 3. Ask, did the difference change?",
+    "watch": "Adding 2 to only one number. Response: “Move both numbers by 2.”",
+    "concrete": [
+     "Make 2 towers: 7 cubes and 4 cubes. The gap is 3.",
+     "Add 2 cubes to each tower. The gap is still 3.",
+     "Do the same with 403 and 298: add 2 to both."
+    ],
+    "visual": [
+     "Number line: jump from 298 to 403.",
+     "Under it: jump from 300 to 405. The jumps are the same length."
+    ],
+    "words": "About how much is it? Then: what can we add to both numbers to make it easy?",
+    "best": [
+     {
+      "k": "numberline",
+      "from": 290,
+      "to": 410,
+      "step": 10,
+      "labels": [
+       300,
+       400
+      ],
+      "jumps": [
+       [
+        298,
+        403,
+        "105"
+       ],
+       [
+        300,
+        405,
+        "105"
+       ]
+      ]
+     },
+     {
+      "k": "column",
+      "op": "-",
+      "a": "405",
+      "b": "300",
+      "mode": "steps"
+     },
+     {
+      "k": "pvchart",
+      "digits": "403",
+      "cols": [
+       "H",
+       "T",
+       "O"
+      ]
+     }
+    ]
+   },
+   "g3": {
+    "say": "First I estimate. Then I pick a quick way.",
+    "ask": "Is our answer close to our estimate?",
+    "right": "About 400 − 300 = 100. The answer is 105.",
+    "mistake": "Adds 2 to 298 only: 403 − 300 = 103."
+   },
+   "steps": {
+    "goal": "We find: about how much 403 − 298 is, then the answer.",
+    "steps": [
+     "Round to the nearest 100: 403 ≈ 400 and 298 ≈ 300.",
+     "400 − 300 = 100. The answer is about 100.",
+     "Now add 2 to both numbers: 405 and 300.",
+     "So 405 − 300 = 105. 403 − 298 = 105, close to 100."
+    ],
+    "why": "When both numbers go up by 2, the difference stays the same.",
+    "say": [
+     "About 100.",
+     "Add 2 to both.",
+     "405 minus 300 is easy."
+    ],
+    "answer": "403 − 298 ≈ 100. 403 − 298 = 105.",
+    "keep": [
+     {
+      "k": "eq",
+      "rows": [
+       "403 ≈ 400",
+       "298 ≈ 300"
+      ],
+      "size": 36
+     },
+     {
+      "k": "eq",
+      "rows": [
+       "403 − 298 ≈ 400 − 300",
+       "about 100"
+      ],
+      "size": 32
+     },
+     {
+      "k": "eq",
+      "rows": [
+       "403 + 2 = 405",
+       "298 + 2 = 300"
+      ],
+      "size": 36
+     },
+     [
+      {
+       "k": "eq",
+       "rows": [
+        "403 − 298 = 405 − 300"
+       ],
+       "size": 32
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "eq",
+         "405 − 300 = {b:105}",
+         36
+        ]
+       ]
+      }
+     ]
+    ],
+    "pic": {
+     "first": true,
+     "see": []
+    }
+   },
+   "materials": "1 number line, 15 cubes"
+  },
+  "exit-0": {
+   "item": "dict(OLD, prompt=\"Estimate first. Then work out 398 + 213 in your head. Say your strategy.\", work=AN(S('<span class=\"nw\">398 + 213 ≈ □ + □ = □</span>', \"398 + 213 = □\"), \"400\", \"200\", \"600\", \"611\") + LIST(\"I used\", 22), a=\"400 + 200 = 600; 611 (e.g. 400 + 213 − 2)\")",
+   "g": {
+    "intro": "In this problem we estimate, then we add in our head.",
+    "teach": "Round to estimate: 400 + 200 = 600. Round and adjust: 400 + 213 = 613, then take away 2: 611.",
+    "how": [
+     "Round to the nearest 100: 400 + 200 = 600.",
+     "398 is 2 less than 400. 400 + 213 = 613.",
+     "I added 2 too many: 613 − 2 = 611.",
+     "Check: 611 is close to 600."
+    ],
+    "say": "First I *estimate*: / [400] + [200] = [600]. | I *round and adjust*: / 400 + 213 = [613]. / [613] − 2 = [611].",
+    "tier": "Smaller: 39 + 13 first. 40 + 13 = 53, then take away 1.",
+    "watch": "Writing 613. Response: “398 is 2 less than 400. What must we take away?”",
+    "concrete": [
+     "Build 398 and 213 with base-ten blocks.",
+     "Move 2 ones from 213 to 398: 400 and 211.",
+     "Join: 611."
+    ],
+    "visual": [
+     "Number line: start at 213. Jump + 400 to 613.",
+     "Jump back 2 to 611."
+    ],
+    "words": "About how much is it? Which number is close to a hundred?",
+    "best": [
+     {
+      "k": "numberline",
+      "from": 200,
+      "to": 620,
+      "step": 10,
+      "labels": [
+       200,
+       400,
+       600
+      ],
+      "open": true,
+      "jumps": [
+       [
+        213,
+        613,
+        "+ 400"
+       ],
+       [
+        613,
+        611,
+        "− 2"
+       ]
+      ]
+     },
+     {
+      "k": "barmodel",
+      "mode": "partwhole",
+      "parts": [
+       398,
+       213
+      ],
+      "whole": "?",
+      "answer": 611
+     },
+     {
+      "k": "column",
+      "op": "+",
+      "a": "398",
+      "b": "213",
+      "mode": "steps"
+     }
+    ]
+   },
+   "g3": {
+    "say": "Do the exit ticket on your own, then check how you feel.",
+    "ask": "About how much is 398 + 213? Which strategy did you use?",
+    "right": "400 + 200 = 600; 611 (e.g. 400 + 213 − 2)",
+    "mistake": "Writes 613: adds 400 + 213 and does not take away the 2."
+   },
+   "steps": {
+    "goal": "We find: about how much 398 + 213 is, then the answer.",
+    "steps": [
+     "Round to the nearest 100: 398 ≈ 400 and 213 ≈ 200.",
+     "400 + 200 = 600. The answer is about 600.",
+     "398 is 2 less than 400. 400 + 213 = 613.",
+     "So take away 2: 613 − 2 = 611. I used round and adjust."
+    ],
+    "why": "400 is 2 more than 398, so 613 is 2 too many.",
+    "say": [
+     "About 600.",
+     "400 + 213 = 613.",
+     "Take away 2."
+    ],
+    "answer": "398 + 213 ≈ 600. 398 + 213 = 611.",
+    "keep": [
+     {
+      "k": "eq",
+      "rows": [
+       "398 ≈ 400",
+       "213 ≈ 200"
+      ],
+      "size": 36
+     },
+     {
+      "k": "eq",
+      "rows": [
+       "398 + 213 ≈ 400 + 200",
+       "about 600"
+      ],
+      "size": 32
+     },
+     {
+      "k": "open",
+      "stops": [
+       "213",
+       "613"
+      ],
+      "jumps": [
+       [
+        0,
+        1,
+        "+ 400"
+       ]
+      ]
+     },
+     [
+      {
+       "k": "open",
+       "stops": [
+        "213",
+        "611",
+        "613"
+       ],
+       "jumps": [
+        [
+         0,
+         2,
+         "+ 400"
+        ],
+        [
+         2,
+         1,
+         "− 2"
+        ]
+       ]
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "eq",
+         "398 + 213 = {b:611}",
+         36
+        ]
+       ]
+      }
+     ]
+    ],
+    "pic": {
+     "first": true,
+     "see": []
+    }
+   },
+   "line": "600, then 611: estimates, then uses a quick strategy.",
+   "materials": "1 number line, base-ten blocks"
+  }
+ }
+}

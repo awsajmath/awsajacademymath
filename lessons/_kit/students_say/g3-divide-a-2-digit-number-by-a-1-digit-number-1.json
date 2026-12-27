@@ -29,6 +29,8 @@
   "167a24b79f": "I share the *tens* first, / then the ones. / One row is the answer. | [2] tens and [2] ones / in each row. / 66 ÷ 3 = [22].",
   "85ecab1e63": "The answer can be 16, / 17, 18 or 19. | The numbers are 64, / 68, 72 and [76].",
   "998be3e67a": "4 must *divide* each part / with nothing left over. | [40] ÷ 4 + [32] ÷ 4 / = [18]",
-  "0c994f4c98": "I add the *ones*, / then the tens. | 6 + 8 = [14]. / 40 + 30 = [70]. / [70] + [14] = [84]. / 46 + 38 = [84]."
+  "0c994f4c98": "I add the *ones*, / then the tens. | 6 + 8 = [14]. / 40 + 30 = [70]. / [70] + [14] = [84]. / 46 + 38 = [84].",
+  "5061c91af6": "68 is 40 and 28. / *Both parts divide* by 4. | 40 ÷ 4 = [10]. / 28 ÷ 4 = [7]. / [10] + [7] = [17].",
+  "8abc2749c9": "1 ten is left. / I *exchange* it / for 10 ones. | 78 is [60] and [18]. / [20] + [6] = [26]. / 78 ÷ 3 = [26]."
  }
 }

@@ -184,7 +184,7 @@
   {
    "n": 21,
    "say": "Work alone and show me what you learned today.",
-   "ask": "Which sign goes between 418,532 and 418,352?",
+   "ask": "Which sign goes between 48,532 and 48,352?",
    "look_for": {
     "right": "1: > · 2: 908, 972, 9,000, 90,000",
     "mistake": "Writes <: compares the tens, 3 and 5."

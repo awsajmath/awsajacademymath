@@ -213,7 +213,6 @@
   "youdo-3": {"k": 2, "ask": "How many sheep go in Field 3?", "n": 4, "step": "Draw 2 sheep in Field 3.", "w": "e87760ed"}
  },
  "pk-explore-height": {
-  "wedo-3": {"k": 1, "ask": "How can we make a taller tower?", "n": 3, "step": "Put cubes next to it. Go higher.", "w": "9551b887"},
   "youdo-4": {"k": 3, "ask": "Which towers are the same height?", "n": 4, "step": "So 2 are the same height and 1 is shorter.", "w": "e8a8a476"},
   "youdo-3": {"k": 1, "ask": "Must a taller tower go higher or lower?", "n": 4, "step": "Color a tower that goes higher.", "w": "b5c96d84"}
  },
@@ -248,7 +247,6 @@
  },
  "pk-explore-sorting-techniques": {
   "youdo-5": {"k": 1, "ask": "Which buttons are the same color?", "n": 4, "step": "Circle the red buttons. There are 3.", "w": "69223339"},
-  "exit-0": {"k": 1, "ask": "How can we sort the buttons?", "n": 3, "step": "I pick size. This is big. Find more.", "w": "33c7eb94"},
   "youdo-4": {"k": 2, "ask": "What size is the other button?", "n": 4, "step": "Draw a small blue button.", "w": "3082ae4d"}
  },
  "pk-find-0-to-5": {
@@ -305,7 +303,6 @@
   "youdo-3": {"k": 1, "ask": "What is 5 take away 3?", "n": 4, "step": "Take away 3: 2 are left.", "w": "11441539"}
  },
  "pk-identify-a-set": {
-  "wedo-3": {"k": 2, "ask": "Which color do we still need?", "n": 4, "step": "We need 1 more color. Find blue.", "w": "8eeaf057"},
   "youdo-7": {"k": 3, "ask": "Why do the 3 things belong together?", "n": 4, "step": "So all 3 things belong. It is a lunch set.", "w": "d137be5a"},
   "youdo-6": {"k": 2, "ask": "Which colors must the second set be?", "n": 4, "step": "Color the second set red, blue and yellow.", "w": "f23910c3"}
  },
@@ -326,22 +323,19 @@
   "wedo-3": {"k": 2, "ask": "How many sticks make a square?", "n": 3, "step": "So 4 sticks make a square.", "w": "c2aaddd4"},
   "youdo-0": {"k": 2, "ask": "Is A, B or C the square?", "n": 3, "step": "So B is the square. Circle it.", "w": "7a76d33d"},
   "youdo-1": {"k": 2, "ask": "Which shapes have 4 sides?", "n": 3, "step": "So color A and C.", "w": "9e6bef40"},
-  "youdo-2": {"k": 3, "ask": "Which has 2 long and 2 short sides?", "n": 4, "step": "So C is the rectangle. Circle it.", "w": "df5ba51a"},
   "youdo-6": {"k": 3, "ask": "What is the same about all 3 shapes?", "n": 4, "step": "So I have 3 shapes. Each one has 4 sides.", "w": "c7b9f4ed"},
-  "exit-0": {"k": 2, "ask": "Which shapes have 4 sides?", "n": 3, "step": "So circle the square and the rectangle.", "w": "78e24a73"},
   "youdo-3": {"k": 1, "ask": "Which shapes have 4 sides?", "n": 4, "step": "Color each shape with 4 sides.", "w": "fdfd1a98"},
   "youdo-4": {"k": 2, "ask": "Which shape has 4 sides?", "n": 3, "step": "So A has 4 sides. It is the rectangle. Circle it.", "w": "cbc0ee05"},
   "youdo-5": {"k": 2, "ask": "Which shapes have 4 sides?", "n": 3, "step": "So color B and C.", "w": "f12c1e35"}
  },
  "pk-identify-more-complex-patterns": {
   "pre-1": {"k": 2, "ask": "Which part comes again and again?", "n": 3, "step": "So apple, banana repeats. Circle it.", "w": "b33cbb2b"},
-  "ido-0": {"k": 2, "ask": "Which actions come again and again?", "n": 3, "step": "So clap, clap, stamp repeats. Circle it.", "w": "7f322dc8"},
+  "ido-0": {"k": 1, "ask": "How do we find the repeat?", "n": 3, "step": "Find where it starts again.", "w": "7f322dc8"},
   "ido-1": {"k": 2, "ask": "Which actions are in the repeat?", "n": 3, "step": "So clap, stamp, stamp repeats. Circle it.", "w": "35607628"},
   "wedo-0": {"k": 2, "ask": "Which actions do we do again?", "n": 3, "step": "So head, jump, stamp repeats. Circle it.", "w": "d0ca919a"},
   "wedo-1": {"k": 2, "ask": "Which actions are in the repeat?", "n": 3, "step": "So clap, clap, jump, jump repeats. Circle it.", "w": "92a21cf2"},
   "wedo-2": {"k": 2, "ask": "Which action ends the repeat?", "n": 3, "step": "So stamp, clap, clap, stamp repeats. Circle it.", "w": "4bf7f67d"},
   "youdo-4": {"k": 2, "ask": "Which colors come next?", "n": 4, "step": "Do it again: red, red, blue. And again.", "w": "ac3d5a58"},
-  "exit-0": {"k": 1, "ask": "How do we find the repeat?", "n": 3, "step": "Find where it starts again.", "w": "7f322dc8"},
   "youdo-5": {"k": 2, "ask": "What else can fill both gaps?", "n": 4, "step": "In the next row, draw a flower in both.", "w": "ca7f03d5"}
  },
  "pk-identify-units-of-repeating-patterns": {
@@ -435,7 +429,6 @@
  },
  "pk-represent-1-2-and-3": {
   "youdo-6": {"k": 2, "ask": "How many spoons go with 2 cups?", "n": 4, "step": "Count the spoons: 1, 2.", "w": "c58e6c48"},
-  "exit-0": {"k": 2, "ask": "How many boxes are full now?", "n": 3, "step": "So 3 counters are on the frame.", "w": "03721ce0"},
   "youdo-3": {"k": 1, "ask": "Where does the candle go?", "n": 3, "step": "Find the top of the cake.", "w": "432320cd"},
   "youdo-4": {"k": 2, "ask": "When do we stop coloring?", "n": 3, "step": "So 3 cups are colored. Stop.", "w": "b3481181"},
   "youdo-5": {"k": 2, "ask": "How many candles on the last cake?", "n": 4, "step": "Put 3 candles on the last cake.", "w": "0607e1f0"}
@@ -499,10 +492,10 @@
   "wedo-1": {"k": 2, "ask": "What do 3 and 1 make?", "n": 3, "step": "So I see 4. Show 4 fingers.", "w": "b4eb131d"},
   "wedo-2": {"k": 2, "ask": "How many dots are there in all?", "n": 3, "step": "So I see 5. Show 5 fingers.", "w": "7a11eb07"},
   "wedo-4": {"k": 2, "ask": "3 and 1 more is how many?", "n": 3, "step": "So I see 4. Throw on 4.", "w": "7daaa946"},
-  "youdo-0": {"k": 2, "ask": "Which plate has 4 dots?", "n": 3, "step": "So color the first plate. It has 4 dots.", "w": "56b76552"},
+  "youdo-1": {"k": 2, "ask": "Which plate has 4 dots?", "n": 3, "step": "So color the first plate. It has 4 dots.", "w": "56b76552"},
   "youdo-6": {"k": 1, "ask": "How else can we draw 4 dots?", "n": 4, "step": "On the next plate, draw 4 dots in a line.", "w": "3d0ebdd6"},
   "exit-0": {"k": 3, "ask": "How many dots are on each plate?", "n": 4, "step": "So circle 4 and circle 5.", "w": "aa7f42a7"},
-  "youdo-1": {"k": 2, "ask": "Which plate has 5: left or right?", "n": 3, "step": "So color the plate on the right. It has 5 dots.", "w": "7f97cf8f"},
+  "youdo-0": {"k": 2, "ask": "Which plate has 5: left or right?", "n": 3, "step": "So color the plate on the right. It has 5 dots.", "w": "7f97cf8f"},
   "youdo-2": {"k": 2, "ask": "Which plate has 4: left or right?", "n": 3, "step": "So color the plate on the left. It has 4 dots.", "w": "fa549d88"},
   "youdo-4": {"k": 2, "ask": "Which plates both have 5 dots?", "n": 3, "step": "So circle these 2 plates. Both have 5 dots.", "w": "3fef25d5"}
  },
@@ -518,7 +511,6 @@
   "ido-0": {"k": 1, "ask": "How do we find how many jumps?", "n": 3, "step": "Jump and count each jump.", "w": "db2e1ac7"},
   "wedo-0": {"k": 1, "ask": "How do we find how many claps?", "n": 3, "step": "Clap and count each clap.", "w": "ee522118"},
   "wedo-2": {"k": 2, "ask": "Which timer has all sand on top?", "n": 3, "step": "So circle the middle timer. It is just starting.", "w": "7e87372d"},
-  "wedo-3": {"k": 2, "ask": "Which toast cooked less: light or dark?", "n": 3, "step": "So circle the light toast. It was in a short time.", "w": "945e24d0"},
   "youdo-0": {"k": 2, "ask": "Which timer has no sand on top?", "n": 3, "step": "So circle the right timer. It has finished.", "w": "d77f1ebc"},
   "youdo-4": {"k": 2, "ask": "Which day comes before Tuesday?", "n": 4, "step": "It is Monday. Circle it.", "w": "ec571141"}
  },

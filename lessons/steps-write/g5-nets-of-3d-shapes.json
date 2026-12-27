@@ -29,23 +29,24 @@
   "answer": "48 ÷ 6 = 8."
  },
  "exit-0": {
-  "goal": "We find: how many squares are in the net of a cube.",
+  "asks": {"n": 5, "2": "Does B fold to make a cube?"},
+  "goal": "We find: the nets that fold to make a cube.",
   "steps": [
-   "The net folds up to make a cube. Each square becomes one face.",
-   "Count the squares in the long row: 4.",
-   "Count the square above it and the square below it: 2.",
-   "Add the 2 numbers.",
-   "So 4 + 2 = 6. The net of a cube has 6 squares."
+   "A cube has 6 faces. Count the squares: each net has 6.",
+   "Fold A. The 2 top squares land on the same face. A is open at the bottom.",
+   "Fold B. Each square gets its own face.",
+   "Fold C. 1 square is the top and 1 is the bottom.",
+   "So circle B and C."
   ],
-  "why": "Each square in the net becomes one face of the cube.",
+  "why": "Each face of the cube must be covered once: no overlap and no gap.",
   "say": [
-   "4 in the row.",
-   "1 above, 1 below.",
-   "4 + 2 = 6."
+   "6 squares.",
+   "No overlap and no gap.",
+   "B and C make a cube."
   ],
-  "answer": "The net of a cube has 6 squares.",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
-  "keep": [{"k": "gk", "p": [["grid", 4, 3, {"f": []}]]}, {"k": "gk", "p": [["grid", 4, 3, {"f": [[0, 1, "b"], [1, 1, "b"], [2, 1, "b"], [3, 1, "b"]]}]]}, {"k": "gk", "p": [["grid", 4, 3, {"f": [[0, 1, "b"], [1, 1, "b"], [2, 1, "b"], [3, 1, "b"], [1, 0, "o"], [1, 2, "o"]]}]]}, [{"k": "gk", "p": [["grid", 4, 3, {"f": [[0, 1, "b"], [1, 1, "b"], [2, 1, "b"], [3, 1, "b"], [1, 0, "o"], [1, 2, "o"]]}]]}, {"k": "eq", "rows": ["4 + 2 = ?"]}], [{"k": "gk", "p": [["grid", 4, 3, {"f": [[0, 1, "b"], [1, 1, "b"], [2, 1, "b"], [3, 1, "b"], [1, 0, "o"], [1, 2, "o"]]}]]}, {"k": "gk", "p": [["eq", "4 + 2 = {b:6} squares", 36]]}]]
+  "answer": "B and C fold to make a cube.",
+  "keep": [{"k": "own", "marks": []}, {"k": "own", "marks": [["ring", 28, 28, 48, 48, "r"], ["ring", 116, 28, 48, 48, "r"]]}, {"k": "own", "marks": [["x", 12, 18, 212, 112], ["ring", 272, 3, 232, 206, "r"]]}, {"k": "own", "marks": [["x", 12, 18, 212, 112], ["ring", 272, 3, 232, 206, "r"], ["ring", 542, 3, 232, 206, "r"]]}, {"k": "own", "marks": [["x", 12, 18, 212, 112], ["ring", 272, 3, 232, 206, "r"], ["ring", 542, 3, 232, 206, "r"]]}],
+  "pic": {"first": true, "see": []}
  },
  "pre-0": {
   "goal": "We find: how many faces a cube has.",
@@ -621,20 +622,23 @@
   }
  },
  "exit-1": {
-  "goal": "We decide: the 3D shape with 3 rectangles and 2 triangles.",
+  "goal": "We find: which 3D shape this net makes.",
   "steps": [
-   "Count the faces: 3 + 2 = 5 faces.",
-   "A cube and a rectangular prism have 6 faces. They have no triangles.",
-   "So circle triangular prism. 3 rectangles and 2 triangles fold into a triangular prism."
+   "Count the long rectangles: 4.",
+   "Count the squares: 2.",
+   "4 + 2 = 6 faces. A cube has 6 squares, so it is not a cube.",
+   "There are no triangles, so it is not a triangular prism.",
+   "So circle b) rectangular prism."
   ],
-  "why": "A triangular prism has 5 faces: 3 rectangles and 2 triangles.",
+  "why": "The 4 rectangles fold into a tube. The same square closes each end.",
   "say": [
-   "5 faces.",
-   "2 are triangles.",
-   "A triangular prism."
+   "4 long rectangles.",
+   "2 squares.",
+   "A rectangular prism."
   ],
-  "answer": "c) triangular prism",
-  "keep": [[{"k": "shape", "shapes": [{"p": [[0, 0], [2, 0], [1, 1.7]], "t": "2 triangles"}, {"p": [[0, 0], [3, 0], [3, 2], [0, 2]], "t": "3 rectangles"}]}, {"k": "eq", "rows": ["3 + 2 = 5 faces"]}], {"k": "gk", "p": [["row", ["sol", "cube", "cube: 6 faces"], ["sol", "cuboid", "rectangular prism: 6 faces"]]]}, {"k": "gk", "p": [["sol", "prism", "triangular prism: 5 faces"]]}]
+  "answer": "b) rectangular prism",
+  "keep": [{"k": "own", "marks": []}, {"k": "own", "marks": []}, {"k": "own", "marks": []}, {"k": "own", "marks": []}, {"k": "own", "marks": []}],
+  "pic": {"first": true, "see": []}
  },
  "youdo-8": {
   "asks": {"n": 5, "2": "Does a square-based pyramid have only triangles?"},

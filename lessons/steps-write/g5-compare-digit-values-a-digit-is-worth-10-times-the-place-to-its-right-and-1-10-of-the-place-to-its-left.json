@@ -55,25 +55,24 @@
   "makePics": [{"k": "pv", "cols": "O . t h", "cnt": [{"h": 7}, {}]}, {"k": "pv", "cols": "O . t h", "cnt": [{"h": 7}, {"t": 1}], "gone": {"h": 1}}, {"k": "pv", "cols": "O . t h", "cnt": [{"h": 7}, {"t": 7}], "gone": {"h": 7}, "hl": ["t"]}, {"k": "pv", "cols": "O . t h", "cnt": [{"t": 7}], "rows": ["?.?"]}]
  },
  "youdo-1": {
-  "goal": "We find: 10 × 40.",
+  "goal": "We find: 1/10 of 0.5.",
   "steps": [
-   "10 × 40 is the same as 40 × 10.",
-   "Write 40 in a place value chart: 4 tens.",
-   "× 10: every digit moves 1 place to the left.",
-   "4 tens become 4 hundreds.",
-   "Write 0 in each empty place up to the ones.",
-   "So 10 × 40 = 400."
+   "1/10 is 1 of 10 equal parts. Divide by 10.",
+   "÷ 10: each digit moves 1 place right.",
+   "5 tenths become 5 hundredths.",
+   "So 0.5 ÷ 10 = 0.05. 1/10 of 0.5 is 0.05."
   ],
-  "why": "Every digit moves 1 place left, so the number is 10 times bigger. Check: 400 ÷ 10 = 40.",
+  "why": "1/10 of 1 tenth is 1 hundredth.",
   "say": [
-   "× 10: 1 place left.",
-   "Write 0 in the ones.",
-   "10 × 40 = 400."
+   "1/10 means divide by 10.",
+   "5 tenths become 5 hundredths.",
+   "1/10 of 0.5 is 0.05."
   ],
-  "answer": "10 × 40 = 400.",
-  "keep": [{"k": "eq", "rows": ["10 × 40 = 40 × 10"]}, {"k": "pv", "cols": "H T O", "rows": [["", "40"], ["× 10", ""]]}, {"k": "pv", "cols": "H T O", "rows": [["", "40"], ["× 10", "??_"]], "move": [0, 1]}, {"k": "pv", "cols": "H T O", "rows": [["", "40"], ["× 10", "4__"]]}, {"k": "pv", "cols": "H T O", "rows": [["", "40"], ["× 10", "4??"]]}, {"k": "pv", "cols": "H T O", "rows": [["", "40"], ["× 10", "400"]], "ring": [[1, "H"], [1, "T"], [1, "O"]]}],
-  "seePics": [{"k": "pv", "cols": "H T O", "rows": [["", "40"], ["× 10", ""]]}, {"k": "pv", "cols": "H T O", "rows": [["", "40"], ["× 10", "??_"]], "move": [0, 1]}, {"k": "pv", "cols": "H T O", "rows": [["", "40"], ["× 10", "40_"]]}, {"k": "pv", "cols": "H T O", "rows": [["", "40"], ["× 10", "40?"]]}],
-  "makePics": [{"k": "pv", "cols": "H T O", "cnt": [{"T": 4}, {}]}, {"k": "pv", "cols": "H T O", "cnt": [{"T": 4}, {"H": 1}], "gone": {"T": 1}}, {"k": "pv", "cols": "H T O", "cnt": [{"T": 4}, {"H": 4}], "gone": {"T": 4}, "hl": ["H"]}, {"k": "pv", "cols": "H T O", "cnt": [{"H": 4}], "rows": ["???"]}]
+  "answer": "1/10 of 0.5 = 0.05.",
+  "pic": {"fp": "2ip2az", "make": [["Build 0.5 with 5 tenths counters.", {"k": "pv", "cols": "O . t h", "cnt": [{"t": 5}]}], ["Take 1 tenth. Exchange it for 10 hundredths.", {"k": "pv", "cols": "O . t h", "cnt": [{"t": 1}, {"h": 10}]}], ["Share the 10 hundredths into 10 equal groups. Each group gets 1 hundredth.", {"k": "grp", "n": 10, "each": 1, "as": "txt", "t": "0.01"}], ["Do this for all 5 tenths. How many hundredths are in 1 group?", [{"k": "pv", "cols": "O . t h", "cnt": [{"t": 5}]}, {"k": "eq", "rows": ["1/10 of 5 tenths = ? hundredths"]}]]], "see": [["This hundred square is 1 whole. Shade 0.5: 50 small squares.", {"k": "sq100", "n": 50, "names": ["0.5"]}], ["Look at only the 50 shaded squares. They are 50 hundredths.", {"k": "arr", "r": 5, "c": 10, "c1": "o", "as": "sq", "top": "0.5 = 50 hundredths"}], ["Cut them into 10 equal columns. 1 column is 1/10 of 0.5.", {"+": 1, "hc": [0]}], ["1/10 is ÷ 10: the 5 moves 1 place right, from tenths to hundredths.", {"k": "pv", "cols": "O . t h", "rows": [["", "0.5"], ["÷ 10", "0.0?"]], "hl": ["h"], "ring": [[0, "t"]]}], ["So write how much 1 column is.", [{"k": "arr", "r": 5, "c": 10, "c1": "o", "as": "sq", "hc": [0]}, {"k": "eq", "rows": ["1/10 of 0.5 = ?"]}]]]},
+  "fill": [
+   "0.05"
+  ]
  },
  "pre-0": {
   "asks": {"n": 3, "1": "Which column is the 4 in?"},
@@ -208,37 +207,25 @@
   "fill": ["60", "60"]
  },
  "youdo-6": {
-  "goal": "We find: 1/10 of 0.5.",
+  "goal": "We find: 10 × 40.",
   "steps": [
-   "1/10 is 1 of 10 equal parts. Divide by 10.",
-   "÷ 10: each digit moves 1 place right.",
-   "5 tenths become 5 hundredths.",
-   "So 0.5 ÷ 10 = 0.05. 1/10 of 0.5 is 0.05."
+   "10 × 40 is the same as 40 × 10.",
+   "Write 40 in a place value chart: 4 tens.",
+   "× 10: every digit moves 1 place to the left.",
+   "4 tens become 4 hundreds.",
+   "Write 0 in each empty place up to the ones.",
+   "So 10 × 40 = 400."
   ],
-  "why": "1/10 of 1 tenth is 1 hundredth.",
+  "why": "Every digit moves 1 place left, so the number is 10 times bigger. Check: 400 ÷ 10 = 40.",
   "say": [
-   "1/10 means divide by 10.",
-   "5 tenths become 5 hundredths.",
-   "1/10 of 0.5 is 0.05."
+   "× 10: 1 place left.",
+   "Write 0 in the ones.",
+   "10 × 40 = 400."
   ],
-  "answer": "1/10 of 0.5 = 0.05.",
-  "pic": {
-   "fp": "2ip2az",
-   "make": [
-    ["Build 0.5 with 5 tenths counters.", {"k": "pv", "cols": "O . t h", "cnt": [{"t": 5}]}],
-    ["Take 1 tenth. Exchange it for 10 hundredths.", {"k": "pv", "cols": "O . t h", "cnt": [{"t": 1}, {"h": 10}]}],
-    ["Share the 10 hundredths into 10 equal groups. Each group gets 1 hundredth.", {"k": "grp", "n": 10, "each": 1, "as": "txt", "t": "0.01"}],
-    ["Do this for all 5 tenths. How many hundredths are in 1 group?", [{"k": "pv", "cols": "O . t h", "cnt": [{"t": 5}]}, {"k": "eq", "rows": ["1/10 of 5 tenths = ? hundredths"]}]]
-   ],
-   "see": [
-    ["This hundred square is 1 whole. Shade 0.5: 50 small squares.", {"k": "sq100", "n": 50, "names": ["0.5"]}],
-    ["Look at only the 50 shaded squares. They are 50 hundredths.", {"k": "arr", "r": 5, "c": 10, "c1": "o", "as": "sq", "top": "0.5 = 50 hundredths"}],
-    ["Cut them into 10 equal columns. 1 column is 1/10 of 0.5.", {"+": 1, "hc": [0]}],
-    ["1/10 is ÷ 10: the 5 moves 1 place right, from tenths to hundredths.", {"k": "pv", "cols": "O . t h", "rows": [["", "0.5"], ["÷ 10", "0.0?"]], "hl": ["h"], "ring": [[0, "t"]]}],
-    ["So write how much 1 column is.", [{"k": "arr", "r": 5, "c": 10, "c1": "o", "as": "sq", "hc": [0]}, {"k": "eq", "rows": ["1/10 of 0.5 = ?"]}]]
-   ]
-  },
-  "fill": ["0.05"]
+  "answer": "10 × 40 = 400.",
+  "keep": [{"k": "eq", "rows": ["10 × 40 = 40 × 10"]}, {"k": "pv", "cols": "H T O", "rows": [["", "40"], ["× 10", ""]]}, {"k": "pv", "cols": "H T O", "rows": [["", "40"], ["× 10", "??_"]], "move": [0, 1]}, {"k": "pv", "cols": "H T O", "rows": [["", "40"], ["× 10", "4__"]]}, {"k": "pv", "cols": "H T O", "rows": [["", "40"], ["× 10", "4??"]]}, {"k": "pv", "cols": "H T O", "rows": [["", "40"], ["× 10", "400"]], "ring": [[1, "H"], [1, "T"], [1, "O"]]}],
+  "seePics": [{"k": "pv", "cols": "H T O", "rows": [["", "40"], ["× 10", ""]]}, {"k": "pv", "cols": "H T O", "rows": [["", "40"], ["× 10", "??_"]], "move": [0, 1]}, {"k": "pv", "cols": "H T O", "rows": [["", "40"], ["× 10", "40_"]]}, {"k": "pv", "cols": "H T O", "rows": [["", "40"], ["× 10", "40?"]]}],
+  "makePics": [{"k": "pv", "cols": "H T O", "cnt": [{"T": 4}, {}]}, {"k": "pv", "cols": "H T O", "cnt": [{"T": 4}, {"H": 1}], "gone": {"T": 1}}, {"k": "pv", "cols": "H T O", "cnt": [{"T": 4}, {"H": 4}], "gone": {"T": 4}, "hl": ["H"]}, {"k": "pv", "cols": "H T O", "cnt": [{"H": 4}], "rows": ["???"]}]
  },
  "youdo-7": {
   "asks": {"n": 4, "3": "Which is 10 times the other: 0.4 or 0.04?"},
@@ -638,21 +625,26 @@
   "fill": ["10", "10"]
  },
  "exit-0": {
-  "goal": "We find: the number with an 8 worth 1/10 of the 8 in 157.82.",
+  "goal": "We find: an 8 worth 10 times as much, and an 8 worth 1/10 as much.",
   "steps": [
    "The 8 in 157.82 is in the tenths. It is worth 0.8.",
-   "1/10 of 0.8 is 0.08. We need an 8 in the hundredths.",
-   "Write the 4 choices in a chart. Look down the hundredths.",
-   "So circle b) 3.08. Its 8 is worth 0.08."
+   "10 times 0.8 is 8. We need an 8 in the ones. That is C: 618.5.",
+   "1/10 of 0.8 is 0.08. We need an 8 in the hundredths. That is B: 3.08.",
+   "So 10 times is C and 1/10 is B."
   ],
-  "why": "Each place is worth 1/10 of the place to its left.",
+  "why": "Each place is 10 times the place to its right, and 1/10 of the place to its left.",
   "say": [
    "This 8 is worth 0.8.",
-   "1/10 of 0.8 is 0.08.",
-   "3.08 has 8 hundredths."
+   "1 place left: 10 times.",
+   "1 place right: 1/10."
   ],
-  "answer": "b) 3.08",
-  "keep": [-1, {"k": "pv", "cols": "H T O . t h", "rows": ["157.82"], "ring": [[0, "t"]]}, [{"k": "eq", "rows": ["1/10 of 0.8 = 0.08"]}, {"k": "pv", "cols": "H T O . t h", "rows": ["0.08"], "hl": ["h"]}], {"k": "pv", "cols": "H T O . t h", "rows": [["a)", "82.4"], ["b)", "3.08"], ["c)", "618.5"], ["d)", "0.8"]], "hl": ["h"]}, {"k": "pv", "cols": "H T O . t h", "rows": [["a)", "82.4"], ["b)", "3.08"], ["c)", "618.5"], ["d)", "0.8"]], "hl": ["h"], "ring": [[1, "h"]]}]
+  "answer": "10 times: C. 1/10: B.",
+  "keep": [{"k": "pv", "cols": "H T O . t h", "rows": ["157.82"], "ring": [[0, "t"]]}, {"k": "pv", "cols": "H T O . t h", "rows": [["A", "82.4"], ["B", "3.08"], ["C", "618.5"], ["D", "0.8"]], "hl": ["O"], "ring": [[2, "O"]]}, {"k": "pv", "cols": "H T O . t h", "rows": [["A", "82.4"], ["B", "3.08"], ["C", "618.5"], ["D", "0.8"]], "hl": ["h"], "ring": [[1, "h"]]}, {"k": "pv", "cols": "H T O . t h", "rows": [["A", "82.4"], ["B", "3.08"], ["C", "618.5"], ["D", "0.8"]], "ring": [[2, "O"], [1, "h"]]}],
+  "pic": {"first": true, "see": []},
+  "boxes": [
+   "C",
+   "B"
+  ]
  },
  "youdo-10": {
   "goal": "We find: the value of each 6, and how they compare.",

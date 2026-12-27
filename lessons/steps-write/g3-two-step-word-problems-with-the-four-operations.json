@@ -30,23 +30,30 @@
   "answer": "6 × 4 = 24."
  },
  "ido-0": {
-  "goal": "We find: how many dates are left and how much money is left.",
+  "boxes": [
+   "15",
+   "15",
+   "13",
+   "13",
+   "15"
+  ],
+  "goal": "We find: how many dates are left. Then we check.",
   "steps": [
-   "Dates: 3 bags of 5. 3 × 5 = 15.",
-   "Take away the 2 she eats: 15 − 2 = 13.",
-   "Money: Sara starts with QR 20. 3 bags cost 3 × 4 = 12.",
-   "Take away the cost: 20 − 12 = 8.",
-   "So 13 dates are left and QR 8 is left."
+   "Step 1: find all the dates. 3 × 5 = 15.",
+   "Step 2: she eats 2. 15 − 2 = 13.",
+   "Check: she eats some dates, so the answer must be less than 15.",
+   "So 13 is less than 15. It makes sense."
   ],
-  "why": "We find all the dates, or all the cost, first. Then we can subtract.",
+  "why": "When we take some away, there are fewer than at the start.",
   "say": [
-   "First multiply. Then subtract.",
-   "15 − 2 = 13 dates.",
-   "20 − 12 = 8 riyals."
+   "3 × 5 = 15 at the start.",
+   "15 − 2 = 13 left.",
+   "13 is less than 15.",
+   "It makes sense."
   ],
-  "answer": "3 × 5 = 15. 15 − 2 = 13 dates. 3 × 4 = 12. 20 − 12 = 8. QR 8 is left.",
-  "keep": [[{"k": "bar", "rows": [{"lab": "Dates", "parts": [[5, "5", "o"], [5, "5", "o"], [5, "5", "o"]], "top": "?"}]}, {"k": "gk", "p": [["eq", "3 × 5 = {b:15}", 36]]}], [{"k": "bar", "rows": [{"lab": "Dates", "parts": [[13, "?", "o"], [2, "2", "g"]], "top": "15"}]}, {"k": "gk", "p": [["eq", "15 − 2 = {b:13}", 36]]}], [{"k": "bar", "rows": [{"lab": "Money", "parts": [[4, "QR 4", "r"], [4, "QR 4", "r"], [4, "QR 4", "r"], [8, "?", "b"]], "top": "QR 20", "under": [[0, 2, "QR ?"]]}]}, {"k": "gk", "p": [["eq", "3 × 4 = {b:12}", 36]]}], [{"k": "bar", "rows": [{"lab": "Money", "parts": [[12, "QR 12", "r"], [8, "?", "b"]], "top": "QR 20"}]}, {"k": "gk", "p": [["eq", "20 − 12 = {b:8}", 36]]}], [{"k": "gk", "p": [["eq", "15 − 2 = {b:13} dates", 36], ["eq", "20 − 12 = {b:8} riyals", 36]]}]],
-  "pic": {"first": 1, "make": [["Put 5 counters in each of 3 cups. These are the dates.", {"k": "bar", "rows": [{"lab": "Dates", "parts": [[5, "5", "o"], [5, "5", "o"], [5, "5", "o"]], "top": "3 × 5"}]}], ["Take away 2 counters. Sara eats 2 dates.", {"k": "bar", "rows": [{"lab": "Dates", "parts": [[13, "?", "o"], [2, "2", "g"]], "top": "3 × 5"}]}], ["Put out QR 20. Pay QR 4 for each bag. How much is left?", {"k": "bar", "rows": [{"lab": "Money", "parts": [[4, "QR 4", "r"], [4, "QR 4", "r"], [4, "QR 4", "r"], [8, "?", "b"]], "top": "QR 20"}]}]], "see": [["Look at the dates bar. The whole is 3 bags of 5. She eats 2.", {"k": "bar", "rows": [{"lab": "Dates", "parts": [[13, "?", "o"], [2, "2", "g"]], "top": "3 × 5"}]}], ["Look at the money bar. The whole is QR 20. Each bag is QR 4.", {"k": "bar", "rows": [{"lab": "Money", "parts": [[4, "QR 4", "r"], [4, "QR 4", "r"], [4, "QR 4", "r"], [8, "?", "b"]], "top": "QR 20"}]}]]}
+  "answer": "13 dates are left. It makes sense.",
+  "keep": [[{"k": "bar", "rows": [{"n": [3, 5, "5", "o"], "top": "15"}]}, {"k": "eq", "rows": ["3 × 5 = 15"]}], [{"k": "own", "marks": [["x", 332, 58, 30, 50]], "h": 170}, {"k": "eq", "rows": ["15 − 2 = 13"]}], {"k": "bar", "rows": [{"lab": "start", "parts": [[15, "15", "o"]]}, {"lab": "left", "parts": [[13, "13", "b"]]}]}, [{"k": "bar", "rows": [{"lab": "start", "parts": [[15, "15", "o"]]}, {"lab": "left", "parts": [[13, "13", "b"]]}]}, {"k": "gk", "p": [["opt", [["makes sense", "now"], "does not make sense"], {"per": 2}]]}]],
+  "pic": {"first": true, "see": []}
  },
  "wedo-0": {
   "goal": "We find: how many chairs have a student. 4 rows of 6 chairs. 5 are empty.",
@@ -342,162 +349,25 @@
   ]
  },
  "exit-1": {
-  "goal": "We find: 2 × QR 7, then what is left of QR 30.",
+  "boxes": [
+   "45"
+  ],
+  "goal": "We decide: does 51 pens left make sense?",
   "steps": [
-   "Draw a bar model. The whole is QR 30, Huda's money.",
-   "Find the money spent: 2 × QR 7 = QR 14.",
-   "Count up. Jump from QR 14 to QR 20: QR 6.",
-   "Jump from QR 20 to QR 30: QR 10.",
-   "So QR 6 + QR 10 = QR 16. Huda has QR 16 left."
+   "Find the pens at the start: 5 × 9 = 45.",
+   "6 pens are used. So fewer than 45 are left.",
+   "51 is more than 45.",
+   "So it does not make sense."
   ],
-  "why": "First we find the money spent. Then we count up to the money at the start.",
+  "why": "When we use some pens, there are fewer than at the start. 45 − 6 = 39 are left.",
   "say": [
-   "2 pens cost QR 14.",
-   "Count up to QR 30.",
-   "QR 16 is left."
+   "5 × 9 = 45 at the start.",
+   "51 is more than 45.",
+   "It does not make sense."
   ],
-  "answer": "QR 16",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the card's numbers.",
-  "keep": [
-   {
-    "k": "bar",
-    "rows": [
-     {
-      "lab": "Money",
-      "parts": [
-       [
-        30,
-        "QR 30",
-        "y"
-       ]
-      ]
-     }
-    ]
-   },
-   {
-    "k": "bar",
-    "rows": [
-     {
-      "lab": "Money",
-      "parts": [
-       [
-        30,
-        "QR 30",
-        "y"
-       ]
-      ]
-     },
-     {
-      "lab": "Pens",
-      "parts": [
-       [
-        7,
-        "QR 7",
-        "r"
-       ],
-       [
-        7,
-        "QR 7",
-        "r"
-       ],
-       [
-        16,
-        "?",
-        "b",
-        "d"
-       ]
-      ],
-      "under": [
-       [
-        0,
-        1,
-        "QR 14"
-       ]
-      ]
-     }
-    ]
-   },
-   {
-    "k": "open",
-    "stops": [
-     "QR 14",
-     "QR 20",
-     "QR 30"
-    ],
-    "jumps": [
-     [
-      0,
-      1,
-      "QR 6"
-     ]
-    ],
-    "at": [
-     0,
-     6,
-     16
-    ]
-   },
-   {
-    "k": "open",
-    "stops": [
-     "QR 14",
-     "QR 20",
-     "QR 30"
-    ],
-    "jumps": [
-     [
-      0,
-      1,
-      "QR 6"
-     ],
-     [
-      1,
-      2,
-      "QR 10"
-     ]
-    ],
-    "at": [
-     0,
-     6,
-     16
-    ]
-   },
-   [
-    {
-     "k": "open",
-     "stops": [
-      "QR 14",
-      "QR 20",
-      "QR 30"
-     ],
-     "jumps": [
-      [
-       0,
-       1,
-       "QR 6"
-      ],
-      [
-       1,
-       2,
-       "QR 10"
-      ]
-     ],
-     "at": [
-      0,
-      6,
-      16
-     ],
-     "h": 150
-    },
-    {
-     "k": "eq",
-     "rows": [
-      "6 + 10 = 16"
-     ],
-     "h": 60
-    }
-   ]
-  ]
+  "answer": "It does not make sense. There were 45 pens at the start.",
+  "keep": [[{"k": "bar", "rows": [{"n": [5, 9, "9", "o"], "top": "45"}]}, {"k": "eq", "rows": ["5 × 9 = 45"]}], {"k": "bar", "rows": [{"parts": [[39, "?", "b"], [6, "6", "o", "x"]], "top": "45"}]}, {"k": "bar", "rows": [{"lab": "start", "parts": [[45, "45", "o"]]}, {"lab": "Ali", "parts": [[51, "51", "r"]]}]}, [{"k": "bar", "rows": [{"lab": "start", "parts": [[45, "45", "o"]]}, {"lab": "Ali", "parts": [[51, "51", "r"]]}]}, {"k": "gk", "p": [["opt", ["makes sense", ["does not make sense", "now"]], {"per": 2}]]}]],
+  "pic": {"first": true, "see": []}
  },
  "warm-3": {
   "goal": "We find: 58 + 36 = ?",

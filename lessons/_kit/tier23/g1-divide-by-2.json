@@ -33,6 +33,9 @@
   "111c642ec2": "Smaller: jumps of 2 to 6 first (3 jumps). Then to 12.",
   "12c2ca8dbe": "Give the first number. The student finds the rest, then tries a different first number.",
   "d5d44139ae": "Show 2 answers: 1 that works and 1 that does not. Ask, which one works? Then find 1 more.",
-  "48bb0b6ccb": "Prerequisite first: count 9 jumps of 2 to 18. Then ask, is Wafa right?"
+  "48bb0b6ccb": "Prerequisite first: count 9 jumps of 2 to 18. Then ask, is Wafa right?",
+  "f7b47870a0": "Smaller: share 4 onto 2 plates first (2 each). Then 10.",
+  "57f2c8323e": "Smaller: jumps of 2 to 8 first (4 jumps). Then to 18.",
+  "45b8501cac": "Give 20 counters, then 16 counters and 2 plates."
  }
 }

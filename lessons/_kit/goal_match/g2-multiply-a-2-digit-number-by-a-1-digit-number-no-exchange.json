@@ -1,0 +1,200 @@
+{
+ "id": "G2_Multiply_a_2digit_number_by_a_1digit_number_no_exchange",
+ "module": "g2_multiply_a_2digit_number_by_a_1digit_number_no_exchange",
+ "gap": "We Do 2 asked for the column method. No I Do shows it and the Exit does not ask it. The Exit way (break apart, no chart) had no We Do before it.",
+ "new": {
+  "wedo-1": {
+   "item": "dict(prompt=\"Find 22 × 4. Break apart.\", svg=\"\", work=AN(frs(\"4 × 2 = {B}\", \"4 × 20 = {B}\", \"22 × 4 = {B}\"), \"8\", \"80\", \"88\"), a=\"8; 80; 88\")",
+   "g": {
+    "intro": "In this problem we break apart 22. There is no chart now.",
+    "teach": "22 is 20 and 2. We multiply both parts by 4. 80 + 8 = 88.",
+    "how": [
+     "Break apart 22: 20 and 2.",
+     "Ones: 4 × 2 = 8.",
+     "Tens: 4 × 20 = 80.",
+     "Add: 80 + 8 = 88."
+    ],
+    "say": "I *break apart* 22 / into 20 and 2. | 4 × 2 = [8]. / 4 × 20 = [80]. / 22 × 4 = [88].",
+    "tier": "Do 22 × 2 first: 4 and 40. Then 22 × 4.",
+    "watch": "Writing 8 for 4 × 20. Response: “4 groups of 2 tens. How many tens?”",
+    "concrete": [
+     "Put 2 tens and 2 ones in a row.",
+     "Make 4 rows like this.",
+     "Count the ones: 8. Count the tens: 8 tens is 80."
+    ],
+    "visual": [
+     "Draw a rectangle 4 tall. Split it into 20 and 2.",
+     "Write 80 and 8 in the parts.",
+     "Add the 2 parts: 88."
+    ],
+    "words": "4 groups of 22 is 4 groups of 2 tens and 4 groups of 2 ones.",
+    "best": [
+     {
+      "k": "areamodel",
+      "a": 22,
+      "b": 4,
+      "split": "place",
+      "answer": 88
+     },
+     {
+      "k": "pvchart",
+      "digits": 88,
+      "cols": [
+       "T",
+       "O"
+      ]
+     },
+     {
+      "k": "equalgroups",
+      "groups": 4,
+      "each": 22,
+      "total": 88
+     }
+    ]
+   },
+   "g3": {
+    "say": "Break apart 22 with your partner. Then multiply each part.",
+    "ask": "What are the 2 parts of 22?",
+    "right": "8; 80; 88",
+    "mistake": "Writes 8 for 4 × 20: forgets the 2 is 2 tens."
+   },
+   "steps": {
+    "goal": "We find: 22 × 4 = ?",
+    "steps": [
+     "Break apart 22: 20 + 2.",
+     "Ones: 4 × 2 = 8.",
+     "Tens: 4 × 20 = 80.",
+     "So 80 + 8 = 88, and 22 × 4 = 88."
+    ],
+    "why": "Multiplying each part by 4 and adding gives the same as multiplying all of 22.",
+    "say": [
+     "22 is 20 and 2.",
+     "4 × 2 = 8. 4 × 20 = 80.",
+     "22 × 4 = 88."
+    ],
+    "answer": "4 × 2 = 8. 4 × 20 = 80. 22 × 4 = 88.",
+    "keep": [
+     {
+      "k": "gk",
+      "p": [
+       [
+        "b10",
+        0,
+        2,
+        2,
+        {
+         "lab": "22"
+        }
+       ],
+       [
+        "eq",
+        "22 = {b:20} + {r:2}",
+        34
+       ]
+      ]
+     },
+     [
+      {
+       "k": "arr",
+       "r": 4,
+       "c": 2
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "4 × 2 = 8"
+       ]
+      }
+     ],
+     {
+      "k": "gk",
+      "p": [
+       [
+        "col",
+        [
+         "b10",
+         0,
+         2,
+         0,
+         {}
+        ],
+        [
+         "b10",
+         0,
+         2,
+         0,
+         {}
+        ],
+        [
+         "b10",
+         0,
+         2,
+         0,
+         {}
+        ],
+        [
+         "b10",
+         0,
+         2,
+         0,
+         {}
+        ]
+       ],
+       [
+        "eq",
+        "4 × {b:20} = {b:80}",
+        36
+       ]
+      ]
+     },
+     {
+      "k": "gk",
+      "p": [
+       [
+        "col",
+        [
+         "b10",
+         0,
+         2,
+         2,
+         {}
+        ],
+        [
+         "b10",
+         0,
+         2,
+         2,
+         {}
+        ],
+        [
+         "b10",
+         0,
+         2,
+         2,
+         {}
+        ],
+        [
+         "b10",
+         0,
+         2,
+         2,
+         {}
+        ]
+       ],
+       [
+        "eq",
+        "80 + 8 = {b:88}",
+        36
+       ]
+      ]
+     }
+    ],
+    "pic": {
+     "first": true,
+     "see": []
+    }
+   },
+   "materials": "base-ten blocks: 8 tens, 8 ones"
+  }
+ }
+}

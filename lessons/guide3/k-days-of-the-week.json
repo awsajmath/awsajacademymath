@@ -157,10 +157,10 @@
   {
    "n": 18,
    "say": "Show me what you learned today.",
-   "ask": "Which day is tomorrow?",
+   "ask": "Say the days. Which day is missing?",
    "look_for": {
-    "right": "Tuesday",
-    "mistake": "Circles Sunday: picks yesterday."
+    "right": "Says the days in order. Wednesday",
+    "mistake": "Circles Friday: does not say the days from Sunday."
    }
   },
   {

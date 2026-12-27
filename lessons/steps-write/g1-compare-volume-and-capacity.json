@@ -65,7 +65,7 @@
   "answer": "B has more."
  },
  "ido-1": {
-  "asks": {"n": 4, "2": "Which glass has less water?"},
+  "asks": {"n": 4, "2": "Which glass has less water? Which has more?"},
   "goal": "We find: <, > or = for the water in A and B.",
   "steps": [
    "The glasses are the same.",
@@ -129,23 +129,26 @@
   "answer": "The order is B, A, C."
  },
  "exit-0": {
-  "asks": {"n": 4, "2": "Which glass has less water? Which has more?"},
-  "boxes": ["<"],
-  "goal": "We find: <, > or = for the water in A and B.",
+  "asks": {"n": 5, "1": "Which glass has more water?"},
+  "goal": "We find: the sign for A and B. Then which can hold more: the pot or the mug.",
   "steps": [
-   "The glasses are the same.",
-   "Find the water line in A and in B.",
-   "A has less water. B has more.",
-   "So write <: A < B."
+   "A and B are the same glass. Look at the water.",
+   "A has more water. B has less.",
+   "Write >. The open side is by A: A > B.",
+   "Capacity is the most it can hold. Look at the pot and the mug.",
+   "So circle pot. It can hold more than the mug."
   ],
-  "why": "The open side of the sign faces the one with more water.",
+  "why": "The water shows how much is in it now. The size shows how much it can hold.",
   "say": [
-   "Same glasses:",
-   "higher water is more volume."
+   "A has more water: A > B.",
+   "The pot can hold more."
   ],
-  "answer": "A < B.",
-  "note": "Empty Exit key; the answer is from the guide.",
-  "keep": [{"k": "own", "marks": [["path", "M14,10 L14,114 L174,114 L174,10", "g"], ["path", "M234,10 L234,114 L394,114 L394,10", "g"]]}, {"k": "own", "marks": [["line", 16, 84.6, 172, 84.6, "r"], ["line", 236, 35.6, 392, 35.6, "r"]]}, {"k": "own", "marks": [["line", 16, 84.6, 172, 84.6, "r"], ["line", 236, 35.6, 392, 35.6, "r"], ["t", 96, 60, "less", "b", 30], ["t", 316, 75, "more", "b", 30]]}, [{"k": "own", "h": 220, "marks": [["line", 16, 84.6, 172, 84.6, "r"], ["line", 236, 35.6, 392, 35.6, "r"]]}, {"k": "gk", "p": [["eq", "A {b:<} B", 44]]}]]
+  "answer": "A > B. The pot has the greater capacity.",
+  "keep": [{"k": "own", "marks": [["ring", 7, 4, 104, 152, "b"], ["ring", 151, 4, 104, 152, "b"]]}, {"k": "own", "marks": [["line", 14, 42.8, 104, 42.8, "r"], ["line", 158, 96.4, 248, 96.4, "r"], ["t", 59, 100, "more", "b", 28], ["t", 203, 65, "less", "b", 28]]}, [{"k": "own", "marks": [["line", 14, 42.8, 104, 42.8, "r"], ["line", 158, 96.4, 248, 96.4, "r"], ["t", 59, 100, "more", "b", 28], ["t", 203, 65, "less", "b", 28]], "h": 210}, {"k": "gk", "p": [["eq", "A {b:>} B", 44]]}], {"k": "own", "marks": [["ring", 338, 32, 176, 126, "b"], ["ring", 572, 52, 118, 106, "b"]]}, [{"k": "own", "marks": [["ring", 338, 32, 176, 126, "r"]], "h": 210}, {"k": "gk", "p": [["opt", [["pot", "now"], "mug"], {"per": 4}]]}]],
+  "pic": {"first": true, "see": []},
+  "boxes": [
+   ">"
+  ]
  },
  "youdo-1": {
   "asks": {"n": 4, "2": "Is the juice higher in A or in B?"},

@@ -43,10 +43,10 @@
   {
    "id": "G4_Regular_and_irregular_polygons-exit-2",
    "n": 2,
-   "prompt": "A shape has 5 equal sides. The angles are not all equal. Circle.",
+   "prompt": "Each side is 4 cm. Regular or irregular? Circle.",
    "kind": "text",
    "answer_line": "regular irregular",
-   "read_aloud": "Say: \"A shape has 5 equal sides. The angles are not all equal. Circle.\"",
+   "read_aloud": "Say: \"Each side is 4 cm. Regular or irregular? Circle.\" Point to the picture.",
    "ccss": "4.G.A.2, 5.G.B.3",
    "source_lesson": {
     "title": "Regular and irregular polygons",
@@ -55,11 +55,12 @@
    },
    "answer": "irregular",
    "answer_full": "irregular",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 382 232\" width=\"382\" height=\"232\"><polygon points=\"10.0,116.0 116.0,10.0 266.1,10.0 372.1,116.0 266.1,222.1 116.0,222.1\" fill=\"#dcebfa\" stroke=\"#222\" stroke-width=\"4\" stroke-linejoin=\"round\" data-cell=\"0\"/><line x1=\"56.7\" y1=\"56.7\" x2=\"69.4\" y2=\"69.4\" stroke=\"#222\" stroke-width=\"3\"/><line x1=\"191.1\" y1=\"1.0\" x2=\"191.1\" y2=\"19.0\" stroke=\"#222\" stroke-width=\"3\"/><line x1=\"325.4\" y1=\"56.7\" x2=\"312.7\" y2=\"69.4\" stroke=\"#222\" stroke-width=\"3\"/><line x1=\"325.4\" y1=\"175.4\" x2=\"312.7\" y2=\"162.7\" stroke=\"#222\" stroke-width=\"3\"/><line x1=\"191.1\" y1=\"231.1\" x2=\"191.1\" y2=\"213.1\" stroke=\"#222\" stroke-width=\"3\"/><line x1=\"56.7\" y1=\"175.4\" x2=\"69.4\" y2=\"162.7\" stroke=\"#222\" stroke-width=\"3\"/><path d=\"M21.3,127.4 L32.6,116.0 L21.3,104.7\" fill=\"none\" stroke=\"#222\" stroke-width=\"2.4\"/></svg>",
    "work": "<p class=\"frame\"><span class=\"pick\">regular</span> <span class=\"pick\">irregular</span></p>",
    "teacher": {
-    "introduce": "In this problem we apply the rule.",
-    "ell": "Read the question aloud.",
-    "tier2": "Read aloud."
+    "introduce": "In this problem we check a hexagon.",
+    "ell": "Students say: “The sides are equal. / The angles are [not equal]. | It is [irregular].”",
+    "tier2": "Put a paper corner on the left corner. Then on a top corner. The same?"
    }
   }
  ]

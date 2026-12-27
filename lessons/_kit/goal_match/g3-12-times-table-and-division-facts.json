@@ -1,0 +1,217 @@
+{
+ "id": "G3_12_times_table_and_division_facts",
+ "module": "g3_12_times_table_and_division_facts",
+ "gap": "Exit question 1 asked 5 × 7, 24 ÷ 8 and 90 ÷ 9. They are not 12s facts. Dividing by 12 was not asked.",
+ "new": {
+  "exit-0": {
+   "item": "dict(OLD, work=AN(frs(\"12 × 10 = {B}\", \"60 ÷ 12 = {B}\"), \"120\", \"5\"), a=\"120, 5\")",
+   "g": {
+    "intro": "In this problem we multiply 12 and divide by 12.",
+    "teach": "12 tens is 120. 5 groups of 12 make 60, so 60 ÷ 12 = 5.",
+    "how": [
+     "Read the sign first.",
+     "12 × 10: 12 tens is 120.",
+     "60 ÷ 12: count in 12s: 12, 24, 36, 48, 60. That is 5."
+    ],
+    "say": "I read the *sign* first. | 12 × 10 = [120]. / 5 groups of 12 is 60. / 60 ÷ 12 = [5].",
+    "tier": "Do 24 ÷ 12 first: 12, 24. That is 2.",
+    "watch": "Writing 48 for 60 ÷ 12 (60 − 12). Response: “How many 12s are in 60?”",
+    "concrete": [
+     "Make 12 ten rods. Count in 10s.",
+     "Make groups of 1 rod and 2 cubes until you have 60. Count the groups."
+    ],
+    "visual": [
+     "Draw a number line to 60. Jump in 12s.",
+     "Count the jumps."
+    ],
+    "words": "How many 12s are in 60?",
+    "best": [
+     {
+      "k": "countingstick",
+      "step": 12,
+      "ask": [
+       5
+      ]
+     },
+     {
+      "k": "array",
+      "rows": 5,
+      "cols": 12,
+      "showTotal": true
+     },
+     {
+      "k": "multchart",
+      "col": 12,
+      "hit": [
+       5,
+       12
+      ]
+     }
+    ]
+   },
+   "g3": {
+    "say": "Do the exit ticket on your own.",
+    "ask": "How many 12s are in 60?",
+    "right": "1: 120, 5 · 2: 110 + 22 = 132",
+    "mistake": "Writes 48 for 60 ÷ 12: subtracts 12."
+   },
+   "steps": {
+    "goal": "We find: 12 × 10 and 60 ÷ 12.",
+    "steps": [
+     "12 × 10: 12 tens is 120.",
+     "60 ÷ 12: how many 12s are in 60? Count in 12s: 12, 24, 36, 48, 60.",
+     "Count the jumps: 5.",
+     "So 12 × 10 = 120 and 60 ÷ 12 = 5."
+    ],
+    "why": "12 tens is 120. 5 jumps of 12 land on 60.",
+    "say": [
+     "12 tens is 120.",
+     "Count in 12s to 60.",
+     "That is 5 jumps."
+    ],
+    "answer": "12 × 10 = 120 and 60 ÷ 12 = 5.",
+    "keep": [
+     {
+      "k": "gk",
+      "p": [
+       [
+        "b10",
+        0,
+        12,
+        0,
+        {
+         "lab": "12 tens = 120"
+        }
+       ]
+      ]
+     },
+     {
+      "k": "line",
+      "lo": 0,
+      "hi": 60,
+      "step": 12,
+      "lab": [
+       0,
+       12,
+       24,
+       36,
+       48,
+       60
+      ],
+      "jumps": [
+       [
+        0,
+        12,
+        "+12"
+       ],
+       [
+        12,
+        24,
+        "+12"
+       ],
+       [
+        24,
+        36,
+        "+12"
+       ],
+       [
+        36,
+        48,
+        "+12"
+       ],
+       [
+        48,
+        60,
+        "+12"
+       ]
+      ]
+     },
+     {
+      "k": "line",
+      "lo": 0,
+      "hi": 60,
+      "step": 12,
+      "lab": [
+       0,
+       12,
+       24,
+       36,
+       48,
+       60
+      ],
+      "jumps": [
+       [
+        0,
+        12,
+        "+12"
+       ],
+       [
+        12,
+        24,
+        "+12"
+       ],
+       [
+        24,
+        36,
+        "+12"
+       ],
+       [
+        36,
+        48,
+        "+12"
+       ],
+       [
+        48,
+        60,
+        "+12"
+       ],
+       [
+        0,
+        12,
+        "1",
+        "b"
+       ],
+       [
+        12,
+        24,
+        "2",
+        "b"
+       ],
+       [
+        24,
+        36,
+        "3",
+        "b"
+       ],
+       [
+        36,
+        48,
+        "4",
+        "b"
+       ],
+       [
+        48,
+        60,
+        "5",
+        "b"
+       ]
+      ]
+     },
+     {
+      "k": "eq",
+      "rows": [
+       "12 × 10 = 120",
+       "60 ÷ 12 = 5"
+      ]
+     }
+    ],
+    "pic": {
+     "first": true,
+     "see": []
+    }
+   },
+   "line": "Multiplies 12 and counts the 12s in 60.",
+   "materials": "base 10 rods and cubes"
+  }
+ }
+}

@@ -43,23 +43,23 @@
   {
    "id": "G5_Formulae-exit-2",
    "n": 2,
-   "prompt": "c = 9h + 3. Find c when h = 5.",
+   "prompt": "A boat costs c = 8h + 5 riyals for h hours. Circle what c represents. Find c when h = 6.",
    "kind": "text",
-   "answer_line": "9 × 5 = ___\nc = ___",
-   "read_aloud": "Say: \"c = 9h + 3. Find c when h = 5.\"",
+   "answer_line": "a) the hours b) the cost c) the boats\nc = ⟦53⟧",
+   "read_aloud": "Say: \"A boat costs c = 8h + 5 riyals for h hours. Circle what c represents. Find c when h = 6.\"",
    "ccss": "5.OA.A.2, 6.EE.A.2.C",
    "source_lesson": {
-    "title": "Formulas",
+    "title": "Formulae",
     "url": "lessons/g5-formulae/",
     "problem": "Exit 2"
    },
-   "answer": "45; 48",
-   "answer_full": "45; 48",
-   "work": "<p class=\"frame\">9 × 5 = <span class=\"box\"></span></p><p class=\"frame\">c = <span class=\"box\"></span></p>",
+   "answer": "b) the cost; 53",
+   "answer_full": "b) the cost; 53",
+   "work": "<p class=\"choices\"><span class=\"ch\">a) the hours</span><span class=\"ch\">b) the cost</span><span class=\"ch\">c) the boats</span></p><p class=\"frame\">c = <span class=\"box\" data-an=\"53\"></span></p>",
    "teacher": {
-    "introduce": "In this problem we substitute into a formula.",
-    "ell": "Read the question aloud.",
-    "tier2": "Read aloud."
+    "introduce": "In this problem we say what c represents. Then we substitute.",
+    "ell": "Students say: “c *represents* the [cost]. / h represents the hours. | 8 × 6 = [48]. / [48] + 5 = [53]. / c = [53].”",
+    "tier2": "Exit: no change to the task. Read it aloud; answer by pointing or saying."
    }
   }
  ]

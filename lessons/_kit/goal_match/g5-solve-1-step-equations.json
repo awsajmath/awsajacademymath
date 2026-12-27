@@ -1,0 +1,275 @@
+{
+ "id": "G5_Solve_1_step_equations",
+ "module": "g5_solve_1_step_equations",
+ "gap": "3 You Do problems have a − equation. No I Do or We Do shows how to undo −.",
+ "new": {
+  "ido-2": {
+   "item": "dict(prompt=\"Solve w − 5 = 7. Then solve q ÷ 4 = 5.\", svg=__import__('defs._g5_algebra',fromlist=['vstack']).vstack(ebar([(\"7\",7),(\"5\",5)],\"w\",h=62,fs=38),ebar([(\"5\",1)]*4,\"q\",h=62,fs=38),gap=30), work=AN(frs(\"w = {B}\",\"q = {B}\"),\"12\",\"20\"), a=\"12; 20\", notes=\"w is the whole. 5 was taken away and 7 is left. The inverse of − 5 is + 5: 7 + 5 = 12. q is split into 4 parts of 5. The inverse of ÷ 4 is × 4: 5 × 4 = 20.\")",
+   "g": {
+    "intro": "In this problem we undo − and ÷.",
+    "teach": "The inverse of − 5 is + 5: w = 7 + 5 = 12. The inverse of ÷ 4 is × 4: q = 5 × 4 = 20.",
+    "how": [
+     "w is the whole. The parts are 7 and 5.",
+     "Undo − 5 with + 5: 7 + 5 = 12.",
+     "q is the whole: 4 parts of 5.",
+     "Undo ÷ 4 with × 4: 5 × 4 = 20."
+    ],
+    "say": "The *inverse* of − 5 is + 5. / The *inverse* of ÷ 4 is × 4. | 7 + 5 = [12], so w = [12]. / 5 × 4 = [20], so q = [20].",
+    "tier": "Fewer: do w − 5 = 7 only. Then q ÷ 4 = 5.",
+    "watch": "Writing 2 (7 − 5). Response: “5 was taken away. How do we undo that?”",
+    "concrete": [
+     "Hide 12 counters in a cup. Take 5 out: 7 are left.",
+     "Put the 5 back: 7 + 5 = 12.",
+     "4 plates with 5 counters each: 20 in all."
+    ],
+    "visual": [
+     "Bar: w on top, 7 and 5 below. 7 + 5 = 12.",
+     "Bar: q on top, 4 parts of 5 below. 5 × 4 = 20."
+    ],
+    "words": "What was done to the letter? What undoes it?",
+    "best": [
+     {
+      "k": "barmodel",
+      "mode": "partwhole",
+      "whole": "?",
+      "parts": [
+       7,
+       5
+      ],
+      "answer": 12
+     },
+     {
+      "k": "barmodel",
+      "mode": "equal",
+      "groups": 4,
+      "each": 5,
+      "total": "?",
+      "answer": 20
+     },
+     {
+      "k": "functionmachine",
+      "input": "?",
+      "rules": [
+       "− 5"
+      ],
+      "output": 7,
+      "answer": 12
+     }
+    ]
+   },
+   "g3": {
+    "say": "I ask: what was done to the letter? Then I do the inverse.",
+    "ask": "What is the inverse of − 5? Of ÷ 4?",
+    "right": "w = 12, q = 20",
+    "mistake": "Writes w = 2: takes 5 away again."
+   },
+   "steps": {
+    "goal": "We find: w in w − 5 = 7, and q in q ÷ 4 = 5.",
+    "steps": [
+     "w is the whole. 5 is taken away and 7 is left.",
+     "The inverse of − 5 is + 5. 7 + 5 = 12, so w = 12.",
+     "q is the whole. It is shared into 4 parts of 5.",
+     "The inverse of ÷ 4 is × 4. Work out 5 × 4.",
+     "So w = 12 and q = 20. Check: 12 − 5 = 7 and 20 ÷ 4 = 5."
+    ],
+    "why": "The inverse takes us back to the whole.",
+    "say": [
+     "+ 5 undoes − 5.",
+     "× 4 undoes ÷ 4.",
+     "w = 12 and q = 20."
+    ],
+    "answer": "w = 12 and q = 20.",
+    "keep": [
+     [
+      {
+       "k": "bar",
+       "rows": [
+        {
+         "parts": [
+          [
+           7,
+           "7",
+           "y"
+          ],
+          [
+           5,
+           "5",
+           "y"
+          ]
+         ],
+         "top": "w"
+        }
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "w − 5 = 7"
+       ],
+       "size": 34
+      }
+     ],
+     [
+      {
+       "k": "bar",
+       "rows": [
+        {
+         "parts": [
+          [
+           7,
+           "7",
+           "y"
+          ],
+          [
+           5,
+           "5",
+           "y"
+          ]
+         ],
+         "top": "12"
+        }
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "7 + 5 = 12"
+       ],
+       "size": 34
+      }
+     ],
+     [
+      {
+       "k": "bar",
+       "rows": [
+        {
+         "parts": [
+          [
+           5,
+           "5",
+           "y"
+          ],
+          [
+           5,
+           "5",
+           "y"
+          ],
+          [
+           5,
+           "5",
+           "y"
+          ],
+          [
+           5,
+           "5",
+           "y"
+          ]
+         ],
+         "top": "q"
+        }
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "q ÷ 4 = 5"
+       ],
+       "size": 34
+      }
+     ],
+     [
+      {
+       "k": "bar",
+       "rows": [
+        {
+         "parts": [
+          [
+           5,
+           "5",
+           "y"
+          ],
+          [
+           5,
+           "5",
+           "y"
+          ],
+          [
+           5,
+           "5",
+           "y"
+          ],
+          [
+           5,
+           "5",
+           "y"
+          ]
+         ],
+         "top": "?"
+        }
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "5 × 4 = ?"
+       ],
+       "size": 34
+      }
+     ],
+     [
+      {
+       "k": "bar",
+       "rows": [
+        {
+         "parts": [
+          [
+           5,
+           "5",
+           "y"
+          ],
+          [
+           5,
+           "5",
+           "y"
+          ],
+          [
+           5,
+           "5",
+           "y"
+          ],
+          [
+           5,
+           "5",
+           "y"
+          ]
+         ],
+         "top": "20"
+        }
+       ]
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "eq",
+         "w = {b:12}",
+         34
+        ],
+        [
+         "eq",
+         "q = {b:20}",
+         34
+        ]
+       ]
+      }
+     ]
+    ],
+    "pic": {
+     "first": true,
+     "see": []
+    }
+   },
+   "materials": "20 counters, 1 cup, 4 paper plates"
+  }
+ }
+}

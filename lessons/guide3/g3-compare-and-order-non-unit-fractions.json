@@ -84,11 +84,11 @@
   },
   {
    "n": 10,
-   "say": "All are ninths, so I order the numerators.",
-   "ask": "Which fraction has the fewest parts?",
+   "say": "All have 2 parts, so look at the size of the parts.",
+   "ask": "Which parts are the smallest?",
    "look_for": {
-    "right": "1/9, 3/9, 5/9, 8/9",
-    "mistake": "Writes 8/9 first: orders from greatest."
+    "right": "2/9, 2/7, 2/5, 2/3",
+    "mistake": "Writes 2/3 first: thinks thirds are small."
    }
   },
   {
@@ -120,11 +120,11 @@
   },
   {
    "n": 14,
-   "say": "All have 2 parts, so look at the size of the parts.",
-   "ask": "Which parts are the smallest?",
+   "say": "All are ninths, so I order the numerators.",
+   "ask": "Which fraction has the fewest parts?",
    "look_for": {
-    "right": "2/9, 2/7, 2/5, 2/3",
-    "mistake": "Writes 2/3 first: thinks thirds are small."
+    "right": "1/9, 3/9, 5/9, 8/9",
+    "mistake": "Writes 8/9 first: orders from greatest."
    }
   },
   {
@@ -147,11 +147,11 @@
   },
   {
    "n": 17,
-   "say": "In this problem we write <, > or =.",
-   "ask": "What do you do first?",
+   "say": "All are ninths, so order the numerators.",
+   "ask": "Which fraction has the fewest parts?",
    "look_for": {
-    "right": "3/6 < 4/6 and 5/8 = 5/8",
-    "mistake": "Writes < or > for 5 eighths and 5 eighths."
+    "right": "1/9, 2/9, 4/9, 7/9",
+    "mistake": "Writes 7/9 first: orders from greatest."
    }
   },
   {
@@ -177,35 +177,35 @@
    "say": "Let's check your answers.",
    "ask": "Why is 3/10 the smallest?",
    "look_for": {
-    "right": "1: 5/8 > 3/8 · 2: 2/6 < 5/6 · 3: 3/6 < 4/6 and 5/8 = 5/8 · 4: 3/4 > 3/5 · 5: 5, 6 and 7. They are between 4 and 8.",
+    "right": "1: 5/8 > 3/8 · 2: 2/6 < 5/6 · 3: 1/9, 2/9, 4/9, 7/9 · 4: 3/4 > 3/5 · 5: 5, 6 and 7. They are between 4 and 8.",
     "mistake": "Writes 3/4 first in box 5: thinks fourths are small."
    }
   },
   {
    "n": 21,
    "say": "Do the exit ticket on your own.",
-   "ask": "Are 3/7 and 3/7 the same?",
+   "ask": "Which parts are the smallest: sevenths, tenths or eighths?",
    "look_for": {
-    "right": "5/6 > 2/6 and 3/7 = 3/7",
-    "mistake": "Writes < or > for 3/7 and 3/7: does not use =."
+    "right": "4/8 < 7/8. 6/10, 6/8, 6/7",
+    "mistake": "Writes 6/7, 6/8, 6/10: thinks a greater denominator is a greater fraction."
    }
   },
   {
    "n": 22,
+   "say": "In this problem we write <, > or =.",
+   "ask": "What do you do first?",
+   "look_for": {
+    "right": "3/6 < 4/6 and 5/8 = 5/8",
+    "mistake": "Writes < or > for 5 eighths and 5 eighths."
+   }
+  },
+  {
+   "n": 23,
    "say": "Each pair has the same numerator.",
    "ask": "Which parts are bigger, sixths or tenths?",
    "look_for": {
     "right": "4/6 > 4/10 and 4/12 < 4/9",
     "mistake": "Writes 4/6 < 4/10: thinks more parts is more."
-   }
-  },
-  {
-   "n": 23,
-   "say": "All are ninths, so order the numerators.",
-   "ask": "Which fraction has the fewest parts?",
-   "look_for": {
-    "right": "1/9, 2/9, 4/9, 7/9",
-    "mistake": "Writes 7/9 first: orders from greatest."
    }
   },
   {

@@ -21,24 +21,24 @@
   {
    "id": "G2_Subtract_two_numbers_across_a_10-exit-1",
    "n": 1,
-   "prompt": "Work out 62 − 18. Show the exchange.",
-   "kind": "number",
-   "answer_line": "62 − 18 = ___",
-   "read_aloud": "Say: \"Work out 62 − 18. Show the exchange.\"",
+   "prompt": "Work out 462 − 218. Show the exchange.",
+   "kind": "text",
+   "answer_line": "",
+   "read_aloud": "Say: \"Work out 462 − 218. Show the exchange.\" Point to the picture.",
    "ccss": "2.NBT.B.7",
    "source_lesson": {
     "title": "Subtract two numbers (across a 10)",
     "url": "lessons/g2-subtract-two-numbers-across-a-10/",
     "problem": "Exit 1"
    },
-   "answer": "5 tens 12 ones · 12 − 8 = 4 · 5 − 1 = 4 · 44",
-   "answer_full": "5 tens 12 ones · 12 − 8 = 4 · 5 − 1 = 4 · 44",
-   "work": "<p class=\"frame\">62 − 18 = <span class=\"box\"></span></p>",
-   "boxes": 1,
+   "answer": "Exchange: 5 tens 12 ones · 12 − 8 = 4 · 5 − 1 = 4 · 4 − 2 = 2 · 244",
+   "answer_full": "Exchange: 5 tens 12 ones · 12 − 8 = 4 · 5 − 1 = 4 · 4 − 2 = 2 · 244",
+   "svg": "<svg data-cell=\"0\" data-write=\"1\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 229\" width=\"240\" height=\"229\"><rect x=\"40\" y=\"3\" width=\"54\" height=\"30\" fill=\"#d6ecd0\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"67.0\" y=\"24\" font-family=\"Andika, sans-serif\" font-size=\"19\" font-weight=\"700\" text-anchor=\"middle\">H</text><rect x=\"94\" y=\"3\" width=\"54\" height=\"30\" fill=\"#fdeebd\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"121.0\" y=\"24\" font-family=\"Andika, sans-serif\" font-size=\"19\" font-weight=\"700\" text-anchor=\"middle\">T</text><rect x=\"148\" y=\"3\" width=\"54\" height=\"30\" fill=\"#f8cfca\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"175.0\" y=\"24\" font-family=\"Andika, sans-serif\" font-size=\"19\" font-weight=\"700\" text-anchor=\"middle\">O</text><rect x=\"40\" y=\"33\" width=\"54\" height=\"84\" fill=\"white\" stroke=\"#9aa3ad\" stroke-width=\"1.2\"/><rect x=\"94\" y=\"33\" width=\"54\" height=\"84\" fill=\"white\" stroke=\"#9aa3ad\" stroke-width=\"1.2\"/><rect x=\"148\" y=\"33\" width=\"54\" height=\"84\" fill=\"white\" stroke=\"#9aa3ad\" stroke-width=\"1.2\"/><rect x=\"40\" y=\"117\" width=\"54\" height=\"54\" fill=\"white\" stroke=\"#9aa3ad\" stroke-width=\"1.2\"/><rect x=\"94\" y=\"117\" width=\"54\" height=\"54\" fill=\"white\" stroke=\"#9aa3ad\" stroke-width=\"1.2\"/><rect x=\"148\" y=\"117\" width=\"54\" height=\"54\" fill=\"white\" stroke=\"#9aa3ad\" stroke-width=\"1.2\"/><rect x=\"40\" y=\"171\" width=\"54\" height=\"54\" fill=\"white\" stroke=\"#9aa3ad\" stroke-width=\"1.2\"/><rect x=\"94\" y=\"171\" width=\"54\" height=\"54\" fill=\"white\" stroke=\"#9aa3ad\" stroke-width=\"1.2\"/><rect x=\"148\" y=\"171\" width=\"54\" height=\"54\" fill=\"white\" stroke=\"#9aa3ad\" stroke-width=\"1.2\"/><text x=\"67.0\" y=\"103.0\" font-family=\"Andika, sans-serif\" font-size=\"36\" text-anchor=\"middle\">4</text><text x=\"121.0\" y=\"103.0\" font-family=\"Andika, sans-serif\" font-size=\"36\" text-anchor=\"middle\">6</text><text x=\"175.0\" y=\"103.0\" font-family=\"Andika, sans-serif\" font-size=\"36\" text-anchor=\"middle\">2</text><text x=\"67.0\" y=\"157.0\" font-family=\"Andika, sans-serif\" font-size=\"36\" text-anchor=\"middle\">2</text><text x=\"121.0\" y=\"157.0\" font-family=\"Andika, sans-serif\" font-size=\"36\" text-anchor=\"middle\">1</text><text x=\"175.0\" y=\"157.0\" font-family=\"Andika, sans-serif\" font-size=\"36\" text-anchor=\"middle\">8</text><text x=\"22.0\" y=\"156.0\" font-family=\"Andika, sans-serif\" font-size=\"34\" font-weight=\"700\" text-anchor=\"middle\">−</text><line x1=\"34\" y1=\"171\" x2=\"206\" y2=\"171\" stroke=\"#222\" stroke-width=\"3\"/><rect x=\"48\" y=\"178\" width=\"38\" height=\"40\" rx=\"4\" fill=\"white\" data-cell=\"1\" stroke=\"#555\" stroke-width=\"1.8\"/><rect x=\"102\" y=\"178\" width=\"38\" height=\"40\" rx=\"4\" fill=\"white\" data-cell=\"1\" stroke=\"#555\" stroke-width=\"1.8\"/><rect x=\"156\" y=\"178\" width=\"38\" height=\"40\" rx=\"4\" fill=\"white\" data-cell=\"1\" stroke=\"#555\" stroke-width=\"1.8\"/><line x1=\"34\" y1=\"225\" x2=\"206\" y2=\"225\" stroke=\"#222\" stroke-width=\"3\"/></svg>",
+   "inline_answer": true,
    "teacher": {
-    "introduce": "In this problem we work out 62 − 18 on our own.",
-    "ell": "Read the task aloud once.",
-    "tier2": "Place value chart on the desk; no adult prompting."
+    "introduce": "In this problem we work out 462 − 218 in columns on our own.",
+    "ell": "Students say: “2 − 8: not enough. / I *exchange* 1 ten / for 10 ones. | 12 − 8 = [4]. 5 − 1 = [4]. / 4 − 2 = [2]. / 462 − 218 = [244].”",
+    "tier2": "Exit: no change to the task. Read it aloud; answer by pointing or saying."
    }
   },
   {

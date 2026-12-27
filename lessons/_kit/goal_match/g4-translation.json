@@ -1,0 +1,295 @@
+{
+ "id": "G4_Translation",
+ "module": "g4_translation",
+ "gap": "The goal is to translate a shape and describe a translation. The Exit asked only to translate.",
+ "new": {
+  "exit-0": {
+   "item": "dict(wide=True, prompt=\"Describe the translation from A to B. Then translate B 5 squares left and 1 square down.\", svg=g((LSH, C1, \"A\"), (moved(LSH, 6, 2), C2, \"B\"), cols=10, rows=7), work=AN(frs(\"{B} squares right\", \"{B} squares down\"), \"6\", \"2\"), a=\"6 right, 2 down. Each vertex of B moves 5 left, 1 down.\")",
+   "g": {
+    "intro": "In this problem we describe a translation. Then we translate a shape.",
+    "teach": "Every vertex moves the same. A to B is 6 right and 2 down.",
+    "how": [
+     "Pick 1 vertex of A. Find the same vertex of B.",
+     "Count across: 6 right. Count down: 2.",
+     "Move each vertex of B 5 left, then 1 down. Join them."
+    ],
+    "say": "I count from the *same vertex*. | [6] squares right / and [2] squares down. | Every vertex of B moves / [5] left and [1] down.",
+    "tier": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+    "watch": "Writing 4 right (counts the gap between A and B). Response: “Count from a vertex to the same vertex.”",
+    "concrete": [
+     "Cut out shape A. Put it on A.",
+     "Slide it to B. Count each square: 6 right, 2 down.",
+     "Now slide it from B: 5 left, 1 down. Draw around it."
+    ],
+    "visual": [
+     "Mark the top left vertex of A and of B. Draw arrows: 6 right, 2 down.",
+     "From each vertex of B, draw arrows: 5 left, 1 down. Join the new dots."
+    ],
+    "words": "Same vertex to same vertex. Then move every vertex the same.",
+    "best": [
+     {
+      "k": "gridmap",
+      "job": "move",
+      "pts": [
+       [
+        7,
+        4
+       ],
+       [
+        8,
+        4
+       ],
+       [
+        8,
+        3
+       ],
+       [
+        9,
+        3
+       ],
+       [
+        9,
+        2
+       ],
+       [
+        7,
+        2
+       ]
+      ],
+      "by": [
+       -5,
+       -1
+      ],
+      "x1": 10,
+      "y1": 7
+     },
+     {
+      "k": "datatable",
+      "corner": "Move",
+      "cols": [
+       "Across",
+       "Down"
+      ],
+      "rows": [
+       "A to B",
+       "B to its new place"
+      ],
+      "data": [
+       [
+        "?",
+        "?"
+       ],
+       [
+        "?",
+        "?"
+       ]
+      ],
+      "work": {
+       "do": "table",
+       "head": [
+        "Move",
+        "Across",
+        "Down"
+       ],
+       "rows": [
+        [
+         "A to B",
+         "6 right@1",
+         "2 down@1"
+        ],
+        [
+         "B to its new place",
+         "5 left@2",
+         "1 down@2"
+        ]
+       ],
+       "say": [
+        "Look at 1 vertex. Find the {same vertex} on B.",
+        "A to B: count |6 right|, then |2 down|.",
+        "Now move each vertex of B: |5 left|, |1 down|.",
+        "A to B is [6 right] [2 down]. // Every vertex moves the same way. // Count from the *same vertex*."
+       ],
+       "eq": [
+        "A to B",
+        "6 right, 2 down"
+       ],
+       "hl": [
+        0,
+        0,
+        1,
+        0
+       ]
+      }
+     },
+     {
+      "k": "grid",
+      "cols": 10,
+      "rows": 7
+     }
+    ]
+   },
+   "g3": {
+    "say": "Do the exit ticket on your own.",
+    "ask": "How does A move to B? Where is the new shape?",
+    "right": "6 right, 2 down. Each vertex of B moves 5 left, 1 down.",
+    "mistake": "Writes 4 right: counts the gap between A and B."
+   },
+   "steps": {
+    "goal": "We find: how A moves to B, and where B goes next.",
+    "steps": [
+     "Mark the top left vertex of A. Mark the same vertex of B.",
+     "Count from A to B: 6 squares right, then 2 squares down.",
+     "Now B. Move 1 vertex 5 squares left, then 1 square down.",
+     "So move every vertex of B the same way. Join them."
+    ],
+    "why": "A translation is a slide. Every vertex moves the same, so the shape does not change.",
+    "say": [
+     "Same vertex to same vertex.",
+     "6 right and 2 down.",
+     "Every vertex of B moves the same."
+    ],
+    "answer": "A to B is 6 squares right and 2 squares down. Each vertex of B moves 5 left and 1 down.",
+    "keep": [
+     {
+      "k": "own",
+      "marks": [
+       [
+        "dot",
+        54,
+        54,
+        "r"
+       ],
+       [
+        "dot",
+        294,
+        134,
+        "r"
+       ]
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "dot",
+        54,
+        54,
+        "r"
+       ],
+       [
+        "dot",
+        294,
+        134,
+        "r"
+       ],
+       [
+        "arrow",
+        54,
+        54,
+        294,
+        54,
+        "r"
+       ],
+       [
+        "arrow",
+        294,
+        54,
+        294,
+        134,
+        "r"
+       ],
+       [
+        "t",
+        174,
+        42.0,
+        "6 right",
+        "r",
+        30
+       ],
+       [
+        "t",
+        342.0,
+        86.0,
+        "2 down",
+        "r",
+        30
+       ]
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "dot",
+        294,
+        214,
+        "r"
+       ],
+       [
+        "dot",
+        94,
+        254,
+        "r"
+       ],
+       [
+        "arrow",
+        294,
+        214,
+        94,
+        214,
+        "r"
+       ],
+       [
+        "arrow",
+        94,
+        214,
+        94,
+        254,
+        "r"
+       ],
+       [
+        "t",
+        222.0,
+        200.0,
+        "5 left",
+        "r",
+        30
+       ],
+       [
+        "t",
+        154.0,
+        254,
+        "1 down",
+        "r",
+        30
+       ]
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "path",
+        "M94,174 L134,174 L134,214 L174,214 L174,254 L94,254 Z",
+        "r"
+       ]
+      ]
+     }
+    ],
+    "pic": {
+     "first": true,
+     "see": []
+    }
+   },
+   "line": "Describes one translation and draws one: every vertex moves the same.",
+   "materials": "a cut-out shape, squared paper",
+   "draw": [
+    [
+     "path",
+     "M94,174 L134,174 L134,214 L174,214 L174,254 L94,254 Z",
+     "r"
+    ]
+   ]
+  }
+ }
+}

@@ -186,8 +186,8 @@
    "say": "Work alone, then check how you feel.",
    "ask": "What is each interval worth?",
    "look_for": {
-    "right": "10. The line counts up in 10s: 10, 20, 30, 40",
-    "mistake": "Writing 5: the number of intervals."
+    "right": "Each interval is worth 10. The arrow is at 30.",
+    "mistake": "Writes 5: the number of intervals."
    }
   },
   {

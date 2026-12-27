@@ -156,11 +156,11 @@
   },
   {
    "n": 18,
-   "say": "Work alone, then check how you feel.",
-   "ask": "How much is left?",
+   "say": "Show me what you learned today on your own.",
+   "ask": "Are there enough dirhams to take 70 away?",
    "look_for": {
-    "right": "QR 4 and 35 dh",
-    "mistake": "Writing QR 8 and 115 dh: adding."
+    "right": "QR 4 and 60 dh",
+    "mistake": "Writes QR 5 and 40 dh: takes 30 from 70 and does not exchange."
    }
   },
   {

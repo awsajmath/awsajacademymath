@@ -66,22 +66,24 @@
   "answer": "5 tens and 2 ones is 52."
  },
  "exit-0": {
-  "asks": {"n": 3, "2": "Which number is at the top of the water?"},
+  "asks": {"n": 4, "1": "How much is each small step?"},
   "goal": "We find: the volume of water.",
   "steps": [
-   "Find the top of the water.",
-   "The top of the water is right on a labeled mark.",
-   "So read the label. The volume is 20 mL."
+   "The water is between 60 mL and 80 mL.",
+   "4 small steps make 20 mL. Each step is 5 mL.",
+   "Start at 60 mL. Count on 3 steps of 5 mL.",
+   "So 65, 70, 75. The volume is 75 mL."
   ],
-  "why": "When the top of the water is on a label, the label is the reading.",
+  "why": "The 4 equal steps share 20 mL.",
   "say": [
-   "The water is on a label.",
-   "I read the label.",
-   "The volume is 20 mL."
+   "Each step is 5 mL.",
+   "I start at 60.",
+   "65, 70, 75.",
+   "The volume is 75 mL."
   ],
-  "answer": "20 mL",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the scale.",
-  "keep": [{"k": "own", "marks": [["line", 80, 204.8, 310, 204.8, "r"]]}, {"k": "own", "marks": [["line", 80, 204.8, 310, 204.8, "r"], ["ring", 26, 185, 50, 40]]}, [{"k": "own", "marks": [["line", 80, 204.8, 310, 204.8, "r"], ["ring", 26, 185, 50, 40]], "h": 280}, {"k": "gk", "p": [["eq", "{b:20} mL", 38]]}]]
+  "answer": "75 mL",
+  "keep": [{"k": "own", "marks": [["line", 80, 91.5, 310, 91.5, "r"], ["ring", 20, 102.4, 54, 40], ["ring", 20, 61.2, 54, 40]]}, [{"k": "own", "marks": [["ring", 20, 102.4, 54, 40], ["ring", 20, 61.2, 54, 40]], "h": 200}, {"k": "gk", "p": [["nl", 60, 80, 5, {"j": [[60, 65, "+5"], [65, 70, "+5"], [70, 75, "+5"], [75, 80, "+5"]], "m": {}, "l": [60, 80]}]]}], [{"k": "own", "marks": [["line", 80, 91.5, 310, 91.5, "r"], ["ring", 20, 102.4, 54, 40]], "h": 200}, {"k": "gk", "p": [["nl", 60, 80, 5, {"j": [[60, 65, "+5"], [65, 70, "+5"], [70, 75, "+5"]], "m": {"60": "r", "75": "?"}, "l": [60, 80]}]]}], [{"k": "own", "marks": [["line", 80, 91.5, 310, 91.5, "r"], ["ring", 20, 102.4, 54, 40]], "h": 200}, {"k": "gk", "p": [["nl", 60, 80, 5, {"j": [[60, 65, "+5", 0], [65, 70, "+5", 0], [70, 75, "+5", 0]], "m": {"60": "r", "65": "y", "70": "y", "75": "b"}, "l": [60, 80]}]]}]],
+  "pic": {"first": true, "see": []}
  },
  "ido-0": {
   "goal": "We find: the volume of water.",

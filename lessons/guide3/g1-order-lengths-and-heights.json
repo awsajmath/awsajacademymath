@@ -120,11 +120,11 @@
   },
   {
    "n": 14,
-   "say": "2 m is much longer than 12 cm.",
-   "ask": "Is 2 m longer than 12 cm?",
+   "say": "All are in cm. Compare the tens first.",
+   "ask": "Which has the most tens?",
    "look_for": {
-    "right": "2 m",
-    "mistake": "Circles 12 cm because 12 is more than 2."
+    "right": "42 cm",
+    "mistake": "Circles 24 cm: looks at the ones, not the tens."
    }
   },
   {

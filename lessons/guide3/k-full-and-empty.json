@@ -184,10 +184,10 @@
   {
    "n": 21,
    "say": "Show me what you learned today.",
-   "ask": "Which can hold the most water?",
+   "ask": "Which can hold more? How full is the glass?",
    "look_for": {
-    "right": "B (the bucket)",
-    "mistake": "Circles A, the cup: mixes up most and least."
+    "right": "The bucket. The glass is nearly empty.",
+    "mistake": "Circles the glass: it has water, but the bucket can hold more."
    }
   },
   {

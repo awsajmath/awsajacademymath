@@ -21,24 +21,24 @@
   {
    "id": "K_Fact_families_the_eight_facts-exit-1",
    "n": 1,
-   "prompt": "The whole is 7. The parts are 2 and 5. Finish the subtract facts.",
+   "prompt": "Finish the 4 facts.",
    "kind": "text",
-   "answer_line": "7 − 2 = ___       7 − 5 = ___",
-   "read_aloud": "Say: \"The whole is 7. The parts are 2 and 5. Finish the subtract facts.\" Point to the picture.",
+   "answer_line": "2 + 5 = ⟦7⟧       7 − 2 = ⟦5⟧\n7 = 5 + ⟦2⟧       ⟦2⟧ = 7 − 5",
+   "read_aloud": "Say: \"Finish the 4 facts.\" Point to the picture.",
    "ccss": "K.OA.A.1, 1.OA.B.3, 1.OA.B.4",
    "source_lesson": {
     "title": "Fact families - the eight facts",
     "url": "lessons/k-fact-families-the-eight-facts/",
     "problem": "Exit 1"
    },
-   "answer": "7 − 2 = 5, 7 − 5 = 2",
-   "answer_full": "7 − 2 = 5, 7 − 5 = 2",
+   "answer": "2 + 5 = 7, 7 = 5 + 2, 7 − 2 = 5, 2 = 7 − 5",
+   "answer_full": "2 + 5 = 7, 7 = 5 + 2, 7 − 2 = 5, 2 = 7 − 5",
    "svg": "<svg data-cell=\"0\" data-write=\"1\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 168 164.4\" width=\"168\" height=\"164.4\"><line x1=\"84.0\" y1=\"38\" x2=\"38\" y2=\"126.4\" stroke=\"#222\" stroke-width=\"2.5\"/><line x1=\"84.0\" y1=\"38\" x2=\"130\" y2=\"126.4\" stroke=\"#222\" stroke-width=\"2.5\"/><circle cx=\"84.0\" cy=\"38\" r=\"34\" fill=\"#fff8e1\" stroke=\"#222\" stroke-width=\"2.5\"/><text x=\"84.0\" y=\"48.8\" font-family=\"Andika, sans-serif\" font-size=\"30\" text-anchor=\"middle\">7</text><circle cx=\"38\" cy=\"126.4\" r=\"34\" fill=\"#fffffe\" stroke=\"#222\" stroke-width=\"2.5\"/><text x=\"38\" y=\"137.20000000000002\" font-family=\"Andika, sans-serif\" font-size=\"30\" text-anchor=\"middle\">2</text><circle cx=\"130\" cy=\"126.4\" r=\"34\" fill=\"#fffffe\" stroke=\"#222\" stroke-width=\"2.5\"/><text x=\"130\" y=\"137.20000000000002\" font-family=\"Andika, sans-serif\" font-size=\"30\" text-anchor=\"middle\">5</text></svg>",
-   "work": "<p class=\"frame\" style=\"white-space:nowrap\"><span style=\"display:inline-block;min-width:44%;text-align:right\">7 − 2 = <span class=\"box sm\"></span></span>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<span style=\"display:inline-block;min-width:44%;text-align:left\">7 − 5 = <span class=\"box sm\"></span></span></p>",
+   "work": "<p class=\"frame\" style=\"white-space:nowrap\"><span style=\"display:inline-block;min-width:44%;text-align:right\">2 + 5 = <span class=\"box sm\" data-an=\"7\"></span></span>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<span style=\"display:inline-block;min-width:44%;text-align:left\">7 − 2 = <span class=\"box sm\" data-an=\"5\"></span></span></p><p class=\"frame\" style=\"white-space:nowrap\"><span style=\"display:inline-block;min-width:44%;text-align:right\">7 = 5 + <span class=\"box sm\" data-an=\"2\"></span></span>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<span style=\"display:inline-block;min-width:44%;text-align:left\"><span class=\"box sm\" data-an=\"2\"></span> = 7 − 5</span></p>",
    "teacher": {
-    "introduce": "In this problem we write 2 subtract facts.",
-    "ell": "Read the question aloud. Point to the whole and the parts.",
-    "tier2": "Counters on the model allowed."
+    "introduce": "In this problem we write 2 add facts and 2 subtract facts.",
+    "ell": "Students say: “2 and 5 are *parts*. / 7 is the *whole*. | 2 + 5 = [7]. / 7 − 2 = [5].”",
+    "tier2": "Do the 2 add facts first. Then the 2 subtract facts."
    }
   },
   {

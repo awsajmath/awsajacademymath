@@ -193,10 +193,10 @@
   {
    "n": 22,
    "say": "Work alone and show me what you learned today.",
-   "ask": "What is the perimeter of the regular pentagon?",
+   "ask": "What is the perimeter of A? Of B?",
    "look_for": {
-    "right": "25 cm",
-    "mistake": "Writes 10: adds 5 + 5."
+    "right": "A: 20 cm · B: 25 cm",
+    "mistake": "B: writes 10: adds 5 + 5."
    }
   },
   {

@@ -1,0 +1,213 @@
+{
+ "id": "G2_Compare_capacity_and_volume",
+ "module": "g2_compare_capacity_and_volume",
+ "gap": "The Exit had no pitcher, so it never asked students to read one, the first half of the goal.",
+ "new": {
+  "exit-0": {
+   "item": "dict(wide=True, prompt=\"Read the pitcher. Write &lt;, &gt; or =.\", svg=jug(800, maxv=1000, major=200, minor=100, h=280, w=110), work=AN(fr(\"{B} mL\"), \"800\") + AN(SYM(\"Volume\", \"2 L\"), \"&lt;\"), a=\"800 mL; volume < 2 L\")",
+   "g": {
+    "intro": "In this problem we read a pitcher. Then we compare.",
+    "teach": "The water is at 800 mL. 2 L is 2,000 mL, so the volume < 2 L.",
+    "how": [
+     "Read the water line: 800 mL.",
+     "2 L = 2,000 mL.",
+     "Compare 800 and 2,000.",
+     "Write <."
+    ],
+    "say": "The *volume* / is [800] mL. | 2 L is [2,000] mL. / 800 mL [<] 2 L.",
+    "tier": "Read the pitcher first. Then compare 800 mL and 1 L.",
+    "watch": "Writing > (800 is more than 2). Response: “How many mL are in 2 L?”",
+    "concrete": [
+     "Pour water into a 1,000 mL pitcher up to 800.",
+     "Fill 2 pitchers of 1 L.",
+     "Compare: 800 mL is not even 1 L."
+    ],
+    "visual": [
+     "Draw a number line from 0 to 2,000.",
+     "Mark 800 and 2,000.",
+     "The one further right is more."
+    ],
+    "words": "Read the water line. Make the units the same. Then compare.",
+    "best": [
+     {
+      "k": "jug",
+      "value": 800,
+      "max": 1000,
+      "step": 100,
+      "unit": "ml"
+     },
+     {
+      "k": "compare",
+      "a": 800,
+      "b": 2000,
+      "towers": false
+     },
+     {
+      "k": "convert",
+      "pair": "l-ml",
+      "rows": [
+       1,
+       2
+      ]
+     }
+    ]
+   },
+   "g3": {
+    "say": "Show me what you learned today on your own.",
+    "ask": "What is the volume? How many mL are in 2 L?",
+    "right": "1: 800 mL; volume < 2 L · 2: half a liter, because half a liter is 500 mL",
+    "mistake": "1: writes > because 800 is bigger than 2. 2: says 400 mL."
+   },
+   "steps": {
+    "goal": "We find: the volume of the water. Then <, > or = for the volume and 2 L.",
+    "steps": [
+     "Read the mark at the top of the water: 800 mL.",
+     "1 L = 1,000 mL. 2 L is 2 groups of 1,000 mL: 2,000 mL.",
+     "Now both are in mL. 800 is less than 2,000.",
+     "So write <: 800 mL < 2 L."
+    ],
+    "why": "The open side of the sign faces the greater amount.",
+    "say": [
+     "The volume is 800 mL.",
+     "2 L is 2,000 mL.",
+     "800 mL < 2 L."
+    ],
+    "answer": "The volume is 800 mL. 800 mL < 2 L.",
+    "keep": [
+     {
+      "k": "own",
+      "marks": [
+       [
+        "ring",
+        10,
+        81,
+        184,
+        38,
+        "r"
+       ]
+      ]
+     },
+     {
+      "k": "jug",
+      "jugs": [
+       {
+        "max": 1000,
+        "step": 100,
+        "lab": 200,
+        "lev": 1000,
+        "unit": "mL",
+        "t": "1 L"
+       },
+       {
+        "max": 1000,
+        "step": 100,
+        "lab": 200,
+        "lev": 1000,
+        "unit": "mL",
+        "t": "1 L"
+       }
+      ]
+     },
+     {
+      "k": "gk",
+      "p": [
+       [
+        "bar",
+        [
+         [
+          "volume",
+          [
+           [
+            800,
+            "800",
+            "r"
+           ]
+          ]
+         ],
+         [
+          "2 L",
+          [
+           [
+            1000,
+            "1,000",
+            "b"
+           ],
+           [
+            1000,
+            "1,000",
+            "b"
+           ]
+          ]
+         ]
+        ]
+       ],
+       [
+        "eq",
+        "800   ?   2,000",
+        34
+       ]
+      ]
+     },
+     {
+      "k": "gk",
+      "p": [
+       [
+        "bar",
+        [
+         [
+          "volume",
+          [
+           [
+            800,
+            "800",
+            "r"
+           ]
+          ]
+         ],
+         [
+          "2 L",
+          [
+           [
+            1000,
+            "1,000",
+            "b"
+           ],
+           [
+            1000,
+            "1,000",
+            "b"
+           ]
+          ]
+         ]
+        ]
+       ],
+       [
+        "eq",
+        "800 mL {b:<} 2 L",
+        34
+       ]
+      ]
+     }
+    ],
+    "pic": {
+     "first": true,
+     "see": []
+    },
+    "boxes": [
+     "800",
+     "<"
+    ]
+   },
+   "materials": "1 pitcher of 1,000 mL, water",
+   "line": "Reads 800 mL, changes 2 L to 2,000 mL and writes <.",
+   "show": {
+    "v": [
+     "<"
+    ],
+    "pick": [
+     0
+    ]
+   }
+  }
+ }
+}

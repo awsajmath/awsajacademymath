@@ -34,20 +34,21 @@
   "answer": "3 ÷ 10 = 0.3 and 80 ÷ 100 = 0.8."
  },
  "ido-1": {
-  "goal": "We find: 210 ÷ 10.",
+  "goal": "We find: 3.2 ÷ 100.",
   "steps": [
-   "Write 210 in a place value chart: 2 hundreds and 1 ten.",
-   "÷ 10: every digit moves 1 place to the right.",
-   "2 hundreds become 2 tens. 1 ten becomes 1 one.",
-   "So 210 ÷ 10 = 21."
+   "Write 3.2 in a place value chart: 3 ones and 2 tenths.",
+   "÷ 100: every digit moves 2 places to the right.",
+   "3 ones become 3 hundredths. 2 tenths become 2 thousandths.",
+   "The ones and the tenths are empty. Write 0 in each.",
+   "So 3.2 ÷ 100 = 0.032."
   ],
-  "why": "Every digit moves 1 place right, so the number is 10 times smaller. Check: 21 × 10 = 210.",
+  "why": "Every digit moves 2 places right, so the number is 100 times smaller. Check: 0.032 × 100 = 3.2.",
   "say": [
-   "÷ 10: 1 place right.",
-   "The digits move.",
-   "210 ÷ 10 = 21."
+   "÷ 100: 2 places right.",
+   "0 holds the empty places.",
+   "3.2 ÷ 100 = 0.032."
   ],
-  "answer": "210 ÷ 10 = 21."
+  "answer": "3.2 ÷ 100 = 0.032, because every digit moves 2 places to the right."
  },
  "ido-2": {
   "goal": "We find: 210 ÷ 1,000.",
@@ -273,38 +274,22 @@
   "fill": ["30.06"]
  },
  "wedo-2": {
-  "goal": "We find: 40.8 ÷ 20.",
+  "goal": "We decide: is 4.5 ÷ 100 = 0.45?",
   "steps": [
-   "20 = 2 × 10. Divide by 2, then by 10.",
-   "40.8 ÷ 2 = 20.4.",
-   "÷ 10: every digit of 20.4 moves 1 place right.",
-   "So 20.4 ÷ 10 = 2.04, and 40.8 ÷ 20 = 2.04."
+   "Write 4.5 in a place value chart: 4 ones and 5 tenths.",
+   "÷ 100: every digit moves 2 places to the right.",
+   "The ones and the tenths are empty. Write 0 in each: 0.045.",
+   "So circle No. 4.5 ÷ 100 = 0.045."
   ],
-  "why": "Dividing by 2 and then by 10 is the same as dividing by 20. Check: 2.04 × 20 = 40.8.",
+  "why": "0.45 is 4.5 ÷ 10. Faisal moved the digits only 1 place.",
   "say": [
-   "First divide by 2.",
-   "40.8 ÷ 2 = 20.4.",
-   "20.4 ÷ 10 = 2.04."
+   "÷ 100: 2 places right.",
+   "0 holds the empty places.",
+   "4.5 ÷ 100 = 0.045."
   ],
-  "answer": "20.4, then 2.04. 40.8 ÷ 20 = 2.04.",
-  "pic": {
-   "fp": "1wng8pm",
-   "make": [
-    ["Build 40.8 with counters: 4 tens and 8 tenths.", {"k": "pv", "cols": "T O . t h", "cnt": [{"T": 4, "t": 8}]}],
-    ["÷ 2: share the counters into the 2 empty rows. What is in each row?", {"k": "pv", "cols": "T O . t h", "cnt": [{"T": 4, "t": 8}, {}, {}]}],
-    ["Each row has 2 tens and 4 tenths. That is 20.4.", {"k": "pv", "cols": "T O . t h", "cnt": [{}, {"T": 2, "t": 4}, {"T": 2, "t": 4}]}],
-    ["Keep 1 row: 20.4. ÷ 10: slide each counter 1 place right. Where do the 4 tenths go?", [{"k": "pv", "cols": "T O . t h", "cnt": [{"T": 2, "t": 4}]}, {"k": "pv", "cols": "T O . t h", "cnt": [{"O": 2}]}]]
-   ],
-   "see": [
-    ["Look at the 2 arrows. ÷ 20 is ÷ 2 first, then ÷ 10.", {"k": "own", "marks": [], "crop": [0, -8, 484, 150]}],
-    ["Do ÷ 2 first. Cut a bar of 40.8 into 2 equal parts. How much is each part?", [{"k": "own", "marks": [["ring", 122, 0, 68, 38], ["t", 246, 88, "?", "b", 34]], "h": 140, "crop": [0, -8, 484, 150]}, {"k": "bar", "rows": [{"top": "40.8", "parts": [[20.4, "?", "o"], [20.4, "?", "g"]]}]}]],
-    ["Half of 40 is 20. Half of 0.8 is 0.4. Now add: 20 + 0.4 = ?", [{"k": "own", "marks": [["ring", 122, 0, 68, 38], ["t", 246, 88, "?", "b", 34]], "h": 140, "crop": [0, -8, 484, 150]}, {"k": "bar", "rows": [{"top": "40.8", "parts": [[20.4, "20 + 0.4", "o"], [20.4, "20 + 0.4", "g"]]}]}]],
-    ["20 + 0.4 = 20.4. Write 20.4 in the first box.", [{"k": "own", "marks": [["ring", 122, 0, 68, 38], ["t", 246, 88, "20.4", "b", 34]], "h": 140, "crop": [0, -8, 484, 150]}, {"k": "bar", "rows": [{"top": "40.8", "parts": [[20.4, "20 + 0.4", "o"], [20.4, "20 + 0.4", "g"]]}]}]],
-    ["Now ÷ 10. Each digit of 20.4 moves 1 place right. The 2 goes to the ones.", [{"k": "own", "marks": [["t", 246, 88, "20.4", "b", 34], ["ring", 294, 0, 82, 38]], "h": 140, "crop": [0, -8, 484, 150]}, {"k": "pv", "cols": "T O . t h", "move": [0, 1], "rows": ["20.4", "2.??"]}]],
-    ["So write the new number in the last box.", {"k": "own", "marks": [["t", 246, 88, "20.4", "b", 34], ["t", 426, 88, "?", "r", 36]], "crop": [0, -8, 484, 150]}]
-   ]
-  },
-  "fill": ["2.04"]
+  "answer": "No. 4.5 ÷ 100 = 0.045. Every digit moves 2 places to the right.",
+  "pic": {"first": true, "see": []},
+  "keep": [{"k": "pv", "cols": "O . t h th", "rows": ["4.5", ""], "same": true}, {"k": "pv", "cols": "O . t h th", "rows": ["4.5", "?.???"], "same": true, "move": [0, 1]}, {"k": "pv", "cols": "O . t h th", "rows": ["4.5", "0.045"], "same": true, "move": [0, 1]}, [{"k": "pv", "cols": "O . t h th", "rows": ["4.5", "0.045"], "same": true, "move": [0, 1]}, {"k": "gk", "p": [["opt", ["Yes", ["No", "now"]], {"per": 4}]]}]]
  },
  "wedo-3": {
   "asks": {"n": 4, "1": "What is 57 ÷ 100?"},

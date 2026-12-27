@@ -21,23 +21,23 @@
   {
    "id": "G4_Equivalent_fractions_and_decimals_tenths-exit-1",
    "n": 1,
-   "prompt": "Write the fraction as a decimal.",
+   "prompt": "Write the decimal as a fraction.",
    "kind": "text",
-   "answer_line": "3/10 = ___",
-   "read_aloud": "Say: \"Write the fraction as a decimal.\"",
+   "answer_line": "0.8 = ⟦8⟧ / ⟦10⟧",
+   "read_aloud": "Say: \"Write the decimal as a fraction.\"",
    "ccss": "4.NF.C.6",
    "source_lesson": {
     "title": "Equivalent fractions and decimals (tenths)",
     "url": "lessons/g4-equivalent-fractions-and-decimals-tenths/",
     "problem": "Exit 1"
    },
-   "answer": "0.3",
-   "answer_full": "0.3",
-   "work": "<p class=\"frame\"><span class=\"sfrac\"><span class=\"fn\">3</span><span class=\"fd\">10</span></span> = <span class=\"box\"></span></p>",
+   "answer": "8/10",
+   "answer_full": "8/10",
+   "work": "<p class=\"frame\">0.8 = <span class=\"sfrac fbox\"><span class=\"fn\"><span class=\"box\" data-an=\"8\"></span></span><span class=\"fd\"><span class=\"box\" data-an=\"10\"></span></span></span></p>",
    "teacher": {
-    "introduce": "In this problem we write a fraction as a decimal.",
-    "ell": "Read it aloud.",
-    "tier2": "Allow a fraction bar."
+    "introduce": "In this problem we write a decimal as a fraction.",
+    "ell": "Students say: “0.8 is 8 *tenths*. | 8 tenths = / [8 over 10].”",
+    "tier2": "Exit: no change to the task. Read it aloud; answer by pointing or saying."
    }
   },
   {

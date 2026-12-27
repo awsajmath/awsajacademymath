@@ -184,10 +184,10 @@
   {
    "n": 21,
    "say": "Work alone and show me what you learned today.",
-   "ask": "When does the 13:30 bus arrive at the Health center?",
+   "ask": "When does the 14:30 bus get to the Health center? How long is the trip?",
    "look_for": {
-    "right": "14:20",
-    "mistake": "Writes 13:20: reads the 12:30 column, not the 13:30 column."
+    "right": "15:20 · 50 minutes",
+    "mistake": "Writes 90 minutes: subtracts 1430 from 1520 like whole numbers."
    }
   },
   {

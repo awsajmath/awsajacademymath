@@ -44,24 +44,25 @@
   {
    "id": "K_Find_a_half_of_a_quantity-exit-2",
    "n": 2,
-   "prompt": "Find the missing number.",
+   "prompt": "Share 8 cookies into 2 equal groups.",
    "kind": "number",
-   "answer_line": "4 is half of ___ .",
-   "read_aloud": "Say: \"Find the missing number.\"",
+   "answer_line": "Half of 8 is ⟦4⟧.",
+   "read_aloud": "Say: \"Share 8 cookies into 2 equal groups.\" Point to the picture.",
    "ccss": "",
    "source_lesson": {
     "title": "Find a half of a quantity",
     "url": "lessons/k-find-a-half-of-a-quantity/",
     "problem": "Exit 2"
    },
-   "answer": "8",
-   "answer_full": "8",
-   "work": "<p class=\"frame\">4 is half of <span class=\"box\"></span>.</p>",
+   "answer": "4 on each plate. Half of 8 is 4.",
+   "answer_full": "4 on each plate. Half of 8 is 4.",
+   "svg": "<svg data-write=\"1\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 498.0 108.0\" width=\"498.0\" height=\"108.0\"><svg x=\"0\" y=\"0\" width=\"170.0\" height=\"99.01\" viewBox=\"0 0 170.0 99.01\"><svg x=\"84.5\" y=\"0.0\" width=\"1.0\" height=\"9.01\" viewBox=\"0 0 1 9.01\"></svg><svg x=\"0.0\" y=\"9.0\" width=\"170.0\" height=\"90.0\" viewBox=\"0 0 170 90\"><circle cx=\"25.0\" cy=\"25.0\" r=\"13.005\" fill=\"#c8904a\" stroke=\"#222\" stroke-width=\"1.8\"/><circle cx=\"19.645\" cy=\"20.41\" r=\"1.683\" fill=\"#4a2a10\"/><circle cx=\"29.59\" cy=\"21.175\" r=\"1.683\" fill=\"#4a2a10\"/><circle cx=\"25.0\" cy=\"26.53\" r=\"1.683\" fill=\"#4a2a10\"/><circle cx=\"20.41\" cy=\"31.12\" r=\"1.683\" fill=\"#4a2a10\"/><circle cx=\"30.355\" cy=\"30.355\" r=\"1.683\" fill=\"#4a2a10\"/><circle cx=\"65.0\" cy=\"25.0\" r=\"13.005\" fill=\"#c8904a\" stroke=\"#222\" stroke-width=\"1.8\"/><circle cx=\"59.645\" cy=\"20.41\" r=\"1.683\" fill=\"#4a2a10\"/><circle cx=\"69.59\" cy=\"21.175\" r=\"1.683\" fill=\"#4a2a10\"/><circle cx=\"65.0\" cy=\"26.53\" r=\"1.683\" fill=\"#4a2a10\"/><circle cx=\"60.41\" cy=\"31.12\" r=\"1.683\" fill=\"#4a2a10\"/><circle cx=\"70.355\" cy=\"30.355\" r=\"1.683\" fill=\"#4a2a10\"/><circle cx=\"105.0\" cy=\"25.0\" r=\"13.005\" fill=\"#c8904a\" stroke=\"#222\" stroke-width=\"1.8\"/><circle cx=\"99.645\" cy=\"20.41\" r=\"1.683\" fill=\"#4a2a10\"/><circle cx=\"109.59\" cy=\"21.175\" r=\"1.683\" fill=\"#4a2a10\"/><circle cx=\"105.0\" cy=\"26.53\" r=\"1.683\" fill=\"#4a2a10\"/><circle cx=\"100.41\" cy=\"31.12\" r=\"1.683\" fill=\"#4a2a10\"/><circle cx=\"110.355\" cy=\"30.355\" r=\"1.683\" fill=\"#4a2a10\"/><circle cx=\"145.0\" cy=\"25.0\" r=\"13.005\" fill=\"#c8904a\" stroke=\"#222\" stroke-width=\"1.8\"/><circle cx=\"139.645\" cy=\"20.41\" r=\"1.683\" fill=\"#4a2a10\"/><circle cx=\"149.59\" cy=\"21.175\" r=\"1.683\" fill=\"#4a2a10\"/><circle cx=\"145.0\" cy=\"26.53\" r=\"1.683\" fill=\"#4a2a10\"/><circle cx=\"140.41\" cy=\"31.12\" r=\"1.683\" fill=\"#4a2a10\"/><circle cx=\"150.355\" cy=\"30.355\" r=\"1.683\" fill=\"#4a2a10\"/><circle cx=\"25.0\" cy=\"65.0\" r=\"13.005\" fill=\"#c8904a\" stroke=\"#222\" stroke-width=\"1.8\"/><circle cx=\"19.645\" cy=\"60.41\" r=\"1.683\" fill=\"#4a2a10\"/><circle cx=\"29.59\" cy=\"61.175\" r=\"1.683\" fill=\"#4a2a10\"/><circle cx=\"25.0\" cy=\"66.53\" r=\"1.683\" fill=\"#4a2a10\"/><circle cx=\"20.41\" cy=\"71.12\" r=\"1.683\" fill=\"#4a2a10\"/><circle cx=\"30.355\" cy=\"70.355\" r=\"1.683\" fill=\"#4a2a10\"/><circle cx=\"65.0\" cy=\"65.0\" r=\"13.005\" fill=\"#c8904a\" stroke=\"#222\" stroke-width=\"1.8\"/><circle cx=\"59.645\" cy=\"60.41\" r=\"1.683\" fill=\"#4a2a10\"/><circle cx=\"69.59\" cy=\"61.175\" r=\"1.683\" fill=\"#4a2a10\"/><circle cx=\"65.0\" cy=\"66.53\" r=\"1.683\" fill=\"#4a2a10\"/><circle cx=\"60.41\" cy=\"71.12\" r=\"1.683\" fill=\"#4a2a10\"/><circle cx=\"70.355\" cy=\"70.355\" r=\"1.683\" fill=\"#4a2a10\"/><circle cx=\"105.0\" cy=\"65.0\" r=\"13.005\" fill=\"#c8904a\" stroke=\"#222\" stroke-width=\"1.8\"/><circle cx=\"99.645\" cy=\"60.41\" r=\"1.683\" fill=\"#4a2a10\"/><circle cx=\"109.59\" cy=\"61.175\" r=\"1.683\" fill=\"#4a2a10\"/><circle cx=\"105.0\" cy=\"66.53\" r=\"1.683\" fill=\"#4a2a10\"/><circle cx=\"100.41\" cy=\"71.12\" r=\"1.683\" fill=\"#4a2a10\"/><circle cx=\"110.355\" cy=\"70.355\" r=\"1.683\" fill=\"#4a2a10\"/><circle cx=\"145.0\" cy=\"65.0\" r=\"13.005\" fill=\"#c8904a\" stroke=\"#222\" stroke-width=\"1.8\"/><circle cx=\"139.645\" cy=\"60.41\" r=\"1.683\" fill=\"#4a2a10\"/><circle cx=\"149.59\" cy=\"61.175\" r=\"1.683\" fill=\"#4a2a10\"/><circle cx=\"145.0\" cy=\"66.53\" r=\"1.683\" fill=\"#4a2a10\"/><circle cx=\"140.41\" cy=\"71.12\" r=\"1.683\" fill=\"#4a2a10\"/><circle cx=\"150.355\" cy=\"70.355\" r=\"1.683\" fill=\"#4a2a10\"/></svg></svg><svg x=\"188.0\" y=\"0\" width=\"70.0\" height=\"74.00999999999999\" viewBox=\"0 0 70.0 74.00999999999999\"><svg x=\"34.5\" y=\"0.0\" width=\"1.0\" height=\"34.01\" viewBox=\"0 0 1 34.01\"></svg><svg x=\"0.0\" y=\"34.0\" width=\"70.0\" height=\"40.0\" viewBox=\"0 0 70 40\"><line x1=\"6\" y1=\"20\" x2=\"52\" y2=\"20\" stroke=\"#222\" stroke-width=\"4\"/><path d=\"M64,20 l-16,-10 l0,20 Z\" fill=\"#222\"/></svg></svg><svg x=\"276.0\" y=\"0\" width=\"222.0\" height=\"108.0\" viewBox=\"0 0 222 108\"><circle cx=\"54.0\" cy=\"54.0\" r=\"48.0\" fill=\"#fafafa\" stroke=\"#222\" stroke-width=\"3\"/><circle cx=\"54.0\" cy=\"54.0\" r=\"38.4\" fill=\"none\" stroke=\"#bbb\" stroke-width=\"1.6\"/><circle cx=\"168.0\" cy=\"54.0\" r=\"48.0\" fill=\"#fafafa\" stroke=\"#222\" stroke-width=\"3\"/><circle cx=\"168.0\" cy=\"54.0\" r=\"38.4\" fill=\"none\" stroke=\"#bbb\" stroke-width=\"1.6\"/></svg></svg>",
+   "work": "<p class=\"frame\">Half of 8 is <span class=\"box\" data-an=\"4\"></span>.</p>",
    "boxes": 1,
    "teacher": {
-    "introduce": "In this problem 4 is half of what?",
-    "ell": "Read the sentence aloud.",
-    "tier2": "Allow counters; no prompting."
+    "introduce": "In this problem we share 8 cookies into 2 equal groups.",
+    "ell": "Students say: “Share into / 2 *equal* groups. | 1 group is half. / Half of 8 is [4].”",
+    "tier2": "Share 2 cookies first: 1 and 1."
    }
   }
  ]

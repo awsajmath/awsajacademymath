@@ -1,0 +1,214 @@
+{
+ "id": "K_Estimate_on_a_number_line_to_50",
+ "module": "k_estimate_on_a_number_line_to_50",
+ "gap": "The Exit only asked left or right of 35. The goal is to estimate where a number goes, and the You Do had no arrow to draw.",
+ "swap": [
+  [
+   "youdo-0",
+   "youdo-5"
+  ]
+ ],
+ "new": {
+  "exit-0": {
+   "item": "dict(wide=True, prompt=\"Draw an arrow to 38.\", svg=nl(30, 40, 2, labels=[30, 40], red=[35], room=44, draw=True, W=W, fs=26), work=AN(fr(\"Halfway is {B}.\"), \"35\"), a=\"Halfway is 35. 38 goes right of halfway, near 40.\")",
+   "g": {
+    "intro": "In this problem we draw an arrow to 38.",
+    "teach": "Halfway first. 38 is more than halfway, so it goes right, near 40.",
+    "how": [
+     "Halfway is 35. Write 35.",
+     "38 is more than 35. Go right.",
+     "38 is near 40. Draw the arrow."
+    ],
+    "say": "*Halfway* is [35]. | 38 is more than 35. / It goes [right], / near [40].",
+    "tier": "First task: is 38 left or right of the red mark?",
+    "watch": "Drawing the arrow left of halfway. Response: “Is 38 more or less than 35?”",
+    "concrete": [
+     "Tape a floor line from 30 to 40.",
+     "Stand in the middle: 35.",
+     "Walk to 38. Stop just before 40."
+    ],
+    "visual": [
+     "Draw a line. Write 30 and 40 at the ends.",
+     "Mark the middle: 35.",
+     "Draw an arrow near 40 for 38."
+    ],
+    "words": "What is halfway? Is 38 more or less? Which end is near?",
+    "best": [
+     {
+      "k": "numberline",
+      "from": 30,
+      "to": 40,
+      "step": 1,
+      "labels": [
+       30,
+       35,
+       40
+      ],
+      "marks": [
+       38
+      ]
+     },
+     {
+      "k": "estimateline",
+      "from": 30,
+      "to": 40,
+      "half": true,
+      "ticks": "none",
+      "n": 38
+     },
+     {
+      "k": "rekenrek",
+      "beads": 100,
+      "show": 38
+     }
+    ]
+   },
+   "g3": {
+    "say": "Show me what you learned today.",
+    "ask": "Where does 38 go?",
+    "right": "Halfway is 35. The arrow is right of halfway, near 40.",
+    "mistake": "Draws the arrow left of 35: does not find halfway first."
+   },
+   "steps": {
+    "goal": "We decide: where 38 goes.",
+    "steps": [
+     "The line goes from 30 to 40.",
+     "Halfway is 35.",
+     "38 is more than 35. Go right.",
+     "So 38 goes near 40."
+    ],
+    "why": "More than halfway goes right, near the end.",
+    "say": [
+     "Halfway is 35.",
+     "38 is more than 35.",
+     "38 goes right, near 40."
+    ],
+    "answer": "Halfway is 35. 38 goes right of halfway, near 40.",
+    "pic": {
+     "first": true,
+     "see": []
+    },
+    "keep": [
+     {
+      "k": "own",
+      "marks": [
+       [
+        "ring",
+        10,
+        80,
+        48,
+        32
+       ],
+       [
+        "ring",
+        542,
+        80,
+        48,
+        32
+       ]
+      ],
+      "crop": [
+       0,
+       -6,
+       600,
+       122
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "t",
+        300,
+        95,
+        "35",
+        "b",
+        28
+       ]
+      ],
+      "crop": [
+       0,
+       -6,
+       600,
+       122
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "t",
+        300,
+        95,
+        "35",
+        "b",
+        28
+       ],
+       [
+        "arrow",
+        310,
+        30,
+        550,
+        30,
+        "b"
+       ]
+      ],
+      "crop": [
+       0,
+       -6,
+       600,
+       122
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "t",
+        300,
+        95,
+        "35",
+        "b",
+        28
+       ],
+       [
+        "arrow",
+        459.6,
+        2,
+        459.6,
+        48,
+        "r"
+       ],
+       [
+        "t",
+        489.6,
+        18,
+        "38",
+        "r",
+        28
+       ]
+      ],
+      "crop": [
+       0,
+       -6,
+       600,
+       122
+      ]
+     }
+    ]
+   },
+   "line": "Finds halfway and draws the arrow to 38 near 40.",
+   "materials": "1 paper strip to fold in half",
+   "draw": [
+    [
+     "arrow",
+     459.6,
+     4,
+     459.6,
+     50,
+     "r"
+    ]
+   ]
+  }
+ }
+}

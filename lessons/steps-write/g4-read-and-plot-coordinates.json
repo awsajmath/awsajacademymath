@@ -33,21 +33,23 @@
   "answer": "567 rounds to 600."
  },
  "exit-0": {
-  "asks": {"n": 3, "1": "How many squares do we go up to A?"},
-  "goal": "We find: the coordinates of A.",
+  "asks": {"n": 4, "1": "How far up is A?"},
+  "goal": "We find: the coordinates of A, and where to plot B (3, 9).",
   "steps": [
-   "Start at 0. Go across the x-axis until you are right under A: 6.",
-   "Then go up to A. Count the squares: 3.",
-   "So A is (6, 3): across first, then up."
+   "A: start at 0. Go across until you are under A: 6.",
+   "Go up to A: 3. A is (6, 3).",
+   "B (3, 9): start at 0. Go 3 across, then 9 up.",
+   "So mark a point there. Write B."
   ],
-  "why": "Across first, then up, so every point has its own pair.",
+  "why": "Across first, then up. It is the same way when we read and when we plot.",
   "say": [
    "Across first, then up.",
-   "6 across, 3 up.",
-   "A is (6, 3)."
+   "A is (6, 3).",
+   "B is 3 across, 9 up."
   ],
-  "answer": "A is at (6, 3).",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+  "answer": "A is (6, 3). B is 3 across and 9 up.",
+  "keep": [{"k": "own", "marks": [["arrow", 46.2, 333.6, 226.2, 333.6, "r"], ["t", 136.2, 323.6, "6", "r", 28]], "crop": [0, 0, 390, 382]}, {"k": "own", "marks": [["arrow", 46.2, 333.6, 226.2, 333.6, "r"], ["arrow", 226.2, 333.6, 226.2, 243.6, "r"], ["t", 136.2, 323.6, "6", "r", 28], ["t", 244.2, 297.6, "3", "r", 28]], "crop": [0, 0, 390, 382]}, {"k": "own", "marks": [["arrow", 46.2, 333.6, 136.2, 333.6, "r"], ["arrow", 136.2, 333.6, 136.2, 63.6, "r"], ["t", 91.2, 323.6, "3", "r", 28], ["t", 154.2, 183.6, "9", "r", 28]], "crop": [0, 0, 390, 382]}, {"k": "own", "marks": [["dot", 136.2, 63.6, "r"], ["t", 160.2, 65.6, "B", "r", 28], ["t", 547, 188, "6", "r", 40], ["t", 695, 188, "3", "r", 40]]}],
+  "pic": {"first": true, "see": []}
  },
  "exit-1": {
   "asks": {"n": 3, "1": "How far up the y-axis do we go?"},

@@ -1,22 +1,26 @@
 {
  "exit-0": {
-  "asks": {"n": 4, "2": "Which shape has 3 straight sides?"},
-  "goal": "We decide: which word names this shape.",
+  "asks": {"n": 4, "2": "Which shapes have 6 sides?"},
+  "goal": "We find: 2 groups and the rule.",
   "steps": [
-   "Put a finger on one side. Mark the start.",
-   "Count each side once: 1, 2, 3.",
-   "3 straight sides make a triangle.",
-   "So circle a) triangle."
+   "Count the sides of each shape.",
+   "A and D have 4 sides.",
+   "B and C have 6 sides.",
+   "So the rule is 4 sides and 6 sides."
   ],
-  "why": "It has 3 straight sides, so it is a triangle, even if it looks unusual.",
+  "why": "All the shapes in a group have the same number of sides.",
   "say": [
-   "3 straight sides",
-   "make a triangle.",
-   "I circle a, triangle."
+   "Count the sides.",
+   "A and D: 4 sides.",
+   "B and C: 6 sides."
   ],
-  "answer": "The word is a) triangle.",
-  "note": "Answer key is blank; answer (a, triangle) taken from the guide. The Make it and See it steps describe a square with 4 sides, which does not match the guide.",
-  "keep": [{"k": "own", "marks": [["line", 18, 18, 128, 67.5, "r"], ["dot", 18, 18, "r"]], "h": 300}, {"k": "own", "marks": [["t", 80, 34, "1", "k", 25], ["t", 94, 104, "2", "k", 25], ["t", 22, 78, "3", "k", 25]], "h": 300}, [{"k": "own", "marks": [["t", 80, 34, "1", "k", 25], ["t", 94, 104, "2", "k", 25], ["t", 22, 78, "3", "k", 25]], "h": 260}, {"k": "gk", "p": [["opt", ["a) triangle", "b) trapezoid", "c) square"], {"per": 4}]]}], [{"k": "own", "marks": [["t", 80, 34, "1", "k", 25], ["t", 94, 104, "2", "k", 25], ["t", 22, 78, "3", "k", 25]], "h": 260}, {"k": "gk", "p": [["opt", [["a) triangle", "now"], "b) trapezoid", "c) square"], {"per": 4}]]}]]
+  "answer": "A and D: 4 sides. B and C: 6 sides.",
+  "boxes": [
+   "4",
+   "6"
+  ],
+  "keep": [{"k": "own", "marks": [["t", 107, 30, "4", "r", 26], ["t", 241, 30, "6", "b", 26], ["t", 368, 30, "6", "b", 26], ["t", 509, 30, "4", "r", 26]]}, {"k": "own", "marks": [["t", 107, 30, "4", "r", 26], ["t", 241, 30, "6", "b", 26], ["t", 368, 30, "6", "b", 26], ["t", 509, 30, "4", "r", 26], ["ring", 8, 4, 118, 148, "r"], ["ring", 410, 4, 118, 148, "r"]]}, {"k": "own", "marks": [["t", 107, 30, "4", "r", 26], ["t", 241, 30, "6", "b", 26], ["t", 368, 30, "6", "b", 26], ["t", 509, 30, "4", "r", 26], ["ring", 8, 4, 118, 148, "r"], ["ring", 410, 4, 118, 148, "r"], ["ring", 142, 4, 118, 148, "b"], ["ring", 276, 4, 118, 148, "b"]]}, [{"k": "own", "marks": [["t", 107, 30, "4", "r", 26], ["t", 241, 30, "6", "b", 26], ["t", 368, 30, "6", "b", 26], ["t", 509, 30, "4", "r", 26], ["ring", 8, 4, 118, 148, "r"], ["ring", 410, 4, 118, 148, "r"], ["ring", 142, 4, 118, 148, "b"], ["ring", 276, 4, 118, 148, "b"]]}, {"k": "gk", "p": [["eq", "A and D: {r:4} sides", 30], ["eq", "B and C: {b:6} sides", 30]]}]],
+  "pic": {"first": true, "see": []}
  },
  "exit-1": {
   "asks": {"n": 5, "3": "How many sides does each shape in the hexagons group have?"},

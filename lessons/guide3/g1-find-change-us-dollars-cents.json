@@ -75,11 +75,11 @@
   },
   {
    "n": 9,
-   "say": "Count on to the next ten first.",
-   "ask": "What is 28 + 2?",
+   "say": "Change is the gap from the price up to the money paid. Count on.",
+   "ask": "What do we count on from? Where do we stop?",
    "look_for": {
-    "right": "72 dh",
-    "mistake": "Writes 70 dh: forgets the first jump of 2."
+    "right": "72 dh · QR 3",
+    "mistake": "Writes 7 for the cap: the price, not the change."
    }
   },
   {
@@ -102,11 +102,11 @@
   },
   {
    "n": 12,
-   "say": "Start with the ones.",
-   "ask": "What is 100 − 45?",
+   "say": "Jump to the next ten. Then jump to 100.",
+   "ask": "What is the next ten after 45?",
    "look_for": {
     "right": "55 dh",
-    "mistake": "Writes 145: takes the smaller digit from the bigger in each column."
+    "mistake": "Writes 65 dh: does 100 − 40 = 60, then adds 5."
    }
   },
   {
@@ -166,10 +166,10 @@
   {
    "n": 19,
    "say": "Show me what you learned today on your own.",
-   "ask": "What is 100 − 80?",
+   "ask": "What do you count on from? Where do you stop?",
    "look_for": {
-    "right": "20 dh",
-    "mistake": "Writes 80 dh, giving the cost."
+    "right": "46 dh; QR 7",
+    "mistake": "Writes 56 dh: goes 54 to 60, then counts 50 more."
    }
   },
   {

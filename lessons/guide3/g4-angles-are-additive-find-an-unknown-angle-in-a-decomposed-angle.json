@@ -84,11 +84,11 @@
   },
   {
    "n": 10,
-   "say": "Think: 85 plus what makes 120.",
-   "ask": "What is the missing angle?",
+   "say": "Ask first: is the ? the whole or a part?",
+   "ask": "Do we add or subtract? How do you know?",
    "look_for": {
-    "right": "35°",
-    "mistake": "Writes 205°: adds 85 + 120."
+    "right": "120° − 85° = 35°",
+    "mistake": "Writes 205°: adds the whole and the part."
    }
   },
   {
@@ -193,9 +193,9 @@
   {
    "n": 22,
    "say": "Work alone and show me what you learned today.",
-   "ask": "What is 45° + 25°?",
+   "ask": "Is the ? the whole or a part?",
    "look_for": {
-    "right": "1: 70° · 2: 60°",
+    "right": "1: +, 70° · 2: −, 60°",
     "mistake": "Subtracts: writes 20°."
    }
   },

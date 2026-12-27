@@ -75,11 +75,11 @@
   },
   {
    "n": 9,
-   "say": "Three layers: ( ), then [ ], then { }.",
-   "ask": "What is the final answer?",
+   "say": "Inside out again. Now each value goes in its color box.",
+   "ask": "Which layer is first?",
    "look_for": {
-    "right": "{20 − [2 × 4]} ÷ 4 · {20 − 8} ÷ 4 · 12 ÷ 4 · 3",
-    "mistake": "Working left to right: 20 − 2 first."
+    "right": "( ) = 4 · [ ] = 8 · { } = 12 · Answer 3",
+    "mistake": "Writes 12 for the answer: forgets the ÷ 4 outside."
    }
   },
   {

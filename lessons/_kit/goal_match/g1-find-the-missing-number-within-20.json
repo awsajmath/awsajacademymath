@@ -1,0 +1,217 @@
+{
+ "id": "G1_Find_the_missing_number_within_20",
+ "module": "g1_find_the_missing_number_within_20",
+ "gap": "The goal is add or subtract sentences. The Exit had only an add sentence with a missing part.",
+ "new": {
+  "exit-0": {
+   "item": "dict(wide=True, prompt=\"Find the missing numbers.\", svg=svg.stack(E(9,\"+\",7,16,1).bar(W=340,h=40),E(12,\"−\",3,9,0).bar(W=340,h=40),gap=16), work=AN(fr(\"<span class='nw' style='white-space:nowrap'>9 + {B} = 16</span> &nbsp; <span class='nw' style='white-space:nowrap'>{B} − 3 = 9</span>\"),\"7\",\"12\"), a=\"9 + 7 = 16 · 12 − 3 = 9\")",
+   "g": {
+    "intro": "In this problem we find 2 missing numbers: 9 + ? = 16 and ? − 3 = 9.",
+    "teach": "A part is missing: count on from the part to the whole. The whole is missing: add the parts.",
+    "how": [
+     "9 + ? = 16: a part is missing. Count on from 9 to 16: 7.",
+     "? − 3 = 9: the whole is missing. Add: 9 + 3 = 12.",
+     "Write 7 and 12."
+    ],
+    "say": "A *part* is missing: count on. / 9 + [7] = 16. | The *whole* is missing: add. / [12] − 3 = 9.",
+    "tier": "First task: point to the ?. Is it the whole or a part?",
+    "watch": "Writing 6 in ? − 3 = 9 (takes away). Response: “3 go away and 9 are left. How many at first?”",
+    "concrete": [
+     "Make 9 red cubes. Add yellow cubes to 16: 7.",
+     "Now make 3 cubes and 9 cubes.",
+     "Put them together: 12."
+    ],
+    "visual": [
+     "Point to the ? on each bar.",
+     "Jump from 9 to 16 on a number line.",
+     "Jump 3 from 9 to 12."
+    ],
+    "words": "Is the ? the whole or a part?",
+    "best": [
+     {
+      "k": "barmodel",
+      "mode": "partwhole",
+      "whole": 16,
+      "parts": [
+       9,
+       "?"
+      ]
+     },
+     {
+      "k": "barmodel",
+      "mode": "partwhole",
+      "whole": "?",
+      "parts": [
+       3,
+       9
+      ],
+      "answer": 12
+     },
+     {
+      "k": "numberline",
+      "from": 0,
+      "to": 20,
+      "marks": [
+       9,
+       16
+      ],
+      "jumps": [
+       [
+        9,
+        16,
+        "+7"
+       ]
+      ]
+     }
+    ]
+   },
+   "g3": {
+    "say": "Show me what you learned today on your own.",
+    "ask": "Is the ? the whole or a part?",
+    "right": "9 + 7 = 16 · 12 − 3 = 9",
+    "mistake": "Writes 6 in ? − 3 = 9: takes away. The whole is missing, so add."
+   },
+   "steps": {
+    "goal": "We find: the missing number in 9 + ? = 16 and in ? − 3 = 9.",
+    "steps": [
+     "9 + ? = 16. The whole is 16. A part is missing.",
+     "Start at 9. Jump to 16, 1 at a time. 7 jumps.",
+     "? − 3 = 9. The parts are 3 and 9. The whole is missing.",
+     "So 9 + 7 = 16. Add the parts, 9 + 3 = 12, so 12 − 3 = 9."
+    ],
+    "why": "A part is missing: count on. The whole is missing: add the parts.",
+    "say": [
+     "9 and 7 make 16.",
+     "3 and 9 make 12.",
+     "12 − 3 = 9."
+    ],
+    "answer": "9 + 7 = 16. 12 − 3 = 9.",
+    "keep": [
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "parts": [
+         [
+          9,
+          "9",
+          "b"
+         ],
+         [
+          7,
+          "?",
+          "y"
+         ]
+        ],
+        "top": "16"
+       }
+      ]
+     },
+     {
+      "k": "line",
+      "lo": 8,
+      "hi": 17,
+      "step": 1,
+      "lab": 1,
+      "jumps": [
+       [
+        9,
+        10,
+        ""
+       ],
+       [
+        10,
+        11,
+        ""
+       ],
+       [
+        11,
+        12,
+        ""
+       ],
+       [
+        12,
+        13,
+        ""
+       ],
+       [
+        13,
+        14,
+        ""
+       ],
+       [
+        14,
+        15,
+        ""
+       ],
+       [
+        15,
+        16,
+        ""
+       ]
+      ],
+      "ring": [
+       9,
+       16
+      ]
+     },
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "parts": [
+         [
+          3,
+          "3",
+          "b"
+         ],
+         [
+          9,
+          "9",
+          "y"
+         ]
+        ],
+        "top": "?"
+       }
+      ]
+     },
+     [
+      {
+       "k": "bar",
+       "rows": [
+        {
+         "parts": [
+          [
+           3,
+           "3",
+           "b"
+          ],
+          [
+           9,
+           "9",
+           "y"
+          ]
+         ],
+         "top": "12"
+        }
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "9 + 7 = 16",
+        "12 − 3 = 9"
+       ]
+      }
+     ]
+    ],
+    "pic": {
+     "first": true,
+     "see": []
+    }
+   },
+   "line": "Counts on for a missing part: 7. Adds for a missing whole: 12.",
+   "materials": "16 cubes in 2 colors"
+  }
+ }
+}

@@ -1,0 +1,11 @@
+{
+ "id": "PK_Composition_of_6_7_and_8",
+ "module": "pk_composition_of_6_7_and_8",
+ "gap": "Both easy You Do problems asked only to count all the spots. Now one asks for the other part, as the Exit does.",
+ "swap": [
+  [
+   "youdo-1",
+   "youdo-4"
+  ]
+ ]
+}

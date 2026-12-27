@@ -1,0 +1,261 @@
+{
+ "id": "G1_Count_money_pounds",
+ "module": "g1_count_money_pounds",
+ "gap": "You Do 6 was a column sum with an exchange and no notes. No I Do shows it and it is not the goal.",
+ "new": {
+  "youdo-5": {
+   "item": "dict(OLD, prompt=\"How much money?\", svg=Q(5, 1, 50, 10, 1), work=AN(big(\"QR {B}\"), \"67\"), a=\"QR 67\")",
+   "g": {
+    "intro": "In this problem the notes are mixed. We count the money.",
+    "teach": "Start with the note worth the most. Then count on.",
+    "how": [
+     "Order: 50, 10, 5, 1, 1.",
+     "Count on: 50, 60, 65, 66, 67.",
+     "Write 67."
+    ],
+    "say": "I start with the *greatest*. | 50, 60, 65, / [66], [67]. / There is [QR 67].",
+    "tier": "Partly done: the notes are in order, 50, 10, 5, 1, 1. The student counts on.",
+    "watch": "Writing 5 (counts the notes). Response: “What is each note worth?”",
+    "concrete": [
+     "Put the notes in a line, the most first.",
+     "Touch each note. Say the new total."
+    ],
+    "visual": [
+     "Write a small number under each note.",
+     "The last number is the total."
+    ],
+    "words": "Which note is worth the most? Start there.",
+    "best": [
+     {
+      "k": "coins",
+      "bills": [
+       50,
+       10,
+       5,
+       1,
+       1
+      ]
+     },
+     {
+      "k": "numberline",
+      "from": 0,
+      "to": 80,
+      "step": 10,
+      "jumps": [
+       [
+        0,
+        50,
+        "+50"
+       ],
+       [
+        50,
+        60,
+        "+10"
+       ],
+       [
+        60,
+        65,
+        "+5"
+       ],
+       [
+        65,
+        66,
+        "+1"
+       ],
+       [
+        66,
+        67,
+        "+1"
+       ]
+      ]
+     },
+     {
+      "k": "hundred",
+      "shade": [
+       50,
+       60,
+       65,
+       66
+      ],
+      "hide": [
+       67
+      ],
+      "window": [
+       41,
+       80
+      ]
+     }
+    ]
+   },
+   "g3": {
+    "say": "Start with the note worth the most.",
+    "ask": "Which note is worth the most?",
+    "right": "QR 67",
+    "mistake": "Writes QR 5: counts the 5 notes, not their value."
+   },
+   "steps": {
+    "goal": "We find: how much money in all.",
+    "steps": [
+     "Start with the biggest note: QR 50.",
+     "Count on: 60, 65, 66. Then 1 more.",
+     "So the total is QR 67."
+    ],
+    "why": "We count what each note is worth.",
+    "say": [
+     "Biggest first.",
+     "Count on: 50, 60, 65, 66, 67.",
+     "It is QR 67."
+    ],
+    "answer": "The total is QR 67.",
+    "keep": [
+     {
+      "k": "gk",
+      "p": [
+       [
+        "row",
+        [
+         "mon",
+         [
+          "n50"
+         ],
+         {
+          "lab": "50"
+         }
+        ]
+       ]
+      ]
+     },
+     {
+      "k": "gk",
+      "p": [
+       [
+        "row",
+        [
+         "mon",
+         [
+          "n50"
+         ],
+         {
+          "lab": "50"
+         }
+        ],
+        [
+         "mon",
+         [
+          "n10"
+         ],
+         {
+          "lab": "60"
+         }
+        ],
+        [
+         "mon",
+         [
+          "n5"
+         ],
+         {
+          "lab": "65"
+         }
+        ],
+        [
+         "mon",
+         [
+          "n1"
+         ],
+         {
+          "lab": "66"
+         }
+        ],
+        [
+         "mon",
+         [
+          "n1"
+         ],
+         {
+          "lab": "?"
+         }
+        ],
+        {
+         "gap": 18
+        }
+       ]
+      ]
+     },
+     [
+      {
+       "k": "gk",
+       "p": [
+        [
+         "row",
+         [
+          "mon",
+          [
+           "n50"
+          ],
+          {
+           "lab": "50"
+          }
+         ],
+         [
+          "mon",
+          [
+           "n10"
+          ],
+          {
+           "lab": "60"
+          }
+         ],
+         [
+          "mon",
+          [
+           "n5"
+          ],
+          {
+           "lab": "65"
+          }
+         ],
+         [
+          "mon",
+          [
+           "n1"
+          ],
+          {
+           "lab": "66"
+          }
+         ],
+         [
+          "mon",
+          [
+           "n1"
+          ],
+          {
+           "lab": "67"
+          }
+         ],
+         {
+          "gap": 18
+         }
+        ]
+       ]
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "eq",
+         "{b:QR 67}",
+         36
+        ]
+       ]
+      }
+     ]
+    ],
+    "pic": {
+     "first": true,
+     "see": []
+    }
+   },
+   "materials": "Play notes: QR 50, QR 10, QR 5, QR 1, QR 1"
+  }
+ }
+}

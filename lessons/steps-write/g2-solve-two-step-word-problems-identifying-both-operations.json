@@ -148,24 +148,26 @@
   "seePics": [{"k": "gk", "p": ["t", "Find how many beads are left.", "k", 26]}, {"k": "story", "nums": ["32", "26", "20"], "q": "Find how many beads are left."}, {"k": "bar", "rows": [{"parts": [[32, "32", "r"], [26, "26", "b"]], "top": "?"}]}, [{"k": "bar", "rows": [{"parts": [[32, "32", "r"], [26, "26", "b"]], "top": "?"}]}, {"k": "eq", "rows": ["32 _ 26"]}, {"k": "cards", "items": ["+", "−"], "w": 2}], {"k": "bar", "rows": [{"parts": [[20, "20", "g"], [38, "?", "o", "d"]], "top": "Step 1"}]}, [{"k": "bar", "rows": [{"parts": [[20, "20", "g"], [38, "?", "o", "d"]], "top": "Step 1"}]}, {"k": "eq", "rows": ["_ _ 20"]}, {"k": "cards", "items": ["+", "−"], "w": 2}], {"k": "col", "op": "", "rows": ["32", "26"], "ans": "?", "heads": true, "hi": [0]}, [{"k": "bar", "fit": true, "rows": [{"parts": [[32, "32", "r"], [26, "26", "b"]], "top": "?"}, {"parts": [[20, "20", "g"], [38, "?", "o", "d"]], "top": "Step 1"}]}, {"k": "eq", "rows": ["32 _ 26 = ?", "_ _ 20 = ?"]}]]
  },
  "wedo-2": {
-  "goal": "We find: how many cards Bilal and Saad have altogether.",
+  "goal": "We find: how many dirhams are left.",
   "steps": [
-   "Read the story two times.",
-   "Circle 24 and 13.",
-   "Draw a Compare bar. Bilal’s bar is 24. Saad’s bar is the same and 13 more. Both bars together are the ? box.",
-   "Step 1: Saad has 13 more than Bilal: 24 + 13 = 37.",
-   "Step 2: add Bilal’s 24 and 37.",
-   "So 24 + 37 = 61. They have 61 cards altogether."
+   "Step 1: add the 2 prices.",
+   "15 + 20 = 35.",
+   "Step 2: subtract. Take the 35 spent away from 50.",
+   "So 50 − 35 = 15. Maha has 15 dirhams left."
   ],
-  "why": "Step 1 finds the second bar. Both bars together make the whole.",
+  "why": "First we find all the money spent. Then we take it away from 50.",
   "say": [
-   "Step 1: 24 + 13 = 37.",
-   "Step 2: 24 + 37 = 61.",
-   "They have 61 cards altogether."
+   "First add: 15 + 20 = 35.",
+   "Then subtract: 50 − 35.",
+   "15 dirhams are left."
   ],
-  "answer": "Step 1: add, Saad has 37. Step 2: add, 24 + 37 = 61.",
-  "keep": [0, 1, 2, [{"k": "gk", "p": [["bar", [["Bilal", [[24, "24", "r"]]], ["Saad", [[37, "37", "b"]]]], {"right": "?"}]]}, {"k": "eq", "rows": ["24 + 13 = 37"]}], [{"k": "gk", "p": [["bar", [["Bilal", [[24, "24", "r"]]], ["Saad", [[37, "37", "b"]]]], {"right": "?"}]]}, {"k": "eq", "rows": ["24 + 37 = ?"]}], [{"k": "gk", "p": [["bar", [["Bilal", [[24, "24", "r"]]], ["Saad", [[37, "37", "b"]]]], {"right": "61"}]]}, {"k": "eq", "rows": ["24 + 37 = 61"]}]],
-  "seePics": [{"k": "gk", "p": ["t", "Find how many cards Bilal and Saad have altogether.", "k", 26]}, {"k": "story", "nums": ["24", "13"], "q": "Find how many cards Bilal and Saad have altogether."}, {"k": "gk", "p": [["bar", [["Bilal", [[24, "24", "r"]]], ["Saad", [[24, "24", "r"], [13, "13", "b"]]]], {"right": "?"}]]}, {"k": "col", "op": "+", "rows": ["24", "13"], "ans": "?", "heads": true, "hi": [0]}, [{"k": "gk", "p": [["bar", [["Bilal", [[24, "24", "r"]]], ["Saad", [[24, "24", "r"], [13, "13", "b"]]]], {"right": "?"}]]}, {"k": "eq", "rows": ["24 + 13 = ?"]}], [{"k": "gk", "p": [["bar", [["Bilal", [[24, "24", "r"]]], ["Saad", [[37, "Step 1", "y"]]]], {"right": "?"}]]}, {"k": "eq", "rows": ["24 + _ = ?"]}], [{"k": "gk", "p": [["bar", [["Bilal", [[24, "24", "r"]]], ["Saad", [[24, "24", "r"], [13, "13", "b"]]]], {"right": "?"}]]}, {"k": "eq", "rows": ["24 + 13 = ?", "24 + _ = ?"]}]]
+  "answer": "Step 1: 15 + 20 = 35. Step 2: 50 − 35 = 15. 15 dirhams are left.",
+  "pic": {"fp": "4olcad", "make": [["Put out 50 dh for Maha.", {"k": "gk", "p": [["mon", ["c10", "c10", "c10", "c10", "c5", "c5"], {"lab": "50 dh"}]]}], ["Put 15 dh and 20 dh in the shop. How much does Maha spend?", {"k": "gk", "p": [["row", ["mon", ["c10", "c5"], {"lab": "pencil"}], ["mon", ["c10", "c10"], {"lab": "eraser"}]], ["t", "spent: ?", "n", 28]]}], ["Maha spends 35 dh.", {"k": "gk", "p": [["row", ["mon", ["c10", "c5"], {"lab": "pencil"}], ["mon", ["c10", "c10"], {"lab": "eraser"}]], ["t", "spent: 35 dh", "n", 28]]}], ["Take 35 dh away from the 50 dh. Count the coins that are left.", {"k": "gk", "p": [["mon", ["c10", "c10", "c10", "c10", "c5", "c5"], {"lab": "50 dh − 35 dh = ?"}]]}]], "see": [["Read the story two times. Circle 50, 15 and 20. Look at the bar for Step 1.", {"k": "own", "crop": [0, 0, 330, 92]}], ["Step 1: put the 2 prices together. 15 + 20 = ?", {"k": "own", "marks": [["ring", 182, 6, 48, 36]], "crop": [0, 0, 330, 92]}], ["15 + 20 = 35. Maha spends 35 dirhams. Write 35 on top.", {"k": "own", "marks": [["fill", 88, 6, 236, 36, "w"], ["t", 206, 24, "35", "n", 28]], "crop": [0, 0, 330, 92]}], ["Step 2: Maha has 50. 35 is spent. Do we add or take away to find what is left?", [{"k": "own", "marks": [["ring", 266, 146, 48, 36]], "h": 130, "crop": [0, 98, 330, 90]}, {"k": "gk", "p": [["opt", ["50 + 35", "50 − 35"]]]}]], ["We take away 35. First take away 30. 50 − 30 = ?", [{"k": "own", "h": 130, "crop": [0, 98, 330, 90]}, {"k": "open", "stops": ["0", "?", "50"], "at": [0, 20, 50], "jumps": [[2, 1, "−30"]]}]], ["50 − 30 = 20. We need to take away 5 more.", [{"k": "own", "h": 130, "crop": [0, 98, 330, 90]}, {"k": "open", "stops": ["0", "20", "50"], "at": [0, 20, 50], "jumps": [[2, 1, "−30"]]}]], ["So take away 5 more. Write how many dirhams are left.", [{"k": "own", "h": 130, "crop": [0, 98, 330, 90]}, {"k": "open", "stops": ["0", "?", "20", "50"], "at": [0, 15, 20, 50], "jumps": [[3, 2, "−30"], [2, 1, "−5"]]}]]]},
+  "fill": [
+   "35",
+   "15",
+   "15"
+  ]
  },
  "wedo-3": {
   "goal": "We find: how many shells Joud has now.",
@@ -335,39 +337,24 @@
   "fill": ["65", "65"]
  },
  "ido-1": {
-  "goal": "We find: how many dirhams are left.",
+  "goal": "We find: how many cards Bilal and Saad have altogether.",
   "steps": [
-   "Step 1: add the 2 prices.",
-   "15 + 20 = 35.",
-   "Step 2: subtract. Take the 35 spent away from 50.",
-   "So 50 − 35 = 15. Maha has 15 dirhams left."
+   "Read the story two times.",
+   "Circle 24 and 13.",
+   "Draw a Compare bar. Bilal’s bar is 24. Saad’s bar is the same and 13 more. Both bars together are the ? box.",
+   "Step 1: Saad has 13 more than Bilal: 24 + 13 = 37.",
+   "Step 2: add Bilal’s 24 and 37.",
+   "So 24 + 37 = 61. They have 61 cards altogether."
   ],
-  "why": "First we find all the money spent. Then we take it away from 50.",
+  "why": "Step 1 finds the second bar. Both bars together make the whole.",
   "say": [
-   "First add: 15 + 20 = 35.",
-   "Then subtract: 50 − 35.",
-   "15 dirhams are left."
+   "Step 1: 24 + 13 = 37.",
+   "Step 2: 24 + 37 = 61.",
+   "They have 61 cards altogether."
   ],
-  "answer": "Step 1: 15 + 20 = 35. Step 2: 50 − 35 = 15. 15 dirhams are left.",
-  "pic": {
-   "fp": "4olcad",
-   "make": [
-    ["Put out 50 dh for Maha.", {"k": "gk", "p": [["mon", ["c10", "c10", "c10", "c10", "c5", "c5"], {"lab": "50 dh"}]]}],
-    ["Put 15 dh and 20 dh in the shop. How much does Maha spend?", {"k": "gk", "p": [["row", ["mon", ["c10", "c5"], {"lab": "pencil"}], ["mon", ["c10", "c10"], {"lab": "eraser"}]], ["t", "spent: ?", "n", 28]]}],
-    ["Maha spends 35 dh.", {"k": "gk", "p": [["row", ["mon", ["c10", "c5"], {"lab": "pencil"}], ["mon", ["c10", "c10"], {"lab": "eraser"}]], ["t", "spent: 35 dh", "n", 28]]}],
-    ["Take 35 dh away from the 50 dh. Count the coins that are left.", {"k": "gk", "p": [["mon", ["c10", "c10", "c10", "c10", "c5", "c5"], {"lab": "50 dh − 35 dh = ?"}]]}]
-   ],
-   "see": [
-    ["Read the story two times. Circle 50, 15 and 20. Look at the bar for Step 1.", {"k": "own", "crop": [0, 0, 330, 92]}],
-    ["Step 1: put the 2 prices together. 15 + 20 = ?", {"k": "own", "marks": [["ring", 182, 6, 48, 36]], "crop": [0, 0, 330, 92]}],
-    ["15 + 20 = 35. Maha spends 35 dirhams. Write 35 on top.", {"k": "own", "marks": [["fill", 88, 6, 236, 36, "w"], ["t", 206, 24, "35", "n", 28]], "crop": [0, 0, 330, 92]}],
-    ["Step 2: Maha has 50. 35 is spent. Do we add or take away to find what is left?", [{"k": "own", "marks": [["ring", 266, 146, 48, 36]], "h": 130, "crop": [0, 98, 330, 90]}, {"k": "gk", "p": [["opt", ["50 + 35", "50 − 35"]]]}]],
-    ["We take away 35. First take away 30. 50 − 30 = ?", [{"k": "own", "h": 130, "crop": [0, 98, 330, 90]}, {"k": "open", "stops": ["0", "?", "50"], "at": [0, 20, 50], "jumps": [[2, 1, "−30"]]}]],
-    ["50 − 30 = 20. We need to take away 5 more.", [{"k": "own", "h": 130, "crop": [0, 98, 330, 90]}, {"k": "open", "stops": ["0", "20", "50"], "at": [0, 20, 50], "jumps": [[2, 1, "−30"]]}]],
-    ["So take away 5 more. Write how many dirhams are left.", [{"k": "own", "h": 130, "crop": [0, 98, 330, 90]}, {"k": "open", "stops": ["0", "?", "20", "50"], "at": [0, 15, 20, 50], "jumps": [[3, 2, "−30"], [2, 1, "−5"]]}]]
-   ]
-  },
-  "fill": ["35", "15", "15"]
+  "answer": "Step 1: add, Saad has 37. Step 2: add, 24 + 37 = 61.",
+  "keep": [0, 1, 2, [{"k": "gk", "p": [["bar", [["Bilal", [[24, "24", "r"]]], ["Saad", [[37, "37", "b"]]]], {"right": "?"}]]}, {"k": "eq", "rows": ["24 + 13 = 37"]}], [{"k": "gk", "p": [["bar", [["Bilal", [[24, "24", "r"]]], ["Saad", [[37, "37", "b"]]]], {"right": "?"}]]}, {"k": "eq", "rows": ["24 + 37 = ?"]}], [{"k": "gk", "p": [["bar", [["Bilal", [[24, "24", "r"]]], ["Saad", [[37, "37", "b"]]]], {"right": "61"}]]}, {"k": "eq", "rows": ["24 + 37 = 61"]}]],
+  "seePics": [{"k": "gk", "p": ["t", "Find how many cards Bilal and Saad have altogether.", "k", 26]}, {"k": "story", "nums": ["24", "13"], "q": "Find how many cards Bilal and Saad have altogether."}, {"k": "gk", "p": [["bar", [["Bilal", [[24, "24", "r"]]], ["Saad", [[24, "24", "r"], [13, "13", "b"]]]], {"right": "?"}]]}, {"k": "col", "op": "+", "rows": ["24", "13"], "ans": "?", "heads": true, "hi": [0]}, [{"k": "gk", "p": [["bar", [["Bilal", [[24, "24", "r"]]], ["Saad", [[24, "24", "r"], [13, "13", "b"]]]], {"right": "?"}]]}, {"k": "eq", "rows": ["24 + 13 = ?"]}], [{"k": "gk", "p": [["bar", [["Bilal", [[24, "24", "r"]]], ["Saad", [[37, "Step 1", "y"]]]], {"right": "?"}]]}, {"k": "eq", "rows": ["24 + _ = ?"]}], [{"k": "gk", "p": [["bar", [["Bilal", [[24, "24", "r"]]], ["Saad", [[24, "24", "r"], [13, "13", "b"]]]], {"right": "?"}]]}, {"k": "eq", "rows": ["24 + 13 = ?", "24 + _ = ?"]}]]
  },
  "youdo-3": {
   "goal": "We decide: is Sara right that 51 people are on the train?",

@@ -1,0 +1,1064 @@
+{
+ "id": "PK_Explore_sorting_techniques",
+ "module": "pk_explore_sorting_techniques",
+ "gap": "The goal is to sort in different ways. No I Do sorted the same buttons in 2 ways, and the Exit asked for only 1 way.",
+ "new": {
+  "ido-1": {
+   "item": "dict(wide=True, prompt=\"Sort the same buttons in 2 ways.\", svg=stack(frame(btns([(\"square2\", GRN, 1.2), (\"round2\", PUR, 0.65), (\"star2\", PUR, 1.2), (\"heart2\", GRN, 0.65), (\"round2\", GRN, 1.2), (\"square2\", PUR, 0.65)], s=84, gap=30), pad=10), frame(btns([(\"square2\", GRN, 1.2), (\"round2\", PUR, 0.65), (\"star2\", PUR, 1.2), (\"heart2\", GRN, 0.65), (\"round2\", GRN, 1.2), (\"square2\", PUR, 0.65)], s=84, gap=30), pad=10), gap=22), work=AN('<p class=\"frame\">I sorted by <span class=\"box\"></span>. Then I sorted by <span class=\"box\"></span>.</p>', \"size\", \"color\"), a=\"by size: big and small; then by color: green and purple\", notes=\"Put out 6 real buttons. SAY: 'I pick a way: size. Big ones here. Small ones here.' Tip them out. SAY: 'The same buttons. A new way: color. Green here. Purple here.'\")",
+   "g": {
+    "intro": "In this problem we sort the same buttons in 2 ways.",
+    "teach": "Pick 1 way and sort every button. Then mix them up and pick a new way.",
+    "how": [
+     "Pick a way: size.",
+     "Put big ones here, small ones there.",
+     "Mix them up. Pick a new way: color.",
+     "Put green ones here, purple ones there."
+    ],
+    "say": "The *same* buttons. / 2 ways. | I sorted by [size]. / Then by [color].",
+    "tier": "2 buttons first: big or small? Then: green or purple?",
+    "watch": "Mixing size and color. Response: “1 way at a time. Is it big or small?”",
+    "concrete": [
+     "Put out 6 real buttons and 2 hoops.",
+     "Sort by size: big and small.",
+     "Tip out. Sort by color: green and purple."
+    ],
+    "visual": [
+     "Row 1: circle the big buttons in one color, the small ones in a new color.",
+     "Row 2: do it again for green and purple."
+    ],
+    "words": "I sorted by size. What is a new way?",
+    "best": [
+     {
+      "k": "objects",
+      "items": [
+       {
+        "kind": "ball",
+        "n": 1,
+        "color": "green"
+       },
+       {
+        "kind": "ball",
+        "n": 1,
+        "color": "purple",
+        "size": "small"
+       },
+       {
+        "kind": "ball",
+        "n": 1,
+        "color": "purple"
+       },
+       {
+        "kind": "ball",
+        "n": 1,
+        "color": "green",
+        "size": "small"
+       },
+       {
+        "kind": "ball",
+        "n": 1,
+        "color": "green"
+       },
+       {
+        "kind": "ball",
+        "n": 1,
+        "color": "purple",
+        "size": "small"
+       }
+      ],
+      "label": "Buttons"
+     },
+     {
+      "k": "sorter",
+      "items": [
+       "big green",
+       "small purple",
+       "big purple",
+       "small green",
+       "big green",
+       "small purple"
+      ],
+      "groups": [
+       "big",
+       "small"
+      ],
+      "answers": [
+       0,
+       1,
+       0,
+       1,
+       0,
+       1
+      ]
+     },
+     {
+      "k": "datatable",
+      "cols": [
+       "Color",
+       "Size"
+      ],
+      "rows": [
+       "big green button 1",
+       "small purple button 2",
+       "big purple button 3",
+       "small green button 4",
+       "big green button 5",
+       "small purple button 6"
+      ],
+      "data": [
+       [
+        "green",
+        "big"
+       ],
+       [
+        "purple",
+        "small"
+       ],
+       [
+        "purple",
+        "big"
+       ],
+       [
+        "green",
+        "small"
+       ],
+       [
+        "green",
+        "big"
+       ],
+       [
+        "purple",
+        "small"
+       ]
+      ],
+      "corner": "Button"
+     }
+    ]
+   },
+   "g3": {
+    "say": "The same buttons. Now a new way.",
+    "ask": "How did I sort first? And then?",
+    "right": "By size, then by color.",
+    "mistake": "Mixes 2 ways: big ones and green ones."
+   },
+   "steps": {
+    "goal": "We find: 2 ways to sort the buttons.",
+    "steps": [
+     "Row 1: I pick size. Find the big ones.",
+     "Now find the small ones.",
+     "Row 2: I pick color. Find the green ones.",
+     "So I sorted by size, then by color."
+    ],
+    "why": "The same buttons can go together in a new way.",
+    "say": [
+     "Big and small: size.",
+     "Green and purple: color.",
+     "The same buttons, 2 ways."
+    ],
+    "answer": "I sorted by size. Then I sorted by color.",
+    "note": "By shape is right too.",
+    "keep": [
+     {
+      "k": "own",
+      "marks": [
+       [
+        "ring",
+        9.0,
+        9.0,
+        116.8,
+        116.8,
+        "r"
+       ],
+       [
+        "ring",
+        224.4,
+        9.0,
+        116.8,
+        116.8,
+        "r"
+       ],
+       [
+        "ring",
+        439.8,
+        9.0,
+        116.8,
+        116.8,
+        "r"
+       ]
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "ring",
+        9.0,
+        9.0,
+        116.8,
+        116.8,
+        "r"
+       ],
+       [
+        "ring",
+        224.4,
+        9.0,
+        116.8,
+        116.8,
+        "r"
+       ],
+       [
+        "ring",
+        439.8,
+        9.0,
+        116.8,
+        116.8,
+        "r"
+       ],
+       [
+        "ring",
+        139.8,
+        55.2,
+        70.6,
+        70.6,
+        "b"
+       ],
+       [
+        "ring",
+        355.2,
+        55.2,
+        70.6,
+        70.6,
+        "b"
+       ],
+       [
+        "ring",
+        570.6,
+        55.2,
+        70.6,
+        70.6,
+        "b"
+       ]
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "ring",
+        9.0,
+        9.0,
+        116.8,
+        116.8,
+        "r"
+       ],
+       [
+        "ring",
+        224.4,
+        9.0,
+        116.8,
+        116.8,
+        "r"
+       ],
+       [
+        "ring",
+        439.8,
+        9.0,
+        116.8,
+        116.8,
+        "r"
+       ],
+       [
+        "ring",
+        139.8,
+        55.2,
+        70.6,
+        70.6,
+        "b"
+       ],
+       [
+        "ring",
+        355.2,
+        55.2,
+        70.6,
+        70.6,
+        "b"
+       ],
+       [
+        "ring",
+        570.6,
+        55.2,
+        70.6,
+        70.6,
+        "b"
+       ],
+       [
+        "ring",
+        9.0,
+        165.8,
+        116.8,
+        116.8,
+        "g"
+       ],
+       [
+        "ring",
+        355.2,
+        212.0,
+        70.6,
+        70.6,
+        "g"
+       ],
+       [
+        "ring",
+        439.8,
+        165.8,
+        116.8,
+        116.8,
+        "g"
+       ]
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "ring",
+        9.0,
+        9.0,
+        116.8,
+        116.8,
+        "r"
+       ],
+       [
+        "ring",
+        224.4,
+        9.0,
+        116.8,
+        116.8,
+        "r"
+       ],
+       [
+        "ring",
+        439.8,
+        9.0,
+        116.8,
+        116.8,
+        "r"
+       ],
+       [
+        "ring",
+        139.8,
+        55.2,
+        70.6,
+        70.6,
+        "b"
+       ],
+       [
+        "ring",
+        355.2,
+        55.2,
+        70.6,
+        70.6,
+        "b"
+       ],
+       [
+        "ring",
+        570.6,
+        55.2,
+        70.6,
+        70.6,
+        "b"
+       ],
+       [
+        "ring",
+        9.0,
+        165.8,
+        116.8,
+        116.8,
+        "g"
+       ],
+       [
+        "ring",
+        355.2,
+        212.0,
+        70.6,
+        70.6,
+        "g"
+       ],
+       [
+        "ring",
+        439.8,
+        165.8,
+        116.8,
+        116.8,
+        "g"
+       ],
+       [
+        "ring",
+        139.8,
+        212.0,
+        70.6,
+        70.6,
+        "o"
+       ],
+       [
+        "ring",
+        224.4,
+        165.8,
+        116.8,
+        116.8,
+        "o"
+       ],
+       [
+        "ring",
+        570.6,
+        212.0,
+        70.6,
+        70.6,
+        "o"
+       ]
+      ]
+     }
+    ],
+    "boxes": [
+     "size",
+     "color"
+    ],
+    "pic": {
+     "first": true,
+     "see": []
+    }
+   },
+   "materials": "6 buttons (3 big, 3 small), 2 hoops",
+   "show": [
+    "size",
+    "color"
+   ],
+   "draw": [
+    [
+     "ring",
+     9.0,
+     9.0,
+     116.8,
+     116.8,
+     "r"
+    ],
+    [
+     "ring",
+     224.4,
+     9.0,
+     116.8,
+     116.8,
+     "r"
+    ],
+    [
+     "ring",
+     439.8,
+     9.0,
+     116.8,
+     116.8,
+     "r"
+    ],
+    [
+     "ring",
+     139.8,
+     55.2,
+     70.6,
+     70.6,
+     "b"
+    ],
+    [
+     "ring",
+     355.2,
+     55.2,
+     70.6,
+     70.6,
+     "b"
+    ],
+    [
+     "ring",
+     570.6,
+     55.2,
+     70.6,
+     70.6,
+     "b"
+    ],
+    [
+     "ring",
+     9.0,
+     165.8,
+     116.8,
+     116.8,
+     "g"
+    ],
+    [
+     "ring",
+     355.2,
+     212.0,
+     70.6,
+     70.6,
+     "g"
+    ],
+    [
+     "ring",
+     439.8,
+     165.8,
+     116.8,
+     116.8,
+     "g"
+    ],
+    [
+     "ring",
+     139.8,
+     212.0,
+     70.6,
+     70.6,
+     "o"
+    ],
+    [
+     "ring",
+     224.4,
+     165.8,
+     116.8,
+     116.8,
+     "o"
+    ],
+    [
+     "ring",
+     570.6,
+     212.0,
+     70.6,
+     70.6,
+     "o"
+    ]
+   ]
+  },
+  "exit-0": {
+   "item": "dict(wide=True, prompt=\"Sort the buttons in 2 ways. I sorted by ___. Then by ___.\", svg=stack(frame(btns([(\"round4\", RED, 1.2), (\"square2\", BLU, 0.65), (\"round2\", RED, 0.65), (\"round4\", YEL, 1.2), (\"square4\", RED, 1.2), (\"round2\", BLU, 0.65)], s=84, gap=30), pad=10), frame(btns([(\"round4\", RED, 1.2), (\"square2\", BLU, 0.65), (\"round2\", RED, 0.65), (\"round4\", YEL, 1.2), (\"square4\", RED, 1.2), (\"round2\", BLU, 0.65)], s=84, gap=30), pad=10), gap=22), work=\"\", a=\"2 ways, like size, then color. Shape or holes is right too.\")",
+   "g": {
+    "intro": "In this problem we sort the same buttons in 2 ways.",
+    "teach": "Pick 1 way, like size. Then sort the same buttons in a new way, like color.",
+    "how": [
+     "Pick a way. Sort row 1.",
+     "Say: “I sorted by ___.”",
+     "Pick a new way. Sort row 2.",
+     "Say: “Then by ___.”"
+    ],
+    "say": "The *same* buttons. / 2 ways. | I sorted by [size]. / Then by [color].",
+    "tier": "Sort real buttons in 1 way. Then say the way.",
+    "watch": "The same way 2 times. Response: “Good. Now a new way. Look at the color.”",
+    "concrete": [
+     "Give the child 6 real buttons and 2 hoops.",
+     "Sort them. Tip them out.",
+     "Sort them in a new way."
+    ],
+    "visual": [
+     "Row 1: circle the ones that go together.",
+     "Row 2: circle ones that go together in a new way."
+    ],
+    "words": "How did you sort? What is a new way?",
+    "best": [
+     {
+      "k": "objects",
+      "items": [
+       {
+        "kind": "ball",
+        "n": 1,
+        "color": "red"
+       },
+       {
+        "kind": "ball",
+        "n": 1,
+        "color": "blue",
+        "size": "small"
+       },
+       {
+        "kind": "ball",
+        "n": 1,
+        "color": "red",
+        "size": "small"
+       },
+       {
+        "kind": "ball",
+        "n": 1,
+        "color": "yellow"
+       },
+       {
+        "kind": "ball",
+        "n": 1,
+        "color": "red"
+       },
+       {
+        "kind": "ball",
+        "n": 1,
+        "color": "blue",
+        "size": "small"
+       }
+      ],
+      "label": "Buttons"
+     },
+     {
+      "k": "sorter",
+      "items": [
+       "big red",
+       "small blue",
+       "small red",
+       "big yellow",
+       "big red",
+       "small blue"
+      ],
+      "groups": [
+       "big",
+       "small"
+      ],
+      "answers": [
+       0,
+       1,
+       1,
+       0,
+       0,
+       1
+      ]
+     },
+     {
+      "k": "datatable",
+      "cols": [
+       "Color",
+       "Size"
+      ],
+      "rows": [
+       "big red button 1",
+       "small blue button 2",
+       "small red button 3",
+       "big yellow button 4",
+       "big red button 5",
+       "small blue button 6"
+      ],
+      "data": [
+       [
+        "red",
+        "big"
+       ],
+       [
+        "blue",
+        "small"
+       ],
+       [
+        "red",
+        "small"
+       ],
+       [
+        "yellow",
+        "big"
+       ],
+       [
+        "red",
+        "big"
+       ],
+       [
+        "blue",
+        "small"
+       ]
+      ],
+      "corner": "Button"
+     }
+    ]
+   },
+   "g3": {
+    "say": "Sort the buttons. Then sort in a new way.",
+    "ask": "How did you sort? What is a new way?",
+    "right": "Any 2 ways, like size, then color.",
+    "mistake": "Sorts by color 2 times: cannot find a new way."
+   },
+   "steps": {
+    "goal": "We find: 2 ways to sort the buttons.",
+    "steps": [
+     "Row 1: I pick size. Find the big ones.",
+     "Now find the small ones.",
+     "Row 2: I pick color. Find the red ones.",
+     "So I sorted by size, then by color."
+    ],
+    "why": "The same buttons can go together in a new way.",
+    "say": [
+     "Big and small: size.",
+     "Red, blue and yellow: color.",
+     "The same buttons, 2 ways."
+    ],
+    "answer": "I sorted by size. Then I sorted by color.",
+    "note": "This is 1 answer. Shape and holes are right too.",
+    "keep": [
+     {
+      "k": "own",
+      "marks": [
+       [
+        "ring",
+        9.0,
+        9.0,
+        116.8,
+        116.8,
+        "r"
+       ],
+       [
+        "ring",
+        309.0,
+        9.0,
+        116.8,
+        116.8,
+        "r"
+       ],
+       [
+        "ring",
+        439.8,
+        9.0,
+        116.8,
+        116.8,
+        "r"
+       ]
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "ring",
+        9.0,
+        9.0,
+        116.8,
+        116.8,
+        "r"
+       ],
+       [
+        "ring",
+        309.0,
+        9.0,
+        116.8,
+        116.8,
+        "r"
+       ],
+       [
+        "ring",
+        439.8,
+        9.0,
+        116.8,
+        116.8,
+        "r"
+       ],
+       [
+        "ring",
+        139.8,
+        55.2,
+        70.6,
+        70.6,
+        "b"
+       ],
+       [
+        "ring",
+        224.4,
+        55.2,
+        70.6,
+        70.6,
+        "b"
+       ],
+       [
+        "ring",
+        570.6,
+        55.2,
+        70.6,
+        70.6,
+        "b"
+       ]
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "ring",
+        9.0,
+        9.0,
+        116.8,
+        116.8,
+        "r"
+       ],
+       [
+        "ring",
+        309.0,
+        9.0,
+        116.8,
+        116.8,
+        "r"
+       ],
+       [
+        "ring",
+        439.8,
+        9.0,
+        116.8,
+        116.8,
+        "r"
+       ],
+       [
+        "ring",
+        139.8,
+        55.2,
+        70.6,
+        70.6,
+        "b"
+       ],
+       [
+        "ring",
+        224.4,
+        55.2,
+        70.6,
+        70.6,
+        "b"
+       ],
+       [
+        "ring",
+        570.6,
+        55.2,
+        70.6,
+        70.6,
+        "b"
+       ],
+       [
+        "ring",
+        9.0,
+        165.8,
+        116.8,
+        116.8,
+        "r"
+       ],
+       [
+        "ring",
+        224.4,
+        212.0,
+        70.6,
+        70.6,
+        "r"
+       ],
+       [
+        "ring",
+        439.8,
+        165.8,
+        116.8,
+        116.8,
+        "r"
+       ]
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "ring",
+        9.0,
+        9.0,
+        116.8,
+        116.8,
+        "r"
+       ],
+       [
+        "ring",
+        309.0,
+        9.0,
+        116.8,
+        116.8,
+        "r"
+       ],
+       [
+        "ring",
+        439.8,
+        9.0,
+        116.8,
+        116.8,
+        "r"
+       ],
+       [
+        "ring",
+        139.8,
+        55.2,
+        70.6,
+        70.6,
+        "b"
+       ],
+       [
+        "ring",
+        224.4,
+        55.2,
+        70.6,
+        70.6,
+        "b"
+       ],
+       [
+        "ring",
+        570.6,
+        55.2,
+        70.6,
+        70.6,
+        "b"
+       ],
+       [
+        "ring",
+        9.0,
+        165.8,
+        116.8,
+        116.8,
+        "r"
+       ],
+       [
+        "ring",
+        224.4,
+        212.0,
+        70.6,
+        70.6,
+        "r"
+       ],
+       [
+        "ring",
+        439.8,
+        165.8,
+        116.8,
+        116.8,
+        "r"
+       ],
+       [
+        "ring",
+        139.8,
+        212.0,
+        70.6,
+        70.6,
+        "b"
+       ],
+       [
+        "ring",
+        570.6,
+        212.0,
+        70.6,
+        70.6,
+        "b"
+       ],
+       [
+        "ring",
+        309.0,
+        165.8,
+        116.8,
+        116.8,
+        "g"
+       ]
+      ]
+     }
+    ],
+    "boxes": [
+     "size",
+     "color"
+    ],
+    "pic": {
+     "first": true,
+     "see": []
+    }
+   },
+   "line": "Sorts the same buttons in 2 ways and names each way.",
+   "materials": "6 buttons (3 big, 3 small), 2 hoops",
+   "show": [
+    "size",
+    "color"
+   ],
+   "draw": [
+    [
+     "ring",
+     9.0,
+     9.0,
+     116.8,
+     116.8,
+     "r"
+    ],
+    [
+     "ring",
+     309.0,
+     9.0,
+     116.8,
+     116.8,
+     "r"
+    ],
+    [
+     "ring",
+     439.8,
+     9.0,
+     116.8,
+     116.8,
+     "r"
+    ],
+    [
+     "ring",
+     139.8,
+     55.2,
+     70.6,
+     70.6,
+     "b"
+    ],
+    [
+     "ring",
+     224.4,
+     55.2,
+     70.6,
+     70.6,
+     "b"
+    ],
+    [
+     "ring",
+     570.6,
+     55.2,
+     70.6,
+     70.6,
+     "b"
+    ],
+    [
+     "ring",
+     9.0,
+     165.8,
+     116.8,
+     116.8,
+     "r"
+    ],
+    [
+     "ring",
+     224.4,
+     212.0,
+     70.6,
+     70.6,
+     "r"
+    ],
+    [
+     "ring",
+     439.8,
+     165.8,
+     116.8,
+     116.8,
+     "r"
+    ],
+    [
+     "ring",
+     139.8,
+     212.0,
+     70.6,
+     70.6,
+     "b"
+    ],
+    [
+     "ring",
+     570.6,
+     212.0,
+     70.6,
+     70.6,
+     "b"
+    ],
+    [
+     "ring",
+     309.0,
+     165.8,
+     116.8,
+     116.8,
+     "g"
+    ]
+   ]
+  }
+ }
+}

@@ -1,0 +1,609 @@
+{
+ "id": "K_Sort_2D_shapes",
+ "module": "k_sort_2d_shapes",
+ "gap": "The goal is to sort and say the rule. The Exit did not ask for the rule, and no I Do circled it.",
+ "new": {
+  "ido-1": {
+   "item": "dict(wide=True, prompt=\"Sort the shapes. Write the letters. Circle the rule.\", svg=sortpic([(\"circle\", \"green\"), (SQ_T, \"purple\"), (SQUARE, \"orange\"), (\"circle\", \"pink\"), (TRI, \"yellow\")], [\"circles\", \"squares\"], wide=True), work='<p class=\"frame\"><span class=\"pick\">by color</span> <span class=\"pick\">by shape</span></p>', a=\"circles: A, D · squares: B, C · E is in no group · by shape\", notes=\"Name each shape. Circles: A, D. Squares: B, C. E is a triangle: no group. Look at the colors: they are mixed. So the rule is by shape.\")",
+   "g": {
+    "intro": "In this problem we sort shapes and say the rule.",
+    "teach": "Circles: A, D. Squares: B, C. A turned square is still a square. The colors are mixed, so the rule is by shape.",
+    "how": [
+     "Name each shape. Circles: A, D. Squares: B, C.",
+     "E is a triangle: no group.",
+     "Look at the colors in each group: mixed.",
+     "The shapes are the same. Circle by shape."
+    ],
+    "say": "Circles: [A], [D]. / Squares: [B], [C]. / E is in [no group]. | My *rule* is / [by shape].",
+    "tier": "Fewer: sort A and B only. Say the name first.",
+    "watch": "Leaving B out. Response: “Turn it back. Is it a square now?”",
+    "concrete": [
+     "Put out 2 hoops: circles and squares.",
+     "Name each tile. Drop it in its hoop.",
+     "Ask: “Same color or same shape?” Say the rule."
+    ],
+    "visual": [
+     "Write A and D in circles, B and C in squares.",
+     "Leave E outside.",
+     "Circle by shape."
+    ],
+    "words": "What is the same in each group? That is my rule.",
+    "best": [
+     {
+      "k": "sorter",
+      "items": [
+       "A circle",
+       "B square",
+       "C square",
+       "D circle",
+       "E triangle"
+      ],
+      "groups": [
+       "circles",
+       "squares"
+      ]
+     },
+     {
+      "k": "shapes2d",
+      "shapes": [
+       "circle",
+       {
+        "name": "square",
+        "rotate": 20
+       },
+       "square",
+       "circle",
+       "triangle"
+      ],
+      "show": [
+       "sides"
+      ]
+     },
+     {
+      "k": "patternblocks",
+      "job": "sort",
+      "items": [
+       {
+        "n": "circle",
+        "l": "A"
+       },
+       {
+        "n": "square",
+        "l": "B",
+        "r": 45
+       },
+       {
+        "n": "square",
+        "l": "C"
+       },
+       {
+        "n": "circle",
+        "l": "D"
+       },
+       {
+        "n": "triangle",
+        "l": "E"
+       }
+      ],
+      "groups": [
+       {
+        "t": "circles",
+        "l": [
+         "A",
+         "D"
+        ]
+       },
+       {
+        "t": "squares",
+        "l": [
+         "B",
+         "C"
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   "g3": {
+    "say": "I sort the shapes. Then I say my rule.",
+    "ask": "What is the same in each group? What is my rule?",
+    "right": "circles: A, D · squares: B, C · by shape",
+    "mistake": "Says by color: does not check the colors in each group."
+   },
+   "steps": {
+    "goal": "We find: the 2 groups and the rule.",
+    "steps": [
+     "A and D are round. They are circles. Write A, D.",
+     "B and C have 4 sides, all the same. They are squares. Write B, C.",
+     "E is a triangle. It is in no group.",
+     "Look at the colors in each group. They are mixed. The rule is not color.",
+     "So the rule is by shape. Circle by shape."
+    ],
+    "why": "Each group has 1 shape and different colors.",
+    "say": [
+     "Circles: A, D.",
+     "Squares: B, C.",
+     "E is in no group.",
+     "My rule is by shape."
+    ],
+    "answer": "Circles: A, D. Squares: B, C. E is in no group. The rule is by shape.",
+    "keep": [
+     {
+      "k": "own",
+      "marks": [
+       [
+        "ring",
+        13,
+        35,
+        120,
+        112,
+        "r"
+       ],
+       [
+        "ring",
+        13,
+        185,
+        120,
+        112,
+        "r"
+       ],
+       [
+        "t",
+        591,
+        172,
+        "A D",
+        "b",
+        56
+       ]
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "ring",
+        159,
+        35,
+        120,
+        112,
+        "r"
+       ],
+       [
+        "ring",
+        305,
+        35,
+        120,
+        112,
+        "r"
+       ],
+       [
+        "t",
+        591,
+        172,
+        "A D",
+        "b",
+        56
+       ],
+       [
+        "t",
+        847,
+        172,
+        "B C",
+        "b",
+        56
+       ]
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "ring",
+        159,
+        185,
+        120,
+        112,
+        "r"
+       ],
+       [
+        "t",
+        591,
+        172,
+        "A D",
+        "b",
+        56
+       ],
+       [
+        "t",
+        847,
+        172,
+        "B C",
+        "b",
+        56
+       ]
+      ]
+     },
+     [
+      {
+       "k": "own",
+       "marks": [
+        [
+         "t",
+         591,
+         172,
+         "A D",
+         "b",
+         56
+        ],
+        [
+         "t",
+         847,
+         172,
+         "B C",
+         "b",
+         56
+        ]
+       ],
+       "h": 200
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "opt",
+         [
+          "by color",
+          "by shape"
+         ]
+        ]
+       ]
+      }
+     ],
+     [
+      {
+       "k": "own",
+       "marks": [
+        [
+         "t",
+         591,
+         172,
+         "A D",
+         "b",
+         56
+        ],
+        [
+         "t",
+         847,
+         172,
+         "B C",
+         "b",
+         56
+        ]
+       ],
+       "h": 200
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "eq",
+         "Rule: {b:by shape}",
+         36
+        ]
+       ]
+      }
+     ]
+    ],
+    "pic": {
+     "first": true,
+     "see": []
+    }
+   },
+   "materials": "2 hoops, shape tiles: 2 circles, 2 squares, 1 triangle",
+   "pick": [
+    1
+   ],
+   "draw": [
+    [
+     "t",
+     591,
+     172,
+     "A D",
+     "r",
+     56
+    ],
+    [
+     "t",
+     847,
+     172,
+     "B C",
+     "r",
+     56
+    ]
+   ]
+  },
+  "exit-0": {
+   "item": "dict(wide=True, prompt=\"Sort the shapes. Write the letters. Circle the rule.\", svg=svg.side_by_side(pics([(DIA, \"pink\"), (TRI, \"blue\"), (SQUARE, \"yellow\"), (TRI_R, \"green\")], size=100, per=2, letters=True, box=None, write=False, gap=46), hoops([\"triangles\", \"squares\"], w=230, h=250, gap=26, write=False), gap=30).replace(\"<svg \", '<svg data-write=\"1\" ', 1), work='<p class=\"frame\"><span class=\"pick\">by color</span> <span class=\"pick\">by shape</span></p>', a=\"triangles: B, D · squares: A, C · by shape\")",
+   "g": {
+    "intro": "In this problem we sort triangles and squares and circle the rule.",
+    "teach": "Triangles have 3 sides. Squares have 4 sides, all the same, in any turn. The colors are mixed, so the rule is by shape.",
+    "how": [
+     "Count the sides of each shape.",
+     "Triangles: B, D. Squares: A, C.",
+     "Look at the colors in each group: mixed.",
+     "Circle by shape."
+    ],
+    "say": "Triangles: [B], [D]. / Squares: [A], [C]. | My *rule* is / [by shape].",
+    "tier": "Sort first. Then ask for the rule.",
+    "watch": "Leaving out A (a turned square). Response: “Count the sides. Are they all the same?”",
+    "concrete": [
+     "Put out 2 hoops: triangles and squares.",
+     "Count the sides of each tile. Drop it in its hoop.",
+     "Say the rule."
+    ],
+    "visual": [
+     "Point to each shape. Count its sides.",
+     "Write each letter in its group.",
+     "Circle the rule."
+    ],
+    "words": "Where does it go? What is your rule?",
+    "best": [
+     {
+      "k": "sorter",
+      "items": [
+       "A square",
+       "B triangle",
+       "C square",
+       "D triangle"
+      ],
+      "groups": [
+       "triangles",
+       "squares"
+      ]
+     },
+     {
+      "k": "shapes2d",
+      "shapes": [
+       {
+        "name": "square",
+        "rotate": 45
+       },
+       "triangle",
+       "square",
+       "right triangle"
+      ],
+      "show": [
+       "sides"
+      ]
+     },
+     {
+      "k": "patternblocks",
+      "job": "sort",
+      "items": [
+       {
+        "n": "square",
+        "l": "A",
+        "r": 45
+       },
+       {
+        "n": "triangle",
+        "l": "B"
+       },
+       {
+        "n": "square",
+        "l": "C"
+       },
+       {
+        "n": "corner triangle",
+        "l": "D"
+       }
+      ],
+      "groups": [
+       {
+        "t": "triangles",
+        "l": [
+         "B",
+         "D"
+        ]
+       },
+       {
+        "t": "squares",
+        "l": [
+         "A",
+         "C"
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   "g3": {
+    "say": "Show me what you learned today.",
+    "ask": "Which letters go in each group? What is the rule?",
+    "right": "triangles: B, D · squares: A, C · by shape",
+    "mistake": "Leaves out A: thinks a turned square is not a square."
+   },
+   "steps": {
+    "goal": "We find: the 2 groups and the rule.",
+    "steps": [
+     "B and D have 3 sides. They are triangles. Write B, D.",
+     "A and C have 4 sides, all the same. They are squares. Write A, C.",
+     "Look at the colors in each group. They are mixed. The rule is not color.",
+     "So the rule is by shape. Circle by shape."
+    ],
+    "why": "Each group has 1 shape and different colors.",
+    "say": [
+     "Triangles: B, D.",
+     "Squares: A, C.",
+     "My rule is by shape."
+    ],
+    "answer": "Triangles: B, D. Squares: A, C. The rule is by shape.",
+    "keep": [
+     {
+      "k": "own",
+      "marks": [
+       [
+        "ring",
+        159,
+        35,
+        120,
+        112,
+        "r"
+       ],
+       [
+        "ring",
+        159,
+        185,
+        120,
+        112,
+        "r"
+       ],
+       [
+        "t",
+        445,
+        172,
+        "B D",
+        "b",
+        56
+       ]
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "ring",
+        13,
+        35,
+        120,
+        112,
+        "r"
+       ],
+       [
+        "ring",
+        13,
+        185,
+        120,
+        112,
+        "r"
+       ],
+       [
+        "t",
+        445,
+        172,
+        "B D",
+        "b",
+        56
+       ],
+       [
+        "t",
+        701,
+        172,
+        "A C",
+        "b",
+        56
+       ]
+      ]
+     },
+     [
+      {
+       "k": "own",
+       "marks": [
+        [
+         "t",
+         445,
+         172,
+         "B D",
+         "b",
+         56
+        ],
+        [
+         "t",
+         701,
+         172,
+         "A C",
+         "b",
+         56
+        ]
+       ],
+       "h": 200
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "opt",
+         [
+          "by color",
+          "by shape"
+         ]
+        ]
+       ]
+      }
+     ],
+     [
+      {
+       "k": "own",
+       "marks": [
+        [
+         "t",
+         445,
+         172,
+         "B D",
+         "b",
+         56
+        ],
+        [
+         "t",
+         701,
+         172,
+         "A C",
+         "b",
+         56
+        ]
+       ],
+       "h": 200
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "eq",
+         "Rule: {b:by shape}",
+         36
+        ]
+       ]
+      }
+     ]
+    ],
+    "pic": {
+     "first": true,
+     "see": []
+    }
+   },
+   "line": "Sorts shapes in any turn, and knows the rule is by shape.",
+   "materials": "2 hoops, shape tiles: 2 triangles, 2 squares",
+   "pick": [
+    1
+   ],
+   "draw": [
+    [
+     "t",
+     445,
+     172,
+     "B D",
+     "r",
+     56
+    ],
+    [
+     "t",
+     701,
+     172,
+     "A C",
+     "r",
+     56
+    ]
+   ]
+  }
+ }
+}

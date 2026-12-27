@@ -157,10 +157,10 @@
   {
    "n": 18,
    "say": "Show me what you learned today on your own.",
-   "ask": "What is 13 − 7?",
+   "ask": "How many tally marks for water?",
    "look_for": {
-    "right": "13 − 7 = 6 more",
-    "mistake": "Writes 20, adding."
+    "right": "water 13, juice 5; 8 more",
+    "mistake": "Writes 18 more: adds the totals."
    }
   },
   {

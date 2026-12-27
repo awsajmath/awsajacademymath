@@ -166,10 +166,10 @@
   {
    "n": 19,
    "say": "Show me what you learned today on your own.",
-   "ask": "What number is the pointer on?",
+   "ask": "Which 2 numbers is the pointer between?",
    "look_for": {
-    "right": "6 kg",
-    "mistake": "Reads the mark next to the pointer."
+    "right": "13 kg",
+    "mistake": "Writes 12 kg: reads the number before the pointer."
    }
   },
   {

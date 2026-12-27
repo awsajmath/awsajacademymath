@@ -66,11 +66,11 @@
   },
   {
    "n": 8,
-   "say": "First I multiply. Then I subtract. The money starts at QR 20.",
-   "ask": "What do all 3 bags cost?",
+   "say": "First all the dates: 15. Then I take away 2. Now I check: 13 is less than 15. It makes sense.",
+   "ask": "She eats some dates. Must the answer be more or less than 15?",
    "look_for": {
-    "right": "QR 12. 13 dates and QR 8 are left.",
-    "mistake": "Writes 20 − 4 = 16: pays for only 1 bag."
+    "right": "15 − 2 = 13 dates. It makes sense.",
+    "mistake": "Writes 17: adds the 2 dates. 17 is more than the start."
    }
   },
   {
@@ -148,10 +148,10 @@
   {
    "n": 17,
    "say": "Do the exit ticket on your own.",
-   "ask": "How many dates are there in all?",
+   "ask": "How many pens were there at the start?",
    "look_for": {
-    "right": "1: 17 dates · 2: QR 16",
-    "mistake": "Writes QR 23 for 2: takes away only 1 pen."
+    "right": "1: 17 dates · 2: does not make sense. There were 45 pens at the start.",
+    "mistake": "Circles “makes sense”: adds the 6 pens, 45 + 6 = 51."
    }
   },
   {

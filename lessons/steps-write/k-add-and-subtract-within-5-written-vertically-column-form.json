@@ -645,20 +645,20 @@
   "fill": ["3"]
  },
  "exit-0": {
-  "goal": "We find: 4 + 1.",
+  "goal": "We find: 4 + 1 and 3 − 2.",
   "steps": [
-   "Count the first group: 4 cookies. Find the 4.",
-   "Then there is 1 more cookie. Find + 1.",
-   "Start at 4. Count on 1.",
-   "So 4 + 1 = 5. Write 5."
+   "The sign is +. Count 4 cookies and 1 more: 1, 2, 3, 4, 5. Write 5.",
+   "The sign is −. 3 marbles. 2 are crossed out. 1 is left.",
+   "So 3 − 2 = 1. Write 1."
   ],
-  "why": "4 cookies and 1 more make 5 cookies.",
+  "why": "+ makes it more. − makes it less.",
   "say": [
-   "Start at 4.",
-   "Count on 1.",
-   "4 + 1 = 5."
+   "4 add 1 is 5.",
+   "3 take away 2 is 1."
   ],
-  "answer": "4 + 1 = 5."
+  "answer": "4 + 1 = 5 and 3 − 2 = 1.",
+  "keep": [{"k": "own", "marks": [["t", 36, 36, "1", "w", 26], ["t", 106, 36, "2", "w", 26], ["t", 176, 36, "3", "w", 26], ["t", 246, 36, "4", "w", 26], ["t", 346, 36, "5", "w", 26], ["t", 218, 280, "5", "b", 44]]}, {"k": "own", "marks": [["t", 218, 280, "5", "b", 44], ["ring", 482, 8, 56, 56, "b"]]}, {"k": "own", "marks": [["t", 218, 280, "5", "b", 44], ["t", 605, 280, "1", "b", 44]]}],
+  "pic": {"first": true, "see": []}
  },
  "youdo-8": {
   "asks": {"n": 4, "1": "How many more does 2 need for 5?"},

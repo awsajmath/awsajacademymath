@@ -1,0 +1,170 @@
+{
+ "id": "G5_Formulae",
+ "module": "g5_formulae",
+ "gap": "The goal is to say what each letter represents, then substitute. The Exit never asked what a letter represents, and used the same formula as I Do 3.",
+ "new": {
+  "exit-1": {
+   "item": "dict(wide=True, prompt=\"A boat costs c = 8h + 5 riyals for h hours. Circle what c represents. Find c when h = 6.\", work=mc([\"the hours\",\"the cost\",\"the boats\"])+AN(fr(\"c = {B}\"),\"53\"), a=\"b) the cost; 53\", multistep=True)",
+   "g": {
+    "intro": "In this problem we say what c represents. Then we substitute.",
+    "teach": "c represents the cost. h represents the hours. When h = 6, c = 8 × 6 + 5 = 53.",
+    "how": [
+     "c is what we pay: the cost. Circle b).",
+     "h = 6, so 8h is 8 × 6 = 48.",
+     "48 + 5 = 53."
+    ],
+    "say": "c *represents* the [cost]. / h represents the hours. | 8 × 6 = [48]. / [48] + 5 = [53]. / c = [53].",
+    "tier": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+    "watch": "Writing 19 (8 + 6 + 5). Response: “8h means 8 × h.”",
+    "concrete": [
+     "Make 6 groups of 8 counters (h = 6): 48.",
+     "Put 5 more counters to the side, once: 53."
+    ],
+    "visual": [
+     "Bar model: 6 equal parts of 8, then 1 part of 5.",
+     "c = 8 × 6 + 5 = 53."
+    ],
+    "words": "What does c stand for? What does h stand for?",
+    "best": [
+     {
+      "k": "ruletable",
+      "rule": "× 8 + 5",
+      "inputs": [
+       1,
+       2,
+       6
+      ]
+     },
+     {
+      "k": "functionmachine",
+      "input": 6,
+      "rules": [
+       "× 8",
+       "+ 5"
+      ],
+      "output": "?",
+      "answer": 53
+     },
+     {
+      "k": "barmodel",
+      "mode": "partwhole",
+      "parts": [
+       48,
+       5
+      ],
+      "whole": "?",
+      "answer": 53
+     }
+    ]
+   },
+   "g3": {
+    "ask": "What does c represent? What is 8 × 6?",
+    "right": "1: 2k + 3 · 2: b) the cost; 53",
+    "mistake": "Writes 88 for 2: adds 6 + 5 first, then multiplies by 8."
+   },
+   "steps": {
+    "goal": "We find: what c represents, and c when h = 6.",
+    "steps": [
+     "Read it again. h is the hours. c is what the boat costs. Circle b).",
+     "8h means 8 × h. Put in h = 6: 8 × 6 = 48.",
+     "Then add 5. Work out 48 + 5.",
+     "So c represents the cost, and c = 48 + 5 = 53."
+    ],
+    "why": "Each letter stands for a number. When we know h, we can find c.",
+    "say": [
+     "c is the cost.",
+     "8 × 6 = 48.",
+     "c = 53."
+    ],
+    "answer": "b) the cost. c = 53.",
+    "keep": [
+     {
+      "k": "tab",
+      "head": [
+       "letter",
+       "represents"
+      ],
+      "rows": [
+       [
+        "c",
+        "the cost"
+       ],
+       [
+        "h",
+        "the hours"
+       ]
+      ]
+     },
+     {
+      "k": "mach",
+      "in": "6",
+      "ops": [
+       "× 8",
+       "+ 5"
+      ],
+      "out": "?",
+      "mid": [
+       "48"
+      ]
+     },
+     [
+      {
+       "k": "mach",
+       "in": "6",
+       "ops": [
+        "× 8",
+        "+ 5"
+       ],
+       "out": "?",
+       "mid": [
+        "48"
+       ],
+       "h": 230
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "48 + 5 = ?"
+       ],
+       "size": 34
+      }
+     ],
+     [
+      {
+       "k": "mach",
+       "in": "6",
+       "ops": [
+        "× 8",
+        "+ 5"
+       ],
+       "out": "53",
+       "mid": [
+        "48"
+       ],
+       "h": 230
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "eq",
+         "c = {b:53}",
+         34
+        ]
+       ]
+      }
+     ]
+    ],
+    "pic": {
+     "first": true,
+     "see": []
+    }
+   },
+   "pick": [
+    1
+   ],
+   "line": "Knows c is the cost. 8 × 6 + 5 = 53.",
+   "materials": "53 counters"
+  }
+ }
+}

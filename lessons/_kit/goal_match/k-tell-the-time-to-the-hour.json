@@ -1,0 +1,153 @@
+{
+ "id": "K_Tell_the_time_to_the_hour",
+ "module": "k_tell_the_time_to_the_hour",
+ "gap": "The goal says tell the time and draw the hands. The Exit never asked students to draw.",
+ "new": {
+  "exit-0": {
+   "item": "dict(wide=True, prompt=\"What time is it? Draw 11 o’clock on the empty clock.\", svg=__import__('defs._yb24', fromlist=['hstack']).hstack(clk(7, 0), blank(), gap=60, write=True), work=fr(\"It is {B} o’clock.\"), a=\"7 · Long hand to 12, short hand to 11.\")",
+   "g": {
+    "intro": "In this problem we read a clock. Then we draw the hands for 11 o’clock.",
+    "teach": "At o’clock the long hand is on 12. The short hand is on the hour.",
+    "how": [
+     "Read the short hand: 7. Write 7.",
+     "Empty clock: draw the long hand to 12.",
+     "Draw the short hand to 11."
+    ],
+    "say": "The *short hand* tells the hour. / It is [7] o’clock. | Long hand to [12]. / Short hand to [11].",
+    "tier": "The long hand to 12 first. Then the short hand.",
+    "watch": "Drawing the long hand to 11. Response: “O’clock: where does the long hand go?”",
+    "concrete": [
+     "Set a teaching clock to match the slide. Read it.",
+     "Turn the long hand to 12.",
+     "Turn the short hand to 11."
+    ],
+    "visual": [
+     "Point to the short hand on the first clock.",
+     "On the empty clock, draw a long line to 12.",
+     "Draw a short line to 11."
+    ],
+    "words": "Where is the short hand? Where does the long hand go?",
+    "best": [
+     {
+      "k": "clock",
+      "time": "7:00"
+     },
+     {
+      "k": "clock",
+      "time": "11:00"
+     },
+     {
+      "k": "numbertrack",
+      "from": 1,
+      "to": 12,
+      "marker": 7
+     }
+    ]
+   },
+   "g3": {
+    "say": "Show me what you learned today.",
+    "ask": "What time is it? Where do the hands go?",
+    "right": "7 o’clock · long hand to 12, short hand to 11",
+    "mistake": "Draws the long hand to 11 and the short hand to 12."
+   },
+   "steps": {
+    "goal": "We find: the time, and the hands for 11 o’clock.",
+    "steps": [
+     "First clock: the long hand is on 12. That means o’clock.",
+     "The short hand is on 7. It is 7 o’clock.",
+     "Empty clock: draw the long hand to 12.",
+     "So draw the short hand to 11. It is 11 o’clock."
+    ],
+    "why": "The long hand on 12 means o’clock. The short hand shows the hour.",
+    "say": [
+     "It is 7 o’clock.",
+     "Long hand to 12.",
+     "Short hand to 11."
+    ],
+    "answer": "7 o’clock. For 11 o’clock: long hand to 12, short hand to 11.",
+    "keep": [
+     {
+      "k": "own",
+      "marks": [
+       [
+        "ring",
+        82,
+        10,
+        36,
+        32,
+        "r"
+       ]
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "ring",
+        44,
+        140,
+        30,
+        30,
+        "b"
+       ]
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "paint",
+        "M357 100V38H363V100Z",
+        "r",
+        1
+       ]
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "paint",
+        "M357 100V38H363V100Z",
+        "r",
+        1
+       ],
+       [
+        "paint",
+        "M356 102L335.5 66L342.5 62L364 98Z",
+        "b",
+        1
+       ]
+      ]
+     }
+    ],
+    "pic": {
+     "first": true,
+     "see": []
+    }
+   },
+   "line": "Reads 7 o’clock and draws 11 o’clock.",
+   "materials": "1 teaching clock",
+   "draw": [
+    [
+     "hand",
+     360,
+     100,
+     360,
+     38,
+     "r",
+     6
+    ],
+    [
+     "hand",
+     360,
+     100,
+     339,
+     64,
+     "b",
+     9
+    ]
+   ]
+  }
+ }
+}

@@ -27,6 +27,9 @@
   "78c040978d": "Fewer: add 2 bars first, 8 + 6 = 14. Then add the next bar.",
   "7d197e98eb": "Choice of 2: show only Tuesday and Wednesday. Ask, which bar is taller?",
   "073d62bb26": "Show 2 answers: 1 that works and 1 that does not. Ask, which one works? Then find 1 more.",
-  "d9eb4ad538": "Show 2 answers: 1 that works and 1 that does not. Ask, which one works? Then find 1 more."
+  "d9eb4ad538": "Show 2 answers: 1 that works and 1 that does not. Ask, which one works? Then find 1 more.",
+  "de9f9d1ce7": "Smaller: read the car bar only: 8. Then find halfway between 4 and 6 on a number line.",
+  "644bd810df": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "103f2b07c7": "Smaller: read the bird bar first (2). Lay a ruler across from the top."
  }
 }

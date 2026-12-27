@@ -84,11 +84,11 @@
   },
   {
    "n": 10,
-   "say": "4 feet is 4 groups of 12 inches, then add 8 inches.",
-   "ask": "How tall is Omar in inches?",
+   "say": "2 inches is about 5 cm. Count the 5s, then count in 2s.",
+   "ask": "Do we need more inches or fewer inches than cm?",
    "look_for": {
-    "right": "56 inches",
-    "mistake": "Writes 48: forgets the 8 inches."
+    "right": "12 inches",
+    "mistake": "Writes 75: multiplies 30 by 2.5."
    }
   },
   {
@@ -147,11 +147,11 @@
   },
   {
    "n": 17,
-   "say": "Each foot is 12 inches, so multiply 12 by 3.",
-   "ask": "What is 3 × 12?",
+   "say": "1 mile is about 1.6 km. Count 3 groups.",
+   "ask": "What is 1.6 + 1.6 + 1.6?",
    "look_for": {
-    "right": "36 inches",
-    "mistake": "Writes 15 inches: adds 3 + 12 instead of multiplying."
+    "right": "4.8 km",
+    "mistake": "Writes 4.6: adds 3 and 1.6."
    }
   },
   {
@@ -186,17 +186,17 @@
    "say": "Mark your own work with a colored pen.",
    "ask": "What did you get for each problem?",
    "look_for": {
-    "right": "1: 5 cm · 2: 11 lb · 3: 36 inches · 4: 8 inches · 5: c) 8.8 lb · 6: 5 inches is about 12.5 cm · 6 inches is about 15 cm · 7 inches is about 17.5 cm. 4 inches is 10 cm. 8 inches is 20 cm.",
+    "right": "1: 5 cm · 2: 11 lb · 3: 4.8 km · 4: 8 inches · 5: c) 8.8 lb · 6: 5 inches is about 12.5 cm · 6 inches is about 15 cm · 7 inches is about 17.5 cm. 4 inches is 10 cm. 8 inches is 20 cm.",
     "mistake": "4: writes 50 inches: multiplies 20 by 2.5 instead of dividing."
    }
   },
   {
    "n": 22,
    "say": "Work alone and show me what you learned today.",
-   "ask": "About how many cm is 8 inches?",
+   "ask": "About how many inches is 35 cm?",
    "look_for": {
-    "right": "1: 20 cm · 2: 4.4 lb",
-    "mistake": "Writes 10.5: adds 2.5 instead of multiplying."
+    "right": "1: 14 inches · 2: 4.4 lb",
+    "mistake": "Writes 87.5: multiplies 35 by 2.5."
    }
   },
   {

@@ -1,0 +1,236 @@
+{
+ "id": "K_20_30_40_and_50",
+ "module": "k_20_30_40_and_50",
+ "gap": "We Do 5 compared 19 and 20. That is not the goal, and no I Do shows it.",
+ "new": {
+  "wedo-4": {
+   "item": "dict(prompt=\"Hamad has 2 tens. He wants to make 40. How many more tens? How do you know?\", svg=tfn(20, cell=26, per=2, frames=4), work=AN(fr(\"{B} more tens\"), \"2\"), a=\"2 more tens. 40 is 4 tens.\", notes=\"ASK: 'How many tens are in 40?' (4). 'How many does Hamad have?' (2).\")",
+   "g": {
+    "intro": "In this problem we find how many more tens make 40.",
+    "teach": "40 is 4 tens. Hamad has 2 tens, so 2 more tens make 40.",
+    "how": [
+     "Count the full frames: 2 tens.",
+     "40 is 4 tens. Count the empty frames: 2.",
+     "Write 2 more tens."
+    ],
+    "say": "40 is *4 tens*. | Hamad has [2] tens. / He needs [2] more tens.",
+    "tier": "Smaller: he has 1 ten and wants 20. How many more tens?",
+    "watch": "Writing 20 (counts the counters). Response: “How many full frames do we need?”",
+    "concrete": [
+     "Lay 2 rods. Say: 10, 20.",
+     "Add 1 rod at a time: 30, 40.",
+     "Count the new rods: 2."
+    ],
+    "visual": [
+     "Point to the 2 full frames: 10, 20.",
+     "Point to the 2 empty frames: 30, 40.",
+     "Fill 1 frame at a time."
+    ],
+    "words": "How many tens are in 40? How many does Hamad have?",
+    "best": [
+     {
+      "k": "tenframe",
+      "count": 20,
+      "frames": 4
+     },
+     {
+      "k": "bundles",
+      "tens": 4,
+      "ones": 0
+     },
+     {
+      "k": "numberline",
+      "from": 0,
+      "to": 50,
+      "step": 10,
+      "labels": "all",
+      "marks": [
+       20,
+       40
+      ]
+     }
+    ]
+   },
+   "g3": {
+    "say": "Tell your partner how you know.",
+    "ask": "How many tens are in 40?",
+    "right": "2 more tens. 40 is 4 tens.",
+    "mistake": "Writes 4: counts all the tens, not the new ones."
+   },
+   "steps": {
+    "goal": "We find: how many more tens make 40.",
+    "steps": [
+     "Count the full frames: 2 tens. That is 20.",
+     "Fill 1 more frame: 30.",
+     "Fill 1 more frame: 40.",
+     "So 2 more tens make 40."
+    ],
+    "why": "40 is 4 tens. 2 tens and 2 tens make 4 tens.",
+    "say": [
+     "40 is 4 tens.",
+     "2 more tens make 40."
+    ],
+    "answer": "2 more tens. 40 is 4 tens.",
+    "keep": [
+     {
+      "k": "gk",
+      "p": [
+       [
+        "row",
+        [
+         "tf",
+         10
+        ],
+        [
+         "tf",
+         10
+        ],
+        {
+         "gap": 18
+        }
+       ],
+       [
+        "row",
+        [
+         "tf",
+         0
+        ],
+        [
+         "tf",
+         0
+        ],
+        {
+         "gap": 18
+        }
+       ],
+       [
+        "eq",
+        "20",
+        38
+       ]
+      ]
+     },
+     {
+      "k": "gk",
+      "p": [
+       [
+        "row",
+        [
+         "tf",
+         10
+        ],
+        [
+         "tf",
+         10
+        ],
+        {
+         "gap": 18
+        }
+       ],
+       [
+        "row",
+        [
+         "tf",
+         10
+        ],
+        [
+         "tf",
+         0
+        ],
+        {
+         "gap": 18
+        }
+       ],
+       [
+        "eq",
+        "30",
+        38
+       ]
+      ]
+     },
+     {
+      "k": "gk",
+      "p": [
+       [
+        "row",
+        [
+         "tf",
+         10
+        ],
+        [
+         "tf",
+         10
+        ],
+        {
+         "gap": 18
+        }
+       ],
+       [
+        "row",
+        [
+         "tf",
+         10
+        ],
+        [
+         "tf",
+         10
+        ],
+        {
+         "gap": 18
+        }
+       ],
+       [
+        "eq",
+        "40",
+        38
+       ]
+      ]
+     },
+     {
+      "k": "gk",
+      "p": [
+       [
+        "row",
+        [
+         "tf",
+         10
+        ],
+        [
+         "tf",
+         10
+        ],
+        {
+         "gap": 18
+        }
+       ],
+       [
+        "row",
+        [
+         "tf",
+         10
+        ],
+        [
+         "tf",
+         10
+        ],
+        {
+         "gap": 18
+        }
+       ],
+       [
+        "eq",
+        "{b:2} more tens make 40",
+        38
+       ]
+      ]
+     }
+    ],
+    "pic": {
+     "first": true,
+     "see": []
+    }
+   },
+   "materials": "4 ten rods"
+  }
+ }
+}

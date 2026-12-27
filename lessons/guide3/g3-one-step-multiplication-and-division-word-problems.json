@@ -57,11 +57,11 @@
   },
   {
    "n": 7,
-   "say": "I read, circle, draw, write and solve.",
-   "ask": "How many bags, and how many in each bag?",
+   "say": "I look for the total. In story 1, I do not know it: multiply. In story 2, I know it: divide.",
+   "ask": "Do we know the total?",
    "look_for": {
-    "right": "4 × 5 = 20 dates",
-    "mistake": "Writes 4 + 5 = 9."
+    "right": "1: 4 × 5 = 20 dates · 2: 27 ÷ 3 = 9 pens each",
+    "mistake": "Multiplies in story 2: does not see that 27 is the total."
    }
   },
   {
@@ -93,11 +93,11 @@
   },
   {
    "n": 11,
-   "say": "An array is equal groups.",
-   "ask": "How many rows, and how many in each?",
+   "say": "Share 20 crayons between 5.",
+   "ask": "How many crayons does each friend get?",
    "look_for": {
-    "right": "5 × 6 = 30 chairs",
-    "mistake": "Writes 11: adds the rows and chairs."
+    "right": "20 ÷ 5 = 4 crayons",
+    "mistake": "Writes 100: multiplies."
    }
   },
   {
@@ -114,30 +114,21 @@
    "say": "Let's check your answers.",
    "ask": "Which bar did you draw?",
    "look_for": {
-    "right": "1: 3 × 6 = 18 dates · 2: 5 × 6 = 30 chairs · 3: 4 bags × 6 dates = 24 dates · 3 bags × 8 dates = 24 dates · 2 bags × 12 dates = 24 dates. Also 6 bags of 4 and 8 bags of 3.",
+    "right": "1: 3 × 6 = 18 dates · 2: 20 ÷ 5 = ? · ? = 4 crayons · 3: 4 bags × 6 dates = 24 dates · 3 bags × 8 dates = 24 dates · 2 bags × 12 dates = 24 dates. Also 6 bags of 4 and 8 bags of 3.",
     "mistake": "Draws one bar and adds."
    }
   },
   {
    "n": 14,
    "say": "Do the exit ticket on your own.",
-   "ask": "Is the total unknown?",
+   "ask": "Do you know the total?",
    "look_for": {
-    "right": "3 × 8 = 24 pencils",
-    "mistake": "Writes 11: adds 3 and 8."
+    "right": "1: 3 × 8 = 24 pencils · 2: 35 ÷ 5 = 7 cards each",
+    "mistake": "Writes 11 for the pencils: adds 3 and 8."
    }
   },
   {
    "n": 15,
-   "say": "Share 20 crayons between 5.",
-   "ask": "How many crayons does each friend get?",
-   "look_for": {
-    "right": "20 ÷ 5 = 4 crayons",
-    "mistake": "Writes 100: multiplies."
-   }
-  },
-  {
-   "n": 16,
    "say": "We know the total and each bag.",
    "ask": "How many bags of 3 make 18?",
    "look_for": {
@@ -146,12 +137,21 @@
    }
   },
   {
-   "n": 17,
+   "n": 16,
    "say": "We know the total and each piece.",
    "ask": "How many 5 cm pieces fit in 30 cm?",
    "look_for": {
     "right": "30 ÷ 5 = 6 pieces",
     "mistake": "Writes 150: multiplies."
+   }
+  },
+  {
+   "n": 17,
+   "say": "An array is equal groups.",
+   "ask": "How many rows, and how many in each?",
+   "look_for": {
+    "right": "5 × 6 = 30 chairs",
+    "mistake": "Writes 11: adds the rows and chairs."
    }
   },
   {

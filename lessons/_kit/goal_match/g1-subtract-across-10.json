@@ -1,0 +1,252 @@
+{
+ "id": "G1_Subtract_across_10",
+ "module": "g1_subtract_across_10",
+ "gap": "Exit 2 was 3 column sums. 2 of them did not cross 10, and no I Do shows columns.",
+ "swap": [
+  [
+   "youdo-3",
+   "youdo-4"
+  ]
+ ],
+ "new": {
+  "exit-1": {
+   "item": "dict(OLD, prompt=\"Find 12 − 7. Draw the jumps.\", svg=jl(4, 12).replace('viewBox=\"0 0 666 116\" width=\"666\" height=\"116\"', 'viewBox=\"0 -40 666 156\" width=\"666\" height=\"156\"'), work=AN(eqs(\"12 − 2 = {S}\", \"10 − {S} = {S}\"), \"10\", \"5\", \"5\"), a=\"12 − 2 = 10, 10 − 5 = 5\")",
+   "g": {
+    "intro": "In this problem we jump back to 10. Then we jump back the rest.",
+    "teach": "7 is 2 and 5. 12 − 2 = 10. 10 − 5 = 5.",
+    "how": [
+     "Break apart 7: 2 and 5.",
+     "Jump back 2 to 10.",
+     "Jump back 5 more to 5."
+    ],
+    "say": "I jump back 2 / to *get to 10*. / 7 is 2 and 5. | 12 − 2 = [10]. / 10 − 5 = [5].",
+    "tier": "Give the split: 7 is 2 and 5. Then draw the 2 jumps.",
+    "watch": "Writing 10 − 7 = 3. Response: “You took away 2. How many more?”",
+    "concrete": [
+     "Put 12 counters on 2 ten frames: 10 and 2.",
+     "Take away the 2. 10 are left.",
+     "Take 5 more from the full frame. Count what is left."
+    ],
+    "visual": [
+     "Draw a number line from 4 to 12.",
+     "Jump back 2 to 10.",
+     "Jump back 5 more. Land on 5."
+    ],
+    "words": "7 is 2 and 5. 12 − 2 = 10. 10 − 5 = 5.",
+    "best": [
+     {
+      "k": "numberline",
+      "from": 4,
+      "to": 12,
+      "step": 1,
+      "jumps": [
+       [
+        12,
+        10,
+        "−2"
+       ],
+       [
+        10,
+        5,
+        "−5"
+       ]
+      ]
+     },
+     {
+      "k": "tenframe",
+      "count": 10,
+      "frames": 2,
+      "count2": 2
+     },
+     {
+      "k": "partwhole",
+      "whole": 7,
+      "parts": [
+       2,
+       5
+      ]
+     }
+    ]
+   },
+   "g3": {
+    "say": "Show me what you learned today on your own.",
+    "ask": "What do I take away first to get to 10?",
+    "right": "1: 8 (13 − 3 = 10, 10 − 2 = 8) · 2: 12 − 2 = 10, 10 − 5 = 5",
+    "mistake": "2: writes 10 − 7 = 3, taking away all 7 again."
+   },
+   "steps": {
+    "goal": "We find: 12 − 7 = ?",
+    "steps": [
+     "7 is 2 and 5.",
+     "Start at 12. Jump back 2 to 10.",
+     "Jump back 5 more.",
+     "So 12 − 2 = 10 and 10 − 5 = 5. 12 − 7 = 5."
+    ],
+    "why": "We get to the ten first. Then we take away the rest.",
+    "say": [
+     "7 is 2 and 5.",
+     "Jump back 2 to 10.",
+     "12 − 7 = 5."
+    ],
+    "answer": "12 − 2 = 10. 10 − 5 = 5. 12 − 7 = 5.",
+    "keep": [
+     {
+      "k": "gk",
+      "p": [
+       [
+        "nl",
+        3,
+        13,
+        1,
+        {
+         "j": [],
+         "m": {
+          "12": "r"
+         },
+         "l": 1
+        }
+       ],
+       [
+        "pw",
+        "7",
+        [
+         "2",
+         "5"
+        ]
+       ]
+      ]
+     },
+     {
+      "k": "gk",
+      "p": [
+       [
+        "nl",
+        3,
+        13,
+        1,
+        {
+         "j": [
+          [
+           12,
+           10,
+           "−2"
+          ]
+         ],
+         "m": {
+          "12": "r",
+          "10": "y"
+         },
+         "l": 1
+        }
+       ]
+      ]
+     },
+     {
+      "k": "gk",
+      "p": [
+       [
+        "nl",
+        3,
+        13,
+        1,
+        {
+         "j": [
+          [
+           12,
+           10,
+           "−2",
+           0
+          ],
+          [
+           10,
+           5,
+           "−5"
+          ]
+         ],
+         "m": {
+          "12": "r",
+          "10": "y",
+          "5": "?"
+         },
+         "l": 1
+        }
+       ]
+      ]
+     },
+     {
+      "k": "gk",
+      "p": [
+       [
+        "nl",
+        3,
+        13,
+        1,
+        {
+         "j": [
+          [
+           12,
+           10,
+           "−2",
+           0
+          ],
+          [
+           10,
+           5,
+           "−5",
+           0
+          ]
+         ],
+         "m": {
+          "12": "r",
+          "10": "y",
+          "5": "b"
+         },
+         "l": 1
+        }
+       ],
+       [
+        "eq",
+        "12 − 7 = {b:5}",
+        38
+       ]
+      ]
+     }
+    ],
+    "pic": {
+     "first": true,
+     "see": []
+    }
+   },
+   "draw": [
+    [
+     "path",
+     "M632 22Q557 -4 482.5 22",
+     "r"
+    ],
+    [
+     "t",
+     557,
+     -8,
+     "−2",
+     "r",
+     30
+    ],
+    [
+     "path",
+     "M482.5 22Q295 -20 108.7 22",
+     "r"
+    ],
+    [
+     "t",
+     295,
+     -20,
+     "−5",
+     "r",
+     30
+    ]
+   ],
+   "line": "12 − 7: jumps 2 to 10, then 5 more. Lands on 5.",
+   "materials": "1 number line 4 to 12, 12 counters"
+  }
+ }
+}

@@ -175,10 +175,10 @@
   {
    "n": 20,
    "say": "Do the exit ticket on your own, then check how you feel.",
-   "ask": "What is 2/3 × 3/4?",
+   "ask": "What is 3/5 × 3/4?",
    "look_for": {
-    "right": "6/12 square units (= 1/2 )",
-    "mistake": "Writes 5/7: adds the tops and adds the bottoms."
+    "right": "9/20 square units",
+    "mistake": "Writes 6/9: adds the tops and adds the bottoms."
    }
   },
   {

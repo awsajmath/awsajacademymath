@@ -21,24 +21,24 @@
   {
    "id": "G5_Angles_in_a_triangle_missing_angles-exit-1",
    "n": 1,
-   "prompt": "Find d. Write the reason.",
+   "prompt": "Find b, then c. Circle the reason for c.",
    "kind": "text",
-   "answer_line": "d = ⟦62⟧ ° because angles on a straight ___ add to 180°.",
-   "read_aloud": "Say: \"Find d. Write the reason.\" Point to the picture.",
+   "answer_line": "b = ⟦65⟧ °   c = ⟦60⟧ °\nstraight line triangle",
+   "read_aloud": "Say: \"Find b, then c. Circle the reason for c.\" Point to the picture.",
    "ccss": "4.MD.C.7",
    "source_lesson": {
     "title": "Angles in a triangle - missing angles",
     "url": "lessons/g5-angles-in-a-triangle-missing-angles/",
     "problem": "Exit 1"
    },
-   "answer": "d = 62°; line",
-   "answer_full": "d = 62°; line",
-   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 392 190\" width=\"392\" height=\"190\"><line x1=\"366.0\" y1=\"164.1\" x2=\"26.0\" y2=\"164.1\" stroke=\"#222\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"196.0\" y1=\"164.1\" x2=\"122.6\" y2=\"26.0\" stroke=\"#222\" stroke-width=\"5\" stroke-linecap=\"round\"/><g transform=\"translate(196.0,164.1)\"><path d=\"M40.0,0.0 A40,40 0 0 0 -18.8,-35.3\" fill=\"none\" stroke=\"#2f6fd1\" stroke-width=\"3.4\"/><path d=\"M-26.3,-49.4 A56,56 0 0 0 -56.0,-0.0\" fill=\"none\" stroke=\"#2f6fd1\" stroke-width=\"3.4\"/></g><circle cx=\"196.0\" cy=\"164.1\" r=\"6\" fill=\"#222\" data-cell=\"0\"/><text x=\"258.1\" y=\"78.0\" font-family=\"Andika, sans-serif\" font-size=\"48\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">118°</text><text x=\"112.2\" y=\"131.0\" font-family=\"Andika, sans-serif\" font-size=\"48\" font-weight=\"700\" fill=\"#d62828\" text-anchor=\"middle\">d</text></svg>",
-   "work": "<p class=\"frame\">d = <span class=\"box\" data-an=\"62\"></span> ° because angles on a straight <span class=\"box\" data-an=\"line\"></span> add to 180°.</p>",
+   "answer": "b = 65° (straight line); c = 180 − 55 − 65 = 60° (triangle)",
+   "answer_full": "b = 65° (straight line); c = 180 − 55 − 65 = 60° (triangle)",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 766 532\" width=\"766\" height=\"532\"><line x1=\"26.0\" y1=\"506.1\" x2=\"586.0\" y2=\"506.1\" stroke=\"#222\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"586.0\" y1=\"506.1\" x2=\"362.1\" y2=\"26.0\" stroke=\"#222\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"362.1\" y1=\"26.0\" x2=\"26.0\" y2=\"506.1\" stroke=\"#222\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"586.0\" y1=\"506.1\" x2=\"706.0\" y2=\"506.1\" stroke=\"#222\" stroke-width=\"5\" stroke-linecap=\"round\"/><g transform=\"translate(26.0,506.1)\"><path d=\"M52.0,0.0 A52,52 0 0 0 29.8,-42.6\" fill=\"none\" stroke=\"#2f6fd1\" stroke-width=\"3.4\"/><path d=\"M538.0,-47.1 A52,52 0 0 0 508.0,-0.0\" fill=\"none\" stroke=\"#2f6fd1\" stroke-width=\"3.4\"/><path d=\"M306.3,-437.5 A52,52 0 0 0 358.1,-432.9\" fill=\"none\" stroke=\"#2f6fd1\" stroke-width=\"3.4\"/><path d=\"M620.0,0.0 A60,60 0 0 0 534.6,-54.4\" fill=\"none\" stroke=\"#2f6fd1\" stroke-width=\"3.4\"/></g><text x=\"159.4\" y=\"456.8\" font-family=\"Andika, sans-serif\" font-size=\"56\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">55°</text><text x=\"501.1\" y=\"472.1\" font-family=\"Andika, sans-serif\" font-size=\"56\" font-weight=\"700\" fill=\"#d62828\" text-anchor=\"middle\">b</text><text x=\"353.4\" y=\"146.5\" font-family=\"Andika, sans-serif\" font-size=\"56\" font-weight=\"700\" fill=\"#d62828\" text-anchor=\"middle\">c</text><text x=\"668.8\" y=\"396.3\" font-family=\"Andika, sans-serif\" font-size=\"56\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">115°</text></svg>",
+   "work": "<p class=\"frame\">b = <span class=\"box\" data-an=\"65\"></span>° &nbsp; c = <span class=\"box\" data-an=\"60\"></span>°</p><p class=\"choices\"><span class=\"ch\">straight line</span><span class=\"ch\">triangle</span></p>",
    "teacher": {
-    "introduce": "In this problem we find d with a reason.",
-    "ell": "Read the question aloud.",
-    "tier2": "Read aloud; no prompting."
+    "introduce": "In this problem we find 2 angles and give a reason.",
+    "ell": "Students say: “b is on a *straight line*. / 180 − 115 = [65]. | c is in the *triangle*. / 55 + 65 = [120]. / 180 − 120 = [60].”",
+    "tier2": "Find b only. Put a ruler on the straight line."
    }
   },
   {

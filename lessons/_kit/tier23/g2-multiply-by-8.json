@@ -28,6 +28,7 @@
   "de38b0ce68": "Prerequisite first: double 30 is 60, double 6 is 12. Then 60 + 12 = 72.",
   "6138f75a97": "Prerequisite first: double 8 is 16. Then 2 × 8.",
   "b600e77c81": "Give the first number. The student finds the rest, then tries a different first number.",
-  "9475c305b4": "Give the first number. The student finds the rest, then tries a different first number."
+  "9475c305b4": "Give the first number. The student finds the rest, then tries a different first number.",
+  "128c89dea4": "Smaller: 2 packets of 8 (16). Then 4 packets (32). Then 8 packets."
  }
 }

@@ -1,0 +1,348 @@
+{
+ "id": "G3_Draw_line_graphs",
+ "module": "g3_draw_line_graphs",
+ "gap": "The goal is to draw a line graph from a table. The exit only asks for the best scale.",
+ "new": {
+  "exit-0": {
+   "item": "dict(wide=True, prompt=\"Plot the points. Join them with a ruler.\", svg=tg(\"Hour\", [\"1\", \"2\", \"3\", \"4\"], \"cars\", [20, 50, 40, 60], blank([\"0\", \"1\", \"2\", \"3\", \"4\"], 60, 10, \"hour\", \"cars\", w=480), k=6.5), work=\"\", a=\"Points (1, 20), (2, 50), (3, 40), (4, 60) joined.\")",
+   "g": {
+    "intro": "In this problem we draw a line graph from a table.",
+    "teach": "Each row of the table is 1 point: across to the hour, up to the cars.",
+    "how": [
+     "Hour 1: across to 1, up to 20. Mark it.",
+     "Plot (2, 50), (3, 40) and (4, 60).",
+     "Join the points in order with a ruler."
+    ],
+    "say": "I go *across*, / then up. | Hour 1: up to [20]. / Hour 2: up to [50]. / I join with a ruler.",
+    "tier": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+    "watch": "Going up first. Response: “Across to the hour. Then up to the cars.”",
+    "concrete": [
+     "Put a counter on hour 1. Slide it up to 20.",
+     "Do the same for hours 2, 3 and 4.",
+     "Mark a cross at each counter. Join with a ruler."
+    ],
+    "visual": [
+     "Draw an arrow across, then an arrow up, for each row.",
+     "Mark a cross at the end.",
+     "Join the crosses with a ruler."
+    ],
+    "words": "Across to the hour, then up to the cars.",
+    "best": [
+     {
+      "k": "linegraph",
+      "xs": [
+       1,
+       2,
+       3,
+       4
+      ],
+      "ys": [
+       20,
+       50,
+       40,
+       60
+      ],
+      "plot": true
+     },
+     {
+      "k": "grid",
+      "cols": 4,
+      "rows": 6
+     },
+     {
+      "k": "ruler",
+      "unit": "cm",
+      "length": 15,
+      "start": 0,
+      "end": 6,
+      "job": {
+       "xs": [
+        1,
+        2,
+        3,
+        4
+       ],
+       "ys": [
+        20,
+        50,
+        40,
+        60
+       ],
+       "step": 10,
+       "max": 60,
+       "xl": "hour",
+       "yl": "cars",
+       "ask": "draw",
+       "t": "graph"
+      }
+     }
+    ]
+   },
+   "g3": {
+    "say": "Do the exit ticket on your own.",
+    "ask": "Where do you go first, across or up?",
+    "right": "Points (1, 20), (2, 50), (3, 40), (4, 60), joined with a ruler.",
+    "mistake": "Goes to the wrong line: puts hour 2 at 40, not 50."
+   },
+   "steps": {
+    "goal": "We find: the 4 points for the line graph.",
+    "steps": [
+     "Hour 1 is 20 cars. Go across to 1, then up to 20.",
+     "Hour 2 is 50 cars. Go across to 2, then up to 50.",
+     "Hour 3 is 40. Hour 4 is 60. Mark them.",
+     "So join the 4 points in order with a ruler."
+    ],
+    "why": "Each row of the table is 1 point: the hour across, the cars up.",
+    "say": [
+     "Across to the hour.",
+     "Up to the cars.",
+     "Join with a ruler."
+    ],
+    "answer": "Points (1, 20), (2, 50), (3, 40) and (4, 60), joined with a ruler.",
+    "keep": [
+     {
+      "k": "own",
+      "marks": [
+       [
+        "ring",
+        4,
+        114,
+        170,
+        48
+       ],
+       [
+        "arrow",
+        311.5,
+        284.8,
+        394.8,
+        284.8,
+        "o"
+       ],
+       [
+        "arrow",
+        394.8,
+        284.8,
+        394.8,
+        213.1,
+        "o"
+       ],
+       [
+        "x",
+        385.8,
+        192.1,
+        18,
+        18
+       ]
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "ring",
+        4,
+        166,
+        170,
+        48
+       ],
+       [
+        "arrow",
+        311.5,
+        284.8,
+        478.2,
+        284.8,
+        "o"
+       ],
+       [
+        "arrow",
+        478.2,
+        284.8,
+        478.2,
+        87.5,
+        "o"
+       ],
+       [
+        "x",
+        385.8,
+        192.1,
+        18,
+        18
+       ],
+       [
+        "x",
+        469.2,
+        66.5,
+        18,
+        18
+       ]
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "ring",
+        4,
+        218,
+        170,
+        48
+       ],
+       [
+        "ring",
+        4,
+        270,
+        170,
+        48
+       ],
+       [
+        "x",
+        385.8,
+        192.1,
+        18,
+        18
+       ],
+       [
+        "x",
+        469.2,
+        66.5,
+        18,
+        18
+       ],
+       [
+        "x",
+        552.5,
+        108.3,
+        18,
+        18
+       ],
+       [
+        "x",
+        635.8,
+        24.6,
+        18,
+        18
+       ]
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "line",
+        394.8,
+        201.1,
+        478.2,
+        75.5,
+        "g"
+       ],
+       [
+        "line",
+        478.2,
+        75.5,
+        561.5,
+        117.3,
+        "g"
+       ],
+       [
+        "line",
+        561.5,
+        117.3,
+        644.8,
+        33.6,
+        "g"
+       ],
+       [
+        "x",
+        385.8,
+        192.1,
+        18,
+        18
+       ],
+       [
+        "x",
+        469.2,
+        66.5,
+        18,
+        18
+       ],
+       [
+        "x",
+        552.5,
+        108.3,
+        18,
+        18
+       ],
+       [
+        "x",
+        635.8,
+        24.6,
+        18,
+        18
+       ]
+      ]
+     }
+    ],
+    "pic": {
+     "first": true,
+     "see": []
+    }
+   },
+   "line": "Plots 4 points from a table and joins them.",
+   "materials": "a ruler, a sharp pencil",
+   "draw": [
+    [
+     "line",
+     394.8,
+     201.1,
+     478.2,
+     75.5,
+     "r"
+    ],
+    [
+     "line",
+     478.2,
+     75.5,
+     561.5,
+     117.3,
+     "r"
+    ],
+    [
+     "line",
+     561.5,
+     117.3,
+     644.8,
+     33.6,
+     "r"
+    ],
+    [
+     "x",
+     385.8,
+     192.1,
+     18,
+     18
+    ],
+    [
+     "x",
+     469.2,
+     66.5,
+     18,
+     18
+    ],
+    [
+     "x",
+     552.5,
+     108.3,
+     18,
+     18
+    ],
+    [
+     "x",
+     635.8,
+     24.6,
+     18,
+     18
+    ]
+   ]
+  }
+ }
+}

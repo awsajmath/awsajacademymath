@@ -75,20 +75,20 @@
   },
   {
    "n": 9,
-   "say": "4 red and 6 yellow fill the frame.",
-   "ask": "How many counters are there?",
+   "say": "Let's fill the frame.",
+   "ask": "How many more make 10?",
    "look_for": {
-    "right": "10",
-    "mistake": "Writes 6 (only yellow)."
+    "right": "4",
+    "mistake": "Draws extra outside the frame."
    }
   },
   {
    "n": 10,
-   "say": "Let's count counters that are not in a frame.",
-   "ask": "How many counters are there?",
+   "say": "Let's count the ones in a ten.",
+   "ask": "How many ones are in 1 ten?",
    "look_for": {
     "right": "10",
-    "mistake": "Misses one or counts one twice."
+    "mistake": "Writes 1: sees 1 ten, not 10 ones."
    }
   },
   {
@@ -129,11 +129,11 @@
   },
   {
    "n": 15,
-   "say": "Let's fill the frame.",
-   "ask": "How many more make 10?",
+   "say": "4 red and 6 yellow fill the frame.",
+   "ask": "How many counters are there?",
    "look_for": {
-    "right": "4",
-    "mistake": "Draws extra outside the frame."
+    "right": "10",
+    "mistake": "Writes 6 (only yellow)."
    }
   },
   {
@@ -175,10 +175,10 @@
   {
    "n": 20,
    "say": "Show me what you learned today.",
-   "ask": "Does the ten frame show 10?",
+   "ask": "Is the frame full? How many ones make 1 ten?",
    "look_for": {
-    "right": "yes. 2 and 8 fill it.",
-    "mistake": "Circles no: thinks 2 colors cannot make 10."
+    "right": "8 more counters are drawn. 10 ones make 1 ten.",
+    "mistake": "Writes 1: tells how many tens, not how many ones."
    }
   },
   {
@@ -264,11 +264,11 @@
   },
   {
    "n": 30,
-   "say": "Let's count the ones in a ten.",
-   "ask": "How many ones are in 1 ten?",
+   "say": "Let's count counters that are not in a frame.",
+   "ask": "How many counters are there?",
    "look_for": {
     "right": "10",
-    "mistake": "Writes 1: sees 1 ten, not 10 ones."
+    "mistake": "Misses one or counts one twice."
    }
   },
   {

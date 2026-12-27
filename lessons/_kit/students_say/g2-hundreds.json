@@ -32,6 +32,8 @@
   "b452bb248c": "A flat is / *1 hundred*. / I count in 100s. | 100, 200, 300, [400]. / 4 hundreds is [400].",
   "151d3e124d": "1 *hundred* is 10 tens. | [4] hundreds and [10] tens = 500",
   "d38f75a497": "10 *tens* make 1 group of 100. | [23] tens = 2 groups / of 100 and [3] tens left",
-  "abcf66388e": "10 hundreds make / *1 thousand*. | 10 hundreds = [1,000]."
+  "abcf66388e": "10 hundreds make / *1 thousand*. | 10 hundreds = [1,000].",
+  "c0d2dee0c0": "1 *hundred* is 10 tens. | 300 is 3 hundreds. / 300 = [30] tens.",
+  "9c2081c3ef": "700, 800, [900]. | Each *hundred* / is 10 tens. / 600 is [60] tens."
  }
 }

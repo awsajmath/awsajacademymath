@@ -21,23 +21,23 @@
   {
    "id": "G5_Similar_shapes-exit-1",
    "n": 1,
-   "prompt": "Triangle A has sides 6 cm, 8 cm and 10 cm. Triangle B has sides 12 cm, 16 cm and 20 cm. Are they similar? Explain.",
+   "prompt": "Triangle A has sides 6 cm, 8 cm and 10 cm. Triangle B has sides 12 cm, 16 cm and 20 cm. Are they similar? Circle Yes or No. Explain.",
    "kind": "text",
-   "answer_line": "Yes No\nEvery side is × ___",
-   "read_aloud": "Say: \"Triangle A has sides 6 cm, 8 cm and 10 cm. Triangle B has sides 12 cm, 16 cm and 20 cm. Are they similar? Explain.\"",
+   "answer_line": "Yes No",
+   "read_aloud": "Say: \"Triangle A has sides 6 cm, 8 cm and 10 cm. Triangle B has sides 12 cm, 16 cm and 20 cm. Are they similar? Circle Yes or No. Explain.\"",
    "ccss": "6.RP.A.3",
    "source_lesson": {
     "title": "Similar shapes",
     "url": "lessons/g5-similar-shapes/",
     "problem": "Exit 1"
    },
-   "answer": "Yes; 2",
-   "answer_full": "Yes; 2",
-   "work": "<p class=\"frame\"><span class=\"pick\">Yes</span> <span class=\"pick\">No</span></p><p class=\"frame\">Every side is × <span class=\"box\"></span></p>",
+   "answer": "Yes. Every side is × 2.",
+   "answer_full": "Yes. Every side is × 2.",
+   "work": "<p class=\"frame\"><span class=\"pick\">Yes</span> <span class=\"pick\">No</span></p>",
    "teacher": {
     "introduce": "In this problem we test 2 triangles.",
-    "ell": "Read the question aloud.",
-    "tier2": "Read aloud; no prompting."
+    "ell": "Students say: “*Similar* means every side / × the same number. | 6 × [2] = 12. / 8 × [2] = 16. / 10 × [2] = 20. / [Yes], every side is × [2].”",
+    "tier2": "Exit: no change to the task. Read it aloud; answer by pointing or saying."
    }
   },
   {

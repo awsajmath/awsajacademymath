@@ -111,29 +111,29 @@
   },
   {
    "n": 13,
-   "say": "Take away in columns.",
-   "ask": "What is 64 − 28?",
+   "say": "Step 1: add. Ring the answer. Use it in step 2.",
+   "ask": "What do we find first? What do we find next?",
    "look_for": {
-    "right": "QR 36",
-    "mistake": "Writes QR 44, taking 4 from 8."
+    "right": "QR 65; QR 35",
+    "mistake": "Writes QR 65: forgets step 2."
    }
   },
   {
    "n": 14,
-   "say": "The whole bar is QR 50.",
-   "ask": "What is 20 + 20?",
+   "say": "Step 1 add, and step 2 take away.",
+   "ask": "What is 20 + 5?",
    "look_for": {
-    "right": "QR 10",
-    "mistake": "Writes QR 30: takes away only one 20."
+    "right": "QR 25; QR 15",
+    "mistake": "Writes QR 25, forgetting step 2."
    }
   },
   {
    "n": 15,
-   "say": "Now the next problem, on your own.",
-   "ask": "What is your answer to problem 2?",
+   "say": "Work it out first, then circle.",
+   "ask": "What is 25 + 30?",
    "look_for": {
-    "right": "QR 73",
-    "mistake": "Skips a step: Read, Circle, Draw, Write, Solve."
+    "right": "b) 25 dh",
+    "mistake": "Circles 55 dh, the total."
    }
   },
   {
@@ -159,7 +159,7 @@
    "say": "Mark your own work with a colored pen.",
    "ask": "What is 9 + 7?",
    "look_for": {
-    "right": "1: QR 10 · 2: QR 73 · 3: QR 16 is the total cost. The change is QR 4. · 4: 20 − 8 − 7 = 5 · 20 − 12 − 3 = 5. Check: the 2 toys cost QR 15 in all.",
+    "right": "1: QR 25; QR 15 · 2: b) 25 dh · 3: QR 16 is the total cost. The change is QR 4. · 4: 20 − 8 − 7 = 5 · 20 − 12 − 3 = 5. Check: the 2 toys cost QR 15 in all.",
     "mistake": "Writes QR 63 for 47 + 26, forgetting the ten."
    }
   },
@@ -174,11 +174,11 @@
   },
   {
    "n": 20,
-   "say": "Step 1 add, and step 2 take away.",
-   "ask": "What is 20 + 5?",
+   "say": "The whole bar is QR 50.",
+   "ask": "What is 20 + 20?",
    "look_for": {
-    "right": "QR 25; QR 15",
-    "mistake": "Writes QR 25, forgetting step 2."
+    "right": "QR 10",
+    "mistake": "Writes QR 30: takes away only one 20."
    }
   },
   {
@@ -201,11 +201,11 @@
   },
   {
    "n": 23,
-   "say": "Work it out first, then circle.",
-   "ask": "What is 25 + 30?",
+   "say": "Now the next problem, on your own.",
+   "ask": "What is your answer to problem 2?",
    "look_for": {
-    "right": "b) 25 dh",
-    "mistake": "Circles 55 dh, the total."
+    "right": "QR 73",
+    "mistake": "Skips a step: Read, Circle, Draw, Write, Solve."
    }
   },
   {

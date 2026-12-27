@@ -102,11 +102,11 @@
   },
   {
    "n": 12,
-   "say": "Each angle in an equilateral triangle is 60°.",
-   "ask": "What is angle a?",
+   "say": "What fact do you know about the corner of a rectangle?",
+   "ask": "What do 52° and a make together?",
    "look_for": {
-    "right": "120",
-    "mistake": "Writes 60: counts only one triangle."
+    "right": "38",
+    "mistake": "Writes 128: takes 52 from 180, not from 90."
    }
   },
   {
@@ -175,10 +175,10 @@
   {
    "n": 20,
    "say": "Work alone and show me what you learned today.",
-   "ask": "What is angle a?",
+   "ask": "What is angle a? What are lengths a and b?",
    "look_for": {
-    "right": "1: 62 · 2: 5; 4",
-    "mistake": "Writes 152: takes 28 from 180, not from 90."
+    "right": "1: 62 · 2: a = 7, b = 6",
+    "mistake": "1: Writes 152: takes 28 from 180, not from 90."
    }
   },
   {

@@ -120,11 +120,11 @@
   },
   {
    "n": 14,
-   "say": "Let's count back from 2 to 1 5/8.",
-   "ask": "How many eighths is the jump?",
+   "say": "Break only 1 whole. The other 4 wholes stay.",
+   "ask": "How many fourths are in 5 wholes?",
    "look_for": {
-    "right": "3/8",
-    "mistake": "Writes 5/8: copies the fraction in the answer."
+    "right": "5 = 20/4. 5 − 3/4 = 4 1/4",
+    "mistake": "Writes 5 and 1 fourth: does not count the whole that was broken."
    }
   },
   {

@@ -27,6 +27,8 @@
   "79e6da16c2": "Smaller: compare 3 × 6 = 18 with 2 × 5 = 10 first. Ask, both numbers are less, so is the product less?",
   "42c6085fd9": "Give the first step: 790 ≈ 800 is written. Student rounds 210, then subtracts.",
   "64fb05525b": "Give the first number. The student finds the rest, then tries a different first number.",
-  "0e57efc9ac": "Give the first number. The student finds the rest, then tries a different first number."
+  "0e57efc9ac": "Give the first number. The student finds the rest, then tries a different first number.",
+  "be04566bba": "Pattern first: 4 − 2, then 5 − 3. Ask, did the difference change?",
+  "d9795d72e4": "Smaller: 39 + 13 first. 40 + 13 = 53, then take away 1."
  }
 }

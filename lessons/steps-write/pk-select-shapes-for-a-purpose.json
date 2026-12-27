@@ -174,21 +174,21 @@
   "note": "Other answers are right too: the orange square (the only orange one) or the turned square (the only turned one). Ask for the reason."
  },
  "ido-1": {
-  "goal": "We find: if the 2 shapes are the same shape.",
+  "goal": "We find: the shape for the window.",
   "steps": [
-   "Look at the 2 shapes.",
-   "Count the sides of each. How many?",
-   "3 sides and 3 sides. Same shape?",
-   "So both are triangles. Circle yes."
+   "The house needs a window.",
+   "Count the sides of the space. How many?",
+   "4 sides. Which shape has 4 sides?",
+   "So the square fits. Circle it."
   ],
-  "why": "A turned triangle is still a triangle.",
+  "why": "The window has 4 sides, so a square fits.",
   "say": [
-   "3 sides and 3 sides.",
-   "Both are triangles.",
-   "Yes, the same shape."
+   "The window has 4 sides.",
+   "I chose a square because it fits."
   ],
-  "answer": "Yes, both shapes are triangles. One is turned.",
-  "keep": [{"k": "own", "crop": [-40, -34, 730.0, 226]}, {"k": "own", "crop": [-40, -34, 730.0, 226], "marks": [["t", 16.5, 79.0, "1", "k", 28], ["t", 129.5, 79.0, "2", "k", 28], ["t", 73.0, 155.3, "?", "k", 28], ["t", 212.5, 79.0, "1", "k", 28], ["t", 325.5, 79.0, "2", "k", 28], ["t", 269.0, 2.700000000000003, "?", "k", 28]]}, {"k": "own", "crop": [-40, -34, 730.0, 226], "marks": [["t", 16.5, 79.0, "1", "k", 28], ["t", 129.5, 79.0, "2", "k", 28], ["t", 73.0, 155.3, "3", "k", 28], ["t", 212.5, 79.0, "1", "k", 28], ["t", 325.5, 79.0, "2", "k", 28], ["t", 269.0, 2.700000000000003, "3", "k", 28]]}, {"k": "own", "crop": [-40, -34, 730.0, 226], "marks": [["t", 16.5, 79.0, "1", "k", 28], ["t", 129.5, 79.0, "2", "k", 28], ["t", 73.0, 155.3, "3", "k", 28], ["t", 212.5, 79.0, "1", "k", 28], ["t", 325.5, 79.0, "2", "k", 28], ["t", 269.0, 2.700000000000003, "3", "k", 28], ["ring", 396.0, 4.0, 130, 150, "b"]]}]
+  "answer": "The square. It fits the window because it has 4 sides.",
+  "keep": [{"k": "own", "crop": [-6, -4, 772, 216], "marks": [["path", "M63.8 116.5H113.4V166.1H63.8Z", "y"]]}, {"k": "own", "crop": [-6, -4, 772, 216], "marks": [["path", "M63.8 116.5H113.4V166.1H63.8Z", "y"], ["t", 50, 141, "1", "k", 28], ["t", 88.6, 101, "2", "k", 28], ["t", 127, 141, "3", "k", 28], ["t", 88.6, 184, "?", "k", 28]]}, {"k": "own", "crop": [-6, -4, 772, 216], "marks": [["path", "M63.8 116.5H113.4V166.1H63.8Z", "y"], ["t", 50, 141, "1", "k", 28], ["t", 88.6, 101, "2", "k", 28], ["t", 127, 141, "3", "k", 28], ["t", 88.6, 184, "4", "k", 28]]}, {"k": "own", "crop": [-6, -4, 772, 216], "marks": [["paint", "M63.8 116.5H113.4V166.1H63.8Z", "b", 1], ["ring", 449, 44, 120, 120, "b"]]}],
+  "pic": {"first": true, "see": []}
  },
  "wedo-0": {
   "goal": "We find: the shape that does not belong.",
@@ -366,31 +366,21 @@
   }
  },
  "exit-0": {
-  "goal": "We find: if the 2 shapes are the same shape.",
+  "goal": "We find: the shape for the tent.",
   "steps": [
-   "Look at the 2 shapes.",
-   "Count the sides of each. How many?",
-   "4 sides and 4 sides. Same shape?",
-   "So both are squares. Circle yes."
+   "Look at the tent space.",
+   "Count its sides. How many?",
+   "3 sides. Which shape has 3 sides?",
+   "So the triangle fits. Circle it."
   ],
-  "why": "A turned square is still a square.",
+  "why": "The tent has 3 sides, so a triangle fits.",
   "say": [
-   "4 sides and 4 sides.",
-   "Both are squares.",
-   "Yes, the same shape."
+   "The tent has 3 sides.",
+   "I chose a triangle because it fits."
   ],
-  "answer": "Yes, both shapes are squares. One is turned.",
-  "pic": {
-   "fp": "1f7m4h5",
-   "first": true,
-   "see": [],
-   "write": [
-    {"k": "own", "crop": [-48, -4, 698, 184]},
-    {"k": "own", "crop": [-48, -4, 698, 184], "marks": [["t", 63, 13, "1", "k", 28], ["t", 134, 86, "2", "k", 28], ["t", 63, 161, "3", "k", 28], ["t", -14, 86, "?", "k", 20], ["t", 314, 34, "1", "k", 28], ["t", 314, 138, "2", "k", 28], ["t", 210, 138, "3", "k", 28], ["t", 202, 34, "?", "k", 20]]},
-    {"k": "own", "crop": [-48, -4, 698, 184], "marks": [["t", 63, 13, "1", "k", 28], ["t", 134, 86, "2", "k", 28], ["t", 63, 161, "3", "k", 28], ["t", -14, 86, "4", "k", 28], ["t", 314, 34, "1", "k", 28], ["t", 314, 138, "2", "k", 28], ["t", 210, 138, "3", "k", 28], ["t", 202, 34, "4", "k", 28]]},
-    {"k": "own", "crop": [-48, -4, 698, 184], "marks": [["path", "M404 9h85a14 14 0 0 1 14 14v132a14 14 0 0 1 -14 14h-85a14 14 0 0 1 -14 -14v-132a14 14 0 0 1 14 -14Z", "b"]]}
-   ]
-  }
+  "answer": "The triangle. It fits the tent because it has 3 sides.",
+  "keep": [{"k": "own", "crop": [-6, -4, 861, 192], "marks": [["path", "M8 171.9L128 171.9L68 68Z", "y"]]}, {"k": "own", "crop": [-6, -4, 861, 192], "marks": [["path", "M8 171.9L128 171.9L68 68Z", "g"], ["t", 22, 112, "1", "k", 30], ["t", 114, 112, "2", "k", 30], ["t", 68, 150, "?", "k", 30]]}, {"k": "own", "crop": [-6, -4, 861, 192], "marks": [["path", "M8 171.9L128 171.9L68 68Z", "g"], ["t", 22, 112, "1", "k", 30], ["t", 114, 112, "2", "k", 30], ["t", 68, 150, "3", "k", 30]]}, {"k": "own", "crop": [-6, -4, 861, 192], "marks": [["paint", "M8 171.9L128 171.9L68 68Z", "g", 1], ["ring", 469, 18, 157, 142, "b"]]}],
+  "pic": {"first": true, "see": []}
  },
  "youdo-3": {
   "asks": {"n": 4, "1": "What shape can the door be?"},

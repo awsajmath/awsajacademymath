@@ -391,26 +391,18 @@
  "exit-0": {
   "goal": "We find: how many counters there are now.",
   "steps": [
-   "Look. There are 3 counters.",
+   "Look. There are 4 counters.",
    "Put 1 more. How many now?",
-   "So there are 4. Point to 4."
+   "So there are 5. Point to 5."
   ],
   "why": "1 more is the next number on the track.",
   "say": [
-   "3 counters and 1 more.",
-   "1 more than 3 is 4."
+   "4 counters and 1 more.",
+   "1 more than 4 is 5."
   ],
-  "answer": "There are 4 counters now. 1 more than 3 is 4.",
-  "pic": {
-   "fp": "18l2a4x",
-   "first": true,
-   "see": [],
-   "write": [
-    [{"k": "own", "crop": [-4, -2, 496, 142], "marks": [["t", 52, 122, "1", "k", 30], ["t", 148, 122, "2", "k", 30], ["t", 244, 122, "3", "k", 30]]}, {"k": "own", "crop": [540, -34, 440, 136]}],
-    [{"k": "own", "crop": [-4, -2, 496, 142], "marks": [["paint", "M311 52a29 29 0 1 0 58 0a29 29 0 1 0 -58 0Z", "r"], ["t", 52, 122, "1", "k", 30], ["t", 148, 122, "2", "k", 30], ["t", 244, 122, "3", "k", 30], ["t", 340, 122, "?", "k", 30]]}, {"k": "own", "crop": [540, -34, 440, 136]}],
-    [{"k": "own", "crop": [-4, -2, 496, 142], "marks": [["paint", "M311 52a29 29 0 1 0 58 0a29 29 0 1 0 -58 0Z", "r"], ["t", 52, 122, "1", "k", 30], ["t", 148, 122, "2", "k", 30], ["t", 244, 122, "3", "k", 30], ["t", 340, 122, "4", "b", 38]]}, {"k": "own", "crop": [540, -34, 440, 136], "marks": [["path", "M762 5Q804.0 -48 846 5M844.9 -3.9L846 5L837.5 1.9", "o"], ["ring", 810, 15, 72, 74, "b"]]}]
-   ]
-  }
+  "answer": "There are 5 counters now. 1 more than 4 is 5.",
+  "keep": [{"k": "own", "marks": [["t", 52, 122, "1", "b", 32], ["t", 148, 122, "2", "b", 32], ["t", 244, 122, "3", "b", 32], ["t", 340, 122, "4", "b", 32]], "crop": [0, -4, 492, 150]}, {"k": "own", "marks": [["paint", "M399,52a37,37 0 1,0 74,0a37,37 0 1,0 -74,0Z", "y", 1]], "crop": [0, -4, 492, 150]}, {"k": "own", "marks": [["paint", "M399,52a37,37 0 1,0 74,0a37,37 0 1,0 -74,0Z", "y", 1], ["path", "M846 6Q888 -38 930 6M914 -2L930 6L928 -12", "b"], ["ring", 893.0, 15.0, 74, 74, "b"]], "crop": [0, -50, 976, 165]}],
+  "pic": {"first": true, "see": []}
  },
  "youdo-3": {
   "goal": "We find: how many dates there are with 1 more.",

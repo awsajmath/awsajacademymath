@@ -1,0 +1,366 @@
+{
+ "id": "G4_Measurement_word_problems",
+ "module": "g4_measurement_word_problems",
+ "gap": "Exit 1 has 2 steps and Exit 2 went back in time. No I Do showed either one.",
+ "new": {
+  "ido-2": {
+   "item": "dict(OLD, multistep=False, prompt=\"A bottle holds 1 L of water. Hana drinks 2 cups. Each cup is 150 mL. Find the water left.\", svg=bm(\"1,000 mL\", [150, 150, \"?\"], widths=[190, 190, 620]), work=AN(frame(f\"{BOX} mL\"), \"700\"), a=\"700 mL (2 × 150 = 300, 1,000 − 300 = 700)\", notes=\"Step 1: 2 cups of 150 mL is 300 mL. Step 2: 1,000 − 300 = 700 mL is left.\")",
+   "g": {
+    "intro": "We find how much water is left. This problem has 2 steps.",
+    "teach": "First find the water in all the cups. Then take it from the whole bottle.",
+    "how": [
+     "1 L is 1,000 mL.",
+     "Step 1: 2 × 150 = 300 mL.",
+     "Step 2: 1,000 − 300 = 700 mL."
+    ],
+    "say": "*First* I find the cups. / 2 × 150 = [300]. | *Then* I take away. / 1,000 − 300 = [700] mL.",
+    "tier": "Smaller: 1 cup first. 1,000 − 150 = 850. Then 2 cups.",
+    "watch": "Writing 300 (stops after step 1) or 850 (takes 1 cup). Response: “How many cups? What do we want to find?”",
+    "concrete": [
+     "Fill a bottle to 1,000 mL.",
+     "Pour out 2 cups of 150 mL: 300 mL.",
+     "Read the bottle: 700 mL is left."
+    ],
+    "visual": [
+     "Bar: 1,000 mL on top.",
+     "Parts: 150, 150 and ?.",
+     "Add the cups: 300. Take it from 1,000: 700."
+    ],
+    "words": "2 steps: first the cups, then what is left.",
+    "best": [
+     {
+      "k": "barmodel",
+      "mode": "partwhole",
+      "whole": 1000,
+      "parts": [
+       150,
+       150,
+       "?"
+      ],
+      "unit": "mL",
+      "answer": 700
+     },
+     {
+      "k": "jug",
+      "value": 1000,
+      "max": 1000,
+      "step": 50,
+      "unit": "ml"
+     },
+     {
+      "k": "numberline",
+      "from": 0,
+      "to": 1000,
+      "step": 100,
+      "labels": "all",
+      "marks": [
+       1000
+      ]
+     }
+    ]
+   },
+   "g3": {
+    "say": "This has 2 steps. First the cups, then what is left.",
+    "ask": "What do we find first?",
+    "right": "700 mL (2 × 150 = 300, 1,000 − 300 = 700)",
+    "mistake": "Writes 300 mL: finds the cups and stops."
+   },
+   "steps": {
+    "goal": "We find: how much water is left.",
+    "steps": [
+     "Change 1 L to mL: 1 L is 1,000 mL.",
+     "Draw a bar model. Put in 2 cups of 150 mL.",
+     "Step 1. Find the 2 cups: 2 × 150 = 300.",
+     "So take 300 from 1,000. 1,000 − 300 = 700. 700 mL is left."
+    ],
+    "why": "The 2 cups come out of the bottle, so we find the cups first. Then we take them away.",
+    "say": [
+     "2 cups of 150 is 300.",
+     "1,000 − 300 = 700.",
+     "700 mL is left."
+    ],
+    "answer": "2 × 150 = 300 mL. 1,000 − 300 = 700 mL. 700 mL is left.",
+    "keep": [
+     [
+      {
+       "k": "bar",
+       "rows": [
+        {
+         "parts": [
+          [
+           1000,
+           "1 L",
+           "o"
+          ]
+         ],
+         "top": "1,000 mL"
+        }
+       ]
+      }
+     ],
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "parts": [
+         [
+          150,
+          "150",
+          "b"
+         ],
+         [
+          150,
+          "150",
+          "b"
+         ],
+         [
+          700,
+          "?",
+          "o"
+         ]
+        ],
+        "top": "1,000 mL"
+       }
+      ]
+     },
+     [
+      {
+       "k": "bar",
+       "rows": [
+        {
+         "parts": [
+          [
+           150,
+           "150",
+           "b"
+          ],
+          [
+           150,
+           "150",
+           "b"
+          ],
+          [
+           700,
+           "?",
+           "o"
+          ]
+         ],
+         "top": "1,000 mL"
+        }
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "2 × 150 = 300"
+       ]
+      }
+     ],
+     [
+      {
+       "k": "bar",
+       "rows": [
+        {
+         "parts": [
+          [
+           300,
+           "300",
+           "b"
+          ],
+          [
+           700,
+           "700 mL",
+           "o"
+          ]
+         ],
+         "top": "1,000 mL"
+        }
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "1,000 − 300 = 700"
+       ]
+      }
+     ]
+    ],
+    "pic": {
+     "first": true,
+     "see": []
+    }
+   },
+   "materials": "1 L bottle, 1 cup, water"
+  },
+  "exit-1": {
+   "item": "dict(OLD, prompt=\"A class trip starts at 8:20 a.m. It is 1 hour 35 minutes long. Find the end time.\", work=AN(frame(f\"{BOX} a.m.\"), \"9:55\"), a=\"9:55 a.m.\")",
+   "g": {
+    "intro": "We find when the trip ends.",
+    "teach": "Time goes on: jump 1 hour, then 35 minutes.",
+    "how": [
+     "Start at 8:20.",
+     "Jump 1 hour: 9:20.",
+     "Jump 35 minutes: 9:55 a.m."
+    ],
+    "say": "Time *passing*: / jump 1 hour, / then 35 minutes. | 1 hour: [9:20]. / 35 minutes more: [9:55] a.m.",
+    "tier": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+    "watch": "Writing 8:55 (only 35 minutes) or 9:20 (only 1 hour). Note who misses a jump.",
+    "concrete": [
+     "Set a clock to 8:20.",
+     "Turn the minute hand once around: 9:20 (1 hour).",
+     "Count on 35 minutes in 5s: 9:55."
+    ],
+    "visual": [
+     "Time line: 8:20, jump 1 hour to 9:20.",
+     "Jump 35 minutes to 9:55."
+    ],
+    "words": "1 hour, then 35 minutes.",
+    "best": [
+     {
+      "k": "clock",
+      "time": "8:20",
+      "to": "9:55"
+     },
+     {
+      "k": "numberline",
+      "from": 0,
+      "to": 95,
+      "open": true,
+      "jumps": [
+       [
+        0,
+        60,
+        "1 hour"
+       ],
+       [
+        60,
+        95,
+        "35 min"
+       ]
+      ]
+     },
+     {
+      "k": "timeline",
+      "start": "8:20",
+      "end": "9:55",
+      "ticks": 5
+     }
+    ]
+   },
+   "g3": {
+    "say": "Work alone and show me what you learned today.",
+    "ask": "How much juice is left?",
+    "right": "1: 400 mL (3 × 200 = 600, 1,000 − 600 = 400) · 2: 9:55 a.m.",
+    "mistake": "Writes 997: takes 3 from 1,000 instead of 600 mL."
+   },
+   "steps": {
+    "goal": "We find: the end time.",
+    "steps": [
+     "Start at 8:20 a.m.",
+     "Jump on 1 hour to 9:20 a.m.",
+     "Jump on 35 minutes. Where do you land?",
+     "So the trip ends at 9:55 a.m."
+    ],
+    "why": "From 8:20 a.m. to 9:55 a.m. is 1 hour and 35 minutes.",
+    "say": [
+     "Start at 8:20 a.m.",
+     "Jump the hour first.",
+     "It ends at 9:55 a.m."
+    ],
+    "answer": "The trip ends at 9:55 a.m.",
+    "keep": [
+     {
+      "k": "open",
+      "stops": [
+       "8:20",
+       "",
+       "?"
+      ],
+      "at": [
+       0,
+       60,
+       95
+      ],
+      "jumps": []
+     },
+     {
+      "k": "open",
+      "stops": [
+       "8:20",
+       "9:20",
+       "?"
+      ],
+      "at": [
+       0,
+       60,
+       95
+      ],
+      "jumps": [
+       [
+        0,
+        1,
+        "+1 h"
+       ]
+      ]
+     },
+     {
+      "k": "open",
+      "stops": [
+       "8:20",
+       "9:20",
+       "?"
+      ],
+      "at": [
+       0,
+       60,
+       95
+      ],
+      "jumps": [
+       [
+        0,
+        1,
+        "+1 h"
+       ],
+       [
+        1,
+        2,
+        "+35 min"
+       ]
+      ]
+     },
+     {
+      "k": "open",
+      "stops": [
+       "8:20",
+       "9:20",
+       "9:55"
+      ],
+      "at": [
+       0,
+       60,
+       95
+      ],
+      "jumps": [
+       [
+        0,
+        1,
+        "+1 h"
+       ],
+       [
+        1,
+        2,
+        "+35 min"
+       ]
+      ]
+     }
+    ],
+    "pic": {
+     "first": true,
+     "see": []
+    }
+   },
+   "line": "Jumps 1 hour, then 35 minutes.",
+   "materials": "1 paper clock"
+  }
+ }
+}

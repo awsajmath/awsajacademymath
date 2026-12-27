@@ -1,0 +1,130 @@
+{
+ "id": "G4_Equivalent_fractions_and_decimals_tenths",
+ "module": "g4_equivalent_fractions_and_decimals_tenths",
+ "gap": "Both Exit questions asked for a decimal. None asked for a fraction, and 3/10 was in the lesson already.",
+ "new": {
+  "exit-0": {
+   "item": "dict(OLD, prompt=\"Write the decimal as a fraction.\", work=AN(fr(\"0.8 = {F}\"), \"8\", \"10\"), a=\"8/10\")",
+   "g": {
+    "intro": "In this problem we write a decimal as a fraction.",
+    "teach": "0.8 is 8 tenths: 8 over 10.",
+    "how": [
+     "The 8 is in the tenths place.",
+     "8 tenths: write 8 over 10."
+    ],
+    "say": "0.8 is 8 *tenths*. | 8 tenths = / [8 over 10].",
+    "tier": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+    "watch": "Writing 8 over 100. Note it; reteach the tenths place.",
+    "concrete": [
+     "Fold a paper strip into 10 equal parts: each part is 1 tenth.",
+     "Color 8 parts: 0.8.",
+     "8 of 10 parts: 8 tenths."
+    ],
+    "visual": [
+     "Number line 0 to 1 in tenths. Count 8 jumps of 0.1.",
+     "Mark 0.8. Write 8 tenths above it."
+    ],
+    "words": "The first place after the point is tenths.",
+    "best": [
+     {
+      "k": "fractionbar",
+      "den": 10,
+      "shaded": 8
+     },
+     {
+      "k": "decimalgrid",
+      "grid": 10,
+      "shaded": 8
+     },
+     {
+      "k": "numberline",
+      "from": 0,
+      "to": 1,
+      "step": 0.1,
+      "decimals": 1,
+      "labels": "all",
+      "marks": [
+       0.8
+      ]
+     }
+    ]
+   },
+   "g3": {
+    "say": "Work alone and show me what you learned today.",
+    "ask": "What is 0.8 as a fraction? What is 2 7/10 as a decimal?",
+    "right": "1: 8/10 · 2: 2.7",
+    "mistake": "Writes 8/100: mixes up tenths and hundredths."
+   },
+   "steps": {
+    "goal": "We find: 0.8 as a fraction.",
+    "steps": [
+     "Read 0.8 in the chart. The 8 is in the tenths place.",
+     "0.8 is 8 tenths: 8 of 10 equal parts.",
+     "So 0.8 = 8/10."
+    ],
+    "why": "Tenths means 10 equal parts in 1 whole, so the denominator is 10.",
+    "say": [
+     "0.8 is 8 tenths.",
+     "Tenths: the denominator is 10."
+    ],
+    "answer": "0.8 = 8/10.",
+    "keep": [
+     {
+      "k": "pv",
+      "cols": "O . t",
+      "rows": [
+       "0.8"
+      ],
+      "hl": [
+       "t"
+      ]
+     },
+     [
+      {
+       "k": "frac",
+       "items": [
+        [
+         8,
+         10
+        ]
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "0.8 = 8 tenths"
+       ]
+      }
+     ],
+     [
+      {
+       "k": "frac",
+       "items": [
+        [
+         8,
+         10
+        ]
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "0.8 = 8/10"
+       ]
+      }
+     ]
+    ],
+    "pic": {
+     "first": true,
+     "see": []
+    },
+    "boxes": [
+     "8",
+     "10"
+    ]
+   },
+   "line": "Changes a decimal to a tenths fraction: 8/10.",
+   "materials": "1 paper strip in 10 equal parts"
+  }
+ }
+}

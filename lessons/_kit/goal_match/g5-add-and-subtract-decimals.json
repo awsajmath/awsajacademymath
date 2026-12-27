@@ -1,0 +1,357 @@
+{
+ "id": "G5_Add_and_subtract_decimals",
+ "module": "g5_add_and_subtract_decimals",
+ "gap": "The Exit only adds. The goal is to add and subtract with an exchange.",
+ "new": {
+  "exit-0": {
+   "item": "dict(OLD, prompt=\"Find each answer.\", work=AN(S(\"12.25 + 3.09 = □\", \"8.47 − 2.9 = □\"), \"15.34\", \"5.57\"), a=\"15.34; 5.57\")",
+   "g": {
+    "intro": "In this problem we add decimals and subtract decimals.",
+    "teach": "12.25 + 3.09 = 15.34. 8.47 − 2.90 = 5.57. Each one needs an exchange.",
+    "how": [
+     "Line up the points in each one.",
+     "Add: 5 + 9 = 14 hundredths. Exchange 10 for 1 tenth: 15.34.",
+     "Subtract: 4 − 9 tenths is not enough. Exchange 1 one: 14 − 9 = 5. The answer is 5.57."
+    ],
+    "say": "I line up the / *decimal points*. / I exchange in each one. | 12.25 + 3.09 = [15.34]. / 8.47 − 2.9 = [5.57].",
+    "tier": "Exit: no change to the task. Read it aloud. Give grid paper.",
+    "watch": "8.18 for the subtraction (2.9 as 0.29). Response: “Point under point. 2.9 is 2.90.”",
+    "concrete": [
+     "Put 12.25 and 3.09 on a place value chart. Exchange 10 hundredths for 1 tenth: 15.34.",
+     "Put 8.47 on the chart. Exchange 1 one for 10 tenths.",
+     "Take away 2 ones and 9 tenths: 5.57."
+    ],
+    "visual": [
+     "Write each one on grid paper, points in a line.",
+     "Write a 0 in the empty hundredths: 2.90.",
+     "Write the small numbers for each exchange."
+    ],
+    "words": "Points in a line. 10 or more? Exchange 10 for 1. Not enough? Exchange 1 for 10.",
+    "best": [
+     {
+      "k": "column",
+      "op": "+",
+      "a": "12.25",
+      "b": "3.09",
+      "mode": "manual"
+     },
+     {
+      "k": "column",
+      "op": "-",
+      "a": "8.47",
+      "b": "2.9",
+      "mode": "manual"
+     },
+     {
+      "k": "pvchart",
+      "digits": "8.47",
+      "cols": [
+       "O",
+       "t",
+       "h"
+      ]
+     }
+    ]
+   },
+   "g3": {
+    "ask": "What is 12.25 + 3.09? What is 8.47 − 2.9?",
+    "right": "15.34; 5.57",
+    "mistake": "Writes 6.57 for 8.47 − 2.9: exchanges 1 one but does not cross it out."
+   },
+   "steps": {
+    "goal": "We find: 12.25 + 3.09 and 8.47 − 2.9.",
+    "steps": [
+     "Add first. Line up the points. Hundredths: 5 + 9 = 14. Write 4. Exchange 10 hundredths for 1 tenth.",
+     "Tenths: 2 + 0 + 1 = 3. Ones: 2 + 3 = 5. Tens: 1. The sum is 15.34.",
+     "Now subtract. 2.9 is 2.90. Hundredths: 7 − 0 = 7.",
+     "Tenths: 4 is less than 9. Exchange 1 one for 10 tenths: 14 − 9 = 5.",
+     "So 7 − 2 = 5 ones. 12.25 + 3.09 = 15.34 and 8.47 − 2.9 = 5.57."
+    ],
+    "why": "10 of one place make 1 of the next place. The value stays the same. Check: 5.57 + 2.9 = 8.47.",
+    "say": [
+     "Points under points.",
+     "10 hundredths make 1 tenth.",
+     "1 one makes 10 tenths."
+    ],
+    "answer": "12.25 + 3.09 = 15.34 and 8.47 − 2.9 = 5.57.",
+    "keep": [
+     {
+      "k": "col",
+      "op": "+",
+      "rows": [
+       "12.25",
+       "3.09"
+      ],
+      "ans": "??.?4",
+      "heads": true,
+      "hi": [
+       -2
+      ],
+      "carry": {
+       "-1": "1"
+      }
+     },
+     {
+      "k": "col",
+      "op": "+",
+      "rows": [
+       "12.25",
+       "3.09"
+      ],
+      "ans": "15.34",
+      "heads": true,
+      "hi": [
+       -1,
+       0,
+       1
+      ],
+      "carry": {
+       "-1": "1"
+      }
+     },
+     {
+      "k": "col",
+      "op": "−",
+      "rows": [
+       "8.47",
+       "2.90"
+      ],
+      "ans": "?.?7",
+      "heads": true,
+      "hi": [
+       -2
+      ]
+     },
+     {
+      "k": "col",
+      "op": "−",
+      "rows": [
+       "8.47",
+       "2.90"
+      ],
+      "ans": "?.57",
+      "heads": true,
+      "hi": [
+       -1
+      ],
+      "ex": {
+       "0": "7",
+       "-1": "14"
+      }
+     },
+     [
+      {
+       "k": "col",
+       "op": "−",
+       "rows": [
+        "8.47",
+        "2.90"
+       ],
+       "ans": "5.57",
+       "heads": true,
+       "hi": [
+        0
+       ],
+       "ex": {
+        "0": "7",
+        "-1": "14"
+       }
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "12.25 + 3.09 = 15.34",
+        "8.47 − 2.9 = 5.57"
+       ],
+       "size": 30
+      }
+     ]
+    ]
+   },
+   "line": "15.34 and 5.57: lines up the points and exchanges in both.",
+   "materials": "grid paper, place value counters"
+  },
+  "wedo-2": {
+   "item": "dict(OLD, prompt=\"A bottle holds 1.55 L of water. Sara drinks 0.9 L. How much water is left?\", work=AN(S(\"1.55 − 0.9 = □ L\"), \"0.65\"), a=\"0.65 L\")",
+   "g": {
+    "intro": "In this problem we find how much water is left.",
+    "teach": "Drinks means less, so subtract. 0.9 is 0.90. Exchange 1 one for 10 tenths.",
+    "how": [
+     "Write 0.9 as 0.90. Line up the points.",
+     "Hundredths: 5 − 0 = 5.",
+     "Tenths: 5 − 9 is not enough. Exchange 1 one: 15 − 9 = 6.",
+     "0.65 L is left."
+    ],
+    "say": "Left means *subtract*. / 0.9 is 0.90. / I exchange 1 one. | 1.55 − 0.90 = [0.65]. / [0.65] liters are left.",
+    "tier": "Give the first step: 1.55 − 0.90 is written. Student exchanges and subtracts.",
+    "watch": "Writing 1.46 (the 9 under the last 5). Response: “Point under point. 0.9 is 0.90.”",
+    "concrete": [
+     "Build 1.55 with counters: 1 one, 5 tenths, 5 hundredths.",
+     "Exchange 1 one for 10 tenths. Take away 9 tenths.",
+     "Counters left: 0.65."
+    ],
+    "visual": [
+     "Bar model: whole 1.55 L, part 0.9 L, the other part ?",
+     "1.55 − 0.90 = 0.65 on grid paper."
+    ],
+    "words": "Drinks means take away. Not enough tenths? Exchange 1 one.",
+    "best": [
+     {
+      "k": "barbuilder",
+      "story": "A bottle holds 1.55 L of water. Sara drinks 0.9 L. How much water is left?",
+      "target": {
+       "mode": "partwhole",
+       "whole": 1.55,
+       "parts": [
+        0.9,
+        "?"
+       ],
+       "unit": "L",
+       "answer": 0.65,
+       "k": "barmodel"
+      }
+     },
+     {
+      "k": "barmodel",
+      "mode": "partwhole",
+      "whole": 1.55,
+      "parts": [
+       0.9,
+       "?"
+      ],
+      "unit": "L",
+      "answer": 0.65
+     },
+     {
+      "k": "pvchart",
+      "digits": "1.55",
+      "cols": [
+       "O",
+       "t",
+       "h"
+      ]
+     }
+    ]
+   },
+   "g3": {
+    "say": "Write 0.9 as 0.90 to subtract.",
+    "ask": "How much water is left?",
+    "right": "0.65 L",
+    "mistake": "Writes 1.46 L: lines up the last digits, not the points."
+   },
+   "steps": {
+    "goal": "We find: how much water is left.",
+    "steps": [
+     "Read the story two times. The whole is 1.55 L. Take away 0.9 L.",
+     "Write 1.55 over 0.90. Line up the decimal points. Hundredths: 5 − 0 = 5.",
+     "Tenths: 5 is less than 9. Exchange 1 one for 10 tenths: 15 − 9 = 6.",
+     "Ones: 0 − 0 = 0.",
+     "So 1.55 − 0.9 = 0.65. 0.65 L of water is left."
+    ],
+    "why": "1 one makes 10 tenths. The value stays the same. Check: 0.65 + 0.9 = 1.55.",
+    "say": [
+     "There is less water now.",
+     "Points under points.",
+     "1.55 − 0.9 = 0.65."
+    ],
+    "answer": "1.55 − 0.9 = 0.65. 0.65 L of water is left.",
+    "pic": {
+     "first": true,
+     "see": []
+    },
+    "keep": [
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "parts": [
+         [
+          0.9,
+          "0.9 L",
+          "b"
+         ],
+         [
+          0.65,
+          "?",
+          "w"
+         ]
+        ],
+        "top": "1.55 L"
+       }
+      ]
+     },
+     {
+      "k": "col",
+      "op": "−",
+      "rows": [
+       "1.55",
+       "0.90"
+      ],
+      "ans": "_._5",
+      "heads": true,
+      "hi": [
+       -2
+      ]
+     },
+     {
+      "k": "col",
+      "op": "−",
+      "rows": [
+       "1.55",
+       "0.90"
+      ],
+      "ans": "_.65",
+      "heads": true,
+      "hi": [
+       -1
+      ],
+      "ex": {
+       "0": "0",
+       "-1": "15"
+      }
+     },
+     {
+      "k": "col",
+      "op": "−",
+      "rows": [
+       "1.55",
+       "0.90"
+      ],
+      "ans": "0.65",
+      "heads": true,
+      "hi": [
+       0
+      ],
+      "ex": {
+       "0": "0",
+       "-1": "15"
+      }
+     },
+     [
+      {
+       "k": "col",
+       "op": "−",
+       "rows": [
+        "1.55",
+        "0.90"
+       ],
+       "ans": "0.65",
+       "heads": true,
+       "ex": {
+        "0": "0",
+        "-1": "15"
+       }
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "0.65 L is left"
+       ]
+      }
+     ]
+    ]
+   },
+   "materials": "place value counters, grid paper"
+  }
+ }
+}

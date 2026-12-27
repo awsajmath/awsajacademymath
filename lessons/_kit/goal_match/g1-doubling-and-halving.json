@@ -1,0 +1,145 @@
+{
+ "id": "G1_Doubling_and_halving",
+ "module": "g1_doubling_and_halving",
+ "gap": "The Exit asked for a double only, and its picture showed all 18 counters. Half was not asked.",
+ "new": {
+  "exit-0": {
+   "item": "dict(wide=True, prompt=\"Double and halve.\", svg=tframes(9), work=AN(eqs(\"Double 9 = {B}\", \"Half of 20 = {B}\"), \"18\", \"10\"), a=\"Double 9 = 18 · Half of 20 = 10\")",
+   "g": {
+    "intro": "In this problem we double 9. Then we find half of 20.",
+    "teach": "Double: the same amount again. Half: 2 equal parts.",
+    "how": [
+     "Double 9: 9 and 9 more. 18.",
+     "Half of 20: share into 2 equal parts.",
+     "Each part is 10."
+    ],
+    "say": "*Double* is / the same amount again. / Double 9 is [18]. | *Half* is / 2 equal parts. / Half of 20 is [10].",
+    "tier": "Give 20 counters and 2 ten frames.",
+    "watch": "Writing 18 for half of 20 (takes away 2). Response: “Share 20 into 2 equal parts.”",
+    "concrete": [
+     "Put 9 counters on a ten frame. Put 9 more on another. Count all.",
+     "Deal 20 counters onto 2 plates. Count 1 plate."
+    ],
+    "visual": [
+     "Draw 9 dots, then 9 more.",
+     "Draw 2 boxes. Share 20 dots."
+    ],
+    "words": "Double: the same again. Half: 2 equal parts.",
+    "best": [
+     {
+      "k": "tenframe",
+      "count": 9,
+      "count2": 9,
+      "frames": 2
+     },
+     {
+      "k": "sharemat",
+      "total": 20,
+      "groups": 2,
+      "mode": "share"
+     },
+     {
+      "k": "equalgroups",
+      "groups": 2,
+      "each": 9,
+      "total": 18
+     }
+    ]
+   },
+   "g3": {
+    "say": "Show me what you learned today on your own.",
+    "ask": "What does double mean? What does half mean?",
+    "right": "Double 9 = 18 · Half of 20 = 10",
+    "mistake": "Writes 18 for half of 20: takes away 2."
+   },
+   "steps": {
+    "goal": "We find: double 9 and half of 20.",
+    "steps": [
+     "Double 9 means 9 and 9 more.",
+     "9 + 9 = 18. Double 9 is 18.",
+     "Half of 20 means share 20 into 2 equal parts.",
+     "So each part is 10. Half of 20 is 10."
+    ],
+    "why": "9 and 9 make 18. 10 and 10 make 20.",
+    "say": [
+     "9 and 9 more: 18.",
+     "2 equal parts of 20.",
+     "Half of 20 is 10."
+    ],
+    "answer": "Double 9 = 18. Half of 20 = 10.",
+    "keep": [
+     {
+      "k": "gk",
+      "p": [
+       [
+        "tf",
+        9,
+        0
+       ],
+       [
+        "t",
+        "9 and 9 more",
+        "n",
+        26
+       ]
+      ]
+     },
+     {
+      "k": "gk",
+      "p": [
+       [
+        "tf",
+        9,
+        0
+       ],
+       [
+        "tf",
+        0,
+        9
+       ],
+       [
+        "eq",
+        "9 + 9 = {b:18}",
+        36
+       ]
+      ]
+     },
+     {
+      "k": "arr",
+      "r": 2,
+      "c": 10,
+      "as": "dot"
+     },
+     [
+      {
+       "k": "arr",
+       "r": 2,
+       "c": 10,
+       "as": "dot",
+       "rcuts": [
+        1
+       ],
+       "h": 160
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "eq",
+         "Half of 20 = {b:10}",
+         36
+        ]
+       ]
+      }
+     ]
+    ],
+    "pic": {
+     "first": true,
+     "see": []
+    }
+   },
+   "line": "18 and 10: doubles and halves.",
+   "materials": "20 counters, 2 ten frames, 2 plates"
+  }
+ }
+}

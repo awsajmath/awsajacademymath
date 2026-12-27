@@ -75,11 +75,11 @@
   },
   {
    "n": 9,
-   "say": "5 circles show 10 apples, so 1 circle is 10 ÷ 5.",
-   "ask": "How many pieces is 1 circle?",
+   "say": "First I choose the key. I try it on the biggest number.",
+   "ask": "How many circles for 11 if 1 circle is 1?",
    "look_for": {
-    "right": "2 pieces; orange 3, banana 5 and a half circles",
-    "mistake": "Writes 10 in the key: gives the total, not 1 circle."
+    "right": "1 circle = 2; circles 5, 3, 5 and a half",
+    "mistake": "Chooses 1 circle = 1: 11 circles do not fit in the row."
    }
   },
   {
@@ -129,11 +129,11 @@
   },
   {
    "n": 15,
-   "say": "Count in 5s to 15.",
-   "ask": "If 1 circle = 5, how many circles show 15?",
+   "say": "Pick the key that makes few, whole circles.",
+   "ask": "Which key is best for 10, 20 and 45?",
    "look_for": {
-    "right": "3 circles",
-    "mistake": "Writing 15: the number, not the circles."
+    "right": "1 circle = 5 (2, 4 and 9 circles)",
+    "mistake": "Picks 1 circle = 20: 45 needs part of a circle."
    }
   },
   {
@@ -168,35 +168,35 @@
    "say": "Let's check your You Do answers.",
    "ask": "How many circles show 12 cars?",
    "look_for": {
-    "right": "1: 3 circles · 2: 3 circles · 3: 6 circles · 4: 6, 2, 5, 5 and 8 circles · 5: 1 circle = 5 children. Draw 4 circles · 1 circle = 10 children. Draw 2 circles. Also 1 circle = 1, 2, 4 or 20 children.",
+    "right": "1: 3 circles · 2: 1 circle = 5 (2, 4 and 9 circles) · 3: 6 circles · 4: 6, 2, 5, 5 and 8 circles · 5: 1 circle = 5 children. Draw 4 circles · 1 circle = 10 children. Draw 2 circles. Also 1 circle = 1, 2, 4 or 20 children.",
     "mistake": "Drawing 12 circles for 12 cars."
    }
   },
   {
    "n": 20,
    "say": "Work alone, then check how you feel.",
-   "ask": "What is the key if 5 squares show 50?",
+   "ask": "How many circles for 90 if 1 circle is 1?",
    "look_for": {
-    "right": "1: cats 2, dogs 5, fish 3 and a half circles · 2: 10",
-    "mistake": "Leaving out the half circle for 7."
+    "right": "1: cats 2, birds 5, fish 3 and a half circles · 2: 1 circle = 10; 4 circles",
+    "mistake": "2: circles 1 circle = 1: that needs 90 circles."
    }
   },
   {
    "n": 21,
+   "say": "Count in 5s to 15.",
+   "ask": "If 1 circle = 5, how many circles show 15?",
+   "look_for": {
+    "right": "3 circles",
+    "mistake": "Writing 15: the number, not the circles."
+   }
+  },
+  {
+   "n": 22,
    "say": "Put together to find all; compare to find how many more.",
    "ask": "How many children voted?",
    "look_for": {
     "right": "1. 5 + 3 + 7 + 4 = 19 children. 2. 7 − 3 = 4 more",
     "mistake": "2: writes 10: adds 7 and 3 instead of finding the difference."
-   }
-  },
-  {
-   "n": 22,
-   "say": "Pick the key that makes few, whole circles.",
-   "ask": "Which key is best for 10, 20 and 45?",
-   "look_for": {
-    "right": "1 circle = 5 (2, 4 and 9 circles)",
-    "mistake": "Picks 1 circle = 20: 45 needs part of a circle."
    }
   },
   {

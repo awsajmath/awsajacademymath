@@ -36,6 +36,8 @@
   "d0e912ead6": "Give the first step: 4 × 6 = 24 is written. Student does 24 − 5.",
   "fb319f8f71": "One question at a time: cover question 2. Do the dates first with counters.",
   "3c1297b71f": "Do 1 way together. Then the student makes a different one.",
-  "d79c8620f3": "Give the first number. The student finds the rest, then tries a different first number."
+  "d79c8620f3": "Give the first number. The student finds the rest, then tries a different first number.",
+  "33d44584b5": "Do step 1 only, with counters: 3 bags of 5. Then take 2 away.",
+  "1ae4f207ef": "Exit: no change to the task. Read it aloud; answer by pointing or saying."
  }
 }

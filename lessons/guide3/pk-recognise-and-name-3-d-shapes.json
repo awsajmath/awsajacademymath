@@ -165,11 +165,11 @@
   },
   {
    "n": 19,
-   "say": "Find the sphere and tell me roll or stack.",
-   "ask": "Does the sphere roll or stack?",
+   "say": "Point to each shape. Say its name.",
+   "ask": "What is this shape? Does it roll or stack?",
    "look_for": {
-    "right": "The sphere: it rolls (a curved surface).",
-    "mistake": "Points to the cylinder: sees a curved face and thinks sphere."
+    "right": "Cylinder: it rolls. Cube: it stacks.",
+    "mistake": "Says circle and square: uses the names of flat shapes."
    }
   },
   {

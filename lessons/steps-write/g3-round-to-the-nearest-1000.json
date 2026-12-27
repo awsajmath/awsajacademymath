@@ -55,22 +55,22 @@
   "answer": "2,400 is closer to 2,000. It rounds to 2,000."
  },
  "ido-1": {
-  "asks": {"n": 6, "3": "The neighbor is 6. What does 5,768 round to now?"},
-  "goal": "We find: 5,768 rounded to the nearest 10, 100 and 1,000.",
+  "asks": {"n": 4, "2": "6,500 is exactly halfway. Which way does it go?"},
+  "goal": "We find: 6,500 rounded to the nearest 1,000.",
   "steps": [
-   "Nearest 10: circle the tens digit, 6. Its neighbor is 8.",
-   "8 is 5 or more. Up the score. The digit to the right becomes 0: 5,770.",
-   "Nearest 100: circle the hundreds digit, 7. Its neighbor is 6.",
-   "6 is 5 or more. Up the score. The digits to the right become 0: 5,800.",
-   "Nearest 1,000: circle the thousands digit, 5. Its neighbor is 7. 7 is 5 or more: 6,000.",
-   "So 5,768 rounds to 5,770 (nearest 10), 5,800 (nearest 100) and 6,000 (nearest 1,000)."
+   "6,500 is between 6,000 and 7,000.",
+   "Halfway is 6,500. The number is exactly halfway.",
+   "Look at the hundreds digit: 5. 5 or more goes to the next thousand.",
+   "So 6,500 rounds to 7,000."
   ],
-  "why": "Each time, 5,768 is after halfway, so it is closer to the next one.",
+  "why": "6,500 is 500 from each end. The rule is: halfway goes to the next thousand.",
   "say": [
-   "Circle the place.",
-   "The neighbor decides."
+   "6,500 is exactly halfway.",
+   "5 or more goes up.",
+   "6,500 rounds to 7,000."
   ],
-  "answer": "5,768 rounds to 5,770 (nearest 10), 5,800 (nearest 100) and 6,000 (nearest 1,000)."
+  "answer": "6,500 rounds to 7,000.",
+  "keep": [{"k": "line", "lo": 6000, "hi": 7000, "step": 100, "lab": [6000, 7000], "pts": [[6500, "6,500", "r"]]}, {"k": "line", "lo": 6000, "hi": 7000, "step": 100, "lab": [6000, 7000], "half": 6500, "pts": [[6500, "6,500", "r"]], "jumps": [[6500, 6000, "500"], [6500, 7000, "500"]]}, {"k": "pv", "cols": "Th H T O", "rows": ["6,500"], "hl": ["H"]}, {"k": "line", "lo": 6000, "hi": 7000, "step": 100, "lab": [6000, 7000], "half": 6500, "pts": [[6500, "6,500", "r"]], "ring": [7000], "jumps": [[6500, 7000, ""]]}]
  },
  "ido-2": {
   "asks": {"n": 6, "2": "Look at 3. Is it 4 or less, or 5 or more?"},
@@ -249,23 +249,20 @@
   "note": "The Exit key is empty in the lesson data; the answer is worked out and agrees with the guide."
  },
  "exit-1": {
-  "asks": {"n": 4, "2": "Is 2,904 nearer to 2,000 or to 3,000?"},
-  "goal": "We find: 2,904 rounded to the nearest 10, 100 and 1,000.",
+  "asks": {"n": 3, "1": "Is 2,904 before or after halfway?"},
+  "goal": "We find: 8,500 and 2,904 rounded to the nearest 1,000.",
   "steps": [
-   "Nearest 10: 2,904 is between 2,900 and 2,910, before 2,905. It is nearer 2,900.",
-   "Nearest 100: 2,904 is between 2,900 and 3,000, before 2,950. It is nearer 2,900.",
-   "Nearest 1,000: 2,904 is between 2,000 and 3,000, after 2,500. It is nearer 3,000.",
-   "So 2,904 rounds to 2,900 (nearest 10), 2,900 (nearest 100) and 3,000 (nearest 1,000)."
+   "8,500 is exactly halfway from 8,000 to 9,000. Its hundreds digit is 5. It goes to 9,000.",
+   "2,904 is after halfway, 2,500. Its hundreds digit is 9. It goes to 3,000.",
+   "So 8,500 → 9,000 and 2,904 → 3,000."
   ],
-  "why": "2,904 is before halfway for the nearest 10 and 100; after halfway for the nearest 1,000.",
+  "why": "5 or more in the hundreds goes to the next thousand.",
   "say": [
-   "Find the numbers before and after.",
-   "Mark halfway.",
-   "Go to the nearer one."
+   "Look at the hundreds digit.",
+   "5 or more goes up."
   ],
-  "answer": "2,904 rounds to 2,900 (nearest 10), 2,900 (nearest 100) and 3,000 (nearest 1,000).",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out and agrees with the guide.",
-  "keep": [[{"k": "line", "lo": 2900, "hi": 2910, "step": 1.0, "lab": [2900, 2910], "half": 2905.0, "pts": [[2904, "2,904", "r"]], "jumps": [[2904, 2900, ""]], "ring": [2900]}, {"k": "gk", "p": [["eq", "halfway: 2,905", 28]]}], [{"k": "line", "lo": 2900, "hi": 3000, "step": 10.0, "lab": [2900, 3000], "half": 2950.0, "pts": [[2904, "2,904", "r"]], "jumps": [[2904, 2900, ""]], "ring": [2900]}, {"k": "gk", "p": [["eq", "halfway: 2,950", 28]]}], [{"k": "line", "lo": 2000, "hi": 3000, "step": 100.0, "lab": [2000, 3000], "half": 2500.0, "pts": [[2904, "2,904", "r"]], "jumps": [[2904, 3000, ""]], "ring": [3000]}, {"k": "gk", "p": [["eq", "halfway: 2,500", 28]]}], [{"k": "tab", "head": ["2,904", "Between", "Rounds to"], "rows": [["nearest 10", "2,900 and 2,910", "2,900"], ["nearest 100", "2,900 and 3,000", "2,900"], ["nearest 1,000", "2,000 and 3,000", "3,000"]], "hc": [2], "first": true}]]
+  "answer": "8,500 rounds to 9,000. 2,904 rounds to 3,000.",
+  "keep": [{"k": "line", "lo": 8000, "hi": 9000, "step": 100, "lab": [8000, 9000], "half": 8500, "pts": [[8500, "8,500", "r"]], "ring": [9000], "jumps": [[8500, 9000, ""]]}, {"k": "line", "lo": 2000, "hi": 3000, "step": 100, "lab": [2000, 3000], "half": 2500, "pts": [[2904, "2,904", "r"]], "ring": [3000], "jumps": [[2904, 3000, ""]]}, {"k": "eq", "rows": ["8,500 → [9,000]", "2,904 → [3,000]"]}]
  },
  "youdo-1": {
   "asks": {"n": 6, "2": "Look at 2. Is it 4 or less, or 5 or more?"},

@@ -93,11 +93,11 @@
   },
   {
    "n": 11,
-   "say": "Ones go under ones, tens under tens.",
-   "ask": "What is 7 + 6?",
+   "say": "Make the next ten first. Then add the rest.",
+   "ask": "How many does 27 need to make 30?",
    "look_for": {
-    "right": "33. 7 + 6 = 13: write 3 ones and move 1 ten.",
-    "mistake": "Writes 213, not moving the ten to the tens column."
+    "right": "27 + 3 = 30, 30 + 3 = 33",
+    "mistake": "Writes 36: adds all 6 again after making 30."
    }
   },
   {
@@ -129,11 +129,11 @@
   },
   {
    "n": 15,
-   "say": "Add the ones first, then the tens.",
-   "ask": "What is 8 + 5 in the ones?",
+   "say": "Make 50 first, then add the rest.",
+   "ask": "What goes with 47 to make 50?",
    "look_for": {
-    "right": "43",
-    "mistake": "Writes 33, not moving the new ten to the tens."
+    "right": "47 + 3 = 50, 50 + 2 = 52",
+    "mistake": "Writes 42, forgetting to move to the next ten."
    }
   },
   {
@@ -159,7 +159,7 @@
    "say": "Mark your own work with a colored pen.",
    "ask": "What is 17 + 3?",
    "look_for": {
-    "right": "1: 20 · 21 · 22 · 2: 43 · 3: No. 17 + 3 = 20, 20 + 2 = 22. · 4: 26 + 8 = 34 · 58 + 6 = 64. The 2 ones digits must add to more than 10.",
+    "right": "1: 20 · 21 · 22 · 2: 47 + 3 = 50, 50 + 2 = 52 · 3: No. 17 + 3 = 20, 20 + 2 = 22. · 4: 26 + 8 = 34 · 58 + 6 = 64. The 2 ones digits must add to more than 10.",
     "mistake": "Writes 33 for 38 + 5, not exchanging the ten."
    }
   },
@@ -228,11 +228,11 @@
   },
   {
    "n": 26,
-   "say": "Make 50 first, then add the rest.",
-   "ask": "What goes with 47 to make 50?",
+   "say": "Add the ones first, then the tens.",
+   "ask": "What is 8 + 5 in the ones?",
    "look_for": {
-    "right": "47 + 3 = 50, 50 + 2 = 52",
-    "mistake": "Writes 42, forgetting to move to the next ten."
+    "right": "43",
+    "mistake": "Writes 33, not moving the new ten to the tens."
    }
   },
   {

@@ -35,24 +35,22 @@
   "keep": [{"k": "open", "stops": ["11:40", "12:00", "12:15"], "jumps": [], "at": [0, 57, 100]}, {"k": "open", "stops": ["11:40", "12:00", "12:15"], "jumps": [[0, 1, "20 min"]], "at": [0, 57, 100]}, {"k": "open", "stops": ["11:40", "12:00", "12:15"], "jumps": [[0, 1, "20 min"], [1, 2, "15 min"]], "at": [0, 57, 100]}, {"k": "open", "stops": ["11:40", "12:00", "12:15"], "jumps": [[0, 1, "20 min"], [1, 2, "15 min"], [0, 2, "?", "b"]], "at": [0, 57, 100]}, {"k": "open", "stops": ["11:40", "12:00", "12:15"], "jumps": [[0, 1, "20 min"], [1, 2, "15 min"], [0, 2, "35 min", "b"]], "at": [0, 57, 100]}]
  },
  "exit-1": {
-  "asks": {"n": 5, "1": "Do we count on or count back from 7:15?"},
-  "goal": "We find: the time Fatima comes.",
+  "goal": "We find: the end time.",
   "steps": [
-   "Early means before school starts.",
-   "Start at 7:15 a.m. Count back.",
-   "Jump back 15 minutes to 7:00 a.m.",
-   "Jump back 5 more minutes.",
-   "So Fatima comes at 6:55 a.m."
+   "Start at 8:20 a.m.",
+   "Jump on 1 hour to 9:20 a.m.",
+   "Jump on 35 minutes. Where do you land?",
+   "So the trip ends at 9:55 a.m."
   ],
-  "why": "From 6:55 a.m. to 7:15 a.m. is 20 minutes.",
+  "why": "From 8:20 a.m. to 9:55 a.m. is 1 hour and 35 minutes.",
   "say": [
-   "Early means before.",
-   "Count back from 7:15 a.m.",
-   "Fatima comes at 6:55 a.m."
+   "Start at 8:20 a.m.",
+   "Jump the hour first.",
+   "It ends at 9:55 a.m."
   ],
-  "answer": "Fatima comes at 6:55 a.m.",
-  "note": "Exit answer key is empty; 6:55 a.m. is from the guide.",
-  "keep": [{"k": "open", "stops": ["Fatima comes: ?", "school: 7:15"], "jumps": []}, [{"k": "clock", "times": ["7:15"]}], {"k": "open", "stops": ["?", "7:00", "7:15"], "jumps": [[2, 1, "−15 min"]], "at": [0, 5, 20]}, {"k": "open", "stops": ["?", "7:00", "7:15"], "jumps": [[2, 1, "−15 min"], [1, 0, "−5 min"]], "at": [0, 5, 20]}, {"k": "open", "stops": ["6:55", "7:00", "7:15"], "jumps": [[2, 1, "−15 min"], [1, 0, "−5 min"]], "at": [0, 5, 20]}]
+  "answer": "The trip ends at 9:55 a.m.",
+  "keep": [{"k": "open", "stops": ["8:20", "", "?"], "at": [0, 60, 95], "jumps": []}, {"k": "open", "stops": ["8:20", "9:20", "?"], "at": [0, 60, 95], "jumps": [[0, 1, "+1 h"]]}, {"k": "open", "stops": ["8:20", "9:20", "?"], "at": [0, 60, 95], "jumps": [[0, 1, "+1 h"], [1, 2, "+35 min"]]}, {"k": "open", "stops": ["8:20", "9:20", "9:55"], "at": [0, 60, 95], "jumps": [[0, 1, "+1 h"], [1, 2, "+35 min"]]}],
+  "pic": {"first": true, "see": []}
  },
  "pre-0": {
   "asks": {"n": 3, "2": "How many g are 10 parts of 100 g?"},
@@ -107,20 +105,19 @@
   "goal": "We find: how much water is left.",
   "steps": [
    "Change 1 L to mL: 1 L is 1,000 mL.",
-   "Draw a bar model. The whole is 1,000 mL. One part is 400 mL.",
-   "The other part is what is left.",
-   "Think in hundreds: 10 hundreds − 4 hundreds.",
-   "So 1,000 mL − 400 mL = 600 mL."
+   "Draw a bar model. Put in 2 cups of 150 mL.",
+   "Step 1. Find the 2 cups: 2 × 150 = 300.",
+   "So take 300 from 1,000. 1,000 − 300 = 700. 700 mL is left."
   ],
-  "why": "The whole and the part must be in the same unit, so we change L to mL first.",
+  "why": "The 2 cups come out of the bottle, so we find the cups first. Then we take them away.",
   "say": [
-   "Make the units the same.",
-   "1 L is 1,000 mL.",
-   "1,000 − 400 = 600.",
-   "600 mL is left."
+   "2 cups of 150 is 300.",
+   "1,000 − 300 = 700.",
+   "700 mL is left."
   ],
-  "answer": "1 L = 1,000 mL. 1,000 mL − 400 mL = 600 mL. 600 mL is left.",
-  "keep": [{"k": "bar", "rows": [{"parts": [[1, "1 L", "b"]]}, {"parts": [[1, "1,000 mL", "g"]]}], "fit": true}, {"k": "bar", "rows": [{"parts": [[400, "400 mL", "b"], [600, "", "y", "d"]], "top": "1,000 mL"}]}, {"k": "bar", "rows": [{"parts": [[400, "400 mL", "b"], [600, "?", "y", "d"]], "top": "1,000 mL"}]}, {"k": "bar", "rows": [{"parts": [[1, "100", "b", "x"], [1, "100", "b", "x"], [1, "100", "b", "x"], [1, "100", "b", "x"], [1, "100", "y"], [1, "100", "y"], [1, "100", "y"], [1, "100", "y"], [1, "100", "y"], [1, "100", "y"]], "top": "10 hundreds"}]}, {"k": "bar", "rows": [{"parts": [[400, "400 mL", "b", "x"], [600, "600 mL", "y"]], "top": "1,000 mL"}]}]
+  "answer": "2 × 150 = 300 mL. 1,000 − 300 = 700 mL. 700 mL is left.",
+  "keep": [[{"k": "bar", "rows": [{"parts": [[1000, "1 L", "o"]], "top": "1,000 mL"}]}], {"k": "bar", "rows": [{"parts": [[150, "150", "b"], [150, "150", "b"], [700, "?", "o"]], "top": "1,000 mL"}]}, [{"k": "bar", "rows": [{"parts": [[150, "150", "b"], [150, "150", "b"], [700, "?", "o"]], "top": "1,000 mL"}]}, {"k": "eq", "rows": ["2 × 150 = 300"]}], [{"k": "bar", "rows": [{"parts": [[300, "300", "b"], [700, "700 mL", "o"]], "top": "1,000 mL"}]}, {"k": "eq", "rows": ["1,000 − 300 = 700"]}]],
+  "pic": {"first": true, "see": []}
  },
  "wedo-2": {
   "goal": "We find: QR 10 − QR 3.75 = ?",

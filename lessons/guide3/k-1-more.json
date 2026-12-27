@@ -129,11 +129,11 @@
   },
   {
    "n": 15,
-   "say": "Let's find the missing number.",
-   "ask": "What is the missing number?",
+   "say": "Finger on 1. Jump 1 box.",
+   "ask": "What is 1 more than 1?",
    "look_for": {
-    "right": "4",
-    "mistake": "Writes 6: finds 1 more than 5, not 1 less."
+    "right": "2",
+    "mistake": "Writes 0: goes left."
    }
   },
   {

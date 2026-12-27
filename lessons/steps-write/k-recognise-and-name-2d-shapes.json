@@ -15,33 +15,23 @@
   "answer": "The next number is 40."
  },
  "exit-0": {
-  "asks": {"n": 5, "3": "Are all the sides the same length?"},
-  "goal": "We find: how many sides the turned shape has, and its name.",
+  "goal": "We find: the rectangle and the square.",
   "steps": [
-   "The shape is turned. Turning does not change it.",
-   "Put a finger on one side. Count each side once.",
-   "1, 2, 3, 4. Write 4.",
-   "Check: the 4 sides are all the same length.",
-   "So it has 4 sides. It is a square. Circle square."
+   "Count the sides of each shape. B and C have 4 sides.",
+   "B has 2 long sides and 2 short sides. It is the rectangle.",
+   "C is turned. Its 4 sides are all the same. It is the square.",
+   "So circle B, the rectangle, and C, the square."
   ],
-  "why": "It has 4 sides, all the same length, so it is a square, even when turned.",
+  "why": "Turning a shape does not change its name. We look at the sides.",
   "say": [
-   "4 sides, all the same:",
-   "a square.",
-   "It is a square."
+   "B has 2 long, 2 short sides.",
+   "It is the rectangle.",
+   "C has 4 sides, all the same.",
+   "It is the square."
   ],
-  "answer": "It has 4 sides. It is a square.",
-  "note": "Answer key is empty; used the guide's 'This shows 4 sides, square'.",
-  "keep": [{"k": "own"}, {"k": "own", "marks": [["line", 78, 18, 138, 78, "r"], ["t", 122, 38, "1", "r", 20]]}, {"k": "own", "marks": [["line", 78, 18, 138, 78, "r"], ["line", 138, 78, 78, 138, "r"], ["line", 78, 138, 18, 78, "r"], ["line", 18, 78, 78, 18, "r"], ["t", 122, 38, "1", "r", 20], ["t", 122, 120, "2", "r", 20], ["t", 34, 120, "3", "r", 20], ["t", 34, 38, "4", "r", 20]]}, {"k": "own", "marks": [["line", 102, 54, 114, 42, "b"], ["line", 102, 102, 114, 114, "b"], ["line", 42, 114, 54, 102, "b"], ["line", 42, 42, 54, 54, "b"], ["t", 78, 78, "same", "b", 20]]}, [{"k": "own", "marks": [["t", 122, 38, "1", "r", 20], ["t", 122, 120, "2", "r", 20], ["t", 34, 120, "3", "r", 20], ["t", 34, 38, "4", "r", 20]], "h": 190}, {"k": "gk", "p": [["eq", "{b:4} sides", 32], ["opt", [["square", "now"], ["triangle", "dim"]]]]}]],
-  "pic": {"fp": "h1x70d", "make": [
-    ["Make this shape. Put a stick on 1 side.", {"k": "own", "marks": [["line", 78, 18, 138, 78, "r"]], "crop": [-14, -8, 184, 172]}],
-    ["Put a stick on every side.", {"k": "own", "marks": [["line", 78, 18, 138, 78, "r"], ["line", 138, 78, 78, 138, "r"], ["line", 78, 138, 18, 78, "r"], ["line", 18, 78, 78, 18, "r"]], "crop": [-14, -8, 184, 172]}],
-    ["Count the sticks. What is the last number?", {"k": "own", "marks": [["line", 78, 18, 138, 78, "r"], ["line", 138, 78, 78, 138, "r"], ["line", 78, 138, 18, 78, "r"], ["line", 18, 78, 78, 18, "r"], ["t", 119, 37, "1", "k", 30], ["t", 119, 119, "2", "k", 30], ["t", 37, 119, "3", "k", 30], ["t", 37, 37, "?", "k", 30]], "crop": [-14, -8, 184, 172]}]], "see": [
-    ["Look at the shape. It is turned. Trace 1 side. Say 1.", {"k": "own", "marks": [["line", 78, 18, 138, 78, "r"], ["t", 119, 37, "1", "k", 30]], "crop": [-14, -8, 184, 172]}],
-    ["Trace the other sides. How many sides?", {"k": "own", "marks": [["line", 78, 18, 138, 78, "r"], ["line", 138, 78, 78, 138, "r"], ["line", 78, 138, 18, 78, "r"], ["line", 18, 78, 78, 18, "r"], ["t", 119, 37, "1", "k", 30], ["t", 119, 119, "2", "k", 30], ["t", 37, 119, "3", "k", 30], ["t", 37, 37, "?", "k", 30]], "crop": [-14, -8, 184, 172]}],
-    ["Look at the sides. Are they the same length?", {"k": "own", "marks": [["line", 102, 54, 114, 42, "b"], ["line", 102, 102, 114, 114, "b"], ["line", 42, 114, 54, 102, "b"], ["line", 42, 42, 54, 54, "b"]], "crop": [-14, -8, 184, 172]}],
-    ["Count the sides of each name shape. Which one matches?", [{"k": "own", "marks": [["line", 78, 18, 138, 78, "r"], ["line", 138, 78, 78, 138, "r"], ["line", 78, 138, 18, 78, "r"], ["line", 18, 78, 78, 18, "r"]], "h": 170, "crop": [-14, -8, 184, 172]}, {"k": "shape", "shapes": [{"p": [[0, 0], [100, 0], [50, 87]], "t": "triangle", "c": "w"}, {"p": [[0, 0], [87, 0], [87, 87], [0, 87]], "t": "square", "c": "w"}]}]],
-    ["So write how many sides. Circle the name.", [{"k": "own", "marks": [["t", 119, 37, "1", "k", 30], ["t", 119, 119, "2", "k", 30], ["t", 37, 119, "3", "k", 30], ["t", 37, 37, "?", "k", 30]], "h": 230, "crop": [-14, -8, 184, 172]}, {"k": "gk", "p": [["opt", ["triangle", "square"]]]}]]]}
+  "answer": "B is the rectangle. C is the square.",
+  "keep": [{"k": "own", "marks": [["t", 61, 172, "3 sides", "k", 22], ["t", 183, 172, "4 sides", "k", 22], ["t", 305, 172, "4 sides", "k", 22], ["t", 427, 172, "round", "k", 22], ["t", 549, 172, "5 sides", "k", 22]], "crop": [0, 0, 610, 190]}, {"k": "own", "marks": [["ring", 127, 1, 112, 140, "r"], ["t", 183, 172, "rectangle", "k", 22]], "crop": [0, 0, 610, 190]}, {"k": "own", "marks": [["ring", 127, 1, 112, 140, "b"], ["t", 183, 172, "rectangle", "k", 22], ["ring", 249, 1, 112, 140, "r"], ["t", 305, 172, "square", "k", 22]], "crop": [0, 0, 610, 190]}, {"k": "own", "marks": [["ring", 127, 1, 112, 140, "r"], ["t", 183, 172, "rectangle", "k", 22], ["ring", 249, 1, 112, 140, "r"], ["t", 305, 172, "square", "k", 22]], "crop": [0, 0, 610, 190]}],
+  "pic": {"first": true, "see": []}
  },
  "exit-1": {
   "asks": {"n": 5, "1": "Does A have 3 sides?"},

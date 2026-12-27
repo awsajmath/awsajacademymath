@@ -165,11 +165,11 @@
   },
   {
    "n": 19,
-   "say": "Take away the 60 minutes in 1 hour.",
-   "ask": "What is 85 − 60?",
+   "say": "Which is less: half an hour or 40 minutes? Write the sign.",
+   "ask": "How many minutes are in half an hour?",
    "look_for": {
-    "right": "25",
-    "mistake": "Writes 85: does not take away the 60 minutes."
+    "right": "<",
+    "mistake": "Compares without changing half an hour to 30 minutes."
    }
   },
   {
@@ -204,7 +204,7 @@
    "say": "Mark your own work with a colored pen.",
    "ask": "What is 85 − 60?",
    "look_for": {
-    "right": "1: 60 · 2: 30 · 3: b) 15 minutes · 4: 70 · 5: 25 · 6: > · 7: Read 40 minutes + draw 20 minutes = 1 hour. Check: the 2 numbers make 60 minutes. · 8: 60; 30",
+    "right": "1: 60 · 2: 30 · 3: b) 15 minutes · 4: 70 · 5: < · 6: > · 7: Read 40 minutes + draw 20 minutes = 1 hour. Check: the 2 numbers make 60 minutes. · 8: 60; 30",
     "mistake": "5: writes 85: does not take away the 60 minutes in 1 hour."
    }
   },
@@ -219,20 +219,20 @@
   },
   {
    "n": 25,
-   "say": "Which is less: half an hour or 40 minutes? Write the sign.",
-   "ask": "How many minutes are in half an hour?",
-   "look_for": {
-    "right": "<",
-    "mistake": "Compares without changing half an hour to 30 minutes."
-   }
-  },
-  {
-   "n": 26,
    "say": "1 hour is 60 minutes.",
    "ask": "What is 60 + 15?",
    "look_for": {
     "right": "75",
     "mistake": "Writes 115, thinking 1 hour is 100."
+   }
+  },
+  {
+   "n": 26,
+   "say": "Take away the 60 minutes in 1 hour.",
+   "ask": "What is 85 − 60?",
+   "look_for": {
+    "right": "25",
+    "mistake": "Writes 85: does not take away the 60 minutes."
    }
   },
   {

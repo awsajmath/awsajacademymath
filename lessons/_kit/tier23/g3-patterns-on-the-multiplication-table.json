@@ -29,6 +29,7 @@
   "15d54f7c23": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
   "2cca8c3d6e": "Give the first step: 15 + 3 = 18 is written. Student adds 3 two more times.",
   "cac6ca6644": "Give the first number. The student finds the rest, then tries a different first number.",
-  "3e3b3868d4": "Do 1 way together. Then the student makes a different one."
+  "3e3b3868d4": "Do 1 way together. Then the student makes a different one.",
+  "5cf5ed8cd2": "Exit: no change to the task. Read it aloud; answer by pointing or saying."
  }
 }

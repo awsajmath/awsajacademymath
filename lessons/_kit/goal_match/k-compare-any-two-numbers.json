@@ -1,0 +1,214 @@
+{
+ "id": "K_Compare_any_two_numbers",
+ "module": "k_compare_any_two_numbers",
+ "gap": "The Exit used words (9 tens, 2 tens) that no I Do shows.",
+ "new": {
+  "exit-0": {
+   "item": "dict(OLD, work=AN(sign(38, 71) + sign(90, 84), \"&lt;\", \"&gt;\"), a=\"38 < 71 · 90 > 84\")",
+   "g": {
+    "intro": "In this problem we write 2 signs.",
+    "teach": "Look at the tens first. More tens is the greater number.",
+    "how": [
+     "38 and 71: 3 tens and 7 tens. Write <.",
+     "90 and 84: 9 tens and 8 tens. Write >."
+    ],
+    "say": "I look at the *tens* first. | 38 is [less than] 71. | 90 is [greater than] 84.",
+    "tier": "Compare 30 and 70 first. Which has more tens?",
+    "watch": "Writing 38 > 71 (8 is more than 1). Response: “Look at the tens: 3 and 7.”",
+    "concrete": [
+     "Build 38 and 71 with rods and cubes.",
+     "Compare the rods: 3 and 7.",
+     "Build 90 and 84. Compare the rods: 9 and 8."
+    ],
+    "visual": [
+     "Draw a stick for each ten.",
+     "Draw a dot for each one.",
+     "Compare the sticks."
+    ],
+    "words": "Which number has more tens?",
+    "best": [
+     {
+      "k": "compare",
+      "a": 38,
+      "b": 71
+     },
+     {
+      "k": "compare",
+      "a": 90,
+      "b": 84
+     },
+     {
+      "k": "base10",
+      "a": 38,
+      "b": 71,
+      "op": "show",
+      "cols": [
+       "T",
+       "O"
+      ]
+     }
+    ]
+   },
+   "g3": {
+    "say": "Show me what you learned today.",
+    "ask": "Which sign: <, > or =?",
+    "right": "38 < 71 · 90 > 84",
+    "mistake": "Writes 38 > 71: looks at the ones, 8 and 1."
+   },
+   "steps": {
+    "goal": "We find: <, > or = for each pair.",
+    "steps": [
+     "Look at the tens first.",
+     "38 has 3 tens. 71 has 7 tens. 38 is less.",
+     "90 has 9 tens. 84 has 8 tens. 90 is greater.",
+     "So 38 < 71 and 90 > 84."
+    ],
+    "why": "In each pair, more tens is greater.",
+    "say": [
+     "I look at the tens first.",
+     "38 is less than 71.",
+     "90 is greater than 84."
+    ],
+    "answer": "38 < 71 and 90 > 84.",
+    "keep": [
+     {
+      "k": "gk",
+      "p": [
+       [
+        "pv",
+        [
+         "Tens",
+         "Ones"
+        ],
+        [
+         [
+          "3",
+          "8"
+         ],
+         [
+          "7",
+          "1"
+         ]
+        ],
+        {
+         "hl": 0
+        }
+       ]
+      ]
+     },
+     {
+      "k": "gk",
+      "p": [
+       [
+        "row",
+        [
+         "col",
+         [
+          "b10",
+          0,
+          3,
+          8
+         ],
+         [
+          "t",
+          "38",
+          "k",
+          24
+         ]
+        ],
+        [
+         "col",
+         [
+          "b10",
+          0,
+          7,
+          1
+         ],
+         [
+          "t",
+          "71",
+          "k",
+          24
+         ]
+        ],
+        {
+         "gap": 70
+        }
+       ]
+      ]
+     },
+     {
+      "k": "gk",
+      "p": [
+       [
+        "row",
+        [
+         "col",
+         [
+          "b10",
+          0,
+          9,
+          0
+         ],
+         [
+          "t",
+          "90",
+          "k",
+          24
+         ]
+        ],
+        [
+         "col",
+         [
+          "b10",
+          0,
+          8,
+          4
+         ],
+         [
+          "t",
+          "84",
+          "k",
+          24
+         ]
+        ],
+        {
+         "gap": 70
+        }
+       ]
+      ]
+     },
+     {
+      "k": "gk",
+      "p": [
+       [
+        "eq",
+        "38 {b:<} 71",
+        50
+       ],
+       [
+        "eq",
+        "90 {b:>} 84",
+        50
+       ]
+      ]
+     }
+    ],
+    "pic": {
+     "first": true,
+     "see": []
+    },
+    "boxes": [
+     "<",
+     ">"
+    ]
+   },
+   "line": "Compares the tens first and writes both signs.",
+   "materials": "19 ten rods, 13 cubes",
+   "show": [
+    "<",
+    ">"
+   ]
+  }
+ }
+}

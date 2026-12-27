@@ -75,11 +75,11 @@
   },
   {
    "n": 9,
-   "say": "The line is flat from 2 to 3 hours.",
-   "ask": "What is the bike doing?",
+   "say": "Read the graph first. Then finish it.",
+   "ask": "What is the distance on day 3?",
    "look_for": {
-    "right": "b) The bike stops.",
-    "mistake": "Thinking a flat line means fast."
+    "right": "Day 3 is 7 km. Points at (4, 9) and (5, 5), joined in order.",
+    "mistake": "Reads another point on the line."
    }
   },
   {
@@ -111,11 +111,11 @@
   },
   {
    "n": 13,
-   "say": "Read the graph first. Then finish it.",
-   "ask": "What is the distance on day 3?",
+   "say": "The line is flat from 2 to 3 hours.",
+   "ask": "What is the bike doing?",
    "look_for": {
-    "right": "Day 3 is 7 km. Points at (4, 9) and (5, 5), joined in order.",
-    "mistake": "Reads another point on the line."
+    "right": "b) The bike stops.",
+    "mistake": "Thinking a flat line means fast."
    }
   },
   {
@@ -174,11 +174,11 @@
   },
   {
    "n": 20,
-   "say": "Do the exit ticket on your own, then check how you feel.",
-   "ask": "How far has the bike gone after 5 hours?",
+   "say": "Read 1 point. Then draw 2 points from the table.",
+   "ask": "How high is Week 2? Where does Week 4 go?",
    "look_for": {
-    "right": "16",
-    "mistake": "Writes 4: counts 4 squares up, but one square is worth 4 km."
+    "right": "Week 2: 3 cm. Points at (4, 7) and (5, 9), joined in order.",
+    "mistake": "Draws Week 4 at 8: uses only the numbers on the side, not the lines between."
    }
   },
   {

@@ -363,29 +363,22 @@
   }
  },
  "youdo-1": {
-  "goal": "We find: how many beanbags there are.",
+  "goal": "We find: how many are outside.",
   "steps": [
-   "Look inside and outside the hoop.",
-   "Count all the beanbags. How many?",
-   "So there are 3 beanbags. Circle 3."
+   "There are 4 beanbags. 1 is inside.",
+   "Draw beanbags outside. Count on to 4.",
+   "Count outside. How many?",
+   "So 3 are outside. Circle 3."
   ],
-  "why": "The whole is both parts together.",
+  "why": "1 and 3 make 4.",
   "say": [
-   "1 inside. 2 outside.",
-   "Count them all.",
-   "The whole is 3."
+   "1 inside.",
+   "3 outside.",
+   "The whole is 4."
   ],
-  "answer": "There are 3 beanbags. 1 and 2 make 3.",
-  "pic": {
-   "fp": "1dhu8ct",
-   "first": true,
-   "see": [],
-   "write": [
-    {"k": "own", "crop": [-8, -6, 400, 260]},
-    {"k": "own", "crop": [-8, -6, 400, 260], "marks": [["t", 114, 106, "1", "k", 30], ["t", 288, 94, "2", "k", 30], ["t", 349.6, 118, "?", "k", 30]]},
-    {"k": "own", "crop": [-8, -6, 400, 260], "marks": [["t", 114, 106, "1", "k", 30], ["t", 288, 94, "2", "k", 30], ["t", 349.6, 118, "3", "b", 38], ["path", "M171 169h42a14 14 0 0 1 14 14v52a14 14 0 0 1 -14 14h-42a14 14 0 0 1 -14 -14v-52a14 14 0 0 1 14 -14Z", "b"]]}
-   ]
-  }
+  "answer": "3 are outside. 1 and 3 make 4.",
+  "pic": {"first": true, "see": []},
+  "keep": [{"k": "own", "marks": [["ring", 108, 53, 62, 52]], "crop": [-8, -8, 550, 251.6]}, {"k": "own", "marks": [["t", 139, 132, "1", "k", 30], ["paint", "M40 166h44v34h-44Z", "y", 1], ["paint", "M117 166h44v34h-44Z", "g", 1], ["paint", "M194 166h44v34h-44Z", "b", 1], ["t", 62, 222, "2", "k", 30], ["t", 139, 222, "3", "k", 30], ["t", 216, 222, "4", "k", 30]], "crop": [-8, -8, 550, 251.6]}, {"k": "own", "marks": [["paint", "M40 166h44v34h-44Z", "y", 1], ["paint", "M117 166h44v34h-44Z", "g", 1], ["paint", "M194 166h44v34h-44Z", "b", 1], ["t", 62, 222, "1", "k", 30], ["t", 139, 222, "2", "k", 30], ["t", 216, 222, "?", "k", 30]], "crop": [-8, -8, 550, 251.6]}, {"k": "own", "marks": [["paint", "M40 166h44v34h-44Z", "y", 1], ["paint", "M117 166h44v34h-44Z", "g", 1], ["paint", "M194 166h44v34h-44Z", "b", 1], ["t", 62, 222, "1", "k", 30], ["t", 139, 222, "2", "k", 30], ["t", 216, 222, "3", "b", 36], ["ring", 391, 39, 70, 80, "b"]], "crop": [-8, -8, 550, 251.6]}]
  },
  "exit-0": {
   "goal": "We find: how many are outside.",

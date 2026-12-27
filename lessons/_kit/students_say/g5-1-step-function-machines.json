@@ -30,6 +30,8 @@
   "d05fb19120": "To find the *output*, / I do the rule. / There are [5] tens in 50. | 50 ÷ 10 = [5]. / The output is [5].",
   "33d072bae5": "The *rule* must work / for every pair. / + 8 fits 2 → 10 only. | 2 [× 5] = 10. / 5 [× 5] = 25. / The rule is [× 5].",
   "92e491d2cc": "The *input* is 24. / Divide it with none left. | 24 → ÷ [3] → [8]",
-  "609a4d8b4f": "Pick a rule. / Then work backward from 30. | [5] → × [6] → 30"
+  "609a4d8b4f": "Pick a rule. / Then work backward from 30. | [5] → × [6] → 30",
+  "86f4183f58": "1 goat has 4 legs. / The *rule* is the same / for every input. | 3 × 4 = [12]. / The legs are [20] and [40]. / The rule is [× 4].",
+  "e2529458ea": "For the *output*, I do the rule. / For the *input*, I work backward. | 50 × 2 = [100]. / 34 + 8 = [42]."
  }
 }

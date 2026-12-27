@@ -1,0 +1,676 @@
+{
+ "id": "G3_Hours_minutes_and_seconds",
+ "module": "g3_hours_minutes_and_seconds",
+ "gap": "The Exit never asks about hours, and no I Do shows that 1 hour is 60 minutes.",
+ "new": {
+  "ido-1": {
+   "item": "dict(OLD, prompt=\"Circle the longer time.\", svg=table([\"minutes\", \"hours\"], [[\"60\", \"1\"], [\"420\", \"?\"]], cw=[190, 190], rh=56, fs=34), work=choices([\"420 minutes\", \"6 hours\"]) + AN(fr(\"420 minutes = {B} hours\"), \"7\"), a=\"420 minutes (7 hours)\", notes=\"Change to one unit. 420 ÷ 60 = 7, so 420 minutes = 7 hours. 7 hours is more than 6 hours.\")",
+   "g": {
+    "intro": "In this problem we find the longer time.",
+    "teach": "The units are different. Change to one unit first: 420 minutes = 7 hours. 7 hours is longer than 6 hours.",
+    "how": [
+     "60 minutes = 1 hour.",
+     "Minutes to hours: 420 ÷ 60 = 7.",
+     "Compare 7 and 6. Circle 420 minutes."
+    ],
+    "say": "I change both / to *one unit*. | 420 minutes = [7] hours. / [7] hours is [longer] than 6. / I circle [420 minutes].",
+    "tier": "Smaller: 120 minutes or 1 hour? Then count in 60s to 420.",
+    "watch": "Circling 6 hours. Response: “Change 420 minutes to hours first.”",
+    "concrete": [
+     "Take 42 ten rods for 420 minutes.",
+     "Make groups of 6 rods. Each group is 1 hour.",
+     "Count the groups: 7. Compare with 6."
+    ],
+    "visual": [
+     "Draw 7 boxes of 60 minutes.",
+     "Draw 6 boxes under them.",
+     "Circle the longer row."
+    ],
+    "words": "Are the units the same? Change to one unit. Then compare.",
+    "best": [
+     {
+      "k": "convert",
+      "pair": "h-min",
+      "rows": [
+       1,
+       6,
+       7
+      ]
+     },
+     {
+      "k": "doublenumberline",
+      "top": {
+       "from": 0,
+       "to": 7,
+       "step": 1,
+       "label": "h"
+      },
+      "bottom": {
+       "from": 0,
+       "to": 420,
+       "step": 60,
+       "label": "min"
+      }
+     },
+     {
+      "k": "countingstick",
+      "step": 60,
+      "ask": [
+       7
+      ],
+      "answer": 420
+     }
+    ]
+   },
+   "g3": {
+    "say": "In this problem we find the longer time.",
+    "ask": "How many hours is 420 minutes?",
+    "right": "420 minutes (7 hours)",
+    "mistake": "Circles 6 hours: thinks hours are always longer than minutes."
+   },
+   "pick": [
+    0
+   ],
+   "steps": {
+    "goal": "We decide: which time is longer.",
+    "steps": [
+     "Change to one unit: hours.",
+     "1 hour is 60 minutes: 420 ÷ 60 = 7 hours.",
+     "Compare 7 hours and 6 hours. 7 is greater.",
+     "So circle 420 minutes."
+    ],
+    "why": "420 minutes is 7 hours. That is 1 hour longer than 6 hours.",
+    "say": [
+     "Change to one unit.",
+     "420 minutes is 7 hours.",
+     "420 minutes is longer."
+    ],
+    "answer": "420 minutes is longer.",
+    "pic": {
+     "first": true,
+     "see": []
+    },
+    "keep": [
+     {
+      "k": "tab",
+      "head": [
+       "time",
+       "in hours"
+      ],
+      "rows": [
+       [
+        "420 minutes",
+        "?"
+       ],
+       [
+        "6 hours",
+        "6"
+       ]
+      ]
+     },
+     [
+      {
+       "k": "bar",
+       "rows": [
+        {
+         "lab": "",
+         "parts": [
+          [
+           60,
+           "60",
+           "b"
+          ],
+          [
+           60,
+           "60",
+           "b"
+          ],
+          [
+           60,
+           "60",
+           "b"
+          ],
+          [
+           60,
+           "60",
+           "b"
+          ],
+          [
+           60,
+           "60",
+           "b"
+          ],
+          [
+           60,
+           "60",
+           "b"
+          ],
+          [
+           60,
+           "60",
+           "b"
+          ]
+         ],
+         "top": "420 minutes"
+        }
+       ]
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "eq",
+         "420 ÷ 60 = 7 hours",
+         36
+        ]
+       ]
+      }
+     ],
+     [
+      {
+       "k": "bar",
+       "rows": [
+        {
+         "lab": "420 min",
+         "parts": [
+          [
+           1,
+           "1",
+           "b"
+          ],
+          [
+           1,
+           "1",
+           "b"
+          ],
+          [
+           1,
+           "1",
+           "b"
+          ],
+          [
+           1,
+           "1",
+           "b"
+          ],
+          [
+           1,
+           "1",
+           "b"
+          ],
+          [
+           1,
+           "1",
+           "b"
+          ],
+          [
+           1,
+           "1",
+           "b"
+          ]
+         ],
+         "top": "7 hours"
+        },
+        {
+         "lab": "6 h",
+         "parts": [
+          [
+           1,
+           "1",
+           "g"
+          ],
+          [
+           1,
+           "1",
+           "g"
+          ],
+          [
+           1,
+           "1",
+           "g"
+          ],
+          [
+           1,
+           "1",
+           "g"
+          ],
+          [
+           1,
+           "1",
+           "g"
+          ],
+          [
+           1,
+           "1",
+           "g"
+          ]
+         ],
+         "top": "6 hours"
+        }
+       ]
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "eq",
+         "7 > 6",
+         36
+        ]
+       ]
+      }
+     ],
+     [
+      {
+       "k": "bar",
+       "rows": [
+        {
+         "lab": "420 min",
+         "parts": [
+          [
+           1,
+           "1",
+           "b"
+          ],
+          [
+           1,
+           "1",
+           "b"
+          ],
+          [
+           1,
+           "1",
+           "b"
+          ],
+          [
+           1,
+           "1",
+           "b"
+          ],
+          [
+           1,
+           "1",
+           "b"
+          ],
+          [
+           1,
+           "1",
+           "b"
+          ],
+          [
+           1,
+           "1",
+           "b"
+          ]
+         ],
+         "top": "7 hours"
+        },
+        {
+         "lab": "6 h",
+         "parts": [
+          [
+           1,
+           "1",
+           "g"
+          ],
+          [
+           1,
+           "1",
+           "g"
+          ],
+          [
+           1,
+           "1",
+           "g"
+          ],
+          [
+           1,
+           "1",
+           "g"
+          ],
+          [
+           1,
+           "1",
+           "g"
+          ],
+          [
+           1,
+           "1",
+           "g"
+          ]
+         ],
+         "top": "6 hours"
+        }
+       ]
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "opt",
+         [
+          [
+           "420 minutes",
+           "now"
+          ],
+          "6 hours"
+         ],
+         {
+          "per": 2
+         }
+        ]
+       ]
+      }
+     ]
+    ]
+   },
+   "materials": "42 ten rods"
+  },
+  "exit-0": {
+   "item": "dict(OLD, prompt=\"Convert 8 hours to minutes.\", svg=\"\", work=AN(fr(\"8 hours = {B} minutes\"), \"480\"), a=\"480\")",
+   "g": {
+    "intro": "In this problem we change hours to minutes.",
+    "teach": "1 hour = 60 minutes. 8 hours is 8 groups of 60.",
+    "how": [
+     "Each hour is 60 minutes.",
+     "8 groups of 60: 8 × 60 = 480."
+    ],
+    "say": "1 hour is 60 minutes. / Big to small: I *multiply*. | 8 × 60 = [480]. / 8 hours = [480] minutes.",
+    "tier": "Start with 2 hours: 60 + 60. Then count in 60s.",
+    "watch": "Writing 68 (adds) or 800 (uses 100). Note it.",
+    "concrete": [
+     "Make 8 cups with 6 ten rods each: 60 in each cup.",
+     "Count in 60s to 480."
+    ],
+    "visual": [
+     "Draw 8 bars of 60.",
+     "Count in 60s to 480."
+    ],
+    "words": "How many minutes are in 1 hour? How many hours do we have?",
+    "best": [
+     {
+      "k": "convert",
+      "pair": "h-min",
+      "rows": [
+       1,
+       2,
+       8
+      ]
+     },
+     {
+      "k": "doublenumberline",
+      "top": {
+       "from": 0,
+       "to": 8,
+       "step": 1,
+       "label": "h"
+      },
+      "bottom": {
+       "from": 0,
+       "to": 480,
+       "step": 60,
+       "label": "min"
+      }
+     },
+     {
+      "k": "barmodel",
+      "mode": "group",
+      "groups": 8,
+      "each": 60
+     }
+    ]
+   },
+   "g3": {
+    "say": "Do the exit ticket on your own.",
+    "ask": "How many minutes are in 1 hour? How many minutes is 360 seconds?",
+    "right": "1: 480 · 2: 360 seconds (6 minutes)",
+    "mistake": "Writes 800 for 1: uses 100 minutes in 1 hour."
+   },
+   "pick": [
+    0
+   ],
+   "steps": {
+    "goal": "We find: 8 hours in minutes.",
+    "steps": [
+     "1 hour is 60 minutes.",
+     "Draw 8 bars of 60.",
+     "8 groups of 60: work out 8 × 60.",
+     "So 8 hours = 480 minutes."
+    ],
+    "why": "Each hour is 60 minutes, so 8 hours is 8 groups of 60.",
+    "say": [
+     "1 hour is 60 minutes.",
+     "8 × 60 = 480.",
+     "It is 480 minutes."
+    ],
+    "answer": "8 hours = 480 minutes.",
+    "pic": {
+     "first": true,
+     "see": []
+    },
+    "keep": [
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "lab": "",
+        "parts": [
+         [
+          60,
+          "60 minutes",
+          "b"
+         ],
+         [
+          120,
+          "",
+          "w"
+         ]
+        ],
+        "under": [
+         [
+          0,
+          0,
+          "1 hour"
+         ]
+        ]
+       }
+      ]
+     },
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "lab": "",
+        "parts": [
+         [
+          60,
+          "60",
+          "b"
+         ],
+         [
+          60,
+          "60",
+          "b"
+         ],
+         [
+          60,
+          "60",
+          "b"
+         ],
+         [
+          60,
+          "60",
+          "b"
+         ],
+         [
+          60,
+          "60",
+          "b"
+         ],
+         [
+          60,
+          "60",
+          "b"
+         ],
+         [
+          60,
+          "60",
+          "b"
+         ],
+         [
+          60,
+          "60",
+          "b"
+         ]
+        ],
+        "top": "8 hours"
+       }
+      ]
+     },
+     [
+      {
+       "k": "bar",
+       "rows": [
+        {
+         "lab": "",
+         "parts": [
+          [
+           60,
+           "60",
+           "b"
+          ],
+          [
+           60,
+           "60",
+           "b"
+          ],
+          [
+           60,
+           "60",
+           "b"
+          ],
+          [
+           60,
+           "60",
+           "b"
+          ],
+          [
+           60,
+           "60",
+           "b"
+          ],
+          [
+           60,
+           "60",
+           "b"
+          ],
+          [
+           60,
+           "60",
+           "b"
+          ],
+          [
+           60,
+           "60",
+           "b"
+          ]
+         ],
+         "top": "8 hours",
+         "under": [
+          [
+           0,
+           7,
+           "? minutes"
+          ]
+         ]
+        }
+       ]
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "eq",
+         "8 × 60 = [?]",
+         36
+        ]
+       ]
+      }
+     ],
+     [
+      {
+       "k": "bar",
+       "rows": [
+        {
+         "lab": "",
+         "parts": [
+          [
+           60,
+           "60",
+           "b"
+          ],
+          [
+           60,
+           "60",
+           "b"
+          ],
+          [
+           60,
+           "60",
+           "b"
+          ],
+          [
+           60,
+           "60",
+           "b"
+          ],
+          [
+           60,
+           "60",
+           "b"
+          ],
+          [
+           60,
+           "60",
+           "b"
+          ],
+          [
+           60,
+           "60",
+           "b"
+          ],
+          [
+           60,
+           "60",
+           "b"
+          ]
+         ],
+         "top": "8 hours",
+         "under": [
+          [
+           0,
+           7,
+           "480 minutes"
+          ]
+         ]
+        }
+       ]
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "eq",
+         "8 hours = {b:480} minutes",
+         36
+        ]
+       ]
+      }
+     ]
+    ]
+   },
+   "line": "Changes hours to minutes with groups of 60.",
+   "materials": "8 cups, 48 ten rods"
+  }
+ }
+}

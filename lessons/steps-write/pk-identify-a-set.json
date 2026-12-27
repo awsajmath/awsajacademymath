@@ -276,32 +276,22 @@
   }
  },
  "wedo-3": {
-  "asks": {"n": 4, "2": "Which color do we still need?"},
-  "goal": "We find: a red, a blue and a yellow button.",
+  "goal": "We find: 3 things that make a lunch set.",
   "steps": [
-   "Find a red button.",
-   "Find a yellow button.",
-   "We need 1 more color. Find blue.",
-   "So red, yellow and blue make a set."
+   "Name each thing.",
+   "Do we eat a sandwich? Yes. It belongs.",
+   "Do we eat or drink these? Yes.",
+   "So these 3 things are a lunch set."
   ],
-  "why": "The set needs 1 red, 1 blue and 1 yellow.",
+  "why": "We eat or drink all 3 things.",
   "say": [
-   "1 red. 1 yellow. 1 blue.",
-   "This is a set."
+   "We do not eat a ball.",
+   "We do not eat a pencil.",
+   "This is a lunch set."
   ],
-  "answer": "A red, a blue and a yellow button make the set.",
-  "pic": {
-   "fp": "15qbnj6",
-   "first": true,
-   "see": [],
-   "write": [
-    {"k": "own", "crop": [-4, -4, 636, 126], "marks": [["oval", 427, 19, 80, 80]]},
-    {"k": "own", "crop": [-4, -4, 636, 126], "marks": [["oval", 427, 19, 80, 80], ["oval", 325, 19, 80, 80]]},
-    {"k": "own", "crop": [-4, -4, 636, 126], "marks": [["oval", 427, 19, 80, 80], ["oval", 325, 19, 80, 80], ["oval", 529, 19, 80, 80]]},
-    {"k": "own", "crop": [-4, -4, 636, 126], "marks": [["path", "M334 14h267a14 14 0 0 1 14 14v62a14 14 0 0 1 -14 14h-267a14 14 0 0 1 -14 -14v-62a14 14 0 0 1 14 -14Z", "b"]]}
-   ]
-  },
-  "note": "Any red, any blue and the yellow button are right."
+  "answer": "The sandwich, the apple and the drink are a lunch set.",
+  "keep": [{"k": "own", "marks": []}, {"k": "own", "marks": [["ring", 126, 8, 108, 112.0, "b"]]}, {"k": "own", "marks": [["ring", 126, 8, 108, 112.0, "b"], ["ring", 358, 8, 108, 112.0], ["ring", 474, 8, 108, 112.0]]}, {"k": "own", "marks": [["ring", 126, 8, 108, 112.0, "b"], ["ring", 358, 8, 108, 112.0, "b"], ["ring", 474, 8, 108, 112.0, "b"]]}],
+  "pic": {"first": true, "see": []}
  },
  "wedo-4": {
   "goal": "We find: the set that does not match.",

@@ -29,6 +29,9 @@
   "e72d4219c1": "A new day / starts at [midnight]. | I circle [b], / [midnight].",
   "fcdf8d7115": "12 o’clock comes / *2 times* a day. | A new day starts / at 12 at [night].",
   "ce1287966d": "Pick your sleep and school *hours* first. | sleep [10] + school / [6] + other [8] = 24 hours",
-  "66c546056b": "The *hour hand* goes around 2 times / in 1 day. | [8 in the morning] / and [8 at night]"
+  "66c546056b": "The *hour hand* goes around 2 times / in 1 day. | [8 in the morning] / and [8 at night]",
+  "aaf79a233f": "12 in the day / and 12 at night: / [2] *times* a day. | A new day starts / at 12 at [night].",
+  "6d194fbe78": "7 in the *morning*. / 7 at *night*. | 7 o’clock comes / [2] times in 1 day.",
+  "6de0e58784": "The clock shows 9. | 9 in the [morning] / and 9 at [night]: / *2 times* in 1 day."
  }
 }

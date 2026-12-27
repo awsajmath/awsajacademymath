@@ -30,6 +30,7 @@
   "7170a21683": "The numbers / *jump by 5*. | Each line is [5] L. / The volume is [15] L.",
   "6a25e3291b": "A bucket holds a *lot* of water. / I use [liters]. | Each line is [2] L. / The volume is [8] L.",
   "6af94446ff": "Each line is 2 L. / Read both buckets. | A [6] L + B [4] L / = 10 L",
-  "ddc9f43612": "Halfway is the number in the middle. | [3] L"
+  "ddc9f43612": "Halfway is the number in the middle. | [3] L",
+  "64ce2381d2": "2 lines make 10. / Each line is [5] L. | I start at *20*. / The volume is [25] L."
  }
 }

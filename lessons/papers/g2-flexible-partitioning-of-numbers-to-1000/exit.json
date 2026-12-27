@@ -23,7 +23,7 @@
    "n": 1,
    "prompt": "Complete.",
    "kind": "number",
-   "answer_line": "345 = 100 + ___ + 5",
+   "answer_line": "345 = 200 + ⟦140⟧ + 5",
    "read_aloud": "Say: \"Complete.\"",
    "ccss": "2.NBT.A.3",
    "source_lesson": {
@@ -31,16 +31,14 @@
     "url": "lessons/g2-flexible-partitioning-of-numbers-to-1000/",
     "problem": "Exit 1"
    },
-   "answer": "240",
-   "answer_full": "240",
-   "work": "<p class=\"frame\">345 = 100 + <span class=\"box\"></span> + 5</p>",
+   "answer": "140",
+   "answer_full": "140",
+   "work": "<p class=\"frame\">345 = 200 + <span class=\"box\" data-an=\"140\"></span> + 5</p>",
    "boxes": 3,
    "teacher": {
-    "introduce": "In this problem the hundreds part is 100.",
-    "say": "“Read it yourself. Move 100 into the tens.”",
-    "ell": "Read the prompt aloud.",
-    "tier2": "Allow blocks.",
-    "if_stuck": "Reteach the prerequisite: 1 hundred is 10 tens. Lay 10 rods on a flat, then swap."
+    "introduce": "In this problem the hundreds part is 200, not 300.",
+    "ell": "Students say: “I *exchange* 1 hundred / for 10 tens. | 14 tens is [140]. / 345 = 200 + [140] + 5.”",
+    "tier2": "Do 145 = 100 + 40 + 5 first. Then 145 = 140 + 5."
    }
   },
   {

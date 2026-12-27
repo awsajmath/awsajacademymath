@@ -13,7 +13,7 @@
   {"n": 11, "say": "Talk to your partner about who is right and why.", "ask": "Which digit changed?", "look_for": {"right": "Aisha: tens", "mistake": "Yousef: thinks adding always changes the ones."}},
   {"n": 12, "say": "The machine adds 50, so the tens change.", "ask": "What comes out of the machine?", "look_for": {"right": "367", "mistake": "Writes 322: adds 5 ones, not 5 tens."}},
   {"n": 13, "say": "Only one digit changes each time.", "ask": "What is 666 − 20?", "look_for": {"right": "664 (ones digit changes) · 646 (tens digit) · 466 (hundreds digit)", "mistake": "Writes 664 for 666 − 20: takes away 2 ones, not 2 tens."}},
-  {"n": 14, "say": "Subtract the ones, then the tens, then the hundreds.", "ask": "Which digits go in the ones column?", "look_for": {"right": "728", "mistake": "Writes 746: lines up the 2 under the ones, not the tens."}},
+  {"n": 14, "say": "Say the amount first: 200 is 2 hundreds.", "ask": "Which digits stay the same?", "look_for": {"right": "383 · hundreds", "mistake": "Writes 563: takes away 2 tens."}},
   {"n": 15, "say": "Look at which digit changes each time.", "ask": "What is 222 + 600?", "look_for": {"right": "228 · 282 · 822. Only one digit changes each time: ones, tens, hundreds.", "mistake": "Writes 228 for 222 + 60: adds 6 ones, not 6 tens."}},
   {"n": 16, "say": "Only one digit changes in each one.", "ask": "What is 500 more than 238?", "look_for": {"right": "738 · 2 · 409", "mistake": "Writes 288: adds 5 tens, not 5 hundreds."}},
   {"n": 17, "say": "Add tens only.", "ask": "How many tens can you add before the hundreds change?", "look_for": {"right": "352 + 10 = 362 · 352 + 30 = 382 · 352 + 40 = 392. 352 + 20 = 372 works too.", "mistake": "Adds 50. Then the hundreds digit changes too."}},

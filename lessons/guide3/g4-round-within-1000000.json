@@ -120,11 +120,11 @@
   },
   {
    "n": 14,
-   "say": "Check if 8 boxes are enough.",
-   "ask": "Is Laith right?",
+   "say": "Find the ten thousand before and after. Then find halfway.",
+   "ask": "Is 57,348 before or after 55,000?",
    "look_for": {
-    "right": "False. Amir needs 9 boxes.",
-    "mistake": "Circles True: rounds 84 down to 80."
+    "right": "False. 60,000",
+    "mistake": "Circles True: keeps the 5 and does not look at the 7."
    }
   },
   {
@@ -138,20 +138,20 @@
   },
   {
    "n": 16,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "What does 230,000 round to?",
+   "say": "A number rounded to 1,000 ends in 000.",
+   "ask": "What does 46,538 round to?",
    "look_for": {
-    "right": "500,000",
-    "mistake": "Writes 300,000 for 230,000: always rounds up."
+    "right": "c) 47,000",
+    "mistake": "Circles a) 46,500: keeps the hundreds digit."
    }
   },
   {
    "n": 17,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "What does 230,000 round to?",
+   "say": "5 or more goes to the next multiple.",
+   "ask": "What do 64,500 and 185,000 round to?",
    "look_for": {
-    "right": "800,000",
-    "mistake": "Writes 300,000 for 230,000: always rounds up."
+    "right": "60,000; 190,000",
+    "mistake": "Writes 180,000: rounds halfway down."
    }
   },
   {
@@ -168,7 +168,7 @@
    "say": "Mark your own work with a colored pen.",
    "ask": "What does 230,000 round to?",
    "look_for": {
-    "right": "1: 200,000 · 2: 500,000 · 3: 800,000 · 4: 360,000 · 389,500 · 351,200. Any number from 350,000 to 399,999.",
+    "right": "1: 200,000 · 2: c) 47,000 · 3: 60,000; 190,000 · 4: 360,000 · 389,500 · 351,200. Any number from 350,000 to 399,999.",
     "mistake": "Writes 300,000 for 230,000: always rounds up."
    }
   },
@@ -183,11 +183,11 @@
   },
   {
    "n": 21,
-   "say": "5 or more goes to the next multiple.",
-   "ask": "What do 64,500 and 185,000 round to?",
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What does 230,000 round to?",
    "look_for": {
-    "right": "60,000; 190,000",
-    "mistake": "Writes 180,000: rounds halfway down."
+    "right": "800,000",
+    "mistake": "Writes 300,000 for 230,000: always rounds up."
    }
   },
   {
@@ -201,11 +201,11 @@
   },
   {
    "n": 23,
-   "say": "A number rounded to 1,000 ends in 000.",
-   "ask": "What does 46,538 round to?",
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What does 230,000 round to?",
    "look_for": {
-    "right": "c) 47,000",
-    "mistake": "Circles a) 46,500: keeps the hundreds digit."
+    "right": "500,000",
+    "mistake": "Writes 300,000 for 230,000: always rounds up."
    }
   },
   {

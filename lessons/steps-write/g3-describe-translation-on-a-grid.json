@@ -33,22 +33,29 @@
   "answer": "367 rounds to 370."
  },
  "exit-0": {
-  "asks": {"n": 3, "2": "How many squares does A move, and which way?"},
-  "boxes": ["2", "right"],
+  "asks": {"n": 4, "2": "Which way do we go now? How many squares?"},
+  "boxes": [
+   "2",
+   "left",
+   "4",
+   "down"
+  ],
   "goal": "We find: how A moves to B.",
   "steps": [
-   "Start at A. Go right until you reach B.",
-   "Make 1 jump for each square. Count the jumps. There is no move up or down.",
-   "So the translation is 2 squares right."
+   "Start at A. Go left until you are right above B.",
+   "Count the jumps: 2 squares left.",
+   "Then go down to B. Count the jumps: 4 squares down.",
+   "So the translation is 2 squares left and 4 squares down."
   ],
-  "why": "A translation slides a point: we count the squares it moves and say which way.",
+  "why": "A translation slides a point. We count the squares across first, then up or down.",
   "say": [
-   "Count the squares, not the dots.",
-   "2 squares right."
+   "Across first, then up or down.",
+   "2 squares left.",
+   "4 squares down."
   ],
-  "answer": "2 squares right",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
-  "keep": [[{"k": "grid", "x": [0, 6], "y": [0, 3], "pts": [[1, 1, "A", "r"], [3, 1, "B", "b"]], "arrows": [], "h": 190}], [{"k": "grid", "x": [0, 6], "y": [0, 3], "pts": [[1, 1, "A", "r"], [3, 1, "B", "b"]], "arrows": [[1, 1, 2, 1, ""], [2, 1, 3, 1, ""]], "h": 190}, {"k": "gk", "p": [["t", "jumps right: 1, ?", "k", 30]], "h": 50}], [{"k": "grid", "x": [0, 6], "y": [0, 3], "pts": [[1, 1, "A", "r"], [3, 1, "B", "b"]], "arrows": [[1, 1, 2, 1, ""], [2, 1, 3, 1, ""]], "h": 190}, {"k": "gk", "p": [["t", "jumps right: 1, 2", "k", 30]], "h": 50}]]
+  "answer": "2 squares left and 4 squares down",
+  "keep": [[{"k": "grid", "x": [0, 6], "y": [0, 6], "pts": [[5, 5, "A", "r"], [3, 1, "B", "b"]], "arrows": [], "h": 250}], [{"k": "grid", "x": [0, 6], "y": [0, 6], "pts": [[5, 5, "A", "r"], [3, 1, "B", "b"]], "arrows": [[5, 5, 4, 5, ""], [4, 5, 3, 5, ""]], "h": 250}, {"k": "gk", "p": [["t", "left: 1, 2", "k", 30]], "h": 50}], [{"k": "grid", "x": [0, 6], "y": [0, 6], "pts": [[5, 5, "A", "r"], [3, 1, "B", "b"]], "arrows": [[5, 5, 4, 5, ""], [4, 5, 3, 5, ""], [3, 5, 3, 4, ""], [3, 4, 3, 3, ""], [3, 3, 3, 2, ""], [3, 2, 3, 1, ""]], "h": 250}, {"k": "gk", "p": [["t", "down: 1, 2, 3, 4", "k", 30]], "h": 50}], [{"k": "grid", "x": [0, 6], "y": [0, 6], "pts": [[5, 5, "A", "r"], [3, 1, "B", "b"]], "arrows": [[5, 5, 4, 5, ""], [4, 5, 3, 5, ""], [3, 5, 3, 4, ""], [3, 4, 3, 3, ""], [3, 3, 3, 2, ""], [3, 2, 3, 1, ""]], "h": 250}, {"k": "gk", "p": [["t", "2 left and 4 down", "k", 30]], "h": 50}]],
+  "pic": {"first": true, "see": []}
  },
  "exit-1": {
   "asks": {"n": 4, "2": "We are right under Y. How many squares up to Y?"},

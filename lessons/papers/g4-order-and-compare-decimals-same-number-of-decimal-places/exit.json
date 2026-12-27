@@ -21,23 +21,23 @@
   {
    "id": "G4_Order_and_compare_decimals_same_number_of_decimal_places-exit-1",
    "n": 1,
-   "prompt": "Write >, < or =.",
+   "prompt": "Write > or <.",
    "kind": "text",
-   "answer_line": "0.756 ___ 0.719\n0.4 ___ 0.40",
-   "read_aloud": "Say: \"Write >, < or =.\"",
+   "answer_line": "0.756 ___ 0.719\n2.416 ___ 2.461",
+   "read_aloud": "Say: \"Write > or <.\"",
    "ccss": "4.NF.C.7, 5.NBT.A.3",
    "source_lesson": {
     "title": "Order and compare decimals (same number of decimal places)",
     "url": "lessons/g4-order-and-compare-decimals-same-number-of-decimal-places/",
     "problem": "Exit 1"
    },
-   "answer": ">. =.",
-   "answer_full": ">. =.",
-   "work": "<p class=\"frame\">0.756 <span class=\"box\"></span> 0.719</p><p class=\"frame\">0.4 <span class=\"box\"></span> 0.40</p>",
+   "answer": ">. <.",
+   "answer_full": ">. <.",
+   "work": "<p class=\"frame\">0.756 <span class=\"box\" data-an=\"&gt;\"></span> 0.719</p><p class=\"frame\">2.416 <span class=\"box\" data-an=\"&lt;\"></span> 2.461</p>",
    "teacher": {
     "introduce": "In this problem we compare 2 pairs.",
-    "ell": "Read it aloud.",
-    "tier2": "Allow a chart."
+    "ell": "Students say: “I start at the *left*. / The first different digit decides. | 0.756 is [greater than] 0.719. | 2.416 is [less than] 2.461.”",
+    "tier2": "Exit: no change to the task. Read it aloud; answer by pointing or saying."
    }
   },
   {

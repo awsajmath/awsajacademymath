@@ -129,11 +129,11 @@
   },
   {
    "n": 15,
-   "say": "Now try this one on your own.",
-   "ask": "What number comes after 1?",
+   "say": "Let's count jumps from 1 to 5.",
+   "ask": "How many jumps from 1 to 5?",
    "look_for": {
-    "right": "2",
-    "mistake": "Counts from 1 at the mark for 0."
+    "right": "4",
+    "mistake": "Writes 5: counts 1 as a jump."
    }
   },
   {
@@ -150,17 +150,17 @@
    "say": "Mark your work with a colored pen.",
    "ask": "Which problems did you get right?",
    "look_for": {
-    "right": "1: 2 · 2: 5, 6, 7 and 8.",
+    "right": "1: 4 · 2: 5, 6, 7 and 8.",
     "mistake": "1: circles 3, counts the 0 mark as 1."
    }
   },
   {
    "n": 18,
    "say": "Show me what you learned today.",
-   "ask": "Where is 7 on the line?",
+   "ask": "Where is 3? How many jumps from 4 to 9?",
    "look_for": {
-    "right": "7",
-    "mistake": "Circles 6 or 8: loses count by 1."
+    "right": "3 is circled. 5 jumps.",
+    "mistake": "Writes 6: counts the numbers, not the jumps."
    }
   },
   {
@@ -201,20 +201,20 @@
   },
   {
    "n": 23,
+   "say": "Now try this one on your own.",
+   "ask": "What number comes after 1?",
+   "look_for": {
+    "right": "2",
+    "mistake": "Counts from 1 at the mark for 0."
+   }
+  },
+  {
+   "n": 24,
    "say": "The line starts at 2.",
    "ask": "What are the missing numbers?",
    "look_for": {
     "right": "4, 5, 6",
     "mistake": "Writes 2, 3, 4: starts again at 2."
-   }
-  },
-  {
-   "n": 24,
-   "say": "Let's count jumps from 1 to 5.",
-   "ask": "How many jumps from 1 to 5?",
-   "look_for": {
-    "right": "4",
-    "mistake": "Writes 5: counts 1 as a jump."
    }
   },
   {

@@ -21,24 +21,24 @@
   {
    "id": "G3_One_step_multiplication_and_division_word_problems-exit-1",
    "n": 1,
-   "prompt": "There are 3 boxes. Each box has 8 pencils. How many pencils are there?",
+   "prompt": "1. 3 boxes have 8 pencils each. How many pencils? 2. Huda shares 35 cards between 5 friends. How many cards each?",
    "kind": "text",
-   "answer_line": "___ × ___ = ___",
-   "read_aloud": "Say: \"There are 3 boxes. Each box has 8 pencils. How many pencils are there?\" Point to the picture.",
+   "answer_line": "⟦3⟧ × ⟦8⟧ = ⟦24⟧ pencils\n⟦35⟧ ÷ ⟦5⟧ = ⟦7⟧ cards each",
+   "read_aloud": "Say: \"1. 3 boxes have 8 pencils each. How many pencils? 2. Huda shares 35 cards between 5 friends. How many cards each?\" Point to the picture.",
    "ccss": "3.OA.A.3",
    "source_lesson": {
     "title": "One-step multiplication and division word problems",
     "url": "lessons/g3-one-step-multiplication-and-division-word-problems/",
     "problem": "Exit 1"
    },
-   "answer": "3 × 8 = 24 pencils",
-   "answer_full": "3 × 8 = 24 pencils",
-   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 122\" width=\"330\" height=\"122\"><path d=\"M6 46 v-10 H324 v10\" fill=\"none\" stroke=\"#222\" stroke-width=\"3\"/><text x=\"165.0\" y=\"28.0\" font-family=\"Andika, sans-serif\" font-size=\"30\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">n</text><rect x=\"6.0\" y=\"52\" width=\"106.0\" height=\"62\" fill=\"#8ec5ee\" stroke=\"#222\" stroke-width=\"3\"/><text x=\"59.0\" y=\"94.0\" font-family=\"Andika, sans-serif\" font-size=\"30\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">8</text><rect x=\"112.0\" y=\"52\" width=\"106.0\" height=\"62\" fill=\"#f6b26b\" stroke=\"#222\" stroke-width=\"3\"/><text x=\"165.0\" y=\"94.0\" font-family=\"Andika, sans-serif\" font-size=\"30\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">8</text><rect x=\"218.0\" y=\"52\" width=\"106.0\" height=\"62\" fill=\"#a8d98a\" stroke=\"#222\" stroke-width=\"3\"/><text x=\"271.0\" y=\"94.0\" font-family=\"Andika, sans-serif\" font-size=\"30\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">8</text></svg>",
-   "work": "<p class=\"frame\"><span class=\"box\"></span> × <span class=\"box\"></span> = <span class=\"box\"></span></p>",
+   "answer": "1. 3 × 8 = 24 pencils. 2. 35 ÷ 5 = 7 cards each.",
+   "answer_full": "1. 3 × 8 = 24 pencils. 2. 35 ÷ 5 = 7 cards each.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 216\" width=\"330\" height=\"216\"><svg x=\"0.0\" y=\"0\" width=\"330.0\" height=\"104.0\" viewBox=\"0 0 330 104\"><path d=\"M6 46 v-10 H324 v10\" fill=\"none\" stroke=\"#222\" stroke-width=\"3\"/><text x=\"165.0\" y=\"28.0\" font-family=\"Andika, sans-serif\" font-size=\"30\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">n</text><rect x=\"6.0\" y=\"52\" width=\"106.0\" height=\"44\" fill=\"#8ec5ee\" stroke=\"#222\" stroke-width=\"3\"/><text x=\"59.0\" y=\"85.0\" font-family=\"Andika, sans-serif\" font-size=\"30\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">8</text><rect x=\"112.0\" y=\"52\" width=\"106.0\" height=\"44\" fill=\"#f6b26b\" stroke=\"#222\" stroke-width=\"3\"/><text x=\"165.0\" y=\"85.0\" font-family=\"Andika, sans-serif\" font-size=\"30\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">8</text><rect x=\"218.0\" y=\"52\" width=\"106.0\" height=\"44\" fill=\"#a8d98a\" stroke=\"#222\" stroke-width=\"3\"/><text x=\"271.0\" y=\"85.0\" font-family=\"Andika, sans-serif\" font-size=\"30\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">8</text></svg><svg x=\"0.0\" y=\"112.0\" width=\"330.0\" height=\"104.0\" viewBox=\"0 0 330 104\"><path d=\"M6 46 v-10 H324 v10\" fill=\"none\" stroke=\"#222\" stroke-width=\"3\"/><text x=\"165.0\" y=\"28.0\" font-family=\"Andika, sans-serif\" font-size=\"30\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">35</text><rect x=\"6.0\" y=\"52\" width=\"63.6\" height=\"44\" fill=\"#8ec5ee\" stroke=\"#222\" stroke-width=\"3\"/><text x=\"37.8\" y=\"85.0\" font-family=\"Andika, sans-serif\" font-size=\"30\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">n</text><rect x=\"69.6\" y=\"52\" width=\"63.6\" height=\"44\" fill=\"#f6b26b\" stroke=\"#222\" stroke-width=\"3\"/><text x=\"101.4\" y=\"85.0\" font-family=\"Andika, sans-serif\" font-size=\"30\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">n</text><rect x=\"133.2\" y=\"52\" width=\"63.6\" height=\"44\" fill=\"#a8d98a\" stroke=\"#222\" stroke-width=\"3\"/><text x=\"165.0\" y=\"85.0\" font-family=\"Andika, sans-serif\" font-size=\"30\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">n</text><rect x=\"196.8\" y=\"52\" width=\"63.6\" height=\"44\" fill=\"#f4a6c0\" stroke=\"#222\" stroke-width=\"3\"/><text x=\"228.6\" y=\"85.0\" font-family=\"Andika, sans-serif\" font-size=\"30\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">n</text><rect x=\"260.4\" y=\"52\" width=\"63.6\" height=\"44\" fill=\"#c5b3e6\" stroke=\"#222\" stroke-width=\"3\"/><text x=\"292.2\" y=\"85.0\" font-family=\"Andika, sans-serif\" font-size=\"30\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">n</text></svg></svg>",
+   "work": "<p class=\"frame\"><span class=\"box\" data-an=\"3\"></span> × <span class=\"box\" data-an=\"8\"></span> = <span class=\"box\" data-an=\"24\"></span> pencils</p><p class=\"frame\"><span class=\"box\" data-an=\"35\"></span> ÷ <span class=\"box\" data-an=\"5\"></span> = <span class=\"box\" data-an=\"7\"></span> cards each</p>",
    "teacher": {
-    "introduce": "3 boxes of 8 pencils.",
-    "ell": "Read the problem aloud once.",
-    "tier2": "Counters allowed."
+    "introduce": "In this problem we choose: multiply or divide.",
+    "ell": "Students say: “Do we know the *total*? / No: multiply. / Yes: divide. | 3 × 8 = [24]. / 35 ÷ 5 = [7].”",
+    "tier2": "Assessment: no change. Read the problem aloud once."
    }
   },
   {

@@ -18,23 +18,22 @@
   "keep": [-1, -1, -1, -1]
  },
  "exit-1": {
-  "asks": {"n": 4, "2": "What is 4 more than 4?"},
-  "goal": "We find: the whole that 4 is half of.",
+  "goal": "We find: half of 8 cookies.",
   "steps": [
-   "Both halves are 4. The whole is 4 + 4.",
-   "Draw a ten frame. Draw 4 dots on top and 4 below.",
-   "Count the top row: 4. Count on along the bottom row: 5, 6, 7, 8.",
-   "So 4 is half of 8."
+   "Count the cookies: 8.",
+   "Put 1 on each plate. Go on until none are left.",
+   "Check: 4 and 4. The groups are equal.",
+   "So half of 8 is 4."
   ],
-  "why": "4 and 4 make 8, so 4 is 1 of 2 equal groups of 8.",
+  "why": "8 makes 2 equal groups of 4, and 1 group is half.",
   "say": [
-   "4 is half.",
-   "The whole is double 4.",
-   "4 + 4 = 8."
+   "Share into 2 equal groups.",
+   "1 group is half.",
+   "Half of 8 is 4."
   ],
-  "answer": "4 is half of 8.",
-  "note": "The answer key is empty; the answer 8 is from the guide.",
-  "keep": [{"k": "gk", "p": [["pw", "?", ["4", "4"]]]}, {"k": "grid", "x": [0, 5], "y": [0, 2], "noax": true, "cir": [[0.5, 1.5, 0.32, "r"], [1.5, 1.5, 0.32, "r"], [2.5, 1.5, 0.32, "r"], [3.5, 1.5, 0.32, "r"], [0.5, 0.5, 0.32, "b"], [1.5, 0.5, 0.32, "b"], [2.5, 0.5, 0.32, "b"], [3.5, 0.5, 0.32, "b"]]}, [{"k": "grid", "x": [0, 5], "y": [0, 2], "noax": true, "cir": [[0.5, 1.5, 0.32, "r"], [1.5, 1.5, 0.32, "r"], [2.5, 1.5, 0.32, "r"], [3.5, 1.5, 0.32, "r"], [0.5, 0.5, 0.32, "b"], [1.5, 0.5, 0.32, "b"], [2.5, 0.5, 0.32, "b"], [3.5, 0.5, 0.32, "b"]]}, {"k": "eq", "rows": ["4 + 4 = ?"]}], [{"k": "grid", "x": [0, 5], "y": [0, 2], "noax": true, "cir": [[0.5, 1.5, 0.32, "r"], [1.5, 1.5, 0.32, "r"], [2.5, 1.5, 0.32, "r"], [3.5, 1.5, 0.32, "r"], [0.5, 0.5, 0.32, "b"], [1.5, 0.5, 0.32, "b"], [2.5, 0.5, 0.32, "b"], [3.5, 0.5, 0.32, "b"]]}, {"k": "eq", "rows": ["4 + 4 = 8", "4 is half of 8"]}]]
+  "answer": "4 on each plate. Half of 8 is 4.",
+  "pic": {"first": true, "see": []},
+  "keep": [{"k": "own", "marks": [["ring", 4, 6, 162, 92]]}, {"k": "own", "marks": [["paint", "M307.0 40.0a9 9 0 1 0 18 0a9 9 0 1 0 -18 0Z", "r"], ["paint", "M421.0 40.0a9 9 0 1 0 18 0a9 9 0 1 0 -18 0Z", "r"]]}, {"k": "own", "marks": [["paint", "M307.0 40.0a9 9 0 1 0 18 0a9 9 0 1 0 -18 0Z", "r"], ["paint", "M335.0 40.0a9 9 0 1 0 18 0a9 9 0 1 0 -18 0Z", "r"], ["paint", "M307.0 68.0a9 9 0 1 0 18 0a9 9 0 1 0 -18 0Z", "r"], ["paint", "M335.0 68.0a9 9 0 1 0 18 0a9 9 0 1 0 -18 0Z", "r"], ["paint", "M421.0 40.0a9 9 0 1 0 18 0a9 9 0 1 0 -18 0Z", "r"], ["paint", "M449.0 40.0a9 9 0 1 0 18 0a9 9 0 1 0 -18 0Z", "r"], ["paint", "M421.0 68.0a9 9 0 1 0 18 0a9 9 0 1 0 -18 0Z", "r"], ["paint", "M449.0 68.0a9 9 0 1 0 18 0a9 9 0 1 0 -18 0Z", "r"]]}, [{"k": "own", "marks": [["paint", "M307.0 40.0a9 9 0 1 0 18 0a9 9 0 1 0 -18 0Z", "r"], ["paint", "M335.0 40.0a9 9 0 1 0 18 0a9 9 0 1 0 -18 0Z", "r"], ["paint", "M307.0 68.0a9 9 0 1 0 18 0a9 9 0 1 0 -18 0Z", "r"], ["paint", "M335.0 68.0a9 9 0 1 0 18 0a9 9 0 1 0 -18 0Z", "r"], ["paint", "M421.0 40.0a9 9 0 1 0 18 0a9 9 0 1 0 -18 0Z", "r"], ["paint", "M449.0 40.0a9 9 0 1 0 18 0a9 9 0 1 0 -18 0Z", "r"], ["paint", "M421.0 68.0a9 9 0 1 0 18 0a9 9 0 1 0 -18 0Z", "r"], ["paint", "M449.0 68.0a9 9 0 1 0 18 0a9 9 0 1 0 -18 0Z", "r"], ["ring", 279, 3, 102, 102]]}, {"k": "gk", "p": [["eq", "Half of 8 is {b:4}", 34]]}]]
  },
  "ido-0": {
   "goal": "We find: half of 18. Then we say it another way.",

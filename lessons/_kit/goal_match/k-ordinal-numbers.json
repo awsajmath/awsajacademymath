@@ -1,0 +1,284 @@
+{
+ "id": "K_Ordinal_numbers",
+ "module": "k_ordinal_numbers",
+ "gap": "The Exit did not ask for the last one.",
+ "new": {
+  "exit-0": {
+   "item": "dict(wide=True, prompt=\"Circle the 3rd one. Circle the last one.\", svg=line_up([\"cup\", \"star\", \"ball\", \"apple\", \"book\"], s=84), a=\"3rd: the ball. Last: the book.\")",
+   "g": {
+    "intro": "In this problem we find the 3rd one and the last one.",
+    "teach": "Count from the front: 1st, 2nd, 3rd. Last is at the end.",
+    "how": [
+     "Start at the flag. Count: 1st, 2nd, 3rd.",
+     "Circle the ball.",
+     "Go to the end. Circle the book."
+    ],
+    "say": "1st, 2nd, 3rd. / The [ball] is 3rd. | Last is at the end. / The [book] is last.",
+    "tier": "Point to the 1st one. Then point to the last one.",
+    "watch": "Circling 3 things for 3rd. Response: “3rd is 1 thing. Which one?”",
+    "concrete": [
+     "Line up 5 things behind a flag.",
+     "Touch and say: 1st, 2nd, 3rd. Stop.",
+     "Touch the one at the end: last."
+    ],
+    "visual": [
+     "Point to the flag.",
+     "Point and say: 1st, 2nd, 3rd. Circle the ball.",
+     "Go to the end. Circle the book."
+    ],
+    "words": "Start at the front. 3rd is 1 thing. Last is at the end.",
+    "best": [
+     {
+      "k": "seqcards",
+      "set": "lineup",
+      "items": [
+       {
+        "kind": "cup"
+       },
+       {
+        "kind": "star"
+       },
+       {
+        "kind": "ball"
+       },
+       {
+        "kind": "apple"
+       },
+       {
+        "kind": "book"
+       }
+      ],
+      "front": "left"
+     },
+     {
+      "k": "objects",
+      "items": [
+       {
+        "kind": "cup",
+        "n": 1
+       },
+       {
+        "kind": "star",
+        "n": 1
+       },
+       {
+        "kind": "ball",
+        "n": 1
+       },
+       {
+        "kind": "apple",
+        "n": 1
+       },
+       {
+        "kind": "book",
+        "n": 1
+       }
+      ]
+     },
+     {
+      "k": "numcards",
+      "from": 1,
+      "to": 5
+     }
+    ]
+   },
+   "g3": {
+    "say": "Show me what you learned today.",
+    "ask": "Which one is 3rd? Which one is last?",
+    "right": "3rd: the ball. Last: the book.",
+    "mistake": "Circles 3 things, not the 3rd one."
+   },
+   "steps": {
+    "goal": "We find: the 3rd one and the last one.",
+    "steps": [
+     "Start at the front. The flag shows the front.",
+     "Count: 1st, 2nd, 3rd. Circle the ball.",
+     "Last is at the end of the line.",
+     "So the ball is 3rd and the book is last."
+    ],
+    "why": "We count from the front. Last is the one at the end.",
+    "say": [
+     "1st, 2nd, 3rd.",
+     "The ball is 3rd.",
+     "The book is last."
+    ],
+    "answer": "3rd: the ball. Last: the book.",
+    "keep": [
+     {
+      "k": "own",
+      "marks": [
+       [
+        "ring",
+        2,
+        2,
+        62,
+        122
+       ]
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "t",
+        112,
+        116,
+        "1st",
+        "b",
+        26
+       ],
+       [
+        "t",
+        214,
+        116,
+        "2nd",
+        "b",
+        26
+       ],
+       [
+        "t",
+        316,
+        116,
+        "3rd",
+        "b",
+        26
+       ],
+       [
+        "ring",
+        270,
+        4,
+        92,
+        86,
+        "r"
+       ]
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "t",
+        112,
+        116,
+        "1st",
+        "b",
+        26
+       ],
+       [
+        "t",
+        214,
+        116,
+        "2nd",
+        "b",
+        26
+       ],
+       [
+        "t",
+        316,
+        116,
+        "3rd",
+        "b",
+        26
+       ],
+       [
+        "ring",
+        270,
+        4,
+        92,
+        86,
+        "r"
+       ],
+       [
+        "arrow",
+        520,
+        124,
+        520,
+        98,
+        "b"
+       ]
+      ],
+      "crop": [
+       0,
+       0,
+       568,
+       130
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "t",
+        112,
+        116,
+        "1st",
+        "b",
+        26
+       ],
+       [
+        "t",
+        214,
+        116,
+        "2nd",
+        "b",
+        26
+       ],
+       [
+        "t",
+        316,
+        116,
+        "3rd",
+        "b",
+        26
+       ],
+       [
+        "ring",
+        270,
+        4,
+        92,
+        86,
+        "r"
+       ],
+       [
+        "ring",
+        474,
+        4,
+        92,
+        86,
+        "r"
+       ],
+       [
+        "t",
+        520,
+        116,
+        "last",
+        "b",
+        26
+       ]
+      ]
+     }
+    ]
+   },
+   "line": "Circles the ball (3rd) and the book (last).",
+   "materials": "5 small things, 1 flag",
+   "draw": [
+    [
+     "ring",
+     270,
+     4,
+     92,
+     86,
+     "r"
+    ],
+    [
+     "ring",
+     474,
+     4,
+     92,
+     86,
+     "r"
+    ]
+   ]
+  }
+ }
+}

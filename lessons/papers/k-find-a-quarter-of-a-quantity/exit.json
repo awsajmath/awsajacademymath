@@ -21,25 +21,25 @@
   {
    "id": "K_Find_a_quarter_of_a_quantity-exit-1",
    "n": 1,
-   "prompt": "Share 16 into 4 equal groups.",
+   "prompt": "Share 20 counters. Draw them on the plates.",
    "kind": "number",
-   "answer_line": "A quarter of 16 is ___ .",
-   "read_aloud": "Say: \"Share 16 into 4 equal groups.\" Point to the picture.",
+   "answer_line": "A fourth of 20 is ⟦5⟧.",
+   "read_aloud": "Say: \"Share 20 counters. Draw them on the plates.\" Point to the picture.",
    "ccss": "K.OA.A.3 (readiness), 1.G.A.3 (readiness)",
    "source_lesson": {
     "title": "Find a quarter of a quantity",
     "url": "lessons/k-find-a-quarter-of-a-quantity/",
     "problem": "Exit 1"
    },
-   "answer": "4",
-   "answer_full": "4",
-   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 498.0 218.0\" width=\"498.0\" height=\"218.0\"><svg x=\"0\" y=\"0\" width=\"322.0\" height=\"82.0\" viewBox=\"0 0 322 82\"><circle cx=\"21.0\" cy=\"21.0\" r=\"13.5\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"2\" data-cell=\"0\"/><circle cx=\"61.0\" cy=\"21.0\" r=\"13.5\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"2\" data-cell=\"0\"/><circle cx=\"101.0\" cy=\"21.0\" r=\"13.5\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"2\" data-cell=\"0\"/><circle cx=\"141.0\" cy=\"21.0\" r=\"13.5\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"2\" data-cell=\"0\"/><circle cx=\"181.0\" cy=\"21.0\" r=\"13.5\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"2\" data-cell=\"0\"/><circle cx=\"221.0\" cy=\"21.0\" r=\"13.5\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"2\" data-cell=\"0\"/><circle cx=\"261.0\" cy=\"21.0\" r=\"13.5\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"2\" data-cell=\"0\"/><circle cx=\"301.0\" cy=\"21.0\" r=\"13.5\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"2\" data-cell=\"0\"/><circle cx=\"21.0\" cy=\"61.0\" r=\"13.5\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"2\" data-cell=\"0\"/><circle cx=\"61.0\" cy=\"61.0\" r=\"13.5\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"2\" data-cell=\"0\"/><circle cx=\"101.0\" cy=\"61.0\" r=\"13.5\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"2\" data-cell=\"0\"/><circle cx=\"141.0\" cy=\"61.0\" r=\"13.5\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"2\" data-cell=\"0\"/><circle cx=\"181.0\" cy=\"61.0\" r=\"13.5\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"2\" data-cell=\"0\"/><circle cx=\"221.0\" cy=\"61.0\" r=\"13.5\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"2\" data-cell=\"0\"/><circle cx=\"261.0\" cy=\"61.0\" r=\"13.5\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"2\" data-cell=\"0\"/><circle cx=\"301.0\" cy=\"61.0\" r=\"13.5\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"2\" data-cell=\"0\"/></svg><svg x=\"0\" y=\"98.0\" width=\"498.0\" height=\"120.0\" viewBox=\"0 0 498 120\"><circle cx=\"60\" cy=\"60\" r=\"54\" fill=\"white\" stroke=\"#888\" stroke-width=\"3\" data-cell=\"0\"/><circle cx=\"186\" cy=\"60\" r=\"54\" fill=\"white\" stroke=\"#888\" stroke-width=\"3\" data-cell=\"0\"/><circle cx=\"312\" cy=\"60\" r=\"54\" fill=\"white\" stroke=\"#888\" stroke-width=\"3\" data-cell=\"0\"/><circle cx=\"438\" cy=\"60\" r=\"54\" fill=\"white\" stroke=\"#888\" stroke-width=\"3\" data-cell=\"0\"/></svg></svg>",
-   "work": "<p class=\"frame\">A quarter of 16 is <span class=\"box\"></span>.</p>",
+   "answer": "5 on each plate. A fourth of 20 is 5.",
+   "answer_full": "5 on each plate. A fourth of 20 is 5.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 562.0 234.0\" width=\"562.0\" height=\"234.0\"><svg x=\"0\" y=\"0\" width=\"402.0\" height=\"82.0\" viewBox=\"0 0 402 82\"><circle cx=\"21.0\" cy=\"21.0\" r=\"13.5\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"2\" data-cell=\"0\"/><circle cx=\"61.0\" cy=\"21.0\" r=\"13.5\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"2\" data-cell=\"0\"/><circle cx=\"101.0\" cy=\"21.0\" r=\"13.5\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"2\" data-cell=\"0\"/><circle cx=\"141.0\" cy=\"21.0\" r=\"13.5\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"2\" data-cell=\"0\"/><circle cx=\"181.0\" cy=\"21.0\" r=\"13.5\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"2\" data-cell=\"0\"/><circle cx=\"221.0\" cy=\"21.0\" r=\"13.5\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"2\" data-cell=\"0\"/><circle cx=\"261.0\" cy=\"21.0\" r=\"13.5\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"2\" data-cell=\"0\"/><circle cx=\"301.0\" cy=\"21.0\" r=\"13.5\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"2\" data-cell=\"0\"/><circle cx=\"341.0\" cy=\"21.0\" r=\"13.5\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"2\" data-cell=\"0\"/><circle cx=\"381.0\" cy=\"21.0\" r=\"13.5\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"2\" data-cell=\"0\"/><circle cx=\"21.0\" cy=\"61.0\" r=\"13.5\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"2\" data-cell=\"0\"/><circle cx=\"61.0\" cy=\"61.0\" r=\"13.5\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"2\" data-cell=\"0\"/><circle cx=\"101.0\" cy=\"61.0\" r=\"13.5\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"2\" data-cell=\"0\"/><circle cx=\"141.0\" cy=\"61.0\" r=\"13.5\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"2\" data-cell=\"0\"/><circle cx=\"181.0\" cy=\"61.0\" r=\"13.5\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"2\" data-cell=\"0\"/><circle cx=\"221.0\" cy=\"61.0\" r=\"13.5\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"2\" data-cell=\"0\"/><circle cx=\"261.0\" cy=\"61.0\" r=\"13.5\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"2\" data-cell=\"0\"/><circle cx=\"301.0\" cy=\"61.0\" r=\"13.5\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"2\" data-cell=\"0\"/><circle cx=\"341.0\" cy=\"61.0\" r=\"13.5\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"2\" data-cell=\"0\"/><circle cx=\"381.0\" cy=\"61.0\" r=\"13.5\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"2\" data-cell=\"0\"/></svg><svg x=\"0\" y=\"98.0\" width=\"562.0\" height=\"136.0\" viewBox=\"0 0 562 136\"><circle cx=\"68\" cy=\"68\" r=\"62\" fill=\"white\" stroke=\"#888\" stroke-width=\"3\" data-cell=\"0\"/><circle cx=\"210\" cy=\"68\" r=\"62\" fill=\"white\" stroke=\"#888\" stroke-width=\"3\" data-cell=\"0\"/><circle cx=\"352\" cy=\"68\" r=\"62\" fill=\"white\" stroke=\"#888\" stroke-width=\"3\" data-cell=\"0\"/><circle cx=\"494\" cy=\"68\" r=\"62\" fill=\"white\" stroke=\"#888\" stroke-width=\"3\" data-cell=\"0\"/></svg></svg>",
+   "work": "<p class=\"frame\">A fourth of 20 is <span class=\"box\" data-an=\"5\"></span>.</p>",
    "boxes": 1,
    "teacher": {
-    "introduce": "In this problem we share 16.",
-    "ell": "Read the question aloud.",
-    "tier2": "Read aloud; no prompting."
+    "introduce": "In this problem we share 20 counters onto 4 plates.",
+    "ell": "Students say: “Share into / 4 *equal* groups. | 5 in each group. / A fourth of 20 / is [5].”",
+    "tier2": "Share 4 counters first: 1 on each plate."
    }
   },
   {

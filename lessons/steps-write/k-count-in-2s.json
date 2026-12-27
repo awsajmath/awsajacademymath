@@ -310,20 +310,19 @@
     ["So write the 3 missing numbers.", {"k": "own", "marks": [["t", 179, 33, "?", "b", 34], ["t", 249, 33, "?", "b", 34], ["t", 389, 33, "?", "b", 34]], "crop": [-4, -46, 436, 116]}]]}
  },
  "exit-1": {
-  "goal": "We find: the missing numbers, counting back in 2s.",
+  "goal": "We find: the missing numbers when we count back in 2s.",
   "steps": [
-   "Start at 20. Jump back 2 each time.",
-   "2 less than 18 is 16.",
-   "2 less than 16 is 14.",
-   "Check: 2 less than 14 is 12.",
-   "So the missing numbers are 16 and 14."
+   "24 to 22 is 2 less. Go back 2 each time.",
+   "2 less than 22 is 20.",
+   "2 less than 20 is 18.",
+   "So the missing numbers are 20 and 18."
   ],
-  "why": "Each jump back is 2 less: 18, 16, 14, 12.",
+  "why": "Each jump back is 2 less: 24, 22, 20, 18, 16.",
   "say": [
-   "Back in 2s: 2 less each time.",
-   "20, 18, 16, 14, 12."
+   "Each number is 2 less.",
+   "24, 22, 20, 18, 16."
   ],
-  "answer": "The missing numbers are 16 and 14."
+  "answer": "The missing numbers are 20 and 18."
  },
  "youdo-2": {
   "goal": "We find: the missing numbers on the track.",

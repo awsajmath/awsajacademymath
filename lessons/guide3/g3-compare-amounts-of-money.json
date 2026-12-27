@@ -84,11 +84,11 @@
   },
   {
    "n": 10,
-   "say": "I find the value of the notes and the coins.",
-   "ask": "How much are 10 coins of 25 dh?",
+   "say": "I count the value in each box, then compare.",
+   "ask": "How much money is in box A?",
    "look_for": {
-    "right": "A (QR 4 is more than QR 2 and 50 dh)",
-    "mistake": "Circles B because it has more pieces."
+    "right": "A < B",
+    "mistake": "Says A is more because it has more coins."
    }
   },
   {
@@ -111,11 +111,11 @@
   },
   {
    "n": 13,
-   "say": "I count the value in each box, then compare.",
-   "ask": "How much money is in box A?",
+   "say": "I find the value of the notes and the coins.",
+   "ask": "How much are 10 coins of 25 dh?",
    "look_for": {
-    "right": "A < B",
-    "mistake": "Says A is more because it has more coins."
+    "right": "A (QR 4 is more than QR 2 and 50 dh)",
+    "mistake": "Circles B because it has more pieces."
    }
   },
   {

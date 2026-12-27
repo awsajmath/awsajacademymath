@@ -1,0 +1,204 @@
+{
+ "id": "K_Count_from_20_to_50",
+ "module": "k_count_from_20_to_50",
+ "gap": "The Exit and the You Do only counted forward. The goal is also backward. The old Exit numbers were in We Do 1.",
+ "swap": [
+  [
+   "youdo-0",
+   "youdo-3"
+  ]
+ ],
+ "new": {
+  "exit-0": {
+   "item": "dict(wide=True, prompt=\"Count forward. Then count backward.\", svg=nc(svg.stack(*[__import__('defs._yb24', fromlist=['hstack']).hstack(svg._svg(130, 64, f'<text x=\"126\" y=\"42\" font-family=\"Andika, sans-serif\" font-size=\"25\" text-anchor=\"end\">{w}</text>'), __import__('re').sub(r'(<rect [^>]*?)/>(?!<text)', r'\\1 data-cell=\"1\"/>', trk(v, write=False, **T))) for w, v in ((\"Forward\", [47, 48, None, None]), (\"Backward\", [42, 41, None, None]))], gap=16)), work=\"\", a=\"49, 50 · 40, 39\")",
+   "g": {
+    "intro": "In this problem we count forward. Then we count backward.",
+    "teach": "Forward is 1 more each time. Backward is 1 less each time. After 40 comes 39.",
+    "how": [
+     "Say 47, 48. Go on: 49, 50.",
+     "Say 42, 41. Go back: 40, 39.",
+     "Write the numbers."
+    ],
+    "say": "*Forward* is 1 more. / *Backward* is 1 less. | 47, 48, [49], [50]. / 42, 41, [40], [39].",
+    "tier": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+    "watch": "Writing 42 and 43 in the second track (goes forward). Response: “Backward. 1 less than 41?”",
+    "concrete": [
+     "Build 48. Add 1 cube each time: 49, 50.",
+     "Build 41. Take 1 cube away: 40.",
+     "Exchange 1 rod for 10 cubes. Take 1 away: 39."
+    ],
+    "visual": [
+     "Point to each box as you count.",
+     "Jump right and say 1 more.",
+     "Read the second track. Say 1 less."
+    ],
+    "words": "Forward: 1 more. Backward: 1 less. Keep going past 40.",
+    "best": [
+     {
+      "k": "numbertrack",
+      "from": 42,
+      "to": 39,
+      "hide": [
+       40,
+       39
+      ]
+     },
+     {
+      "k": "numberline",
+      "from": 39,
+      "to": 50,
+      "labels": "all",
+      "marks": [
+       48,
+       41
+      ]
+     },
+     {
+      "k": "numcards",
+      "from": 47,
+      "to": 50,
+      "hide": [
+       49,
+       50
+      ]
+     }
+    ]
+   },
+   "g3": {
+    "say": "Show me what you learned today.",
+    "ask": "What comes after 48? What comes before 41?",
+    "right": "49, 50 and 40, 39",
+    "mistake": "Writes 40, 41 on the second track: turns around at 40."
+   },
+   "steps": {
+    "goal": "We find: the missing numbers on both tracks.",
+    "steps": [
+     "Read the first track: 47, 48. It is 1 more each time.",
+     "After 48 come 49 and 50.",
+     "Read the second track: 42, 41. It is 1 less each time.",
+     "So the numbers are 49, 50 and then 40, 39."
+    ],
+    "why": "1 less than 40 is 39. It has 3 tens and 9 ones.",
+    "say": [
+     "Forward: 47, 48, 49, 50.",
+     "Backward: 42, 41, 40, 39."
+    ],
+    "answer": "Forward: 49, 50. Backward: 40, 39.",
+    "keep": [
+     {
+      "k": "gk",
+      "p": [
+       [
+        "trk",
+        [
+         "47",
+         "48",
+         "?",
+         "?"
+        ],
+        {
+         "now": 1
+        }
+       ],
+       [
+        "t",
+        "+1 each time",
+        "r",
+        26
+       ]
+      ]
+     },
+     {
+      "k": "gk",
+      "p": [
+       [
+        "trk",
+        [
+         "47",
+         "48",
+         "49",
+         "50"
+        ],
+        {
+         "now": 3
+        }
+       ]
+      ]
+     },
+     {
+      "k": "gk",
+      "p": [
+       [
+        "trk",
+        [
+         "42",
+         "41",
+         "?",
+         "?"
+        ],
+        {
+         "now": 1
+        }
+       ],
+       [
+        "t",
+        "−1 each time",
+        "r",
+        26
+       ]
+      ]
+     },
+     {
+      "k": "gk",
+      "p": [
+       [
+        "trk",
+        [
+         "47",
+         "48",
+         "49",
+         "50"
+        ],
+        {
+         "now": 3
+        }
+       ],
+       [
+        "trk",
+        [
+         "42",
+         "41",
+         "40",
+         "39"
+        ],
+        {
+         "now": 3
+        }
+       ]
+      ]
+     }
+    ],
+    "pic": {
+     "first": true,
+     "see": []
+    }
+   },
+   "line": "Counts forward to 50 and backward past 40.",
+   "materials": "base-ten blocks: 4 rods and 10 cubes",
+   "show": {
+    "v": [
+     "49",
+     "50",
+     "40",
+     "39"
+    ],
+    "at": {
+     "2": "49",
+     "3": "50",
+     "6": "40",
+     "7": "39"
+    }
+   }
+  }
+ }
+}

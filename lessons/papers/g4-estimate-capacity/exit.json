@@ -21,24 +21,25 @@
   {
    "id": "G4_Estimate_capacity-exit-1",
    "n": 1,
-   "prompt": "A 500 mL carton fills a glass to half full. Estimate the capacity of the glass.",
+   "prompt": "Look at the pitcher. 350 mL is inside. Estimate its capacity.",
    "kind": "number",
-   "answer_line": "about ___ mL",
-   "read_aloud": "Say: \"A 500 mL carton fills a glass to half full. Estimate the capacity of the glass.\"",
+   "answer_line": "⟦700⟧ mL",
+   "read_aloud": "Say: \"Look at the pitcher. 350 mL is inside. Estimate its capacity.\" Point to the picture.",
    "ccss": "3.MD.A.2",
    "source_lesson": {
     "title": "Estimate capacity",
     "url": "lessons/g4-estimate-capacity/",
     "problem": "Exit 1"
    },
-   "answer": "1,000 mL (1 L)",
-   "answer_full": "1,000 mL (1 L)",
-   "work": "<p class=\"frame\">about <span class=\"box\"></span> mL</p>",
-   "boxes": 4,
+   "answer": "700 mL",
+   "answer_full": "700 mL",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 302 432\" width=\"302\" height=\"432\"><g transform=\"scale(2.6)\"><g transform=\"translate(6,4)\"><defs><clipPath id=\"yb64cjug5026\"><path d=\"M14 20 L14 156 L86 156 L86 20 Z\"/></clipPath></defs><rect x=\"0\" y=\"88.0\" width=\"100\" height=\"70.0\" fill=\"#8cc8f0\" clip-path=\"url(#yb64cjug5026)\" data-cell=\"0\"/><path d=\"M14 20 L14 156 L86 156 L86 20\" fill=\"none\" stroke=\"#222\" stroke-width=\"4\" stroke-linejoin=\"round\"/><path d=\"M86 40 C112 40 112 110 86 116\" fill=\"none\" stroke=\"#222\" stroke-width=\"5\"/></g></g></svg>",
+   "work": "<p class=\"frame\"><span class=\"box\" data-an=\"700\"></span> mL</p>",
+   "boxes": 3,
    "teacher": {
-    "introduce": "In this problem we use a carton.",
-    "ell": "Read the question aloud.",
-    "tier2": "Read aloud; no prompting."
+    "introduce": "In this problem we look at how full the pitcher is.",
+    "ell": "Students say: “It looks *half* full. / 2 halves make the whole. | 350 + 350 = [700]. / The capacity is about [700] mL.”",
+    "tier2": "Exit: no change to the task. Read it aloud; answer by pointing or saying."
    }
   },
   {

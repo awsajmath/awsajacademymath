@@ -1,21 +1,21 @@
 {
  "exit-0": {
-  "asks": {"n": 4, "2": "Are the 2 groups equal?"},
-  "goal": "We decide: is each group of 6 grapes half?",
+  "goal": "We find: which shows halves, A or B.",
   "steps": [
-   "Count the groups: 2.",
-   "Count each group: 6 and 6.",
-   "6 and 6 are equal.",
-   "So circle Yes. Each group is half of 12."
+   "Count each group in A: 6 and 6.",
+   "Count each group in B: 8 and 4.",
+   "6 and 6 are equal. Circle A.",
+   "Count all in A: 6 and 6 is 12.",
+   "So each group is half of 12."
   ],
-  "why": "The 2 groups have 6 and 6, which are equal, so each group is half of 12.",
+  "why": "Halves are 2 equal groups, and only A has equal groups.",
   "say": [
    "Halves are 2 equal groups.",
    "6 and 6 are equal.",
-   "I circle Yes."
+   "Each group is half of 12."
   ],
-  "answer": "Yes, each group of 6 is half of 12.",
-  "keep": [{"k": "own", "marks": [["t", 143, 88, "1", "b", 26], ["t", 437, 88, "2", "b", 26]], "crop": [0, 0, 580, 112]}, {"k": "own", "marks": [["t", 143, 88, "6 grapes", "b", 26], ["t", 437, 88, "6 grapes", "b", 26]], "crop": [0, 0, 580, 112]}, [{"k": "own", "crop": [0, 0, 580, 70], "h": 90}, {"k": "gk", "p": [["eq", "6 = 6", 38], ["t", "equal groups", "k", 26]]}], [{"k": "own", "crop": [0, 0, 580, 70], "h": 90}, {"k": "gk", "p": [["eq", "Half of 12 is {b:6}", 38], ["opt", [["Yes", "now"], ["No", "dim"]]]]}]]
+  "answer": "A. Each group is half of 12.",
+  "keep": [{"k": "own", "marks": [["t", 714, 38, "6 and 6", "b", 28]], "crop": [0, 0, 790, 158]}, {"k": "own", "marks": [["t", 714, 38, "6 and 6", "b", 28], ["t", 714, 118, "8 and 4", "b", 28]], "crop": [0, 0, 790, 158]}, {"k": "own", "marks": [["t", 714, 38, "6 and 6", "b", 28], ["t", 714, 118, "8 and 4", "b", 28], ["ring", 4, 16, 46, 48, "r"]], "crop": [0, 0, 790, 158]}, [{"k": "own", "marks": [["ring", 4, 16, 46, 48, "r"], ["ring", 58, 6, 588, 66]], "crop": [0, 0, 790, 76]}, {"k": "gk", "p": [["eq", "6 + 6 = 12", 38]]}], [{"k": "own", "marks": [["t", 714, 38, "6 and 6", "b", 28], ["ring", 4, 16, 46, 48, "r"]], "crop": [0, 0, 790, 76]}, {"k": "gk", "p": [["eq", "half of {b:12}", 38]]}]]
  },
  "exit-1": {
   "asks": {"n": 3, "2": "Can halves be 5 and 2?"},

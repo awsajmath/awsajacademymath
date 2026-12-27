@@ -75,11 +75,11 @@
   },
   {
    "n": 9,
-   "say": "Start at 40 and count on to the arrow.",
-   "ask": "What two 10s is the arrow between?",
+   "say": "I start at 40. I count on in 1s.",
+   "ask": "Where do I start to find 42?",
    "look_for": {
-    "right": "Between 40 and 50. It is 47.",
-    "mistake": "Says 48: counts the 40 mark as 1."
+    "right": "47. The arrow for 42 is 2 marks after 40.",
+    "mistake": "Draws the arrow on 41: counts the 40 mark as 1."
    }
   },
   {
@@ -138,11 +138,11 @@
   },
   {
    "n": 16,
-   "say": "Count on in 1s from 50 to 60.",
-   "ask": "What number comes after 52?",
+   "say": "Write the numeral first, then find the two 10s.",
+   "ask": "How do we write thirty-two?",
    "look_for": {
-    "right": "53, 54 · 56, 57, 58, 59",
-    "mistake": "Writes 62 after 52, counting in 10s."
+    "right": "32: 2 marks after 30. 39: 1 mark before 40.",
+    "mistake": "Writes 302 or 23 for thirty-two."
    }
   },
   {
@@ -168,17 +168,17 @@
    "say": "Mark your own work with a colored pen.",
    "ask": "Which number does the arrow in problem 3 point to?",
    "look_for": {
-    "right": "1: 33, 34 · 36, 37, 38, 39 · 2: 53, 54 · 56, 57, 58, 59 · 3: Between 80 and 90. It is 83. · 4: There are 6 numbers. 67, 68, 69, 71, 72, 73. Check both sides of 70.",
+    "right": "1: 33, 34 · 36, 37, 38, 39 · 2: 32: 2 marks after 30. 39: 1 mark before 40. · 3: Between 80 and 90. It is 83. · 4: There are 6 numbers. 67, 68, 69, 71, 72, 73. Check both sides of 70.",
     "mistake": "Writes 710 after 79."
    }
   },
   {
    "n": 20,
    "say": "Show me what you learned today on your own.",
-   "ask": "What two 10s is the arrow between?",
+   "ask": "Is 58 closer to 50 or to 60?",
    "look_for": {
-    "right": "53",
-    "mistake": "Writes 54: counts the 50 mark as 1."
+    "right": "53. The arrow for 58 is 2 marks before 60.",
+    "mistake": "Writes 54 or draws 57: counts the 50 mark as 1."
    }
   },
   {
@@ -210,6 +210,15 @@
   },
   {
    "n": 24,
+   "say": "Count on in 1s from 50 to 60.",
+   "ask": "What number comes after 52?",
+   "look_for": {
+    "right": "53, 54 · 56, 57, 58, 59",
+    "mistake": "Writes 62 after 52, counting in 10s."
+   }
+  },
+  {
+   "n": 25,
    "say": "Count on in 1s from 35 to fill each box.",
    "ask": "What comes after 39?",
    "look_for": {
@@ -218,7 +227,7 @@
    }
   },
   {
-   "n": 25,
+   "n": 26,
    "say": "Write the number above each arrow you draw.",
    "ask": "How many marks after 24 is 29?",
    "look_for": {
@@ -227,21 +236,12 @@
    }
   },
   {
-   "n": 26,
+   "n": 27,
    "say": "Read the number yourself and write it first.",
    "ask": "What 10s is 59 between?",
    "look_for": {
     "right": "4 marks after 55 (1 mark before 60). 59 is between the tens 50 and 60.",
     "mistake": "Says 59 is between 40 and 50."
-   }
-  },
-  {
-   "n": 27,
-   "say": "Write the numeral first, then find the two 10s.",
-   "ask": "How do we write thirty-two?",
-   "look_for": {
-    "right": "32: 2 marks after 30. 39: 1 mark before 40.",
-    "mistake": "Writes 302 or 23 for thirty-two."
    }
   },
   {

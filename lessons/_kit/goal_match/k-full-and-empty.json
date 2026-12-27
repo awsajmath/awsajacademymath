@@ -1,0 +1,191 @@
+{
+ "id": "K_Full_and_empty",
+ "module": "k_full_and_empty",
+ "gap": "The Exit only asked which can hold more. The goal is also to say how full it is.",
+ "new": {
+  "exit-0": {
+   "item": "dict(wide=True, prompt=\"Circle the one that can hold more. Circle the words for the glass.\", svg=__import__(\"svg\").side_by_side(lab_glass(0, \"bucket\", \"bucket\", 1.0, 30), lab_glass(0.15, \"glass\", \"glass\", 1.0, 30), gap=50), work=FOUR, a=\"The bucket can hold more. The glass is nearly empty.\")",
+   "g": {
+    "intro": "In this problem we compare a bucket and a glass. Then we say how full the glass is.",
+    "teach": "The big one can hold more. Look at the water to say how full.",
+    "how": [
+     "The bucket can hold more. Circle it.",
+     "Look at the water in the glass.",
+     "A little water: circle nearly empty."
+    ],
+    "say": "The [bucket] / can hold *more*. | The glass has a little water. / It is [nearly empty].",
+    "tier": "First task: is there water in the glass? Yes or no.",
+    "watch": "Circling the glass because it has water. Response: “How much can the bucket hold?”",
+    "concrete": [
+     "Show a real bucket and a clear cup.",
+     "Pour a full cup into the bucket.",
+     "Put a little water in the cup: nearly empty."
+    ],
+    "visual": [
+     "Draw a big bucket and a small glass.",
+     "Circle the bucket.",
+     "Draw a low water line in the glass."
+    ],
+    "words": "Which can hold more? How much water is in the glass?",
+    "best": [
+     {
+      "k": "pour",
+      "containers": [
+       "bucket",
+       "cup"
+      ],
+      "levels": [
+       0,
+       0.15
+      ],
+      "mode": "scoops",
+      "scoop": "cup",
+      "holds": [
+       8,
+       3
+      ]
+     },
+     {
+      "k": "jug",
+      "scale": false,
+      "jugs": [
+       0,
+       0.15
+      ]
+     },
+     {
+      "k": "sorter",
+      "items": [
+       "bucket",
+       "cup"
+      ],
+      "groups": [
+       "holds more",
+       "holds less"
+      ],
+      "answers": [
+       0,
+       1
+      ]
+     }
+    ]
+   },
+   "g3": {
+    "say": "Show me what you learned today.",
+    "ask": "Which can hold more? How full is the glass?",
+    "right": "The bucket. The glass is nearly empty.",
+    "mistake": "Circles the glass: it has water, but the bucket can hold more."
+   },
+   "steps": {
+    "goal": "We find: which can hold more, and how full the glass is.",
+    "steps": [
+     "Look at the size. The bucket is big.",
+     "The bucket can hold more. Circle the bucket.",
+     "Look at the glass. It has a little water.",
+     "So the glass is nearly empty."
+    ],
+    "why": "Holds more is about the size. How full is about the water.",
+    "say": [
+     "The bucket can hold more.",
+     "The glass is nearly empty."
+    ],
+    "answer": "The bucket can hold more. The glass is nearly empty.",
+    "pic": {
+     "first": true,
+     "see": []
+    },
+    "keep": [
+     {
+      "k": "own",
+      "marks": []
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "ring",
+        1,
+        0,
+        152,
+        150,
+        "b"
+       ]
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "ring",
+        1,
+        0,
+        152,
+        150,
+        "b"
+       ],
+       [
+        "arrow",
+        259,
+        50,
+        259,
+        122,
+        "r"
+       ]
+      ]
+     },
+     [
+      {
+       "k": "own",
+       "marks": [
+        [
+         "ring",
+         1,
+         0,
+         152,
+         150,
+         "b"
+        ]
+       ],
+       "h": 210
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "opt",
+         [
+          "empty",
+          [
+           "nearly empty",
+           "now"
+          ],
+          "nearly full",
+          "full"
+         ],
+         {
+          "per": 2
+         }
+        ]
+       ]
+      }
+     ]
+    ]
+   },
+   "line": "Circles the bucket and the words nearly empty.",
+   "materials": "1 bucket, 1 clear cup, water",
+   "pick": [
+    1
+   ],
+   "draw": [
+    [
+     "ring",
+     1,
+     0,
+     152,
+     150,
+     "r"
+    ]
+   ]
+  }
+ }
+}

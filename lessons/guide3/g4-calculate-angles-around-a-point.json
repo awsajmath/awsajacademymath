@@ -111,11 +111,11 @@
   },
   {
    "n": 13,
-   "say": "The 2 parts make the whole 155° angle.",
-   "ask": "What is the missing angle?",
+   "say": "Add the angles you know first. Then take the sum from 360°.",
+   "ask": "What do all 3 angles make?",
    "look_for": {
-    "right": "80 (155 − 75 = 80)",
-    "mistake": "Writes 285: takes 75 from 360°, not from 155°."
+    "right": "105",
+    "mistake": "Writes 200: takes only 160 from 360."
    }
   },
   {
@@ -165,11 +165,11 @@
   },
   {
    "n": 19,
-   "say": "The whole here is 70°, not 360°.",
-   "ask": "What is 70° − 30°?",
+   "say": "2 angles are known. Find angle m.",
+   "ask": "What do we do with 85 and 110 first?",
    "look_for": {
-    "right": "70 − 30 = 40",
-    "mistake": "Writes 330°: takes 30 from 360°, not from the whole 70°."
+    "right": "165 (85 + 110 = 195; 360 − 195 = 165)",
+    "mistake": "Writes 250: takes away only 1 known angle."
    }
   },
   {
@@ -195,7 +195,7 @@
    "say": "Mark your own work with a colored pen.",
    "ask": "What did you get for each problem?",
    "look_for": {
-    "right": "1: 300 · 2: 190 · 3: 90 · 4: 145 (145 + 70 = 215; 360 − 215 = 145) · 5: 70 − 30 = 40 · 6: 90°, 90°, 180° and 200°, 160° and 120°, 120°, 120° (each sum is 360°) · 7: 150° + 100° + 110° = 360° · 150° + 90° + 120° = 360° · 150° + 60° + 150° = 360°. Check: the other 2 angles add to 210°.",
+    "right": "1: 300 · 2: 190 · 3: 90 · 4: 145 (145 + 70 = 215; 360 − 215 = 145) · 5: 165 (85 + 110 = 195; 360 − 195 = 165) · 6: 90°, 90°, 180° and 200°, 160° and 120°, 120°, 120° (each sum is 360°) · 7: 150° + 100° + 110° = 360° · 150° + 90° + 120° = 360° · 150° + 60° + 150° = 360°. Check: the other 2 angles add to 210°.",
     "mistake": "5: Writes 330: takes 30 from 360°, not from the whole 70°."
    }
   },
@@ -219,11 +219,11 @@
   },
   {
    "n": 25,
-   "say": "2 angles are known. Find angle m.",
-   "ask": "What do we do with 85 and 110 first?",
+   "say": "The whole here is 70°, not 360°.",
+   "ask": "What is 70° − 30°?",
    "look_for": {
-    "right": "165 (85 + 110 = 195; 360 − 195 = 165)",
-    "mistake": "Writes 250: takes away only 1 known angle."
+    "right": "70 − 30 = 40",
+    "mistake": "Writes 330°: takes 30 from 360°, not from the whole 70°."
    }
   },
   {

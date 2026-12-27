@@ -21,23 +21,24 @@
   {
    "id": "G2_Measure_estimate_inches_feet-exit-1",
    "n": 1,
-   "prompt": "About how long is a bed? Circle.",
+   "prompt": "1. Find the length of the spoon. 2. About how long is a bed? Circle.",
    "kind": "text",
-   "answer_line": "6 cm 6 inches 6 feet 6 meters",
-   "read_aloud": "Say: \"About how long is a bed? Circle.\"",
+   "answer_line": "___ inches\n6 cm 6 inches 6 feet 6 meters",
+   "read_aloud": "Say: \"1. Find the length of the spoon. 2. About how long is a bed? Circle.\" Point to the picture.",
    "ccss": "2.MD.A.3",
    "source_lesson": {
     "title": "Measure and estimate in inches and feet",
     "url": "lessons/g2-measure-and-estimate-in-inches-and-feet/",
     "problem": "Exit 1"
    },
-   "answer": "6 feet",
-   "answer_full": "6 feet",
-   "work": "<p class=\"choices\"><span class=\"ch\">6 cm</span><span class=\"ch\">6 inches</span><span class=\"ch\">6 feet</span><span class=\"ch\">6 meters</span></p>",
+   "answer": "7 inches · 6 feet",
+   "answer_full": "7 inches · 6 feet",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 426 142\" width=\"426\" height=\"142\"><ellipse cx=\"326\" cy=\"33\" rx=\"26\" ry=\"15\" fill=\"#d9d9d9\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"16\" y=\"29\" width=\"286\" height=\"9\" rx=\"4\" fill=\"#d9d9d9\" stroke=\"#222\" stroke-width=\"2\"/><line x1=\"16\" y1=\"54\" x2=\"16\" y2=\"70\" stroke=\"#d62828\" stroke-width=\"2.5\" stroke-dasharray=\"4 3\"/><line x1=\"352\" y1=\"54\" x2=\"352\" y2=\"70\" stroke=\"#d62828\" stroke-width=\"2.5\" stroke-dasharray=\"4 3\"/><rect x=\"8\" y=\"70\" width=\"400\" height=\"66\" rx=\"4\" fill=\"#fff4c9\" stroke=\"#222\" stroke-width=\"2.4\"/><line x1=\"16.0\" y1=\"70\" x2=\"16.0\" y2=\"96\" stroke=\"#222\" stroke-width=\"2.4\"/><text x=\"16.0\" y=\"120\" font-family=\"Andika, sans-serif\" font-size=\"22\" font-weight=\"700\" text-anchor=\"middle\">0</text><line x1=\"28.0\" y1=\"70\" x2=\"28.0\" y2=\"80\" stroke=\"#222\" stroke-width=\"1.4\"/><line x1=\"40.0\" y1=\"70\" x2=\"40.0\" y2=\"86\" stroke=\"#222\" stroke-width=\"1.4\"/><line x1=\"52.0\" y1=\"70\" x2=\"52.0\" y2=\"80\" stroke=\"#222\" stroke-width=\"1.4\"/><line x1=\"64.0\" y1=\"70\" x2=\"64.0\" y2=\"96\" stroke=\"#222\" stroke-width=\"2.4\"/><text x=\"64.0\" y=\"120\" font-family=\"Andika, sans-serif\" font-size=\"22\" font-weight=\"700\" text-anchor=\"middle\">1</text><line x1=\"76.0\" y1=\"70\" x2=\"76.0\" y2=\"80\" stroke=\"#222\" stroke-width=\"1.4\"/><line x1=\"88.0\" y1=\"70\" x2=\"88.0\" y2=\"86\" stroke=\"#222\" stroke-width=\"1.4\"/><line x1=\"100.0\" y1=\"70\" x2=\"100.0\" y2=\"80\" stroke=\"#222\" stroke-width=\"1.4\"/><line x1=\"112.0\" y1=\"70\" x2=\"112.0\" y2=\"96\" stroke=\"#222\" stroke-width=\"2.4\"/><text x=\"112.0\" y=\"120\" font-family=\"Andika, sans-serif\" font-size=\"22\" font-weight=\"700\" text-anchor=\"middle\">2</text><line x1=\"124.0\" y1=\"70\" x2=\"124.0\" y2=\"80\" stroke=\"#222\" stroke-width=\"1.4\"/><line x1=\"136.0\" y1=\"70\" x2=\"136.0\" y2=\"86\" stroke=\"#222\" stroke-width=\"1.4\"/><line x1=\"148.0\" y1=\"70\" x2=\"148.0\" y2=\"80\" stroke=\"#222\" stroke-width=\"1.4\"/><line x1=\"160.0\" y1=\"70\" x2=\"160.0\" y2=\"96\" stroke=\"#222\" stroke-width=\"2.4\"/><text x=\"160.0\" y=\"120\" font-family=\"Andika, sans-serif\" font-size=\"22\" font-weight=\"700\" text-anchor=\"middle\">3</text><line x1=\"172.0\" y1=\"70\" x2=\"172.0\" y2=\"80\" stroke=\"#222\" stroke-width=\"1.4\"/><line x1=\"184.0\" y1=\"70\" x2=\"184.0\" y2=\"86\" stroke=\"#222\" stroke-width=\"1.4\"/><line x1=\"196.0\" y1=\"70\" x2=\"196.0\" y2=\"80\" stroke=\"#222\" stroke-width=\"1.4\"/><line x1=\"208.0\" y1=\"70\" x2=\"208.0\" y2=\"96\" stroke=\"#222\" stroke-width=\"2.4\"/><text x=\"208.0\" y=\"120\" font-family=\"Andika, sans-serif\" font-size=\"22\" font-weight=\"700\" text-anchor=\"middle\">4</text><line x1=\"220.0\" y1=\"70\" x2=\"220.0\" y2=\"80\" stroke=\"#222\" stroke-width=\"1.4\"/><line x1=\"232.0\" y1=\"70\" x2=\"232.0\" y2=\"86\" stroke=\"#222\" stroke-width=\"1.4\"/><line x1=\"244.0\" y1=\"70\" x2=\"244.0\" y2=\"80\" stroke=\"#222\" stroke-width=\"1.4\"/><line x1=\"256.0\" y1=\"70\" x2=\"256.0\" y2=\"96\" stroke=\"#222\" stroke-width=\"2.4\"/><text x=\"256.0\" y=\"120\" font-family=\"Andika, sans-serif\" font-size=\"22\" font-weight=\"700\" text-anchor=\"middle\">5</text><line x1=\"268.0\" y1=\"70\" x2=\"268.0\" y2=\"80\" stroke=\"#222\" stroke-width=\"1.4\"/><line x1=\"280.0\" y1=\"70\" x2=\"280.0\" y2=\"86\" stroke=\"#222\" stroke-width=\"1.4\"/><line x1=\"292.0\" y1=\"70\" x2=\"292.0\" y2=\"80\" stroke=\"#222\" stroke-width=\"1.4\"/><line x1=\"304.0\" y1=\"70\" x2=\"304.0\" y2=\"96\" stroke=\"#222\" stroke-width=\"2.4\"/><text x=\"304.0\" y=\"120\" font-family=\"Andika, sans-serif\" font-size=\"22\" font-weight=\"700\" text-anchor=\"middle\">6</text><line x1=\"316.0\" y1=\"70\" x2=\"316.0\" y2=\"80\" stroke=\"#222\" stroke-width=\"1.4\"/><line x1=\"328.0\" y1=\"70\" x2=\"328.0\" y2=\"86\" stroke=\"#222\" stroke-width=\"1.4\"/><line x1=\"340.0\" y1=\"70\" x2=\"340.0\" y2=\"80\" stroke=\"#222\" stroke-width=\"1.4\"/><line x1=\"352.0\" y1=\"70\" x2=\"352.0\" y2=\"96\" stroke=\"#222\" stroke-width=\"2.4\"/><text x=\"352.0\" y=\"120\" font-family=\"Andika, sans-serif\" font-size=\"22\" font-weight=\"700\" text-anchor=\"middle\">7</text><line x1=\"364.0\" y1=\"70\" x2=\"364.0\" y2=\"80\" stroke=\"#222\" stroke-width=\"1.4\"/><line x1=\"376.0\" y1=\"70\" x2=\"376.0\" y2=\"86\" stroke=\"#222\" stroke-width=\"1.4\"/><line x1=\"388.0\" y1=\"70\" x2=\"388.0\" y2=\"80\" stroke=\"#222\" stroke-width=\"1.4\"/><line x1=\"400.0\" y1=\"70\" x2=\"400.0\" y2=\"96\" stroke=\"#222\" stroke-width=\"2.4\"/><text x=\"400.0\" y=\"120\" font-family=\"Andika, sans-serif\" font-size=\"22\" font-weight=\"700\" text-anchor=\"middle\">8</text><text x=\"396\" y=\"132\" font-family=\"Andika, sans-serif\" font-size=\"13\" text-anchor=\"end\">inches</text></svg>",
+   "work": "<p class=\"frame\"><span class=\"box\"></span> inches</p><p class=\"choices\"><span class=\"ch\">6 cm</span><span class=\"ch\">6 inches</span><span class=\"ch\">6 feet</span><span class=\"ch\">6 meters</span></p>",
    "teacher": {
-    "introduce": "In this problem we choose the best estimate for a bed from 4 choices.",
-    "ell": "Read the choices aloud.",
-    "tier2": "Read the choices aloud; show a ruler."
+    "introduce": "In this problem we measure a spoon and estimate a bed.",
+    "ell": "Students say: “It starts at 0. / It ends at 7. / The spoon is [7] inches. | *6 rulers* is about a bed. / I circle [6 feet].”",
+    "tier2": "Exit: no change to the task. Read it aloud; answer by pointing or saying."
    }
   },
   {

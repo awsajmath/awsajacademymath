@@ -1,0 +1,598 @@
+{
+ "id": "G5_Compare_and_order_denominator",
+ "module": "g5_compare_and_order_denominator",
+ "gap": "Exit 2 was a rule that everyone marks True. The goal is also to order. The new denominator was always given.",
+ "new": {
+  "ido-1": {
+   "item": "dict(OLD, svg=stack(cmp_bars((2, 3), (3, 4)), col(E((2, 3), \"=\", (None, None), fs=36), E((3, 4), \"=\", (None, None), fs=36), E((2, 3), \"o\", (3, 4), fs=42), gap=8), gap=20))",
+   "num": {},
+   "text": [],
+   "steps": {
+    "goal": "We find: the sign between 2/3 and 3/4.",
+    "steps": [
+     "Draw 2 bars the same length. Shade 2/3 and 3/4.",
+     "Pick a denominator for both. 12 is a multiple of 3 and 4.",
+     "2/3 = 8/12 and 3/4 = 9/12.",
+     "Compare the twelfths: 8 is less than 9.",
+     "So 2/3 < 3/4. The open side faces 3/4."
+    ],
+    "why": "When the denominators are the same, the parts are the same size, so we compare the numerators.",
+    "say": [
+     "Make the denominators the same.",
+     "8/12 < 9/12.",
+     "2/3 < 3/4."
+    ],
+    "answer": "2/3 < 3/4",
+    "keep": [
+     {
+      "k": "frac",
+      "items": [
+       [
+        2,
+        3,
+        "2/3",
+        "b"
+       ],
+       [
+        3,
+        4,
+        "3/4",
+        "o"
+       ]
+      ]
+     },
+     [
+      {
+       "k": "frac",
+       "items": [
+        [
+         2,
+         3,
+         "2/3",
+         "b"
+        ],
+        [
+         3,
+         4,
+         "3/4",
+         "o"
+        ]
+       ]
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "eq",
+         "2/3 = ?/12    3/4 = ?/12",
+         34
+        ]
+       ]
+      }
+     ],
+     {
+      "k": "frac",
+      "items": [
+       [
+        8,
+        12,
+        "8/12",
+        "b"
+       ],
+       [
+        9,
+        12,
+        "9/12",
+        "o"
+       ]
+      ]
+     },
+     [
+      {
+       "k": "frac",
+       "items": [
+        [
+         8,
+         12,
+         "8/12",
+         "b"
+        ],
+        [
+         9,
+         12,
+         "9/12",
+         "o"
+        ]
+       ]
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "eq",
+         "8/12 < 9/12",
+         34
+        ]
+       ]
+      }
+     ],
+     [
+      {
+       "k": "frac",
+       "items": [
+        [
+         2,
+         3,
+         "2/3",
+         "b"
+        ],
+        [
+         3,
+         4,
+         "3/4",
+         "o"
+        ]
+       ]
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "eq",
+         "2/3 < 3/4",
+         36
+        ]
+       ]
+      }
+     ]
+    ],
+    "pic": {
+     "first": true,
+     "see": []
+    }
+   },
+   "show": {
+    "v": [
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     ""
+    ],
+    "at": {
+     "9": "8",
+     "10": "12",
+     "11": "9",
+     "12": "12",
+     "13": "<"
+    }
+   }
+  },
+  "youdo-4": {
+   "item": "dict(OLD, svg=col(E((3, 4), \"=\", (None, None), fs=36), E((5, 6), \"=\", (None, None), fs=36), E((3, 4), \"o\", (5, 6), fs=42), gap=8))",
+   "num": {},
+   "text": [],
+   "steps": {
+    "goal": "We find: the sign between 3/4 and 5/6.",
+    "steps": [
+     "Draw 2 bars the same length. Shade 3/4 and 5/6.",
+     "Pick a denominator for both. 12 is a multiple of 4 and 6.",
+     "3/4 = 9/12 and 5/6 = 10/12.",
+     "Compare the twelfths: 9 is less than 10.",
+     "So 3/4 < 5/6. The open side faces 5/6."
+    ],
+    "why": "When the denominators are the same, the parts are the same size, so we compare the numerators.",
+    "say": [
+     "Make the denominators the same.",
+     "9/12 < 10/12.",
+     "3/4 < 5/6."
+    ],
+    "answer": "3/4 < 5/6",
+    "keep": [
+     {
+      "k": "frac",
+      "items": [
+       [
+        3,
+        4,
+        "3/4",
+        "b"
+       ],
+       [
+        5,
+        6,
+        "5/6",
+        "o"
+       ]
+      ]
+     },
+     [
+      {
+       "k": "frac",
+       "items": [
+        [
+         3,
+         4,
+         "3/4",
+         "b"
+        ],
+        [
+         5,
+         6,
+         "5/6",
+         "o"
+        ]
+       ]
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "eq",
+         "3/4 = ?/12    5/6 = ?/12",
+         34
+        ]
+       ]
+      }
+     ],
+     {
+      "k": "frac",
+      "items": [
+       [
+        9,
+        12,
+        "9/12",
+        "b"
+       ],
+       [
+        10,
+        12,
+        "10/12",
+        "o"
+       ]
+      ]
+     },
+     [
+      {
+       "k": "frac",
+       "items": [
+        [
+         9,
+         12,
+         "9/12",
+         "b"
+        ],
+        [
+         10,
+         12,
+         "10/12",
+         "o"
+        ]
+       ]
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "eq",
+         "9/12 < 10/12",
+         34
+        ]
+       ]
+      }
+     ],
+     [
+      {
+       "k": "frac",
+       "items": [
+        [
+         3,
+         4,
+         "3/4",
+         "b"
+        ],
+        [
+         5,
+         6,
+         "5/6",
+         "o"
+        ]
+       ]
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "eq",
+         "3/4 < 5/6",
+         36
+        ]
+       ]
+      }
+     ]
+    ],
+    "pic": {
+     "first": true,
+     "see": []
+    }
+   },
+   "show": {
+    "v": [
+     "",
+     "",
+     "",
+     "",
+     ""
+    ],
+    "at": {
+     "0": "9",
+     "1": "12",
+     "2": "10",
+     "3": "12",
+     "4": "<"
+    }
+   }
+  },
+  "exit-1": {
+   "item": "dict(prompt=\"Order from smallest to greatest.\", svg=W(col(E((1, 2), \",\", (2, 5), \",\", (7, 10), fs=40), E((1, 2), \"=\", (None, None), \"  \", (2, 5), \"=\", (None, None), fs=34), order_row(3, \"<\", fs=36), gap=8)), a=\"5/10, 4/10, 7/10: 2/5, 1/2, 7/10\")",
+   "g": {
+    "intro": "In this problem we order 3 fractions.",
+    "teach": "10 is a multiple of 2, 5 and 10. 1/2 = 5/10 and 2/5 = 4/10. Now compare 5, 4 and 7 tenths.",
+    "how": [
+     "Pick a denominator for all: 10.",
+     "1/2 = 5/10. 2/5 = 4/10. 7/10 stays.",
+     "Compare the numerators: 4, 5, 7.",
+     "Write 2/5, 1/2, 7/10."
+    ],
+    "say": "10 is a *common multiple* / of 2 and 5. | 1/2 = [5/10]. / 2/5 = [4/10]. | Smallest to greatest: / [2/5], [1/2], [7/10].",
+    "tier": "Give the denominator 10. Student finds the numerators.",
+    "watch": "Writing 1/2, 2/5, 7/10 (orders 1, 2, 7). Response: “Are the denominators the same yet?”",
+    "concrete": [
+     "Lay fraction strips: 1/2, 2/5 and 7/10, one under the other.",
+     "Lay tenths under each: 5, 4 and 7 tenths.",
+     "Order the lengths."
+    ],
+    "visual": [
+     "Draw 3 bars of the same length, cut into 10.",
+     "Shade 5, 4 and 7. Order the shaded parts."
+    ],
+    "words": "What number do 2, 5 and 10 all go into? Then compare the numerators.",
+    "best": [
+     {
+      "k": "fractionstrips",
+      "dens": [
+       1,
+       2,
+       5,
+       10
+      ],
+      "line": "1/2"
+     },
+     {
+      "k": "fractionlines",
+      "dens": [
+       2,
+       5,
+       10
+      ],
+      "to": 1,
+      "marks": [
+       "1/2",
+       "2/5",
+       "7/10"
+      ]
+     },
+     {
+      "k": "fractionbar",
+      "den": 10,
+      "shaded": 5,
+      "bars": 1
+     }
+    ]
+   },
+   "g3": {
+    "say": "Do the exit ticket on your own, then check how you feel.",
+    "ask": "Are the denominators the same yet?",
+    "right": "1: 9/15 < 10/15, so 3/5 < 2/3 · 2: 2/5, 1/2, 7/10",
+    "mistake": "Writes 1/2, 2/5, 7/10 for 2: orders the numerators 1, 2, 7 and does not change the denominators."
+   },
+   "steps": {
+    "goal": "We find: the order of 1/2, 2/5 and 7/10.",
+    "steps": [
+     "Draw 3 bars the same length. Shade 1/2, 2/5 and 7/10.",
+     "Make the denominators the same: 10.",
+     "1/2 = 5/10 and 2/5 = 4/10. 7/10 stays the same.",
+     "Compare the tenths: 4 is less than 5, and 5 is less than 7.",
+     "So from smallest to greatest: 2/5, 1/2, 7/10."
+    ],
+    "why": "When the denominators are the same, the parts are the same size, so we compare the numerators.",
+    "say": [
+     "Make all of them tenths.",
+     "4 tenths, 5 tenths, 7 tenths.",
+     "2/5, 1/2, 7/10."
+    ],
+    "answer": "2/5 < 1/2 < 7/10",
+    "keep": [
+     {
+      "k": "frac",
+      "items": [
+       [
+        1,
+        2,
+        "1/2",
+        "b"
+       ],
+       [
+        2,
+        5,
+        "2/5",
+        "g"
+       ],
+       [
+        7,
+        10,
+        "7/10",
+        "o"
+       ]
+      ]
+     },
+     [
+      {
+       "k": "frac",
+       "items": [
+        [
+         1,
+         2,
+         "1/2",
+         "b"
+        ],
+        [
+         2,
+         5,
+         "2/5",
+         "g"
+        ],
+        [
+         7,
+         10,
+         "7/10",
+         "o"
+        ]
+       ]
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "eq",
+         "1/2 = ?/10    2/5 = ?/10",
+         34
+        ]
+       ]
+      }
+     ],
+     {
+      "k": "frac",
+      "items": [
+       [
+        5,
+        10,
+        "5/10",
+        "b"
+       ],
+       [
+        4,
+        10,
+        "4/10",
+        "g"
+       ],
+       [
+        7,
+        10,
+        "7/10",
+        "o"
+       ]
+      ]
+     },
+     {
+      "k": "frac",
+      "items": [
+       [
+        4,
+        10,
+        "4/10",
+        "g"
+       ],
+       [
+        5,
+        10,
+        "5/10",
+        "b"
+       ],
+       [
+        7,
+        10,
+        "7/10",
+        "o"
+       ]
+      ]
+     },
+     [
+      {
+       "k": "frac",
+       "items": [
+        [
+         4,
+         10,
+         "2/5",
+         "g"
+        ],
+        [
+         5,
+         10,
+         "1/2",
+         "b"
+        ],
+        [
+         7,
+         10,
+         "7/10",
+         "o"
+        ]
+       ]
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "eq",
+         "2/5 < 1/2 < 7/10",
+         34
+        ]
+       ]
+      }
+     ]
+    ],
+    "pic": {
+     "first": true,
+     "see": []
+    }
+   },
+   "line": "2/5, 1/2, 7/10: makes the denominators the same, then orders.",
+   "materials": "fraction strips: halves, fifths, tenths",
+   "show": {
+    "v": [
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     ""
+    ],
+    "at": {
+     "0": "9",
+     "1": "10",
+     "2": "<",
+     "3": "5",
+     "4": "10",
+     "5": "4",
+     "6": "10",
+     "7": "2",
+     "8": "5",
+     "9": "1",
+     "10": "2",
+     "11": "7",
+     "12": "10"
+    }
+   }
+  }
+ }
+}

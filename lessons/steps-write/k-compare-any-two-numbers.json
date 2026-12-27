@@ -336,23 +336,26 @@
   "keep": [0, {"k": "gk", "p": [["row", ["b10", 0, 1, 0, {"a": [0, 0, 0], "lab": "1 ten"}], ["b10", 0, 4, 0, {"a": [0, 0, 0], "lab": "4 tens"}], {"gap": 60}]]}, {"k": "gk", "p": [["row", ["b10", 0, 1, 0, {"a": [0, 0, 0], "lab": "1 ten"}], ["b10", 0, 4, 0, {"a": [0, 0, 0], "lab": "4 tens"}], {"gap": 60}], ["eq", "1 ten < 4 tens", 32]]}, {"k": "gk", "p": [["row", ["b10", 0, 1, 9, {"a": [0, 0, 0], "lab": "19"}], ["b10", 0, 4, 1, {"a": [0, 0, 0], "lab": "41"}], {"gap": 60}], ["eq", "19 {b:<} 41", 38], ["opt", ["True", "False"], {}]]}]
  },
  "exit-0": {
-  "asks": {"n": 4, "2": "Which is less: 70 or 80?"},
   "goal": "We find: <, > or = for each pair.",
   "steps": [
-   "Compare the tens.",
-   "9 tens and 2 tens: 9 tens is more.",
-   "70 and 80: 7 tens is less than 8 tens.",
-   "So 9 tens > 2 tens and 70 < 80."
+   "Look at the tens first.",
+   "38 has 3 tens. 71 has 7 tens. 38 is less.",
+   "90 has 9 tens. 84 has 8 tens. 90 is greater.",
+   "So 38 < 71 and 90 > 84."
   ],
   "why": "In each pair, more tens is greater.",
   "say": [
-   "Compare the tens.",
-   "More tens is greater.",
-   "Then write the sign."
+   "I look at the tens first.",
+   "38 is less than 71.",
+   "90 is greater than 84."
   ],
-  "answer": "9 tens > 2 tens and 70 < 80.",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
-  "keep": [[{"k": "gk", "p": [["row", ["col", ["b10", 0, 9, 0], ["t", "9 tens", "k", 24]], ["col", ["b10", 0, 2, 0], ["t", "2 tens", "k", 24]], {"gap": 70}]]}, {"k": "gk", "p": [["row", ["col", ["b10", 0, 7, 0], ["t", "70", "k", 24]], ["col", ["b10", 0, 8, 0], ["t", "80", "k", 24]], {"gap": 70}]]}], {"k": "gk", "p": [["row", ["col", ["b10", 0, 9, 0], ["t", "9 tens", "k", 24]], ["col", ["b10", 0, 2, 0], ["t", "2 tens", "k", 24]], {"gap": 70}]]}, {"k": "gk", "p": [["row", ["col", ["b10", 0, 7, 0], ["t", "70: 7 tens", "k", 24]], ["col", ["b10", 0, 8, 0], ["t", "80: 8 tens", "k", 24]], {"gap": 70}]]}, {"k": "eq", "rows": ["9 tens > 2 tens", "70 < 80"], "size": 48}]
+  "answer": "38 < 71 and 90 > 84.",
+  "keep": [{"k": "gk", "p": [["pv", ["Tens", "Ones"], [["3", "8"], ["7", "1"]], {"hl": 0}]]}, {"k": "gk", "p": [["row", ["col", ["b10", 0, 3, 8], ["t", "38", "k", 24]], ["col", ["b10", 0, 7, 1], ["t", "71", "k", 24]], {"gap": 70}]]}, {"k": "gk", "p": [["row", ["col", ["b10", 0, 9, 0], ["t", "90", "k", 24]], ["col", ["b10", 0, 8, 4], ["t", "84", "k", 24]], {"gap": 70}]]}, {"k": "gk", "p": [["eq", "38 {b:<} 71", 50], ["eq", "90 {b:>} 84", 50]]}],
+  "pic": {"first": true, "see": []},
+  "boxes": [
+   "<",
+   ">"
+  ]
  },
  "youdo-6": {
   "asks": {"n": 4, "2": "Which has more tens: 62 or 50?"},

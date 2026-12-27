@@ -29,6 +29,9 @@
   "e72d4219c1": "Say it first: 12 at night is midnight, 12 in the day is noon. Then choose a) or b).",
   "fcdf8d7115": "Choice of 2: show 12 at night and 12 in the day. Ask, when do we sleep?",
   "ce1287966d": "Show 2 answers: 1 that works and 1 that does not. Ask, which one works? Then find 1 more.",
-  "66c546056b": "Give the first number. The student finds the rest, then tries a different first number."
+  "66c546056b": "Give the first number. The student finds the rest, then tries a different first number.",
+  "aaf79a233f": "Choice of 2: show 12 at night and 12 in the day. Ask, when do we sleep?",
+  "6d194fbe78": "Ask: what do you do at 7 in the morning? What do you do at 7 at night?",
+  "6de0e58784": "Read each choice aloud. Ask, is it 9 o’clock? Say yes or no."
  }
 }

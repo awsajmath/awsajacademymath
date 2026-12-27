@@ -175,10 +175,10 @@
   {
    "n": 20,
    "say": "Work alone and show me what you learned today.",
-   "ask": "What is the value of the 7 in 7,004?",
+   "ask": "What number is shown? What is the 2 worth?",
    "look_for": {
-    "right": "7,000",
-    "mistake": "Writes 7: gives the digit, not its value."
+    "right": "4,263; 200",
+    "mistake": "Writes 2 for the value: gives the digit, not what it is worth."
    }
   },
   {

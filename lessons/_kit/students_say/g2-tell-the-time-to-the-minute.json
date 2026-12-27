@@ -35,6 +35,7 @@
   "6bcc9023b7": "50 minutes: / 5s *to the 10*. / The hour hand is past 4. | Minute hand on [10]. / Hour hand [between 4 and 5].",
   "f3527cc5a9": "I count in *5s*, / then in 1s. | 10, 11, 12, 13, [14]. / It is [14] minutes past 6.",
   "52637a1eb5": "Count the *minutes* to the next hour. | 4:[52] is [8] minutes to 5.",
-  "108cf10629": "Count in 5s to 3. / Then count in 1s. | 2:[16], 2:[17], / 2:[18], 2:[19]"
+  "108cf10629": "Count in 5s to 3. / Then count in 1s. | 2:[16], 2:[17], / 2:[18], 2:[19]",
+  "29c7b0526a": "Clock A: 15, 16, 17, [18]. / It is [18] minutes *past* 6. | Clock B: 5, 10, [11]. / It is [11] minutes *to* [8]."
  }
 }

@@ -1,0 +1,239 @@
+{
+ "id": "PK_Identify_a_set",
+ "module": "pk_identify_a_set",
+ "gap": "We Do 4 called a red, a blue and a yellow button a set. No I Do shows why. Now students find a lunch set, as in the I Do.",
+ "new": {
+  "wedo-3": {
+   "item": "dict(prompt=\"Find a lunch set. Circle 3 things.\", svg=frame(row([\"ball\", \"sandwich\", \"pencil\", \"apple\", \"juice\"], s=90, gap=26), pad=12), a=\"the sandwich, the apple and the drink\", notes=\"Put a real or toy sandwich, apple, drink, ball and pencil on a tray. Hold up each one. ASK: 'Do we eat or drink it?' All say: 'These 3 things are a lunch set.'\")",
+   "g": {
+    "intro": "In this problem we find a lunch set.",
+    "teach": "A lunch set has things we eat or drink. The ball and the pencil do not belong.",
+    "how": [
+     "Name each thing.",
+     "Ask: “Do we eat or drink it?”",
+     "Circle the 3 that belong."
+    ],
+    "say": "Do we *eat* or drink it? | A sandwich, an apple / and a [drink]. / It is a lunch set.",
+    "tier": "Show 1 apple and 1 pencil. Which one do we eat?",
+    "watch": "Circling the ball. Response: “Do we eat a ball?”",
+    "concrete": [
+     "Put 5 things on a tray.",
+     "Ask for each one: “Do we eat or drink it?”",
+     "Put the 3 lunch things in a lunch box."
+    ],
+    "visual": [
+     "Point to each picture.",
+     "Circle the 3 things we eat or drink."
+    ],
+    "words": "Which things go in the lunch box? Why?",
+    "best": [
+     {
+      "k": "venn",
+      "rules": [
+       "lunch set"
+      ],
+      "items": [
+       "sandwich",
+       "apple",
+       "juice",
+       "ball",
+       "pencil"
+      ],
+      "type": "venn"
+     },
+     {
+      "k": "sorter",
+      "items": [
+       "ball",
+       "sandwich",
+       "pencil",
+       "apple",
+       "drink"
+      ],
+      "groups": [
+       "lunch set",
+       "not lunch"
+      ],
+      "answers": [
+       1,
+       0,
+       1,
+       0,
+       0
+      ]
+     },
+     {
+      "k": "matchline",
+      "a": 3,
+      "b": 2,
+      "kind_a": "counter",
+      "kind_b": "counter",
+      "work": {
+       "do": "ask",
+       "q": "Do we eat or drink it?",
+       "of": [
+        "yellow ball",
+        "sandwich",
+        "blue pencil",
+        "apple",
+        "juice"
+       ],
+       "yes": [
+        1,
+        3,
+        4
+       ],
+       "boxes": [
+        "lunch",
+        "not lunch"
+       ],
+       "fin": "The [sandwich], the [apple] and the [drink] are a set.",
+       "wh": "We eat or drink all 3 things.",
+       "echo": "It is a <b>lunch set</b>.",
+       "eq": [
+        "Lunch set:",
+        "3 things"
+       ],
+       "count": 1,
+       "names": [
+        "ball",
+        "sandwich",
+        "pencil",
+        "apple",
+        "drink"
+       ]
+      }
+     }
+    ]
+   },
+   "g3": {
+    "say": "Find 3 things for the lunch box.",
+    "ask": "Do we eat or drink it?",
+    "right": "The sandwich, the apple and the drink.",
+    "mistake": "Circles the ball: does not ask if we eat it."
+   },
+   "steps": {
+    "goal": "We find: 3 things that make a lunch set.",
+    "steps": [
+     "Name each thing.",
+     "Do we eat a sandwich? Yes. It belongs.",
+     "Do we eat or drink these? Yes.",
+     "So these 3 things are a lunch set."
+    ],
+    "why": "We eat or drink all 3 things.",
+    "say": [
+     "We do not eat a ball.",
+     "We do not eat a pencil.",
+     "This is a lunch set."
+    ],
+    "answer": "The sandwich, the apple and the drink are a lunch set.",
+    "keep": [
+     {
+      "k": "own",
+      "marks": []
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "ring",
+        126,
+        8,
+        108,
+        112.0,
+        "b"
+       ]
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "ring",
+        126,
+        8,
+        108,
+        112.0,
+        "b"
+       ],
+       [
+        "ring",
+        358,
+        8,
+        108,
+        112.0
+       ],
+       [
+        "ring",
+        474,
+        8,
+        108,
+        112.0
+       ]
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "ring",
+        126,
+        8,
+        108,
+        112.0,
+        "b"
+       ],
+       [
+        "ring",
+        358,
+        8,
+        108,
+        112.0,
+        "b"
+       ],
+       [
+        "ring",
+        474,
+        8,
+        108,
+        112.0,
+        "b"
+       ]
+      ]
+     }
+    ],
+    "pic": {
+     "first": true,
+     "see": []
+    }
+   },
+   "materials": "1 lunch box, toy sandwich, apple, drink, ball, pencil",
+   "draw": [
+    [
+     "ring",
+     126,
+     8,
+     108,
+     112.0,
+     "r"
+    ],
+    [
+     "ring",
+     358,
+     8,
+     108,
+     112.0,
+     "r"
+    ],
+    [
+     "ring",
+     474,
+     8,
+     108,
+     112.0,
+     "r"
+    ]
+   ]
+  }
+ }
+}

@@ -316,42 +316,21 @@
   "fill": ["1", "60"]
  },
  "wedo-3": {
-  "goal": "We find: 4 2/6 − 5/6.",
+  "goal": "We find: 5 3/4 − 2 and 5 3/4 − 2/4.",
   "steps": [
-   "Break apart 5/6. 5/6 = 2/6 + 3/6.",
-   "Take away the first part. 4 2/6 − 2/6 = 4.",
-   "Take away the other part from 4. Count back 3 sixths.",
-   "So 4 − 3/6 = 3 3/6. 4 2/6 − 5/6 = 3 3/6."
+   "5 3/4 is 5 wholes and 3 fourths.",
+   "Take away 2 wholes. 3 wholes are left. The 3/4 stays.",
+   "Now take away 2/4 from 5 3/4. The 5 wholes stay. 1/4 is left.",
+   "So 5 3/4 − 2 = 3 3/4 and 5 3/4 − 2/4 = 5 1/4."
   ],
-  "why": "Stop at the whole number first. Then it is easy to go on.",
+  "why": "Take wholes from wholes and fourths from fourths.",
   "say": [
-   "5 sixths is 2 and 3 sixths.",
-   "Back 2 sixths to 4.",
-   "Then back 3 sixths more."
+   "Take 2 wholes: 3 3/4.",
+   "Take 2 fourths: 5 1/4."
   ],
-  "answer": "4 2/6 − 2/6 = 4. Then 4 − 3/6 = 3 3/6.",
-  "pic": {
-   "fp": "16lgc8g",
-   "make": [
-    ["Make 4 2/6 with strips: 4 whole strips and 2 sixths. We need to take 5/6 away.", {"k": "frac", "items": [[4, 1, "4"], [2, 6, "2/6", "g"]]}],
-    ["There are only 2 loose sixths. Take those 2 first. How many sixths must you still take?", {"k": "bar", "rows": [{"lab": "5/6", "parts": [[2, "2/6", "g"], [3, "?", "w"]]}]}],
-    ["5/6 is 2/6 and 3/6. Now 4 whole strips are left. Cut one strip into sixths.", {"k": "frac", "items": [[3, 1, "3"], [6, 6, "6/6", "g"]]}],
-    ["Take 3 of these sixths away. How many whole strips are left? How many sixths?", {"k": "frac", "items": [[3, 1, "3"], [6, 6, "6/6", "g"], [3, 6, "take", "y"]]}]
-   ],
-   "see": [
-    ["Look at the number line. The blue dot is at 4 2/6. Each small jump is 1/6.", {"k": "own"}],
-    ["5/6 is 2/6 and 3/6. First jump back 2/6. 4 2/6 − 2/6 = ?", {"k": "own", "marks": [["line", 260, 40, 336.7, 40, "r"], ["t", 298, 8, "2/6", "r", 26], ["t", 260, 140, "?", "r", 22]], "crop": [0, -24, 520, 190]}],
-    ["We land on 4. That is a whole number.", {"k": "own", "marks": [["line", 260, 40, 336.7, 40, "r"], ["t", 298, 8, "2/6", "r", 26], ["path", "M246 122 h28 v28 h-28 Z", "r"]], "crop": [0, -24, 520, 190]}],
-    ["Now jump back 3/6 more. 4 − 3/6 = ?", {"k": "own", "marks": [["line", 260, 40, 336.7, 40, "r"], ["t", 298, 8, "2/6", "r", 26], ["line", 145, 40, 250, 40, "p"], ["t", 198, 8, "3/6", "p", 26], ["t", 145, 132, "?", "r", 22]], "crop": [0, -24, 520, 190]}],
-    ["So count the sixths after 3 to find where you land. Write the 2 answers.", {"k": "own", "marks": [["line", 145, 40, 250, 40, "p"], ["t", 198, 8, "3/6", "p", 26], ["t", 145, 132, "?", "r", 22]], "crop": [0, -24, 520, 190]}]
-   ],
-   "write": [
-    [{"k": "own", "marks": [], "h": 90}, {"k": "bar", "rows": [{"top": "5/6", "parts": [[1, "1/6", "o"], [1, "1/6", "o"], [1, "1/6", "p"], [1, "1/6", "p"], [1, "1/6", "p"]], "under": [[0, 1, "2/6"], [2, 4, "3/6"]]}]}],
-    {"k": "own", "marks": [["line", 260, 40, 336.7, 40, "r"], ["t", 298, 8, "2/6", "r", 26], ["path", "M246 122 h28 v28 h-28 Z", "r"]], "crop": [0, -24, 520, 190]},
-    {"k": "own", "marks": [["line", 260, 40, 336.7, 40, "r"], ["t", 298, 8, "2/6", "r", 26], ["line", 145, 40, 250, 40, "p"], ["t", 198, 8, "3/6", "p", 26], ["t", 145, 132, "?", "r", 22]], "crop": [0, -24, 520, 190]},
-    [{"k": "own", "marks": [["t", 805.2, 83.2, "3", "b", 38], ["t", 860.5, 60.4, "3", "b", 27]], "h": 85, "crop": [540, 28, 354, 112]}, {"k": "own", "marks": [["line", 260, 40, 336.7, 40, "r"], ["t", 298, 8, "2/6", "r", 26], ["line", 145, 40, 250, 40, "p"], ["t", 198, 8, "3/6", "p", 26], ["t", 145, 134, "3 3/6", "b", 26]], "crop": [0, -24, 520, 190], "h": 190}]
-   ]
-  }
+  "answer": "5 3/4 − 2 = 3 3/4. 5 3/4 − 2/4 = 5 1/4.",
+  "keep": [{"k": "bar", "rows": [{"parts": [[1, "1", "b"], [1, "1", "b"], [1, "1", "b"], [1, "1", "b"], [1, "1", "b"], [0.25, "", "o"], [0.25, "", "o"], [0.25, "", "o"]], "under": [[5, 7, "3/4"]]}]}, [{"k": "bar", "rows": [{"parts": [[1, "1", "b"], [1, "1", "b"], [1, "1", "b"], [1, "1", "b", "x"], [1, "1", "b", "x"], [0.25, "", "o"], [0.25, "", "o"], [0.25, "", "o"]], "under": [[5, 7, "3/4"]]}]}, {"k": "eq", "rows": ["5 3/4 − 2 = 3 3/4"]}], [{"k": "bar", "rows": [{"parts": [[1, "1", "b"], [1, "1", "b"], [1, "1", "b"], [1, "1", "b"], [1, "1", "b"], [0.25, "", "o"], [0.25, "", "o", "x"], [0.25, "", "o", "x"]]}]}, {"k": "eq", "rows": ["5 3/4 − 2/4 = 5 1/4"]}], {"k": "eq", "rows": ["5 3/4 − 2 = 3 3/4", "5 3/4 − 2/4 = 5 1/4"]}],
+  "pic": {"first": true, "see": []}
  },
  "youdo-3": {
   "goal": "We find: the 2 answers.",

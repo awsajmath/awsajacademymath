@@ -1,0 +1,266 @@
+{
+ "id": "K_Describe_position_forwards_and_backwards",
+ "module": "k_describe_position_forwards_and_backwards",
+ "gap": "The Exit asked only the word for 1 forward move. No I Do drew where a car stops.",
+ "swap": [
+  [
+   "ido-1",
+   "wedo-2"
+  ]
+ ],
+ "new": {
+  "exit-0": {
+   "item": "dict(wide=True, prompt=\"1. The car moves to the dot. Circle and write.\", svg=__import__(\"defs._pk_a\", fromlist=[\"stack\"]).stack(track(6, [(2, \"car-l\")], marks=[5]), track(6, [(0, \"bus-r\")]), gap=14, write=True), work=AN(fr(FB + \" {B} squares\"), \"3\") + fr(\"2. The bus moves 4 squares forward. Draw a dot.\"), a=\"1. backward; 3. 2. a dot in the 5th square\")",
+   "g": {
+    "intro": "In this problem we move backward and forward.",
+    "teach": "Find the front. Forward is the way it faces. Backward is the other way.",
+    "how": [
+     "The car faces left. It moves right: backward.",
+     "Count the squares: 1, 2, 3.",
+     "The bus faces right. Move forward: 1, 2, 3, 4. Draw a dot."
+    ],
+    "say": "*Backward* is / the other way. | The car moves / [backward], [3] squares. | *Forward* is / the way it faces.",
+    "tier": "Point to the front of the car. Then the front of the bus.",
+    "watch": "Circling forward because it goes right. Response: “Where is the front of the car?”",
+    "concrete": [
+     "Put a toy car on a paper track, facing left.",
+     "Move it to the dot. The back goes first: backward.",
+     "Face a toy bus right. Move it 4 squares forward."
+    ],
+    "visual": [
+     "Point to the front of the car and the bus.",
+     "Count the squares with a finger.",
+     "Draw a dot where the bus stops."
+    ],
+    "words": "Where is the front? Does the front go first?",
+    "best": [
+     {
+      "k": "gridmap",
+      "cols": 6,
+      "rows": 1,
+      "start": [
+       2,
+       0
+      ],
+      "face": "left",
+      "mode": "turns",
+      "char": "car",
+      "goal": [
+       5,
+       0
+      ]
+     },
+     {
+      "k": "numbertrack",
+      "from": 1,
+      "to": 6,
+      "marker": 1
+     },
+     {
+      "k": "numberline",
+      "from": 0,
+      "to": 6,
+      "labels": "all",
+      "marks": [
+       1
+      ],
+      "jumps": [
+       [
+        1,
+        2,
+        "+1"
+       ],
+       [
+        2,
+        3,
+        "+1"
+       ],
+       [
+        3,
+        4,
+        "+1"
+       ],
+       [
+        4,
+        5,
+        "+1"
+       ]
+      ]
+     }
+    ]
+   },
+   "g3": {
+    "say": "Show me what you learned today.",
+    "ask": "Forward or backward? Where does the bus stop?",
+    "right": "1. backward, 3 squares · 2. a dot in the 5th square",
+    "mistake": "Circles forward: does not look where the car faces."
+   },
+   "steps": {
+    "goal": "We find: how the car moves, and where the bus stops.",
+    "steps": [
+     "The car faces left. The dot is the other way: backward.",
+     "Count the squares to the dot: 1, 2, 3.",
+     "The bus faces right. Forward is right: 1, 2, 3, 4.",
+     "So circle backward and write 3. Draw the dot in the 5th square."
+    ],
+    "why": "Forward is the way it faces. Backward is the other way.",
+    "say": [
+     "Find the front.",
+     "Backward, 3 squares.",
+     "Forward, 4 squares."
+    ],
+    "answer": "backward; 3 squares; a dot in the 5th square",
+    "fill": [
+     "3"
+    ],
+    "keep": [
+     {
+      "k": "own",
+      "marks": [
+       [
+        "ring",
+        132,
+        4,
+        64,
+        64
+       ]
+      ],
+      "crop": [
+       0,
+       0,
+       392,
+       100
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "t",
+        228,
+        30,
+        "1",
+        "b",
+        28
+       ],
+       [
+        "t",
+        292,
+        30,
+        "2",
+        "b",
+        28
+       ],
+       [
+        "t",
+        356,
+        18,
+        "3",
+        "b",
+        28
+       ]
+      ],
+      "crop": [
+       0,
+       0,
+       392,
+       100
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "t",
+        100,
+        148,
+        "1",
+        "b",
+        28
+       ],
+       [
+        "t",
+        164,
+        148,
+        "2",
+        "b",
+        28
+       ],
+       [
+        "t",
+        228,
+        148,
+        "3",
+        "b",
+        28
+       ],
+       [
+        "t",
+        292,
+        148,
+        "4",
+        "b",
+        28
+       ]
+      ],
+      "crop": [
+       0,
+       110,
+       392,
+       100
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "t",
+        228,
+        30,
+        "1",
+        "b",
+        28
+       ],
+       [
+        "t",
+        292,
+        30,
+        "2",
+        "b",
+        28
+       ],
+       [
+        "t",
+        356,
+        18,
+        "3",
+        "b",
+        28
+       ],
+       [
+        "dot",
+        292,
+        148,
+        "r"
+       ]
+      ]
+     }
+    ]
+   },
+   "line": "Names a backward move of 3 and moves 4 squares forward.",
+   "materials": "1 toy car, 1 toy bus, 1 paper track",
+   "pick": [
+    1
+   ],
+   "draw": [
+    [
+     "c",
+     292,
+     148,
+     11,
+     "r"
+    ]
+   ]
+  }
+ }
+}

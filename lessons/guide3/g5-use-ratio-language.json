@@ -102,11 +102,11 @@
   },
   {
    "n": 12,
-   "say": "For every 1 horse there are 4 birds.",
-   "ask": "How many birds for 2 horses?",
+   "say": "The ring shows 1 group. How many groups can we make with 20 yellow?",
+   "ask": "How many groups of 4 yellow make 20?",
    "look_for": {
-    "right": "8, 12",
-    "mistake": "Writing 5, 6: adds 1 each time."
+    "right": "20 ÷ 4 = 5 groups. There are 5 blue counters.",
+    "mistake": "Writes 80: multiplies 20 by 4, but there are fewer blue than yellow."
    }
   },
   {

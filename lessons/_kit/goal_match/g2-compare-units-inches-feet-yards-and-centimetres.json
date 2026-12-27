@@ -1,0 +1,196 @@
+{
+ "id": "G2_Compare_units_inches_feet_yards_cm",
+ "module": "g2_compare_units",
+ "gap": "The goal says compare the numbers. The Exit only measured.",
+ "new": {
+  "exit-0": {
+   "item": "dict(wide=True, prompt=\"1. Find the length of the brush. 2. Circle the unit with the bigger number.\", work=vis(measure_two(\"brush\", 5)) + frame(f'{BOX} inches{\"&nbsp;\" * 6}{BOX} cm') + choices([\"inches\", \"centimeters\"]), a=\"5 inches · about 13 cm · centimeters\")",
+   "g": {
+    "intro": "In this problem we measure in 2 units. Then we compare the numbers.",
+    "teach": "5 inches, about 13 cm. A centimeter is smaller, so we need more of them.",
+    "how": [
+     "Start at 0 on both rulers.",
+     "Read the inch ruler: 5. Read the cm ruler: about 13.",
+     "13 is bigger than 5. Circle centimeters."
+    ],
+    "say": "[5] inches. / About [13] cm. | A smaller unit / gives a *bigger number*. / I circle [centimeters].",
+    "tier": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+    "watch": "Writing 12 cm. Response: “Is the red line nearer 12 or 13?”",
+    "concrete": [
+     "Lay a strip as long as the brush on the inch ruler. Read 5.",
+     "Turn the ruler to the cm side. Read about 13.",
+     "Put the numbers 5 and 13 side by side."
+    ],
+    "visual": [
+     "Point to the end of the brush on each ruler.",
+     "Write the 2 numbers.",
+     "Ring the bigger number."
+    ],
+    "words": "Same brush. The smaller unit gives the bigger number.",
+    "best": [
+     {
+      "k": "ruler",
+      "unit": "in",
+      "start": 0,
+      "end": 5,
+      "length": 12,
+      "object": "stick"
+     },
+     {
+      "k": "cube",
+      "towers": [
+       5,
+       13
+      ],
+      "work": {
+       "do": "units",
+       "obj": "brush",
+       "len": 12.7,
+       "units": [
+        [
+         2.54,
+         5,
+         "inch cubes"
+        ],
+        [
+         1,
+         13,
+         "centimeter cubes"
+        ]
+       ],
+       "inch": true
+      }
+     },
+     {
+      "k": "numberline",
+      "from": 0,
+      "to": 15,
+      "step": 1,
+      "labels": "all",
+      "marks": [
+       5,
+       13
+      ]
+     }
+    ]
+   },
+   "g3": {
+    "say": "Work alone, then check how you feel.",
+    "ask": "Which unit is smaller, an inch or a centimeter?",
+    "right": "1: 5 inches, about 13 cm · 2: centimeters",
+    "mistake": "Circles inches: thinks the bigger unit gives the bigger number."
+   },
+   "steps": {
+    "goal": "We find: the length in 2 units, and which number is bigger.",
+    "steps": [
+     "Look at the start of the brush. It is at 0 on both rulers.",
+     "Read the inch ruler at the end: 5 inches.",
+     "Read the cm ruler at the end: about 13 cm.",
+     "So 13 is bigger than 5. Circle centimeters."
+    ],
+    "why": "A centimeter is smaller than an inch, so we need more centimeters.",
+    "say": [
+     "5 inches.",
+     "About 13 centimeters.",
+     "The smaller unit gives the bigger number."
+    ],
+    "answer": "5 inches and about 13 cm. Centimeters give the bigger number.",
+    "keep": [
+     {
+      "k": "own",
+      "marks": [
+       [
+        "ring",
+        8,
+        65,
+        28,
+        30,
+        "r"
+       ],
+       [
+        "ring",
+        10,
+        124,
+        24,
+        24,
+        "r"
+       ]
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "ring",
+        287,
+        64,
+        30,
+        32,
+        "r"
+       ]
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "ring",
+        287,
+        64,
+        30,
+        32,
+        "r"
+       ],
+       [
+        "ring",
+        295.6,
+        124,
+        26,
+        24,
+        "r"
+       ]
+      ]
+     },
+     [
+      {
+       "k": "own",
+       "marks": [
+        [
+         "ring",
+         287,
+         64,
+         30,
+         32,
+         "r"
+        ],
+        [
+         "ring",
+         295.6,
+         124,
+         26,
+         24,
+         "r"
+        ]
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "13 > 5"
+       ]
+      }
+     ]
+    ],
+    "pic": {
+     "first": true,
+     "see": []
+    }
+   },
+   "line": "Reads 2 rulers and compares: 5 inches, about 13 cm. Centimeters give the bigger number.",
+   "materials": "1 ruler with inches and centimeters, 1 paper strip",
+   "pick": [
+    1
+   ]
+  }
+ }
+}

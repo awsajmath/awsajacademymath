@@ -364,30 +364,22 @@
   }
  },
  "exit-0": {
-  "goal": "We find: if the plates are fair.",
+  "goal": "We find: how to share 8 apples so it is fair.",
   "steps": [
-   "Look at the 2 plates.",
-   "Count each plate. Same number?",
-   "So it is not fair. Circle no."
+   "Look at the 8 apples.",
+   "Draw 1 apple on each plate.",
+   "Go on: 1 more on each. Any left?",
+   "So each plate has 4. It is fair."
   ],
-  "why": "Fair means the same number on each plate.",
+  "why": "One for you, one for me, gives the same to each.",
   "say": [
-   "5 and 2.",
-   "Not the same.",
-   "It is not fair."
+   "One for you, one for me.",
+   "4 and 4.",
+   "It is fair."
   ],
-  "answer": "No. 5 and 2 is not fair.",
-  "pic": {
-   "fp": "1cylypy",
-   "first": true,
-   "see": [],
-   "write": [
-    {"k": "own", "crop": [-6, -6, 730, 184]},
-    {"k": "own", "crop": [-6, -6, 730, 184], "marks": [["t", 66, 64, "1", "k", 20], ["t", 108, 64, "2", "k", 20], ["t", 153, 64, "3", "k", 20], ["t", 89, 106, "4", "k", 20], ["t", 133, 106, "5", "k", 20], ["t", 296, 86, "1", "k", 20], ["t", 340, 86, "2", "k", 20]]},
-    {"k": "own", "crop": [-6, -6, 730, 184], "marks": [["t", 66, 64, "1", "k", 20], ["t", 108, 64, "2", "k", 20], ["t", 153, 64, "3", "k", 20], ["t", 89, 106, "4", "k", 20], ["t", 133, 106, "5", "k", 20], ["t", 296, 86, "1", "k", 20], ["t", 340, 86, "2", "k", 20], ["path", "M626 10h80a14 14 0 0 1 14 14v132a14 14 0 0 1 -14 14h-80a14 14 0 0 1 -14 -14v-132a14 14 0 0 1 14 -14Z", "b"]]}
-   ]
-  },
-  "note": "The card also asks children to share 4 objects between 2: 2 each."
+  "answer": "4 apples on each plate. It is fair because we have the same.",
+  "keep": [{"k": "own", "marks": []}, {"k": "own", "marks": [["x", 12, 12, 34, 38], ["x", 74, 12, 34, 38], ["paint", "M49 222a16 16 0 1 0 32 0a16 16 0 1 0 -32 0Z", "r", 1], ["paint", "M309 222a16 16 0 1 0 32 0a16 16 0 1 0 -32 0Z", "r", 1]]}, {"k": "own", "marks": [["x", 12, 12, 34, 38], ["x", 74, 12, 34, 38], ["x", 136, 12, 34, 38], ["x", 198, 12, 34, 38], ["x", 260, 12, 34, 38], ["x", 322, 12, 34, 38], ["paint", "M49 222a16 16 0 1 0 32 0a16 16 0 1 0 -32 0Z", "r", 1], ["paint", "M85 222a16 16 0 1 0 32 0a16 16 0 1 0 -32 0Z", "r", 1], ["paint", "M121 222a16 16 0 1 0 32 0a16 16 0 1 0 -32 0Z", "r", 1], ["paint", "M309 222a16 16 0 1 0 32 0a16 16 0 1 0 -32 0Z", "r", 1], ["paint", "M345 222a16 16 0 1 0 32 0a16 16 0 1 0 -32 0Z", "r", 1], ["paint", "M381 222a16 16 0 1 0 32 0a16 16 0 1 0 -32 0Z", "r", 1]]}, {"k": "own", "marks": [["x", 12, 12, 34, 38], ["x", 74, 12, 34, 38], ["x", 136, 12, 34, 38], ["x", 198, 12, 34, 38], ["x", 260, 12, 34, 38], ["x", 322, 12, 34, 38], ["x", 384, 12, 34, 38], ["x", 446, 12, 34, 38], ["paint", "M49 222a16 16 0 1 0 32 0a16 16 0 1 0 -32 0Z", "r", 1], ["paint", "M85 222a16 16 0 1 0 32 0a16 16 0 1 0 -32 0Z", "r", 1], ["paint", "M121 222a16 16 0 1 0 32 0a16 16 0 1 0 -32 0Z", "r", 1], ["paint", "M157 222a16 16 0 1 0 32 0a16 16 0 1 0 -32 0Z", "r", 1], ["paint", "M309 222a16 16 0 1 0 32 0a16 16 0 1 0 -32 0Z", "r", 1], ["paint", "M345 222a16 16 0 1 0 32 0a16 16 0 1 0 -32 0Z", "r", 1], ["paint", "M381 222a16 16 0 1 0 32 0a16 16 0 1 0 -32 0Z", "r", 1], ["paint", "M417 222a16 16 0 1 0 32 0a16 16 0 1 0 -32 0Z", "r", 1], ["t", 119, 262, "4", "b", 34], ["t", 379, 262, "4", "b", 34]]}],
+  "pic": {"first": true, "see": []}
  },
  "youdo-1": {
   "goal": "We find: if the plates are fair.",

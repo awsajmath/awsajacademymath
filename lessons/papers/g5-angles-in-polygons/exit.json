@@ -21,23 +21,23 @@
   {
    "id": "G5_Angles_in_polygons-exit-1",
    "n": 1,
-   "prompt": "Find the sum of the angles in an octagon (8 sides).",
+   "prompt": "Find the sum of the angles in a polygon with 11 sides.",
    "kind": "text",
-   "answer_line": "8 − 2 = ___ triangles\n___ × 180° = ___ °",
-   "read_aloud": "Say: \"Find the sum of the angles in an octagon (8 sides).\"",
+   "answer_line": "⟦9⟧ triangles\n⟦9⟧ × 180° = ⟦1,620⟧ °",
+   "read_aloud": "Say: \"Find the sum of the angles in a polygon with 11 sides.\"",
    "ccss": "4.MD.C.7, 5.G.B.3",
    "source_lesson": {
     "title": "Angles in polygons",
     "url": "lessons/g5-angles-in-polygons/",
     "problem": "Exit 1"
    },
-   "answer": "6; 6, 1,080",
-   "answer_full": "6; 6, 1,080",
-   "work": "<p class=\"frame\">8 − 2 = <span class=\"box\"></span> triangles</p><p class=\"frame\"><span class=\"box\"></span> × 180° = <span class=\"box\"></span>°</p>",
+   "answer": "9; 9, 1,620",
+   "answer_full": "9; 9, 1,620",
+   "work": "<p class=\"frame\"><span class=\"box\" data-an=\"9\"></span> triangles</p><p class=\"frame\"><span class=\"box\" data-an=\"9\"></span> × 180° = <span class=\"box\" data-an=\"1,620\"></span>°</p>",
    "teacher": {
-    "introduce": "In this problem we find an octagon's angle sum.",
-    "ell": "Read the question aloud.",
-    "tier2": "Read aloud; no prompting."
+    "introduce": "In this problem we find the angle sum of a polygon with 11 sides.",
+    "ell": "Students say: “Triangles = *sides − 2*. / Each triangle is 180°. | 11 − 2 = [9] triangles. / [9] × 180° = [1,620°].”",
+    "tier2": "Draw a pentagon first. Count the triangles from 1 corner."
    }
   },
   {

@@ -24,6 +24,8 @@
   "aa9212e61f": "Prerequisite first: 4 + 3 = 7. Then 4 tens + 3 tens, so 45 + 30.",
   "2955332600": "Choice of 2: show only Tuesday and Wednesday. Ask, which row is longer?",
   "a5835ad6f8": "Show 2 answers: 1 that works and 1 that does not. Ask, which one works? Then find 1 more.",
-  "4b95f88463": "Show 2 answers: 1 that works and 1 that does not. Ask, which one works? Then find 1 more."
+  "4b95f88463": "Show 2 answers: 1 that works and 1 that does not. Ask, which one works? Then find 1 more.",
+  "dff14aacab": "Prerequisite first: half of 10 is 5. Then read 1 row only: Thursday, 10 + 5.",
+  "afeda447d7": "Exit: no change to the task. Read it aloud; answer by pointing or saying."
  }
 }

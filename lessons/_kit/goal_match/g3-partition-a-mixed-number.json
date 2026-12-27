@@ -1,0 +1,183 @@
+{
+ "id": "G3_Partition_a_mixed_number",
+ "module": "g3_partition_a_mixed_number",
+ "gap": "The Exit asks only for the whole number and the fraction. The goal also says: in other ways.",
+ "new": {
+  "exit-0": {
+   "item": "dict(wide=True, prompt=\"Break apart 3 4/9 in 2 ways.\", svg=row(PWB(M(3, 4, 9), [\"3\", None]), PWB(M(3, 4, 9), [\"2\", None]), gap=60), work=\"\", a=\"3 + 4/9 and 2 + 1 4/9\")",
+   "g": {
+    "intro": "In this problem we break apart 3 and 4 ninths in 2 ways.",
+    "teach": "The amount stays the same. Take 3 wholes: 4 ninths are left. Take 2 wholes: 1 and 4 ninths are left.",
+    "how": [
+     "First model: 3 wholes are taken. Write 4 ninths.",
+     "Second model: 2 wholes are taken. 1 whole is left.",
+     "Write 1 and 4 ninths."
+    ],
+    "say": "3 and [4 ninths]. | 2 and [1 and 4 ninths]. | Both make / 3 and 4 ninths.",
+    "tier": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+    "watch": "Writing 4/9 in both models (loses 1 whole). Note it for tomorrow.",
+    "concrete": [
+     "Build 3 and 4 ninths with strips.",
+     "Slide 3 wholes away. What is left?",
+     "Put them back. Slide 2 wholes away. What is left?"
+    ],
+    "visual": [
+     "Draw 3 full bars and 1 bar with 4 of 9 parts shaded.",
+     "Ring 3 full bars. Write what is left.",
+     "Ring 2 full bars. Write what is left."
+    ],
+    "words": "How many wholes are taken? What is left?",
+    "best": [
+     {
+      "k": "partwhole",
+      "whole": "3 4/9",
+      "parts": [
+       "2",
+       "?"
+      ]
+     },
+     {
+      "k": "fractionbar",
+      "den": 9,
+      "shaded": 31,
+      "bars": 4
+     },
+     {
+      "k": "mixedfrac",
+      "whole": 3,
+      "num": 4,
+      "den": 9,
+      "show": "mixed"
+     }
+    ]
+   },
+   "g3": {
+    "say": "Do the exit ticket on your own.",
+    "ask": "You take 2 wholes from 3 and 4 ninths. What is left?",
+    "right": "4/9 and 1 4/9",
+    "mistake": "Writes 4/9 in both: forgets the whole that is left."
+   },
+   "steps": {
+    "goal": "We find: 2 ways to break apart 3 4/9.",
+    "steps": [
+     "3 4/9 is 3 wholes and 4 ninths.",
+     "First way: take 3 wholes. 4 ninths are left.",
+     "Second way: take 2 wholes. 3 − 2 = 1. 1 whole and 4 ninths are left.",
+     "So 3 4/9 = 3 + 4/9 and 3 4/9 = 2 + 1 4/9."
+    ],
+    "why": "The amount does not change. We only move 1 whole to the other part.",
+    "say": [
+     "3 and 4 ninths.",
+     "2 and 1 and 4 ninths.",
+     "Both make 3 and 4 ninths."
+    ],
+    "answer": "3 4/9 = 3 + 4/9 and 3 4/9 = 2 + 1 4/9.",
+    "boxes": [
+     "4",
+     "9",
+     "1",
+     "4",
+     "9"
+    ],
+    "keep": [
+     {
+      "k": "frac",
+      "items": [
+       [
+        27,
+        9,
+        "3 wholes",
+        "b"
+       ],
+       [
+        4,
+        9,
+        "4/9",
+        "g"
+       ]
+      ]
+     },
+     [
+      {
+       "k": "frac",
+       "items": [
+        [
+         27,
+         9,
+         "3",
+         "b"
+        ],
+        [
+         4,
+         9,
+         "4/9",
+         "g"
+        ]
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "3 + 4/9"
+       ]
+      }
+     ],
+     [
+      {
+       "k": "frac",
+       "items": [
+        [
+         18,
+         9,
+         "2",
+         "b"
+        ],
+        [
+         9,
+         9,
+         "1",
+         "g"
+        ],
+        [
+         4,
+         9,
+         "4/9",
+         "g"
+        ]
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "2 + 1 4/9"
+       ]
+      }
+     ],
+     {
+      "k": "eq",
+      "rows": [
+       "3 4/9 = 3 + 4/9",
+       "3 4/9 = 2 + 1 4/9"
+      ]
+     }
+    ],
+    "pic": {
+     "first": true,
+     "see": []
+    }
+   },
+   "line": "Breaks apart a mixed number in 2 ways.",
+   "materials": "fraction strips: 3 wholes, 4 ninths",
+   "show": {
+    "v": [
+     "",
+     ""
+    ],
+    "at": {
+     "2": "4/9",
+     "5": "1 4/9"
+    }
+   }
+  }
+ }
+}

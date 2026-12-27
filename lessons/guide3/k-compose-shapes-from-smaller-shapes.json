@@ -75,11 +75,11 @@
   },
   {
    "n": 9,
-   "say": "Let's count the pieces in a hexagon.",
-   "ask": "How many triangles are in the hexagon?",
+   "say": "I find the middle. I draw 1 line.",
+   "ask": "How many pieces do I have now?",
    "look_for": {
-    "right": "6",
-    "mistake": "Writes 5: counts around and misses the first triangle."
+    "right": "1 line down the middle. 2 pieces.",
+    "mistake": "Counts 3: counts the line too."
    }
   },
   {

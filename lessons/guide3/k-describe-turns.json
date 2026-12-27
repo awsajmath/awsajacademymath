@@ -75,11 +75,11 @@
   },
   {
    "n": 9,
-   "say": "Look at where the arrow starts and ends.",
-   "ask": "Which turn is it?",
+   "say": "I follow the blue arrow and count the quarter turns.",
+   "ask": "How many quarter turns make a full turn?",
    "look_for": {
-    "right": "half turn",
-    "mistake": "Circles quarter turn: mixes up quarter and half."
+    "right": "half: 2 · three-quarter: 3 · full: 4",
+    "mistake": "Says 1 for three-quarter: looks only at the start and the end."
    }
   },
   {
@@ -175,10 +175,10 @@
   {
    "n": 20,
    "say": "Show me what you learned today.",
-   "ask": "What turn is it?",
+   "ask": "How many quarter turns? What turn is it?",
    "look_for": {
-    "right": "a) quarter turn",
-    "mistake": "Circles b) half turn: does not count the quarters."
+    "right": "c) three-quarter turn",
+    "mistake": "Circles a) quarter turn: looks only at the start and the end."
    }
   },
   {

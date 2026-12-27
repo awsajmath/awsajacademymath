@@ -1,22 +1,20 @@
 {
  "exit-0": {
-  "asks": {"n": 4, "1": "Which has more sixths: 5⁄6 or 2⁄6?"},
-  "goal": "We decide: <, > or = for each pair.",
+  "asks": {"n": 4, "2": "Which parts are the smallest: sevenths, eighths or tenths?"},
+  "goal": "We find: < or >, then the order.",
   "steps": [
-   "5/6 and 2/6: both sixths, same-size parts.",
-   "5 parts is more than 2 parts. 5/6 is greater.",
-   "3/7 and 3/7: the same fraction. They are equal.",
-   "So 5/6 > 2/6, and 3/7 = 3/7."
+   "4/8 and 7/8: same-size parts. 4 parts is less than 7 parts.",
+   "6/7, 6/10 and 6/8: 6 parts each. Look at the size of the parts.",
+   "More equal parts means smaller parts. Tenths are the smallest, then eighths, then sevenths.",
+   "So 4/8 < 7/8, and the order is 6/10, 6/8, 6/7."
   ],
-  "why": "Both pairs have the same denominator: 5 sixths is more than 2 sixths, and 3/7 is exactly the same as 3/7.",
+  "why": "With the same denominator we compare the numerators. With the same numerator, the greatest denominator is the smallest fraction.",
   "say": [
-   "Same denominator:",
-   "compare the numerators.",
-   "The same fraction is equal."
+   "Same denominator: more parts.",
+   "Same numerator: bigger parts."
   ],
-  "answer": "5/6 > 2/6, and 3/7 = 3/7.",
-  "note": "Answer key is empty; the answer comes from the guide (5/6 > 2/6, 3/7 = 3/7). The card text does not show the fractions.",
-  "keep": [{"k": "frac", "items": [[5, 6, "5/6", "o"], [2, 6, "2/6", "g"]], "h": 210}, [{"k": "frac", "items": [[5, 6, "5/6", "o"], [2, 6, "2/6", "g"]], "h": 210}, {"k": "eq", "rows": ["5/6 [>] 2/6"]}], [{"k": "frac", "items": [[3, 7, "3/7", "o"], [3, 7, "3/7", "g"]], "h": 210}, {"k": "eq", "rows": ["3/7 [=] 3/7"]}], [{"k": "frac", "items": [[5, 6, "5/6", "o"], [2, 6, "2/6", "g"]], "h": 130}, {"k": "eq", "rows": ["5/6 [>] 2/6"], "size": 30, "h": 210}, {"k": "frac", "items": [[3, 7, "3/7", "o"], [3, 7, "3/7", "g"]], "h": 130}, {"k": "eq", "rows": ["3/7 [=] 3/7"], "size": 30}]]
+  "answer": "4/8 < 7/8. From smallest to greatest: 6/10, 6/8, 6/7.",
+  "keep": [{"k": "frac", "items": [[4, 8, "4/8", "o"], [7, 8, "7/8", "g"]], "h": 210}, {"k": "frac", "items": [[6, 7, "6/7", "o"], [6, 10, "6/10", "g"], [6, 8, "6/8", "b"]], "h": 210}, {"k": "frac", "items": [[6, 10, "6/10", "g"], [6, 8, "6/8", "b"], [6, 7, "6/7", "o"]], "h": 210}, {"k": "eq", "rows": ["4/8 [<] 7/8", "6/10 < 6/8 < 6/7"]}]
  },
  "exit-1": {
   "asks": {"n": 5, "2": "Do fewer equal parts mean bigger or smaller parts?"},
@@ -76,20 +74,20 @@
   "answer": "5/8 < 5/7."
  },
  "ido-2": {
-  "goal": "We find: the order of the ninths from smallest to greatest.",
+  "goal": "We find: the order from smallest to greatest.",
   "steps": [
-   "All the fractions are ninths: same-size parts.",
-   "Order the numerators, smallest first: 1, 3, 5, 8.",
-   "Write each numerator over 9 in that order.",
-   "So the order is 1/9, 3/9, 5/9, 8/9."
+   "All have numerator 2: 2 parts each.",
+   "More equal parts means smaller parts.",
+   "Order the denominators, greatest first: 9, 7, 5, 3.",
+   "So the order is 2/9, 2/7, 2/5, 2/3."
   ],
-  "why": "All are ninths, so fewer parts means a smaller fraction: 1, then 3, 5 and 8 ninths.",
+  "why": "Ninths are the smallest parts and thirds are the biggest, so 2/9 is the smallest and 2/3 the greatest.",
   "say": [
-   "All are ninths:",
-   "same-size parts.",
-   "I order the numerators."
+   "All have 2 parts.",
+   "More equal parts means",
+   "smaller parts."
   ],
-  "answer": "From smallest to greatest: 1/9, 3/9, 5/9, 8/9."
+  "answer": "From smallest to greatest: 2/9, 2/7, 2/5, 2/3."
  },
  "pre-0": {
   "asks": {"n": 3, "1": "How many of the 7 parts are shaded?"},
@@ -206,20 +204,20 @@
   }
  },
  "wedo-3": {
-  "goal": "We find: the order from smallest to greatest.",
+  "goal": "We find: the order of the ninths from smallest to greatest.",
   "steps": [
-   "All have numerator 2: 2 parts each.",
-   "More equal parts means smaller parts.",
-   "Order the denominators, greatest first: 9, 7, 5, 3.",
-   "So the order is 2/9, 2/7, 2/5, 2/3."
+   "All the fractions are ninths: same-size parts.",
+   "Order the numerators, smallest first: 1, 3, 5, 8.",
+   "Write each numerator over 9 in that order.",
+   "So the order is 1/9, 3/9, 5/9, 8/9."
   ],
-  "why": "Ninths are the smallest parts and thirds are the biggest, so 2/9 is the smallest and 2/3 the greatest.",
+  "why": "All are ninths, so fewer parts means a smaller fraction: 1, then 3, 5 and 8 ninths.",
   "say": [
-   "All have 2 parts.",
-   "More equal parts means",
-   "smaller parts."
+   "All are ninths:",
+   "same-size parts.",
+   "I order the numerators."
   ],
-  "answer": "From smallest to greatest: 2/9, 2/7, 2/5, 2/3."
+  "answer": "From smallest to greatest: 1/9, 3/9, 5/9, 8/9."
  },
  "youdo-0": {
   "asks": {"n": 3, "1": "Which has more eighths: 5⁄8 or 3⁄8?"},
@@ -256,21 +254,19 @@
   "answer": "2/6 < 5/6."
  },
  "youdo-2": {
-  "asks": {"n": 4, "1": "Which is less: 3 sixths or 4 sixths?"},
-  "goal": "We decide: <, > or = for each pair.",
+  "goal": "We find: the order of the ninths from smallest to greatest.",
   "steps": [
-   "3/6 and 4/6: both sixths, same-size parts.",
-   "3 parts is less than 4 parts. 3/6 is less.",
-   "5/8 and 5/8: the same fraction. They are equal.",
-   "So 3/6 < 4/6, and 5/8 = 5/8."
+   "All the fractions are ninths: same-size parts.",
+   "Order the numerators, smallest first: 1, 2, 4, 7.",
+   "Write each numerator over 9 in that order.",
+   "So the order is 1/9, 2/9, 4/9, 7/9."
   ],
-  "why": "3 sixths is fewer parts than 4 sixths, and 5/8 is exactly the same as 5/8.",
+  "why": "All are ninths, so fewer parts means a smaller fraction: 1, then 2, 4 and 7 ninths.",
   "say": [
-   "Same denominator:",
-   "compare the numerators.",
-   "The same fraction is equal."
+   "All are ninths:",
+   "I order the numerators."
   ],
-  "answer": "3/6 < 4/6, and 5/8 = 5/8."
+  "answer": "From smallest to greatest: 1/9, 2/9, 4/9, 7/9."
  },
  "youdo-3": {
   "asks": {"n": 4, "2": "Which are bigger parts: fourths or fifths?"},
@@ -324,19 +320,21 @@
   "answer": "4/6 > 4/10, and 4/12 < 4/9."
  },
  "youdo-5": {
-  "goal": "We find: the order of the ninths from smallest to greatest.",
+  "asks": {"n": 4, "1": "Which is less: 3 sixths or 4 sixths?"},
+  "goal": "We decide: <, > or = for each pair.",
   "steps": [
-   "All the fractions are ninths: same-size parts.",
-   "Order the numerators, smallest first: 1, 2, 4, 7.",
-   "Write each numerator over 9 in that order.",
-   "So the order is 1/9, 2/9, 4/9, 7/9."
+   "3/6 and 4/6: both sixths, same-size parts.",
+   "3 parts is less than 4 parts. 3/6 is less.",
+   "5/8 and 5/8: the same fraction. They are equal.",
+   "So 3/6 < 4/6, and 5/8 = 5/8."
   ],
-  "why": "All are ninths, so fewer parts means a smaller fraction: 1, then 2, 4 and 7 ninths.",
+  "why": "3 sixths is fewer parts than 4 sixths, and 5/8 is exactly the same as 5/8.",
   "say": [
-   "All are ninths:",
-   "I order the numerators."
+   "Same denominator:",
+   "compare the numerators.",
+   "The same fraction is equal."
   ],
-  "answer": "From smallest to greatest: 1/9, 2/9, 4/9, 7/9."
+  "answer": "3/6 < 4/6, and 5/8 = 5/8."
  },
  "youdo-6": {
   "goal": "We find: all the answers that work.",

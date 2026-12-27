@@ -166,10 +166,10 @@
   {
    "n": 19,
    "say": "Work alone, then check how you feel.",
-   "ask": "Which unit fits 5 star jumps?",
+   "ask": "Which unit fits? Is 1 minute more or less than 70 seconds?",
    "look_for": {
-    "right": "seconds",
-    "mistake": "Circles minutes: does not think how fast star jumps are."
+    "right": "10 seconds; 1 minute < 70 seconds",
+    "mistake": "Circles 10 minutes: does not think how fast star jumps are."
    }
   },
   {

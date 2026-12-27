@@ -111,13 +111,13 @@
   "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, [{"k": "own"}, {"k": "eq", "rows": ["Cats and Dogs: 17 children", "Cats and Birds: 15 children", "Dogs and Birds: 20 children"]}]]}
  },
  "ido-1": {
-  "goal": "We find: how many children chose music.",
+  "goal": "We find: how many children chose science.",
   "steps": [
-   "Find the Music bar. The scale goes up in 2s.",
+   "Find the Science bar. The scale goes up in 2s.",
    "Look across from the top of the bar to the scale.",
    "The top is halfway between 2 and 4.",
    "Halfway is 1 more than 2.",
-   "So 2 + 1 = 3. 3 children chose music."
+   "So 2 + 1 = 3. 3 children chose science."
   ],
   "why": "Halfway between 2 numbers is half a step, and half of 2 is 1.",
   "say": [
@@ -125,7 +125,7 @@
    "It is halfway between 2 and 4.",
    "2 + 1 = 3."
   ],
-  "answer": "3 children chose music."
+  "answer": "3 children chose science."
  },
  "youdo-4": {
   "goal": "We find: how many goals Team B scored.",
@@ -317,41 +317,38 @@
   "answer": "2 more children chose dates than pears."
  },
  "exit-0": {
-  "asks": {"n": 4, "2": "1 circle is 2 children. What do we count in?"},
-  "goal": "We find: how many children the Swim row shows.",
+  "goal": "We find: how many children chose tennis.",
   "steps": [
-   "Find the Swim row. The key: 1 circle = 2.",
-   "The Swim row has 4 circles.",
-   "Count in 2s, 1 count for each circle.",
-   "So 2, 4, 6, 8. There are 8 children."
+   "Find the Tennis bar. The scale goes up in 2s.",
+   "Look across from the top of the bar to the scale.",
+   "The top is halfway between 6 and 8.",
+   "So 6 + 1 = 7. 7 children chose tennis."
   ],
-  "why": "Each circle is 2, so we count in 2s.",
+  "why": "The scale goes up in 2s, so halfway between 2 lines is 1 more.",
   "say": [
-   "1 circle is 2.",
-   "I count in 2s.",
-   "There are 8 children."
+   "The scale goes up in 2s.",
+   "It is halfway between 6 and 8.",
+   "It is 7."
   ],
-  "answer": "There are 8 children.",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the card's picture.",
-  "keep": [{"k": "own", "marks": [["ring", 5, 8, 543, 76], ["ring", 180, 92, 290, 68]]}, {"k": "own", "marks": [["ring", 176, 8, 292, 76]]}, {"k": "own", "marks": [["t", 214, 46, "2", "k", 32], ["t", 286, 46, "4", "k", 32], ["t", 358, 46, "6", "k", 32], ["t", 430, 46, "?", "k", 32]]}, [{"k": "own", "marks": [["t", 214, 46, "2", "k", 32], ["t", 286, 46, "4", "k", 32], ["t", 358, 46, "6", "k", 32], ["t", 430, 46, "8", "b", 32]]}, {"k": "gk", "p": [["eq", "There are {b:8} children.", 36]]}]]
+  "answer": "7 children chose tennis.",
+  "keep": [{"k": "own", "marks": [["ring", 240, 81, 102, 170]]}, {"k": "own", "marks": [["ring", 240, 81, 102, 170], ["line", 98, 87, 244, 87, "r"]]}, {"k": "own", "marks": [["line", 98, 87, 244, 87, "r"], ["ring", 44, 46, 46, 40], ["ring", 44, 92, 46, 40]]}, {"k": "own", "marks": [["line", 98, 87, 244, 87, "r"], ["t", 291, 68, "7", "r", 36]]}],
+  "pic": {"first": true, "see": []}
  },
  "youdo-8": {
-  "asks": {"n": 4, "3": "There are 5 circles. Count in 2s. Where do you stop?"},
-  "goal": "We find: how many children chose music.",
+  "goal": "We find: how many children chose science.",
   "steps": [
-   "Find the Music row. The key: 1 circle = 2.",
-   "The Music row has 5 circles.",
+   "Find the Science row. The key: 1 circle = 2.",
+   "The Science row has 5 circles.",
    "Count in 2s, 1 count for each circle.",
-   "So 2, 4, 6, 8, 10. 10 children chose music."
+   "So 2, 4, 6, 8, 10. 10 children chose science."
   ],
   "why": "Each circle is 2, so we count in 2s.",
   "say": [
    "1 circle is 2.",
    "I count in 2s.",
-   "10 children chose music."
+   "10 children chose science."
   ],
-  "answer": "10 children chose music.",
-  "keep": [{"k": "own", "h": 290, "marks": [["path", "M6.0 88.0L620.0 88.0L620.0 164.0L6.0 164.0z", "o"], ["ring", 78.0, 252.0, 418.5, 68]]}, {"k": "own", "h": 290, "marks": [["path", "M6.0 88.0L620.0 88.0L620.0 164.0L6.0 164.0z", "o"], ["ring", 181.0, 93.0, 66.0, 66.0], ["ring", 253.0, 93.0, 66.0, 66.0], ["ring", 325.0, 93.0, 66.0, 66.0], ["ring", 397.0, 93.0, 66.0, 66.0], ["ring", 469.0, 93.0, 66.0, 66.0]]}, [{"k": "own", "h": 230, "marks": [["ring", 6.0, 88.0, 614.0, 76.0]]}, {"k": "own", "h": 110, "marks": [["t", 214.0, 126.0, "2", "k", 27], ["t", 286.0, 126.0, "4", "k", 27], ["t", 358.0, 126.0, "6", "k", 27], ["t", 430.0, 126.0, "8", "k", 27], ["t", 502.0, 126.0, "?", "k", 27]], "crop": [1.0, 83.0, 624.0, 86.0]}], [{"k": "own", "h": 230, "marks": [["ring", 6.0, 88.0, 614.0, 76.0]]}, {"k": "own", "h": 110, "marks": [["t", 214.0, 126.0, "2", "k", 27], ["t", 286.0, 126.0, "4", "k", 27], ["t", 358.0, 126.0, "6", "k", 27], ["t", 430.0, 126.0, "8", "k", 27], ["t", 502.0, 126.0, "10", "k", 27]], "crop": [1.0, 83.0, 624.0, 86.0]}]],
+  "answer": "10 children chose science.",
   "seePics": [{"k": "own", "h": 290, "marks": [["path", "M6.0 88.0L620.0 88.0L620.0 164.0L6.0 164.0z", "o"], ["ring", 78.0, 252.0, 418.5, 68]]}, {"k": "own", "h": 290, "marks": [["path", "M6.0 88.0L620.0 88.0L620.0 164.0L6.0 164.0z", "o"], ["ring", 181.0, 93.0, 66.0, 66.0], ["ring", 253.0, 93.0, 66.0, 66.0], ["ring", 325.0, 93.0, 66.0, 66.0], ["ring", 397.0, 93.0, 66.0, 66.0], ["ring", 469.0, 93.0, 66.0, 66.0]]}, [{"k": "own", "h": 230, "marks": [["ring", 6.0, 88.0, 614.0, 76.0]]}, {"k": "own", "h": 110, "marks": [["t", 214.0, 126.0, "2", "k", 27], ["t", 286.0, 126.0, "4", "k", 27], ["t", 358.0, 126.0, "6", "k", 27], ["t", 430.0, 126.0, "8", "k", 27], ["t", 502.0, 126.0, "?", "k", 27]], "crop": [1.0, 83.0, 624.0, 86.0]}], [{"k": "own", "h": 230, "marks": [["ring", 6.0, 88.0, 614.0, 76.0]]}, {"k": "own", "h": 110, "marks": [["t", 214.0, 126.0, "2", "k", 27], ["t", 286.0, 126.0, "4", "k", 27], ["t", 358.0, 126.0, "6", "k", 27], ["t", 430.0, 126.0, "8", "k", 27], ["t", 502.0, 126.0, "?", "k", 27]], "crop": [1.0, 83.0, 624.0, 86.0]}]]
  },
  "youdo-11": {

@@ -1,0 +1,419 @@
+{
+ "id": "G5_Angles_in_polygons",
+ "module": "g5_angles_in_polygons",
+ "gap": "The Exit asked the octagon sum that We Do 1 found and question 2 printed. No I Do showed all 3 steps for 1 angle.",
+ "new": {
+  "exit-0": {
+   "item": "dict(wide=True, prompt=\"Find the sum of the angles in a polygon with 11 sides.\", svg=\"\", work=AN(frs(\"{B} triangles\", \"{B} × 180° = {B}°\"), \"9\", \"9\", \"1,620\"), a=\"9; 9, 1,620\")",
+   "g": {
+    "intro": "In this problem we find the angle sum of a polygon with 11 sides.",
+    "teach": "Triangles = sides − 2. Each triangle is 180°.",
+    "how": [
+     "11 − 2 = 9 triangles.",
+     "9 × 180 = 1,620."
+    ],
+    "say": "Triangles = *sides − 2*. / Each triangle is 180°. | 11 − 2 = [9] triangles. / [9] × 180° = [1,620°].",
+    "tier": "Draw a pentagon first. Count the triangles from 1 corner.",
+    "watch": "Writing 11 × 180. Response: “How many triangles, not how many sides?”",
+    "concrete": [
+     "Draw a shape with 11 sides. Draw lines from 1 corner: 9 triangles.",
+     "Work out 9 × 180: 9 × 100 = 900 and 9 × 80 = 720. 900 + 720 = 1,620."
+    ],
+    "visual": [
+     "Table row: 11 sides, 9 triangles, 1,620°.",
+     "Area model: 9 by 100 and 9 by 80."
+    ],
+    "words": "How many sides? Take away 2. How many triangles?",
+    "best": [
+     {
+      "k": "barmodel",
+      "mode": "equal",
+      "groups": 9,
+      "each": 180,
+      "total": "?",
+      "answer": 1620,
+      "unit": "°"
+     },
+     {
+      "k": "areamodel",
+      "a": 9,
+      "b": 180,
+      "split": "place"
+     },
+     {
+      "k": "column",
+      "op": "x",
+      "a": 180,
+      "b": 9
+     }
+    ]
+   },
+   "g3": {
+    "say": "Do the exit ticket on your own, then check how you feel.",
+    "ask": "How many triangles fit in 11 sides?",
+    "right": "1: 9; 9, 1,620 · 2: 135",
+    "mistake": "Uses 11 triangles: 1,980°."
+   },
+   "steps": {
+    "goal": "We find: the sum of the angles in a polygon with 11 sides.",
+    "steps": [
+     "The polygon has 11 sides.",
+     "Draw lines from 1 corner to the other corners. They make 11 − 2 = 9 triangles.",
+     "The angles in each triangle add to 180°. Find 9 × 180°.",
+     "So 9 × 180° = 900° + 720° = 1,620°."
+    ],
+    "why": "The 9 triangles fill the polygon, so their angles make the angles of the polygon.",
+    "say": [
+     "11 sides make 9 triangles.",
+     "Each triangle is 180°.",
+     "9 × 180° = 1,620°."
+    ],
+    "answer": "11 − 2 = 9 triangles. 9 × 180° = 1,620°.",
+    "keep": [
+     {
+      "k": "shape",
+      "shapes": [
+       {
+        "reg": 11,
+        "t": "11 sides"
+       }
+      ]
+     },
+     [
+      {
+       "k": "shape",
+       "shapes": [
+        {
+         "reg": 11,
+         "cut": [
+          [
+           0,
+           2
+          ],
+          [
+           0,
+           3
+          ],
+          [
+           0,
+           4
+          ],
+          [
+           0,
+           5
+          ],
+          [
+           0,
+           6
+          ],
+          [
+           0,
+           7
+          ],
+          [
+           0,
+           8
+          ],
+          [
+           0,
+           9
+          ]
+         ]
+        }
+       ],
+       "h": 210
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "11 − 2 = 9 triangles"
+       ]
+      }
+     ],
+     [
+      {
+       "k": "shape",
+       "shapes": [
+        {
+         "reg": 11,
+         "t": "180° in each triangle",
+         "cut": [
+          [
+           0,
+           2
+          ],
+          [
+           0,
+           3
+          ],
+          [
+           0,
+           4
+          ],
+          [
+           0,
+           5
+          ],
+          [
+           0,
+           6
+          ],
+          [
+           0,
+           7
+          ],
+          [
+           0,
+           8
+          ],
+          [
+           0,
+           9
+          ]
+         ]
+        }
+       ],
+       "h": 210
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "9 × 180° = ?"
+       ]
+      }
+     ],
+     [
+      {
+       "k": "shape",
+       "shapes": [
+        {
+         "reg": 11,
+         "cut": [
+          [
+           0,
+           2
+          ],
+          [
+           0,
+           3
+          ],
+          [
+           0,
+           4
+          ],
+          [
+           0,
+           5
+          ],
+          [
+           0,
+           6
+          ],
+          [
+           0,
+           7
+          ],
+          [
+           0,
+           8
+          ],
+          [
+           0,
+           9
+          ]
+         ]
+        }
+       ],
+       "h": 210
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "9 × 180° = 1,620°"
+       ]
+      }
+     ]
+    ],
+    "pic": {
+     "first": true,
+     "see": []
+    }
+   },
+   "line": "9 triangles, 1,620°. Shows: uses sides − 2.",
+   "materials": "1 ruler, 1 paper polygon"
+  },
+  "ido-2": {
+   "item": "dict(OLD, prompt=\"This is a regular pentagon. Find angle a.\", work=AN(fr(\"{B} × 180° = {B}°\") + fr(\"{B}° ÷ 5 = {B}°\"), \"3\", \"540\", \"540\", \"108\"), a=\"3 × 180° = 540°; 540° ÷ 5 = 108°\")",
+   "g": {
+    "intro": "In this problem we find 1 angle of a regular pentagon.",
+    "teach": "First find the sum. Then share it: the 5 angles are equal.",
+    "how": [
+     "5 − 2 = 3 triangles.",
+     "3 × 180 = 540.",
+     "540 ÷ 5 = 108."
+    ],
+    "say": "First the *sum*. / 3 × 180 = [540]. | Regular: *equal* angles. / 540 ÷ 5 = [108]. / a = [108°].",
+    "tier": "Give the first step: 3 × 180 = 540 is written. Student shares 540 into 5.",
+    "watch": "Writing 540. Response: “That is all 5 angles. How big is 1?”",
+    "concrete": [
+     "Cut out a regular pentagon. Draw lines from 1 corner: 3 triangles, 540°.",
+     "Put angle a on each other angle. They match.",
+     "Share 540 into 5 equal groups: 108."
+    ],
+    "visual": [
+     "Bar of 540 in 5 equal parts.",
+     "540 ÷ 5 = 108 in each part."
+    ],
+    "words": "How many triangles? What is the sum? How many equal angles?",
+    "best": [
+     {
+      "k": "barmodel",
+      "mode": "share",
+      "total": 540,
+      "groups": 5,
+      "each": "?",
+      "answer": 108
+     },
+     {
+      "k": "column",
+      "op": "÷",
+      "a": 540,
+      "b": 5,
+      "mode": "steps"
+     },
+     {
+      "k": "shapes2d",
+      "shapes": [
+       "pentagon"
+      ]
+     }
+    ]
+   },
+   "g3": {
+    "say": "First the sum of all the angles. Then 1 angle.",
+    "ask": "What is the sum? How many equal angles share it?",
+    "right": "3 × 180° = 540°; 540° ÷ 5 = 108°",
+    "mistake": "Stops at 540°: that is all 5 angles."
+   },
+   "steps": {
+    "goal": "We find: angle a.",
+    "steps": [
+     "A pentagon has 5 sides. 5 − 2 = 3 triangles.",
+     "Find the sum: 3 × 180° = 540°.",
+     "The pentagon is regular. The 5 equal angles share 540°.",
+     "So 540° ÷ 5 = 108°. a = 108°."
+    ],
+    "why": "Equal angles share the sum equally.",
+    "say": [
+     "3 triangles: 540 degrees.",
+     "All 5 angles are equal.",
+     "540 ÷ 5 = 108."
+    ],
+    "answer": "3 × 180° = 540°. 540° ÷ 5 = 108°.",
+    "keep": [
+     [
+      {
+       "k": "shape",
+       "shapes": [
+        {
+         "reg": 5,
+         "cut": [
+          [
+           0,
+           2
+          ],
+          [
+           0,
+           3
+          ]
+         ]
+        }
+       ],
+       "h": 210
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "5 − 2 = 3 triangles"
+       ]
+      }
+     ],
+     [
+      {
+       "k": "shape",
+       "shapes": [
+        {
+         "reg": 5,
+         "cut": [
+          [
+           0,
+           2
+          ],
+          [
+           0,
+           3
+          ]
+         ]
+        }
+       ],
+       "h": 210
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "3 × 180° = 540°"
+       ]
+      }
+     ],
+     [
+      {
+       "k": "own",
+       "marks": [],
+       "h": 230
+      },
+      {
+       "k": "bar",
+       "rows": [
+        {
+         "n": [
+          5,
+          108,
+          "a",
+          "b"
+         ],
+         "top": "540°"
+        }
+       ]
+      }
+     ],
+     [
+      {
+       "k": "own",
+       "marks": [],
+       "h": 230
+      },
+      {
+       "k": "bar",
+       "rows": [
+        {
+         "n": [
+          5,
+          108,
+          "108°",
+          "b"
+         ],
+         "top": "540°"
+        }
+       ]
+      }
+     ]
+    ],
+    "pic": {
+     "first": true,
+     "see": []
+    }
+   },
+   "materials": "1 paper pentagon, 1 protractor"
+  }
+ }
+}

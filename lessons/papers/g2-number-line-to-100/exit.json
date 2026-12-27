@@ -21,26 +21,24 @@
   {
    "id": "G2_Number_line_to_100-exit-1",
    "n": 1,
-   "prompt": "This line goes from 0 to 50 with 5 intervals. What is each interval worth?",
+   "prompt": "What number is the arrow pointing to?",
    "kind": "text",
-   "answer_line": "Each interval is worth ___\nIt counts up in ___ s.",
-   "read_aloud": "Say: \"This line goes from 0 to 50 with 5 intervals. What is each interval worth?\" Point to the picture.",
+   "answer_line": "Each interval is worth ⟦10⟧",
+   "read_aloud": "Say: \"What number is the arrow pointing to?\" Point to the picture.",
    "ccss": "2.MD.B.6, 2.NBT.A.1",
    "source_lesson": {
     "title": "Number line to 100",
     "url": "lessons/g2-number-line-to-100/",
     "problem": "Exit 1"
    },
-   "answer": "10. The line counts up in 10s: 10, 20, 30, 40",
-   "answer_full": "10. The line counts up in 10s: 10, 20, 30, 40",
-   "svg": "<svg data-write=\"1\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 88\" width=\"420\" height=\"88\"><line x1=\"18.0\" y1=\"22\" x2=\"402.0\" y2=\"22\" stroke=\"#222\" stroke-width=\"3\"/><line x1=\"34.0\" y1=\"9\" x2=\"34.0\" y2=\"35\" stroke=\"#222\" stroke-width=\"2.8\"/><line x1=\"104.4\" y1=\"9\" x2=\"104.4\" y2=\"35\" stroke=\"#222\" stroke-width=\"2.8\"/><line x1=\"174.8\" y1=\"9\" x2=\"174.8\" y2=\"35\" stroke=\"#222\" stroke-width=\"2.8\"/><line x1=\"245.2\" y1=\"9\" x2=\"245.2\" y2=\"35\" stroke=\"#222\" stroke-width=\"2.8\"/><line x1=\"315.6\" y1=\"9\" x2=\"315.6\" y2=\"35\" stroke=\"#222\" stroke-width=\"2.8\"/><line x1=\"386.0\" y1=\"9\" x2=\"386.0\" y2=\"35\" stroke=\"#222\" stroke-width=\"2.8\"/><text x=\"34.0\" y=\"65\" font-family=\"Andika, sans-serif\" font-size=\"24\" fill=\"#222\" text-anchor=\"middle\">0</text><text x=\"386.0\" y=\"65\" font-family=\"Andika, sans-serif\" font-size=\"24\" fill=\"#222\" text-anchor=\"middle\">50</text><rect x=\"73.4\" y=\"42\" width=\"62.0\" height=\"38\" rx=\"5\" fill=\"white\" stroke=\"#555\" stroke-width=\"1.8\"/><rect x=\"143.8\" y=\"42\" width=\"62.0\" height=\"38\" rx=\"5\" fill=\"white\" stroke=\"#555\" stroke-width=\"1.8\"/><rect x=\"214.2\" y=\"42\" width=\"62.0\" height=\"38\" rx=\"5\" fill=\"white\" stroke=\"#555\" stroke-width=\"1.8\"/><rect x=\"284.6\" y=\"42\" width=\"62.0\" height=\"38\" rx=\"5\" fill=\"white\" stroke=\"#555\" stroke-width=\"1.8\"/></svg>",
-   "work": "<p class=\"frame\">Each interval is worth <span class=\"box\"></span></p><p class=\"frame\">It counts up in <span class=\"box\"></span>s.</p>",
+   "answer": "Each interval is worth 10. The arrow is at 30.",
+   "answer_full": "Each interval is worth 10. The arrow is at 30.",
+   "svg": "<svg data-write=\"1\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 146\" width=\"360\" height=\"146\"><line x1=\"18.0\" y1=\"88\" x2=\"342.0\" y2=\"88\" stroke=\"#222\" stroke-width=\"3\"/><line x1=\"34.0\" y1=\"75\" x2=\"34.0\" y2=\"101\" stroke=\"#222\" stroke-width=\"2.8\"/><line x1=\"92.4\" y1=\"75\" x2=\"92.4\" y2=\"101\" stroke=\"#222\" stroke-width=\"2.8\"/><line x1=\"150.8\" y1=\"75\" x2=\"150.8\" y2=\"101\" stroke=\"#222\" stroke-width=\"2.8\"/><line x1=\"209.2\" y1=\"75\" x2=\"209.2\" y2=\"101\" stroke=\"#222\" stroke-width=\"2.8\"/><line x1=\"267.6\" y1=\"75\" x2=\"267.6\" y2=\"101\" stroke=\"#222\" stroke-width=\"2.8\"/><line x1=\"326.0\" y1=\"75\" x2=\"326.0\" y2=\"101\" stroke=\"#222\" stroke-width=\"2.8\"/><text x=\"34.0\" y=\"133\" font-family=\"Andika, sans-serif\" font-size=\"26\" fill=\"#222\" text-anchor=\"middle\">0</text><text x=\"326.0\" y=\"133\" font-family=\"Andika, sans-serif\" font-size=\"26\" fill=\"#222\" text-anchor=\"middle\">50</text><rect x=\"170.2\" y=\"4\" width=\"78\" height=\"38\" rx=\"5\" fill=\"white\" stroke=\"#555\" stroke-width=\"1.8\"/><line x1=\"209.2\" y1=\"44\" x2=\"209.2\" y2=\"72\" stroke=\"#e07b00\" stroke-width=\"3.2\"/><polygon points=\"201.2,66 217.2,66 209.2,80\" fill=\"#e07b00\"/></svg>",
+   "work": "<p class=\"frame\">Each interval is worth <span class=\"box\" data-an=\"10\"></span></p>",
    "teacher": {
-    "introduce": "In this problem we find what each interval is worth.",
-    "say": "“Read it yourself. How many intervals?”",
-    "ell": "Read the prompt aloud; point to the 5 spaces.",
-    "tier2": "Allow a 5-part paper strip.",
-    "if_stuck": "Reteach the prerequisite: count the intervals (the spaces, not the marks), then share the whole: 100 ÷ 10 = 10."
+    "introduce": "In this problem we find what each interval is worth. Then we read the arrow.",
+    "ell": "Students say: “5 *intervals* share 50. / Each one is worth [10]. | 10, 20, 30. / The arrow is at [30].”",
+    "tier2": "Use a line from 0 to 20 with 2 intervals first."
    }
   },
   {

@@ -21,24 +21,24 @@
   {
    "id": "G2_Parallel_and_perpendicular-exit-1",
    "n": 1,
-   "prompt": "Circle the word for each pair of lines.",
+   "prompt": "Which pair is perpendicular? Draw a line parallel to line D.",
    "kind": "text",
-   "answer_line": "A: parallel perpendicular\nB: parallel perpendicular",
-   "read_aloud": "Say: \"Circle the word for each pair of lines.\" Point to the picture.",
+   "answer_line": "Pair ___",
+   "read_aloud": "Say: \"Which pair is perpendicular? Draw a line parallel to line D.\" Point to the picture.",
    "ccss": "2.G.A.1, 4.G.A.1",
    "source_lesson": {
     "title": "Parallel and perpendicular",
     "url": "lessons/g2-parallel-and-perpendicular/",
     "problem": "Exit 1"
    },
-   "answer": "A: parallel. B: perpendicular.",
-   "answer_full": "A: parallel. B: perpendicular.",
-   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 414 204\" width=\"414\" height=\"204\"><svg x=\"0.0\" y=\"0.0\" width=\"190.0\" height=\"150.0\" viewBox=\"0 0 190 150\"><line x1=\"20\" y1=\"135\" x2=\"110\" y2=\"20\" stroke=\"#222\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"85\" y1=\"135\" x2=\"175\" y2=\"20\" stroke=\"#222\" stroke-width=\"5\" stroke-linecap=\"round\"/></svg><text x=\"95.0\" y=\"186.0\" font-family=\"Andika, sans-serif\" font-size=\"30\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">A</text><svg x=\"224.0\" y=\"0.0\" width=\"190.0\" height=\"150.0\" viewBox=\"0 0 190 150\"><line x1=\"25.72\" y1=\"115.0\" x2=\"164.28\" y2=\"35.0\" stroke=\"#222\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"65.0\" y1=\"23.04\" x2=\"125.0\" y2=\"126.96000000000001\" stroke=\"#222\" stroke-width=\"5\" stroke-linecap=\"round\"/><polyline points=\"110.6,66.0 119.6,81.6 104.0,90.6\" fill=\"none\" stroke=\"#d62828\" stroke-width=\"3\"/></svg><text x=\"319.0\" y=\"186.0\" font-family=\"Andika, sans-serif\" font-size=\"30\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">B</text></svg>",
-   "work": "<p class=\"frame\">A: <span class=\"pick\">parallel</span> <span class=\"pick\">perpendicular</span></p><p class=\"frame\">B: <span class=\"pick\">parallel</span> <span class=\"pick\">perpendicular</span></p>",
+   "answer": "C; any line straight up and down",
+   "answer_full": "C; any line straight up and down",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 680 226\" width=\"680\" height=\"226\"><g transform=\"translate(0.0,31.0)\"><svg x=\"0.0\" y=\"0.0\" width=\"140.0\" height=\"110.0\" viewBox=\"0 0 140 110\"><line x1=\"10\" y1=\"90\" x2=\"130\" y2=\"20\" stroke=\"#222\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"10\" y1=\"55\" x2=\"130\" y2=\"55\" stroke=\"#222\" stroke-width=\"5\" stroke-linecap=\"round\"/></svg><text x=\"70.0\" y=\"146.0\" font-family=\"Andika, sans-serif\" font-size=\"30\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">A</text><svg x=\"164.0\" y=\"0.0\" width=\"140.0\" height=\"110.0\" viewBox=\"0 0 140 110\"><line x1=\"15\" y1=\"100\" x2=\"80\" y2=\"15\" stroke=\"#222\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"60\" y1=\"100\" x2=\"125\" y2=\"15\" stroke=\"#222\" stroke-width=\"5\" stroke-linecap=\"round\"/></svg><text x=\"234.0\" y=\"146.0\" font-family=\"Andika, sans-serif\" font-size=\"30\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">B</text><svg x=\"328.0\" y=\"0.0\" width=\"140.0\" height=\"110.0\" viewBox=\"0 0 140 110\"><line x1=\"22.4\" y1=\"82.5\" x2=\"117.6\" y2=\"27.5\" stroke=\"#222\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"47.5\" y1=\"16\" x2=\"92.5\" y2=\"94\" stroke=\"#222\" stroke-width=\"5\" stroke-linecap=\"round\"/></svg><text x=\"398.0\" y=\"146.0\" font-family=\"Andika, sans-serif\" font-size=\"30\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">C</text></g><g transform=\"translate(508.0,0.0)\"><svg x=\"0.0\" y=\"0.0\" width=\"172.0\" height=\"172.0\" viewBox=\"0 0 172 172\"><rect x=\"6\" y=\"6\" width=\"40\" height=\"40\" fill=\"white\" stroke=\"#9fb3c8\" stroke-width=\"1.4\"/><rect x=\"6\" y=\"46\" width=\"40\" height=\"40\" fill=\"white\" stroke=\"#9fb3c8\" stroke-width=\"1.4\"/><rect x=\"6\" y=\"86\" width=\"40\" height=\"40\" fill=\"white\" stroke=\"#9fb3c8\" stroke-width=\"1.4\"/><rect x=\"6\" y=\"126\" width=\"40\" height=\"40\" fill=\"white\" stroke=\"#9fb3c8\" stroke-width=\"1.4\"/><rect x=\"46\" y=\"6\" width=\"40\" height=\"40\" fill=\"white\" stroke=\"#9fb3c8\" stroke-width=\"1.4\"/><rect x=\"46\" y=\"46\" width=\"40\" height=\"40\" fill=\"white\" stroke=\"#9fb3c8\" stroke-width=\"1.4\"/><rect x=\"46\" y=\"86\" width=\"40\" height=\"40\" fill=\"white\" stroke=\"#9fb3c8\" stroke-width=\"1.4\"/><rect x=\"46\" y=\"126\" width=\"40\" height=\"40\" fill=\"white\" stroke=\"#9fb3c8\" stroke-width=\"1.4\"/><rect x=\"86\" y=\"6\" width=\"40\" height=\"40\" fill=\"white\" stroke=\"#9fb3c8\" stroke-width=\"1.4\"/><rect x=\"86\" y=\"46\" width=\"40\" height=\"40\" fill=\"white\" stroke=\"#9fb3c8\" stroke-width=\"1.4\"/><rect x=\"86\" y=\"86\" width=\"40\" height=\"40\" fill=\"white\" stroke=\"#9fb3c8\" stroke-width=\"1.4\"/><rect x=\"86\" y=\"126\" width=\"40\" height=\"40\" fill=\"white\" stroke=\"#9fb3c8\" stroke-width=\"1.4\"/><rect x=\"126\" y=\"6\" width=\"40\" height=\"40\" fill=\"white\" stroke=\"#9fb3c8\" stroke-width=\"1.4\"/><rect x=\"126\" y=\"46\" width=\"40\" height=\"40\" fill=\"white\" stroke=\"#9fb3c8\" stroke-width=\"1.4\"/><rect x=\"126\" y=\"86\" width=\"40\" height=\"40\" fill=\"white\" stroke=\"#9fb3c8\" stroke-width=\"1.4\"/><rect x=\"126\" y=\"126\" width=\"40\" height=\"40\" fill=\"white\" stroke=\"#9fb3c8\" stroke-width=\"1.4\"/><line x1=\"46\" y1=\"6\" x2=\"46\" y2=\"166\" stroke=\"#222\" stroke-width=\"5\" stroke-linecap=\"round\"/></svg><text x=\"86.0\" y=\"208.0\" font-family=\"Andika, sans-serif\" font-size=\"30\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">D</text></g></svg>",
+   "work": "<p class=\"frame\">Pair <span class=\"box\"></span></p>",
    "teacher": {
-    "introduce": "In this problem we name the lines.",
-    "ell": "Read the question aloud.",
-    "tier2": "Read aloud."
+    "introduce": "In this problem we find perpendicular lines. Then we draw a parallel line.",
+    "ell": "Students say: “A square corner: / [C] is *perpendicular*. | The same gap: / my line is *parallel* to D.”",
+    "tier2": "Give 2 pairs only: B and C. Which one has a square corner?"
    }
   },
   {

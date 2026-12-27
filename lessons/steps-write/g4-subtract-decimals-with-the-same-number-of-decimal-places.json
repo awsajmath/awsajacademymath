@@ -100,46 +100,23 @@
   "keep": [{"k": "bar", "rows": [{"parts": [[175, "QR 1.75", "r"], [275, "?", "y"]], "top": "QR 4.50"}]}, {"k": "open", "stops": ["QR 1.75", "QR 2.00", "QR 4.00", "QR 4.50"], "jumps": [[0, 1, "25 dh"]], "at": [0, 2, 8, 11]}, {"k": "open", "stops": ["QR 1.75", "QR 2.00", "QR 4.00", "QR 4.50"], "jumps": [[0, 1, "25 dh"], [1, 2, "QR 2"], [2, 3, "50 dh"]], "at": [0, 2, 8, 11]}, [{"k": "open", "stops": ["QR 1.75", "QR 2.00", "QR 4.00", "QR 4.50"], "jumps": [[0, 1, "25 dh"], [1, 2, "QR 2"], [2, 3, "50 dh"]], "at": [0, 2, 8, 11]}, {"k": "eq", "rows": ["25 dh + 50 dh = 75 dh", "QR 2 + 75 dh = ?"], "size": 30}], {"k": "bar", "rows": [{"parts": [[175, "QR 1.75", "r"], [275, "QR 2.75", "g"]], "top": "QR 4.50"}]}]
  },
  "wedo-2": {
-  "asks": {"n": 5, "1": "How big is the jump from QR 2.36 to QR 3.00?"},
   "goal": "We find: how much money Mona has left.",
   "steps": [
-   "The whole is QR 5.00. One part is QR 2.36. The other is left.",
-   "Start at QR 2.36. Jump 64 dh to QR 3.00.",
-   "Jump QR 2 to QR 5.00.",
-   "Add the jumps: QR 2 and 64 dh.",
-   "So QR 2.64 is left."
+   "Write 5.20 over 2.36. Line up the decimal points.",
+   "Hundredths: 0 is less than 6. Exchange 1 tenth for 10 hundredths: 10 − 6 = 4.",
+   "Tenths: 1 is less than 3. Exchange 1 one for 10 tenths: 11 − 3 = 8.",
+   "Ones: 4 − 2 = 2.",
+   "So 5.20 − 2.36 = 2.84. QR 2.84 is left."
   ],
-  "why": "Counting up from the smaller amount finds the gap, which is the difference.",
+  "why": "1 of a place makes 10 of the place to its right. Check: 2.84 + 2.36 = 5.20.",
   "say": [
-   "Start at QR 2.36.",
-   "Count up to QR 5.00.",
-   "QR 2.64 is left."
+   "Points under points.",
+   "Not enough: I exchange.",
+   "QR 2.84 is left."
   ],
-  "answer": "QR 2.64",
-  "pic": {
-   "fp": "1h68ixn",
-   "make": [
-    ["Put down a QR 5 note. Mona pays QR 2.36 for the pen.", {"k": "money", "items": ["QR 5"]}],
-    ["Use counters: 5 ones are 5 riyals. We need to take 6 hundredths. What can you exchange?", {"k": "pv", "cols": "O . t h", "cnt": [{"O": 5}], "hl": ["h"]}],
-    ["Exchange 1 one for 10 tenths.", {"k": "pv", "cols": "O . t h", "cnt": [{"O": 4, "t": 10}], "add": {"t": 10}}],
-    ["Exchange 1 tenth for 10 hundredths.", {"k": "pv", "cols": "O . t h", "cnt": [{"O": 4, "t": 9, "h": 10}], "add": {"h": 10}}],
-    ["Take away 6 hundredths. Then you take 3 tenths and 2 ones. Count the money that is left.", {"k": "pv", "cols": "O . t h", "cnt": [{"O": 4, "t": 9, "h": 10}], "gone": {"h": 6}}]
-   ],
-   "see": [
-    ["Read the story two times. Point to Mona's money, 5.00. Point to the pen, 2.36.", {"k": "own", "marks": []}],
-    ["Mona has QR 5.00. The pen takes one part. The other part is left.", [{"k": "bar", "rows": [{"top": "QR 5.00", "parts": [[2.36, "pen QR 2.36", "g"], [2.64, "left ?", "o"]]}]}, {"k": "own", "marks": [], "h": 170}]],
-    ["Count up from 2.36 to 5.00. How many dirhams is it from 2.36 to 3?", [{"k": "bar", "rows": [{"top": "QR 5.00", "parts": [[2.36, "pen QR 2.36", "g"], [2.64, "left ?", "o"]]}]}, {"k": "line", "lo": 2, "hi": 5, "step": 1, "lab": [2, 3, 4, 5], "pts": [[2.36, "2.36", "r"]], "jumps": [[2.36, 3, "?"]]}]],
-    ["From 2.36 to 3 is 64 dh. Now jump from 3 to 5. How far is it?", [{"k": "bar", "rows": [{"top": "QR 5.00", "parts": [[2.36, "pen QR 2.36", "g"], [2.64, "left ?", "o"]]}]}, {"k": "line", "lo": 2, "hi": 5, "step": 1, "lab": [2, 3, 4, 5], "pts": [[2.36, "2.36", "r"]], "jumps": [[2.36, 3, "64 dh"], [3, 5, "?"]]}]],
-    ["So add the 2 jumps. Write how much money is left.", [{"k": "line", "lo": 2, "hi": 5, "step": 1, "lab": [2, 3, 4, 5], "pts": [[2.36, "2.36", "r"]], "jumps": [[2.36, 3, "64 dh"], [3, 5, "?"]]}, {"k": "own", "marks": [], "h": 170}]]
-   ],
-   "write": [
-    [{"k": "bar", "rows": [{"top": "QR 5.00", "parts": [[2.36, "pen QR 2.36", "g"], [2.64, "left ?", "o"]]}]}, {"k": "own", "marks": [], "h": 170}],
-    [{"k": "bar", "rows": [{"top": "QR 5.00", "parts": [[2.36, "pen QR 2.36", "g"], [2.64, "left ?", "o"]]}]}, {"k": "line", "lo": 2, "hi": 5, "step": 1, "lab": [2, 3, 4, 5], "pts": [[2.36, "2.36", "r"]], "jumps": [[2.36, 3, "64 dh"], [3, 5, "?"]]}],
-    [{"k": "bar", "rows": [{"top": "QR 5.00", "parts": [[2.36, "pen QR 2.36", "g"], [2.64, "left ?", "o"]]}]}, {"k": "line", "lo": 2, "hi": 5, "step": 1, "lab": [2, 3, 4, 5], "pts": [[2.36, "2.36", "r"]], "jumps": [[2.36, 3, "64 dh"], [3, 5, "QR 2"]]}],
-    [{"k": "line", "lo": 2, "hi": 5, "step": 1, "lab": [2, 3, 4, 5], "pts": [[2.36, "2.36", "r"]], "jumps": [[2.36, 3, "64 dh"], [3, 5, "QR 2"]]}, {"k": "own", "marks": [], "h": 170}],
-    [{"k": "line", "lo": 2, "hi": 5, "step": 1, "lab": [2, 3, 4, 5], "pts": [[2.36, "2.36", "r"]], "jumps": [[2.36, 3, "64 dh"], [3, 5, "QR 2"]]}, {"k": "own", "marks": [["t", 120, 283, "2", "b", 44], ["t", 232, 283, "6", "b", 44], ["t", 344, 283, "4", "b", 44]], "h": 190}]
-   ]
-  }
+  "answer": "QR 2.84 is left.",
+  "keep": [{"k": "col", "op": "−", "rows": ["5.20", "2.36"], "ans": "", "heads": true}, {"k": "col", "op": "−", "rows": ["5.20", "2.36"], "ans": "_._4", "heads": true, "hi": [-2], "ex": {"-1": "1", "-2": "10"}}, {"k": "col", "op": "−", "rows": ["5.20", "2.36"], "ans": "_.84", "heads": true, "hi": [-1], "ex": {"0": "4", "-1": "11", "-2": "10"}}, {"k": "col", "op": "−", "rows": ["5.20", "2.36"], "ans": "2.84", "heads": true, "hi": [0], "ex": {"0": "4", "-1": "11", "-2": "10"}}, [{"k": "col", "op": "−", "rows": ["5.20", "2.36"], "ans": "2.84", "heads": true, "ex": {"0": "4", "-1": "11", "-2": "10"}}, {"k": "eq", "rows": ["QR 2.84 is left"]}]],
+  "pic": {"first": true, "see": []}
  },
  "warm-3": {
   "goal": "We find: 425 − 168 = .",
@@ -314,23 +291,21 @@
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  },
  "youdo-4": {
-  "goal": "We find: 12.04 − 3.65.",
+  "asks": {"n": 4, "1": "What is 4.6 − 1.9?"},
+  "goal": "We decide: is each one true or false?",
   "steps": [
-   "Write 12.04 over 3.65. Line up the decimal points.",
-   "Hundredths: 4 is less than 5, and there are no tenths. Exchange 1 one for 10 tenths, then 1 tenth for 10 hundredths: 14 − 5 = 9.",
-   "Tenths: 9 − 6 = 3.",
-   "Ones: 1 is less than 3. Exchange 1 ten for 10 ones: 11 − 3 = 8.",
-   "Tens: nothing is left.",
-   "So 12.04 − 3.65 = 8.39."
+   "1 tenth = 10 hundredths. They are the same size. True.",
+   "4.6 − 1.9 = 2.7, not 3.3. False.",
+   "5.0 − 2.4 = 2.6. True.",
+   "So circle True, False, True."
   ],
-  "why": "1 of a place makes 10 of the place to its right. The number stays the same.",
+  "why": "A sentence is true only when both sides have the same value.",
   "say": [
-   "Points under points.",
-   "Not enough here: I exchange.",
-   "12.04 − 3.65 = 8.39."
+   "1 tenth is 10 hundredths.",
+   "Work it out, then compare."
   ],
-  "answer": "12.04 − 3.65 = 8.39.",
-  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+  "answer": "True. False (4.6 − 1.9 = 2.7). True.",
+  "pic": {"fp": "1ovi3ec", "make": [["Take 1 tenth. Exchange it for hundredths. How many hundredths do you get?", {"k": "pv", "cols": "O . t h", "cnt": [{"t": 1}, {"h": 10}]}], ["Make 4.6. Exchange 1 one for 10 tenths. Take away 1.9. Is 3.3 left?", {"k": "pv", "cols": "O . t", "cnt": [{"O": 3, "t": 16}], "gone": {"O": 1, "t": 9}}], ["Make 5.0. Exchange 1 one for 10 tenths. Take away 2.4. Is 2.6 left?", {"k": "pv", "cols": "O . t", "cnt": [{"O": 4, "t": 10}], "gone": {"O": 2, "t": 4}}]], "see": [["Look at sentence 1. Shade 1 tenth, 1 column. Then shade 10 hundredths, 10 squares.", {"k": "sq100", "n": [10, 10], "names": ["1 tenth", "10 hundredths"]}], ["Look at 4.6 − 1.9. Start at 4.6. Jump back 1, then back 0.9. Is it 3.3?", {"k": "line", "lo": 2, "hi": 5, "step": 0.1, "lab": 1, "pts": [[4.6, "4.6"]], "ring": [3.3], "jumps": [[4.6, 3.6, "− 1"], [3.6, 2.7, "− 0.9"]]}], ["Look at 5.0 − 2.4. Start at 5. Jump back 2, then back 0.4. Is it 2.6?", {"k": "line", "lo": 2, "hi": 5, "step": 0.1, "lab": 1, "pts": [[5, "5.0"]], "ring": [2.6], "jumps": [[5, 3, "− 2"], [3, 2.6, "− 0.4"]]}], ["So circle True or False for each one.", {"k": "eq", "rows": ["1 tenth = 10 hundredths", "4.6 − 1.9 = 3.3", "5.0 − 2.4 = 2.6"], "size": 32}]], "write": [{"k": "sq100", "n": [10, 10], "names": ["1 tenth", "10 hundredths"]}, {"k": "line", "lo": 2, "hi": 5, "step": 0.1, "lab": 1, "pts": [[4.6, "4.6"]], "ring": [3.3], "jumps": [[4.6, 3.6, "− 1"], [3.6, 2.7, "− 0.9"]]}, {"k": "line", "lo": 2, "hi": 5, "step": 0.1, "lab": 1, "pts": [[5, "5.0"]], "ring": [2.6], "jumps": [[5, 3, "− 2"], [3, 2.6, "− 0.4"]]}, {"k": "tab", "head": ["Sentence", "We found", "True or False"], "rows": [["1 tenth = 10 hundredths", "same size", "True"], ["4.6 − 1.9 = 3.3", "2.7, not 3.3", "False"], ["5.0 − 2.4 = 2.6", "2.6", "True"]], "hc": [2]}]}
  },
  "wedo-3": {
   "goal": "We find: 6.3 − 2.5.",
@@ -381,40 +356,23 @@
   }
  },
  "youdo-5": {
-  "asks": {"n": 4, "1": "What is 4.6 − 1.9?"},
-  "goal": "We decide: is each one true or false?",
+  "goal": "We find: 12.04 − 3.65.",
   "steps": [
-   "1 tenth = 10 hundredths. They are the same size. True.",
-   "4.6 − 1.9 = 2.7, not 3.3. False.",
-   "5.0 − 2.4 = 2.6. True.",
-   "So circle True, False, True."
+   "Write 12.04 over 3.65. Line up the decimal points.",
+   "Hundredths: 4 is less than 5, and there are no tenths. Exchange 1 one for 10 tenths, then 1 tenth for 10 hundredths: 14 − 5 = 9.",
+   "Tenths: 9 − 6 = 3.",
+   "Ones: 1 is less than 3. Exchange 1 ten for 10 ones: 11 − 3 = 8.",
+   "Tens: nothing is left.",
+   "So 12.04 − 3.65 = 8.39."
   ],
-  "why": "A sentence is true only when both sides have the same value.",
+  "why": "1 of a place makes 10 of the place to its right. The number stays the same.",
   "say": [
-   "1 tenth is 10 hundredths.",
-   "Work it out, then compare."
+   "Points under points.",
+   "Not enough here: I exchange.",
+   "12.04 − 3.65 = 8.39."
   ],
-  "answer": "True. False (4.6 − 1.9 = 2.7). True.",
-  "pic": {
-   "fp": "1ovi3ec",
-   "make": [
-    ["Take 1 tenth. Exchange it for hundredths. How many hundredths do you get?", {"k": "pv", "cols": "O . t h", "cnt": [{"t": 1}, {"h": 10}]}],
-    ["Make 4.6. Exchange 1 one for 10 tenths. Take away 1.9. Is 3.3 left?", {"k": "pv", "cols": "O . t", "cnt": [{"O": 3, "t": 16}], "gone": {"O": 1, "t": 9}}],
-    ["Make 5.0. Exchange 1 one for 10 tenths. Take away 2.4. Is 2.6 left?", {"k": "pv", "cols": "O . t", "cnt": [{"O": 4, "t": 10}], "gone": {"O": 2, "t": 4}}]
-   ],
-   "see": [
-    ["Look at sentence 1. Shade 1 tenth, 1 column. Then shade 10 hundredths, 10 squares.", {"k": "sq100", "n": [10, 10], "names": ["1 tenth", "10 hundredths"]}],
-    ["Look at 4.6 − 1.9. Start at 4.6. Jump back 1, then back 0.9. Is it 3.3?", {"k": "line", "lo": 2, "hi": 5, "step": 0.1, "lab": 1, "pts": [[4.6, "4.6"]], "ring": [3.3], "jumps": [[4.6, 3.6, "− 1"], [3.6, 2.7, "− 0.9"]]}],
-    ["Look at 5.0 − 2.4. Start at 5. Jump back 2, then back 0.4. Is it 2.6?", {"k": "line", "lo": 2, "hi": 5, "step": 0.1, "lab": 1, "pts": [[5, "5.0"]], "ring": [2.6], "jumps": [[5, 3, "− 2"], [3, 2.6, "− 0.4"]]}],
-    ["So circle True or False for each one.", {"k": "eq", "rows": ["1 tenth = 10 hundredths", "4.6 − 1.9 = 3.3", "5.0 − 2.4 = 2.6"], "size": 32}]
-   ],
-   "write": [
-    {"k": "sq100", "n": [10, 10], "names": ["1 tenth", "10 hundredths"]},
-    {"k": "line", "lo": 2, "hi": 5, "step": 0.1, "lab": 1, "pts": [[4.6, "4.6"]], "ring": [3.3], "jumps": [[4.6, 3.6, "− 1"], [3.6, 2.7, "− 0.9"]]},
-    {"k": "line", "lo": 2, "hi": 5, "step": 0.1, "lab": 1, "pts": [[5, "5.0"]], "ring": [2.6], "jumps": [[5, 3, "− 2"], [3, 2.6, "− 0.4"]]},
-    {"k": "tab", "head": ["Sentence", "We found", "True or False"], "rows": [["1 tenth = 10 hundredths", "same size", "True"], ["4.6 − 1.9 = 3.3", "2.7, not 3.3", "False"], ["5.0 − 2.4 = 2.6", "2.6", "True"]], "hc": [2]}
-   ]
-  }
+  "answer": "12.04 − 3.65 = 8.39.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  },
  "youdo-6": {
   "goal": "We find: 2 ways that work.",

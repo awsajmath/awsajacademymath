@@ -102,11 +102,11 @@
   },
   {
    "n": 12,
-   "say": "Use the same 3 numbers.",
-   "ask": "What goes with 7 to make 13?",
+   "say": "Find the ones fact first. Then use it for the tens.",
+   "ask": "How many tens is 80?",
    "look_for": {
-    "right": "6 · 6",
-    "mistake": "Writes 20, adding."
+    "right": "3; 30",
+    "mistake": "Writes 3 for 80 − 50: forgets that they are tens."
    }
   },
   {
@@ -129,11 +129,11 @@
   },
   {
    "n": 15,
-   "say": "The 2 boxes in a pair have the same answer.",
-   "ask": "What goes with 8 to make 15?",
+   "say": "Use the first fact.",
+   "ask": "What is 5 − 3?",
    "look_for": {
-    "right": "7 · 7 · 3 · 3",
-    "mistake": "Writes 23 (15 + 8)."
+    "right": "20",
+    "mistake": "Writes 2, not 20."
    }
   },
   {
@@ -150,7 +150,7 @@
    "say": "Mark your own work with a colored pen.",
    "ask": "What is 40 + 20?",
    "look_for": {
-    "right": "1: 6 · 60 · 2: 7 · 7 · 3 · 3 · 3: 2 + 5 = 7 → 20 + 50 = 70. Check: each number in the tens fact is 10 times bigger.",
+    "right": "1: 6 · 60 · 2: 20 · 3: 2 + 5 = 7 → 20 + 50 = 70. Check: each number in the tens fact is 10 times bigger.",
     "mistake": "Writes 6 for 40 + 20."
    }
   },
@@ -165,15 +165,6 @@
   },
   {
    "n": 19,
-   "say": "Use the first fact.",
-   "ask": "What is 5 − 3?",
-   "look_for": {
-    "right": "20",
-    "mistake": "Writes 2, not 20."
-   }
-  },
-  {
-   "n": 20,
    "say": "Use the same 3 numbers.",
    "ask": "What goes with 4 to make 11?",
    "look_for": {
@@ -182,7 +173,7 @@
    }
   },
   {
-   "n": 21,
+   "n": 20,
    "say": "Use the same 3 numbers.",
    "ask": "What goes with 5 to make 14?",
    "look_for": {
@@ -191,12 +182,21 @@
    }
   },
   {
-   "n": 22,
+   "n": 21,
    "say": "Ones first, then tens.",
    "ask": "What is 6 + 2?",
    "look_for": {
     "right": "8 · 80",
     "mistake": "Writes 8 for 60 + 20: forgets the tens."
+   }
+  },
+  {
+   "n": 22,
+   "say": "The 2 boxes in a pair have the same answer.",
+   "ask": "What goes with 8 to make 15?",
+   "look_for": {
+    "right": "7 · 7 · 3 · 3",
+    "mistake": "Writes 23 (15 + 8)."
    }
   },
   {

@@ -66,11 +66,11 @@
   },
   {
    "n": 8,
-   "say": "Let's count 5 dh coins in 5s.",
-   "ask": "What is the total?",
+   "say": "The coin tells me how to count.",
+   "ask": "Do I count in 5s or in 10s?",
    "look_for": {
-    "right": "5, 10, 15, 20, 25, 30. 30 dirhams.",
-    "mistake": "Says 6: counts the coins, not in 5s."
+    "right": "30 dirhams · 60 dirhams",
+    "mistake": "Says 6: counts the coins, not the dirhams."
    }
   },
   {
@@ -148,10 +148,10 @@
   {
    "n": 17,
    "say": "Show me what you learned today.",
-   "ask": "What is the total?",
+   "ask": "How much are the 5 dh coins? The 10 dh coins?",
    "look_for": {
-    "right": "50 dirhams",
-    "mistake": "Writes 5: counts the coins, not in 10s."
+    "right": "25 dirhams · 50 dirhams",
+    "mistake": "Writes 5 and 5: counts the coins, not the dirhams."
    }
   },
   {

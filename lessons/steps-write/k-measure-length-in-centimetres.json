@@ -168,22 +168,22 @@
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  },
  "wedo-2": {
-  "goal": "We find: the length of the object to the nearest centimeter.",
+  "goal": "We find: how long the ribbon is in cm.",
   "steps": [
-   "One end of the object is lined up with 0.",
-   "The other end is between 5 and 6.",
-   "Find the halfway mark: 5 and a half.",
-   "Is the end before the halfway mark, or past it?",
-   "So the end is before halfway. It is nearer to 5. The object is about 5 cm long."
+   "The ribbon starts at 3, not at 0.",
+   "Each jump is 1 cm. Jump from 3 to 8.",
+   "Count the jumps: 1, 2, 3, 4, 5.",
+   "So the ribbon is 5 cm long."
   ],
-  "why": "We pick the whole number that the end is nearer to.",
+  "why": "Each jump is 1 cm. Count the jumps from the start to the end.",
   "say": [
-   "The end is between 5 and 6.",
-   "Look at the halfway mark.",
-   "It is about 5 cm."
+   "It starts at 3, not 0.",
+   "I count each cm.",
+   "It is 5 cm long."
   ],
-  "answer": "The object is about 5 cm long.",
-  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+  "answer": "The ribbon is 5 cm long.",
+  "pic": {"first": true, "see": []},
+  "keep": [{"k": "own", "marks": [["ring", 101, 72, 26, 26]], "crop": [0, -46, 350, 150]}, {"k": "own", "marks": [["path", "M116 4Q130 -18 144 4", "b"], ["path", "M148 4Q162 -18 176 4", "b"], ["path", "M180 4Q194 -18 208 4", "b"], ["path", "M212 4Q226 -18 240 4", "b"], ["path", "M244 4Q258 -18 272 4", "b"]], "crop": [0, -46, 350, 150]}, {"k": "own", "marks": [["path", "M116 4Q130 -18 144 4", "b"], ["path", "M148 4Q162 -18 176 4", "b"], ["path", "M180 4Q194 -18 208 4", "b"], ["path", "M212 4Q226 -18 240 4", "b"], ["path", "M244 4Q258 -18 272 4", "b"], ["t", 130, -24, "1", "b", 24], ["t", 162, -24, "2", "b", 24], ["t", 194, -24, "3", "b", 24], ["t", 226, -24, "4", "b", 24], ["t", 258, -24, "5", "b", 24]], "crop": [0, -46, 350, 150]}, [{"k": "own", "marks": [["path", "M116 4Q130 -18 144 4", "b"], ["path", "M148 4Q162 -18 176 4", "b"], ["path", "M180 4Q194 -18 208 4", "b"], ["path", "M212 4Q226 -18 240 4", "b"], ["path", "M244 4Q258 -18 272 4", "b"], ["t", 130, -24, "1", "b", 24], ["t", 162, -24, "2", "b", 24], ["t", 194, -24, "3", "b", 24], ["t", 226, -24, "4", "b", 24], ["t", 258, -24, "5", "b", 24]], "crop": [0, -46, 350, 150], "h": 210}, {"k": "gk", "p": [["eq", "{b:5} cm", 40]]}]]
  },
  "youdo-0": {
   "goal": "We find: how long the marker is in cm.",
@@ -365,38 +365,21 @@
   "fill": ["9"]
  },
  "wedo-3": {
-  "asks": {"n": 4, "2": "Which number is between 7 and 10?"},
-  "goal": "We find: how long Nasser's line could be.",
+  "goal": "We draw: a line 7 cm long.",
   "steps": [
-   "6 is not longer than 7.",
-   "11 is not shorter than 10.",
-   "8 is longer than 7 and shorter than 10.",
-   "So the line could be 8 cm. Circle 8."
+   "Start at 0.",
+   "Find 7. Stop there.",
+   "So draw the line from 0 to 7. It is 7 cm long."
   ],
-  "why": "The line is longer than 7 cm and shorter than 10 cm.",
+  "why": "From 0 to 7 is 7 cm.",
   "say": [
-   "Longer than 7.",
-   "Shorter than 10.",
-   "8 fits between."
+   "I start at 0.",
+   "I stop at 7.",
+   "My line is 7 cm long."
   ],
-  "answer": "Nasser's line could be 8 cm.",
-  "pic": {
-   "fp": "19ut3la",
-   "make": [
-    ["Cut a 7 cm strip and a 10 cm strip.", {"k": "own", "crop": [0, 0, 600, 212], "marks": [["fill", -50, -100, 900, 600, "w"], ["fill", 20, 6, 315, 34, "g"], ["fill", 20, 6, 315, 34, "g"], ["path", "M20,6 h315 v34 h-315 Z", "k"], ["t", 177.5, 23, "7 cm", "k", 24], ["fill", 20, 168, 450, 34, "r"], ["fill", 20, 168, 450, 34, "r"], ["path", "M20,168 h450 v34 h-450 Z", "k"], ["t", 245.0, 185, "10 cm", "k", 24]]}],
-    ["Cut strips of 6 cm, 8 cm and 11 cm.", {"k": "own", "crop": [0, 0, 600, 160], "marks": [["fill", -50, -100, 900, 600, "w"], ["fill", 20, 6, 270, 34, "y"], ["fill", 20, 6, 270, 34, "y"], ["path", "M20,6 h270 v34 h-270 Z", "k"], ["t", 155.0, 23, "6 cm", "k", 24], ["fill", 20, 60, 360, 34, "y"], ["fill", 20, 60, 360, 34, "y"], ["path", "M20,60 h360 v34 h-360 Z", "k"], ["t", 200.0, 77, "8 cm", "k", 24], ["fill", 20, 114, 495, 34, "y"], ["fill", 20, 114, 495, 34, "y"], ["path", "M20,114 h495 v34 h-495 Z", "k"], ["t", 267.5, 131, "11 cm", "k", 24]]}],
-    ["Put each yellow strip under green. Which one fits?", {"k": "own", "crop": [0, 0, 600, 310], "marks": [["fill", -50, -100, 900, 600, "w"], ["fill", 20, 6, 315, 34, "g"], ["fill", 20, 6, 315, 34, "g"], ["path", "M20,6 h315 v34 h-315 Z", "k"], ["t", 177.5, 23, "7 cm", "k", 24], ["fill", 20, 168, 450, 34, "r"], ["fill", 20, 168, 450, 34, "r"], ["path", "M20,168 h450 v34 h-450 Z", "k"], ["t", 245.0, 185, "10 cm", "k", 24], ["fill", 20, 60, 270, 34, "y"], ["fill", 20, 60, 270, 34, "y"], ["path", "M20,60 h270 v34 h-270 Z", "k"], ["t", 155.0, 77, "6 cm", "k", 24], ["t", 402, 77, "?", "b", 30], ["line", 335, 2, 335, 206, "g"], ["line", 470, 2, 470, 206, "r"], ["fill", 90, 222, 360, 34, "y"], ["fill", 90, 222, 360, 34, "y"], ["path", "M90,222 h360 v34 h-360 Z", "k"], ["t", 270.0, 239, "8 cm", "k", 24], ["fill", 60, 268, 495, 34, "y"], ["fill", 60, 268, 495, 34, "y"], ["path", "M60,268 h495 v34 h-495 Z", "k"], ["t", 307.5, 285, "11 cm", "k", 24]]}]
-   ],
-   "see": [
-    ["Point to the green 7 cm. Point to the red 10 cm.", {"k": "own", "marks": [["t", 130, 23, "7 cm", "k", 24], ["t", 178, 135, "10 cm", "k", 24]]}],
-    ["Nasser's line ends between the 2 lines.", {"k": "own", "crop": [0, -52, 450, 270], "marks": [["line", 242, -46, 242, 71, "g"], ["line", 338, -46, 338, 71, "r"], ["line", 338, 114, 338, 184, "r"], ["arrow", 246, -26, 334, -26, "k"], ["arrow", 334, -26, 246, -26, "k"]]}],
-    ["Test 6 cm. Is it longer than green?", {"k": "own", "crop": [0, -52, 450, 270], "marks": [["line", 242, -46, 242, 71, "g"], ["line", 338, -46, 338, 71, "r"], ["line", 338, 114, 338, 184, "r"], ["fill", 18, -40, 192, 30, "y"], ["fill", 18, -40, 192, 30, "y"], ["path", "M18,-40 h192 v30 h-192 Z", "k"], ["t", 114, -25, "6 cm", "k", 24]]}],
-    ["Test 8 cm. Longer than green? Shorter than red?", {"k": "own", "crop": [0, -52, 450, 270], "marks": [["line", 242, -46, 242, 71, "g"], ["line", 338, -46, 338, 71, "r"], ["line", 338, 114, 338, 184, "r"], ["fill", 18, -40, 256, 30, "y"], ["fill", 18, -40, 256, 30, "y"], ["path", "M18,-40 h256 v30 h-256 Z", "k"], ["t", 146, -25, "8 cm", "k", 24]]}],
-    ["Test 11 cm. Is it shorter than red?", {"k": "own", "crop": [0, -52, 450, 270], "marks": [["line", 242, -46, 242, 71, "g"], ["line", 338, -46, 338, 71, "r"], ["line", 338, 114, 338, 184, "r"], ["fill", 18, -40, 352, 30, "y"], ["fill", 18, -40, 352, 30, "y"], ["path", "M18,-40 h352 v30 h-352 Z", "k"], ["t", 194, -25, "11 cm", "k", 24]]}],
-    ["So circle the length that fits.", [{"k": "own", "crop": [0, -52, 450, 270], "h": 230, "marks": [["line", 242, -46, 242, 71, "g"], ["line", 338, -46, 338, 71, "r"], ["line", 338, 114, 338, 184, "r"]]}, {"k": "gk", "p": [["opt", ["6", "8", "11"]]]}]]
-   ]
-  },
-  "note": "9 cm is right too, but it is not a choice."
+  "answer": "The line goes from 0 to 7. It is 7 cm long.",
+  "pic": {"first": true, "see": []},
+  "keep": [{"k": "own", "marks": [["dot", 18, 24, "r"], ["ring", 5, 72, 26, 26]]}, {"k": "own", "marks": [["dot", 18, 24, "r"], ["dot", 242, 24, "r"], ["ring", 229, 72, 26, 26]]}, {"k": "own", "marks": [["line", 18, 24, 242, 24, "r"], ["dot", 18, 24, "r"], ["dot", 242, 24, "r"]]}]
  },
  "youdo-3": {
   "goal": "We find: how tall the tower is.",

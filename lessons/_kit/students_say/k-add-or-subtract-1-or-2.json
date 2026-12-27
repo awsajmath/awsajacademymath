@@ -28,6 +28,7 @@
   "f54e957180": "The start / is *not a jump*. | 9, 8. / 10 − 2 = [8], not 9. / It is [false].",
   "7eea1a8230": "*Fewer* means / subtract. | 7 − 2 = [5]. / Mo has [5] candies.",
   "bad74121d9": "Jump 1 or 2. / Land on 5. | [4] + [1] = 5",
-  "b132d53c1a": "Pick a number for Sara. / Add 2 for Ali. | Sara [3] · Ali [5]"
+  "b132d53c1a": "Pick a number for Sara. / Add 2 for Ali. | Sara [3] · Ali [5]",
+  "51fcf83d05": "*+* jumps forward. / *−* jumps back. | 8 + 2 = [10]. / 4 − 1 = [3]."
  }
 }

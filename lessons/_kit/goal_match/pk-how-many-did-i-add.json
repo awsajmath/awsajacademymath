@@ -1,0 +1,239 @@
+{
+ "id": "PK_How_many_did_I_add",
+ "module": "pk_how_many_did_i_add",
+ "gap": "The Exit and You Do 2 ask the child to add yellow counters up to the total. In both I Do problems the yellow counters were there already.",
+ "new": {
+  "ido-1": {
+   "item": "dict(wide=True, prompt=\"First there were 2 marbles. Add yellow counters to make 6. How many were added?\", svg=side(tf(2, s=84), NOW(6), gap=50), work=\"\", a=\"4. “First there were 2. Now there are 6. 4 were added.”\", notes=\"Point to the red: 'First there were 2.' Put 1 yellow counter at a time: '3, 4, 5, 6. Stop.' Then count only the yellow: '1, 2, 3, 4. 4 were added.'\")",
+   "g": {
+    "intro": "In this problem we add counters to make 6.",
+    "teach": "Start at 2. Add and count on to 6. The yellow ones are the ones we added.",
+    "how": [
+     "Count the red: 2.",
+     "Add yellow: 3, 4, 5, 6. Stop.",
+     "Count the yellow: 4.",
+     "Say: “4 were added.”"
+    ],
+    "say": "*Count on* / from 2 to 6. | 2, then 3, 4, 5, 6. / [4] were added.",
+    "tier": "Smaller: first 2, make 3. Add 1. Then make 6.",
+    "watch": "Saying 6. Response: “6 is how many now. Count only the yellow.”",
+    "concrete": [
+     "Put 2 red counters in a ten frame: first.",
+     "Add yellow counters, counting on to 6.",
+     "Count the yellow: 4."
+    ],
+    "visual": [
+     "Point to 2 on a number track.",
+     "Jump 1 at a time to 6. Count the jumps: 4."
+    ],
+    "words": "First there were 2. I want 6. How many do I add?",
+    "best": [
+     {
+      "k": "tenframe",
+      "count": 2,
+      "count2": 4
+     },
+     {
+      "k": "storymat",
+      "scene": "plate",
+      "item": "marble",
+      "start": 2,
+      "change": "?",
+      "action": "join"
+     },
+     {
+      "k": "numbertrack",
+      "from": 0,
+      "to": 10,
+      "marker": 2
+     }
+    ]
+   },
+   "g3": {
+    "say": "First 2. Make 6.",
+    "ask": "How many did I add?",
+    "right": "4 were added.",
+    "mistake": "Says 6: that is how many now."
+   },
+   "steps": {
+    "goal": "We find: how many we add to make 6.",
+    "steps": [
+     "Count the red. How many?",
+     "There are 2. Add yellow. Stop at 6.",
+     "So 4 yellow counters were added."
+    ],
+    "why": "The yellow counters are the ones we added.",
+    "say": [
+     "2 red counters.",
+     "3, 4, 5, 6.",
+     "4 were added."
+    ],
+    "answer": "4 marbles were added.",
+    "keep": [
+     {
+      "k": "own",
+      "marks": [
+       [
+        "t",
+        46,
+        46,
+        "1",
+        "w",
+        32
+       ],
+       [
+        "t",
+        130,
+        46,
+        "2",
+        "w",
+        32
+       ]
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "paint",
+        "M185,46 a29,29 0 1 0 58,0 a29,29 0 1 0 -58,0 Z",
+        "y"
+       ],
+       [
+        "paint",
+        "M269,46 a29,29 0 1 0 58,0 a29,29 0 1 0 -58,0 Z",
+        "y"
+       ],
+       [
+        "paint",
+        "M353,46 a29,29 0 1 0 58,0 a29,29 0 1 0 -58,0 Z",
+        "y"
+       ],
+       [
+        "paint",
+        "M17,130 a29,29 0 1 0 58,0 a29,29 0 1 0 -58,0 Z",
+        "y"
+       ],
+       [
+        "t",
+        214,
+        46,
+        "3",
+        "k",
+        32
+       ],
+       [
+        "t",
+        298,
+        46,
+        "4",
+        "k",
+        32
+       ],
+       [
+        "t",
+        382,
+        46,
+        "5",
+        "k",
+        32
+       ],
+       [
+        "t",
+        46,
+        130,
+        "6",
+        "k",
+        32
+       ]
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "paint",
+        "M185,46 a29,29 0 1 0 58,0 a29,29 0 1 0 -58,0 Z",
+        "y"
+       ],
+       [
+        "paint",
+        "M269,46 a29,29 0 1 0 58,0 a29,29 0 1 0 -58,0 Z",
+        "y"
+       ],
+       [
+        "paint",
+        "M353,46 a29,29 0 1 0 58,0 a29,29 0 1 0 -58,0 Z",
+        "y"
+       ],
+       [
+        "paint",
+        "M17,130 a29,29 0 1 0 58,0 a29,29 0 1 0 -58,0 Z",
+        "y"
+       ],
+       [
+        "t",
+        214,
+        46,
+        "1",
+        "b",
+        32
+       ],
+       [
+        "t",
+        298,
+        46,
+        "2",
+        "b",
+        32
+       ],
+       [
+        "t",
+        382,
+        46,
+        "3",
+        "b",
+        32
+       ],
+       [
+        "t",
+        46,
+        130,
+        "4",
+        "b",
+        32
+       ]
+      ]
+     }
+    ],
+    "pic": {
+     "first": true,
+     "see": []
+    }
+   },
+   "draw": [
+    [
+     "paint",
+     "M185,46 a29,29 0 1 0 58,0 a29,29 0 1 0 -58,0 Z",
+     "y"
+    ],
+    [
+     "paint",
+     "M269,46 a29,29 0 1 0 58,0 a29,29 0 1 0 -58,0 Z",
+     "y"
+    ],
+    [
+     "paint",
+     "M353,46 a29,29 0 1 0 58,0 a29,29 0 1 0 -58,0 Z",
+     "y"
+    ],
+    [
+     "paint",
+     "M17,130 a29,29 0 1 0 58,0 a29,29 0 1 0 -58,0 Z",
+     "y"
+    ]
+   ],
+   "materials": "2 red counters, 4 yellow counters, 1 ten frame"
+  }
+ }
+}

@@ -219,36 +219,24 @@
   "fill": ["1,340"]
  },
  "youdo-3": {
-  "goal": "We find: 21 × 999.",
+  "goal": "We find: how much all the children raise.",
   "steps": [
-   "Use an easy number: 21 × 1,000 = 21,000.",
-   "999 is 1 less than 1,000.",
-   "21 groups have 1 too many each. Take away 21.",
-   "So 21,000 − 21 = 20,979. 21 × 999 = 20,979."
+   "14 children: 14 × 65 = 910.",
+   "6 children: 6 × 70 = 420.",
+   "Add the two amounts.",
+   "So 910 + 420 = 1,330. They raise QR 1,330."
   ],
-  "why": "999 is 1 less than 1,000. We counted 1 extra group of 21.",
+  "why": "Each group of children has equal amounts. Multiply each group, then add.",
   "say": [
-   "21 groups of 1,000.",
-   "That is 21 too many.",
-   "Take away 21."
+   "14 groups of 65.",
+   "6 groups of 70.",
+   "Then add the two totals."
   ],
-  "answer": "21 × 999 = 21,000 − 21 = 20,979.",
-  "pic": {
-   "fp": "mxr81g",
-   "make": [
-    ["Put digit cards 2 and 1 in the chart. Multiply by 1,000: each digit moves 3 places to the left.", {"k": "pv", "cols": "TTh Th H T O", "rows": ["21", "21,000"], "move": [0, 1]}],
-    ["999 is 1 less than 1,000. We made 21 groups of 1,000. Each group has 1 too many.", {"k": "grp", "n": 21, "each": 1, "as": "txt", "t": "999 + 1"}],
-    ["We must take 21 away. Exchange 1 thousand for 9 hundreds, 9 tens and 10 ones.", {"k": "pv", "cols": "TTh Th H T O", "cnt": [{"TTh": 2, "H": 9, "T": 9, "O": 10}]}],
-    ["Take away 2 tens and 1 one. Read the number that is left.", {"+": 1, "gone": {"T": 2, "O": 1}}]
-   ],
-   "see": [
-    ["Draw 21 rows of 1,000. 21 × 1,000 = 21,000.", {"k": "area", "w": [1000], "h": [21], "cells": [["21,000"]]}],
-    ["We want only 999 in each row. Cut off a strip that is 1 wide.", {"k": "area", "w": [999, 1], "h": [21], "cells": [["21 × 999", "21 × 1"]]}],
-    ["The strip has 21 rows of 1. That is 21 too many.", {"k": "area", "w": [999, 1], "h": [21], "cells": [["?", "21"]], "hi": [[0, 1]]}],
-    ["So jump back 21 from 21,000 and write where you land.", {"k": "line", "lo": 20970, "hi": 21000, "step": 1, "lab": [20970, 21000], "ask": [20979], "jumps": [[21000, 20979, "− 21"]]}]
-   ]
-  },
-  "fill": ["20,979"]
+  "answer": "They raise QR 1,330 altogether.",
+  "pic": {"fp": "12yqcyf", "make": [["Make QR 65 for 1 child: 50 + 10 + 5.", {"k": "money", "items": ["QR 50", "QR 10", "QR 5"]}], ["Make 14 piles of QR 65. 10 piles are 650. 4 piles are 260. Altogether 910.", {"k": "grp", "n": 14, "each": 1, "as": "txt", "t": "QR 65"}], ["Make 6 piles of QR 70. Count in 70s to 420.", {"k": "grp", "n": 6, "each": 1, "as": "txt", "t": "QR 70"}], ["Push the two amounts together. How much is there?", {"k": "grp", "n": 2, "each": 1, "as": "txt", "t": ["QR 910", "QR 420"], "names": ["14 children", "6 children"]}]], "see": [["Read the story two times. Circle all 4 numbers.", {"k": "story", "nums": ["14 children", "QR 65", "6 children", "QR 70"], "q": "How much do they raise altogether?"}], ["Draw 14 parts of 65. Draw 6 parts of 70.", {"k": "bar", "rows": [{"lab": "14 children", "n": [14, 65, "65", "o"]}, {"lab": "6 children", "n": [6, 70, "", "g"], "under": [[0, 5, "6 parts of 70"]]}]}], ["Find 14 × 65. Cut it up: 600 + 50 + 240 + 20 = 910.", {"k": "area", "w": [60, 5], "h": [10, 4], "cells": [["600", "50"], ["240", "20"]]}], ["Find 6 × 70 = 420. Write both totals.", {"k": "bar", "rows": [{"lab": "14 children", "n": [14, 65, "65", "o"], "under": [[0, 13, "910"]]}, {"lab": "6 children", "n": [6, 70, "", "g"], "under": [[0, 5, "420"]]}]}], ["So put the two totals in one bar. Add to find the money altogether.", {"k": "bar", "rows": [{"top": "?", "parts": [[910, "910", "o"], [420, "420", "g"]]}]}]]},
+  "fill": [
+   "1,330"
+  ]
  },
  "youdo-4": {
   "goal": "We find: 235 × 8 with a factor pair.",
@@ -629,22 +617,24 @@
   "fill": ["416"]
  },
  "exit-0": {
-  "boxes": ["5,100", "5,100", "51", "5,049"],
-  "goal": "We find: 51 × 99 in a quick way.",
+  "boxes": [
+   "5,148"
+  ],
+  "goal": "We find: the cost of 99 tickets.",
   "steps": [
-   "99 is 1 less than 100. Use 100 groups first.",
-   "100 groups of 51: 51 × 100 = 5,100.",
-   "That is 1 group of 51 too many. Take away 51.",
-   "So 51 × 99 = 5,100 − 51 = 5,049."
+   "99 tickets, QR 52 each. The groups are equal: multiply.",
+   "99 is close to 100. 100 tickets: 52 × 100 = 5,200.",
+   "That is 1 ticket too many. Take away 52.",
+   "So 5,200 − 52 = 5,148. 99 tickets cost QR 5,148."
   ],
-  "why": "99 groups is 1 group less than 100 groups.",
+  "why": "99 tickets is 1 ticket less than 100 tickets.",
   "say": [
-   "51 × 100 = 5,100.",
-   "Take away 1 group of 51.",
-   "5,100 − 51 = 5,049."
+   "100 tickets is quick to find.",
+   "Take away 1 ticket.",
+   "5,200 − 52 = 5,148."
   ],
-  "answer": "51 × 100 = 5,100. 51 × 99 = 5,100 − 51 = 5,049.",
-  "keep": [{"k": "eq", "rows": ["99 = 100 − 1", "51 × 99 = 51 × 100 − 51 × 1"], "size": 30}, {"k": "open", "stops": ["0", "", "5,100"], "jumps": [[0, 2, "100 groups of 51"]], "at": [0, 80, 100]}, {"k": "open", "stops": ["0", "?", "5,100"], "jumps": [[0, 2, "100 groups of 51"], [2, 1, "− 51", "b"]], "at": [0, 80, 100]}, [{"k": "open", "stops": ["0", "5,049", "5,100"], "jumps": [[0, 2, "100 groups of 51"], [2, 1, "− 51", "b"]], "at": [0, 80, 100], "h": 210}, {"k": "eq", "rows": ["51 × 99 = 5,100 − 51 = 5,049"], "size": 32}]]
+  "answer": "52 × 100 = 5,200. 5,200 − 52 = 5,148. 99 tickets cost QR 5,148.",
+  "keep": [{"k": "eq", "rows": ["99 tickets × QR 52 = ?"], "size": 34}, {"k": "open", "stops": ["0", "", "5,200"], "jumps": [[0, 2, "100 tickets"]], "at": [0, 80, 100]}, {"k": "open", "stops": ["0", "?", "5,200"], "jumps": [[0, 2, "100 tickets"], [2, 1, "− 52", "b"]], "at": [0, 80, 100]}, [{"k": "open", "stops": ["0", "5,148", "5,200"], "jumps": [[0, 2, "100 tickets"], [2, 1, "− 52", "b"]], "at": [0, 80, 100], "h": 210}, {"k": "eq", "rows": ["5,200 − 52 = 5,148"], "size": 32}]]
  },
  "exit-1": {
   "goal": "We find: 1,462 × 28, using 1,462 × 27 = 39,474.",
@@ -684,23 +674,23 @@
   ]
  },
  "youdo-9": {
-  "goal": "We find: how much all the children raise.",
+  "goal": "We find: 21 × 999.",
   "steps": [
-   "14 children: 14 × 65 = 910.",
-   "6 children: 6 × 70 = 420.",
-   "Add the two amounts.",
-   "So 910 + 420 = 1,330. They raise QR 1,330."
+   "Use an easy number: 21 × 1,000 = 21,000.",
+   "999 is 1 less than 1,000.",
+   "21 groups have 1 too many each. Take away 21.",
+   "So 21,000 − 21 = 20,979. 21 × 999 = 20,979."
   ],
-  "why": "Each group of children has equal amounts. Multiply each group, then add.",
+  "why": "999 is 1 less than 1,000. We counted 1 extra group of 21.",
   "say": [
-   "14 groups of 65.",
-   "6 groups of 70.",
-   "Then add the two totals."
+   "21 groups of 1,000.",
+   "That is 21 too many.",
+   "Take away 21."
   ],
-  "answer": "They raise QR 1,330 altogether.",
-  "pic": {"fp": "12yqcyf", "make": [["Make QR 65 for 1 child: 50 + 10 + 5.", {"k": "money", "items": ["QR 50", "QR 10", "QR 5"]}], ["Make 14 piles of QR 65. 10 piles are 650. 4 piles are 260. Altogether 910.", {"k": "grp", "n": 14, "each": 1, "as": "txt", "t": "QR 65"}], ["Make 6 piles of QR 70. Count in 70s to 420.", {"k": "grp", "n": 6, "each": 1, "as": "txt", "t": "QR 70"}], ["Push the two amounts together. How much is there?", {"k": "grp", "n": 2, "each": 1, "as": "txt", "t": ["QR 910", "QR 420"], "names": ["14 children", "6 children"]}]], "see": [["Read the story two times. Circle all 4 numbers.", {"k": "story", "nums": ["14 children", "QR 65", "6 children", "QR 70"], "q": "How much do they raise altogether?"}], ["Draw 14 parts of 65. Draw 6 parts of 70.", {"k": "bar", "rows": [{"lab": "14 children", "n": [14, 65, "65", "o"]}, {"lab": "6 children", "n": [6, 70, "", "g"], "under": [[0, 5, "6 parts of 70"]]}]}], ["Find 14 × 65. Cut it up: 600 + 50 + 240 + 20 = 910.", {"k": "area", "w": [60, 5], "h": [10, 4], "cells": [["600", "50"], ["240", "20"]]}], ["Find 6 × 70 = 420. Write both totals.", {"k": "bar", "rows": [{"lab": "14 children", "n": [14, 65, "65", "o"], "under": [[0, 13, "910"]]}, {"lab": "6 children", "n": [6, 70, "", "g"], "under": [[0, 5, "420"]]}]}], ["So put the two totals in one bar. Add to find the money altogether.", {"k": "bar", "rows": [{"top": "?", "parts": [[910, "910", "o"], [420, "420", "g"]]}]}]]},
+  "answer": "21 × 999 = 21,000 − 21 = 20,979.",
+  "pic": {"fp": "mxr81g", "make": [["Put digit cards 2 and 1 in the chart. Multiply by 1,000: each digit moves 3 places to the left.", {"k": "pv", "cols": "TTh Th H T O", "rows": ["21", "21,000"], "move": [0, 1]}], ["999 is 1 less than 1,000. We made 21 groups of 1,000. Each group has 1 too many.", {"k": "grp", "n": 21, "each": 1, "as": "txt", "t": "999 + 1"}], ["We must take 21 away. Exchange 1 thousand for 9 hundreds, 9 tens and 10 ones.", {"k": "pv", "cols": "TTh Th H T O", "cnt": [{"TTh": 2, "H": 9, "T": 9, "O": 10}]}], ["Take away 2 tens and 1 one. Read the number that is left.", {"+": 1, "gone": {"T": 2, "O": 1}}]], "see": [["Draw 21 rows of 1,000. 21 × 1,000 = 21,000.", {"k": "area", "w": [1000], "h": [21], "cells": [["21,000"]]}], ["We want only 999 in each row. Cut off a strip that is 1 wide.", {"k": "area", "w": [999, 1], "h": [21], "cells": [["21 × 999", "21 × 1"]]}], ["The strip has 21 rows of 1. That is 21 too many.", {"k": "area", "w": [999, 1], "h": [21], "cells": [["?", "21"]], "hi": [[0, 1]]}], ["So jump back 21 from 21,000 and write where you land.", {"k": "line", "lo": 20970, "hi": 21000, "step": 1, "lab": [20970, 21000], "ask": [20979], "jumps": [[21000, 20979, "− 21"]]}]]},
   "fill": [
-   "1,330"
+   "20,979"
   ]
  },
  "youdo-10": {

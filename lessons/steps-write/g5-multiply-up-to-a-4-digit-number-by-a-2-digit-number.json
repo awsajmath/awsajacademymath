@@ -130,23 +130,22 @@
   "answer": "4,562 + 3,819 = 8,381."
  },
  "exit-0": {
-  "goal": "We find: 312 × 23.",
+  "goal": "We find: 2,316 × 42.",
   "steps": [
-   "Write 312 with 23 under it. Line up the ones.",
-   "Ones row: 312 × 3 = 936.",
-   "Tens row: write 0 first. 312 × 20 = 6,240.",
-   "Add the 2 rows: 936 + 6,240.",
-   "So 936 + 6,240 = 7,176. 312 × 23 = 7,176."
+   "Write 2,316 with 42 under it. Line up the ones.",
+   "Ones row: 2,316 × 2 = 4,632.",
+   "Tens row: write 0 first. 2,316 × 40 = 92,640.",
+   "Add the 2 rows: 4,632 + 92,640.",
+   "So 4,632 + 92,640 = 97,272. 2,316 × 42 = 97,272."
   ],
-  "why": "23 is 20 and 3. 312 × 23 is 312 × 3 plus 312 × 20.",
+  "why": "42 is 40 and 2. 2,316 × 42 is 2,316 × 2 plus 2,316 × 40.",
   "say": [
    "Ones row first.",
    "Then a 0 and the tens.",
    "Add the 2 rows."
   ],
-  "answer": "936 + 6,240 = 7,176. 312 × 23 = 7,176.",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
-  "keep": [{"k": "col", "op": "×", "rows": ["312", "23"], "ans": ""}, {"k": "col", "op": "×", "rows": ["312", "23"], "ans": "936"}, {"k": "col", "op": "×", "rows": ["312", "23"], "more": ["936"], "ans": "6,240"}, {"k": "col", "op": "×", "rows": ["312", "23"], "more": ["936", "6,240"], "ans": "?"}, [{"k": "col", "op": "×", "rows": ["312", "23"], "more": ["936", "6,240"], "ans": "7,176"}, {"k": "gk", "p": [["eq", "312 × 23 = {b:7,176}", 36]]}]]
+  "answer": "4,632 + 92,640 = 97,272. 2,316 × 42 = 97,272.",
+  "keep": [{"k": "col", "op": "×", "rows": ["2,316", "42"], "ans": ""}, {"k": "col", "op": "×", "rows": ["2,316", "42"], "ans": "4,632"}, {"k": "col", "op": "×", "rows": ["2,316", "42"], "ans": "92,640", "more": ["4,632"]}, {"k": "col", "op": "×", "rows": ["2,316", "42"], "ans": "?", "more": ["4,632", "92,640"]}, [{"k": "col", "op": "×", "rows": ["2,316", "42"], "ans": "97,272", "more": ["4,632", "92,640"]}, {"k": "gk", "p": [["eq", "2,316 × 42 = {b:97,272}", 36]]}]]
  },
  "ido-0": {
   "goal": "We find: 1,207 × 36.",

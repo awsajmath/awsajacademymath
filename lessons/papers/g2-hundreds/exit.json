@@ -21,25 +21,23 @@
   {
    "id": "G2_Hundreds-exit-1",
    "n": 1,
-   "prompt": "Complete.",
+   "prompt": "Count in 100s. Then find the tens.",
    "kind": "text",
-   "answer_line": "100 = ___ tens\n600 = ___ tens",
-   "read_aloud": "Say: \"Complete.\"",
+   "answer_line": "700, 800, ⟦900⟧\n600 = ⟦60⟧ tens",
+   "read_aloud": "Say: \"Count in 100s. Then find the tens.\"",
    "ccss": "2.NBT.A.1",
    "source_lesson": {
     "title": "Hundreds",
     "url": "lessons/g2-hundreds/",
     "problem": "Exit 1"
    },
-   "answer": "10 · 60",
-   "answer_full": "10 · 60",
-   "work": "<p class=\"frame\">100 = <span class=\"box\"></span> tens</p><p class=\"frame\">600 = <span class=\"box\"></span> tens</p>",
+   "answer": "900 · 60",
+   "answer_full": "900 · 60",
+   "work": "<p class=\"frame\">700, 800, <span class=\"box\" data-an=\"900\"></span></p><p class=\"frame\">600 = <span class=\"box\" data-an=\"60\"></span> tens</p>",
    "teacher": {
-    "introduce": "In this problem we find the tens in 100 and in 600.",
-    "say": "“Read it yourself. How many tens in 100?”",
-    "ell": "Read both sentences aloud.",
-    "tier2": "Allow flats.",
-    "if_stuck": "Reteach the prerequisite: 10 tens make 100. Lay 10 rods on a flat, then count flats in 100s."
+    "introduce": "In this problem we count in 100s. Then we find the tens in 600.",
+    "ell": "Students say: “700, 800, [900]. | Each *hundred* / is 10 tens. / 600 is [60] tens.”",
+    "tier2": "Do 100, 200, 300 first. Then 100 = 10 tens."
    }
   },
   {

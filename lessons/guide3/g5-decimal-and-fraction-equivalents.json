@@ -75,11 +75,11 @@
   },
   {
    "n": 9,
-   "say": "9 small squares out of 100 are shaded.",
-   "ask": "What is 9/100 as a decimal?",
+   "say": "The place of the last digit gives the bottom number.",
+   "ask": "Which place is the 9 in?",
    "look_for": {
-    "right": "9/100 = 0.09",
-    "mistake": "Writes 0.9: reads 9 small squares as 9 full columns, 9 tenths."
+    "right": "0.09 = 9/100",
+    "mistake": "Writes 9/10: reads 9 hundredths as 9 tenths."
    }
   },
   {
@@ -102,11 +102,11 @@
   },
   {
    "n": 12,
-   "say": "Divide 200 by 2 to make 100.",
-   "ask": "What is 73/100 as a decimal?",
+   "say": "Say each decimal by its place, then write the fraction.",
+   "ask": "Which place is the 6 in?",
    "look_for": {
-    "right": "÷ 2: 73/100 = 0.73",
-    "mistake": "Writes 1.46: reads 146 as hundredths without halving 200 first."
+    "right": "6/10 and 6/100",
+    "mistake": "Writes 6/10 for 0.06: reads hundredths as tenths."
    }
   },
   {
@@ -138,11 +138,11 @@
   },
   {
    "n": 16,
-   "say": "Now try this one on your own.",
-   "ask": "Is it tenths or hundredths?",
+   "say": "Read each decimal by its place.",
+   "ask": "What is 0.07 as a fraction?",
    "look_for": {
-    "right": "0.3",
-    "mistake": "Writes the numerator in the wrong place."
+    "right": "7/10 and 7/100",
+    "mistake": "Writes 7/10 for 0.07: does not see the 0 in the tenths place."
    }
   },
   {
@@ -177,26 +177,26 @@
    "say": "Check your answers and fix any mistakes.",
    "ask": "What is 3/8 as a decimal?",
    "look_for": {
-    "right": "1: 23/100 = 0.23 · 2: 0.3, 0.09, 0.41 · 3: 60/100 = 0.6, 44/100 = 0.44 · 4: 0.375 (× 125) · 5: 11/20 = 0.55 · 13/20 = 0.65 · 16/25 = 0.64. 20ths: 11, 12, 13. 25ths: 13, 14, 15, 16, 17.",
+    "right": "1: 23/100 = 0.23 · 2: 7/10. 7/100. · 3: 60/100 = 0.6, 44/100 = 0.44 · 4: 0.375 (× 125) · 5: 11/20 = 0.55 · 13/20 = 0.65 · 16/25 = 0.64. 20ths: 11, 12, 13. 25ths: 13, 14, 15, 16, 17.",
     "mistake": "Writes 0.38 for 4: writes the 3 and the 8 of 3/8 as a decimal."
    }
   },
   {
    "n": 21,
    "say": "Do the exit ticket on your own, then check how you feel.",
-   "ask": "What is 17/20 as a decimal?",
+   "ask": "Which place is the 8 in?",
    "look_for": {
-    "right": "1: 85/100 = 0.85 · 2: 0.274",
-    "mistake": "Writes 0.17 for 1: reads 17 as hundredths without making 100 first."
+    "right": "1: 85/100 = 0.85 · 2: 8/10 and 8/100",
+    "mistake": "Writes 8/10 for 0.08: reads hundredths as tenths."
    }
   },
   {
    "n": 22,
-   "say": "Read each decimal by its place.",
-   "ask": "What is 0.07 as a fraction?",
+   "say": "Now try this one on your own.",
+   "ask": "Is it tenths or hundredths?",
    "look_for": {
-    "right": "7/10 and 7/100",
-    "mistake": "Writes 7/10 for 0.07: does not see the 0 in the tenths place."
+    "right": "0.3",
+    "mistake": "Writes the numerator in the wrong place."
    }
   },
   {

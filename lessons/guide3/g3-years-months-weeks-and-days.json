@@ -102,11 +102,11 @@
   },
   {
    "n": 12,
-   "say": "Let's find each Friday in September.",
-   "ask": "What is the third Friday?",
+   "say": "In this problem we change days to weeks.",
+   "ask": "How many 7s make 49?",
    "look_for": {
-    "right": "September 19",
-    "mistake": "Writes the third day, September 3."
+    "right": "7 weeks",
+    "mistake": "Writes 343 weeks: multiplies by 7."
    }
   },
   {
