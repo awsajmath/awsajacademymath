@@ -45,7 +45,8 @@
 #stage [data-mg-red] .spick.mg-pick,#stage [data-mg-red] .sch.mg-pick{border-color:#c62828!important;box-shadow:0 0 0 4px #c62828}
 #stage .mg-out{text-decoration:line-through;text-decoration-color:#c62828;text-decoration-thickness:.12em}
 #stage .mg-hid{visibility:hidden!important}
-#stage .mg-word{color:#c62828;font-weight:700;line-height:1;white-space:nowrap}
+#stage .wline:has(.mg-word){line-height:1!important;height:auto!important;width:auto!important;min-width:5em;padding:0 .3em;text-align:center}
+#stage .mg-word{display:inline-block;color:#c62828;font-weight:700;line-height:1.15;white-space:nowrap}
 #stage svg rect.mg-pick{stroke:${ANS}!important;stroke-width:6!important}
 #stage [data-mg-red] svg rect.mg-pick{stroke:#c62828!important}
 .mg-circ::after{content:'';position:absolute;left:-12px;top:-10px;right:-12px;bottom:-10px;border:4px solid ${ANS};border-radius:50%;pointer-events:none;z-index:3}
