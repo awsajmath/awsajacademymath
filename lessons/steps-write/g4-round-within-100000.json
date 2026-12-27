@@ -578,6 +578,6 @@
    "26,347"
   ],
   "answer": "26,347 · 32,476 · 27,634. It starts with 26, 27, 32 or 34.",
-  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["?"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["?"]}], [{"k": "own"}, {"k": "eq", "rows": ["?"]}], {"k": "own"}, [{"k": "own"}, {"k": "eq", "rows": ["26,347", "32,476", "27,634"]}]]}
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["?"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["2?,???"]}], [{"k": "own"}, {"k": "eq", "rows": ["26,???"]}], [{"k": "own"}, {"k": "eq", "rows": ["26,347"]}], [{"k": "own"}, {"k": "eq", "rows": ["26,347", "32,476", "27,634"]}]]}
  }
 }

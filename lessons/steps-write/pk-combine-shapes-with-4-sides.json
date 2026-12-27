@@ -284,7 +284,7 @@
    "and a line across both work."
   ],
   "answer": "A line down and a line across both work. A line not in the middle works too.",
-  "pic": {"first": true, "see": [], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, {"k": "own", "marks": [["line", 160, 8, 160, 248, "r"], ["line", 360, 128, 600, 128, "r"]]}]}
+  "pic": {"first": true, "see": [], "write": [{"k": "own", "marks": [["line", 160, 8, 160, 248, "r"]]}, {"k": "own", "marks": [["line", 160, 8, 160, 248, "r"], ["line", 360, 128, 600, 128, "r"]]}, {"k": "own", "marks": [["line", 160, 8, 160, 248, "r"], ["line", 360, 128, 600, 128, "r"]]}, {"k": "own", "marks": [["line", 160, 8, 160, 248, "r"], ["line", 360, 128, 600, 128, "r"]]}]}
  },
  "warm-0": {
   "goal": "We find: how many dots.",
