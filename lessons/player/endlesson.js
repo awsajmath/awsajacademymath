@@ -63,7 +63,7 @@
     }
     const words = j => { if (j == null || !S.tip) return null; const d = document.createElement('div'); d.innerHTML = S.tip(j);
       const b = d.querySelector('b'), t = d.querySelector('.t'), sm = d.querySelector('small');
-      return { j, head: b ? b.textContent.replace(/\s*·\s*(next|done)$/, '') : '', name: t ? t.textContent : '', sub: sm ? sm.textContent : '', w: Q.items[j].it.w }; };
+      return { j, head: b ? b.textContent.replace(/\s*·\s*(next|done)$/, '') : '', name: t ? t.textContent : '', sub: sm ? sm.textContent : '', w: Q.items[j].it.w, review: Q.items[j].it.y === 'Review' }; };
     return { lesson: words(lesson), test: words(test) };
   }
   const wkName = w => (w ? 'Week ' + parseInt(String(w).slice(1), 10) : '');
@@ -71,7 +71,7 @@
   // pacing (the picked group's, when it is a grade-level group of this grade, with its given / skipped / moved days)
   function calNext(gp) {
     const W = window.AwsajWhen, S = window.AwsajSeq, w = S && S.where ? S.where() : null, out = {}; if (!W || !w || !w.cal) return out;
-    const nx = seqNext(); if (nx.lesson && S.placeOf) { const c = S.placeOf(nx.lesson.j); if (c && c.wk) out.lesson = [W.nice(c.date), W.lessonLine({ wk: c.wk, i: c.i, n: c.n })].join(' · '); }
+    const nx = seqNext(); if (nx.lesson && S.placeOf) { const c = S.placeOf(nx.lesson.j); if (c && c.wk && !(nx.lesson.review && c.off > 1)) { out.day = (c.date < today() ? 'planned for ' : '') + W.nice(c.date); out.lesson = W.lessonLine({ wk: c.wk, i: c.i, n: c.n }); } }
     const G = w.cal.grade, grp = gp && gp.path !== 'iv' && gp.grade === G ? gp : W.groupFor(G);
     const all = W.calTests(G, grp && grp.pace ? grp.pace : w.cal.pace, grp, today());
     out.test = W.upcoming(all, today(), grp && grp.since);
@@ -104,14 +104,16 @@
     const markRow = g ? `<div class="fe-mark">
         ${done ? `<button type="button" class="fe-gold on" data-fe="unmark" aria-pressed="true" title="Taught. Tap to undo">${svg('check')}<span>Taught for ${esc(g.name)}</span></button><button type="button" class="fe-not" data-fe="unmark">Undo</button>`
                : `<button type="button" class="fe-gold" data-fe="mark">${svg('check')}<span>Mark as taught for ${esc(g.name)}</span></button><button type="button" class="fe-not" data-fe="close">Not yet</button>`}
-      </div>${chips}<p class="fe-note">${done ? 'Shows as <b>✓ Taught</b> on My Teaching.' : 'Shows as <b>✓ Taught</b> on My Teaching. Only the group name and the mark are kept, in this browser.'}</p>` : '';
+      </div><div class="fe-who">${chips}<p class="fe-note" title="Only the group name and the mark are kept, in this browser">Shows as <b>✓ Taught</b> on My Teaching.</p></div>` : '';
     const xpB = $('#partbar .pb-name.xp, #partbar [data-part="xp"]') || [...document.querySelectorAll('#partbar .pb-name')].find(b => /extra practice/i.test(b.getAttribute('aria-label')));
     const hw = hwBtn();
     const tile = (cls, ic, kick, head, sub, btns, more) => `<div class="fe-t ${cls}"><div class="fe-tk">${svg(ic)}${kick}</div><b>${more && more.tag ? more.tag + ' ' : ''}${esc(head)}</b><small>${esc(sub)}</small>${more && more.where ? more.where : ''}<div class="fe-tb">${btns}</div></div>`;
     const cal = calNext(g), W = window.AwsajWhen;
+    // the next lesson first, on a row of its own (audit #30, 26 Dec): its real day, and Review on a review day
+    const les = nx.lesson, when = les ? [cal.day, cal.lesson || [les.head, W && !les.review ? '' : wkName(les.w)].filter(Boolean).join(' · ')].filter(Boolean).join(' · ') : '';
+    const next = les ? `<button type="button" class="fe-next" data-fe="go" data-j="${les.j}"><span><small>Next lesson${when ? ' · ' + esc(when) : ''}</small><b>${les.review ? '<em>Review</em> ' : ''}${esc(les.name)}</b></span><i>Open ${svg('right')}</i></button>`
+      : '<p class="fe-note fe-last">This is the last lesson of this pathway.</p>';
     const tiles = [
-      nx.lesson ? tile('nl', 'play', 'Next lesson', nx.lesson.name, cal.lesson || [nx.lesson.head, W ? '' : wkName(nx.lesson.w)].filter(Boolean).join(' · '), `<button type="button" data-fe="go" data-j="${nx.lesson.j}">Open ${svg('right')}</button>`)
-        : tile('nl', 'play', 'Next lesson', 'The end of this pathway', 'No lesson comes after this one here.', ''),
       tile('hw', 'clip', 'Homework · Extra Practice', hw ? 'Homework sheet' : 'Extra Practice', [hw ? (hw.textContent.match(/\d+\s*slides?/) || [''])[0] : '', xpB ? 'Extra Practice slides in this lesson' : ''].filter(Boolean).join(' · ') || 'For students who need more practice',
         (hw ? `<button type="button" class="pp" data-fe="hw">Homework</button>` : '') + (xpB ? `<button type="button" data-fe="xp">Extra Practice</button>` : '') + `<button type="button" data-fe="print">Print</button>`),
       // R02: the upcoming assessment from the same calendar and rule as My Teaching (REQUIRED / SUGGESTED, its domain and unit)
@@ -124,21 +126,20 @@
     card.innerHTML = `<div class="fe-in" role="dialog" aria-modal="false" aria-labelledby="feH">
       <button type="button" class="fe-x" data-fe="close" title="Close: back to the slide (Esc)">${svg('x')}<span>Close</span></button>
       <div class="fe-hd"><div class="fe-k">End of lesson · ${esc(title())}</div><h2 id="feH"><span class="fe-ck">${svg('check')}</span>Lesson <em>done.</em></h2><div class="fe-meta">${esc(meta)}</div></div>
+      ${next}
       ${markRow}
-      <div class="fe-tmw" hidden></div>
-      <div class="fe-wh">What comes next</div>
-      <div class="fe-ts">${tiles}</div>
+      <div class="fe-ts"><div class="fe-t tm" hidden></div>${tiles}</div>
       <button type="button" class="fe-back" data-fe="back">${svg('left')}<span>${esc(backTo)}</span></button>
     </div>`;
     corrections(nx.lesson);
     place();
   }
-  // "Exit ticket corrections" (Tim, 26 Dec; exitcorrections.js): a gold row, only on a lesson whose exit ticket has its reteach page
+  // "Exit ticket corrections" (Tim, 26 Dec; exitcorrections.js): a gold card, only on a lesson whose exit ticket has its reteach page
   function corrections(les) {
-    const M = window.AwsajExitFix, w = card.querySelector('.fe-tmw'); if (!M || !w) return;
+    const M = window.AwsajExitFix, w = card.querySelector('.fe-t.tm'); if (!M || !w) return;
     M.load().then(d => { if (!d || !w.isConnected) return; w.hidden = false;
-      w.innerHTML = `<button type="button" class="fe-tm"><span><b>Exit ticket corrections</b><small>Common wrong answers and a 5-minute reteach for tomorrow</small></span><i>Open ${svg('right')}</i></button>`;
-      w.firstChild.onclick = () => M.open({ next: les ? les.name : '', go: les ? () => { const S = window.AwsajSeq; if (S && S.go) S.go(les.j); } : null }); });
+      w.innerHTML = `<div class="fe-tk">${svg('check')}Exit ticket corrections</div><b>5-minute reteach</b><small>Common wrong answers, and what to do tomorrow</small><div class="fe-tb"><button type="button">Open ${svg('right')}</button></div>`;
+      w.querySelector('button').onclick = () => M.open({ next: les ? les.name : '', go: les ? () => { const S = window.AwsajSeq; if (S && S.go) S.go(les.j); } : null }); });
   }
   function shell() {
     if (!card) {
@@ -208,7 +209,9 @@
   function syncFin() { if (fin) { fin.classList.toggle('on', isOpen()); fin.setAttribute('aria-expanded', String(isOpen())); } }
   function onLast() { const s = slideInfo(); return s.n > 1 && s.i === s.n - 1; }
   function sig() { const s = slideInfo(); let cp = ''; try { const P = window.AwsajPlayer, c = P && P.currentProblem && P.currentProblem(); cp = c ? c.key || c.label || '' : ''; } catch (e) { } return s.i + '|' + cp; }
-  function watchNext(before) { const g = groupEnd(); if (!g && !onLast()) return; setTimeout(() => { if ((g ? groupEnd() : onLast()) && sig() === before && !isOpen()) { if (g) openGroup(); else open(false); } }, 260); }
+  // yesterday's homework (hwcheck.js) is not a lesson that ends: Next on its last question goes back to today's lesson
+  const finish = () => { const H = window.AwsajHwCheck; if (H && H.on) H.click(); else open(false); };
+  function watchNext(before) { const g = groupEnd(); if (!g && !onLast()) return; setTimeout(() => { if ((g ? groupEnd() : onLast()) && sig() === before && !isOpen()) { if (g) openGroup(); else finish(); } }, 260); }
   const busy = () => { const N = window.AwsajNF; return !!(N && N.isOpen && N.isOpen() && !(N.isAway && N.isAway())); };
   document.addEventListener('click', e => {
     const n = e.target.closest && e.target.closest('#lyBot [data-sb="next"], #apNext'); if (!n || busy() || isOpen()) return;

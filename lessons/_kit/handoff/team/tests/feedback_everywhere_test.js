@@ -29,7 +29,7 @@ const CASES = [
   ['Guide window', 'guides.html', js(() => window.AwsajGuides, () => AwsajGuides.open('groups', 0)), '.awg .sfb2'],
   ['Search results', 'index.html', async p => { await p.fill('.ss input', 'perimeter'); await p.waitForSelector('.ss-p .sfb2'); await W(p, 800); }, '.ss-p .sfb2', "Can't find a lesson"],
   ['This week ready', 'index.html', async p => { await W(p, 1500); await p.evaluate(async () => { const s = document.createElement('script'); s.src = 'home/weekready.js'; document.head.append(s); await new Promise(r => { s.onload = r; }); AwsajWeekReady.open(document.body, await AwsajProgressPage.loadAll(), { id: 'x', name: '5T', g: 'G3', path: 'standard' }); }); }, '.wkr .sfb2', 'Wrong lessons'],
-  ['Exit ticket corrections', les(X10), async p => { await js(() => window.AwsajEndLesson && window.AwsajExitFix, () => AwsajEndLesson.open())(p); await tap(p, '.fe-tm'); }, '#tmPage .pfb2', 'Reteach does not help'],
+  ['Exit ticket corrections', les(X10), async p => { await js(() => window.AwsajEndLesson && window.AwsajExitFix, () => AwsajEndLesson.open())(p); await tap(p, '.fe-t.tm button'); }, '#tmPage .pfb2', 'Reteach does not help'],
   ['Word card in a lesson', les(G3, '#slide=7'), async p => { await js(() => window.AwsajWords && AwsajWords.ready, () => 0)(p); await tap(p, '#kwLayer button'); }, '.wco .pfb2', 'Arabic is wrong'],
   ['Where we are', les(G3, '#sheet'), js(() => window.AwsajWhere && AwsajWhere.open, () => AwsajWhere.open()), '#wwbig .pfb2'],
   ['1 or 2 days', les('g5-short-division'), js(() => window.AwsajTwoDays && AwsajTwoDays.open, () => AwsajTwoDays.open()), '#twoStop .pfb2', 'Stops in the wrong place'],
