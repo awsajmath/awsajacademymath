@@ -1,34 +1,67 @@
 {
  "wedo-0": {
-  "goal": "We find: the number for Monday.",
+  "goal": "We find: how many more squares make an area of 12.",
   "steps": [
-   "Read the key: 1 circle is 4 books.",
-   "3 whole circles: 3 × 4 = 12. Half a circle is 2.",
-   "12 + 2 = 14. There are 14 books."
+   "Count the blue squares: 7.",
+   "We need 12 squares in all, so subtract: 12 − 7.",
+   "12 − 7 = 5. Shade 5 more squares."
   ],
-  "why": "Each circle is 4. Half a circle is 2.",
+  "why": "Each square is 1 square unit.",
   "say": [
-   "1 circle is 4.",
-   "Half a circle is 2.",
-   "There are 14 books."
+   "There are 7 squares now.",
+   "We need 12 squares.",
+   "We need 5 more squares."
   ],
-  "answer": "There are 14 books.",
+  "answer": "We need 5 more squares.",
   "keep": [
    {
     "k": "own"
    },
    {
-    "k": "own"
+    "k": "bar",
+    "rows": [
+     {
+      "parts": [
+       [
+        7,
+        "7",
+        "o"
+       ],
+       [
+        5,
+        "?",
+        "b"
+       ]
+      ],
+      "top": "12"
+     }
+    ]
    },
    [
     {
-     "k": "own",
-     "h": 230
+     "k": "bar",
+     "rows": [
+      {
+       "parts": [
+        [
+         7,
+         "7",
+         "o"
+        ],
+        [
+         5,
+         "5",
+         "b"
+        ]
+       ],
+       "top": "12"
+      }
+     ]
     },
     {
      "k": "eq",
      "rows": [
-      "12 + 2 = [14]"
+      "7 + [5] = 12"
      ]
     }
    ]
@@ -337,19 +370,19 @@
   ]
  },
  "youdo-2": {
-  "goal": "We find: how many more votes Red has.",
+  "goal": "We find: how many squares in each row.",
   "steps": [
-   "Read Red: 5 circles of 10 is 50.",
-   "Read Blue: 2 circles of 10 is 20.",
-   "Find the difference: 50 − 20 = 30. There are 30 more votes."
+   "All the squares: 18. Equal groups: 3.",
+   "Share equally, so divide: 18 ÷ 3.",
+   "6 × 3 = 18, so 18 ÷ 3 = 6."
   ],
-  "why": "How many more is the difference between the 2 rows.",
+  "why": "To share equally is to divide.",
   "say": [
-   "Read the 2 rows.",
-   "Find the difference.",
-   "There are 30 more votes."
+   "Share equally, so divide.",
+   "18 shared into 3 groups.",
+   "6 squares in each row."
   ],
-  "answer": "There are 30 more votes.",
+  "answer": "6 squares in each row.",
   "keep": [
    {
     "k": "own"
@@ -357,37 +390,20 @@
    {
     "k": "own"
    },
-   {
-    "k": "bar",
-    "rows": [
-     {
-      "lab": "Red",
-      "parts": [
-       [
-        50,
-        "50",
-        "b"
-       ]
-      ]
-     },
-     {
-      "lab": "Blue",
-      "parts": [
-       [
-        20,
-        "20",
-        "o"
-       ],
-       [
-        30,
-        "30",
-        "w",
-        "d"
-       ]
-      ]
-     }
-    ]
-   }
+   [
+    {
+     "k": "arr",
+     "r": 3,
+     "c": 6,
+     "as": "sq"
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "18 ÷ 3 = [6]"
+     ]
+    }
+   ]
   ]
  },
  "youdo-3": {

@@ -1,54 +1,81 @@
 {
  "wedo-0": {
-  "asks": {"n": 3, "0": "Which 2 riyals is it between?"},
-  "goal": "We find: QR 6 and 85 dh rounded to the nearest riyal.",
+  "goal": "We find: the number at the arrow.",
   "steps": [
-   "QR 6 and 85 dh is between QR 6 and QR 7.",
-   "Halfway is 50 dh. 85 dh is after halfway.",
-   "QR 6 and 85 dh rounds to QR 7."
+   "There are 5 equal spaces from 0 to 100.",
+   "Each space is 100 ÷ 5 = 20.",
+   "Count 3 spaces in 20s. The arrow points to 60."
   ],
-  "why": "1 riyal is 100 dirhams, so halfway is 50 dirhams.",
+  "why": "Find what 1 space is worth first. Then count.",
   "say": [
-   "Between QR 6 and QR 7.",
-   "Halfway is 50 dirhams.",
-   "It is about QR 7."
+   "5 equal spaces.",
+   "Each space is 20.",
+   "The arrow is at 60."
   ],
-  "answer": "It is about QR 7.",
+  "answer": "The arrow is at 60.",
   "keep": [
    {
-    "k": "own"
+    "k": "line",
+    "lo": 0,
+    "hi": 100,
+    "step": 20,
+    "lab": "ends"
    },
    {
     "k": "line",
-    "lo": 600,
-    "hi": 700,
-    "step": 10,
-    "lab": [
-     600,
-     650,
-     700
-    ],
-    "u": "dh",
-    "pts": [
+    "lo": 0,
+    "hi": 100,
+    "step": 20,
+    "lab": "ends",
+    "jumps": [
      [
-      685,
-      "685",
-      "o"
+      0,
+      20,
+      "+20"
+     ],
+     [
+      20,
+      40,
+      "+20"
+     ],
+     [
+      40,
+      60,
+      "+20"
      ]
     ]
    },
-   [
-    {
-     "k": "own",
-     "h": 230
-    },
-    {
-     "k": "eq",
-     "rows": [
-      "QR 6 and 85 dh → [QR 7]"
+   {
+    "k": "line",
+    "lo": 0,
+    "hi": 100,
+    "step": 20,
+    "lab": "ends",
+    "jumps": [
+     [
+      0,
+      20,
+      "+20"
+     ],
+     [
+      20,
+      40,
+      "+20"
+     ],
+     [
+      40,
+      60,
+      "+20"
      ]
-    }
-   ]
+    ],
+    "pts": [
+     [
+      60,
+      "60",
+      "b"
+     ]
+    ]
+   }
   ]
  },
  "wedo-1": {
@@ -408,61 +435,92 @@
   ]
  },
  "youdo-3": {
-  "goal": "We find: about how much the 2 things cost.",
+  "goal": "We find: the number at the arrow.",
   "steps": [
-   "Round the juice: QR 3 and 90 dh is about QR 4.",
-   "Round the sandwich: QR 5 and 10 dh is about QR 5.",
-   "Add: 4 + 5 = 9. They cost about QR 9."
+   "There are 5 equal spaces from 0 to 1,000.",
+   "Each space is 1,000 ÷ 5 = 200.",
+   "Count 4 spaces in 200s. The arrow points to 800."
   ],
-  "why": "Round first. Then the numbers are easy to add.",
+  "why": "Find what 1 space is worth first. Then count.",
   "say": [
-   "Round each price.",
-   "Then add.",
-   "They cost about QR 9."
+   "5 equal spaces.",
+   "Each space is 200.",
+   "The arrow is at 800."
   ],
-  "answer": "They cost about QR 9.",
+  "answer": "The arrow is at 800.",
   "keep": [
    {
-    "k": "eq",
-    "rows": [
-     "QR 3 and 90 dh → QR 4"
+    "k": "line",
+    "lo": 0,
+    "hi": 1000,
+    "step": 200,
+    "lab": "ends"
+   },
+   {
+    "k": "line",
+    "lo": 0,
+    "hi": 1000,
+    "step": 200,
+    "lab": "ends",
+    "jumps": [
+     [
+      0,
+      200,
+      "+200"
+     ],
+     [
+      200,
+      400,
+      "+200"
+     ],
+     [
+      400,
+      600,
+      "+200"
+     ],
+     [
+      600,
+      800,
+      "+200"
+     ]
     ]
    },
    {
-    "k": "eq",
-    "rows": [
-     "QR 3 and 90 dh → QR 4",
-     "QR 5 and 10 dh → QR 5"
+    "k": "line",
+    "lo": 0,
+    "hi": 1000,
+    "step": 200,
+    "lab": "ends",
+    "jumps": [
+     [
+      0,
+      200,
+      "+200"
+     ],
+     [
+      200,
+      400,
+      "+200"
+     ],
+     [
+      400,
+      600,
+      "+200"
+     ],
+     [
+      600,
+      800,
+      "+200"
+     ]
+    ],
+    "pts": [
+     [
+      800,
+      "800",
+      "b"
+     ]
     ]
-   },
-   [
-    {
-     "k": "bar",
-     "rows": [
-      {
-       "parts": [
-        [
-         4,
-         "4",
-         "o"
-        ],
-        [
-         5,
-         "5",
-         "b"
-        ]
-       ],
-       "top": "9"
-      }
-     ]
-    },
-    {
-     "k": "eq",
-     "rows": [
-      "4 + 5 = [9]"
-     ]
-    }
-   ]
+   }
   ]
  }
 }

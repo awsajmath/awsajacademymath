@@ -95,72 +95,49 @@
   ]
  },
  "wedo-3": {
-  "goal": "We find: where the bar for Tennis stops.",
+  "goal": "We find: the fraction with 8 on the bottom that is the same as 1/2.",
   "steps": [
-   "Read the bar for Running: 6.",
-   "3 more, so add: 6 + 3 = 9.",
-   "The bar for Tennis stops at 9."
+   "Find 1/2 on the top line.",
+   "Go straight down. It lines up with 4/8.",
+   "So 1/2 = 4/8."
   ],
-  "why": "The top of a bar shows the number.",
+  "why": "The same place on the line is the same amount.",
   "say": [
-   "Running is 6.",
-   "6 + 3 = 9.",
-   "The bar stops at 9."
+   "The lines have the same length.",
+   "Go straight down.",
+   "1/2 is the same as 4/8."
   ],
-  "answer": "The bar stops at 9.",
+  "answer": "1/2 is the same as 4/8.",
   "keep": [
    {
-    "k": "chart",
-    "cats": [
-     "Football",
-     "Tennis",
-     "Running"
-    ],
-    "vals": [
-     12,
-     null,
-     6
-    ],
-    "max": 14,
-    "step": 2,
-    "read": [
-     2
+    "k": "own"
+   },
+   {
+    "k": "frac",
+    "items": [
+     [
+      1,
+      2,
+      "1/2"
+     ],
+     [
+      4,
+      8,
+      "4/8"
+     ]
     ]
    },
    {
-    "k": "chart",
-    "cats": [
-     "Football",
-     "Tennis",
-     "Running"
-    ],
-    "vals": [
-     12,
-     null,
-     6
-    ],
-    "max": 14,
-    "step": 2,
-    "read": [
-     2
-    ]
-   },
-   {
-    "k": "chart",
-    "cats": [
-     "Football",
-     "Tennis",
-     "Running"
-    ],
-    "vals": [
-     12,
-     9,
-     6
-    ],
-    "max": 14,
-    "step": 2,
-    "read": [
-     1
+    "k": "own",
+    "marks": [
+     [
+      "t",
+      325.6,
+      272.4,
+      "4",
+      "b",
+      30.6
+     ]
     ]
    }
   ]
@@ -245,72 +222,49 @@
   ]
  },
  "youdo-2": {
-  "goal": "We find: where the bar for Blue stops.",
+  "goal": "We find: the fraction with 9 on the bottom that is the same as 2/3.",
   "steps": [
-   "Read the bar for Red: 35.",
-   "10 fewer, so subtract: 35 − 10 = 25.",
-   "The bar for Blue stops at 25."
+   "Find 2/3 on the top line.",
+   "Go straight down. It lines up with 6/9.",
+   "So 2/3 = 6/9."
   ],
-  "why": "The top of a bar shows the number.",
+  "why": "The same place on the line is the same amount.",
   "say": [
-   "Red is 35.",
-   "35 − 10 = 25.",
-   "The bar stops at 25."
+   "The lines have the same length.",
+   "Go straight down.",
+   "2/3 is the same as 6/9."
   ],
-  "answer": "The bar stops at 25.",
+  "answer": "2/3 is the same as 6/9.",
   "keep": [
    {
-    "k": "chart",
-    "cats": [
-     "Red",
-     "Blue",
-     "Green"
-    ],
-    "vals": [
-     35,
-     null,
-     20
-    ],
-    "max": 40,
-    "step": 5,
-    "read": [
-     0
+    "k": "own"
+   },
+   {
+    "k": "frac",
+    "items": [
+     [
+      2,
+      3,
+      "2/3"
+     ],
+     [
+      6,
+      9,
+      "6/9"
+     ]
     ]
    },
    {
-    "k": "chart",
-    "cats": [
-     "Red",
-     "Blue",
-     "Green"
-    ],
-    "vals": [
-     35,
-     null,
-     20
-    ],
-    "max": 40,
-    "step": 5,
-    "read": [
-     0
-    ]
-   },
-   {
-    "k": "chart",
-    "cats": [
-     "Red",
-     "Blue",
-     "Green"
-    ],
-    "vals": [
-     35,
-     25,
-     20
-    ],
-    "max": 40,
-    "step": 5,
-    "read": [
-     1
+    "k": "own",
+    "marks": [
+     [
+      "t",
+      325.6,
+      272.4,
+      "6",
+      "b",
+      30.6
+     ]
     ]
    }
   ]
