@@ -553,7 +553,7 @@
     'pk-subitise-4-and-5|youdo-2|counters',
     'pk-subitise-4-and-5|youdo-5|counters',
     'pk-verbal-counting-patterns|ido-1|tenframe']);
-  const slug = () => (/\/lessons\/([^/]+)\//.exec(location.pathname) || [])[1] || '', keyOf = P => P && P.key != null ? P.key : (() => { try { return window.AwsajPlayer.currentProblem().key; } catch (e) { return ''; } })();
+  const slug = () => (/\/lessons\/([^/]+)\//.exec(location.pathname) || [])[1] || '', keyOf = () => window.AwsajExtra.key();
   const nums = s => (String(s).match(/\d+(?:,\d{3})*(?:\.\d+)?/g) || []).map(x => +x.replace(/,/g, ''));
   const KEYS = 'counters objects dotcards tenframe fingers countmat sharemat numbertrack rekenrek', sig = c => [c.n, c.count, c.count2, c.frames, c.total, c.each, c.to, c.rows, c.color, c.start && c.start[0], c.parts && c.parts[0], c.hide && 'h'].filter(v => v != null).join('-');
   const id = (c, P, ctx) => [slug(), keyOf(P), ctx.def.key, sig(c)].join('|');

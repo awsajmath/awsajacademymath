@@ -788,7 +788,7 @@
   const slugOf = () => (/\/lessons\/([^/]+)/.exec(location.pathname) || [])[1] || '';
   // force: only the problems marked tool! (their own steps stop before the whole answer); the others are asked when a tool has no steps of its own
   function own(ctx, P0, force) {
-    if (ctx.part && !force || !P0 || P0.again) return null; let q = null; try { const c = window.AwsajPlayer && AwsajPlayer.currentProblem(); q = c && c.key; } catch (e) { return null; } if (!q || !TAB[q]) return null;
+    if (ctx.part && !force || !P0 || P0.again) return null; const q = window.AwsajExtra.key(); if (!q || !TAB[q]) return null;
     const sl = slugOf(), key = ctx.def.key.replace('cubes', 'cube'), c = ctx.loaded || {}, p1 = window.AwsajChart.prob(P0), hay = [p1.t, p1.at, P0.text, JSON.stringify(c)].join(' ').toLowerCase();
     for (const [s, g, ks, plan] of TAB[q]) { if (!(s.endsWith('$') ? sl + '$' === s : sl.startsWith(s)) || !ks.some(k => k.replace('cubes', 'cube') === (ctx.part ? key + '~' : force ? key + '!' : key)) || !(ctx.part ? String(ctx.part.x || '').toLowerCase() : hay).includes(g)) continue; let w = plan; if (typeof plan === 'function') try { w = plan(/^(cubes?|compare)$/.test(key) ? 'tower' : 'bundle', c); } catch (e) { console.warn('extra b', e); w = null; } if (typeof w === 'function') w = w(/^(cubes?|compare)$/.test(key) ? 'tower' : 'bundle', c); if (!w) continue; const p = K.make(w); if (!p) continue;
       return SM.demo(ctx, { kind: 'x-' + w.do, eq: p.eq, steps: p.steps.map((x, i) => ({ say: x.say, run: S => { S.work = w; S.dm = { wk: i }; }, mo: K.move(p, i) })) }); }

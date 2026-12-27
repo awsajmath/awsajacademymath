@@ -10,7 +10,16 @@
   'use strict';
   const TK = window.AwsajTK, K = window.AwsajWork, SM = window.AwsajSM, CH = window.AwsajChart; if (!TK || !K || !SM || !CH || window.AwsajExtra) return;
   const { add, INK, BLUE, GREEN, RED, GREY, y, o, g, a, end, range, W, E, ands, cap, pl, T, cube, box, line, ring, thing } = K, last = l => l[l.length - 1], numsOf = s => (String(s).match(/\d+/g) || []).map(Number), sum = L => L.reduce((p, q) => p + q, 0);
-  const rules = {}, API = window.AwsajExtra = { add: (keys, f) => String(keys).split(' ').forEach(k => { (rules[k] = rules[k] || []).push(f); }), rules, util: { numsOf, last, sum } };
+  // which problem of the lesson this is. Steps written by hand (extra_a to extra_e) name their problem by the place it had on 27 Dec 2026; a problem
+  // that has moved since is found by its words and answer (tk/extra_keys.js), so it keeps its steps
+  const mark = t => { let h = 5381; for (let i = 0; i < t.length; i++) h = ((h * 33) ^ t.charCodeAt(i)) >>> 0; return h.toString(36); };
+  let KEYS = null;
+  function key() {
+    let q = ''; try { q = (window.AwsajPlayer.currentProblem() || {}).key || ''; } catch (e) { return ''; }
+    const s = (/\/lessons\/([^/]+)/.exec(location.pathname) || [])[1] || ''; if (!KEYS) { KEYS = {}; ((window.AwsajExtraKeys || {})[s] || '').split(' ').forEach(x => { const [h, k] = x.split(':'); if (k) KEYS[h] = k; }); }
+    try { const el = TK.slideEl(), h = el && mark((TK.textOf(el, false, true) + '|' + [...el.querySelectorAll('.answer, .ylist .a, .wansv')].map(x => TK.textOf(x, true)).join(' ').replace(/^\s*Answer\s*:?/i, '').trim()).replace(/★/g, '').replace(/\s+/g, ' ').trim()); return KEYS[h] || q; } catch (e) { return q; }
+  }
+  const rules = {}, API = window.AwsajExtra = { key, add: (keys, f) => String(keys).split(' ').forEach(k => { (rules[k] = rules[k] || []).push(f); }), rules, util: { numsOf, last, sum } };
 
   /* ---- n equal groups of k */
   add('lots', w => {
@@ -81,6 +90,14 @@
     }
     return null;
   }
+  // One of the first three tools stays as it was when the new steps do not say every number of the answer (no steps are better than half the steps).
+  // Called once, by the last of these files
+  const own = new Map(Object.values(TK.defs).map(d => [d, d.demo])), digits = t => String(t).replace(/<[^>]*>/g, ' ').replace(/(\d),(?=\d{3})/g, '$1').match(/\d+(?:\.\d+)?/g) || [];
+  // (a sharing tool opens as equal groups, _noRedirect: it is the same button)
+  const inRow = c => { try { const el = document.querySelector('#guideBody > .gbest-top[data-best], #guide > .gbest-top[data-best]'), me = JSON.stringify(c); return JSON.parse(el.dataset.best).slice(0, 3).some(b => JSON.stringify(b) === me || c._noRedirect && b.k !== c.k && ['total', 'each', 'groups'].every(k => b[k] === c[k] || typeof b[k] !== 'number' || typeof c[k] !== 'number') && (b.total === c.total || b.each === c.each)); } catch (e) { return false; } };
+  API.guard = () => Object.values(TK.defs).forEach(def => { const now = def.demo, was = own.get(def); if (!now || now === was) return; def.demo = function (ctx, P) {
+    const r = now.call(this, ctx, P); if (!r || ctx.part || !P || P.again || !inRow(ctx.loaded)) return r;
+    const said = digits(r.steps.map(x => x.say).join(' ') + ' ' + (r.eq ? r.eq(true) : '')); return digits(infoOf(P).at.replace(/\([^)]*\)/g, ' ')).every(n => said.includes(n)) ? r : was ? was.call(this, ctx, P) : null; }; });
   const seen = new Set();
   function wrap() { Object.values(TK.defs).forEach(def => { if (seen.has(def) || !rules[def.key]) return; seen.add(def); if (!def._wk) { K.tool(def); def._wk = 1; } const d0 = def.demo; def.demo = function (ctx, P) { return (d0 ? d0.call(this, ctx, P) : null) || plan(ctx, P); }; }); }
   wrap(); API.wrap = wrap;

@@ -22,7 +22,7 @@
   const words = el => { const c = el.cloneNode(true); c.querySelectorAll('.sfrac, .fr, .frac').forEach(f => { const p = [...f.children].map(x => x.textContent.trim()).filter(Boolean); if (p.length > 1) f.textContent = ` ${p[0]}/${last(p)} `; }); return c.textContent.replace(/−/g, '-').replace(/^\s*Answer\s*:?\s*/i, '').replace(/\s+/g, ' ').trim(); };
   function said(P) { let t = ''; try { const e = TK.probEl(), a = e && e.querySelector('.answer'); t = a ? words(a) : ''; } catch (e) { t = ''; } if (t) return t; const I = SM.info(P); return I.exact ? String(I.answer || '').replace(/−/g, '-').trim() : ''; }      // '': the page has no answer (a ticket): the plan stands on the problem's own numbers
   const fits = (P, k) => { const s = said(P); return s ? s.startsWith(k) : String(P.text || '').replace(/\s+/g, ' ').includes(k); };
-  const slug = () => (/\/lessons\/([^/]+)/.exec(location.pathname) || [])[1] || '', keyOf = P => { let k = P && P.key; if (k == null) try { k = (window.AwsajPlayer.currentProblem() || {}).key; } catch (e) { k = ''; } return k || ''; };
+  const slug = () => (/\/lessons\/([^/]+)/.exec(location.pathname) || [])[1] || '', keyOf = () => window.AwsajExtra.key();
   const pts = t => [...String(t).matchAll(/\(\s*(-?\d+)\s*,\s*(-?\d+)\s*\)/g)].map(m => [+m[1], +m[2]]), pt = p => `(${p.join(', ')})`.replace(/-/g, '−');
   // problems worked by hand: 'lesson|problem' -> [tools, how its answer starts (no answer on the page: words of the problem), work]
   const HAND = {}, hand = (id, tools, key, w) => (HAND[id] = HAND[id] || []).push([tools.split(' '), key, w]);

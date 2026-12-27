@@ -211,12 +211,13 @@
 
   /* ---- asked before the tool's own plan; the steps are for the whole problem, so it is not cut into parts (ctx._pl) */
   X.wrap();
-  const mine = (key, P, c) => { let q = ''; try { q = window.AwsajPlayer.currentProblem().key; } catch (e) { return null; } const L = (TAB[key] || []).filter(e => e[0] === q); if (!L.length) return null; const p = window.AwsajChart.prob(P), hay = flat([p.at, p.t, P.work, P.text].join(' ')), m = L.find(e => hay.includes(e[1])); if (!m) return null; try { return typeof m[2] === 'function' ? m[2](c) : m[2]; } catch (e) { console.warn('extra e', e); return null; } };
-  const has = k => { try { const q = window.AwsajPlayer.currentProblem().key; return (TAB[k] || []).some(e => e[0] === q); } catch (e) { return false; } };
+  const mine = (key, P, c) => { const q = window.AwsajExtra.key(), L = (TAB[key] || []).filter(e => e[0] === q); if (!L.length) return null; const p = window.AwsajChart.prob(P), hay = flat([p.at, p.t, P.work, P.text].join(' ')), m = L.find(e => hay.includes(e[1])); if (!m) return null; try { return typeof m[2] === 'function' ? m[2](c) : m[2]; } catch (e) { console.warn('extra e', e); return null; } };
+  const has = k => { try { const q = window.AwsajExtra.key(); return (TAB[k] || []).some(e => e[0] === q); } catch (e) { return false; } };
   Object.keys(TAB).forEach(k => { const def = TK.defs[k]; if (!def) return; if (!def._wk) { K.tool(def); def._wk = 1; } const d0 = def.demo, i0 = def.init;
     // a button that opens the bare tool ({ k } and no numbers) has no problem loaded, so it would show no steps
     def.init = function (cfg, ctx) { if (cfg && cfg.k && Object.keys(cfg).length === 1 && ctx && ctx.opts && ctx.opts.problem == null && has(k)) cfg.show = 1; return i0.apply(this, arguments); };
     def.demo = function (ctx, P) {
     const c = ctx.loaded || {}, w = ctx.part || !P || P.again || c.work ? null : mine(k, P, c), p = w && K.make(w); if (!p) return d0 ? d0.call(this, ctx, P) : null; ctx._pl = ctx.loaded;
     return SM.demo(ctx, { kind: 'x-' + w.do, eq: p.eq, steps: p.steps.map((x, i) => ({ say: x.say, run: S => { S.work = w; S.dm = { wk: i }; }, mo: K.move(p, i) })) }); }; });
+  X.guard();
 })();
