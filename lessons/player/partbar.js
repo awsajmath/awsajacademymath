@@ -130,16 +130,20 @@
     if (p.name === 'You Do') { const n = Math.min(3, all.filter(s => !s.querySelector('.ylist') && !/answers/i.test((s.querySelector('.bar') || {}).textContent || '')).length || 1); return Math.round(4 + 2.5 * (n - 1)); }
     return p.name === 'Exit' ? 3 : 0;
   }
+  // the same for the lesson clock (coach.js): { 'I Do': 6, ... }, the parts this lesson has
+  const minutes = () => { const o = {}; if (P) plan().forEach(p => { const m = minutesOf(p); if (m) o[p.name] = m; }); return o; };
+  // what the bar shows: those minutes, or the teacher's own from the clock's Plan ('' = a part switched off there)
+  function shownMin(p) { const C = window.AwsajCoach, q = C && C.ready && !(window.AwsajCatch && window.AwsajCatch.on) && C.plan().find(x => x.name === p.name); return q ? (q.on ? q.min : '') : minutesOf(p); }
   const NAMES = { 'Extra Practice': ['More practice', 'Extra'], 'Mastery Practice': ['On my own', 'Mastery'], 'Homework': ['Homework', 'send home'] };
   function partHtml(p, c, min, open, keep) {
     const last = p.idx[p.idx.length - 1], at = p.idx.indexOf(c), here = at >= 0, done = (c >= 0 && c > last) || written >= last;
     if (here && p.hw && window.AwsajHomework && window.AwsajHomework.given) window.AwsajHomework.given();      // the facts level this homework was shown at (paper.js hwGiven)
-    const nm = NAMES[p.name] || [p.name, ''], sub = min ? min + ' min' : nm[1];
-    return `<div class="pb-part${here || open ? ' here' : ''}${done ? ' done' : ''}" data-part="${p.idx.join(' ')}" data-name="${esc(p.name)}" title="Go to ${esc(p.name)}${min ? ', about ' + min + ' minutes' : ''}" style="--pc:${esc(p.col)}"><div class="pb-top">` +
-      `<button type="button" class="pb-name" data-go="${p.idx[0]}" aria-label="${esc(nm[0] === p.name ? p.name : nm[0] + ': ' + p.name)}">${esc(nm[0])}</button>` +
+    const nm = NAMES[p.name] || [p.name, ''], sub = min ? min + ' min' : min === '' ? 'not today' : nm[1];
+    return `<div class="pb-part${here || open ? ' here' : ''}${done ? ' done' : ''}" data-part="${p.idx.join(' ')}" data-name="${esc(p.name)}" title="${here && p.idx.length > 1 ? 'Tap to pick a slide' : 'Go to ' + esc(p.name) + (min ? ', about ' + min + ' minutes' : '')}" style="--pc:${esc(p.col)}"><div class="pb-top">` +
+      `<button type="button" class="pb-name" data-go="${p.idx[0]}" aria-label="${esc(nm[0] === p.name ? p.name : nm[0] + ': ' + p.name)}${here ? `, ${at + 1} of ${p.idx.length}` : ''}"${here && p.idx.length > 1 ? ' aria-haspopup="dialog" aria-expanded="false"' : ''}>${esc(nm[0])}</button>` +
       (here ? `<span class="pb-badge">${p.ms ? '' : 'slide '}${at + 1} of ${p.idx.length}</span>` : '') + '</div>' +
-      (sub ? `<span class="pb-sub">${done && min ? icon('check') : ''}${esc(sub)}</span>` : '') + '<div class="pb-dots">' +
-      dotsOf(p).map(({ i, to, name }) => { const on = c >= i && c <= to; return `<button type="button" class="pb-dot${to < c || to <= written ? ' f' : ''}${on ? ' c' : ''}${keep && !keep.has(i) ? ' out' : ''}" data-go="${i}" aria-label="${esc(p.name)} ${name}"${on ? ' aria-current="step"' : ''}></button>`; }).join('') +
+      (sub ? `<span class="pb-sub">${done && min ? icon('check') : ''}${esc(sub)}</span>` : '') + '<div class="pb-dots" aria-hidden="true">' +
+      dotsOf(p).map(({ i, to, name }) => { const on = c >= i && c <= to; return `<span class="pb-dot${to < c || to <= written ? ' f' : ''}${on ? ' c' : ''}${keep && !keep.has(i) ? ' out' : ''}" data-go="${i}" data-n="${esc(name)}"></span>`; }).join('') +
       '</div></div>';
   }
   const group = (cls, l1, l2, body) => body ? `<div class="pb-grp ${cls}" role="group" aria-label="${esc(l1 + ' ' + l2)}">${l1 ? `<span class="pb-chip"><span>${l1}</span><span>${l2}</span></span>` : ''}${body}</div>` : '';
@@ -157,7 +161,7 @@
       if (H && !short) h += H.button();
       const core = ['I Do', 'We Do', 'You Do', 'Exit'];
       if (!short) {
-        const g = f => parts.filter(f).map(p => partHtml(p, c, minutesOf(p))).join('');
+        const g = f => parts.filter(f).map(p => partHtml(p, c, shownMin(p))).join('');
         const T = window.AwsajTwoDays, you = parts.find(p => p.name === 'You Do'), stop = T && T.has() && you ? T.flag(you.idx[0]) : '';   // a long lesson: "Day 2 starts" (twodays.js)
         h += group('g-time', 'If you', 'have time', g(p => p.name === 'Warm-up')) + group('g-core', 'Core', 'everyone', g(p => core.includes(p.name) && p.name !== 'You Do' && p.name !== 'Exit') + stop + g(p => p.name === 'You Do' || p.name === 'Exit')) +
           group('g-pick', 'Then', 'pick one', g(p => p.xp || p.ms)) + group('g-home', '', '', g(p => p.hw));
@@ -185,6 +189,27 @@
     el.innerHTML = h + '</div>';
     if (window.AwsajFitParts) window.AwsajFitParts();
   }
+  // The dots are too small to tap (audit #38, 26 Dec): in the part you are in they only show where you are. A tap on that
+  // part opens its slides as big numbers under the bar; the numbers are made from the dots, so every bar has them (the Group
+  // lesson, the Catch-up lesson, yesterday's homework).
+  let pick = null;
+  function openPick(pt) {
+    const dots = pt ? [...pt.querySelectorAll('.pb-dot')] : [], was = pick; if (was) { was.remove(); pick = null; el.querySelectorAll('.pb-name[aria-expanded]').forEach(b => b.setAttribute('aria-expanded', 'false')); }
+    if (dots.length < 2 || (was && was.dataset.name === pt.dataset.name)) return;
+    const nm = pt.querySelector('.pb-name'), bd = (pt.querySelector('.pb-badge') || {}).textContent || '';
+    pick = document.createElement('div'); pick.id = 'pbPick'; pick.className = 'ap-ui'; pick.dataset.name = pt.dataset.name; pick.setAttribute('role', 'dialog'); pick.setAttribute('aria-label', pt.dataset.name + ': go to a slide');
+    pick.style.setProperty('--pc', pt.style.getPropertyValue('--pc') || '#1A1614');
+    pick.innerHTML = `<b>${esc(nm ? nm.textContent : pt.dataset.name)}${bd ? ` <span>${esc(bd)}</span>` : ''}</b><div>` + dots.map((d, k) => { const w = d.getAttribute('data-n') || '', word = w && !/^(slide|type) /.test(w), on = d.classList.contains('c');
+      return `<button type="button" class="${on ? 'c' : d.classList.contains('f') ? 'f' : ''}${d.classList.contains('out') ? ' out' : ''}${word ? ' w' : ''}" data-go="${d.dataset.go}" aria-label="${esc(pt.dataset.name + ' ' + (w || 'slide ' + (k + 1)))}"${on ? ' aria-current="step"' : ''}>${word ? esc(w[0].toUpperCase() + w.slice(1)) : k + 1}</button>`; }).join('') + '</div>';
+    document.body.appendChild(pick);
+    const q = pt.getBoundingClientRect(); pick.style.top = q.bottom + 8 + 'px'; pick.style.left = Math.max(8, Math.min(q.left - 6, innerWidth - pick.offsetWidth - 14)) + 'px';
+    if (nm) nm.setAttribute('aria-expanded', 'true');
+    pick.addEventListener('click', e => { const b = e.target.closest('[data-go]'); if (b) { openPick(null); go(+b.dataset.go); } });
+    (pick.querySelector('.c') || pick.querySelector('button')).focus({ preventScroll: true });
+  }
+  document.addEventListener('pointerdown', e => { if (pick && !pick.contains(e.target) && !e.target.closest('#partbar .pb-part.here')) openPick(null); }, true);
+  document.addEventListener('keydown', e => { if (!pick) return; if (e.key === 'Escape') { e.stopPropagation(); const n = el.querySelector('.pb-part.here .pb-name'); openPick(null); if (n) n.focus(); } else if (!/^(Tab|Enter| |Shift)$/.test(e.key)) openPick(null); }, true);
+
   // a click anywhere on a part (its name or its empty space, Tim 6 Dec) goes to its first slide; in the PDF view, to the
   // part's first problem on the sheet (its first slide that has one). A dot goes to its own slide or problem.
   function onClick(e) {
@@ -195,8 +220,13 @@
     if (e.target.closest('[data-who]') && S) return void S.who(e.target.closest('[data-who]'));
     const two = e.target.closest('[data-two-go]'), pt = two ? el.querySelector('.pb-part[data-name="You Do"]') : e.target.closest('.pb-part');   // "Day 2 starts" = You Do
     const g = e.target.closest('.pb-dot'); if (!g && !pt) return;
+    if (!g && !two && e.isTrusted && pt.classList.contains('here') && pt.querySelector('.pb-dot.c') && pt.querySelectorAll('.pb-dot').length > 1) return void openPick(pt);
+    openPick(null);
     let i = g ? +g.dataset.go : +pt.dataset.part.split(' ')[0];
     if (!g && sheetMode()) { const k = pt.dataset.part.split(' ').map(Number).find(x => sheetOfSlide(x)); if (k != null) i = k; }
+    go(i);
+  }
+  function go(i) {
     // the PDF view: the problem is focused on the sheet and zoomed in to, like a tap on the problem; a slide with no
     // problem on the sheet opens on the slides
     const m = sheetMode() && sheetOfSlide(i);
@@ -237,6 +267,6 @@
     addEventListener('pointerup', e => { if (!down) return; const d = down; down = null;
       if (sheetMode()) noteWritten(slideOfSheet(sheetSpot(d.x, d.y) || P.nav.sheetQ())); else noteWritten(P.nav.cur()); }, true);
   })();
-  Object.assign(A, { render, decks: () => decks, plan: () => (P ? plan() : []), cur: () => (P ? cur() : -1), written: () => written,
+  Object.assign(A, { render, decks: () => decks, plan: () => (P ? plan() : []), minutes, cur: () => (P ? cur() : -1), written: () => written,
     pickedSlide: q => (picked && q && picked.m === q ? picked.i : -1) });
 })();

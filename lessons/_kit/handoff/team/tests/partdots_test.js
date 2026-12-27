@@ -11,7 +11,7 @@ const PORT = +(process.argv[2] || 8977), BASE = `http://127.0.0.1:${PORT}/`;
 let passes = 0, fails = 0;
 const ok = (c, m) => { if (c) passes++; else { fails++; console.log('  FAIL', m); } };
 const LESSONS = ['g3-understand-the-whole', 'g2-measure-in-metres-and-centimetres'];
-// the dots of a part show when the part is open (Tim, 25 Dec): opened by code here
+// the dots only show where you are (audit #38); a tap by code still goes to the dot's slide
 const dot = (p, sel) => p.evaluate(s => document.querySelector(s).click(), sel);
 const dots = p => p.evaluate(() => [...document.querySelectorAll('#partbar .pb-dot')].map(b => ({ i: +b.dataset.go, f: b.classList.contains('f'), c: b.classList.contains('c') })));
 const cam = p => p.evaluate(() => { const c = document.querySelector('#sheet .ap-cam') || document.querySelector('#sheet > div'), m = c && getComputedStyle(c).transform.match(/matrix\(([^,]+)/); return m ? +m[1] : 1; });
@@ -91,13 +91,10 @@ const cam = p => p.evaluate(() => { const c = document.querySelector('#sheet .ap
       // the cursor and the hover highlight
       const look = await p.evaluate(() => { const pt = document.querySelector('#partbar .pb-part:not(.here)') || document.querySelector('#partbar .pb-part'), d = document.querySelector('#partbar .pb-part.here .pb-dot:not(.c)') || pt.querySelector('.pb-dot');
         return { pc: getComputedStyle(pt).cursor, dc: getComputedStyle(d).cursor, bg: getComputedStyle(pt).backgroundColor, dt: getComputedStyle(d).transform, k: [...document.querySelectorAll('#partbar .pb-part')].indexOf(pt) }; });
-      ok(look.pc === 'pointer' && look.dc === 'pointer', `${tag}: pointer cursor on a part and its dots (${look.pc}, ${look.dc})`);
+      ok(look.pc === 'pointer', `${tag}: pointer cursor on a part (${look.pc})`);
       const sp = await spaceOf(p, look.k); if (sp) { await p.mouse.move(sp.x, sp.y); await p.waitForTimeout(250); }
       const bg2 = await p.evaluate(k => getComputedStyle(document.querySelectorAll('#partbar .pb-part')[k]).backgroundColor, look.k);
       ok(sp && bg2 !== look.bg, `${tag}: a part lights up under the mouse (${look.bg} -> ${bg2})`);
-      await p.evaluate(i => AwsajPlayer.nav.go(i), parts[0][0]); await p.waitForTimeout(300); const hd = '#partbar .pb-part.here .pb-dot:not(.c)', db = await p.locator(hd).first().boundingBox(); await p.mouse.move(db.x + db.width / 2, db.y + db.height / 2); await p.waitForTimeout(250);
-      const dt2 = await p.evaluate(s => getComputedStyle(document.querySelector(s)).transform, hd);
-      ok(dt2 !== look.dt, `${tag}: a dot lights up under the mouse`);
       // slides: the last part's empty space, then the first part's name, then a dot in the middle
       for (const [k, how] of [[parts.length - 1, 'space'], [0, 'name'], [Math.floor(parts.length / 2), 'space']]) {
         if (how === 'space') { const q = await spaceOf(p, k); if (!q) { ok(false, `${tag}: part ${k} has empty space to click`); continue; } await p.mouse.click(q.x, q.y); }

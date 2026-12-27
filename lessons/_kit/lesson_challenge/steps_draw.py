@@ -5,7 +5,7 @@
 run.py puts the marks of the finished picture on the last step only. steps_draw.json says what each earlier step already shows:
     "<slug>.<y or e>": {"of": ..., "steps": [[[marks of the last step, by number], [marks of this step only]], ...one per earlier step]}
 The marks of this step only are count numbers, gold rings and lines that point (kinds: lc_draw.py). "last": a finished picture that
-replaces the one of run.py. "ask": the problem line with the choice the steps circle (askLine in probsteps.js). "of" is the problem these were drawn for (its steps and finished picture): when a problem is swapped or
+replaces the one of run.py. "pad" and "h": the card has no picture, so each step has a sheet of its own to draw on. "ask": the problem line with the choice the steps circle (askLine in probsteps.js). "of" is the problem these were drawn for (its steps and finished picture): when a problem is swapped or
 reworded, it is left as it is and named here, so that it never gets the pictures of the old one. Safe to run again."""
 import hashlib, json, os, sys
 HERE = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, os.path.dirname(HERE)); WRITE = os.path.join(HERE, '../../steps-write')
@@ -20,6 +20,9 @@ def mark_of(steps, marks): return hashlib.md5(json.dumps([steps, marks]).encode(
 def draw(e, d):
     """one problem's written steps with their pictures; None when it is not the problem these were drawn for"""
     W = (e.get('pic') or {}).get('write') or []
+    if 'pad' in d:                             # no picture on the card: an empty sheet drawn on, over the number sentence
+        if len(W) != len(d['pad']) or mark_of(e['steps'], []) != d['of']: return None
+        return [[{'k': 'pad', 'h': d['h'], 'marks': m}, *[x for x in parts(w) if x.get('k') != 'pad']] for w, m in zip(W, d['pad'])]
     if len(W) != len(d['steps']) + 1 or not all(map(own, W)): return None
     M = own(W[-1]).get('marks') or []
     if mark_of(e['steps'], M) != d['of'] and M != d.get('last'): return None

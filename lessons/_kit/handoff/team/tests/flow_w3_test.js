@@ -98,8 +98,8 @@ const nf = (p, js) => p.evaluate(new Function('const h = document.getElementById
   ok(await p.isVisible('#flEnd .fe-in'), 'Finish lesson opens the End of lesson card early');
   ok(/Mark as taught for Tigers/.test(await p.textContent('#flEnd .fe-gold')), 'the group on this lesson’s grade comes first (Tigers, G2)');
   ok(await p.evaluate(() => [...document.querySelectorAll('#flEnd .fe-gs button')].map(b => b.textContent.trim()).join('|')) === 'Tigers|Lions', 'every group can be picked, this grade’s first');
-  ok(await p.evaluate(() => document.querySelectorAll('#flEnd .fe-t').length) === 3, 'three tiles: next lesson, homework, upcoming assessment');
-  ok(/Next lesson/.test(await p.textContent('#flEnd .fe-t.nl')) && /Homework/.test(await p.textContent('#flEnd .fe-t.hw')) && /Upcoming assessment/.test(await p.textContent('#flEnd .fe-t.ua')), 'tile names');
+  ok(await p.evaluate(() => [...document.querySelectorAll('#flEnd .fe-t:not(.tm)')].length) === 2, 'tiles: homework, upcoming assessment (and exit ticket corrections, when the lesson has them)');
+  ok(/Next lesson/.test(await p.textContent('#flEnd .fe-hd ~ .fe-next:has(~ .fe-mark)')) && /Homework/.test(await p.textContent('#flEnd .fe-t.hw')) && /Upcoming assessment/.test(await p.textContent('#flEnd .fe-t.ua')), 'the next lesson first, then the tile names');
   ok(/Back to the Tigers week/.test(await p.textContent('#flEnd .fe-back')), 'Back to the Tigers week');
   ok(/stopped at slide/.test(await p.textContent('#flEnd .fe-meta')), 'early: says where the lesson stopped');
   await shot(p, 'end_early');
