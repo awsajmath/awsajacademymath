@@ -1,0 +1,193 @@
+{
+ "id": "G2_Parallel_and_perpendicular",
+ "module": "g2_parallel_and_perpendicular",
+ "gap": "Drawing is half of the goal, but no I Do drew a line and the Exit did not ask for one. A red corner mark gave the Exit answer away.",
+ "swap": [
+  [
+   "ido-1",
+   "youdo-2"
+  ]
+ ],
+ "new": {
+  "exit-0": {
+   "item": "dict(wide=True, prompt=\"Which pair is perpendicular? Draw a line parallel to line D.\", svg=__import__(\"defs._yb24\", fromlist=[\"hstack\"]).hstack(lettered([lines([((10, 90), (130, 20)), ((10, 55), (130, 55))], 140, 110), lines([((15, 100), (80, 15)), ((60, 100), (125, 15))], 140, 110), lines([((22.4, 82.5), (117.6, 27.5)), ((47.5, 16), (92.5, 94))], 140, 110)], gap=24), lettered([sqpaper(4, 4, 40, segs=[((1, 0), (1, 4))]).replace(\" data-cell=\\\"1\\\"\", \"\")], [\"D\"]), gap=40), work=fr(\"Pair {B}\"), a=\"C; any line straight up and down\")",
+   "g": {
+    "intro": "In this problem we find perpendicular lines. Then we draw a parallel line.",
+    "teach": "Perpendicular lines meet at a right angle. Parallel lines keep the same gap.",
+    "how": [
+     "Put a paper corner where the lines cross. It fits C.",
+     "Write C.",
+     "Line D goes straight up and down.",
+     "Draw a line straight up and down with the same gap."
+    ],
+    "say": "A square corner: / [C] is *perpendicular*. | The same gap: / my line is *parallel* to D.",
+    "tier": "Give 2 pairs only: B and C. Which one has a square corner?",
+    "watch": "Writing A (the lines cross). Response: “Does the paper corner fit?”",
+    "concrete": [
+     "Fit a paper corner in A and in C.",
+     "Lay a pencil on line D.",
+     "Slide it to the side without turning. Draw along it."
+    ],
+    "visual": [
+     "Draw a small square in the corner of C.",
+     "Count 2 squares from line D at the top and at the bottom.",
+     "Join the 2 points."
+    ],
+    "words": "Is it a square corner? Is the gap the same at the top and the bottom?",
+    "best": [
+     {
+      "k": "angle",
+      "job": "twolines"
+     },
+     {
+      "k": "grid",
+      "cols": 9,
+      "rows": 5
+     },
+     {
+      "k": "geoboard",
+      "size": 5,
+      "shapes": [
+       [
+        [
+         1,
+         0
+        ],
+        [
+         1,
+         4
+        ]
+       ],
+       [
+        [
+         3,
+         0
+        ],
+        [
+         3,
+         4
+        ]
+       ]
+      ]
+     }
+    ]
+   },
+   "g3": {
+    "say": "Work alone, then check how you feel.",
+    "ask": "Which pair has a square corner? Is the gap the same all the way?",
+    "right": "C; any line straight up and down",
+    "mistake": "Writes A: the lines cross, but not at a right angle."
+   },
+   "steps": {
+    "goal": "We find: the perpendicular pair. Then we draw a parallel line.",
+    "steps": [
+     "Put a paper corner where the lines cross. A: it does not fit. B: they never cross.",
+     "C: it fits. A right angle. C is perpendicular.",
+     "Line D is straight up and down. Go 2 squares over at the top and at the bottom.",
+     "So the pair is C, and the new line is parallel to D."
+    ],
+    "why": "C has a square corner. The new line keeps the same gap from D.",
+    "say": [
+     "Square corner: C.",
+     "Same gap: parallel.",
+     "I draw straight up and down."
+    ],
+    "answer": "Pair C. The new line keeps the same gap from D.",
+    "boxes": [
+     "C"
+    ],
+    "keep": [
+     {
+      "k": "own",
+      "marks": [
+       [
+        "path",
+        "M70,86 H112 V44 H70 Z",
+        "g"
+       ],
+       [
+        "path",
+        "M398,86 L418.8,74 L430.8,94.8 L410,106.8 Z",
+        "b"
+       ]
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "path",
+        "M398,86 L418.8,74 L430.8,94.8 L410,106.8 Z",
+        "b"
+       ]
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "path",
+        "M398,86 L418.8,74 L430.8,94.8 L410,106.8 Z",
+        "b"
+       ],
+       [
+        "dot",
+        634,
+        6,
+        "r"
+       ],
+       [
+        "dot",
+        634,
+        166,
+        "r"
+       ]
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "path",
+        "M398,86 L418.8,74 L430.8,94.8 L410,106.8 Z",
+        "b"
+       ],
+       [
+        "line",
+        634,
+        6,
+        634,
+        166,
+        "r"
+       ]
+      ]
+     }
+    ],
+    "pic": {
+     "first": true,
+     "see": []
+    }
+   },
+   "line": "Finds C (square corner) and draws a line with the same gap as D.",
+   "materials": "1 paper corner, 1 ruler",
+   "show": [
+    "C"
+   ],
+   "draw": [
+    [
+     "path",
+     "M398,86 L418.8,74 L430.8,94.8 L410,106.8 Z",
+     "b"
+    ],
+    [
+     "line",
+     634,
+     6,
+     634,
+     166,
+     "r"
+    ]
+   ]
+  }
+ }
+}

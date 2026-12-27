@@ -1,0 +1,168 @@
+{
+ "id": "G3_Count_squares",
+ "module": "g3_count_squares",
+ "gap": "Exit question 2 (3 rows of 4) is the same rectangle as You Do 1.",
+ "new": {
+  "exit-1": {
+   "item": "dict(OLD, prompt=\"A rectangle has 3 rows of 7 squares. Find the area.\", a=\"21 squares\")",
+   "g": {
+    "intro": "In this problem there is no picture.",
+    "teach": "3 rows of 7 squares: 7, 14, 21.",
+    "how": [
+     "7 squares in a row.",
+     "3 rows: 7, 14, 21.",
+     "The area is 21 squares."
+    ],
+    "say": "*Equal rows*: / 3 rows of 7. | 7, 14, [21]. / The area is [21] squares.",
+    "tier": "Do 2 rows of 7 first: 14. Then add 1 more row.",
+    "watch": "Writing 10 (3 + 7). Response: “How many squares are in each row?”",
+    "concrete": [
+     "Make 3 rows of 7 square tiles.",
+     "Count in 7s, one row at a time."
+    ],
+    "visual": [
+     "Draw 3 rows of 7 squares.",
+     "Write 7 at the end of each row.",
+     "Add the rows."
+    ],
+    "words": "3 rows of 7 squares.",
+    "best": [
+     {
+      "k": "grid",
+      "cols": 7,
+      "rows": 3
+     },
+     {
+      "k": "areatiles",
+      "cols": 7,
+      "rows": 3
+     },
+     {
+      "k": "geoboard",
+      "size": 8,
+      "shapes": [
+       [
+        [
+         0,
+         0
+        ],
+        [
+         7,
+         0
+        ],
+        [
+         7,
+         3
+        ],
+        [
+         0,
+         3
+        ]
+       ]
+      ],
+      "show": [
+       "area",
+       "perimeter"
+      ]
+     }
+    ]
+   },
+   "g3": {
+    "say": "Do the exit ticket on your own.",
+    "ask": "What is 3 rows of 7 squares?",
+    "right": "1: 11 squares · 2: 21 squares",
+    "mistake": "Writes 10 for 2: adds 3 + 7."
+   },
+   "steps": {
+    "goal": "We find: the area of the rectangle.",
+    "steps": [
+     "The rectangle has 3 rows of 7 squares.",
+     "Count in 7s, one row at a time: 7, 14.",
+     "So the last row ends on 21. The area is 21 squares."
+    ],
+    "why": "Counting in 7s, one row at a time, counts every square.",
+    "say": [
+     "3 rows of 7.",
+     "Count in 7s.",
+     "The area is 21 squares."
+    ],
+    "answer": "The area is 21 squares.",
+    "keep": [
+     [
+      {
+       "k": "arr",
+       "r": 3,
+       "c": 7,
+       "as": "sq",
+       "on": 0
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "t",
+         "3 rows of 7",
+         "k",
+         30
+        ]
+       ]
+      }
+     ],
+     [
+      {
+       "k": "arr",
+       "r": 3,
+       "c": 7,
+       "as": "sq",
+       "on": 14
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "eq",
+         "7,  14,  [?]",
+         36
+        ]
+       ]
+      }
+     ],
+     [
+      {
+       "k": "arr",
+       "r": 3,
+       "c": 7,
+       "as": "sq",
+       "on": 21
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "eq",
+         "7,  14,  {b:21}",
+         36
+        ],
+        [
+         "eq",
+         "area = {b:21} squares",
+         36
+        ]
+       ]
+      }
+     ]
+    ],
+    "pic": {
+     "first": true,
+     "see": []
+    }
+   },
+   "line": "Uses equal rows: 21 squares.",
+   "materials": "21 square tiles",
+   "show": [
+    "11",
+    "21"
+   ]
+  }
+ }
+}

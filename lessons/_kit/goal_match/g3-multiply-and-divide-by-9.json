@@ -1,0 +1,183 @@
+{
+ "id": "G3_Multiply_and_divide_by_9",
+ "module": "g3_multiply_and_divide_by_9",
+ "gap": "The exit, We Do 2 and You Do 6 use the 10s fact (8 × 10 − 8). No I Do showed this way.",
+ "new": {
+  "ido-1": {
+   "item": "dict(OLD)",
+   "g": {
+    "intro": "In this problem we use a 10s fact. Then we write a fact family.",
+    "teach": "9 is 1 less than 10. 3 rows of 10 is 30. Take 1 from each row: 30 − 3 = 27.",
+    "how": [
+     "3 × 10 = 30.",
+     "Take away 1 from each of the 3 rows: 30 − 3 = 27.",
+     "Turn it: 9 × 3 = 27.",
+     "Divide: 27 ÷ 3 = 9 and 27 ÷ 9 = 3."
+    ],
+    "say": "9 is *1 less* than 10. / 3 × 10 = 30. / 30 − 3 = 27. | 3 × 9 = [27]. / [27] ÷ 3 = [9]. / [27] ÷ 9 = [3].",
+    "tier": "Give the first step: 3 × 10 = 30 is written. Student takes away 3.",
+    "watch": "Writing 29 (30 − 1). Response: “Take 1 from every row. How many rows?”",
+    "concrete": [
+     "Make 3 cube sticks of 10. That is 30.",
+     "Break 1 cube off each stick: 27 are left.",
+     "Share the 27 into 3 rows, then into 9 columns."
+    ],
+    "visual": [
+     "Point to the 3 rows of 9.",
+     "Draw 1 more dot on each row: 3 rows of 10.",
+     "Cross out the 3 extra dots: 30 − 3 = 27.",
+     "Write 2 × facts and 2 ÷ facts."
+    ],
+    "words": "9 is 1 less than 10. Take 1 from each group.",
+    "best": [
+     {
+      "k": "array",
+      "rows": 3,
+      "cols": 9,
+      "showTotal": true
+     },
+     {
+      "k": "countingstick",
+      "step": 9,
+      "ask": [
+       3
+      ]
+     },
+     {
+      "k": "multchart",
+      "col": 9,
+      "hit": [
+       3,
+       9
+      ]
+     }
+    ]
+   },
+   "g3": {
+    "say": "3 rows of 10 is 30. Each row has 1 less, so I take away 3.",
+    "ask": "3 × 10 is 30. How many do we take away?",
+    "right": "27; 27; 9; 3",
+    "mistake": "Writes 29: takes away 1, not 1 from each row."
+   },
+   "steps": {
+    "goal": "We find: the 4 facts in the fact family for the array.",
+    "steps": [
+     "Start with a 10s fact: 3 × 10 = 30.",
+     "9 is 1 less than 10. Take 1 from each row: 30 − 3 = 27.",
+     "So 3 × 9 = 27. Turn it: 9 × 3 = 27.",
+     "Divide undoes multiply: 27 ÷ 3 = 9, 27 ÷ 9 = 3.",
+     "So 3 × 9 = 27, 9 × 3 = 27, 27 ÷ 3 = 9, 27 ÷ 9 = 3."
+    ],
+    "why": "3 rows of 9 is 3 less than 3 rows of 10.",
+    "say": [
+     "3 × 10 = 30.",
+     "30 − 3 = 27.",
+     "27 ÷ 3 = 9.",
+     "27 ÷ 9 = 3."
+    ],
+    "answer": "3 × 9 = 27, 9 × 3 = 27, 27 ÷ 3 = 9, 27 ÷ 9 = 3.",
+    "keep": [
+     [
+      {
+       "k": "arr",
+       "r": 3,
+       "c": 10,
+       "h": 180
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "3 × 10 = 30"
+       ]
+      }
+     ],
+     [
+      {
+       "k": "arr",
+       "r": 3,
+       "c": 10,
+       "hc": [
+        9
+       ],
+       "h": 180
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "30 − 3 = 27"
+       ]
+      }
+     ],
+     [
+      {
+       "k": "arr",
+       "r": 9,
+       "c": 3,
+       "h": 230
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "3 × 9 = 27",
+        "9 × 3 = 27"
+       ]
+      }
+     ],
+     [
+      {
+       "k": "arr",
+       "r": 3,
+       "c": 9,
+       "h": 180
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "27 ÷ 3 = 9",
+        "27 ÷ 9 = 3"
+       ]
+      }
+     ],
+     [
+      {
+       "k": "arr",
+       "r": 3,
+       "c": 9,
+       "h": 140
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "eq",
+         "3 × 9 = {b:27}",
+         28
+        ],
+        [
+         "eq",
+         "9 × 3 = {b:27}",
+         28
+        ],
+        [
+         "eq",
+         "27 ÷ 3 = {b:9}",
+         28
+        ],
+        [
+         "eq",
+         "27 ÷ 9 = {b:3}",
+         28
+        ]
+       ]
+      }
+     ]
+    ],
+    "pic": {
+     "first": true,
+     "see": []
+    }
+   },
+   "materials": "30 cubes in 3 sticks of 10"
+  }
+ }
+}

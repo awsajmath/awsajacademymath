@@ -1,0 +1,220 @@
+{
+ "id": "G3_Efficient_subtraction",
+ "module": "g3_efficient_subtraction",
+ "gap": "Exit question 1 needs: subtract 2,000, then add 1 back. No I Do showed this way.",
+ "swap": [
+  [
+   "ido-1",
+   "wedo-2"
+  ]
+ ],
+ "new": {
+  "exit-0": {
+   "item": "dict(OLD)",
+   "g": {
+    "intro": "In this problem we subtract 1,999 in a quick way.",
+    "teach": "1,999 is 1 less than 2,000. Subtract 2,000. Then add 1 back.",
+    "how": [
+     "1,999 is close to 2,000.",
+     "2,907 − 2,000 = 907.",
+     "That is 1 too many. Add 1 back: 908."
+    ],
+    "say": "1,999 is 1 less / than *2,000*. / I add 1 back. | 2,907 − 2,000 = [907]. / 907 + 1 = [908].",
+    "tier": "Do 2,907 − 2,000 first. Then add 1.",
+    "watch": "Writing 906 (907 − 1). Response: “You took away 1 too many. Give 1 back.”",
+    "concrete": [
+     "Build 2,907 with place value counters.",
+     "Take away 2 thousands.",
+     "Put 1 one back. Count what you have."
+    ],
+    "visual": [
+     "Draw a number line from 2,907.",
+     "Jump back 2,000. Jump forward 1.",
+     "Write the number you land on."
+    ],
+    "words": "Take away 2,000. That is 1 too many. Give 1 back.",
+    "best": [
+     {
+      "k": "numberline",
+      "from": 900,
+      "to": 3000,
+      "step": 1000,
+      "labels": "all",
+      "jumps": [
+       [
+        2907,
+        908,
+        "−1999"
+       ]
+      ]
+     },
+     {
+      "k": "column",
+      "a": "2,907",
+      "b": "1,999",
+      "op": "-",
+      "mode": "steps"
+     },
+     {
+      "k": "base10",
+      "a": 2907,
+      "b": 1999,
+      "op": "-"
+     }
+    ]
+   },
+   "g3": {
+    "say": "Do the exit ticket on your own.",
+    "ask": "What is 2,907 − 2,000?",
+    "right": "1: 908 · 2: True: both are 1 less, so the difference is the same (1,276).",
+    "mistake": "Writes 906 for 1: takes 1 more away. It must go back."
+   },
+   "steps": {
+    "goal": "We find: 2,907 − 1,999 in a quick way.",
+    "steps": [
+     "1,999 is close to 2,000. It is 1 less.",
+     "Subtract 2,000: 2,907 − 2,000 = 907.",
+     "We took away 1 too many. Add 1 back: 907 + 1 = 908.",
+     "So 2,907 − 1,999 = 908."
+    ],
+    "why": "2,000 is 1 more than 1,999, so 1 goes back.",
+    "say": [
+     "1,999 is near 2,000.",
+     "I subtract 2,000.",
+     "I add 1 back: 908."
+    ],
+    "answer": "2,907 − 1,999 = 908.",
+    "keep": [
+     [
+      {
+       "k": "bar",
+       "rows": [
+        {
+         "lab": "",
+         "parts": [
+          [
+           1999,
+           "1,999",
+           "r"
+          ],
+          [
+           908,
+           "?",
+           "d"
+          ]
+         ],
+         "top": "2,907"
+        }
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "1,999 + 1 = 2,000"
+       ]
+      }
+     ],
+     [
+      {
+       "k": "bar",
+       "rows": [
+        {
+         "lab": "",
+         "parts": [
+          [
+           2000,
+           "2,000",
+           "b"
+          ],
+          [
+           907,
+           "907",
+           "g"
+          ]
+         ],
+         "top": "2,907"
+        }
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "2,907 − 2,000 = 907"
+       ]
+      }
+     ],
+     [
+      {
+       "k": "bar",
+       "rows": [
+        {
+         "lab": "",
+         "parts": [
+          [
+           2000,
+           "2,000",
+           "b"
+          ],
+          [
+           907,
+           "907",
+           "g"
+          ]
+         ],
+         "top": "2,907"
+        }
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "907 + 1 = 908"
+       ]
+      }
+     ],
+     [
+      {
+       "k": "bar",
+       "rows": [
+        {
+         "lab": "",
+         "parts": [
+          [
+           1999,
+           "1,999",
+           "r"
+          ],
+          [
+           908,
+           "908",
+           "g"
+          ]
+         ],
+         "top": "2,907"
+        }
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "2,907 − 1,999 = 908"
+       ]
+      }
+     ]
+    ],
+    "pic": {
+     "first": true,
+     "see": []
+    }
+   },
+   "line": "Subtracts 2,000, then adds 1 back: 908.",
+   "materials": "place value counters, 1 number line",
+   "show": [
+    "908"
+   ],
+   "pick": [
+    0
+   ]
+  }
+ }
+}

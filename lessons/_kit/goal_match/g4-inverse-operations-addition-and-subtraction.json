@@ -1,0 +1,11 @@
+{
+ "id": "G4_Inverse_operations_add_sub",
+ "module": "g4_inverse_operations_add_sub",
+ "gap": "The Exit asks for a missing part, but no You Do problem did. You Do 2 was only an addition.",
+ "swap": [
+  [
+   "youdo-3",
+   "youdo-2"
+  ]
+ ]
+}

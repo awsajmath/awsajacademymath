@@ -1,0 +1,196 @@
+{
+ "id": "G2_Tell_the_time_to_the_minute",
+ "module": "g2_tell_the_time_to_the_minute",
+ "gap": "The goal is minutes past and minutes to, but the Exit only asked for past.",
+ "new": {
+  "exit-0": {
+   "item": "dict(wide=True, prompt=\"Write the times.\", svg=labeled([clock(6, 18, r=105), clock(7, 49, r=105)], gap=30), work=AN(fr(\"A: {B} minutes\") + fr(\"past {B}\") + fr(\"B: {B} minutes\") + fr(\"to {B}\"), \"18\", \"6\", \"11\", \"8\"), a=\"A: 18 minutes past 6. B: 11 minutes to 8\")",
+   "g": {
+    "intro": "In this problem we read a “past” time and a “to” time.",
+    "teach": "A: count on from 15: 16, 17, 18. It is past 6. B: count back from 12: 5, 10, then 11. The next hour is 8.",
+    "how": [
+     "A: 5s to 15, then 16, 17, 18.",
+     "A: the short hand is past 6.",
+     "B: count back from 12: 5, 10, 11.",
+     "B: the next hour is 8."
+    ],
+    "say": "Clock A: 15, 16, 17, [18]. / It is [18] minutes *past* 6. | Clock B: 5, 10, [11]. / It is [11] minutes *to* [8].",
+    "tier": "Say the side first: past or to? Then count.",
+    "watch": "Writing 11 minutes to 7 for B. Response: “Which hour is next?”",
+    "concrete": [
+     "Set a geared clock to match clock A. Tap 15, 16, 17, 18.",
+     "Set it to match clock B.",
+     "Tap back from the hand to the 12: 11 marks."
+    ],
+    "visual": [
+     "Clock A: write 5, 10, 15 outside the clock. Count on in 1s.",
+     "Clock B: write 5, 10 going back from 12. Count 1 more.",
+     "Draw an arrow to the next hour, 8."
+    ],
+    "words": "Right side: past. Left side: to the next hour.",
+    "best": [
+     {
+      "k": "clock",
+      "time": "7:49",
+      "digital": false,
+      "hands": true
+     },
+     {
+      "k": "clock",
+      "time": "6:18",
+      "digital": false,
+      "hands": true
+     },
+     {
+      "k": "barmodel",
+      "mode": "partwhole",
+      "whole": 60,
+      "parts": [
+       49,
+       "?"
+      ],
+      "answer": 11,
+      "unit": "minutes"
+     }
+    ]
+   },
+   "g3": {
+    "say": "Show me what you learned today on your own.",
+    "ask": "What time is it on clock A? How many minutes to the next hour on clock B?",
+    "right": "A: 18 minutes past 6 · B: 11 minutes to 8",
+    "mistake": "Writes 11 minutes to 7 for B: names the hour just gone."
+   },
+   "steps": {
+    "goal": "We find: the time on clock A and the time on clock B.",
+    "steps": [
+     "Clock A: count in 5s from 12: 5, 10, 15. Then count on in 1s: 16, 17, 18.",
+     "The short hand is past 6. A is 18 minutes past 6.",
+     "Clock B: the long hand is on the “to” side. Count back from 12: 5, 10, then 11.",
+     "The short hand is going to 8.",
+     "So A is 18 minutes past 6 and B is 11 minutes to 8."
+    ],
+    "why": "A: the hand is after 12. B: the hand is before 12. Check: 49 + 11 = 60.",
+    "say": [
+     "A: 18 minutes past 6.",
+     "B: count back from 12.",
+     "11 minutes to 8."
+    ],
+    "answer": "A is 18 minutes past 6. B is 11 minutes to 8.",
+    "keep": [
+     {
+      "k": "gk",
+      "p": [
+       [
+        "clk",
+        6,
+        18,
+        {
+         "r": 120,
+         "a": [
+          0,
+          18
+         ]
+        }
+       ]
+      ]
+     },
+     [
+      {
+       "k": "gk",
+       "p": [
+        [
+         "clk",
+         6,
+         18,
+         {
+          "r": 120,
+          "a": [
+           0,
+           18
+          ]
+         }
+        ]
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "18 minutes past 6"
+       ]
+      }
+     ],
+     {
+      "k": "gk",
+      "p": [
+       [
+        "clk",
+        7,
+        49,
+        {
+         "r": 120,
+         "a": [
+          49,
+          60
+         ]
+        }
+       ]
+      ]
+     },
+     {
+      "k": "gk",
+      "p": [
+       [
+        "clk",
+        7,
+        49,
+        {
+         "r": 120,
+         "a": [
+          49,
+          60
+         ],
+         "lab": "going to 8"
+        }
+       ]
+      ]
+     },
+     {
+      "k": "gk",
+      "p": [
+       [
+        "row",
+        [
+         "clk",
+         6,
+         18,
+         {
+          "r": 85,
+          "lab": "18 past 6"
+         }
+        ],
+        [
+         "clk",
+         7,
+         49,
+         {
+          "r": 85,
+          "lab": "11 to 8"
+         }
+        ],
+        {
+         "gap": 30
+        }
+       ]
+      ]
+     }
+    ],
+    "pic": {
+     "first": true,
+     "see": []
+    }
+   },
+   "materials": "1 geared clock",
+   "line": "Reads past (18 past 6) and to (11 to 8)."
+  }
+ }
+}

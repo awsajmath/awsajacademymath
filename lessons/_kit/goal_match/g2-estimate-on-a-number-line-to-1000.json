@@ -1,0 +1,192 @@
+{
+ "id": "G2_Estimate_on_a_number_line_to_1000",
+ "module": "g2_estimate_number_line_to_1000",
+ "gap": "The Exit printed halfway and the arrow. Students did not find halfway or place a number.",
+ "new": {
+  "exit-0": {
+   "item": "dict(prompt=\"Find halfway. Draw an arrow to 934.\", svg=nl(900, 1000, 1, labels='ends', red=[950], draw=True, room=44, **H), work=AN(frame(f'Halfway is {BOX}'), \"950\"), a=\"Halfway is 950. The arrow goes a little before 950.\")",
+   "g": {
+    "intro": "In this problem we find halfway from 900 to 1,000. Then we draw an arrow to 934.",
+    "teach": "Halfway is 950. 934 is less than 950, so it goes a little before halfway.",
+    "how": [
+     "Find halfway: half of 100 is 50, so 950.",
+     "934 is less than 950.",
+     "Draw the arrow a little before the red mark."
+    ],
+    "say": "I find *halfway* first. / Halfway is [950]. | 934 is [less] than 950. / It goes just before halfway.",
+    "tier": "Use 0 to 100 first: halfway is 50. Where is 34?",
+    "watch": "Drawing the arrow close to 1,000. Response: “Is 934 more or less than halfway?”",
+    "concrete": [
+     "Write 900 and 1,000 at the ends of a paper strip.",
+     "Fold it in half: 950.",
+     "Put a counter a little before the fold: 934."
+    ],
+    "visual": [
+     "Point to the red mark. Write 950.",
+     "Point to the left side: less than 950.",
+     "Draw the arrow a little left of the red mark."
+    ],
+    "words": "Find halfway first. Is 934 more or less?",
+    "best": [
+     {
+      "k": "estimateline",
+      "from": 900,
+      "to": 1000,
+      "n": 934,
+      "half": true,
+      "ticks": "none"
+     },
+     {
+      "k": "numberline",
+      "from": 900,
+      "to": 1000,
+      "step": 10,
+      "labels": [
+       900,
+       950,
+       1000
+      ],
+      "marks": [
+       934,
+       950
+      ]
+     },
+     {
+      "k": "countingstick",
+      "step": 10,
+      "from": 900
+     }
+    ]
+   },
+   "g3": {
+    "say": "Work alone, then check how you feel.",
+    "ask": "What is halfway? Is 934 before or after it?",
+    "right": "Halfway is 950. The arrow is a little before 950.",
+    "mistake": "Draws the arrow near 1,000: thinks 934 is big."
+   },
+   "steps": {
+    "goal": "We find: halfway, and where 934 goes.",
+    "steps": [
+     "The line goes from 900 to 1,000.",
+     "Half of 100 is 50. Halfway is 950.",
+     "934 is less than 950. It goes before halfway.",
+     "950 − 934 = 16. It is a little before halfway.",
+     "So halfway is 950. Draw the arrow a little before 950."
+    ],
+    "why": "934 is only 16 less than halfway.",
+    "say": [
+     "Halfway is 950.",
+     "934 is less than 950.",
+     "Draw it just before halfway."
+    ],
+    "answer": "Halfway is 950. The arrow to 934 goes a little before 950.",
+    "keep": [
+     {
+      "k": "line",
+      "lo": 900,
+      "hi": 1000,
+      "step": 50,
+      "lab": "ends",
+      "ring": [
+       900,
+       1000
+      ]
+     },
+     {
+      "k": "line",
+      "lo": 900,
+      "hi": 1000,
+      "step": 50,
+      "lab": [
+       900,
+       950,
+       1000
+      ],
+      "half": 950
+     },
+     {
+      "k": "line",
+      "lo": 900,
+      "hi": 1000,
+      "step": 50,
+      "lab": [
+       900,
+       950,
+       1000
+      ],
+      "half": 950,
+      "shade": [
+       [
+        900,
+        950,
+        "y"
+       ]
+      ]
+     },
+     {
+      "k": "line",
+      "lo": 900,
+      "hi": 1000,
+      "step": 50,
+      "lab": [
+       900,
+       950,
+       1000
+      ],
+      "half": 950,
+      "jumps": [
+       [
+        934,
+        950,
+        "16"
+       ]
+      ]
+     },
+     {
+      "k": "line",
+      "lo": 900,
+      "hi": 1000,
+      "step": 50,
+      "lab": [
+       900,
+       950,
+       1000
+      ],
+      "half": 950,
+      "pts": [
+       [
+        934,
+        "934",
+        "r"
+       ]
+      ]
+     }
+    ],
+    "pic": {
+     "first": true,
+     "see": []
+    }
+   },
+   "draw": [
+    [
+     "arrow",
+     151.5,
+     14,
+     151.5,
+     52,
+     "r"
+    ],
+    [
+     "t",
+     117.5,
+     30,
+     "934",
+     "r",
+     24
+    ]
+   ],
+   "line": "Finds halfway and places a number near it.",
+   "materials": "1 paper strip, 1 counter"
+  }
+ }
+}

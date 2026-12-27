@@ -1,0 +1,385 @@
+{
+ "id": "G3_Subtract_from_whole_amounts",
+ "module": "g3_subtract_from_whole_amounts",
+ "gap": "We Do 4 finds a missing fraction by counting back on a line. No I Do shows it and it is not the goal. The same kind of problem is in Extra Practice.",
+ "new": {
+  "wedo-3": {
+   "item": "dict(prompt=\"Find 5 − 3/4.\", svg=E(\"5\", MINUS, (3, 4), \"=\", M(None, None, 4)), work=in_whole(4, \"fourths\", 5), a=\"5 = 20/4. 5 − 3/4 = 4 1/4\", notes=\"ASK: How many fourths are in 1 whole? In 5 wholes? (20.) Which wholes change? Only 1. Partners say: 4 wholes stay. 4 fourths take 3 fourths is 1 fourth.\")",
+   "g": {
+    "intro": "In this problem we take 3 fourths from 5.",
+    "teach": "Break only 1 whole into fourths. The other 4 wholes stay.",
+    "how": [
+     "5 wholes = 20 fourths.",
+     "Take 3 fourths from 1 whole: 1 fourth is left.",
+     "4 wholes stay. Write 4 and 1 fourth."
+    ],
+    "say": "5 wholes = [20] fourths. | I break *1 whole*. / 4 wholes stay. | 5 − 3 fourths / = [4 and 1 fourth].",
+    "tier": "Smaller: 1 − 3 fourths first. Then 2 − 3 fourths.",
+    "watch": "Writing 5 and 1 fourth. Response: “You broke 1 whole. How many full wholes are left?”",
+    "concrete": [
+     "Lay out 5 whole strips.",
+     "Change 1 whole strip for 4 fourths.",
+     "Take away 3 fourths. Count what is left."
+    ],
+    "visual": [
+     "Draw 5 bars.",
+     "Split the last bar into fourths. Cross out 3.",
+     "Count 4 full bars and 1 fourth."
+    ],
+    "words": "Which wholes do not change? How many fourths are left?",
+    "best": [
+     {
+      "k": "fractionbar",
+      "den": 4,
+      "shaded": 20,
+      "bars": 5
+     },
+     {
+      "k": "fractioncircles",
+      "den": 4,
+      "shaded": 20
+     },
+     {
+      "k": "numberline",
+      "from": 4,
+      "to": 5,
+      "den": 4
+     }
+    ]
+   },
+   "g3": {
+    "say": "Break only 1 whole. The other 4 wholes stay.",
+    "ask": "How many fourths are in 5 wholes?",
+    "right": "5 = 20/4. 5 − 3/4 = 4 1/4",
+    "mistake": "Writes 5 and 1 fourth: does not count the whole that was broken."
+   },
+   "steps": {
+    "goal": "We find: 5 − 3/4.",
+    "steps": [
+     "Draw 5 bars for 5 wholes. Split each bar into 4 equal parts: 20 fourths.",
+     "Each whole is 4/4. Cross out 3/4, from the end.",
+     "Count the full bars that are not crossed out: 4.",
+     "Count the other parts that are not crossed out: 1 fourth.",
+     "So 5 − 3/4 = 4 1/4."
+    ],
+    "why": "1 whole is 4 fourths. We can take fourths away from it.",
+    "say": [
+     "1 whole is 4 fourths.",
+     "Cross out 3 fourths.",
+     "Count what is left."
+    ],
+    "answer": "5 − 3/4 = 4 1/4.",
+    "pic": {
+     "first": true,
+     "see": []
+    },
+    "keep": [
+     [
+      {
+       "k": "bar",
+       "rows": [
+        {
+         "parts": [
+          [
+           1,
+           "4/4",
+           "b"
+          ],
+          [
+           1,
+           "4/4",
+           "b"
+          ],
+          [
+           1,
+           "4/4",
+           "b"
+          ],
+          [
+           1,
+           "4/4",
+           "b"
+          ],
+          [
+           1,
+           "4/4",
+           "b"
+          ]
+         ],
+         "top": "5 wholes"
+        }
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "5 = 20/4"
+       ]
+      }
+     ],
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "parts": [
+         [
+          1,
+          "4/4",
+          "b"
+         ],
+         [
+          1,
+          "4/4",
+          "b"
+         ],
+         [
+          1,
+          "4/4",
+          "b"
+         ],
+         [
+          1,
+          "4/4",
+          "b"
+         ],
+         [
+          0.25,
+          "1/4",
+          "g"
+         ],
+         [
+          0.25,
+          "1/4",
+          "g",
+          "x"
+         ],
+         [
+          0.25,
+          "1/4",
+          "g",
+          "x"
+         ],
+         [
+          0.25,
+          "1/4",
+          "g",
+          "x"
+         ]
+        ],
+        "top": "5 wholes"
+       }
+      ]
+     },
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "parts": [
+         [
+          1,
+          "4/4",
+          "b"
+         ],
+         [
+          1,
+          "4/4",
+          "b"
+         ],
+         [
+          1,
+          "4/4",
+          "b"
+         ],
+         [
+          1,
+          "4/4",
+          "b"
+         ],
+         [
+          0.25,
+          "1/4",
+          "g"
+         ],
+         [
+          0.25,
+          "1/4",
+          "g",
+          "x"
+         ],
+         [
+          0.25,
+          "1/4",
+          "g",
+          "x"
+         ],
+         [
+          0.25,
+          "1/4",
+          "g",
+          "x"
+         ]
+        ],
+        "under": [
+         [
+          0,
+          3,
+          "4 wholes"
+         ]
+        ]
+       }
+      ]
+     },
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "parts": [
+         [
+          1,
+          "4/4",
+          "b"
+         ],
+         [
+          1,
+          "4/4",
+          "b"
+         ],
+         [
+          1,
+          "4/4",
+          "b"
+         ],
+         [
+          1,
+          "4/4",
+          "b"
+         ],
+         [
+          0.25,
+          "1/4",
+          "g"
+         ],
+         [
+          0.25,
+          "1/4",
+          "g",
+          "x"
+         ],
+         [
+          0.25,
+          "1/4",
+          "g",
+          "x"
+         ],
+         [
+          0.25,
+          "1/4",
+          "g",
+          "x"
+         ]
+        ],
+        "under": [
+         [
+          0,
+          3,
+          "4 wholes"
+         ],
+         [
+          4,
+          4,
+          "1/4"
+         ]
+        ]
+       }
+      ]
+     },
+     [
+      {
+       "k": "bar",
+       "rows": [
+        {
+         "parts": [
+          [
+           1,
+           "4/4",
+           "b"
+          ],
+          [
+           1,
+           "4/4",
+           "b"
+          ],
+          [
+           1,
+           "4/4",
+           "b"
+          ],
+          [
+           1,
+           "4/4",
+           "b"
+          ],
+          [
+           0.25,
+           "1/4",
+           "g"
+          ],
+          [
+           0.25,
+           "1/4",
+           "g",
+           "x"
+          ],
+          [
+           0.25,
+           "1/4",
+           "g",
+           "x"
+          ],
+          [
+           0.25,
+           "1/4",
+           "g",
+           "x"
+          ]
+         ],
+         "under": [
+          [
+           0,
+           3,
+           "4 wholes"
+          ],
+          [
+           4,
+           4,
+           "1/4"
+          ]
+         ]
+        }
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "5 − 3/4 = 4 1/4"
+       ]
+      }
+     ]
+    ]
+   },
+   "materials": "5 whole strips, 4 fourths",
+   "show": {
+    "v": [
+     "",
+     "",
+     ""
+    ],
+    "at": {
+     "0": "4",
+     "1": "1",
+     "2": "20"
+    }
+   }
+  }
+ }
+}

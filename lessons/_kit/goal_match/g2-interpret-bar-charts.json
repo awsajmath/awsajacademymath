@@ -1,0 +1,426 @@
+{
+ "id": "G2_Interpret_bar_charts",
+ "module": "g2_interpret_bar_charts",
+ "gap": "The goal says check the scale first. The I Do and the Exit only had a scale in 1s.",
+ "new": {
+  "ido-1": {
+   "item": "dict(OLD, prompt=\"Check the scale. How many more children come by car than by bus?\", svg=_ch(([\"car\", \"bus\", \"walk\"], [8, 5, 2]), 2, 10, ylab=\"children\", title=\"How we come to school\"), work=fr(\"The scale goes up in {B}s.\") + fr(\"{B} − {B} = {B}\"), a=\"The scale goes up in 2s. 8 − 5 = 3 more\")",
+   "g": {
+    "intro": "In this problem we check the scale. Then we compare 2 bars.",
+    "teach": "The scale goes up in 2s. A bar that stops halfway between 4 and 6 is 5.",
+    "how": [
+     "Scale: 0, 2, 4, 6: it goes up in 2s.",
+     "Car is level with 8.",
+     "Bus is halfway between 4 and 6: 5.",
+     "8 − 5 = 3 more."
+    ],
+    "say": "The *scale* / goes up in [2s]. / Bus is halfway: 5. | 8 − 5 = [3] more.",
+    "tier": "Smaller: read the car bar only: 8. Then find halfway between 4 and 6 on a number line.",
+    "watch": "Reading bus as 4 or 6. Response: “Halfway between 4 and 6 is …?”",
+    "concrete": [
+     "Build a car tower of 8 cubes.",
+     "Build a bus tower of 5 cubes.",
+     "Stand them side by side. Count the extra: 3."
+    ],
+    "visual": [
+     "Point up the scale: 0, 2, 4, 6, 8, 10.",
+     "Lay a ruler across from the top of each bar.",
+     "Write 8 and 5 over the bars."
+    ],
+    "words": "Check the scale first. Halfway between 4 and 6 is 5.",
+    "best": [
+     {
+      "k": "barchart",
+      "cats": [
+       "car",
+       "bus",
+       "walk"
+      ],
+      "vals": [
+       8,
+       5,
+       2
+      ],
+      "step": 2,
+      "max": 10,
+      "title": "How we come to school",
+      "axis": "children"
+     },
+     {
+      "k": "barmodel",
+      "mode": "compare",
+      "bars": [
+       {
+        "label": "car",
+        "value": 8
+       },
+       {
+        "label": "bus",
+        "value": 5
+       }
+      ],
+      "diff": "?",
+      "unit": "children"
+     },
+     {
+      "k": "numberline",
+      "from": 0,
+      "to": 10,
+      "step": 1,
+      "labels": "all",
+      "marks": [
+       5,
+       8
+      ]
+     }
+    ]
+   },
+   "g3": {
+    "say": "I check the scale first, every time.",
+    "ask": "What does the scale go up in?",
+    "right": "Goes up in 2s; 8 − 5 = 3 more",
+    "mistake": "Reads bus as 4: the bar stops halfway between 4 and 6."
+   },
+   "steps": {
+    "goal": "We find: how many more children come by car than by bus.",
+    "steps": [
+     "Check the scale: 0, 2, 4, 6. It goes up in 2s.",
+     "Car: the top is level with 8.",
+     "Bus: the top is halfway between 4 and 6. That is 5.",
+     "How many more? Subtract: 8 − 5.",
+     "So 8 − 5 = 3. 3 more children come by car."
+    ],
+    "why": "The numbers go up in 2s, so halfway between 4 and 6 is 5.",
+    "say": [
+     "The scale goes up in 2s.",
+     "Car is 8. Bus is 5.",
+     "8 − 5 = 3 more."
+    ],
+    "answer": "The scale goes up in 2s. 8 − 5 = 3 more.",
+    "keep": [
+     {
+      "k": "own",
+      "marks": [
+       [
+        "ring",
+        46,
+        30,
+        42,
+        298,
+        "r"
+       ]
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "arrow",
+        120,
+        98.8,
+        92,
+        98.8,
+        "r"
+       ],
+       [
+        "t",
+        162,
+        125,
+        "8",
+        "w",
+        30
+       ]
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "arrow",
+        256,
+        178,
+        92,
+        178,
+        "r"
+       ],
+       [
+        "t",
+        162,
+        125,
+        "8",
+        "w",
+        30
+       ],
+       [
+        "t",
+        299,
+        205,
+        "5",
+        "k",
+        30
+       ]
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "t",
+        162,
+        125,
+        "8",
+        "w",
+        30
+       ],
+       [
+        "t",
+        299,
+        205,
+        "5",
+        "k",
+        30
+       ],
+       [
+        "line",
+        120,
+        178,
+        342,
+        178,
+        "r"
+       ],
+       [
+        "ring",
+        116,
+        96,
+        93,
+        82,
+        "r"
+       ]
+      ]
+     },
+     [
+      {
+       "k": "own",
+       "marks": [
+        [
+         "t",
+         162,
+         125,
+         "8",
+         "w",
+         30
+        ],
+        [
+         "t",
+         299,
+         205,
+         "5",
+         "k",
+         30
+        ],
+        [
+         "ring",
+         116,
+         96,
+         93,
+         82,
+         "r"
+        ]
+       ],
+       "h": 300
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "8 − 5 = 3"
+       ]
+      }
+     ]
+    ],
+    "pic": {
+     "first": true,
+     "see": []
+    },
+    "boxes": [
+     "2",
+     "8",
+     "5",
+     "3"
+    ]
+   },
+   "show": [
+    "2",
+    "8",
+    "5",
+    "3"
+   ]
+  },
+  "exit-0": {
+   "item": "dict(wide=True, prompt=\"Check the scale. How many points did Ali get?\", svg=_ch(([\"Saad\", \"Ali\", \"Talal\"], [8, 11, 6]), 2, 12, ylab=\"points\", title=\"Points in a game\"), work=fr(\"The scale goes up in {B}s.\") + fr(\"Ali got {B} points.\"), a=\"The scale goes up in 2s. Ali got 11 points.\")",
+   "g": {
+    "intro": "In this problem we check the scale and read 1 bar.",
+    "teach": "The scale goes up in 2s. The Ali bar stops halfway between 10 and 12: 11.",
+    "how": [
+     "Read the scale: 0, 2, 4, 6.",
+     "Find the top of the Ali bar.",
+     "Halfway between 10 and 12 is 11."
+    ],
+    "say": "The *scale* / goes up in [2s]. | Halfway between / 10 and 12 is 11. / Ali got [11] points.",
+    "tier": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+    "watch": "Writing 10 or 12. Note it; reteach halfway on a number line.",
+    "concrete": [
+     "Lay a ruler across from the top of the Ali bar.",
+     "Build a tower of 10 and a tower of 12.",
+     "A tower of 11 is halfway."
+    ],
+    "visual": [
+     "Point up the scale: 0, 2, 4.",
+     "Draw a line from the top of the Ali bar to the scale.",
+     "Write 11 halfway between 10 and 12."
+    ],
+    "words": "Check the scale first. Then go across.",
+    "best": [
+     {
+      "k": "barchart",
+      "cats": [
+       "Saad",
+       "Ali",
+       "Talal"
+      ],
+      "vals": [
+       8,
+       11,
+       6
+      ],
+      "step": 2,
+      "max": 12,
+      "title": "Points in a game",
+      "axis": "points"
+     },
+     {
+      "k": "numberline",
+      "from": 0,
+      "to": 12,
+      "step": 1,
+      "labels": "all",
+      "marks": [
+       11
+      ]
+     },
+     {
+      "k": "numbertrack",
+      "from": 0,
+      "to": 12,
+      "label": "Count in 2s"
+     }
+    ]
+   },
+   "g3": {
+    "say": "Work alone, then check how you feel.",
+    "ask": "What does the scale go up in?",
+    "right": "2s; 11 points",
+    "mistake": "Writes 10: goes to a number on the scale, not halfway."
+   },
+   "steps": {
+    "goal": "We find: how many points Ali got.",
+    "steps": [
+     "Check the scale: 0, 2, 4, 6. It goes up in 2s.",
+     "Find the top of the Ali bar. Look across to the scale.",
+     "It is halfway between 10 and 12.",
+     "So Ali got 11 points."
+    ],
+    "why": "10, 11, 12: the number halfway between 10 and 12 is 11.",
+    "say": [
+     "The scale goes up in 2s.",
+     "Halfway between 10 and 12.",
+     "Ali got 11 points."
+    ],
+    "answer": "The scale goes up in 2s. Ali got 11 points.",
+    "keep": [
+     {
+      "k": "own",
+      "marks": [
+       [
+        "ring",
+        46,
+        30,
+        42,
+        298,
+        "r"
+       ]
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "arrow",
+        257,
+        68,
+        92,
+        68,
+        "r"
+       ]
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "arrow",
+        257,
+        68,
+        92,
+        68,
+        "r"
+       ],
+       [
+        "ring",
+        47,
+        28,
+        42,
+        76,
+        "r"
+       ]
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "arrow",
+        257,
+        68,
+        92,
+        68,
+        "r"
+       ],
+       [
+        "t",
+        299,
+        98,
+        "11",
+        "k",
+        32
+       ]
+      ]
+     }
+    ],
+    "pic": {
+     "first": true,
+     "see": []
+    },
+    "boxes": [
+     "2",
+     "11"
+    ]
+   },
+   "line": "Checks the scale (2s) and reads halfway: 11.",
+   "materials": "1 ruler, 12 cubes",
+   "show": [
+    "2",
+    "11"
+   ]
+  }
+ }
+}

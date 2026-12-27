@@ -1,0 +1,578 @@
+{
+ "id": "G2_Make_3D_shapes",
+ "module": "g2_make_3d_shapes",
+ "gap": "The goal says faces, but no problem counted faces.",
+ "new": {
+  "ido-2": {
+   "item": "dict(OLD, prompt=\"Count the faces, the edges and the vertices.\", svg=solid(\"cuboid\", 190), work=fr(\"{B} faces\") + fr(\"{B} edges\") + fr(\"{B} vertices\"), a=\"6 faces; 12 edges; 8 vertices\")",
+   "g": {
+    "intro": "In this problem we count faces, edges and vertices.",
+    "teach": "A face is flat. An edge is a line where 2 faces meet. A vertex is a corner. Count the hidden ones too.",
+    "how": [
+     "Faces: 3 we see and 3 hidden: 6.",
+     "Edges: 4 top, 4 bottom, 4 standing: 12.",
+     "Vertices: 4 top, 4 bottom: 8."
+    ],
+    "say": "A *face* is flat. / An *edge* is a line. / A *vertex* is a corner. | [6] faces, [12] edges, / [8] vertices.",
+    "tier": "Fewer: count only the faces first. Put a sticker on each face of a real box.",
+    "watch": "Writing 3 faces. Response: “Turn the box. Are there more faces at the back?”",
+    "concrete": [
+     "Hold a real box.",
+     "Put 1 sticker on each face. Count: 6.",
+     "Slide a finger along each edge. Touch each vertex."
+    ],
+    "visual": [
+     "Point to the 3 faces you see. Then say the 3 hidden faces.",
+     "Trace each edge, the dashed ones too.",
+     "Dot each vertex."
+    ],
+    "words": "Flat is a face. A line is an edge. A corner is a vertex.",
+    "best": [
+     {
+      "k": "shapes3d",
+      "shape": "cuboid",
+      "show": [
+       "faces",
+       "edges",
+       "vertices"
+      ]
+     },
+     {
+      "k": "nets",
+      "shape": "cuboid"
+     },
+     {
+      "k": "datatable",
+      "cols": [
+       "How many"
+      ],
+      "rows": [
+       "faces",
+       "edges",
+       "vertices"
+      ],
+      "data": [
+       [
+        "6"
+       ],
+       [
+        "12"
+       ],
+       [
+        "8"
+       ]
+      ]
+     }
+    ]
+   },
+   "g3": {
+    "say": "A face is flat, like the side of a box.",
+    "ask": "How many faces are hidden?",
+    "right": "6 faces, 12 edges, 8 vertices",
+    "mistake": "Writes 3 faces: counts only the faces we can see."
+   },
+   "steps": {
+    "goal": "We find: how many faces, edges and vertices.",
+    "steps": [
+     "Faces are flat. We see 3 faces.",
+     "3 more faces are hidden. 3 + 3 = 6 faces.",
+     "Edges: 4 on top, 4 on the bottom, 4 standing. That is 12.",
+     "Vertices: 4 on top and 4 on the bottom. That is 8.",
+     "So it has 6 faces, 12 edges and 8 vertices."
+    ],
+    "why": "We count the hidden parts too, because they are part of the shape.",
+    "say": [
+     "3 faces we see, 3 hidden.",
+     "4 + 4 + 4 = 12 edges.",
+     "4 + 4 = 8 vertices."
+    ],
+    "answer": "6 faces, 12 edges and 8 vertices.",
+    "keep": [
+     {
+      "k": "own",
+      "marks": [
+       [
+        "t",
+        109,
+        46,
+        "1",
+        "k",
+        26
+       ],
+       [
+        "t",
+        87,
+        104,
+        "2",
+        "k",
+        26
+       ],
+       [
+        "t",
+        182,
+        100,
+        "3",
+        "k",
+        26
+       ]
+      ]
+     },
+     [
+      {
+       "k": "own",
+       "marks": [
+        [
+         "t",
+         109,
+         46,
+         "1",
+         "k",
+         26
+        ],
+        [
+         "t",
+         87,
+         104,
+         "2",
+         "k",
+         26
+        ],
+        [
+         "t",
+         182,
+         100,
+         "3",
+         "k",
+         26
+        ]
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "3 + 3 = 6 faces"
+       ]
+      }
+     ],
+     [
+      {
+       "k": "own",
+       "marks": [
+        [
+         "line",
+         57.5,
+         14,
+         204,
+         43.2,
+         "r"
+        ],
+        [
+         "line",
+         204,
+         43.2,
+         160.5,
+         73.8,
+         "r"
+        ],
+        [
+         "line",
+         160.5,
+         73.8,
+         14,
+         44.7,
+         "r"
+        ],
+        [
+         "line",
+         14,
+         44.7,
+         57.5,
+         14,
+         "r"
+        ],
+        [
+         "line",
+         57.5,
+         86.4,
+         204,
+         115.6,
+         "b"
+        ],
+        [
+         "line",
+         204,
+         115.6,
+         160.5,
+         146.2,
+         "b"
+        ],
+        [
+         "line",
+         160.5,
+         146.2,
+         14,
+         117,
+         "b"
+        ],
+        [
+         "line",
+         14,
+         117,
+         57.5,
+         86.4,
+         "b"
+        ],
+        [
+         "line",
+         57.5,
+         14,
+         57.5,
+         86.4,
+         "g"
+        ],
+        [
+         "line",
+         204,
+         43.2,
+         204,
+         115.6,
+         "g"
+        ],
+        [
+         "line",
+         160.5,
+         73.8,
+         160.5,
+         146.2,
+         "g"
+        ],
+        [
+         "line",
+         14,
+         44.7,
+         14,
+         117,
+         "g"
+        ]
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "4 + 4 + 4 = 12 edges"
+       ]
+      }
+     ],
+     [
+      {
+       "k": "own",
+       "marks": [
+        [
+         "dot",
+         57.5,
+         14,
+         "r"
+        ],
+        [
+         "dot",
+         204,
+         43.2,
+         "r"
+        ],
+        [
+         "dot",
+         160.5,
+         73.8,
+         "r"
+        ],
+        [
+         "dot",
+         14,
+         44.7,
+         "r"
+        ],
+        [
+         "dot",
+         57.5,
+         86.4,
+         "r"
+        ],
+        [
+         "dot",
+         204,
+         115.6,
+         "r"
+        ],
+        [
+         "dot",
+         160.5,
+         146.2,
+         "r"
+        ],
+        [
+         "dot",
+         14,
+         117,
+         "r"
+        ]
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "4 + 4 = 8 vertices"
+       ]
+      }
+     ],
+     [
+      {
+       "k": "own",
+       "marks": []
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "6 faces, 12 edges",
+        "8 vertices"
+       ]
+      }
+     ]
+    ],
+    "pic": {
+     "first": true,
+     "see": []
+    }
+   }
+  },
+  "wedo-1": {
+   "item": "dict(OLD, prompt=\"Count the faces and the vertices.\", svg=solid(\"pyramid\", 170), work=fr(\"{B} faces\") + fr(\"{B} vertices\"), a=\"5 faces; 5 vertices\")",
+   "g": {
+    "intro": "In this problem we count the faces and vertices of a pyramid.",
+    "teach": "1 square face at the bottom and 4 triangle faces: 5 faces. 4 corners at the bottom and 1 at the top: 5 vertices.",
+    "how": [
+     "Bottom face: 1 square.",
+     "Faces going up: 4 triangles. 1 + 4 = 5.",
+     "Vertices: 4 at the bottom, 1 at the top: 5."
+    ],
+    "say": "1 square *face*, / 4 triangle *faces*. | [5] faces. / [5] vertices.",
+    "tier": "Smaller: count the triangles only: 4. Then turn the pyramid over and add the square.",
+    "watch": "Writing 4 faces. Response: “Look under the pyramid. Is there 1 more face?”",
+    "concrete": [
+     "Hold a pyramid.",
+     "Put 1 sticker on each face. Count: 5.",
+     "Touch each vertex. Count: 5."
+    ],
+    "visual": [
+     "Point to each triangle face, the hidden ones too.",
+     "Point to the square face at the bottom.",
+     "Dot each vertex."
+    ],
+    "words": "Look under it too. The bottom is a face.",
+    "best": [
+     {
+      "k": "shapes3d",
+      "shape": "square pyramid",
+      "show": [
+       "faces",
+       "vertices"
+      ]
+     },
+     {
+      "k": "nets",
+      "shape": "square pyramid"
+     },
+     {
+      "k": "partwhole",
+      "whole": "?",
+      "parts": [
+       1,
+       4
+      ],
+      "answer": 5
+     }
+    ]
+   },
+   "g3": {
+    "say": "Count with your partner: 1 counts faces, 1 counts vertices.",
+    "ask": "Did you count the face at the bottom?",
+    "right": "5 faces and 5 vertices",
+    "mistake": "Writes 4 faces: forgets the square at the bottom."
+   },
+   "steps": {
+    "goal": "We find: how many faces and how many vertices.",
+    "steps": [
+     "Look at the faces. The bottom face is 1 square.",
+     "4 triangle faces go up to the top.",
+     "1 + 4 = 5 faces.",
+     "Vertices: 4 at the bottom and 1 at the top.",
+     "So it has 5 faces and 5 vertices."
+    ],
+    "why": "The bottom is a face too, so we count it.",
+    "say": [
+     "1 square and 4 triangles.",
+     "5 faces.",
+     "4 + 1 = 5 vertices."
+    ],
+    "answer": "5 faces and 5 vertices."
+   }
+  },
+  "exit-1": {
+   "item": "dict(wide=True, prompt=\"How many faces does a triangular prism have?\", svg=solid(\"prism\", 170), work=fr(\"{B} faces\"), a=\"5 faces\")",
+   "g": {
+    "intro": "In this problem we count the faces of a triangular prism.",
+    "teach": "2 triangle faces and 3 rectangle faces: 5 faces.",
+    "how": [
+     "Count the triangles: front and back.",
+     "Count the rectangles: 3.",
+     "Add: 2 + 3 = 5."
+    ],
+    "say": "A *face* is flat. / 2 triangles, / 3 rectangles. | [5] faces.",
+    "tier": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+    "watch": "Writing 2 (only the faces we see). Note it.",
+    "concrete": [
+     "Hold a triangular prism.",
+     "Put 1 sticker on each face.",
+     "Count the stickers."
+    ],
+    "visual": [
+     "Point to the 2 triangles, front and back.",
+     "Point to the 3 rectangles.",
+     "Count the hidden faces too."
+    ],
+    "words": "Count the flat faces. Count the hidden ones too.",
+    "best": [
+     {
+      "k": "shapes3d",
+      "shape": "triangular prism",
+      "show": [
+       "faces"
+      ]
+     },
+     {
+      "k": "nets",
+      "shape": "triangular prism"
+     },
+     {
+      "k": "partwhole",
+      "whole": "?",
+      "parts": [
+       2,
+       3
+      ],
+      "answer": 5
+     }
+    ]
+   },
+   "g3": {
+    "say": "Work alone, then check how you feel.",
+    "ask": "How many faces are hidden on the prism?",
+    "right": "1: 8 straws; 5 clay balls · 2: 5 faces",
+    "mistake": "2: writes 2 faces: counts only the faces we can see."
+   },
+   "steps": {
+    "goal": "We find: how many faces a triangular prism has.",
+    "steps": [
+     "Count the triangle faces: 1 in front, 1 at the back.",
+     "Count the rectangle faces. 3 rectangles join the triangles.",
+     "Add the faces: 2 + 3.",
+     "So a triangular prism has 5 faces."
+    ],
+    "why": "Every flat part is a face. We count the hidden faces too.",
+    "say": [
+     "2 triangles.",
+     "3 rectangles.",
+     "2 + 3 = 5 faces."
+    ],
+    "answer": "5 faces.",
+    "keep": [
+     [
+      {
+       "k": "own",
+       "marks": [
+        [
+         "path",
+         "M14,125.8 L97,160.6 L55.5,65.9 Z",
+         "r"
+        ],
+        [
+         "path",
+         "M101,74 L184,108.8 L142.5,14 Z",
+         "r"
+        ]
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "2 triangles"
+       ]
+      }
+     ],
+     [
+      {
+       "k": "own",
+       "marks": [
+        [
+         "path",
+         "M14,125.8 L97,160.6 L184,108.8 L101,74 Z",
+         "b"
+        ],
+        [
+         "path",
+         "M97,160.6 L55.5,65.9 L142.5,14 L184,108.8 Z",
+         "b"
+        ],
+        [
+         "path",
+         "M55.5,65.9 L14,125.8 L101,74 L142.5,14 Z",
+         "b"
+        ]
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "3 rectangles"
+       ]
+      }
+     ],
+     [
+      {
+       "k": "own",
+       "marks": []
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "2 + 3 = ?"
+       ]
+      }
+     ],
+     [
+      {
+       "k": "own",
+       "marks": []
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "2 + 3 = 5 faces"
+       ]
+      }
+     ]
+    ],
+    "pic": {
+     "first": true,
+     "see": []
+    }
+   },
+   "line": "Counts all the faces, hidden ones too: 5.",
+   "materials": "1 triangular prism, 5 stickers",
+   "show": [
+    "8",
+    "5",
+    "5"
+   ]
+  }
+ }
+}

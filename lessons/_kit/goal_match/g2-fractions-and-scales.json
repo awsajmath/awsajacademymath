@@ -1,0 +1,11 @@
+{
+ "id": "G2_Fractions_and_scales",
+ "module": "g2_fractions_and_scales",
+ "gap": "The Exit is a round kg scale. No I Do read a round scale.",
+ "swap": [
+  [
+   "ido-1",
+   "wedo-2"
+  ]
+ ]
+}

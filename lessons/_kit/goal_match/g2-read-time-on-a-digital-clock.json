@@ -1,0 +1,199 @@
+{
+ "id": "G2_Read_time_on_a_digital_clock",
+ "module": "g2_read_time_on_a_digital_clock",
+ "gap": "The goal is read and write, but the Exit only wrote a digital time, and no I Do read one and drew the hands.",
+ "swap": [
+  [
+   "ido-2",
+   "wedo-2"
+  ],
+  [
+   "youdo-0",
+   "youdo-5"
+  ]
+ ],
+ "new": {
+  "exit-0": {
+   "item": "dict(wide=True, prompt=\"A:&nbsp;Write the time. B:&nbsp;Draw the&nbsp;hands.\", svg=W(labeled([clock(9, 45, r=105), __import__(\"defs._g3_fractions\", fromlist=[\"col\"]).col(dclock(\"6:20\", w=150, h=62, fs=36), clock(None, r=80, write=True), gap=6)], gap=50)), work=AN(fr(\"A: {B} : {B}\"), \"9\", \"45\"), a=\"A: 9:45. B: long hand on 4, short hand between 6 and 7\")",
+   "g": {
+    "intro": "In this problem we write a digital time. Then we read one.",
+    "teach": "A: the short hand has passed 9, and the long hand shows 45: 9:45. B: 6:20 is 20 minutes past 6: long hand on 4.",
+    "how": [
+     "A: the hour is 9. Count in 5s: 45.",
+     "A: write 9:45.",
+     "B: 20 minutes is 4 fives. Long hand on 4.",
+     "B: short hand a little past 6."
+    ],
+    "say": "Clock A: the hour is [9]. / The minutes are [45]. | Clock B is *6:20*. / Long hand on [4]. / Short hand past [6].",
+    "tier": "Say the hour first, then the minutes, on each clock.",
+    "watch": "Writing 10:45 for A. Response: “Which number has the short hand passed?”",
+    "concrete": [
+     "Set a geared clock to match clock A. Count in 5s to 45.",
+     "Set it to 6:00. Turn the long hand in 5s to 20.",
+     "Look where the short hand is."
+    ],
+    "visual": [
+     "Clock A: count in 5s round the clock to the long hand.",
+     "Clock B: draw the long hand to 4.",
+     "Draw the short hand a little past 6."
+    ],
+    "words": "Hour first, then the minutes past the hour.",
+    "best": [
+     {
+      "k": "clock",
+      "time": "9:45",
+      "digital": true,
+      "hands": true
+     },
+     {
+      "k": "clock",
+      "time": "6:20",
+      "digital": true,
+      "hands": true
+     },
+     {
+      "k": "numberline",
+      "from": 0,
+      "to": 60,
+      "step": 5,
+      "labels": "all",
+      "marks": [
+       20,
+       45
+      ]
+     }
+    ]
+   },
+   "g3": {
+    "say": "Show me what you learned today on your own.",
+    "ask": "What time is it on clock A? Where do the hands go for 6:20?",
+    "right": "A: 9:45 · B: long hand on 4, short hand between 6 and 7",
+    "mistake": "Writes 10:45 for A: reads the next hour."
+   },
+   "steps": {
+    "goal": "We find: the digital time for clock A, and the hands for 6:20.",
+    "steps": [
+     "Clock A: count in 5s from 12 to the long hand: 45 minutes.",
+     "The short hand has passed 9. Write 9:45.",
+     "Clock B: 6:20 is 20 minutes past 6. Count in 5s to 20. The long hand points to 4.",
+     "So draw the long hand to 4 and the short hand a little past 6."
+    ],
+    "why": "A digital clock shows the hour, then the minutes past the hour.",
+    "say": [
+     "A is 9:45.",
+     "6:20 is 20 minutes past 6.",
+     "Long hand on 4."
+    ],
+    "answer": "A is 9:45. B: the long hand points to 4, and the short hand is between 6 and 7.",
+    "keep": [
+     {
+      "k": "gk",
+      "p": [
+       [
+        "clk",
+        9,
+        45,
+        {
+         "r": 120,
+         "a": [
+          0,
+          45
+         ]
+        }
+       ]
+      ]
+     },
+     {
+      "k": "gk",
+      "p": [
+       [
+        "row",
+        [
+         "clk",
+         9,
+         45,
+         {
+          "r": 100
+         }
+        ],
+        [
+         "dig",
+         "9:45"
+        ],
+        {
+         "gap": 30
+        }
+       ]
+      ]
+     },
+     {
+      "k": "gk",
+      "p": [
+       [
+        "clk",
+        null,
+        null,
+        {
+         "r": 120,
+         "a": [
+          0,
+          20
+         ]
+        }
+       ]
+      ]
+     },
+     {
+      "k": "gk",
+      "p": [
+       [
+        "row",
+        [
+         "dig",
+         "6:20"
+        ],
+        [
+         "clk",
+         6,
+         20,
+         {
+          "r": 100
+         }
+        ],
+        {
+         "gap": 30
+        }
+       ]
+      ]
+     }
+    ],
+    "pic": {
+     "first": true,
+     "see": []
+    }
+   },
+   "materials": "1 geared clock",
+   "line": "Writes 9:45 and shows 6:20 with the hands.",
+   "draw": [
+    [
+     "hand",
+     354,
+     176,
+     407.7,
+     207,
+     "r",
+     5
+    ],
+    [
+     "hand",
+     354,
+     176,
+     347,
+     215.4,
+     "b",
+     8
+    ]
+   ]
+  }
+ }
+}

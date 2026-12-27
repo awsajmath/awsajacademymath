@@ -1,0 +1,435 @@
+{
+ "id": "G3_Convert_to_the_24_hour_clock",
+ "module": "g3_convert_to_the_24_hour_clock",
+ "gap": "You Do 5 asks 12:15 p.m., but no I Do shows a time just after noon. We Do 4 adds time over midnight, which is not the goal.",
+ "new": {
+  "ido-2": {
+   "g": {
+    "intro": "In this problem we write 2 times that start with 12.",
+    "teach": "12 a.m. is midnight: write 00. 12 p.m. is noon: the hour stays 12. Do not add 12 to 12.",
+    "how": [
+     "12:41 a.m. is just after midnight. Midnight is 00: 00:41.",
+     "12:41 p.m. is just after noon. Noon is 12: 12:41."
+    ],
+    "say": "12 a.m. is *midnight*: / [00:41]. | 12 p.m. is *noon*: / the hour stays 12. / [12:41].",
+    "tier": "Put 1 finger on midnight and 1 finger on noon on the day line. Read the 24-hour times there.",
+    "watch": "Writing 24:41 for 12:41 p.m.. Response: “Noon is already 12. Do we add 12 more?”",
+    "concrete": [
+     "Set a clock to 12:00. Say midnight: 00:00. Say noon: 12:00.",
+     "Move the clock on 41 minutes.",
+     "Make 00:41 and 12:41 with digit cards."
+    ],
+    "visual": [
+     "Draw a day line from 0 to 24. Mark midnight (0) and noon (12).",
+     "Mark 12:41 a.m. just after 0 and 12:41 p.m. just after 12.",
+     "Write the 24-hour time under each."
+    ],
+    "words": "Is it just after midnight or just after noon?",
+    "best": [
+     {
+      "k": "clock",
+      "time": "12:41 a.m."
+     },
+     {
+      "k": "clock",
+      "time": "12:41 p.m."
+     },
+     {
+      "k": "numberline",
+      "from": 0,
+      "to": 24,
+      "step": 1,
+      "labels": "all",
+      "marks": [
+       0,
+       12
+      ]
+     }
+    ]
+   },
+   "g3": {
+    "say": "In this problem we write 2 times that start with 12.",
+    "ask": "Which time is just after noon?",
+    "right": "12:41 a.m. = 00:41. 12:41 p.m. = 12:41",
+    "mistake": "Writes 24:41 for 12:41 p.m.: adds 12, but noon is already 12."
+   },
+   "steps": {
+    "boxes": [
+     "00:41",
+     "12:41"
+    ],
+    "goal": "We find: 12:41 a.m. and 12:41 p.m. on the 24-hour clock.",
+    "steps": [
+     "Find both times on the day line.",
+     "12:41 a.m. is just after midnight. Midnight is 00: 00:41.",
+     "12:41 p.m. is just after noon. The hour stays 12: 12:41.",
+     "So 12:41 a.m. is 00:41, and 12:41 p.m. is 12:41."
+    ],
+    "why": "The 24-hour clock starts at midnight, 00:00. After 12 hours it is noon, 12:00.",
+    "say": [
+     "12 a.m. is midnight: 00.",
+     "12 p.m. is noon: 12.",
+     "00:41 and 12:41."
+    ],
+    "answer": "12:41 a.m. is 00:41. 12:41 p.m. is 12:41.",
+    "pic": {
+     "first": true,
+     "see": []
+    },
+    "keep": [
+     {
+      "k": "line",
+      "lo": 0,
+      "hi": 24,
+      "step": 1,
+      "lab": [
+       0,
+       12,
+       24
+      ],
+      "pts": [
+       [
+        0.6833333333333333,
+        "12:41 a.m.",
+        "b"
+       ],
+       [
+        12.683333333333334,
+        "12:41 p.m.",
+        "r"
+       ]
+      ],
+      "jumps": []
+     },
+     [
+      {
+       "k": "line",
+       "lo": 0,
+       "hi": 24,
+       "step": 1,
+       "lab": [
+        0,
+        12,
+        24
+       ],
+       "pts": [
+        [
+         0,
+         "midnight",
+         "g"
+        ]
+       ],
+       "jumps": [],
+       "h": 170
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "row",
+         [
+          "dig",
+          "12:41"
+         ],
+         [
+          "t",
+          "a.m. →",
+          "k",
+          36
+         ],
+         [
+          "dig",
+          "00:41"
+         ],
+         {
+          "gap": 24
+         }
+        ]
+       ]
+      }
+     ],
+     [
+      {
+       "k": "line",
+       "lo": 0,
+       "hi": 24,
+       "step": 1,
+       "lab": [
+        0,
+        12,
+        24
+       ],
+       "pts": [
+        [
+         12,
+         "noon",
+         "g"
+        ]
+       ],
+       "jumps": [],
+       "h": 170
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "row",
+         [
+          "dig",
+          "12:41"
+         ],
+         [
+          "t",
+          "p.m. →",
+          "k",
+          36
+         ],
+         [
+          "dig",
+          "12:41"
+         ],
+         {
+          "gap": 24
+         }
+        ]
+       ]
+      }
+     ],
+     {
+      "k": "tab",
+      "head": [
+       "",
+       "24-hour clock"
+      ],
+      "rows": [
+       [
+        "12:41 a.m.",
+        "00:41"
+       ],
+       [
+        "12:41 p.m.",
+        "12:41"
+       ]
+      ]
+     }
+    ]
+   },
+   "materials": "1 clock, digit cards",
+   "item": "dict(OLD, wide=True, prompt=\"Write both times on the 24-hour clock.\", svg=day24([(0.68, \"12:41 a.m.\"), (12.68, \"12:41 p.m.\")]), work=AN(fr(\"12:41 a.m. = {B}\"), \"00:41\") + AN(fr(\"12:41 p.m. = {B}\"), \"12:41\"), a=\"12:41 a.m. = 00:41. 12:41 p.m. = 12:41\", notes=\"12:41 a.m. is just after midnight: 00:41. 12:41 p.m. is just after noon: the hour stays 12.\")"
+  },
+  "wedo-3": {
+   "g": {
+    "intro": "In this problem we write 2 more times that start with 12.",
+    "teach": "12 a.m. is midnight: write 00. 12 p.m. is noon: the hour stays 12. Do not add 12 to 12.",
+    "how": [
+     "12:20 a.m. is just after midnight. Midnight is 00: 00:20.",
+     "12:20 p.m. is just after noon. Noon is 12: 12:20."
+    ],
+    "say": "12 a.m. is *midnight*: / [00:20]. | 12 p.m. is *noon*: / the hour stays 12. / [12:20].",
+    "tier": "Put 1 finger on midnight and 1 finger on noon on the day line. Read the 24-hour times there.",
+    "watch": "Writing 24:20 for 12:20 p.m.. Response: “Noon is already 12. Do we add 12 more?”",
+    "concrete": [
+     "Set a clock to 12:00. Say midnight: 00:00. Say noon: 12:00.",
+     "Move the clock on 20 minutes.",
+     "Make 00:20 and 12:20 with digit cards."
+    ],
+    "visual": [
+     "Draw a day line from 0 to 24. Mark midnight (0) and noon (12).",
+     "Mark 12:20 a.m. just after 0 and 12:20 p.m. just after 12.",
+     "Write the 24-hour time under each."
+    ],
+    "words": "Is it just after midnight or just after noon?",
+    "best": [
+     {
+      "k": "clock",
+      "time": "12:20 a.m."
+     },
+     {
+      "k": "clock",
+      "time": "12:20 p.m."
+     },
+     {
+      "k": "numberline",
+      "from": 0,
+      "to": 24,
+      "step": 1,
+      "labels": "all",
+      "marks": [
+       0,
+       12
+      ]
+     }
+    ]
+   },
+   "g3": {
+    "say": "In this problem we write 2 times that start with 12.",
+    "ask": "Which time is just after noon?",
+    "right": "12:20 a.m. = 00:20. 12:20 p.m. = 12:20",
+    "mistake": "Writes 24:20 for 12:20 p.m.: adds 12, but noon is already 12."
+   },
+   "steps": {
+    "boxes": [
+     "00:20",
+     "12:20"
+    ],
+    "goal": "We find: 12:20 a.m. and 12:20 p.m. on the 24-hour clock.",
+    "steps": [
+     "Find both times on the day line.",
+     "12:20 a.m. is just after midnight. Midnight is 00: 00:20.",
+     "12:20 p.m. is just after noon. The hour stays 12: 12:20.",
+     "So 12:20 a.m. is 00:20, and 12:20 p.m. is 12:20."
+    ],
+    "why": "The 24-hour clock starts at midnight, 00:00. After 12 hours it is noon, 12:00.",
+    "say": [
+     "12 a.m. is midnight: 00.",
+     "12 p.m. is noon: 12.",
+     "00:20 and 12:20."
+    ],
+    "answer": "12:20 a.m. is 00:20. 12:20 p.m. is 12:20.",
+    "pic": {
+     "first": true,
+     "see": []
+    },
+    "keep": [
+     {
+      "k": "line",
+      "lo": 0,
+      "hi": 24,
+      "step": 1,
+      "lab": [
+       0,
+       12,
+       24
+      ],
+      "pts": [
+       [
+        0.3333333333333333,
+        "12:20 a.m.",
+        "b"
+       ],
+       [
+        12.333333333333334,
+        "12:20 p.m.",
+        "r"
+       ]
+      ],
+      "jumps": []
+     },
+     [
+      {
+       "k": "line",
+       "lo": 0,
+       "hi": 24,
+       "step": 1,
+       "lab": [
+        0,
+        12,
+        24
+       ],
+       "pts": [
+        [
+         0,
+         "midnight",
+         "g"
+        ]
+       ],
+       "jumps": [],
+       "h": 170
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "row",
+         [
+          "dig",
+          "12:20"
+         ],
+         [
+          "t",
+          "a.m. →",
+          "k",
+          36
+         ],
+         [
+          "dig",
+          "00:20"
+         ],
+         {
+          "gap": 24
+         }
+        ]
+       ]
+      }
+     ],
+     [
+      {
+       "k": "line",
+       "lo": 0,
+       "hi": 24,
+       "step": 1,
+       "lab": [
+        0,
+        12,
+        24
+       ],
+       "pts": [
+        [
+         12,
+         "noon",
+         "g"
+        ]
+       ],
+       "jumps": [],
+       "h": 170
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "row",
+         [
+          "dig",
+          "12:20"
+         ],
+         [
+          "t",
+          "p.m. →",
+          "k",
+          36
+         ],
+         [
+          "dig",
+          "12:20"
+         ],
+         {
+          "gap": 24
+         }
+        ]
+       ]
+      }
+     ],
+     {
+      "k": "tab",
+      "head": [
+       "",
+       "24-hour clock"
+      ],
+      "rows": [
+       [
+        "12:20 a.m.",
+        "00:20"
+       ],
+       [
+        "12:20 p.m.",
+        "12:20"
+       ]
+      ]
+     }
+    ]
+   },
+   "materials": "1 clock, digit cards",
+   "item": "dict(prompt=\"Write both times on the 24-hour clock.\", svg=\"\", work=AN(fr(\"12:20 a.m. = {B}\"), \"00:20\") + AN(fr(\"12:20 p.m. = {B}\"), \"12:20\"), a=\"12:20 a.m. = 00:20. 12:20 p.m. = 12:20\", notes=\"12:20 a.m. is just after midnight: 00:20. 12:20 p.m. is just after noon: the hour stays 12.\")"
+  }
+ }
+}

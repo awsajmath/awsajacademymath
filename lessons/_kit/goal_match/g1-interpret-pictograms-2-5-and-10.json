@@ -1,0 +1,534 @@
+{
+ "id": "G1_Interpret_pictograms_2_5_and_10",
+ "module": "g1_interpret_pictograms_2_5_and_10",
+ "gap": "The Exit used the graph of We Do and 1 easy row. Half a symbol is in the challenge, but no I Do showed one.",
+ "new": {
+  "ido-1": {
+   "item": "dict(prompt=\"Find how many more children chose apple than pear.\", svg=pictogram([\"apple\",\"pear\",\"mango\"],[3.5,2,1],key=\"10 children\",head=(\"Fruit\",\"Number of children\"),slots=5), work=AN(big(\"{B} more\"),\"15\"), a=\"35 − 20 = 15 more\", notes=\"Count in 10s: 10, 20, 30. Half a circle is half of 10: 5 more is 35. Pear: 10, 20. Then 35 − 20 = 15.\")",
+   "g": {
+    "intro": "In this problem 1 circle is 10 children. One row has half a circle.",
+    "teach": "Half a circle is half of 10: 5. So apple is 35 and pear is 20. 35 − 20 = 15.",
+    "how": [
+     "Apple: 10, 20, 30. Half a circle is 5 more: 35.",
+     "Pear: 10, 20.",
+     "35 − 20 = 15. Write 15."
+    ],
+    "say": "1 circle is 10. / *Half a circle* is [5]. | Apple is 35. Pear is 20. / 35 − 20 = [15].",
+    "tier": "Fewer: read the apple row only. Count 10, 20, 30, then 5 more.",
+    "watch": "Counting half a circle as 10 (40). Response: “It is half of the circle. What is half of 10?”",
+    "concrete": [
+     "Use a ten rod for each circle and 5 cubes for half a circle.",
+     "Apple: 3 rods and 5 cubes. Pear: 2 rods.",
+     "Match the rods. Left over: 1 rod and 5 cubes, 15."
+    ],
+    "visual": [
+     "Write 10, 20, 30, 35 over the apple circles.",
+     "Write 10, 20 over the pear circles.",
+     "Draw a ring around the extra part."
+    ],
+    "words": "Half a circle is half of the key. Half of 10 is 5.",
+    "best": [
+     {
+      "k": "pictogram",
+      "mode": "picture",
+      "cats": [
+       "apple",
+       "pear",
+       "mango"
+      ],
+      "vals": [
+       35,
+       20,
+       10
+      ],
+      "key": 10,
+      "unit": "children",
+      "icon": "circle"
+     },
+     {
+      "k": "barmodel",
+      "mode": "compare",
+      "bars": [
+       {
+        "label": "apple",
+        "value": 35
+       },
+       {
+        "label": "pear",
+        "value": 20
+       }
+      ],
+      "diff": "?",
+      "answer": 15
+     },
+     {
+      "k": "base10",
+      "a": 35,
+      "b": 20,
+      "op": "show"
+     }
+    ]
+   },
+   "g3": {
+    "say": "1 circle is 10. Half a circle is 5.",
+    "ask": "What is half a circle worth?",
+    "right": "35 − 20 = 15 more",
+    "mistake": "Reads apple as 40: counts half a circle as 10."
+   },
+   "steps": {
+    "goal": "We find: how many more children chose apple than pear.",
+    "steps": [
+     "Look at the key: 1 circle = 10 children.",
+     "Apple: 10, 20, 30. Half a circle is 5 more: 35.",
+     "Pear: 10, 20.",
+     "So 35 − 20 = 15. 15 more children chose apple than pear."
+    ],
+    "why": "Half a circle is half of 10, so it is 5.",
+    "say": [
+     "Half a circle is 5.",
+     "Apple is 35. Pear is 20.",
+     "35 − 20 = 15."
+    ],
+    "answer": "35 − 20 = 15. 15 more children chose apple than pear.",
+    "keep": [
+     {
+      "k": "own",
+      "marks": [
+       [
+        "ring",
+        104,
+        4,
+        292,
+        52
+       ]
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "ring",
+        136,
+        131,
+        236,
+        54
+       ],
+       [
+        "t",
+        166,
+        158,
+        "10",
+        "k",
+        17
+       ],
+       [
+        "t",
+        214.8,
+        158,
+        "20",
+        "k",
+        17
+       ],
+       [
+        "t",
+        263.6,
+        158,
+        "30",
+        "k",
+        17
+       ],
+       [
+        "t",
+        350,
+        158,
+        "35",
+        "r",
+        22
+       ]
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "t",
+        166,
+        158,
+        "10",
+        "k",
+        17
+       ],
+       [
+        "t",
+        214.8,
+        158,
+        "20",
+        "k",
+        17
+       ],
+       [
+        "t",
+        263.6,
+        158,
+        "30",
+        "k",
+        17
+       ],
+       [
+        "t",
+        350,
+        158,
+        "35",
+        "r",
+        22
+       ],
+       [
+        "ring",
+        136,
+        193,
+        110,
+        50
+       ],
+       [
+        "t",
+        166,
+        218,
+        "10",
+        "k",
+        17
+       ],
+       [
+        "t",
+        214.8,
+        218,
+        "20",
+        "k",
+        17
+       ]
+      ]
+     },
+     [
+      {
+       "k": "bar",
+       "rows": [
+        {
+         "lab": "apple",
+         "parts": [
+          [
+           35,
+           "35",
+           "b"
+          ]
+         ]
+        },
+        {
+         "lab": "pear",
+         "parts": [
+          [
+           20,
+           "20",
+           "y"
+          ],
+          [
+           15,
+           "15 more",
+           "g"
+          ]
+         ]
+        }
+       ]
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "eq",
+         "35 − 20 = {b:15}",
+         38
+        ]
+       ]
+      }
+     ]
+    ],
+    "pic": {
+     "first": true,
+     "see": []
+    }
+   },
+   "materials": "5 ten rods, 5 cubes"
+  },
+  "exit-0": {
+   "item": "dict(wide=True, prompt=\"How many children chose juice? How many more than milk?\", svg=pictogram([\"juice\",\"milk\"],[4.5,2],sym=\"triangle\",key=\"10 children\",head=(\"Drink\",\"Number of children\"),slots=5), work=AN(fr(\"<span class='nw' style='white-space:nowrap'>{B} children</span> &nbsp; <span class='nw' style='white-space:nowrap'>{B} more</span>\"),\"45\",\"25\"), a=\"juice 45; 45 − 20 = 25 more\")",
+   "g": {
+    "intro": "In this problem 1 triangle is 10 children. We read the juice row and compare.",
+    "teach": "4 triangles are 40. Half a triangle is 5. So juice is 45. Milk is 20. 45 − 20 = 25.",
+    "how": [
+     "Juice: 10, 20, 30, 40. Half a triangle is 5 more: 45.",
+     "Milk: 10, 20.",
+     "45 − 20 = 25."
+    ],
+    "say": "1 triangle is 10. / *Half a triangle* is [5]. | Juice is [45]. Milk is 20. / 45 − 20 = [25].",
+    "tier": "First task: count the juice row in 10s to 40.",
+    "watch": "Writing 50 (half counts as 10). Response: “It is half. What is half of 10?”",
+    "concrete": [
+     "Use a ten rod for each triangle and 5 cubes for the half.",
+     "Juice: 4 rods and 5 cubes. Milk: 2 rods.",
+     "Take 2 rods from juice: 25 are left."
+    ],
+    "visual": [
+     "Write 10, 20, 30, 40, 45 under the juice row.",
+     "Write 10, 20 under the milk row.",
+     "Draw 2 bars and shade the extra part."
+    ],
+    "words": "Read the key first. Half a triangle is half of 10.",
+    "best": [
+     {
+      "k": "pictogram",
+      "mode": "picture",
+      "cats": [
+       "juice",
+       "milk"
+      ],
+      "vals": [
+       45,
+       20
+      ],
+      "key": 10,
+      "unit": "children",
+      "icon": "triangle"
+     },
+     {
+      "k": "barmodel",
+      "mode": "compare",
+      "bars": [
+       {
+        "label": "juice",
+        "value": 45
+       },
+       {
+        "label": "milk",
+        "value": 20
+       }
+      ],
+      "diff": "?",
+      "answer": 25
+     },
+     {
+      "k": "base10",
+      "a": 45,
+      "b": 20,
+      "op": "show"
+     }
+    ]
+   },
+   "g3": {
+    "say": "Show me what you learned today on your own.",
+    "ask": "What is 1 triangle worth? What is half a triangle worth?",
+    "right": "juice 45; 25 more",
+    "mistake": "Writes 50: counts half a triangle as 10."
+   },
+   "steps": {
+    "goal": "We find: how many chose juice, and how many more than milk.",
+    "steps": [
+     "Look at the key: 1 triangle = 10 children.",
+     "Juice: 10, 20, 30, 40. Half a triangle is 5 more: 45.",
+     "Milk: 10, 20.",
+     "So 45 chose juice. 45 − 20 = 25. 25 more chose juice than milk."
+    ],
+    "why": "Half a triangle is half of 10, so it is 5.",
+    "say": [
+     "Half a triangle is 5.",
+     "Juice is 45. Milk is 20.",
+     "45 − 20 = 25."
+    ],
+    "answer": "45 children chose juice. 25 more chose juice than milk.",
+    "keep": [
+     {
+      "k": "own",
+      "marks": [
+       [
+        "ring",
+        104,
+        4,
+        292,
+        52
+       ]
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "ring",
+        136,
+        131,
+        274,
+        54
+       ],
+       [
+        "t",
+        166,
+        167,
+        "10",
+        "k",
+        17
+       ],
+       [
+        "t",
+        214.8,
+        167,
+        "20",
+        "k",
+        17
+       ],
+       [
+        "t",
+        263.6,
+        167,
+        "30",
+        "k",
+        17
+       ],
+       [
+        "t",
+        312.4,
+        167,
+        "40",
+        "k",
+        17
+       ],
+       [
+        "t",
+        394,
+        158,
+        "45",
+        "r",
+        22
+       ]
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "t",
+        166,
+        167,
+        "10",
+        "k",
+        17
+       ],
+       [
+        "t",
+        214.8,
+        167,
+        "20",
+        "k",
+        17
+       ],
+       [
+        "t",
+        263.6,
+        167,
+        "30",
+        "k",
+        17
+       ],
+       [
+        "t",
+        312.4,
+        167,
+        "40",
+        "k",
+        17
+       ],
+       [
+        "t",
+        394,
+        158,
+        "45",
+        "r",
+        22
+       ],
+       [
+        "ring",
+        136,
+        192,
+        110,
+        50
+       ],
+       [
+        "t",
+        166,
+        227,
+        "10",
+        "k",
+        17
+       ],
+       [
+        "t",
+        214.8,
+        227,
+        "20",
+        "k",
+        17
+       ]
+      ]
+     },
+     [
+      {
+       "k": "bar",
+       "rows": [
+        {
+         "lab": "juice",
+         "parts": [
+          [
+           45,
+           "45",
+           "b"
+          ]
+         ]
+        },
+        {
+         "lab": "milk",
+         "parts": [
+          [
+           20,
+           "20",
+           "y"
+          ],
+          [
+           25,
+           "25 more",
+           "g"
+          ]
+         ]
+        }
+       ]
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "eq",
+         "45 − 20 = {b:25}",
+         38
+        ]
+       ]
+      }
+     ]
+    ],
+    "pic": {
+     "first": true,
+     "see": []
+    }
+   },
+   "line": "Reads 4 and a half triangles as 45. Finds 25 more.",
+   "materials": "6 ten rods, 5 cubes",
+   "show": [
+    "45",
+    "25"
+   ]
+  }
+ }
+}

@@ -1,0 +1,185 @@
+{
+ "id": "G2_Units_of_time",
+ "module": "g2_units_of_time",
+ "gap": "The Exit only asked for the unit. Comparing times is in the goal too.",
+ "new": {
+  "exit-0": {
+   "item": "dict(OLD, prompt=\"Circle the time for 5 star jumps.\", work=choices([\"10 seconds\", \"10 minutes\", \"10 hours\"]) + fr(\"Write &lt;, &gt; or =.\") + fr(\"1 minute {B} 70 seconds\"), a=\"seconds; <\")",
+   "g": {
+    "intro": "In this problem we choose a unit. Then we compare 2 times.",
+    "teach": "A quick job takes seconds. To compare, change to the same unit: 1 minute is 60 seconds.",
+    "how": [
+     "Star jumps are quick. Circle 10 seconds.",
+     "1 minute = 60 seconds.",
+     "60 is less than 70. Write <."
+    ],
+    "say": "5 star jumps / take 10 [seconds]. | 1 minute is *60 seconds*. / 1 minute [<] 70 seconds.",
+    "tier": "Give 1 minute = 60 seconds. The student compares 60 and 70.",
+    "watch": "Writing > for the second part. Response: “How many seconds are in 1 minute?”",
+    "concrete": [
+     "Start a 1 minute timer. Do 5 star jumps. Look at the time left.",
+     "Make 60 with 6 ten rods and 70 with 7 ten rods.",
+     "Put them side by side. 60 is less."
+    ],
+    "visual": [
+     "Draw a bar for 1 minute: 60 seconds.",
+     "Draw a longer bar for 70 seconds.",
+     "The short bar is the short time."
+    ],
+    "words": "Quick or long? Are the 2 times in the same unit?",
+    "best": [
+     {
+      "k": "convert",
+      "pair": "min-s",
+      "rows": [
+       1
+      ]
+     },
+     {
+      "k": "barmodel",
+      "mode": "compare",
+      "bars": [
+       {
+        "label": "1 minute",
+        "value": 60
+       },
+       {
+        "label": "70 seconds",
+        "value": 70
+       }
+      ],
+      "diff": "?",
+      "answer": 10,
+      "unit": "seconds"
+     },
+     {
+      "k": "timer",
+      "minutes": 1
+     }
+    ]
+   },
+   "g3": {
+    "say": "Work alone, then check how you feel.",
+    "ask": "Which unit fits? Is 1 minute more or less than 70 seconds?",
+    "right": "10 seconds; 1 minute < 70 seconds",
+    "mistake": "Circles 10 minutes: does not think how fast star jumps are."
+   },
+   "steps": {
+    "goal": "We find: the unit for 5 star jumps, and <, > or =.",
+    "steps": [
+     "5 star jumps are quick. Quick jobs take seconds.",
+     "Compare. Change 1 minute to 60 seconds.",
+     "60 seconds is less than 70 seconds.",
+     "So circle 10 seconds, and write 1 minute < 70 seconds."
+    ],
+    "why": "Star jumps are quick, and 60 is less than 70.",
+    "say": [
+     "A quick job takes seconds.",
+     "1 minute is 60 seconds.",
+     "60 is less than 70."
+    ],
+    "answer": "10 seconds; 1 minute < 70 seconds.",
+    "boxes": [
+     "<"
+    ],
+    "keep": [
+     {
+      "k": "gk",
+      "p": [
+       [
+        "opt",
+        [
+         [
+          "10 seconds",
+          "now"
+         ],
+         "10 minutes",
+         "10 hours"
+        ],
+        {
+         "per": 3
+        }
+       ]
+      ]
+     },
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "lab": "1 minute",
+        "parts": [
+         [
+          60,
+          "60 seconds",
+          "b"
+         ]
+        ]
+       }
+      ]
+     },
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "lab": "1 minute",
+        "parts": [
+         [
+          60,
+          "60 seconds",
+          "b"
+         ]
+        ]
+       },
+       {
+        "lab": "70 seconds",
+        "parts": [
+         [
+          70,
+          "70 seconds",
+          "o"
+         ]
+        ]
+       }
+      ]
+     },
+     {
+      "k": "gk",
+      "p": [
+       [
+        "opt",
+        [
+         [
+          "10 seconds",
+          "now"
+         ],
+         "10 minutes",
+         "10 hours"
+        ],
+        {
+         "per": 3
+        }
+       ],
+       [
+        "eq",
+        "1 minute {b:<} 70 seconds",
+        34
+       ]
+      ]
+     }
+    ],
+    "pic": {
+     "first": true,
+     "see": []
+    }
+   },
+   "line": "Picks seconds and changes 1 minute to 60 seconds to compare.",
+   "materials": "1 timer, 13 ten rods",
+   "show": [
+    "<"
+   ],
+   "pick": [
+    0
+   ]
+  }
+ }
+}

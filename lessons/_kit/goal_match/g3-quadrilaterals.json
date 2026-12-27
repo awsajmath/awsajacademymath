@@ -1,0 +1,390 @@
+{
+ "id": "G3_Quadrilaterals",
+ "module": "g3_quadrilaterals",
+ "gap": "We Do 2 and You Do 2 ask for a trapezoid and a parallelogram. No I Do shows parallel sides.",
+ "new": {
+  "ido-1": {
+   "item": "dict(OLD, wide=True, prompt=\"Which shape is a parallelogram?\", svg=__import__(\"defs._yb55\", fromlist=[\"labeled\"]).labeled([qshape(\"rectangle\", 90), qshape(\"trapezoid\", 90, marks=False, par=True), qshape(\"parallelogram\", 90, marks=False, par=True)], gap=40, fs=30), work=fr(pick(\"A\", \"B\", \"C\")), a=\"C\", notes=\"A has 4 right angles, and its sides are not all equal. The red arrows show parallel sides. B has 1 pair. C has 2 pairs and no right angles.\")",
+   "g": {
+    "intro": "In this problem we find the parallelogram.",
+    "teach": "Check the angles first: 4 right angles is a rectangle. Then check the arrows. Parallel sides never meet.",
+    "how": [
+     "A: 4 right angles, not all sides equal: rectangle.",
+     "B: 1 pair of parallel sides: trapezoid.",
+     "C: 2 pairs of parallel sides, no right angles: parallelogram."
+    ],
+    "say": "4 *right angles*: / [rectangle]. | 1 pair of *parallel sides*: / [trapezoid]. / 2 pairs: [parallelogram].",
+    "tier": "Do only A and B. Point to the right angle marks, then to the arrows.",
+    "watch": "Circling B. Response: “How many pairs of parallel sides does it have?”",
+    "concrete": [
+     "Put a paper corner in each corner of A: 4 right angles.",
+     "Lay 2 straws on the sides of B with arrows. They never meet.",
+     "Do the same for C: 2 pairs."
+    ],
+    "visual": [
+     "Point to the 4 square marks on A.",
+     "Trace the sides with arrows on B: 1 pair.",
+     "Trace the sides with arrows on C: 2 pairs."
+    ],
+    "words": "Are there right angles? How many pairs of parallel sides?",
+    "best": [
+     {
+      "k": "shapes2d",
+      "shapes": [
+       "rectangle",
+       "trapezoid",
+       "parallelogram"
+      ],
+      "show": [
+       "sides",
+       "angles"
+      ]
+     },
+     {
+      "k": "geoboard",
+      "size": 10,
+      "shapes": [
+       [
+        [
+         0,
+         0
+        ],
+        [
+         4,
+         0
+        ],
+        [
+         4,
+         2
+        ],
+        [
+         0,
+         2
+        ]
+       ],
+       [
+        [
+         5,
+         0
+        ],
+        [
+         9,
+         0
+        ],
+        [
+         8,
+         2
+        ],
+        [
+         6,
+         2
+        ]
+       ],
+       [
+        [
+         0,
+         5
+        ],
+        [
+         3,
+         5
+        ],
+        [
+         4,
+         7
+        ],
+        [
+         1,
+         7
+        ]
+       ]
+      ],
+      "show": [
+       "sides",
+       "angles"
+      ]
+     },
+     {
+      "k": "datatable",
+      "cols": [
+       "Right angles",
+       "Pairs of parallel sides"
+      ],
+      "rows": [
+       "rectangle",
+       "trapezoid",
+       "parallelogram"
+      ],
+      "data": [
+       [
+        "4",
+        "2"
+       ],
+       [
+        "0",
+        "1"
+       ],
+       [
+        "0",
+        "2"
+       ]
+      ],
+      "work": {
+       "do": "table",
+       "head": [
+        "Name",
+        "Right angles",
+        "Pairs of parallel sides"
+       ],
+       "rows": [
+        [
+         "rectangle",
+         "4@1",
+         "2@1"
+        ],
+        [
+         "trapezoid",
+         "0@2",
+         "1@2"
+        ],
+        [
+         "parallelogram",
+         "0@3",
+         "2@3"
+        ]
+       ],
+       "hl": [
+        -1,
+        0,
+        1,
+        2
+       ],
+       "say": [
+        "Check {the angles and the parallel sides} of each shape.",
+        "A has |4 right angles|: rectangle.",
+        "B has ~1 pair~ of parallel sides: trapezoid.",
+        "C has 2 pairs and no right angles: [parallelogram]. // Check the angles, then the parallel sides. // 2 pairs: *parallelogram*."
+       ],
+       "eq": [
+        "A, B, C:",
+        "rectangle, trapezoid, parallelogram"
+       ]
+      }
+     }
+    ]
+   },
+   "g3": {
+    "say": "In this problem we find the parallelogram.",
+    "ask": "Which shape has right angles? How many pairs of sides have arrows?",
+    "right": "C",
+    "mistake": "Circles B: it has only 1 pair of parallel sides."
+   },
+   "draw": [
+    [
+     "ring",
+     580,
+     136,
+     46,
+     52
+    ]
+   ],
+   "steps": {
+    "goal": "We decide: which shape is a parallelogram.",
+    "steps": [
+     "A has 4 right angles. Its sides are not all equal: a rectangle.",
+     "The arrows show parallel sides. They never meet. B has 1 pair: a trapezoid.",
+     "C has 2 pairs of parallel sides and no right angles: a parallelogram.",
+     "So C is a parallelogram."
+    ],
+    "why": "We name a shape by its angles and by its parallel sides.",
+    "say": [
+     "4 right angles: rectangle.",
+     "1 pair of parallel sides: trapezoid.",
+     "2 pairs: parallelogram."
+    ],
+    "answer": "C is a parallelogram.",
+    "pic": {
+     "first": true,
+     "see": []
+    },
+    "keep": [
+     {
+      "k": "shape",
+      "shapes": [
+       {
+        "p": [
+         [
+          0,
+          0
+         ],
+         [
+          6,
+          0
+         ],
+         [
+          6,
+          3.4
+         ],
+         [
+          0,
+          3.4
+         ]
+        ],
+        "right": [
+         0,
+         1,
+         2,
+         3
+        ],
+        "c": "b",
+        "t": "rectangle"
+       }
+      ]
+     },
+     {
+      "k": "shape",
+      "shapes": [
+       {
+        "p": [
+         [
+          0,
+          0
+         ],
+         [
+          6,
+          0
+         ],
+         [
+          4.6,
+          3.4
+         ],
+         [
+          1.4,
+          3.4
+         ]
+        ],
+        "c": "o",
+        "t": "trapezoid",
+        "trace": [
+         0,
+         2
+        ]
+       }
+      ]
+     },
+     {
+      "k": "shape",
+      "shapes": [
+       {
+        "p": [
+         [
+          0,
+          0
+         ],
+         [
+          5,
+          0
+         ],
+         [
+          6.4,
+          3.4
+         ],
+         [
+          1.4,
+          3.4
+         ]
+        ],
+        "c": "g",
+        "t": "parallelogram",
+        "trace": [
+         0,
+         1,
+         2,
+         3
+        ]
+       }
+      ]
+     },
+     {
+      "k": "shape",
+      "shapes": [
+       {
+        "p": [
+         [
+          0,
+          0
+         ],
+         [
+          6,
+          0
+         ],
+         [
+          6,
+          3.4
+         ],
+         [
+          0,
+          3.4
+         ]
+        ],
+        "right": [
+         0,
+         1,
+         2,
+         3
+        ],
+        "c": "b",
+        "t": "A rectangle"
+       },
+       {
+        "p": [
+         [
+          0,
+          0
+         ],
+         [
+          6,
+          0
+         ],
+         [
+          4.6,
+          3.4
+         ],
+         [
+          1.4,
+          3.4
+         ]
+        ],
+        "c": "o",
+        "t": "B trapezoid"
+       },
+       {
+        "p": [
+         [
+          0,
+          0
+         ],
+         [
+          5,
+          0
+         ],
+         [
+          6.4,
+          3.4
+         ],
+         [
+          1.4,
+          3.4
+         ]
+        ],
+        "c": "g",
+        "t": "C parallelogram"
+       }
+      ]
+     }
+    ]
+   },
+   "materials": "a paper corner, 2 straws"
+  }
+ }
+}

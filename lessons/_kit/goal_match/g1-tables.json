@@ -1,0 +1,256 @@
+{
+ "id": "G1_Tables",
+ "module": "g1_tables",
+ "gap": "The goal is read a table and fill in a table. The Exit asked only how many more.",
+ "new": {
+  "exit-0": {
+   "item": "dict(wide=True, prompt=\"Write the totals. How many more chose water than juice?\", svg=dtable([\"Drink\",\"Tally\",\"Total\"],[[\"water\",(\"t\",13),None],[\"juice\",(\"t\",5),None]],widths=[150,200,110]), work=AN(big(\"{B} more\"),\"8\"), a=\"water 13, juice 5; 13 − 5 = 8 more\")",
+   "g": {
+    "intro": "In this problem we fill in the totals. Then we find how many more.",
+    "teach": "The total goes in the same row as its tally marks. “How many more” means find the extra part: 13 − 5 = 8.",
+    "how": [
+     "Water: 5, 10, 11, 12, 13. Write 13.",
+     "Juice: 5. Write 5.",
+     "How many more? 13 − 5 = 8.",
+     "Write 8."
+    ],
+    "say": "Water is [13]. / Juice is [5]. | *How many more?* / 13 − 5 = [8]. / [8] more chose water.",
+    "tier": "First task: write the 2 totals only.",
+    "watch": "Writing 18 (adds). Response: “How many more: find the extra part.”",
+    "concrete": [
+     "Make a stick of 13 cubes for water and 5 cubes for juice.",
+     "Stand them side by side.",
+     "Count the extra cubes: 8."
+    ],
+    "visual": [
+     "Draw a ring around each group of 5 marks.",
+     "Draw 2 bars: 13 and 5.",
+     "Shade the extra part."
+    ],
+    "words": "Count the 5s first. Write the total in the same row.",
+    "best": [
+     {
+      "k": "tally",
+      "cats": [
+       "water",
+       "juice"
+      ],
+      "counts": [
+       13,
+       5
+      ],
+      "hide": true
+     },
+     {
+      "k": "barmodel",
+      "mode": "compare",
+      "bars": [
+       {
+        "label": "water",
+        "value": 13
+       },
+       {
+        "label": "juice",
+        "value": 5
+       }
+      ],
+      "diff": "?",
+      "answer": 8
+     },
+     {
+      "k": "cube",
+      "towers": [
+       13,
+       5
+      ]
+     }
+    ]
+   },
+   "g3": {
+    "say": "Show me what you learned today on your own.",
+    "ask": "How many tally marks for water?",
+    "right": "water 13, juice 5; 8 more",
+    "mistake": "Writes 18 more: adds the totals."
+   },
+   "steps": {
+    "goal": "We find: the totals, and how many more chose water.",
+    "steps": [
+     "Water: count the 5s, then 3 more: 5, 10, 11, 12, 13.",
+     "Juice: 1 group of 5.",
+     "Draw 2 bars. Line them up. Find the extra part.",
+     "So 13 − 5 = 8. 8 more chose water than juice."
+    ],
+    "why": "We match the 5 with 5. The part left over is the extra part.",
+    "say": [
+     "Water is 13. Juice is 5.",
+     "13 − 5 = 8.",
+     "8 more chose water."
+    ],
+    "answer": "Water 13, juice 5. 13 − 5 = 8. 8 more chose water.",
+    "keep": [
+     [
+      {
+       "k": "own",
+       "marks": [
+        [
+         "ring",
+         156,
+         58,
+         192,
+         44
+        ]
+       ]
+      },
+      {
+       "k": "tab",
+       "head": [
+        "Drink",
+        "Total"
+       ],
+       "rows": [
+        [
+         "water",
+         "13"
+        ],
+        [
+         "juice",
+         "?"
+        ]
+       ]
+      }
+     ],
+     [
+      {
+       "k": "own",
+       "marks": [
+        [
+         "ring",
+         156,
+         110,
+         192,
+         44
+        ]
+       ]
+      },
+      {
+       "k": "tab",
+       "head": [
+        "Drink",
+        "Total"
+       ],
+       "rows": [
+        [
+         "water",
+         "13"
+        ],
+        [
+         "juice",
+         "5"
+        ]
+       ]
+      }
+     ],
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "lab": "water",
+        "parts": [
+         [
+          13,
+          "13",
+          "b"
+         ]
+        ]
+       },
+       {
+        "lab": "juice",
+        "parts": [
+         [
+          5,
+          "5",
+          "y"
+         ],
+         [
+          8,
+          "?",
+          "d"
+         ]
+        ]
+       }
+      ]
+     },
+     [
+      {
+       "k": "bar",
+       "rows": [
+        {
+         "lab": "water",
+         "parts": [
+          [
+           13,
+           "13",
+           "b"
+          ]
+         ]
+        },
+        {
+         "lab": "juice",
+         "parts": [
+          [
+           5,
+           "5",
+           "y"
+          ],
+          [
+           8,
+           "8 more",
+           "g"
+          ]
+         ]
+        }
+       ]
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "eq",
+         "13 − 5 = {b:8}",
+         38
+        ]
+       ]
+      }
+     ]
+    ],
+    "pic": {
+     "first": true,
+     "see": []
+    }
+   },
+   "line": "Writes the totals 13 and 5. Subtracts to find 8 more.",
+   "materials": "18 cubes in 2 colors",
+   "show": [
+    "8"
+   ],
+   "draw": [
+    [
+     "t",
+     407,
+     80,
+     "13",
+     "r",
+     30
+    ],
+    [
+     "t",
+     407,
+     132,
+     "5",
+     "r",
+     30
+    ]
+   ]
+  }
+ }
+}

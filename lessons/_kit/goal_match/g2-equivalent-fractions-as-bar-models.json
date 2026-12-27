@@ -1,0 +1,209 @@
+{
+ "id": "G2_Equivalent_fractions_as_bar_models",
+ "module": "g2_equivalent_fractions_as_bar_models",
+ "gap": "The Exit bar was already split and shaded, so students only counted 2 parts.",
+ "new": {
+  "exit-0": {
+   "item": "dict(wide=True, prompt=\"Split each fourth into 2 equal parts. Shade the same amount.\", svg=pic(SB(4, 1, 1, w=300, h=56, shade_bottom=False), E((1, 4), \"=\", (None, 8))), a=\"2/8\")",
+   "g": {
+    "intro": "In this problem we split the bottom bar, shade it, and write the equivalent fraction.",
+    "teach": "Each fourth splits into 2 equal parts. The same amount is shaded, so 1/4 = 2/8.",
+    "how": [
+     "Draw 1 line in the middle of each fourth: 8 parts.",
+     "Shade the same amount as the top bar: 2 parts.",
+     "Write 2 eighths."
+    ],
+    "say": "I split *every* fourth / into 2 equal parts. | 1 fourth is equivalent / to [2] eighths.",
+    "tier": "Split a bar in 2 parts into fourths first: 1/2 = 2/4.",
+    "watch": "Writing 1 over 8. Response: “Count the small parts you shaded.”",
+    "concrete": [
+     "Fold a paper strip into 4 equal parts. Color 1 fourth.",
+     "Fold each fourth in half.",
+     "Count the colored small parts."
+    ],
+    "visual": [
+     "Draw a line in the middle of each fourth.",
+     "Count the small parts: 8.",
+     "Shade under the top shading. Count the parts."
+    ],
+    "words": "Split every part the same way. The shaded amount stays the same.",
+    "best": [
+     {
+      "k": "fractionstrips",
+      "dens": [
+       1,
+       4,
+       8
+      ],
+      "shade": {
+       "4": 1
+      }
+     },
+     {
+      "k": "fractionbar",
+      "den": 8,
+      "shaded": 0,
+      "bars": 1,
+      "labelParts": true
+     },
+     {
+      "k": "fractionlines",
+      "dens": [
+       4,
+       8
+      ],
+      "marks": [
+       "1/4"
+      ]
+     }
+    ]
+   },
+   "g3": {
+    "say": "Work alone, then check how you feel.",
+    "ask": "How many small parts are the same as 1 fourth?",
+    "right": "2/8",
+    "mistake": "Writes 1/8: keeps the 1 and does not count the shaded eighths."
+   },
+   "steps": {
+    "goal": "We find: how many eighths are the same as 1/4.",
+    "steps": [
+     "The top bar has 4 equal parts. 1 is shaded.",
+     "Split each part of the bottom bar into 2: 8 parts.",
+     "Shade the same length in the bottom bar. Count the parts.",
+     "So 1/4 = 2/8."
+    ],
+    "why": "Each fourth splits into 2 equal parts, so the shaded length stays the same.",
+    "say": [
+     "Split every part the same way.",
+     "Same length, same amount.",
+     "1/4 = 2/8."
+    ],
+    "answer": "1/4 = 2/8.",
+    "keep": [
+     {
+      "k": "frac",
+      "items": [
+       [
+        1,
+        4,
+        "1/4",
+        "b"
+       ],
+       [
+        0,
+        4,
+        ""
+       ]
+      ]
+     },
+     {
+      "k": "frac",
+      "items": [
+       [
+        1,
+        4,
+        "1/4",
+        "b"
+       ],
+       [
+        0,
+        8,
+        ""
+       ]
+      ]
+     },
+     {
+      "k": "frac",
+      "items": [
+       [
+        1,
+        4,
+        "1/4",
+        "b"
+       ],
+       [
+        2,
+        8,
+        "?/8",
+        "b"
+       ]
+      ]
+     },
+     {
+      "k": "frac",
+      "items": [
+       [
+        1,
+        4,
+        "1/4",
+        "b"
+       ],
+       [
+        2,
+        8,
+        "2/8",
+        "b"
+       ]
+      ]
+     }
+    ],
+    "pic": {
+     "first": true,
+     "see": []
+    }
+   },
+   "line": "Splits every fourth and shades the same amount: 2/8.",
+   "materials": "1 paper strip to fold, 1 crayon",
+   "draw": [
+    [
+     "fill",
+     6,
+     76,
+     75,
+     56,
+     "b"
+    ],
+    [
+     "line",
+     43.5,
+     76,
+     43.5,
+     132,
+     "r"
+    ],
+    [
+     "line",
+     118.5,
+     76,
+     118.5,
+     132,
+     "r"
+    ],
+    [
+     "line",
+     193.5,
+     76,
+     193.5,
+     132,
+     "r"
+    ],
+    [
+     "line",
+     268.5,
+     76,
+     268.5,
+     132,
+     "r"
+    ],
+    [
+     "t",
+     229,
+     199,
+     "2",
+     "r",
+     46
+    ]
+   ]
+  }
+ }
+}

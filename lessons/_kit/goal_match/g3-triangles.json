@@ -1,0 +1,264 @@
+{
+ "id": "G3_Triangles",
+ "module": "g3_triangles",
+ "gap": "The Exit has no angles and repeats an Extra Practice problem. No I Do names a triangle by its angle.",
+ "swap": [
+  [
+   "ido-1",
+   "wedo-1"
+  ]
+ ],
+ "new": {
+  "exit-0": {
+   "item": "dict(wide=True, prompt=\"Name this triangle 2 ways.\", svg=tri([(0, 0), (0, 3), (4, 3)], s=42, labels=[\"3 cm\", \"4 cm\", \"5 cm\"], right=1), work=AN(fr(\"{B}\"), \"right\") + AN(fr(\"{B}\"), \"scalene\"), a=\"right and scalene\")",
+   "g": {
+    "intro": "In this problem we name a triangle by its angle and by its sides.",
+    "teach": "The square mark shows a right angle. 3, 4 and 5 are all different: no equal sides.",
+    "how": [
+     "Look at the angles: 1 right angle. Right.",
+     "Look at the sides: no equal sides. Scalene."
+    ],
+    "say": "The square mark shows / a *right angle*. | No sides are *equal*. / It is [right] and [scalene].",
+    "tier": "Find the square mark first. Then compare the 3 lengths.",
+    "watch": "Writing only “right”. Response: “Now look at the sides.”",
+    "concrete": [
+     "Cut 3 straws: 3 cm, 4 cm and 5 cm. Make the triangle.",
+     "Put a paper corner in the corners. It fits 1 of them.",
+     "Lay the straws side by side. No 2 are the same."
+    ],
+    "visual": [
+     "Point to the square mark: a right angle.",
+     "Read the 3 lengths. Look for 2 that are the same."
+    ],
+    "words": "Is there a right angle? How many sides are equal?",
+    "best": [
+     {
+      "k": "shapes2d",
+      "shapes": [
+       {
+        "name": "triangle",
+        "pts": "0 0,0 300,400 300"
+       }
+      ]
+     },
+     {
+      "k": "geoboard",
+      "size": 6,
+      "shapes": [
+       [
+        [
+         0,
+         0
+        ],
+        [
+         4,
+         0
+        ],
+        [
+         0,
+         3
+        ]
+       ]
+      ],
+      "show": [
+       "sides",
+       "angles"
+      ]
+     },
+     {
+      "k": "datatable",
+      "cols": [
+       "What we see",
+       "Name"
+      ],
+      "rows": [
+       "the angles",
+       "the sides"
+      ],
+      "data": [
+       [
+        "1 is a right angle",
+        "right"
+       ],
+       [
+        "0 are equal",
+        "scalene"
+       ]
+      ],
+      "work": {
+       "do": "table",
+       "head": [
+        "Look at",
+        "What we see",
+        "Name"
+       ],
+       "rows": [
+        [
+         "the angles",
+         "1 is a right angle@1",
+         "right@1"
+        ],
+        [
+         "the sides",
+         "0 are equal@2",
+         "scalene@2"
+        ]
+       ],
+       "hl": [
+        -1,
+        0,
+        1
+       ],
+       "say": [
+        "A triangle can have {2 names}: one for its angles and one for its sides.",
+        "1 angle is a |square corner|: right.",
+        "3, 4 and 5 are ~all different~. The triangle is [right] and [scalene]. // One name tells the angles. One name tells the sides. // *Right* and *scalene*."
+       ],
+       "eq": [
+        "The 2 names:",
+        "right, scalene"
+       ]
+      }
+     }
+    ]
+   },
+   "g3": {
+    "say": "Do the exit ticket on your own.",
+    "ask": "What does the square mark show? Are any sides equal?",
+    "right": "1: right and scalene · 2: False, sides must be straight",
+    "mistake": "Writes only “right” for 1: does not look at the sides."
+   },
+   "pick": [
+    1
+   ],
+   "show": [
+    "right",
+    "scalene"
+   ],
+   "steps": {
+    "boxes": [
+     "right",
+     "scalene"
+    ],
+    "goal": "We find: 2 names for this triangle.",
+    "steps": [
+     "Look at the angles. The square mark shows 1 right angle: right.",
+     "Look at the sides: 3 cm, 4 cm and 5 cm. No sides are equal.",
+     "No equal sides: scalene.",
+     "So it is right and scalene."
+    ],
+    "why": "It has a right angle and no equal sides, so both names fit.",
+    "say": [
+     "1 right angle: right.",
+     "No equal sides: scalene.",
+     "Right and scalene."
+    ],
+    "answer": "It is right and scalene.",
+    "pic": {
+     "first": true,
+     "see": []
+    },
+    "keep": [
+     {
+      "k": "own",
+      "marks": [
+       [
+        "ring",
+        0,
+        0,
+        1,
+        1
+       ]
+      ]
+     },
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "lab": "3 cm",
+        "parts": [
+         [
+          3,
+          "3",
+          "o"
+         ]
+        ]
+       },
+       {
+        "lab": "4 cm",
+        "parts": [
+         [
+          4,
+          "4",
+          "g"
+         ]
+        ]
+       },
+       {
+        "lab": "5 cm",
+        "parts": [
+         [
+          5,
+          "5",
+          "b"
+         ]
+        ]
+       }
+      ]
+     },
+     {
+      "k": "gk",
+      "p": [
+       [
+        "opt",
+        [
+         "equilateral",
+         "isosceles",
+         [
+          "scalene",
+          "now"
+         ]
+        ],
+        {
+         "per": 1
+        }
+       ]
+      ]
+     },
+     {
+      "k": "shape",
+      "shapes": [
+       {
+        "p": [
+         [
+          0,
+          0
+         ],
+         [
+          4,
+          0
+         ],
+         [
+          0,
+          3
+         ]
+        ],
+        "sides": [
+         "4 cm",
+         "5 cm",
+         "3 cm"
+        ],
+        "right": [
+         0
+        ],
+        "t": "right and scalene"
+       }
+      ]
+     }
+    ]
+   },
+   "line": "Names a triangle by its angle and by its sides.",
+   "materials": "3 straws, a paper corner"
+  }
+ }
+}

@@ -1,0 +1,276 @@
+{
+ "id": "G3_Partition_shapes_into_equal_areas",
+ "module": "g3_partition_shapes_into_equal_areas",
+ "gap": "The goal is to split a shape. No I Do splits a shape and the exit never asks for it.",
+ "swap": [
+  [
+   "ido-2",
+   "youdo-4"
+  ]
+ ],
+ "new": {
+  "exit-0": {
+   "item": "dict(prompt=\"Split it into 6 equal parts. What fraction is 1 part?\", svg=gshape([rect_cells(2, 6)], s=40, write=True), work=FR(), a=\"Each part has 2 squares. Each part is 1/6 of the area.\")",
+   "g": {
+    "intro": "In this problem we split a rectangle into equal parts. Then we name 1 part.",
+    "teach": "12 squares in 6 equal parts: 2 squares in each part. 1 part is 1 sixth.",
+    "how": [
+     "Count the squares: 12.",
+     "12 ÷ 6 = 2 squares in each part.",
+     "Draw 5 lines. 1 part is 1 sixth."
+    ],
+    "say": "I split it / into [6] *equal parts*. / 2 squares in each part. | Each part is [1 sixth] / of the area.",
+    "tier": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+    "watch": "Drawing 6 lines (makes 7 parts, or misses the edge). Response: “Count the parts, not the lines.”",
+    "concrete": [
+     "Make the rectangle with 12 square tiles.",
+     "Share the tiles into 6 equal groups: 2 in each.",
+     "Take 1 group: 1 sixth."
+    ],
+    "visual": [
+     "Draw a line after each column.",
+     "Write 2 in each part to check.",
+     "Write 1 on top and 6 on the bottom."
+    ],
+    "words": "How many squares in each part? How many equal parts?",
+    "best": [
+     {
+      "k": "partition",
+      "shape": "rectangle",
+      "parts": 6,
+      "shade": 1
+     },
+     {
+      "k": "grid",
+      "rows": 2,
+      "cols": 6
+     },
+     {
+      "k": "areatiles",
+      "cols": 6,
+      "rows": 2
+     }
+    ]
+   },
+   "g3": {
+    "say": "Do the exit ticket on your own.",
+    "ask": "How many squares are in each part?",
+    "right": "1: 6 parts of 2 squares, 1 sixth · 2: Equal, 3 squares in each part",
+    "mistake": "Writes 6: names the number of parts, not the fraction."
+   },
+   "steps": {
+    "goal": "We find: 6 equal parts, and the fraction for 1 part.",
+    "steps": [
+     "Count the squares: 12.",
+     "Share 12 squares into 6 equal parts: 12 ÷ 6 = 2.",
+     "Draw lines. Each part has 2 squares.",
+     "So there are 6 equal parts. Each part is 1/6 of the area."
+    ],
+    "why": "The 6 parts have the same number of squares, so 1 part is 1 of 6 equal parts.",
+    "say": [
+     "12 squares, 6 equal parts.",
+     "2 squares in each part.",
+     "Each part is 1 sixth."
+    ],
+    "answer": "Each part has 2 squares. Each part is 1/6 of the area.",
+    "keep": [
+     {
+      "k": "own",
+      "marks": []
+     },
+     [
+      {
+       "k": "own",
+       "marks": [],
+       "h": 170
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "12 ÷ 6 = 2"
+       ]
+      }
+     ],
+     {
+      "k": "own",
+      "marks": [
+       [
+        "line",
+        46,
+        6,
+        46,
+        86,
+        "r"
+       ],
+       [
+        "line",
+        86,
+        6,
+        86,
+        86,
+        "r"
+       ],
+       [
+        "line",
+        126,
+        6,
+        126,
+        86,
+        "r"
+       ],
+       [
+        "line",
+        166,
+        6,
+        166,
+        86,
+        "r"
+       ],
+       [
+        "line",
+        206,
+        6,
+        206,
+        86,
+        "r"
+       ]
+      ]
+     },
+     [
+      {
+       "k": "own",
+       "marks": [
+        [
+         "line",
+         46,
+         6,
+         46,
+         86,
+         "r"
+        ],
+        [
+         "line",
+         86,
+         6,
+         86,
+         86,
+         "r"
+        ],
+        [
+         "line",
+         126,
+         6,
+         126,
+         86,
+         "r"
+        ],
+        [
+         "line",
+         166,
+         6,
+         166,
+         86,
+         "r"
+        ],
+        [
+         "line",
+         206,
+         6,
+         206,
+         86,
+         "r"
+        ],
+        [
+         "fill",
+         6,
+         6,
+         40,
+         80,
+         "y"
+        ]
+       ],
+       "h": 170
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "eq",
+         "1 part = {b:1/6}",
+         36
+        ]
+       ]
+      }
+     ]
+    ],
+    "pic": {
+     "first": true,
+     "see": []
+    }
+   },
+   "line": "Splits a rectangle into 6 equal parts and names 1 part: 1/6.",
+   "materials": "12 square tiles, a ruler",
+   "draw": [
+    [
+     "line",
+     46,
+     6,
+     46,
+     86,
+     "r"
+    ],
+    [
+     "line",
+     86,
+     6,
+     86,
+     86,
+     "r"
+    ],
+    [
+     "line",
+     126,
+     6,
+     126,
+     86,
+     "r"
+    ],
+    [
+     "line",
+     166,
+     6,
+     166,
+     86,
+     "r"
+    ],
+    [
+     "line",
+     206,
+     6,
+     206,
+     86,
+     "r"
+    ]
+   ],
+   "pick": [
+    0
+   ],
+   "show": [
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "1",
+    "6"
+   ]
+  }
+ }
+}

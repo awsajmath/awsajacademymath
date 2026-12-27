@@ -1,0 +1,243 @@
+{
+ "id": "G4_Number_line_to_1000000",
+ "module": "g4_number_line_to_1000000",
+ "gap": "The Exit only asked for the value of an interval. The goal is to read and place numbers, and no I Do placed a number.",
+ "swap": [
+  [
+   "ido-2",
+   "youdo-5"
+  ]
+ ],
+ "new": {
+  "exit-0": {
+   "item": "dict(wide=True, prompt=\"Write the number at the arrow. Then draw an arrow at 720,000.\", svg=W(nl(700000, 800000, 5, labels=\"ends\", arrows=(760000,))), work=AN(fr(\"Red arrow: {B}\"), \"760,000\"), a=\"760,000; arrow at the first mark after 700,000\")",
+   "g": {
+    "intro": "In this problem we read a number and place a number on the same line.",
+    "teach": "100,000 shared by 5 intervals is 20,000 each. Count on from 700,000.",
+    "how": [
+     "Difference: 100,000. Count the intervals: 5.",
+     "100,000 ÷ 5 = 20,000.",
+     "The red arrow is 3 intervals on: 760,000.",
+     "720,000 is 1 interval on. Draw the arrow there."
+    ],
+    "say": "Each interval is [20,000]. | 3 *intervals* on is [760,000]. / 1 interval on is [720,000].",
+    "tier": "Give the first step: each interval is 20,000. Count on from 700,000.",
+    "watch": "Writing 730,000 (counts in 10,000s). Response: “Count on to the end. Do you land on 800,000?”",
+    "concrete": [
+     "Lay a strip of paper from 700,000 to 800,000. Fold it into 5 equal parts.",
+     "Put a counter on each part: 20,000 each.",
+     "Count on to the arrow. Then find 720,000."
+    ],
+    "visual": [
+     "Draw the line with 5 intervals.",
+     "Write 720,000, 740,000, 760,000, 780,000 under the marks."
+    ],
+    "words": "What is each interval worth? How many intervals from 700,000?",
+    "best": [
+     {
+      "k": "numberline",
+      "from": 700000,
+      "to": 800000,
+      "step": 20000,
+      "labels": "all"
+     },
+     {
+      "k": "estimateline",
+      "from": 700000,
+      "to": 800000,
+      "n": "?",
+      "at": 760000,
+      "half": true,
+      "ticks": "all"
+     },
+     {
+      "k": "barmodel",
+      "mode": "equal",
+      "total": 100000,
+      "groups": 5,
+      "each": "?",
+      "answer": 20000
+     }
+    ]
+   },
+   "g3": {
+    "say": "Work alone and show me what you learned today.",
+    "ask": "What number is at the arrow? Where is 720,000?",
+    "right": "760,000; arrow at the first mark after 700,000",
+    "mistake": "Writes 730,000: counts each interval as 10,000."
+   },
+   "steps": {
+    "goal": "We find: the number at the arrow and the place of 720,000.",
+    "steps": [
+     "From 700,000 to 800,000 is 100,000. There are 5 intervals.",
+     "100,000 ÷ 5 = 20,000. Each interval is worth 20,000.",
+     "The red arrow is 3 intervals after 700,000: 760,000.",
+     "So the arrow points to 760,000. 720,000 is 1 interval after 700,000. Draw an arrow there."
+    ],
+    "why": "We know what 1 interval is worth, so we can count on to read or to place a number.",
+    "say": [
+     "Each interval is 20,000.",
+     "Count on 3 intervals.",
+     "720,000 is at the first mark."
+    ],
+    "answer": "The arrow points to 760,000. 720,000 is at the first mark after 700,000.",
+    "keep": [
+     {
+      "k": "own",
+      "marks": [
+       [
+        "t",
+        125.0,
+        62,
+        "1",
+        "b",
+        22
+       ],
+       [
+        "t",
+        237.5,
+        62,
+        "2",
+        "b",
+        22
+       ],
+       [
+        "t",
+        350.0,
+        62,
+        "3",
+        "b",
+        22
+       ],
+       [
+        "t",
+        462.5,
+        62,
+        "4",
+        "b",
+        22
+       ],
+       [
+        "t",
+        575.0,
+        62,
+        "5",
+        "b",
+        22
+       ]
+      ]
+     },
+     [
+      {
+       "k": "own",
+       "marks": [
+        [
+         "path",
+         "M71 66Q125 30 179 66",
+         "o"
+        ],
+        [
+         "t",
+         125.0,
+         36,
+         "20,000",
+         "b",
+         22
+        ]
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "100,000 ÷ 5 = 20,000"
+       ],
+       "size": 30
+      }
+     ],
+     {
+      "k": "own",
+      "marks": [
+       [
+        "t",
+        181.2,
+        130,
+        "720,000",
+        "b",
+        20
+       ],
+       [
+        "t",
+        293.7,
+        130,
+        "740,000",
+        "b",
+        20
+       ],
+       [
+        "t",
+        406.3,
+        130,
+        "760,000",
+        "r",
+        20
+       ]
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "arrow",
+        181.2,
+        30,
+        181.2,
+        66,
+        "r"
+       ],
+       [
+        "t",
+        181.2,
+        22,
+        "720,000",
+        "r",
+        24
+       ],
+       [
+        "t",
+        406.3,
+        130,
+        "760,000",
+        "r",
+        20
+       ]
+      ]
+     }
+    ],
+    "pic": {
+     "first": true,
+     "see": []
+    }
+   },
+   "draw": [
+    [
+     "arrow",
+     181.2,
+     30,
+     181.2,
+     66,
+     "r"
+    ],
+    [
+     "t",
+     181.2,
+     22,
+     "720,000",
+     "r",
+     24
+    ]
+   ],
+   "line": "Reads 760,000 and places 720,000 on the line.",
+   "materials": "1 strip of paper, 5 counters"
+  }
+ }
+}

@@ -1,0 +1,216 @@
+{
+ "id": "G3_Interpret_charts",
+ "module": "g3_interpret_charts",
+ "gap": "Both exit questions ask about the key of a picture graph. The scale of a bar graph is never asked.",
+ "new": {
+  "exit-0": {
+   "item": "dict(prompt=\"How many children chose tennis?\", svg=bar_graph([\"Chess\", \"Tennis\", \"Judo\"], [4, 7, 10], 10, step=2, cw=90, gap=30, ylab=\"Children\", fs=34), work=AN(fr(\"{B} children\"), \"7\"), a=\"7 (halfway between 6 and 8)\")",
+   "g": {
+    "intro": "In this problem we read the scale of a bar graph.",
+    "teach": "The scale goes up in 2s. The tennis bar ends halfway between 6 and 8: 7.",
+    "how": [
+     "Read the scale: 0, 2, 4, 6, 8.",
+     "Look across from the top of the tennis bar.",
+     "It is halfway between 6 and 8: 7."
+    ],
+    "say": "The *scale* goes up in 2s. / I look across / from the top of the bar. | It is halfway / between 6 and 8. / [7] children.",
+    "tier": "Read the chess bar first: it ends on 4.",
+    "watch": "Writing 6 or 8 (the nearest line). Response: “Is the top on a line, or between 2 lines?”",
+    "concrete": [
+     "Build cube towers: 4, 7 and 10.",
+     "Stand them in a row like the bars.",
+     "Count the tennis tower: 7."
+    ],
+    "visual": [
+     "Lay a ruler across from the top of the tennis bar.",
+     "Write 7 on the scale, between 6 and 8."
+    ],
+    "words": "What does the scale go up in? Is the top on a line?",
+    "best": [
+     {
+      "k": "barchart",
+      "cats": [
+       "Chess",
+       "Tennis",
+       "Judo"
+      ],
+      "vals": [
+       4,
+       7,
+       10
+      ],
+      "step": 2,
+      "max": 10,
+      "axis": "Children"
+     },
+     {
+      "k": "datatable",
+      "cols": [
+       "Total"
+      ],
+      "rows": [
+       "Chess",
+       "Tennis",
+       "Judo"
+      ],
+      "data": [
+       [
+        4
+       ],
+       [
+        7
+       ],
+       [
+        10
+       ]
+      ]
+     },
+     {
+      "k": "tally",
+      "cats": [
+       "Tennis"
+      ],
+      "counts": [
+       7
+      ],
+      "work": {
+       "do": "twos",
+       "rows": [
+        [
+         "Tennis",
+         7
+        ]
+       ],
+       "by": 2,
+       "unit": "none",
+       "lim": 99,
+       "say": [
+        "Find {Tennis}. The bar ends between 6 and 8. Make 1 mark for each child.",
+        "Ring the marks in |2s|: 2, 4, 6. 1 mark is left.",
+        "6 and 1 more is 7. Tennis is [7]. // 7 is halfway from 6 to 8. // *7* children chose tennis."
+       ],
+       "eq": [
+        "Tennis:",
+        "7"
+       ],
+       "ans": 7
+      }
+     }
+    ]
+   },
+   "g3": {
+    "say": "Do the exit ticket on your own.",
+    "ask": "What does the scale go up in?",
+    "right": "1: 7 · 2: False, 1 circle = 2 children.",
+    "mistake": "Writes 6 for tennis: reads the line under the top of the bar."
+   },
+   "steps": {
+    "goal": "We find: how many children chose tennis.",
+    "steps": [
+     "Find the Tennis bar. The scale goes up in 2s.",
+     "Look across from the top of the bar to the scale.",
+     "The top is halfway between 6 and 8.",
+     "So 6 + 1 = 7. 7 children chose tennis."
+    ],
+    "why": "The scale goes up in 2s, so halfway between 2 lines is 1 more.",
+    "say": [
+     "The scale goes up in 2s.",
+     "It is halfway between 6 and 8.",
+     "It is 7."
+    ],
+    "answer": "7 children chose tennis.",
+    "keep": [
+     {
+      "k": "own",
+      "marks": [
+       [
+        "ring",
+        240,
+        81,
+        102,
+        170
+       ]
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "ring",
+        240,
+        81,
+        102,
+        170
+       ],
+       [
+        "line",
+        98,
+        87,
+        244,
+        87,
+        "r"
+       ]
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "line",
+        98,
+        87,
+        244,
+        87,
+        "r"
+       ],
+       [
+        "ring",
+        44,
+        46,
+        46,
+        40
+       ],
+       [
+        "ring",
+        44,
+        92,
+        46,
+        40
+       ]
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "line",
+        98,
+        87,
+        244,
+        87,
+        "r"
+       ],
+       [
+        "t",
+        291,
+        68,
+        "7",
+        "r",
+        36
+       ]
+      ]
+     }
+    ],
+    "pic": {
+     "first": true,
+     "see": []
+    }
+   },
+   "line": "Reads a bar that ends between 2 lines of the scale: 7.",
+   "materials": "a ruler",
+   "pick": [
+    1
+   ]
+  }
+ }
+}

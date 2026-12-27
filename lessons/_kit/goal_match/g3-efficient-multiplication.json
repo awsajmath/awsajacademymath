@@ -1,0 +1,358 @@
+{
+ "id": "G3_Efficient_multiplication",
+ "module": "g3_efficient_multiplication",
+ "gap": "The goal is to choose an efficient way and explain why. The Exit gives the way each time, and no I Do shows halve and double or a choice.",
+ "new": {
+  "ido-1": {
+   "item": "dict(wide=True, prompt=\"Work out 18 × 5 in 2 ways. Choose 1. Say why.\", svg=\"\", work=AN((lambda *x: \"\".join(__import__(\"defs._yb24\", fromlist=[\"fr\"]).fr(i) for i in x))(\"18 × 10 = {B}, half is {B}\", \"Halve and double: 9 × 10 = {B}\"), \"180\", \"90\", \"90\") + choices([\"18 × 10, then halve\", \"9 × 10\"]) + __import__(\"defs._yb24\", fromlist=[\"fr\"]).fr(\"I chose it because ___.\"), a=\"90 both ways. I chose 9 × 10 because it is 1 easy fact.\", notes=\"THINK ALOUD: “× 5 is half of × 10. 18 × 10 is 180. Half is 90.” Then: “I can also halve 18 and double 5: 9 × 10 is 90.” Choose: “Both are right. 9 × 10 is easier for me, because it is 1 easy fact.”\")",
+   "g": {
+    "intro": "In this problem we work out 18 × 5 in 2 ways. Then we choose.",
+    "teach": "Both ways are right. An efficient way has fewer, easier steps.",
+    "how": [
+     "× 5 is half of × 10: 180, half is 90.",
+     "Halve 18 and double 5: 9 × 10 = 90.",
+     "Choose 1 way. Say why."
+    ],
+    "say": "Halve 18: [9]. / Double 5: [10]. | 9 × 10 = [90]. | I chose this way *because* / it is [1 easy fact].",
+    "tier": "Do only 9 × 10 with ten rods. Then compare it with 180 cut in half.",
+    "watch": "Halving both numbers: 9 × 2. Response: “Halve one number. Double the other.”",
+    "concrete": [
+     "Make 5 rows of 18 counters.",
+     "Cut the array in half: 2 halves of 5 rows of 9.",
+     "Put 1 half under the other: 10 rows of 9 = 90."
+    ],
+    "visual": [
+     "Draw a bar for 18 × 10. Cut it in half: 90.",
+     "Draw 5 rows of 18. Cut it in half.",
+     "Put the halves together: 10 rows of 9."
+    ],
+    "words": "Same answer. Which way is easier? Why?",
+    "best": [
+     {
+      "k": "array",
+      "rows": 10,
+      "cols": 9,
+      "showTotal": true
+     },
+     {
+      "k": "barmodel",
+      "mode": "share",
+      "total": 180,
+      "groups": 2,
+      "each": "?",
+      "answer": 90
+     },
+     {
+      "k": "multchart",
+      "col": 10
+     }
+    ]
+   },
+   "g3": {
+    "say": "Both ways are right. I choose the way with easier steps, and I say why.",
+    "ask": "Which way is easier for you? Why?",
+    "right": "90 both ways. 9 × 10 is 1 easy fact.",
+    "mistake": "Halves both numbers and writes 9 × 2."
+   },
+   "steps": {
+    "goal": "We find: 18 × 5 in 2 ways. Then we choose a way and say why.",
+    "steps": [
+     "First way: 18 × 10 = 180.",
+     "× 5 is half of × 10. Half of 180 is 90.",
+     "Second way: halve 18 and double 5. 18 × 5 = 9 × 10.",
+     "9 × 10 = 90. The answer is the same.",
+     "So I choose 9 × 10, because it is 1 easy fact."
+    ],
+    "why": "Both ways give 90. 9 × 10 is quicker to work out than half of 180.",
+    "say": [
+     "Both ways give 90.",
+     "I choose 9 × 10",
+     "because it is 1 easy fact."
+    ],
+    "answer": "18 × 5 = 90. I chose 9 × 10 because it is 1 easy fact.",
+    "boxes": [
+     "180",
+     "90",
+     "90",
+     "it is 1 easy fact"
+    ],
+    "keep": [
+     {
+      "k": "eq",
+      "rows": [
+       "18 × 10 = 180"
+      ]
+     },
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "parts": [
+         [
+          90,
+          "18 × 5 = 90",
+          "b"
+         ],
+         [
+          90,
+          "the other half",
+          "w"
+         ]
+        ],
+        "top": "18 × 10 = 180"
+       }
+      ]
+     },
+     [
+      {
+       "k": "arr",
+       "r": 5,
+       "c": 18,
+       "cuts": [
+        9
+       ],
+       "side": "5",
+       "top": "9 and 9"
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "18 × 5 = 9 × 10"
+       ]
+      }
+     ],
+     [
+      {
+       "k": "eq",
+       "rows": [
+        "9 × 10 = 90"
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "18 × 5 = 90"
+       ]
+      }
+     ],
+     {
+      "k": "gk",
+      "p": [
+       [
+        "opt",
+        [
+         "18 × 10, then halve",
+         [
+          "9 × 10",
+          "now"
+         ]
+        ],
+        {
+         "per": 2
+        }
+       ],
+       [
+        "t",
+        "because it is 1 easy fact",
+        "b",
+        28
+       ]
+      ]
+     }
+    ],
+    "pic": {
+     "first": true,
+     "see": []
+    }
+   },
+   "materials": "counters, ten rods",
+   "show": [
+    "it is 1 easy fact"
+   ],
+   "pick": [
+    1
+   ]
+  },
+  "exit-1": {
+   "item": "dict(wide=True, prompt=\"Work out 26 × 5. Choose a way. Say why.\", svg=\"\", work=choices([\"26 × 10, then halve\", \"13 × 10\"]) + AN(__import__(\"defs._yb24\", fromlist=[\"fr\"]).fr(\"26 × 5 = {B}\"), \"130\") + __import__(\"defs._yb24\", fromlist=[\"fr\"]).fr(\"I chose it because ___.\"), a=\"130, with a reason (it is 1 easy fact)\")",
+   "g": {
+    "intro": "In this problem we choose a way to work out 26 × 5. Then we say why.",
+    "teach": "Both ways are right: half of 260 is 130, and 13 × 10 = 130. Listen for a reason about fewer or easier steps.",
+    "how": [
+     "Circle 1 way.",
+     "Work out 26 × 5 that way: 130.",
+     "Finish the sentence: “I chose it because ___.”"
+    ],
+    "say": "I chose [13 × 10]. / 13 × 10 = [130]. | I chose it *because* / it is [1 easy fact].",
+    "tier": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+    "watch": "Halving both numbers: 13 × 2 or 13 × 5. Note it for tomorrow.",
+    "concrete": [
+     "Take 13 ten rods.",
+     "Count in 10s: 130.",
+     "Take 26 ten rods and share them into 2 groups: 130 again."
+    ],
+    "visual": [
+     "Draw a bar for 26 × 10.",
+     "Cut it into 2 equal parts.",
+     "Write 130 in 1 part."
+    ],
+    "words": "Which way is easier for you? Why?",
+    "best": [
+     {
+      "k": "barmodel",
+      "mode": "share",
+      "total": 260,
+      "groups": 2,
+      "each": "?",
+      "answer": 130
+     },
+     {
+      "k": "base10",
+      "a": 130,
+      "op": "show",
+      "cols": [
+       "H",
+       "T",
+       "O"
+      ]
+     },
+     {
+      "k": "equalgroups",
+      "groups": 2,
+      "each": "?",
+      "total": 260,
+      "answer": 130
+     }
+    ]
+   },
+   "g3": {
+    "say": "Do the exit ticket on your own.",
+    "ask": "Which way did you choose? Why?",
+    "right": "1: 40 + 28 = 68 · 2: 130, with a reason",
+    "mistake": "Writes 65 for 2: halves 26 but does not double 5."
+   },
+   "steps": {
+    "goal": "We find: 26 × 5. We choose a way and say why.",
+    "steps": [
+     "One way: 26 × 10 = 260.",
+     "× 5 is half of × 10. Half of 260 is 130.",
+     "The other way: halve 26 and double 5. 26 × 5 = 13 × 10.",
+     "13 × 10 = 130. The answer is the same.",
+     "So I can choose 13 × 10, because it is 1 easy fact."
+    ],
+    "why": "Both ways give 130. An efficient way has fewer, easier steps.",
+    "say": [
+     "Both ways give 130.",
+     "I choose 13 × 10",
+     "because it is 1 easy fact."
+    ],
+    "answer": "26 × 5 = 130. Either way is right, with a reason.",
+    "boxes": [
+     "130",
+     "it is 1 easy fact"
+    ],
+    "keep": [
+     {
+      "k": "eq",
+      "rows": [
+       "26 × 10 = 260"
+      ]
+     },
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "parts": [
+         [
+          130,
+          "26 × 5 = 130",
+          "b"
+         ],
+         [
+          130,
+          "the other half",
+          "w"
+         ]
+        ],
+        "top": "26 × 10 = 260"
+       }
+      ]
+     },
+     [
+      {
+       "k": "arr",
+       "r": 5,
+       "c": 26,
+       "cuts": [
+        13
+       ],
+       "side": "5",
+       "top": "13 and 13"
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "26 × 5 = 13 × 10"
+       ]
+      }
+     ],
+     [
+      {
+       "k": "eq",
+       "rows": [
+        "13 × 10 = 130"
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "26 × 5 = 130"
+       ]
+      }
+     ],
+     {
+      "k": "gk",
+      "p": [
+       [
+        "opt",
+        [
+         "26 × 10, then halve",
+         [
+          "13 × 10",
+          "now"
+         ]
+        ],
+        {
+         "per": 2
+        }
+       ],
+       [
+        "t",
+        "because it is 1 easy fact",
+        "b",
+        28
+       ]
+      ]
+     }
+    ],
+    "pic": {
+     "first": true,
+     "see": []
+    }
+   },
+   "line": "Chooses a way, gets 130 and gives a reason.",
+   "materials": "ten rods",
+   "show": [
+    "40",
+    "28",
+    "40",
+    "28",
+    "68",
+    "it is 1 easy fact"
+   ],
+   "pick": [
+    1
+   ]
+  }
+ }
+}

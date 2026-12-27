@@ -1,0 +1,462 @@
+{
+ "id": "G4_Partition_numbers_to_1000000",
+ "module": "g4_partition_numbers_to_1000000",
+ "gap": "The goal is to break apart in different ways. The Exit only asked for the usual way, and a We Do asked for number words.",
+ "swap": [
+  [
+   "youdo-2",
+   "youdo-6"
+  ]
+ ],
+ "new": {
+  "wedo-2": {
+   "item": "dict(wide=True, prompt=\"Exchange 1 ten thousand for 10 thousands. Complete.\", svg=pvchart([62350], cols=COLS5, hot=\"Th\"), work=AN(big(\"62,350 = 50,000 + {B} + 300 + 50\"), \"12,000\"), a=\"12,000\", notes=\"1 ten thousand = 10 thousands. 2 thousands + 10 thousands = 12 thousands = 12,000. Still 62,350.\")",
+   "g": {
+    "intro": "In this problem we break apart a number in a different way.",
+    "teach": "Exchange 1 ten thousand for 10 thousands. Now there are 12 thousands: 12,000. The number is still 62,350.",
+    "how": [
+     "6 ten thousands: keep 5. That is 50,000.",
+     "The other 1 ten thousand is 10 thousands.",
+     "10 thousands + 2 thousands = 12 thousands: 12,000."
+    ],
+    "say": "I *exchange* 1 ten thousand / for 10 thousands. | 10 and 2 is [12] thousands. / That is [12,000].",
+    "tier": "Smaller: 2,350 = 1,000 + ___ + 50 first (1,300).",
+    "watch": "Writing 2,000. Response: “60,000 is now 50,000. Where did the 10,000 go?”",
+    "concrete": [
+     "Put 6, 2, 3, 5 counters in TTh, Th, H, T.",
+     "Exchange 1 ten thousand for 10 thousands.",
+     "Count the thousands: 12. That is 12,000."
+    ],
+    "visual": [
+     "Draw the chart with 62,350.",
+     "Cross out the 6. Write 5. Write 12 in the thousands."
+    ],
+    "words": "Is it still 62,350? How do you know?",
+    "best": [
+     {
+      "k": "pvchart",
+      "cols": [
+       "TTh",
+       "Th",
+       "H",
+       "T",
+       "O"
+      ],
+      "digits": "62350"
+     },
+     {
+      "k": "partwhole",
+      "whole": 62350,
+      "parts": [
+       50000,
+       "?",
+       300,
+       50
+      ],
+      "answer": 12000
+     },
+     {
+      "k": "barmodel",
+      "mode": "partwhole",
+      "whole": 62350,
+      "parts": [
+       50000,
+       "?",
+       300,
+       50
+      ],
+      "answer": 12000
+     }
+    ]
+   },
+   "g3": {
+    "say": "Take 1 ten thousand. Exchange it for 10 thousands.",
+    "ask": "How many thousands are there now?",
+    "right": "12,000",
+    "mistake": "Writes 2,000: forgets the 10 thousands from the exchange."
+   },
+   "steps": {
+    "goal": "We find: the missing part of 62,350.",
+    "steps": [
+     "62,350 has 6 ten thousands and 2 thousands. We keep only 5 ten thousands.",
+     "Exchange the other 1 ten thousand for 10 thousands.",
+     "10 thousands + 2 thousands = 12 thousands.",
+     "So 12 thousands is 12,000. The missing part is 12,000."
+    ],
+    "why": "An exchange does not change the value: 50,000 + 12,000 = 62,000.",
+    "say": [
+     "Exchange 1 ten thousand.",
+     "Now I have 12 thousands.",
+     "12 thousands is 12,000."
+    ],
+    "answer": "62,350 = 50,000 + 12,000 + 300 + 50.",
+    "keep": [
+     {
+      "k": "tab",
+      "head": [
+       "TTh",
+       "Th",
+       "H",
+       "T",
+       "O"
+      ],
+      "rows": [
+       [
+        "6",
+        "2",
+        "3",
+        "5",
+        "0"
+       ]
+      ],
+      "hc": [
+       0
+      ]
+     },
+     {
+      "k": "tab",
+      "head": [
+       "",
+       "TTh",
+       "Th",
+       "H",
+       "T",
+       "O"
+      ],
+      "rows": [
+       [
+        "start",
+        "6",
+        "2",
+        "3",
+        "5",
+        "0"
+       ],
+       [
+        "exchange",
+        "5",
+        "10 + 2",
+        "3",
+        "5",
+        "0"
+       ]
+      ],
+      "first": true,
+      "hc": [
+       1,
+       2
+      ]
+     },
+     [
+      {
+       "k": "tab",
+       "head": [
+        "",
+        "TTh",
+        "Th",
+        "H",
+        "T",
+        "O"
+       ],
+       "rows": [
+        [
+         "start",
+         "6",
+         "2",
+         "3",
+         "5",
+         "0"
+        ],
+        [
+         "exchange",
+         "5",
+         "12",
+         "3",
+         "5",
+         "0"
+        ]
+       ],
+       "first": true,
+       "hc": [
+        2
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "12 thousands = ?"
+       ]
+      }
+     ],
+     [
+      {
+       "k": "tab",
+       "head": [
+        "TTh",
+        "Th",
+        "H",
+        "T"
+       ],
+       "rows": [
+        [
+         "5",
+         "12",
+         "3",
+         "5"
+        ],
+        [
+         "50,000",
+         "12,000",
+         "300",
+         "50"
+        ]
+       ],
+       "hc": [
+        1
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "50,000 + 12,000 + 300 + 50"
+       ],
+       "size": 30
+      }
+     ]
+    ],
+    "pic": {
+     "first": true,
+     "see": []
+    }
+   },
+   "materials": "1 place value chart, 30 counters"
+  },
+  "exit-1": {
+   "item": "dict(wide=True, prompt=\"Complete.\", work=AN(frs(\"58,274 = 50,000 + 7,000\", \"+ {B} + 70 + 4\"), \"1,200\"), a=\"1,200\")",
+   "g": {
+    "intro": "In this problem we break apart 58,274 in a different way.",
+    "teach": "8,000 is now 7,000 and 1 more thousand. Exchange 1 thousand for 10 hundreds: 12 hundreds = 1,200.",
+    "how": [
+     "58,274 has 8 thousands. Keep 7: 7,000.",
+     "The other 1 thousand is 10 hundreds.",
+     "10 hundreds + 2 hundreds = 12 hundreds: 1,200."
+    ],
+    "say": "I *exchange* 1 thousand / for 10 hundreds. | 10 and 2 is [12] hundreds. / That is [1,200].",
+    "tier": "Smaller: 8,274 = 7,000 + ___ + 70 + 4. Exchange with counters.",
+    "watch": "Writing 200. Response: “8,000 is now 7,000. Where did the 1,000 go?”",
+    "concrete": [
+     "Put 5, 8, 2, 7, 4 counters in the chart.",
+     "Exchange 1 thousand for 10 hundreds.",
+     "Count the hundreds: 12. That is 1,200."
+    ],
+    "visual": [
+     "Draw the chart with 58,274.",
+     "Cross out the 8. Write 7. Write 12 in the hundreds."
+    ],
+    "words": "Is it still 58,274? Add the parts to check.",
+    "best": [
+     {
+      "k": "pvchart",
+      "cols": [
+       "TTh",
+       "Th",
+       "H",
+       "T",
+       "O"
+      ],
+      "digits": "58274"
+     },
+     {
+      "k": "partwhole",
+      "whole": 58274,
+      "parts": [
+       50000,
+       7000,
+       "?",
+       70,
+       4
+      ],
+      "answer": 1200
+     },
+     {
+      "k": "barmodel",
+      "mode": "partwhole",
+      "whole": 58274,
+      "parts": [
+       50000,
+       7000,
+       "?",
+       70,
+       4
+      ],
+      "answer": 1200
+     }
+    ]
+   },
+   "g3": {
+    "say": "Work alone and show me what you learned today.",
+    "ask": "How do you break apart 438,390?",
+    "right": "1: 400,000 + 30,000 + 8,000 + 300 + 90 · 2: 1,200",
+    "mistake": "Writes 200 in question 2: forgets the exchange."
+   },
+   "steps": {
+    "goal": "We find: the missing part of 58,274.",
+    "steps": [
+     "58,274 has 8 thousands and 2 hundreds. Only 7,000 is written.",
+     "Exchange the other 1 thousand for 10 hundreds.",
+     "10 hundreds + 2 hundreds = 12 hundreds.",
+     "So 12 hundreds is 1,200. The missing part is 1,200."
+    ],
+    "why": "An exchange does not change the value: 7,000 + 1,200 = 8,200.",
+    "say": [
+     "Exchange 1 thousand.",
+     "Now I have 12 hundreds.",
+     "12 hundreds is 1,200."
+    ],
+    "answer": "58,274 = 50,000 + 7,000 + 1,200 + 70 + 4.",
+    "keep": [
+     {
+      "k": "tab",
+      "head": [
+       "TTh",
+       "Th",
+       "H",
+       "T",
+       "O"
+      ],
+      "rows": [
+       [
+        "5",
+        "8",
+        "2",
+        "7",
+        "4"
+       ]
+      ],
+      "hc": [
+       1
+      ]
+     },
+     {
+      "k": "tab",
+      "head": [
+       "",
+       "TTh",
+       "Th",
+       "H",
+       "T",
+       "O"
+      ],
+      "rows": [
+       [
+        "start",
+        "5",
+        "8",
+        "2",
+        "7",
+        "4"
+       ],
+       [
+        "exchange",
+        "5",
+        "7",
+        "10 + 2",
+        "7",
+        "4"
+       ]
+      ],
+      "first": true,
+      "hc": [
+       2,
+       3
+      ]
+     },
+     [
+      {
+       "k": "tab",
+       "head": [
+        "",
+        "TTh",
+        "Th",
+        "H",
+        "T",
+        "O"
+       ],
+       "rows": [
+        [
+         "start",
+         "5",
+         "8",
+         "2",
+         "7",
+         "4"
+        ],
+        [
+         "exchange",
+         "5",
+         "7",
+         "12",
+         "7",
+         "4"
+        ]
+       ],
+       "first": true,
+       "hc": [
+        3
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "12 hundreds = ?"
+       ]
+      }
+     ],
+     [
+      {
+       "k": "tab",
+       "head": [
+        "TTh",
+        "Th",
+        "H",
+        "T",
+        "O"
+       ],
+       "rows": [
+        [
+         "5",
+         "7",
+         "12",
+         "7",
+         "4"
+        ],
+        [
+         "50,000",
+         "7,000",
+         "1,200",
+         "70",
+         "4"
+        ]
+       ],
+       "hc": [
+        2
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "7,000 + 1,200 = 8,200"
+       ]
+      }
+     ]
+    ],
+    "pic": {
+     "first": true,
+     "see": []
+    }
+   },
+   "line": "Breaks apart a number in a different way with an exchange: 1,200.",
+   "materials": "1 place value chart, 30 counters"
+  }
+ }
+}

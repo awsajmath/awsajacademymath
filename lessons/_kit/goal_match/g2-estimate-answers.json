@@ -1,0 +1,197 @@
+{
+ "id": "G2_Estimate_answers",
+ "module": "g2_estimate_answers",
+ "gap": "The goal is to estimate, then check the exact answer. The Exit and the I Do asked only for an estimate.",
+ "swap": [
+  [
+   "ido-1",
+   "wedo-1"
+  ]
+ ],
+ "new": {
+  "exit-0": {
+   "item": "dict(OLD, prompt=\"Estimate 806 − 291. Then work it out exactly.\", work=AN(ES(\"−\") + eqn(\"Exact: 806 − 291 = {B}\"), \"800\", \"300\", \"500\", \"515\"), a=\"Estimate: 800 − 300 = 500 · Exact: 515, close to 500\", multistep=False)",
+   "g": {
+    "intro": "In this problem we estimate 806 − 291. Then we find the exact answer.",
+    "teach": "The estimate tells us about how big the answer is. The exact answer must be close to it.",
+    "how": [
+     "806 is close to 800. 291 is close to 300.",
+     "Estimate: 800 − 300 = 500.",
+     "Exact: exchange 1 hundred for 10 tens. 806 − 291 = 515.",
+     "Check: 515 is close to 500."
+    ],
+    "say": "806 is *close to* [800]. / 291 is close to [300]. / 800 − 300 = [500]. | Exact: [515]. / 515 is close to 500.",
+    "tier": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+    "watch": "Writing 800 − 200 = 600 (291 to 200). Response: “Is 291 closer to 200 or 300?”",
+    "concrete": [
+     "Make 806 with 8 flats and 6 cubes.",
+     "Estimate: take 3 flats from 8 flats: 500.",
+     "Exact: exchange 1 flat for 10 rods. Take away 291. Count: 515."
+    ],
+    "visual": [
+     "Mark 806 and 291 on number lines. Write the closest hundreds.",
+     "Subtract the hundreds.",
+     "Write 806 − 291 in columns. Work it out."
+    ],
+    "words": "First about how big. Then exactly.",
+    "best": [
+     {
+      "k": "column",
+      "op": "-",
+      "a": 806,
+      "b": 291
+     },
+     {
+      "k": "base10",
+      "a": 806,
+      "b": 291,
+      "op": "-"
+     },
+     {
+      "k": "numberline",
+      "from": 800,
+      "to": 900,
+      "step": 10,
+      "labels": [
+       800,
+       850,
+       900
+      ],
+      "marks": [
+       806
+      ]
+     }
+    ]
+   },
+   "g3": {
+    "say": "Work alone, then check how you feel.",
+    "ask": "What is your estimate? Is the exact answer close to it?",
+    "right": "800 − 300 = 500 · Exact: 515",
+    "mistake": "Writes 800 − 200 = 600: rounds 291 down to 200."
+   },
+   "steps": {
+    "goal": "We find: an estimate for 806 − 291. Then the exact answer.",
+    "steps": [
+     "806 is close to 800. 291 is close to 300.",
+     "Estimate: 800 − 300 = 500.",
+     "Exact: exchange 1 hundred for 10 tens. 10 tens − 9 tens = 1 ten.",
+     "Ones: 6 − 1 = 5. Hundreds: 7 − 2 = 5.",
+     "So 806 − 291 = 515. It is close to 500."
+    ],
+    "why": "The estimate is close to the exact answer, so 515 is sensible.",
+    "say": [
+     "The estimate is 500.",
+     "The exact answer is 515.",
+     "515 is close to 500."
+    ],
+    "answer": "Estimate: 800 − 300 = 500. Exact: 806 − 291 = 515.",
+    "keep": [
+     {
+      "k": "gk",
+      "p": [
+       [
+        "nl",
+        800,
+        900,
+        10,
+        {
+         "m": {
+          "806": "r"
+         },
+         "l": [
+          800,
+          900
+         ]
+        }
+       ],
+       [
+        "nl",
+        200,
+        300,
+        10,
+        {
+         "m": {
+          "291": "b"
+         },
+         "l": [
+          200,
+          300
+         ]
+        }
+       ]
+      ]
+     },
+     {
+      "k": "gk",
+      "p": [
+       [
+        "eq",
+        "806 − 291",
+        36
+       ],
+       [
+        "eq",
+        "800 − 300 = {b:500}",
+        36
+       ]
+      ]
+     },
+     {
+      "k": "gk",
+      "p": [
+       [
+        "b10",
+        7,
+        10,
+        6,
+        {
+         "lab": "806 = 7 hundreds, 10 tens, 6 ones"
+        }
+       ]
+      ]
+     },
+     {
+      "k": "gk",
+      "p": [
+       [
+        "b10",
+        7,
+        10,
+        6,
+        {
+         "x": [
+          2,
+          9,
+          1
+         ],
+         "lab": "806 − 291"
+        }
+       ]
+      ]
+     },
+     {
+      "k": "gk",
+      "p": [
+       [
+        "eq",
+        "Estimate: 800 − 300 = {b:500}",
+        32
+       ],
+       [
+        "eq",
+        "Exact: 806 − 291 = {b:515}",
+        32
+       ]
+      ]
+     }
+    ],
+    "pic": {
+     "first": true,
+     "see": []
+    }
+   },
+   "line": "Estimate 500, exact 515. Shows: finds the close hundreds, then checks with the exact answer.",
+   "materials": "base-ten blocks: 8 flats, 10 rods, 6 cubes"
+  }
+ }
+}

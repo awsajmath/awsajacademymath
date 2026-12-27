@@ -1,0 +1,442 @@
+{
+ "id": "G2_Measure_and_draw_accurately",
+ "module": "g2_measure_and_draw_accurately",
+ "gap": "The goal says draw a line. The Exit did not ask it, and no I Do showed it.",
+ "new": {
+  "ido-1": {
+   "item": "dict(OLD, svg=on_ruler(4.5, n=8, ppc=60).replace('viewBox=\"0 0 532 108\" width=\"532\"', 'viewBox=\"-70 0 672 108\" width=\"672\"'), prompt=\"How long is the line in mm? Draw a line just as long.\", work=fr(\"{B} mm\") + DRAW, a=\"45 mm; a 45 mm line\", notes=\"4 cm is 40 mm. Count the small marks after 4: 5 more mm. 40 + 5 = 45 mm. To draw it: dot at 0, dot at 45 mm, join the dots.\")",
+   "g": {
+    "intro": "In this problem we measure a line in mm. Then we draw a line of the same length.",
+    "teach": "4 cm is 40 mm, and 5 small marks more: 45 mm. To draw, put a dot at 0 and a dot at 45 mm. Join them.",
+    "how": [
+     "Whole cm: 4 cm is 40 mm.",
+     "Count small marks: 5. 40 + 5 = 45.",
+     "Draw a dot. Put 0 on the dot.",
+     "Draw a dot at 45 mm. Join the dots."
+    ],
+    "say": "4 cm is 40 mm. / 40 + 5 = [45]. | A dot at *0*. A dot at [45]. / Join the dots.",
+    "tier": "Give 4 cm = 40 mm. The student counts the 5 small marks.",
+    "watch": "Drawing from the end of the ruler, not from 0. Response: “Where is 0 on your ruler?”",
+    "concrete": [
+     "Put a real ruler on the line. Read 45 mm.",
+     "Hold the ruler still on paper. Dot at 0, dot at 45 mm.",
+     "Join the dots. Measure again to check."
+    ],
+    "visual": [
+     "Point to 4 cm: 40 mm. Count 5 small marks.",
+     "Draw a dot at 0 and a dot at 45 mm.",
+     "Join the dots along the ruler."
+    ],
+    "words": "Start at 0. Where does the line end? Hold the ruler still.",
+    "best": [
+     {
+      "k": "ruler",
+      "unit": "cm",
+      "length": 15,
+      "start": 0,
+      "end": 4.5,
+      "mm": true,
+      "object": "stick"
+     },
+     {
+      "k": "numberline",
+      "from": 40,
+      "to": 50,
+      "step": 1,
+      "labels": [
+       40,
+       50
+      ],
+      "marks": [
+       {
+        "at": 45,
+        "show": "?",
+        "answer": 45
+       }
+      ]
+     },
+     {
+      "k": "convert",
+      "pair": "cm-mm",
+      "rows": [
+       1,
+       2,
+       10
+      ],
+      "job": {
+       "t": "measure",
+       "v": 45,
+       "want": "small",
+       "th": "line"
+      }
+     }
+    ]
+   },
+   "g3": {
+    "say": "I measure first. Then I draw: dot at 0, dot at the end, join.",
+    "ask": "Where do I put the first dot?",
+    "right": "45 mm; a 45 mm line",
+    "mistake": "Draws from the end of the ruler, not from 0."
+   },
+   "steps": {
+    "goal": "We find: how long the line is in mm. Then we draw it.",
+    "steps": [
+     "The line starts at 0. The last cm mark is 4 cm. That is 40 mm.",
+     "Count 5 small marks more: 40 + 5 = 45. The line is 45 mm.",
+     "Draw: put 0 of the ruler on a dot. Make a dot at 45 mm.",
+     "So join the 2 dots. The new line is 45 mm too."
+    ],
+    "why": "Both lines go from 0 to 45 mm on the ruler.",
+    "say": [
+     "4 cm is 40 mm.",
+     "40 + 5 = 45.",
+     "Dot at 0, dot at 45. Join."
+    ],
+    "answer": "45 mm, and a line 45 mm long.",
+    "keep": [
+     {
+      "k": "own",
+      "marks": [
+       [
+        "ring",
+        250,
+        72,
+        32,
+        34,
+        "r"
+       ],
+       [
+        "line",
+        26,
+        22,
+        266,
+        22,
+        "r"
+       ],
+       [
+        "t",
+        146,
+        8,
+        "40 mm",
+        "k",
+        24
+       ]
+      ],
+      "crop": [
+       0,
+       -50,
+       532,
+       158
+      ]
+     },
+     [
+      {
+       "k": "own",
+       "marks": [
+        [
+         "ring",
+         250,
+         72,
+         32,
+         34,
+         "r"
+        ],
+        [
+         "line",
+         26,
+         22,
+         266,
+         22,
+         "r"
+        ],
+        [
+         "t",
+         146,
+         8,
+         "40 mm",
+         "k",
+         24
+        ],
+        [
+         "line",
+         266,
+         22,
+         296,
+         22,
+         "o"
+        ],
+        [
+         "t",
+         290,
+         8,
+         "5",
+         "k",
+         24
+        ]
+       ],
+       "h": 180,
+       "crop": [
+        0,
+        -50,
+        532,
+        158
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "40 + 5 = 45"
+       ]
+      }
+     ],
+     {
+      "k": "own",
+      "marks": [
+       [
+        "dot",
+        26,
+        -30,
+        "r"
+       ],
+       [
+        "dot",
+        296,
+        -30,
+        "r"
+       ]
+      ],
+      "crop": [
+       0,
+       -50,
+       532,
+       158
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "dot",
+        26,
+        -30,
+        "r"
+       ],
+       [
+        "dot",
+        296,
+        -30,
+        "r"
+       ],
+       [
+        "line",
+        26,
+        -30,
+        296,
+        -30,
+        "r"
+       ]
+      ],
+      "crop": [
+       0,
+       -50,
+       532,
+       158
+      ]
+     }
+    ],
+    "pic": {
+     "first": true,
+     "see": []
+    }
+   },
+   "materials": "1 cm ruler, 1 sharp pencil"
+  },
+  "exit-0": {
+   "item": "dict(OLD, prompt=\"How long is the line? Then draw a line 10 cm long.\", work=fr(\"{B} cm\") + DRAW, a=\"7 cm; a 10 cm line\")",
+   "g": {
+    "intro": "In this problem we measure a line. Then we draw a line.",
+    "teach": "A line that starts at 0 ends at its length. To draw 10 cm, go from 0 to 10.",
+    "how": [
+     "The line starts at 0. Read the end: 7.",
+     "Draw a dot. Put 0 on the dot.",
+     "Draw a dot at 10. Join the dots."
+    ],
+    "say": "The line *starts at 0*. / It is [7] cm long. | A dot at *0*. A dot at [10]. / Join the dots.",
+    "tier": "Give the first dot at 0. The student finds 10 and joins the dots.",
+    "watch": "Drawing 9 cm (starts at 1). Response: “What number do we start at?”",
+    "concrete": [
+     "Lay 1 cm cubes along the line. Count 7.",
+     "Put a ruler on paper. Dot at 0, dot at 10.",
+     "Join the dots."
+    ],
+    "visual": [
+     "Follow the dashed line down from the end. Read 7.",
+     "Draw a dot at 0 and a dot at 10.",
+     "Join the dots along the ruler."
+    ],
+    "words": "Start at 0. Where does the line end?",
+    "best": [
+     {
+      "k": "ruler",
+      "unit": "cm",
+      "length": 15,
+      "start": 0,
+      "end": 7,
+      "mm": true,
+      "object": "stick"
+     },
+     {
+      "k": "ruler",
+      "unit": "cm",
+      "length": 15,
+      "start": 0,
+      "end": 10,
+      "mm": true,
+      "object": "stick"
+     },
+     {
+      "k": "convert",
+      "pair": "cm-mm",
+      "rows": [
+       1,
+       2,
+       10
+      ],
+      "job": {
+       "t": "measure",
+       "v": 70,
+       "want": "big",
+       "th": "line"
+      }
+     }
+    ]
+   },
+   "g3": {
+    "say": "Work alone, then check how you feel.",
+    "ask": "How long is the line? Where does a 10 cm line start and end?",
+    "right": "7 cm; a line from 0 to 10 cm",
+    "mistake": "Draws from 1 to 10: the line is only 9 cm."
+   },
+   "steps": {
+    "goal": "We find: how long the line is. Then we draw a 10 cm line.",
+    "steps": [
+     "The line starts at 0. Follow the other end down.",
+     "It ends at 7. The line is 7 cm long.",
+     "Draw: put 0 of the ruler on a dot. Make a dot at 10.",
+     "So join the dots. The new line is 10 cm long."
+    ],
+    "why": "The number of cm from 0 is the length.",
+    "say": [
+     "Start at 0.",
+     "It is 7 cm long.",
+     "Dot at 0, dot at 10. Join."
+    ],
+    "answer": "7 cm, and a line 10 cm long.",
+    "keep": [
+     {
+      "k": "own",
+      "marks": [
+       [
+        "ring",
+        12,
+        72,
+        28,
+        32
+       ]
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "ring",
+        12,
+        72,
+        28,
+        32
+       ],
+       [
+        "ring",
+        332,
+        72,
+        32,
+        32
+       ]
+      ]
+     },
+     {
+      "k": "line",
+      "lo": 0,
+      "hi": 12,
+      "step": 1,
+      "lab": 1,
+      "pts": [
+       [
+        0,
+        "0",
+        "r"
+       ],
+       [
+        10,
+        "10",
+        "r"
+       ]
+      ]
+     },
+     [
+      {
+       "k": "bar",
+       "rows": [
+        {
+         "parts": [
+          [
+           10,
+           "10 cm",
+           "r"
+          ],
+          [
+           2,
+           "",
+           "n"
+          ]
+         ],
+         "lab": ""
+        }
+       ],
+       "h": 90
+      },
+      {
+       "k": "line",
+       "lo": 0,
+       "hi": 12,
+       "step": 1,
+       "lab": 1,
+       "pts": [
+        [
+         0,
+         "0",
+         "r"
+        ],
+        [
+         10,
+         "10",
+         "r"
+        ]
+       ],
+       "h": 150
+      }
+     ]
+    ],
+    "pic": {
+     "first": true,
+     "see": []
+    }
+   },
+   "line": "Reads 7 cm and draws from 0 to 10 cm.",
+   "materials": "1 cm ruler, 1 sharp pencil",
+   "show": [
+    "7"
+   ]
+  }
+ }
+}

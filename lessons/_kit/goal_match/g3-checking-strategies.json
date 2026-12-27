@@ -1,0 +1,193 @@
+{
+ "id": "G3_Checking_strategies",
+ "module": "g3_checking_strategies",
+ "gap": "The goal says check with the inverse and with an estimate. The exit had no estimate.",
+ "new": {
+  "exit-1": {
+   "item": "dict(prompt=\"Noor says 3,912 − 1,895 = 1,017. Estimate to check. Is Noor right?\", work=AN(fr(\"3,900 − 1,900 = {B}\"), \"2,000\") + circ([\"Yes\", \"No\"]), a=\"2,000. No. 1,017 is too small. The answer is 2,017.\")",
+   "g": {
+    "intro": "In this problem we check Noor's answer with an estimate.",
+    "teach": "The estimate is 2,000. 1,017 is far from 2,000, so Noor is not right.",
+    "how": [
+     "Round: 3,912 is about 3,900. 1,895 is about 1,900.",
+     "3,900 − 1,900 = 2,000.",
+     "1,017 is much less than 2,000. Circle No."
+    ],
+    "say": "I *estimate* to check. | 3,900 − 1,900 = [2,000]. / 1,017 is too [small]. / Noor is [not right].",
+    "tier": "Do 39 − 19 = 20 first. Then 3,900 − 1,900.",
+    "watch": "Circling Yes with no compare. Response: “Is 1,017 close to 2,000?”",
+    "concrete": [
+     "Put 2,000 and 1,017 on a desk number line, 0 to 4,000.",
+     "Point to both numbers. Are they close?"
+    ],
+    "visual": [
+     "Draw a number line from 0 to 4,000.",
+     "Mark the estimate, 2,000. Mark Noor's answer, 1,017.",
+     "They are not close: circle No."
+    ],
+    "words": "The answer must be close to the estimate.",
+    "best": [
+     {
+      "k": "numberline",
+      "from": 0,
+      "to": 4000,
+      "step": 1000,
+      "labels": "all",
+      "jumps": [
+       [
+        3900,
+        2000,
+        "−1900"
+       ]
+      ]
+     },
+     {
+      "k": "column",
+      "op": "-",
+      "a": "3,900",
+      "b": "1,900",
+      "mode": "steps"
+     },
+     {
+      "k": "base10",
+      "a": 3900,
+      "b": 1900,
+      "op": "-"
+     }
+    ]
+   },
+   "g3": {
+    "say": "Do the exit ticket on your own.",
+    "ask": "Is 1,017 close to the estimate?",
+    "right": "1: 4,647 − 1,432 = 3,215 · 2: 2,000. No.",
+    "mistake": "Circles Yes for 2: finds 2,000 but does not compare."
+   },
+   "steps": {
+    "goal": "We decide: is Noor right?",
+    "steps": [
+     "Estimate: 3,912 is about 3,900. 1,895 is about 1,900.",
+     "Subtract: 3,900 − 1,900 = 2,000.",
+     "Compare 1,017 with 2,000. It is much smaller.",
+     "So Noor is not right. Circle No."
+    ],
+    "why": "The answer must be close to the estimate. 1,017 is not close to 2,000.",
+    "say": [
+     "3,900 − 1,900 = 2,000.",
+     "1,017 is too small.",
+     "Noor is not right."
+    ],
+    "answer": "The estimate is 2,000. 1,017 is too small. No.",
+    "keep": [
+     {
+      "k": "eq",
+      "rows": [
+       "3,912 → 3,900",
+       "1,895 → 1,900"
+      ]
+     },
+     {
+      "k": "line",
+      "lo": 0,
+      "hi": 4000,
+      "step": 1000,
+      "lab": [
+       0,
+       1000,
+       2000,
+       3000,
+       4000
+      ],
+      "jumps": [
+       [
+        3900,
+        2000,
+        "−1,900"
+       ]
+      ],
+      "pts": [
+       [
+        3900,
+        "3,900",
+        "b"
+       ]
+      ]
+     },
+     {
+      "k": "line",
+      "lo": 0,
+      "hi": 4000,
+      "step": 1000,
+      "lab": [
+       0,
+       2000,
+       3000,
+       4000
+      ],
+      "pts": [
+       [
+        2000,
+        "estimate",
+        "b"
+       ],
+       [
+        1017,
+        "1,017",
+        "r"
+       ]
+      ],
+      "jumps": []
+     },
+     [
+      {
+       "k": "eq",
+       "rows": [
+        [
+         "2,000",
+         "the estimate"
+        ],
+        [
+         "1,017",
+         "Noor's answer"
+        ]
+       ],
+       "h": 210
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "opt",
+         [
+          "Yes",
+          [
+           "No",
+           "now"
+          ]
+         ],
+         {
+          "per": 2
+         }
+        ]
+       ]
+      }
+     ]
+    ],
+    "pic": {
+     "first": true,
+     "see": []
+    }
+   },
+   "line": "Estimates 2,000 and sees that 1,017 is too small.",
+   "materials": "1 number line from 0 to 4,000",
+   "show": [
+    "4,647",
+    "1,432",
+    "3,215",
+    "2,000"
+   ],
+   "pick": [
+    1
+   ]
+  }
+ }
+}

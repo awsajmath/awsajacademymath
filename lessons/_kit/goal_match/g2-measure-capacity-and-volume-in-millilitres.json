@@ -1,0 +1,585 @@
+{
+ "id": "G2_Measure_capacity_and_volume_in_millilitres",
+ "module": "g2_measure_capacity_and_volume_in_millilitres",
+ "gap": "The Exit said “10 equal parts” and never asked what 1 interval is worth, the second half of the goal.",
+ "new": {
+  "exit-0": {
+   "item": "dict(OLD, prompt=\"Read the volume.\", work=AN(frs(\"1 interval = {B} mL\", \"Volume = {B} mL\"), \"100\", \"400\"), a=\"100 mL; 400 mL\")",
+   "g": {
+    "intro": "In this problem we find 1 interval. Then we read the volume.",
+    "teach": "10 equal parts share 1,000 mL: 100 mL each. The water is at the 4th mark: 400 mL.",
+    "how": [
+     "Count the equal parts: 10.",
+     "1,000 ÷ 10 = 100.",
+     "Count up: 100, 200, 300, 400."
+    ],
+    "say": "10 *equal parts*, / so 1 interval / is [100] mL. | 100, 200, 300, [400]. / The volume is [400] mL.",
+    "tier": "Count the equal parts together first. Then find 1 interval.",
+    "watch": "Writing 4 for the volume (counts the marks). Response: “What is 1 interval worth?”",
+    "concrete": [
+     "Tape a strip with 10 equal parts up a 1,000 mL pitcher.",
+     "Pour water to the 4th mark.",
+     "Count up in 100s to the water."
+    ],
+    "visual": [
+     "Point to the 1,000 mL mark at the top.",
+     "Count the spaces from the bottom: 10.",
+     "Write 100, 200, 300, 400 by the marks."
+    ],
+    "words": "Count the parts. Find 1 interval. Then count up to the water.",
+    "best": [
+     {
+      "k": "jug",
+      "value": 400,
+      "max": 1000,
+      "step": 100,
+      "minor": 1,
+      "unit": "ml"
+     },
+     {
+      "k": "numberline",
+      "from": 0,
+      "to": 1000,
+      "step": 100,
+      "labels": "ends",
+      "marks": [
+       {
+        "at": 400,
+        "show": "?",
+        "answer": 400
+       }
+      ]
+     },
+     {
+      "k": "barmodel",
+      "mode": "share",
+      "total": 1000,
+      "groups": 10,
+      "each": "?",
+      "answer": 100,
+      "unit": "mL"
+     }
+    ]
+   },
+   "g3": {
+    "say": "Show me what you learned today on your own.",
+    "ask": "What is 1 interval worth? What is the volume?",
+    "right": "1 interval = 100 mL; volume = 400 mL",
+    "mistake": "Writes 4 mL: counts the marks, not 100 mL for each."
+   },
+   "steps": {
+    "goal": "We find: what 1 interval is worth, then the volume.",
+    "steps": [
+     "Find 0 at the bottom of the pitcher and the labeled mark 1,000 mL. There are 10 small steps between them.",
+     "Share 1,000 mL into 10 equal steps: 1,000 ÷ 10 = 100.",
+     "Start at 0, the bottom of the pitcher. Count on 4 steps.",
+     "So 1 interval is 100 mL. 100, 200, 300, 400. The volume is 400 mL."
+    ],
+    "why": "The 10 equal steps share 1,000 mL. We count on from the bottom.",
+    "say": [
+     "1 interval is 100 mL.",
+     "I count on 4 steps.",
+     "The volume is 400 mL."
+    ],
+    "answer": "1 interval = 100 mL. The volume is 400 mL.",
+    "keep": [
+     {
+      "k": "own",
+      "marks": [
+       [
+        "t",
+        154,
+        322,
+        "0",
+        "r",
+        30
+       ],
+       [
+        "ring",
+        20,
+        32,
+        142,
+        36
+       ],
+       [
+        "path",
+        "M208,322.0 Q228,308.3 208,298.6",
+        "o"
+       ],
+       [
+        "t",
+        238,
+        308.3,
+        "1",
+        "k",
+        20
+       ],
+       [
+        "path",
+        "M208,294.6 Q228,280.9 208,271.2",
+        "o"
+       ],
+       [
+        "t",
+        238,
+        280.9,
+        "2",
+        "k",
+        20
+       ],
+       [
+        "path",
+        "M208,267.2 Q228,253.5 208,243.8",
+        "o"
+       ],
+       [
+        "t",
+        238,
+        253.5,
+        "3",
+        "k",
+        20
+       ],
+       [
+        "path",
+        "M208,239.8 Q228,226.1 208,216.4",
+        "o"
+       ],
+       [
+        "t",
+        238,
+        226.1,
+        "4",
+        "k",
+        20
+       ],
+       [
+        "path",
+        "M208,212.4 Q228,198.7 208,189.0",
+        "o"
+       ],
+       [
+        "t",
+        238,
+        198.7,
+        "5",
+        "k",
+        20
+       ],
+       [
+        "path",
+        "M208,185.0 Q228,171.3 208,161.6",
+        "o"
+       ],
+       [
+        "t",
+        238,
+        171.3,
+        "6",
+        "k",
+        20
+       ],
+       [
+        "path",
+        "M208,157.6 Q228,143.9 208,134.2",
+        "o"
+       ],
+       [
+        "t",
+        238,
+        143.9,
+        "7",
+        "k",
+        20
+       ],
+       [
+        "path",
+        "M208,130.2 Q228,116.5 208,106.8",
+        "o"
+       ],
+       [
+        "t",
+        238,
+        116.5,
+        "8",
+        "k",
+        20
+       ],
+       [
+        "path",
+        "M208,102.8 Q228,89.1 208,79.4",
+        "o"
+       ],
+       [
+        "t",
+        238,
+        89.1,
+        "9",
+        "k",
+        20
+       ],
+       [
+        "path",
+        "M208,75.4 Q228,61.7 208,52.0",
+        "o"
+       ],
+       [
+        "t",
+        238,
+        61.7,
+        "10",
+        "k",
+        20
+       ]
+      ],
+      "crop": [
+       17,
+       0,
+       366,
+       340
+      ]
+     },
+     [
+      {
+       "k": "own",
+       "marks": [
+        [
+         "t",
+         154,
+         322,
+         "0",
+         "r",
+         30
+        ],
+        [
+         "path",
+         "M208,322.0 Q228,308.3 208,298.6",
+         "o"
+        ],
+        [
+         "t",
+         248,
+         308.3,
+         "100",
+         "k",
+         20
+        ],
+        [
+         "path",
+         "M208,294.6 Q228,280.9 208,271.2",
+         "o"
+        ],
+        [
+         "t",
+         248,
+         280.9,
+         "100",
+         "k",
+         20
+        ],
+        [
+         "path",
+         "M208,267.2 Q228,253.5 208,243.8",
+         "o"
+        ],
+        [
+         "t",
+         248,
+         253.5,
+         "100",
+         "k",
+         20
+        ],
+        [
+         "path",
+         "M208,239.8 Q228,226.1 208,216.4",
+         "o"
+        ],
+        [
+         "t",
+         248,
+         226.1,
+         "100",
+         "k",
+         20
+        ],
+        [
+         "path",
+         "M208,212.4 Q228,198.7 208,189.0",
+         "o"
+        ],
+        [
+         "t",
+         248,
+         198.7,
+         "100",
+         "k",
+         20
+        ],
+        [
+         "path",
+         "M208,185.0 Q228,171.3 208,161.6",
+         "o"
+        ],
+        [
+         "t",
+         248,
+         171.3,
+         "100",
+         "k",
+         20
+        ],
+        [
+         "path",
+         "M208,157.6 Q228,143.9 208,134.2",
+         "o"
+        ],
+        [
+         "t",
+         248,
+         143.9,
+         "100",
+         "k",
+         20
+        ],
+        [
+         "path",
+         "M208,130.2 Q228,116.5 208,106.8",
+         "o"
+        ],
+        [
+         "t",
+         248,
+         116.5,
+         "100",
+         "k",
+         20
+        ],
+        [
+         "path",
+         "M208,102.8 Q228,89.1 208,79.4",
+         "o"
+        ],
+        [
+         "t",
+         248,
+         89.1,
+         "100",
+         "k",
+         20
+        ],
+        [
+         "path",
+         "M208,75.4 Q228,61.7 208,52.0",
+         "o"
+        ],
+        [
+         "t",
+         248,
+         61.7,
+         "100",
+         "k",
+         20
+        ]
+       ],
+       "crop": [
+        17,
+        0,
+        366,
+        340
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "1,000 ÷ 10 = 100"
+       ]
+      }
+     ],
+     {
+      "k": "own",
+      "marks": [
+       [
+        "t",
+        154,
+        322,
+        "0",
+        "r",
+        30
+       ],
+       [
+        "path",
+        "M208,322.0 Q228,308.3 208,298.6",
+        "o"
+       ],
+       [
+        "t",
+        238,
+        308.3,
+        "1",
+        "k",
+        20
+       ],
+       [
+        "path",
+        "M208,294.6 Q228,280.9 208,271.2",
+        "o"
+       ],
+       [
+        "t",
+        238,
+        280.9,
+        "2",
+        "k",
+        20
+       ],
+       [
+        "path",
+        "M208,267.2 Q228,253.5 208,243.8",
+        "o"
+       ],
+       [
+        "t",
+        238,
+        253.5,
+        "3",
+        "k",
+        20
+       ],
+       [
+        "path",
+        "M208,239.8 Q228,226.1 208,216.4",
+        "o"
+       ],
+       [
+        "t",
+        238,
+        226.1,
+        "4",
+        "k",
+        20
+       ]
+      ],
+      "crop": [
+       17,
+       0,
+       366,
+       340
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "t",
+        154,
+        322,
+        "0",
+        "r",
+        30
+       ],
+       [
+        "path",
+        "M208,322.0 Q228,308.3 208,298.6",
+        "o"
+       ],
+       [
+        "t",
+        248,
+        308.3,
+        "100",
+        "k",
+        20
+       ],
+       [
+        "path",
+        "M208,294.6 Q228,280.9 208,271.2",
+        "o"
+       ],
+       [
+        "t",
+        248,
+        280.9,
+        "200",
+        "k",
+        20
+       ],
+       [
+        "path",
+        "M208,267.2 Q228,253.5 208,243.8",
+        "o"
+       ],
+       [
+        "t",
+        248,
+        253.5,
+        "300",
+        "k",
+        20
+       ],
+       [
+        "path",
+        "M208,239.8 Q228,226.1 208,216.4",
+        "o"
+       ],
+       [
+        "t",
+        248,
+        226.1,
+        "400",
+        "k",
+        20
+       ]
+      ],
+      "crop": [
+       17,
+       0,
+       366,
+       340
+      ]
+     }
+    ],
+    "pic": {
+     "first": true,
+     "see": []
+    }
+   },
+   "materials": "1 pitcher of 1,000 mL, water",
+   "line": "Finds 1 interval (100 mL) and counts up: 400 mL.",
+   "draw": [
+    [
+     "t",
+     244,
+     294.6,
+     "100",
+     "r",
+     22
+    ],
+    [
+     "t",
+     244,
+     267.2,
+     "200",
+     "r",
+     22
+    ],
+    [
+     "t",
+     244,
+     239.8,
+     "300",
+     "r",
+     22
+    ],
+    [
+     "t",
+     244,
+     212.4,
+     "400",
+     "r",
+     22
+    ]
+   ]
+  }
+ }
+}

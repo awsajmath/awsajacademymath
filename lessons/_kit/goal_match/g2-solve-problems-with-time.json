@@ -1,0 +1,503 @@
+{
+ "id": "G2_Solve_problems_with_time",
+ "module": "g2_solve_problems_with_time",
+ "gap": "The goal says find a start time. No slide showed one or asked for one.",
+ "new": {
+  "ido-2": {
+   "item": "dict(prompt=\"A class lasts 25 minutes. It ends at 2:10. Find the start time.\", svg=jline([(0.05, \"\"), (0.59, \"2:00\"), (0.95, \"2:10\")], [(2, 1, \"−10\"), (1, 0, \"−15\")], w=460, fs=28), work=fr(\"It starts at {B}\"), a=\"1:45\", notes=\"Start at the end time, 2:10. Go back 10 minutes to 2:00. 15 minutes are left. Go back 15 more: 1:45.\")",
+   "g": {
+    "intro": "In this problem we find a start time.",
+    "teach": "We know the end, so we go back. Go back to the o’clock first, then the rest.",
+    "how": [
+     "Start at the end: 2:10.",
+     "25 is 10 and 15. Go back 10 to 2:00.",
+     "Go back 15 more to 1:45.",
+     "Check: 1:45 and 25 minutes more is 2:10."
+    ],
+    "say": "I know the end, / so I *go back*. | 10 minutes back is 2:00. / 15 more is [1:45]. | It starts at [1:45].",
+    "tier": "Go back only 10 minutes first: 2:00. Then go back 15 more.",
+    "watch": "Writing 2:35 (goes on). Response: “Is the start before or after the end?”",
+    "concrete": [
+     "Set a geared clock to 2:10.",
+     "Turn the long hand back 10 minutes: 2:00.",
+     "Turn it back 15 more: 1:45."
+    ],
+    "visual": [
+     "Draw a time line. Write 2:10 at the right end.",
+     "Jump back 10 to 2:00.",
+     "Jump back 15 to 1:45."
+    ],
+    "words": "The start is before the end. Which way do we jump?",
+    "best": [
+     {
+      "k": "clock",
+      "time": "2:10",
+      "to": "1:45"
+     },
+     {
+      "k": "timeline",
+      "start": "1:45",
+      "end": "2:10",
+      "ticks": 5
+     },
+     {
+      "k": "partwhole",
+      "whole": 25,
+      "parts": [
+       10,
+       "?"
+      ],
+      "answer": 15
+     }
+    ]
+   },
+   "g3": {
+    "say": "I know the end time. So I jump back.",
+    "ask": "Is the start before or after 2:10?",
+    "right": "1:45",
+    "mistake": "Writes 2:35: jumps on 25 minutes, not back."
+   },
+   "steps": {
+    "goal": "We find: the start time of the class.",
+    "steps": [
+     "The class ends at 2:10. The start is before that. Go back.",
+     "25 is 10 and 15. Jump back 10 minutes to 2:00.",
+     "Jump back 15 more minutes.",
+     "So the class starts at 1:45."
+    ],
+    "why": "From 1:45 to 2:10 is 25 minutes.",
+    "say": [
+     "I know the end. I go back.",
+     "10 minutes back is 2:00.",
+     "15 more is 1:45."
+    ],
+    "answer": "The class starts at 1:45.",
+    "keep": [
+     {
+      "k": "open",
+      "stops": [
+       "?",
+       "",
+       "2:10"
+      ],
+      "jumps": [],
+      "at": [
+       0,
+       15,
+       25
+      ]
+     },
+     {
+      "k": "open",
+      "stops": [
+       "?",
+       "2:00",
+       "2:10"
+      ],
+      "jumps": [
+       [
+        2,
+        1,
+        "−10 min"
+       ]
+      ],
+      "at": [
+       0,
+       15,
+       25
+      ]
+     },
+     {
+      "k": "open",
+      "stops": [
+       "?",
+       "2:00",
+       "2:10"
+      ],
+      "jumps": [
+       [
+        2,
+        1,
+        "−10 min"
+       ],
+       [
+        1,
+        0,
+        "−15 min"
+       ]
+      ],
+      "at": [
+       0,
+       15,
+       25
+      ]
+     },
+     {
+      "k": "open",
+      "stops": [
+       "1:45",
+       "2:00",
+       "2:10"
+      ],
+      "jumps": [
+       [
+        2,
+        1,
+        "−10 min"
+       ],
+       [
+        1,
+        0,
+        "−15 min"
+       ]
+      ],
+      "at": [
+       0,
+       15,
+       25
+      ]
+     }
+    ],
+    "pic": {
+     "first": true,
+     "see": []
+    }
+   },
+   "materials": "1 geared clock"
+  },
+  "youdo-1": {
+   "item": "dict(stars=1, prompt=\"PE lasts 20 minutes. It ends at 11:40. Find the start time.\", svg=jline([(0.05, \"\"), (0.95, \"11:40\")], [(1, 0, \"−20\")], w=460, fs=28), work=TIME, a=\"11:20\")",
+   "g": {
+    "intro": "In this problem we find a start time.",
+    "teach": "We know the end, so we go back 20 minutes.",
+    "how": [
+     "Start at 11:40.",
+     "Go back 20 minutes.",
+     "Write 11:20."
+    ],
+    "say": "I know the end, / so I *go back*. | 20 minutes before 11:40 / is [11:20].",
+    "tier": "Go back 10 minutes first: 11:30. Then 10 more.",
+    "watch": "Writing 12:00 (goes on). Response: “Is the start before or after the end?”",
+    "concrete": [
+     "Set a geared clock to 11:40.",
+     "Turn the long hand back 20 minutes.",
+     "Read the time: 11:20."
+    ],
+    "visual": [
+     "Write 11:40 at the right end of a time line.",
+     "Jump back 20 minutes.",
+     "Write 11:20."
+    ],
+    "words": "The start is before the end. Jump back.",
+    "best": [
+     {
+      "k": "clock",
+      "time": "11:40",
+      "to": "11:20"
+     },
+     {
+      "k": "timeline",
+      "start": "11:20",
+      "end": "11:40",
+      "ticks": 5
+     },
+     {
+      "k": "partwhole",
+      "whole": 40,
+      "parts": [
+       20,
+       "?"
+      ],
+      "answer": 20
+     }
+    ]
+   },
+   "g3": {
+    "say": "Find the end time first. Then go back.",
+    "ask": "Which way do we jump?",
+    "right": "11:20",
+    "mistake": "Writes 12:00: jumps on 20 minutes, not back."
+   },
+   "steps": {
+    "goal": "We find: the start time of PE.",
+    "steps": [
+     "PE ends at 11:40. The start is before that.",
+     "Jump back 10 minutes to 11:30.",
+     "Jump back 10 more minutes.",
+     "So PE starts at 11:20."
+    ],
+    "why": "From 11:20 to 11:40 is 20 minutes.",
+    "say": [
+     "Start at 11:40.",
+     "Go back 20 minutes.",
+     "PE starts at 11:20."
+    ],
+    "answer": "PE starts at 11:20.",
+    "keep": [
+     {
+      "k": "open",
+      "stops": [
+       "?",
+       "",
+       "11:40"
+      ],
+      "jumps": [],
+      "at": [
+       0,
+       10,
+       20
+      ]
+     },
+     {
+      "k": "open",
+      "stops": [
+       "?",
+       "11:30",
+       "11:40"
+      ],
+      "jumps": [
+       [
+        2,
+        1,
+        "−10 min"
+       ]
+      ],
+      "at": [
+       0,
+       10,
+       20
+      ]
+     },
+     {
+      "k": "open",
+      "stops": [
+       "?",
+       "11:30",
+       "11:40"
+      ],
+      "jumps": [
+       [
+        2,
+        1,
+        "−10 min"
+       ],
+       [
+        1,
+        0,
+        "−10 min"
+       ]
+      ],
+      "at": [
+       0,
+       10,
+       20
+      ]
+     },
+     {
+      "k": "open",
+      "stops": [
+       "11:20",
+       "11:30",
+       "11:40"
+      ],
+      "jumps": [
+       [
+        2,
+        1,
+        "−10 min"
+       ],
+       [
+        1,
+        0,
+        "−10 min"
+       ]
+      ],
+      "at": [
+       0,
+       10,
+       20
+      ]
+     }
+    ],
+    "pic": {
+     "first": true,
+     "see": []
+    }
+   },
+   "materials": "1 geared clock"
+  },
+  "exit-0": {
+   "item": "dict(OLD, prompt=\"Each lesson lasts 30 minutes. Write the times.\", work=fr(\"9:45 to {B}\") + fr(\"{B} to 3:10\"), a=\"10:15; 2:40\")",
+   "g": {
+    "intro": "In this problem we find an end time and a start time.",
+    "teach": "To find the end, go on. To find the start, go back.",
+    "how": [
+     "End: 9:45, 15 more is 10:00, 15 more is 10:15.",
+     "Start: 3:10, back 10 is 3:00, back 20 is 2:40.",
+     "Write 10:15 and 2:40."
+    ],
+    "say": "To find the end, I go *on*. / It ends at [10:15]. | To find the start, I go *back*. / It starts at [2:40].",
+    "tier": "Do o’clock times first: starts 9:00, lasts 30 minutes.",
+    "watch": "Writing 3:40 for the start (goes on). Response: “Is the start before or after the end?”",
+    "concrete": [
+     "Set a geared clock to 9:45. Turn it on 30 minutes: 10:15.",
+     "Set it to 3:10.",
+     "Turn it back 30 minutes: 2:40."
+    ],
+    "visual": [
+     "Draw a time line from 9:45. Jump on 15 and 15.",
+     "Draw a time line that ends at 3:10.",
+     "Jump back 10 and 20."
+    ],
+    "words": "Do we go on or go back?",
+    "best": [
+     {
+      "k": "clock",
+      "time": "9:45",
+      "to": "10:15"
+     },
+     {
+      "k": "clock",
+      "time": "3:10",
+      "to": "2:40"
+     },
+     {
+      "k": "timeline",
+      "start": "9:45",
+      "end": "10:15",
+      "ticks": 5
+     }
+    ]
+   },
+   "g3": {
+    "say": "Work alone, then check how you feel.",
+    "ask": "Do you go on or go back to find the start?",
+    "right": "1: 10:15; 2:40 · 2: 75 minutes",
+    "mistake": "Writes 9:75 for 1: adds 30 to 45 and does not pass the hour."
+   },
+   "steps": {
+    "goal": "We find: an end time and a start time.",
+    "steps": [
+     "The end: jump on from 9:45. 15 minutes to 10:00, then 15 more.",
+     "The first lesson ends at 10:15.",
+     "The start: jump back from 3:10. 10 minutes to 3:00, then 20 more.",
+     "So the first lesson ends at 10:15, and the second lesson starts at 2:40."
+    ],
+    "why": "Go on to find the end. Go back to find the start.",
+    "say": [
+     "Go on to find the end: 10:15.",
+     "Go back to find the start: 2:40."
+    ],
+    "answer": "Ends 10:15. Starts 2:40.",
+    "keep": [
+     {
+      "k": "open",
+      "stops": [
+       "9:45",
+       "10:00",
+       "?"
+      ],
+      "jumps": [
+       [
+        0,
+        1,
+        "+15 min"
+       ],
+       [
+        1,
+        2,
+        "+15 min"
+       ]
+      ],
+      "at": [
+       0,
+       15,
+       30
+      ]
+     },
+     {
+      "k": "open",
+      "stops": [
+       "9:45",
+       "10:00",
+       "10:15"
+      ],
+      "jumps": [
+       [
+        0,
+        1,
+        "+15 min"
+       ],
+       [
+        1,
+        2,
+        "+15 min"
+       ]
+      ],
+      "at": [
+       0,
+       15,
+       30
+      ]
+     },
+     {
+      "k": "open",
+      "stops": [
+       "?",
+       "3:00",
+       "3:10"
+      ],
+      "jumps": [
+       [
+        2,
+        1,
+        "−10 min"
+       ],
+       [
+        1,
+        0,
+        "−20 min"
+       ]
+      ],
+      "at": [
+       0,
+       20,
+       30
+      ]
+     },
+     {
+      "k": "tab",
+      "head": [
+       "",
+       "start",
+       "end"
+      ],
+      "rows": [
+       [
+        "lesson 1",
+        "9:45",
+        "10:15"
+       ],
+       [
+        "lesson 2",
+        "2:40",
+        "3:10"
+       ]
+      ]
+     }
+    ],
+    "pic": {
+     "first": true,
+     "see": []
+    }
+   },
+   "line": "10:15 and 2:40: goes on for the end, goes back for the start.",
+   "materials": "1 geared clock",
+   "show": [
+    "10:15",
+    "2:40",
+    "75"
+   ]
+  }
+ }
+}

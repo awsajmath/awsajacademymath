@@ -1,0 +1,316 @@
+{
+ "id": "G1_Compose_and_recompose_shapes",
+ "module": "g1_compose_and_recompose_shapes",
+ "gap": "The Exit joined 2 triangles only once. The goal also joins the new shapes. We Do 2 and 3 break up a hexagon, and no I Do showed that.",
+ "swap": [
+  [
+   "ido-1",
+   "wedo-2"
+  ]
+ ],
+ "new": {
+  "exit-0": {
+   "item": "dict(wide=True, prompt=\"Write the letter of each new shape.\", svg=svg.stack(join(P(tri(0,0,\"bl\"),\"pink\"),P(tri(0,0,\"tr\"),\"pink\")), shapes_row([[(0,0),(2,0),(2,1),(0,1)],[(0,0),(1,0),(1,1),(0,1)],CIRC],size=96,gap=34,letters=True),gap=22), work=AN(fr(\"2 triangles make {B}\")+fr(\"2 of those make {B}\"),\"B\",\"A\"), a=\"2 triangles make B (square) · 2 squares make A (rectangle)\")",
+   "g": {
+    "intro": "In this problem we join 2 triangles. Then we join 2 of the new shape.",
+    "teach": "2 triangles make a square. 2 squares make a rectangle.",
+    "how": [
+     "Put the long sides of the triangles together: a square. Write B.",
+     "Put 2 squares side by side: a rectangle. Write A."
+    ],
+    "say": "2 triangles make / a *square*: [B]. | 2 squares make / a *rectangle*: [A].",
+    "tier": "First task: join 2 paper triangles. Name the shape.",
+    "watch": "Writing B two times. Response: “Put 2 squares side by side. Are all the sides still equal?”",
+    "concrete": [
+     "Join 2 paper triangles on the long side: a square.",
+     "Join 2 more: another square.",
+     "Put the 2 squares side by side: a rectangle."
+    ],
+    "visual": [
+     "Draw a square. Draw a line from corner to corner.",
+     "Draw another square next to it.",
+     "Trace around the outside."
+    ],
+    "words": "What do 2 triangles make? Now join 2 of those.",
+    "best": [
+     {
+      "k": "patternblocks",
+      "set": "blocks",
+      "pieces": [
+       "square",
+       "square"
+      ],
+      "outline": "rectangle"
+     },
+     {
+      "k": "shapes2d",
+      "shapes": [
+       "right triangle",
+       "square",
+       "rectangle"
+      ]
+     },
+     {
+      "k": "geoboard",
+      "size": 5,
+      "shapes": [
+       [
+        [
+         0,
+         0
+        ],
+        [
+         2,
+         0
+        ],
+        [
+         2,
+         2
+        ],
+        [
+         0,
+         2
+        ]
+       ],
+       [
+        [
+         0,
+         0
+        ],
+        [
+         4,
+         0
+        ],
+        [
+         4,
+         2
+        ],
+        [
+         0,
+         2
+        ]
+       ]
+      ],
+      "show": [
+       "sides"
+      ]
+     }
+    ]
+   },
+   "g3": {
+    "say": "Show me what you learned today on your own.",
+    "ask": "What shape do the 2 triangles make?",
+    "right": "2 triangles make B (square) · 2 squares make A (rectangle)",
+    "mistake": "Writes B two times: thinks 2 squares make a square."
+   },
+   "steps": {
+    "goal": "We find: the shape 2 triangles make, then the shape 2 of those make.",
+    "steps": [
+     "Put the 2 long sides together. 4 equal sides: a square, B.",
+     "Now take 2 squares.",
+     "Put them side by side. 2 long sides and 2 short sides.",
+     "So 2 triangles make B. 2 squares make A, a rectangle."
+    ],
+    "why": "Shapes join to make a new shape. New shapes join to make another shape.",
+    "say": [
+     "2 triangles make a square.",
+     "2 squares make a rectangle."
+    ],
+    "answer": "2 triangles make B. 2 squares make A.",
+    "keep": [
+     {
+      "k": "grid",
+      "x": [
+       0,
+       8
+      ],
+      "y": [
+       0,
+       5
+      ],
+      "noax": true,
+      "polys": [
+       {
+        "p": [
+         [
+          1,
+          1
+         ],
+         [
+          4,
+          1
+         ],
+         [
+          1,
+          4
+         ]
+        ],
+        "c": "r"
+       },
+       {
+        "p": [
+         [
+          4,
+          1
+         ],
+         [
+          4,
+          4
+         ],
+         [
+          1,
+          4
+         ]
+        ],
+        "c": "r"
+       }
+      ]
+     },
+     {
+      "k": "grid",
+      "x": [
+       0,
+       8
+      ],
+      "y": [
+       0,
+       5
+      ],
+      "noax": true,
+      "polys": [
+       {
+        "p": [
+         [
+          0.5,
+          1
+         ],
+         [
+          3,
+          1
+         ],
+         [
+          3,
+          3.5
+         ],
+         [
+          0.5,
+          3.5
+         ]
+        ],
+        "c": "r"
+       },
+       {
+        "p": [
+         [
+          4.5,
+          1
+         ],
+         [
+          7,
+          1
+         ],
+         [
+          7,
+          3.5
+         ],
+         [
+          4.5,
+          3.5
+         ]
+        ],
+        "c": "r"
+       }
+      ]
+     },
+     {
+      "k": "grid",
+      "x": [
+       0,
+       8
+      ],
+      "y": [
+       0,
+       5
+      ],
+      "noax": true,
+      "polys": [
+       {
+        "p": [
+         [
+          1.5,
+          1
+         ],
+         [
+          4,
+          1
+         ],
+         [
+          4,
+          3.5
+         ],
+         [
+          1.5,
+          3.5
+         ]
+        ],
+        "c": "r"
+       },
+       {
+        "p": [
+         [
+          4,
+          1
+         ],
+         [
+          6.5,
+          1
+         ],
+         [
+          6.5,
+          3.5
+         ],
+         [
+          4,
+          3.5
+         ]
+        ],
+        "c": "r"
+       }
+      ]
+     },
+     {
+      "k": "gk",
+      "p": [
+       [
+        "t",
+        "2 triangles make B.",
+        "b",
+        30
+       ],
+       [
+        "t",
+        "2 squares make A.",
+        "b",
+        30
+       ]
+      ]
+     }
+    ],
+    "pic": {
+     "first": true,
+     "see": []
+    },
+    "boxes": [
+     "B",
+     "A"
+    ]
+   },
+   "line": "Joins 2 triangles to a square, then 2 squares to a rectangle.",
+   "materials": "4 paper triangles",
+   "show": [
+    "B",
+    "A"
+   ]
+  }
+ }
+}
