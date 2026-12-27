@@ -48,7 +48,7 @@ def solve(q, svg, body):
     if has(r'^Subtract \d'): return N[0] - N[1]
     if has(r'^Round \d'): n, to = N; return (n + to // 2) // to * to
     if has(r'2 division facts'): a, b, t = N[:3]; assert a * b == t; return facts2(a, b, t)
-    if has(r'missing number'): a, t = map(int, re.search(r'(\d+) ×\s*= (\d+)', body).groups()); assert t % a == 0; return t // a
+    if has(r'the missing number\.'): a, t = map(int, re.search(r'(\d+) ×\s*= (\d+)', body).groups()); assert t % a == 0; return t // a
     # fractions
     if has(r'fraction of the circle'): return Fr(*circle(svg))
     if has(r'to make 1 whole'): n, d = M.parts(svg)[0]; return Fr(d - n, d)
@@ -100,6 +100,46 @@ def solve(q, svg, body):
     if has(r'dots are in'): s, a, b, c, d = N; assert a * b == s and b == d and len(re.findall(r'<circle', svg)) == s; return c * d
     if has(r'How much heavier'): a, b, c, d = N; g = a * 1000 + b - c * 1000 - d; return [g // 1000, g % 1000]
     if has(r'total mass'): return N[0] + N[1]
+    # days 20 to 24
+    if has(r'^Circle all the multiples'): k = N[0]; return [n for n in map(int, re.findall(r'\d+', body.replace(q, ''))) if n % k == 0]
+    if has(r'^Count in \d+s'):
+        V = sorted((x, int(v)) for x, y, v in T(svg)); R = sorted(at(e, 'x') for e in re.findall(r'<rect[^>]*>', svg)); st = R[1] - R[0]; at_ = {min(range(len(R)), key=lambda i: abs(R[i] + st / 2 - x)): v for x, v in V}
+        out = [at_[i - 1] + N[0] if i - 1 in at_ else None for i in range(len(R)) if i not in at_]; assert all(at_[i + 1] - at_[i] == N[0] for i in at_ if i + 1 in at_); return out
+    if has(r'perimeter is \d+ m'): L = labels(svg); a = N[0] - sum(L); to_scale(svg, L + [a]); return a
+    if has(r'24-hour clock'): h, m = map(int, re.search(r'(\d+):(\d\d) p\.m', q).groups()); assert tuple(map(int, clocks[0])) == (h, m); return ' '.join([f'{h + 12}:{m:02d}'])
+    if has(r'missing numbers in the \d column'):
+        G = [(x, y, int(v)) for x, y, v in T(svg) if v.isdigit()]; xs, ys = sorted({x for x, y, v in G}), sorted({y for x, y, v in G}); D = {(x, y): v for x, y, v in G}; col = [x for x in xs if D.get((x, ys[0])) == N[0]][0]
+        return [z for y in ys if (col, y) not in D for z in [D[xs[0], y] * N[0]]]
+    if has(r'odd or even'): return 'odd' if N[0] * N[1] % 2 else 'even'
+    if has(r'^Which fraction is greater|^Use the bars|^Shade the bottom bar'): return M.solve(q, svg, body)
+    if has(r'^48 students|^There are \d+ tiles'): t, e = N[:2]; assert t % e == 0; return [t, e, t // e]
+    if has(r'more squares make an area'): return N[0] - len(M.shaded(svg))
+    if has(r'^\d+ × \d+ = \d+. Use this fact'): return [z for a, o, b in re.findall(r'(\d+) ([×÷]) (\d+)', body.replace(q, '')) for z in (int(a), int(b), int(a) * int(b) if o == '×' else int(a) // int(b))]
+    if has(r'rows of \d+ muffins'): c, a, b = N; return [a, b, a * b, a * b, c, a * b * c]
+    if has(r'^Multiply \d+ × \d+ × \d+'): a, b, c = N; return [a, c, a * c, a * c, b, a * b * c]
+    if has(r'It has \d+ equal rows'): return [N[0], N[1], N[0] // N[1]]
+    if has(r'liters do \d+ bottles|chairs. How many chairs|markers are in'): e, g = N; g, e = (e, g) if has('rows of chairs') else (g, e); return [g, e, g * e]
+    if has(r'^How many books do|more votes does'):
+        L = T(svg); k = int(re.search(r'= (\d+)', ' '.join(v for *_, v in L))[1]); full = [(at(e, 'cy')) for e in re.findall(r'<circle[^>]*>', svg)]; half = [float(m) for m in re.findall(r'<path d="M[\d.]+,[\d.]+[^>]*?A[^>]*?"', svg) and [re.search(r'M[\d.]+[ ,]([\d.]+)', p).group(1) for p in re.findall(r'<path[^>]*A[^>]*>', svg)]]
+        val = lambda n: next(sum(abs(c - y) < 22 for c in full) * k + sum(abs(c - y) < 30 for c in half) * k // 2 for x, y, v in L if v == n); names = [v for *_, v in L if v in q]
+        return val(names[0]) if has('^How many books') else val('Red') - val('Blue')
+    if has(r'^Break \d+ rows'): a, b, c, d = N[:4]; assert c + d == a; return [c, b, c * b, d, b, d * b, c * b, d * b, a * b]
+    if has(r'Turn the array'): return N[1] * N[0]
+    if has(r'^Order from smallest'): return [z for f in sorted({Fr(1, int(d)) for d in re.findall(r'>(\d+)<', svg) if d != '1'}) for z in (1, f.denominator)]
+    if has(r'^Break \d+ into|pancakes'):
+        t = N[0]; g = int(re.search(r'÷ (\d)', q + body)[1]); a, b = [int(v) for *_, v in T(svg) if int(v) != t]; assert a + b == t and a % g == b % g == 0; return [a, g, a // g, b, g, b // g, a // g, b // g, t // g]
+    if has(r'^Find the missing side'):
+        P = [tuple(map(float, p.split(','))) for p in re.search(r'<polygon points="([^"]+)"', svg).group(1).split()]; S = [math.dist(P[i], P[(i + 1) % 6]) for i in range(6)]; L = [(x, y, int(v.split()[0])) for x, y, v in T(svg) if v != '?']; mid = [((P[i][0] + P[(i + 1) % 6][0]) / 2, (P[i][1] + P[(i + 1) % 6][1]) / 2) for i in range(6)]
+        qx, qy = next((x, y) for x, y, v in T(svg) if v == '?'); i = min(range(6), key=lambda j: math.dist(mid[j], (qx, qy))); u = max(S) / max(v for *_, v in L) if i != max(range(6), key=lambda j: S[j]) else S[5] / L[-1][2]; a = S[i] / u; assert abs(a - round(a)) < .05; return round(a)
+    if has(r'^Circle the isosceles'):
+        G = [sorted(int(v) for v in re.findall(r'>(\d+) cm<', g)) for g in re.split(r'(?=<g transform="translate)', svg)[1:]]; G = [g for g in G if len(g) == 3]; return ['ABC'[i] for i, g in enumerate(G) if len(set(g)) == 2]
+    if has(r'^Circle all the right triangles'):
+        out = []
+        for l, p in zip('ABCD', re.findall(r'<polygon points="([^"]+)"', svg)):
+            P = [tuple(map(float, x.split(','))) for x in p.split()]
+            c = [abs(sum((P[j][z] - P[i][z]) * (P[k][z] - P[i][z]) for z in (0, 1))) / math.dist(P[i], P[j]) / math.dist(P[i], P[k]) for i, j, k in ((0, 1, 2), (1, 0, 2), (2, 0, 1))]; assert min(c) < .02 or min(c) > .2
+            if min(c) < .02: out.append(l)
+        return out
     # time, data
     if has(r'digital time'): h, m = map(int, clocks[0]); return [h, m]
     if has(r'Where does the bar'):

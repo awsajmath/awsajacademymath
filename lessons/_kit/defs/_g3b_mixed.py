@@ -293,7 +293,7 @@ def sides(src, pts, S, unit, prompt, pic, wrong=None, miss=None, ask="How many s
         return P(src, prompt, f"{p} {unit}", [{"k": "perimeter", "sides": S, "show": "perimeter", "units": unit}, BAR(S, "?", unit=unit, answer=p), around(S)], "the perimeter of the shape", [f"There are {len(S)} sides: {', '.join(map(str, S[:-1]))} and {S[-1]}.", f"Add each side once: {how}.", f"The perimeter is {p} {unit}."], why,
                  ["Go all the way around.", "Add each side once.", f"The perimeter is {p} {unit}."], wrong or f"Forgets 1 side: {p - S[-1]}.", ["Put a string all the way around the shape.", "Measure the string."], ["Put a dot at the corner where you start.", "Check off each side as you add it."], svg=pic, work=fr("{B} " + unit), keep=[sh([0]), sh(al), with_eq(sh(al), f"[{p}] {unit}")], ask=ask)
     K = [v for i, v in enumerate(S) if i != miss]; k = sum(K); m = S[miss]
-    return P(src, prompt, f"{m} {unit}", [BAR(K + ["?"], p, unit=unit, answer=m), JMP(0, p, [[k, p, f"+{m}"]]), COL("-", p, k)], "the length of the missing side", [f"Add the sides we know: {' + '.join(map(str, K))} = {k}.", f"The perimeter is {p}. Subtract: {p} − {k} = {m}.", f"The missing side is {m} {unit}."], "All the sides together make the perimeter.",
+    return P(src, prompt, f"{m} {unit}", [BAR(K + ["?"], p, unit=unit, answer=m), JMP(0, p, [[k, p, f"+{m}"]]), TAB1(["Sides", "Length"], [["the sides we know", f"{k} {unit}"], ["all the way around", f"{p} {unit}"], ["missing side", f"{p} − {k} = {m}"]], [f"Add the sides we know: {' + '.join(map(str, K))} = |{k}|.", f"The perimeter is |{p}|.", f"Subtract: {p} − {k} = [{m}] {unit}."], "All the sides together make the perimeter.", f"The missing side is {m} {unit}.")], "the length of the missing side", [f"Add the sides we know: {' + '.join(map(str, K))} = {k}.", f"The perimeter is {p}. Subtract: {p} − {k} = {m}.", f"The missing side is {m} {unit}."], "All the sides together make the perimeter.",
              ["Add the sides we know.", "Subtract from the perimeter.", f"The missing side is {m} {unit}."], f"Writes {k}: adds the sides and stops.", [f"Cut a string of {p} {unit}.", "Fold off each side we know. Measure what is left."], [f"Draw a bar. Write {p} on top.", "Write the sides in the bar. Put a ? on the last part."], svg=pic, work=fr("{B} " + unit), keep=[sh([i for i in al if i != miss]), bar_p([(v, v) for v in K] + [(m, "?")], p), with_eq(sh(al, True), f"[{m}] {unit}")], ask="Do we know the perimeter, or do we find it?")
 
 
@@ -342,6 +342,146 @@ def kg_more(src, n1, a, n2, b, prompt):
     return P(src, prompt, f"{k} kg {g} g", [TAB1(["Part", "Answer"], [["kg", f"{k1} − {k2} = {k}"], ["g", f"{g1} − {g2} = {g}"], ["in all", f"{k} kg {g} g"]], [f"Subtract the kilograms: {k1} − {k2} = |{k}|.", f"Subtract the grams: {g1} − {g2} = |{g}|.", f"Write both: [{k} kg {g} g]."], "Kilograms with kilograms. Grams with grams.", f"{k} kg {g} g."), {"k": "barmodel", "mode": "partwhole", "whole": A, "parts": [B_, "?"], "unit": "kg"}, BOX([[f"{k1} − {k2} = {k}", 0, f"The kilograms are {k1} and {k2}"], [f"{g1} − {g2} = {g}", 1, f"The grams are {g1} and {g2}"]], ["kg", "g"], "Is it [kilograms] or [grams]?", "Kilograms with kilograms. Grams with grams.", f"{k} kg {g} g")], f"how much heavier the {n1.lower()} is",
              ["Find the difference, so subtract.", f"Kilograms: {k1} − {k2} = {k}. Grams: {g1} − {g2} = {g}.", f"The {n1.lower()} is {k} kg {g} g heavier."], "Subtract kilograms from kilograms and grams from grams.", ["How much heavier? Subtract.", "Kilograms first. Then grams.", f"It is {k} kg {g} g heavier."], f"Adds: {k1 + k2} kg {g1 + g2} g.", [f"Use a long strip for the {n1.lower()} and a short strip for the {n2.lower()}.", "Point to the extra part."], ["Draw 2 bars from the same start.", "Put a ? on the extra part."],
              svg=cmpbars(k1 * 1000 + g1, k2 * 1000 + g2, A, B_, n1, n2, diff="?", w=360, h=56, nw=100), work=fr("{B} kg {B} g"), keep=[bar2("?"), bar2("?"), bar2(f"{k} kg {g} g")], ask="Do we put together or compare?")
+
+
+# ------------------------------------------------------------ days 20 to 24
+WR = lambda s: s.replace("<svg ", '<svg data-write="1" ', 1)
+
+
+def pick_multiples(src, nums, k):
+    ok = [n for n in nums if n % k == 0]; no = [n for n in nums if n % k]; a = ", ".join(map(str, ok[:-1])) + f" and {ok[-1]}"
+    return P(src, f"Circle all the multiples of {k}.", a, [JMP(0, ok[-1], [[x, y, f"{(y - x) // k} groups of {k}"] for x, y in zip([0] + ok, ok)]), {"k": "hundred", "multiples": k, "window": [1, 30]}, TAB1(["Number", f"In the {k}s?"], [[f"{n}", f"{n // k} × {k}, yes" if n % k == 0 else "no"] for n in nums], [f"{n} = {n // k} × {k}. |Yes|." if n % k == 0 else f"{n} is between {n // k * k} and {n // k * k + k}. |No|." for n in nums[:-1]] + [f"{nums[-1]} = {nums[-1] // k} × {k}. |Yes|. Circle [{a}]."], f"A multiple of {k} is {k} times a whole number.", f"{a}.")], f"all the multiples of {k}",
+             [f"Count in {k}s: {', '.join(str(k * i) for i in range(nums[0] // k, nums[-1] // k + 1))}.", "Circle the numbers that we say.", f"The multiples of {k} are {a}."], f"A multiple of {k} makes equal groups of {k} with 0 left over.", [f"Count in {k}s.", "Circle the numbers we say.", f"{a}."], f"Circles {no[0]}: does not count in {k}s." if len(no) else "",
+             [f"Take counters for each number.", f"Make groups of {k}. Are there any left over?"], [f"Write the {k}s in a row.", "Check off each number you find."], work=fr(pick(*map(str, nums))), keep=[LN(k * (nums[0] // k), nums[-1], k), LN(k * (nums[0] // k), nums[-1], k, pts=[[n, f"{n}", "b"] for n in ok]), with_eq(LN(k * (nums[0] // k), nums[-1], k, pts=[[n, f"{n}", "b"] for n in ok]), "circle " + " ".join(f"[{n}]" for n in ok))], ask=f"What numbers do we say when we count in {k}s?")
+
+
+def boxes_row(vals, w=84, h=70, fs=34):
+    """a row of numbers in boxes; None = an empty box to write in"""
+    from defs._cc_b3 import T as TX
+    b = "".join(f'<rect x="{6 + i * (w + 12)}" y="6" width="{w}" height="{h}" rx="{5 if v is None else 10}" fill="{"white" if v is None else "#fde3c6"}" stroke="#222" stroke-width="2.5"/>' + ("" if v is None else TX(6 + i * (w + 12) + w / 2, 6 + h * .67, v, fs)) for i, v in enumerate(vals))
+    return WR(svg._svg(len(vals) * (w + 12), h + 12, b))
+
+
+def count_on(src, k, start, n, blank):
+    V = [start + k * i for i in range(n)]; B = [V[i] for i in blank]; a = f"{B[0]} and {B[1]}"; jm = lambda m: [[V[i], V[i + 1], f"+{k}"] for i in range(m)]
+    return P(src, f"Count in {k}s. Write the missing numbers.", a, [JMP(V[0], V[-1], jm(n - 1), V), BOX([[f"{B[0]}", 0, f"{V[blank[0] - 1]} + {k} = {B[0]}"], [f"{B[1]}", 1, f"{V[blank[1] - 1]} + {k} = {B[1]}"]], ["first box", "last box"], f"What is {k} more than [the number before]?", f"Each number is {k} more.", a), TAB1(["Before", "Add", ][:1] + ["Next"], [[f"{V[i - 1]}", f"{V[i - 1]} + {k} = {V[i]}"] for i in blank], [f"{V[blank[0] - 1]} comes before. {V[blank[0] - 1]} + {k} = |{B[0]}|.", f"{V[blank[1] - 1]} comes before. {V[blank[1] - 1]} + {k} = |{B[1]}|. Write [{a}]."], f"Each number is {k} more.", f"{a}.")], "the 2 missing numbers",
+             [f"Each number is {k} more than the one before.", f"{V[blank[0] - 1]} + {k} = {B[0]}.", f"{V[blank[1] - 1]} + {k} = {B[1]}. The missing numbers are {a}."], f"When we count in {k}s, we add {k} each time.", [f"Add {k} each time.", "Look at the number before.", f"The numbers are {a}."], f"Adds 1: writes {V[blank[0] - 1] + 1}.",
+             [f"Put {k} more counters in the pile each time.", "Say the new number."], ["Draw a jump from each number to the next.", f"Write +{k} on each jump."], svg=boxes_row([None if i in blank else v for i, v in enumerate(V)]), keep=[LN(V[0], V[-1], k, jumps=jm(1)), LN(V[0], V[-1], k, jumps=jm(blank[0])), with_eq(LN(V[0], V[-1], k, jumps=jm(n - 1)), f"[{B[0]}] and [{B[1]}]")], ask="How much bigger is the next number?")
+
+
+def column_blanks(src, c, rows, blanks):
+    """the missing numbers in 1 column of the multiplication chart"""
+    A = [r * c for r in blanks]; a = f"{A[0]} and {A[1]}"; tb = lambda full: TB(["×", f"{c}"], [[f"{r}", f"{r * c}" if full or r not in blanks else "?"] for r in range(1, rows + 1)], first=True)
+    return P(src, f"Write the missing numbers in the {c} column.", a, [MULT(c, blanks[1]), JMP(0, rows * c, [[c * i, c * i + c, f"+{c}"] for i in range(rows)]), TAB1(["Row", f"The {c} column"], [[f"{r}", f"{r} × {c} = {r * c}"] for r in blanks], [f"Row {blanks[0]}: {blanks[0]} × {c} = |{A[0]}|.", f"Row {blanks[1]}: {blanks[1]} × {c} = |{A[1]}|. Write [{a}]."], f"The {c} column goes up by {c} each time.", f"{a}.")], f"the 2 missing numbers in the {c} column",
+             [f"The {c} column goes up by {c} each time.", f"Row {blanks[0]}: {blanks[0]} × {c} = {A[0]}.", f"Row {blanks[1]}: {blanks[1]} × {c} = {A[1]}. The missing numbers are {a}."], "Each number in the chart is its row times its column.", [f"The numbers go up by {c}.", "Row times column.", f"The numbers are {a}."], f"Adds 1 to the number above: {A[0] - c + 1}.", [f"Make rows of {c} counters.", "Count all the counters after each row."], [f"Point down the {c} column.", f"Say the numbers: count in {c}s."],
+             svg=mchart(rows=range(1, rows + 1), cols=range(1, 7), cell=38, blanks={(r, c) for r in blanks}, hl_col=c), work=fr("Row " + f"{blanks[0]}: " + "{B}") + fr(f"Row {blanks[1]}: " + "{B}"), keep=[tb(False), with_eq(tb(False), f"{blanks[0]} × {c} = {A[0]}"), tb(True)], ask="What changes when we go down the column?")
+
+
+def odd_even(src, a, b):
+    t = a * b; w = "odd" if t % 2 else "even"; z = lambda n: "odd" if n % 2 else "even"
+    return P(src, f"Is the answer to {a} × {b} odd or even? Circle it.", w, [TAB1(["Number", "Odd or even"], [[f"{a}", z(a)], [f"{b}", z(b)], [f"{a} × {b} = {t}", w]], [f"{a} is |{z(a)}|.", f"{b} is |{z(b)}|.", f"{a} × {b} = {t}. {t} is [{w}]."], "Odd times odd is odd.", f"{t} is {w}."), BOX([[f"{a}", int(a % 2 == 0), f"{a} does not make pairs"], [f"{b}", int(b % 2 == 0), f"{b} does not make pairs"], [f"{t}", int(t % 2 == 0), f"{a} × {b} = {t}, and 1 of {t} has no partner"]], ["odd", "even"], "Can we make [pairs] with 0 left over?", "Odd times odd is odd.", w), TAB1(["Look at", "Number"], [["all", f"{a} × {b} = {t}"], ["pairs", f"{t // 2}"], ["left over", f"{t % 2}"], ["so it is", w]], [f"{a} × {b} = |{t}|.", f"{t // 2} pairs make {t // 2 * 2}: |{t // 2} pairs|.", f"There is |{t % 2}| left over.", f"1 left over, so {t} is [{w}]."], "An odd number has 1 left over when we make pairs.", f"{t} is {w}.")], f"if {a} × {b} is odd or even",
+             [f"{a} is {z(a)}. {b} is {z(b)}.", f"{a} × {b} = {t}.", f"{t} does not make pairs, so the answer is {w}."], "Odd times odd is always odd.", [f"{a} and {b} are both odd.", "Odd times odd is odd.", f"{t} is odd."], "Circles even: does not check the 2 numbers.", [f"Make {a} rows of {b} counters.", "Make pairs. Is 1 counter left over?"], [f"Draw {a} rows of {b} dots.", "Circle the dots in pairs."], svg=arr(a, b, r=14, gap=8), work=fr(pick("odd", "even")), keep=[OWN, with_eq(OWN, f"{a} × {b} = {t}"), with_eq(OWN, f"{t} is [{w}]")], ask="What is an odd number?")
+
+
+def clock24(src, h, m, prompt):
+    H = h + 12; t, z = f"{h}:{m:02d} p.m.", f"{H}:{m:02d}"
+    return P(src, prompt, z, [CLK(f"{h}:{m:02d} p.m."), TAB1(["Part", "Time"], [["hour", f"{h} + 12 = {H}"], ["minutes", f"{m:02d}"], ["24-hour time", z]], [f"It is p.m., so add 12 to the hour: {h} + 12 = |{H}|.", f"The minutes stay the same: |{m:02d}|.", f"Write the time: [{z}]."], "After noon we add 12 to the hour.", f"{t} is {z}."), JMP(0, 24, [[h, H, "+12"]], [0, h, 12, H, 24])], f"{t} on the 24-hour clock", ["It is p.m., so the time is after noon.", f"Add 12 to the hour: {h} + 12 = {H}.", f"The minutes stay the same. {t} is {z}."], "The 24-hour clock does not start again at noon. It goes on: 13, 14, 15 ...",
+             ["p.m. is after noon.", "Add 12 to the hour.", f"The time is {z}."], f"Writes {h:02d}:{m:02d}: forgets to add 12.", [f"Set a clock to {h}:{m:02d}.", "Go on from 12: 13, 14, 15 ... Stop at the hour."], ["Draw a clock. Write 13 to 24 outside the numbers.", "Read the outside number for the hour."], svg=clock(h, m, r=112), work=fr("{B} : {B}"), keep=[CLOCKP(h, m, t), LN(0, 24, 1, lab=[0, h, 12, H, 24], jumps=[[h, H, "+12"]]), CLOCKP(h, m, f"{t} = {z}")], ask="Is it a.m. or p.m.?")
+
+
+def three(src, prompt, a, b, c, unit, s1, story=True):
+    """a × b first, then × c"""
+    x = a * b; t = x * c; u = f" {unit}" if unit else ""
+    return P(src, prompt, f"{a} × {b} = {x}; {x} × {c} = {t}{u}", [ARR(a, b, showTotal=True), EQUAL(c, x), TAB1(["Step", "Answer"], [["first", f"{a} × {b} = {x}"], ["next", f"{x} × {c} = {t}"]], [f"{s1} {a} × {b} = |{x}|.", f"Multiply by the last number: {x} × {c} = [{t}]."], "We can multiply 3 numbers in any order.", f"{t}{u} in all.")], f"how many {unit} there are in all" if unit else prompt.split(".")[0].replace("Multiply ", ""), [f"{s1} {a} × {b} = {x}.", f"Then multiply by {c}: {x} × {c}.", f"{x} × {c} = {t}. " + (f"There are {t} {unit}." if unit else f"The answer is {t}.")], "We can multiply 3 numbers in any order. Pick an easy pair first.",
+             ["Pick 2 numbers first.", "Then use the last number.", f"There are {t} {unit}." if unit else f"The answer is {t}."], f"Stops at {x}: uses only 2 of the numbers.", [f"Make {a} rows of {b} counters.", f"Make it {c} times. Count all the counters."], [f"Draw 1 array with {a} rows of {b}.", f"Draw it {c} times."], svg=trow([arr(a, b, r=9, gap=5)] * c, gap=40, letters=False) if story else "", work=frs(f"{a} × {b} = " + "{B}", "{B} × " + f"{c} = " + "{B}"), keep=[with_eq(AR(a, b), f"{a} × {b} = {x}"), bar_n(c, x, x, "?"), with_eq(bar_n(c, x, x, t), f"{x} × {c} = [{t}]")], ask="Which 2 numbers are easy to multiply first?")
+
+
+def tens_fact(src, a, b):
+    t = a * b; B0, T0 = b * 10, t * 10
+    return P(src, f"{a} × {b} = {t}. Use this fact to find the answers.", f"{a} × {B0} = {T0}; {T0} ÷ {a} = {B0}", [EQUAL(a, B0), TAB1(["Fact", "Answer"], [[f"{a} × {b}", f"{t}"], [f"{a} × {B0}", f"{T0}"], [f"{T0} ÷ {a}", f"{B0}"]], [f"We know {a} × {b} = |{t}|.", f"{b} tens is {B0}. {a} × {B0} = |{T0}|.", f"Divide to go back: {T0} ÷ {a} = [{B0}]."], "10 times as big makes the answer 10 times as big.", f"{T0} ÷ {a} = {B0}."), SHARE(T0, a)], f"{a} × {B0} and {T0} ÷ {a}", [f"{B0} is {b} tens, so {a} × {B0} is {t} tens.", f"{t} tens is {T0}, so {a} × {B0} = {T0}.", f"Division goes back: {T0} ÷ {a} = {B0}."], "Multiplication and division use the same 3 numbers.",
+             [f"{B0} is {b} tens.", f"{t} tens is {T0}.", f"{T0} ÷ {a} = {B0}."], f"Writes {t}: forgets the tens.", [f"Make {a} groups of {b} tens rods.", "Count in tens."], [f"Draw a bar with {a} equal parts.", f"Write {B0} in each part."], svg=NC(gbar(a, f"{B0}", "?")), work=frs(f"{a} × {B0} = " + "{B}", f"{T0} ÷ {a} = " + "{B}"), keep=[bar_n(a, B0, B0, "?"), bar_n(a, B0, B0, T0), with_eq(bar_n(a, B0, B0, T0), f"{T0} ÷ {a} = [{B0}]")], ask="What is the same in the 2 facts?")
+
+
+def more_squares(src, rows, have, want):
+    d = want - have; grid = [r.ljust(6, ".") for r in rows] + ["......"] * (3 - len(rows)); full = []; left = d
+    return P(src, f"How many more squares make an area of {want} square units?", f"{d} squares", [BAR([have, "?"], want, answer=d), JMP(0, want, [[have, want, f"+{d}"]]), TAB1(["Squares", "Number"], [["now", f"{have}"], ["we need", f"{want}"], ["more", f"{want} − {have} = {d}"]], [f"Count the blue squares: |{have}|.", f"We need |{want}| squares.", f"Subtract: {want} − {have} = [{d}]."], "Each square is 1 square unit.", f"{d} more squares.")], f"how many more squares make an area of {want}", [f"Count the blue squares: {have}.", f"We need {want} squares in all, so subtract: {want} − {have}.", f"{want} − {have} = {d}. Shade {d} more squares."], "Each square is 1 square unit.",
+             [f"There are {have} squares now.", f"We need {want} squares.", f"We need {d} more squares."], f"Writes {want}: does not count the squares we have.", [f"Put {have} tiles on the table.", f"Add tiles. Count on from {have} to {want}."], [f"Shade squares and count on from {have}.", f"Stop at {want}."], svg=gmap(grid, cell=38), work=fr("{B} more squares"), keep=[OWN, bar_p([(have, have), (d, "?")], want), with_eq(bar_p([(have, have), (d, d)], want), f"{have} + [{d}] = {want}")], ask="How many squares do we have now?")
+
+
+def rows_of(src, t, r):
+    q = t // r; p = share(src, t, r, f"A rectangle has an area of {t} square units. It has {r} equal rows. How many squares are in each row?", "squares", "in each row")
+    p["_r"]["steps"]["keep"] = [OWN, OWN, with_eq(GP(r, q), f"{t} ÷ {r} = [{q}]")]; return p
+
+
+def turn(src, a, b):
+    t = a * b
+    return P(src, f"{a} × {b} = {t}. Turn the array. What is {b} × {a}?", f"{t}", [ARR(b, a, showTotal=True), MULT(a, b), EG(b, a, t)], f"{b} × {a}", [f"{a} rows of {b} is {t}.", f"Turn the array: now there are {b} rows of {a}.", f"The dots are the same, so {b} × {a} = {t}."], "We can change the order of the numbers. The answer stays the same.", [f"{a} rows of {b} is {t}.", "Turn it. The dots stay.", f"{b} × {a} = {t}."], f"Adds: {b} + {a} = {a + b}.", [f"Make {a} rows of {b} counters on a tray.", "Turn the tray. Count again."], [f"Draw {a} rows of {b} dots.", "Turn the paper. Read the rows again."], svg=arr(a, b, r=14, gap=8), work=fr(f"{b} × {a} = " + "{B}"), keep=[OWN, AR(b, a), with_eq(AR(b, a), f"{b} × {a} = [{t}]")], ask="Does the number of dots change?")
+
+
+def split_rows(src, a, b, r1):
+    r2 = a - r1; x, y, t = r1 * b, r2 * b, a * b
+    return P(src, f"Break {a} rows of {b} into {r1} rows and {r2} rows. Find {a} × {b}.", f"{r1} × {b} = {x}; {r2} × {b} = {y}; {x} + {y} = {t}", [BAR([x, y], "?", answer=t), TAB1(["Part", "Answer"], [[f"{r1} rows", f"{r1} × {b} = {x}"], [f"{r2} rows", f"{r2} × {b} = {y}"], ["all", f"{x} + {y} = {t}"]], [f"First part: {r1} × {b} = |{x}|.", f"Next part: {r2} × {b} = |{y}|.", f"Add the 2 parts: {x} + {y} = [{t}]."], "The 2 parts make the whole array.", f"{a} × {b} = {t}."), ARR(a, b, showTotal=True)], f"{a} × {b}", [f"First part: {r1} × {b} = {x}.", f"Next part: {r2} × {b} = {y}.", f"Add the parts: {x} + {y} = {t}. So {a} × {b} = {t}."], "We can break an array into 2 easy parts.", ["Find each part.", "Add the 2 parts.", f"{a} × {b} = {t}."], f"Finds only 1 part: {x}.", [f"Make {a} rows of {b} counters.", f"Put a string under row {r1}. Count each part."], [f"Draw {a} rows of {b} dots.", f"Draw a line under row {r1}."], svg=arr(a, b, r=13, gap=8), work=frs(f"{r1} × {b} = " + "{B}", f"{r2} × {b} = " + "{B}", "{B} + {B} = {B}"),
+             keep=[with_eq(AR(a, b, rcuts=[r1], hr=list(range(r1))), f"{r1} × {b} = {x}"), with_eq(AR(a, b, rcuts=[r1], hr=list(range(r1, a))), f"{r2} × {b} = {y}"), with_eq(AR(a, b, rcuts=[r1]), f"{x} + {y} = [{t}]")], ask="Which 2 parts are easy to multiply?")
+
+
+def order_units(src, ds):
+    s = sorted(ds, reverse=True); a = ", ".join(F(1, d) for d in s); w = {2: "Halves", 5: "Fifths", 10: "Tenths"}
+    return P(src, "Order from smallest to greatest.", a, [FL(sorted(ds)), FB(s[0], 1), FB(s[-1], 1)], "the order of the 3 fractions", ["Each fraction has 1 part.", f"More parts make smaller parts. {w[s[0]]} are the smallest parts.", f"The order is {a}."], "The more equal parts, the smaller each part is.", ["1 part of each bar.", "More parts, smaller parts.", ", then ".join(F(1, d) for d in s) + "."], f"Writes {', '.join(F(1, d) for d in sorted(ds))}: orders the bottom numbers.", [f"Fold 3 strips: {', '.join(map(str, sorted(ds)[:2]))} and {s[0]} equal parts.", "Shade 1 part of each. Put them in order."], ["Draw 3 bars of the same length.", "Shade 1 part of each bar."],
+             svg=ordr([(1, d) for d in ds]), keep=[OWN, PF([[1, d, F(1, d)] for d in sorted(ds)]), DONE], ask="Which bar has the smallest parts?")
+
+
+def pic_read(src, cats, vals, i, key, what, prompt):
+    v = vals[i]; n = v // key; h = v % key; w = what + "s"; row_ = lambda j: "●" * (vals[j] // key) + ("◐" if vals[j] % key else ""); tb = lambda q: TB(["", "Circles", w], [[c, row_(j), q if j == i else ""] for j, c in enumerate(cats)], first=True)
+    return P(src, prompt, f"{v} {w}", [BAR([key] * n + [h], "?", answer=v), JMP(0, v, [[key * j, key * j + key, f"+{key}"] for j in range(n)] + [[n * key, v, f"+{h}"]]), TAB1(["Circles", w], [[f"{n} whole circles", f"{n} × {key} = {n * key}"], ["half a circle", f"{h}"], ["in all", f"{n * key} + {h} = {v}"]], [f"{n} whole circles: {n} × {key} = |{n * key}|.", f"Half a circle is half of {key}: |{h}|.", f"{n * key} + {h} = [{v}] {w}."], f"1 circle is {key} {w}.", f"{v} {w}.")], f"the number for {cats[i]}", [f"Read the key: 1 circle is {key} {w}.", f"{n} whole circles: {n} × {key} = {n * key}. Half a circle is {h}.", f"{n * key} + {h} = {v}. There are {v} {w}."], f"Each circle is {key}. Half a circle is {h}.",
+             [f"1 circle is {key}.", f"Half a circle is {h}.", f"There are {v} {w}."], f"Counts the circles as 1 each: {n + 1}.", [f"Put {key} cubes for each whole circle.", f"Put {h} cubes for the half circle. Count."], [f"Write {key} under each whole circle.", f"Write {h} under the half circle. Add."], svg=picgraph(cats, vals, key=key, what=what, per=max(vals) // key + 1, r=19, fs=22, lab_w=120, gap=9), work=fr("{B} " + w), keep=[OWN, OWN, with_eq(OWN, f"{n * key} + {h} = [{v}]")], ask="What is 1 circle worth?")
+
+
+def pic_more(src, cats, vals, i, j, key, what, prompt):
+    a, b = vals[i], vals[j]; d = a - b; w = what + "s"
+    return P(src, prompt, f"{d} {w}", [CMPB(cats[i], a, cats[j], b), TAB1(["Row", w], [[cats[i], f"{a // key} × {key} = {a}"], [cats[j], f"{b // key} × {key} = {b}"], ["more", f"{a} − {b} = {d}"]], [f"Read {cats[i]}: {a // key} × {key} = |{a}|.", f"Read {cats[j]}: {b // key} × {key} = |{b}|.", f"Subtract: {a} − {b} = [{d}]."], f"1 circle is {key} {w}.", f"{d} more {w}."), JMP(0, a, [[b, a, f"+{d}"]])], f"how many more {w} {cats[i]} has", [f"Read {cats[i]}: {a // key} circles of {key} is {a}.", f"Read {cats[j]}: {b // key} circles of {key} is {b}.", f"Find the difference: {a} − {b} = {d}. There are {d} more {w}."], "How many more is the difference between the 2 rows.", ["Read the 2 rows.", "Find the difference.", f"There are {d} more {w}."], f"Counts circles: {a // key} − {b // key} = {d // key}.", [f"Put {key} cubes for each circle.", "Put the 2 rows side by side. Count the extra."], ["Write the number at the end of each row.", "Subtract the 2 numbers."],
+             svg=picgraph(cats, vals, key=key, what=what, per=max(vals) // key + 1, r=19, fs=24, lab_w=110, gap=9), work=fr("{B} more " + w), keep=[OWN, OWN, {"k": "bar", "rows": [{"lab": cats[i], "parts": [[a, f"{a}", "b"]]}, {"lab": cats[j], "parts": [[b, f"{b}", "o"], [d, f"{d}", "w", "d"]]}]}], ask="What is 1 circle worth?")
+
+
+def threes(src, a):
+    x, y, z = a * 3, a * 6, a * 9
+    return P(src, f"{a} × 3 = {x}. Use this fact to find the answers.", f"{a} × 6 = {y}; {a} × 9 = {z}", [JMP(0, z, [[0, x, f"+{x}"], [x, y, f"+{x}"], [y, z, f"+{x}"]]), BAR([x, x, x], "?", answer=z), TAB1(["Fact", "Answer"], [[f"{a} × 3", f"{x}"], [f"{a} × 6", f"{x} + {x} = {y}"], [f"{a} × 9", f"{y} + {x} = {z}"]], [f"We know {a} × 3 = |{x}|.", f"6 is 2 threes: {x} + {x} = |{y}|.", f"9 is 3 threes: {y} + {x} = [{z}]."], "Each time we add 3 more in each row.", f"{a} × 9 = {z}.")], f"{a} × 6 and {a} × 9", [f"6 is 2 threes, so {a} × 6 = {x} + {x} = {y}.", f"9 is 3 threes, so {a} × 9 = {y} + {x}.", f"{y} + {x} = {z}, so {a} × 9 = {z}."], "6 is 3 + 3. 9 is 3 + 3 + 3.", ["6 is 2 threes.", "9 is 3 threes.", f"{a} × 9 = {z}."], f"Adds 3 each time: {x + 3} and {x + 6}.", [f"Make {a} rows of 3 cubes.", "Put 3 more in each row. Do it again."], [f"Draw {a} rows of 3 dots.", "Draw 3 more dots in each row. Do it again."], svg=arr(a, 3, r=14, gap=8), work=frs(f"{a} × 6 = " + "{B}", f"{a} × 9 = " + "{B}"),
+             keep=[with_eq(AR(a, 6, cuts=[3]), f"{a} × 6 = {y}"), AR(a, 9, cuts=[3, 6]), with_eq(AR(a, 9, cuts=[3, 6]), f"{a} × 9 = [{z}]")], ask="How many threes make 6?")
+
+
+def part_divide(src, t, g, big, prompt="", unit=""):
+    """a 2-digit number ÷ a 1-digit number: break it into 2 parts"""
+    s = t - big; x, y, q = big // g, s // g, t // g; u = f" {unit}" if unit else ""
+    return P(src, prompt or f"Break {t} into {big} and {s}. Find {t} ÷ {g}.", f"{big} ÷ {g} = {x}; {s} ÷ {g} = {y}; {x} + {y} = {q}{u}", [SHARE(t, g), TAB1(["Part", "Answer"], [[f"{big}", f"{big} ÷ {g} = {x}"], [f"{s}", f"{s} ÷ {g} = {y}"], [f"{t}", f"{x} + {y} = {q}"]], [f"First part: {big} ÷ {g} = |{x}|.", f"Next part: {s} ÷ {g} = |{y}|.", f"Add: {x} + {y} = [{q}]."], "Divide each part. Then add.", f"{t} ÷ {g} = {q}."), JMP(0, t, [[0, big, f"{x} groups of {g}"], [big, t, f"{y} groups of {g}"]])], f"{t} ÷ {g}" if not unit else f"how many {unit} there are for each one", [f"Break {t} into {big} and {s}.", f"Divide each part: {big} ÷ {g} = {x} and {s} ÷ {g} = {y}.", f"Add: {x} + {y} = {q}. So {t} ÷ {g} = {q}."], "Break the number into 2 parts that are easy to divide.", ["Break it into 2 parts.", "Divide each part.", f"{t} ÷ {g} = {q}."], f"Divides only 1 part: {x}.", [f"Make {t} with tens rods and ones cubes.", f"Share {big} into {g} groups. Then share {s}."],
+             [f"Draw a bar with 2 parts: {big} and {s}.", f"Divide each part by {g}."], work=frs(f"{big} ÷ {g} = " + "{B}", f"{s} ÷ {g} = " + "{B}", "{B} + {B} = {B}"), svg=bar([(big, str(big)), (s, str(s))], whole=str(t), w=420, h=62), keep=[OWN, E1(f"{big} ÷ {g} = {x}", f"{s} ÷ {g} = {y}"), with_eq(bar_n(g, q, q, t), f"{x} + {y} = [{q}]")], ask="Which 2 parts are easy to divide?")
+
+
+def miss_side(src, W, H, a, c, unit, i):
+    """1 missing side of an L shape: i = 2 (the step), 3 (the right side) or 4 (the bottom)"""
+    S = [a, c, W - a, H - c, W, H]; m = S[i]; add_ = i == 4; x, y = (S[0], S[2]) if add_ else (W, a) if i == 2 else (H, c); op = "+" if add_ else "−"; pts = [[p, H - q] for p, q in lpts(W, H, a, c)]
+    sh = lambda on, q="?": {"k": "shape", "shapes": [{"p": pts, "sides": [f"{v} {unit}" if j != i else q for j, v in enumerate(S)], "trace": on}]}; use = {2: [4, 0], 3: [5, 1], 4: [0, 2]}[i]
+    return P(src, "Find the missing side.", f"{m} {unit}", [BAR([x, y], "?", answer=m, unit=unit) if add_ else BAR([y, "?"], x, answer=m, unit=unit), JMP(0, max(x, m), [[x, m, f"+{y}"]] if add_ else [[y, x, f"+{m}"]]), COL("+", x, y) if add_ else COL("-", x, y)], "the length of the missing side", [f"The bottom side is as long as the 2 short sides across from it: {x} {unit} and {y} {unit}." if add_ else f"The long side is {x} {unit}. The 2 short sides across from it make {x} {unit} too.", f"One part is {y} {unit}, so subtract: {x} − {y}." if not add_ else f"Put the 2 parts together, so add: {x} + {y}.", f"{x} {op} {y} = {m}. The missing side is {m} {unit}."], "The 2 short sides together are as long as the side across from them.",
+             ["Look across the shape.", "We know the 2 parts: add." if add_ else "We know the whole: subtract.", f"The missing side is {m} {unit}."], f"Subtracts: {max(x, y)} − {min(x, y)} = {abs(x - y)}." if add_ else f"Adds: {x} + {y} = {x + y}.", ["Make the shape with sticks.", "Lay the short sides next to the long side."], ["Trace the sides that go the same way in one color.", "Draw a bar for the long side."], svg=lsh(W, H, a, c, unit=unit, hide=(i,)), work=fr("{B} " + unit), keep=[sh(use), sh(use), with_eq(sh([i], f"{m} {unit}"), f"{x} {op} {y} = [{m}]")], ask="Which sides go the same way?")
+
+
+def tri_pts(a, b, c):
+    """the corners of a triangle with the bottom a, the left side b and the right side c (true to scale)"""
+    x = (a * a + b * b - c * c) / (2 * a); y = (b * b - x * x) ** .5
+    return [(0, y), (x, 0), (a, y)]
+
+
+def isosceles(src, L):
+    """L: the sides of 3 triangles [bottom, left, right]"""
+    N_ = "ABC"; k = next(i for i, s in enumerate(L) if len(set(s)) == 2); eq_ = [v for v in L[k] if L[k].count(v) == 2][0]; pics = [tri(tri_pts(*s), s=26, labels=[f"{s[1]} cm", f"{s[2]} cm", f"{s[0]} cm"], fs=20) for s in L]
+    return P(src, "Circle the isosceles triangle.", N_[k], [TAB1(["Triangle", "Equal sides"], [[n, f"{3 - len(set(s)) + 1 if len(set(s)) < 3 else 0} equal"] for n, s in zip(N_, L)], [f"Triangle {n} has sides of {s[1]}, {s[2]} and {s[0]} cm: |{'2 equal sides' if len(set(s)) == 2 else 'no equal sides'}|." + ("" if i < 2 else f" Circle [{N_[k]}].") for i, (n, s) in enumerate(zip(N_, L))], "An isosceles triangle has 2 equal sides.", f"{N_[k]} has 2 equal sides."),
+             BOX([[n, int(len(set(s)) == 3), f"{n} has sides of {s[1]}, {s[2]} and {s[0]} cm"] for n, s in zip(N_, L)], ["2 equal sides", "no equal sides"], "Are 2 sides [the same]?", "An isosceles triangle has 2 equal sides.", N_[k]), TAB1(["Side", f"Triangle {N_[k]}"], [["left", f"{L[k][1]} cm"], ["right", f"{L[k][2]} cm"], ["bottom", f"{L[k][0]} cm"], ["name", "isosceles"]], [f"The left side of {N_[k]} is |{L[k][1]} cm|.", f"The right side is |{L[k][2]} cm|. It is the same.", f"The bottom side is |{L[k][0]} cm|.", f"2 sides are equal, so circle [{N_[k]}]."], "An isosceles triangle has 2 equal sides.", f"{N_[k]} is isosceles.")], "the triangle with 2 equal sides", ["An isosceles triangle has 2 equal sides.", "Read the 3 sides of each triangle.", f"Triangle {N_[k]} has 2 sides of {eq_} cm. Circle {N_[k]}."], "The lengths of the sides tell us the name.", ["2 equal sides.", "Read each side.", f"Triangle {N_[k]} is isosceles."], "Picks the biggest triangle: does not read the sides.", ["Make each triangle with sticks.", "Find 2 sticks of the same length."], ["Circle the equal sides in each triangle.", "Look for a triangle with 2 circles."],
+             svg=trow(pics, gap=34, fs=28), work=fr(pick(*N_)), keep=[OWN, TB(["Triangle", "Sides"], [[n, f"{s[1]}, {s[2]}, {s[0]} cm"] for n, s in zip(N_, L)]), with_eq(OWN, f"[{N_[k]}] has 2 equal sides")], ask="What is special about an isosceles triangle?")
+
+
+def right_tri(src, T_, prompt="Circle all the right triangles."):
+    """T_: [corner points, the right corner or None] for 4 triangles"""
+    N_ = "ABCD"; ok = [n for n, (p, r) in zip(N_, T_) if r is not None]; no = [n for n in N_ if n not in ok]; a = f"{ok[0]} and {ok[1]}"
+    return P(src, prompt, a, [TAB1(["Triangle", "Square corner?"], [[n, "yes" if n in ok else "no"] for n in N_], [f"Triangle {n}: |{'1 square corner' if n in ok else 'no square corner'}|." + ("" if n != "D" else f" Circle [{a}].") for n in N_], "A right triangle has 1 square corner.", f"{a} have a square corner."), BOX([[n, int(n not in ok), f"{n} has {'1 square corner' if n in ok else 'no square corner'}"] for n in N_], ["right triangle", "not a right triangle"], "Is there a [square corner]?", "A right triangle has 1 square corner.", a), {"k": "geoboard", "size": 8, "shapes": [[[0, 0], [3, 0], [0, 3]], [[4, 4], [7, 4], [4, 7]]], "show": ["angles"]}], "all the right triangles", ["A right triangle has 1 square corner (a right angle).", "Check each corner with the corner of a paper.", f"{a} have a square corner. Circle {a}."], "A right angle can point in any direction.", ["Look for a square corner.", "Turn the paper to check.", f"{a} are right triangles."], f"Circles only {ok[0]}: the other one is turned.", ["Use the corner of a paper.", "Put it in each corner of each triangle."], ["Draw a small square in each square corner.", "Circle the triangles with a small square."],
+             svg=trow([tri(p, s=30) for p, _ in T_], gap=30, fs=28), work=fr(pick(*N_)), keep=[OWN, TB(["Triangle", "Square corner?"], [[n, "yes" if n in ok else "no"] for n in N_]), with_eq(OWN, f"[{ok[0]}] and [{ok[1]}]")], ask="What is a right angle?")
 
 
 # ------------------------------------------------------------ the days
@@ -480,8 +620,74 @@ def d19():
             T(double_fact(T2, 4, 9), "Give the first step: 8 is double 4. Students double 36.")]
 
 
+def d20():
+    M3, D8, CF, PP = "Multiples of 3", "Divide by 8", "Compare and order non-unit fractions", "Perimeter of polygons"
+    HS = [(0, 3), (4, 0), (8, 3), (8, 7), (0, 7)]
+    # a shape with 4 sides of 9 (bottom), 7 (right), 8 (top) and 6 (left), true to scale
+    import math; D_ = (.6, -(36 - .36) ** .5); dx, dy = D_[0] - 9, D_[1]; dd = math.hypot(dx, dy); u = (49 - 64 + dd * dd) / (2 * dd); v_ = (49 - u * u) ** .5; C_ = (9 + u * dx / dd - v_ * dy / dd, u * dy / dd + v_ * dx / dd)
+    if C_[1] > -1: C_ = (9 + u * dx / dd + v_ * dy / dd, u * dy / dd - v_ * dx / dd)
+    Q = [D_, C_, (9, 0), (0, 0)]; ty = min(y for _, y in Q); Q = [(x, y - ty) for x, y in Q]
+    return [T(sides(PP, HS, [5, 5, 4, 8, 4], "cm", "Find the perimeter of the pentagon.", tri(HS, s=26, labels=["5 cm", "5 cm", "4 cm", "8 cm", "4 cm"], fs=22)), "Fewer: write the 5 numbers in a list first. Then add 2 at a time."),
+            T(pick_multiples(M3, [12, 17, 21, 25, 30], 3), "Pattern first: count in 3s together. Say yes or no for each number."),
+            T(cmpf(CF, (2, 3), (2, 8), "Which fraction is greater? Circle it.", bars([(2, 3), (2, 8)], unit=300, h=46), choices(["2/3", "2/8"]), "Both have 2 parts. Thirds are bigger parts than eighths.", "Picks 2/8 because 8 is more than 3."), "Point: put a finger at the end of each shaded part. Which one goes farther?"),
+            T(group(D8, 48, 8, "48 students sit at tables. 8 students sit at each table. How many tables are there?", "tables", "at each table"), "Pattern first: count in 8s to 48. Then count the jumps."),
+            T(cmpf(CF, (3, 8), (7, 8), "Use the bars. Write &lt; or &gt;.", pair((3, 8), (7, 8)), "", "All the parts are eighths. 7 parts is more than 3 parts.", "Writes >: mixes up the 2 signs."), "Say it first: “3 eighths is less than 7 eighths.” Then write the sign."),
+            T(sides(PP, Q, [8, 7, 9, 6], "m", "The perimeter is 30 m. Find the missing side.", tri(Q, s=24, labels=["8 m", "?", "9 m", "6 m"], fs=22), miss=1), "Give the first step: 8 + 9 + 6 = 23. Students go on to 30."),
+            T(share(D8, 64, 8, "8 children share 64 beads equally. How many beads does each child get?", "beads", "for each child"), "Pattern first: count in 8s to 64. Then count the jumps."),
+            T(count_on(M3, 3, 33, 5, (2, 4)), "Fewer: say 33, 36 together. Students add 3 to find the next number.")]
+
+
+def d21():
+    S7, PT, EB, H24 = "7 times-table and division facts", "Patterns on the multiplication table", "Equivalent fractions as bar models", "Convert to the 24 hour clock"
+    return [T(missing(S7, 7, 49), "Pattern first: count in 7s to 49. Then count the jumps."),
+            T(clock24(H24, 5, 20, "It is 5:20 p.m. Write the time on the 24-hour clock."), "Give the first step: 5 + 12 = 17. Students write the minutes."),
+            T(equiv(EB, 2, 3, 3, fbars([R(3, 2, lab=(2, 3)), R(9, 0, lab="box")], unit=300, h=46, gap=12, fs=32), "Shade the bottom bar to show the same amount. Write the fraction."), "Point: put a finger at the end of the blue part. Go straight down."),
+            T(column_blanks(PT, 4, 6, (3, 5)), "Pattern first: count in 4s down the column together."),
+            T(equiv(EB, 1, 4, 3, fbars([R(4, 1, lab=(1, 4)), R(12, 0, lab="box")], unit=300, h=46, gap=12, fs=32), "Shade the bottom bar to show the same amount. Write the fraction."), "Point: put a finger at the end of the blue part. Go straight down."),
+            T(groups(S7, 9, 7, "One box holds 7 markers. How many markers are in 9 boxes?", "boxes", gbar(9, "7", "?"), "markers"), "Pattern first: count in 7s. Stop after 9 jumps."),
+            T(odd_even(PT, 5, 7), "Smaller: try 3 × 3 first. Is 9 odd or even?"),
+            T(clock24(H24, 8, 50, "A movie starts at 8:50 p.m. Write the time on the 24-hour clock."), "Give the first step: 8 + 12 = 20. Students write the minutes.")]
+
+
+def d22():
+    M3N, RF, MS, VC = "Multiply three numbers", "Related facts - multiplication and division", "Make shapes", "Four operations with volume and capacity"
+    return [T(more_squares(MS, ["###", "####"], 7, 12), "Act it out: put 7 tiles down. Add tiles and count on to 12."),
+            T(tens_fact(RF, 3, 8), "Partly done: say “3 times 8 tens is 24 tens”. Students write 240."),
+            T(groups(VC, 6, 5, "A big bottle holds 5 liters of water. How many liters do 6 bottles hold?", "bottles", gbar(6, "5", "?"), "liters"), "Pattern first: count in 5s. Stop after 6 jumps."),
+            T(three(M3N, "There are 3 boxes. Each box has 2 rows of 5 muffins. How many muffins are there?", 2, 5, 3, "muffins", "Find 1 box first:"), "Fewer: find only 1 box first. 2 rows of 5 is 10."),
+            T(part_of(VC, 85, 37, "A tank has 85 liters of water. We use 37 liters. How many liters are left?", "liters", "liters that we use", "water that is left"), "Smaller: 10 liters, use 4 liters first. How many are left?"),
+            T(three(M3N, "Multiply 5 × 8 × 2. Start with an easy pair.", 5, 2, 8, "", "Start with the easy pair:", story=False), "Give the first step: 5 × 2 = 10. Students multiply 10 by 8."),
+            T(rows_of(MS, 18, 3), "Act it out: put 18 tiles in 3 equal rows. Count 1 row."),
+            T(tens(RF, "There are 4 boxes. Each box has 70 paper cups. How many paper cups are there?", 4, 70, "cups", [EQUAL(4, 70), COL("x", 70, 4), {"k": "areamodel", "a": 70, "b": 4, "split": "place"}], "4 × 7 = 28, so 4 × 70 = 280.", "Forgets the ten: 4 × 7 = 28."), "Smaller: do 4 × 7 first. Then 4 × 7 tens.")]
+
+
+def d23():
+    M9, PM, UF, IP = "Multiply and divide by 9", "Properties of multiplication: commutative, identity and distributive", "Compare and order unit fractions", "Interpret picture graphs"
+    return [T(pic_read(IP, ["Sunday", "Monday", "Tuesday"], [8, 14, 12], 1, 4, "book", "How many books do the students read on Monday?"), "Fewer: read the key together. Count only the whole circles first."),
+            T(facts(M9, 9, 4), "Partly done: write 36 first in both facts. Students write the rest."),
+            T(split_rows(PM, 7, 6, 5), "Give the first step: 5 × 6 = 30. Students find 2 × 6."),
+            T(cmpf(UF, (1, 3), (1, 8), "Which fraction is greater? Circle it.", bars([(1, 3), (1, 8)], unit=300, h=46), choices(["1/3", "1/8"]), "Both have 1 part. A third is a bigger part than an eighth.", "Picks 1/8 because 8 is more than 3."), "Act it out: share 1 paper strip with 3 friends, then with 8 friends."),
+            T(group(M9, 72, 9, "There are 72 tiles. We put 9 tiles in each row. How many rows are there?", "rows", "in each row"), "Pattern first: count in 9s to 72. Then count the jumps."),
+            T(order_units(UF, [5, 2, 10]), "Fewer: order only 1/2 and 1/10 first. Then put in 1/5."),
+            T(pic_more(IP, ["Red", "Blue", "Green"], [50, 20, 40], 0, 1, 10, "vote", "How many more votes does Red have than Blue?"), "Fewer: read only the row for Red first. Then read Blue."),
+            T(turn(PM, 4, 6), "Act it out: turn the paper. Count the rows again.")]
+
+
+def d24():
+    T9, DD, ML, TG = "The 3, 6 and 9 times-tables", "Divide a 2-digit number by a 1-digit number (1)", "Find missing lengths in rectilinear shapes", "Triangles"
+    return [T(threes(T9, 4), "Partly done: say “6 is 2 threes”. Students add 12 and 12."),
+            T(isosceles(TG, [[6, 4, 5], [4, 6, 6], [7, 3, 5]]), "Fewer: look at triangle A only. Are 2 sides the same?"),
+            T(part_divide(DD, 78, 3, 60), "Give the first step: 60 ÷ 3 = 20. Students find 18 ÷ 3."),
+            T(miss_side(ML, 9, 7, 4, 3, "cm", 2), "Point: trace the top sides with a finger. Together they are 9 cm."),
+            T(right_tri(TG, [([(0, 3), (0, 0), (3.6, 3)], 0), ([(0, 3.1), (1.8, 0), (3.6, 3.1)], None), ([(0, 1.8), (2.4, 0), (3.75, 1.8)], 1), ([(0, 1.7), (2, 0), (5, 1.7)], None)]), "Fewer: check only triangle A and triangle B first."),
+            T(miss_side(ML, 13, 8, 7, 4, "m", 4), "Point: trace the 2 short sides that go across, 7 m and 6 m."),
+            T(groups(T9, 10, 6, "There are 10 rows of chairs. Each row has 6 chairs. How many chairs are there?", "rows", gbar(10, "6", "?"), "chairs"), "Smaller: find 5 rows first. Then double."),
+            T(part_divide(DD, 56, 4, 40, "56 pancakes go on 4 plates equally. How many pancakes are on each plate?", "pancakes"), "Give the first step: 40 ÷ 4 = 10. Students find 16 ÷ 4.")]
+
+
 CCB = {10: "3.NBT.A.2, 3.OA.C.7, 3.NF.A.1, 3.MD.C.5", 11: "3.MD.A.1, 3.NBT.A.2, 3.OA.C.7, 3.NF.A.3.A", 12: "3.NBT.A.3, 3.OA.A.2, 3.MD.D.8, 3.NBT.A.1", 13: "3.NBT.A.2, 3.OA.A.1, 3.OA.C.7, 3.MD.B.3", 14: "3.NF.A.1, 3.NBT.A.2, 3.OA.A.3, 3.OA.C.7",
-       15: "3.NBT.A.1, 3.OA.C.7, 3.OA.D.9, 3.MD.C.6", 16: "3.NBT.A.2, 3.OA.C.7, 3.NF.A.1, 3.MD.A.1", 17: "3.OA.C.7, 4.NBT.A.1, 2.MD.B.6, 3.MD.B.3", 18: "3.OA.C.7, 3.OA.A.3, 3.NF.A.1, 3.MD.D.8", 19: "3.OA.C.7, 3.OA.A.2, 3.G.A.2, 3.MD.A.2"}
+       15: "3.NBT.A.1, 3.OA.C.7, 3.OA.D.9, 3.MD.C.6", 16: "3.NBT.A.2, 3.OA.C.7, 3.NF.A.1, 3.MD.A.1", 17: "3.OA.C.7, 4.NBT.A.1, 2.MD.B.6, 3.MD.B.3", 18: "3.OA.C.7, 3.OA.A.3, 3.NF.A.1, 3.MD.D.8", 19: "3.OA.C.7, 3.OA.A.2, 3.G.A.2, 3.MD.A.2",
+       20: "3.OA.C.7, 3.NF.A.3.D, 3.MD.D.8", 21: "3.OA.C.7, 3.OA.D.9, 3.NF.A.3.B, 3.MD.A.1", 22: "3.OA.B.5, 3.OA.B.6, 3.MD.C.6, 3.MD.A.2", 23: "3.OA.C.7, 3.OA.B.5, 3.NF.A.3.D, 3.MD.B.3", 24: "3.OA.C.7, 3.OA.B.5, 3.MD.D.8, 3.G.A.1"}
 
 
 def make(n): return day(n, "Grade 3", globals()[f"d{n}"](), CCB[n])

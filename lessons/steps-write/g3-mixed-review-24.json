@@ -1,0 +1,600 @@
+{
+ "wedo-0": {
+  "goal": "We find: 4 × 6 and 4 × 9.",
+  "steps": [
+   "6 is 2 threes, so 4 × 6 = 12 + 12 = 24.",
+   "9 is 3 threes, so 4 × 9 = 24 + 12.",
+   "24 + 12 = 36, so 4 × 9 = 36."
+  ],
+  "why": "6 is 3 + 3. 9 is 3 + 3 + 3.",
+  "say": [
+   "6 is 2 threes.",
+   "9 is 3 threes.",
+   "4 × 9 = 36."
+  ],
+  "answer": "4 × 9 = 36.",
+  "keep": [
+   [
+    {
+     "k": "arr",
+     "r": 4,
+     "c": 6,
+     "cuts": [
+      3
+     ]
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "4 × 6 = 24"
+     ]
+    }
+   ],
+   {
+    "k": "arr",
+    "r": 4,
+    "c": 9,
+    "cuts": [
+     3,
+     6
+    ]
+   },
+   [
+    {
+     "k": "arr",
+     "r": 4,
+     "c": 9,
+     "cuts": [
+      3,
+      6
+     ]
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "4 × 9 = [36]"
+     ]
+    }
+   ]
+  ]
+ },
+ "wedo-1": {
+  "goal": "We find: the triangle with 2 equal sides.",
+  "steps": [
+   "An isosceles triangle has 2 equal sides.",
+   "Read the 3 sides of each triangle.",
+   "Triangle B has 2 sides of 6 cm. Circle B."
+  ],
+  "why": "The lengths of the sides tell us the name.",
+  "say": [
+   "2 equal sides.",
+   "Read each side.",
+   "Triangle B is isosceles."
+  ],
+  "answer": "Triangle B is isosceles.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   {
+    "k": "tab",
+    "head": [
+     "Triangle",
+     "Sides"
+    ],
+    "rows": [
+     [
+      "A",
+      "4, 5, 6 cm"
+     ],
+     [
+      "B",
+      "6, 6, 4 cm"
+     ],
+     [
+      "C",
+      "3, 5, 7 cm"
+     ]
+    ]
+   },
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "[B] has 2 equal sides"
+     ]
+    }
+   ]
+  ]
+ },
+ "wedo-2": {
+  "goal": "We find: 78 ÷ 3.",
+  "steps": [
+   "Break 78 into 60 and 18.",
+   "Divide each part: 60 ÷ 3 = 20 and 18 ÷ 3 = 6.",
+   "Add: 20 + 6 = 26. So 78 ÷ 3 = 26."
+  ],
+  "why": "Break the number into 2 parts that are easy to divide.",
+  "say": [
+   "Break it into 2 parts.",
+   "Divide each part.",
+   "78 ÷ 3 = 26."
+  ],
+  "answer": "78 ÷ 3 = 26.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   {
+    "k": "eq",
+    "rows": [
+     "60 ÷ 3 = 20",
+     "18 ÷ 3 = 6"
+    ]
+   },
+   [
+    {
+     "k": "bar",
+     "rows": [
+      {
+       "n": [
+        3,
+        26,
+        "26"
+       ],
+       "top": "78"
+      }
+     ]
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "20 + 6 = [26]"
+     ]
+    }
+   ]
+  ]
+ },
+ "wedo-3": {
+  "goal": "We find: the length of the missing side.",
+  "steps": [
+   "The long side is 9 cm. The 2 short sides across from it make 9 cm too.",
+   "One part is 4 cm, so subtract: 9 − 4.",
+   "9 − 4 = 5. The missing side is 5 cm."
+  ],
+  "why": "The 2 short sides together are as long as the side across from them.",
+  "say": [
+   "Look across the shape.",
+   "We know the whole: subtract.",
+   "The missing side is 5 cm."
+  ],
+  "answer": "The missing side is 5 cm.",
+  "keep": [
+   {
+    "k": "shape",
+    "shapes": [
+     {
+      "p": [
+       [
+        0,
+        7
+       ],
+       [
+        4,
+        7
+       ],
+       [
+        4,
+        4
+       ],
+       [
+        9,
+        4
+       ],
+       [
+        9,
+        0
+       ],
+       [
+        0,
+        0
+       ]
+      ],
+      "sides": [
+       "4 cm",
+       "3 cm",
+       "?",
+       "4 cm",
+       "9 cm",
+       "7 cm"
+      ],
+      "trace": [
+       4,
+       0
+      ]
+     }
+    ]
+   },
+   {
+    "k": "shape",
+    "shapes": [
+     {
+      "p": [
+       [
+        0,
+        7
+       ],
+       [
+        4,
+        7
+       ],
+       [
+        4,
+        4
+       ],
+       [
+        9,
+        4
+       ],
+       [
+        9,
+        0
+       ],
+       [
+        0,
+        0
+       ]
+      ],
+      "sides": [
+       "4 cm",
+       "3 cm",
+       "?",
+       "4 cm",
+       "9 cm",
+       "7 cm"
+      ],
+      "trace": [
+       4,
+       0
+      ]
+     }
+    ]
+   },
+   [
+    {
+     "k": "shape",
+     "shapes": [
+      {
+       "p": [
+        [
+         0,
+         7
+        ],
+        [
+         4,
+         7
+        ],
+        [
+         4,
+         4
+        ],
+        [
+         9,
+         4
+        ],
+        [
+         9,
+         0
+        ],
+        [
+         0,
+         0
+        ]
+       ],
+       "sides": [
+        "4 cm",
+        "3 cm",
+        "5 cm",
+        "4 cm",
+        "9 cm",
+        "7 cm"
+       ],
+       "trace": [
+        2
+       ]
+      }
+     ]
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "9 − 4 = [5]"
+     ]
+    }
+   ]
+  ]
+ },
+ "youdo-0": {
+  "goal": "We find: all the right triangles.",
+  "steps": [
+   "A right triangle has 1 square corner (a right angle).",
+   "Check each corner with the corner of a paper.",
+   "A and C have a square corner. Circle A and C."
+  ],
+  "why": "A right angle can point in any direction.",
+  "say": [
+   "Look for a square corner.",
+   "Turn the paper to check.",
+   "A and C are right triangles."
+  ],
+  "answer": "A and C are right triangles.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   {
+    "k": "tab",
+    "head": [
+     "Triangle",
+     "Square corner?"
+    ],
+    "rows": [
+     [
+      "A",
+      "yes"
+     ],
+     [
+      "B",
+      "no"
+     ],
+     [
+      "C",
+      "yes"
+     ],
+     [
+      "D",
+      "no"
+     ]
+    ]
+   },
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "[A] and [C]"
+     ]
+    }
+   ]
+  ]
+ },
+ "youdo-1": {
+  "goal": "We find: the length of the missing side.",
+  "steps": [
+   "The bottom side is as long as the 2 short sides across from it: 7 m and 6 m.",
+   "Put the 2 parts together, so add: 7 + 6.",
+   "7 + 6 = 13. The missing side is 13 m."
+  ],
+  "why": "The 2 short sides together are as long as the side across from them.",
+  "say": [
+   "Look across the shape.",
+   "We know the 2 parts: add.",
+   "The missing side is 13 m."
+  ],
+  "answer": "The missing side is 13 m.",
+  "keep": [
+   {
+    "k": "shape",
+    "shapes": [
+     {
+      "p": [
+       [
+        0,
+        8
+       ],
+       [
+        7,
+        8
+       ],
+       [
+        7,
+        4
+       ],
+       [
+        13,
+        4
+       ],
+       [
+        13,
+        0
+       ],
+       [
+        0,
+        0
+       ]
+      ],
+      "sides": [
+       "7 m",
+       "4 m",
+       "6 m",
+       "4 m",
+       "?",
+       "8 m"
+      ],
+      "trace": [
+       0,
+       2
+      ]
+     }
+    ]
+   },
+   {
+    "k": "shape",
+    "shapes": [
+     {
+      "p": [
+       [
+        0,
+        8
+       ],
+       [
+        7,
+        8
+       ],
+       [
+        7,
+        4
+       ],
+       [
+        13,
+        4
+       ],
+       [
+        13,
+        0
+       ],
+       [
+        0,
+        0
+       ]
+      ],
+      "sides": [
+       "7 m",
+       "4 m",
+       "6 m",
+       "4 m",
+       "?",
+       "8 m"
+      ],
+      "trace": [
+       0,
+       2
+      ]
+     }
+    ]
+   },
+   [
+    {
+     "k": "shape",
+     "shapes": [
+      {
+       "p": [
+        [
+         0,
+         8
+        ],
+        [
+         7,
+         8
+        ],
+        [
+         7,
+         4
+        ],
+        [
+         13,
+         4
+        ],
+        [
+         13,
+         0
+        ],
+        [
+         0,
+         0
+        ]
+       ],
+       "sides": [
+        "7 m",
+        "4 m",
+        "6 m",
+        "4 m",
+        "13 m",
+        "8 m"
+       ],
+       "trace": [
+        4
+       ]
+      }
+     ]
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "7 + 6 = [13]"
+     ]
+    }
+   ]
+  ]
+ },
+ "youdo-2": {
+  "goal": "We find: how many chairs there are in all.",
+  "steps": [
+   "There are 10 equal groups of 6.",
+   "Equal groups, so multiply: 10 × 6.",
+   "10 × 6 = 60. There are 60 chairs."
+  ],
+  "why": "Every group has the same number, so we can multiply.",
+  "say": [
+   "10 groups of 6.",
+   "Equal groups, so multiply.",
+   "There are 60 chairs."
+  ],
+  "answer": "There are 60 chairs."
+ },
+ "youdo-3": {
+  "goal": "We find: how many pancakes there are for each one.",
+  "steps": [
+   "Break 56 into 40 and 16.",
+   "Divide each part: 40 ÷ 4 = 10 and 16 ÷ 4 = 4.",
+   "Add: 10 + 4 = 14. So 56 ÷ 4 = 14."
+  ],
+  "why": "Break the number into 2 parts that are easy to divide.",
+  "say": [
+   "Break it into 2 parts.",
+   "Divide each part.",
+   "56 ÷ 4 = 14."
+  ],
+  "answer": "56 ÷ 4 = 14.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   {
+    "k": "eq",
+    "rows": [
+     "40 ÷ 4 = 10",
+     "16 ÷ 4 = 4"
+    ]
+   },
+   [
+    {
+     "k": "bar",
+     "rows": [
+      {
+       "n": [
+        4,
+        14,
+        "14"
+       ],
+       "top": "56"
+      }
+     ]
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "10 + 4 = [14]"
+     ]
+    }
+   ]
+  ]
+ }
+}
