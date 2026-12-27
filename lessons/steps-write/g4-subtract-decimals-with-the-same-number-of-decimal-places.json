@@ -469,20 +469,19 @@
   }
  },
  "youdo-8": {
-  "goal": "We find: 3 ways that work.",
+  "goal": "We find: 2 ways that work.",
   "steps": [
-   "7 − 2 = 5, but the answer has 4 ones.",
-   "So 1 one was exchanged for 10 tenths.",
-   "10 and 1 is 11 tenths. 11 − 4 = 7 tenths.",
+   "1 tenth is not enough. Exchange 1 one for 10 tenths.",
+   "Now there are 11 tenths. 7 tenths must be left.",
+   "11 − 4 = 7.",
    "So 7.15 − 2.45 = 4.70."
   ],
-  "why": "1 one is 10 tenths.",
+  "why": "1 one is the same as 10 tenths.",
   "say": [
-   "7 − 2 = 5,",
-   "but the answer has 4 ones.",
+   "Exchange 1 one for 10 tenths.",
    "7.15 − 2.45 = 4.70"
   ],
-  "answer": "7.15 − 2.45 = 4.70 · 7.25 − 2.55 = 4.70 · 7.65 − 2.95 = 4.70. The second digit is 3 more. There are 7 ways.",
-  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["7.?5 − 2.45 = 4.70"]}]], "write": [{"k": "eq", "rows": ["7.?5 − 2.45 = 4.70"]}, {"k": "eq", "rows": ["7.15 − 2.45 = 4.70"]}, {"k": "eq", "rows": ["7.15 − 2.45 = 4.70"]}, {"k": "eq", "rows": ["7.15 − 2.45 = 4.70", "7.25 − 2.55 = 4.70", "7.65 − 2.95 = 4.70"]}]}
+  "answer": "7.15 − 2.45 = 4.70 · 7.65 − 2.95 = 4.70. The second digit is always 3 more. There are 7 ways.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["7.15 − 2.?5 = 4.70"]}]], "write": [{"k": "eq", "rows": ["7.15 − 2.?5 = 4.70"]}, {"k": "eq", "rows": ["7.15 − 2.?5 = 4.70"]}, {"k": "eq", "rows": ["7.15 − 2.45 = 4.70"]}, {"k": "eq", "rows": ["7.15 − 2.45 = 4.70", "7.65 − 2.95 = 4.70"]}]}
  }
 }

@@ -18,7 +18,6 @@
   "78c7ea687b": "Smaller: 6 counters in groups of 2 first. Then 12.",
   "9c3888d8fb": "Point: student touches each ring and counts: 1, 2, 3.",
   "dc51159559": "Smaller: jump in 2s to 10 first (5 jumps). Then to 20.",
-  "6e989ec7ea": "Prerequisite first: count in 10s to 50 on fingers. Then ask, how many 10s?",
   "dc71f222a1": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
   "50c9a762fd": "Smaller: 9 counters in groups of 3 first. Then 18.",
   "d7caa74a64": "Smaller: 8 pencils, 2 in each pot first (4 pots). Then 24.",
@@ -31,6 +30,7 @@
   "aedf87fef6": "Fewer: try groups of 3 only: 3, 6 ... 30. Ask, is Dana right?",
   "5667fe17fb": "Smaller: 6 counters in groups of 3 first. Then 15.",
   "a26adbf093": "Show 2 answers: 1 that works and 1 that does not. Ask, which one works? Then find 1 more.",
-  "82a9e7a48c": "Give the first number. The student finds the rest, then tries a different first number."
+  "82a9e7a48c": "Give the first number. The student finds the rest, then tries a different first number.",
+  "ca9b2f9568": "Prerequisite first: count in 10s to 50 on fingers. Then ask, how many 10s?"
  }
 }

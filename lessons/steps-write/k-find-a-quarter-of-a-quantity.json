@@ -313,23 +313,22 @@
   "note": "Any 1 plate is right."
  },
  "youdo-6": {
-  "asks": {"n": 5, "1": "Can 4 plates share 10 equally?"},
-  "goal": "We find: all the answers that work.",
+  "asks": {"n": 4, "2": "How many are in each group?"},
+  "goal": "We find: an answer that works.",
   "steps": [
-   "Share 8: 2 on each plate. Yes.",
-   "Share 10: 2 on each plate and 2 left over. No.",
-   "Share 12: 3 on each plate. Yes.",
-   "Share 14: 2 left over. No. Share 16: 4 each. Yes.",
-   "So circle 8, 12 and 16."
+   "Look at C: 8 counters.",
+   "Put 1 in each of 4 groups. Then put 1 more in each.",
+   "2 in each group, and 0 left over.",
+   "So 8 counters share into 4 equal groups."
   ],
   "why": "4 equal groups must use all the counters.",
   "say": [
-   "Draw 4 plates.",
-   "Share the counters.",
-   "Circle 8, 12 and 16."
+   "Give 1 to each group.",
+   "Then go again.",
+   "8 counters share into 4 equal groups."
   ],
-  "answer": "8, 12 and 16. The other numbers have 2 left over.",
-  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, {"k": "own"}, {"k": "own", "marks": [["ring", 125.0, 1, 70, 86, "r"], ["ring", 285.0, 1, 70, 86, "r"], ["ring", 445.0, 1, 70, 86, "r"]]}]}
+  "answer": "8 counters share into 4 equal groups. A and C. B has 2 left over.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, {"k": "own", "marks": [["ring", 3, 3, 156, 166, "b"], ["ring", 383, 3, 254, 166, "b"]]}]}
  },
  "youdo-7": {
   "goal": "We find: half of 12 and a fourth of 12.",

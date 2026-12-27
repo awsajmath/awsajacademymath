@@ -579,21 +579,21 @@
   "fill": ["M"]
  },
  "youdo-8": {
-  "asks": {"n": 4, "2": "Which is greater: 5 ten thousands or 2 ten thousands?"},
-  "goal": "We find: 2 ways that work.",
+  "asks": {"n": 4, "1": "Which digit can come next to make it more than 4,500,000?"},
+  "goal": "We find: 3 ways that work.",
   "steps": [
-   "Both numbers start with 3 millions and 4 hundred thousands.",
-   "Look at the ten thousands: pick 5 and 2.",
-   "5 is greater than 2.",
-   "So 3,452,000 > 3,425,000."
+   "The millions digit must be 4.",
+   "The next digit must be 5 or more: use 6.",
+   "Put the other cards in any order: 4,612,589.",
+   "So 4,612,589 is between 4,500,000 and 5,000,000."
   ],
-  "why": "The first different digit from the left decides.",
+  "why": "The greatest place decides which number is greater.",
   "say": [
-   "Compare from the left,",
-   "one place at a time.",
-   "3,452,000 > 3,425,000"
+   "Compare the millions first.",
+   "Then the hundred thousands.",
+   "4,612,589"
   ],
-  "answer": "3,452,000 > 3,425,000 · 3,490,100 > 3,409,100. Check: find the first place where the digits are different.",
-  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["? > ?"]}]], "write": [{"k": "eq", "rows": ["? > ?"]}, {"k": "eq", "rows": ["? > ?"]}, {"k": "eq", "rows": ["? > ?"]}, {"k": "eq", "rows": ["3,452,000 > 3,425,000", "3,490,100 > 3,409,100"]}]}
+  "answer": "4,612,589 · 4,821,569 · 4,951,268. Start with 4. The next digit is 5, 6, 8 or 9.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["?"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["?"]}], [{"k": "own"}, {"k": "eq", "rows": ["?"]}], {"k": "own"}, [{"k": "own"}, {"k": "eq", "rows": ["4,612,589", "4,821,569", "4,951,268"]}]]}
  }
 }

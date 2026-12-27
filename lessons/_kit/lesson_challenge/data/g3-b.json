@@ -930,24 +930,23 @@
    "lines": [
     "4 [{ }/8]"
    ],
-   "note": "Slide 17 is the only You Do problem on left or right of the midpoint, like Exit question 2.",
    "draw": {
-    "pic": "A number line from 4 to 5 with 8 equal intervals. Only 4 and 5 are labeled. The midpoint has a red mark and the word midpoint. Finished picture: 3 dots on the 5th, 6th and 7th marks after 4."
+    "pic": "A number line from 4 to 5 with 8 equal intervals. Only 4 and 5 are labeled. The midpoint has a red mark and the word midpoint. Finished picture: 3 dots on the 5th, 6th and 7th marks after 4, labeled 4 5/8, 4 6/8 and 4 7/8."
    },
-   "test": "v[0]=='' or F(1,2)<F(v[0],8)<1",
-   "find": "[a for a in range(0,9) if F(1,2)<F(a,8)<1]",
+   "test": "True",
+   "find": "[n for n in range(1,8) if F(n,8)>F(1,2)]",
    "count": 3,
    "also": "5, 6 and 7. With 8, the number is 5.",
    "say": "The midpoint is 4 and 4 eighths.",
-   "ask": "What is half of 8 eighths?",
-   "mistake": "Writes 4, but that is the midpoint.",
+   "ask": "How many eighths are at the midpoint?",
+   "mistake": "Writes 4. That number is on the midpoint.",
    "steps": [
-    "8 eighths make 1 whole.",
+    "Count the intervals: there are 8, so each one is 1 eighth.",
     "The midpoint is 4 and 4 eighths.",
-    "To the right, there are more than 4 eighths.",
+    "Go right: 5, 6 and 7 eighths.",
     "So the numerators are 5, 6 and 7."
    ],
-   "why": "Numbers get greater to the right."
+   "why": "Half of 8 eighths is 4 eighths."
   },
   "e": {
    "mode": "swap",
@@ -1941,25 +1940,32 @@
   "e": {
    "mode": "swap",
    "slide": 24,
-   "p": "To the nearest 1,000, the number gets bigger. To the nearest 100, it gets smaller. Find 2 ways.",
+   "p": "Use each card once. Make a number that rounds to 5,000, to the nearest 1,000. Find 2 ways.",
    "lines": [
-    "{2,730} rounds to {3,000} and to {2,700}.",
-    "{5,620} rounds to {6,000} and to {5,600}."
+    "{4,628} rounds to 5,000.",
+    "{4,862} rounds to 5,000."
    ],
-   "test": "1000<=v[0]<10000 and (v[0]+500)//1000*1000==v[1]>v[0]>v[2]==(v[0]+50)//100*100",
-   "find": "[n for n in range(1000,10000) if (n+500)//1000*1000>n>(n+50)//100*100]",
-   "also": "Hundreds digit: 5 or more. Tens digit: 4 or less.",
-   "say": "7 hundreds goes up. 3 tens goes down.",
-   "ask": "Which digit do you look at for the nearest 100?",
-   "mistake": "Looks at the hundreds both times.",
+   "draw": {
+    "cards": [
+     "2",
+     "4",
+     "6",
+     "8"
+    ]
+   },
+   "test": "4500<=v[0]<5500 and sorted(str(v[0]))==['2','4','6','8']",
+   "find": "[int(''.join(q)) for q in it.permutations('2468') if 4500<=int(''.join(q))<5500]",
+   "also": "4,682 and 4,826 work too. There are 4 ways.",
+   "say": "Look at the hundreds digit: 5 or more rounds up.",
+   "ask": "Which digit must be in the thousands place?",
+   "mistake": "Makes 4,268. It rounds to 4,000.",
    "steps": [
-    "To the nearest 1,000, look at the hundreds. Pick 7 hundreds.",
-    "To the nearest 100, look at the tens. Pick 3 tens.",
-    "2,730 is closer to 3,000 than to 2,000.",
-    "2,730 is closer to 2,700 than to 2,800.",
-    "So 2,730 works."
+    "Put 4 in the thousands place.",
+    "The hundreds digit must be 5 or more: use 6.",
+    "Put the other 2 cards last: 4,628.",
+    "So 4,628 rounds to 5,000."
    ],
-   "why": "The place next to it tells us how to round."
+   "why": "4,500 is halfway between 4,000 and 5,000."
   }
  },
  "g3-round-to-the-nearest-whole-number": {
@@ -2014,25 +2020,27 @@
   },
   "e": {
    "mode": "add",
-   "p": "Huda has 125 more stickers than Noor. Together they have fewer than 600. Find 2 ways.",
+   "p": "Huda has 125 more stickers than Noor. How many could each girl have? Find 2 ways.",
    "lines": [
-    "Huda {325}, Noor {200}",
-    "Huda {275}, Noor {150}"
+    "Noor 200, Huda {325}",
+    "Noor {350}, Huda {475}"
    ],
-   "note": "Slide 25 asks if Huda's answer makes sense, so it stays.",
-   "test": "v[0]==v[1]+125 and v[1]>0 and v[0]+v[1]<600",
-   "find": "[(n+125,n) for n in range(1,400) if 2*n+125<600]",
-   "also": "Noor can have 1 to 237 stickers.",
-   "say": "Huda's bar is 125 longer than Noor's bar.",
-   "ask": "If Noor has 200, how many does Huda have?",
-   "mistake": "Gives Huda 125, not 125 more.",
+   "draw": {
+    "pic": "A comparison bar model. The top bar is Noor. The bar under it is Huda: the same length and then 125 more. Both have a question mark box. Finished: 200 for Noor and 325 for Huda."
+   },
+   "test": "v[0]==325 if len(v)==1 else v[1]==v[0]+125",
+   "find": "[(n,n+125) for n in range(50,900,50)]",
+   "also": "Any number works for Noor. Add 125 for Huda.",
+   "say": "Huda has the same as Noor and 125 more.",
+   "ask": "Who has more stickers? How many more?",
+   "mistake": "Takes 125 away from Noor's number.",
    "steps": [
-    "Pick a number for Noor: 200.",
-    "Huda has 125 more: 200 + 125 = 325.",
-    "Check the total: 325 + 200 = 525. That is less than 600.",
-    "So Huda has 325 and Noor has 200."
+    "Start with Noor: 200.",
+    "Huda has 125 more, so add.",
+    "200 + 125 = 325.",
+    "So Noor has 200 and Huda has 325."
    ],
-   "why": "The difference between the 2 bars is 125."
+   "why": "The longer bar is the shorter bar and 125 more."
   }
  },
  "g3-solve-problems-with-money-us-dollars-cents": {
@@ -2069,72 +2077,73 @@
   "e": {
    "mode": "swap",
    "slide": 26,
-   "p": "A book costs QR 1 and 50 dh more than a pen. The total is less than QR 10. Find 2 ways.",
+   "p": "A book costs QR 1 and 50 dh more than a pen. Find 2 ways.",
    "lines": [
-    "pen: QR {2} and {25} dh   book: QR {3} and {75} dh",
-    "pen: QR {3} and {0} dh   book: QR {4} and {50} dh"
+    "pen: QR 2 and 25 dh   book: QR {3} and {75} dh",
+    "pen: QR {4} and {0} dh   book: QR {5} and {50} dh"
    ],
-   "test": "100*v[2]+v[3]==100*v[0]+v[1]+150 and 0<=v[1]<100 and 0<=v[3]<100 and 100*v[0]+v[1]>0 and 100*(v[0]+v[2])+v[1]+v[3]<1000",
-   "find": "[(a,a+150) for a in range(25,1000,25) if 2*a+150<1000]",
-   "also": "The pen must cost less than QR 4 and 25 dh.",
-   "say": "Add QR 1 and 50 dh to the pen price.",
-   "ask": "How much is the book if the pen is QR 2?",
-   "mistake": "Makes the 2 prices add to QR 1 and 50 dh.",
+   "test": "v==[3,75] if len(v)==2 else v[2]*100+v[3]==v[0]*100+v[1]+150",
+   "find": "[(q,d) for q in range(1,9) for d in (0,25,50,75)]",
+   "also": "Any price works for the pen. Add QR 1 and 50 dh.",
+   "say": "Add the riyals. Then add the dirhams.",
+   "ask": "What is 25 dh and 50 dh more?",
+   "mistake": "Adds the riyals but forgets the dirhams.",
    "steps": [
-    "Pick a price for the pen: QR 2 and 25 dh.",
-    "Add QR 1 and 50 dh: QR 3 and 75 dh.",
-    "The total is QR 6, and that is less than QR 10.",
-    "So the pen and the book can have these prices."
+    "The pen is QR 2 and 25 dh.",
+    "Add the riyals: 2 + 1 = 3.",
+    "Add the dirhams: 25 + 50 = 75.",
+    "So the book is QR 3 and 75 dh."
    ],
-   "why": "The difference between the prices is QR 1 and 50 dh."
+   "why": "100 dh make QR 1, so we add riyals and dirhams apart."
   }
  },
  "g3-subtract-from-mixed-numbers": {
   "y": {
    "mode": "swap",
    "slide": 18,
-   "p": "Use numbers from 1 to 6. Find all the numerators that make it true.",
+   "p": "Take away sevenths. The answer must be less than 3. Find 2 ways.",
    "lines": [
-    "3 [2/7] − [{ }/7] < 3"
+    "3 [2/7] − [{3}/7] = 2 [{6}/7]",
+    "3 [2/7] − [{5}/7] = 2 [{4}/7]"
    ],
-   "test": "v[0]=='' or 3<=v[0]<=6",
-   "find": "[a for a in range(1,7) if 3+F(2,7)-F(a,7)<3]",
-   "count": 4,
-   "also": "3, 4, 5 and 6. With 2, the answer is 3.",
-   "say": "Take away 2 sevenths to get to 3.",
-   "ask": "How many sevenths do you take away to get to 3?",
-   "mistake": "Writes 2, but then the answer is exactly 3.",
+   "test": "23-v[0]==14+v[1] and 2<v[0]<7",
+   "find": "[k for k in range(3,7)]",
+   "also": "4 sevenths and 6 sevenths work too.",
+   "say": "Take away 2 sevenths first. Then you are at 3.",
+   "ask": "What is left after you take away 2 sevenths?",
+   "mistake": "Takes away 2 sevenths. The answer is exactly 3.",
    "steps": [
-    "3 and 2 sevenths − 2 sevenths = 3.",
-    "The answer must be less than 3.",
-    "Take away more than 2 sevenths.",
-    "So the numerators are 3, 4, 5 and 6."
+    "Take away 2 sevenths first. That leaves 3.",
+    "Take away 1 seventh more. Break a whole into 7 sevenths.",
+    "3 − 1 seventh = 2 and 6 sevenths.",
+    "So 3 2/7 − 3/7 = 2 6/7."
    ],
-   "why": "First we reach the whole. Then we go past it."
+   "why": "More than 2 sevenths must come from a whole."
   },
   "e": {
    "mode": "swap",
    "slide": 25,
-   "p": "The missing numerators are from 1 to 8. Find 3 ways.",
+   "p": "What could the numerators be? Find 2 ways. Break a whole to help.",
    "lines": [
-    "2 [{1}/9] − [{6}/9] = 1 [4/9]",
-    "2 [{2}/9] − [{7}/9] = 1 [4/9]",
-    "2 [{3}/9] − [{8}/9] = 1 [4/9]"
+    "2 [1/9] − [{6}/9] = 1 [4/9]",
+    "2 [{2}/9] − [{7}/9] = 1 [4/9]"
    ],
-   "test": "0<v[0]<9 and 0<v[1]<9 and 2+F(v[0],9)-F(v[1],9)==1+F(4,9)",
-   "find": "[(a,b) for a in range(1,9) for b in range(1,9) if 2+F(a,9)-F(b,9)==F(13,9)]",
-   "count": 3,
-   "also": "These are the only 3 ways.",
-   "say": "Break apart 6 ninths into 1 ninth and 5 ninths.",
-   "ask": "How many ninths from 2 back to 1 and 4 ninths?",
-   "mistake": "Takes 1 from 6 and writes 5 ninths.",
+   "draw": {
+    "pic": "2 whole bars in ninths, shaded, and a third bar with 1 ninth shaded. Finished: 6 of the ninths are crossed out."
+   },
+   "test": "v==[6] if len(v)==1 else v[1]==v[0]+5 and 0<v[0]<9 and v[1]<9",
+   "find": "[(a,a+5) for a in range(1,4)]",
+   "also": "3 ninths and 8 ninths work too.",
+   "say": "Break 1 whole into 9 ninths.",
+   "ask": "How many ninths are 1 whole and 1 ninth?",
+   "mistake": "Writes 3, because 1 + 3 = 4.",
    "steps": [
-    "Start at 2 and 1 ninth. Take away 1 ninth to get to 2.",
-    "From 2 to 1 and 4 ninths is 5 ninths more.",
-    "1 + 5 = 6 ninths in all.",
-    "So 2 and 1 ninth − 6 ninths = 1 and 4 ninths."
+    "Break 1 whole into 9 ninths.",
+    "2 1/9 is the same as 1 and 10 ninths.",
+    "10 ninths take away 6 ninths is 4 ninths.",
+    "So 2 1/9 − 6/9 = 1 4/9."
    ],
-   "why": "9 ninths make 1 whole."
+   "why": "1 whole is 9 ninths."
   }
  },
  "g3-subtract-from-whole-amounts": {
@@ -2217,24 +2226,24 @@
   },
   "e": {
    "mode": "add",
-   "p": "The missing number does not end in 0. The answer is between 200 and 250. Find 2 ways.",
+   "p": "What could the missing digits be? Do not use 0. Find 2 ways.",
    "lines": [
-    "600 − {365} = {235}",
-    "600 − {381} = {219}"
+    "600 − 3{4}{5} = {255}",
+    "600 − 3{7}{2} = {228}"
    ],
-   "test": "600-v[0]==v[1] and 200<v[1]<250 and v[0]%10!=0",
-   "find": "[n for n in range(300,450) if 200<600-n<250 and n%10]",
-   "also": "Any number from 351 to 399, but not 360, 370...",
-   "say": "600 has no tens and no ones. Exchange a hundred first.",
-   "ask": "What is 600 − 400?",
-   "mistake": "Takes 0 from 6 and 0 from 5, with no exchange.",
+   "test": "600-300-10*v[0]-v[1]==v[2] and v[0]>0 and v[1]>0",
+   "find": "[(a,b) for a in range(1,10) for b in range(1,10)]",
+   "also": "Any digits from 1 to 9 work. Check: add back to 600.",
+   "say": "Exchange 1 hundred. Then exchange 1 ten.",
+   "ask": "There are no tens. Where can you exchange?",
+   "mistake": "Writes 345, because 5 − 0 = 5 and 4 − 0 = 4.",
    "steps": [
-    "600 − 400 = 200 and 600 − 350 = 250.",
-    "So pick a number between 350 and 400: 365.",
-    "600 is 5 hundreds, 9 tens and 10 ones.",
-    "So 600 − 365 = 235."
+    "Pick 2 digits: 4 and 5. The number is 345.",
+    "600 has no tens and no ones. Exchange 1 hundred, then 1 ten.",
+    "10 − 5 = 5, 9 − 4 = 5 and 5 − 3 = 2.",
+    "So 600 − 345 = 255."
    ],
-   "why": "Taking away more gives a smaller answer."
+   "why": "600 is 5 hundreds, 9 tens and 10 ones."
   }
  },
  "g3-subtract-two-4-digit-numbers-no-exchange": {

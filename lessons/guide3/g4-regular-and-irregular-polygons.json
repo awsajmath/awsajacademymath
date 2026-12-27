@@ -156,11 +156,11 @@
   },
   {
    "n": 18,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "Is the hexagon regular or irregular?",
+   "say": "Irregular: the sides or the angles are not all equal.",
+   "ask": "Are all the sides equal? Are all the angles equal?",
    "look_for": {
-    "right": "any 4-sided shape with sides or angles not all equal",
-    "mistake": "Circles irregular for the hexagon: does not check the marks."
+    "right": "Both polygons are irregular. Check: a square is regular, so it does not work.",
+    "mistake": "Draws a square. A square is regular."
    }
   },
   {
@@ -168,7 +168,7 @@
    "say": "Mark your own work with a colored pen.",
    "ask": "Is the hexagon regular or irregular?",
    "look_for": {
-    "right": "1: regular · 2: irregular · 3: A and C · 4: any 4-sided shape with sides or angles not all equal",
+    "right": "1: regular · 2: irregular · 3: A and C · 4: Both polygons are irregular. Check: a square is regular, so it does not work.",
     "mistake": "Circles irregular for the hexagon: does not check the marks."
    }
   },

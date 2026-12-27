@@ -23,12 +23,12 @@
   "1fafdcd1ef": "Pattern first: 4 × 1 = 4, 4 × 2 = 8, 4 × 3 = ? Stop at 12.",
   "5ac55a95a3": "Choice of 2: 3 + 6 or 3 × 6? Draw 1 cone with 6 flavors first.",
   "f44463bef4": "Fewer: bread and filling only, 2 × 3 = 6. Then add the drinks.",
-  "a9464fe613": "Act it out: hold 2 cards, cheese and white bread. Change their order. Ask, is it a new sandwich?",
   "eece50fc09": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
   "ec70c177de": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
   "66bbdc208a": "Smaller: 1 cup with 4 juices first (4 drinks). Then 2 cups.",
   "c7a0d44503": "Smaller: 1 cup with 4 juices first (4 drinks). Then 2 cups.",
   "33bec2f702": "Give the first number. The student finds the rest, then tries a different first number.",
-  "211bc5082d": "Do 1 way together. Then the student makes a different one."
+  "211bc5082d": "Do 1 way together. Then the student makes a different one.",
+  "63753ede84": "Act it out: hold 2 cards, cheese and white bread. Change their order. Ask, is it a new sandwich?"
  }
 }

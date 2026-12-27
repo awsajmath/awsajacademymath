@@ -20,7 +20,6 @@
   "f2abd4135b": "Smaller: count A only first. Then B. Ask, which is more, 5 or 6?",
   "26f29a3f18": "Give the first step: A = 7 cm³ is written. Student counts B.",
   "c3a5d7a9b5": "Give the first step: 1 layer = 8 cubes is written. Student counts the layers.",
-  "1121214522": "Prerequisite first: count from 12 to 18 aloud. Point to a number between them.",
   "085fbc710e": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
   "d528d2dd6e": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
   "27660371ba": "Give the first step: 1 layer = 12 cubes is written. Student counts the 2 layers.",
@@ -28,6 +27,7 @@
   "fa7f0df167": "Give the first step: 4 × 3 = 12 is written. Student finds what times 12 makes 24.",
   "1d43189fae": "Fewer: compare B and C only. Write each volume under its shape.",
   "fc8edcf372": "Choice of 2: hold up 1 big cube and 1 small cube. Ask, are they the same size?",
-  "9944e4d3e9": "Prerequisite first: count A alone, then B alone. Ask, same number?"
+  "9944e4d3e9": "Prerequisite first: count A alone, then B alone. Ask, same number?",
+  "ef24b89275": "Give the first number. The student finds the rest, then tries a different first number."
  }
 }

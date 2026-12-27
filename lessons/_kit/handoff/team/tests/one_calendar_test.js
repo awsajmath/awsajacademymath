@@ -125,7 +125,7 @@ const LINE = 'Week 15 · lesson 38 of 40 · Operations and Algebra, lesson 2 of 
   ok(PL.k === 'Week 15 · lesson 38 of 40', 'player header: ' + PL.k);
   ok(PL.u === 'Operations and Algebra · lesson 2 of 4', 'player unit bar: ' + PL.u);
   await p.evaluate(() => window.AwsajEndLesson && AwsajEndLesson.open(true)); await p.waitForSelector('#flEnd .fe-meta', { timeout: 10000 });
-  const EC = await p.evaluate(() => ({ meta: document.querySelector('#flEnd .fe-meta').textContent, nl: (document.querySelector('#flEnd .fe-t.nl small') || {}).textContent,
+  const EC = await p.evaluate(() => ({ meta: document.querySelector('#flEnd .fe-meta').textContent, nl: (document.querySelector('#flEnd .fe-next small') || {}).textContent,
     ua: (document.querySelector('#flEnd .fe-t.ua') || {}).textContent || '', req: document.querySelectorAll('#flEnd .fe-t.ua [data-aw-req]').length, where: !!document.querySelector('#flEnd .fe-t.ua [data-aw-where]') }));
   ok(EC.meta.indexOf('Grade 3 · ' + LINE) === 0, 'End card: "Grade 3 · ' + LINE + '": ' + EC.meta);
   ok(/Week 15 · lesson 39 of 40/.test(EC.nl || ''), 'End card next lesson: ' + EC.nl);
