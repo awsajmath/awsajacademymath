@@ -1,0 +1,435 @@
+{
+ "wedo-0": {
+  "goal": "We find: how many dots we draw.",
+  "steps": [
+   "Read the key: 1 dot is 4 pets.",
+   "Make groups of 4, so divide: 28 ÷ 4.",
+   "28 ÷ 4 = 7. Draw 7 dots."
+  ],
+  "why": "Each dot is 4 pets, not 1.",
+  "say": [
+   "1 dot is 4.",
+   "Count in 4s to 28.",
+   "We draw 7 dots."
+  ],
+  "answer": "We draw 7 dots.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   {
+    "k": "tab",
+    "head": [
+     "",
+     "Dots"
+    ],
+    "rows": [
+     [
+      "Cats",
+      "●●●"
+     ],
+     [
+      "Birds",
+      "?"
+     ],
+     [
+      "Fish",
+      "●●●●●"
+     ]
+    ],
+    "first": true
+   },
+   [
+    {
+     "k": "tab",
+     "head": [
+      "",
+      "Dots"
+     ],
+     "rows": [
+      [
+       "Cats",
+       "●●●"
+      ],
+      [
+       "Birds",
+       "●●●●●●●"
+      ],
+      [
+       "Fish",
+       "●●●●●"
+      ]
+     ],
+     "first": true
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "28 ÷ 4 = [7]"
+     ]
+    }
+   ]
+  ]
+ },
+ "wedo-1": {
+  "goal": "We find: 6 × 14.",
+  "steps": [
+   "First part: 6 × 10 = 60.",
+   "Next part: 6 × 4 = 24.",
+   "Add the parts: 60 + 24 = 84. So 6 × 14 = 84."
+  ],
+  "why": "Multiplying by 10 is easy, so we break off a 10.",
+  "say": [
+   "14 is 10 and 4.",
+   "Find each part. Add.",
+   "6 × 14 = 84."
+  ],
+  "answer": "6 × 14 = 84.",
+  "keep": [
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "6 × 10 = 60"
+     ]
+    }
+   ],
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "6 × 4 = 24"
+     ]
+    }
+   ],
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "60 + 24 = [84]"
+     ]
+    }
+   ]
+  ]
+ },
+ "wedo-2": {
+  "goal": "We find: the perimeter of the pentagon.",
+  "steps": [
+   "A regular pentagon has 5 equal sides.",
+   "Each side is 6 cm, so multiply: 5 × 6.",
+   "5 × 6 = 30. The perimeter is 30 cm."
+  ],
+  "why": "All the sides of a regular polygon are equal.",
+  "say": [
+   "5 equal sides.",
+   "Equal sides, so multiply.",
+   "The perimeter is 30 cm."
+  ],
+  "answer": "The perimeter is 30 cm.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   {
+    "k": "bar",
+    "rows": [
+     {
+      "n": [
+       5,
+       6,
+       "6"
+      ],
+      "top": "?"
+     }
+    ]
+   },
+   [
+    {
+     "k": "bar",
+     "rows": [
+      {
+       "n": [
+        5,
+        6,
+        "6"
+       ],
+       "top": "30"
+      }
+     ]
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "5 × 6 = [30]"
+     ]
+    }
+   ]
+  ]
+ },
+ "wedo-3": {
+  "goal": "We find: the mass of the rice.",
+  "steps": [
+   "The dial goes up to 1,000 g. Each long mark is 100 g.",
+   "Count in 100s to the needle: 400.",
+   "The needle is at 400 g."
+  ],
+  "why": "Read the numbers on the scale. Then count the marks between them.",
+  "say": [
+   "Look at the numbers.",
+   "Count the marks.",
+   "It shows 400 g."
+  ],
+  "answer": "It shows 400 g."
+ },
+ "youdo-0": {
+  "goal": "We find: 5 × 19.",
+  "steps": [
+   "5 × 20 = 100. This one is easy.",
+   "19 is 1 less than 20, so subtract 1 group of 5.",
+   "100 − 5 = 95, so 5 × 19 = 95."
+  ],
+  "why": "19 groups of 5 is 1 group less than 20 groups of 5.",
+  "say": [
+   "5 × 20 = 100.",
+   "1 group of 5 less.",
+   "5 × 19 = 95."
+  ],
+  "answer": "5 × 19 = 95.",
+  "keep": [
+   {
+    "k": "eq",
+    "rows": [
+     "5 × 20 = 100"
+    ]
+   },
+   {
+    "k": "bar",
+    "rows": [
+     {
+      "parts": [
+       [
+        95,
+        "?",
+        "o"
+       ],
+       [
+        5,
+        "5",
+        "b"
+       ]
+      ],
+      "top": "100"
+     }
+    ]
+   },
+   [
+    {
+     "k": "bar",
+     "rows": [
+      {
+       "parts": [
+        [
+         95,
+         "95",
+         "o"
+        ],
+        [
+         5,
+         "5",
+         "b"
+        ]
+       ],
+       "top": "100"
+      }
+     ]
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "100 − 5 = [95]"
+     ]
+    }
+   ]
+  ]
+ },
+ "youdo-1": {
+  "goal": "We find: how many are mL.",
+  "steps": [
+   "The whole is 650. One part is 400 mL that we pour out.",
+   "Find the other part, so subtract: 650 − 400.",
+   "650 − 400 = 250. There are 250 mL."
+  ],
+  "why": "When we know the whole and 1 part, we subtract.",
+  "say": [
+   "The whole is 650.",
+   "Find the other part, so subtract.",
+   "There are 250 mL."
+  ],
+  "answer": "There are 250 mL.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   {
+    "k": "own"
+   },
+   {
+    "k": "bar",
+    "rows": [
+     {
+      "parts": [
+       [
+        400,
+        "400",
+        "o"
+       ],
+       [
+        250,
+        "250",
+        "b"
+       ]
+      ],
+      "top": "650"
+     }
+    ]
+   }
+  ]
+ },
+ "youdo-2": {
+  "goal": "We find: where the bar for Nuts stops.",
+  "steps": [
+   "Read the bar for Dates: 30.",
+   "15 more, so add: 30 + 15 = 45.",
+   "The bar for Nuts stops at 45."
+  ],
+  "why": "The top of a bar shows the number.",
+  "say": [
+   "Dates is 30.",
+   "30 + 15 = 45.",
+   "The bar stops at 45."
+  ],
+  "answer": "The bar stops at 45.",
+  "keep": [
+   {
+    "k": "chart",
+    "cats": [
+     "Dates",
+     "Nuts",
+     "Figs"
+    ],
+    "vals": [
+     30,
+     null,
+     50
+    ],
+    "max": 60,
+    "step": 10,
+    "read": [
+     0
+    ]
+   },
+   {
+    "k": "chart",
+    "cats": [
+     "Dates",
+     "Nuts",
+     "Figs"
+    ],
+    "vals": [
+     30,
+     null,
+     50
+    ],
+    "max": 60,
+    "step": 10,
+    "read": [
+     0
+    ]
+   },
+   {
+    "k": "chart",
+    "cats": [
+     "Dates",
+     "Nuts",
+     "Figs"
+    ],
+    "vals": [
+     30,
+     45,
+     50
+    ],
+    "max": 60,
+    "step": 10,
+    "read": [
+     1
+    ]
+   }
+  ]
+ },
+ "youdo-3": {
+  "goal": "We find: the length of 1 side.",
+  "steps": [
+   "A regular hexagon has 6 equal sides.",
+   "Share the perimeter equally, so divide: 42 ÷ 6.",
+   "7 × 6 = 42, so 42 ÷ 6 = 7. 1 side is 7 cm."
+  ],
+  "why": "All the sides of a regular polygon are equal.",
+  "say": [
+   "6 equal sides.",
+   "Share the perimeter equally.",
+   "1 side is 7 cm."
+  ],
+  "answer": "1 side is 7 cm.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   {
+    "k": "bar",
+    "rows": [
+     {
+      "n": [
+       6,
+       7,
+       "?"
+      ],
+      "top": "42"
+     }
+    ]
+   },
+   [
+    {
+     "k": "bar",
+     "rows": [
+      {
+       "n": [
+        6,
+        7,
+        "7"
+       ],
+       "top": "42"
+      }
+     ]
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "42 ÷ 6 = [7]"
+     ]
+    }
+   ]
+  ]
+ }
+}

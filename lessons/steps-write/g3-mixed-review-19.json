@@ -1,0 +1,420 @@
+{
+ "wedo-0": {
+  "goal": "We find: how many stickers for each friend.",
+  "steps": [
+   "All the stickers: 18. Equal groups: 6.",
+   "Share equally, so divide: 18 ÷ 6.",
+   "3 × 6 = 18, so 18 ÷ 6 = 3."
+  ],
+  "why": "To share equally is to divide.",
+  "say": [
+   "Share equally, so divide.",
+   "18 shared into 6 groups.",
+   "3 stickers for each friend."
+  ],
+  "answer": "3 stickers for each friend.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   {
+    "k": "own"
+   },
+   {
+    "k": "bar",
+    "rows": [
+     {
+      "n": [
+       6,
+       3,
+       "3"
+      ],
+      "top": "18"
+     }
+    ]
+   }
+  ]
+ },
+ "wedo-1": {
+  "goal": "We find: the fraction of the area that is shaded.",
+  "steps": [
+   "Count the equal parts: 4. That is the bottom number.",
+   "Count 1 part. That is the top number.",
+   "The shaded part is 1/4 of the area."
+  ],
+  "why": "The bottom number counts all the equal parts.",
+  "say": [
+   "4 equal parts in all.",
+   "1 part.",
+   "It is 1/4."
+  ],
+  "answer": "It is 1/4.",
+  "keep": [
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "4 equal parts"
+     ]
+    }
+   ],
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "1 shaded part"
+     ]
+    }
+   ],
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "1 part of 4 = [1/4]"
+     ]
+    }
+   ]
+  ]
+ },
+ "wedo-2": {
+  "goal": "We find: the 3 answers.",
+  "steps": [
+   "7 × 2 = 14.",
+   "4 is double 2, so double 14: 7 × 4 = 28.",
+   "8 is double 4, so double 28: 7 × 8 = 56."
+  ],
+  "why": "When one number is 2 times as big, the answer is 2 times as big.",
+  "say": [
+   "Start with the 2s fact.",
+   "Double it. Double it again.",
+   "7 × 8 = 56."
+  ],
+  "answer": "7 × 8 = 56.",
+  "keep": [
+   [
+    {
+     "k": "arr",
+     "r": 7,
+     "c": 2
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "7 × 2 = 14"
+     ]
+    }
+   ],
+   [
+    {
+     "k": "arr",
+     "r": 7,
+     "c": 4,
+     "cuts": [
+      2
+     ]
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "7 × 4 = 28"
+     ]
+    }
+   ],
+   [
+    {
+     "k": "arr",
+     "r": 7,
+     "c": 8,
+     "cuts": [
+      4
+     ]
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "7 × 8 = [56]"
+     ]
+    }
+   ]
+  ]
+ },
+ "wedo-3": {
+  "goal": "We find: the total mass.",
+  "steps": [
+   "The 2 parts are 350 g and 270 g.",
+   "Put them together, so add: 350 + 270.",
+   "350 + 270 = 620. The total mass is 620 g."
+  ],
+  "why": "When we know the 2 parts, we add to find the whole.",
+  "say": [
+   "We know the 2 parts.",
+   "Put together, so add.",
+   "The total is 620 g."
+  ],
+  "answer": "The total is 620 g."
+ },
+ "youdo-0": {
+  "goal": "We find: how many squares in each part.",
+  "steps": [
+   "All the squares: 15. Equal groups: 5.",
+   "Share equally, so divide: 15 ÷ 5.",
+   "3 × 5 = 15, so 15 ÷ 5 = 3."
+  ],
+  "why": "To share equally is to divide.",
+  "say": [
+   "Share equally, so divide.",
+   "15 shared into 5 groups.",
+   "3 squares in each part."
+  ],
+  "answer": "3 squares in each part.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   {
+    "k": "bar",
+    "rows": [
+     {
+      "n": [
+       5,
+       3,
+       "?"
+      ],
+      "top": "15"
+     }
+    ]
+   },
+   [
+    {
+     "k": "arr",
+     "r": 3,
+     "c": 5,
+     "as": "sq",
+     "cuts": [
+      1,
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "15 ÷ 5 = [3]"
+     ]
+    }
+   ]
+  ]
+ },
+ "youdo-1": {
+  "goal": "We find: how much heavier the cat is.",
+  "steps": [
+   "Find the difference, so subtract.",
+   "Kilograms: 4 − 2 = 2. Grams: 300 − 100 = 200.",
+   "The cat is 2 kg 200 g heavier."
+  ],
+  "why": "Subtract kilograms from kilograms and grams from grams.",
+  "say": [
+   "How much heavier? Subtract.",
+   "Kilograms first. Then grams.",
+   "It is 2 kg 200 g heavier."
+  ],
+  "answer": "It is 2 kg 200 g heavier.",
+  "keep": [
+   {
+    "k": "bar",
+    "rows": [
+     {
+      "lab": "Cat",
+      "parts": [
+       [
+        4300,
+        "4 kg 300 g",
+        "b"
+       ]
+      ]
+     },
+     {
+      "lab": "Rabbit",
+      "parts": [
+       [
+        2100,
+        "2 kg 100 g",
+        "o"
+       ],
+       [
+        2200,
+        "?",
+        "w",
+        "d"
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "k": "bar",
+    "rows": [
+     {
+      "lab": "Cat",
+      "parts": [
+       [
+        4300,
+        "4 kg 300 g",
+        "b"
+       ]
+      ]
+     },
+     {
+      "lab": "Rabbit",
+      "parts": [
+       [
+        2100,
+        "2 kg 100 g",
+        "o"
+       ],
+       [
+        2200,
+        "?",
+        "w",
+        "d"
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "k": "bar",
+    "rows": [
+     {
+      "lab": "Cat",
+      "parts": [
+       [
+        4300,
+        "4 kg 300 g",
+        "b"
+       ]
+      ]
+     },
+     {
+      "lab": "Rabbit",
+      "parts": [
+       [
+        2100,
+        "2 kg 100 g",
+        "o"
+       ],
+       [
+        2200,
+        "2 kg 200 g",
+        "w",
+        "d"
+       ]
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "youdo-2": {
+  "goal": "We find: how many shelves there are.",
+  "steps": [
+   "There are 24 in all. There are 8 on each shelf.",
+   "Make equal groups of 8, so divide: 24 ÷ 8.",
+   "3 × 8 = 24, so 24 ÷ 8 = 3. There are 3 shelves."
+  ],
+  "why": "We know the total and the size of 1 group. We divide.",
+  "say": [
+   "24 in all.",
+   "Groups of 8, so divide.",
+   "There are 3 shelves."
+  ],
+  "answer": "There are 3 shelves.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   {
+    "k": "own"
+   },
+   {
+    "k": "bar",
+    "rows": [
+     {
+      "n": [
+       3,
+       8,
+       "8"
+      ],
+      "top": "24"
+     }
+    ]
+   }
+  ]
+ },
+ "youdo-3": {
+  "goal": "We find: 8 × 9.",
+  "steps": [
+   "8 is double 4.",
+   "So 8 × 9 is double 36: 36 + 36.",
+   "36 + 36 = 72. There are 72 dots."
+  ],
+  "why": "2 times as many groups makes 2 times the answer.",
+  "say": [
+   "8 is double 4.",
+   "So double 36.",
+   "There are 72 dots."
+  ],
+  "answer": "There are 72 dots.",
+  "keep": [
+   {
+    "k": "arr",
+    "r": 4,
+    "c": 9,
+    "side": "4",
+    "top": "9"
+   },
+   {
+    "k": "arr",
+    "r": 8,
+    "c": 9,
+    "rcuts": [
+     4
+    ]
+   },
+   [
+    {
+     "k": "bar",
+     "rows": [
+      {
+       "n": [
+        2,
+        36,
+        "36"
+       ],
+       "top": "72"
+      }
+     ]
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "8 × 9 = [72]"
+     ]
+    }
+   ]
+  ]
+ }
+}

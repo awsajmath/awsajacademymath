@@ -1,0 +1,464 @@
+{
+ "wedo-0": {
+  "goal": "We find: QR 6 and 85 dh rounded to the nearest riyal.",
+  "steps": [
+   "QR 6 and 85 dh is between QR 6 and QR 7.",
+   "Halfway is 50 dh. 85 dh is after halfway.",
+   "QR 6 and 85 dh rounds to QR 7."
+  ],
+  "why": "1 riyal is 100 dirhams, so halfway is 50 dirhams.",
+  "say": [
+   "Between QR 6 and QR 7.",
+   "Halfway is 50 dirhams.",
+   "It is about QR 7."
+  ],
+  "answer": "It is about QR 7.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   {
+    "k": "line",
+    "lo": 600,
+    "hi": 700,
+    "step": 10,
+    "lab": [
+     600,
+     650,
+     700
+    ],
+    "u": "dh",
+    "pts": [
+     [
+      685,
+      "685",
+      "o"
+     ]
+    ]
+   },
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "QR 6 and 85 dh → [QR 7]"
+     ]
+    }
+   ]
+  ]
+ },
+ "wedo-1": {
+  "goal": "We find: the number that goes with 6 to make 42.",
+  "steps": [
+   "6 groups of a number make 42.",
+   "Think of division: 42 ÷ 6.",
+   "6 × 7 = 42. The missing number is 7."
+  ],
+  "why": "A missing number in × is a division question.",
+  "say": [
+   "6 times what makes 42?",
+   "42 ÷ 6 = 7.",
+   "The missing number is 7."
+  ],
+  "answer": "The missing number is 7."
+ },
+ "wedo-2": {
+  "goal": "We find: the rule and the missing output.",
+  "steps": [
+   "Look at the first pair: 2 goes in and 12 comes out. 2 × 6 = 12.",
+   "Check: 3 × 6 = 18. The rule is multiply by 6.",
+   "Use the rule: 7 × 6 = 42. The missing output is 42."
+  ],
+  "why": "One rule must work for every pair of numbers.",
+  "say": [
+   "Look from In to Out.",
+   "The rule works every time.",
+   "The missing output is 42."
+  ],
+  "answer": "The missing output is 42.",
+  "keep": [
+   {
+    "k": "tab",
+    "head": [
+     "In",
+     "2",
+     "3",
+     "5",
+     "7"
+    ],
+    "rows": [
+     [
+      "Out",
+      "12",
+      "18",
+      "30",
+      "?"
+     ]
+    ],
+    "first": true
+   },
+   [
+    {
+     "k": "tab",
+     "head": [
+      "In",
+      "2",
+      "3",
+      "5",
+      "7"
+     ],
+     "rows": [
+      [
+       "Out",
+       "12",
+       "18",
+       "30",
+       "?"
+      ]
+     ],
+     "first": true
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "× 6"
+     ]
+    }
+   ],
+   [
+    {
+     "k": "tab",
+     "head": [
+      "In",
+      "2",
+      "3",
+      "5",
+      "7"
+     ],
+     "rows": [
+      [
+       "Out",
+       "12",
+       "18",
+       "30",
+       "42"
+      ]
+     ],
+     "first": true
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "7 × 6 = [42]"
+     ]
+    }
+   ]
+  ]
+ },
+ "wedo-3": {
+  "goal": "We find: which shape has the greater area.",
+  "steps": [
+   "The area is the number of squares inside.",
+   "Count the squares: A has 11, B has 9.",
+   "11 is more than 9. Shape A has the greater area."
+  ],
+  "why": "Count the squares. A long shape is not always bigger.",
+  "say": [
+   "Area is the space inside.",
+   "Count the squares.",
+   "Shape A has 11 squares."
+  ],
+  "answer": "Shape A has 11 squares.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   {
+    "k": "tab",
+    "head": [
+     "Shape",
+     "Squares"
+    ],
+    "rows": [
+     [
+      "A",
+      "11"
+     ],
+     [
+      "B",
+      "9"
+     ]
+    ]
+   },
+   {
+    "k": "tab",
+    "head": [
+     "Shape",
+     "Squares"
+    ],
+    "rows": [
+     [
+      "A",
+      "11"
+     ],
+     [
+      "B",
+      "9"
+     ]
+    ]
+   }
+  ]
+ },
+ "youdo-0": {
+  "goal": "We find: how many beads on each string.",
+  "steps": [
+   "All the beads: 48. Equal groups: 6.",
+   "Share equally, so divide: 48 ÷ 6.",
+   "8 × 6 = 48, so 48 ÷ 6 = 8."
+  ],
+  "why": "To share equally is to divide.",
+  "say": [
+   "Share equally, so divide.",
+   "48 shared into 6 groups.",
+   "8 beads on each string."
+  ],
+  "answer": "8 beads on each string.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   {
+    "k": "own"
+   },
+   {
+    "k": "bar",
+    "rows": [
+     {
+      "n": [
+       6,
+       8,
+       "8"
+      ],
+      "top": "48"
+     }
+    ]
+   }
+  ]
+ },
+ "youdo-1": {
+  "goal": "We find: the rule and the missing output.",
+  "steps": [
+   "Look at the first pair: 15 goes in and 8 comes out. 15 − 7 = 8.",
+   "Check: 20 − 7 = 13. The rule is subtract 7.",
+   "Use the rule: 30 − 7 = 23. The missing output is 23."
+  ],
+  "why": "One rule must work for every pair of numbers.",
+  "say": [
+   "Look from In to Out.",
+   "The rule works every time.",
+   "The missing output is 23."
+  ],
+  "answer": "The missing output is 23.",
+  "keep": [
+   {
+    "k": "tab",
+    "head": [
+     "In",
+     "15",
+     "20",
+     "22",
+     "30"
+    ],
+    "rows": [
+     [
+      "Out",
+      "8",
+      "13",
+      "15",
+      "?"
+     ]
+    ],
+    "first": true
+   },
+   [
+    {
+     "k": "tab",
+     "head": [
+      "In",
+      "15",
+      "20",
+      "22",
+      "30"
+     ],
+     "rows": [
+      [
+       "Out",
+       "8",
+       "13",
+       "15",
+       "?"
+      ]
+     ],
+     "first": true
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "− 7"
+     ]
+    }
+   ],
+   [
+    {
+     "k": "tab",
+     "head": [
+      "In",
+      "15",
+      "20",
+      "22",
+      "30"
+     ],
+     "rows": [
+      [
+       "Out",
+       "8",
+       "13",
+       "15",
+       "23"
+      ]
+     ],
+     "first": true
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "30 − 7 = [23]"
+     ]
+    }
+   ]
+  ]
+ },
+ "youdo-2": {
+  "goal": "We find: the order of the 3 areas.",
+  "steps": [
+   "The area is the number of squares inside.",
+   "Count the squares: A has 8, B has 7, C has 9.",
+   "7, 8, 9: the order is B, A, C."
+  ],
+  "why": "Count the squares. A long shape is not always bigger.",
+  "say": [
+   "Area is the space inside.",
+   "Count the squares.",
+   "The order is B, A, C."
+  ],
+  "answer": "The order is B, A, C.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   {
+    "k": "tab",
+    "head": [
+     "Shape",
+     "Squares"
+    ],
+    "rows": [
+     [
+      "A",
+      "8"
+     ],
+     [
+      "B",
+      "7"
+     ],
+     [
+      "C",
+      "9"
+     ]
+    ]
+   },
+   {
+    "k": "tab",
+    "head": [
+     "Shape",
+     "Squares"
+    ],
+    "rows": [
+     [
+      "B",
+      "7"
+     ],
+     [
+      "A",
+      "8"
+     ],
+     [
+      "C",
+      "9"
+     ]
+    ]
+   }
+  ]
+ },
+ "youdo-3": {
+  "goal": "We find: about how much the 2 things cost.",
+  "steps": [
+   "Round the juice: QR 3 and 90 dh is about QR 4.",
+   "Round the sandwich: QR 5 and 10 dh is about QR 5.",
+   "Add: 4 + 5 = 9. They cost about QR 9."
+  ],
+  "why": "Round first. Then the numbers are easy to add.",
+  "say": [
+   "Round each price.",
+   "Then add.",
+   "They cost about QR 9."
+  ],
+  "answer": "They cost about QR 9.",
+  "keep": [
+   {
+    "k": "eq",
+    "rows": [
+     "QR 3 and 90 dh → QR 4"
+    ]
+   },
+   {
+    "k": "eq",
+    "rows": [
+     "QR 3 and 90 dh → QR 4",
+     "QR 5 and 10 dh → QR 5"
+    ]
+   },
+   [
+    {
+     "k": "bar",
+     "rows": [
+      {
+       "parts": [
+        [
+         4,
+         "4",
+         "o"
+        ],
+        [
+         5,
+         "5",
+         "b"
+        ]
+       ],
+       "top": "9"
+      }
+     ]
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "4 + 5 = [9]"
+     ]
+    }
+   ]
+  ]
+ }
+}

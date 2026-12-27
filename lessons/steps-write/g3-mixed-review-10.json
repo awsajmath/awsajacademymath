@@ -1,0 +1,396 @@
+{
+ "wedo-0": {
+  "goal": "We find: 386 + 247.",
+  "steps": [
+   "6 + 7 = 13 ones. Write 3. Exchange 10 ones for 1 ten.",
+   "8 + 4 + 1 = 13 tens. Write 3. Exchange 10 tens for 1 hundred.",
+   "3 + 2 + 1 = 6 hundreds. The answer is 633."
+  ],
+  "why": "10 ones make 1 ten. 10 tens make 1 hundred.",
+  "say": [
+   "Add the ones first.",
+   "10 in a column? Exchange.",
+   "The total is 633."
+  ],
+  "answer": "The total is 633."
+ },
+ "wedo-1": {
+  "goal": "We find: the 2 division facts for 4 × 8 = 32.",
+  "steps": [
+   "The total is 32. It goes first when we divide.",
+   "32 shared into 4 equal groups: 32 ÷ 4 = 8.",
+   "32 shared into 8 equal groups: 32 ÷ 8 = 4."
+  ],
+  "why": "Multiplication and division use the same 3 numbers.",
+  "say": [
+   "The total goes first.",
+   "32 ÷ 4 = 8.",
+   "32 ÷ 8 = 4."
+  ],
+  "answer": "32 ÷ 8 = 4.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   [
+    {
+     "k": "arr",
+     "r": 4,
+     "c": 8,
+     "rcuts": [
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "32 ÷ 4 = [8]"
+     ]
+    }
+   ],
+   [
+    {
+     "k": "arr",
+     "r": 4,
+     "c": 8,
+     "cuts": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "32 ÷ 8 = [4]"
+     ]
+    }
+   ]
+  ]
+ },
+ "wedo-2": {
+  "goal": "We find: the shaded fraction.",
+  "steps": [
+   "Count the equal parts: 8. That is the bottom number.",
+   "Count 1 part. That is the top number.",
+   "The shaded part is 1/8."
+  ],
+  "why": "The bottom number counts all the equal parts.",
+  "say": [
+   "8 equal parts in all.",
+   "1 part.",
+   "The shaded part is 1/8."
+  ],
+  "answer": "The shaded part is 1/8.",
+  "keep": [
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "8 equal parts"
+     ]
+    }
+   ],
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "1 shaded part"
+     ]
+    }
+   ],
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "1 part of 8 = [1/8]"
+     ]
+    }
+   ]
+  ]
+ },
+ "wedo-3": {
+  "goal": "We find: the shape with an area of 7 square units.",
+  "steps": [
+   "The area is the number of squares inside.",
+   "Count the squares: A has 6, B has 8, C has 7.",
+   "Shape C has an area of 7 square units."
+  ],
+  "why": "Count the squares. A long shape is not always bigger.",
+  "say": [
+   "Area is the space inside.",
+   "Count the squares.",
+   "Shape C has 7 squares."
+  ],
+  "answer": "Shape C has 7 squares.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   {
+    "k": "tab",
+    "head": [
+     "Shape",
+     "Squares"
+    ],
+    "rows": [
+     [
+      "A",
+      "6"
+     ],
+     [
+      "B",
+      "8"
+     ],
+     [
+      "C",
+      "7"
+     ]
+    ]
+   },
+   {
+    "k": "own",
+    "marks": [
+     [
+      "ring",
+      428.1,
+      87.4,
+      43.8,
+      47.9,
+      "r"
+     ]
+    ]
+   }
+  ]
+ },
+ "youdo-0": {
+  "goal": "We find: how many wheels there are in all.",
+  "steps": [
+   "There are 9 equal groups of 4.",
+   "Equal groups, so multiply: 9 × 4.",
+   "9 × 4 = 36. There are 36 wheels."
+  ],
+  "why": "Every group has the same number, so we can multiply.",
+  "say": [
+   "9 groups of 4.",
+   "Equal groups, so multiply.",
+   "There are 36 wheels."
+  ],
+  "answer": "There are 36 wheels."
+ },
+ "youdo-1": {
+  "goal": "We find: the area of the shape.",
+  "steps": [
+   "The area is the number of squares inside.",
+   "Count row by row: 5 + 5 + 3 = 13.",
+   "There are 13 squares. The area is 13 square units."
+  ],
+  "why": "Each square is 1 square unit. Count each one 1 time.",
+  "say": [
+   "Area is the space inside.",
+   "Count row by row.",
+   "The area is 13 square units."
+  ],
+  "answer": "The area is 13 square units.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "5 + 5 + 3 = 13"
+     ]
+    }
+   ],
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "[13] square units"
+     ]
+    }
+   ]
+  ]
+ },
+ "youdo-2": {
+  "goal": "We find: how many trees there are in all.",
+  "steps": [
+   "The 2 groups go together, so add: 459 + 273.",
+   "9 + 3 = 12 ones. Write 2. Exchange 10 ones for 1 ten.",
+   "5 + 7 + 1 = 13 tens. Write 3. Exchange 10 tens for 1 hundred.",
+   "4 + 2 + 1 = 7 hundreds. There are 732 trees."
+  ],
+  "why": "10 ones make 1 ten. 10 tens make 1 hundred.",
+  "say": [
+   "Add the ones first.",
+   "10 in a column? Exchange.",
+   "The total is 732 trees."
+  ],
+  "answer": "The total is 732 trees.",
+  "keep": [
+   {
+    "k": "bar",
+    "rows": [
+     {
+      "parts": [
+       [
+        459,
+        "459",
+        "o"
+       ],
+       [
+        273,
+        "273",
+        "b"
+       ]
+      ],
+      "top": "?"
+     }
+    ]
+   },
+   {
+    "k": "col",
+    "op": "+",
+    "rows": [
+     "459",
+     "273"
+    ],
+    "heads": true,
+    "hi": [
+     0
+    ],
+    "ans": "__2",
+    "carry": {
+     "1": "1"
+    }
+   },
+   {
+    "k": "col",
+    "op": "+",
+    "rows": [
+     "459",
+     "273"
+    ],
+    "heads": true,
+    "hi": [
+     1
+    ],
+    "ans": "_32",
+    "carry": {
+     "1": "1",
+     "2": "1"
+    }
+   },
+   {
+    "k": "col",
+    "op": "+",
+    "rows": [
+     "459",
+     "273"
+    ],
+    "heads": true,
+    "hi": [
+     2
+    ],
+    "ans": "732",
+    "carry": {
+     "1": "1",
+     "2": "1"
+    }
+   }
+  ]
+ },
+ "youdo-3": {
+  "goal": "We find: the fraction Sara takes.",
+  "steps": [
+   "Count the equal pieces: 5. That is the bottom number.",
+   "Count 1 part. That is the top number.",
+   "Sara takes 1/5 of the ribbon."
+  ],
+  "why": "The bottom number counts all the equal parts.",
+  "say": [
+   "5 equal pieces in all.",
+   "1 part.",
+   "Sara takes 1/5 of the ribbon."
+  ],
+  "answer": "Sara takes 1/5 of the ribbon.",
+  "keep": [
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "5 equal pieces"
+     ]
+    }
+   ],
+   [
+    {
+     "k": "frac",
+     "items": [
+      [
+       1,
+       5,
+       null
+      ]
+     ]
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "1 piece"
+     ]
+    }
+   ],
+   [
+    {
+     "k": "frac",
+     "items": [
+      [
+       1,
+       5,
+       null
+      ]
+     ]
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "1 piece of 5 = [1/5]"
+     ]
+    }
+   ]
+  ]
+ }
+}

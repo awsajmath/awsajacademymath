@@ -1,0 +1,525 @@
+{
+ "wedo-0": {
+  "goal": "We find: the fraction that is shaded.",
+  "steps": [
+   "1 whole bar has 4 equal parts. That is the bottom number.",
+   "Count all the shaded parts: 7. That is the top number.",
+   "The fraction is 7/4. It is more than 1 whole."
+  ],
+  "why": "The bottom number counts the parts in 1 whole, not in all the bars.",
+  "say": [
+   "4 parts in 1 whole.",
+   "7 parts are shaded.",
+   "The fraction is 7/4."
+  ],
+  "answer": "The fraction is 7/4.",
+  "keep": [
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "4 parts in 1 whole"
+     ]
+    }
+   ],
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "7 shaded parts"
+     ]
+    }
+   ],
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "[7/4]"
+     ]
+    }
+   ]
+  ]
+ },
+ "wedo-1": {
+  "goal": "We find: the perimeter of the shape.",
+  "steps": [
+   "There are 3 sides: 5, 6 and 7.",
+   "Add each side once: 5 + 6 + 7.",
+   "The perimeter is 18 cm."
+  ],
+  "why": "The perimeter is all the way around the shape.",
+  "say": [
+   "Go all the way around.",
+   "Add each side once.",
+   "The perimeter is 18 cm."
+  ],
+  "answer": "The perimeter is 18 cm.",
+  "keep": [
+   {
+    "k": "shape",
+    "shapes": [
+     {
+      "p": [
+       [
+        0,
+        0
+       ],
+       [
+        2.714,
+        4.199
+       ],
+       [
+        7,
+        0
+       ]
+      ],
+      "sides": [
+       "5 cm",
+       "6 cm",
+       "7 cm"
+      ],
+      "trace": [
+       0
+      ]
+     }
+    ]
+   },
+   {
+    "k": "shape",
+    "shapes": [
+     {
+      "p": [
+       [
+        0,
+        0
+       ],
+       [
+        2.714,
+        4.199
+       ],
+       [
+        7,
+        0
+       ]
+      ],
+      "sides": [
+       "5 cm",
+       "6 cm",
+       "7 cm"
+      ],
+      "trace": [
+       0,
+       1,
+       2
+      ]
+     }
+    ]
+   },
+   [
+    {
+     "k": "shape",
+     "shapes": [
+      {
+       "p": [
+        [
+         0,
+         0
+        ],
+        [
+         2.714,
+         4.199
+        ],
+        [
+         7,
+         0
+        ]
+       ],
+       "sides": [
+        "5 cm",
+        "6 cm",
+        "7 cm"
+       ],
+       "trace": [
+        0,
+        1,
+        2
+       ]
+      }
+     ]
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "[18] cm"
+     ]
+    }
+   ]
+  ]
+ },
+ "wedo-2": {
+  "goal": "We find: how many fingers there are in all.",
+  "steps": [
+   "There are 7 equal groups of 5.",
+   "Equal groups, so multiply: 7 × 5.",
+   "7 × 5 = 35. There are 35 fingers."
+  ],
+  "why": "Every group has the same number, so we can multiply.",
+  "say": [
+   "7 groups of 5.",
+   "Equal groups, so multiply.",
+   "There are 35 fingers."
+  ],
+  "answer": "There are 35 fingers."
+ },
+ "wedo-3": {
+  "goal": "We find: how many cars there are.",
+  "steps": [
+   "There are 32 in all. There are 4 wheels on each car.",
+   "Make equal groups of 4, so divide: 32 ÷ 4.",
+   "8 × 4 = 32, so 32 ÷ 4 = 8. There are 8 cars."
+  ],
+  "why": "We know the total and the size of 1 group. We divide.",
+  "say": [
+   "32 in all.",
+   "Groups of 4, so divide.",
+   "There are 8 cars."
+  ],
+  "answer": "There are 8 cars.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   {
+    "k": "own"
+   },
+   {
+    "k": "bar",
+    "rows": [
+     {
+      "n": [
+       8,
+       4,
+       "4"
+      ],
+      "top": "32"
+     }
+    ]
+   }
+  ]
+ },
+ "youdo-0": {
+  "goal": "We find: the perimeter.",
+  "steps": [
+   "The perimeter is all the way around: 7, 3, 7 and 3.",
+   "7 + 3 = 10. That is half the way around.",
+   "Double it: 2 × 10 = 20. The perimeter is 20 cm."
+  ],
+  "why": "A rectangle has 2 long sides and 2 short sides.",
+  "say": [
+   "Go all the way around.",
+   "Add each side once.",
+   "The perimeter is 20 cm."
+  ],
+  "answer": "The perimeter is 20 cm."
+ },
+ "youdo-1": {
+  "goal": "We find: how many riyals there are in all.",
+  "steps": [
+   "There are 7 equal groups of 9.",
+   "Equal groups, so multiply: 7 × 9.",
+   "7 × 9 = 63. There are 63 riyals."
+  ],
+  "why": "Every group has the same number, so we can multiply.",
+  "say": [
+   "7 groups of 9.",
+   "Equal groups, so multiply.",
+   "There are 63 riyals."
+  ],
+  "answer": "There are 63 riyals."
+ },
+ "youdo-2": {
+  "goal": "We find: how many halves there are and the fraction.",
+  "steps": [
+   "1 orange is 2 halves.",
+   "There are 5 oranges, so multiply: 5 × 2 = 10.",
+   "There are 10 halves. The fraction is 10/2."
+  ],
+  "why": "The bottom number stays 2: each part is still 1 of 2.",
+  "say": [
+   "1 whole is 2 halves.",
+   "5 groups of 2.",
+   "There are 10 halves: 10/2."
+  ],
+  "answer": "There are 10 halves: 10/2.",
+  "keep": [
+   {
+    "k": "pie",
+    "pies": [
+     {
+      "parts": [
+       [
+        1,
+        "",
+        "o"
+       ],
+       [
+        1,
+        "",
+        "o"
+       ]
+      ]
+     },
+     {
+      "parts": [
+       [
+        1,
+        "",
+        "o"
+       ],
+       [
+        1,
+        "",
+        "o"
+       ]
+      ]
+     },
+     {
+      "parts": [
+       [
+        1,
+        "",
+        "o"
+       ],
+       [
+        1,
+        "",
+        "o"
+       ]
+      ]
+     },
+     {
+      "parts": [
+       [
+        1,
+        "",
+        "o"
+       ],
+       [
+        1,
+        "",
+        "o"
+       ]
+      ]
+     },
+     {
+      "parts": [
+       [
+        1,
+        "",
+        "o"
+       ],
+       [
+        1,
+        "",
+        "o"
+       ]
+      ]
+     }
+    ]
+   },
+   [
+    {
+     "k": "pie",
+     "pies": [
+      {
+       "parts": [
+        [
+         1,
+         "",
+         "o"
+        ],
+        [
+         1,
+         "",
+         "o"
+        ]
+       ]
+      },
+      {
+       "parts": [
+        [
+         1,
+         "",
+         "o"
+        ],
+        [
+         1,
+         "",
+         "o"
+        ]
+       ]
+      },
+      {
+       "parts": [
+        [
+         1,
+         "",
+         "o"
+        ],
+        [
+         1,
+         "",
+         "o"
+        ]
+       ]
+      },
+      {
+       "parts": [
+        [
+         1,
+         "",
+         "o"
+        ],
+        [
+         1,
+         "",
+         "o"
+        ]
+       ]
+      },
+      {
+       "parts": [
+        [
+         1,
+         "",
+         "o"
+        ],
+        [
+         1,
+         "",
+         "o"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "5 × 2 = 10"
+     ]
+    }
+   ],
+   [
+    {
+     "k": "pie",
+     "pies": [
+      {
+       "parts": [
+        [
+         1,
+         "",
+         "o"
+        ],
+        [
+         1,
+         "",
+         "o"
+        ]
+       ]
+      },
+      {
+       "parts": [
+        [
+         1,
+         "",
+         "o"
+        ],
+        [
+         1,
+         "",
+         "o"
+        ]
+       ]
+      },
+      {
+       "parts": [
+        [
+         1,
+         "",
+         "o"
+        ],
+        [
+         1,
+         "",
+         "o"
+        ]
+       ]
+      },
+      {
+       "parts": [
+        [
+         1,
+         "",
+         "o"
+        ],
+        [
+         1,
+         "",
+         "o"
+        ]
+       ]
+      },
+      {
+       "parts": [
+        [
+         1,
+         "",
+         "o"
+        ],
+        [
+         1,
+         "",
+         "o"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "10 halves = [10/2]"
+     ]
+    }
+   ]
+  ]
+ },
+ "youdo-3": {
+  "goal": "We find: how many crayons there are in all.",
+  "steps": [
+   "There are 9 equal groups of 10.",
+   "Equal groups, so multiply: 9 × 10.",
+   "9 × 10 = 90. There are 90 crayons."
+  ],
+  "why": "Every group has the same number, so we can multiply.",
+  "say": [
+   "9 groups of 10.",
+   "Equal groups, so multiply.",
+   "There are 90 crayons."
+  ],
+  "answer": "There are 90 crayons."
+ }
+}

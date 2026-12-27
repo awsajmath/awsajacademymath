@@ -1,0 +1,95 @@
+{
+ "slug": "g3-mixed-review-26",
+ "slides": [
+  {
+   "n": 1,
+   "say": "Today we solve 8 new problems from 4 old lessons.",
+   "ask": "What do we do first with a new problem?",
+   "look_for": {
+    "right": "We read it and say what we need to find.",
+    "mistake": "Adds the numbers before reading."
+   }
+  },
+  {
+   "n": 2,
+   "say": "We need to find the length of the pencil.",
+   "ask": "Where does it start on the ruler?",
+   "look_for": {
+    "right": "3 1/2 inches",
+    "mistake": "Writes 3 inches: does not read the small marks."
+   }
+  },
+  {
+   "n": 3,
+   "say": "We need to find how many cards for each player.",
+   "ask": "Do we make more, or do we share?",
+   "look_for": {
+    "right": "28 ÷ 7 = 4 cards",
+    "mistake": "Multiplies or subtracts: 28 − 7 = 21."
+   }
+  },
+  {
+   "n": 4,
+   "say": "We need to find the perimeter of the shape.",
+   "ask": "How many sides does the shape have?",
+   "look_for": {
+    "right": "38 cm",
+    "mistake": "Adds only the sides with a number: 29."
+   }
+  },
+  {
+   "n": 5,
+   "say": "We need to find the factor pairs of 18.",
+   "ask": "What is a factor?",
+   "look_for": {
+    "right": "1 × 18 = 18; 2 × 9 = 18; 3 × 6 = 18",
+    "mistake": "Adds: 3 + 15 = 18."
+   }
+  },
+  {
+   "n": 6,
+   "say": "We need to find the number that goes with 7 to make 35.",
+   "ask": "Do we know the total?",
+   "look_for": {
+    "right": "5",
+    "mistake": "Subtracts: 35 − 7 = 28."
+   }
+  },
+  {
+   "n": 7,
+   "say": "We need to find all the factors of 12.",
+   "ask": "What is a factor?",
+   "look_for": {
+    "right": "2, 3 and 6",
+    "mistake": "Circles 5: does not check what is left over."
+   }
+  },
+  {
+   "n": 8,
+   "say": "We need to find the length of the ribbon.",
+   "ask": "Where does it start on the ruler?",
+   "look_for": {
+    "right": "4 3/4 inches",
+    "mistake": "Writes 4 inches: does not read the small marks."
+   }
+  },
+  {
+   "n": 9,
+   "say": "We need to find the perimeter of the shape.",
+   "ask": "How many sides does the shape have?",
+   "look_for": {
+    "right": "34 m",
+    "mistake": "Adds only the sides with a number: 25."
+   }
+  },
+  {
+   "n": 10,
+   "say": "Check your work and fix 1 problem with a colored pen.",
+   "ask": "Which problem was hard for you?",
+   "look_for": {
+    "right": "5: 5 · 6: 2, 3 and 6 · 7: 4 3/4 inches · 8: 34 m",
+    "mistake": "Misses 2 problems from the same old lesson: teach that lesson again."
+   }
+  }
+ ]
+}
