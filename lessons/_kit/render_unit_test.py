@@ -1868,7 +1868,8 @@ def key_accept(it):
     if multi and full and ans != full and it.get('kind') != 'choice':
         whole = [a for a in fa if ';' in a] or [full.rstrip('.')]
         return list(dict.fromkeys(whole))
-    return acc
+    from tests import whole_counts as WC                          # a form cut at the first bracket, full stop or "·" (27 Dec)
+    return [WC.whole(full)] if full and WC.cut(full, ' · '.join(str(a) for a in acc)) else acc
 
 
 def svg_cells_of(it):

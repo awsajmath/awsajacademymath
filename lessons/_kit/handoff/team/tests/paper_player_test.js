@@ -384,7 +384,7 @@ const shown = p => p.evaluate(() => document.body.innerText);
     ok(!c0.open && c0.min >= 20 && c0.min <= 24 && c0.q === 'q-9', `paper slides: question 9's corner + button, closed, about 22 px (Tim, 10 Dec, S2) ${JSON.stringify(c0)}`);
     await p.click(sel + ' > .pm-b'); await p.waitForTimeout(300);
     if (SHOTS) await p.screenshot({ path: path.join(SHOTS, 'corner-open-paper-slide.png') });
-    await p.click(sel + ' [data-pm="steps"]');
+    await p.click(sel + ' > .pm-b'); await p.locator('button:visible', { hasText: /^\s*Show me\s*$/ }).first().click();   // with the Guide open, Show me is its gold button
     const st = await p.waitForFunction(() => window.AwsajSteps.state().open && window.AwsajSteps.state(), null, { timeout: 9000 }).then(h => h.jsonValue(), () => ({}));
     ok(st.open && st.problem === 'q-9' && st.total >= 1, `paper slides: Steps from the corner button plays question 9's own steps ${JSON.stringify(st)}`);
     await p.evaluate(() => window.AwsajSteps.close()); await p.waitForTimeout(300);
@@ -415,9 +415,9 @@ const shown = p => p.evaluate(() => document.body.innerText);
     const p = await ctx.newPage(); const errs = [];
     p.on('pageerror', e => errs.push(String(e)));
     await p.goto(BASE + 'lessons/g3-6-times-table-and-division-facts/index.html?layout=aplus&bar=simple', { waitUntil: 'load' });
-    await p.waitForFunction(() => window.AwsajAplus && window.AwsajAplus.ready && document.querySelector('#partbar .pb-dot') && document.querySelector('#sbView [data-v="pdf"]'), null, { timeout: 20000 }).catch(() => { });
+    await p.waitForFunction(() => window.AwsajAplus && window.AwsajAplus.ready && document.querySelector('#partbar .pb-dot'), null, { timeout: 20000 }).catch(() => { });
     const st = () => p.evaluate(() => { const N = window.AwsajPlayer.nav, q = N.sheetQ(); return { mode: N.mode(), q: q && q.q, slide: N.cur(), sheetView: document.body.classList.contains('ap-v-sheet') }; });
-    const toPdf = async () => { if ((await st()).mode !== 'sheet') { await p.click('#sbView [data-v="pdf"]'); await p.waitForTimeout(1500); } };
+    const toPdf = async () => { if ((await st()).mode !== 'sheet') { await p.locator('button:visible', { hasText: /^\s*PDF\s*$/ }).first().click(); await p.waitForTimeout(1500); } };
     const badge = i => p.evaluate(i => { const s = window.AwsajPlayer.slides[i]; return s.dataset.sec + ' ' + ((s.querySelector('.badge') || {}).textContent || '').trim(); }, i);
     // You Do 1 (its own slide, index 12) and You Do 3 (index 14): on the PDF as youdo-0 and youdo-6
     for (const [dot, q] of [[12, 'youdo-0'], [14, 'youdo-6']]) {
@@ -427,14 +427,14 @@ const shown = p => p.evaluate(() => document.body.innerText);
       ok(a.mode === 'sheet' && a.sheetView && a.q === q, `${L}: the dot of slide ${dot} stays on the PDF with ${q} in focus ${JSON.stringify(a)}`);
       ok(await p.evaluate(() => !!document.querySelector('#sheet .sfocus')), `${L}: the problem's focus frame is drawn on the PDF`);
       ok(await p.evaluate(d => !!document.querySelector(`#partbar .pb-dot.c[data-go="${d}"]`), dot), `${L}: the clicked dot ${dot} is the current dot`);
-      await p.click('#sbView [data-v="slides"]'); await p.waitForTimeout(1200);
+      await p.locator('button:visible', { hasText: /^\s*Slides\s*$/ }).first().click(); await p.waitForTimeout(1200);
       const s = await st();
       ok(s.mode === 'slides' && s.slide === dot, `${L}: the Slides switch opens the dot's own slide ${dot} ${JSON.stringify(s)} ${await badge(s.slide)}`);
     }
     // the problem in focus with no dot clicked (Next on the PDF): the Slides switch opens its own one-problem slide
     await toPdf();
     await p.evaluate(() => { const m = window.AwsajPlayer.sheetMap.find(x => x.q === 'youdo-3'); window.AwsajPlayer.nav.sheet(m); }); await p.waitForTimeout(1000);
-    await p.click('#sbView [data-v="slides"]'); await p.waitForTimeout(1200);
+    await p.locator('button:visible', { hasText: /^\s*Slides\s*$/ }).first().click(); await p.waitForTimeout(1200);
     const y2 = await st();
     ok(y2.mode === 'slides' && (await badge(y2.slide)) === 'You Do 2', `${L}: You Do 2 in focus on the PDF, Slides opens the You Do 2 slide ${JSON.stringify(y2)}`);
     // no problem on the PDF: Learn (index 5) and We Do 4, an Extra Practice problem (index 11), open their slides

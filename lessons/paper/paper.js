@@ -418,7 +418,7 @@
     const full = String(it.answer_full || it.answer || '').trim(), forms = [it.answer].concat(it.accept || []).filter(x => x != null && x !== '');
     if (!full || n(full) === n(p) || n(full).length <= n(p).length || forms.some(a => n(a) === n(p))) return it;
     const open = (p.match(/[“(]/g) || []).length !== (p.match(/[”)]/g) || []).length || /(^|\s)e\.g$|[+\-−×÷=]$/.test(p);
-    if (n(full.replace(/\s*\([^)]*\)\.?$/, '')) === n(p)) return it;       // only a note in brackets is left out: "the mug card (middle)"
+    if (!open && n(full.replace(/\s*\([^)]*\)\.?$/, '')) === n(p)) return it;       // only a note in brackets is left out: "the mug card (middle)"
     if (!open && forms.some(a => n(a) && n(p).includes(n(a)))) return it;   // it holds the whole answer already
     return Object.assign({}, it, { paper_answer: full.replace(/\.$/, '') });
   }
@@ -1000,7 +1000,7 @@
     return `<div class="pp-kp" data-n="${st.length}" data-k="0" data-steps="${esc(JSON.stringify(st))}"><div class="pp-kh"><b>Show steps</b><span class="pp-of">Step 0 of ${st.length}</span></div>` +
       `<ol class="pp-steps">${st.map((x, i) => `<li class="pp-step" style="--sc:${x.color}"><span class="pp-sn">${i + 1}</span><span class="pp-sw">${esc(x.what)}</span>${x.chg ? `<span class="pp-sc${String(x.chg).length > 22 ? ' pp-long' : ''}">${esc(x.chg)}</span>` : ''}</li>`).join('')}</ol>` +
       `<div class="pp-kb"><button type="button" data-step="back">Back a step</button><button type="button" data-step="next" class="pp-go">Next step</button><button type="button" data-step="start">Start over</button></div>` +
-      `<div class="answer pp-ans" hidden><span>Answer</span> ${fin}</div></div>`;
+      `<div class="answer pp-ans${raw.length > 32 ? ' pp-longans' : ''}" hidden><span>Answer</span> ${fin}</div></div>`;
   }
 
   /* ---------------------------------------------------------------- 4. teacher wording (the lesson guide's format) */
