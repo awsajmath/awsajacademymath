@@ -32,6 +32,35 @@
   { let k = 0; SKILL.forEach(t => t.own.forEach(p => { p.n = ++k; p.id = 'mastery-' + (++n); })); }
   const ALL = [].concat(...M.types.map(t => t.finish.concat(t.own)), M.exit, ...SKILL.map(t => t.own)), byId = id => ALL.find(x => x.id === id);
 
+  /* The pictures of the mastery files, mended here for the slides, the paper and the key (27 Dec):
+     - "Same parts": the bars cover the "× 2" under the lower arrow, so they go down;
+     - "Put A and B on the line": two letters that touch stand to the left and to the right of their marks;
+     - a compare picture: the extra part is not a piece of the short bar, so it is the gap: an arrow with the number over it;
+     - numbered shapes: a number that lies on another one moves to a free part of its shape. */
+  const at = (s, a) => +(new RegExp(` ${a}="(-?[\\d.]+)"`).exec(s) || [])[1], put = (s, a, v) => s.replace(new RegExp(` ${a}="[^"]*"`), ` ${a}="${v}"`), r1 = n => Math.round(n * 10) / 10;
+  const mend = v => String(v).replace(/<svg[\s\S]*?<\/svg>/g, g => {
+    g = g.replace(/^(<svg[^>]* viewBox="0 0 220 )164("[\s\S]* y="131"[^>]*>× \d+<\/text>)((?:<rect [^>]*\/>)+)<\/svg>$/, '$1188$2<g transform="translate(0 24)">$3</g></svg>');
+    const L = [...g.matchAll(/<text [^>]*y="50"[^>]*text-anchor="middle"[^>]*>[AB]<\/text>/g)].map(m => m[0]).sort((a, b) => at(a, 'x') - at(b, 'x'));
+    if (L.length === 2 && at(L[1], 'x') - at(L[0], 'x') < 18) L.forEach((t, i) => { g = g.replace(t, put(put(t, 'x', r1(at(t, 'x') + (i ? -1 : 1))), 'text-anchor', i ? 'start' : 'end')); });
+    const R = g.match(/<rect [^>]*>/g) || [];
+    g = g.replace(/(<rect [^>]*stroke-dasharray="5 4"[^>]*\/>)(<text [^>]*>)([^<]+)<\/text>/g, (all, q, t, n) => {
+      const x = at(q, 'x'), y = at(q, 'y'), w = at(q, 'width'), h = at(q, 'height'), z = at(t, 'font-size') * .9, b = r1(y + h * .84), c = x + w / 2, W = Math.min(w - 4, (n.length * .62 + .7) * z);
+      if (!R.some(o => at(o, 'y') !== y && at(o, 'width') > w && Math.abs(at(o, 'x') + at(o, 'width') - x - w) < 1)) return all;
+      const a = r1(x + 2.5), e = r1(x + w - 1.5);
+      return `<rect x="${r1(c - W / 2)}" y="${r1(y)}" width="${r1(W)}" height="${r1(z * 1.14)}" rx="3" fill="${(/fill="([^"]*)"/.exec(q) || [])[1]}"/>${put(put(put(t, 'x', r1(c)), 'y', r1(y + z * .94)), 'font-size', r1(z))}${n}</text>` +
+        `<path d="M${a} ${b}H${e}M${r1(a + 5)} ${r1(b - 3.5)}L${a} ${b}L${r1(a + 5)} ${r1(b + 3.5)}M${r1(e - 5)} ${r1(b - 3.5)}L${e} ${b}L${r1(e - 5)} ${r1(b + 3.5)}" fill="none" stroke="#222" stroke-width="1.8"/>`;
+    });
+    const N = [...g.matchAll(/(<circle [^>]*stroke="#C0392B"[^>]*\/>)(<text [^>]*>)\d<\/text>/g)], S = [...g.matchAll(/<(?:path|circle) [^>]*stroke="#111" stroke-width="2.4"[^>]*\/>/g)].map(m => m[0]), xy = c => [at(c, 'cx'), at(c, 'cy')], far = (p, q) => Math.hypot(p[0] - q[0], p[1] - q[1]);
+    N.forEach((m, i) => {      // only a shape drawn as a rectangle has room to move its number: its corners are in d
+      const r = at(m[1], 'r') * 2 + 2, o = N.filter((_, j) => j !== i).map(k => xy(k[1])), c = /^<path d="M([\d.]+) ([\d.]+)L([\d.]+) \2L\3 ([\d.]+)L\1 \4Z"/.exec(S[i] || ''); if (!c || S.length < N.length || !o.some(k => far(k, xy(m[1])) < r - 2)) return;
+      const [x0, y0, x1, y1] = c.slice(1).map(Number), p = r / 2 - .5; let best = null, most = -1;
+      for (let x = x0 + p; x <= x1 - p + .1; x += 1) for (let y = y0 + p; y <= y1 - p + .1; y += 1) { const d = Math.min(...o.map(k => far(k, [x, y]))) - Math.abs(x - (x0 + x1) / 2) / 50; if (d > most) { most = d; best = [r1(x), r1(y)]; } }
+      if (best) g = g.replace(m[1] + m[2], put(put(m[1], 'cx', best[0]), 'cy', best[1]) + put(put(m[2], 'x', best[0]), 'y', r1(best[1] + 6)));
+    });
+    return g;
+  });
+  ALL.forEach(p => ['pic', 'art', 'key'].forEach(k => { if (p[k]) p[k] = mend(p[k]); })); M.types.forEach(t => { t.chart = mend(t.chart); });
+
   // the sum of a problem, for a tool that cannot read its words (player/tk/tk.js partsOf): { t: '2/5 × 3 =', a: '1 1/5', fin: a story's last line }
   // the short answer the Steps write (Show answer has the whole line): only the sign for "1/3 ___ 8/9", only Yes or No for "Is Ali right?"
   A.sign = id => { const p = byId(id), m = p && (/^Write <, > or =\. | says /.test(p.text)) && (/ ___ /.test(p.text) ? / ([<>=]) /.exec(p.atext) : /^(Yes|No)\. /.exec(p.atext)); return p && p.short || (m ? m[1] : ''); };
