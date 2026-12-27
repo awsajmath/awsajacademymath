@@ -15,22 +15,27 @@
   const inRow = k => { try { const el = document.querySelector('#guideBody > .gbest-top[data-best], #guide > .gbest-top[data-best]'); const L = JSON.parse(el.dataset.best), B = window.AwsajPlayer.bestParse; return L.some(b => b.k === k) || !!B && B(el, true).list.some(b => b.k === k); } catch (e) { return false; } };
   const names = (def, k) => [...new Set([k, def.key, ...(def.aliases || [])])].filter(Boolean);      // one tool can go by several names (fraction bar, fraction circles)
   // the name its steps are kept under: its own, or another name of the same tool that has no button of its own in the row (percent grid, decimal grid)
-  const pick = (G, def, k) => { const N = names(def, k), row = N.filter(inRow); return !row.length ? null : k && G[k] ? k : !k && row.find(n => G[n]) || N.find(n => G[n] && !row.includes(n)); };
+  // from: the button that was tapped, when its tool hands the work to another one (Position opens Position scene). It says so in _from (tk.js, openWin)
+  // a tapped name that is not in the row (sequencecards opens as ordercards): the row's own name counts
+  const pick = (G, def, k, from) => { if (from && G[from] && inRow(from)) return from; const N = names(def, k), row = N.filter(inRow); return !row.length ? null : k && G[k] ? k : !(k && row.includes(k)) && row.find(n => G[n]) || N.find(n => G[n] && !row.includes(n)); };
+  const fromOf = ctx => (ctx && ctx.loaded || {})._from;
   // a button that is only a name ({ k: 'partwhole' }) was put in the row for these steps: they come before the tool's own example (6 + 4 = 10)
   // first: these steps mend steps the tool had, so they come first too
-  const bare = (def, k) => { try { const G = here(), n = G && pick(G, def, k); if (!n) return false; if (G[n].first) return true; const el = document.querySelector('#guideBody > .gbest-top[data-best], #guide > .gbest-top[data-best]'), L = JSON.parse(el.dataset.best).filter(b => b.k === n);
+  const bare = (def, k, from) => { try { const G = here(), n = G && pick(G, def, k, from); if (!n) return false; if (G[n].first) return true; const el = document.querySelector('#guideBody > .gbest-top[data-best], #guide > .gbest-top[data-best]'), L = JSON.parse(el.dataset.best).filter(b => b.k === n);
     return L.length > 0 && L.every(b => Object.keys(b).length === 1); } catch (e) { return false; } };
   function plan(ctx, P) {
-    if (ctx.part || !P || P.again) return null; let w = null; try { const G = here(); const k = G && pick(G, ctx.def, ctx.key); w = k && G[k]; } catch (e) { w = null; } const p = w && K.make(w); if (!p) return null;
+    if (ctx.part || !P || P.again) return null; let w = null; try { const G = here(); const k = G && pick(G, ctx.def, ctx.key, fromOf(ctx)); w = k && G[k]; } catch (e) { w = null; } const p = w && K.make(w); if (!p) return null;
     // all: these steps work the whole problem, so tk.js does not cut it into parts
     const d = SM.demo(ctx, { kind: 'x-' + w.do, eq: p.eq, steps: p.steps.map((x, i) => ({ say: x.say, run: S => { S.work = w; S.dm = { wk: i }; }, mo: K.move(p, i) })) }); return d && Object.assign(d, { all: 1 });
   }
-  // only the tools that have steps in this lesson are touched
+  // only the tools that have steps in this lesson are touched, and the tools that may open in their place
   const MINE = new Set(Object.values((window.AwsajToolSteps || {})[slug] || {}).flatMap(Object.keys));
-  [...new Set([...MINE].map(k => TK.defs[k]).filter(Boolean))].forEach(def => { if (!def._wk) { K.tool(def); def._wk = 1; } const d0 = def.demo; def.demo = function (ctx, P) { return (bare(def, ctx.key) && plan(ctx, P)) || (d0 ? d0.call(this, ctx, P) : null) || plan(ctx, P); };
+  if ([...MINE].some(k => (TK.defs[k] || {}).redirect)) ['placescene', 'equalgroups', 'factorpairs', 'partwhole'].forEach(k => MINE.add(k));
+  [...new Set([...MINE].map(k => TK.defs[k]).filter(Boolean))].forEach(def => { if (!def._wk) { K.tool(def); def._wk = 1; } const d0 = def.demo; def.demo = function (ctx, P) { return (bare(def, ctx.key, fromOf(ctx)) && plan(ctx, P)) || (d0 ? d0.call(this, ctx, P) : null) || plan(ctx, P); };
     // a button with no numbers of its own ({ k: 'partwhole' }) opens loaded all the same when its steps are here
     const f0 = def.fromScreen; def.fromScreen = () => { if (bare(def)) return { gap: 1 }; const c = f0 ? f0.call(def) : null; if (c) return c; try { const G = here(); return G && pick(G, def) ? { gap: 1 } : null; } catch (e) { return null; } }; });
   // a tool the teacher opened while this file was still on its way: it opens again on the problem, now with its steps
   try { const G = here(); if (G) TK.live().forEach(c => { if (!c.dplan && !c.stp && c.opts.problem == null && !c.opts.store && pick(G, c.def, c.key)) c.load(); }); } catch (e) { /* it opens with its steps the next time */ }
-  window.AwsajGapSteps = { mark, here };
+  // has('grid'): this problem has steps for that button (player.js: Grid paper then opens as a tool, not as lines over the slide)
+  window.AwsajGapSteps = { mark, here, has: k => { try { const G = here(); return !!(G && G[k] && inRow(k)); } catch (e) { return false; } } };
 })();

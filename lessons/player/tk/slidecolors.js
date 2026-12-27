@@ -238,7 +238,7 @@
   function art(k, c, i) {
     k = String(k == null ? '' : k).toLowerCase(); if (k in ALIAS) k = ALIAS[k]; if (!ART[k]) return null;
     c = hex(c); const L = found().filter(q => q.k === k); if (c === ART[k][0] || c === '#c98b4a' || (DEF[k] || '').includes(c || '-') && !(i == null && L.some(q => name(q.c) === name(kit[c] || c)) && L.some(q => name(q.c) !== name(kit[c] || c)))) c = ''; const to = c && (kit[c] || c), q = (to && L.find(z => name(z.c) === name(to))) || (!to && L[i || 0]) || L[0], a = ART[q ? q.d : k];
-    return a[0] ? dye(a, to ? (name(q && q.c) === name(to) ? q.c : to) : (q && q.c) || colorOf(k) || a[0]) : a[1];
+    return a[0] ? dye(a, to ? (q && name(q.c) === name(to) ? q.c : to) : (q && q.c) || colorOf(k) || a[0]) : a[1];
   }
   // a 3D shape as it stands on the slide, or null
   const SOLID = { 'rectangular prism': 'cuboid', 'square pyramid': 'pyramid' }, solid = (k, c, i) => { k = 'solid ' + (SOLID[k] || k); return found().some(q => q.k === k) ? art(k, c, i) : null; };

@@ -2365,7 +2365,7 @@
     // Counters for a ÷ problem -> Share and group). def.redirect(cfg, problem) -> { k, ...cfg } or null
     if (def.redirect && !(cfgRaw && (cfgRaw._noRedirect || cfgRaw._as))) {
       let to = null; try { to = def.redirect(norm(cfgRaw), probInfo()); } catch (e) { to = null; }
-      if (to && to.k && to.k !== key && DEFS[to.k]) { const o = closeOther(key); void o; return openWin(to.k, Object.assign({}, to, { _noRedirect: true })); }
+      if (to && to.k && to.k !== key && DEFS[to.k]) { const o = closeOther(key); void o; return openWin(to.k, Object.assign({}, to, { _noRedirect: true, _from: key })); }
     }
     let cfg = norm(cfgRaw), steps = null;
     // _as: a sister tool's button (doSwap): the number it showed, as it is (not the problem's set-up, not an offer)

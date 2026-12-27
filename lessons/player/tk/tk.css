@@ -743,6 +743,8 @@ html.dark .dm-card.ans, .wyt.dark .dm-card.ans { background: #17301f; }
 .wyt.dmstack.wy-dmon:not(.narrow) .wy-mrow.wy-eqrow .wy-eqn { flex: 1 1 100%; }
 .wyt.dmstack.wy-dmon:not(.narrow) .wy-mrow.wy-eqwrap .wy-eqn { flex-wrap: wrap; white-space: normal; row-gap: 2px; }
 .wyt.dmstack.wy-dmon:not(.narrow) .wy-mrow.wy-eqwrap .wy-eqn > * { flex: 0 1 auto; }
+/* a narrow tool: one long box ("11 × 3 − 11 × 1 = 22, 11 × 4 ...") goes on to a second line, so its ends are not cut off */
+.wyt.narrow .wy-eqn > * { max-width: 100%; white-space: normal; height: auto; min-width: 0; }
 /* the step dots give way first: Next step is never cut off at the side */
 .wy-dm .dm-dots { flex: 0 1 auto; min-width: 0; flex-wrap: wrap; justify-content: center; gap: 6px; }
 .wy-dm .dm-next { flex: none; }
