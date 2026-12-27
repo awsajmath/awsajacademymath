@@ -571,5 +571,15 @@
   "t": "translate(-15.2 5.6) scale(0.945)",
   "h": "<path d=\"M69,89.25 C6,46.5 37.5,1.5 69,30.75 C100.5,1.5 132,46.5 69,89.25 Z\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"2.6\"/>",
   "main": "#d62828"
+ },
+ "tree~4": {
+  "t": "translate(-303.4 -29.4) scale(1.7157)",
+  "h": "<rect x=\"201.68\" y=\"49.6\" width=\"8.64\" height=\"23.4\" fill=\"#7a4a2a\"/><circle cx=\"206\" cy=\"38.8\" r=\"19.8\" fill=\"#3f9b3a\" stroke=\"#222\" stroke-width=\"2.5\"/>",
+  "main": "#3f9b3a"
+ },
+ "tree~5": {
+  "t": "translate(18.8 6.8) scale(0.4167)",
+  "h": "<rect x=\"64.24\" y=\"92.56\" width=\"21.12\" height=\"121.44\" fill=\"#8a5a2b\" stroke=\"#222\" stroke-width=\"1.8\"/><ellipse cx=\"74.8\" cy=\"59.44\" rx=\"63.36\" ry=\"66.24\" fill=\"#4caf50\" stroke=\"#222\" stroke-width=\"1.8\"/>",
+  "main": "#4caf50"
  }
 }

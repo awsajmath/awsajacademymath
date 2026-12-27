@@ -152,7 +152,7 @@
   // Two cars on the slide: i = which one
   function art(k, c, i) {
     k = String(k == null ? '' : k).toLowerCase(); if (k in ALIAS) k = ALIAS[k]; if (!ART[k]) return null;
-    c = hex(c); const L = found().filter(q => q.k === k); if (c === ART[k][0] || (DEF[k] || '').includes(c || '-') && !(i == null && L.some(q => name(q.c) === name(kit[c] || c)) && L.some(q => name(q.c) !== name(kit[c] || c)))) c = ''; const to = c && (kit[c] || c), q = (to && L.find(z => name(z.c) === name(to))) || (!to && L[i || 0]) || L[0], a = ART[q ? q.d : k];
+    c = hex(c); const L = found().filter(q => q.k === k); if (c === ART[k][0] || c === '#c98b4a' || (DEF[k] || '').includes(c || '-') && !(i == null && L.some(q => name(q.c) === name(kit[c] || c)) && L.some(q => name(q.c) !== name(kit[c] || c)))) c = ''; const to = c && (kit[c] || c), q = (to && L.find(z => name(z.c) === name(to))) || (!to && L[i || 0]) || L[0], a = ART[q ? q.d : k];
     return a[0] ? dye(a, to ? (name(q && q.c) === name(to) ? q.c : to) : (q && q.c) || colorOf(k) || a[0]) : a[1];
   }
   // a 3D shape as it stands on the slide, or null
@@ -161,7 +161,7 @@
   const main = k => { k = String(k == null ? '' : k).toLowerCase(); const a = ART[k in ALIAS ? ALIAS[k] : k]; return a ? a[0] || '#c98b4a' : ''; };
   // every thing as a function of its color, like the kit's own lists; the picture counters' list (tools2.js) uses them at once
   const icons = {}; Object.keys(KEYS).forEach(k => { if (!/^solid /.test(k)) icons[k] = c => art(k, c); });
-  const I2 = (window.AwsajTools2 || {}).ICON; if (I2) Object.keys(I2).forEach(k => { if (icons[k]) I2[k] = icons[k]; }); if (I2 && icons.bus) I2.bus = icons.bus;
+  const I2 = (window.AwsajTools2 || {}).ICON; if (I2) Object.keys(I2).forEach(k => { if (icons[k]) I2[k] = icons[k]; }); if (I2 && icons.bus) { I2.bus = icons.bus; const K = window.AwsajTools2.KIND_COL; if (K) K.bus = K.bus || ART.bus[0]; }
   // "a red one" in a pattern of colors, as the slide has it: a red counter, a red star, a red button (100 x 100). null = a cube, or nothing red there
   const LINE = `stroke="${INK}" stroke-width="4" stroke-linejoin="round"`, FLAT = { circle: c => `<circle cx="50" cy="50" r="42" fill="${c}" ${LINE}/>`, triangle: c => `<path d="M50 10L92 86H8Z" fill="${c}" ${LINE}/>`, square: c => `<rect x="12" y="12" width="76" height="76" fill="${c}" ${LINE}/>`, rectangle: c => `<rect x="5" y="24" width="90" height="52" fill="${c}" ${LINE}/>` };
   function oneOf(col) {
@@ -193,7 +193,7 @@
      The box's own things, and a slide that has them all, stay as they are */
   function others(items, groups, ans) {
     const g = groups.map(q => word(q)), n = g.findIndex(q => /^(not |no match|not the same|odd one out)/.test(q)); if (groups.length !== 2 || n < 0) return; const m = /^(?:not (?:an? )?|same as (?:the )?|the same as |matches the )?(\w+)$/.exec(g[1 - n]), of = m ? key(m[1]) : '', t = things().filter(q => has(q.k)); if (!of || !has(of) || !t.some(q => q.k === of)) return;
-    const on = k => t.some(q => q.k === key(k)), free = t.map(q => q.k).filter((k, i, a) => a.indexOf(k) === i && k !== of && !items.some(x => key(x) === k)); if (Array.isArray(ans) && items.some((x, i) => key(x) !== of && has(x) && +ans[i] !== n && ans[i] !== groups[n])) return;
+    const on = k => t.some(q => q.k === key(k)), free = t.map(q => q.k).filter((k, i, a) => a.indexOf(k) === i && k !== of && !items.some(x => key(word(x).split(' ').pop()) === k)); if (Array.isArray(ans) && items.some((x, i) => key(x) !== of && has(x) && +ans[i] !== n && ans[i] !== groups[n])) return;
     items.forEach((x, i) => { if (free.length && has(x) && key(x) !== of && !on(x)) items[i] = free.shift(); });
   }
   // a story ("5 apples, 2 more"): the slide's one kind of thing, and the colors of the first ones and of the others when the slide has two
@@ -248,6 +248,8 @@
       if (one) [d, q].forEach(t => { if (t.length === 1) take({ P: [[t[0], one]], score: 1, left: [] }); });
       if (isL && S.bar.length > 1 && S.bar.length < 7) { if (q.length > 1) take(rank(q, S.bar)); if (b.length > 1 && !q.length) take(rank(b, S.bar)); }
     });
+    // things that already stand in the slide's own colors (a brown teddy, a yellow duck) do not swap them
+    const own = new Set(th.map(q => q.c)); if (R.some(r => r.P.some(([g, q]) => own.has(g.c) && g.c !== q.c))) return;
     if (!R.length) return; R.sort((a, b) => b.score - a.score);
     const M = {}, W = {}, seen = new Set(), on = [], put = (g, c, n) => { if (seen.has(g.c)) return; seen.add(g.c); on.push(n); if (g.c === c) return; M[g.c] = c; if (g.n !== n) W[g.n] = n; (SOFT[g.c] || []).forEach((h, i) => { M[h] = tint(c, i === 1 ? .68 : .8); }); };
     // the best match first; a later step may show one more color

@@ -178,7 +178,7 @@
       if (/pyramid/.test(sh)) return poly([[50, 7], [10, 74], [60, 92]], T[0]) + poly([[50, 7], [60, 92], [93, 64]], T[2]) + (sh === 'triangular pyramid' ? dash('M10 74 L93 64') : dash('M10 74 L43 50 L93 64 M43 50 L50 7'));
       if (sh === 'triangular prism') return poly([[6, 84], [36, 28], [64, 84]], T[0]) + poly([[36, 28], [68, 12], [96, 68], [64, 84]], T[2]);
     }
-    if (c.col && !b) return SL && SL.oneOf(c.col) || `<circle cx="50" cy="50" r="36" fill="${F}" ${st}/>`;
+    if (c.col && !b) return SL && (SL.oneOf(c.col) || (L => L.length ? SL.art(L[c.at % L.length].k, F) : '')(SL.things().filter(q => / ?button$/.test(q.k) && SL.name(q.c) === c.col))) || `<circle cx="50" cy="50" r="36" fill="${F}" ${st}/>`;
     const P = window.AwsajPC, k = P && (P.hasKind(b) ? b : ''); void L; void dk; return k ? P.pic(k, F || P.kindCol(k), 4, 4, 92) : '';
   }
   // a card's words on 1 or 2 lines
