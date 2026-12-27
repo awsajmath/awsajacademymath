@@ -38,7 +38,7 @@
   function boxHTML(tpl, v) {
     if (!/\bjbox\b/.test(tpl.open)) return tpl.raw.replace(/ data-an="[^"]*"/, '').replace(/^<span/, '<span data-an="' + fmt(v) + '"');   // Show answer writes it in (magic.js)
     const kd = (/<span class="(kd[^"]*)"/.exec(tpl.raw) || [])[1] || 'kd ans';
-    return tpl.open.replace(/data-an="[^"]*"/, 'data-an="' + fmt(v) + '"') + String(v).split('').map(d => `<span class="jd"><span class="${kd}">${d}</span></span>`).join('') + '</span>';
+    return tpl.open.replace(/data-an="[^"]*"/, 'data-an="' + fmt(v) + '"') + String(v).split('').map((d, i, a) => `<span class="jd"><span class="${kd}">${d}</span></span>` + (/data-c=","/.test(tpl.raw) && a.length > 3 && i < a.length - 1 && (a.length - 1 - i) % 3 === 0 ? '<span class="js" data-c=","></span>' : '')).join('') + '</span>';
   }
   // tokens back to HTML with the new numbers: vals[i] = { v, box } for the i-th number
   function write(tok, vals) {
@@ -183,13 +183,36 @@
     return Object.assign(D, { kind: 'plain', rows, lv, lo: miss && !sp ? 2 : 1, hi: sp || D.twin ? 3 : rows.some(r => r.T === 10) ? 4 : 5, miss });
   }
 
+  /* ---------------------------------------------------------------- kits: the other kinds of problem, one file each (newnums/<name>.js).
+     A kit reads the whole problem as blocks (its words, its number sentences, its pictures, its choices, as HTML) and gives each new
+     problem ready to show: see newnums/README.md. KIT_OF: which kit file knows a problem type (its name's first match) */
+  const KIT_OF = [
+    [/^addsub_(?:column|cols|kcolumn|exch|estimate|digits)$|^multdiv_(?:column|divide|remainder|remq|remstory|divcheck|area|lines|tens|placediv|units|estimate|mental|usefactors|steps10)$/, 'written'],
+    [/^addsub_(?!adjust$)|^pw_|^check_addsub$|^check_as|^checkall_addsub$/, 'addsub'],
+    [/^multdiv_|^check_multdiv$|^checkall_multdiv$|^yn_|^times10$/, 'multdiv'],
+    [/^fractions_dec|^check_decimal$|^checkall_decimal$/, 'decimals'],
+    [/^fractions_|^check_fraction$|^checkall_frac/, 'fractions'],
+    [/^(?:round|digitvalue|pv|partition|numwords|sort|est|rd|qk|cb|tf|checkall)(?:_|$)/, 'place'],
+    [/^(?:tensones|compare|order|moreless|numberline|nl|num|tiny|match|sequence|story)(?:_|$)/, 'numbers'],
+    [/^(?:count|pk|cmp|fl|hv)(?:_|$)/, 'count'],
+    [/^(?:measure|chart|clock|tt|ml|time|money|rj|wp|bal|stats)(?:_|$)/, 'measure']
+  ];
+  const KITS = {};
+  const kitName = type => { const k = KIT_OF.find(x => x[0].test(type || '')); return k ? k[1] : ''; };
+  const kit = (name, K) => { KITS[name] = K; };
+  // at: { slug, q, type, params, grade, kind ('slide' or 'cell'), blocks: [{ tag, cls, html }], ans, note, intro }
+  function readKit(at) {
+    const K = KITS[kitName(at.type)]; if (!K) return null;
+    const D = K.read(at); return D && D.lv != null ? Object.assign(D, { K, at }) : null;
+  }
+
   // the levels this problem has: Easier and Harder show only when there is one
   const levels = D => { let lo = D.lv, hi = D.lv; while (lo > D.lo && make(D, lo - 1)) lo--; while (hi < D.hi && make(D, hi + 1)) hi++; return { lo, hi }; };
   /* make(D, lv, seen): new numbers at level lv: { vals (one per number in the text), rows (the facts), lv, key } */
   function make(D, lv, seen) {
     seen = seen || new Set(); let best = null;
     for (let t = 0; t < 60; t++) {
-      const p = D.kind === 'plain' ? makePlain(D, lv) : makeLink(D, lv); if (!p) continue;
+      const p = D.K ? D.K.make(D, lv) : D.kind === 'plain' ? makePlain(D, lv) : makeLink(D, lv); if (!p) continue; if (D.K) { p.kit = true; p.lv = lv; p.harder0 = D.harder; }
       if (!seen.has(p.key)) return p; best = best || p;
     }
     return best;
@@ -237,7 +260,7 @@
   const eq = r => `${fmt(r.v[0])} ${r.op} ${fmt(r.v[1])} = ${fmt(r.v[2])}`;
   const ask = (r, m) => r.v.map((x, i) => i === r.box ? (m || '___') : fmt(x)).reduce((s, x, i) => s + (i === 1 ? ` ${r.op} ` : i === 2 ? ' = ' : '') + x, '');
   const lead = r => ask(r, '?').replace(/([^?])$/, '$1.');              // "6 × 9 = ?" or "? × 9 = 54."
-  const answers = p => p.vals.filter(x => x.box).map(x => fmt(x.v));
+  const answers = p => p.kit ? p.answers.map(String) : p.vals.filter(x => x.box).map(x => fmt(x.v));
 
   /* ---------------------------------------------------------------- the words for the new numbers */
   const count = (t, n) => Array.from({ length: n }, (_, i) => fmt(t * (i + 1)));
@@ -327,6 +350,7 @@
   const echoEnd = r => `${r.v.map((x, i) => i === r.box ? `[${fmt(x)}]` : fmt(x)).reduce((s, x, i) => s + (i === 1 ? ` ${r.op} ` : i === 2 ? ' = ' : '') + x, '')}.`;
   // everything the page needs in words
   function talk(p) {
+    if (p.kit) return p.talk;
     if (p.kind !== 'plain') return linked(p);
     const F = p.rows.map(fact), r0 = p.rows[0], mul = p.rows.every(r => r.op === '×'), div = p.rows.every(r => r.op === '÷'), miss = p.rows.some(r => r.box !== 2), T = uniq(p.rows.map(r => r.T).filter(Boolean));
     // Show me: the jumps on a number line, the jumps counted, then the fact ("So 9 × 7 = 63."); 2 or more facts: one step each, then all
@@ -345,6 +369,7 @@
   }
   // the tools for a fact, set up with its numbers
   function toolsOf(p) {
+    if (p.kit) return Object.assign({ best: [], hands: [], see: [] }, p.tools);
     const r = p.kind === 'tenbig' ? { op: '×', v: [p.v.b, p.v.a, p.v.a * p.v.b], box: 2 } : p.rows[0], [size, n] = groups(r), total = size * n;
     if (r.sp || size > 12 || n > 12) return { best: size <= 12 || n <= 12 ? [{ k: 'multchart', col: Math.min(12, Math.max(1, size > 12 ? n : size)) }] : [], hands: [], see: [] };
     const known = r.op === '×' && r.box === 2 || r.op === '÷' && r.box === 0;
@@ -356,8 +381,8 @@
   const H = s => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;'), A = o => H(JSON.stringify(o)).replace(/"/g, '&quot;');
   // the Guide note, in the same parts as the lesson's own notes
   function note(p) {
+    if (p.kit) return noteOf(p.talk, toolsOf(p), p.talk.hands || [], p.talk.draw || []);
     const t = talk(p), T = toolsOf(p), r = p.rows[0], [size, n] = groups(r), total = size * n, small = !r.sp && total <= 60;
-    const ol = a => '<ol>' + a.map(x => `<li>${H(x)}</li>`).join('') + '</ol>';
     const known = r.op === '×' && r.box === 2 || r.op === '÷' && r.box === 0;
     const c1 = n => n === 1 ? '1 counter' : fmt(n) + ' counters', [sx, sy] = r.v;
     const special = r.sp && { '1': [`Make ${grp(sx)} of ${c1(sy)}.`, 'Count all the counters.'], '0': sx === 0 ? ['Make 0 groups. The table is empty.', 'There are 0 counters.'] : [`Put out ${fmt(sx)} empty plates.`, 'Each plate has 0. Count the counters: 0.'],
@@ -371,6 +396,10 @@
       : p.kind === 'treble' || p.kind === 'double' || p.kind === 'use3' ? [[`Make ${a} rows of 3 counters.`, `Add 3 more to each row${p.kind === 'double' ? '' : ', 2 times'}.`, `Now each row has ${p.kind === 'double' ? 6 : 9}.`], [`Draw ${a} rows of 3 dots.`, `Draw 3 more dots in each row${p.kind === 'double' ? '' : ', 2 times'}.`, 'Write the total.']]
       : p.kind === 'tenbig' ? [[`Say ${fmt(10 * b)} as ${b} tens.`, `Make ${b} rows of ${a} ten rods.`, `Count in tens: ${fmt(a * b)} tens.`], [`Write ${b} × ${a} = ${fmt(a * b)}.`, `Under it write ${b} tens × ${a} = ${fmt(a * b)} tens.`]] : null;
     if (own) { hands.splice(0, 9, ...own[0]); draw.splice(0, 9, ...own[1]); }
+    return noteOf(t, T, hands, draw);
+  }
+  function noteOf(t, T, hands, draw) {
+    const ol = a => '<ol>' + a.map(x => `<li>${H(x)}</li>`).join('') + '</ol>';
     const tools = T.best.length ? `<div class="gtools" data-tools="${A(T.best)}"></div>` : '';
     const st = (role, l) => l.length ? `<div class="gstool" data-role="${role}" data-best="${A(l)}"></div>` : '';
     return tools + `<h4>Introduce</h4><p>${H(t.intro)}</p><h4>Teaching point</h4><p>${H(t.point)}</p><h4>How to do it</h4>${ol(t.steps)}` +
@@ -382,22 +411,24 @@
   // the Guide's lines (SAY, ASK, LOOK FOR) and Show me's written steps
   const lines3 = p => { const t = talk(p); return { say: t.intro, ask: t.ask, ok: answers(p).join('; '), no: t.no }; };
   function steps(p) {
+    if (p.kit) { const t = p.talk, eq = p.eqs || []; return { goal: 'We find: ' + p.goal, steps: t.show.map(s => s[0]), why: t.why, say: [t.idea.replace(/\*/g, '').split(' / ')[0], ...eq.slice(0, 2).map(x => x + '.')], answer: (eq.length ? eq.join('; ') : answers(p).join('; ')) + '.',
+      keep: t.show.map(s => Array.isArray(s[1]) && typeof s[1][0] === 'string' ? eqs(...s[1]) : s[1]) }; }
     const t = talk(p), ans = p.kind === 'plain' ? p.rows.map(eq) : p.kind === 'family' || p.kind === 'divfacts' || p.kind === 'use3' || p.kind === 'tenbig' || p.kind === 'facts3' ? p.rows.map(eq) : [eq(p.rows[0])];
     const keep = t.show.map(s => Array.isArray(s[1]) && typeof s[1][0] === 'string' ? eqs(...s[1]) : s[1]);
     return { goal: 'We find: ' + (p.kind === 'plain' ? p.rows.map(r => ask(r, '?')).join(' and ') : p.rows.length === 1 ? ask(p.rows[0], '?') : p.rows.map(r => ask(r, '?')).join(' and ')), steps: t.show.map(s => s[0]), why: t.why,
       say: [t.idea.replace(/\*/g, '').split(' / ')[0], ...ans.slice(0, 2).map(x => x + '.')], answer: ans.join('; ') + '.', keep };
   }
   // one line for the lists of problems ("Find the answers: 6 × 9 = 54; ...")
-  const plainText = p => p.rows.map(eq).join('; ');
-  const CORE = { levels, tokens, write, read, make, answers, dots, note, lines3, steps, talk, plainText, tableOf };
-  if (typeof module !== 'undefined' && module.exports) { module.exports = CORE; return; }
+  const plainText = p => p.kit ? p.plain : p.rows.map(eq).join('; ');
+  const CORE = { readKit, kit, kitName, KIT_OF, fmt, pick, uniq, boxHTML, eqs, levels, tokens, write, read, make, answers, dots, note, lines3, steps, talk, plainText, tableOf };
+  if (typeof module !== 'undefined' && module.exports) { module.exports = CORE; KIT_OF.forEach(k => { try { require('./newnums/' + k[1] + '.js')(CORE); } catch (e) { if (e.code !== 'MODULE_NOT_FOUND') throw e; } }); return; }
   if (window.AwsajNewNums) return;
 
   /* ================================================================ page */
   const L = window.LESSON || {}, GP = L.guideProblems || {}, GS = L.guideSlides || [];
   const HERE = (document.currentScript && document.currentScript.src) || '', DIR = HERE.slice(0, HERE.lastIndexOf('/') + 1);
   if (DIR) { const l = document.createElement('link'); l.rel = 'stylesheet'; l.href = DIR + 'newnums.css'; document.head.appendChild(l); }
-  const SLUG = L.id || (location.pathname.match(/\/lessons\/([^/]+)\//) || [])[1] || '';
+  const SLUG = (location.pathname.match(/\/lessons\/([^/]+)\//) || [])[1] || String(L.id || '').toLowerCase().replace(/_/g, '-');
   const ON = {};                                    // the problems with new numbers now: q -> { m, D, p, els, was, ... }
   const READ = new Map();                           // each problem, read once
   const P = () => window.AwsajPlayer, slidesOf = () => (P() || {}).slides || [];
@@ -411,14 +442,27 @@
     if (!els.length || pics.length > 1 || [...el.querySelectorAll('svg')].some(x => !x.closest('.pm, .bar, .talkf, .nnb') && x !== pics[0])) return null;
     const tag = el.querySelector(':scope .wtag'); return { el, els: tag && /\d/.test(tag.textContent) ? [tag, ...els] : els, tag, pic: pics[0] || null };
   }
+  // for a kit: every piece of the problem as a block, as the lesson wrote it (without the player's own fitting)
+  const SKIP = '.pm,.nnb,.answer,.talkf,.badge,.bar,.goal,.aval,.wansv,style,script,template,.ps-layer,.fbb,.rgw,.rgw-same,.rgw-p,.rgb,.psb';
+  function blocksOf(el) {
+    const o = [], go = e => { for (const c of e.children) { if (c.matches(SKIP)) continue; if (c.matches('.fillarea,.fillin')) go(c); else {
+      const k = c.cloneNode(true); k.querySelectorAll('.mglue,.eqkeep,.fillglue').forEach(x => x.replaceWith(...x.childNodes)); k.querySelectorAll('[data-mg]').forEach(x => x.remove()); k.querySelectorAll('.mg-host').forEach(x => x.classList.remove('mg-host')); o.push({ el: c, tag: c.tagName.toLowerCase(), cls: c.className || '', html: k.innerHTML }); } } };
+    go(el); return o;
+  }
+  function kitOf(m) {
+    if (!m.slide || !m.slide.el || !/^(?:cell|slide)$/.test(m.slide.kind) || !KITS[kitName(m.type)]) return null;
+    const bl = blocksOf(m.slide.el), g = GP[m.q] || {}, sec = m.slide.el.closest('section'), w4 = m.part === 'warm' && Array.isArray(L.warm4) && L.warm4[m.n];
+    const D = readKit({ slug: SLUG, q: m.q, type: m.type, params: m.params, grade: (m.params || {}).grade || '', kind: m.slide.kind, blocks: bl.map(b => ({ tag: b.tag, cls: b.cls, html: b.html })), ans: ((sec.querySelector('.answer') || {}).innerHTML || ''), warm: w4 ? w4.a : undefined, note: g.html || '', intro: g.intro || '' });
+    return D && { el: m.slide.el, bl, tag: null, pic: null, D };
+  }
   // a cell's part name ("Check 5") and its slide
   function readOf(m) {
     if (READ.has(m.q)) return READ.get(m.q);
     let X = null;
-    try { const at = partsOf(m), D = at && read(at.els.map(e => e.innerHTML), SLUG, at.pic ? at.pic.outerHTML : ''); if (D) { X = Object.assign(at, { D, was: at.els.map(e => e.innerHTML), picWas: at.pic ? at.pic.outerHTML : '' }, levels(D)); X.lv0 = D.lv; } } catch (e) { console.warn('newnums', m.q, e); }
+    try { const at = partsOf(m), D = at && read(at.els.map(e => e.innerHTML), SLUG, at.pic ? at.pic.outerHTML : ''); if (D) { X = Object.assign(at, { D, was: at.els.map(e => e.innerHTML), picWas: at.pic ? at.pic.outerHTML : '' }, levels(D)); X.lv0 = D.lv; } else { X = kitOf(m); if (X) { Object.assign(X, levels(X.D)); X.lv0 = X.D.lv; if (X.lo === X.hi && !make(X.D, X.lo)) X = null; } } } catch (e) { console.warn('newnums', m.q, e); }
     READ.set(m.q, X); return X;
   }
-  const can = m => !!m && !L.paper && /^(?:warm|pre|prereq|ido|wedo|youdo|exit)$/.test(m.part) && !!readOf(m);
+  const can = m => !!m && !!m.slide && !L.paper && /^(?:warm|pre|prereq|ido|wedo|youdo|exit)$/.test(m.part) && !!readOf(m);
   // Easier and Harder: is there one from the numbers shown now?
   const has = (m, k) => { const X = readOf(m); if (!X) return false; const lv = ON[m.q] ? ON[m.q].p.lv : X.lv0; return k === 'easier' ? lv > X.lo : k === 'harder' ? lv < X.hi : true; };
 
@@ -493,12 +537,14 @@
     if (seen.has(p.key)) { seen.clear(); seen.add(now ? now.p.key : ownKey(R0.D)); p = make(R0.D, lv, seen); }
     const keepInk = now ? { ink: now.ink, first: now.first } : null;
     if (now) { const pen = now.ink; now.ink = null; restore(m, true); keepInk.ink = pen; } else { hideAnswer(m); closeSteps(m); }
-    const X = ON[m.q] = Object.assign({ m, D: R0.D, p, level, undo: [] }, keepInk || {}), i = slideAt(m), D = R0.D, ans = answers(p), one = p.rows.filter(r => r.box !== 2 || p.kind !== 'plain').length < 2 && p.rows.length === 1;
+    const X = ON[m.q] = Object.assign({ m, D: R0.D, p, level, undo: [] }, keepInk || {}), i = slideAt(m), D = R0.D, ans = answers(p), one = !p.kit && p.rows.filter(r => r.box !== 2 || p.kind !== 'plain').length < 2 && p.rows.length === 1;
     // 1. the slide
-    let k = 0; const fields = D.toks.map(t => { const c = t.filter(q => q.t === 'n').length, h = write(t, p.vals.slice(k, k + c)); k += c; return h; });
+    let k = 0; const nb = p.kit ? p.blocks : null;       // a kit: each block's new HTML (nothing = it stays)
+    if (nb) R0.bl.forEach((b, j) => { if (nb[j] != null) put(X, () => b.el.innerHTML, v => { b.el.innerHTML = v; }, nb[j]); });
+    const fields = nb ? [] : D.toks.map(t => { const c = t.filter(q => q.t === 'n').length, h = write(t, p.vals.slice(k, k + c)); k += c; return h; });
     // two number sentences on a line stay two on a line, also when the bigger picture moves beside them
     const pairs = h => /&nbsp;&nbsp;/.test(h) && /<br\s*\/?>/.test(h) && D.pic ? h.split(/<br\s*\/?>/).map(l => '<span style="white-space:nowrap">' + l + '</span>').join('<br>') : h;
-    R0.els.forEach((e, j) => put(X, () => e.innerHTML, v => { e.innerHTML = v; }, pairs(fields[j])));
+    if (!nb) R0.els.forEach((e, j) => put(X, () => e.innerHTML, v => { e.innerHTML = v; }, pairs(fields[j])));
     if (p.toMiss) {                                // "Divide by 9." does not fit [ ] ÷ 9 = 6
       const t = R0.tag || m.slide.el.querySelector('.prompt, .etxt'), say = 'Find the missing number' + (one ? '.' : 's.');
       if (t && t.matches('.prompt, .etxt')) put(X, () => t.innerHTML, v => { t.innerHTML = v; }, ((t.textContent.match(/^\s*[★☆]+/) || [''])[0].trim() + ' ' + say).trim());
@@ -507,16 +553,18 @@
     if (R0.pic && D.pic) { const box = R0.pic.parentElement; put(X, () => box.innerHTML, v => { box.innerHTML = v; }, D.pic(p)); }
     // 2. its answers: the slide's answer line, the answers slide
     const sec = m.slide.el.closest('section'), line = sec.querySelector(':scope .answer');
-    if (line && m.slide.kind === 'slide') put(X, () => line.innerHTML, v => { line.innerHTML = v; }, 'Answer: ' + ans.join('; '));
-    else if (line) { const bits = line.innerHTML.split(/\s+[|·]\s+/), c = cellAt(m, i), n = sec.querySelectorAll('.ecell, .ccell, .wcell').length;
-      if (bits.length === n && c >= 0) { const sep = /\s\|\s/.test(line.innerHTML) ? ' | ' : ' · ', own = bits[c]; X.undo.push(() => { const b = line.innerHTML.split(/\s+[|·]\s+/); b[c] = own; line.innerHTML = b.join(sep); }); bits[c] = (/^\s*Answers?:\s*/i.exec(own) || [''])[0] + ans.join('; '); line.innerHTML = bits.join(sep); } }
+    if (line && m.slide.kind === 'slide') put(X, () => line.innerHTML, v => { line.innerHTML = v; }, 'Answer: ' + (p.answerHTML || ans.join('; ')));
+    else if (line && lineParts(line, sec.querySelectorAll('.ecell, .ccell, .wcell').length)[cellAt(m, i)]) { const LP = line.querySelectorAll(':scope > .lp')[cellAt(m, i)]; put(X, () => LP.innerHTML, v => { LP.innerHTML = v; }, p.answerHTML || ans.join('; ')); }
+    else if (line) { const c = cellAt(m, i), n = sec.querySelectorAll('.ecell, .ccell, .wcell').length, cut = h => { if (n === 1) return [h]; const b = h.split(/\s+\|\s+/); return b.length === n ? b : h.split(/\s+[|·]\s+/); }, bits = cut(line.innerHTML);
+      if (bits.length === n && c >= 0) { const sep = /\s\|\s/.test(line.innerHTML) ? ' | ' : ' · ', own = bits[c]; X.undo.push(() => { const b = cut(line.innerHTML); b[c] = own; line.innerHTML = b.join(sep); }); bits[c] = (/^\s*Answers?:\s*/i.exec(own) || [''])[0] + (p.answerHTML || ans.join('; ')); line.innerHTML = bits.join(sep); } }
     const ab = answerBox(m, i);
     if (ab) {
       ab.classList.add('nn-ans'); X.undo.push(() => ab.classList.remove('nn-ans'));     // a longer sentence keeps its size beside its answer (player.js fillCell)
+      if (nb) kitAnswers(X, R0, p, ab, ans); else {
       const t = ab.querySelector('.atxt, .ctxt, .q'), a = ab.querySelector('.aval, .a'), tk = t && tokens(t.innerHTML), off = D.nums.length - (tk ? tk.filter(q => q.t === 'n').length : 0);
       if (t) put(X, () => t.innerHTML, v => { t.innerHTML = v; }, off >= 0 && tk.some(q => q.t === 'n' && q.box) ? write(tk, p.vals.slice(off)) : fields.filter((f, j) => R0.els[j] !== R0.tag).join(' '));
       if (a) put(X, () => a.innerHTML, v => { a.innerHTML = v; }, (/^\s*=/.test(a.textContent) ? '= ' : '') + ans.join('; '));
-      const pic = ab.querySelector('.avis svg, .cvis svg'); if (pic && D.pic) { const b = pic.parentElement; put(X, () => b.innerHTML, v => { b.innerHTML = v; }, D.pic(p)); }
+      const pic = ab.querySelector('.avis svg, .cvis svg'); if (pic && D.pic) { const b = pic.parentElement; put(X, () => b.innerHTML, v => { b.innerHTML = v; }, D.pic(p)); } }
     }
     // 3. the Guide note, wherever the lesson keeps it
     const n = note(p), g = GP[m.q], t3 = talk(p);
@@ -528,13 +576,41 @@
     const toc = [].concat(...(((window.AwsajNav || {}).toc) || []).map(x => x.items || [])).filter(x => x.key === m.q); toc.forEach(x => put(X, () => x.text, v => { x.text = v; }, plainText(p)));
     const it = window.AwsajSteps && AwsajSteps._item && AwsajSteps._item(m.q); if (it && it.ans) put(X, () => it.ans, v => { it.ans = v; }, ans.join('; '));
     const w4 = m.slide.el.matches('.wcell') && Array.isArray(L.warm4) && L.warm4[cellAt(m, i)]; if (w4) put(X, () => w4.a, v => { w4.a = v; }, ans.join('; '));     // Show answer reads it (magic.js)
+    const wl = m.slide.el.querySelector('.wansv'); if (wl) put(X, () => wl.innerHTML, v => { wl.innerHTML = v; }, p.answerHTML || ans.join('; '));     // the answer beside a box with no space to write in (warmans.js)
     // Talk first asks about the lesson's own numbers
-    const tf = sec.querySelector(':scope > .talkf'); if (tf && m.slide.kind === 'slide') put(X, () => tf.style.display, v => { tf.style.display = v; }, 'none');
+    const tf = sec.querySelector(':scope > .talkf'); if (tf && m.slide.kind === 'slide') { put(X, () => sec.classList.contains('tfone'), v => { sec.classList.toggle('tfone', v); }, false); put(X, () => tf.style.display, v => { tf.style.display = v; }, 'none'); }
+    // the sentence start of an "explain" problem gives the lesson's own reason (whystart.js)
+    m.slide.el.querySelectorAll('aw-why').forEach(w => put(X, () => w.style.display, v => { w.style.display = v; }, 'none'));
     ink(m, X); forget(m, i); menu(m); strip(m);
     if (window.AwsajRegen && AwsajRegen.inSlide) AwsajRegen.inSlide(m, p);
     draw(m); return true;
   }
-  const ownKey = D => D.kind === 'plain' ? D.rows.map(r => r.v.join(r.op)).join('|') : D.v.a + '|' + D.v.b;
+  // the parts of an exit ticket's answer line, one for each problem (as magic.js lineParts)
+  function lineParts(line, n) {
+    const p = [...line.querySelectorAll(':scope > .lp')]; if (p.length) return p.length === n ? p : [];
+    const m = line.innerHTML.match(/^(\s*Answer:\s*)?([\s\S]*)$/), t = m[2].split(/(\s\|\s)/); if (n < 2 || t.length !== 2 * n - 1) return [];
+    line.innerHTML = (m[1] || '') + t.map((x, i) => `<span class="${i % 2 ? 'lps' : 'lp'}">${x}</span>`).join(''); return [...line.querySelectorAll(':scope > .lp')];
+  }
+  // a kit's problem on the answers slide: the blocks that repeat the slide's get the slide's new ones; the rest as the kit says (p.ansBlocks)
+  function kitAnswers(X, R0, p, ab, ans) {
+    const flat = h => h.replace(/<[^>]*>/g, ' ').replace(/&nbsp;/g, ' ').replace(/\s+/g, ' ').trim(), used = new Set(), set = (b, h) => put(X, () => b.el.innerHTML, v => { b.el.innerHTML = v; }, h);
+    const left = blocksOf(ab).filter(b => { const j = R0.bl.findIndex((x, i) => !used.has(i) && (x.html === b.html || flat(x.html) && flat(x.html) === flat(b.html) && /<svg/.test(x.html) === /<svg/.test(b.html))); if (j < 0) return true; used.add(j); if (p.blocks[j] != null) set(b, p.blocks[j]); return false; });
+    left.forEach((b, i) => {
+      if (p.ansBlocks && p.ansBlocks[i] != null) return set(b, p.ansBlocks[i]);
+      const j = R0.bl.findIndex((x, k) => !used.has(k) && /<svg/.test(x.html) === /<svg/.test(b.html) && !/wtag/.test(x.cls)); if (j < 0) return;
+      used.add(j); if (p.blocks[j] != null) set(b, p.blocks[j]);
+      if (!/<svg/.test(b.html)) R0.bl.forEach((x, k) => { if (!used.has(k) && !/<svg/.test(x.html) && !/wtag/.test(x.cls)) { used.add(k); const h = p.blocks[k] != null ? p.blocks[k] : x.html; b.el.innerHTML += ' ' + h; } });
+    });
+    const a = ab.querySelector('.aval, .a'); if (a) put(X, () => a.innerHTML, v => { a.innerHTML = v; }, (/^\s*=/.test(a.textContent) ? '= ' : '') + (p.answerHTML || ans.join('; ')));
+  }
+  // what Show answer fills in on a changed slide (magic.js, showpic.js): the kit's own marks, or none
+  function marks(sec) { const X = Object.values(ON).find(x => x.p.kit && x.m.slide.kind === 'slide' && x.m.slide.el === sec); return X && X.p.marks ? Object.assign({ nn: true }, X.p.marks) : null; }
+  // the kits this lesson needs, before its buttons are made (regenbtns.js)
+  function load(list) {
+    const want = uniq(list.filter(m => /^(?:warm|pre|prereq|ido|wedo|youdo|exit)$/.test(m.part)).map(m => kitName(m.type)).filter(k => k && !KITS[k]));
+    return DIR && !L.paper ? Promise.all(want.map(k => new Promise(done => { const s = document.createElement('script'); s.src = DIR + 'newnums/' + k + '.js'; s.onload = done; s.onerror = done; document.head.appendChild(s); }))) : Promise.resolve();
+  }
+  const ownKey = D => D.K ? D.key || 'own' : D.kind === 'plain' ? D.rows.map(r => r.v.join(r.op)).join('|') : D.v.a + '|' + D.v.b;
 
   /* the strip under a changed problem: what it is, and the way back. A box has room for the way back only */
   const LEVEL = { easier: 'Easier', same: 'Same', harder: 'Harder' };
@@ -565,6 +641,6 @@
     return { ask: f.ask, no: f.no, parts: here.map(X => ({ n: ((X.m.slide.el.querySelector(':scope > .badge') || {}).textContent || '').trim(), ok: answers(X.p).join('; ') })) };
   }
   const changed = q => q ? !!ON[q] : Object.keys(ON);
-  window.AwsajNewNums = Object.assign({}, { core: CORE }, { can, has, go, restore: q => { const X = ON[typeof q === 'string' ? q : q.q]; if (X) restore(X.m); }, line, changed, changedHere: () => { const i = P().nav.cur(); return Object.values(ON).some(X => X.m.slide.kind === 'slide' && slideAt(X.m) === i); },
+  window.AwsajNewNums = Object.assign({}, { core: CORE }, { can, has, go, restore: q => { const X = ON[typeof q === 'string' ? q : q.q]; if (X) restore(X.m); }, line, load, marks, changed, changedHere: () => { const i = P().nav.cur(); return Object.values(ON).some(X => X.m.slide.kind === 'slide' && slideAt(X.m) === i); },
     write: q => ON[q] ? steps(ON[q].p) : null, problem: q => ON[q] ? ON[q].p : null, level: m => { const X = readOf(m); return X && { lv: ON[m.q] ? ON[m.q].p.lv : X.lv0, lo: X.lo, hi: X.hi, kind: X.D.kind }; } });
 })();

@@ -379,7 +379,7 @@
   "say": [
    "Find 1 part.",
    "Then multiply by 5.",
-   "1/5 of 60 is 12"
+   "2/5 of 30 is 12"
   ],
   "answer": "1/5 of 60 is 12 · 2/5 of 30 is 12 · 3/5 of 20 is 12. Also 4 and 15.",
   "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["?/5 of ? is 12"]}]], "write": [{"k": "eq", "rows": ["?/5 of ? is 12"]}, {"k": "eq", "rows": ["1/5 of ? is 12"]}, {"k": "eq", "rows": ["1/5 of ? is 12"]}, {"k": "eq", "rows": ["1/5 of 60 is 12", "2/5 of 30 is 12", "3/5 of 20 is 12"]}]}

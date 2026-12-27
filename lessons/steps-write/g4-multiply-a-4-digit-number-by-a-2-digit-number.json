@@ -493,7 +493,8 @@
    "Find the distance for one plane.",
    "Then match it.",
    "1,250 × 24 days",
-   "= 2,500 × 12 days"
+   "= 2,500 × 12 days",
+   "= 30,000 km"
   ],
   "answer": "1,250 × 24 days = 2,500 × 12 days = 30,000 km · 1,250 × 30 days = 2,500 × 15 days = 37,500 km. Plane A flies 2 times as many days as Plane B.",
   "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["1,250 × ? days = 2,500 × 12 days = ? km"]}]], "write": [{"k": "eq", "rows": ["1,250 × ? days = 2,500 × 12 days = ? km"]}, {"k": "eq", "rows": ["1,250 × ? days = 2,500 × 12 days = 30,000 km"]}, {"k": "eq", "rows": ["1,250 × 24 days = 2,500 × 12 days = 30,000 km"]}, {"k": "eq", "rows": ["1,250 × 24 days = 2,500 × 12 days = 30,000 km", "1,250 × 30 days = 2,500 × 15 days = 37,500 km"]}]}

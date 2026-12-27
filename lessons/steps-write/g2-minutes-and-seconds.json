@@ -521,8 +521,8 @@
   "why": "1 minute is 60 seconds.",
   "say": [
    "Write 60 for each minute.",
-   "2 minutes and 40 seconds",
-   "= 160 seconds"
+   "2 minutes and 15 seconds",
+   "= 135 seconds"
   ],
   "answer": "2 minutes and 40 seconds = 160 seconds · 2 minutes and 15 seconds = 135 seconds · 3 minutes and 40 seconds = 220 seconds. Check: 60 for each minute, then add the seconds.",
   "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["2 minutes and ? seconds = ? seconds"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["2 minutes and ? seconds = ? seconds"]}], [{"k": "own"}, {"k": "eq", "rows": ["2 minutes and ? seconds = ? seconds"]}], [{"k": "own"}, {"k": "eq", "rows": ["2 minutes and ? seconds = ? seconds"]}], [{"k": "own"}, {"k": "eq", "rows": ["2 minutes and 40 seconds = 160 seconds", "2 minutes and 15 seconds = 135 seconds", "3 minutes and 40 seconds = 220 seconds"]}]]}

@@ -281,7 +281,7 @@
   "why": "Adding tens changes the tens digit.",
   "say": [
    "Add tens only.",
-   "352 + 10 = 362"
+   "352 + 30 = 382"
   ],
   "answer": "352 + 10 = 362 · 352 + 30 = 382 · 352 + 40 = 392. 352 + 20 = 372 works too.",
   "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["352 + ? = ?"]}]], "write": [{"k": "eq", "rows": ["352 + ? = ?"]}, {"k": "eq", "rows": ["352 + ? = ?"]}, {"k": "eq", "rows": ["352 + ? = ?"]}, {"k": "eq", "rows": ["352 + 10 = 362", "352 + 30 = 382", "352 + 40 = 392"]}]}

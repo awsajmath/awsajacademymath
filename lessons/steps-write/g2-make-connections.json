@@ -2646,7 +2646,7 @@
   "say": [
    "3 + 4 = 7,",
    "so 30 + 40 = 70.",
-   "3 + 4 = 7"
+   "30 + 40 = 70"
   ],
   "answer": "3 + 4 = 7 · 30 + 40 = 70 · 300 + 400 = 700. Check: the same digits, with 1 more 0 each time.",
   "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["3 + 4 = 7"]}]], "write": [{"k": "eq", "rows": ["3 + 4 = 7"]}, {"k": "eq", "rows": ["3 + 4 = 7"]}, {"k": "eq", "rows": ["3 + 4 = 7"]}, {"k": "eq", "rows": ["3 + 4 = 7", "30 + 40 = 70", "300 + 400 = 700"]}]}

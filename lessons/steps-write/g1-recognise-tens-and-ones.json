@@ -701,7 +701,7 @@
    "A cube is 1 one.",
    "3 tens 2 ones = 32"
   ],
-  "answer": "3 tens 2 ones = 32 · 1 tens 4 ones = 14 · 4 tens 1 ones = 41. 23, 50 and 5 also work. Check: 5 pieces.",
-  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["3 tens ? ones = ?"]}]], "write": [{"k": "eq", "rows": ["3 tens ? ones = ?"]}, {"k": "eq", "rows": ["3 tens 2 ones = ?"]}, {"k": "eq", "rows": ["3 tens 2 ones = ?"]}, {"k": "eq", "rows": ["3 tens 2 ones = 32", "1 tens 4 ones = 14", "4 tens 1 ones = 41"]}]}
+  "answer": "3 tens 2 ones = 32 · 2 tens 3 ones = 23 · 5 tens 0 ones = 50. 14, 41 and 5 also work. Check: 5 pieces.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["3 tens ? ones = ?"]}]], "write": [{"k": "eq", "rows": ["3 tens ? ones = ?"]}, {"k": "eq", "rows": ["3 tens 2 ones = ?"]}, {"k": "eq", "rows": ["3 tens 2 ones = ?"]}, {"k": "eq", "rows": ["3 tens 2 ones = 32", "2 tens 3 ones = 23", "5 tens 0 ones = 50"]}]}
  }
 }

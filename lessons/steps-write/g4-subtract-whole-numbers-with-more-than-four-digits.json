@@ -428,7 +428,7 @@
   "why": "When there are not enough ones, we use 1 ten.",
   "say": [
    "Exchange 1 ten for 10 ones.",
-   "45,312 − 34,806 = 10,506"
+   "62,541 − 21,329 = 41,212"
   ],
   "answer": "45,312 − 34,806 = 10,506 · 62,541 − 21,329 = 41,212. Check: the first ones digit is smaller than the second.",
   "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["? − ? = ?"]}]], "write": [{"k": "eq", "rows": ["? − ? = ?"]}, {"k": "eq", "rows": ["? − ? = ?"]}, {"k": "eq", "rows": ["? − ? = ?"]}, {"k": "eq", "rows": ["45,312 − 34,806 = 10,506", "62,541 − 21,329 = 41,212"]}]}

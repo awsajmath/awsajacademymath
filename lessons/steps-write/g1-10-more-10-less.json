@@ -243,8 +243,9 @@
   "say": [
    "Put 2 cards together",
    "to make your number.",
-   "10 less: 47 · My number:",
-   "57 · 10 more: 67"
+   "10 less: 47",
+   "My number: 57",
+   "10 more: 67"
   ],
   "answer": "10 less: 47 · My number: 57 · 10 more: 67. 35, 37, 53, 73 and 75 also work.",
   "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["10 less: ? · My number: 57 · 10 more: ?"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["10 less: ? · My number: 57 · 10 more: ?"]}], [{"k": "own"}, {"k": "eq", "rows": ["10 less: 47 · My number: 57 · 10 more: ?"]}], {"k": "own"}, [{"k": "own"}, {"k": "eq", "rows": ["10 less: 47 · My number: 57 · 10 more: 67"]}]]}

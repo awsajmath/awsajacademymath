@@ -524,8 +524,9 @@
   "say": [
    "In the 4th quadrant,",
    "go right and then down.",
-   "The points are (1, −1), (1,",
-   "−2), (2,"
+   "The points are (1, −1),",
+   "(1, −2), (2, −1)",
+   "and (2, −2)."
   ],
   "answer": "(1, −1), (1, −2), (2, −1) and (2, −2). There are 4.",
   "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["The points are ?."]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["The points are ?."]}], [{"k": "own"}, {"k": "eq", "rows": ["The points are ?."]}], [{"k": "own"}, {"k": "eq", "rows": ["The points are ?."]}], [{"k": "own"}, {"k": "eq", "rows": ["The points are ?."]}]]}

@@ -150,7 +150,7 @@
    "say": "1 note of QR 1 is the same as 100 dh.",
    "ask": "How many dirhams is QR 5 and 50 dh?",
    "look_for": {
-    "right": "3 notes and 250 dh · 5 notes and 50 dh · 1 notes and 450 dh. Also 4 and 150 dh, or 2 and 350 dh.",
+    "right": "3 notes and 250 dh · 5 notes and 50 dh · 4 notes and 150 dh. Also 2 and 350 dh, or 1 and 450 dh.",
     "mistake": "Uses 4 notes and 50 dh. Forgets 100 dh."
    }
   },
@@ -159,7 +159,7 @@
    "say": "Let's check your answers.",
    "ask": "How many riyals is 250 dh?",
    "look_for": {
-    "right": "1: 600 dh · 2: 230 dh; QR 9 and 5 dh · 3: 3 notes and 250 dh · 5 notes and 50 dh · 1 notes and 450 dh. Also 4 and 150 dh, or 2 and 350 dh.",
+    "right": "1: 600 dh · 2: 230 dh; QR 9 and 5 dh · 3: 3 notes and 250 dh · 5 notes and 50 dh · 4 notes and 150 dh. Also 2 and 350 dh, or 1 and 450 dh.",
     "mistake": "Writes QR 253 for box 3: adds notes and dirhams."
    }
   },

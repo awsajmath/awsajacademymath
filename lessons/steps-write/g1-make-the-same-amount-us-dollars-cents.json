@@ -292,7 +292,7 @@
   "why": "2 coins of 5 dh are worth the same as 1 coin of 10 dh.",
   "say": [
    "Different coins can make the same amount.",
-   "25 + 10 = 35 dh"
+   "25 + 5 + 5 = 35 dh"
   ],
   "answer": "25 + 10 = 35 dh · 25 + 5 + 5 = 35 dh · 10 + 10 + 10 + 5 = 35 dh. You do not have to use every kind of coin.",
   "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["? = 35 dh"]}]], "write": [{"k": "eq", "rows": ["? = 35 dh"]}, {"k": "eq", "rows": ["25 + 10 = 35 dh"]}, {"k": "eq", "rows": ["25 + 10 = 35 dh"]}, {"k": "eq", "rows": ["25 + 10 = 35 dh", "25 + 5 + 5 = 35 dh", "10 + 10 + 10 + 5 = 35 dh"]}]}

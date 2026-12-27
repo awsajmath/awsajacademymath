@@ -496,8 +496,8 @@
   "why": "Half an inch is halfway between 2 inch marks.",
   "say": [
    "Line B ends halfway between 2 numbers.",
-   "A = 2 inches B",
-   "= 2 1/2 inches"
+   "A = 2 inches",
+   "B = 2 1/2 inches"
   ],
   "answer": "A = 2 inches B = 2 1/2 inches. Check both lines with a ruler.",
   "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["A = 2 inches B = 2 ?/2 inches"]}]]], "write": [[{"k": "own", "marks": [["line", 150, 80, 422, 80, "r"], ["line", 150, 69, 150, 91, "k"], ["line", 422, 69, 422, 91, "k"], ["t", 122, 80, "A", "k", 30], ["t", 286.0, 54, "2 inches", "k", 25]]}, {"k": "eq", "rows": ["A = 2 inches B = 2 ?/2 inches"]}], [{"k": "own", "marks": [["line", 150, 80, 422, 80, "r"], ["line", 150, 69, 150, 91, "k"], ["line", 422, 69, 422, 91, "k"], ["t", 122, 80, "A", "k", 30], ["t", 286.0, 54, "2 inches", "k", 25], ["t", 122, 178, "B", "k", 30], ["t", 286, 152, "2 inches", "k", 30], ["path", "M150 178H422M150 167V189M422 167V189", "b"]]}, {"k": "eq", "rows": ["A = 2 inches B = 2 ?/2 inches"]}], [{"k": "own", "marks": [["line", 150, 80, 422, 80, "r"], ["line", 150, 69, 150, 91, "k"], ["line", 422, 69, 422, 91, "k"], ["t", 122, 80, "A", "k", 30], ["t", 286.0, 54, "2 inches", "k", 25], ["line", 150, 178, 490.0, 178, "b"], ["line", 150, 167, 150, 189, "k"], ["line", 490.0, 167, 490.0, 189, "k"], ["t", 122, 178, "B", "k", 30], ["t", 286, 152, "2 inches", "k", 30], ["t", 462, 146, "½ inch", "k", 30], ["line", 422, 178, 490, 178, "o"]]}, {"k": "eq", "rows": ["A = 2 inches B = 2 ?/2 inches"]}], [{"k": "own", "marks": [["line", 150, 80, 422, 80, "r"], ["line", 150, 69, 150, 91, "k"], ["line", 422, 69, 422, 91, "k"], ["t", 122, 80, "A", "k", 30], ["t", 286.0, 54, "2 inches", "k", 25], ["line", 150, 178, 490.0, 178, "b"], ["line", 150, 167, 150, 189, "k"], ["line", 490.0, 167, 490.0, 189, "k"], ["t", 122, 178, "B", "k", 30], ["t", 320.0, 152, "2½ inches", "k", 25]]}, {"k": "eq", "rows": ["A = 2 inches B = 2 1/2 inches"]}]]}

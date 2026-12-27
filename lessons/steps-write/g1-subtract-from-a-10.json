@@ -343,7 +343,7 @@
   "say": [
    "Use a bond to 10:",
    "10 − 3 = 7.",
-   "20 − 3 = 17"
+   "50 − 3 = 47"
   ],
   "answer": "20 − 3 = 17 · 50 − 3 = 47 · 80 − 3 = 77. 60 − 3 = 57 also works.",
   "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["? − 3 = ?"]}]], "write": [{"k": "eq", "rows": ["? − 3 = ?"]}, {"k": "eq", "rows": ["? − 3 = ?"]}, {"k": "eq", "rows": ["? − 3 = ?"]}, {"k": "eq", "rows": ["20 − 3 = 17", "50 − 3 = 47", "80 − 3 = 77"]}]}

@@ -435,7 +435,7 @@
   "why": "An exchange does not change the number.",
   "say": [
    "1 thousand is 10 hundreds.",
-   "3 thousands and 5 hundreds"
+   "2 thousands and 15 hundreds"
   ],
   "answer": "3 thousands and 5 hundreds · 2 thousands and 15 hundreds · 1 thousand and 25 hundreds. Also 0 thousands and 35 hundreds. There are 4 ways.",
   "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["3 thousands and 5 hundreds"]}]], "write": [{"k": "eq", "rows": ["3 thousands and 5 hundreds"]}, {"k": "eq", "rows": ["3 thousands and 5 hundreds"]}, {"k": "eq", "rows": ["3 thousands and 5 hundreds"]}, {"k": "eq", "rows": ["3 thousands and 5 hundreds", "2 thousands and 15 hundreds", "1 thousand and 25 hundreds"]}]}

@@ -408,8 +408,8 @@
   "say": [
    "312 is closer",
    "to 300 than to 400.",
-   "312 + 195 Estimate:",
-   "300 + 200 = 500"
+   "312 + 195",
+   "Estimate: 300 + 200 = 500"
   ],
   "answer": "312 + 195 Estimate: 300 + 200 = 500 · 289 + 230 Estimate: 300 + 200 = 500. Use 251 to 349, then 151 to 249.",
   "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["312 + ? Estimate: 300 + 200 = 500"]}]], "write": [{"k": "eq", "rows": ["312 + ? Estimate: 300 + 200 = 500"]}, {"k": "eq", "rows": ["312 + 195 Estimate: 300 + 200 = 500"]}, {"k": "eq", "rows": ["312 + 195 Estimate: 300 + 200 = 500"]}, {"k": "eq", "rows": ["312 + 195 Estimate: 300 + 200 = 500", "289 + 230 Estimate: 300 + 200 = 500"]}]}
@@ -426,8 +426,8 @@
   "say": [
    "96 is close to 100.",
    "198 is close to 200.",
-   "96 + 198 Estimate:",
-   "100 + 200 = 300"
+   "96 + 198",
+   "Estimate: 100 + 200 = 300"
   ],
   "answer": "96 + 198 Estimate: 100 + 200 = 300 · 198 + 304 Estimate: 200 + 300 = 500 · 96 + 489 Estimate: 100 + 500 = 600. Also 96 + 304. Not 489 with 198 or 304.",
   "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["96 + ? Estimate: 100 + ? = ?"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["96 + ? Estimate: 100 + ? = ?"]}], [{"k": "own"}, {"k": "eq", "rows": ["96 + 198 Estimate: 100 + 200 = ?"]}], {"k": "own"}, [{"k": "own"}, {"k": "eq", "rows": ["96 + 198 Estimate: 100 + 200 = 300", "198 + 304 Estimate: 200 + 300 = 500", "96 + 489 Estimate: 100 + 500 = 600"]}]]}

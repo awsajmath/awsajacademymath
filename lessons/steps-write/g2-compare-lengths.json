@@ -347,8 +347,8 @@
   "say": [
    "90 mm is 9 cm,",
    "so it is the shortest.",
-   "90 mm < 12",
-   "cm < 150 cm"
+   "90 mm < 12 cm",
+   "< 150 cm"
   ],
   "answer": "90 mm < 12 cm < 150 cm · 12 cm < 130 mm < 2 m. In order: 90 mm, 12 cm, 130 mm, 150 cm, 2 m.",
   "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, [{"k": "own"}, {"k": "eq", "rows": ["90 mm < 12 cm < 150 cm", "12 cm < 130 mm < 2 m"]}]]}
@@ -416,8 +416,8 @@
   "say": [
    "6 cm is 60 mm.",
    "7 cm is 70 mm.",
-   "6 cm < 61",
-   "mm < 7 cm"
+   "6 cm < 64 mm",
+   "< 7 cm"
   ],
   "answer": "6 cm < 61 mm < 7 cm · 6 cm < 64 mm < 7 cm · 6 cm < 68 mm < 7 cm. Any whole number from 61 to 69.",
   "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["6 cm < ? mm < 7 cm"]}]], "write": [{"k": "eq", "rows": ["6 cm < ? mm < 7 cm"]}, {"k": "eq", "rows": ["6 cm < ? mm < 7 cm"]}, {"k": "eq", "rows": ["6 cm < ? mm < 7 cm"]}, {"k": "eq", "rows": ["6 cm < 61 mm < 7 cm", "6 cm < 64 mm < 7 cm", "6 cm < 68 mm < 7 cm"]}]}
