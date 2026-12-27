@@ -1,0 +1,14 @@
+// helprun(p,log): opens every "Show me this page" and "How do I..." of the area on the screen and follows it to the end, pressing each lit button.
+// Logs per step: found (a part is lit), what is lit, cover % (the card over the lit part), off (card or light outside the screen).
+exports.helprun=async(p,log,reset,tag,shot)=>{
+ const areas=await p.evaluate(async()=>{for(let i=0;i<20&&!window.AwsajHelpWords;i++){const b=document.querySelector('[data-help]');if(i==0&&window.AwsajHelp&&AwsajHelp.open)AwsajHelp.open();await new Promise(r=>setTimeout(r,200))}window.AwsajHelp&&AwsajHelp.close();const h=document.querySelector('.ah-menu,.ah-box,[class^=ah-]');await AwsajHelp.words(()=>{});await new Promise(r=>setTimeout(r,300));const o=AwsajHelp.here?AwsajHelp.here():[];return {o:o.map(i=>{const a=(AwsajHelpWords.AREAS||[]).find(x=>x.id==i)||{};return [i,(a.see||[]).length,(a.jobs||[]).map(j=>j[0])]}),menu:h?h.innerText.replace(/\s+/g,' ').slice(0,300):''}});
+ log('##',tag,JSON.stringify(areas));if(!areas.o.length)return;const [id,see,jobs]=areas.o[0];
+ for(const [kind,n] of [['show',0],...jobs.map((_,i)=>['job',i])]){await reset();
+  await p.evaluate(([k,id,n])=>k=='show'?AwsajHelp.show(id):AwsajHelp.job(id,n),[kind,id,n]);await p.waitForTimeout(400);const bad=[];let k=0,ends='';
+  for(;k<14;k++){await p.waitForTimeout(450);const s=await p.evaluate(()=>{const b=document.querySelector('[data-found]'),c=document.querySelector('.ah-card'),h=document.querySelector('.ah-hole');if(!c)return null;const f=c.closest('[data-found]'),r=c.getBoundingClientRect(),q=h.hidden?null:h.getBoundingClientRect();let cov=0;if(q){const w=Math.min(r.right,q.right)-Math.max(r.left,q.left),t=Math.min(r.bottom,q.bottom)-Math.max(r.top,q.top);cov=w>0&&t>0?Math.round(100*w*t/(q.width*q.height)):0}const x=q&&document.elementsFromPoint(q.x+q.width/2,q.y+q.height/2).find(e=>!e.closest('[data-found]'));return {t:c.innerText.replace(/\s+/g,' ').replace(/ ‹ Back.*/,'').slice(0,170),found:f&&f.dataset.found==1,lit:x?(x.closest('button,a')||x).innerText?.replace(/\s+/g,' ').slice(0,40):'',cov,off:r.x<0||r.y<0||r.right>innerWidth+1||r.bottom>innerHeight+1||!!q&&(q.top>innerHeight-10||q.bottom<10),press:!!c.querySelector('.ah-try:not([hidden])'),q:q&&[q.x+q.width/2,q.y+q.height/2]}});
+   if(!s){ends='closed';break}
+   if(!s.found||s.cov>25||s.off||process.env.ALL)bad.push(`  ${k+1} ${s.found?'':'NOT FOUND '}${s.cov>25?'COVER '+s.cov+'% ':''}${s.off?'OFF ':''}[${s.lit}] ${s.t}`);
+   if(shot&&(!s.found||s.cov>25||s.off))await shot(`${tag}-${kind}${n}-${k+1}`);
+   if(s.press&&s.q){await p.mouse.click(...s.q);await p.waitForTimeout(700)}else await p.evaluate(()=>document.querySelector('.ah-card [data-ah=next]')?.click()).catch(()=>{});}
+  log(` ${id} ${kind}${n} ${kind=='job'?jobs[n]:''}: ${k} steps ${ends} ${p.url().slice(21)}`+(bad.length?'\n'+bad.join('\n'):' OK'));
+ }};

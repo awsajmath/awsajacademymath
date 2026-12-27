@@ -1,0 +1,17 @@
+# Lead's notes for the report
+- Slides PK-G1 3.3 to 3.9; G4-5 3.3 to 3.9. Pathway PK-G1 2.7 to 3.3; G4-5 2.7 to 3.7. Join with G2-3 when in.
+- Part 5 file scores: see relay, copied in each findings file.
+- Drop 26-04c-29 (Help over Back): false alarm from our sped-up picture tool.
+- Class echo code: use 85 lessons, 483 slides, "a script count of every echo line" (thread 3 opened 61).
+- Count once: 26-04a-03 = 26-04c-03; 26-02a-10 = 26-02c-01; 26-03-12 = 01-20; 26-11-02 waits for the Steps thread.
+- Lowered by lead: 01-15 small, 26-04c-15 medium.
+- Run helpers/join_challenge.py again when G2-3 is in.
+- "This week opens September" 26-02a-01: must be fixed before 21 March.
+- Early card shown to the owner 21:20 Qatar: fix wrong keys and blank board questions now?
+- SERIOUS, first in the report: Talk first box covers the problem on We Do 1 (643 of 722 lessons G1-5; 38 of 39 PK-K). Confirmed by the lead in a normal browser setting at 1366 and 1920 (3 lessons), plus 6 whole lessons read with the "I can" line on: only Talk first breaks, the other slides fit. So lesson scores stand except Visual and F33.
+- Limit to state: most lesson pictures were read without the "I can" line that teachers see (test browser hides it). Tools now add stems=auto.
+- Why the tests missed it: they run without the line. Recommendation: tests must run with teacher defaults.
+- 26-11-02 = 26-05-01: 102 lessons, 204 slides. Count once. Echo code: 112 lessons have a sign in the echo (thread 4), use "about 85 to 112 lessons, by method".
+- the owner chose 22:53 Qatar: fix wrong keys and blank questions now (own thread). Talk first card open in the G2-3 thread.
+- Qatar stays 4: Arabic numbers right 60 of 60, but 51 story problems in G2-3 have no sound, no Arabic reader yet.
+- One cause behind 102 + 185 + 155 + 5: the 25 Dec star swap changed slides but not their copies. Large idea "one key for each problem" is top 1.
