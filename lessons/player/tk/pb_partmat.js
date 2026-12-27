@@ -68,7 +68,7 @@
   const CIRC = s => LAY(s).C;
   // the center of a circle's number box: under its circle (the whole on top: beside it; a wide room: the parts' too)
   const boxAt = (s, c) => LAY(s).box[c];
-  const noun = (s, n) => s.kind === 'ten' ? (n === 1 ? 'piece' : 'pieces') : s.kind === 'counter' ? (n === 1 ? 'counter' : 'counters') : (n === 1 ? s.kind : s.kind + 's');
+  const noun = (s, n) => s.kind === 'ten' ? (n === 1 ? 'piece' : 'pieces') : s.kind === 'counter' ? (n === 1 ? 'counter' : 'counters') : window.AwsajP1 ? window.AwsajP1.kindWord(s.kind, n) : (n === 1 ? s.kind : s.kind + 's');
   // where each piece sits: tens rods first, then ones / counters in rows of five, centred in its circle
   function place(s) {
     const pos = {};
@@ -280,7 +280,7 @@
       if (!Number.isFinite(w) || w < 0) w = a + b;
       if (a + b !== w) { if (w >= a) b = w - a; else w = a + b; }
       let note = ''; if (w > 99) { note = 'Too big for this tool: ' + fmt(w); w = 6; a = 5; b = 1; }
-      const kind = cfg.kind === 'ten' || w > 30 ? 'ten' : PB.kindOf(cfg.kind || 'counter');
+      const kind = cfg.kind === 'ten' || w > 30 ? 'ten' : PB.slideKind(cfg.kind, w) || PB.kindOf(cfg.kind || 'counter');
       const pc = []; let id = 0;
       [[a, 1], [b, 2]].forEach(([n, t]) => {
         if (kind === 'ten') { for (let i = 0; i < Math.floor(n / 10); i++) pc.push({ id: id++, v: 10, t }); for (let i = 0; i < n % 10; i++) pc.push({ id: id++, v: 1, t }); }

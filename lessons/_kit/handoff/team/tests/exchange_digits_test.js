@@ -5,6 +5,7 @@
 // 2. Column multiplication: after Show answer the small digits (data-ex) are there, none is taken away by the filled boxes.
 // 3. Slides whose picture gave the answer early: the answer's part of the picture comes with Show answer and goes with Hide.
 'use strict';
+require('./teacher_view.js');
 const PW = ['/opt/node22/lib/node_modules/playwright', '/opt/node-tools/node_modules/playwright', 'playwright'].find(p => { try { require.resolve(p); return true; } catch (e) { return false; } });
 const { chromium } = require(PW), fs = require('fs'), path = require('path'), PORT = process.argv[2] || 8123, L = path.join(__dirname, '../../../..');
 let pass = 0, fail = 0; const ok = (c, m) => { if (c) pass++; else { fail++; console.log('FAIL', m); } };
