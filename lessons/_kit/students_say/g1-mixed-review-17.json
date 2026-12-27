@@ -1,0 +1,13 @@
+{
+ "slug": "g1-mixed-review-17",
+ "scripts": {
+  "487d59e095": "50 is in the middle. / The arrow is before 50. | The number is [25].",
+  "e5f379de21": "5 and 3 is 8. / Now they are tens. | The answer is [80].",
+  "b557b2dd11": "We need 4 equal parts. / 3 parts are colored. | The answer is shape [B].",
+  "ce54861494": "Look at the ones. / 1 and 6 is 7. | The answer is [77].",
+  "53eb673229": "Look at the ones. / 9 take away 7 is 2. | The answer is [52].",
+  "d4d955dc26": "4 equal parts. / 3 parts are colored. | The fraction is [3/4].",
+  "f603bcebe8": "9 take away 5 is 4. / Now they are tens. | The answer is [40].",
+  "4836736837": "50 is in the middle. / The arrow is after 50. | The number is [71]."
+ }
+}

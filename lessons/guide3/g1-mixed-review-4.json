@@ -1,0 +1,95 @@
+{
+ "slug": "g1-mixed-review-4",
+ "slides": [
+  {
+   "n": 1,
+   "say": "Today we solve 8 new problems from 4 old lessons.",
+   "ask": "What do we do first with a new problem?",
+   "look_for": {
+    "right": "We read it and say what we need to find.",
+    "mistake": "Adds the numbers before reading."
+   }
+  },
+  {
+   "n": 2,
+   "say": "We need to find how many fingers.",
+   "ask": "How many fingers are on 1 hand?",
+   "look_for": {
+    "right": "35",
+    "mistake": "Counts the hands: 7."
+   }
+  },
+  {
+   "n": 3,
+   "say": "We need to find 13 − 5.",
+   "ask": "How many do we take away to get to 10?",
+   "look_for": {
+    "right": "8",
+    "mistake": "Stops at 10: takes away only 3."
+   }
+  },
+  {
+   "n": 4,
+   "say": "We need to find the shape with equal parts.",
+   "ask": "Are all the parts the same size?",
+   "look_for": {
+    "right": "B",
+    "mistake": "Picks A: it has 2 parts, but 1 part is bigger."
+   }
+  },
+  {
+   "n": 5,
+   "say": "We need to find how long the ribbon is.",
+   "ask": "Where do we start to count?",
+   "look_for": {
+    "right": "9 cubes",
+    "mistake": "Counts the first cube 2 times: 10."
+   }
+  },
+  {
+   "n": 6,
+   "say": "We need to find how many frogs are left.",
+   "ask": "How many do we take away to get to 10?",
+   "look_for": {
+    "right": "6 frogs",
+    "mistake": "Stops at 10: takes away only 5."
+   }
+  },
+  {
+   "n": 7,
+   "say": "We need to find how long the brush is.",
+   "ask": "Do the clips have gaps?",
+   "look_for": {
+    "right": "5 paper clips",
+    "mistake": "Starts to count at 0: 4."
+   }
+  },
+  {
+   "n": 8,
+   "say": "We need to find the 2 missing numbers.",
+   "ask": "How much more is 37 than 27?",
+   "look_for": {
+    "right": "47 and 67",
+    "mistake": "Counts in 1s: 27, 37, 38."
+   }
+  },
+  {
+   "n": 9,
+   "say": "We need to find how many equal parts there are.",
+   "ask": "Are the parts the same size?",
+   "look_for": {
+    "right": "6 parts",
+    "mistake": "Counts the lines: 3."
+   }
+  },
+  {
+   "n": 10,
+   "say": "Check your work and fix 1 problem with a colored pen.",
+   "ask": "Which problem was hard for you?",
+   "look_for": {
+    "right": "5: 6 frogs · 6: 5 paper clips · 7: 47 and 67 · 8: 6 parts",
+    "mistake": "Misses 2 problems from the same old lesson: teach that lesson again."
+   }
+  }
+ ]
+}

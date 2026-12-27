@@ -54,7 +54,8 @@
   function before() {
     const Q = window.AwsajSeq, S = Q && Q.ready && Q.seq(); if (!S) return null;
     const me = Q.href(S.cur).split('?')[0];
-    for (let j = S.cur - 1; j >= 0; j--) { const x = S.items[j].it; if (x.k !== 'l' || x.o) continue;
+    for (let j = S.cur - 1; j >= 0; j--) { const x = S.items[j].it; if (x.k === 'l' && /-mixed-review-\d+\//.test(Q.href(j) || '')) return null;      // yesterday was a mixed review day: no homework
+      if (x.k !== 'l' || x.o) continue;
       const u = Q.href(j); if (u && u.split('?')[0] !== me) return { u, title: (Q._L[x.l] || [])[1] || '' }; }
     return null;
   }

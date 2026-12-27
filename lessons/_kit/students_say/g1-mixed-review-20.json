@@ -1,0 +1,13 @@
+{
+ "slug": "g1-mixed-review-20",
+ "scripts": {
+  "adb4303eac": "Count the tens. / Count the ones. | [4] tens and [6] ones.",
+  "5ce7357e04": "Make 10 first. / 8 + 2 = [10]. | 10 and [3] more is [13].",
+  "08beed8c14": "Start at 1 side. / Go around. Count each one. | It has [6] sides.",
+  "e71129743e": "Half means 2 equal parts. / 1 part is shaded. | Circle [B].",
+  "16e9f465d3": "Count the sides. / We want 4 sides. | Circle [C].",
+  "e3982a9ee5": "There are 2 equal parts. / 1 part is shaded. | It is [1/2].",
+  "5afce45d29": "The whole is 82. / One part is 80. | The other part is [2].",
+  "6bab515634": "Make 10 first. / 6 + 4 = [10]. | 10 and [3] more is [13]."
+ }
+}

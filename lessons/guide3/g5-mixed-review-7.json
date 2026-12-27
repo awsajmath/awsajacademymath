@@ -1,0 +1,95 @@
+{
+ "slug": "g5-mixed-review-7",
+ "slides": [
+  {
+   "n": 1,
+   "say": "Today we solve 8 new problems from 4 old lessons.",
+   "ask": "What do we do first with a new problem?",
+   "look_for": {
+    "right": "We read it and say what we need to find.",
+    "mistake": "Adds the numbers before reading."
+   }
+  },
+  {
+   "n": 2,
+   "say": "We need to find 64 × 99.",
+   "ask": "Which easy number is close to 99?",
+   "look_for": {
+    "right": "6,336",
+    "mistake": "Takes away 1, not 64: writes 6,399."
+   }
+  },
+  {
+   "n": 3,
+   "say": "We need to find 3/5 of 45.",
+   "ask": "How many equal parts are there?",
+   "look_for": {
+    "right": "27",
+    "mistake": "Stops at 1 part: writes 9."
+   }
+  },
+  {
+   "n": 4,
+   "say": "We need to find how many cubes are in the solid.",
+   "ask": "Which cubes can we not see?",
+   "look_for": {
+    "right": "36 cubic cm",
+    "mistake": "Counts only the cubes we can see."
+   }
+  },
+  {
+   "n": 5,
+   "say": "We need to find 9.34 − 4.58.",
+   "ask": "What do we line up?",
+   "look_for": {
+    "right": "4.76",
+    "mistake": "Forgets the exchanged 1."
+   }
+  },
+  {
+   "n": 6,
+   "say": "We need to find how many cubes are in the solid.",
+   "ask": "Which cubes can we not see?",
+   "look_for": {
+    "right": "14 cubic cm",
+    "mistake": "Counts only the cubes we can see."
+   }
+  },
+  {
+   "n": 7,
+   "say": "We need to find how much farther Sara runs.",
+   "ask": "Do we put together or take away?",
+   "look_for": {
+    "right": "4.7 km",
+    "mistake": "Forgets the exchanged 1."
+   }
+  },
+  {
+   "n": 8,
+   "say": "We need to find how much the children pay.",
+   "ask": "Which easy number is close to 29?",
+   "look_for": {
+    "right": "QR 1,015",
+    "mistake": "Takes away 1, not 35: writes 1,049."
+   }
+  },
+  {
+   "n": 9,
+   "say": "We need to find how many girls are on the bus.",
+   "ask": "How many equal parts are there?",
+   "look_for": {
+    "right": "45 girls",
+    "mistake": "Stops at 1 part: writes 9."
+   }
+  },
+  {
+   "n": 10,
+   "say": "Check your work and fix 1 problem with a colored pen.",
+   "ask": "Which problem was hard for you?",
+   "look_for": {
+    "right": "5: 14 cubic cm · 6: 4.7 km · 7: QR 1,015 · 8: 45 girls",
+    "mistake": "Misses 2 problems from the same old lesson: teach that lesson again."
+   }
+  }
+ ]
+}

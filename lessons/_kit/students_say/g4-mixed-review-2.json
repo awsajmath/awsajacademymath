@@ -1,0 +1,13 @@
+{
+ "slug": "g4-mixed-review-2",
+ "scripts": {
+  "7cff5a4243": "Multiply by the ones. / Then multiply by the tens. | The answer is [1,118].",
+  "1271f04f2e": "Look at the shaded parts. / The longer part is greater. | [2/3] is greater than [5/12].",
+  "4eef5aa75d": "A straight line is 180°. / Take away what we know. | Angle a is [115]°.",
+  "c02b50e4e5": "Find the 2 ends. / Is it past halfway? | 638,415 rounds to [640,000].",
+  "f26b07dc66": "A straight line is 180°. / Take away what we know. | Angle a is [55]°.",
+  "a101c62000": "Find the 2 ends. / Is it past halfway? | 452,700 rounds to [500,000].",
+  "daf3456df7": "Multiply by the ones. / Then multiply by the tens. | There are [918] chairs.",
+  "b5911a8440": "Look at the shaded parts. / The longer part is greater. | [Sara] reads more."
+ }
+}

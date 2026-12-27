@@ -1,0 +1,95 @@
+{
+ "slug": "g1-mixed-review-28",
+ "slides": [
+  {
+   "n": 1,
+   "say": "Today we solve 8 new problems from 4 old lessons.",
+   "ask": "What do we do first with a new problem?",
+   "look_for": {
+    "right": "We read it and say what we need to find.",
+    "mistake": "Adds the numbers before reading."
+   }
+  },
+  {
+   "n": 2,
+   "say": "We need to find 10 more than 26.",
+   "ask": "Do the tens change or the ones?",
+   "look_for": {
+    "right": "36",
+    "mistake": "Writes 27: changes the ones."
+   }
+  },
+  {
+   "n": 3,
+   "say": "We need to find 6 + 3.",
+   "ask": "Where do we start?",
+   "look_for": {
+    "right": "9",
+    "mistake": "Writes 8: counts 6 as the first jump."
+   }
+  },
+  {
+   "n": 4,
+   "say": "We need to find the part that is shaded.",
+   "ask": "How many equal parts are there?",
+   "look_for": {
+    "right": "1 of 4 equal parts",
+    "mistake": "Writes 1 of 3: does not count the shaded part."
+   }
+  },
+  {
+   "n": 5,
+   "say": "We need to find how long the crayon is.",
+   "ask": "Where does the crayon end?",
+   "look_for": {
+    "right": "10 cubes",
+    "mistake": "Writes 9: misses the first one."
+   }
+  },
+  {
+   "n": 6,
+   "say": "We need to find the shape cut into fourths.",
+   "ask": "How many equal parts are fourths?",
+   "look_for": {
+    "right": "B",
+    "mistake": "Picks C: 4 parts, but they are not equal."
+   }
+  },
+  {
+   "n": 7,
+   "say": "We need to find 10 less than 58.",
+   "ask": "Do the tens change or the ones?",
+   "look_for": {
+    "right": "48",
+    "mistake": "Writes 57: changes the ones."
+   }
+  },
+  {
+   "n": 8,
+   "say": "We need to find how long the ribbon is.",
+   "ask": "Where does the ribbon end?",
+   "look_for": {
+    "right": "8 cubes",
+    "mistake": "Writes 11: counts all the cubes."
+   }
+  },
+  {
+   "n": 9,
+   "say": "We need to find 4 + 3.",
+   "ask": "Where do we start?",
+   "look_for": {
+    "right": "7",
+    "mistake": "Writes 6: counts 4 as the first jump."
+   }
+  },
+  {
+   "n": 10,
+   "say": "Check your work and fix 1 problem with a colored pen.",
+   "ask": "Which problem was hard for you?",
+   "look_for": {
+    "right": "5: B · 6: 48 · 7: 8 cubes · 8: 7",
+    "mistake": "Misses 2 problems from the same old lesson: teach that lesson again."
+   }
+  }
+ ]
+}

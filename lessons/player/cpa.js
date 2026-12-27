@@ -138,8 +138,10 @@
      gets its own Make it and See it pictures (pic hook) as the types are built. */
   const TAG = { make: ['MAKE IT', 'hands-on'], see: ['SEE IT', 'picture'], write: ['WRITE IT', 'numbers'], know: ['KNOW IT', 'say it'] };
   const tagH = k => `<span class="cpa-tag cpa-t-${k}"><b>${TAG[k][0]}</b><i>${TAG[k][1]}</i></span>`;
+  // a mixed review day (LESSON.review): the picture of each written step was made for that problem, so it wins over the type's own
+  const rvKeep = el => { const G = window.AwsajGaps, K = (window.LESSON || {}).review && G && G.data && (G.data(el) || {}).keep; return !!K && K.some(k => k && typeof k === 'object'); };
   function pre(el) {
-    const c = ON ? forProblem(el) : null; if (!c || c.mode === 'pill') {   // an exit ticket: Write it only. One with its own pictures (first, steps-write) keeps them beside the written steps
+    const c = ON ? forProblem(el) : null; if (!c || c.mode === 'pill' || rvKeep(el) && window.AwsajCPATypes && !window.AwsajCPATypes.forProblem(el, { mode: c.mode, grade: c.grade, card: { tp: c.tp, make: c.make, see: c.see } })) {   // an exit ticket: Write it only. One with its own pictures (first, steps-write) keeps them beside the written steps
       const G = window.AwsajGaps, kp = G && G.data && (G.data(el) || {}).keep;
       if (kp) { const t = window.AwsajCPATypes ? window.AwsajCPATypes.forProblem(el, {}) : null, f = s => x => ({ stage: s, text: x.text, pic: x.pic, fall: x.fall, write: x.write, always: x.always }), see = t ? t.see.map(f('see')) : [];
         if (!see.some(x => x.pic)) see.push({ stage: 'see', text: '', pic: () => '' }); keepList(el, t ? t.make.map(f('make')) : [], see, t && t.type); return { lines: [], fold: [], hold: see, mode: 'pill', type: t && t.type }; }
@@ -163,7 +165,7 @@
   function keepList(el, make, see, type) {
     const G = window.AwsajGaps, d = G && G.data ? G.data(el) : null, K = d && d.keep; if (!d) return;
     // the problem's own pictures (type gaps-g4-g5) have none for the written steps, or an assessment question with its own numbers has its own: these win
-    const win = K && K.length === (d.steps || []).length && (type === 'gaps-g4-g5' ? !(d.pic && (d.pic.write || d.pic.w)) : ownAsk(el) && K.some(k => k && typeof k === 'object')); if (!win && see.some(x => x.always === 'all')) return;
+    const win = K && K.length === (d.steps || []).length && (type === 'gaps-g4-g5' ? !(d.pic && (d.pic.write || d.pic.w)) : rvKeep(el) || ownAsk(el) && K.some(k => k && typeof k === 'object')); if (!win && see.some(x => x.always === 'all')) return;
     const own = k => { const f = G.steps([['', k]])[0].pic; return () => { if (G.card) G.card(el); return f(); }; };
     [[make, d.makePics], [see, d.seePics]].forEach(([L, P]) => { if (P && P.length === L.length) L.forEach((x, i) => { if (P[i] !== -1) x.pic = own(P[i]); }); });   // its own pictures for the Make it / See it steps (one spec per step, -1: the type's own)
     if (!K) return;

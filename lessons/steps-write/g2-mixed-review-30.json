@@ -1,0 +1,490 @@
+{
+ "wedo-0": {
+  "goal": "We find: 426 + 300.",
+  "steps": [
+   "300 is 3 hundreds. Look at the hundreds in 426: 4.",
+   "4 hundreds + 3 hundreds = 7 hundreds.",
+   "The other digits stay the same. 426 + 300 = 726."
+  ],
+  "why": "We add hundreds, so only the hundreds digit changes.",
+  "say": [
+   "300 is 3 hundreds.",
+   "Add the hundreds: 7 hundreds.",
+   "426 + 300 = 726."
+  ],
+  "answer": "426 + 300 = 726.",
+  "keep": [
+   {
+    "k": "pv",
+    "cols": "H T O",
+    "rows": [
+     "426"
+    ],
+    "hl": [
+     "H"
+    ]
+   },
+   {
+    "k": "pv",
+    "cols": "H T O",
+    "rows": [
+     "426",
+     "726"
+    ],
+    "hl": [
+     "H"
+    ]
+   },
+   {
+    "k": "eq",
+    "rows": [
+     "426 + 300 = [726]"
+    ]
+   }
+  ]
+ },
+ "wedo-1": {
+  "asks": {"n": 3, "0": "How many equal parts make the whole?"},
+  "goal": "We find: how many more fourths make 1 whole.",
+  "steps": [
+   "The bar has 4 equal parts. Each part is 1 fourth.",
+   "1 fourth is shaded. 3 parts are not shaded.",
+   "3 more fourths make 1 whole."
+  ],
+  "why": "4 fourths make 1 whole.",
+  "say": [
+   "4 fourths make 1 whole.",
+   "1 fourth is shaded.",
+   "3 more fourths make 1 whole."
+  ],
+  "answer": "3 more fourths make 1 whole.",
+  "keep": [
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "4 fourths = 1 whole"
+     ]
+    }
+   ],
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "[3] parts are not shaded"
+     ]
+    }
+   ],
+   {
+    "k": "pie",
+    "pies": [
+     {
+      "parts": [
+       [
+        1,
+        "",
+        "o"
+       ],
+       [
+        1,
+        "",
+        "g"
+       ],
+       [
+        1,
+        "",
+        "g"
+       ],
+       [
+        1,
+        "",
+        "g"
+       ]
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "wedo-2": {
+  "goal": "We find: how much longer Omar's rope is.",
+  "steps": [
+   "Look at the 2 bars: 64 and 38. The ? is the difference.",
+   "Find the difference, so subtract: 64 − 38.",
+   "64 − 38 = 26. Omar's rope is 26 cm longer."
+  ],
+  "why": "How much longer is the difference between the 2 bars.",
+  "say": [
+   "Compare the 2 bars.",
+   "Find the difference, so subtract.",
+   "The difference is 26 cm."
+  ],
+  "answer": "The difference is 26 cm.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   {
+    "k": "col",
+    "op": "−",
+    "rows": [
+     "64",
+     "38"
+    ],
+    "heads": true,
+    "hi": [
+     1
+    ],
+    "ans": "26",
+    "ex": {
+     "0": "14",
+     "1": "5"
+    }
+   },
+   {
+    "k": "bar",
+    "rows": [
+     {
+      "lab": "Omar",
+      "parts": [
+       [
+        64,
+        "64",
+        "b"
+       ]
+      ]
+     },
+     {
+      "lab": "Sara",
+      "parts": [
+       [
+        38,
+        "38",
+        "o"
+       ],
+       [
+        26,
+        "26",
+        "w",
+        "d"
+       ]
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "wedo-3": {
+  "goal": "We find: 28 + 6.",
+  "steps": [
+   "Start at 28. Jump 2 to the next ten: 30.",
+   "6 is 2 and 4. Jump 4 more: 30 + 4 = 34.",
+   "So 28 + 6 = 34."
+  ],
+  "why": "Stop at the ten first. Then do the rest.",
+  "say": [
+   "28 + 2 = 30.",
+   "30 + 4 = 34.",
+   "28 + 6 = 34."
+  ],
+  "answer": "28 + 6 = 34.",
+  "keep": [
+   {
+    "k": "line",
+    "lo": 28,
+    "hi": 34,
+    "step": 1,
+    "lab": [
+     28,
+     30
+    ],
+    "jumps": [
+     [
+      28,
+      30,
+      "+2"
+     ]
+    ]
+   },
+   {
+    "k": "line",
+    "lo": 28,
+    "hi": 34,
+    "step": 1,
+    "lab": [
+     28,
+     30,
+     34
+    ],
+    "jumps": [
+     [
+      28,
+      30,
+      "+2"
+     ],
+     [
+      30,
+      34,
+      "+4"
+     ]
+    ]
+   },
+   {
+    "k": "own",
+    "marks": [
+     [
+      "t",
+      618,
+      197.3,
+      "34",
+      "b",
+      29
+     ]
+    ]
+   }
+  ]
+ },
+ "youdo-0": {
+  "asks": {"n": 3, "0": "How many equal parts are there?"},
+  "goal": "We find: how many thirds are shaded.",
+  "steps": [
+   "The circle has 3 equal parts. Each part is 1 third.",
+   "Count the shaded parts: 1, 2.",
+   "2 thirds are shaded."
+  ],
+  "why": "3 thirds make 1 whole.",
+  "say": [
+   "3 equal parts are thirds.",
+   "Count the shaded parts.",
+   "2 thirds are shaded."
+  ],
+  "answer": "2 thirds are shaded.",
+  "keep": [
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "3 thirds = 1 whole"
+     ]
+    }
+   ],
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "2 parts are shaded"
+     ]
+    }
+   ],
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "[2] thirds"
+     ]
+    }
+   ]
+  ]
+ },
+ "youdo-1": {
+  "goal": "We find: 346 + 8.",
+  "steps": [
+   "Start at 346. Jump 4 to the next ten: 350.",
+   "8 is 4 and 4. Jump 4 more: 350 + 4 = 354.",
+   "So 346 + 8 = 354."
+  ],
+  "why": "Stop at the ten first. Then do the rest.",
+  "say": [
+   "346 + 4 = 350.",
+   "350 + 4 = 354.",
+   "346 + 8 = 354."
+  ],
+  "answer": "346 + 8 = 354.",
+  "keep": [
+   {
+    "k": "line",
+    "lo": 346,
+    "hi": 354,
+    "step": 1,
+    "lab": [
+     346,
+     350
+    ],
+    "jumps": [
+     [
+      346,
+      350,
+      "+4"
+     ]
+    ]
+   },
+   {
+    "k": "line",
+    "lo": 346,
+    "hi": 354,
+    "step": 1,
+    "lab": [
+     346,
+     350,
+     354
+    ],
+    "jumps": [
+     [
+      346,
+      350,
+      "+4"
+     ],
+     [
+      350,
+      354,
+      "+4"
+     ]
+    ]
+   },
+   {
+    "k": "own",
+    "marks": [
+     [
+      "t",
+      618,
+      197.3,
+      "354",
+      "b",
+      29
+     ]
+    ]
+   }
+  ]
+ },
+ "youdo-2": {
+  "goal": "We find: 850 − 400.",
+  "steps": [
+   "400 is 4 hundreds. Look at the hundreds in 850: 8.",
+   "8 hundreds − 4 hundreds = 4 hundreds.",
+   "The other digits stay the same. 850 − 400 = 450."
+  ],
+  "why": "We subtract hundreds, so only the hundreds digit changes.",
+  "say": [
+   "400 is 4 hundreds.",
+   "Subtract the hundreds: 4 hundreds.",
+   "850 − 400 = 450."
+  ],
+  "answer": "850 − 400 = 450.",
+  "keep": [
+   {
+    "k": "pv",
+    "cols": "H T O",
+    "rows": [
+     "850"
+    ],
+    "hl": [
+     "H"
+    ]
+   },
+   {
+    "k": "pv",
+    "cols": "H T O",
+    "rows": [
+     "850",
+     "450"
+    ],
+    "hl": [
+     "H"
+    ]
+   },
+   {
+    "k": "eq",
+    "rows": [
+     "850 − 400 = [450]"
+    ]
+   }
+  ]
+ },
+ "youdo-3": {
+  "goal": "We find: how long the white ribbon is.",
+  "steps": [
+   "The white ribbon is longer, so add: 42 + 19.",
+   "2 + 9 = 11 ones. Write 1. Exchange 10 ones for 1 ten. 4 + 1 + 1 = 6 tens.",
+   "42 + 19 = 61. The white ribbon is 61 cm."
+  ],
+  "why": "Longer means more, so we add.",
+  "say": [
+   "It is longer, so add.",
+   "Start with the ones.",
+   "The white ribbon is 61 cm."
+  ],
+  "answer": "The white ribbon is 61 cm.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   {
+    "k": "col",
+    "op": "+",
+    "rows": [
+     "42",
+     "19"
+    ],
+    "heads": true,
+    "hi": [
+     1
+    ],
+    "ans": "61",
+    "carry": {
+     "1": "1"
+    }
+   },
+   {
+    "k": "bar",
+    "rows": [
+     {
+      "lab": "white",
+      "parts": [
+       [
+        61,
+        "61",
+        "b"
+       ]
+      ]
+     },
+     {
+      "lab": "green",
+      "parts": [
+       [
+        42,
+        "42",
+        "o"
+       ],
+       [
+        19,
+        "19",
+        "w",
+        "d"
+       ]
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

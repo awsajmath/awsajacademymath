@@ -1,0 +1,13 @@
+{
+ "slug": "g5-mixed-review-4",
+ "scripts": {
+  "7b5b36aa73": "Multiply by the ones. / Then multiply by the tens. | The answer is [55,584].",
+  "d480718cd4": "Compare from the left. / Find the first different place. | [4.35] is greater than [4.305].",
+  "35e728b9c7": "1 whole has 5 parts. / 4 × 5 = [20]. | The answer is [20].",
+  "2e867fc0d5": "The total is 21. / Share by 3. | The mean is [7].",
+  "48e9eff8a5": "Write 3 decimal places. / Compare from the left. | The smallest is [0.805] kg.",
+  "a659d8f0c2": "The total is 56. / Share by 4. | The mean is [14] pages.",
+  "d3a6b298d2": "Multiply by the ones. / Then multiply by the tens. | It makes [45,600] toys.",
+  "f1306b96b5": "1 whole has 6 parts. / 3 × 6 = [18]. | The answer is [18] pieces."
+ }
+}

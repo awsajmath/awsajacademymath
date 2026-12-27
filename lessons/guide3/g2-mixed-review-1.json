@@ -1,0 +1,95 @@
+{
+ "slug": "g2-mixed-review-1",
+ "slides": [
+  {
+   "n": 1,
+   "say": "Today we solve 8 new problems from 4 old lessons.",
+   "ask": "What do we do first with a new problem?",
+   "look_for": {
+    "right": "We read it and say what we need to find.",
+    "mistake": "Adds the numbers before reading."
+   }
+  },
+  {
+   "n": 2,
+   "say": "We need to find the number in the picture.",
+   "ask": "What does each piece stand for?",
+   "look_for": {
+    "right": "351",
+    "mistake": "Writes the digits in the wrong order: 153."
+   }
+  },
+  {
+   "n": 3,
+   "say": "We need to find 347 + 235.",
+   "ask": "Which column do we add first?",
+   "look_for": {
+    "right": "582",
+    "mistake": "Forgets to add the exchanged 1."
+   }
+  },
+  {
+   "n": 4,
+   "say": "We need to find the number of sides and the name.",
+   "ask": "Where do you start to count?",
+   "look_for": {
+    "right": "5 sides; pentagon",
+    "mistake": "Says hexagon: does not count the sides."
+   }
+  },
+  {
+   "n": 5,
+   "say": "We need to find how much money there is.",
+   "ask": "Which ones are riyals?",
+   "look_for": {
+    "right": "6 riyals and 35 dirhams",
+    "mistake": "Adds notes and coins together: 6 + 35 = 41."
+   }
+  },
+  {
+   "n": 6,
+   "say": "We need to find all the shapes with 4 sides.",
+   "ask": "How many sides does each shape have?",
+   "look_for": {
+    "right": "B and D",
+    "mistake": "Circles only B: the other one looks different."
+   }
+  },
+  {
+   "n": 7,
+   "say": "We need to find how much money there is.",
+   "ask": "Which ones are riyals?",
+   "look_for": {
+    "right": "3 riyals and 56 dirhams",
+    "mistake": "Adds notes and coins together: 3 + 56 = 59."
+   }
+  },
+  {
+   "n": 8,
+   "say": "We need to find the number in the picture.",
+   "ask": "What does each piece stand for?",
+   "look_for": {
+    "right": "517",
+    "mistake": "Counts all the counters: 13."
+   }
+  },
+  {
+   "n": 9,
+   "say": "We need to find how many animals there are in all.",
+   "ask": "Do we put together or take away?",
+   "look_for": {
+    "right": "285 animals",
+    "mistake": "Forgets to add the exchanged 1."
+   }
+  },
+  {
+   "n": 10,
+   "say": "Check your work and fix 1 problem with a colored pen.",
+   "ask": "Which problem was hard for you?",
+   "look_for": {
+    "right": "5: B and D · 6: 3 riyals and 56 dirhams · 7: 517 · 8: 285 animals",
+    "mistake": "Misses 2 problems from the same old lesson: teach that lesson again."
+   }
+  }
+ ]
+}

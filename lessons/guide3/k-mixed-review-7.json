@@ -1,0 +1,95 @@
+{
+ "slug": "k-mixed-review-7",
+ "slides": [
+  {
+   "n": 1,
+   "say": "Today we solve 8 new problems from 4 old lessons.",
+   "ask": "What do we do first?",
+   "look_for": {
+    "right": "We read it and say what we need to find.",
+    "mistake": "Adds the numbers before reading."
+   }
+  },
+  {
+   "n": 2,
+   "say": "We need to find how many pens in all.",
+   "ask": "Do we put together or take away?",
+   "look_for": {
+    "right": "4 + 2 = 6",
+    "mistake": "Counts 1 group only: 4."
+   }
+  },
+  {
+   "n": 3,
+   "say": "We need to find how many cars there are now.",
+   "ask": "Do we get more or less?",
+   "look_for": {
+    "right": "6 cars",
+    "mistake": "Finds 1 more: 8."
+   }
+  },
+  {
+   "n": 4,
+   "say": "We need to find who has more.",
+   "ask": "How many are in a full ten frame?",
+   "look_for": {
+    "right": "Sara",
+    "mistake": "Looks only at the full ten frames."
+   }
+  },
+  {
+   "n": 5,
+   "say": "We need to find the shape that does not belong.",
+   "ask": "Which ones are the same?",
+   "look_for": {
+    "right": "C",
+    "mistake": "Looks at the colors."
+   }
+  },
+  {
+   "n": 6,
+   "say": "We need to find how many balloons there are now.",
+   "ask": "Do we get more or less?",
+   "look_for": {
+    "right": "9 balloons",
+    "mistake": "Finds 1 more: 11."
+   }
+  },
+  {
+   "n": 7,
+   "say": "We need to find the shape that does not belong.",
+   "ask": "Which ones are the same?",
+   "look_for": {
+    "right": "D",
+    "mistake": "Looks at the colors."
+   }
+  },
+  {
+   "n": 8,
+   "say": "We need to find how many dates in all.",
+   "ask": "Do we put together or take away?",
+   "look_for": {
+    "right": "8 + 2 = 10",
+    "mistake": "Counts 1 group only: 8."
+   }
+  },
+  {
+   "n": 9,
+   "say": "We need to find the sign between 19 and 14.",
+   "ask": "Which side has more?",
+   "look_for": {
+    "right": "19 > 14",
+    "mistake": "Writes <: turns the sign around."
+   }
+  },
+  {
+   "n": 10,
+   "say": "Check your work and fix 1 problem in color.",
+   "ask": "Which problem was hard for you?",
+   "look_for": {
+    "right": "5: 9 balloons · 6: D · 7: 8 + 2 = 10 · 8: 19 > 14",
+    "mistake": "Misses 2 problems from the same old lesson: teach that lesson again."
+   }
+  }
+ ]
+}

@@ -532,6 +532,7 @@ def change(lessons):
         L['_challenge'] = True; L['youdo'] = list(L['youdo'])
         for q, mode, p in ids:
             i = int(q[6:]); p = dict(p)
+            if mode == 'swap' and i >= len(L['youdo']): continue                   # only some def files are loaded (mixed_review_build.py)
             if mode == 'swap':
                 p.update({x: y for x, y in L['youdo'][i].items() if x in ('extra', 'xp_for')}); L['youdo'][i] = p
             elif len(L['youdo']) == i: L['youdo'].append(p)

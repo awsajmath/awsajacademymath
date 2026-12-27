@@ -1,0 +1,95 @@
+{
+ "slug": "g2-mixed-review-29",
+ "slides": [
+  {
+   "n": 1,
+   "say": "Today we solve 8 new problems from 4 old lessons.",
+   "ask": "What do we do first with a new problem?",
+   "look_for": {
+    "right": "We read it and say what we need to find.",
+    "mistake": "Adds the numbers before reading."
+   }
+  },
+  {
+   "n": 2,
+   "say": "We need to find how many children who swim there are.",
+   "ask": "Do we need a row or a column?",
+   "look_for": {
+    "right": "8 + 6 = 14",
+    "mistake": "Writes 8: reads only the boys."
+   }
+  },
+  {
+   "n": 3,
+   "say": "We need to find how much money is left.",
+   "ask": "Do we put together or take away?",
+   "look_for": {
+    "right": "QR 5 and 35 dh",
+    "mistake": "Subtracts only the riyals: QR 5."
+   }
+  },
+  {
+   "n": 4,
+   "say": "We need to find the number in the picture.",
+   "ask": "Which pieces do we count first?",
+   "look_for": {
+    "right": "624",
+    "mistake": "Writes 642: mixes up the tens and the ones."
+   }
+  },
+  {
+   "n": 5,
+   "say": "We need to find 6 + 7.",
+   "ask": "Which double is close?",
+   "look_for": {
+    "right": "6 + 6 + 1 = 13",
+    "mistake": "Writes 12: forgets the 1 more."
+   }
+  },
+  {
+   "n": 6,
+   "say": "We need to find how much money is left.",
+   "ask": "Do we put together or take away?",
+   "look_for": {
+    "right": "QR 2 and 25 dh",
+    "mistake": "Subtracts only the riyals: QR 2."
+   }
+  },
+  {
+   "n": 7,
+   "say": "We need to find the number in the picture.",
+   "ask": "Which pieces do we count first?",
+   "look_for": {
+    "right": "850",
+    "mistake": "Writes 805: mixes up the tens and the ones."
+   }
+  },
+  {
+   "n": 8,
+   "say": "We need to find 8 + 9.",
+   "ask": "Which double is close?",
+   "look_for": {
+    "right": "8 + 8 + 1 = 17",
+    "mistake": "Writes 16: forgets the 1 more."
+   }
+  },
+  {
+   "n": 9,
+   "say": "We need to find how many children in Class B there are.",
+   "ask": "Do we need a row or a column?",
+   "look_for": {
+    "right": "7 + 3 = 10",
+    "mistake": "Writes 11: adds the row, not the column."
+   }
+  },
+  {
+   "n": 10,
+   "say": "Check your work and fix 1 problem with a colored pen.",
+   "ask": "Which problem was hard for you?",
+   "look_for": {
+    "right": "5: QR 2 and 25 dh · 6: 850 · 7: 8 + 8 + 1 = 17 · 8: 7 + 3 = 10",
+    "mistake": "Misses 2 problems from the same old lesson: teach that lesson again."
+   }
+  }
+ ]
+}

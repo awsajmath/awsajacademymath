@@ -1,0 +1,637 @@
+{
+ "wedo-0": {
+  "goal": "We find: 64 × 99.",
+  "steps": [
+   "99 is 1 less than 100. Use 64 × 100 = 6,400.",
+   "That is 1 group of 64 too many.",
+   "6,400 − 64 = 6,336. The answer is 6,336."
+  ],
+  "why": "99 groups is 100 groups minus 1 group.",
+  "say": [
+   "64 × 100 = 6,400.",
+   "Take away 1 group.",
+   "The answer is 6,336."
+  ],
+  "answer": "The answer is 6,336.",
+  "keep": [
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "64 × 100 = [6,400]"
+     ]
+    }
+   ],
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "99 = 100 − 1"
+     ]
+    }
+   ],
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "6,400 − 64 = [6,336]"
+     ]
+    }
+   ]
+  ]
+ },
+ "wedo-1": {
+  "goal": "We find: 3/5 of 45.",
+  "steps": [
+   "The whole is 45. It has 5 equal parts.",
+   "1 part: 45 ÷ 5 = 9.",
+   "3 parts: 9 × 3 = 27. The answer is 27."
+  ],
+  "why": "The bottom number tells us how many parts. The top number tells us how many to take.",
+  "say": [
+   "45 ÷ 5 = 9.",
+   "9 × 3 = 27.",
+   "The answer is 27."
+  ],
+  "answer": "The answer is 27.",
+  "keep": [
+   {
+    "k": "bar",
+    "rows": [
+     {
+      "parts": [
+       [
+        9,
+        "?",
+        "b"
+       ],
+       [
+        9,
+        "?",
+        "b"
+       ],
+       [
+        9,
+        "?",
+        "b"
+       ],
+       [
+        9,
+        "?",
+        "n"
+       ],
+       [
+        9,
+        "?",
+        "n"
+       ]
+      ],
+      "top": "45"
+     }
+    ]
+   },
+   {
+    "k": "bar",
+    "rows": [
+     {
+      "parts": [
+       [
+        9,
+        "9",
+        "b"
+       ],
+       [
+        9,
+        "9",
+        "b"
+       ],
+       [
+        9,
+        "9",
+        "b"
+       ],
+       [
+        9,
+        "9",
+        "n"
+       ],
+       [
+        9,
+        "9",
+        "n"
+       ]
+      ],
+      "top": "45"
+     }
+    ]
+   },
+   [
+    {
+     "k": "bar",
+     "rows": [
+      {
+       "parts": [
+        [
+         9,
+         "9",
+         "b"
+        ],
+        [
+         9,
+         "9",
+         "b"
+        ],
+        [
+         9,
+         "9",
+         "b"
+        ],
+        [
+         9,
+         "9",
+         "n"
+        ],
+        [
+         9,
+         "9",
+         "n"
+        ]
+       ],
+       "top": "45"
+      }
+     ]
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "9 × 3 = [27]"
+     ]
+    }
+   ]
+  ]
+ },
+ "wedo-2": {
+  "goal": "We find: how many cubes are in the solid.",
+  "steps": [
+   "1 layer: 3 rows of 4 is 12 cubes.",
+   "There are 3 layers.",
+   "12 × 3 = 36. The volume is 36 cubic cm."
+  ],
+  "why": "The volume is the number of cubes, also the hidden ones.",
+  "say": [
+   "Count 1 layer.",
+   "Add all the layers.",
+   "The volume is 36 cubic cm."
+  ],
+  "answer": "The volume is 36 cubic cm.",
+  "keep": [
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "1 layer = [12]"
+     ]
+    }
+   ],
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "3 layers"
+     ]
+    }
+   ],
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "12 × 3 = [36]"
+     ]
+    }
+   ]
+  ]
+ },
+ "wedo-3": {
+  "goal": "We find: 9.34 − 4.58.",
+  "steps": [
+   "Line up the points.",
+   "Hundredths: exchange, 14 − 8 = 6. Tenths: exchange, 12 − 5 = 7.",
+   "Ones: 8 − 4 = 4. The answer is 4.76."
+  ],
+  "why": "Tenths go under tenths, and hundredths go under hundredths.",
+  "say": [
+   "Line up the points.",
+   "Start with the smallest place.",
+   "The answer is 4.76."
+  ],
+  "answer": "The answer is 4.76.",
+  "keep": [
+   {
+    "k": "col",
+    "op": "−",
+    "rows": [
+     "9.34",
+     "4.58"
+    ],
+    "heads": true,
+    "ans": "?"
+   },
+   {
+    "k": "col",
+    "op": "−",
+    "rows": [
+     "9.34",
+     "4.58"
+    ],
+    "heads": true,
+    "hi": [
+     -1
+    ],
+    "ans": "_.76",
+    "ex": {
+     "0": "8",
+     "-1": "12",
+     "-2": "14"
+    }
+   },
+   {
+    "k": "col",
+    "op": "−",
+    "rows": [
+     "9.34",
+     "4.58"
+    ],
+    "heads": true,
+    "hi": [
+     0
+    ],
+    "ans": "4.76",
+    "ex": {
+     "0": "8",
+     "-1": "12",
+     "-2": "14"
+    }
+   }
+  ]
+ },
+ "youdo-0": {
+  "goal": "We find: how many cubes are in the solid.",
+  "steps": [
+   "Count each layer. The bottom layer: 2 rows of 5 is 10.",
+   "The other layers have 4 cubes.",
+   "10 + 4 = 14. The volume is 14 cubic cm."
+  ],
+  "why": "The volume is the number of cubes, also the hidden ones.",
+  "say": [
+   "Count 1 layer.",
+   "Add all the layers.",
+   "The volume is 14 cubic cm."
+  ],
+  "answer": "The volume is 14 cubic cm.",
+  "keep": [
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "bottom layer = [10]"
+     ]
+    }
+   ],
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "top = [4]"
+     ]
+    }
+   ],
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "10 + 4 = [14]"
+     ]
+    }
+   ]
+  ]
+ },
+ "youdo-1": {
+  "goal": "We find: how much farther Sara runs.",
+  "steps": [
+   "How much farther means subtract: 12.5 − 7.8. Line up the points.",
+   "Tenths: exchange, 15 − 8 = 7.",
+   "Ones: exchange, 11 − 7 = 4. Sara runs 4.7 km farther."
+  ],
+  "why": "Tenths go under tenths, and hundredths go under hundredths.",
+  "say": [
+   "Line up the points.",
+   "Start with the smallest place.",
+   "Sara runs 4.7 km farther."
+  ],
+  "answer": "Sara runs 4.7 km farther.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   {
+    "k": "col",
+    "op": "−",
+    "rows": [
+     "12.5",
+     "7.8"
+    ],
+    "heads": true,
+    "hi": [
+     -1
+    ],
+    "ans": "_.7",
+    "ex": {
+     "0": "1",
+     "-1": "15"
+    }
+   },
+   {
+    "k": "col",
+    "op": "−",
+    "rows": [
+     "12.5",
+     "7.8"
+    ],
+    "heads": true,
+    "hi": [
+     0
+    ],
+    "ans": "4.7",
+    "ex": {
+     "0": "11",
+     "1": "0",
+     "-1": "15"
+    }
+   }
+  ]
+ },
+ "youdo-2": {
+  "goal": "We find: how much the children pay.",
+  "steps": [
+   "29 is 1 less than 30. Use 35 × 30 = 1,050.",
+   "That is 1 group of 35 too many.",
+   "1,050 − 35 = 1,015. They pay QR 1,015."
+  ],
+  "why": "29 groups is 30 groups minus 1 group.",
+  "say": [
+   "35 × 30 = 1,050.",
+   "Take away 1 group.",
+   "They pay QR 1,015."
+  ],
+  "answer": "They pay QR 1,015.",
+  "keep": [
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "35 × 30 = [1,050]"
+     ]
+    }
+   ],
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "29 = 30 − 1"
+     ]
+    }
+   ],
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "1,050 − 35 = [1,015]"
+     ]
+    }
+   ]
+  ]
+ },
+ "youdo-3": {
+  "goal": "We find: how many girls are on the bus.",
+  "steps": [
+   "The whole is 72. It has 8 equal parts.",
+   "1 part: 72 ÷ 8 = 9.",
+   "5 parts: 9 × 5 = 45. There are 45 girls."
+  ],
+  "why": "The bottom number tells us how many parts. The top number tells us how many to take.",
+  "say": [
+   "72 ÷ 8 = 9.",
+   "9 × 5 = 45.",
+   "There are 45 girls."
+  ],
+  "answer": "There are 45 girls.",
+  "keep": [
+   {
+    "k": "bar",
+    "rows": [
+     {
+      "parts": [
+       [
+        9,
+        "?",
+        "b"
+       ],
+       [
+        9,
+        "?",
+        "b"
+       ],
+       [
+        9,
+        "?",
+        "b"
+       ],
+       [
+        9,
+        "?",
+        "b"
+       ],
+       [
+        9,
+        "?",
+        "b"
+       ],
+       [
+        9,
+        "?",
+        "n"
+       ],
+       [
+        9,
+        "?",
+        "n"
+       ],
+       [
+        9,
+        "?",
+        "n"
+       ]
+      ],
+      "top": "72"
+     }
+    ]
+   },
+   {
+    "k": "bar",
+    "rows": [
+     {
+      "parts": [
+       [
+        9,
+        "9",
+        "b"
+       ],
+       [
+        9,
+        "9",
+        "b"
+       ],
+       [
+        9,
+        "9",
+        "b"
+       ],
+       [
+        9,
+        "9",
+        "b"
+       ],
+       [
+        9,
+        "9",
+        "b"
+       ],
+       [
+        9,
+        "9",
+        "n"
+       ],
+       [
+        9,
+        "9",
+        "n"
+       ],
+       [
+        9,
+        "9",
+        "n"
+       ]
+      ],
+      "top": "72"
+     }
+    ]
+   },
+   [
+    {
+     "k": "bar",
+     "rows": [
+      {
+       "parts": [
+        [
+         9,
+         "9",
+         "b"
+        ],
+        [
+         9,
+         "9",
+         "b"
+        ],
+        [
+         9,
+         "9",
+         "b"
+        ],
+        [
+         9,
+         "9",
+         "b"
+        ],
+        [
+         9,
+         "9",
+         "b"
+        ],
+        [
+         9,
+         "9",
+         "n"
+        ],
+        [
+         9,
+         "9",
+         "n"
+        ],
+        [
+         9,
+         "9",
+         "n"
+        ]
+       ],
+       "top": "72"
+      }
+     ]
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "9 × 5 = [45]"
+     ]
+    }
+   ]
+  ]
+ }
+}

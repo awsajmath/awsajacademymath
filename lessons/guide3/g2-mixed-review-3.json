@@ -1,0 +1,95 @@
+{
+ "slug": "g2-mixed-review-3",
+ "slides": [
+  {
+   "n": 1,
+   "say": "Today we solve 8 new problems from 4 old lessons.",
+   "ask": "What do we do first with a new problem?",
+   "look_for": {
+    "right": "We read it and say what we need to find.",
+    "mistake": "Adds the numbers before reading."
+   }
+  },
+  {
+   "n": 2,
+   "say": "We need to find the missing part.",
+   "ask": "Is a part missing, or the whole?",
+   "look_for": {
+    "right": "70",
+    "mistake": "Writes 7, not 70: 7 is in the tens place."
+   }
+  },
+  {
+   "n": 3,
+   "say": "We need to find 9 + 6.",
+   "ask": "How can we add fast?",
+   "look_for": {
+    "right": "9 + 1 + 5 = 15",
+    "mistake": "Adds all of 6 to 10: 10 + 6 = 16."
+   }
+  },
+  {
+   "n": 4,
+   "say": "We need to find how many more chose soccer.",
+   "ask": "Do we read 1 bar or 2 bars?",
+   "look_for": {
+    "right": "9 − 5 = 4 more",
+    "mistake": "Adds the 2 bars: 9 + 5 = 14."
+   }
+  },
+  {
+   "n": 5,
+   "say": "We need to find how much longer the pencil is.",
+   "ask": "Do both things start at 0?",
+   "look_for": {
+    "right": "11 − 4 = 7 cm",
+    "mistake": "Writes 11: reads only the longer one."
+   }
+  },
+  {
+   "n": 6,
+   "say": "We need to find 7 + 6.",
+   "ask": "How can we add fast?",
+   "look_for": {
+    "right": "6 + 6 + 1 = 13",
+    "mistake": "Stops at the double: 6 + 6 = 12."
+   }
+  },
+  {
+   "n": 7,
+   "say": "We need to find the number for Noor.",
+   "ask": "What does the scale go up in?",
+   "look_for": {
+    "right": "7 books",
+    "mistake": "Reads 8: does not look between the lines."
+   }
+  },
+  {
+   "n": 8,
+   "say": "We need to find how much longer the marker is.",
+   "ask": "What do we read first?",
+   "look_for": {
+    "right": "13 − 8 = 5 cm",
+    "mistake": "Writes 13: reads only the longer one."
+   }
+  },
+  {
+   "n": 9,
+   "say": "We need to find the whole.",
+   "ask": "Is a part missing, or the whole?",
+   "look_for": {
+    "right": "391",
+    "mistake": "Adds the digits: 3 + 9 + 1 = 13."
+   }
+  },
+  {
+   "n": 10,
+   "say": "Check your work and fix 1 problem with a colored pen.",
+   "ask": "Which problem was hard for you?",
+   "look_for": {
+    "right": "5: 6 + 6 + 1 = 13 · 6: 7 books · 7: 13 − 8 = 5 cm · 8: 391",
+    "mistake": "Misses 2 problems from the same old lesson: teach that lesson again."
+   }
+  }
+ ]
+}

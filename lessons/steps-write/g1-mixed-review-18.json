@@ -1,0 +1,407 @@
+{
+ "wedo-0": {
+  "asks": {"n": 3, "1": "Which has more tens?"},
+  "goal": "We find: the sign.",
+  "steps": [
+   "85 has 8 tens. 58 has 5 tens.",
+   "8 tens is more than 5 tens.",
+   "So 85 > 58."
+  ],
+  "why": "The open side of the sign looks at the greater number.",
+  "say": [
+   "Look at the tens first.",
+   "More tens is a greater number.",
+   "85 is greater than 58."
+  ],
+  "answer": "85 is greater than 58.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "8 tens and 5 tens"
+     ]
+    }
+   ],
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "85 [>] 58"
+     ]
+    }
+   ]
+  ]
+ },
+ "wedo-1": {
+  "goal": "We find: the missing number.",
+  "steps": [
+   "Find the left side: 9 + 5 = 14.",
+   "The right side must be 14 too: 10 + ? = 14.",
+   "10 + 4 = 14. The missing number is 4."
+  ],
+  "why": "= means both sides are the same.",
+  "say": [
+   "9 and 5 make 14.",
+   "The other side is 14 too.",
+   "The missing number is 4."
+  ],
+  "answer": "The missing number is 4.",
+  "keep": [
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "9 + 5 = 14"
+     ]
+    }
+   ],
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "10 + ? = 14"
+     ]
+    }
+   ],
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "10 + [4] = 14"
+     ]
+    }
+   ]
+  ]
+ },
+ "wedo-2": {
+  "asks": {"n": 3, "0": "Where does the last arrow point?"},
+  "goal": "We find: the arrow that comes next.",
+  "steps": [
+   "The arrows point up, right, down.",
+   "Each arrow makes a quarter turn.",
+   "Next it points left. The answer is A."
+  ],
+  "why": "Each arrow turns the same way.",
+  "say": [
+   "Up, right, down.",
+   "Turn 1 more time: left.",
+   "The answer is arrow A."
+  ],
+  "answer": "The answer is arrow A.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   {
+    "k": "own"
+   },
+   {
+    "k": "own",
+    "marks": [
+     [
+      "ring",
+      25.1,
+      197.3,
+      41.8,
+      45.2,
+      "r"
+     ]
+    ]
+   }
+  ]
+ },
+ "wedo-3": {
+  "goal": "We find: 13 − 8.",
+  "steps": [
+   "Take away 3 to get to 10.",
+   "Break apart 8: 3 and 5. Take away 5 more.",
+   "10 − 5 = 5. So 13 − 8 = 5."
+  ],
+  "why": "It is easy to subtract from 10.",
+  "say": [
+   "Get to 10 first.",
+   "Then take away 5 more.",
+   "13 − 8 = 5."
+  ],
+  "answer": "13 − 8 = 5.",
+  "keep": [
+   {
+    "k": "gk",
+    "p": [
+     [
+      "tf",
+      13,
+      0,
+      {
+       "x": 3
+      }
+     ],
+     [
+      "eq",
+      "13 − 3 = 10"
+     ]
+    ]
+   },
+   {
+    "k": "gk",
+    "p": [
+     [
+      "tf",
+      13,
+      0,
+      {
+       "x": 3
+      }
+     ],
+     [
+      "eq",
+      "8 = 3 + 5"
+     ]
+    ]
+   },
+   {
+    "k": "gk",
+    "p": [
+     [
+      "tf",
+      13,
+      0,
+      {
+       "x": 8
+      }
+     ],
+     [
+      "eq",
+      "13 − 8 = [5]"
+     ]
+    ]
+   }
+  ]
+ },
+ "youdo-0": {
+  "asks": {"n": 3, "0": "Where does the last arrow point?"},
+  "goal": "We find: the arrow that comes next.",
+  "steps": [
+   "The arrows point right, left, right, left, right.",
+   "Right and left come again and again.",
+   "After right comes left. The answer is C."
+  ],
+  "why": "The same 2 arrows come again and again.",
+  "say": [
+   "Right, left, right, left, right.",
+   "After right comes left.",
+   "The answer is arrow C."
+  ],
+  "answer": "The answer is arrow C.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   {
+    "k": "own"
+   },
+   {
+    "k": "own",
+    "marks": [
+     [
+      "ring",
+      285.1,
+      197.3,
+      41.8,
+      45.2,
+      "r"
+     ]
+    ]
+   }
+  ]
+ },
+ "youdo-1": {
+  "goal": "We find: the sign.",
+  "steps": [
+   "3 tens are 30. 30 and 5 ones make 35.",
+   "Both sides have 3 tens and 5 ones.",
+   "So 30 + 5 = 35."
+  ],
+  "why": "= means the same number.",
+  "say": [
+   "Look at the tens first.",
+   "Same tens? Look at the ones.",
+   "35 is equal to 35."
+  ],
+  "answer": "35 is equal to 35.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "5 ones and 5 ones"
+     ]
+    }
+   ],
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "30 + 5 [=] 35"
+     ]
+    }
+   ]
+  ]
+ },
+ "youdo-2": {
+  "goal": "We find: how many pears are left.",
+  "steps": [
+   "Take away 1 to get to 10.",
+   "Break apart 5: 1 and 4. Take away 4 more.",
+   "10 − 4 = 6. So 11 − 5 = 6."
+  ],
+  "why": "It is easy to subtract from 10.",
+  "say": [
+   "Get to 10 first.",
+   "Then take away 4 more.",
+   "11 − 5 = 6."
+  ],
+  "answer": "11 − 5 = 6.",
+  "keep": [
+   {
+    "k": "gk",
+    "p": [
+     [
+      "tf",
+      11,
+      0,
+      {
+       "x": 1
+      }
+     ],
+     [
+      "eq",
+      "11 − 1 = 10"
+     ]
+    ]
+   },
+   {
+    "k": "gk",
+    "p": [
+     [
+      "tf",
+      11,
+      0,
+      {
+       "x": 1
+      }
+     ],
+     [
+      "eq",
+      "5 = 1 + 4"
+     ]
+    ]
+   },
+   {
+    "k": "gk",
+    "p": [
+     [
+      "tf",
+      11,
+      0,
+      {
+       "x": 5
+      }
+     ],
+     [
+      "eq",
+      "11 − 5 = [6]"
+     ]
+    ]
+   }
+  ]
+ },
+ "youdo-3": {
+  "goal": "We find: the missing number.",
+  "steps": [
+   "Find the left side: 7 + 6 = 13.",
+   "The right side must be 13 too: 8 + ? = 13.",
+   "8 + 5 = 13. The missing number is 5."
+  ],
+  "why": "= means both sides are the same.",
+  "say": [
+   "7 and 6 make 13.",
+   "The other side is 13 too.",
+   "The missing number is 5."
+  ],
+  "answer": "The missing number is 5.",
+  "keep": [
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "7 + 6 = 13"
+     ]
+    }
+   ],
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "8 + ? = 13"
+     ]
+    }
+   ],
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "8 + [5] = 13"
+     ]
+    }
+   ]
+  ]
+ }
+}

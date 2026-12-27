@@ -1,0 +1,327 @@
+{
+ "wedo-0": {
+  "goal": "We find: the hundred that is closer to 730.",
+  "steps": [
+   "Halfway between 700 and 800 is 750.",
+   "730 is before halfway.",
+   "730 is 30 from 700 and 70 from 800. It is closer to 700."
+  ],
+  "why": "Numbers before halfway are closer to 700.",
+  "say": [
+   "Halfway is 750.",
+   "730 is before halfway.",
+   "It is closer to 700."
+  ],
+  "answer": "It is closer to 700.",
+  "keep": [
+   {
+    "k": "line",
+    "lo": 700,
+    "hi": 800,
+    "step": 10,
+    "lab": "ends",
+    "half": 750
+   },
+   {
+    "k": "line",
+    "lo": 700,
+    "hi": 800,
+    "step": 10,
+    "lab": "ends",
+    "half": 750,
+    "pts": [
+     [
+      730,
+      "730",
+      "b"
+     ]
+    ]
+   },
+   {
+    "k": "own"
+   }
+  ]
+ },
+ "wedo-1": {
+  "goal": "We find: 357 + 400.",
+  "steps": [
+   "400 is 4 hundreds. Only the hundreds change.",
+   "3 hundreds + 4 hundreds = 7 hundreds.",
+   "The tens and the ones stay the same. 357 + 400 = 757."
+  ],
+  "why": "400 has only hundreds, so the other digits stay the same.",
+  "say": [
+   "400 is 4 hundreds.",
+   "Only the hundreds change.",
+   "The answer is 757."
+  ],
+  "answer": "The answer is 757.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   {
+    "k": "own"
+   },
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "357 + 400 = [757]"
+     ]
+    }
+   ]
+  ]
+ },
+ "wedo-2": {
+  "goal": "We find: how much ribbon is left.",
+  "steps": [
+   "Some go away, so subtract: 75 − 48.",
+   "5 ones are not enough to take 8. Exchange: 15 − 8 = 7.",
+   "6 tens − 4 tens = 2 tens. 27 cm of ribbon is left."
+  ],
+  "why": "When the top digit is too small, exchange 1 from the next column.",
+  "say": [
+   "Some go away, so subtract.",
+   "Not enough? Exchange.",
+   "The answer is 27 cm."
+  ],
+  "answer": "The answer is 27 cm.",
+  "keep": [
+   {
+    "k": "bar",
+    "rows": [
+     {
+      "parts": [
+       [
+        48,
+        "48",
+        "o"
+       ],
+       [
+        27,
+        "?",
+        "b"
+       ]
+      ],
+      "top": "75"
+     }
+    ]
+   },
+   {
+    "k": "col",
+    "op": "−",
+    "rows": [
+     "75",
+     "48"
+    ],
+    "heads": true,
+    "hi": [
+     0
+    ],
+    "ans": "_7",
+    "ex": {
+     "0": "15",
+     "1": "6"
+    }
+   },
+   {
+    "k": "col",
+    "op": "−",
+    "rows": [
+     "75",
+     "48"
+    ],
+    "heads": true,
+    "hi": [
+     1
+    ],
+    "ans": "27",
+    "ex": {
+     "0": "15",
+     "1": "6"
+    }
+   }
+  ]
+ },
+ "wedo-3": {
+  "goal": "We find: how many hours the trip is.",
+  "steps": [
+   "1 day is 24 hours.",
+   "Add 3 hours: 24 + 3.",
+   "24 + 3 = 27. The trip is 27 hours."
+  ],
+  "why": "1 day is 24 hours.",
+  "say": [
+   "1 day is 24 hours.",
+   "24 + 3 = 27.",
+   "It is 27 hours."
+  ],
+  "answer": "It is 27 hours.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   {
+    "k": "own"
+   },
+   [
+    {
+     "k": "own",
+     "h": 250
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "24 + 3 = [27]"
+     ]
+    }
+   ]
+  ]
+ },
+ "youdo-0": {
+  "goal": "We find: 935 − 600.",
+  "steps": [
+   "600 is 6 hundreds. Only the hundreds change.",
+   "9 hundreds − 6 hundreds = 3 hundreds.",
+   "The tens and the ones stay the same. 935 − 600 = 335."
+  ],
+  "why": "600 has only hundreds, so the other digits stay the same.",
+  "say": [
+   "600 is 6 hundreds.",
+   "Only the hundreds change.",
+   "The answer is 335."
+  ],
+  "answer": "The answer is 335.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   {
+    "k": "own"
+   },
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "935 − 600 = [335]"
+     ]
+    }
+   ]
+  ]
+ },
+ "youdo-1": {
+  "goal": "We find: how many hours Noor is awake.",
+  "steps": [
+   "1 day is 24 hours.",
+   "Take away 9 hours: 24 − 9.",
+   "24 − 9 = 15. Noor is awake for 15 hours."
+  ],
+  "why": "1 day is 24 hours.",
+  "say": [
+   "1 day is 24 hours.",
+   "24 − 9 = 15.",
+   "It is 15 hours."
+  ],
+  "answer": "It is 15 hours.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   {
+    "k": "own"
+   },
+   [
+    {
+     "k": "own",
+     "h": 250
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "24 − 9 = [15]"
+     ]
+    }
+   ]
+  ]
+ },
+ "youdo-2": {
+  "goal": "We find: the number halfway between 500 and 700.",
+  "steps": [
+   "From 500 to 700 is 200.",
+   "Half of 200 is 100.",
+   "500 + 100 = 600. Halfway is 600."
+  ],
+  "why": "Halfway is the same far from the 2 ends.",
+  "say": [
+   "From 500 to 700 is 200.",
+   "Half of it is 100.",
+   "Halfway is 600."
+  ],
+  "answer": "Halfway is 600.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   {
+    "k": "own"
+   },
+   {
+    "k": "own",
+    "marks": [
+     [
+      "t",
+      380,
+      23,
+      "600",
+      "b",
+      23.7
+     ]
+    ]
+   }
+  ]
+ },
+ "youdo-3": {
+  "goal": "We find: how long the marker is.",
+  "steps": [
+   "The marker starts at 3.",
+   "It ends at 10.",
+   "10 − 3 = 7. The marker is 7 cm long."
+  ],
+  "why": "The length is from the start to the end.",
+  "say": [
+   "It starts at 3.",
+   "Subtract: 10 − 3.",
+   "It is 7 cm long."
+  ],
+  "answer": "It is 7 cm long.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   {
+    "k": "own"
+   },
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "10 − 3 = [7] cm"
+     ]
+    }
+   ]
+  ]
+ }
+}

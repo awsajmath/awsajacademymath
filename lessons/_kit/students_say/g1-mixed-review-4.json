@@ -1,0 +1,13 @@
+{
+ "slug": "g1-mixed-review-4",
+ "scripts": {
+  "8cf6cb572b": "Count in 5s. / Say 1 number for each hand. | There are [35] fingers.",
+  "8b75fd6d1f": "Get to 10 first. / Then take away 2 more. | 13 − 5 = [8].",
+  "d446bc6e10": "Equal parts: the same size. / Look at every part. | The answer is shape [B].",
+  "0fab1a3225": "Start at the end. / Count each cube. | It is [9] cubes long.",
+  "3055acdaf8": "Get to 10 first. / Then take away 4 more. | 15 − 9 = [6].",
+  "2286a2f6d9": "The clips touch. / Count each clip. | It is [5] paper clips long.",
+  "e32105d949": "Add 10 each time. / The ones stay the same: 7. | The numbers are [47] and [67].",
+  "7dad73e3bc": "The parts are the same size. / Count each part. | There are [6] equal parts."
+ }
+}
