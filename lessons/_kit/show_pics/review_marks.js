@@ -39,7 +39,7 @@ function boxesOf(i) {
         if (k) parts.slice(0, k).forEach(q => marks.push(['fill', q.x, q.y, q.w, q.h, 'b']));
         if (/^[A-F](?:(?:, | and )[A-F])*$/.test(a)) a.match(/[A-F]/g).forEach(l => { const r = letters[l]; if (r) marks.push(['ring', r.x - r.w * .18, r.y - r.h * .14, r.w * 1.36, r.h * 1.28, 'r']); });
         const fr = a.match(/\d+\/\d+/g) || [], known = fr.length > 0 && boxes.length > 0 && boxes.every(q => q.den || q.num);
-        if (boxes.length) { let t = known ? boxes.map(q => (fr.map(x => x.split('/')).find(x => q.den ? x[1] === q.den : x[0] === q.num) || [])[q.den ? 0 : 1]).filter(Boolean) :  a.match(/[<>=]|\d[\d,]*/g) || []; const signs = boxes.filter(q => q.round).length;
+        if (boxes.length) { let t = known ? boxes.map(q => (fr.map(x => x.split('/')).find(x => q.den ? x[1] === q.den : x[0] === q.num) || [])[q.den ? 0 : 1]).filter(Boolean) :  a.match(/[<>=]|\d+(?:,\d{3})*/g) || []; const signs = boxes.filter(q => q.round).length;
           t = known ? t : signs ? t.filter(x => /[<>=]/.test(x)) : t.filter(x => /\d/.test(x)); if (!known && !signs && t.length < boxes.length) t = t.join('').replace(/,/g, '').split('');
           t = t.slice(-boxes.length); if (t.length !== boxes.length) { bad++; console.log(`${s} ${o.q}: ${boxes.length} empty boxes, the answer is ${a}`); }
           else boxes.forEach((q, i) => marks.push(['t', q.x + q.w / 2, q.y + q.h / 2, t[i], 'r', Math.min(q.h * .74, q.w * 1.25 / Math.max(1, t[i].length * .8)) / u])); }

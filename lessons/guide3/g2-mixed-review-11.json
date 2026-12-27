@@ -1,0 +1,95 @@
+{
+ "slug": "g2-mixed-review-11",
+ "slides": [
+  {
+   "n": 1,
+   "say": "Today we solve 8 new problems from 4 old lessons.",
+   "ask": "What do we do first with a new problem?",
+   "look_for": {
+    "right": "We read it and say what we need to find.",
+    "mistake": "Adds the numbers before reading."
+   }
+  },
+  {
+   "n": 2,
+   "say": "We need to find the number at the arrow.",
+   "ask": "What is 1 space worth?",
+   "look_for": {
+    "right": "37",
+    "mistake": "Writes 7: counts the spaces but does not start at 30."
+   }
+  },
+  {
+   "n": 3,
+   "say": "We need to find 5 + 6.",
+   "ask": "How can we add fast?",
+   "look_for": {
+    "right": "5 + 5 + 1 = 11",
+    "mistake": "Stops at the double: 5 + 5 = 10."
+   }
+  },
+  {
+   "n": 4,
+   "say": "We need to find how much money there is in all.",
+   "ask": "Which numbers go together?",
+   "look_for": {
+    "right": "8 riyals and 75 dirhams",
+    "mistake": "Adds riyals and dirhams together: 3 + 35 = 38."
+   }
+  },
+  {
+   "n": 5,
+   "say": "We need to find how many pencils are 7 inches long.",
+   "ask": "What does 1 X show?",
+   "look_for": {
+    "right": "4 pencils",
+    "mistake": "Writes 7: reads the length, not how many."
+   }
+  },
+  {
+   "n": 6,
+   "say": "We need to find 7 + 8.",
+   "ask": "How can we add fast?",
+   "look_for": {
+    "right": "7 + 7 + 1 = 15",
+    "mistake": "Stops at the double: 7 + 7 = 14."
+   }
+  },
+  {
+   "n": 7,
+   "say": "We need to find how much money there is in all.",
+   "ask": "Which numbers go together?",
+   "look_for": {
+    "right": "6 riyals and 65 dirhams",
+    "mistake": "Adds riyals and dirhams together: 5 + 15 = 20."
+   }
+  },
+  {
+   "n": 8,
+   "say": "We need to find how many ribbons there are in all.",
+   "ask": "What does 1 X show?",
+   "look_for": {
+    "right": "9 ribbons",
+    "mistake": "Counts the numbers on the line: 5."
+   }
+  },
+  {
+   "n": 9,
+   "say": "We need to find the number at the arrow.",
+   "ask": "What is 1 space worth?",
+   "look_for": {
+    "right": "45",
+    "mistake": "Writes 9: counts in 1s, not in 5s."
+   }
+  },
+  {
+   "n": 10,
+   "say": "Check your work and fix 1 problem with a colored pen.",
+   "ask": "Which problem was hard for you?",
+   "look_for": {
+    "right": "5: 7 + 7 + 1 = 15 · 6: 6 riyals and 65 dirhams · 7: 9 ribbons · 8: 45",
+    "mistake": "Misses 2 problems from the same old lesson: teach that lesson again."
+   }
+  }
+ ]
+}

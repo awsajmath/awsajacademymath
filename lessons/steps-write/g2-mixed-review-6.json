@@ -1,0 +1,426 @@
+{
+ "wedo-0": {
+  "goal": "We find: the order from smallest to greatest.",
+  "steps": [
+   "Look at the hundreds: 5, 3 and 5. 3 hundreds is the least, so 351 is first.",
+   "513 and 531 have 5 hundreds. Look at the tens: 1 ten is less than 3 tens.",
+   "From smallest to greatest: 351, 513, 531."
+  ],
+  "why": "Compare the hundreds first. When they are the same, compare the tens.",
+  "say": [
+   "Compare the hundreds first.",
+   "The same? Compare the tens.",
+   "351, 513, 531."
+  ],
+  "answer": "351, 513, 531.",
+  "keep": [
+   {
+    "k": "pv",
+    "cols": "H T O",
+    "rows": [
+     "513",
+     "351",
+     "531"
+    ],
+    "hl": [
+     "H"
+    ]
+   },
+   {
+    "k": "pv",
+    "cols": "H T O",
+    "rows": [
+     "513",
+     "351",
+     "531"
+    ],
+    "hl": [
+     "T"
+    ]
+   },
+   {
+    "k": "cards",
+    "items": [
+     "351",
+     "513",
+     "531"
+    ]
+   }
+  ]
+ },
+ "wedo-1": {
+  "goal": "We find: 13 − 6.",
+  "steps": [
+   "The whole is 13. One part is 6.",
+   "6 plus what makes 13? 6 + 7 = 13.",
+   "So 13 − 6 = 7."
+  ],
+  "why": "Adding and subtracting use the same whole and the same 2 parts.",
+  "say": [
+   "6 plus what makes 13?",
+   "6 + 7 = 13.",
+   "So 13 − 6 is 7."
+  ],
+  "answer": "So 13 − 6 is 7.",
+  "keep": [
+   {
+    "k": "bar",
+    "rows": [
+     {
+      "parts": [
+       [
+        6,
+        "6",
+        "o"
+       ],
+       [
+        7,
+        "?",
+        "b"
+       ]
+      ],
+      "top": "13"
+     }
+    ]
+   },
+   [
+    {
+     "k": "bar",
+     "rows": [
+      {
+       "parts": [
+        [
+         6,
+         "6",
+         "o"
+        ],
+        [
+         7,
+         "7",
+         "b"
+        ]
+       ],
+       "top": "13"
+      }
+     ]
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "6 + [7] = 13"
+     ]
+    }
+   ],
+   [
+    {
+     "k": "bar",
+     "rows": [
+      {
+       "parts": [
+        [
+         6,
+         "6",
+         "o"
+        ],
+        [
+         7,
+         "7",
+         "b"
+        ]
+       ],
+       "top": "13"
+      }
+     ]
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "13 − 6 = [7]"
+     ]
+    }
+   ]
+  ]
+ },
+ "wedo-2": {
+  "goal": "We find: how long the crayon is.",
+  "steps": [
+   "The crayon starts at 0.",
+   "It ends at 7.",
+   "The crayon is 7 cm long."
+  ],
+  "why": "When a thing starts at 0, the number at the end is its length.",
+  "say": [
+   "It starts at 0.",
+   "Read where it ends.",
+   "It is 7 cm long."
+  ],
+  "answer": "It is 7 cm long.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   {
+    "k": "own"
+   },
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "[7] cm"
+     ]
+    }
+   ]
+  ]
+ },
+ "wedo-3": {
+  "goal": "We find: how many apples there are in all.",
+  "steps": [
+   "Count the bags: 5.",
+   "Count 1 of the bags: 4 apples. Every one has 4.",
+   "4 + 4 + 4 + 4 + 4 = 20. There are 20 apples."
+  ],
+  "why": "Every group has the same number, so the groups are equal.",
+  "say": [
+   "5 groups of 4.",
+   "Count in 4s.",
+   "There are 20 in all."
+  ],
+  "answer": "There are 20 in all.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   {
+    "k": "own"
+   },
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "4 + 4 + 4 + 4 + 4 = [20]"
+     ]
+    }
+   ]
+  ]
+ },
+ "youdo-0": {
+  "goal": "We find: how tall the plant is.",
+  "steps": [
+   "Go across from the top of the plant to the meter stick.",
+   "It is over 1 m. The small number is 70.",
+   "The plant is 1 m and 70 cm tall."
+  ],
+  "why": "Read the meters first. Then read the centimeters.",
+  "say": [
+   "Read the meters first.",
+   "Then read the centimeters.",
+   "1 m and 70 cm."
+  ],
+  "answer": "1 m and 70 cm.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   {
+    "k": "own"
+   },
+   [
+    {
+     "k": "own",
+     "h": 300
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "[1] m and [70] cm"
+     ]
+    }
+   ]
+  ]
+ },
+ "youdo-1": {
+  "goal": "We find: how many berries there are in all.",
+  "steps": [
+   "Count the plates: 3.",
+   "Count 1 of the plates: 6 berries. Every one has 6.",
+   "6 + 6 + 6 = 18. There are 18 berries."
+  ],
+  "why": "Every group has the same number, so the groups are equal.",
+  "say": [
+   "3 groups of 6.",
+   "Count in 6s.",
+   "There are 18 in all."
+  ],
+  "answer": "There are 18 in all.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   {
+    "k": "own"
+   },
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "6 + 6 + 6 = [18]"
+     ]
+    }
+   ]
+  ]
+ },
+ "youdo-2": {
+  "goal": "We find: the order from greatest to smallest.",
+  "steps": [
+   "Look at the hundreds: 7, 0 and 7. 97 has no hundreds, so it is last.",
+   "709 and 790 have 7 hundreds. Look at the tens: 9 tens is more than 0 tens.",
+   "From greatest to smallest: 790, 709, 97."
+  ],
+  "why": "Compare the hundreds first. When they are the same, compare the tens.",
+  "say": [
+   "Compare the hundreds first.",
+   "The same? Compare the tens.",
+   "790, 709, 97."
+  ],
+  "answer": "790, 709, 97.",
+  "keep": [
+   {
+    "k": "pv",
+    "cols": "H T O",
+    "rows": [
+     "709",
+     "97",
+     "790"
+    ],
+    "hl": [
+     "H"
+    ]
+   },
+   {
+    "k": "pv",
+    "cols": "H T O",
+    "rows": [
+     "709",
+     "97",
+     "790"
+    ],
+    "hl": [
+     "T"
+    ]
+   },
+   {
+    "k": "cards",
+    "items": [
+     "790",
+     "709",
+     "97"
+    ]
+   }
+  ]
+ },
+ "youdo-3": {
+  "goal": "We find: how many birds are left.",
+  "steps": [
+   "The whole is 15. One part is 7.",
+   "7 plus what makes 15? 7 + 8 = 15.",
+   "So 15 − 7 = 8. 8 birds are left."
+  ],
+  "why": "Adding and subtracting use the same whole and the same 2 parts.",
+  "say": [
+   "7 plus what makes 15?",
+   "7 + 8 = 15.",
+   "So 15 − 7 is 8."
+  ],
+  "answer": "So 15 − 7 is 8.",
+  "keep": [
+   {
+    "k": "bar",
+    "rows": [
+     {
+      "parts": [
+       [
+        7,
+        "7",
+        "o"
+       ],
+       [
+        8,
+        "?",
+        "b"
+       ]
+      ],
+      "top": "15"
+     }
+    ]
+   },
+   [
+    {
+     "k": "bar",
+     "rows": [
+      {
+       "parts": [
+        [
+         7,
+         "7",
+         "o"
+        ],
+        [
+         8,
+         "8",
+         "b"
+        ]
+       ],
+       "top": "15"
+      }
+     ]
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "7 + [8] = 15"
+     ]
+    }
+   ],
+   [
+    {
+     "k": "bar",
+     "rows": [
+      {
+       "parts": [
+        [
+         7,
+         "7",
+         "o"
+        ],
+        [
+         8,
+         "8",
+         "b"
+        ]
+       ],
+       "top": "15"
+      }
+     ]
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "15 − 7 = [8]"
+     ]
+    }
+   ]
+  ]
+ }
+}
