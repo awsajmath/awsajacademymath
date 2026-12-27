@@ -425,7 +425,7 @@
   "why": "A fact with ones helps with tens.",
   "say": [
    "120 is 12 tens.",
-   "2 × 60 = 120"
+   "3 × 40 = 120"
   ],
   "answer": "2 × 60 = 120 · 3 × 40 = 120 · 4 × 30 = 120. 6 × 20 works too. Think of facts that make 12.",
   "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["? × ? = 120"]}]], "write": [{"k": "eq", "rows": ["? × ? = 120"]}, {"k": "eq", "rows": ["? × ? = 120"]}, {"k": "eq", "rows": ["? × ? = 120"]}, {"k": "eq", "rows": ["2 × 60 = 120", "3 × 40 = 120", "4 × 30 = 120"]}]}

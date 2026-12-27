@@ -275,7 +275,8 @@
     "Two 25 dh coins make 50 dh.",
     "So 50 dh, 25 dh and 25 dh make QR 1."
    ],
-   "why": "Different coins can make the same 100 dh."
+   "why": "Different coins can make the same 100 dh.",
+   "echo": "[1] of 50 dh / [2] of 25 dh / [0] of 10 dh"
   },
   "e": {
    "mode": "swap",
@@ -589,7 +590,8 @@
     "Two 5 dh coins are the same as 10 dh.",
     "So 25 + 5 + 5 also makes 35 dh."
    ],
-   "why": "2 coins of 5 dh are worth the same as 1 coin of 10 dh."
+   "why": "2 coins of 5 dh are worth the same as 1 coin of 10 dh.",
+   "echo": "[25 + 5 + 5] = 35 dh"
   }
  },
  "g1-measure-in-centimetres": {
@@ -797,7 +799,8 @@
     "A chair is below the top, so it is shorter.",
     "So find 1 more thing for each line."
    ],
-   "why": "A meter stick is 1 m, so we can compare things with it."
+   "why": "A meter stick is 1 m, so we can compare things with it.",
+   "echo": "taller than 1 m: [door] / shorter than 1 m: [chair]"
   }
  },
  "g1-measure-in-millilitres": {
@@ -1573,13 +1576,13 @@
    "p": "Use 5 pieces: tens rods and ones cubes. Make 3 numbers.",
    "lines": [
     "{3} tens {2} ones = {32}",
-    "{1} tens {4} ones = {14}",
-    "{4} tens {1} ones = {41}"
+    "{2} tens {3} ones = {23}",
+    "{5} tens {0} ones = {50}"
    ],
    "test": "v[0]+v[1]==5 and v[2]==10*v[0]+v[1]",
    "find": "[10*t+5-t for t in range(0,6)]",
    "count": 6,
-   "also": "23, 50 and 5 also work. Check: 5 pieces.",
+   "also": "14, 41 and 5 also work. Check: 5 pieces.",
    "say": "A rod is 1 ten. A cube is 1 one.",
    "ask": "How many rods? How many cubes?",
    "mistake": "Counts each rod as 1 and writes 5.",
@@ -1829,7 +1832,8 @@
     "Check: 13 − 7 = 6.",
     "So Mona has 7 and Omar has 13."
    ],
-   "why": "The difference stays 6 when both numbers go up by the same amount."
+   "why": "The difference stays 6 when both numbers go up by the same amount.",
+   "echo": "Mona [7] · Omar [13]"
   }
  },
  "g1-sort-2d-shapes": {
@@ -2001,7 +2005,8 @@
     "Go down to 4 tens and 7 ones.",
     "So 50 − 3 = 47."
    ],
-   "why": "The bond to 10 is the same for every tens number."
+   "why": "The bond to 10 is the same for every tens number.",
+   "echo": "[50] − [3] = [47]"
   },
   "e": {
    "mode": "swap",
@@ -2266,7 +2271,8 @@
     "Half past 8: the minute hand is on 6.",
     "So count in 5s to 30: 30 minutes past 8."
    ],
-   "why": "A quarter of an hour is 15 minutes. Half an hour is 30 minutes."
+   "why": "A quarter of an hour is 15 minutes. Half an hour is 30 minutes.",
+   "echo": "half past [8] / = [30] minutes past [8]"
   }
  },
  "g1-tell-time-to-the-hour": {
@@ -2723,7 +2729,8 @@
     "Put 5 in Tens and 8 in Ones: 58.",
     "So 53 works too: 5 tens and 3 ones."
    ],
-   "why": "The Tens digit tells how many tens, so it matters most."
+   "why": "The Tens digit tells how many tens, so it matters most.",
+   "echo": "[5] tens and [3] ones = [53]"
   }
  },
  "g1-use-arrays": {
@@ -2776,7 +2783,8 @@
     "12 is fewer than 20.",
     "So 4 × 3 = 12 works."
    ],
-   "why": "4 rows of a number is 4 equal groups."
+   "why": "4 rows of a number is 4 equal groups.",
+   "echo": "4 × [3] = [12]"
   }
  },
  "g1-use-lines-of-symmetry-to-complete-shapes": {

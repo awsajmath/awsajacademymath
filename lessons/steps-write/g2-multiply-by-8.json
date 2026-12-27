@@ -371,7 +371,7 @@
   "say": [
    "Count in 8s.",
    "Stop before 40.",
-   "2 bags have 16 dates."
+   "3 bags have 24 dates."
   ],
   "answer": "2 bags have 16 dates · 3 bags have 24 dates · 4 bags have 32 dates. 1 bag of 8 dates is right too.",
   "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["? bags have ? dates."]}]], "write": [{"k": "eq", "rows": ["? bags have ? dates."]}, {"k": "eq", "rows": ["? bags have 16 dates."]}, {"k": "eq", "rows": ["? bags have 16 dates."]}, {"k": "eq", "rows": ["2 bags have 16 dates.", "3 bags have 24 dates.", "4 bags have 32 dates."]}]}

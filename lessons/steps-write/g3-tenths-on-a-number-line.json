@@ -440,8 +440,8 @@
   "say": [
    "5 intervals",
    "of 2 tenths make 10 tenths.",
-   "10 intervals.",
-   "Each interval is 0.1."
+   "5 intervals.",
+   "Each interval is 0.2."
   ],
   "answer": "10 intervals. Each interval is 0.1 · 5 intervals. Each interval is 0.2 · 2 intervals. Each interval is 0.5. These are the only 3 ways with 2 or more intervals.",
   "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["10 intervals. Each interval is ?."]}]], "write": [{"k": "eq", "rows": ["10 intervals. Each interval is ?."]}, {"k": "eq", "rows": ["10 intervals. Each interval is ?."]}, {"k": "eq", "rows": ["10 intervals. Each interval is ?."]}, {"k": "eq", "rows": ["10 intervals. Each interval is 0.1.", "5 intervals. Each interval is 0.2.", "2 intervals. Each interval is 0.5."]}]}

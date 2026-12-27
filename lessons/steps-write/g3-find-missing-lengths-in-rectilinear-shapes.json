@@ -674,8 +674,8 @@
   "say": [
    "The 3 parts add",
    "to the whole side.",
-   "2 cm + 4",
-   "cm + 5 cm = 11 cm"
+   "2 cm + 4 cm",
+   "+ 5 cm = 11 cm"
   ],
   "answer": "2 cm + 4 cm + 5 cm = 11 cm · 1 cm + 3 cm + 7 cm = 11 cm. Also 1, 2, 8 or 1, 4, 6 or 2, 3, 6.",
   "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["? cm + ? cm + ? cm = 11 cm"]}]]], "write": [[{"k": "own", "marks": [["ring", 94.1, 127.1, 92.3, 42.6], ["line", 189.9, 9.9, 189.9, 283.3, "o"]]}, {"k": "eq", "rows": ["? cm + ? cm + ? cm = 11 cm"]}], [{"k": "own", "marks": [["ring", 308.9, 18.8, 46.2, 35.5], ["ring", 399.5, 91.6, 46.2, 35.5], ["ring", 488.2, 205.2, 46.2, 35.5], ["line", 310.7, 9.9, 310.7, 59.6, "o"], ["line", 401.2, 59.6, 401.2, 159, "o"], ["line", 490, 159, 490, 283.3, "o"]]}, {"k": "eq", "rows": ["? cm + ? cm + ? cm = 11 cm"]}], [{"k": "own", "marks": [["t", 394, 35.0, "= 2 cm", "r", 27], ["t", 484, 110.0, "= 4 cm", "r", 27], ["t", 574, 222.5, "= 5 cm", "r", 27]]}, {"k": "eq", "rows": ["? cm + ? cm + ? cm = 11 cm"]}], [{"k": "own", "marks": [["t", 394, 35.0, "= 2 cm", "r", 27], ["t", 484, 110.0, "= 4 cm", "r", 27], ["t", 574, 222.5, "= 5 cm", "r", 27]]}, {"k": "eq", "rows": ["2 cm + 4 cm + 5 cm = 11 cm", "1 cm + 3 cm + 7 cm = 11 cm"]}]]}

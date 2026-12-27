@@ -465,8 +465,8 @@
   "say": [
    "Put the meter stick next",
    "to the thing.",
-   "taller than 1 m:",
-   "door and date palm"
+   "taller than 1 m: door",
+   "shorter than 1 m: chair"
   ],
   "answer": "Taller than 1 m: door and date palm · shorter than 1 m: chair and school bag. Check each thing next to a meter stick.",
   "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["taller than 1 m: ? and ?"]}]], "write": [{"k": "eq", "rows": ["taller than 1 m: ? and ?"]}, {"k": "eq", "rows": ["taller than 1 m: door and ?"]}, {"k": "eq", "rows": ["taller than 1 m: door and ?"]}, {"k": "eq", "rows": ["taller than 1 m: door and date palm", "shorter than 1 m: chair and school bag"]}]}

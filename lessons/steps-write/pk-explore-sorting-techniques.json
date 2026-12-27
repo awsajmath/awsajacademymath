@@ -425,7 +425,8 @@
    "Pick 1 color.",
    "Draw big, then small.",
    "The color",
-   "is the same and the sizes"
+   "is the same and the sizes",
+   "are different."
   ],
   "answer": "The color is the same and the sizes are different. Any color and any shape works.",
   "pic": {"first": true, "see": [], "write": [{"k": "own"}, {"k": "own", "marks": [["paint", "M75 115a82 82 0 1 0 164 0a82 82 0 1 0 -164 0z", "b"], ["paint", "M118.46 115a12.3 12.3 0 1 0 24.6 0a12.3 12.3 0 1 0 -24.6 0z", "y"], ["paint", "M170.94 115a12.3 12.3 0 1 0 24.6 0a12.3 12.3 0 1 0 -24.6 0z", "y"]]}, {"k": "own", "marks": [["paint", "M75 115a82 82 0 1 0 164 0a82 82 0 1 0 -164 0z", "b"], ["paint", "M118.46 115a12.3 12.3 0 1 0 24.6 0a12.3 12.3 0 1 0 -24.6 0z", "y"], ["paint", "M170.94 115a12.3 12.3 0 1 0 24.6 0a12.3 12.3 0 1 0 -24.6 0z", "y"], ["paint", "M449 115a34 34 0 1 0 68 0a34 34 0 1 0 -68 0z", "b"], ["paint", "M467.02 115a5.1 5.1 0 1 0 10.2 0a5.1 5.1 0 1 0 -10.2 0z", "y"], ["paint", "M488.78 115a5.1 5.1 0 1 0 10.2 0a5.1 5.1 0 1 0 -10.2 0z", "y"]]}, {"k": "own", "marks": [["paint", "M75 115a82 82 0 1 0 164 0a82 82 0 1 0 -164 0z", "b"], ["paint", "M118.46 115a12.3 12.3 0 1 0 24.6 0a12.3 12.3 0 1 0 -24.6 0z", "y"], ["paint", "M170.94 115a12.3 12.3 0 1 0 24.6 0a12.3 12.3 0 1 0 -24.6 0z", "y"], ["paint", "M449 115a34 34 0 1 0 68 0a34 34 0 1 0 -68 0z", "b"], ["paint", "M467.02 115a5.1 5.1 0 1 0 10.2 0a5.1 5.1 0 1 0 -10.2 0z", "y"], ["paint", "M488.78 115a5.1 5.1 0 1 0 10.2 0a5.1 5.1 0 1 0 -10.2 0z", "y"]]}]}

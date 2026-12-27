@@ -285,10 +285,12 @@
   ],
   "why": "The day goes from a.m. to p.m. at noon.",
   "say": [
-   "a.m. is before noon. p.m.",
+   "a.m. is before noon.",
+   "p.m.",
    "is after noon.",
-   "9:30 a.m.",
-   ", 11:00 a.m."
+   "9:30 a.m.,",
+   "11:00 a.m.,",
+   "1:15 p.m."
   ],
   "answer": "9:30 a.m. , 11:00 a.m. , 1:15 p.m · 9:30 a.m. , 12:20 p.m. , 1:15 p.m · 9:30 a.m. , 1:00 p.m. , 1:15 p.m. After 9:30 a.m. and before 1:15 p.m. 12:00 noon is p.m.",
   "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["9:30 a.m. , ? , 1:15 p.m."]}]], "write": [{"k": "eq", "rows": ["9:30 a.m. , ? , 1:15 p.m."]}, {"k": "eq", "rows": ["9:30 a.m. , ? , 1:15 p.m."]}, {"k": "eq", "rows": ["9:30 a.m. , ? , 1:15 p.m."]}, {"k": "eq", "rows": ["9:30 a.m. , 11:00 a.m. , 1:15 p.m.", "9:30 a.m. , 12:20 p.m. , 1:15 p.m.", "9:30 a.m. , 1:00 p.m. , 1:15 p.m."]}]}
@@ -523,8 +525,8 @@
   "why": "Each hour comes 1 time in a.m. and 1 time in p.m.",
   "say": [
    "7:00 comes 2 times every day.",
-   "7:00 a.m.:",
-   "eat breakfast 7:00 p.m.:"
+   "7:00 a.m.: eat breakfast",
+   "7:00 p.m.: do homework"
   ],
   "answer": "7:00 a.m.: eat breakfast 7:00 p.m.: do homework. a.m. is a morning thing. p.m. is an evening thing.",
   "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["7:00 a.m.: ? 7:00 p.m.: ?"]}]], "write": [{"k": "eq", "rows": ["7:00 a.m.: ? 7:00 p.m.: ?"]}, {"k": "eq", "rows": ["7:00 a.m.: eat breakfast 7:00 p.m.: ?"]}, {"k": "eq", "rows": ["7:00 a.m.: eat breakfast 7:00 p.m.: do homework"]}, {"k": "eq", "rows": ["7:00 a.m.: eat breakfast 7:00 p.m.: do homework"]}]}

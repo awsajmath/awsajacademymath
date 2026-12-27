@@ -418,7 +418,7 @@
   "say": [
    "Pick the rope first.",
    "Then subtract 12.",
-   "rope 40 in string 28 in"
+   "rope 30 in string 18 in"
   ],
   "answer": "Rope 40 in string 28 in · rope 30 in string 18 in · rope 65 in string 53 in. Check: rope − string = 12 inches.",
   "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["rope ? in string ? in"]}]], "write": [{"k": "eq", "rows": ["rope ? in string ? in"]}, {"k": "eq", "rows": ["rope ? in string ? in"]}, {"k": "eq", "rows": ["rope ? in string ? in"]}, {"k": "eq", "rows": ["rope 40 in string 28 in", "rope 30 in string 18 in", "rope 65 in string 53 in"]}]}
@@ -503,7 +503,7 @@
   "say": [
    "Pick a crayon.",
    "Then subtract from 19.",
-   "crayon 9 cm: 10 cm shorter"
+   "crayon 11 cm: 8 cm shorter"
   ],
   "answer": "Crayon 9 cm: 10 cm shorter · crayon 11 cm: 8 cm shorter · crayon 13 cm: 6 cm shorter. 10 cm (9 shorter) and 12 cm (7 shorter) work too.",
   "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["crayon ? cm: ? cm shorter"]}]], "write": [{"k": "eq", "rows": ["crayon ? cm: ? cm shorter"]}, {"k": "eq", "rows": ["crayon ? cm: ? cm shorter"]}, {"k": "eq", "rows": ["crayon ? cm: ? cm shorter"]}, {"k": "eq", "rows": ["crayon 9 cm: 10 cm shorter", "crayon 11 cm: 8 cm shorter", "crayon 13 cm: 6 cm shorter"]}]}

@@ -475,7 +475,7 @@
   "say": [
    "Pick a number for Mona.",
    "Omar has 6 more.",
-   "Mona 4 · Omar 10"
+   "Mona 7 · Omar 13"
   ],
   "answer": "Mona 4 · Omar 10 · Mona 7 · Omar 13 · Mona 9 · Omar 15. Check: Omar minus Mona is 6.",
   "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["Mona ? · Omar ?"]}]]], "write": [[{"k": "own", "marks": [["t", 239.0, 39, "7", "r", 40]]}, {"k": "eq", "rows": ["Mona ? · Omar ?"]}], [{"k": "own", "marks": [["t", 239.0, 39, "7", "r", 40], ["t", 341.0, 218, "13", "r", 40]]}, {"k": "eq", "rows": ["Mona ? · Omar ?"]}], [{"k": "own", "marks": [["t", 239.0, 39, "7", "r", 40], ["t", 341.0, 218, "13", "r", 40]]}, {"k": "eq", "rows": ["Mona ? · Omar ?"]}], [{"k": "own", "marks": [["t", 239.0, 39, "7", "r", 40], ["t", 341.0, 218, "13", "r", 40]]}, {"k": "eq", "rows": ["Mona 4 · Omar 10", "Mona 7 · Omar 13", "Mona 9 · Omar 15"]}]]}
