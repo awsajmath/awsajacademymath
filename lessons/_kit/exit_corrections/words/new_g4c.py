@@ -13,12 +13,12 @@ D['g4-compare-and-order-fractions-greater-than-1'] = [Q('5/2 > 9/4. In order: 1 
         s('Draw the 3 numbers', FR((13, 4, '3 1/4'), (11, 6, '1 5/6', 'y'), (19, 8, '2 3/8', 'g')), 'Count the full bars in each: 3, 1 and 2.'),
         s('Look at the wholes', TB(['3 1/4', '3 wholes'], ['1 5/6', '1 whole'], ['2 3/8', '2 wholes'], hi=[(None, 1)]), 'Which has the fewest wholes? **1 5/6**.'),
         s('Put them in order', FR((11, 6, '1 5/6', 'y'), (19, 8, '2 3/8', 'g'), (13, 4, '3 1/4')), 'Smallest first: **1 5/6, 2 3/8, 3 1/4**')],
-        ('Order 4 1/8, 2 3/4, 3 1/2. Smallest first.', '2 3/4, 3 1/2, 4 1/8', '4 1/8, 3 1/2, 2 3/4'), use=STR),
+        ('Which is smallest: 4 1/8, 2 3/4 or 3 1/2?', '2 3/4', '4 1/8'), show=2, use=STR),
     W('3 1/4, 2 3/8, 1 5/6', 'Started with the greatest', 'The order is from greatest to smallest. The words say smallest first.', 'Read the arrow: smallest to greatest.', [
         s('Read the words', E('smallest → greatest'), 'Where do we start? With the **smallest**.'),
         s('Find them on a line', NL(0, 4, 1, m=[(11 / 6, '1 5/6', 'r'), (2.375, '2 3/8', 'b'), (3.25, '3 1/4', 'b')]), 'The smallest is nearest to 0: **1 5/6**.'),
         s('Read from left to right', FR((11, 6, '1 5/6', 'y'), (19, 8, '2 3/8', 'g'), (13, 4, '3 1/4')), 'The bars get longer: **1 5/6, 2 3/8, 3 1/4**')],
-        ('Order 2 3/4, 4 1/8, 3 1/2. Smallest first.', '2 3/4, 3 1/2, 4 1/8', '4 1/8, 3 1/2, 2 3/4'), use=STR)])]
+        ('Smallest first: 2 1/4, 5 1/3, 4 1/2. Which is first?', '2 1/4', '5 1/3'), show=0, use=STR)])]
 
 # ---------------------------------------------------------------- add a whole number
 D['g4-add-to-a-mixed-number'] = [Q('3 4/7 + 5 = 8 4/7', '8 4/7', [

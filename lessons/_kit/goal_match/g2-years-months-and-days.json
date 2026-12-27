@@ -169,6 +169,98 @@
     }
    },
    "materials": "1 year calendar, 1 calculator"
+  },
+  "exit-1": {
+   "item": "dict(OLD, prompt=\"Write &lt;, &gt; or =.\", work=AN(fr(\"6 weeks {B} 1 month\"), \"&gt;\"), a=\"6 weeks > 1 month (42 days is more than any month)\")",
+   "g": {
+    "intro": "In this problem we compare weeks and a month.",
+    "teach": "6 weeks is 42 days. The longest month has 31 days, so 6 weeks is more.",
+    "how": [
+     "6 weeks: 6 × 7 = 42 days.",
+     "1 month: 31 days or fewer.",
+     "42 is more than 31. Write >."
+    ],
+    "say": "6 weeks is [42] days. / A month is *31 or fewer*. | 6 weeks [>] 1 month.",
+    "tier": "Count in 7s first: 7, 14, 21, 28, 35, 42.",
+    "watch": "Writing < (a month is a bigger unit). Response: “How many days are in 6 weeks?”",
+    "concrete": [
+     "Lay 6 strips of 7 squares: 42.",
+     "Lay a strip of 31 squares next to them.",
+     "The 6 weeks go past the month."
+    ],
+    "visual": [
+     "Draw 6 jumps of 7 on a number line: 42.",
+     "Mark 31.",
+     "42 is further along."
+    ],
+    "words": "Change both to days. Then compare.",
+    "best": [
+     {
+      "k": "barmodel",
+      "mode": "compare",
+      "bars": [
+       {
+        "label": "6 weeks",
+        "value": 42
+       },
+       {
+        "label": "1 month (31)",
+        "value": 31
+       }
+      ],
+      "diff": "?",
+      "answer": 11,
+      "unit": "days"
+     },
+     {
+      "k": "equalgroups",
+      "groups": 6,
+      "each": 7,
+      "total": "?",
+      "answer": 42
+     },
+     {
+      "k": "compare",
+      "a": 42,
+      "b": 31,
+      "towers": false
+     }
+    ]
+   },
+   "steps": {
+    "goal": "We find: <, > or = for 6 weeks and 1 month.",
+    "steps": [
+     "1 week is 7 days. 6 × 7 = 42 days.",
+     "The longest month has 31 days.",
+     "42 is more than 31.",
+     "So write >: 6 weeks > 1 month."
+    ],
+    "why": "No month has 42 days.",
+    "say": [
+     "6 weeks is 42 days.",
+     "A month has 31 days or fewer.",
+     "6 weeks > 1 month."
+    ],
+    "answer": "6 weeks > 1 month.",
+    "boxes": [
+     ">"
+    ]
+   },
+   "line": "Changes weeks to days: 42 is more than any month.",
+   "materials": "1 year calendar",
+   "show": [
+    ">"
+   ],
+   "g3": {
+    "say": "Show me what you learned today on your own.",
+    "ask": "How many days are in 6 weeks?",
+    "right": "1: 365; 366 · 2: 6 weeks > 1 month",
+    "mistake": "2: writes <: thinks a month is always more."
+   }
+  },
+  "exit-0": {
+   "item": "dict(OLD, work=AN(fr(\"Year: {B} days\") + fr(\"Leap year: {B} days\"), \"365\", \"366\"), a=\"365; 366\")",
+   "text": []
   }
  }
 }

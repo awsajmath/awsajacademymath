@@ -245,7 +245,7 @@
    "materials": "5 yellow cubes, 2 green cubes, 2 color cards"
   },
   "youdo-6": {
-   "item": "dict(OLD, work=tf_rows(\"3 : 2 is read “3 to 2”.\", \"In 4 red to 6 blue, red : blue = 6 : 4.\", \"In 3 blue to 1 green, green : blue = 1 : 3.\"), a=\"True; False (4 : 6); True\")",
+   "item": "dict(OLD, work=tf_rows(\"3 : 2 is read “3 to 2”\", \"In 4 red to 6 blue, red : blue = 6 : 4\", \"In 3 blue to 1 green, green : blue = 1 : 3\"), a=\"True; False (4 : 6); True\")",
    "g": {
     "intro": "In this problem we decide true or false.",
     "teach": "The : is read “to”. The first amount named is written first.",

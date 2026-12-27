@@ -30,16 +30,16 @@ D['g2-how-many-ways'] = [Q('2 shirts and 4 shorts: 8 ways', '8 ways', [
 RULER = 'a cm ruler'
 _door = 'From 1 m to 2 m: 10 equal gaps. A door is 8 gaps past 1 m. How tall?'
 _M = lambda **o: NL(0, 10, 1, t=[(0, '1 m'), (10, '2 m')], **o)
-D['g2-measure-in-metres-and-centimetres'] = [Q('A is 9 cm. B is 1 m and 70 cm', '9 cm, 1 m and 70 cm', [
+D['g2-measure-in-metres-and-centimetres'] = [Q('A is 4 cm. B is 1 m and 70 cm', '4 cm, 1 m and 70 cm', [
     W('1 m and 7 cm', 'Counted each mark as 1 cm', 'Counted 7 marks after 1 m and wrote 7 cm. On the tall stick each mark is **10 cm**.', 'Each mark is 10 cm. Count in 10s.', [
         S('Count all the gaps', _M(j=[(i, i + 1, str(i + 1)) for i in range(10)]), '“1 m is 100 cm. 10 gaps, so each gap is **10 cm**.”'), S('Count on in 10s', _M(j=[(i, i + 1, str(10 * i + 10)) for i in range(7)]), '“Start at 1 m: 10, 20, 30, 40, 50, 60, **70**.”'),
-        S('Write m, then cm', TB(['m', 'cm'], ['1', '70'], h=1, z=34), '“The plant is **1 m and 70 cm** tall. The line is 9 cm.”')], (_door, '1 m and 80 cm', '1 m and 8 cm'), use='a meter stick'),
+        S('Write m, then cm', TB(['m', 'cm'], ['1', '70'], h=1, z=34), '“The plant is **1 m and 70 cm** tall. The line is 4 cm.”')], (_door, '1 m and 80 cm', '1 m and 8 cm'), use='a meter stick'),
     W('0 m and 70 cm', 'Forgot the first meter', 'Counted 70 cm well, but started at 1 m. The plant is taller than 1 m.', 'Write the 1 m first. Then the extra cm.', [
         S('Find 1 m', LB(('1 m', 100, 'b', '1 m'), ('Plant', 170, 'g')), '“Is the plant taller than 1 m?” (Yes)'), S('Find the extra part', BM([(100, '1 m', 'b'), (70, '70 cm', 'y')], top='plant'), '“1 whole meter, and **70 cm** more.”'),
-        S('Write both parts', TB(['m', 'cm'], ['1', '70'], h=1, z=34), '“The plant is **1 m and 70 cm** tall. The line is 9 cm.”')], (_door, '1 m and 80 cm', '80 cm'), use='a meter stick'),
-    W('A is 10 cm', 'Read the end of the ruler', 'Read the last number on the ruler, or counted the numbers 0 to 9. The line ends at 9.', 'Look where the line ends: 9.', [
-        S('Trace the line', RL(10, (0, 9)), '“Start at 0. Move along the line. Stop when it stops.”'), S('Count the spaces', NL(0, 10, 1, j=[(i, i + 1, str(i + 1)) for i in range(9)]), '“1, 2, 3, 4, 5, 6, 7, 8, **9**.”'),
-        S('Write the length', LB(('Line A', 9, 'p', '9 cm'), ('Ruler', 10, 'y', '10 cm')), '“Line A is **9 cm**. The plant is 1 m and 70 cm.”')], ('Draw a line from 0 to 7 cm over a 10 cm ruler. How long is it?', '7 cm', '10 cm or 8 cm'), use=RULER)])]
+        S('Write both parts', TB(['m', 'cm'], ['1', '70'], h=1, z=34), '“The plant is **1 m and 70 cm** tall. The line is 4 cm.”')], (_door, '1 m and 80 cm', '80 cm'), use='a meter stick'),
+    W('A is 5 cm', 'Counted numbers, not spaces', 'Counted the numbers 0, 1, 2, 3, 4. That is 5 numbers, but only 4 spaces.', 'Count the spaces from 0 to 4.', [
+        S('Trace the line', RL(10, (0, 4)), '“Start at 0. Move along the line. Stop when it stops.”'), S('Count the spaces', NL(0, 10, 1, j=[(i, i + 1, str(i + 1)) for i in range(4)]), '“1, 2, 3, **4**. Each space is 1 cm.”'),
+        S('Write the length', LB(('Line A', 4, 'p', '4 cm'), ('Ruler', 10, 'y', '10 cm')), '“Line A is **4 cm**. The plant is 1 m and 70 cm.”')], ('Draw a line from 0 to 7 cm over a 10 cm ruler. How long is it?', '7 cm', '8 cm'), use=RULER)])]
 
 D['g2-metres-centimetres-and-millimetres'] = [Q('The best unit for a bus: m', 'm', [
     W('cm', 'Looked at the small picture', 'Measured the bus in the picture. A real bus is very long, so cm are too small.', 'Think of a real bus, not the picture.', [
@@ -86,3 +86,13 @@ D['g2-use-scales'] = [Q('0 to 120 in 4 gaps: 30 each, arrow at 90', '30 and 90',
         S('Test 10', NL(0, 40, 10, m=[(40, 'end', 'r')]), '“10, 20, 30, 40. We need 120. Too small.”'), S('Share 120', BM([(30, '30', 'b')] * 4, top='120'), '“4 gaps make 120. Each gap is **30**.”'),
         S('Count on to the arrow', NL(0, 120, 30, m=[(90, 'arrow', 'r')]), '“30, 60, **90**. The arrow is at **90**.”')],
         ('Draw a line 0 to 80 with 4 equal gaps. What is each worth?', '20', '10'), use='a number line')])]
+
+from g2_3 import shared, HC, Y
+D['g2-divide-a-2-digit-number-by-a-1-digit-number-with-remainders'] = [g2_3.D['g2-divide-a-2-digit-number-by-a-1-digit-number-with-remainders'][0],
+    Q('19 ÷ 5: no remainder of 5. 19 ÷ 5 = 3 r 4', 'No. 3 r 4', [
+    W('Yes', 'Thinks 5 can be left over', 'Thinks any number can be left over. But 5 left over makes 1 more group of 5.', '5 left over is 1 more group. The remainder is less than 5.', [
+        S('Show 5 left over', SQ('rrrrr'), '“5 are left. Can I make 1 more group of 5?” (Yes)'), S('Ring the new group', G(5, w='group'), '“So 5 is never left over. It is a group.”'),
+        S('Now share 19', shared(19, 5), '“**No**. 3 groups of 5, and 4 are left. **19 ÷ 5 = 3 r 4**”')], ('Can 17 ÷ 3 have r 3?', 'No, 5 r 2', 'Yes'), use=Y),
+    W('4 r 1', 'Went past 19', 'Counted in 5s to 20, 1 group too many. Wrote the 1 from 19 to 20.', 'Stop before you pass 19: 15, not 20.', [
+        S('Count in 5s', HC(5, 20, by=5, c=4, hi=[15]), '“Which is the last number before 19?” (15)'), S('Make 3 groups', shared(19, 5), '“3 groups of 5 is 15. **4** are left.”'),
+        S('Check it', E('3 × 5 + 4 = 19', '19 ÷ 5 = **3 r 4**'), '“15 and 4 is 19. The answer is **3 r 4**.”')], ('17 ÷ 3 =', '5 r 2', '6 r 1'), use=Y)], short='Remainder of 5?')]

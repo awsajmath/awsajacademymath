@@ -249,11 +249,17 @@
     }
    },
    "line": "Multiplies and writes it in a table.",
-   "show": [
-    "108",
-    "80"
-   ],
-   "materials": "1 foot ruler, 80 cubes"
+   "materials": "1 foot ruler, 80 cubes",
+   "draw": [
+    [
+     "t",
+     298,
+     102,
+     "108",
+     "r",
+     32
+    ]
+   ]
   }
  }
 }

@@ -127,7 +127,7 @@ D[k] = [O4[k][0], Q('Counters for 1.324: 1 one, 3, 2 and 4', '1, 3, 2, 4 counter
 
 k = 'g4-order-and-compare-decimals-same-number-of-decimal-places'
 D[k] = [Q('0.756 > 0.719 and 2.416 < 2.461', '> and <', [
-    W('> and >', 'Looked at the last digit', 'For 2.416 and 2.461: saw 6 and 1 at the end. But the **hundredths** come before the thousandths.', 'Start at the left. Hundredths decide.', [
+    W('< and >', 'Looked at the last digit', 'Compared only the last digits: 6 and 9, then 6 and 1. But the **hundredths** come first.', 'Start at the left. Hundredths decide.', [
         S('Write them on a chart', PD(['2.', '4', '1', '6'], ['2.', '4', '6', '1'], n=4), '“Start at the left. Ones: the same. Tenths: the **same**.”'),
         S('Compare the hundredths', PD(['2.', '4', '1', '6'], ['2.', '4', '6', '1'], n=4, hi=2), '“1 hundredth and 6 hundredths. Which is less?” (1)'),
         S('Write the sign', E('2.416 ((<)) 2.461'), '“1 hundredth is less than 6 hundredths. **2.416 < 2.461**”')],

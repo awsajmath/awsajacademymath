@@ -164,6 +164,20 @@
     "ask": "How many spaces from 0 to 1?",
     "right": "10/12 = 5/6",
     "mistake": "Writes 11/13: counts the marks, not the spaces."
+   },
+   "show": {
+    "v": [
+     "",
+     "",
+     "",
+     ""
+    ],
+    "at": {
+     "1": "10",
+     "2": "12",
+     "3": "5",
+     "4": "6"
+    }
    }
   },
   "exit-1": {
@@ -328,7 +342,29 @@
     "right": "1: 6/9 = 2/3 · 2: 6/10 = 3/5",
     "mistake": "Writes 3/10 for 2: divides the top by 2 but not the bottom."
    },
-   "line": "6/10 = 3/5: names the point, then simplifies."
+   "line": "6/10 = 3/5: names the point, then simplifies.",
+   "show": {
+    "v": [
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     ""
+    ],
+    "at": {
+     "1": "6",
+     "2": "9",
+     "4": "2",
+     "5": "3",
+     "7": "6",
+     "8": "10",
+     "9": "3",
+     "10": "5"
+    }
+   }
   }
  }
 }

@@ -413,7 +413,73 @@
      "5 faces.",
      "4 + 1 = 5 vertices."
     ],
-    "answer": "5 faces and 5 vertices."
+    "answer": "5 faces and 5 vertices.",
+    "keep": [
+     [
+      {
+       "k": "own",
+       "marks": []
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "1 square"
+       ]
+      }
+     ],
+     [
+      {
+       "k": "own",
+       "marks": []
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "4 triangles"
+       ]
+      }
+     ],
+     [
+      {
+       "k": "own",
+       "marks": []
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "1 + 4 = 5 faces"
+       ]
+      }
+     ],
+     [
+      {
+       "k": "own",
+       "marks": []
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "4 + 1 = 5 vertices"
+       ]
+      }
+     ],
+     [
+      {
+       "k": "own",
+       "marks": []
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "5 faces, 5 vertices"
+       ]
+      }
+     ]
+    ],
+    "pic": {
+     "first": true,
+     "see": []
+    }
    }
   },
   "exit-1": {
@@ -574,5 +640,11 @@
     "5"
    ]
   }
- }
+ },
+ "swap": [
+  [
+   "youdo-6",
+   "youdo-7"
+  ]
+ ]
 }

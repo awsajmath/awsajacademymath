@@ -213,7 +213,19 @@
    "show": [
     "TM"
    ],
-   "materials": "2 sticky dots, string"
+   "materials": "2 sticky dots, string",
+   "draw": {
+    "1": [
+     [
+      "line",
+      68,
+      126,
+      260,
+      78,
+      "r"
+     ]
+    ]
+   }
   }
  }
 }

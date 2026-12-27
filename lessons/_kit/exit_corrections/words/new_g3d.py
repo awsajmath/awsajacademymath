@@ -123,6 +123,6 @@ D['g3-lines-of-symmetry'] = [Q('2 lines of symmetry, both diagonal', '2 diagonal
         ('Draw a rectangle that is not a square. How many lines?', '2', '1'), use='a paper copy of the shape'),
     W('4 lines', 'Counted it like a square', 'A square has 4 lines. But this shape has 2 corners cut off, so 2 of the folds do not match.', 'Try every fold. Count only the matches.', [
         S('Look at a full square', SH(dict(t='square', c='y', sym=[0, 45, 90, 135])), '“A square has 4 lines. Is our shape a full square? (No)”'),
-        S('Fold our shape down the middle', cut('d', flip=1), '“The halves do **not** match. Straight across does not match too.”'),
+        S('Fold our shape down the middle', cut('d', flip=1), '“The halves do **not** match. Straight across does not match either.”'),
         S('Count the folds that match', cut('ab'), '“Only the 2 diagonal folds match: **2** lines.”')],
         ('Draw a rectangle that is not a square. How many lines?', '2', '4'), use='a paper copy of the shape')])]

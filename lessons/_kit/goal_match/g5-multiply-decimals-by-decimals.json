@@ -194,7 +194,7 @@
    ]
   },
   "exit-0": {
-   "item": "dict(wide=True, prompt=\"Use the grid to find 0.6 × 0.3.\", svg=hgrid(cols=6, rows=3, top_lab=\"0.6\", side_lab=\"0.3\", cell=18, write=True), work=AN(S(\"6 tenths × 3 tenths = □ hundredths\", \"0.6 × 0.3 = □\"), \"18\", \"0.18\"), a=\"18 hundredths. 0.6 × 0.3 = 0.18.\")",
+   "item": "dict(wide=True, prompt=\"Use the grid to find 0.6 × 0.3.\", svg=hgrid(cols=6, rows=3, top_lab=\"0.6\", side_lab=\"0.3\", cell=18, write=True), work=AN(S(\"Green: □ hundredths\", \"0.6 × 0.3 = □\"), \"18\", \"0.18\"), a=\"18 hundredths. 0.6 × 0.3 = 0.18.\")",
    "g": {
     "intro": "In this problem we use the grid to find 0.6 × 0.3.",
     "teach": "The green part is the product: 6 × 3 = 18 small squares, 18 hundredths.",

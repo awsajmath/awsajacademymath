@@ -4,7 +4,7 @@
  "gap": "The goal is to match a net to its 3D shape. The Exit shows no net: it asks for a number and repeats the shape of I Do 2.",
  "new": {
   "exit-0": {
-   "item": "(__import__(\"defs._yb71\", fromlist=[\"NETS\"]).NETS.update(ex_a=[(\"r\", 0, 0, 1, 1), (\"r\", 2, 0, 1, 1), (\"r\", 0, 1, 1, 1), (\"r\", 1, 1, 1, 1), (\"r\", 2, 1, 1, 1), (\"r\", 3, 1, 1, 1)], ex_b=[(\"r\", 0, 0, 1, 1), (\"r\", 1, 0, 1, 1), (\"r\", 2, 0, 1, 1), (\"r\", 2, 1, 1, 1), (\"r\", 3, 1, 1, 1), (\"r\", 4, 1, 1, 1)], ex_c=[(\"r\", 2, 0, 1, 1), (\"r\", 0, 1, 1, 1), (\"r\", 1, 1, 1, 1), (\"r\", 2, 1, 1, 1), (\"r\", 3, 1, 1, 1), (\"r\", 0, 2, 1, 1)], ex_d=[(\"r\", 1, 0, 3, 1), (\"r\", 1, 1, 3, 1), (\"r\", 1, 2, 3, 1), (\"r\", 1, 3, 3, 1), (\"r\", 0, 1, 1, 1), (\"r\", 4, 1, 1, 1)]) or 1) and dict(prompt=\"Circle all the nets that fold to make a cube.\", svg=nets_row([\"ex_a\", \"ex_b\", \"ex_c\"], per=3, cell=44, gap=34), work=choices([\"A\", \"B\", \"C\"]), a=\"B and C\")",
+   "item": "(__import__(\"defs._yb71\", fromlist=[\"NETS\"]).NETS.update(ex_a=[(\"r\", 0, 0, 1, 1), (\"r\", 2, 0, 1, 1), (\"r\", 0, 1, 1, 1), (\"r\", 1, 1, 1, 1), (\"r\", 2, 1, 1, 1), (\"r\", 3, 1, 1, 1)], ex_b=[(\"r\", 0, 0, 1, 1), (\"r\", 1, 0, 1, 1), (\"r\", 2, 0, 1, 1), (\"r\", 2, 1, 1, 1), (\"r\", 3, 1, 1, 1), (\"r\", 4, 1, 1, 1)], ex_c=[(\"r\", 2, 0, 1, 1), (\"r\", 0, 1, 1, 1), (\"r\", 1, 1, 1, 1), (\"r\", 2, 1, 1, 1), (\"r\", 3, 1, 1, 1), (\"r\", 0, 2, 1, 1)], ex_d=[(\"r\", 1, 0, 3, 1), (\"r\", 1, 1, 3, 1), (\"r\", 1, 2, 3, 1), (\"r\", 1, 3, 3, 1), (\"r\", 0, 1, 1, 1), (\"r\", 4, 1, 1, 1)]) or 1) and dict(prompt=\"Circle all the nets that fold to make a cube.\", svg=nets_row([\"ex_a\", \"ex_b\", \"ex_c\"], per=3, cell=44, gap=34), a=\"B and C\")",
    "g": {
     "intro": "In this problem we find the nets of a cube.",
     "teach": "6 squares is not enough. Each square must fold to a different face, with no overlap and no gap.",
@@ -102,14 +102,32 @@
    "line": "B and C: 6 squares that fold with no overlap.",
    "materials": "squared paper, scissors, 1 cube",
    "pick": [
-    1,
-    2,
-    4
+    1
    ],
-   "show": []
+   "show": [],
+   "draw": {
+    "0": [
+     [
+      "ring",
+      272,
+      3,
+      232,
+      206,
+      "r"
+     ],
+     [
+      "ring",
+      542,
+      3,
+      232,
+      206,
+      "r"
+     ]
+    ]
+   }
   },
   "exit-1": {
-   "item": "(__import__(\"defs._yb71\", fromlist=[\"NETS\"]).NETS.update(ex_a=[(\"r\", 0, 0, 1, 1), (\"r\", 2, 0, 1, 1), (\"r\", 0, 1, 1, 1), (\"r\", 1, 1, 1, 1), (\"r\", 2, 1, 1, 1), (\"r\", 3, 1, 1, 1)], ex_b=[(\"r\", 0, 0, 1, 1), (\"r\", 1, 0, 1, 1), (\"r\", 2, 0, 1, 1), (\"r\", 2, 1, 1, 1), (\"r\", 3, 1, 1, 1), (\"r\", 4, 1, 1, 1)], ex_c=[(\"r\", 2, 0, 1, 1), (\"r\", 0, 1, 1, 1), (\"r\", 1, 1, 1, 1), (\"r\", 2, 1, 1, 1), (\"r\", 3, 1, 1, 1), (\"r\", 0, 2, 1, 1)], ex_d=[(\"r\", 1, 0, 3, 1), (\"r\", 1, 1, 3, 1), (\"r\", 1, 2, 3, 1), (\"r\", 1, 3, 3, 1), (\"r\", 0, 1, 1, 1), (\"r\", 4, 1, 1, 1)]) or 1) and dict(prompt=\"Which 3D shape does this net make? Circle.\", svg=net(\"ex_d\", cell=56), work=mc([\"cube\", \"cuboid\", \"triangular prism\"]), a=\"b) rectangular prism\")",
+   "item": "(__import__(\"defs._yb71\", fromlist=[\"NETS\"]).NETS.update(ex_a=[(\"r\", 0, 0, 1, 1), (\"r\", 2, 0, 1, 1), (\"r\", 0, 1, 1, 1), (\"r\", 1, 1, 1, 1), (\"r\", 2, 1, 1, 1), (\"r\", 3, 1, 1, 1)], ex_b=[(\"r\", 0, 0, 1, 1), (\"r\", 1, 0, 1, 1), (\"r\", 2, 0, 1, 1), (\"r\", 2, 1, 1, 1), (\"r\", 3, 1, 1, 1), (\"r\", 4, 1, 1, 1)], ex_c=[(\"r\", 2, 0, 1, 1), (\"r\", 0, 1, 1, 1), (\"r\", 1, 1, 1, 1), (\"r\", 2, 1, 1, 1), (\"r\", 3, 1, 1, 1), (\"r\", 0, 2, 1, 1)], ex_d=[(\"r\", 1, 0, 3, 1), (\"r\", 1, 1, 3, 1), (\"r\", 1, 2, 3, 1), (\"r\", 1, 3, 3, 1), (\"r\", 0, 1, 1, 1), (\"r\", 4, 1, 1, 1)]) or 1) and dict(prompt=\"Which 3D shape does this net make? Circle.\", svg=net(\"ex_d\", cell=56), work=mc([\"cube\", \"rectangular prism\", \"triangular prism\"]), a=\"b) rectangular prism\")",
    "g": {
     "intro": "In this problem we match a net to its 3D shape.",
     "teach": "Count the faces and look at their shapes: 4 long rectangles and 2 squares make a rectangular prism.",
@@ -233,11 +251,29 @@
    "line": "4 rectangles and 2 squares: a rectangular prism.",
    "materials": "1 long box, squared paper, scissors",
    "pick": [
-    1,
-    2,
-    4
+    1
    ],
-   "show": []
+   "show": [],
+   "draw": {
+    "0": [
+     [
+      "ring",
+      272,
+      3,
+      232,
+      206,
+      "r"
+     ],
+     [
+      "ring",
+      542,
+      3,
+      232,
+      206,
+      "r"
+     ]
+    ]
+   }
   }
  }
 }

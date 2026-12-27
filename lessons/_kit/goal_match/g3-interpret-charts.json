@@ -211,6 +211,32 @@
    "pick": [
     1
    ]
+  },
+  "ido-1": {
+   "item": "dict(OLD, prompt=\"How many children chose science?\", svg=bar_graph([\"Art\", \"Science\", \"PE\", \"Math\"], [6, 3, 8, 5], 10, step=2, cw=80, gap=24, ylab=\"Children\", fs=34), notes=OLD[\"notes\"].replace(\"music\", \"science\"))",
+   "text": [
+    [
+     "Music",
+     "Science"
+    ],
+    [
+     "music",
+     "science"
+    ]
+   ]
+  },
+  "youdo-8": {
+   "item": "dict(OLD, prompt=\"How many children chose science?\", svg=picgraph([\"Art\", \"Science\", \"PE\"], [6, 10, 4], key=2, col=\"#8fd18a\"))",
+   "text": [
+    [
+     "Music",
+     "Science"
+    ],
+    [
+     "music",
+     "science"
+    ]
+   ]
   }
  }
 }

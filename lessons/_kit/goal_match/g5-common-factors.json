@@ -178,7 +178,7 @@
    "materials": "28 counters"
   },
   "exit-1": {
-   "item": "dict(OLD, prompt=\"What are the common factors of 28 and 42?\", work=AN(S(\"Common: □ □ □ □\"), \"1\", \"2\", \"7\", \"14\"), a=\"42: 1, 2, 3, 6, 7, 14, 21, 42. Common: 1, 2, 7, 14.\")",
+   "item": "dict(OLD, prompt=\"What are the common factors of 28 and 42?\", work=AN(S(\"Common: □ □ □ □\"), \"1\", \"2\", \"7\", \"14\"), a=\"1, 2, 7, 14\")",
    "g": {
     "intro": "In this problem we find the common factors of 28 and 42.",
     "teach": "A common factor is in both lists. 28 and 42 share 1, 2, 7 and 14.",

@@ -140,7 +140,11 @@
        ]
       }
      ]
-    ]
+    ],
+    "pic": {
+     "first": true,
+     "see": []
+    }
    },
    "materials": "18 counters, place value counters"
   }

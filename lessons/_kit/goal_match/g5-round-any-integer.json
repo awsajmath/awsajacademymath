@@ -1,11 +1,155 @@
 {
  "id": "G5_Round_any_integer",
  "module": "g5_round_any_integer",
- "gap": "The Exit has no number line. Every I Do shows a line with the 2 multiples already written.",
- "swap": [
-  [
-   "ido-2",
-   "youdo-2"
-  ]
- ]
+ "gap": "No I Do rounded with no number line and said why, but Exit 2 asks both.",
+ "new": {
+  "ido-2": {
+   "like": "youdo-2",
+   "item": "dict({k: v for k, v in OLD.items() if k != 'stars'}, wide=True, prompt=\"Round 6,420,000 to the nearest 1,000,000. Explain how you know.\", work=AN(fr(f\"{wb(9)}\"), \"6,000,000\"), a=\"6,000,000. It is before the midpoint, 6,500,000.\")",
+   "g": {
+    "intro": "In this problem we round to the nearest million and say why.",
+    "teach": "Look at the hundred thousands digit. It is 4, so 6,420,000 is before the midpoint, 6,500,000.",
+    "how": [
+     "Find the 2 multiples: 6,000,000 and 7,000,000.",
+     "The midpoint is 6,500,000.",
+     "The hundred thousands digit is 4: before the midpoint.",
+     "Write 6,000,000. Say why."
+    ],
+    "say": "I look at the *hundred thousands*. / The digit is [4]. / It is before the midpoint. | 6,420,000 rounds / to [6,000,000].",
+    "tier": "Choice of 2: 6,000,000 or 7,000,000? Is the next digit less than 5?",
+    "watch": "Writing 6,400,000. Response: “Is that a multiple of 1,000,000?”",
+    "concrete": [
+     "Put tape on the floor. Put a card at each end: 6,000,000 and 7,000,000.",
+     "Put a card at the midpoint: 6,500,000.",
+     "Stand on 6,420,000. Walk to the closer end: 6,000,000."
+    ],
+    "visual": [
+     "Draw a line from 6,000,000 to 7,000,000.",
+     "Mark the midpoint 6,500,000. Mark 6,420,000.",
+     "Circle the closer end: 6,000,000."
+    ],
+    "words": "Which 2 millions is it between? Is it before or past the midpoint?",
+    "best": [
+     {
+      "k": "numberline",
+      "from": 6000000,
+      "to": 7000000,
+      "step": 100000,
+      "labels": "all",
+      "marks": [
+       6420000,
+       6500000
+      ]
+     },
+     {
+      "k": "zoomline",
+      "n": "6,420,000",
+      "round": "1000000"
+     },
+     {
+      "k": "pvchart",
+      "digits": "6,420,000",
+      "cols": [
+       "M",
+       "HTh",
+       "TTh",
+       "Th",
+       "H",
+       "T",
+       "O"
+      ]
+     }
+    ]
+   },
+   "g3": {
+    "say": "There is no number line. I look at the next digit, then I say why.",
+    "ask": "Is 6,420,000 before or past the midpoint?",
+    "right": "6,000,000. It is before the midpoint, 6,500,000.",
+    "mistake": "Writes 6,400,000: rounds to the nearest 100,000."
+   },
+   "steps": {
+    "goal": "We find: 6,420,000 rounded to the nearest 1,000,000, and why.",
+    "steps": [
+     "6,420,000 is between 6,000,000 and 7,000,000.",
+     "Mark the midpoint: 6,500,000.",
+     "The hundred thousands digit is 4. 6,420,000 is before the midpoint.",
+     "So 6,420,000 rounds to 6,000,000."
+    ],
+    "why": "Before the midpoint, 6,000,000 is closer. That is the reason.",
+    "say": [
+     "The hundred thousands digit is 4.",
+     "It is before the midpoint.",
+     "6,420,000 rounds to 6,000,000."
+    ],
+    "answer": "6,000,000. The hundred thousands digit is 4, so 6,420,000 is before the midpoint, 6,500,000.",
+    "pic": {
+     "first": true,
+     "see": []
+    },
+    "keep": [
+     {
+      "k": "line",
+      "lo": 6000000,
+      "hi": 7000000,
+      "step": 100000,
+      "lab": "ends"
+     },
+     {
+      "k": "line",
+      "lo": 6000000,
+      "hi": 7000000,
+      "step": 100000,
+      "lab": [
+       6000000,
+       6500000,
+       7000000
+      ],
+      "half": 6500000
+     },
+     {
+      "k": "line",
+      "lo": 6000000,
+      "hi": 7000000,
+      "step": 100000,
+      "lab": [
+       6000000,
+       6500000,
+       7000000
+      ],
+      "half": 6500000,
+      "pts": [
+       [
+        6420000,
+        "6,420,000",
+        "r"
+       ]
+      ]
+     },
+     {
+      "k": "line",
+      "lo": 6000000,
+      "hi": 7000000,
+      "step": 100000,
+      "lab": [
+       6000000,
+       6500000,
+       7000000
+      ],
+      "half": 6500000,
+      "pts": [
+       [
+        6420000,
+        "6,420,000",
+        "r"
+       ]
+      ],
+      "ring": [
+       6000000
+      ]
+     }
+    ]
+   },
+   "materials": "tape, 3 cards"
+  }
+ }
 }

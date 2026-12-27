@@ -27,12 +27,7 @@ D['g5-draw-shapes-accurately'] = [g5_3.D['g5-draw-shapes-accurately'][0], Q('Dra
         S('Count the squares across', SQ('bbbbbbb', num=1), '“Touch each square: 1, 2, 3, 4, 5, 6, **7**.”'),
         S('Count the rows', A(3, 7, sq=1, by='r', s=1), '“1 row, 2 rows, **3 rows**.”'),
         S('Draw around the squares', A(3, 7, sq=1, lb=1), '“The rectangle is **7 squares long and 3 squares wide**.”')],
-        ('Draw a rectangle 5 squares long and 4 squares wide.', '5 by 4 rectangle', '4 by 3 rectangle'), use='squared paper and a ruler'),
-    W('Drew 4 by 3', 'Took the 3 away from 7', 'Drew 7 − 3 = 4 squares across. 7 is the length of the whole long side.', 'All 7 squares go along the long side.', [
-        S('Read the 2 numbers', TB(['long', 'wide'], ['7', '3'], h=1, z=34), '“7 squares long. 3 squares wide.”'),
-        S('Draw the long side', SQ('bbbbbbb', num=1), '“The long side is **7 squares**. We do not take 3 away.”'),
-        S('Draw 3 rows', A(3, 7, sq=1, lb=1), '“**7 squares long and 3 squares wide**.”')],
-        ('Draw a rectangle 6 squares long and 2 squares wide.', '6 by 2 rectangle', '4 by 2 rectangle'), use='squared paper and a ruler')], short='The rectangle')]
+        ('Draw a rectangle 5 squares long and 4 squares wide.', '5 by 4 rectangle', '4 by 3 rectangle'), use='squared paper and a ruler')], short='The rectangle')]
 
 # ---- nets
 NA, NB, NC = ('b b ', 'bbbb'), ('bbb  ', '  bbb'), ('  b ', 'bbbb', 'b   ')
@@ -64,12 +59,7 @@ D['g5-nets-of-3d-shapes'] = [Q('Nets B and C make a cube', 'B and C', [
         S('Count the faces', box(1), '“1, 2, 3, 4, 5, 6 faces. A cube has 6 too.”'),
         S('Look at the shapes', box(), '“Only the 2 yellow faces are squares. 4 are **long rectangles**.”'),
         S('Fold it', SH('prism'), '“It makes a long box: **b) rectangular prism**.”')],
-        ('A net has 2 squares and 4 long rectangles. Is it a cube?', 'No', 'Yes'), use='a long box'),
-    W('c) triangular prism', 'Saw only the 3 rectangles', 'Saw long rectangles and chose the prism with triangles. This net has **no triangles**.', 'The 2 end faces name the prism.', [
-        S('Find the 2 end faces', box(), '“What shape are the yellow ends?” (**Squares**)'),
-        S('Look at a triangular prism', SH('tri-prism'), '“Its 2 ends are triangles. Our net has no triangles.”'),
-        S('Fold our net', SH('prism'), '“Square ends and 4 rectangles: **b) rectangular prism**.”')],
-        ('A net has 6 rectangles. Which prism does it make?', 'rectangular prism', 'triangular prism'), use='a long box')], short='Which 3D shape?')]
+        ('A net has 2 squares and 4 long rectangles. Is it a cube?', 'No', 'Yes'), use='a long box')], short='Which 3D shape?')]
 
 # ---- the first quadrant
 PA = (9, 4, 'A', 'b')
@@ -83,15 +73,15 @@ D['g5-the-first-quadrant'] = [Q('A is (9, 4). B (2, 7): 2 across, 7 up', 'A (9, 
         S('Go across 2', CO(10, 10, ar=[(0, 0, 2, 0)]), '“B is (2, 7). The first number is 2. Go **across** 2.”'),
         S('Go up 7', CO(10, 10, ar=[(0, 0, 2, 0), (2, 0, 2, 7)], pt=[(2, 7, 'B', 'b')]), '“The second number is 7. Go **up** 7. Draw a dot.”'),
         S('Compare the 2 points', CO(10, 10, pt=[(2, 7, '(2, 7)', 'b'), (7, 2, '(7, 2)', 'r')]), '“Two different points. B is at **(2, 7)**.”')],
-        ('Plot (1, 5). How far across? How far up?', '1 across, 5 up', '5 across, 1 up'), use='squared paper')], short='Points A and B'), g5_2.D['g5-the-first-quadrant'][1]]
+        ('Plot (1, 5). How far across? How far up?', '1 across, 5 up', '5 across, 1 up'), use='squared paper')], short='Points A and B'), {**g5_2.D['g5-the-first-quadrant'][1], 'wrong': g5_2.D['g5-the-first-quadrant'][1]['wrong'][:1]}]
 
 # ---- four quadrants
 T = (-3, -4, 'T', 'b')
 D['g5-read-and-plot-points-in-four-quadrants'] = [Q('T is (−3, −4). V (−2, 5): left 2, up 5', 'T (−3, −4), V plotted', [
     W('Drew V at (2, 5)', 'Forgot the minus sign', 'Went right 2, not left 2. **−2** is on the left of 0.', 'Minus 2 means go left 2.', [
-        S('Find −2', CO(5, neg=1, pt=[(-2, 0, '−2', 'b')]), '“Is −2 left or right of 0?” (**Left**)'),
-        S('Go left 2, then up 5', CO(5, neg=1, ar=[(0, 0, -2, 0), (-2, 0, -2, 5)]), '“Across first: **left** 2. Then up 5.”'),
-        S('Compare the 2 points', CO(5, neg=1, pt=[(-2, 5, 'V', 'b'), (2, 5, '(2, 5)', 'r')]), '“The red point is on the right. V is at **(−2, 5)**.”')],
+        S('Find −2', CO(6, neg=1, pt=[(-2, 0, '−2', 'b')]), '“Is −2 left or right of 0?” (**Left**)'),
+        S('Go left 2, then up 5', CO(6, neg=1, ar=[(0, 0, -2, 0), (-2, 0, -2, 5)]), '“Across first: **left** 2. Then up 5.”'),
+        S('Compare the 2 points', CO(6, neg=1, pt=[(-2, 5, 'V', 'b'), (2, 5, '(2, 5)', 'r')]), '“The red point is on the right. V is at **(−2, 5)**.”')],
         ('Plot (−4, 1). Do you go left or right first?', 'left 4', 'right 4'), use=CGRID),
     W('T is (−4, −3)', 'Read down first', 'Read down 4 first, then left 3. The first number is for left or right.', 'Across first, then up or down.', [
         S('Start at (0, 0)', CO(5, neg=1, pt=[T]), '“Put your finger where the 2 dark lines cross.”'),
@@ -135,7 +125,7 @@ D['g5-reflections'] = [Q('The triangle flips down. P goes to (4, −2)', 'P (4, 
 
 # ---- hierarchy
 RL2 = dict(RH, l='4 equal sides')
-D['g5-classify-two-dimensional-figures-in-a-hierarchy'] = [Q('4 equal sides, no right angles: 3 names', 'rhombus and 2 more names', [
+D['g5-classify-two-dimensional-figures-in-a-hierarchy'] = [Q('4 equal sides, no right angles: 3 names', 'rhombus + names above it', [
     W('rhombus', 'Gave only 1 name', 'Rhombus is right, but a shape also has every name **above** it in the family tree.', 'Go up the tree for more names.', [
         S('Name the shape', SH(RL2, z=110), '“4 equal sides, no right angles: a **rhombus**.”'),
         S('Go up the tree', TB(['quadrilateral', '4 sides'], ['parallelogram', '2 pairs of parallel sides'], ['rhombus', '4 equal sides'], z=20, hi=[(0, None), (1, None)]), '“Does it have 2 pairs of parallel sides? Does it have 4 sides?” (**Yes**)'),

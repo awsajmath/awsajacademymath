@@ -174,7 +174,7 @@
    ]
   },
   "exit-1": {
-   "item": "dict(wide=True, prompt=\"Work out 26 × 5. Choose a way. Say why.\", svg=\"\", work=choices([\"26 × 10, then halve\", \"13 × 10\"]) + AN(__import__(\"defs._yb24\", fromlist=[\"fr\"]).fr(\"26 × 5 = {B}\"), \"130\") + __import__(\"defs._yb24\", fromlist=[\"fr\"]).fr(\"I chose it because ___.\"), a=\"130, with a reason (it is 1 easy fact)\")",
+   "item": "dict(wide=True, prompt=\"Find 26 × 5. Choose a way. Say why.\", svg=\"\", work=choices([\"26 × 10, then halve\", \"13 × 10\"]) + AN(__import__(\"defs._yb24\", fromlist=[\"fr\"]).fr(\"26 × 5 = {B}\"), \"130\") + __import__(\"defs._yb24\", fromlist=[\"fr\"]).fr(\"I chose it because ___.\"), a=\"130, with a reason (it is 1 easy fact)\")",
    "g": {
     "intro": "In this problem we choose a way to work out 26 × 5. Then we say why.",
     "teach": "Both ways are right: half of 260 is 130, and 13 × 10 = 130. Listen for a reason about fewer or easier steps.",

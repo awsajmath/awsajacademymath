@@ -274,6 +274,145 @@
    },
    "line": "8/10 and 8/100: reads the place of the last digit.",
    "materials": "2 hundred squares, 80 counters"
+  },
+  "wedo-1": {
+   "item": "dict(prompt=\"Write each decimal as a fraction.\", work=AN(fr(\"0.6 = {F} &nbsp;&nbsp;&nbsp; 0.06 = {F}\"), \"6\", \"10\", \"6\", \"100\"), a=\"0.6 = 6/10 and 0.06 = 6/100\")",
+   "g": {
+    "intro": "In this problem we write 2 decimals as fractions.",
+    "teach": "0.6 is 6 tenths: 6 over 10. 0.06 is 6 hundredths: 6 over 100.",
+    "how": [
+     "Find the place of the last digit.",
+     "0.6: tenths, so over 10.",
+     "0.06: hundredths, so over 100."
+    ],
+    "say": "The *last place* / gives the bottom number. | 0.6 is 6 [tenths]. / 0.06 is 6 [hundredths].",
+    "tier": "Do 0.6 first: shade 6 full columns. Then 0.06: shade 6 small squares.",
+    "watch": "Writing 6 over 10 for both. Response: “Point to the 6 in 0.06. Which place?”",
+    "concrete": [
+     "Cover 6 full columns of a hundred square: 0.6.",
+     "Cover 6 small squares of another: 0.06.",
+     "Say each one as a fraction."
+    ],
+    "visual": [
+     "Draw 2 hundred squares: shade 6 columns, then 6 small squares.",
+     "Write 6 over 10 and 6 over 100 under them."
+    ],
+    "words": "Tenths are over 10. Hundredths are over 100.",
+    "best": [
+     {
+      "k": "decimalgrid",
+      "shaded": 6
+     },
+     {
+      "k": "decimalgrid",
+      "shaded": 60
+     },
+     {
+      "k": "pvchart",
+      "cols": [
+       "O",
+       "t",
+       "h",
+       "th"
+      ],
+      "digits": "0.06"
+     }
+    ]
+   },
+   "g3": {
+    "say": "Say each decimal by its place, then write the fraction.",
+    "ask": "Which place is the 6 in?",
+    "right": "6/10 and 6/100",
+    "mistake": "Writes 6/10 for 0.06: reads hundredths as tenths."
+   },
+   "steps": {
+    "boxes": [
+     "6",
+     "10",
+     "6",
+     "100"
+    ],
+    "goal": "We find: 0.6 and 0.06 as fractions.",
+    "steps": [
+     "0.6 has 1 place after the point: 6 tenths.",
+     "0.06 has 2 places after the point: 6 hundredths.",
+     "Tenths are over 10. Hundredths are over 100.",
+     "So 0.6 = 6/10 and 0.06 = 6/100."
+    ],
+    "why": "The place of the last digit tells the size of the parts.",
+    "say": [
+     "0.6 is 6 tenths.",
+     "0.06 is 6 hundredths."
+    ],
+    "answer": "0.6 = 6/10 and 0.06 = 6/100.",
+    "pic": {
+     "first": true,
+     "see": []
+    },
+    "keep": [
+     {
+      "k": "sq100",
+      "n": 60,
+      "names": [
+       "0.6 = 6 tenths"
+      ]
+     },
+     {
+      "k": "sq100",
+      "n": [
+       60,
+       6
+      ],
+      "names": [
+       "0.6",
+       "0.06 = 6 hundredths"
+      ]
+     },
+     [
+      {
+       "k": "sq100",
+       "n": [
+        60,
+        6
+       ],
+       "names": [
+        "0.6",
+        "0.06"
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "0.6 = ?/10",
+        "0.06 = ?/100"
+       ],
+       "size": 34
+      }
+     ],
+     [
+      {
+       "k": "sq100",
+       "n": [
+        60,
+        6
+       ],
+       "names": [
+        "0.6",
+        "0.06"
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "0.6 = 6/10",
+        "0.06 = 6/100"
+       ],
+       "size": 34
+      }
+     ]
+    ]
+   },
+   "materials": "2 hundred squares, 66 counters"
   }
  }
 }

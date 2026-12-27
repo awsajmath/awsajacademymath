@@ -1,0 +1,38 @@
+{
+ "id": "G5_Multiply_fractions_by_integers",
+ "module": "g5_multiply_fractions_by_integers",
+ "gap": "The exit asks for a mixed number × a whole number. No You Do asked that.",
+ "swap": [
+  [
+   "youdo-3",
+   "youdo-4"
+  ]
+ ],
+ "new": {
+  "wedo-3": {
+   "item": "dict(OLD, prompt=\"How many bags does the horse eat in 4 weeks?\", svg=story([\"A horse eats\", (\"m\", 3, 1, 2)], [\"bags of hay a week.\"], fs=34), a=\"3 × 4 = 12; 1/2 × 4 = 2; 12 + 2 = 14 bags\")",
+   "text": [
+    [
+     "of food",
+     "of hay"
+    ],
+    [
+     "cans",
+     "bags"
+    ],
+    [
+     "half can",
+     "half bag"
+    ],
+    [
+     " can ",
+     " bag "
+    ],
+    [
+     "dog",
+     "horse"
+    ]
+   ]
+  }
+ }
+}

@@ -920,6 +920,293 @@
    ],
    "line": "Circles × and writes QR 5.45: the whole is missing.",
    "materials": "play money: riyals and dirhams"
+  },
+  "wedo-2": {
+   "item": "dict(OLD, prompt=\"Comics cost QR 3.29 each. Saad buys 5 comics. Saad pays with 2 QR 10 notes. How much change does Saad get?\")",
+   "g": {
+    "intro": "In this problem we find Saad's change.",
+    "teach": "2 steps: multiply to find the cost, then subtract from QR 20.",
+    "how": [
+     "2 QR 10 notes make QR 20.",
+     "The cost of 5 comics: QR 3.29 × 5 = QR 16.45.",
+     "The change: QR 20 − QR 16.45 = QR 3.55."
+    ],
+    "say": "*2 steps*: / multiply, then subtract. | QR 3.29 × 5 = QR [16.45]. / 20 − [16.45] = [3.55]. / Saad gets QR [3.55] change.",
+    "tier": "Give the first step: 5 comics cost QR 16.45 is written. Student finds 20 − 16.45.",
+    "watch": "Stopping at QR 16.45. Response: “You found the cost. Now the change.”",
+    "concrete": [
+     "Play money: put down 2 QR 10 notes.",
+     "5 comics cost QR 16.45. Count up: 55 dirhams to QR 17.",
+     "Then QR 3 to QR 20. The change is QR 3.55."
+    ],
+    "visual": [
+     "Bar: 5 parts of 3.29 = 16.45.",
+     "Number line from 16.45 to 20: jumps 0.55 and 3."
+    ],
+    "words": "Step 1: the cost. Step 2: the change.",
+    "best": [
+     {
+      "k": "column",
+      "op": "x",
+      "a": "3.29",
+      "b": "5",
+      "mode": "steps"
+     },
+     {
+      "k": "pvchart",
+      "digits": "3.29",
+      "cols": [
+       "O",
+       "t",
+       "h"
+      ]
+     },
+     {
+      "k": "numberline",
+      "from": 16,
+      "to": 20,
+      "step": 0.05,
+      "labels": [
+       16,
+       17,
+       20
+      ],
+      "open": true,
+      "jumps": [
+       [
+        16.45,
+        17,
+        "+0.55"
+       ],
+       [
+        17,
+        20,
+        "+3"
+       ]
+      ]
+     }
+    ]
+   },
+   "g3": {
+    "say": "Find the cost, then subtract from QR 20.",
+    "ask": "How much change does Saad get?",
+    "right": "QR 16.45. QR 20 − QR 16.45 = QR 3.55.",
+    "mistake": "Stops at QR 16.45: forgets to find the change from QR 20."
+   },
+   "steps": {
+    "goal": "We find: 5 × QR 3.29, then the change from QR 20.",
+    "steps": [
+     "Draw a bar model. 2 QR 10 notes make QR 20. The whole is QR 20.",
+     "Riyals: 5 × QR 3 = QR 15. Dirhams: 5 × 29 dh = 145 dh.",
+     "Exchange 100 dh for QR 1. The cost is QR 16.45.",
+     "Count up. Jump from QR 16.45 to QR 17: 55 dh.",
+     "Jump from QR 17 to QR 20: QR 3.",
+     "So the jumps make QR 3 and 55 dh. Saad gets QR 3.55 change."
+    ],
+    "why": "First we find the total cost. Then we count up to the money paid.",
+    "say": [
+     "5 comics cost QR 16.45.",
+     "Count up to QR 20.",
+     "The change is QR 3.55."
+    ],
+    "answer": "QR 16.45; QR 3.55",
+    "keep": [
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "parts": [
+         [
+          16.45,
+          "5 comics",
+          "b"
+         ],
+         [
+          3.55,
+          "change ?",
+          "w"
+         ]
+        ],
+        "top": "QR 20"
+       }
+      ]
+     },
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "parts": [
+         [
+          1,
+          "QR 3",
+          "b"
+         ],
+         [
+          1,
+          "QR 3",
+          "b"
+         ],
+         [
+          1,
+          "QR 3",
+          "b"
+         ],
+         [
+          1,
+          "QR 3",
+          "b"
+         ],
+         [
+          1,
+          "QR 3",
+          "b"
+         ]
+        ],
+        "top": "QR 15"
+       },
+       {
+        "parts": [
+         [
+          1,
+          "29 dh",
+          "g"
+         ],
+         [
+          1,
+          "29 dh",
+          "g"
+         ],
+         [
+          1,
+          "29 dh",
+          "g"
+         ],
+         [
+          1,
+          "29 dh",
+          "g"
+         ],
+         [
+          1,
+          "29 dh",
+          "g"
+         ]
+        ],
+        "top": "145 dh"
+       }
+      ],
+      "fit": true
+     },
+     [
+      {
+       "k": "bar",
+       "rows": [
+        {
+         "parts": [
+          [
+           100,
+           "100 dh",
+           "g"
+          ],
+          [
+           45,
+           "45 dh",
+           "b"
+          ]
+         ],
+         "top": "145 dh"
+        },
+        {
+         "parts": [
+          [
+           100,
+           "QR 1",
+           "y"
+          ],
+          [
+           45,
+           "45 dh",
+           "b"
+          ]
+         ]
+        }
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "QR 15 + QR 1 + 45 dh = QR 16.45"
+       ]
+      }
+     ],
+     {
+      "k": "open",
+      "stops": [
+       "QR 16.45",
+       "QR 17",
+       "QR 20"
+      ],
+      "jumps": [
+       [
+        0,
+        1,
+        "55 dh"
+       ]
+      ]
+     },
+     {
+      "k": "open",
+      "stops": [
+       "QR 16.45",
+       "QR 17",
+       "QR 20"
+      ],
+      "jumps": [
+       [
+        0,
+        1,
+        "55 dh"
+       ],
+       [
+        1,
+        2,
+        "QR 3"
+       ]
+      ]
+     },
+     {
+      "k": "open",
+      "stops": [
+       "QR 16.45",
+       "QR 17",
+       "QR 20"
+      ],
+      "jumps": [
+       [
+        0,
+        1,
+        "55 dh"
+       ],
+       [
+        1,
+        2,
+        "QR 3"
+       ],
+       [
+        0,
+        2,
+        "QR 3.55",
+        "b"
+       ]
+      ]
+     }
+    ],
+    "pic": {
+     "first": true,
+     "see": []
+    }
+   },
+   "materials": "play money: 2 QR 10 notes, riyals and dirhams"
   }
  }
 }

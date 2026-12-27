@@ -586,6 +586,136 @@
      13
     ]
    ]
+  },
+  "wedo-1": {
+   "item": "dict(OLD, svg=\"\", prompt=\"Write the number: 2 ones, 4 hundredths and 8 thousandths.\", work=AN(fr(\"The number is {B}\"), \"2.048\"), a=\"2.048 (0 tenths)\", notes=\"ASK: “Which column is empty?” The tenths. Write 0 to hold the place: 2.048.\")",
+   "g": {
+    "intro": "In this problem we write a number from words. One place is empty.",
+    "teach": "2 ones, 0 tenths, 4 hundredths, 8 thousandths. Write 0 to hold the tenths place: 2.048.",
+    "how": [
+     "Write 2 ones and the point.",
+     "No tenths: write 0.",
+     "Write 4, then 8: 2.048."
+    ],
+    "say": "There are no tenths. / I write *0* / to hold the place. | The number is [2.048].",
+    "tier": "Give the chart with 2 in the ones. Student writes the other 3 digits.",
+    "watch": "Writing 2.48. Response: “4 hundredths is the second place. What holds the first place?”",
+    "concrete": [
+     "Put 2 ones, 4 hundredths and 8 thousandths counters on a chart.",
+     "Put a 0 card in the empty column.",
+     "Read the chart: 2.048."
+    ],
+    "visual": [
+     "Draw a chart: Ones, Tenths, Hundredths, Thousandths.",
+     "Write one digit in each column: 2, 0, 4, 8."
+    ],
+    "words": "Which column is empty? What do we write there?",
+    "best": [
+     {
+      "k": "pvchart",
+      "cols": [
+       "O",
+       "t",
+       "h",
+       "th"
+      ],
+      "digits": "2.048"
+     },
+     {
+      "k": "arrowcards",
+      "n": 2.048,
+      "split": true
+     },
+     {
+      "k": "numberline",
+      "from": "2.04",
+      "to": "2.05",
+      "step": 0.001,
+      "decimals": 3,
+      "labels": "ends",
+      "marks": [
+       "2.048"
+      ]
+     }
+    ]
+   },
+   "g3": {
+    "say": "We write one digit in each column.",
+    "ask": "Which column is empty?",
+    "right": "2.048",
+    "mistake": "Writes 2.48: leaves out the 0 tenths."
+   },
+   "steps": {
+    "goal": "We find: the number with 2 ones, 4 hundredths and 8 thousandths.",
+    "steps": [
+     "2 ones: write 2 in the ones column.",
+     "No tenths: write 0. The 0 holds the place.",
+     "4 hundredths: write 4 in the hundredths column.",
+     "So write 8 in the thousandths column. The number is 2.048."
+    ],
+    "why": "The 0 keeps the 4 in the hundredths place.",
+    "say": [
+     "One digit in each column.",
+     "0 holds the empty place.",
+     "The number is 2.048."
+    ],
+    "answer": "The number is 2.048.",
+    "keep": [
+     {
+      "k": "pv",
+      "cols": "O . t h th",
+      "rows": [
+       "2.???"
+      ],
+      "hl": [
+       "O"
+      ]
+     },
+     {
+      "k": "pv",
+      "cols": "O . t h th",
+      "rows": [
+       "2.0??"
+      ],
+      "hl": [
+       "t"
+      ]
+     },
+     {
+      "k": "pv",
+      "cols": "O . t h th",
+      "rows": [
+       "2.04?"
+      ],
+      "hl": [
+       "h"
+      ]
+     },
+     [
+      {
+       "k": "pv",
+       "cols": "O . t h th",
+       "rows": [
+        "2.048"
+       ],
+       "hl": [
+        "th"
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "2.048"
+       ]
+      }
+     ]
+    ],
+    "pic": {
+     "first": true,
+     "see": []
+    }
+   },
+   "materials": "decimal place value counters: 2 ones, 4 hundredths, 8 thousandths"
   }
  }
 }

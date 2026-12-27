@@ -4,7 +4,7 @@
  "gap": "The goal is to write an equation. The I Do and the Exit printed “= 21” and “= 35”, so students wrote only the left side.",
  "new": {
   "ido-1": {
-   "item": "dict(OLD, work=AN(fr(\"Equation: {B}\"),\"3a = 21\"))",
+   "item": "dict(OLD, svg=(__import__('defs._g5_algebra',fromlist=['vstack']).vstack(OLD['svg'],'<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 492 74\" width=\"492\" height=\"74\" data-write=\"1\"><text x=\"6\" y=\"49\" font-size=\"36\" font-family=\"Andika,Lexend,sans-serif\" fill=\"#1c1c1c\">Equation:</text><rect x=\"190\" y=\"4\" width=\"296\" height=\"66\" rx=\"5\" fill=\"white\" stroke=\"#1c1c1c\" stroke-width=\"3.5\"/></svg>',gap=18)).replace('<svg ','<svg data-write=\"1\" ',1), work=\"\")",
    "fix": [],
    "steps": {
     "goal": "We find: an equation for the bar model.",
@@ -209,7 +209,7 @@
            22
           ]
          ],
-         "h": 170
+         "h": 200
         },
         {
          "k": "eq",
@@ -225,13 +225,13 @@
         {
          "k": "own",
          "marks": [],
-         "h": 170
+         "h": 200
         },
         {
          "k": "eq",
          "rows": [
           "a + a + a = 21",
-          "? = 21"
+          "3a = 21"
          ]
         }
        ]
@@ -241,10 +241,16 @@
     "boxes": [
      "3a = 21"
     ]
+   },
+   "show": {
+    "v": [],
+    "at": {
+     "4": "3a = 21"
+    }
    }
   },
   "exit-0": {
-   "item": "dict(OLD, work=AN(fr(\"Equation: {B}\"),\"5b = 35\"))",
+   "item": "dict(OLD, svg=(__import__('defs._g5_algebra',fromlist=['vstack']).vstack(OLD['svg'],'<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 492 74\" width=\"492\" height=\"74\" data-write=\"1\"><text x=\"6\" y=\"49\" font-size=\"36\" font-family=\"Andika,Lexend,sans-serif\" fill=\"#1c1c1c\">Equation:</text><rect x=\"190\" y=\"4\" width=\"296\" height=\"66\" rx=\"5\" fill=\"white\" stroke=\"#1c1c1c\" stroke-width=\"3.5\"/></svg>',gap=18)).replace('<svg ','<svg data-write=\"1\" ',1), work=\"\")",
    "fix": [],
    "steps": {
     "goal": "We find: the equation for the bar model.",
@@ -317,10 +323,13 @@
      "5b = 35"
     ]
    },
-   "show": [
-    "5b = 35",
-    "4m + 3 = 23"
-   ],
+   "show": {
+    "v": [],
+    "at": {
+     "6": "5b = 35",
+     "7": "4m + 3 = 23"
+    }
+   },
    "line": "Writes the whole equation: 5b = 35.",
    "g3": {
     "ask": "What equation does the bar model show?",
@@ -329,7 +338,7 @@
    }
   },
   "exit-1": {
-   "item": "dict(OLD, prompt=\"I think of a number, m. I multiply it by 4. I add 3. The answer is 23. Write the equation.\", work=AN(fr(\"Equation: {B}\"),\"4m + 3 = 23\"))",
+   "item": "dict(OLD, prompt=\"I think of a number, m. I multiply it by 4. I add 3. The answer is 23. Write the equation.\", svg='<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 492 84\" width=\"492\" height=\"84\" data-write=\"1\"><text x=\"6\" y=\"54\" font-size=\"36\" font-family=\"Andika,Lexend,sans-serif\" fill=\"#1c1c1c\">Equation:</text><rect x=\"190\" y=\"4\" width=\"296\" height=\"76\" rx=\"5\" fill=\"white\" stroke=\"#1c1c1c\" stroke-width=\"3.5\"/></svg>', work=\"\")",
    "fix": [],
    "steps": {
     "goal": "We find: the equation for the number story.",
@@ -424,10 +433,13 @@
      "4m + 3 = 23"
     ]
    },
-   "show": [
-    "5b = 35",
-    "4m + 3 = 23"
-   ],
+   "show": {
+    "v": [],
+    "at": {
+     "6": "5b = 35",
+     "7": "4m + 3 = 23"
+    }
+   },
    "line": "Writes the whole equation: 4m + 3 = 23.",
    "g3": {
     "ask": "What equation does the bar model show?",

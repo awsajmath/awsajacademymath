@@ -4,7 +4,7 @@
  "gap": "The Exit only asked for the unit. Comparing times is in the goal too.",
  "new": {
   "exit-0": {
-   "item": "dict(OLD, prompt=\"Circle the time for 5 star jumps.\", work=choices([\"10 seconds\", \"10 minutes\", \"10 hours\"]) + fr(\"Write &lt;, &gt; or =.\") + fr(\"1 minute {B} 70 seconds\"), a=\"seconds; <\")",
+   "item": "dict(OLD, prompt=\"Circle the time for 5 star jumps.\", work=choices([\"10 seconds\", \"10 minutes\", \"10 hours\"]) + fr(\"Write &lt;, &gt; or =.\") + AN(fr(\"1 minute {B} 70 seconds\"), \"&lt;\"), a=\"10 seconds; <\")",
    "g": {
     "intro": "In this problem we choose a unit. Then we compare 2 times.",
     "teach": "A quick job takes seconds. To compare, change to the same unit: 1 minute is 60 seconds.",

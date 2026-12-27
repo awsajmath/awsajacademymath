@@ -421,6 +421,154 @@
     "2",
     "11"
    ]
+  },
+  "youdo-0": {
+   "item": "{k: (v.replace(\"dog\", \"rabbit\").replace(\"Dog\", \"Rabbit\") if k in (\"prompt\", \"svg\", \"work\", \"a\", \"notes\") and isinstance(v, str) else v) for k, v in OLD.items()}",
+   "text": [
+    [
+     "dogs",
+     "rabbits"
+    ],
+    [
+     "dog",
+     "rabbit"
+    ],
+    [
+     "Dogs",
+     "Rabbits"
+    ],
+    [
+     "Dog",
+     "Rabbit"
+    ]
+   ]
+  },
+  "youdo-1": {
+   "item": "{k: (v.replace(\"dog\", \"rabbit\").replace(\"Dog\", \"Rabbit\") if k in (\"prompt\", \"svg\", \"work\", \"a\", \"notes\") and isinstance(v, str) else v) for k, v in OLD.items()}",
+   "text": [
+    [
+     "dogs",
+     "rabbits"
+    ],
+    [
+     "dog",
+     "rabbit"
+    ],
+    [
+     "Dogs",
+     "Rabbits"
+    ],
+    [
+     "Dog",
+     "Rabbit"
+    ]
+   ],
+   "pick": [
+    2
+   ],
+   "steps": {
+    "goal": "We find: the pet with the fewest children.",
+    "steps": [
+     "Cat is 5.",
+     "Fish is 3.",
+     "Look for the shortest bar. Go across to the numbers.",
+     "So circle c) bird. It has 2 children."
+    ],
+    "why": "The shortest bar shows the fewest.",
+    "say": [
+     "Look for the shortest bar.",
+     "The shortest bar is the fewest.",
+     "Bird has 2 children."
+    ],
+    "answer": "c) bird. It has 2 children.",
+    "keep": [
+     {
+      "k": "own",
+      "marks": [
+       [
+        "ring",
+        106,
+        136,
+        76,
+        216,
+        "r"
+       ]
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "ring",
+        306,
+        202,
+        76,
+        150,
+        "r"
+       ]
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "line",
+        78,
+        244,
+        475,
+        244,
+        "r"
+       ]
+      ]
+     },
+     [
+      {
+       "k": "own",
+       "marks": [
+        [
+         "ring",
+         406,
+         235,
+         76,
+         117,
+         "r"
+        ]
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "bird: 2 children"
+       ]
+      }
+     ]
+    ],
+    "pic": {
+     "first": true,
+     "see": []
+    }
+   }
+  },
+  "youdo-2": {
+   "item": "{k: (v.replace(\"dog\", \"rabbit\").replace(\"Dog\", \"Rabbit\") if k in (\"prompt\", \"svg\", \"work\", \"a\", \"notes\") and isinstance(v, str) else v) for k, v in OLD.items()}",
+   "text": [
+    [
+     "dogs",
+     "rabbits"
+    ],
+    [
+     "dog",
+     "rabbit"
+    ],
+    [
+     "Dogs",
+     "Rabbits"
+    ],
+    [
+     "Dog",
+     "Rabbit"
+    ]
+   ]
   }
  }
 }

@@ -4,16 +4,16 @@
  "gap": "The goal is centimeters, and meters and centimeters. The Exit asked only a line in centimeters.",
  "new": {
   "exit-0": {
-   "item": "dict(wide=True, prompt=\"Find the length of A. Find the height of B.\", svg=__import__(\"defs._yb24\", fromlist=[\"hstack\"]).hstack(on_ruler(9, color=\"purple\", n=10, ppc=32), tall(170, \"plant\"), gap=24).replace(\"</svg>\", '<text x=\"170\" y=\"82\" font-size=\"30\" font-weight=\"700\" text-anchor=\"middle\">A</text><text x=\"424\" y=\"34\" font-size=\"30\" font-weight=\"700\" text-anchor=\"middle\">B</text></svg>'), work=AN(frame(f\"A: {BOX} cm\"), \"9\") + AN(frame(f\"B: {BOX} m and {BOX} cm\"), \"1\", \"70\"), a=\"A is 9 cm. B is 1 m and 70 cm.\")",
+   "item": "dict(wide=True, prompt=\"Find the length of A. Find the height of B.\", svg=__import__(\"defs._yb24\", fromlist=[\"hstack\"]).hstack(on_ruler(4, color=\"purple\", n=10, ppc=32), tall(170, \"plant\"), gap=24).replace(\"</svg>\", '<text x=\"90\" y=\"82\" font-size=\"30\" font-weight=\"700\" text-anchor=\"middle\">A</text><text x=\"424\" y=\"34\" font-size=\"30\" font-weight=\"700\" text-anchor=\"middle\">B</text></svg>'), work=AN(frame(f\"A: {BOX} cm\"), \"4\") + AN(frame(f\"B: {BOX} m and {BOX} cm\"), \"1\", \"70\"), a=\"A is 4 cm. B is 1 m and 70 cm.\")",
    "g": {
     "intro": "In this problem we measure a line in cm, and a plant in m and cm.",
-    "teach": "A starts at 0 and ends at 9: 9 cm. B is past 1 m by 7 tens of cm: 1 m and 70 cm.",
+    "teach": "A starts at 0 and ends at 4: 4 cm. B is past 1 m by 7 tens of cm: 1 m and 70 cm.",
     "how": [
-     "A: start at 0. Read the number at the end: 9.",
+     "A: start at 0. Read the number at the end: 4.",
      "B: find 1 m on the stick.",
      "Count on in 10s to the red line: 10, 20, 30, 40, 50, 60, 70."
     ],
-    "say": "I start at *0*. / I read the end. | A is [9] cm long. / B is [1] m and [70] cm tall.",
+    "say": "I start at *0*. / I read the end. | A is [4] cm long. / B is [1] m and [70] cm tall.",
     "tier": "Do A first. For B, point to 1 m, then count in 10s.",
     "watch": "Writing 1 m and 7 cm. Response: “Each small mark is 10 cm. Count in 10s.”",
     "concrete": [
@@ -33,7 +33,7 @@
       "unit": "cm",
       "length": 15,
       "start": 0,
-      "end": 9,
+      "end": 4,
       "object": "ribbon"
      },
      {
@@ -64,25 +64,25 @@
    "g3": {
     "say": "Work alone, then check how you feel.",
     "ask": "Where does the line end? How far past 1 m is the plant?",
-    "right": "A: 9 cm · B: 1 m and 70 cm",
+    "right": "A: 4 cm · B: 1 m and 70 cm",
     "mistake": "Writes 1 m and 7 cm: counts the marks but forgets each is 10 cm."
    },
    "steps": {
     "goal": "We find: how long A is, and how tall B is.",
     "steps": [
      "A starts at 0.",
-     "A ends at 9. A is 9 cm long.",
+     "A ends at 4. A is 4 cm long.",
      "B is taller than 1 m. Find 1 m on the stick.",
      "Count on in 10s to the red line: 10, 20, 30, 40, 50, 60, 70.",
-     "So A is 9 cm. B is 1 m and 70 cm."
+     "So A is 4 cm. B is 1 m and 70 cm."
     ],
     "why": "On the ruler each space is 1 cm. On the tall stick each space is 10 cm.",
     "say": [
-     "A is 9 cm long.",
+     "A is 4 cm long.",
      "Find 1 m. Count on in 10s.",
      "B is 1 m and 70 cm tall."
     ],
-    "answer": "A is 9 cm long. B is 1 m and 70 cm tall.",
+    "answer": "A is 4 cm long. B is 1 m and 70 cm tall.",
     "keep": [
      {
       "k": "own",
@@ -107,16 +107,16 @@
       "marks": [
        [
         "ring",
-        300,
+        140,
         150,
         28,
         30
        ],
        [
         "arrow",
-        314,
+        154,
         106,
-        314,
+        154,
         124,
         "r"
        ]
@@ -219,7 +219,7 @@
        "marks": [
         [
          "ring",
-         300,
+         140,
          150,
          28,
          30
@@ -238,7 +238,7 @@
        "p": [
         [
          "eq",
-         "A = {b:9 cm}",
+         "A = {b:4 cm}",
          32
         ],
         [

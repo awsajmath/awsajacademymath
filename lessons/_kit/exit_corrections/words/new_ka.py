@@ -69,4 +69,4 @@ D['k-systematic-number-bonds-within-10'] = [k_2.D['k-systematic-number-bonds-wit
     W('Yes', 'Forgot the bonds with 0', 'Did not think of 0. The bonds 6 + 0 and 0 + 6 are missing.', 'Start with all red. End with no red.', [
         S('Start with all red', P('rrrrrr'), '“6 red, 0 yellow. **6 + 0**. Did Badr write it?” (No)'), S('End with all yellow', P('ryyyyy|yyyyyy'), '“1 + 5. Turn 1 more: **0 + 6**. Did Badr write it?” (No)'),
         S('Look for the bonds', TB(['6 + 0', 'missing'], ['5 + 1', '✓'], ['4 + 2', '✓'], ['3 + 3', '✓'], ['2 + 4', '✓'], ['1 + 5', '✓'], ['0 + 6', 'missing'], z=20, hi=[(0, None), (6, None)]), '“2 bonds are missing. The answer is **No**.”')],
-      ('Bonds to 3: 2 + 1, 1 + 2. Is that all of them?', 'No', 'Yes'), use='2-color counters')], short='Did Badr find them all?')]
+      ('Bonds to 2: 1 + 1. Is that all of them?', 'No', 'Yes'), use='2-color counters')], short='Did Badr find them all?')]

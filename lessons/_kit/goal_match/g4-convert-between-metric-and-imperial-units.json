@@ -243,11 +243,17 @@
     "right": "12 inches",
     "mistake": "Writes 75: multiplies 30 by 2.5."
    },
-   "show": [
-    "12",
-    "12"
-   ],
-   "materials": "1 ruler with inches and cm"
+   "materials": "1 ruler with inches and cm",
+   "draw": [
+    [
+     "t",
+     540,
+     30,
+     "12",
+     "r",
+     26
+    ]
+   ]
   },
   "exit-0": {
    "item": "dict(wide=True, prompt=\"1 inch ≈ 2.5 cm. Convert.\", svg=dnl(\"inches\", \"cm\", [0, 2, 4, \"\", \"\", \"\", \"\", \"\"], [0, 5, 10, 15, 20, 25, 30, 35], w=470), work=AN(big(\"35 cm is about {B} inches\"), \"14\"), a=\"14 inches\")",

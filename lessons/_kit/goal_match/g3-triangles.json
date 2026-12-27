@@ -10,7 +10,7 @@
  ],
  "new": {
   "exit-0": {
-   "item": "dict(wide=True, prompt=\"Name this triangle 2 ways.\", svg=tri([(0, 0), (0, 3), (4, 3)], s=42, labels=[\"3 cm\", \"4 cm\", \"5 cm\"], right=1), work=AN(fr(\"{B}\"), \"right\") + AN(fr(\"{B}\"), \"scalene\"), a=\"right and scalene\")",
+   "item": "dict(wide=True, prompt=\"Name this triangle 2 ways.\", svg=tri([(0, 0), (0, 3), (4, 3)], s=40, fs=22, labels=[\"3 cm\", \"4 cm\", \"5 cm\"], right=1), work=fr(\"{B} and {B}\"), a=\"right and scalene\")",
    "g": {
     "intro": "In this problem we name a triangle by its angle and by its sides.",
     "teach": "The square mark shows a right angle. 3, 4 and 5 are all different: no equal sides.",
@@ -137,7 +137,6 @@
    ],
    "steps": {
     "boxes": [
-     "right",
      "scalene"
     ],
     "goal": "We find: 2 names for this triangle.",
@@ -164,10 +163,10 @@
       "marks": [
        [
         "ring",
-        0,
-        0,
-        1,
-        1
+        74,
+        108,
+        32,
+        32
        ]
       ]
      },

@@ -106,51 +106,24 @@
         -90
        ],
        [
-        40,
-        -50
+        59,
+        -31
        ],
        [
-        25,
-        -20
-       ],
-       [
-        60,
+        27,
         0
        ],
        [
-        25,
-        20
-       ],
-       [
-        40,
-        50
+        59,
+        31
        ],
        [
         0,
         90
-       ],
-       [
-        -40,
-        50
-       ],
-       [
-        -25,
-        20
-       ],
-       [
-        -60,
-        0
-       ],
-       [
-        -25,
-        -20
-       ],
-       [
-        -40,
-        -50
        ]
       ],
-      "ask": "count"
+      "ask": "match",
+      "also": "We turned the paper, so this line goes up and down. The other line goes across. That makes 2 lines."
      }
     ]
    },
@@ -181,7 +154,7 @@
    "steps": {
     "goal": "We find: all the lines of symmetry of this shape.",
     "steps": [
-     "Try straight down. The halves do not match. Straight across does not match too.",
+     "Try straight down, then straight across. The halves do not match.",
      "Try corner to corner. The halves match. Draw the line.",
      "Try the other 2 corners. The halves match. Draw the line.",
      "So there are 2 lines of symmetry. Both are diagonal."

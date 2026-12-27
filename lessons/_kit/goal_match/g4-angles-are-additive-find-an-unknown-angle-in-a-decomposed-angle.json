@@ -4,7 +4,7 @@
  "gap": "The Exit gave the number sentences, so students never chose to add or to subtract. No I Do showed how to choose.",
  "new": {
   "ido-2": {
-   "item": "dict(OLD, prompt=\"Write + or −. Find the missing angle.\", work=AN(EQ(\"120 {B} 85 = {B}\"), \"−\", \"35\"), a=\"120° − 85° = 35°\")",
+   "item": "dict(OLD, prompt=\"Write + or −. Solve.\", work=AN(EQ(\"120 {B} 85 = {B}\"), \"−\", \"35\"), a=\"120° − 85° = 35°\")",
    "g": {
     "intro": "In this problem we choose + or −. Then we find the missing angle.",
     "teach": "The ? is a part. Whole take away the part we know: 120° − 85° = 35°.",
@@ -151,10 +151,13 @@
     "right": "120° − 85° = 35°",
     "mistake": "Writes 205°: adds the whole and the part."
    },
-   "materials": "paper angles, 1 angle maker"
+   "materials": "paper angles, 1 angle maker",
+   "show": [
+    "−"
+   ]
   },
   "exit-0": {
-   "item": "dict(OLD, prompt=\"Write + or −. Find the whole angle.\", work=AN(EQ(\"45 {B} 25 = {B}\"), \"+\", \"70\"), a=\"45° + 25° = 70°\")",
+   "item": "dict(OLD, prompt=\"Write + or −. Solve.\", work=AN(EQ(\"45 {B} 25 = {B}\"), \"+\", \"70\"), a=\"45° + 25° = 70°\")",
    "g": {
     "intro": "In this problem we choose + or −. Then we find the whole angle.",
     "teach": "The ? is the whole angle. The parts do not overlap, so we add them.",
@@ -277,10 +280,14 @@
     "mistake": "Subtracts: writes 20°."
    },
    "line": "Chooses + for the whole.",
-   "materials": "2 paper angles"
+   "materials": "2 paper angles",
+   "show": [
+    "+",
+    "−"
+   ]
   },
   "exit-1": {
-   "item": "dict(OLD, prompt=\"Write + or −. Find the missing angle.\", work=AN(EQ(\"90 {B} 30 = {B}\"), \"−\", \"60\"), a=\"90° − 30° = 60°\")",
+   "item": "dict(OLD, prompt=\"Write + or −. Solve.\", work=AN(EQ(\"90 {B} 30 = {B}\"), \"−\", \"60\"), a=\"90° − 30° = 60°\")",
    "g": {
     "intro": "In this problem we choose + or −. Then we find the missing angle.",
     "teach": "The ? is a part. Whole take away the part we know: 90° − 30° = 60°.",
@@ -428,7 +435,11 @@
     "mistake": "Subtracts: writes 20°."
    },
    "line": "Chooses − for a missing part.",
-   "materials": "1 square corner card, 1 paper angle"
+   "materials": "1 square corner card, 1 paper angle",
+   "show": [
+    "+",
+    "−"
+   ]
   }
  }
 }

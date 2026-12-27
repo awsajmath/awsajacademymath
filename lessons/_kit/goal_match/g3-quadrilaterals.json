@@ -4,9 +4,9 @@
  "gap": "We Do 2 and You Do 2 ask for a trapezoid and a parallelogram. No I Do shows parallel sides.",
  "new": {
   "ido-1": {
-   "item": "dict(OLD, wide=True, prompt=\"Which shape is a parallelogram?\", svg=__import__(\"defs._yb55\", fromlist=[\"labeled\"]).labeled([qshape(\"rectangle\", 90), qshape(\"trapezoid\", 90, marks=False, par=True), qshape(\"parallelogram\", 90, marks=False, par=True)], gap=40, fs=30), work=fr(pick(\"A\", \"B\", \"C\")), a=\"C\", notes=\"A has 4 right angles, and its sides are not all equal. The red arrows show parallel sides. B has 1 pair. C has 2 pairs and no right angles.\")",
+   "item": "dict(OLD, wide=True, prompt=\"Find the parallelogram with no right angles.\", svg=__import__(\"defs._yb55\", fromlist=[\"labeled\"]).labeled([qshape(\"rectangle\", 90), qshape(\"trapezoid\", 90, marks=False, par=True), qshape(\"parallelogram\", 90, marks=False, par=True)], gap=40, fs=30), work=fr(pick(\"A\", \"B\", \"C\")), a=\"C\", notes=\"A has 4 right angles, and its sides are not all equal. The red arrows show parallel sides. B has 1 pair. C has 2 pairs and no right angles.\")",
    "g": {
-    "intro": "In this problem we find the parallelogram.",
+    "intro": "In this problem we find the parallelogram with no right angles.",
     "teach": "Check the angles first: 4 right angles is a rectangle. Then check the arrows. Parallel sides never meet.",
     "how": [
      "A: 4 right angles, not all sides equal: rectangle.",
@@ -174,27 +174,18 @@
     ]
    },
    "g3": {
-    "say": "In this problem we find the parallelogram.",
+    "say": "In this problem we find the parallelogram with no right angles.",
     "ask": "Which shape has right angles? How many pairs of sides have arrows?",
     "right": "C",
     "mistake": "Circles B: it has only 1 pair of parallel sides."
    },
-   "draw": [
-    [
-     "ring",
-     580,
-     136,
-     46,
-     52
-    ]
-   ],
    "steps": {
-    "goal": "We decide: which shape is a parallelogram.",
+    "goal": "We decide: which shape is a parallelogram with no right angles.",
     "steps": [
      "A has 4 right angles. Its sides are not all equal: a rectangle.",
      "The arrows show parallel sides. They never meet. B has 1 pair: a trapezoid.",
      "C has 2 pairs of parallel sides and no right angles: a parallelogram.",
-     "So C is a parallelogram."
+     "So C is the parallelogram with no right angles."
     ],
     "why": "We name a shape by its angles and by its parallel sides.",
     "say": [
@@ -202,7 +193,7 @@
      "1 pair of parallel sides: trapezoid.",
      "2 pairs: parallelogram."
     ],
-    "answer": "C is a parallelogram.",
+    "answer": "C is a parallelogram with no right angles.",
     "pic": {
      "first": true,
      "see": []
@@ -384,7 +375,19 @@
      }
     ]
    },
-   "materials": "a paper corner, 2 straws"
+   "materials": "a paper corner, 2 straws",
+   "draw": [
+    [
+     "ring",
+     580,
+     136,
+     46,
+     52
+    ]
+   ],
+   "pick": [
+    2
+   ]
   }
  }
 }

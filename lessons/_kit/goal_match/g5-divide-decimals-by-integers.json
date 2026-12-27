@@ -258,7 +258,7 @@
    "materials": "place value counters, grid paper"
   },
   "exit-1": {
-   "item": "dict(OLD, prompt=\"824 ÷ 4 = 206. What is 8.24 ÷ 4? How do you know?\", work=AN(S(\"8.24 ÷ 4 = □\"), \"2.06\") + lines(1), a=\"2.06. 8.24 is 100 times smaller than 824, so the answer is 100 times smaller.\")",
+   "item": "dict(OLD, prompt=\"824 ÷ 4 = 206. What is 8.24 ÷ 4? How do you know?\", work=AN(S(\"8.24 ÷ 4 = □\"), \"2.06\") + lines(1), a=\"2.06: 8.24 is 100 times smaller than 824.\")",
    "g": {
     "intro": "In this problem we use 824 ÷ 4 to find 8.24 ÷ 4.",
     "teach": "8.24 is 100 times smaller than 824, so the answer is 100 times smaller: 2.06.",

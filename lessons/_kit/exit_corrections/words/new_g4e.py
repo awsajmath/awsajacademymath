@@ -94,7 +94,7 @@ D['g4-classify-angles'] = [Q('A is obtuse. B is reflex', 'A obtuse, B reflex', [
         s('Follow the red mark', AN((220, 'angle B')), 'Move your finger along the mark. **This** is the angle.'),
         s('Compare with a straight line', AN((180, '180°'), (220, 'more')), 'A straight line is 180°. The mark goes **past** it.'),
         s('Write the name', TB(['90° to 180°', 'more than 180°'], ['obtuse', 'reflex'], h=1, z=26, hi=[(1, 1)]), 'More than 180° is reflex. B is **reflex**.')],
-        ('An angle is 300°. What is its name?', 'reflex', 'obtuse'), use='a paper corner and a pencil'),
+        ('An angle is 230°. What is its name?', 'reflex', 'obtuse'), use='a paper corner and a pencil'),
     W('A acute', 'Mixed up acute and obtuse', 'Wrote the name for a small angle. A is wider than a square corner.', 'Acute is small. Obtuse is wide.', [
         s('Put a paper corner on A', AN((90, '90°'), (115, 'angle A')), 'Is A smaller or bigger than the corner? **Bigger**.'),
         s('Look at the 2 names', AN((40, 'acute'), (115, 'obtuse')), 'Acute is less than 90°. **Obtuse** is more than 90°.'),

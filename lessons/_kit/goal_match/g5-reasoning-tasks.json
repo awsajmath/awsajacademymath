@@ -133,6 +133,92 @@
     0,
     3
    ]
+  },
+  "ido-1": {
+   "item": "dict(OLD, work=TF + AN(fr(\"0.25 = {B} hundredths\") + fr(\"0.3 = {B} hundredths\"), \"25\", \"30\"), a=\"False. 0.3 = 30 hundredths. That is more than 25 hundredths.\")",
+   "text": [],
+   "sections": {
+    "This shows": "Explains with hundredths: 30 is more than 25."
+   },
+   "steps": {
+    "boxes": [
+     "25",
+     "30"
+    ],
+    "goal": "We decide: is Eman right that 0.25 is greater than 0.3?",
+    "steps": [
+     "0.25 is 25 hundredths.",
+     "Write 0.3 as 0.30. It is 30 hundredths.",
+     "So circle False. 30 hundredths is more than 25 hundredths."
+    ],
+    "why": "Hundredths are the same size, so we compare 25 and 30.",
+    "say": [
+     "0.25 is 25 hundredths.",
+     "0.3 is 30 hundredths.",
+     "It is False."
+    ],
+    "answer": "False. 0.25 = 25 hundredths and 0.3 = 30 hundredths.",
+    "keep": [
+     {
+      "k": "pv",
+      "cols": "O . t h",
+      "rows": [
+       "0.25"
+      ],
+      "hl": [
+       "h"
+      ]
+     },
+     {
+      "k": "pv",
+      "cols": "O . t h",
+      "rows": [
+       "0.25",
+       "0.30"
+      ],
+      "hl": [
+       "t",
+       "h"
+      ]
+     },
+     [
+      {
+       "k": "pv",
+       "cols": "O . t h",
+       "rows": [
+        "0.25",
+        "0.30"
+       ],
+       "hl": [
+        "t",
+        "h"
+       ],
+       "h": 230
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "eq",
+         "30 > 25, so 0.3 > 0.25",
+         34
+        ]
+       ]
+      }
+     ]
+    ],
+    "pic": {
+     "first": true,
+     "see": []
+    }
+   },
+   "show": [
+    "25",
+    "30"
+   ],
+   "pick": [
+    1
+   ]
   }
  }
 }

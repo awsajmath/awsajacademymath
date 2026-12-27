@@ -1,14 +1,195 @@
 {
  "id": "G2_Estimate_answers",
  "module": "g2_estimate_answers",
- "gap": "The goal is to estimate, then check the exact answer. The Exit and the I Do asked only for an estimate.",
- "swap": [
-  [
-   "ido-1",
-   "wedo-1"
-  ]
- ],
+ "gap": "The goal is to estimate, then check the exact answer. The Exit subtracts and asks both; no I Do showed that.",
  "new": {
+  "ido-1": {
+   "item": "dict(wide=True, prompt=\"Estimate 607 − 192. Then work it out exactly.\", svg=\"\", work=AN(ES(\"−\").replace(\"Estimate: \", \"Estimate:</p><p class='frame'>\") + eqn(\"Exact: 607 − 192 = {B}\"), \"600\", \"200\", \"400\", \"415\"), a=\"600 − 200 = 400 · Exact: 415\", multistep=False)",
+   "g": {
+    "intro": "In this problem we estimate 607 − 192. Then we find the exact answer.",
+    "teach": "The estimate tells us about how big the answer is. The exact answer must be close to it.",
+    "how": [
+     "607 is close to 600. 192 is close to 200.",
+     "Estimate: 600 − 200 = 400.",
+     "Exact: exchange 1 hundred for 10 tens. 607 − 192 = 415.",
+     "415 is close to 400: sensible."
+    ],
+    "say": "607 is *close to* [600]. / 192 is close to [200]. / 600 − 200 = [400]. | Exact: [415]. / 415 is close to 400.",
+    "tier": "Do the estimate only: 600 − 200. Then check the exact answer 415.",
+    "watch": "Writing 600 − 100 = 500 (192 to 100). Response: “Is 192 closer to 100 or 200?”",
+    "concrete": [
+     "Make 607 with 6 flats and 7 cubes.",
+     "Estimate: take 2 flats from 6 flats: 400.",
+     "Exact: exchange 1 flat for 10 rods. Take away 192. Count: 415."
+    ],
+    "visual": [
+     "Mark 607 and 192 on number lines. Write the closest hundreds.",
+     "Subtract the hundreds.",
+     "Write 607 − 192 in columns. Work it out."
+    ],
+    "words": "First about how big. Then exactly. Are they close?",
+    "best": [
+     {
+      "k": "column",
+      "op": "-",
+      "a": 607,
+      "b": 192
+     },
+     {
+      "k": "base10",
+      "a": 607,
+      "b": 192,
+      "op": "-"
+     },
+     {
+      "k": "numberline",
+      "from": 100,
+      "to": 200,
+      "step": 10,
+      "labels": [
+       100,
+       150,
+       200
+      ],
+      "marks": [
+       192
+      ]
+     }
+    ]
+   },
+   "g3": {
+    "say": "First I estimate. Then I work it out and compare.",
+    "ask": "Which hundred is 192 closer to?",
+    "right": "600 − 200 = 400 · Exact: 415",
+    "mistake": "Writes 600 − 100 = 500: looks only at the 1 in 192."
+   },
+   "steps": {
+    "goal": "We find: an estimate for 607 − 192. Then the exact answer.",
+    "steps": [
+     "607 is close to 600. 192 is close to 200.",
+     "Estimate: 600 − 200 = 400.",
+     "Exact: exchange 1 hundred for 10 tens. 10 tens − 9 tens = 1 ten.",
+     "Ones: 7 − 2 = 5. Hundreds: 5 − 1 = 4.",
+     "So 607 − 192 = 415. It is close to 400."
+    ],
+    "why": "The estimate is close to the exact answer, so 415 is sensible.",
+    "say": [
+     "The estimate is 400.",
+     "The exact answer is 415.",
+     "415 is close to 400."
+    ],
+    "answer": "Estimate: 600 − 200 = 400. Exact: 607 − 192 = 415.",
+    "keep": [
+     [
+      {
+       "k": "line",
+       "lo": 600,
+       "hi": 700,
+       "step": 10,
+       "lab": "ends",
+       "half": 650,
+       "pts": [
+        [
+         607,
+         "607",
+         "r"
+        ]
+       ]
+      },
+      {
+       "k": "line",
+       "lo": 100,
+       "hi": 200,
+       "step": 10,
+       "lab": "ends",
+       "half": 150,
+       "pts": [
+        [
+         192,
+         "192",
+         "r"
+        ]
+       ]
+      }
+     ],
+     {
+      "k": "gk",
+      "p": [
+       [
+        "eq",
+        "607 − 192",
+        36
+       ],
+       [
+        "eq",
+        "600 − 200 = {b:400}",
+        36
+       ]
+      ]
+     },
+     {
+      "k": "gk",
+      "p": [
+       [
+        "b10",
+        5,
+        10,
+        7,
+        {
+         "lab": "607 = 5 hundreds, 10 tens, 7 ones"
+        }
+       ]
+      ]
+     },
+     {
+      "k": "gk",
+      "p": [
+       [
+        "b10",
+        5,
+        10,
+        7,
+        {
+         "x": [
+          1,
+          9,
+          2
+         ],
+         "lab": "607 − 192"
+        }
+       ]
+      ]
+     },
+     {
+      "k": "gk",
+      "p": [
+       [
+        "eq",
+        "Estimate: 600 − 200 = {b:400}",
+        32
+       ],
+       [
+        "eq",
+        "Exact: 607 − 192 = {b:415}",
+        32
+       ]
+      ]
+     }
+    ],
+    "pic": {
+     "first": true,
+     "see": []
+    }
+   },
+   "materials": "base-ten blocks: 6 flats, 10 rods, 7 cubes"
+  },
+  "wedo-1": {
+   "like": "ido-1",
+   "item": "dict(OLD, work=AN(ES(\"−\").replace(\"Estimate: \", \"Estimate:</p><p class='frame'>\"), \"550\", \"20\", \"530\") + frame(\"Is 327 sensible? <span class=\\\"pick\\\">Yes</span> <span class=\\\"pick\\\">No</span>\"), a=\"550 − 20 = 530 · No, 327 is far from 530\", multistep=False)",
+   "pick": [
+    1
+   ]
+  },
   "exit-0": {
    "item": "dict(OLD, prompt=\"Estimate 806 − 291. Then work it out exactly.\", work=AN(ES(\"−\") + eqn(\"Exact: 806 − 291 = {B}\"), \"800\", \"300\", \"500\", \"515\"), a=\"Estimate: 800 − 300 = 500 · Exact: 515, close to 500\", multistep=False)",
    "g": {
@@ -86,41 +267,38 @@
     ],
     "answer": "Estimate: 800 − 300 = 500. Exact: 806 − 291 = 515.",
     "keep": [
-     {
-      "k": "gk",
-      "p": [
-       [
-        "nl",
-        800,
-        900,
-        10,
-        {
-         "m": {
-          "806": "r"
-         },
-         "l": [
-          800,
-          900
-         ]
-        }
-       ],
-       [
-        "nl",
-        200,
-        300,
-        10,
-        {
-         "m": {
-          "291": "b"
-         },
-         "l": [
-          200,
-          300
-         ]
-        }
+     [
+      {
+       "k": "line",
+       "lo": 800,
+       "hi": 900,
+       "step": 10,
+       "lab": "ends",
+       "half": 850,
+       "pts": [
+        [
+         806,
+         "806",
+         "r"
+        ]
        ]
-      ]
-     },
+      },
+      {
+       "k": "line",
+       "lo": 200,
+       "hi": 300,
+       "step": 10,
+       "lab": "ends",
+       "half": 250,
+       "pts": [
+        [
+         291,
+         "291",
+         "r"
+        ]
+       ]
+      }
+     ],
      {
       "k": "gk",
       "p": [

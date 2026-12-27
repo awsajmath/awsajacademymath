@@ -1,16 +1,10 @@
 {
  "id": "G5_Multi_step_problems",
  "module": "g5_multi_step_problems",
- "gap": "The goal is problems with 2 or more steps. Exit 2 had 1 step.",
- "swap": [
-  [
-   "youdo-7",
-   "youdo-9"
-  ]
- ],
+ "gap": "The goal is problems with 2 or more steps. Exit 2 had 1 step, and no ★★ You Do story had 2 steps.",
  "new": {
   "exit-1": {
-   "item": "dict(OLD, prompt=\"How much ribbon is left?\", svg=story([\"Noor has\", M(1, 3, 4), \"m of ribbon.\"], [\"Noor uses\", (1, 2), \"m and\", (1, 3), \"m.\"], fs=30), work=AN(f'<p class=\"frame\">{BOX} m</p>', \"11/12\"), a=\"21/12 − 6/12 − 4/12 = 11/12 m\")",
+   "item": "dict(OLD, prompt=\"How much ribbon is left?\", svg=story([\"Noor has\", M(1, 3, 4), \"m of ribbon.\"], [\"Noor uses\", (1, 2), \"m and\", (1, 3), \"m.\"], fs=30), work=V(FB_, \"m\", fs=38), a=\"21/12 − 6/12 − 4/12 = 11/12 m\")",
    "g": {
     "intro": "In this problem we find how much ribbon is left.",
     "teach": "2 steps: Noor uses 1/2 m, then 1/3 m. In twelfths: 21/12 − 6/12 = 15/12. 15/12 − 4/12 = 11/12.",
@@ -258,7 +252,238 @@
     }
    },
    "line": "11/12 m: a story with 2 steps and unlike denominators.",
-   "materials": "fraction strips, 1 paper ribbon"
+   "materials": "fraction strips, 1 paper ribbon",
+   "show": {
+    "v": [
+     "",
+     "",
+     "",
+     "",
+     ""
+    ],
+    "at": {
+     "0": "1",
+     "1": "7",
+     "2": "12",
+     "3": "11",
+     "4": "12"
+    }
+   }
+  },
+  "youdo-7": {
+   "item": "dict(OLD, prompt=\"How much water is there now?\", svg=story([\"Mo has\", M(2, 1, 4), \"L of water.\"], [\"Mo pours out\", (5, 8), \"L.\"], [\"Then Mo adds\", (1, 2), \"L.\"], fs=30), work=V(M(None, None, None), \"L\", fs=38), a=\"18/8 − 5/8 + 4/8 = 17/8 = 2 1/8 L\")",
+   "g": {
+    "intro": "In this problem we find how much water there is now.",
+    "teach": "2 steps: pour out means subtract, add means add. In eighths: 18/8 − 5/8 = 13/8. 13/8 + 4/8 = 17/8 = 2 1/8.",
+    "how": [
+     "Make eighths: 2 1/4 = 18/8, 1/2 = 4/8.",
+     "Step 1: 18/8 − 5/8 = 13/8.",
+     "Step 2: 13/8 + 4/8 = 17/8.",
+     "17/8 = 2 1/8 L."
+    ],
+    "say": "*Pour out*: I subtract. / 18/8 − 5/8 = [13/8]. | Then I *add*. / 13/8 + 4/8 = [17/8]. / That is [2 1/8] L.",
+    "tier": "Give 18/8, 5/8 and 4/8. Student subtracts, then adds.",
+    "watch": "Stopping at 13/8. Response: “What happens next in the story?”",
+    "concrete": [
+     "Lay fraction strips for 2 1/4: 2 wholes and 1/4. Lay eighths under them: 18.",
+     "Take away 5 eighths: 13 are left.",
+     "Put 4 eighths back: 17."
+    ],
+    "visual": [
+     "Draw a bar of 18 eighths. Cross out 5.",
+     "Draw 4 more eighths. Count: 17 eighths."
+    ],
+    "words": "What happens first? What happens next? Do we add or subtract?",
+    "best": [
+     {
+      "k": "fractionlines",
+      "dens": [
+       2,
+       4,
+       8
+      ],
+      "to": 3
+     },
+     {
+      "k": "fractionstrips",
+      "dens": [
+       1,
+       2,
+       4,
+       8
+      ]
+     },
+     {
+      "k": "fractionbar",
+      "den": 8,
+      "shaded": 17,
+      "bars": 3
+     }
+    ]
+   },
+   "g3": {
+    "say": "Do one step at a time.",
+    "ask": "What happens first? What happens next?",
+    "right": "18/8 − 5/8 + 4/8 = 17/8 = 2 1/8 L",
+    "mistake": "Writes 1 5/8 L: takes away 5/8 and stops."
+   },
+   "steps": {
+    "goal": "We find: how much water there is now.",
+    "steps": [
+     "Mo has 2 1/4 L. Mo pours out 5/8 L, then adds 1/2 L.",
+     "Make eighths: 2 1/4 = 18/8 and 1/2 = 4/8.",
+     "Step 1: 18/8 − 5/8 = 13/8.",
+     "Step 2: 13/8 + 4/8 = 17/8.",
+     "So 17/8 = 2 1/8. There are 2 1/8 L now."
+    ],
+    "why": "Pour out means less water. Add means more water. We do the steps in order.",
+    "say": [
+     "Make eighths.",
+     "Pour out: subtract.",
+     "Then add."
+    ],
+    "answer": "There are 2 1/8 L now",
+    "keep": [
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "parts": [
+         [
+          180,
+          "2 1/4",
+          "b"
+         ]
+        ],
+        "top": "Mo has"
+       }
+      ]
+     },
+     [
+      {
+       "k": "bar",
+       "rows": [
+        {
+         "parts": [
+          [
+           180,
+           "18/8",
+           "b"
+          ]
+         ],
+         "top": "Mo has"
+        }
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "2 1/4 = 9/4 = 18/8"
+       ],
+       "size": 36
+      }
+     ],
+     [
+      {
+       "k": "bar",
+       "rows": [
+        {
+         "parts": [
+          [
+           130,
+           "13/8",
+           "b"
+          ],
+          [
+           50,
+           "5/8",
+           "y",
+           "x"
+          ]
+         ],
+         "top": "18/8 L"
+        }
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "18/8 − 5/8 = 13/8"
+       ],
+       "size": 36
+      }
+     ],
+     [
+      {
+       "k": "bar",
+       "rows": [
+        {
+         "parts": [
+          [
+           130,
+           "13/8",
+           "b"
+          ],
+          [
+           40,
+           "4/8",
+           "g"
+          ]
+         ],
+         "top": "17/8 L"
+        }
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "13/8 + 4/8 = 17/8"
+       ],
+       "size": 36
+      }
+     ],
+     [
+      {
+       "k": "frac",
+       "items": [
+        [
+         17,
+         8,
+         "17/8",
+         "b"
+        ]
+       ]
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "eq",
+         "17/8 = {b:2 1/8} L",
+         36
+        ]
+       ]
+      }
+     ]
+    ],
+    "pic": {
+     "first": true,
+     "see": []
+    }
+   },
+   "show": {
+    "v": [
+     "",
+     "",
+     ""
+    ],
+    "at": {
+     "0": "2",
+     "1": "1",
+     "2": "8"
+    }
+   },
+   "materials": "fraction strips: halves, fourths, eighths"
   }
  }
 }

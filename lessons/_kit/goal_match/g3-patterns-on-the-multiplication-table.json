@@ -160,6 +160,166 @@
      "27": "20"
     }
    }
+  },
+  "ido-2": {
+   "item": "dict(OLD, work=AN(OLD[\"work\"] + f'<p class=\"frame\">4 × 7 is even because 4 is {BOX}.</p>', \"odd\", \"even\", \"even\"), a=\"odd × odd = odd. even × odd = even. 4 × 7 is even because 4 is even.\")",
+   "show": [
+    "odd",
+    "even",
+    "even"
+   ],
+   "steps": {
+    "boxes": [
+     "odd",
+     "even",
+     "even"
+    ],
+    "goal": "We find: when a product is odd and when it is even.",
+    "steps": [
+     "Look at 3 × 5 = 15. Both factors are odd, and 15 is odd.",
+     "Every orange number has 2 odd factors: odd × odd = odd.",
+     "Look at 2 × 5 = 10. One factor is even, and 10 is even.",
+     "So even × odd = even. 4 × 7 is even because 4 is even."
+    ],
+    "why": "Even numbers make pairs. An odd number of odd groups always leaves 1 with no partner.",
+    "say": [
+     "Odd times odd is odd.",
+     "Even times odd is even.",
+     "4 × 7 is even because 4 is even."
+    ],
+    "answer": "odd × odd = odd. even × odd = even. 4 × 7 is even because 4 is even.",
+    "pic": {
+     "first": true,
+     "see": []
+    },
+    "keep": [
+     {
+      "k": "own",
+      "marks": [
+       [
+        "ring",
+        4,
+        136,
+        44,
+        44
+       ],
+       [
+        "ring",
+        224,
+        4,
+        44,
+        44
+       ],
+       [
+        "ring",
+        224,
+        136,
+        44,
+        44
+       ]
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "ring",
+        4,
+        48,
+        44,
+        44
+       ],
+       [
+        "ring",
+        4,
+        136,
+        44,
+        44
+       ],
+       [
+        "ring",
+        48,
+        4,
+        44,
+        44
+       ],
+       [
+        "ring",
+        136,
+        4,
+        44,
+        44
+       ],
+       [
+        "ring",
+        224,
+        4,
+        44,
+        44
+       ],
+       [
+        "ring",
+        312,
+        4,
+        44,
+        44
+       ]
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "ring",
+        4,
+        92,
+        44,
+        44
+       ],
+       [
+        "ring",
+        224,
+        4,
+        44,
+        44
+       ],
+       [
+        "ring",
+        224,
+        92,
+        44,
+        44
+       ]
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "ring",
+        4,
+        180,
+        44,
+        44
+       ],
+       [
+        "ring",
+        312,
+        4,
+        44,
+        44
+       ],
+       [
+        "ring",
+        312,
+        180,
+        44,
+        44
+       ]
+      ]
+     }
+    ]
+   }
   }
  }
 }

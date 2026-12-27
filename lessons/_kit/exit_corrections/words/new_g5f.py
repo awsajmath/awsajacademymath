@@ -151,7 +151,7 @@ D['g5-vertically-opposite-angles'] = [Q('y = 132° because vertical angles are e
         S('Count the angles', X('132°', '', 'y', ''), '“How many angles go around the point? **4**, not 2.”'),
         S('Open the strips', X('132°', '48°', '132°', '48°'), '“132 + 48 + 132 + 48 = 360. All 4 make a full turn.”'),
         S('Write y', X('132°', '', '132°', ''), '“y is across from 132°. Vertical angles are equal: **y = 132°**.”')],
-        ('2 lines cross. One angle is 110°. Find the one across from it.', '110°', '250°'), use='2 crossed strips')])]
+        ('2 lines cross. One angle is 110°. Find the one across from it.', '110°', '210°'), use='2 crossed strips')])]
 
 T_ = g5_3.D['g5-angles-in-a-triangle'][0]
 D['g5-angles-in-a-triangle'] = [Q('x = 85° because the 3 angles add to 180°', '85°; 180°', T_['wrong'][:2] + [

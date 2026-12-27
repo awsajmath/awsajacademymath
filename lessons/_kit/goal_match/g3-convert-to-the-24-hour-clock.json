@@ -13,7 +13,7 @@
     ],
     "say": "12 a.m. is *midnight*: / [00:41]. | 12 p.m. is *noon*: / the hour stays 12. / [12:41].",
     "tier": "Put 1 finger on midnight and 1 finger on noon on the day line. Read the 24-hour times there.",
-    "watch": "Writing 24:41 for 12:41 p.m.. Response: “Noon is already 12. Do we add 12 more?”",
+    "watch": "Writing 24:41 for 12:41 p.m. Response: “Noon is already 12. Do we add 12 more?”",
     "concrete": [
      "Set a clock to 12:00. Say midnight: 00:00. Say noon: 12:00.",
      "Move the clock on 41 minutes.",
@@ -227,7 +227,7 @@
     ],
     "say": "12 a.m. is *midnight*: / [00:20]. | 12 p.m. is *noon*: / the hour stays 12. / [12:20].",
     "tier": "Put 1 finger on midnight and 1 finger on noon on the day line. Read the 24-hour times there.",
-    "watch": "Writing 24:20 for 12:20 p.m.. Response: “Noon is already 12. Do we add 12 more?”",
+    "watch": "Writing 24:20 for 12:20 p.m. Response: “Noon is already 12. Do we add 12 more?”",
     "concrete": [
      "Set a clock to 12:00. Say midnight: 00:00. Say noon: 12:00.",
      "Move the clock on 20 minutes.",

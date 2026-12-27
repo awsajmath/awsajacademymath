@@ -92,7 +92,8 @@ D['g5-solve-2-step-equations'] = [Q('3b + 4 = 19: b = 5. 5c − 3 = 32: c = 7', 
         S('Share into 5', BM([(7, '7', 'b')] * 5, top='35'), '“35 ÷ 5 = 7. So **c is 7**. Check: 5 × 7 − 3 = 32.”')], ('Solve 4n − 2 = 18.', 'n = 5', 'n = 4'), use=STRIP)])]
 
 # ---- pairs of values
-D['g5-find-pairs-of-values'] = [g5_3.D['g5-find-pairs-of-values'][0], Q('ab = 14: 1 × 14, 2 × 7, 7 × 2, 14 × 1', '1 × 14, 2 × 7, turned too', [
+_q = g5_3.D['g5-find-pairs-of-values'][0]
+D['g5-find-pairs-of-values'] = [{**_q, 'wrong': _q['wrong'][:1]}, Q('ab = 14: 1 × 14, 2 × 7, 7 × 2, 14 × 1', '1 × 14, 2 × 7, turned too', [
     W('1 × 14, 2 × 7', 'Did not turn them around', 'Found 2 pairs and stopped. But a can also be **7** or **14**.', 'Turn each pair around.', [
         S('Make 2 rows of 7', A(2, 7, lb=['a', 'b']), '“a is 2 and b is 7. 2 × 7 = 14”'),
         S('Turn it around', A(7, 2, lb=['a', 'b']), '“Now a is **7** and b is **2**. It is a new pair.”'),

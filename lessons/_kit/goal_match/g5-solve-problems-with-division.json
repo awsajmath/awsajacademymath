@@ -184,7 +184,11 @@
        ]
       }
      ]
-    ]
+    ],
+    "pic": {
+     "first": true,
+     "see": []
+    }
    },
    "line": "32 r 2, so 33 vans: picks a way to divide and answers the question.",
    "materials": "18 counters, 3 cups"

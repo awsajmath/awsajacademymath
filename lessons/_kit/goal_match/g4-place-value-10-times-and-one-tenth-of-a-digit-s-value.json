@@ -78,10 +78,36 @@
     ],
     "answer": "4,000 ÷ 10 = 400."
    },
-   "materials": "4 thousand counters, 40 hundred counters"
+   "materials": "4 thousand counters, 40 hundred counters",
+   "draw": [
+    [
+     "t",
+     142,
+     160,
+     "4",
+     "r",
+     40
+    ],
+    [
+     "t",
+     237,
+     160,
+     "0",
+     "r",
+     40
+    ],
+    [
+     "t",
+     332,
+     160,
+     "0",
+     "r",
+     40
+    ]
+   ]
   },
   "exit-0": {
-   "item": "dict(OLD, work=AN(frame(f\"The 9 moves {BOX} place to the left.\") + frame(f\"900 is {BOX} times 90.\") + frame(f\"500 ÷ 10 = {BOX}\"), \"1\", \"10\", \"50\"), a=\"1 place · 10 times · 50\")",
+   "item": "dict(OLD, work=AN(frame(f\"The 9 moves {BOX} place(s) left.\") + frame(f\"900 is {BOX} times 90.\") + frame(f\"500 ÷ 10 = {BOX}\"), \"1\", \"10\", \"50\"), a=\"1 place · 10 times · 50\")",
    "text": [
     [
      "Tier 2-3",

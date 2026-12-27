@@ -150,11 +150,12 @@ def change(lessons, main=None):
         L['_exit_match'] = True
         ns = m if isinstance(m, dict) else vars(m); Y = L['youdo']; was = {k: list(L[k]) for k in ('ido', 'wedo', 'youdo', 'exit')}
         for a, b in d.get('swap', []):
-            i, j = idx(a), idx(b); flags = [{k: Y[x][k] for k in ('extra', 'xp_for') if k in Y[x]} for x in (i, j)]
-            star = [Y[x].get('stars') for x in (i, j)]; Y[i], Y[j] = Y[j], Y[i]
-            if not Y[i].get('stars') and star[0]: Y[i] = dict(Y[i], stars=star[0])
-            for x, f in ((i, flags[0]), (j, flags[1])):              # the place is on the sheet or on Extra Practice, not the problem
-                Y[x] = {k: v for k, v in Y[x].items() if k not in ('extra', 'xp_for')}; Y[x].update(f)
+            i, j = idx(a), idx(b); A, B = L[a.split('-')[0]], L[b.split('-')[0]]   # an Extra Practice problem can be the lesson's exit-1
+            flags = [{k: X[x][k] for k in ('extra', 'xp_for') if k in X[x]} for X, x in ((A, i), (B, j))]
+            star = A[i].get('stars'); A[i], B[j] = B[j], A[i]
+            if not A[i].get('stars') and star: A[i] = dict(A[i], stars=star)
+            for X, x, f in ((A, i, flags[0]), (B, j, flags[1])):     # the place is on the sheet or on Extra Practice, not the problem
+                X[x] = {k: v for k, v in X[x].items() if k not in ('extra', 'xp_for')}; X[x].update(f)
         for q, it in d.get('new', {}).items():
             old = of(was, it.get('like', q)); p = eval('(' + it['item'] + ')', dict(ns, OLD=old, AN=answers)); now = of(L, q)
             p.update({k: now[k] for k in ('extra', 'xp_for') if k in now})
@@ -273,7 +274,7 @@ def apply(slug, d, L):
         mat.setdefault('swap', []).append((i + 1, j + 1))
         at = {q: next((x[k[0]:k[1]] for x in old.values() for k in [XN.cell_at(x, q)] if k), None) for q in (a, b)}
         for q, r in ((a, b), (b, a)):
-            for f in sheets: sheets[f] = cell(sheets[f], q, L['youdo'][idx(q)], 'youdo', W, R2, L['grade'], at[r])
+            for f in sheets: sheets[f] = cell(sheets[f], q, of(L, q), 'youdo', W, R2, L['grade'], at[r])
     ans = next((i for i, s in enumerate(ss) if XN.bar(s) == 'You Do answers'), None)
     new_y = [q for q in d.get('new', {}) if q.startswith('youdo')]
     if (d.get('swap') or new_y) and ans is not None:                          # the answers of the You Do set, on one slide
@@ -311,7 +312,10 @@ def apply(slug, d, L):
             if a not in ss[i]: raise ValueError(f'{q}: not on its slide: {a[:60]}')
             ss[i] = ss[i].replace(a, b, 1)
         if v['html'] in gs[i]: gs[i] = gs[i].replace(v['html'], g, 1)
-        elif gs[i]: raise ValueError(f'{q}: its Guide is not on the Guide of its slide')
+        elif gs[i]:                                                # an old tool fix changed only the slide's copy: the whole box is new
+            m = re.search(rf'(<div class="gqh">{re.escape(re.match(r"[^·★]*", v["label"])[0].strip())}</div>)(.*?)(</div>)(?=<div class="gq">|$)', gs[i], re.S)
+            if not m: raise ValueError(f'{q}: its Guide is not on the Guide of its slide')
+            gs[i] = gs[i][:m.start(2)] + g + gs[i][m.end(2):]
         gp[q] = dict(v, html=g, intro=intro)
         if it.get('like', q) in was_st: st[q] = steps_of(was_st[it.get('like', q)], it, seen)
         elif it.get('steps'): st[q] = it['steps']

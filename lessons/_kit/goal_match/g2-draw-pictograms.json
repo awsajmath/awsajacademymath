@@ -441,7 +441,7 @@
    "g3": {
     "say": "Work alone, then check how you feel.",
     "ask": "How many circles for 90 if 1 circle is 1?",
-    "right": "1: cats 2, dogs 5, fish 3 and a half circles · 2: 1 circle = 10; 4 circles",
+    "right": "1: cats 2, birds 5, fish 3 and a half circles · 2: 1 circle = 10; 4 circles",
     "mistake": "2: circles 1 circle = 1: that needs 90 circles."
    },
    "steps": {
@@ -633,6 +633,27 @@
    "materials": "4 ten rods, 4 paper circles",
    "pick": [
     1
+   ]
+  },
+  "exit-0": {
+   "item": "dict(OLD, prompt=\"Complete the picture graph. 1 circle = 2 pets.\", svg=OLD[\"svg\"].replace(\"dogs\", \"birds\").replace(\"Pictogram\", \"Picture graph\"), a=\"cats 2, birds 5, fish 3 and a half circles\")",
+   "text": [
+    [
+     "dogs",
+     "birds"
+    ],
+    [
+     "dog",
+     "bird"
+    ],
+    [
+     "Dogs",
+     "Birds"
+    ],
+    [
+     "Dog",
+     "Bird"
+    ]
    ]
   }
  }

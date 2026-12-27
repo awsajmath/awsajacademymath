@@ -73,3 +73,11 @@ D['g2-reasoning-about-multiplication'] = [Q('4 × 5 = 5 × 4 and 30 ÷ 5 < 30 ÷
     W('4 × 5 is less', 'Looked at the first number', 'Saw that **4 < 5** and stopped. We compare the answers, not the first numbers.', 'The same 2 numbers, swapped: the same answer.', [
         S('Show 4 rows of 5', A(4, 5, lb=1), '“4 rows, 5 in each. This is 20.”'), S('Turn the array', A(5, 4, lb=1), '“I turned it. Did I add any dots?” (No)'),
         S('Compare the answers', E('20 **=** 20', '4 × 5 **=** 5 × 4'), '“The numbers are swapped. The answer is the same: **=**.”')], ('Write <, > or =. 3 × 6 and 6 × 3', '=', '<'), use='2 array cards')])]
+
+import g2_2
+from g2_2 import jumps
+D['g2-the-2-4-and-8-times-tables'] = [g2_2.D['g2-the-2-4-and-8-times-tables'][0], Q('9 × 8 = 72', '72', [
+    W('144', 'Doubled 1 time too many', 'Started at 18 and doubled 3 times: 36, 72, **144**. But the first double is 9 to 18.', 'Start at 9. Double 3 times.', [
+        S('Start at 9', E('9 → **18**', '1 double'), '“9 × 2 is 18. That is the **first** double.”'), S('Match each double', TB(['9 × 2', '18'], ['9 × 4', '36'], ['9 × 8', '72'], hi=[(2, None)]), '“Double 1: 18. Double 2: 36. Double 3: **72**. Stop.”'),
+        S('Check with 8s', jumps(8, 9), '“9 jumps of 8 land on 72. **9 × 8 = 72**”')],
+        ('Find 4 × 8. Double 3 times.', '32', '64'), use='linking cubes')], short='9 × 8')]

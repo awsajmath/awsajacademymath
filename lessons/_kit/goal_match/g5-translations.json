@@ -10,7 +10,7 @@
  ],
  "new": {
   "exit-0": {
-   "item": "dict(prompt=\"Translate the triangle 3 squares left and 5 squares down.\", svg=GW(qgrid(-3, 5, -5, 4, cell=40, fs=24, shapes=[([(1, 1), (4, 1), (1, 3)], SH_A, \"\")])), work=\"\", a=\"New vertices (−2, −4), (1, −4), (−2, −2).\")",
+   "item": "dict(prompt=\"Translate the triangle: 3 left, 5 down.\", svg=GW(qgrid(-3, 5, -5, 4, cell=40, fs=24, shapes=[([(1, 1), (4, 1), (1, 3)], SH_A, \"\")])), work=\"\", a=\"New vertices (−2, −4), (1, −4), (−2, −2).\")",
    "g": {
     "intro": "In this problem we translate a triangle.",
     "teach": "Every vertex moves the same way: 3 left and 5 down. The size does not change.",

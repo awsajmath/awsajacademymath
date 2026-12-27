@@ -14,7 +14,7 @@ D['pk-talk-about-time'] = [Q('Today is Thursday. Yesterday: Wednesday', 'Wednesd
         S('Circle yesterday', week(3, 5, 4, [(3, 'yesterday'), (4, 'today'), (5, 'tomorrow')], ring=3), '“Yesterday was **Wednesday**.”')], ('Today is Tuesday. Which day was yesterday?', 'Monday', 'Wednesday'), use=WK),
     W('Circled Thursday', 'Circled today', 'Thursday is today. It is the yellow day. Yesterday is over.', 'Today is now. Yesterday is over.', [
         S('Point to now', week(2, 5, 4), '“The yellow day is **today**.”'), S('Step back 1 day', week(2, 5, 4, jump=(4, 3)), '“Yesterday we slept. Then came today.”'),
-        S('Circle yesterday', week(2, 5, 4, ring=3), '“Yesterday was **Wednesday**.”')], ('Today is Monday. Which day was yesterday?', 'Sunday', 'Monday'), use=WK)], short='Yesterday'),
+        S('Circle yesterday', week(2, 5, 4, ring=3), '“Yesterday was **Wednesday**.”')], ('Today is Saturday. Which day was yesterday?', 'Friday', 'Saturday'), use=WK)], short='Yesterday'),
     Q('Today is Thursday. Tomorrow: Friday', 'Friday', [
     W('X on Saturday', 'Went 2 days on', 'Saturday is 2 days after today. Tomorrow is the very next day.', 'Tomorrow: 1 day on.', [
         S('Point to today', week(4, 6, 4, [(4, 'today')]), '“**Today** is Thursday.”'), S('Go 1 day on', week(4, 6, 4, [(4, 'today'), (5, 'tomorrow')], jump=(4, 5)), '“1 step. Stop. That is **tomorrow**.”'),
@@ -37,7 +37,7 @@ D['pk-order-and-sequence-time'] = [Q('First whole, then a bite, finally the core
         S('Put in the others', eat('wbc'), '“**First** whole, **then** a bite, **finally** the core.”')], ('Act: shoe, bare foot, sock. What is the order?', 'foot, sock, shoe', 'shoe, foot, sock'), use=APPLE),
     W('1, 3, 2', 'Went from end to start', 'Said core, bite, whole apple. The core is the end.', 'Start with the whole apple.', [
         S('Find the end', eat('c', ('Finally',)), '“No more to eat! This is **finally**.”'), S('Find the start', eat('w?c'), '“What do we have **first**? The whole apple.”'),
-        S('Say it in order', eat('wbc'), '“**First** whole, **then** a bite, **finally** the core.”')], ('Draw a seed, a small plant, a flower. Say the order.', 'seed, plant, flower', 'flower, plant, seed'), show=1, use=APPLE)])]
+        S('Say it in order', eat('wbc'), '“**First** whole, **then** a bite, **finally** the core.”')], ('Act: open the door, go in, close it. Say the order.', 'open, go in, close', 'close, go in, open'), show=1, use=APPLE)])]
 
 # ================================================================ more and fewer
 SC = lambda **k: pk_2.P('ssssssss|ooooooo.', **k)
@@ -58,7 +58,7 @@ FR10 = 'a ten frame and 10 counters'
 D['pk-make-arrangements-of-10'] = [Q('4 here, draw 6: 10 in all', '6 dots', [
     W('Drew 10 dots', 'Did not count the 4', 'There are 4 already. 4 and 10 is more than 10.', 'Start at 4. Stop at 10.', [
         S('Count what we have', TF('gggg', n=1), '“1, 2, 3, **4**. We have 4 already.”'), S('Count on to 10', TF('ggggrrrrrr', n=(4, 5)), '“5, 6, 7, 8, 9, 10. **Stop**.”'),
-        S('Count the new ones', pk_2.P('rrrrrr', n=1), '“I drew **6**. 4 and 6. 10 in all.”')], ('Put 7 cubes on the table. Make 10. How many more?', '3', '10'), use=FR10),
+        S('Count the new ones', pk_2.P('rrrrrr', n=1), '“I drew **6**. 4 and 6. 10 in all.”')], ('Put 6 cubes on the table. Make 10. How many more?', '4', '10'), use=FR10),
     W('Drew 5 dots', 'Stopped at 9', 'Counted on to 9 and stopped. 1 place is still empty.', 'Is the ten frame full?', [
         S('Put 4 and 5 on a frame', TF('ggggrrrrr'), '“Is it full? No. 1 box is empty.”'), S('Add 1 more', TF('ggggrrrrrr', n=(4, 5)), '“5, 6, 7, 8, 9, **10**. Now it is full.”'),
         S('Say the 2 parts', pk_2.P('gggg|rrrrrr', lab=['4', '6']), '“**4 and 6**. 10 in all.”')], ('Put 8 on a ten frame. Make 10. How many more?', '2', '1'), use=FR10),

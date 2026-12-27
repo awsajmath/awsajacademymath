@@ -264,7 +264,7 @@
    "materials": "1 paper circle, counters"
   },
   "youdo-3": {
-   "item": "dict(OLD, prompt=\"1,200 people: how many TVs? What fraction have 2 TVs? How many is that?\", work=AN(fr(__import__(\"defs._yb42_g5\", fromlist=[\"fbx\"]).fbx()) + fr(\"of 1,200 = {B}\"), \"3\", \"10\", \"360\"), a=\"3/10 of 1,200 = 360\")",
+   "item": "dict(OLD, prompt=\"1,200 people counted the TVs at home. What fraction have 2 TVs? How many is that?\", work=AN(fr(__import__(\"defs._yb42_g5\", fromlist=[\"fbx\"]).fbx()) + fr(\"of 1,200 = {B}\"), \"3\", \"10\", \"360\"), a=\"3/10 of 1,200 = 360\")",
    "g": {
     "intro": "In this problem we read a fraction from a pie chart.",
     "teach": "2 TVs is 3 of 10 equal parts: 3/10. Then we find 3/10 of 1,200.",
@@ -626,7 +626,7 @@
    "materials": "1 paper circle, counters"
   },
   "exit-0": {
-   "item": "dict(OLD, prompt=\"100 children: how many TVs? What fraction have 1 TV? How many children is that?\", work=AN(fr(__import__(\"defs._yb42_g5\", fromlist=[\"fbx\"]).fbx() + \" of 100 = {B}\"), \"3\", \"5\", \"60\"), a=\"3/5 of 100 = 60\")",
+   "item": "dict(OLD, prompt=\"100 children counted the TVs at home. What fraction have 1 TV? How many children is that?\", work=AN(fr(__import__(\"defs._yb42_g5\", fromlist=[\"fbx\"]).fbx() + \" of 100 = {B}\"), \"3\", \"5\", \"60\"), a=\"3/5 of 100 = 60\")",
    "g": {
     "intro": "In this problem we read a fraction from a pie chart.",
     "teach": "1 TV is 3 of 5 equal parts: 3/5. Then we find 3/5 of 100.",

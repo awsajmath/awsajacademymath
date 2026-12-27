@@ -150,6 +150,177 @@
    },
    "line": "44,824: subtracts in columns and exchanges.",
    "materials": "1 place value chart, counters"
+  },
+  "wedo-2": {
+   "item": "dict(cq(\"\", \"\", \"485,325\", wide=True), work=AN(fr(\"753,450 − 268,125 = {B}\"), \"485,325\"))",
+   "g": {
+    "intro": "In this problem we subtract in columns.",
+    "teach": "When a top digit is too small, exchange 1 from the next column. 753,450 − 268,125 = 485,325.",
+    "how": [
+     "Ones: 10 − 5 = 5. Tens: 4 − 2 = 2.",
+     "Hundreds: 4 − 1 = 3.",
+     "Thousands: 13 − 8 = 5.",
+     "Ten thousands: 14 − 6 = 8. Hundred thousands: 6 − 2 = 4."
+    ],
+    "say": "0 − 5: not enough. / I *exchange* 1 ten. | 753,450 − 268,125 / = [485,325].",
+    "tier": "Smaller: 450 − 125 first (1 exchange, 325). Then 753,450 − 268,125.",
+    "watch": "Writing 515,335 (smaller digit from bigger). Response: “0 − 5: do we have enough ones?”",
+    "concrete": [
+     "Build 753,450 on a place value chart.",
+     "Take away 268,125, ones first.",
+     "Not enough in a column: exchange 1 from the next column."
+    ],
+    "visual": [
+     "Write 753,450 over 268,125, ones under ones.",
+     "Cross out the digit that gives 1. Write the new digit.",
+     "Subtract each column."
+    ],
+    "words": "Do we have enough? If not, exchange 1 from the next column.",
+    "best": [
+     {
+      "k": "column",
+      "op": "−",
+      "a": "753450",
+      "b": "268125"
+     },
+     {
+      "k": "pvchart",
+      "digits": "753,450",
+      "cols": [
+       "HTh",
+       "TTh",
+       "Th",
+       "H",
+       "T",
+       "O"
+      ]
+     },
+     {
+      "k": "numberline",
+      "open": true,
+      "from": 485325,
+      "to": 753450,
+      "jumps": [
+       [
+        753450,
+        485325,
+        "−268,125"
+       ]
+      ]
+     }
+    ]
+   },
+   "g3": {
+    "say": "Exchange from the next column when the top digit is too small.",
+    "ask": "Which columns need an exchange?",
+    "right": "485,325",
+    "mistake": "Writes 515,335: takes the smaller digit from the bigger digit."
+   },
+   "steps": {
+    "goal": "We find: 753,450 − 268,125.",
+    "steps": [
+     "Ones: 0 − 5, not enough. Exchange 1 ten: 10 − 5 = 5. Tens: 4 − 2 = 2.",
+     "Hundreds: 4 − 1 = 3. Thousands: 3 − 8, not enough. Exchange 1 ten thousand: 13 − 8 = 5.",
+     "Ten thousands: 4 − 6, not enough. Exchange 1 hundred thousand: 14 − 6 = 8.",
+     "Hundred thousands: 6 − 2 = 4.",
+     "So 753,450 − 268,125 = 485,325."
+    ],
+    "why": "1 in a column is 10 in the next column to the right.",
+    "say": [
+     "Start with the ones.",
+     "Not enough? Exchange 1.",
+     "753,450 − 268,125 = 485,325."
+    ],
+    "answer": "753,450 − 268,125 = 485,325.",
+    "pic": {
+     "first": true,
+     "see": []
+    },
+    "keep": [
+     {
+      "k": "col",
+      "op": "−",
+      "rows": [
+       "753,450",
+       "268,125"
+      ],
+      "ans": "25",
+      "heads": true,
+      "ex": {
+       "0": "10",
+       "1": "4"
+      }
+     },
+     {
+      "k": "col",
+      "op": "−",
+      "rows": [
+       "753,450",
+       "268,125"
+      ],
+      "ans": "5,325",
+      "heads": true,
+      "ex": {
+       "0": "10",
+       "1": "4",
+       "3": "13",
+       "4": "4"
+      }
+     },
+     {
+      "k": "col",
+      "op": "−",
+      "rows": [
+       "753,450",
+       "268,125"
+      ],
+      "ans": "85,325",
+      "heads": true,
+      "ex": {
+       "0": "10",
+       "1": "4",
+       "3": "13",
+       "4": "14",
+       "5": "6"
+      }
+     },
+     {
+      "k": "col",
+      "op": "−",
+      "rows": [
+       "753,450",
+       "268,125"
+      ],
+      "ans": "485,325",
+      "heads": true,
+      "ex": {
+       "0": "10",
+       "1": "4",
+       "3": "13",
+       "4": "14",
+       "5": "6"
+      }
+     },
+     {
+      "k": "col",
+      "op": "−",
+      "rows": [
+       "753,450",
+       "268,125"
+      ],
+      "ans": "485,325",
+      "heads": true,
+      "ex": {
+       "0": "10",
+       "1": "4",
+       "3": "13",
+       "4": "14",
+       "5": "6"
+      }
+     }
+    ]
+   },
+   "materials": "1 place value chart, counters"
   }
  }
 }

@@ -66,8 +66,7 @@
    "steps": {
     "goal": "We find: the full boxes, and the boxes for all 50 books.",
     "boxes": [
-     "6",
-     "2",
+     "6 r 2",
      "6",
      "7"
     ],
@@ -183,7 +182,10 @@
     }
    },
    "line": "Drops for full boxes, rounds up for all.",
-   "materials": "50 counters, 7 cups"
+   "materials": "50 counters, 7 cups",
+   "show": [
+    "6 r 2"
+   ]
   }
  }
 }

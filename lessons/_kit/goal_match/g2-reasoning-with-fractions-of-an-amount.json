@@ -654,6 +654,165 @@
      28
     ]
    ]
+  },
+  "youdo-5": {
+   "like": "youdo-3",
+   "item": "dict(OLD)",
+   "text": [],
+   "steps": {
+    "goal": "We find: how many cakes are plain.",
+    "steps": [
+     "Draw a bar for 18 in 3 equal parts.",
+     "Find 1 part: 18 ÷ 3 = 6.",
+     "2 parts have icing. 1 part is plain.",
+     "So 6 cakes are plain."
+    ],
+    "why": "3 parts of 6 make 18; 1 part, 6 cakes, is plain.",
+    "say": [
+     "1 part: 18 ÷ 3 = 6.",
+     "1 part is plain.",
+     "6 cakes are plain."
+    ],
+    "answer": "6 cakes are plain.",
+    "keep": [
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "parts": [
+         [
+          1,
+          "",
+          "w"
+         ],
+         [
+          1,
+          "",
+          "w"
+         ],
+         [
+          1,
+          "",
+          "w"
+         ]
+        ],
+        "top": "18 cakes"
+       }
+      ]
+     },
+     [
+      {
+       "k": "bar",
+       "rows": [
+        {
+         "parts": [
+          [
+           1,
+           "6",
+           "w"
+          ],
+          [
+           1,
+           "6",
+           "w"
+          ],
+          [
+           1,
+           "6",
+           "w"
+          ]
+         ],
+         "top": "18 cakes"
+        }
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "18 ÷ 3 = 6"
+       ]
+      }
+     ],
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "parts": [
+         [
+          1,
+          "6",
+          "b"
+         ],
+         [
+          1,
+          "6",
+          "b"
+         ],
+         [
+          1,
+          "6",
+          "y"
+         ]
+        ],
+        "top": "18 cakes",
+        "under": [
+         [
+          0,
+          1,
+          "icing"
+         ],
+         [
+          2,
+          2,
+          "plain"
+         ]
+        ]
+       }
+      ]
+     },
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "parts": [
+         [
+          1,
+          "6",
+          "b"
+         ],
+         [
+          1,
+          "6",
+          "b"
+         ],
+         [
+          1,
+          "6",
+          "y"
+         ]
+        ],
+        "top": "18 cakes",
+        "under": [
+         [
+          0,
+          1,
+          "icing"
+         ],
+         [
+          2,
+          2,
+          "6 plain"
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    "pic": {
+     "first": true,
+     "see": []
+    }
+   }
   }
  }
 }

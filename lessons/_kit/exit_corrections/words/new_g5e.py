@@ -79,7 +79,7 @@ D['g5-shapes-same-area'] = [g5_4.D['g5-shapes-same-area'][0], Q('Area 18 cm²: 1
         ('Draw a rectangle with an area of 10 cm².', '2 by 5 or 1 by 10', '2 by 3'), use='18 square tiles'),
     W('Drew 3 by 6 twice', 'Turned the same rectangle', 'Drew 3 by 6 and 6 by 3. Both are 18 cm², but it is the same rectangle, turned.', 'Different means different side lengths.', [
         S('Compare 3 by 6 and 6 by 3', MM((A(3, 6, sq=1), ''), (A(6, 3, sq=1), '')), '“Turn one of them. They match. It is 1 rectangle, not 2.”'),
-        S('List the pairs for 18', E('1 × 18', '**2 × 9**', '3 × 6'), '“Which pairs make 18? There are 3 different pairs.”'),
+        S('List the pairs for 18', E('**2 × 9** = 18', '**3 × 6** = 18'), '“Which pairs make 18? **1 × 18** makes 18 too.”'),
         S('Draw 2 different pairs', TWO, '“**2 by 9** and **3 by 6**: same area, different sides.”')],
         ('Draw 2 different rectangles with an area of 10 cm².', '2 by 5 and 1 by 10', '2 by 5 and 5 by 2'), use='18 square tiles')], short='Draw an area of 18 cm²')]
 

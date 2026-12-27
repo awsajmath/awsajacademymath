@@ -10,7 +10,7 @@
  ],
  "new": {
   "exit-0": {
-   "item": "dict(prompt=\"Look at the 8 in 157.82. Which number has an 8 worth ...\", work=AN(frame(\"A: 82.4 &nbsp; B: 3.08 &nbsp; C: 618.5 &nbsp; D: 0.8\") + frame(f\"10 times as much? {BOX}\") + frame(f\"1/10 as much? {BOX}\"), \"C\", \"B\"), a=\"10 times: C (8 is 10 times 0.8); 1/10: B (0.08 is 1/10 of 0.8)\")",
+   "item": "dict(prompt=\"Look at the 8 in 157.82. Write the letter of the number.\", work=AN(frame(\"A: 82.4 &nbsp; B: 3.08 &nbsp; C: 618.5 &nbsp; D: 0.8\") + frame(f\"8 worth 10 times as much: {BOX}\") + frame(f\"8 worth 1/10 as much: {BOX}\"), \"C\", \"B\"), a=\"10 times: C (8 is 10 times 0.8); 1/10: B (0.08 is 1/10 of 0.8)\")",
    "g": {
     "intro": "In this problem we find an 8 worth 10 times as much, and an 8 worth 1/10 as much.",
     "teach": "The 8 in 157.82 is worth 0.8. 1 place left is 10 times: 8. 1 place right is 1/10: 0.08.",

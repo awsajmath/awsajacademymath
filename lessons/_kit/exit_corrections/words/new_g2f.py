@@ -37,7 +37,8 @@ D['g2-interpret-pictograms'] = [Q('Omar has 25 more than Mona. Ali and Mona: 55 
         S('“In all” means add', E('45 − 20 = **25** more', '35 + 20 = **55** in all'), '“**25** more. For “in all” we add: **55**.”')],
         (_ck, '25', '45'), use='linking cubes')])]
 
-D['g2-draw-pictograms'] = [g2_2.D['g2-draw-pictograms'][0], Q('40, 70, 90: best key is 1 circle = 10, 40 is 4 circles', '10 and 4 circles', [
+import json
+D['g2-draw-pictograms'] = [json.loads(json.dumps(g2_2.D['g2-draw-pictograms'][0]).replace('dogs', 'birds')), Q('40, 70, 90: best key is 1 circle = 10, 40 is 4 circles', '10 and 4 circles', [
     W('1 circle = 1', 'Too many circles', '90 needs **90** circles. That is too many to draw.', 'Pick a key that needs few circles.', [
         S('Try 1 circle = 1', OB((90, 'c', 'y'), per=15), '“90 circles for 90. Is that quick to draw?” (No)'),
         S('Try 1 circle = 10', OB((9, 'c', 'y')), '“Count in 10s to 90. Only **9** circles.”'),

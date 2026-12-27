@@ -62,7 +62,7 @@
      "Then the [ ]: 2 × 4 = 8.",
      "Then the { }: 20 − 8 = 12.",
      "Then divide 12 by 4.",
-     "So 12 ÷ 4 = 3. ( ) = 4, [ ] = 8, { } = 12, and the answer is 3."
+     "So 12 ÷ 4 = 3. The answer is 3."
     ],
     "why": "We work from the inside out. Each layer becomes one number before the next.",
     "say": [

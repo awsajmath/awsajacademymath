@@ -297,6 +297,63 @@
      "b"
     ]
    ]
+  },
+  "youdo-0": {
+   "item": "{k: (v.replace(\"dog\", \"rabbit\").replace(\"Dog\", \"Rabbit\") if k in (\"prompt\", \"svg\", \"work\", \"a\", \"notes\") and isinstance(v, str) else v) for k, v in OLD.items()}",
+   "text": [
+    [
+     "dogs",
+     "rabbits"
+    ],
+    [
+     "dog",
+     "rabbit"
+    ],
+    [
+     "Dogs",
+     "Rabbits"
+    ],
+    [
+     "Dog",
+     "Rabbit"
+    ]
+   ],
+   "draw": [
+    [
+     "fill",
+     386,
+     94.7,
+     104,
+     153.3,
+     "b"
+    ],
+    [
+     "path",
+     "M386,248 V94.7 H490 V248 Z",
+     "b"
+    ]
+   ]
+  },
+  "youdo-2": {
+   "item": "{k: (v.replace(\"dog\", \"rabbit\").replace(\"Dog\", \"Rabbit\") if k in (\"prompt\", \"svg\", \"work\", \"a\", \"notes\") and isinstance(v, str) else v) for k, v in OLD.items()}",
+   "text": [
+    [
+     "dogs",
+     "rabbits"
+    ],
+    [
+     "dog",
+     "rabbit"
+    ],
+    [
+     "Dogs",
+     "Rabbits"
+    ],
+    [
+     "Dog",
+     "Rabbit"
+    ]
+   ]
   }
  }
 }

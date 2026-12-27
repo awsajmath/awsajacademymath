@@ -4,7 +4,7 @@
  "gap": "The Exit asks only a fraction from a ratio. The goal also has a ratio from a fraction.",
  "new": {
   "exit-0": {
-   "item": "dict(wide=True, prompt=\"Find the fraction. Then find the ratio.\", work=AN(fr(f\"blue : green = 3 : 7. &nbsp;Blue is {SFB} of the whole.\"), \"3\", \"10\") + AN(fr(sf(5, 8) + \" of the cars are red. The rest are white. &nbsp;red : white = {B} : {B}\"), \"5\", \"3\"), a=\"blue is 3/10. red : white = 5 : 3\")",
+   "item": "dict(wide=True, prompt=\"Find the fraction. Then find the ratio.\", work=AN(fr(\"blue : green = 3 : 7\") + fr(f\"Blue is {SFB} of the whole.\"), \"3\", \"10\") + AN(fr(sf(5, 8) + \" of the cars are red. The rest are white.\") + fr(\"red : white = {B} : {B}\"), \"5\", \"3\"), a=\"blue is 3/10. red : white = 5 : 3\")",
    "g": {
     "intro": "In this problem we go from a ratio to a fraction, and back.",
     "teach": "3 + 7 = 10 parts: blue is 3 tenths. 8 parts, 5 red, so 3 are white: 5 : 3.",
@@ -113,7 +113,7 @@
    "steps": {
     "goal": "We find: the fraction that is blue, then red : white.",
     "steps": [
-     "blue : green = 3 : 7. Add the parts: 3 + 7 = 10.",
+     "The ratio is 3 : 7. Add the parts: 3 + 7 = 10.",
      "Blue is 3 of the 10 parts: 3/10.",
      "5/8 are red: 5 of 8 equal parts.",
      "So white is 8 − 5 = 3 parts, and red : white = 5 : 3."

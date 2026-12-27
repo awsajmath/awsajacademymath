@@ -52,10 +52,10 @@ D['g1-unit-fractions'] = [Q('1 of 4 equal parts is 1/4, one fourth', '1/4, one f
         S('Count all the parts', cutsq(HV, N4, ONE), '“1, 2, 3, **4**. I count the shaded one too.”'),
         S('Compare 1/3 and 1/4', FC((1, 3, '1/3', 'y'), (1, 4, '1/4')), '“1/3 has 3 parts in all. Ours has **4**.”'),
         S('Write it and name it', FR((1, 4, '1/4')), '“1 of 4 equal parts: **1/4**. We say **one fourth**.”')], (_f, '1/3', '1/2'), show=0, use='a paper square in 4 parts'),
-    W('4/1', 'Swapped top and bottom', 'Wrote the 4 on top. The bottom says how many equal parts there are. The top says how many are shaded.', 'Bottom: all the parts. Top: shaded.', [
+    W('1/1', 'Counted only the shaded part', 'Wrote 1 at the bottom, for the 1 shaded part. The bottom says how many equal parts there are in **all**.', 'Bottom: all the parts. Top: shaded.', [
         S('Count all the parts', cutsq(HV, N4), '“4 equal parts. The **4** goes at the bottom.”'),
-        S('Count the shaded part', cutsq(HV, shade=ONE), '“**1** part is shaded. The 1 goes on top.”'),
-        S('Write it and name it', FC((1, 4, '1/4')), '“1 of 4 equal parts: **1/4**, **one fourth**.”')], (_f, '1/3', '3/1'), use='a paper square in 4 parts'),
+        S('Count the shaded part', cutsq(HV, shade=ONE), '“**1** part is shaded. That is the 1 on top.”'),
+        S('Write it and name it', FC((1, 4, '1/4')), '“1 of 4 equal parts: **1/4**, **one fourth**.”')], (_f, '1/3', '1/1'), use='a paper square in 4 parts'),
     W('Circled one half', 'Calls every part a half', 'Thinks that any part of a shape is a half. A half is 1 of **2** equal parts. Here there are 4.', 'The name comes from how many parts.', [
         S('Count the parts', cutsq(HV, N4), '“How many equal parts? **4**. So it is not a half.”'),
         S('Match name and parts', FC((1, 2, 'half'), (1, 3, 'third'), (1, 4, 'fourth')), '“2 parts: half. 3 parts: third. 4 parts: **fourth**.”'),

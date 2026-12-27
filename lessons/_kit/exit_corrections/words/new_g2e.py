@@ -104,3 +104,12 @@ D['g2-recognise-and-describe-3d-shapes'] = [Q('Rectangular prism: 6 faces, 12 ed
         S('Trace 1 face', SH('rectangle'), '“This is 1 face. It is flat. It is a **rectangle**.”'), S('Open the box', net(), '“The solid shape has **6** rectangle faces.”'),
         S('Say the name', box3([1, 2, 3, 4], num=False), '“A solid shape with 6 rectangle faces: a **rectangular prism**.”')], ('Hold up a cube. What is the name of the solid shape?', 'cube', 'square'), use='a real box'),
     o3[0], o3[1]])]
+
+_y6 = LB(('6 weeks', 42, 'b', '42 days'), ('1 month', 31, 'y', '31 days'))
+D['g2-years-months-and-days'] = [g2_1.D['g2-years-months-and-days'][0], Q('6 weeks > 1 month', '>', [
+    W('<', 'Thinks a month is always more', 'Saw “month”, the bigger unit, and did not count the days. There are 6 weeks.', 'Change both to days: 42 and 31.', [
+        S('Count the days in 6 weeks', TB(['weeks', 1, 2, 3, 4, 5, 6], ['days', 7, 14, 21, 28, 35, 42], hi=[(1, 6)]), '“7, 14, 21, 28, 35, **42** days.”'), S('Compare with a month', _y6, '“The longest month has 31 days.”'),
+        S('Write the sign', E('42 ((>)) 31'), '“42 is more than 31. 6 weeks is **more**.”')], ('Write <, > or =.  13 months ? 1 year', '>', '<'), use='a calendar'),
+    W('=', 'Thinks 6 weeks is 1 month', 'Counted the rows on a calendar page. A page can have 6 rows, but not every row is a full week.', 'Most months are 4 weeks and a few days.', [
+        S('Show 4 weeks', BM([(7, '7'), (7, '7'), (7, '7'), (7, '7')], top='4 weeks = 28 days'), '“7, 14, 21, 28. A month is 28 to 31 days.”'), S('Compare with 6 weeks', _y6, '“6 full weeks is **42 days**. No month is so long.”'),
+        S('Write the sign', E('42 ((>)) 31'), '“42 is more than 31. 6 weeks is **more** than 1 month.”')], ('Write <, > or =.  10 weeks ? 2 months', '>', '='), use='a calendar')], short='6 weeks ? 1 month')]

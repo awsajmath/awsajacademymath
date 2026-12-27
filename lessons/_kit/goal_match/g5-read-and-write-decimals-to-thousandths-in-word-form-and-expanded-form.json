@@ -163,7 +163,7 @@
    ]
   },
   "exit-0": {
-   "item": "dict(OLD, prompt=\"1. Write 5.093 in expanded form with fractions. 2. Write it in words.\", work=AN(frame('5 × 1') + frame(f'+ {BOX} × 1/10') + frame(f'+ {BOX} × 1/100') + frame(f'+ {BOX} × 1/1000') + frame(f'5 and {BOX} thousandths'), \"0\", \"9\", \"3\", \"93\"), a=\"5 × 1 + 0 × 1/10 + 9 × 1/100 + 3 × 1/1000; 5 and 93 thousandths\")",
+   "item": "dict(OLD, wide=True, svg=\"\", prompt=\"1. Write 5.093 in expanded form with fractions.<br>2. Write it in words.\", work=AN(frame(f'5 × 1 + {BOX} × 1/10') + frame(f'+ {BOX} × 1/100 + {BOX} × 1/1000') + frame(f'5 and {BOX} thousandths'), \"0\", \"9\", \"3\", \"93\"), a=\"5 × 1 + 0 × 1/10 + 9 × 1/100 + 3 × 1/1000; 5 and 93 thousandths\")",
    "g": {
     "intro": "In this problem we write 5.093 with fractions. Then we write it in words.",
     "teach": "Each digit times its place value. The 0 holds the tenths place. In words, the last place names the decimal part.",
@@ -174,7 +174,7 @@
      "Words: “five and ninety-three thousandths”."
     ],
     "say": "Each digit times / its *place value*. | [9] × 1 hundredth / + [3] × 1 thousandth. | 5 and [93] thousandths.",
-    "tier": "Fewer: do part 1 only. Point to each column and say its digit.",
+    "tier": "Fewer: do part 1 only. Write 5.093 in a place value chart. Say each digit.",
     "watch": "Writing 5 and 93 hundredths. Response: “Which place is the last digit in?”",
     "concrete": [
      "Use base 10 with the big cube as 1 whole: a rod is 1 hundredth, a small cube is 1 thousandth.",

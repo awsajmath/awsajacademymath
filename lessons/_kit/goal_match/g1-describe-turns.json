@@ -1,14 +1,168 @@
 {
  "id": "G1_Describe_turns",
  "module": "g1_describe_turns",
- "gap": "The goal is how far and which way. The Exit never asked which way.",
- "swap": [
-  [
-   "ido-1",
-   "wedo-1"
-  ]
- ],
+ "gap": "The goal is how far and which way. The Exit never asked which way, and no I Do said both. I Do 2 now shows both kinds of Exit question: the arrow after a half turn, and the name of a turn.",
+ "swap": [],
  "new": {
+  "ido-1": {
+   "item": "dict(prompt=\"The arrow points left.\", svg=nc(row_of([turned(\"arrow\", \"left\", 80, 104, \"Start\", 26), facing_row([\"up\", \"right\", \"down\"], s=80)], gap=60)), wide=True, work=fr(\"1. It does a half turn. Circle the arrow after.\") + fr(pick(\"A\", \"B\", \"C\")) + fr(\"2. It turns from Start to A. Circle the turn.\") + choices([\"quarter turn clockwise\", \"quarter turn counterclockwise\"]), a=\"1. B (right) 2. quarter turn clockwise\", notes=\"Start at left each time. Say 2 things for a turn: how far, and which way.\")",
+   "g": {
+    "intro": "In this problem we find the arrow after a turn. Then we say a turn.",
+    "teach": "A half turn is 2 quarters: the arrow points the opposite way. To say a turn, say how far and which way.",
+    "how": [
+     "1. A half turn from left stops at right. Circle B.",
+     "2. How far? Left to up is 1 quarter.",
+     "Which way? The same way as clock hands: clockwise."
+    ],
+    "say": "A *half turn* / faces the opposite way: / left turns to [right]. | Left to up: / a [quarter] turn / [clockwise].",
+    "tier": "Fewer: part 1 only. Stand up, point left, turn 2 quarters. Where do you point?",
+    "watch": "Circling A for the half turn. Response: “A half turn is 2 quarters. Turn 1 more.”",
+    "concrete": [
+     "Put a paper arrow on a clock face. Point it at 9: left.",
+     "Turn it 2 quarters. It points at 3: right.",
+     "Start at 9 again. Turn to 12, like the clock hands: clockwise."
+    ],
+    "visual": [
+     "Draw a circle. Mark left, up, right.",
+     "Draw 2 jumps from left to right: a half turn.",
+     "Draw 1 jump from left to up: a quarter turn."
+    ],
+    "words": "How far does it turn? Which way does it turn?",
+    "best": [
+     {
+      "k": "turns",
+      "start": "left",
+      "turn": "half",
+      "dir": "clockwise"
+     },
+     {
+      "k": "turns",
+      "start": "left",
+      "turn": "quarter",
+      "dir": "clockwise",
+      "hide": true
+     },
+     {
+      "k": "fractioncircles",
+      "den": 4,
+      "shaded": 2
+     }
+    ]
+   },
+   "g3": {
+    "say": "I say 2 things for a turn: how far, and which way.",
+    "ask": "How far does it turn? Which way do clock hands go?",
+    "right": "1. B (right). 2. quarter turn clockwise.",
+    "mistake": "Circles A for the half turn: turns only 1 quarter."
+   },
+   "steps": {
+    "goal": "We find: the arrow after a half turn, and the name of a turn.",
+    "steps": [
+     "The arrow starts at left. A half turn is 2 quarters.",
+     "Turn 2 quarters. It points right: circle B.",
+     "Go back to left. Turn to A, up. How far? 1 quarter.",
+     "Which way? The same way as clock hands: clockwise.",
+     "So circle B. Then circle quarter turn clockwise."
+    ],
+    "why": "A turn has 2 parts: how far and which way.",
+    "say": [
+     "Left. 2 quarters: right.",
+     "Left to up: 1 quarter.",
+     "The way of clock hands: clockwise."
+    ],
+    "answer": "1. B: the arrow points right. 2. It is a quarter turn clockwise.",
+    "keep": [
+     {
+      "k": "gk",
+      "p": [
+       [
+        "turn",
+        270,
+        0,
+        "start: left"
+       ]
+      ]
+     },
+     {
+      "k": "gk",
+      "p": [
+       [
+        "turn",
+        270,
+        180,
+        "half turn: right"
+       ]
+      ]
+     },
+     {
+      "k": "gk",
+      "p": [
+       [
+        "turn",
+        270,
+        90,
+        "1 quarter: up"
+       ]
+      ]
+     },
+     {
+      "k": "gk",
+      "p": [
+       [
+        "row",
+        [
+         "turn",
+         0,
+         90,
+         "clock hands"
+        ],
+        [
+         "turn",
+         270,
+         90,
+         "our arrow"
+        ],
+        {
+         "gap": 50
+        }
+       ]
+      ]
+     },
+     {
+      "k": "gk",
+      "p": [
+       [
+        "row",
+        [
+         "turn",
+         270,
+         180,
+         "half turn: B"
+        ],
+        [
+         "turn",
+         270,
+         90,
+         "quarter turn clockwise"
+        ],
+        {
+         "gap": 50
+        }
+       ]
+      ]
+     }
+    ],
+    "pic": {
+     "first": true,
+     "see": []
+    }
+   },
+   "materials": "1 paper arrow, 1 clock face",
+   "pick": [
+    1,
+    3
+   ]
+  },
   "exit-1": {
    "item": "dict(wide=True, prompt=\"Circle the turn.\", svg=ba(\"arrow\",\"right\",\"up\",False,s=90), work=choices([\"half turn clockwise\",\"quarter turn clockwise\",\"quarter turn counterclockwise\"]), a=\"quarter turn counterclockwise\")",
    "g": {
