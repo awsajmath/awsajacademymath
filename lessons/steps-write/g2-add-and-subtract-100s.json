@@ -327,7 +327,7 @@
    "400, 500, 600, 700, 800."
   ],
   "answer": "There are 5 answers: 400, 500, 600, 700, 800.",
-  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["863 − ? < 500"]}]], "write": [{"k": "eq", "rows": ["863 − ? < 500"]}, {"k": "eq", "rows": ["863 − ? < 500"]}, {"k": "eq", "rows": ["863 − ? < 500"]}, {"k": "eq", "rows": ["863 − 400 < 500", "863 − 500 < 500", "863 − 600 < 500", "863 − 700 < 500"]}]}
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["863 − ? < 500"]}]], "write": [{"k": "eq", "rows": ["863 − ? < 500"]}, {"k": "eq", "rows": ["863 − ? < 500"]}, {"k": "eq", "rows": ["863 − ? < 500"]}, {"k": "eq", "rows": ["863 − 400 < 500", "863 − 500 < 500", "863 − 600 < 500", "863 − 700 < 500", "863 − 800 < 500"]}]}
  },
  "exit-1": {
   "goal": "We find: 963 − 500, and the place that changed.",

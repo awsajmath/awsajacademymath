@@ -612,6 +612,6 @@
    "2, 4, 6 or 8."
   ],
   "answer": "0, 2, 4, 6 and 8.",
-  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["35?"]}]], "write": [{"k": "eq", "rows": ["35?"]}, {"k": "eq", "rows": ["35?"]}, {"k": "eq", "rows": ["35?"]}, {"k": "eq", "rows": ["350", "352", "354", "356"]}]}
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["35?"]}]], "write": [{"k": "eq", "rows": ["35?"]}, {"k": "eq", "rows": ["35?"]}, {"k": "eq", "rows": ["35?"]}, {"k": "eq", "rows": ["350", "352", "354", "356", "358"]}]}
  }
 }

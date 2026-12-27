@@ -445,7 +445,7 @@
    "5, 6, 7, 8 and 9."
   ],
   "answer": "3, 4, 5, 6, 7, 8 and 9.",
-  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["452 − 12?"]}]], "write": [{"k": "eq", "rows": ["452 − 12?"]}, {"k": "eq", "rows": ["452 − 12?"]}, {"k": "eq", "rows": ["452 − 12?"]}, {"k": "eq", "rows": ["452 − 123", "452 − 124", "452 − 125", "452 − 126"]}]}
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["452 − 12?"]}]], "write": [{"k": "eq", "rows": ["452 − 12?"]}, {"k": "eq", "rows": ["452 − 12?"]}, {"k": "eq", "rows": ["452 − 12?"]}, {"k": "eq", "rows": ["452 − 123", "452 − 124", "452 − 125", "452 − 126", "452 − 127", "452 − 128", "452 − 129"]}]}
  },
  "youdo-4": {
   "goal": "We decide: is Yousef correct that 453 − 218 is 245?",

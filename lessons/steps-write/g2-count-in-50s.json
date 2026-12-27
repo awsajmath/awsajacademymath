@@ -395,7 +395,7 @@
    "150, 250, 350 and 450."
   ],
   "answer": "50, 150, 250, 350 and 450.",
-  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["?"]}]], "write": [{"k": "eq", "rows": ["?"]}, {"k": "eq", "rows": ["?"]}, {"k": "eq", "rows": ["?"]}, {"k": "eq", "rows": ["50", "150", "250", "350"]}]}
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["?"]}]], "write": [{"k": "eq", "rows": ["?"]}, {"k": "eq", "rows": ["?"]}, {"k": "eq", "rows": ["?"]}, {"k": "eq", "rows": ["50", "150", "250", "350", "450"]}]}
  },
  "youdo-9": {
   "goal": "We decide: is Nasser right? What comes after 950?",

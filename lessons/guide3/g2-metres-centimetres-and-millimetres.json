@@ -175,10 +175,10 @@
   {
    "n": 20,
    "say": "Let's check your You Do answers.",
-   "ask": "Problem 1: What is the best unit for the field?",
+   "ask": "Problem 1: What is the best unit for the door?",
    "look_for": {
     "right": "1: m · 2: 60 mm, so 6 cm is longer · 3: > · 4: 100 · 5: 6 cm < 61 mm < 7 cm · 6 cm < 65 mm < 7 cm · 6 cm < 68 mm < 7 cm. Any whole number from 61 to 69 is right.",
-    "mistake": "Problem 1: Circles cm: does not see the field is far longer than a ruler."
+    "mistake": "Problem 1: Circles cm: does not see that a door is far longer than a ruler."
    }
   },
   {

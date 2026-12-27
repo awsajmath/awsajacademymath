@@ -34,9 +34,12 @@
     if (/, /.test(a) && !/^\(/.test(a)) add(x => x.replace(/, /g, ','));      // a list typed with no spaces
     return [...out];
   }
-  // the answers of the paper's key that fit the boxes one by one ("2; 7; 14" and "7; 2; 14"): each box takes what the key takes in its place
+  // the answers of the paper's key that fit the boxes one by one. 3 × 4 and 4 × 3 are both right, so each box takes what the key takes
+  // in its place. A question that names the order ("smallest first") takes that order only, in any way of writing it; "?" is never an answer
+  const INORDER = /smallest|least|greatest|largest|shortest|longest|lightest|heaviest|ascending|descending|in order of/i, bare = x => { const t = x.toLowerCase().replace(/[\s,]/g, '').replace(/−/g, '-').replace(/^(a|an|the)(?=[a-z]{4})/, ''), m = /^(\d*\.?\d+)(?:\/(\d+))?[a-z]*$/.exec(t); return m ? String(+(m[1] / (m[2] || 1)).toFixed(6)) : t; };
   function perBox(it, many) {
-    const rows = [many].concat((it.accept || []).map(x => tidy(x).split(/\s*;\s*/).filter(Boolean)).filter(r => r.length === many.length));
+    const said = tidy(it.prompt + ' ' + (it.form_prompt || '')).replace(/Type the answers in order[^.]*\./g, ''), same = INORDER.test(said) && many.map(bare).join();
+    const rows = [many].concat((it.accept || []).map(x => tidy(x).split(/\s*;\s*/).filter(Boolean)).filter(r => r.length === many.length && !r.includes('?') && (!same || r.map(bare).join() === same)));
     return many.map((k, i) => [...new Set(rows.map(r => r[i]))]);
   }
 

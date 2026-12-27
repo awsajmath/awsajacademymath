@@ -258,7 +258,7 @@
    "24, 30 or 36 children."
   ],
   "answer": "12, 18, 24, 30 or 36 children: 2 to 6 parts.",
-  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["? children chose apple."]}]], "write": [{"k": "eq", "rows": ["? children chose apple."]}, {"k": "eq", "rows": ["? children chose apple."]}, {"k": "eq", "rows": ["? children chose apple."]}, {"k": "eq", "rows": ["12 children chose apple.", "18 children chose apple.", "24 children chose apple.", "30 children chose apple."]}]}
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["? children chose apple."]}]], "write": [{"k": "eq", "rows": ["? children chose apple."]}, {"k": "eq", "rows": ["? children chose apple."]}, {"k": "eq", "rows": ["? children chose apple."]}, {"k": "eq", "rows": ["12 children chose apple.", "18 children chose apple.", "24 children chose apple.", "30 children chose apple.", "36 children chose apple."]}]}
  },
  "warm-2": {
   "goal": "We find: the missing angle on a straight line.",

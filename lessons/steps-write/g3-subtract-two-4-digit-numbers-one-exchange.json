@@ -459,6 +459,6 @@
    "1, 2, 3 and 4."
   ],
   "answer": "0, 1, 2, 3 and 4.",
-  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["7?8 − 253"]}]], "write": [{"k": "eq", "rows": ["7?8 − 253"]}, {"k": "eq", "rows": ["7?8 − 253"]}, {"k": "eq", "rows": ["7?8 − 253"]}, {"k": "eq", "rows": ["708 − 253", "718 − 253", "728 − 253", "738 − 253"]}]}
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["7?8 − 253"]}]], "write": [{"k": "eq", "rows": ["7?8 − 253"]}, {"k": "eq", "rows": ["7?8 − 253"]}, {"k": "eq", "rows": ["7?8 − 253"]}, {"k": "eq", "rows": ["708 − 253", "718 − 253", "728 − 253", "738 − 253", "748 − 253"]}]}
  }
 }

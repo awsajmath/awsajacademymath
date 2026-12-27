@@ -215,6 +215,7 @@
     guideAside();
     const go = () => { try { window.AwsajRegenView.fit(card); } catch (e) { } refit(); };
     go(); requestAnimationFrame(go);
+    try { P.answer.sync(); } catch (e) { }          // a new problem opens with its answer hidden: the button says Show answer
     if (document.fonts && document.fonts.ready) document.fonts.ready.then(go);
   }
   const toast = t => { try { P.nav.toast(t); } catch (e) { } };

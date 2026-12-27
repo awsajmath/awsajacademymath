@@ -66,7 +66,7 @@
  "wedo-3": {
   "asks": {"n": 3, "1": "B has 2 rows of 4. What is its area?"},
   "boxes": ["6", "8", "<"],
-  "goal": "We find: each area, then <, > or = ?",
+  "goal": "We find: each area, then <, > or =.",
   "steps": [
    "Shape A: 2 rows of 3. Count in 3s: 3, 6. A is 6 square units.",
    "Shape B: 2 rows of 4. Count in 4s: 4, 8. B is 8 square units.",
@@ -486,7 +486,7 @@
  "youdo-9": {
   "asks": {"n": 3, "2": "A is 12 and B is 10. Which sign do we write?"},
   "boxes": ["12", "10", ">"],
-  "goal": "We find: each area, then <, > or = ?",
+  "goal": "We find: each area, then <, > or =.",
   "steps": [
    "Shape A: 3 rows of 4. Count in 4s: 4, 8, 12. A is 12 square units.",
    "Shape B: 2 rows of 5. Count in 5s: 5, 10. B is 10 square units.",
