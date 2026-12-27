@@ -12,6 +12,7 @@ Edit EXCLUDE here, then run --write and commit _config.yml and .assetsignore wit
 --write also rebuilds lessons/bundles/ (one file per lesson from the per-lesson papers, guide3, res and paper_matches
 files, which the site does not publish): after a builder changes those files, run --write and commit lessons/bundles/.
 --check fails while lessons/bundles/ is out of date.
+--check and --stage fail while a file holds the marks of an unfinished git join (<<<<<<<, >>>>>>>).
 home/calendar.js (the school calendar for the stand-alone strand pages) is made from index.html by
 lessons/_kit/build_calendar.js (Node + Playwright): --write runs it when the pacing calendar changed, and --check fails
 while home/calendar.js was made from another calendar.
@@ -313,6 +314,14 @@ def write():
     print(f'wrote {build_search.OUT}' if build_search.write() else f'{build_search.OUT} already up to date')
 
 
+def conflict_marks():
+    """The files where a git join left its marks (<<<<<<< and >>>>>>>): two versions of the page in one file, which breaks it.
+    Every file git holds is read, published or not. 27 Dec: Grade 2 Understand the whole was on the site like this for 4 hours."""
+    r = subprocess.run(['git', 'grep', '-lIE', r'^(<<<<<<< |>>>>>>> |\|\|\|\|\|\|\| )'], cwd=ROOT, capture_output=True, text=True)
+    if r.returncode > 1: return ['git grep could not run: ' + r.stderr.strip()[:200]]
+    return r.stdout.split('\n')[:-1]
+
+
 def check():
     files = published()
     sizes = {f: os.path.getsize(os.path.join(ROOT, f)) for f in files}
@@ -337,6 +346,10 @@ def check():
     have = re.findall(r'^  - "(.*)"$', open(os.path.join(ROOT, '_config.yml'), encoding='utf-8').read(), re.M)
     r = have == jekyll_exclude() + INCLUDE
     print(f"_config.yml: {'up to date' if r else 'OUT OF DATE (GitHub Pages would skip or serve the wrong files): run publish.py --write and commit'}")
+    ok &= r
+    marks = conflict_marks()
+    r = not marks
+    print(f"conflict marks: {'none' if r else 'LEFT IN ' + str(len(marks)) + ' files: ' + ', '.join(marks[:10]) + ': join the two versions by hand, take the marks out and commit'}")
     ok &= r
     stale = share_styles(write=False)
     r = not stale
@@ -372,6 +385,7 @@ if __name__ == '__main__':
     a = sys.argv[1:]
     if '--write' in a: write()
     if '--stage' in a:
+        if conflict_marks(): sys.exit('conflict marks left in: ' + ', '.join(conflict_marks()[:10]))      # the live site keeps its last good version
         stage(a[a.index('--stage') + 1])
         if '--compress' in a:
             import compress_lessons

@@ -230,5 +230,21 @@
  "pk-double-to-8-find-a-double/sheet/exit-0": {
   "a": "The 3 and 3 domino. Double 3 is 6.",
   "p": "pointtothedouble"
+ },
+ "g3-informal-written-methods-for-multiplication/sheet/pre-0": {
+  "a": "20",
+  "p": "24+420"
+ },
+ "g3-informal-written-methods-for-multiplication/sheet/pre-1": {
+  "a": "60",
+  "p": "20×360"
+ },
+ "g3-informal-written-methods-for-multiplication/sheet/pre-2": {
+  "a": "72",
+  "p": "60+1272"
+ },
+ "g3-multiply-a-3-digit-number-by-a-1-digit-number/sheet/pre-1": {
+  "a": "42",
+  "p": "7×642"
  }
 }
