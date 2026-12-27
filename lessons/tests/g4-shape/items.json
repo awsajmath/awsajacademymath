@@ -298,7 +298,7 @@
      "paper": "g4-shape/standard-pre.pdf",
      "key": "g4-shape/standard-pre-key.pdf",
      "pages": 7,
-     "minutes": 13,
+     "minutes": 21,
      "items": [
       {
        "id": "G4_G_1-standard-pre-1",
@@ -1604,7 +1604,7 @@
      "paper": "g4-shape/priority-pre.pdf",
      "key": "g4-shape/priority-pre-key.pdf",
      "pages": 7,
-     "minutes": 13,
+     "minutes": 21,
      "items": [
       {
        "id": "G4_G_1-priority-pre-1",
@@ -2845,7 +2845,7 @@
      "paper": "g4-shape/essential-pre.pdf",
      "key": "g4-shape/essential-pre-key.pdf",
      "pages": 6,
-     "minutes": 10,
+     "minutes": 18,
      "items": [
       {
        "id": "G4_G_1-essential-pre-1",

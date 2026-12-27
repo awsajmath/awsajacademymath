@@ -226,7 +226,7 @@
      "paper": "g1-fractions/standard-pre.pdf",
      "key": "g1-fractions/standard-pre-key.pdf",
      "pages": 5,
-     "minutes": 8,
+     "minutes": 10,
      "items": [
       {
        "id": "G1_G_2-standard-pre-1",
@@ -1054,7 +1054,7 @@
      "paper": "g1-fractions/priority-pre.pdf",
      "key": "g1-fractions/priority-pre-key.pdf",
      "pages": 5,
-     "minutes": 7,
+     "minutes": 9,
      "items": [
       {
        "id": "G1_G_2-priority-pre-1",
@@ -1795,7 +1795,7 @@
      "paper": "g1-fractions/essential-pre.pdf",
      "key": "g1-fractions/essential-pre-key.pdf",
      "pages": 5,
-     "minutes": 7,
+     "minutes": 9,
      "items": [
       {
        "id": "G1_G_2-essential-pre-1",

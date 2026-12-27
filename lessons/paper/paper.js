@@ -409,26 +409,41 @@
     const g = window.AwsajClassGrade(s);
     return !/^(PK|K|G[1-5])$/.test(g) || g === own ? p : Object.assign({}, p, { grade: g, fluency: null, fluency_week: 0 });
   }
+  // a key's short answer (paper_answer) is cut on some questions: only the last box ("95" for 52 and 95), or only up to the first
+  // full stop or bracket ("4 ×" for "4 × (8 + 5)"). The whole answer is in answer_full, or in answer: it is used then.
+  function wholeAnswer(it) {
+    const p = it.paper_answer, ch = Array.isArray(it.choices) && it.choices.length;
+    if (p == null || p === '' || ch || typeof p !== 'string') return it;
+    const n = s => String(s == null ? '' : s).toLowerCase().replace(/&[lg]t;/g, m => (m === '&lt;' ? '<' : '>')).replace(/\band\b|qr/g, '').replace(/[\s,.;:·*x×]/g, '');
+    const full = String(it.answer_full || it.answer || '').trim(), forms = [it.answer].concat(it.accept || []).filter(x => x != null && x !== '');
+    if (!full || n(full) === n(p) || n(full).length <= n(p).length || forms.some(a => n(a) === n(p))) return it;
+    const open = (p.match(/[“(]/g) || []).length !== (p.match(/[”)]/g) || []).length || /(^|\s)e\.g$|[+\-−×÷=]$/.test(p);
+    if (!open && n(full.replace(/\s*\([^)]*\)\.?$/, '')) === n(p)) return it;       // only a note in brackets is left out: "the mug card (middle)"
+    if (!open && forms.some(a => n(a) && n(p).includes(n(a)))) return it;   // it holds the whole answer already
+    return Object.assign({}, it, { paper_answer: full.replace(/\.$/, '') });
+  }
   function forms(d) {
-    const out = [];
+    const out = [], done = () => out.map(F => Object.assign(F, { items: F.items.map(wholeAnswer) }));
     if (d.format === 'awsaj-paper/1' || (d.paper && typeof d.paper === 'object' && !d.forms && (d.items || d.sections))) {
       const p = classGrade(d.paper || {}), items = [];
       (d.sections || [{ items: d.items || [] }]).forEach(s => (s.items || []).forEach(it => items.push(Object.assign({}, it, { _sec: s.title || '', _col: s.color || '', _extra: !!s.extra }))));
       out.push({ id: '', name: p.title || '', paper: p.pdf || '', key: p.key_pdf || '', items, generic: p });
-      return out;
+      return done();
     }
     if (d.versions) Object.keys(d.versions).forEach(v => { const V = d.versions[v] || {};
       Object.keys(V.forms || {}).forEach(f => { const F = V.forms[f];
         // a unit's Before form opens with Part 1 (the key skills at earlier grades), as its paper does; Part 2 numbers on from it
         const p1 = f === 'pre' && d.part1 && Array.isArray(d.part1.items) ? d.part1.items : [];
-        out.push({ id: v + '/' + f, name: F.name, version: V.name, paper: domPdf(F.paper), key: domPdf(F.key), minutes: F.minutes,
+        out.push({ id: v + '/' + f, name: F.name, version: V.name, paper: domPdf(F.paper), key: domPdf(F.key), minutes: F.minutes, upTo: !!p1.length,
           items: p1.map(x => Object.assign({}, x, { _sec: 'Part 1' })).concat((F.items || []).map((x, i) => Object.assign({}, x, p1.length ? { _sec: 'Part 2', n: p1.length + i + 1 } : {}))) }); }); });
     if (d.forms && !d.versions) Object.keys(d.forms).forEach(f => { const F = d.forms[f] || {}, items = [], secs = F.sections || [{ items: F.items || [] }];
       secs.forEach(s => (s.items || []).forEach(it => items.push(Object.assign({}, it, { _sec: secs.length > 1 ? s.title || '' : '' }))));
       const paper = F.paper || (d.paper && typeof d.paper === 'object' ? d.paper[f] : '') || '';
       out.push({ id: f, name: F.name || 'Form ' + f, paper, key: F.key || (paper ? paper.replace(/\.pdf$/i, '-key.pdf') : ''), items }); });
-    return out;
+    return done();
   }
+  // the time for the whole paper. Part 1 has a stop rule, so with a Part 1 it is the longest time (the same words on the key: render_unit_test.py about_minutes)
+  const timeOf = x => x.minutes ? (x.upTo ? 'up to about ' : 'about ') + x.minutes + ' minutes' : '';
   // a paper's kind and names, for the title slide and the default teacher wording
   function about(d, F, isKey) {
     const g = F.generic;
@@ -436,8 +451,8 @@
     const form = words(F.name || ''), kind = /weekly/i.test(d.about || '') || d.kind === 'quiz' ? 'weekly-quiz' : 'assessment';
     if (d.forms && !d.versions) return { kind, title: words(d.strand || d.name || '') + ' strand assessment', sub: form, grade: '', teacher: {} };
     const title = words((d.name || d.unit || 'Assessment') + (form ? ': ' + form : ''));
-    const sub = [d.kind === 'rung' ? 'Intervention rung' : d.unit, words(F.version || ''), F.minutes ? F.minutes + ' minutes' : ''].filter(Boolean).join(' · ');
-    return { kind, title, sub, grade: d.grade || '', minutes: F.minutes, teacher: {} };
+    const sub = [d.kind === 'rung' ? 'Intervention rung' : d.unit, words(F.version || ''), timeOf(F)].filter(Boolean).join(' · ');
+    return { kind, title, sub, grade: d.grade || '', minutes: F.minutes, upTo: F.upTo, teacher: {} };
   }
 
   /* the fluency level switch (Tim, 4 Dec, "Fluency level switch"): Easier, Same, Harder for a warm-up's or homework's
@@ -985,7 +1000,7 @@
     return `<div class="pp-kp" data-n="${st.length}" data-k="0" data-steps="${esc(JSON.stringify(st))}"><div class="pp-kh"><b>Show steps</b><span class="pp-of">Step 0 of ${st.length}</span></div>` +
       `<ol class="pp-steps">${st.map((x, i) => `<li class="pp-step" style="--sc:${x.color}"><span class="pp-sn">${i + 1}</span><span class="pp-sw">${esc(x.what)}</span>${x.chg ? `<span class="pp-sc${String(x.chg).length > 22 ? ' pp-long' : ''}">${esc(x.chg)}</span>` : ''}</li>`).join('')}</ol>` +
       `<div class="pp-kb"><button type="button" data-step="back">Back a step</button><button type="button" data-step="next" class="pp-go">Next step</button><button type="button" data-step="start">Start over</button></div>` +
-      `<div class="answer pp-ans" hidden><span>Answer</span> ${fin}</div></div>`;
+      `<div class="answer pp-ans${raw.length > 32 ? ' pp-longans' : ''}" hidden><span>Answer</span> ${fin}</div></div>`;
   }
 
   /* ---------------------------------------------------------------- 4. teacher wording (the lesson guide's format) */
@@ -1159,7 +1174,7 @@
     const grade = A.grade || (d.grades && (d.grades.length === 1 || help) ? d.grades[d.grades.length - 1] : '');   // a strand assessment covers many grades: with help on, the page's is the highest (each question's pictures use its own: L.paper.asks)
     // title slide
     if (!K.full) stage.push(`<section data-sec="Title"><div class="titlebox long" style="background:${col}">${esc(A.title)}</div>` +
-      `<div class="ican">${esc(nMain + ' questions' + (A.minutes ? ' · about ' + A.minutes + ' minutes' : '') + (nX ? ` · extra page (optional): ${nX} more` : ''))}</div>` +
+      `<div class="ican">${esc(nMain + ' questions' + (A.minutes ? ' · ' + timeOf(A) : '') + (nX ? ` · extra page (optional): ${nX} more` : ''))}</div>` +
       `<div class="pp-view ${isKey ? 'pp-vkey' : ''}">${isKey ? 'Key: for the teacher' : 'Student view: no answers'}</div>` +
       `<div class="meta">${esc([gname(grade), A.sub].filter(Boolean).join(' · '))}</div>${fluencyBar(flu)}</section>`);
     const launch = `<h4>Introduce</h4><p>${esc(K.full ? 'One task with more than 1 right answer.' : 'This ' + K.name + ' has ' + nMain + ' questions.' + (nX ? ` An optional extra page has ${nX} more, for students who finish (it has its own key).` : ''))}</p><h4>Teacher words</h4>${ul(T.launch)}<h4>The routine</h4>${ul(T.routine)}` +
