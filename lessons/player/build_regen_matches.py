@@ -9,7 +9,8 @@ and writes ONE small data file for the player (no problem text):
     {"v": 1, "lessons": {lessonId: [[part, n, type, params, hide], ...]}}
     (a word problem tagged by hand in lessons/regen/banks/wp_tags.json gets the word-problem bank's type: wp_tagged)
     lessonId = the lesson def's id (= window.LESSON.id on the lesson page)
-    part     = "prereq" | "ido" | "wedo" | "youdo" | "exit";  n = the problem's index in that list of the def
+    part     = "prereq" | "ido" | "wedo" | "youdo" | "exit";  n = the problem's index in that list of the def (-1: no buttons,
+               only the Extra practice sheet reads it)
     params   = the engine params: grade, the wording's parameters and tier (the lesson problem's own size: coverage.py
                params_for / tiers_for for CPV, coverage_strands.py params_for / tiers_for for the strands)
     hide     = "" or "e" (Regen.canEasier is false: no Easier button), "h" (Regen.canHarder is false: no Harder button), "eh"
@@ -214,7 +215,17 @@ NOT = [("pk_draw", r"^\W*Circle"), ("addsub_objects", r"\btake some away")]  # r
 
 
 def closed(out):
-    return [it for it in out if (it[4] in OPEN_OK or not OPEN.search(it[6])) and not any(it[4] == t and re.search(w, it[6], re.I) for t, w in NOT)]
+    """the matches without the open problems. A lesson whose only taught match was an open one keeps it as n = -1: no slide has
+    it, so no buttons, and the Extra practice sheet (xpsheet.js) still knows the lesson's skill"""
+    ok = lambda it: (it[4] in OPEN_OK or not OPEN.search(it[6])) and not any(it[4] == t and re.search(w, it[6], re.I) for t, w in NOT)
+    taught = lambda it: it[2] in PARTS[1:]
+    left = [it for it in out if ok(it)]
+    have = {it[1] for it in left if taught(it)}
+    for it in out:
+        if not ok(it) and taught(it) and it[1] not in have:
+            have.add(it[1])
+            left.append(it[:3] + (-1,) + it[4:])
+    return left
 
 
 def wp_tagged(out, now):
@@ -807,6 +818,9 @@ def main():
         if l not in slots:
             slots.clear()  # one lesson's page at a time (every page at once took 4.7 GB)
             slots[l] = page_slots(pages[l]) if l in pages else None
+        if n < 0:   # for the Extra practice sheet only (closed)
+            data[l].append([part, n, t, {k: v for k, v in P.items() if v is not None}, ""])
+            continue
         el = (slots[l] or {}).get((part, n))
         if el is None:
             why = "no page" if l not in pages else "no map" if slots[l] is None else "not placed"
