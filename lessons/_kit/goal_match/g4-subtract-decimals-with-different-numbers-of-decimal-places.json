@@ -174,13 +174,57 @@
      ]
     ]
    },
-   "show": [
-    "0",
-    "4",
-    "2",
-    "6"
-   ],
-   "materials": "place value counters, 1 ribbon"
+   "materials": "place value counters, 1 ribbon",
+   "draw": [
+    [
+     "t",
+     211,
+     75,
+     "0",
+     "r",
+     61
+    ],
+    [
+     "t",
+     87,
+     199,
+     "4",
+     "r",
+     61
+    ],
+    [
+     "t",
+     149,
+     199,
+     "2",
+     "r",
+     61
+    ],
+    [
+     "t",
+     211,
+     199,
+     "6",
+     "r",
+     61
+    ],
+    [
+     "svg",
+     "<path d=\"M137 90L161 61\" stroke=\"#C62828\" stroke-width=\"3\" stroke-linecap=\"round\"/>"
+    ],
+    [
+     "svg",
+     "<text x=\"128\" y=\"55\" font-size=\"20\" font-family=\"Andika, sans-serif\" font-weight=\"700\" fill=\"#C62828\" text-anchor=\"middle\" dominant-baseline=\"central\" stroke=\"#fff\" stroke-width=\"2.4\" paint-order=\"stroke\">4</text>"
+    ],
+    [
+     "svg",
+     "<path d=\"M199 90L223 61\" stroke=\"#C62828\" stroke-width=\"3\" stroke-linecap=\"round\"/>"
+    ],
+    [
+     "svg",
+     "<text x=\"193\" y=\"55\" font-size=\"20\" font-family=\"Andika, sans-serif\" font-weight=\"700\" fill=\"#C62828\" text-anchor=\"middle\" dominant-baseline=\"central\" stroke=\"#fff\" stroke-width=\"2.4\" paint-order=\"stroke\">10</text>"
+    ]
+   ]
   }
  }
 }

@@ -331,10 +331,6 @@
    },
    "line": "Checks the angles too: irregular.",
    "materials": "6 equal straws, a paper corner",
-   "show": [
-    "equal",
-    "equal"
-   ],
    "pick": [
     1
    ]

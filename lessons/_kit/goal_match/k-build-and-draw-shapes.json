@@ -176,9 +176,6 @@
    },
    "line": "Counts 4 sides and draws a closed rectangle.",
    "materials": "2 long sticks, 2 short sticks, 4 balls of clay, dot paper",
-   "show": [
-    "4"
-   ],
    "draw": [
     [
      "path",

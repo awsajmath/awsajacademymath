@@ -426,9 +426,6 @@
     "right": "1: 480 · 2: 360 seconds (6 minutes)",
     "mistake": "Writes 800 for 1: uses 100 minutes in 1 hour."
    },
-   "show": [
-    "480"
-   ],
    "pick": [
     0
    ],

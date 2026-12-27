@@ -306,12 +306,6 @@
      "see": []
     }
    },
-   "show": [
-    "15",
-    "5",
-    "35",
-    "7"
-   ],
    "line": "Undoes + with −, and − with +, before the ×.",
    "materials": "35 counters, 5 cups"
   }

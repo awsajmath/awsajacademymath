@@ -255,11 +255,7 @@
     ]
    },
    "line": "Reads 1 column (15:20) and counts on: 50 minutes.",
-   "materials": "the schedule, 2 paper strips, a clock",
-   "show": [
-    "15:20",
-    "50"
-   ]
+   "materials": "the schedule, 2 paper strips, a clock"
   }
  }
 }

@@ -274,10 +274,7 @@
     ]
    },
    "line": "Counts each full cup once: 8 cups.",
-   "materials": "1 pot, 1 cup, water or rice, 8 cubes",
-   "show": [
-    "8"
-   ]
+   "materials": "1 pot, 1 cup, water or rice, 8 cubes"
   }
  }
 }

@@ -16,26 +16,12 @@
     "right": "1: 5 × 6 = 30; 32 · 2: 24; 19",
     "mistake": "Writes 58 for 1: puts 6 next to 5 and reads 56."
    },
-   "show": [
-    "6",
-    "30",
-    "32",
-    "24",
-    "19"
-   ],
    "line": "Writes 6 for a: 5 × 6 + 2 = 32.",
    "materials": "32 counters, 5 linking cubes"
   },
   "exit-1": {
    "item": "dict(OLD, prompt=\"a = 5 and b = 12. Find the value of 2b&nbsp;−&nbsp;a.\")",
-   "fix": [],
-   "show": [
-    "6",
-    "30",
-    "32",
-    "24",
-    "19"
-   ]
+   "fix": []
   },
   "ido-1": {
    "item": "dict(prompt=\"x = 10. Find the value of each expression.\", work=AN(frs(\"x + 4 = {B}\",\"2x − 1 = {B}\"),\"14\",\"19\"), a=\"14; 19\", notes=\"x is 10 in both. 10 + 4 = 14. 2 × 10 = 20, then 20 − 1 = 19.\")",

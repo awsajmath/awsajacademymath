@@ -274,11 +274,7 @@
     }
    },
    "line": "Shows 16 as 1 ten and 6 ones.",
-   "materials": "1 string of 20 beads",
-   "show": [
-    "6",
-    "16"
-   ]
+   "materials": "1 string of 20 beads"
   }
  }
 }

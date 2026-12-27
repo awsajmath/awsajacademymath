@@ -150,9 +150,6 @@
    },
    "line": "Reads quarter past 10 and draws quarter to 3.",
    "materials": "1 geared clock",
-   "show": [
-    "10"
-   ],
    "draw": [
     [
      "hand",
@@ -299,10 +296,7 @@
      "see": []
     }
    },
-   "materials": "1 geared clock",
-   "show": [
-    "8"
-   ]
+   "materials": "1 geared clock"
   }
  }
 }

@@ -211,11 +211,7 @@
     }
    },
    "line": "Counts on for a missing part: 7. Adds for a missing whole: 12.",
-   "materials": "16 cubes in 2 colors",
-   "show": [
-    "7",
-    "12"
-   ]
+   "materials": "16 cubes in 2 colors"
   }
  }
 }

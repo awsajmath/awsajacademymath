@@ -211,14 +211,7 @@
     }
    },
    "line": "Multiplies 12 and counts the 12s in 60.",
-   "materials": "base 10 rods and cubes",
-   "show": [
-    "120",
-    "5",
-    "110",
-    "22",
-    "132"
-   ]
+   "materials": "base 10 rods and cubes"
   }
  }
 }

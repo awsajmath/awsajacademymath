@@ -433,10 +433,7 @@
     }
    },
    "line": "Reads 7 cm and draws from 0 to 10 cm.",
-   "materials": "1 cm ruler, 1 sharp pencil",
-   "show": [
-    "7"
-   ]
+   "materials": "1 cm ruler, 1 sharp pencil"
   }
  }
 }

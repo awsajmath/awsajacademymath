@@ -209,9 +209,6 @@
    "materials": "1 paper square, scissors",
    "pick": [
     0
-   ],
-   "show": [
-    "4"
    ]
   },
   "youdo-0": {
@@ -362,9 +359,6 @@
      "M76 76L76 4A72 72 0 0 1 148 76Z",
      "b"
     ]
-   ],
-   "show": [
-    "4"
    ]
   }
  }

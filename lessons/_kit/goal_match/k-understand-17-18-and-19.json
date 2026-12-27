@@ -282,11 +282,7 @@
     }
    },
    "line": "Shows 17 as 1 ten and 7 ones.",
-   "materials": "1 string of 20 beads",
-   "show": [
-    "7",
-    "17"
-   ]
+   "materials": "1 string of 20 beads"
   }
  }
 }

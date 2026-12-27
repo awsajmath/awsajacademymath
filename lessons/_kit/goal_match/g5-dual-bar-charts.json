@@ -231,10 +231,6 @@
      "see": []
     }
    },
-   "show": [
-    "15",
-    "10"
-   ],
    "line": "15 children, 10 more. Shows: reads a bar and compares 2 bars.",
    "materials": "15 blue cubes, 5 orange cubes, 1 ruler"
   }

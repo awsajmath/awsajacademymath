@@ -192,11 +192,7 @@
     ]
    },
    "line": "Steps right for 1 more (41) and left for 1 less (39).",
-   "materials": "1 number track, 37 to 43",
-   "show": [
-    "41",
-    "39"
-   ]
+   "materials": "1 number track, 37 to 43"
   }
  }
 }

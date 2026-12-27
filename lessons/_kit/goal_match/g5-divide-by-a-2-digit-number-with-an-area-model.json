@@ -298,9 +298,6 @@
     ]
    },
    "materials": "1 paper rectangle, scissors",
-   "show": [
-    "34"
-   ],
    "draw": [
     [
      "t",

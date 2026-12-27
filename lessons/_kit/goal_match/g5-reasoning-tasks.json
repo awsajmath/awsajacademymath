@@ -21,14 +21,6 @@
     "mistake": "Says never for 1: thinks every sum of odd numbers is even, as with 2."
    },
    "line": "always, with an example like 1 + 3 + 5 = 9.",
-   "show": [
-    "1",
-    "3",
-    "5",
-    "9",
-    "60",
-    "58"
-   ],
    "pick": [
     0,
     3
@@ -121,14 +113,6 @@
     ]
    },
    "line": "True, with 60 hundredths and 58 hundredths.",
-   "show": [
-    "1",
-    "3",
-    "5",
-    "9",
-    "60",
-    "58"
-   ],
    "pick": [
     0,
     3
@@ -212,10 +196,6 @@
      "see": []
     }
    },
-   "show": [
-    "25",
-    "30"
-   ],
    "pick": [
     1
    ]

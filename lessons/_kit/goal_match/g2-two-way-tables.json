@@ -463,12 +463,6 @@
    },
    "line": "Adds a row and compares totals: 39, then 21 more.",
    "materials": "6 rods, 20 cubes",
-   "show": [
-    "21",
-    "25",
-    "12",
-    "37"
-   ],
    "draw": [
     [
      "t",
@@ -658,12 +652,6 @@
    },
    "line": "Adds down a column: 25 + 12 = 37.",
    "materials": "3 rods, 7 cubes",
-   "show": [
-    "21",
-    "25",
-    "12",
-    "37"
-   ],
    "draw": [
     [
      "t",

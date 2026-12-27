@@ -309,13 +309,7 @@
     }
    },
    "line": "Fills 7 boxes and names the remainder: 2.",
-   "materials": "44 counters, 8 cups",
-   "show": [
-    "15",
-    "2",
-    "7",
-    "2"
-   ]
+   "materials": "44 counters, 8 cups"
   }
  }
 }

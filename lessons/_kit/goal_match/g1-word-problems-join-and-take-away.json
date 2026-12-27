@@ -226,11 +226,7 @@
     }
    },
    "line": "Counts on from 6 to 13: 7. Takes 3 from 13: 10.",
-   "materials": "13 cubes",
-   "show": [
-    "7",
-    "10"
-   ]
+   "materials": "13 cubes"
   }
  }
 }

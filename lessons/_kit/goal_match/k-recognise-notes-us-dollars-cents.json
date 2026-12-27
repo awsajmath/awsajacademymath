@@ -229,9 +229,6 @@
    },
    "line": "Reads the note, 50, and compares riyals, not how many notes.",
    "materials": "1 play QR 50 note, 3 play QR 1 notes",
-   "show": [
-    "50"
-   ],
    "pick": [
     0
    ]
@@ -399,10 +396,6 @@
     }
    },
    "materials": "1 play QR 5 note, 1 play QR 10 note, 15 cubes",
-   "show": [
-    "5",
-    "10"
-   ],
    "pick": [
     1
    ]

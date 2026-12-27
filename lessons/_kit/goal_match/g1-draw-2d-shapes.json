@@ -324,9 +324,6 @@
    },
    "line": "Draws 5 straight sides that join. Counts 5 vertices.",
    "materials": "1 ruler, 1 geoboard, 1 rubber band",
-   "show": [
-    "5"
-   ],
    "draw": [
     [
      "path",

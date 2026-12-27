@@ -382,11 +382,7 @@
     }
    },
    "line": "Counts 5 dh coins in 5s and 10 dh coins in 10s.",
-   "materials": "5 paper 5 dh coins, 5 paper 10 dh coins",
-   "show": [
-    "25",
-    "50"
-   ]
+   "materials": "5 paper 5 dh coins, 5 paper 10 dh coins"
   },
   "ido-0": {
    "item": "dict(wide=True, prompt=\"Count the coins in each row. Find the totals.\", svg=svg.stack(row_track(6, 5, show=2), row_track(6, 10, show=2), gap=26), work=AN(kfr(\"Top: {B} dh\") + kfr(\"Bottom: {B} dh\"), \"30\", \"60\"), a=\"30 dirhams · 60 dirhams\", notes=\"DO: Touch each coin. SAY: “These coins are 5 dirhams. I count in 5s: 5, 10, 15, 20, 25, 30.” “These coins are 10 dirhams. I count in 10s: 10, 20, 30, 40, 50, 60.”\")",
@@ -750,10 +746,6 @@
     }
    },
    "materials": "6 paper 5 dh coins, 6 paper 10 dh coins",
-   "show": [
-    "30",
-    "60"
-   ],
    "draw": [
     [
      "t",

@@ -155,12 +155,7 @@
      "8"
     ]
    },
-   "materials": "1 place value chart, 12 counters",
-   "show": [
-    "6",
-    "4",
-    "8"
-   ]
+   "materials": "1 place value chart, 12 counters"
   },
   "exit-0": {
    "item": "dict(OLD, wide=True, svg=\"\", prompt=\"1. Write 5.093 in expanded form with fractions.<br>2. Write it in words.\", work=AN(frame(f'5 × 1 + {BOX} × 1/10') + frame(f'+ {BOX} × 1/100 + {BOX} × 1/1000') + frame(f'5 and {BOX} thousandths'), \"0\", \"9\", \"3\", \"93\"), a=\"5 × 1 + 0 × 1/10 + 9 × 1/100 + 3 × 1/1000; 5 and 93 thousandths\")",
@@ -351,13 +346,7 @@
     ]
    },
    "line": "0, 9, 3 and 93 thousandths: writes both forms and keeps the 0 place.",
-   "materials": "1 place value chart, 12 counters",
-   "show": [
-    "0",
-    "9",
-    "3",
-    "93"
-   ]
+   "materials": "1 place value chart, 12 counters"
   }
  }
 }

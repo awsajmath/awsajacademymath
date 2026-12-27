@@ -68,12 +68,7 @@
     "answer": "1 ten and 1 one is 11."
    },
    "line": "Writes 1 ten and 1 one as 11.",
-   "materials": "11 cubes",
-   "show": [
-    "3",
-    "13",
-    "11"
-   ]
+   "materials": "11 cubes"
   }
  }
 }

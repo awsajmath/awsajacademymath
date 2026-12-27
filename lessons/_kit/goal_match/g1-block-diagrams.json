@@ -376,9 +376,6 @@
     }
    },
    "materials": "13 cubes in 2 colors",
-   "show": [
-    "5"
-   ],
    "draw": [
     [
      "fill",
@@ -667,9 +664,6 @@
    },
    "line": "Shades 1 block for each child: apple 6, banana 8.",
    "materials": "14 cubes in 2 colors",
-   "show": [
-    "7"
-   ],
    "draw": [
     [
      "fill",

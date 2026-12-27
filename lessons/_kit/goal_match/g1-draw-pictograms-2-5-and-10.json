@@ -348,7 +348,6 @@
    },
    "line": "Draws 4 circles and half a circle for 9.",
    "materials": "9 cubes, 5 paper circles",
-   "show": [],
    "draw": {
     "0": [
      [

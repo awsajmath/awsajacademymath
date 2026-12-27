@@ -182,10 +182,6 @@
      "see": []
     }
    },
-   "show": [
-    "19",
-    "7"
-   ],
    "line": "Runs A forward: 19. Undoes the last box of B first: 28, then 7.",
    "materials": "31 linking cubes"
   }

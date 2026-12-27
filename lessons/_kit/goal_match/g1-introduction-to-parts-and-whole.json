@@ -210,12 +210,7 @@
     }
    },
    "line": "Reads the model: the whole is 7, the parts are 4 and 3.",
-   "materials": "7 cubes in 2 colors",
-   "show": [
-    "7",
-    "4",
-    "3"
-   ]
+   "materials": "7 cubes in 2 colors"
   }
  }
 }

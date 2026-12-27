@@ -227,12 +227,6 @@
     }
    },
    "materials": "7 two-color counters",
-   "show": [
-    "5",
-    "2",
-    "6",
-    "1"
-   ],
    "draw": [
     [
      "c",
@@ -510,12 +504,6 @@
    },
    "line": "Finds 2 different ways to make 8, as 5 + 3 and 6 + 2.",
    "materials": "8 two-color counters",
-   "show": [
-    "5",
-    "3",
-    "6",
-    "2"
-   ],
    "draw": [
     [
      "c",

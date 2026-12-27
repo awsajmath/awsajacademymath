@@ -396,11 +396,6 @@
    },
    "line": "Counts each group and all: 6, 3, 9.",
    "materials": "6 red counters, 3 brown counters",
-   "show": [
-    "6",
-    "3",
-    "9"
-   ],
    "draw": [
     [
      "t",

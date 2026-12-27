@@ -247,13 +247,7 @@
      "5",
      "3"
     ]
-   },
-   "show": [
-    "2",
-    "8",
-    "5",
-    "3"
-   ]
+   }
   },
   "exit-0": {
    "item": "dict(wide=True, prompt=\"Check the scale. How many points did Ali get?\", svg=_ch(([\"Saad\", \"Ali\", \"Talal\"], [8, 11, 6]), 2, 12, ylab=\"points\", title=\"Points in a game\"), work=fr(\"The scale goes up in {B}s.\") + fr(\"Ali got {B} points.\"), a=\"The scale goes up in 2s. Ali got 11 points.\")",
@@ -416,11 +410,7 @@
     ]
    },
    "line": "Checks the scale (2s) and reads halfway: 11.",
-   "materials": "1 ruler, 12 cubes",
-   "show": [
-    "2",
-    "11"
-   ]
+   "materials": "1 ruler, 12 cubes"
   },
   "youdo-0": {
    "item": "{k: (v.replace(\"dog\", \"rabbit\").replace(\"Dog\", \"Rabbit\") if k in (\"prompt\", \"svg\", \"work\", \"a\", \"notes\") and isinstance(v, str) else v) for k, v in OLD.items()}",

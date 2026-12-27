@@ -199,9 +199,6 @@
    },
    "line": "Finds halfway and draws the arrow to 38 near 40.",
    "materials": "1 paper strip to fold in half",
-   "show": [
-    "35"
-   ],
    "draw": [
     [
      "arrow",

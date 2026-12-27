@@ -279,12 +279,7 @@
     ]
    },
    "line": "Whole − part: a = 7 cm, b = 6 cm.",
-   "materials": "grid paper, 3 colored pencils",
-   "show": [
-    "62",
-    "7",
-    "6"
-   ]
+   "materials": "grid paper, 3 colored pencils"
   },
   "wedo-1": {
    "item": "dict(prompt=\"Find angle a.\", svg=rect_diag(\"52°\", fs=40, w=190, h=243, ar=58), work=AN(fr(\"a = 90° − 52° = {B}°\"), \"38\"), a=\"38\")",
@@ -427,10 +422,7 @@
      "38"
     ]
    },
-   "materials": "1 paper corner, a pencil",
-   "show": [
-    "38"
-   ]
+   "materials": "1 paper corner, a pencil"
   }
  }
 }

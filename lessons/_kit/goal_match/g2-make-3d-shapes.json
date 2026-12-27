@@ -633,12 +633,7 @@
     }
    },
    "line": "Counts all the faces, hidden ones too: 5.",
-   "materials": "1 triangular prism, 5 stickers",
-   "show": [
-    "8",
-    "5",
-    "5"
-   ]
+   "materials": "1 triangular prism, 5 stickers"
   }
  },
  "swap": [

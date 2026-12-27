@@ -309,10 +309,7 @@
      ]
     ]
    },
-   "materials": "1 ruler, a 5 cm paper strip",
-   "show": [
-    "5"
-   ]
+   "materials": "1 ruler, a 5 cm paper strip"
   },
   "wedo-3": {
    "item": "dict(prompt=\"Draw a line 7 cm long. Start at 0.\", svg=__import__(\"defs._yb52\", fromlist=[\"W\"]).W(__import__(\"re\").sub(r'<rect x=\"18\"[^>]*/>|<line[^>]*dasharray[^>]*/>', \"\", cm(\"ribbon\", 7, n=9))), work=\"\", a=\"The line starts at 0 and stops at 7.\", notes=\"Start at 0. Stop at 7. Partner checks both ends.\")",

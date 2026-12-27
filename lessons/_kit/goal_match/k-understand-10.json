@@ -249,9 +249,6 @@
    },
    "line": "Fills the frame to show 10 and writes that 10 ones make 1 ten.",
    "materials": "1 ten frame, 10 counters",
-   "show": [
-    "10"
-   ],
    "draw": [
     [
      "paint",

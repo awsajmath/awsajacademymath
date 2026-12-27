@@ -186,12 +186,7 @@
      ]
     ]
    },
-   "materials": "12 tenth sticks, grid paper",
-   "show": [
-    "0.3",
-    "36",
-    "0.36"
-   ]
+   "materials": "12 tenth sticks, grid paper"
   },
   "exit-0": {
    "item": "dict(wide=True, prompt=\"Use the grid to find 0.6 × 0.3.\", svg=hgrid(cols=6, rows=3, top_lab=\"0.6\", side_lab=\"0.3\", cell=18, write=True), work=AN(S(\"Green: □ hundredths\", \"0.6 × 0.3 = □\"), \"18\", \"0.18\"), a=\"18 hundredths. 0.6 × 0.3 = 0.18.\")",
@@ -364,13 +359,7 @@
     ]
    },
    "line": "0.18: uses the grid. Knows tenths × tenths = hundredths.",
-   "materials": "1 hundred grid, 2 colored pencils",
-   "show": [
-    "18",
-    "0.18",
-    "28",
-    "0.28"
-   ]
+   "materials": "1 hundred grid, 2 colored pencils"
   }
  }
 }

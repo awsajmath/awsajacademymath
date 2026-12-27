@@ -249,11 +249,7 @@
      "5",
      "35"
     ]
-   },
-   "show": [
-    "5",
-    "35"
-   ]
+   }
   },
   "exit-0": {
    "item": "dict(OLD, multistep=False, prompt=\"1. How many more shells has Omar than Mona? 2. How many shells have Ali and Mona in all?\", svg=pictogram([\"Ali\", \"Mona\", \"Omar\"], [3.5, 2, 4.5], sym=\"circle\", key=\"10 shells\", head=(\"Name\", \"Shells\"), slots=5), work=fr(\"1. {B} more\") + fr(\"2. {B} in all\"), a=\"25 more · 55 in all\")",
@@ -474,11 +470,7 @@
     ]
    },
    "line": "Reads the key, compares and adds: 25 more, 55 in all.",
-   "materials": "11 ten rods, 10 cubes",
-   "show": [
-    "25",
-    "55"
-   ]
+   "materials": "11 ten rods, 10 cubes"
   }
  }
 }

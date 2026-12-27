@@ -589,11 +589,7 @@
     }
    },
    "line": "Subtracts for how many more: 4. Adds every row for in all: 11.",
-   "materials": "11 cubes in 3 colors",
-   "show": [
-    "4",
-    "11"
-   ]
+   "materials": "11 cubes in 3 colors"
   }
  }
 }

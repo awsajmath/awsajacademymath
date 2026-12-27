@@ -128,9 +128,6 @@
    },
    "line": "Reads 7 o’clock and draws 11 o’clock.",
    "materials": "1 teaching clock",
-   "show": [
-    "7"
-   ],
    "draw": [
     [
      "hand",

@@ -262,12 +262,7 @@
      "first": true,
      "see": []
     }
-   },
-   "show": [
-    "2",
-    "2",
-    "2"
-   ]
+   }
   },
   "wedo-3": {
    "item": "dict(prompt=\"Hamad has 6 marbles. Khawla has 4 marbles. How many fewer does Khawla have?\", svg=diff_rows(6, 4, \"marble\", (\"Hamad\", \"Khawla\"), s=44), work=AN(fr(\"Khawla has {B} fewer.\") + fr(\"6 − 4 = {B}\"), \"2\", \"2\"), a=\"Khawla has 2 fewer. 6 − 4 = 2.\")",
@@ -475,11 +470,7 @@
      "see": []
     }
    },
-   "materials": "10 cubes in 2 colors",
-   "show": [
-    "2",
-    "2"
-   ]
+   "materials": "10 cubes in 2 colors"
   },
   "exit-0": {
    "item": "dict(OLD, prompt=\"Mo has 4 cars. Ali has 10 cars. How many more does Ali have?\", svg=diff_rows(4, 10, \"car\", (\"Mo\", \"Ali\"), s=32), work=AN(fr(\"Ali has {B} more.\"), \"6\"), a=\"6\")",
@@ -687,10 +678,7 @@
     "right": "6",
     "mistake": "Writes 14: adds 4 and 10."
    },
-   "line": "Lines up and counts the extra ones: 6.",
-   "show": [
-    "6"
-   ]
+   "line": "Lines up and counts the extra ones: 6."
   }
  }
 }

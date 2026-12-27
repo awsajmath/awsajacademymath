@@ -223,10 +223,6 @@
      "see": []
     }
    },
-   "show": [
-    "122",
-    "115"
-   ],
    "line": "a = 122°, b = 115°. Shows: uses 180° and 360°.",
    "materials": "1 protractor, 2 paper strips"
   }

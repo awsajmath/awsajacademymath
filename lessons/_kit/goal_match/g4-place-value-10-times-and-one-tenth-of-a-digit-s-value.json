@@ -119,12 +119,7 @@
     "ask": "900 is how many times 90? How do you know?",
     "right": "1 place · 10 times · 50",
     "mistake": "Writes 5 for 500 ÷ 10: moves the digit 2 places."
-   },
-   "show": [
-    "1",
-    "10",
-    "50"
-   ]
+   }
   }
  }
 }

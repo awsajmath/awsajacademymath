@@ -162,10 +162,7 @@
     ]
    },
    "line": "Compares with 45° and 90°: about 60° (50 to 70).",
-   "materials": "1 paper corner to fold in half",
-   "show": [
-    "60"
-   ]
+   "materials": "1 paper corner to fold in half"
   },
   "wedo-3": {
    "item": "dict(prompt=\"Circle the best estimate.\", svg=angle(140, R=150), work=mc([\"100°\", \"140°\", \"175°\"]), a=\"b) 140°\")",

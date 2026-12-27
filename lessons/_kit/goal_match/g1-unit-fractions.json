@@ -177,9 +177,6 @@
    "materials": "1 paper square",
    "pick": [
     2
-   ],
-   "show": [
-    "4"
    ]
   },
   "ido-1": {
@@ -349,9 +346,6 @@
    "materials": "3 cubes in 2 colors",
    "pick": [
     1
-   ],
-   "show": [
-    "3"
    ]
   }
  }

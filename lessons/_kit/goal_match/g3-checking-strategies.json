@@ -179,12 +179,6 @@
    },
    "line": "Estimates 2,000 and sees that 1,017 is too small.",
    "materials": "1 number line from 0 to 4,000",
-   "show": [
-    "4,647",
-    "1,432",
-    "3,215",
-    "2,000"
-   ],
    "pick": [
     1
    ]

@@ -231,9 +231,6 @@
     }
    },
    "materials": "place value counters, 6 cards that say 1 km",
-   "pick": [
-    0
-   ],
    "draw": [
     [
      "ring",

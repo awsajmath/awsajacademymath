@@ -226,11 +226,7 @@
     ]
    },
    "line": "QR 27.50: does 2 steps, the cost and then the change.",
-   "materials": "play money: QR 50, 50 dirham coins",
-   "show": [
-    "27.50",
-    "165"
-   ]
+   "materials": "play money: QR 50, 50 dirham coins"
   }
  }
 }

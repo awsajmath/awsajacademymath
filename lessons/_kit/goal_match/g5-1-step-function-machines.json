@@ -161,10 +161,6 @@
      "see": []
     }
    },
-   "show": [
-    "100",
-    "42"
-   ],
    "line": "Does the rule for the output: 100. Does the inverse for the input: 42.",
    "materials": "9 ten rods, 12 ones cubes"
   },

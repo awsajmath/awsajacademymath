@@ -198,9 +198,6 @@
    },
    "line": "Finds B and D with the checker; a three-quarter turn is 3.",
    "materials": "1 paper corner for each student",
-   "show": [
-    "3"
-   ],
    "draw": [
     [
      "path",

@@ -147,9 +147,6 @@
     ]
    },
    "materials": "3 paper circles",
-   "pick": [
-    1
-   ],
    "draw": [
     [
      "ring",

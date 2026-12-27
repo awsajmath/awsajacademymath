@@ -377,12 +377,7 @@
     }
    },
    "line": "Counts 17 counters and says the next numbers in order: 18, 19.",
-   "materials": "2 ten frames, 17 counters",
-   "show": [
-    "17",
-    "18",
-    "19"
-   ]
+   "materials": "2 ten frames, 17 counters"
   }
  }
 }

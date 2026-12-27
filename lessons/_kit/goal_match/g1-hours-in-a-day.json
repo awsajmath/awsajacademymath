@@ -227,10 +227,6 @@
    },
    "line": "Knows that each time comes 2 times in 1 day.",
    "materials": "1 toy clock",
-   "show": [
-    "24",
-    "2"
-   ],
    "pick": []
   },
   "ido-1": {
@@ -468,9 +464,6 @@
    "materials": "1 toy clock",
    "pick": [
     0
-   ],
-   "show": [
-    "2"
    ]
   },
   "youdo-3": {

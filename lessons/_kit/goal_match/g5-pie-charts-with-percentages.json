@@ -230,10 +230,6 @@
      "see": []
     }
    },
-   "show": [
-    "75",
-    "140"
-   ],
    "line": "75 children. Shows: reads a percent and finds the part.",
    "materials": "25 ten rods, 1 paper circle"
   },
@@ -243,11 +239,7 @@
     "12": "14",
     "120": "140",
     "1.2": "1.4"
-   },
-   "show": [
-    "75",
-    "140"
-   ]
+   }
   }
  }
 }

@@ -252,11 +252,6 @@
    },
    "line": "Counts 5, 4, 5 and circles No.",
    "materials": "14 counters, 3 paper plates",
-   "show": [
-    "5",
-    "4",
-    "5"
-   ],
    "pick": [
     1
    ]

@@ -74,12 +74,7 @@
     ],
     "answer": "3 + 1 = 4. A triangle-based pyramid has 4 vertices."
    },
-   "materials": "1 triangle-based pyramid, 4 sticky dots",
-   "show": [
-    "3",
-    "1",
-    "4"
-   ]
+   "materials": "1 triangle-based pyramid, 4 sticky dots"
   },
   "youdo-0": {
    "like": "youdo-0",
@@ -151,10 +146,7 @@
     ],
     "answer": "3 + 3 = 6. A triangular prism has 6 vertices."
    },
-   "materials": "1 triangular prism, 6 sticky dots",
-   "show": [
-    "6"
-   ]
+   "materials": "1 triangular prism, 6 sticky dots"
   }
  }
 }

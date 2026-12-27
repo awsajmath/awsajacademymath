@@ -191,13 +191,7 @@
     }
    },
    "line": "Reads a past time and a to time.",
-   "materials": "1 toy clock",
-   "show": [
-    "20",
-    "11",
-    "10",
-    "2"
-   ]
+   "materials": "1 toy clock"
   }
  }
 }

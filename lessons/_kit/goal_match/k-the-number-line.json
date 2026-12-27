@@ -275,9 +275,6 @@
    },
    "line": "Circles 3 and counts 5 jumps from 4 to 9.",
    "materials": "1 number line, 0 to 10",
-   "show": [
-    "5"
-   ],
    "draw": [
     [
      "ring",

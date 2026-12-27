@@ -184,11 +184,7 @@
     }
    },
    "line": "Reads the arrow, 15, and finds 1 more, 16.",
-   "materials": "11 number cards (10 to 20), 1 counter",
-   "show": [
-    "15",
-    "16"
-   ]
+   "materials": "11 number cards (10 to 20), 1 counter"
   }
  }
 }

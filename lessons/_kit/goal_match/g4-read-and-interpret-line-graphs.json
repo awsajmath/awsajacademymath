@@ -258,11 +258,6 @@
    },
    "line": "Reads 2 points and subtracts: 5.",
    "materials": "a ruler, the graph",
-   "show": [
-    "100",
-    "95",
-    "5"
-   ],
    "pick": [
     1
    ]
@@ -582,11 +577,6 @@
     }
    },
    "line": "Knows exact and estimate: no point, no exact reading.",
-   "show": [
-    "100",
-    "95",
-    "5"
-   ],
    "pick": [
     1
    ]

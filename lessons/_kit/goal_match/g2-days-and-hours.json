@@ -268,12 +268,7 @@
     }
    },
    "line": "1 day = 24 hours, 120 hours = 5 days: counts the 24s.",
-   "materials": "ten rods and cubes",
-   "show": [
-    "24",
-    "5",
-    "96"
-   ]
+   "materials": "ten rods and cubes"
   },
   "wedo-1": {
    "item": "dict(prompt=\"Huda is away for 50 hours. Is it more than 2 days?\", svg=\"\", wide=True, work=fr(\"2 days = {B} hours\") + choices([\"Yes\", \"No\"]), a=\"48; Yes\", notes=\"2 days = 24 + 24 = 48 hours. 50 is more than 48. Yes.\")",

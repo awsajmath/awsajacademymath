@@ -492,12 +492,7 @@
     }
    },
    "line": "10:15 and 2:40: goes on for the end, goes back for the start.",
-   "materials": "1 geared clock",
-   "show": [
-    "10:15",
-    "2:40",
-    "75"
-   ]
+   "materials": "1 geared clock"
   }
  },
  "swap": [

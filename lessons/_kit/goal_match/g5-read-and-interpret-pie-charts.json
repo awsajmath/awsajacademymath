@@ -256,11 +256,6 @@
      "see": []
     }
    },
-   "show": [
-    "2",
-    "5",
-    "12"
-   ],
    "materials": "1 paper circle, counters"
   },
   "youdo-3": {
@@ -618,11 +613,6 @@
      "see": []
     }
    },
-   "show": [
-    "3",
-    "10",
-    "360"
-   ],
    "materials": "1 paper circle, counters"
   },
   "exit-0": {
@@ -880,11 +870,6 @@
      "see": []
     }
    },
-   "show": [
-    "3",
-    "5",
-    "60"
-   ],
    "materials": "1 paper circle, counters",
    "line": "3/5 of 100 = 60. Shows: reads the fraction, then finds it."
   }

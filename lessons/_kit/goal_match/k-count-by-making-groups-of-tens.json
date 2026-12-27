@@ -214,11 +214,6 @@
    },
    "line": "Circles 2 tens, counts 8 ones: 28.",
    "materials": "28 cubes",
-   "show": [
-    "2",
-    "8",
-    "28"
-   ],
    "draw": [
     [
      "ring",

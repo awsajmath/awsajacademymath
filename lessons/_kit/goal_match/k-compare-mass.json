@@ -368,10 +368,6 @@
    },
    "line": "Counts 5 and 3 cubes and circles the pear.",
    "materials": "8 cubes",
-   "show": [
-    "5",
-    "3"
-   ],
    "draw": [
     [
      "ring",
@@ -664,10 +660,6 @@
     ]
    },
    "materials": "5 cubes",
-   "show": [
-    "4",
-    "1"
-   ],
    "draw": [
     [
      "ring",

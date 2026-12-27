@@ -263,9 +263,6 @@
    },
    "line": "0, 2, 4, 6 and 0, 8, 16, 24: makes two patterns from two rules.",
    "materials": "connecting cubes",
-   "show": [
-    "4"
-   ],
    "draw": [
     [
      "t",
@@ -541,9 +538,6 @@
    },
    "line": "4 times: compares the terms in every column.",
    "materials": "connecting cubes",
-   "show": [
-    "4"
-   ],
    "draw": [
     [
      "t",

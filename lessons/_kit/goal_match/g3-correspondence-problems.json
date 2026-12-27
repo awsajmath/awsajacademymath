@@ -182,12 +182,6 @@
    },
    "line": "Finds every pair and counts 6.",
    "materials": "5 food word cards",
-   "show": [
-    "4",
-    "5",
-    "20",
-    "6"
-   ],
    "draw": [
     [
      "t",

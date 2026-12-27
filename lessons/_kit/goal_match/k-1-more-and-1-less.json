@@ -205,11 +205,7 @@
     }
    },
    "line": "Finds 1 more and 1 less: 20 and 15.",
-   "materials": "1 number track (14 to 20), 20 cubes",
-   "show": [
-    "20",
-    "15"
-   ]
+   "materials": "1 number track (14 to 20), 20 cubes"
   }
  }
 }

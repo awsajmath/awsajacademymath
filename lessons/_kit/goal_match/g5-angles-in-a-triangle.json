@@ -29,11 +29,7 @@
     "ask": "What do the 3 angles add to?",
     "right": "x = 85° because angles in a triangle add to 180°.",
     "mistake": "Taking only 58 from 180: 122°."
-   },
-   "show": [
-    "85",
-    "180"
-   ]
+   }
   }
  }
 }

@@ -320,9 +320,6 @@
    },
    "line": "Draws 8 counters, 1 for each frog.",
    "materials": "8 counters, 1 ten frame",
-   "show": [
-    "8"
-   ],
    "draw": [
     [
      "c",

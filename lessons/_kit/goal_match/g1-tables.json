@@ -230,9 +230,6 @@
    },
    "line": "Writes the totals 13 and 5. Subtracts to find 8 more.",
    "materials": "18 cubes in 2 colors",
-   "show": [
-    "8"
-   ],
    "draw": [
     [
      "t",
