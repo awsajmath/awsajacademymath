@@ -10,9 +10,7 @@ html.pbar.aplus #apTabs [data-tab="contents"], html.pbar.aplus #apTabs [data-id=
 #partbar .pb-part:hover{background:color-mix(in srgb,var(--pc) 9%,#fff)}
 #partbar .pb-part.here:hover{background:color-mix(in srgb,var(--pc) 18%,#fff)}
 #partbar .pb-part:hover .pb-name{text-decoration:underline;text-underline-offset:3px}
-#partbar .pb-dot:hover{transform:scale(1.3);box-shadow:0 0 0 2px color-mix(in srgb,var(--pc) 35%,#fff)}
-#partbar .pb-dot.c:hover{box-shadow:0 0 0 2px #fff,0 0 0 4px var(--pc)}
-#partbar .pb-dot:focus-visible,#partbar .pb-name:focus-visible{outline:2px solid var(--pc);outline-offset:2px}
+#partbar .pb-name:focus-visible{outline:2px solid var(--pc);outline-offset:2px}
 #partbar .pb-part.here{background:color-mix(in srgb,var(--pc) 12%,#fff)}
 #partbar .pb-top{display:flex;align-items:center;gap:6px;white-space:nowrap}
 #partbar .pb-name{border:0;background:none;padding:0;font:700 14px/1.1 Lexend,'Segoe UI',sans-serif;color:var(--pc);cursor:pointer}
@@ -120,3 +118,18 @@ html.ly44[data-look=dark] #coachRow #partbar .pb-grp.out .pb-part:not(.here) .pb
 html[data-look=dark] #shWho{background:var(--lk-panel);color:var(--lk-text);border-color:var(--lk-edge)}
 html[data-look=dark] #shWho .wh-x{background:var(--lk-card);border-color:var(--lk-edge)}
 html[data-look=dark] #shWho td.w-own{background:var(--lk-card);color:var(--lk-text);box-shadow:inset 0 0 0 2px var(--lk-edge)}
+
+/* the dots only show where you are; a tap on the part opens its slides as big numbers (audit #38, 26 Dec) */
+#partbar .pb-dot{pointer-events:none}
+#partbar .pb-part.here:has(.pb-dot + .pb-dot) .pb-name::after{content:"";display:inline-block;margin-left:4px;vertical-align:2px;border:4.5px solid transparent;border-top:6px solid currentColor;border-bottom:0}
+#pbPick{position:fixed;z-index:2450;box-sizing:border-box;max-width:min(620px,calc(100vw - 22px));padding:10px 14px 14px;background:#fff;color:#1A1614;border:3px solid #1A1614;border-radius:12px;box-shadow:5px 5px 0 #1A1614;font-family:Archivo,Lexend,sans-serif}
+#pbPick>b{display:block;margin-bottom:9px;font:800 17px/1.1 Archivo,Lexend,sans-serif;color:color-mix(in srgb,var(--pc) 68%,#000)}
+#pbPick>b span{margin-left:6px;font:600 15px/1.1 Archivo,Lexend,sans-serif;color:#3D3530}
+#pbPick>div{display:flex;flex-wrap:wrap;gap:10px}
+#pbPick button{min-width:46px;height:46px;padding:0;border:3px solid var(--pc);border-radius:23px;background:#fff;color:#1A1614;font:800 20px/1 Archivo,Lexend,sans-serif;cursor:pointer}
+#pbPick button.w{padding:0 16px;font-size:17px}
+#pbPick button.f{background:color-mix(in srgb,var(--pc) 20%,#fff)}
+#pbPick button.c{background:color-mix(in srgb,var(--pc) 82%,#000);color:#fff}
+#pbPick button.out{border-style:dashed;border-color:#6E6E73}
+#pbPick button:hover:not(.c){background:#FFF1C9}
+#pbPick button:focus-visible{outline:3px solid #1F5FA8;outline-offset:2px}
