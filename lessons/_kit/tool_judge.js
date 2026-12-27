@@ -4,6 +4,7 @@
 //   word  the sum is right, but a yes / no / true / false problem never hears that word (stays on, goes on the list to fix)
 //   read  a script cannot tell: somebody reads it (stays on, goes on the list to read)
 //   part  it says a part of the answer, and the other tools of the problem say the rest (judgeRow; stays on, goes on the list to fix)
+//   copy  a button after the first three that shows the very same steps as one before it (comes off the row)
 //   off   the answer, or a part of it, is never said (comes off the lesson, goes on the list to fix)
 const ONES = 'zero one two three four five six seven eight nine ten eleven twelve thirteen fourteen fifteen sixteen seventeen eighteen nineteen'.split(' ');
 const TENS = 'twenty thirty forty fifty sixty seventy eighty ninety'.split(' ');
@@ -170,6 +171,8 @@ function judge(p, tool) {
   const k = content(core), w = content(ends), aw = content(all), hit = k.filter(x => w.includes(x));
   // letters of any kind ("a), b) and d)", "S", "p.m."): the same ones at the end
   if (!k.length) { const one = core.replace(/\b(?:and|circle|the|is|are|answer)\b/gi, ' ').match(/[a-z]+/gi) || []; if (one.length && one.every(x => new RegExp('\\b' + x + '\\b' + (x === 'a' ? '(?! [a-z]{3})' : '')).test(ends))) return { is: 'fits', why: '' }; }
+  // "a) (8, 3)": a choice with numbers that stand in the question too
+  if (!k.length && /^\W*[a-d]\) /i.test(tidy(key0)) && asked(key0).length > 1 && asked(key0).every(x => has(E, x))) return { is: 'fits', why: '' };
   if (!k.length) return { is: 'read', why: 'the answer is a letter or a picture' };
   if (hit.length >= Math.max(1, k.length / 3)) return { is: 'fits', why: '' };
   return { is: 'read', why: k.some(x => aw.includes(x)) ? 'the answer is not in the last step' : 'the words of the answer are never said' };
@@ -178,7 +181,9 @@ function judge(p, tool) {
 // The tools after the first three (at: x...) are judged one by one: a tool there has to say the whole answer itself
 const isExtra = t => /^x/.test(String(t.at));
 function judgeRow(p) {
-  if (p.tools.some(isExtra)) { const M = p.tools.filter(t => !isExtra(t)), J = judgeRow(Object.assign({}, p, { tools: M })); return p.tools.map(t => (isExtra(t) ? judge(p, t) : J[M.indexOf(t)])); }
+  if (p.tools.some(isExtra)) { const M = p.tools.filter(t => !isExtra(t)), J = judgeRow(Object.assign({}, p, { tools: M })); const seen = {};
+    // a button after the first three with the same tool and the very same steps as a button before it: one of them is enough
+    return p.tools.map(t => { const r = isExtra(t) ? judge(p, t) : J[M.indexOf(t)], k = t.k + '|' + JSON.stringify((t.parts || []).filter(Boolean)); if (r.is !== 'fits') return r; if (seen[k] && isExtra(t)) return { is: 'copy', why: 'the same steps as another button' }; seen[k] = 1; return r; }); }
   const R = p.tools.map(t => judge(p, t)), off = R.map((r, i) => (r.is === 'off' ? i : -1)).filter(i => i >= 0);
   if (off.length > 1 && judge(p, { parts: off.flatMap(i => p.tools[i].parts) }).is === 'fits') off.forEach(i => { R[i] = { is: 'part', why: R[i].why + '; the other tools of this problem do' }; });
   return R;
