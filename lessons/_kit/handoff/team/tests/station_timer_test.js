@@ -39,6 +39,8 @@ const contrast = (p, sel) => p.evaluate(s => {
   const a = lum(getComputedStyle(e).color), b = lum(bg); return (Math.max(a, b) + 0.05) / (Math.min(a, b) + 0.05);
 }, sel);
 async function newPage(ctx, errs) { const p = await ctx.newPage(); p.on('pageerror', e => errs.push(e.message)); return p; }
+// a long wait: the clock jumps to 2 s before the end and then plays (playing every frame of 14 minutes takes too long)
+const ff = async (p, ms) => { await p.clock.fastForward(ms - 2000); await p.clock.runFor(2000); };
 // with a fake clock the page's own timers only move when the clock does
 async function fakeWait(p, fn, ms) { for (let i = 0; i < (ms || 30000) / 200; i++) { if (await p.evaluate(fn).catch(() => false)) return true; await p.clock.runFor(200); } return false; }
 
@@ -150,13 +152,13 @@ async function fakeWait(p, fn, ms) { for (let i = 0; i < (ms || 30000) / 200; i+
     ok(/instructional assistant/.test(P0.text) && !/\u2014|\bTA\b|\btest\b/i.test(P0.text), 'panel wording: instructional assistant, no em dashes, "TA" or "test"');
     const small = await p.evaluate(() => [...document.querySelectorAll('#stPanel button')].filter(e => { const r = e.getBoundingClientRect(); return r.width && (r.height < 40 || r.width < 40); }).map(e => e.textContent.trim() || e.getAttribute('aria-label')));
     ok(!small.length, 'touch targets 40 px or more ' + small.join(', '));
-    await p.click('#stPanel [data-st-act=start]'); await p.clock.runFor(61000);
+    await p.click('#stPanel [data-st-act=start]'); await ff(p, 61000);
     const c1 = await chipSec(p);
     ok(c1 >= 718 && c1 <= 720, 'Start counts down (12:00 after a minute) ' + c1);
     ok((await contrast(p, '#stChip .st-c-t')) >= 4.5 && (await contrast(p, '#stPanel .st-time')) >= 4.5, 'AA contrast: the chip and the panel time');
     await p.click('#stPanel [data-st-act=hide]'); await p.clock.runFor(300);
     ok(await p.evaluate(() => document.getElementById('stPanel').hidden && document.getElementById('stChip').dataset.st === 'run'), 'Make it small: back to the chip, still running');
-    await p.clock.runFor(14 * 60000 + 1000);
+    await ff(p, 14 * 60000 + 1000);
     const up = await p.evaluate(() => ({ st: document.getElementById('stChip').dataset.st, t: document.getElementById('stChip').textContent, bg: getComputedStyle(document.getElementById('stChip')).backgroundColor }));
     ok(up.st === 'up' && /Time is up: rotate/.test(up.t) && /179, 38, 30/.test(up.bg), 'time up: the chip turns red, "Time is up: rotate" ' + JSON.stringify(up));
     ok((await contrast(p, '#stChip span')) >= 4.5, 'AA contrast: time up');
@@ -176,10 +178,10 @@ async function fakeWait(p, fn, ms) { for (let i = 0; i < (ms || 30000) / 200; i+
     // Close while running: hidden; the round goes on, and time up brings the chip back
     await p.click('#stPanel [data-st-act=close]'); await p.clock.runFor(300);
     ok(await p.evaluate(() => document.getElementById('stChip').dataset.st === 'off' && AwsajStationTimer.state().run), 'Close while running: the chip hides, the round goes on');
-    await p.clock.runFor(15 * 60000);
+    await ff(p, 15 * 60000);
     ok(await p.evaluate(() => document.getElementById('stChip').dataset.st === 'up' && AwsajStationTimer.state().round === 2), 'time up brings the chip back (round 3 next)');
     await p.click('#stChip'); await p.clock.runFor(300);
-    await p.click('#stPanel [data-st-act=start]'); await p.clock.runFor(15 * 60000 + 500);
+    await p.click('#stPanel [data-st-act=start]'); await ff(p, 15 * 60000 + 500);
     ok(await p.evaluate(() => document.getElementById('stChip').dataset.st === 'done' && /Rotation done/.test(document.getElementById('stChip').textContent) && document.querySelector('#stPanel [data-st-act=start]').disabled), 'after round 3: "Rotation done"');
     // 2 groups: 20 minutes
     await p.click('#stPanel [data-st-act=setup]'); await p.clock.runFor(300);
@@ -227,7 +229,7 @@ async function fakeWait(p, fn, ms) { for (let i = 0; i < (ms || 30000) / 200; i+
     await p.click('#stPanel [data-st-act=start]'); await p.clock.runFor(60 * 1000 + 1500);
     const r1 = await p.evaluate(() => ({ s: AwsajStationTimer.state(), chip: document.getElementById('stChip').className, n: window.__tones.length }));
     ok(r1.s.run && r1.s.round === 1 && /flash/.test(r1.chip) && r1.n >= 9, 'Repeat: round 2 starts by itself, the chip flashes "Rotate!", the bell rings ' + JSON.stringify({ run: r1.s.run, round: r1.s.round, chip: r1.chip, n: r1.n }));
-    await p.clock.runFor(12000);
+    await ff(p, 12000);
     ok(await p.evaluate(() => !/flash/.test(document.getElementById('stChip').className)), 'the flash ends after 10 seconds');
     await p.clock.runFor(2 * 60 * 1000);
     ok(await p.evaluate(() => { const s = AwsajStationTimer.state(); return s.run && s.round === 0; }), 'Repeat: after the last round, round 1 again');
