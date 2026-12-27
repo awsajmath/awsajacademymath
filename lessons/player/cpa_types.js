@@ -27893,7 +27893,10 @@ const by = z.el || z.g; g += (z.t != null ? (by ? '' : k) + fdpG(z.t, x + 4, y +
       if (r.op === '×' && r.k < 2 || !r.k) return null;
       // how many jumps the card shows
       let nj = 4;
-      for (const S of mrSvgs(el)) { const c = mrItems(S).texts.filter(q => q.s === mrRs(r)).length; if (c >= 3 && c <= 8) { nj = c; break; } }
+      for (const S of mrSvgs(el)) {
+        const row = {}; mrItems(S).texts.filter(q => q.s === mrRs(r)).forEach(q => { const y = Math.round(q.y); row[y] = (row[y] || 0) + 1; });   // one row of jumps: a number line above the boxes has its own jump
+        const c = Math.max(0, ...Object.values(row)); if (c >= 3 && c <= 8) { nj = c; break; }
+      }
       // the card's own track (design check, 21 Dec): its boxes and the numbers it already gives
       let cells = null; const cv = mrCardTrack(el);
       if (cv && cv[0] === String(a) && cv.length >= 3 && cv.length <= 10) { let x = a; if (cv.every((q, i) => { if (i) x = mrDo(x, r); return q === null || mrNum(q) === x; }) && cv.includes(null)) { cells = cv; nj = cv.length - 1; } }
