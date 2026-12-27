@@ -1,5 +1,5 @@
 /* Show me steps for the first three tools that still had none (27 Dec, before the third audit). Asked last of all: only when every other plan gives
-   nothing, and only for a whole problem. The steps are data: AwsajGaps = { lesson: { mark: { tool: work } } }, one file for each grade
+   nothing (or when the row's button is only a name, put there for these steps), and only for a whole problem. The steps are data: AwsajGaps = { lesson: { mark: { tool: work } } }, one file for each grade
    (tk/gaps/<grade>.js, made by lessons/_kit/gaps/build.js from the hand-written files beside it). mark = the problem's words and answer
    (mark() below, the same as in extrawork.js), so a problem that changes loses its steps and never shows another problem's.
    Problems of a lesson with the same words and answer (different pictures) are kept apart by their place: 'youdo-3@mark'.
@@ -15,6 +15,9 @@
   const names = (def, k) => [...new Set([k, def.key, ...(def.aliases || [])])].filter(Boolean);      // one tool can go by several names (fraction bar, fraction circles)
   // the name its steps are kept under: its own, or another name of the same tool that has no button of its own in the row (percent grid, decimal grid)
   const pick = (G, def, k) => { const N = names(def, k), row = N.filter(inRow); return !row.length ? null : k && G[k] ? k : !k && row.find(n => G[n]) || N.find(n => G[n] && !row.includes(n)); };
+  // a button that is only a name ({ k: 'partwhole' }) was put in the row for these steps: they come before the tool's own example (6 + 4 = 10)
+  const bare = (def, k) => { try { const G = here(), n = G && pick(G, def, k); if (!n) return false; const el = document.querySelector('#guideBody > .gbest-top[data-best], #guide > .gbest-top[data-best]'), L = JSON.parse(el.dataset.best).filter(b => b.k === n);
+    return L.length > 0 && L.every(b => Object.keys(b).length === 1); } catch (e) { return false; } };
   function plan(ctx, P) {
     if (ctx.part || !P || P.again) return null; let w = null; try { const G = here(); const k = G && pick(G, ctx.def, ctx.key); w = k && G[k]; } catch (e) { w = null; } const p = w && K.make(w); if (!p) return null;
     // all: these steps work the whole problem, so tk.js does not cut it into parts
@@ -22,8 +25,8 @@
   }
   // only the tools that have steps in this lesson are touched
   const MINE = new Set(Object.values((window.AwsajGaps || {})[slug] || {}).flatMap(Object.keys));
-  [...new Set([...MINE].map(k => TK.defs[k]).filter(Boolean))].forEach(def => { if (!def._wk) { K.tool(def); def._wk = 1; } const d0 = def.demo; def.demo = function (ctx, P) { return (d0 ? d0.call(this, ctx, P) : null) || plan(ctx, P); };
+  [...new Set([...MINE].map(k => TK.defs[k]).filter(Boolean))].forEach(def => { if (!def._wk) { K.tool(def); def._wk = 1; } const d0 = def.demo; def.demo = function (ctx, P) { return (bare(def, ctx.key) && plan(ctx, P)) || (d0 ? d0.call(this, ctx, P) : null) || plan(ctx, P); };
     // a button with no numbers of its own ({ k: 'partwhole' }) opens loaded all the same when its steps are here
-    const f0 = def.fromScreen; def.fromScreen = () => { const c = f0 ? f0.call(def) : null; if (c) return c; try { const G = here(); return G && pick(G, def) ? { gap: 1 } : null; } catch (e) { return null; } }; });
+    const f0 = def.fromScreen; def.fromScreen = () => { if (bare(def)) return { gap: 1 }; const c = f0 ? f0.call(def) : null; if (c) return c; try { const G = here(); return G && pick(G, def) ? { gap: 1 } : null; } catch (e) { return null; } }; });
   window.AwsajGapSteps = { mark, here };
 })();
