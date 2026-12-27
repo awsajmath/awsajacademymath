@@ -14,10 +14,10 @@
   const { clamp, int, NS, P2S, R2S, elC, HELPBTN, size } = TK.util;
   const W = 800, TRAY = 116, TB = 92, TP = 106, BIG = 140, SMALL = 92, MAX = 60;
   const KW = { apple: 'apple', ball: 'ball', car: 'car', teddy: 'teddy', star: 'star', flower: 'flower', fish: 'fish', cup: 'cup', spoon: 'spoon', cube: 'cube', sock: 'sock', leaf: 'leaf' };
-  const kindOf = k => KW[String(k || '').toLowerCase()] || 'ball';
-  const colOf = (k, c) => W2.colHex(c) || W2.COLN[W2.KIND_COL[k] || 'red'];
+  const kindOf = k => { k = String(k || '').toLowerCase(); const SL = window.AwsajSlide; return KW[k] || (k === 'counter' || SL && (SL.has(k) || SL.FLAT[k]) ? k : 'ball'); };
+  const colOf = (k, c) => W2.colHex(c) || W2.COLN[W2.KIND_COL[k]] || window.AwsajSlide && window.AwsajSlide.main(k) || W2.COLN.red;
   const HOOPS = [[208, 1], [592, 2]], HRX = 186, HRY = 150, HY = TRAY + 166;
-  const nameP = k => k === 'teddy' ? 'Teddies' : k === 'fish' ? 'Fish' : k[0].toUpperCase() + k.slice(1) + 's';
+  const cap1 = k => k[0].toUpperCase() + k.slice(1), nameP = k => k === 'sweet' ? 'Candies' : /^(fish|sheep)$/.test(k) ? cap1(k) : /[^aeiou]y$/.test(k) ? cap1(k).slice(0, -1) + 'ies' : k === 'leaf' ? 'Leaves' : /(s|x|sh|ch)$/.test(k) ? cap1(k) + 'es' : cap1(k) + 's';
   // the drawing's height: the pictures, the hoops, and the room's shape (the mat fills the tool: fluid 'both'); with no
   // hoops the mat is as short as one row of big pictures needs, so the pictures draw big (Tim, 4 Dec)
   const need = s => Math.max(TRAY + (s.hoops ? 340 : BIG + 52), ...s.it.map(it => it.y + it.z / 2 + 16));
@@ -188,13 +188,14 @@ const pips = i => i.E[0].t === 'rect' && i.E.length > 1 && i.E.slice(1).every(e 
         const abc = /\b[AB]\b/.test(R.at + ' ' + t), it = []; gr.forEach((g, q) => { for (let e = 0; e < g.n; e++) it.push({ id: q * 20 + e, at: e, g: q, c: '' }); }); const D0 = { lay: 'rows', k: gr.length, m: Math.max(...v), it, lab: {} }, D1 = Object.assign({}, D0, { lab: Object.assign({}, v.map(x => [x, ''])) }), D2 = Object.assign({}, D1, { it: it.map(x => Object.assign({}, x, x.g === i ? { c: 'a' } : null)), lab: Object.assign({}, v.map((x, q) => [x, q === i ? 'a' : ''])) }), wd = lo ? 'smallest' : 'greatest';
         return C.fromScenes({ kind: 'most', v, r, sup: wd }, [{ say: 'Look at each group. Touch and count.', D: D0 }, { say: `The groups have ${v.slice(0, -1).join(', ')} and ${v[v.length - 1]}.`, D: D1 }, { say: `The ${wd} number is ${C.SP('a', r)}.${abc ? ` It is group ${C.SP('a', L)}.` : ''}`, D: D2 }]); }
       // "Count each group. Find the total."
-      if (/\b(?:each group|total|tally|how many (?:of )?each)\b/i.test(t) && gr.length > 1 && gr.length < 5 && gr.every(g => g.n <= 10) && gr.every(g => new RegExp('\\b' + g.n + '\\b').test(R.at))) { const v = gr.map(g => g.n), tot = v.reduce((x, y) => x + y, 0), wt = /total|in all/i.test(t); if (/\b(?:more|fewer)\b/i.test(t) || (R.at.match(/\d+/g) || []).length > v.length + (wt ? 1 : 0)) return null; if (wt && !new RegExp('\\b' + tot + '\\b').test(R.at)) return null; ctx._obg = gr.map(g => [g.k, g.c]);
+      const all = /^\s*Count\. How many\?\s*$/.test(P.text || '') && String(P.work || '').trim() === String(n);      // 2 balls and 3 cars: how many things
+      if ((all || /\b(?:each group|total|tally|how many (?:of )?each)\b/i.test(t)) && gr.length > 1 && gr.length < 5 && gr.every(g => g.n <= 10) && (all || gr.every(g => new RegExp('\\b' + g.n + '\\b').test(R.at)))) { const v = gr.map(g => g.n), tot = v.reduce((x, y) => x + y, 0), wt = all || /total|in all/i.test(t); if (/\b(?:more|fewer)\b/i.test(t) || (R.at.match(/\d+/g) || []).length > v.length + (wt ? 1 : 0)) return null; if (wt && !all && !new RegExp('\\b' + tot + '\\b').test(R.at)) return null; ctx._obg = gr.map(g => [g.k, g.c]);
         const it = []; gr.forEach((g, q) => { for (let e = 0; e < g.n; e++) it.push({ id: q * 20 + e, at: e, g: q, c: '' }); }); const D0 = { lay: 'rows', k: gr.length, m: Math.max(...v), it, lab: {} }, S = [{ say: 'Look at each group.', D: D0 }];
         v.forEach((x, q) => { const L = {}; v.slice(0, q + 1).forEach((y, e) => { L[e] = [y, 'a']; }); if (q === v.length - 1 || v.length < 4) S.push({ say: `Count group ${q + 1}: ${C.SP('a', x)}.`, D: Object.assign({}, D0, { lab: L, it: it.map(z => z.g <= q ? Object.assign({}, z, z.g === q ? { n: z.at + 1 } : null) : z) }) }); });
         if (wt) S.push({ say: `Add: ${v.join(' + ')} = ${C.SP('a', tot)}.`, D: Object.assign({}, S[S.length - 1].D, { it }) });
         return C.fromScenes({ kind: 'each', v, r: tot, wt }, S); }
       if (gr.length === 2 && (C.jobs(P, { a: gr[0].n, b: gr[1].n })[0] || {}).kind === 'more') ctx._obg = gr.map(g => [g.k, g.c]);
-      const inG = C.jobs(P).find(J => J.kind === 'count' && J.n !== n), g1 = inG && gr.find(g => g.n === inG.n && new RegExp(g.k === 'ball' ? 'ball|circle' : g.k === 'cube' ? 'cube|square' : g.k, 'i').test(t));
+      const inG = C.jobs(P).find(J => J.kind === 'count' && J.n !== n), g1 = inG && gr.find(g => g.n === inG.n && new RegExp(/^(ball|counter)$/.test(g.k) ? 'ball|counter|circle' : g.k === 'cube' ? 'cube|square' : g.k, 'i').test(t));
       if (g1) { ctx._obk = [[g1.k, g1.c]]; return C.fromScenes(inG, C.scenes(inG, w)); }
       return C.things(ctx, P, w, J => /^(count|groups)$/.test(J.kind) ? n === J.n : J.kind === 'skip' ? !(n % J.d) && (!J.last || J.last === n) && (J.n = n) : J.kind === 'ord' || J.kind === 'more' || one || n === J.r || n === J.a || n === J.w, { set: gr.length === 2 ? { a: gr[0].n, b: gr[1].n } : { n } });
     },
@@ -204,8 +205,10 @@ const pips = i => i.E[0].t === 'rect' && i.E.length > 1 && i.E.slice(1).every(e 
     key: 'objects', title: 'Picture counters', icon: '🍎', place: 'split', kit: 'Counting', headH: 0, winId: 'p-objects', fluid: 'both',
     winW: (ctx, AW) => Math.min(AW * 0.58, 900),
     init(cfg) {
-      const items = Array.isArray(cfg.items) ? cfg.items : cfg.n != null ? [{ kind: cfg.kind, n: cfg.n, color: cfg.color, size: cfg.size }] : cfg.kind ? [{ kind: cfg.kind, n: 5, color: cfg.color }] :
+      let items = Array.isArray(cfg.items) ? cfg.items : cfg.n != null ? [{ kind: cfg.kind, n: cfg.n, color: cfg.color, size: cfg.size }] : cfg.kind ? [{ kind: cfg.kind, n: 5, color: cfg.color }] :
         [{ kind: 'apple', n: 2 }, { kind: 'ball', n: 2, color: 'blue' }, { kind: 'teddy', n: 1 }, { kind: 'ball', n: 1, color: 'yellow', size: 'small' }, { kind: 'apple', n: 1, size: 'small' }];
+      if (!cfg.own && (cfg.items || cfg.kind || cfg.n != null)) items = window.AwsajSlide && window.AwsajSlide.instead(items) || items;      // the slide's own cats, not the set-up's teddies
+      if (!cfg.own && items.length === 1 && items[0] && items[0].kind === 'cube' && !items[0].color) { const c = window.AwsajSlide && window.AwsajSlide.hue(); if (c) items = [Object.assign({}, items[0], { color: c })]; }
       const it = [], tray = []; let id = 0;
       items.forEach(o => { if (!o || typeof o !== 'object') return; const k = kindOf(o.kind), c = colOf(k, o.color), z = o.size === 'small' ? SMALL : BIG;
         if (!tray.some(t => t.k === k && t.c === c)) tray.push({ k, c });

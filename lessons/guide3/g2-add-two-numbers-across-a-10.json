@@ -183,6 +183,15 @@
   },
   {
    "n": 21,
+   "say": "Add the ones first, then decide if you need to exchange.",
+   "ask": "What is 28 + 43?",
+   "look_for": {
+    "right": "71 · Yes: 8 + 3 = 11 ones",
+    "mistake": "Writes 61 and circles No: forgets the exchanged ten."
+   }
+  },
+  {
+   "n": 22,
    "say": "Asma says 348 + 127 = 465, so add the ones first to check.",
    "ask": "Is Asma correct?",
    "look_for": {
@@ -191,7 +200,7 @@
    }
   },
   {
-   "n": 22,
+   "n": 23,
    "say": "Add the ones first and exchange if you need to.",
    "ask": "What is the total?",
    "look_for": {
@@ -200,21 +209,12 @@
    }
   },
   {
-   "n": 23,
+   "n": 24,
    "say": "Choose ones that make 10 or more.",
    "ask": "Do your ones make 10 or more?",
    "look_for": {
     "right": "128 + 214 = 342. Check: the ones add to 10 or more.",
     "mistake": "Picks small ones digits, so there is no exchange."
-   }
-  },
-  {
-   "n": 24,
-   "say": "Add the ones first, then decide if you need to exchange.",
-   "ask": "What is 28 + 43?",
-   "look_for": {
-    "right": "71 · Yes: 8 + 3 = 11 ones",
-    "mistake": "Writes 61 and circles No: forgets the exchanged ten."
    }
   }
  ]

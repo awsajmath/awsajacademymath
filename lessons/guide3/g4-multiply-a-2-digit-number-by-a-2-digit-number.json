@@ -183,20 +183,20 @@
   },
   {
    "n": 21,
-   "say": "Look at the ones digits: 5 × 6 = 30.",
-   "ask": "Which 1-digit facts end in 0?",
-   "look_for": {
-    "right": "35 × 16 = 560 · 25 × 14 = 350. One number ends in 5. The other number is even.",
-    "mistake": "Uses 2 odd numbers, so the product ends in 5."
-   }
-  },
-  {
-   "n": 22,
    "say": "Estimate first: 50 × 60 is 3,000.",
    "ask": "Why is Khadija wrong?",
    "look_for": {
     "right": "No. 50 × 60 = 3,000, so 423 is far too small. Khadija forgot the 0 placeholder. 47 × 63 = 2,961",
     "mistake": "Agrees with Khadija: does not estimate."
+   }
+  },
+  {
+   "n": 22,
+   "say": "Look at the ones digits: 5 × 6 = 30.",
+   "ask": "Which 1-digit facts end in 0?",
+   "look_for": {
+    "right": "35 × 16 = 560 · 25 × 14 = 350. One number ends in 5. The other number is even.",
+    "mistake": "Uses 2 odd numbers, so the product ends in 5."
    }
   }
  ]

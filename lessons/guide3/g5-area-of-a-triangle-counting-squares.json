@@ -192,33 +192,6 @@
   },
   {
    "n": 22,
-   "say": "Count the full squares row by row, then the half squares.",
-   "ask": "What is the area?",
-   "look_for": {
-    "right": "12 full and 8 half squares. 16 square cm.",
-    "mistake": "Writes 20: counts the 8 half squares as 8 whole squares."
-   }
-  },
-  {
-   "n": 23,
-   "say": "Count each triangle.",
-   "ask": "Which triangles have an area of 8?",
-   "look_for": {
-    "right": "A and C (B is 16 square cm)",
-    "mistake": "Choosing B, which is 16."
-   }
-  },
-  {
-   "n": 24,
-   "say": "Look at how the sides cut the squares.",
-   "ask": "About how big is the area?",
-   "look_for": {
-    "right": "About 15 square cm. Some squares are cut into parts that are not halves.",
-    "mistake": "Says the area is exact: counts every cut part as a half square."
-   }
-  },
-  {
-   "n": 25,
    "say": "Count the full squares, then the half squares.",
    "ask": "What is the area?",
    "look_for": {
@@ -227,12 +200,39 @@
    }
   },
   {
-   "n": 26,
+   "n": 23,
+   "say": "Count the full squares row by row, then the half squares.",
+   "ask": "What is the area?",
+   "look_for": {
+    "right": "12 full and 8 half squares. 16 square cm.",
+    "mistake": "Writes 20: counts the 8 half squares as 8 whole squares."
+   }
+  },
+  {
+   "n": 24,
+   "say": "Count each triangle.",
+   "ask": "Which triangles have an area of 8?",
+   "look_for": {
+    "right": "A and C (B is 16 square cm)",
+    "mistake": "Choosing B, which is 16."
+   }
+  },
+  {
+   "n": 25,
    "say": "Draw a rectangle around the triangle to help you check.",
    "ask": "Is Noor right?",
    "look_for": {
     "right": "Yes. The triangle is half of a 7 by 4 rectangle (28): about 14 square cm.",
     "mistake": "Saying no because Noor did not count exactly."
+   }
+  },
+  {
+   "n": 26,
+   "say": "Look at how the sides cut the squares.",
+   "ask": "About how big is the area?",
+   "look_for": {
+    "right": "About 15 square cm. Some squares are cut into parts that are not halves.",
+    "mistake": "Says the area is exact: counts every cut part as a half square."
    }
   },
   {

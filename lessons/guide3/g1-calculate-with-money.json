@@ -174,15 +174,6 @@
   },
   {
    "n": 20,
-   "say": "Take the ruler price away from 70 dh.",
-   "ask": "What is 70 dh − 30 dh?",
-   "look_for": {
-    "right": "40 dh",
-    "mistake": "Writes 100 dh, adding the prices instead of subtracting."
-   }
-  },
-  {
-   "n": 21,
    "say": "Add 2 prices and check they are not more than QR 8.",
    "ask": "What do the ball and pencil cost in all?",
    "look_for": {
@@ -191,12 +182,21 @@
    }
   },
   {
-   "n": 22,
+   "n": 21,
    "say": "Start with the ones.",
    "ask": "What is 25 + 13?",
    "look_for": {
     "right": "38 dh",
     "mistake": "Writes 83 dh: puts the ones total in the tens column."
+   }
+  },
+  {
+   "n": 22,
+   "say": "Take the ruler price away from 70 dh.",
+   "ask": "What is 70 dh − 30 dh?",
+   "look_for": {
+    "right": "40 dh",
+    "mistake": "Writes 100 dh, adding the prices instead of subtracting."
    }
   },
   {

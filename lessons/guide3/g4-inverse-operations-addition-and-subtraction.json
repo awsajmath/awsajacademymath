@@ -174,15 +174,6 @@
   },
   {
    "n": 20,
-   "say": "Draw the bar and decide if the whole or a part is missing.",
-   "ask": "What is Ali's number?",
-   "look_for": {
-    "right": "3,580",
-    "mistake": "Writes 720: subtracts 2,150 − 1,430."
-   }
-  },
-  {
-   "n": 21,
    "say": "3,000 is the whole, and 1,200 and 1,800 are the parts.",
    "ask": "What is 1,800 + 1,200?",
    "look_for": {
@@ -191,12 +182,21 @@
    }
   },
   {
-   "n": 22,
+   "n": 21,
    "say": "Subtract the part from the whole.",
    "ask": "What is the missing part?",
    "look_for": {
     "right": "3,500",
     "mistake": "Writes 8,500: adds 6,000 + 2,500 instead of subtracting."
+   }
+  },
+  {
+   "n": 22,
+   "say": "Draw the bar and decide if the whole or a part is missing.",
+   "ask": "What is Ali's number?",
+   "look_for": {
+    "right": "3,580",
+    "mistake": "Writes 720: subtracts 2,150 − 1,430."
    }
   },
   {

@@ -183,15 +183,6 @@
   },
   {
    "n": 21,
-   "say": "Start at 0 and stop 4 mm after 7 cm.",
-   "ask": "How long is your line in mm?",
-   "look_for": {
-    "right": "A line 74 mm long (check with a ruler).",
-    "mistake": "Starting the line at the edge of the ruler."
-   }
-  },
-  {
-   "n": 22,
    "say": "Count the whole cm, then the extra mm.",
    "ask": "How long is the crayon?",
    "look_for": {
@@ -200,12 +191,21 @@
    }
   },
   {
-   "n": 23,
+   "n": 22,
    "say": "Count the whole cm, then the extra mm.",
    "ask": "How long is the marker?",
    "look_for": {
     "right": "3 cm and 2 mm",
     "mistake": "Writing 2 cm and 3 mm: swapping them."
+   }
+  },
+  {
+   "n": 23,
+   "say": "Start at 0 and stop 4 mm after 7 cm.",
+   "ask": "How long is your line in mm?",
+   "look_for": {
+    "right": "A line 74 mm long (check with a ruler).",
+    "mistake": "Starting the line at the edge of the ruler."
    }
   },
   {
@@ -228,15 +228,6 @@
   },
   {
    "n": 26,
-   "say": "5 mm is 5 small marks.",
-   "ask": "How many small marks is 5 mm?",
-   "look_for": {
-    "right": "A: 4 cm and 2 mm B: 4 cm and 7 mm. Check with a ruler: B − A = 5 mm.",
-    "mistake": "Makes line B 5 cm longer."
-   }
-  },
-  {
-   "n": 27,
    "say": "Change 8 cm to mm first.",
    "ask": "Is 85 mm the same as 8 cm and 5 mm?",
    "look_for": {
@@ -245,12 +236,21 @@
    }
   },
   {
-   "n": 28,
+   "n": 27,
    "say": "Change 7 cm into mm first.",
    "ask": "Which length is the same as 7 cm and 2 mm?",
    "look_for": {
     "right": "72 mm",
     "mistake": "Circles 72 cm: keeps the unit as cm."
+   }
+  },
+  {
+   "n": 28,
+   "say": "5 mm is 5 small marks.",
+   "ask": "How many small marks is 5 mm?",
+   "look_for": {
+    "right": "A: 4 cm and 2 mm B: 4 cm and 7 mm. Check with a ruler: B − A = 5 mm.",
+    "mistake": "Makes line B 5 cm longer."
    }
   }
  ]

@@ -201,15 +201,6 @@
   },
   {
    "n": 23,
-   "say": "1 half and 2 fourths are the same amount.",
-   "ask": "How many dots are in 2 of the parts?",
-   "look_for": {
-    "right": "1/2 of 12 = 6 · 2/4 of 12 = 6. Any number works. The 2 answers are always the same.",
-    "mistake": "Counts the dots in 1 part for 2 fourths."
-   }
-  },
-  {
-   "n": 24,
    "say": "Find 1/2 of 20 first, then find 2/4 of 20.",
    "ask": "What is half of 20?",
    "look_for": {
@@ -218,7 +209,7 @@
    }
   },
   {
-   "n": 25,
+   "n": 24,
    "say": "Let's compare where the shading ends on each bar.",
    "ask": "How many fourths cover 1 half?",
    "look_for": {
@@ -227,7 +218,7 @@
    }
   },
   {
-   "n": 26,
+   "n": 25,
    "say": "Take 2 of the 4 groups.",
    "ask": "What is 1/4 of 24?",
    "look_for": {
@@ -236,12 +227,21 @@
    }
   },
   {
-   "n": 27,
+   "n": 26,
    "say": "Count the shaded fourths.",
    "ask": "How many fourths make 1 half?",
    "look_for": {
     "right": "2",
     "mistake": "Writes 1: copies the 1 from 1/2, not counting the shaded fourths."
+   }
+  },
+  {
+   "n": 27,
+   "say": "1 half and 2 fourths are the same amount.",
+   "ask": "How many dots are in 2 of the parts?",
+   "look_for": {
+    "right": "1/2 of 12 = 6 · 2/4 of 12 = 6. Any number works. The 2 answers are always the same.",
+    "mistake": "Counts the dots in 1 part for 2 fourths."
    }
   }
  ]

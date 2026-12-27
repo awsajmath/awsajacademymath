@@ -183,6 +183,15 @@
   },
   {
    "n": 21,
+   "say": "The biggest number is the most popular.",
+   "ask": "Which number is the biggest?",
+   "look_for": {
+    "right": "dog (12 is the biggest)",
+    "mistake": "Circles cat: picks the smallest number."
+   }
+  },
+  {
+   "n": 22,
    "say": "The least popular has the smallest number.",
    "ask": "Which number is the smallest?",
    "look_for": {
@@ -191,7 +200,7 @@
    }
   },
   {
-   "n": 22,
+   "n": 23,
    "say": "Each gate is 5.",
    "ask": "How many is 2 gates and 1 mark?",
    "look_for": {
@@ -200,21 +209,12 @@
    }
   },
   {
-   "n": 23,
+   "n": 24,
    "say": "How many more is the gap.",
    "ask": "What is 9 − 4?",
    "look_for": {
     "right": "No. Compare: find the gap, subtract. 9 − 4 = 5.",
     "mistake": "Says Yes: adds 9 + 4 and gets 13."
-   }
-  },
-  {
-   "n": 24,
-   "say": "The biggest number is the most popular.",
-   "ask": "Which number is the biggest?",
-   "look_for": {
-    "right": "dog (12 is the biggest)",
-    "mistake": "Circles cat: picks the smallest number."
    }
   },
   {

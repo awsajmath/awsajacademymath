@@ -1209,7 +1209,7 @@
   // which stay selectable with ⚙ "New tools (beta)" off), in this order. A new tool file goes in this list
   const GRADE = (location.pathname.match(/\/lessons\/(pk|k|g[1-5])-[^/]+\/(?:index\.html)?$/) || [])[1];
   const TK_FILES = [
-    'tk/tk.js', 'tk/slideart.js', 'tk/slidecolors.js', 'tk/hop.js', 'tk/motion.js', 'tk/fracplan.js', 'tk/chartplan.js', 'tk/chartplan2.js', 'tk/extraplans.js', 'tk/numberline.js', 'tk/bundles.js', 'tk/decimalgrid.js',
+    'tk/tk.js', 'tk/slideart.js', 'tk/slidecolors.js', 'tk/slideshapes.js', 'tk/hop.js', 'tk/motion.js', 'tk/fracplan.js', 'tk/chartplan.js', 'tk/chartplan2.js', 'tk/extraplans.js', 'tk/numberline.js', 'tk/bundles.js', 'tk/decimalgrid.js',
     // wave 1, part A (tk/w1a.js: shared helpers and styles for these tools)
     'tk/probparts.js', 'tk/ownparts.js', ...(GRADE ? [`tk/own/${GRADE}.js`] : []), 'tk/keyparts.js', 'tk/w1a.js', 'tk/pvchart.js', 'tk/tenframe.js', 'tk/fractionbar.js', 'tk/partwhole.js', 'tk/barmodel_show.js', 'tk/barmodel.js', 'tk/column.js',
     // wave 1 part B: multiplication chart, array, equal groups, 2D shapes

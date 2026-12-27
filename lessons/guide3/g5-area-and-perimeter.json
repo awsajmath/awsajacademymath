@@ -174,15 +174,6 @@
   },
   {
    "n": 20,
-   "say": "Check each sentence with a rectangle.",
-   "ask": "Is the first sentence true?",
-   "look_for": {
-    "right": "False (5 by 1 and 4 by 2: the same perimeter, not the same area); True",
-    "mistake": "Circles True for the first sentence: thinks the same distance around means the same number of squares."
-   }
-  },
-  {
-   "n": 21,
    "say": "A square has 4 equal sides.",
    "ask": "What is the area?",
    "look_for": {
@@ -191,12 +182,21 @@
    }
   },
   {
-   "n": 22,
+   "n": 21,
    "say": "A fence goes around the outside.",
    "ask": "Do we need the area or the perimeter?",
    "look_for": {
     "right": "perimeter",
     "mistake": "Circles area: thinks the fence covers the grass inside the garden."
+   }
+  },
+  {
+   "n": 22,
+   "say": "Check each sentence with a rectangle.",
+   "ask": "Is the first sentence true?",
+   "look_for": {
+    "right": "False (5 by 1 and 4 by 2: the same perimeter, not the same area); True",
+    "mistake": "Circles True for the first sentence: thinks the same distance around means the same number of squares."
    }
   },
   {
@@ -219,20 +219,20 @@
   },
   {
    "n": 25,
-   "say": "Count squares for area. Count sides for perimeter.",
-   "ask": "How can you break 10 into 2 rectangles?",
-   "look_for": {
-    "right": "Shape 1: perimeter = 14 · Shape 2: perimeter = 16. L shapes in a 3 by 4 rectangle have perimeter 14.",
-    "mistake": "Counts the squares inside for the perimeter."
-   }
-  },
-  {
-   "n": 26,
    "say": "Split the shape into 2 rectangles.",
    "ask": "What is the area?",
    "look_for": {
     "right": "Area: 5 × 6 = 30 and 3 × 3 = 9, so 39 square cm. Perimeter: 5 + 3 + 3 + 3 + 8 + 6 = 28 cm.",
     "mistake": "Multiplying 8 × 6 = 48."
+   }
+  },
+  {
+   "n": 26,
+   "say": "Count squares for area. Count sides for perimeter.",
+   "ask": "How can you break 10 into 2 rectangles?",
+   "look_for": {
+    "right": "Shape 1: perimeter = 14 · Shape 2: perimeter = 16. L shapes in a 3 by 4 rectangle have perimeter 14.",
+    "mistake": "Counts the squares inside for the perimeter."
    }
   }
  ]

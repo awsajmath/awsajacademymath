@@ -210,20 +210,20 @@
   },
   {
    "n": 24,
-   "say": "Pick points where the 2 numbers match.",
-   "ask": "What do you notice?",
-   "look_for": {
-    "right": "For example (1, 1), (2, 2), (3, 3), (4, 4): a straight diagonal line.",
-    "mistake": "Plots (1, 2): the numbers do not match."
-   }
-  },
-  {
-   "n": 25,
    "say": "Start at the origin: go across first, then up.",
    "ask": "Where is B?",
    "look_for": {
     "right": "B on the y-axis at 7.",
     "mistake": "Plots (7, 0) on the x-axis."
+   }
+  },
+  {
+   "n": 25,
+   "say": "Pick points where the 2 numbers match.",
+   "ask": "What do you notice?",
+   "look_for": {
+    "right": "For example (1, 1), (2, 2), (3, 3), (4, 4): a straight diagonal line.",
+    "mistake": "Plots (1, 2): the numbers do not match."
    }
   }
  ]

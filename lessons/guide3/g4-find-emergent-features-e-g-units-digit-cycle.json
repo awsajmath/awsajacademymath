@@ -219,6 +219,15 @@
   },
   {
    "n": 25,
+   "say": "Keep adding 4 and watch the units digits.",
+   "ask": "What units digit comes next?",
+   "look_for": {
+    "right": "12, 16, 20. Units 4, 8, 2, 6, 0: then they repeat.",
+    "mistake": "Writes 3 for 30: reads the tens digit, not the units digit."
+   }
+  },
+  {
+   "n": 26,
    "say": "Look at the units digit of each number on the line.",
    "ask": "Will you ever get an even number?",
    "look_for": {
@@ -227,21 +236,12 @@
    }
   },
   {
-   "n": 26,
+   "n": 27,
    "say": "Look only at the units digits.",
    "ask": "What can you add to 5 to get a units digit of 0?",
    "look_for": {
     "right": "Start at 5. Add 5 · Start at 15. Add 25. Both numbers must have the units digit 5.",
     "mistake": "Adds 10, so every units digit is 5."
-   }
-  },
-  {
-   "n": 27,
-   "say": "Keep adding 4 and watch the units digits.",
-   "ask": "What units digit comes next?",
-   "look_for": {
-    "right": "12, 16, 20. Units 4, 8, 2, 6, 0: then they repeat.",
-    "mistake": "Writes 3 for 30: reads the tens digit, not the units digit."
    }
   }
  ]

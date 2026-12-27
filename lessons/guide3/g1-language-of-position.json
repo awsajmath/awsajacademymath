@@ -192,6 +192,15 @@
   },
   {
    "n": 22,
+   "say": "Between means in the middle of 2 things.",
+   "ask": "What is on each side of the ball?",
+   "look_for": {
+    "right": "book and can",
+    "mistake": "Circles the ball as one of the 2 words."
+   }
+  },
+  {
+   "n": 23,
    "say": "Look at where the cat is and where the table is.",
    "ask": "Is the cat lower than the table?",
    "look_for": {
@@ -200,7 +209,7 @@
    }
   },
   {
-   "n": 23,
+   "n": 24,
    "say": "Your right hand is the hand that does not make an L.",
    "ask": "Which box is to the right of the car?",
    "look_for": {
@@ -209,21 +218,12 @@
    }
   },
   {
-   "n": 24,
+   "n": 25,
    "say": "Between means one thing on each side.",
    "ask": "What is on the left? What is on the right?",
    "look_for": {
     "right": "The ball is between the cat and the car · The car is between the ball and the apple · The ball is between the cat and the apple. The car is between the cat and the apple too.",
     "mistake": "Picks the cat or the apple for the middle. They are at the ends."
-   }
-  },
-  {
-   "n": 25,
-   "say": "Between means in the middle of 2 things.",
-   "ask": "What is on each side of the ball?",
-   "look_for": {
-    "right": "book and can",
-    "mistake": "Circles the ball as one of the 2 words."
    }
   }
  ]

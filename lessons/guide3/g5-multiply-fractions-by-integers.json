@@ -174,24 +174,6 @@
   },
   {
    "n": 20,
-   "say": "Multiply the 2 and the 2/3.",
-   "ask": "What is 2 2/3 × 2?",
-   "look_for": {
-    "right": "2 × 2 = 4; 2/3 × 2 = 4/3 = 1 1/3; 2 2/3 × 2 = 5 1/3",
-    "mistake": "Writes 4 2/3: multiplies the 2 but not the 2/3."
-   }
-  },
-  {
-   "n": 21,
-   "say": "The cat eats 4 1/2 cans each week.",
-   "ask": "How many cans in 6 weeks?",
-   "look_for": {
-    "right": "4 × 6 = 24; 1/2 × 6 = 3; 24 + 3 = 27 cans",
-    "mistake": "Writing 24 1/2 by not multiplying the half."
-   }
-  },
-  {
-   "n": 22,
    "say": "Use the bars.",
    "ask": "What is 6/5 as a mixed number?",
    "look_for": {
@@ -200,12 +182,30 @@
    }
   },
   {
-   "n": 23,
+   "n": 21,
    "say": "Multiply the numerator only.",
    "ask": "What is 4 × 2/9?",
    "look_for": {
     "right": "8/9",
     "mistake": "Writes 8/36: multiplies the denominator by 4 as well as the numerator."
+   }
+  },
+  {
+   "n": 22,
+   "say": "Multiply the 2 and the 2/3.",
+   "ask": "What is 2 2/3 × 2?",
+   "look_for": {
+    "right": "2 × 2 = 4; 2/3 × 2 = 4/3 = 1 1/3; 2 2/3 × 2 = 5 1/3",
+    "mistake": "Writes 4 2/3: multiplies the 2 but not the 2/3."
+   }
+  },
+  {
+   "n": 23,
+   "say": "The cat eats 4 1/2 cans each week.",
+   "ask": "How many cans in 6 weeks?",
+   "look_for": {
+    "right": "4 × 6 = 24; 1/2 × 6 = 3; 24 + 3 = 27 cans",
+    "mistake": "Writing 24 1/2 by not multiplying the half."
    }
   },
   {

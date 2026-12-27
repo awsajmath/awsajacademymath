@@ -192,20 +192,20 @@
   },
   {
    "n": 22,
-   "say": "Lulwa says XI + IX = XX.",
-   "ask": "Is Lulwa correct?",
-   "look_for": {
-    "right": "Yes: XI = 11, IX = 9, and 11 + 9 = 20 = XX.",
-    "mistake": "Says no: reads IX as 11."
-   }
-  },
-  {
-   "n": 23,
    "say": "Add the letters from left to right.",
    "ask": "What is XVIII?",
    "look_for": {
     "right": "71 · 18",
     "mistake": "Writes 16 for XVIII: counts only one I."
+   }
+  },
+  {
+   "n": 23,
+   "say": "Lulwa says XI + IX = XX.",
+   "ask": "Is Lulwa correct?",
+   "look_for": {
+    "right": "Yes: XI = 11, IX = 9, and 11 + 9 = 20 = XX.",
+    "mistake": "Says no: reads IX as 11."
    }
   },
   {

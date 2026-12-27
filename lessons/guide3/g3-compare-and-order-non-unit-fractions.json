@@ -210,20 +210,20 @@
   },
   {
    "n": 24,
-   "say": "The missing fraction is between 2/9 and 6/9.",
-   "ask": "Is 8/9 less than 6/9?",
-   "look_for": {
-    "right": "4 or 5",
-    "mistake": "Circles 1: forgets the fraction must be more than 2/9."
-   }
-  },
-  {
-   "n": 25,
    "say": "Both fractions have 4 parts.",
    "ask": "Which parts are bigger, fifths or sevenths?",
    "look_for": {
     "right": "4/5: fifths are bigger parts than sevenths",
     "mistake": "Picks 4/7 because 7 is greater than 5."
+   }
+  },
+  {
+   "n": 25,
+   "say": "The missing fraction is between 2/9 and 6/9.",
+   "ask": "Is 8/9 less than 6/9?",
+   "look_for": {
+    "right": "4 or 5",
+    "mistake": "Circles 1: forgets the fraction must be more than 2/9."
    }
   }
  ]

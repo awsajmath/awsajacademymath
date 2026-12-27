@@ -192,6 +192,15 @@
   },
   {
    "n": 22,
+   "say": "Add the digits of 261.",
+   "ask": "What is 2 + 6 + 1?",
+   "look_for": {
+    "right": "a) Yes: 2 + 6 + 1 = 9 (261 = 9 × 29)",
+    "mistake": "Choosing c): thinks odd numbers cannot divide by 9."
+   }
+  },
+  {
+   "n": 23,
    "say": "Divide a few numbers from the 3 times table by 6 to check.",
    "ask": "Is 9 divisible by 6?",
    "look_for": {
@@ -200,21 +209,12 @@
    }
   },
   {
-   "n": 23,
+   "n": 24,
    "say": "For 12, the number must pass the rule for 3 and the rule for 4.",
    "ask": "Is 69 divisible by 4?",
    "look_for": {
     "right": "48: ÷3 ✓, ÷4 ✓, ÷12 ✓. 69: ÷3 ✓, ÷4 ✗, ÷12 ✗.",
     "mistake": "Tick marks 69 for 12 because it divides by 3."
-   }
-  },
-  {
-   "n": 24,
-   "say": "Add the digits of 261.",
-   "ask": "What is 2 + 6 + 1?",
-   "look_for": {
-    "right": "a) Yes: 2 + 6 + 1 = 9 (261 = 9 × 29)",
-    "mistake": "Choosing c): thinks odd numbers cannot divide by 9."
    }
   },
   {

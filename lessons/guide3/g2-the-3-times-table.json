@@ -201,15 +201,6 @@
   },
   {
    "n": 23,
-   "say": "1 more group is 3 more.",
-   "ask": "How many more groups than 12 do you have?",
-   "look_for": {
-    "right": "13 × 3 = 36 + 3 = 39 · 15 × 3 = 36 + 9 = 45 · 20 × 3 = 36 + 24 = 60. Check: add 3 for each new group.",
-    "mistake": "Adds 1 for each new group: 36 + 1."
-   }
-  },
-  {
-   "n": 24,
    "say": "14 × 3 is 2 more groups of 3 than 12 × 3.",
    "ask": "What is 14 × 3?",
    "look_for": {
@@ -218,12 +209,21 @@
    }
   },
   {
-   "n": 25,
+   "n": 24,
    "say": "Count how many 3s make each number.",
    "ask": "What number times 3 makes 21?",
    "look_for": {
     "right": "7 · 8 · 12",
     "mistake": "Writes 18: takes 3 from 21 instead of counting the 3s."
+   }
+  },
+  {
+   "n": 25,
+   "say": "1 more group is 3 more.",
+   "ask": "How many more groups than 12 do you have?",
+   "look_for": {
+    "right": "13 × 3 = 36 + 3 = 39 · 15 × 3 = 36 + 9 = 45 · 20 × 3 = 36 + 24 = 60. Check: add 3 for each new group.",
+    "mistake": "Adds 1 for each new group: 36 + 1."
    }
   }
  ]

@@ -183,6 +183,15 @@
   },
   {
    "n": 21,
+   "say": "4 rows with 3 in each: 3 + 3 + 3 + 3.",
+   "ask": "How many squares are there?",
+   "look_for": {
+    "right": "4 rows of 3 · 12 squares",
+    "mistake": "Writes 3 rows of 4: counts the columns as rows."
+   }
+  },
+  {
+   "n": 22,
    "say": "Check that every square is the same size.",
    "ask": "Are these same-size squares?",
    "look_for": {
@@ -191,7 +200,7 @@
    }
   },
   {
-   "n": 22,
+   "n": 23,
    "say": "Draw 2 lines down to make 3 columns.",
    "ask": "How many squares are there?",
    "look_for": {
@@ -200,21 +209,12 @@
    }
   },
   {
-   "n": 23,
+   "n": 24,
    "say": "4 rows of 4: 4 + 4 + 4 + 4.",
    "ask": "Is Hamad right?",
    "look_for": {
     "right": "No: 4 + 4 + 4 + 4 = 16 squares",
     "mistake": "Circles Yes: adds 4 + 4, the rows and the squares in a row."
-   }
-  },
-  {
-   "n": 24,
-   "say": "4 rows with 3 in each: 3 + 3 + 3 + 3.",
-   "ask": "How many squares are there?",
-   "look_for": {
-    "right": "4 rows of 3 · 12 squares",
-    "mistake": "Writes 3 rows of 4: counts the columns as rows."
    }
   },
   {

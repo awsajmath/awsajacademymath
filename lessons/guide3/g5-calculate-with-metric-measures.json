@@ -165,24 +165,6 @@
   },
   {
    "n": 19,
-   "say": "The dolphin is 4 times as long as the fish.",
-   "ask": "How long is the dolphin in meters?",
-   "look_for": {
-    "right": "232 cm = 2.32 m.",
-    "mistake": "Writes 23.2 m: divides 232 by 10, not 100."
-   }
-  },
-  {
-   "n": 20,
-   "say": "Change to the same unit first.",
-   "ask": "Is 2 L + 600 mL equal to 602 mL?",
-   "look_for": {
-    "right": "True. False (2,600 mL). True.",
-    "mistake": "Circles True for 602 mL: adds 2 + 600 without changing 2 L to 2,000 mL."
-   }
-  },
-  {
-   "n": 21,
    "say": "Answer in mL.",
    "ask": "How much water is that in mL?",
    "look_for": {
@@ -191,12 +173,30 @@
    }
   },
   {
-   "n": 22,
+   "n": 20,
    "say": "Sara swims 8 lengths of 25 m.",
    "ask": "What is 8 × 25?",
    "look_for": {
     "right": "8 × 25 = 200 m.",
     "mistake": "Writes 33 m: adds 25 + 8 instead of multiplying."
+   }
+  },
+  {
+   "n": 21,
+   "say": "The dolphin is 4 times as long as the fish.",
+   "ask": "How long is the dolphin in meters?",
+   "look_for": {
+    "right": "232 cm = 2.32 m.",
+    "mistake": "Writes 23.2 m: divides 232 by 10, not 100."
+   }
+  },
+  {
+   "n": 22,
+   "say": "Change to the same unit first.",
+   "ask": "Is 2 L + 600 mL equal to 602 mL?",
+   "look_for": {
+    "right": "True. False (2,600 mL). True.",
+    "mistake": "Circles True for 602 mL: adds 2 + 600 without changing 2 L to 2,000 mL."
    }
   },
   {

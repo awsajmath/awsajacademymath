@@ -210,6 +210,15 @@
   },
   {
    "n": 24,
+   "say": "Some went away, but the whole at first is missing, so add.",
+   "ask": "What is 9 + 3?",
+   "look_for": {
+    "right": "? − 3 = 9 · ? = 12 cups",
+    "mistake": "Writes 6, taking away."
+   }
+  },
+  {
+   "n": 25,
    "say": "Sara added the 2 numbers, so let's check.",
    "ask": "Can a part be more than the whole?",
    "look_for": {
@@ -218,21 +227,12 @@
    }
   },
   {
-   "n": 25,
+   "n": 26,
    "say": "There is more than one right answer here.",
    "ask": "What is one part you could pick?",
    "look_for": {
     "right": "Parts that make 13, like 5 and 8",
     "mistake": "Writes 2 parts that do not make 13."
-   }
-  },
-  {
-   "n": 26,
-   "say": "Some went away, but the whole at first is missing, so add.",
-   "ask": "What is 9 + 3?",
-   "look_for": {
-    "right": "? − 3 = 9 · ? = 12 cups",
-    "mistake": "Writes 6, taking away."
    }
   }
  ]

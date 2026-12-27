@@ -183,15 +183,6 @@
   },
   {
    "n": 21,
-   "say": "Count the shaded parts.",
-   "ask": "How many parts are shaded?",
-   "look_for": {
-    "right": "False. 1 part is shaded: one fourth.",
-    "mistake": "Says True: counts the 3 parts that are not shaded."
-   }
-  },
-  {
-   "n": 22,
    "say": "Count the green cubes.",
    "ask": "How many cubes are green?",
    "look_for": {
@@ -200,12 +191,21 @@
    }
   },
   {
-   "n": 23,
+   "n": 22,
    "say": "Read all 4 answers first.",
    "ask": "Is all of it shaded?",
    "look_for": {
     "right": "d) one whole",
     "mistake": "Circles three fourths."
+   }
+  },
+  {
+   "n": 23,
+   "say": "Count the shaded parts.",
+   "ask": "How many parts are shaded?",
+   "look_for": {
+    "right": "False. 1 part is shaded: one fourth.",
+    "mistake": "Says True: counts the 3 parts that are not shaded."
    }
   },
   {
@@ -228,20 +228,20 @@
   },
   {
    "n": 26,
-   "say": "Look closely at each part of the shape.",
-   "ask": "Are the parts the same size?",
-   "look_for": {
-    "right": "equal",
-    "mistake": "Agrees with Ahmed: counts 3 shaded parts and does not check the sizes."
-   }
-  },
-  {
-   "n": 27,
    "say": "Count the parts that are not shaded.",
    "ask": "What is 4 − 3?",
    "look_for": {
     "right": "a) one fourth",
     "mistake": "Circles three fourths."
+   }
+  },
+  {
+   "n": 27,
+   "say": "Look closely at each part of the shape.",
+   "ask": "Are the parts the same size?",
+   "look_for": {
+    "right": "equal",
+    "mistake": "Agrees with Ahmed: counts 3 shaded parts and does not check the sizes."
    }
   },
   {
