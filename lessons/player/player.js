@@ -2557,6 +2557,7 @@
     }, window.innerWidth - 360, 60)],
     grid: ['▦ Grid paper', cfg => {
       const c = cfgOf(cfg), C = c ? clamp(int(c.cols, 0), 0, 40) : 0, R = c ? clamp(int(c.rows, 0), 0, 30) : 0;
+      if (!C && !R && c && window.AwsajTK && window.AwsajTK.wants('grid') && window.AwsajGapSteps && window.AwsajGapSteps.has('grid')) return window.AwsajTK.open('grid', c);   // the problem's row, with written steps: the tool
       if (!C && !R) { paper.className = paper.className === 'grid' ? '' : 'grid'; return; }   // no size: the whole-slide grid paper, on or off
       if (window.AwsajTK && window.AwsajTK.wants('grid')) return window.AwsajTK.open(c.k === 'areatiles' ? 'areatiles' : 'grid', c);   // the kit grid paper / area tiles (tk/grid.js)
       const cc = C || 10, rr = R || 10, sq = clamp(Math.floor(Math.min(64, 1300 / cc, 700 / rr)), 20, 64), sp = clamp(int(c.split, 0), 0, cc);
