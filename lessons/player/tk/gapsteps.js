@@ -28,5 +28,7 @@
   [...new Set([...MINE].map(k => TK.defs[k]).filter(Boolean))].forEach(def => { if (!def._wk) { K.tool(def); def._wk = 1; } const d0 = def.demo; def.demo = function (ctx, P) { return (bare(def, ctx.key) && plan(ctx, P)) || (d0 ? d0.call(this, ctx, P) : null) || plan(ctx, P); };
     // a button with no numbers of its own ({ k: 'partwhole' }) opens loaded all the same when its steps are here
     const f0 = def.fromScreen; def.fromScreen = () => { if (bare(def)) return { gap: 1 }; const c = f0 ? f0.call(def) : null; if (c) return c; try { const G = here(); return G && pick(G, def) ? { gap: 1 } : null; } catch (e) { return null; } }; });
+  // a tool the teacher opened while this file was still on its way: it opens again on the problem, now with its steps
+  try { const G = here(); if (G) TK.live().forEach(c => { if (!c.dplan && !c.stp && c.opts.problem == null && !c.opts.store && pick(G, c.def, c.key)) c.load(); }); } catch (e) { /* it opens with its steps the next time */ }
   window.AwsajGapSteps = { mark, here };
 })();

@@ -208,6 +208,21 @@ def save(S):
     with open(FILE, 'w', encoding='utf-8') as f: f.write('{"seen": ' + line(S['seen']) + ',\n"read": ' + line(S['read']) + '}\n')      # one line for each lesson: two people's runs merge
 
 
+HOW = """
+HOW TO FIX IT. The site is not published until this is 0. Each row above says: lesson or test | problem | copy | what is wrong | the slide | the copy.
+  1. Mend each copy so that it matches its slide:
+       steps         lessons/steps-write/<lesson>.json
+       guide, tools  the problem's note in lessons/<lesson>/index.html (guideProblems)
+       sheet, extra  lessons/<lesson>/sheet.html or extra.html, and print its PDF again
+       key           python3 lessons/_kit/add_keys.py
+       help          lessons/tests/help/<test>.json (build_assess_help.py)
+     A tools row also goes away when the tools are right and are played again:  node lessons/_kit/tool_check.js <lesson>
+  2. If the two are the same problem and only the words differ, say that you read them:
+       python3 lessons/_kit/check_copies.py --read LESSON PROBLEM COPY
+  3. Run it again. The last line must say "0 differ":
+       python3 lessons/_kit/check_copies.py
+  4. Commit your fix together with lessons/_kit/copies.json (and lessons/_kit/tool_check.json if you played tools), and push."""
+
 # what a slide's problem was at the last run: [words, answer, steps, guide, tools, tool check, paper and key]
 STEPS, GUIDE, TOOLS, PLAYED, PAPER = 2, 3, 4, 5, 6
 
@@ -266,7 +281,7 @@ def printed(a):
     if not os.path.exists(pdf): return [(slug, name, 'pdf', 'this page has no PDF', '', '')]
     tidy = lambda x: re.sub('[\u00ad\u200b\u2009\u202f]', '', x).lower()
     words = lambda x: tidy(H.unescape(re.sub(r'</?[a-zA-Z!][^>]*>', '\n', x)))
-    page = words(re.sub(r'(?s)<text\b[^>]*rotate\([^>]*>.*?</text>', ' ', h))                         # turned numbers (protractors) come out of a PDF in pieces
+    page = words(re.sub(r'(?s)<defs\b.*?</defs>|<text\b[^>]*rotate\([^>]*>.*?</text>', ' ', h))      # hidden answer marks; and turned numbers (protractors), which come out of a PDF in pieces
     paper = tidy(subprocess.run(['pdftotext', '-layout', pdf, '-'], capture_output=True, text=True, check=True).stdout)
     joined, whole = re.sub(r'\s+', '', paper), re.sub(r'\s+', '', words(h))
     gone = [w for w in sorted(set(re.findall(r'[a-z]{3,}|\d+', page))) if w not in joined]
@@ -332,6 +347,7 @@ def main(argv):
     print(f"copies: {len(F)} differ" + (' (' + ', '.join(f'{k} {c[k]}' for k in sorted(c)) + ')' if F else '') +
           f"; {sum(len(R[s][0]) for s in todo)} problems in {len(todo)} lessons and {n} test questions compared" +
           (f"; {new} problems are new or changed since the last run: run lessons/_kit/check_copies.py and commit copies.json" if check and new else ''))
+    if F and check: print(HOW)
     return 1 if F and check else 0
 
 
