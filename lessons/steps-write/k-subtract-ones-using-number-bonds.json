@@ -310,7 +310,7 @@
    "8 − 5",
    "= 3 · 18 − 5 = 13"
   ],
-  "answer": "8 − 5 = 3 · 18 − 5 = 13. The same 3 numbers go in both facts.",
+  "answer": "8 − 5 = 3 · 18 − 5 = 13. The ones are the same in both facts.",
   "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["8 − 5 = 3 · 18 − 5 = 13"]}]], "write": [{"k": "eq", "rows": ["8 − 5 = 3 · 18 − 5 = 13"]}, {"k": "eq", "rows": ["8 − 5 = 3 · 18 − 5 = 13"]}, {"k": "eq", "rows": ["8 − 5 = 3 · 18 − 5 = 13"]}, {"k": "eq", "rows": ["8 − 5 = 3 · 18 − 5 = 13"]}]}
  },
  "youdo-5": {

@@ -222,7 +222,7 @@
    "say": "Pick a small fact. Put 1 ten with the start.",
    "ask": "What stays the same in both facts?",
    "look_for": {
-    "right": "8 − 5 = 3 · 18 − 5 = 13. The same 3 numbers go in both facts.",
+    "right": "8 − 5 = 3 · 18 − 5 = 13. The ones are the same in both facts.",
     "mistake": "Changes the number we take away."
    }
   },

@@ -163,12 +163,17 @@
     const pick = (Q, down) => { const n = Q.length, z = Q.map(q => long(q, down)); if (Math.min(...z) < Math.max(...z) * .12) return null;      // a thin part is a line between a sample and its choices
       const i = at === 'l' || at === 't' ? 0 : at === 'r' || at === 'b' || at === 'z' ? n - 1 : at === 'm' ? (n % 2 ? (n - 1) / 2 : -1) : at; if (n < 2 || i == null || i < 0 || i >= n || (/[lr]/.test(at) && down) || (/[tb]/.test(at) && !down)) return null; return Q[i]; };
     // the parts that stand apart from each other, side by side or one under the other
-    const parts = down => { const [a, z] = down ? ['y', 'b'] : ['x', 'r'], o = []; D.filter(q => !(q.r - q.x > W * .9 && q.b - q.y > H * .9)).sort((q, s) => q[a] - s[a]).forEach(q => { const l = o[o.length - 1]; if (l && q[a] < l[z] + (down ? H : W) * .012) { l.x = Math.min(l.x, q.x); l.y = Math.min(l.y, q.y); l.r = Math.max(l.r, q.r); l.b = Math.max(l.b, q.b); } else o.push({ x: q.x, y: q.y, r: q.r, b: q.b }); }); return o; };
+    const parts = (down, Q = D) => { const [a, z] = down ? ['y', 'b'] : ['x', 'r'], o = []; Q.filter(q => !(q.r - q.x > W * .9 && q.b - q.y > H * .9)).sort((q, s) => q[a] - s[a]).forEach(q => { const l = o[o.length - 1]; if (l && q[a] < l[z] + (down ? H : W) * .012) { l.x = Math.min(l.x, q.x); l.y = Math.min(l.y, q.y); l.r = Math.max(l.r, q.r); l.b = Math.max(l.b, q.b); } else o.push({ x: q.x, y: q.y, r: q.r, b: q.b }); }); return o; };
     const L = T.filter(q => /^[A-F]$/.test(q.t)).sort((q, s) => q.x - s.x), names = new Set(L.map(q => q.t)), letter = /^[a-f]$/.test(core) && core.toUpperCase();
     let q = null;
     if (L.length > 1 && names.size === L.length) {
       const l = letter ? L.find(x => x.t === letter) : at != null && row(L) ? pick(L, false) : null; if (!l) return false;
-      const cards = D.filter(o => o.e.tagName === 'rect' && has(o, l) && L.filter(x => has(o, x)).length === 1).sort((o, s) => (s.r - s.x) - (o.r - o.x)), G = [parts(false), parts(true)].find(P => P.length === L.length && P.every(o => L.filter(x => has(o, x)).length === 1));
+      const cards = D.filter(o => o.e.tagName === 'rect' && has(o, l) && L.filter(x => has(o, x)).length === 1).sort((o, s) => (s.r - s.x) - (o.r - o.x)), one = P => P.length === L.length && P.every(o => L.filter(x => has(o, x)).length === 1);
+      // the choices in a row of their own under the question's picture ("What comes next?"): the ring stays off that picture
+      let under = null; const R = parts(true), at0 = R.findIndex(o => L.every(x => has(o, x))), big = o => o.r - o.x > W * .9 && o.b - o.y > H * .9;
+      for (let i = at0; i > 0 && !under; i--) { const Q = D.filter(o => o.y >= R[i].y - .5 && o.b <= R[at0].b + .5), P = parts(false, Q); if (!one(P) || !P.every(c => Q.some(o => o.e.tagName !== 'text' && has(c, o)))) continue;
+        if (parts(false, D.filter(o => o.b < R[i].y && !big(o))).length === L.length) break; under = P; }      // as many parts above as choices: they belong to the choices
+      const G = under || [parts(false), parts(true)].find(one);
       // a small letter in front of its card: the ring goes round both
       const next = x => D.filter(o => o.e.tagName === 'rect' && o.x > x.r - 2 && o.x - x.r < (x.b - x.y) * 2.2 && mid(x)[1] > o.y && mid(x)[1] < o.b && D.some(i => i !== o && has(o, i))).sort((o, s) => o.x - s.x)[0], F = L.map(next);
       const f = F.every(Boolean) && new Set(F).size === L.length && F[L.indexOf(l)];
@@ -179,8 +184,12 @@
       else if (at != null && !T.some(x => x.t === '?')) { const X = parts(false), Y = parts(true); q = X.length > 1 && Y.length > 1 ? null : pick(X, false) || pick(Y, true); }
     }
     if (!q) return false;
-    const k = 1 / (v.getScreenCTM().a * 1600 / (p.closest('section').getBoundingClientRect().width || 1600)), g = 9 * k, d = document.createElementNS(NS, 'g');
-    d.setAttribute('data-mg', 'pic'); d.setAttribute('pointer-events', 'none'); d.innerHTML = svgOf([['ring', q.x - g, q.y - g, q.r - q.x + 2 * g, q.b - q.y + 2 * g, 'r']], 1.3 * k);
+    const k = 1 / (v.getScreenCTM().a * 1600 / (p.closest('section').getBoundingClientRect().width || 1600)), g0 = 9 * k, d = document.createElementNS(NS, 'g');
+    // on a small picture a ring of the usual size lies over the numbers beside it: it comes closer and thinner until it is off them
+    const side = T.filter(o => o !== q && !has(q, o));      // the numbers and words that are not in the ring
+    const over = f => { const w = (9 + 5.9) * k * f, i = (9 - 3.3) * k * f; return side.some(o => { const h = (o.b - o.y) * .24, x = o.x, r = o.r, y = o.y + h, b = o.b - h; return x < q.r + w && r > q.x - w && y < q.b + w && b > q.y - w && !(x > q.x - i && r < q.r + i && y > q.y - i && b < q.b + i); }); };
+    let f = 1; while (f > .25 && over(f)) f = Math.max(.25, f * .8); const g = g0 * f;
+    d.setAttribute('data-mg', 'pic'); d.setAttribute('pointer-events', 'none'); d.innerHTML = svgOf([['ring', q.x - g, q.y - g, q.r - q.x + 2 * g, q.b - q.y + 2 * g, 'r']], 1.3 * k * f);
     v.setAttribute('data-mg-over', JSON.stringify([v.getAttribute('style'), v.getAttribute('viewBox')])); v.style.overflow = 'visible'; v.appendChild(d); return true;
   }
   function clear(root) {

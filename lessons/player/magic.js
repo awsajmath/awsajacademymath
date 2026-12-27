@@ -1009,13 +1009,19 @@
     });
   }
   const WHITE = /^(white|#fff|#ffffff)$/i;
+  // a cell with no color and no edge that lies under a filled box drawn after it (the rows of a picture graph): a number written there
+  // cannot be seen, so it is not an answer box
+  const hidden = c => { if (c.getAttribute('fill-opacity') !== '0' || (c.getAttribute('stroke') || 'none') !== 'none' || c.tagName.toLowerCase() !== 'rect') return false;
+    const n = (e, a) => +e.getAttribute(a) || 0, x = n(c, 'x') + n(c, 'width') / 2, y = n(c, 'y') + n(c, 'height') / 2;
+    for (let e = c.nextElementSibling; e; e = e.nextElementSibling) if (e.tagName.toLowerCase() === 'rect' && !e.dataset.mg && !/^(none|transparent)$/i.test(e.getAttribute('fill') || '') && e.getAttribute('fill-opacity') !== '0' && x > n(e, 'x') && x < n(e, 'x') + n(e, 'width') && y > n(e, 'y') && y < n(e, 'y') + n(e, 'height')) return true;
+    return false; };
   function svgCells(svg, line) {                   // write-in cells of a picture students write on (number tracks, part-whole)
     // several pictures joined into one (render_html.py join_svgs): each one keeps its own cells
     if (svg.hasAttribute('data-pics')) return [...svg.children].flatMap(c => c.tagName.toLowerCase() === 'svg' ? svgCells(c, line) : []);
     const marked = !!svg.querySelector('[data-cell="1"]');
     if (!line && !marked && !svg.hasAttribute('data-write')) return [];
     const cells = [...svg.querySelectorAll('rect, circle')].filter(c => {
-      if (inDefs(c) || c.dataset.mg) return false;
+      if (inDefs(c) || c.dataset.mg || hidden(c)) return false;
       const dc = c.getAttribute('data-cell'); if (line ? dc !== '0' : dc === '0' || (marked && dc !== '1')) return false;   // line: the boxes of a number sentence drawn beside the picture
       if (!marked) {
         if (!WHITE.test(c.getAttribute('fill') || '') || !c.hasAttribute('stroke')) return false;

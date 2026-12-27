@@ -442,7 +442,7 @@
    "A bed is about 6 feet long."
   ],
   "answer": "7 inches. 6 feet.",
-  "keep": [{"k": "own", "marks": [["ring", 340, 88, 34, 38, "r"]]}, [{"k": "bar", "rows": [{"parts": [[6, "", "r"]], "lab": "6 cm"}, {"parts": [[15, "", "g"]], "lab": "6 inches"}]}, {"k": "gk", "p": [["opt", [["6 cm", "dim"], ["6 inches", "dim"], "6 feet", "6 meters"], {"per": 4}]]}], [{"k": "bar", "rows": [{"parts": [[6, "", "r"]], "lab": "6 cm"}, {"parts": [[15, "", "g"]], "lab": "6 inches"}, {"parts": [[183, "", "b"]], "lab": "6 feet"}, {"parts": [[600, "", "y"]], "lab": "6 meters"}]}, {"k": "gk", "p": [["opt", [["6 cm", "dim"], ["6 inches", "dim"], "6 feet", ["6 meters", "dim"]], {"per": 4}]]}], [{"k": "own", "marks": [["ring", 340, 88, 34, 38, "r"]]}, {"k": "gk", "p": [["opt", [["6 cm", "dim"], ["6 inches", "dim"], "6 feet", ["6 meters", "dim"]], {"per": 4}]]}]],
+  "keep": [{"k": "own", "marks": [["ring", 341.5, 98, 21, 24.5, "r"]]}, [{"k": "bar", "rows": [{"parts": [[6, "", "r"]], "lab": "6 cm"}, {"parts": [[15, "", "g"]], "lab": "6 inches"}]}, {"k": "gk", "p": [["opt", [["6 cm", "dim"], ["6 inches", "dim"], "6 feet", "6 meters"], {"per": 4}]]}], [{"k": "bar", "rows": [{"parts": [[6, "", "r"]], "lab": "6 cm"}, {"parts": [[15, "", "g"]], "lab": "6 inches"}, {"parts": [[183, "", "b"]], "lab": "6 feet"}, {"parts": [[600, "", "y"]], "lab": "6 meters"}]}, {"k": "gk", "p": [["opt", [["6 cm", "dim"], ["6 inches", "dim"], "6 feet", ["6 meters", "dim"]], {"per": 4}]]}], [{"k": "own", "marks": [["ring", 341.5, 98, 21, 24.5, "r"]]}, {"k": "gk", "p": [["opt", [["6 cm", "dim"], ["6 inches", "dim"], "6 feet", ["6 meters", "dim"]], {"per": 4}]]}]],
   "pic": {"first": true, "see": []}
  },
  "youdo-9": {
