@@ -504,6 +504,6 @@
    "and both sides match."
   ],
   "answer": "The rectangle has 4 sides, and both sides match. Check: fold on the red line. Both sides match.",
-  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, {"k": "own", "marks": [["path", "M58 64L58 214L258 214L258 64", "b"], ["path", "M432 64L532 64L582 214L382 214z", "b"]]}]}
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own", "marks": [["t", 133.1, 37.7, "1", "k", 30], ["t", 81.6, 37.7, "2", "k", 30], ["t", 182.8, 37.7, "1", "k", 30], ["t", 232.6, 37.7, "2", "k", 30]]}, {"k": "own", "marks": [["line", 56.8, 62.6, 56.8, 213.5, "o"], ["line", 257.4, 62.6, 257.4, 213.5, "o"]]}, {"k": "own", "marks": [["path", "M58 64L58 214L258 214L258 64", "b"]]}, {"k": "own", "marks": [["path", "M58 64L58 214L258 214L258 64", "b"], ["path", "M432 64L532 64L582 214L382 214z", "b"]]}]}
  }
 }

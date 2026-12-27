@@ -422,7 +422,7 @@
    "are the same shape."
   ],
   "answer": "The ball and the orange are the same shape. Ball and orange, box and number cube, or can and drum.",
-  "pic": {"first": true, "see": [], "write": [{"k": "own"}, {"k": "own"}, {"k": "own", "marks": [["ring", 40, 14, 140, 140, "r"], ["ring", 40, 166, 140, 134, "r"]]}]}
+  "pic": {"first": true, "see": [], "write": [{"k": "own", "marks": [["ring", 40, 14, 140, 140, "r"]]}, {"k": "own", "marks": [["ring", 40, 14, 140, 140, "r"], ["ring", 40, 166, 140, 134, "r"]]}, {"k": "own", "marks": [["ring", 40, 14, 140, 140, "r"], ["ring", 40, 166, 140, 134, "r"]]}]}
  },
  "youdo-4": {
   "asks": {"n": 4, "2": "Which thing here has circle ends?"},

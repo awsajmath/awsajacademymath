@@ -369,7 +369,7 @@
    "red 45 cm blue 30 cm"
   ],
   "answer": "Red 45 cm blue 30 cm · red 60 cm blue 45 cm · red 27 cm blue 12 cm. Check: red − blue = 15 cm.",
-  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["red ? cm blue 30 cm"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["red ? cm blue 30 cm"]}], [{"k": "own"}, {"k": "eq", "rows": ["red ? cm blue 30 cm"]}], {"k": "own"}, [{"k": "own", "marks": [["t", 278.0, 78.0, 30, "b", 32], ["t", 365.0, 168.0, 45, "r", 32]]}, {"k": "eq", "rows": ["red 45 cm blue 30 cm", "red 60 cm blue 45 cm", "red 27 cm blue 12 cm"]}]]}
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["red ? cm blue 30 cm"]}]]], "write": [[{"k": "own", "marks": [["t", 278.0, 78.0, 30, "b", 32]]}, {"k": "eq", "rows": ["red ? cm blue 30 cm"]}], [{"k": "own", "marks": [["t", 278.0, 78.0, 30, "b", 32], ["ring", 452.7, 53.3, 179.3, 60.4]]}, {"k": "eq", "rows": ["red ? cm blue 30 cm"]}], [{"k": "own", "marks": [["t", 278.0, 78.0, 30, "b", 32], ["t", 365.0, 168.0, 45, "r", 32]]}, {"k": "eq", "rows": ["red ? cm blue 30 cm"]}], [{"k": "own", "marks": [["t", 278.0, 78.0, 30, "b", 32], ["t", 365.0, 168.0, 45, "r", 32]]}, {"k": "eq", "rows": ["red 45 cm blue 30 cm", "red 60 cm blue 45 cm", "red 27 cm blue 12 cm"]}]]}
  },
  "ido-1": {
   "goal": "We find: how long the blue rope is.",

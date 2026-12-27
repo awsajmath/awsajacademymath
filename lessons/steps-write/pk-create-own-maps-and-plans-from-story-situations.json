@@ -416,7 +416,7 @@
    "There are 2 ways to the house."
   ],
   "answer": "There are 2 ways to the house. Both lines start at the child and end at the house.",
-  "pic": {"first": true, "see": [], "write": [{"k": "own"}, {"k": "own"}, {"k": "own", "marks": [["path", "M108 120C200 30 420 20 498 118", "r"], ["path", "M108 180C200 270 420 280 498 180", "b"]]}]}
+  "pic": {"first": true, "see": [], "write": [{"k": "own", "marks": [["path", "M108 120C200 30 420 20 498 118", "r"]]}, {"k": "own", "marks": [["path", "M108 120C200 30 420 20 498 118", "r"], ["path", "M108 180C200 270 420 280 498 180", "b"]]}, {"k": "own", "marks": [["path", "M108 120C200 30 420 20 498 118", "r"], ["path", "M108 180C200 270 420 280 498 180", "b"]]}]}
  },
  "youdo-4": {
   "asks": {"n": 4, "3": "What do I pass first, next, last?"},
