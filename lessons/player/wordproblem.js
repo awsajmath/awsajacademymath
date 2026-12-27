@@ -29,7 +29,7 @@
 .wp-b svg{width:28px;height:28px;fill:currentColor;flex:none}
 .wp-b.on{background:#F6C96A;border-color:#1A1614;color:#1A1614}
 .wp-b:focus-visible{outline:4px solid #1A1614;outline-offset:2px}
-.wp-b[hidden],.wp-s,.wp-short .wp-l,.bar.wp-tight>small{display:none}
+.wp-b[hidden],.wp-bs[hidden],.wp-s,.wp-short .wp-l,.bar.wp-tight>small{display:none}
 .wp-b i{font-style:normal}
 .wp-short .wp-s{display:inline}
 .bar.wp-short>.wp-bs{margin-left:14px;gap:8px}.bar.wp-short .wp-b{padding:0 11px;gap:6px}
@@ -128,7 +128,7 @@
 
   /* ---- the buttons ---- */
   function tap(b) {
-    const t = b.dataset.t, r = D[t]; if (!r) return;
+    const t = b.dataset.t, r = D[t]; if (!t || (!r && b.dataset.wp !== 'en')) return;
     if (b.dataset.wp === 'en') { if (b === onB) stop(); else english(t, b); return; }
     const open = b.getAttribute('aria-pressed') === 'true'; stop(); hide(); if (open) return;
     b.setAttribute('aria-pressed', 'true');
@@ -146,10 +146,20 @@
   }
   // the problem's English in the data; the words this file or the menus added don't count
   function wordsOf(p) { const c = p.cloneNode(true); c.querySelectorAll('.wp-ar,svg,style,script,.pm').forEach(x => x.remove()); return K[bare(c.textContent)] || ''; }
+  // new numbers in the slide (Easier, Same, Harder): the voice reads the new words, and the saved Arabic goes away until the
+  // lesson's own problem is back. A fraction's two numbers run together in the page's words, so there the English goes away too
+  function same(d, p) {
+    const [en, ar] = d.children, t = wordsOf(p), own = !!D[t]; let now = t;
+    if (!own) { const c = p.cloneNode(true); c.querySelectorAll('.wp-ar,svg,style,script,.pm').forEach(x => x.remove()); now = c.querySelector('.sfrac,.frac') ? '' : c.textContent.replace(/★/g, ' ').replace(/\s+/g, ' ').trim(); }
+    if (en.dataset.t === now && d._own === own) return;
+    if (d._own === undefined && own) { d._own = own; return; }
+    if (d.contains(onB) || (shown && d.contains(shown.b))) { stop(); hide(); }
+    d._own = own; en.dataset.t = now; if (own) ar.dataset.t = now; ar.hidden = !own; en.hidden = !now || !voice(); d.hidden = !own && !now;
+  }
   function slides() {
     stage.querySelectorAll('section').forEach(s => {
-      if (s.querySelector('.wp-bs')) return;
-      const ps = s.querySelectorAll('.prompt'); if (ps.length !== 1) return;
+      const ps = s.querySelectorAll('.prompt'), have = s.querySelector('.wp-bs'); if (have) { if (ps.length === 1) same(have, ps[0]); return; }
+      if (ps.length !== 1) return;
       const t = wordsOf(ps[0]); const bar = s.querySelector(':scope > .bar'), nm = bar && bar.querySelector(':scope > span'); if (D[t] && nm) nm.after(pair(t));
     });
   }
@@ -177,7 +187,7 @@
   ['pointerdown', 'pointerup', 'mousedown', 'mouseup', 'touchstart', 'touchend', 'dblclick'].forEach(t => window.addEventListener(t, e => { if (mine(e)) e.stopPropagation(); }, { capture: true, passive: true }));
   window.addEventListener('click', e => { const b = mine(e); if (!b) return; e.stopPropagation(); e.preventDefault(); if (b.classList.contains('wp-x')) { stop(); hide(); } else tap(b); }, true);
   window.addEventListener('keydown', e => { if (mine(e) && (e.key === ' ' || e.key === 'Enter')) e.stopPropagation(); }, true);
-  const enOn = () => { const no = !voice(); document.querySelectorAll('.wp-b[data-wp="en"]').forEach(b => { b.hidden = no; }); };
+  const enOn = () => { const no = !voice(); document.querySelectorAll('.wp-b[data-wp="en"]').forEach(b => { b.hidden = no || !b.dataset.t; }); };
   if (synth && synth.addEventListener) synth.addEventListener('voiceschanged', enOn);
   window.addEventListener('pagehide', stop); window.addEventListener('resize', () => { if (pdf) page(); });
 

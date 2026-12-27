@@ -366,20 +366,23 @@
       const z = neat(v); return z ? fmt(z) : ''; };
     const step = f => { const T = all(); T.filter(t => t.s === '?').forEach(q => { if (q.e.textContent.trim() === '?') f(q, rowOf(all(), q), T); }); };
     // 1 a number sentence: as the last step says it, else worked out ("2 × 4 = ?")
-    // a ? that is the top or the bottom of a fraction ("1/3 = ?/6"): the other part of a fraction is the number on the far side of its line
+    // a ? that is the top or the bottom of a fraction ("1/3 = ?/6"): the sentence is read with its fractions whole and worked out as
+    // fractions. The top numbers alone ("1 = ?") are never a sum. Filled only when the step says that number too
     const BAR = [...host.querySelectorAll('svg line, svg rect, svg path')].map(e => e.getBoundingClientRect()).filter(r => r.width > 6 && r.height < 6);
-    const partner = (o, T) => { const L = BAR.find(r => r.left <= o.x + 1 && r.right >= o.x - 1 && r.width < Math.max(o.w, o.h) * 3.2 && Math.abs(r.top + r.height / 2 - o.y) < o.h * 1.35); if (!L) return null; const y = L.top + L.height / 2;
-      return T.filter(t => t.e !== o.e && Math.abs(t.x - o.x) < Math.max(o.w, t.w, 8) * .8 && (t.y - y) * (o.y - y) < 0 && Math.abs(t.y - y) < o.h * 1.35).sort((a, b) => Math.abs(a.y - y) - Math.abs(b.y - y))[0] || null; };
-    // 1/5 + ?/5 = 3/5: with one bottom number everywhere the top numbers alone are a true sum
-    const sameBottoms = (me, row) => { const T = all(), B = row.filter(o => o.e === me.e || /^\d[\d,]*$/.test(o.s)).map(o => (partner(o, T) || {}).s); return B.length > 1 && B.every(x => x && x === B[0] && /^\d+$/.test(x)); };
-    // [true: it is part of a fraction, the number that makes the two fractions equal or '']
-    const inFrac = (me, row) => {
-      const T = all(), p = partner(me, T); if (!p) return [false, ''];
-      const i = row.indexOf(me), d = [1, -1].find(d => (row[i + d] || {}).s === '=' && /^\d+$/.test((row[i + 2 * d] || {}).s || '')); if (!d) return [true, ''];
-      const k = row[i + 2 * d], r = partner(k, T), sum = o => o && /^[+−×÷-]$/.test(o.s); if (!r || !/^\d+$/.test(r.s) || !/^\d+$/.test(p.s) || sum(row[i - d]) || sum(row[i + 3 * d])) return [true, ''];
-      const v = k.s * p.s / r.s; return [true, Number.isInteger(v) ? String(v) : ''];
+    const barOf = o => BAR.find(r => r.left <= o.x + 1 && r.right >= o.x - 1 && r.width < Math.max(o.w, o.h) * 3.2 && Math.abs(r.top + r.height / 2 - o.y) < o.h * 1.35);
+    const inFrac = me => {     // null: not in a fraction; '': in one, and it stays; else the number
+      const T = all(), pair = o => { const L = barOf(o); if (!L) return null; const y = L.top + L.height / 2, p = T.filter(t => t.e !== o.e && t.x > L.left - 2 && t.x < L.right + 2 && (t.y - y) * (o.y - y) < 0 && Math.abs(t.y - y) < o.h * 1.35).sort((a, b) => Math.abs(a.y - y) - Math.abs(b.y - y))[0]; return p ? { n: o.y < y ? o : p, d: o.y < y ? p : o, y, l: L.left, r: L.right } : null; };
+      const F0 = pair(me); if (!F0) return null; const seen = new Set(), G = [];
+      T.filter(t => Math.abs(t.y - F0.y) < me.h * 1.5).sort((a, b) => a.x - b.x).forEach(t => { if (seen.has(t.e)) return; const p = /^[\d?]+$/.test(t.s) && pair(t); if (p && Math.abs(p.y - F0.y) < 4) { seen.add(p.n.e); seen.add(p.d.e); G.push({ f: 1, n: p.n.s, d: p.d.s, l: Math.min(p.l, p.n.l, p.d.l), r: Math.max(p.r, p.n.r, p.d.r), me: p.n.e === me.e || p.d.e === me.e }); } else if (Math.abs(t.y - F0.y) < me.h * .7) { seen.add(t.e); G.push({ s: t.s.replace(/-/g, '−'), l: t.l, r: t.r }); } });
+      let a = G.findIndex(g => g.me), b = a; if (a < 0) return ''; while (a > 0 && G[a].l - G[a - 1].r < me.h * 2.6) a--; while (b < G.length - 1 && G[b + 1].l - G[b].r < me.h * 2.6) b++;
+      const R = G.slice(a, b + 1), k = R.findIndex(g => g.s === '='); if (k < 1 || R.filter(g => g.s === '=').length !== 1) return '';
+      const sides = [R.slice(0, k), R.slice(k + 1)], Z = sides.find(z => z.some(g => g.me)), O = sides.find(z => z !== Z);
+      const val = z => { let N = 0, D = 1, sg = 1, need = true; for (let i = 0; i < z.length; i++) { const g = z[i]; if (/^[+−]$/.test(g.s || '')) { if (need) return null; sg = g.s === '+' ? 1 : -1; need = true; continue; } const n = g.f ? +g.n : +String(g.s).replace(/,/g, ''), d = g.f ? +g.d : 1; if (!Number.isInteger(n) || !(d > 0) || (!need && !(g.f && !z[i - 1].f && /^\d/.test(z[i - 1].s || '')))) return null; N = N * d + sg * n * D; D *= d; need = false; } return need ? null : [N, D]; };
+      const o = val(O), m = Z.find(g => g.me), i = Z.indexOf(m), top = m.n === '?', p = +(top ? m.d : m.n); if (!o || !Number.isInteger(p) || (m.n === '?' && m.d === '?')) return '';
+      const rest = Z.filter(g => !g.me); let N = o[0], D = o[1]; if (rest.length) { const w = i && /^\d+$/.test(Z[i - 1].s || '') && !Z[i - 1].f, sg = !i || w ? '+' : Z[i - 1].s, z = val(Z.map(g => g.me ? { f: 1, n: '0', d: '1' } : g)); if (!z || sg !== '+') return ''; N = N * z[1] - z[0] * D; D *= z[1]; }
+      const v = top ? N * p / D : p * D / N; return Number.isInteger(v) && v > 0 && new RegExp('(?<!\\d)' + v + '(?!\\d)').test(S) ? String(v) : '';
     };
-    step((q, row0) => { const row = row0.map(o => o.e === q.e ? Object.assign(o, { q: 1 }) : o), me = row.find(o => o.q); if (!me) return; { const F = inFrac(me, row); if (F[1]) { put(q, F[1], 'fraction'); return; } if (F[0] && !sameBottoms(me, row)) return; } const run = runOf(row, me, me.h * 2.6); if (run.some(o => o.h < me.h * .72)) return; let s = run.map(o => o.q ? '¿' : o.s).join('').replace(/\s+/g, '').replace(/-/g, '−');
+    step((q, row0) => { const row = row0.map(o => o.e === q.e ? Object.assign(o, { q: 1 }) : o), me = row.find(o => o.q); if (!me) return; { const F = inFrac(me); if (F !== null) { if (F) put(q, F, 'fraction'); return; } } const run = runOf(row, me, me.h * 2.6); if (run.some(o => o.h < me.h * .72)) return; let s = run.map(o => o.q ? '¿' : o.s).join('').replace(/\s+/g, '').replace(/-/g, '−');
       const eq = s.split(/[;:]/).find(x => x.includes('¿')); if (!eq || !/=/.test(eq) || (eq.match(/=/g) || []).length !== 1 || /\?/.test(eq) || !/\d/.test(eq)) return;
       const v = solve(eq); if (v) put(q, v, 'sum'); });
     // the whole sentence is one piece of text ("9 − 2 = ?")

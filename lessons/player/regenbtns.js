@@ -198,7 +198,21 @@
     if (P.nav.mode() === 'slides' && P.openGen) { P.openGen(card, title, tools); afterShow(card, () => { P.fitPop(); sizeCluster(tools); }); }
     else { overlay(card, title, tools); sizeCluster(tools); }
   }
+  // while the big view shows a new problem, the Guide and the Support tab step aside: their words and answers are for the slide's own
+  // problem ("Nothing ever shows the old numbers"). They are back as soon as the view closes
+  function guideAside() {
+    const on = [...document.querySelectorAll('#ydpop .rgv, #rgpop .rgv')].some(c => c._rg && !c.closest('[hidden]'));
+    [['guide', 'guideBody'], ['apSupport', null]].forEach(([id, body]) => {
+      const g = document.getElementById(id); if (!g) return; const at = body ? document.getElementById(body) : g.querySelector(':scope > .doc'); if (!at) return;
+      let n = g.querySelector(':scope > .rg-aside');
+      if (on && !n) { n = document.createElement('div'); n.className = 'rg-aside'; n.innerHTML = '<b>New numbers on the board.</b> Press Show answer to see the answer. Close the new problem to see these notes again.'; at.before(n); }
+      if (n && !on) n.remove();
+      g.classList.toggle('rg-new', on);
+    });
+  }
+  new MutationObserver(guideAside).observe(document.body, { attributes: true, attributeFilter: ['class'] });
   function afterShow(card, refit) {
+    guideAside();
     const go = () => { try { window.AwsajRegenView.fit(card); } catch (e) { } refit(); };
     go(); requestAnimationFrame(go);
     if (document.fonts && document.fonts.ready) document.fonts.ready.then(go);

@@ -1496,21 +1496,22 @@
     push(ctx, () => np.isConnected, () => n.remove(), () => { if (!n.isConnected) np.insertBefore(n, nx && nx.parentNode === np ? nx : null); });
     return true;
   }
-  // a Regenerate card (regenbtns.js, in the pop-up over the slides or the PDF view): its own key, drawn by regenview.js
+  // a Regenerate card (regenbtns.js, in the pop-up over the slides or the PDF view): its own key, drawn by regenview.js in place of the
+  // problem (Show answer, or a tap with Magic answer). The key's line for the teacher ("Common mistake: ...") stays off the board
+  const rgCard = () => [...document.querySelectorAll('#ydpop .rgv, #rgpop .rgv')].find(c => c._rg && !c.closest('[hidden]')) || null;
+  const rgOn = card => !!card._rgq;
   function regenAnswerAt(ctx, card) {
     const V = window.AwsajRegenView, pr = card._rg, body = card.querySelector('.rg-body');
     if (!V || !pr || !body) return false;
-    const on = [...body.querySelectorAll('[data-mg-on], .mg-circ')];
-    if (on.length) { on.forEach(x => { if (x.hasAttribute('data-mg-on')) hideSlot(x); x.classList.remove('mg-circ'); }); return true; }
-    let k; try { k = document.createElement('div'); k.innerHTML = V.problemHTML(pr, { key: true, scale: 1, avail: 760 }); } catch (e) { return false; }
-    const a = [...body.querySelectorAll('*')], b = [...k.querySelectorAll('*')];
-    if (a.length !== b.length) return false;
-    let n = 0;
-    b.forEach((e, i) => {
-      if (e.matches('.rg-dc') && e.textContent.trim() && !a[i].textContent.trim()) { showSlot(a[i], e.textContent.trim()); n++; }
-      else if (e.matches('.rg-ch.right, .rg-ci.key')) { a[i].classList.add('mg-circ'); n++; }
-    });
-    if (!n) toast('The answer: ' + (pr.answer != null ? pr.answer : ''));
+    if (rgOn(card)) { body.replaceChildren(...card._rgq); card._rgq = null; }
+    else {
+      let k; try { k = document.createElement('div'); k.innerHTML = V.problemHTML(pr, { key: true, scale: 1, avail: 760 }); } catch (e) { return false; }
+      k.querySelectorAll('.rg-keynote').forEach(x => { if (/^(?:Key|Common mistake):/.test(x.textContent.trim())) x.remove(); });
+      const plain = document.createElement('div'); plain.innerHTML = V.problemHTML(pr, { scale: 1, avail: 760 });
+      if (plain.innerHTML === k.innerHTML && pr.answer != null) { const n = document.createElement('div'); n.className = 'mg-note'; n.textContent = 'Answer: ' + pr.answer; k.appendChild(n); }      // nothing in the problem shows its answer
+      card._rgq = [...body.childNodes]; body.replaceChildren(...k.childNodes);
+    }
+    try { V.fit(card); const P = window.AwsajPlayer; if (P && P.fitPop && card.closest('#ydpop')) P.fitPop(); } catch (e) { }
     return true;
   }
   function answerAt(ctx) {
@@ -1651,6 +1652,7 @@
   const keyUrl = () => { const pp = L.paper; return pp && !pp.key && pp.keyUrl && !isSheet() && !ownLine() ? pp.keyUrl : ''; };
   const onQuestion = () => { const sec = slides[cur()]; return !!sec && sec.dataset.sec === 'Question'; };
   function ansHas() {
+    const rg = rgCard(); if (rg) return !!window.AwsajRegenView;
     if (keyUrl()) return onQuestion();
     const S = ansScope(); if (!S) return false;
     if (S.steps || (S.line && S.kind === 'slide')) return true;
@@ -1658,6 +1660,7 @@
   }
   const isRev = p => p.getAttribute('data-mg-rev') === '1';
   function ansShown() {
+    const rg = rgCard(); if (rg) return rgOn(rg);
     const S = ansScope(); if (!S) return false;
     if (S.steps) return !S.steps.some(x => x.classList.contains('stephide'));
     if (S.parts) { const on = partsOn(S); return S.one >= 0 ? on.includes(S.one) : on.length === S.all.length; }
@@ -1900,6 +1903,7 @@
     root.removeAttribute('data-mg-rev'); root.removeAttribute('data-mg-red');
   }
   function ansToggle() {
+    const rg = rgCard(); if (rg) { regenAnswerAt(null, rg); return rgOn(rg); }
     if (keyUrl()) { if (onQuestion()) location.assign(keyUrl() + '&reveal=1#slide=' + (cur() + 1)); return false; }
     const S = ansScope(); if (!S) return false;
     // an answers slide (Warm-up, Check, You Do answers): the answer in focus, or every answer at once, then hidden again
