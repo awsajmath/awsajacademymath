@@ -8,7 +8,6 @@ at, near, UNSHADED = M.at, M.near, M.UNSHADED
 DAYS = {'g3': range(10, 30)}
 text = lambda e: re.sub('<[^>]+>', '', e).replace('&nbsp;', ' ')
 T = lambda svg: [(at(x, 'x'), at(x, 'y'), text(x)) for x in re.findall(r'<text.*?</text>', svg)]
-NUM = {'week': 7}
 
 
 def nums(q): return [int(x.replace(',', '')) for x in re.findall(r'(?<![\d/])\d[\d,]*(?![\d/])', q)]
@@ -29,6 +28,15 @@ def circle(svg):
     return len(re.findall(r'<path[^>]*A', svg)), len(L)
 
 
+def labels(svg): return [int(m[1]) for m in (re.match(r'(\d+) (?:cm|m)$', t) for *_, t in T(svg)) if m]
+
+
+def to_scale(svg, L, n=0):
+    """the sides of the drawn polygon have the lengths of the labels (in some order)"""
+    P = [tuple(map(float, p.split(','))) for p in re.search(r'<polygon points="([^"]+)"', svg).group(1).split()]; S = sorted(math.dist(P[i], P[i - 1]) for i in range(len(P))); u = S[-1] / max(L)
+    assert all(abs(a / u - b) < .12 for a, b in zip(S, sorted(L))), (S, L)
+
+
 def facts2(a, b, t): return [t, a, t // a, t, b, t // b]
 
 
@@ -38,13 +46,14 @@ def solve(q, svg, body):
     clocks = re.findall(r'clock showing (\d+):(\d\d)', svg)
     if has(r'^Add \d'): return N[0] + N[1]
     if has(r'^Subtract \d'): return N[0] - N[1]
-    if has(r'^Round'): n, to = N; return (n + to // 2) // to * to
+    if has(r'^Round \d'): n, to = N; return (n + to // 2) // to * to
     if has(r'2 division facts'): a, b, t = N[:3]; assert a * b == t; return facts2(a, b, t)
     if has(r'missing number'): a, t = map(int, re.search(r'(\d+) ×\s*= (\d+)', body).groups()); assert t % a == 0; return t // a
     # fractions
     if has(r'fraction of the circle'): return Fr(*circle(svg))
     if has(r'to make 1 whole'): n, d = M.parts(svg)[0]; return Fr(d - n, d)
     if has(r'of the pizza is left'): assert circle(svg)[1] == N[0]; return f'{N[0] - N[1]}/{N[0]}'
+    if has(r'cut into 2 equal halves'): return [N[0] * 2, N[0] * 2, 2]
     if has(r'cut into \d+ equal'): return Fr(N[1], N[0])
     if has(r'number lines. Write the equivalent'):
         up, eq = svg.rsplit('<g transform', 1); low = {int(v) for x, y, v in T(up) if v.isdigit()}; n, d, _, D = [int(v) if v.isdigit() else v for x, y, v in T(eq)]
@@ -56,7 +65,41 @@ def solve(q, svg, body):
         L = [int(m[1]) for m in (re.match(r'(\d+) (?:cm|m)$', t) for x, y, t in T(svg)) if m]
         P = [tuple(map(float, p.split(','))) for p in re.search(r'<polygon points="([^"]+)"', svg).group(1).split()]
         S = [math.dist(P[i], P[i - 1]) for i in range(len(P))]; assert len(P) == 6
-        big = sorted(L)[-1]; return sum(L) if len(L) == 6 else 2 * (big_side(L, P))
+        if len(L) == 6: return sum(L)
+        xs, ys = [p[0] for p in P], [p[1] for p in P]; w, h = max(xs) - min(xs), max(ys) - min(ys); W = max(L, key=lambda v: v); u = max(w, h) / W   # the longest side is a full side
+        return 2 * round(w / u + h / u)
+    if has(r'perimeter of the (triangle|pentagon|house)'): L = labels(svg); assert len(L) == {'triangle': 3, 'pentagon': 5, 'house': 5}[re.search(r'triangle|pentagon|house', q, re.I)[0].lower()]; to_scale(svg, L); return sum(L)
+    if has(r'Each square is 1 cm. Find the perimeter'): return M.edge(M.shaded(svg))
+    if has(r'Circle the shape with the greater area'): S = pieces(svg); return ' '.join(map(str, S + ['AB'[S.index(max(S))]]))
+    if has(r'Order the shapes by area'): S = pieces(svg); return [x for _, x in sorted(zip(S, 'ABC'))]
+    if has(r'^The rectangle has \d+ squares'): return [N[0], N[1], N[0] // N[1]]
+    if has(r'fraction of the area is shaded'):
+        R = [e for e in re.findall(r'<rect[^>]*>', svg) if fill(e) != 'none']; assert len({round(at(e, 'width')) for e in R}) == 1; return Fr(sum(fill(e) not in UNSHADED | {'white'} for e in R), len(R))
+    # fractions of days 15 to 19
+    if has(r'Each bar is 1 whole'): B = M.parts(svg); assert len({d for n, d in B}) == 1; return f'{sum(n for n, d in B)}/{B[0][1]}'
+    if has(r'has \d+ equal pieces'): return f'{N[1]}/{N[0]}'
+    # money, tables, scales
+    if has(r'^Round QR'): r, d = map(int, re.findall(r'\d+', q)[:2]); return r + (d >= 50)
+    if has(r'About how much'): r1, d1, r2, d2 = map(int, re.findall(r'\d+', q)[:4]); return r1 + (d1 >= 50) + r2 + (d2 >= 50)
+    if has(r'^Find the rule'):
+        L = [(x, y, int(v)) for x, y, v in T(svg) if v.isdigit()]; y0 = min(y for x, y, v in L); I = [v for x, y, v in sorted(L) if y < y0 + 5]; O = [v for x, y, v in sorted(L) if y > y0 + 5]; fit = {}
+        for n in range(1, 13):
+            for w, g in (('add', lambda x: x + n), ('subtract', lambda x: x - n), ('multiply by', lambda x: x * n), ('divide by', lambda x: x / n)):
+                if [g(x) for x in I[:len(O)]] == O: fit[f'{w} {n}'] = g(I[-1])
+        assert len(fit) == 1 and len(I) == len(O) + 1, fit; (w, a), = fit.items(); assert w in q + body; return [int(w.split()[-1]), int(a)]
+    if has(r'the arrow points to'):
+        L = [e for e in re.findall(r'<line[^>]*>', svg)]; base = max(L, key=lambda e: at(e, 'x2') - at(e, 'x1')); y = at(base, 'y1'); X = sorted(at(e, 'x1') for e in L if at(e, 'x1') == at(e, 'x2') and at(e, 'y1') < y < at(e, 'y2')); a, = [at(e, 'x1') for e in L if at(e, 'x1') == at(e, 'x2') and at(e, 'y2') < y]
+        hi = max(int(v.replace(',', '')) for _, _, v in T(svg)); assert near(a, X[[round(x) for x in X].index(round(a))]); return hi * [round(x) for x in X].index(round(a)) // (len(X) - 1)
+    if has(r'How many circles do we draw'):
+        k = int(re.search(r'= (\d+)', ' '.join(v for *_, v in T(svg)))[1]); assert N[0] % k == 0; return N[0] // k
+    if has(r'minutes are in \d+ hours'): return N[0] * 60
+    if has(r'hours and \d+ minutes long'): return N[0] * 60 + N[1]
+    if has(r'^Divide \d'): return N[0] // N[1]
+    if has(r'^Halve'): t = N[0]; return [t, 2, t // 2, t // 2, 2, t // 4, t, 4, t // 4]
+    if has(r'^Use doubles'): return [z for a, b in re.findall(r'(\d+) × (\d+)', body) for z in (int(a), int(b), int(a) * int(b))]
+    if has(r'dots are in'): s, a, b, c, d = N; assert a * b == s and b == d and len(re.findall(r'<circle', svg)) == s; return c * d
+    if has(r'How much heavier'): a, b, c, d = N; g = a * 1000 + b - c * 1000 - d; return [g // 1000, g % 1000]
+    if has(r'total mass'): return N[0] + N[1]
     # time, data
     if has(r'digital time'): h, m = map(int, clocks[0]); return [h, m]
     if has(r'Where does the bar'):
@@ -68,6 +111,9 @@ def solve(q, svg, body):
     if has(r'equal groups of'): t, e = N; c = len(re.findall(r'<circle', svg)); assert c == t and t % e == 0; return [t, e, t // e]
     if has(r'share \d+|equally'): a, b = max(N), min(N); assert a % b == 0; return [a, b, a // b]
     if has(r'outfits|different ways'): return [N[0], N[1], N[0] * N[1]]
+    if has(r'^There are \d+ wheels'): assert N[0] % N[1] == 0; return [N[0], N[1], N[0] // N[1]]
+    if has(r'crayons are in|octopus'): e, g = N; return [g, e, g * e]
+    if has(r'each hold up|^Reem buys'): g, e = N; return [g, e, g * e]
     if has(r'wheels'): e, g = N; return [g, e, g * e]
     if has(r'reads? \d+ of these'): p, b = N; return [b, p, b * p]
     if has(r'Each box has'): g, e = N[:2]; return [g, e, g * e]

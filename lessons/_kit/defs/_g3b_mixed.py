@@ -10,6 +10,7 @@ from defs._yb02 import plates
 from defs._yb43 import loose
 from defs._yb42_area import shapes, gmap
 from defs._yb47 import lsh, lpts, nline
+from defs._w07_g3 import rparts
 from defs._yb07 import sets, combo_table, RED, BLUE, GRN, YEL, ORG
 from defs._yb53 import rline as mline_, tri, row as trow
 from defs._yb48 import regpoly, poly, gridshape
@@ -202,6 +203,147 @@ def bar_stop(src, cats, vals, i, j, k, step, top, ylab, prompt, words):
              keep=[CHP(cats, V, top, step, read=[j]), CHP(cats, V, top, step, read=[j]), CHP(cats, full, top, step, read=[i])], ask="Which bar do we read first?")
 
 
+# ------------------------------------------------------------ days 15 to 19
+def BOX(items, boxes, ask, why, ans):
+    """cards that go in boxes, with the reason for each one: items [text, box, reason]"""
+    return {"k": "sorter", "items": [x[0] for x in items], "groups": boxes, "answers": [x[1] for x in items], "work": {"do": "boxes", "items": items, "boxes": boxes, "ask": ask, "fin": f"Write [{ans}].", "why": why, "echo": f"{ans}.", "eq": ["Write:", ans]}}
+
+
+def money_round(src, r, dh):
+    """round an amount of riyals and dirhams to the nearest riyal"""
+    up = dh >= 50; q = r + up; amt = f"QR {r} and {dh} dh"; n, lo, hi = r * 100 + dh, r * 100, r * 100 + 100
+    return P(src, f"Round {amt} to the nearest riyal.", f"QR {q}", [{"k": "rounding", "n": n, "to": 100}, TAB1(["Look at", "Amount"], [["dirhams", f"{dh} dh"], ["halfway", "50 dh"], ["about", f"QR {q}"]], [f"Look at the dirhams: |{dh} dh|.", "Halfway to the next riyal is |50 dh|.", f"{dh} is {'more' if up else 'less'} than 50, so it is about [QR {q}]."], "1 riyal is 100 dirhams.", f"{amt} is about QR {q}."),
+              BOX([[f"{r} and 20 dh", 0, "20 dh is less than 50 dh"], [f"{r} and {dh} dh", int(up), f"{dh} dh is {'more' if up else 'less'} than 50 dh"]], [f"about QR {r}", f"about QR {r + 1}"], "Is it more than [50 dh] or less than [50 dh]?", "Halfway to the next riyal is 50 dh.", f"QR {q}")], f"{amt} rounded to the nearest riyal",
+             [f"{amt} is between QR {r} and QR {r + 1}.", f"Halfway is 50 dh. {dh} dh is {'after' if up else 'before'} halfway.", f"{amt} rounds to QR {q}."], "1 riyal is 100 dirhams, so halfway is 50 dirhams.", [f"Between QR {r} and QR {r + 1}.", "Halfway is 50 dirhams.", f"It is about QR {q}."],
+             f"Writes QR {r if up else r + 1}: does not look at the dirhams.", [f"Put out {r} riyals and {dh} dirhams.", "Is it closer to the next riyal? Check with 50 dirhams."], [f"Draw a line from QR {r} to QR {r + 1}. Mark halfway.", f"Put a dot at {dh} dh."], svg=mline_(f"QR {r}", f"QR {r + 1}", dh / 100, amt, w=520, fs=30), work=fr("about QR {B}"),
+             keep=[OWN, LN(lo, hi, 10, lab=[lo, lo + 50, hi], u="dh", pts=[[n, f"{n}", "o"]]), with_eq(OWN, f"{amt} → [QR {q}]")], ask="Which 2 riyals is it between?")
+
+
+def money_sum(src, a, b):
+    """estimate a total: round 2 prices, then add"""
+    (r1, d1), (r2, d2) = a, b; q1, q2 = r1 + (d1 >= 50), r2 + (d2 >= 50); t = q1 + q2; A, B_ = f"QR {r1} and {d1} dh", f"QR {r2} and {d2} dh"
+    return P(src, f"A juice costs {A}. A sandwich costs {B_}. Round to the nearest riyal. About how much do they cost together?", f"QR {t}", [BAR([q1, q2], "?", answer=t), JMP(0, t, [[0, q1, f"+{q1}"], [q1, t, f"+{q2}"]]), TAB1(["Price", "About"], [["juice", f"QR {q1}"], ["sandwich", f"QR {q2}"], ["both", f"QR {t}"]], [f"{A} is about |QR {q1}|.", f"{B_} is about |QR {q2}|.", f"Add: {q1} + {q2}. They cost about [QR {t}]."], "Round first. Then add.", f"About QR {t}.")], "about how much the 2 things cost",
+             [f"Round the juice: {A} is about QR {q1}.", f"Round the sandwich: {B_} is about QR {q2}.", f"Add: {q1} + {q2} = {t}. They cost about QR {t}."], "Round first. Then the numbers are easy to add.", ["Round each price.", "Then add.", f"They cost about QR {t}."], f"Adds only the riyals: {r1} + {r2} = {r1 + r2}.",
+             ["Put out play money for each price.", "Change each price to the nearest riyal. Then add."], ["Write the nearest riyal next to each price.", "Draw a bar with 2 parts."], work=fr("about QR {B}"), keep=[E1(f"{A} → QR {q1}"), E1(f"{A} → QR {q1}", f"{B_} → QR {q2}"), with_eq(bar_p([(q1, q1), (q2, q2)], t), f"{q1} + {q2} = [{t}]")], ask="Do we need the exact price?")
+
+
+def rule_table(src, ins, op, k, say_first):
+    """an In / Out table: find the rule, then the last output"""
+    f = lambda x: x * k if op == "×" else x - k if op == "−" else x + k; outs = [f(x) for x in ins]; w = {"×": "multiply by", "−": "subtract", "+": "add"}[op]; L = ins[-1]; a = outs[-1]; tb = lambda last: TB(["In", *map(str, ins)], [["Out", *map(str, outs[:-1]), last]], first=True)
+    return P(src, "Find the rule. Write the missing output.", f"{w} {k}; {a}", [{"k": "ruletable", "rule": f"{op} {k}", "inputs": ins, "outputs": outs[:-1] + ["?"], "hideRule": True}, {"k": "functionmachine", "input": L, "rules": [f"{op} {k}"], "output": "?"}, MULT(k, L) if op == "×" else JMP(0, L, [[L, a, f"{op}{k}"]])], "the rule and the missing output",
+             [say_first, f"Check: {ins[1]} {op} {k} = {outs[1]}. The rule is {w} {k}.", f"Use the rule: {L} {op} {k} = {a}. The missing output is {a}."], "One rule must work for every pair of numbers.", ["Look from In to Out.", "The rule works every time.", f"The missing output is {a}."], f"Looks along the row, not from In to Out." if op == "×" else f"Adds {k}: {L} + {k} = {L + k}.",
+             ["Make In with cubes. Change it to make Out.", "Try the same rule on the next pair."], ["Draw an arrow from each In to its Out.", "Write the rule on the arrow."], svg=iotable(ins, outs[:-1] + [None], write=False), work=fr(pick(*(["add 10", "multiply by 6"] if op == "×" else [f"divide by 2", f"subtract {k}"]))) + frs("Missing output: {B}"), keep=[tb("?"), with_eq(tb("?"), f"{op} {k}"), with_eq(tb(str(a)), f"{L} {op} {k} = [{a}]")], ask="How does In change to Out?")
+
+
+def cmp_area(src, prompt, maps, sizes, ask_, ans, work, tools, last, wrong):
+    L_ = "ABC"[:len(sizes)]; three = len(sizes) == 3
+    return P(src, prompt, ans, tools, "which shape has the greater area" if not three else "the order of the 3 areas", ["The area is the number of squares inside.", "Count the squares: " + ", ".join(f"{l} has {s}" for l, s in zip(L_, sizes)) + ".", last], "Count the squares. A long shape is not always bigger.", ["Area is the space inside.", "Count the squares.", ask_],
+             wrong, ["Cover each shape with square tiles.", "Count the tiles. Compare the 2 numbers." if not three else "Count the tiles. Put the numbers in order."], ["Put a dot in each square as you count.", "Write the number under each shape."], svg=shapes(*maps, labels=list(L_), cell=36, gap=44), work=work,
+             keep=[OWN, TB(["Shape", "Squares"], [[l, str(s)] for l, s in zip(L_, sizes)]), TB(["Shape", "Squares"], [[l, str(s)] for s, l in sorted(zip(sizes, L_), reverse=not three)])], ask="Around the shape, or inside the shape?")
+
+
+def halve2(src, t):
+    a, b = t // 2, t // 4
+    return P(src, f"Halve {t}. Then halve again. Find {t} ÷ 4.", f"{t} ÷ 2 = {a}; {a} ÷ 2 = {b}; {t} ÷ 4 = {b}", [SHARE(t, 4), EG(4, b, t), ARR(4, b, showTotal=True)], f"{t} ÷ 4", [f"Halve {t}: {t} ÷ 2 = {a}.", f"Halve again: {a} ÷ 2 = {b}.", f"Halving 2 times makes 4 equal parts, so {t} ÷ 4 = {b}."], "To divide by 4, halve and then halve again.", [f"Half of {t} is {a}.", f"Half of {a} is {b}.", f"{t} ÷ 4 = {b}."],
+             f"Halves only 1 time: {a}.", [f"Share {t} cubes into 2 groups.", "Share each group into 2 groups again."], ["Draw a bar with 2 equal parts.", "Cut each part into 2 equal parts."], work=frs(f"{t} ÷ 2 = " + "{B}", "{B} ÷ 2 = {B}", f"{t} ÷ 4 = " + "{B}"), keep=[bar_n(2, a, a, t), bar_n(4, b, b, t), with_eq(bar_n(4, b, b, t), f"{t} ÷ 4 = [{b}]")], ask="How many equal groups do we need?")
+
+
+def some_parts(src, d, n, prompt, pic, ch, goal, what, end, s2, wrong, own):
+    return P(src, prompt, F(n, d), [FC(d, n), FB(d, n), FL([d], marks=[F(n, d)])], goal, [f"Count all the equal {what}: {d}. That is the bottom number.", s2, end], "The bottom number counts all the equal parts. The top number counts the parts we want.",
+             [f"{d} equal {what} in all.", f"We want {n} {what}.", end if len(end.split()) < 8 else f"It is {F(n, d)}."], wrong, [f"Fold paper into {d} equal parts.", f"Shade {n} parts."], [f"Draw a bar with {d} equal parts.", f"Shade {n} parts."], svg=pic, work=choices(ch), keep=own, ask="How many equal parts are there in all?")
+
+
+def hours(src, h, m, prompt):
+    t = h * 60 + m; hop = [[60 * i, 60 * i + 60, "+60"] for i in range(h)] + ([[60 * h, t, f"+{m}"]] if m else [])
+    ste = [f"1 hour is 60 minutes. There are {h} hours, so multiply: {h} × 60.", f"{h} × 6 = {h * 6}, so {h} × 60 = {h * 60}.", f"{h} hours = {t} minutes."] if not m else ["1 hour is 60 minutes.", f"{h} hours: {h} × 60 = {h * 60} minutes.", f"Add the {m} minutes: {h * 60} + {m} = {t}. The movie is {t} minutes long."]
+    P_ = [(60, 60)] * h + ([(m, m)] if m else [])
+    return P(src, prompt, f"{t} minutes", [EQUAL(h, 60), {"k": "convert", "pair": "h-min", "rows": list(range(1, h + 1))}, STICK(60, h)] if not m else [BAR([60] * h + [m], "?", answer=t), JMP(0, t, hop), TAB1(["Part", "Minutes"], [[f"{h} hours", f"{h} × 60 = {h * 60}"], [f"{m} minutes", f"{m}"], ["in all", f"{h * 60} + {m} = {t}"]], [f"{h} hours is {h} × 60 = |{h * 60} minutes|.", f"There are |{m} more minutes|.", f"Add: {h * 60} + {m} = [{t}] minutes."], "1 hour is 60 minutes.", f"{t} minutes in all.")],
+             "how many minutes there are", ste, "60 minutes make 1 hour.", ["1 hour is 60 minutes.", f"{h} hours is {h * 60} minutes.", f"There are {t} minutes in all."], f"Uses 100 minutes for 1 hour: {h * 100 + m}.", [f"Turn the long hand all the way around {h} times.", "Count 60 for each turn."], [f"Draw {h} circles. Write 60 in each one." , "Count in 60s."],
+             work=fr("{B} minutes"), keep=[bar_p(P_, "?"), bar_p(P_, "?"), bar_p(P_, t)], ask="How many minutes are in 1 hour?")
+
+
+def by10(src, t, prompt, unit=""):
+    q = t // 10; u = f" {unit}" if unit else ""; pv = {"k": "pv", "cols": "H T O", "rows": [f"{t}", f"{q}"], "move": [0, 1]}
+    return P(src, prompt, f"{t} ÷ 10 = {q}{u}" if unit else f"{q}", [{"k": "pvslide", "n": t, "op": "÷", "by": 10}, PV(t), TAB1(["Part", "Tens"], [[f"{t // 100 * 100}", f"{t // 10 // 10 * 10} tens"], [f"{t % 100}", f"{q % 10} tens"], [f"{t}", f"{q} tens"]], [f"{t // 100 * 100} is |{t // 100 * 10} tens|.", f"{t % 100} is |{q % 10} tens|.", f"{t // 100 * 10} + {q % 10} = {q}. There are [{q}] tens."], f"To divide by 10 is to count the tens.", f"{t} ÷ 10 = {q}.")], f"how many {unit} there are" if unit else f"{t} ÷ 10",
+             [f"There are {t} in all. Make groups of 10, so divide: {t} ÷ 10." if unit else f"{t} is {t // 100} hundreds and {t % 100 // 10} tens. That is {q} tens.", "Each digit moves 1 place to the right.", f"{t} ÷ 10 = {q}." + (f" There are {q} {unit}." if unit else "")], "Dividing by 10 makes each digit 10 times smaller.",
+             [f"{t} is {q} tens.", "Each digit moves 1 place right.", f"There are {q} {unit}." if unit else f"{t} ÷ 10 = {q}."], f"Moves only 1 digit: {t // 100}0{t % 100 // 10}.", [f"Make {t} with tens rods.", f"Count the rods: {q}."], ["Write the number in the H, T, O chart.", "Move each digit 1 place to the right."],
+             work=fr("{B} ÷ {B} = {B}") if unit else fr(f"{t} ÷ 10 = " + "{B}"), keep=[E1(f"{t} ÷ 10 = ?")] + [pv, with_eq(pv, f"{t} ÷ 10 = [{q}]")], ask="Do we make more, or do we make groups?")
+
+
+def arrow_at(src, hi, n, v):
+    st = hi // n; k = v // st
+    return P(src, "Write the number the arrow points to.", C(v), [JMP(0, hi, [[i * st, i * st + st, f"+{st}"] for i in range(k)]), STICK(st, k), MRK(0, hi, st, v)], "the number at the arrow",
+             [f"There are {n} equal spaces from 0 to {C(hi)}.", f"Each space is {C(hi)} ÷ {n} = {st}.", f"Count {k} spaces in {st}s. The arrow points to {C(v)}."], "Find what 1 space is worth first. Then count.", [f"{n} equal spaces.", f"Each space is {st}.", f"The arrow is at {C(v)}."], f"Writes {k}: counts the marks in ones." if k * 10 != v else f"Writes {k * 10 + 10}: counts each space as 10.",
+             [f"Fold a strip into {n} equal parts.", f"Write the numbers: count in {st}s."], ["Count the spaces. Write how much each one is worth.", "Write the number at each mark."], svg=nline(0, hi, n, arrows=[k], w=460, fs=28), work=fr("{B}"),
+             keep=[LN(0, hi, st, lab="ends"), LN(0, hi, st, lab="ends", jumps=[[i * st, i * st + st, f"+{st}"] for i in range(k)]), LN(0, hi, st, lab="ends", jumps=[[i * st, i * st + st, f"+{st}"] for i in range(k)], pts=[[v, C(v), "b"]])], ask="How many equal spaces are there?")
+
+
+def circles_for(src, cats, vals, i, key, what, prompt):
+    """a picture graph with 1 empty row: how many circles go in it"""
+    v = vals[i]; q = v // key; sh = list(vals); sh[i] = None; tb = lambda x: TB(["", "Circles"], [[c, "●" * (w // key) if j != i else x] for j, (c, w) in enumerate(zip(cats, vals))], first=True); w_ = what if what == "children" else what + "s"
+    return P(src, prompt, f"{q} circles", [GROUP(v, key), JMP(0, v, [[key * j, key * j + key, f"+{key}"] for j in range(q)]), TAB1(["Look at", "Number"], [["1 circle", f"{key}"], ["all", f"{v}"], ["circles", f"{v} ÷ {key} = {q}"]], [f"Read the key: 1 circle is |{key}|.", f"We need to show |{v}|.", f"Make groups of {key}: {v} ÷ {key} = [{q}]."], f"Each circle is {key}, not 1.", f"Draw {q} circles.")], "how many circles we draw", [f"Read the key: 1 circle is {key} {w_}.", f"Make groups of {key}, so divide: {v} ÷ {key}.", f"{v} ÷ {key} = {q}. Draw {q} circles."], f"Each circle is {key} {w_}, not 1.",
+             [f"1 circle is {key}.", f"Count in {key}s to {v}.", f"We draw {q} circles."], f"Draws {v} circles: does not read the key.", [f"Use 1 counter for each {key}.", f"Count in {key}s to {v}. Count the counters."], ["Draw the circles in the empty row.", f"Count in {key}s as you draw."], svg=picgraph(cats, sh, key=key, what="child" if what == "children" else what, per=max(vals) // key + 1, r=19, fs=24, lab_w=110, gap=9), work=fr("{B} circles"),
+             keep=[OWN, tb("?"), with_eq(tb("●" * q), f"{v} ÷ {key} = [{q}]")], ask="What is 1 circle worth?")
+
+
+def sides(src, pts, S, unit, prompt, pic, wrong=None, miss=None, ask="How many sides does the shape have?", why="The perimeter is all the way around the shape."):
+    """a polygon with a number on each side: the perimeter, or (miss = the index of the side) 1 missing side"""
+    p = sum(S); how = " + ".join(map(str, S)); top = max(y for x, y in pts); lab = lambda q: [f"{v} {unit}" if i != miss or q else "?" for i, v in enumerate(S)]; sh = lambda on, q=False: {"k": "shape", "shapes": [{"p": [[x, top - y] for x, y in pts], "sides": lab(q), "trace": on}]}; al = list(range(len(S)))
+    if miss is None:
+        return P(src, prompt, f"{p} {unit}", [{"k": "perimeter", "sides": S, "show": "perimeter", "units": unit}, BAR(S, "?", unit=unit, answer=p), around(S)], "the perimeter of the shape", [f"There are {len(S)} sides: {', '.join(map(str, S[:-1]))} and {S[-1]}.", f"Add each side once: {how}.", f"The perimeter is {p} {unit}."], why,
+                 ["Go all the way around.", "Add each side once.", f"The perimeter is {p} {unit}."], wrong or f"Forgets 1 side: {p - S[-1]}.", ["Put a string all the way around the shape.", "Measure the string."], ["Put a dot at the corner where you start.", "Check off each side as you add it."], svg=pic, work=fr("{B} " + unit), keep=[sh([0]), sh(al), with_eq(sh(al), f"[{p}] {unit}")], ask=ask)
+    K = [v for i, v in enumerate(S) if i != miss]; k = sum(K); m = S[miss]
+    return P(src, prompt, f"{m} {unit}", [BAR(K + ["?"], p, unit=unit, answer=m), JMP(0, p, [[k, p, f"+{m}"]]), COL("-", p, k)], "the length of the missing side", [f"Add the sides we know: {' + '.join(map(str, K))} = {k}.", f"The perimeter is {p}. Subtract: {p} − {k} = {m}.", f"The missing side is {m} {unit}."], "All the sides together make the perimeter.",
+             ["Add the sides we know.", "Subtract from the perimeter.", f"The missing side is {m} {unit}."], f"Writes {k}: adds the sides and stops.", [f"Cut a string of {p} {unit}.", "Fold off each side we know. Measure what is left."], [f"Draw a bar. Write {p} on top.", "Write the sides in the bar. Put a ? on the last part."], svg=pic, work=fr("{B} " + unit), keep=[sh([i for i in al if i != miss]), bar_p([(v, v) for v in K] + [(m, "?")], p), with_eq(sh(al, True), f"[{m}] {unit}")], ask="Do we know the perimeter, or do we find it?")
+
+
+def bars_show(src, n, d):
+    w = -(-n // d); it = [[d, d, None]] * (n // d) + ([[n % d, d, None]] if n % d else [])
+    return P(src, "Each bar is 1 whole. What fraction is shaded?", F(n, d), [{"k": "mixedfrac", "num": n, "den": d}, {"k": "fractionbar", "den": d, "shaded": n, "bars": w, "label": F(n, d)}, {"k": "numberline", "from": 0, "to": w, "den": d, "labels": "ends", "marks": [{"at": F(n, d), "show": "?"}]}], "the fraction that is shaded",
+             [f"1 whole bar has {d} equal parts. That is the bottom number.", f"Count all the shaded parts: {n}. That is the top number.", f"The fraction is {F(n, d)}. It is more than 1 whole."], "The bottom number counts the parts in 1 whole, not in all the bars.", [f"{d} parts in 1 whole.", f"{n} parts are shaded.", f"The fraction is {F(n, d)}."],
+             f"Writes {F(n, d * w)}: counts the parts in all the bars.", [f"Fold {w} strips into {d} equal parts each.", f"Shade {n} parts."], [f"Draw {w} bars with {d} equal parts each.", f"Shade {n} parts."], svg=NC(fbars([R(d, min(d, n - i * d), lab=None) for i in range(w)], unit=300, h=56, gap=16, label=False)), work=choices([F(n, d), F(n, d * w), F(d, n)]),
+             keep=[with_eq(OWN, f"{d} parts in 1 whole"), with_eq(OWN, f"{n} shaded parts"), with_eq(OWN, f"[{F(n, d)}]")], ask="How many parts make 1 whole?")
+
+
+def halves_in(src, w, d, word, prompt, unit):
+    n = w * d; pic = {"k": "pie", "pies": [{"parts": [[1, "", "o"] for _ in range(d)]} for _ in range(w)]}
+    return P(src, prompt, f"{n} {word}, {F(n, d)}", [TAB1(["Look at", "Number"], [[f"1 {unit}", f"{d} {word}"], [f"{w} {unit}s", f"{w} × {d} = {n} {word}"], ["fraction", F(n, d)]], [f"1 {unit} is |{d} {word}|.", f"{w} {unit}s are {w} × {d} = |{n} {word}|.", f"{n} parts, and each part is 1 of {d}: [{F(n, d)}]."], f"The bottom number stays {d}.", f"{n} {word} is {F(n, d)}."), JMP(0, n, [[i * d, i * d + d, f"+{d}"] for i in range(w)]), EQUAL(w, d)], f"how many {word} there are and the fraction", [f"1 {unit} is {d} {word}.", f"There are {w} {unit}s, so multiply: {w} × {d} = {n}.", f"There are {n} {word}. The fraction is {F(n, d)}."], f"The bottom number stays {d}: each part is still 1 of {d}.",
+             [f"1 whole is {d} {word}.", f"{w} groups of {d}.", f"There are {n} {word}: {F(n, d)}."], f"Adds: {w} + {d} = {w + d}.", [f"Cut {w} paper circles into {d} equal parts.", "Count all the parts."], [f"Draw {w} circles. Cut each one into {d} equal parts.", "Count the parts."], work=fr("{B} " + word) + choices([F(n, d), F(d, n), F(w, d)]),
+             keep=[pic, with_eq(pic, f"{w} × {d} = {n}"), with_eq(pic, f"{n} {word} = [{F(n, d)}]")], ask=f"How many {word} are in 1 {unit}?")
+
+
+def doubles(src, a):
+    x = [a * 2, a * 4, a * 8]
+    return P(src, "Use doubles to find the answers.", f"{a} × 2 = {x[0]}; {a} × 4 = {x[1]}; {a} × 8 = {x[2]}", [TAB1(["Fact", "Answer"], [[f"{a} × 2", str(x[0])], [f"{a} × 4", str(x[1])], [f"{a} × 8", str(x[2])]], [f"{a} × 2 = |{x[0]}|.", f"Double {x[0]}: {a} × 4 = |{x[1]}|.", f"Double {x[1]}: {a} × 8 = [{x[2]}]."], "4 is double 2. 8 is double 4.", f"{a} × 8 = {x[2]}."), ARR(a, 8, showTotal=True), JMP(0, x[2], [[0, x[0], f"+{x[0]}"], [x[0], x[1], f"+{x[0]}"], [x[1], x[2], f"+{x[1]}"]])], "the 3 answers",
+             [f"{a} × 2 = {x[0]}.", f"4 is double 2, so double {x[0]}: {a} × 4 = {x[1]}.", f"8 is double 4, so double {x[1]}: {a} × 8 = {x[2]}."], "When one number is 2 times as big, the answer is 2 times as big.", ["Start with the 2s fact.", "Double it. Double it again.", f"{a} × 8 = {x[2]}."], f"Adds 4 each time, not double.", [f"Make {a} rows of 2 cubes.", "Double each row. Then double again."], [f"Draw {a} rows of 2 dots.", "Double the rows. Count again."],
+             svg=arr(a, 2, r=12, gap=8), work=frs(f"{a} × 2 = " + "{B}", f"{a} × 4 = " + "{B}", f"{a} × 8 = " + "{B}"), keep=[with_eq(AR(a, 2), f"{a} × 2 = {x[0]}"), with_eq(AR(a, 4, cuts=[2]), f"{a} × 4 = {x[1]}"), with_eq(AR(a, 8, cuts=[4]), f"{a} × 8 = [{x[2]}]")], ask="Which answer do you know first?")
+
+
+def double_fact(src, a, b):
+    """a × b is known: find (2a) × b"""
+    s, A = a * b, 2 * a; t = 2 * s
+    return P(src, f"There are {s} dots in {a} rows of {b}. How many dots are in {A} rows of {b}?", f"{t} dots", [BAR([s, s], "?", answer=t), ARR(A, b, showTotal=True), MULT(b, A)], f"{A} × {b}", [f"{A} is double {a}.", f"So {A} × {b} is double {s}: {s} + {s}.", f"{s} + {s} = {t}. There are {t} dots."], "2 times as many groups makes 2 times the answer.",
+             [f"{A} is double {a}.", f"So double {s}.", f"There are {t} dots."], f"Adds {a}: {s} + {a} = {s + a}.", [f"Make {a} rows of {b} counters.", f"Make {a} more rows. Count all the rows: {A}."], [f"Draw 2 bars. Write {s} in each one.", "Add the 2 bars."], svg=arr(a, b, r=13, gap=8), work=fr("{B} dots"), keep=[AR(a, b, side=f"{a}", top=f"{b}"), AR(A, b, rcuts=[a]), with_eq(bar_n(2, s, s, t), f"{A} × {b} = [{t}]")], ask=f"How does {a} change to {A}?")
+
+
+def split_squares(src, r, c, g, prompt):
+    t = r * c; q = t // g; p = share(src, t, g, prompt, "squares", "in each part"); p["svg"] = NC(area(r, c, s=42))
+    p["_r"]["steps"]["keep"] = [OWN, bar_n(g, q, "?", t), with_eq(GP(r, c, cuts=[c // g * i for i in range(1, g)]), f"{t} ÷ {g} = [{q}]")]; return p
+
+
+def together(src, prompt, a, b, unit, goal, end, names):
+    t = a + b
+    return P(src, prompt, f"{t} {unit}", [BAR([a, b], "?", answer=t), COL("+", a, b), JMP(0, t, [[0, a, f"+{a}"], [a, t, f"+{b}"]])], goal, [f"The 2 parts are {a} {unit} and {b} {unit}.", f"Put them together, so add: {a} + {b}.", f"{a} + {b} = {t}. {end}"], "When we know the 2 parts, we add to find the whole.", ["We know the 2 parts.", "Put together, so add.", f"The total is {t} {unit}."], f"Subtracts: {max(a, b)} − {min(a, b)} = {abs(a - b)}.",
+             [f"Use 1 strip for the {names[0]} and 1 strip for the {names[1]}.", "Join the strips."], ["Draw 1 bar with 2 parts.", "Put a ? on the whole bar."], svg=bar([(a, str(a)), (b, str(b))], whole="?", w=420, h=62), work=fr("{B} " + unit), ask="Do we put together or take away?")
+
+
+def kg_more(src, n1, a, n2, b, prompt):
+    (k1, g1), (k2, g2) = a, b; k, g = k1 - k2, g1 - g2; A, B_ = f"{k1} kg {g1} g", f"{k2} kg {g2} g"; bar2 = lambda q: {"k": "bar", "rows": [{"lab": n1, "parts": [[k1 * 1000 + g1, A, "b"]]}, {"lab": n2, "parts": [[k2 * 1000 + g2, B_, "o"], [k * 1000 + g, q, "w", "d"]]}]}
+    return P(src, prompt, f"{k} kg {g} g", [TAB1(["Part", "Answer"], [["kg", f"{k1} − {k2} = {k}"], ["g", f"{g1} − {g2} = {g}"], ["in all", f"{k} kg {g} g"]], [f"Subtract the kilograms: {k1} − {k2} = |{k}|.", f"Subtract the grams: {g1} − {g2} = |{g}|.", f"Write both: [{k} kg {g} g]."], "Kilograms with kilograms. Grams with grams.", f"{k} kg {g} g."), {"k": "barmodel", "mode": "partwhole", "whole": A, "parts": [B_, "?"], "unit": "kg"}, BOX([[f"{k1} − {k2} = {k}", 0, f"The kilograms are {k1} and {k2}"], [f"{g1} − {g2} = {g}", 1, f"The grams are {g1} and {g2}"]], ["kg", "g"], "Is it [kilograms] or [grams]?", "Kilograms with kilograms. Grams with grams.", f"{k} kg {g} g")], f"how much heavier the {n1.lower()} is",
+             ["Find the difference, so subtract.", f"Kilograms: {k1} − {k2} = {k}. Grams: {g1} − {g2} = {g}.", f"The {n1.lower()} is {k} kg {g} g heavier."], "Subtract kilograms from kilograms and grams from grams.", ["How much heavier? Subtract.", "Kilograms first. Then grams.", f"It is {k} kg {g} g heavier."], f"Adds: {k1 + k2} kg {g1 + g2} g.", [f"Use a long strip for the {n1.lower()} and a short strip for the {n2.lower()}.", "Point to the extra part."], ["Draw 2 bars from the same start.", "Put a ? on the extra part."],
+             svg=cmpbars(k1 * 1000 + g1, k2 * 1000 + g2, A, B_, n1, n2, diff="?", w=360, h=56, nw=100), work=fr("{B} kg {B} g"), keep=[bar2("?"), bar2("?"), bar2(f"{k} kg {g} g")], ask="Do we put together or compare?")
+
+
 # ------------------------------------------------------------ the days
 def d10():
     T4, D_, A = "The 4 times-table", "Understand the denominators of unit fractions", "What is area?"
@@ -271,7 +413,75 @@ def d14():
             T(left_over(W, 8, 5, "A pizza has 8 equal slices. The children eat 5 slices. What fraction of the pizza is left?", "slices", ["5/8", "3/8", "3/5"]), "Act it out: take 8 paper slices. Give away 5. Count what is left.")]
 
 
-CCB = {10: "3.NBT.A.2, 3.OA.C.7, 3.NF.A.1, 3.MD.C.5", 11: "3.MD.A.1, 3.NBT.A.2, 3.OA.C.7, 3.NF.A.3.A", 12: "3.NBT.A.3, 3.OA.A.2, 3.MD.D.8, 3.NBT.A.1", 13: "3.NBT.A.2, 3.OA.A.1, 3.OA.C.7, 3.MD.B.3", 14: "3.NF.A.1, 3.NBT.A.2, 3.OA.A.3, 3.OA.C.7"}
+def d15():
+    EM, M6, IO, CA = "Estimate with money (riyals and dirhams)", "Multiply and divide by 6", "Find the rule in an input-output table", "Compare areas"
+    A2, B2 = ["#######", "####   "], ["###", "###", "###"]
+    A3, B3, C3 = ["####", "####"], ["## ", "###", "## "], ["#####", "#### "]
+    return [T(money_round(EM, 6, 85), "Choice of 2: QR 6 or QR 7? Point to the closer end."),
+            T(missing(M6, 6, 42), "Pattern first: count in 6s to 42. Then count the jumps."),
+            T(rule_table(IO, [2, 3, 5, 7], "×", 6, "Look at the first pair: 2 goes in and 12 comes out. 2 × 6 = 12."), "Fewer: look at 2 and 12 first. Try “add 10” on 3. Does it work?"),
+            T(cmp_area(CA, "Find each area. Circle the shape with the greater area.", [A2, B2], [11, 9], "Shape A has 11 squares.", "A = 11; B = 9; A", frs("A = {B}   B = {B}") + fr(pick("A", "B")),
+                       [CMPB("A", 11, "B", 9), TAB1(["Shape", "Squares"], [["A", "7 + 4 = 11"], ["B", "3 × 3 = 9"]], ["Count shape A: 7 + 4 = |11 squares|.", "Count shape B: 3 × 3 = |9 squares|. 11 is more, so circle [A]."], "Area is how many squares cover the shape.", "A has more squares."), {"k": "areatiles", "cols": 3, "rows": 3}], "11 is more than 9. Shape A has the greater area.", "Picks B because it is taller."), "Fewer: count shape B first, 9. Then count shape A."),
+            T(share(M6, 48, 6, "Amna puts 48 beads on 6 strings equally. How many beads are on each string?", "beads", "on each string"), "Pattern first: count in 6s to 48. Then count the jumps."),
+            T(rule_table(IO, [15, 20, 22, 30], "−", 7, "Look at the first pair: 15 goes in and 8 comes out. 15 − 7 = 8."), "Fewer: is Out bigger or smaller than In? Then find how much."),
+            T(cmp_area(CA, "Order the shapes by area. Start with the smallest.", [A3, B3, C3], [8, 7, 9], "The order is B, A, C.", "B, A, C", fr("{B} , {B} , {B}"),
+                       [TAB1(["Shape", "Squares"], [["A", "8"], ["B", "7"], ["C", "9"]], ["Shape A has |8 squares|.", "Shape B has |7 squares|.", "Shape C has |9 squares|. Write [B, A, C]."], "7 is less than 8. 8 is less than 9.", "B, then A, then C."), BOX([["B", 0, "B has 7 squares"], ["A", 1, "A has 8 squares"], ["C", 2, "C has 9 squares"]], ["smallest", "middle", "greatest"], "How many squares does [each shape] have?", "7 is less than 8. 8 is less than 9.", "B, A, C"), {"k": "areatiles", "cols": 4, "rows": 2}], "7, 8, 9: the order is B, A, C.", "Writes C, A, B: starts with the greatest."), "Fewer: compare only A and B first. Which one is smaller?"),
+            T(money_sum(EM, (3, 90), (5, 10)), "Give the first step: QR 3 and 90 dh is about QR 4.")]
+
+
+def d16():
+    D4, NU, HM = "Divide by 4", "Understand the numerators of non-unit fractions", "Hours, minutes and seconds"
+    CB = PF([[3, 10, None]])
+    return [T(hours(HM, 5, 0, "How many minutes are in 5 hours?"), "Pattern first: count in 60s. 60, 120, 180 ..."),
+            T(some_parts(NU, 6, 5, "What fraction of the circle is shaded?", CIRC(5, 6), ["5/6", "1/6", "5/1"], "the shaded fraction", "parts", "The shaded part is 5/6.", "Count the shaded parts: 5. That is the top number.", "Writes 5/1: compares shaded with not shaded.", [with_eq(OWN, "6 equal parts"), with_eq(OWN, "5 shaded parts"), with_eq(OWN, "5 parts of 6 = [5/6]")]), "Prerequisite first: count all the parts, 1 to 6. Then count the shaded parts."),
+            T(add(ADD1, 456, 318, "6 + 8 = 14 ones. Write 4. Exchange 10 ones for 1 ten.", "5 + 1 + 1 = 7 tens.", "4 + 3 = 7 hundreds. The answer is 774."), "Fewer: add the ones first, 6 + 8 = 14. Then stop and check."),
+            T(share(D4, 36, 4, "36 oranges go into 4 baskets equally. How many oranges are in each basket?", "oranges", "in each basket"), "Act it out: share 36 counters into 4 cups, 1 at a time."),
+            T(add(ADD1, 282, 354, "2 + 4 = 6 ones.", "8 + 5 = 13 tens. Write 3. Exchange 10 tens for 1 hundred.", "2 + 3 + 1 = 6 hundreds. There are 636 people.",
+                  story="282 people come to a show on Monday. 354 people come on Tuesday. How many people come in all?", what="how many people come in all", unit="people"), "Give the first step: write 282 + 354 in the H, T, O chart."),
+            T(hours(HM, 2, 15, "A movie is 2 hours and 15 minutes long. How many minutes is that?"), "Give the first step: 2 hours is 120 minutes. Students add 15."),
+            T(halve2(D4, 32), "Smaller: halve 8 two times first. Then try 32."),
+            T(some_parts(NU, 10, 3, "A chocolate bar has 10 equal pieces. Maryam eats 3 pieces. What fraction of the bar does she eat?", BARF(0, 10), ["3/7", "10/3", "3/10"], "the fraction Maryam eats", "pieces", "Maryam eats 3/10 of the bar.", "Maryam eats 3 pieces. That is the top number.", "Writes 3/7: compares with the pieces that are left.", [with_eq(OWN, "10 equal pieces"), with_eq(CB, "3 pieces"), with_eq(CB, "3 pieces of 10 = [3/10]")]), "Point: touch each piece and count 1 to 10. Then point to 3 pieces.")]
+
+
+def d17():
+    T8, DT, US, PG = "The 8 times-table", "Divide by 10", "Use scales", "Draw picture graphs"
+    return [T(facts(T8, 8, 3), "Partly done: write 24 first in both facts. Students write the rest."),
+            T(circles_for(PG, ["Bus", "Car", "Walk"], [20, 30, 15], 1, 5, "children", "30 children come by car. How many circles do we draw for Car?"), "Fewer: read the key together. Draw 1 circle and say “5”."),
+            T(arrow_at(US, 100, 5, 60), "Give the first step: each space is 20. Students count to the arrow."),
+            T(by10(DT, 370, "Divide 370 by 10."), "Smaller: do 70 ÷ 10 first. Then 370 ÷ 10."),
+            T(circles_for(PG, ["Apple", "Mango", "Date"], [40, 60, 70], 2, 10, "vote", "70 students vote for dates. How many circles do we draw for Date?"), "Pattern first: count in 10s to 70. Draw 1 circle for each 10."),
+            T(by10(DT, 160, "There are 160 dates. One bag holds 10 dates. How many bags are there?", "bags"), "Smaller: do 60 dates first. Then 160 dates."),
+            T(groups(T8, 5, 8, "An octopus has 8 arms. How many arms do 5 octopuses have?", "octopuses", gbar(5, "8", "?"), "arms"), "Pattern first: count in 8s. Stop after 5 jumps."),
+            T(arrow_at(US, 1000, 5, 800), "Give the first step: each space is 200. Students count to the arrow.")]
+
+
+def d18():
+    TT, OS, IM, WP = "The 5 and 10 times-tables", "One-step multiplication and division word problems", "Understand improper fractions", "What is perimeter?"
+    TR = [(0, 4.199), (2.714, 0), (7, 4.199)]
+    return [T(bars_show(IM, 7, 4), "Prerequisite first: count the parts in 1 bar, 4. Then count the shaded parts."),
+            T(sides(WP, TR, [5, 6, 7], "cm", "Find the perimeter of the triangle.", tri(TR, s=36, labels=["5 cm", "6 cm", "7 cm"], fs=24)), "Fewer: add 5 and 6 first. Then add 7."),
+            T(groups(TT, 7, 5, "7 children each hold up 5 fingers. How many fingers are there?", "children", gbar(7, "5", "?"), "fingers"), "Act it out: 7 students hold up 5 fingers. Count in 5s."),
+            T(group(OS, 32, 4, "There are 32 wheels. One car has 4 wheels. How many cars are there?", "cars", "wheels on each car"), "Pattern first: count in 4s to 32. Then count the jumps."),
+            T(perim(WP, 7, 3, "Each square is 1 cm. Find the perimeter of the rectangle.", pgrid(rect_cells(0, 0, 7, 3), s=36), "cm"), "Fewer: count the top edge first, 7. Then go around, side by side."),
+            T(groups(OS, 7, 9, "Reem buys 7 tickets. Each ticket costs 9 riyals. How much does she pay?", "tickets", gbar(7, "9", "?"), "riyals"), "Smaller: find the cost of 2 tickets first. Then 7 tickets."),
+            T(halves_in(IM, 5, 2, "halves", "There are 5 oranges. Each orange is cut into 2 equal halves. How many halves are there? Circle the fraction.", "orange"), "Act it out: cut 5 paper circles in half. Count the halves."),
+            T(groups(TT, 9, 10, "One box holds 10 crayons. How many crayons are in 9 boxes?", "boxes", gbar(9, "10", "?"), "crayons"), "Pattern first: count in 10s. Stop after 9 jumps.")]
+
+
+def d19():
+    T2, SG, PA, MA = "The 2, 4 and 8 times-tables", "Sharing and grouping", "Partition shapes into equal areas", "Add and subtract mass"
+    return [T(share(SG, 18, 6, "6 friends share 18 stickers equally. How many stickers does each friend get?", "stickers", "for each friend"), "Act it out: share 18 counters into 6 cups, 1 at a time."),
+            T(one_part(PA, 4, "The rectangle has equal parts. What fraction of the area is shaded?", rparts([.25, .5, .75], shade=(0,)), ["1/3", "4/1", "1/4"], "the fraction of the area that is shaded", "The shaded part is 1/4 of the area.", "parts", "Writes 1/3: counts only the white parts.", [with_eq(OWN, "4 equal parts"), with_eq(OWN, "1 shaded part"), with_eq(OWN, "1 part of 4 = [1/4]")]), "Point: touch each part and count 1 to 4. Then point to the shaded part."),
+            T(doubles(T2, 7), "Fewer: do 7 × 2 and 7 × 4 first. Then double again."),
+            T(together(MA, "A box of rice is 350 g. A box of dates is 270 g. What is the total mass?", 350, 270, "g", "the total mass", "The total mass is 620 g.", ("rice", "dates")), "Smaller: add 300 and 200 first. Then add 50 and 70."),
+            T(split_squares(PA, 3, 5, 5, "The rectangle has 15 squares. We cut it into 5 equal parts. How many squares are in each part?"), "Point: draw a line after the first column. How many squares are in it?"),
+            T(kg_more(MA, "Cat", (4, 300), "Rabbit", (2, 100), "A cat is 4 kg 300 g. A rabbit is 2 kg 100 g. How much heavier is the cat?"), "Fewer: subtract only the kilograms first, 4 − 2."),
+            T(group(SG, 24, 8, "There are 24 books. One shelf holds 8 books. How many shelves do we need?", "shelves", "on each shelf"), "Pattern first: count in 8s to 24. Then count the jumps."),
+            T(double_fact(T2, 4, 9), "Give the first step: 8 is double 4. Students double 36.")]
+
+
+CCB = {10: "3.NBT.A.2, 3.OA.C.7, 3.NF.A.1, 3.MD.C.5", 11: "3.MD.A.1, 3.NBT.A.2, 3.OA.C.7, 3.NF.A.3.A", 12: "3.NBT.A.3, 3.OA.A.2, 3.MD.D.8, 3.NBT.A.1", 13: "3.NBT.A.2, 3.OA.A.1, 3.OA.C.7, 3.MD.B.3", 14: "3.NF.A.1, 3.NBT.A.2, 3.OA.A.3, 3.OA.C.7",
+       15: "3.NBT.A.1, 3.OA.C.7, 3.OA.D.9, 3.MD.C.6", 16: "3.NBT.A.2, 3.OA.C.7, 3.NF.A.1, 3.MD.A.1", 17: "3.OA.C.7, 4.NBT.A.1, 2.MD.B.6, 3.MD.B.3", 18: "3.OA.C.7, 3.OA.A.3, 3.NF.A.1, 3.MD.D.8", 19: "3.OA.C.7, 3.OA.A.2, 3.G.A.2, 3.MD.A.2"}
 
 
 def make(n): return day(n, "Grade 3", globals()[f"d{n}"](), CCB[n])
