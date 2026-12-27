@@ -2,6 +2,7 @@
 //   (server from the repo root on PORT)  node lessons/_kit/handoff/team/tests/nf_today_look.js PORT GRADE OUTDIR|all [1366 | 1920] [part of a lesson name ...]
 // OUTDIR: one set of each lesson, on sheets to look at. all: every set of every lesson, measured only.
 // One page is opened and each lesson's problems are put in it (AwsajNF.today), so a whole grade takes about a minute.
+require('./teacher_view.js');
 const PW = ['/opt/node22/lib/node_modules/playwright', '/opt/node-tools/node_modules/playwright', 'playwright'].find(p => { try { require.resolve(p); return true; } catch (e) { return false; } });
 const { chromium } = require(PW), fs = require('fs'), path = require('path'), ROOT = path.join(__dirname, '../../../../..');
 const [port, g, out, size, ...names] = process.argv.slice(2), big = size === '1920', vp = big ? { width: 1920, height: 1080 } : { width: 1366, height: 768 };
