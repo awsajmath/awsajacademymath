@@ -1,0 +1,219 @@
+{
+ "id": "G3_Build_a_line_plot_from_inch_measurements",
+ "module": "g3_build_line_plot_inch_measurements",
+ "gap": "The goal is to measure and show the data. The exit gives the lengths, so students never measure.",
+ "new": {
+  "exit-0": {
+   "item": "dict(wide=True, prompt=\"Measure each crayon to the nearest half inch. Draw an X for each one.\", svg=col(measure_set_f([(\"A\", \"crayon\", 2.5), (\"B\", \"crayon\", 1.5), (\"C\", \"crayon\", 1.5)], div=2, n=3, ppu=110), lplot(1, 3, 2, blank=True, W=476, rows=3), gap=14), work=\"\", a=\"A: 2 1/2 in · B: 1 1/2 in · C: 1 1/2 in. 1 1/2: 2 X · 2 1/2: 1 X\")",
+   "g": {
+    "intro": "In this problem we measure 3 crayons. Then we show the lengths on a line plot.",
+    "teach": "A is 2 and 1 half inches. B and C are 1 and 1 half inches. One X for each crayon.",
+    "how": [
+     "Read where crayon A ends: 2 and 1 half.",
+     "Read B and C: 1 and 1 half.",
+     "Draw one X above each length. Same length: stack the Xs."
+    ],
+    "say": "I read where / the crayon *ends*. / One X for each crayon. | 1 and 1 half: [2] X. / 2 and 1 half: [1] X.",
+    "tier": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+    "watch": "Writing 1 or 2 (reads only the whole inches). Response: “Is the end on a long mark or a half mark?”",
+    "concrete": [
+     "Put a real crayon on an inch ruler. Start at 0.",
+     "Read the mark at the end.",
+     "Put a cube above that length on a desk number line."
+    ],
+    "visual": [
+     "Follow the red line down from the end of each crayon.",
+     "Write the length next to the letter.",
+     "Draw an X above it on the line plot."
+    ],
+    "words": "Where does it end? Draw one X there.",
+    "best": [
+     {
+      "k": "lineplot",
+      "from": 1,
+      "to": 3,
+      "den": 2
+     },
+     {
+      "k": "ruler",
+      "unit": "in",
+      "length": 6,
+      "start": 0,
+      "end": "2 1/2",
+      "marks": 2,
+      "object": "crayon"
+     },
+     {
+      "k": "numberline",
+      "from": 1,
+      "to": 3,
+      "den": 2,
+      "labels": "ends"
+     }
+    ]
+   },
+   "g3": {
+    "say": "Do the exit ticket on your own.",
+    "ask": "Where does each crayon end? How many Xs do you need?",
+    "right": "A 2 1/2, B 1 1/2, C 1 1/2 inches. 1 1/2: 2 X · 2 1/2: 1 X",
+    "mistake": "Puts the Xs at 1 and 2: reads only the whole inches."
+   },
+   "steps": {
+    "goal": "We find: the length of each crayon, and where its X goes.",
+    "steps": [
+     "Each crayon starts at 0. Crayon A ends at 2 1/2 inches.",
+     "Crayons B and C end at the same mark: 1 1/2 inches.",
+     "Draw 1 X above 2 1/2 for crayon A.",
+     "So draw 2 Xs above 1 1/2 for B and C. Put one on top."
+    ],
+    "why": "Each X is 1 crayon. 3 crayons make 3 Xs.",
+    "say": [
+     "I read where it ends.",
+     "One X for each crayon.",
+     "Same length: X on top."
+    ],
+    "answer": "1 1/2: 2 Xs. 2 1/2: 1 X.",
+    "keep": [
+     {
+      "k": "own",
+      "marks": [
+       [
+        "line",
+        323,
+        20,
+        323,
+        134,
+        "r"
+       ],
+       [
+        "ring",
+        304,
+        142,
+        38,
+        42
+       ]
+      ],
+      "crop": [
+       0,
+       -4,
+       476,
+       190
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "line",
+        213,
+        60,
+        213,
+        134,
+        "r"
+       ],
+       [
+        "ring",
+        194,
+        142,
+        38,
+        42
+       ]
+      ],
+      "crop": [
+       0,
+       -4,
+       476,
+       190
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "t",
+        337,
+        296,
+        "X",
+        "r",
+        40
+       ]
+      ],
+      "crop": [
+       0,
+       196,
+       476,
+       251
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "t",
+        337,
+        296,
+        "X",
+        "r",
+        40
+       ],
+       [
+        "t",
+        139,
+        296,
+        "X",
+        "r",
+        40
+       ],
+       [
+        "t",
+        139,
+        252,
+        "X",
+        "r",
+        40
+       ]
+      ],
+      "crop": [
+       0,
+       196,
+       476,
+       251
+      ]
+     }
+    ],
+    "pic": {
+     "first": true,
+     "see": []
+    }
+   },
+   "line": "Measures 3 crayons and shows the lengths with 3 Xs.",
+   "materials": "an inch ruler, crayons",
+   "draw": [
+    [
+     "t",
+     139,
+     296,
+     "X",
+     "r",
+     40
+    ],
+    [
+     "t",
+     139,
+     252,
+     "X",
+     "r",
+     40
+    ],
+    [
+     "t",
+     337,
+     296,
+     "X",
+     "r",
+     40
+    ]
+   ]
+  }
+ }
+}

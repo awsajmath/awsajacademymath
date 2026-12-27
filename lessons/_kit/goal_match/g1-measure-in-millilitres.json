@@ -1,0 +1,316 @@
+{
+ "id": "G1_Measure_in_millilitres",
+ "module": "g1_measure_in_millilitres",
+ "gap": "The Exit water was on a printed number, so it was easier than the lesson. I Do 2 and 3 teach water between the numbers.",
+ "new": {
+  "exit-0": {
+   "item": "dict(OLD, svg=B5(75), a=\"75 mL\")",
+   "g": {
+    "intro": "In this problem each line is worth 5 mL.",
+    "teach": "4 lines from 60 to 80, so each line is 5 mL: 65, 70, 75.",
+    "how": [
+     "Find 60 and 80.",
+     "Each line is 5 mL.",
+     "Start at 60. Count on: 65, 70, 75.",
+     "Write 75 mL."
+    ],
+    "say": "Each line is *5 mL*. / I start at 60. | 65, 70, [75]. / The volume is [75] mL.",
+    "tier": "First count in 5s from 60 to 80 on a number line.",
+    "watch": "Writing 63 mL. Response: “What is each line worth?”",
+    "concrete": [
+     "Use a beaker with a line for each 5 mL.",
+     "Pour water up to the 60 mL line.",
+     "Pour 3 lines more: 65, 70, 75 mL."
+    ],
+    "visual": [
+     "Point to 60 on the beaker.",
+     "Count up the lines in 5s: 65, 70, 75."
+    ],
+    "words": "Each line is worth 5, so we count in 5s. The volume is 75 mL.",
+    "best": [
+     {
+      "k": "jug",
+      "value": 75,
+      "max": 100,
+      "step": 10,
+      "minor": 2,
+      "unit": "ml"
+     },
+     {
+      "k": "numberline",
+      "from": 60,
+      "to": 80,
+      "step": 5,
+      "labels": [
+       60,
+       80
+      ],
+      "marks": [
+       {
+        "at": 75,
+        "show": "?",
+        "answer": 75
+       }
+      ]
+     },
+     {
+      "k": "countingstick",
+      "step": 5,
+      "ask": [
+       3
+      ],
+      "answer": 75,
+      "from": 60
+     }
+    ]
+   },
+   "g3": {
+    "say": "Show me what you learned today on your own.",
+    "ask": "What is each line worth?",
+    "right": "75 mL",
+    "mistake": "Writes 63 mL: counts each line as 1."
+   },
+   "steps": {
+    "goal": "We find: the volume of water.",
+    "steps": [
+     "The water is between 60 mL and 80 mL.",
+     "4 small steps make 20 mL. Each step is 5 mL.",
+     "Start at 60 mL. Count on 3 steps of 5 mL.",
+     "So 65, 70, 75. The volume is 75 mL."
+    ],
+    "why": "The 4 equal steps share 20 mL.",
+    "say": [
+     "Each step is 5 mL.",
+     "I start at 60.",
+     "65, 70, 75.",
+     "The volume is 75 mL."
+    ],
+    "answer": "75 mL",
+    "keep": [
+     {
+      "k": "own",
+      "marks": [
+       [
+        "line",
+        80,
+        91.5,
+        310,
+        91.5,
+        "r"
+       ],
+       [
+        "ring",
+        20,
+        102.4,
+        54,
+        40
+       ],
+       [
+        "ring",
+        20,
+        61.2,
+        54,
+        40
+       ]
+      ]
+     },
+     [
+      {
+       "k": "own",
+       "marks": [
+        [
+         "ring",
+         20,
+         102.4,
+         54,
+         40
+        ],
+        [
+         "ring",
+         20,
+         61.2,
+         54,
+         40
+        ]
+       ],
+       "h": 200
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "nl",
+         60,
+         80,
+         5,
+         {
+          "j": [
+           [
+            60,
+            65,
+            "+5"
+           ],
+           [
+            65,
+            70,
+            "+5"
+           ],
+           [
+            70,
+            75,
+            "+5"
+           ],
+           [
+            75,
+            80,
+            "+5"
+           ]
+          ],
+          "m": {},
+          "l": [
+           60,
+           80
+          ]
+         }
+        ]
+       ]
+      }
+     ],
+     [
+      {
+       "k": "own",
+       "marks": [
+        [
+         "line",
+         80,
+         91.5,
+         310,
+         91.5,
+         "r"
+        ],
+        [
+         "ring",
+         20,
+         102.4,
+         54,
+         40
+        ]
+       ],
+       "h": 200
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "nl",
+         60,
+         80,
+         5,
+         {
+          "j": [
+           [
+            60,
+            65,
+            "+5"
+           ],
+           [
+            65,
+            70,
+            "+5"
+           ],
+           [
+            70,
+            75,
+            "+5"
+           ]
+          ],
+          "m": {
+           "60": "r",
+           "75": "?"
+          },
+          "l": [
+           60,
+           80
+          ]
+         }
+        ]
+       ]
+      }
+     ],
+     [
+      {
+       "k": "own",
+       "marks": [
+        [
+         "line",
+         80,
+         91.5,
+         310,
+         91.5,
+         "r"
+        ],
+        [
+         "ring",
+         20,
+         102.4,
+         54,
+         40
+        ]
+       ],
+       "h": 200
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "nl",
+         60,
+         80,
+         5,
+         {
+          "j": [
+           [
+            60,
+            65,
+            "+5",
+            0
+           ],
+           [
+            65,
+            70,
+            "+5",
+            0
+           ],
+           [
+            70,
+            75,
+            "+5",
+            0
+           ]
+          ],
+          "m": {
+           "60": "r",
+           "65": "y",
+           "70": "y",
+           "75": "b"
+          },
+          "l": [
+           60,
+           80
+          ]
+         }
+        ]
+       ]
+      }
+     ]
+    ],
+    "pic": {
+     "first": true,
+     "see": []
+    }
+   },
+   "line": "Finds each line is 5 mL, then reads 75 mL.",
+   "materials": "1 beaker with a line for each 5 mL, water"
+  }
+ }
+}

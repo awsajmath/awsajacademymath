@@ -1,0 +1,621 @@
+{
+ "id": "G3_7_times_table_and_division_facts",
+ "module": "g3_7_times_table_and_division_facts",
+ "gap": "I Do 2 (11 × ? = 33, 18 ÷ ? = 9) and Exit question 2 (24 ÷ ? = 8) were not 7s facts.",
+ "new": {
+  "ido-1": {
+   "item": "dict(OLD, work=AN(frs(\"7 × {B} = 35\", \"14 ÷ {B} = 7\"), \"5\", \"2\"), a=\"5; 2\")",
+   "g": {
+    "intro": "In this problem we find missing numbers in 7s facts.",
+    "teach": "Count in 7s to the total. The number of jumps is the missing number.",
+    "how": [
+     "7 × ? = 35: count in 7s: 7, 14, 21, 28, 35. That is 5 jumps.",
+     "14 ÷ ? = 7: how many 7s are in 14? 7, 14. That is 2 jumps."
+    ],
+    "say": "*Divide undoes multiply*. | 7 × [5] = 35. / 14 ÷ [2] = 7.",
+    "tier": "Do 7 × ? = 14 first. Count in 7s: 7, 14.",
+    "watch": "Writing 28 for 7 × ? = 35 (35 − 7). Response: “How many 7s make 35?”",
+    "concrete": [
+     "Make cube sticks of 7 until you have 35. Count the sticks: 5.",
+     "Take 14 cubes. Make sticks of 7: 2 sticks."
+    ],
+    "visual": [
+     "Draw a number line to 35. Jump in 7s. Count 5 jumps.",
+     "Draw a line to 14. Jump in 7s. Count 2 jumps."
+    ],
+    "words": "Count in 7s. How many jumps?",
+    "best": [
+     {
+      "k": "array",
+      "rows": 5,
+      "cols": 7,
+      "showTotal": true
+     },
+     {
+      "k": "countingstick",
+      "step": 7,
+      "ask": [
+       5
+      ]
+     },
+     {
+      "k": "multchart",
+      "col": 7,
+      "hit": [
+       5,
+       7
+      ]
+     }
+    ]
+   },
+   "g3": {
+    "say": "I do not know the missing number. I count in 7s and count my jumps.",
+    "ask": "How many 7s make 35?",
+    "right": "5; 2",
+    "mistake": "Writes 28: takes 7 from 35."
+   },
+   "steps": {
+    "goal": "We find: 7 × ? = 35 and 14 ÷ ? = 7.",
+    "steps": [
+     "7 × ? = 35. Count in 7s: 7, 14, 21, 28, 35.",
+     "Count the jumps: 5. So 7 × 5 = 35.",
+     "14 ÷ ? = 7. How many 7s make 14? 7, 14: 2 jumps.",
+     "So 7 × 5 = 35 and 14 ÷ 2 = 7."
+    ],
+    "why": "5 jumps of 7 land on 35. 2 jumps of 7 land on 14.",
+    "say": [
+     "Count in 7s to 35.",
+     "That is 5 jumps.",
+     "14 ÷ 2 = 7."
+    ],
+    "answer": "7 × 5 = 35 and 14 ÷ 2 = 7.",
+    "keep": [
+     {
+      "k": "line",
+      "lo": 0,
+      "hi": 35,
+      "step": 7,
+      "lab": [
+       0,
+       7,
+       14,
+       21,
+       28,
+       35
+      ],
+      "jumps": [
+       [
+        0,
+        7,
+        "+7"
+       ],
+       [
+        7,
+        14,
+        "+7"
+       ],
+       [
+        14,
+        21,
+        "+7"
+       ],
+       [
+        21,
+        28,
+        "+7"
+       ],
+       [
+        28,
+        35,
+        "+7"
+       ]
+      ]
+     },
+     {
+      "k": "line",
+      "lo": 0,
+      "hi": 35,
+      "step": 7,
+      "lab": [
+       0,
+       7,
+       14,
+       21,
+       28,
+       35
+      ],
+      "jumps": [
+       [
+        0,
+        7,
+        "+7"
+       ],
+       [
+        7,
+        14,
+        "+7"
+       ],
+       [
+        14,
+        21,
+        "+7"
+       ],
+       [
+        21,
+        28,
+        "+7"
+       ],
+       [
+        28,
+        35,
+        "+7"
+       ],
+       [
+        0,
+        7,
+        "1",
+        "b"
+       ],
+       [
+        7,
+        14,
+        "2",
+        "b"
+       ],
+       [
+        14,
+        21,
+        "3",
+        "b"
+       ],
+       [
+        21,
+        28,
+        "4",
+        "b"
+       ],
+       [
+        28,
+        35,
+        "5",
+        "b"
+       ]
+      ]
+     },
+     [
+      {
+       "k": "line",
+       "lo": 0,
+       "hi": 14,
+       "step": 7,
+       "lab": [
+        0,
+        7,
+        14
+       ],
+       "jumps": [
+        [
+         0,
+         7,
+         "+7"
+        ],
+        [
+         7,
+         14,
+         "+7"
+        ],
+        [
+         0,
+         7,
+         "1",
+         "b"
+        ],
+        [
+         7,
+         14,
+         "2",
+         "b"
+        ]
+       ],
+       "h": 210
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "7 × 2 = 14"
+       ]
+      }
+     ],
+     {
+      "k": "eq",
+      "rows": [
+       "7 × 5 = 35",
+       "14 ÷ 2 = 7"
+      ]
+     }
+    ],
+    "pic": {
+     "first": true,
+     "see": []
+    }
+   },
+   "materials": "35 cubes in sticks of 7"
+  },
+  "exit-1": {
+   "item": "dict(OLD, work=AN(frs(\"7 × {B} = 77\", \"63 ÷ {B} = 7\"), \"11\", \"9\"), a=\"11; 9\")",
+   "g": {
+    "intro": "In this problem we find missing numbers in 7s facts.",
+    "teach": "Count in 7s to the total. 77 is 11 sevens. 63 is 9 sevens.",
+    "how": [
+     "7 × ? = 77: 7 × 10 = 70, 1 more 7 is 77. So 11.",
+     "63 ÷ ? = 7: how many 7s make 63? 9."
+    ],
+    "say": "*Divide undoes multiply*. | 7 × [11] = 77. / 63 ÷ [9] = 7.",
+    "tier": "Do 7 × ? = 70 first. Then 1 more 7.",
+    "watch": "Writing 56 for 63 ÷ ? = 7 (63 − 7). Response: “How many 7s make 63?”",
+    "concrete": [
+     "Make cube sticks of 7 until you have 63. Count the sticks.",
+     "Go on to 77. Count the sticks again."
+    ],
+    "visual": [
+     "Draw a number line to 77. Jump in 7s.",
+     "Count the jumps to 63. Count the jumps to 77."
+    ],
+    "words": "Count in 7s. How many jumps?",
+    "best": [
+     {
+      "k": "countingstick",
+      "step": 7,
+      "ask": [
+       9
+      ]
+     },
+     {
+      "k": "array",
+      "rows": 9,
+      "cols": 7,
+      "showTotal": true
+     },
+     {
+      "k": "multchart",
+      "col": 7,
+      "hit": [
+       11,
+       7
+      ]
+     }
+    ]
+   },
+   "g3": {
+    "say": "Do the exit ticket on your own.",
+    "ask": "How many 7s make 63?",
+    "right": "1: 42; 42; 6; 7 · 2: 11; 9",
+    "mistake": "Writes 56 for 63 ÷ ? = 7: takes 7 from 63."
+   },
+   "steps": {
+    "goal": "We find: 7 × ? = 77 and 63 ÷ ? = 7.",
+    "steps": [
+     "7 × ? = 77. 10 jumps of 7 is 70. 1 more jump is 77.",
+     "That is 11 jumps. So 7 × 11 = 77.",
+     "63 ÷ ? = 7. How many 7s make 63? Count the jumps: 9.",
+     "So 7 × 11 = 77 and 63 ÷ 9 = 7."
+    ],
+    "why": "11 jumps of 7 land on 77. 9 jumps of 7 land on 63.",
+    "say": [
+     "7 × 10 = 70. 1 more 7 is 77.",
+     "That is 11 jumps.",
+     "63 is 9 jumps of 7."
+    ],
+    "answer": "7 × 11 = 77 and 63 ÷ 9 = 7.",
+    "keep": [
+     {
+      "k": "line",
+      "lo": 0,
+      "hi": 77,
+      "step": 7,
+      "lab": [
+       0,
+       70,
+       77
+      ],
+      "jumps": [
+       [
+        0,
+        70,
+        "10 jumps of 7"
+       ],
+       [
+        70,
+        77,
+        "+7"
+       ]
+      ]
+     },
+     {
+      "k": "line",
+      "lo": 0,
+      "hi": 77,
+      "step": 7,
+      "lab": [
+       0,
+       7,
+       14,
+       21,
+       28,
+       35,
+       42,
+       49,
+       56,
+       63,
+       70,
+       77
+      ],
+      "jumps": [
+       [
+        0,
+        7,
+        "+7"
+       ],
+       [
+        7,
+        14,
+        "+7"
+       ],
+       [
+        14,
+        21,
+        "+7"
+       ],
+       [
+        21,
+        28,
+        "+7"
+       ],
+       [
+        28,
+        35,
+        "+7"
+       ],
+       [
+        35,
+        42,
+        "+7"
+       ],
+       [
+        42,
+        49,
+        "+7"
+       ],
+       [
+        49,
+        56,
+        "+7"
+       ],
+       [
+        56,
+        63,
+        "+7"
+       ],
+       [
+        63,
+        70,
+        "+7"
+       ],
+       [
+        70,
+        77,
+        "+7"
+       ],
+       [
+        0,
+        7,
+        "1",
+        "b"
+       ],
+       [
+        7,
+        14,
+        "2",
+        "b"
+       ],
+       [
+        14,
+        21,
+        "3",
+        "b"
+       ],
+       [
+        21,
+        28,
+        "4",
+        "b"
+       ],
+       [
+        28,
+        35,
+        "5",
+        "b"
+       ],
+       [
+        35,
+        42,
+        "6",
+        "b"
+       ],
+       [
+        42,
+        49,
+        "7",
+        "b"
+       ],
+       [
+        49,
+        56,
+        "8",
+        "b"
+       ],
+       [
+        56,
+        63,
+        "9",
+        "b"
+       ],
+       [
+        63,
+        70,
+        "10",
+        "b"
+       ],
+       [
+        70,
+        77,
+        "11",
+        "b"
+       ]
+      ]
+     },
+     {
+      "k": "line",
+      "lo": 0,
+      "hi": 63,
+      "step": 7,
+      "lab": [
+       0,
+       7,
+       14,
+       21,
+       28,
+       35,
+       42,
+       49,
+       56,
+       63
+      ],
+      "jumps": [
+       [
+        0,
+        7,
+        "+7"
+       ],
+       [
+        7,
+        14,
+        "+7"
+       ],
+       [
+        14,
+        21,
+        "+7"
+       ],
+       [
+        21,
+        28,
+        "+7"
+       ],
+       [
+        28,
+        35,
+        "+7"
+       ],
+       [
+        35,
+        42,
+        "+7"
+       ],
+       [
+        42,
+        49,
+        "+7"
+       ],
+       [
+        49,
+        56,
+        "+7"
+       ],
+       [
+        56,
+        63,
+        "+7"
+       ],
+       [
+        0,
+        7,
+        "1",
+        "b"
+       ],
+       [
+        7,
+        14,
+        "2",
+        "b"
+       ],
+       [
+        14,
+        21,
+        "3",
+        "b"
+       ],
+       [
+        21,
+        28,
+        "4",
+        "b"
+       ],
+       [
+        28,
+        35,
+        "5",
+        "b"
+       ],
+       [
+        35,
+        42,
+        "6",
+        "b"
+       ],
+       [
+        42,
+        49,
+        "7",
+        "b"
+       ],
+       [
+        49,
+        56,
+        "8",
+        "b"
+       ],
+       [
+        56,
+        63,
+        "9",
+        "b"
+       ]
+      ]
+     },
+     {
+      "k": "eq",
+      "rows": [
+       "7 × 11 = 77",
+       "63 ÷ 9 = 7"
+      ]
+     }
+    ],
+    "pic": {
+     "first": true,
+     "see": []
+    }
+   },
+   "line": "Counts in 7s to find 11 and 9.",
+   "materials": "cubes in sticks of 7",
+   "show": [
+    "42",
+    "42",
+    "6",
+    "7",
+    "11",
+    "9"
+   ]
+  }
+ }
+}

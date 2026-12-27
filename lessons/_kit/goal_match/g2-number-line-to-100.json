@@ -1,0 +1,234 @@
+{
+ "id": "G2_Number_line_to_100",
+ "module": "g2_number_line_to_100",
+ "gap": "The Exit told students that there are 5 intervals and did not ask them to read a number.",
+ "new": {
+  "exit-0": {
+   "item": "dict(wide=True, prompt=\"What number is the arrow pointing to?\", svg=nl(0, 50, 5, labels=[0, 50], arrows=[(30, None)], W=360, fs=26), work=AN(frame(f'Each interval is worth {BOX}'), \"10\"), a=\"Each interval is worth 10. The arrow is at 30.\")",
+   "g": {
+    "intro": "In this problem we find what each interval is worth. Then we read the arrow.",
+    "teach": "Count the spaces, not the marks: 5 intervals. 50 ÷ 5 = 10, so count in 10s to the arrow.",
+    "how": [
+     "Count the intervals: 5.",
+     "50 ÷ 5 = 10. Write 10.",
+     "Count in 10s to the arrow: 10, 20, 30.",
+     "Write 30."
+    ],
+    "say": "5 *intervals* share 50. / Each one is worth [10]. | 10, 20, 30. / The arrow is at [30].",
+    "tier": "Use a line from 0 to 20 with 2 intervals first.",
+    "watch": "Writing 3 (counts the marks). Response: “What is each interval worth? Count in 10s.”",
+    "concrete": [
+     "Fold a paper strip into 5 equal parts. Write 0 and 50 at the ends.",
+     "Put 1 ten rod on each part.",
+     "Count the rods to the arrow: 10, 20, 30."
+    ],
+    "visual": [
+     "Point to 0 and 50.",
+     "Draw a jump over each interval. Count 5.",
+     "Write +10 on each jump to the arrow."
+    ],
+    "words": "How many intervals? What is each one worth?",
+    "best": [
+     {
+      "k": "numberline",
+      "from": 0,
+      "to": 50,
+      "step": 10,
+      "labels": [
+       0,
+       50
+      ],
+      "marks": [
+       {
+        "at": 30,
+        "show": "?"
+       }
+      ],
+      "answer": 30
+     },
+     {
+      "k": "barmodel",
+      "mode": "share",
+      "total": 50,
+      "groups": 5,
+      "each": "?",
+      "answer": 10
+     },
+     {
+      "k": "countingstick",
+      "step": 10,
+      "ask": [
+       3
+      ],
+      "answer": 30
+     }
+    ]
+   },
+   "g3": {
+    "say": "Work alone, then check how you feel.",
+    "ask": "What is each interval worth?",
+    "right": "Each interval is worth 10. The arrow is at 30.",
+    "mistake": "Writes 5: the number of intervals."
+   },
+   "steps": {
+    "goal": "We find: what each interval is worth, and the number at the arrow.",
+    "steps": [
+     "The line starts at 0. It ends at 50.",
+     "Count the intervals: 5.",
+     "5 equal intervals share 50: 50 ÷ 5 = 10.",
+     "Count in 10s to the arrow: 10, 20, 30.",
+     "So each interval is worth 10. The arrow is at 30."
+    ],
+    "why": "3 jumps of 10 from 0 land on 30.",
+    "say": [
+     "5 intervals share 50.",
+     "Each interval is 10.",
+     "10, 20, 30."
+    ],
+    "answer": "Each interval is worth 10. The arrow is at 30.",
+    "keep": [
+     {
+      "k": "line",
+      "lo": 0,
+      "hi": 50,
+      "step": 10,
+      "lab": "ends",
+      "ring": [
+       0,
+       50
+      ]
+     },
+     {
+      "k": "line",
+      "lo": 0,
+      "hi": 50,
+      "step": 10,
+      "lab": "ends",
+      "jumps": [
+       [
+        0,
+        10,
+        "1"
+       ],
+       [
+        10,
+        20,
+        "2"
+       ],
+       [
+        20,
+        30,
+        "3"
+       ],
+       [
+        30,
+        40,
+        "4"
+       ],
+       [
+        40,
+        50,
+        "5"
+       ]
+      ]
+     },
+     {
+      "k": "line",
+      "lo": 0,
+      "hi": 50,
+      "step": 10,
+      "lab": "ends",
+      "jumps": [
+       [
+        0,
+        10,
+        "+10"
+       ],
+       [
+        10,
+        20,
+        "+10"
+       ],
+       [
+        20,
+        30,
+        "+10"
+       ],
+       [
+        30,
+        40,
+        "+10"
+       ],
+       [
+        40,
+        50,
+        "+10"
+       ]
+      ]
+     },
+     {
+      "k": "line",
+      "lo": 0,
+      "hi": 50,
+      "step": 10,
+      "lab": [
+       0,
+       10,
+       20,
+       30,
+       50
+      ],
+      "jumps": [
+       [
+        0,
+        10,
+        "+10"
+       ],
+       [
+        10,
+        20,
+        "+10"
+       ],
+       [
+        20,
+        30,
+        "+10"
+       ]
+      ]
+     },
+     {
+      "k": "line",
+      "lo": 0,
+      "hi": 50,
+      "step": 10,
+      "lab": [
+       0,
+       50
+      ],
+      "pts": [
+       [
+        30,
+        "30",
+        "r"
+       ]
+      ]
+     }
+    ],
+    "pic": {
+     "first": true,
+     "see": []
+    }
+   },
+   "show": {
+    "v": [
+     "10"
+    ],
+    "at": {
+     "0": "30"
+    }
+   },
+   "line": "Finds what each interval is worth and reads the number.",
+   "materials": "1 paper strip, 5 ten rods"
+  }
+ }
+}

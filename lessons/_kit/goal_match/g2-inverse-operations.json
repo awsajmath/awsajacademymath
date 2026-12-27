@@ -1,0 +1,524 @@
+{
+ "id": "G2_Inverse_operations",
+ "module": "g2_inverse_operations",
+ "gap": "The goal is to check with the inverse. The Exit only asked for 2 subtractions, and no I Do checked a subtraction.",
+ "new": {
+  "ido-1": {
+   "item": "dict(wide=True, prompt=\"Check with the inverse. Circle the correct one.\", svg=__import__(\"svg\").side_by_side(__import__(\"svg\").stack((lambda t: __import__(\"svg\")._svg(258, 36, f'<text x=\"129\" y=\"26\" font-family=\"Andika, sans-serif\" font-size=\"26\" font-weight=\"700\" text-anchor=\"middle\">{t}</text>'))(\"A. 39 + 43 = 82\"), bm(82, [39, \"?\"], W=250, h=42), gap=0), __import__(\"svg\").stack((lambda t: __import__(\"svg\")._svg(258, 36, f'<text x=\"129\" y=\"26\" font-family=\"Andika, sans-serif\" font-size=\"26\" font-weight=\"700\" text-anchor=\"middle\">{t}</text>'))(\"B. 81 − 26 = 65\"), bm(\"?\", [65, 26], W=250, h=42), gap=0), gap=36), work=AN(frame(f\"Check A: 82 {BOX} 39 = {BOX}\") + frame(f\"Check B: 65 {BOX} 26 = {BOX}\"), \"−\", \"43\", \"+\", \"91\") + '<p class=\"frame\"><span class=\"pick\">A</span> <span class=\"pick\">B</span></p>', a=\"A. 82 − 39 = 43: correct · B. 65 + 26 = 91, not 81\")",
+   "g": {
+    "intro": "In this problem we check an addition and a subtraction. We use the inverse.",
+    "teach": "Subtraction undoes addition, and addition undoes subtraction. If the check gives the first number back, the answer is correct.",
+    "how": [
+     "A is an addition. Check with −: 82 − 39 = 43. We get 43 back. Correct.",
+     "B is a subtraction. Check with +: 65 + 26 = 91.",
+     "91 is not 81, so B is wrong.",
+     "Circle A."
+    ],
+    "say": "The *inverse* of + is −. / 82 − 39 = [43]. / A is correct. | The *inverse* of − is +. / 65 + 26 = [91], not 81. / B is not correct.",
+    "tier": "Smaller: check 3 + 4 = 7 with 7 − 3, and 7 − 4 = 3 with 3 + 4.",
+    "watch": "Doing 39 + 43 again. Response: “That can repeat a mistake. Use the inverse.”",
+    "concrete": [
+     "A: build 82. Take away 39. 43 are left.",
+     "B: build 65 and 26. Put them together: 91.",
+     "B needs 81. 91 is too many."
+    ],
+    "visual": [
+     "Point to the ? on the first bar: it is a part. Subtract.",
+     "Point to the ? on the second bar: it is the whole. Add.",
+     "Compare: 43 is right. 91 is not 81."
+    ],
+    "words": "Check + with −. Check − with +.",
+    "best": [
+     {
+      "k": "base10",
+      "a": 82,
+      "b": 39,
+      "op": "-"
+     },
+     {
+      "k": "base10",
+      "a": 65,
+      "b": 26,
+      "op": "+"
+     },
+     {
+      "k": "barmodel",
+      "mode": "partwhole",
+      "whole": 82,
+      "parts": [
+       39,
+       43
+      ]
+     }
+    ]
+   },
+   "g3": {
+    "say": "Check + with −. Check − with +.",
+    "ask": "What is the inverse of adding?",
+    "right": "A. 82 − 39 = 43. B. 65 + 26 = 91, not 81.",
+    "mistake": "Adds 39 + 43 again: that is not the inverse."
+   },
+   "steps": {
+    "goal": "We decide: which one is correct, A or B?",
+    "steps": [
+     "A adds, so check with subtraction: 82 − 39.",
+     "82 − 39 = 43. We get 43 back. A is correct.",
+     "B subtracts, so check with addition: 65 + 26.",
+     "65 + 26 = 91. We need 81. B is not correct.",
+     "So circle A."
+    ],
+    "why": "The inverse undoes the problem. It must take us back to the first number.",
+    "say": [
+     "82 − 39 = 43. A is correct.",
+     "65 + 26 = 91, not 81.",
+     "B is not correct."
+    ],
+    "answer": "A is correct. 82 − 39 = 43. For B, 65 + 26 = 91, not 81.",
+    "keep": [
+     {
+      "k": "gk",
+      "p": [
+       [
+        "bar",
+        [
+         [
+          "",
+          [
+           [
+            39,
+            "39",
+            "r"
+           ],
+           [
+            43,
+            "?",
+            "e"
+           ]
+          ]
+         ]
+        ],
+        {
+         "top": "82"
+        }
+       ],
+       [
+        "eq",
+        "82 − 39 = [?]",
+        36
+       ]
+      ]
+     },
+     {
+      "k": "gk",
+      "p": [
+       [
+        "bar",
+        [
+         [
+          "",
+          [
+           [
+            39,
+            "39",
+            "r"
+           ],
+           [
+            43,
+            "43",
+            "b"
+           ]
+          ]
+         ]
+        ],
+        {
+         "top": "82"
+        }
+       ],
+       [
+        "eq",
+        "82 − 39 = {b:43}",
+        36
+       ],
+       [
+        "t",
+        "A: 39 + 43 = 82 is correct",
+        "k",
+        26
+       ]
+      ]
+     },
+     {
+      "k": "gk",
+      "p": [
+       [
+        "bar",
+        [
+         [
+          "",
+          [
+           [
+            65,
+            "65",
+            "r"
+           ],
+           [
+            26,
+            "26",
+            "b"
+           ]
+          ]
+         ]
+        ],
+        {
+         "top": "?"
+        }
+       ],
+       [
+        "eq",
+        "65 + 26 = [?]",
+        36
+       ]
+      ]
+     },
+     {
+      "k": "gk",
+      "p": [
+       [
+        "bar",
+        [
+         [
+          "",
+          [
+           [
+            65,
+            "65",
+            "r"
+           ],
+           [
+            26,
+            "26",
+            "b"
+           ]
+          ]
+         ]
+        ],
+        {
+         "top": "91"
+        }
+       ],
+       [
+        "eq",
+        "65 + 26 = {b:91}",
+        36
+       ],
+       [
+        "t",
+        "B needs 81. It is not correct",
+        "k",
+        26
+       ]
+      ]
+     },
+     {
+      "k": "gk",
+      "p": [
+       [
+        "eq",
+        "A. 82 − 39 = 43",
+        32
+       ],
+       [
+        "eq",
+        "B. 65 + 26 = 91, not 81",
+        32
+       ],
+       [
+        "opt",
+        [
+         [
+          "A",
+          "now"
+         ],
+         "B"
+        ]
+       ]
+      ]
+     }
+    ],
+    "pic": {
+     "first": true,
+     "see": []
+    },
+    "boxes": [
+     "−",
+     "43",
+     "+",
+     "91"
+    ]
+   },
+   "materials": "base-ten blocks: 9 rods, 12 cubes",
+   "show": [
+    "−",
+    "+"
+   ],
+   "pick": [
+    0
+   ]
+  },
+  "exit-0": {
+   "item": "dict(wide=True, prompt=\"Check with the inverse. Circle the correct one.\", svg=__import__(\"svg\").side_by_side((lambda t: __import__(\"svg\")._svg(258, 36, f'<text x=\"129\" y=\"26\" font-family=\"Andika, sans-serif\" font-size=\"26\" font-weight=\"700\" text-anchor=\"middle\">{t}</text>'))(\"A. 34 + 28 = 52\"), (lambda t: __import__(\"svg\")._svg(258, 36, f'<text x=\"129\" y=\"26\" font-family=\"Andika, sans-serif\" font-size=\"26\" font-weight=\"700\" text-anchor=\"middle\">{t}</text>'))(\"B. 60 − 24 = 36\"), gap=36), work=AN(frame(f\"Check A: 52 {BOX} 28 = {BOX}\") + frame(f\"Check B: 36 {BOX} 24 = {BOX}\"), \"−\", \"24\", \"+\", \"60\") + '<p class=\"frame\"><span class=\"pick\">A</span> <span class=\"pick\">B</span></p>', a=\"A. 52 − 28 = 24, not 34 · B. 36 + 24 = 60: correct\")",
+   "g": {
+    "intro": "In this problem we check an addition and a subtraction with the inverse.",
+    "teach": "The inverse must take us back to the first number. A does not go back to 34. B goes back to 60.",
+    "how": [
+     "A adds. Check with −: 52 − 28 = 24. Not 34.",
+     "B subtracts. Check with +: 36 + 24 = 60. Yes.",
+     "Circle B."
+    ],
+    "say": "I check + with *minus*. / 52 − 28 = [24], not 34. | I check − with *plus*. / 36 + 24 = [60]. / [B] is correct.",
+    "tier": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+    "watch": "Writing 52 + 28 or 36 − 24. Response: “Which sign undoes this one?”",
+    "concrete": [
+     "A: build 52. Take away 28. 24 are left, not 34.",
+     "B: build 36 and 24. Put them together: 60."
+    ],
+    "visual": [
+     "Draw a bar for A: 52 on top, 28 and ? below.",
+     "Draw a bar for B: ? on top, 36 and 24 below.",
+     "Find each ?. Does it match?"
+    ],
+    "words": "Check + with −. Check − with +.",
+    "best": [
+     {
+      "k": "base10",
+      "a": 52,
+      "b": 28,
+      "op": "-"
+     },
+     {
+      "k": "base10",
+      "a": 36,
+      "b": 24,
+      "op": "+"
+     },
+     {
+      "k": "barmodel",
+      "mode": "partwhole",
+      "whole": 60,
+      "parts": [
+       36,
+       24
+      ]
+     }
+    ]
+   },
+   "g3": {
+    "say": "Work alone, then check how you feel.",
+    "ask": "Which sign do you use to check each one?",
+    "right": "A: − 24 · B: + 60 · B is correct",
+    "mistake": "Circles A: does not see that 24 is not 34."
+   },
+   "steps": {
+    "goal": "We decide: which one is correct, A or B?",
+    "steps": [
+     "A adds, so check with subtraction: 52 − 28.",
+     "52 − 28 = 24. We need 34. A is not correct.",
+     "B subtracts, so check with addition: 36 + 24.",
+     "36 + 24 = 60. We get 60 back.",
+     "So circle B."
+    ],
+    "why": "The inverse must take us back to the first number.",
+    "say": [
+     "52 − 28 = 24, not 34.",
+     "36 + 24 = 60.",
+     "B is correct."
+    ],
+    "answer": "B is correct. 36 + 24 = 60. For A, 52 − 28 = 24, not 34.",
+    "keep": [
+     {
+      "k": "gk",
+      "p": [
+       [
+        "bar",
+        [
+         [
+          "",
+          [
+           [
+            24,
+            "?",
+            "e"
+           ],
+           [
+            28,
+            "28",
+            "r"
+           ]
+          ]
+         ]
+        ],
+        {
+         "top": "52"
+        }
+       ],
+       [
+        "eq",
+        "52 − 28 = [?]",
+        36
+       ]
+      ]
+     },
+     {
+      "k": "gk",
+      "p": [
+       [
+        "bar",
+        [
+         [
+          "",
+          [
+           [
+            24,
+            "24",
+            "b"
+           ],
+           [
+            28,
+            "28",
+            "r"
+           ]
+          ]
+         ]
+        ],
+        {
+         "top": "52"
+        }
+       ],
+       [
+        "eq",
+        "52 − 28 = {b:24}",
+        36
+       ],
+       [
+        "t",
+        "A needs 34. It is not correct",
+        "k",
+        26
+       ]
+      ]
+     },
+     {
+      "k": "gk",
+      "p": [
+       [
+        "bar",
+        [
+         [
+          "",
+          [
+           [
+            36,
+            "36",
+            "r"
+           ],
+           [
+            24,
+            "24",
+            "b"
+           ]
+          ]
+         ]
+        ],
+        {
+         "top": "?"
+        }
+       ],
+       [
+        "eq",
+        "36 + 24 = [?]",
+        36
+       ]
+      ]
+     },
+     {
+      "k": "gk",
+      "p": [
+       [
+        "bar",
+        [
+         [
+          "",
+          [
+           [
+            36,
+            "36",
+            "r"
+           ],
+           [
+            24,
+            "24",
+            "b"
+           ]
+          ]
+         ]
+        ],
+        {
+         "top": "60"
+        }
+       ],
+       [
+        "eq",
+        "36 + 24 = {b:60}",
+        36
+       ]
+      ]
+     },
+     {
+      "k": "gk",
+      "p": [
+       [
+        "eq",
+        "A. 52 − 28 = 24, not 34",
+        32
+       ],
+       [
+        "eq",
+        "B. 36 + 24 = 60",
+        32
+       ],
+       [
+        "opt",
+        [
+         "A",
+         [
+          "B",
+          "now"
+         ]
+        ]
+       ]
+      ]
+     }
+    ],
+    "pic": {
+     "first": true,
+     "see": []
+    },
+    "boxes": [
+     "−",
+     "24",
+     "+",
+     "60"
+    ]
+   },
+   "line": "A: 24, not 34. B: 60, correct. Shows: checks + with − and − with +.",
+   "materials": "base-ten blocks: 6 rods, 12 cubes",
+   "show": [
+    "−",
+    "+"
+   ],
+   "pick": [
+    1
+   ]
+  }
+ }
+}

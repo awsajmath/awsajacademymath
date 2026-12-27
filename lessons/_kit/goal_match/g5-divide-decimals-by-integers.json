@@ -1,0 +1,433 @@
+{
+ "id": "G5_Divide_decimals_by_integers",
+ "module": "g5_divide_decimals_by_integers",
+ "gap": "Exit 1 needs 2 exchanges and I Do 3 shows only 1. Exit 2 makes the number bigger, but I Do 1 only makes it smaller.",
+ "new": {
+  "ido-2": {
+   "item": "dict(OLD, prompt=\"Work out 8.52 ÷ 6. Exchange what is left over.\", svg=bus(\"8.52\", 6, \"1.42\", carries={2: \"2\", 3: \"1\"}), work=AN(S(\"8.52 ÷ 6 = □\"), \"1.42\"), a=\"1.42\", notes=\"8 ones ÷ 6 = 1, with 2 left. Exchange: 25 tenths. 25 ÷ 6 = 4, with 1 left. Exchange: 12 hundredths. 12 ÷ 6 = 2. 1.42.\")",
+   "g": {
+    "intro": "In this problem we divide and exchange 2 times.",
+    "teach": "What is left moves to the next place as 10 smaller units. 8.52 ÷ 6 = 1.42.",
+    "how": [
+     "8 ÷ 6 = 1, 2 left. Exchange: 25 tenths.",
+     "25 ÷ 6 = 4, 1 left. Exchange: 12 hundredths.",
+     "12 ÷ 6 = 2.",
+     "Read the answer: 1.42."
+    ],
+    "say": "I share each column. / I *exchange* what is left. | 8 ÷ 6 = 1, [2] left. / 25 ÷ 6 = 4, [1] left. / 8.52 ÷ 6 = [1.42].",
+    "tier": "Give the first step: 8 ÷ 6 = 1, 2 left is written. Student does 25 ÷ 6.",
+    "watch": "Writing 1.02. Response: “2 ones are left. Where do they go?”",
+    "concrete": [
+     "Show 8.52 with counters. Share 8 ones into 6 rows: 1 each, 2 left.",
+     "Exchange 2 ones for 20 tenths: 25 tenths. Share: 4 each, 1 left.",
+     "Exchange 1 tenth for 10 hundredths: 12. Share: 2 each. 1.42."
+    ],
+    "visual": [
+     "Bar of 8.52 cut into 6 equal parts.",
+     "Each part is 1.42."
+    ],
+    "words": "How many are left? Exchange them for 10 times as many of the next place.",
+    "best": [
+     {
+      "k": "column",
+      "op": "÷",
+      "a": "8.52",
+      "b": 6,
+      "mode": "steps"
+     },
+     {
+      "k": "pvchart",
+      "cols": [
+       "O",
+       "t",
+       "h"
+      ],
+      "digits": 8.52
+     },
+     {
+      "k": "barmodel",
+      "mode": "share",
+      "total": 8.52,
+      "groups": 6,
+      "each": "?",
+      "answer": 1.42
+     }
+    ]
+   },
+   "g3": {
+    "say": "I exchange what is left, 2 times.",
+    "ask": "How many are left? What do we do with them?",
+    "right": "1.42",
+    "mistake": "Writes 1.02: drops the 2 ones left over."
+   },
+   "steps": {
+    "goal": "We find: 8.52 ÷ 6. We exchange what is left over.",
+    "steps": [
+     "Write 6 outside and 8.52 inside. Put the decimal point on top, over the point inside.",
+     "Ones: 8 ÷ 6 = 1 r 2.",
+     "Exchange the 2 ones left for 20 tenths: 20 + 5 = 25 tenths.",
+     "Tenths: 25 ÷ 6 = 4 r 1. Exchange the 1 tenth left for 10 hundredths: 10 + 2 = 12.",
+     "Hundredths: 12 ÷ 6 = 2.",
+     "So 8.52 ÷ 6 = 1.42."
+    ],
+    "why": "Check: 1.42 × 6 = 8.52.",
+    "say": [
+     "2 ones are left: exchange.",
+     "1 tenth is left: exchange.",
+     "8.52 ÷ 6 = 1.42."
+    ],
+    "answer": "8.52 ÷ 6 = 1.42.",
+    "pic": {
+     "first": true,
+     "see": []
+    },
+    "keep": [
+     {
+      "k": "tab",
+      "head": [
+       "",
+       "O",
+       ".",
+       "t",
+       "h"
+      ],
+      "rows": [
+       [
+        "answer",
+        "",
+        ".",
+        "",
+        ""
+       ],
+       [
+        "6 )",
+        "8",
+        ".",
+        "5",
+        "2"
+       ]
+      ],
+      "first": true
+     },
+     {
+      "k": "tab",
+      "head": [
+       "",
+       "O",
+       ".",
+       "t",
+       "h"
+      ],
+      "rows": [
+       [
+        "answer",
+        "1",
+        ".",
+        "",
+        ""
+       ],
+       [
+        "6 )",
+        "8",
+        ".",
+        "5",
+        "2"
+       ]
+      ],
+      "first": true
+     },
+     {
+      "k": "tab",
+      "head": [
+       "",
+       "O",
+       ".",
+       "t",
+       "h"
+      ],
+      "rows": [
+       [
+        "answer",
+        "1",
+        ".",
+        "",
+        ""
+       ],
+       [
+        "6 )",
+        "8",
+        ".",
+        "25",
+        "2"
+       ]
+      ],
+      "first": true
+     },
+     {
+      "k": "tab",
+      "head": [
+       "",
+       "O",
+       ".",
+       "t",
+       "h"
+      ],
+      "rows": [
+       [
+        "answer",
+        "1",
+        ".",
+        "4",
+        ""
+       ],
+       [
+        "6 )",
+        "8",
+        ".",
+        "25",
+        "12"
+       ]
+      ],
+      "first": true
+     },
+     {
+      "k": "tab",
+      "head": [
+       "",
+       "O",
+       ".",
+       "t",
+       "h"
+      ],
+      "rows": [
+       [
+        "answer",
+        "1",
+        ".",
+        "4",
+        "2"
+       ],
+       [
+        "6 )",
+        "8",
+        ".",
+        "25",
+        "12"
+       ]
+      ],
+      "first": true
+     },
+     [
+      {
+       "k": "tab",
+       "head": [
+        "",
+        "O",
+        ".",
+        "t",
+        "h"
+       ],
+       "rows": [
+        [
+         "answer",
+         "1",
+         ".",
+         "4",
+         "2"
+        ],
+        [
+         "6 )",
+         "8",
+         ".",
+         "25",
+         "12"
+        ]
+       ],
+       "first": true
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "8.52 ÷ 6 = 1.42"
+       ],
+       "size": 34
+      }
+     ]
+    ]
+   },
+   "materials": "place value counters, grid paper"
+  },
+  "exit-1": {
+   "item": "dict(OLD, prompt=\"824 ÷ 4 = 206. What is 8.24 ÷ 4? How do you know?\", work=AN(S(\"8.24 ÷ 4 = □\"), \"2.06\") + lines(1), a=\"2.06: 8.24 is 100 times smaller than 824.\")",
+   "g": {
+    "intro": "In this problem we use 824 ÷ 4 to find 8.24 ÷ 4.",
+    "teach": "8.24 is 100 times smaller than 824, so the answer is 100 times smaller: 2.06.",
+    "how": [
+     "824 → 8.24: each digit moves 2 places right.",
+     "So the answer moves too: 206 → 2.06.",
+     "Write why."
+    ],
+    "say": "8.24 is *100 times smaller* / than 824. / The answer is / 100 times smaller. | 824 ÷ 4 = 206. / 8.24 ÷ 4 = [2.06].",
+    "tier": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+    "watch": "Writing 20.6. Note it: re-teach 100 times smaller, 2 places.",
+    "concrete": [
+     "Show 824 and 8.24 on two charts.",
+     "Each digit of 8.24 is 2 places to the right: 100 times smaller.",
+     "So the answer 206 becomes 2.06."
+    ],
+    "visual": [
+     "Write 824 ÷ 4 = 206. Under it write 8.24 ÷ 4 = ?",
+     "Draw arrows: ÷ 100 on both sides."
+    ],
+    "words": "100 times smaller number, same groups, so 100 times smaller answer.",
+    "best": [
+     {
+      "k": "pvslide",
+      "n": 206,
+      "op": "÷",
+      "by": 100
+     },
+     {
+      "k": "pvchart",
+      "cols": [
+       "H",
+       "T",
+       "O",
+       "t",
+       "h"
+      ],
+      "digits": 8.24
+     },
+     {
+      "k": "column",
+      "op": "÷",
+      "a": "8.24",
+      "b": 4,
+      "mode": "steps"
+     }
+    ]
+   },
+   "g3": {
+    "ask": "What is 7.32 ÷ 3?",
+    "right": "1: 2.44 · 2: 2.06. 8.24 is 100 times smaller than 824, so the answer is 100 times smaller.",
+    "mistake": "Writes 2.1 for 1: drops the 1 one left over instead of exchanging it."
+   },
+   "steps": {
+    "goal": "We find: 8.24 ÷ 4. We know 824 ÷ 4 = 206.",
+    "steps": [
+     "We know 824 ÷ 4 = 206. We want 8.24 ÷ 4.",
+     "8.24 is 100 times smaller than 824. Every digit moves 2 places to the right.",
+     "The answer is 100 times smaller too. Work out 206 ÷ 100.",
+     "So 206 ÷ 100 = 2.06. 8.24 ÷ 4 = 2.06."
+    ],
+    "why": "100 times smaller number, 100 times smaller answer. Check: 2.06 × 4 = 8.24.",
+    "say": [
+     "824 ÷ 4 = 206.",
+     "100 times smaller.",
+     "8.24 ÷ 4 = 2.06."
+    ],
+    "answer": "8.24 ÷ 4 = 2.06, because 8.24 is 100 times smaller than 824.",
+    "keep": [
+     {
+      "k": "gk",
+      "p": [
+       [
+        "eq",
+        "824 ÷ 4 = 206",
+        46
+       ],
+       [
+        "eq",
+        "8.24 ÷ 4 = [?]",
+        46
+       ]
+      ]
+     },
+     {
+      "k": "pv",
+      "cols": "H T O . t h",
+      "rows": [
+       [
+        "start",
+        "824"
+       ],
+       [
+        "÷ 100",
+        "8.24"
+       ]
+      ],
+      "same": true,
+      "move": [
+       0,
+       1
+      ]
+     },
+     [
+      {
+       "k": "pv",
+       "cols": "H T O . t h",
+       "rows": [
+        [
+         "start",
+         "206"
+        ],
+        [
+         "÷ 100",
+         "?.??"
+        ]
+       ],
+       "same": true,
+       "move": [
+        0,
+        1
+       ]
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "eq",
+         "206 ÷ 100 = [?]",
+         38
+        ]
+       ]
+      }
+     ],
+     [
+      {
+       "k": "pv",
+       "cols": "H T O . t h",
+       "rows": [
+        [
+         "start",
+         "206"
+        ],
+        [
+         "÷ 100",
+         "2.06"
+        ]
+       ],
+       "same": true,
+       "move": [
+        0,
+        1
+       ]
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "eq",
+         "8.24 ÷ 4 = {b:2.06}",
+         38
+        ]
+       ]
+      }
+     ]
+    ]
+   },
+   "line": "2.06: makes the answer 100 times smaller and says why.",
+   "materials": "2 place value charts, counters"
+  }
+ }
+}

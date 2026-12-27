@@ -1,0 +1,202 @@
+{
+ "id": "K_1_more_1_less",
+ "module": "k_1_more_1_less",
+ "gap": "The Exit only asked for 1 less. No I Do used the track, but the Exit does.",
+ "swap": [
+  [
+   "ido-1",
+   "wedo-2"
+  ]
+ ],
+ "new": {
+  "exit-0": {
+   "item": "dict(wide=True, prompt=\"What is 1 more and 1 less than 40? Use the track.\", svg=trk(list(range(37, 44)), cell=56, h=50, fs=25, ring=(40,)), work=AN(fr(MORE) + fr(LESS), \"41\", \"39\"), a=\"1 more: 41. 1 less: 39.\")",
+   "g": {
+    "intro": "In this problem we find 1 more and 1 less than 40.",
+    "teach": "1 more is 1 step right. 1 less is 1 step left.",
+    "how": [
+     "Find 40 on the track.",
+     "1 step right: 41. Write 41.",
+     "Go back to 40. 1 step left: 39. Write 39."
+    ],
+    "say": "1 *more* than 40 / is [41]. | 1 *less* than 40 / is [39].",
+    "tier": "First task: 1 more than 5, then 1 less than 5.",
+    "watch": "Writing 39 for 1 more. Response: “More is bigger. Which way do we step?”",
+    "concrete": [
+     "Make 40: 4 ten sticks.",
+     "Add 1 cube: 41. Take it away.",
+     "Exchange 1 ten for 10 cubes. Take 1 cube: 39."
+    ],
+    "visual": [
+     "Draw boxes for 39, 40 and 41.",
+     "Draw 1 step right from 40.",
+     "Draw 1 step left from 40."
+    ],
+    "words": "Start at 40. 1 more: which way? 1 less: which way?",
+    "best": [
+     {
+      "k": "numbertrack",
+      "from": 37,
+      "to": 43,
+      "hide": [
+       39,
+       41
+      ],
+      "marker": 40
+     },
+     {
+      "k": "base10",
+      "a": 40,
+      "op": "show",
+      "cols": [
+       "T",
+       "O"
+      ]
+     },
+     {
+      "k": "bundles",
+      "tens": 4,
+      "ones": 0
+     }
+    ]
+   },
+   "g3": {
+    "say": "Show me what you learned today.",
+    "ask": "What is 1 more than 40? What is 1 less?",
+    "right": "41 and 39",
+    "mistake": "Writes 39 for 1 more: steps the wrong way."
+   },
+   "steps": {
+    "goal": "We find: 1 more and 1 less than 40.",
+    "steps": [
+     "Find 40 on the track.",
+     "1 more is 1 step right: 41.",
+     "Go back to 40. 1 less is 1 step left: 39.",
+     "So 1 more is 41 and 1 less is 39."
+    ],
+    "why": "1 more is the next number. 1 less is the number before.",
+    "say": [
+     "1 more than 40 is 41.",
+     "1 less than 40 is 39."
+    ],
+    "answer": "1 more than 40 is 41. 1 less than 40 is 39.",
+    "pic": {
+     "first": true,
+     "see": []
+    },
+    "keep": [
+     {
+      "k": "gk",
+      "p": [
+       [
+        "trk",
+        [
+         "37",
+         "38",
+         "39",
+         "40",
+         "41",
+         "42",
+         "43"
+        ],
+        {
+         "now": 3,
+         "per": 7
+        }
+       ]
+      ]
+     },
+     {
+      "k": "gk",
+      "p": [
+       [
+        "trk",
+        [
+         "37",
+         "38",
+         "39",
+         "40",
+         "41",
+         "42",
+         "43"
+        ],
+        {
+         "now": 4,
+         "per": 7
+        }
+       ],
+       [
+        "eq",
+        "1 more: {b:41}",
+        38
+       ]
+      ]
+     },
+     {
+      "k": "gk",
+      "p": [
+       [
+        "trk",
+        [
+         "37",
+         "38",
+         "39",
+         "40",
+         "41",
+         "42",
+         "43"
+        ],
+        {
+         "now": 2,
+         "per": 7
+        }
+       ],
+       [
+        "eq",
+        "1 less: {b:39}",
+        38
+       ]
+      ]
+     },
+     {
+      "k": "gk",
+      "p": [
+       [
+        "trk",
+        [
+         "37",
+         "38",
+         "39",
+         "40",
+         "41",
+         "42",
+         "43"
+        ],
+        {
+         "now": 3,
+         "per": 7
+        }
+       ],
+       [
+        "eq",
+        "1 more: {b:41}",
+        38
+       ],
+       [
+        "eq",
+        "1 less: {b:39}",
+        38
+       ]
+      ]
+     }
+    ]
+   },
+   "line": "Steps right for 1 more (41) and left for 1 less (39).",
+   "materials": "1 number track, 37 to 43",
+   "show": [
+    "41",
+    "39"
+   ]
+  }
+ }
+}

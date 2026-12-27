@@ -1,0 +1,286 @@
+{
+ "id": "K_Systematic_number_bonds_within_10",
+ "module": "k_systematic_number_bonds_within_10",
+ "gap": "Exit question 2 used the bonds to 4. I Do 1 shows all the bonds to 4.",
+ "new": {
+  "exit-1": {
+   "item": "dict(OLD, prompt=\"Badr wrote 5 + 1, 4 + 2, 3 + 3, 2 + 4, 1 + 5 for 6. Has Badr found them all? Circle yes or no.\", a=\"No. Missing 6 + 0 and 0 + 6\")",
+   "g": {
+    "intro": "In this problem we check Badr's bonds to 6.",
+    "teach": "Start with all red. End with all yellow. The bonds with 0 are missing.",
+    "how": [
+     "Is 6 + 0 there? No.",
+     "Is 0 + 6 there? No.",
+     "Circle no."
+    ],
+    "say": "*All* means none missing. | [6 + 0] and [0 + 6] / are missing. / I circle [No].",
+    "tier": "Bonds to 2 first: 2 + 0, 1 + 1, 0 + 2.",
+    "watch": "Saying Yes. Response: “All red: what is the bond? Did Badr write it?”",
+    "concrete": [
+     "Line up 6 two-color counters, all red.",
+     "Turn over 1 at a time. Say each bond.",
+     "Find each bond in Badr's list."
+    ],
+    "visual": [
+     "Draw 6 counters, all red.",
+     "Draw a new row with 1 more yellow. Keep going.",
+     "Circle the rows not in Badr's list."
+    ],
+    "words": "Start with all red. Did Badr write that bond?",
+    "best": [
+     {
+      "k": "counters",
+      "n": 6,
+      "rows": 6
+     },
+     {
+      "k": "datatable",
+      "cols": [
+       "red",
+       "yellow"
+      ],
+      "rows": [
+       "turn 0",
+       "turn 1",
+       "turn 2",
+       "turn 3",
+       "turn 4",
+       "turn 5",
+       "turn 6"
+      ],
+      "data": [
+       [
+        "?",
+        "?"
+       ],
+       [
+        5,
+        1
+       ],
+       [
+        4,
+        2
+       ],
+       [
+        3,
+        3
+       ],
+       [
+        2,
+        4
+       ],
+       [
+        1,
+        5
+       ],
+       [
+        "?",
+        "?"
+       ]
+      ],
+      "answers": [
+       6,
+       0,
+       0,
+       6
+      ]
+     },
+     {
+      "k": "partwhole",
+      "whole": 6,
+      "parts": [
+       6,
+       0
+      ]
+     }
+    ]
+   },
+   "g3": {
+    "say": "Show me what you learned today.",
+    "ask": "What are the last 2 bonds to 5? Did Badr find them all?",
+    "right": "1: 1 + 4 = 5 and 0 + 5 = 5 · 2: No. Missing 6 + 0 and 0 + 6",
+    "mistake": "Stops at 1 + 4: leaves out 0 + 5."
+   },
+   "steps": {
+    "goal": "We decide: has Badr found all the bonds to 6?",
+    "steps": [
+     "Start with all red: 6 + 0. Badr does not have it.",
+     "Look at Badr's bonds: 5 + 1 to 1 + 5.",
+     "End with all yellow: 0 + 6. Badr does not have it.",
+     "So circle No. 6 + 0 and 0 + 6 are missing."
+    ],
+    "why": "There are 7 bonds to 6, and Badr has only 5.",
+    "say": [
+     "All means none missing.",
+     "6 + 0 is missing.",
+     "0 + 6 is missing.",
+     "I circle No."
+    ],
+    "answer": "No. Badr is missing 6 + 0 and 0 + 6.",
+    "keep": [
+     {
+      "k": "gk",
+      "p": [
+       [
+        "cu",
+        [
+         [
+          6,
+          "r"
+         ]
+        ],
+        {
+         "per": 11
+        }
+       ],
+       [
+        "eq",
+        "{b:6 + 0} = 6",
+        34
+       ],
+       [
+        "trk",
+        [
+         "5 + 1",
+         "4 + 2",
+         "3 + 3",
+         "2 + 4",
+         "1 + 5"
+        ],
+        {
+         "per": 5
+        }
+       ]
+      ]
+     },
+     {
+      "k": "gk",
+      "p": [
+       [
+        "trk",
+        [
+         "5 + 1",
+         "4 + 2",
+         "3 + 3",
+         "2 + 4",
+         "1 + 5"
+        ],
+        {
+         "per": 5
+        }
+       ],
+       [
+        "cu",
+        [
+         [
+          5,
+          "r"
+         ],
+         [
+          1,
+          "y"
+         ]
+        ],
+        {
+         "per": 11
+        }
+       ],
+       [
+        "cu",
+        [
+         [
+          1,
+          "r"
+         ],
+         [
+          5,
+          "y"
+         ]
+        ],
+        {
+         "per": 11
+        }
+       ]
+      ]
+     },
+     {
+      "k": "gk",
+      "p": [
+       [
+        "cu",
+        [
+         [
+          6,
+          "y"
+         ]
+        ],
+        {
+         "per": 11
+        }
+       ],
+       [
+        "eq",
+        "{b:0 + 6} = 6",
+        34
+       ],
+       [
+        "trk",
+        [
+         "5 + 1",
+         "4 + 2",
+         "3 + 3",
+         "2 + 4",
+         "1 + 5"
+        ],
+        {
+         "per": 5
+        }
+       ]
+      ]
+     },
+     {
+      "k": "gk",
+      "p": [
+       [
+        "trk",
+        [
+         "6 + 0 ?",
+         "0 + 6 ?"
+        ],
+        {
+         "per": 5
+        }
+       ],
+       [
+        "opt",
+        [
+         "Yes",
+         [
+          "No",
+          "now"
+         ]
+        ],
+        {
+         "per": 2
+        }
+       ]
+      ]
+     }
+    ]
+   },
+   "line": "Says No: 6 + 0 and 0 + 6 are missing.",
+   "materials": "6 two-color counters",
+   "pick": [
+    1
+   ],
+   "show": [
+    "1",
+    "4",
+    "5",
+    "0",
+    "5",
+    "5"
+   ]
+  }
+ }
+}

@@ -1,0 +1,197 @@
+{
+ "id": "G5_Draw_shapes_accurately",
+ "module": "g5_draw_shapes_accurately",
+ "gap": "The goal is to draw shapes accurately. The second Exit question only asks the name of a tool.",
+ "new": {
+  "exit-1": {
+   "item": "dict(prompt=\"Draw a rectangle 7 squares long and 3 squares wide. Use a ruler.\", svg=sqgrid(9, 5), work=\"\", a=\"A 7 by 3 rectangle on the squares; all corners are right angles.\")",
+   "g": {
+    "intro": "In this problem we draw a rectangle on squared paper.",
+    "teach": "The lines of the squares meet at right angles. Count the squares along each side, then join the corners with a ruler.",
+    "how": [
+     "Mark 1 corner.",
+     "Count 7 squares across. Mark it.",
+     "Count 3 squares down from both corners.",
+     "Join the 4 corners with a ruler."
+    ],
+    "say": "I count [7] squares across. / I count [3] squares down. | All 4 corners / are *right angles*.",
+    "tier": "Smaller: draw a 2 by 1 rectangle first.",
+    "watch": "Drawing 7 dots, so only 6 squares long. Response: “Count the squares, not the lines.”",
+    "concrete": [
+     "Put a strip of 7 square tiles on squared paper.",
+     "Add 2 more rows of 7: 3 rows.",
+     "Draw around the tiles with a ruler."
+    ],
+    "visual": [
+     "Mark the 4 corners with dots.",
+     "Write 7 along the top and 3 on the side.",
+     "Join the dots with a ruler."
+    ],
+    "words": "Count the squares, not the lines. Is each corner a right angle?",
+    "best": [
+     {
+      "k": "grid",
+      "cols": 9,
+      "rows": 5
+     },
+     {
+      "k": "array",
+      "rows": 3,
+      "cols": 7
+     },
+     {
+      "k": "ruler",
+      "unit": "cm",
+      "length": 15,
+      "start": 0,
+      "end": 7
+     }
+    ]
+   },
+   "g3": {
+    "say": "Do the exit ticket on your own, then check how you feel.",
+    "ask": "Which tool draws the 45° angle? How many squares long is the rectangle?",
+    "right": "1: 65; the triangle has a 5 cm base, 45° and 70° · 2: a 7 by 3 rectangle",
+    "mistake": "Draws 6 squares long for 2: counts the lines, not the squares."
+   },
+   "steps": {
+    "goal": "We draw: a rectangle 7 squares long and 3 squares wide.",
+    "steps": [
+     "Mark 1 corner where 2 lines cross.",
+     "Count 7 squares across. Draw the long side with a ruler.",
+     "Count 3 squares down from each end. Draw the 2 short sides.",
+     "So join the last 2 corners. The rectangle is 7 squares by 3 squares."
+    ],
+    "why": "The lines on squared paper meet at right angles, so all 4 corners are right angles.",
+    "say": [
+     "7 squares across.",
+     "3 squares down.",
+     "All corners are right angles."
+    ],
+    "answer": "A rectangle 7 squares long and 3 squares wide.",
+    "keep": [
+     {
+      "k": "own",
+      "marks": [
+       [
+        "dot",
+        42,
+        42,
+        "r"
+       ]
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "line",
+        42,
+        42,
+        294,
+        42,
+        "r"
+       ],
+       [
+        "t",
+        168,
+        34,
+        "7",
+        "r",
+        30
+       ]
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "line",
+        42,
+        42,
+        294,
+        42,
+        "r"
+       ],
+       [
+        "line",
+        42,
+        42,
+        42,
+        150,
+        "b"
+       ],
+       [
+        "line",
+        294,
+        42,
+        294,
+        150,
+        "b"
+       ],
+       [
+        "t",
+        168,
+        34,
+        "7",
+        "r",
+        30
+       ],
+       [
+        "t",
+        24,
+        106,
+        "3",
+        "b",
+        30
+       ]
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "path",
+        "M42,42 L294,42 L294,150 L42,150 Z",
+        "r"
+       ],
+       [
+        "t",
+        168,
+        34,
+        "7",
+        "r",
+        30
+       ],
+       [
+        "t",
+        24,
+        106,
+        "3",
+        "b",
+        30
+       ]
+      ]
+     }
+    ],
+    "pic": {
+     "first": true,
+     "see": []
+    }
+   },
+   "line": "4 straight sides on the lines, 7 squares by 3 squares.",
+   "materials": "squared paper, 1 ruler",
+   "show": [
+    "65"
+   ],
+   "pick": [],
+   "draw": [
+    [
+     "path",
+     "M42,42 L294,42 L294,150 L42,150 Z",
+     "r"
+    ]
+   ]
+  }
+ }
+}

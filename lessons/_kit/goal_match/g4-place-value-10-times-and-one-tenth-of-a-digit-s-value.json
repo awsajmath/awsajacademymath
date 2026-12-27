@@ -1,0 +1,130 @@
+{
+ "id": "G4_Place_value_10_times_and_one_tenth",
+ "module": "g4_place_value_10_times_one_tenth",
+ "gap": "The goal is to explain with places, and the Exit only asked for 10. You Do had the answer 10 every time and no one tenth.",
+ "swap": [
+  [
+   "youdo-2",
+   "youdo-3"
+  ]
+ ],
+ "new": {
+  "youdo-1": {
+   "item": "dict(OLD, prompt=\"What is one tenth of 4,000?\", svg=pvchart([4000, \"?\"], hot={(0, 0)}, arrows=[DN(0, 1, 0, 1)]), work=AN(frame(f\"4,000 ÷ 10 = {BOX}\"), \"400\"), a=\"400\")",
+   "g": {
+    "intro": "We find one tenth of 4,000.",
+    "teach": "One tenth is ÷ 10. The 4 moves one place to the right: 4 thousands become 4 hundreds.",
+    "how": [
+     "Find the 4: thousands.",
+     "Move it one place to the right: hundreds.",
+     "Write 400."
+    ],
+    "say": "One place to the *right* / is one tenth, ÷ 10. | 4 thousands become / 4 hundreds. / 4,000 ÷ 10 = [400].",
+    "tier": "Smaller: one tenth of 40 first. Then 400, then 4,000.",
+    "watch": "Writing 40. Response: “One place, not two.”",
+    "concrete": [
+     "Build 4,000 with 4 thousand counters.",
+     "Exchange each thousand for 10 hundreds: 40 hundreds.",
+     "Share into 10 equal groups: 4 hundreds each."
+    ],
+    "visual": [
+     "Chart: 4,000. Arrow 1 place right: 400."
+    ],
+    "words": "One tenth: ÷ 10, one place to the right.",
+    "best": [
+     {
+      "k": "pvchart",
+      "cols": [
+       "Th",
+       "H",
+       "T",
+       "O"
+      ],
+      "digits": 4000
+     },
+     {
+      "k": "barmodel",
+      "mode": "share",
+      "total": 4000,
+      "groups": 10,
+      "each": "?",
+      "answer": 400
+     },
+     {
+      "k": "arrowcards",
+      "n": 4000,
+      "split": true
+     }
+    ]
+   },
+   "g3": {
+    "say": "One tenth: one place to the right.",
+    "ask": "Where does the 4 move?",
+    "right": "400",
+    "mistake": "Writes 40: moves the 4 two places."
+   },
+   "steps": {
+    "goal": "We find: one tenth of 4,000. 4,000 ÷ 10 = ?",
+    "steps": [
+     "One tenth means ÷ 10: one place to the right.",
+     "The 4 is in the thousands. Move it to the hundreds.",
+     "4 thousands become 4 hundreds.",
+     "So 4,000 ÷ 10 = 400."
+    ],
+    "why": "10 × 400 = 4,000.",
+    "say": [
+     "4 thousands become 4 hundreds.",
+     "4,000 ÷ 10 = 400."
+    ],
+    "answer": "4,000 ÷ 10 = 400."
+   },
+   "materials": "4 thousand counters, 40 hundred counters",
+   "draw": [
+    [
+     "t",
+     142,
+     160,
+     "4",
+     "r",
+     40
+    ],
+    [
+     "t",
+     237,
+     160,
+     "0",
+     "r",
+     40
+    ],
+    [
+     "t",
+     332,
+     160,
+     "0",
+     "r",
+     40
+    ]
+   ]
+  },
+  "exit-0": {
+   "item": "dict(OLD, work=AN(frame(f\"From 90 to 900, the 9 moves {BOX} place(s) left.\") + frame(f\"900 is {BOX} times 90.\") + frame(f\"500 ÷ 10 = {BOX}\"), \"1\", \"10\", \"50\"), a=\"1 place · 10 times · 50\")",
+   "text": [
+    [
+     "Tier 2-3",
+     "Tier 2-3"
+    ]
+   ],
+   "g3": {
+    "say": "Work alone and show me what you learned today.",
+    "ask": "900 is how many times 90? How do you know?",
+    "right": "1 place · 10 times · 50",
+    "mistake": "Writes 5 for 500 ÷ 10: moves the digit 2 places."
+   },
+   "show": [
+    "1",
+    "10",
+    "50"
+   ]
+  }
+ }
+}

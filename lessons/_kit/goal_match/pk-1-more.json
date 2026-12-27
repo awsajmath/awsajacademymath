@@ -1,0 +1,192 @@
+{
+ "id": "PK_1_more",
+ "module": "pk_1_more",
+ "gap": "The Exit asked 1 more than 3 again. Students saw it in the I Do, the We Do and the You Do.",
+ "new": {
+  "exit-0": {
+   "item": "dict(OLD, svg=side(fiveframe(4, s=96), track(1, 5, s=84), gap=60), a=\"5. “1 more than 4 is 5.”\")",
+   "g": {
+    "intro": "In this problem we put 1 more counter. There are 4.",
+    "teach": "1 more is the next number, 1 step on the track. 1 more than 4 is 5.",
+    "how": [
+     "Count the counters: 4.",
+     "Put 1 more counter in the next box.",
+     "Say: “1 more than 4 is 5.”",
+     "Point to 5 on the track."
+    ],
+    "say": "Put 1 more. / *Count on*. | 1 more than 4 / is [5].",
+    "tier": "Show 2 counters. Put 1 more. Count: 3.",
+    "watch": "Pointing to 4 on the track. Response: “Did you count the new counter?”",
+    "concrete": [
+     "Put 4 counters on a five frame.",
+     "Put 1 more. Count: 5.",
+     "Stand on 5 on a floor track."
+    ],
+    "visual": [
+     "Point to 4 on the track.",
+     "Step 1 box: 5."
+    ],
+    "words": "Put 1 more counter. How many now?",
+    "best": [
+     {
+      "k": "tenframe",
+      "count": 4,
+      "five": true
+     },
+     {
+      "k": "numbertrack",
+      "from": 1,
+      "to": 5,
+      "marker": 4,
+      "hide": [
+       5
+      ]
+     },
+     {
+      "k": "fingers",
+      "n": 4
+     }
+    ]
+   },
+   "g3": {
+    "say": "Put 1 more counter in the five frame.",
+    "ask": "How many counters now?",
+    "right": "5. 1 more than 4 is 5.",
+    "mistake": "Points to 4: does not count the new counter."
+   },
+   "steps": {
+    "goal": "We find: how many counters there are now.",
+    "steps": [
+     "Look. There are 4 counters.",
+     "Put 1 more. How many now?",
+     "So there are 5. Point to 5."
+    ],
+    "why": "1 more is the next number on the track.",
+    "say": [
+     "4 counters and 1 more.",
+     "1 more than 4 is 5."
+    ],
+    "answer": "There are 5 counters now. 1 more than 4 is 5.",
+    "keep": [
+     {
+      "k": "own",
+      "marks": [
+       [
+        "t",
+        52,
+        122,
+        "1",
+        "b",
+        32
+       ],
+       [
+        "t",
+        148,
+        122,
+        "2",
+        "b",
+        32
+       ],
+       [
+        "t",
+        244,
+        122,
+        "3",
+        "b",
+        32
+       ],
+       [
+        "t",
+        340,
+        122,
+        "4",
+        "b",
+        32
+       ]
+      ],
+      "crop": [
+       0,
+       -4,
+       492,
+       150
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "paint",
+        "M399,52a37,37 0 1,0 74,0a37,37 0 1,0 -74,0Z",
+        "y",
+        1
+       ]
+      ],
+      "crop": [
+       0,
+       -4,
+       492,
+       150
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "paint",
+        "M399,52a37,37 0 1,0 74,0a37,37 0 1,0 -74,0Z",
+        "y",
+        1
+       ],
+       [
+        "path",
+        "M846 6Q888 -38 930 6M914 -2L930 6L928 -12",
+        "b"
+       ],
+       [
+        "ring",
+        893.0,
+        15.0,
+        74,
+        74,
+        "b"
+       ]
+      ],
+      "crop": [
+       0,
+       -50,
+       976,
+       165
+      ]
+     }
+    ],
+    "pic": {
+     "first": true,
+     "see": []
+    }
+   },
+   "line": "Says 1 more than 4 is 5 and points to 5.",
+   "materials": "5 counters, 1 five frame, 1 number track",
+   "draw": [
+    [
+     "paint",
+     "M399,52a37,37 0 1,0 74,0a37,37 0 1,0 -74,0Z",
+     "y",
+     1
+    ],
+    [
+     "path",
+     "M846 6Q888 -38 930 6M914 -2L930 6L928 -12",
+     "b"
+    ],
+    [
+     "ring",
+     893.0,
+     15.0,
+     74,
+     74,
+     "r"
+    ]
+   ]
+  }
+ }
+}

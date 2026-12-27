@@ -1,0 +1,595 @@
+{
+ "id": "G4_Read_and_interpret_line_graphs",
+ "module": "g4_read_and_interpret_line_graphs",
+ "gap": "The Exit had no graph and gave both readings in words. Question 2 used the same time as I Do 2.",
+ "new": {
+  "exit-0": {
+   "item": "dict(wide=True, multistep=False, prompt=\"How much does it fall from minute 8 to 9?\", svg=P(lgraph([\"4\", \"5\", \"6\", \"7\", \"8\", \"9\"], 120, 20, [([100, 110, 110, 110, 100, 95], LINE2, \"\")], \"time (minutes)\", \"heart rate\", w=560, h=300, fs=30, minor=4)).replace('viewBox=\"-76.0 0.0 712.0 300.0\" width=\"712.0\"', 'viewBox=\"0 0 560 300\" width=\"560\"'), work=AN(DIFF, \"100\", \"95\", \"5\"), a=\"100 − 95 = 5\")",
+   "g": {
+    "intro": "In this problem we read 2 points on the graph. Then we find the difference.",
+    "teach": "Minute 8 is at 100. Minute 9 is halfway between 90 and 100: 95. 100 − 95 = 5.",
+    "how": [
+     "Go up from 8 to the line, then across: 100.",
+     "Go up from 9 to the line, then across: 95.",
+     "Subtract: 100 − 95 = 5."
+    ],
+    "say": "I go *up*, then *across*. / Minute 8: [100]. / Minute 9: [95]. | 100 − 95 = [5]. / It falls by [5].",
+    "tier": "Find minute 8 only. Put a ruler up, then across: 100.",
+    "watch": "Writing 100 − 90. Response: “Each small line is 5. Is the point on 90 or higher?”",
+    "concrete": [
+     "Put a ruler up from minute 8. Turn it across: 100.",
+     "Do the same at minute 9: 95.",
+     "Put 100 and 95 on a number line. Count the gap: 5."
+    ],
+    "visual": [
+     "Ring the 2 points on the graph.",
+     "Draw a bar of 100 and a bar of 95. The gap is 5."
+    ],
+    "words": "Go up from the time to the line, then across.",
+    "best": [
+     {
+      "k": "linegraph",
+      "job": "grid",
+      "x1": 10,
+      "y1": 120,
+      "ys": 10,
+      "yn": 20,
+      "xt": "time (minutes)",
+      "yt": "heart rate",
+      "lines": [
+       {
+        "v": [
+         60,
+         70,
+         75,
+         85,
+         100,
+         110,
+         110,
+         110,
+         100,
+         95,
+         95
+        ],
+        "c": "r"
+       }
+      ],
+      "steps": [
+       [
+        "Find {8} minutes. Go up to the point.",
+        [
+         "pt",
+         "a",
+         8,
+         100,
+         "100",
+         "o",
+         "u"
+        ]
+       ],
+       [
+        "Find {9} minutes. Go up to the point.",
+        [
+         "pt",
+         "b",
+         9,
+         95,
+         "95",
+         "g",
+         "u"
+        ]
+       ],
+       [
+        "The points are at |100| and ~95~. Subtract.",
+        [
+         "-",
+         "a",
+         "b"
+        ]
+       ],
+       [
+        "100 − 95 = [5]. // It goes down, so subtract. // It falls by *5*."
+       ]
+      ],
+      "eq": [
+       "100 − 95 =",
+       "5"
+      ]
+     },
+     {
+      "k": "barmodel",
+      "mode": "compare",
+      "bars": [
+       {
+        "label": "minute 8",
+        "value": 100
+       },
+       {
+        "label": "minute 9",
+        "value": 95
+       }
+      ],
+      "diff": "?",
+      "answer": 5
+     },
+     {
+      "k": "numberline",
+      "from": 90,
+      "to": 100,
+      "step": 5,
+      "labels": "all",
+      "marks": [
+       95,
+       100
+      ]
+     }
+    ]
+   },
+   "g3": {
+    "say": "Work alone and show me what you learned today.",
+    "ask": "What is the heart rate at minute 8? At minute 9?",
+    "right": "1: 100 − 95 = 5 · 2: No. There is no point at 4 and a half minutes, only an estimate.",
+    "mistake": "1: Writes 100 − 90 = 10: reads the point at minute 9 as 90."
+   },
+   "steps": {
+    "goal": "We find: how much the heart rate falls.",
+    "steps": [
+     "Minute 8: go up to the point. Go across to the side: 100.",
+     "Minute 9: go up to the point. Go across: halfway between 90 and 100. It is 95.",
+     "The line goes down. Subtract: 100 − 95.",
+     "So 100 − 95 = 5. The heart rate falls by 5."
+    ],
+    "why": "The difference between the 2 readings tells how much it falls.",
+    "say": [
+     "Minute 8 is 100.",
+     "Minute 9 is 95.",
+     "It falls by 5."
+    ],
+    "answer": "100 − 95 = 5. It falls by 5.",
+    "keep": [
+     {
+      "k": "own",
+      "marks": [
+       [
+        "line",
+        441.2,
+        198,
+        441.2,
+        63,
+        "b"
+       ],
+       [
+        "line",
+        441.2,
+        63,
+        133.8,
+        63,
+        "b"
+       ],
+       [
+        "dot",
+        441.2,
+        63,
+        "b"
+       ]
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "line",
+        518,
+        198,
+        518,
+        69.8,
+        "b"
+       ],
+       [
+        "line",
+        518,
+        69.8,
+        133.8,
+        69.8,
+        "b"
+       ],
+       [
+        "dot",
+        518,
+        69.8,
+        "b"
+       ]
+      ]
+     },
+     [
+      {
+       "k": "own",
+       "marks": [
+        [
+         "ring",
+         420,
+         42,
+         118,
+         48,
+         "r"
+        ]
+       ],
+       "h": 260
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "100 − 95 = ?"
+       ]
+      }
+     ],
+     [
+      {
+       "k": "own",
+       "marks": [
+        [
+         "ring",
+         420,
+         42,
+         118,
+         48,
+         "r"
+        ]
+       ],
+       "h": 260
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "100 − 95 = 5"
+       ]
+      }
+     ]
+    ],
+    "pic": {
+     "first": true,
+     "see": []
+    },
+    "boxes": [
+     "100",
+     "95",
+     "5"
+    ]
+   },
+   "line": "Reads 2 points and subtracts: 5.",
+   "materials": "a ruler, the graph",
+   "show": [
+    "100",
+    "95",
+    "5"
+   ],
+   "pick": [
+    1
+   ]
+  },
+  "exit-1": {
+   "item": "dict(wide=True, prompt=\"Can you read the exact heart rate at 4 and a half minutes? Circle. Explain why.\", work=f'<p class=\"frame\">{pick(\"Yes\", \"No\")}</p>' + lines(1), a=\"No. There is no point there, only an estimate.\")",
+   "g": {
+    "intro": "In this problem we decide: is it exact, or an estimate?",
+    "teach": "The graph has a point at 4 minutes and at 5 minutes. There is no point at 4 and a half. We can only estimate: about 105.",
+    "how": [
+     "Find 4 and a half minutes, between 4 and 5.",
+     "Look for a point there. There is no point.",
+     "Circle No. Write why."
+    ],
+    "say": "There is [no] point there, / so it is an *estimate*. | I circle [No].",
+    "tier": "Point to minute 4. Is there a point? Yes. Then ask about 4 and a half.",
+    "watch": "Circling Yes, it is 105. Response: “Is there a point? Then it is about 105.”",
+    "concrete": [
+     "Put a ruler up from halfway between 4 and 5.",
+     "There is no point there. We can only say about 105."
+    ],
+    "visual": [
+     "Ring the points at 4 and 5.",
+     "Put a ? between them."
+    ],
+    "words": "No point means no exact reading. We estimate.",
+    "best": [
+     {
+      "k": "linegraph",
+      "job": "grid",
+      "x1": 10,
+      "y1": 120,
+      "ys": 10,
+      "yn": 20,
+      "xt": "time (minutes)",
+      "yt": "heart rate",
+      "lines": [
+       {
+        "v": [
+         60,
+         70,
+         75,
+         85,
+         100,
+         110,
+         110,
+         110,
+         100,
+         95,
+         95
+        ],
+        "c": "r"
+       }
+      ],
+      "steps": [
+       [
+        "Find {4 and a half} minutes. It is between 4 and 5.",
+        [
+         "rg",
+         "r",
+         4.5,
+         -7,
+         0.45,
+         14,
+         "y"
+        ]
+       ],
+       [
+        "There is a point at 4 minutes: |100|. There is a point at 5 minutes: ~110~.",
+        [
+         "pt",
+         "a",
+         4,
+         100,
+         "100",
+         "o",
+         "u"
+        ],
+        [
+         "pt",
+         "b",
+         5,
+         110,
+         "110",
+         "g",
+         "u"
+        ]
+       ],
+       [
+        "Go up from 4 and a half. There is a line, but |no point|.",
+        [
+         "go",
+         "u",
+         4.5,
+         0,
+         4.5,
+         104,
+         "o"
+        ]
+       ],
+       [
+        "[No]. We can only estimate: about 105. // There is no reading between the points. // No point: *only an estimate*.",
+        [
+         "ln",
+         "l",
+         0,
+         105,
+         4.5,
+         105,
+         "b",
+         1
+        ]
+       ]
+      ],
+      "eq": [
+       "The exact heart rate?",
+       "No"
+      ]
+     },
+     {
+      "k": "datatable",
+      "corner": "Minute",
+      "cols": [
+       "Heart rate"
+      ],
+      "rows": [
+       "4",
+       "4 and a half",
+       "5"
+      ],
+      "data": [
+       [
+        "100"
+       ],
+       [
+        "?"
+       ],
+       [
+        "110"
+       ]
+      ],
+      "work": {
+       "do": "table",
+       "head": [
+        "Minute",
+        "Heart rate"
+       ],
+       "rows": [
+        [
+         "4",
+         "100"
+        ],
+        [
+         "4 and a half",
+         "no reading@1"
+        ],
+        [
+         "5",
+         "110"
+        ]
+       ],
+       "say": [
+        "The table has 4 minutes: {100}. It has 5 minutes: {110}.",
+        "4 and a half is between them. There is |no reading|.",
+        "[No]. It is only an estimate: about 105. // We did not measure at 4 and a half minutes. // No reading: *only an estimate*."
+       ],
+       "eq": [
+        "The exact heart rate?",
+        "No"
+       ],
+       "hl": [
+        [
+         0,
+         2
+        ],
+        1,
+        1
+       ]
+      }
+     }
+    ]
+   },
+   "steps": {
+    "goal": "We decide: can we read the exact heart rate at 4 and a half minutes?",
+    "steps": [
+     "Look at the graph. There is a point at each full minute.",
+     "Find the points at 4 minutes and at 5 minutes.",
+     "4 and a half minutes is between them. There is no point there.",
+     "So circle No. There is no point there. We can only estimate."
+    ],
+    "why": "The line between 2 points only shows about how it changed.",
+    "say": [
+     "There is a point at each minute.",
+     "No point at 4 and a half.",
+     "We can only estimate."
+    ],
+    "answer": "No. There is no point there, so we can only estimate.",
+    "keep": [
+     {
+      "k": "chart",
+      "as": "line",
+      "max": 120,
+      "step": 20,
+      "xl": "time (minutes)",
+      "yl": "heart rate",
+      "cats": [
+       "4",
+       "5",
+       "6",
+       "7",
+       "8",
+       "9"
+      ],
+      "vals": [
+       100,
+       110,
+       110,
+       110,
+       100,
+       95
+      ]
+     },
+     {
+      "k": "chart",
+      "as": "line",
+      "max": 120,
+      "step": 20,
+      "xl": "time (minutes)",
+      "yl": "heart rate",
+      "cats": [
+       "4",
+       "5",
+       "6",
+       "7",
+       "8",
+       "9"
+      ],
+      "vals": [
+       100,
+       110,
+       110,
+       110,
+       100,
+       95
+      ],
+      "hl": [
+       0,
+       1
+      ]
+     },
+     {
+      "k": "line",
+      "lo": 4,
+      "hi": 5,
+      "step": 0.5,
+      "lab": [
+       4,
+       5
+      ],
+      "pts": [
+       [
+        4,
+        "point",
+        "b"
+       ],
+       [
+        5,
+        "point",
+        "b"
+       ]
+      ],
+      "ask": [
+       4.5
+      ]
+     },
+     [
+      {
+       "k": "line",
+       "lo": 4,
+       "hi": 5,
+       "step": 0.5,
+       "lab": [
+        4,
+        5
+       ],
+       "pts": [
+        [
+         4,
+         "point",
+         "b"
+        ],
+        [
+         5,
+         "point",
+         "b"
+        ]
+       ],
+       "ask": [
+        4.5
+       ]
+      },
+      {
+       "k": "cards",
+       "items": [
+        "Yes",
+        "No"
+       ],
+       "now": [
+        1
+       ]
+      }
+     ]
+    ],
+    "pic": {
+     "first": true,
+     "see": []
+    }
+   },
+   "line": "Knows exact and estimate: no point, no exact reading.",
+   "show": [
+    "100",
+    "95",
+    "5"
+   ],
+   "pick": [
+    1
+   ]
+  }
+ }
+}

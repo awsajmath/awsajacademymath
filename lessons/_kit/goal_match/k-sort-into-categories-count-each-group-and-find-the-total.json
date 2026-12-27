@@ -1,0 +1,432 @@
+{
+ "id": "K_Sort_count_find_total",
+ "module": "k_sort_count_find_total",
+ "gap": "The Exit (4, 3, total 7) had the same numbers as I Do 2. Students could write 7 with no counting.",
+ "new": {
+  "exit-0": {
+   "item": "dict(OLD, svg=MT(mix(((\"ball\", RED), 6), ((\"bear\", None), 3), cols=3, seed=3), [(\"ball\", RED), (\"bear\", None)]), a=\"balls 6, bears 3, total 9\")",
+   "g": {
+    "intro": "In this problem we sort balls and bears.",
+    "teach": "Count each group. Then count all to find the total.",
+    "how": [
+     "Count the balls: 6. Write 6.",
+     "Count the bears: 3. Write 3.",
+     "Count on from 6: 7, 8, 9. Write 9."
+    ],
+    "say": "Balls [6], bears [3]. | I count all. / The *total* is [9].",
+    "tier": "2 balls and 1 bear first. How many in all?",
+    "watch": "Writing 6 for the total. Response: “The total is balls and bears.”",
+    "concrete": [
+     "Put a red counter for each ball: 6.",
+     "Put a brown counter for each bear: 3.",
+     "Count them all: 9."
+    ],
+    "visual": [
+     "Point to each ball and count: 6.",
+     "Point to each bear and count: 3.",
+     "Count on from 6: 7, 8, 9."
+    ],
+    "words": "Count each group. Then count all.",
+    "best": [
+     {
+      "k": "objects",
+      "items": [
+       {
+        "kind": "ball",
+        "n": 6,
+        "color": "red"
+       },
+       {
+        "kind": "teddy",
+        "n": 3
+       }
+      ]
+     },
+     {
+      "k": "tenframe",
+      "count": 6,
+      "count2": 3
+     },
+     {
+      "k": "partwhole",
+      "whole": "?",
+      "parts": [
+       6,
+       3
+      ],
+      "answer": 9
+     }
+    ]
+   },
+   "g3": {
+    "say": "Show me what you learned today.",
+    "ask": "How many balls? How many bears? What is the total?",
+    "right": "balls 6, bears 3, total 9",
+    "mistake": "Writes 6 for the total: copies a group."
+   },
+   "steps": {
+    "goal": "We find: how many in each group, and the total.",
+    "steps": [
+     "Count the balls: 1, 2, 3, 4, 5, 6.",
+     "Count the bears: 1, 2, 3.",
+     "Now count all. The balls are 6. Count the bears: 7, 8, 9.",
+     "So there are 6 balls and 3 bears. The total is 9."
+    ],
+    "why": "6 and 3 make 9.",
+    "say": [
+     "Count each group.",
+     "Then count all.",
+     "The total is 9."
+    ],
+    "answer": "There are 6 balls and 3 bears. The total is 9.",
+    "keep": [
+     {
+      "k": "own",
+      "marks": [
+       [
+        "t",
+        39.4,
+        48.4,
+        "1",
+        "w",
+        26
+       ],
+       [
+        "t",
+        100.7,
+        49.0,
+        "2",
+        "w",
+        26
+       ],
+       [
+        "t",
+        37.1,
+        111.4,
+        "3",
+        "w",
+        26
+       ],
+       [
+        "t",
+        167.0,
+        107.7,
+        "4",
+        "w",
+        26
+       ],
+       [
+        "t",
+        103.4,
+        164.5,
+        "5",
+        "w",
+        26
+       ],
+       [
+        "t",
+        163.3,
+        171.7,
+        "6",
+        "w",
+        26
+       ],
+       [
+        "t",
+        366,
+        71,
+        "6",
+        "b",
+        28
+       ]
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "t",
+        163.3,
+        45.7,
+        "1",
+        "w",
+        28
+       ],
+       [
+        "t",
+        99.6,
+        107.3,
+        "2",
+        "w",
+        28
+       ],
+       [
+        "t",
+        45.4,
+        169.8,
+        "3",
+        "w",
+        28
+       ],
+       [
+        "t",
+        366,
+        71,
+        "6",
+        "b",
+        28
+       ],
+       [
+        "t",
+        366,
+        125,
+        "3",
+        "b",
+        28
+       ]
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "t",
+        39.4,
+        48.4,
+        "1",
+        "w",
+        26
+       ],
+       [
+        "t",
+        100.7,
+        49.0,
+        "2",
+        "w",
+        26
+       ],
+       [
+        "t",
+        37.1,
+        111.4,
+        "3",
+        "w",
+        26
+       ],
+       [
+        "t",
+        167.0,
+        107.7,
+        "4",
+        "w",
+        26
+       ],
+       [
+        "t",
+        103.4,
+        164.5,
+        "5",
+        "w",
+        26
+       ],
+       [
+        "t",
+        163.3,
+        171.7,
+        "6",
+        "w",
+        26
+       ],
+       [
+        "t",
+        163.3,
+        45.7,
+        "7",
+        "w",
+        28
+       ],
+       [
+        "t",
+        99.6,
+        107.3,
+        "8",
+        "w",
+        28
+       ],
+       [
+        "t",
+        45.4,
+        169.8,
+        "?",
+        "w",
+        28
+       ],
+       [
+        "t",
+        366,
+        71,
+        "6",
+        "b",
+        28
+       ],
+       [
+        "t",
+        366,
+        125,
+        "3",
+        "b",
+        28
+       ],
+       [
+        "t",
+        366,
+        179,
+        "?",
+        "b",
+        28
+       ]
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "t",
+        39.4,
+        48.4,
+        "1",
+        "w",
+        26
+       ],
+       [
+        "t",
+        100.7,
+        49.0,
+        "2",
+        "w",
+        26
+       ],
+       [
+        "t",
+        37.1,
+        111.4,
+        "3",
+        "w",
+        26
+       ],
+       [
+        "t",
+        167.0,
+        107.7,
+        "4",
+        "w",
+        26
+       ],
+       [
+        "t",
+        103.4,
+        164.5,
+        "5",
+        "w",
+        26
+       ],
+       [
+        "t",
+        163.3,
+        171.7,
+        "6",
+        "w",
+        26
+       ],
+       [
+        "t",
+        163.3,
+        45.7,
+        "7",
+        "w",
+        28
+       ],
+       [
+        "t",
+        99.6,
+        107.3,
+        "8",
+        "w",
+        28
+       ],
+       [
+        "t",
+        45.4,
+        169.8,
+        "9",
+        "w",
+        28
+       ],
+       [
+        "t",
+        366,
+        71,
+        "6",
+        "b",
+        28
+       ],
+       [
+        "t",
+        366,
+        125,
+        "3",
+        "b",
+        28
+       ],
+       [
+        "t",
+        366,
+        179,
+        "9",
+        "b",
+        28
+       ]
+      ]
+     }
+    ],
+    "pic": {
+     "first": true,
+     "see": []
+    }
+   },
+   "line": "Counts each group and all: 6, 3, 9.",
+   "materials": "6 red counters, 3 brown counters",
+   "show": [
+    "6",
+    "3",
+    "9"
+   ],
+   "draw": [
+    [
+     "t",
+     366,
+     71,
+     "6",
+     "r",
+     28
+    ],
+    [
+     "t",
+     366,
+     125,
+     "3",
+     "r",
+     28
+    ],
+    [
+     "t",
+     366,
+     179,
+     "9",
+     "r",
+     28
+    ]
+   ]
+  }
+ }
+}

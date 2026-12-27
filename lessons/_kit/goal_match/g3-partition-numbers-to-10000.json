@@ -1,0 +1,131 @@
+{
+ "id": "G3_Partition_numbers_to_10000",
+ "module": "g3_partition_numbers_to_10000",
+ "gap": "We Do 3 also asks for the number in words. No I Do shows it and it is not the goal.",
+ "new": {
+  "wedo-2": {
+   "item": "dict(OLD, prompt=\"Write 3,472 in expanded form.\", work=AN(frs(\"3,472 = {B} + {B}\", \"+ {B} + {B}\"), \"3,000\", \"400\", \"70\", \"2\"), a=\"3,472 = 3,000 + 400 + 70 + 2\")",
+   "g": {
+    "intro": "In this problem we write 3,472 in expanded form.",
+    "teach": "Expanded form shows what each digit is worth: 3,000 + 400 + 70 + 2.",
+    "how": [
+     "Say each column: 3 thousands, 4 hundreds, 7 tens, 2 ones.",
+     "Write what each digit is worth.",
+     "Put + between the parts."
+    ],
+    "say": "*Expanded form* / shows each value. | 3,472 = [3,000] + [400] / + [70] + [2].",
+    "tier": "Start with 472 = 400 + 70 + 2. Then add the thousands.",
+    "watch": "Writing 3 + 4 + 7 + 2. Response: “Which column is the 3 in? What is it worth?”",
+    "concrete": [
+     "Build 3,472 with place value counters on a chart mat.",
+     "Count each column: 3 thousands, 4 hundreds, 7 tens, 2 ones.",
+     "Exchange each column's counters for 1 card with its value."
+    ],
+    "visual": [
+     "Draw the Th | H | T | O chart.",
+     "Write 3,472 in it.",
+     "Write the value under each column."
+    ],
+    "words": "Each digit is worth its column.",
+    "best": [
+     {
+      "k": "pvchart",
+      "digits": 3472
+     },
+     {
+      "k": "base10",
+      "a": 3472,
+      "op": "show",
+      "cols": [
+       "Th",
+       "H",
+       "T",
+       "O"
+      ]
+     },
+     {
+      "k": "arrowcards",
+      "n": 3472,
+      "split": true
+     }
+    ]
+   },
+   "g3": {
+    "say": "Say each column first. Then write what it is worth.",
+    "ask": "What is the 4 worth?",
+    "right": "3,000 + 400 + 70 + 2",
+    "mistake": "Writes 3 + 4 + 7 + 2: writes the digits, not their values."
+   },
+   "steps": {
+    "goal": "We find: 3,472 in expanded form.",
+    "steps": [
+     "Write 3,472 in a place value chart.",
+     "Thousands: 3. Hundreds: 4. Tens: 7. Ones: 2.",
+     "Write each value: the digit, then a 0 for each place after it.",
+     "So 3,472 = 3,000 + 400 + 70 + 2."
+    ],
+    "why": "Each part is a digit's value: 3 thousands, 4 hundreds, 7 tens and 2 ones.",
+    "say": [
+     "Each digit has a column.",
+     "The column gives its value."
+    ],
+    "answer": "3,472 = 3,000 + 400 + 70 + 2.",
+    "keep": [
+     {
+      "k": "pv",
+      "cols": "Th H T O",
+      "rows": [
+       "3,472"
+      ]
+     },
+     {
+      "k": "pv",
+      "cols": "Th H T O",
+      "rows": [
+       "3,472"
+      ],
+      "hl": [
+       "Th",
+       "H",
+       "T",
+       "O"
+      ]
+     },
+     [
+      {
+       "k": "pv",
+       "cols": "Th H T O",
+       "rows": [
+        "3,472"
+       ]
+      },
+      {
+       "k": "tab",
+       "head": [
+        "3 thousands",
+        "4 hundreds",
+        "7 tens",
+        "2 ones"
+       ],
+       "rows": [
+        [
+         "3,000",
+         "400",
+         "70",
+         "2"
+        ]
+       ]
+      }
+     ],
+     {
+      "k": "eq",
+      "rows": [
+       "3,472 = 3,000 + 400 + 70 + 2"
+      ]
+     }
+    ]
+   },
+   "materials": "place value counters, a Th | H | T | O chart mat"
+  }
+ }
+}

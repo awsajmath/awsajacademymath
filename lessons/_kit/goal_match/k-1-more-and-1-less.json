@@ -1,0 +1,215 @@
+{
+ "id": "K_1_more_and_1_less",
+ "module": "k_1_more_and_1_less",
+ "gap": "The Exit uses a track, but no I Do did, and 1 less than 20 was already in We Do. No You Do asked 1 less.",
+ "swap": [
+  [
+   "ido-1",
+   "wedo-3"
+  ],
+  [
+   "youdo-0",
+   "youdo-3"
+  ]
+ ],
+ "new": {
+  "exit-0": {
+   "item": "dict(OLD, prompt=\"Use the track.\", work=AN(frs(\"1 more than 19 is {B}.\", \"1 less than 16 is {B}.\"), \"20\", \"15\"), a=\"20 and 15\")",
+   "g": {
+    "intro": "In this problem we find 1 more and 1 less on the track.",
+    "teach": "1 more is the next number: 20. 1 less is the number before: 15.",
+    "how": [
+     "Find 19. Jump 1 box right.",
+     "Write 20.",
+     "Find 16. Jump 1 box left.",
+     "Write 15."
+    ],
+    "say": "*1 more* is after. / *1 less* is before. | 1 more than 19 is [20]. / 1 less than 16 is [15].",
+    "tier": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+    "watch": "Writing 18 and 17 (mixes more and less). Response: “More goes right. Less goes left.”",
+    "concrete": [
+     "Make 19 with cubes: a tower of 10 and 9 more.",
+     "Add 1 cube. Count: 20.",
+     "Make 16. Take 1 cube away. Count: 15."
+    ],
+    "visual": [
+     "Point to 19 on the track.",
+     "Jump 1 box right.",
+     "Point to 16. Jump 1 box left."
+    ],
+    "words": "More: add 1, step right. Less: take 1, step left.",
+    "best": [
+     {
+      "k": "numbertrack",
+      "from": 14,
+      "to": 20,
+      "hide": [
+       20,
+       15
+      ],
+      "marker": 19
+     },
+     {
+      "k": "tenframe",
+      "count": 19,
+      "frames": 2
+     },
+     {
+      "k": "numberline",
+      "from": 14,
+      "to": 20,
+      "labels": "all",
+      "marks": [
+       19,
+       16
+      ]
+     }
+    ]
+   },
+   "g3": {
+    "say": "Show me what you learned today.",
+    "ask": "What is 1 more than 19? What is 1 less than 16?",
+    "right": "20 and 15",
+    "mistake": "Writes 18 and 17: mixes up more and less."
+   },
+   "steps": {
+    "goal": "We find: 1 more than 19 and 1 less than 16.",
+    "steps": [
+     "Find 19. 1 more is 1 step right.",
+     "1 more than 19 is 20.",
+     "Find 16. 1 less is 1 step left.",
+     "So 1 more than 19 is 20. 1 less than 16 is 15."
+    ],
+    "why": "20 comes just after 19. 15 comes just before 16.",
+    "say": [
+     "1 more than 19 is 20.",
+     "1 less than 16 is 15."
+    ],
+    "answer": "1 more than 19 is 20. 1 less than 16 is 15.",
+    "keep": [
+     {
+      "k": "gk",
+      "p": [
+       [
+        "trk",
+        [
+         "14",
+         "15",
+         "16",
+         "17",
+         "18",
+         "19",
+         "20"
+        ],
+        {
+         "now": 5,
+         "per": 7
+        }
+       ],
+       [
+        "t",
+        "1 more →",
+        "r",
+        26
+       ]
+      ]
+     },
+     {
+      "k": "gk",
+      "p": [
+       [
+        "trk",
+        [
+         "14",
+         "15",
+         "16",
+         "17",
+         "18",
+         "19",
+         "20"
+        ],
+        {
+         "now": 6,
+         "per": 7
+        }
+       ],
+       [
+        "eq",
+        "1 more than 19 is {b:20}",
+        38
+       ]
+      ]
+     },
+     {
+      "k": "gk",
+      "p": [
+       [
+        "trk",
+        [
+         "14",
+         "15",
+         "16",
+         "17",
+         "18",
+         "19",
+         "20"
+        ],
+        {
+         "now": 2,
+         "per": 7
+        }
+       ],
+       [
+        "t",
+        "← 1 less",
+        "r",
+        26
+       ]
+      ]
+     },
+     {
+      "k": "gk",
+      "p": [
+       [
+        "trk",
+        [
+         "14",
+         "15",
+         "16",
+         "17",
+         "18",
+         "19",
+         "20"
+        ],
+        {
+         "now": 1,
+         "per": 7
+        }
+       ],
+       [
+        "eq",
+        "1 more than 19 is {b:20}",
+        38
+       ],
+       [
+        "eq",
+        "1 less than 16 is {b:15}",
+        38
+       ]
+      ]
+     }
+    ],
+    "pic": {
+     "first": true,
+     "see": []
+    }
+   },
+   "line": "Finds 1 more and 1 less: 20 and 15.",
+   "materials": "1 number track (14 to 20), 20 cubes",
+   "show": [
+    "20",
+    "15"
+   ]
+  }
+ }
+}

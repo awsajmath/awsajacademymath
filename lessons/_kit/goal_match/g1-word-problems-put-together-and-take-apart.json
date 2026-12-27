@@ -1,0 +1,206 @@
+{
+ "id": "G1_Word_problems_put_together_and_take_apart",
+ "module": "g1_word_problems_put_together_and_take_apart",
+ "gap": "The goal is find all of them, or one part. The Exit asked only how many in all.",
+ "new": {
+  "exit-0": {
+   "item": "dict(wide=True, prompt=\"There are 13 cars and 4 buses. 7 cars are red. The rest of the cars are blue.\", svg=svg.stack(E(13,\"+\",4,17,2).bar(W=340,h=40),E(7,\"+\",6,13,1).bar(W=340,h=40),gap=16), work=AN(fr(\"{B} in all\")+fr(\"{B} blue cars\"),\"17\",\"6\"), a=\"13 + 4 = 17 · 7 + 6 = 13\")",
+   "g": {
+    "intro": "In this problem we find how many in all. Then we find one part of the cars.",
+    "teach": "In all: add the parts, 13 + 4 = 17. The rest: a part is missing, so count on from 7 to 13: 6.",
+    "how": [
+     "Read it two times. Class echo: teacher reads, class says it back.",
+     "In all: 13 + 4 = 17.",
+     "The cars: 13 is the whole. 7 are red.",
+     "Count on from 7 to 13: 6. Write 17 and 6."
+    ],
+    "say": "The *whole* is missing: add. / 13 + 4 = [17]. | A *part* is missing: count on. / 7 + [6] = 13.",
+    "tier": "First task: read the first sentence only. How many in all?",
+    "watch": "Writing 20 (adds 13 and 7). Response: “13 is all the cars. Is the ? the whole or a part?”",
+    "concrete": [
+     "Make a tower of 13 cubes and a tower of 4 cubes. Put them together: 17.",
+     "Take only the 13 again.",
+     "Break off 7. Count the rest: 6."
+    ],
+    "visual": [
+     "Point to the ? on each bar.",
+     "Jump 4 from 13 to 17.",
+     "Jump from 7 to 13: 6 jumps."
+    ],
+    "words": "Is the ? the whole or a part?",
+    "best": [
+     {
+      "k": "barmodel",
+      "mode": "partwhole",
+      "whole": "?",
+      "parts": [
+       13,
+       4
+      ],
+      "answer": 17
+     },
+     {
+      "k": "barmodel",
+      "mode": "partwhole",
+      "whole": 13,
+      "parts": [
+       7,
+       "?"
+      ]
+     },
+     {
+      "k": "numberline",
+      "from": 0,
+      "to": 20,
+      "marks": [
+       7,
+       13
+      ],
+      "jumps": [
+       [
+        7,
+        13,
+        "+6"
+       ]
+      ]
+     }
+    ]
+   },
+   "g3": {
+    "say": "Show me what you learned today on your own.",
+    "ask": "Is the ? the whole or a part?",
+    "right": "13 + 4 = 17 · 7 + 6 = 13",
+    "mistake": "Writes 20 blue cars: adds 13 and 7."
+   },
+   "steps": {
+    "goal": "We find: how many in all, and how many cars are blue.",
+    "steps": [
+     "Read it two times. Teacher reads, class says it back.",
+     "In all: the parts are 13 and 4. The whole is missing.",
+     "Add the parts: 13 + 4 = 17.",
+     "The cars: the whole is 13. 7 are red. The blue part is missing.",
+     "So 7 and 6 make 13. 6 cars are blue."
+    ],
+    "why": "The whole is missing: add. A part is missing: count on.",
+    "say": [
+     "13 + 4 = 17 in all.",
+     "7 and 6 make 13.",
+     "6 cars are blue."
+    ],
+    "answer": "17 cars and buses in all. 6 cars are blue.",
+    "keep": [
+     {
+      "k": "own",
+      "marks": []
+     },
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "parts": [
+         [
+          13,
+          "13",
+          "b"
+         ],
+         [
+          4,
+          "4",
+          "y"
+         ]
+        ],
+        "top": "?"
+       }
+      ]
+     },
+     [
+      {
+       "k": "bar",
+       "rows": [
+        {
+         "parts": [
+          [
+           13,
+           "13",
+           "b"
+          ],
+          [
+           4,
+           "4",
+           "y"
+          ]
+         ],
+         "top": "17"
+        }
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "13 + 4 = 17"
+       ]
+      }
+     ],
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "parts": [
+         [
+          7,
+          "7",
+          "r"
+         ],
+         [
+          6,
+          "?",
+          "b"
+         ]
+        ],
+        "top": "13"
+       }
+      ]
+     },
+     [
+      {
+       "k": "bar",
+       "rows": [
+        {
+         "parts": [
+          [
+           7,
+           "7",
+           "r"
+          ],
+          [
+           6,
+           "6",
+           "b"
+          ]
+         ],
+         "top": "13"
+        }
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "7 + 6 = 13"
+       ]
+      }
+     ]
+    ],
+    "pic": {
+     "first": true,
+     "see": []
+    }
+   },
+   "line": "Adds for in all: 17. Counts on for the missing part: 6.",
+   "materials": "17 cubes in 2 colors",
+   "show": [
+    "17",
+    "6"
+   ]
+  }
+ }
+}

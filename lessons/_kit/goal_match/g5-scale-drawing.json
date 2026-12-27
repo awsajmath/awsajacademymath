@@ -1,0 +1,353 @@
+{
+ "id": "G5_Scale_drawing",
+ "module": "g5_scale_drawing",
+ "gap": "The goal is to read and draw. The Exit asked only for a number of squares: nobody read a real length or drew.",
+ "new": {
+  "exit-0": {
+   "item": "dict(wide=True, prompt=\"Each square represents 3 m. How long is wall A? Draw wall B. It is 9 m long.\", svg=gshape(rect_cells(6,1),9,5,cell=34,at=(1,1),labels=[(4,0.5,'A')],fs=26,write=True), work=AN(fr(\"A = {B} m\"),\"18\"), a=\"A = 18 m. B is 3 squares long.\")",
+   "g": {
+    "intro": "In this problem we read wall A. Then we draw wall B.",
+    "teach": "1 square is 3 m. Read: 6 squares × 3 = 18 m. Draw: 9 m ÷ 3 = 3 squares.",
+    "how": [
+     "Read the key: 1 square is 3 m.",
+     "Count wall A: 6 squares. 6 × 3 = 18 m.",
+     "Wall B: 9 ÷ 3 = 3 squares.",
+     "Draw 3 squares in a row."
+    ],
+    "say": "Each square / *represents* 3 m. | 6 × 3 = [18] m. / 9 ÷ 3 = [3] squares.",
+    "tier": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+    "watch": "Writing 6 m, or drawing 9 squares (reads 1 square as 1 m). Response: “What does 1 square represent?”",
+    "concrete": [
+     "Use cubes: 1 cube stands for 3 m.",
+     "Put 6 cubes in a row. Count in 3s: 18 m.",
+     "Make 9 m: 3, 6, 9. That is 3 cubes."
+    ],
+    "visual": [
+     "Double number line: squares 0 to 6 on top.",
+     "Meters below: 0, 3, 6, 9, 12, 15, 18."
+    ],
+    "words": "To read, multiply by 3. To draw, divide by 3.",
+    "best": [
+     {
+      "k": "ratiotable",
+      "rows": [
+       "squares",
+       "m"
+      ],
+      "pairs": [
+       [
+        1,
+        3
+       ],
+       [
+        6,
+        "?"
+       ],
+       [
+        "?",
+        9
+       ]
+      ],
+      "answers": [
+       18,
+       3
+      ]
+     },
+     {
+      "k": "numberline",
+      "from": 0,
+      "to": 18,
+      "step": 3,
+      "labels": "all",
+      "marks": [
+       9,
+       18
+      ]
+     },
+     {
+      "k": "grid",
+      "cols": 9,
+      "rows": 5
+     }
+    ]
+   },
+   "g3": {
+    "ask": "How long is wall A? How many squares is wall B?",
+    "right": "1: A = 18 m; B is 3 squares · 2: No. Only the height changed.",
+    "mistake": "Writes 6 m for wall A: counts the squares and does not read the key."
+   },
+   "steps": {
+    "goal": "We find: the real length of wall A. Then we draw wall B.",
+    "steps": [
+     "Each square is 3 m. Count the squares in wall A: 6.",
+     "6 squares of 3 m: 6 × 3 = 18. Wall A is 18 m.",
+     "Wall B is 9 m. How many 3s make 9? 9 ÷ 3 = 3 squares.",
+     "So wall A is 18 m. Draw wall B 3 squares long."
+    ],
+    "why": "1 square stands for 3 m. We multiply to read and divide to draw.",
+    "say": [
+     "1 square is 3 m.",
+     "6 squares are 18 m.",
+     "9 m is 3 squares."
+    ],
+    "answer": "Wall A is 18 m. Wall B is 3 squares long.",
+    "keep": [
+     {
+      "k": "own",
+      "marks": [
+       [
+        "t",
+        55,
+        62,
+        "1",
+        "r",
+        20
+       ],
+       [
+        "t",
+        89,
+        62,
+        "2",
+        "r",
+        20
+       ],
+       [
+        "t",
+        123,
+        62,
+        "3",
+        "r",
+        20
+       ],
+       [
+        "t",
+        157,
+        62,
+        "4",
+        "r",
+        20
+       ],
+       [
+        "t",
+        191,
+        62,
+        "5",
+        "r",
+        20
+       ],
+       [
+        "t",
+        225,
+        62,
+        "6",
+        "r",
+        20
+       ]
+      ]
+     },
+     [
+      {
+       "k": "own",
+       "marks": [
+        [
+         "t",
+         55,
+         62,
+         "1",
+         "r",
+         20
+        ],
+        [
+         "t",
+         89,
+         62,
+         "2",
+         "r",
+         20
+        ],
+        [
+         "t",
+         123,
+         62,
+         "3",
+         "r",
+         20
+        ],
+        [
+         "t",
+         157,
+         62,
+         "4",
+         "r",
+         20
+        ],
+        [
+         "t",
+         191,
+         62,
+         "5",
+         "r",
+         20
+        ],
+        [
+         "t",
+         225,
+         62,
+         "6",
+         "r",
+         20
+        ]
+       ],
+       "h": 230
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "6 × 3 = 18"
+       ],
+       "size": 34
+      }
+     ],
+     [
+      {
+       "k": "own",
+       "h": 230
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "9 ÷ 3 = 3"
+       ],
+       "size": 34
+      }
+     ],
+     [
+      {
+       "k": "own",
+       "marks": [
+        [
+         "fill",
+         38,
+         106,
+         102,
+         34,
+         "y"
+        ],
+        [
+         "line",
+         38,
+         106,
+         140,
+         106,
+         "r"
+        ],
+        [
+         "line",
+         140,
+         106,
+         140,
+         140,
+         "r"
+        ],
+        [
+         "line",
+         140,
+         140,
+         38,
+         140,
+         "r"
+        ],
+        [
+         "line",
+         38,
+         140,
+         38,
+         106,
+         "r"
+        ],
+        [
+         "t",
+         89,
+         130,
+         "B",
+         "r",
+         22
+        ]
+       ],
+       "h": 230
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "eq",
+         "A = {b:18} m",
+         34
+        ]
+       ]
+      }
+     ]
+    ],
+    "pic": {
+     "first": true,
+     "see": []
+    }
+   },
+   "draw": [
+    [
+     "fill",
+     38,
+     106,
+     102,
+     34,
+     "y"
+    ],
+    [
+     "line",
+     38,
+     106,
+     140,
+     106,
+     "r"
+    ],
+    [
+     "line",
+     140,
+     106,
+     140,
+     140,
+     "r"
+    ],
+    [
+     "line",
+     140,
+     140,
+     38,
+     140,
+     "r"
+    ],
+    [
+     "line",
+     38,
+     140,
+     38,
+     106,
+     "r"
+    ],
+    [
+     "t",
+     89,
+     130,
+     "B",
+     "r",
+     22
+    ]
+   ],
+   "pick": [
+    1
+   ],
+   "line": "Reads the key: 6 × 3 = 18 m. Draws 9 ÷ 3 = 3 squares.",
+   "materials": "1 ruler, squared paper"
+  }
+ }
+}

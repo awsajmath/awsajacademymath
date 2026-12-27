@@ -1,0 +1,219 @@
+{
+ "id": "G3_Correspondence_problems",
+ "module": "g3_correspondence_problems",
+ "gap": "The goal says find all the combinations. The exit only multiplied. Question 2 compared 2 people: no I Do shows it.",
+ "new": {
+  "exit-1": {
+   "item": "dict(wide=True, prompt=\"Write the missing meals. How many?\", svg=combo_table([\"rice\", \"corn\"], [\"fish\", \"egg\", \"beef\"], fill={(0, 0), (0, 2), (1, 1)}, cw=134, rh=54, lw=76, fs=24), work=AN(fr(\"{B} meals in all\"), \"6\"), a=\"rice + egg, corn + fish, corn + beef. 6 meals\")",
+   "g": {
+    "intro": "In this problem we finish a table of meals.",
+    "teach": "Each box is 1 from the side and 1 from the top. 2 rows of 3 is 6 meals.",
+    "how": [
+     "Read the row word. Read the column word.",
+     "Write them with +.",
+     "Count the boxes: 2 × 3 = 6."
+    ],
+    "say": "One from the side, / one from the top: / 1 *combination*. | rice + [egg]. / corn + [fish]. / corn + [beef]. / [6] meals.",
+    "tier": "Point to the row word and the column word. Student says the pair, then writes it.",
+    "watch": "Writing only “egg”. Response: “A meal has 2 parts. Which row is it in?”",
+    "concrete": [
+     "Make cards: rice, corn, fish, egg, beef.",
+     "Put rice with each card. Then put corn with each card.",
+     "Find the pairs that are not in the table."
+    ],
+    "visual": [
+     "Point to an empty box.",
+     "Slide left to the row word. Slide up to the column word.",
+     "Write the pair."
+    ],
+    "words": "One from the side and one from the top.",
+    "best": [
+     {
+      "k": "array",
+      "rows": 2,
+      "cols": 3,
+      "showTotal": true
+     },
+     {
+      "k": "equalgroups",
+      "groups": 2,
+      "each": 3,
+      "total": "?",
+      "answer": 6
+     },
+     {
+      "k": "multchart",
+      "col": 3,
+      "hit": [
+       2,
+       3
+      ]
+     }
+    ]
+   },
+   "g3": {
+    "say": "Do the exit ticket on your own.",
+    "ask": "What goes with corn?",
+    "right": "1: 4 × 5 = 20 · 2: rice + egg, corn + fish, corn + beef; 6",
+    "mistake": "Writes 5 meals: adds 2 + 3."
+   },
+   "steps": {
+    "goal": "We find: the missing meals, and how many meals in all.",
+    "steps": [
+     "Look at the rice row. It has no egg yet: rice + egg.",
+     "Look at the corn row. No fish yet: corn + fish.",
+     "The last empty box: corn + beef.",
+     "So 2 rows of 3 is 2 × 3 = 6 meals."
+    ],
+    "why": "Rice goes with 3 foods. Corn goes with 3 foods. 2 groups of 3 is 6.",
+    "say": [
+     "One from the side.",
+     "One from the top.",
+     "2 × 3 = 6 meals."
+    ],
+    "answer": "rice + egg, corn + fish, corn + beef. 6 meals in all.",
+    "keep": [
+     {
+      "k": "own",
+      "marks": [
+       [
+        "t",
+        281.0,
+        86.0,
+        "rice + egg",
+        "r",
+        24
+       ]
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "t",
+        281.0,
+        86.0,
+        "rice + egg",
+        "r",
+        24
+       ],
+       [
+        "t",
+        147.0,
+        140.0,
+        "corn + fish",
+        "r",
+        24
+       ]
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "t",
+        281.0,
+        86.0,
+        "rice + egg",
+        "r",
+        24
+       ],
+       [
+        "t",
+        147.0,
+        140.0,
+        "corn + fish",
+        "r",
+        24
+       ],
+       [
+        "t",
+        415.0,
+        140.0,
+        "corn + beef",
+        "r",
+        24
+       ]
+      ]
+     },
+     [
+      {
+       "k": "own",
+       "marks": [
+        [
+         "t",
+         281.0,
+         86.0,
+         "rice + egg",
+         "r",
+         24
+        ],
+        [
+         "t",
+         147.0,
+         140.0,
+         "corn + fish",
+         "r",
+         24
+        ],
+        [
+         "t",
+         415.0,
+         140.0,
+         "corn + beef",
+         "r",
+         24
+        ]
+       ],
+       "h": 230
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "2 × 3 = 6"
+       ]
+      }
+     ]
+    ],
+    "pic": {
+     "first": true,
+     "see": []
+    }
+   },
+   "line": "Finds every pair and counts 6.",
+   "materials": "5 food word cards",
+   "show": [
+    "4",
+    "5",
+    "20",
+    "6"
+   ],
+   "draw": [
+    [
+     "t",
+     281.0,
+     86.0,
+     "rice + egg",
+     "r",
+     24
+    ],
+    [
+     "t",
+     147.0,
+     140.0,
+     "corn + fish",
+     "r",
+     24
+    ],
+    [
+     "t",
+     415.0,
+     140.0,
+     "corn + beef",
+     "r",
+     24
+    ]
+   ]
+  }
+ }
+}

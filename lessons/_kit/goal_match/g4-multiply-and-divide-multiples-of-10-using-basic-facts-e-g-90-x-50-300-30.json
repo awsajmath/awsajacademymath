@@ -1,0 +1,627 @@
+{
+ "id": "G4_Multiply_divide_multiples_of_10_basic_facts",
+ "module": "g4_multiply_divide_multiples_of_10",
+ "gap": "The goal is to multiply and divide. The Exit and You Do had no division, and You Do had no tens × tens before the Exit.",
+ "swap": [
+  [
+   "youdo-1",
+   "youdo-4"
+  ]
+ ],
+ "new": {
+  "youdo-2": {
+   "item": "dict(OLD, prompt=\"Find 350 ÷ 50.\", svg=\"\", work=AN(CF(\"350 = 35 tens\", \"50 = 5 tens\", \"35 tens ÷ 5 tens = {B}\", \"350 ÷ 50 = {B}\"), \"7\", \"7\"), a=\"7; 7\")",
+   "g": {
+    "intro": "We find 350 ÷ 50.",
+    "teach": "350 is 35 tens and 50 is 5 tens. 35 tens ÷ 5 tens is the same as 35 ÷ 5.",
+    "how": [
+     "350 is 35 tens. 50 is 5 tens.",
+     "Basic fact: 35 ÷ 5 = 7.",
+     "So 350 ÷ 50 = 7."
+    ],
+    "say": "35 tens ÷ 5 tens. / Use the *fact*: 35 ÷ 5. | It is [7]. / 350 ÷ 50 = [7].",
+    "tier": "Smaller: 100 ÷ 50 first. How many 50s make 100? 2.",
+    "watch": "Writing 70. Response: “How many 50s make 350? Count: 50, 100, 150.”",
+    "concrete": [
+     "Take 35 ten counters: 350.",
+     "Make groups of 5 tens (50).",
+     "Count the groups: 7."
+    ],
+    "visual": [
+     "Number line 0 to 350 in jumps of 50.",
+     "Count the jumps: 7."
+    ],
+    "words": "How many groups of 5 tens are in 35 tens?",
+    "best": [
+     {
+      "k": "numberline",
+      "from": 0,
+      "to": 350,
+      "step": 50,
+      "labels": "all",
+      "jumps": [
+       [
+        0,
+        50,
+        "50"
+       ],
+       [
+        50,
+        100,
+        "50"
+       ],
+       [
+        100,
+        150,
+        "50"
+       ],
+       [
+        150,
+        200,
+        "50"
+       ],
+       [
+        200,
+        250,
+        "50"
+       ],
+       [
+        250,
+        300,
+        "50"
+       ],
+       [
+        300,
+        350,
+        "50"
+       ]
+      ]
+     },
+     {
+      "k": "multchart",
+      "col": 5,
+      "hit": [
+       7,
+       5
+      ]
+     },
+     {
+      "k": "equalgroups",
+      "groups": 7,
+      "each": 50,
+      "total": 350
+     }
+    ]
+   },
+   "g3": {
+    "say": "Change both numbers to tens. Then use the fact.",
+    "ask": "What is 35 ÷ 5?",
+    "right": "7; 7",
+    "mistake": "Writes 70: keeps a zero that is not needed."
+   },
+   "steps": {
+    "goal": "We find: 350 ÷ 50.",
+    "steps": [
+     "350 is 35 tens. 50 is 5 tens.",
+     "Jump in 50s to 350. Count the jumps: 7.",
+     "So 35 tens ÷ 5 tens = 7 and 350 ÷ 50 = 7."
+    ],
+    "why": "Both numbers are in tens, so it is the same as 35 ÷ 5. Check: 7 × 50 = 350.",
+    "say": [
+     "350 is 35 tens.",
+     "50 is 5 tens.",
+     "35 ÷ 5 = 7."
+    ],
+    "answer": "350 ÷ 50 = 7. (35 tens ÷ 5 tens = 7.)",
+    "keep": [
+     {
+      "k": "tab",
+      "head": [
+       "Number",
+       "In tens"
+      ],
+      "rows": [
+       [
+        "350",
+        "35 tens"
+       ],
+       [
+        "50",
+        "5 tens"
+       ]
+      ]
+     },
+     {
+      "k": "line",
+      "lo": 0,
+      "hi": 350,
+      "step": 50,
+      "jumps": [
+       [
+        0,
+        50,
+        "1"
+       ],
+       [
+        50,
+        100,
+        "2"
+       ],
+       [
+        100,
+        150,
+        "3"
+       ],
+       [
+        150,
+        200,
+        "4"
+       ],
+       [
+        200,
+        250,
+        "5"
+       ],
+       [
+        250,
+        300,
+        "6"
+       ],
+       [
+        300,
+        350,
+        "7"
+       ]
+      ]
+     },
+     [
+      {
+       "k": "line",
+       "lo": 0,
+       "hi": 350,
+       "step": 50,
+       "jumps": [
+        [
+         0,
+         50,
+         "1"
+        ],
+        [
+         50,
+         100,
+         "2"
+        ],
+        [
+         100,
+         150,
+         "3"
+        ],
+        [
+         150,
+         200,
+         "4"
+        ],
+        [
+         200,
+         250,
+         "5"
+        ],
+        [
+         250,
+         300,
+         "6"
+        ],
+        [
+         300,
+         350,
+         "7"
+        ]
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "350 ÷ 50 = 7"
+       ]
+      }
+     ]
+    ],
+    "pic": {
+     "first": true,
+     "see": []
+    }
+   },
+   "materials": "35 ten counters"
+  },
+  "exit-0": {
+   "item": "dict(wide=True, prompt=\"Use the basic facts.\", work=AN(CF(\"7 × 6 = {B}\", \"70 × 60 = {B}\", \"32 tens ÷ 4 tens = {B}\", \"320 ÷ 40 = {B}\"), \"42\", \"4,200\", \"8\", \"8\"), a=\"42; 4,200 · 8; 8\")",
+   "g": {
+    "intro": "We multiply and divide with basic facts.",
+    "teach": "Tens × tens = hundreds: 42 hundreds. Tens ÷ tens is the fact: 32 ÷ 4.",
+    "how": [
+     "7 × 6 = 42. 7 tens × 6 tens = 42 hundreds = 4,200.",
+     "320 is 32 tens. 40 is 4 tens.",
+     "32 ÷ 4 = 8, so 320 ÷ 40 = 8."
+    ],
+    "say": "7 × 6 = [42]. / *Tens × tens* = hundreds. / 70 × 60 = [4,200]. | 32 tens ÷ 4 tens = [8]. / 320 ÷ 40 = [8].",
+    "tier": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+    "watch": "Writing 420 for 70 × 60, or 80 for 320 ÷ 40. Note it: tens × tens is hundreds. How many 40s make 320?",
+    "concrete": [
+     "Make 7 rows of 6 hundred counters: 42 hundreds, 4,200.",
+     "Take 32 ten counters: 320. Make groups of 4 tens.",
+     "Count the groups: 8."
+    ],
+    "visual": [
+     "Area model 70 by 60: 7 by 6 squares of 100.",
+     "Number line 0 to 320 in jumps of 40: 8 jumps."
+    ],
+    "words": "Say the fact first. Then think about the tens.",
+    "best": [
+     {
+      "k": "multchart",
+      "col": 7,
+      "hit": [
+       6,
+       7
+      ]
+     },
+     {
+      "k": "pvchart",
+      "cols": [
+       "Th",
+       "H",
+       "T",
+       "O"
+      ],
+      "digits": 4200
+     },
+     {
+      "k": "numberline",
+      "from": 0,
+      "to": 320,
+      "step": 40,
+      "labels": "all",
+      "jumps": [
+       [
+        0,
+        40,
+        "40"
+       ],
+       [
+        40,
+        80,
+        "40"
+       ],
+       [
+        80,
+        120,
+        "40"
+       ],
+       [
+        120,
+        160,
+        "40"
+       ],
+       [
+        160,
+        200,
+        "40"
+       ],
+       [
+        200,
+        240,
+        "40"
+       ],
+       [
+        240,
+        280,
+        "40"
+       ],
+       [
+        280,
+        320,
+        "40"
+       ]
+      ]
+     }
+    ]
+   },
+   "g3": {
+    "say": "Work alone and show me what you learned today.",
+    "ask": "How many 40s make 320?",
+    "right": "42; 4,200 · 8; 8",
+    "mistake": "Writes 420: says tens, not hundreds."
+   },
+   "steps": {
+    "goal": "We find: 70 × 60 and 320 ÷ 40.",
+    "steps": [
+     "Say the fact: 7 × 6 = 42.",
+     "Tens × tens = hundreds. 42 hundreds = 4,200.",
+     "320 is 32 tens. 40 is 4 tens. 32 ÷ 4 = 8.",
+     "So 70 × 60 = 4,200 and 320 ÷ 40 = 8."
+    ],
+    "why": "Tens times tens make hundreds. Tens divided by tens is the same as the basic fact.",
+    "say": [
+     "42 hundreds is 4,200.",
+     "32 tens ÷ 4 tens = 8.",
+     "320 ÷ 40 = 8."
+    ],
+    "answer": "70 × 60 = 4,200. 320 ÷ 40 = 8.",
+    "keep": [
+     [
+      {
+       "k": "arr",
+       "r": 7,
+       "c": 6,
+       "as": "sq",
+       "top": "6",
+       "side": "7"
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "7 × 6 = 42"
+       ]
+      }
+     ],
+     [
+      {
+       "k": "arr",
+       "r": 7,
+       "c": 6,
+       "as": "sq",
+       "top": "6 tens",
+       "side": "7 tens"
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "70 × 60 = 4,200"
+       ]
+      }
+     ],
+     {
+      "k": "line",
+      "lo": 0,
+      "hi": 320,
+      "step": 40,
+      "jumps": [
+       [
+        0,
+        40,
+        "1"
+       ],
+       [
+        40,
+        80,
+        "2"
+       ],
+       [
+        80,
+        120,
+        "3"
+       ],
+       [
+        120,
+        160,
+        "4"
+       ],
+       [
+        160,
+        200,
+        "5"
+       ],
+       [
+        200,
+        240,
+        "6"
+       ],
+       [
+        240,
+        280,
+        "7"
+       ],
+       [
+        280,
+        320,
+        "8"
+       ]
+      ]
+     },
+     {
+      "k": "eq",
+      "rows": [
+       "70 × 60 = 4,200",
+       "320 ÷ 40 = 8"
+      ]
+     }
+    ],
+    "pic": {
+     "first": true,
+     "see": []
+    }
+   },
+   "line": "Uses a fact to multiply and to divide.",
+   "materials": "42 hundred counters, 32 ten counters"
+  },
+  "wedo-3": {
+   "item": "dict(OLD, prompt=\"Find 280 ÷ 70.\", svg=\"\", work=AN(CF(\"280 = 28 tens\", \"70 = 7 tens\", \"28 tens ÷ 7 tens = {B}\", \"280 ÷ 70 = {B}\"), \"4\", \"4\"), a=\"4; 4\")",
+   "g": {
+    "intro": "We find 280 ÷ 70.",
+    "teach": "280 is 28 tens and 70 is 7 tens. 28 tens ÷ 7 tens is the same as 28 ÷ 7.",
+    "how": [
+     "280 is 28 tens. 70 is 7 tens.",
+     "Basic fact: 28 ÷ 7 = 4.",
+     "So 280 ÷ 70 = 4."
+    ],
+    "say": "28 tens ÷ 7 tens. / Use the *fact*: 28 ÷ 7. | It is [4]. / 280 ÷ 70 = [4].",
+    "tier": "Smaller: 140 ÷ 70 first. How many 70s make 140? 2.",
+    "watch": "Writing 40. Response: “How many 70s make 280? Count: 70, 140, 210.”",
+    "concrete": [
+     "Take 28 ten counters: 280.",
+     "Make groups of 7 tens (70).",
+     "Count the groups: 4."
+    ],
+    "visual": [
+     "Number line 0 to 280 in jumps of 70.",
+     "Count the jumps: 4."
+    ],
+    "words": "How many groups of 7 tens are in 28 tens?",
+    "best": [
+     {
+      "k": "numberline",
+      "from": 0,
+      "to": 280,
+      "step": 70,
+      "labels": "all",
+      "jumps": [
+       [
+        0,
+        70,
+        "70"
+       ],
+       [
+        70,
+        140,
+        "70"
+       ],
+       [
+        140,
+        210,
+        "70"
+       ],
+       [
+        210,
+        280,
+        "70"
+       ]
+      ]
+     },
+     {
+      "k": "multchart",
+      "col": 7,
+      "hit": [
+       4,
+       7
+      ]
+     },
+     {
+      "k": "equalgroups",
+      "groups": 4,
+      "each": 70,
+      "total": 280
+     }
+    ]
+   },
+   "g3": {
+    "say": "Work with a partner. Change both numbers to tens. Then use the fact.",
+    "ask": "What is 28 ÷ 7?",
+    "right": "4; 4",
+    "mistake": "Writes 40: keeps a zero that is not needed."
+   },
+   "steps": {
+    "goal": "We find: 280 ÷ 70.",
+    "steps": [
+     "280 is 28 tens. 70 is 7 tens.",
+     "Jump in 70s to 280. Count the jumps: 4.",
+     "So 28 tens ÷ 7 tens = 4 and 280 ÷ 70 = 4."
+    ],
+    "why": "Both numbers are in tens, so it is the same as 28 ÷ 7. Check: 4 × 70 = 280.",
+    "say": [
+     "280 is 28 tens.",
+     "70 is 7 tens.",
+     "28 ÷ 7 = 4."
+    ],
+    "answer": "280 ÷ 70 = 4. (28 tens ÷ 7 tens = 4.)",
+    "keep": [
+     {
+      "k": "tab",
+      "head": [
+       "Number",
+       "In tens"
+      ],
+      "rows": [
+       [
+        "280",
+        "28 tens"
+       ],
+       [
+        "70",
+        "7 tens"
+       ]
+      ]
+     },
+     {
+      "k": "line",
+      "lo": 0,
+      "hi": 280,
+      "step": 70,
+      "jumps": [
+       [
+        0,
+        70,
+        "1"
+       ],
+       [
+        70,
+        140,
+        "2"
+       ],
+       [
+        140,
+        210,
+        "3"
+       ],
+       [
+        210,
+        280,
+        "4"
+       ]
+      ]
+     },
+     [
+      {
+       "k": "line",
+       "lo": 0,
+       "hi": 280,
+       "step": 70,
+       "jumps": [
+        [
+         0,
+         70,
+         "1"
+        ],
+        [
+         70,
+         140,
+         "2"
+        ],
+        [
+         140,
+         210,
+         "3"
+        ],
+        [
+         210,
+         280,
+         "4"
+        ]
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "280 ÷ 70 = 4"
+       ]
+      }
+     ]
+    ],
+    "pic": {
+     "first": true,
+     "see": []
+    }
+   },
+   "materials": "28 ten counters"
+  }
+ }
+}

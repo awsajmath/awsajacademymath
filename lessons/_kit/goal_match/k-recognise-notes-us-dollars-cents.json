@@ -1,0 +1,411 @@
+{
+ "id": "K_Recognise_notes",
+ "module": "k_recognise_notes",
+ "gap": "The Exit never asked students to name a note. No I Do put notes in order.",
+ "swap": [
+  [
+   "ido-2",
+   "youdo-5"
+  ]
+ ],
+ "new": {
+  "exit-0": {
+   "item": "dict(OLD, prompt=\"What is note A? Which is worth more?\", svg=lab([[50], [1, 1, 1]], [\"A\", \"B\"]), work=AN(fr(\"A is a QR {B} note.\"), \"50\") + choices([\"A\", \"B\"]), a=\"A is a QR 50 note. A is worth more.\")",
+   "g": {
+    "intro": "In this problem we name note A. Then we find which is worth more.",
+    "teach": "The number on the note is its value. 50 riyals is more than 3 riyals.",
+    "how": [
+     "Read the number on A: 50.",
+     "Count the riyals in B: 1, 2, 3.",
+     "50 is more than 3. Circle A."
+    ],
+    "say": "This is a QR [50] note. | B is [3] riyals. | [A] is worth more.",
+    "tier": "1 QR 5 note and 1 QR 1 note first. Which is worth more?",
+    "watch": "Circling B (more notes). Response: “Count the riyals, not the notes.”",
+    "concrete": [
+     "Hold a play QR 50 note. Read the number.",
+     "Put 3 play QR 1 notes in a row. Count: 1, 2, 3.",
+     "Put 5 ten rods on A and 3 cubes on B."
+    ],
+    "visual": [
+     "Point to the number on A: 50.",
+     "Count the notes in B: 1, 2, 3.",
+     "Compare 50 and 3."
+    ],
+    "words": "Read the number. How many riyals?",
+    "best": [
+     {
+      "k": "coins",
+      "bills": [
+       50,
+       1,
+       1,
+       1
+      ],
+      "grade": "K"
+     },
+     {
+      "k": "compare",
+      "a": 50,
+      "b": 3
+     },
+     {
+      "k": "base10",
+      "a": 50,
+      "b": 3,
+      "op": "show",
+      "cols": [
+       "T",
+       "O"
+      ]
+     }
+    ]
+   },
+   "g3": {
+    "say": "Show me what you learned today.",
+    "ask": "What is note A? Which is worth more?",
+    "right": "A is a QR 50 note. A is worth more.",
+    "mistake": "Circles B: counts notes, not riyals."
+   },
+   "steps": {
+    "goal": "We find: the name of note A, and which is worth more.",
+    "steps": [
+     "Read the number on A: 50. It is a QR 50 note.",
+     "Count the riyals in B: 1, 2, 3. B is 3 riyals.",
+     "Which is more, 50 or 3? 50 is more.",
+     "So A is worth more. Circle A."
+    ],
+    "why": "The number tells the value, not how many notes.",
+    "say": [
+     "A is a QR 50 note.",
+     "B is 3 riyals.",
+     "A is worth more."
+    ],
+    "answer": "A is a QR 50 note. A is worth more.",
+    "keep": [
+     {
+      "k": "own",
+      "marks": [
+       [
+        "ring",
+        -3,
+        -3,
+        134,
+        78,
+        "r"
+       ],
+       [
+        "t",
+        64,
+        92,
+        "50 riyals",
+        "b",
+        24
+       ]
+      ],
+      "crop": [
+       -12,
+       -12,
+       334,
+       300
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "t",
+        64,
+        92,
+        "50 riyals",
+        "b",
+        24
+       ],
+       [
+        "t",
+        168,
+        36,
+        "1",
+        "b",
+        26
+       ],
+       [
+        "t",
+        168,
+        114,
+        "2",
+        "b",
+        26
+       ],
+       [
+        "t",
+        168,
+        192,
+        "3",
+        "b",
+        26
+       ]
+      ],
+      "crop": [
+       -12,
+       -12,
+       334,
+       300
+      ]
+     },
+     {
+      "k": "gk",
+      "p": [
+       [
+        "row",
+        [
+         "col",
+         [
+          "b10",
+          0,
+          5,
+          0
+         ],
+         [
+          "t",
+          "A: 50",
+          "k",
+          24
+         ]
+        ],
+        [
+         "col",
+         [
+          "b10",
+          0,
+          0,
+          3
+         ],
+         [
+          "t",
+          "B: 3",
+          "k",
+          24
+         ]
+        ],
+        {
+         "gap": 80
+        }
+       ]
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "t",
+        64,
+        92,
+        "50 riyals",
+        "b",
+        24
+       ],
+       [
+        "ring",
+        -6,
+        -6,
+        140,
+        280,
+        "r"
+       ]
+      ],
+      "crop": [
+       -12,
+       -12,
+       334,
+       300
+      ]
+     }
+    ],
+    "pic": {
+     "first": true,
+     "see": []
+    }
+   },
+   "line": "Reads the note, 50, and compares riyals, not how many notes.",
+   "materials": "1 play QR 50 note, 3 play QR 1 notes",
+   "show": [
+    "50"
+   ],
+   "pick": [
+    0
+   ]
+  },
+  "wedo-2": {
+   "item": "dict(wide=True, prompt=\"What are the notes? Circle the one worth more.\", svg=lab([[5], [10]], [\"A\", \"B\"]), work=AN(frs(\"A: QR {B}\", \"B: QR {B}\"), \"5\", \"10\") + choices([\"A\", \"B\"]), a=\"A is QR 5. B is QR 10. B is worth more.\", notes=\"Read the number on each note: 5 and 10. 10 is greater than 5, so the QR 10 note is worth more.\")",
+   "g": {
+    "intro": "In this problem we name 2 notes. Then we find which is worth more.",
+    "teach": "The number on the note is its value. 10 is greater than 5.",
+    "how": [
+     "Read A: 5. Write 5.",
+     "Read B: 10. Write 10.",
+     "10 is greater than 5. Circle B."
+    ],
+    "say": "A is a QR [5] note. / B is a QR [10] note. | [B] is worth more.",
+    "tier": "1 note only: What is this note?",
+    "watch": "Circling A. Response: “Read the numbers: 5 and 10. Which is greater?”",
+    "concrete": [
+     "Put 5 cubes on a play QR 5 note.",
+     "Put 10 cubes on a play QR 10 note.",
+     "Compare the cubes."
+    ],
+    "visual": [
+     "Point to the number on each note.",
+     "Write the numbers.",
+     "Circle the greater number."
+    ],
+    "words": "Read the number. That is the value.",
+    "best": [
+     {
+      "k": "coins",
+      "bills": [
+       5,
+       10
+      ],
+      "grade": "K"
+     },
+     {
+      "k": "cube",
+      "towers": [
+       5,
+       10
+      ]
+     },
+     {
+      "k": "compare",
+      "a": 5,
+      "b": 10,
+      "towers": true
+     }
+    ]
+   },
+   "g3": {
+    "say": "Read the number on each note.",
+    "ask": "What is A? What is B? Which is worth more?",
+    "right": "A is QR 5. B is QR 10. B is worth more.",
+    "mistake": "Circles A: does not read the numbers."
+   },
+   "steps": {
+    "goal": "We find: the 2 notes, and which is worth more.",
+    "steps": [
+     "Read the number on A: 5. It is a QR 5 note.",
+     "Read the number on B: 10. It is a QR 10 note.",
+     "10 is greater than 5.",
+     "So B is worth more. Circle B."
+    ],
+    "why": "The greater number is worth more.",
+    "say": [
+     "A is QR 5.",
+     "B is QR 10.",
+     "B is worth more."
+    ],
+    "answer": "A is QR 5. B is QR 10. B is worth more.",
+    "keep": [
+     {
+      "k": "own",
+      "marks": [
+       [
+        "ring",
+        -3,
+        -3,
+        134,
+        78,
+        "r"
+       ]
+      ],
+      "crop": [
+       -12,
+       -12,
+       334,
+       142
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "ring",
+        177,
+        -3,
+        134,
+        78,
+        "r"
+       ]
+      ],
+      "crop": [
+       -12,
+       -12,
+       334,
+       142
+      ]
+     },
+     {
+      "k": "gk",
+      "p": [
+       [
+        "cu",
+        [
+         [
+          5,
+          "y"
+         ]
+        ],
+        {
+         "lab": "A: 5"
+        }
+       ],
+       [
+        "cu",
+        [
+         [
+          10,
+          "r"
+         ]
+        ],
+        {
+         "lab": "B: 10"
+        }
+       ]
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "ring",
+        174,
+        -5,
+        140,
+        122,
+        "r"
+       ]
+      ],
+      "crop": [
+       -12,
+       -12,
+       334,
+       142
+      ]
+     }
+    ],
+    "pic": {
+     "first": true,
+     "see": []
+    }
+   },
+   "materials": "1 play QR 5 note, 1 play QR 10 note, 15 cubes",
+   "show": [
+    "5",
+    "10"
+   ],
+   "pick": [
+    1
+   ]
+  }
+ }
+}

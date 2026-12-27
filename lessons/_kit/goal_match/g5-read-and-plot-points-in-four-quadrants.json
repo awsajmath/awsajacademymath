@@ -1,0 +1,509 @@
+{
+ "id": "G5_Read_and_plot_points_in_four_quadrants",
+ "module": "g5_read_and_plot_points_in_four_quadrants",
+ "gap": "The goal is to read and plot points. No I Do plots a point and the Exit does not ask it.",
+ "new": {
+  "ido-2": {
+   "item": "dict(prompt=\"Write the coordinates of C. Then plot S (4, −5).\", svg=G(pts={\"C\": (-2, -3)}), work=AN(XY, \"−2\", \"−3\"), a=\"C (−2, −3); S is right 4, down 5.\")",
+   "g": {
+    "intro": "In this problem we read a point. Then we plot a point.",
+    "teach": "Across first, then up or down. A minus sign means left or down.",
+    "how": [
+     "C: left 2, down 3. Write (−2, −3).",
+     "S (4, −5): start at 0. Go right 4.",
+     "Go down 5. Draw a dot. Write S."
+    ],
+    "say": "C: left [2], down [3]. / C is [(−2, −3)]. | S: right [4], / then *down* [5].",
+    "tier": "Plot (1, −1) first: right 1, down 1.",
+    "watch": "Plotting S at (−5, 4). Response: “The first number is across: right 4.”",
+    "concrete": [
+     "Tape a floor grid (2 number lines crossing at 0). Stand on 0.",
+     "C: walk left 2, then down 3.",
+     "S: walk right 4, then down 5. Put a counter there."
+    ],
+    "visual": [
+     "Draw an arrow right to 4.",
+     "Draw an arrow down 5.",
+     "Draw a dot. Write S."
+    ],
+    "words": "Across first, then up or down. A minus sign tells left or down.",
+    "best": [
+     {
+      "k": "quadgrid",
+      "pts": [
+       [
+        -2,
+        -3,
+        "C"
+       ],
+       [
+        4,
+        -5,
+        "S"
+       ]
+      ]
+     },
+     {
+      "k": "numberline",
+      "from": -6,
+      "to": 6,
+      "step": 1,
+      "labels": "all",
+      "marks": [
+       -2,
+       4
+      ],
+      "label": "x: across −2, 4"
+     },
+     {
+      "k": "numberline",
+      "from": -6,
+      "to": 6,
+      "step": 1,
+      "labels": "all",
+      "marks": [
+       -5,
+       -3
+      ],
+      "label": "y: down −3, −5"
+     }
+    ]
+   },
+   "g3": {
+    "say": "C is left 2, down 3. To plot S, I go right 4, then down 5.",
+    "ask": "Which number tells left or right?",
+    "right": "C (−2, −3). S is right 4, down 5.",
+    "mistake": "Plots S at (−5, 4): uses the second number first."
+   },
+   "steps": {
+    "goal": "We find: the coordinates of C, and where S (4, −5) goes.",
+    "steps": [
+     "Start at 0. Go 2 left. Then go 3 down to C.",
+     "So C is (−2, −3). Left and down are negative.",
+     "S is (4, −5). Start at 0. Go 4 right.",
+     "−5 is negative, so go 5 down.",
+     "So draw a dot there. Write S."
+    ],
+    "why": "The first number is across. The second number is up or down.",
+    "say": [
+     "Across first, then up or down.",
+     "C is (−2, −3).",
+     "S: right 4, down 5."
+    ],
+    "answer": "C (−2, −3); S is right 4, down 5.",
+    "keep": [
+     {
+      "k": "own",
+      "marks": [
+       [
+        "arrow",
+        308,
+        308,
+        212,
+        308,
+        "o"
+       ],
+       [
+        "arrow",
+        212,
+        308,
+        212,
+        452,
+        "g"
+       ]
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "arrow",
+        308,
+        308,
+        212,
+        308,
+        "o"
+       ],
+       [
+        "arrow",
+        212,
+        308,
+        212,
+        452,
+        "g"
+       ]
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "arrow",
+        308,
+        308,
+        500,
+        308,
+        "o"
+       ]
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "arrow",
+        308,
+        308,
+        500,
+        308,
+        "o"
+       ],
+       [
+        "arrow",
+        500,
+        308,
+        500,
+        548,
+        "g"
+       ]
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "arrow",
+        308,
+        308,
+        500,
+        308,
+        "o"
+       ],
+       [
+        "arrow",
+        500,
+        308,
+        500,
+        548,
+        "g"
+       ],
+       [
+        "dot",
+        500,
+        548,
+        "r"
+       ],
+       [
+        "t",
+        536,
+        538,
+        "S",
+        "r",
+        34
+       ]
+      ]
+     }
+    ],
+    "pic": {
+     "first": true,
+     "see": []
+    },
+    "boxes": [
+     "−2",
+     "−3"
+    ]
+   },
+   "materials": "1 big grid with 4 quadrants, 2 counters",
+   "draw": [
+    [
+     "dot",
+     500,
+     548,
+     "r"
+    ],
+    [
+     "t",
+     536,
+     538,
+     "S",
+     "r",
+     34
+    ]
+   ],
+   "show": [
+    "−2",
+    "−3",
+    ""
+   ]
+  },
+  "exit-0": {
+   "item": "dict(OLD, prompt=\"Write the coordinates of T. Then plot V (−2, 5).\", work=AN(XY, \"−3\", \"−4\"), a=\"T (−3, −4); V is left 2, up 5.\")",
+   "g": {
+    "intro": "In this problem we read a point, then plot a point.",
+    "teach": "Across first, then up or down. T is (−3, −4). V is left 2, up 5.",
+    "how": [
+     "T: left 3, down 4. Write (−3, −4).",
+     "V (−2, 5): start at 0. Go left 2.",
+     "Go up 5. Draw a dot. Write V."
+    ],
+    "say": "T: left [3], down [4]. / T is [(−3, −4)]. | V: *left* [2], / then up [5].",
+    "tier": "Plot (−1, 1) first: left 1, up 1.",
+    "watch": "Plotting V at (2, 5). Response: “−2 is negative. Which way do we go?”",
+    "concrete": [
+     "Tape a floor grid (2 number lines crossing at 0). Stand on 0.",
+     "Walk left 3, then down 4. That is T.",
+     "Walk left 2, then up 5. Put a counter at V."
+    ],
+    "visual": [
+     "Trace left to −3, then down to T.",
+     "For V, draw an arrow left 2, then up 5.",
+     "Draw a dot. Write V."
+    ],
+    "words": "Across first, then up or down. A minus sign tells left or down.",
+    "best": [
+     {
+      "k": "quadgrid",
+      "pts": [
+       [
+        -3,
+        -4,
+        "T"
+       ],
+       [
+        -2,
+        5,
+        "V"
+       ]
+      ]
+     },
+     {
+      "k": "numberline",
+      "from": -6,
+      "to": 6,
+      "step": 1,
+      "labels": "all",
+      "marks": [
+       -3,
+       -2
+      ],
+      "label": "x: across −3, −2"
+     },
+     {
+      "k": "numberline",
+      "from": -6,
+      "to": 6,
+      "step": 1,
+      "labels": "all",
+      "marks": [
+       -4,
+       5
+      ],
+      "label": "y: up or down −4, 5"
+     }
+    ]
+   },
+   "g3": {
+    "say": "Do the exit ticket on your own, then check how you feel.",
+    "ask": "Which way is −2: left or right?",
+    "right": "1: T (−3, −4); V is left 2, up 5 · 2: d) 4th",
+    "mistake": "Plots V at (2, 5) for 1: goes right, forgets the minus sign."
+   },
+   "steps": {
+    "goal": "We find: the coordinates of T, and where V (−2, 5) goes.",
+    "steps": [
+     "Start at 0. Go 3 left. Then go 4 down to T.",
+     "So T is (−3, −4). Left and down are negative.",
+     "V is (−2, 5). −2 is negative, so go 2 left.",
+     "5 is positive, so go 5 up.",
+     "So draw a dot there. Write V."
+    ],
+    "why": "The first number is across. The second number is up or down.",
+    "say": [
+     "Across first, then up or down.",
+     "T is (−3, −4).",
+     "V: left 2, up 5."
+    ],
+    "answer": "T (−3, −4); V is left 2, up 5.",
+    "keep": [
+     {
+      "k": "own",
+      "marks": [
+       [
+        "arrow",
+        308,
+        308,
+        164,
+        308,
+        "o"
+       ],
+       [
+        "arrow",
+        164,
+        308,
+        164,
+        500,
+        "g"
+       ]
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "arrow",
+        308,
+        308,
+        164,
+        308,
+        "o"
+       ],
+       [
+        "arrow",
+        164,
+        308,
+        164,
+        500,
+        "g"
+       ]
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "arrow",
+        308,
+        308,
+        212,
+        308,
+        "o"
+       ]
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "arrow",
+        308,
+        308,
+        212,
+        308,
+        "o"
+       ],
+       [
+        "arrow",
+        212,
+        308,
+        212,
+        68,
+        "g"
+       ]
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "arrow",
+        308,
+        308,
+        212,
+        308,
+        "o"
+       ],
+       [
+        "arrow",
+        212,
+        308,
+        212,
+        68,
+        "g"
+       ],
+       [
+        "dot",
+        212,
+        68,
+        "r"
+       ],
+       [
+        "t",
+        176,
+        58,
+        "V",
+        "r",
+        34
+       ]
+      ]
+     }
+    ],
+    "pic": {
+     "first": true,
+     "see": []
+    },
+    "boxes": [
+     "−3",
+     "−4"
+    ]
+   },
+   "line": "T (−3, −4) and a dot left 2, up 5: reads and plots with signs.",
+   "materials": "1 big grid with 4 quadrants, 2 counters",
+   "draw": {
+    "0": [
+     [
+      "dot",
+      212,
+      68,
+      "r"
+     ],
+     [
+      "t",
+      176,
+      58,
+      "V",
+      "r",
+      34
+     ]
+    ]
+   },
+   "show": [
+    "−3",
+    "−4",
+    ""
+   ],
+   "pick": [
+    3
+   ]
+  },
+  "exit-1": {
+   "item": "dict(OLD, prompt=\"Circle the quadrant of the point (2,&nbsp;−6).\")",
+   "fix": [],
+   "show": [
+    "−3",
+    "−4",
+    ""
+   ],
+   "pick": [
+    3
+   ],
+   "draw": {
+    "0": [
+     [
+      "dot",
+      212,
+      68,
+      "r"
+     ],
+     [
+      "t",
+      176,
+      58,
+      "V",
+      "r",
+      34
+     ]
+    ]
+   }
+  }
+ }
+}

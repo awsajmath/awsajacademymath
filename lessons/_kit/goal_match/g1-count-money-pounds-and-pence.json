@@ -1,0 +1,241 @@
+{
+ "id": "G1_Count_money_pounds_and_pence",
+ "module": "g1_count_money_pounds_and_pence",
+ "gap": "We Do 3 (find the missing note) is not the goal and no I Do shows it. It is on Extra Practice 2 times.",
+ "new": {
+  "wedo-2": {
+   "item": "dict(prompt=\"How much money? Sort it first.\", svg=C(10, 1000, 25, 500, 5, 1000, per=3), work=AN(fr(\"QR {B} and {B} dh\"), \"25\", \"40\"), a=\"QR 25 and 40 dh\", notes=\"Sort: notes 10, 10, 5 and coins 25, 10, 5. Riyals: 10, 20, 25. Dirhams: 25, 35, 40.\")",
+   "g": {
+    "intro": "In this problem the notes and coins are mixed. We sort them first.",
+    "teach": "Count the riyals. Then count the dirhams. Do not mix them.",
+    "how": [
+     "Riyals: 10, 20, 25.",
+     "Dirhams: 25, 35, 40.",
+     "Write QR 25 and 40 dh."
+    ],
+    "say": "*Sort first*. / Count the riyals, / then the dirhams. | 10, 20, [25]. / 25, 35, [40]. / [QR 25] and [40 dh].",
+    "tier": "Partly done: the money is sorted into 2 rows. The student counts each row.",
+    "watch": "Writing 65 (adds riyals and dirhams). Response: “Which are riyals? Which are dirhams?”",
+    "concrete": [
+     "Sort into 2 trays: QR bills and dh coins.",
+     "QR tray: 10, 20, 25.",
+     "dh tray: 25, 35, 40."
+    ],
+    "visual": [
+     "Draw 2 boxes: QR and dh.",
+     "Draw each piece in its box.",
+     "Count each box, the most first."
+    ],
+    "words": "Which pieces are riyals? Which piece do we count first?",
+    "best": [
+     {
+      "k": "coins",
+      "bills": [
+       10,
+       10,
+       5
+      ],
+      "coins": [
+       25,
+       10,
+       5
+      ]
+     },
+     {
+      "k": "sorter",
+      "items": [
+       "QR 10",
+       "QR 10",
+       "QR 5",
+       "25 dh",
+       "10 dh",
+       "5 dh"
+      ],
+      "groups": [
+       "riyals (notes)",
+       "dirhams (coins)"
+      ],
+      "answers": [
+       0,
+       0,
+       0,
+       1,
+       1,
+       1
+      ]
+     },
+     {
+      "k": "numberline",
+      "from": 0,
+      "to": 40,
+      "step": 5,
+      "jumps": [
+       [
+        0,
+        25,
+        "+25"
+       ],
+       [
+        25,
+        35,
+        "+10"
+       ],
+       [
+        35,
+        40,
+        "+5"
+       ]
+      ]
+     }
+    ]
+   },
+   "g3": {
+    "say": "Sort first. Count the riyals, then the dirhams.",
+    "ask": "Which pieces are riyals?",
+    "right": "QR 25 and 40 dh",
+    "mistake": "Writes 65: adds the riyals and dirhams as one number."
+   },
+   "steps": {
+    "goal": "We find: how much money in all.",
+    "steps": [
+     "Count on the notes: QR 10, QR 20, QR 25.",
+     "Count on the coins: 25, 35, 40 dh.",
+     "So the total is QR 25 and 40 dh."
+    ],
+    "why": "The notes make QR 25 and the coins make 40 dh.",
+    "say": [
+     "Notes first.",
+     "The notes make QR 25.",
+     "The coins make 40 dh.",
+     "It is QR 25 and 40 dh."
+    ],
+    "answer": "The total is QR 25 and 40 dh.",
+    "keep": [
+     {
+      "k": "gk",
+      "p": [
+       [
+        "row",
+        [
+         "mon",
+         [
+          "n10"
+         ],
+         {
+          "lab": "QR 10"
+         }
+        ],
+        [
+         "mon",
+         [
+          "n10"
+         ],
+         {
+          "lab": "QR 20"
+         }
+        ],
+        [
+         "mon",
+         [
+          "n5"
+         ],
+         {
+          "lab": "QR 25"
+         }
+        ],
+        {
+         "gap": 24
+        }
+       ]
+      ]
+     },
+     {
+      "k": "gk",
+      "p": [
+       [
+        "row",
+        [
+         "mon",
+         [
+          "c25"
+         ],
+         {
+          "lab": "25"
+         }
+        ],
+        [
+         "mon",
+         [
+          "c10"
+         ],
+         {
+          "lab": "35"
+         }
+        ],
+        [
+         "mon",
+         [
+          "c5"
+         ],
+         {
+          "lab": "40"
+         }
+        ],
+        {
+         "gap": 24
+        }
+       ]
+      ]
+     },
+     {
+      "k": "gk",
+      "p": [
+       [
+        "row",
+        [
+         "mon",
+         [
+          "n10",
+          "n10",
+          "n5"
+         ],
+         {
+          "lab": "QR 25"
+         }
+        ],
+        [
+         "mon",
+         [
+          "c25",
+          "c10",
+          "c5"
+         ],
+         {
+          "lab": "40 dh"
+         }
+        ],
+        {
+         "gap": 40
+        }
+       ],
+       [
+        "eq",
+        "{b:QR 25} and {b:40 dh}",
+        36
+       ]
+      ]
+     }
+    ],
+    "pic": {
+     "first": true,
+     "see": []
+    }
+   },
+   "materials": "Play money: 2 QR 10, 1 QR 5, coins of 25, 10 and 5 dh",
+   "show": [
+    "25",
+    "40"
+   ]
+  }
+ }
+}

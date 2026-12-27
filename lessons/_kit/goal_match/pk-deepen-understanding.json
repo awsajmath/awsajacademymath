@@ -1,0 +1,820 @@
+{
+ "id": "PK_Deepen_understanding",
+ "module": "pk_deepen_understanding",
+ "gap": "The Exit only counted marbles. The goal is to solve a problem and say how; no I Do colored a box for each leg.",
+ "swap": [
+  [
+   "ido-1",
+   "wedo-3"
+  ]
+ ],
+ "new": {
+  "exit-0": {
+   "item": "dict(wide=True, prompt=\"Color 1 box for each leg. Say how you know.\", svg=side(side(animal(\"goat\", 4, 150), animal(\"goat\", 4, 150), gap=30), tenframe(0, s=60, write=True), gap=40), work=\"\", multistep=False, a=\"8. “I can see 4 here and 4 there. There are 8 legs in all.”\")",
+   "g": {
+    "intro": "In this problem we find how many legs 2 goats have.",
+    "teach": "Color 1 box for each leg. Then count all the boxes.",
+    "how": [
+     "Count the legs of 1 goat: 4.",
+     "Color 4 boxes.",
+     "Do it again for the next goat.",
+     "Count all: 8. Say how you know."
+    ],
+    "say": "*1 box* for each leg. | [4] here and [4] there. / There are [8] in all.",
+    "tier": "Do 1 goat first: 4 legs, 4 boxes.",
+    "watch": "Saying 4 (1 goat only). Response: “Count the legs of the next goat too.”",
+    "concrete": [
+     "Put 1 cube by each leg.",
+     "Move the cubes onto a ten frame.",
+     "Count all: 8."
+    ],
+    "visual": [
+     "Point to each leg of the first goat. Color 4 boxes.",
+     "Point to each leg of the next goat. Color 4 more.",
+     "Count the boxes: 8."
+    ],
+    "words": "How many legs? How do you know?",
+    "best": [
+     {
+      "k": "tenframe",
+      "count": 4,
+      "count2": 4
+     },
+     {
+      "k": "partmat",
+      "whole": 8,
+      "parts": [
+       4,
+       4
+      ],
+      "start": "parts",
+      "kind": "leg"
+     },
+     {
+      "k": "partwhole",
+      "whole": 8,
+      "parts": [
+       4,
+       4
+      ]
+     }
+    ]
+   },
+   "g3": {
+    "say": "Color 1 box for each leg.",
+    "ask": "How many legs in all? How do you know?",
+    "right": "8: 4 here and 4 there.",
+    "mistake": "Says 4: counts only 1 goat."
+   },
+   "steps": {
+    "goal": "We find: how many legs there are in all.",
+    "steps": [
+     "Count the legs of 1 goat. How many?",
+     "Color 4 boxes. Now count the next goat.",
+     "Color 4 more boxes.",
+     "So there are 8 legs in all."
+    ],
+    "why": "We color 1 box for each leg. Then we count the boxes.",
+    "say": [
+     "4 legs here and 4 legs there.",
+     "8 legs in all."
+    ],
+    "answer": "There are 8 legs in all: 4 and 4.",
+    "keep": [
+     {
+      "k": "own",
+      "crop": [
+       -4,
+       -4,
+       706,
+       194
+      ],
+      "marks": [
+       [
+        "t",
+        38,
+        172,
+        "1",
+        "k",
+        24
+       ],
+       [
+        "t",
+        62,
+        172,
+        "2",
+        "k",
+        24
+       ],
+       [
+        "t",
+        98,
+        172,
+        "3",
+        "k",
+        24
+       ],
+       [
+        "t",
+        122,
+        172,
+        "? ",
+        "o",
+        34
+       ]
+      ]
+     },
+     {
+      "k": "own",
+      "crop": [
+       -4,
+       -4,
+       706,
+       194
+      ],
+      "marks": [
+       [
+        "t",
+        38,
+        172,
+        "1",
+        "k",
+        24
+       ],
+       [
+        "t",
+        62,
+        172,
+        "2",
+        "k",
+        24
+       ],
+       [
+        "t",
+        98,
+        172,
+        "3",
+        "k",
+        24
+       ],
+       [
+        "t",
+        122,
+        172,
+        "4",
+        "k",
+        24
+       ],
+       [
+        "paint",
+        "M394 20h60v60h-60Z",
+        "y",
+        1
+       ],
+       [
+        "t",
+        424,
+        51,
+        "1",
+        "k",
+        34
+       ],
+       [
+        "paint",
+        "M454 20h60v60h-60Z",
+        "y",
+        1
+       ],
+       [
+        "t",
+        484,
+        51,
+        "2",
+        "k",
+        34
+       ],
+       [
+        "paint",
+        "M514 20h60v60h-60Z",
+        "y",
+        1
+       ],
+       [
+        "t",
+        544,
+        51,
+        "3",
+        "k",
+        34
+       ],
+       [
+        "paint",
+        "M574 20h60v60h-60Z",
+        "y",
+        1
+       ],
+       [
+        "t",
+        604,
+        51,
+        "4",
+        "k",
+        34
+       ],
+       [
+        "t",
+        228,
+        172,
+        "1",
+        "k",
+        24
+       ],
+       [
+        "t",
+        252,
+        172,
+        "2",
+        "k",
+        24
+       ],
+       [
+        "t",
+        288,
+        172,
+        "3",
+        "k",
+        24
+       ],
+       [
+        "t",
+        312,
+        172,
+        "? ",
+        "o",
+        34
+       ]
+      ]
+     },
+     {
+      "k": "own",
+      "crop": [
+       -4,
+       -4,
+       706,
+       194
+      ],
+      "marks": [
+       [
+        "t",
+        38,
+        172,
+        "1",
+        "k",
+        24
+       ],
+       [
+        "t",
+        62,
+        172,
+        "2",
+        "k",
+        24
+       ],
+       [
+        "t",
+        98,
+        172,
+        "3",
+        "k",
+        24
+       ],
+       [
+        "t",
+        122,
+        172,
+        "4",
+        "k",
+        24
+       ],
+       [
+        "t",
+        228,
+        172,
+        "1",
+        "k",
+        24
+       ],
+       [
+        "t",
+        252,
+        172,
+        "2",
+        "k",
+        24
+       ],
+       [
+        "t",
+        288,
+        172,
+        "3",
+        "k",
+        24
+       ],
+       [
+        "t",
+        312,
+        172,
+        "4",
+        "k",
+        24
+       ],
+       [
+        "paint",
+        "M394 20h60v60h-60Z",
+        "y",
+        1
+       ],
+       [
+        "t",
+        424,
+        51,
+        "1",
+        "k",
+        34
+       ],
+       [
+        "paint",
+        "M454 20h60v60h-60Z",
+        "y",
+        1
+       ],
+       [
+        "t",
+        484,
+        51,
+        "2",
+        "k",
+        34
+       ],
+       [
+        "paint",
+        "M514 20h60v60h-60Z",
+        "y",
+        1
+       ],
+       [
+        "t",
+        544,
+        51,
+        "3",
+        "k",
+        34
+       ],
+       [
+        "paint",
+        "M574 20h60v60h-60Z",
+        "y",
+        1
+       ],
+       [
+        "t",
+        604,
+        51,
+        "4",
+        "k",
+        34
+       ],
+       [
+        "paint",
+        "M634 20h60v60h-60Z",
+        "o",
+        1
+       ],
+       [
+        "t",
+        664,
+        51,
+        "5",
+        "k",
+        34
+       ],
+       [
+        "paint",
+        "M394 80h60v60h-60Z",
+        "o",
+        1
+       ],
+       [
+        "t",
+        424,
+        111,
+        "6",
+        "k",
+        34
+       ],
+       [
+        "paint",
+        "M454 80h60v60h-60Z",
+        "o",
+        1
+       ],
+       [
+        "t",
+        484,
+        111,
+        "7",
+        "k",
+        34
+       ],
+       [
+        "paint",
+        "M514 80h60v60h-60Z",
+        "o",
+        1
+       ],
+       [
+        "t",
+        544,
+        111,
+        "?",
+        "k",
+        30
+       ]
+      ]
+     },
+     {
+      "k": "own",
+      "crop": [
+       -4,
+       -4,
+       706,
+       194
+      ],
+      "marks": [
+       [
+        "t",
+        38,
+        172,
+        "1",
+        "k",
+        24
+       ],
+       [
+        "t",
+        62,
+        172,
+        "2",
+        "k",
+        24
+       ],
+       [
+        "t",
+        98,
+        172,
+        "3",
+        "k",
+        24
+       ],
+       [
+        "t",
+        122,
+        172,
+        "4",
+        "k",
+        24
+       ],
+       [
+        "t",
+        228,
+        172,
+        "1",
+        "k",
+        24
+       ],
+       [
+        "t",
+        252,
+        172,
+        "2",
+        "k",
+        24
+       ],
+       [
+        "t",
+        288,
+        172,
+        "3",
+        "k",
+        24
+       ],
+       [
+        "t",
+        312,
+        172,
+        "4",
+        "k",
+        24
+       ],
+       [
+        "paint",
+        "M394 20h60v60h-60Z",
+        "y",
+        1
+       ],
+       [
+        "t",
+        424,
+        51,
+        "1",
+        "k",
+        34
+       ],
+       [
+        "paint",
+        "M454 20h60v60h-60Z",
+        "y",
+        1
+       ],
+       [
+        "t",
+        484,
+        51,
+        "2",
+        "k",
+        34
+       ],
+       [
+        "paint",
+        "M514 20h60v60h-60Z",
+        "y",
+        1
+       ],
+       [
+        "t",
+        544,
+        51,
+        "3",
+        "k",
+        34
+       ],
+       [
+        "paint",
+        "M574 20h60v60h-60Z",
+        "y",
+        1
+       ],
+       [
+        "t",
+        604,
+        51,
+        "4",
+        "k",
+        34
+       ],
+       [
+        "paint",
+        "M634 20h60v60h-60Z",
+        "o",
+        1
+       ],
+       [
+        "t",
+        664,
+        51,
+        "5",
+        "k",
+        34
+       ],
+       [
+        "paint",
+        "M394 80h60v60h-60Z",
+        "o",
+        1
+       ],
+       [
+        "t",
+        424,
+        111,
+        "6",
+        "k",
+        34
+       ],
+       [
+        "paint",
+        "M454 80h60v60h-60Z",
+        "o",
+        1
+       ],
+       [
+        "t",
+        484,
+        111,
+        "7",
+        "k",
+        34
+       ],
+       [
+        "paint",
+        "M514 80h60v60h-60Z",
+        "o",
+        1
+       ],
+       [
+        "t",
+        544,
+        111,
+        "8",
+        "k",
+        34
+       ]
+      ]
+     }
+    ],
+    "pic": {
+     "first": true,
+     "see": []
+    }
+   },
+   "materials": "8 cubes, a ten frame",
+   "line": "Colors 8 boxes and says how: 4 legs here and 4 legs there.",
+   "draw": [
+    [
+     "t",
+     38,
+     172,
+     "1",
+     "k",
+     24
+    ],
+    [
+     "t",
+     62,
+     172,
+     "2",
+     "k",
+     24
+    ],
+    [
+     "t",
+     98,
+     172,
+     "3",
+     "k",
+     24
+    ],
+    [
+     "t",
+     122,
+     172,
+     "4",
+     "k",
+     24
+    ],
+    [
+     "t",
+     228,
+     172,
+     "1",
+     "k",
+     24
+    ],
+    [
+     "t",
+     252,
+     172,
+     "2",
+     "k",
+     24
+    ],
+    [
+     "t",
+     288,
+     172,
+     "3",
+     "k",
+     24
+    ],
+    [
+     "t",
+     312,
+     172,
+     "4",
+     "k",
+     24
+    ],
+    [
+     "paint",
+     "M394 20h60v60h-60Z",
+     "y",
+     1
+    ],
+    [
+     "t",
+     424,
+     51,
+     "1",
+     "k",
+     34
+    ],
+    [
+     "paint",
+     "M454 20h60v60h-60Z",
+     "y",
+     1
+    ],
+    [
+     "t",
+     484,
+     51,
+     "2",
+     "k",
+     34
+    ],
+    [
+     "paint",
+     "M514 20h60v60h-60Z",
+     "y",
+     1
+    ],
+    [
+     "t",
+     544,
+     51,
+     "3",
+     "k",
+     34
+    ],
+    [
+     "paint",
+     "M574 20h60v60h-60Z",
+     "y",
+     1
+    ],
+    [
+     "t",
+     604,
+     51,
+     "4",
+     "k",
+     34
+    ],
+    [
+     "paint",
+     "M634 20h60v60h-60Z",
+     "o",
+     1
+    ],
+    [
+     "t",
+     664,
+     51,
+     "5",
+     "k",
+     34
+    ],
+    [
+     "paint",
+     "M394 80h60v60h-60Z",
+     "o",
+     1
+    ],
+    [
+     "t",
+     424,
+     111,
+     "6",
+     "k",
+     34
+    ],
+    [
+     "paint",
+     "M454 80h60v60h-60Z",
+     "o",
+     1
+    ],
+    [
+     "t",
+     484,
+     111,
+     "7",
+     "k",
+     34
+    ],
+    [
+     "paint",
+     "M514 80h60v60h-60Z",
+     "o",
+     1
+    ],
+    [
+     "t",
+     544,
+     111,
+     "8",
+     "k",
+     34
+    ]
+   ]
+  }
+ }
+}

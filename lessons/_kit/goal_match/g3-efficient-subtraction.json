@@ -1,0 +1,591 @@
+{
+ "id": "G3_Efficient_subtraction",
+ "module": "g3_efficient_subtraction",
+ "gap": "Exit question 1 needs: subtract 2,000, then add 1 back. No I Do showed this way.",
+ "swap": [],
+ "new": {
+  "ido-1": {
+   "like": "wedo-2",
+   "item": "dict(OLD, work=AN(frs(f\"7,385 − 2,000 = {BOX}\", f\"{BOX} + 1\", f\"= {BOX}\"), \"5,385\", \"5,385\", \"5,386\"))",
+   "steps": {
+    "boxes": [
+     "5,385",
+     "5,385",
+     "5,386"
+    ],
+    "goal": "We find: 7,385 − 1,999.",
+    "steps": [
+     "1,999 is 1 less than 2,000.",
+     "7,385 − 2,000 = 5,385.",
+     "We took away 1 too many. Add 1 back.",
+     "So 5,385 + 1 = 5,386."
+    ],
+    "why": "2,000 is 1 more than 1,999, and we give the extra 1 back.",
+    "say": [
+     "Take away 2,000.",
+     "Add 1 back.",
+     "It is 5,386."
+    ],
+    "answer": "7,385 − 2,000 = 5,385, then 5,385 + 1 = 5,386.",
+    "keep": [
+     {
+      "k": "line",
+      "lo": 1997,
+      "hi": 2002,
+      "step": 1,
+      "lab": [
+       1997,
+       1999,
+       2000,
+       2002
+      ],
+      "pts": [
+       [
+        1999,
+        "",
+        "r"
+       ],
+       [
+        2000,
+        "",
+        "b"
+       ]
+      ],
+      "jumps": [
+       [
+        1999,
+        2000,
+        "+1"
+       ]
+      ]
+     },
+     {
+      "k": "gk",
+      "p": [
+       [
+        "nl",
+        4000,
+        8000,
+        500,
+        {
+         "j": [
+          [
+           7385,
+           5385,
+           "−2,000",
+           1
+          ]
+         ],
+         "m": {
+          "7385": "r",
+          "5385": "b"
+         },
+         "l": [
+          4000,
+          8000
+         ]
+        }
+       ],
+       [
+        "eq",
+        "7,385 − 2,000 = {b:5,385}"
+       ]
+      ]
+     },
+     {
+      "k": "gk",
+      "p": [
+       [
+        "nl",
+        5383,
+        5389,
+        1,
+        {
+         "j": [
+          [
+           5385,
+           5386,
+           "+1",
+           1
+          ]
+         ],
+         "m": {
+          "5385": "b",
+          "5386": "?"
+         },
+         "l": [
+          5383,
+          5389
+         ]
+        }
+       ],
+       [
+        "eq",
+        "5,385 + 1 = [?]"
+       ]
+      ]
+     },
+     {
+      "k": "gk",
+      "p": [
+       [
+        "nl",
+        5383,
+        5389,
+        1,
+        {
+         "j": [
+          [
+           5385,
+           5386,
+           "+1",
+           1
+          ]
+         ],
+         "m": {
+          "5385": "b",
+          "5386": "r"
+         },
+         "l": [
+          5383,
+          5389
+         ]
+        }
+       ],
+       [
+        "eq",
+        "5,385 + 1 = {r:5,386}"
+       ]
+      ]
+     }
+    ],
+    "pic": {
+     "first": true,
+     "see": []
+    }
+   },
+   "g3": {
+    "say": "1,999 is 1 less than 2,000.",
+    "ask": "Did we take away too many or too few?",
+    "right": "5,385, then 5,386",
+    "mistake": "Subtracts 1 at the end and writes 5,384."
+   }
+  },
+  "wedo-2": {
+   "like": "ido-1",
+   "item": "dict(OLD)",
+   "steps": {
+    "goal": "We find: what stays the same when we take 1 off both towers.",
+    "steps": [
+     "Compare the first towers. 6 − 4 = 2.",
+     "Take 1 off each tower. 5 − 3 = 2.",
+     "Take 1 off each tower again. 4 − 2 = 2.",
+     "So the answers are 2, 2 and 2. The difference stays the same."
+    ],
+    "why": "Both towers lose the same number of cubes. The gap does not change.",
+    "say": [
+     "Take 1 off both towers.",
+     "The gap is still 2.",
+     "The difference stays the same."
+    ],
+    "answer": "6 − 4 = 2, 5 − 3 = 2, 4 − 2 = 2. The difference stays the same.",
+    "pic": {
+     "make": [
+      [
+       "Build a red tower of 6 cubes. Build a blue tower of 4 cubes.",
+       {
+        "k": "own",
+        "crop": [
+         0,
+         -2,
+         76,
+         172
+        ],
+        "h": 230
+       }
+      ],
+      [
+       "Take 1 cube off the top of each tower. Now you have 5 and 3.",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "x",
+          8,
+          6,
+          26,
+          26
+         ],
+         [
+          "x",
+          42,
+          58,
+          26,
+          26
+         ]
+        ],
+        "crop": [
+         0,
+         -2,
+         76,
+         172
+        ],
+        "h": 230
+       }
+      ],
+      [
+       "Take 1 cube off each tower again. How many more red cubes are there each time?",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "x",
+          136,
+          32,
+          26,
+          26
+         ],
+         [
+          "x",
+          170,
+          84,
+          26,
+          26
+         ]
+        ],
+        "crop": [
+         0,
+         -2,
+         204,
+         172
+        ],
+        "h": 230
+       }
+      ]
+     ],
+     "see": [
+      [
+       "Look at the first 2 towers: 6 red cubes and 4 blue cubes.",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "ring",
+          3,
+          1,
+          70,
+          166
+         ]
+        ]
+       }
+      ],
+      [
+       "Look at the red cubes above the blue tower. This is the difference.",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "ring",
+          4,
+          2,
+          34,
+          55
+         ],
+         [
+          "t",
+          55,
+          30,
+          "?",
+          "r",
+          24
+         ]
+        ]
+       }
+      ],
+      [
+       "Take 1 cube off each tower: 5 and 3. Look at the difference again.",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "ring",
+          132,
+          28,
+          34,
+          55
+         ],
+         [
+          "t",
+          183,
+          56,
+          "?",
+          "r",
+          24
+         ]
+        ]
+       }
+      ],
+      [
+       "Take 1 cube off again: 4 and 2. Look at the difference again.",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "ring",
+          260,
+          54,
+          34,
+          55
+         ],
+         [
+          "t",
+          311,
+          82,
+          "?",
+          "r",
+          24
+         ]
+        ]
+       }
+      ],
+      [
+       "So write the 3 differences. Say what stays the same.",
+       [
+        {
+         "k": "own",
+         "h": 170
+        },
+        {
+         "k": "eq",
+         "rows": [
+          "6 − 4 = ?",
+          "5 − 3 = ?",
+          "4 − 2 = ?"
+         ]
+        }
+       ]
+      ]
+     ]
+    }
+   },
+   "g3": {
+    "say": "I take 1 cube off each tower.",
+    "ask": "Does the gap change?",
+    "right": "2, 2, 2: the difference stays the same.",
+    "mistake": "Thinks the difference gets smaller each time."
+   }
+  },
+  "exit-0": {
+   "item": "dict(OLD)",
+   "g": {
+    "intro": "In this problem we subtract 1,999 in a quick way.",
+    "teach": "1,999 is 1 less than 2,000. Subtract 2,000. Then add 1 back.",
+    "how": [
+     "1,999 is close to 2,000.",
+     "2,907 − 2,000 = 907.",
+     "That is 1 too many. Add 1 back: 908."
+    ],
+    "say": "1,999 is 1 less / than *2,000*. / I add 1 back. | 2,907 − 2,000 = [907]. / 907 + 1 = [908].",
+    "tier": "Do 2,907 − 2,000 first. Then add 1.",
+    "watch": "Writing 906 (907 − 1). Response: “You took away 1 too many. Give 1 back.”",
+    "concrete": [
+     "Build 2,907 with place value counters.",
+     "Take away 2 thousands.",
+     "Put 1 one back. Count what you have."
+    ],
+    "visual": [
+     "Draw a number line from 2,907.",
+     "Jump back 2,000. Jump forward 1.",
+     "Write the number you land on."
+    ],
+    "words": "Take away 2,000. That is 1 too many. Give 1 back.",
+    "best": [
+     {
+      "k": "numberline",
+      "from": 900,
+      "to": 3000,
+      "step": 100,
+      "labels": "ends",
+      "jumps": [
+       [
+        2907,
+        907,
+        "−2,000"
+       ],
+       [
+        907,
+        908,
+        "+1"
+       ]
+      ]
+     },
+     {
+      "k": "column",
+      "a": "2,907",
+      "b": "1,999",
+      "op": "-",
+      "mode": "steps"
+     },
+     {
+      "k": "base10",
+      "a": 2907,
+      "b": 1999,
+      "op": "-"
+     }
+    ]
+   },
+   "g3": {
+    "say": "Do the exit ticket on your own.",
+    "ask": "What is 2,907 − 2,000?",
+    "right": "1: 908 · 2: True: both are 1 less, so the difference is the same (1,276).",
+    "mistake": "Writes 906 for 1: takes 1 more away. It must go back."
+   },
+   "steps": {
+    "goal": "We find: 2,907 − 1,999 in a quick way.",
+    "steps": [
+     "1,999 is close to 2,000. It is 1 less.",
+     "Subtract 2,000: 2,907 − 2,000 = 907.",
+     "We took away 1 too many. Add 1 back: 907 + 1 = 908.",
+     "So 2,907 − 1,999 = 908."
+    ],
+    "why": "2,000 is 1 more than 1,999, so 1 goes back.",
+    "say": [
+     "1,999 is near 2,000.",
+     "I subtract 2,000.",
+     "I add 1 back: 908."
+    ],
+    "answer": "2,907 − 1,999 = 908.",
+    "keep": [
+     [
+      {
+       "k": "bar",
+       "rows": [
+        {
+         "lab": "",
+         "parts": [
+          [
+           1999,
+           "1,999",
+           "r"
+          ],
+          [
+           908,
+           "?",
+           "d"
+          ]
+         ],
+         "top": "2,907"
+        }
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "1,999 + 1 = 2,000"
+       ]
+      }
+     ],
+     [
+      {
+       "k": "bar",
+       "rows": [
+        {
+         "lab": "",
+         "parts": [
+          [
+           2000,
+           "2,000",
+           "b"
+          ],
+          [
+           907,
+           "907",
+           "g"
+          ]
+         ],
+         "top": "2,907"
+        }
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "2,907 − 2,000 = 907"
+       ]
+      }
+     ],
+     [
+      {
+       "k": "bar",
+       "rows": [
+        {
+         "lab": "",
+         "parts": [
+          [
+           2000,
+           "2,000",
+           "b"
+          ],
+          [
+           907,
+           "907",
+           "g"
+          ]
+         ],
+         "top": "2,907"
+        }
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "907 + 1 = 908"
+       ]
+      }
+     ],
+     [
+      {
+       "k": "bar",
+       "rows": [
+        {
+         "lab": "",
+         "parts": [
+          [
+           1999,
+           "1,999",
+           "r"
+          ],
+          [
+           908,
+           "908",
+           "g"
+          ]
+         ],
+         "top": "2,907"
+        }
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "2,907 − 1,999 = 908"
+       ]
+      }
+     ]
+    ],
+    "pic": {
+     "first": true,
+     "see": []
+    }
+   },
+   "line": "Subtracts 2,000, then adds 1 back: 908.",
+   "materials": "place value counters, 1 number line",
+   "show": [
+    "908"
+   ],
+   "pick": [
+    0
+   ]
+  }
+ }
+}

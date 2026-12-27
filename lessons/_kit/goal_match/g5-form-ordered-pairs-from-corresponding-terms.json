@@ -1,0 +1,275 @@
+{
+ "id": "G5_Form_ordered_pairs",
+ "module": "g5_form_ordered_pairs",
+ "gap": "The goal is to make ordered pairs and plot them. The Exit did not ask students to plot.",
+ "new": {
+  "exit-1": {
+   "item": "dict(wide=True, prompt=\"Plot (0, 0), (3, 4) and (6, 8). Join them.\", svg=big(grid(cell=30, write=True), 46), work=\"\", a=\"(0, 0), (3, 4), (6, 8) make a straight line.\")",
+   "g": {
+    "intro": "In this problem we plot 3 ordered pairs and join them.",
+    "teach": "Go across for x, then up for y. The points make a straight line.",
+    "how": [
+     "(0, 0): put a dot where the lines start.",
+     "(3, 4): go 3 across, then 4 up.",
+     "(6, 8): go 6 across, then 8 up.",
+     "Join the 3 dots with a ruler."
+    ],
+    "say": "*Across* x, / then up y. | 3 across, [4] up. / 6 across, [8] up. / The points make a [straight line].",
+    "tier": "Fewer: plot (0, 0) and (3, 4) first.",
+    "watch": "Plotting (3, 4) at (4, 3). Response: “x first: go across 3, then up 4.”",
+    "concrete": [
+     "Put a counter on each point: across x, up y.",
+     "Lay a ruler along the counters."
+    ],
+    "visual": [
+     "Draw a small arrow across, then up.",
+     "Put a dot at the end. Join the dots."
+    ],
+    "words": "Start at 0. Across first, then up.",
+    "best": [
+     {
+      "k": "coordgrid",
+      "xmax": 10,
+      "ymax": 10,
+      "points": [
+       [
+        0,
+        0,
+        ""
+       ],
+       [
+        3,
+        4,
+        ""
+       ],
+       [
+        6,
+        8,
+        ""
+       ]
+      ],
+      "plot": true
+     },
+     {
+      "k": "gridmap",
+      "coords": true,
+      "cols": 10,
+      "rows": 10,
+      "toPlot": [
+       [
+        0,
+        0,
+        ""
+       ],
+       [
+        3,
+        4,
+        ""
+       ],
+       [
+        6,
+        8,
+        ""
+       ]
+      ],
+      "char": "none"
+     },
+     {
+      "k": "linegraph",
+      "xs": [
+       0,
+       3,
+       6
+      ],
+      "ys": [
+       0,
+       4,
+       8
+      ]
+     }
+    ]
+   },
+   "g3": {
+    "ask": "For (3, 4), which way do we go first?",
+    "right": "1: (0, 0), (2, 6), (4, 12), (6, 18) · 2: dots at (0, 0), (3, 4), (6, 8) on a straight line",
+    "mistake": "Plots (3, 4) at (4, 3): goes up first."
+   },
+   "steps": {
+    "goal": "We find: where the 3 points go.",
+    "steps": [
+     "Put a dot at (0, 0).",
+     "(3, 4): go 3 across, then 4 up.",
+     "(6, 8): go 6 across, then 8 up.",
+     "So join the 3 points with a ruler. They make a straight line."
+    ],
+    "why": "x grows by 3 and y grows by 4 every time. The same step each time makes a straight line.",
+    "say": [
+     "Across first, then up.",
+     "Start at 0 each time.",
+     "The points make a straight line."
+    ],
+    "answer": "(0, 0), (3, 4) and (6, 8) make a straight line.",
+    "pic": {
+     "first": true,
+     "see": []
+    },
+    "keep": [
+     {
+      "k": "own",
+      "marks": [
+       [
+        "dot",
+        35.2,
+        325.6,
+        "r"
+       ]
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "arrow",
+        35.2,
+        325.6,
+        125.2,
+        325.6,
+        "o"
+       ],
+       [
+        "arrow",
+        125.2,
+        325.6,
+        125.2,
+        205.6,
+        "o"
+       ],
+       [
+        "dot",
+        35.2,
+        325.6,
+        "r"
+       ],
+       [
+        "dot",
+        125.2,
+        205.6,
+        "r"
+       ]
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "arrow",
+        35.2,
+        325.6,
+        215.2,
+        325.6,
+        "o"
+       ],
+       [
+        "arrow",
+        215.2,
+        325.6,
+        215.2,
+        85.6,
+        "o"
+       ],
+       [
+        "dot",
+        35.2,
+        325.6,
+        "r"
+       ],
+       [
+        "dot",
+        125.2,
+        205.6,
+        "r"
+       ],
+       [
+        "dot",
+        215.2,
+        85.6,
+        "r"
+       ]
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "line",
+        35.2,
+        325.6,
+        215.2,
+        85.6,
+        "b"
+       ],
+       [
+        "dot",
+        35.2,
+        325.6,
+        "r"
+       ],
+       [
+        "dot",
+        125.2,
+        205.6,
+        "r"
+       ],
+       [
+        "dot",
+        215.2,
+        85.6,
+        "r"
+       ]
+      ]
+     }
+    ]
+   },
+   "line": "Dots at (0, 0), (3, 4), (6, 8): plots across first, then up.",
+   "materials": "1 ruler, 3 counters",
+   "show": [
+    "0",
+    "0",
+    "2",
+    "6",
+    "4",
+    "12",
+    "6",
+    "18"
+   ],
+   "draw": [
+    [
+     "line",
+     35.2,
+     325.6,
+     215.2,
+     85.6,
+     "r"
+    ],
+    [
+     "dot",
+     35.2,
+     325.6,
+     "r"
+    ],
+    [
+     "dot",
+     125.2,
+     205.6,
+     "r"
+    ],
+    [
+     "dot",
+     215.2,
+     85.6,
+     "r"
+    ]
+   ]
+  }
+ }
+}

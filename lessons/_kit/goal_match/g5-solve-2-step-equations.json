@@ -1,0 +1,319 @@
+{
+ "id": "G5_Solve_2_step_equations",
+ "module": "g5_solve_2_step_equations",
+ "gap": "The goal is to undo the + or −. The Exit had only a + equation.",
+ "new": {
+  "exit-0": {
+   "item": "dict(wide=True, prompt=\"Solve 3b + 4 = 19. Then solve 5c − 3 = 32. Show both steps.\", work=AN(frs(\"3b = {B} &nbsp;&nbsp; b = {B}\",\"5c = {B} &nbsp;&nbsp; c = {B}\"),\"15\",\"5\",\"35\",\"7\"), a=\"15; 5 | 35; 7\")",
+   "g": {
+    "intro": "In this problem we solve a + equation and a − equation.",
+    "teach": "Undo + 4 with − 4: 3b = 15, so b = 5. Undo − 3 with + 3: 5c = 35, so c = 7.",
+    "how": [
+     "3b + 4 = 19: 19 − 4 = 15.",
+     "15 ÷ 3 = 5.",
+     "5c − 3 = 32: 32 + 3 = 35.",
+     "35 ÷ 5 = 7."
+    ],
+    "say": "I *undo* the + or − first, / then the ×. | 19 − 4 = [15]. b = [5]. / 32 + 3 = [35]. c = [7].",
+    "tier": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+    "watch": "Writing 5c = 29 (32 − 3). Response: “3 was taken away. What undoes − 3?”",
+    "concrete": [
+     "3 cups and 4 counters make 19. Take 4 away: 15.",
+     "Share 15 into the 3 cups: 5 in each.",
+     "5 cups had 3 taken away: 32. Put 3 back: 35. Share: 7."
+    ],
+    "visual": [
+     "Bar: 19 on top; 3 boxes of b and a box of 4. Cover the 4: 15.",
+     "Bar: 35 on top; 5 boxes of c. 1 box is 7."
+    ],
+    "words": "What happened last? Undo that first.",
+    "best": [
+     {
+      "k": "functionmachine",
+      "input": "?",
+      "rules": [
+       "× 5",
+       "− 3"
+      ],
+      "output": 32,
+      "answer": 7
+     },
+     {
+      "k": "functionmachine",
+      "input": "?",
+      "rules": [
+       "× 3",
+       "+ 4"
+      ],
+      "output": 19,
+      "answer": 5
+     },
+     {
+      "k": "barmodel",
+      "mode": "partwhole",
+      "whole": 19,
+      "parts": [
+       "b",
+       "b",
+       "b",
+       4
+      ]
+     }
+    ]
+   },
+   "g3": {
+    "ask": "What undoes + 4? What undoes − 3?",
+    "right": "15; 5 · 35; 7",
+    "mistake": "Writes 5c = 29: takes 3 away again and does not add it."
+   },
+   "steps": {
+    "goal": "We find: b in 3b + 4 = 19, and c in 5c − 3 = 32.",
+    "steps": [
+     "Undo + 4 first: 19 − 4 = 15. So 3b = 15.",
+     "Then undo × 3: 15 ÷ 3 = 5. So b = 5.",
+     "Undo − 3 first: 32 + 3 = 35. So 5c = 35.",
+     "Then undo × 5. Work out 35 ÷ 5.",
+     "So b = 5 and c = 7. Check: 3 × 5 + 4 = 19 and 5 × 7 − 3 = 32."
+    ],
+    "why": "Undo the + or − first. Then undo the ×.",
+    "say": [
+     "Undo the + or − first.",
+     "Then undo the ×.",
+     "b = 5 and c = 7."
+    ],
+    "answer": "3b = 15, b = 5. 5c = 35, c = 7.",
+    "keep": [
+     [
+      {
+       "k": "bar",
+       "rows": [
+        {
+         "parts": [
+          [
+           5,
+           "b",
+           "o"
+          ],
+          [
+           5,
+           "b",
+           "o"
+          ],
+          [
+           5,
+           "b",
+           "o"
+          ],
+          [
+           4,
+           "4",
+           "b"
+          ]
+         ],
+         "top": "19",
+         "under": [
+          [
+           0,
+           2,
+           "3b = 15"
+          ]
+         ]
+        }
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "19 − 4 = 15"
+       ],
+       "size": 34
+      }
+     ],
+     [
+      {
+       "k": "bar",
+       "rows": [
+        {
+         "parts": [
+          [
+           5,
+           "5",
+           "o"
+          ],
+          [
+           5,
+           "5",
+           "o"
+          ],
+          [
+           5,
+           "5",
+           "o"
+          ],
+          [
+           4,
+           "4",
+           "b"
+          ]
+         ],
+         "top": "19",
+         "under": [
+          [
+           0,
+           2,
+           "3b = 15"
+          ]
+         ]
+        }
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "15 ÷ 3 = 5"
+       ],
+       "size": 34
+      }
+     ],
+     [
+      {
+       "k": "bar",
+       "rows": [
+        {
+         "parts": [
+          [
+           32,
+           "32",
+           "o"
+          ],
+          [
+           3,
+           "3",
+           "r"
+          ]
+         ],
+         "top": "5c = 35"
+        }
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "32 + 3 = 35"
+       ],
+       "size": 34
+      }
+     ],
+     [
+      {
+       "k": "bar",
+       "rows": [
+        {
+         "parts": [
+          [
+           7,
+           "c",
+           "o"
+          ],
+          [
+           7,
+           "c",
+           "o"
+          ],
+          [
+           7,
+           "c",
+           "o"
+          ],
+          [
+           7,
+           "c",
+           "o"
+          ],
+          [
+           7,
+           "c",
+           "o"
+          ]
+         ],
+         "top": "35"
+        }
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "35 ÷ 5 = ?"
+       ],
+       "size": 34
+      }
+     ],
+     [
+      {
+       "k": "bar",
+       "rows": [
+        {
+         "parts": [
+          [
+           7,
+           "7",
+           "o"
+          ],
+          [
+           7,
+           "7",
+           "o"
+          ],
+          [
+           7,
+           "7",
+           "o"
+          ],
+          [
+           7,
+           "7",
+           "o"
+          ],
+          [
+           7,
+           "7",
+           "o"
+          ]
+         ],
+         "top": "35"
+        }
+       ]
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "eq",
+         "b = {b:5}",
+         34
+        ],
+        [
+         "eq",
+         "c = {b:7}",
+         34
+        ]
+       ]
+      }
+     ]
+    ],
+    "pic": {
+     "first": true,
+     "see": []
+    }
+   },
+   "show": [
+    "15",
+    "5",
+    "35",
+    "7"
+   ],
+   "line": "Undoes + with −, and − with +, before the ×.",
+   "materials": "35 counters, 5 cups"
+  }
+ }
+}

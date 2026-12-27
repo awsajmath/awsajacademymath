@@ -1,0 +1,377 @@
+{
+ "id": "G4_Divide_by_10_100_and_1000",
+ "module": "g4_divide_by_10_100_and_1000",
+ "gap": "The goal says ÷ 1,000, but no I Do showed it and the Exit did not ask it. The Exit chart also printed “2 places right”.",
+ "new": {
+  "ido-1": {
+   "item": "dict(prompt=\"Find 8,000 ÷ 10, 8,000 ÷ 100 and 8,000 ÷ 1,000. How does the 8 move?\", svg=pvd(C, [digits(C, \"8,000\"), {}, {}, {}], labels={1: \"÷ 10\", 2: \"÷ 100\", 3: \"÷ 1,000\"}, cw=68, rh=50, fs=36), work=AN(fr(f\"÷ 10: {BOX}\") + fr(f\"÷ 100: {BOX}\") + fr(f\"÷ 1,000: {BOX}\"), \"800\", \"80\", \"8\"), a=\"800, 80 and 8: the 8 moves 1, 2 and 3 places right\")",
+   "g": {
+    "intro": "In this problem we divide 8,000 by 10, 100 and 1,000.",
+    "teach": "The 8 moves 1, 2 or 3 places to the right. The number gets smaller.",
+    "how": [
+     "÷ 10: 1 place right. 8 hundreds = 800.",
+     "÷ 100: 2 places right. 8 tens = 80.",
+     "÷ 1,000: 3 places right. 8 ones = 8."
+    ],
+    "say": "The 8 moves / *1, 2 or 3 places* right. | 8,000 ÷ 10 = [800]. / 8,000 ÷ 100 = [80]. / 8,000 ÷ 1,000 = [8].",
+    "tier": "Fewer: do 8,000 ÷ 10 and 8,000 ÷ 100 first. Then 8,000 ÷ 1,000.",
+    "watch": "Writing 80 for 8,000 ÷ 1,000. Response: “÷ 1,000 is 3 places. Count them.”",
+    "concrete": [
+     "Put an 8 digit card in the thousands. Put 0 cards after it.",
+     "Slide it 1 place right: 800. Go back. Slide it 2 places: 80.",
+     "Go back. Slide it 3 places: 8."
+    ],
+    "visual": [
+     "Draw a chart with 4 rows. Write 8,000 in the top row.",
+     "Draw the 8 after 1, 2 and 3 places. Fill in the 0s."
+    ],
+    "words": "Where is the 8 now? How many places does it move?",
+    "best": [
+     {
+      "k": "pvslide",
+      "n": 8000,
+      "op": "÷",
+      "by": 1000
+     },
+     {
+      "k": "pvslide",
+      "n": 8000,
+      "op": "÷",
+      "by": 100
+     },
+     {
+      "k": "pvchart",
+      "cols": [
+       "TTh",
+       "Th",
+       "H",
+       "T",
+       "O"
+      ],
+      "digits": 8000
+     }
+    ]
+   },
+   "g3": {
+    "say": "÷ 10 is 1 place right, ÷ 100 is 2 places, ÷ 1,000 is 3 places.",
+    "ask": "How does the 8 move for ÷ 1,000?",
+    "right": "3 places right: 8. It is in the ones now.",
+    "mistake": "Writes 80: moves the 8 only 2 places."
+   },
+   "steps": {
+    "goal": "We find: 8,000 ÷ 10, 8,000 ÷ 100 and 8,000 ÷ 1,000.",
+    "steps": [
+     "Write 8,000 in the chart. The 8 is in the thousands.",
+     "÷ 10: the 8 moves 1 place right: 800.",
+     "÷ 100: the 8 moves 2 places right: 80.",
+     "÷ 1,000: the 8 moves 3 places right: 8.",
+     "So 8,000 ÷ 10 = 800, 8,000 ÷ 100 = 80 and 8,000 ÷ 1,000 = 8."
+    ],
+    "why": "Each place to the right is 10 times less.",
+    "say": [
+     "10: 1 place. 100: 2 places.",
+     "1,000: 3 places.",
+     "800, 80, 8."
+    ],
+    "answer": "8,000 ÷ 10 = 800. 8,000 ÷ 100 = 80. 8,000 ÷ 1,000 = 8.",
+    "keep": [
+     {
+      "k": "pv",
+      "cols": "TTh Th H T O",
+      "rows": [
+       "8,000"
+      ]
+     },
+     {
+      "k": "pv",
+      "cols": "TTh Th H T O",
+      "rows": [
+       [
+        "",
+        "8,000"
+       ],
+       [
+        "÷ 10",
+        "800"
+       ]
+      ],
+      "move": [
+       0,
+       1
+      ]
+     },
+     {
+      "k": "pv",
+      "cols": "TTh Th H T O",
+      "rows": [
+       [
+        "",
+        "8,000"
+       ],
+       [
+        "÷ 100",
+        "80"
+       ]
+      ],
+      "move": [
+       0,
+       1
+      ]
+     },
+     {
+      "k": "pv",
+      "cols": "TTh Th H T O",
+      "rows": [
+       [
+        "",
+        "8,000"
+       ],
+       [
+        "÷ 1,000",
+        "8"
+       ]
+      ],
+      "move": [
+       0,
+       1
+      ]
+     },
+     {
+      "k": "pv",
+      "cols": "TTh Th H T O",
+      "rows": [
+       [
+        "÷ 10",
+        "800"
+       ],
+       [
+        "÷ 100",
+        "80"
+       ],
+       [
+        "÷ 1,000",
+        "8"
+       ]
+      ]
+     }
+    ],
+    "pic": {
+     "first": true,
+     "see": []
+    }
+   },
+   "draw": [
+    [
+     "t",
+     174,
+     123,
+     "8",
+     "r",
+     34
+    ],
+    [
+     "t",
+     242,
+     123,
+     "0",
+     "r",
+     34
+    ],
+    [
+     "t",
+     310,
+     123,
+     "0",
+     "r",
+     34
+    ],
+    [
+     "t",
+     242,
+     173,
+     "8",
+     "r",
+     34
+    ],
+    [
+     "t",
+     310,
+     173,
+     "0",
+     "r",
+     34
+    ],
+    [
+     "t",
+     310,
+     223,
+     "8",
+     "r",
+     34
+    ]
+   ],
+   "materials": "1 place value chart, 1 digit card 8, 0 cards"
+  },
+  "exit-0": {
+   "item": "dict(wide=True, prompt=\"Divide. Think: how many places?\", svg=\"\", work=AN(fr(f\"4,700 ÷ 100 = {BOX}\") + fr(f\"29,000 ÷ 1,000 = {BOX}\"), \"47\", \"29\"), a=\"47 and 29\")",
+   "g": {
+    "intro": "In this problem we divide by 100 and by 1,000.",
+    "teach": "÷ 100: every digit moves 2 places right. ÷ 1,000: 3 places right.",
+    "how": [
+     "4,700 ÷ 100: 2 places right. 47.",
+     "29,000 ÷ 1,000: 3 places right. 29."
+    ],
+    "say": "÷ 100: *2 places* right. / 4,700 ÷ 100 = [47]. | ÷ 1,000: *3 places* right. / 29,000 ÷ 1,000 = [29].",
+    "tier": "Do 4,000 ÷ 100 first on a place value chart.",
+    "watch": "Writing 470 or 290 (moves 1 place too few). Response: “Count the places again.”",
+    "concrete": [
+     "Put 4,700 on a place value chart with digit cards. Slide 2 places right: 47.",
+     "Put 29,000 on the chart. Slide 3 places right: 29."
+    ],
+    "visual": [
+     "Draw the chart TTh Th H T O. Write 4,700. Write 47 under it.",
+     "Write 29,000. Write 29 under it."
+    ],
+    "words": "How many places does each digit move?",
+    "best": [
+     {
+      "k": "pvslide",
+      "n": 29000,
+      "op": "÷",
+      "by": 1000
+     },
+     {
+      "k": "pvslide",
+      "n": 4700,
+      "op": "÷",
+      "by": 100
+     },
+     {
+      "k": "pvchart",
+      "cols": [
+       "TTh",
+       "Th",
+       "H",
+       "T",
+       "O"
+      ],
+      "digits": 29000
+     }
+    ]
+   },
+   "g3": {
+    "ask": "How many places do the digits move for ÷ 100? For ÷ 1,000?",
+    "right": "47 and 29",
+    "mistake": "Writes 470: moves the digits only 1 place."
+   },
+   "steps": {
+    "goal": "We find: 4,700 ÷ 100 and 29,000 ÷ 1,000.",
+    "steps": [
+     "÷ 100: every digit moves 2 places right.",
+     "4,700 ÷ 100 = 47.",
+     "÷ 1,000: every digit moves 3 places right.",
+     "So 4,700 ÷ 100 = 47 and 29,000 ÷ 1,000 = 29."
+    ],
+    "why": "÷ 100 makes a number 100 times smaller. Check: 47 × 100 = 4,700 and 29 × 1,000 = 29,000.",
+    "say": [
+     "÷ 100: 2 places right. 47.",
+     "÷ 1,000: 3 places right. 29."
+    ],
+    "answer": "4,700 ÷ 100 = 47 and 29,000 ÷ 1,000 = 29.",
+    "keep": [
+     {
+      "k": "pv",
+      "cols": "TTh Th H T O",
+      "rows": [
+       [
+        "",
+        "4,700"
+       ],
+       [
+        "÷ 100",
+        "??"
+       ]
+      ],
+      "move": [
+       0,
+       1
+      ]
+     },
+     {
+      "k": "pv",
+      "cols": "TTh Th H T O",
+      "rows": [
+       [
+        "",
+        "4,700"
+       ],
+       [
+        "÷ 100",
+        "47"
+       ]
+      ],
+      "move": [
+       0,
+       1
+      ]
+     },
+     {
+      "k": "pv",
+      "cols": "TTh Th H T O",
+      "rows": [
+       [
+        "",
+        "29,000"
+       ],
+       [
+        "÷ 1,000",
+        "??"
+       ]
+      ],
+      "move": [
+       0,
+       1
+      ]
+     },
+     [
+      {
+       "k": "pv",
+       "cols": "TTh Th H T O",
+       "rows": [
+        [
+         "",
+         "29,000"
+        ],
+        [
+         "÷ 1,000",
+         "29"
+        ]
+       ],
+       "move": [
+        0,
+        1
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "4,700 ÷ 100 = 47",
+        "29,000 ÷ 1,000 = 29"
+       ]
+      }
+     ]
+    ],
+    "pic": {
+     "first": true,
+     "see": []
+    }
+   },
+   "show": [
+    "47",
+    "29"
+   ],
+   "line": "47 and 29. Shows: divides by 100 and by 1,000.",
+   "materials": "1 place value chart, digit cards"
+  }
+ }
+}

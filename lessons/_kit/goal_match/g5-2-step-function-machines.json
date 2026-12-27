@@ -1,0 +1,193 @@
+{
+ "id": "G5_2_step_function_machines",
+ "module": "g5_2_step_function_machines",
+ "gap": "The goal has 2 parts. The Exit asked only for the output, never for the input.",
+ "new": {
+  "exit-0": {
+   "item": "dict(wide=True, prompt=\"Find the output of machine A. Find the input of machine B. Work backward.\", svg=pair(__import__('defs._g5_algebra',fromlist=['hstack']).hstack('<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 40 102\" width=\"40\" height=\"102\"><text x=\"20\" y=\"74\" font-size=\"40\" font-weight=\"700\" text-anchor=\"middle\" font-family=\"Andika,Lexend,sans-serif\" fill=\"#1c1c1c\">A</text></svg>',machine(3,[\"× 5\",\"+ 4\"],\"?\"),gap=14),__import__('defs._g5_algebra',fromlist=['hstack']).hstack('<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 40 102\" width=\"40\" height=\"102\"><text x=\"20\" y=\"74\" font-size=\"40\" font-weight=\"700\" text-anchor=\"middle\" font-family=\"Andika,Lexend,sans-serif\" fill=\"#1c1c1c\">B</text></svg>',machine(\"?\",[\"× 4\",\"+ 3\"],31),gap=14)), work=AN(f'<p class=\"frame\">A: output = {BOX}</p><p class=\"frame\">B: input = {BOX}</p>',\"19\",\"7\"), a=\"A: 15, then 19. B: 28, then 7.\")",
+   "g": {
+    "intro": "In this problem we go forward, then backward.",
+    "teach": "A: 3 × 5 = 15, 15 + 4 = 19. B: undo the last box first. 31 − 3 = 28, 28 ÷ 4 = 7.",
+    "how": [
+     "A: first box, 3 × 5 = 15. Next box, 15 + 4 = 19.",
+     "B: start at the output, 31.",
+     "Undo + 3 first: 31 − 3 = 28.",
+     "Undo × 4: 28 ÷ 4 = 7."
+    ],
+    "say": "For the *input*, / I *undo the last box* first. | 3 × 5 = [15], 15 + 4 = [19]. / 31 − 3 = [28]. / 28 ÷ 4 = [7].",
+    "tier": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+    "watch": "Undoing only 1 box in B and writing 28. Response: “Which box is still not undone?”",
+    "concrete": [
+     "A: 5 groups of 3 cubes, then 4 more: 19.",
+     "B: hold 31 cubes. Undo + 3: take 3 away, 28.",
+     "Undo × 4: share 28 into 4 groups. 7 in each."
+    ],
+    "visual": [
+     "A: 3, then 15, then 19 over the arrows.",
+     "B: arrows go back: 31, then 28, then 7."
+    ],
+    "words": "In B we walk back. The last box is undone first.",
+    "best": [
+     {
+      "k": "functionmachine",
+      "input": "?",
+      "rules": [
+       "× 4",
+       "+ 3"
+      ],
+      "output": 31,
+      "answer": 7
+     },
+     {
+      "k": "ruletable",
+      "rule": "× 4 + 3",
+      "inputs": [
+       "?"
+      ],
+      "outputs": [
+       31
+      ],
+      "answer": 7
+     },
+     {
+      "k": "ruletable",
+      "rule": "× 5 + 4",
+      "inputs": [
+       3
+      ]
+     }
+    ]
+   },
+   "g3": {
+    "ask": "What do we undo first in machine B?",
+    "right": "A: 19 · B: 7",
+    "mistake": "Writes 28 for B: undoes + 3 and stops."
+   },
+   "steps": {
+    "goal": "We find: the output of A and the input of B.",
+    "steps": [
+     "Machine A, forward: 3 × 5 = 15. Then 15 + 4 = 19.",
+     "Machine B: start at the output, 31. Undo the last box first: 31 − 3 = 28.",
+     "Then undo × 4. The inverse is ÷ 4. Work out 28 ÷ 4.",
+     "So the output of A is 19 and the input of B is 7. Check: 7 × 4 = 28, 28 + 3 = 31."
+    ],
+    "why": "Forward, we do the boxes in order. Backward, we undo the last box first.",
+    "say": [
+     "A: first box, next box.",
+     "B: undo the last box first.",
+     "19 and 7."
+    ],
+    "answer": "A: the output is 19. B: the input is 7.",
+    "keep": [
+     {
+      "k": "mach",
+      "in": "3",
+      "ops": [
+       "× 5",
+       "+ 4"
+      ],
+      "out": "19",
+      "mid": [
+       "15"
+      ]
+     },
+     {
+      "k": "mach",
+      "in": "?",
+      "ops": [
+       "× 4",
+       "+ 3"
+      ],
+      "out": "31",
+      "mid": [
+       "28"
+      ],
+      "back": [
+       "− 3",
+       "?"
+      ]
+     },
+     [
+      {
+       "k": "mach",
+       "in": "?",
+       "ops": [
+        "× 4",
+        "+ 3"
+       ],
+       "out": "31",
+       "mid": [
+        "28"
+       ],
+       "back": [
+        "− 3",
+        "÷ 4"
+       ],
+       "h": 230
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "28 ÷ 4 = ?"
+       ],
+       "size": 34
+      }
+     ],
+     [
+      {
+       "k": "mach",
+       "in": "3",
+       "ops": [
+        "× 5",
+        "+ 4"
+       ],
+       "out": "19",
+       "mid": [
+        "15"
+       ],
+       "h": 150
+      },
+      {
+       "k": "mach",
+       "in": "7",
+       "ops": [
+        "× 4",
+        "+ 3"
+       ],
+       "out": "31",
+       "mid": [
+        "28"
+       ],
+       "h": 150
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "eq",
+         "output = {b:19}",
+         30
+        ],
+        [
+         "eq",
+         "input = {b:7}",
+         30
+        ]
+       ]
+      }
+     ]
+    ],
+    "pic": {
+     "first": true,
+     "see": []
+    }
+   },
+   "show": [
+    "19",
+    "7"
+   ],
+   "line": "Runs A forward: 19. Undoes the last box of B first: 28, then 7.",
+   "materials": "31 linking cubes"
+  }
+ }
+}

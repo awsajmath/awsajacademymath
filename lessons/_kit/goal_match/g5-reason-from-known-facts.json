@@ -1,0 +1,153 @@
+{
+ "id": "G5_Reason_from_known_facts",
+ "module": "g5_reason_from_known_facts",
+ "gap": "We Do 3 asked to change both numbers of a subtraction. No I Do shows that.",
+ "new": {
+  "wedo-2": {
+   "item": "dict(wide=True, prompt=\"Use 9 × 7 = 63. Circle True or False.\", work=tf_rows(\"630 ÷ 7 = 90\", \"0.9 × 7 = 63\"), a=\"True. False: 0.9 × 7 = 6.3.\")",
+   "g": {
+    "intro": "In this problem we use 9 × 7 = 63 to check 2 new facts.",
+    "teach": "630 is 63 tens. 63 tens ÷ 7 = 9 tens = 90. 0.9 is 9 tenths. 9 tenths × 7 = 63 tenths = 6.3.",
+    "how": [
+     "630 is 10 times 63.",
+     "630 ÷ 7 = 90: True.",
+     "0.9 is 9 tenths. 9 tenths × 7 = 63 tenths.",
+     "63 tenths is 6.3, not 63: False."
+    ],
+    "say": "I know 9 × 7 = 63. | 630 ÷ 7 = [90]. *True*. / 0.9 × 7 = [6.3]. *False*.",
+    "tier": "Do 63 ÷ 7 = 9 first. Then say it in tens: 63 tens ÷ 7 = 9 tens.",
+    "watch": "Circling True for 0.9 × 7 = 63. Response: “0.9 is less than 1. Can 7 of them make 63?”",
+    "concrete": [
+     "Make 9 groups of 7 counters: 63.",
+     "Say each counter is 1 ten: 630. Share into 7 groups: 9 tens each.",
+     "Now say each counter is 1 tenth: 63 tenths is 6.3."
+    ],
+    "visual": [
+     "Draw an array: 9 rows of 7. Each square is worth 10: 630.",
+     "Place value chart: move 63 one place to the right: 6.3."
+    ],
+    "words": "What fact do you know? What changed? By how much?",
+    "best": [
+     {
+      "k": "array",
+      "rows": 9,
+      "cols": 7,
+      "showTotal": true
+     },
+     {
+      "k": "areamodel",
+      "mode": "divide",
+      "a": "?",
+      "b": 7,
+      "area": 630,
+      "answer": 90
+     },
+     {
+      "k": "multchart",
+      "col": 7,
+      "hit": [
+       9,
+       7
+      ]
+     }
+    ]
+   },
+   "g3": {
+    "say": "Use the fact you know.",
+    "ask": "Is 0.9 more or less than 1?",
+    "right": "True. False: 0.9 × 7 = 6.3.",
+    "mistake": "Circles True for both: does not see that 0.9 is 10 times smaller than 9."
+   },
+   "steps": {
+    "goal": "We decide: is each new fact true or false?",
+    "steps": [
+     "Start with the fact: 9 × 7 = 63. So 63 ÷ 7 = 9.",
+     "630 is 63 tens. 63 tens ÷ 7 = 9 tens = 90.",
+     "So the first one is True. Now look at 0.9 × 7.",
+     "0.9 is 9 tenths. 9 tenths × 7 = 63 tenths = 6.3.",
+     "So 0.9 × 7 = 6.3, not 63. The second one is False."
+    ],
+    "why": "630 is 10 times 63. 0.9 is 10 times smaller than 9. The answers change in the same way.",
+    "say": [
+     "I know 9 × 7 = 63.",
+     "630 ÷ 7 = 90 is true.",
+     "0.9 × 7 is 6.3."
+    ],
+    "answer": "630 ÷ 7 = 90 is True. 0.9 × 7 = 63 is False: it is 6.3.",
+    "keep": [
+     [
+      {
+       "k": "arr",
+       "r": 9,
+       "c": 7,
+       "as": "dot",
+       "top": "7",
+       "side": "9",
+       "h": 230
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "63 ÷ 7 = 9"
+       ],
+       "size": 36
+      }
+     ],
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "n": [
+         7,
+         9,
+         "9 tens",
+         "b"
+        ],
+        "top": "63 tens"
+       }
+      ]
+     },
+     {
+      "k": "eq",
+      "rows": [
+       "630 ÷ 7 = 90 ✓",
+       "0.9 × 7 = ?"
+      ],
+      "size": 36
+     },
+     {
+      "k": "pv",
+      "cols": "T O t",
+      "rows": [
+       [
+        "9 × 7",
+        "63"
+       ],
+       [
+        "0.9 × 7",
+        "6.3"
+       ]
+      ]
+     },
+     {
+      "k": "eq",
+      "rows": [
+       "630 ÷ 7 = 90 ✓",
+       "0.9 × 7 = 6.3, not 63"
+      ],
+      "size": 32
+     }
+    ],
+    "pic": {
+     "first": true,
+     "see": []
+    }
+   },
+   "pick": [
+    0,
+    3
+   ],
+   "materials": "63 counters"
+  }
+ }
+}

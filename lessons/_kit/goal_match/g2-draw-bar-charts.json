@@ -1,0 +1,359 @@
+{
+ "id": "G2_Draw_bar_charts",
+ "module": "g2_draw_bar_charts",
+ "gap": "The goal says from a table. The Exit gave 1 number in a sentence.",
+ "new": {
+  "exit-0": {
+   "item": "dict(wide=True, prompt=\"Draw the bars. Use the table.\", svg=tab_graph([\"Cat\", \"Fish\", \"Bird\"], [7, 3, 5], 8, heads=(\"Pet\", \"Children\")), work=\"\", a=\"bars to 7, 3 and 5\")",
+   "g": {
+    "intro": "In this problem we draw 3 bars from a table.",
+    "teach": "Each row of the table gives 1 bar: Cat 7, Fish 3, Bird 5.",
+    "how": [
+     "Read a row.",
+     "Find the number on the scale.",
+     "Draw the bar. Do the next row."
+    ],
+    "say": "Each row of the table / is *1 bar*. | The bars reach / [7], [3] and [5].",
+    "tier": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+    "watch": "Bars in the wrong order. Note it: match the label.",
+    "concrete": [
+     "Build a cube tower for each row: 7, 3 and 5.",
+     "Stand each tower on its label.",
+     "Draw each bar as tall as its tower."
+    ],
+    "visual": [
+     "Find each number on the scale.",
+     "Lay a ruler across from it.",
+     "Draw the top. Draw the sides down to 0."
+    ],
+    "words": "1 row is 1 bar. The top meets the number on the scale.",
+    "best": [
+     {
+      "k": "barchart",
+      "cats": [
+       "Cat",
+       "Fish",
+       "Bird"
+      ],
+      "vals": [
+       0,
+       0,
+       0
+      ],
+      "step": 1,
+      "max": 8
+     },
+     {
+      "k": "datatable",
+      "cols": [
+       "Children"
+      ],
+      "rows": [
+       "Cat",
+       "Fish",
+       "Bird"
+      ],
+      "data": [
+       [
+        7
+       ],
+       [
+        3
+       ],
+       [
+        5
+       ]
+      ],
+      "corner": "Pet"
+     },
+     {
+      "k": "tally",
+      "cats": [
+       "Cat",
+       "Fish",
+       "Bird"
+      ],
+      "counts": [
+       7,
+       3,
+       5
+      ]
+     }
+    ]
+   },
+   "g3": {
+    "say": "Work alone, then check how you feel.",
+    "ask": "How tall is the bar for Fish?",
+    "right": "bars to 7, 3 and 5",
+    "mistake": "Draws each bar 1 too short: counts the 0 line as 1."
+   },
+   "steps": {
+    "goal": "We find: how tall to draw each bar.",
+    "steps": [
+     "Read the table: Cat 7, Fish 3 and Bird 5.",
+     "Cat: find 7 on the scale. Draw the bar up to 7.",
+     "Fish: find 3 on the scale. Draw the bar up to 3.",
+     "So draw the last bar: Bird goes up to 5."
+    ],
+    "why": "Each row of the table gives the height of 1 bar.",
+    "say": [
+     "Each row is 1 bar.",
+     "Cat 7, Fish 3, Bird 5."
+    ],
+    "answer": "Bars to 7, 3 and 5: Cat 7, Fish 3 and Bird 5.",
+    "keep": [
+     {
+      "k": "own",
+      "marks": [
+       [
+        "ring",
+        2,
+        51,
+        260,
+        52,
+        "r"
+       ],
+       [
+        "ring",
+        2,
+        101,
+        260,
+        52,
+        "r"
+       ],
+       [
+        "ring",
+        2,
+        151,
+        260,
+        52,
+        "r"
+       ]
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "ring",
+        2,
+        51,
+        260,
+        52,
+        "r"
+       ],
+       [
+        "fill",
+        390,
+        48,
+        80,
+        210,
+        "b"
+       ],
+       [
+        "path",
+        "M390,258 V48 H470 V258 Z",
+        "b"
+       ]
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "ring",
+        2,
+        101,
+        260,
+        52,
+        "r"
+       ],
+       [
+        "fill",
+        390,
+        48,
+        80,
+        210,
+        "b"
+       ],
+       [
+        "path",
+        "M390,258 V48 H470 V258 Z",
+        "b"
+       ],
+       [
+        "fill",
+        496,
+        168,
+        80,
+        90,
+        "b"
+       ],
+       [
+        "path",
+        "M496,258 V168 H576 V258 Z",
+        "b"
+       ]
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "ring",
+        2,
+        151,
+        260,
+        52,
+        "r"
+       ],
+       [
+        "fill",
+        390,
+        48,
+        80,
+        210,
+        "b"
+       ],
+       [
+        "path",
+        "M390,258 V48 H470 V258 Z",
+        "b"
+       ],
+       [
+        "fill",
+        496,
+        168,
+        80,
+        90,
+        "b"
+       ],
+       [
+        "path",
+        "M496,258 V168 H576 V258 Z",
+        "b"
+       ],
+       [
+        "fill",
+        602,
+        108,
+        80,
+        150,
+        "b"
+       ],
+       [
+        "path",
+        "M602,258 V108 H682 V258 Z",
+        "b"
+       ]
+      ]
+     }
+    ],
+    "pic": {
+     "first": true,
+     "see": []
+    }
+   },
+   "line": "Draws 3 bars from a table: 7, 3 and 5.",
+   "materials": "15 cubes, 1 ruler",
+   "draw": [
+    [
+     "fill",
+     390,
+     48,
+     80,
+     210,
+     "b"
+    ],
+    [
+     "path",
+     "M390,258 V48 H470 V258 Z",
+     "b"
+    ],
+    [
+     "fill",
+     496,
+     168,
+     80,
+     90,
+     "b"
+    ],
+    [
+     "path",
+     "M496,258 V168 H576 V258 Z",
+     "b"
+    ],
+    [
+     "fill",
+     602,
+     108,
+     80,
+     150,
+     "b"
+    ],
+    [
+     "path",
+     "M602,258 V108 H682 V258 Z",
+     "b"
+    ]
+   ]
+  },
+  "youdo-0": {
+   "item": "{k: (v.replace(\"dog\", \"rabbit\").replace(\"Dog\", \"Rabbit\") if k in (\"prompt\", \"svg\", \"work\", \"a\", \"notes\") and isinstance(v, str) else v) for k, v in OLD.items()}",
+   "text": [
+    [
+     "dogs",
+     "rabbits"
+    ],
+    [
+     "dog",
+     "rabbit"
+    ],
+    [
+     "Dogs",
+     "Rabbits"
+    ],
+    [
+     "Dog",
+     "Rabbit"
+    ]
+   ],
+   "draw": [
+    [
+     "fill",
+     386,
+     94.7,
+     104,
+     153.3,
+     "b"
+    ],
+    [
+     "path",
+     "M386,248 V94.7 H490 V248 Z",
+     "b"
+    ]
+   ]
+  },
+  "youdo-2": {
+   "item": "{k: (v.replace(\"dog\", \"rabbit\").replace(\"Dog\", \"Rabbit\") if k in (\"prompt\", \"svg\", \"work\", \"a\", \"notes\") and isinstance(v, str) else v) for k, v in OLD.items()}",
+   "text": [
+    [
+     "dogs",
+     "rabbits"
+    ],
+    [
+     "dog",
+     "rabbit"
+    ],
+    [
+     "Dogs",
+     "Rabbits"
+    ],
+    [
+     "Dog",
+     "Rabbit"
+    ]
+   ]
+  }
+ }
+}

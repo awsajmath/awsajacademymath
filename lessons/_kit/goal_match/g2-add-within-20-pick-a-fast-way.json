@@ -1,0 +1,381 @@
+{
+ "id": "G2_Add_within_20_pick_a_fast_way",
+ "module": "g2_add_within_20_pick_a_fast_way",
+ "gap": "The goal is to pick a way. The Exit named the way, and no I Do picked one.",
+ "new": {
+  "ido-2": {
+   "item": "dict(OLD, prompt=\"2 + 9: pick a fast way. Then add.\", work=__import__(\"lessons\").choices([\"make 10\", \"use a double\", \"count on\"]) + fr(\"2 + 9 = {B}\"), a=\"count on: 2 + 9 = 11\")",
+   "g": {
+    "intro": "In this problem we look at 2 numbers and pick a way.",
+    "teach": "Close to 10: make 10. Close to each other: use a double. 1 small number: count on. 2 is small, so count on from 9.",
+    "how": [
+     "Look at both numbers: 2 and 9.",
+     "2 is a small number. Pick count on.",
+     "Start at 9: 10, 11."
+    ],
+    "say": "I look at both numbers. / *2 is small*, / so I count on. | 9, 10, 11. / 2 + 9 = [11].",
+    "tier": "Fewer: choose between count on and use a double. Then count on 2 from 9.",
+    "watch": "Starting at 2. Response: “Which number is bigger? Start there.” Make 10 is right too: 9 + 1 + 1.",
+    "concrete": [
+     "Hold up 9 cubes in your head. Put out 2 cubes.",
+     "Touch each cube: 10, 11."
+    ],
+    "visual": [
+     "Draw a dot on 9 on the number line.",
+     "Jump 1, jump 1. Stop at 11."
+    ],
+    "words": "What do you see first? Which way is fast?",
+    "best": [
+     {
+      "k": "numberline",
+      "from": 0,
+      "to": 20,
+      "step": 1,
+      "labels": "all",
+      "jumps": [
+       [
+        9,
+        10,
+        "+1"
+       ],
+       [
+        10,
+        11,
+        "+1"
+       ]
+      ]
+     },
+     {
+      "k": "tenframe",
+      "count": 9,
+      "frames": 2,
+      "count2": 2
+     },
+     {
+      "k": "partwhole",
+      "whole": "?",
+      "parts": [
+       9,
+       2
+      ],
+      "answer": 11
+     }
+    ]
+   },
+   "g3": {
+    "say": "I look at both numbers before I pick a way.",
+    "ask": "Is 1 of the numbers small?",
+    "right": "count on; 2 + 9 = 11",
+    "mistake": "Starts at 2 and counts on 9: slow, and easy to miss 1."
+   },
+   "steps": {
+    "goal": "We pick a fast way. Then we find: 2 + 9 = ?",
+    "steps": [
+     "Look at both numbers. 2 is a small number.",
+     "So count on is fast. Circle count on.",
+     "Start at the bigger number: 9.",
+     "So count on 2: 10, 11. 2 + 9 = 11."
+    ],
+    "why": "9 + 2 is the same as 2 + 9. It is faster to count on 2.",
+    "say": [
+     "2 is small.",
+     "I start at 9.",
+     "10, 11."
+    ],
+    "answer": "Count on. 2 + 9 = 11.",
+    "keep": [
+     {
+      "k": "gk",
+      "p": [
+       [
+        "cu",
+        [
+         [
+          2,
+          "r"
+         ]
+        ],
+        {}
+       ],
+       [
+        "cu",
+        [
+         [
+          9,
+          "y"
+         ]
+        ],
+        {}
+       ]
+      ]
+     },
+     {
+      "k": "gk",
+      "p": [
+       [
+        "opt",
+        [
+         [
+          "make 10",
+          "dim"
+         ],
+         [
+          "use a double",
+          "dim"
+         ],
+         [
+          "count on",
+          "now"
+         ]
+        ],
+        {
+         "per": 3
+        }
+       ]
+      ]
+     },
+     {
+      "k": "line",
+      "lo": 7,
+      "hi": 13,
+      "step": 1,
+      "lab": 1,
+      "ring": [
+       9
+      ]
+     },
+     [
+      {
+       "k": "line",
+       "lo": 7,
+       "hi": 13,
+       "step": 1,
+       "lab": 1,
+       "jumps": [
+        [
+         9,
+         10,
+         "+1"
+        ],
+        [
+         10,
+         11,
+         "+1"
+        ]
+       ],
+       "ring": [
+        9
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "2 + 9 = 11"
+       ]
+      }
+     ]
+    ],
+    "pic": {
+     "first": true,
+     "see": []
+    }
+   },
+   "pick": [
+    2
+   ]
+  },
+  "exit-0": {
+   "item": "dict(wide=True, prompt=\"9 + 6: pick a fast way. Then add.\", svg=\"\", work=__import__(\"lessons\").choices([\"make 10\", \"use a double\", \"count on\"]) + fr(\"9 + 6 = {B}\"), a=\"9 + 6 = 15 · One fast way: make 10\")",
+   "g": {
+    "intro": "In this problem we pick a way to add 9 and 6.",
+    "teach": "9 is close to 10, so make 10 is fast: 9 + 1 = 10 and 5 more is 15. Another way is right if the student can use it.",
+    "how": [
+     "Look at both numbers. 9 is close to 10.",
+     "Circle make 10.",
+     "9 + 1 = 10. 10 + 5 = 15."
+    ],
+    "say": "*9 is close to 10*, / so I make 10. | 9 + 1 = 10. / 10 + 5 = [15].",
+    "tier": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+    "watch": "Writing 16 (adds all of 6 to 10). Note it. If the way is not make 10, ask the student to show it.",
+    "concrete": [
+     "Put 9 red counters on a ten frame and 6 yellow on the next.",
+     "Move 1 yellow to fill the first frame.",
+     "Read it: 10 and 5."
+    ],
+    "visual": [
+     "Draw a number line. Jump 1 from 9 to 10.",
+     "Jump 5 more to 15."
+    ],
+    "words": "What do you see first? Which way is fast?",
+    "best": [
+     {
+      "k": "tenframe",
+      "count": 9,
+      "frames": 2,
+      "count2": 6
+     },
+     {
+      "k": "numberline",
+      "from": 0,
+      "to": 20,
+      "step": 1,
+      "labels": "all",
+      "jumps": [
+       [
+        9,
+        10,
+        "+1"
+       ],
+       [
+        10,
+        15,
+        "+5"
+       ]
+      ]
+     },
+     {
+      "k": "partwhole",
+      "whole": 6,
+      "parts": [
+       1,
+       5
+      ]
+     }
+    ]
+   },
+   "g3": {
+    "say": "Work alone, then check how you feel.",
+    "ask": "Which number is close to 10?",
+    "right": "make 10; 9 + 6 = 15",
+    "mistake": "Writes 16: adds all of 6 to 10."
+   },
+   "steps": {
+    "goal": "We pick a fast way. Then we find: 9 + 6 = ?",
+    "steps": [
+     "Look at both numbers. 9 is close to 10. Make 10 is fast.",
+     "9 needs 1. 6 is 1 and 5.",
+     "9 + 1 = 10. 5 are left.",
+     "So 10 + 5 = 15. 9 + 6 = 15."
+    ],
+    "why": "9 and 1 make 10. 10 and 5 is easy to add.",
+    "say": [
+     "9 is close to 10.",
+     "9 + 1 = 10.",
+     "10 + 5 = 15."
+    ],
+    "answer": "One fast way: make 10. 9 + 6 = 15.",
+    "keep": [
+     {
+      "k": "gk",
+      "p": [
+       [
+        "opt",
+        [
+         [
+          "make 10",
+          "now"
+         ],
+         [
+          "use a double",
+          "dim"
+         ],
+         [
+          "count on",
+          "dim"
+         ]
+        ],
+        {
+         "per": 3
+        }
+       ]
+      ]
+     },
+     {
+      "k": "gk",
+      "p": [
+       [
+        "pw",
+        "6",
+        [
+         "1",
+         "5"
+        ]
+       ]
+      ]
+     },
+     {
+      "k": "gk",
+      "p": [
+       [
+        "row",
+        [
+         "tf",
+         9,
+         1,
+         {
+          "c2": "y"
+         }
+        ],
+        [
+         "tf",
+         0,
+         5,
+         {
+          "c2": "y"
+         }
+        ],
+        {
+         "gap": 50
+        }
+       ]
+      ]
+     },
+     [
+      {
+       "k": "gk",
+       "p": [
+        [
+         "row",
+         [
+          "tf",
+          9,
+          1,
+          {
+           "c2": "y"
+          }
+         ],
+         [
+          "tf",
+          0,
+          5,
+          {
+           "c2": "y"
+          }
+         ],
+         {
+          "gap": 50
+         }
+        ]
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "10 + 5 = 15"
+       ]
+      }
+     ]
+    ],
+    "pic": {
+     "first": true,
+     "see": []
+    }
+   },
+   "line": "Picks a way that fits the numbers: make 10, 9 + 6 = 15.",
+   "materials": "2 ten frames, 15 counters in 2 colors",
+   "pick": [
+    0
+   ]
+  }
+ }
+}

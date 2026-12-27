@@ -1,0 +1,308 @@
+{
+ "id": "G1_Quarter_past_and_quarter_to",
+ "module": "g1_quarter_past_and_quarter_to",
+ "gap": "The Exit only drew a quarter past time. The goal is read and draw, past and to. No I Do or We Do reads and writes a quarter to time, but You Do 2 asks it.",
+ "new": {
+  "exit-0": {
+   "item": "dict(wide=True, prompt=\"1. What time is it on clock A? 2. Draw quarter to 3 on clock B.\", svg=__import__(\"defs._yb43\", fromlist=[\"labeled\"]).labeled([clk(10, 15), clk(None, hands=False)], gap=40), work=AN(fr(\"1. quarter past {B}\"), \"10\"), a=\"1. quarter past 10. 2. minute hand to 9; hour hand nearly at 3\")",
+   "g": {
+    "intro": "In this problem we read clock A and draw on clock B.",
+    "teach": "A: the minute hand is on 3, quarter past. B: quarter to, so the minute hand goes to 9.",
+    "how": [
+     "A: the long hand is on 3. The short hand is just past 10.",
+     "Write 10.",
+     "B: draw the long hand to 9.",
+     "Draw the short hand nearly at 3."
+    ],
+    "say": "Long hand on 3 / is *quarter past*. / Quarter past [10]. | Long hand on 9 / is *quarter to*. / Short hand nearly at [3].",
+    "tier": "Do clock A first. For B, draw the long hand first.",
+    "watch": "Drawing the short hand past 3. Response: “Quarter TO 3: is it 3 yet?”",
+    "concrete": [
+     "Copy clock A on a toy clock. Read it.",
+     "Set the toy clock to 2 o’clock.",
+     "Turn the long hand to 9. The short hand is nearly at 3."
+    ],
+    "visual": [
+     "On A, shade from 12 to 3. Say “quarter past”.",
+     "On B, shade from 9 to 12. Say “quarter to”.",
+     "Draw the 2 hands on B."
+    ],
+    "words": "On 3 is quarter past. On 9 is quarter to.",
+    "best": [
+     {
+      "k": "clock",
+      "time": "2:45"
+     },
+     {
+      "k": "fractioncircles",
+      "den": 4,
+      "shaded": 3
+     },
+     {
+      "k": "turns",
+      "job": "time",
+      "h": 2,
+      "q": 3,
+      "ask": "draw"
+     }
+    ]
+   },
+   "g3": {
+    "say": "Show me what you learned today on your own.",
+    "ask": "Where is the long hand at quarter past? At quarter to?",
+    "right": "A: quarter past 10 · B: long hand to 9, short hand nearly at 3",
+    "mistake": "Draws the long hand on 3 for quarter to: shows quarter past."
+   },
+   "steps": {
+    "goal": "We find: the time on clock A, and the hands for clock B.",
+    "steps": [
+     "A: the long hand is on 3. That is quarter past.",
+     "The short hand is just past 10. So it is quarter past 10.",
+     "B: quarter to. Draw the long hand to 9.",
+     "It is not 3 yet. So draw the short hand between 2 and 3, nearly at 3."
+    ],
+    "why": "Quarter past is after the hour. Quarter to is before the hour.",
+    "say": [
+     "Long hand on 3: quarter past 10.",
+     "Long hand on 9: quarter to 3."
+    ],
+    "answer": "A shows quarter past 10. On B the long hand is on 9 and the short hand is nearly at 3.",
+    "keep": [
+     {
+      "k": "own",
+      "marks": [
+       [
+        "path",
+        "M104 9A91 91 0 0 1 195 100",
+        "y"
+       ]
+      ]
+     },
+     [
+      {
+       "k": "own",
+       "marks": [
+        [
+         "path",
+         "M104 9A91 91 0 0 1 195 100",
+         "y"
+        ],
+        [
+         "ring",
+         12,
+         42,
+         40,
+         36,
+         "r"
+        ]
+       ]
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "eq",
+         "quarter past {b:10}",
+         36
+        ]
+       ]
+      }
+     ],
+     {
+      "k": "own",
+      "marks": [
+       [
+        "line",
+        344,
+        100,
+        282,
+        100,
+        "r"
+       ]
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "line",
+        344,
+        100,
+        282,
+        100,
+        "r"
+       ],
+       [
+        "line",
+        344,
+        100,
+        383.7,
+        94.8,
+        "b"
+       ]
+      ]
+     }
+    ],
+    "pic": {
+     "first": true,
+     "see": []
+    }
+   },
+   "line": "Reads quarter past 10 and draws quarter to 3.",
+   "materials": "1 geared clock",
+   "show": [
+    "10"
+   ],
+   "draw": [
+    [
+     "hand",
+     344,
+     100,
+     383.7,
+     94.8,
+     "b",
+     8
+    ],
+    [
+     "hand",
+     344,
+     100,
+     282,
+     100,
+     "r",
+     5.6
+    ],
+    [
+     "hub",
+     344,
+     100,
+     6.6
+    ]
+   ]
+  },
+  "wedo-1": {
+   "item": "dict(OLD, svg=clk(7, 45), work=AN(QT, \"8\"), a=\"8\", notes=\"Minute hand on 9: quarter to. It is not 8 yet: the hour hand is between 7 and 8, nearly at 8. Quarter to 8.\")",
+   "g": {
+    "intro": "In this problem we read a quarter to time.",
+    "teach": "The minute hand is on 9: quarter to. The hour hand is nearly at 8.",
+    "how": [
+     "The long hand is on 9: quarter to.",
+     "The short hand is between 7 and 8.",
+     "It is going to 8. Write 8."
+    ],
+    "say": "Long hand on 9 / is *quarter to*. | The short hand / is nearly at [8]. / It is quarter to [8].",
+    "tier": "Choice of 2: is it quarter to 7 or quarter to 8? Look at the short hand.",
+    "watch": "Writing 7 (the hour it has passed). Response: “Quarter TO: which hour comes next?”",
+    "concrete": [
+     "Set a toy clock to 7 o’clock.",
+     "Turn the long hand to 9.",
+     "Turn 1 more quarter: it is 8 o’clock."
+    ],
+    "visual": [
+     "Shade the clock from 9 to 12: a quarter to go.",
+     "Put a finger on the short hand. Go on to the next number: 8."
+    ],
+    "words": "A quarter to go, and it is 8 o’clock.",
+    "best": [
+     {
+      "k": "clock",
+      "time": "7:45"
+     },
+     {
+      "k": "fractioncircles",
+      "den": 4,
+      "shaded": 3
+     },
+     {
+      "k": "turns",
+      "job": "time",
+      "h": 7,
+      "q": 3
+     }
+    ]
+   },
+   "g3": {
+    "say": "The long hand is on 9. Is it past or to?",
+    "ask": "Which hour comes next?",
+    "right": "quarter to 8",
+    "mistake": "Writes 7: gives the hour it has passed."
+   },
+   "steps": {
+    "goal": "We find: what time the clock shows.",
+    "steps": [
+     "The long hand is on 9. A quarter to go: quarter to.",
+     "The short hand is between 7 and 8. The next hour is 8.",
+     "So the time is quarter to 8."
+    ],
+    "why": "It is 15 minutes before 8 o’clock.",
+    "say": [
+     "The long hand is on 9.",
+     "That means quarter to.",
+     "It is quarter to 8."
+    ],
+    "answer": "The time is quarter to 8.",
+    "keep": [
+     {
+      "k": "own",
+      "marks": [
+       [
+        "path",
+        "M100 9A91 91 0 0 0 9 100",
+        "y"
+       ]
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "path",
+        "M100 9A91 91 0 0 0 9 100",
+        "y"
+       ],
+       [
+        "ring",
+        24,
+        114,
+        38,
+        38,
+        "r"
+       ]
+      ]
+     },
+     [
+      {
+       "k": "own",
+       "marks": [
+        [
+         "path",
+         "M100 9A91 91 0 0 0 9 100",
+         "y"
+        ]
+       ],
+       "h": 260
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "eq",
+         "quarter to {b:8}",
+         38
+        ]
+       ]
+      }
+     ]
+    ],
+    "pic": {
+     "first": true,
+     "see": []
+    }
+   },
+   "materials": "1 geared clock",
+   "show": [
+    "8"
+   ]
+  }
+ }
+}

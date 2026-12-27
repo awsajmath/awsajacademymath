@@ -1,0 +1,265 @@
+{
+ "id": "G4_Customary_length_and_weight",
+ "module": "g4_customary_length_and_weight",
+ "gap": "The goal says to record in a table. The Exit had no table, and its answers were in the lesson (3 pounds in We Do 2, 5 feet in You Do 4).",
+ "new": {
+  "exit-0": {
+   "item": "dict(wide=True, prompt=\"Complete the table. Then convert. 1 pound = 16 ounces.\", svg=conv_table([\"feet\", \"inches\"], [[1, 12], [9, None]], hw=130, cw=110), work=AN(frame(f\"5 pounds = {BOX} ounces\"), \"80\"), a=\"108 · 80\")",
+   "g": {
+    "intro": "In this problem we fill in a table. Then we change pounds to ounces.",
+    "teach": "Big unit to small unit: multiply. 9 × 12 = 108 and 5 × 16 = 80.",
+    "how": [
+     "The table says 1 foot = 12 inches. 9 feet is 9 × 12 = 108.",
+     "1 pound = 16 ounces. 5 pounds is 5 × 16 = 80."
+    ],
+    "say": "Big to small: / I *multiply*. | 9 × 12 = [108] inches. / 5 × 16 = [80] ounces.",
+    "tier": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+    "watch": "Writing 21 (9 + 12) or 20 (adds 8 because 1 to 9 is 8 more). Note it: 9 groups of 12.",
+    "concrete": [
+     "Lay a 12-inch ruler down 9 times. Count in 12s: 12, 24, 36 ... 108.",
+     "Make 5 bags of 16 cubes. Each cube is 1 ounce.",
+     "Count in 16s: 16, 32, 48, 64, 80."
+    ],
+    "visual": [
+     "Draw a bar with 9 equal parts of 12: 108.",
+     "Draw a bar with 5 equal parts of 16: 80."
+    ],
+    "words": "1 foot is 12 inches, so 9 feet is 9 groups of 12.",
+    "best": [
+     {
+      "k": "convert",
+      "pair": "ft-in",
+      "rows": [
+       1,
+       9
+      ]
+     },
+     {
+      "k": "doublenumberline",
+      "top": {
+       "from": 0,
+       "to": 5,
+       "step": 1,
+       "label": "lb"
+      },
+      "bottom": {
+       "from": 0,
+       "to": 80,
+       "step": 16,
+       "label": "oz"
+      }
+     },
+     {
+      "k": "barmodel",
+      "mode": "equal",
+      "groups": 9,
+      "each": 12,
+      "total": "?",
+      "unit": "inches",
+      "answer": 108
+     }
+    ]
+   },
+   "g3": {
+    "say": "Work alone and show me what you learned today.",
+    "ask": "How many inches are in 9 feet?",
+    "right": "108 inches · 80 ounces",
+    "mistake": "Writes 21 for 9 feet: adds 9 + 12, not 9 × 12."
+   },
+   "steps": {
+    "goal": "We find: 9 feet in inches and 5 pounds in ounces.",
+    "boxes": [
+     "108",
+     "80"
+    ],
+    "steps": [
+     "Look at the table: 1 foot = 12 inches.",
+     "9 feet is 9 groups of 12: 9 × 12 = 108. Write 108 in the table.",
+     "5 pounds is 5 groups of 16 ounces.",
+     "So 5 × 16 = 80. 5 pounds = 80 ounces."
+    ],
+    "why": "A bigger unit is made of equal groups of the smaller unit, so we multiply.",
+    "say": [
+     "Big to small: multiply.",
+     "9 × 12 = 108.",
+     "5 × 16 = 80."
+    ],
+    "answer": "9 feet = 108 inches. 5 pounds = 80 ounces.",
+    "keep": [
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "parts": [
+         [
+          1,
+          "12",
+          "y"
+         ]
+        ],
+        "top": "1 foot"
+       }
+      ]
+     },
+     [
+      {
+       "k": "bar",
+       "rows": [
+        {
+         "parts": [
+          [
+           1,
+           "12",
+           "y"
+          ],
+          [
+           1,
+           "12",
+           "y"
+          ],
+          [
+           1,
+           "12",
+           "y"
+          ],
+          [
+           1,
+           "12",
+           "y"
+          ],
+          [
+           1,
+           "12",
+           "y"
+          ],
+          [
+           1,
+           "12",
+           "y"
+          ],
+          [
+           1,
+           "12",
+           "y"
+          ],
+          [
+           1,
+           "12",
+           "y"
+          ],
+          [
+           1,
+           "12",
+           "y"
+          ]
+         ],
+         "top": "9 feet"
+        }
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "9 × 12 = 108"
+       ]
+      }
+     ],
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "parts": [
+         [
+          1,
+          "16",
+          "b"
+         ],
+         [
+          1,
+          "16",
+          "b"
+         ],
+         [
+          1,
+          "16",
+          "b"
+         ],
+         [
+          1,
+          "16",
+          "b"
+         ],
+         [
+          1,
+          "16",
+          "b"
+         ]
+        ],
+        "top": "5 pounds"
+       }
+      ]
+     },
+     [
+      {
+       "k": "bar",
+       "rows": [
+        {
+         "parts": [
+          [
+           1,
+           "16",
+           "b"
+          ],
+          [
+           1,
+           "16",
+           "b"
+          ],
+          [
+           1,
+           "16",
+           "b"
+          ],
+          [
+           1,
+           "16",
+           "b"
+          ],
+          [
+           1,
+           "16",
+           "b"
+          ]
+         ],
+         "top": "80 ounces"
+        }
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "5 × 16 = 80"
+       ]
+      }
+     ]
+    ],
+    "pic": {
+     "first": true,
+     "see": []
+    }
+   },
+   "line": "Multiplies and writes it in a table.",
+   "materials": "1 foot ruler, 80 cubes",
+   "draw": [
+    [
+     "t",
+     298,
+     102,
+     "108",
+     "r",
+     32
+    ]
+   ]
+  }
+ }
+}

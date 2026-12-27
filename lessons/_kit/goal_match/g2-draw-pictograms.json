@@ -1,0 +1,660 @@
+{
+ "id": "G2_Draw_pictograms",
+ "module": "g2_draw_pictograms",
+ "gap": "The goal says choose a good key. No I Do and no Exit question did.",
+ "swap": [
+  [
+   "youdo-1",
+   "youdo-4"
+  ]
+ ],
+ "new": {
+  "ido-1": {
+   "item": "dict(OLD, prompt=\"1. Circle the best key. 2. Complete the picture graph.\", svg=blank([\"apple\", \"orange\", \"banana\"], (\"Fruit\", \"Picture graph\"), \"pieces\", [10, 6, 11], slots=6, key_blank=True), work=choices([\"1 circle = 1\", \"1 circle = 2\", \"1 circle = 50\"]), a=\"1 circle = 2. Apple 5 circles, orange 3, banana 5 and a half.\")",
+   "g": {
+    "intro": "In this problem we choose the key first. Then we draw.",
+    "teach": "A good key gives a few circles, whole or half. With 1 circle = 2, apple 10 is 5 circles.",
+    "how": [
+     "Try 1: 11 circles do not fit in the row.",
+     "Try 50: it is much more than 10.",
+     "Try 2: 10 is 5 circles. Good.",
+     "Draw 5, 3, and 5 and a half."
+    ],
+    "say": "A *good key* / gives a few circles. | 1 circle is [2]. / Apple [5], orange [3], / banana [5 and a half].",
+    "tier": "Give the key: 1 circle = 2. Student counts in 2s and draws the apple row.",
+    "watch": "Choosing 1 because it is easy. Response: “Banana is 11. Do 11 circles fit?”",
+    "concrete": [
+     "Put 10 cubes out for apple.",
+     "Try towers of 2: 5 towers. 1 circle for each tower.",
+     "Do the same for 6 and 11. The 1 left over is half a circle."
+    ],
+    "visual": [
+     "Try each key: how many circles for 11?",
+     "Write 2 in the key.",
+     "Count in 2s along each row."
+    ],
+    "words": "Try the key on the biggest number. Do the circles fit?",
+    "best": [
+     {
+      "k": "pictogram",
+      "mode": "picture",
+      "cats": [
+       "apple",
+       "orange",
+       "banana"
+      ],
+      "vals": [
+       0,
+       0,
+       0
+      ],
+      "key": 2,
+      "unit": "pieces",
+      "icon": "circle",
+      "answers": [
+       10,
+       6,
+       11
+      ]
+     },
+     {
+      "k": "barmodel",
+      "mode": "equal",
+      "total": "?",
+      "groups": 5,
+      "each": 2,
+      "answer": 10
+     },
+     {
+      "k": "numbertrack",
+      "from": 0,
+      "to": 12,
+      "label": "Count in 2s"
+     }
+    ]
+   },
+   "g3": {
+    "say": "First I choose the key. I try it on the biggest number.",
+    "ask": "How many circles for 11 if 1 circle is 1?",
+    "right": "1 circle = 2; circles 5, 3, 5 and a half",
+    "mistake": "Chooses 1 circle = 1: 11 circles do not fit in the row."
+   },
+   "steps": {
+    "goal": "We find: the best key. Then we draw the circles.",
+    "steps": [
+     "Try 1 circle = 1. Banana needs 11 circles. Too many.",
+     "Try 1 circle = 50. 50 is much more than 6, 10 and 11.",
+     "Try 1 circle = 2. Apple is 5 circles: 5 × 2 = 10. This key is good.",
+     "Orange 6 is 3 circles.",
+     "So the key is 2. Banana 11 is 5 circles and a half circle."
+    ],
+    "why": "A good key gives a few circles, so the graph is easy to draw and read.",
+    "say": [
+     "Key 1: too many circles.",
+     "Key 2: a few circles.",
+     "Half a circle is 1."
+    ],
+    "answer": "1 circle = 2. Apple 5, orange 3, banana 5 and a half circles.",
+    "keep": [
+     {
+      "k": "own",
+      "marks": [
+       [
+        "ring",
+        134,
+        250,
+        113,
+        56,
+        "r"
+       ]
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "ring",
+        134,
+        130,
+        113,
+        176,
+        "r"
+       ]
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "t",
+        419,
+        31,
+        "2",
+        "r",
+        28
+       ],
+       [
+        "path",
+        "M263,158 a17,17 0 1 0 34,0 a17,17 0 1 0 -34,0 Z",
+        "b"
+       ],
+       [
+        "path",
+        "M311,158 a17,17 0 1 0 34,0 a17,17 0 1 0 -34,0 Z",
+        "b"
+       ],
+       [
+        "path",
+        "M359,158 a17,17 0 1 0 34,0 a17,17 0 1 0 -34,0 Z",
+        "b"
+       ],
+       [
+        "path",
+        "M407,158 a17,17 0 1 0 34,0 a17,17 0 1 0 -34,0 Z",
+        "b"
+       ],
+       [
+        "path",
+        "M455,158 a17,17 0 1 0 34,0 a17,17 0 1 0 -34,0 Z",
+        "b"
+       ]
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "t",
+        419,
+        31,
+        "2",
+        "r",
+        28
+       ],
+       [
+        "path",
+        "M263,158 a17,17 0 1 0 34,0 a17,17 0 1 0 -34,0 Z",
+        "b"
+       ],
+       [
+        "path",
+        "M311,158 a17,17 0 1 0 34,0 a17,17 0 1 0 -34,0 Z",
+        "b"
+       ],
+       [
+        "path",
+        "M359,158 a17,17 0 1 0 34,0 a17,17 0 1 0 -34,0 Z",
+        "b"
+       ],
+       [
+        "path",
+        "M407,158 a17,17 0 1 0 34,0 a17,17 0 1 0 -34,0 Z",
+        "b"
+       ],
+       [
+        "path",
+        "M455,158 a17,17 0 1 0 34,0 a17,17 0 1 0 -34,0 Z",
+        "b"
+       ],
+       [
+        "path",
+        "M263,218 a17,17 0 1 0 34,0 a17,17 0 1 0 -34,0 Z",
+        "b"
+       ],
+       [
+        "path",
+        "M311,218 a17,17 0 1 0 34,0 a17,17 0 1 0 -34,0 Z",
+        "b"
+       ],
+       [
+        "path",
+        "M359,218 a17,17 0 1 0 34,0 a17,17 0 1 0 -34,0 Z",
+        "b"
+       ]
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "t",
+        419,
+        31,
+        "2",
+        "r",
+        28
+       ],
+       [
+        "path",
+        "M263,158 a17,17 0 1 0 34,0 a17,17 0 1 0 -34,0 Z",
+        "b"
+       ],
+       [
+        "path",
+        "M311,158 a17,17 0 1 0 34,0 a17,17 0 1 0 -34,0 Z",
+        "b"
+       ],
+       [
+        "path",
+        "M359,158 a17,17 0 1 0 34,0 a17,17 0 1 0 -34,0 Z",
+        "b"
+       ],
+       [
+        "path",
+        "M407,158 a17,17 0 1 0 34,0 a17,17 0 1 0 -34,0 Z",
+        "b"
+       ],
+       [
+        "path",
+        "M455,158 a17,17 0 1 0 34,0 a17,17 0 1 0 -34,0 Z",
+        "b"
+       ],
+       [
+        "path",
+        "M263,218 a17,17 0 1 0 34,0 a17,17 0 1 0 -34,0 Z",
+        "b"
+       ],
+       [
+        "path",
+        "M311,218 a17,17 0 1 0 34,0 a17,17 0 1 0 -34,0 Z",
+        "b"
+       ],
+       [
+        "path",
+        "M359,218 a17,17 0 1 0 34,0 a17,17 0 1 0 -34,0 Z",
+        "b"
+       ],
+       [
+        "path",
+        "M263,278 a17,17 0 1 0 34,0 a17,17 0 1 0 -34,0 Z",
+        "b"
+       ],
+       [
+        "path",
+        "M311,278 a17,17 0 1 0 34,0 a17,17 0 1 0 -34,0 Z",
+        "b"
+       ],
+       [
+        "path",
+        "M359,278 a17,17 0 1 0 34,0 a17,17 0 1 0 -34,0 Z",
+        "b"
+       ],
+       [
+        "path",
+        "M407,278 a17,17 0 1 0 34,0 a17,17 0 1 0 -34,0 Z",
+        "b"
+       ],
+       [
+        "path",
+        "M455,278 a17,17 0 1 0 34,0 a17,17 0 1 0 -34,0 Z",
+        "b"
+       ],
+       [
+        "path",
+        "M520,261 a17,17 0 0 0 0,34 Z",
+        "b"
+       ]
+      ]
+     }
+    ],
+    "pic": {
+     "first": true,
+     "see": []
+    }
+   },
+   "pick": [
+    1
+   ],
+   "draw": [
+    [
+     "t",
+     419,
+     31,
+     "2",
+     "r",
+     28
+    ],
+    [
+     "path",
+     "M263,158 a17,17 0 1 0 34,0 a17,17 0 1 0 -34,0 Z",
+     "b"
+    ],
+    [
+     "path",
+     "M311,158 a17,17 0 1 0 34,0 a17,17 0 1 0 -34,0 Z",
+     "b"
+    ],
+    [
+     "path",
+     "M359,158 a17,17 0 1 0 34,0 a17,17 0 1 0 -34,0 Z",
+     "b"
+    ],
+    [
+     "path",
+     "M407,158 a17,17 0 1 0 34,0 a17,17 0 1 0 -34,0 Z",
+     "b"
+    ],
+    [
+     "path",
+     "M455,158 a17,17 0 1 0 34,0 a17,17 0 1 0 -34,0 Z",
+     "b"
+    ],
+    [
+     "path",
+     "M263,218 a17,17 0 1 0 34,0 a17,17 0 1 0 -34,0 Z",
+     "b"
+    ],
+    [
+     "path",
+     "M311,218 a17,17 0 1 0 34,0 a17,17 0 1 0 -34,0 Z",
+     "b"
+    ],
+    [
+     "path",
+     "M359,218 a17,17 0 1 0 34,0 a17,17 0 1 0 -34,0 Z",
+     "b"
+    ],
+    [
+     "path",
+     "M263,278 a17,17 0 1 0 34,0 a17,17 0 1 0 -34,0 Z",
+     "b"
+    ],
+    [
+     "path",
+     "M311,278 a17,17 0 1 0 34,0 a17,17 0 1 0 -34,0 Z",
+     "b"
+    ],
+    [
+     "path",
+     "M359,278 a17,17 0 1 0 34,0 a17,17 0 1 0 -34,0 Z",
+     "b"
+    ],
+    [
+     "path",
+     "M407,278 a17,17 0 1 0 34,0 a17,17 0 1 0 -34,0 Z",
+     "b"
+    ],
+    [
+     "path",
+     "M455,278 a17,17 0 1 0 34,0 a17,17 0 1 0 -34,0 Z",
+     "b"
+    ],
+    [
+     "path",
+     "M520,261 a17,17 0 0 0 0,34 Z",
+     "b"
+    ]
+   ]
+  },
+  "exit-1": {
+   "item": "dict(prompt=\"The data is 40, 70 and 90. Circle the best key. Then complete.\", work=choices([\"1 circle = 1\", \"1 circle = 10\", \"1 circle = 100\"]) + fr(\"40 is {S} circles.\"), a=\"1 circle = 10 · 4 circles\")",
+   "g": {
+    "intro": "In this problem we choose the key.",
+    "teach": "A good key gives a few circles. With 1 circle = 10: 4, 7 and 9 circles.",
+    "how": [
+     "Try 1: 90 circles. Too many.",
+     "Try 100: more than all the numbers.",
+     "Try 10: 40 is 4 circles."
+    ],
+    "say": "A *good key* / gives a few circles. | 1 circle = [10]. / 40 is [4] circles.",
+    "tier": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+    "watch": "Circling 1 circle = 1. Note it.",
+    "concrete": [
+     "Make 40 with ten rods.",
+     "Put 1 paper circle on each rod.",
+     "Count the circles."
+    ],
+    "visual": [
+     "Draw a number line to 90.",
+     "Jump in 10s to 40. Count the jumps."
+    ],
+    "words": "Try the key. Is it a few circles?",
+    "best": [
+     {
+      "k": "numberline",
+      "from": 0,
+      "to": 90,
+      "step": 10,
+      "labels": "all",
+      "marks": [
+       40,
+       70,
+       90
+      ]
+     },
+     {
+      "k": "barmodel",
+      "mode": "equal",
+      "total": "?",
+      "groups": 4,
+      "each": 10,
+      "answer": 40
+     },
+     {
+      "k": "numbertrack",
+      "from": 0,
+      "to": 90,
+      "label": "Count in 10s"
+     }
+    ]
+   },
+   "g3": {
+    "say": "Work alone, then check how you feel.",
+    "ask": "How many circles for 90 if 1 circle is 1?",
+    "right": "1: cats 2, birds 5, fish 3 and a half circles · 2: 1 circle = 10; 4 circles",
+    "mistake": "2: circles 1 circle = 1: that needs 90 circles."
+   },
+   "steps": {
+    "goal": "We decide: which key is best?",
+    "steps": [
+     "Try 1 circle = 1. 90 needs 90 circles. Too many.",
+     "Try 1 circle = 100. 100 is more than 40, 70 and 90.",
+     "Try 1 circle = 10. Count in 10s to 40: 4 circles.",
+     "So the best key is 1 circle = 10. 40 is 4 circles."
+    ],
+    "why": "A good key gives a few whole circles, so the graph is easy to draw.",
+    "say": [
+     "1 is too small.",
+     "100 is too big.",
+     "10 is good: 40 is 4 circles."
+    ],
+    "answer": "1 circle = 10. 40 is 4 circles.",
+    "keep": [
+     {
+      "k": "gk",
+      "p": [
+       [
+        "opt",
+        [
+         [
+          "1 circle = 1",
+          "now"
+         ],
+         "1 circle = 10",
+         "1 circle = 100"
+        ],
+        {
+         "per": 3
+        }
+       ]
+      ]
+     },
+     {
+      "k": "gk",
+      "p": [
+       [
+        "opt",
+        [
+         [
+          "1 circle = 1",
+          "dim"
+         ],
+         "1 circle = 10",
+         [
+          "1 circle = 100",
+          "now"
+         ]
+        ],
+        {
+         "per": 3
+        }
+       ]
+      ]
+     },
+     {
+      "k": "line",
+      "lo": 0,
+      "hi": 50,
+      "step": 10,
+      "lab": 1,
+      "jumps": [
+       [
+        0,
+        10,
+        "1"
+       ],
+       [
+        10,
+        20,
+        "2"
+       ],
+       [
+        20,
+        30,
+        "3"
+       ],
+       [
+        30,
+        40,
+        "4"
+       ]
+      ]
+     },
+     [
+      {
+       "k": "gk",
+       "p": [
+        [
+         "opt",
+         [
+          [
+           "1 circle = 1",
+           "dim"
+          ],
+          [
+           "1 circle = 10",
+           "now"
+          ],
+          [
+           "1 circle = 100",
+           "dim"
+          ]
+         ],
+         {
+          "per": 3
+         }
+        ]
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "4 × 10 = 40"
+       ]
+      }
+     ]
+    ],
+    "pic": {
+     "first": true,
+     "see": []
+    }
+   },
+   "show": [
+    "4"
+   ],
+   "draw": [
+    [
+     "path",
+     "M255,158 a17,17 0 1 0 34,0 a17,17 0 1 0 -34,0 Z",
+     "b"
+    ],
+    [
+     "path",
+     "M299,158 a17,17 0 1 0 34,0 a17,17 0 1 0 -34,0 Z",
+     "b"
+    ],
+    [
+     "path",
+     "M255,218 a17,17 0 1 0 34,0 a17,17 0 1 0 -34,0 Z",
+     "b"
+    ],
+    [
+     "path",
+     "M299,218 a17,17 0 1 0 34,0 a17,17 0 1 0 -34,0 Z",
+     "b"
+    ],
+    [
+     "path",
+     "M343,218 a17,17 0 1 0 34,0 a17,17 0 1 0 -34,0 Z",
+     "b"
+    ],
+    [
+     "path",
+     "M387,218 a17,17 0 1 0 34,0 a17,17 0 1 0 -34,0 Z",
+     "b"
+    ],
+    [
+     "path",
+     "M431,218 a17,17 0 1 0 34,0 a17,17 0 1 0 -34,0 Z",
+     "b"
+    ],
+    [
+     "path",
+     "M255,278 a17,17 0 1 0 34,0 a17,17 0 1 0 -34,0 Z",
+     "b"
+    ],
+    [
+     "path",
+     "M299,278 a17,17 0 1 0 34,0 a17,17 0 1 0 -34,0 Z",
+     "b"
+    ],
+    [
+     "path",
+     "M343,278 a17,17 0 1 0 34,0 a17,17 0 1 0 -34,0 Z",
+     "b"
+    ],
+    [
+     "path",
+     "M404,261 a17,17 0 0 0 0,34 Z",
+     "b"
+    ]
+   ],
+   "line": "Chooses a key that gives a few circles: 10. 40 is 4 circles.",
+   "materials": "4 ten rods, 4 paper circles",
+   "pick": [
+    1
+   ]
+  },
+  "exit-0": {
+   "item": "dict(OLD, prompt=\"Complete the picture graph. 1 circle = 2 pets.\", svg=OLD[\"svg\"].replace(\"dogs\", \"birds\").replace(\"Pictogram\", \"Picture graph\"), a=\"cats 2, birds 5, fish 3 and a half circles\")",
+   "text": [
+    [
+     "dogs",
+     "birds"
+    ],
+    [
+     "dog",
+     "bird"
+    ],
+    [
+     "Dogs",
+     "Birds"
+    ],
+    [
+     "Dog",
+     "Bird"
+    ]
+   ]
+  }
+ }
+}

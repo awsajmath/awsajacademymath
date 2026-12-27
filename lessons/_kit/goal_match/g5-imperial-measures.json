@@ -1,0 +1,11 @@
+{
+ "id": "G5_Imperial_measures",
+ "module": "g5_imperial_measures",
+ "gap": "We Do 2 and the challenge use feet and inches together (5 feet 8 inches), and no I Do shows this.",
+ "swap": [
+  [
+   "ido-1",
+   "wedo-1"
+  ]
+ ]
+}

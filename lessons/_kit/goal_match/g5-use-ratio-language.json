@@ -1,0 +1,439 @@
+{
+ "id": "G5_Use_ratio_language",
+ "module": "g5_use_ratio_language",
+ "gap": "We Do 2 uses a double number line that no I Do shows, and no We Do practices the groups of I Do 2 and Exit 2.",
+ "new": {
+  "wedo-1": {
+   "like": "ido-1",
+   "item": "dict(prompt=\"For every 1 blue counter, there are 4 yellow counters. There are 20 yellow counters. How many blue counters?\", svg=groups([(1, BLU), (4, YEL)], 1, r=26), work=AN(fr(\"20 ÷ 4 = {B} groups\"), \"5\") + AN(fr(\"There are {B} blue counters.\"), \"5\"), a=\"20 ÷ 4 = 5 groups. There are 5 blue counters.\")",
+   "g": {
+    "intro": "In this problem we know the yellow. We find the blue.",
+    "teach": "1 group has 1 blue and 4 yellow. 20 yellow make 5 groups, so there are 5 blue.",
+    "how": [
+     "Look at 1 group: 1 blue, 4 yellow.",
+     "Make groups of 4 yellow: 20 ÷ 4 = 5 groups.",
+     "Each group has 1 blue: 5 blue."
+    ],
+    "say": "For every *1 blue*, / there are *4 yellow*. | 20 ÷ 4 = [5] groups. / There are [5] blue.",
+    "tier": "Smaller: 8 yellow first (2 groups, 2 blue). Then 20 yellow.",
+    "watch": "Writing 80 (20 × 4). Response: “Is there more blue or more yellow?”",
+    "concrete": [
+     "Put 20 yellow counters on the table.",
+     "Put 4 yellow in each cup until none are left: 5 cups.",
+     "Put 1 blue in each cup. Count the blue: 5."
+    ],
+    "visual": [
+     "Draw 20 yellow dots. Ring every 4.",
+     "Draw 1 blue dot in each ring: 5 blue."
+    ],
+    "words": "How many groups of 4 yellow? Each group gets 1 blue.",
+    "best": [
+     {
+      "k": "ratiotable",
+      "rows": [
+       "blue",
+       "yellow"
+      ],
+      "pairs": [
+       [
+        1,
+        4
+       ],
+       [
+        "?",
+        20
+       ]
+      ],
+      "answers": [
+       5
+      ]
+     },
+     {
+      "k": "equalgroups",
+      "groups": 5,
+      "each": 4,
+      "total": 20,
+      "item": "counters"
+     },
+     {
+      "k": "array",
+      "rows": 5,
+      "cols": 4
+     }
+    ]
+   },
+   "g3": {
+    "say": "The ring shows 1 group. How many groups can we make with 20 yellow?",
+    "ask": "How many groups of 4 yellow make 20?",
+    "right": "20 ÷ 4 = 5 groups. There are 5 blue counters.",
+    "mistake": "Writes 80: multiplies 20 by 4, but there are fewer blue than yellow."
+   },
+   "steps": {
+    "goal": "We find: how many blue counters go with 20 yellow.",
+    "steps": [
+     "1 group has 1 blue and 4 yellow.",
+     "There are 20 yellow. How many groups of 4?",
+     "20 ÷ 4 = 5. There are 5 groups.",
+     "So put 1 blue with each group. There are 5 blue counters."
+    ],
+    "why": "Every group has 1 blue, so the number of groups is the number of blue.",
+    "say": [
+     "1 blue for 4 yellow.",
+     "20 yellow make 5 groups.",
+     "5 groups: 5 blue."
+    ],
+    "answer": "20 ÷ 4 = 5 groups. There are 5 blue counters.",
+    "keep": [
+     {
+      "k": "tab",
+      "head": [
+       "blue",
+       "yellow"
+      ],
+      "rows": [
+       [
+        "1",
+        "4"
+       ]
+      ]
+     },
+     [
+      {
+       "k": "tab",
+       "head": [
+        "blue",
+        "yellow"
+       ],
+       "rows": [
+        [
+         "1",
+         "4"
+        ],
+        [
+         "?",
+         "20"
+        ]
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "20 ÷ 4 = ?"
+       ],
+       "size": 36
+      }
+     ],
+     [
+      {
+       "k": "gk",
+       "p": [
+        [
+         "row",
+         [
+          "col",
+          [
+           "cu",
+           [
+            [
+             1,
+             "e"
+            ]
+           ],
+           {
+            "per": 2
+           }
+          ],
+          [
+           "cu",
+           [
+            [
+             4,
+             "y"
+            ]
+           ],
+           {
+            "per": 2
+           }
+          ]
+         ],
+         [
+          "col",
+          [
+           "cu",
+           [
+            [
+             1,
+             "e"
+            ]
+           ],
+           {
+            "per": 2
+           }
+          ],
+          [
+           "cu",
+           [
+            [
+             4,
+             "y"
+            ]
+           ],
+           {
+            "per": 2
+           }
+          ]
+         ],
+         [
+          "col",
+          [
+           "cu",
+           [
+            [
+             1,
+             "e"
+            ]
+           ],
+           {
+            "per": 2
+           }
+          ],
+          [
+           "cu",
+           [
+            [
+             4,
+             "y"
+            ]
+           ],
+           {
+            "per": 2
+           }
+          ]
+         ],
+         [
+          "col",
+          [
+           "cu",
+           [
+            [
+             1,
+             "e"
+            ]
+           ],
+           {
+            "per": 2
+           }
+          ],
+          [
+           "cu",
+           [
+            [
+             4,
+             "y"
+            ]
+           ],
+           {
+            "per": 2
+           }
+          ]
+         ],
+         [
+          "col",
+          [
+           "cu",
+           [
+            [
+             1,
+             "e"
+            ]
+           ],
+           {
+            "per": 2
+           }
+          ],
+          [
+           "cu",
+           [
+            [
+             4,
+             "y"
+            ]
+           ],
+           {
+            "per": 2
+           }
+          ]
+         ]
+        ]
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "20 ÷ 4 = 5 groups"
+       ],
+       "size": 36
+      }
+     ],
+     [
+      {
+       "k": "gk",
+       "p": [
+        [
+         "row",
+         [
+          "col",
+          [
+           "cu",
+           [
+            [
+             1,
+             "b"
+            ]
+           ],
+           {
+            "per": 2
+           }
+          ],
+          [
+           "cu",
+           [
+            [
+             4,
+             "y"
+            ]
+           ],
+           {
+            "per": 2
+           }
+          ]
+         ],
+         [
+          "col",
+          [
+           "cu",
+           [
+            [
+             1,
+             "b"
+            ]
+           ],
+           {
+            "per": 2
+           }
+          ],
+          [
+           "cu",
+           [
+            [
+             4,
+             "y"
+            ]
+           ],
+           {
+            "per": 2
+           }
+          ]
+         ],
+         [
+          "col",
+          [
+           "cu",
+           [
+            [
+             1,
+             "b"
+            ]
+           ],
+           {
+            "per": 2
+           }
+          ],
+          [
+           "cu",
+           [
+            [
+             4,
+             "y"
+            ]
+           ],
+           {
+            "per": 2
+           }
+          ]
+         ],
+         [
+          "col",
+          [
+           "cu",
+           [
+            [
+             1,
+             "b"
+            ]
+           ],
+           {
+            "per": 2
+           }
+          ],
+          [
+           "cu",
+           [
+            [
+             4,
+             "y"
+            ]
+           ],
+           {
+            "per": 2
+           }
+          ]
+         ],
+         [
+          "col",
+          [
+           "cu",
+           [
+            [
+             1,
+             "b"
+            ]
+           ],
+           {
+            "per": 2
+           }
+          ],
+          [
+           "cu",
+           [
+            [
+             4,
+             "y"
+            ]
+           ],
+           {
+            "per": 2
+           }
+          ]
+         ]
+        ]
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "5 groups: 5 blue"
+       ],
+       "size": 36
+      }
+     ]
+    ],
+    "pic": {
+     "first": true,
+     "see": []
+    }
+   },
+   "materials": "20 yellow counters, 5 blue counters, 5 cups"
+  }
+ }
+}

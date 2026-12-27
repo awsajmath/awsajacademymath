@@ -1,0 +1,308 @@
+{
+ "id": "G5_Fraction_of_an_amount_find_the_whole",
+ "module": "g5_fraction_of_an_amount_find_the_whole",
+ "gap": "The Exit asks only a unit fraction. The harder kind (I Do 3, We Do 1) needs 1 part first.",
+ "new": {
+  "exit-0": {
+   "like": "ido-2",
+   "item": "dict(wide=True, prompt=\"3/7 of an amount is 36. Find the whole.\", svg=FW(7, 3, \"36\", w=480), work=AN(fr(f\"One part is {BOX}\"), \"12\") + AN(fr(f\"The whole is {BOX}\"), \"84\"), a=\"12 and 84\")",
+   "g": {
+    "intro": "In this problem 3 sevenths of an amount is 36.",
+    "teach": "36 is 3 parts: 36 ÷ 3 = 12 in 1 part. 7 parts make 84.",
+    "how": [
+     "36 is 3 parts.",
+     "36 ÷ 3 = 12: 1 part.",
+     "7 parts: 12 × 7 = 84."
+    ],
+    "say": "36 is *3 parts*. / I find one part first. | 36 ÷ 3 = [12]. / [12] × 7 = [84]. / The whole is [84].",
+    "tier": "Smaller: 1 third of an amount is 20 first (60).",
+    "watch": "Writing 252 (36 × 7). Response: “36 is 3 parts. What is 1 part?”",
+    "concrete": [
+     "Draw a strip of 7 equal boxes on paper (or use 7 cups).",
+     "Share 36 counters equally into the first 3 boxes: 12 in each.",
+     "Put 12 in every other box. Count them all: 12 × 7 = 84."
+    ],
+    "visual": [
+     "Draw a bar of 7 equal parts with ? above.",
+     "Shade 3 parts = 36. Write 12 in each part.",
+     "Whole: 12 × 7 = 84."
+    ],
+    "words": "36 is only part of the whole. How many parts is it? Find 1 part, then 7 parts.",
+    "best": [
+     {
+      "k": "fractionofset",
+      "total": "?",
+      "num": 3,
+      "den": 7,
+      "unknown": "whole",
+      "answer": 84
+     },
+     {
+      "k": "barmodel",
+      "mode": "share",
+      "total": 84,
+      "groups": 7,
+      "each": 12
+     },
+     {
+      "k": "fractionbar",
+      "den": 7,
+      "shaded": 3
+     }
+    ]
+   },
+   "g3": {
+    "say": "Do the exit ticket on your own, then check how you feel.",
+    "ask": "How many parts is 36? What is 1 part?",
+    "right": "One part is 12. The whole is 84.",
+    "mistake": "Writes 252: multiplies 36 by 7, but 36 is 3 parts, not 1."
+   },
+   "steps": {
+    "goal": "We find: the whole when 3/7 of an amount is 36.",
+    "steps": [
+     "Draw a bar in 7 equal parts. 3 parts are 36.",
+     "Find 1 part: 36 ÷ 3 = 12.",
+     "Every part is 12. There are 7 parts.",
+     "So 7 × 12 = 84. One part is 12 and the whole is 84."
+    ],
+    "why": "Check: 84 ÷ 7 = 12, and 3 parts are 3 × 12 = 36.",
+    "say": [
+     "3 parts are 36.",
+     "1 part is 12.",
+     "The whole is 84."
+    ],
+    "answer": "One part is 12. The whole is 84.",
+    "keep": [
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "lab": "",
+        "parts": [
+         [
+          1,
+          "?",
+          "y"
+         ],
+         [
+          1,
+          "?",
+          "y"
+         ],
+         [
+          1,
+          "?",
+          "y"
+         ],
+         [
+          1,
+          "",
+          "w"
+         ],
+         [
+          1,
+          "",
+          "w"
+         ],
+         [
+          1,
+          "",
+          "w"
+         ],
+         [
+          1,
+          "",
+          "w"
+         ]
+        ],
+        "top": "?",
+        "under": [
+         [
+          0,
+          2,
+          "36"
+         ]
+        ]
+       }
+      ]
+     },
+     [
+      {
+       "k": "bar",
+       "rows": [
+        {
+         "lab": "",
+         "parts": [
+          [
+           1,
+           "12",
+           "y"
+          ],
+          [
+           1,
+           "12",
+           "y"
+          ],
+          [
+           1,
+           "12",
+           "y"
+          ],
+          [
+           1,
+           "",
+           "w"
+          ],
+          [
+           1,
+           "",
+           "w"
+          ],
+          [
+           1,
+           "",
+           "w"
+          ],
+          [
+           1,
+           "",
+           "w"
+          ]
+         ],
+         "top": "?",
+         "under": [
+          [
+           0,
+           2,
+           "36"
+          ]
+         ]
+        }
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "36 ÷ 3 = 12"
+       ]
+      }
+     ],
+     [
+      {
+       "k": "bar",
+       "rows": [
+        {
+         "lab": "",
+         "parts": [
+          [
+           1,
+           "12",
+           "y"
+          ],
+          [
+           1,
+           "12",
+           "y"
+          ],
+          [
+           1,
+           "12",
+           "y"
+          ],
+          [
+           1,
+           "12",
+           "y"
+          ],
+          [
+           1,
+           "12",
+           "y"
+          ],
+          [
+           1,
+           "12",
+           "y"
+          ],
+          [
+           1,
+           "12",
+           "y"
+          ]
+         ],
+         "top": "?"
+        }
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "7 × 12 = ?"
+       ]
+      }
+     ],
+     [
+      {
+       "k": "bar",
+       "rows": [
+        {
+         "lab": "",
+         "parts": [
+          [
+           1,
+           "12",
+           "y"
+          ],
+          [
+           1,
+           "12",
+           "y"
+          ],
+          [
+           1,
+           "12",
+           "y"
+          ],
+          [
+           1,
+           "12",
+           "y"
+          ],
+          [
+           1,
+           "12",
+           "y"
+          ],
+          [
+           1,
+           "12",
+           "y"
+          ],
+          [
+           1,
+           "12",
+           "y"
+          ]
+         ],
+         "top": "84"
+        }
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "7 × 12 = 84"
+       ]
+      }
+     ]
+    ],
+    "pic": {
+     "first": true,
+     "see": []
+    }
+   },
+   "line": "12 and 84: divides by the numerator, then multiplies by the denominator.",
+   "materials": "36 counters, 7 cups"
+  }
+ }
+}

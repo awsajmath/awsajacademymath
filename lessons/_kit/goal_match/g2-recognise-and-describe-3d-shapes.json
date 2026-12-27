@@ -1,0 +1,544 @@
+{
+ "id": "G2_Recognise_and_describe_3D_shapes",
+ "module": "g2_recognise_and_describe_3d_shapes",
+ "gap": "The goal says name 3D shapes. The Exit only asked to count, and no I Do gave the names.",
+ "new": {
+  "ido-1": {
+   "item": "dict(prompt=\"Write the name of each shape.\", wide=True, svg=solids([\"cuboid\", \"pyramid\", \"cone\"], size=110), work=fr(\"A is a {B}\") + fr(\"B is a {B}\") + fr(\"C is a {B}\"), a=\"A rectangular prism, B pyramid, C cone\", notes=\"A: 6 flat faces, all rectangles: rectangular prism. B: triangles that meet at 1 point: pyramid. C: 1 circle and a curved side that ends at a point: cone.\")",
+   "g": {
+    "intro": "In this problem we name 3D shapes. The faces help us.",
+    "teach": "6 rectangle faces: rectangular prism. Triangles that meet at a point: pyramid. 1 circle and a point: cone.",
+    "how": [
+     "A: all faces are rectangles. Rectangular prism.",
+     "B: triangles meet at a point. Pyramid.",
+     "C: a circle and a curved side. Cone."
+    ],
+    "say": "Rectangle faces: / a [rectangular prism]. | Triangles to 1 point: / a [pyramid]. | A circle and a point: / a [cone].",
+    "tier": "Give 2 name cards: rectangular prism and cone. Match them first.",
+    "watch": "Saying “triangle” for B. Response: “That is 1 face. What is the name of the solid shape?”",
+    "concrete": [
+     "Hold a box, a pyramid and a cone.",
+     "Feel the flat faces and the curved side.",
+     "Say each name and put a name card on it."
+    ],
+    "visual": [
+     "Point to a rectangle face on A.",
+     "Point to the triangles and the point on B.",
+     "Point to the circle on C."
+    ],
+    "words": "Look at the faces. What shape are they?",
+    "best": [
+     {
+      "k": "shapes3d",
+      "shapes": [
+       "cuboid",
+       "pyramid",
+       "cone"
+      ]
+     },
+     {
+      "k": "nets",
+      "shape": "cuboid"
+     },
+     {
+      "k": "shapes2d",
+      "shapes": [
+       "rectangle"
+      ],
+      "show": [
+       "sides"
+      ],
+      "task": {
+       "t": "faces",
+       "solid": "rectangular prism orange"
+      }
+     }
+    ]
+   },
+   "g3": {
+    "say": "I look at the faces. They tell me the name.",
+    "ask": "What shape are the faces of A?",
+    "right": "A rectangular prism · B pyramid · C cone",
+    "mistake": "Says “rectangle” for A: names 1 face, not the solid shape."
+   },
+   "steps": {
+    "goal": "We find: the name of each 3D shape.",
+    "steps": [
+     "A: all 6 faces are rectangles. It is a rectangular prism.",
+     "B: triangles meet at 1 point. It is a pyramid.",
+     "C: 1 circle, and a curved side to a point. It is a cone.",
+     "So A is a rectangular prism, B is a pyramid and C is a cone."
+    ],
+    "why": "The faces tell us the name of the solid shape.",
+    "say": [
+     "Rectangles: rectangular prism.",
+     "Triangles to a point: pyramid.",
+     "A circle and a point: cone."
+    ],
+    "answer": "A rectangular prism, B pyramid, C cone.",
+    "boxes": [
+     "rectangular prism",
+     "pyramid",
+     "cone"
+    ],
+    "keep": [
+     {
+      "k": "own",
+      "marks": [
+       [
+        "ring",
+        12,
+        38,
+        150,
+        134,
+        "r"
+       ],
+       [
+        "t",
+        87,
+        204,
+        "rectangular prism",
+        "b",
+        21
+       ]
+      ],
+      "crop": [
+       0,
+       0,
+       522,
+       214
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "t",
+        87,
+        204,
+        "rectangular prism",
+        "b",
+        21
+       ],
+       [
+        "ring",
+        186,
+        38,
+        150,
+        134,
+        "r"
+       ],
+       [
+        "t",
+        261,
+        204,
+        "pyramid",
+        "b",
+        21
+       ]
+      ],
+      "crop": [
+       0,
+       0,
+       522,
+       214
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "t",
+        87,
+        204,
+        "rectangular prism",
+        "b",
+        21
+       ],
+       [
+        "t",
+        261,
+        204,
+        "pyramid",
+        "b",
+        21
+       ],
+       [
+        "ring",
+        369,
+        30,
+        132,
+        142,
+        "r"
+       ],
+       [
+        "t",
+        435,
+        204,
+        "cone",
+        "b",
+        21
+       ]
+      ],
+      "crop": [
+       0,
+       0,
+       522,
+       214
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "t",
+        87,
+        204,
+        "rectangular prism",
+        "b",
+        21
+       ],
+       [
+        "t",
+        261,
+        204,
+        "pyramid",
+        "b",
+        21
+       ],
+       [
+        "t",
+        435,
+        204,
+        "cone",
+        "b",
+        21
+       ]
+      ],
+      "crop": [
+       0,
+       0,
+       522,
+       214
+      ]
+     }
+    ],
+    "pic": {
+     "first": true,
+     "see": []
+    }
+   },
+   "materials": "1 box, 1 pyramid, 1 cone, name cards",
+   "show": [
+    "rectangular prism",
+    "pyramid",
+    "cone"
+   ]
+  },
+  "exit-0": {
+   "item": "dict(OLD, prompt=\"Name the shape. Count.\", svg=solid(\"cuboid\", 210, \"blue\").replace('viewBox=\"0 0 238 174\"', 'viewBox=\"-30 0 298 174\"').replace('width=\"238\"', 'width=\"298\"'), work=fr(\"It is a {B}\") + fr(\"Faces {B} Edges {B}\") + fr(\"Vertices {B}\"), a=\"rectangular prism; 6 faces, 12 edges, 8 vertices\")",
+   "g": {
+    "intro": "In this problem we name a 3D shape. Then we count its parts.",
+    "teach": "All 6 faces are rectangles: a rectangular prism. It has 12 edges and 8 vertices.",
+    "how": [
+     "Look at the faces: rectangles.",
+     "Write rectangular prism.",
+     "Count faces, edges and vertices, the hidden ones too."
+    ],
+    "say": "It is a / [rectangular prism]. | [6] faces, [12] edges, / [8] vertices.",
+    "tier": "Do the name first. Then count only the faces.",
+    "watch": "Writing rectangle. Response: “A rectangle is 1 face. What is the solid shape?”",
+    "concrete": [
+     "Hold a real box. Say its name.",
+     "Put a sticker on each face as you count.",
+     "Run a finger along each edge. Put a dot on each vertex."
+    ],
+    "visual": [
+     "Point to the dashed edges: they are hidden.",
+     "Count the edges: top, bottom, then up the sides.",
+     "Count the vertices."
+    ],
+    "words": "What shape are the faces? Count the hidden parts too.",
+    "best": [
+     {
+      "k": "shapes3d",
+      "shape": "cuboid",
+      "show": [
+       "faces",
+       "edges",
+       "vertices",
+       "faces2d"
+      ]
+     },
+     {
+      "k": "nets",
+      "shape": "cuboid"
+     },
+     {
+      "k": "shapes2d",
+      "shapes": [
+       "rectangle"
+      ],
+      "show": [
+       "sides"
+      ],
+      "task": {
+       "t": "faces",
+       "solid": "rectangular prism blue",
+       "ev": 1
+      }
+     }
+    ]
+   },
+   "g3": {
+    "say": "Work alone, then check how you feel.",
+    "ask": "What is its name? How many faces, edges and vertices?",
+    "right": "rectangular prism; 6 faces, 12 edges, 8 vertices",
+    "mistake": "Writes 3 faces: counts only the faces we can see."
+   },
+   "steps": {
+    "goal": "We find: the name, and how many faces, edges and vertices.",
+    "steps": [
+     "All the faces are rectangles. It is a rectangular prism.",
+     "Faces: top and bottom 2, around the sides 4. 2 + 4 = 6.",
+     "Edges: top 4, bottom 4, sides 4. 4 + 4 + 4 = 12.",
+     "Vertices: top 4, bottom 4. 4 + 4 = 8.",
+     "So it is a rectangular prism: 6 faces, 12 edges, 8 vertices."
+    ],
+    "why": "Rectangle faces give the name. Counting in groups counts each part once.",
+    "say": [
+     "Rectangle faces: rectangular prism.",
+     "I count the hidden ones too.",
+     "6 faces, 12 edges, 8 vertices."
+    ],
+    "answer": "Rectangular prism: 6 faces, 12 edges, 8 vertices.",
+    "boxes": [
+     "rectangular prism",
+     "6",
+     "12",
+     "8"
+    ],
+    "keep": [
+     {
+      "k": "own",
+      "marks": [
+       [
+        "path",
+        "M62.1,14 L224,46.2 L175.9,80.1 L14,47.9 Z",
+        "r"
+       ]
+      ],
+      "crop": [
+       0,
+       0,
+       238,
+       176
+      ]
+     },
+     [
+      {
+       "k": "own",
+       "marks": [
+        [
+         "path",
+         "M62.1,14 L224,46.2 L175.9,80.1 L14,47.9 Z",
+         "o"
+        ],
+        [
+         "path",
+         "M62.1,94 L224,126.2 L175.9,160.1 L14,127.9 Z",
+         "o"
+        ]
+       ],
+       "h": 260,
+       "crop": [
+        0,
+        0,
+        238,
+        176
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "2 + 4 = 6 faces"
+       ]
+      }
+     ],
+     [
+      {
+       "k": "own",
+       "marks": [
+        [
+         "path",
+         "M62.1,14 L224,46.2 L175.9,80.1 L14,47.9 Z",
+         "r"
+        ],
+        [
+         "path",
+         "M62.1,94 L224,126.2 L175.9,160.1 L14,127.9 Z",
+         "g"
+        ],
+        [
+         "line",
+         62.1,
+         14,
+         62.1,
+         94,
+         "o"
+        ],
+        [
+         "line",
+         224,
+         46.2,
+         224,
+         126.2,
+         "o"
+        ],
+        [
+         "line",
+         175.9,
+         80.1,
+         175.9,
+         160.1,
+         "o"
+        ],
+        [
+         "line",
+         14,
+         47.9,
+         14,
+         127.9,
+         "o"
+        ]
+       ],
+       "h": 260,
+       "crop": [
+        0,
+        0,
+        238,
+        176
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "4 + 4 + 4 = 12 edges"
+       ]
+      }
+     ],
+     [
+      {
+       "k": "own",
+       "marks": [
+        [
+         "dot",
+         62.1,
+         14,
+         "r"
+        ],
+        [
+         "dot",
+         224,
+         46.2,
+         "r"
+        ],
+        [
+         "dot",
+         175.9,
+         80.1,
+         "r"
+        ],
+        [
+         "dot",
+         14,
+         47.9,
+         "r"
+        ],
+        [
+         "dot",
+         62.1,
+         94,
+         "r"
+        ],
+        [
+         "dot",
+         224,
+         126.2,
+         "r"
+        ],
+        [
+         "dot",
+         175.9,
+         160.1,
+         "r"
+        ],
+        [
+         "dot",
+         14,
+         127.9,
+         "r"
+        ]
+       ],
+       "h": 260,
+       "crop": [
+        0,
+        0,
+        238,
+        176
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "4 + 4 = 8 vertices"
+       ]
+      }
+     ],
+     [
+      {
+       "k": "own",
+       "marks": [],
+       "h": 230,
+       "crop": [
+        0,
+        0,
+        238,
+        176
+       ]
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "t",
+         "rectangular prism",
+         "b",
+         28
+        ],
+        [
+         "t",
+         "6 faces, 12 edges, 8 vertices",
+         "k",
+         24
+        ]
+       ]
+      }
+     ]
+    ],
+    "pic": {
+     "first": true,
+     "see": []
+    }
+   },
+   "line": "Names a rectangular prism; 6 faces, 12 edges, 8 vertices.",
+   "materials": "1 real box",
+   "show": [
+    "rectangular prism",
+    "6",
+    "12",
+    "8"
+   ]
+  }
+ }
+}

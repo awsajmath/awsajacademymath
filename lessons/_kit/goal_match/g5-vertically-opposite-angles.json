@@ -1,0 +1,86 @@
+{
+ "id": "G5_Vertically_opposite_angles",
+ "module": "g5_vertically_opposite_angles",
+ "gap": "The goal says give the reason, but no I Do and not the Exit asked for one.",
+ "new": {
+  "ido-1": {
+   "item": "dict(OLD, multistep=False, wide=True, prompt=\"Find a and c. Why is c = a?\", work=AN(fr(\"a = {B} °\") + fr(\"c = {B} °\"), \"118\", \"118\") + choices([\"vertical angles\", \"straight line\"]), a=\"a = 180° − 62° = 118° (straight line); c = 118° (vertical angles)\")",
+   "num": {
+    "62": "62"
+   },
+   "pick": [
+    0
+   ],
+   "fix": [
+    [
+     "So a = 180 − 62 = 118 and c is the same. a = 118° and c = 118°.",
+     "So a = 180 − 62 = 118 and c is the same: 118°. Circle vertical angles."
+    ]
+   ]
+  },
+  "exit-0": {
+   "item": "dict(wide=True, prompt=\"Find y. Circle the reason.\", svg=cross(132, [\"132°\", None, \"y\", None]), work=AN(fr(\"y = {B} °\"), \"132\") + choices([\"straight line\", \"vertical angles\"]), a=\"y = 132°; vertical angles are equal\")",
+   "g": {
+    "intro": "In this problem we find an angle and give the reason.",
+    "teach": "y is across the point from 132°. They are vertical angles, so they are equal.",
+    "how": [
+     "Find the angle across from y: 132°.",
+     "Vertical angles are equal: y = 132°.",
+     "Circle the reason: vertical angles."
+    ],
+    "say": "y faces *132°*. / Vertical angles are *equal*. | y = [132°].",
+    "tier": "Color y and the angle across from it. Ask: are they the same size?",
+    "watch": "Writing 48. Response: “Is y next to 132° or across from it?”",
+    "concrete": [
+     "Cross 2 straws. Open them to 132°.",
+     "Look across the point: that angle opens the same, 132°."
+    ],
+    "visual": [
+     "Color the 2 angles that face each other.",
+     "Write 132° in both."
+    ],
+    "words": "Which angle is across the point from y?",
+    "best": [
+     {
+      "k": "angle",
+      "deg": 132
+     },
+     {
+      "k": "protractor",
+      "deg": 132
+     }
+    ]
+   },
+   "g3": {
+    "say": "Find the angle, then circle the reason.",
+    "ask": "Which angle is across from y? What do we call them?",
+    "right": "y = 132°; vertical angles",
+    "mistake": "Writes 48°: does 180 − 132, as if y is next to 132°."
+   },
+   "steps": {
+    "goal": "We find: angle y and the reason.",
+    "steps": [
+     "2 straight lines cross. Find y.",
+     "132° is across the point from y. They are vertical angles.",
+     "Vertical angles are equal.",
+     "So y = 132°. Circle vertical angles."
+    ],
+    "why": "Both angles make 180° with the same angle, so they are equal.",
+    "say": [
+     "y faces 132 degrees.",
+     "Vertical angles are equal.",
+     "y = 132°."
+    ],
+    "answer": "y = 132° because vertical angles are equal."
+   },
+   "show": [
+    "132"
+   ],
+   "pick": [
+    1
+   ],
+   "line": "y = 132°, vertical angles. Shows: finds a vertical angle and gives the reason.",
+   "materials": "2 straws"
+  }
+ }
+}

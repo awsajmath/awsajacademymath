@@ -1,0 +1,84 @@
+{
+ "id": "G4_Compare_and_order_numbers_to_100000",
+ "module": "g4_compare_and_order_numbers_to_100000",
+ "gap": "The Exit compared 6-digit numbers. The lesson and its I Do problems go to 100,000.",
+ "new": {
+  "exit-0": {
+   "item": "dict(wide=True, prompt=\"Write &lt;, &gt; or =.\", work=CMP(\"48,532\", \"48,352\"), a=\"&gt;\")",
+   "g": {
+    "intro": "In this problem we compare 5-digit numbers. This is an assessment question.",
+    "teach": "Start at the left. The ten thousands and thousands are the same. The hundreds decide: 5 > 3.",
+    "how": [
+     "Line up the columns.",
+     "Move right while the digits are the same.",
+     "Hundreds: 5 and 3. Write >."
+    ],
+    "say": "I start at / the *greatest place*. | 5 hundreds is [more] / than 3 hundreds. / 48,532 [>] 48,352.",
+    "tier": "Compare 532 and 352 first. Then put 48 thousand before both.",
+    "watch": "Writing <. Response: “Which column is different first?”",
+    "concrete": [
+     "Build 48,532 with counters in a chart.",
+     "Build 48,352 in the row below.",
+     "Start at the left. Stop at the first column that is different."
+    ],
+    "visual": [
+     "Write both numbers in a chart, ones under ones.",
+     "Ring the 5 and the 3 in the hundreds."
+    ],
+    "words": "The first column that is different decides.",
+    "best": [
+     {
+      "k": "pvchart",
+      "cols": [
+       "TTh",
+       "Th",
+       "H",
+       "T",
+       "O"
+      ],
+      "digits": "48532"
+     },
+     {
+      "k": "numberline",
+      "from": 48300,
+      "to": 48600,
+      "step": 100,
+      "labels": "all"
+     },
+     {
+      "k": "arrowcards",
+      "n": 48532,
+      "split": true
+     }
+    ]
+   },
+   "g3": {
+    "say": "Work alone and show me what you learned today.",
+    "ask": "Which sign goes between 48,532 and 48,352?",
+    "right": "1: > · 2: 908, 972, 9,000, 90,000",
+    "mistake": "Writes <: compares the tens, 3 and 5."
+   },
+   "steps": {
+    "boxes": [
+     ">"
+    ],
+    "goal": "We find: <, > or = for 48,532 and 48,352.",
+    "steps": [
+     "Line up the digits. Start at the left.",
+     "The ten thousands and the thousands are the same.",
+     "Compare the hundreds: 5 and 3.",
+     "So write >: 48,532 > 48,352."
+    ],
+    "why": "The first different column decides: 5 hundreds is more than 3 hundreds.",
+    "say": [
+     "Start at the left.",
+     "First different column: the hundreds.",
+     "48,532 is greater than 48,352."
+    ],
+    "answer": "48,532 > 48,352."
+   },
+   "line": "Compares from the greatest place: 48,532 > 48,352.",
+   "materials": "1 place value chart, counters"
+  }
+ }
+}

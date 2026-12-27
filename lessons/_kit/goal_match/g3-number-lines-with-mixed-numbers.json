@@ -1,0 +1,651 @@
+{
+ "id": "G3_Number_lines_with_mixed_numbers",
+ "module": "g3_number_lines_with_mixed_numbers",
+ "gap": "The goal is to find and to place mixed numbers. No I Do draws an arrow, the Exit does not ask for one, and Exit 1 gives the 2 counts.",
+ "swap": [
+  [
+   "youdo-3",
+   "youdo-4"
+  ]
+ ],
+ "new": {
+  "ido-2": {
+   "item": "dict(OLD, prompt=\"Draw an arrow to 5 3/8. Is it to the left or right of the midpoint?\", svg=mline(8, 5, 6, w=560, fs=24, mid=True, write=True), a=\"An arrow at the 3rd mark after 5. Left: the midpoint is 4 intervals after 5.\", notes=\"THINK ALOUD: “The line goes from 5 to 6 in eighths. I start at 5. I jump 3 intervals. I draw my arrow here: 5 3/8.” Then look at the red line: “The midpoint is 4 jumps. 3 is less than 4, so my arrow is to the left.”\")",
+   "g": {
+    "intro": "In this problem we place 5 and 3 eighths, then use the midpoint.",
+    "teach": "The whole number tells where to start. The fraction tells how many intervals to jump.",
+    "how": [
+     "Each interval is 1 eighth.",
+     "Start at 5. Jump 3 intervals. Draw an arrow.",
+     "The midpoint is 4 intervals after 5. 3 is less than 4: circle left."
+    ],
+    "say": "I *start* at 5. / I jump [3] intervals. | My arrow is at / 5 and 3 eighths. | It is to the [left] / of the midpoint.",
+    "tier": "Smaller: place 5 and 1 eighth first. It is 1 jump after 5.",
+    "watch": "Drawing the arrow at the 3rd mark, counting 5 as mark 1. Response: “Jump the intervals. Start at 5.”",
+    "concrete": [
+     "Put a counter on 5 on your desk number line, 5 to 6, in eighths.",
+     "Move it 3 jumps.",
+     "Draw an arrow to the mark."
+    ],
+    "visual": [
+     "Point to 5. Draw 3 jumps.",
+     "Draw an arrow down to the mark.",
+     "Point to the red midpoint: 4 jumps."
+    ],
+    "words": "Where do I start? How many jumps?",
+    "best": [
+     {
+      "k": "numberline",
+      "from": 5,
+      "to": 6,
+      "den": 8,
+      "marks": [
+       "5 3/8",
+       "5 1/2"
+      ]
+     },
+     {
+      "k": "countingstick",
+      "step": "1/8",
+      "from": 5,
+      "ask": [
+       3
+      ],
+      "answer": "5 3/8"
+     },
+     {
+      "k": "mixedfrac",
+      "whole": 5,
+      "num": 3,
+      "den": 8,
+      "show": "both"
+     }
+    ]
+   },
+   "g3": {
+    "say": "I start at 5. I jump 3 intervals. I draw my arrow at the mark.",
+    "ask": "Where do I start for 5 and 3 eighths? How many jumps?",
+    "right": "An arrow at the 3rd mark after 5. Left.",
+    "mistake": "Draws the arrow 1 mark too early: counts the 5 as the first mark."
+   },
+   "steps": {
+    "goal": "We find: where 5 3/8 goes, and if it is left or right of the midpoint.",
+    "steps": [
+     "From 5 to 6 there are 8 equal intervals. Each one is 1/8.",
+     "Start at 5. Jump 3 intervals. Draw the arrow.",
+     "The midpoint is 4 intervals after 5.",
+     "So 5 3/8 is at the 3rd mark after 5. 3 is less than 4: circle left."
+    ],
+    "why": "The whole number tells where to start. The fraction tells how many jumps to make.",
+    "say": [
+     "Start at 5.",
+     "Jump 3 intervals.",
+     "It is to the left of the midpoint."
+    ],
+    "answer": "The arrow is at the 3rd mark after 5. Left.",
+    "keep": [
+     {
+      "k": "own",
+      "marks": [
+       [
+        "path",
+        "M34.0 64Q69.0 96 104.0 64",
+        "o"
+       ],
+       [
+        "path",
+        "M104.0 64Q139.0 96 174.0 64",
+        "o"
+       ],
+       [
+        "path",
+        "M174.0 64Q209.0 96 244.0 64",
+        "o"
+       ],
+       [
+        "path",
+        "M244.0 64Q279.0 96 314.0 64",
+        "o"
+       ],
+       [
+        "path",
+        "M314.0 64Q349.0 96 384.0 64",
+        "o"
+       ],
+       [
+        "path",
+        "M384.0 64Q419.0 96 454.0 64",
+        "o"
+       ],
+       [
+        "path",
+        "M454.0 64Q489.0 96 524.0 64",
+        "o"
+       ],
+       [
+        "path",
+        "M524.0 64Q559.0 96 594.0 64",
+        "o"
+       ],
+       [
+        "t",
+        69.0,
+        100,
+        "1",
+        "o",
+        22
+       ],
+       [
+        "t",
+        139.0,
+        100,
+        "2",
+        "o",
+        22
+       ],
+       [
+        "t",
+        209.0,
+        100,
+        "3",
+        "o",
+        22
+       ],
+       [
+        "t",
+        279.0,
+        100,
+        "4",
+        "o",
+        22
+       ],
+       [
+        "t",
+        349.0,
+        100,
+        "5",
+        "o",
+        22
+       ],
+       [
+        "t",
+        419.0,
+        100,
+        "6",
+        "o",
+        22
+       ],
+       [
+        "t",
+        489.0,
+        100,
+        "7",
+        "o",
+        22
+       ],
+       [
+        "t",
+        559.0,
+        100,
+        "8",
+        "o",
+        22
+       ]
+      ],
+      "crop": [
+       0,
+       -24,
+       628,
+       174
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "path",
+        "M34.0 64Q69.0 96 104.0 64",
+        "o"
+       ],
+       [
+        "path",
+        "M104.0 64Q139.0 96 174.0 64",
+        "o"
+       ],
+       [
+        "path",
+        "M174.0 64Q209.0 96 244.0 64",
+        "o"
+       ],
+       [
+        "t",
+        69.0,
+        100,
+        "1",
+        "o",
+        22
+       ],
+       [
+        "t",
+        139.0,
+        100,
+        "2",
+        "o",
+        22
+       ],
+       [
+        "t",
+        209.0,
+        100,
+        "3",
+        "o",
+        22
+       ],
+       [
+        "arrow",
+        244,
+        -14,
+        244,
+        44,
+        "r"
+       ]
+      ],
+      "crop": [
+       0,
+       -24,
+       628,
+       174
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "path",
+        "M34.0 64Q69.0 96 104.0 64",
+        "o"
+       ],
+       [
+        "path",
+        "M104.0 64Q139.0 96 174.0 64",
+        "o"
+       ],
+       [
+        "path",
+        "M174.0 64Q209.0 96 244.0 64",
+        "o"
+       ],
+       [
+        "path",
+        "M244.0 64Q279.0 96 314.0 64",
+        "o"
+       ],
+       [
+        "t",
+        69.0,
+        100,
+        "1",
+        "o",
+        22
+       ],
+       [
+        "t",
+        139.0,
+        100,
+        "2",
+        "o",
+        22
+       ],
+       [
+        "t",
+        209.0,
+        100,
+        "3",
+        "o",
+        22
+       ],
+       [
+        "t",
+        279.0,
+        100,
+        "4",
+        "o",
+        22
+       ],
+       [
+        "arrow",
+        244,
+        -14,
+        244,
+        44,
+        "r"
+       ]
+      ],
+      "crop": [
+       0,
+       -24,
+       628,
+       174
+      ]
+     },
+     [
+      {
+       "k": "own",
+       "marks": [
+        [
+         "arrow",
+         244,
+         -14,
+         244,
+         44,
+         "r"
+        ]
+       ],
+       "crop": [
+        0,
+        -24,
+        628,
+        174
+       ]
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "opt",
+         [
+          [
+           "left",
+           "now"
+          ],
+          "right"
+         ],
+         {
+          "per": 2
+         }
+        ]
+       ]
+      }
+     ]
+    ],
+    "pic": {
+     "first": true,
+     "see": []
+    }
+   },
+   "materials": "a desk number line, a counter",
+   "pick": [
+    0
+   ],
+   "draw": [
+    [
+     "arrow",
+     244,
+     -14,
+     244,
+     44,
+     "r"
+    ]
+   ]
+  },
+  "exit-0": {
+   "item": "dict(OLD, prompt=\"What number is the arrow pointing to?\")",
+   "num": {
+    "2": "2"
+   },
+   "fix": []
+  },
+  "exit-1": {
+   "item": "dict(wide=True, prompt=\"Draw an arrow to 7 2/5.\", svg=mline(5, 6, 8, w=560, fs=26, write=True), work=\"\", a=\"An arrow at the 2nd mark after 7.\")",
+   "g": {
+    "intro": "In this problem we place 7 and 2 fifths.",
+    "teach": "The whole number tells where to start. The fraction tells how many intervals to jump.",
+    "how": [
+     "Each interval is 1 fifth.",
+     "Start at 7.",
+     "Jump 2 intervals. Draw the arrow."
+    ],
+    "say": "I *start* at [7]. / I jump [2] intervals. | My arrow is at / 7 and 2 fifths.",
+    "tier": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+    "watch": "An arrow at 6 and 2 fifths (starts at the first number). Note it for tomorrow.",
+    "concrete": [
+     "Put a counter on 7 on your desk number line, 6 to 8, in fifths.",
+     "Move it 2 jumps.",
+     "Draw an arrow to the mark."
+    ],
+    "visual": [
+     "Point to 7.",
+     "Draw 2 jumps after 7.",
+     "Draw an arrow down to the mark."
+    ],
+    "words": "Where do you start? How many jumps?",
+    "best": [
+     {
+      "k": "numberline",
+      "from": 6,
+      "to": 8,
+      "den": 5,
+      "marks": [
+       "7 2/5"
+      ]
+     },
+     {
+      "k": "countingstick",
+      "step": "1/5",
+      "from": 6,
+      "ask": [
+       7
+      ],
+      "answer": "7 2/5"
+     },
+     {
+      "k": "mixedfrac",
+      "whole": 7,
+      "num": 2,
+      "den": 5,
+      "show": "both"
+     }
+    ]
+   },
+   "g3": {
+    "say": "Do the exit ticket on your own.",
+    "ask": "Where do you start for 7 and 2 fifths?",
+    "right": "1: 2 4/6 · 2: an arrow at the 2nd mark after 7",
+    "mistake": "Draws the arrow at 6 2/5: starts at the first number on the line."
+   },
+   "steps": {
+    "goal": "We find: where 7 2/5 goes on the line.",
+    "steps": [
+     "From 6 to 7 there are 5 equal intervals. Each one is 1/5.",
+     "7 2/5: start at 7.",
+     "Jump 2 intervals after 7.",
+     "So draw an arrow at the 2nd mark after 7."
+    ],
+    "why": "The whole number tells where to start. The fraction tells how many jumps to make.",
+    "say": [
+     "Each interval is 1 fifth.",
+     "Start at 7.",
+     "Jump 2 intervals."
+    ],
+    "answer": "The arrow is at the 2nd mark after 7.",
+    "keep": [
+     {
+      "k": "own",
+      "marks": [
+       [
+        "path",
+        "M34.0 26Q62.0 -6 90.0 26",
+        "o"
+       ],
+       [
+        "path",
+        "M90.0 26Q118.0 -6 146.0 26",
+        "o"
+       ],
+       [
+        "path",
+        "M146.0 26Q174.0 -6 202.0 26",
+        "o"
+       ],
+       [
+        "path",
+        "M202.0 26Q230.0 -6 258.0 26",
+        "o"
+       ],
+       [
+        "path",
+        "M258.0 26Q286.0 -6 314.0 26",
+        "o"
+       ],
+       [
+        "t",
+        62.0,
+        -6,
+        "1",
+        "o",
+        22
+       ],
+       [
+        "t",
+        118.0,
+        -6,
+        "2",
+        "o",
+        22
+       ],
+       [
+        "t",
+        174.0,
+        -6,
+        "3",
+        "o",
+        22
+       ],
+       [
+        "t",
+        230.0,
+        -6,
+        "4",
+        "o",
+        22
+       ],
+       [
+        "t",
+        286.0,
+        -6,
+        "5",
+        "o",
+        22
+       ]
+      ],
+      "crop": [
+       0,
+       -60,
+       628,
+       190
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "ring",
+        294,
+        56,
+        40,
+        42
+       ]
+      ],
+      "crop": [
+       0,
+       -60,
+       628,
+       190
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "ring",
+        294,
+        56,
+        40,
+        42
+       ],
+       [
+        "path",
+        "M314.0 26Q342.0 -6 370.0 26",
+        "o"
+       ],
+       [
+        "path",
+        "M370.0 26Q398.0 -6 426.0 26",
+        "o"
+       ]
+      ],
+      "crop": [
+       0,
+       -60,
+       628,
+       190
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "path",
+        "M314.0 26Q342.0 -6 370.0 26",
+        "o"
+       ],
+       [
+        "path",
+        "M370.0 26Q398.0 -6 426.0 26",
+        "o"
+       ],
+       [
+        "arrow",
+        426,
+        -34,
+        426,
+        20,
+        "r"
+       ]
+      ],
+      "crop": [
+       0,
+       -60,
+       628,
+       190
+      ]
+     }
+    ],
+    "pic": {
+     "first": true,
+     "see": []
+    }
+   },
+   "line": "Starts at the whole number and counts intervals.",
+   "materials": "a desk number line, a counter",
+   "draw": [
+    [
+     "arrow",
+     426,
+     -34,
+     426,
+     20,
+     "r"
+    ]
+   ],
+   "show": {
+    "v": [
+     ""
+    ],
+    "at": {
+     "0": "2 4/6"
+    }
+   }
+  }
+ }
+}

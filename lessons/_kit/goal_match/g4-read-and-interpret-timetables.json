@@ -1,0 +1,265 @@
+{
+ "id": "G4_Read_and_interpret_timetables",
+ "module": "g4_read_and_interpret_timetables",
+ "gap": "The Exit only read a time. It did not ask how long a trip takes, which is half of the goal.",
+ "new": {
+  "exit-0": {
+   "item": "dict(wide=True, prompt=\"The 14:30 bus goes from the bus station to the Health center.\", svg=bus(), work=AN(frs(\"It arrives at {B}.\", \"Trip: {B} minutes\"), \"15:20\", \"50\"), a=\"15:20; 50 minutes (14:30 to 15:20)\")",
+   "g": {
+    "intro": "In this problem we read a schedule. Then we find how long the trip takes.",
+    "teach": "One column is one bus. The 14:30 bus gets there at 15:20. Count on from 14:30: 30 minutes to 15:00, then 20 more. 50 minutes.",
+    "how": [
+     "Find 14:30. Read down that column to the Health center: 15:20.",
+     "Jump from 14:30 to 15:00: 30 minutes.",
+     "Jump from 15:00 to 15:20: 20 minutes.",
+     "30 + 20 = 50 minutes."
+    ],
+    "say": "I read *down* 1 column. / It arrives at [15:20]. | 30 + 20 = [50]. / The trip takes [50] minutes.",
+    "tier": "Color the 14:30 column first. Find only the time it arrives.",
+    "watch": "Writing 90 (does 1520 − 1430). Response: “An hour has 60 minutes. Jump to 15:00 first.”",
+    "concrete": [
+     "Put a finger on 14:30. Slide it down to the Health center: 15:20.",
+     "Set a clock to 14:30. Turn it to 15:00: 30 minutes.",
+     "Turn it on to 15:20: 20 minutes more."
+    ],
+    "visual": [
+     "Draw a time line: 14:30, 15:00, 15:20.",
+     "Write 30 min and 20 min on the jumps. Add: 50."
+    ],
+    "words": "Stop at the o'clock on the way. Then add the 2 jumps.",
+    "best": [
+     {
+      "k": "timeline",
+      "start": "14:30",
+      "end": "15:20",
+      "ticks": 5
+     },
+     {
+      "k": "datatable",
+      "title": "Schedule",
+      "cols": [
+       "Bus 1",
+       "Bus 2",
+       "Bus 3"
+      ],
+      "rows": [
+       "Bus station",
+       "School",
+       "Pool",
+       "Health center",
+       "Library"
+      ],
+      "data": [
+       [
+        "12:30",
+        "13:30",
+        "14:30"
+       ],
+       [
+        "12:37",
+        "13:37",
+        "14:37"
+       ],
+       [
+        "13:03",
+        "14:03",
+        "15:03"
+       ],
+       [
+        "13:20",
+        "14:20",
+        "15:20"
+       ],
+       [
+        "13:35",
+        "14:35",
+        "15:35"
+       ]
+      ]
+     },
+     {
+      "k": "clock",
+      "time": "14:30",
+      "to": "15:20"
+     }
+    ]
+   },
+   "g3": {
+    "say": "Work alone and show me what you learned today.",
+    "ask": "When does the 14:30 bus get to the Health center? How long is the trip?",
+    "right": "15:20 · 50 minutes",
+    "mistake": "Writes 90 minutes: subtracts 1430 from 1520 like whole numbers."
+   },
+   "steps": {
+    "goal": "We find: when the bus arrives, and how long the trip takes.",
+    "steps": [
+     "Find 14:30 in the Bus station row. This column is our bus.",
+     "Read down to the Health center row. The bus arrives at 15:20.",
+     "Jump to the o'clock. From 14:30 to 15:00 is 30 minutes.",
+     "From 15:00 to 15:20 is 20 minutes.",
+     "So 30 + 20 = 50. It arrives at 15:20. The trip takes 50 minutes."
+    ],
+    "why": "Each column is 1 bus. An hour has 60 minutes, so we stop at the o'clock on the way.",
+    "say": [
+     "It arrives at 15:20.",
+     "30 minutes, then 20 more.",
+     "The trip takes 50 minutes."
+    ],
+    "answer": "It arrives at 15:20. The trip takes 50 minutes.",
+    "keep": [
+     {
+      "k": "own",
+      "marks": [
+       [
+        "ring",
+        8,
+        8,
+        296,
+        46
+       ],
+       [
+        "ring",
+        561,
+        7,
+        119,
+        264
+       ]
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "ring",
+        561,
+        7,
+        119,
+        264
+       ],
+       [
+        "ring",
+        565,
+        171,
+        111,
+        44
+       ],
+       [
+        "ring",
+        8,
+        170,
+        296,
+        46
+       ]
+      ]
+     },
+     {
+      "k": "gk",
+      "p": [
+       [
+        "row",
+        [
+         "clk",
+         2,
+         30,
+         {
+          "a": [
+           30,
+           60
+          ],
+          "lab": "14:30"
+         }
+        ],
+        [
+         "clk",
+         3,
+         0,
+         {
+          "lab": "15:00"
+         }
+        ]
+       ]
+      ]
+     },
+     {
+      "k": "gk",
+      "p": [
+       [
+        "row",
+        [
+         "clk",
+         3,
+         0,
+         {
+          "lab": "15:00"
+         }
+        ],
+        [
+         "clk",
+         3,
+         20,
+         {
+          "a": [
+           0,
+           20
+          ],
+          "lab": "15:20"
+         }
+        ]
+       ]
+      ]
+     },
+     [
+      {
+       "k": "bar",
+       "rows": [
+        {
+         "parts": [
+          [
+           50,
+           "14:30 to 15:20",
+           "r"
+          ]
+         ]
+        },
+        {
+         "parts": [
+          [
+           30,
+           "30 min",
+           "o"
+          ],
+          [
+           20,
+           "20 min",
+           "g"
+          ]
+         ]
+        }
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "30 + 20 = 50 minutes"
+       ]
+      }
+     ]
+    ],
+    "pic": {
+     "first": true,
+     "see": []
+    },
+    "boxes": [
+     "15:20",
+     "50"
+    ]
+   },
+   "line": "Reads 1 column (15:20) and counts on: 50 minutes.",
+   "materials": "the schedule, 2 paper strips, a clock",
+   "show": [
+    "15:20",
+    "50"
+   ]
+  }
+ }
+}

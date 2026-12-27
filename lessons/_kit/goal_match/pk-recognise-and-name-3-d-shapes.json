@@ -1,0 +1,203 @@
+{
+ "id": "PK_Recognise_and_name_3_D_shapes",
+ "module": "pk_recognise_and_name_3_d_shapes",
+ "gap": "The goal is to name shapes. The Exit gave the name (sphere) and asked to find it.",
+ "new": {
+  "exit-0": {
+   "item": "dict(OLD, prompt=\"1. Say the name of each shape. 2. Explain: roll or stack?\", svg=stack(row_fit([solid3(\"cylinder\", 150, \"green\"), solid3(\"cube\", 150, \"red\")], cw=150, ch=150, gap=110), __import__(\"svg\")._svg(418, 78, \"\"), gap=0), work=\"\", a=\"cylinder: it rolls (a curved surface). cube: it stacks (flat faces)\")",
+   "g": {
+    "intro": "In this problem we name 2 shapes and say: roll or stack.",
+    "teach": "A cylinder has a curved surface, so it can roll. A cube has only flat faces, so it stacks.",
+    "how": [
+     "Point to a shape. Say its name.",
+     "Is it curved? It rolls.",
+     "Is it flat? It stacks."
+    ],
+    "say": "*Curved* can roll. / *Flat* can stack. | This is a [cylinder]. / This is a [cube].",
+    "tier": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+    "watch": "Saying circle or square. Note it; do not correct during the exit ticket.",
+    "concrete": [
+     "Hold a can and a block.",
+     "Push the can on its side: it rolls.",
+     "Put a block on a block: it stacks."
+    ],
+    "visual": [
+     "Point to the curved part of the cylinder.",
+     "Point to a flat face of the cube."
+    ],
+    "words": "What is its name? Is it curved or flat?",
+    "best": [
+     {
+      "k": "shapes3d",
+      "shapes": [
+       "cylinder",
+       "cube"
+      ]
+     },
+     {
+      "k": "sorter",
+      "items": [
+       "cylinder",
+       "cube"
+      ],
+      "groups": [
+       "rolls",
+       "stacks"
+      ],
+      "answers": [
+       0,
+       1
+      ]
+     },
+     {
+      "k": "shapehunt",
+      "mode": "3d",
+      "shapes": [
+       "cylinder",
+       "cube"
+      ],
+      "objects": [
+       "can",
+       "dice",
+       "drum"
+      ],
+      "ask": "cylinder"
+     }
+    ]
+   },
+   "g3": {
+    "say": "Point to each shape. Say its name.",
+    "ask": "What is this shape? Does it roll or stack?",
+    "right": "Cylinder: it rolls. Cube: it stacks.",
+    "mistake": "Says circle and square: uses the names of flat shapes."
+   },
+   "steps": {
+    "goal": "We find: the names, and which can roll or stack.",
+    "steps": [
+     "This one is curved. What is its name?",
+     "It is a cylinder. It rolls.",
+     "So this is a cube. It is flat. It stacks."
+    ],
+    "why": "A curved surface can roll. Flat faces can stack.",
+    "say": [
+     "Cylinder: it rolls.",
+     "Cube: it stacks."
+    ],
+    "answer": "The cylinder rolls. The cube stacks.",
+    "keep": [
+     {
+      "k": "own",
+      "marks": [
+       [
+        "ring",
+        19,
+        0,
+        120,
+        158
+       ]
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "t",
+        79,
+        190,
+        "cylinder",
+        "b",
+        30
+       ],
+       [
+        "t",
+        79,
+        224,
+        "rolls",
+        "k",
+        30
+       ]
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "t",
+        79,
+        190,
+        "cylinder",
+        "b",
+        30
+       ],
+       [
+        "t",
+        79,
+        224,
+        "rolls",
+        "k",
+        30
+       ],
+       [
+        "t",
+        339,
+        190,
+        "cube",
+        "b",
+        30
+       ],
+       [
+        "t",
+        339,
+        224,
+        "stacks",
+        "k",
+        30
+       ]
+      ]
+     }
+    ],
+    "pic": {
+     "first": true,
+     "see": []
+    },
+    "note": "A cylinder can stack too when it stands on its flat face."
+   },
+   "draw": [
+    [
+     "t",
+     79,
+     190,
+     "cylinder",
+     "r",
+     30
+    ],
+    [
+     "t",
+     79,
+     224,
+     "rolls",
+     "r",
+     30
+    ],
+    [
+     "t",
+     339,
+     190,
+     "cube",
+     "r",
+     30
+    ],
+    [
+     "t",
+     339,
+     224,
+     "stacks",
+     "r",
+     30
+    ]
+   ],
+   "line": "Says cylinder and cube, and tells which rolls and which stacks. Note who says circle or square.",
+   "materials": "1 can, 2 cube blocks"
+  }
+ }
+}

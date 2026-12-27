@@ -1,0 +1,236 @@
+{
+ "id": "G1_Word_problems_join_and_take_away",
+ "module": "g1_word_problems_join_and_take_away",
+ "gap": "The goal is join or take away. The Exit and the You Do were only join stories, and no I Do showed how many are left.",
+ "swap": [
+  [
+   "ido-1",
+   "wedo-3"
+  ],
+  [
+   "youdo-0",
+   "youdo-1"
+  ]
+ ],
+ "new": {
+  "exit-0": {
+   "item": "dict(wide=True, prompt=\"Lina has 6 beads. Lina gets some more. Now Lina has 13 beads. Then Lina gives away 3 beads.\", svg=svg.stack(E(6,\"+\",7,13,1).bar(W=340,h=40),E(13,\"−\",3,10,2).bar(W=340,h=40),gap=16), work=AN(fr(\"Lina gets {B} beads.\")+fr(\"{B} beads are left.\"),\"7\",\"10\"), a=\"6 + 7 = 13 · 13 − 3 = 10\")",
+   "g": {
+    "intro": "In this problem Lina gets beads. Then Lina gives some away.",
+    "teach": "6 and what make 13? Count on: 7. Then 3 go away: 13 − 3 = 10.",
+    "how": [
+     "Read it two times. Class echo: teacher reads, class says it back.",
+     "Join: 6 + ? = 13. Count on from 6 to 13: 7.",
+     "Take away: 13 − 3 = 10.",
+     "Write 7 and 10."
+    ],
+    "say": "6 and [7] make 13. / Lina gets [7] beads. | *3 go away.* / 13 − 3 = [10]. / [10] beads are left.",
+    "tier": "First task: act out the first part with cubes: 6, then up to 13.",
+    "watch": "Writing 19 (adds 6 and 13). Response: “13 is all of them. Is the ? the whole or a part?”",
+    "concrete": [
+     "Make a tower of 6 cubes. Add cubes until there are 13.",
+     "Count the new cubes: 7.",
+     "Take 3 cubes off the 13. Count: 10."
+    ],
+    "visual": [
+     "Point to the ? on the first bar. Jump from 6 to 13.",
+     "Point to the ? on the second bar.",
+     "Jump back 3 from 13 to 10."
+    ],
+    "words": "What happens first? What happens next?",
+    "best": [
+     {
+      "k": "barmodel",
+      "mode": "partwhole",
+      "whole": 13,
+      "parts": [
+       6,
+       "?"
+      ]
+     },
+     {
+      "k": "barmodel",
+      "mode": "partwhole",
+      "whole": 13,
+      "parts": [
+       3,
+       "?"
+      ]
+     },
+     {
+      "k": "numberline",
+      "from": 0,
+      "to": 20,
+      "marks": [
+       6,
+       13
+      ],
+      "jumps": [
+       [
+        6,
+        13,
+        "+7"
+       ]
+      ]
+     }
+    ]
+   },
+   "g3": {
+    "say": "Show me what you learned today on your own.",
+    "ask": "What goes with 6 to make 13? What is 13 − 3?",
+    "right": "6 + 7 = 13 · 13 − 3 = 10",
+    "mistake": "Writes 19 for the first box: adds 6 and 13."
+   },
+   "steps": {
+    "goal": "We find: how many beads Lina gets, and how many are left.",
+    "steps": [
+     "Read it two times. Teacher reads, class says it back.",
+     "First: 6 and what make 13? The whole is 13. One part is 6.",
+     "Start at 6. Count on to 13: 7 jumps. Lina gets 7 beads.",
+     "Then 3 beads go away. 13 is the whole. Take away 3.",
+     "So 6 + 7 = 13 and 13 − 3 = 10. 10 beads are left."
+    ],
+    "why": "Join: some more come. Take away: some go.",
+    "say": [
+     "6 and 7 make 13.",
+     "Lina gets 7 beads.",
+     "13 − 3 = 10. 10 are left."
+    ],
+    "answer": "Lina gets 7 beads. 10 beads are left.",
+    "keep": [
+     {
+      "k": "own",
+      "marks": []
+     },
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "parts": [
+         [
+          6,
+          "6",
+          "b"
+         ],
+         [
+          7,
+          "?",
+          "y"
+         ]
+        ],
+        "top": "13"
+       }
+      ]
+     },
+     {
+      "k": "line",
+      "lo": 5,
+      "hi": 14,
+      "step": 1,
+      "lab": 1,
+      "jumps": [
+       [
+        6,
+        7,
+        ""
+       ],
+       [
+        7,
+        8,
+        ""
+       ],
+       [
+        8,
+        9,
+        ""
+       ],
+       [
+        9,
+        10,
+        ""
+       ],
+       [
+        10,
+        11,
+        ""
+       ],
+       [
+        11,
+        12,
+        ""
+       ],
+       [
+        12,
+        13,
+        ""
+       ]
+      ],
+      "ring": [
+       6,
+       13
+      ]
+     },
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "parts": [
+         [
+          3,
+          "3",
+          "b"
+         ],
+         [
+          10,
+          "?",
+          "y"
+         ]
+        ],
+        "top": "13"
+       }
+      ]
+     },
+     [
+      {
+       "k": "bar",
+       "rows": [
+        {
+         "parts": [
+          [
+           3,
+           "3",
+           "b"
+          ],
+          [
+           10,
+           "10",
+           "y"
+          ]
+         ],
+         "top": "13"
+        }
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "6 + 7 = 13",
+        "13 − 3 = 10"
+       ]
+      }
+     ]
+    ],
+    "pic": {
+     "first": true,
+     "see": []
+    }
+   },
+   "line": "Counts on from 6 to 13: 7. Takes 3 from 13: 10.",
+   "materials": "13 cubes",
+   "show": [
+    "7",
+    "10"
+   ]
+  }
+ }
+}

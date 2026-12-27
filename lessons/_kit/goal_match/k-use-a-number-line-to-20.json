@@ -1,0 +1,194 @@
+{
+ "id": "K_Use_a_number_line_to_20",
+ "module": "k_use_a_number_line_to_20",
+ "gap": "The Exit read an arrow on 0 to 10 only. The goal is to 20, with 1 more; no I Do read an arrow past 10.",
+ "swap": [
+  [
+   "ido-2",
+   "wedo-2"
+  ]
+ ],
+ "new": {
+  "exit-0": {
+   "item": "dict(wide=True, prompt=\"What number is the arrow pointing to? What is 1 more?\", svg=nline(10, 20, 1, w=680, fs=34, arrows=[(15, \"\")], ends_only=True), work=AN(frs(\"The arrow points to {B}.\", \"1 more is {B}.\"), \"15\", \"16\"), a=\"15 and 16\")",
+   "g": {
+    "intro": "In this problem we read an arrow. Then we find 1 more.",
+    "teach": "This line starts at 10. Count the marks from 10: 15. 1 jump forward is 16.",
+    "how": [
+     "Finger on 10.",
+     "Count the marks: 11, 12, 13, 14, 15.",
+     "Write 15.",
+     "Jump 1 forward. Write 16."
+    ],
+    "say": "Each mark is 1. / I count from *10*. | The arrow / points to [15]. / 1 more is [16].",
+    "tier": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+    "watch": "Writing 5 (starts at 0). Response: “What number is at the start?”",
+    "concrete": [
+     "Lay number cards 10 to 20 in a line.",
+     "Put a counter on 10. Move it to the arrow: 15.",
+     "Move it 1 more: 16."
+    ],
+    "visual": [
+     "Point to 10, the start.",
+     "Write a number at each mark up to the arrow.",
+     "Draw 1 jump forward."
+    ],
+    "words": "This line starts at 10. Count the marks. Then jump 1 more.",
+    "best": [
+     {
+      "k": "numberline",
+      "from": 10,
+      "to": 20,
+      "step": 1,
+      "labels": [
+       10,
+       20
+      ],
+      "marks": [
+       {
+        "at": 15,
+        "show": "?",
+        "answer": 15
+       }
+      ]
+     },
+     {
+      "k": "rekenrek",
+      "beads": 20,
+      "show": 15
+     },
+     {
+      "k": "numbertrack",
+      "from": 10,
+      "to": 20,
+      "marker": 15
+     }
+    ]
+   },
+   "g3": {
+    "say": "Show me what you learned today.",
+    "ask": "What number is at the start? Where is the arrow?",
+    "right": "15 and 16",
+    "mistake": "Writes 5 and 6: starts at 0, not at 10."
+   },
+   "steps": {
+    "goal": "We find: the number at the arrow, and 1 more.",
+    "steps": [
+     "The line starts at 10. Each mark is 1 more.",
+     "Count on to the arrow: 11, 12, 13, 14, 15.",
+     "The arrow points to 15.",
+     "So 1 more is 1 jump forward: 16."
+    ],
+    "why": "15 is 5 marks after 10. 16 comes just after 15.",
+    "say": [
+     "Start at 10. Count on.",
+     "The arrow points to 15.",
+     "1 more is 16."
+    ],
+    "answer": "The arrow points to 15. 1 more is 16.",
+    "keep": [
+     {
+      "k": "line",
+      "lo": 10,
+      "hi": 20,
+      "step": 1,
+      "lab": [
+       10,
+       20
+      ],
+      "ring": [
+       10
+      ]
+     },
+     {
+      "k": "line",
+      "lo": 10,
+      "hi": 20,
+      "step": 1,
+      "lab": [
+       10,
+       20
+      ],
+      "ring": [
+       10
+      ],
+      "jumps": [
+       [
+        10,
+        11,
+        "11"
+       ],
+       [
+        11,
+        12,
+        "12"
+       ],
+       [
+        12,
+        13,
+        "13"
+       ],
+       [
+        13,
+        14,
+        "14"
+       ],
+       [
+        14,
+        15,
+        "?"
+       ]
+      ]
+     },
+     {
+      "k": "line",
+      "lo": 10,
+      "hi": 20,
+      "step": 1,
+      "lab": [
+       10,
+       15,
+       20
+      ],
+      "ring": [
+       15
+      ]
+     },
+     {
+      "k": "line",
+      "lo": 10,
+      "hi": 20,
+      "step": 1,
+      "lab": [
+       10,
+       15,
+       16,
+       20
+      ],
+      "ring": [
+       15,
+       16
+      ],
+      "jumps": [
+       [
+        15,
+        16,
+        "+1"
+       ]
+      ]
+     }
+    ],
+    "pic": {
+     "first": true,
+     "see": []
+    }
+   },
+   "line": "Reads the arrow, 15, and finds 1 more, 16.",
+   "materials": "11 number cards (10 to 20), 1 counter",
+   "show": [
+    "15",
+    "16"
+   ]
+  }
+ }
+}

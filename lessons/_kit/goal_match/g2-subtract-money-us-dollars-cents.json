@@ -1,0 +1,298 @@
+{
+ "id": "G2_Subtract_money",
+ "module": "g2_subtract_money",
+ "gap": "The Exit needed no exchange, so it was easier than the lesson's own work (I Do 2, We Do 1 and 3).",
+ "new": {
+  "exit-0": {
+   "item": "dict(wide=True, prompt=\"Subtract the money.\", svg=\"\", work=AN(diffq(\"QR 7 and 30 dh\", \"QR 2 and 70 dh\"), \"4\", \"60\"), a=\"QR 4 and 60 dh\")",
+   "g": {
+    "intro": "In this problem there are not enough dirhams.",
+    "teach": "30 dh is less than 70 dh. Exchange QR 1 for 100 dh: QR 6 and 130 dh.",
+    "how": [
+     "30 dh is less than 70 dh.",
+     "Exchange QR 1 for 100 dh: QR 6 and 130 dh.",
+     "Riyals: 6 − 2 = 4.",
+     "Dirhams: 130 − 70 = 60."
+    ],
+    "say": "30 dirhams is less / than 70 dirhams. / I *exchange* 1 riyal / for 100 dirhams. | 6 − 2 = [4] riyals. / 130 − 70 = [60] dirhams.",
+    "tier": "Do the exchange together: QR 6 and 130 dh. Then subtract.",
+    "watch": "Writing 40 dh (70 − 30). Response: “Are there 70 dirhams to take away?”",
+    "concrete": [
+     "Make QR 7 and 30 dh with play money.",
+     "Exchange QR 1 for 100 dh: now QR 6 and 130 dh.",
+     "Take away QR 2 and 70 dh. Count what is left."
+    ],
+    "visual": [
+     "Draw a bar for the riyals and a bar for the dirhams.",
+     "Move QR 1 to the dirhams bar as 100 dh.",
+     "Cut off QR 2 and 70 dh."
+    ],
+    "words": "Not enough dirhams? Exchange QR 1 for 100 dh.",
+    "best": [
+     {
+      "k": "coins",
+      "bills": [
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1
+      ],
+      "coins": [
+       10,
+       10,
+       10
+      ]
+     },
+     {
+      "k": "barmodel",
+      "mode": "partwhole",
+      "whole": "QR 7 and 30 dh",
+      "parts": [
+       "QR 2 and 70 dh",
+       "?"
+      ],
+      "unit": "QR",
+      "answer": "QR 4 and 60 dh"
+     },
+     {
+      "k": "numberline",
+      "from": 0,
+      "to": 130,
+      "step": 10,
+      "labels": [
+       0,
+       60,
+       100,
+       130
+      ],
+      "jumps": [
+       [
+        130,
+        60,
+        "−70"
+       ]
+      ],
+      "label": "dirhams"
+     }
+    ]
+   },
+   "g3": {
+    "say": "Show me what you learned today on your own.",
+    "ask": "Are there enough dirhams to take 70 away?",
+    "right": "QR 4 and 60 dh",
+    "mistake": "Writes QR 5 and 40 dh: takes 30 from 70 and does not exchange."
+   },
+   "steps": {
+    "goal": "We find: QR 7 and 30 dh − QR 2 and 70 dh = ?",
+    "steps": [
+     "Look at the dirhams. 30 dh is not enough to take away 70 dh.",
+     "Exchange QR 1 for 100 dh: QR 6 and 130 dh.",
+     "Subtract the riyals: QR 6 − QR 2 = QR 4.",
+     "Subtract the dirhams: 130 dh − 70 dh = 60 dh.",
+     "So what is left is QR 4 and 60 dh."
+    ],
+    "why": "There were not enough dirhams. QR 1 is 100 dh, and the exchange gives more dirhams.",
+    "say": [
+     "Not enough dirhams.",
+     "Exchange QR 1 for 100 dh.",
+     "QR 4 and 60 dh."
+    ],
+    "answer": "QR 4 and 60 dh",
+    "keep": [
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "parts": [
+         [
+          7,
+          "QR 7",
+          "b"
+         ]
+        ],
+        "lab": "riyals",
+        "top": ""
+       },
+       {
+        "parts": [
+         [
+          30,
+          "30 dh",
+          "b"
+         ]
+        ],
+        "lab": "dirhams",
+        "top": ""
+       }
+      ],
+      "fit": true
+     },
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "parts": [
+         [
+          6,
+          "QR 6",
+          "b"
+         ],
+         [
+          1,
+          "QR 1",
+          "g"
+         ]
+        ],
+        "lab": "riyals",
+        "top": "QR 7"
+       },
+       {
+        "parts": [
+         [
+          100,
+          "100 dh",
+          "g"
+         ],
+         [
+          30,
+          "30 dh",
+          "b"
+         ]
+        ],
+        "lab": "dirhams",
+        "top": "130 dh"
+       }
+      ],
+      "fit": true
+     },
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "parts": [
+         [
+          2,
+          "QR 2",
+          "r"
+         ],
+         [
+          4,
+          "QR 4",
+          "y"
+         ]
+        ],
+        "lab": "riyals",
+        "top": "QR 6"
+       },
+       {
+        "parts": [
+         [
+          130,
+          "130 dh",
+          "b"
+         ]
+        ],
+        "lab": "dirhams",
+        "top": ""
+       }
+      ],
+      "fit": true
+     },
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "parts": [
+         [
+          2,
+          "QR 2",
+          "r"
+         ],
+         [
+          4,
+          "QR 4",
+          "y"
+         ]
+        ],
+        "lab": "riyals",
+        "top": "QR 6"
+       },
+       {
+        "parts": [
+         [
+          70,
+          "70 dh",
+          "r"
+         ],
+         [
+          60,
+          "60 dh",
+          "y"
+         ]
+        ],
+        "lab": "dirhams",
+        "top": "130 dh"
+       }
+      ],
+      "fit": true
+     },
+     [
+      {
+       "k": "bar",
+       "rows": [
+        {
+         "parts": [
+          [
+           2,
+           "QR 2",
+           "r"
+          ],
+          [
+           4,
+           "QR 4",
+           "y"
+          ]
+         ],
+         "lab": "riyals",
+         "top": "QR 6"
+        },
+        {
+         "parts": [
+          [
+           70,
+           "70 dh",
+           "r"
+          ],
+          [
+           60,
+           "60 dh",
+           "y"
+          ]
+         ],
+         "lab": "dirhams",
+         "top": "130 dh"
+        }
+       ],
+       "fit": true
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "QR 4 and 60 dh"
+       ]
+      }
+     ]
+    ],
+    "pic": {
+     "first": true,
+     "see": []
+    }
+   },
+   "materials": "Play money: QR 1 bills, 10 dh coins",
+   "line": "Exchanges QR 1 for 100 dh, then subtracts: QR 4 and 60 dh."
+  }
+ }
+}

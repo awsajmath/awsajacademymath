@@ -1,0 +1,162 @@
+{
+ "id": "K_Subtraction_take_away_How_many_left",
+ "module": "k_subtraction_take_away_how_many_left",
+ "gap": "We Do 4 was a 2-step story (add the 2 parts first). No I Do shows it and it is not the goal.",
+ "new": {
+  "wedo-3": {
+   "item": "dict(wide=True, prompt=\"9 cookies. Ebtisam eats 3. Write how many are left.\", svg=rowx(\"cookie\", 9, 3, s=40), work=AN(sub(), \"9\", \"3\", \"6\"), a=\"9 − 3 = 6. 6 cookies are left.\", notes=\"ASK: 'How many first? How many does Ebtisam eat? How many are left?' Write 9 − 3 = 6.\")",
+   "g": {
+    "intro": "In this problem Ebtisam eats 3 of the 9 cookies.",
+    "teach": "Start with all the cookies: 9. Take away the 3 she eats. Count the cookies left.",
+    "how": [
+     "Count all the cookies: 9.",
+     "3 are crossed out: Ebtisam eats 3.",
+     "Count the cookies left: 6.",
+     "Write 9 − 3 = 6."
+    ],
+    "say": "First there are [9]. / Ebtisam *eats* [3]. | 9 − 3 = [6]. / [6] cookies are *left*.",
+    "tier": "Smaller: 4 cookies, eat 1. How many are left?",
+    "watch": "Writing 3 (counts the crossed out cookies). Response: “She ate those. Count the ones still there.”",
+    "concrete": [
+     "Put 9 counters on a plate.",
+     "Take 3 away.",
+     "Count what is left: 6."
+    ],
+    "visual": [
+     "Draw 9 circles.",
+     "Cross out 3.",
+     "Count the rest: 6."
+    ],
+    "words": "How many first? How many does she eat? How many are left?",
+    "best": [
+     {
+      "k": "storymat",
+      "scene": "plate",
+      "item": "cookie",
+      "start": 9,
+      "change": 3,
+      "action": "leave",
+      "show": "sentence",
+      "answer": 6
+     },
+     {
+      "k": "tenframe",
+      "count": 9
+     },
+     {
+      "k": "partwhole",
+      "whole": 9,
+      "parts": [
+       3,
+       "?"
+      ],
+      "answer": 6
+     }
+    ]
+   },
+   "g3": {
+    "say": "9 cookies. Ebtisam eats 3.",
+    "ask": "How many cookies are left?",
+    "right": "9 − 3 = 6. 6 cookies are left.",
+    "mistake": "Writes 3 − 9: puts the part first."
+   },
+   "steps": {
+    "goal": "We find: how many cookies are left.",
+    "steps": [
+     "First there are 9 cookies.",
+     "Ebtisam eats 3. Cross out 3.",
+     "Count the cookies left: 1, 2, 3, 4, 5, 6.",
+     "So 9 − 3 = 6. 6 cookies are left."
+    ],
+    "why": "The crossed out cookies are gone. We count only the ones that stay.",
+    "say": [
+     "Start with 9.",
+     "Take away 3.",
+     "9 − 3 = 6."
+    ],
+    "answer": "9 − 3 = 6. 6 cookies are left.",
+    "keep": [
+     {
+      "k": "gk",
+      "p": [
+       [
+        "tf",
+        9,
+        0
+       ],
+       [
+        "eq",
+        "9",
+        38
+       ]
+      ]
+     },
+     {
+      "k": "gk",
+      "p": [
+       [
+        "tf",
+        9,
+        0,
+        {
+         "x": 3
+        }
+       ],
+       [
+        "eq",
+        "9 − 3",
+        38
+       ]
+      ]
+     },
+     {
+      "k": "gk",
+      "p": [
+       [
+        "tf",
+        9,
+        0,
+        {
+         "x": 3
+        }
+       ],
+       [
+        "eq",
+        "9 − 3 = [?]",
+        38
+       ]
+      ]
+     },
+     {
+      "k": "gk",
+      "p": [
+       [
+        "tf",
+        9,
+        0,
+        {
+         "x": 3
+        }
+       ],
+       [
+        "eq",
+        "9 − 3 = {b:6}",
+        38
+       ]
+      ]
+     }
+    ],
+    "pic": {
+     "first": true,
+     "see": []
+    }
+   },
+   "materials": "9 counters, 1 plate",
+   "show": [
+    "9",
+    "3",
+    "6"
+   ]
+  }
+ }
+}

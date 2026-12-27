@@ -1,0 +1,440 @@
+{
+ "id": "K_Count_in_10s",
+ "module": "k_count_in_10s",
+ "gap": "The goal is to count in 10s to 50 and back. The I Do and the Exit did not count back.",
+ "new": {
+  "ido-0": {
+   "item": "dict(OLD, prompt=\"Count in 10s to 50. Then count back.\", svg=__import__(\"defs._k_w09\", fromlist=[\"_w\"])._w(__import__(\"svg\").stack(beads(5, s=22, per=2), trk([10, 20, None, None, None], cell=88, h=52, fs=30), trk([50, 40, None, None, None], cell=88, h=52, fs=30), gap=14)), work=\"\", a=\"10, 20, 30, 40, 50. Back: 50, 40, 30, 20, 10.\", notes=\"Touch each block of 10 beads: 10, 20, 30, 40, 50. Then cover 1 block at a time: 50, 40, 30, 20, 10.\")",
+   "g": {
+    "intro": "In this problem we count in 10s to 50. Then we count back.",
+    "teach": "Each color block is 1 ten. On: 1 more ten. Back: 1 ten less.",
+    "how": [
+     "Touch each block: 10, 20, 30, 40, 50.",
+     "Start at 50. Cover 1 block: 40.",
+     "Cover 1 more each time: 30, 20, 10."
+    ],
+    "say": "Count in *10s*: / 10, 20, [30], [40], [50]. | Count *back*: / 50, 40, [30], [20], [10].",
+    "tier": "First task: count 3 blocks: 10, 20, 30.",
+    "watch": "Counting each bead. Response: “Each block is 10. Count the blocks.”",
+    "concrete": [
+     "Put down 5 ten rods. Count: 10, 20, 30, 40, 50.",
+     "Take 1 rod away: 40.",
+     "Take away 1 rod each time: 30, 20, 10."
+    ],
+    "visual": [
+     "Draw 5 long boxes. Write 10 in each.",
+     "Count on in 10s to 50.",
+     "Cross out 1 box at a time. Count back."
+    ],
+    "words": "I count on: 1 more ten. I count back: 1 ten less.",
+    "best": [
+     {
+      "k": "rekenrek",
+      "beads": 100,
+      "show": 50
+     },
+     {
+      "k": "countingstick",
+      "step": 10,
+      "from": 0
+     },
+     {
+      "k": "bundles",
+      "tens": 5,
+      "ones": 0
+     }
+    ]
+   },
+   "g3": {
+    "say": "Each block is 10. Count with me.",
+    "ask": "What comes next? What comes next when we go back?",
+    "right": "30, 40, 50. Back: 30, 20, 10.",
+    "mistake": "Writes 21, 22: counts in 1s, not 10s."
+   },
+   "steps": {
+    "goal": "We count in 10s to 50 and back.",
+    "steps": [
+     "Each block is 10 beads.",
+     "1 more ten each time: 10, 20, 30, 40, 50.",
+     "Now count back from 50. 1 ten less is 40.",
+     "So back is 50, 40, 30, 20, 10."
+    ],
+    "why": "Counting on adds 1 ten. Counting back takes away 1 ten.",
+    "say": [
+     "10, 20, 30, 40, 50.",
+     "50, 40, 30, 20, 10."
+    ],
+    "answer": "10, 20, 30, 40, 50. Back: 50, 40, 30, 20, 10.",
+    "pic": {
+     "first": true,
+     "see": []
+    },
+    "keep": [
+     {
+      "k": "own",
+      "marks": [
+       [
+        "ring",
+        4,
+        0,
+        226,
+        30
+       ],
+       [
+        "ring",
+        228,
+        0,
+        226,
+        30
+       ]
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "t",
+        224,
+        142,
+        "30",
+        "b",
+        30
+       ],
+       [
+        "t",
+        312,
+        142,
+        "40",
+        "b",
+        30
+       ],
+       [
+        "t",
+        400,
+        142,
+        "50",
+        "b",
+        30
+       ]
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "t",
+        224,
+        142,
+        "30",
+        "b",
+        30
+       ],
+       [
+        "t",
+        312,
+        142,
+        "40",
+        "b",
+        30
+       ],
+       [
+        "t",
+        400,
+        142,
+        "50",
+        "b",
+        30
+       ],
+       [
+        "arrow",
+        80,
+        250,
+        136,
+        250,
+        "r"
+       ]
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "t",
+        224,
+        142,
+        "30",
+        "b",
+        30
+       ],
+       [
+        "t",
+        312,
+        142,
+        "40",
+        "b",
+        30
+       ],
+       [
+        "t",
+        400,
+        142,
+        "50",
+        "b",
+        30
+       ],
+       [
+        "t",
+        224,
+        216,
+        "30",
+        "b",
+        30
+       ],
+       [
+        "t",
+        312,
+        216,
+        "20",
+        "b",
+        30
+       ],
+       [
+        "t",
+        400,
+        216,
+        "10",
+        "b",
+        30
+       ]
+      ]
+     }
+    ]
+   },
+   "materials": "5 ten rods or a bead string",
+   "show": [
+    "30",
+    "40",
+    "50",
+    "30",
+    "20",
+    "10"
+   ]
+  },
+  "exit-0": {
+   "item": "dict(wide=True, prompt=\"Count in 10s. Then count back in 10s.\", svg=__import__(\"defs._k_w09\", fromlist=[\"_w\"])._w(__import__(\"svg\").stack(trk([10, None, 30, None, 50], cell=70, h=60, fs=30), trk([50, None, None, 20, 10], cell=70, h=60, fs=30), gap=26)), work=\"\", a=\"20, 40 · 40, 30\")",
+   "g": {
+    "intro": "In this problem we count in 10s to 50. Then we count back.",
+    "teach": "On: 1 more ten each time. Back: 1 ten less each time.",
+    "how": [
+     "Read the top track: 10, 20, 30, 40, 50.",
+     "Write 20 and 40.",
+     "Read the next track back: 50, 40, 30, 20, 10.",
+     "Write 40 and 30."
+    ],
+    "say": "Count in *10s*: / 10, [20], 30, [40], 50. | Count *back*: / 50, [40], [30], 20, 10.",
+    "tier": "First task: say 10, 20, 30, 40, 50 with ten rods.",
+    "watch": "Writing 11 after 10. Response: “We count in 10s. Add 1 ten.”",
+    "concrete": [
+     "Put down ten rods: 10, 20, 30, 40, 50.",
+     "Take 1 rod away each time.",
+     "Say 50, 40, 30, 20, 10."
+    ],
+    "visual": [
+     "Draw 5 boxes. Write 10 to 50.",
+     "Draw jumps on: 10 more.",
+     "Draw jumps back: 10 less."
+    ],
+    "words": "What is 1 more ten? What is 1 ten less?",
+    "best": [
+     {
+      "k": "countingstick",
+      "step": 10,
+      "from": 0,
+      "ask": [
+       2,
+       4
+      ]
+     },
+     {
+      "k": "numberline",
+      "from": 0,
+      "to": 50,
+      "step": 10,
+      "labels": "all",
+      "jumps": [
+       [
+        10,
+        20,
+        "+10"
+       ],
+       [
+        20,
+        30,
+        "+10"
+       ],
+       [
+        30,
+        40,
+        "+10"
+       ],
+       [
+        40,
+        50,
+        "+10"
+       ]
+      ]
+     },
+     {
+      "k": "hundred",
+      "window": [
+       1,
+       50
+      ],
+      "shade": [
+       10,
+       20,
+       30,
+       40,
+       50
+      ]
+     }
+    ]
+   },
+   "g3": {
+    "say": "Show me what you learned today.",
+    "ask": "What numbers are missing on each track?",
+    "right": "20, 40 and 40, 30",
+    "mistake": "Writes 11 after 10: counts in 1s, not 10s."
+   },
+   "steps": {
+    "goal": "We find: the missing numbers, on and back.",
+    "steps": [
+     "Top track: 1 more ten each time.",
+     "10, 20, 30, 40, 50. Write 20 and 40.",
+     "Next track: 1 ten less each time.",
+     "So 50, 40, 30, 20, 10. Write 40 and 30."
+    ],
+    "why": "On is 1 more ten. Back is 1 ten less.",
+    "say": [
+     "10, 20, 30, 40, 50.",
+     "50, 40, 30, 20, 10."
+    ],
+    "answer": "Top: 20 and 40. Back: 40 and 30.",
+    "pic": {
+     "first": true,
+     "see": []
+    },
+    "keep": [
+     {
+      "k": "gk",
+      "p": [
+       [
+        "trk",
+        [
+         "10",
+         "?",
+         "30",
+         "?",
+         "50"
+        ],
+        {
+         "now": 0,
+         "per": 5
+        }
+       ],
+       [
+        "eq",
+        "1 more ten",
+        34
+       ]
+      ]
+     },
+     {
+      "k": "gk",
+      "p": [
+       [
+        "trk",
+        [
+         "10",
+         "20",
+         "30",
+         "40",
+         "50"
+        ],
+        {
+         "now": 4,
+         "per": 5
+        }
+       ]
+      ]
+     },
+     {
+      "k": "gk",
+      "p": [
+       [
+        "trk",
+        [
+         "50",
+         "?",
+         "?",
+         "20",
+         "10"
+        ],
+        {
+         "now": 0,
+         "per": 5
+        }
+       ],
+       [
+        "eq",
+        "1 ten less",
+        34
+       ]
+      ]
+     },
+     {
+      "k": "gk",
+      "p": [
+       [
+        "trk",
+        [
+         "10",
+         "20",
+         "30",
+         "40",
+         "50"
+        ],
+        {
+         "now": 4,
+         "per": 5
+        }
+       ],
+       [
+        "trk",
+        [
+         "50",
+         "40",
+         "30",
+         "20",
+         "10"
+        ],
+        {
+         "now": 4,
+         "per": 5
+        }
+       ]
+      ]
+     }
+    ]
+   },
+   "line": "Counts in 10s to 50 and back: 20, 40 and 40, 30.",
+   "materials": "5 ten rods",
+   "show": [
+    "20",
+    "40",
+    "40",
+    "30"
+   ]
+  }
+ }
+}

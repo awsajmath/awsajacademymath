@@ -1,0 +1,299 @@
+{
+ "id": "K_Understand_10",
+ "module": "k_understand_10",
+ "gap": "The Exit was yes or no only. The goal is to show 10 and to say 10 ones make 1 ten, and no I Do showed that.",
+ "swap": [
+  [
+   "ido-1",
+   "wedo-4"
+  ],
+  [
+   "ido-2",
+   "youdo-7"
+  ]
+ ],
+ "new": {
+  "exit-0": {
+   "item": "dict(wide=True, prompt=\"Draw counters to fill the ten frame.\", svg=tf1(2, cell=60, empty_write=True), work=AN(fr(\"{B} ones make 1 ten.\"), \"10\"), a=\"8 more counters. 10 ones make 1 ten.\")",
+   "g": {
+    "intro": "In this problem we show 10. Then we say how many ones are in 1 ten.",
+    "teach": "A full ten frame is 10. Each counter is 1 one. 10 ones make 1 ten.",
+    "how": [
+     "2 counters are on the frame.",
+     "Draw 1 counter in each empty box.",
+     "Count all: 10.",
+     "Write 10: 10 ones make 1 ten."
+    ],
+    "say": "The frame is *full*. | [10] ones / make 1 *ten*.",
+    "tier": "Start with a frame that needs 1 more counter.",
+    "watch": "Writing 1. Response: “That is how many tens. Count the ones.”",
+    "concrete": [
+     "Put 2 cubes on a ten frame. Fill the empty boxes.",
+     "Count all the cubes: 10.",
+     "Snap them in 1 stick: 1 ten."
+    ],
+    "visual": [
+     "Draw a counter in each empty box.",
+     "Count: 1 to 10.",
+     "Write 10."
+    ],
+    "words": "Is the frame full? How many ones make 1 ten?",
+    "best": [
+     {
+      "k": "tenframe",
+      "count": 2,
+      "frames": 1
+     },
+     {
+      "k": "bundles",
+      "tens": 1,
+      "ones": 0
+     },
+     {
+      "k": "rod",
+      "n": 1
+     }
+    ]
+   },
+   "g3": {
+    "say": "Show me what you learned today.",
+    "ask": "Is the frame full? How many ones make 1 ten?",
+    "right": "8 more counters are drawn. 10 ones make 1 ten.",
+    "mistake": "Writes 1: tells how many tens, not how many ones."
+   },
+   "steps": {
+    "goal": "We find: a full ten frame, and how many ones are in 1 ten.",
+    "steps": [
+     "There are 2 counters. The other boxes are empty.",
+     "Draw 1 counter in each empty box.",
+     "The frame is full. It shows 10.",
+     "So 10 ones make 1 ten."
+    ],
+    "why": "A full ten frame is 10 ones. 10 ones are 1 ten.",
+    "say": [
+     "The frame is full.",
+     "10 ones make 1 ten."
+    ],
+    "answer": "8 more counters fill the frame. 10 ones make 1 ten.",
+    "keep": [
+     {
+      "k": "own",
+      "marks": []
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "paint",
+        "M132,34 a22,22 0 1 0 44,0 a22,22 0 1 0 -44,0 Z",
+        "y"
+       ],
+       [
+        "paint",
+        "M192,34 a22,22 0 1 0 44,0 a22,22 0 1 0 -44,0 Z",
+        "y"
+       ],
+       [
+        "paint",
+        "M252,34 a22,22 0 1 0 44,0 a22,22 0 1 0 -44,0 Z",
+        "y"
+       ],
+       [
+        "paint",
+        "M12,94 a22,22 0 1 0 44,0 a22,22 0 1 0 -44,0 Z",
+        "y"
+       ],
+       [
+        "paint",
+        "M72,94 a22,22 0 1 0 44,0 a22,22 0 1 0 -44,0 Z",
+        "y"
+       ],
+       [
+        "paint",
+        "M132,94 a22,22 0 1 0 44,0 a22,22 0 1 0 -44,0 Z",
+        "y"
+       ],
+       [
+        "paint",
+        "M192,94 a22,22 0 1 0 44,0 a22,22 0 1 0 -44,0 Z",
+        "y"
+       ],
+       [
+        "paint",
+        "M252,94 a22,22 0 1 0 44,0 a22,22 0 1 0 -44,0 Z",
+        "y"
+       ]
+      ]
+     },
+     [
+      {
+       "k": "own",
+       "marks": [
+        [
+         "paint",
+         "M132,34 a22,22 0 1 0 44,0 a22,22 0 1 0 -44,0 Z",
+         "y"
+        ],
+        [
+         "paint",
+         "M192,34 a22,22 0 1 0 44,0 a22,22 0 1 0 -44,0 Z",
+         "y"
+        ],
+        [
+         "paint",
+         "M252,34 a22,22 0 1 0 44,0 a22,22 0 1 0 -44,0 Z",
+         "y"
+        ],
+        [
+         "paint",
+         "M12,94 a22,22 0 1 0 44,0 a22,22 0 1 0 -44,0 Z",
+         "y"
+        ],
+        [
+         "paint",
+         "M72,94 a22,22 0 1 0 44,0 a22,22 0 1 0 -44,0 Z",
+         "y"
+        ],
+        [
+         "paint",
+         "M132,94 a22,22 0 1 0 44,0 a22,22 0 1 0 -44,0 Z",
+         "y"
+        ],
+        [
+         "paint",
+         "M192,94 a22,22 0 1 0 44,0 a22,22 0 1 0 -44,0 Z",
+         "y"
+        ],
+        [
+         "paint",
+         "M252,94 a22,22 0 1 0 44,0 a22,22 0 1 0 -44,0 Z",
+         "y"
+        ]
+       ],
+       "h": 170
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "eq",
+         "10",
+         38
+        ]
+       ]
+      }
+     ],
+     [
+      {
+       "k": "own",
+       "marks": [
+        [
+         "paint",
+         "M132,34 a22,22 0 1 0 44,0 a22,22 0 1 0 -44,0 Z",
+         "y"
+        ],
+        [
+         "paint",
+         "M192,34 a22,22 0 1 0 44,0 a22,22 0 1 0 -44,0 Z",
+         "y"
+        ],
+        [
+         "paint",
+         "M252,34 a22,22 0 1 0 44,0 a22,22 0 1 0 -44,0 Z",
+         "y"
+        ],
+        [
+         "paint",
+         "M12,94 a22,22 0 1 0 44,0 a22,22 0 1 0 -44,0 Z",
+         "y"
+        ],
+        [
+         "paint",
+         "M72,94 a22,22 0 1 0 44,0 a22,22 0 1 0 -44,0 Z",
+         "y"
+        ],
+        [
+         "paint",
+         "M132,94 a22,22 0 1 0 44,0 a22,22 0 1 0 -44,0 Z",
+         "y"
+        ],
+        [
+         "paint",
+         "M192,94 a22,22 0 1 0 44,0 a22,22 0 1 0 -44,0 Z",
+         "y"
+        ],
+        [
+         "paint",
+         "M252,94 a22,22 0 1 0 44,0 a22,22 0 1 0 -44,0 Z",
+         "y"
+        ]
+       ],
+       "h": 140
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "eq",
+         "{b:10} ones make 1 ten",
+         38
+        ]
+       ]
+      }
+     ]
+    ],
+    "pic": {
+     "first": true,
+     "see": []
+    }
+   },
+   "line": "Fills the frame to show 10 and writes that 10 ones make 1 ten.",
+   "materials": "1 ten frame, 10 counters",
+   "show": [
+    "10"
+   ],
+   "draw": [
+    [
+     "paint",
+     "M132,34 a22,22 0 1 0 44,0 a22,22 0 1 0 -44,0 Z",
+     "y"
+    ],
+    [
+     "paint",
+     "M192,34 a22,22 0 1 0 44,0 a22,22 0 1 0 -44,0 Z",
+     "y"
+    ],
+    [
+     "paint",
+     "M252,34 a22,22 0 1 0 44,0 a22,22 0 1 0 -44,0 Z",
+     "y"
+    ],
+    [
+     "paint",
+     "M12,94 a22,22 0 1 0 44,0 a22,22 0 1 0 -44,0 Z",
+     "y"
+    ],
+    [
+     "paint",
+     "M72,94 a22,22 0 1 0 44,0 a22,22 0 1 0 -44,0 Z",
+     "y"
+    ],
+    [
+     "paint",
+     "M132,94 a22,22 0 1 0 44,0 a22,22 0 1 0 -44,0 Z",
+     "y"
+    ],
+    [
+     "paint",
+     "M192,94 a22,22 0 1 0 44,0 a22,22 0 1 0 -44,0 Z",
+     "y"
+    ],
+    [
+     "paint",
+     "M252,94 a22,22 0 1 0 44,0 a22,22 0 1 0 -44,0 Z",
+     "y"
+    ]
+   ]
+  }
+ }
+}
