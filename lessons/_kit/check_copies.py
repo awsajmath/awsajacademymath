@@ -266,7 +266,7 @@ def printed(a):
     if not os.path.exists(pdf): return [(slug, name, 'pdf', 'this page has no PDF', '', '')]
     tidy = lambda x: re.sub('[\u00ad\u200b\u2009\u202f]', '', x).lower()
     words = lambda x: tidy(H.unescape(re.sub(r'</?[a-zA-Z!][^>]*>', '\n', x)))
-    page = words(re.sub(r'(?s)<text\b[^>]*rotate\([^>]*>.*?</text>', ' ', h))                         # turned numbers (protractors) come out of a PDF in pieces
+    page = words(re.sub(r'(?s)<defs\b.*?</defs>|<text\b[^>]*rotate\([^>]*>.*?</text>', ' ', h))      # hidden answer marks; and turned numbers (protractors), which come out of a PDF in pieces
     paper = tidy(subprocess.run(['pdftotext', '-layout', pdf, '-'], capture_output=True, text=True, check=True).stdout)
     joined, whole = re.sub(r'\s+', '', paper), re.sub(r'\s+', '', words(h))
     gone = [w for w in sorted(set(re.findall(r'[a-z]{3,}|\d+', page))) if w not in joined]

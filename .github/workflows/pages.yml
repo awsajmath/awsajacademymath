@@ -60,13 +60,12 @@ jobs:
           npm install --silent --no-save --prefix "$RUNNER_TEMP/pw" playwright@1
           "$RUNNER_TEMP/pw/node_modules/.bin/playwright" install --with-deps --only-shell chromium
           node lessons/_kit/tool_check.js --publish
-      # The copy check (Tim, 26 Dec 2026): every copy of a problem (sheet, key, Steps, Guide, test help, tools) matches its slide.
-      # It only reports for now. When it says 0 on main, take out continue-on-error: then a copy that differs stops the publish.
-      - name: Copy check (report only)
-        continue-on-error: true
+      # The copy check (Tim, 26 and 27 Dec 2026): every copy of a problem (sheet, key, Steps, Guide, test help, tools) matches its
+      # slide. A copy that differs stops the publish: the rows say which. Mend the copy, or if it is only other wording, use --read.
+      - name: Copy check
         run: |
-          python3 lessons/_kit/check_copies.py --check > copies.txt || echo "::warning::$(tail -1 copies.txt)"
-          tail -1 copies.txt >> "$GITHUB_STEP_SUMMARY"; cat copies.txt; rm copies.txt
+          if python3 lessons/_kit/check_copies.py --check > copies.txt; then ok=0; else ok=1; echo "::error::$(tail -1 copies.txt)"; fi
+          tail -1 copies.txt >> "$GITHUB_STEP_SUMMARY"; cat copies.txt; rm copies.txt; exit $ok
       - name: Copy the published files and pack the lesson data
         run: python3 lessons/_kit/publish.py --stage _site --compress
       # the player's scripts without comments and spare spaces: a lesson opens about 2 seconds sooner on slow internet and the
