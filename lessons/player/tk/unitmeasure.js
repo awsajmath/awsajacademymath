@@ -324,7 +324,9 @@
   }
   // a balance: the heavier side goes down (tip 0: level, 1: the second thing is down)
   function drawBal(Z) {
-    const [p, q] = Z.it, d = Z.tip ? 46 : 0, side = (x, y, z, r, i) => `<g data-side="${i}"><line x1="${x}" y1="${y}" x2="${x - 74}" y2="${y + 92}" stroke="${INK}" stroke-width="3"/><line x1="${x}" y1="${y}" x2="${x + 74}" y2="${y + 92}" stroke="${INK}" stroke-width="3"/><rect x="${x - r[0] / 2}" y="${y + 90 - r[1]}" width="${r[0]}" height="${r[1]}" rx="8" fill="${z.c}" stroke="${Z.tip && i ? BL : INK}" stroke-width="${Z.tip && i ? 7 : 3}"/><path d="M${x - 86} ${y + 92}H${x + 86}Q${x} ${y + 128} ${x - 86} ${y + 92}Z" fill="#dfe6ee" stroke="${INK}" stroke-width="4"/>${tx(cap(z.n), x, y + 142, fit(z.n, 220, 28), Z.tip && i ? BL : INK)}</g>`;
+    // the slide's own two things on its scale: the lower one is the heavy one
+    let M = []; try { const S = window.AwsajSlide, L = S.read().S.map(v => S.pieces(v).filter(g => g.n && g.n !== 'gray' && g.E.length < 90)).filter(L => L.length === 2); if (L.length === 1) { const [a, b] = L[0].sort((x, y) => x.b - y.b); if (b.b - a.b > Math.max(a.w, a.h, b.w, b.h) * .08) M = [a, b]; } } catch (e) { M = []; }
+    const [p, q] = Z.it, d = Z.tip ? 46 : 0, own = (x, y, i) => { const m = M[i]; if (!m) return ''; const k = Math.min(86 / Math.max(M[0].h, M[1].h), 120 / Math.max(M[0].w, M[1].w)), w = m.w * k, h = m.h * k; return window.AwsajSlide.cut(m, x - w / 2, y + 91 - h, w, h); }, side = (x, y, z, r, i) => `<g data-side="${i}"><line x1="${x}" y1="${y}" x2="${x - 74}" y2="${y + 92}" stroke="${INK}" stroke-width="3"/><line x1="${x}" y1="${y}" x2="${x + 74}" y2="${y + 92}" stroke="${INK}" stroke-width="3"/>${own(x, y, i) || `<rect x="${x - r[0] / 2}" y="${y + 90 - r[1]}" width="${r[0]}" height="${r[1]}" rx="8" fill="${z.c}" stroke="${Z.tip && i ? BL : INK}" stroke-width="${Z.tip && i ? 7 : 3}"/>`}<path d="M${x - 86} ${y + 92}H${x + 86}Q${x} ${y + 128} ${x - 86} ${y + 92}Z" fill="#dfe6ee" stroke="${INK}" stroke-width="4"/>${tx(cap(z.n), x, y + 142, fit(z.n, 220, 28), Z.tip && i ? BL : INK)}</g>`;
     return `<path d="M300 66V270M230 274H370" stroke="${INK}" stroke-width="9" stroke-linecap="round"/><line data-beam="1" x1="130" y1="${66 - d}" x2="470" y2="${66 + d}" stroke="${INK}" stroke-width="10" stroke-linecap="round"/><circle cx="300" cy="66" r="11" fill="#fff" stroke="${INK}" stroke-width="5"/>` + side(130, 66 - d, p, [76, 66], 0) + side(470, 66 + d, q, [38, 34], 1);
   }
   // two things, and the word that fits each one
@@ -392,6 +394,11 @@
     const I = ctx.s.it, L = I.map(x => x.len); let M = null; try { M = S.match(L, I.map(x => x.name)); if (!M && I.length === 2 && /^(my|new|your) /i.test(I[1].name)) M = S.match(L.slice(0, 1), []); } catch (e) { M = null; }
     if (k) { ctx._umk = k; ctx._umm = M || []; } return M || [];
   }
+  // the things that only the steps name (A and B): by name, when their lengths fit the slide's things
+  function named(ctx) {
+    const p = ctx._ump, S = window.AwsajSlide; if (!p || !p.steps || !S || !S.match) return null; if (ctx._umn && ctx._umn.p === p) return ctx._umn.O; let O = null; const V = {}, Q = p.steps.flatMap(x => (x.D && x.D.it) || []), more = Q.some(q => q.i >= ctx.s.it.length); Q.forEach(q => { if ((q.i == null || more) && !q.pcs && q.v > 0) V[q.n] = q.v; });
+    const N = Object.keys(V); if (N.length > 1) try { const M = S.match(N.map(n => V[n]), N, true); if (M && M.every(m => m.n)) { O = {}; N.forEach((n, i) => { O[n] = M[i]; }); } } catch (e) { O = null; } ctx._umn = { p, O }; return O;
+  }
   // two things and the string between them
   function stringOf(ctx, j) {
     if (ctx._umj && ctx._umj.j === ctx.dplan) return ctx._umj; const O = {}, X = [[j.L[0][0], j.L[0][1]], ['string', j.s], [j.L[1][0], j.L[1][1]]]; try { const M = window.AwsajSlide.match(X.map(x => x[1]), []); if (M && M.every(m => m.n)) X.forEach((x, i) => { O[x[0]] = M[i]; }); } catch (e) { /* its own colors */ }
@@ -401,7 +408,7 @@
     if (Z.sp || Z.bl) { MS = []; if (Z.sp && Z.sp.every(r => r.thing) && window.AwsajSlide && window.AwsajSlide.match) try { MS = window.AwsajSlide.match(Z.sp.map(r => r.len), []) || []; } catch (e) { MS = []; } const [g0, H0] = Z.sp ? drawSp(Z) : drawBl(Z), svg0 = `<svg viewBox="0 0 600 ${H0}" xmlns="${NS}" role="img" aria-label="Measure">${g0}</svg>`; if (ctx._anim || ctx._dmp !== svg0 || !ctx.svg || !ctx.svg() || !ctx.svg().hasAttribute('data-dmp')) { ctx.v.box.innerHTML = svg0.replace('<svg ', '<svg data-dmp="1" '); ctx._dmp = svg0; } return size(ctx, 600, H0); }
     // the cubes that measure have the color of the slide's cubes
     if ((Z.un === 'cube' || Z.un === 'cm' || !Z.un) && !Z.uc && window.AwsajSlide && window.AwsajSlide.read) { const R = window.AwsajSlide.read(), q = R && R.cube; if (q && q.length === 1 && q[0].k > 1) Z = Object.assign({}, Z, { uc: [window.AwsajSlide.tint(q[0].c, .55), window.AwsajSlide.tint(q[0].c, .7)] }); }
-    const jS = (ctx.s.job || {}).t === 'string' && !Z.wt ? stringOf(ctx, ctx.s.job) : null, MN = Z.wt ? [] : mine(ctx), lone1 = MN.length < ctx.s.it.length && MN[0], T = Z.it.map(q => { const m = jS && jS[q.n] || q.i != null && !q.pcs && MN[q.i]; return m && m.n ? Object.assign({}, q, { c: m.c, m }) : lone1 && q.i === 1 && window.AwsajSlide.name(q.c) === lone1.n ? Object.assign({}, q, { c: lone1.n === 'blue' ? '#f59e42' : '#3b7dd8' }) : q; }), n = T.length, mx = Math.max(...T.map(x => x.v), 1); let g = '', HH;
+    const jS = (ctx.s.job || {}).t === 'string' && !Z.wt ? stringOf(ctx, ctx.s.job) : null, MN = Z.wt ? [] : mine(ctx), JN = Z.wt || jS ? null : named(ctx), lone1 = MN.length < ctx.s.it.length && MN[0], T = Z.it.map(q => { const m = jS && jS[q.n] || JN && JN[q.n] || q.i != null && !q.pcs && MN[q.i]; return m && m.n ? Object.assign({}, q, { c: m.c, m }) : lone1 && q.i === 1 && window.AwsajSlide.name(q.c) === lone1.n ? Object.assign({}, q, { c: lone1.n === 'blue' ? '#f59e42' : '#3b7dd8' }) : q; }), n = T.length, mx = Math.max(...T.map(x => x.v), 1); let g = '', HH;
     if (!Z.h) {
       const X0 = Z.un === 'cup' ? 140 : 24, off = Z.off || [], xo = Math.max(0, ...off.map(v => v / 40)), u = Math.min(72, (576 - X0) / Math.max(mx + xo, 4), Z.num ? 505 / mx : 99), nmH = T.some(x => x.n.length > 1) ? 34 : 4, bh = Z.nb ? 0 : n > 4 ? 26 : n > 3 && Z.cu ? 30 : n > 2 ? 44 : 60, ch = Z.cu ? Math.max(38, Math.min(u, 54)) : 0, row = nmH + bh + (Z.cu ? ch + 4 : 0) + (n > 4 ? 0 : n > 2 ? 8 : 16) + (Z.un === 'cup' && n < 3 ? 20 : 0), y0 = 6; HH = y0 + n * row + (Z.big ? Math.min(2 * u, 70) + 6 : 0) + (Z.mix ? 64 : 0) + (Z.dot && !Z.cu ? 20 : 0);
       if (Z.ga) g += `<line data-ga="1" x1="${X0}" y1="2" x2="${X0}" y2="${Math.max(HH, 150)}" stroke="#d4a514" stroke-width="6"/>`;
@@ -482,7 +489,7 @@
   function demo(ctx, Pb) {
     if (!ctx.start || !SM) return null; const s = JSON.parse(ctx.start); let p = null; try { const I0 = SM.info(Pb); if (s.q) Object.assign(I0, { text: s.q, low: SM.lower(s.q) }); p = s.job ? jobOf(s, I0) : planOf(s, I0); } catch (e) { p = null; if (window.__jobErr) window.__jobErr(e); }
     if (p) p.steps = p.steps.filter(Boolean);
-    const Y = window.AwsajTry, pl = p && SM.demo(ctx, { kind: p.kind, eq: p.eq, steps: p.steps.map(x => ({ say: x.say, run: S => { S.dm = x.D; }, mo: moveDm(x.D) })) });
+    ctx._ump = p || null; const Y = window.AwsajTry, pl = p && SM.demo(ctx, { kind: p.kind, eq: p.eq, steps: p.steps.map(x => ({ say: x.say, run: S => { S.dm = x.D; }, mo: moveDm(x.D) })) });
     return pl && Y ? Y.on(ctx, pl, p, tryOf(p, Y), { names: ((p.steps[0].D || {}).it || []).map(x => x.n) }) : pl;
   }
   const def = {

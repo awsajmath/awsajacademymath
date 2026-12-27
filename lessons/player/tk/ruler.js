@@ -197,7 +197,7 @@
   // the slide's own things for this problem's things (tk/slidecolors.js), by their place in the list; {} = none
   function own(ctx) {
     const S = window.AwsajSlide, L = ctx._slobj; if (!S || !S.match || !L || !L.length) return {}; if (ctx._sld) return ctx._sld; const O = {};
-    try { const X = L.slice().sort((a, b) => a.i - b.i), M = S.match(X.map(x => x.v), [], X.length > 1); if (M && M.every(m => m.n)) X.forEach((x, k) => { O[x.i] = M[k]; }); } catch (e) { /* its own colors */ }
+    try { const X = L.slice().sort((a, b) => a.i - b.i), T0 = X[0].a, two = X.length === 1 && T0 > 0 ? S.match([1, 2], []) : null, M = two && Math.abs(two[0].x - two[1].x) > 8 ? [two[0].x > two[1].x ? two[0] : two[1]] : S.match(X.map(x => x.v), [], X.length > 1); if (M && M.every(m => m.n)) X.forEach((x, k) => { O[x.i] = M[k]; }); } catch (e) { /* its own colors */ }
     return ctx._sld = O;
   }
   let OW = {};
@@ -600,7 +600,7 @@
   function demo(ctx, Pb) {
     if (!ctx.start || !SM) return null; const s = JSON.parse(ctx.start); let p = null; try { const I = SM.info(Pb); p = s.job ? jobOf(s.job, I) : planOf(s, s.q ? Object.assign(I, { text: s.q, low: SM.lower(s.q) }) : I); } catch (e) { p = null; if (window.__jobErr) window.__jobErr(e); }
     if (p) p.steps = p.steps.filter(Boolean);
-    ctx._sld = null; ctx._slobj = p ? p.steps.map(x => (x.D.jt === 'bars' && x.D.rows ? x.D.rows.map(r => ({ i: r.i, v: r.v })) : (x.D.objs || []).filter(q => q.row !== 0 && !q.cut).map((q, i) => ({ i, v: q.b - q.a })))).sort((a, b) => b.length - a.length)[0] : null;
+    ctx._sld = null; ctx._slobj = p ? p.steps.map(x => (x.D.jt === 'bars' && x.D.rows ? x.D.rows.map(r => ({ i: r.i, v: r.v })) : (x.D.objs || []).filter(q => q.row !== 0 && !q.cut).map((q, i) => ({ i, v: q.b - q.a, a: q.a })))).sort((a, b) => b.length - a.length)[0] : null;
     const Y = window.AwsajTry, pl = p && SM.demo(ctx, { kind: p.kind, eq: p.eq, steps: p.steps.map((x, i) => ({ say: x.say, run: S => { S.dm = x.D; }, mo: x.D.jt ? moveJob(x.D) : moveDm(x.D, i ? p.steps[i - 1].D : null) })) });
     return pl && Y ? Y.on(ctx, pl, p, tryOf(p, Y)) : pl;
   }

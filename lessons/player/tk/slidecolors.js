@@ -66,7 +66,8 @@
     const V = svg.getBoundingClientRect(), A = V.width * V.height, VM = Math.max(V.width, V.height), near = Math.max(1.5, VM * .011); if (!A) return []; const L = [];
     svg.querySelectorAll(SHAPES + ',polyline').forEach(e => {
       if (e.closest('defs, clipPath, mask, pattern, symbol, marker')) return; const st = getComputedStyle(e), o = e.closest('[opacity]'); if (st.display === 'none' || o && +o.getAttribute('opacity') < .3) return;
-      const f = e.tagName === 'line' ? '' : solid(e), k = hex(st.stroke), z = k ? parseFloat(st.strokeWidth) * (e.getScreenCTM() || { a: 1 }).a : 0; if (!f && !k || !f && st.strokeDasharray !== 'none' || k && st.strokeDasharray !== 'none' && !name(f)) return;
+      const f = e.tagName === 'line' ? '' : solid(e), k = hex(st.stroke), z = k ? parseFloat(st.strokeWidth) * (e.getScreenCTM() || { a: 1 }).a : 0; const beads = !f && z >= 4 && st.strokeLinecap === 'round' && name(k);      // (a thick line of colored dots is a thing, a thin dashed one is a guide)
+      if (!f && !k || !f && st.strokeDasharray !== 'none' && !beads || k && st.strokeDasharray !== 'none' && !name(f) && !beads) return;
       const q = e.getBoundingClientRect(), p = z / 2, t = { e, f, k, z, n: name(f) || (!f && z >= 3 ? name(k) : ''), x: q.left - p, y: q.top - p, r: q.right + p, b: q.bottom + p }; t.w = t.r - t.x; t.h = t.b - t.y; if (t.w * t.h > A * .6 && !t.n) return;
       t.paper = !f || light(f) > .93; t.thin = Math.min(t.w, t.h) < VM * (/^(line|rect)$/.test(e.tagName) ? .035 : .015) && Math.max(t.w, t.h) > Math.min(t.w, t.h) * 5; t.frame = !t.n && t.paper && e.tagName === 'rect'; L.push(t);
     });
@@ -98,7 +99,8 @@
     const Z = G.map(g => Object.assign({}, g, { k: side ? g.h : g.w })).sort((a, b) => row ? a.x - b.x : a.y - b.y); Z.stand = side; return S.lg[n] = Z;
   }
   // a picture graph of plain circles on the slide: { c: their one color or '' }, else null
-  function circles() { const S = read(); if (!S || S.S.reduce((a, s) => a + s.querySelectorAll('circle').length, 0) < 3 || things().length) return null; return { c: S.disc.length === 1 && S.disc[0].k > 1 ? S.disc[0].c : '' }; }
+  function circles() { const S = read(); if (!S) return null; const n = S.S.reduce((a, s) => a + s.querySelectorAll('circle').length, 0), key = n === 1 && /\bcircles?\b/i.test(S.el.textContent || '') && /\bkey\b/i.test(S.el.textContent || '');      // (only the key has a circle: the children draw the graph)
+    if (n < 3 && !key || things().length) return null; return { c: S.disc.length === 1 && (key || S.disc[0].k > 1) ? S.disc[0].c : '' }; }
   // one of them as a drawing: its own shapes in its own colors, w wide and h high (it may be pulled a little to fit)
   function cut(g, x, y, w, h, keep) {
     if (g.E.length > 160) return ''; if (g.svg == null) { const N = v => Math.round(v * 100) / 100; g.svg = g.E.map(e => { const st = getComputedStyle(e), m = e.getScreenCTM(), k = e.cloneNode(false); if (!m) return ''; [...k.attributes].forEach(a => { if (!/^(x|y|x1|y1|x2|y2|cx|cy|r|rx|ry|width|height|d|points)$/.test(a.name)) k.removeAttribute(a.name); });
@@ -246,5 +248,5 @@
     // a white number on a color that is now light is hard to read
     if (lit.length) { const B = E.filter(q => q[1] && !/^(text|tspan)$/.test(q[0].tagName)).map(q => [q[0], q[0].getBoundingClientRect()]); v.querySelectorAll('text').forEach(t => { if (hex(getComputedStyle(t).fill) !== '#ffffff') return; const b = t.getBoundingClientRect(), x = b.left + b.width / 2, y = b.top + b.height / 2; const on = B.filter(([, q]) => x > q.left && x < q.right && y > q.top && y < q.bottom).pop(); if (on && lit.includes(on[0])) { t.style.fill = INK; t.style.stroke = 'none'; } }); }
   }
-  window.AwsajSlide = { art, has, things, oneKind, main, icons, colorOf, name, read, learn, paint, words, PAINT, flat, barsOf: bars, tint, dark, circles, pieces, longs: n => { const S = read(); return S ? longs(S, n) : []; }, match, cut };
+  window.AwsajSlide = { art, has, things, oneKind, main, icons, colorOf, name, read, learn, paint, words, PAINT, flat, barsOf: bars, tint, dark, light, solid, circles, pieces, longs: n => { const S = read(); return S ? longs(S, n) : []; }, match, cut };
 })();
