@@ -166,10 +166,10 @@
   {
    "n": 19,
    "say": "Mark your own work with a colored pen.",
-   "ask": "How many halves make 1 apple?",
+   "ask": "Problem 1: What comes after 2 thirds?",
    "look_for": {
     "right": "1: 0/3 , 1/3 , 2/3 , 3/3 · 2: 3/4 (3 parts colored) · 3: 4/5 · 4: 1/3 and 2/3 · 5: 2/5, then 3/5. Check: both have 5 under the line. The top is 1 more.",
-    "mistake": "Says 8 apples, counting halves as wholes."
+    "mistake": "Problem 1: Writes 3/4 after 2/3, changing the bottom number."
    }
   },
   {

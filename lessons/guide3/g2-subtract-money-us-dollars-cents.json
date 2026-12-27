@@ -148,10 +148,10 @@
   {
    "n": 17,
    "say": "Let's check your You Do answers.",
-   "ask": "How much money does Huda have left?",
+   "ask": "Problem 1: What is QR 7 and 90 dh − QR 4 and 40 dh?",
    "look_for": {
     "right": "1: QR 3 and 50 dh · 2: 90 dh · 3: QR 5 and 80 dh − QR 3 and 30 dh = QR 2 and 50 dh · QR 6 and 75 dh − QR 4 and 25 dh = QR 2 and 50 dh. Check: the second money + QR 2 and 50 dh = the first.",
-    "mistake": "3: writes QR 5 and 50 dh: takes away only the book."
+    "mistake": "Problem 1: Writes QR 11 and 130 dh: adds, not subtracts."
    }
   },
   {

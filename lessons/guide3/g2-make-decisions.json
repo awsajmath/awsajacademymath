@@ -157,10 +157,10 @@
   {
    "n": 18,
    "say": "Let's check your You Do answers.",
-   "ask": "What number does Tamim end with?",
+   "ask": "Problem 1: What is Mo's total?",
    "look_for": {
     "right": "1: Add: 77 · 2: Subtract: 45 · 3: Add: 45 + 26 = 71 miles · 4: 50 + 20 − 15 = 55 · 50 − 20 + 15 = 45 · 50 + 20 + 15 = 85. Also 50 − 20 − 15 = 15.",
-    "mistake": "Writes 9 for 4: works out 24 − 15 and skips the add 50."
+    "mistake": "Problem 1: Circles subtract for 1: misses that the ? is the whole."
    }
   },
   {

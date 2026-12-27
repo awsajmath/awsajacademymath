@@ -159,7 +159,7 @@
    "say": "Now try this one on your own.",
    "ask": "What is the answer?",
    "look_for": {
-    "right": "Pattern A: Add 6",
+    "right": "Pattern A: Add 6 · Pattern B: Add 12 · Each B term is 2 times the A term",
     "mistake": "Guesses without looking at the picture."
    }
   },
@@ -175,10 +175,10 @@
   {
    "n": 20,
    "say": "Check your answers and fix any mistakes.",
-   "ask": "What is the B term when the A term is 35?",
+   "ask": "Problem 1: What is the answer?",
    "look_for": {
     "right": "1: 15, 20 · 2: 0, 4, 8, 12, 16 · 0, 12, 24, 36, 48 · 3 times · 3: 2 times · 4: Pattern A: Add 6. Pattern B: Add 12. Each B term is 2 times the A term. · 5: A: Add 2 B: Add 6 · A: Add 5 B: Add 15 · A: Add 10 B: Add 30. The B rule is 3 times the A rule.",
-    "mistake": "Writes 42 for 5: adds 7 to 35 instead of doubling it."
+    "mistake": "Problem 1: Guesses without looking at the picture."
    }
   },
   {

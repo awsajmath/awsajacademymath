@@ -157,10 +157,10 @@
   {
    "n": 18,
    "say": "Let's check your answers.",
-   "ask": "Why do we take 10 from 54?",
+   "ask": "Problem 1: What is 5 × 9?",
    "look_for": {
     "right": "1: 90; 45 · 2: 60; 54 · 3: 7 × 9 = 70 − 7 = 63 · 8 × 9 = 80 − 8 = 72. Any number from 5 up works.",
-    "mistake": "Stops at 54 eggs: forgets that Ali uses 10."
+    "mistake": "Problem 1: Writes 50 for 5 × 9."
    }
   },
   {

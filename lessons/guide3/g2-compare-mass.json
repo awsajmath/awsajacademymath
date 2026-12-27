@@ -166,10 +166,10 @@
   {
    "n": 19,
    "say": "Let's check your You Do answers.",
-   "ask": "What is the order from lightest to heaviest?",
+   "ask": "Problem 1: Which is lighter, the apple or the melon?",
    "look_for": {
     "right": "1: the apple · 2: 5 kg > 2 kg · 3: 300 g < 3 kg · 4: 500 g > 3 g · 500 kg > 3 kg · 500 kg > 3 g. Not 500 g > 3 kg. 3 kg is 3,000 g.",
-    "mistake": "4: writes 1 kg, 3 kg, 400 g: orders the numbers and not the units."
+    "mistake": "Problem 1: Circles the melon: mixes up lighter and heavier."
    }
   },
   {

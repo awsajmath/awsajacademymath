@@ -166,10 +166,10 @@
   {
    "n": 19,
    "say": "Let's check your answers.",
-   "ask": "How much does Ahmed have at first?",
+   "ask": "Problem 1: What do you do first?",
    "look_for": {
     "right": "1: QR 6.62 · 2: QR 4.38, QR 12.09 · 3: b) QR 7.40 · 4: QR 5 + 0.50 + 0.25 = QR 5.75 · QR 5 + 0.10 + 0.05 = QR 5.15 · QR 5 + 0.50 + 0.05 = QR 5.55. Also QR 5.60, QR 5.35 and QR 5.30.",
-    "mistake": "Writes QR 12.9 for 2: leaves out the 0."
+    "mistake": "Problem 1: Writes QR 6.26."
    }
   },
   {

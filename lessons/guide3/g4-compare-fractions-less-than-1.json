@@ -130,10 +130,10 @@
   {
    "n": 15,
    "say": "Start at one star and go as far as you can.",
-   "ask": "What did you get for problem 1?",
+   "ask": "Which bar has more parts shaded?",
    "look_for": {
     "right": "Shade 1 and 3 fourths: 1/4 < 3/4",
-    "mistake": "Writes 4/10 > 4/7: thinks tenths are bigger because 10 is bigger."
+    "mistake": "Writes >: mixes up the signs < and >."
    }
   },
   {

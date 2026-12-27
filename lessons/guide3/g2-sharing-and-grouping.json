@@ -157,10 +157,10 @@
   {
    "n": 18,
    "say": "Let's check your You Do answers.",
-   "ask": "How many stickers does each person get?",
+   "ask": "Problem 1: What is 10 ÷ 2?",
    "look_for": {
     "right": "1: 5 · 2: 5 groups · 3: 7 groups · 4: 12 ÷ 4 = 3 · 20 ÷ 4 = 5 · 32 ÷ 4 = 8. The first number must be in the 4s: 4, 8, 12.",
-    "mistake": "Writes 16 for 4: forgets Dana gets a share too."
+    "mistake": "Problem 1: Makes unequal groups, like 6 and 4."
    }
   },
   {

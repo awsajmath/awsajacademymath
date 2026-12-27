@@ -166,10 +166,10 @@
   {
    "n": 19,
    "say": "Check your answers and fix any mistakes.",
-   "ask": "What does 1 football cost?",
+   "ask": "Problem 1: How do you split 840 into easy parts?",
    "look_for": {
     "right": "1: 200 · 2: 42 r 3. 42 full boxes: 3 eggs are left. · 3: 240 · 4: 700 ÷ 7 = 100 · 5: 756 = 700 + 56, 756 ÷ 7 = 108 · 756 = 630 + 126, 756 ÷ 7 = 108. Many ways work. The answer is always 108.",
-    "mistake": "Writing 1,036 for 2: writes 100 and 36 side by side."
+    "mistake": "Problem 1: Shares only the hundreds."
    }
   },
   {

@@ -166,10 +166,10 @@
   {
    "n": 19,
    "say": "Mark your own work with a colored pen.",
-   "ask": "Which is smallest, 36, 29 or 43?",
+   "ask": "Problem 1: Which number is the smallest?",
    "look_for": {
     "right": "1: A = 22, B = 17, C = 26. 17, 22, 26 · 2: 50, 35, 15 · 3: 61 < 64 < 68. Any 3 numbers from 61 to 69 in order.",
-    "mistake": "Writes 36 first, the first group."
+    "mistake": "Problem 1: Counts each rod as 1, not 10."
    }
   },
   {

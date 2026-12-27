@@ -174,11 +174,11 @@
   },
   {
    "n": 20,
-   "say": "Let's count on from 65.",
+   "say": "Let's count on from 50.",
    "ask": "What numbers are missing?",
    "look_for": {
     "right": "52, 55, 59",
-    "mistake": "Writes 71 at 70: miscounts the marks after 65."
+    "mistake": "Writes 53 after 51: skips a mark."
    }
   },
   {

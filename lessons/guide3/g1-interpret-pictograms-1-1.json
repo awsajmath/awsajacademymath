@@ -169,7 +169,7 @@
    "ask": "How many chose yellow?",
    "look_for": {
     "right": "6",
-    "mistake": "For the class, adds only some of the rows."
+    "mistake": "Counts the pictures in the wrong row."
    }
   },
   {

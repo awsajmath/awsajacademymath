@@ -139,10 +139,10 @@
   {
    "n": 16,
    "say": "Let's check your answers.",
-   "ask": "Why does bar model A match?",
+   "ask": "Problem 1: What is 5 × 4?",
    "look_for": {
     "right": "1: 14 oranges · 2: QR 16 · 3: 1, 2, 3 or 4 toys.",
-    "mistake": "Writes 20 for 1: stops after step 1."
+    "mistake": "Problem 1: Writes 3 (5 + 4 − 6)."
    }
   },
   {

@@ -157,10 +157,10 @@
   {
    "n": 18,
    "say": "Mark your own work with a colored pen.",
-   "ask": "What is 83 − 34?",
+   "ask": "Problem 1: What is 30 + 50?",
    "look_for": {
     "right": "1: 80 mL · 2: 20 L · 3: A 50 mL + B 20 mL = 70 mL. A is more than 35 mL. Check: the total is 70 mL.",
-    "mistake": "Writes 51 mL, taking 3 from 4 the wrong way."
+    "mistake": "Problem 1: Writes 20 mL: takes away instead of adding."
    }
   },
   {

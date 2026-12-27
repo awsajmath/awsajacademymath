@@ -133,7 +133,7 @@
    "ask": "What do the weights add up to?",
    "look_for": {
     "right": "12 kg",
-    "mistake": "Shows 9 kg only one way."
+    "mistake": "Writes 102: puts 10 and 2 side by side."
    }
   },
   {

@@ -138,11 +138,11 @@
   },
   {
    "n": 16,
-   "say": "Start at (2, 2) and add 4 each way.",
-   "ask": "What is the top right vertex?",
+   "say": "The sides go straight across and straight up.",
+   "ask": "Which vertex is straight across from (2, 7)?",
    "look_for": {
-    "right": "(6, 6)",
-    "mistake": "Writes (4, 4): does not start at (2, 2)."
+    "right": "(6, 7) and (2, 3)",
+    "mistake": "Writes (7, 6): mixes up x and y."
    }
   },
   {
@@ -165,20 +165,20 @@
   },
   {
    "n": 19,
-   "say": "Start at (2, 2) and add 4 each way.",
-   "ask": "What is the top right vertex?",
+   "say": "Find the length of the upright side first. The bottom side is just as long.",
+   "ask": "How long is the side from 4 up to 16?",
    "look_for": {
     "right": "M (6, 4): the vertical side is 16 − 4 = 12, so M is 12 to the left of 18.",
-    "mistake": "Writes (4, 4): does not start at (2, 2)."
+    "mistake": "Writes (12, 4): uses the length as the x number."
    }
   },
   {
    "n": 20,
-   "say": "Start at (2, 2) and add 4 each way.",
-   "ask": "What is the top right vertex?",
+   "say": "Half of 20 is 10, so length and width add to 10.",
+   "ask": "Which 2 numbers add to 10?",
    "look_for": {
-    "right": "(6, 6)",
-    "mistake": "Writes (4, 4): does not start at (2, 2)."
+    "right": "For example (7, 1), (7, 5), (1, 5), or (8, 1), (8, 4), (1, 4)",
+    "mistake": "Uses sides that add to 20, not 10."
    }
   },
   {

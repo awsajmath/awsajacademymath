@@ -175,10 +175,10 @@
   {
    "n": 20,
    "say": "Check your answers and fix any mistakes.",
-   "ask": "What is the reflex angle when the small one is 70°?",
+   "ask": "Problem 1: What type of angle is it?",
    "look_for": {
     "right": "1: obtuse · 2: 60 · 3: acute (less than 90°) · 4: 150 · 5: Small 120°, reflex 240° · small 150°, reflex 210° · small 95°, reflex 265°. Check: the 2 angles add to 360°.",
-    "mistake": "Writing 110 by using 180."
+    "mistake": "Problem 1: Circles acute: does not compare with a right angle."
    }
   },
   {

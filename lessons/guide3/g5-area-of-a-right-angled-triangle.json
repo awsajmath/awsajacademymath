@@ -132,8 +132,8 @@
    "say": "Now try this one on your own.",
    "ask": "What is the area of the whole rectangle?",
    "look_for": {
-    "right": "8",
-    "mistake": "Writes 8: forgets to halve."
+    "right": "8 square cm; 4 square cm",
+    "mistake": "Writes 8 square cm for the triangle: forgets to halve."
    }
   },
   {
@@ -150,7 +150,7 @@
    "say": "Now try this one on your own.",
    "ask": "How does the area change when the base grows by 1?",
    "look_for": {
-    "right": "3, 6 and 9 square cm",
+    "right": "3, 6 and 9 square cm · When the base goes up by 1 cm, the area goes up by 3 square cm",
     "mistake": "Forgets to halve: writes 6, 12 and 18."
    }
   },

@@ -121,10 +121,10 @@
   {
    "n": 14,
    "say": "Turn to page 4, start at ★, and go as far as you can.",
-   "ask": "What is the area of the rectangle?",
+   "ask": "What is 1/2 of 1/4?",
    "look_for": {
     "right": "1/8",
-    "mistake": "Adding: 1 7/15 m²."
+    "mistake": "Writes 2/6: adds the numerators and the denominators."
    }
   },
   {
@@ -148,10 +148,10 @@
   {
    "n": 17,
    "say": "Check your answers and fix any mistakes.",
-   "ask": "What is 4/5 × 2/3?",
+   "ask": "Problem 1: What is 1/2 of 1/4?",
    "look_for": {
     "right": "1: 1/8 · 2: 2/6 · 3: 2/5 m × 3/7 m = 6/35 m² · 1/5 m × 6/7 m = 6/35 m². Numerators multiply to 6. Denominators multiply to 35.",
-    "mistake": "Writing 6/8 by adding."
+    "mistake": "Problem 1: Writes 2/6: adds the numerators and the denominators."
    }
   },
   {

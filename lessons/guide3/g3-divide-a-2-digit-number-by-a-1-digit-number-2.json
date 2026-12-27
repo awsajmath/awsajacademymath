@@ -157,10 +157,10 @@
   {
    "n": 18,
    "say": "Let's check your answers.",
-   "ask": "Why can Amna not fill 13 boxes?",
+   "ask": "Problem 1: What is 17 ÷ 5?",
    "look_for": {
     "right": "1: 3 r 2 · 2: 24 r 2 · 3: 45, 51 and 57 eggs.",
-    "mistake": "Writes 2 r 3 for box 1: swaps the groups and the remainder."
+    "mistake": "Problem 1: Writes 2 r 3."
    }
   },
   {

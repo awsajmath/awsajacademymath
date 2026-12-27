@@ -184,7 +184,7 @@
   {
    "n": 21,
    "say": "Read across from the top of the bar to the scale.",
-   "ask": "How many chose Dog?",
+   "ask": "How many chose Rabbit?",
    "look_for": {
     "right": "7",
     "mistake": "Says 6: reads the line below the top of the bar."

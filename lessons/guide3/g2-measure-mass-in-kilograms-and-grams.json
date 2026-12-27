@@ -166,10 +166,10 @@
   {
    "n": 19,
    "say": "Let's check your You Do answers.",
-   "ask": "Where is the arrow for 1 kg 800 g?",
+   "ask": "Problem 1: What is the mass in problem 1?",
    "look_for": {
     "right": "1: 2 kg · 2: 1 kg 700 g · 3: 3 kg 400 g · 4: A: 1 kg 200 g B: 1 kg 500 g. Check: B is 3 marks after A.",
-    "mistake": "Draws the arrow on the 7th mark: counts the 1 kg mark as 1."
+    "mistake": "Problem 1: Writes 2 g for 1: reads the number but uses the wrong unit."
    }
   },
   {

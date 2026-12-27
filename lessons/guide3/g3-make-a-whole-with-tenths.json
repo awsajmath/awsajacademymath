@@ -121,7 +121,7 @@
   {
    "n": 14,
    "say": "In this problem we fill the ten frame to 1 whole.",
-   "ask": "What is 0.8 + 02?",
+   "ask": "8 tenths and how many more make 1 whole?",
    "look_for": {
     "right": "0.2",
     "mistake": "Writes 2."
@@ -130,7 +130,7 @@
   {
    "n": 15,
    "say": "In this problem the first part is missing.",
-   "ask": "What is 09 + 0.1?",
+   "ask": "What do we add to 0.1 to make 1?",
    "look_for": {
     "right": "0.6 · 0.9",
     "mistake": "Writes 1.4."
@@ -148,10 +148,10 @@
   {
    "n": 17,
    "say": "Let's check your answers.",
-   "ask": "How did you find Mo's number?",
+   "ask": "Problem 1: 8 tenths and how many more make 1 whole?",
    "look_for": {
     "right": "1: 0.2 · 2: 0.6 · 0.9 · 3: Red 0.6 + blue 0.4 = 1 · red 0.2 + blue 0.8 = 1. There are 9 ways. The tenths always make 10.",
-    "mistake": "Writes 2 for 0.8 + ? = 1: forgets the decimal point."
+    "mistake": "Problem 1: Writes 2."
    }
   },
   {

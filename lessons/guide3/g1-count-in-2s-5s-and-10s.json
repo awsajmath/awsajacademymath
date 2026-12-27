@@ -142,7 +142,7 @@
    "ask": "What comes after 4 in 2s?",
    "look_for": {
     "right": "6, 8, 10, 12, 14",
-    "mistake": "Counts the rods in 1s and writes 4, 5, 6."
+    "mistake": "Counts in 1s: writes 5, 6, 7."
    }
   },
   {

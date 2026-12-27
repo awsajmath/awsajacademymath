@@ -157,10 +157,10 @@
   {
    "n": 18,
    "say": "Let's check your You Do answers.",
-   "ask": "What are the missing digits in problem 3?",
+   "ask": "Problem 1: What is 514 − 241?",
    "look_for": {
     "right": "1: 273 · 2: 566 books · 3: 528 − 146 = 382 · 528 − 164 = 364 · 528 − 461 = 67. These are the only 3 ways. 641 is greater than 528.",
-    "mistake": "Writes 666 for 723 − 157: forgets to reduce the hundreds."
+    "mistake": "Problem 1: Writes 333: does 4 − 1 in the tens, not exchanging."
    }
   },
   {

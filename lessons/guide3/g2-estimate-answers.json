@@ -93,11 +93,11 @@
   },
   {
    "n": 11,
-   "say": "Estimate first, then check the exact answer is close.",
-   "ask": "What is the exact answer to 296 + 48?",
+   "say": "Round each number to the nearest 10 first.",
+   "ask": "Is 327 close to our estimate?",
    "look_for": {
-    "right": "300 + 50 = 350 · Exact: 344 · close to 350, so sensible",
-    "mistake": "Writing 334: forgetting an exchange."
+    "right": "550 − 20 = 530 · No, 327 is far from 530",
+    "mistake": "Circles Yes: does not compare 327 with the estimate."
    }
   },
   {

@@ -157,10 +157,10 @@
   {
    "n": 18,
    "say": "Let's check your answers.",
-   "ask": "How far does Sara run?",
+   "ask": "Problem 1: What is 10 × 6?",
    "look_for": {
     "right": "1: 40, 60, 90 · 2: 300 · 3: 30 × 8 = 240 · 40 × 6 = 240 · 80 × 3 = 240. Also 60 × 4, 120 × 2 and 240 × 1.",
-    "mistake": "Writes 14 for 4 × 10: adds 4 + 10."
+    "mistake": "Problem 1: Writes 14."
    }
   },
   {

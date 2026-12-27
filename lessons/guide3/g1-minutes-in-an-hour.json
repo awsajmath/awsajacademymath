@@ -202,10 +202,10 @@
   {
    "n": 23,
    "say": "Mark your own work with a colored pen.",
-   "ask": "What is 85 − 60?",
+   "ask": "Problem 1: How many minutes are in 1 hour?",
    "look_for": {
     "right": "1: 60 · 2: 30 · 3: b) 15 minutes · 4: 70 · 5: < · 6: > · 7: Read 40 minutes + draw 20 minutes = 1 hour. Check: the 2 numbers make 60 minutes. · 8: 60; 30",
-    "mistake": "5: writes 85: does not take away the 60 minutes in 1 hour."
+    "mistake": "Problem 1: Writes 100, thinking time counts like numbers."
    }
   },
   {

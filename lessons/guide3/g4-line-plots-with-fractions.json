@@ -142,7 +142,7 @@
    "ask": "How many X marks go above each value?",
    "look_for": {
     "right": "2/8 : 1 X · 4/8 : 3 X · 5/8 : 1 X · 7/8 : 1 X",
-    "mistake": "Puts only 1 X above 1."
+    "mistake": "Puts only 1 X above 4/8, not 3."
    }
   },
   {

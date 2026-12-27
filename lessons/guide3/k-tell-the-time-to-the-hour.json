@@ -183,11 +183,11 @@
   },
   {
    "n": 21,
-   "say": "Wafa says it is 12 o’clock.",
-   "ask": "Is Wafa right?",
+   "say": "The long hand is the minute hand.",
+   "ask": "Where does the minute hand point at 5 o’clock?",
    "look_for": {
     "right": "12",
-    "mistake": "Circles True: reads the long hand on 12."
+    "mistake": "Circles 5: mixes up the hour hand and the minute hand."
    }
   },
   {

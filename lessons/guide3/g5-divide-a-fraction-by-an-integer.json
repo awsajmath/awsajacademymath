@@ -139,10 +139,10 @@
   {
    "n": 16,
    "say": "Check your answers and fix any mistakes.",
-   "ask": "How much juice is in each cup?",
+   "ask": "Problem 1: What is 4/5 ÷ 2?",
    "look_for": {
     "right": "1: 2/5 · 2: 1/10 . 1/27 . · 3: 4/11 ÷ 2 = 2/11 · 6/11 ÷ 3 = 2/11 · 10/11 ÷ 5 = 2/11. Also 8 elevenths ÷ 4. Dividing by 1 works too.",
-    "mistake": "Forgetting to subtract what Omar drinks."
+    "mistake": "Problem 1: Writes 2/10 for 1: halves the top and also doubles the bottom."
    }
   },
   {

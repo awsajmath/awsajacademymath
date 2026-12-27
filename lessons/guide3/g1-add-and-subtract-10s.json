@@ -139,10 +139,10 @@
   {
    "n": 16,
    "say": "Mark your own work with a colored pen.",
-   "ask": "How many balloons are in 6 packs of 10?",
+   "ask": "Problem 1: What is 90 − 60?",
    "look_for": {
     "right": "1: 90 − 60 = 30 · 75 − 30 = 45 · 2: 31 + 20 = 51 · 17 + 50 = 67 · 3: 35 + 30 − 10 = 55 · 35 + 40 − 20 = 55. Add 20 more than you take away.",
-    "mistake": "Writes 25 for 75 − 30, taking from the wrong digit."
+    "mistake": "Problem 1: Writes 72 for 75 − 30, taking 3 from the ones."
    }
   },
   {

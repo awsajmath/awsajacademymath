@@ -150,7 +150,7 @@
    "say": "Now try this one on your own.",
    "ask": "How many factors does it have?",
    "look_for": {
-    "right": "Prime: any 5 of 2, 3, 5, 7, 11, 13 ..",
+    "right": "Prime: any 5 of 2, 3, 5, 7, 11, 13 ... Composite: any 5 of 4, 6, 8, 9, 10, 12 ...",
     "mistake": "Writes 1 or 9 as a prime number."
    }
   },

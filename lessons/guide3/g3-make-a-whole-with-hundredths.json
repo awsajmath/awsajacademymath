@@ -76,7 +76,7 @@
   {
    "n": 9,
    "say": "In this problem we make 1 whole with fractions.",
-   "ask": "What is 100 + 60100?",
+   "ask": "40 hundredths and how many more make 1 whole?",
    "look_for": {
     "right": "60",
     "mistake": "Writes 6."
@@ -157,10 +157,10 @@
   {
    "n": 18,
    "say": "Let's check your answers.",
-   "ask": "How much money does Joud have left?",
+   "ask": "Problem 1: How many squares are not shaded?",
    "look_for": {
     "right": "1: 0.45 and 0.55 · 2: 25 · 0.25 · 3: 0.81 · 0.99 · 4: Spends QR 0.20. Has QR 0.80 left · Spends QR 0.35. Has QR 0.65 left · Spends QR 0.48. Has QR 0.52 left. The 2 amounts make 1. More than 0.50 is left.",
-    "mistake": "Writes QR 0.65: 45 and 65 do not make 100."
+    "mistake": "Problem 1: Writes 0.65 for not shaded: makes each digit up to 10."
    }
   },
   {

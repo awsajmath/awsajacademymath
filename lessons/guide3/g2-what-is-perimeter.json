@@ -148,10 +148,10 @@
   {
    "n": 17,
    "say": "Let's check your You Do answers.",
-   "ask": "How far does Sara walk in problem 3?",
+   "ask": "Problem 1: What is the perimeter?",
    "look_for": {
     "right": "1: 12 cm · 2: 12 cm · 3: Perimeter 8 cm and perimeter 10 cm. 2 rows of 2 is 8 cm. All other shapes are 10 cm.",
-    "mistake": "Writes 10 m for problem 3: adds 6 + 4 only."
+    "mistake": "Problem 1: Writes 6 cm: adds only 2 sides."
    }
   },
   {

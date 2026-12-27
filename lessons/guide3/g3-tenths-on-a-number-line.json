@@ -166,10 +166,10 @@
   {
    "n": 19,
    "say": "Let's check your answers.",
-   "ask": "What is halfway between 2 and 3?",
+   "ask": "Problem 1: What do you do first?",
    "look_for": {
     "right": "1: 0.2; 0.5; 0.9 · 2: 0.7 · 3: 0.3; 0.9 · 4: 4.2 and 4.5 · 4.6 and 4.9. Check: there are 3 intervals between the arrows.",
-    "mistake": "Writes 0.5 for 4: forgets the 2 ones."
+    "mistake": "Problem 1: Writes 0.10 before 1."
    }
   },
   {

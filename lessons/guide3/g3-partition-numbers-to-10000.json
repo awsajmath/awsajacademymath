@@ -157,10 +157,10 @@
   {
    "n": 18,
    "say": "Let's check your answers.",
-   "ask": "How do we say 6,054?",
+   "ask": "Problem 1: What is 2,000 + 100 + 50 + 6?",
    "look_for": {
     "right": "1: 100, 50, 6 · 2: 3 hundreds, 4 tens and 8 ones · 3: 6,000 + 300 + 8 = 6,308 · 6,000 + 40 + 8 = 6,048 · 300 + 40 + 8 = 348. Also 6,340. There are 4 numbers.",
-    "mistake": "Writes 300 hundreds for 2,348: writes the value, not how many hundreds."
+    "mistake": "Problem 1: Writes 1, 5, 6."
    }
   },
   {

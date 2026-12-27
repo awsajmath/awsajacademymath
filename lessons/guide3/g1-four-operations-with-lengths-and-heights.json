@@ -133,7 +133,7 @@
    "ask": "What is 20 + 40?",
    "look_for": {
     "right": "60 cm",
-    "mistake": "For Majid and Amal, stops after finding Majid's card."
+    "mistake": "Writes 20 cm: subtracts, but altogether means add."
    }
   },
   {
@@ -157,10 +157,10 @@
   {
    "n": 18,
    "say": "Mark your own work with a colored pen.",
-   "ask": "What is half of 18?",
+   "ask": "Problem 1: What is 20 + 40?",
    "look_for": {
     "right": "1: 60 cm · 2: 9 cm · 3: A 10 cm + B 5 cm = 15 cm · A 40 cm + B 20 cm = 60 cm. Check: A is 2 times as long as B.",
-    "mistake": "Problem 3: writes 6 cm, giving Majid's card only."
+    "mistake": "Problem 1: Writes 20 cm: subtracts, but altogether means add."
    }
   },
   {

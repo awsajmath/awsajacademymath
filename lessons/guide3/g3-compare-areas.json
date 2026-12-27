@@ -157,10 +157,10 @@
   {
    "n": 18,
    "say": "Let's check your answers.",
-   "ask": "Which color is the playing field?",
+   "ask": "Problem 1: What do you do first?",
    "look_for": {
     "right": "1: B (8 squares) · 2: B (5 squares) · 3: 30 square units · 4: A = 12 squares B = 9 squares. Example: A has rows of 6. B has rows of 3.",
-    "mistake": "Compares the gardens, not the playing fields, for box 4."
+    "mistake": "Problem 1: Circles A."
    }
   },
   {

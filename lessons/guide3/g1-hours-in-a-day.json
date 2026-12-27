@@ -157,10 +157,10 @@
   {
    "n": 18,
    "say": "Mark your own work with a colored pen.",
-   "ask": "What is 11 + 6?",
+   "ask": "Problem 1: How many hours are in 1 day?",
    "look_for": {
     "right": "1: 24 hours · 2: 9 in the morning and 9 at night · 3: Sleep 10 + school 6 + other 8 = 24 hours. Check: the 3 numbers add to 24.",
-    "mistake": "Writes 17 for Lina, forgetting to take away from 24."
+    "mistake": "Problem 1: Writes 12 hours, one time round the clock."
    }
   },
   {

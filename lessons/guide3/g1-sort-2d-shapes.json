@@ -148,10 +148,10 @@
   {
    "n": 17,
    "say": "Mark your own work with a colored pen.",
-   "ask": "How many square corners does a rectangle have?",
+   "ask": "Problem 1: How many sides does this shape have?",
    "look_for": {
     "right": "1: triangles: A, D, F; pentagons: B, C, E · 2: No. The kite has 4 sides. · 3: Draw a pentagon too. It has 5 sides. Check: count the sides of all 4 shapes.",
-    "mistake": "3: leaves out A, the turned square: thinks a square is not a rectangle."
+    "mistake": "Problem 1: Puts the house shape (B) with the triangles because of the pointed top."
    }
   },
   {

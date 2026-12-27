@@ -124,7 +124,7 @@
    "ask": "How many are in each group?",
    "look_for": {
     "right": "4 equal groups · 2 in each group",
-    "mistake": "Says False because the groups are different."
+    "mistake": "Mixes up the two numbers: writes 2 groups of 4."
    }
   },
   {

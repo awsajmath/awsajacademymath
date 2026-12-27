@@ -157,10 +157,10 @@
   {
    "n": 18,
    "say": "Let's check your answers.",
-   "ask": "Why is the hundredths part 0.05?",
+   "ask": "Problem 1: What do you do first?",
    "look_for": {
     "right": "1: 1.42 · 2: 0 tenths: 2.04 · 3: 5.37 = 5 + 0.3 + 0.07 · 7.53 = 7 + 0.5 + 0.03. Also 5.73 and 7.35. There are 4 numbers.",
-    "mistake": "Writes 0.5 for the hundredths: puts the 5 in the tenths."
+    "mistake": "Problem 1: Writes 142."
    }
   },
   {

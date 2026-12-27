@@ -157,10 +157,10 @@
   {
    "n": 18,
    "say": "Let's check your parts.",
-   "ask": "What is 1 + 0.08 + 1.7?",
+   "ask": "Problem 1: What do you do first?",
    "look_for": {
     "right": "1: 0.85 = 0.7 + 0.15 · 2: 0.07 and 0.17 · 3: 1.64 = 1 + 0.6 + 0.04 · 1.64 = 1 + 0.5 + 0.14. Check: the 3 parts add to 1.64.",
-    "mistake": "Writes 0.7 for 2.78 in box 3: gets 1.78, not 2.78."
+    "mistake": "Problem 1: Writes 0.7 + 0.5."
    }
   },
   {

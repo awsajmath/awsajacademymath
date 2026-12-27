@@ -123,7 +123,7 @@
    "say": "Let's find each product, then compare.",
    "ask": "What is 379 × 0?",
    "look_for": {
-    "right": "b) 1 × 7 = 7",
+    "right": "b) 1 × 7 = 7 · 379 × 0 = 0",
     "mistake": "Picks 379 × 0: thinks the big number makes a big product."
    }
   },

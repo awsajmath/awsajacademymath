@@ -132,7 +132,7 @@
    "say": "Let's count back from 70 and on from 71.",
    "ask": "What numbers are missing?",
    "look_for": {
-    "right": "68, 69, 70, 71, 72, 73, 74",
+    "right": "68, 69, 70, 71, 72, 73, 74 · The number before 70 is 69",
     "mistake": "Writes 60 before 70: takes away 10, not 1."
    }
   },
@@ -157,10 +157,10 @@
   {
    "n": 18,
    "say": "Let's count forward from 57.",
-   "ask": "Which numbers does Talal say?",
+   "ask": "Problem 1: What comes after 52?",
    "look_for": {
     "right": "1: 53, 54, 55 · 2: 82, 81, 80, 79 · 80, 79, 78, 77. 83 to 80, and 81 to 78, also work.",
-    "mistake": "Circles 56: forgets it comes before 57."
+    "mistake": "Problem 1: Skips a number."
    }
   },
   {
@@ -174,11 +174,11 @@
   },
   {
    "n": 20,
-   "say": "Let's count backward from 75.",
+   "say": "Let's count backward from 85.",
    "ask": "What numbers do you say?",
    "look_for": {
     "right": "82, 81, 80",
-    "mistake": "Writes 76, 77: counts forward, not backward."
+    "mistake": "Writes 84, 85: counts forward, not backward."
    }
   },
   {

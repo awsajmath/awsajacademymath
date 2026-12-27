@@ -139,10 +139,10 @@
   {
    "n": 16,
    "say": "Let's check your You Do answers.",
-   "ask": "Where does Sara face in problem 3?",
+   "ask": "Problem 1: Which turn does the arrow make?",
    "look_for": {
     "right": "1: a) quarter turn clockwise · 2: E · 3: Quarter turn clockwise · three-quarter turn counterclockwise. These are the only 2 ways.",
-    "mistake": "Writes N for 3: does only the first turn."
+    "mistake": "Problem 1: Circles b): mixes up clockwise and counterclockwise."
    }
   },
   {

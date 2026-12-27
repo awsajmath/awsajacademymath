@@ -166,10 +166,10 @@
   {
    "n": 19,
    "say": "Let's check your You Do answers.",
-   "ask": "How many books does the school have now?",
+   "ask": "Problem 1: What is 352 + 4?",
    "look_for": {
     "right": "1: 356 · 2: 765 · 3: 279 · 310 · 628 · 4: 1, 2, 3, 4, 5 and 6.",
-    "mistake": "Doing only step 1 and writing 529."
+    "mistake": "Problem 1: Writes 392 for 352 + 4: adds 4 tens, not 4 ones."
    }
   },
   {

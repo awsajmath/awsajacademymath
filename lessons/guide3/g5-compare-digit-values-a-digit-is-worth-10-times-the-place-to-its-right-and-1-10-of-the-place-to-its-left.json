@@ -166,10 +166,10 @@
   {
    "n": 19,
    "say": "Check your answers and fix any mistakes.",
-   "ask": "Which 3 is worth 10 times 0.3?",
+   "ask": "Problem 1: Which place is each 5 in?",
    "look_for": {
     "right": "1: 50 · 5 · 2: 0.05 · 3: b) 851.36 (the 5 is worth 50; 50 is 10 times 5) · 4: 164 and 316 · 2,650 and 4,063. Check: the first 6 is 1 place more to the left.",
-    "mistake": "Circles 82.03 in 4: its 3 is worth 0.03, 1/10 of 0.3, not 10 times."
+    "mistake": "Problem 1: Writes 5 for each one: reads the digit, not its value."
    }
   },
   {

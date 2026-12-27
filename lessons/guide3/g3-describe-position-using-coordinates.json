@@ -87,7 +87,7 @@
    "say": "Hamad says we cannot write the y-coordinate.",
    "ask": "How far up is the triangle?",
    "look_for": {
-    "right": "(2, 0)",
+    "right": "(2, 0) · The y-coordinate is 0",
     "mistake": "Writes only (2): thinks a point on the x-axis has no y-coordinate."
    }
   },

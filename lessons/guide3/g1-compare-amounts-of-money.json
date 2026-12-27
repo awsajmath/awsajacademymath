@@ -166,10 +166,10 @@
   {
    "n": 19,
    "say": "Mark your own work with a colored pen.",
-   "ask": "How much does Ali have?",
+   "ask": "Problem 1: Which amount is greater, A or B?",
    "look_for": {
     "right": "1: A (20 dh) · 2: A (QR 5) · 3: < (same riyals, 20 < 27) · 4: 1, 2, 3 and 4. Compare the riyals first.",
-    "mistake": "Says Ali has 50 dh: adds 25 and 25, forgets the 10 dh."
+    "mistake": "Problem 1: Circles B because 5 dh coins look the same as 10 dh coins."
    }
   },
   {

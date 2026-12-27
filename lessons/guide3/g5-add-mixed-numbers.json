@@ -157,10 +157,10 @@
   {
    "n": 18,
    "say": "Check your answers and fix any mistakes.",
-   "ask": "What is the perimeter of the triangle?",
+   "ask": "Problem 1: What denominator can both fractions have?",
    "look_for": {
     "right": "1: 1/4 = 3/12 ; 1/3 = 4/12 ; 1 + 2 = 3; 3/12 + 4/12 = 7/12 ; 3 7/12 · 2: 3/4 = 9/12 ; 2/3 = 8/12 ; 2 + 1 = 3; 9/12 + 8/12 = 17/12 ; 17/12 = 1 5/12 ; 4 5/12 · 3: 2 1/2 + 1 2/3 > 4 · 2 1/2 + 1 3/4 > 4 · 2 1/2 + 1 4/5 > 4. Any fraction more than 1 half and less than 1 works.",
-    "mistake": "Leaving 6 17/12 cm."
+    "mistake": "Problem 1: Adds the denominators: writes 3 2/7."
    }
   },
   {

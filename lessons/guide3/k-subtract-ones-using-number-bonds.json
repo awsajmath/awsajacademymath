@@ -150,7 +150,7 @@
    "say": "Now try this one on your own.",
    "ask": "How does 8 − 1 help?",
    "look_for": {
-    "right": "7",
+    "right": "7 · 17",
     "mistake": "Forgets the ten in 18 − 1: writes 7."
    }
   },

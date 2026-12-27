@@ -142,7 +142,7 @@
    "ask": "How many squares are in step 5?",
    "look_for": {
     "right": "True. False (step 5 has 10). True.",
-    "mistake": "Writes 13: adds 2 five times to 3."
+    "mistake": "Circles True for 11 squares: adds 3, not 2."
    }
   },
   {

@@ -166,10 +166,10 @@
   {
    "n": 19,
    "say": "Let's check your answers.",
-   "ask": "How many points does Ali score?",
+   "ask": "Problem 1: What is 9,316 − 7,205?",
    "look_for": {
     "right": "1: 2,111 · 2: 4,612 · 3: 5,001 · 4: 5,786 − 4,123 = 1,663 · 5,786 − 4,321 = 1,465. The 4 is always first. There are 6 ways.",
-    "mistake": "Writes 1,123 for 4: stops at Ali's points."
+    "mistake": "Problem 1: Starts at the thousands."
    }
   },
   {

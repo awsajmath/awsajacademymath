@@ -133,7 +133,7 @@
    "ask": "What is 7 + 6?",
    "look_for": {
     "right": "7 + 6 = 13 apples",
-    "mistake": "For 3 stars, writes 19, adding 13 and 6."
+    "mistake": "Writes 1: subtracts, but in all means add."
    }
   },
   {
@@ -148,10 +148,10 @@
   {
    "n": 17,
    "say": "Now the next problem, on your own.",
-   "ask": "What is your answer to problem 3?",
+   "ask": "What is 17 − 8?",
    "look_for": {
     "right": "17 − 8 = 9 girls",
-    "mistake": "For 3 stars, writes 19, adding 13 and 6."
+    "mistake": "Writes 25: adds, but we know the whole already."
    }
   },
   {

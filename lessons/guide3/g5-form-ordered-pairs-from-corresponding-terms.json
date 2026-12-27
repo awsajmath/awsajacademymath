@@ -111,11 +111,11 @@
   },
   {
    "n": 13,
-   "say": "Add 1 for x and add 4 for y.",
+   "say": "Add 1 for x and add 3 for y.",
    "ask": "What is the next y?",
    "look_for": {
-    "right": "0, 1, 2",
-    "mistake": "Writes y: 0, 1, 2: adds 1 to y too, not 4."
+    "right": "(0, 0), (1, 3), (2, 6), (3, 9)",
+    "mistake": "Writes y: 0, 1, 2: adds 1 to y too, not 3."
    }
   },
   {

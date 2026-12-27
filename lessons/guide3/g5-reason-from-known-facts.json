@@ -157,10 +157,10 @@
   {
    "n": 18,
    "say": "Check your answers and fix any mistakes.",
-   "ask": "How much does Omar pay for 8 pens?",
+   "ask": "Problem 1: What changed? By how much?",
    "look_for": {
     "right": "1: 420; 4,200; 4.2 · 2: 90; 40 · 3: 125 · 4: 48; 432. 48; 528. · 5: 60 × 80 = 4,800 · 6 × 800 = 4,800 · 600 × 8 = 4,800. Also 6,000 × 0.8 and more. Turned-around facts work too.",
-    "mistake": "Writes QR 7.99: takes away 1 dirham, not 8 dirhams."
+    "mistake": "Problem 1: Writes 42 for 0.7 × 6."
    }
   },
   {

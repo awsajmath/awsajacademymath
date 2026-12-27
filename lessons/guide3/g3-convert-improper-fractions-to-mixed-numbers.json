@@ -166,10 +166,10 @@
   {
    "n": 19,
    "say": "Let's check your answers.",
-   "ask": "What is 18 ÷ 4?",
+   "ask": "Problem 1: What do you do first?",
    "look_for": {
     "right": "1: 2 and 1 third · 2: True. False. True. · 3: No. 4 and 2 fifths. · 4: 9, 10 and 11. 8 and 12 make whole cakes only.",
-    "mistake": "Writes 18 cakes for box 4: counts parts, not whole cakes."
+    "mistake": "Problem 1: Circles groups of 2 or 4."
    }
   },
   {

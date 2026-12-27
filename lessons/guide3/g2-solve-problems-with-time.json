@@ -166,10 +166,10 @@
   {
    "n": 19,
    "say": "Let's check your You Do answers.",
-   "ask": "How long does Amna's homework last?",
+   "ask": "Problem 1: When does the game end?",
    "look_for": {
     "right": "1: 2:45 · 2: 11:20 · 3: 45 minutes; 8:15 p.m. · 4: Start 3:30 end 4:15 · start 3:40 end 4:25 · start 3:20 end 4:05. Start between 3:16 and 3:59.",
-    "mistake": "Writes 5:00 for 4: finds when the movie ends, not the homework time."
+    "mistake": "Problem 1: Writes 2:30: counts on 15 minutes, not 30."
    }
   },
   {

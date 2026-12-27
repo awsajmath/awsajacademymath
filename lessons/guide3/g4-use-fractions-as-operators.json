@@ -138,20 +138,20 @@
   },
   {
    "n": 16,
-   "say": "Work out each one before you circle.",
-   "ask": "Which ones are true?",
+   "say": "Find 1 fourth first. Then find 3 fourths.",
+   "ask": "What is 24 ÷ 4?",
    "look_for": {
     "right": "18 (24 ÷ 4 = 6, 6 × 3 = 18)",
-    "mistake": "Circles False for 4 × 3/10 = 12/10: thinks the denominator is multiplied too."
+    "mistake": "Writes 6: finds 1 fourth, not 3 fourths."
    }
   },
   {
    "n": 17,
    "say": "Work out each one before you circle.",
-   "ask": "Which ones are true?",
+   "ask": "Which ones make 6?",
    "look_for": {
     "right": "2/3 of 9. 9 × 2/3 . 18/3 . (All are 6.)",
-    "mistake": "Circles False for 4 × 3/10 = 12/10: thinks the denominator is multiplied too."
+    "mistake": "Circles 9 ÷ 2 × 3: divides by 2, not by 3."
    }
   },
   {

@@ -157,10 +157,10 @@
   {
    "n": 18,
    "say": "Let's check your You Do answers.",
-   "ask": "Which is more, 15 × 4 or 17 × 4?",
+   "ask": "Problem 1: How many are in 5 groups of 4?",
    "look_for": {
     "right": "1: 5 groups of 4 = 20. 5 × 4 = 20 · 2: 12, 20, 28 · 3: 4 × 5 = 20, 5 × 4 = 20, 20 ÷ 4 = 5, 20 ÷ 5 = 4 · 4: 3, 4, 5, 6 and 7. 8 × 4 = 32 is too big.",
-    "mistake": "Writes = for 4: sees × 4 in both and stops."
+    "mistake": "Problem 1: Writes 9: adds 5 + 4, not multiplies."
    }
   },
   {

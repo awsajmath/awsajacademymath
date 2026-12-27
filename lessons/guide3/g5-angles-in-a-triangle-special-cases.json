@@ -159,7 +159,7 @@
    "say": "Now try this one on your own.",
    "ask": "Is 80° the top angle or a base angle?",
    "look_for": {
-    "right": "80° is the top angle: 50° and 50°",
+    "right": "80° is the top angle: 50° and 50° · Or 80° is a base angle: 80° and 20°",
     "mistake": "Finds only 1 answer: 50° and 50°."
    }
   },

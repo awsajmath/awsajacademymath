@@ -175,10 +175,10 @@
   {
    "n": 20,
    "say": "Let's check your answers.",
-   "ask": "How much money does Omar have?",
+   "ask": "Problem 1: Which is more, 43 dh or 34 dh?",
    "look_for": {
     "right": "1: > · 2: < · 3: = (both QR 10 and 55 dh) · 4: b) QR 46 and 50 dh · 5: QR 6 and 50 dh · QR 6 and 25 dh · QR 6 and 10 dh. All 3 ways use QR 5, QR 1 and 1 coin.",
-    "mistake": "Says Omar for box 5: he has more pieces."
+    "mistake": "Problem 1: Writes <: compares the ones digits 3 and 4 first."
    }
   },
   {
