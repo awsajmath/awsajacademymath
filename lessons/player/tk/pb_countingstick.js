@@ -92,18 +92,18 @@
      L: each mark's number: '' (not yet), 'on', 'q' (a dashed "?"), 'a' (the answer: blue, boxed), 'b' (blue: the start of a
      count back, a known fact), H: the jumps [{ a, b, c: 'b' | 'r', t: label }] */
   const DW = 1000;
-  const digits = t => String(t).replace(/(\d+)\/(\d+)/g, '00').length;
+  const digits = t => String(t).replace(/(\d+)\/(\d+)/g, '00').length, len = t => digits(t) - (String(t).match(/[, ]/g) || []).length * 0.5 + (String(t).match(/[A-Zm]/g) || []).length * 0.4;
   function dmLay(D, H) {
     const vals = D.L.map((x, i) => D.T && D.T[i] != null ? String(D.T[i]) : valText(D, i));
     const wide = Math.max(...vals.map(digits));
     const x0 = clamp(wide * 13 + 24, 44, 110), x1 = DW - x0, sp = (x1 - x0) / D.N;
     let fs = Math.round(clamp(Math.min(...vals.map(t => W1.fitSize(t, Math.min(sp - 6, 260), 46))), 18, 46)), show = null; const frac = D.frac;
-    // told steps (showmore.js) with only some marks written: the room of a number goes to the next one that is written
-    if (D.T) { const w = vals.map((t, i) => t ? i : -1).filter(i => i >= 0); fs = Math.round(clamp(Math.min(...w.map((i, k) => W1.fitSize('0'.repeat(digits(vals[i])), Math.min(260, sp * Math.min(k ? i - w[k - 1] : 99, k < w.length - 1 ? w[k + 1] - i : 99) - 10), 46))), 18, 46)); }
+    // told steps (showmore.js): D.use = the marks written in any step, D.bx = the ones that get a box. The numbers are as big as fits between neighbors
+    if (D.use) { const u = D.use, fit = (i, k) => (sp * (k - i) - 11 - (D.bx.includes(i) ? 8 : 0) - (D.bx.includes(k) ? 8 : 0)) / ((len(vals[i]) + len(vals[k])) / 2 * 0.62); fs = Math.round(clamp(Math.min(46, 200 / Math.max(...u.map(i => len(vals[i]))) / 0.62, ...u.slice(1).map((k, j) => fit(u[j], k))), 18, 46)); }
     // a long stick or wide numbers (18 tens, 1,000 to 2,000): fewer numbers, big enough to read. First the "?", the answers and the
     // number the count is on, then the ends, every fifth mark, and the others where they fit
-    if (fs < 30 && !frac && !D.T) {
-      fs = 34; show = new Set(); const last = D.H.length ? D.H[D.H.length - 1].b : -1, w = i => digits(vals[i]) * fs * 0.6 + 16, put = i => { if (D.L[i] && ![...show].some(k => k !== i && Math.abs(k - i) * sp < (w(i) + w(k)) / 2)) show.add(i); };
+    if (fs < (D.use ? 22 : 30) && !frac && !D.T) {
+      fs = D.use ? 26 : 34; show = new Set(); const last = D.H.length ? D.H[D.H.length - 1].b : -1, w = i => digits(vals[i]) * fs * 0.6 + 16, put = i => { if (D.L[i] && ![...show].some(k => k !== i && Math.abs(k - i) * sp < (w(i) + w(k)) / 2)) show.add(i); };
       const all = D.L.map((x, i) => i); all.filter(i => D.L[i] === 'q' || D.L[i] === 'a').forEach(put); if (last >= 0) put(last); put(0); put(D.N); all.filter(i => i % 5 === 0).forEach(put); all.filter(i => i % 2 === 0).forEach(put); all.forEach(put);
     }
     const hl = D.H.some(h => h.t), ah = D.big ? 80 : clamp(sp * 0.42, 26, 86);
@@ -121,7 +121,7 @@
     for (let i = 0; i <= D.N; i++) g += `<line class="cs-tick" x1="${xs(i).toFixed(1)}" x2="${xs(i).toFixed(1)}" y1="${(G.sy - 9).toFixed(1)}" y2="${(G.sy + G.sh + 10).toFixed(1)}"/>`;
     D.L.forEach((st, i) => {
       if (!st || G.show && !G.show.has(i)) return;
-      const x = xs(i), t = G.vals[i], fs = G.fs, bw = Math.min(G.show || D.T ? 999 : G.sp - 4, Math.max(digits(t) * fs * 0.62 + 26, fs * 1.5)), bh = fs * (D.frac ? 2.2 : 1.45);
+      const x = xs(i), t = G.vals[i], fs = G.fs, bw = D.use ? Math.max(len(t) * fs * 0.62 + 16, fs * 1.25) : Math.min(G.show ? 999 : G.sp - 4, Math.max(digits(t) * fs * 0.62 + 26, fs * 1.5)), bh = fs * (D.frac ? 2.2 : 1.45);
       let inner = '';
       if (st === 'q') inner = `<rect class="cs-qb" x="${(x - bw / 2).toFixed(1)}" y="${(G.ly - bh / 2).toFixed(1)}" width="${bw.toFixed(1)}" height="${bh.toFixed(1)}" rx="10"/><text class="cs-qt" x="${x.toFixed(1)}" y="${(G.ly + 1).toFixed(1)}" font-size="${fs}" font-weight="700" text-anchor="middle" dominant-baseline="middle">?</text>`;
       else if (st === 'a') inner = `<rect class="cs-ab" x="${(x - bw / 2).toFixed(1)}" y="${(G.ly - bh / 2).toFixed(1)}" width="${bw.toFixed(1)}" height="${bh.toFixed(1)}" rx="10"/><g class="cs-bt">${PB.textSVG(x, G.ly, t, fs, 'cs-bt')}</g>`;
@@ -505,7 +505,8 @@
   function toldPlan(T) {
     const gOf = g => { const G = geo(g.step, g.from || 0, g.N); if (g.T) G.T = [...Array(G.N + 1)].map((x, i) => g.T[i] == null ? '' : g.T[i]); if (g.big) G.big = 1; return G; }, G = gOf(T.G);      // a step may stand on another stick (o.G): the same length counted in 5s, then in 10s
     const fx = t => esc(t).replace(/(\d+ )?(\d+)\/(\d+)(?!\d)/g, m => PB.htmlNum(m)), tk = s => fx(s).replace(/\{([yogab]):([^}]*)\}/g, (_, c, t) => c === 'b' ? B(t) : c === 'a' ? A(t) : `<span class="dm-${c}">${t}</span>`);
-    const L = T.st.concat(T.end).map((o, i, l) => { const D = Object.assign(cl(o.G ? gOf(o.G) : G), { L: [], H: o.H || [] }); for (let k = 0; k <= D.N; k++) D.L.push((o.L || {})[k] || ''); return { say: i < l.length - 1 ? tk(o.s) : tk(o.s) + TK.EQ.end(tk(o.why), tk(o.echo)), D }; });
+    const L = T.st.concat(T.end).map((o, i, l) => { const D = Object.assign(cl(o.G ? gOf(o.G) : G), { L: [], H: o.H || [] }); for (let k = 0; k <= D.N; k++) D.L.push((o.L || {})[k] || ''); const S = l.filter(q => (q.G || 0) === (o.G || 0) || q.G && o.G && q.G.step === o.G.step && q.G.N === o.G.N), at = f => D.L.map((x, k) => k).filter(k => S.some(q => f((q.L || {})[k])));
+      D.use = at(v => v); D.bx = at(v => v === 'a' || v === 'q'); return { say: i < l.length - 1 ? tk(o.s) : tk(o.s) + TK.EQ.end(tk(o.why), tk(o.echo)), D }; });
     // the student jumps only where the new jumps go space by space from where the last one landed
     L.forEach((x, i) => { const P = i ? L[i - 1].D.H : [], n = x.D.H.slice(P.length), d = n.length ? n[0].b - n[0].a : 0; if (i && (T.noTry || T.st.some(o => o.G) || G.T || Math.abs(d) !== 1 || n.some((h, k) => h.b - h.a !== d || k && h.a !== n[k - 1].b))) x.try = null; });
     const eq = T.eq && (done => T.eq.map(([c, t]) => c === 'a' ? TK.EQ.a(t, done) : c === 'g' ? TK.EQ.g(t) : c === 'o' ? TK.EQ.op(t) : `<span class="eq-w">${esc(t)}</span>`).join(''));
