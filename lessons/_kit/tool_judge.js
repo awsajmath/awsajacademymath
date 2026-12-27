@@ -173,9 +173,12 @@ function judge(p, tool) {
   return { is: 'read', why: k.some(x => aw.includes(x)) ? 'the answer is not in the last step' : 'the words of the answer are never said' };
 }
 // all tools of a problem. Two tools that share the work (one shows 5 × 8, the other 4 × 8) say the whole answer together: they stay on
+// The tools after the first three (at: x...) are judged one by one: a tool there has to say the whole answer itself
+const isExtra = t => /^x/.test(String(t.at));
 function judgeRow(p) {
+  if (p.tools.some(isExtra)) { const M = p.tools.filter(t => !isExtra(t)), J = judgeRow(Object.assign({}, p, { tools: M })); return p.tools.map(t => (isExtra(t) ? judge(p, t) : J[M.indexOf(t)])); }
   const R = p.tools.map(t => judge(p, t)), off = R.map((r, i) => (r.is === 'off' ? i : -1)).filter(i => i >= 0);
   if (off.length > 1 && judge(p, { parts: off.flatMap(i => p.tools[i].parts) }).is === 'fits') off.forEach(i => { R[i] = { is: 'part', why: R[i].why + '; the other tools of this problem do' }; });
   return R;
 }
-module.exports = { judge, judgeRow, numbers, asked };
+module.exports = { judge, judgeRow, isExtra, numbers, asked };

@@ -210,15 +210,6 @@
   },
   {
    "n": 24,
-   "say": "One card is the tens. One card is the ones.",
-   "ask": "Which card tells how many tens?",
-   "look_for": {
-    "right": "3 groups of ten and 5 more. 35 in all · 2 groups of ten and 3 more. 23 in all. 25, 32, 52 and 53 also work.",
-    "mistake": "Adds the cards: 3 and 5 make 8."
-   }
-  },
-  {
-   "n": 25,
    "say": "Let's check Reem's frames.",
    "ask": "Is Reem right?",
    "look_for": {
@@ -227,7 +218,7 @@
    }
   },
   {
-   "n": 26,
+   "n": 25,
    "say": "Let's check Dana's groups.",
    "ask": "Is Dana right?",
    "look_for": {
@@ -236,7 +227,7 @@
    }
   },
   {
-   "n": 27,
+   "n": 26,
    "say": "Let's compare packs and loose pencils.",
    "ask": "Who has more?",
    "look_for": {
@@ -245,7 +236,7 @@
    }
   },
   {
-   "n": 28,
+   "n": 27,
    "say": "Let's circle 3 groups of ten.",
    "ask": "How many in all?",
    "look_for": {
@@ -254,21 +245,30 @@
    }
   },
   {
-   "n": 29,
-   "say": "Let's find 4 tens and 5 more.",
-   "ask": "Which number is 4 tens and 5 more?",
-   "look_for": {
-    "right": "b) 45",
-    "mistake": "Circles 405: writes 40, then 5."
-   }
-  },
-  {
-   "n": 30,
+   "n": 28,
    "say": "Each rod is 10 cubes.",
    "ask": "How many cubes in all?",
    "look_for": {
     "right": "35",
     "mistake": "Writes 8: adds 3 and 5."
+   }
+  },
+  {
+   "n": 29,
+   "say": "One card is the tens. One card is the ones.",
+   "ask": "Which card tells how many tens?",
+   "look_for": {
+    "right": "3 groups of ten and 5 more. 35 in all · 2 groups of ten and 3 more. 23 in all. 25, 32, 52 and 53 also work.",
+    "mistake": "Adds the cards: 3 and 5 make 8."
+   }
+  },
+  {
+   "n": 30,
+   "say": "Let's find 4 tens and 5 more.",
+   "ask": "Which number is 4 tens and 5 more?",
+   "look_for": {
+    "right": "b) 45",
+    "mistake": "Circles 405: writes 40, then 5."
    }
   }
  ]

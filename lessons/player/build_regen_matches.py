@@ -9,7 +9,8 @@ and writes ONE small data file for the player (no problem text):
     {"v": 1, "lessons": {lessonId: [[part, n, type, params, hide], ...]}}
     (a word problem tagged by hand in lessons/regen/banks/wp_tags.json gets the word-problem bank's type: wp_tagged)
     lessonId = the lesson def's id (= window.LESSON.id on the lesson page)
-    part     = "prereq" | "ido" | "wedo" | "youdo" | "exit";  n = the problem's index in that list of the def
+    part     = "prereq" | "ido" | "wedo" | "youdo" | "exit";  n = the problem's index in that list of the def (-1: no buttons,
+               only the Extra practice sheet reads it)
     params   = the engine params: grade, the wording's parameters and tier (the lesson problem's own size: coverage.py
                params_for / tiers_for for CPV, coverage_strands.py params_for / tiers_for for the strands)
     hide     = "" or "e" (Regen.canEasier is false: no Easier button), "h" (Regen.canHarder is false: no Harder button), "eh"
@@ -95,6 +96,7 @@ def collect():
             # the lesson problem's own level (coverage_strands.params_for: its wording and size; a CPV type in a strand's
             # rules reads its wording and number like the CPV lessons do)
             out.append((r["grade"], r["lesson"], r["part"], r["n"], t, cs.params_for(t, r["text"], r["grade"], r.get("answer", ""), r.get("pic", ())), r["text"]))
+    out += review_matches()
     # the warm-up boxes of every lesson (Tim, 5 Dec, "Regenerate buttons everywhere"): matched like lesson problems
     wrows = warm_rows()
     witems = []
@@ -119,10 +121,114 @@ def collect():
     k = [i for i, it in enumerate(out) if "key" in it[5] or "n" in it[5]]
     for i, Q in zip(k, cs.tiers_for([(out[i][4], out[i][5]) for i in k])):
         out[i] = out[i][:5] + (Q,) + out[i][6:]
-    return hand_tagged(wp_tagged(out)), skipped
+    now = lesson_words()
+    return closed(hand_tagged(wp_tagged(out, now), now)), skipped
 
 
-def wp_tagged(out):
+REVIEW_NOT = [  # read by a person, 27 Dec: the type's new problem trains another skill than the review problem, so no buttons: (type, words)
+    ("addsub_bond", r"Make 10 first"), ("addsub_missing", r"\bfirst\b"), ("addsub_tens", r"\b2 \w*\s?(?:facts|missing)|Find the missing number"),
+    ("addsub_objects", r"\bleft\b|not blue|2 facts"), ("addsub_numberline", r"not blue|\bleft\b"), ("count", r"\btens?\b|bundle|\bpack\b|full row"),
+    ("tensones", r"Circle the word|\?.*Write the tens"), ("fractions_shaded", r"1 whole"), ("multdiv_column", r"Use \d+ ="),
+    ("times10", r"Break"), ("multdiv_divide", r"Break|parts"),
+]
+REVIEW_OF = {}  # (review day, part, n) -> the old lesson the problem comes from
+
+
+def review_matches():
+    """the mixed review days (index.json "review_days"): each problem names the old lesson it comes from (_r.src), and is matched
+    with the rules of that lesson's strand"""
+    idx = json.loads((ROOT / "lessons" / "index.json").read_text(encoding="utf-8"))
+    days = [(d["grade"], d["id"]) for d in idx.get("review_days", [])]
+    if not days:
+        return []
+    lesson = {(x["grade"], html.unescape(x["title"])): x["id"] for x in idx["lessons"]}
+    cpv_ids, files = {l for g, l in cpv.cpv_lessons()}, [cs.load_rules(f) for f in cs.rules_files()]
+    strands = {s: {l for g, l in cs.strand_lessons(s)} for s, nyet, rules in files}
+    out, seen, items, rows, srows, old = [], set(), [], [], [], {}
+    import contextlib, io
+    sys.path.insert(0, str(cpv.KIT))
+    with contextlib.redirect_stdout(io.StringIO()), contextlib.redirect_stderr(io.StringIO()):
+        import lessons as LS
+    for L in LS.LESSONS:                 # the same reading as coverage.rows() and coverage_strands.strand_rows()
+        g = next((g for g, l in days if l == L["id"]), None)
+        for part, n, p in [(part, n, p) for part in ("wedo", "youdo") for n, p in enumerate(L.get(part) or [])] if g else []:
+            old[(L["id"], part, n)] = lesson.get((g, html.unescape((p.get("_r") or {}).get("src", ""))))
+            t = cs._text(p.get("prompt")) + " | " + cs._text(p.get("work") or p.get("q"))
+            svg = cs._text(p.get("svg")) + " " + " ".join(re.findall(r"<svg.*?</svg>", t, flags=re.S))
+            pic = cs.PicNums(cs.pic_numbers(svg)); pic.svg = svg
+            t = re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", " ", re.sub(r"<svg.*?</svg>", "[PIC]", t, flags=re.S)))).strip()
+            r = dict(grade=g, lesson=L["id"], part=part, n=n, text=t, answer="" if p.get("a") is None else html.unescape(str(p["a"])))
+            rows.append(dict(r, pic=bool(p.get("svg")) or "[PIC]" in t))
+            srows.append(dict(r, pic=pic, pictext=cs.PicText(cs.pic_text(svg), svg)))
+    REVIEW_OF.update(old)
+    for r in rows:
+        k = (r["lesson"], r["part"], r["n"])
+        t = cpv.classify(r["text"], r["grade"], r["answer"]) if old.get(k) in cpv_ids else None
+        if t:
+            items.append((r, t, cpv.params_for(t, r["text"], r["grade"], r["answer"])))
+    for (r, t, P), Q in zip(items, cpv.tiers_for([(t, P) for r, t, P in items])):
+        seen.add((r["lesson"], r["part"], r["n"]))
+        out.append((r["grade"], r["lesson"], r["part"], r["n"], t, Q, r["text"]))
+    for strand, nyet, rules in files:
+        for r in srows:
+            k = (r["lesson"], r["part"], r["n"])
+            if k in seen or old.get(k) not in strands[strand]:
+                continue
+            t = cs.classify(r["text"], r["grade"], nyet, rules, r.get("pictext", ""))
+            if t:
+                seen.add(k)
+                out.append((r["grade"], r["lesson"], r["part"], r["n"], t, cs.params_for(t, r["text"], r["grade"], r.get("answer", ""), r.get("pic", ())), r["text"]))
+    return [x for x in out if not any(x[4] == t and re.search(w, x[6], re.I) for t, w in REVIEW_NOT)]
+
+
+def lesson_words():
+    """{(lesson, part, n): "the prompt | the work"} of every problem as the lessons have it now"""
+    import contextlib, io
+    sys.path.insert(0, str(cpv.KIT))
+    with contextlib.redirect_stdout(io.StringIO()), contextlib.redirect_stderr(io.StringIO()):
+        import lessons as LS
+    clean = lambda t: re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", " ", re.sub(r"<svg.*?</svg>", "[PIC]", t, flags=re.S)))).strip()
+    return {(L["id"], part, n): clean(cs._text(p.get("prompt")) + " | " + cs._text(p.get("work") or p.get("q")))
+            for L in LS.LESSONS for part in PARTS for n, p in enumerate(L.get(part) or [])}
+
+
+def words(s):
+    return re.sub(r"[^a-z0-9]+", " ", html.unescape(re.sub(r"<[^>]+>", " ", s.replace("[PIC]", " "))).lower()).strip()
+
+
+def same_problem(q, text):
+    """is a tag's own copy of its problem (q) still the problem the lesson has (text)? Names and small wording edits are fine."""
+    a, b = words(q), words(text)
+    if not a or not b or a in b or b in a:
+        return True
+    A, B = set(a.split()), set(b.split())
+    return len(A & B) > 0.8 * len(A | B) and re.findall(r"\d+", a) == re.findall(r"\d+", b)
+
+
+# an open problem ("Find 3 ways.", "Use 2 cards to make ..."): the engine's types ask for one answer, so a new problem would be
+# another, easier kind. No buttons, except for a type that asks for ways itself
+OPEN = re.compile(r"\bfind (?:all |all the )?(?:\d )?(?:different )?ways\b|\bfind both ways|\bfind all \d\b|\bfind \d (?:numbers|ways)\b|\bin 2 different ways|"
+                  r"\buse (?:all )?\d (?:blue |red )?cards?\b|\buse the cards\. make|\bchoose \d cards|\bpick a (?:whole|number)|\bwhat could\b|"
+                  r"\bmake \d+\. add one time|\bone (?:is 1 more than|comes just after) the other|\bmake \d facts|\bfind all the (?:numbers|ways|numerators|points|equivalent)", re.I)
+OPEN_OK = {"pv_ways", "match_ways", "fractions_twoways", "fl_open", "multdiv_combos", "est_arrow"}
+NOT = [("pk_draw", r"^\W*Circle"), ("addsub_objects", r"\btake some away")]  # read by a person, 27 Dec: the type makes another kind: (type, words)
+
+
+def closed(out):
+    """the matches without the open problems. A lesson whose only taught match was an open one keeps it as n = -1: no slide has
+    it, so no buttons, and the Extra practice sheet (xpsheet.js) still knows the lesson's skill"""
+    ok = lambda it: (it[4] in OPEN_OK or not OPEN.search(it[6])) and not any(it[4] == t and re.search(w, it[6], re.I) for t, w in NOT)
+    taught = lambda it: it[2] in PARTS[1:]
+    left = [it for it in out if ok(it)]
+    have = {it[1] for it in left if taught(it)}
+    for it in out:
+        if not ok(it) and taught(it) and it[1] not in have:
+            have.add(it[1])
+            left.append(it[:3] + (-1,) + it[4:])
+    return left
+
+
+def wp_tagged(out, now):
     """the word-problem bank (L1, Tim 11 Dec): a word problem tagged BY HAND in lessons/regen/banks/wp_tags.json gets the
     bank's type for its schema (wp_puttogether ...), its unknown and its band; the tag replaces any match the wording rules
     made. No regex picks a bank type: an untagged problem never gets one (lessons/regen/wp_audit.py checks this)."""
@@ -130,6 +236,9 @@ def wp_tagged(out):
     at = {(it[1], it[2], it[3]): i for i, it in enumerate(out)}
     for key, tg in tags.items():
         l, part, n = key.split("|")
+        if not same_problem(tg["q"], now.get((l, part, int(n)), "")):
+            print(f"  old tag, not used (the lesson has another problem there now): {key}")
+            continue
         g = "K" if l.startswith("K_") else l.split("_")[0]
         row = (g, l, part, int(n), tg["type"], {"grade": g, "tier": tg["band"], "unknown": tg["unknown"]}, tg["q"])
         i = at.get((l, part, int(n)))
@@ -140,13 +249,16 @@ def wp_tagged(out):
     return out
 
 
-def hand_tagged(out):
+def hand_tagged(out, now):
     """number problems matched BY HAND in lessons/regen/banks/hand_tags.json (the wording rules do not know their words):
     the engine type and its params as written there; the tag replaces any match the wording rules made."""
     tags = json.loads((REGEN / "banks" / "hand_tags.json").read_text(encoding="utf-8"))["tags"]
     at = {(it[1], it[2], it[3]): i for i, it in enumerate(out)}
     for key, tg in tags.items():
         l, part, n = key.split("|")
+        if not same_problem(tg["q"], now.get((l, part, int(n)), "")):
+            print(f"  old tag, not used (the lesson has another problem there now): {key}")
+            continue
         row = (tg["params"]["grade"], l, part, int(n), tg["type"], dict(tg["params"]), tg["q"])
         i = at.get((l, part, int(n)))
         if i is None:
@@ -167,7 +279,7 @@ def warm_rows():
     with contextlib.redirect_stdout(io.StringIO()), contextlib.redirect_stderr(io.StringIO()):
         import lessons as LS
         import render_html as RH
-    out = []
+    out, other = [], page_other()
     clean = lambda x: re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", " ", x))).strip()
     for L in LS.LESSONS:
         g = str(L.get("grade", ""))
@@ -181,8 +293,17 @@ def warm_rows():
             q = re.sub(r"<svg.*?</svg>", "[PIC]", q, flags=re.S)
             cut = re.search(r"<(p|div)\b", q)
             head, rest = (q[:cut.start()], q[cut.start():]) if cut else ("", q)
-            out.append(dict(grade=grade, lesson=L["id"], part="warm", n=i, text=clean(head) + " | " + clean(rest), answer=html.unescape(str(w.get("a", ""))), pic=pic))
+            row = dict(grade=grade, lesson=L["id"], part="warm", n=i, text=clean(head) + " | " + clean(rest), answer=html.unescape(str(w.get("a", ""))), pic=pic)
+            shown = other.get(f"{L['id']}|warm|{i}", {}).get("as")
+            if shown:   # the slide shows another problem than the def: matched by the slide's
+                row.update(text=shown[0], answer=shown[1], pic=[])
+            out.append(row)
     return out
+
+
+def page_other():
+    """{"lesson|part|n": {"slide", "as"}}: the problems whose slide shows another problem than the def (banks/page_other.json)"""
+    return json.loads((REGEN / "banks" / "page_other.json").read_text(encoding="utf-8"))["pages"]
 
 
 def check(items):
@@ -236,8 +357,9 @@ def page_slots(path):
     lis = yl[0].select(".ylist > li") if yl else []
     single = [x for x in secs if x.get("data-sec") == "You Do" and x.select(":scope > .badge.pb") and not bar(x).startswith("Extra Practice")]
     yd = [k for k in GP if k.startswith("youdo-") and re.match(r"You Do \d+", GP[k]["label"])]
+    y0 = min((num(k, "You Do") for k in yd), default=0)   # a mixed review day numbers its You Do 5 to 8
     for k in yd:
-        i, n = num(k, "You Do"), int(k.split("-")[1])
+        i, n = num(k, "You Do") - y0, int(k.split("-")[1])
         if len(lis) == len(yd): at[("youdo", n)] = [lis[i]] + yl[0].select("template.ypop")[i:i + 1]   # a row shows its prompt; its big copy has the rest
         elif len(single) == len(yd): at[("youdo", n)] = single[i]
     # Exit: the exit slide's boxes ("Exit 2" is box 2)
@@ -540,14 +662,17 @@ def ladders(data, grades):
             frontier = new
         return out
 
+    # a review day teaches no new skill: it never decides another problem's levels, and its own follow the old lesson
+    days = {k[0] for k in REVIEW_OF}
+    taught = {l: ms for l, ms in data.items() if l not in days}
     cnt = Counter()
-    for l, ms in data.items():
+    for l, ms in taught.items():
         for m in ms:
             if m[0] not in ("warm", "prereq"):
                 cnt[(m[3].get("grade"), m[2], l)] += 1
     home, wps = {}, {}
     later = defaultdict(list)  # (type, grade) -> the lessons' own levels, the ones used most first (NEXT_TYPE)
-    seenp = Counter((m[2], m[3].get("grade") or grades.get(l), json.dumps(m[3], sort_keys=True)) for l, ms in data.items() for m in ms)
+    seenp = Counter((m[2], m[3].get("grade") or grades.get(l), json.dumps(m[3], sort_keys=True)) for l, ms in taught.items() for m in ms)
     for (a, b, q), _c in sorted(seenp.items(), key=lambda kv: (-kv[1], kv[0])):
         later[(a, b)].append(json.loads(q))
     for (g, t, l), c in sorted(cnt.items(), key=lambda kv: -kv[1]):
@@ -564,7 +689,7 @@ def ladders(data, grades):
                         label="Prerequisite: {label} (this lesson's Check)") for x in ms if x[0] == "prereq" and not (x[0] == part and x[1] == n)]
             # a warm-up or Check problem reviews an earlier skill: its ladder follows the lesson that teaches that skill
             # (the lesson of that grade with the most problems of its type), not this lesson
-            st = lstep.get(l)
+            st = lstep.get(REVIEW_OF.get((l, part, n)) or l)
             if part in ("warm", "prereq"):
                 h = home.get((g, t))
                 st = lstep.get(h, st) if h else (None if part == "warm" else st)
@@ -650,13 +775,41 @@ def wp_ladder(t, P, g):
 WP_BELOW = {("wp_puttogether", "K"): ["w3", "w5"], ("wp_takeaway", "K"): ["w3", "w5"], ("wp_equalgroups", "G2"): ["pic", "small"]}
 
 
+def slide_words(el):
+    """the words on the slide, no pictures (lessons/regen/banks/page_other.json keeps them)"""
+    e = el[0] if isinstance(el, list) else el
+    t = " ".join(x for x in e.find_all(string=True) if x.find_parent("svg") is None)
+    return re.sub(r"[^a-z0-9+×÷−]+", " ", t.lower()).strip()[:160]
+
+
 def nums(s):
     return {x.replace(",", "") for x in re.findall(r"\d[\d,]*\d|\d", s)}
+
+
+def keep_others(data, specs):
+    """--review: puts every lesson that is not a review day back as the file on disk has it. Returns the specs of both."""
+    old = json.loads(OUT.read_text(encoding="utf-8"))
+    days, rows = {k[0] for k in REVIEW_OF}, list(old["specs"])
+    at = {json.dumps(x, sort_keys=True): i for i, x in enumerate(rows)}
+    def ref(i):
+        k = json.dumps(specs[i], sort_keys=True)
+        if k not in at:
+            at[k] = len(rows); rows.append(specs[i])
+        return at[k]
+    for l in days & set(data):
+        for m in data[l]:
+            if len(m) > 5:
+                m[5] = {**m[5], "p": [ref(i) for i in m[5]["p"]], "e": [ref(i) for i in m[5]["e"]]}
+    for l in [l for l in data if l not in days]:
+        del data[l]
+    data.update({l: v for l, v in old["lessons"].items() if l not in days})
+    return rows
 
 
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--report")
+    ap.add_argument("--review", action="store_true", help="write the mixed review days only; every other lesson keeps what the file has")
     a = ap.parse_args()
     items, skipped = collect()
     errs = check(items)
@@ -664,6 +817,7 @@ def main():
     pages = lesson_pages()
     slots = {}
     by = defaultdict(Counter)
+    other = page_other()
     data = defaultdict(list)
     for (g, l, part, n, t, P, text), e in zip(items, errs):
         if isinstance(e, str):
@@ -673,6 +827,9 @@ def main():
         if l not in slots:
             slots.clear()  # one lesson's page at a time (every page at once took 4.7 GB)
             slots[l] = page_slots(pages[l]) if l in pages else None
+        if n < 0:   # for the Extra practice sheet only (closed)
+            data[l].append([part, n, t, {k: v for k, v in P.items() if v is not None}, ""])
+            continue
         el = (slots[l] or {}).get((part, n))
         if el is None:
             why = "no page" if l not in pages else "no map" if slots[l] is None else "not placed"
@@ -684,6 +841,12 @@ def main():
         have = set().union(*(nums(x.get_text(" ")) for x in (el if isinstance(el, list) else [el])))
         if len(want - have) > len(want) // 2:
             by[g]["text differs"] += 1
+            continue
+        o = other.get(f"{l}|{part}|{n}")
+        if o and (o["slide"] != slide_words(el) or "as" not in o):
+            by[g]["other problem"] += 1
+            if o["slide"] != slide_words(el):
+                print(f"  page_other.json: {l}|{part}|{n} has new words on its slide, read it again: no buttons")
             continue
         by[g]["on screen"] += 1
         # the 5th item: what to hide ("e": no Easier, the lesson problem is already the easiest kind; "h": no Harder)
@@ -701,6 +864,8 @@ def main():
         data[l][i] = data[l][i][:4] + [("" if below else "e") + ("" if above else "h"), L]
     if nolad:
         print("  no ladder:", dict(nolad.most_common(5)))
+    if a.review:
+        specs = keep_others(data, specs)
     OUT.write_text(json.dumps({"v": 2, "specs": specs, "lessons": {k: data[k] for k in sorted(data)}}, separators=(",", ":"), ensure_ascii=False) + "\n")
     order = ["PK", "K", "G1", "G2", "G3", "G4", "G5"]
     tot = Counter()
@@ -713,7 +878,7 @@ def main():
             un = by[g]["not placed"] + by[g]["text differs"] + by[g]["no page"] + by[g]["no map"]
             print(f"  {g:3} matched {by[g]['matched']:5}  on screen {by[g]['on screen']:5}  unmatched {un:4}"
                   f" (count off {by[g]['not placed']}, numbers differ {by[g]['text differs']}, no page {by[g]['no page']},"
-                  f" no problem map {by[g]['no map']})  engine failed {by[g]['engine']}")
+                  f" no problem map {by[g]['no map']}), another problem on the slide {by[g]['other problem']}  engine failed {by[g]['engine']}")
     print(f"  all: matched {tot['matched']}  on screen {tot['on screen']}  count off {tot['not placed']}  numbers differ {tot['text differs']}"
           f"  no page {tot['no page']}  no map {tot['no map']}  engine failed {tot['engine']}")
     if a.report:

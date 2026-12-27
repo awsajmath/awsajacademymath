@@ -183,15 +183,6 @@
   },
   {
    "n": 21,
-   "say": "All 4 faces are triangles.",
-   "ask": "What shape does it make?",
-   "look_for": {
-    "right": "d) triangular-based pyramid",
-    "mistake": "Chooses square-based pyramid: sees the 4 triangles and forgets it has a square too."
-   }
-  },
-  {
-   "n": 22,
    "say": "Count the faces and name their shapes.",
    "ask": "What shape does this net make?",
    "look_for": {
@@ -200,12 +191,21 @@
    }
   },
   {
-   "n": 23,
+   "n": 22,
    "say": "Count the faces.",
    "ask": "What shape does this net make?",
    "look_for": {
     "right": "b) rectangular prism",
     "mistake": "Chooses cube: does not see that 4 faces are long rectangles, not squares."
+   }
+  },
+  {
+   "n": 23,
+   "say": "All 4 faces are triangles.",
+   "ask": "What shape does it make?",
+   "look_for": {
+    "right": "d) triangular-based pyramid",
+    "mistake": "Chooses square-based pyramid: sees the 4 triangles and forgets it has a square too."
    }
   },
   {

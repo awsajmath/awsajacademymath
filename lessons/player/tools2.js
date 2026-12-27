@@ -1227,7 +1227,8 @@
     heart: c => `<path d="M50 86 C20 64 8 46 14 30 C20 14 42 12 50 30 C58 12 80 14 86 30 C92 46 80 64 50 86 Z" fill="${c}" stroke="${INK}" stroke-width="5" stroke-linejoin="round"/>`,
   };
   // pictures drawn side-on, facing right (car) or left (fish): turned so that they face up, the way the character faces
-  const SIDE_ON = { car: -90, fish: 90 };
+  const FACE = (kind, h) => SIDE_ON[kind] && h * 90 % 360 === 270 ? 'scale(-1 1) rotate(90)' : `rotate(${h * 90})`;      // facing left: a mirror picture, not one upside down
+  const SIDE_ON = { car: -90, bus: -90, fish: 90 };
   const SHAPE_COL = { circle: 'blue', square: 'red', triangle: 'green', heart: 'pink' };
   const PIC = k => { k = String(k == null ? '' : k).toLowerCase(); return SHAPE_ICON[k] ? (c => SHAPE_ICON[k](colOf(c || SHAPE_COL[k]))) : ICON[k] ? (c => ICON[k](colOf(c || KIND_COL[k]))) : null; };
   function charSVG(kind, s, col) {
@@ -2086,5 +2087,5 @@
     // balance: the scale as a balance; left, right (lists of things: cube, apple, teddy, ...)
     balance: ['⚖ Balance', c => { const g = c && c.k ? c : null; open('p-scale', 'Balance', Object.assign({ k: 'balance' }, g || {}, { mode: 'balance' }), scale, 110, 60); }],
   });
-  window.AwsajTools2 = { keys: Object.keys(X), parseRule, applyRule, dotPos, parseRoute, pairs, ICON, KIND_COL, charSVG, PIC, quarters, dirOf, turnName, wayWord, PIPS, niceStep, listOf, CONV, OBJ, BLOCKS, TANGRAM, PSETS, pshape };   // the kit tools reuse these (tk/*.js); ICON, KIND_COL: the kit picture counters (tk/objects.js)
+  window.AwsajTools2 = { keys: Object.keys(X), parseRule, applyRule, dotPos, parseRoute, pairs, ICON, KIND_COL, charSVG, faceWay: FACE, PIC, quarters, dirOf, turnName, wayWord, PIPS, niceStep, listOf, CONV, OBJ, BLOCKS, TANGRAM, PSETS, pshape };   // the kit tools reuse these (tk/*.js); ICON, KIND_COL: the kit picture counters (tk/objects.js)
 })();

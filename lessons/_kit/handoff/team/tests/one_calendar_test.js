@@ -98,7 +98,7 @@ const LINE = 'Week 15 · lesson 38 of 40 · Operations and Algebra, lesson 2 of 
       req: U.querySelectorAll('#maLessonList [data-aw-req="1"]').length, sug: U.querySelectorAll('#maLessonList [data-aw-req="0"]').length, txt: U.querySelector('[data-gp-countdown]').textContent }; });
   ok(GP.days === '3', 'grade page: 3 school days before the domain assessment (Wed 6 Jan, S01 B): ' + GP.days);
   ok(/school days before the domain assessment/.test(GP.txt), 'grade page: countdown wording: ' + GP.txt);
-  ok(/40 lessons/.test(GP.meta) && GP.pace === '40 lessons', 'grade page: the domain has 40 lessons, as Home and My Teaching: ' + GP.meta + ' / ' + GP.pace);
+  ok(/^This week, W15/.test(GP.meta) && GP.pace === '40 lessons', 'grade page: the domain has 40 lessons, as Home and My Teaching: ' + GP.meta + ' / ' + GP.pace);
   ok(GP.req >= 1 && GP.sug >= 1, 'grade page: REQUIRED and SUGGESTED tags on the assessments: ' + GP.req + ' / ' + GP.sug);
 
   // ---- the Assessments page

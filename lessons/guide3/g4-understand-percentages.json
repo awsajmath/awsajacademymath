@@ -165,15 +165,6 @@
   },
   {
    "n": 19,
-   "say": "Check every bar to see if half is shaded.",
-   "ask": "Which bars show 50%?",
-   "look_for": {
-    "right": "c) the middle and bottom bars",
-    "mistake": "Circles only the middle bar: does not see that 3 of 6 parts is also half."
-   }
-  },
-  {
-   "n": 20,
    "say": "Each column is 10%.",
    "ask": "What percent is shaded?",
    "look_for": {
@@ -182,12 +173,21 @@
    }
   },
   {
-   "n": 21,
+   "n": 20,
    "say": "Each part is worth 10%.",
    "ask": "What percent is shaded?",
    "look_for": {
     "right": "30%",
     "mistake": "Writes 3%: counts parts, not percent."
+   }
+  },
+  {
+   "n": 21,
+   "say": "Check every bar to see if half is shaded.",
+   "ask": "Which bars show 50%?",
+   "look_for": {
+    "right": "c) the middle and bottom bars",
+    "mistake": "Circles only the middle bar: does not see that 3 of 6 parts is also half."
    }
   },
   {

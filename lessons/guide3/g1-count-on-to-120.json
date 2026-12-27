@@ -201,15 +201,6 @@
   },
   {
    "n": 23,
-   "say": "Count back, so the numbers get smaller.",
-   "ask": "What comes before 119?",
-   "look_for": {
-    "right": "118, 117, 116",
-    "mistake": "Counts up and writes 120, 121."
-   }
-  },
-  {
-   "n": 24,
    "say": "Count on in 1s past 109.",
    "ask": "What comes after 109?",
    "look_for": {
@@ -218,25 +209,7 @@
    }
   },
   {
-   "n": 25,
-   "say": "Look above or beside each gap.",
-   "ask": "What comes after 99?",
-   "look_for": {
-    "right": "98, 100 · 107, 109 · 118, 120",
-    "mistake": "Writes 910 after 99."
-   }
-  },
-  {
-   "n": 26,
-   "say": "Pick a start. Count each jump to 103.",
-   "ask": "How many jumps to 103?",
-   "look_for": {
-    "right": "Start at 98. Count on 5. Land on 103 · Start at 95. Count on 8. Land on 103. Any start before 100 works. Check on the track.",
-    "mistake": "Counts the start number as jump 1."
-   }
-  },
-  {
-   "n": 27,
+   "n": 24,
    "say": "Do not count 100, so start at 101.",
    "ask": "What is 10 more than 100?",
    "look_for": {
@@ -245,7 +218,7 @@
    }
   },
   {
-   "n": 28,
+   "n": 25,
    "say": "Start at 109, but do not count 109.",
    "ask": "Where do we land after 7 jumps from 109?",
    "look_for": {
@@ -254,7 +227,7 @@
    }
   },
   {
-   "n": 29,
+   "n": 26,
    "say": "Read each number out loud, then find one hundred nine.",
    "ask": "How do we write one hundred nine?",
    "look_for": {
@@ -263,7 +236,7 @@
    }
   },
   {
-   "n": 30,
+   "n": 27,
    "say": "Think about what comes after 99.",
    "ask": "What comes after 99? What comes after 100?",
    "look_for": {
@@ -272,12 +245,39 @@
    }
   },
   {
-   "n": 31,
+   "n": 28,
+   "say": "Count back, so the numbers get smaller.",
+   "ask": "What comes before 119?",
+   "look_for": {
+    "right": "118, 117, 116",
+    "mistake": "Counts up and writes 120, 121."
+   }
+  },
+  {
+   "n": 29,
+   "say": "Look above or beside each gap.",
+   "ask": "What comes after 99?",
+   "look_for": {
+    "right": "98, 100 · 107, 109 · 118, 120",
+    "mistake": "Writes 910 after 99."
+   }
+  },
+  {
+   "n": 30,
    "say": "The number under 96 is 10 more.",
    "ask": "What is 10 more than 96?",
    "look_for": {
     "right": "96, 99 · 105, 108",
     "mistake": "Writes 97 under 96, adding 1."
+   }
+  },
+  {
+   "n": 31,
+   "say": "Pick a start. Count each jump to 103.",
+   "ask": "How many jumps to 103?",
+   "look_for": {
+    "right": "Start at 98. Count on 5. Land on 103 · Start at 95. Count on 8. Land on 103. Any start before 100 works. Check on the track.",
+    "mistake": "Counts the start number as jump 1."
    }
   }
  ]

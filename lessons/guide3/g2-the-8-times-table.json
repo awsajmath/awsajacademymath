@@ -183,24 +183,6 @@
   },
   {
    "n": 21,
-   "say": "9 tables with 8 children at each.",
-   "ask": "How many children are there?",
-   "look_for": {
-    "right": "72 children",
-    "mistake": "Writes 17: adds 9 + 8."
-   }
-  },
-  {
-   "n": 22,
-   "say": "Find 40 in the 4s and in the 8s.",
-   "ask": "Is Hamad right?",
-   "look_for": {
-    "right": "Yes. 10 × 4 = 40 and 5 × 8 = 40.",
-    "mistake": "Says no: thinks a number is in one table only."
-   }
-  },
-  {
-   "n": 23,
    "say": "Use 4 × 8 to help find 8 × 8.",
    "ask": "What is 8 × 8?",
    "look_for": {
@@ -209,12 +191,30 @@
    }
   },
   {
-   "n": 24,
+   "n": 22,
    "say": "There are 4 groups of 8, so count in 8s.",
    "ask": "How many are there?",
    "look_for": {
     "right": "32",
     "mistake": "Writes 12: adds 4 + 8."
+   }
+  },
+  {
+   "n": 23,
+   "say": "9 tables with 8 children at each.",
+   "ask": "How many children are there?",
+   "look_for": {
+    "right": "72 children",
+    "mistake": "Writes 17: adds 9 + 8."
+   }
+  },
+  {
+   "n": 24,
+   "say": "Find 40 in the 4s and in the 8s.",
+   "ask": "Is Hamad right?",
+   "look_for": {
+    "right": "Yes. 10 × 4 = 40 and 5 × 8 = 40.",
+    "mistake": "Says no: thinks a number is in one table only."
    }
   },
   {

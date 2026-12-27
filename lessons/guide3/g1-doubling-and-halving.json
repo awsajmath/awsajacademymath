@@ -174,15 +174,6 @@
   },
   {
    "n": 20,
-   "say": "Use double 4 to help you double 40.",
-   "ask": "What is 40 + 40?",
-   "look_for": {
-    "right": "4 + 4 = 8, so 40 + 40 = 80 (double 40 = 80)",
-    "mistake": "Writes 44, adding 4."
-   }
-  },
-  {
-   "n": 21,
    "say": "The second number is the same as the first.",
    "ask": "What is 6 + 6?",
    "look_for": {
@@ -191,7 +182,7 @@
    }
   },
   {
-   "n": 22,
+   "n": 21,
    "say": "Put one in each box, then go again.",
    "ask": "How many are in each box?",
    "look_for": {
@@ -200,7 +191,25 @@
    }
   },
   {
+   "n": 22,
+   "say": "Put one in each box, then go again.",
+   "ask": "How many are in each box?",
+   "look_for": {
+    "right": "7 in each box. Half of 14 = 7",
+    "mistake": "Writes 12, taking away 2."
+   }
+  },
+  {
    "n": 23,
+   "say": "Use double 4 to help you double 40.",
+   "ask": "What is 40 + 40?",
+   "look_for": {
+    "right": "4 + 4 = 8, so 40 + 40 = 80 (double 40 = 80)",
+    "mistake": "Writes 44, adding 4."
+   }
+  },
+  {
+   "n": 24,
    "say": "Count only one box for the answer.",
    "ask": "What is half of 16?",
    "look_for": {
@@ -209,7 +218,7 @@
    }
   },
   {
-   "n": 24,
+   "n": 25,
    "say": "Count the rods in tens.",
    "ask": "What is 30 + 30?",
    "look_for": {
@@ -218,21 +227,12 @@
    }
   },
   {
-   "n": 25,
+   "n": 26,
    "say": "Find 2 cards that go together first.",
    "ask": "Which card is double 3?",
    "look_for": {
     "right": "Double 3 = 6. Half of 14 = 7 · Double 7 = 14. Half of 12 = 6. Pairs: 3 and 6, 6 and 12, 7 and 14.",
     "mistake": "Puts the greater number first: double 6 = 3."
-   }
-  },
-  {
-   "n": 26,
-   "say": "Put one in each box, then go again.",
-   "ask": "How many are in each box?",
-   "look_for": {
-    "right": "7 in each box. Half of 14 = 7",
-    "mistake": "Writes 12, taking away 2."
    }
   }
  ]

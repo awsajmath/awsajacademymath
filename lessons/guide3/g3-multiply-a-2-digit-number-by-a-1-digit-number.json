@@ -174,24 +174,6 @@
   },
   {
    "n": 20,
-   "say": "In this problem we check Omar's answer.",
-   "ask": "Do you agree?",
-   "look_for": {
-    "right": "Disagree. 3 × 6 = 18: write 8, exchange 1 ten. 4 tens × 6 = 24 tens, + 1 = 25 tens. 258.",
-    "mistake": "Agreeing."
-   }
-  },
-  {
-   "n": 21,
-   "say": "In this problem we find the money for 67 pens.",
-   "ask": "How much money is that?",
-   "look_for": {
-    "right": "67 × 4: 7 × 4 = 28, 60 × 4 = 240, 28 + 240 = 268. QR 268.",
-    "mistake": "Adds 67 + 4."
-   }
-  },
-  {
-   "n": 22,
    "say": "Multiply 7 by 3, then 20 by 3.",
    "ask": "What is 20 × 3?",
    "look_for": {
@@ -200,12 +182,30 @@
    }
   },
   {
-   "n": 23,
+   "n": 21,
    "say": "Multiply the ones, then the tens.",
    "ask": "What is 2 × 5?",
    "look_for": {
     "right": "260",
     "mistake": "Writes 2,510: does not exchange 10 ones."
+   }
+  },
+  {
+   "n": 22,
+   "say": "In this problem we check Omar's answer.",
+   "ask": "Do you agree?",
+   "look_for": {
+    "right": "Disagree. 3 × 6 = 18: write 8, exchange 1 ten. 4 tens × 6 = 24 tens, + 1 = 25 tens. 258.",
+    "mistake": "Agreeing."
+   }
+  },
+  {
+   "n": 23,
+   "say": "In this problem we find the money for 67 pens.",
+   "ask": "How much money is that?",
+   "look_for": {
+    "right": "67 × 4: 7 × 4 = 28, 60 × 4 = 240, 28 + 240 = 268. QR 268.",
+    "mistake": "Adds 67 + 4."
    }
   },
   {

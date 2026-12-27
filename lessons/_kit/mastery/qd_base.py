@@ -30,7 +30,7 @@ def tbl2(g, y=1, W=220, rh=21, vals=None, z=14):
 def bars(g, vals=None, table=False, col=False, hot={}, lab=(), guide=(), lit=(), scale=False, W=220, H=178, block=False, two=None):
     """a bar graph (block: a block graph, one block for each child). vals: None = no bar yet. two = (vals2, names) for a double bar graph"""
     v = g['vals'] if vals is None else vals; n = len(v); st, top = g['step'], g['top']; o, y = tbl2(g, W=W) if table else ('', 0); H = H + (38 if table else 0)
-    y += 15; o += tx(W / 2, y, g['title'], fit(g['title'], W - 6, 15)); y0, yt = H - 37, y + (32 if two else 11); x0 = 26 + 8.6 * len(str(top)); h = (y0 - yt) / (top / st); X1 = W - 5
+    y += 15; o += tx(W / 2, y, g['title'], fit(g['title'], W - 6, 15)); y0, yt = H - 37, y + ((40 if max(*g['vals'], *g.get('v2', [0])) >= top else 32) if two else 11); x0 = 26 + 8.6 * len(str(top)); h = (y0 - yt) / (top / st); X1 = W - 5
     if two:
         a = wide(two[1][0], 13); b = wide(two[1][1], 13); sx = (W - a - b - 52) / 2
         for k, (nm, c) in enumerate(zip(two[1], two[2])): xx = sx + (a + 34) * k; o += bx(xx, y + 5, 12, 12, c) + tx(round(xx + 16, 1), y + 16, nm, 13, a='start')

@@ -172,7 +172,7 @@
      "paper": "g2-shape/standard-pre.pdf",
      "key": "g2-shape/standard-pre-key.pdf",
      "pages": 4,
-     "minutes": 5,
+     "minutes": 11,
      "items": [
       {
        "id": "G2_G_2-standard-pre-1",
@@ -698,7 +698,7 @@
      "paper": "g2-shape/priority-pre.pdf",
      "key": "g2-shape/priority-pre-key.pdf",
      "pages": 4,
-     "minutes": 4,
+     "minutes": 10,
      "items": [
       {
        "id": "G2_G_2-priority-pre-1",
@@ -1139,7 +1139,7 @@
      "paper": "g2-shape/essential-pre.pdf",
      "key": "g2-shape/essential-pre-key.pdf",
      "pages": 4,
-     "minutes": 4,
+     "minutes": 10,
      "items": [
       {
        "id": "G2_G_2-essential-pre-1",

@@ -192,33 +192,6 @@
   },
   {
    "n": 22,
-   "say": "Let's write a subtraction for the shapes.",
-   "ask": "What is the subtraction?",
-   "look_for": {
-    "right": "8 − 5 = 3 (or 8 − 3 = 5)",
-    "mistake": "Counts all 8 shapes again and writes 8 − 8."
-   }
-  },
-  {
-   "n": 23,
-   "say": "Pick a whole. Take away a part. Leave 4.",
-   "ask": "What is the whole? What is the other part?",
-   "look_for": {
-    "right": "6 − 2 = 4 · 9 − 5 = 4. 10 − 6, 8 − 4, 7 − 3 and 5 − 1 also work.",
-    "mistake": "Writes a part first: 2 − 6."
-   }
-  },
-  {
-   "n": 24,
-   "say": "Let's check Wafa's subtraction.",
-   "ask": "Is Wafa right?",
-   "look_for": {
-    "right": "False. The whole comes first: 5 − 2 = 3",
-    "mistake": "Circles True: sees the right numbers in the wrong order."
-   }
-  },
-  {
-   "n": 25,
    "say": "Let's write the subtraction for this model.",
    "ask": "What is the subtraction?",
    "look_for": {
@@ -227,12 +200,39 @@
    }
   },
   {
-   "n": 26,
+   "n": 23,
+   "say": "Let's write a subtraction for the shapes.",
+   "ask": "What is the subtraction?",
+   "look_for": {
+    "right": "8 − 5 = 3 (or 8 − 3 = 5)",
+    "mistake": "Counts all 8 shapes again and writes 8 − 8."
+   }
+  },
+  {
+   "n": 24,
    "say": "Let's find the cars that are not blue.",
    "ask": "How many are not blue?",
    "look_for": {
     "right": "5. 7 − 2 = 5",
     "mistake": "Writes 2: copies the blue part."
+   }
+  },
+  {
+   "n": 25,
+   "say": "Pick a whole. Take away a part. Leave 4.",
+   "ask": "What is the whole? What is the other part?",
+   "look_for": {
+    "right": "6 − 2 = 4 · 9 − 5 = 4. 10 − 6, 8 − 4, 7 − 3 and 5 − 1 also work.",
+    "mistake": "Writes a part first: 2 − 6."
+   }
+  },
+  {
+   "n": 26,
+   "say": "Let's check Wafa's subtraction.",
+   "ask": "Is Wafa right?",
+   "look_for": {
+    "right": "False. The whole comes first: 5 − 2 = 3",
+    "mistake": "Circles True: sees the right numbers in the wrong order."
    }
   }
  ]

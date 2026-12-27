@@ -174,24 +174,6 @@
   },
   {
    "n": 20,
-   "say": "Jump back to the 10 first, then take the rest.",
-   "ask": "What is 254 − 7?",
-   "look_for": {
-    "right": "b) 247",
-    "mistake": "Circling 253: doing 7 − 4."
-   }
-  },
-  {
-   "n": 21,
-   "say": "Take 5 to get to 90, then 3 more.",
-   "ask": "What is 95 − 8?",
-   "look_for": {
-    "right": "90; 87. Ali did 8 − 5. 95 − 8 = 87.",
-    "mistake": "Agrees with Ali: does 8 − 5 = 3 in the ones."
-   }
-  },
-  {
-   "n": 22,
    "say": "Look at how many ones 561 has.",
    "ask": "Does 561 − 3 cross a 10?",
    "look_for": {
@@ -200,12 +182,30 @@
    }
   },
   {
-   "n": 23,
+   "n": 21,
+   "say": "Jump back to the 10 first, then take the rest.",
+   "ask": "What is 254 − 7?",
+   "look_for": {
+    "right": "b) 247",
+    "mistake": "Circling 253: doing 7 − 4."
+   }
+  },
+  {
+   "n": 22,
    "say": "Check each one with jumps on a number line.",
    "ask": "Is 238 − 7 = 221 true?",
    "look_for": {
     "right": "True. False: 238 − 7 = 231.",
     "mistake": "Circles True for 221: takes away 1 ten too many."
+   }
+  },
+  {
+   "n": 23,
+   "say": "Take 5 to get to 90, then 3 more.",
+   "ask": "What is 95 − 8?",
+   "look_for": {
+    "right": "90; 87. Ali did 8 − 5. 95 − 8 = 87.",
+    "mistake": "Agrees with Ali: does 8 − 5 = 3 in the ones."
    }
   },
   {

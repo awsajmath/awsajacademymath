@@ -210,20 +210,20 @@
   },
   {
    "n": 24,
-   "say": "One half is the cubes on 1 plate.",
-   "ask": "Do both plates have the same number?",
-   "look_for": {
-    "right": "One half of 6 is 3 · One half of 10 is 5 · One half of 12 is 6. Check: the 2 plates have the same number.",
-    "mistake": "Picks 7 cubes. Then 1 cube is left."
-   }
-  },
-  {
-   "n": 25,
    "say": "Check the parts are equal.",
    "ask": "Are the parts the same size?",
    "look_for": {
     "right": "No. The parts are not equal (unequal).",
     "mistake": "Says Yes because there are 2 parts."
+   }
+  },
+  {
+   "n": 25,
+   "say": "One half is the cubes on 1 plate.",
+   "ask": "Do both plates have the same number?",
+   "look_for": {
+    "right": "One half of 6 is 3 · One half of 10 is 5 · One half of 12 is 6. Check: the 2 plates have the same number.",
+    "mistake": "Picks 7 cubes. Then 1 cube is left."
    }
   }
  ]

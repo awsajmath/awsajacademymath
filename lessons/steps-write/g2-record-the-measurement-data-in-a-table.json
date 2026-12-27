@@ -202,10 +202,10 @@
   "say": [
    "Pick the key first.",
    "Then add 3.",
-   "brush 5 in key 2 in"
+   "The brush is 5 inches."
   ],
-  "answer": "Brush 5 in key 2 in · brush 7 in key 4 in. Check: brush − key = 3 inches.",
-  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["brush ? in key 2 in"]}]], "write": [{"k": "eq", "rows": ["brush ? in key 2 in"]}, {"k": "eq", "rows": ["brush ? in key 2 in"]}, {"k": "eq", "rows": ["brush 5 in key 2 in"]}, {"k": "eq", "rows": ["brush 5 in key 2 in", "brush 7 in key 4 in"]}]}
+  "answer": "The brush is 5 inches. Key 2 and brush 5, or key 4 and brush 7. Check: brush − key = 3 inches.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own", "marks": [["t", 305.0, 193.0, 2, "r", 36]]}, {"k": "own", "marks": [["t", 305.0, 193.0, 2, "r", 36]]}, {"k": "own", "marks": [["t", 305.0, 193.0, 2, "r", 36], ["t", 305.0, 117.0, 5, "r", 36]]}, {"k": "own", "marks": [["t", 305.0, 117.0, 5, "r", 36], ["t", 505.0, 117.0, 7, "r", 36], ["t", 305.0, 193.0, 2, "r", 36], ["t", 505.0, 193.0, 4, "r", 36]]}]}
  },
  "pre-2": {
   "goal": "We find: the length of the marker to the nearest inch.",

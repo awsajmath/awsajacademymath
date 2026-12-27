@@ -1065,6 +1065,17 @@
     if (window.AwsajKeyParts && !(own && Q.K && planHas(own, { n: numsIn(Q.K.replace(/\([^()]*\)/g, ' ')), v: [] }))) for (const R of window.AwsajKeyParts(Q)) { if (own && (R[0].one ? planHas(own, { n: [], v: R[0].v }) : !R[0].line && !R[0].must && planEnds(own, R[R.length - 1]))) continue; const r = fitParts(ctx, R[0].line || R[0].one || R[0].must ? null : own, R, Q.W); if (r) return r; }
     return null;
   }
+  // still no steps for this problem in this tool: the steps of showmore.js. It hands back a set-up with its steps inside (_p), or
+  // parts, each with such a set-up; true when the tool now has one of them
+  function moreOf(ctx) {
+    if (!window.AwsajShowMore || ctx.opts.problem != null || ctx.opts.store || ctx.opts.as || ctx.loaded._p) return false;
+    const el = probEl(); if (!el) return false;
+    let r = null; try { r = window.AwsajShowMore(moreQ(ctx, el)); } catch (e) { r = null; } if (!r) return false;
+    if (Array.isArray(r)) { const L = fitParts(ctx, null, r); if (!L) return false; ctx.parts = L; ctx.part = null; setPart(ctx, 0, true); return false; }
+    const s = fresh(ctx, ctx.def.init(r, ctx) || {}); ctx.loaded = ctx._pl = r; restore(ctx, JSON.parse(snap(s))); ctx.s.ink = []; ctx.start = snap(ctx.s); if (ctx.def.onReset) ctx.def.onReset(ctx); return true;
+  }
+  // the problem as showmore.js reads it: W its words, X its words and the picture's writing, K its answer key, c the set-up
+  const moreQ = (ctx, el) => { const t = x => String(x || '').replace(/★+/g, ' ').replace(/[–-](?=\s*\d)/g, '−').replace(/[□_]+/g, ' □ ').replace(/\s+/g, ' ').trim(); return { g: String(grade() || '').toLowerCase(), k: ctx.def.key, c: ctx.loaded, W: t(textOf(el, false, true)), X: t(picWords(el)), K: t(probWork(el)) }; };
   // the words with each piece of a picture's writing apart; a fraction drawn in the picture (a line with a number over and under it) is
   // read as a/b, with nothing for an empty box ("1/2 = /4")
   function picWords(el) {
@@ -1153,6 +1164,7 @@
     if (ctx.def.demo && ctx.loaded && ctx._pl !== ctx.loaded) {
       ctx._pl = ctx.loaded; let L = null; try { L = partsOf(ctx, ctx.dplan); } catch (e) { L = null; }
       if (L) { ctx.parts = L; return setPart(ctx, 0, keep); }
+      if (!ctx.dplan && moreOf(ctx)) return replan(ctx, keep);
     }
     if (!ctx.dplan) { if (ctx.mode === 'show') { ctx.stp = null; } ctx.mode = 'try'; return; }
     // a press on Load in Try it stays in Try it (the class works on the problem); opening the tool starts on Show me
@@ -1468,7 +1480,7 @@
     let t = plain0 ? null : st.try; if (typeof t === 'function') { try { t = t(ctx); } catch (e) { t = null; } }
     const box = (a, o) => { const same = !(o && o.own) && slots.findIndex(s => s.a === a && !s.own); const i = same !== false && same >= 0 ? same : slots.push(Object.assign({ a, v: '' }, o)) - 1; return `<span data-slot="${i}"></span>`; };
     if (t && (t.ask || t.move)) {
-      const html = String(t.ask || '').replace(/\[\[([^\]]+)\]\]/g, (m, x) => { const c = x.match(/^(.*\|.*):(.*)$/); return c ? box(c[2], { opts: c[1].split('|') }) : box(x); });
+      const html = slideWords(ctx, String(t.ask || '')).replace(/\[\[([^\]]+)\]\]/g, (m, x) => { const c = x.match(/^(.*\|.*):(.*)$/); return c ? box(c[2], { opts: c[1].split('|') }) : box(x); });
       return { k, html, slots, move: !!t.move, start: t.start, check: t.check, hint: t.hint };
     }
     const el = document.createElement('div'); el.innerHTML = st.say; el.querySelectorAll('.dm-whyl, .dm-echo, .dm-rhyme' + (plain0 ? ', .dm-fin' : '')).forEach(x => x.remove()); let eqR = false;
@@ -1514,7 +1526,7 @@
   function tryDone(ctx, shown) { const t = ctx.tr; t.ok = !shown; t.done = true; t.msg = ''; ctx.mode = 'show'; ctx.stp.i = t.k; goStepQuiet(ctx, t.k); goDemo(ctx, t.k + 1); }
   function tryCheck(ctx) {
     const t = ctx.tr; if (!t || t.done) return;
-    const no = (m, i) => { t.msg = m; t.bad = true; if (i != null) t.at = i; paintDemo(ctx); };
+    const no = (m, i) => { t.msg = slideWords(ctx, m); t.bad = true; if (i != null) t.at = i; paintDemo(ctx); };
     const e = t.slots.findIndex(s => !s.say && s.v === ''); if (e >= 0) { t.bad = false; t.msg = t.slots[e].opts ? 'Pick one.' : t.slots.length > 1 ? 'Fill every box.' : 'Write a number in the box.'; t.at = e; return paintDemo(ctx); }
     if (t.move) { let r = true; if (t.check) { try { r = t.check(ctx.s, ctx); } catch (x) { r = true; } } if (r !== true) { t.tries++; return no(r || t.hint || 'Look at the picture.'); } }
     t.slots.forEach(s => { s.bad = !s.say && nval(s.v) !== nval(s.a); });

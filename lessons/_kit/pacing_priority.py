@@ -40,14 +40,20 @@ PLAN = {
         'W11': ['Add and subtract within 100 on a number line (jumps of tens and ones)', 'Measure in meters and centimeters', 'Measure in millimeters',
                 'Measure in centimeters and millimeters'],
     },
+    # the strand test before the strand is first taught (Tim's rule, 20 Dec): it was after the first two lessons
+    ('G3', 'standard'): {
+        'W05': [(STRAND, 'G3.OA.1'), (PRE, 'G3.OA.1'), 'Multiplication - equal groups', 'Introduce the multiplication symbol'],
+    },
     # weeks 1 and 2 become the same as Standard's; the unit now has 5 lessons, so it gets its assessments
     ('G3', 'priority'): {
         'W01': [(STRAND, 'G3.NBT.1'), (PRE, 'G3.NBT.1'), 'Round to the nearest 10', 'Round to the nearest 100', 'Round to the nearest 10, 100 or 1,000'],
         'W02': [(POST, 'G3.NBT.1'), (STRAND, 'G3.NBT.2'), (PRE, 'G3.NBT.2'), 'Add two 3-digit numbers - one exchange',
                 'Add two 3-digit numbers - more than one exchange'],
         'W03': ['Subtract two 3-digit numbers - one exchange', 'Subtract two 3-digit numbers - more than one exchange',
-                'Solve addition and subtraction word problems within 1,000 using bar models', (POST, 'G3.NBT.2'), (STRAND, 'G3.OA.1')],
-        'W05': ['Make equal groups – grouping', (STRAND, 'G3.OA.1'), 'Make equal groups – sharing', 'Link multiplication and division'],
+                'Solve addition and subtraction word problems within 1,000 using bar models', (POST, 'G3.NBT.2')],
+        # the strand test goes in front of the strand's first lesson, once, as in Essential (it was in W03 and again in W05)
+        'W04': [(STRAND, 'G3.OA.1'), (PRE, 'G3.OA.1'), 'Multiplication - equal groups', 'Introduce the multiplication symbol'],
+        'W05': ['Make equal groups – grouping', 'Make equal groups – sharing', 'Link multiplication and division'],
         'W16': [(STRAND, 'G3.NF.1'), (PRE, 'G3.NF.1'), EXAM, 'Understand the denominators of unit fractions'],
         'W17': ['Understand the numerators of non-unit fractions', 'Understand the whole', 'Compare and order unit fractions',
                 'Compare and order non-unit fractions'],
@@ -70,7 +76,8 @@ PLAN = {
     },
 }
 # review copies that make room: {(grade, track): {week: [steps]}}
-OUT = {('G4', 'priority'): ['(R) Numbers to 1,000,000'], ('G5', 'priority'): ['(R) Numbers to 1,000,000']}
+OUT = {('G3', 'priority'): [(STRAND, 'G3.OA.1')],   # the second copy of the strand test
+       ('G4', 'priority'): ['(R) Numbers to 1,000,000'], ('G5', 'priority'): ['(R) Numbers to 1,000,000']}
 
 
 def steps(w, tr):
@@ -98,6 +105,8 @@ def apply(P, log):
                 new = copy.deepcopy(std[x])
                 if isinstance(x, str): new['ad'] = ADDED
                 st.append(new); log.append(f'{g} {tr} {wk}: + "{new["n"]}"')
+            for s in st:   # a test belongs to its unit's domain, also in the last week of the domain before
+                if s.get('f') == 'test' and s.get('u'): s['d'] = s['u'].split('.')[1]
             n = L.days(P, wk) - len(st); assert n >= 0, (g, wk, 'too many days')
             t = L.T(W[wk], tr); t['st'] = st; t['sup'] = n
             log.append(f'{g} {tr} {wk}: ' + ' | '.join(s['n'] for s in st) + f' (+{n} support)')

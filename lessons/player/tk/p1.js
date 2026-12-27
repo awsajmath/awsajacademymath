@@ -95,6 +95,7 @@
   function kindWord(raw, n) {
     let w = String(raw == null || raw === '' ? 'counter' : raw).trim().toLowerCase();
     if (n === 1) return w;
+    if (w === 'fish' || w === 'sheep') return w;
     if (/(s|x|ch|sh)$/.test(w)) return w + 'es';
     if (/[^aeiou]y$/.test(w)) return w.slice(0, -1) + 'ies';
     if (w === 'child') return 'children'; if (w === 'sheep') return 'sheep'; if (w === 'starfish' || w === 'fish') return w;

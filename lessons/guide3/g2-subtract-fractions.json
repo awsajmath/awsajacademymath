@@ -210,15 +210,6 @@
   },
   {
    "n": 24,
-   "say": "Take away tenths. The denominator stays 10.",
-   "ask": "How many tenths are left after you take 3 away?",
-   "look_for": {
-    "right": "9/10 − 3/10 − 4/10 = 2/10 · 9/10 − 1/10 − 6/10 = 2/10. The 2 numerators add to 7.",
-    "mistake": "Takes away 7 tenths and then 3 tenths more."
-   }
-  },
-  {
-   "n": 25,
    "say": "1 whole is 5 fifths.",
    "ask": "Is 1 − 1/5 = 4/5 true?",
    "look_for": {
@@ -227,12 +218,21 @@
    }
   },
   {
-   "n": 26,
+   "n": 25,
    "say": "Add the parts back to find the whole.",
    "ask": "What is the missing numerator?",
    "look_for": {
     "right": "8",
     "mistake": "Writes 2: does 5 − 3, not adding the parts back."
+   }
+  },
+  {
+   "n": 26,
+   "say": "Take away tenths. The denominator stays 10.",
+   "ask": "How many tenths are left after you take 3 away?",
+   "look_for": {
+    "right": "9/10 − 3/10 − 4/10 = 2/10 · 9/10 − 1/10 − 6/10 = 2/10. The 2 numerators add to 7.",
+    "mistake": "Takes away 7 tenths and then 3 tenths more."
    }
   }
  ]

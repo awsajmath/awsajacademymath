@@ -183,15 +183,6 @@
   },
   {
    "n": 21,
-   "say": "Check each one with groups of 3.",
-   "ask": "Is 21 ÷ 3 = 6 true or false?",
-   "look_for": {
-    "right": "False (21 ÷ 3 = 7). True. True.",
-    "mistake": "Circles True for 21 ÷ 3 = 6: counts in 3s and stops one jump short."
-   }
-  },
-  {
-   "n": 22,
    "say": "Circle groups of 3 and count them.",
    "ask": "What is 12 ÷ 3?",
    "look_for": {
@@ -200,12 +191,21 @@
    }
   },
   {
-   "n": 23,
+   "n": 22,
    "say": "Make groups of 3.",
    "ask": "What is 9 ÷ 3?",
    "look_for": {
     "right": "3",
     "mistake": "Writing 6: taking away 3."
+   }
+  },
+  {
+   "n": 23,
+   "say": "Check each one with groups of 3.",
+   "ask": "Is 21 ÷ 3 = 6 true or false?",
+   "look_for": {
+    "right": "False (21 ÷ 3 = 7). True. True.",
+    "mistake": "Circles True for 21 ÷ 3 = 6: counts in 3s and stops one jump short."
    }
   },
   {

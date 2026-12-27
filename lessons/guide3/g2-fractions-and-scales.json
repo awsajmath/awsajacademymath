@@ -192,6 +192,15 @@
   },
   {
    "n": 22,
+   "say": "Read each pitcher as a fraction of 1 liter.",
+   "ask": "Which pitcher has more water?",
+   "look_for": {
+    "right": "the same (both 1/2 liter)",
+    "mistake": "Circling the taller pitcher."
+   }
+  },
+  {
+   "n": 23,
    "say": "Count the parts from 0 to the arrow.",
    "ask": "Where is the arrow?",
    "look_for": {
@@ -200,7 +209,7 @@
    }
   },
   {
-   "n": 23,
+   "n": 24,
    "say": "Count the equal parts, then find 1 fourth.",
    "ask": "Where does the arrow go?",
    "look_for": {
@@ -209,21 +218,12 @@
    }
   },
   {
-   "n": 24,
+   "n": 25,
    "say": "Each scale has 4 equal parts.",
    "ask": "Which arrow is closer to 1 kg?",
    "look_for": {
     "right": "A: 1/4 kg B: 3/4 kg. Check: the arrow for B is closer to 1 kg.",
     "mistake": "Counts the marks and writes fifths."
-   }
-  },
-  {
-   "n": 25,
-   "say": "Read each pitcher as a fraction of 1 liter.",
-   "ask": "Which pitcher has more water?",
-   "look_for": {
-    "right": "the same (both 1/2 liter)",
-    "mistake": "Circling the taller pitcher."
    }
   }
  ]

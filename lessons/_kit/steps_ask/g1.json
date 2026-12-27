@@ -371,7 +371,7 @@
   "ido-2": {"k": 2, "ask": "Does the water from the cup fill the bucket?", "n": 4, "step": "The cup does not fill the bucket.", "w": "47c5391f"},
   "wedo-0": {"k": 2, "ask": "Which glass has only a little water?", "n": 4, "step": "B has only a little water.", "w": "06e1d1f8"},
   "wedo-1": {"k": 2, "ask": "Is the water higher in A or in B?", "n": 4, "step": "The water in A is higher.", "w": "66e12579"},
-  "wedo-2": {"k": 2, "ask": "The shapes are different. Is looking again enough?", "n": 4, "step": "Looking again is not enough.", "w": "318556cc"},
+  "wedo-2": {"k": 2, "ask": "The shapes are different. Is looking again enough?", "n": 4, "step": "Looking again is not enough.", "w": "56e85549"},
   "wedo-3": {"k": 2, "ask": "Which water line is lowest? Which is highest?", "n": 4, "step": "B is lowest. C is highest.", "w": "dfdea2ae"},
   "youdo-0": {"k": 2, "ask": "Which glass has no water?", "n": 4, "step": "B has no water.", "w": "e2e71758"},
   "youdo-3": {"k": 2, "ask": "Is the water higher in A, in B, or the same?", "n": 4, "step": "The water is at the same height.", "w": "0a88bf40"},
@@ -382,7 +382,7 @@
   "youdo-4": {"k": 2, "ask": "Is the water in A higher or lower than in B?", "n": 4, "step": "The water in A is lower.", "w": "eeacd409"},
   "youdo-5": {"k": 2, "ask": "Is the water in C higher than in A?", "n": 5, "step": "C: not higher than A. No.", "w": "58a12207"},
   "youdo-7": {"k": 1, "ask": "Is the water in A lower or higher than in B?", "n": 4, "step": "A < B: the water in A is lower than in B. True.", "w": "a43dee3a"},
-  "exit-1": {"k": 3, "ask": "One is taller and one is wider. Is looking enough?", "n": 4, "step": "So looking is not enough. Circle pour one into the other.", "w": "a51ea794"},
+  "exit-1": {"k": 3, "ask": "One is taller and one is wider. Is looking enough?", "n": 4, "step": "So looking is not enough. Circle pour one into the other.", "w": "7ffef99e"},
   "youdo-8": {"k": 2, "ask": "Which water line is lowest? Which is highest?", "n": 4, "step": "C is lowest. B is highest.", "w": "1d601769"},
   "youdo-9": {"k": 1, "ask": "Which holds more: the bottle or the bucket?", "n": 3, "step": "A bucket can fill the bottle. It holds more.", "w": "2ed2f3b5"}
  },
@@ -1389,8 +1389,8 @@
   "youdo-1": {"k": 1, "ask": "Which group has more full rows?", "n": 3, "step": "Count B: 4 rows of 10 and 9 more. That is 49.", "w": "04cc3d8a"},
   "youdo-2": {"k": 0, "ask": "Where does the string end?", "n": 3, "step": "All start at the same line. Find the end of the string.", "w": "aebb77bd"}
  },
- "g1-mixed-review-14": {
-  "wedo-0": {"k": 0, "ask": "How many pears are on 1 plate?", "n": 3, "step": "Each plate has 3. Count in 3s.", "w": "57c5205e"}
+ "g1-mixed-review-15": {
+  "wedo-3": {"k": 0, "ask": "How many pears are on 1 plate?", "n": 3, "step": "Each plate has 3. Count in 3s.", "w": "57c5205e"}
  },
  "g1-mixed-review-16": {
   "wedo-0": {"k": 0, "ask": "How much is 1 mark?", "n": 3, "step": "The line goes from 0 to 100. Each mark is 10.", "w": "7659380b"},

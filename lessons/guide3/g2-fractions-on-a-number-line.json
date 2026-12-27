@@ -183,20 +183,20 @@
   },
   {
    "n": 21,
-   "say": "The parts must be equal.",
-   "ask": "Is each interval 1 fifth?",
-   "look_for": {
-    "right": "No. The parts are not equal.",
-    "mistake": "Circling Yes because there are 5 gaps."
-   }
-  },
-  {
-   "n": 22,
    "say": "Count the gaps from 0 to 1.",
    "ask": "What is each interval?",
    "look_for": {
     "right": "1/10",
     "mistake": "Writing 1 eleventh: counting the marks."
+   }
+  },
+  {
+   "n": 22,
+   "say": "The parts must be equal.",
+   "ask": "Is each interval 1 fifth?",
+   "look_for": {
+    "right": "No. The parts are not equal.",
+    "mistake": "Circling Yes because there are 5 gaps."
    }
   },
   {

@@ -192,6 +192,15 @@
   },
   {
    "n": 22,
+   "say": "Find 1 fourth, then add 3 of them.",
+   "ask": "What is a fourth of 20?",
+   "look_for": {
+    "right": "15",
+    "mistake": "Writes 5, giving only 1 fourth."
+   }
+  },
+  {
+   "n": 23,
    "say": "Each step adds 1 more group.",
    "ask": "What is 2 + 2?",
    "look_for": {
@@ -200,7 +209,7 @@
    }
   },
   {
-   "n": 23,
+   "n": 24,
    "say": "Work out both, then compare.",
    "ask": "What is half of 12?",
    "look_for": {
@@ -209,21 +218,12 @@
    }
   },
   {
-   "n": 24,
+   "n": 25,
    "say": "Draw 4 equal groups. Cross out 3 groups.",
    "ask": "How many groups are left?",
    "look_for": {
     "right": "All: 8 · eats 6 · left 2 · All: 20 · eats 15 · left 5. Check: 4 equal groups. Sara eats 3. 1 is left.",
     "mistake": "Eats 1 group and leaves 3 groups."
-   }
-  },
-  {
-   "n": 25,
-   "say": "Find 1 fourth, then add 3 of them.",
-   "ask": "What is a fourth of 20?",
-   "look_for": {
-    "right": "15",
-    "mistake": "Writes 5, giving only 1 fourth."
    }
   }
  ]

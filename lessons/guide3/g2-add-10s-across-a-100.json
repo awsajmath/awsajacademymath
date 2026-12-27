@@ -165,15 +165,6 @@
   },
   {
    "n": 19,
-   "say": "Let's add 4 tens to 683 and see which digits change.",
-   "ask": "What is 683 + 40?",
-   "look_for": {
-    "right": "723 · No: the hundreds changed too",
-    "mistake": "Writing 623 and keeping 6 hundreds."
-   }
-  },
-  {
-   "n": 20,
    "say": "Count on one more 10 from 490.",
    "ask": "What comes after 490?",
    "look_for": {
@@ -182,12 +173,21 @@
    }
   },
   {
-   "n": 21,
+   "n": 20,
    "say": "Jump to 600 first, then add the rest.",
    "ask": "What is 560 + 90?",
    "look_for": {
     "right": "+50 · 650",
     "mistake": "Writing 600 and stopping at the hundred."
+   }
+  },
+  {
+   "n": 21,
+   "say": "Let's add 4 tens to 683 and see which digits change.",
+   "ask": "What is 683 + 40?",
+   "look_for": {
+    "right": "723 · No: the hundreds changed too",
+    "mistake": "Writing 623 and keeping 6 hundreds."
    }
   },
   {
@@ -210,20 +210,20 @@
   },
   {
    "n": 24,
-   "say": "The tens make 10 or more, so the hundreds change.",
-   "ask": "How many tens do you need to reach the next hundred?",
-   "look_for": {
-    "right": "583 + 50 = 633 · 260 + 70 = 330. Check: the total goes past the next hundred.",
-    "mistake": "Adds too few tens and stays in the same hundred."
-   }
-  },
-  {
-   "n": 25,
    "say": "Add 7 tens and look at each digit.",
    "ask": "What is 568 + 70?",
    "look_for": {
     "right": "638 · the tens and the hundreds",
     "mistake": "Circles only the tens: misses that 13 tens make a new hundred."
+   }
+  },
+  {
+   "n": 25,
+   "say": "The tens make 10 or more, so the hundreds change.",
+   "ask": "How many tens do you need to reach the next hundred?",
+   "look_for": {
+    "right": "583 + 50 = 633 · 260 + 70 = 330. Check: the total goes past the next hundred.",
+    "mistake": "Adds too few tens and stays in the same hundred."
    }
   }
  ]

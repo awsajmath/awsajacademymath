@@ -487,6 +487,8 @@
     });
   }
   yqWrap(document);
+  // a drawing made of smaller drawings: the list's own size for a drawing is for the outer one only, the small ones keep theirs
+  document.querySelectorAll('.ylist .ymini svg svg').forEach(v => { ['width', 'height'].forEach(a => { const n = parseFloat(v.getAttribute(a)); if (n) v.style[a] = n + 'px'; }); v.style.maxWidth = v.style.maxHeight = 'none'; });
   const stage = $('stage'), ink = $('ink'), ctx = ink.getContext('2d');
   const manip = $('manip'), paper = $('paper');
   let cur = 0, tool = 'point', color = '#111111', scale = 1, mode = 'slides';
@@ -1042,8 +1044,9 @@
     inn.querySelectorAll('.ylist .yw[data-fillws]').forEach(e => { e.style.whiteSpace = ''; delete e.dataset.fillws; });
     inn.querySelectorAll('.ylist > li svg[data-fillmh]').forEach(e => { e.style.maxHeight = ''; delete e.dataset.fillmh; });
     const set = () => { inn.style.zoom = k; inn.style.width = (A.w / k) + 'px'; inn.style.height = (A.h / k) + 'px'; };
+    inn.querySelectorAll('.ylist .a[data-fillfs]').forEach(e => { e.style.fontSize = ''; delete e.dataset.fillfs; });
     const rows = [...inn.querySelectorAll('.ylist > li')];
-    const over = li => { const i = inkBox(li), r = slideRect(li); return i && i.h > r.h + 4 ? r.h / i.h : 0; };
+    const over = li => { const i = inkBox(li), r = slideRect(li); return i && i.h > r.h + 4 ? Math.max(.3, r.h / i.h) : 0; };   // a row with only a drawing can have no height at all: too tall as well
     set();
     inn.querySelectorAll('.ylist .yw').forEach(e => { const r = slideRect(e); if (r.w > A.w) { e.style.whiteSpace = 'normal'; e.dataset.fillws = '1'; } });
     // a row whose drawing grows with the row's width (a number line drawn at 100%) never fits by zoom alone: its drawings
@@ -1051,20 +1054,35 @@
     const cap = () => rows.forEach(li => { for (let n = 0; n < 3; n++) { const f = over(li); if (!f) break;
       li.querySelectorAll('svg').forEach(sv => { if (sv.parentElement.closest('svg')) return; const h = sv.getBoundingClientRect().height / (stage.getBoundingClientRect().width / 1600 || 1) / k;
         if (h > 8) { sv.style.maxHeight = Math.floor(h * f * 0.94) + 'px'; sv.dataset.fillmh = '1'; } }); } });
-    let capped = false; inn.classList.remove('filltight');
+    let capped = false; inn.classList.remove('filltight', 'fillrow');
     for (let n = 0; n < 24 && k > FILL_MIN; n++) {
       // too big: a row's ink taller than the row, or the list's ink past the area (ink, not scroll sizes: line boxes overhang)
       const all = inkBox(inn);
-      const tall = (all && (all.y + all.h > A.y + A.h + 2 || all.w > A.w + 2)) || rows.some(over);
+      const tall = (all && (all.y + all.h > A.y + A.h + 2 || all.w > A.w + 2 || all.x + all.w > A.x + A.w + 24)) || rows.some(over);
       if (!tall) break;
       // before the words get too small to read from the back of the room: wider answers, and a fair share of the height for
       // the rows with a drawing (their own height counts as 0), then again from full size (final audit, 23 Dec: one
       // drawing shrank the whole answers list to a third of its size)
-      if (!capped && k < 0.66) { capped = true; inn.classList.add('filltight'); k = 1; set(); continue; }
+      if (!capped && (k < 0.66 || rows.some(li => slideRect(li).h < 60))) { capped = true; inn.classList.add('filltight'); k = 1; set(); continue; }
+      // one long answer beside a drawing: only that answer gets smaller; the list never goes under half size
+      if (capped === 2 && k < 0.5) { rows.forEach(li => { const a = li.querySelector(':scope > .a'); for (let f = 0.92; a && f > 0.5 && inkBox(a) && inkBox(a).h > slideRect(li).h + 2; f *= 0.92) { a.style.fontSize = 42 * f + 'px'; a.dataset.fillfs = '1'; } }); break; }
       if (capped === true && k < 0.5) { capped = 2; k = 0.75; set(); cap(); continue; }   // still too tall: the drawings give way
       k *= 0.93; set();
     }
     cap();
+    // drawings still too small to see: the words stand beside the drawing, and the rows with a drawing share the height that
+    // the other rows leave (27 Dec: under long words or a long answer a drawing could shrink to nothing)
+    const minis = li => [...li.querySelectorAll('.ymini svg, .ymini img')].filter(v => !v.parentElement.closest('svg')), drawn = rows.filter(li => minis(li).length);
+    if (!drawn.some(li => minis(li).some(v => { const r = slideRect(v); return r.h < 72 && r.w < 420; }))) return;
+    inn.classList.remove('filltight'); inn.classList.add('fillrow');
+    const want = Math.min(150, A.h / rows.length * 0.82), INK = 6;
+    const meet = () => rows.some((li, i) => { const a = inkBox(li), b = rows[i + 1] && inkBox(rows[i + 1]); return a && (b ? a.y + a.h > b.y + INK : a.y + a.h > A.y + A.h + 2); });
+    for (k = 1; ; k *= 0.94) {
+      set(); drawn.forEach(li => minis(li).forEach(v => { v.style.maxHeight = '40px'; v.dataset.fillmh = '1'; }));     // first the words alone
+      if (k <= 0.42 || ((k <= 0.5 || drawn.every(li => slideRect(li).h >= want)) && !meet())) break;
+    }
+    drawn.forEach(li => { const h = slideRect(li).h * 0.94, m = li.querySelector('.ymini'), V = minis(li); let c = h / k;
+      for (let n = 0; n < 4; n++) { V.forEach(v => { v.style.maxHeight = Math.floor(c) + 'px'; }); const i = inkBox(m); if (!i || i.h <= h + 2) break; c *= h / i.h; } });
   }
 
   // work space under a prompt-only problem (Tim, 4 Dec): no label, no dashed box. Grid paper (the sheets' faint grid)
@@ -1875,6 +1893,7 @@
     const h = on ? LUW('eye-off', 'Hide') : LUW('eye', 'Answer'); if (ab.innerHTML !== h) ab.innerHTML = h;
   }
   function ansToggle() {
+    try { if (window.AwsajWarmAns && window.AwsajWarmAns.toggle && window.AwsajWarmAns.toggle()) return; } catch (e) { }      // a Warm-up slide: in each box, as the button does
     const m = MANS();
     if (m) { try { m.toggle(); } catch (e) { console.warn('answer', e); } }
     else { const a = slides[cur].querySelector('.answer'); if (a) a.hidden = !a.hidden; }
@@ -3054,7 +3073,7 @@
     const row = document.createElement('div'); row.className = 'gbrow'; el.appendChild(row);
     list.slice(0, sup ? 2 : 3).forEach((cfg, i) => {
       const t = TOOLS[cfg.k], m = meta[cfg.k] || {}, b = document.createElement('button');
-      b.type = 'button'; b.className = 'gbb' + (t ? '' : ' planned'); b.dataset.k = cfg.k;
+      b.type = 'button'; b.className = 'gbb' + (t ? '' : ' planned'); b.dataset.k = cfg.k; b._cfg = cfg;
       if (!sup) { const n = document.createElement('span'); n.className = 'gbn'; n.textContent = i + 1; b.appendChild(n); }
       const s = document.createElement('span'); s.className = 'gbt'; s.textContent = bestName(cfg, meta); b.appendChild(s);
       if (cfg.label && cfg.label !== s.textContent) { const l = document.createElement('small'); l.className = 'gbsub'; l.textContent = cfg.label; s.appendChild(l); }
@@ -3094,7 +3113,7 @@
       const S = window.AwsajStems, echo = !!(S && S.hasScript && S.hasScript());
       const g = [...host.querySelectorAll('.gtools')].find(out); if (!g && !echo) return;
       let l = []; try { l = JSON.parse((g && g.dataset.tools) || '[]'); } catch (e) { }
-      l = (Array.isArray(l) ? l : []).filter(c => c && TOOLS[c.k]).slice(0, 3); if (!l.length && !echo) return;
+      l = (Array.isArray(l) ? l : []).map(toolSwap).filter(c => c && TOOLS[c.k]).slice(0, 3); if (!l.length && !echo) return;
       el = document.createElement('div'); el.className = 'gbest'; el.dataset.src = 'tools'; el.dataset.best = JSON.stringify(l); el.dataset.copy = '1';
     }
     el.classList.add('gbest-top'); bestFill(el, label); put(el);
@@ -3116,10 +3135,14 @@
   const offNow = () => { const el = document.querySelector('#guide > .gbest-top, #guideBody > .gbest-top'), off = el ? bestOff(el) : []; if (!off.length) return [];
     let raw = []; try { raw = JSON.parse(el.dataset.best); } catch (e) { } const B = bestParse(el, true);
     return B.list.map((c, i) => ({ c, at: B.at[i] })).filter(x => off.includes(x.at)).map(x => ({ k: x.c.k, was: (raw[x.at] || x.c).k, name: bestName(x.c, B.meta) })); };
-  Object.assign(window.AwsajPlayer, { bestFill, bestParse, bestOff, offNow, rowMark, toolSwap });
+  // the other tools of the teacher notes, that join the row after Class echo (guide3.js): each has its own mark, made from its
+  // set-up, in the list of the row it joins (so a problem that moves to another place in the lesson keeps its marks). AWSAJ_ALL_TOOLS: the tool check looks at every one of them
+  const extraMark = cfg => 'x' + rowMark(JSON.stringify(cfg || {}));
+  const extraOff = cfg => { if (!cfg || window.AWSAJ_ALL_TOOLS) return false; const el = document.querySelector('#guide > .gbest-top, #guideBody > .gbest-top'), off = el ? bestOff(el) : []; return off.includes(extraMark(cfg)); };
+  Object.assign(window.AwsajPlayer, { bestFill, bestParse, bestOff, offNow, rowMark, toolSwap, extraMark, extraOff });
   // the list can arrive after the guide is drawn: the rows it names are drawn again
   if (PLAYER_DIR && !window.AwsajToolsOff) { const sc = document.createElement('script'); sc.src = PLAYER_DIR + 'toolsoff.js'; document.head.appendChild(sc);
-    sc.onload = () => { let n = 0; document.querySelectorAll('.gbest').forEach(el => { if (el.querySelector('.gbrow') && bestOff(el).length) { bestFill(el, el._lbl); n++; } }); if (n) try { window.AwsajStems.chip(); } catch (e) { } }; }
+    sc.onload = () => { let n = 0; document.querySelectorAll('.gbest').forEach(el => { if (el.querySelector('.gbrow') && bestOff(el).length) { bestFill(el, el._lbl); n++; } }); if (n) try { window.AwsajStems.chip(); } catch (e) { } if (n) try { window.AwsajGuide3.sched(); } catch (e) { } }; }
   // the tool kit came after the lesson (tk/later.js): the Rounding tool can now join the best tools row of a rounding problem
   window.addEventListener('awsaj:tools', () => { try {
     const R = window.AwsajRounding; if (!R || !TOOLS.rounding || ![...document.querySelectorAll('#guide .gbest')].some(el => bestParse(el).list.some(c => c.k === 'rounding') && !el.querySelector('.gbb[data-k="rounding"]'))) return;
@@ -3159,10 +3182,11 @@
     $('guideBody').querySelectorAll('.gtools').forEach(box => {
       let list = []; try { list = JSON.parse(box.dataset.tools || '[]'); } catch (e) { }
       box.innerHTML = '<span class="gtl">Tools:</span>';
-      list.forEach(cfg => {
+      list.map(toolSwap).forEach(cfg => {      // (a set-up of a tool with a new name opens the tool that does it now: percentgrid, venn, perimeter ...)
         const T = (window.AwsajPlayer || {}).TOOLS || {}, t = T[cfg.k], b = document.createElement('button');
         b.className = 'gtb'; b.textContent = t ? t[0] : cfg.k;          // the tool's name; its set-up label as a small line
         if (cfg.label && cfg.label !== b.textContent) { const l = document.createElement('small'); l.className = 'gbsub'; l.textContent = cfg.label; b.appendChild(l); b.title = cfg.label; }
+        b._cfg = cfg;                            // (the tool check and guide3.js joinTools read a button's set-up)
         if (t) b.onclick = () => t[1](cfg); else { b.disabled = true; b.title = 'Coming soon'; }
         box.appendChild(b);
       });

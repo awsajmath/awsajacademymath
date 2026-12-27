@@ -192,6 +192,15 @@
   },
   {
    "n": 22,
+   "say": "More cubes means heavier.",
+   "ask": "Which balances more cubes?",
+   "look_for": {
+    "right": "melon (5 cubes is more than 3)",
+    "mistake": "Circles the apple: thinks fewer cubes means heavier."
+   }
+  },
+  {
+   "n": 23,
    "say": "Fewer cubes is lighter.",
    "ask": "Which balances fewer cubes?",
    "look_for": {
@@ -200,7 +209,7 @@
    }
   },
   {
-   "n": 23,
+   "n": 24,
    "say": "More than 1 answer can be right.",
    "ask": "Which side is down?",
    "look_for": {
@@ -209,21 +218,12 @@
    }
   },
   {
-   "n": 24,
+   "n": 25,
    "say": "Look at which side is down.",
    "ask": "Which side is down?",
    "look_for": {
     "right": "No: the book side is down, so the book is heavier",
     "mistake": "Agrees with Khawla that the side that is up is heavier."
-   }
-  },
-  {
-   "n": 25,
-   "say": "More cubes means heavier.",
-   "ask": "Which balances more cubes?",
-   "look_for": {
-    "right": "melon (5 cubes is more than 3)",
-    "mistake": "Circles the apple: thinks fewer cubes means heavier."
    }
   },
   {

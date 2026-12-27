@@ -192,15 +192,6 @@
   },
   {
    "n": 22,
-   "say": "Find the midpoint. Is the arrow to the left or the right of it?",
-   "ask": "About what number is at the arrow?",
-   "look_for": {
-    "right": "about 64,500",
-    "mistake": "Writes 60,000: reads the mark, not the space."
-   }
-  },
-  {
-   "n": 23,
    "say": "Count the spaces from 500,000.",
    "ask": "What numbers go on the marks?",
    "look_for": {
@@ -209,52 +200,7 @@
    }
   },
   {
-   "n": 24,
-   "say": "Count the spaces, not the marks.",
-   "ask": "What number does the arrow point to?",
-   "look_for": {
-    "right": "250,000; 750,000",
-    "mistake": "Divides by 5: counts the marks."
-   }
-  },
-  {
-   "n": 25,
-   "say": "Label the marks first.",
-   "ask": "Where does 550,000 go?",
-   "look_for": {
-    "right": "Arrow halfway between 500,000 and 600,000",
-    "mistake": "Puts the arrow on 500,000."
-   }
-  },
-  {
-   "n": 26,
-   "say": "Find the nearest mark.",
-   "ask": "What is the best estimate?",
-   "look_for": {
-    "right": "c) 280,000",
-    "mistake": "Circles 250,000: picks the midpoint."
-   }
-  },
-  {
-   "n": 27,
-   "say": "Halve the difference.",
-   "ask": "Is Noor right?",
-   "look_for": {
-    "right": "False. 1,500",
-    "mistake": "Writes 1,050: halves the wrong place."
-   }
-  },
-  {
-   "n": 28,
-   "say": "Count up in 20,000s, one for each space.",
-   "ask": "What is the end point?",
-   "look_for": {
-    "right": "100,000",
-    "mistake": "Writes 120,000: counts 6 marks."
-   }
-  },
-  {
-   "n": 29,
+   "n": 23,
    "say": "Find one interval first.",
    "ask": "What number does the arrow point to?",
    "look_for": {
@@ -263,7 +209,7 @@
    }
   },
   {
-   "n": 30,
+   "n": 24,
    "say": "Find the difference between the numbers, then halve it.",
    "ask": "What is the midpoint of 800,000 and 900,000?",
    "look_for": {
@@ -272,12 +218,66 @@
    }
   },
   {
-   "n": 31,
+   "n": 25,
+   "say": "Find the midpoint. Is the arrow to the left or the right of it?",
+   "ask": "About what number is at the arrow?",
+   "look_for": {
+    "right": "about 64,500",
+    "mistake": "Writes 60,000: reads the mark, not the space."
+   }
+  },
+  {
+   "n": 26,
+   "say": "Count the spaces, not the marks.",
+   "ask": "What number does the arrow point to?",
+   "look_for": {
+    "right": "250,000; 750,000",
+    "mistake": "Divides by 5: counts the marks."
+   }
+  },
+  {
+   "n": 27,
+   "say": "Label the marks first.",
+   "ask": "Where does 550,000 go?",
+   "look_for": {
+    "right": "Arrow halfway between 500,000 and 600,000",
+    "mistake": "Puts the arrow on 500,000."
+   }
+  },
+  {
+   "n": 28,
+   "say": "Find the nearest mark.",
+   "ask": "What is the best estimate?",
+   "look_for": {
+    "right": "c) 280,000",
+    "mistake": "Circles 250,000: picks the midpoint."
+   }
+  },
+  {
+   "n": 29,
    "say": "Count the spaces with your finger.",
    "ask": "Is Yousef right?",
    "look_for": {
     "right": "False. 300,000 ÷ 6 = 50,000. The arrow is at 200,000.",
     "mistake": "Agrees with Yousef: counts the marks."
+   }
+  },
+  {
+   "n": 30,
+   "say": "Halve the difference.",
+   "ask": "Is Noor right?",
+   "look_for": {
+    "right": "False. 1,500",
+    "mistake": "Writes 1,050: halves the wrong place."
+   }
+  },
+  {
+   "n": 31,
+   "say": "Count up in 20,000s, one for each space.",
+   "ask": "What is the end point?",
+   "look_for": {
+    "right": "100,000",
+    "mistake": "Writes 120,000: counts 6 marks."
    }
   },
   {

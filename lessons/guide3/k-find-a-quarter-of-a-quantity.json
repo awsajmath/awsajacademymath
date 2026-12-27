@@ -210,6 +210,15 @@
   },
   {
    "n": 24,
+   "say": "A fourth is 5, so let's find the whole.",
+   "ask": "How many in all?",
+   "look_for": {
+    "right": "20",
+    "mistake": "Writes 5: gives the fourth, not the whole."
+   }
+  },
+  {
+   "n": 25,
    "say": "Give 1 to each group. Then go again.",
    "ask": "Are there any counters left over?",
    "look_for": {
@@ -218,21 +227,12 @@
    }
   },
   {
-   "n": 25,
+   "n": 26,
    "say": "Halve 12, then halve again.",
    "ask": "What is half of 12, then a fourth?",
    "look_for": {
     "right": "Half is 6. A fourth is 3.",
     "mistake": "Writes 6 for a fourth: stops at half."
-   }
-  },
-  {
-   "n": 26,
-   "say": "A fourth is 5, so let's find the whole.",
-   "ask": "How many in all?",
-   "look_for": {
-    "right": "20",
-    "mistake": "Writes 5: gives the fourth, not the whole."
    }
   }
  ]

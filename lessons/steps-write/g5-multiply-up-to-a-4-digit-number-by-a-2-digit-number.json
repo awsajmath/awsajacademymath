@@ -398,7 +398,7 @@
    "and the nearest 10.",
    "2,104 × 29 = 61,016"
   ],
-  "answer": "2,104 × 29 = 61,016. The estimate can be 2,000 × 30, 3,000 × 20 or 1,000 × 60.",
+  "answer": "2,104 × 29 = 61,016. The estimate can be 2,000 × 30, 3,000 × 20, 1,000 × 60 or 6,000 × 10.",
   "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["? × ? = ?"]}]], "write": [{"k": "eq", "rows": ["? × ? = ?"]}, {"k": "eq", "rows": ["2,104 × 29 = ?"]}, {"k": "eq", "rows": ["2,104 × 29 = ?"]}, {"k": "eq", "rows": ["2,104 × 29 = 61,016"]}]}
  },
  "youdo-7": {

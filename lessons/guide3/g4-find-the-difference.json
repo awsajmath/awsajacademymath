@@ -174,15 +174,6 @@
   },
   {
    "n": 20,
-   "say": "Both numbers are below 0, so do not jump to 0.",
-   "ask": "What is the difference between −14 and −8?",
-   "look_for": {
-    "right": "b) 6",
-    "mistake": "Picks a) 22: adds 14 + 8."
-   }
-  },
-  {
-   "n": 21,
    "say": "Jump to 0 first.",
    "ask": "What is the difference between −2 and 5?",
    "look_for": {
@@ -191,7 +182,7 @@
    }
   },
   {
-   "n": 22,
+   "n": 21,
    "say": "Each number is 3 away from 0.",
    "ask": "What is the difference between 3 and −3?",
    "look_for": {
@@ -200,7 +191,25 @@
    }
   },
   {
+   "n": 22,
+   "say": "Both numbers are below 0, so count the jumps between them.",
+   "ask": "What is the difference between −11 and −7?",
+   "look_for": {
+    "right": "4",
+    "mistake": "Writes 18: adds 11 + 7."
+   }
+  },
+  {
    "n": 23,
+   "say": "Both numbers are below 0, so do not jump to 0.",
+   "ask": "What is the difference between −14 and −8?",
+   "look_for": {
+    "right": "b) 6",
+    "mistake": "Picks a) 22: adds 14 + 8."
+   }
+  },
+  {
+   "n": 24,
    "say": "3 floors up to 0, then 18 more.",
    "ask": "How many floors up is it?",
    "look_for": {
@@ -209,7 +218,7 @@
    }
   },
   {
-   "n": 24,
+   "n": 25,
    "say": "Check every pair with jumps to 0.",
    "ask": "Which pair has a difference of 10?",
    "look_for": {
@@ -218,21 +227,12 @@
    }
   },
   {
-   "n": 25,
+   "n": 26,
    "say": "Jump to 0, then add the 2 jumps.",
    "ask": "What is the difference between 54 and −47?",
    "look_for": {
     "right": "Jump to 0 and from 0: 54 + 47 = 101",
     "mistake": "Writes 7: subtracts 54 − 47."
-   }
-  },
-  {
-   "n": 26,
-   "say": "Both numbers are below 0, so count the jumps between them.",
-   "ask": "What is the difference between −11 and −7?",
-   "look_for": {
-    "right": "4",
-    "mistake": "Writes 18: adds 11 + 7."
    }
   },
   {

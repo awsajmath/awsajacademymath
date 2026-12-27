@@ -183,15 +183,6 @@
   },
   {
    "n": 21,
-   "say": "Each jump is 3, so count on in 3s.",
-   "ask": "What is 11 × 3?",
-   "look_for": {
-    "right": "21, 24, 27, 30, 33. 11 × 3 = 33",
-    "mistake": "Counting in 1s: writing 19 after 18."
-   }
-  },
-  {
-   "n": 22,
    "say": "3 groups of 3: 3 + 3 + 3.",
    "ask": "What is 3 × 3?",
    "look_for": {
@@ -200,34 +191,7 @@
    }
   },
   {
-   "n": 23,
-   "say": "Each jump is 3, so count on in 3s.",
-   "ask": "What is 10 × 3?",
-   "look_for": {
-    "right": "9, 15, 21, 30. 10 × 3 = 30",
-    "mistake": "Writes 13 after 12: counts on in 1s, not 3s."
-   }
-  },
-  {
-   "n": 24,
-   "say": "Draw 6 groups with 3 in each.",
-   "ask": "What is 6 × 3?",
-   "look_for": {
-    "right": "3 + 3 + 3 + 3 + 3 + 3 = 18. 6 × 3 = 18",
-    "mistake": "Drawing 3 groups of 6."
-   }
-  },
-  {
-   "n": 25,
-   "say": "Draw 1 line to break up the 9 groups.",
-   "ask": "How many groups are on each side of your line?",
-   "look_for": {
-    "right": "5 × 3 + 4 × 3 = 27 · 7 × 3 + 2 × 3 = 27 · 8 × 3 + 1 × 3 = 27. 6 groups and 3 groups also work.",
-    "mistake": "Makes parts that add to 27, not to 9 groups."
-   }
-  },
-  {
-   "n": 26,
+   "n": 22,
    "say": "Count on in 3s each time.",
    "ask": "What is 6 × 3?",
    "look_for": {
@@ -236,12 +200,48 @@
    }
   },
   {
-   "n": 27,
+   "n": 23,
+   "say": "Each jump is 3, so count on in 3s.",
+   "ask": "What is 11 × 3?",
+   "look_for": {
+    "right": "21, 24, 27, 30, 33. 11 × 3 = 33",
+    "mistake": "Counting in 1s: writing 19 after 18."
+   }
+  },
+  {
+   "n": 24,
+   "say": "Each jump is 3, so count on in 3s.",
+   "ask": "What is 10 × 3?",
+   "look_for": {
+    "right": "9, 15, 21, 30. 10 × 3 = 30",
+    "mistake": "Writes 13 after 12: counts on in 1s, not 3s."
+   }
+  },
+  {
+   "n": 25,
+   "say": "Draw 6 groups with 3 in each.",
+   "ask": "What is 6 × 3?",
+   "look_for": {
+    "right": "3 + 3 + 3 + 3 + 3 + 3 = 18. 6 × 3 = 18",
+    "mistake": "Drawing 3 groups of 6."
+   }
+  },
+  {
+   "n": 26,
    "say": "7 groups of 3 is one more 3 than 6 groups.",
    "ask": "What is 7 × 3?",
    "look_for": {
     "right": "7 × 3 = 18 + 3 = 21",
     "mistake": "Writes 25: adds 7, not one more 3."
+   }
+  },
+  {
+   "n": 27,
+   "say": "Draw 1 line to break up the 9 groups.",
+   "ask": "How many groups are on each side of your line?",
+   "look_for": {
+    "right": "5 × 3 + 4 × 3 = 27 · 7 × 3 + 2 × 3 = 27 · 8 × 3 + 1 × 3 = 27. 6 groups and 3 groups also work.",
+    "mistake": "Makes parts that add to 27, not to 9 groups."
    }
   }
  ]

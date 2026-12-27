@@ -183,15 +183,6 @@
   },
   {
    "n": 21,
-   "say": "The remainder must be less than 5.",
-   "ask": "Which remainder is not possible?",
-   "look_for": {
-    "right": "b) 7 (7 is more than 5: it makes another group)",
-    "mistake": "Circles 4: thinks 4 is too big, but 4 is less than 5."
-   }
-  },
-  {
-   "n": 22,
    "say": "Count the groups of 4 and what is left.",
    "ask": "What is 19 ÷ 4?",
    "look_for": {
@@ -200,12 +191,21 @@
    }
   },
   {
-   "n": 23,
+   "n": 22,
    "say": "Count the jumps of 3 and what is left.",
    "ask": "What is 20 ÷ 3?",
    "look_for": {
     "right": "6 r 2",
     "mistake": "Writes 6 r 0: stops at 18 and forgets the 2 left over."
+   }
+  },
+  {
+   "n": 23,
+   "say": "The remainder must be less than 5.",
+   "ask": "Which remainder is not possible?",
+   "look_for": {
+    "right": "b) 7 (7 is more than 5: it makes another group)",
+    "mistake": "Circles 4: thinks 4 is too big, but 4 is less than 5."
    }
   },
   {

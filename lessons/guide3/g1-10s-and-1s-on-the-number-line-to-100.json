@@ -201,6 +201,15 @@
   },
   {
    "n": 23,
+   "say": "Look for where the 10 is on this line.",
+   "ask": "What number comes after 69?",
+   "look_for": {
+    "right": "67, 68, 69 · 71, 72, 73",
+    "mistake": "Writes 610 or 79 after 69."
+   }
+  },
+  {
+   "n": 24,
    "say": "Count on in 1s from 35 to fill each box.",
    "ask": "What comes after 39?",
    "look_for": {
@@ -209,21 +218,12 @@
    }
   },
   {
-   "n": 24,
+   "n": 25,
    "say": "Write the number above each arrow you draw.",
    "ask": "How many marks after 24 is 29?",
    "look_for": {
     "right": "25: 1 mark after 24. 29: 5 marks after 24. 30: 6 marks after 24.",
     "mistake": "Puts the arrow in a gap, not on a mark."
-   }
-  },
-  {
-   "n": 25,
-   "say": "The end is 10 more than the start.",
-   "ask": "If the line starts here, where does it end?",
-   "look_for": {
-    "right": "It starts at 30. It ends at 40 · It starts at 35. It ends at 45. Any start from 28 to 38 works.",
-    "mistake": "Uses 9 intervals, so it ends at 39."
    }
   },
   {
@@ -246,15 +246,6 @@
   },
   {
    "n": 28,
-   "say": "Look for where the 10 is on this line.",
-   "ask": "What number comes after 69?",
-   "look_for": {
-    "right": "67, 68, 69 · 71, 72, 73",
-    "mistake": "Writes 610 or 79 after 69."
-   }
-  },
-  {
-   "n": 29,
    "say": "Hamad says 87, so let's check what each interval is worth.",
    "ask": "Is each interval worth 10 or 1?",
    "look_for": {
@@ -263,7 +254,7 @@
    }
   },
   {
-   "n": 30,
+   "n": 29,
    "say": "Find the two 10s, then count on.",
    "ask": "Is 28 nearer to 20 or 30?",
    "look_for": {
@@ -272,21 +263,30 @@
    }
   },
   {
-   "n": 31,
-   "say": "Write the numerals before you draw.",
-   "ask": "How do we write eighty-seven?",
-   "look_for": {
-    "right": "80: 2 marks after 78. 83: 5 marks after 78. 87: 1 mark before 88.",
-    "mistake": "Writes 807 or 78 for eighty-seven."
-   }
-  },
-  {
-   "n": 32,
+   "n": 30,
    "say": "Count on from 90 to each arrow.",
    "ask": "How many marks after 90 is the second arrow?",
    "look_for": {
     "right": "91 and 96",
     "mistake": "Writes 92 and 97: counts the 90 mark as 1."
+   }
+  },
+  {
+   "n": 31,
+   "say": "The end is 10 more than the start.",
+   "ask": "If the line starts here, where does it end?",
+   "look_for": {
+    "right": "It starts at 30. It ends at 40 · It starts at 35. It ends at 45. Any start from 28 to 38 works.",
+    "mistake": "Uses 9 intervals, so it ends at 39."
+   }
+  },
+  {
+   "n": 32,
+   "say": "Write the numerals before you draw.",
+   "ask": "How do we write eighty-seven?",
+   "look_for": {
+    "right": "80: 2 marks after 78. 83: 5 marks after 78. 87: 1 mark before 88.",
+    "mistake": "Writes 807 or 78 for eighty-seven."
    }
   }
  ]

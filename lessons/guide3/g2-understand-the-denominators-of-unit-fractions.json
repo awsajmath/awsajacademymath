@@ -183,15 +183,6 @@
   },
   {
    "n": 21,
-   "say": "Look at the size of each part.",
-   "ask": "Do you agree with Maryam?",
-   "look_for": {
-    "right": "No. The parts are not equal, so it is not 1 fourth.",
-    "mistake": "Agrees with Maryam: counts 4 parts."
-   }
-  },
-  {
-   "n": 22,
    "say": "Count all the parts to find the bottom number.",
    "ask": "What fraction is shaded?",
    "look_for": {
@@ -200,7 +191,25 @@
    }
   },
   {
+   "n": 22,
+   "say": "Count all the equal parts, shaded and white.",
+   "ask": "What fraction is shaded?",
+   "look_for": {
+    "right": "Denominator 6. 1 sixth",
+    "mistake": "Writes 5: counts only the white parts."
+   }
+  },
+  {
    "n": 23,
+   "say": "Look at the size of each part.",
+   "ask": "Do you agree with Maryam?",
+   "look_for": {
+    "right": "No. The parts are not equal, so it is not 1 fourth.",
+    "mistake": "Agrees with Maryam: counts 4 parts."
+   }
+  },
+  {
+   "n": 24,
    "say": "The denominator is all the equal parts.",
    "ask": "What is the denominator?",
    "look_for": {
@@ -209,7 +218,7 @@
    }
   },
   {
-   "n": 24,
+   "n": 25,
    "say": "Count the equal parts, not the lines.",
    "ask": "Is the square split into halves, thirds or fourths?",
    "look_for": {
@@ -218,21 +227,12 @@
    }
   },
   {
-   "n": 25,
+   "n": 26,
    "say": "Make 4 parts that are all the same size.",
    "ask": "What is 1 part called?",
    "look_for": {
     "right": "Any 4 equal parts. 1 part is 1 fourth.",
     "mistake": "Draws 4 parts that are not equal."
-   }
-  },
-  {
-   "n": 26,
-   "say": "Count all the equal parts, shaded and white.",
-   "ask": "What fraction is shaded?",
-   "look_for": {
-    "right": "Denominator 6. 1 sixth",
-    "mistake": "Writes 5: counts only the white parts."
    }
   }
  ]

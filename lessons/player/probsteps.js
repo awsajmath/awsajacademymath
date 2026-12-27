@@ -3642,7 +3642,7 @@
   // fractions in the notes stacked (numerator over denominator), the numbers keep their colours
   const stackFr = h => String(h).replace(/((?:<(?:b|span)[^>]*>)?\d+(?:<\/(?:b|span)>)?)[\/\u2044]((?:<(?:b|span)[^>]*>)?\d+(?:<\/(?:b|span)>)?)(?![\d/\u2044])/g, (m, n, d) => `<span class="ps-fr"><span class="ps-fn">${n}</span><span class="ps-fd">${d}</span></span>`)
     .replace(/((?:<(?:b|span)[^>]*>)?(?:\d+|□|\?)(?:<\/(?:b|span)>)?)\s*\u2044\s*((?:<(?:b|span)[^>]*>)?(?:\d+|□|\?)(?:<\/(?:b|span)>)?)/g, (m, n, d) => `<span class="ps-fr"><span class="ps-fn">${n}</span><span class="ps-fd">${d}</span></span>`)
-    .replace(/\u2044/g, '/');
+    .replace(/\u2044/g, '/').replace(/((?:<b[^>]*>)?\d+(?:<\/b>)?)[ \u00a0](<span class="ps-fr"><span class="ps-fn">(?:<b[^>]*>)?[^<]*(?:<\/b>)?<\/span><span class="ps-fd">(?:<b[^>]*>)?[^<]*(?:<\/b>)?<\/span><\/span>)/g, '<span class="st-mx">$1 $2</span>');   // 2 1/8 stays on one line
   function stepOf(s) {
     s = s || {};
     const o = { text: house(s.text || s.do || ''), change: house(s.change || ''), say: house(s.say || '') };
@@ -5409,8 +5409,9 @@
     return cs ? [f(cs.stem), `<span class="ps-chs">${cs.ch.map(t => `<span class="ps-ch">${esc(t)}</span>`).join('')}</span>`, f(cs.after)].filter(Boolean).join(' ') : f(src.prompt);
   }
   // the problem's number as the slide shows it
-  // the number the class sees on the slide: Extra Practice 6 is key youdo-8, and showed a blue 9 (27 Dec)
-  function shortNum(it) { const lb = /^(?:You Do|Extra Practice|Exit) (\d+)/.exec(((((window.LESSON || {}).guideProblems || {})[it.q]) || {}).label || ''); if (lb) return lb[1]; const e = it.el.querySelector((window.LESSON || {}).review ? '.badge.pb' : '.num, .qn, .pnum'), m = e && /\d+/.exec(e.textContent) || /^[a-z]+-(\d+)$/.exec(it.q); return !m ? '' : e && m[1] === undefined ? m[0] : String(+m[1] + 1); }
+  // the number the class sees on the slide: Extra Practice 6 is key youdo-8, and showed a blue 9 (27 Dec); the same for every part
+  // with its number in its label (Mastery Practice 9 showed 10, Homework 1 showed 2, Check 5 showed 1)
+  function shortNum(it) { const lb = /^[^\d]*(\d+)(?=\s|$)/.exec(((((window.LESSON || {}).guideProblems || {})[it.q]) || {}).label || ''); if (lb) return lb[1]; const e = it.el.querySelector((window.LESSON || {}).review ? '.badge.pb' : '.num, .qn, .pnum'), m = e && /\d+/.exec(e.textContent) || /^[a-z]+-(\d+)$/.exec(it.q); return !m ? '' : e && m[1] === undefined ? m[0] : String(+m[1] + 1); }
   // the part of the slide's room in sight: a slide that is zoomed in (Focus) runs on under the pens, the Guide and the bars, and the
   // window with it, so its buttons were cut off (26 Dec)
   function shortRoom(w) {
@@ -5474,7 +5475,7 @@
     const box = st.box, src = st.data.src.steps, M = src.length, L = box.querySelector('.ps-cards'), pre = st.pre ? st.pre.lines : [], P0 = pre.length, N = P0 + st.grp.length + (st.know ? 1 : 0);
     const g = st.kn ? st.grp.length : st.pi >= 0 ? -1 : shOf(st, st.k), at = st.kn ? N - 1 : st.pi >= 0 ? st.pi : P0 + g, C = [], K0 = box.querySelector('.ps-know');
     const card = (i, html, x) => `<li class="ps-card${i === at ? ' ps-cnow' : ''}${x || ''}" data-at="${i}"${i === at ? '' : ' role="button" tabindex="0" title="Go back to this step"'}><b class="ps-cn">${i + 1}</b><span class="ps-cb">${html}</span></li>`;
-    pre.forEach((x, i) => { if (i <= at) C.push(card(i, `<b class="ps-cmk">Make it</b> <span class="ps-cw">${esc(st.pi === i && st.ask ? st.ask.text : x.text)}</span>`)); });
+    pre.forEach((x, i) => { if (i <= at) C.push(card(i, `<b class="ps-cmk">Make it</b> <span class="ps-cw">${stackFr(esc(st.pi === i && st.ask ? st.ask.text : x.text))}</span>`)); });
     st.grp.forEach((G, i) => { if (i > g) return; const now = i === g, K = now ? G.filter(k => k <= st.k) : G;
       C.push(card(P0 + i, shortWords(st, K.map(k => now && st.ask && k === st.k ? st.ask.text : src[k].text), K[K.length - 1] === M - 1 && !(now && st.ask), !now), K[K.length - 1] === M - 1 && !(now && st.ask) ? ' ps-clast' : '')); });
     if (st.kn) { const w = box.querySelector('.ps-big .ps-w'), c = w ? w.cloneNode(true) : null; if (c) c.querySelectorAll('.cpa-tag').forEach(e => e.remove()); K0.innerHTML = c ? `<b class="ps-cn">${N}</b><span class="ps-cb">${c.innerHTML}</span>` : ''; }
@@ -5484,7 +5485,7 @@
     if (at < P0 + st.grp.length - 1) C.push('<li class="ps-cnext" aria-hidden="true"></li>');
     L.innerHTML = C.join('');
     { const pa = box.querySelector('.ps-parts'); box.classList.toggle('ps-shnop', !pa.querySelector('svg, img, table') && !pa.textContent.trim() && !box.querySelector('.ps-cardpic')); }   // no picture: the cards in the middle
-    box.querySelector('.ps-shof').textContent = `Step ${at + 1} of ${N}`;
+    box.querySelector('.ps-shof').textContent = `Step ${at + 1} of ${N}`; st.shAt = at + 1; st.shN = N;
     const nav = box.querySelector('.ps-stepnav'), nt = nav.querySelector('.ps-nt'), end = at === N - 1 && !st.ask;
     if (nt) nt.textContent = end ? 'Done' : st.ask ? 'See the answer' : 'Next step'; nav.querySelector('.ps-next').disabled = false; nav.querySelector('.ps-back').disabled = at === 0;
     shortTies(box.querySelector('.ps-q')); shortTies(K0); shortCrop(box);
@@ -5808,6 +5809,7 @@
   window.AwsajSteps = {
     forget: q => { ['words', 'inv', 'skipped', 'rebuilt', 'picBad', 'bars', 'facts', 'unfitWhy'].forEach(k => { if (S[k] && typeof S[k] === 'object') delete S[k][q]; }); },   // the problem has new numbers (newnums.js)
     open: (q, o) => open(q, o), next, back, startOver, close: () => close(), state, go, goAt,
+    card: () => { const st = S.open; return st && st.short && st.shN ? { at: st.shAt, of: st.shN } : null; },   // the step count the shorter window shows: some of its cards hold two steps (guide3.js says the same count)
     _ask: askOf, _askMask: askMask, _col: colPic, _picTexts: picTexts, _fitQ: fitQ, _showPre: () => { if (S.open && S.open.pi >= 0) showPre(S.open); },
     _know: () => { const st = S.open; if (st && st.pre && window.AwsajCPA) showKnow(st); },   // cpa.js: the Know it chip   // cpa.js: a stage chip inside the Steps
     guide: q => guideOf(q), current,

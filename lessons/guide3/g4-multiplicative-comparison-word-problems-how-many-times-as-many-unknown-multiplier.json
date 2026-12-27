@@ -192,20 +192,20 @@
   },
   {
    "n": 22,
-   "say": "The cap costs less than the watch.",
-   "ask": "How much is the cap?",
-   "look_for": {
-    "right": "54 = 6 × c. c = 54 ÷ 6 = 9. The cap costs QR 9.",
-    "mistake": "Writes QR 324: multiplies instead of dividing."
-   }
-  },
-  {
-   "n": 23,
    "say": "This one says more, so subtract.",
    "ask": "How many more cards does Ty have?",
    "look_for": {
     "right": "15 − 5 = 10 more cards.",
     "mistake": "Writes 3: divides instead of subtracting."
+   }
+  },
+  {
+   "n": 23,
+   "say": "The cap costs less than the watch.",
+   "ask": "How much is the cap?",
+   "look_for": {
+    "right": "54 = 6 × c. c = 54 ÷ 6 = 9. The cap costs QR 9.",
+    "mistake": "Writes QR 324: multiplies instead of dividing."
    }
   },
   {

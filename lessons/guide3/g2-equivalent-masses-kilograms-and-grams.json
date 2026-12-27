@@ -174,15 +174,6 @@
   },
   {
    "n": 20,
-   "say": "Share 1,000 g into 5 equal parts.",
-   "ask": "How many grams is 1 fifth of a kilogram?",
-   "look_for": {
-    "right": "200",
-    "mistake": "Writes 5: thinks 1 fifth means 5 grams."
-   }
-  },
-  {
-   "n": 21,
    "say": "Add the weights and check for 1,000 g.",
    "ask": "Do the weights make 1 kg?",
    "look_for": {
@@ -191,12 +182,21 @@
    }
   },
   {
-   "n": 22,
+   "n": 21,
    "say": "Count on from 400 to 1,000.",
    "ask": "What is 400 g + ___ = 1 kg?",
    "look_for": {
     "right": "600",
     "mistake": "Writes 1,400: adds 400 + 1,000, not counts on to 1,000."
+   }
+  },
+  {
+   "n": 22,
+   "say": "Share 1,000 g into 5 equal parts.",
+   "ask": "How many grams is 1 fifth of a kilogram?",
+   "look_for": {
+    "right": "200",
+    "mistake": "Writes 5: thinks 1 fifth means 5 grams."
    }
   },
   {
@@ -219,15 +219,6 @@
   },
   {
    "n": 25,
-   "say": "1 kg is 1,000 g. Noor needs 700 g more.",
-   "ask": "How many more grams make 1 kg?",
-   "look_for": {
-    "right": "300 g + 200 g + 500 g = 1 kg · 300 g + 350 g + 350 g = 1 kg. The 2 bags add to 700 g.",
-    "mistake": "Makes the 2 bags add to 1,000 g."
-   }
-  },
-  {
-   "n": 26,
    "say": "Half is 2 parts; a fourth is 4 parts.",
    "ask": "How many grams is 1 fourth of a kilogram?",
    "look_for": {
@@ -236,12 +227,21 @@
    }
   },
   {
-   "n": 27,
+   "n": 26,
    "say": "Read what Maryam says about kilograms and grams.",
    "ask": "Is Maryam right?",
    "look_for": {
     "right": "False; 1,000",
     "mistake": "Circles True: mixes up 100 and 1,000; 1 kg = 1,000 g."
+   }
+  },
+  {
+   "n": 27,
+   "say": "1 kg is 1,000 g. Noor needs 700 g more.",
+   "ask": "How many more grams make 1 kg?",
+   "look_for": {
+    "right": "300 g + 200 g + 500 g = 1 kg · 300 g + 350 g + 350 g = 1 kg. The 2 bags add to 700 g.",
+    "mistake": "Makes the 2 bags add to 1,000 g."
    }
   }
  ]

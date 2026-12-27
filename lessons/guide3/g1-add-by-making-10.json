@@ -156,15 +156,6 @@
   },
   {
    "n": 18,
-   "say": "Work out each side before you circle.",
-   "ask": "What is 7 + 8?",
-   "look_for": {
-    "right": "False: 7 + 8 = 10 + 5. True.",
-    "mistake": "Says 7 + 8 = 10 + 6 is True."
-   }
-  },
-  {
-   "n": 19,
    "say": "Fill the ten frame first, then add the rest.",
    "ask": "How many blue counters fill the first frame?",
    "look_for": {
@@ -173,12 +164,21 @@
    }
   },
   {
-   "n": 20,
+   "n": 19,
    "say": "Look where the jumps stop.",
    "ask": "What is 8 + 2?",
    "look_for": {
     "right": "15",
     "mistake": "Writes 14: counts 8 as the first jump."
+   }
+  },
+  {
+   "n": 20,
+   "say": "Work out each side before you circle.",
+   "ask": "What is 7 + 8?",
+   "look_for": {
+    "right": "False: 7 + 8 = 10 + 5. True.",
+    "mistake": "Says 7 + 8 = 10 + 6 is True."
    }
   },
   {

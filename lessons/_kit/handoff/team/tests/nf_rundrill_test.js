@@ -102,7 +102,7 @@ const ok = (c, m) => { if (c) passes++; else { fails++; console.log('  FAIL', m)
   await p.click('[data-do=playlv]'); await p.waitForTimeout(1500);
   ok(await S(p, 'return r.querySelector(".nf").classList.contains("full")'), 'home: Play level starts the drill');
   const keys = await p.evaluate(() => Object.keys(localStorage));
-  ok(keys.every(k => /^awsajNF:/.test(k)), 'home: only Number Fluency settings are saved (' + keys.join(', ') + ')');
+  ok(keys.every(k => /^awsajNF:/.test(k) || k === 'awsajPlayer:tour'), 'home: only Number Fluency settings are saved (' + keys.join(', ') + ')');
   ok(!errs.length, 'no page errors: ' + errs.slice(0, 3).join(' | '));
   console.log(`nf_rundrill: ${passes} passed, ${fails} failed`);
   await b.close();

@@ -201,24 +201,6 @@
   },
   {
    "n": 23,
-   "say": "Write each number first, then compare.",
-   "ask": "How many is 8 tens?",
-   "look_for": {
-    "right": "19 < 90 · 80 > 9 · 30 = 30",
-    "mistake": "Writes 8 tens < 9 ones because 8 is less than 9."
-   }
-  },
-  {
-   "n": 24,
-   "say": "Greater than 32 means after 32.",
-   "ask": "What numbers come between 32 and 35?",
-   "look_for": {
-    "right": "33 or 34",
-    "mistake": "Writes 32 and 35 too."
-   }
-  },
-  {
-   "n": 25,
    "say": "9 tens is 90.",
    "ask": "How many is 9 tens?",
    "look_for": {
@@ -227,25 +209,7 @@
    }
   },
   {
-   "n": 26,
-   "say": "Work out each number first.",
-   "ask": "What is 30 + 8?",
-   "look_for": {
-    "right": "38 < 78 · 62 > 49",
-    "mistake": "Writes 6 tens 2 ones < 4 tens 9 ones because 9 is more than 2."
-   }
-  },
-  {
-   "n": 27,
-   "say": "Compare the tens first.",
-   "ask": "How many tens are in 81?",
-   "look_for": {
-    "right": "False. 81 has 8 tens, 18 has 1 ten. 81 > 18.",
-    "mistake": "Agrees with Wafa and compares the ones."
-   }
-  },
-  {
-   "n": 28,
+   "n": 24,
    "say": "Tens first, and if they match, the ones.",
    "ask": "Which is greater, 64 or 69?",
    "look_for": {
@@ -254,7 +218,7 @@
    }
   },
   {
-   "n": 29,
+   "n": 25,
    "say": "The one further along the line is greater.",
    "ask": "Which is further along, 62 or 57?",
    "look_for": {
@@ -263,16 +227,43 @@
    }
   },
   {
-   "n": 30,
-   "say": "10 ones make a ten.",
-   "ask": "How many is 2 tens and 13 ones?",
+   "n": 26,
+   "say": "Write each number first, then compare.",
+   "ask": "How many is 8 tens?",
    "look_for": {
-    "right": "False. 2 tens and 13 ones is 33. 33 > 30.",
-    "mistake": "Says True because 2 tens is less than 3 tens."
+    "right": "19 < 90 · 80 > 9 · 30 = 30",
+    "mistake": "Writes 8 tens < 9 ones because 8 is less than 9."
    }
   },
   {
-   "n": 31,
+   "n": 27,
+   "say": "Greater than 32 means after 32.",
+   "ask": "What numbers come between 32 and 35?",
+   "look_for": {
+    "right": "33 or 34",
+    "mistake": "Writes 32 and 35 too."
+   }
+  },
+  {
+   "n": 28,
+   "say": "Work out each number first.",
+   "ask": "What is 30 + 8?",
+   "look_for": {
+    "right": "38 < 78 · 62 > 49",
+    "mistake": "Writes 6 tens 2 ones < 4 tens 9 ones because 9 is more than 2."
+   }
+  },
+  {
+   "n": 29,
+   "say": "Compare the tens first.",
+   "ask": "How many tens are in 81?",
+   "look_for": {
+    "right": "False. 81 has 8 tens, 18 has 1 ten. 81 > 18.",
+    "mistake": "Agrees with Wafa and compares the ones."
+   }
+  },
+  {
+   "n": 30,
    "say": "Work out each side first.",
    "ask": "What is 40 + 5?",
    "look_for": {
@@ -281,12 +272,21 @@
    }
   },
   {
-   "n": 32,
+   "n": 31,
    "say": "Many answers can be right.",
    "ask": "How many is 6 tens?",
    "look_for": {
     "right": "Any number less than 48 · Any number less than 15 · 60",
     "mistake": "Writes 6 for 6 tens: forgets each ten is 10."
+   }
+  },
+  {
+   "n": 32,
+   "say": "10 ones make a ten.",
+   "ask": "How many is 2 tens and 13 ones?",
+   "look_for": {
+    "right": "False. 2 tens and 13 ones is 33. 33 > 30.",
+    "mistake": "Says True because 2 tens is less than 3 tens."
    }
   }
  ]

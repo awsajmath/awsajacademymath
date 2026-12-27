@@ -210,20 +210,20 @@
   },
   {
    "n": 24,
-   "say": "Add the numerators to make 7.",
-   "ask": "If 2 bugs are 1 and 2 eighths, how long is the third?",
-   "look_for": {
-    "right": "1/8 + 2/8 + 4/8 = 7/8 · 1/8 + 3/8 + 3/8 = 7/8 · 2/8 + 2/8 + 3/8 = 7/8. Also 1, 1 and 5 eighths. Order does not matter.",
-    "mistake": "Adds the denominators too."
-   }
-  },
-  {
-   "n": 25,
    "say": "Do part 1 first.",
    "ask": "How much longer is the longest than 4/8 inch?",
    "look_for": {
     "right": "1. 7/8 inch 2. 7/8 − 4/8 = 3/8 inch",
     "mistake": "Picks 5/8 as the longest: looks for the tallest stack of X marks."
+   }
+  },
+  {
+   "n": 25,
+   "say": "Add the numerators to make 7.",
+   "ask": "If 2 bugs are 1 and 2 eighths, how long is the third?",
+   "look_for": {
+    "right": "1/8 + 2/8 + 4/8 = 7/8 · 1/8 + 3/8 + 3/8 = 7/8 · 2/8 + 2/8 + 3/8 = 7/8. Also 1, 1 and 5 eighths. Order does not matter.",
+    "mistake": "Adds the denominators too."
    }
   }
  ]

@@ -192,6 +192,15 @@
   },
   {
    "n": 22,
+   "say": "Count the tens in each group.",
+   "ask": "Which has more tens?",
+   "look_for": {
+    "right": "63 > 36",
+    "mistake": "Writes < because 6 is more than 3 in the ones."
+   }
+  },
+  {
+   "n": 23,
    "say": "Each bag is 10.",
    "ask": "How many does A have?",
    "look_for": {
@@ -200,7 +209,7 @@
    }
   },
   {
-   "n": 23,
+   "n": 24,
    "say": "Fewer means less than.",
    "ask": "How many cookies does Salma have?",
    "look_for": {
@@ -209,21 +218,12 @@
    }
   },
   {
-   "n": 24,
+   "n": 25,
    "say": "Draw a rod as a line and a one as a dot.",
    "ask": "How many tens are in 21?",
    "look_for": {
     "right": "11: 1 ten and 1 one. 21: 2 tens and 1 one.",
     "mistake": "Draws 21 dots."
-   }
-  },
-  {
-   "n": 25,
-   "say": "Compare the tens before the ones.",
-   "ask": "How many tens does Khalid have?",
-   "look_for": {
-    "right": "No. Khalid has 3 tens, Omar has 2 tens. 30 > 29, so Khalid has more.",
-    "mistake": "Agrees with Omar because 9 is more than 0."
    }
   },
   {
@@ -255,20 +255,20 @@
   },
   {
    "n": 29,
-   "say": "Count the tens in each group.",
-   "ask": "Which has more tens?",
-   "look_for": {
-    "right": "63 > 36",
-    "mistake": "Writes < because 6 is more than 3 in the ones."
-   }
-  },
-  {
-   "n": 30,
    "say": "Fewer means less.",
    "ask": "Who has fewer tens?",
    "look_for": {
     "right": "Yousef. Sara has 50, Yousef has 47. 47 is less than 50.",
     "mistake": "Picks Sara because 0 is less than 7."
+   }
+  },
+  {
+   "n": 30,
+   "say": "Compare the tens before the ones.",
+   "ask": "How many tens does Khalid have?",
+   "look_for": {
+    "right": "No. Khalid has 3 tens, Omar has 2 tens. 30 > 29, so Khalid has more.",
+    "mistake": "Agrees with Omar because 9 is more than 0."
    }
   },
   {

@@ -201,15 +201,6 @@
   },
   {
    "n": 23,
-   "say": "Look only at the ones digit.",
-   "ask": "Is 285 even or odd?",
-   "look_for": {
-    "right": "Even: 518, 34, 400 · Odd: 63, 7, 285",
-    "mistake": "Sorting 285 as even because of the 8."
-   }
-  },
-  {
-   "n": 24,
    "say": "Count the groups, then the total.",
    "ask": "How many groups of 2 are there?",
    "look_for": {
@@ -218,7 +209,25 @@
    }
   },
   {
+   "n": 24,
+   "say": "Look at the ones digit of 354.",
+   "ask": "Is 354 a multiple of 2?",
+   "look_for": {
+    "right": "Yes. The ones digit is 4, so it is even",
+    "mistake": "Says no: looks at the 3 or 5, not the ones digit."
+   }
+  },
+  {
    "n": 25,
+   "say": "Look only at the ones digit.",
+   "ask": "Is 285 even or odd?",
+   "look_for": {
+    "right": "Even: 518, 34, 400 · Odd: 63, 7, 285",
+    "mistake": "Sorting 285 as even because of the 8."
+   }
+  },
+  {
+   "n": 26,
    "say": "Pick even numbers, not 80 or 100.",
    "ask": "What are three multiples of 2 between 80 and 100?",
    "look_for": {
@@ -227,7 +236,7 @@
    }
   },
   {
-   "n": 26,
+   "n": 27,
    "say": "2 × 6 is 1 more 2 than 2 × 5.",
    "ask": "What is 2 × 6?",
    "look_for": {
@@ -236,21 +245,12 @@
    }
   },
   {
-   "n": 27,
+   "n": 28,
    "say": "Check each fact, then look at the ones digit of 19.",
    "ask": "Is 2 × 9 = 19 true?",
    "look_for": {
     "right": "True · False (2 × 9 = 18) · 19 is odd, so it is not a multiple of 2",
     "mistake": "Circling True for 2 × 9 = 19."
-   }
-  },
-  {
-   "n": 28,
-   "say": "Look at the ones digit of 354.",
-   "ask": "Is 354 a multiple of 2?",
-   "look_for": {
-    "right": "Yes. The ones digit is 4, so it is even",
-    "mistake": "Says no: looks at the 3 or 5, not the ones digit."
    }
   },
   {

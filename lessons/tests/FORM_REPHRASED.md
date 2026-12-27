@@ -1470,7 +1470,7 @@ Curriculum lead, 28 Nov: a Draw / Shade question or a sentence frame becomes one
 | quiz-k-essential | essential-w12 1 | Complete the sentence. | Complete the sentence. 20 is (a) ___ tens and (b) ___ ones. Type the answers in order, with a ; between them. | 2; 0 |
 | quiz-k-essential | essential-w13 1 | Count the tens. Count the ones. Complete. | Count the tens. Count the ones. Complete. (a) ___ ten and (b) ___ ones Type the answers in order, with a ; between them. | 1; 6 |
 | quiz-k-essential | essential-w13 5 | How many counters? | How many counters? I have (a) ___ full ten frames. I have (b) ___ in total. Type the answers in order, with a ; between them. | 2; 20 |
-| quiz-k-essential | essential-w15 4 | Draw 18. Fill the first ten frame. Draw the ones in the next frame. | Draw 18. Fill the first ten frame. Draw the ones in the next frame. How many counters are in the next frame? Type the number. | 8 |
+| quiz-k-essential | essential-w15 4 | Draw 18. The first ten frame is full. Draw the ones in the next frame. | Draw 18. The first ten frame is full. Draw the ones in the next frame. How many counters are in the next frame? Type the number. | 8 |
 | quiz-k-essential | essential-w16 5 | How many tens? How many ones? | How many tens? How many ones? (a) ___ ten (b) ___ ones Type the answers in order, with a ; between them. | 1; 3 |
 | quiz-k-essential | essential-w21 2 | Draw counters in the whole. | Draw counters in the whole. (a) ___ is a part. (b) ___ is a part. The whole is (c) ___ . Type the answers in order, with a ; between them. | 1; 2; 3 |
 | quiz-k-essential | essential-w22 1 | Complete the sentence. | Complete the sentence. 9 = ___ + 4 | 5 |
@@ -1501,7 +1501,7 @@ Curriculum lead, 28 Nov: a Draw / Shade question or a sentence frame becomes one
 | quiz-k-priority | priority-w11 2 | Complete the sentence. | Complete the sentence. 12 has (a) ___ ten and (b) ___ ones. Type the answers in order, with a ; between them. | 1; 2 |
 | quiz-k-priority | priority-w11 3 | How many tens? How many ones? | How many tens? How many ones? (a) ___ ten (b) ___ ones Type the answers in order, with a ; between them. | 1; 6 |
 | quiz-k-priority | priority-w11 5 | Make each number. | Make each number. 1 more than 16: (a) ___ 1 less than 21: (b) ___ Type the answers in order, with a ; between them. | 17; 20 |
-| quiz-k-priority | priority-w12 1 | Draw 18. Fill the first ten frame. Draw the ones in the next frame. | Draw 18. Fill the first ten frame. Draw the ones in the next frame. How many counters are in the next frame? Type the number. | 8 |
+| quiz-k-priority | priority-w12 1 | Draw 18. The first ten frame is full. Draw the ones in the next frame. | Draw 18. The first ten frame is full. Draw the ones in the next frame. How many counters are in the next frame? Type the number. | 8 |
 | quiz-k-priority | priority-w12 2 | Count the tens. Count the ones. Complete. | Count the tens. Count the ones. Complete. (a) ___ ten and (b) ___ ones Type the answers in order, with a ; between them. | 1; 6 |
 | quiz-k-priority | priority-w13 1 | How many tens? How many ones? | How many tens? How many ones? (a) ___ ten (b) ___ ones Type the answers in order, with a ; between them. | 1; 4 |
 | quiz-k-priority | priority-w13 5 | Count in tens. How many counters? | Count in tens. How many counters? ___ counters | 40 |
@@ -1540,7 +1540,7 @@ Curriculum lead, 28 Nov: a Draw / Shade question or a sentence frame becomes one
 | quiz-k-standard | standard-w11 2 | Complete the sentence. | Complete the sentence. 12 has (a) ___ ten and (b) ___ ones. Type the answers in order, with a ; between them. | 1; 2 |
 | quiz-k-standard | standard-w11 3 | How many tens? How many ones? | How many tens? How many ones? (a) ___ ten (b) ___ ones Type the answers in order, with a ; between them. | 1; 6 |
 | quiz-k-standard | standard-w11 6 | Count forward. Complete the number track. | Count forward. Complete the number track. Type the 3 answers in order, with a ; between them. | 47; 48; 49 |
-| quiz-k-standard | standard-w12 1 | Draw 18. Fill the first ten frame. Draw the ones in the next frame. | Draw 18. Fill the first ten frame. Draw the ones in the next frame. How many counters are in the next frame? Type the number. | 8 |
+| quiz-k-standard | standard-w12 1 | Draw 18. The first ten frame is full. Draw the ones in the next frame. | Draw 18. The first ten frame is full. Draw the ones in the next frame. How many counters are in the next frame? Type the number. | 8 |
 | quiz-k-standard | standard-w12 2 | Count the tens. Count the ones. Complete. | Count the tens. Count the ones. Complete. (a) ___ ten and (b) ___ ones Type the answers in order, with a ; between them. | 1; 6 |
 | quiz-k-standard | standard-w12 3 | How many tens? How many ones? | How many tens? How many ones? (a) ___ ten (b) ___ ones Type the answers in order, with a ; between them. | 1; 4 |
 | quiz-k-standard | standard-w13 3 | Count backward. Complete the track. | Count backward. Complete the track. Type the 3 answers in order, with a ; between them. | 92; 91; 90 |
@@ -1675,7 +1675,7 @@ Curriculum lead, 28 Nov: a Draw / Shade question or a sentence frame becomes one
 | quiz-path-counting-place-value-k | pathway-w05 3 | Complete the sentence. | Complete the sentence. 12 has (a) ___ ten and (b) ___ ones. Type the answers in order, with a ; between them. | 1; 2 |
 | quiz-path-counting-place-value-k | pathway-w05 4 | How many tens? How many ones? | How many tens? How many ones? (a) ___ ten (b) ___ ones Type the answers in order, with a ; between them. | 1; 3 |
 | quiz-path-counting-place-value-k | pathway-w05 5 | How many tens? How many ones? | How many tens? How many ones? (a) ___ ten (b) ___ ones Type the answers in order, with a ; between them. | 1; 6 |
-| quiz-path-counting-place-value-k | pathway-w06 2 | Draw 18. Fill the first ten frame. Draw the ones in the next frame. | Draw 18. Fill the first ten frame. Draw the ones in the next frame. How many counters are in the next frame? Type the number. | 8 |
+| quiz-path-counting-place-value-k | pathway-w06 2 | Draw 18. The first ten frame is full. Draw the ones in the next frame. | Draw 18. The first ten frame is full. Draw the ones in the next frame. How many counters are in the next frame? Type the number. | 8 |
 | quiz-path-counting-place-value-k | pathway-w06 4 | Write 1 less and 1 more than 15. | Write 1 less and 1 more than 15. Type the 2 answers in order, with a ; between them. | 14; 16 |
 | quiz-path-counting-place-value-k | pathway-w07 1 | Count forward. Complete the number track. | Count forward. Complete the number track. Type the 4 answers in order, with a ; between them. | 28; 29; 30; 31 |
 | quiz-path-counting-place-value-k | pathway-w07 2 | Count backward. Complete the number track. | Count backward. Complete the number track. Type the 4 answers in order, with a ; between them. | 26; 25; 24; 23 |

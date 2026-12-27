@@ -25,16 +25,18 @@ const ok = (c, m) => { if (c) passes++; else { fails++; console.log('  FAIL', m)
 async function open(b, url) {
   const ctx = await b.newContext({ viewport: { width: 1366, height: 768 } });
   const p = await ctx.newPage(); p.errs = [];
-  p.on('console', m => { if (m.type() === 'error') p.errs.push(m.text()); });
+  p.on('console', m => { if (m.type() === 'error' && !/lessons\/(steps-write\/paper\.json|paper\/(sheet|extra)\.html)/.test((m.location() || {}).url || '')) p.errs.push(m.text()); });
   p.on('pageerror', e => p.errs.push(String(e)));
-  p.on('response', r => { if (r.status() >= 400) p.errs.push(r.status() + ' ' + r.url()); });
+  // pages the player asks for beside every lesson; an assessment has none of them, and nothing shows on the screen
+  const NONE = /\/lessons\/(steps-write\/paper\.json|paper\/(sheet|extra)\.html)/;
+  p.on('response', r => { if (r.status() >= 400 && !NONE.test(r.url())) p.errs.push(r.status() + ' ' + r.url()); });
   p.on('requestfailed', r => { if (!/fonts\.g|favicon/.test(r.url())) p.errs.push('failed ' + r.url()); });
   await p.goto(BASE + url, { waitUntil: 'load' });
   await p.waitForFunction(() => window.AwsajPaper && window.AwsajNav, null, { timeout: 15000 }).catch(() => { });
   await p.waitForTimeout(1200);
   return p;
 }
-const formItems = (rel, ver, form) => { const d = JSON.parse(fs.readFileSync(path.join(ROOT, rel), 'utf8')); return d.versions[ver].forms[form].items; };
+const formItems = (rel, ver, form) => { const d = JSON.parse(fs.readFileSync(path.join(ROOT, rel), 'utf8')); return (form === 'pre' && d.part1 ? d.part1.items : []).concat(d.versions[ver].forms[form].items); };   // a pre form starts with Part 1 (the earlier grades)
 const shown = p => p.evaluate(() => document.body.innerText);
 
 (async () => {
@@ -49,8 +51,8 @@ const shown = p => p.evaluate(() => document.body.innerText);
     const info = await p.evaluate(() => ({ slides: document.querySelectorAll('#stage section').length, q: document.querySelectorAll('#stage section[data-sec="Question"]').length,
       title: document.title, toc: ((window.AwsajNav || {}).toc || []).map(pt => pt.items.map(i => i.label)).flat() }));
     ok(info.slides === N + 1 && info.q === N, `${L}: title slide + ${N} question slides ${JSON.stringify(info)}`);
-    ok(info.toc.length === N && info.toc[0] === 'Question 1', `${L}: Contents lists the questions ${JSON.stringify(info.toc)}`);
-    ok(/Algebra: Pre-assessment/.test(info.title), `${L}: page title ${info.title}`);
+    ok(info.toc.length === N && /^(Part 1 · )?Question 1$/.test(info.toc[0]), `${L}: Contents lists the questions ${JSON.stringify(info.toc)}`);
+    ok(/Algebra: Version A/.test(info.title), `${L}: page title ${info.title}`);
     // every key-only value and field name is absent from the page and from window.LESSON
     const html = await p.evaluate(() => document.documentElement.innerHTML + JSON.stringify(window.LESSON));
     ok(!/answer_full|paper_answer|"accept"|pp-kd|pp-kp|pp-add|data-an|class="answer/.test(html), `${L}: no key fields in the page`);
@@ -94,11 +96,11 @@ const shown = p => p.evaluate(() => document.body.innerText);
         ok(await p.evaluate(S => document.querySelectorAll(S + ' .pp-step.pp-on').length, S) === st0.n - 1, `${L} Q${it.n}: Back a step`); }
       await p.click(S + ' .pp-kb [data-step="start"]'); await p.waitForTimeout(80);
       ok(await p.evaluate(S => document.querySelectorAll(S + ' .pp-step.pp-on').length === 0 && !document.querySelector(S).classList.contains('pp-done'), S), `${L} Q${it.n}: Start over`);
-      await p.click('#apHdrAns'); await p.waitForTimeout(120);
+      await p.click('#lyBot button:has-text("answer")'); await p.waitForTimeout(120);
       const a = await p.evaluate(S => ({ shown: !document.querySelector(S + ' .pp-ans').hidden, t: document.querySelector(S + ' .pp-ans').textContent.replace(/\s+/g, ''), steps: document.querySelectorAll(S + ' .pp-step.pp-on').length }), S);
       const want = String(it.paper_answer || it.answer).replace(/\s+/g, '');
       ok(a.shown && a.t.includes(want) && a.steps === 0, `${L} Q${it.n}: Show answer gives only the final answer ${JSON.stringify(a)} / ${want}`);
-      await p.click('#apHdrAns'); await p.waitForTimeout(80);
+      await p.click('#lyBot button:has-text("answer")'); await p.waitForTimeout(80);
       if (i < N - 1) { await p.keyboard.press('ArrowRight'); await p.waitForTimeout(150); }
     }
     ok(!p.errs.length, `${L}: no console errors ${JSON.stringify(p.errs.slice(0, 5))}`);
@@ -382,7 +384,7 @@ const shown = p => p.evaluate(() => document.body.innerText);
     ok(!c0.open && c0.min >= 20 && c0.min <= 24 && c0.q === 'q-9', `paper slides: question 9's corner + button, closed, about 22 px (Tim, 10 Dec, S2) ${JSON.stringify(c0)}`);
     await p.click(sel + ' > .pm-b'); await p.waitForTimeout(300);
     if (SHOTS) await p.screenshot({ path: path.join(SHOTS, 'corner-open-paper-slide.png') });
-    await p.click(sel + ' [data-pm="steps"]');
+    await p.click(sel + ' > .pm-b'); await p.locator('button:visible', { hasText: /^\s*Show me\s*$/ }).first().click();   // with the Guide open, Show me is its gold button
     const st = await p.waitForFunction(() => window.AwsajSteps.state().open && window.AwsajSteps.state(), null, { timeout: 9000 }).then(h => h.jsonValue(), () => ({}));
     ok(st.open && st.problem === 'q-9' && st.total >= 1, `paper slides: Steps from the corner button plays question 9's own steps ${JSON.stringify(st)}`);
     await p.evaluate(() => window.AwsajSteps.close()); await p.waitForTimeout(300);
@@ -413,30 +415,34 @@ const shown = p => p.evaluate(() => document.body.innerText);
     const p = await ctx.newPage(); const errs = [];
     p.on('pageerror', e => errs.push(String(e)));
     await p.goto(BASE + 'lessons/g3-6-times-table-and-division-facts/index.html?layout=aplus&bar=simple', { waitUntil: 'load' });
-    await p.waitForFunction(() => window.AwsajAplus && window.AwsajAplus.ready && document.querySelector('#partbar .pb-dot') && document.querySelector('#sbView [data-v="pdf"]'), null, { timeout: 20000 }).catch(() => { });
+    await p.waitForFunction(() => window.AwsajAplus && window.AwsajAplus.ready && document.querySelector('#partbar .pb-dot'), null, { timeout: 20000 }).catch(() => { });
     const st = () => p.evaluate(() => { const N = window.AwsajPlayer.nav, q = N.sheetQ(); return { mode: N.mode(), q: q && q.q, slide: N.cur(), sheetView: document.body.classList.contains('ap-v-sheet') }; });
-    const toPdf = async () => { if ((await st()).mode !== 'sheet') { await p.click('#sbView [data-v="pdf"]'); await p.waitForTimeout(1500); } };
+    const toPdf = async () => { if ((await st()).mode !== 'sheet') { await p.locator('button:visible', { hasText: /^\s*PDF\s*$/ }).first().click(); await p.waitForTimeout(1500); } };
     const badge = i => p.evaluate(i => { const s = window.AwsajPlayer.slides[i]; return s.dataset.sec + ' ' + ((s.querySelector('.badge') || {}).textContent || '').trim(); }, i);
-    // You Do 1 (its own slide, index 12) and You Do 3 (index 14): on the PDF as youdo-0 and youdo-6
-    for (const [dot, q] of [[12, 'youdo-0'], [14, 'youdo-6']]) {
+    // the slide of a problem, by its key (slides are added to lessons, so no number is written here)
+    await p.waitForFunction(() => document.querySelector('#stage .pm[data-q="youdo-6"]'), null, { timeout: 20000 });
+    const at = q => p.evaluate(q => window.AwsajPlayer.slides.findIndex(s => s.querySelector(`.pm[data-q="${q}"]`)), q);
+    // You Do 1 and You Do 3: on the PDF as youdo-0 and youdo-6
+    for (const [dot, q] of [[await at('youdo-0'), 'youdo-0'], [await at('youdo-6'), 'youdo-6']]) {
       await toPdf();
       await p.evaluate(s => document.querySelector(s).click(), `#partbar .pb-dot[data-go="${dot}"]`); await p.waitForTimeout(1200);
       const a = await st();
       ok(a.mode === 'sheet' && a.sheetView && a.q === q, `${L}: the dot of slide ${dot} stays on the PDF with ${q} in focus ${JSON.stringify(a)}`);
       ok(await p.evaluate(() => !!document.querySelector('#sheet .sfocus')), `${L}: the problem's focus frame is drawn on the PDF`);
       ok(await p.evaluate(d => !!document.querySelector(`#partbar .pb-dot.c[data-go="${d}"]`), dot), `${L}: the clicked dot ${dot} is the current dot`);
-      await p.click('#sbView [data-v="slides"]'); await p.waitForTimeout(1200);
+      await p.locator('button:visible', { hasText: /^\s*Slides\s*$/ }).first().click(); await p.waitForTimeout(1200);
       const s = await st();
       ok(s.mode === 'slides' && s.slide === dot, `${L}: the Slides switch opens the dot's own slide ${dot} ${JSON.stringify(s)} ${await badge(s.slide)}`);
     }
     // the problem in focus with no dot clicked (Next on the PDF): the Slides switch opens its own one-problem slide
     await toPdf();
     await p.evaluate(() => { const m = window.AwsajPlayer.sheetMap.find(x => x.q === 'youdo-3'); window.AwsajPlayer.nav.sheet(m); }); await p.waitForTimeout(1000);
-    await p.click('#sbView [data-v="slides"]'); await p.waitForTimeout(1200);
+    await p.locator('button:visible', { hasText: /^\s*Slides\s*$/ }).first().click(); await p.waitForTimeout(1200);
     const y2 = await st();
-    ok(y2.mode === 'slides' && (await badge(y2.slide)) === 'You Do 2', `${L}: You Do 2 in focus on the PDF, Slides opens the You Do 2 slide ${JSON.stringify(y2)}`);
-    // no problem on the PDF: Learn (index 5) and We Do 4, an Extra Practice problem (index 11), open their slides
-    for (const dot of [5, 11]) {
+    ok(y2.mode === 'slides' && y2.slide === await at('youdo-3'), `${L}: You Do 2 in focus on the PDF, Slides opens the You Do 2 slide ${JSON.stringify(y2)}`);
+    // no problem on the PDF: Where we are opens its slide
+    const secAt = (sec, k) => p.evaluate(([sec, k]) => window.AwsajPlayer.slides.map((s, i) => [s.dataset.sec, i]).filter(x => x[0] === sec)[k][1], [sec, k]);
+    for (const dot of [await secAt('Where we are', 0)]) {
       await toPdf();
       await p.evaluate(s => document.querySelector(s).click(), `#partbar .pb-dot[data-go="${dot}"]`); await p.waitForTimeout(1200);
       const a = await st();

@@ -25,3 +25,9 @@ html.stems body.fill section.st > .fillarea{top:var(--st-top)!important;bottom:v
 
 /* Class echo (Tim, 11 Dec): " / " in a script is a pause between echo chunks, shown as a small light blue dot (Tim, 11 Dec) */
 #stemLayer .st-cut,#stemBanner .st-cut,.g3-ss .st-cut{display:inline-block;width:.32em;height:.32em;border-radius:50%;background:#90CAF9;margin:0 .6em;vertical-align:.2em}
+
+/* a fraction in the Class echo is stacked (stems.js sayHtml): the slide's strip, the PDF banner, the Guide and the Steps */
+.st-fr{position:relative;display:inline-flex;flex-direction:column;align-items:center;vertical-align:middle;line-height:1.02;font-size:.86em;margin:0 .1em}
+.st-fr>.fn{border-bottom:2px solid currentColor;padding:0 .12em}.st-fr>.fd{padding:0 .12em}
+.st-fr>.st-sl{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.st-mx{white-space:nowrap}

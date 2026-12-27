@@ -201,24 +201,6 @@
   },
   {
    "n": 23,
-   "say": "Draw 5 dots in a line. Mark the front.",
-   "ask": "Who is nearer to the front?",
-   "look_for": {
-    "right": "Ali is 1st. Sara is 3rd · Ali is 2nd. Sara is 5th. Ali's position comes first. There are 10 ways.",
-    "mistake": "Puts Sara in front of Ali."
-   }
-  },
-  {
-   "n": 24,
-   "say": "Let's check what Dalal says about 3rd.",
-   "ask": "Is Dalal right?",
-   "look_for": {
-    "right": "False. 3rd is 1 cube: the one in place 3.",
-    "mistake": "Says True: colors 3 cubes for 3rd."
-   }
-  },
-  {
-   "n": 25,
    "say": "Let's color the 5th star.",
    "ask": "Is it the last one?",
    "look_for": {
@@ -227,12 +209,30 @@
    }
   },
   {
-   "n": 26,
+   "n": 24,
    "say": "Let's take the yellow cube away.",
    "ask": "What position is the blue cube now?",
    "look_for": {
     "right": "b) 3rd",
     "mistake": "Circles 4th: forgets the yellow cube is gone."
+   }
+  },
+  {
+   "n": 25,
+   "say": "Draw 5 dots in a line. Mark the front.",
+   "ask": "Who is nearer to the front?",
+   "look_for": {
+    "right": "Ali is 1st. Sara is 3rd · Ali is 2nd. Sara is 5th. Ali's position comes first. There are 10 ways.",
+    "mistake": "Puts Sara in front of Ali."
+   }
+  },
+  {
+   "n": 26,
+   "say": "Let's check what Dalal says about 3rd.",
+   "ask": "Is Dalal right?",
+   "look_for": {
+    "right": "False. 3rd is 1 cube: the one in place 3.",
+    "mistake": "Says True: colors 3 cubes for 3rd."
    }
   }
  ]

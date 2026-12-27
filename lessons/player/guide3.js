@@ -34,7 +34,7 @@
   // house wording: no em dashes, never "test" (the word in a note: "check")
   const tidy = s => String(s || '').replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&amp;/g, '&').replace(/\b(start (?:at|with|from)) [★☆]+/gi, '$1 the star').replace(/[★☆]+\s*/g, '').replace(/\s*[—–]\s*/g, ', ').replace(/\bTest\b/g, 'Check').replace(/\btest\b/g, 'check').replace(/\s+/g, ' ').trim();
   // a line's html: its fractions (4/7, the mixed number 3 3/4 as 3 beside 3/4) stacked like the slide (Tim, 10 Dec)
-  const frHtml = s => esc(s).replace(/(^|[^\d/.,])(\d+)\s*\/\s*(\d+)(?![\d/])/g, (m, a, n, d) => `${a}<span class="g3fr" aria-label="${n}/${d}"><span class="g3fn">${n}</span><span class="g3fd">${d}</span></span>`);
+  const frHtml = s => esc(s).replace(/(^|[^\d/.,])(\d+)\s*\/\s*(\d+)(?![\d/])/g, (m, a, n, d) => `${a}<span class="g3fr" aria-label="${n}/${d}"><span class="g3fn">${n}</span><span class="g3fd">${d}</span></span>`).replace(/(\d+) (<span class="g3fr"[^>]*><span class="g3fn">\d+<\/span><span class="g3fd">\d+<\/span><\/span>)/g, '<span class="st-mx">$1 $2</span>');      // 5 2/3 stays on one line
   // SAY is spoken: a decimal is read with its place value (4.62 "4 and 62 hundredths", 0.6 "6 tenths"); money as written
   const PLACE = ['', 'tenth', 'hundredth', 'thousandth'];
   const sayDec = s => String(s || '').replace(/(^|[^\d.,])((?:QR|AED|Dh|dh|\$|£|€)\s*)?(\d+)\.(\d{1,3})(?!\d|[.,]\d|\s*(?:dirhams?|fils|dh|AED|QR)\b)/g, (m, a, cur, w, f) => {
@@ -371,8 +371,10 @@
     [/\b(take away|cross out|takes? off)\b/i, 'How many do we take away?'], [/\bcount\b/i, 'How many do you count?'], [/\bjump/i, 'Where do we start? Which way do we jump?'], [/\b(shade|color)\b/i, 'What does the shaded part show?'],
     [/\b(add|put (them|it) together|join)\b/i, 'Will we have more or less?'], [/\b(multiply|divide|subtract)\b/i, (t, m) => `Why do we ${m[0].toLowerCase()}?`], [/\b(look|read|find)\b/i, 'What do you see?']];
   const askEq = t => { const m = /((?:[\d$][\d,.\/$]*(?: \d+\/\d+)?\s*[+−×÷-]\s*)+[\d$][\d,.\/$]*(?: \d+\/\d+)?)\s*=\s*\?/.exec(t); const f = m ? null : /(\d+\/\d+|[A-Za-z ]+)\s*=\s*\?/.exec(t); return m ? `What is ${m[1].trim()}?` : f && /\//.test(f[1]) ? `What is ${f[1]} equal to?` : 'What number goes in place of the question mark?'; };
+  // the step count: the one the Steps window shows (its cards can hold two steps), so the Guide and the window never disagree
+  const stepNo = W => { const A = stepsApi(), c = A && A.card && A.card(); return c ? `step ${c.at} of ${c.of}` : `step ${W.at} of ${W.of}`; };
   function liveLines(W, L) {
-    const t = String(W.ask || W.text || '').replace(/\u00a0/g, ' ').trim(), sg = STG[W.stage], lab = `${sg[0]} · step ${W.at} of ${W.of}`;
+    const t = String(W.ask || W.text || '').replace(/\u00a0/g, ' ').trim(), sg = STG[W.stage], lab = `${sg[0]} · ${stepNo(W)}`;
     const R = { ask: '', askFrom: 'step', ok: '', ok2: '', okFrom: 'step', no: '', stepLab: lab, step: true };
     if (W.stage === 'know') return Object.assign(R, { say: 'Say it with me.', ask: 'How do you know?', ok: tidy(W.why || '') });
     if (W.own) return Object.assign(R, { say: 'Think first. Then tell a partner.', ask: tidy(t) });   // a question written for this step: the class talks before the answer shows
@@ -382,7 +384,7 @@
   function stepLines(L) {
     const W = walk(); if (W && (W.stage !== 'write' || W.ask)) return liveLines(W, L);   // an asked step: the answer waits here too
     const I = SG.info; let st = I && SG.k >= 0 ? I.steps[SG.k] : null; if (!st) return L;
-    const lab = (W ? `Write it · step ${W.at} of ${W.of}` : `Step ${SG.k + 1} of ${I.total}`) + (I.parts > 1 ? ` · ${I.names[st.part - 1] || 'Part ' + st.part}` : '');
+    const lab = (W ? `Write it · ${stepNo(W)}` : `Step ${SG.k + 1} of ${I.total}`) + (I.parts > 1 ? ` · ${I.names[st.part - 1] || 'Part ' + st.part}` : '');
     // on the walk the ✓ (the part's answer) waits for the last step of its part
     const nx = I.steps[SG.k + 1], endP = !nx || nx.part !== st.part;
     if (W) { const f = I.steps.find(x => x.part === st.part) || {}, r = (st.look || {}).right || '', fr = (f.look || {}).right || '';
@@ -611,7 +613,10 @@
     });
     if (k === 'tools') {                           // only tools that are not in Best tools, each once
       const seen = new Set(best.concat(P.offNow ? P.offNow().map(o => o.name) : []).map(norm)), dup = [];      // (a tool the check took off does not come back here)
-      body.querySelectorAll('.gtb, .gbb').forEach(b => { const n = norm(txt(b));
+      // a tool the check took off leaves the row too (player.js extraOff; it stays in the Tools drawer); the check itself sees every set-up of a tool
+      body.querySelectorAll('.gtb, .gbb').forEach(b => { let n = norm(txt(b));
+        if (P.extraOff && P.extraOff(b._cfg)) { addCls(b, 'g3hid'); return; }
+        if (window.AWSAJ_ALL_TOOLS && b._cfg && !best.some(x => norm(x) === n)) n += JSON.stringify(b._cfg);
         if (seen.has(n)) { addCls(b, 'g3hid'); const nm = txt(b).replace(/^[^A-Za-z0-9]+/, ''); if (best.some(x => norm(x) === n) && !dup.includes(nm)) dup.push(nm); } else seen.add(n); });
       body.querySelectorAll('.gtools, .gstool').forEach(g => { if (![...g.querySelectorAll('.gtb, .gbb')].some(b => !b.classList.contains('g3hid'))) addCls(g, 'g3hid'); });
       const live = [...body.querySelectorAll('.gtb, .gbb')].filter(b => !b.closest('.g3hid'));
@@ -671,7 +676,7 @@
       const c = document.createElement('button'), role = (b.closest('.gstool') || { dataset: {} }).dataset.role, off = b.classList.contains('planned');
       const name = b.querySelector('.gbt') || b, copy = name.cloneNode(true); copy.querySelectorAll('.gbsub, .gbn, .gbs').forEach(x => x.remove());
       const hand = role ? (role === 'visual' ? ['👁', 'Visual tool'] : ['✋', 'Concrete tool']) : null;
-      c.type = 'button'; c.className = 'g3own gbb g3xt' + (off ? ' planned' : ''); if (b.dataset.k) c.dataset.k = b.dataset.k;
+      c.type = 'button'; c.className = 'g3own gbb g3xt' + (off ? ' planned' : ''); if (b.dataset.k) c.dataset.k = b.dataset.k; c._cfg = b._cfg;
       c.innerHTML = '<span class="gbn"></span>' + (hand ? `<span class="g3xh" role="img" aria-label="${hand[1]}">${hand[0]}</span>` : '') + `<span class="gbt">${esc(txt(copy))}</span>` + (off ? '<span class="gbs">coming soon</span>' : '');
       if (b.title) c.title = b.title;
       c.onclick = e => { e.preventDefault(); e.stopPropagation();
@@ -954,7 +959,9 @@
     const where = (N().cur ? N().cur() : '') + ':' + (P.pick ? P.pick() : '') + ':' + (N().mode ? N().mode() : '') + ':' + (SG.q || '');
     if (where !== lastWhere) { lastWhere = where; gb.scrollTop = 0; }       // a new slide or problem: the lines from the top
     const card = document.createElement('div'); card.className = 'g3';
-    const label = h.multi ? txt(h.host.querySelector('.gqh')).replace(/💬/g, '').trim() : '';
+    // while the steps play, the problem they are for (it may not be the one picked on the slide)
+    const lp = h.multi && L.stepLab && SG.live && ((window.LESSON || {}).guideProblems || {})[SG.live.problem];
+    const label = lp && lp.label ? lp.label : h.multi ? txt(h.host.querySelector('.gqh')).replace(/💬/g, '').trim() : '';
     // on a slide with several problems the picked one is named in the first box
     const lab = label ? `<span class="g3lab">${esc(label)}</span>` : '';
     const AP = !!supHost();                         // A+: the card is the one Teach it box (Tim, 15 Dec)

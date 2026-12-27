@@ -43,15 +43,15 @@
   const esc = s => String(s == null ? '' : s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
   // ___ (any run of 2+ underscores) -> a blank to say aloud
   const GEN = 'I know ___ because ___.';
-  const GEO = { gap: 8, ican: 46, sayH: 88, sayB: 14 };      // sayH: room for a two-line Students say script      // slide px (1600 x 900)
+  const GEO = { gap: 8, ican: 46, sayH: 88, sayB: 14, frH: 16 };      // sayH: room for a two-line Students say script      // slide px (1600 x 900)
 
   // the lesson's objective (studentIntro: "In this lesson we will find the heavier one and the lighter one." -> "find the
   // heavier one and the lighter one"), so it never contradicts a slide (the Title slide's line can name one side only:
   // "I can find the heavier one." over "Which is lighter?"); else the Title slide's "I can"
   function ican() {
-    const si = String(L.studentIntro || L.student_intro || '').replace(/<[^>]+>/g, '').trim().split(/(?<=[.!?])\s/)[0];
-    const m = si.match(/^\W*in this lesson,? we (?:will|are going to) (.+?)[.!]?\W*$/i);
-    if (m) return m[1].trim();
+    const si = String(L.studentIntro || L.student_intro || '').replace(/<\/?[a-z][^>]*>/gi, '').trim().split(/(?<=[.!?])\s(?=[^a-z])/)[0];      // "use a.m. and p.m. We say ...": a.m. ends no sentence
+    const m = si.match(/^\W*in this lesson,? we (?:will|are going to) (.+?)[.!]?\s*$/i);      // the last sign stays: "+ and =", "<, > and =", "(÷ 2)"
+    if (m) return m[1].trim().replace(/\b([ap]\.m)$/, '$1.');
     const t = document.querySelector('#stage section[data-sec="Title"] .ican');
     let s = (t && t.textContent.trim()) || L.ican || L.iCan || '';
     return s.replace(/^\s*I can\s*/i, '').trim();
@@ -77,21 +77,31 @@
   // Tim, 22 Dec: "I want the answer to always be shown on the echo", so every Class echo (ELL box, strip, PDF banner) comes
   // filled in. false = blanks until Show answer or Next, as from 11 to 22 Dec
   const ALWAYS = true;
+  // a fraction is stacked, as on the slides (27 Dec: "5 2/3" on one line can be read as 52/3); a whole number
+  // stays on the same line as its fraction. The slash stays in the text, unseen, so copied or read-aloud words are still 2/3
+  const stack = (n, d) => `<span class="st-fr"><span class="fn">${n}</span><span class="st-sl">/</span><span class="fd">${d}</span></span>`;
+  const FR = /(^|[^\d/.,])(?:(\d{1,4})(\s))?(\d{1,4})\/(\d{1,4})(?![\d/])/g;
+  const PART = '(?:\\[\\d{1,4}\\]|\\d{1,4}|_{2,})', PARTFR = new RegExp(`^(${PART})\\/(${PART})$`);      // 1/[4], [30]/100, ___/4: one part is the answer
+  const SPLIT = new RegExp(`((?<![\\d/.,])${PART}\\/${PART}(?![\\d/])|\\[[^\\]]+\\]|_{2,}|\\s*\\|\\s*|\\s+\\/\\s+|\\*[^*]+\\*)`);
   function sayHtml(q, shown) {
     if (!q) return '';
     shown = shown || ALWAYS;
     if (!shown && !/_{2,}|\[[^\]]+\]/.test(q)) return '';
     q = q.replace(/\s+/g, ' ');
-    const num = t => esc(t).replace(/\d+(?:[.,]\d+)*/g, n => `<span class="st-n">${n}</span>`);
+    const B = n => `<span class="st-n">${n}</span>`, plain = t => esc(t).replace(/\d+(?:[.,]\d+)*/g, B);
+    const cutFr = (t, f, one) => { let out = '', at = 0; for (const m of t.matchAll(FR)) { out += f(t.slice(at, m.index) + m[1]) + (m[2] ? `<span class="st-mx">${one(m[2])} ` : '') + one(stack(m[4], m[5])) + (m[2] ? '</span>' : ''); at = m.index + m[0].length; } return out + f(t.slice(at)); };
+    const num = t => cutFr(t, plain, B), ans = t => cutFr(t, esc, x => x);
     // a script has two lines, the idea and then the answer, split by " | "; " / " splits a line into short echo chunks
     // (the teacher says a chunk, the class echoes it); *word* is the key word, in bold
-    return q.split(/(\[[^\]]+\]|_{2,}|\s*\|\s*|\s+\/\s+|\*[^*]+\*)/).map(part => {
+    return q.split(SPLIT).map(part => {
+      const p2 = PARTFR.exec(part);
+      if (p2) { const one = x => /^_/.test(x) || (x[0] === '[' && !shown) ? '<span class="st-blank"></span>' : `<span class="st-n${x[0] === '[' ? ' st-ans' : ''}">${x.replace(/[[\]]/g, '')}</span>`; return `<span class="st-n">${stack(one(p2[1]), one(p2[2]))}</span>`; }
       if (/^\s*\|\s*$/.test(part)) return '<br>';
       if (/^\s+\/\s+$/.test(part)) return '<span class="st-cut"></span>';     // " / ": the next echo chunk (Tim: short chunks the class can echo)
       if (/^\*[^*]+\*$/.test(part)) return `<b class="st-key">${num(part.slice(1, -1))}</b>`;
       if (/^_{2,}$/.test(part)) return '<span class="st-blank"></span>';
       const m = part.match(/^\[([^\]]+)\]$/);
-      if (m) return shown ? `<span class="st-n st-ans">${esc(m[1])}</span>` : '<span class="st-blank"></span>';
+      if (m) return shown ? `<span class="st-n st-ans">${ans(m[1])}</span>` : '<span class="st-blank"></span>';
       return num(part);
     }).join('');
   }
@@ -126,7 +136,9 @@
   // the Class echo strip's room at the bottom: only while the strip shows on the slide. A sentence with no blank shows
   // once the answer is shown, so until then the problem keeps that height (the G1 mass bags shrank to 0.66 of the width
   // under an empty band); draw() sets it again when the strip comes or goes, and the slide is filled again
-  const botFor = shown => (shown ? GEO.sayB + GEO.sayH + 12 : 14) + 'px';
+  // the strip's height: a line with a stacked fraction is taller
+  const sayH = sh => GEO.sayH + (sh ? String(sh).split('<br>').filter(l => l.includes('st-fr')).length * GEO.frH : 0);
+  const botFor = sh => (sh ? GEO.sayB + sayH(sh === true ? '' : sh) + 12 : 14) + 'px';
   const sayNow = i => { const raw = (L.guideSlides || [])[i] || ''; if (!raw) return false;
     const n = (raw.match(/class="gq\b/g) || []).length;
     for (let k = 0; k < Math.max(1, n); k++) if (sayHtml(ellStem(i, k), false)) return true;
@@ -182,14 +194,14 @@
     const side = sec.querySelector(':scope > .badge.pb') ? 110 : 50;
     const ic = ican(), st = ellStem(cur(), P.pick ? P.pick() : -1), sh = sayHtml(st, ansShown());
     const sayV = echoOn();
-    if (sec.classList.contains('st') && sec.style.getPropertyValue('--st-bot') !== botFor(!!(sayV && sh))) {
-      sec.style.setProperty('--st-bot', botFor(!!(sayV && sh))); try { P.refit(); } catch (e) { } }
+    if (sec.classList.contains('st') && sec.style.getPropertyValue('--st-bot') !== botFor(sayV && sh)) {
+      sec.style.setProperty('--st-bot', botFor(sayV && sh)); try { P.refit(); } catch (e) { } }
     // the strip carries the answer: the green answer banner stays off this slide, so nothing covers the problem
     setHas(sec, !!(sayV && sh));
     layer.hidden = false;
     // the strip ends before the slide's Feedback and + buttons (22 px each on screen at any zoom), so it never hides them
     layer.innerHTML = (ic && icanFor(sec) ? `<div class="st-ican" style="top:${bb + GEO.gap}px;left:${side}px;right:50px;height:${GEO.ican}px"><b>I can</b><span>${esc(ic)}</span></div>` : '') +
-      (sayV && sh ? `<div class="st-say${/<br>/.test(sh) ? ' st-two' : ''}" style="bottom:${sayBottom(sec)}px;left:50px;right:max(50px, calc(60px * var(--pm-slide-u, 0)));height:${GEO.sayH}px"><b>Class echo</b><span class="st-own">${sh}</span></div>` : '');
+      (sayV && sh ? `<div class="st-say${/<br>/.test(sh) ? ' st-two' : ''}" style="bottom:${sayBottom(sec)}px;left:50px;right:max(50px, calc(60px * var(--pm-slide-u, 0)));height:${sayH(sh)}px"><b>Class echo</b><span class="st-own">${sh}</span></div>` : '');
   }
   // the green answer banner (Show answer) sits at the foot of the slide: the strip then goes just above it
   function sayBottom(sec) {

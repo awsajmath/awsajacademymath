@@ -210,20 +210,20 @@
   },
   {
    "n": 24,
-   "say": "Find how many children are in 1 part.",
-   "ask": "What is 48 ÷ 8?",
-   "look_for": {
-    "right": "12, 18, 24, 30 or 36 children: 2 to 6 parts.",
-    "mistake": "Writes every number from 11 to 39."
-   }
-  },
-  {
-   "n": 25,
    "say": "Find 3/8 of each total.",
    "ask": "Where did more children choose football?",
    "look_for": {
     "right": "30; 21; School A",
     "mistake": "Choosing School B because the sector looks bigger."
+   }
+  },
+  {
+   "n": 25,
+   "say": "Find how many children are in 1 part.",
+   "ask": "What is 48 ÷ 8?",
+   "look_for": {
+    "right": "12, 18, 24, 30 or 36 children: 2 to 6 parts.",
+    "mistake": "Writes every number from 11 to 39."
    }
   }
  ]

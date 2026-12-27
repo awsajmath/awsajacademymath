@@ -192,15 +192,6 @@
   },
   {
    "n": 22,
-   "say": "Add 3 each time.",
-   "ask": "What comes after 15 in 3s?",
-   "look_for": {
-    "right": "18, 21, 24, 27, 30, 33",
-    "mistake": "Writes 17, adding 2."
-   }
-  },
-  {
-   "n": 23,
    "say": "Check that the next number fits.",
    "ask": "What comes after 3 in 3s?",
    "look_for": {
@@ -209,7 +200,7 @@
    }
   },
   {
-   "n": 24,
+   "n": 23,
    "say": "Count 3 marks for each jump.",
    "ask": "Do we say 12 when we count in 3s?",
    "look_for": {
@@ -218,7 +209,7 @@
    }
   },
   {
-   "n": 25,
+   "n": 24,
    "say": "Now the next problem, on your own.",
    "ask": "What is your answer to problem 3?",
    "look_for": {
@@ -227,7 +218,25 @@
    }
   },
   {
+   "n": 25,
+   "say": "Each jump on the line is 3.",
+   "ask": "What comes after 6 in 3s?",
+   "look_for": {
+    "right": "9, 12, 15",
+    "mistake": "Counts the marks, not the jumps, and writes 7."
+   }
+  },
+  {
    "n": 26,
+   "say": "Add 3 each time.",
+   "ask": "What comes after 15 in 3s?",
+   "look_for": {
+    "right": "18, 21, 24, 27, 30, 33",
+    "mistake": "Writes 17, adding 2."
+   }
+  },
+  {
+   "n": 27,
    "say": "Count on 3 fingers each time.",
    "ask": "What comes after 21 in 3s?",
    "look_for": {
@@ -236,7 +245,7 @@
    }
   },
   {
-   "n": 27,
+   "n": 28,
    "say": "Say the count and listen for the number.",
    "ask": "Do we say 11 when we count in 3s?",
    "look_for": {
@@ -245,25 +254,7 @@
    }
   },
   {
-   "n": 28,
-   "say": "Count back in 3s from 30.",
-   "ask": "How many jumps of 3 did you make?",
-   "look_for": {
-    "right": "Starts with 24 stickers. Days: 2 · Starts with 18 stickers. Days: 4. Count in 3s from the start. You must land on 30.",
-    "mistake": "Writes 1 day less or 1 day more."
-   }
-  },
-  {
    "n": 29,
-   "say": "Circle the 2s, then the 3s, and find both.",
-   "ask": "Is 6 in both counts?",
-   "look_for": {
-    "right": "6, 12, 18",
-    "mistake": "Lists all the numbers in the 2s count."
-   }
-  },
-  {
-   "n": 30,
    "say": "Check each jump and add 3.",
    "ask": "What is 40 + 3?",
    "look_for": {
@@ -272,7 +263,7 @@
    }
   },
   {
-   "n": 31,
+   "n": 30,
    "say": "Count in 3s and touch each one.",
    "ask": "What comes after 24 in 3s?",
    "look_for": {
@@ -281,12 +272,21 @@
    }
   },
   {
-   "n": 32,
-   "say": "Each jump on the line is 3.",
-   "ask": "What comes after 6 in 3s?",
+   "n": 31,
+   "say": "Count back in 3s from 30.",
+   "ask": "How many jumps of 3 did you make?",
    "look_for": {
-    "right": "9, 12, 15",
-    "mistake": "Counts the marks, not the jumps, and writes 7."
+    "right": "Starts with 24 stickers. Days: 2 · Starts with 18 stickers. Days: 4. Count in 3s from the start. You must land on 30.",
+    "mistake": "Writes 1 day less or 1 day more."
+   }
+  },
+  {
+   "n": 32,
+   "say": "Circle the 2s, then the 3s, and find both.",
+   "ask": "Is 6 in both counts?",
+   "look_for": {
+    "right": "6, 12, 18",
+    "mistake": "Lists all the numbers in the 2s count."
    }
   }
  ]

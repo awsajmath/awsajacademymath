@@ -77,6 +77,7 @@
       if (s.amt) {
         const frames = s.n > 10 ? 2 : 1, cw = 50, fw = cw * 5, gap = 30, x0 = (W - frames * fw - (frames - 1) * gap) / 2, y0 = 40;
         g += `<rect x="6" y="6" width="${W - 12}" height="${AH - 12}" rx="18" fill="${s.lit ? C_Y : '#f7f9fb'}" stroke="${s.lit ? C_YB : '#e1e6ec'}" stroke-width="3"/>`;
+        const SC = window.AwsajSlide && window.AwsajSlide.hue ? window.AwsajSlide.hue() : '', SI = SC && window.AwsajSlide.light(SC) < .55 ? '#fff' : INK;      // the slide's counters have one color
         let k = 0;
         for (let f = 0; f < frames; f++) {
           const fx = x0 + f * (fw + gap);
@@ -84,8 +85,8 @@
             [1, 2, 3, 4].map(c => `<path d="M${fx + c * cw} ${y0} v${cw * 2}" stroke="${INK}" stroke-width="2"/>`).join('') + `<path d="M${fx} ${y0 + cw} h${fw}" stroke="${INK}" stroke-width="2"/>`;
           for (let c = 0; c < 10 && k < s.n; c++, k++) {
             const cx = fx + (c % 5) * cw + cw / 2, cy = y0 + Math.floor(c / 5) * cw + cw / 2, o = f === 1;
-            g += `<circle cx="${cx}" cy="${cy}" r="${cw * 0.36}" fill="${o ? C_O : '#f5c518'}" stroke="${o ? C_OB : C_YB}" stroke-width="3"/>`;
-            if (s.cnt && k < s.cnt && s.n <= 10) g += `<text x="${cx}" y="${cy + 8}" text-anchor="middle" font-size="22" font-weight="800" fill="${INK}">${k + 1}</text>`;
+            g += `<circle cx="${cx}" cy="${cy}" r="${cw * 0.36}" fill="${SC || (o ? C_O : '#f5c518')}" stroke="${SC ? INK : o ? C_OB : C_YB}" stroke-width="3"/>`;
+            if (s.cnt && k < s.cnt && s.n <= 10) g += `<text x="${cx}" y="${cy + 8}" text-anchor="middle" font-size="22" font-weight="800" fill="${SI}">${k + 1}</text>`;
           }
         }
         if (s.n === 0) g += `<text x="${W / 2}" y="${y0 + cw * 2 + 40}" text-anchor="middle" font-size="22" font-weight="700" fill="${GREY}">no counters</text>`;

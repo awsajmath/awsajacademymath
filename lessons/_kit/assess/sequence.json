@@ -13033,9 +13033,6 @@
 },
 {
 "event": "Unit post-assessment \u00b7 Addition and Subtraction"
-},
-{
-"event": "Strand placement assessment \u00b7 Multiplication and Division"
 }
 ],
 "essential": [
@@ -13090,6 +13087,9 @@
 ],
 "priority": [
 {
+"event": "Strand placement assessment \u00b7 Multiplication and Division"
+},
+{
 "event": "Unit pre-assessment \u00b7 Multiplication and Division A"
 },
 {
@@ -13141,6 +13141,12 @@
 "block": "1",
 "standard": [
 {
+"event": "Strand placement assessment \u00b7 Multiplication and Division"
+},
+{
+"event": "Unit pre-assessment \u00b7 Multiplication and Division A"
+},
+{
 "slug": "g2-multiplication-equal-groups",
 "name": "Multiplication - equal groups",
 "ccss": [
@@ -13156,12 +13162,6 @@
 "3.OA.A.1"
 ],
 "review": false
-},
-{
-"event": "Strand placement assessment \u00b7 Multiplication and Division"
-},
-{
-"event": "Unit pre-assessment \u00b7 Multiplication and Division A"
 }
 ],
 "priority": [
@@ -13172,9 +13172,6 @@
 "3.OA.A.2"
 ],
 "review": false
-},
-{
-"event": "Strand placement assessment \u00b7 Multiplication and Division"
 },
 {
 "slug": "g1-make-equal-groups-sharing",
