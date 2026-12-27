@@ -366,7 +366,20 @@
       const z = neat(v); return z ? fmt(z) : ''; };
     const step = f => { const T = all(); T.filter(t => t.s === '?').forEach(q => { if (q.e.textContent.trim() === '?') f(q, rowOf(all(), q), T); }); };
     // 1 a number sentence: as the last step says it, else worked out ("2 × 4 = ?")
-    step((q, row0) => { const row = row0.map(o => o.e === q.e ? Object.assign(o, { q: 1 }) : o), me = row.find(o => o.q); if (!me) return; const run = runOf(row, me, me.h * 2.6); if (run.some(o => o.h < me.h * .72)) return; let s = run.map(o => o.q ? '¿' : o.s).join('').replace(/\s+/g, '').replace(/-/g, '−');
+    // a ? that is the top or the bottom of a fraction ("1/3 = ?/6"): the other part of a fraction is the number on the far side of its line
+    const BAR = [...host.querySelectorAll('svg line, svg rect, svg path')].map(e => e.getBoundingClientRect()).filter(r => r.width > 6 && r.height < 6);
+    const partner = (o, T) => { const L = BAR.find(r => r.left <= o.x + 1 && r.right >= o.x - 1 && r.width < Math.max(o.w, o.h) * 3.2 && Math.abs(r.top + r.height / 2 - o.y) < o.h * 1.35); if (!L) return null; const y = L.top + L.height / 2;
+      return T.filter(t => t.e !== o.e && Math.abs(t.x - o.x) < Math.max(o.w, t.w, 8) * .8 && (t.y - y) * (o.y - y) < 0 && Math.abs(t.y - y) < o.h * 1.35).sort((a, b) => Math.abs(a.y - y) - Math.abs(b.y - y))[0] || null; };
+    // 1/5 + ?/5 = 3/5: with one bottom number everywhere the top numbers alone are a true sum
+    const sameBottoms = (me, row) => { const T = all(), B = row.filter(o => o.e === me.e || /^\d[\d,]*$/.test(o.s)).map(o => (partner(o, T) || {}).s); return B.length > 1 && B.every(x => x && x === B[0] && /^\d+$/.test(x)); };
+    // [true: it is part of a fraction, the number that makes the two fractions equal or '']
+    const inFrac = (me, row) => {
+      const T = all(), p = partner(me, T); if (!p) return [false, ''];
+      const i = row.indexOf(me), d = [1, -1].find(d => (row[i + d] || {}).s === '=' && /^\d+$/.test((row[i + 2 * d] || {}).s || '')); if (!d) return [true, ''];
+      const k = row[i + 2 * d], r = partner(k, T), sum = o => o && /^[+−×÷-]$/.test(o.s); if (!r || !/^\d+$/.test(r.s) || !/^\d+$/.test(p.s) || sum(row[i - d]) || sum(row[i + 3 * d])) return [true, ''];
+      const v = k.s * p.s / r.s; return [true, Number.isInteger(v) ? String(v) : ''];
+    };
+    step((q, row0) => { const row = row0.map(o => o.e === q.e ? Object.assign(o, { q: 1 }) : o), me = row.find(o => o.q); if (!me) return; { const F = inFrac(me, row); if (F[1]) { put(q, F[1], 'fraction'); return; } if (F[0] && !sameBottoms(me, row)) return; } const run = runOf(row, me, me.h * 2.6); if (run.some(o => o.h < me.h * .72)) return; let s = run.map(o => o.q ? '¿' : o.s).join('').replace(/\s+/g, '').replace(/-/g, '−');
       const eq = s.split(/[;:]/).find(x => x.includes('¿')); if (!eq || !/=/.test(eq) || (eq.match(/=/g) || []).length !== 1 || /\?/.test(eq) || !/\d/.test(eq)) return;
       const v = solve(eq); if (v) put(q, v, 'sum'); });
     // the whole sentence is one piece of text ("9 − 2 = ?")
