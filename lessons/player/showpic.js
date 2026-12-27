@@ -170,8 +170,10 @@
       const l = letter ? L.find(x => x.t === letter) : at != null && row(L) ? pick(L, false) : null; if (!l) return false;
       const cards = D.filter(o => o.e.tagName === 'rect' && has(o, l) && L.filter(x => has(o, x)).length === 1).sort((o, s) => (s.r - s.x) - (o.r - o.x)), one = P => P.length === L.length && P.every(o => L.filter(x => has(o, x)).length === 1);
       // the choices in a row of their own under the question's picture ("What comes next?"): the ring stays off that picture
-      const B = parts(true).find(o => L.every(x => has(o, x))), mine = B && D.filter(o => o.y >= B.y - .5 && o.b <= B.b + .5), top = mine && D.filter(o => !mine.includes(o) && !(o.r - o.x > W * .9 && o.b - o.y > H * .9)), under = top && top.length && parts(false, top).length !== L.length && one(parts(false, mine)) && parts(false, mine).every(c => mine.some(o => o.e.tagName !== 'text' && has(c, o)));
-      const G = under ? parts(false, mine) : [parts(false), parts(true)].find(one);
+      let under = null; const R = parts(true), at0 = R.findIndex(o => L.every(x => has(o, x))), big = o => o.r - o.x > W * .9 && o.b - o.y > H * .9;
+      for (let i = at0; i > 0 && !under; i--) { const Q = D.filter(o => o.y >= R[i].y - .5 && o.b <= R[at0].b + .5), P = parts(false, Q); if (!one(P) || !P.every(c => Q.some(o => o.e.tagName !== 'text' && has(c, o)))) continue;
+        if (parts(false, D.filter(o => o.b < R[i].y && !big(o))).length === L.length) break; under = P; }      // as many parts above as choices: they belong to the choices
+      const G = under || [parts(false), parts(true)].find(one);
       // a small letter in front of its card: the ring goes round both
       const next = x => D.filter(o => o.e.tagName === 'rect' && o.x > x.r - 2 && o.x - x.r < (x.b - x.y) * 2.2 && mid(x)[1] > o.y && mid(x)[1] < o.b && D.some(i => i !== o && has(o, i))).sort((o, s) => o.x - s.x)[0], F = L.map(next);
       const f = F.every(Boolean) && new Set(F).size === L.length && F[L.indexOf(l)];
