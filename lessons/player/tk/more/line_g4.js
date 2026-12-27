@@ -1,7 +1,9 @@
 /* Show me steps for the number line, Grade 4, for problems that had none (see tk/showmore.js). These rules come before the shared ones. */
 (function () {
   'use strict';
-  const { D, NB, NA, FR, V, re, all, rnd, near, isI, num, nums, fn, Y, A, times, list, lcm, gcd, pl, UN, uns, UW, ud, hit, fr, jump, run, counted, on, line, nice, part, parts, worth, share, jumps, chain, cut, put, round, plv, NP } = window.AwsajShowMore.kit;
+  const { D, NB, NA, FR, V, re, all, rnd, near, isI, num, nums, fn, Y, A, times, list, lcm, gcd, pl, UN, uns, UW, ud, hit, fr, jump, run, counted, on, line, nice, part, parts, worth, share, jumps, chain, cut, put, plv, NP } = window.AwsajShowMore.kit;
+  // the shared rounding steps. A number between 2 ticks has its label over the line: no jump there, it would cross the label
+  const round = (v, p) => { const c = window.AwsajShowMore.kit.round(v, p); if (c && c._p && !isI(v / (p / 10))) c._p.end.J = []; return c; };
   const P1 = ['one', 'tenth', 'hundredth', 'thousandth'], un = (n, p) => `${fn(n)} ${P1[p]}${n === 1 ? '' : 's'}`, dp = (v, p) => fn(v).includes('.') || !p ? fn(v) : fn(v);
   const has = (Q, L) => L.every(v => hit(Q, v)), bare = s => String(s).replace(/(\d)\. (?=\d)/g, '$1.').replace(/\s+/g, ' ').trim();
   const yn = s => /\b(?:yes no|true false|right\?|agree|true or false)/i.test(s);
