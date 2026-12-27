@@ -1,0 +1,443 @@
+{
+ "wedo-0": {
+  "goal": "We find: 2,316 × 24.",
+  "steps": [
+   "Multiply by the ones: 2,316 × 4 = 9,264.",
+   "Multiply by the tens: 2,316 × 20 = 46,320.",
+   "Add the 2 rows: 9,264 + 46,320 = 55,584. The answer is 55,584."
+  ],
+  "why": "24 is 20 + 4, so we multiply 2 times and add.",
+  "say": [
+   "Multiply by the ones.",
+   "Then multiply by the tens.",
+   "The answer is 55,584."
+  ],
+  "answer": "The answer is 55,584.",
+  "keep": [
+   {
+    "k": "col",
+    "op": "×",
+    "rows": [
+     "2,316",
+     "24"
+    ],
+    "heads": true,
+    "more": [
+     "9,264"
+    ],
+    "ans": ""
+   },
+   {
+    "k": "col",
+    "op": "×",
+    "rows": [
+     "2,316",
+     "24"
+    ],
+    "heads": true,
+    "more": [
+     "9,264",
+     "46,320"
+    ],
+    "ans": ""
+   },
+   {
+    "k": "col",
+    "op": "×",
+    "rows": [
+     "2,316",
+     "24"
+    ],
+    "heads": true,
+    "more": [
+     "9,264",
+     "46,320"
+    ],
+    "ans": "55,584"
+   }
+  ]
+ },
+ "wedo-1": {
+  "asks": {"n": 3, "1": "Which place do we compare first?"},
+  "goal": "We find: which number is greater.",
+  "steps": [
+   "Write 4.35 with 3 decimal places: 4.350.",
+   "Look at the hundredths: 0 is less than 5.",
+   "4.35 is greater than 4.305."
+  ],
+  "why": "Compare from the left. The first different place tells us.",
+  "say": [
+   "Compare from the left.",
+   "Find the first different place.",
+   "4.35 is greater than 4.305."
+  ],
+  "answer": "4.35 is greater than 4.305.",
+  "keep": [
+   {
+    "k": "pv",
+    "cols": "O . t h th",
+    "rows": [
+     "4.305",
+     "4.350"
+    ]
+   },
+   {
+    "k": "pv",
+    "cols": "O . t h th",
+    "rows": [
+     "4.305",
+     "4.350"
+    ],
+    "hl": [
+     "h"
+    ]
+   },
+   [
+    {
+     "k": "pv",
+     "cols": "O . t h th",
+     "rows": [
+      "4.305",
+      "4.350"
+     ],
+     "hl": [
+      "h"
+     ]
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "4.305 [<] 4.35"
+     ]
+    }
+   ]
+  ]
+ },
+ "wedo-2": {
+  "goal": "We find: how many 1/5s are in 4.",
+  "steps": [
+   "How many 1/5s are in 4?",
+   "1 whole has 5 parts.",
+   "4 × 5 = 20. So 4 ÷ 1/5 = 20."
+  ],
+  "why": "The parts are smaller than 1, so there are more parts than wholes.",
+  "say": [
+   "1 whole has 5 parts.",
+   "4 × 5 = 20.",
+   "The answer is 20."
+  ],
+  "answer": "The answer is 20.",
+  "keep": [
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "1 = 5/5"
+     ]
+    }
+   ],
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "4 × 5"
+     ]
+    }
+   ],
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "4 ÷ 1/5 = [20]"
+     ]
+    }
+   ]
+  ]
+ },
+ "wedo-3": {
+  "goal": "We find: the mean of 8, 3 and 10.",
+  "steps": [
+   "Add all the numbers: 8 + 3 + 10 = 21.",
+   "Count the numbers: there are 3.",
+   "21 ÷ 3 = 7. The mean is 7."
+  ],
+  "why": "The mean is the size of each part when we share equally.",
+  "say": [
+   "The total is 21.",
+   "Share by 3.",
+   "The mean is 7."
+  ],
+  "answer": "The mean is 7.",
+  "keep": [
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "8 + 3 + 10 = [21]"
+     ]
+    }
+   ],
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "3 numbers"
+     ]
+    }
+   ],
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "21 ÷ 3 = [7]"
+     ]
+    }
+   ]
+  ]
+ },
+ "youdo-0": {
+  "asks": {"n": 3, "1": "Which place do we compare first?"},
+  "goal": "We find: the order from smallest to greatest.",
+  "steps": [
+   "Write each number with 3 decimal places: 0.900, 0.850, 0.805.",
+   "Compare the tenths, then the hundredths, then the thousandths.",
+   "The order is 0.805, 0.85, 0.9."
+  ],
+  "why": "Compare from the left, one place at a time.",
+  "say": [
+   "Write 3 decimal places.",
+   "Compare from the left.",
+   "The smallest is 0.805 kg."
+  ],
+  "answer": "The smallest is 0.805 kg.",
+  "keep": [
+   {
+    "k": "pv",
+    "cols": "O . t h th",
+    "rows": [
+     "0.900",
+     "0.850",
+     "0.805"
+    ]
+   },
+   {
+    "k": "pv",
+    "cols": "O . t h th",
+    "rows": [
+     "0.805",
+     "0.850",
+     "0.900"
+    ]
+   },
+   [
+    {
+     "k": "pv",
+     "cols": "O . t h th",
+     "rows": [
+      "0.805",
+      "0.850",
+      "0.900"
+     ]
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "[0.805] < [0.85] < [0.9]"
+     ]
+    }
+   ]
+  ]
+ },
+ "youdo-1": {
+  "goal": "We find: the mean number of pages.",
+  "steps": [
+   "Add all the numbers: 12 + 9 + 18 + 17 = 56.",
+   "Count the numbers: there are 4.",
+   "56 ÷ 4 = 14. The mean is 14 pages."
+  ],
+  "why": "The mean is the size of each part when we share equally.",
+  "say": [
+   "The total is 56.",
+   "Share by 4.",
+   "The mean is 14 pages."
+  ],
+  "answer": "The mean is 14 pages.",
+  "keep": [
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "12 + 9 + 18 + 17 = [56]"
+     ]
+    }
+   ],
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "4 numbers"
+     ]
+    }
+   ],
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "56 ÷ 4 = [14]"
+     ]
+    }
+   ]
+  ]
+ },
+ "youdo-2": {
+  "goal": "We find: how many toys it makes.",
+  "steps": [
+   "There are equal groups, so multiply: 1,425 × 32.",
+   "Multiply by the ones: 1,425 × 2 = 2,850.",
+   "Multiply by the tens: 1,425 × 30 = 42,750.",
+   "Add the 2 rows: 2,850 + 42,750 = 45,600. It makes 45,600 toys."
+  ],
+  "why": "32 is 30 + 2, so we multiply 2 times and add.",
+  "say": [
+   "Multiply by the ones.",
+   "Then multiply by the tens.",
+   "It makes 45,600 toys."
+  ],
+  "answer": "It makes 45,600 toys.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   {
+    "k": "col",
+    "op": "×",
+    "rows": [
+     "1,425",
+     "32"
+    ],
+    "heads": true,
+    "more": [
+     "2,850"
+    ],
+    "ans": ""
+   },
+   {
+    "k": "col",
+    "op": "×",
+    "rows": [
+     "1,425",
+     "32"
+    ],
+    "heads": true,
+    "more": [
+     "2,850",
+     "42,750"
+    ],
+    "ans": ""
+   },
+   {
+    "k": "col",
+    "op": "×",
+    "rows": [
+     "1,425",
+     "32"
+    ],
+    "heads": true,
+    "more": [
+     "2,850",
+     "42,750"
+    ],
+    "ans": "45,600"
+   }
+  ]
+ },
+ "youdo-3": {
+  "goal": "We find: how many pieces there are.",
+  "steps": [
+   "How many 1/6s are in 3?",
+   "1 whole has 6 parts.",
+   "3 × 6 = 18. So 3 ÷ 1/6 = 18 pieces."
+  ],
+  "why": "The parts are smaller than 1, so there are more parts than wholes.",
+  "say": [
+   "1 whole has 6 parts.",
+   "3 × 6 = 18.",
+   "The answer is 18 pieces."
+  ],
+  "answer": "The answer is 18 pieces.",
+  "keep": [
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "1 = 6/6"
+     ]
+    }
+   ],
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "3 × 6"
+     ]
+    }
+   ],
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "3 ÷ 1/6 = [18]"
+     ]
+    }
+   ]
+  ]
+ }
+}

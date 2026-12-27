@@ -1,0 +1,95 @@
+{
+ "slug": "g1-mixed-review-27",
+ "slides": [
+  {
+   "n": 1,
+   "say": "Today we solve 8 new problems from 4 old lessons.",
+   "ask": "What do we do first with a new problem?",
+   "look_for": {
+    "right": "We read it and say what we need to find.",
+    "mistake": "Adds the numbers before reading."
+   }
+  },
+  {
+   "n": 2,
+   "say": "We need to find the order of 62, 26 and 60.",
+   "ask": "Which number is the smallest?",
+   "look_for": {
+    "right": "26, 60, 62",
+    "mistake": "Writes 62 first: goes the wrong way."
+   }
+  },
+  {
+   "n": 3,
+   "say": "We need to find how many more dates Rami has.",
+   "ask": "Who has more?",
+   "look_for": {
+    "right": "4 dates",
+    "mistake": "Adds: 8 + 12 = 20."
+   }
+  },
+  {
+   "n": 4,
+   "say": "We need to find 40 + 30.",
+   "ask": "Do we work with tens or ones?",
+   "look_for": {
+    "right": "70",
+    "mistake": "Writes 7: forgets that they are tens."
+   }
+  },
+  {
+   "n": 5,
+   "say": "We need to find how many faces the cube has.",
+   "ask": "What is a face?",
+   "look_for": {
+    "right": "6 faces",
+    "mistake": "Writes 3: counts only the ones we see."
+   }
+  },
+  {
+   "n": 6,
+   "say": "We need to find 80 − 50.",
+   "ask": "Do we work with tens or ones?",
+   "look_for": {
+    "right": "30",
+    "mistake": "Writes 3: forgets that they are tens."
+   }
+  },
+  {
+   "n": 7,
+   "say": "We need to find the order of 34, 28 and 43.",
+   "ask": "Which number is the greatest?",
+   "look_for": {
+    "right": "43, 34, 28",
+    "mistake": "Writes 28 first: goes the wrong way."
+   }
+  },
+  {
+   "n": 8,
+   "say": "We need to find the shape with no flat faces.",
+   "ask": "Can it stand flat on the desk?",
+   "look_for": {
+    "right": "B",
+    "mistake": "Picks C: it rolls, but it has 2 flat faces."
+   }
+  },
+  {
+   "n": 9,
+   "say": "We need to find how many pens Ali has.",
+   "ask": "Who has more?",
+   "look_for": {
+    "right": "11 pens",
+    "mistake": "Subtracts: 6 − 5 = 1."
+   }
+  },
+  {
+   "n": 10,
+   "say": "Check your work and fix 1 problem with a colored pen.",
+   "ask": "Which problem was hard for you?",
+   "look_for": {
+    "right": "5: 30 · 6: 43, 34, 28 · 7: B · 8: 11 pens",
+    "mistake": "Misses 2 problems from the same old lesson: teach that lesson again."
+   }
+  }
+ ]
+}

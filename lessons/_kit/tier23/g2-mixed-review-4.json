@@ -1,0 +1,13 @@
+{
+ "slug": "g2-mixed-review-4",
+ "lines": {
+  "6abd08aa49": "Pattern first: count in 10s: 375, 385, 395. What comes next?",
+  "5d25a61354": "Give the first step: exchange 1 ten. Now it is 6 tens and 13 ones.",
+  "1791b4409d": "Fewer: cover 2 rows. Count 1 row. Then uncover 1 row at a time.",
+  "af488eeb86": "Fewer: start with 25 and 10 only. Then add 1 coin at a time.",
+  "8ccdc41e95": "Pattern first: count in 4s: 4, 8, 12, 16, 20.",
+  "f9dc53280c": "Give the first step: say 50. Students count on in 10s.",
+  "528313d590": "Act it out: take 1 hundred block away. Count what is left.",
+  "dc5b5ed282": "Smaller: do 51 − 26 first. Then the hundreds."
+ }
+}

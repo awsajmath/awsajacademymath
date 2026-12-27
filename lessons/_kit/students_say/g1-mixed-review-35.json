@@ -1,0 +1,13 @@
+{
+ "slug": "g1-mixed-review-35",
+ "scripts": {
+  "87f8698b29": "The first word is tens. / The next word is ones. | The number is [42].",
+  "4a18edbd21": "Start at 10. / Count back 3. | We land on [7].",
+  "addbcda658": "Look at each turn. / Turn it 1 more time. | Circle [B].",
+  "a2a27800d3": "Look at the string. / Look at the ends. | [A] is longer.",
+  "4ac1cd9add": "Look at each turn. / Turn it 1 more time. | Circle [C].",
+  "6be70befbb": "Look at the string. / Look at the ends. | [B] is shorter.",
+  "8eb6d7ea7e": "Count the tens: 4. / Listen to the end: -ty. | Forty is [40].",
+  "64f30ce00a": "Start at 8. / Count back 2. | We land on [6]."
+ }
+}

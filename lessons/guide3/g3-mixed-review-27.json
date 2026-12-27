@@ -1,0 +1,95 @@
+{
+ "slug": "g3-mixed-review-27",
+ "slides": [
+  {
+   "n": 1,
+   "say": "Today we solve 8 new problems from 4 old lessons.",
+   "ask": "What do we do first with a new problem?",
+   "look_for": {
+    "right": "We read it and say what we need to find.",
+    "mistake": "Adds the numbers before reading."
+   }
+  },
+  {
+   "n": 2,
+   "say": "We need to find the 2 division facts for 6 × 8 = 48.",
+   "ask": "Which number is the total?",
+   "look_for": {
+    "right": "48 ÷ 6 = 8; 48 ÷ 8 = 6",
+    "mistake": "Writes 6 ÷ 48: puts the total last."
+   }
+  },
+  {
+   "n": 3,
+   "say": "We need to find the area of the whole rectangle.",
+   "ask": "Which 2 parts do you see?",
+   "look_for": {
+    "right": "5 × 4 = 20; 5 × 3 = 15; 20 + 15 = 35 square units",
+    "mistake": "Finds only 1 part: 20."
+   }
+  },
+  {
+   "n": 4,
+   "say": "We need to find 16:10 on the 12-hour clock.",
+   "ask": "Is the hour more than 12?",
+   "look_for": {
+    "right": "4:10 p.m.",
+    "mistake": "Writes 6:10 p.m.: subtracts 10, not 12."
+   }
+  },
+  {
+   "n": 5,
+   "say": "We need to find how many students there are.",
+   "ask": "Do we know how many are in each group?",
+   "look_for": {
+    "right": "20 ÷ 1 = 20 students",
+    "mistake": "Writes 1: the size of a group, not how many groups."
+   }
+  },
+  {
+   "n": 6,
+   "say": "We need to find 17 ÷ 17 and 17 ÷ 1.",
+   "ask": "How many groups can we make?",
+   "look_for": {
+    "right": "17 ÷ 17 = 1; 17 ÷ 1 = 17",
+    "mistake": "Writes 17 ÷ 17 = 0: subtracts."
+   }
+  },
+  {
+   "n": 7,
+   "say": "We need to find how many legs there are in all.",
+   "ask": "Are the groups equal?",
+   "look_for": {
+    "right": "7 × 6 = 42 legs",
+    "mistake": "Adds the 2 numbers: 7 + 6 = 13."
+   }
+  },
+  {
+   "n": 8,
+   "say": "We need to find the area of the whole rectangle.",
+   "ask": "Which 2 parts do you see?",
+   "look_for": {
+    "right": "7 × 5 = 35; 7 × 4 = 28; 35 + 28 = 63 square units",
+    "mistake": "Finds only 1 part: 35."
+   }
+  },
+  {
+   "n": 9,
+   "say": "We need to find 22:35 on the 12-hour clock.",
+   "ask": "Is the hour more than 12?",
+   "look_for": {
+    "right": "10:35 p.m.",
+    "mistake": "Writes 12:35 p.m.: subtracts 10, not 12."
+   }
+  },
+  {
+   "n": 10,
+   "say": "Check your work and fix 1 problem with a colored pen.",
+   "ask": "Which problem was hard for you?",
+   "look_for": {
+    "right": "5: 17 ÷ 17 = 1; 17 ÷ 1 = 17 · 6: 7 × 6 = 42 legs · 7: 7 × 5 = 35; 7 × 4 = 28; 35 + 28 = 63 square units · 8: 10:35 p.m.",
+    "mistake": "Misses 2 problems from the same old lesson: teach that lesson again."
+   }
+  }
+ ]
+}

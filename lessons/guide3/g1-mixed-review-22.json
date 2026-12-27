@@ -1,0 +1,95 @@
+{
+ "slug": "g1-mixed-review-22",
+ "slides": [
+  {
+   "n": 1,
+   "say": "Today we solve 8 new problems from 4 old lessons.",
+   "ask": "What do we do first with a new problem?",
+   "look_for": {
+    "right": "We read it and say what we need to find.",
+    "mistake": "Adds the numbers before reading."
+   }
+  },
+  {
+   "n": 2,
+   "say": "We need to find which number is greater, 64 or 46.",
+   "ask": "Which part do we look at first?",
+   "look_for": {
+    "right": "64 > 46",
+    "mistake": "Looks only at the ones, or turns the sign around."
+   }
+  },
+  {
+   "n": 3,
+   "say": "We need to find the 2 facts for these 3 numbers.",
+   "ask": "Which number is the whole?",
+   "look_for": {
+    "right": "14; 6",
+    "mistake": "Writes 14 − 8 = 8: picks the wrong part."
+   }
+  },
+  {
+   "n": 4,
+   "say": "We need to find how many vertices the shape has.",
+   "ask": "What is a vertex?",
+   "look_for": {
+    "right": "4 vertices",
+    "mistake": "Writes 5: counts the first one 2 times."
+   }
+  },
+  {
+   "n": 5,
+   "say": "We need to find how long the pencil is.",
+   "ask": "Where does the pencil end?",
+   "look_for": {
+    "right": "6 paper clips",
+    "mistake": "Writes 5: misses the first one."
+   }
+  },
+  {
+   "n": 6,
+   "say": "We need to find the shape with 6 vertices.",
+   "ask": "What do we count on each shape?",
+   "look_for": {
+    "right": "C",
+    "mistake": "Picks by the size or the color."
+   }
+  },
+  {
+   "n": 7,
+   "say": "We need to find how long the straw is.",
+   "ask": "Where does the straw end?",
+   "look_for": {
+    "right": "8 paper clips",
+    "mistake": "Writes 7: misses the first one."
+   }
+  },
+  {
+   "n": 8,
+   "say": "We need to find which number is greater, 56 or 59.",
+   "ask": "Which part do we look at first?",
+   "look_for": {
+    "right": "56 < 59",
+    "mistake": "Looks only at the ones, or turns the sign around."
+   }
+  },
+  {
+   "n": 9,
+   "say": "We need to find the 2 facts for these 3 numbers.",
+   "ask": "Which number is the whole?",
+   "look_for": {
+    "right": "16; 4",
+    "mistake": "Writes 16 − 12 = 12: picks the wrong part."
+   }
+  },
+  {
+   "n": 10,
+   "say": "Check your work and fix 1 problem with a colored pen.",
+   "ask": "Which problem was hard for you?",
+   "look_for": {
+    "right": "5: C · 6: 8 paper clips · 7: 56 < 59 · 8: 16; 4",
+    "mistake": "Misses 2 problems from the same old lesson: teach that lesson again."
+   }
+  }
+ ]
+}

@@ -1,0 +1,95 @@
+{
+ "slug": "g1-mixed-review-9",
+ "slides": [
+  {
+   "n": 1,
+   "say": "Today we solve 8 new problems from 4 old lessons.",
+   "ask": "What do we do first with a new problem?",
+   "look_for": {
+    "right": "We read it and say what we need to find.",
+    "mistake": "Adds the numbers before reading."
+   }
+  },
+  {
+   "n": 2,
+   "say": "We need to find the number at the arrow.",
+   "ask": "How much is 1 mark?",
+   "look_for": {
+    "right": "47",
+    "mistake": "Says 7: forgets the 4 tens."
+   }
+  },
+  {
+   "n": 3,
+   "say": "We need to find how many more bees there are.",
+   "ask": "Which group has more?",
+   "look_for": {
+    "right": "8 more",
+    "mistake": "Adds: 17 + 9 = 26."
+   }
+  },
+  {
+   "n": 4,
+   "say": "We need to find how many vertices the shape has.",
+   "ask": "Where do 2 sides meet?",
+   "look_for": {
+    "right": "6 vertices",
+    "mistake": "Misses the corner that goes in: 5."
+   }
+  },
+  {
+   "n": 5,
+   "say": "We need to find how long the worm is.",
+   "ask": "Do the cubes have gaps?",
+   "look_for": {
+    "right": "13 cubes",
+    "mistake": "Counts the first cube 2 times: 14."
+   }
+  },
+  {
+   "n": 6,
+   "say": "We need to find how many cars Sara has.",
+   "ask": "Who has more cars?",
+   "look_for": {
+    "right": "13 cars",
+    "mistake": "Says 6: 6 is only how many more."
+   }
+  },
+  {
+   "n": 7,
+   "say": "We need to find how tall the plant is.",
+   "ask": "Where do we stop to count?",
+   "look_for": {
+    "right": "7 cubes",
+    "mistake": "Counts 1 too many: 8."
+   }
+  },
+  {
+   "n": 8,
+   "say": "We need to find the number at the arrow.",
+   "ask": "How much is 1 mark?",
+   "look_for": {
+    "right": "93",
+    "mistake": "Counts 90 as 1: says 92."
+   }
+  },
+  {
+   "n": 9,
+   "say": "We need to find the shape with 5 vertices.",
+   "ask": "How many corners do we look for?",
+   "look_for": {
+    "right": "A",
+    "mistake": "Picks C: counts the first corner 2 times."
+   }
+  },
+  {
+   "n": 10,
+   "say": "Check your work and fix 1 problem with a colored pen.",
+   "ask": "Which problem was hard for you?",
+   "look_for": {
+    "right": "5: 13 cars · 6: 7 cubes · 7: 93 · 8: A",
+    "mistake": "Misses 2 problems from the same old lesson: teach that lesson again."
+   }
+  }
+ ]
+}

@@ -1,0 +1,13 @@
+{
+ "slug": "k-mixed-review-20",
+ "scripts": {
+  "76766deb88": "Look at the sign: add. / 3 and 1. | The answer is [4].",
+  "dffa041179": "Halfway is 15. / 13 is less than 15. | 13 is closer to [10].",
+  "3c85dc6660": "Start at the front. / Count to 4th. | 4th is the [sheep].",
+  "a82b524dcb": "Count the cups. / 5 is more than 3. | [B] holds more.",
+  "d099cecdac": "Count the cups. / 4 is less than 7. | [B] holds less.",
+  "3e8231decb": "Start at the front. / Count to the star. | The star is [3rd].",
+  "3848bf5876": "Halfway is 15. / 18 is after 15. | 18 is at arrow [B].",
+  "c3b9319e92": "Look at the sign: take away. / 5 take away 3. | The answer is [2]."
+ }
+}

@@ -1,0 +1,343 @@
+{
+ "wedo-0": {
+  "goal": "We find: the missing part.",
+  "steps": [
+   "573 has 5 hundreds, 7 tens and 3 ones.",
+   "5 hundreds is 500. 3 ones is 3.",
+   "7 tens is 70. The missing part is 70."
+  ],
+  "why": "Hundreds, tens and ones are the parts of the number.",
+  "say": [
+   "Hundreds, tens and ones are parts.",
+   "5 hundreds, 7 tens, 3 ones.",
+   "The missing part is 70."
+  ],
+  "answer": "The missing part is 70.",
+  "keep": [
+   {
+    "k": "pv",
+    "cols": "H T O",
+    "rows": [
+     "573"
+    ]
+   },
+   {
+    "k": "eq",
+    "rows": [
+     "500 + ? + 3 = 573"
+    ]
+   },
+   {
+    "k": "own",
+    "marks": [
+     [
+      "t",
+      164,
+      182,
+      "70",
+      "b",
+      58.7
+     ]
+    ]
+   }
+  ]
+ },
+ "wedo-1": {
+  "goal": "We find: 9 + 6.",
+  "steps": [
+   "9 needs 1 more to make 10.",
+   "Break apart 6: 1 and 5.",
+   "10 and 5 more is 15. 9 + 6 = 15."
+  ],
+  "why": "10 is an easy number to add to.",
+  "say": [
+   "9 and 1 make 10.",
+   "5 more to add.",
+   "9 + 6 is 15."
+  ],
+  "answer": "9 + 6 is 15.",
+  "keep": [
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "9 + 1 = 10"
+     ]
+    }
+   ],
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "6 = 1 + 5"
+     ]
+    }
+   ],
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "10 + 5 = [15]"
+     ]
+    }
+   ]
+  ]
+ },
+ "wedo-2": {
+  "goal": "We find: how many more chose soccer.",
+  "steps": [
+   "Read the bar for soccer: 9.",
+   "Read the bar for tennis: 5.",
+   "Find the difference: 9 − 5 = 4. That is 4 more."
+  ],
+  "why": "How many more is the difference between the 2 bars.",
+  "say": [
+   "Read the 2 bars.",
+   "Find the difference.",
+   "That is 4 more."
+  ],
+  "answer": "That is 4 more.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   {
+    "k": "own"
+   },
+   [
+    {
+     "k": "own",
+     "h": 270
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "9 − 5 = [4]"
+     ]
+    }
+   ]
+  ]
+ },
+ "wedo-3": {
+  "goal": "We find: how much longer the pencil is.",
+  "steps": [
+   "Read the ruler. The pencil is 11 cm long.",
+   "The eraser is 4 cm long.",
+   "Find the difference: 11 − 4 = 7. It is 7 cm longer."
+  ],
+  "why": "Start both things at 0. Then read where each one ends.",
+  "say": [
+   "Read the 2 lengths.",
+   "Find the difference.",
+   "It is 7 cm longer."
+  ],
+  "answer": "It is 7 cm longer.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   {
+    "k": "own"
+   },
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "11 − 4 = [7] cm"
+     ]
+    }
+   ]
+  ]
+ },
+ "youdo-0": {
+  "goal": "We find: 7 + 6.",
+  "steps": [
+   "7 and 6 are neighbors. Use double 6.",
+   "6 + 6 = 12.",
+   "1 more than 12 is 13. 7 + 6 = 13."
+  ],
+  "why": "A double is easy to remember. A near double is 1 more.",
+  "say": [
+   "Double 6 is 12.",
+   "Then 1 more.",
+   "7 + 6 is 13."
+  ],
+  "answer": "7 + 6 is 13.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "6 + 6 = 12"
+     ]
+    }
+   ],
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "12 + 1 = [13]"
+     ]
+    }
+   ]
+  ]
+ },
+ "youdo-1": {
+  "goal": "We find: the number for Noor.",
+  "steps": [
+   "The scale goes up in 2s.",
+   "Find the bar for Noor. The top is halfway between 6 and 8.",
+   "Halfway between 6 and 8 is 7. That is 7 books."
+  ],
+  "why": "The top of the bar shows the number.",
+  "say": [
+   "The scale goes up in 2s.",
+   "It is between 6 and 8.",
+   "The bar shows 7 books."
+  ],
+  "answer": "The bar shows 7 books.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   {
+    "k": "own"
+   },
+   [
+    {
+     "k": "own",
+     "h": 270
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "[7] books"
+     ]
+    }
+   ]
+  ]
+ },
+ "youdo-2": {
+  "goal": "We find: how much longer the marker is.",
+  "steps": [
+   "Read the ruler. The marker is 13 cm long.",
+   "The crayon is 8 cm long.",
+   "Find the difference: 13 − 8 = 5. It is 5 cm longer."
+  ],
+  "why": "Start both things at 0. Then read where each one ends.",
+  "say": [
+   "Read the 2 lengths.",
+   "Find the difference.",
+   "It is 5 cm longer."
+  ],
+  "answer": "It is 5 cm longer.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   {
+    "k": "own"
+   },
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "13 − 8 = [5] cm"
+     ]
+    }
+   ]
+  ]
+ },
+ "youdo-3": {
+  "goal": "We find: the whole.",
+  "steps": [
+   "The parts are 300, 90 and 1.",
+   "Put the parts together, so add.",
+   "300 + 90 + 1 = 391. The whole is 391."
+  ],
+  "why": "Hundreds, tens and ones are the parts of the number.",
+  "say": [
+   "Hundreds, tens and ones are parts.",
+   "3 hundreds, 9 tens, 1 ones.",
+   "The whole is 391."
+  ],
+  "answer": "The whole is 391.",
+  "keep": [
+   {
+    "k": "bar",
+    "rows": [
+     {
+      "parts": [
+       [
+        1,
+        "300",
+        "g"
+       ],
+       [
+        1,
+        "90",
+        "y"
+       ],
+       [
+        1,
+        "1",
+        "r"
+       ]
+      ],
+      "top": "?"
+     }
+    ]
+   },
+   {
+    "k": "eq",
+    "rows": [
+     "300 + 90 + 1 = ?"
+    ]
+   },
+   {
+    "k": "own",
+    "marks": [
+     [
+      "t",
+      164,
+      50,
+      "391",
+      "b",
+      58.7
+     ]
+    ]
+   }
+  ]
+ }
+}
