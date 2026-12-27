@@ -276,7 +276,7 @@
    "Both pictures are the same."
   ],
   "answer": "Both pictures are the same. Any 2 shapes work. The 2 pictures must match.",
-  "pic": {"first": true, "see": [], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, {"k": "own", "marks": [["path", "M91 188h54v84h-54z", "b"], ["path", "M171 180a28 28 0 1 1 56 0a28 28 0 1 1 -56 0z", "g"], ["path", "M393 128h180v144h-180z", "k"], ["path", "M365 128L483 22L601 128z", "r"], ["path", "M417 188h54v84h-54z", "b"], ["path", "M497 180a28 28 0 1 1 56 0a28 28 0 1 1 -56 0z", "g"]]}]}
+  "pic": {"first": true, "see": [], "write": [{"k": "own", "marks": [["path", "M91 188h54v84h-54z", "b"], ["path", "M171 180a28 28 0 1 1 56 0a28 28 0 1 1 -56 0z", "g"]]}, {"k": "own", "marks": [["path", "M91 188h54v84h-54z", "b"], ["path", "M171 180a28 28 0 1 1 56 0a28 28 0 1 1 -56 0z", "g"], ["path", "M393 128h180v144h-180z", "k"], ["path", "M365 128L483 22L601 128z", "r"]]}, {"k": "own", "marks": [["path", "M91 188h54v84h-54z", "b"], ["path", "M171 180a28 28 0 1 1 56 0a28 28 0 1 1 -56 0z", "g"], ["path", "M393 128h180v144h-180z", "k"], ["path", "M365 128L483 22L601 128z", "r"], ["path", "M417 188h54v84h-54z", "b"], ["path", "M497 180a28 28 0 1 1 56 0a28 28 0 1 1 -56 0z", "g"]]}, {"k": "own", "marks": [["path", "M91 188h54v84h-54z", "b"], ["path", "M171 180a28 28 0 1 1 56 0a28 28 0 1 1 -56 0z", "g"], ["path", "M393 128h180v144h-180z", "k"], ["path", "M365 128L483 22L601 128z", "r"], ["path", "M417 188h54v84h-54z", "b"], ["path", "M497 180a28 28 0 1 1 56 0a28 28 0 1 1 -56 0z", "g"]]}]}
  },
  "warm-0": {
   "goal": "We find: how many stars there are.",
@@ -456,6 +456,6 @@
    "The 2 pictures are different."
   ],
   "answer": "The 2 pictures are different. Check: all 4 shapes are in each picture.",
-  "pic": {"first": true, "see": [], "write": [{"k": "own"}, {"k": "own"}, {"k": "own", "marks": [["path", "M116 190h92v92h-92z", "b"], ["path", "M104 190L162 118L220 190z", "r"], ["path", "M212 238h92v44h-92z", "g"], ["path", "M236 146a26 26 0 1 1 52 0a26 26 0 1 1 -52 0z", "o"], ["path", "M396 232h176v44h-176z", "g"], ["path", "M400 160h72v72h-72z", "b"], ["path", "M482 232L524 162L566 232z", "r"], ["path", "M500 134a24 24 0 1 1 48 0a24 24 0 1 1 -48 0z", "o"]]}]}
+  "pic": {"first": true, "see": [], "write": [{"k": "own", "marks": [["path", "M116 190h92v92h-92z", "b"], ["path", "M104 190L162 118L220 190z", "r"], ["path", "M212 238h92v44h-92z", "g"], ["path", "M236 146a26 26 0 1 1 52 0a26 26 0 1 1 -52 0z", "o"]]}, {"k": "own", "marks": [["path", "M116 190h92v92h-92z", "b"], ["path", "M104 190L162 118L220 190z", "r"], ["path", "M212 238h92v44h-92z", "g"], ["path", "M236 146a26 26 0 1 1 52 0a26 26 0 1 1 -52 0z", "o"], ["path", "M396 232h176v44h-176z", "g"], ["path", "M400 160h72v72h-72z", "b"], ["path", "M482 232L524 162L566 232z", "r"], ["path", "M500 134a24 24 0 1 1 48 0a24 24 0 1 1 -48 0z", "o"]]}, {"k": "own", "marks": [["path", "M116 190h92v92h-92z", "b"], ["path", "M104 190L162 118L220 190z", "r"], ["path", "M212 238h92v44h-92z", "g"], ["path", "M236 146a26 26 0 1 1 52 0a26 26 0 1 1 -52 0z", "o"], ["path", "M396 232h176v44h-176z", "g"], ["path", "M400 160h72v72h-72z", "b"], ["path", "M482 232L524 162L566 232z", "r"], ["path", "M500 134a24 24 0 1 1 48 0a24 24 0 1 1 -48 0z", "o"]]}]}
  }
 }

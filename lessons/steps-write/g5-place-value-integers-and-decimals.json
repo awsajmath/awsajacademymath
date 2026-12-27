@@ -456,7 +456,7 @@
    "41.026"
   ],
   "answer": "41.026 · 40.006 · 45.096. Check: 4_.0_6. Any digits work in the 2 empty places.",
-  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["?"]}]], "write": [{"k": "eq", "rows": ["?"]}, {"k": "eq", "rows": ["?"]}, {"k": "eq", "rows": ["?"]}, {"k": "eq", "rows": ["41.026", "40.006", "45.096"]}]}
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["?"]}]], "write": [{"k": "pv", "cols": "T O . t h th", "rows": ["4_.0_6"]}, {"k": "pv", "cols": "T O . t h th", "rows": ["4?.0?6"]}, {"k": "pv", "cols": "T O . t h th", "rows": ["41.026"]}, {"k": "eq", "rows": ["41.026", "40.006", "45.096"]}]}
  },
  "youdo-9": {
   "asks": {"n": 4, "2": "We exchange 1 tenth. How many tenths and hundredths now?"},

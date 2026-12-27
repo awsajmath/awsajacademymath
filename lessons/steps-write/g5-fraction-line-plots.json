@@ -461,7 +461,7 @@
    "= 2"
   ],
   "answer": "1/4 + 2/4 + 2/4 + 3/4 = 2 · 1/4 + 1/4 + 2/4 + 4/4 = 2. Check: the 4 numerators add to 8.",
-  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["?/4 + 2/4 + 2/4 + ?/4 = 2"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["?/4 + 2/4 + 2/4 + ?/4 = 2"]}], {"k": "own"}, {"k": "own"}, [{"k": "own", "marks": [["x", 167.0, 60, 26, 26], ["x", 307.0, 60, 26, 26], ["x", 307.0, 24, 26, 26], ["x", 447.0, 60, 26, 26]]}, {"k": "eq", "rows": ["1/4 + 2/4 + 2/4 + 3/4 = 2", "1/4 + 1/4 + 2/4 + 4/4 = 2"]}]]}
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["?/4 + 2/4 + 2/4 + ?/4 = 2"]}]]], "write": [[{"k": "own", "marks": [["t", 320, 44, "2 liters = 8 fourths", "k", 30]]}, {"k": "eq", "rows": ["?/4 + ?/4 + ?/4 + ?/4 = 2"]}], [{"k": "own", "marks": [["t", 180, 73, "1", "k", 30], ["t", 320, 73, "2", "k", 30], ["t", 320, 37, "2", "k", 30], ["t", 460, 73, "3", "k", 30]]}, {"k": "eq", "rows": ["1/4 + 2/4 + 2/4 + 3/4 = 2"]}], [{"k": "own", "marks": [["t", 180, 73, "1", "k", 30], ["t", 320, 73, "2", "k", 30], ["t", 320, 37, "2", "k", 30], ["t", 460, 73, "3", "k", 30], ["t", 530, 24, "1 + 2 + 2 + 3 = 8", "k", 26]]}, {"k": "eq", "rows": ["1/4 + 2/4 + 2/4 + 3/4 = 2"]}], [{"k": "own", "marks": [["x", 167.0, 60, 26, 26], ["x", 307.0, 60, 26, 26], ["x", 307.0, 24, 26, 26], ["x", 447.0, 60, 26, 26]]}, {"k": "eq", "rows": ["1/4 + 2/4 + 2/4 + 3/4 = 2", "1/4 + 1/4 + 2/4 + 4/4 = 2"]}]]}
  },
  "youdo-2": {
   "asks": {"n": 4, "2": "How many cards show 1 1⁄2?"},
@@ -552,7 +552,7 @@
    "= 1 1/4"
   ],
   "answer": "Longest 7/4 − shortest 2/4 = 1 1/4. The other X's go between these 2, or on them.",
-  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["longest ?/4 − shortest ?/4 = 1 1/4"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["longest ?/4 − shortest ?/4 = 1 1/4"]}], {"k": "own"}, {"k": "own"}, [{"k": "own", "marks": [["x", 167.0, 60, 26, 26], ["x", 307.0, 60, 26, 26], ["x", 307.0, 24, 26, 26], ["x", 377.0, 60, 26, 26], ["x", 377.0, 24, 26, 26], ["x", 517.0, 60, 26, 26]]}, {"k": "eq", "rows": ["longest 7/4 − shortest 2/4 = 1 1/4"]}]]}
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["longest ?/4 − shortest ?/4 = 1 1/4"]}]]], "write": [[{"k": "own", "marks": [["t", 110, 72, "1", "k", 28], ["t", 180, 72, "2", "k", 28], ["t", 250, 72, "3", "k", 28], ["t", 320, 72, "4", "k", 28], ["t", 390, 72, "5", "k", 28], ["ring", 363, 120, 56, 58]]}, {"k": "eq", "rows": ["longest ?/4 − shortest ?/4 = 1 1/4"]}], [{"k": "own", "marks": [["path", "M184 90q171 -74 342 0m-20 0h21l-9 -18", "r"], ["t", 355, 30, "+ 5 fourths", "k", 28], ["t", 150, 80, "2", "k", 28], ["t", 562, 80, "7", "k", 28]]}, {"k": "eq", "rows": ["longest 7/4 − shortest 2/4 = 1 1/4"]}], [{"k": "own", "marks": [["t", 530, 76, "7", "k", 28], ["ring", 503, 120, 56, 58]]}, {"k": "eq", "rows": ["longest 7/4 − shortest 2/4 = 1 1/4"]}], [{"k": "own", "marks": [["x", 167.0, 60, 26, 26], ["x", 307.0, 60, 26, 26], ["x", 307.0, 24, 26, 26], ["x", 377.0, 60, 26, 26], ["x", 377.0, 24, 26, 26], ["x", 517.0, 60, 26, 26]]}, {"k": "eq", "rows": ["longest 7/4 − shortest 2/4 = 1 1/4"]}]]}
  },
  "exit-1": {
   "goal": "We find: the difference between the longest lace and the shortest lace.",

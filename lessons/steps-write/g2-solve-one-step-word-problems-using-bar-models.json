@@ -395,7 +395,7 @@
    "= 60 60 − 38 = 22"
   ],
   "answer": "38 + 22 = 60 60 − 38 = 22. Check: your 2 parts add to 60.",
-  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["38 + ? = 60 60 − 38 = ?"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["38 + ? = 60 60 − 38 = ?"]}], {"k": "own"}, {"k": "own"}, [{"k": "own", "marks": [["t", 213.66666666666666, 124.0, 38, "r", 32], ["t", 503.66666666666663, 124.0, 22, "r", 32]]}, {"k": "eq", "rows": ["38 + 22 = 60 60 − 38 = 22"]}]]}
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["38 + ? = 60 60 − 38 = ?"]}]]], "write": [[{"k": "own", "marks": [["t", 213.66666666666666, 124.0, 38, "r", 32]]}, {"k": "eq", "rows": ["38 + ? = 60 60 − 38 = ?"]}], [{"k": "own", "marks": [["t", 213.66666666666666, 124.0, 38, "r", 32], ["t", 503.66666666666663, 124.0, 22, "r", 32]]}, {"k": "eq", "rows": ["38 + ? = 60 60 − 38 = ?"]}], [{"k": "own", "marks": [["t", 213.66666666666666, 124.0, 38, "r", 32], ["t", 503.66666666666663, 124.0, 22, "r", 32], ["ring", 164.2, 94.1, 101.2, 58.6], ["ring", 453.6, 94.1, 101.2, 58.6]]}, {"k": "eq", "rows": ["38 + ? = 60 60 − 38 = ?"]}], [{"k": "own", "marks": [["t", 213.66666666666666, 124.0, 38, "r", 32], ["t", 503.66666666666663, 124.0, 22, "r", 32]]}, {"k": "eq", "rows": ["38 + 22 = 60 60 − 38 = 22"]}]]}
  },
  "youdo-1": {
   "goal": "We decide: does 56 − 31 = ? match the story?",
@@ -601,6 +601,6 @@
    "40 − 25 = 15 more."
   ],
   "answer": "Omar 40. 40 − 25 = 15 more · Omar 52. 52 − 25 = 27 more · Omar 30. 30 − 25 = 5 more. Any number more than 25 works. Check: 25 + the difference.",
-  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["Omar 40. 40 − 25 = ? more."]}]], "write": [{"k": "eq", "rows": ["Omar 40. 40 − 25 = ? more."]}, {"k": "eq", "rows": ["Omar 40. 40 − 25 = ? more."]}, {"k": "eq", "rows": ["Omar 40. 40 − 25 = ? more."]}, {"k": "eq", "rows": ["Omar 40. 40 − 25 = 15 more.", "Omar 52. 52 − 25 = 27 more.", "Omar 30. 30 − 25 = 5 more."]}]}
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["Omar 40. 40 − 25 = ? more."]}]], "write": [{"k": "eq", "rows": ["Omar 40. 40 − 25 = ? more."]}, [{"k": "bar", "rows": [{"lab": "Noor", "parts": [[25, "25", "b"]]}, {"lab": "Omar", "parts": [[40, "40", "o"]]}]}, {"k": "eq", "rows": ["Omar 40. 40 − 25 = ? more."]}], [{"k": "bar", "rows": [{"lab": "Noor", "parts": [[25, "25", "b"], [15, "?", "y", "d"]]}, {"lab": "Omar", "parts": [[40, "40", "o"]]}]}, {"k": "eq", "rows": ["Omar 40. 40 − 25 = ? more."]}], [{"k": "bar", "rows": [{"lab": "Noor", "parts": [[25, "25", "b"], [15, "15 more", "y", "d"]]}, {"lab": "Omar", "parts": [[40, "40", "o"]]}]}, {"k": "eq", "rows": ["Omar 40. 40 − 25 = 15 more.", "Omar 52. 52 − 25 = 27 more.", "Omar 30. 30 − 25 = 5 more."]}]]}
  }
 }

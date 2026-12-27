@@ -594,6 +594,6 @@
    "4,612,589"
   ],
   "answer": "4,612,589 · 4,821,569 · 4,951,268. Start with 4. The next digit is 5, 6, 8 or 9.",
-  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["?"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["?"]}], [{"k": "own"}, {"k": "eq", "rows": ["?"]}], {"k": "own"}, [{"k": "own"}, {"k": "eq", "rows": ["4,612,589", "4,821,569", "4,951,268"]}]]}
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["?"]}]]], "write": [[{"k": "own", "marks": [["ring", 206.8, 0, 72.8, 88.8]]}, {"k": "eq", "rows": ["4,???,???"]}], [{"k": "own", "marks": [["ring", 363.1, 0, 72.8, 88.8]]}, {"k": "eq", "rows": ["4,6??,???"]}], [{"k": "own"}, {"k": "eq", "rows": ["4,612,589"]}], [{"k": "own", "marks": []}, {"k": "eq", "rows": ["4,612,589", "4,821,569", "4,951,268"]}]]}
  }
 }
