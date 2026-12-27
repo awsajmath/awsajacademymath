@@ -13,6 +13,13 @@
 body.fill section.pm-host-slide.nn-on>.fillarea{bottom:calc(40px * var(--nnu,1))}
 html.stems body.fill section.st.pm-host-slide.nn-on>.fillarea{bottom:max(var(--st-bot,14px), calc(40px * var(--nnu,1)))!important}
 body.fill .fillcell.pm-host-cell.nn-on>.fillarea{bottom:calc(31px * var(--nnu,1))}
+/* the parts of a new picture that come with the answer (newnums/finish.js), and the ? that goes away */
+.nqa{visibility:hidden}
+svg:has(>.nqa),svg:has(.nqa){overflow:visible}
+:is(.wcell.wshow,:is(section,.wcell,.acell,.ccell,.ecell,li)[data-mg-rev="1"],.ylist.ans li:not(:has(.stephide)),.acell:not(:has(.stephide)),.ccell:has(.aval):not(:has(.stephide)),section:has(>.answer:not([hidden]))) .nqa{visibility:visible}
+:is(.wcell.wshow,:is(section,.wcell,.acell,.ccell,.ecell,li)[data-mg-rev="1"],.ylist.ans li:not(:has(.stephide)),.acell:not(:has(.stephide)),.ccell:has(.aval):not(:has(.stephide)),section:has(>.answer:not([hidden]))) .nq{visibility:hidden}
+#stage .ansoff .nqa{visibility:hidden}
+#stage .ansoff .nq{visibility:visible}
 @media print{.nnb{display:none!important}}
 /* the warm-up box on the student sheet (regenbtns.js drawSheetWarm) */
 .rgw-inl>.rg-body{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;height:100%}
