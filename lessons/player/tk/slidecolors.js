@@ -403,13 +403,13 @@
   }
   const rest = A => A[A.length - 1].slice(A[A.length - 2] + A[0].length);
   // the tool's words: "the red tower" -> "the pink tower"
-  const COLW = new RegExp(`(\\bCount the (?:<[^>]*>)*)(${WORDS})\\b(?=(?:<[^>]*>)*(?: ones)?(?:<[^>]*>)* ?:)|\\b(${WORDS})\\b(?=(?:<[^>]*>)* (?:<[^>]*>)*(tower|train|cube|block|counter|part|row|dot)s?\\b)|(?<=\\b(?:counters?|it) )(${WORDS})(?=\\.)|(?<=\\bThe )(${WORDS})(?= ones? (?:is|are) the other part)`, 'gi'), ORDER = { orange: 'first', green: 'second', purple: 'third' };
+  const COLW = new RegExp(`(\\bCount the (?:<[^>]*>)*)(${WORDS})\\b(?=(?:<[^>]*>)*(?: ones)?(?:<[^>]*>)* ?:)|\\b(${WORDS})\\b(?=(?:<[^>]*>)* (?:<[^>]*>)*(tower|train|cube|block|counter|part|row|dot)s?\\b)|(?<=\\b(?:counters?|it) )(${WORDS})(?=\\.)|(?<=\\bThe )(${WORDS})(?= ones? (?:is|are) the other part)`, 'gi'), NTH = { orange: 'first', green: 'second', purple: 'third' };
   function words(ctx, h) {
     const sl = ctx.sl, W = sl && sl.W; if (!W || typeof h !== 'string') return h;
     return h.replace(COLW, function (m, a, b, c, d, e, g) {
       const w0 = b || c || e || g, k = w0.toLowerCase(), cap = w => w0[0] < 'a' ? w[0].toUpperCase() + w.slice(1) : w;
       // both parts have one color (or every counter its own): "the second part", "the new ones"
-      if ((sl.same || sl.O) && /^(part|row)$/i.test(d || '') && ORDER[k]) return cap(ORDER[k]);
+      if ((sl.same || sl.O) && /^(part|row)$/i.test(d || '') && NTH[k]) return cap(NTH[k]);
       if ((sl.more || {})[k] || (sl.O && k === 'green')) return b ? a + (/^(?:<[^>]*>)* ones/.test(rest(arguments)) ? 'new' : 'new ones') : cap('other');
       const w = W[k]; return !w ? m : (a || '') + cap(w);
     });
