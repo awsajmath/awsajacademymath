@@ -1,0 +1,873 @@
+{
+ "id": "G5_Area_rectangle_fractional_sides",
+ "module": "g5_area_fractional_sides",
+ "gap": "The Exit was I Do 2 turned around (2/3 by 3/4), with the same answer.",
+ "new": {
+  "exit-0": {
+   "item": "dict(OLD, svg=area_rect(\"3/5\", \"3/4\"), work=AN(frame(f'3/5 × 3/4 = {BOX} {SQ}'), \"9/20\"), a=\"9/20 square units\")",
+   "g": {
+    "intro": "We find the shaded area: 3/5 by 3/4.",
+    "teach": "5 × 4 = 20 equal parts; 3 × 3 = 9 are shaded.",
+    "how": [
+     "Parts: 5 × 4 = 20.",
+     "Shaded: 3 × 3 = 9.",
+     "Write 9/20."
+    ],
+    "say": "1 unit square / has 5 × 4 = [20 parts]. | [9] are shaded. / 3 fifths × 3 fourths / = [9 twentieths].",
+    "tier": "Smaller: 1 fifth × 1 fourth first (1 of 20 parts).",
+    "watch": "Writing 6/9 (adds the tops and the bottoms). Response: “Count all the parts in the unit square: 5 × 4.”",
+    "concrete": [
+     "Fold a paper unit square into 5 columns, then 4 rows.",
+     "Unfold it: 5 × 4 = 20 equal parts.",
+     "Color 3 columns by 3 rows: 9 parts. Area 9/20."
+    ],
+    "visual": [
+     "Draw a square. Cut it into 5 columns and 4 rows.",
+     "Shade a rectangle 3 columns wide and 3 rows high.",
+     "Count the shaded parts: 9 of 20."
+    ],
+    "words": "The 20 parts fill 1 square unit. 9 of them are inside the rectangle.",
+    "best": [
+     {
+      "k": "areamodel",
+      "mode": "fraction",
+      "a": "3/5",
+      "b": "3/4"
+     },
+     {
+      "k": "array",
+      "rows": 4,
+      "cols": 5,
+      "label": "9 of 20 parts shaded"
+     },
+     {
+      "k": "fractionbar",
+      "den": 20,
+      "shaded": 9
+     }
+    ]
+   },
+   "g3": {
+    "ask": "What is 3/5 × 3/4?",
+    "right": "9/20 square units",
+    "mistake": "Writes 6/9: adds the tops and adds the bottoms."
+   },
+   "steps": {
+    "goal": "We find: the shaded area, 3/5 × 3/4.",
+    "steps": [
+     "Draw a square, 1 unit by 1 unit. It is 1 whole.",
+     "Split it into 5 equal columns. Shade 3 columns orange.",
+     "Split it the other way into 4 equal rows. Shade 3 rows green.",
+     "Count the small parts in 1 square: 5 × 4. Count the parts with both colors: 3 × 3.",
+     "So 5 × 4 = 20 small parts. 3 × 3 = 9 parts with both colors. 3/5 × 3/4 = 9/20 square units."
+    ],
+    "why": "The parts with both colors are the product. We count them over the small parts in 1 square.",
+    "say": [
+     "Shade one way, then the other.",
+     "Count the parts with both colors.",
+     "Write them over all the parts."
+    ],
+    "answer": "9/20 square units.",
+    "pic": {
+     "first": true,
+     "see": []
+    },
+    "keep": [
+     {
+      "k": "grid",
+      "x": [
+       3,
+       3
+      ],
+      "y": [
+       0,
+       6
+      ],
+      "noax": true,
+      "polys": [
+       {
+        "p": [
+         [
+          0,
+          0
+         ],
+         [
+          6,
+          0
+         ],
+         [
+          6,
+          6
+         ],
+         [
+          0,
+          6
+         ]
+        ],
+        "c": "w"
+       }
+      ]
+     },
+     {
+      "k": "grid",
+      "x": [
+       3,
+       3
+      ],
+      "y": [
+       0,
+       6
+      ],
+      "noax": true,
+      "polys": [
+       {
+        "p": [
+         [
+          0.0,
+          0
+         ],
+         [
+          1.2,
+          0
+         ],
+         [
+          1.2,
+          6
+         ],
+         [
+          0.0,
+          6
+         ]
+        ],
+        "c": "o"
+       },
+       {
+        "p": [
+         [
+          1.2,
+          0
+         ],
+         [
+          2.4,
+          0
+         ],
+         [
+          2.4,
+          6
+         ],
+         [
+          1.2,
+          6
+         ]
+        ],
+        "c": "o"
+       },
+       {
+        "p": [
+         [
+          2.4,
+          0
+         ],
+         [
+          3.6,
+          0
+         ],
+         [
+          3.6,
+          6
+         ],
+         [
+          2.4,
+          6
+         ]
+        ],
+        "c": "o"
+       },
+       {
+        "p": [
+         [
+          3.6,
+          0
+         ],
+         [
+          4.8,
+          0
+         ],
+         [
+          4.8,
+          6
+         ],
+         [
+          3.6,
+          6
+         ]
+        ],
+        "c": "w"
+       },
+       {
+        "p": [
+         [
+          4.8,
+          0
+         ],
+         [
+          6.0,
+          0
+         ],
+         [
+          6.0,
+          6
+         ],
+         [
+          4.8,
+          6
+         ]
+        ],
+        "c": "w"
+       }
+      ]
+     },
+     {
+      "k": "grid",
+      "x": [
+       3,
+       3
+      ],
+      "y": [
+       0,
+       6
+      ],
+      "noax": true,
+      "polys": [
+       {
+        "p": [
+         [
+          0.0,
+          0
+         ],
+         [
+          1.2,
+          0
+         ],
+         [
+          1.2,
+          6
+         ],
+         [
+          0.0,
+          6
+         ]
+        ],
+        "c": "o"
+       },
+       {
+        "p": [
+         [
+          1.2,
+          0
+         ],
+         [
+          2.4,
+          0
+         ],
+         [
+          2.4,
+          6
+         ],
+         [
+          1.2,
+          6
+         ]
+        ],
+        "c": "o"
+       },
+       {
+        "p": [
+         [
+          2.4,
+          0
+         ],
+         [
+          3.6,
+          0
+         ],
+         [
+          3.6,
+          6
+         ],
+         [
+          2.4,
+          6
+         ]
+        ],
+        "c": "o"
+       },
+       {
+        "p": [
+         [
+          3.6,
+          0
+         ],
+         [
+          4.8,
+          0
+         ],
+         [
+          4.8,
+          6
+         ],
+         [
+          3.6,
+          6
+         ]
+        ],
+        "c": "w"
+       },
+       {
+        "p": [
+         [
+          4.8,
+          0
+         ],
+         [
+          6.0,
+          0
+         ],
+         [
+          6.0,
+          6
+         ],
+         [
+          4.8,
+          6
+         ]
+        ],
+        "c": "w"
+       },
+       {
+        "p": [
+         [
+          0,
+          0.0
+         ],
+         [
+          6,
+          0.0
+         ],
+         [
+          6,
+          1.5
+         ],
+         [
+          0,
+          1.5
+         ]
+        ],
+        "c": "g"
+       },
+       {
+        "p": [
+         [
+          0,
+          1.5
+         ],
+         [
+          6,
+          1.5
+         ],
+         [
+          6,
+          3.0
+         ],
+         [
+          0,
+          3.0
+         ]
+        ],
+        "c": "g"
+       },
+       {
+        "p": [
+         [
+          0,
+          3.0
+         ],
+         [
+          6,
+          3.0
+         ],
+         [
+          6,
+          4.5
+         ],
+         [
+          0,
+          4.5
+         ]
+        ],
+        "c": "g"
+       },
+       {
+        "p": [
+         [
+          0,
+          4.5
+         ],
+         [
+          6,
+          4.5
+         ],
+         [
+          6,
+          6.0
+         ],
+         [
+          0,
+          6.0
+         ]
+        ],
+        "c": "w"
+       }
+      ]
+     },
+     [
+      {
+       "k": "grid",
+       "x": [
+        3,
+        3
+       ],
+       "y": [
+        0,
+        6
+       ],
+       "noax": true,
+       "polys": [
+        {
+         "p": [
+          [
+           0.0,
+           0
+          ],
+          [
+           1.2,
+           0
+          ],
+          [
+           1.2,
+           6
+          ],
+          [
+           0.0,
+           6
+          ]
+         ],
+         "c": "o"
+        },
+        {
+         "p": [
+          [
+           1.2,
+           0
+          ],
+          [
+           2.4,
+           0
+          ],
+          [
+           2.4,
+           6
+          ],
+          [
+           1.2,
+           6
+          ]
+         ],
+         "c": "o"
+        },
+        {
+         "p": [
+          [
+           2.4,
+           0
+          ],
+          [
+           3.6,
+           0
+          ],
+          [
+           3.6,
+           6
+          ],
+          [
+           2.4,
+           6
+          ]
+         ],
+         "c": "o"
+        },
+        {
+         "p": [
+          [
+           3.6,
+           0
+          ],
+          [
+           4.8,
+           0
+          ],
+          [
+           4.8,
+           6
+          ],
+          [
+           3.6,
+           6
+          ]
+         ],
+         "c": "w"
+        },
+        {
+         "p": [
+          [
+           4.8,
+           0
+          ],
+          [
+           6.0,
+           0
+          ],
+          [
+           6.0,
+           6
+          ],
+          [
+           4.8,
+           6
+          ]
+         ],
+         "c": "w"
+        },
+        {
+         "p": [
+          [
+           0,
+           0.0
+          ],
+          [
+           6,
+           0.0
+          ],
+          [
+           6,
+           1.5
+          ],
+          [
+           0,
+           1.5
+          ]
+         ],
+         "c": "g"
+        },
+        {
+         "p": [
+          [
+           0,
+           1.5
+          ],
+          [
+           6,
+           1.5
+          ],
+          [
+           6,
+           3.0
+          ],
+          [
+           0,
+           3.0
+          ]
+         ],
+         "c": "g"
+        },
+        {
+         "p": [
+          [
+           0,
+           3.0
+          ],
+          [
+           6,
+           3.0
+          ],
+          [
+           6,
+           4.5
+          ],
+          [
+           0,
+           4.5
+          ]
+         ],
+         "c": "g"
+        },
+        {
+         "p": [
+          [
+           0,
+           4.5
+          ],
+          [
+           6,
+           4.5
+          ],
+          [
+           6,
+           6.0
+          ],
+          [
+           0,
+           6.0
+          ]
+         ],
+         "c": "w"
+        }
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "all parts: 5 × 4",
+        "both colors: 3 × 3"
+       ],
+       "size": 28
+      }
+     ],
+     [
+      {
+       "k": "grid",
+       "x": [
+        3,
+        3
+       ],
+       "y": [
+        0,
+        6
+       ],
+       "noax": true,
+       "polys": [
+        {
+         "p": [
+          [
+           0.0,
+           0
+          ],
+          [
+           1.2,
+           0
+          ],
+          [
+           1.2,
+           6
+          ],
+          [
+           0.0,
+           6
+          ]
+         ],
+         "c": "o"
+        },
+        {
+         "p": [
+          [
+           1.2,
+           0
+          ],
+          [
+           2.4,
+           0
+          ],
+          [
+           2.4,
+           6
+          ],
+          [
+           1.2,
+           6
+          ]
+         ],
+         "c": "o"
+        },
+        {
+         "p": [
+          [
+           2.4,
+           0
+          ],
+          [
+           3.6,
+           0
+          ],
+          [
+           3.6,
+           6
+          ],
+          [
+           2.4,
+           6
+          ]
+         ],
+         "c": "o"
+        },
+        {
+         "p": [
+          [
+           3.6,
+           0
+          ],
+          [
+           4.8,
+           0
+          ],
+          [
+           4.8,
+           6
+          ],
+          [
+           3.6,
+           6
+          ]
+         ],
+         "c": "w"
+        },
+        {
+         "p": [
+          [
+           4.8,
+           0
+          ],
+          [
+           6.0,
+           0
+          ],
+          [
+           6.0,
+           6
+          ],
+          [
+           4.8,
+           6
+          ]
+         ],
+         "c": "w"
+        },
+        {
+         "p": [
+          [
+           0,
+           0.0
+          ],
+          [
+           6,
+           0.0
+          ],
+          [
+           6,
+           1.5
+          ],
+          [
+           0,
+           1.5
+          ]
+         ],
+         "c": "g"
+        },
+        {
+         "p": [
+          [
+           0,
+           1.5
+          ],
+          [
+           6,
+           1.5
+          ],
+          [
+           6,
+           3.0
+          ],
+          [
+           0,
+           3.0
+          ]
+         ],
+         "c": "g"
+        },
+        {
+         "p": [
+          [
+           0,
+           3.0
+          ],
+          [
+           6,
+           3.0
+          ],
+          [
+           6,
+           4.5
+          ],
+          [
+           0,
+           4.5
+          ]
+         ],
+         "c": "g"
+        },
+        {
+         "p": [
+          [
+           0,
+           4.5
+          ],
+          [
+           6,
+           4.5
+          ],
+          [
+           6,
+           6.0
+          ],
+          [
+           0,
+           6.0
+          ]
+         ],
+         "c": "w"
+        }
+       ]
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "eq",
+         "3/5 × 3/4 = {b:9/20}",
+         38
+        ]
+       ]
+      }
+     ]
+    ],
+    "boxes": [
+     "9/20"
+    ]
+   },
+   "line": "9/20: links the tiled picture to multiplying.",
+   "materials": "1 paper square, 1 pencil",
+   "show": [
+    "9/20"
+   ]
+  }
+ }
+}

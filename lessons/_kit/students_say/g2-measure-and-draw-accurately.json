@@ -29,6 +29,8 @@
   "7e9e31d6f1": "10 mm is *1 cm*. / 90 mm is 9 cm. | I draw from 0 / to [9] cm.",
   "584b53e005": "The line *starts at 2*, / not 0. / I count the spaces. | 8 − 2 = [6]. / It is [6] cm, not 8. / Badr is [not right].",
   "9490a69046": "If it is 4 cm wide, / it is 6 cm long. | [6] cm long and [4] cm wide",
-  "45caf16e7d": "6 cm / and 4 cm make 10 cm. | [6] cm + [4] cm / = 10 cm"
+  "45caf16e7d": "6 cm / and 4 cm make 10 cm. | [6] cm + [4] cm / = 10 cm",
+  "dc7bc19eea": "4 cm is 40 mm. / 40 + 5 = [45]. | A dot at *0*. A dot at [45]. / Join the dots.",
+  "8b1fcedc0f": "The line *starts at 0*. / It is [7] cm long. | A dot at *0*. A dot at [10]. / Join the dots."
  }
 }

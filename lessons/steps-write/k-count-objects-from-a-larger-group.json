@@ -144,21 +144,22 @@
   "answer": "There are 6 bears."
  },
  "youdo-0": {
-  "asks": {"n": 4, "2": "How many red cubes do you count?"},
-  "goal": "We find: how many red cubes?",
+  "asks": {"n": 4, "2": "When do we stop counting?"},
+  "goal": "We find: how to circle 4 balls.",
   "steps": [
-   "Find the red cubes.",
-   "Skip the yellow cubes.",
-   "Touch each red cube. Say 1 number for each: 1, 2, 3, 4, 5.",
-   "So there are 5 red cubes."
+   "Look at all the balls.",
+   "Touch the first ball: 1.",
+   "Touch and count the next balls. Stop at 4.",
+   "So circle 4 balls with 1 ring. The last number I said was 4."
   ],
-  "why": "We counted only the red cubes. The last number we said was 5.",
+  "why": "We stopped at 4, so the ring holds 4 balls.",
   "say": [
-   "I touch only red.",
-   "1 number for each.",
-   "There are 5 red cubes."
+   "Touch and count.",
+   "Stop at 4.",
+   "Ring the 4 balls."
   ],
-  "answer": "There are 5 red cubes."
+  "answer": "4 balls are circled. The last number I said was 4.",
+  "pic": {"fp": "pztg04", "make": [["Put 7 counters in a line. Each counter is 1 ball.", {"k": "gk", "p": [["cu", [[7, "r"]], {"per": 11}]]}], ["Count out 4: 1, 2, 3, 4. Stop. Push them into a hoop.", {"k": "gk", "p": [["row", ["grp", 1, 4, {"k": "ring"}], ["cu", [[3, "r"]], {"per": 11}]]]}], ["Point to the counters in the hoop. What was the last number you said?", {"k": "gk", "p": [["row", ["grp", 1, 4, {"k": "ring"}], ["cu", [[3, "r"]], {"per": 11}]], ["eq", "last number: [?]", 36]]}]], "see": [["Look at all the balls.", {"k": "own"}], ["Touch the first ball. Say 1.", {"k": "own", "crop": [-8, -8, 616, 148], "marks": [["t", 42, 109, "1", "b", 28]]}], ["Touch the next balls. Stop when you say 4.", {"k": "own", "crop": [-8, -8, 616, 148], "marks": [["t", 42, 109, "1", "b", 28], ["t", 128, 109, "2", "b", 28], ["t", 214, 109, "3", "b", 28], ["t", 300, 109, "?", "b", 28]]}], ["So draw 1 ring around the 4 balls. Write the last number you said.", [{"k": "own", "h": 130}, {"k": "gk", "p": [["eq", "last number: [?]", 36]]}]]], "w": [0, 1, 2, 3], "write": [{"k": "own"}, {"k": "own", "crop": [-8, -8, 616, 148], "marks": [["t", 42, 109, "1", "b", 28]]}, {"k": "own", "crop": [-8, -8, 616, 148], "marks": [["t", 42, 109, "1", "b", 28], ["t", 128, 109, "2", "b", 28], ["t", 214, 109, "3", "b", 28], ["t", 300, 109, "?", "b", 28]]}, [{"k": "own", "crop": [-8, -8, 616, 148], "marks": [["t", 42, 109, "1", "b", 28], ["t", 128, 109, "2", "b", 28], ["t", 214, 109, "3", "b", 28], ["t", 300, 109, "4", "b", 28], ["path", "M15.0,8 H327.0 Q341.0,8 341.0,22 V62 Q341.0,76 327.0,76 H15.0 Q1.0,76 1.0,62 V22 Q1.0,8 15.0,8 Z", "r"]]}, {"k": "gk", "p": [["eq", "last number: {b:4}", 36]]}]]}
  },
  "youdo-1": {
   "asks": {"n": 4, "2": "How many yellow cubes do you count?"},
@@ -274,47 +275,21 @@
   "keep": [{"k": "own", "marks": [["ring", 10, 3, 54, 62], ["t", 37, 86, "1", "b", 30]], "crop": [-2, -6, 510, 112]}, {"k": "own", "marks": [["t", 37, 86, "1", "b", 30], ["t", 109, 86, "2", "b", 30], ["t", 181, 86, "3", "b", 30], ["t", 253, 86, "4", "b", 30], ["t", 325, 86, "5", "b", 30]], "crop": [-2, -6, 510, 112]}, {"k": "own", "marks": [["ring", 5, 1, 350, 64], ["t", 37, 86, "1", "b", 30], ["t", 109, 86, "2", "b", 30], ["t", 181, 86, "3", "b", 30], ["t", 253, 86, "4", "b", 30], ["t", 325, 86, "5", "b", 30]], "crop": [-2, -6, 510, 112]}, [{"k": "own", "marks": [["ring", 5, 1, 350, 64], ["t", 37, 86, "1", "b", 30], ["t", 109, 86, "2", "b", 30], ["t", 181, 86, "3", "b", 30], ["t", 253, 86, "4", "b", 30], ["t", 325, 86, "5", "b", 30]], "crop": [-2, -6, 510, 112]}, {"k": "gk", "p": [["eq", "The last number is {b:5}", 34]]}]]
  },
  "youdo-3": {
-  "asks": {"n": 4, "2": "When do we stop counting?"},
-  "goal": "We find: how to circle 4 balls.",
+  "asks": {"n": 4, "2": "How many red cubes do you count?"},
+  "goal": "We find: how many red cubes?",
   "steps": [
-   "Look at all the balls.",
-   "Touch the first ball: 1.",
-   "Touch and count the next balls. Stop at 4.",
-   "So circle 4 balls with 1 ring. The last number I said was 4."
+   "Find the red cubes.",
+   "Skip the yellow cubes.",
+   "Touch each red cube. Say 1 number for each: 1, 2, 3, 4, 5.",
+   "So there are 5 red cubes."
   ],
-  "why": "We stopped at 4, so the ring holds 4 balls.",
+  "why": "We counted only the red cubes. The last number we said was 5.",
   "say": [
-   "Touch and count.",
-   "Stop at 4.",
-   "Ring the 4 balls."
+   "I touch only red.",
+   "1 number for each.",
+   "There are 5 red cubes."
   ],
-  "answer": "4 balls are circled. The last number I said was 4.",
-  "pic": {
-   "fp": "pztg04",
-   "make": [
-    ["Put 7 counters in a line. Each counter is 1 ball.", {"k": "gk", "p": [["cu", [[7, "r"]], {"per": 11}]]}],
-    ["Count out 4: 1, 2, 3, 4. Stop. Push them into a hoop.", {"k": "gk", "p": [["row", ["grp", 1, 4, {"k": "ring"}], ["cu", [[3, "r"]], {"per": 11}]]]}],
-    ["Point to the counters in the hoop. What was the last number you said?", {"k": "gk", "p": [["row", ["grp", 1, 4, {"k": "ring"}], ["cu", [[3, "r"]], {"per": 11}]], ["eq", "last number: [?]", 36]]}]
-   ],
-   "see": [
-    ["Look at all the balls.", {"k": "own"}],
-    ["Touch the first ball. Say 1.", {"k": "own", "crop": [-8, -8, 616, 148], "marks": [["t", 42, 109, "1", "b", 28]]}],
-    ["Touch the next balls. Stop when you say 4.", {"k": "own", "crop": [-8, -8, 616, 148], "marks": [["t", 42, 109, "1", "b", 28], ["t", 128, 109, "2", "b", 28], ["t", 214, 109, "3", "b", 28], ["t", 300, 109, "?", "b", 28]]}],
-    ["So draw 1 ring around the 4 balls. Write the last number you said.", [{"k": "own", "h": 130}, {"k": "gk", "p": [["eq", "last number: [?]", 36]]}]]
-   ],
-   "w": [
-    0,
-    1,
-    2,
-    3
-   ],
-   "write": [
-    {"k": "own"},
-    {"k": "own", "crop": [-8, -8, 616, 148], "marks": [["t", 42, 109, "1", "b", 28]]},
-    {"k": "own", "crop": [-8, -8, 616, 148], "marks": [["t", 42, 109, "1", "b", 28], ["t", 128, 109, "2", "b", 28], ["t", 214, 109, "3", "b", 28], ["t", 300, 109, "?", "b", 28]]},
-    [{"k": "own", "crop": [-8, -8, 616, 148], "marks": [["t", 42, 109, "1", "b", 28], ["t", 128, 109, "2", "b", 28], ["t", 214, 109, "3", "b", 28], ["t", 300, 109, "4", "b", 28], ["path", "M15.0,8 H327.0 Q341.0,8 341.0,22 V62 Q341.0,76 327.0,76 H15.0 Q1.0,76 1.0,62 V22 Q1.0,8 15.0,8 Z", "r"]]}, {"k": "gk", "p": [["eq", "last number: {b:4}", 36]]}]
-   ]
-  }
+  "answer": "There are 5 red cubes."
  },
  "youdo-5": {
   "asks": {"n": 4, "2": "When do we stop counting?"},

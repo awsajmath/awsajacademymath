@@ -32,22 +32,23 @@
   "answer": "10 + 5 = 15."
  },
  "exit-0": {
-  "asks": {"n": 3, "2": "Which number does the pointer show?"},
   "goal": "We find: the mass on the scale.",
   "steps": [
-   "Find the pointer.",
-   "The pointer is right on a labeled mark.",
-   "So read the label. The mass is 6 kg."
+   "The pointer is between 12 kg and 14 kg.",
+   "From 12 to 14 is 2 small steps. Each step is 1 kg.",
+   "Start at 12 kg. Count on 1 step.",
+   "So 12 + 1 = 13. The mass is 13 kg."
   ],
-  "why": "When the pointer is on a label, the label is the reading.",
+  "why": "2 equal steps make 2 kg, so 1 step is 1 kg.",
   "say": [
-   "The pointer is on a label.",
-   "I read the label.",
-   "The mass is 6 kg."
+   "Each step is 1 kg.",
+   "I start at 12.",
+   "12 and 1 more is 13.",
+   "The mass is 13 kg."
   ],
-  "answer": "6 kg",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the scale.",
-  "keep": [{"k": "own", "marks": [["ring", 140, 154, 118, 60]]}, {"k": "own", "marks": [["ring", 198.2, 168.1, 40, 40]]}, [{"k": "own", "marks": [["ring", 198.2, 168.1, 40, 40]], "h": 280}, {"k": "gk", "p": [["eq", "{b:6} kg", 38]]}]]
+  "answer": "13 kg",
+  "keep": [{"k": "own", "marks": [["ring", 76.8, 211.3, 38, 38], ["ring", 47.0, 170.3, 38, 38]]}, [{"k": "own", "marks": [["ring", 76.8, 211.3, 38, 38], ["ring", 47.0, 170.3, 38, 38]], "h": 210}, {"k": "gk", "p": [["nl", 10, 16, 1, {"j": [[12, 13, "1 kg"], [13, 14, "1 kg"]], "m": {}, "l": [10, 12, 14, 16]}]]}], [{"k": "own", "marks": [["ring", 76.8, 211.3, 38, 38]], "h": 210}, {"k": "gk", "p": [["nl", 10, 16, 1, {"j": [[12, 13, "+1"]], "m": {"12": "r", "13": "?"}, "l": [10, 12, 14, 16]}]]}], [{"k": "own", "marks": [["ring", 76.8, 211.3, 38, 38]], "h": 210}, {"k": "gk", "p": [["nl", 10, 16, 1, {"j": [[12, 13, "+1", 0]], "m": {"12": "r", "13": "b"}, "l": [10, 12, 14, 16]}]]}]],
+  "pic": {"first": true, "see": []}
  },
  "ido-1": {
   "goal": "We find: the mass on the scale.",

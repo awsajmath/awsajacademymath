@@ -184,10 +184,10 @@
   {
    "n": 21,
    "say": "Do the exit ticket on your own, then check how you feel.",
-   "ask": "How long was the side before × 3?",
+   "ask": "How many times as long is B?",
    "look_for": {
-    "right": "1: 20 cm by 12 cm · 2: 3 cm (9 ÷ 3)",
-    "mistake": "Writing 27 cm for 2: multiplies instead of dividing."
+    "right": "1: 20 cm by 12 cm · 2: 5",
+    "mistake": "Writes 16 for 2: does 20 − 4 to find how much longer."
    }
   },
   {

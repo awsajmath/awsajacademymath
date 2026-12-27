@@ -1,0 +1,304 @@
+{
+ "id": "G2_Roman_numerals_to_12",
+ "module": "g2_roman_numerals_to_12",
+ "gap": "The goal is read and write, but the Exit only asked to read, and no I Do wrote a Roman numeral.",
+ "new": {
+  "ido-1": {
+   "item": "dict(prompt='Write the number. Then write the Roman numeral.', svg='', work=AN(fr(f'IV = {BOX}'), '4') + AN(fr(f'6 = {BOX}'), 'VI'), a='IV = 4 · 6 = VI', notes='ASK: “Is the I before or after the V?” SAY: “IV: before, take away: 5 − 1 = 4. Now I write 6: 5 + 1. The I goes after the V: VI.”')",
+   "g": {
+    "intro": "In this problem we read IV. Then we write 6.",
+    "teach": "Position changes the value. I before V: 5 − 1 = 4. I after V: 5 + 1 = 6.",
+    "how": [
+     "IV: the I is before the V. 5 − 1 = 4.",
+     "6 is 5 + 1.",
+     "Write V. Then write I after it: VI."
+    ],
+    "say": "The *place* of the I / changes the value. | IV is 5 − 1 = [4]. / 6 is 5 + 1: / I write [VI].",
+    "tier": "Act it out: show 5 fingers. Fold 1 down for IV. Add 1 finger for VI.",
+    "watch": "Writing IV for 6. Response: “Is 6 more than 5, or less?”",
+    "concrete": [
+     "Make V with straws.",
+     "Put 1 straw on the left: IV. 5 − 1 = 4.",
+     "Move it to the right: VI. 5 + 1 = 6."
+    ],
+    "visual": [
+     "Draw a number line from 1 to 7.",
+     "Write IV under 4.",
+     "Write VI under 6."
+    ],
+    "words": "Before: take away. After: add.",
+    "best": [
+     {
+      "k": "numbertrack",
+      "from": 1,
+      "to": 12,
+      "hide": []
+     },
+     {
+      "k": "numberline",
+      "from": 0,
+      "to": 12,
+      "step": 1,
+      "labels": "all",
+      "marks": [
+       5,
+       {
+        "at": 4,
+        "show": "?",
+        "answer": 4
+       },
+       {
+        "at": 6,
+        "show": "?",
+        "answer": 6
+       }
+      ],
+      "jumps": [
+       [
+        5,
+        4,
+        "−1"
+       ],
+       [
+        5,
+        6,
+        "+1"
+       ]
+      ]
+     },
+     {
+      "k": "fingers",
+      "n": 5
+     }
+    ]
+   },
+   "g3": {
+    "say": "Before: take away. After: add.",
+    "ask": "Is the I before or after the V?",
+    "right": "IV = 4 · 6 = VI",
+    "mistake": "Writes IV for 6: puts the I before the V."
+   },
+   "steps": {
+    "goal": "We find: the number for IV, and the Roman numeral for 6.",
+    "steps": [
+     "IV: the I is before the V. Take away: 5 − 1 = 4.",
+     "6 is 1 more than 5: 5 + 1.",
+     "V is 5. To add 1, write I after the V.",
+     "So IV = 4 and 6 = VI."
+    ],
+    "why": "A smaller letter before a bigger one takes away. A smaller letter after adds.",
+    "say": [
+     "Before takes away. After adds.",
+     "IV is 4.",
+     "6 is VI."
+    ],
+    "answer": "IV = 4. 6 = VI.",
+    "keep": [
+     [
+      {
+       "k": "rom",
+       "s": "IV",
+       "vals": true
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "5 − 1 = 4"
+       ]
+      }
+     ],
+     {
+      "k": "eq",
+      "rows": [
+       "6 = 5 + 1"
+      ]
+     },
+     [
+      {
+       "k": "rom",
+       "s": "VI",
+       "vals": true
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "5 + 1"
+       ]
+      }
+     ],
+     {
+      "k": "gk",
+      "p": [
+       [
+        "eq",
+        "IV = {b:4}",
+        44
+       ],
+       [
+        "eq",
+        "6 = {b:VI}",
+        44
+       ]
+      ]
+     }
+    ],
+    "pic": {
+     "first": true,
+     "see": []
+    },
+    "boxes": [
+     "4",
+     "VI"
+    ]
+   },
+   "materials": "Straws",
+   "show": [
+    "VI"
+   ]
+  },
+  "exit-0": {
+   "item": "dict(wide=True, prompt='Write the number. Then write the Roman numeral.', svg='', work=AN(fr(f'XI = {BOX}'), '11') + AN(fr(f'9 = {BOX}'), 'IX'), a='XI = 11 · 9 = IX')",
+   "g": {
+    "intro": "In this problem we read XI. Then we write 9.",
+    "teach": "I after X: 10 + 1 = 11. 9 is 10 − 1, so the I goes before the X: IX.",
+    "how": [
+     "XI: the I is after the X. 10 + 1 = 11.",
+     "9 is 10 − 1.",
+     "Write I. Then write X after it: IX."
+    ],
+    "say": "*After* adds. / XI is 10 + 1 = [11]. | *Before* takes away. / 9 is 10 − 1: / I write [IX].",
+    "tier": "Read XI first. Then ask: is 9 more or less than 10?",
+    "watch": "Writing XI for 9. Response: “Is 9 more than 10, or less?”",
+    "concrete": [
+     "Build X with straws.",
+     "Put 1 straw after X: XI. 10 + 1 = 11.",
+     "Move it before X: IX. 10 − 1 = 9."
+    ],
+    "visual": [
+     "Draw a number line from 8 to 12.",
+     "Write XI under 11.",
+     "Write IX under 9."
+    ],
+    "words": "Before: take away. After: add.",
+    "best": [
+     {
+      "k": "numbertrack",
+      "from": 1,
+      "to": 12,
+      "hide": []
+     },
+     {
+      "k": "numberline",
+      "from": 0,
+      "to": 12,
+      "step": 1,
+      "labels": "all",
+      "marks": [
+       10
+      ],
+      "jumps": [
+       [
+        10,
+        9,
+        "−1"
+       ],
+       [
+        10,
+        11,
+        "+1"
+       ]
+      ]
+     },
+     {
+      "k": "fingers",
+      "n": 10
+     }
+    ]
+   },
+   "g3": {
+    "say": "Show me what you learned today on your own.",
+    "ask": "What is XI? How do we write 9?",
+    "right": "XI = 11 · 9 = IX",
+    "mistake": "Writes XI for 9: puts the I after the X."
+   },
+   "steps": {
+    "goal": "We find: the number for XI, and the Roman numeral for 9.",
+    "steps": [
+     "XI: the I is after the X. Add: 10 + 1 = 11.",
+     "9 is 1 less than 10: 10 − 1.",
+     "X is 10. To take away 1, write I before the X.",
+     "So XI = 11 and 9 = IX."
+    ],
+    "why": "A smaller letter before a bigger one takes away. A smaller letter after adds.",
+    "say": [
+     "After adds. XI is 11.",
+     "Before takes away.",
+     "9 is IX."
+    ],
+    "answer": "XI = 11. 9 = IX.",
+    "keep": [
+     [
+      {
+       "k": "rom",
+       "s": "XI",
+       "vals": true
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "10 + 1 = 11"
+       ]
+      }
+     ],
+     {
+      "k": "eq",
+      "rows": [
+       "9 = 10 − 1"
+      ]
+     },
+     [
+      {
+       "k": "rom",
+       "s": "IX",
+       "vals": true
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "10 − 1"
+       ]
+      }
+     ],
+     {
+      "k": "gk",
+      "p": [
+       [
+        "eq",
+        "XI = {b:11}",
+        44
+       ],
+       [
+        "eq",
+        "9 = {b:IX}",
+        44
+       ]
+      ]
+     }
+    ],
+    "pic": {
+     "first": true,
+     "see": []
+    },
+    "boxes": [
+     "11",
+     "IX"
+    ]
+   },
+   "materials": "Straws",
+   "line": "Reads XI (after: add) and writes IX (before: take away).",
+   "show": [
+    "IX"
+   ]
+  }
+ }
+}

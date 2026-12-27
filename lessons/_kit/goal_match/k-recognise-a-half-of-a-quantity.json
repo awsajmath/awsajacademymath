@@ -1,0 +1,245 @@
+{
+ "id": "K_Recognise_a_half_of_a_quantity",
+ "module": "k_recognise_a_half_of_a_quantity",
+ "gap": "The Exit was 1 Yes or No and its words gave the equal groups away.",
+ "new": {
+  "exit-0": {
+   "item": "dict(wide=True, prompt=\"Which shows halves? Circle A or B.\", svg=__import__(\"defs._yb38\", fromlist=[\"lettered_v\"]).lettered_v([ringed([6, 6], s=36, cols=[\"#7cc16b\", \"#7cc16b\"]), ringed([8, 4], s=36, cols=[\"#7cc16b\", \"#7cc16b\"])], gap=10), work=choices([\"A\", \"B\"]) + AN(EACH(), \"12\"), a=\"A. Each group is half of 12.\")",
+   "g": {
+    "intro": "In this problem we find the halves.",
+    "teach": "Halves are 2 equal groups. 6 and 6 are equal: each group is half of 12.",
+    "how": [
+     "Count each group in A and in B.",
+     "Circle the one with equal groups.",
+     "Count all in A: 12."
+    ],
+    "say": "Halves are / 2 *equal* groups. | 6 and 6 are equal. / I circle [A]. | Each group / is half of [12].",
+    "tier": "Show 2 and 2, then 3 and 1. Which shows halves?",
+    "watch": "Writing 6 (counts 1 group). Response: “Half of what? Count them all.”",
+    "concrete": [
+     "Make A: 6 counters and 6 counters.",
+     "Make B: 8 counters and 4 counters.",
+     "Match the 2 groups 1 to 1. A has none left over."
+    ],
+    "visual": [
+     "Count each group. Write 6, 6 and 8, 4.",
+     "Circle the equal groups.",
+     "Count all the counters in A: 12."
+    ],
+    "words": "Are the 2 groups equal? How many in all?",
+    "best": [
+     {
+      "k": "equalgroups",
+      "groups": 2,
+      "each": 6,
+      "total": 12,
+      "item": "counters"
+     },
+     {
+      "k": "matchline",
+      "a": 6,
+      "b": 6,
+      "kind_a": "counter",
+      "kind_b": "counter",
+      "spread": "even"
+     },
+     {
+      "k": "cube",
+      "towers": [
+       6,
+       6
+      ]
+     }
+    ]
+   },
+   "g3": {
+    "say": "Show me what you learned today.",
+    "ask": "Which has 2 equal groups? How many in all?",
+    "right": "A. Each group is half of 12.",
+    "mistake": "Circles B: sees 2 groups and does not check that they are equal."
+   },
+   "steps": {
+    "goal": "We find: which shows halves, A or B.",
+    "steps": [
+     "Count each group in A: 6 and 6.",
+     "Count each group in B: 8 and 4.",
+     "6 and 6 are equal. Circle A.",
+     "Count all in A: 6 and 6 is 12.",
+     "So each group is half of 12."
+    ],
+    "why": "Halves are 2 equal groups, and only A has equal groups.",
+    "say": [
+     "Halves are 2 equal groups.",
+     "6 and 6 are equal.",
+     "Each group is half of 12."
+    ],
+    "answer": "A. Each group is half of 12.",
+    "keep": [
+     {
+      "k": "own",
+      "marks": [
+       [
+        "t",
+        714,
+        38,
+        "6 and 6",
+        "b",
+        28
+       ]
+      ],
+      "crop": [
+       0,
+       0,
+       790,
+       158
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "t",
+        714,
+        38,
+        "6 and 6",
+        "b",
+        28
+       ],
+       [
+        "t",
+        714,
+        118,
+        "8 and 4",
+        "b",
+        28
+       ]
+      ],
+      "crop": [
+       0,
+       0,
+       790,
+       158
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "t",
+        714,
+        38,
+        "6 and 6",
+        "b",
+        28
+       ],
+       [
+        "t",
+        714,
+        118,
+        "8 and 4",
+        "b",
+        28
+       ],
+       [
+        "ring",
+        4,
+        16,
+        46,
+        48,
+        "r"
+       ]
+      ],
+      "crop": [
+       0,
+       0,
+       790,
+       158
+      ]
+     },
+     [
+      {
+       "k": "own",
+       "marks": [
+        [
+         "ring",
+         4,
+         16,
+         46,
+         48,
+         "r"
+        ],
+        [
+         "ring",
+         58,
+         6,
+         588,
+         66
+        ]
+       ],
+       "crop": [
+        0,
+        0,
+        790,
+        76
+       ]
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "eq",
+         "6 + 6 = 12",
+         38
+        ]
+       ]
+      }
+     ],
+     [
+      {
+       "k": "own",
+       "marks": [
+        [
+         "t",
+         714,
+         38,
+         "6 and 6",
+         "b",
+         28
+        ],
+        [
+         "ring",
+         4,
+         16,
+         46,
+         48,
+         "r"
+        ]
+       ],
+       "crop": [
+        0,
+        0,
+        790,
+        76
+       ]
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "eq",
+         "half of {b:12}",
+         38
+        ]
+       ]
+      }
+     ]
+    ]
+   },
+   "line": "Finds the 2 equal groups and says the whole: half of 12.",
+   "materials": "24 counters, 4 hoops",
+   "pick": [
+    0
+   ]
+  }
+ }
+}

@@ -1,0 +1,11 @@
+{
+ "id": "K_Missing_number_problems",
+ "module": "k_missing_number_problems",
+ "gap": "You Do 4 had a missing start in a take away, which no I Do shows.",
+ "swap": [
+  [
+   "youdo-3",
+   "exit-1"
+  ]
+ ]
+}

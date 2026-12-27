@@ -260,23 +260,23 @@
   "makePics": [-1, [{"k": "gk", "p": [["mon", ["n50"], {}]]}, {"k": "tab", "head": ["Pile 1", "Pile 2", "Pile 3", "Pile 4"], "rows": [["", "", "", ""]]}], {"k": "gk", "p": [["mon", ["n10", "n10", "n10", "n10", "n1", "n1", "n1", "n1", "n1", "n1", "n1", "n1", "n1", "n1"], {}]]}, [{"k": "tab", "head": ["Pile 1", "Pile 2", "Pile 3", "Pile 4"], "rows": [["10 + 1 + 1", "10 + 1 + 1", "10 + 1 + 1", "10 + 1 + 1"]]}, {"k": "gk", "p": [["mon", ["n1", "n1"], {}], ["t", "left over", "k", 26]]}], {"k": "gk", "p": [["mon", ["c10", "c10", "c10", "c10", "c10", "c10", "c10", "c10", "c10", "c10", "c10", "c10", "c10", "c10", "c10", "c10", "c10", "c10", "c10", "c10"], {}]]}, {"k": "tab", "head": ["Pile 1", "Pile 2", "Pile 3", "Pile 4"], "rows": [["10 + 1 + 1", "10 + 1 + 1", "10 + 1 + 1", "10 + 1 + 1"], ["5 coins", "5 coins", "5 coins", "5 coins"]]}, {"k": "gk", "p": [["mon", ["n10", "n1", "n1", "c10", "c10", "c10", "c10", "c10"], {}], ["t", "?", "r", 40]]}]
  },
  "exit-0": {
-  "goal": "We find: 3 × QR 7.50 = ?",
+  "goal": "We find: 3 × QR 7.50, then the change from QR 50.",
   "steps": [
-   "Draw a bar model with 3 equal parts. Each part is QR 7.50.",
-   "Multiply the riyals: 3 × QR 7 = QR 21.",
-   "Multiply the dirhams: 3 × 50 dh = 150 dh.",
-   "150 dh is QR 1 and 50 dh. Exchange 100 dh for QR 1.",
-   "So QR 21 + QR 1 = QR 22. QR 22 and 50 dh is QR 22.50."
+   "Draw a bar. The whole is QR 50, the money paid. 3 parts are QR 7.50.",
+   "Find the cost: 3 × 7 = 21 and 3 × 0.50 = 1.50. The cost is QR 22.50.",
+   "Count up from the cost. QR 22.50 to QR 23 is 50 dh.",
+   "QR 23 to QR 50 is QR 27.",
+   "So the change is QR 27 and 50 dh: QR 27.50."
   ],
-  "why": "Each one costs the same. Equal parts mean we multiply.",
+  "why": "First we find the total cost. Then we count up to the money paid.",
   "say": [
-   "3 equal parts.",
-   "Multiply riyals, then dirhams.",
-   "QR 22.50."
+   "3 tickets cost QR 22.50.",
+   "Count up to QR 50.",
+   "The change is QR 27.50."
   ],
-  "answer": "QR 22.50",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the card's numbers.",
-  "keep": [{"k": "bar", "rows": [{"lab": "", "parts": [[1, "QR 7.50", "g"], [1, "QR 7.50", "g"], [1, "QR 7.50", "g"]], "top": "?"}]}, [{"k": "bar", "rows": [{"lab": "", "parts": [[1, "QR 7.50", "g"], [1, "QR 7.50", "g"], [1, "QR 7.50", "g"]], "top": "?"}]}, {"k": "tab", "head": ["", "Riyals", "Dirhams"], "rows": [["1 ticket", "7", "50"], ["3 tickets", "21", "?"]], "first": true, "hc": [1]}], [{"k": "bar", "rows": [{"lab": "", "parts": [[1, "QR 7.50", "g"], [1, "QR 7.50", "g"], [1, "QR 7.50", "g"]], "top": "?"}]}, {"k": "tab", "head": ["", "Riyals", "Dirhams"], "rows": [["1 ticket", "7", "50"], ["3 tickets", "21", "150"]], "first": true, "hc": [2]}], [{"k": "bar", "rows": [{"lab": "", "parts": [[1, "QR 7.50", "g"], [1, "QR 7.50", "g"], [1, "QR 7.50", "g"]], "top": "?"}]}, {"k": "eq", "rows": ["150 dh = QR 1 and 50 dh", "QR 21 + QR 1 = ?"]}], [{"k": "bar", "rows": [{"lab": "", "parts": [[1, "QR 7.50", "g"], [1, "QR 7.50", "g"], [1, "QR 7.50", "g"]], "top": "QR 22.50"}]}, {"k": "gk", "p": [["eq", "3 × QR 7.50 = {b:QR 22.50}", 36]]}]]
+  "answer": "QR 27.50",
+  "pic": {"first": true, "see": []},
+  "keep": [{"k": "bar", "rows": [{"parts": [[7.5, "7.50", "g"], [7.5, "7.50", "g"], [7.5, "7.50", "g"], [27.5, "?", "w"]], "top": "QR 50"}]}, [{"k": "bar", "rows": [{"parts": [[1, "QR 7.50", "g"], [1, "QR 7.50", "g"], [1, "QR 7.50", "g"]], "top": "?"}]}, {"k": "eq", "rows": ["21 + 1.50 = 22.50"]}], {"k": "open", "stops": ["QR 22.50", "QR 23", "QR 50"], "jumps": [[0, 1, "50 dh"]]}, {"k": "open", "stops": ["QR 22.50", "QR 23", "QR 50"], "jumps": [[0, 1, "50 dh"], [1, 2, "QR 27"]]}, [{"k": "open", "stops": ["QR 22.50", "QR 23", "QR 50"], "jumps": [[0, 1, "50 dh"], [1, 2, "QR 27"]]}, {"k": "gk", "p": [["eq", "50 − 22.50 = {b:27.50}", 36]]}]]
  },
  "wedo-2": {
   "goal": "We decide: which choice is the volume of the box.",

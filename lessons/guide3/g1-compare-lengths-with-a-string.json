@@ -75,11 +75,11 @@
   },
   {
    "n": 9,
-   "say": "This time we look for the shorter one.",
-   "ask": "Does the mat stop before the string?",
+   "say": "The string was on path A, and now it is straight.",
+   "ask": "Is the straight string longer than path B?",
    "look_for": {
-    "right": "mat",
-    "mistake": "Circles bench: looks for the longer one."
+    "right": "A",
+    "mistake": "Circles B: looks only at how far A goes across."
    }
   },
   {
@@ -102,11 +102,11 @@
   },
   {
    "n": 12,
-   "say": "The string was on path A, and now it is straight.",
-   "ask": "Is the straight string longer than path B?",
+   "say": "This time we look for the shorter one.",
+   "ask": "Does the mat stop before the string?",
    "look_for": {
-    "right": "A",
-    "mistake": "Circles B: looks only at how far A goes across."
+    "right": "mat",
+    "mistake": "Circles bench: looks for the longer one."
    }
   },
   {

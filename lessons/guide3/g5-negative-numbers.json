@@ -75,11 +75,11 @@
   },
   {
    "n": 9,
-   "say": "Count from 9 to 0, then from 0 to −4.",
-   "ask": "What is the difference?",
+   "say": "I count from 9 to 0, then from 0 to −4. The 2 parts are my reason.",
+   "ask": "What is the difference? How do you know?",
    "look_for": {
-    "right": "13 degrees",
-    "mistake": "Writing 5 by doing 9 − 4."
+    "right": "13 degrees. 9 to 0 is 9, 0 to −4 is 4.",
+    "mistake": "Writes 5: does 9 − 4."
    }
   },
   {

@@ -21,25 +21,23 @@
   {
    "id": "PK_Conceptual_subitising-exit-1",
    "n": 1,
-   "prompt": "Say the parts and the whole. Then show 7 a different way.",
+   "prompt": "Say the parts and the whole. Draw 7 a different way.",
    "kind": "text",
    "answer_line": "",
-   "read_aloud": "Say: \"Say the parts and the whole. Then show 7 a different way.\" Point to the picture.",
+   "read_aloud": "Say: \"Say the parts and the whole. Draw 7 a different way.\" Point to the picture.",
    "ccss": "K.CC.B.5, K.OA.A.3",
    "source_lesson": {
     "title": "Conceptual subitizing",
     "url": "lessons/pk-conceptual-subitising/",
     "problem": "Exit 1"
    },
-   "answer": "“6 is a part and 1 is a part. The whole is 7.” A different way: for example 4 and 3, or 5 and 2",
-   "answer_full": "“6 is a part and 1 is a part. The whole is 7.” A different way: for example 4 and 3, or 5 and 2",
-   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 210.0 170.0\" width=\"210.0\" height=\"170.0\"><svg x=\"0\" y=\"0.0\" width=\"110.0\" height=\"170.0\" viewBox=\"0 0 110 170\"><rect x=\"3\" y=\"3\" width=\"104\" height=\"164\" rx=\"16\" fill=\"#fdfdfd\" stroke=\"#3f9b3a\" stroke-width=\"3\"/><circle cx=\"25\" cy=\"25\" r=\"22\" fill=\"#222\"/><circle cx=\"85\" cy=\"25\" r=\"22\" fill=\"#222\"/><circle cx=\"25\" cy=\"85\" r=\"22\" fill=\"#222\"/><circle cx=\"85\" cy=\"85\" r=\"22\" fill=\"#222\"/><circle cx=\"25\" cy=\"145\" r=\"22\" fill=\"#222\"/><circle cx=\"85\" cy=\"145\" r=\"22\" fill=\"#222\"/></svg><svg x=\"160.0\" y=\"60.0\" width=\"50.0\" height=\"50.0\" viewBox=\"0 0 50 50\"><rect x=\"3\" y=\"3\" width=\"44\" height=\"44\" rx=\"16\" fill=\"#fdfdfd\" stroke=\"#3f9b3a\" stroke-width=\"3\"/><circle cx=\"25\" cy=\"25\" r=\"22\" fill=\"#222\"/></svg></svg>",
+   "answer": "“6 is a part and 1 is a part. The whole is 7.” A different way: 5 and 2, or 4 and 3",
+   "answer_full": "“6 is a part and 1 is a part. The whole is 7.” A different way: 5 and 2, or 4 and 3",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 504.0 168.0\" width=\"504.0\" height=\"168.0\"><svg x=\"0\" y=\"9.0\" width=\"186.0\" height=\"150.0\" viewBox=\"0 0 186.0 150.0\"><svg x=\"0\" y=\"0.0\" width=\"100.0\" height=\"150.0\" viewBox=\"0 0 100 150\"><rect x=\"3\" y=\"3\" width=\"94\" height=\"144\" rx=\"16\" fill=\"#fdfdfd\" stroke=\"#3f9b3a\" stroke-width=\"3\"/><circle cx=\"25\" cy=\"25\" r=\"19\" fill=\"#222\"/><circle cx=\"75\" cy=\"25\" r=\"19\" fill=\"#222\"/><circle cx=\"25\" cy=\"75\" r=\"19\" fill=\"#222\"/><circle cx=\"75\" cy=\"75\" r=\"19\" fill=\"#222\"/><circle cx=\"25\" cy=\"125\" r=\"19\" fill=\"#222\"/><circle cx=\"75\" cy=\"125\" r=\"19\" fill=\"#222\"/></svg><svg x=\"136.0\" y=\"50.0\" width=\"50.0\" height=\"50.0\" viewBox=\"0 0 50 50\"><rect x=\"3\" y=\"3\" width=\"44\" height=\"44\" rx=\"16\" fill=\"#fdfdfd\" stroke=\"#3f9b3a\" stroke-width=\"3\"/><circle cx=\"25\" cy=\"25\" r=\"19\" fill=\"#222\"/></svg></svg><svg x=\"236.0\" y=\"0.0\" width=\"268.0\" height=\"168.0\" viewBox=\"0 0 268 168\"><rect x=\"4\" y=\"4\" width=\"260\" height=\"160\" rx=\"14\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.6\" stroke-dasharray=\"10 6\"/></svg></svg>",
    "teacher": {
-    "introduce": "In this problem we say the parts and the whole.",
-    "say": "“What do you see? Say the parts, then the whole.”",
-    "ell": "Frame: “___ is a part and ___ is a part. The whole is ___.”",
-    "tier2": "Allow counters to show the new way.",
-    "if_stuck": "Reteach the prerequisite: see small groups to 5 without counting. Flash dice faces 1 to 5. Say each one."
+    "introduce": "In this problem we see 7 as 2 parts. Then we draw 7 with new parts.",
+    "ell": "Students say: “I see the *parts*: / [6] and [1] make 7. | [5] and [2] / make 7 too.”",
+    "tier2": "Use 7 counters. Make 2 groups."
    }
   }
  ]

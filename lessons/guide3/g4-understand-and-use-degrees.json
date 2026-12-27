@@ -120,11 +120,11 @@
   },
   {
    "n": 14,
-   "say": "An obtuse angle is between 90° and 180°.",
-   "ask": "Which angle is between 90° and 180°?",
+   "say": "Count the quarter turns. Start at 3.",
+   "ask": "How many quarter turns from 3 to 12?",
    "look_for": {
-    "right": "c) 135°",
-    "mistake": "Circles d) 200°: picks the biggest angle and does not check 180°."
+    "right": "c) 270°",
+    "mistake": "Circles 90°: thinks of 12 to 3."
    }
   },
   {
@@ -147,11 +147,11 @@
   },
   {
    "n": 17,
-   "say": "Compare each angle with 90°.",
-   "ask": "Is 45° less than 90° or greater than 90°?",
+   "say": "Think about what part of a full turn 3 to 9 is.",
+   "ask": "How many degrees does the hand turn?",
    "look_for": {
-    "right": "acute, right, obtuse, obtuse",
-    "mistake": "Calls 179° acute: does not compare with 90°."
+    "right": "180°",
+    "mistake": "Writes 30: counts minutes."
    }
   },
   {
@@ -168,7 +168,7 @@
    "say": "Mark your own work with a colored pen.",
    "ask": "How many degrees is a quarter turn?",
    "look_for": {
-    "right": "1: 90°; 180° · 2: 270° · 3: acute, right, obtuse, obtuse · 4: From 12 to 3 · from 2 to 5 · from 10 to 1. It always moves past 3 numbers. Any start works.",
+    "right": "1: 90°; 180° · 2: 270° · 3: 180° · 4: From 12 to 3 · from 2 to 5 · from 10 to 1. It always moves past 3 numbers. Any start works.",
     "mistake": "Writes 25 and 50: uses 100 as the full turn."
    }
   },
@@ -192,11 +192,11 @@
   },
   {
    "n": 22,
-   "say": "Think about what part of a full turn 3 to 9 is.",
-   "ask": "How many degrees does the hand turn?",
+   "say": "Compare each angle with 90°.",
+   "ask": "Is 45° less than 90° or greater than 90°?",
    "look_for": {
-    "right": "180°",
-    "mistake": "Writes 30: counts minutes."
+    "right": "acute, right, obtuse, obtuse",
+    "mistake": "Calls 179° acute: does not compare with 90°."
    }
   },
   {

@@ -1,0 +1,262 @@
+{
+ "id": "G2_Read_write_numbers_to_1000",
+ "module": "g2_read_write_numbers_to_1000",
+ "gap": "The Exit did not ask students to write a numeral, and no I Do went from words to a numeral.",
+ "new": {
+  "ido-2": {
+   "item": "dict(OLD, prompt=\"1. Write the numeral for five hundred eight. 2. Write it in expanded form.\", svg=pv_table(\"five hundred\", \"\", \"eight\", cw=190, hh=60, fs=28), work=NUM + EXP2, a=\"508 · 500 + 8\")",
+   "g": {
+    "intro": "In this problem we read words and write the numeral.",
+    "teach": "Read the hundreds first. There are no tens, so 0 holds the tens place: 508.",
+    "how": [
+     "five hundred: 5 hundreds.",
+     "No tens word: write 0.",
+     "eight: 8 ones. Write 508.",
+     "Expanded form: 500 + 8."
+    ],
+    "say": "5 hundreds, *0 tens*, / 8 ones. | five hundred eight / is [508]. / 508 = [500 + 8].",
+    "tier": "Prerequisite first: write the numeral for five hundred. Then add 8 ones.",
+    "watch": "Writing 58 or 5008. Response: “A hundreds number has 3 places. How many tens?”",
+    "concrete": [
+     "Build five hundred eight: 5 flats and 8 cubes.",
+     "Look at the tens place: no rods. Write 0.",
+     "Read the digits: 508."
+    ],
+    "visual": [
+     "Draw a chart: H, T, O.",
+     "Write 5, 0, 8.",
+     "Under it write 500 + 8."
+    ],
+    "words": "No tens word? Write 0 in the tens place.",
+    "best": [
+     {
+      "k": "base10",
+      "a": 508,
+      "op": "show"
+     },
+     {
+      "k": "pvchart",
+      "digits": 508,
+      "show": "hidden"
+     },
+     {
+      "k": "arrowcards",
+      "n": 508,
+      "split": true
+     }
+    ]
+   },
+   "g3": {
+    "say": "I read the words. I write 1 digit for each place.",
+    "ask": "How many tens are in five hundred eight?",
+    "right": "508; 500 + 8",
+    "mistake": "Writes 58: leaves out the 0 for the tens."
+   },
+   "steps": {
+    "goal": "We find: the numeral, then the expanded form.",
+    "steps": [
+     "five hundred: write 5 in the hundreds place.",
+     "There is no word for tens. Write 0.",
+     "eight: write 8 in the ones place.",
+     "So the numeral is 508. 508 = 500 + 8."
+    ],
+    "why": "0 holds the tens place, so 5 stays in the hundreds place.",
+    "say": [
+     "5 hundreds.",
+     "0 tens.",
+     "8 ones: 508."
+    ],
+    "answer": "508. 500 + 8.",
+    "keep": [
+     {
+      "k": "own",
+      "marks": [
+       [
+        "ring",
+        6,
+        6,
+        186,
+        96,
+        "r"
+       ]
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "ring",
+        196,
+        6,
+        186,
+        96,
+        "r"
+       ],
+       [
+        "t",
+        289,
+        74,
+        "0",
+        "r",
+        28
+       ]
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "ring",
+        386,
+        6,
+        186,
+        96,
+        "r"
+       ],
+       [
+        "t",
+        289,
+        74,
+        "0",
+        "r",
+        28
+       ]
+      ]
+     },
+     [
+      {
+       "k": "pv",
+       "cols": "H T O",
+       "rows": [
+        "508"
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "508 = 500 + 8"
+       ]
+      }
+     ]
+    ],
+    "pic": {
+     "first": true,
+     "see": []
+    }
+   }
+  },
+  "exit-0": {
+   "item": "dict(wide=True, prompt=\"Write the numeral for six hundred nine.\", svg=\"\", work=NUM, a=\"609\")",
+   "g": {
+    "intro": "In this problem we read words and write the numeral.",
+    "teach": "6 hundreds, 0 tens, 9 ones: 609. The 0 holds the tens place.",
+    "how": [
+     "six hundred: 6.",
+     "No tens: 0.",
+     "nine: 9."
+    ],
+    "say": "6 hundreds, *0 tens*, / 9 ones. | six hundred nine / is [609].",
+    "tier": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+    "watch": "Writing 69 or 6009. Note it: check the 3 places.",
+    "concrete": [
+     "Build it: 6 flats and 9 cubes.",
+     "Look for rods: none.",
+     "Write a digit for each place."
+    ],
+    "visual": [
+     "Draw a chart: H, T, O.",
+     "Write 1 digit in each place."
+    ],
+    "words": "3 places. No tens: write 0.",
+    "best": [
+     {
+      "k": "base10",
+      "a": 609,
+      "op": "show"
+     },
+     {
+      "k": "pvchart",
+      "digits": 609,
+      "show": "hidden"
+     },
+     {
+      "k": "arrowcards",
+      "n": 609,
+      "split": true
+     }
+    ]
+   },
+   "g3": {
+    "say": "Work alone, then check how you feel.",
+    "ask": "How many tens are in six hundred nine?",
+    "right": "1: 609 · 2: 300 + 50 + 9; three hundred fifty-nine",
+    "mistake": "1: writes 69: leaves out the 0 for the tens."
+   },
+   "steps": {
+    "goal": "We find: the numeral for six hundred nine.",
+    "steps": [
+     "six hundred: write 6 in the hundreds place.",
+     "There is no word for tens. Write 0.",
+     "nine: write 9 in the ones place.",
+     "So six hundred nine is 609."
+    ],
+    "why": "0 holds the tens place, so 6 stays in the hundreds place.",
+    "say": [
+     "6 hundreds.",
+     "0 tens.",
+     "9 ones: 609."
+    ],
+    "answer": "609.",
+    "keep": [
+     {
+      "k": "pv",
+      "cols": "H T O",
+      "rows": [
+       "6  "
+      ]
+     },
+     {
+      "k": "pv",
+      "cols": "H T O",
+      "rows": [
+       "60 "
+      ]
+     },
+     {
+      "k": "pv",
+      "cols": "H T O",
+      "rows": [
+       "609"
+      ]
+     },
+     [
+      {
+       "k": "pv",
+       "cols": "H T O",
+       "rows": [
+        "609"
+       ]
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "b10",
+         6,
+         0,
+         9
+        ]
+       ]
+      }
+     ]
+    ],
+    "pic": {
+     "first": true,
+     "see": []
+    }
+   },
+   "line": "Writes a numeral from words, with 0 tens: 609.",
+   "materials": "6 flats, 9 cubes"
+  }
+ }
+}

@@ -28,6 +28,9 @@
   "442995d191": "Act it out: turn a real box on the desk. Ask, did any edge change?",
   "2e530c6d24": "Give the first step: top 4 edges and bottom 4 edges are marked. Student counts the 4 between.",
   "fe7edc8fb1": "Show 2 answers: 1 that works and 1 that does not. Ask, which one works? Then find 1 more.",
-  "da00cfe177": "Give the first number. The student finds the rest, then tries a different first number."
+  "da00cfe177": "Give the first number. The student finds the rest, then tries a different first number.",
+  "c6932f5964": "Fewer: count only the faces first. Put a sticker on each face of a real box.",
+  "f1986ff160": "Smaller: count the triangles only: 4. Then turn the pyramid over and add the square.",
+  "ffc0e74989": "Exit: no change to the task. Read it aloud; answer by pointing or saying."
  }
 }

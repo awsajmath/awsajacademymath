@@ -166,10 +166,10 @@
   {
    "n": 19,
    "say": "Work alone, then check how you feel.",
-   "ask": "How long is the purple line?",
+   "ask": "Where does the line end? How far past 1 m is the plant?",
    "look_for": {
-    "right": "9 cm",
-    "mistake": "Writes 12: reads the end of the ruler, not the end of the line."
+    "right": "A: 4 cm · B: 1 m and 70 cm",
+    "mistake": "Writes 1 m and 7 cm: counts the marks but forgets each is 10 cm."
    }
   },
   {

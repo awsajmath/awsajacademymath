@@ -21,23 +21,24 @@
   {
    "id": "G1_Recognise_equal_groups-exit-1",
    "n": 1,
-   "prompt": "Draw 3 equal groups of 2. Complete the sentences.",
+   "prompt": "Which groups are equal? Circle A or B. Then complete.",
    "kind": "text",
-   "answer_line": "___ equal groups of ___\n___ altogether",
-   "read_aloud": "Say: \"Draw 3 equal groups of 2. Complete the sentences.\"",
+   "answer_line": "A B\n⟦3⟧ equal groups of ⟦4⟧\n⟦12⟧ altogether",
+   "read_aloud": "Say: \"Which groups are equal? Circle A or B. Then complete.\" Point to the picture.",
    "ccss": "3.OA.A.1",
    "source_lesson": {
     "title": "Recognize equal groups",
     "url": "lessons/g1-recognise-equal-groups/",
     "problem": "Exit 1"
    },
-   "answer": "3 circles with 2 in each · 3 · 2 · 6",
-   "answer_full": "3 circles with 2 in each · 3 · 2 · 6",
-   "work": "<div class=\"drawbox\"></div><p class=\"frame\"><span class=\"box\"></span> equal groups of <span class=\"box\"></span></p><p class=\"frame\"><span class=\"box\"></span> altogether</p>",
+   "answer": "B · 3 equal groups of 4 · 12 altogether",
+   "answer_full": "B · 3 equal groups of 4 · 12 altogether",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 495.19999999999993 115.19999999999999\" width=\"495.19999999999993\" height=\"115.19999999999999\"><rect x=\"2\" y=\"2\" width=\"221.59999999999997\" height=\"111.19999999999999\" rx=\"10\" fill=\"none\" stroke=\"#999\" stroke-width=\"1.6\"/><text x=\"112.79999999999998\" y=\"30\" font-family=\"Andika, sans-serif\" font-size=\"26\" font-weight=\"700\" text-anchor=\"middle\">A</text><circle cx=\"37.599999999999994\" cy=\"71.6\" r=\"33.599999999999994\" fill=\"#fff8e1\" stroke=\"#222\" stroke-width=\"2.2\"/><circle cx=\"24.831999999999997\" cy=\"58.831999999999994\" r=\"12\" fill=\"#1f5fbf\" stroke=\"#222\" stroke-width=\"1.3\"/><circle cx=\"50.36799999999999\" cy=\"58.831999999999994\" r=\"12\" fill=\"#1f5fbf\" stroke=\"#222\" stroke-width=\"1.3\"/><circle cx=\"24.831999999999997\" cy=\"84.368\" r=\"12\" fill=\"#1f5fbf\" stroke=\"#222\" stroke-width=\"1.3\"/><circle cx=\"50.36799999999999\" cy=\"84.368\" r=\"12\" fill=\"#1f5fbf\" stroke=\"#222\" stroke-width=\"1.3\"/><circle cx=\"112.79999999999998\" cy=\"71.6\" r=\"33.599999999999994\" fill=\"#fff8e1\" stroke=\"#222\" stroke-width=\"2.2\"/><circle cx=\"100.03199999999998\" cy=\"58.831999999999994\" r=\"12\" fill=\"#1f5fbf\" stroke=\"#222\" stroke-width=\"1.3\"/><circle cx=\"125.56799999999998\" cy=\"58.831999999999994\" r=\"12\" fill=\"#1f5fbf\" stroke=\"#222\" stroke-width=\"1.3\"/><circle cx=\"100.03199999999998\" cy=\"84.368\" r=\"12\" fill=\"#1f5fbf\" stroke=\"#222\" stroke-width=\"1.3\"/><circle cx=\"125.56799999999998\" cy=\"84.368\" r=\"12\" fill=\"#1f5fbf\" stroke=\"#222\" stroke-width=\"1.3\"/><circle cx=\"187.99999999999997\" cy=\"71.6\" r=\"33.599999999999994\" fill=\"#fff8e1\" stroke=\"#222\" stroke-width=\"2.2\"/><circle cx=\"173.88799999999998\" cy=\"82.352\" r=\"12\" fill=\"#1f5fbf\" stroke=\"#222\" stroke-width=\"1.3\"/><circle cx=\"187.99999999999997\" cy=\"58.16\" r=\"12\" fill=\"#1f5fbf\" stroke=\"#222\" stroke-width=\"1.3\"/><circle cx=\"202.11199999999997\" cy=\"82.352\" r=\"12\" fill=\"#1f5fbf\" stroke=\"#222\" stroke-width=\"1.3\"/><rect x=\"269.59999999999997\" y=\"2\" width=\"221.59999999999997\" height=\"111.19999999999999\" rx=\"10\" fill=\"none\" stroke=\"#999\" stroke-width=\"1.6\"/><text x=\"380.4\" y=\"30\" font-family=\"Andika, sans-serif\" font-size=\"26\" font-weight=\"700\" text-anchor=\"middle\">B</text><circle cx=\"305.19999999999993\" cy=\"71.6\" r=\"33.599999999999994\" fill=\"#fff8e1\" stroke=\"#222\" stroke-width=\"2.2\"/><circle cx=\"292.43199999999996\" cy=\"58.831999999999994\" r=\"12\" fill=\"#1f5fbf\" stroke=\"#222\" stroke-width=\"1.3\"/><circle cx=\"317.96799999999996\" cy=\"58.831999999999994\" r=\"12\" fill=\"#1f5fbf\" stroke=\"#222\" stroke-width=\"1.3\"/><circle cx=\"292.43199999999996\" cy=\"84.368\" r=\"12\" fill=\"#1f5fbf\" stroke=\"#222\" stroke-width=\"1.3\"/><circle cx=\"317.96799999999996\" cy=\"84.368\" r=\"12\" fill=\"#1f5fbf\" stroke=\"#222\" stroke-width=\"1.3\"/><circle cx=\"380.4\" cy=\"71.6\" r=\"33.599999999999994\" fill=\"#fff8e1\" stroke=\"#222\" stroke-width=\"2.2\"/><circle cx=\"367.63199999999995\" cy=\"58.831999999999994\" r=\"12\" fill=\"#1f5fbf\" stroke=\"#222\" stroke-width=\"1.3\"/><circle cx=\"393.16799999999995\" cy=\"58.831999999999994\" r=\"12\" fill=\"#1f5fbf\" stroke=\"#222\" stroke-width=\"1.3\"/><circle cx=\"367.63199999999995\" cy=\"84.368\" r=\"12\" fill=\"#1f5fbf\" stroke=\"#222\" stroke-width=\"1.3\"/><circle cx=\"393.16799999999995\" cy=\"84.368\" r=\"12\" fill=\"#1f5fbf\" stroke=\"#222\" stroke-width=\"1.3\"/><circle cx=\"455.5999999999999\" cy=\"71.6\" r=\"33.599999999999994\" fill=\"#fff8e1\" stroke=\"#222\" stroke-width=\"2.2\"/><circle cx=\"442.83199999999994\" cy=\"58.831999999999994\" r=\"12\" fill=\"#1f5fbf\" stroke=\"#222\" stroke-width=\"1.3\"/><circle cx=\"468.36799999999994\" cy=\"58.831999999999994\" r=\"12\" fill=\"#1f5fbf\" stroke=\"#222\" stroke-width=\"1.3\"/><circle cx=\"442.83199999999994\" cy=\"84.368\" r=\"12\" fill=\"#1f5fbf\" stroke=\"#222\" stroke-width=\"1.3\"/><circle cx=\"468.36799999999994\" cy=\"84.368\" r=\"12\" fill=\"#1f5fbf\" stroke=\"#222\" stroke-width=\"1.3\"/></svg>",
+   "work": "<p class=\"choices\"><span class=\"ch\">A</span><span class=\"ch\">B</span></p><p class=\"frame\"><span class=\"box\" data-an=\"3\"></span> equal groups of <span class=\"box\" data-an=\"4\"></span></p><p class=\"frame\"><span class=\"box\" data-an=\"12\"></span> altogether</p>",
    "teacher": {
-    "introduce": "In this problem we draw and describe 3 equal groups of 2.",
-    "ell": "Read aloud.",
-    "tier2": "Read aloud; allow counters."
+    "introduce": "In this problem we find the equal groups. Then we tell about them.",
+    "ell": "Students say: “I count *each group*. | [B] is equal. / 3 equal groups of [4]. / [12] altogether.”",
+    "tier2": "Cover B. Count each group in A. Then cover A."
    }
   },
   {

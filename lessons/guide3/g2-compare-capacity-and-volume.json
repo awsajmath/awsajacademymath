@@ -174,11 +174,11 @@
   },
   {
    "n": 20,
-   "say": "Work alone, then check how you feel.",
-   "ask": "Which is more, half a liter or 400 mL?",
+   "say": "Show me what you learned today on your own.",
+   "ask": "What is the volume? How many mL are in 2 L?",
    "look_for": {
-    "right": "1: 5 L > 200 mL · 2: half a liter, because half a liter is 500 mL",
-    "mistake": "2: says 400 mL: thinks half a liter is a small amount, not 500 mL."
+    "right": "1: 800 mL; volume < 2 L · 2: half a liter, because half a liter is 500 mL",
+    "mistake": "1: writes > because 800 is bigger than 2. 2: says 400 mL."
    }
   },
   {

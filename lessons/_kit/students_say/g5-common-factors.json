@@ -33,6 +33,8 @@
   "2d640febf0": "A *common factor* / is a factor / of both numbers. | [6] is a factor of 60, / not of 20. / I circle [c].",
   "0c5a5de1f6": "2 is a *factor* / of every even number. / 8 = 2 × 4 and 10 = 2 × 5. | 2 is always / a common factor: [yes].",
   "6fc945da2a": "6 must divide both numbers / with none left. | [12] and [18]",
-  "836c086ffc": "My number has the *factor* 4, / but not 3. | [8], [16] and [20]"
+  "836c086ffc": "My number has the *factor* 4, / but not 3. | [8], [16] and [20]",
+  "3fdc5d7906": "*Factors* come in pairs. / [1 × 28], [2 × 14], [4 × 7]. | The factors of 28 are / [1, 2, 4], [7, 14] and [28].",
+  "36c30e237b": "A *common factor* is a factor / of both numbers. | The common factors of 28 and 42 / are [1, 2, 7] and [14]."
  }
 }

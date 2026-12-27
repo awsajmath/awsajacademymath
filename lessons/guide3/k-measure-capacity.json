@@ -157,10 +157,10 @@
   {
    "n": 18,
    "say": "Show me what you learned today.",
-   "ask": "How many cups fill 2 glasses?",
+   "ask": "How many cups fill the pot?",
    "look_for": {
-    "right": "4",
-    "mistake": "Writes 2: counts only 1 glass."
+    "right": "8",
+    "mistake": "Writes 9: counts the pot too."
    }
   },
   {

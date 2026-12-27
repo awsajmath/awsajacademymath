@@ -120,11 +120,11 @@
   },
   {
    "n": 14,
-   "say": "Let's divide, then think about the students left over.",
-   "ask": "How many vans are needed?",
+   "say": "Work with a partner. Divide, then say what each number means.",
+   "ask": "What does the remainder 2 mean here?",
    "look_for": {
-    "right": "254 ÷ 8 = 31 r 6, so 32 vans",
-    "mistake": "Writes 31: forgets the 6 students left."
+    "right": "318 full boxes, 2 dates left",
+    "mistake": "Writes 38 r 2: leaves out the 1 in the tens."
    }
   },
   {

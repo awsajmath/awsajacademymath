@@ -37,6 +37,7 @@
   "4f3e0c0cfe": "Each ticket is QR 3. / I *multiply*, then add / the QR 2 delivery. | 4 × 3 = [12]. / [12] + 2 = [14]. / Ali pays QR [14].",
   "7493a647e8": "To find the *input*, / I *undo the last box* first. | 51 + 4 = [55]. / [55] ÷ 5 = [11]. / The input is [11].",
   "647b656f78": "Do one times, then the other. / Together it is × 12. | × [2] then × [6]",
-  "de4f0188bd": "Multiply first. / Then add what is missing. | 4 → × [5] → + [2] → 22"
+  "de4f0188bd": "Multiply first. / Then add what is missing. | 4 → × [5] → + [2] → 22",
+  "af5566e4df": "For the *input*, / I *undo the last box* first. | 3 × 5 = [15], 15 + 4 = [19]. / 31 − 3 = [28]. / 28 ÷ 4 = [7]."
  }
 }

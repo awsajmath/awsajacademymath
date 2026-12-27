@@ -1,0 +1,292 @@
+{
+ "id": "G3_Count_beyond_1",
+ "module": "g3_count_beyond_1",
+ "gap": "Counting back is half of the goal. No I Do shows it and the Exit does not ask it.",
+ "swap": [
+  [
+   "youdo-3",
+   "youdo-5"
+  ]
+ ],
+ "new": {
+  "ido-2": {
+   "item": "dict(OLD, prompt=\"Count back in 2/6. Write the next 2 numbers.\", svg=track([\"3\", M(2, 4, 6), M(2, 2, 6), None, None], fs=24, ch=84, minw=96), work=\"\", a=\"2, 1 4/6\", notes=\"THINK ALOUD: Each jump back is 2 sixths. 2 and 2 sixths, take 2 sixths: 2. Then I break 1 whole into 6 sixths. 6 sixths take 2 sixths is 4 sixths: 1 and 4 sixths.\")",
+   "g": {
+    "intro": "In this problem we count back in 2 sixths.",
+    "teach": "Each jump back takes 2 sixths. 1 whole is 6 sixths, so 2 sixths before 2 is 1 and 4 sixths.",
+    "how": [
+     "The jump is 2 sixths back.",
+     "2 and 2 sixths take away 2 sixths is 2.",
+     "2 is 1 and 6 sixths. Take 2 sixths: 1 and 4 sixths."
+    ],
+    "say": "Each jump *back* / is 2 sixths. | 2 and 2 sixths, then [2], / then [1 and 4 sixths].",
+    "tier": "Smaller: count back in sixths from 2 first: 2, 1 and 5 sixths, 1 and 4 sixths.",
+    "watch": "Writing 2 and 4 sixths after 2 (counts on). Response: “Are we going back? The number gets smaller.”",
+    "concrete": [
+     "Lay 3 strips cut into sixths end to end.",
+     "Put a counter on 2 and 2 sixths.",
+     "Jump back 2 sixths, 2 times. Say each number."
+    ],
+    "visual": [
+     "Draw a line from 1 to 3 in sixths.",
+     "Mark 3, 2 and 4 sixths, 2 and 2 sixths.",
+     "Draw 2 more jumps back. Write where they land."
+    ],
+    "words": "Back means smaller. What is 2 sixths before 2?",
+    "best": [
+     {
+      "k": "numberline",
+      "from": 1,
+      "to": 3,
+      "den": 6
+     },
+     {
+      "k": "countingstick",
+      "step": "2/6",
+      "from": 1,
+      "ask": [
+       2,
+       3
+      ],
+      "answer": "2"
+     },
+     {
+      "k": "fractionbar",
+      "den": 6,
+      "shaded": 14,
+      "bars": 3
+     }
+    ]
+   },
+   "g3": {
+    "say": "I count back. Each jump takes 2 sixths away, so the numbers get smaller.",
+    "ask": "What is 2 sixths before 2?",
+    "right": "2, then 1 and 4 sixths",
+    "mistake": "Writes 2 and 4 sixths: counts on, not back."
+   },
+   "steps": {
+    "goal": "We find: the next 2 numbers, counting back in 2/6.",
+    "steps": [
+     "Draw a number line from 1 to 3 in sixths. Mark the numbers you know.",
+     "Each jump back is 2/6. 6 sixths make 1 whole.",
+     "Start at 2 2/6. Jump back 2/6, two times.",
+     "So 2, then 1 4/6. The next 2 numbers are 2 and 1 4/6."
+    ],
+    "why": "2 is the same as 1 and 6 sixths. Take away 2 sixths and 1 and 4 sixths are left.",
+    "say": [
+     "Back means smaller.",
+     "Each jump back is 2 sixths.",
+     "2, then 1 and 4 sixths."
+    ],
+    "answer": "The next 2 numbers are 2 and 1 4/6."
+   },
+   "materials": "3 paper strips cut into sixths, counters",
+   "show": {
+    "v": [
+     "",
+     ""
+    ],
+    "at": {
+     "3": "2",
+     "4": "1 4/6"
+    }
+   }
+  },
+  "exit-1": {
+   "item": "dict(wide=True, prompt=\"Count back in 3/7. Write the next 2 numbers.\", svg=track([M(1, 6, 7), M(1, 3, 7), None, None], fs=24, ch=84, minw=96), work=\"\", a=\"1, 4/7\")",
+   "g": {
+    "intro": "In this problem we count back in 3 sevenths.",
+    "teach": "1 and 3 sevenths take away 3 sevenths is 1. 1 is 7 sevenths, take 3 sevenths: 4 sevenths.",
+    "how": [
+     "The jump is 3 sevenths back.",
+     "1 and 3 sevenths take away 3 sevenths is 1.",
+     "1 is 7 sevenths. Take 3 sevenths: 4 sevenths."
+    ],
+    "say": "Each jump *back* / is 3 sevenths. | 1 and 3 sevenths, / then [1], / then [4 sevenths].",
+    "tier": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+    "watch": "Writing 1 and 4 sevenths after 1. Note it for tomorrow.",
+    "concrete": [
+     "Lay 2 strips cut into sevenths end to end.",
+     "Put a counter on 1 and 3 sevenths.",
+     "Jump back 3 sevenths, 2 times."
+    ],
+    "visual": [
+     "Draw a line from 0 to 2 in sevenths.",
+     "Mark 1 and 6 sevenths and 1 and 3 sevenths.",
+     "Draw 2 more jumps back."
+    ],
+    "words": "Back means smaller. What is 3 sevenths before 1?",
+    "best": [
+     {
+      "k": "numberline",
+      "from": 0,
+      "to": 2,
+      "den": 7
+     },
+     {
+      "k": "fractionbar",
+      "den": 7,
+      "shaded": 10,
+      "bars": 2
+     },
+     {
+      "k": "mixedfrac",
+      "whole": 1,
+      "num": 3,
+      "den": 7,
+      "show": "both"
+     }
+    ]
+   },
+   "g3": {
+    "say": "Do the exit ticket on your own.",
+    "ask": "Do the numbers get bigger or smaller when we count back?",
+    "right": "1: 1 and 1 eighth, 1 and 2 eighths, 1 and 3 eighths · 2: 1, 4 sevenths",
+    "mistake": "Writes 1 and 4 sevenths after 1: does not go below 1."
+   },
+   "steps": {
+    "goal": "We find: the next 2 numbers, counting back in 3/7.",
+    "steps": [
+     "Draw a number line from 0 to 2 in sevenths. Mark the numbers you know.",
+     "Each jump back is 3/7. 7 sevenths make 1 whole.",
+     "Start at 1 3/7. Jump back 3/7, two times.",
+     "So 1, then 4/7. The next 2 numbers are 1 and 4/7."
+    ],
+    "why": "1 is 7 sevenths. Take away 3 sevenths and 4 sevenths are left.",
+    "say": [
+     "Back means smaller.",
+     "Each jump back is 3 sevenths.",
+     "1, then 4 sevenths."
+    ],
+    "answer": "The next 2 numbers are 1 and 4/7.",
+    "pic": {
+     "first": true,
+     "see": []
+    },
+    "keep": [
+     {
+      "k": "line",
+      "lo": 0,
+      "hi": 2,
+      "step": 0.14285714285714285,
+      "fmt": "f7",
+      "lab": [
+       0,
+       1.4285714285714286,
+       1.8571428571428572,
+       2
+      ]
+     },
+     {
+      "k": "line",
+      "lo": 0,
+      "hi": 2,
+      "step": 0.14285714285714285,
+      "fmt": "f7",
+      "lab": [
+       0,
+       1.4285714285714286,
+       1.8571428571428572,
+       2
+      ],
+      "jumps": [
+       [
+        1.8571428571428572,
+        1.4285714285714286,
+        "−3/7"
+       ]
+      ]
+     },
+     {
+      "k": "line",
+      "lo": 0,
+      "hi": 2,
+      "step": 0.14285714285714285,
+      "fmt": "f7",
+      "lab": [
+       0,
+       1.4285714285714286,
+       1.8571428571428572,
+       2
+      ],
+      "jumps": [
+       [
+        1.8571428571428572,
+        1.4285714285714286,
+        "−3/7"
+       ],
+       [
+        1.4285714285714286,
+        1,
+        "−3/7"
+       ],
+       [
+        1,
+        0.5714285714285714,
+        "−3/7"
+       ]
+      ],
+      "ask": [
+       1,
+       0.5714285714285714
+      ]
+     },
+     {
+      "k": "line",
+      "lo": 0,
+      "hi": 2,
+      "step": 0.14285714285714285,
+      "fmt": "f7",
+      "lab": [
+       0,
+       0.5714285714285714,
+       1,
+       1.4285714285714286,
+       1.8571428571428572,
+       2
+      ],
+      "jumps": [
+       [
+        1.8571428571428572,
+        1.4285714285714286,
+        "−3/7"
+       ],
+       [
+        1.4285714285714286,
+        1,
+        "−3/7"
+       ],
+       [
+        1,
+        0.5714285714285714,
+        "−3/7"
+       ]
+      ],
+      "ring": [
+       1,
+       0.5714285714285714
+      ]
+     }
+    ]
+   },
+   "line": "Counts back past 1 whole.",
+   "materials": "2 paper strips cut into sevenths, counters",
+   "show": {
+    "v": [
+     "",
+     "",
+     "",
+     "",
+     ""
+    ],
+    "at": {
+     "3": "1 1/8",
+     "4": "1 2/8",
+     "5": "1 3/8",
+     "8": "1",
+     "9": "4/7"
+    }
+   }
+  }
+ }
+}

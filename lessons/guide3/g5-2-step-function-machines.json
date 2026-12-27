@@ -157,10 +157,10 @@
   {
    "n": 18,
    "say": "Do the exit ticket on your own, then check how you feel.",
-   "ask": "What is 3 × 5 + 4?",
+   "ask": "What do we undo first in machine B?",
    "look_for": {
-    "right": "3 × 5 = 15, 15 + 4 = 19",
-    "mistake": "Doing 5 + 4 first and getting 27."
+    "right": "A: 19 · B: 7",
+    "mistake": "Writes 28 for B: undoes + 3 and stops."
    }
   },
   {

@@ -21,23 +21,23 @@
   {
    "id": "G5_Multiplication_as_scaling-exit-1",
    "n": 1,
-   "prompt": "Compare. Do not multiply. Circle >, < or =.",
+   "prompt": "Do not multiply. Write <, > or =.",
    "kind": "text",
-   "answer_line": "3/5 × 40 ○ 40\n< > =",
-   "read_aloud": "Say: \"Compare. Do not multiply. Circle >, < or =.\"",
+   "answer_line": "7/5 × 40 ___ 40\n3/5 × 40 ___ 40",
+   "read_aloud": "Say: \"Do not multiply. Write <, > or =.\"",
    "ccss": "5.NF.B.5, 5.NF.B.5.A, 5.NF.B.5.B",
    "source_lesson": {
     "title": "Multiplication as scaling",
     "url": "lessons/g5-multiplication-as-scaling/",
     "problem": "Exit 1"
    },
-   "answer": "< (3/5 is less than 1)",
-   "answer_full": "< (3/5 is less than 1)",
-   "work": "<p class=\"big\">3/5 × 40 ○ 40</p><p class=\"choices\"><span class=\"ch\">&lt;</span><span class=\"ch\">&gt;</span><span class=\"ch\">=</span></p>",
+   "answer": "> (7/5 is greater than 1); < (3/5 is less than 1)",
+   "answer_full": "> (7/5 is greater than 1); < (3/5 is less than 1)",
+   "work": "<p class=\"big\">7/5 × 40 <span class=\"box sm\" data-an=\"&gt;\"></span> 40</p><p class=\"big\">3/5 × 40 <span class=\"box sm\" data-an=\"&lt;\"></span> 40</p>",
    "teacher": {
-    "introduce": "We compare 3/5 × 40 with 40.",
-    "ell": "Remind once: look at the fraction.",
-    "tier2": "Allow a fraction bar."
+    "introduce": "We compare 2 products with 40. We do not multiply.",
+    "ell": "Students say: “I compare the factor / with *1*. | 7 fifths is [greater than 1]. / 7 fifths × 40 [>] 40. | 3 fifths is [less than 1]. / 3 fifths × 40 [<] 40.”",
+    "tier2": "Point to 1 on a number line. Is 7/5 before 1 or after 1?"
    }
   },
   {

@@ -180,20 +180,23 @@
   "keep": [2, 3, {"k": "gk", "p": [["nl", 10, 20, 1, {"j": [[17, 14, "−3", 0]], "m": {"17": "r", "14": "b"}}], ["eq", "17 − 3 = {b:14} °C", 36]]}]
  },
  "wedo-3": {
-  "goal": "We find: the temperature after 12 °C gets 5 °C warmer.",
+  "goal": "We find: what 1 mark is worth, then the temperature.",
   "steps": [
-   "Warmer means the number goes up.",
-   "Start at 12. Count on 5: 13, 14, 15, 16, 17.",
-   "So 12 + 5 = 17. It is 17 °C."
+   "Look from 0 to 10. There are 5 jumps.",
+   "2, 4, 6, 8, 10. Each jump is 2. 1 mark = 2.",
+   "The red line stops 1 mark after 20.",
+   "So 20 + 2 = 22. It is 22 °C."
   ],
-  "why": "Up the thermometer is warmer.",
+  "why": "5 equal jumps make 10, so each jump is 2.",
   "say": [
-   "Warmer goes up.",
-   "12 + 5 = 17.",
-   "It is 17 °C."
+   "1 mark is 2.",
+   "I start at 20.",
+   "1 mark more is 22.",
+   "It is 22 °C."
   ],
-  "answer": "The new temperature is 17 °C.",
-  "keep": [0, 2, {"k": "gk", "p": [["nl", 10, 20, 1, {"l": 1, "j": [[12, 17, "+5", 0]], "m": {"12": "r", "17": "b"}}], ["eq", "12 + 5 = {b:17} °C", 40]]}]
+  "answer": "1 mark = 2. It is 22 °C.",
+  "keep": [{"k": "gk", "p": [["nl", 0, 30, 2, {"l": [0, 10, 20, 30], "j": [[0, 2, "1"], [2, 4, "2"], [4, 6, "3"], [6, 8, "4"], [8, 10, "5"]], "m": {}}]]}, {"k": "gk", "p": [["nl", 0, 30, 2, {"l": [0, 10, 20, 30], "j": [[0, 2, "+2"], [2, 4, "+2"], [4, 6, "+2"], [6, 8, "+2"], [8, 10, "+2"]], "m": {}}]]}, {"k": "gk", "p": [["nl", 0, 30, 2, {"l": [0, 10, 20, 30], "j": [[20, 22, "+2"]], "m": {"20": "r", "22": "?"}}]]}, [{"k": "gk", "p": [["nl", 0, 30, 2, {"l": [0, 10, 20, 30], "j": [[20, 22, "+2", 0]], "m": {"20": "r"}}]]}, {"k": "gk", "p": [["eq", "20 + 2 = {b:22} °C", 40]]}]],
+  "pic": {"first": true, "see": []}
  },
  "youdo-0": {
   "asks": {"n": 4, "2": "Start at 5. Where do we land after 4 marks?"},

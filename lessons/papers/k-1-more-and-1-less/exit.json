@@ -21,26 +21,24 @@
   {
    "id": "K_1_more_and_1_less-exit-1",
    "n": 1,
-   "prompt": "Use the track. Fill in the boxes.",
+   "prompt": "Use the track.",
    "kind": "text",
-   "answer_line": "1 more than 17 is ___ .\n1 less than 20 is ___ .",
-   "read_aloud": "Say: \"Use the track. Fill in the boxes.\" Point to the picture.",
+   "answer_line": "1 more than 19 is ⟦20⟧.\n1 less than 16 is ⟦15⟧.",
+   "read_aloud": "Say: \"Use the track.\" Point to the picture.",
    "ccss": "K.CC.B.4",
    "source_lesson": {
     "title": "1 more and 1 less",
     "url": "lessons/k-1-more-and-1-less/",
     "problem": "Exit 1"
    },
-   "answer": "18 and 19",
-   "answer_full": "18 and 19",
+   "answer": "20 and 15",
+   "answer_full": "20 and 15",
    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 414 66\" width=\"414\" height=\"66\"><rect x=\"4\" y=\"4\" width=\"58\" height=\"58\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.2\"/><text x=\"33.0\" y=\"42.72\" font-family=\"Andika, sans-serif\" font-size=\"27\" text-anchor=\"middle\">14</text><rect x=\"62\" y=\"4\" width=\"58\" height=\"58\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.2\"/><text x=\"91.0\" y=\"42.72\" font-family=\"Andika, sans-serif\" font-size=\"27\" text-anchor=\"middle\">15</text><rect x=\"120\" y=\"4\" width=\"58\" height=\"58\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.2\"/><text x=\"149.0\" y=\"42.72\" font-family=\"Andika, sans-serif\" font-size=\"27\" text-anchor=\"middle\">16</text><rect x=\"178\" y=\"4\" width=\"58\" height=\"58\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.2\"/><text x=\"207.0\" y=\"42.72\" font-family=\"Andika, sans-serif\" font-size=\"27\" text-anchor=\"middle\">17</text><rect x=\"236\" y=\"4\" width=\"58\" height=\"58\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.2\"/><text x=\"265.0\" y=\"42.72\" font-family=\"Andika, sans-serif\" font-size=\"27\" text-anchor=\"middle\">18</text><rect x=\"294\" y=\"4\" width=\"58\" height=\"58\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.2\"/><text x=\"323.0\" y=\"42.72\" font-family=\"Andika, sans-serif\" font-size=\"27\" text-anchor=\"middle\">19</text><rect x=\"352\" y=\"4\" width=\"58\" height=\"58\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.2\"/><text x=\"381.0\" y=\"42.72\" font-family=\"Andika, sans-serif\" font-size=\"27\" text-anchor=\"middle\">20</text></svg>",
-   "work": "<p class=\"frame\">1 more than 17 is <span class=\"box\"></span>.</p><p class=\"frame\">1 less than 20 is <span class=\"box\"></span>.</p>",
+   "work": "<p class=\"frame\">1 more than 19 is <span class=\"box\" data-an=\"20\"></span>.</p><p class=\"frame\">1 less than 16 is <span class=\"box\" data-an=\"15\"></span>.</p>",
    "teacher": {
-    "introduce": "In this problem we find 1 more and 1 less.",
-    "say": "“Read it yourself. Use the track.”",
-    "ell": "Read each line aloud. Point to “more” and “less”.",
-    "tier2": "The track is on the sheet. No other help: this is the check.",
-    "if_stuck": "Reteach the prerequisite: 1 more within 10. Put 6 counters on a ten frame, add 1, count on: 6, 7."
+    "introduce": "In this problem we find 1 more and 1 less on the track.",
+    "ell": "Students say: “*1 more* is after. / *1 less* is before. | 1 more than 19 is [20]. / 1 less than 16 is [15].”",
+    "tier2": "Exit: no change to the task. Read it aloud; answer by pointing or saying."
    }
   },
   {

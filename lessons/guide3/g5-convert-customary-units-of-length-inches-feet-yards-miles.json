@@ -9,7 +9,7 @@
   {"n": 6, "say": "Check your answers and check the ones you got right.", "ask": "What is 4 × 12?", "look_for": {"right": "5: 12 · 6: 3 · 7: 48", "mistake": "Writes 16 for 7: does 4 × 4 instead of 4 × 12."}},
   {"n": 7, "say": "Big to small, multiply; small to big, divide.", "ask": "How many feet are in 1 yard?", "look_for": {"right": "3 feet", "mistake": "Says 12 feet: mixes up the inches in a foot with the feet in a yard."}},
   {"n": 8, "say": "Each foot is 12 inches.", "ask": "What is 3 × 12?", "look_for": {"right": "36", "mistake": "Writes 15: adds 3 + 12 instead of multiplying."}},
-  {"n": 9, "say": "Each yard is 3 feet.", "ask": "What is 6 × 3?", "look_for": {"right": "18", "mistake": "Writes 2: divides 6 by 3 instead of multiplying."}},
+  {"n": 9, "say": "Feet are smaller than yards and miles. So I multiply.", "ask": "How many feet are in 1 mile?", "look_for": {"right": "18 feet; 15,840 feet", "mistake": "Writes 2 for 6 yards: divides by 3."}},
   {"n": 10, "say": "Inches to feet is small to big, so divide.", "ask": "What is 48 ÷ 12?", "look_for": {"right": "4 (48 ÷ 12 = 4)", "mistake": "Multiplying: 576."}},
   {"n": 11, "say": "Talk to your partner about who is right and why.", "ask": "What is 5 × 12?", "look_for": {"right": "Saad: 60", "mistake": "Fatima: adds 12 instead of multiplying."}},
   {"n": 12, "say": "Each yard is 3 feet.", "ask": "What is 4 × 3?", "look_for": {"right": "12", "mistake": "Writes 7: adds 4 + 3 instead of multiplying."}},

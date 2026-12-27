@@ -1,22 +1,21 @@
 {
  "exit-0": {
-  "asks": {"n": 5, "4": "What shape has 4 sides, all the same?"},
-  "goal": "We find: how many sides the shape has, and its name.",
+  "goal": "We find: how many sides, and we draw the shape.",
   "steps": [
-   "Each stick is 1 side. Do not count the balls.",
-   "Put a finger on one stick. Count each stick once.",
-   "1, 2, 3, 4. Write 4.",
-   "Check: the 4 sticks are all the same length.",
-   "So it has 4 sides. It is a square. Circle square."
+   "Each stick is 1 side. Count: 1, 2, 3, 4. Write 4.",
+   "Start at a dot. Draw a long side.",
+   "Go dot to dot: a short side, then a long side.",
+   "So close it with the last short side. It has 4 sides, no gaps."
   ],
-  "why": "It has 4 sides, all the same length, so it is a square, not a triangle.",
+  "why": "2 long sides and 2 short sides make a rectangle.",
   "say": [
-   "Each stick is 1 side.",
-   "4 sticks make a square."
+   "It has 4 sides.",
+   "I draw 4 sides.",
+   "No gaps."
   ],
-  "answer": "It has 4 sides. It is a square.",
-  "note": "Answer key is empty; used the guide's 'This shows 4, square'.",
-  "keep": [-1, -1, -1, -1, -1]
+  "answer": "4 sides. I draw a rectangle on the dots.",
+  "keep": [{"k": "own", "marks": [["t", 97, 18, "1", "b", 30], ["t", 202, 94, "2", "b", 30], ["t", 97, 172, "3", "b", 30], ["t", 44, 94, "4", "b", 30]]}, {"k": "own", "marks": [["line", 298, 54, 418, 54, "r"]]}, {"k": "own", "marks": [["path", "M298 54H418V134H298", "r"]]}, {"k": "own", "marks": [["path", "M298 54H418V134H298Z", "r"]]}],
+  "pic": {"first": true, "see": []}
  },
  "exit-1": {
   "asks": {"n": 6, "4": "How many sides are long? How many short?"},
@@ -56,22 +55,24 @@
   "answer": "It has 3 sides. It is a triangle."
  },
  "ido-1": {
-  "asks": {"n": 5, "1": "How many sides are missing?"},
-  "goal": "We find: the last side of the square.",
+  "asks": {"n": 5, "3": "Are the 4 sides the same length?"},
+  "goal": "We decide: how to draw a square on the dots.",
   "steps": [
-   "Count the sticks: 1, 2, 3.",
-   "A square has 4 sides. 1 side is missing.",
-   "Find the gap. Look for the dashed side.",
-   "Use a ruler. Draw along the dashed side, ball to ball.",
-   "So I drew the 4th side. The square is closed."
+   "Start at a dot. Use a ruler.",
+   "Draw a side 2 across.",
+   "Draw 2 down, then 2 back, then 2 up.",
+   "Check: the 4 sides are all the same length.",
+   "So my square has 4 straight sides, all the same length."
   ],
-  "why": "A square has 4 sides, and only 3 sides were there.",
+  "why": "Each side goes 2 dots across or 2 dots down, so all 4 sides are the same.",
   "say": [
-   "A square has 4 sides.",
-   "3 sides are there.",
-   "I draw 1 more side."
+   "A square has 4 sides",
+   "the same length.",
+   "2 across, 2 down,",
+   "2 back, 2 up."
   ],
-  "answer": "I draw the 4th side along the dashed line."
+  "answer": "I drew a square with 4 sides the same length.",
+  "note": "Key says 'for example 2 dots by 2 dots'; guide says 'go 2 across, 2 down'. Steps follow the guide; any square on the dots is right."
  },
  "pre-0": {
   "asks": {"n": 5, "2": "Which shape has 4 straight sides?"},
@@ -144,24 +145,22 @@
   "answer": "It has 4 sides. It is a rectangle."
  },
  "wedo-2": {
-  "asks": {"n": 5, "3": "Are the 4 sides the same length?"},
-  "goal": "We decide: how to draw a square on the dots.",
+  "asks": {"n": 5, "1": "How many sides are missing?"},
+  "goal": "We find: the last side of the square.",
   "steps": [
-   "Start at a dot. Use a ruler.",
-   "Draw a side 2 across.",
-   "Draw 2 down, then 2 back, then 2 up.",
-   "Check: the 4 sides are all the same length.",
-   "So my square has 4 straight sides, all the same length."
+   "Count the sticks: 1, 2, 3.",
+   "A square has 4 sides. 1 side is missing.",
+   "Find the gap. Look for the dashed side.",
+   "Use a ruler. Draw along the dashed side, ball to ball.",
+   "So I drew the 4th side. The square is closed."
   ],
-  "why": "Each side goes 2 dots across or 2 dots down, so all 4 sides are the same.",
+  "why": "A square has 4 sides, and only 3 sides were there.",
   "say": [
-   "A square has 4 sides",
-   "the same length.",
-   "2 across, 2 down,",
-   "2 back, 2 up."
+   "A square has 4 sides.",
+   "3 sides are there.",
+   "I draw 1 more side."
   ],
-  "answer": "I drew a square with 4 sides the same length.",
-  "note": "Key says 'for example 2 dots by 2 dots'; guide says 'go 2 across, 2 down'. Steps follow the guide; any square on the dots is right."
+  "answer": "I draw the 4th side along the dashed line."
  },
  "youdo-1": {
   "asks": {"n": 5, "1": "How many sides are missing?"},

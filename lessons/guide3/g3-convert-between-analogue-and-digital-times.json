@@ -75,11 +75,11 @@
   },
   {
    "n": 9,
-   "say": "It is evening, and the hour hand is just before 8.",
-   "ask": "Has the hour hand reached 8 yet?",
+   "say": "In this problem we read the time. Then we write a.m. or p.m.",
+   "ask": "Has the hour hand reached 8? Is evening a.m. or p.m.?",
    "look_for": {
     "right": "7:55 p.m.",
-    "mistake": "Writes 8:55: the hour hand is near 8, so reads the hour as 8."
+    "mistake": "Writes 8:55: the hour hand is close to 8, but it is still 7."
    }
   },
   {
@@ -192,11 +192,11 @@
   },
   {
    "n": 22,
-   "say": "In this problem we read an evening time.",
-   "ask": "Where does the minute hand point?",
+   "say": "Do the exit ticket on your own.",
+   "ask": "Which hour has the short hand passed? Is morning a.m. or p.m.?",
    "look_for": {
-    "right": "5:15 p.m.",
-    "mistake": "Writes 5:03: reads the 3 as 3 minutes."
+    "right": "9:35 a.m.",
+    "mistake": "Writes 9:07: reads the 7 as 7 minutes."
    }
   },
   {

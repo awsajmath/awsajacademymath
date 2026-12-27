@@ -1,0 +1,588 @@
+{
+ "id": "K_Find_a_quarter_of_a_quantity",
+ "module": "k_find_a_quarter_of_a_quantity",
+ "gap": "No I Do showed sharing onto 4 plates. The Exit was 16 again.",
+ "swap": [
+  [
+   "ido-1",
+   "wedo-1"
+  ]
+ ],
+ "new": {
+  "exit-0": {
+   "item": "dict(wide=True, prompt=\"Share 20 counters. Draw them on the plates.\", svg=nc(svg.stack(loose(20, s=30, per=10), plates4([0] * 4, empty=True), gap=16)), work=AN(fr(\"A fourth of 20 is {B}.\"), \"5\"), a=\"5 on each plate. A fourth of 20 is 5.\")",
+   "g": {
+    "intro": "In this problem we share 20 counters onto 4 plates.",
+    "teach": "20 shared into 4 equal groups: 5 in each. 1 group is a fourth.",
+    "how": [
+     "Draw 1 dot on each plate.",
+     "Go again until 20 are drawn.",
+     "Count 1 plate: 5."
+    ],
+    "say": "Share into / 4 *equal* groups. | 5 in each group. / A fourth of 20 / is [5].",
+    "tier": "Share 4 counters first: 1 on each plate.",
+    "watch": "Writing 4 (counts the plates). Response: “How many are on 1 plate?”",
+    "concrete": [
+     "Put 4 paper plates out. Count out 20 counters.",
+     "Give 1 to each plate, again and again.",
+     "Count 1 plate: 5."
+    ],
+    "visual": [
+     "Point to the 20 counters and the 4 plates.",
+     "Draw 1 dot on each plate, again and again.",
+     "Count the dots on 1 plate: 5."
+    ],
+    "words": "1 here, 1 here, 1 here, 1 here. Go again.",
+    "best": [
+     {
+      "k": "fractionofset",
+      "total": 20,
+      "num": 1,
+      "den": 4,
+      "answer": 5
+     },
+     {
+      "k": "equalgroups",
+      "groups": 4,
+      "each": 5,
+      "total": 20,
+      "item": "counters"
+     },
+     {
+      "k": "barmodel",
+      "mode": "share",
+      "total": 20,
+      "groups": 4,
+      "each": "?",
+      "answer": 5
+     }
+    ]
+   },
+   "g3": {
+    "say": "Show me what you learned today.",
+    "ask": "How many are on each plate? What is a fourth of 20?",
+    "right": "5 on each plate. A fourth of 20 is 5.",
+    "mistake": "Writes 10: shares into 2 groups, not 4."
+   },
+   "steps": {
+    "goal": "We find: a fourth of 20, shared into 4 equal groups.",
+    "steps": [
+     "Count all the counters: 20.",
+     "Share them into 4 equal groups, 1 at a time.",
+     "Count 1 group.",
+     "So a fourth of 20 is 5."
+    ],
+    "why": "20 shared into 4 equal groups is 5 in each, and 1 group is a fourth.",
+    "say": [
+     "20 shared into 4 equal groups.",
+     "5 in each group.",
+     "A fourth of 20 is 5."
+    ],
+    "answer": "5 on each plate. A fourth of 20 is 5.",
+    "pic": {
+     "first": true,
+     "see": []
+    },
+    "keep": [
+     {
+      "k": "own",
+      "marks": [
+       [
+        "ring",
+        2,
+        2,
+        400,
+        78
+       ]
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "paint",
+        "M22.0 149.0a12 12 0 1 0 24 0a12 12 0 1 0 -24 0Z",
+        "r"
+       ],
+       [
+        "paint",
+        "M56.0 149.0a12 12 0 1 0 24 0a12 12 0 1 0 -24 0Z",
+        "r"
+       ],
+       [
+        "paint",
+        "M90.0 149.0a12 12 0 1 0 24 0a12 12 0 1 0 -24 0Z",
+        "r"
+       ],
+       [
+        "paint",
+        "M39.0 183.0a12 12 0 1 0 24 0a12 12 0 1 0 -24 0Z",
+        "r"
+       ],
+       [
+        "paint",
+        "M73.0 183.0a12 12 0 1 0 24 0a12 12 0 1 0 -24 0Z",
+        "r"
+       ],
+       [
+        "paint",
+        "M164.0 149.0a12 12 0 1 0 24 0a12 12 0 1 0 -24 0Z",
+        "r"
+       ],
+       [
+        "paint",
+        "M198.0 149.0a12 12 0 1 0 24 0a12 12 0 1 0 -24 0Z",
+        "r"
+       ],
+       [
+        "paint",
+        "M232.0 149.0a12 12 0 1 0 24 0a12 12 0 1 0 -24 0Z",
+        "r"
+       ],
+       [
+        "paint",
+        "M181.0 183.0a12 12 0 1 0 24 0a12 12 0 1 0 -24 0Z",
+        "r"
+       ],
+       [
+        "paint",
+        "M215.0 183.0a12 12 0 1 0 24 0a12 12 0 1 0 -24 0Z",
+        "r"
+       ],
+       [
+        "paint",
+        "M306.0 149.0a12 12 0 1 0 24 0a12 12 0 1 0 -24 0Z",
+        "r"
+       ],
+       [
+        "paint",
+        "M340.0 149.0a12 12 0 1 0 24 0a12 12 0 1 0 -24 0Z",
+        "r"
+       ],
+       [
+        "paint",
+        "M374.0 149.0a12 12 0 1 0 24 0a12 12 0 1 0 -24 0Z",
+        "r"
+       ],
+       [
+        "paint",
+        "M323.0 183.0a12 12 0 1 0 24 0a12 12 0 1 0 -24 0Z",
+        "r"
+       ],
+       [
+        "paint",
+        "M357.0 183.0a12 12 0 1 0 24 0a12 12 0 1 0 -24 0Z",
+        "r"
+       ],
+       [
+        "paint",
+        "M448.0 149.0a12 12 0 1 0 24 0a12 12 0 1 0 -24 0Z",
+        "r"
+       ],
+       [
+        "paint",
+        "M482.0 149.0a12 12 0 1 0 24 0a12 12 0 1 0 -24 0Z",
+        "r"
+       ],
+       [
+        "paint",
+        "M516.0 149.0a12 12 0 1 0 24 0a12 12 0 1 0 -24 0Z",
+        "r"
+       ],
+       [
+        "paint",
+        "M465.0 183.0a12 12 0 1 0 24 0a12 12 0 1 0 -24 0Z",
+        "r"
+       ],
+       [
+        "paint",
+        "M499.0 183.0a12 12 0 1 0 24 0a12 12 0 1 0 -24 0Z",
+        "r"
+       ]
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "paint",
+        "M22.0 149.0a12 12 0 1 0 24 0a12 12 0 1 0 -24 0Z",
+        "r"
+       ],
+       [
+        "paint",
+        "M56.0 149.0a12 12 0 1 0 24 0a12 12 0 1 0 -24 0Z",
+        "r"
+       ],
+       [
+        "paint",
+        "M90.0 149.0a12 12 0 1 0 24 0a12 12 0 1 0 -24 0Z",
+        "r"
+       ],
+       [
+        "paint",
+        "M39.0 183.0a12 12 0 1 0 24 0a12 12 0 1 0 -24 0Z",
+        "r"
+       ],
+       [
+        "paint",
+        "M73.0 183.0a12 12 0 1 0 24 0a12 12 0 1 0 -24 0Z",
+        "r"
+       ],
+       [
+        "paint",
+        "M164.0 149.0a12 12 0 1 0 24 0a12 12 0 1 0 -24 0Z",
+        "r"
+       ],
+       [
+        "paint",
+        "M198.0 149.0a12 12 0 1 0 24 0a12 12 0 1 0 -24 0Z",
+        "r"
+       ],
+       [
+        "paint",
+        "M232.0 149.0a12 12 0 1 0 24 0a12 12 0 1 0 -24 0Z",
+        "r"
+       ],
+       [
+        "paint",
+        "M181.0 183.0a12 12 0 1 0 24 0a12 12 0 1 0 -24 0Z",
+        "r"
+       ],
+       [
+        "paint",
+        "M215.0 183.0a12 12 0 1 0 24 0a12 12 0 1 0 -24 0Z",
+        "r"
+       ],
+       [
+        "paint",
+        "M306.0 149.0a12 12 0 1 0 24 0a12 12 0 1 0 -24 0Z",
+        "r"
+       ],
+       [
+        "paint",
+        "M340.0 149.0a12 12 0 1 0 24 0a12 12 0 1 0 -24 0Z",
+        "r"
+       ],
+       [
+        "paint",
+        "M374.0 149.0a12 12 0 1 0 24 0a12 12 0 1 0 -24 0Z",
+        "r"
+       ],
+       [
+        "paint",
+        "M323.0 183.0a12 12 0 1 0 24 0a12 12 0 1 0 -24 0Z",
+        "r"
+       ],
+       [
+        "paint",
+        "M357.0 183.0a12 12 0 1 0 24 0a12 12 0 1 0 -24 0Z",
+        "r"
+       ],
+       [
+        "paint",
+        "M448.0 149.0a12 12 0 1 0 24 0a12 12 0 1 0 -24 0Z",
+        "r"
+       ],
+       [
+        "paint",
+        "M482.0 149.0a12 12 0 1 0 24 0a12 12 0 1 0 -24 0Z",
+        "r"
+       ],
+       [
+        "paint",
+        "M516.0 149.0a12 12 0 1 0 24 0a12 12 0 1 0 -24 0Z",
+        "r"
+       ],
+       [
+        "paint",
+        "M465.0 183.0a12 12 0 1 0 24 0a12 12 0 1 0 -24 0Z",
+        "r"
+       ],
+       [
+        "paint",
+        "M499.0 183.0a12 12 0 1 0 24 0a12 12 0 1 0 -24 0Z",
+        "r"
+       ],
+       [
+        "ring",
+        3,
+        101,
+        130,
+        130
+       ]
+      ]
+     },
+     [
+      {
+       "k": "own",
+       "marks": [
+        [
+         "paint",
+         "M22.0 149.0a12 12 0 1 0 24 0a12 12 0 1 0 -24 0Z",
+         "r"
+        ],
+        [
+         "paint",
+         "M56.0 149.0a12 12 0 1 0 24 0a12 12 0 1 0 -24 0Z",
+         "r"
+        ],
+        [
+         "paint",
+         "M90.0 149.0a12 12 0 1 0 24 0a12 12 0 1 0 -24 0Z",
+         "r"
+        ],
+        [
+         "paint",
+         "M39.0 183.0a12 12 0 1 0 24 0a12 12 0 1 0 -24 0Z",
+         "r"
+        ],
+        [
+         "paint",
+         "M73.0 183.0a12 12 0 1 0 24 0a12 12 0 1 0 -24 0Z",
+         "r"
+        ],
+        [
+         "paint",
+         "M164.0 149.0a12 12 0 1 0 24 0a12 12 0 1 0 -24 0Z",
+         "r"
+        ],
+        [
+         "paint",
+         "M198.0 149.0a12 12 0 1 0 24 0a12 12 0 1 0 -24 0Z",
+         "r"
+        ],
+        [
+         "paint",
+         "M232.0 149.0a12 12 0 1 0 24 0a12 12 0 1 0 -24 0Z",
+         "r"
+        ],
+        [
+         "paint",
+         "M181.0 183.0a12 12 0 1 0 24 0a12 12 0 1 0 -24 0Z",
+         "r"
+        ],
+        [
+         "paint",
+         "M215.0 183.0a12 12 0 1 0 24 0a12 12 0 1 0 -24 0Z",
+         "r"
+        ],
+        [
+         "paint",
+         "M306.0 149.0a12 12 0 1 0 24 0a12 12 0 1 0 -24 0Z",
+         "r"
+        ],
+        [
+         "paint",
+         "M340.0 149.0a12 12 0 1 0 24 0a12 12 0 1 0 -24 0Z",
+         "r"
+        ],
+        [
+         "paint",
+         "M374.0 149.0a12 12 0 1 0 24 0a12 12 0 1 0 -24 0Z",
+         "r"
+        ],
+        [
+         "paint",
+         "M323.0 183.0a12 12 0 1 0 24 0a12 12 0 1 0 -24 0Z",
+         "r"
+        ],
+        [
+         "paint",
+         "M357.0 183.0a12 12 0 1 0 24 0a12 12 0 1 0 -24 0Z",
+         "r"
+        ],
+        [
+         "paint",
+         "M448.0 149.0a12 12 0 1 0 24 0a12 12 0 1 0 -24 0Z",
+         "r"
+        ],
+        [
+         "paint",
+         "M482.0 149.0a12 12 0 1 0 24 0a12 12 0 1 0 -24 0Z",
+         "r"
+        ],
+        [
+         "paint",
+         "M516.0 149.0a12 12 0 1 0 24 0a12 12 0 1 0 -24 0Z",
+         "r"
+        ],
+        [
+         "paint",
+         "M465.0 183.0a12 12 0 1 0 24 0a12 12 0 1 0 -24 0Z",
+         "r"
+        ],
+        [
+         "paint",
+         "M499.0 183.0a12 12 0 1 0 24 0a12 12 0 1 0 -24 0Z",
+         "r"
+        ],
+        [
+         "ring",
+         3,
+         101,
+         130,
+         130
+        ]
+       ]
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "eq",
+         "A fourth of 20 is {b:5}",
+         34
+        ]
+       ]
+      }
+     ]
+    ]
+   },
+   "draw": [
+    [
+     "c",
+     34.0,
+     149.0,
+     12,
+     "r"
+    ],
+    [
+     "c",
+     68.0,
+     149.0,
+     12,
+     "r"
+    ],
+    [
+     "c",
+     102.0,
+     149.0,
+     12,
+     "r"
+    ],
+    [
+     "c",
+     51.0,
+     183.0,
+     12,
+     "r"
+    ],
+    [
+     "c",
+     85.0,
+     183.0,
+     12,
+     "r"
+    ],
+    [
+     "c",
+     176.0,
+     149.0,
+     12,
+     "r"
+    ],
+    [
+     "c",
+     210.0,
+     149.0,
+     12,
+     "r"
+    ],
+    [
+     "c",
+     244.0,
+     149.0,
+     12,
+     "r"
+    ],
+    [
+     "c",
+     193.0,
+     183.0,
+     12,
+     "r"
+    ],
+    [
+     "c",
+     227.0,
+     183.0,
+     12,
+     "r"
+    ],
+    [
+     "c",
+     318.0,
+     149.0,
+     12,
+     "r"
+    ],
+    [
+     "c",
+     352.0,
+     149.0,
+     12,
+     "r"
+    ],
+    [
+     "c",
+     386.0,
+     149.0,
+     12,
+     "r"
+    ],
+    [
+     "c",
+     335.0,
+     183.0,
+     12,
+     "r"
+    ],
+    [
+     "c",
+     369.0,
+     183.0,
+     12,
+     "r"
+    ],
+    [
+     "c",
+     460.0,
+     149.0,
+     12,
+     "r"
+    ],
+    [
+     "c",
+     494.0,
+     149.0,
+     12,
+     "r"
+    ],
+    [
+     "c",
+     528.0,
+     149.0,
+     12,
+     "r"
+    ],
+    [
+     "c",
+     477.0,
+     183.0,
+     12,
+     "r"
+    ],
+    [
+     "c",
+     511.0,
+     183.0,
+     12,
+     "r"
+    ]
+   ],
+   "line": "Shares 20 into 4 equal groups and counts 1 group: 5.",
+   "materials": "20 counters, 4 plates"
+  }
+ }
+}

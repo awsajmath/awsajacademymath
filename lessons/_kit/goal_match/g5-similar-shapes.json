@@ -1,0 +1,382 @@
+{
+ "id": "G5_Similar_shapes",
+ "module": "g5_similar_shapes",
+ "gap": "The Exit printed “Every side is × ___” under Yes and No, so it gave away Yes.",
+ "new": {
+  "exit-0": {
+   "item": "dict(wide=True, prompt=\"Triangle A has sides 6 cm, 8 cm and 10 cm. Triangle B has sides 12 cm, 16 cm and 20 cm. Are they similar? Circle Yes or No. Explain.\", work=fr(YN), a=\"Yes. Every side is × 2.\")",
+   "g": {
+    "intro": "In this problem we test 2 triangles.",
+    "teach": "6 × 2 = 12, 8 × 2 = 16 and 10 × 2 = 20. The same number every time, so they are similar.",
+    "how": [
+     "Match the sides, shortest first.",
+     "6 × 2 = 12. 8 × 2 = 16. 10 × 2 = 20.",
+     "Every side is × 2. Circle Yes."
+    ],
+    "say": "*Similar* means every side / × the same number. | 6 × [2] = 12. / 8 × [2] = 16. / 10 × [2] = 20. / [Yes], every side is × [2].",
+    "tier": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+    "watch": "Checking 1 side only. Response: “Check all 3 sides.”",
+    "concrete": [
+     "Cut paper strips: 6, 8 and 10 cm for A.",
+     "Cut strips 12, 16 and 20 cm for B.",
+     "Lay each A strip on its B strip: it fits 2 times."
+    ],
+    "visual": [
+     "Table: A sides 6, 8, 10. B sides 12, 16, 20.",
+     "Write × between each pair: × 2, × 2, × 2."
+    ],
+    "words": "Similar means every side is multiplied by the same number.",
+    "best": [
+     {
+      "k": "datatable",
+      "cols": [
+       "side 1",
+       "side 2",
+       "side 3"
+      ],
+      "rows": [
+       "A",
+       "B"
+      ],
+      "data": [
+       [
+        6,
+        8,
+        10
+       ],
+       [
+        12,
+        16,
+        20
+       ]
+      ]
+     },
+     {
+      "k": "ruletable",
+      "rule": "× 2",
+      "inputs": [
+       6,
+       8,
+       10
+      ]
+     },
+     {
+      "k": "numberline",
+      "from": 0,
+      "to": 20,
+      "step": 2,
+      "labels": "all",
+      "marks": [
+       6,
+       8,
+       10,
+       12,
+       16,
+       20
+      ]
+     }
+    ]
+   },
+   "g3": {
+    "ask": "Is it the same × for every side?",
+    "right": "1: Yes. Every side is × 2. · 2: 18 cm",
+    "mistake": "Circles No for 1: B is bigger, so it is not the same size."
+   },
+   "steps": {
+    "goal": "We decide: are the 2 triangles similar?",
+    "steps": [
+     "Triangle A has sides 6, 8 and 10 cm. Triangle B has sides 12, 16 and 20 cm.",
+     "Match the sides: shortest with shortest, longest with longest.",
+     "6 × 2 = 12 and 8 × 2 = 16. Now check the longest side: 10 × ? = 20.",
+     "So circle Yes, they are similar. Every side is × 2."
+    ],
+    "why": "Similar shapes change every side in the same way. Here every side is × 2.",
+    "say": [
+     "Match the sides.",
+     "6 to 12 is × 2.",
+     "Yes, every side is × 2."
+    ],
+    "answer": "Yes. Every side is × 2.",
+    "keep": [
+     {
+      "k": "shape",
+      "shapes": [
+       {
+        "p": [
+         [
+          0,
+          0
+         ],
+         [
+          8,
+          0
+         ],
+         [
+          0,
+          6
+         ]
+        ],
+        "sides": [
+         "8 cm",
+         "10 cm",
+         "6 cm"
+        ],
+        "right": [
+         0
+        ],
+        "t": "A",
+        "c": "b"
+       },
+       {
+        "p": [
+         [
+          0,
+          0
+         ],
+         [
+          16,
+          0
+         ],
+         [
+          0,
+          12
+         ]
+        ],
+        "sides": [
+         "16 cm",
+         "20 cm",
+         "12 cm"
+        ],
+        "right": [
+         0
+        ],
+        "t": "B",
+        "c": "g"
+       }
+      ]
+     },
+     [
+      {
+       "k": "shape",
+       "shapes": [
+        {
+         "p": [
+          [
+           0,
+           0
+          ],
+          [
+           8,
+           0
+          ],
+          [
+           0,
+           6
+          ]
+         ],
+         "sides": [
+          "8 cm",
+          "10 cm",
+          "6 cm"
+         ],
+         "right": [
+          0
+         ],
+         "t": "A",
+         "c": "b"
+        },
+        {
+         "p": [
+          [
+           0,
+           0
+          ],
+          [
+           16,
+           0
+          ],
+          [
+           0,
+           12
+          ]
+         ],
+         "sides": [
+          "16 cm",
+          "20 cm",
+          "12 cm"
+         ],
+         "right": [
+          0
+         ],
+         "t": "B",
+         "c": "g"
+        }
+       ],
+       "h": 200
+      },
+      {
+       "k": "tab",
+       "head": [
+        "A",
+        "B",
+        "B is"
+       ],
+       "rows": [
+        [
+         "6",
+         "12",
+         "?"
+        ],
+        [
+         "8",
+         "16",
+         "?"
+        ],
+        [
+         "10",
+         "20",
+         "?"
+        ]
+       ]
+      }
+     ],
+     [
+      {
+       "k": "shape",
+       "shapes": [
+        {
+         "p": [
+          [
+           0,
+           0
+          ],
+          [
+           8,
+           0
+          ],
+          [
+           0,
+           6
+          ]
+         ],
+         "sides": [
+          "8 cm",
+          "10 cm",
+          "6 cm"
+         ],
+         "right": [
+          0
+         ],
+         "t": "A",
+         "c": "b"
+        },
+        {
+         "p": [
+          [
+           0,
+           0
+          ],
+          [
+           16,
+           0
+          ],
+          [
+           0,
+           12
+          ]
+         ],
+         "sides": [
+          "16 cm",
+          "20 cm",
+          "12 cm"
+         ],
+         "right": [
+          0
+         ],
+         "t": "B",
+         "c": "g"
+        }
+       ],
+       "h": 200
+      },
+      {
+       "k": "tab",
+       "head": [
+        "A",
+        "B",
+        "B is"
+       ],
+       "rows": [
+        [
+         "6",
+         "12",
+         "× 2"
+        ],
+        [
+         "8",
+         "16",
+         "× 2"
+        ],
+        [
+         "10",
+         "20",
+         "?"
+        ]
+       ]
+      }
+     ],
+     [
+      {
+       "k": "tab",
+       "head": [
+        "A",
+        "B",
+        "B is"
+       ],
+       "rows": [
+        [
+         "6",
+         "12",
+         "× 2"
+        ],
+        [
+         "8",
+         "16",
+         "× 2"
+        ],
+        [
+         "10",
+         "20",
+         "× 2"
+        ]
+       ]
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "opt",
+         [
+          [
+           "Yes",
+           "now"
+          ],
+          "No"
+         ],
+         {
+          "per": 4
+         }
+        ]
+       ]
+      }
+     ]
+    ]
+   },
+   "pick": [
+    0
+   ],
+   "line": "Checks all 3 sides: × 2 every time.",
+   "materials": "paper strips, 1 ruler"
+  }
+ }
+}

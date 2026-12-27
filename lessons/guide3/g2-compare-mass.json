@@ -84,11 +84,11 @@
   },
   {
    "n": 10,
-   "say": "The numbers are the same, so look at the units.",
-   "ask": "Which sign goes between 100 g and 100 kg?",
+   "say": "1 kg is 1,000 g. Now the units are the same.",
+   "ask": "How many grams are in 1 kg?",
    "look_for": {
-    "right": "100 g < 100 kg",
-    "mistake": "Writing = because the numbers match."
+    "right": "1 kg = 1,000 g. 700 g < 1 kg",
+    "mistake": "Writes 700 g > 1 kg: looks at 700 and 1, not at g and kg."
    }
   },
   {
@@ -174,11 +174,11 @@
   },
   {
    "n": 20,
-   "say": "Work alone, then check how you feel.",
-   "ask": "Which sign goes between 900 g and 1 kg?",
+   "say": "Show me what you learned today on your own.",
+   "ask": "How many grams are in 1 kg?",
    "look_for": {
-    "right": "1: 900 g < 1 kg · 2: 1 kg 300 g < 3 kg 300 g",
-    "mistake": "Writing > because 900 is bigger than 1."
+    "right": "1: 1 kg > 600 g · 2: 1 kg 300 g < 3 kg 300 g",
+    "mistake": "Writes 1 kg < 600 g: looks at 1 and 600, not at kg and g."
    }
   },
   {

@@ -48,7 +48,7 @@
    "n": 2,
    "prompt": "Write the number.",
    "kind": "number",
-   "answer_line": "1 ten and 3 ones is ___ .",
+   "answer_line": "1 ten and 1 one is ⟦11⟧.",
    "read_aloud": "Say: \"Write the number.\"",
    "ccss": "K.NBT.A.1",
    "source_lesson": {
@@ -56,16 +56,14 @@
     "url": "lessons/k-understand-11-12-and-13/",
     "problem": "Exit 2"
    },
-   "answer": "13",
-   "answer_full": "13",
-   "work": "<p class=\"frame\">1 ten and 3 ones is <span class=\"box\"></span>.</p>",
+   "answer": "11",
+   "answer_full": "11",
+   "work": "<p class=\"frame\">1 ten and 1 one is <span class=\"box\" data-an=\"11\"></span>.</p>",
    "boxes": 2,
    "teacher": {
-    "introduce": "In this problem we write 1 ten and 3 ones.",
-    "say": "“Read it yourself. Write the ten first.”",
-    "ell": "Read the question aloud.",
-    "tier2": "Read aloud.",
-    "if_stuck": "Reteach the prerequisite: write 10 to 13. Lay number card 10, put card 3 over the 0: 13, not 103."
+    "introduce": "In this problem we write the number for 1 ten and 1 one.",
+    "ell": "Students say: “I write 1 / for the *ten*. / Then 1 for the one. | 1 ten and 1 one / is [11].”",
+    "tier2": "Show 10 fingers and 1 more finger. Say 10, 11."
    }
   }
  ]

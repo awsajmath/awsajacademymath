@@ -1,0 +1,189 @@
+{
+ "id": "PK_Match_pictures_and_objects",
+ "module": "pk_match_pictures_and_objects",
+ "gap": "The Exit printed the sentence with the answer in it.",
+ "new": {
+  "exit-0": {
+   "item": "dict(OLD, prompt=\"Find the card that matches. Say: “The ___ matches the picture.”\")",
+   "g": {
+    "intro": "Here is a ball. Find its picture card.",
+    "teach": "Match the ball to the card that shows the same thing. Then say what matches.",
+    "how": [
+     "Name it: “ball”.",
+     "Find the ball card.",
+     "Say: “The ball matches the picture.”"
+    ],
+    "say": "The picture / shows the *same* thing. | The [ball] matches / the picture.",
+    "tier": "Show a real ball and 2 cards. Which card shows a ball?",
+    "watch": "Pointing to the duck (also yellow). Response: “Is a duck a ball?”",
+    "concrete": [
+     "Hold a real ball.",
+     "Put it on each card: same?"
+    ],
+    "visual": [
+     "Touch each card: same as the ball?",
+     "Point to the ball card. Say the sentence."
+    ],
+    "words": "What matches the picture?",
+    "best": [
+     {
+      "k": "matchline",
+      "a": 1,
+      "b": 1,
+      "kind_a": "ball",
+      "kind_b": "ball card"
+     },
+     {
+      "k": "objects",
+      "label": "Picture counters: find the match",
+      "items": [
+       {
+        "kind": "teddy",
+        "n": 1,
+        "color": "brown"
+       },
+       {
+        "kind": "fish",
+        "n": 1,
+        "color": "orange"
+       },
+       {
+        "kind": "ball",
+        "n": 2,
+        "color": "blue"
+       }
+      ]
+     },
+     {
+      "k": "sorter",
+      "items": [
+       "card 1",
+       "card 2",
+       "card 3"
+      ],
+      "groups": [
+       "matches the ball",
+       "no match"
+      ],
+      "answers": [
+       1,
+       1,
+       0
+      ]
+     }
+    ]
+   },
+   "g3": {
+    "say": "Find the card for the top picture and say it.",
+    "ask": "What matches the picture?",
+    "right": "The ball card (last). The ball matches the picture.",
+    "mistake": "Points to the duck because it is yellow too."
+   },
+   "steps": {
+    "goal": "We find: the match.",
+    "steps": [
+     "Look at the top. What is it?",
+     "It is a ball. It is round.",
+     "Which card shows the same thing?",
+     "So this card matches the ball. Circle it."
+    ],
+    "why": "The picture shows the same thing, even when it is smaller.",
+    "say": [
+     "I can see a ball.",
+     "The ball matches the picture."
+    ],
+    "answer": "The ball matches the ball card.",
+    "keep": [
+     {
+      "k": "own",
+      "marks": [
+       [
+        "ring",
+        118,
+        3,
+        138,
+        138
+       ]
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "oval",
+        130,
+        14,
+        114,
+        114
+       ]
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "ring",
+        3,
+        173,
+        104,
+        104
+       ],
+       [
+        "ring",
+        135,
+        173,
+        104,
+        104
+       ],
+       [
+        "ring",
+        267,
+        173,
+        104,
+        104
+       ]
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "ring",
+        267,
+        173,
+        104,
+        104,
+        "b"
+       ]
+      ]
+     }
+    ],
+    "boxes": [
+     "ball"
+    ],
+    "pic": {
+     "first": true,
+     "see": []
+    }
+   },
+   "line": "Finds the ball card and says what matches.",
+   "materials": "1 real ball, 3 picture cards",
+   "show": [
+    "ball",
+    "",
+    "",
+    ""
+   ],
+   "draw": [
+    [
+     "ring",
+     267,
+     173,
+     104,
+     104,
+     "r"
+    ]
+   ]
+  }
+ }
+}

@@ -30,21 +30,21 @@
   "answer": "After 15 comes 20."
  },
  "ido-0": {
-  "goal": "We find: the total of the 5 dh coins.",
+  "goal": "We find: the total of each row.",
   "steps": [
-   "Each coin is 5 dh, so count in 5s.",
-   "Say 1 number for each coin.",
-   "5, 10, 15, 20, 25, 30.",
-   "So the total is 30 dirhams."
+   "Read the top coins: 5 dh. Count in 5s.",
+   "5, 10, 15, 20, 25, 30. The last number is the total.",
+   "Read the bottom coins: 10 dh. Count in 10s: 10, 20, 30, 40, 50, 60.",
+   "So the 5 dh coins are 30 dirhams. The 10 dh coins are 60 dirhams."
   ],
-  "why": "6 coins of 5 dh: 5, 10, 15, 20, 25, 30.",
+  "why": "6 coins each time, but a 10 dh coin is worth more.",
   "say": [
-   "The value is 5.",
-   "So I count in 5s.",
-   "5, 10, 15, 20, 25, 30.",
-   "The total is 30 dirhams."
+   "I count in 5s: 30.",
+   "I count in 10s: 60."
   ],
-  "answer": "The total is 30 dirhams."
+  "answer": "30 dirhams and 60 dirhams.",
+  "keep": [{"k": "own", "marks": [["ring", 1, 3, 64, 64, "r"]]}, {"k": "own", "marks": [["t", 154, 107, "15", "b", 24], ["t", 214, 107, "20", "b", 24], ["t", 274, 107, "25", "b", 24], ["t", 334, 107, "30", "b", 24]]}, {"k": "own", "marks": [["t", 154, 107, "15", "b", 24], ["t", 214, 107, "20", "b", 24], ["t", 274, 107, "25", "b", 24], ["t", 334, 107, "30", "b", 24], ["ring", 1, 165, 66, 64, "r"], ["t", 154, 269, "30", "b", 24], ["t", 214, 269, "40", "b", 24], ["t", 274, 269, "50", "b", 24], ["t", 334, 269, "60", "b", 24]]}, {"k": "own", "marks": [["t", 154, 107, "15", "b", 24], ["t", 214, 107, "20", "b", 24], ["t", 274, 107, "25", "b", 24], ["t", 334, 107, "30", "b", 24], ["t", 154, 269, "30", "b", 24], ["t", 214, 269, "40", "b", 24], ["t", 274, 269, "50", "b", 24], ["t", 334, 269, "60", "b", 24], ["ring", 302, 80, 64, 56, "r"], ["ring", 302, 242, 64, 56, "r"]]}],
+  "pic": {"first": true, "see": []}
  },
  "wedo-0": {
   "asks": {"n": 4, "2": "Count in 10s. What number is last?"},
@@ -169,22 +169,20 @@
   "answer": "The total is 20 dirhams."
  },
  "exit-0": {
-  "asks": {"n": 6, "4": "What is 10 more than 40?"},
-  "goal": "We find: the total of the 10 dh coins.",
+  "goal": "We find: the total of each row.",
   "steps": [
-   "Each coin is 10 dh, so count in 10s.",
-   "Say 1 number for each coin.",
-   "10, 20, 30, 40, 50.",
-   "So the total is 50 dirhams."
+   "The top coins say 5. Count in 5s: 5, 10, 15, 20, 25.",
+   "The bottom coins say 10. Count in 10s: 10, 20, 30, 40, 50.",
+   "So the 5 dh coins are 25 dirhams. The 10 dh coins are 50 dirhams."
   ],
-  "why": "5 coins of 10 dh: 10, 20, 30, 40, 50.",
+  "why": "5 coins each time, but a 10 dh coin is worth more.",
   "say": [
-   "The value is 10.",
-   "So I count in 10s.",
-   "10, 20, 30, 40, 50.",
-   "The total is 50 dirhams."
+   "I count in 5s: 25.",
+   "I count in 10s: 50."
   ],
-  "answer": "The total is 50 dirhams."
+  "answer": "25 dirhams and 50 dirhams.",
+  "keep": [{"k": "own", "marks": [["t", 33, 82, "5", "b", 24], ["t", 109, 82, "10", "b", 24], ["t", 185, 82, "15", "b", 24], ["t", 261, 82, "20", "b", 24], ["t", 337, 82, "25", "b", 24]]}, {"k": "own", "marks": [["t", 33, 82, "5", "b", 24], ["t", 109, 82, "10", "b", 24], ["t", 185, 82, "15", "b", 24], ["t", 261, 82, "20", "b", 24], ["t", 337, 82, "25", "b", 24], ["t", 33, 184, "10", "b", 24], ["t", 109, 184, "20", "b", 24], ["t", 185, 184, "30", "b", 24], ["t", 261, 184, "40", "b", 24], ["t", 337, 184, "50", "b", 24]], "crop": [0, 0, 372, 206]}, {"k": "own", "marks": [["ring", 310, 69, 54, 28, "r"], ["ring", 310, 171, 54, 28, "r"], ["t", 33, 82, "5", "b", 24], ["t", 109, 82, "10", "b", 24], ["t", 185, 82, "15", "b", 24], ["t", 261, 82, "20", "b", 24], ["t", 337, 82, "25", "b", 24], ["t", 33, 184, "10", "b", 24], ["t", 109, 184, "20", "b", 24], ["t", 185, 184, "30", "b", 24], ["t", 261, 184, "40", "b", 24], ["t", 337, 184, "50", "b", 24]], "crop": [0, 0, 372, 206]}],
+  "pic": {"first": true, "see": []}
  },
  "youdo-3": {
   "goal": "We decide: which is more, the 10 dh coins or the 5 dh coins?",

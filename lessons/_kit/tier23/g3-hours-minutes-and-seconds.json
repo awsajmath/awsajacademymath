@@ -35,6 +35,8 @@
   "d3d7596830": "Pattern first: 1 hour = 60, 2 hours = 120. Then 4 hours.",
   "abfde903a2": "Smaller: 120 seconds or 1 minute? Then count in 60s to 420.",
   "c8d9dede1d": "Give the first number. The student finds the rest, then tries a different first number.",
-  "586a814fcb": "Give the first number. The student finds the rest, then tries a different first number."
+  "586a814fcb": "Give the first number. The student finds the rest, then tries a different first number.",
+  "05e39f0ce8": "Smaller: 120 minutes or 1 hour? Then count in 60s to 420.",
+  "9f94a2bd95": "Start with 2 hours: 60 + 60. Then count in 60s."
  }
 }

@@ -1,0 +1,311 @@
+{
+ "id": "G2_The_2_4_and_8_times_tables",
+ "module": "g2_the_2_4_and_8_times_tables",
+ "gap": "We Do 2 divided by 8 by halving 3 times. No I Do shows it and the goal is doubling.",
+ "new": {
+  "wedo-1": {
+   "item": "dict(prompt=\"Find 8 × 8. Double 3 times.\", work=AN(fr(SP.join([\"8 × 2 = {B}\", \"8 × 4 = {B}\", \"8 × 8 = {B}\"])), \"16\", \"32\", \"64\"), a=\"16; 32; 64\", notes=\"Double 8 is 16. Double 16 is 32. Double 32 is 64. So 8 × 8 = 64.\")",
+   "g": {
+    "intro": "In this problem we find 8 × 8 by doubling.",
+    "teach": "× 2 is double. × 4 is double × 2. × 8 is double × 4. So for × 8 we double 3 times.",
+    "how": [
+     "Double 8: 8 × 2 = 16.",
+     "Double 16: 8 × 4 = 32.",
+     "Double 32: 8 × 8 = 64."
+    ],
+    "say": "I *double* / 3 times. | 8 × 2 = [16]. / 8 × 4 = [32]. / 8 × 8 = [64].",
+    "tier": "Fewer: do 8 × 2 and 8 × 4 only. Build each double with cubes.",
+    "watch": "Writing 48 (adds 16 to 32). Response: “Double means the same again: 32 and 32.”",
+    "concrete": [
+     "Build 8 rows of 2 cubes: 16.",
+     "Make the same again next to it: 8 rows of 4, 32.",
+     "Make all of it again: 8 rows of 8, 64."
+    ],
+    "visual": [
+     "Draw 8 → 16 → 32 → 64 with 3 arrows.",
+     "Write “double” on each arrow."
+    ],
+    "words": "Double, double, double.",
+    "best": [
+     {
+      "k": "array",
+      "rows": 8,
+      "cols": 8,
+      "split": 4
+     },
+     {
+      "k": "functionmachine",
+      "input": 8,
+      "rules": [
+       "× 2",
+       "× 2",
+       "× 2"
+      ],
+      "output": "?",
+      "answer": 64
+     },
+     {
+      "k": "multchart",
+      "col": 8,
+      "row": 8
+     }
+    ]
+   },
+   "g3": {
+    "say": "Double 8 is 16. Now double again.",
+    "ask": "How many times do we double for × 8?",
+    "right": "16; 32; 64",
+    "mistake": "Writes 48: adds 16 to 32. Double 32 is 64."
+   },
+   "steps": {
+    "goal": "We find: 8 × 8 by doubling 3 times.",
+    "steps": [
+     "Double 8: 8 × 2 = 16.",
+     "Double 16: 8 × 4 = 32.",
+     "Double 32: 8 × 8 = 64.",
+     "So 8 × 2 = 16, 8 × 4 = 32, 8 × 8 = 64."
+    ],
+    "why": "8 doubled 3 times is 16, 32, 64.",
+    "say": [
+     "Double 3 times.",
+     "8 × 2 = 16.",
+     "8 × 4 = 32.",
+     "8 × 8 = 64."
+    ],
+    "answer": "8 × 2 = 16, 8 × 4 = 32, and 8 × 8 = 64.",
+    "keep": [
+     [
+      {
+       "k": "arr",
+       "r": 8,
+       "c": 2,
+       "h": 210
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "8 × 2 = 16"
+       ],
+       "size": 30
+      }
+     ],
+     [
+      {
+       "k": "arr",
+       "r": 8,
+       "c": 4,
+       "cuts": [
+        2
+       ],
+       "h": 210
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "16 + 16 = 32",
+        "8 × 4 = 32"
+       ],
+       "size": 30
+      }
+     ],
+     [
+      {
+       "k": "arr",
+       "r": 8,
+       "c": 8,
+       "cuts": [
+        4
+       ],
+       "h": 210
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "32 + 32 = 64",
+        "8 × 8 = 64"
+       ],
+       "size": 30
+      }
+     ],
+     [
+      {
+       "k": "arr",
+       "r": 8,
+       "c": 8,
+       "cuts": [
+        4
+       ],
+       "h": 210
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "8 × 2 = 16",
+        "8 × 4 = 32",
+        "8 × 8 = 64"
+       ],
+       "size": 30
+      }
+     ]
+    ],
+    "pic": {
+     "first": true,
+     "see": []
+    }
+   },
+   "materials": "64 cubes"
+  },
+  "exit-1": {
+   "item": "dict(OLD, prompt=\"Find 9 × 8. Double 3 times.\", work=AN(fr(SP.join([\"9 × 2 = {B}\", \"9 × 4 = {B}\", \"9 × 8 = {B}\"])), \"18\", \"36\", \"72\"), a=\"18; 36; 72\")",
+   "g": {
+    "intro": "In this problem we find 9 × 8 by doubling.",
+    "teach": "× 2 is double. × 4 is double × 2. × 8 is double × 4. So for × 8 we double 3 times.",
+    "how": [
+     "Double 9: 9 × 2 = 18.",
+     "Double 18: 9 × 4 = 36.",
+     "Double 36: 9 × 8 = 72."
+    ],
+    "say": "I *double* / 3 times. | 9 × 2 = [18]. / 9 × 4 = [36]. / 9 × 8 = [72].",
+    "tier": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+    "watch": "Writing 54 (adds 18 to 36). Response: “Double means the same again: 36 and 36.”",
+    "concrete": [
+     "Build 9 rows of 2 cubes: 18.",
+     "Make the same again next to it: 9 rows of 4, 36.",
+     "Make all of it again: 9 rows of 8, 72."
+    ],
+    "visual": [
+     "Draw 9 → 18 → 36 → 72 with 3 arrows.",
+     "Write “double” on each arrow."
+    ],
+    "words": "Double, double, double.",
+    "best": [
+     {
+      "k": "array",
+      "rows": 9,
+      "cols": 8,
+      "split": 4
+     },
+     {
+      "k": "functionmachine",
+      "input": 9,
+      "rules": [
+       "× 2",
+       "× 2",
+       "× 2"
+      ],
+      "output": "?",
+      "answer": 72
+     },
+     {
+      "k": "multchart",
+      "col": 8,
+      "row": 9
+     }
+    ]
+   },
+   "g3": {
+    "say": "Work alone, then check how you feel.",
+    "ask": "How many times do you double for × 8?",
+    "right": "1: 24; 48 · 2: 18; 36; 72",
+    "mistake": "Writes 9 × 8 = 54: adds 18 to 36. Double 36 is 72."
+   },
+   "steps": {
+    "goal": "We find: 9 × 8 by doubling 3 times.",
+    "steps": [
+     "Double 9: 9 × 2 = 18.",
+     "Double 18: 9 × 4 = 36.",
+     "Double 36: 9 × 8 = 72.",
+     "So 9 × 2 = 18, 9 × 4 = 36, 9 × 8 = 72."
+    ],
+    "why": "9 doubled 3 times is 18, 36, 72.",
+    "say": [
+     "Double 3 times.",
+     "9 × 2 = 18.",
+     "9 × 4 = 36.",
+     "9 × 8 = 72."
+    ],
+    "answer": "9 × 2 = 18, 9 × 4 = 36, and 9 × 8 = 72.",
+    "keep": [
+     [
+      {
+       "k": "arr",
+       "r": 9,
+       "c": 2,
+       "h": 210
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "9 × 2 = 18"
+       ]
+      }
+     ],
+     [
+      {
+       "k": "arr",
+       "r": 9,
+       "c": 4,
+       "cuts": [
+        2
+       ],
+       "h": 210
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "18 + 18 = 36",
+        "9 × 4 = 36"
+       ],
+       "size": 30
+      }
+     ],
+     [
+      {
+       "k": "arr",
+       "r": 9,
+       "c": 8,
+       "cuts": [
+        4
+       ],
+       "h": 210
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "36 + 36 = 72",
+        "9 × 8 = 72"
+       ],
+       "size": 30
+      }
+     ],
+     [
+      {
+       "k": "arr",
+       "r": 9,
+       "c": 8,
+       "cuts": [
+        4
+       ],
+       "h": 210
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "9 × 2 = 18",
+        "9 × 4 = 36",
+        "9 × 8 = 72"
+       ],
+       "size": 30
+      }
+     ]
+    ],
+    "pic": {
+     "first": true,
+     "see": []
+    }
+   },
+   "line": "Doubles 3 times to multiply by 8.",
+   "materials": "72 cubes"
+  }
+ }
+}

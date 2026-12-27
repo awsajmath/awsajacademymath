@@ -33,6 +33,9 @@
   "b2416eae35": "3 × 5 = 15. / 3 × 5 tens = *15 tens*. | 15 tens = [150]. / 3 × 50 = [150].",
   "3b1a3c35d3": "1,800 is 18 hundreds. | [30] × [60] = 1,800",
   "24eacddd91": "240 is 24 tens. | 240 ÷ [30] = [8] boxes",
-  "7cc5835a7b": "7 tens × 6 tens. / *Tens × tens* = hundreds. | 7 × 6 = [42]. / [42] hundreds / = [4,200]. / 70 × 60 = [4,200]."
+  "7cc5835a7b": "7 tens × 6 tens. / *Tens × tens* = hundreds. | 7 × 6 = [42]. / [42] hundreds / = [4,200]. / 70 × 60 = [4,200].",
+  "3d6aab1489": "28 tens ÷ 7 tens. / Use the *fact*: 28 ÷ 7. | It is [4]. / 280 ÷ 70 = [4].",
+  "8512c0add5": "35 tens ÷ 5 tens. / Use the *fact*: 35 ÷ 5. | It is [7]. / 350 ÷ 50 = [7].",
+  "41689c5bdc": "7 × 6 = [42]. / *Tens × tens* = hundreds. / 70 × 60 = [4,200]. | 32 tens ÷ 4 tens = [8]. / 320 ÷ 40 = [8]."
  }
 }

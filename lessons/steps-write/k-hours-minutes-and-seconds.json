@@ -16,6 +16,10 @@
  },
  "warm-3": {
   "asks": {"n": 6, "5": "What is 4 more than 10?"},
+  "asks": {
+   "n": 6,
+   "5": "What is 4 more than 10?"
+  },
   "goal": "We find: 1 ten and 4 ones = ?",
   "steps": [
    "1 ten is 10.",
@@ -32,6 +36,10 @@
  },
  "warm-2": {
   "asks": {"n": 3, "1": "Which hand tells the hour?"},
+  "asks": {
+   "n": 3,
+   "1": "Which hand tells the hour?"
+  },
   "goal": "We find: what time the clock shows.",
   "steps": [
    "The long hand points to 12. That means o’clock.",
@@ -47,24 +55,120 @@
   "answer": "The time is 3 o’clock."
  },
  "ido-1": {
-  "asks": {"n": 4, "2": "Which is more: 60 or 10?"},
-  "goal": "We find: the longer time, 10 seconds or 1 minute.",
+  "goal": "We decide: which one takes hours?",
   "steps": [
-   "Read the stopwatch: 60 seconds.",
-   "60 seconds is 1 minute.",
-   "60 is more than 10.",
-   "So 1 minute is the longer time. Circle 1 minute."
+   "Draw a picture. This is short. It takes minutes.",
+   "A beach day. This is long. It takes hours.",
+   "So a beach day takes hours. Circle a beach day."
   ],
-  "why": "1 minute is 60 seconds, and 60 is more than 10.",
+  "why": "Hours are long. Minutes are short.",
   "say": [
-   "1 minute is 60 seconds.",
-   "60 is more than 10.",
-   "1 minute is longer."
+   "Drawing takes minutes.",
+   "A beach day takes hours."
   ],
-  "answer": "1 minute is longer than 10 seconds."
+  "answer": "A beach day takes hours.",
+  "keep": [
+   {
+    "k": "own",
+    "marks": [
+     [
+      "ring",
+      -2,
+      -2,
+      202,
+      246,
+      "b"
+     ],
+     [
+      "t",
+      99,
+      264,
+      "minutes",
+      "b",
+      30
+     ]
+    ],
+    "crop": [
+     -8,
+     -8,
+     434,
+     300
+    ]
+   },
+   {
+    "k": "own",
+    "marks": [
+     [
+      "t",
+      99,
+      264,
+      "minutes",
+      "b",
+      30
+     ],
+     [
+      "t",
+      319,
+      264,
+      "hours",
+      "r",
+      30
+     ]
+    ],
+    "crop": [
+     -8,
+     -8,
+     434,
+     300
+    ]
+   },
+   {
+    "k": "own",
+    "marks": [
+     [
+      "t",
+      99,
+      264,
+      "minutes",
+      "b",
+      30
+     ],
+     [
+      "t",
+      319,
+      264,
+      "hours",
+      "r",
+      30
+     ],
+     [
+      "ring",
+      218,
+      -2,
+      202,
+      246,
+      "r"
+     ]
+    ],
+    "crop": [
+     -8,
+     -8,
+     434,
+     300
+    ]
+   }
+  ],
+  "pic": {
+   "first": true,
+   "see": []
+  }
  },
  "pre-0": {
   "asks": {"n": 5, "2": "What do we eat in the morning?"},
+  "asks": {
+   "n": 5,
+   "2": "What do we eat in the morning?"
+  },
   "goal": "We find: which comes first, lunch or breakfast?",
   "steps": [
    "We wake up in the morning.",
@@ -81,6 +185,10 @@
  },
  "wedo-2": {
   "asks": {"n": 5, "3": "How many minutes are in 1 hour?"},
+  "asks": {
+   "n": 5,
+   "3": "How many minutes are in 1 hour?"
+  },
   "goal": "We decide: is 1 hour shorter than 1 minute?",
   "steps": [
    "In 1 minute the long hand moves 1 small mark.",
@@ -95,10 +203,80 @@
    "1 minute is shorter."
   ],
   "answer": "False. 1 hour is longer than 1 minute.",
-  "keep": [-1, 0, 1, {"k": "bar", "rows": [{"lab": "1 minute", "parts": [[1, "", "r"]]}, {"lab": "1 hour", "parts": [[60, "60 minutes", "b"]]}]}, [{"k": "bar", "rows": [{"lab": "1 minute", "parts": [[1, "", "r"]]}, {"lab": "1 hour", "parts": [[60, "60 minutes", "b"]]}]}, {"k": "cards", "items": ["True", "False"], "now": [1]}]]
+  "keep": [
+   -1,
+   0,
+   1,
+   {
+    "k": "bar",
+    "rows": [
+     {
+      "lab": "1 minute",
+      "parts": [
+       [
+        1,
+        "",
+        "r"
+       ]
+      ]
+     },
+     {
+      "lab": "1 hour",
+      "parts": [
+       [
+        60,
+        "60 minutes",
+        "b"
+       ]
+      ]
+     }
+    ]
+   },
+   [
+    {
+     "k": "bar",
+     "rows": [
+      {
+       "lab": "1 minute",
+       "parts": [
+        [
+         1,
+         "",
+         "r"
+        ]
+       ]
+      },
+      {
+       "lab": "1 hour",
+       "parts": [
+        [
+         60,
+         "60 minutes",
+         "b"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "k": "cards",
+     "items": [
+      "True",
+      "False"
+     ],
+     "now": [
+      1
+     ]
+    }
+   ]
+  ]
  },
  "youdo-3": {
   "asks": {"n": 5, "2": "How many seconds are in 1 minute?"},
+  "asks": {
+   "n": 5,
+   "2": "How many seconds are in 1 minute?"
+  },
   "goal": "We find: the longer time, 1 second or 1 minute.",
   "steps": [
    "1 second is like 1 clap.",
@@ -132,12 +310,102 @@
   "pic": {
    "fp": "1qlgbjb",
    "see": [
-    ["Point to 12, 13, 14. Say them.", {"k": "own", "marks": [["ring", 4, 4, 192, 60]]}],
-    ["Each jump is 1 more. Jump from 14.", {"k": "own", "crop": [0, -42, 264, 112], "marks": [["path", "M39,0 Q68.0,-26 96,-2 M88,-2.5 L96,-1.5 L94.5,-10", "g"], ["t", 68.0, -26, "1 more", "g", 20], ["path", "M103,0 Q132.0,-26 160,-2 M152,-2.5 L160,-1.5 L158.5,-10", "g"], ["t", 132.0, -26, "1 more", "g", 20], ["path", "M167,0 Q196.0,-26 224,-2 M216,-2.5 L224,-1.5 L222.5,-10", "g"], ["t", 196.0, -26, "1 more", "g", 20], ["t", 228, 34, "?", "b", 30]]}],
-    ["So say the next number. Write it.", {"k": "own", "marks": [["ring", 196, 4, 64, 60]]}]
+    [
+     "Point to 12, 13, 14. Say them.",
+     {
+      "k": "own",
+      "marks": [
+       [
+        "ring",
+        4,
+        4,
+        192,
+        60
+       ]
+      ]
+     }
+    ],
+    [
+     "Each jump is 1 more. Jump from 14.",
+     {
+      "k": "own",
+      "crop": [
+       0,
+       -42,
+       264,
+       112
+      ],
+      "marks": [
+       [
+        "path",
+        "M39,0 Q68.0,-26 96,-2 M88,-2.5 L96,-1.5 L94.5,-10",
+        "g"
+       ],
+       [
+        "t",
+        68.0,
+        -26,
+        "1 more",
+        "g",
+        20
+       ],
+       [
+        "path",
+        "M103,0 Q132.0,-26 160,-2 M152,-2.5 L160,-1.5 L158.5,-10",
+        "g"
+       ],
+       [
+        "t",
+        132.0,
+        -26,
+        "1 more",
+        "g",
+        20
+       ],
+       [
+        "path",
+        "M167,0 Q196.0,-26 224,-2 M216,-2.5 L224,-1.5 L222.5,-10",
+        "g"
+       ],
+       [
+        "t",
+        196.0,
+        -26,
+        "1 more",
+        "g",
+        20
+       ],
+       [
+        "t",
+        228,
+        34,
+        "?",
+        "b",
+        30
+       ]
+      ]
+     }
+    ],
+    [
+     "So say the next number. Write it.",
+     {
+      "k": "own",
+      "marks": [
+       [
+        "ring",
+        196,
+        4,
+        64,
+        60
+       ]
+      ]
+     }
+    ]
    ]
   },
-  "box": ["15"]
+  "box": [
+   "15"
+  ]
  },
  "pre-1": {
   "goal": "We find: the number after 9.",
@@ -157,15 +425,109 @@
   "pic": {
    "fp": "3762bx",
    "see": [
-    ["Point to 7, 8, 9. Say them.", {"k": "own", "marks": [["ring", 4, 4, 192, 60]]}],
-    ["Each jump is 1 more. Jump from 9.", {"k": "own", "crop": [0, -42, 264, 112], "marks": [["path", "M39,0 Q68.0,-26 96,-2 M88,-2.5 L96,-1.5 L94.5,-10", "g"], ["t", 68.0, -26, "1 more", "g", 20], ["path", "M103,0 Q132.0,-26 160,-2 M152,-2.5 L160,-1.5 L158.5,-10", "g"], ["t", 132.0, -26, "1 more", "g", 20], ["path", "M167,0 Q196.0,-26 224,-2 M216,-2.5 L224,-1.5 L222.5,-10", "g"], ["t", 196.0, -26, "1 more", "g", 20], ["t", 228, 34, "?", "b", 30]]}],
-    ["So say the next number. Write it.", {"k": "own", "marks": [["ring", 196, 4, 64, 60]]}]
+    [
+     "Point to 7, 8, 9. Say them.",
+     {
+      "k": "own",
+      "marks": [
+       [
+        "ring",
+        4,
+        4,
+        192,
+        60
+       ]
+      ]
+     }
+    ],
+    [
+     "Each jump is 1 more. Jump from 9.",
+     {
+      "k": "own",
+      "crop": [
+       0,
+       -42,
+       264,
+       112
+      ],
+      "marks": [
+       [
+        "path",
+        "M39,0 Q68.0,-26 96,-2 M88,-2.5 L96,-1.5 L94.5,-10",
+        "g"
+       ],
+       [
+        "t",
+        68.0,
+        -26,
+        "1 more",
+        "g",
+        20
+       ],
+       [
+        "path",
+        "M103,0 Q132.0,-26 160,-2 M152,-2.5 L160,-1.5 L158.5,-10",
+        "g"
+       ],
+       [
+        "t",
+        132.0,
+        -26,
+        "1 more",
+        "g",
+        20
+       ],
+       [
+        "path",
+        "M167,0 Q196.0,-26 224,-2 M216,-2.5 L224,-1.5 L222.5,-10",
+        "g"
+       ],
+       [
+        "t",
+        196.0,
+        -26,
+        "1 more",
+        "g",
+        20
+       ],
+       [
+        "t",
+        228,
+        34,
+        "?",
+        "b",
+        30
+       ]
+      ]
+     }
+    ],
+    [
+     "So say the next number. Write it.",
+     {
+      "k": "own",
+      "marks": [
+       [
+        "ring",
+        196,
+        4,
+        64,
+        60
+       ]
+      ]
+     }
+    ]
    ]
   },
-  "box": ["10"]
+  "box": [
+   "10"
+  ]
  },
  "pre-2": {
   "asks": {"n": 4, "2": "Which hand stops first?"},
+  "asks": {
+   "n": 4,
+   "2": "Which hand stops first?"
+  },
   "goal": "We find: which hand is shorter.",
   "steps": [
    "Look at the 2 hands.",
@@ -183,14 +545,77 @@
   "pic": {
    "fp": "1un8wva",
    "see": [
-    ["Find the 2 hands. One is blue. One is red.", {"k": "own"}],
-    ["Put the 2 hands side by side. Start at the same line.", {"k": "own", "crop": [0, 0, 300, 232], "marks": [["line", 225, 70, 225, 130, "k"], ["path", "M225,85 h40 M225,86.5 h40 M225,83.5 h40 M225,88 h40 M225,82 h40", "b"], ["line", 225, 115, 287, 115, "r"]]}],
-    ["So circle the shorter hand.", [{"k": "own", "h": 230}, {"k": "gk", "p": [["opt", ["blue hand", "red hand"]]]}]]
+    [
+     "Find the 2 hands. One is blue. One is red.",
+     {
+      "k": "own"
+     }
+    ],
+    [
+     "Put the 2 hands side by side. Start at the same line.",
+     {
+      "k": "own",
+      "crop": [
+       0,
+       0,
+       300,
+       232
+      ],
+      "marks": [
+       [
+        "line",
+        225,
+        70,
+        225,
+        130,
+        "k"
+       ],
+       [
+        "path",
+        "M225,85 h40 M225,86.5 h40 M225,83.5 h40 M225,88 h40 M225,82 h40",
+        "b"
+       ],
+       [
+        "line",
+        225,
+        115,
+        287,
+        115,
+        "r"
+       ]
+      ]
+     }
+    ],
+    [
+     "So circle the shorter hand.",
+     [
+      {
+       "k": "own",
+       "h": 230
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "opt",
+         [
+          "blue hand",
+          "red hand"
+         ]
+        ]
+       ]
+      }
+     ]
+    ]
    ]
   }
  },
  "ido-0": {
   "asks": {"n": 4, "2": "Is a clap short or long?"},
+  "asks": {
+   "n": 4,
+   "2": "Is a clap short or long?"
+  },
   "goal": "We find: the unit for 1 clap.",
   "steps": [
    "Clap 1 time.",
@@ -207,21 +632,184 @@
   "pic": {
    "fp": "rwqac0",
    "make": [
-    ["Clap 1 time together.", {"k": "own"}],
-    ["Look at the clock before you clap.", {"k": "gk", "p": [["clk", 9, 0, {"lab": "before", "r": 80}]]}],
-    ["Clap 1 time. Look again. Did the hands move?", {"k": "gk", "p": [["row", ["clk", 9, 0, {"lab": "before", "r": 80}], ["clk", 9, 0, {"lab": "after", "r": 80}]]]}],
-    ["Put this card with a unit card. Which one fits?", [{"k": "own", "h": 170}, {"k": "cards", "items": ["seconds", "minutes", "hours"]}]]
+    [
+     "Clap 1 time together.",
+     {
+      "k": "own"
+     }
+    ],
+    [
+     "Look at the clock before you clap.",
+     {
+      "k": "gk",
+      "p": [
+       [
+        "clk",
+        9,
+        0,
+        {
+         "lab": "before",
+         "r": 80
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "Clap 1 time. Look again. Did the hands move?",
+     {
+      "k": "gk",
+      "p": [
+       [
+        "row",
+        [
+         "clk",
+         9,
+         0,
+         {
+          "lab": "before",
+          "r": 80
+         }
+        ],
+        [
+         "clk",
+         9,
+         0,
+         {
+          "lab": "after",
+          "r": 80
+         }
+        ]
+       ]
+      ]
+     }
+    ],
+    [
+     "Put this card with a unit card. Which one fits?",
+     [
+      {
+       "k": "own",
+       "h": 170
+      },
+      {
+       "k": "cards",
+       "items": [
+        "seconds",
+        "minutes",
+        "hours"
+       ]
+      }
+     ]
+    ]
    ],
    "see": [
-    ["Look at the card. Clap 1 time.", {"k": "own"}],
-    ["Look at the 2 clocks. Did the hands move?", [{"k": "own", "h": 150}, {"k": "gk", "p": [["row", ["clk", 9, 0, {"lab": "before", "r": 80}], ["clk", 9, 0, {"lab": "after", "r": 80}]]]}]],
-    ["Think of 1 clap. Is it like a wave, a shower or a plane trip?", [{"k": "own", "h": 150}, {"k": "gk", "p": [["row", ["em", "👋", "seconds: wave", 64], ["em", "🚿", "minutes: a shower", 64], ["em", "✈️", "hours: a plane trip", 64]]]}]],
-    ["So circle the unit.", [{"k": "own", "h": 170}, {"k": "gk", "p": [["opt", ["seconds", "minutes", "hours"]]]}]]
+    [
+     "Look at the card. Clap 1 time.",
+     {
+      "k": "own"
+     }
+    ],
+    [
+     "Look at the 2 clocks. Did the hands move?",
+     [
+      {
+       "k": "own",
+       "h": 150
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "row",
+         [
+          "clk",
+          9,
+          0,
+          {
+           "lab": "before",
+           "r": 80
+          }
+         ],
+         [
+          "clk",
+          9,
+          0,
+          {
+           "lab": "after",
+           "r": 80
+          }
+         ]
+        ]
+       ]
+      }
+     ]
+    ],
+    [
+     "Think of 1 clap. Is it like a wave, a shower or a plane trip?",
+     [
+      {
+       "k": "own",
+       "h": 150
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "row",
+         [
+          "em",
+          "👋",
+          "seconds: wave",
+          64
+         ],
+         [
+          "em",
+          "🚿",
+          "minutes: a shower",
+          64
+         ],
+         [
+          "em",
+          "✈️",
+          "hours: a plane trip",
+          64
+         ]
+        ]
+       ]
+      }
+     ]
+    ],
+    [
+     "So circle the unit.",
+     [
+      {
+       "k": "own",
+       "h": 170
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "opt",
+         [
+          "seconds",
+          "minutes",
+          "hours"
+         ]
+        ]
+       ]
+      }
+     ]
+    ]
    ]
   }
  },
  "wedo-0": {
   "asks": {"n": 4, "2": "Is a night of sleep short or long?"},
+  "asks": {
+   "n": 4,
+   "2": "Is a night of sleep short or long?"
+  },
   "goal": "We find: the unit for sleep at night.",
   "steps": [
    "We sleep all night.",
@@ -239,21 +827,184 @@
   "pic": {
    "fp": "1nujp81",
    "make": [
-    ["Close your eyes. Pretend to sleep all night.", {"k": "own"}],
-    ["Set a toy clock to bedtime: 8 at night.", {"k": "gk", "p": [["clk", 8, 0, {"lab": "go to bed", "r": 80}]]}],
-    ["Turn the hands to wake-up time: 6 in the morning.", {"k": "gk", "p": [["row", ["clk", 8, 0, {"lab": "go to bed", "r": 80}], ["clk", 6, 0, {"lab": "wake up", "r": 80}]]]}],
-    ["Put this card with a unit card. Which one fits?", [{"k": "own", "h": 170}, {"k": "cards", "items": ["seconds", "minutes", "hours"]}]]
+    [
+     "Close your eyes. Pretend to sleep all night.",
+     {
+      "k": "own"
+     }
+    ],
+    [
+     "Set a toy clock to bedtime: 8 at night.",
+     {
+      "k": "gk",
+      "p": [
+       [
+        "clk",
+        8,
+        0,
+        {
+         "lab": "go to bed",
+         "r": 80
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "Turn the hands to wake-up time: 6 in the morning.",
+     {
+      "k": "gk",
+      "p": [
+       [
+        "row",
+        [
+         "clk",
+         8,
+         0,
+         {
+          "lab": "go to bed",
+          "r": 80
+         }
+        ],
+        [
+         "clk",
+         6,
+         0,
+         {
+          "lab": "wake up",
+          "r": 80
+         }
+        ]
+       ]
+      ]
+     }
+    ],
+    [
+     "Put this card with a unit card. Which one fits?",
+     [
+      {
+       "k": "own",
+       "h": 170
+      },
+      {
+       "k": "cards",
+       "items": [
+        "seconds",
+        "minutes",
+        "hours"
+       ]
+      }
+     ]
+    ]
    ],
    "see": [
-    ["Look at the card. Think of all night.", {"k": "own"}],
-    ["Look at the 2 clocks. The short hand moved a lot.", [{"k": "own", "h": 150}, {"k": "gk", "p": [["row", ["clk", 8, 0, {"lab": "go to bed", "r": 80}], ["clk", 6, 0, {"lab": "wake up", "r": 80}]]]}]],
-    ["Think of sleep. Is it like a wave, a shower or a plane trip?", [{"k": "own", "h": 150}, {"k": "gk", "p": [["row", ["em", "👋", "seconds: wave", 64], ["em", "🚿", "minutes: a shower", 64], ["em", "✈️", "hours: a plane trip", 64]]]}]],
-    ["So circle the unit.", [{"k": "own", "h": 170}, {"k": "gk", "p": [["opt", ["seconds", "minutes", "hours"]]]}]]
+    [
+     "Look at the card. Think of all night.",
+     {
+      "k": "own"
+     }
+    ],
+    [
+     "Look at the 2 clocks. The short hand moved a lot.",
+     [
+      {
+       "k": "own",
+       "h": 150
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "row",
+         [
+          "clk",
+          8,
+          0,
+          {
+           "lab": "go to bed",
+           "r": 80
+          }
+         ],
+         [
+          "clk",
+          6,
+          0,
+          {
+           "lab": "wake up",
+           "r": 80
+          }
+         ]
+        ]
+       ]
+      }
+     ]
+    ],
+    [
+     "Think of sleep. Is it like a wave, a shower or a plane trip?",
+     [
+      {
+       "k": "own",
+       "h": 150
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "row",
+         [
+          "em",
+          "👋",
+          "seconds: wave",
+          64
+         ],
+         [
+          "em",
+          "🚿",
+          "minutes: a shower",
+          64
+         ],
+         [
+          "em",
+          "✈️",
+          "hours: a plane trip",
+          64
+         ]
+        ]
+       ]
+      }
+     ]
+    ],
+    [
+     "So circle the unit.",
+     [
+      {
+       "k": "own",
+       "h": 170
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "opt",
+         [
+          "seconds",
+          "minutes",
+          "hours"
+         ]
+        ]
+       ]
+      }
+     ]
+    ]
    ]
   }
  },
  "wedo-1": {
   "asks": {"n": 4, "2": "Is brushing like a shower or plane trip?"},
+  "asks": {
+   "n": 4,
+   "2": "Is brushing like a shower or plane trip?"
+  },
   "goal": "We find: the unit for brushing your teeth.",
   "steps": [
    "Brush all your teeth. It takes longer than a clap.",
@@ -270,53 +1021,201 @@
   "pic": {
    "fp": "lkhx8h",
    "make": [
-    ["Pretend to brush all your teeth: top and bottom.", {"k": "own"}],
-    ["Set a toy clock to 7. Start to brush.", {"k": "gk", "p": [["clk", 7, 0, {"lab": "start", "r": 80}]]}],
-    ["Finish. Look: the long hand moved a little.", {"k": "gk", "p": [["row", ["clk", 7, 0, {"lab": "start", "r": 80}], ["clk", 7, 2, {"lab": "finish", "r": 80}]]]}],
-    ["Put this card with a unit card. Which one fits?", [{"k": "own", "h": 170}, {"k": "cards", "items": ["seconds", "minutes", "hours"]}]]
+    [
+     "Pretend to brush all your teeth: top and bottom.",
+     {
+      "k": "own"
+     }
+    ],
+    [
+     "Set a toy clock to 7. Start to brush.",
+     {
+      "k": "gk",
+      "p": [
+       [
+        "clk",
+        7,
+        0,
+        {
+         "lab": "start",
+         "r": 80
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "Finish. Look: the long hand moved a little.",
+     {
+      "k": "gk",
+      "p": [
+       [
+        "row",
+        [
+         "clk",
+         7,
+         0,
+         {
+          "lab": "start",
+          "r": 80
+         }
+        ],
+        [
+         "clk",
+         7,
+         2,
+         {
+          "lab": "finish",
+          "r": 80
+         }
+        ]
+       ]
+      ]
+     }
+    ],
+    [
+     "Put this card with a unit card. Which one fits?",
+     [
+      {
+       "k": "own",
+       "h": 170
+      },
+      {
+       "k": "cards",
+       "items": [
+        "seconds",
+        "minutes",
+        "hours"
+       ]
+      }
+     ]
+    ]
    ],
    "see": [
-    ["Look at the card. Think of brushing all your teeth.", {"k": "own"}],
-    ["Look at the 2 clocks. The long hand moved a little.", [{"k": "own", "h": 150}, {"k": "gk", "p": [["row", ["clk", 7, 0, {"lab": "start", "r": 80}], ["clk", 7, 2, {"lab": "finish", "r": 80}]]]}]],
-    ["Think of brushing. Is it like a wave, a shower or a plane trip?", [{"k": "own", "h": 150}, {"k": "gk", "p": [["row", ["em", "👋", "seconds: wave", 64], ["em", "🚿", "minutes: a shower", 64], ["em", "✈️", "hours: a plane trip", 64]]]}]],
-    ["So circle the unit.", [{"k": "own", "h": 170}, {"k": "gk", "p": [["opt", ["seconds", "minutes", "hours"]]]}]]
+    [
+     "Look at the card. Think of brushing all your teeth.",
+     {
+      "k": "own"
+     }
+    ],
+    [
+     "Look at the 2 clocks. The long hand moved a little.",
+     [
+      {
+       "k": "own",
+       "h": 150
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "row",
+         [
+          "clk",
+          7,
+          0,
+          {
+           "lab": "start",
+           "r": 80
+          }
+         ],
+         [
+          "clk",
+          7,
+          2,
+          {
+           "lab": "finish",
+           "r": 80
+          }
+         ]
+        ]
+       ]
+      }
+     ]
+    ],
+    [
+     "Think of brushing. Is it like a wave, a shower or a plane trip?",
+     [
+      {
+       "k": "own",
+       "h": 150
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "row",
+         [
+          "em",
+          "👋",
+          "seconds: wave",
+          64
+         ],
+         [
+          "em",
+          "🚿",
+          "minutes: a shower",
+          64
+         ],
+         [
+          "em",
+          "✈️",
+          "hours: a plane trip",
+          64
+         ]
+        ]
+       ]
+      }
+     ]
+    ],
+    [
+     "So circle the unit.",
+     [
+      {
+       "k": "own",
+       "h": 170
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "opt",
+         [
+          "seconds",
+          "minutes",
+          "hours"
+         ]
+        ]
+       ]
+      }
+     ]
+    ]
    ]
   }
  },
  "wedo-3": {
-  "asks": {"n": 4, "2": "Does faster mean more or less time?"},
-  "goal": "We find: who was faster.",
+  "asks": {"n": 4, "2": "Which is more: 60 or 10?"},
+  "goal": "We find: the longer time, 10 seconds or 1 minute.",
   "steps": [
-   "Ali took 9 seconds. Sara took 12 seconds.",
-   "9 is less than 12.",
-   "Faster means less time.",
-   "So Ali was faster. Circle Ali."
+   "Read the stopwatch: 60 seconds.",
+   "60 seconds is 1 minute.",
+   "60 is more than 10.",
+   "So 1 minute is the longer time. Circle 1 minute."
   ],
-  "why": "The faster child takes less time.",
+  "why": "1 minute is 60 seconds, and 60 is more than 10.",
   "say": [
-   "9 is less than 12.",
-   "Less time is faster.",
-   "Ali was faster."
+   "1 minute is 60 seconds.",
+   "60 is more than 10.",
+   "1 minute is longer."
   ],
-  "answer": "Ali was faster. 9 seconds is less time than 12 seconds.",
-  "pic": {
-   "fp": "1fz2t5w",
-   "make": [
-    ["Make a row of cubes for Ali: 9 cubes.", {"k": "bar", "rows": [{"lab": "Ali", "n": [9, 1, "", "b"]}]}],
-    ["Make a row of cubes for Sara: 12 cubes.", {"k": "bar", "rows": [{"lab": "Ali", "n": [9, 1, "", "b"]}, {"lab": "Sara", "n": [12, 1, "", "g"]}]}],
-    ["1 cube is 1 second. Which row is less time?", {"k": "bar", "rows": [{"lab": "Ali", "n": [9, 1, "", "b"]}, {"lab": "Sara", "n": [12, 1, "", "g"]}]}]
-   ],
-   "see": [
-    ["Read the times. Ali: 9 seconds. Sara: 12 seconds.", {"k": "own"}],
-    ["Both start at 0. Mark when Ali stops: 9.", [{"k": "own", "h": 150, "marks": [["path", "M4,66 h410 v62 h-410 Z", "b"]]}, {"k": "line", "lo": 0, "hi": 13, "step": 1, "pts": [[9, "Ali", "b"]]}]],
-    ["Mark when Sara stops: 12.", [{"k": "own", "h": 150, "marks": [["path", "M4,128 h410 v62 h-410 Z", "b"]]}, {"k": "line", "lo": 0, "hi": 13, "step": 1, "pts": [[9, "Ali", "b"], [12, "Sara", "g"]]}]],
-    ["Faster means less time. Who stopped first?", [{"k": "own", "h": 150}, {"k": "line", "lo": 0, "hi": 13, "step": 1, "pts": [[9, "Ali", "b"], [12, "Sara", "g"]]}]],
-    ["So circle the name.", [{"k": "own"}, {"k": "gk", "p": [["opt", ["Ali", "Sara"]]]}]]
-   ]
-  }
+  "answer": "1 minute is longer than 10 seconds."
  },
  "youdo-0": {
   "asks": {"n": 4, "2": "Is a blink short or long?"},
+  "asks": {
+   "n": 4,
+   "2": "Is a blink short or long?"
+  },
   "goal": "We find: the unit for a blink.",
   "steps": [
    "Blink 1 time.",
@@ -333,21 +1232,184 @@
   "pic": {
    "fp": "kvzdpa",
    "make": [
-    ["Blink 1 time together.", {"k": "own"}],
-    ["Look at the clock before you blink.", {"k": "gk", "p": [["clk", 9, 0, {"lab": "before", "r": 80}]]}],
-    ["Blink 1 time. Look again. Did the hands move?", {"k": "gk", "p": [["row", ["clk", 9, 0, {"lab": "before", "r": 80}], ["clk", 9, 0, {"lab": "after", "r": 80}]]]}],
-    ["Put this card with a unit card. Which one fits?", [{"k": "own", "h": 170}, {"k": "cards", "items": ["seconds", "minutes", "hours"]}]]
+    [
+     "Blink 1 time together.",
+     {
+      "k": "own"
+     }
+    ],
+    [
+     "Look at the clock before you blink.",
+     {
+      "k": "gk",
+      "p": [
+       [
+        "clk",
+        9,
+        0,
+        {
+         "lab": "before",
+         "r": 80
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "Blink 1 time. Look again. Did the hands move?",
+     {
+      "k": "gk",
+      "p": [
+       [
+        "row",
+        [
+         "clk",
+         9,
+         0,
+         {
+          "lab": "before",
+          "r": 80
+         }
+        ],
+        [
+         "clk",
+         9,
+         0,
+         {
+          "lab": "after",
+          "r": 80
+         }
+        ]
+       ]
+      ]
+     }
+    ],
+    [
+     "Put this card with a unit card. Which one fits?",
+     [
+      {
+       "k": "own",
+       "h": 170
+      },
+      {
+       "k": "cards",
+       "items": [
+        "seconds",
+        "minutes",
+        "hours"
+       ]
+      }
+     ]
+    ]
    ],
    "see": [
-    ["Look at the card. Blink 1 time.", {"k": "own"}],
-    ["Look at the 2 clocks. Did the hands move?", [{"k": "own", "h": 150}, {"k": "gk", "p": [["row", ["clk", 9, 0, {"lab": "before", "r": 80}], ["clk", 9, 0, {"lab": "after", "r": 80}]]]}]],
-    ["Think of 1 blink. Is it like a wave, a shower or a plane trip?", [{"k": "own", "h": 150}, {"k": "gk", "p": [["row", ["em", "👋", "seconds: wave", 64], ["em", "🚿", "minutes: a shower", 64], ["em", "✈️", "hours: a plane trip", 64]]]}]],
-    ["So circle the unit.", [{"k": "own", "h": 170}, {"k": "gk", "p": [["opt", ["seconds", "minutes", "hours"]]]}]]
+    [
+     "Look at the card. Blink 1 time.",
+     {
+      "k": "own"
+     }
+    ],
+    [
+     "Look at the 2 clocks. Did the hands move?",
+     [
+      {
+       "k": "own",
+       "h": 150
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "row",
+         [
+          "clk",
+          9,
+          0,
+          {
+           "lab": "before",
+           "r": 80
+          }
+         ],
+         [
+          "clk",
+          9,
+          0,
+          {
+           "lab": "after",
+           "r": 80
+          }
+         ]
+        ]
+       ]
+      }
+     ]
+    ],
+    [
+     "Think of 1 blink. Is it like a wave, a shower or a plane trip?",
+     [
+      {
+       "k": "own",
+       "h": 150
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "row",
+         [
+          "em",
+          "👋",
+          "seconds: wave",
+          64
+         ],
+         [
+          "em",
+          "🚿",
+          "minutes: a shower",
+          64
+         ],
+         [
+          "em",
+          "✈️",
+          "hours: a plane trip",
+          64
+         ]
+        ]
+       ]
+      }
+     ]
+    ],
+    [
+     "So circle the unit.",
+     [
+      {
+       "k": "own",
+       "h": 170
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "opt",
+         [
+          "seconds",
+          "minutes",
+          "hours"
+         ]
+        ]
+       ]
+      }
+     ]
+    ]
    ]
   }
  },
  "youdo-1": {
   "asks": {"n": 4, "2": "Is a school day short or long?"},
+  "asks": {
+   "n": 4,
+   "2": "Is a school day short or long?"
+  },
   "goal": "We find: the unit for a school day.",
   "steps": [
    "A school day has many lessons.",
@@ -364,21 +1426,184 @@
   "pic": {
    "fp": "119k8qd",
    "make": [
-    ["Tell a friend all the things you do at school.", {"k": "own"}],
-    ["Set a toy clock to 7, the start of school.", {"k": "gk", "p": [["clk", 7, 0, {"lab": "start school", "r": 80}]]}],
-    ["Turn the hands to 1, time to go home.", {"k": "gk", "p": [["row", ["clk", 7, 0, {"lab": "start school", "r": 80}], ["clk", 1, 0, {"lab": "go home", "r": 80}]]]}],
-    ["Put this card with a unit card. Which one fits?", [{"k": "own", "h": 170}, {"k": "cards", "items": ["seconds", "minutes", "hours"]}]]
+    [
+     "Tell a friend all the things you do at school.",
+     {
+      "k": "own"
+     }
+    ],
+    [
+     "Set a toy clock to 7, the start of school.",
+     {
+      "k": "gk",
+      "p": [
+       [
+        "clk",
+        7,
+        0,
+        {
+         "lab": "start school",
+         "r": 80
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "Turn the hands to 1, time to go home.",
+     {
+      "k": "gk",
+      "p": [
+       [
+        "row",
+        [
+         "clk",
+         7,
+         0,
+         {
+          "lab": "start school",
+          "r": 80
+         }
+        ],
+        [
+         "clk",
+         1,
+         0,
+         {
+          "lab": "go home",
+          "r": 80
+         }
+        ]
+       ]
+      ]
+     }
+    ],
+    [
+     "Put this card with a unit card. Which one fits?",
+     [
+      {
+       "k": "own",
+       "h": 170
+      },
+      {
+       "k": "cards",
+       "items": [
+        "seconds",
+        "minutes",
+        "hours"
+       ]
+      }
+     ]
+    ]
    ],
    "see": [
-    ["Look at the card. Think of a whole school day.", {"k": "own"}],
-    ["Look at the 2 clocks. The short hand moved a lot.", [{"k": "own", "h": 150}, {"k": "gk", "p": [["row", ["clk", 7, 0, {"lab": "start school", "r": 80}], ["clk", 1, 0, {"lab": "go home", "r": 80}]]]}]],
-    ["Think of a school day. Is it like a wave, a shower or a plane trip?", [{"k": "own", "h": 150}, {"k": "gk", "p": [["row", ["em", "👋", "seconds: wave", 64], ["em", "🚿", "minutes: a shower", 64], ["em", "✈️", "hours: a plane trip", 64]]]}]],
-    ["So circle the unit.", [{"k": "own", "h": 170}, {"k": "gk", "p": [["opt", ["seconds", "minutes", "hours"]]]}]]
+    [
+     "Look at the card. Think of a whole school day.",
+     {
+      "k": "own"
+     }
+    ],
+    [
+     "Look at the 2 clocks. The short hand moved a lot.",
+     [
+      {
+       "k": "own",
+       "h": 150
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "row",
+         [
+          "clk",
+          7,
+          0,
+          {
+           "lab": "start school",
+           "r": 80
+          }
+         ],
+         [
+          "clk",
+          1,
+          0,
+          {
+           "lab": "go home",
+           "r": 80
+          }
+         ]
+        ]
+       ]
+      }
+     ]
+    ],
+    [
+     "Think of a school day. Is it like a wave, a shower or a plane trip?",
+     [
+      {
+       "k": "own",
+       "h": 150
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "row",
+         [
+          "em",
+          "👋",
+          "seconds: wave",
+          64
+         ],
+         [
+          "em",
+          "🚿",
+          "minutes: a shower",
+          64
+         ],
+         [
+          "em",
+          "✈️",
+          "hours: a plane trip",
+          64
+         ]
+        ]
+       ]
+      }
+     ]
+    ],
+    [
+     "So circle the unit.",
+     [
+      {
+       "k": "own",
+       "h": 170
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "opt",
+         [
+          "seconds",
+          "minutes",
+          "hours"
+         ]
+        ]
+       ]
+      }
+     ]
+    ]
    ]
   }
  },
  "youdo-2": {
   "asks": {"n": 4, "2": "Is lunch like a shower or plane trip?"},
+  "asks": {
+   "n": 4,
+   "2": "Is lunch like a shower or plane trip?"
+  },
   "goal": "We find: the unit for eating lunch.",
   "steps": [
    "Eat all your lunch. It takes longer than a clap.",
@@ -395,21 +1620,184 @@
   "pic": {
    "fp": "14c9632",
    "make": [
-    ["Pretend to eat lunch. Take many bites.", {"k": "own"}],
-    ["Set a toy clock to 12. Start lunch.", {"k": "gk", "p": [["clk", 12, 0, {"lab": "start", "r": 80}]]}],
-    ["Finish. Look: the long hand moved.", {"k": "gk", "p": [["row", ["clk", 12, 0, {"lab": "start", "r": 80}], ["clk", 12, 20, {"lab": "finish", "r": 80}]]]}],
-    ["Put this card with a unit card. Which one fits?", [{"k": "own", "h": 170}, {"k": "cards", "items": ["seconds", "minutes", "hours"]}]]
+    [
+     "Pretend to eat lunch. Take many bites.",
+     {
+      "k": "own"
+     }
+    ],
+    [
+     "Set a toy clock to 12. Start lunch.",
+     {
+      "k": "gk",
+      "p": [
+       [
+        "clk",
+        12,
+        0,
+        {
+         "lab": "start",
+         "r": 80
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "Finish. Look: the long hand moved.",
+     {
+      "k": "gk",
+      "p": [
+       [
+        "row",
+        [
+         "clk",
+         12,
+         0,
+         {
+          "lab": "start",
+          "r": 80
+         }
+        ],
+        [
+         "clk",
+         12,
+         20,
+         {
+          "lab": "finish",
+          "r": 80
+         }
+        ]
+       ]
+      ]
+     }
+    ],
+    [
+     "Put this card with a unit card. Which one fits?",
+     [
+      {
+       "k": "own",
+       "h": 170
+      },
+      {
+       "k": "cards",
+       "items": [
+        "seconds",
+        "minutes",
+        "hours"
+       ]
+      }
+     ]
+    ]
    ],
    "see": [
-    ["Look at the card. Think of eating all your lunch.", {"k": "own"}],
-    ["Look at the 2 clocks. The long hand moved. The short hand moved very little.", [{"k": "own", "h": 150}, {"k": "gk", "p": [["row", ["clk", 12, 0, {"lab": "start", "r": 80}], ["clk", 12, 20, {"lab": "finish", "r": 80}]]]}]],
-    ["Think of lunch. Is it like a wave, a shower or a plane trip?", [{"k": "own", "h": 150}, {"k": "gk", "p": [["row", ["em", "👋", "seconds: wave", 64], ["em", "🚿", "minutes: a shower", 64], ["em", "✈️", "hours: a plane trip", 64]]]}]],
-    ["So circle the unit.", [{"k": "own", "h": 170}, {"k": "gk", "p": [["opt", ["seconds", "minutes", "hours"]]]}]]
+    [
+     "Look at the card. Think of eating all your lunch.",
+     {
+      "k": "own"
+     }
+    ],
+    [
+     "Look at the 2 clocks. The long hand moved. The short hand moved very little.",
+     [
+      {
+       "k": "own",
+       "h": 150
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "row",
+         [
+          "clk",
+          12,
+          0,
+          {
+           "lab": "start",
+           "r": 80
+          }
+         ],
+         [
+          "clk",
+          12,
+          20,
+          {
+           "lab": "finish",
+           "r": 80
+          }
+         ]
+        ]
+       ]
+      }
+     ]
+    ],
+    [
+     "Think of lunch. Is it like a wave, a shower or a plane trip?",
+     [
+      {
+       "k": "own",
+       "h": 150
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "row",
+         [
+          "em",
+          "👋",
+          "seconds: wave",
+          64
+         ],
+         [
+          "em",
+          "🚿",
+          "minutes: a shower",
+          64
+         ],
+         [
+          "em",
+          "✈️",
+          "hours: a plane trip",
+          64
+         ]
+        ]
+       ]
+      }
+     ]
+    ],
+    [
+     "So circle the unit.",
+     [
+      {
+       "k": "own",
+       "h": 170
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "opt",
+         [
+          "seconds",
+          "minutes",
+          "hours"
+         ]
+        ]
+       ]
+      }
+     ]
+    ]
    ]
   }
  },
  "youdo-4": {
   "asks": {"n": 4, "3": "Which number is over the s?"},
+  "asks": {
+   "n": 4,
+   "3": "Which number is over the s?"
+  },
   "goal": "We find: how many seconds the stopwatch shows.",
   "steps": [
    "The m shows 00. That is no minutes.",
@@ -427,21 +1815,126 @@
   "pic": {
    "fp": "1rt30s8",
    "make": [
-    ["Look at a real stopwatch. Find the letters m and s.", {"k": "own", "marks": [["path", "M60,172 h34 v36 h-34 Z", "r"], ["path", "M159,172 h34 v36 h-34 Z", "r"]]}],
-    ["Start it. Watch the number over the s go up.", {"k": "own", "marks": [["fill", 146, 116, 64, 48, "w"], ["t", 175.6, 143, "03", "k", 56]]}],
-    ["Stop it at the number on the card. Say the number.", {"k": "own", "marks": [["path", "M139,112 h74 v96 h-74 Z", "r"]]}]
+    [
+     "Look at a real stopwatch. Find the letters m and s.",
+     {
+      "k": "own",
+      "marks": [
+       [
+        "path",
+        "M60,172 h34 v36 h-34 Z",
+        "r"
+       ],
+       [
+        "path",
+        "M159,172 h34 v36 h-34 Z",
+        "r"
+       ]
+      ]
+     }
+    ],
+    [
+     "Start it. Watch the number over the s go up.",
+     {
+      "k": "own",
+      "marks": [
+       [
+        "fill",
+        146,
+        116,
+        64,
+        48,
+        "w"
+       ],
+       [
+        "t",
+        175.6,
+        143,
+        "03",
+        "k",
+        56
+       ]
+      ]
+     }
+    ],
+    [
+     "Stop it at the number on the card. Say the number.",
+     {
+      "k": "own",
+      "marks": [
+       [
+        "path",
+        "M139,112 h74 v96 h-74 Z",
+        "r"
+       ]
+      ]
+     }
+    ]
    ],
    "see": [
-    ["Look at the stopwatch. It counts time.", {"k": "own"}],
-    ["m is for minutes. It shows 00: no minutes.", {"k": "own", "marks": [["path", "M36,112 h80 v96 h-80 Z", "r"]]}],
-    ["s is for seconds. Look at the number over the s.", {"k": "own", "marks": [["path", "M139,112 h74 v96 h-74 Z", "r"]]}],
-    ["So write the number of seconds.", [{"k": "own", "h": 230}, {"k": "gk", "p": [["eq", "[?] seconds", 44]]}]]
+    [
+     "Look at the stopwatch. It counts time.",
+     {
+      "k": "own"
+     }
+    ],
+    [
+     "m is for minutes. It shows 00: no minutes.",
+     {
+      "k": "own",
+      "marks": [
+       [
+        "path",
+        "M36,112 h80 v96 h-80 Z",
+        "r"
+       ]
+      ]
+     }
+    ],
+    [
+     "s is for seconds. Look at the number over the s.",
+     {
+      "k": "own",
+      "marks": [
+       [
+        "path",
+        "M139,112 h74 v96 h-74 Z",
+        "r"
+       ]
+      ]
+     }
+    ],
+    [
+     "So write the number of seconds.",
+     [
+      {
+       "k": "own",
+       "h": 230
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "eq",
+         "[?] seconds",
+         44
+        ]
+       ]
+      }
+     ]
+    ]
    ]
   },
-  "fill": ["12"]
+  "fill": [
+   "12"
+  ]
  },
  "youdo-5": {
   "asks": {"n": 4, "1": "Which is least: 24, 9 or 12?"},
+  "asks": {
+   "n": 4,
+   "1": "Which is least: 24, 9 or 12?"
+  },
   "goal": "We find: who was fastest.",
   "steps": [
    "Read the times: Ali 24, Sara 9, Omar 12.",
@@ -459,21 +1952,264 @@
   "pic": {
    "fp": "i9u8v4",
    "make": [
-    ["Make a row of cubes for Ali: 24 cubes.", {"k": "bar", "rows": [{"lab": "Ali", "n": [24, 1, "", "b"]}]}],
-    ["Make rows for Sara and Omar: 9 cubes and 12 cubes.", {"k": "bar", "rows": [{"lab": "Ali", "n": [24, 1, "", "b"]}, {"lab": "Sara", "n": [9, 1, "", "g"]}, {"lab": "Omar", "n": [12, 1, "", "p"]}]}],
-    ["1 cube is 1 second. Which row is the least time?", {"k": "bar", "rows": [{"lab": "Ali", "n": [24, 1, "", "b"]}, {"lab": "Sara", "n": [9, 1, "", "g"]}, {"lab": "Omar", "n": [12, 1, "", "p"]}]}]
+    [
+     "Make a row of cubes for Ali: 24 cubes.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "lab": "Ali",
+        "n": [
+         24,
+         1,
+         "",
+         "b"
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "Make rows for Sara and Omar: 9 cubes and 12 cubes.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "lab": "Ali",
+        "n": [
+         24,
+         1,
+         "",
+         "b"
+        ]
+       },
+       {
+        "lab": "Sara",
+        "n": [
+         9,
+         1,
+         "",
+         "g"
+        ]
+       },
+       {
+        "lab": "Omar",
+        "n": [
+         12,
+         1,
+         "",
+         "p"
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "1 cube is 1 second. Which row is the least time?",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "lab": "Ali",
+        "n": [
+         24,
+         1,
+         "",
+         "b"
+        ]
+       },
+       {
+        "lab": "Sara",
+        "n": [
+         9,
+         1,
+         "",
+         "g"
+        ]
+       },
+       {
+        "lab": "Omar",
+        "n": [
+         12,
+         1,
+         "",
+         "p"
+        ]
+       }
+      ]
+     }
+    ]
    ],
    "see": [
-    ["Read the 3 times.", {"k": "own"}],
-    ["All start at 0. Mark when Ali stops: 24.", [{"k": "own", "h": 160, "marks": [["path", "M4,64 h410 v60 h-410 Z", "b"]]}, {"k": "line", "lo": 0, "hi": 25, "step": 1, "pts": [[24, "Ali", "b"]], "lab": [0, 3, 6, 9, 12, 15, 18, 21, 24]}]],
-    ["Mark when Sara stops: 9. Mark when Omar stops: 12.", [{"k": "own", "h": 160, "marks": [["path", "M4,124 h410 v120 h-410 Z", "b"]]}, {"k": "line", "lo": 0, "hi": 25, "step": 1, "pts": [[24, "Ali", "b"], [9, "Sara", "g"], [12, "Omar", "p"]], "lab": [0, 3, 6, 9, 12, 15, 18, 21, 24]}]],
-    ["Fastest means the least time. Who stopped first?", [{"k": "own", "h": 160}, {"k": "line", "lo": 0, "hi": 25, "step": 1, "pts": [[24, "Ali", "b"], [9, "Sara", "g"], [12, "Omar", "p"]], "lab": [0, 3, 6, 9, 12, 15, 18, 21, 24]}]],
-    ["So circle the name.", [{"k": "own"}, {"k": "gk", "p": [["opt", ["Ali", "Sara", "Omar"]]]}]]
+    [
+     "Read the 3 times.",
+     {
+      "k": "own"
+     }
+    ],
+    [
+     "All start at 0. Mark when Ali stops: 24.",
+     [
+      {
+       "k": "own",
+       "h": 160,
+       "marks": [
+        [
+         "path",
+         "M4,64 h410 v60 h-410 Z",
+         "b"
+        ]
+       ]
+      },
+      {
+       "k": "line",
+       "lo": 0,
+       "hi": 25,
+       "step": 1,
+       "pts": [
+        [
+         24,
+         "Ali",
+         "b"
+        ]
+       ],
+       "lab": [
+        0,
+        3,
+        6,
+        9,
+        12,
+        15,
+        18,
+        21,
+        24
+       ]
+      }
+     ]
+    ],
+    [
+     "Mark when Sara stops: 9. Mark when Omar stops: 12.",
+     [
+      {
+       "k": "own",
+       "h": 160,
+       "marks": [
+        [
+         "path",
+         "M4,124 h410 v120 h-410 Z",
+         "b"
+        ]
+       ]
+      },
+      {
+       "k": "line",
+       "lo": 0,
+       "hi": 25,
+       "step": 1,
+       "pts": [
+        [
+         24,
+         "Ali",
+         "b"
+        ],
+        [
+         9,
+         "Sara",
+         "g"
+        ],
+        [
+         12,
+         "Omar",
+         "p"
+        ]
+       ],
+       "lab": [
+        0,
+        3,
+        6,
+        9,
+        12,
+        15,
+        18,
+        21,
+        24
+       ]
+      }
+     ]
+    ],
+    [
+     "Fastest means the least time. Who stopped first?",
+     [
+      {
+       "k": "own",
+       "h": 160
+      },
+      {
+       "k": "line",
+       "lo": 0,
+       "hi": 25,
+       "step": 1,
+       "pts": [
+        [
+         24,
+         "Ali",
+         "b"
+        ],
+        [
+         9,
+         "Sara",
+         "g"
+        ],
+        [
+         12,
+         "Omar",
+         "p"
+        ]
+       ],
+       "lab": [
+        0,
+        3,
+        6,
+        9,
+        12,
+        15,
+        18,
+        21,
+        24
+       ]
+      }
+     ]
+    ],
+    [
+     "So circle the name.",
+     [
+      {
+       "k": "own"
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "opt",
+         [
+          "Ali",
+          "Sara",
+          "Omar"
+         ]
+        ]
+       ]
+      }
+     ]
+    ]
    ]
   }
  },
  "youdo-6": {
   "asks": {"n": 4, "1": "Does faster mean more or less time?"},
+  "asks": {
+   "n": 4,
+   "1": "Does faster mean more or less time?"
+  },
   "goal": "We find: an answer that works.",
   "steps": [
    "Ali takes 10 seconds.",
@@ -487,25 +2223,122 @@
    "8 seconds"
   ],
   "answer": "8 seconds · 6 seconds. Any number from 1 to 9 is right.",
-  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["? seconds"]}]], "write": [{"k": "eq", "rows": ["? seconds"]}, {"k": "eq", "rows": ["? seconds"]}, {"k": "eq", "rows": ["8 seconds"]}, {"k": "eq", "rows": ["8 seconds", "6 seconds"]}]}
+  "pic": {
+   "first": true,
+   "see": [
+    [
+     "Look at the question. What can we choose?",
+     {
+      "k": "eq",
+      "rows": [
+       "? seconds"
+      ]
+     }
+    ]
+   ],
+   "write": [
+    {
+     "k": "eq",
+     "rows": [
+      "? seconds"
+     ]
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "? seconds"
+     ]
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "8 seconds"
+     ]
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "8 seconds",
+      "6 seconds"
+     ]
+    }
+   ]
+  }
  },
  "exit-0": {
-  "goal": "We decide: does 1 jump take seconds, minutes or hours?",
+  "goal": "We decide: does it take seconds, minutes or hours to take a bath?",
   "steps": [
-   "Think about 1 jump. How long does it take?",
-   "1 jump is very short.",
-   "So 1 jump takes seconds. Circle seconds."
+   "Think: take a bath. How long does it take?",
+   "Longer than a clap. Not as long as a school day.",
+   "So it takes minutes. Circle minutes."
   ],
-  "why": "Seconds are for very short things.",
+  "why": "A bath takes about 20 minutes.",
   "say": [
-   "1 jump is very short.",
-   "Seconds are very short."
+   "It is short.",
+   "It takes minutes."
   ],
-  "answer": "seconds",
-  "keep": [{"k": "gk", "p": [["opt", ["seconds", "minutes", "hours"], {"per": 3}]]}, {"k": "gk", "p": [["em", "🦘", "jump 1 time"]]}, {"k": "gk", "p": [["opt", [["very short", "now"], "long", "very long"], {"per": 3}]]}, {"k": "gk", "p": [["opt", [["seconds", "now"], "minutes", "hours"], {"per": 3}]]}]
+  "answer": "minutes",
+  "keep": [
+   {
+    "k": "gk",
+    "p": [
+     [
+      "em",
+      "🛁",
+      "take a bath"
+     ]
+    ]
+   },
+   {
+    "k": "gk",
+    "p": [
+     [
+      "opt",
+      [
+       "very short",
+       [
+        "short",
+        "now"
+       ],
+       "long"
+      ],
+      {
+       "per": 3
+      }
+     ]
+    ]
+   },
+   {
+    "k": "gk",
+    "p": [
+     [
+      "opt",
+      [
+       "seconds",
+       [
+        "minutes",
+        "now"
+       ],
+       "hours"
+      ],
+      {
+       "per": 3
+      }
+     ]
+    ]
+   }
+  ],
+  "pic": {
+   "first": true,
+   "see": []
+  }
  },
  "youdo-7": {
   "asks": {"n": 4, "1": "Which is less: 11 or 8?"},
+  "asks": {
+   "n": 4,
+   "1": "Which is less: 11 or 8?"
+  },
   "goal": "We find: who was faster.",
   "steps": [
    "Noor took 11 seconds. Hamad took 8 seconds.",
@@ -520,11 +2353,354 @@
    "Hamad was faster."
   ],
   "answer": "Hamad was faster. 8 seconds is less time than 11 seconds.",
-  "pic": {"fp": "mmopap", "make": [["Make a row of cubes for Noor: 11 cubes.", {"k": "bar", "rows": [{"lab": "Noor", "n": [11, 1, "", "b"]}]}], ["Make a row of cubes for Hamad: 8 cubes.", {"k": "bar", "rows": [{"lab": "Noor", "n": [11, 1, "", "b"]}, {"lab": "Hamad", "n": [8, 1, "", "g"]}]}], ["1 cube is 1 second. Which row is less time?", {"k": "bar", "rows": [{"lab": "Noor", "n": [11, 1, "", "b"]}, {"lab": "Hamad", "n": [8, 1, "", "g"]}]}]], "see": [["Read the times. Noor: 11 seconds. Hamad: 8 seconds.", {"k": "own"}], ["Both start at 0. Mark when Noor stops: 11.", [{"k": "own", "marks": [["path", "M4,66 h410 v62 h-410 Z", "b"]], "h": 150}, {"k": "line", "lo": 0, "hi": 13, "step": 1, "pts": [[11, "Noor", "b"]]}]], ["Mark when Hamad stops: 8.", [{"k": "own", "marks": [["path", "M4,128 h410 v62 h-410 Z", "b"]], "h": 150}, {"k": "line", "lo": 0, "hi": 13, "step": 1, "pts": [[11, "Noor", "b"], [8, "Hamad", "g"]]}]], ["Faster means less time. Who stopped first?", [{"k": "own", "h": 150}, {"k": "line", "lo": 0, "hi": 13, "step": 1, "pts": [[11, "Noor", "b"], [8, "Hamad", "g"]]}]], ["So circle the name.", [{"k": "own"}, {"k": "gk", "p": [["opt", ["Noor", "Hamad"]]]}]]], "first": true, "write": [{"k": "own"}, [{"k": "own", "h": 150}, {"k": "line", "lo": 0, "hi": 13, "step": 1, "pts": [[11, "Noor", "b"], [8, "Hamad", "g"]]}], [{"k": "own", "h": 150}, {"k": "line", "lo": 0, "hi": 13, "step": 1, "pts": [[11, "Noor", "b"], [8, "Hamad", "g"]]}], [{"k": "own", "marks": [["path", "M4,128 h410 v62 h-410 Z", "b"]]}, {"k": "gk", "p": [["opt", ["Noor", ["Hamad", "now"]]]]}]]}
+  "pic": {
+   "fp": "mmopap",
+   "make": [
+    [
+     "Make a row of cubes for Noor: 11 cubes.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "lab": "Noor",
+        "n": [
+         11,
+         1,
+         "",
+         "b"
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "Make a row of cubes for Hamad: 8 cubes.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "lab": "Noor",
+        "n": [
+         11,
+         1,
+         "",
+         "b"
+        ]
+       },
+       {
+        "lab": "Hamad",
+        "n": [
+         8,
+         1,
+         "",
+         "g"
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "1 cube is 1 second. Which row is less time?",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "lab": "Noor",
+        "n": [
+         11,
+         1,
+         "",
+         "b"
+        ]
+       },
+       {
+        "lab": "Hamad",
+        "n": [
+         8,
+         1,
+         "",
+         "g"
+        ]
+       }
+      ]
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Read the times. Noor: 11 seconds. Hamad: 8 seconds.",
+     {
+      "k": "own"
+     }
+    ],
+    [
+     "Both start at 0. Mark when Noor stops: 11.",
+     [
+      {
+       "k": "own",
+       "marks": [
+        [
+         "path",
+         "M4,66 h410 v62 h-410 Z",
+         "b"
+        ]
+       ],
+       "h": 150
+      },
+      {
+       "k": "line",
+       "lo": 0,
+       "hi": 13,
+       "step": 1,
+       "pts": [
+        [
+         11,
+         "Noor",
+         "b"
+        ]
+       ]
+      }
+     ]
+    ],
+    [
+     "Mark when Hamad stops: 8.",
+     [
+      {
+       "k": "own",
+       "marks": [
+        [
+         "path",
+         "M4,128 h410 v62 h-410 Z",
+         "b"
+        ]
+       ],
+       "h": 150
+      },
+      {
+       "k": "line",
+       "lo": 0,
+       "hi": 13,
+       "step": 1,
+       "pts": [
+        [
+         11,
+         "Noor",
+         "b"
+        ],
+        [
+         8,
+         "Hamad",
+         "g"
+        ]
+       ]
+      }
+     ]
+    ],
+    [
+     "Faster means less time. Who stopped first?",
+     [
+      {
+       "k": "own",
+       "h": 150
+      },
+      {
+       "k": "line",
+       "lo": 0,
+       "hi": 13,
+       "step": 1,
+       "pts": [
+        [
+         11,
+         "Noor",
+         "b"
+        ],
+        [
+         8,
+         "Hamad",
+         "g"
+        ]
+       ]
+      }
+     ]
+    ],
+    [
+     "So circle the name.",
+     [
+      {
+       "k": "own"
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "opt",
+         [
+          "Noor",
+          "Hamad"
+         ]
+        ]
+       ]
+      }
+     ]
+    ]
+   ],
+   "first": true,
+   "write": [
+    {
+     "k": "own"
+    },
+    [
+     {
+      "k": "own",
+      "h": 150
+     },
+     {
+      "k": "line",
+      "lo": 0,
+      "hi": 13,
+      "step": 1,
+      "pts": [
+       [
+        11,
+        "Noor",
+        "b"
+       ],
+       [
+        8,
+        "Hamad",
+        "g"
+       ]
+      ]
+     }
+    ],
+    [
+     {
+      "k": "own",
+      "h": 150
+     },
+     {
+      "k": "line",
+      "lo": 0,
+      "hi": 13,
+      "step": 1,
+      "pts": [
+       [
+        11,
+        "Noor",
+        "b"
+       ],
+       [
+        8,
+        "Hamad",
+        "g"
+       ]
+      ]
+     }
+    ],
+    [
+     {
+      "k": "own",
+      "marks": [
+       [
+        "path",
+        "M4,128 h410 v62 h-410 Z",
+        "b"
+       ]
+      ]
+     },
+     {
+      "k": "gk",
+      "p": [
+       [
+        "opt",
+        [
+         "Noor",
+         [
+          "Hamad",
+          "now"
+         ]
+        ]
+       ]
+      ]
+     }
+    ]
+   ]
+  }
  },
- "exit-1": {"asks": {"n": 4, "2": "Is 60 seconds the same as 1 minute?"}, "goal": "We decide: is 1 minute 60 seconds?", "steps": ["Look at 1 minute on a stopwatch.", "The seconds count up from 0 to 60.", "60 seconds is 1 minute. The sentence says the same.", "So the sentence is True. Circle True."], "why": "60 seconds make 1 minute.", "say": ["Count the seconds to 60.", "60 seconds is 1 minute.", "It is True."], "answer": "True", "pic": {"fp": "1z0ce15", "first": true, "see": [["This bar is 1 minute.", {"k": "bar", "rows": [{"lab": "1 minute", "parts": [[60, "", "r"]]}]}], ["Now show the seconds under it. How many seconds fit?", {"k": "bar", "rows": [{"lab": "1 minute", "parts": [[60, "", "r"]]}, {"lab": "seconds", "parts": [[60, "?", "b"]]}]}]], "write": [{"k": "bar", "rows": [{"lab": "1 minute", "parts": [[60, "", "r"]]}]}, {"k": "bar", "rows": [{"lab": "1 minute", "parts": [[60, "", "r"]]}, {"lab": "seconds", "parts": [[60, "60 seconds", "b"]]}]}, {"k": "bar", "rows": [{"lab": "1 minute", "parts": [[60, "", "r"]]}, {"lab": "seconds", "parts": [[60, "60 seconds", "b"]]}]}, {"k": "bar", "rows": [{"lab": "1 minute", "parts": [[60, "", "r"]]}, {"lab": "seconds", "parts": [[60, "60 seconds", "b"]]}]}]}},
+ "exit-1": {
+  "goal": "We decide: does it take seconds, minutes or hours to fly to London?",
+  "steps": [
+   "Think: fly to London. How long does it take?",
+   "The plane flies far. It takes as long as a school day.",
+   "So it takes hours. Circle hours."
+  ],
+  "why": "The plane trip is about 7 hours.",
+  "say": [
+   "It is long.",
+   "It takes hours."
+  ],
+  "answer": "hours",
+  "keep": [
+   {
+    "k": "gk",
+    "p": [
+     [
+      "em",
+      "✈️",
+      "fly to London"
+     ]
+    ]
+   },
+   {
+    "k": "gk",
+    "p": [
+     [
+      "opt",
+      [
+       "very short",
+       "short",
+       [
+        "long",
+        "now"
+       ]
+      ],
+      {
+       "per": 3
+      }
+     ]
+    ]
+   },
+   {
+    "k": "gk",
+    "p": [
+     [
+      "opt",
+      [
+       "seconds",
+       "minutes",
+       [
+        "hours",
+        "now"
+       ]
+      ],
+      {
+       "per": 3
+      }
+     ]
+    ]
+   }
+  ],
+  "pic": {
+   "first": true,
+   "see": []
+  }
+ },
  "youdo-8": {
   "asks": {"n": 3, "1": "Is lunch longer than a clap?"},
+  "asks": {
+   "n": 3,
+   "1": "Is lunch longer than a clap?"
+  },
   "goal": "We find: one that works.",
   "steps": [
    "A clap is very fast. It takes seconds.",
@@ -537,6 +2713,273 @@
    "Draw a clap and a lunch."
   ],
   "answer": "Draw a clap and a lunch. Seconds: clap, blink, jump. Minutes: eat lunch, have a bath.",
-  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own", "marks": [["paint", "M130.51 175.43L136.27 155.34L148.29 140.99L175.44 129.01L181.71 120.93L176.24 112.44L166.06 113.48L147.52 122.98L150.66 112.03L163.23 68.19L161.8 62.84L158.41 60.88L154.5 60.75L150.45 64.53L137.88 108.36L136.97 108.1L153.2 51.48L151.77 46.13L148.38 44.17L144.47 44.03L140.42 47.81L124.18 104.43L123.27 104.17L138.46 51.21L137.03 45.85L133.63 43.89L129.72 43.76L125.67 47.54L110.48 100.5L109.57 100.24L119.52 65.54L118.09 60.19L114.7 58.23L110.79 58.09L106.74 61.88L96.79 96.58L90.11 116.41L88.78 141.72L83.02 161.81z", "o"], ["paint", "M183.49 175.43L177.73 155.34L165.71 140.99L138.56 129.01L132.29 120.93L137.76 112.44L147.94 113.48L166.48 122.98L163.34 112.03L150.77 68.19L152.2 62.84L155.59 60.88L159.5 60.75L163.55 64.53L176.12 108.36L177.03 108.1L160.8 51.48L162.23 46.13L165.62 44.17L169.53 44.03L173.58 47.81L189.82 104.43L190.73 104.17L175.54 51.21L176.97 45.85L180.37 43.89L184.28 43.76L188.33 47.54L203.52 100.5L204.43 100.24L194.48 65.54L195.91 60.19L199.3 58.23L203.21 58.09L207.26 61.88L217.21 96.58L223.89 116.41L225.22 141.72L230.98 161.81z", "o"], ["line", 157.0, 16, 157.0, 34, "k"], ["line", 123.0, 14, 131.0, 30, "k"], ["line", 191.0, 14, 183.0, 30, "k"], ["t", 157.0, 200, "clap", "k", 26]]}, {"k": "own", "marks": [["paint", "M130.51 175.43L136.27 155.34L148.29 140.99L175.44 129.01L181.71 120.93L176.24 112.44L166.06 113.48L147.52 122.98L150.66 112.03L163.23 68.19L161.8 62.84L158.41 60.88L154.5 60.75L150.45 64.53L137.88 108.36L136.97 108.1L153.2 51.48L151.77 46.13L148.38 44.17L144.47 44.03L140.42 47.81L124.18 104.43L123.27 104.17L138.46 51.21L137.03 45.85L133.63 43.89L129.72 43.76L125.67 47.54L110.48 100.5L109.57 100.24L119.52 65.54L118.09 60.19L114.7 58.23L110.79 58.09L106.74 61.88L96.79 96.58L90.11 116.41L88.78 141.72L83.02 161.81z", "o"], ["paint", "M183.49 175.43L177.73 155.34L165.71 140.99L138.56 129.01L132.29 120.93L137.76 112.44L147.94 113.48L166.48 122.98L163.34 112.03L150.77 68.19L152.2 62.84L155.59 60.88L159.5 60.75L163.55 64.53L176.12 108.36L177.03 108.1L160.8 51.48L162.23 46.13L165.62 44.17L169.53 44.03L173.58 47.81L189.82 104.43L190.73 104.17L175.54 51.21L176.97 45.85L180.37 43.89L184.28 43.76L188.33 47.54L203.52 100.5L204.43 100.24L194.48 65.54L195.91 60.19L199.3 58.23L203.21 58.09L207.26 61.88L217.21 96.58L223.89 116.41L225.22 141.72L230.98 161.81z", "o"], ["line", 157.0, 16, 157.0, 34, "k"], ["line", 123.0, 14, 131.0, 30, "k"], ["line", 191.0, 14, 183.0, 30, "k"], ["paint", "M413 104a70 70 0 1 0 140 0a70 70 0 1 0 -140 0z", "y"], ["oval", 437.0, 58, 92, 92, "k"], ["paint", "M450 98a17 17 0 1 0 34 0a17 17 0 1 0 -34 0z", "r"], ["paint", "M483 112a17 17 0 1 0 34 0a17 17 0 1 0 -34 0z", "g"], ["line", 383.0, 52, 383.0, 160, "k"], ["path", "M371 46v22q12 14 24 0v-22", "k"], ["line", 583.0, 88, 583.0, 160, "k"], ["paint", "M570 68a13 20 0 1 0 26 0a13 20 0 1 0 -26 0z", "b"], ["t", 157.0, 200, "clap", "k", 26], ["t", 483.0, 200, "eat lunch", "k", 26]]}, {"k": "own", "marks": [["paint", "M130.51 175.43L136.27 155.34L148.29 140.99L175.44 129.01L181.71 120.93L176.24 112.44L166.06 113.48L147.52 122.98L150.66 112.03L163.23 68.19L161.8 62.84L158.41 60.88L154.5 60.75L150.45 64.53L137.88 108.36L136.97 108.1L153.2 51.48L151.77 46.13L148.38 44.17L144.47 44.03L140.42 47.81L124.18 104.43L123.27 104.17L138.46 51.21L137.03 45.85L133.63 43.89L129.72 43.76L125.67 47.54L110.48 100.5L109.57 100.24L119.52 65.54L118.09 60.19L114.7 58.23L110.79 58.09L106.74 61.88L96.79 96.58L90.11 116.41L88.78 141.72L83.02 161.81z", "o"], ["paint", "M183.49 175.43L177.73 155.34L165.71 140.99L138.56 129.01L132.29 120.93L137.76 112.44L147.94 113.48L166.48 122.98L163.34 112.03L150.77 68.19L152.2 62.84L155.59 60.88L159.5 60.75L163.55 64.53L176.12 108.36L177.03 108.1L160.8 51.48L162.23 46.13L165.62 44.17L169.53 44.03L173.58 47.81L189.82 104.43L190.73 104.17L175.54 51.21L176.97 45.85L180.37 43.89L184.28 43.76L188.33 47.54L203.52 100.5L204.43 100.24L194.48 65.54L195.91 60.19L199.3 58.23L203.21 58.09L207.26 61.88L217.21 96.58L223.89 116.41L225.22 141.72L230.98 161.81z", "o"], ["line", 157.0, 16, 157.0, 34, "k"], ["line", 123.0, 14, 131.0, 30, "k"], ["line", 191.0, 14, 183.0, 30, "k"], ["paint", "M413 104a70 70 0 1 0 140 0a70 70 0 1 0 -140 0z", "y"], ["oval", 437.0, 58, 92, 92, "k"], ["paint", "M450 98a17 17 0 1 0 34 0a17 17 0 1 0 -34 0z", "r"], ["paint", "M483 112a17 17 0 1 0 34 0a17 17 0 1 0 -34 0z", "g"], ["line", 383.0, 52, 383.0, 160, "k"], ["path", "M371 46v22q12 14 24 0v-22", "k"], ["line", 583.0, 88, 583.0, 160, "k"], ["paint", "M570 68a13 20 0 1 0 26 0a13 20 0 1 0 -26 0z", "b"], ["t", 157.0, 200, "clap", "k", 26], ["t", 483.0, 200, "eat lunch", "k", 26]]}]}
+  "pic": {
+   "first": true,
+   "see": [
+    [
+     "Look at the picture. What can we choose?",
+     {
+      "k": "own"
+     }
+    ]
+   ],
+   "write": [
+    {
+     "k": "own",
+     "marks": [
+      [
+       "paint",
+       "M130.51 175.43L136.27 155.34L148.29 140.99L175.44 129.01L181.71 120.93L176.24 112.44L166.06 113.48L147.52 122.98L150.66 112.03L163.23 68.19L161.8 62.84L158.41 60.88L154.5 60.75L150.45 64.53L137.88 108.36L136.97 108.1L153.2 51.48L151.77 46.13L148.38 44.17L144.47 44.03L140.42 47.81L124.18 104.43L123.27 104.17L138.46 51.21L137.03 45.85L133.63 43.89L129.72 43.76L125.67 47.54L110.48 100.5L109.57 100.24L119.52 65.54L118.09 60.19L114.7 58.23L110.79 58.09L106.74 61.88L96.79 96.58L90.11 116.41L88.78 141.72L83.02 161.81z",
+       "o"
+      ],
+      [
+       "paint",
+       "M183.49 175.43L177.73 155.34L165.71 140.99L138.56 129.01L132.29 120.93L137.76 112.44L147.94 113.48L166.48 122.98L163.34 112.03L150.77 68.19L152.2 62.84L155.59 60.88L159.5 60.75L163.55 64.53L176.12 108.36L177.03 108.1L160.8 51.48L162.23 46.13L165.62 44.17L169.53 44.03L173.58 47.81L189.82 104.43L190.73 104.17L175.54 51.21L176.97 45.85L180.37 43.89L184.28 43.76L188.33 47.54L203.52 100.5L204.43 100.24L194.48 65.54L195.91 60.19L199.3 58.23L203.21 58.09L207.26 61.88L217.21 96.58L223.89 116.41L225.22 141.72L230.98 161.81z",
+       "o"
+      ],
+      [
+       "line",
+       157.0,
+       16,
+       157.0,
+       34,
+       "k"
+      ],
+      [
+       "line",
+       123.0,
+       14,
+       131.0,
+       30,
+       "k"
+      ],
+      [
+       "line",
+       191.0,
+       14,
+       183.0,
+       30,
+       "k"
+      ],
+      [
+       "t",
+       157.0,
+       200,
+       "clap",
+       "k",
+       26
+      ]
+     ]
+    },
+    {
+     "k": "own",
+     "marks": [
+      [
+       "paint",
+       "M130.51 175.43L136.27 155.34L148.29 140.99L175.44 129.01L181.71 120.93L176.24 112.44L166.06 113.48L147.52 122.98L150.66 112.03L163.23 68.19L161.8 62.84L158.41 60.88L154.5 60.75L150.45 64.53L137.88 108.36L136.97 108.1L153.2 51.48L151.77 46.13L148.38 44.17L144.47 44.03L140.42 47.81L124.18 104.43L123.27 104.17L138.46 51.21L137.03 45.85L133.63 43.89L129.72 43.76L125.67 47.54L110.48 100.5L109.57 100.24L119.52 65.54L118.09 60.19L114.7 58.23L110.79 58.09L106.74 61.88L96.79 96.58L90.11 116.41L88.78 141.72L83.02 161.81z",
+       "o"
+      ],
+      [
+       "paint",
+       "M183.49 175.43L177.73 155.34L165.71 140.99L138.56 129.01L132.29 120.93L137.76 112.44L147.94 113.48L166.48 122.98L163.34 112.03L150.77 68.19L152.2 62.84L155.59 60.88L159.5 60.75L163.55 64.53L176.12 108.36L177.03 108.1L160.8 51.48L162.23 46.13L165.62 44.17L169.53 44.03L173.58 47.81L189.82 104.43L190.73 104.17L175.54 51.21L176.97 45.85L180.37 43.89L184.28 43.76L188.33 47.54L203.52 100.5L204.43 100.24L194.48 65.54L195.91 60.19L199.3 58.23L203.21 58.09L207.26 61.88L217.21 96.58L223.89 116.41L225.22 141.72L230.98 161.81z",
+       "o"
+      ],
+      [
+       "line",
+       157.0,
+       16,
+       157.0,
+       34,
+       "k"
+      ],
+      [
+       "line",
+       123.0,
+       14,
+       131.0,
+       30,
+       "k"
+      ],
+      [
+       "line",
+       191.0,
+       14,
+       183.0,
+       30,
+       "k"
+      ],
+      [
+       "paint",
+       "M413 104a70 70 0 1 0 140 0a70 70 0 1 0 -140 0z",
+       "y"
+      ],
+      [
+       "oval",
+       437.0,
+       58,
+       92,
+       92,
+       "k"
+      ],
+      [
+       "paint",
+       "M450 98a17 17 0 1 0 34 0a17 17 0 1 0 -34 0z",
+       "r"
+      ],
+      [
+       "paint",
+       "M483 112a17 17 0 1 0 34 0a17 17 0 1 0 -34 0z",
+       "g"
+      ],
+      [
+       "line",
+       383.0,
+       52,
+       383.0,
+       160,
+       "k"
+      ],
+      [
+       "path",
+       "M371 46v22q12 14 24 0v-22",
+       "k"
+      ],
+      [
+       "line",
+       583.0,
+       88,
+       583.0,
+       160,
+       "k"
+      ],
+      [
+       "paint",
+       "M570 68a13 20 0 1 0 26 0a13 20 0 1 0 -26 0z",
+       "b"
+      ],
+      [
+       "t",
+       157.0,
+       200,
+       "clap",
+       "k",
+       26
+      ],
+      [
+       "t",
+       483.0,
+       200,
+       "eat lunch",
+       "k",
+       26
+      ]
+     ]
+    },
+    {
+     "k": "own",
+     "marks": [
+      [
+       "paint",
+       "M130.51 175.43L136.27 155.34L148.29 140.99L175.44 129.01L181.71 120.93L176.24 112.44L166.06 113.48L147.52 122.98L150.66 112.03L163.23 68.19L161.8 62.84L158.41 60.88L154.5 60.75L150.45 64.53L137.88 108.36L136.97 108.1L153.2 51.48L151.77 46.13L148.38 44.17L144.47 44.03L140.42 47.81L124.18 104.43L123.27 104.17L138.46 51.21L137.03 45.85L133.63 43.89L129.72 43.76L125.67 47.54L110.48 100.5L109.57 100.24L119.52 65.54L118.09 60.19L114.7 58.23L110.79 58.09L106.74 61.88L96.79 96.58L90.11 116.41L88.78 141.72L83.02 161.81z",
+       "o"
+      ],
+      [
+       "paint",
+       "M183.49 175.43L177.73 155.34L165.71 140.99L138.56 129.01L132.29 120.93L137.76 112.44L147.94 113.48L166.48 122.98L163.34 112.03L150.77 68.19L152.2 62.84L155.59 60.88L159.5 60.75L163.55 64.53L176.12 108.36L177.03 108.1L160.8 51.48L162.23 46.13L165.62 44.17L169.53 44.03L173.58 47.81L189.82 104.43L190.73 104.17L175.54 51.21L176.97 45.85L180.37 43.89L184.28 43.76L188.33 47.54L203.52 100.5L204.43 100.24L194.48 65.54L195.91 60.19L199.3 58.23L203.21 58.09L207.26 61.88L217.21 96.58L223.89 116.41L225.22 141.72L230.98 161.81z",
+       "o"
+      ],
+      [
+       "line",
+       157.0,
+       16,
+       157.0,
+       34,
+       "k"
+      ],
+      [
+       "line",
+       123.0,
+       14,
+       131.0,
+       30,
+       "k"
+      ],
+      [
+       "line",
+       191.0,
+       14,
+       183.0,
+       30,
+       "k"
+      ],
+      [
+       "paint",
+       "M413 104a70 70 0 1 0 140 0a70 70 0 1 0 -140 0z",
+       "y"
+      ],
+      [
+       "oval",
+       437.0,
+       58,
+       92,
+       92,
+       "k"
+      ],
+      [
+       "paint",
+       "M450 98a17 17 0 1 0 34 0a17 17 0 1 0 -34 0z",
+       "r"
+      ],
+      [
+       "paint",
+       "M483 112a17 17 0 1 0 34 0a17 17 0 1 0 -34 0z",
+       "g"
+      ],
+      [
+       "line",
+       383.0,
+       52,
+       383.0,
+       160,
+       "k"
+      ],
+      [
+       "path",
+       "M371 46v22q12 14 24 0v-22",
+       "k"
+      ],
+      [
+       "line",
+       583.0,
+       88,
+       583.0,
+       160,
+       "k"
+      ],
+      [
+       "paint",
+       "M570 68a13 20 0 1 0 26 0a13 20 0 1 0 -26 0z",
+       "b"
+      ],
+      [
+       "t",
+       157.0,
+       200,
+       "clap",
+       "k",
+       26
+      ],
+      [
+       "t",
+       483.0,
+       200,
+       "eat lunch",
+       "k",
+       26
+      ]
+     ]
+    }
+   ]
+  }
  }
 }

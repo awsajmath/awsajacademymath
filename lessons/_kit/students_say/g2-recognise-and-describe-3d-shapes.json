@@ -28,6 +28,8 @@
   "08d51c6f8f": "Vertices: 4 top, / 4 bottom. / A rectangular prism has *8 vertices*. | 8, not 7. / It is [false].",
   "46dc631dc7": "I look at / the *faces* and *curved surfaces*. | A is a [cube]. / B is a [sphere]. / C is a [cylinder].",
   "72380304eb": "Count the *faces* / of each shape you know. | I could be a [cube].",
-  "067c42c506": "Think of shapes that can roll. | I could be a [sphere]."
+  "067c42c506": "Think of shapes that can roll. | I could be a [sphere].",
+  "d00878cd31": "Rectangle faces: / a [rectangular prism]. | Triangles to 1 point: / a [pyramid]. | A circle and a point: / a [cone].",
+  "e8abc88df6": "It is a / [rectangular prism]. | [6] faces, [12] edges, / [8] vertices."
  }
 }

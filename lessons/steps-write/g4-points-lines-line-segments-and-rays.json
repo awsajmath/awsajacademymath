@@ -597,32 +597,26 @@
   }
  },
  "exit-0": {
-  "asks": {"n": 4, "3": "Which one goes on forever in only 1 direction?"},
-  "goal": "We decide: which one is the ray?",
+  "asks": {"n": 4, "1": "What has 1 endpoint and 1 arrow?"},
+  "goal": "We find: the name of the figure.",
+  "boxes": [
+   "TM"
+  ],
   "steps": [
-   "Look at A. It has 2 arrows. It is a line.",
-   "Look at B. It has 2 endpoints and no arrow. It is a line segment.",
-   "Look at C. It has 1 endpoint and 1 arrow.",
-   "So circle C. A ray has 1 endpoint and 1 arrow."
+   "Look at the ends. There is 1 endpoint and 1 arrow.",
+   "1 endpoint and 1 arrow is a ray. Circle ray.",
+   "The ray starts at T. T comes first.",
+   "So write T, then M. It is ray TM."
   ],
-  "why": "A ray starts at 1 endpoint and goes on in 1 direction.",
+  "why": "The name of a ray starts with its endpoint.",
   "say": [
-   "A line has 2 arrows.",
-   "A line segment has 2 endpoints.",
-   "A ray has 1 of each."
+   "1 endpoint and 1 arrow.",
+   "It is a ray.",
+   "The endpoint T comes first."
   ],
-  "answer": "C",
-  "keep": [{"k": "own", "marks": [["ring", 54, 14, 52, 36], ["ring", 246, 14, 52, 36]]}, {"k": "own", "marks": [["x", 2, 10, 36, 44], ["ring", 74, 88, 32, 36], ["ring", 254, 88, 32, 36]]}, {"k": "own", "marks": [["x", 2, 10, 36, 44], ["x", 2, 84, 36, 44], ["ring", 74, 162, 32, 36], ["ring", 262, 162, 36, 36]]}, {"k": "own", "marks": [["x", 2, 10, 36, 44], ["x", 2, 84, 36, 44], ["ring", 2, 158, 36, 44], ["line", 90, 180, 290, 180, "b"]]}],
-  "pic": {"fp": "kq6x0b", "make": [
-    ["Make A: a straw, 2 dots and a paper arrow at each end.", {"k": "own", "marks": [["fill", 0, 76, 328, 62, "w"], ["fill", 0, 150, 328, 62, "w"]]}],
-    ["Make B: a straw with a dot at each end. No arrows.", {"k": "own", "marks": [["fill", 0, 150, 328, 62, "w"]]}],
-    ["Make C: a straw, 2 dots and 1 paper arrow.", {"k": "own"}],
-    ["A ray starts at a point and goes on 1 way. Which one is it?", {"k": "own", "marks": [["ring", 54, 14, 52, 36], ["ring", 246, 14, 52, 36], ["ring", 74, 88, 32, 36], ["ring", 254, 88, 32, 36], ["ring", 74, 162, 32, 36], ["ring", 262, 162, 36, 36]]}]], "see": [
-    ["Look at A, B and C. Look at the 2 ends of each one.", {"k": "own"}],
-    ["An arrow goes on and on. A dot at the end stops. Look at A.", {"k": "own", "marks": [["ring", 54, 14, 52, 36], ["ring", 246, 14, 52, 36], ["t", 435, 32, "?", "o", 34]], "crop": [0, 0, 555, 212]}],
-    ["A has 2 arrows: it is a line. Now look at B.", {"k": "own", "marks": [["ring", 74, 88, 32, 36], ["ring", 254, 88, 32, 36], ["t", 435, 32, "2 arrows: line", "b", 26], ["t", 435, 106, "?", "o", 34]], "crop": [0, 0, 555, 212]}],
-    ["B has 2 endpoints: it is a line segment. Now look at C.", {"k": "own", "marks": [["ring", 74, 162, 32, 36], ["ring", 262, 162, 36, 36], ["t", 435, 32, "2 arrows: line", "b", 26], ["t", 435, 106, "2 endpoints: segment", "b", 24], ["t", 435, 180, "?", "o", 34]], "crop": [0, 0, 555, 212]}],
-    ["So circle the ray. It has 1 endpoint and 1 arrow.", {"k": "own", "marks": [["t", 435, 32, "2 arrows: line", "b", 26], ["t", 435, 106, "2 endpoints: segment", "b", 24], ["t", 435, 180, "?", "o", 34]], "crop": [0, 0, 555, 212]}]]}
+  "answer": "It is ray TM.",
+  "keep": [{"k": "own", "marks": [["ring", 239, 54, 32, 32, "r"], ["ring", 22, 54, 36, 32, "r"]]}, {"k": "own", "marks": [["t", 150, 108, "ray", "r", 32]]}, {"k": "own", "marks": [["ring", 233, 32, 44, 58, "r"], ["t", 150, 108, "ray T", "r", 32]]}, {"k": "own", "marks": [["t", 150, 108, "ray TM", "r", 32]]}],
+  "pic": {"first": true, "see": []}
  },
  "exit-1": {
   "asks": {"n": 4, "3": "Does a line segment have arrows at its ends?"},

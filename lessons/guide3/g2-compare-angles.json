@@ -157,10 +157,10 @@
   {
    "n": 18,
    "say": "Work alone, then check how you feel.",
-   "ask": "Is the angle between the hands acute or obtuse?",
+   "ask": "Which angle is greater than a right angle?",
    "look_for": {
-    "right": "acute",
-    "mistake": "Circles obtuse: looks at the long hands, not the turn."
+    "right": "A is acute. B is obtuse.",
+    "mistake": "Swaps the words: writes obtuse for A and acute for B."
    }
   },
   {

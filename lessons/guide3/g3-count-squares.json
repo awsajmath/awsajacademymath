@@ -175,10 +175,10 @@
   {
    "n": 20,
    "say": "Do the exit ticket on your own.",
-   "ask": "What is 3 rows of 4 squares?",
+   "ask": "What is 3 rows of 7 squares?",
    "look_for": {
-    "right": "1: 11 squares · 2: 12 squares",
-    "mistake": "Writes 7 for box 2: adds 3 + 4."
+    "right": "1: 11 squares · 2: 21 squares",
+    "mistake": "Writes 10 for 2: adds 3 + 7."
    }
   },
   {

@@ -21,25 +21,25 @@
   {
    "id": "G3_Understand_the_whole-exit-1",
    "n": 1,
-   "prompt": "A whole is split into 5 equal parts. What fraction is each part?",
+   "prompt": "How many equal parts make 1 whole? How much more must we shade?",
    "kind": "text",
-   "answer_line": "",
-   "read_aloud": "Say: \"A whole is split into 5 equal parts. What fraction is each part?\" Point to the picture.",
+   "answer_line": "___ equal parts\nShade ___ / ___ more.",
+   "read_aloud": "Say: \"How many equal parts make 1 whole? How much more must we shade?\" Point to the picture.",
    "ccss": "3.NF.A.1",
    "source_lesson": {
     "title": "Understand the whole",
     "url": "lessons/g3-understand-the-whole/",
     "problem": "Exit 1"
    },
-   "answer": "1 fifth",
-   "answer_full": "1 fifth",
-   "svg": "<svg data-write=\"1\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 74 114\" width=\"74\" height=\"114\"><line x1=\"8.0\" y1=\"56.0\" x2=\"66.0\" y2=\"56.0\" stroke=\"#222\" stroke-width=\"2.5\"/><rect x=\"12.0\" y=\"9.0\" width=\"50.0\" height=\"42.0\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\" rx=\"3\"/><rect x=\"12.0\" y=\"61.0\" width=\"50.0\" height=\"42.0\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\" rx=\"3\"/></svg>",
+   "answer": "9 equal parts. Shade 7/9 more: 2/9 + 7/9 = 1.",
+   "answer_full": "9 equal parts. Shade 7/9 more: 2/9 + 7/9 = 1.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 440 110\" width=\"440\" height=\"110\"><rect data-cell=\"0\" x=\"10.0\" y=\"10\" width=\"46.7\" height=\"90\" fill=\"#9ecbe8\" stroke=\"#222\" stroke-width=\"2\"/><rect data-cell=\"0\" x=\"56.7\" y=\"10\" width=\"46.7\" height=\"90\" fill=\"#9ecbe8\" stroke=\"#222\" stroke-width=\"2\"/><rect data-cell=\"0\" x=\"103.3\" y=\"10\" width=\"46.7\" height=\"90\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"/><rect data-cell=\"0\" x=\"150.0\" y=\"10\" width=\"46.7\" height=\"90\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"/><rect data-cell=\"0\" x=\"196.7\" y=\"10\" width=\"46.7\" height=\"90\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"/><rect data-cell=\"0\" x=\"243.3\" y=\"10\" width=\"46.7\" height=\"90\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"/><rect data-cell=\"0\" x=\"290.0\" y=\"10\" width=\"46.7\" height=\"90\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"/><rect data-cell=\"0\" x=\"336.7\" y=\"10\" width=\"46.7\" height=\"90\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"/><rect data-cell=\"0\" x=\"383.3\" y=\"10\" width=\"46.7\" height=\"90\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"/></svg>",
+   "work": "<p class=\"big\"><span class=\"box\"></span> equal parts</p><p class=\"big\">Shade <span class=\"sfrac fbox\"><span class=\"fn\"><span class=\"box\"></span></span><span class=\"fd\"><span class=\"box\"></span></span></span> more.</p>",
    "teacher": {
-    "introduce": "Name each part.",
-    "ell": "Read the task aloud once.",
-    "tier2": "No adult prompting."
-   },
-   "inline_answer": true
+    "introduce": "In this problem we count the parts, then find the parts that make 1 whole.",
+    "ell": "Students say: “[9] *equal parts* / make 1 whole. | 2 ninths and [7 ninths] / make 1 whole.”",
+    "tier2": "Exit: no change to the task. Read it aloud; answer by pointing or saying."
+   }
   },
   {
    "id": "G3_Understand_the_whole-exit-2",

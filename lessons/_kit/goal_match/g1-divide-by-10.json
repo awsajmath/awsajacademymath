@@ -1,0 +1,11 @@
+{
+ "id": "G1_Divide_by_10",
+ "module": "g1_divide_by_10",
+ "gap": "You Do 2 asked for the missing total (□ ÷ 10 = 2). No I Do shows it. The Exit asks a story of groups of 10.",
+ "swap": [
+  [
+   "youdo-3",
+   "youdo-9"
+  ]
+ ]
+}

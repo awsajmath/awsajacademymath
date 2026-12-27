@@ -203,27 +203,20 @@
  "wedo-1": {
   "goal": "We find: the longer pencil.",
   "steps": [
-   "Look. Both pencils start at the line.",
+   "Look at the left ends. Do they match?",
+   "No. Slide the blue pencil back.",
    "Look at the other ends. Which sticks out?",
-   "So the red pencil is longer. Circle it."
+   "So the red pencil is longer."
   ],
-  "why": "The longer one goes further from the line.",
+  "why": "We can only compare when both start at the same place.",
   "say": [
-   "Both start at the line.",
+   "Line up the ends.",
    "The red pencil sticks out.",
    "The red pencil is longer."
   ],
   "answer": "The red pencil is longer than the blue pencil.",
-  "pic": {
-   "fp": "oc0piw",
-   "first": true,
-   "see": [],
-   "write": [
-    {"k": "own", "crop": [4, 0, 378, 130], "marks": [["ring", 12, 2, 30, 126]]},
-    {"k": "own", "crop": [4, 0, 378, 130], "marks": [["line", 235, 6, 235, 126, "o"]]},
-    {"k": "own", "crop": [4, 0, 378, 130], "marks": [["path", "M30 75h329a14 14 0 0 1 14 14v16a14 14 0 0 1 -14 14h-329a14 14 0 0 1 -14 -14v-16a14 14 0 0 1 14 -14Z", "b"]]}
-   ]
-  }
+  "pic": {"first": true, "see": []},
+  "keep": [{"k": "own", "marks": [["ring", -2, 76, 24, 42], ["ring", 168, 12, 24, 42]], "crop": [-8, -8, 402, 146]}, {"k": "own", "marks": [["fill", 170, 12, 214, 42, "w"], ["paint", "M6 18h161l39 15l-39 15h-161Z", "b", 1], ["line", 6, 4, 6, 126, "o"]], "crop": [-8, -8, 402, 146]}, {"k": "own", "marks": [["fill", 170, 12, 214, 42, "w"], ["paint", "M6 18h161l39 15l-39 15h-161Z", "b", 1], ["line", 6, 4, 6, 126, "o"], ["line", 206, 8, 206, 122, "r"]], "crop": [-8, -8, 402, 146]}, {"k": "own", "marks": [["fill", 170, 12, 214, 42, "w"], ["paint", "M6 18h161l39 15l-39 15h-161Z", "b", 1], ["line", 6, 4, 6, 126, "o"], ["ring", -3, 76, 334, 42, "b"]], "crop": [-8, -8, 402, 146]}]
  },
  "youdo-0": {
   "goal": "We find: the longer worm.",
@@ -276,29 +269,21 @@
   }
  },
  "exit-0": {
-  "goal": "We find: which one is longer.",
+  "goal": "We find: which one is longer and which one is shorter.",
   "steps": [
    "Look. Both start at the line.",
    "Look at the other ends. Which sticks out?",
-   "So the ribbon is longer. Circle it."
+   "The ribbon is longer. Circle it.",
+   "So the pencil is shorter."
   ],
-  "why": "The longer one goes further from the line.",
+  "why": "The longer one goes further from the line. The shorter one stops first.",
   "say": [
-   "Both start at the line.",
-   "The ribbon sticks out.",
-   "The ribbon is longer."
+   "The ribbon is longer.",
+   "The pencil is shorter."
   ],
-  "answer": "The ribbon is longer than the pencil.",
-  "pic": {
-   "fp": "t9s8xf",
-   "first": true,
-   "see": [],
-   "write": [
-    {"k": "own", "crop": [4, 0, 362, 136], "marks": [["ring", 12, 2, 30, 132]]},
-    {"k": "own", "crop": [4, 0, 362, 136], "marks": [["line", 251, 6, 251, 132, "o"]]},
-    {"k": "own", "crop": [4, 0, 362, 136], "marks": [["path", "M30 74h314a14 14 0 0 1 14 14v24a14 14 0 0 1 -14 14h-314a14 14 0 0 1 -14 -14v-24a14 14 0 0 1 14 -14Z", "b"]]}
-   ]
-  }
+  "answer": "The ribbon is longer. The pencil is shorter.",
+  "pic": {"first": true, "see": []},
+  "keep": [{"k": "own", "marks": [["ring", 12, 2, 26, 132]], "crop": [-8, -8, 380, 152]}, {"k": "own", "marks": [["line", 254, 6, 254, 130, "r"]], "crop": [-8, -8, 380, 152]}, {"k": "own", "marks": [["ring", 16, 76, 344, 48, "b"]], "crop": [-8, -8, 380, 152]}, {"k": "own", "marks": [["ring", 16, 76, 344, 48, "b"], ["ring", 16, 12, 244, 42]], "crop": [-8, -8, 380, 152]}]
  },
  "ido-1": {
   "goal": "We find: the longer pencil.",

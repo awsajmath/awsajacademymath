@@ -43,24 +43,23 @@
   {
    "id": "G1_Four_operations_with_volume_and_capacity-exit-2",
    "n": 2,
-   "prompt": "4 bottles hold 2 L each. How much is there in all?",
-   "kind": "number",
-   "answer_line": "4 × 2 L = ___ L",
-   "read_aloud": "Say: \"4 bottles hold 2 L each. How much is there in all?\"",
+   "prompt": "6 bottles hold 10 L each. Find the total. Then share it equally into 2 tanks.",
+   "kind": "text",
+   "answer_line": "6 × 10 L = ⟦60⟧ L\nEach tank: ⟦30⟧ L",
+   "read_aloud": "Say: \"6 bottles hold 10 L each. Find the total. Then share it equally into 2 tanks.\"",
    "ccss": "3.MD.A.2",
    "source_lesson": {
     "title": "Four operations with volume and capacity",
     "url": "lessons/g1-four-operations-with-volume-and-capacity/",
     "problem": "Exit 2"
    },
-   "answer": "8 L",
-   "answer_full": "8 L",
-   "work": "<p class=\"frame\">4 × 2 L = <span class=\"box\"></span> L</p>",
-   "boxes": 1,
+   "answer": "60 L; 30 L",
+   "answer_full": "60 L; 30 L",
+   "work": "<p class=\"frame\">6 × 10 L = <span class=\"box\" data-an=\"60\"></span> L</p><p class=\"frame\">Each tank: <span class=\"box\" data-an=\"30\"></span> L</p>",
    "teacher": {
-    "introduce": "In this problem we multiply.",
-    "ell": "Read the question aloud.",
-    "tier2": "Read aloud."
+    "introduce": "In this problem we multiply. Then we share equally.",
+    "ell": "Students say: “6 bottles, 10 L each. / 6 × 10 = [60] L. | *Share equally* into 2. / Each tank has [30] L.”",
+    "tier2": "Use 6 ten rods. Count them. Then share them into 2 cups."
    }
   }
  ]

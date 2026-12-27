@@ -84,11 +84,11 @@
   },
   {
    "n": 10,
-   "say": "5 3/8 is 3 jumps after 5; the midpoint is 4 jumps.",
-   "ask": "Is 5 3/8 left or right of the midpoint?",
+   "say": "I start at 5. I jump 3 intervals. I draw my arrow at the mark.",
+   "ask": "Where do I start for 5 and 3 eighths? How many jumps?",
    "look_for": {
-    "right": "Left: 5 3/8 is 3 intervals after 5; the midpoint is 4.",
-    "mistake": "Says right: thinks 3 eighths is more than half."
+    "right": "An arrow at the 3rd mark after 5. Left.",
+    "mistake": "Draws the arrow 1 mark too early: counts the 5 as the first mark."
    }
   },
   {
@@ -138,11 +138,11 @@
   },
   {
    "n": 16,
-   "say": "In this problem we read two arrows in eighths.",
-   "ask": "What numbers are the arrows pointing to?",
+   "say": "4 2/3 starts at 4, not at 3.",
+   "ask": "How many jumps after 4?",
    "look_for": {
-    "right": "2 3/8 and 2 6/8",
-    "mistake": "Writes 2 and 3 sevenths."
+    "right": "Arrows at the 1st mark after 3 and the 2nd mark after 4.",
+    "mistake": "Counts both arrows from 3."
    }
   },
   {
@@ -168,17 +168,17 @@
    "say": "Let's check your answers.",
    "ask": "What do you do first?",
    "look_for": {
-    "right": "1: 5 1/5 and 5 3/5 · 2: 2 3/8 and 2 6/8 · 3: 4 9/10 and 4 3/5 (4 1/4 and 4 2/8 are to the left) · 4: 5, 6 and 7. With 8, the number is 5.",
+    "right": "1: 5 1/5 and 5 3/5 · 2: Arrows at the 1st mark after 3 and the 2nd mark after 4. · 3: 4 9/10 and 4 3/5 (4 1/4 and 4 2/8 are to the left) · 4: 5, 6 and 7. With 8, the number is 5.",
     "mistake": "Writes 1 fifth (no whole)."
    }
   },
   {
    "n": 20,
    "say": "Do the exit ticket on your own.",
-   "ask": "What number is 4 sixths after 2?",
+   "ask": "Where do you start for 7 and 2 fifths?",
    "look_for": {
-    "right": "1: 2 4/6 · 2: Left",
-    "mistake": "Writes 4/6: forgets the whole number 2."
+    "right": "1: 2 4/6 · 2: an arrow at the 2nd mark after 7",
+    "mistake": "Draws the arrow at 6 2/5: starts at the first number on the line."
    }
   },
   {
@@ -210,11 +210,11 @@
   },
   {
    "n": 24,
-   "say": "4 2/3 starts at 4, not at 3.",
-   "ask": "How many jumps after 4?",
+   "say": "In this problem we read two arrows in eighths.",
+   "ask": "What numbers are the arrows pointing to?",
    "look_for": {
-    "right": "Arrows at the 1st mark after 3 and the 2nd mark after 4.",
-    "mistake": "Counts both arrows from 3."
+    "right": "2 3/8 and 2 6/8",
+    "mistake": "Writes 2 and 3 sevenths."
    }
   },
   {

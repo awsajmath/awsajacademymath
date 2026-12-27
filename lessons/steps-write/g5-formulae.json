@@ -30,21 +30,22 @@
   "answer": "7 × 9 = 63."
  },
  "exit-1": {
-  "goal": "We find: c when h = 5. c = 9h + 3.",
+  "goal": "We find: what c represents, and c when h = 6.",
   "steps": [
-   "9h means 9 × h. Put in h = 5.",
-   "9 × 5 = 45.",
-   "Add 3. Work out 45 + 3.",
-   "So 45 + 3 = 48. c = 48."
+   "Read it again. h is the hours. c is what the boat costs. Circle b).",
+   "8h means 8 × h. Put in h = 6: 8 × 6 = 48.",
+   "Then add 5. Work out 48 + 5.",
+   "So c represents the cost, and c = 48 + 5 = 53."
   ],
-  "why": "9 × 5 + 3 = 48.",
+  "why": "Each letter stands for a number. When we know h, we can find c.",
   "say": [
-   "9 × 5 = 45.",
-   "c = 48."
+   "c is the cost.",
+   "8 × 6 = 48.",
+   "c = 53."
   ],
-  "answer": "9 × 5 = 45. c = 48.",
-  "note": "Empty Exit answer key; the answer is from the guide.",
-  "keep": [[{"k": "gk", "p": [["eq", "c = 9 × h + 3", 38], ["eq", "h = 5", 38]]}], {"k": "mach", "in": "5", "ops": ["× 9", "+ 3"], "out": "?", "mid": ["45"]}, [{"k": "mach", "in": "5", "ops": ["× 9", "+ 3"], "out": "?", "mid": ["45"]}, {"k": "gk", "p": [["eq", "45 + 3 = [?]", 38]]}], [{"k": "mach", "in": "5", "ops": ["× 9", "+ 3"], "out": "48", "mid": ["45"]}, {"k": "gk", "p": [["eq", "c = {b:48}", 38]]}]]
+  "answer": "b) the cost. c = 53.",
+  "keep": [{"k": "tab", "head": ["letter", "represents"], "rows": [["c", "the cost"], ["h", "the hours"]]}, {"k": "mach", "in": "6", "ops": ["× 8", "+ 5"], "out": "?", "mid": ["48"]}, [{"k": "mach", "in": "6", "ops": ["× 8", "+ 5"], "out": "?", "mid": ["48"], "h": 230}, {"k": "eq", "rows": ["48 + 5 = ?"], "size": 34}], [{"k": "mach", "in": "6", "ops": ["× 8", "+ 5"], "out": "53", "mid": ["48"], "h": 230}, {"k": "gk", "p": [["eq", "c = {b:53}", 34]]}]],
+  "pic": {"first": true, "see": []}
  },
  "ido-1": {
   "goal": "We find: a formula for c, then find c when v = 8.",

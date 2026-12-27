@@ -44,23 +44,25 @@
   {
    "id": "G2_Make_3D_shapes-exit-2",
    "n": 2,
-   "prompt": "Circle True or False. A rectangular prism needs 12 straws.",
-   "kind": "text",
-   "answer_line": "True False",
-   "read_aloud": "Say: \"Circle True or False. A rectangular prism needs 12 straws.\"",
+   "prompt": "How many faces does a triangular prism have?",
+   "kind": "number",
+   "answer_line": "___ faces",
+   "read_aloud": "Say: \"How many faces does a triangular prism have?\" Point to the picture.",
    "ccss": "2.G.A.1",
    "source_lesson": {
     "title": "Make 3D shapes",
     "url": "lessons/g2-make-3d-shapes/",
     "problem": "Exit 2"
    },
-   "answer": "True. It has 12 edges.",
-   "answer_full": "True. It has 12 edges.",
-   "work": "<p class=\"frame\"><span class=\"pick\">True</span> <span class=\"pick\">False</span></p>",
+   "answer": "5 faces",
+   "answer_full": "5 faces",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 198 175\" width=\"198\" height=\"175\"><polygon points=\"14.0,125.8 97.0,160.6 55.5,65.9\" fill=\"#3f78af\" stroke=\"#222\" stroke-width=\"3.2\" stroke-linejoin=\"round\"/><polygon points=\"97.0,160.6 55.5,65.9 142.5,14.0 184.0,108.8\" fill=\"#8dbbe9\" stroke=\"#222\" stroke-width=\"3.2\" stroke-linejoin=\"round\"/><line x1=\"101.0\" y1=\"74.0\" x2=\"184.0\" y2=\"108.8\" stroke=\"#1d2a36\" stroke-opacity=\"0.55\" stroke-width=\"2.4\" stroke-dasharray=\"7 6\"/><line x1=\"101.0\" y1=\"74.0\" x2=\"142.5\" y2=\"14.0\" stroke=\"#1d2a36\" stroke-opacity=\"0.55\" stroke-width=\"2.4\" stroke-dasharray=\"7 6\"/><line x1=\"14.0\" y1=\"125.8\" x2=\"101.0\" y2=\"74.0\" stroke=\"#1d2a36\" stroke-opacity=\"0.55\" stroke-width=\"2.4\" stroke-dasharray=\"7 6\"/></svg>",
+   "work": "<p class=\"frame\"><span class=\"box\"></span> faces</p>",
+   "boxes": 1,
    "teacher": {
-    "introduce": "In this problem we check a statement.",
-    "ell": "Read the question aloud.",
-    "tier2": "Read aloud."
+    "introduce": "In this problem we count the faces of a triangular prism.",
+    "ell": "Students say: “A *face* is flat. / 2 triangles, / 3 rectangles. | [5] faces.”",
+    "tier2": "Exit: no change to the task. Read it aloud; answer by pointing or saying."
    }
   }
  ]

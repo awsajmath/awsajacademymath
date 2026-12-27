@@ -75,11 +75,11 @@
   },
   {
    "n": 9,
-   "say": "I count the sides to name the shape. Then I multiply for the perimeter.",
-   "ask": "How many sides of 3 cm?",
+   "say": "In this problem we name a polygon and check if it is regular.",
+   "ask": "Are all the sides equal? Are all the angles equal?",
    "look_for": {
-    "right": "hexagon; 6 × 3 = 18 cm",
-    "mistake": "Writes 9 cm: adds 6 + 3 and does not multiply."
+    "right": "hexagon, regular, 6 × 3 = 18 cm",
+    "mistake": "Checks only the sides: regular needs equal angles too."
    }
   },
   {
@@ -193,10 +193,10 @@
   {
    "n": 22,
    "say": "Do the exit ticket on your own.",
-   "ask": "What is 5 × 5?",
+   "ask": "How many sides? Are they all equal?",
    "look_for": {
-    "right": "1: octagon; equal · 2: 25",
-    "mistake": "Writes 10 cm for 2: adds 5 + 5."
+    "right": "1: octagon; irregular · 2: 25",
+    "mistake": "Circles regular for 1: does not check if the sides are equal."
    }
   },
   {

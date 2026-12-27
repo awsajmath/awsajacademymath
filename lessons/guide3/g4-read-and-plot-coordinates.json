@@ -201,11 +201,11 @@
   },
   {
    "n": 23,
-   "say": "Work alone and show me what you learned today.",
-   "ask": "What are the coordinates of A?",
+   "say": "Do the exit ticket on your own.",
+   "ask": "What are the coordinates of A? Where is B?",
    "look_for": {
-    "right": "(6, 3)",
-    "mistake": "Writes (3, 6): goes up first."
+    "right": "A (6, 3). B is 3 across and 9 up.",
+    "mistake": "Writes (3, 6) or plots B at (9, 3): goes up first."
    }
   },
   {

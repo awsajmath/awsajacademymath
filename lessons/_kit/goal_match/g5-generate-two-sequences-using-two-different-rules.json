@@ -1,0 +1,593 @@
+{
+ "id": "G5_Generate_two_sequences",
+ "module": "g5_generate_two_sequences",
+ "gap": "The Exit answer was 2 times, the same as I Do 3, We Do 1 and We Do 3. Its sentence had 2 boxes for 1 answer.",
+ "new": {
+  "exit-0": {
+   "item": "dict(wide=True, prompt=\"Add 2 and Add 8. Both start at 0. Write the first 4 terms of each.\", svg=T([(\"Add 2\", [0, None, None, None]), (\"Add 8\", [0, None, None, None])], mm=26), work=\"\", a=\"0, 2, 4, 6; 0, 8, 16, 24\")",
+   "g": {
+    "intro": "In this problem we write the first 4 terms of two patterns.",
+    "teach": "Each row has its own rule. Use it again and again.",
+    "how": [
+     "A starts at 0. Add 2: 0, 2, 4, 6.",
+     "B starts at 0. Add 8: 0, 8, 16, 24.",
+     "Write the 4 terms of each pattern in the table."
+    ],
+    "say": "Both start at 0. / I use each *rule* / again and again. | Add 2: 0, [2], [4], [6]. / Add 8: 0, [8], [16], [24].",
+    "tier": "Fewer: fill the Add 2 row first. Then the Add 8 row.",
+    "watch": "Using one rule for both rows. Response: “Read the rule of each row.”",
+    "concrete": [
+     "Build towers that grow by 2.",
+     "Build towers that grow by 8.",
+     "Line them up term by term."
+    ],
+    "visual": [
+     "Draw 2 number lines: jumps of 2 and jumps of 8."
+    ],
+    "words": "Use each row's own rule.",
+    "best": [
+     {
+      "k": "datatable",
+      "corner": "Term",
+      "cols": [
+       "1",
+       "2",
+       "3",
+       "4"
+      ],
+      "rows": [
+       "A: add 2",
+       "B: add 8"
+      ],
+      "data": [
+       [
+        "0",
+        "?",
+        "?",
+        "?"
+       ],
+       [
+        "?",
+        "?",
+        "?",
+        "?"
+       ]
+      ],
+      "answers": [
+       "2",
+       "4",
+       "6",
+       "0",
+       "8",
+       "16",
+       "24"
+      ]
+     },
+     {
+      "k": "numberline",
+      "from": 0,
+      "to": 24,
+      "step": 8,
+      "jumps": [
+       [
+        0,
+        8,
+        "+ 8"
+       ],
+       [
+        8,
+        16,
+        "+ 8"
+       ],
+       [
+        16,
+        24,
+        "+ 8"
+       ]
+      ]
+     },
+     {
+      "k": "countingstick",
+      "step": 8,
+      "ask": [
+       1,
+       2,
+       3
+      ]
+     }
+    ]
+   },
+   "g3": {
+    "ask": "How many times the Add 2 term is each Add 8 term?",
+    "right": "1: 0, 2, 4, 6 · 0, 8, 16, 24 · 2: 4 times",
+    "mistake": "Says 6 more for 2: checks only 2 and 8, not every column."
+   },
+   "steps": {
+    "goal": "We find: the first 4 terms of each pattern.",
+    "steps": [
+     "Pattern A starts at 0. The rule is add 2: 0, 2, 4, 6.",
+     "Pattern B starts at 0 too. The rule is add 8: each term is 8 more than the term before.",
+     "So A: 0, 2, 4, 6. B: 0, 8, 16, 24."
+    ],
+    "why": "Each pattern adds the same number each time.",
+    "say": [
+     "Add the same each time.",
+     "Fill A, then B.",
+     "Read the rule of each row."
+    ],
+    "answer": "Add 2: 0, 2, 4, 6. Add 8: 0, 8, 16, 24.",
+    "pic": {
+     "first": true,
+     "see": []
+    },
+    "keep": [
+     {
+      "k": "tab",
+      "rows": [
+       [
+        "Add 2",
+        "0",
+        "2",
+        "4",
+        "6"
+       ],
+       [
+        "Add 8",
+        "0",
+        "",
+        "",
+        ""
+       ]
+      ],
+      "first": true,
+      "head": [
+       "Term",
+       "1",
+       "2",
+       "3",
+       "4"
+      ],
+      "hr": [
+       0
+      ],
+      "top": [
+       [
+        1,
+        2,
+        "+ 2"
+       ],
+       [
+        2,
+        3,
+        "+ 2"
+       ],
+       [
+        3,
+        4,
+        "+ 2"
+       ]
+      ]
+     },
+     {
+      "k": "tab",
+      "rows": [
+       [
+        "Add 2",
+        "0",
+        "2",
+        "4",
+        "6"
+       ],
+       [
+        "Add 8",
+        "0",
+        "?",
+        "?",
+        "?"
+       ]
+      ],
+      "first": true,
+      "head": [
+       "Term",
+       "1",
+       "2",
+       "3",
+       "4"
+      ],
+      "hr": [
+       1
+      ],
+      "top": [
+       [
+        1,
+        2,
+        "+ 8"
+       ],
+       [
+        2,
+        3,
+        "+ 8"
+       ],
+       [
+        3,
+        4,
+        "+ 8"
+       ]
+      ]
+     },
+     [
+      {
+       "k": "tab",
+       "rows": [
+        [
+         "Add 2",
+         "0",
+         "2",
+         "4",
+         "6"
+        ],
+        [
+         "Add 8",
+         "0",
+         "8",
+         "16",
+         "24"
+        ]
+       ],
+       "first": true,
+       "head": [
+        "Term",
+        "1",
+        "2",
+        "3",
+        "4"
+       ]
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "eq",
+         "A: 0, 2, 4, {b:6}",
+         36
+        ],
+        [
+         "eq",
+         "B: 0, 8, 16, {b:24}",
+         36
+        ]
+       ]
+      }
+     ]
+    ]
+   },
+   "line": "0, 2, 4, 6 and 0, 8, 16, 24: makes two patterns from two rules.",
+   "materials": "connecting cubes",
+   "draw": [
+    [
+     "t",
+     212,
+     84,
+     "2",
+     "r",
+     46
+    ],
+    [
+     "t",
+     268,
+     84,
+     "4",
+     "r",
+     46
+    ],
+    [
+     "t",
+     324,
+     84,
+     "6",
+     "r",
+     46
+    ],
+    [
+     "t",
+     212,
+     140,
+     "8",
+     "r",
+     46
+    ],
+    [
+     "t",
+     268,
+     140,
+     "16",
+     "r",
+     46
+    ],
+    [
+     "t",
+     324,
+     140,
+     "24",
+     "r",
+     46
+    ]
+   ]
+  },
+  "exit-1": {
+   "item": "dict(wide=True, prompt=\"Compare the two patterns.\", work=AN(f'<p class=\"frame\">Each Add 8 term is {SBOX} times the Add 2 term.</p>', \"4\"), a=\"4 times\")",
+   "g": {
+    "intro": "In this problem we compare the two patterns.",
+    "teach": "Look down each column. Each Add 8 term is 4 times the Add 2 term.",
+    "how": [
+     "Look at each column: 2 and 8, 4 and 16, 6 and 24.",
+     "2 × 4 = 8. 4 × 4 = 16. 6 × 4 = 24.",
+     "Each Add 8 term is 4 times the Add 2 term."
+    ],
+    "say": "I compare terms / in the *same column*. / 8 is [4] jumps of 2. | Each Add 8 term is / [4] times the Add 2 term.",
+    "tier": "Smaller: put 2 cubes next to 8 cubes. How many 2s make 8?",
+    "watch": "Writing 6 (8 − 2). Response: “Check 4 and 16: is it 6 more?”",
+    "concrete": [
+     "Build a tower of 2 and a tower of 8.",
+     "Lay 2-towers next to the 8-tower: 4 of them fit."
+    ],
+    "visual": [
+     "Draw an arrow down each column. Write × 4."
+    ],
+    "words": "One jump of 8 is four jumps of 2.",
+    "best": [
+     {
+      "k": "ruletable",
+      "rule": "× 4",
+      "inputs": [
+       2,
+       4,
+       6
+      ],
+      "outputs": [
+       "?",
+       "?",
+       "?"
+      ],
+      "hideRule": true
+     },
+     {
+      "k": "functionmachine",
+      "input": 2,
+      "rules": [
+       "× 4"
+      ],
+      "output": "?"
+     },
+     {
+      "k": "multchart",
+      "col": 4,
+      "hit": [
+       6,
+       4
+      ],
+      "upTo": 12
+     }
+    ]
+   },
+   "steps": {
+    "goal": "We find: how many times the Add 2 term each Add 8 term is.",
+    "steps": [
+     "Look at each column of the table: the Add 2 term and the Add 8 term.",
+     "Term 2: 2 and 8. 2 × ? = 8.",
+     "2 × 4 = 8. Check the other columns: 4 × 4 = 16 and 6 × 4 = 24.",
+     "So each Add 8 term is 4 times the Add 2 term."
+    ],
+    "why": "8 is 4 times 2, so each jump of 8 is 4 jumps of 2.",
+    "say": [
+     "Look at each column.",
+     "2 × 4 = 8.",
+     "4 times."
+    ],
+    "answer": "Each Add 8 term is 4 times the Add 2 term.",
+    "pic": {
+     "first": true,
+     "see": []
+    },
+    "keep": [
+     {
+      "k": "tab",
+      "rows": [
+       [
+        "Add 2",
+        "0",
+        "2",
+        "4",
+        "6"
+       ],
+       [
+        "Add 8",
+        "0",
+        "8",
+        "16",
+        "24"
+       ]
+      ],
+      "first": true,
+      "head": [
+       "Term",
+       "1",
+       "2",
+       "3",
+       "4"
+      ]
+     },
+     [
+      {
+       "k": "tab",
+       "rows": [
+        [
+         "Add 2",
+         "0",
+         "2",
+         "4",
+         "6"
+        ],
+        [
+         "Add 8",
+         "0",
+         "8",
+         "16",
+         "24"
+        ]
+       ],
+       "first": true,
+       "head": [
+        "Term",
+        "1",
+        "2",
+        "3",
+        "4"
+       ],
+       "hc": [
+        2
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "2 × ? = 8"
+       ]
+      }
+     ],
+     [
+      {
+       "k": "tab",
+       "rows": [
+        [
+         "Add 2",
+         "0",
+         "2",
+         "4",
+         "6"
+        ],
+        [
+         "Add 8",
+         "0",
+         "8",
+         "16",
+         "24"
+        ]
+       ],
+       "first": true,
+       "head": [
+        "Term",
+        "1",
+        "2",
+        "3",
+        "4"
+       ],
+       "hc": [
+        3,
+        4
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "4 × 4 = 16",
+        "6 × 4 = 24"
+       ]
+      }
+     ],
+     [
+      {
+       "k": "tab",
+       "rows": [
+        [
+         "Add 2",
+         "0",
+         "2",
+         "4",
+         "6"
+        ],
+        [
+         "Add 8",
+         "0",
+         "8",
+         "16",
+         "24"
+        ]
+       ],
+       "first": true,
+       "head": [
+        "Term",
+        "1",
+        "2",
+        "3",
+        "4"
+       ]
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "eq",
+         "Add 8 term = {b:4} × Add 2 term",
+         36
+        ]
+       ]
+      }
+     ]
+    ]
+   },
+   "line": "4 times: compares the terms in every column.",
+   "materials": "connecting cubes",
+   "draw": [
+    [
+     "t",
+     212,
+     84,
+     "2",
+     "r",
+     46
+    ],
+    [
+     "t",
+     268,
+     84,
+     "4",
+     "r",
+     46
+    ],
+    [
+     "t",
+     324,
+     84,
+     "6",
+     "r",
+     46
+    ],
+    [
+     "t",
+     212,
+     140,
+     "8",
+     "r",
+     46
+    ],
+    [
+     "t",
+     268,
+     140,
+     "16",
+     "r",
+     46
+    ],
+    [
+     "t",
+     324,
+     140,
+     "24",
+     "r",
+     46
+    ]
+   ]
+  }
+ }
+}

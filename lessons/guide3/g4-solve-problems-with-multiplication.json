@@ -138,11 +138,11 @@
   },
   {
    "n": 16,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "What is 41 × 99?",
+   "say": "Find each group's total first, then add the 2 totals.",
+   "ask": "How much do they raise altogether?",
    "look_for": {
-    "right": "20,979",
-    "mistake": "Takes away 1: writes 4,099."
+    "right": "14 × 65 = 910. 6 × 70 = 420. 910 + 420 = QR 1,330.",
+    "mistake": "Writes QR 910: forgets to add the QR 420 from the 6 children."
    }
   },
   {
@@ -168,17 +168,17 @@
    "say": "Mark your own work with a colored pen.",
    "ask": "What is 41 × 99?",
    "look_for": {
-    "right": "1: 4,100 and 4,100 − 41 = 4,059 · 2: 21,000 − 21 = 20,979 · 3: False. × 99 is × 100, then take away 1 group of 45: 4,500 − 45 = 4,455. · 4: 125 × 4 × 6 = 3,000 · 125 × 8 × 3 = 3,000. Also 2 × 12. Both ways must give the same answer.",
+    "right": "1: 4,100 and 4,100 − 41 = 4,059 · 2: 14 × 65 = 910. 6 × 70 = 420. 910 + 420 = QR 1,330. · 3: False. × 99 is × 100, then take away 1 group of 45: 4,500 − 45 = 4,455. · 4: 125 × 4 × 6 = 3,000 · 125 × 8 × 3 = 3,000. Also 2 × 12. Both ways must give the same answer.",
     "mistake": "Takes away 1: writes 4,099."
    }
   },
   {
    "n": 20,
    "say": "Work alone and show me what you learned today.",
-   "ask": "What is 51 × 99?",
+   "ask": "What quick way did you choose for 99 tickets?",
    "look_for": {
-    "right": "1: 5,100 − 51 = 5,049 · 2: 39,474 + 1,462 = 40,936",
-    "mistake": "Takes away 1: writes 5,099."
+    "right": "1: 5,200 − 52 = 5,148. QR 5,148 · 2: 39,474 + 1,462 = 40,936",
+    "mistake": "Takes away 1: writes 5,199."
    }
   },
   {
@@ -210,11 +210,11 @@
   },
   {
    "n": 24,
-   "say": "Find each group's total first, then add the 2 totals.",
-   "ask": "How much do they raise altogether?",
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What is 41 × 99?",
    "look_for": {
-    "right": "14 × 65 = 910. 6 × 70 = 420. 910 + 420 = QR 1,330.",
-    "mistake": "Writes QR 910: forgets to add the QR 420 from the 6 children."
+    "right": "20,979",
+    "mistake": "Takes away 1: writes 4,099."
    }
   },
   {

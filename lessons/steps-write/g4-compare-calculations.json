@@ -64,36 +64,28 @@
   "answer": "4,372 rounds to 4,400."
  },
  "ido-1": {
-  "asks": {"n": 4, "2": "What is the same in 64 + 91 and 91 + 64?"},
-  "goal": "We decide: how 47 + 28 and 37 + 28 compare, then 64 + 91 and 91 + 64.",
+  "asks": {"n": 4, "0": "28 is in both. Which side is greater?"},
+  "goal": "We compare 3 pairs. We do not work them out.",
   "steps": [
-   "28 is in both. 47 is greater than 37.",
-   "Add the same 28 to both. 47 + 28 has the greater total.",
-   "64 + 91 and 91 + 64 have the same 2 numbers. Only the order is new.",
-   "So 47 + 28 > 37 + 28 and 64 + 91 = 91 + 64."
+   "28 is in both. 47 is greater than 37: 47 + 28 > 37 + 28.",
+   "64 and 91 change places. The total is the same: 64 + 91 = 91 + 64.",
+   "50 to 49 is 1 less. 30 to 31 is 1 more.",
+   "So the total does not change: 50 + 30 = 49 + 31."
   ],
-  "why": "When one part is the same, compare only the other part.",
+  "why": "When 1 moves from one number to the other, the total stays the same.",
   "say": [
-   "28 is the same in both.",
    "47 is greater than 37.",
-   "A new order, the same total."
+   "A new order, the same total.",
+   "1 less and 1 more: the same total."
   ],
-  "answer": "47 + 28 > 37 + 28 and 64 + 91 = 91 + 64.",
-  "pic": {
-   "fp": "123wydn",
-   "make": [
-    ["Make 47 + 28 with counters: 47 in the top row, 28 under it.", {"k": "pv", "cols": "T O", "cnt": [{"T": 4, "O": 7}, {"T": 2, "O": 8}]}],
-    ["Now make 37 + 28. Only 1 counter is different. Which total has more?", {"k": "pv", "cols": "T O", "cnt": [{"T": 3, "O": 7}, {"T": 2, "O": 8}]}],
-    ["Make 64 and 91 with counters.", {"k": "pv", "cols": "T O", "cnt": [{"T": 6, "O": 4}, {"T": 9, "O": 1}]}],
-    ["Change the order of the rows. Did you add or take away any counters?", {"k": "pv", "cols": "T O", "cnt": [{"T": 9, "O": 1}, {"T": 6, "O": 4}]}]
-   ],
-   "see": [
-    ["28 is in both. Draw the 28 parts first, one under the other.", {"k": "bar", "rows": [{"parts": [[28, "28", "n"], [47, "", "w", "d"]], "lab": "47 + 28"}, {"parts": [[28, "28", "n"], [37, "", "w", "d"]], "lab": "37 + 28"}]}],
-    ["Now draw 47 and 37. Which bar is longer?", {"k": "bar", "rows": [{"parts": [[28, "28", "n"], [47, "47"]], "lab": "47 + 28"}, {"parts": [[28, "28", "n"], [37, "37"]], "lab": "37 + 28"}]}],
-    ["Draw 64 + 91 and 91 + 64. The same 2 parts are in a new order. Look at the ends.", {"k": "bar", "rows": [{"parts": [[64, "64"], [91, "91", "g"]], "lab": "64 + 91"}, {"parts": [[91, "91", "g"], [64, "64"]], "lab": "91 + 64"}]}],
-    ["So write <, > or = for each pair.", {"k": "eq", "rows": ["47 + 28 ? 37 + 28", "64 + 91 ? 91 + 64"]}]
-   ]
-  }
+  "answer": "47 + 28 > 37 + 28. 64 + 91 = 91 + 64. 50 + 30 = 49 + 31.",
+  "boxes": [
+   ">",
+   "=",
+   "="
+  ],
+  "keep": [[{"k": "bar", "rows": [{"parts": [[47, "47", "b"], [28, "28", "y"]]}, {"parts": [[37, "37", "b"], [28, "28", "y"]]}]}, {"k": "gk", "p": [["eq", "47 + 28 {b:>} 37 + 28", 34]]}], [{"k": "bar", "rows": [{"parts": [[64, "64", "b"], [91, "91", "g"]]}, {"parts": [[91, "91", "g"], [64, "64", "b"]]}]}, {"k": "gk", "p": [["eq", "64 + 91 {b:=} 91 + 64", 34]]}], {"k": "bar", "rows": [{"parts": [[50, "50", "b"], [30, "30", "g"]]}, {"parts": [[49, "49", "b"], [31, "31", "g"]]}]}, [{"k": "bar", "rows": [{"parts": [[50, "50", "b"], [30, "30", "g"]]}, {"parts": [[49, "49", "b"], [31, "31", "g"]]}]}, {"k": "gk", "p": [["eq", "50 + 30 {b:=} 49 + 31", 34]]}]],
+  "pic": {"first": true, "see": []}
  },
  "pre-0": {
   "asks": {"n": 3, "1": "Which is less: 4 tens or 7 tens?"},

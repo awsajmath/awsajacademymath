@@ -1,0 +1,210 @@
+{
+ "id": "G5_Percentage_of_an_amount_one_step",
+ "module": "g5_percentage_of_an_amount_one_step",
+ "gap": "1% is in the goal, but no I Do shows it. We Do 2 is the first time, with no picture.",
+ "new": {
+  "ido-1": {
+   "item": "dict(OLD, wide=True, prompt=\"Find 25% of 800. Then find 1%.\", svg=__import__(\"defs._yb24\", fromlist=[\"hstack\"]).hstack(pb(4, top=\"800\", cells=[\"?\", None, None, None], shade=1), __import__(\"defs._yb42_g5\", fromlist=[\"hsq\"]).hsq(1, cell=22), gap=60), work=AN(frs(\"25% of 800 = {B}\", \"1% of 800 = {B}\"), \"200\", \"8\"), a=\"200; 8\", notes=\"4 groups of 25% make 100%: 800 ÷ 4 = 200. 100 groups of 1% make 100%: 800 ÷ 100 = 8.\")",
+   "g": {
+    "intro": "In this problem we find 25% and 1%.",
+    "teach": "25% is 1 of 4 equal parts: divide by 4. 1% is 1 of 100 equal parts: divide by 100.",
+    "how": [
+     "Bar: 4 parts of 25%. 800 ÷ 4 = 200.",
+     "Hundred square: 100 parts of 1%.",
+     "800 ÷ 100 = 8."
+    ],
+    "say": "25%: I *divide by 4*. / 1%: I *divide by 100*. | 25% of 800 = [200]. / 1% of 800 = [8].",
+    "tier": "Do 25% only first: half of 800 is 400, half again is 200. Then 1%.",
+    "watch": "Dividing by 25. Response: “How many groups of 25% make 100%? 4.”",
+    "concrete": [
+     "Fold a paper strip into 4 equal parts. Write 800 on the whole strip. One part is 200.",
+     "Take a hundred square for 800. Each small square is 8.",
+     "Put a counter on 1 square: 1% is 8."
+    ],
+    "visual": [
+     "Draw a bar of 800 in 4 equal parts. Shade 1 part: 25% = 200.",
+     "Shade 1 square of a hundred square: 1% = 8."
+    ],
+    "words": "How many equal parts make 100%? Divide by that number.",
+    "best": [
+     {
+      "k": "barmodel",
+      "mode": "share",
+      "total": 800,
+      "groups": 4,
+      "each": 200.0
+     },
+     {
+      "k": "percentgrid",
+      "shaded": 1
+     },
+     {
+      "k": "doublenumberline",
+      "top": {
+       "from": 0,
+       "to": 100,
+       "step": 10,
+       "label": "%"
+      },
+      "bottom": {
+       "from": 0,
+       "to": 800,
+       "step": 80,
+       "label": "amount"
+      },
+      "pairs": [
+       [
+        100,
+        800
+       ],
+       [
+        25,
+        "?"
+       ]
+      ],
+      "answers": [
+       200
+      ]
+     }
+    ]
+   },
+   "g3": {
+    "say": "25% is 1 of 4 parts. 1% is 1 of 100 parts.",
+    "ask": "How many groups of 1% make 100%?",
+    "right": "200; 8",
+    "mistake": "Writes 32 for 25%: divides by 25, not by 4."
+   },
+   "steps": {
+    "goal": "We find: 25% of 800 and 1% of 800.",
+    "steps": [
+     "The bar is 800 in 4 equal parts. Each part is 25%.",
+     "Find 25%: 800 ÷ 4 = 200.",
+     "The hundred square is 800. 1 of the 100 squares is 1%.",
+     "Find 1%: 800 ÷ 100. Each digit moves 2 places right.",
+     "So 25% of 800 = 200 and 1% of 800 = 8."
+    ],
+    "why": "4 parts of 200 make 800. 100 parts of 8 make 800.",
+    "say": [
+     "25%: divide by 4.",
+     "1%: divide by 100.",
+     "200 and 8."
+    ],
+    "answer": "25% of 800 = 200. 1% of 800 = 8.",
+    "pic": {
+     "first": true,
+     "see": []
+    },
+    "keep": [
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "parts": [
+         [
+          1,
+          "?",
+          "b"
+         ],
+         [
+          1,
+          "",
+          "w"
+         ],
+         [
+          1,
+          "",
+          "w"
+         ],
+         [
+          1,
+          "",
+          "w"
+         ]
+        ],
+        "top": "800"
+       }
+      ]
+     },
+     [
+      {
+       "k": "bar",
+       "rows": [
+        {
+         "parts": [
+          [
+           1,
+           "200",
+           "b"
+          ],
+          [
+           1,
+           "",
+           "w"
+          ],
+          [
+           1,
+           "",
+           "w"
+          ],
+          [
+           1,
+           "",
+           "w"
+          ]
+         ],
+         "top": "800"
+        }
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "800 ÷ 4 = 200"
+       ],
+       "size": 34
+      }
+     ],
+     {
+      "k": "sq100",
+      "n": 1,
+      "names": [
+       "1% of 800"
+      ]
+     },
+     [
+      {
+       "k": "sq100",
+       "n": 1,
+       "names": [
+        "1%"
+       ]
+      },
+      {
+       "k": "pv",
+       "cols": "H T O",
+       "rows": [
+        [
+         "100%",
+         "800"
+        ],
+        [
+         "1%",
+         "??"
+        ]
+       ]
+      }
+     ],
+     {
+      "k": "eq",
+      "rows": [
+       "25% of 800 = 200",
+       "1% of 800 = 8"
+      ],
+      "size": 38
+     }
+    ]
+   },
+   "materials": "paper strip, hundred square, 1 counter"
+  }
+ }
+}

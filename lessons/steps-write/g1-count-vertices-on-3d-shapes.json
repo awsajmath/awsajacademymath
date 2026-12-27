@@ -81,21 +81,20 @@
   "answer": "A cube has 8 vertices."
  },
  "ido-1": {
-  "goal": "We find: how many vertices a triangular prism has.",
+  "goal": "We find: how many vertices the triangle-based pyramid has.",
   "steps": [
    "A vertex is a corner where edges meet. Count the corners at the back too.",
-   "Count the vertices of the front triangle: 3.",
-   "Count the vertices of the back triangle: 3.",
-   "Add the 2 numbers.",
-   "So 3 + 3 = 6. A triangular prism has 6 vertices."
+   "Count the vertices around the bottom: 3.",
+   "Count the vertex at the top: 1.",
+   "So 3 + 1 = 4. A triangle-based pyramid has 4 vertices."
   ],
-  "why": "Counting in parts, hidden corners too, counts each vertex once.",
+  "why": "Counting in parts counts each vertex once.",
   "say": [
-   "Front, then back.",
-   "3 + 3 = 6.",
-   "A triangular prism has 6 vertices."
+   "The bottom, then the top.",
+   "3 + 1 = 4.",
+   "It has 4 vertices."
   ],
-  "answer": "3 at the front and 3 at the back: 3 + 3 = 6. A triangular prism has 6 vertices."
+  "answer": "3 + 1 = 4. A triangle-based pyramid has 4 vertices."
  },
  "pre-0": {
   "goal": "We find: how many faces a cube has.",
@@ -115,21 +114,20 @@
   "answer": "A cube has 6 faces."
  },
  "youdo-0": {
-  "goal": "We find: how many vertices the triangle-based pyramid has.",
+  "goal": "We find: how many vertices the triangular prism has.",
   "steps": [
    "A vertex is a corner where edges meet. Count the corners at the back too.",
-   "Count the vertices around the bottom: 3.",
-   "Count the vertex at the top: 1.",
-   "Add the 2 numbers.",
-   "So 3 + 1 = 4. A triangle-based pyramid has 4 vertices."
+   "Count the vertices of the front triangle: 3.",
+   "Count the vertices of the back triangle: 3.",
+   "So 3 + 3 = 6. A triangular prism has 6 vertices."
   ],
-  "why": "Counting in parts, hidden corners too, counts each vertex once.",
+  "why": "Counting in parts counts each vertex once.",
   "say": [
-   "The bottom, then the top.",
-   "3 + 1 = 4.",
-   "A triangle-based pyramid has 4 vertices."
+   "Front, then back.",
+   "3 + 3 = 6.",
+   "It has 6 vertices."
   ],
-  "answer": "A triangle-based pyramid has 4 vertices."
+  "answer": "3 + 3 = 6. A triangular prism has 6 vertices."
  },
  "exit-0": {
   "goal": "We find: how many vertices the square-based pyramid has.",

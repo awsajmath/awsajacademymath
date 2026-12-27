@@ -138,11 +138,11 @@
   },
   {
    "n": 16,
-   "say": "1,000 mm make 1 m, so divide 3,000 by 1,000.",
-   "ask": "How many m is 3,000 mm?",
+   "say": "Small to big: divide by 1,000.",
+   "ask": "How many full meters are in 3,500 mm?",
    "look_for": {
-    "right": "3 m",
-    "mistake": "Writes 30 m: divides by 100, not 1,000."
+    "right": "3.5 m",
+    "mistake": "Writes 35: moves the digits 2 places, not 3."
    }
   },
   {
@@ -168,7 +168,7 @@
    "say": "Mark your own work with a colored pen.",
    "ask": "What did you get for each problem?",
    "look_for": {
-    "right": "1: 8,000 mL · 2: 3 m · 3: False, True, True · 4: 2,000 mL + 1,250 mL = 3,250 mL · 2,000 mL + 750 mL = 2,750 mL. Only 2 ways. 2 L and 500 mL is exactly 2,500.",
+    "right": "1: 8,000 mL · 2: 3.5 m · 3: False, True, True · 4: 2,000 mL + 1,250 mL = 3,250 mL · 2,000 mL + 750 mL = 2,750 mL. Only 2 ways. 2 L and 500 mL is exactly 2,500.",
     "mistake": "Writes 800 mL for 8 L: multiplies by 100, not 1,000."
    }
   },

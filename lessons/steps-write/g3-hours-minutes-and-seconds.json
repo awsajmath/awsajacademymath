@@ -34,20 +34,20 @@
  "ido-1": {
   "goal": "We decide: which time is longer.",
   "steps": [
-   "Change to one unit: minutes.",
-   "1 minute is 60 seconds: 420 ÷ 60 = 7 minutes.",
-   "Compare 7 minutes and 6 minutes. 7 is greater.",
-   "So circle 420 seconds."
+   "Change to one unit: hours.",
+   "1 hour is 60 minutes: 420 ÷ 60 = 7 hours.",
+   "Compare 7 hours and 6 hours. 7 is greater.",
+   "So circle 420 minutes."
   ],
-  "why": "420 seconds is 7 minutes. That is 1 minute longer than 6 minutes.",
+  "why": "420 minutes is 7 hours. That is 1 hour longer than 6 hours.",
   "say": [
    "Change to one unit.",
-   "420 seconds is 7 minutes.",
-   "420 seconds is longer."
+   "420 minutes is 7 hours.",
+   "420 minutes is longer."
   ],
-  "answer": "420 seconds is longer.",
-  "keep": [{"k": "tab", "head": ["time", "in minutes"], "rows": [["420 seconds", "?"], ["6 minutes", "6"]]}, [{"k": "bar", "rows": [{"lab": "", "parts": [[60, "60", "b"], [60, "60", "b"], [60, "60", "b"], [60, "60", "b"], [60, "60", "b"], [60, "60", "b"], [60, "60", "b"]], "top": "420 seconds"}]}, {"k": "gk", "p": [["eq", "420 ÷ 60 = 7 minutes", 36]]}], [{"k": "bar", "rows": [{"lab": "420 s", "parts": [[1, "1", "b"], [1, "1", "b"], [1, "1", "b"], [1, "1", "b"], [1, "1", "b"], [1, "1", "b"], [1, "1", "b"]], "top": "7 minutes"}, {"lab": "6 min", "parts": [[1, "1", "g"], [1, "1", "g"], [1, "1", "g"], [1, "1", "g"], [1, "1", "g"], [1, "1", "g"]], "top": "6 minutes"}]}, {"k": "gk", "p": [["eq", "7 > 6", 36]]}], [{"k": "bar", "rows": [{"lab": "420 s", "parts": [[1, "1", "b"], [1, "1", "b"], [1, "1", "b"], [1, "1", "b"], [1, "1", "b"], [1, "1", "b"], [1, "1", "b"]], "top": "7 minutes"}, {"lab": "6 min", "parts": [[1, "1", "g"], [1, "1", "g"], [1, "1", "g"], [1, "1", "g"], [1, "1", "g"], [1, "1", "g"]], "top": "6 minutes"}]}, {"k": "gk", "p": [["opt", [["420 seconds", "now"], "6 minutes"], {"per": 4}]]}]],
-  "pic": {"first": true, "make": [["Make 1 paper strip for 1 minute. Write 60 seconds on it.", {"k": "bar", "rows": [{"lab": "1 minute", "parts": [[60, "60", "b"], [360, "", "w", "d"]], "top": "420 seconds"}]}], ["Add strips of 60 until you have 420. How many minutes?", {"k": "bar", "rows": [{"lab": "? minutes", "parts": [[60, "60", "b"], [60, "60", "b"], [60, "60", "b"], [60, "60", "b"], [60, "60", "b"], [60, "60", "b"], [60, "60", "b"]], "top": "420 seconds"}]}], ["Now make 6 minutes with 6 strips. Which row is longer?", {"k": "bar", "rows": [{"lab": "420 s", "parts": [[60, "60", "b"], [60, "60", "b"], [60, "60", "b"], [60, "60", "b"], [60, "60", "b"], [60, "60", "b"], [60, "60", "b"]], "top": "420 seconds"}, {"lab": "6 min", "parts": [[60, "60", "g"], [60, "60", "g"], [60, "60", "g"], [60, "60", "g"], [60, "60", "g"], [60, "60", "g"]]}]}]], "see": [["Look at the 2 times. The units are not the same.", {"k": "cards", "items": ["420 seconds", "6 minutes"]}], ["60 seconds is 1 minute. Jump in 60s to 420. How many jumps?", {"k": "line", "lo": 0, "hi": 420, "step": 60, "jumps": [[0, 60, "1 min"], [60, 120, "1 min"], [120, 180, "1 min"], [180, 240, "1 min"], [240, 300, "1 min"], [300, 360, "1 min"], [360, 420, "1 min"]]}], ["There are 7 jumps: 7 minutes. Compare 7 minutes and 6 minutes.", {"k": "bar", "rows": [{"lab": "420 s", "parts": [[60, "60", "b"], [60, "60", "b"], [60, "60", "b"], [60, "60", "b"], [60, "60", "b"], [60, "60", "b"], [60, "60", "b"]], "top": "7 minutes"}, {"lab": "6 min", "parts": [[60, "60", "g"], [60, "60", "g"], [60, "60", "g"], [60, "60", "g"], [60, "60", "g"], [60, "60", "g"]]}]}], ["So circle the longer time.", [{"k": "bar", "rows": [{"lab": "420 s", "parts": [[60, "60", "b"], [60, "60", "b"], [60, "60", "b"], [60, "60", "b"], [60, "60", "b"], [60, "60", "b"], [60, "60", "b"]], "top": "7 minutes"}, {"lab": "6 min", "parts": [[60, "60", "g"], [60, "60", "g"], [60, "60", "g"], [60, "60", "g"], [60, "60", "g"], [60, "60", "g"]]}]}, {"k": "cards", "items": ["420 seconds", "6 minutes"]}]]]}
+  "answer": "420 minutes is longer.",
+  "pic": {"first": true, "see": []},
+  "keep": [{"k": "tab", "head": ["time", "in hours"], "rows": [["420 minutes", "?"], ["6 hours", "6"]]}, [{"k": "bar", "rows": [{"lab": "", "parts": [[60, "60", "b"], [60, "60", "b"], [60, "60", "b"], [60, "60", "b"], [60, "60", "b"], [60, "60", "b"], [60, "60", "b"]], "top": "420 minutes"}]}, {"k": "gk", "p": [["eq", "420 ÷ 60 = 7 hours", 36]]}], [{"k": "bar", "rows": [{"lab": "420 min", "parts": [[1, "1", "b"], [1, "1", "b"], [1, "1", "b"], [1, "1", "b"], [1, "1", "b"], [1, "1", "b"], [1, "1", "b"]], "top": "7 hours"}, {"lab": "6 h", "parts": [[1, "1", "g"], [1, "1", "g"], [1, "1", "g"], [1, "1", "g"], [1, "1", "g"], [1, "1", "g"]], "top": "6 hours"}]}, {"k": "gk", "p": [["eq", "7 > 6", 36]]}], [{"k": "bar", "rows": [{"lab": "420 min", "parts": [[1, "1", "b"], [1, "1", "b"], [1, "1", "b"], [1, "1", "b"], [1, "1", "b"], [1, "1", "b"], [1, "1", "b"]], "top": "7 hours"}, {"lab": "6 h", "parts": [[1, "1", "g"], [1, "1", "g"], [1, "1", "g"], [1, "1", "g"], [1, "1", "g"], [1, "1", "g"]], "top": "6 hours"}]}, {"k": "gk", "p": [["opt", [["420 minutes", "now"], "6 hours"], {"per": 2}]]}]]
  },
  "ido-2": {
   "goal": "We find: the time 52 minutes after 11:49.",
@@ -184,23 +184,23 @@
   "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["? seconds"]}]], "write": [{"k": "eq", "rows": ["? seconds"]}, {"k": "eq", "rows": ["? seconds"]}, {"k": "eq", "rows": ["? seconds"]}, {"k": "eq", "rows": ["190 seconds", "200 seconds", "225 seconds"]}]}
  },
  "exit-0": {
-  "asks": {"n": 4, "2": "There are 4 bars of 60. Which multiplication can we use?"},
-  "goal": "We find: 4 minutes in seconds.",
+  "asks": {"n": 4, "3": "What is 8 × 60?"},
+  "goal": "We find: 8 hours in minutes.",
   "steps": [
-   "1 minute is 60 seconds.",
-   "Draw 4 bars of 60.",
-   "4 groups of 60: work out 4 × 60.",
-   "So 4 minutes = 240 seconds."
+   "1 hour is 60 minutes.",
+   "Draw 8 bars of 60.",
+   "8 groups of 60: work out 8 × 60.",
+   "So 8 hours = 480 minutes."
   ],
-  "why": "Each minute is 60 seconds, so 4 minutes is 4 groups of 60.",
+  "why": "Each hour is 60 minutes, so 8 hours is 8 groups of 60.",
   "say": [
-   "1 minute is 60 seconds.",
-   "4 × 60 = 240.",
-   "It is 240 seconds."
+   "1 hour is 60 minutes.",
+   "8 × 60 = 480.",
+   "It is 480 minutes."
   ],
-  "answer": "4 minutes = 240 seconds.",
-  "note": "Exit answer key is empty; 240 is from the guide.",
-  "keep": [{"k": "bar", "rows": [{"lab": "", "parts": [[60, "60 seconds", "b"], [180, "", "w"]], "under": [[0, 0, "1 minute"]]}]}, {"k": "bar", "rows": [{"lab": "", "parts": [[60, "60", "b"], [60, "60", "b"], [60, "60", "b"], [60, "60", "b"]], "top": "4 minutes"}]}, [{"k": "bar", "rows": [{"lab": "", "parts": [[60, "60", "b"], [60, "60", "b"], [60, "60", "b"], [60, "60", "b"]], "top": "4 minutes", "under": [[0, 3, "? seconds"]]}]}, {"k": "gk", "p": [["eq", "4 × 60 = [?]", 36]]}], [{"k": "bar", "rows": [{"lab": "", "parts": [[60, "60", "b"], [60, "60", "b"], [60, "60", "b"], [60, "60", "b"]], "top": "4 minutes", "under": [[0, 3, "240 seconds"]]}]}, {"k": "gk", "p": [["eq", "4 minutes = {b:240} seconds", 36]]}]]
+  "answer": "8 hours = 480 minutes.",
+  "pic": {"first": true, "see": []},
+  "keep": [{"k": "bar", "rows": [{"lab": "", "parts": [[60, "60 minutes", "b"], [120, "", "w"]], "under": [[0, 0, "1 hour"]]}]}, {"k": "bar", "rows": [{"lab": "", "parts": [[60, "60", "b"], [60, "60", "b"], [60, "60", "b"], [60, "60", "b"], [60, "60", "b"], [60, "60", "b"], [60, "60", "b"], [60, "60", "b"]], "top": "8 hours"}]}, [{"k": "bar", "rows": [{"lab": "", "parts": [[60, "60", "b"], [60, "60", "b"], [60, "60", "b"], [60, "60", "b"], [60, "60", "b"], [60, "60", "b"], [60, "60", "b"], [60, "60", "b"]], "top": "8 hours", "under": [[0, 7, "? minutes"]]}]}, {"k": "gk", "p": [["eq", "8 × 60 = [?]", 36]]}], [{"k": "bar", "rows": [{"lab": "", "parts": [[60, "60", "b"], [60, "60", "b"], [60, "60", "b"], [60, "60", "b"], [60, "60", "b"], [60, "60", "b"], [60, "60", "b"], [60, "60", "b"]], "top": "8 hours", "under": [[0, 7, "480 minutes"]]}]}, {"k": "gk", "p": [["eq", "8 hours = {b:480} minutes", 36]]}]]
  },
  "exit-1": {
   "goal": "We decide: which time is longer.",

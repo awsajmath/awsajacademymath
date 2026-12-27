@@ -17,7 +17,7 @@
   {"n": 15, "say": "Now try this one on your own.", "ask": "Where is the ball?", "look_for": {"right": "a ball drawn under the table", "mistake": "Draws the ball in a different place."}},
   {"n": 16, "say": "Look where it is. Copy the same place.", "ask": "What is the ball next to?", "look_for": {"right": "The 2 scenes are the same. Any place works if both pictures are the same.", "mistake": "Draws the second ball in a new place."}},
   {"n": 17, "say": "Let's check our answers.", "ask": "Where is the ball?", "look_for": {"right": "1: the picture on the right · 2: a ball drawn under the table · 3: The 2 scenes are the same. Any place works if both pictures are the same.", "mistake": "Draws the ball on the table."}},
-  {"n": 18, "say": "Copy the scene, then tell me where the cat is.", "ask": "Where is the cat?", "look_for": {"right": "The second picture: the cat is behind the tree.", "mistake": "Circles the first picture: the cat is in front."}},
+  {"n": 18, "say": "Copy the scene. Draw the ball.", "ask": "Where is the ball?", "look_for": {"right": "In between the tree and the house.", "mistake": "Draws the ball in another place."}},
   {"n": 19, "say": "Color the tower the same.", "ask": "Which block is at the bottom?", "look_for": {"right": "Green at the bottom, red in the middle, blue at the top.", "mistake": "Colors blue at the bottom: copies from the top down."}},
   {"n": 20, "say": "Put the cat in a new place.", "ask": "Where is this cat?", "look_for": {"right": "The 2 scenes are different. Next to the tree also works.", "mistake": "Draws the cat in the same place 2 times."}}
  ]}

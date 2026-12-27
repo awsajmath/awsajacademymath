@@ -129,11 +129,11 @@
   },
   {
    "n": 15,
-   "say": "Now try this one on your own.",
-   "ask": "What comes after 27?",
+   "say": "Let's count backward from 28.",
+   "ask": "What numbers do you say?",
    "look_for": {
-    "right": "28, 29, 30, 31",
-    "mistake": "Goes to 20 or 40 after 29."
+    "right": "26, 25, 24, 23",
+    "mistake": "Writes 28, 29 (turns around)."
    }
   },
   {
@@ -150,17 +150,17 @@
    "say": "Mark your work with a colored pen.",
    "ask": "Which problems did you get right?",
    "look_for": {
-    "right": "1: 28, 29, 30, 31 · 2: 28, 29, 30, 31 · 30, 31, 32, 33. 27 to 30, and 29 to 32, also work.",
+    "right": "1: 26, 25, 24, 23 · 2: 28, 29, 30, 31 · 30, 31, 32, 33. 27 to 30, and 29 to 32, also work.",
     "mistake": "Writes 210 after 29: says twenty-ten."
    }
   },
   {
    "n": 18,
    "say": "Show me what you learned today.",
-   "ask": "What numbers do you say?",
+   "ask": "What comes after 48? What comes before 41?",
    "look_for": {
-    "right": "40, 41",
-    "mistake": "Writes 310 after 39: says thirty-ten."
+    "right": "49, 50 and 40, 39",
+    "mistake": "Writes 40, 41 on the second track: turns around at 40."
    }
   },
   {
@@ -183,11 +183,11 @@
   },
   {
    "n": 21,
-   "say": "Let's count backward from 28.",
-   "ask": "What numbers do you say?",
+   "say": "Now try this one on your own.",
+   "ask": "What comes after 27?",
    "look_for": {
-    "right": "26, 25, 24, 23",
-    "mistake": "Writes 28, 29 (turns around)."
+    "right": "28, 29, 30, 31",
+    "mistake": "Goes to 20 or 40 after 29."
    }
   },
   {

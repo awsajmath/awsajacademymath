@@ -150,19 +150,19 @@
   "answer": "5 kg ≈ 11 lb."
  },
  "youdo-2": {
-  "goal": "We find: 3 feet = ? inches.",
+  "goal": "We find: 3 miles ≈ ? km.",
   "steps": [
-   "1 foot = 12 inches.",
-   "Feet to inches is big to small, so multiply.",
-   "So 3 feet = 3 × 12 = 36 inches."
+   "Use the fact: 1 mile ≈ 1.6 km.",
+   "3 miles is 3 steps of 1.6 km.",
+   "So 3 miles ≈ 3 × 1.6 = 4.8 km."
   ],
-  "why": "Each foot is 12 inches. Check: 36 ÷ 12 = 3.",
+  "why": "Each mile is about 1.6 km, so 3 of them is about 4.8.",
   "say": [
-   "1 foot = 12 inches.",
-   "Big to small: multiply.",
-   "3 feet = 36 inches."
+   "1 mile ≈ 1.6 km.",
+   "Count on 1.6 each time.",
+   "3 miles ≈ 4.8 km."
   ],
-  "answer": "3 feet = 36 inches."
+  "answer": "3 miles ≈ 4.8 km."
  },
  "youdo-3": {
   "goal": "We find: 20 cm ≈ ? inches.",
@@ -181,21 +181,22 @@
   "answer": "20 cm ≈ 8 inches."
  },
  "exit-0": {
-  "goal": "We find: 8 inches ≈ ? cm.",
+  "goal": "We find: 35 cm ≈ ? inches.",
   "steps": [
-   "Use the fact: 1 inch ≈ 2.5 cm.",
-   "8 inches is 8 steps of 2.5 cm.",
-   "So 8 inches ≈ 8 × 2.5 = 20 cm."
+   "Use the fact: 1 inch ≈ 2.5 cm. So 2 inches ≈ 5 cm.",
+   "Count in 5s to 35 cm. That is 7 jumps.",
+   "Each jump is 2 inches.",
+   "So 7 × 2 = 14. 35 cm ≈ 14 inches."
   ],
-  "why": "Each inch is about 2.5 cm, so 8 of them is about 20.",
+  "why": "An inch is longer than a cm, so there are fewer inches than cm.",
   "say": [
-   "1 inch ≈ 2.5 cm.",
-   "Count on 2.5 each time.",
-   "8 inches ≈ 20 cm."
+   "2 inches is about 5 cm.",
+   "35 cm is 7 jumps of 5.",
+   "7 × 2 = 14 inches."
   ],
-  "answer": "8 inches ≈ 20 cm.",
-  "note": "The Exit key is empty; the answer is worked out from the guide.",
-  "keep": [-1, -1, -1]
+  "answer": "35 cm ≈ 14 inches.",
+  "keep": [{"k": "tab", "head": ["inches", "cm"], "rows": [["1", "2.5"], ["2", "5"]]}, {"k": "line", "lo": 0, "hi": 35, "step": 5, "jumps": [[0, 5, "5"], [5, 10, "5"], [10, 15, "5"], [15, 20, "5"], [20, 25, "5"], [25, 30, "5"], [30, 35, "5"]]}, {"k": "line", "lo": 0, "hi": 35, "step": 5, "jumps": [[0, 5, "2 in"], [5, 10, "2 in"], [10, 15, "2 in"], [15, 20, "2 in"], [20, 25, "2 in"], [25, 30, "2 in"], [30, 35, "2 in"]]}, [{"k": "line", "lo": 0, "hi": 35, "step": 5, "jumps": [[0, 5, "2 in"], [5, 10, "2 in"], [10, 15, "2 in"], [15, 20, "2 in"], [20, 25, "2 in"], [25, 30, "2 in"], [30, 35, "2 in"]]}, {"k": "eq", "rows": ["7 × 2 = 14"]}]],
+  "pic": {"first": true, "see": []}
  },
  "exit-1": {
   "goal": "We find: 2 kg ≈ ? lb.",
@@ -215,20 +216,22 @@
   "keep": [-1, -1, -1]
  },
  "ido-2": {
-  "goal": "We find: Omar's height in inches.",
+  "goal": "We find: 30 cm ≈ ? inches.",
   "steps": [
-   "Use the fact: 1 foot = 12 inches.",
-   "4 feet = 4 × 12 = 48 inches.",
-   "Add the 8 inches: 48 + 8.",
-   "So Omar is 56 inches tall."
+   "Use the fact: 1 inch ≈ 2.5 cm. So 2 inches ≈ 5 cm.",
+   "Count in 5s to 30 cm. That is 6 jumps.",
+   "Each jump is 2 inches.",
+   "So 6 × 2 = 12. 30 cm ≈ 12 inches."
   ],
-  "why": "4 feet is 48 inches, and 8 inches more makes 56 inches.",
+  "why": "An inch is longer than a cm, so there are fewer inches than cm.",
   "say": [
-   "1 foot = 12 inches.",
-   "4 feet = 48 inches.",
-   "Omar is 56 inches."
+   "2 inches is about 5 cm.",
+   "30 cm is 6 jumps of 5.",
+   "6 × 2 = 12 inches."
   ],
-  "answer": "Omar is 56 inches tall."
+  "answer": "30 cm ≈ 12 inches.",
+  "keep": [{"k": "tab", "head": ["inches", "cm"], "rows": [["1", "2.5"], ["2", "5"]]}, {"k": "line", "lo": 0, "hi": 30, "step": 5, "jumps": [[0, 5, "5"], [5, 10, "5"], [10, 15, "5"], [15, 20, "5"], [20, 25, "5"], [25, 30, "5"]]}, {"k": "line", "lo": 0, "hi": 30, "step": 5, "jumps": [[0, 5, "2 in"], [5, 10, "2 in"], [10, 15, "2 in"], [15, 20, "2 in"], [20, 25, "2 in"], [25, 30, "2 in"]]}, [{"k": "line", "lo": 0, "hi": 30, "step": 5, "jumps": [[0, 5, "2 in"], [5, 10, "2 in"], [10, 15, "2 in"], [15, 20, "2 in"], [20, 25, "2 in"], [25, 30, "2 in"]]}, {"k": "eq", "rows": ["6 × 2 = 12"]}]],
+  "pic": {"first": true, "see": []}
  },
  "youdo-4": {
   "goal": "We find: about how many pounds is 4 kg.",

@@ -28,6 +28,8 @@
   "67d2e6a98b": "I go to school, / *then* I go to bed. | I go to bed / [after] school.",
   "448fc61d6a": "The sun comes up / in the *morning*. | I wake up / in the [morning].",
   "e0ec90c985": "Later is *after*. | After breakfast, / I go to [school].",
-  "5bff07567a": "Draw 2 things. / Then number them in order. | Brushing teeth is [2]."
+  "5bff07567a": "Draw 2 things. / Then number them in order. | Brushing teeth is [2].",
+  "4cb82f5d1e": "*First* school. [1] / Then I play. [2] / Last I go to bed. [3] | *After* play / I [go to bed].",
+  "22c96fdd15": "*First* I wake up. [1] / Then school. [2] / Last I go to bed. [3] | *After* school / I [go to bed]."
  }
 }

@@ -102,11 +102,11 @@
   },
   {
    "n": 12,
-   "say": "5 friends share QR 15 and 50 dh equally.",
-   "ask": "What is 50 dh ÷ 5?",
+   "say": "In this problem we find how much more the bat costs.",
+   "ask": "Do we add or find the difference?",
    "look_for": {
-    "right": "QR 3 and 10 dh",
-    "mistake": "Writes QR 3 and 50 dh: shares only the riyals."
+    "right": "QR 3 and 65 dh",
+    "mistake": "Writes QR 10 and 85 dh: adds the 2 prices."
    }
   },
   {

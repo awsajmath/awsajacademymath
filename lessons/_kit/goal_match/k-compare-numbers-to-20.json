@@ -1,0 +1,180 @@
+{
+ "id": "K_Compare_numbers_to_20",
+ "module": "k_compare_numbers_to_20",
+ "gap": "No I Do circled the words greater than or less than, and no You Do wrote a sign. The Exit asks both.",
+ "swap": [
+  [
+   "youdo-2",
+   "youdo-6"
+  ]
+ ],
+ "new": {
+  "ido-1": {
+   "item": "dict(OLD, wide=True, prompt=\"Circle 13 and 19. Circle the words. Write the sign.\", work=fr(\"13 is \" + pick(\"greater\", \"less\") + \" than 19.\") + AN(big(\"13 {B} 19\"), \"&lt;\"), a=\"13 is less than 19. 13 &lt; 19.\")",
+   "g": {
+    "intro": "In this problem we compare 13 and 19 in words and with a sign.",
+    "teach": "On a number line the numbers get greater as we go along. 13 comes first, so 13 is less than 19.",
+    "how": [
+     "Circle 13 and 19 on the line.",
+     "Which is further along? 19.",
+     "Circle less.",
+     "Write <. The open side faces 19."
+    ],
+    "say": "Further along / is *greater*. | 13 is [less than] 19. / 13 [<] 19.",
+    "tier": "Smaller: find 3 and 9 on the line first. Then 13 and 19.",
+    "watch": "Writing 13 > 19. Response: “The open side faces the greater number.”",
+    "concrete": [
+     "Put a counter on 13 on your desk number line, 10 to 20.",
+     "Slide it on to 19.",
+     "Say: 19 is further along."
+    ],
+    "visual": [
+     "Point to 13 and 19 on the line.",
+     "19 is further along.",
+     "Draw the sign: open side to 19."
+    ],
+    "words": "13 is less than 19. The sign says the same.",
+    "best": [
+     {
+      "k": "compare",
+      "a": 13,
+      "b": 19
+     },
+     {
+      "k": "tenframe",
+      "count": 13,
+      "frames": 2
+     },
+     {
+      "k": "numberline",
+      "from": 0,
+      "to": 20,
+      "labels": "all",
+      "marks": [
+       13,
+       19
+      ]
+     }
+    ]
+   },
+   "g3": {
+    "say": "Say it in words. Then write the sign.",
+    "ask": "Which number is further along?",
+    "right": "13 is less than 19. 13 < 19",
+    "mistake": "Writes 13 > 19: the sign faces the wrong way."
+   },
+   "steps": {
+    "goal": "We decide: is 13 greater than or less than 19?",
+    "steps": [
+     "Circle 13 and 19 on the line.",
+     "19 is further along. 19 is greater.",
+     "13 is less than 19. Circle less.",
+     "So the open side faces 19: 13 < 19."
+    ],
+    "why": "The open side of the sign always faces the greater number.",
+    "say": [
+     "13 is less than 19.",
+     "The open side faces",
+     "the greater number, 19."
+    ],
+    "answer": "13 is less than 19. 13 < 19.",
+    "keep": [
+     {
+      "k": "line",
+      "lo": 10,
+      "hi": 20,
+      "step": 1,
+      "ring": [
+       13,
+       19
+      ],
+      "lab": 1
+     },
+     {
+      "k": "line",
+      "lo": 10,
+      "hi": 20,
+      "step": 1,
+      "ring": [
+       19
+      ],
+      "lab": 1,
+      "jumps": [
+       [
+        13,
+        19,
+        "greater"
+       ]
+      ]
+     },
+     {
+      "k": "gk",
+      "p": [
+       [
+        "opt",
+        [
+         "greater",
+         [
+          "less",
+          "now"
+         ]
+        ],
+        {
+         "per": 2
+        }
+       ]
+      ]
+     },
+     {
+      "k": "gk",
+      "p": [
+       [
+        "t",
+        "13 is less than 19",
+        "k",
+        30
+       ],
+       [
+        "eq",
+        "13 {b:<} 19",
+        48
+       ]
+      ]
+     }
+    ],
+    "pic": {
+     "first": true,
+     "see": []
+    },
+    "boxes": [
+     "<"
+    ]
+   },
+   "materials": "1 number line (10 to 20), 2 counters",
+   "pick": [
+    1
+   ],
+   "show": [
+    "<"
+   ],
+   "draw": [
+    [
+     "ring",
+     130,
+     36,
+     44,
+     36,
+     "r"
+    ],
+    [
+     "ring",
+     394,
+     36,
+     44,
+     36,
+     "r"
+    ]
+   ]
+  }
+ }
+}

@@ -75,11 +75,11 @@
   },
   {
    "n": 9,
-   "say": "One part goes down and the other goes up.",
-   "ask": "What goes with 9 to make 10?",
+   "say": "I change 1 red to yellow each time. The whole stays 10.",
+   "ask": "What goes with 3 to make 10?",
    "look_for": {
-    "right": "1, 2, 3 (then 6 + 4, 5 + 5 ...)",
-    "mistake": "Writes 19, adding 9 and 10."
+    "right": "1, 2, 7",
+    "mistake": "Writes 13 for 10 = □ + 3: adds 10 and 3."
    }
   },
   {
@@ -111,11 +111,11 @@
   },
   {
    "n": 13,
-   "say": "Use the bond to 10 to help.",
-   "ask": "What is the answer to each one?",
+   "say": "Pick a card. What does it need to make 10?",
+   "ask": "What does 9 need? Is it there?",
    "look_for": {
-    "right": "10, 7",
-    "mistake": "Writes 13 for 10 − 3: adds when the sign says take away."
+    "right": "4 + 6 = 10",
+    "mistake": "Picks 5 and 4: that makes 9."
    }
   },
   {

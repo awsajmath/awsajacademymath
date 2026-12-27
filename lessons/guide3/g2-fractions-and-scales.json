@@ -75,11 +75,11 @@
   },
   {
    "n": 9,
-   "say": "The meter is split into 2 equal parts.",
-   "ask": "How long is the ribbon?",
+   "say": "Count the parts from 0, not from 1 kg.",
+   "ask": "How heavy is the bag?",
    "look_for": {
-    "right": "1/2",
-    "mistake": "Writes 1/3: counts the 3 marks, not the 2 parts."
+    "right": "1/4",
+    "mistake": "Writes 3/4: counts back from 1 kg, not on from 0."
    }
   },
   {
@@ -102,11 +102,11 @@
   },
   {
    "n": 12,
-   "say": "Count the parts from 0, not from 1 kg.",
-   "ask": "How heavy is the bag?",
+   "say": "The meter is split into 2 equal parts.",
+   "ask": "How long is the ribbon?",
    "look_for": {
-    "right": "1/4",
-    "mistake": "Writes 3/4: counts back from 1 kg, not on from 0."
+    "right": "1/2",
+    "mistake": "Writes 1/3: counts the 3 marks, not the 2 parts."
    }
   },
   {

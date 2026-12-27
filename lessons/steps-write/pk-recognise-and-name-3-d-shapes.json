@@ -361,28 +361,21 @@
   }
  },
  "exit-0": {
-  "goal": "We find: the sphere.",
+  "goal": "We find: the names, and which can roll or stack.",
   "steps": [
-   "Look at the 4 shapes.",
-   "Touch each shape. Which is curved all over?",
-   "So this is the sphere. It rolls."
+   "This one is curved. What is its name?",
+   "It is a cylinder. It rolls.",
+   "So this is a cube. It is flat. It stacks."
   ],
-  "why": "A sphere is curved all over. It can roll.",
+  "why": "A curved surface can roll. Flat faces can stack.",
   "say": [
-   "It is curved all over.",
-   "The sphere rolls."
+   "Cylinder: it rolls.",
+   "Cube: it stacks."
   ],
-  "answer": "This is the sphere. It rolls. It has a curved surface.",
-  "pic": {
-   "fp": "clo1ph",
-   "first": true,
-   "see": [],
-   "write": [
-    {"k": "own", "crop": [-8, -8, 584, 134]},
-    {"k": "own", "crop": [-8, -8, 584, 134], "marks": [["path", "M16.3 91.3L68.7 103.6L68.7 46.3L16.3 34.0Z", "r"], ["path", "M178.7 24.2v69.4a30.5 10.4 0 0 0 60.9 0v-69.4", "r"], ["path", "M314.4 59a44.6 44.6 0 1 0 89.2 0a44.6 44.6 0 1 0 -89.2 0Z", "r"], ["path", "M508.9 14.5L470.9 91.4a38.0 12.1 0 0 0 76.0 0Z", "r"]]},
-    {"k": "own", "crop": [-8, -8, 584, 134], "marks": [["path", "M321 7h76a14 14 0 0 1 14 14v76a14 14 0 0 1 -14 14h-76a14 14 0 0 1 -14 -14v-76a14 14 0 0 1 14 -14Z", "b"]]}
-   ]
-  }
+  "answer": "The cylinder rolls. The cube stacks.",
+  "keep": [{"k": "own", "marks": [["ring", 19, 0, 120, 158]]}, {"k": "own", "marks": [["t", 79, 190, "cylinder", "b", 30], ["t", 79, 224, "rolls", "k", 30]]}, {"k": "own", "marks": [["t", 79, 190, "cylinder", "b", 30], ["t", 79, 224, "rolls", "k", 30], ["t", 339, 190, "cube", "b", 30], ["t", 339, 224, "stacks", "k", 30]]}],
+  "pic": {"first": true, "see": []},
+  "note": "A cylinder can stack too when it stands on its flat face."
  },
  "youdo-3": {
   "asks": {"n": 3, "1": "What has flat faces and stacks?"},

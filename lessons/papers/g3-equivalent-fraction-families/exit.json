@@ -44,25 +44,25 @@
   {
    "id": "G3_Equivalent_fraction_families-exit-2",
    "n": 2,
-   "prompt": "Write one fraction equal to 4/6.",
+   "prompt": "Write 2 fractions equal to 4/6.",
    "kind": "text",
    "answer_line": "",
-   "read_aloud": "Say: \"Write one fraction equal to 4/6.\" Point to the picture.",
+   "read_aloud": "Say: \"Write 2 fractions equal to 4/6.\" Point to the picture.",
    "ccss": "3.NF.A.3.B, 4.NF.A.1",
    "source_lesson": {
     "title": "Equivalent fraction families",
     "url": "lessons/g3-equivalent-fraction-families/",
     "problem": "Exit 2"
    },
-   "answer": "2/3 or 8/12 (any equal fraction, e.g. 6/9, 12/18)",
-   "answer_full": "2/3 or 8/12 (any equal fraction, e.g. 6/9, 12/18)",
-   "svg": "<svg data-write=\"1\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 196 124\" width=\"196\" height=\"124\"><line x1=\"19.3\" y1=\"61.2\" x2=\"55.7\" y2=\"61.2\" stroke=\"#222\" stroke-width=\"2.5\"/><text x=\"37.5\" y=\"50.2\" font-family=\"Andika, sans-serif\" font-size=\"44\" font-weight=\"700\" text-anchor=\"middle\">4</text><text x=\"37.5\" y=\"104.32\" font-family=\"Andika, sans-serif\" font-size=\"44\" font-weight=\"700\" text-anchor=\"middle\">6</text><text x=\"96.1\" y=\"76.6\" font-family=\"Andika, sans-serif\" font-size=\"44\" font-weight=\"700\" text-anchor=\"middle\">=</text><line x1=\"125.19999999999999\" y1=\"61.2\" x2=\"188.0\" y2=\"61.2\" stroke=\"#222\" stroke-width=\"2.5\"/><rect x=\"129.1\" y=\"10.0\" width=\"55.0\" height=\"46.2\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\" rx=\"3\"/><rect x=\"129.1\" y=\"66.2\" width=\"55.0\" height=\"46.2\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\" rx=\"3\"/></svg>",
+   "answer": "For example 4/6 = 8/12 = 12/18 (or 2/3)",
+   "answer_full": "For example 4/6 = 8/12 = 12/18 (or 2/3)",
+   "svg": "<svg data-write=\"1\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 208\" width=\"380\" height=\"208\"><svg x=\"0.0\" y=\"0\" width=\"380.0\" height=\"80.0\" viewBox=\"0 0 380 80\"><rect x=\"10.0\" y=\"10\" width=\"60.0\" height=\"60\" fill=\"#9ecbe8\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"70.0\" y=\"10\" width=\"60.0\" height=\"60\" fill=\"#9ecbe8\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"130.0\" y=\"10\" width=\"60.0\" height=\"60\" fill=\"#9ecbe8\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"190.0\" y=\"10\" width=\"60.0\" height=\"60\" fill=\"#9ecbe8\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"250.0\" y=\"10\" width=\"60.0\" height=\"60\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"310.0\" y=\"10\" width=\"60.0\" height=\"60\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"/></svg><svg x=\"41.0\" y=\"94.0\" width=\"298.0\" height=\"114.0\" viewBox=\"0 0 298 114\"><line x1=\"18.0\" y1=\"56.0\" x2=\"52.0\" y2=\"56.0\" stroke=\"#222\" stroke-width=\"2.5\"/><text x=\"35.0\" y=\"46.0\" font-family=\"Andika, sans-serif\" font-size=\"40\" font-weight=\"700\" text-anchor=\"middle\">4</text><text x=\"35.0\" y=\"95.2\" font-family=\"Andika, sans-serif\" font-size=\"40\" font-weight=\"700\" text-anchor=\"middle\">6</text><text x=\"90.0\" y=\"70.0\" font-family=\"Andika, sans-serif\" font-size=\"40\" font-weight=\"700\" text-anchor=\"middle\">=</text><line x1=\"118.0\" y1=\"56.0\" x2=\"176.0\" y2=\"56.0\" stroke=\"#222\" stroke-width=\"2.5\"/><rect x=\"122.0\" y=\"9.0\" width=\"50.0\" height=\"42.0\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\" rx=\"3\"/><rect x=\"122.0\" y=\"61.0\" width=\"50.0\" height=\"42.0\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\" rx=\"3\"/><text x=\"204.0\" y=\"70.0\" font-family=\"Andika, sans-serif\" font-size=\"40\" font-weight=\"700\" text-anchor=\"middle\">=</text><line x1=\"232.0\" y1=\"56.0\" x2=\"290.0\" y2=\"56.0\" stroke=\"#222\" stroke-width=\"2.5\"/><rect x=\"236.0\" y=\"9.0\" width=\"50.0\" height=\"42.0\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\" rx=\"3\"/><rect x=\"236.0\" y=\"61.0\" width=\"50.0\" height=\"42.0\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\" rx=\"3\"/></svg></svg>",
+   "inline_answer": true,
    "teacher": {
-    "introduce": "In this problem we write one fraction equal to 4/6.",
-    "ell": "Frame: “4/6 is equivalent to ___.”",
-    "tier2": "Allow the fraction wall."
-   },
-   "inline_answer": true
+    "introduce": "In this problem we write 2 fractions equal to 4 sixths.",
+    "ell": "Students say: “I *choose* the split. | 4 sixths = [8] twelfths. | 4 sixths = [12] eighteenths.”",
+    "tier2": "Exit: no change to the task. Read it aloud; answer by pointing or saying."
+   }
   }
  ]
 }

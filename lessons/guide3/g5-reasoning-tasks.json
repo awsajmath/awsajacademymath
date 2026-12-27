@@ -175,9 +175,9 @@
   {
    "n": 20,
    "say": "Do the exit ticket on your own, then check how you feel.",
-   "ask": "Is the sum of 3 odd numbers always odd?",
+   "ask": "Can you give an example? How many hundredths is 0.6?",
    "look_for": {
-    "right": "1: always · 2: True (0.60 > 0.58)",
+    "right": "1: always, like 1 + 3 + 5 = 9 · 2: True, 60 and 58 hundredths",
     "mistake": "Says never for 1: thinks every sum of odd numbers is even, as with 2."
    }
   },

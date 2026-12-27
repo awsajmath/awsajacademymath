@@ -131,20 +131,22 @@
   "answer": "The order is 9 cm, 12 cm, 15 cm."
  },
  "wedo-3": {
-  "asks": {"n": 5, "2": "Are 9 cm and 12 cm more or less than 1 m?"},
-  "goal": "We decide: which is the longest: 9 cm, 12 cm or 2 m?",
+  "asks": {"n": 3, "1": "Which number has the most tens?"},
+  "goal": "We find: the longest length.",
   "steps": [
-   "1 m = 100 cm.",
-   "9 cm and 12 cm are both less than 1 m.",
-   "2 m is more than 1 m.",
-   "So circle 2 m. It is the longest."
+   "All 3 lengths are in cm. Look at the tens.",
+   "2 tens, 4 tens and 1 ten. 4 tens is the most.",
+   "So 42 cm is the longest. Circle 42 cm."
   ],
-  "why": "Use the same unit first. Then compare the numbers.",
+  "why": "The same unit: the greatest number is the longest.",
   "say": [
-   "1 meter is",
-   "much longer than 1 cm."
+   "All are in cm.",
+   "4 tens is the most.",
+   "42 cm is the longest."
   ],
-  "answer": "2 m is the longest."
+  "answer": "42 cm is the longest.",
+  "keep": [{"k": "gk", "p": [["opt", ["24 cm", "42 cm", "14 cm"], {"per": 3}]]}, {"k": "gk", "p": [["row", ["b10", 0, 2, 4, {"lab": "24"}], ["b10", 0, 4, 2, {"lab": "42"}], ["b10", 0, 1, 4, {"lab": "14"}], {"gap": 36}]]}, [{"k": "bar", "rows": [{"parts": [[24, "24 cm", "b"]]}, {"parts": [[42, "42 cm", "r"]]}, {"parts": [[14, "14 cm", "b"]]}]}, {"k": "gk", "p": [["opt", ["24 cm", ["42 cm", "now"], "14 cm"], {"per": 3}]]}]],
+  "pic": {"first": true, "see": []}
  },
  "youdo-0": {
   "asks": {"n": 4, "2": "Which line stops first? Which line goes furthest?"},

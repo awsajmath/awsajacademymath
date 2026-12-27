@@ -26,6 +26,7 @@
   "efb72be51b": "I multiply *each place* by 6. / I exchange 10 for 1. | 147 × 6 = [882].",
   "e17151d10a": "I multiply by the *ones*, / then by the *tens*. / A 0 holds the ones. | 356 × 7 = [2,492]. / 356 × 40 = [14,240]. / 356 × 47 = [16,732].",
   "21efbe231e": "Round to the nearest 1,000 / and the nearest 10. | [2,104] × [29] = [61,016]",
-  "e0c50d1516": "*Estimate* first. / Round both numbers. | [3][4][5] × [2][1] = [7,245]"
+  "e0c50d1516": "*Estimate* first. / Round both numbers. | [3][4][5] × [2][1] = [7,245]",
+  "3e76a82c40": "I multiply by the *ones*, / then by the *tens*. / A 0 holds the ones. | 2,316 × 2 = [4,632]. / 2,316 × 40 = [92,640]. / 2,316 × 42 = [97,272]."
  }
 }

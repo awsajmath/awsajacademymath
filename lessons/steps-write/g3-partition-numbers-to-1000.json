@@ -220,21 +220,24 @@
   "answer": "452 = 400 + 50 + 2."
  },
  "youdo-2": {
-  "asks": {"n": 4, "3": "What are 1 hundred, 7 tens and 3 ones worth?"},
-  "goal": "We find: the parts of 173.",
+  "asks": {"n": 5, "1": "Which column has no counters? What do we write there?"},
+  "goal": "We find: the number shown.",
   "steps": [
-   "Write 173 in a place value chart.",
-   "Hundreds: 1. Tens: 7. Ones: 3.",
+   "The counters are gray: the column tells their value. Write each count in its box.",
+   "Hundreds: 5. Tens: none, write 0. Ones: 7.",
+   "Read the digits from the left.",
    "Write each value: the digit, then a 0 for each place after it.",
-   "So 173 = 100 + 70 + 3."
+   "So the number is 507. 507 = 500 + 7."
   ],
-  "why": "Each part is a digit's value: 1 hundred, 7 tens and 3 ones.",
+  "why": "Each count is the digit in its column: 5 hundreds, 0 tens and 7 ones is 507.",
   "say": [
-   "Each digit has a column.",
-   "The column gives its value.",
-   "173 = 100 + 70 + 3."
+   "Count each column.",
+   "The 0 holds the place.",
+   "Read the digits from the left.",
+   "The number is 507."
   ],
-  "answer": "173 = 100 + 70 + 3."
+  "answer": "The number is 507. 507 = 500 + 7.",
+  "note": "The numbers are only in the card's picture; they are read from it and checked against the key."
  },
  "exit-0": {
   "asks": {"n": 4, "3": "What is each digit in 486 worth?"},
@@ -326,24 +329,21 @@
   "answer": "328 = 300 + 20 + 8. 249 = 200 + 40 + 9. 804 = 800 + 4."
  },
  "youdo-6": {
-  "asks": {"n": 5, "1": "Which column has no counters? What do we write there?"},
-  "goal": "We find: the number shown.",
+  "asks": {"n": 4, "3": "What are 1 hundred, 7 tens and 3 ones worth?"},
+  "goal": "We find: the parts of 173.",
   "steps": [
-   "The counters are gray: the column tells their value. Write each count in its box.",
-   "Hundreds: 5. Tens: none, write 0. Ones: 7.",
-   "Read the digits from the left.",
+   "Write 173 in a place value chart.",
+   "Hundreds: 1. Tens: 7. Ones: 3.",
    "Write each value: the digit, then a 0 for each place after it.",
-   "So the number is 507. 507 = 500 + 7."
+   "So 173 = 100 + 70 + 3."
   ],
-  "why": "Each count is the digit in its column: 5 hundreds, 0 tens and 7 ones is 507.",
+  "why": "Each part is a digit's value: 1 hundred, 7 tens and 3 ones.",
   "say": [
-   "Count each column.",
-   "The 0 holds the place.",
-   "Read the digits from the left.",
-   "The number is 507."
+   "Each digit has a column.",
+   "The column gives its value.",
+   "173 = 100 + 70 + 3."
   ],
-  "answer": "The number is 507. 507 = 500 + 7.",
-  "note": "The numbers are only in the card's picture; they are read from it and checked against the key."
+  "answer": "173 = 100 + 70 + 3."
  },
  "youdo-9": {
   "asks": {"n": 4, "1": "Look at 700 + 5. Which column gets a 0?"},

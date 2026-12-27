@@ -81,23 +81,24 @@
   "answer": "2,476 + 3,859 = 6,335."
  },
  "exit-0": {
-  "asks": {"n": 4, "3": "How many km does the line show at 5 hours?"},
-  "goal": "We find: how far the bike has gone after 5 hours.",
+  "asks": {"n": 5, "0": "How tall is the plant in Week 2?"},
+  "goal": "We find: the height in week 2, and the last 2 points.",
   "steps": [
-   "Find 5 hours at the bottom. Go up to the line.",
-   "Go across to the numbers on the side. The scale goes up in 4s.",
-   "It is right on a number. Read it.",
-   "So after 5 hours the bike has gone 16 km."
+   "Find Week 2 on the graph. Go up to the point, then across. It is 3 cm.",
+   "Write 3 in the table.",
+   "Week 4 is 7 cm. Go up from Week 4 to 7. Draw a point.",
+   "Week 5 is 9 cm. Go up from Week 5 to 9. Draw a point.",
+   "So join the last 2 points in order with a ruler."
   ],
-  "why": "Up from the time, then across, reads the distance at that time.",
+  "why": "Each row of the table is 1 point on the graph.",
   "say": [
-   "I go up from 5 hours.",
-   "Then across to the side.",
-   "The distance is 16 km."
+   "Week 2 is 3 cm.",
+   "Each row is 1 point.",
+   "Join the points in order."
   ],
-  "answer": "After 5 hours the bike has gone 16 km.",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
-  "keep": [{"k": "chart", "as": "line", "cats": ["0", "1", "2", "3", "4", "5"], "vals": [0, 4, 8, 8, 12, 16], "max": 20, "step": 4, "xl": "Time (hours)", "yl": "Distance (km)", "hl": [5]}, [{"k": "chart", "as": "line", "cats": ["0", "1", "2", "3", "4", "5"], "vals": [0, 4, 8, 8, 12, 16], "max": 20, "step": 4, "xl": "Time (hours)", "yl": "Distance (km)", "read": [5]}, {"k": "eq", "rows": ["5 hours → ? km"]}], [{"k": "chart", "as": "line", "cats": ["0", "1", "2", "3", "4", "5"], "vals": [0, 4, 8, 8, 12, 16], "max": 20, "step": 4, "xl": "Time (hours)", "yl": "Distance (km)", "read": [5], "hl": [5]}, {"k": "eq", "rows": ["5 hours → 16 km"]}], [{"k": "chart", "as": "line", "cats": ["0", "1", "2", "3", "4", "5"], "vals": [0, 4, 8, 8, 12, 16], "max": 20, "step": 4, "xl": "Time (hours)", "yl": "Distance (km)", "read": [5], "hl": [5]}, {"k": "gk", "p": [["eq", "after 5 hours: {b:16 km}", 36]]}]]
+  "answer": "Week 2 is 3 cm. Points at (4, 7) and (5, 9), joined in order.",
+  "keep": [{"k": "own", "marks": [["line", 483, 264, 483, 189, "o"], ["line", 483, 189, 354, 189, "o"], ["dot", 483, 189, "r"]]}, {"k": "own", "marks": [["t", 168, 138, "3", "b", 28]]}, {"k": "own", "marks": [["t", 168, 138, "3", "b", 28], ["line", 655, 264, 655, 89, "o"], ["line", 655, 89, 354, 89, "o"], ["dot", 655, 89, "r"], ["ring", 6, 208, 240, 42]]}, {"k": "own", "marks": [["t", 168, 138, "3", "b", 28], ["dot", 655, 89, "r"], ["line", 741, 264, 741, 39, "o"], ["line", 741, 39, 354, 39, "o"], ["dot", 741, 39, "r"], ["ring", 6, 254, 240, 42]]}, {"k": "own", "marks": [["t", 168, 138, "3", "b", 28], ["dot", 655, 89, "r"], ["dot", 741, 39, "r"], ["line", 569, 114, 655, 89, "r"], ["line", 655, 89, 741, 39, "r"]]}],
+  "pic": {"first": true, "see": []}
  },
  "exit-1": {
   "goal": "We find: how much colder London is than Doha in March.",
@@ -300,37 +301,24 @@
   "fill": ["2", "5"]
  },
  "ido-1": {
-  "goal": "We decide: what happens between 2 hours and 3 hours?",
+  "asks": {"n": 5, "2": "How far up do we go for Day 4?"},
+  "goal": "We find: the missing number in the table and the last 2 points on the graph.",
   "steps": [
-   "After 2 hours the distance is 8 km.",
-   "After 3 hours the distance is 8 km.",
-   "8 − 8 = 0. The distance does not change.",
-   "So the bike stops. Circle b)."
+   "Find Day 3 on the graph. Go up to the point, then across. It is 7 km.",
+   "Write 7 in the table.",
+   "Day 4 is 9 km. Go up from Day 4 to 9. Draw a point.",
+   "Day 5 is 5 km. Go up from Day 5 to 5. Draw a point.",
+   "So join the last 2 points in order with a ruler. The graph shows the whole table."
   ],
-  "why": "A flat line means no change. When the distance stays the same, the bike is not moving.",
+  "why": "Each row of the table is 1 point on the graph.",
   "say": [
-   "The line is flat.",
-   "The distance stays 8 km.",
-   "The bike stops."
+   "Day 3 is 7 km.",
+   "Each row is 1 point.",
+   "Join the points in order."
   ],
-  "answer": "b) The bike stops.",
-  "pic": {
-   "fp": "tyd27r",
-   "make": [
-    ["Make a floor line from 0 to 20 km. Put a toy bike on 0.", {"k": "line", "lo": 0, "hi": 20, "step": 4, "pts": [[0, "bike", "r"]], "jumps": [], "u": ""}],
-    ["The graph says 4 km after 1 hour. Move the bike.", [{"k": "own", "marks": [["ring", 184, 184, 28, 28]], "h": 170}, {"k": "line", "lo": 0, "hi": 20, "step": 4, "pts": [[4, "bike", "r"]], "jumps": [[0, 4, "hour 1"]], "u": ""}]],
-    ["It says 8 km after 2 hours. Move the bike again.", [{"k": "own", "marks": [["ring", 264, 150, 28, 28]], "h": 170}, {"k": "line", "lo": 0, "hi": 20, "step": 4, "pts": [[8, "bike", "r"]], "jumps": [[0, 4, "hour 1"], [4, 8, "hour 2"]], "u": ""}]],
-    ["Now read the graph at 3 hours. Where does the bike go in hour 3?", [{"k": "own", "marks": [["ring", 344, 150, 28, 28]], "h": 170}, {"k": "line", "lo": 0, "hi": 20, "step": 4, "pts": [[8, "bike", "r"]], "jumps": [[0, 4, "hour 1"], [4, 8, "hour 2"]], "u": ""}]]
-   ],
-   "see": [
-    ["Look at the graph. The line shows how far the bike has gone.", {"k": "own", "marks": []}],
-    ["Go up from 2 hours to the line. Read across. How many km?", {"k": "own", "marks": [["arrow", 278.2, 232, 278.2, 172, "r"], ["arrow", 270.2, 164, 106, 164, "r"]]}],
-    ["After 2 hours it is 8 km. Now go up from 3 hours. How many km?", {"k": "own", "marks": [["arrow", 358.2, 232, 358.2, 172, "r"], ["arrow", 350.2, 164, 106, 164, "r"]]}],
-    ["After 3 hours it is 8 km too. Trace the line from 2 to 3 hours.", {"k": "own", "marks": [["line", 278.2, 164, 358.2, 164, "b"]]}],
-    ["Look at hour 2 also. There the line goes up from 4 km to 8 km.", {"k": "own", "marks": [["line", 198.2, 198, 278.2, 164, "p"], ["line", 278.2, 164, 358.2, 164, "b"]]}],
-    ["So ask: does the distance change from 2 to 3 hours? Circle a, b or c.", [{"k": "own", "marks": [["line", 278.2, 164, 358.2, 164, "b"]], "h": 170}, {"k": "cards", "items": ["a) The bike goes fast.", "b) The bike stops.", "c) The bike goes back."], "w": 1}]]
-   ]
-  }
+  "answer": "Day 3 is 7 km. Points at (4, 9) and (5, 5), joined in order.",
+  "pic": {"fp": "fy0kfb", "first": true, "make": [["Put a counter on each point you see on the graph.", {"k": "own", "marks": [["dot", 407.0, 63.999999999999986, "r"], ["dot", 493.0, 114.0, "r"], ["dot", 579.0, 89.00000000000001, "r"]]}], ["Put your finger on Day 3. Move up to the counter. Then move across. What number do you reach?", {"k": "own", "marks": [["line", 579.0, 264, 579.0, 89.00000000000001, "o"], ["arrow", 579.0, 89.00000000000001, 368, 89.00000000000001], ["dot", 579.0, 89.00000000000001, "r"], ["t", 168.0, 183, "?", "k", 28]]}], ["Put 2 more counters on the graph for Day 4 and Day 5. Where do they go?", {"k": "own", "marks": [["ring", 0, 202, 262, 54], ["ring", 0, 248, 262, 54]]}]], "see": [["Look at the table. One number is missing. Which one?", {"k": "own", "marks": [["ring", 0, 156, 262, 54]]}], ["Find Day 3 on the graph. Go up to the point, then across. What number is it?", {"k": "own", "marks": [["line", 579.0, 264, 579.0, 89.00000000000001, "o"], ["arrow", 579.0, 89.00000000000001, 368, 89.00000000000001], ["dot", 579.0, 89.00000000000001, "r"], ["t", 168.0, 183, "?", "k", 28]]}], ["Day 4 is 9 km. Where does the point go?", {"k": "own", "marks": [["t", 168.0, 183, "7", "b", 28], ["ring", 0, 202, 262, 54], ["line", 665.0, 264, 665.0, 38.99999999999999, "o"], ["line", 364, 38.99999999999999, 665.0, 38.99999999999999, "o"], ["t", 687.0, 24.999999999999993, "?", "k", 28]]}], ["Day 5 is 5 km. Where does the point go?", {"k": "own", "marks": [["t", 168.0, 183, "7", "b", 28], ["dot", 665.0, 38.99999999999999, "r"], ["ring", 0, 248, 262, 54], ["line", 751.0, 264, 751.0, 139.0, "o"], ["line", 364, 139.0, 751.0, 139.0, "o"], ["t", 773.0, 125.0, "?", "k", 28]]}]], "write": [{"k": "own", "marks": [["line", 579.0, 264, 579.0, 89.00000000000001, "o"], ["arrow", 579.0, 89.00000000000001, 368, 89.00000000000001], ["dot", 579.0, 89.00000000000001, "r"]]}, {"k": "own", "marks": [["line", 579.0, 264, 579.0, 89.00000000000001, "o"], ["arrow", 579.0, 89.00000000000001, 368, 89.00000000000001], ["dot", 579.0, 89.00000000000001, "r"], ["t", 168.0, 183, "7", "b", 28]]}, {"k": "own", "marks": [["t", 168.0, 183, "7", "b", 28], ["ring", 0, 202, 262, 54], ["line", 665.0, 264, 665.0, 38.99999999999999, "o"], ["line", 364, 38.99999999999999, 665.0, 38.99999999999999, "o"], ["dot", 665.0, 38.99999999999999, "r"]]}, {"k": "own", "marks": [["t", 168.0, 183, "7", "b", 28], ["dot", 665.0, 38.99999999999999, "r"], ["ring", 0, 248, 262, 54], ["line", 751.0, 264, 751.0, 139.0, "o"], ["line", 364, 139.0, 751.0, 139.0, "o"], ["dot", 751.0, 139.0, "r"]]}, {"k": "own", "marks": [["t", 168.0, 183, "7", "b", 28], ["line", 579.0, 89.00000000000001, 665.0, 38.99999999999999, "r"], ["line", 665.0, 38.99999999999999, 751.0, 139.0, "r"], ["dot", 665.0, 38.99999999999999, "r"], ["dot", 751.0, 139.0, "r"]]}]},
+  "ask": "Read the graph. Fill in the table. Draw the last 2 points. Join them in order."
  },
  "wedo-2": {
   "asks": {"n": 4, "2": "How many liters does the line show at 3 minutes?"},
@@ -365,24 +353,21 @@
   }
  },
  "wedo-3": {
-  "asks": {"n": 5, "2": "How far up do we go for Day 4?"},
-  "goal": "We find: the missing number in the table and the last 2 points on the graph.",
+  "goal": "We decide: what happens between 2 hours and 3 hours?",
   "steps": [
-   "Find Day 3 on the graph. Go up to the point, then across. It is 7 km.",
-   "Write 7 in the table.",
-   "Day 4 is 9 km. Go up from Day 4 to 9. Draw a point.",
-   "Day 5 is 5 km. Go up from Day 5 to 5. Draw a point.",
-   "So join the last 2 points in order with a ruler. The graph shows the whole table."
+   "After 2 hours the distance is 8 km.",
+   "After 3 hours the distance is 8 km.",
+   "8 − 8 = 0. The distance does not change.",
+   "So the bike stops. Circle b)."
   ],
-  "why": "Each row of the table is 1 point on the graph.",
+  "why": "A flat line means no change. When the distance stays the same, the bike is not moving.",
   "say": [
-   "Day 3 is 7 km.",
-   "Each row is 1 point.",
-   "Join the points in order."
+   "The line is flat.",
+   "The distance stays 8 km.",
+   "The bike stops."
   ],
-  "answer": "Day 3 is 7 km. Points at (4, 9) and (5, 5), joined in order.",
-  "pic": {"fp": "fy0kfb", "first": true, "make": [["Put a counter on each point you see on the graph.", {"k": "own", "marks": [["dot", 407.0, 63.999999999999986, "r"], ["dot", 493.0, 114.0, "r"], ["dot", 579.0, 89.00000000000001, "r"]]}], ["Put your finger on Day 3. Move up to the counter. Then move across. What number do you reach?", {"k": "own", "marks": [["line", 579.0, 264, 579.0, 89.00000000000001, "o"], ["arrow", 579.0, 89.00000000000001, 368, 89.00000000000001], ["dot", 579.0, 89.00000000000001, "r"], ["t", 168.0, 183, "?", "k", 28]]}], ["Put 2 more counters on the graph for Day 4 and Day 5. Where do they go?", {"k": "own", "marks": [["ring", 0, 202, 262, 54], ["ring", 0, 248, 262, 54]]}]], "see": [["Look at the table. One number is missing. Which one?", {"k": "own", "marks": [["ring", 0, 156, 262, 54]]}], ["Find Day 3 on the graph. Go up to the point, then across. What number is it?", {"k": "own", "marks": [["line", 579.0, 264, 579.0, 89.00000000000001, "o"], ["arrow", 579.0, 89.00000000000001, 368, 89.00000000000001], ["dot", 579.0, 89.00000000000001, "r"], ["t", 168.0, 183, "?", "k", 28]]}], ["Day 4 is 9 km. Where does the point go?", {"k": "own", "marks": [["t", 168.0, 183, "7", "b", 28], ["ring", 0, 202, 262, 54], ["line", 665.0, 264, 665.0, 38.99999999999999, "o"], ["line", 364, 38.99999999999999, 665.0, 38.99999999999999, "o"], ["t", 687.0, 24.999999999999993, "?", "k", 28]]}], ["Day 5 is 5 km. Where does the point go?", {"k": "own", "marks": [["t", 168.0, 183, "7", "b", 28], ["dot", 665.0, 38.99999999999999, "r"], ["ring", 0, 248, 262, 54], ["line", 751.0, 264, 751.0, 139.0, "o"], ["line", 364, 139.0, 751.0, 139.0, "o"], ["t", 773.0, 125.0, "?", "k", 28]]}]], "write": [{"k": "own", "marks": [["line", 579.0, 264, 579.0, 89.00000000000001, "o"], ["arrow", 579.0, 89.00000000000001, 368, 89.00000000000001], ["dot", 579.0, 89.00000000000001, "r"]]}, {"k": "own", "marks": [["line", 579.0, 264, 579.0, 89.00000000000001, "o"], ["arrow", 579.0, 89.00000000000001, 368, 89.00000000000001], ["dot", 579.0, 89.00000000000001, "r"], ["t", 168.0, 183, "7", "b", 28]]}, {"k": "own", "marks": [["t", 168.0, 183, "7", "b", 28], ["ring", 0, 202, 262, 54], ["line", 665.0, 264, 665.0, 38.99999999999999, "o"], ["line", 364, 38.99999999999999, 665.0, 38.99999999999999, "o"], ["dot", 665.0, 38.99999999999999, "r"]]}, {"k": "own", "marks": [["t", 168.0, 183, "7", "b", 28], ["dot", 665.0, 38.99999999999999, "r"], ["ring", 0, 248, 262, 54], ["line", 751.0, 264, 751.0, 139.0, "o"], ["line", 364, 139.0, 751.0, 139.0, "o"], ["dot", 751.0, 139.0, "r"]]}, {"k": "own", "marks": [["t", 168.0, 183, "7", "b", 28], ["line", 579.0, 89.00000000000001, 665.0, 38.99999999999999, "r"], ["line", 665.0, 38.99999999999999, 751.0, 139.0, "r"], ["dot", 665.0, 38.99999999999999, "r"], ["dot", 751.0, 139.0, "r"]]}]},
-  "ask": "Read the graph. Fill in the table. Draw the last 2 points. Join them in order."
+  "answer": "b) The bike stops.",
+  "pic": {"fp": "tyd27r", "make": [["Make a floor line from 0 to 20 km. Put a toy bike on 0.", {"k": "line", "lo": 0, "hi": 20, "step": 4, "pts": [[0, "bike", "r"]], "jumps": [], "u": ""}], ["The graph says 4 km after 1 hour. Move the bike.", [{"k": "own", "marks": [["ring", 184, 184, 28, 28]], "h": 170}, {"k": "line", "lo": 0, "hi": 20, "step": 4, "pts": [[4, "bike", "r"]], "jumps": [[0, 4, "hour 1"]], "u": ""}]], ["It says 8 km after 2 hours. Move the bike again.", [{"k": "own", "marks": [["ring", 264, 150, 28, 28]], "h": 170}, {"k": "line", "lo": 0, "hi": 20, "step": 4, "pts": [[8, "bike", "r"]], "jumps": [[0, 4, "hour 1"], [4, 8, "hour 2"]], "u": ""}]], ["Now read the graph at 3 hours. Where does the bike go in hour 3?", [{"k": "own", "marks": [["ring", 344, 150, 28, 28]], "h": 170}, {"k": "line", "lo": 0, "hi": 20, "step": 4, "pts": [[8, "bike", "r"]], "jumps": [[0, 4, "hour 1"], [4, 8, "hour 2"]], "u": ""}]]], "see": [["Look at the graph. The line shows how far the bike has gone.", {"k": "own", "marks": []}], ["Go up from 2 hours to the line. Read across. How many km?", {"k": "own", "marks": [["arrow", 278.2, 232, 278.2, 172, "r"], ["arrow", 270.2, 164, 106, 164, "r"]]}], ["After 2 hours it is 8 km. Now go up from 3 hours. How many km?", {"k": "own", "marks": [["arrow", 358.2, 232, 358.2, 172, "r"], ["arrow", 350.2, 164, 106, 164, "r"]]}], ["After 3 hours it is 8 km too. Trace the line from 2 to 3 hours.", {"k": "own", "marks": [["line", 278.2, 164, 358.2, 164, "b"]]}], ["Look at hour 2 also. There the line goes up from 4 km to 8 km.", {"k": "own", "marks": [["line", 198.2, 198, 278.2, 164, "p"], ["line", 278.2, 164, 358.2, 164, "b"]]}], ["So ask: does the distance change from 2 to 3 hours? Circle a, b or c.", [{"k": "own", "marks": [["line", 278.2, 164, 358.2, 164, "b"]], "h": 170}, {"k": "cards", "items": ["a) The bike goes fast.", "b) The bike stops.", "c) The bike goes back."], "w": 1}]]]}
  },
  "youdo-6": {
   "asks": {"n": 4, "3": "What does the line look like when the bike stops?"},

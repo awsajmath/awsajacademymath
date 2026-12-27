@@ -278,41 +278,23 @@
   "answer": "The missing number is 6."
  },
  "youdo-3": {
-  "goal": "We find: the missing number.",
+  "goal": "We find: how many birds flew away.",
   "steps": [
-   "The box is the start. It is the whole.",
-   "The parts are 2 and 5.",
-   "Start on 5. Jump on 2.",
-   "So 7 − 2 = 5. Write 7."
+   "Read it two times. Teacher reads, class says it back.",
+   "Circle 9 and 7.",
+   "Draw a Take away bar. The whole is 9. One part is 7. The ? box is the part that went away.",
+   "Take the part from the whole: 9 − 7.",
+   "So 9 − 7 = 2. 2 birds flew away."
   ],
-  "why": "2 and 5 make 7. Check: 7 − 2 = 5.",
+  "why": "A part is missing. We take the part we know from the whole. Check: 7 + 2 = 9.",
   "say": [
-   "The box is the whole.",
-   "The parts are 2 and 5.",
-   "2 and 5 make 7."
+   "A part is missing.",
+   "9 − 7 = 2.",
+   "2 birds flew away."
   ],
-  "answer": "The missing number is 7.",
-  "pic": {
-   "fp": "1a2uflp",
-   "make": [
-    ["Put down 5 blue counters. This many are left.", {"k": "gk", "p": [["cu", [[5, "b"]], {"per": 11, "lab": "5 left"}]]}],
-    ["Put down 2 red counters. We took these away.", {"k": "gk", "p": [["cu", [[5, "b"]], {"per": 11, "lab": "5 left"}], ["cu", [[2, "r"]], {"per": 11, "lab": "2 taken away"}]]}],
-    ["Push them together. Count them all from the start.", {"k": "gk", "p": [["cu", [[5, "b"], [2, "r"]], {"per": 11, "lab": "?"}], ["eq", "[?] − 2 = 5", 44]]}]
-   ],
-   "see": [
-    ["Read the number sentence. Point to the empty box. It is the start.", [{"k": "own", "h": 150}, {"k": "gk", "p": [["eq", "[?] − 2 = 5", 44]]}]],
-    ["The box is the whole. The parts are 2 and 5.", [{"k": "own", "h": 150}, {"k": "gk", "p": [["pw", "?", ["2", "5"]]]}]],
-    ["Put your finger on 5. Jump on 2.", [{"k": "own", "crop": [0, 10, 612, 136], "marks": [["dot", 306, 86, "b"], ["path", "M309,64 Q334.0,38 358,62 M350,61.5 L358,62.5 L356.5,54", "g"], ["path", "M365,64 Q390.0,38 414,62 M406,61.5 L414,62.5 L412.5,54", "g"], ["t", 362, 32, "jump on 2", "g", 22], ["fill", 400, 103, 36, 40, "w"], ["t", 418, 122, "?", "b", 30]]}]],
-    ["Check. Start at the box. Jump back 2. Do you land on 5?", {"k": "own", "crop": [0, 10, 612, 136], "marks": [["dot", 418, 86, "b"], ["path", "M415,64 Q390.0,38 366,62 M374,61.5 L366,62.5 L367.5,54", "r"], ["path", "M359,64 Q334.0,38 310,62 M318,61.5 L310,62.5 L311.5,54", "r"], ["t", 362, 32, "jump back 2", "r", 22], ["fill", 400, 103, 36, 40, "w"], ["t", 418, 122, "?", "b", 30]]}],
-    ["So write the missing number.", [{"k": "own", "h": 150}, {"k": "gk", "p": [["eq", "[?] − 2 = 5", 44]]}]]
-   ],
-   "write": [
-    [{"k": "own", "h": 150}, {"k": "gk", "p": [["eq", "[?] − 2 = 5", 44]]}],
-    [{"k": "own", "h": 150}, {"k": "gk", "p": [["pw", "?", ["2", "5"]]]}],
-    [{"k": "own", "crop": [0, 10, 612, 136], "marks": [["dot", 306, 86, "b"], ["path", "M309,64 Q334.0,38 358,62 M350,61.5 L358,62.5 L356.5,54", "g"], ["path", "M365,64 Q390.0,38 414,62 M406,61.5 L414,62.5 L412.5,54", "g"], ["t", 362, 32, "jump on 2", "g", 22], ["fill", 400, 103, 36, 40, "w"], ["t", 418, 122, "?", "b", 30]]}],
-    [{"k": "own", "marks": [["dot", 306, 86, "b"], ["path", "M309,64 Q334.0,38 358,62 M350,61.5 L358,62.5 L356.5,54", "g"], ["path", "M365,64 Q390.0,38 414,62 M406,61.5 L414,62.5 L412.5,54", "g"], ["t", 362, 32, "jump on 2", "g", 22], ["ring", 398, 104, 40, 38]], "crop": [0, 10, 612, 136]}, {"k": "gk", "p": [["eq", "{b:7} − 2 = 5", 44]]}]
-   ]
-  }
+  "answer": "2 birds flew away.",
+  "keep": [0, 1, 2, 3, [{"k": "bar", "rows": [{"parts": [[2, "2", "g"], [7, "7", "r"]], "top": "9"}]}, {"k": "eq", "rows": ["9 − 7 = 2"]}]],
+  "seePics": [{"k": "gk", "p": ["t", "Find how many birds flew away.", "k", 26]}, {"k": "story", "nums": ["9", "7"], "q": "Find how many birds flew away."}, {"k": "bar", "rows": [{"parts": [[2, "?", "o", "d"], [7, "7", "r"]], "top": "9"}]}, [{"k": "bar", "rows": [{"parts": [[2, "?", "o", "d"], [7, "7", "r"]], "top": "9"}]}, {"k": "eq", "rows": ["9 − 7 = ?"]}], [{"k": "bar", "rows": [{"parts": [[2, "?", "o", "d"], [7, "7", "r"]], "top": "9"}]}, {"k": "eq", "rows": ["9 − 7 = ?"]}]]
  },
  "youdo-4": {
   "goal": "We find: 2 ways that work.",
@@ -348,23 +330,21 @@
   "keep": [{"k": "line", "lo": 0, "hi": 10, "step": 1, "ring": [2], "lab": 1}, {"k": "line", "lo": 0, "hi": 10, "step": 1, "ring": [2], "jumps": [[2, 3, ""], [3, 4, ""], [4, 5, ""], [5, 6, ""], [6, 7, ""], [7, 8, ""], [8, 9, ""]], "lab": 1}, {"k": "line", "lo": 0, "hi": 10, "step": 1, "ring": [2], "jumps": [[2, 3, "1"], [3, 4, "2"], [4, 5, "3"], [5, 6, "4"], [6, 7, "5"], [7, 8, "6"], [8, 9, "?"]], "lab": 1}, [{"k": "line", "lo": 0, "hi": 10, "step": 1, "ring": [2, 9], "jumps": [[2, 3, "1"], [3, 4, "2"], [4, 5, "3"], [5, 6, "4"], [6, 7, "5"], [7, 8, "6"], [8, 9, "7"]], "lab": 1}, {"k": "gk", "p": [["eq", "2 + {b:7} = 9", 38]]}]]
  },
  "exit-1": {
-  "goal": "We find: how many birds flew away.",
+  "goal": "We find: the missing number.",
   "steps": [
-   "Read it two times. Teacher reads, class says it back.",
-   "Circle 9 and 7.",
-   "Draw a Take away bar. The whole is 9. One part is 7. The ? box is the part that went away.",
-   "Take the part from the whole: 9 − 7.",
-   "So 9 − 7 = 2. 2 birds flew away."
+   "The box is the start. It is the whole.",
+   "The parts are 2 and 5.",
+   "Start on 5. Jump on 2.",
+   "So 7 − 2 = 5. Write 7."
   ],
-  "why": "A part is missing. We take the part we know from the whole. Check: 7 + 2 = 9.",
+  "why": "2 and 5 make 7. Check: 7 − 2 = 5.",
   "say": [
-   "A part is missing.",
-   "9 − 7 = 2.",
-   "2 birds flew away."
+   "The box is the whole.",
+   "The parts are 2 and 5.",
+   "2 and 5 make 7."
   ],
-  "answer": "2 birds flew away.",
-  "keep": [0, 1, 2, 3, [{"k": "bar", "rows": [{"parts": [[2, "2", "g"], [7, "7", "r"]], "top": "9"}]}, {"k": "eq", "rows": ["9 − 7 = 2"]}]],
-  "seePics": [{"k": "gk", "p": ["t", "Find how many birds flew away.", "k", 26]}, {"k": "story", "nums": ["9", "7"], "q": "Find how many birds flew away."}, {"k": "bar", "rows": [{"parts": [[2, "?", "o", "d"], [7, "7", "r"]], "top": "9"}]}, [{"k": "bar", "rows": [{"parts": [[2, "?", "o", "d"], [7, "7", "r"]], "top": "9"}]}, {"k": "eq", "rows": ["9 − 7 = ?"]}], [{"k": "bar", "rows": [{"parts": [[2, "?", "o", "d"], [7, "7", "r"]], "top": "9"}]}, {"k": "eq", "rows": ["9 − 7 = ?"]}]]
+  "answer": "The missing number is 7.",
+  "pic": {"fp": "1a2uflp", "make": [["Put down 5 blue counters. This many are left.", {"k": "gk", "p": [["cu", [[5, "b"]], {"per": 11, "lab": "5 left"}]]}], ["Put down 2 red counters. We took these away.", {"k": "gk", "p": [["cu", [[5, "b"]], {"per": 11, "lab": "5 left"}], ["cu", [[2, "r"]], {"per": 11, "lab": "2 taken away"}]]}], ["Push them together. Count them all from the start.", {"k": "gk", "p": [["cu", [[5, "b"], [2, "r"]], {"per": 11, "lab": "?"}], ["eq", "[?] − 2 = 5", 44]]}]], "see": [["Read the number sentence. Point to the empty box. It is the start.", [{"k": "own", "h": 150}, {"k": "gk", "p": [["eq", "[?] − 2 = 5", 44]]}]], ["The box is the whole. The parts are 2 and 5.", [{"k": "own", "h": 150}, {"k": "gk", "p": [["pw", "?", ["2", "5"]]]}]], ["Put your finger on 5. Jump on 2.", [{"k": "own", "crop": [0, 10, 612, 136], "marks": [["dot", 306, 86, "b"], ["path", "M309,64 Q334.0,38 358,62 M350,61.5 L358,62.5 L356.5,54", "g"], ["path", "M365,64 Q390.0,38 414,62 M406,61.5 L414,62.5 L412.5,54", "g"], ["t", 362, 32, "jump on 2", "g", 22], ["fill", 400, 103, 36, 40, "w"], ["t", 418, 122, "?", "b", 30]]}]], ["Check. Start at the box. Jump back 2. Do you land on 5?", {"k": "own", "crop": [0, 10, 612, 136], "marks": [["dot", 418, 86, "b"], ["path", "M415,64 Q390.0,38 366,62 M374,61.5 L366,62.5 L367.5,54", "r"], ["path", "M359,64 Q334.0,38 310,62 M318,61.5 L310,62.5 L311.5,54", "r"], ["t", 362, 32, "jump back 2", "r", 22], ["fill", 400, 103, 36, 40, "w"], ["t", 418, 122, "?", "b", 30]]}], ["So write the missing number.", [{"k": "own", "h": 150}, {"k": "gk", "p": [["eq", "[?] − 2 = 5", 44]]}]]], "write": [[{"k": "own", "h": 150}, {"k": "gk", "p": [["eq", "[?] − 2 = 5", 44]]}], [{"k": "own", "h": 150}, {"k": "gk", "p": [["pw", "?", ["2", "5"]]]}], [{"k": "own", "crop": [0, 10, 612, 136], "marks": [["dot", 306, 86, "b"], ["path", "M309,64 Q334.0,38 358,62 M350,61.5 L358,62.5 L356.5,54", "g"], ["path", "M365,64 Q390.0,38 414,62 M406,61.5 L414,62.5 L412.5,54", "g"], ["t", 362, 32, "jump on 2", "g", 22], ["fill", 400, 103, 36, 40, "w"], ["t", 418, 122, "?", "b", 30]]}], [{"k": "own", "marks": [["dot", 306, 86, "b"], ["path", "M309,64 Q334.0,38 358,62 M350,61.5 L358,62.5 L356.5,54", "g"], ["path", "M365,64 Q390.0,38 414,62 M406,61.5 L414,62.5 L412.5,54", "g"], ["t", 362, 32, "jump on 2", "g", 22], ["ring", 398, 104, 40, 38]], "crop": [0, 10, 612, 136]}, {"k": "gk", "p": [["eq", "{b:7} − 2 = 5", 44]]}]]}
  },
  "youdo-5": {
   "asks": {"n": 5, "3": "How many more from 4 to 7?"},

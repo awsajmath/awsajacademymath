@@ -1,0 +1,510 @@
+{
+ "id": "K_Months_of_the_year",
+ "module": "k_months_of_the_year",
+ "gap": "The goal says before and after. The Exit and the I Do asked only for after. We Do 3 read a calendar, which is not the goal.",
+ "swap": [
+  [
+   "youdo-1",
+   "youdo-4"
+  ]
+ ],
+ "new": {
+  "exit-0": {
+   "item": "dict(wide=True, prompt=\"Circle the month before and the month after.\", svg=CARDS(\"\", \"September\", \"\"), work=choices([\"October\", \"December\", \"August\"]), a=\"Before September: August. After September: October.\", notes=\"\")",
+   "g": {
+    "intro": "In this problem we find the month before September and the month after September.",
+    "teach": "The months always go in the same order: August, September, October.",
+    "how": [
+     "Say the months from January. Stop at September.",
+     "The month just before it is August. Circle it.",
+     "Say the next month: October. Circle it."
+    ],
+    "say": "August, September, October. | *Before* September / is [August]. | *After* September / is [October].",
+    "tier": "1 part first: What month comes after September?",
+    "watch": "Circling only October. Response: “That is after. Now find the month before.”",
+    "concrete": [
+     "Lay the 12 month cards in a line.",
+     "Put a counter on September.",
+     "Go back 1 card: before. Go on 1 card: after."
+    ],
+    "visual": [
+     "Point to September on the slide.",
+     "Point to the box on the left: before. Say August.",
+     "Point to the box on the right: after. Say October."
+    ],
+    "words": "What comes just before September? What comes just after?",
+    "best": [
+     {
+      "k": "seqcards",
+      "set": "months",
+      "marker": "September",
+      "ask": "before",
+      "answer": "August"
+     },
+     {
+      "k": "seqcards",
+      "set": "months",
+      "marker": "September",
+      "ask": "after",
+      "answer": "October"
+     },
+     {
+      "k": "calendar",
+      "mode": "year",
+      "year": 2026
+     }
+    ]
+   },
+   "steps": {
+    "goal": "We find: the month before and the month after September.",
+    "steps": [
+     "Say the months in order. Stop at September.",
+     "The month just before September is August.",
+     "Go on 1 month. The month after September is October.",
+     "So circle August and October."
+    ],
+    "why": "The months always go in the same order.",
+    "say": [
+     "August is before September.",
+     "October is after September."
+    ],
+    "answer": "Before September is August. After September is October.",
+    "keep": [
+     {
+      "k": "gk",
+      "p": [
+       [
+        "trk",
+        [
+         "?",
+         "September",
+         "?"
+        ],
+        {
+         "now": 1
+        }
+       ]
+      ]
+     },
+     {
+      "k": "gk",
+      "p": [
+       [
+        "trk",
+        [
+         "August",
+         "September",
+         "?"
+        ],
+        {
+         "now": 0
+        }
+       ],
+       [
+        "t",
+        "August is before September",
+        "b",
+        24
+       ]
+      ]
+     },
+     {
+      "k": "gk",
+      "p": [
+       [
+        "trk",
+        [
+         "August",
+         "September",
+         "October"
+        ],
+        {
+         "now": 2
+        }
+       ],
+       [
+        "t",
+        "October is after September",
+        "b",
+        24
+       ]
+      ]
+     },
+     {
+      "k": "gk",
+      "p": [
+       [
+        "trk",
+        [
+         "August",
+         "September",
+         "October"
+        ],
+        {
+         "now": [
+          0,
+          2
+         ]
+        }
+       ],
+       [
+        "opt",
+        [
+         [
+          "October",
+          "now"
+         ],
+         "December",
+         [
+          "August",
+          "now"
+         ]
+        ]
+       ]
+      ]
+     }
+    ],
+    "pic": {
+     "first": true,
+     "see": []
+    },
+    "fill": [
+     "August",
+     "October"
+    ]
+   },
+   "materials": "12 month cards, 1 counter",
+   "show": [
+    "August",
+    "October"
+   ],
+   "pick": [
+    0,
+    2
+   ],
+   "g3": {
+    "say": "Show me what you learned today.",
+    "ask": "Which month is before? Which month is after?",
+    "right": "Before: August. After: October.",
+    "mistake": "Circles only October: does not find the month before."
+   },
+   "line": "Finds the month before and the month after."
+  },
+  "ido-1": {
+   "item": "dict(wide=True, prompt=\"Circle the month before and the month after.\", svg=CARDS(\"\", \"April\", \"\"), work=choices([\"May\", \"March\", \"June\"]), a=\"Before April: March. After April: May.\", notes=\"Say the months: January, February, March, April, May. Go back 1 from April: March. Go on 1 from April: May.\")",
+   "g": {
+    "intro": "In this problem we find the month before April and the month after April.",
+    "teach": "The months always go in the same order: March, April, May.",
+    "how": [
+     "Say the months from January. Stop at April.",
+     "The month just before it is March. Circle it.",
+     "Say the next month: May. Circle it."
+    ],
+    "say": "March, April, May. | *Before* April / is [March]. | *After* April / is [May].",
+    "tier": "1 part first: What month comes after April?",
+    "watch": "Circling only May. Response: “That is after. Now find the month before.”",
+    "concrete": [
+     "Lay the 12 month cards in a line.",
+     "Put a counter on April.",
+     "Go back 1 card: before. Go on 1 card: after."
+    ],
+    "visual": [
+     "Point to April on the slide.",
+     "Point to the box on the left: before. Say March.",
+     "Point to the box on the right: after. Say May."
+    ],
+    "words": "What comes just before April? What comes just after?",
+    "best": [
+     {
+      "k": "seqcards",
+      "set": "months",
+      "marker": "April",
+      "ask": "before",
+      "answer": "March"
+     },
+     {
+      "k": "seqcards",
+      "set": "months",
+      "marker": "April",
+      "ask": "after",
+      "answer": "May"
+     },
+     {
+      "k": "calendar",
+      "mode": "year",
+      "year": 2026
+     }
+    ]
+   },
+   "steps": {
+    "goal": "We find: the month before and the month after April.",
+    "steps": [
+     "Say the months in order. Stop at April.",
+     "The month just before April is March.",
+     "Go on 1 month. The month after April is May.",
+     "So circle March and May."
+    ],
+    "why": "The months always go in the same order.",
+    "say": [
+     "March is before April.",
+     "May is after April."
+    ],
+    "answer": "Before April is March. After April is May.",
+    "keep": [
+     {
+      "k": "gk",
+      "p": [
+       [
+        "trk",
+        [
+         "?",
+         "April",
+         "?"
+        ],
+        {
+         "now": 1
+        }
+       ]
+      ]
+     },
+     {
+      "k": "gk",
+      "p": [
+       [
+        "trk",
+        [
+         "March",
+         "April",
+         "?"
+        ],
+        {
+         "now": 0
+        }
+       ],
+       [
+        "t",
+        "March is before April",
+        "b",
+        24
+       ]
+      ]
+     },
+     {
+      "k": "gk",
+      "p": [
+       [
+        "trk",
+        [
+         "March",
+         "April",
+         "May"
+        ],
+        {
+         "now": 2
+        }
+       ],
+       [
+        "t",
+        "May is after April",
+        "b",
+        24
+       ]
+      ]
+     },
+     {
+      "k": "gk",
+      "p": [
+       [
+        "trk",
+        [
+         "March",
+         "April",
+         "May"
+        ],
+        {
+         "now": [
+          0,
+          2
+         ]
+        }
+       ],
+       [
+        "opt",
+        [
+         [
+          "May",
+          "now"
+         ],
+         [
+          "March",
+          "now"
+         ],
+         "June"
+        ]
+       ]
+      ]
+     }
+    ],
+    "pic": {
+     "first": true,
+     "see": []
+    },
+    "fill": [
+     "March",
+     "May"
+    ]
+   },
+   "materials": "12 month cards, 1 counter",
+   "show": [
+    "March",
+    "May"
+   ],
+   "pick": [
+    0,
+    1
+   ],
+   "g3": {
+    "say": "I find April. I go back 1. I go on 1.",
+    "ask": "Which month is before? Which month is after?",
+    "right": "Before: March. After: May.",
+    "mistake": "Circles only May: does not find the month before."
+   }
+  },
+  "wedo-2": {
+   "item": "dict(wide=True, prompt=\"Circle the month before November.\", svg=CARDS(\"?\", \"November\", \"December\"), work=choices([\"September\", \"October\"]), a=\"October\", notes=\"Say the months: September, October, November. The month just before November is October.\")",
+   "g": {
+    "intro": "In this problem we find the month before November.",
+    "teach": "Before means go back 1 month. October comes just before November.",
+    "how": [
+     "Say the months: September, October, November.",
+     "Go back 1 from November.",
+     "Circle October."
+    ],
+    "say": "September, October, November. | *Before* November / is [October].",
+    "tier": "Say September, October, November together 2 times first.",
+    "watch": "Circling September. Response: “Go back only 1 month from November.”",
+    "concrete": [
+     "Lay the 12 month cards in a line.",
+     "Put a counter on November.",
+     "Go back 1 card. Read it."
+    ],
+    "visual": [
+     "Point to November on the slide.",
+     "Point to the ? box. Go back 1 month.",
+     "Say it: October."
+    ],
+    "words": "Go back 1 month. What is it?",
+    "best": [
+     {
+      "k": "seqcards",
+      "set": "months",
+      "marker": "November",
+      "ask": "before",
+      "answer": "October"
+     },
+     {
+      "k": "calendar",
+      "mode": "year",
+      "year": 2026
+     },
+     {
+      "k": "numcards",
+      "from": 1,
+      "to": 12,
+      "hide": [
+       10
+      ]
+     }
+    ]
+   },
+   "g3": {
+    "say": "Say the months. Go back 1.",
+    "ask": "Which month is just before November?",
+    "right": "October",
+    "mistake": "Circles September: goes back 2 months."
+   },
+   "steps": {
+    "goal": "We find: the month before November.",
+    "steps": [
+     "Find November.",
+     "Before: go back 1 month.",
+     "So the month before November is October. Circle October."
+    ],
+    "why": "October comes just before November.",
+    "say": [
+     "September, October, November.",
+     "October is before November."
+    ],
+    "answer": "October",
+    "keep": [
+     {
+      "k": "gk",
+      "p": [
+       [
+        "trk",
+        [
+         "?",
+         "November",
+         "December"
+        ],
+        {
+         "now": 1
+        }
+       ]
+      ]
+     },
+     {
+      "k": "gk",
+      "p": [
+       [
+        "trk",
+        [
+         "September",
+         "?",
+         "November"
+        ],
+        {
+         "now": 2
+        }
+       ]
+      ]
+     },
+     {
+      "k": "gk",
+      "p": [
+       [
+        "trk",
+        [
+         "September",
+         "October",
+         "November"
+        ],
+        {
+         "now": 1
+        }
+       ],
+       [
+        "opt",
+        [
+         "September",
+         [
+          "October",
+          "now"
+         ]
+        ]
+       ]
+      ]
+     }
+    ],
+    "pic": {
+     "first": true,
+     "see": []
+    }
+   },
+   "materials": "12 month cards, 1 counter",
+   "pick": [
+    1
+   ]
+  }
+ }
+}

@@ -147,22 +147,21 @@
   "answer": "3,050 = 3,000 + 50."
  },
  "wedo-2": {
-  "asks": {"n": 5, "4": "How do we say 3,472 in words?"},
-  "goal": "We find: 3,472 in expanded form and in words.",
+  "asks": {"n": 4, "1": "Which digit is in each place?"},
+  "goal": "We find: 3,472 in expanded form.",
   "steps": [
    "Write 3,472 in a place value chart.",
    "Thousands: 3. Hundreds: 4. Tens: 7. Ones: 2.",
    "Write each value: the digit, then a 0 for each place after it.",
-   "In words: say the thousands, then the hundreds, then the last 2 digits.",
-   "So 3,472 = 3,000 + 400 + 70 + 2. In words: three thousand, four hundred seventy-two."
+   "So 3,472 = 3,000 + 400 + 70 + 2."
   ],
   "why": "Each part is a digit's value: 3 thousands, 4 hundreds, 7 tens and 2 ones.",
   "say": [
    "Each digit has a column.",
-   "The column gives its value.",
-   "Parts: 3,000, 400, 70, 2."
+   "The column gives its value."
   ],
-  "answer": "3,472 = 3,000 + 400 + 70 + 2. Three thousand, four hundred seventy-two."
+  "answer": "3,472 = 3,000 + 400 + 70 + 2.",
+  "keep": [{"k": "pv", "cols": "Th H T O", "rows": ["3,472"]}, {"k": "pv", "cols": "Th H T O", "rows": ["3,472"], "hl": ["Th", "H", "T", "O"]}, [{"k": "pv", "cols": "Th H T O", "rows": ["3,472"]}, {"k": "tab", "head": ["3 thousands", "4 hundreds", "7 tens", "2 ones"], "rows": [["3,000", "400", "70", "2"]]}], {"k": "eq", "rows": ["3,472 = 3,000 + 400 + 70 + 2"]}]
  },
  "wedo-3": {
   "goal": "We find: 8,000 + 200 + 60 + 3 = ?",

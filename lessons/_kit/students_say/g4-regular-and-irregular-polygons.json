@@ -28,6 +28,7 @@
   "eda7634a50": "*Regular* means / all sides equal / and all angles equal. | 4 equal sides, / angles not 90°. / It is a [rhombus].",
   "5ef10b7f22": "*Regular* means / all sides equal / and all angles equal. | The angles are 60° / and 150°: [not equal]. / It is [irregular].",
   "350c0d982f": "*Acute* means / less than a right angle. / *Parallel* lines never meet. | Acute: [A, C, D]. / Parallel: [A, D].",
-  "c1a6e37451": "*Irregular*: the sides or the angles / are not all equal. | Both polygons are [irregular]."
+  "c1a6e37451": "*Irregular*: the sides or the angles / are not all equal. | Both polygons are [irregular].",
+  "998b89b232": "The sides are equal. / The angles are [not equal]. | It is [irregular]."
  }
 }

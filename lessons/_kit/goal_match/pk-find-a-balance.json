@@ -1,0 +1,446 @@
+{
+ "id": "PK_Find_a_balance",
+ "module": "pk_find_a_balance",
+ "gap": "Every scale was balanced already, so no one saw cubes added until it is level. The Exit asked only to count cubes.",
+ "new": {
+  "ido-1": {
+   "item": "dict(OLD, wide=True, prompt=\"Add cubes. When is the scale balanced?\", svg=side(scale(\"banana\", [\"cube\"] * 2, \"left\", s=76), scale(\"banana\", [\"cube\"] * 3, \"left\", s=76), scale(\"banana\", [\"cube\"] * 4, \"level\", s=76), gap=24), a=\"with 4 cubes. “The mass of the banana is 4 cubes.”\")",
+   "g": {
+    "intro": "In this problem we add cubes until the scale is balanced.",
+    "teach": "Add 1 cube at a time. When the line is flat, the scale is balanced. Stop.",
+    "how": [
+     "Put on 2 cubes. The banana is down.",
+     "Add 1 more. It is still down.",
+     "Add 1 more. The line is flat. Stop.",
+     "Count the cubes: 4."
+    ],
+    "say": "I *add cubes* / until the line is flat. | [4] cubes / balance the banana.",
+    "tier": "Use a real scale. Add 1 cube, then look.",
+    "watch": "Stopping too soon. Response: “Is the line flat? No. Add 1 more cube.”",
+    "concrete": [
+     "Put a banana on a balance.",
+     "Add 1 cube at a time. Look each time.",
+     "Stop when it is level. Count: 4."
+    ],
+    "visual": [
+     "Run a finger along each line.",
+     "Not flat: add 1 cube. Flat: stop."
+    ],
+    "words": "Is it balanced yet? What do I do next?",
+    "best": [
+     {
+      "k": "scale",
+      "mode": "balance",
+      "left": [
+       "teddy"
+      ],
+      "right": [
+       "cube",
+       "cube",
+       "cube",
+       "cube"
+      ],
+      "label": "Balance: how many cubes balance the banana?"
+     },
+     {
+      "k": "cube",
+      "towers": [
+       4
+      ]
+     },
+     {
+      "k": "numbertrack",
+      "from": 0,
+      "to": 5,
+      "marker": 4
+     }
+    ]
+   },
+   "g3": {
+    "say": "I add 1 cube at a time.",
+    "ask": "Is it balanced yet? How do you know?",
+    "right": "With 4 cubes. The line is flat.",
+    "mistake": "Stops when the scale still tips."
+   },
+   "steps": {
+    "goal": "We find: how many cubes balance the banana.",
+    "steps": [
+     "2 cubes. The line tips. Not balanced.",
+     "Add 1 cube. 3 cubes. Is it balanced?",
+     "No. Add 1 more cube. Look at the line.",
+     "So 4 cubes balance the banana."
+    ],
+    "why": "The line is flat when both sides have the same mass.",
+    "say": [
+     "Not flat: add 1 cube.",
+     "Flat: stop.",
+     "4 cubes."
+    ],
+    "answer": "4 cubes balance the banana. The mass of the banana is 4 cubes.",
+    "pic": {
+     "first": true,
+     "see": []
+    },
+    "keep": [
+     {
+      "k": "own",
+      "marks": [
+       [
+        "paint",
+        "M63.000000000000014 151.29999999999998L210.60000000000002 117.89999999999999L210.60000000000002 125.89999999999999L63.000000000000014 159.29999999999998Z",
+        "y",
+        1
+       ],
+       [
+        "t",
+        210,
+        45,
+        "2",
+        "k",
+        34
+       ]
+      ],
+      "crop": [
+       -8,
+       -8,
+       885,
+       231
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "paint",
+        "M360.59999999999997 161.2L508.2 127.8L508.2 135.8L360.59999999999997 169.2Z",
+        "y",
+        1
+       ],
+       [
+        "t",
+        508,
+        24,
+        "3",
+        "k",
+        34
+       ]
+      ],
+      "crop": [
+       -8,
+       -8,
+       885,
+       231
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "paint",
+        "M658 126L806 126L806 134L658 134Z",
+        "y",
+        1
+       ]
+      ],
+      "crop": [
+       -8,
+       -8,
+       885,
+       231
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "paint",
+        "M658 126L806 126L806 134L658 134Z",
+        "y",
+        1
+       ],
+       [
+        "ring",
+        600,
+        30,
+        270,
+        172,
+        "b"
+       ],
+       [
+        "t",
+        806,
+        58,
+        "4",
+        "b",
+        34
+       ]
+      ],
+      "crop": [
+       -8,
+       -8,
+       885,
+       231
+      ]
+     }
+    ]
+   },
+   "materials": "1 balance scale, 1 banana, 4 cubes",
+   "draw": [
+    [
+     "ring",
+     600,
+     30,
+     270,
+     172,
+     "r"
+    ]
+   ]
+  },
+  "exit-0": {
+   "item": "dict(OLD, prompt=\"Circle the scale that is balanced. How many cubes?\", svg=side(scale(\"plum\", [\"cube\"] * 2, \"left\", s=92), scale(\"plum\", [\"cube\"] * 3, \"level\", s=92), gap=40, write=True), a=\"the scale on the right; 3 cubes\")",
+   "g": {
+    "intro": "In this problem we find the scale that is balanced and count its cubes.",
+    "teach": "A flat line means balanced. The cubes tell the mass of the plum.",
+    "how": [
+     "Look at the 2 lines. Which is flat?",
+     "Circle that scale.",
+     "Count its cubes: 1, 2, 3."
+    ],
+    "say": "This line is *flat*. / It is *balanced*. | The plum / is [3] cubes.",
+    "tier": "Hold a ruler by each line. Is it flat?",
+    "watch": "Circling the scale that tips. Response: “Is the line flat? 1 side is down.”",
+    "concrete": [
+     "Put a plum on a balance with 2 cubes. It tips.",
+     "Add 1 cube. It is level.",
+     "Count the cubes: 3."
+    ],
+    "visual": [
+     "Run a finger along each line.",
+     "Touch each cube on the flat one. Count."
+    ],
+    "words": "Which scale is balanced? How many cubes?",
+    "best": [
+     {
+      "k": "scale",
+      "mode": "balance",
+      "left": [
+       "apple"
+      ],
+      "right": [
+       "cube",
+       "cube",
+       "cube"
+      ],
+      "label": "Balance: plum and 3 cubes"
+     },
+     {
+      "k": "scale",
+      "mode": "balance",
+      "left": [
+       "apple"
+      ],
+      "right": [
+       "cube",
+       "cube"
+      ],
+      "label": "Balance: plum and 2 cubes"
+     },
+     {
+      "k": "cube",
+      "towers": [
+       3
+      ]
+     }
+    ]
+   },
+   "g3": {
+    "say": "Find the scale that is balanced.",
+    "ask": "Which one is balanced? How many cubes?",
+    "right": "The scale on the right. 3 cubes.",
+    "mistake": "Circles the scale that tips."
+   },
+   "steps": {
+    "goal": "We find: the scale that is balanced, and its cubes.",
+    "steps": [
+     "Look at the 2 scales.",
+     "Look at the yellow lines. Which is flat?",
+     "This one is balanced. Count the cubes.",
+     "So the plum is 3 cubes."
+    ],
+    "why": "Balanced means both sides have the same mass.",
+    "say": [
+     "This line is flat.",
+     "1, 2, 3 cubes."
+    ],
+    "answer": "The scale on the right is balanced. The plum is 3 cubes.",
+    "pic": {
+     "first": true,
+     "see": []
+    },
+    "keep": [
+     {
+      "k": "own",
+      "marks": [],
+      "crop": [
+       -8,
+       -8,
+       718,
+       248
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "paint",
+        "M75 166.3L256 125.8L256 133.8L75 174.3Z",
+        "y",
+        1
+       ],
+       [
+        "paint",
+        "M446 148L627 148L627 156L446 156Z",
+        "y",
+        1
+       ]
+      ],
+      "crop": [
+       -8,
+       -8,
+       718,
+       248
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "paint",
+        "M446 148L627 148L627 156L446 156Z",
+        "y",
+        1
+       ],
+       [
+        "ring",
+        372,
+        38,
+        328,
+        191,
+        "b"
+       ],
+       [
+        "t",
+        627.4,
+        148.6,
+        "1",
+        "k",
+        30
+       ],
+       [
+        "t",
+        627.4,
+        109.9,
+        "2",
+        "k",
+        30
+       ],
+       [
+        "t",
+        627.4,
+        71.3,
+        "?",
+        "k",
+        30
+       ]
+      ],
+      "crop": [
+       -8,
+       -8,
+       718,
+       248
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "ring",
+        372,
+        38,
+        328,
+        191,
+        "b"
+       ],
+       [
+        "t",
+        627.4,
+        148.6,
+        "1",
+        "k",
+        30
+       ],
+       [
+        "t",
+        627.4,
+        109.9,
+        "2",
+        "k",
+        30
+       ],
+       [
+        "t",
+        627.4,
+        71.3,
+        "3",
+        "b",
+        36
+       ]
+      ],
+      "crop": [
+       -8,
+       -8,
+       718,
+       248
+      ]
+     }
+    ]
+   },
+   "materials": "1 balance scale, 1 plum, 3 cubes",
+   "draw": [
+    [
+     "ring",
+     372,
+     38,
+     328,
+     191,
+     "r"
+    ],
+    [
+     "t",
+     627.4,
+     148.6,
+     "1",
+     "k",
+     30
+    ],
+    [
+     "t",
+     627.4,
+     109.9,
+     "2",
+     "k",
+     30
+    ],
+    [
+     "t",
+     627.4,
+     71.3,
+     "3",
+     "r",
+     36
+    ]
+   ],
+   "line": "Circles the level scale and says 3 cubes."
+  }
+ }
+}

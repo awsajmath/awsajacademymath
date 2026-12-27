@@ -23,7 +23,7 @@
    "n": 1,
    "prompt": "Complete.",
    "kind": "text",
-   "answer_line": "462 + 300 = ___\n845 − 800 = ___",
+   "answer_line": "462 + 300 = ⟦762⟧\n845 − 600 = ⟦245⟧",
    "read_aloud": "Say: \"Complete.\"",
    "ccss": "2.NBT.B.7, 2.NBT.B.8",
    "source_lesson": {
@@ -31,13 +31,13 @@
     "url": "lessons/g2-add-and-subtract-100s/",
     "problem": "Exit 1"
    },
-   "answer": "762 · 45",
-   "answer_full": "762 · 45",
-   "work": "<p class=\"frame\">462 + 300 = <span class=\"box\"></span></p><p class=\"frame\">845 − 800 = <span class=\"box\"></span></p>",
+   "answer": "762 · 245",
+   "answer_full": "762 · 245",
+   "work": "<p class=\"frame\">462 + 300 = <span class=\"box\" data-an=\"762\"></span></p><p class=\"frame\">845 − 600 = <span class=\"box\" data-an=\"245\"></span></p>",
    "teacher": {
-    "introduce": "In this problem we add 300 and subtract 800.",
-    "ell": "Read both aloud. Frame: “___ hundreds plus ___ hundreds.”",
-    "tier2": "Allow base 10 or the place value chart."
+    "introduce": "In this problem we add 300 and subtract 600.",
+    "ell": "Students say: “Only the *hundreds* change. | 462 + 300 = [762]. / 845 − 600 = [245].”",
+    "tier2": "Do 400 + 300 and 800 − 600 first."
    }
   },
   {

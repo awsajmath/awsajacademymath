@@ -102,11 +102,11 @@
   },
   {
    "n": 12,
-   "say": "We cannot take 6 from 0, so exchange.",
-   "ask": "How much money is left?",
+   "say": "Now we do one together. We subtract money in columns.",
+   "ask": "0 hundredths take away 6: is it enough?",
    "look_for": {
-    "right": "QR 2.64",
-    "mistake": "Writes QR 3.36: takes the top from the bottom."
+    "right": "QR 2.84",
+    "mistake": "Writes 3.16: takes the top number from the bottom number."
    }
   },
   {
@@ -156,11 +156,11 @@
   },
   {
    "n": 18,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "What is 5.86 − 3.42?",
+   "say": "Check each line in columns.",
+   "ask": "Which lines are true?",
    "look_for": {
-    "right": "8.39",
-    "mistake": "Forgets to write the decimal point."
+    "right": "True. False (2.7). True.",
+    "mistake": "Calls line 2 true: does not exchange."
    }
   },
   {
@@ -177,7 +177,7 @@
    "say": "Mark your own work with a colored pen.",
    "ask": "What is 5.86 − 3.42?",
    "look_for": {
-    "right": "1: 2.44 · 2: 5.4 · 3: 0.3 · 4: 3.57 · 5: 8.39 · 6: 6.2 − 3.8 = 2.4 · 8.3 − 2.6 = 5.7. Also 6.3 − 2.8 = 3.5 and 8.2 − 3.6 = 4.6.",
+    "right": "1: 2.44 · 2: 5.4 · 3: 0.3 · 4: 3.57 · 5: True. False (2.7). True. · 6: 6.2 − 3.8 = 2.4 · 8.3 − 2.6 = 5.7. Also 6.3 − 2.8 = 3.5 and 8.2 − 3.6 = 4.6.",
     "mistake": "Forgets to write the decimal point."
    }
   },
@@ -192,11 +192,11 @@
   },
   {
    "n": 22,
-   "say": "Check each line in columns.",
-   "ask": "Which lines are true?",
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What is 5.86 − 3.42?",
    "look_for": {
-    "right": "True. False (2.7). True.",
-    "mistake": "Calls line 2 true: does not exchange."
+    "right": "8.39",
+    "mistake": "Forgets to write the decimal point."
    }
   },
   {

@@ -79,28 +79,21 @@
   }
  },
  "youdo-1": {
-  "goal": "We find: the slot for the square.",
+  "goal": "We find: the shape we flip to fit.",
   "steps": [
-   "Count the sides of the square. How many?",
-   "4 sides. Which slot has 4 sides?",
-   "So circle the slot on the right."
+   "Look at the space. It leans.",
+   "Which shape leans too?",
+   "So circle the blue shape. Flip it to fit."
   ],
-  "why": "A square has 4 sides, all the same.",
+  "why": "A flip turns the shape over. Now it leans the other way.",
   "say": [
-   "The square has 4 sides.",
-   "This slot has 4 sides."
+   "This one leans too.",
+   "Flip it over.",
+   "Now it fits."
   ],
-  "answer": "The square goes in the slot on the right.",
-  "pic": {
-   "fp": "1rl8q73",
-   "first": true,
-   "see": [],
-   "write": [
-    {"k": "own", "crop": [-7.4, -7.4, 306.8, 311.6], "marks": [["t", 146, 20, "1", "k", 26], ["t", 174, 48, "2", "k", 26], ["t", 146, 76, "3", "k", 26], ["t", 118, 48, "?", "k", 20]]},
-    {"k": "own", "crop": [-7.4, -7.4, 306.8, 311.6], "marks": [["t", 146, 20, "1", "k", 26], ["t", 174, 48, "2", "k", 26], ["t", 146, 76, "3", "k", 26], ["t", 118, 48, "4", "k", 26], ["ring", 30.7, 171.1, 70.6, 70.6], ["ring", 114.7, 171.1, 70.6, 70.6], ["ring", 198.7, 171.1, 70.6, 70.6]]},
-    {"k": "own", "crop": [-7.4, -7.4, 306.8, 311.6], "marks": [["fill", 100, 2, 92, 92, "w"], ["fill", 194, 166, 80, 80, "w"], ["paint", "M205.2 177.6h57.6v57.6h-57.6Z", "b", 1], ["arrow", 146, 40, 215, 112, "o"], ["path", "M204 166h60a10 10 0 0 1 10 10v60a10 10 0 0 1 -10 10h-60a10 10 0 0 1 -10 -10v-60a10 10 0 0 1 10 -10Z", "b"]]}
-   ]
-  }
+  "answer": "The blue shape in the middle. Flip it over, and it fits.",
+  "keep": [{"k": "own", "marks": [["path", "M161 8L321 8L401 88L241 88Z", "y"]]}, {"k": "own", "marks": [["path", "M161 8L321 8L401 88L241 88Z", "y"], ["path", "M241 141L401 141L321 221L161 221Z", "y"]]}, {"k": "own", "marks": [["paint", "M161 8L321 8L401 88L241 88Z", "b", 1], ["ring", 146, 123, 276, 117, "b"]]}],
+  "pic": {"first": true, "see": []}
  },
  "warm-0": {
   "goal": "We find: how many dots there are.",
@@ -307,29 +300,22 @@
   }
  },
  "exit-0": {
-  "goal": "We find: the shape that fits the space.",
+  "goal": "We find: how to move each shape to make the roof.",
   "steps": [
-   "Count the sides of the space. How many?",
-   "3 sides. Which shape has 3 sides?",
-   "So the triangle fits. Turn it. Circle it."
+   "Look at the 2 spaces in the roof.",
+   "The point is down. Turn the triangle.",
+   "The blue shape leans the wrong way. Flip it.",
+   "So put both in. The roof is done!"
   ],
-  "why": "The space has 3 sides, so it needs a shape with 3 sides.",
+  "why": "A turn or a flip changes the way a shape points. It is still the same shape.",
   "say": [
-   "The space has 3 sides.",
-   "The triangle has 3 sides.",
-   "Turn it. It fits."
+   "Turn the triangle.",
+   "Flip the blue shape.",
+   "Now they fit."
   ],
-  "answer": "The triangle fits the space. Turn it to fit.",
-  "pic": {
-   "fp": "19va5u3",
-   "first": true,
-   "see": [],
-   "write": [
-    {"k": "own", "crop": [-13.7, -27.7, 939.7, 173.4], "marks": [["path", "M8 21L188 21L188 111Z", "r"], ["t", 98, 0, "1", "k", 26], ["t", 208, 66, "2", "k", 26], ["t", 112, 56, "?", "k", 17]]},
-    {"k": "own", "crop": [-13.7, -27.7, 939.7, 173.4], "marks": [["path", "M8 21L188 21L188 111Z", "r"], ["t", 98, 0, "1", "k", 26], ["t", 208, 66, "2", "k", 26], ["t", 112, 56, "3", "k", 26], ["path", "M306.0 1.9h87.99999999999999a20.1 20.1 0 0 1 20.1 20.1v87.99999999999999a20.1 20.1 0 0 1 -20.1 20.1h-87.99999999999999a20.1 20.1 0 0 1 -20.1 -20.1v-87.99999999999999a20.1 20.1 0 0 1 20.1 -20.1Z", "y"], ["path", "M505.1 1.9h87.99999999999999a20.1 20.1 0 0 1 20.1 20.1v87.99999999999999a20.1 20.1 0 0 1 -20.1 20.1h-87.99999999999999a20.1 20.1 0 0 1 -20.1 -20.1v-87.99999999999999a20.1 20.1 0 0 1 20.1 -20.1Z", "y"], ["path", "M707.3000000000001 -3.1h188.0a20.1 20.1 0 0 1 20.1 20.1v97.99999999999999a20.1 20.1 0 0 1 -20.1 20.1h-188.0a20.1 20.1 0 0 1 -20.1 -20.1v-97.99999999999999a20.1 20.1 0 0 1 20.1 -20.1Z", "y"]]},
-    {"k": "own", "crop": [-13.7, -27.7, 939.7, 173.4], "marks": [["paint", "M8 21L188 21L188 111Z", "p", 1], ["path", "M707.3000000000001 -3.1h188.0a20.1 20.1 0 0 1 20.1 20.1v97.99999999999999a20.1 20.1 0 0 1 -20.1 20.1h-188.0a20.1 20.1 0 0 1 -20.1 -20.1v-97.99999999999999a20.1 20.1 0 0 1 20.1 -20.1Z", "b"]]}
-   ]
-  }
+  "answer": "Turn the triangle. Flip the blue shape. Then they fit the roof.",
+  "keep": [{"k": "own", "crop": [-6, -6, 906, 209], "marks": [["path", "M8 94L180 94L94 8Z", "y"], ["path", "M94 8L266 8L352 94L180 94Z", "y"]]}, {"k": "own", "crop": [-6, -6, 906, 209], "marks": [["fill", 398, 50, 184, 96, "w"], ["paint", "M404 141.3L576 141.3L490 55.3Z", "r", 1], ["t", 490, 172, "turn", "r", 28]]}, {"k": "own", "crop": [-6, -6, 906, 209], "marks": [["fill", 398, 50, 184, 96, "w"], ["paint", "M404 141.3L576 141.3L490 55.3Z", "r", 1], ["fill", 622, 50, 270, 96, "w"], ["paint", "M628 55.3L800 55.3L886 141.3L714 141.3Z", "b", 1], ["t", 757, 172, "flip", "b", 28]]}, {"k": "own", "crop": [-6, -6, 906, 209], "marks": [["fill", 398, 50, 184, 96, "w"], ["fill", 622, 50, 270, 96, "w"], ["paint", "M8 94L180 94L94 8Z", "r", 1], ["paint", "M94 8L266 8L352 94L180 94Z", "b", 1], ["arrow", 560, 98, 370, 60, "o"]]}],
+  "pic": {"first": true, "see": []}
  },
  "youdo-0": {
   "goal": "We find: the shape that fits the space.",

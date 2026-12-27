@@ -266,20 +266,21 @@
   }
  },
  "youdo-5": {
-  "goal": "We find: how much money Ali and Huda have in all.",
+  "goal": "We find: how much money in all.",
   "steps": [
-   "Write 25 + 36 in columns.",
-   "Ones: 5 + 6 = 11. Write 1. Exchange 10 ones for 1 ten.",
-   "Tens: 2 + 3 + 1 = 6.",
-   "So they have 61 dh in all."
+   "Start with the biggest coin: 50 dh.",
+   "Count on: 60, 70, 75. Then 1 more.",
+   "So the total is 76 dh."
   ],
-  "why": "10 ones make 1 ten. The new ten goes in the tens column.",
+  "why": "We count what each coin is worth.",
   "say": [
-   "Ones: 11. Exchange.",
-   "Tens: 6.",
-   "They have 61 dh."
+   "Biggest first.",
+   "Count on: 50, 60, 70, 75, 76.",
+   "It is 76 dh."
   ],
-  "answer": "They have 61 dh in all."
+  "answer": "The total is 76 dh.",
+  "keep": [{"k": "gk", "p": [["row", ["mon", ["c50"], {"lab": "50"}]]]}, {"k": "gk", "p": [["row", ["mon", ["c50"], {"lab": "50"}], ["mon", ["c10"], {"lab": "60"}], ["mon", ["c10"], {"lab": "70"}], ["mon", ["c5"], {"lab": "75"}], ["mon", ["c1"], {"lab": "?"}], {"gap": 18}]]}, [{"k": "gk", "p": [["row", ["mon", ["c50"], {"lab": "50"}], ["mon", ["c10"], {"lab": "60"}], ["mon", ["c10"], {"lab": "70"}], ["mon", ["c5"], {"lab": "75"}], ["mon", ["c1"], {"lab": "76"}], {"gap": 18}]]}, {"k": "gk", "p": [["eq", "{b:76 dh}", 36]]}]],
+  "pic": {"first": true, "see": []}
  },
  "youdo-6": {
   "asks": {"n": 4, "3": "Which is more: 40 dh or 41 dh?"},

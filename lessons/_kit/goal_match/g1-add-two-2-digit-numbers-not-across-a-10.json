@@ -1,0 +1,162 @@
+{
+ "id": "G1_Add_two_2digit_not_across_10",
+ "module": "g1_add_two_2digit_not_across_10",
+ "gap": "We Do 4 was a 2-step compare story that no I Do shows and that is not the goal. Now it is 1 step: add ones, then tens.",
+ "new": {
+  "wedo-3": {
+   "item": "dict(prompt=\"Mariam has 42 marbles. Khalid gives Mariam 37 more. How many marbles does Mariam have now?\", svg=fit(named([(\"Mariam\", svg.packs(4, 2, \"ball\")), (\"37 more\", svg.packs(3, 7, \"ball\"))], lw=100), 300), work=AN(eq(\"42 + 37 = {B}\"), \"79\"), a=\"42 + 37 = 79 marbles\", notes=\"Ones first: 2 + 7 = 9. Then tens: 4 + 3 = 7. 7 tens and 9 ones is 79.\")",
+   "g": {
+    "intro": "In this problem Mariam gets more marbles. We find how many now.",
+    "teach": "Get more: add. Ones with ones, tens with tens.",
+    "how": [
+     "Ones: 2 + 7 = 9 ones.",
+     "Tens: 4 + 3 = 7 tens.",
+     "7 tens and 9 ones is 79.",
+     "Write 79."
+    ],
+    "say": "Mariam gets *more*. / I add. | 2 + 7 = [9] ones. / 4 + 3 = [7] tens. / 42 + 37 = [79].",
+    "tier": "Fewer: count the packs only (7 tens). Then the single marbles.",
+    "watch": "Writing 97 (tens and ones mixed). Response: “How many tens? Write the tens first.”",
+    "concrete": [
+     "Build 42 and 37 with rods and cubes.",
+     "Push the ones together: 9.",
+     "Push the tens together: 7 rods. 79."
+    ],
+    "visual": [
+     "Point to the packs of 10: 4 and 3.",
+     "Point to the single marbles: 2 and 7.",
+     "Write 7 tens and 9 ones."
+    ],
+    "words": "Mariam gets 37 more. Do we add or take away?",
+    "best": [
+     {
+      "k": "base10",
+      "a": 42,
+      "b": 37,
+      "op": "+",
+      "cols": [
+       "T",
+       "O"
+      ],
+      "answer": 79
+     },
+     {
+      "k": "bundles",
+      "tens": 4,
+      "ones": 2
+     },
+     {
+      "k": "column",
+      "op": "+",
+      "a": 42,
+      "b": 37
+     }
+    ]
+   },
+   "g3": {
+    "say": "Mariam gets more. We add ones, then tens.",
+    "ask": "What is 2 ones + 7 ones?",
+    "right": "42 + 37 = 79 marbles",
+    "mistake": "Writes 97: puts the tens in the ones place."
+   },
+   "steps": {
+    "goal": "We find: how many marbles Mariam has now.",
+    "steps": [
+     "Mariam has 42. Mariam gets 37 more. We add.",
+     "Ones: 2 + 7 = 9.",
+     "Tens: 4 + 3 = 7.",
+     "So 42 + 37 = 79. Mariam has 79 marbles now."
+    ],
+    "why": "Ones go with ones and tens go with tens.",
+    "say": [
+     "Ones first, then tens.",
+     "2 + 7 = 9 ones.",
+     "4 + 3 = 7 tens.",
+     "42 + 37 = 79."
+    ],
+    "answer": "42 + 37 = 79 marbles.",
+    "keep": [
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "parts": [
+         [
+          42,
+          "42",
+          "r"
+         ],
+         [
+          37,
+          "37",
+          "b"
+         ]
+        ],
+        "top": "?"
+       }
+      ]
+     },
+     {
+      "k": "col",
+      "op": "+",
+      "rows": [
+       "42",
+       "37"
+      ],
+      "ans": "?9",
+      "heads": true,
+      "hi": [
+       0
+      ]
+     },
+     {
+      "k": "col",
+      "op": "+",
+      "rows": [
+       "42",
+       "37"
+      ],
+      "ans": "79",
+      "heads": true,
+      "hi": [
+       1
+      ]
+     },
+     [
+      {
+       "k": "bar",
+       "rows": [
+        {
+         "parts": [
+          [
+           42,
+           "42",
+           "r"
+          ],
+          [
+           37,
+           "37",
+           "b"
+          ]
+         ],
+         "top": "79"
+        }
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "42 + 37 = 79"
+       ]
+      }
+     ]
+    ],
+    "pic": {
+     "first": true,
+     "see": []
+    }
+   },
+   "materials": "7 ten rods, 9 cubes"
+  }
+ }
+}

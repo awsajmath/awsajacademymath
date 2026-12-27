@@ -1,0 +1,601 @@
+{
+ "id": "G1_Find_change",
+ "module": "g1_find_change",
+ "gap": "The Exit was 100 − 80, easier than the lesson, and asked nothing about riyals. No I Do found change from riyals. We Do 3 used columns with exchange, which no I Do shows.",
+ "new": {
+  "ido-1": {
+   "item": "dict(wide=True, multistep=False, prompt=\"A pear costs 28 dh. Tariq pays QR 1. A cap costs QR 7. Tariq pays QR 10. Find the change.\", svg=__import__(\"svg\").stack(jline(28, 100, [30], [\"+2\", \"+70\"]), jline(7, 10, [8, 9], [\"+1\", \"+1\", \"+1\"]), gap=6), work=AN(fr(\"100 dh − 28 dh = {B} dh\") + fr(\"QR 10 − QR 7 = QR {B}\"), \"72\", \"3\"), a=\"72 dh; QR 3\", notes=\"QR 1 is 100 dh. Count on from 28 to 30: 2. Then 30 to 100: 70. Change: 72 dh. The cap: count on from 7 to 10: 8, 9, 10. Change: QR 3.\")",
+   "g": {
+    "intro": "In this problem Tariq buys 2 things. We find the change each time.",
+    "teach": "Change is the gap from the price up to the money paid. Count on. QR 1 is 100 dh. For the cap we stay in riyals.",
+    "how": [
+     "Pear: QR 1 is 100 dh.",
+     "Count on: 28 to 30 is 2. 30 to 100 is 70. 72 dh.",
+     "Cap: count on from 7 to 10: 3.",
+     "Write QR 3."
+    ],
+    "say": "I *count on* from the price. | 28 to 30 is 2. / 30 to 100 is 70. / The change is [72] dh. | 7 to 10 is 3. / The change is [QR 3].",
+    "tier": "Do the cap first: 7 to 10. Then the pear.",
+    "watch": "Writing QR 72 for the pear. Response: “The price is in dirhams. The change is too.”",
+    "concrete": [
+     "Exchange QR 1 for 10 coins of 10 dh. Pay 28 dh. Count what is left: 72 dh.",
+     "Put out 10 bills of QR 1. Pay 7. Count what is left: 3."
+    ],
+    "visual": [
+     "Point to the jumps from 28: 2, then 70.",
+     "Point to the jumps from 7: 1, 1, 1."
+    ],
+    "words": "What is the price? What does he pay? Count on.",
+    "best": [
+     {
+      "k": "numberline",
+      "from": 20,
+      "to": 100,
+      "step": 2,
+      "labels": "all",
+      "jumps": [
+       [
+        28,
+        30,
+        "+2"
+       ],
+       [
+        30,
+        100,
+        "+70"
+       ]
+      ]
+     },
+     {
+      "k": "numberline",
+      "from": 0,
+      "to": 10,
+      "step": 1,
+      "labels": "all",
+      "jumps": [
+       [
+        7,
+        10,
+        "+3"
+       ]
+      ]
+     },
+     {
+      "k": "base10",
+      "a": 28,
+      "b": 72,
+      "op": "+"
+     }
+    ]
+   },
+   "g3": {
+    "say": "Change is the gap from the price up to the money paid. Count on.",
+    "ask": "What do we count on from? Where do we stop?",
+    "right": "72 dh · QR 3",
+    "mistake": "Writes 7 for the cap: the price, not the change."
+   },
+   "steps": {
+    "goal": "We find: the change for the pear and the change for the cap.",
+    "steps": [
+     "Pear: QR 1 is 100 dh. Start at 28 dh.",
+     "Jump to 30 dh: 2 dh. Jump to 100 dh: 70 dh. The change is 72 dh.",
+     "Cap: start at QR 7. Stop at QR 10.",
+     "So count on 8, 9, 10. The change is QR 3."
+    ],
+    "why": "Change is the gap from the price up to the money paid.",
+    "say": [
+     "Start at the price. Count on.",
+     "The pear: 72 dh change.",
+     "The cap: QR 3 change."
+    ],
+    "answer": "72 dh; QR 3",
+    "keep": [
+     {
+      "k": "open",
+      "stops": [
+       "28 dh",
+       "100 dh"
+      ],
+      "at": [
+       0,
+       2
+      ]
+     },
+     {
+      "k": "open",
+      "stops": [
+       "28 dh",
+       "30 dh",
+       "100 dh"
+      ],
+      "jumps": [
+       [
+        0,
+        1,
+        "2 dh"
+       ],
+       [
+        1,
+        2,
+        "70 dh"
+       ],
+       [
+        0,
+        2,
+        "72 dh",
+        "b"
+       ]
+      ]
+     },
+     {
+      "k": "gk",
+      "p": [
+       [
+        "nl",
+        0,
+        10,
+        1,
+        {
+         "m": {
+          "7": "r",
+          "10": "?"
+         },
+         "l": 1
+        }
+       ]
+      ]
+     },
+     [
+      {
+       "k": "gk",
+       "p": [
+        [
+         "nl",
+         0,
+         10,
+         1,
+         {
+          "j": [
+           [
+            7,
+            8,
+            "+1"
+           ],
+           [
+            8,
+            9,
+            "+1"
+           ],
+           [
+            9,
+            10,
+            "+1"
+           ]
+          ],
+          "m": {
+           "7": "r"
+          },
+          "l": 1
+         }
+        ]
+       ]
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "eq",
+         "QR 10 − QR 7 = {b:QR 3}",
+         36
+        ]
+       ]
+      }
+     ]
+    ],
+    "pic": {
+     "first": true,
+     "see": []
+    }
+   },
+   "materials": "play money: QR 10, QR 1, coins of 10 dh and 1 dh"
+  },
+  "wedo-2": {
+   "item": "dict(prompt=\"A juice costs 45 dh. You pay QR 1. Count on to find the change.\", svg=jline(45, 100, [50], [None, None]), work=AN(fr(\"Change: {B} dh\"), \"55\"), a=\"5 and 50. 55 dh\")",
+   "g": {
+    "intro": "In this problem we count on from 45 dh to QR 1.",
+    "teach": "QR 1 is 100 dh. Jump to the next ten first. Then jump to 100.",
+    "how": [
+     "45 to 50 is 5.",
+     "50 to 100 is 50.",
+     "5 + 50 = 55."
+    ],
+    "say": "I *count on* / from 45 to 100. | 45 to 50 is [5]. / 50 to 100 is [50]. / The change is [55] dh.",
+    "tier": "Give the first jump: 45 to 50 is 5.",
+    "watch": "Writing 65 (does 100 − 40, then adds 5). Response: “45 to 50 first. How many?”",
+    "concrete": [
+     "Exchange QR 1 for 10 coins of 10 dh.",
+     "Lay 45 dh next to them.",
+     "Add 5 dh, then 50 dh, to make 100 dh."
+    ],
+    "visual": [
+     "Write 5 over the first jump.",
+     "Write 50 over the second jump."
+    ],
+    "words": "Count on to the next ten first.",
+    "best": [
+     {
+      "k": "numberline",
+      "from": 40,
+      "to": 100,
+      "step": 5,
+      "labels": "all",
+      "jumps": [
+       [
+        45,
+        50,
+        "+5"
+       ],
+       [
+        50,
+        100,
+        "+50"
+       ]
+      ]
+     },
+     {
+      "k": "base10",
+      "a": 45,
+      "b": 55,
+      "op": "+"
+     },
+     {
+      "k": "barmodel",
+      "mode": "partwhole",
+      "whole": 100,
+      "parts": [
+       45,
+       "?"
+      ],
+      "unit": "dh"
+     }
+    ]
+   },
+   "g3": {
+    "say": "Jump to the next ten. Then jump to 100.",
+    "ask": "What is the next ten after 45?",
+    "right": "55 dh",
+    "mistake": "Writes 65 dh: does 100 − 40 = 60, then adds 5."
+   },
+   "steps": {
+    "goal": "We find: 100 dh − 45 dh = ?",
+    "steps": [
+     "QR 1 is 100 dh. Start at 45 dh.",
+     "Jump from 45 dh to 50 dh: 5 dh.",
+     "Jump from 50 dh to 100 dh: 50 dh.",
+     "So 5 dh + 50 dh = 55 dh. The change is 55 dh."
+    ],
+    "why": "Change is the gap from the price up to the money paid.",
+    "say": [
+     "45 to 50 is 5.",
+     "50 to 100 is 50.",
+     "The change is 55 dh."
+    ],
+    "answer": "55 dh",
+    "keep": [
+     {
+      "k": "open",
+      "stops": [
+       "45 dh",
+       "100 dh"
+      ],
+      "at": [
+       0,
+       2
+      ]
+     },
+     {
+      "k": "open",
+      "stops": [
+       "45 dh",
+       "50 dh",
+       "100 dh"
+      ],
+      "jumps": [
+       [
+        0,
+        1,
+        "5 dh"
+       ]
+      ]
+     },
+     {
+      "k": "open",
+      "stops": [
+       "45 dh",
+       "50 dh",
+       "100 dh"
+      ],
+      "jumps": [
+       [
+        0,
+        1,
+        "5 dh"
+       ],
+       [
+        1,
+        2,
+        "50 dh"
+       ]
+      ]
+     },
+     {
+      "k": "open",
+      "stops": [
+       "45 dh",
+       "50 dh",
+       "100 dh"
+      ],
+      "jumps": [
+       [
+        0,
+        1,
+        "5 dh"
+       ],
+       [
+        1,
+        2,
+        "50 dh"
+       ],
+       [
+        0,
+        2,
+        "55 dh",
+        "b"
+       ]
+      ]
+     }
+    ],
+    "pic": {
+     "first": true,
+     "see": []
+    }
+   },
+   "materials": "ten 10 dh coins, one 5 dh coin",
+   "draw": [
+    [
+     "t",
+     92,
+     34,
+     "5",
+     "r",
+     26
+    ],
+    [
+     "t",
+     342,
+     26,
+     "50",
+     "r",
+     26
+    ]
+   ]
+  },
+  "exit-0": {
+   "item": "dict(OLD, prompt=\"Tariq buys 2 things. Find the change.\", svg=shop([(\"pear\", \"54 dh\"), (\"cap\", \"QR 3\")], s=80), work=AN(fr(\"Pear: he pays QR 1. Change: {B} dh\") + fr(\"Cap: he pays QR 10. Change: QR {B}\"), \"46\", \"7\"), a=\"46 dh; QR 7\")",
+   "g": {
+    "intro": "In this problem we find the change 2 times.",
+    "teach": "Count on from the price to the money paid. For the pear, QR 1 is 100 dh.",
+    "how": [
+     "Pear: 54 to 60 is 6. 60 to 100 is 40.",
+     "6 + 40 = 46 dh.",
+     "Cap: count on from 3 to 10: 7.",
+     "Write QR 7."
+    ],
+    "say": "I *count on* from the price. | 54 to 60 is 6. / 60 to 100 is 40. / The change is [46] dh. | 3 to 10 is 7. / The change is [QR 7].",
+    "tier": "Do the cap first with 10 counters. Give the first jump for the pear: 54 to 60.",
+    "watch": "Writing 56 dh (counts 50 from 60 to 100). Response: “54 to 60 first. Then 60 to 100.”",
+    "concrete": [
+     "Exchange QR 1 for 10 coins of 10 dh. Lay 54 dh next to them. Make 100 dh.",
+     "Put out 10 bills of QR 1. Pay 3. Count what is left."
+    ],
+    "visual": [
+     "Draw a line from 54 to 100. Stop at 60.",
+     "Draw a line from 3 to 10. Count the jumps."
+    ],
+    "words": "What is the price? What does he pay? Count on.",
+    "best": [
+     {
+      "k": "numberline",
+      "from": 50,
+      "to": 100,
+      "step": 2,
+      "labels": "all",
+      "jumps": [
+       [
+        54,
+        60,
+        "+6"
+       ],
+       [
+        60,
+        100,
+        "+40"
+       ]
+      ]
+     },
+     {
+      "k": "numberline",
+      "from": 0,
+      "to": 10,
+      "step": 1,
+      "labels": "all",
+      "jumps": [
+       [
+        3,
+        10,
+        "+7"
+       ]
+      ]
+     },
+     {
+      "k": "base10",
+      "a": 54,
+      "b": 46,
+      "op": "+"
+     }
+    ]
+   },
+   "g3": {
+    "say": "Show me what you learned today on your own.",
+    "ask": "What do you count on from? Where do you stop?",
+    "right": "46 dh; QR 7",
+    "mistake": "Writes 56 dh: goes 54 to 60, then counts 50 more."
+   },
+   "steps": {
+    "goal": "We find: the change for the pear and the change for the cap.",
+    "steps": [
+     "Pear: QR 1 is 100 dh. Start at 54 dh.",
+     "Jump to 60 dh: 6 dh. Jump to 100 dh: 40 dh. The change is 46 dh.",
+     "Cap: start at QR 3. Stop at QR 10.",
+     "So count on 7 more. The change is QR 7."
+    ],
+    "why": "Change is the gap from the price up to the money paid.",
+    "say": [
+     "Start at the price. Count on.",
+     "The pear: 46 dh change.",
+     "The cap: QR 7 change."
+    ],
+    "answer": "46 dh; QR 7",
+    "keep": [
+     {
+      "k": "open",
+      "stops": [
+       "54 dh",
+       "100 dh"
+      ],
+      "at": [
+       0,
+       2
+      ]
+     },
+     {
+      "k": "open",
+      "stops": [
+       "54 dh",
+       "60 dh",
+       "100 dh"
+      ],
+      "jumps": [
+       [
+        0,
+        1,
+        "6 dh"
+       ],
+       [
+        1,
+        2,
+        "40 dh"
+       ],
+       [
+        0,
+        2,
+        "46 dh",
+        "b"
+       ]
+      ]
+     },
+     {
+      "k": "gk",
+      "p": [
+       [
+        "nl",
+        0,
+        10,
+        1,
+        {
+         "m": {
+          "3": "r",
+          "10": "?"
+         },
+         "l": 1
+        }
+       ]
+      ]
+     },
+     [
+      {
+       "k": "gk",
+       "p": [
+        [
+         "nl",
+         0,
+         10,
+         1,
+         {
+          "j": [
+           [
+            3,
+            4,
+            "+1"
+           ],
+           [
+            4,
+            5,
+            "+1"
+           ],
+           [
+            5,
+            6,
+            "+1"
+           ],
+           [
+            6,
+            7,
+            "+1"
+           ],
+           [
+            7,
+            8,
+            "+1"
+           ],
+           [
+            8,
+            9,
+            "+1"
+           ],
+           [
+            9,
+            10,
+            "+1"
+           ]
+          ],
+          "m": {
+           "3": "r"
+          },
+          "l": 1
+         }
+        ]
+       ]
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "eq",
+         "QR 10 − QR 3 = {b:QR 7}",
+         36
+        ]
+       ]
+      }
+     ]
+    ],
+    "pic": {
+     "first": true,
+     "see": []
+    }
+   },
+   "line": "46 dh and QR 7: counts on from the price to the money paid.",
+   "materials": "play money: QR 1, QR 10, coins of 10 dh and 1 dh"
+  }
+ }
+}

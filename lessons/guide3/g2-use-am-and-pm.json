@@ -120,11 +120,11 @@
   },
   {
    "n": 14,
-   "say": "At 7:40, the hour hand is close to 8.",
-   "ask": "Where do the hands go for 7:40 a.m.?",
+   "say": "Is it before 12 noon, or after 12 noon?",
+   "ask": "Is 1:00 before noon or after noon?",
    "look_for": {
-    "right": "Hour hand between 7 and 8, minute hand on 8.",
-    "mistake": "Puts the hour hand right on 7."
+    "right": "5:00 a.m.; 1:00 p.m.",
+    "mistake": "Writes a.m. for lunch: thinks all of the day is a.m."
    }
   },
   {
@@ -183,11 +183,11 @@
   },
   {
    "n": 21,
-   "say": "Work alone, then check how you feel.",
-   "ask": "Is breakfast at 8:00 a.m. or p.m.?",
+   "say": "Show me what you learned today on your own.",
+   "ask": "Is breakfast before or after noon? Is dinner before or after noon?",
    "look_for": {
-    "right": "a.m.",
-    "mistake": "Circles p.m.: mixes up morning and evening."
+    "right": "8:00 a.m.; 7:00 p.m.",
+    "mistake": "Writes p.m. for breakfast: mixes up morning and evening."
    }
   },
   {

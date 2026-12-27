@@ -124,19 +124,23 @@
   "answer": "c = 3."
  },
  "ido-2": {
-  "goal": "We find: q in q ÷ 4 = 5.",
+  "goal": "We find: w in w − 5 = 7, and q in q ÷ 4 = 5.",
   "steps": [
-   "Draw a bar. q is the whole. It is split into 4 equal parts. Each part is 5.",
-   "The inverse of ÷ 4 is × 4: q is 4 groups of 5.",
-   "So q = 20."
+   "w is the whole. 5 is taken away and 7 is left.",
+   "The inverse of − 5 is + 5. 7 + 5 = 12, so w = 12.",
+   "q is the whole. It is shared into 4 parts of 5.",
+   "The inverse of ÷ 4 is × 4. Work out 5 × 4.",
+   "So w = 12 and q = 20. Check: 12 − 5 = 7 and 20 ÷ 4 = 5."
   ],
-  "why": "Multiplying undoes dividing.",
+  "why": "The inverse takes us back to the whole.",
   "say": [
-   "Make the equal groups.",
-   "Count them all.",
-   "q = 20."
+   "+ 5 undoes − 5.",
+   "× 4 undoes ÷ 4.",
+   "w = 12 and q = 20."
   ],
-  "answer": "q = 20."
+  "answer": "w = 12 and q = 20.",
+  "keep": [[{"k": "bar", "rows": [{"parts": [[7, "7", "y"], [5, "5", "y"]], "top": "w"}]}, {"k": "eq", "rows": ["w − 5 = 7"], "size": 34}], [{"k": "bar", "rows": [{"parts": [[7, "7", "y"], [5, "5", "y"]], "top": "12"}]}, {"k": "eq", "rows": ["7 + 5 = 12"], "size": 34}], [{"k": "bar", "rows": [{"parts": [[5, "5", "y"], [5, "5", "y"], [5, "5", "y"], [5, "5", "y"]], "top": "q"}]}, {"k": "eq", "rows": ["q ÷ 4 = 5"], "size": 34}], [{"k": "bar", "rows": [{"parts": [[5, "5", "y"], [5, "5", "y"], [5, "5", "y"], [5, "5", "y"]], "top": "?"}]}, {"k": "eq", "rows": ["5 × 4 = ?"], "size": 34}], [{"k": "bar", "rows": [{"parts": [[5, "5", "y"], [5, "5", "y"], [5, "5", "y"], [5, "5", "y"]], "top": "20"}]}, {"k": "gk", "p": [["eq", "w = {b:12}", 34], ["eq", "q = {b:20}", 34]]}]],
+  "pic": {"first": true, "see": []}
  },
  "pre-1": {
   "goal": "We find: the missing number in ? + 5 = 12.",

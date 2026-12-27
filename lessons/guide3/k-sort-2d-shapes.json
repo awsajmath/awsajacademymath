@@ -75,11 +75,11 @@
   },
   {
    "n": 9,
-   "say": "Let's sort shapes into circles and squares.",
-   "ask": "Which letters go in each group?",
+   "say": "I sort the shapes. Then I say my rule.",
+   "ask": "What is the same in each group? What is my rule?",
    "look_for": {
-    "right": "circles: A, D · squares: B, C · E is in no group",
-    "mistake": "Leaves B out: thinks a turned square is not a square."
+    "right": "circles: A, D · squares: B, C · by shape",
+    "mistake": "Says by color: does not check the colors in each group."
    }
   },
   {
@@ -157,10 +157,10 @@
   {
    "n": 18,
    "say": "Show me what you learned today.",
-   "ask": "Which letters go in each group?",
+   "ask": "Which letters go in each group? What is the rule?",
    "look_for": {
-    "right": "triangles: A, D · squares: B, C, E",
-    "mistake": "Leaves out B and E: thinks turned squares are not squares."
+    "right": "triangles: B, D · squares: A, C · by shape",
+    "mistake": "Leaves out A: thinks a turned square is not a square."
    }
   },
   {

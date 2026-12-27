@@ -1,29 +1,20 @@
 {
  "exit-0": {
-  "asks": {"n": 3, "2": "Which shapes have 4 sides?"},
-  "goal": "We find: the shapes with 4 sides.",
+  "goal": "We find: the square and the rectangle.",
   "steps": [
-   "Look at the 4 shapes.",
    "Count the sides of each shape.",
-   "So circle the square and the rectangle."
+   "4 sides, all the same: the square. Color it.",
+   "4 sides, 2 long and 2 short. What is it?",
+   "So it is the rectangle. Circle it."
   ],
-  "why": "Squares and rectangles have 4 straight sides.",
+  "why": "A square has 4 sides the same. This rectangle has 2 long sides and 2 short sides.",
   "say": [
-   "Square: 4 sides.",
-   "Rectangle: 4 sides."
+   "4 sides, all the same: square.",
+   "2 long, 2 short: rectangle."
   ],
-  "answer": "The square and the rectangle have 4 sides.",
-  "note": "Answer key is empty; answer taken from the guide (square and rectangle). The other shapes on the card are not named.",
-  "pic": {
-   "fp": "jv8zo6",
-   "first": true,
-   "see": [],
-   "write": [
-    {"k": "own", "crop": [-8, -8, 648, 160]},
-    {"k": "own", "crop": [-8, -8, 648, 160], "marks": [["t", 48, 138, "4", "k", 30], ["t", 205, 138, "0", "k", 30], ["t", 388, 138, "?", "k", 30], ["t", 573, 138, "3", "k", 30]]},
-    {"k": "own", "crop": [-8, -8, 648, 160], "marks": [["t", 48, 138, "4", "k", 30], ["t", 205, 138, "0", "k", 30], ["t", 388, 138, "4", "b", 36], ["t", 573, 138, "3", "k", 30], ["path", "M10 7h76a14 14 0 0 1 14 14v76a14 14 0 0 1 -14 14h-76a14 14 0 0 1 -14 -14v-76a14 14 0 0 1 14 -14Z", "b"], ["path", "M324 11h129a14 14 0 0 1 14 14v68a14 14 0 0 1 -14 14h-129a14 14 0 0 1 -14 -14v-68a14 14 0 0 1 14 -14Z", "b"]]}
-   ]
-  }
+  "answer": "The square is colored. The rectangle is circled.",
+  "pic": {"first": true, "see": []},
+  "keep": [{"k": "own", "marks": [["t", 74.4, 122, "4", "k", 30], ["t", 257.8, 122, "3", "k", 30], ["t", 414.8, 122, "4", "k", 30], ["t", 566.8, 122, "0", "k", 30]], "crop": [-10, -8, 639, 148.0]}, {"k": "own", "marks": [["t", 74.4, 122, "4", "k", 30], ["t", 257.8, 122, "3", "k", 30], ["t", 414.8, 122, "4", "k", 30], ["t", 566.8, 122, "0", "k", 30], ["paint", "M370.8 10h88v88h-88Z", "b", 1]], "crop": [-10, -8, 639, 148.0]}, {"k": "own", "marks": [["t", 74.4, 122, "4", "k", 30], ["t", 257.8, 122, "3", "k", 30], ["t", 414.8, 122, "4", "k", 30], ["t", 566.8, 122, "0", "k", 30], ["paint", "M370.8 10h88v88h-88Z", "b", 1], ["line", 4, 14.4, 144.8, 14.4, "r"], ["line", 4, 93.6, 144.8, 93.6, "r"], ["line", 4, 14.4, 4, 93.6, "y"], ["line", 144.8, 14.4, 144.8, 93.6, "y"]], "crop": [-10, -8, 639, 148.0]}, {"k": "own", "marks": [["t", 74.4, 122, "4", "k", 30], ["t", 257.8, 122, "3", "k", 30], ["t", 414.8, 122, "4", "k", 30], ["t", 566.8, 122, "0", "k", 30], ["paint", "M370.8 10h88v88h-88Z", "b", 1], ["ring", -6, 4, 161, 100, "b"]], "crop": [-10, -8, 639, 148.0]}]
  },
  "ido-0": {
   "goal": "We find: how many sides the square has.",
@@ -230,31 +221,21 @@
   }
  },
  "youdo-2": {
-  "asks": {"n": 4, "3": "Which has 2 long and 2 short sides?"},
   "goal": "We find: the rectangle.",
   "steps": [
    "Look at A, B and C.",
-   "Count the sides of each shape.",
-   "Find 2 long sides and 2 short sides.",
+   "Count the sides. A has 4. C has 4.",
+   "Which has 2 long sides?",
    "So C is the rectangle. Circle it."
   ],
-  "why": "A rectangle has 2 long sides and 2 short sides.",
+  "why": "C has 2 long sides and 2 short sides. A is a square: all its sides are the same.",
   "say": [
    "2 long, 2 short.",
    "C is the rectangle."
   ],
-  "answer": "C, the tall rectangle on the right, is the rectangle.",
-  "pic": {
-   "fp": "2vxyra",
-   "first": true,
-   "see": [],
-   "write": [
-    {"k": "own", "crop": [-8, -8, 558, 182]},
-    {"k": "own", "crop": [-8, -8, 558, 182], "marks": [["t", 107, 146, "0", "k", 30], ["t", 310, 146, "3", "k", 30], ["t", 500, 146, "?", "k", 30]]},
-    {"k": "own", "crop": [-8, -8, 558, 182], "marks": [["t", 107, 146, "0", "k", 30], ["t", 310, 146, "3", "k", 30], ["t", 500, 146, "?", "k", 30], ["line", 474.8, 17, 474.8, 109, "y"], ["line", 524.4, 17, 524.4, 109, "y"], ["line", 474.8, 17, 524.4, 17, "r"], ["line", 474.8, 109, 524.4, 109, "r"]]},
-    {"k": "own", "crop": [-8, -8, 558, 182], "marks": [["t", 107, 146, "0", "k", 30], ["t", 310, 146, "3", "k", 30], ["t", 500, 146, "4", "b", 36], ["path", "M468 -4h64a14 14 0 0 1 14 14v106a14 14 0 0 1 -14 14h-64a14 14 0 0 1 -14 -14v-106a14 14 0 0 1 14 -14Z", "b"]]}
-   ]
-  }
+  "answer": "C, the tall shape on the right, is the rectangle.",
+  "pic": {"first": true, "see": []},
+  "keep": [{"k": "own", "marks": [], "crop": [-8, -8, 557, 172.0]}, {"k": "own", "marks": [["t", 107.5, 146, "4", "k", 30], ["t", 310.5, 146, "3", "k", 30], ["t", 499.6, 146, "4", "k", 30]], "crop": [-8, -8, 557, 172.0]}, {"k": "own", "marks": [["t", 107.5, 146, "4", "k", 30], ["t", 310.5, 146, "3", "k", 30], ["t", 499.6, 146, "4", "k", 30], ["line", 474.8, 17, 474.8, 109, "r"], ["line", 524.4, 17, 524.4, 109, "r"], ["line", 474.8, 17, 524.4, 17, "y"], ["line", 474.8, 109, 524.4, 109, "y"]], "crop": [-8, -8, 557, 172.0]}, {"k": "own", "marks": [["t", 107.5, 146, "4", "k", 30], ["t", 310.5, 146, "3", "k", 30], ["t", 499.6, 146, "4", "k", 30], ["line", 474.8, 17, 474.8, 109, "r"], ["line", 524.4, 17, 524.4, 109, "r"], ["line", 474.8, 17, 524.4, 17, "y"], ["line", 474.8, 109, 524.4, 109, "y"], ["ring", 455, -3, 89, 132, "b"]], "crop": [-8, -8, 557, 172.0]}]
  },
  "youdo-3": {
   "asks": {"n": 4, "1": "Which shapes have 4 sides?"},

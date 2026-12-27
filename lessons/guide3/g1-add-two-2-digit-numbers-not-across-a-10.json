@@ -111,11 +111,11 @@
   },
   {
    "n": 13,
-   "say": "Khalid has 13 more than Mariam, not 13.",
-   "ask": "How many does Khalid have?",
+   "say": "Mariam gets more. We add ones, then tens.",
+   "ask": "What is 2 ones + 7 ones?",
    "look_for": {
-    "right": "Khalid has 25 · altogether 12 + 25 = 37",
-    "mistake": "Says Khalid has 13."
+    "right": "42 + 37 = 79 marbles",
+    "mistake": "Writes 97: puts the tens in the ones place."
    }
   },
   {

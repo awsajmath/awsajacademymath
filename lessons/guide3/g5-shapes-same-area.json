@@ -84,11 +84,11 @@
   },
   {
    "n": 10,
-   "say": "Use the factor pairs of 12.",
-   "ask": "What times 3 makes 12?",
+   "say": "A factor pair gives the 2 sides.",
+   "ask": "Which 2 numbers multiply to make 16?",
    "look_for": {
-    "right": "1 × 12, 2 × 6, 3 × 4",
-    "mistake": "Missing 1 × 12."
+    "right": "2 by 8 and 4 by 4 (1 by 16 is also right)",
+    "mistake": "Draws 2 by 6: makes 16 around the edge, not 16 squares inside."
    }
   },
   {
@@ -184,9 +184,9 @@
   {
    "n": 21,
    "say": "Do the exit ticket on your own, then check how you feel.",
-   "ask": "What is 7 × 3?",
+   "ask": "Which 2 numbers multiply to make 18?",
    "look_for": {
-    "right": "1: 21 cm² · 2: 2 of: 1 by 12, 2 by 6, 3 by 4",
+    "right": "1: 21 cm² · 2: 2 of: 1 by 18, 2 by 9, 3 by 6",
     "mistake": "Writing 10 for 1: adds 7 + 3."
    }
   },

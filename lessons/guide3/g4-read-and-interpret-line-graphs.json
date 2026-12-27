@@ -166,10 +166,10 @@
   {
    "n": 19,
    "say": "Work alone and show me what you learned today.",
-   "ask": "How much does the heart rate fall?",
+   "ask": "What is the heart rate at minute 8? At minute 9?",
    "look_for": {
-    "right": "1: 100 − 95 = 5 · 2: No. There is no reading there, only an estimate.",
-    "mistake": "Adds 100 + 95 instead of finding the difference."
+    "right": "1: 100 − 95 = 5 · 2: No. There is no point at 4 and a half minutes, only an estimate.",
+    "mistake": "1: Writes 100 − 90 = 10: reads the point at minute 9 as 90."
    }
   },
   {

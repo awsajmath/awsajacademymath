@@ -77,21 +77,21 @@
   "answer": "A, the bucket, can hold more."
  },
  "exit-0": {
-  "asks": {"n": 3, "1": "Will the water from A fill B?"},
-  "goal": "We decide: which can hold the most water?",
+  "goal": "We find: which can hold more, and how full the glass is.",
   "steps": [
-   "Think: fill A. Pour it into B, the bucket.",
-   "It does not fill the bucket.",
-   "So circle B, the bucket. It can hold the most."
+   "Look at the size. The bucket is big.",
+   "The bucket can hold more. Circle the bucket.",
+   "Look at the glass. It has a little water.",
+   "So the glass is nearly empty."
   ],
-  "why": "The bucket holds the most water.",
+  "why": "Holds more is about the size. How full is about the water.",
   "say": [
-   "A bucket is bigger than a cup.",
-   "The bucket holds the most."
+   "The bucket can hold more.",
+   "The glass is nearly empty."
   ],
-  "answer": "B, the bucket, can hold the most water.",
-  "note": "Empty Exit key; the answer is from the guide.",
-  "keep": [-1, -1, -1]
+  "answer": "The bucket can hold more. The glass is nearly empty.",
+  "pic": {"first": true, "see": []},
+  "keep": [{"k": "own", "marks": []}, {"k": "own", "marks": [["ring", 1, 0, 152, 150, "b"]]}, {"k": "own", "marks": [["ring", 1, 0, 152, 150, "b"], ["arrow", 259, 50, 259, 122, "r"]]}, [{"k": "own", "marks": [["ring", 1, 0, 152, 150, "b"]], "h": 210}, {"k": "gk", "p": [["opt", ["empty", ["nearly empty", "now"], "nearly full", "full"], {"per": 2}]]}]]
  },
  "ido-1": {
   "asks": {"n": 3, "1": "How high does the water go?"},

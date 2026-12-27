@@ -138,11 +138,11 @@
   },
   {
    "n": 16,
-   "say": "In this problem we estimate on a 6,000 to 7,000 line.",
-   "ask": "What do you do first?",
+   "say": "Only the midpoint is marked, so estimate each arrow.",
+   "ask": "Which arrow is nearly at the end?",
    "look_for": {
-    "right": "about 6,250 · about 6,800",
-    "mistake": "Reads 250 and 800."
+    "right": "About A = 1,000, B = 7,000, C = 9,900",
+    "mistake": "Says B is about 5,000: reads the nearest number marked."
    }
   },
   {
@@ -168,17 +168,17 @@
    "say": "Let's check your estimates.",
    "ask": "Is 900 more or less than the midpoint 5,000?",
    "look_for": {
-    "right": "1: 500 · 2: about 6,250 and about 6,800 · 3: Hamad: the arrow is nearly 10,000, so about 9,000 · 4: 3,000 · 4,000 · 4,800. Any number from 2,501 to 4,999 works.",
+    "right": "1: 500 · 2: about A = 1,000 · B = 7,000 · C = 9,900 (accept close estimates) · 3: Hamad: the arrow is nearly 10,000, so about 9,000 · 4: 3,000 · 4,000 · 4,800. Any number from 2,501 to 4,999 works.",
     "mistake": "Picks Saad: 900 and 9,000 look alike."
    }
   },
   {
    "n": 20,
    "say": "Do the exit ticket on your own.",
-   "ask": "Where is halfway between 5,000 and 10,000?",
+   "ask": "Is 4,500 left or right of the midpoint?",
    "look_for": {
-    "right": "Midpoint 5,000; 7,500 is halfway between 5,000 and 10,000.",
-    "mistake": "Puts the arrow near 10,000: thinks 7,500 is nearly the end."
+    "right": "Midpoint 3,000. The arrow is halfway between 3,000 and 6,000.",
+    "mistake": "Writes 5,000 for the midpoint: does not look at the end, 6,000."
    }
   },
   {
@@ -228,11 +228,11 @@
   },
   {
    "n": 26,
-   "say": "Only the midpoint is marked, so estimate each arrow.",
-   "ask": "Which arrow is nearly at the end?",
+   "say": "In this problem we estimate on a 6,000 to 7,000 line.",
+   "ask": "What do you do first?",
    "look_for": {
-    "right": "About A = 1,000, B = 7,000, C = 9,900",
-    "mistake": "Says B is about 5,000: reads the nearest number marked."
+    "right": "about 6,250 · about 6,800",
+    "mistake": "Reads 250 and 800."
    }
   },
   {

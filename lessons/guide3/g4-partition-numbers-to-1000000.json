@@ -111,11 +111,11 @@
   },
   {
    "n": 13,
-   "say": "Read the thousands group, say thousand, then the rest.",
-   "ask": "What is 134,923 in words?",
+   "say": "Take 1 ten thousand. Exchange it for 10 thousands.",
+   "ask": "How many thousands are there now?",
    "look_for": {
-    "right": "one hundred thirty-four thousand, nine hundred twenty-three",
-    "mistake": "Writes one three four, digit by digit."
+    "right": "12,000",
+    "mistake": "Writes 2,000: forgets the 10 thousands from the exchange."
    }
   },
   {
@@ -156,11 +156,11 @@
   },
   {
    "n": 18,
-   "say": "Find the 2 missing parts: the thousands and the tens.",
-   "ask": "What are the 2 missing parts?",
+   "say": "The total must stay 35,462.",
+   "ask": "What is the missing number?",
    "look_for": {
-    "right": "2,000 and 10",
-    "mistake": "Writes 2 and 1: writes the digits, not their values."
+    "right": "1,400",
+    "mistake": "Writes 400: forgets the exchanged thousand."
    }
   },
   {
@@ -177,7 +177,7 @@
    "say": "Mark your own work with a colored pen.",
    "ask": "What did you get for each problem?",
    "look_for": {
-    "right": "1: 70,000 + 4,000 + 100 + 80 + 2 · 2: 300,000 + 50,000 + 1,000 + 600 + 40 · 3: 2,000 and 10 · 4: 5,240 = 5,000 + 200 + 40 · 5,240 = 4,000 + 1,200 + 40 · 5,240 = 5,000 + 100 + 140. There are many ways. Check: the 3 parts add to 5,240.",
+    "right": "1: 70,000 + 4,000 + 100 + 80 + 2 · 2: 300,000 + 50,000 + 1,000 + 600 + 40 · 3: 1,400 · 4: 5,240 = 5,000 + 200 + 40 · 5,240 = 4,000 + 1,200 + 40 · 5,240 = 5,000 + 100 + 140. There are many ways. Check: the 3 parts add to 5,240.",
     "mistake": "Writes 2 and 1 for problem 3: writes the digits, not their values."
    }
   },
@@ -186,8 +186,8 @@
    "say": "Work alone and show me what you learned today.",
    "ask": "How do you break apart 438,390?",
    "look_for": {
-    "right": "1: 400,000 + 30,000 + 8,000 + 300 + 90 · 2: 70,509",
-    "mistake": "Writes 40,000 for the 4: counts the places wrong."
+    "right": "1: 400,000 + 30,000 + 8,000 + 300 + 90 · 2: 1,200",
+    "mistake": "Writes 200 in question 2: forgets the exchange."
    }
   },
   {
@@ -228,20 +228,20 @@
   },
   {
    "n": 26,
+   "say": "Find the 2 missing parts: the thousands and the tens.",
+   "ask": "What are the 2 missing parts?",
+   "look_for": {
+    "right": "2,000 and 10",
+    "mistake": "Writes 2 and 1: writes the digits, not their values."
+   }
+  },
+  {
+   "n": 27,
    "say": "Check that the parts add to the whole.",
    "ask": "What is the missing part?",
    "look_for": {
     "right": "170,000",
     "mistake": "Writes 70,000: sees the 7 and forgets that 600,000 − 500,000 leaves 100,000."
-   }
-  },
-  {
-   "n": 27,
-   "say": "The total must stay 35,462.",
-   "ask": "What is the missing number?",
-   "look_for": {
-    "right": "1,400",
-    "mistake": "Writes 400: forgets the exchanged thousand."
    }
   },
   {

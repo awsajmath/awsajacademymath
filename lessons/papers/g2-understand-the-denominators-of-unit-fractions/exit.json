@@ -21,25 +21,25 @@
   {
    "id": "G2_Understand_the_denominators_of_unit_fractions-exit-1",
    "n": 1,
-   "prompt": "Draw a circle. Split it into 4 equal parts (fourths).",
+   "prompt": "Draw a circle. Split it into fourths.",
    "kind": "text",
-   "answer_line": "",
-   "read_aloud": "Say: \"Draw a circle. Split it into 4 equal parts (fourths).\" Point to the picture.",
+   "answer_line": "denominator: ⟦4⟧",
+   "read_aloud": "Say: \"Draw a circle. Split it into fourths.\" Point to the picture.",
    "ccss": "2.G.A.3, 3.NF.A.1",
    "source_lesson": {
     "title": "Understand the denominators of unit fractions",
     "url": "lessons/g2-understand-the-denominators-of-unit-fractions/",
     "problem": "Exit 1"
    },
-   "answer": "A circle cut by 2 lines through the middle (like a plus sign) into 4 equal parts.",
-   "answer_full": "A circle cut by 2 lines through the middle (like a plus sign) into 4 equal parts.",
-   "svg": "<svg data-write=\"1\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 230\" width=\"420\" height=\"230\"><rect x=\"1\" y=\"1\" width=\"418\" height=\"228\" fill=\"white\" stroke=\"#c9d1da\" stroke-width=\"1.5\" stroke-dasharray=\"6 5\"/><circle cx=\"210.0\" cy=\"115.0\" r=\"4\" fill=\"#9aa6b2\"/></svg>",
+   "answer": "A circle cut by 2 lines through the middle into 4 equal parts. Denominator 4",
+   "answer_full": "A circle cut by 2 lines through the middle into 4 equal parts. Denominator 4",
+   "svg": "<svg data-write=\"1\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 190\" width=\"420\" height=\"190\"><rect x=\"1\" y=\"1\" width=\"418\" height=\"188\" fill=\"white\" stroke=\"#c9d1da\" stroke-width=\"1.5\" stroke-dasharray=\"6 5\"/><circle cx=\"210.0\" cy=\"95.0\" r=\"4\" fill=\"#9aa6b2\"/></svg>",
+   "work": "<p class=\"frame\">denominator: <span class=\"box\" data-an=\"4\"></span></p>",
    "teacher": {
-    "introduce": "In this problem we draw a circle and split it into fourths.",
-    "ell": "Read the task aloud once. Show 4 fingers: fourths.",
-    "tier2": "No prompting. A round lid to draw around is fine."
-   },
-   "inline_answer": true
+    "introduce": "In this problem we split a circle into fourths. Then we write the denominator.",
+    "ell": "Students say: “*Fourths* are / 4 equal parts. | I draw [2] lines / through the middle. / The denominator is [4].”",
+    "tier2": "Split a circle into halves first. Then split each half."
+   }
   },
   {
    "id": "G2_Understand_the_denominators_of_unit_fractions-exit-2",

@@ -31,6 +31,8 @@
   "6cd82f6096": "I order by *value*: / the number on each note. | [1], [5], [10], [50].",
   "5b1a03f163": "*Value* is the number, / not how many notes. | A is [4] riyals. / B is [5] riyals. | [B] is worth more.",
   "e7b3f96c64": "Put the greater number first. | QR [10] / is worth more than QR [5].",
-  "74130c2569": "Count your *notes*. / Stop before 5. | I drew [3] QR 1 notes."
+  "74130c2569": "Count your *notes*. / Stop before 5. | I drew [3] QR 1 notes.",
+  "b791d81e77": "A is a QR [5] note. / B is a QR [10] note. | [B] is worth more.",
+  "8b2008c692": "This is a QR [50] note. | B is [3] riyals. | [A] is worth more."
  }
 }

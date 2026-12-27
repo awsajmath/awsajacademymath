@@ -1,0 +1,293 @@
+{
+ "id": "G5_Add_and_subtract_any_two_fractions",
+ "module": "g5_add_and_subtract_any_two_fractions",
+ "gap": "The goal is to add and subtract. Both exit questions were adding.",
+ "new": {
+  "exit-0": {
+   "item": "pfrac((4, 5), (1, 3), \"−\")",
+   "g": {
+    "intro": "We find 4/5 − 1/3.",
+    "teach": "The parts are different sizes, so we cannot subtract yet. 15 is a multiple of 5 and 3: 4/5 = 12/15 and 1/3 = 5/15. 12/15 − 5/15 = 7/15.",
+    "how": [
+     "Find a common multiple of 5 and 3: 15.",
+     "Change: 4/5 = 12/15 and 1/3 = 5/15.",
+     "Subtract the numerators: 12 − 5 = 7. Keep 15."
+    ],
+    "say": "15 is a *common multiple*. / 4/5 = [12/15]. / 1/3 = [5/15]. | Same size parts: / [12/15] − [5/15] = [7/15].",
+    "tier": "Give 4/5 = 12/15. Student changes 1/3, then subtracts.",
+    "watch": "Writing 3/2 (4 − 1 and 5 − 3). Response: “Are the parts the same size?”",
+    "concrete": [
+     "Take fraction strips: 4/5 and 1/3.",
+     "Lay 15-part strips under each: 4/5 = 12/15, 1/3 = 5/15.",
+     "Take 5 parts away from the 12. Count the parts left: 7/15."
+    ],
+    "visual": [
+     "Draw 2 bars the same length: one cut in 5, one cut in 3.",
+     "Cut both bars into 15 equal parts.",
+     "Shade 12 parts. Cross out 5: 7 are left."
+    ],
+    "words": "We can only subtract parts of the same size. 5 and 3 both go into 15.",
+    "best": [
+     {
+      "k": "fractionstrips",
+      "dens": [
+       1,
+       3,
+       5
+      ]
+     },
+     {
+      "k": "fractionlines",
+      "dens": [
+       3,
+       5
+      ],
+      "to": 1
+     },
+     {
+      "k": "fractionbar",
+      "den": 15,
+      "shaded": 12,
+      "bars": 1
+     }
+    ]
+   },
+   "g3": {
+    "say": "Do the exit ticket on your own, then check how you feel.",
+    "ask": "What number do 5 and 3 both go into?",
+    "right": "1: 4/5 = 12/15; 1/3 = 5/15; 12/15 − 5/15 = 7/15 · 2: 2/3 = 8/12; 3/4 = 9/12; 8/12 + 9/12 = 17/12 = 1 5/12",
+    "mistake": "Writes 3/2 for 1: subtracts the tops and the bottoms."
+   },
+   "steps": {
+    "goal": "We find: 4/5 − 1/3.",
+    "steps": [
+     "Draw a bar for each fraction, all the same length. Shade 4/5 and 1/3.",
+     "15 is in the 5 and 3 times tables. Split each fifth into 3 and each third into 5.",
+     "4/5 = 12/15 and 1/3 = 5/15. Now both are fifteenths.",
+     "Take 5 fifteenths away from 12 fifteenths. The denominator stays 15.",
+     "So 12/15 − 5/15 = 7/15."
+    ],
+    "why": "We can only subtract parts of the same size. We change to one size first.",
+    "say": [
+     "Make the parts the same size.",
+     "15 is in both times tables.",
+     "Then subtract the numerators."
+    ],
+    "answer": "4/5 = 12/15; 1/3 = 5/15; 12/15 − 5/15 = 7/15",
+    "keep": [
+     {
+      "k": "frac",
+      "items": [
+       [
+        4,
+        5,
+        "4/5",
+        "o"
+       ],
+       [
+        1,
+        3,
+        "1/3",
+        "g"
+       ]
+      ]
+     },
+     {
+      "k": "frac",
+      "items": [
+       [
+        4,
+        5,
+        "4/5",
+        "o",
+        3
+       ],
+       [
+        1,
+        3,
+        "1/3",
+        "g",
+        5
+       ]
+      ]
+     },
+     {
+      "k": "frac",
+      "items": [
+       [
+        12,
+        15,
+        "12/15",
+        "o"
+       ],
+       [
+        5,
+        15,
+        "5/15",
+        "g"
+       ]
+      ]
+     },
+     [
+      {
+       "k": "bar",
+       "rows": [
+        {
+         "parts": [
+          [
+           6,
+           "",
+           "o"
+          ],
+          [
+           6,
+           "",
+           "o"
+          ],
+          [
+           6,
+           "",
+           "o"
+          ],
+          [
+           6,
+           "",
+           "o"
+          ],
+          [
+           6,
+           "",
+           "o"
+          ],
+          [
+           6,
+           "",
+           "o"
+          ],
+          [
+           6,
+           "",
+           "o"
+          ],
+          [
+           6,
+           "",
+           "o",
+           "x"
+          ],
+          [
+           6,
+           "",
+           "o",
+           "x"
+          ],
+          [
+           6,
+           "",
+           "o",
+           "x"
+          ],
+          [
+           6,
+           "",
+           "o",
+           "x"
+          ],
+          [
+           6,
+           "",
+           "o",
+           "x"
+          ],
+          [
+           6,
+           "",
+           "w"
+          ],
+          [
+           6,
+           "",
+           "w"
+          ],
+          [
+           6,
+           "",
+           "w"
+          ]
+         ]
+        }
+       ],
+       "h": 210
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "12/15 − 5/15 = ?"
+       ],
+       "size": 36
+      }
+     ],
+     [
+      {
+       "k": "frac",
+       "items": [
+        [
+         7,
+         15,
+         "7/15",
+         "o"
+        ]
+       ]
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "eq",
+         "12/15 − 5/15 = {b:7/15}",
+         36
+        ]
+       ]
+      }
+     ]
+    ],
+    "pic": {
+     "first": true,
+     "see": []
+    }
+   },
+   "line": "4/5 − 1/3 = 7/15: finds a common denominator, changes both, subtracts.",
+   "materials": "fraction strips: fifths, thirds",
+   "show": {
+    "v": [
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     ""
+    ],
+    "at": {
+     "0": "12",
+     "1": "5",
+     "2": "12",
+     "3": "5",
+     "4": "7",
+     "5": "8",
+     "6": "9",
+     "7": "8",
+     "8": "9",
+     "9": "17",
+     "10": "1",
+     "11": "5"
+    }
+   }
+  }
+ }
+}

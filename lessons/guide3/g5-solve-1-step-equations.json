@@ -10,7 +10,7 @@
   {"n": 7, "say": "An equation is balanced, so do the same to both sides.", "ask": "What do we take from both sides to solve x + 3 = 8?", "look_for": {"right": "Take 3 from both sides, so x = 5.", "mistake": "Adds 3 to both sides and gets x = 11."}},
   {"n": 8, "say": "Take 3 from both sides.", "ask": "What is 8 − 3?", "look_for": {"right": "5", "mistake": "Writing 11: adds 3 instead."}},
   {"n": 9, "say": "3c means 3 × c, so divide both sides by 3.", "ask": "What is 9 ÷ 3?", "look_for": {"right": "3", "mistake": "Writing 6: takes away 3."}},
-  {"n": 10, "say": "Undo ÷ 4 with × 4.", "ask": "What is 5 × 4?", "look_for": {"right": "20", "mistake": "Writing 1: divides 5 by 4."}},
+  {"n": 10, "say": "I ask: what was done to the letter? Then I do the inverse.", "ask": "What is the inverse of − 5? Of ÷ 4?", "look_for": {"right": "w = 12, q = 20", "mistake": "Writes w = 2: takes 5 away again."}},
   {"n": 11, "say": "Talk to your partner about who is right and why.", "ask": "What is 13 − 6?", "look_for": {"right": "Sara: 7", "mistake": "Nasser: adds 6 and does not take it away."}},
   {"n": 12, "say": "4a means 4 × a.", "ask": "What is 20 ÷ 4?", "look_for": {"right": "5", "mistake": "Writing 16: takes away 4."}},
   {"n": 13, "say": "Let's check Talal's answer by putting 8 back in for x.", "ask": "What is the inverse of + 3?", "look_for": {"right": "False. The inverse of + 3 is − 3: x = 2.", "mistake": "Circles True: adds 3 to 5 instead of taking 3 away."}},

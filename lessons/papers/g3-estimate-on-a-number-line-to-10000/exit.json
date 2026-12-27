@@ -21,25 +21,25 @@
   {
    "id": "G3_Estimate_on_a_number_line_to_10000-exit-1",
    "n": 1,
-   "prompt": "What is the midpoint? Draw an arrow to about 7,500.",
+   "prompt": "What is the midpoint? Draw an arrow to about 4,500.",
    "kind": "text",
    "answer_line": "",
-   "read_aloud": "Say: \"What is the midpoint? Draw an arrow to about 7,500.\" Point to the picture.",
+   "read_aloud": "Say: \"What is the midpoint? Draw an arrow to about 4,500.\" Point to the picture.",
    "ccss": "3.NBT.A.1",
    "source_lesson": {
     "title": "Estimate on a number line to 10,000",
     "url": "lessons/g3-estimate-on-a-number-line-to-10000/",
     "problem": "Exit 1"
    },
-   "answer": "Midpoint 5,000. 7,500 is halfway between 5,000 and 10,000.",
-   "answer_full": "Midpoint 5,000. 7,500 is halfway between 5,000 and 10,000.",
-   "svg": "<svg data-write=\"1\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 440 140\" width=\"440\" height=\"140\"><line x1=\"36\" y1=\"40\" x2=\"404\" y2=\"40\" stroke=\"#222\" stroke-width=\"3\"/><line x1=\"54.0\" y1=\"23\" x2=\"54.0\" y2=\"57\" stroke=\"#222\" stroke-width=\"3\"/><line x1=\"386.0\" y1=\"23\" x2=\"386.0\" y2=\"57\" stroke=\"#222\" stroke-width=\"3\"/><line x1=\"220.0\" y1=\"16\" x2=\"220.0\" y2=\"64\" stroke=\"#c0392b\" stroke-width=\"4\"/><text x=\"54.0\" y=\"88\" font-family=\"Andika, sans-serif\" font-size=\"22\" font-weight=\"700\" fill=\"#111\" text-anchor=\"middle\">0</text><text x=\"386.0\" y=\"88\" font-family=\"Andika, sans-serif\" font-size=\"22\" font-weight=\"700\" fill=\"#111\" text-anchor=\"middle\">10,000</text><rect x=\"164.0\" y=\"68\" width=\"112.0\" height=\"38\" rx=\"6\" fill=\"white\" stroke=\"#c0392b\" stroke-width=\"2.6\"/><text x=\"192.0\" y=\"108\" font-family=\"Andika, sans-serif\" font-size=\"22\" font-weight=\"900\" fill=\"#111\" text-anchor=\"middle\">,</text><line x1=\"192.0\" y1=\"72\" x2=\"192.0\" y2=\"102\" stroke=\"#888\" stroke-width=\"2\" stroke-dasharray=\"4 3\"/><line x1=\"220.0\" y1=\"72\" x2=\"220.0\" y2=\"102\" stroke=\"#888\" stroke-width=\"2\" stroke-dasharray=\"4 3\"/><line x1=\"248.0\" y1=\"72\" x2=\"248.0\" y2=\"102\" stroke=\"#888\" stroke-width=\"2\" stroke-dasharray=\"4 3\"/><text x=\"220.0\" y=\"130\" font-family=\"Andika, sans-serif\" font-size=\"18\" font-weight=\"700\" fill=\"#c0392b\" text-anchor=\"middle\">halfway</text></svg>",
+   "answer": "Midpoint 3,000. 4,500 is halfway between 3,000 and 6,000.",
+   "answer_full": "Midpoint 3,000. 4,500 is halfway between 3,000 and 6,000.",
+   "svg": "<svg data-write=\"1\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 440 140\" width=\"440\" height=\"140\"><line x1=\"36\" y1=\"40\" x2=\"404\" y2=\"40\" stroke=\"#222\" stroke-width=\"3\"/><line x1=\"54.0\" y1=\"23\" x2=\"54.0\" y2=\"57\" stroke=\"#222\" stroke-width=\"3\"/><line x1=\"386.0\" y1=\"23\" x2=\"386.0\" y2=\"57\" stroke=\"#222\" stroke-width=\"3\"/><line x1=\"220.0\" y1=\"16\" x2=\"220.0\" y2=\"64\" stroke=\"#c0392b\" stroke-width=\"4\"/><text x=\"54.0\" y=\"88\" font-family=\"Andika, sans-serif\" font-size=\"22\" font-weight=\"700\" fill=\"#111\" text-anchor=\"middle\">0</text><text x=\"386.0\" y=\"88\" font-family=\"Andika, sans-serif\" font-size=\"22\" font-weight=\"700\" fill=\"#111\" text-anchor=\"middle\">6,000</text><rect x=\"164.0\" y=\"68\" width=\"112.0\" height=\"38\" rx=\"6\" fill=\"white\" stroke=\"#c0392b\" stroke-width=\"2.6\"/><text x=\"192.0\" y=\"108\" font-family=\"Andika, sans-serif\" font-size=\"22\" font-weight=\"900\" fill=\"#111\" text-anchor=\"middle\">,</text><line x1=\"192.0\" y1=\"72\" x2=\"192.0\" y2=\"102\" stroke=\"#888\" stroke-width=\"2\" stroke-dasharray=\"4 3\"/><line x1=\"220.0\" y1=\"72\" x2=\"220.0\" y2=\"102\" stroke=\"#888\" stroke-width=\"2\" stroke-dasharray=\"4 3\"/><line x1=\"248.0\" y1=\"72\" x2=\"248.0\" y2=\"102\" stroke=\"#888\" stroke-width=\"2\" stroke-dasharray=\"4 3\"/><text x=\"220.0\" y=\"130\" font-family=\"Andika, sans-serif\" font-size=\"18\" font-weight=\"700\" fill=\"#c0392b\" text-anchor=\"middle\">halfway</text></svg>",
+   "inline_answer": true,
    "teacher": {
-    "introduce": "In this problem we find the midpoint and draw an arrow to about 7,500.",
-    "ell": "Read the question aloud.",
-    "tier2": "Allow a strip to fold."
-   },
-   "inline_answer": true
+    "introduce": "In this problem we find the midpoint and draw an arrow to about 4,500.",
+    "ell": "Students say: “The *midpoint* / is halfway. | The midpoint is [3,000]. / 4,500 is halfway / from [3,000] to 6,000.”",
+    "tier2": "Midpoint only: fold a strip from 0 to 6,000 in half. Then do the arrow."
+   }
   },
   {
    "id": "G3_Estimate_on_a_number_line_to_10000-exit-2",

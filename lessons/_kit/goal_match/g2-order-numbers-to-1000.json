@@ -1,0 +1,149 @@
+{
+ "id": "G2_Order_numbers_to_1000",
+ "module": "g2_order_numbers_to_1000",
+ "gap": "The goal is both orders. The Exit and the You Do only asked smallest to greatest.",
+ "swap": [
+  [
+   "youdo-0",
+   "youdo-3"
+  ]
+ ],
+ "new": {
+  "exit-0": {
+   "item": "dict(wide=True, prompt=\"Order 412, 718 and 405 in 2 ways.\", work=AN(fr(\"Smallest first: \" + O3) + fr(\"Greatest first: \" + O3), \"405\", \"412\", \"718\", \"718\", \"412\", \"405\"), a=\"405, 412, 718 · 718, 412, 405\")",
+   "g": {
+    "intro": "In this problem we order 3 numbers 2 ways.",
+    "teach": "718 has the most hundreds. 412 and 405 have the same hundreds, so compare the tens: 1 and 0.",
+    "how": [
+     "Hundreds: 718 is the greatest.",
+     "412 and 405: tens 1 and 0. 405 is the smallest.",
+     "Smallest first: 405, 412, 718.",
+     "Greatest first: 718, 412, 405."
+    ],
+    "say": "I compare the *hundreds*, / then the *tens*. | Smallest first: / [405], [412], [718]. | Greatest first: / [718], [412], [405].",
+    "tier": "Order 2 numbers first: 412 and 718.",
+    "watch": "Writing the same order 2 times. Response: “Read the first word: smallest or greatest?”",
+    "concrete": [
+     "Build 412, 718 and 405 with place value counters.",
+     "Compare the hundreds, then the tens.",
+     "Move the rows: smallest first. Then greatest first."
+    ],
+    "visual": [
+     "Write the 3 numbers in an H T O chart.",
+     "Circle the greatest. Underline the smallest.",
+     "Write each order."
+    ],
+    "words": "Which one do I write first? Read the word.",
+    "best": [
+     {
+      "k": "pvchart",
+      "cols": [
+       "H",
+       "T",
+       "O"
+      ],
+      "digits": "412"
+     },
+     {
+      "k": "numberline",
+      "from": 400,
+      "to": 800,
+      "step": 100,
+      "labels": "all",
+      "marks": [
+       412,
+       718,
+       405
+      ]
+     },
+     {
+      "k": "base10",
+      "a": 412,
+      "op": "show"
+     }
+    ]
+   },
+   "g3": {
+    "say": "Work alone, then check how you feel.",
+    "ask": "Which number is first: smallest or greatest?",
+    "right": "405, 412, 718 · 718, 412, 405",
+    "mistake": "Writes 412 before 405: compares the ones, 2 and 5."
+   },
+   "steps": {
+    "goal": "We find: 412, 718 and 405 in order, 2 ways.",
+    "steps": [
+     "Line up the digits. Start at the left.",
+     "Compare the hundreds: 4, 7 and 4. 718 is the greatest.",
+     "412 and 405 have the same hundreds. Compare the tens: 1 and 0. 405 is the smallest.",
+     "Smallest first: 405, 412, 718.",
+     "So greatest first is 718, 412, 405."
+    ],
+    "why": "The numbers are the same. Only the order changes.",
+    "say": [
+     "Start at the left.",
+     "Same digits? Go to the next column."
+    ],
+    "answer": "Smallest first: 405, 412, 718. Greatest first: 718, 412, 405.",
+    "keep": [
+     {
+      "k": "pv",
+      "cols": "H T O",
+      "rows": [
+       "412",
+       "718",
+       "405"
+      ],
+      "hl": []
+     },
+     {
+      "k": "pv",
+      "cols": "H T O",
+      "rows": [
+       "412",
+       "718",
+       "405"
+      ],
+      "hl": [
+       "H"
+      ]
+     },
+     {
+      "k": "pv",
+      "cols": "H T O",
+      "rows": [
+       "412",
+       "405"
+      ],
+      "hl": [
+       "T"
+      ]
+     },
+     {
+      "k": "cards",
+      "items": [
+       "405",
+       "412",
+       "718"
+      ],
+      "w": 3
+     },
+     {
+      "k": "cards",
+      "items": [
+       "718",
+       "412",
+       "405"
+      ],
+      "w": 3
+     }
+    ],
+    "pic": {
+     "first": true,
+     "see": []
+    }
+   },
+   "line": "Orders the same numbers both ways.",
+   "materials": "place value counters, 1 H T O chart"
+  }
+ }
+}

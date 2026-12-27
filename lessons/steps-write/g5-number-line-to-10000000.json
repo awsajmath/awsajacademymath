@@ -48,20 +48,21 @@
   "answer": "Each interval is worth 100,000. The arrow points to 700,000."
  },
  "ido-2": {
-  "goal": "We find: what each interval is worth, and the number the arrow points to.",
+  "goal": "We find: where 6,000,000 is on the line.",
   "steps": [
-   "There are 5 intervals from 0 to 10,000,000.",
+   "Count the intervals from 0 to 10,000,000: 5.",
    "10,000,000 ÷ 5 = 2,000,000. Each interval is worth 2,000,000.",
-   "The arrow is 3 intervals after 0.",
-   "So each interval is worth 2,000,000. The arrow points to 6,000,000."
+   "Count on 3 intervals from 0: 3 × 2,000,000 = 6,000,000.",
+   "So draw the arrow at the 3rd mark after 0: 6,000,000."
   ],
-  "why": "3 × 2,000,000 = 6,000,000, so the arrow points to 6,000,000.",
+  "why": "3 × 2,000,000 = 6,000,000.",
   "say": [
    "Each interval is 2,000,000.",
    "Count on 3 intervals.",
-   "The arrow points to 6,000,000."
+   "Draw the arrow at 6,000,000."
   ],
-  "answer": "Each interval is worth 2,000,000. The arrow points to 6,000,000."
+  "answer": "Each interval is worth 2,000,000. The arrow is at the 3rd mark after 0.",
+  "keep": [{"k": "line", "lo": 0, "hi": 10000000, "step": 2000000, "lab": [0, 10000000], "jumps": [[0, 2000000, "1"], [2000000, 4000000, "2"], [4000000, 6000000, "3"], [6000000, 8000000, "4"], [8000000, 10000000, "5"]]}, [{"k": "line", "lo": 0, "hi": 10000000, "step": 2000000, "lab": [0, 10000000], "jumps": [[0, 2000000, "2,000,000"]]}, {"k": "eq", "rows": ["10,000,000 ÷ 5 = 2,000,000"], "size": 30}], {"k": "line", "lo": 0, "hi": 10000000, "step": 2000000, "lab": [0, 2000000, 4000000, 6000000, 10000000], "jumps": [[0, 2000000, "1"], [2000000, 4000000, "2"], [4000000, 6000000, "3"]]}, {"k": "line", "lo": 0, "hi": 10000000, "step": 2000000, "lab": [0, 2000000, 4000000, 6000000, 10000000], "pts": [[6000000, "6,000,000", "r"]]}]
  },
  "wedo-0": {
   "goal": "We find: the number the arrow points to.",
@@ -221,37 +222,39 @@
   "answer": "Each interval is worth 100,000. The arrow points to 300,000."
  },
  "youdo-2": {
-  "goal": "We find: what each interval is worth, and the number the arrow points to.",
+  "goal": "We decide: where 4,500,000 goes on the number line.",
   "steps": [
-   "There are 5 intervals from 0 to 10,000,000.",
-   "10,000,000 ÷ 5 = 2,000,000. Each interval is worth 2,000,000.",
-   "The arrow is 2 intervals after 0.",
-   "So each interval is worth 2,000,000. The arrow points to 4,000,000."
+   "There are 10 intervals from 0 to 10,000,000.",
+   "10,000,000 ÷ 10 = 1,000,000. Each interval is 1,000,000.",
+   "4,500,000 is between 4,000,000 and 5,000,000.",
+   "Half of 1,000,000 is 500,000. 4,000,000 + 500,000 = 4,500,000.",
+   "So draw the arrow halfway between 4,000,000 and 5,000,000."
   ],
-  "why": "2 × 2,000,000 = 4,000,000, so the arrow points to 4,000,000.",
+  "why": "4,500,000 is 500,000 more than 4,000,000 and 500,000 less than 5,000,000.",
   "say": [
-   "Each interval is 2,000,000.",
-   "Count on 2 intervals.",
-   "The arrow points to 4,000,000."
+   "4,500,000 is between 4,000,000 and 5,000,000.",
+   "It is halfway.",
+   "Draw the arrow there."
   ],
-  "answer": "Each interval is worth 2,000,000. The arrow points to 4,000,000."
+  "answer": "Draw the arrow halfway between 4,000,000 and 5,000,000."
  },
  "exit-0": {
-  "goal": "We find: what each interval is worth.",
+  "goal": "We find: the number at A, and where 1,200,000 is.",
   "steps": [
-   "The line starts at 0. It ends at 10,000,000.",
-   "Count the intervals: 5.",
-   "So each interval is worth 10,000,000 ÷ 5 = 2,000,000."
+   "Count the intervals from 0 to 4,000,000: 10.",
+   "4,000,000 ÷ 10 = 400,000. Each interval is worth 400,000.",
+   "A is 7 intervals after 0: 7 × 400,000 = 2,800,000.",
+   "1,200,000 is 3 intervals after 0: 3 × 400,000.",
+   "So A = 2,800,000. Draw the arrow at the 3rd mark after 0."
   ],
-  "why": "5 intervals of 2,000,000 make 10,000,000.",
+  "why": "Each interval is 400,000, so we count on in 400,000s.",
   "say": [
-   "5 intervals share 10,000,000.",
-   "10,000,000 ÷ 5 = 2,000,000.",
-   "Each interval is 2,000,000."
+   "Each interval is 400,000.",
+   "A is 7 intervals: 2,800,000.",
+   "1,200,000 is 3 intervals."
   ],
-  "answer": "Each interval is worth 10,000,000 ÷ 5 = 2,000,000.",
-  "note": "The Exit key is empty; the answer is worked out from the card picture and the guide.",
-  "keep": [{"k": "line", "lo": 0, "hi": 10000000, "step": 2000000, "lab": [0, 10000000]}, {"k": "line", "lo": 0, "hi": 10000000, "step": 2000000, "lab": [0, 10000000], "jumps": [[0, 2000000, "1"], [2000000, 4000000, "2"], [4000000, 6000000, "3"], [6000000, 8000000, "4"], [8000000, 10000000, "5"]]}, [{"k": "line", "lo": 0, "hi": 10000000, "step": 2000000, "lab": [0, 10000000], "jumps": [[0, 2000000, "2,000,000"]]}, {"k": "eq", "rows": ["10,000,000 ÷ 5 = 2,000,000"], "size": 30}]]
+  "answer": "A = 2,800,000. The arrow is at the 3rd mark after 0.",
+  "keep": [{"k": "line", "lo": 0, "hi": 4000000, "step": 400000, "lab": [0, 4000000], "jumps": [[0, 400000, "1"], [400000, 800000, "2"], [800000, 1200000, "3"], [1200000, 1600000, "4"], [1600000, 2000000, "5"], [2000000, 2400000, "6"], [2400000, 2800000, "7"], [2800000, 3200000, "8"], [3200000, 3600000, "9"], [3600000, 4000000, "10"]]}, [{"k": "line", "lo": 0, "hi": 4000000, "step": 400000, "lab": [0, 4000000], "jumps": [[0, 400000, "400,000"]]}, {"k": "eq", "rows": ["4,000,000 ÷ 10 = 400,000"], "size": 30}], [{"k": "line", "lo": 0, "hi": 4000000, "step": 400000, "lab": [0, 4000000], "jumps": [[0, 400000, "1"], [400000, 800000, "2"], [800000, 1200000, "3"], [1200000, 1600000, "4"], [1600000, 2000000, "5"], [2000000, 2400000, "6"], [2400000, 2800000, "7"]], "pts": [[2800000, "A", "r"]]}, {"k": "eq", "rows": ["7 × 400,000 = 2,800,000"], "size": 30}], [{"k": "line", "lo": 0, "hi": 4000000, "step": 400000, "lab": [0, 4000000], "jumps": [[0, 400000, "1"], [400000, 800000, "2"], [800000, 1200000, "3"]]}, {"k": "eq", "rows": ["3 × 400,000 = 1,200,000"], "size": 30}], {"k": "line", "lo": 0, "hi": 4000000, "step": 400000, "lab": [0, 4000000], "pts": [[1200000, "1,200,000", "r"], [2800000, "A = 2,800,000", "b"]]}]
  },
  "youdo-3": {
   "goal": "We find: the missing numbers.",
@@ -287,21 +290,20 @@
   "answer": "Each interval is worth 2,500,000. The arrow points to 7,500,000."
  },
  "youdo-5": {
-  "goal": "We decide: where 4,500,000 goes on the number line.",
+  "goal": "We find: what each interval is worth, and the number the arrow points to.",
   "steps": [
-   "There are 10 intervals from 0 to 10,000,000.",
-   "10,000,000 ÷ 10 = 1,000,000. Each interval is 1,000,000.",
-   "4,500,000 is between 4,000,000 and 5,000,000.",
-   "Half of 1,000,000 is 500,000. 4,000,000 + 500,000 = 4,500,000.",
-   "So draw the arrow halfway between 4,000,000 and 5,000,000."
+   "There are 5 intervals from 0 to 10,000,000.",
+   "10,000,000 ÷ 5 = 2,000,000. Each interval is worth 2,000,000.",
+   "The arrow is 2 intervals after 0.",
+   "So each interval is worth 2,000,000. The arrow points to 4,000,000."
   ],
-  "why": "4,500,000 is 500,000 more than 4,000,000 and 500,000 less than 5,000,000.",
+  "why": "2 × 2,000,000 = 4,000,000, so the arrow points to 4,000,000.",
   "say": [
-   "4,500,000 is between 4,000,000 and 5,000,000.",
-   "It is halfway.",
-   "Draw the arrow there."
+   "Each interval is 2,000,000.",
+   "Count on 2 intervals.",
+   "The arrow points to 4,000,000."
   ],
-  "answer": "Draw the arrow halfway between 4,000,000 and 5,000,000."
+  "answer": "Each interval is worth 2,000,000. The arrow points to 4,000,000."
  },
  "youdo-6": {
   "goal": "We find: about what number the arrow points to.",

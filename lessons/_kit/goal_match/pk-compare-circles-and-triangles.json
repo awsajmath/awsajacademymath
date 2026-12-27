@@ -1,0 +1,476 @@
+{
+ "id": "PK_Compare_circles_and_triangles",
+ "module": "pk_compare_circles_and_triangles",
+ "gap": "The goal is same or different. The Exit asked only: Is this a triangle? No I Do said same or different.",
+ "new": {
+  "ido-1": {
+   "item": "dict(wide=True, prompt=\"Same shape or different? Say how you know.\", svg=stack(apart(frame(shp(\"triangle\", 150, \"#ffd84a\"), pad=10, fill=\"#fff7d6\"), boxshapes([(\"circle\", \"#ffd84a\", 0), (\"triangle\", \"#2f6fd1\", 180)], s=130, gap=50)), __import__('svg')._svg(20, 48, ''), gap=4), work=\"\", a=\"The blue triangle is the same shape: 3 straight sides, 3 corners. The circle is different: it is round.\", notes=\"Hold up a paper triangle. SAY: 'This is my shape. It has 3 corners.' Point to the circle: 'Same color, but it is round. A different shape.' Point to the triangle that points down. Count: 1, 2, 3 corners. 'Same shape. It is only turned.'\")",
+   "g": {
+    "intro": "In this problem we compare 2 shapes with my shape.",
+    "teach": "Look at sides and corners, not color. 3 sides and 3 corners: the same. Round: different.",
+    "how": [
+     "Count the corners on my shape: 3.",
+     "Count the corners on each shape.",
+     "3 corners: the same shape.",
+     "Round, no corners: different."
+    ],
+    "say": "3 *corners*: / the [same] shape. | It is round: / a [different] shape.",
+    "tier": "Show only 2 paper shapes: 1 triangle, 1 circle. Same or different?",
+    "watch": "Saying the circle is the same because it is yellow too. Response: “Same color. Is it the same shape? Count the corners.”",
+    "concrete": [
+     "Hold a paper triangle.",
+     "Put it by each shape. Turn it.",
+     "Count the corners: 3 or 0?"
+    ],
+    "visual": [
+     "Put a dot on each corner.",
+     "3 dots: the same. No dots: different."
+    ],
+    "words": "Is it the same shape? How do you know?",
+    "best": [
+     {
+      "k": "shapes2d",
+      "shapes": [
+       "triangle",
+       "circle",
+       {
+        "name": "triangle",
+        "rotate": 180
+       }
+      ],
+      "show": [
+       "sides",
+       "vertices"
+      ]
+     },
+     {
+      "k": "geoboard",
+      "size": 5,
+      "shapes": [
+       [
+        [
+         0,
+         3
+        ],
+        [
+         4,
+         3
+        ],
+        [
+         2,
+         0
+        ]
+       ]
+      ],
+      "show": [
+       "sides"
+      ]
+     },
+     {
+      "k": "sorter",
+      "items": [
+       "circle",
+       "turned triangle"
+      ],
+      "groups": [
+       "same shape",
+       "different"
+      ],
+      "answers": [
+       1,
+       0
+      ]
+     }
+    ]
+   },
+   "g3": {
+    "say": "Look at my shape, then at each shape.",
+    "ask": "Same shape or different? How do you know?",
+    "right": "The blue triangle: same, 3 sides and 3 corners. The circle: different, round.",
+    "mistake": "Says the circle is the same: it is yellow too."
+   },
+   "steps": {
+    "goal": "We find: which shape is the same and which is different.",
+    "steps": [
+     "Look at my shape. It has 3 corners.",
+     "Look at the yellow circle. Any corners? No.",
+     "It is different. Now look at the blue shape.",
+     "So 3 corners: this is the same shape."
+    ],
+    "why": "Color and turning do not change a shape. Corners and sides tell us.",
+    "say": [
+     "3 sides, 3 corners: the same.",
+     "Round: different."
+    ],
+    "answer": "The triangle is the same shape. The circle is different: it is round.",
+    "keep": [
+     {
+      "k": "own",
+      "marks": [
+       [
+        "ring",
+        3,
+        8.0,
+        176,
+        176
+       ]
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "ring",
+        249.0,
+        11.0,
+        170.0,
+        170.0,
+        "b"
+       ]
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "ring",
+        249.0,
+        11.0,
+        170.0,
+        170.0,
+        "r"
+       ],
+       [
+        "t",
+        334.0,
+        220.0,
+        "different",
+        "r",
+        36
+       ],
+       [
+        "ring",
+        463.0,
+        11.0,
+        170.0,
+        170.0,
+        "b"
+       ]
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "ring",
+        249.0,
+        11.0,
+        170.0,
+        170.0,
+        "r"
+       ],
+       [
+        "t",
+        334.0,
+        220.0,
+        "different",
+        "r",
+        36
+       ],
+       [
+        "ring",
+        463.0,
+        11.0,
+        170.0,
+        170.0,
+        "g"
+       ],
+       [
+        "t",
+        548.0,
+        220.0,
+        "same",
+        "g",
+        36
+       ]
+      ]
+     }
+    ],
+    "pic": {
+     "first": true,
+     "see": []
+    }
+   },
+   "materials": "2 paper triangles, 1 paper circle",
+   "draw": [
+    [
+     "ring",
+     463.0,
+     11.0,
+     170.0,
+     170.0,
+     "g"
+    ],
+    [
+     "t",
+     548.0,
+     220.0,
+     "same",
+     "g",
+     36
+    ],
+    [
+     "ring",
+     249.0,
+     11.0,
+     170.0,
+     170.0,
+     "r"
+    ],
+    [
+     "t",
+     334.0,
+     220.0,
+     "different",
+     "r",
+     36
+    ]
+   ]
+  },
+  "exit-0": {
+   "item": "dict(wide=True, prompt=\"Same shape or different? Say why.\", svg=stack(apart(frame(shp(\"triangle\", 150, \"#8e5cc0\"), pad=10, fill=\"#fff7d6\"), boxshapes([(\"tri_right\", \"#7cc45a\", 90), (\"circle\", \"#8e5cc0\", 0)], s=130, gap=50)), __import__('svg')._svg(20, 48, ''), gap=4), work=\"\", a=\"The green triangle is the same shape: 3 straight sides, 3 corners. The circle is different: it is round.\")",
+   "g": {
+    "intro": "In this problem we compare 2 shapes with my shape.",
+    "teach": "Look at sides and corners, not color. 3 sides and 3 corners: the same. Round: different.",
+    "how": [
+     "Count the corners on my shape: 3.",
+     "Count the corners on each shape.",
+     "3 corners: the same shape.",
+     "Round, no corners: different."
+    ],
+    "say": "3 *corners*: / the [same] shape. | It is round: / a [different] shape.",
+    "tier": "Show only 2 paper shapes: 1 triangle, 1 circle. Same or different?",
+    "watch": "Saying the circle is the same because it is purple too. Response: “Same color. Is it the same shape? Count the corners.”",
+    "concrete": [
+     "Hold a paper triangle.",
+     "Put it by each shape. Turn it.",
+     "Count the corners: 3 or 0?"
+    ],
+    "visual": [
+     "Put a dot on each corner.",
+     "3 dots: the same. No dots: different."
+    ],
+    "words": "Is it the same shape? How do you know?",
+    "best": [
+     {
+      "k": "shapes2d",
+      "shapes": [
+       "triangle",
+       {
+        "name": "right triangle",
+        "rotate": 90
+       },
+       "circle"
+      ],
+      "show": [
+       "sides",
+       "vertices"
+      ]
+     },
+     {
+      "k": "geoboard",
+      "size": 5,
+      "shapes": [
+       [
+        [
+         0,
+         3
+        ],
+        [
+         3,
+         3
+        ],
+        [
+         0,
+         0
+        ]
+       ]
+      ],
+      "show": [
+       "sides"
+      ]
+     },
+     {
+      "k": "sorter",
+      "items": [
+       "turned triangle",
+       "circle"
+      ],
+      "groups": [
+       "same shape",
+       "different"
+      ],
+      "answers": [
+       0,
+       1
+      ]
+     }
+    ]
+   },
+   "g3": {
+    "say": "Look at my shape, then at each shape.",
+    "ask": "Same shape or different? How do you know?",
+    "right": "The green triangle: same, 3 sides and 3 corners. The circle: different, round.",
+    "mistake": "Says the circle is the same: it is purple too."
+   },
+   "steps": {
+    "goal": "We find: which shape is the same and which is different.",
+    "steps": [
+     "Look at my shape. It has 3 corners.",
+     "Look at the purple circle. Any corners? No.",
+     "It is different. Now look at the green shape.",
+     "So 3 corners: this is the same shape."
+    ],
+    "why": "Color and turning do not change a shape. Corners and sides tell us.",
+    "say": [
+     "3 sides, 3 corners: the same.",
+     "Round: different."
+    ],
+    "answer": "The triangle is the same shape. The circle is different: it is round.",
+    "keep": [
+     {
+      "k": "own",
+      "marks": [
+       [
+        "ring",
+        3,
+        8.0,
+        176,
+        176
+       ]
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "ring",
+        463.0,
+        11.0,
+        170.0,
+        170.0,
+        "b"
+       ]
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "ring",
+        463.0,
+        11.0,
+        170.0,
+        170.0,
+        "r"
+       ],
+       [
+        "t",
+        548.0,
+        220.0,
+        "different",
+        "r",
+        36
+       ],
+       [
+        "ring",
+        249.0,
+        11.0,
+        170.0,
+        170.0,
+        "b"
+       ]
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "ring",
+        463.0,
+        11.0,
+        170.0,
+        170.0,
+        "r"
+       ],
+       [
+        "t",
+        548.0,
+        220.0,
+        "different",
+        "r",
+        36
+       ],
+       [
+        "ring",
+        249.0,
+        11.0,
+        170.0,
+        170.0,
+        "g"
+       ],
+       [
+        "t",
+        334.0,
+        220.0,
+        "same",
+        "g",
+        36
+       ]
+      ]
+     }
+    ],
+    "pic": {
+     "first": true,
+     "see": []
+    }
+   },
+   "materials": "2 paper triangles, 1 paper circle",
+   "draw": [
+    [
+     "ring",
+     249.0,
+     11.0,
+     170.0,
+     170.0,
+     "g"
+    ],
+    [
+     "t",
+     334.0,
+     220.0,
+     "same",
+     "g",
+     36
+    ],
+    [
+     "ring",
+     463.0,
+     11.0,
+     170.0,
+     170.0,
+     "r"
+    ],
+    [
+     "t",
+     548.0,
+     220.0,
+     "different",
+     "r",
+     36
+    ]
+   ],
+   "line": "Says same and different, and why: corners or round."
+  }
+ }
+}

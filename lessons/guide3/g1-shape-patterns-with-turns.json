@@ -75,11 +75,11 @@
   },
   {
    "n": 9,
-   "say": "A quarter turn one way is a three-quarter turn the other way.",
-   "ask": "Do Khadija and Mo end in the same place?",
+   "say": "Look at how the house turns each time.",
+   "ask": "Does the house turn clockwise or counterclockwise?",
    "look_for": {
-    "right": "c) both",
-    "mistake": "Circles only Khadija."
+    "right": "quarter; counterclockwise",
+    "mistake": "Circles clockwise: does not check the way it turns."
    }
   },
   {
@@ -228,11 +228,11 @@
   },
   {
    "n": 26,
-   "say": "Look at how the house turns each time.",
-   "ask": "Does the house turn clockwise or counterclockwise?",
+   "say": "A quarter turn one way is a three-quarter turn the other way.",
+   "ask": "Do Khadija and Mo end in the same place?",
    "look_for": {
-    "right": "quarter; counterclockwise",
-    "mistake": "Circles clockwise: does not check the way it turns."
+    "right": "c) both",
+    "mistake": "Circles only Khadija."
    }
   },
   {

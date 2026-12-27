@@ -1,0 +1,90 @@
+{
+ "id": "G5_Consolidation_of_arithmetic",
+ "module": "g5_consolidation_of_arithmetic",
+ "gap": "The You Do asks for division and for adding fractions. No I Do shows them, and adding fractions is not a skill of this lesson.",
+ "swap": [
+  [
+   "youdo-4",
+   "youdo-12"
+  ]
+ ],
+ "new": {
+  "ido-1": {
+   "like": "youdo-3",
+   "item": "dict(cq(\"Find the value of 972 ÷ 4.\", \"972 ÷ 4 =\", \"243\", notes=\"Divide from the left: 9 ÷ 4 = 2 r 1. 17 ÷ 4 = 4 r 1. 12 ÷ 4 = 3. Estimate: 1,000 ÷ 4 = 250.\"), work=AN(fr(\"972 ÷ 4 = {B}\"), \"243\"))",
+   "g": {
+    "intro": "In this problem we divide by a 1-digit number.",
+    "teach": "Divide each place from the left. Exchange what is left into the next place. Estimate 1,000 ÷ 4 = 250: 243 is close.",
+    "how": [
+     "Hundreds: 9 ÷ 4 = 2 r 1.",
+     "Exchange: 1 hundred and 7 tens is 17 tens. 17 ÷ 4 = 4 r 1.",
+     "Exchange: 1 ten and 2 ones is 12 ones. 12 ÷ 4 = 3.",
+     "972 ÷ 4 = 243."
+    ],
+    "say": "I divide from the *left*. / What is left, I *exchange*. | 972 ÷ 4 = [243]. / My estimate is 250.",
+    "tier": "Smaller: 52 ÷ 4 first (1 exchange). Then 972 ÷ 4.",
+    "watch": "Forgetting the 1 hundred that is left (7 ÷ 4 = 1). Response: “Where did the 1 hundred go?”",
+    "concrete": [
+     "Make 972 with place value counters. Share into 4 groups.",
+     "1 hundred is left: exchange it for 10 tens. Now 17 tens.",
+     "1 ten is left: exchange it for 10 ones. Now 12 ones."
+    ],
+    "visual": [
+     "Write 972 under the division bar and 4 in front.",
+     "Write each answer above its place.",
+     "Write what is left small, before the next digit."
+    ],
+    "words": "How many are left? Exchange them into the next place.",
+    "best": [
+     {
+      "k": "column",
+      "op": "÷",
+      "a": 972,
+      "b": 4
+     },
+     {
+      "k": "barmodel",
+      "mode": "share",
+      "total": 972,
+      "groups": 4,
+      "each": "?",
+      "answer": 243
+     },
+     {
+      "k": "pvchart",
+      "digits": "972",
+      "cols": [
+       "H",
+       "T",
+       "O"
+      ]
+     }
+    ]
+   },
+   "g3": {
+    "say": "I start at the left. What is left goes to the next place.",
+    "ask": "What do I do with the 1 hundred that is left?",
+    "right": "243",
+    "mistake": "Writes 218: forgets the 1 hundred that is left, so divides 7 tens by 4, not 17 tens."
+   },
+   "steps": {
+    "goal": "We find: 972 ÷ 4.",
+    "steps": [
+     "Write 972 under the division bar and 4 in front.",
+     "Hundreds: 9 ÷ 4 = 2 r 1. Write 2 above. Exchange: 1 small before the next digit.",
+     "Tens: 17 ÷ 4 = 4 r 1. Write 4 above. Exchange: 1 small before the next digit.",
+     "Ones: 12 ÷ 4 = 3. Write 3 above.",
+     "So 972 ÷ 4 = 243."
+    ],
+    "why": "We divide each place from the left. What is left is exchanged into the next place. Check: 243 × 4 = 972.",
+    "say": [
+     "Divide from the left.",
+     "Write what is left small.",
+     "972 ÷ 4 = 243."
+    ],
+    "answer": "972 ÷ 4 = 243."
+   },
+   "materials": "place value counters, 1 place value chart"
+  }
+ }
+}

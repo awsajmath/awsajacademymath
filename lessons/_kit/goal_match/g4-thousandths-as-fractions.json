@@ -1,0 +1,145 @@
+{
+ "id": "G4_Thousandths_as_fractions",
+ "module": "g4_thousandths_as_fractions",
+ "gap": "The Exit only broke apart a given fraction. It did not ask students to read a grid and write the fraction.",
+ "new": {
+  "exit-0": {
+   "item": "dict(wide=True, prompt=\"Write the fraction. Then break it apart.\", svg=K(326), work=AN(big(f\"{SFB} = {PART}\"), \"326\", \"1000\", \"3\", \"2\", \"6\"), a=\"326/1000 = 3/10 + 2/100 + 6/1000\")",
+   "g": {
+    "intro": "In this problem we read the grid. Then we break the fraction apart.",
+    "teach": "3 columns, 2 boxes and 6 thin parts: 300 + 20 + 6 = 326 thousandths.",
+    "how": [
+     "Count columns: 3 columns are 300.",
+     "Count boxes: 2 boxes are 20.",
+     "Count thin parts: 6. It is 326 thousandths.",
+     "3 tenths + 2 hundredths + 6 thousandths."
+    ],
+    "say": "300 + 20 + 6 = [326]. | 326 thousandths = / [3] *tenths* / + [2] hundredths / + [6] thousandths.",
+    "tier": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+    "watch": "Writing 326 over 100. Note it; reteach “1,000 thin parts in the whole”.",
+    "concrete": [
+     "Build it with place value counters: 3 tenths, 2 hundredths, 6 thousandths.",
+     "1 tenth = 100 thousandths. 1 hundredth = 10 thousandths."
+    ],
+    "visual": [
+     "Point to the 3 full columns, 2 boxes and 6 thin parts.",
+     "Write 3, 2, 6 in a chart: tenths, hundredths, thousandths."
+    ],
+    "words": "What is 1 column worth? 1 box? 1 thin part?",
+    "best": [
+     {
+      "k": "thousandgrid",
+      "shaded": 326
+     },
+     {
+      "k": "pvchart",
+      "cols": [
+       "O",
+       "t",
+       "h",
+       "th"
+      ],
+      "digits": "0.326"
+     },
+     {
+      "k": "numberline",
+      "from": "0.32",
+      "to": "0.33",
+      "step": 0.001,
+      "decimals": 3,
+      "labels": "ends",
+      "marks": [
+       "0.326"
+      ]
+     }
+    ]
+   },
+   "g3": {
+    "say": "Work alone and show me what you learned today.",
+    "ask": "What fraction is shaded? What are its parts?",
+    "right": "326/1000 = 3/10 + 2/100 + 6/1000",
+    "mistake": "Writes 326/100: counts the boxes, not the thin parts."
+   },
+   "steps": {
+    "goal": "We find: the shaded fraction and its parts.",
+    "steps": [
+     "The whole has 1,000 thin parts. 3 full columns are 300 parts.",
+     "2 full boxes are 20 parts.",
+     "There are 6 more thin parts: 300 + 20 + 6 = 326. The fraction is 326/1000.",
+     "So 326/1000 = 3/10 + 2/100 + 6/1000."
+    ],
+    "why": "1 column is 1 tenth, 1 box is 1 hundredth and 1 thin part is 1 thousandth.",
+    "say": [
+     "3 columns: 3 tenths.",
+     "2 boxes: 2 hundredths.",
+     "6 thin parts: 6 thousandths."
+    ],
+    "answer": "326/1000 = 3/10 + 2/100 + 6/1000.",
+    "boxes": [
+     "326",
+     "1000",
+     "3",
+     "2",
+     "6"
+    ],
+    "keep": [
+     [
+      {
+       "k": "own",
+       "marks": []
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "3 columns = 300"
+       ]
+      }
+     ],
+     [
+      {
+       "k": "own",
+       "marks": []
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "2 boxes = 20"
+       ]
+      }
+     ],
+     [
+      {
+       "k": "own",
+       "marks": []
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "300 + 20 + 6 = 326"
+       ]
+      }
+     ],
+     [
+      {
+       "k": "own",
+       "marks": []
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "326/1000 = 3/10 + 2/100 + 6/1000"
+       ],
+       "size": 28
+      }
+     ]
+    ],
+    "pic": {
+     "first": true,
+     "see": []
+    }
+   },
+   "line": "Reads the grid and breaks it apart: 326/1000 = 3/10 + 2/100 + 6/1000.",
+   "materials": "place value counters: 3 tenths, 2 hundredths, 6 thousandths"
+  }
+ }
+}

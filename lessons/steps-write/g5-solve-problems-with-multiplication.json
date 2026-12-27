@@ -459,43 +459,22 @@
   "fill": ["800", "4", "4", "800"]
  },
  "ido-1": {
-  "goal": "We find: 63 × 99.",
+  "goal": "We find: the total cost of 99 helmets.",
   "steps": [
-   "63 × 100 = 6,300.",
-   "99 is 1 less than 100.",
-   "Take away 1 group of 63.",
-   "So 6,300 − 63 = 6,237. 63 × 99 = 6,237."
+   "99 helmets at QR 63 each: 63 × 99. 99 is 1 less than 100.",
+   "100 helmets cost 63 × 100 = QR 6,300.",
+   "That is 1 helmet too many. Take away 63. Circle b).",
+   "So 6,300 − 63 = 6,237. The total cost is QR 6,237."
   ],
-  "why": "99 groups of 63 is 1 group less than 100 groups of 63.",
+  "why": "99 groups of 63 is 1 group of 63 less than 100 groups.",
   "say": [
-   "100 groups of 63.",
-   "Take away 1 group of 63.",
-   "Now there are 99 groups."
+   "Think of 100 helmets.",
+   "Take away 1 helmet: QR 63.",
+   "The total is QR 6,237."
   ],
-  "answer": "63 × 100 = 6,300 and 6,300 − 63 = 6,237, so 63 × 99 = 6,237.",
-  "pic": {
-   "fp": "1d5imi4",
-   "make": [
-    ["Make 63 with counters: 6 tens and 3 ones.", {"k": "pv", "cols": "Th H T O", "cnt": [{"T": 6, "O": 3}]}],
-    ["Make 100 groups of 63. Each digit moves 2 places left. 63 × 100 = ?", {"k": "pv", "cols": "Th H T O", "rows": ["63", ""], "hl": ["Th", "H"]}],
-    ["63 × 100 = 6,300. That is 100 groups of 63. We want only 99 groups. How many groups too many?", {"k": "pv", "cols": "Th H T O", "rows": ["63", "6,300"], "move": [0, 1]}],
-    ["1 group too many. Take 1 group of 63 away from 6,300.", {"k": "col", "op": "−", "rows": ["6,300", "63"], "ans": "?"}]
-   ],
-   "see": [
-    ["Look at the bar. The whole bar is 63 × 100: 100 groups of 63.", {"k": "own", "marks": [["ring", 205, 5, 150, 38]]}],
-    ["The blue part is 63 × 99. What is the red part?", {"k": "own", "marks": [["ring", 434, 56, 72, 102]]}],
-    ["The red part is 1 group of 63. Now the whole bar: 63 × 100 = ?", {"k": "own", "marks": [["fill", 150, 6, 260, 34, "w"], ["t", 280, 24, "63 × 100 = ?", "r", 26], ["ring", 434, 180, 72, 34]], "crop": [0, 0, 530, 218]}],
-    ["63 × 100 = 6,300. The blue part is the whole bar without 1 group of 63.", {"k": "own", "marks": [["fill", 150, 6, 260, 34, "w"], ["t", 280, 24, "63 × 100 = 6,300", "b", 26], ["t", 250, 108, "?", "r", 40]], "crop": [0, 0, 530, 218]}],
-    ["So take 63 away from 6,300. Write 63 × 99.", [{"k": "own", "marks": [["fill", 150, 6, 260, 34, "w"], ["t", 280, 24, "63 × 100 = 6,300", "b", 26], ["t", 250, 108, "?", "r", 40]], "crop": [0, 0, 530, 218], "h": 170}, {"k": "col", "op": "−", "rows": ["6,300", "63"], "ans": "?"}]]
-   ],
-   "w": [
-    3,
-    3,
-    3,
-    4
-   ]
-  },
-  "fill": ["6,237", "6,237"]
+  "answer": "b) 63 × 100 − 63. The total cost is QR 6,237.",
+  "pic": {"make": [["Show QR 63 with counters: 6 tens and 3 ones.", {"k": "pv", "cols": "Th H T O", "cnt": [{"T": 6, "O": 3}]}]], "see": [["The whole bar is 100 helmets. The red part is 1 helmet.", {"k": "bar", "rows": [{"parts": [[88, "99 helmets"], [12, "1", "r"]], "top": "100 helmets"}]}]]},
+  "keep": [{"k": "bar", "rows": [{"parts": [[88, "99 helmets"], [12, "1", "r"]], "top": "100 helmets"}]}, [{"k": "bar", "rows": [{"parts": [[88, "99 helmets"], [12, "1", "r"]], "top": "100 helmets: 6,300"}]}, {"k": "eq", "rows": ["63 × 100 = 6,300"], "size": 34}], [{"k": "bar", "rows": [{"parts": [[88, "99 helmets: ?"], [12, "63", "r"]], "top": "100 helmets: 6,300"}]}, {"k": "cards", "items": ["a) 63 × 100 − 99", "b) 63 × 100 − 63"], "w": 1, "now": [1]}], [{"k": "bar", "rows": [{"parts": [[88, "99 helmets: 6,237"], [12, "63", "r"]], "top": "100 helmets: 6,300"}]}, {"k": "gk", "p": [["eq", "6,300 − 63 = {b:6,237}", 34]]}]]
  },
  "youdo-0": {
   "goal": "We find: 514 × 21.",
@@ -533,23 +512,21 @@
   "fill": ["10,794"]
  },
  "exit-0": {
-  "boxes": ["5,300", "5,300", "5,247"],
-  "goal": "We find: 53 × 99.",
+  "goal": "We find: how many dates are in 99 boxes.",
   "steps": [
-   "99 is 1 less than 100. So think of 53 × 100 first.",
-   "53 × 100 = 5,300.",
-   "That is 1 group of 53 too many. Take away 53.",
-   "Take away 50, then take away 3 more.",
-   "So 53 × 99 = 5,300 − 53 = 5,247."
+   "99 boxes of 57 dates: 57 × 99. 99 is 1 less than 100.",
+   "100 boxes have 57 × 100 = 5,700 dates.",
+   "That is 1 box too many. Take away 57. Circle c).",
+   "So 5,700 − 57 = 5,643. There are 5,643 dates."
   ],
-  "why": "99 groups of 53 is 100 groups of 53 take away 1 group.",
+  "why": "99 groups of 57 is 1 group of 57 less than 100 groups.",
   "say": [
-   "53 × 100 = 5,300.",
-   "Take away 1 group of 53.",
-   "53 × 99 = 5,247."
+   "Think of 100 boxes.",
+   "Take away 1 box: 57.",
+   "There are 5,643 dates."
   ],
-  "answer": "53 × 100 = 5,300. 5,300 − 53 = 5,247.",
-  "keep": [{"k": "own"}, [{"k": "own", "marks": [["ring", 56, 6, 448, 50]], "h": 230}, {"k": "eq", "rows": ["53 × 100 = 5,300"], "size": 36}], [{"k": "own", "marks": [["ring", 436, 58, 68, 152]], "h": 230}, {"k": "eq", "rows": ["5,300 − 53 = ?"], "size": 36}], {"k": "line", "lo": 5240, "hi": 5300, "step": 10, "lab": [5250, 5300], "pts": [[5247, "?", "o"]], "jumps": [[5300, 5250, "− 50"], [5250, 5247, "− 3"]]}, [{"k": "own", "h": 230}, {"k": "gk", "p": [["eq", "53 × 99 = 5,300 − 53 = {b:5,247}", 34]]}]]
+  "answer": "c) 57 × 100 − 57. There are 5,643 dates.",
+  "keep": [{"k": "bar", "rows": [{"parts": [[88, "99 boxes"], [12, "1", "r"]], "top": "100 boxes"}]}, [{"k": "bar", "rows": [{"parts": [[88, "99 boxes"], [12, "1", "r"]], "top": "100 boxes: 5,700"}]}, {"k": "eq", "rows": ["57 × 100 = 5,700"], "size": 34}], [{"k": "bar", "rows": [{"parts": [[88, "99 boxes: ?"], [12, "57", "r"]], "top": "100 boxes: 5,700"}]}, {"k": "cards", "items": ["a) 57 × 100 + 57", "b) 57 × 100 − 99", "c) 57 × 100 − 57"], "w": 1, "now": [2]}], [{"k": "bar", "rows": [{"parts": [[88, "99 boxes: 5,643"], [12, "57", "r"]], "top": "100 boxes: 5,700"}]}, {"k": "gk", "p": [["eq", "5,700 − 57 = {b:5,643}", 34]]}]]
  },
  "youdo-8": {
   "asks": {"n": 4, "1": "72 × 100 is too much. How much do we take away?"},

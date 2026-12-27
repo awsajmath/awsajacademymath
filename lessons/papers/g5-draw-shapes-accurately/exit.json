@@ -44,23 +44,24 @@
   {
    "id": "G5_Draw_shapes_accurately-exit-2",
    "n": 2,
-   "prompt": "Which tool do you use to draw a 45° angle? Circle.",
+   "prompt": "Draw a rectangle 7 squares long and 3 squares wide. Use a ruler.",
    "kind": "text",
-   "answer_line": "a) a ruler b) a protractor c) squared paper",
-   "read_aloud": "Say: \"Which tool do you use to draw a 45° angle? Circle.\"",
+   "answer_line": "",
+   "read_aloud": "Say: \"Draw a rectangle 7 squares long and 3 squares wide. Use a ruler.\" Point to the picture.",
    "ccss": "4.G.A.1, 4.MD.C.6",
    "source_lesson": {
     "title": "Draw shapes accurately",
     "url": "lessons/g5-draw-shapes-accurately/",
     "problem": "Exit 2"
    },
-   "answer": "b) a protractor",
-   "answer_full": "b) a protractor",
-   "work": "<p class=\"choices\"><span class=\"ch\">a) a ruler</span><span class=\"ch\">b) a protractor</span><span class=\"ch\">c) squared paper</span></p>",
+   "answer": "A 7 by 3 rectangle on the squares; all corners are right angles.",
+   "answer_full": "A 7 by 3 rectangle on the squares; all corners are right angles.",
+   "svg": "<svg data-write=\"1\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 336 192\" width=\"336\" height=\"192\"><line x1=\"6\" y1=\"6\" x2=\"6\" y2=\"186\" stroke=\"#9fb4c8\" stroke-width=\"1.5\"/><line x1=\"42\" y1=\"6\" x2=\"42\" y2=\"186\" stroke=\"#9fb4c8\" stroke-width=\"1.5\"/><line x1=\"78\" y1=\"6\" x2=\"78\" y2=\"186\" stroke=\"#9fb4c8\" stroke-width=\"1.5\"/><line x1=\"114\" y1=\"6\" x2=\"114\" y2=\"186\" stroke=\"#9fb4c8\" stroke-width=\"1.5\"/><line x1=\"150\" y1=\"6\" x2=\"150\" y2=\"186\" stroke=\"#9fb4c8\" stroke-width=\"1.5\"/><line x1=\"186\" y1=\"6\" x2=\"186\" y2=\"186\" stroke=\"#9fb4c8\" stroke-width=\"1.5\"/><line x1=\"222\" y1=\"6\" x2=\"222\" y2=\"186\" stroke=\"#9fb4c8\" stroke-width=\"1.5\"/><line x1=\"258\" y1=\"6\" x2=\"258\" y2=\"186\" stroke=\"#9fb4c8\" stroke-width=\"1.5\"/><line x1=\"294\" y1=\"6\" x2=\"294\" y2=\"186\" stroke=\"#9fb4c8\" stroke-width=\"1.5\"/><line x1=\"330\" y1=\"6\" x2=\"330\" y2=\"186\" stroke=\"#9fb4c8\" stroke-width=\"1.5\"/><line x1=\"6\" y1=\"6\" x2=\"330\" y2=\"6\" stroke=\"#9fb4c8\" stroke-width=\"1.5\"/><line x1=\"6\" y1=\"42\" x2=\"330\" y2=\"42\" stroke=\"#9fb4c8\" stroke-width=\"1.5\"/><line x1=\"6\" y1=\"78\" x2=\"330\" y2=\"78\" stroke=\"#9fb4c8\" stroke-width=\"1.5\"/><line x1=\"6\" y1=\"114\" x2=\"330\" y2=\"114\" stroke=\"#9fb4c8\" stroke-width=\"1.5\"/><line x1=\"6\" y1=\"150\" x2=\"330\" y2=\"150\" stroke=\"#9fb4c8\" stroke-width=\"1.5\"/><line x1=\"6\" y1=\"186\" x2=\"330\" y2=\"186\" stroke=\"#9fb4c8\" stroke-width=\"1.5\"/></svg>",
+   "inline_answer": true,
    "teacher": {
-    "introduce": "In this problem we choose a tool.",
-    "ell": "Read the question aloud.",
-    "tier2": "Read aloud."
+    "introduce": "In this problem we draw a rectangle on squared paper.",
+    "ell": "Students say: “I count [7] squares across. / I count [3] squares down. | All 4 corners / are *right angles*.”",
+    "tier2": "Smaller: draw a 2 by 1 rectangle first."
    }
   }
  ]

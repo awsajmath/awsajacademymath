@@ -67,23 +67,22 @@
   "answer": "37 × 4 = 148."
  },
  "exit-0": {
-  "goal": "We find: 1,234 × 21.",
+  "goal": "We find: 1,243 × 23.",
   "steps": [
-   "Write 1,234 with 21 under it. Line up the ones.",
-   "Ones row: 1,234 × 1 = 1,234.",
-   "Tens row: write 0 first. 1,234 × 20 = 24,680.",
-   "Add the 2 rows: 1,234 + 24,680.",
-   "So 1,234 + 24,680 = 25,914. 1,234 × 21 = 25,914."
+   "Write 1,243 with 23 under it. Line up the ones.",
+   "Ones row: 1,243 × 3 = 3,729. 4 tens × 3 = 12 tens: exchange.",
+   "Tens row: write 0 first. 1,243 × 20 = 24,860.",
+   "Add the 2 rows: 3,729 + 24,860.",
+   "So 1,243 × 23 = 28,589."
   ],
-  "why": "21 is 20 and 1. 1,234 × 21 is 1,234 × 1 plus 1,234 × 20.",
+  "why": "23 is 20 and 3. 1,243 × 23 is 1,243 × 3 plus 1,243 × 20.",
   "say": [
    "Ones row first.",
    "Then a 0 and the tens.",
    "Add the 2 rows."
   ],
-  "answer": "1,234 + 24,680 = 25,914. 1,234 × 21 = 25,914.",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
-  "keep": [{"k": "col", "op": "×", "rows": ["1,234", "21"], "heads": true, "ans": ""}, {"k": "col", "op": "×", "rows": ["1,234", "21"], "heads": true, "more": ["1,234"], "ans": ""}, {"k": "col", "op": "×", "rows": ["1,234", "21"], "heads": true, "more": ["1,234", "24,680"], "ans": ""}, {"k": "col", "op": "×", "rows": ["1,234", "21"], "heads": true, "more": ["1,234", "24,680"], "ans": "?????"}, {"k": "col", "op": "×", "rows": ["1,234", "21"], "heads": true, "more": ["1,234", "24,680"], "ans": "25,914"}]
+  "answer": "3,729 + 24,860 = 28,589. 1,243 × 23 = 28,589.",
+  "keep": [{"k": "col", "op": "×", "rows": ["1,243", "23"], "heads": true, "ans": ""}, {"k": "col", "op": "×", "rows": ["1,243", "23"], "heads": true, "more": ["3,729"], "ans": ""}, {"k": "col", "op": "×", "rows": ["1,243", "23"], "heads": true, "more": ["3,729", "24,860"], "ans": ""}, {"k": "col", "op": "×", "rows": ["1,243", "23"], "heads": true, "more": ["3,729", "24,860"], "ans": "?????"}, {"k": "col", "op": "×", "rows": ["1,243", "23"], "heads": true, "more": ["3,729", "24,860"], "ans": "28,589"}]
  },
  "ido-0": {
   "goal": "We find: 2,342 × 21.",

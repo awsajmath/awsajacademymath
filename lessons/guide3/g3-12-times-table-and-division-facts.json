@@ -166,10 +166,10 @@
   {
    "n": 19,
    "say": "Do the exit ticket on your own.",
-   "ask": "What is 110 + 22?",
+   "ask": "How many 12s are in 60?",
    "look_for": {
-    "right": "1: 35, 3, 120, 10 · 2: 110 + 22 = 132",
-    "mistake": "Writes 112 for 11 × 12: adds only 2."
+    "right": "1: 120, 5 · 2: 110 + 22 = 132",
+    "mistake": "Writes 48 for 60 ÷ 12: subtracts 12."
    }
   },
   {

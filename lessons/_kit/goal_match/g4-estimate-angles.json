@@ -1,0 +1,328 @@
+{
+ "id": "G4_Estimate_angles",
+ "module": "g4_estimate_angles",
+ "gap": "The Exit choices were 40°, 90° and 140°, so knowing obtuse was enough. We Do 4 used a reflex angle that no I Do shows.",
+ "new": {
+  "exit-0": {
+   "item": "dict(wide=True, prompt=\"Estimate the angle.\", svg=angle(60, R=180), work=AN(ABOUT, \"60\"), a=\"60 (accept 50 to 70)\")",
+   "g": {
+    "intro": "In this problem we write our own estimate.",
+    "teach": "The angle is less than a right angle, 90°. It is more than half a right angle, 45°. It is about 60°.",
+    "how": [
+     "Put a paper corner on it. It is less than 90°.",
+     "Fold the corner in half: 45°. The angle is a bit more.",
+     "Write about 60°. Accept 50 to 70."
+    ],
+    "say": "It is *less* than 90°. / It is *more* than 45°. | It is about [60]°.",
+    "tier": "Say only: is it more or less than half a right angle?",
+    "watch": "Writing 120. Response: “Is it bigger or smaller than the paper corner?”",
+    "concrete": [
+     "Put a paper corner on the angle: 90° is too big.",
+     "Fold the corner in half: 45° is a bit too small.",
+     "Estimate between 45 and 90."
+    ],
+    "visual": [
+     "Draw the 90° line and the 45° line on the angle.",
+     "The arm is between them, closer to 45°."
+    ],
+    "words": "Is it closer to 45° or to 90°?",
+    "best": [
+     {
+      "k": "angle",
+      "deg": 60,
+      "hideDeg": true
+     },
+     {
+      "k": "numberline",
+      "from": 0,
+      "to": 180,
+      "step": 45,
+      "labels": "all",
+      "marks": [
+       {
+        "at": 60,
+        "show": "?",
+        "answer": 60
+       }
+      ]
+     },
+     {
+      "k": "turns",
+      "job": "sweep",
+      "deg": 60,
+      "by": 15
+     }
+    ]
+   },
+   "g3": {
+    "say": "Work alone and show me what you learned today.",
+    "ask": "Is it more or less than 45°? More or less than 90°?",
+    "right": "About 60° (accept 50 to 70).",
+    "mistake": "Writes 120: does not see that the angle is less than 90°."
+   },
+   "steps": {
+    "goal": "We find: about how big the angle is.",
+    "steps": [
+     "Compare it with a right angle, 90°. It is smaller.",
+     "Compare it with half a right angle, 45°. It is a bit bigger.",
+     "It is between 45° and 90°, closer to 45°.",
+     "So the angle is about 60°."
+    ],
+    "why": "We compare the angle with 45° and 90°, angles we know.",
+    "say": [
+     "It is less than 90°.",
+     "It is more than 45°.",
+     "It is about 60°."
+    ],
+    "answer": "About 60° (50° to 70° is fine).",
+    "keep": [
+     {
+      "k": "own",
+      "marks": [
+       [
+        "line",
+        22,
+        177.9,
+        22,
+        12,
+        "g"
+       ],
+       [
+        "t",
+        56,
+        34,
+        "90°",
+        "g",
+        28
+       ]
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "line",
+        22,
+        177.9,
+        149.3,
+        50.6,
+        "o"
+       ],
+       [
+        "t",
+        178,
+        60,
+        "45°",
+        "o",
+        28
+       ]
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "line",
+        22,
+        177.9,
+        22,
+        12,
+        "g"
+       ],
+       [
+        "line",
+        22,
+        177.9,
+        149.3,
+        50.6,
+        "o"
+       ]
+      ]
+     },
+     [
+      {
+       "k": "own",
+       "marks": [],
+       "h": 230
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "about 60°"
+       ]
+      }
+     ]
+    ],
+    "pic": {
+     "first": true,
+     "see": []
+    },
+    "boxes": [
+     "60"
+    ]
+   },
+   "line": "Compares with 45° and 90°: about 60° (50 to 70).",
+   "materials": "1 paper corner to fold in half"
+  },
+  "wedo-3": {
+   "item": "dict(prompt=\"Circle the best estimate.\", svg=angle(140, R=150), work=mc([\"100°\", \"140°\", \"175°\"]), a=\"b) 140°\")",
+   "g": {
+    "intro": "In this problem all 3 choices are obtuse. We find the closest one.",
+    "teach": "90 + 45 = 135. The angle is a bit more than 135°, so 140° is the best estimate.",
+    "how": [
+     "Put a paper corner on it. It is bigger than 90°.",
+     "Add half a corner: 135°. The angle is very close.",
+     "Circle b) 140°."
+    ],
+    "say": "90 + 45 = *135*. / It is a bit more. | It is about [140]°. / I circle [b].",
+    "tier": "Cover 175°. Choose from 100° and 140°.",
+    "watch": "Circling 175°. Response: “Is it almost a straight line?”",
+    "concrete": [
+     "Lay a paper corner on the angle: 90°.",
+     "Lay a half corner next to it: 135°.",
+     "The angle is a bit wider."
+    ],
+    "visual": [
+     "Draw the 90° line and the 135° line.",
+     "The arm is very close to 135°."
+    ],
+    "words": "Which angle that we know is the closest?",
+    "best": [
+     {
+      "k": "angle",
+      "deg": 140,
+      "hideDeg": true
+     },
+     {
+      "k": "numberline",
+      "from": 0,
+      "to": 180,
+      "step": 45,
+      "labels": "all",
+      "marks": [
+       {
+        "at": 140,
+        "show": "?",
+        "answer": 140
+       }
+      ]
+     },
+     {
+      "k": "turns",
+      "job": "sweep",
+      "deg": 140,
+      "by": 45
+     }
+    ]
+   },
+   "g3": {
+    "say": "All 3 choices are more than 90°. Which one is the closest?",
+    "ask": "Is it close to 90°, 135° or 180°?",
+    "right": "b) 140°",
+    "mistake": "Picks c) 175°: does not compare with a straight line."
+   },
+   "steps": {
+    "goal": "We find: the best estimate for the angle.",
+    "steps": [
+     "Compare it with a right angle, 90°. It is much bigger, so not 100°.",
+     "Compare it with a straight line, 180°. It is much smaller, so not 175°.",
+     "A right angle and half more is 90 + 45 = 135. The angle is a bit more.",
+     "So the best estimate is 140°. Circle b)."
+    ],
+    "why": "We compare the angle with 90°, 135° and 180°, angles we know.",
+    "say": [
+     "Bigger than 90°.",
+     "A bit more than 135°.",
+     "About 140°."
+    ],
+    "answer": "b) 140°",
+    "keep": [
+     {
+      "k": "own",
+      "marks": [
+       [
+        "line",
+        136.9,
+        118.4,
+        136.9,
+        14,
+        "g"
+       ],
+       [
+        "t",
+        168,
+        36,
+        "90°",
+        "g",
+        28
+       ]
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "line",
+        136.9,
+        118.4,
+        12,
+        118.4,
+        "g"
+       ]
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "line",
+        136.9,
+        118.4,
+        136.9,
+        14,
+        "g"
+       ],
+       [
+        "line",
+        136.9,
+        118.4,
+        55.6,
+        37.1,
+        "o"
+       ],
+       [
+        "t",
+        96,
+        30,
+        "135°",
+        "o",
+        24
+       ]
+      ]
+     },
+     [
+      {
+       "k": "own",
+       "marks": [],
+       "h": 230
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "about 140°"
+       ]
+      }
+     ]
+    ],
+    "pic": {
+     "first": true,
+     "see": []
+    }
+   },
+   "materials": "1 paper corner, 1 half corner",
+   "pick": [
+    1
+   ]
+  }
+ }
+}

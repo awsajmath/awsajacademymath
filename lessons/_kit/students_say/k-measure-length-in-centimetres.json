@@ -29,6 +29,8 @@
   "9d30478f31": "*Longer* than 8, / *shorter* than 11. | It could be [9] cm.",
   "b0d1f937ea": "Start on *0*. / Read the end number. | Start on 0. / End on 6. / It is [6] cm long.",
   "df7dfccc2c": "Start each line at 0. / Stop on a number. | A is [7] cm. / B is [4] cm.",
-  "97d1b2ded6": "Put one end at 0. / Read the other end. | It is about [4] cm long."
+  "97d1b2ded6": "Put one end at 0. / Read the other end. | It is about [4] cm long.",
+  "9efd458d8b": "It does not start *at 0*. | I count each cm. / It is [5] cm long.",
+  "694047dd89": "I start *at 0*. | I stop at [7]. / My line is [7] cm long."
  }
 }

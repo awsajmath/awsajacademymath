@@ -102,11 +102,11 @@
   },
   {
    "n": 12,
-   "say": "Find the nearest meter.",
-   "ask": "Is the end closer to 2 m or 3 m?",
+   "say": "Start at 0 m. Read the number where the wall ends.",
+   "ask": "Where does the wall end?",
    "look_for": {
-    "right": "about 3 m",
-    "mistake": "Writes 2 m, reading the mark before."
+    "right": "5 m",
+    "mistake": "Writes 6 m: reads the end of the tape."
    }
   },
   {
@@ -156,11 +156,11 @@
   },
   {
    "n": 18,
-   "say": "Find which meter mark is closer.",
-   "ask": "Is the end closer to 2 m or 3 m?",
+   "say": "Picture a meter stick.",
+   "ask": "Is a bus longer than 1 m?",
    "look_for": {
-    "right": "about 2 m",
-    "mistake": "Writes 3."
+    "right": "a bus, a classroom",
+    "mistake": "Circles the pencil: it looks long in the picture."
    }
   },
   {
@@ -177,7 +177,7 @@
    "say": "Mark your own work with a colored pen.",
    "ask": "How many times did Rashid move the stick?",
    "look_for": {
-    "right": "1: 3 m · 2: shorter · 3: m · 4: 4 m · 5: about 2 m · 6: 4 m and 2 m · 1 m and 5 m · 3 m and 3 m. Check: the 2 parts make 6 m.",
+    "right": "1: 3 m · 2: shorter · 3: m · 4: 4 m · 5: a bus, a classroom · 6: 4 m and 2 m · 1 m and 5 m · 3 m and 3 m. Check: the 2 parts make 6 m.",
     "mistake": "3: circles cm for the playground: forgets big things use meters."
    }
   },
@@ -192,11 +192,11 @@
   },
   {
    "n": 22,
-   "say": "Picture a meter stick.",
-   "ask": "Is a bus longer than 1 m?",
+   "say": "Find which meter mark is closer.",
+   "ask": "Is the end closer to 2 m or 3 m?",
    "look_for": {
-    "right": "a bus, a classroom",
-    "mistake": "Circles the pencil: it looks long in the picture."
+    "right": "about 2 m",
+    "mistake": "Writes 3."
    }
   },
   {

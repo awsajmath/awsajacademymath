@@ -104,21 +104,22 @@
   "answer": "The arrows point to 73, 79 and 81."
  },
  "ido-2": {
-  "asks": {"n": 4, "2": "Count in 10s. What are the missing numbers?"},
-  "goal": "We find: the missing numbers. And what the line goes up in.",
+  "goal": "We find: the missing numbers, and the arrow for 72.",
   "steps": [
-   "Count in 10s from 0 to 50: 5 jumps.",
-   "Each jump is 10.",
-   "Count on in 10s from 0: 10, 20, 30, 40.",
-   "So the missing numbers are 10, 20, 30 and 40. It goes up in 10s."
+   "The line goes from 0 to 100. It goes up in 10s.",
+   "Count in 10s: 10, 20, 30, 40, 50, 60. Write 10, 30, 60.",
+   "50 is the middle. 72 is more than 50. Go right.",
+   "So 72 goes just after 70. Circle C."
   ],
-  "why": "Each mark is 10 more than the mark before it.",
+  "why": "72 is 7 tens and 2 more, so it is just after 70.",
   "say": [
-   "Each jump is 10.",
-   "Count on from 0.",
-   "10, 20, 30 and 40."
+   "I count in 10s.",
+   "72 is right of the middle.",
+   "72 is at C."
   ],
-  "answer": "The missing numbers are 10, 20, 30 and 40. It goes up in 10s."
+  "answer": "10, 30, 60. 72 is at C.",
+  "keep": [{"k": "own", "marks": []}, {"k": "own", "marks": [["t", 91.19999999999999, 127, "10", "b", 26], ["t", 205.6, 127, "30", "b", 26], ["t", 377.2, 127, "60", "b", 26]]}, {"k": "own", "marks": [["t", 91.19999999999999, 127, "10", "b", 26], ["t", 205.6, 127, "30", "b", 26], ["t", 377.2, 127, "60", "b", 26], ["ring", 299, 106, 42, 40, "r"], ["arrow", 330, 64, 398, 64, "b"]]}, {"k": "own", "marks": [["t", 91.19999999999999, 127, "10", "b", 26], ["t", 205.6, 127, "30", "b", 26], ["t", 377.2, 127, "60", "b", 26], ["ring", 403, 0, 86, 46, "r"]]}],
+  "pic": {"first": true, "see": []}
  },
  "wedo-1": {
   "asks": {"n": 4, "1": "What numbers come after 53?"},

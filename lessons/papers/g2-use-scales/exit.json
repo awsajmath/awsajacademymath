@@ -21,25 +21,24 @@
   {
    "id": "G2_Use_scales-exit-1",
    "n": 1,
-   "prompt": "Find what each interval is worth.",
-   "kind": "number",
-   "answer_line": "Each interval is ___ .",
-   "read_aloud": "Say: \"Find what each interval is worth.\" Point to the picture.",
+   "prompt": "Find 1 interval. Then read the arrow.",
+   "kind": "text",
+   "answer_line": "Each interval is ⟦30⟧.\nThe arrow is at ⟦90⟧.",
+   "read_aloud": "Say: \"Find 1 interval. Then read the arrow.\" Point to the picture.",
    "ccss": "2.MD.B.6",
    "source_lesson": {
     "title": "Use scales",
     "url": "lessons/g2-use-scales/",
     "problem": "Exit 1"
    },
-   "answer": "20",
-   "answer_full": "20",
-   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 472 160\" width=\"472\" height=\"160\"><line x1=\"46\" y1=\"86\" x2=\"426\" y2=\"86\" stroke=\"#222\" stroke-width=\"3.4\"/><line x1=\"46.0\" y1=\"66\" x2=\"46.0\" y2=\"106\" stroke=\"#222\" stroke-width=\"3.4\"/><text x=\"46.0\" y=\"150.0\" font-family=\"Andika, sans-serif\" font-size=\"34\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">0</text><line x1=\"122.0\" y1=\"72\" x2=\"122.0\" y2=\"100\" stroke=\"#222\" stroke-width=\"2.4\"/><line x1=\"198.0\" y1=\"72\" x2=\"198.0\" y2=\"100\" stroke=\"#222\" stroke-width=\"2.4\"/><line x1=\"274.0\" y1=\"72\" x2=\"274.0\" y2=\"100\" stroke=\"#222\" stroke-width=\"2.4\"/><line x1=\"350.0\" y1=\"72\" x2=\"350.0\" y2=\"100\" stroke=\"#222\" stroke-width=\"2.4\"/><line x1=\"426.0\" y1=\"66\" x2=\"426.0\" y2=\"106\" stroke=\"#222\" stroke-width=\"3.4\"/><text x=\"426.0\" y=\"150.0\" font-family=\"Andika, sans-serif\" font-size=\"34\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">100</text></svg>",
-   "work": "<p class=\"frame\">Each interval is <span class=\"box\"></span>.</p>",
-   "boxes": 2,
+   "answer": "30; 90",
+   "answer_full": "30; 90",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 472 160\" width=\"472\" height=\"160\"><line x1=\"46\" y1=\"86\" x2=\"426\" y2=\"86\" stroke=\"#222\" stroke-width=\"3.4\"/><line x1=\"46.0\" y1=\"66\" x2=\"46.0\" y2=\"106\" stroke=\"#222\" stroke-width=\"3.4\"/><text x=\"46.0\" y=\"150.0\" font-family=\"Andika, sans-serif\" font-size=\"34\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">0</text><line x1=\"141.0\" y1=\"72\" x2=\"141.0\" y2=\"100\" stroke=\"#222\" stroke-width=\"2.4\"/><line x1=\"236.0\" y1=\"72\" x2=\"236.0\" y2=\"100\" stroke=\"#222\" stroke-width=\"2.4\"/><line x1=\"331.0\" y1=\"72\" x2=\"331.0\" y2=\"100\" stroke=\"#222\" stroke-width=\"2.4\"/><line x1=\"426.0\" y1=\"66\" x2=\"426.0\" y2=\"106\" stroke=\"#222\" stroke-width=\"3.4\"/><text x=\"426.0\" y=\"150.0\" font-family=\"Andika, sans-serif\" font-size=\"34\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">120</text><line x1=\"331.0\" y1=\"22\" x2=\"331.0\" y2=\"62\" stroke=\"#d62828\" stroke-width=\"4.5\"/><polygon points=\"331.0,70 321.0,54 341.0,54\" fill=\"#d62828\" data-cell=\"0\"/></svg>",
+   "work": "<p class=\"frame\">Each interval is <span class=\"box\" data-an=\"30\"></span>.</p><p class=\"frame\">The arrow is at <span class=\"box\" data-an=\"90\"></span>.</p>",
    "teacher": {
-    "introduce": "In this problem we find 1 interval.",
-    "ell": "Read the question aloud.",
-    "tier2": "Read aloud; no prompting."
+    "introduce": "In this problem we find 1 interval, then we read the arrow.",
+    "ell": "Students say: “I count the *gaps*, / not the marks. | 120 ÷ 4 = [30]. / 30, 60, [90]. / The arrow is at [90].”",
+    "tier2": "Find 12 ÷ 4 first. Then 12 tens ÷ 4."
    }
   },
   {

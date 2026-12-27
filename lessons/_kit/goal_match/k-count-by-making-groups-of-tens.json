@@ -1,0 +1,237 @@
+{
+ "id": "K_Count_by_making_groups_of_tens",
+ "module": "k_count_by_making_groups_of_tens",
+ "gap": "No You Do circled groups of ten, but the Exit asks it. The Exit number 34 was already in We Do 2.",
+ "swap": [
+  [
+   "youdo-0",
+   "youdo-4"
+  ]
+ ],
+ "new": {
+  "exit-0": {
+   "item": "dict(OLD, svg=_pf.tenblocks(\"star\", 28, s=40, gap=5, per_row=2), work=AN(frs(\"{B} tens\", \"{B} ones\", TOT), \"2\", \"8\", \"28\"), a=\"2; 8; 28\")",
+   "g": {
+    "intro": "In this problem we circle groups of ten.",
+    "teach": "2 groups of ten and 8 more: 28.",
+    "how": [
+     "Circle 2 groups of ten.",
+     "Count the groups: 10, 20.",
+     "Count on the ones: 21, 22 ... 28.",
+     "2 tens and 8 ones is 28."
+    ],
+    "say": "10 ones make / *1 ten*. | [2] tens and [8] ones / is [28].",
+    "tier": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+    "watch": "Writing 10 (adds 2 and 8). Response: “1 group is 10 stars. Count in tens.”",
+    "concrete": [
+     "Put 1 cube on each star on a printed copy.",
+     "Snap each 10 cubes into a stick.",
+     "Count the sticks by 10s. Count on the loose cubes."
+    ],
+    "visual": [
+     "Circle each group of 10 with your finger.",
+     "Count the groups by 10s.",
+     "Count on the stars left over."
+    ],
+    "words": "2 tens and 8 ones. 28 in all.",
+    "best": [
+     {
+      "k": "bundles",
+      "tens": 2,
+      "ones": 8
+     },
+     {
+      "k": "base10",
+      "a": 28,
+      "op": "show",
+      "cols": [
+       "T",
+       "O"
+      ]
+     },
+     {
+      "k": "tenframe",
+      "count": 28,
+      "frames": 3
+     }
+    ]
+   },
+   "g3": {
+    "say": "Show me what you learned today.",
+    "ask": "How many tens and ones?",
+    "right": "2 tens and 8 ones; 28 in all",
+    "mistake": "Writes 10: adds 2 and 8."
+   },
+   "steps": {
+    "goal": "We find: how many tens, how many ones, and how many in all?",
+    "steps": [
+     "Count 10. Circle them: 1 ten.",
+     "Circle 10 more: 2 tens.",
+     "8 are left: 8 ones.",
+     "So 2 tens and 8 ones is 28 in all."
+    ],
+    "why": "2 tens is 20. 8 more ones make 28.",
+    "say": [
+     "10 ones make 1 ten.",
+     "2 tens and 8 ones is 28."
+    ],
+    "answer": "2 tens and 8 ones is 28 in all.",
+    "keep": [
+     {
+      "k": "own",
+      "marks": [
+       [
+        "ring",
+        1,
+        1,
+        230,
+        95,
+        "r"
+       ]
+      ],
+      "crop": [
+       -4,
+       -4,
+       486,
+       220.0
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "ring",
+        1,
+        1,
+        230,
+        95,
+        "r"
+       ],
+       [
+        "ring",
+        247,
+        1,
+        230,
+        95,
+        "r"
+       ]
+      ],
+      "crop": [
+       -4,
+       -4,
+       486,
+       220.0
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "ring",
+        1,
+        1,
+        230,
+        95,
+        "r"
+       ],
+       [
+        "ring",
+        247,
+        1,
+        230,
+        95,
+        "r"
+       ],
+       [
+        "t",
+        320,
+        161.0,
+        "8 ones",
+        "b",
+        28
+       ]
+      ],
+      "crop": [
+       -4,
+       -4,
+       486,
+       220.0
+      ]
+     },
+     [
+      {
+       "k": "own",
+       "marks": [
+        [
+         "ring",
+         1,
+         1,
+         230,
+         95,
+         "r"
+        ],
+        [
+         "ring",
+         247,
+         1,
+         230,
+         95,
+         "r"
+        ],
+        [
+         "t",
+         320,
+         161.0,
+         "8 ones",
+         "b",
+         28
+        ]
+       ],
+       "crop": [
+        -4,
+        -4,
+        486,
+        220.0
+       ],
+       "h": 190
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "eq",
+         "2 tens and 8 ones is {b:28}",
+         32
+        ]
+       ]
+      }
+     ]
+    ],
+    "pic": {
+     "first": true,
+     "see": []
+    }
+   },
+   "line": "Circles 2 tens, counts 8 ones: 28.",
+   "materials": "28 cubes",
+   "draw": [
+    [
+     "ring",
+     1,
+     1,
+     230,
+     95,
+     "r"
+    ],
+    [
+     "ring",
+     247,
+     1,
+     230,
+     95,
+     "r"
+    ]
+   ]
+  }
+ }
+}

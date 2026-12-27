@@ -33,23 +33,27 @@
   "answer": "38 < 83."
  },
  "ido-1": {
-  "asks": {"n": 5, "2": "The hundreds are the same. What do we compare next?"},
-  "goal": "We find: <, > or = for 401 and 426.",
+  "asks": {"n": 5, "3": "The hundreds and tens are the same. What do we compare next?"},
+  "goal": "We find: <, > or = for each pair.",
   "steps": [
-   "Line up the digits. Start at the left.",
-   "The hundreds are the same.",
-   "Compare the tens: 0 and 2.",
-   "0 is less than 2.",
-   "So write <: 401 < 426."
+   "401 and 426: the hundreds are the same.",
+   "Compare the tens: 0 is less than 2. Write <.",
+   "426 and 423: the hundreds and the tens are the same.",
+   "Compare the ones: 6 is more than 3. Write >.",
+   "So 401 < 426 and 426 > 423."
   ],
-  "why": "The first different column decides: 2 tens is more than 0 tens.",
+  "why": "The first different column decides.",
   "say": [
    "Start at the left.",
-   "First different column: the tens.",
-   "426 is greater than 401."
+   "Same? Go to the next column."
   ],
-  "answer": "401 < 426.",
-  "note": "Some numbers are only in the card picture or choice chips."
+  "answer": "401 < 426. 426 > 423.",
+  "boxes": [
+   "<",
+   ">"
+  ],
+  "keep": [{"k": "pv", "cols": "H T O", "rows": ["401", "426"], "hl": ["H"]}, [{"k": "pv", "cols": "H T O", "rows": ["401", "426"], "hl": ["T"]}, {"k": "eq", "rows": ["401 < 426"]}], {"k": "pv", "cols": "H T O", "rows": ["426", "423"], "hl": ["H", "T"]}, [{"k": "pv", "cols": "H T O", "rows": ["426", "423"], "hl": ["O"]}, {"k": "eq", "rows": ["426 > 423"]}], {"k": "eq", "rows": ["401 < 426", "426 > 423"]}],
+  "pic": {"first": true, "see": []}
  },
  "wedo-0": {
   "asks": {"n": 5, "4": "3 tens is greater than 1 ten. Which sign do we write?"},

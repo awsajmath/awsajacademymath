@@ -184,10 +184,10 @@
   {
    "n": 21,
    "say": "Work alone, then check how you feel.",
-   "ask": "Which sign goes between 50 cm and 1 m?",
+   "ask": "Is a real bus short or long?",
    "look_for": {
-    "right": "1: < (1 m = 100 cm) · 2: 80 mm, so 94 mm is longer",
-    "mistake": "Writing > because 50 is more than 1."
+    "right": "1: m · 2: 80 mm, so 94 mm is longer",
+    "mistake": "1: circles cm: looks at the small picture, not a real bus."
    }
   },
   {

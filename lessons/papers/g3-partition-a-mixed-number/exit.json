@@ -21,25 +21,25 @@
   {
    "id": "G3_Partition_a_mixed_number-exit-1",
    "n": 1,
-   "prompt": "Break apart 4 2/3 into a whole number and a fraction.",
+   "prompt": "Break apart 3 4/9 in 2 ways.",
    "kind": "text",
    "answer_line": "",
-   "read_aloud": "Say: \"Break apart 4 2/3 into a whole number and a fraction.\" Point to the picture.",
+   "read_aloud": "Say: \"Break apart 3 4/9 in 2 ways.\" Point to the picture.",
    "ccss": "3.NF.A.1, 4.NF.B.3",
    "source_lesson": {
     "title": "Break apart a mixed number",
     "url": "lessons/g3-partition-a-mixed-number/",
     "problem": "Exit 1"
    },
-   "answer": "4 and 2/3",
-   "answer_full": "4 and 2/3",
-   "svg": "<svg data-write=\"1\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 230 234\" width=\"230\" height=\"234\"><line x1=\"115.0\" y1=\"52\" x2=\"52\" y2=\"181.60000000000002\" stroke=\"#222\" stroke-width=\"2.2\"/><line x1=\"115.0\" y1=\"52\" x2=\"178\" y2=\"181.60000000000002\" stroke=\"#222\" stroke-width=\"2.2\"/><circle cx=\"115.0\" cy=\"52\" r=\"48\" fill=\"#fff8e1\" stroke=\"#222\" stroke-width=\"2.2\"/><text x=\"95.0\" y=\"62.8\" font-family=\"Andika, sans-serif\" font-size=\"30\" font-weight=\"700\" text-anchor=\"middle\">4</text><line x1=\"115.24\" y1=\"52\" x2=\"139.64\" y2=\"52\" stroke=\"#222\" stroke-width=\"2.5\"/><text x=\"127.44\" y=\"46.0\" font-family=\"Andika, sans-serif\" font-size=\"24\" font-weight=\"700\" text-anchor=\"middle\">2</text><text x=\"127.44\" y=\"75.52\" font-family=\"Andika, sans-serif\" font-size=\"24\" font-weight=\"700\" text-anchor=\"middle\">3</text><circle cx=\"52\" cy=\"181.60000000000002\" r=\"48\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.2\"/><circle cx=\"178\" cy=\"181.60000000000002\" r=\"48\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.2\"/></svg>",
+   "answer": "3 + 4/9 and 2 + 1 4/9",
+   "answer_full": "3 + 4/9 and 2 + 1 4/9",
+   "svg": "<svg data-write=\"1\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 672 318\" width=\"672\" height=\"318\"><svg x=\"0\" y=\"0.0\" width=\"306.0\" height=\"318.0\" viewBox=\"0 0 306 318\"><line x1=\"153.0\" y1=\"70\" x2=\"70\" y2=\"248.20000000000002\" stroke=\"#222\" stroke-width=\"2.2\"/><line x1=\"153.0\" y1=\"70\" x2=\"236\" y2=\"248.20000000000002\" stroke=\"#222\" stroke-width=\"2.2\"/><circle cx=\"153.0\" cy=\"70\" r=\"66\" fill=\"#fff8e1\" stroke=\"#222\" stroke-width=\"2.2\"/><text x=\"128.0\" y=\"84.4\" font-family=\"Andika, sans-serif\" font-size=\"40\" font-weight=\"700\" text-anchor=\"middle\">3</text><line x1=\"153.32\" y1=\"70\" x2=\"182.51999999999998\" y2=\"70\" stroke=\"#222\" stroke-width=\"2.5\"/><text x=\"167.92\" y=\"62.0\" font-family=\"Andika, sans-serif\" font-size=\"32\" font-weight=\"700\" text-anchor=\"middle\">4</text><text x=\"167.92\" y=\"101.36\" font-family=\"Andika, sans-serif\" font-size=\"32\" font-weight=\"700\" text-anchor=\"middle\">9</text><circle cx=\"70\" cy=\"248.20000000000002\" r=\"66\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.2\"/><text x=\"70.0\" y=\"259.4\" font-family=\"Andika, sans-serif\" font-size=\"32\" font-weight=\"700\" text-anchor=\"middle\">3</text><circle cx=\"236\" cy=\"248.20000000000002\" r=\"66\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.2\"/></svg><svg x=\"366.0\" y=\"0.0\" width=\"306.0\" height=\"318.0\" viewBox=\"0 0 306 318\"><line x1=\"153.0\" y1=\"70\" x2=\"70\" y2=\"248.20000000000002\" stroke=\"#222\" stroke-width=\"2.2\"/><line x1=\"153.0\" y1=\"70\" x2=\"236\" y2=\"248.20000000000002\" stroke=\"#222\" stroke-width=\"2.2\"/><circle cx=\"153.0\" cy=\"70\" r=\"66\" fill=\"#fff8e1\" stroke=\"#222\" stroke-width=\"2.2\"/><text x=\"128.0\" y=\"84.4\" font-family=\"Andika, sans-serif\" font-size=\"40\" font-weight=\"700\" text-anchor=\"middle\">3</text><line x1=\"153.32\" y1=\"70\" x2=\"182.51999999999998\" y2=\"70\" stroke=\"#222\" stroke-width=\"2.5\"/><text x=\"167.92\" y=\"62.0\" font-family=\"Andika, sans-serif\" font-size=\"32\" font-weight=\"700\" text-anchor=\"middle\">4</text><text x=\"167.92\" y=\"101.36\" font-family=\"Andika, sans-serif\" font-size=\"32\" font-weight=\"700\" text-anchor=\"middle\">9</text><circle cx=\"70\" cy=\"248.20000000000002\" r=\"66\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.2\"/><text x=\"70.0\" y=\"259.4\" font-family=\"Andika, sans-serif\" font-size=\"32\" font-weight=\"700\" text-anchor=\"middle\">2</text><circle cx=\"236\" cy=\"248.20000000000002\" r=\"66\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.2\"/></svg></svg>",
+   "inline_answer": true,
    "teacher": {
-    "introduce": "In this problem we split 4 and 2 thirds.",
-    "ell": "Read the task aloud once.",
-    "tier2": "Model on the sheet; no prompting."
-   },
-   "inline_answer": true
+    "introduce": "In this problem we break apart 3 and 4 ninths in 2 ways.",
+    "ell": "Students say: “3 and [4 ninths]. | 2 and [1 and 4 ninths]. | Both make / 3 and 4 ninths.”",
+    "tier2": "Exit: no change to the task. Read it aloud; answer by pointing or saying."
+   }
   },
   {
    "id": "G3_Partition_a_mixed_number-exit-2",

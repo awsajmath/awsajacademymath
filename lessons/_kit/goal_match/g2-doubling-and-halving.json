@@ -1,0 +1,284 @@
+{
+ "id": "G2_Doubling_and_halving",
+ "module": "g2_doubling_and_halving",
+ "gap": "The goal is to double and to halve. The Exit only doubled.",
+ "new": {
+  "exit-0": {
+   "item": "dict(wide=True, prompt=\"Double 8. Halve 20.\", work=pw(pair(tframes(8), blank_frames(2), \"double\", v=True), AN(frame(f'8 × 2 = {BOX}') + frame(f'20 ÷ 2 = {BOX}'), \"16\", \"10\")), a=\"8 × 2 = 16, 20 ÷ 2 = 10\")",
+   "g": {
+    "intro": "In this problem we double 8. Then we halve 20.",
+    "teach": "Double is the same amount again: × 2. Half is 1 of 2 equal parts: ÷ 2.",
+    "how": [
+     "Double 8: 8 and 8 more is 16.",
+     "Halve 20: make 2 equal parts.",
+     "Each part is 10."
+    ],
+    "say": "*Double* is the same again. / 8 × 2 = [16]. | *Half* is 2 equal parts. / 20 ÷ 2 = [10].",
+    "tier": "Double 5 first. Then halve 10.",
+    "watch": "Writing 10 for double 8 (adds 2). Response: “Double is 8 and 8 again.”",
+    "concrete": [
+     "Put 8 counters in a ten frame. Put 8 more in the next one.",
+     "Count all.",
+     "Share 20 counters into 2 cups. Count 1 cup."
+    ],
+    "visual": [
+     "Draw 8 more counters in the empty frames. Count all.",
+     "Draw 2 boxes. Put 20 dots in them, 1 at a time.",
+     "Count the dots in 1 box."
+    ],
+    "words": "Double: the same amount again. Half: 2 equal parts.",
+    "best": [
+     {
+      "k": "tenframe",
+      "count": 8,
+      "count2": 8,
+      "frames": 2
+     },
+     {
+      "k": "sharemat",
+      "total": 20,
+      "groups": 2,
+      "mode": "share",
+      "answer": 10
+     },
+     {
+      "k": "equalgroups",
+      "groups": 2,
+      "each": 8,
+      "total": 16
+     }
+    ]
+   },
+   "g3": {
+    "say": "Work alone, then check how you feel.",
+    "ask": "What is double 8? What is half of 20?",
+    "right": "8 × 2 = 16, 20 ÷ 2 = 10",
+    "mistake": "Writes 10 for double 8: adds 2."
+   },
+   "steps": {
+    "goal": "We find: double 8 and half of 20.",
+    "steps": [
+     "Double 8 means 8 and 8 again.",
+     "8 + 8 = 16, so 8 × 2 = 16.",
+     "Half of 20 means 2 equal parts.",
+     "Share 20 into 2 parts. Each part has 10: 20 ÷ 2 = 10.",
+     "So 8 × 2 = 16 and 20 ÷ 2 = 10."
+    ],
+    "why": "Double puts the same amount again. Half makes 2 equal parts.",
+    "say": [
+     "Double 8 is 16.",
+     "Half of 20 is 10."
+    ],
+    "answer": "8 × 2 = 16 and 20 ÷ 2 = 10.",
+    "keep": [
+     {
+      "k": "gk",
+      "p": [
+       [
+        "row",
+        [
+         "tf",
+         8,
+         0
+        ],
+        [
+         "t",
+         "and 8 again",
+         "n",
+         28
+        ]
+       ]
+      ]
+     },
+     {
+      "k": "gk",
+      "p": [
+       [
+        "row",
+        [
+         "tf",
+         8,
+         0
+        ],
+        [
+         "tf",
+         0,
+         8
+        ]
+       ],
+       [
+        "eq",
+        "8 × 2 = 16",
+        40
+       ]
+      ]
+     },
+     {
+      "k": "gk",
+      "p": [
+       [
+        "row",
+        [
+         "tf",
+         10,
+         0
+        ],
+        [
+         "tf",
+         10,
+         0
+        ]
+       ],
+       [
+        "t",
+        "20 counters",
+        "k",
+        28
+       ]
+      ]
+     },
+     [
+      {
+       "k": "grp",
+       "n": 2,
+       "each": 10
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "20 ÷ 2 = 10"
+       ]
+      }
+     ],
+     {
+      "k": "eq",
+      "rows": [
+       "8 × 2 = 16",
+       "20 ÷ 2 = 10"
+      ]
+     }
+    ],
+    "pic": {
+     "first": true,
+     "see": []
+    }
+   },
+   "draw": [
+    [
+     "c",
+     19,
+     149,
+     11.5,
+     "r"
+    ],
+    [
+     "c",
+     51,
+     149,
+     11.5,
+     "r"
+    ],
+    [
+     "c",
+     83,
+     149,
+     11.5,
+     "r"
+    ],
+    [
+     "c",
+     115,
+     149,
+     11.5,
+     "r"
+    ],
+    [
+     "c",
+     147,
+     149,
+     11.5,
+     "r"
+    ],
+    [
+     "c",
+     19,
+     181,
+     11.5,
+     "r"
+    ],
+    [
+     "c",
+     51,
+     181,
+     11.5,
+     "r"
+    ],
+    [
+     "c",
+     83,
+     181,
+     11.5,
+     "r"
+    ],
+    [
+     "c",
+     19,
+     229,
+     11.5,
+     "y"
+    ],
+    [
+     "c",
+     51,
+     229,
+     11.5,
+     "y"
+    ],
+    [
+     "c",
+     83,
+     229,
+     11.5,
+     "y"
+    ],
+    [
+     "c",
+     115,
+     229,
+     11.5,
+     "y"
+    ],
+    [
+     "c",
+     147,
+     229,
+     11.5,
+     "y"
+    ],
+    [
+     "c",
+     19,
+     261,
+     11.5,
+     "y"
+    ],
+    [
+     "c",
+     51,
+     261,
+     11.5,
+     "y"
+    ],
+    [
+     "c",
+     83,
+     261,
+     11.5,
+     "y"
+    ]
+   ],
+   "line": "Doubles with × 2 and halves with ÷ 2.",
+   "materials": "20 counters, 2 ten frames, 2 cups"
+  }
+ }
+}

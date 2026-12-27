@@ -175,10 +175,10 @@
   {
    "n": 20,
    "say": "Work alone, then check how you feel.",
-   "ask": "Is 15 odd or even?",
+   "ask": "Which number makes 2 equal groups, 17 or 18?",
    "look_for": {
-    "right": "7 pairs. 1 left over. 15 is odd.",
-    "mistake": "Writes 7: gives the number of pairs, not odd or even."
+    "right": "1: 7 pairs, 1 left over, odd · 2: 18 = 9 + 9",
+    "mistake": "Writes 17 = 8 + 9: the 2 parts are not equal."
    }
   },
   {

@@ -138,11 +138,11 @@
   },
   {
    "n": 16,
-   "say": "Now try this one on your own.",
-   "ask": "Which way do you move: left or right?",
+   "say": "1/10 of a number is 1 place to the right.",
+   "ask": "What is 1/10 of 0.5?",
    "look_for": {
-    "right": "400",
-    "mistake": "Moves the digits the wrong way."
+    "right": "0.05",
+    "mistake": "Writes 5: multiplies 0.5 by 10 instead of finding 1/10 of it."
    }
   },
   {
@@ -168,17 +168,17 @@
    "say": "Check your answers and fix any mistakes.",
    "ask": "Which 3 is worth 10 times 0.3?",
    "look_for": {
-    "right": "1: 50 · 5 · 2: 400 · 3: b) 851.36 (the 5 is worth 50; 50 is 10 times 5) · 4: 164 and 316 · 2,650 and 4,063. Check: the first 6 is 1 place more to the left.",
+    "right": "1: 50 · 5 · 2: 0.05 · 3: b) 851.36 (the 5 is worth 50; 50 is 10 times 5) · 4: 164 and 316 · 2,650 and 4,063. Check: the first 6 is 1 place more to the left.",
     "mistake": "Circles 82.03 in 4: its 3 is worth 0.03, 1/10 of 0.3, not 10 times."
    }
   },
   {
    "n": 20,
    "say": "Do the exit ticket on your own, then check how you feel.",
-   "ask": "What is 1/10 of 0.8?",
+   "ask": "What is the 8 in 157.82 worth?",
    "look_for": {
-    "right": "b) 3.08",
-    "mistake": "Circles c) 618.5 in 1: its 8 is worth 8, 10 times 0.8, not 1/10."
+    "right": "10 times: C · 1/10: B",
+    "mistake": "Writes B for 10 times and C for 1/10: moves the wrong way."
    }
   },
   {
@@ -201,6 +201,15 @@
   },
   {
    "n": 23,
+   "say": "Now try this one on your own.",
+   "ask": "Which way do you move: left or right?",
+   "look_for": {
+    "right": "400",
+    "mistake": "Moves the digits the wrong way."
+   }
+  },
+  {
+   "n": 24,
    "say": "Look only at the 6 in each number. Which place is it in?",
    "ask": "What is the 6 worth in A and in B? How many times?",
    "look_for": {
@@ -209,7 +218,7 @@
    }
   },
   {
-   "n": 24,
+   "n": 25,
    "say": "The 3s are in the tenths and the hundredths.",
    "ask": "How many times as much is 0.3 as 0.03?",
    "look_for": {
@@ -218,21 +227,12 @@
    }
   },
   {
-   "n": 25,
+   "n": 26,
    "say": "1/10 of a number is 1 place to the right.",
    "ask": "What is 1/10 of 600?",
    "look_for": {
     "right": "60",
     "mistake": "Writes 6,000: multiplies by 10 instead of finding 1/10."
-   }
-  },
-  {
-   "n": 26,
-   "say": "1/10 of a number is 1 place to the right.",
-   "ask": "What is 1/10 of 0.5?",
-   "look_for": {
-    "right": "0.05",
-    "mistake": "Writes 5: multiplies 0.5 by 10 instead of finding 1/10 of it."
    }
   },
   {

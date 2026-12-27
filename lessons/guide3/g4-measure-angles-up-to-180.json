@@ -84,11 +84,11 @@
   },
   {
    "n": 10,
-   "say": "The angle is wide, so it is obtuse.",
-   "ask": "Is Amna right?",
+   "say": "Use a real protractor and find the 0 on the arm.",
+   "ask": "What is the angle?",
    "look_for": {
-    "right": "No. It is obtuse (wide), so it is 150°. Amna read the other scale.",
-    "mistake": "Agrees with Amna: reads the other scale."
+    "right": "120°",
+    "mistake": "Writes 60: reads the wrong scale."
    }
   },
   {
@@ -192,11 +192,11 @@
   },
   {
    "n": 22,
-   "say": "Use a real protractor and find the 0 on the arm.",
-   "ask": "What is the angle?",
+   "say": "The angle is wide, so it is obtuse.",
+   "ask": "Is Amna right?",
    "look_for": {
-    "right": "120°",
-    "mistake": "Writes 60: reads the wrong scale."
+    "right": "No. It is obtuse (wide), so it is 150°. Amna read the other scale.",
+    "mistake": "Agrees with Amna: reads the other scale."
    }
   },
   {

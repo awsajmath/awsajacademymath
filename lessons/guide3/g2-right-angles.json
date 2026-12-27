@@ -166,10 +166,10 @@
   {
    "n": 19,
    "say": "Work alone, then check how you feel.",
-   "ask": "How many right angles are in a half turn?",
+   "ask": "Which angles does the checker fit?",
    "look_for": {
-    "right": "2. 3.",
-    "mistake": "Writing 4 for a three-quarter turn: counts a full turn."
+    "right": "B and D; 3 right angles",
+    "mistake": "Circles only D: thinks a turned angle is not a right angle."
    }
   },
   {

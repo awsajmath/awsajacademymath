@@ -1,0 +1,473 @@
+{
+ "id": "G2_Compare_mass",
+ "module": "g2_compare_mass",
+ "gap": "No I Do changed 1 kg to 1,000 g, and the Exit used 900 g and 1 kg, already in We Do 4, with < for both answers.",
+ "new": {
+  "exit-0": {
+   "item": "dict(wide=True, prompt=\"Write &lt;, &gt; or =.\", svg=\"\", work=AN(SYM(\"1 kg\", \"600 g\"), \"&gt;\"), a=\"1 kg > 600 g\")",
+   "g": {
+    "intro": "In this problem the units are different.",
+    "teach": "1 kg is 1,000 g. 1,000 g is heavier than 600 g, so 1 kg > 600 g.",
+    "how": [
+     "Look at the units: kg and g.",
+     "1 kg = 1,000 g.",
+     "Compare 1,000 and 600.",
+     "Write >."
+    ],
+    "say": "Look at the *unit* first. / 1 kg is [1,000] g. | 1,000 g is heavier / than 600 g. / 1 kg [>] 600 g.",
+    "tier": "Say 1 kg = 1,000 g first. Then compare 1,000 and 600.",
+    "watch": "Writing < (1 is less than 600). Response: “How many grams are in 1 kg?”",
+    "concrete": [
+     "Put a 1 kg bag on one side of a balance.",
+     "Put 600 g of gram weights on the other side.",
+     "The 1 kg side goes down."
+    ],
+    "visual": [
+     "Draw a number line from 0 to 1,000 g.",
+     "Mark 600 g and 1 kg.",
+     "1 kg is further along."
+    ],
+    "words": "1 kg is 1,000 g. Compare the grams.",
+    "best": [
+     {
+      "k": "compare",
+      "a": 1000,
+      "b": 600,
+      "towers": false
+     },
+     {
+      "k": "numberline",
+      "from": 0,
+      "to": 1000,
+      "step": 100,
+      "labels": "all",
+      "marks": [
+       600,
+       1000
+      ]
+     },
+     {
+      "k": "scale",
+      "mode": "dial",
+      "value": 600,
+      "max": 1000,
+      "step": 100,
+      "minor": 2,
+      "unit": "g"
+     }
+    ]
+   },
+   "g3": {
+    "say": "Show me what you learned today on your own.",
+    "ask": "How many grams are in 1 kg?",
+    "right": "1: 1 kg > 600 g · 2: 1 kg 300 g < 3 kg 300 g",
+    "mistake": "Writes 1 kg < 600 g: looks at 1 and 600, not at kg and g."
+   },
+   "steps": {
+    "goal": "We find: <, > or = for 1 kg and 600 g.",
+    "steps": [
+     "The units are different: kg and g.",
+     "1 kg = 1,000 g.",
+     "1,000 is greater than 600.",
+     "So write >: 1 kg > 600 g."
+    ],
+    "why": "The open side of the sign faces the heavier amount.",
+    "say": [
+     "Look at the unit first.",
+     "1 kg is 1,000 g.",
+     "1 kg > 600 g."
+    ],
+    "answer": "1 kg > 600 g."
+   },
+   "materials": "1 bag of 1 kg, gram weights, 1 balance",
+   "line": "Changes 1 kg to 1,000 g, then compares: 1 kg > 600 g.",
+   "show": [
+    ">"
+   ]
+  },
+  "ido-2": {
+   "item": "dict(prompt=\"Write &lt;, &gt; or =.\", svg=weights([\"700 g\", \"1 kg\"]), work=AN(fr(\"1 kg = {B} g\"), \"1,000\") + AN(SYM(\"700 g\", \"1 kg\"), \"&lt;\"), a=\"1 kg = 1,000 g. 700 g < 1 kg\", notes=\"The units are different. Make them the same: 1 kg is 1,000 g. 700 g is less than 1,000 g, so 700 g < 1 kg.\")",
+   "g": {
+    "intro": "In this problem the units are different: g and kg.",
+    "teach": "1 kg is 1,000 g. 700 g is less than 1,000 g, so 700 g < 1 kg.",
+    "how": [
+     "Look at the units: g and kg.",
+     "1 kg = 1,000 g.",
+     "Compare 700 and 1,000.",
+     "Write <."
+    ],
+    "say": "Look at the *unit* first. / 1 kg is [1,000] g. | 700 g is lighter / than 1,000 g. / 700 g [<] 1 kg.",
+    "tier": "Smaller: hold a 1 kg bag and a 100 g weight. Which is heavier?",
+    "watch": "Writing > (700 is more than 1). Response: “How many grams are in 1 kg?”",
+    "concrete": [
+     "Put a 1 kg bag on one side of a balance.",
+     "Put 700 g of gram weights on the other side.",
+     "The 1 kg side goes down."
+    ],
+    "visual": [
+     "Draw 10 boxes of 100 g for 1 kg.",
+     "Draw 7 boxes of 100 g for 700 g.",
+     "Compare the 2 rows."
+    ],
+    "words": "1 kg is 1,000 g. Now the units are the same.",
+    "best": [
+     {
+      "k": "compare",
+      "a": 700,
+      "b": 1000,
+      "towers": false
+     },
+     {
+      "k": "numberline",
+      "from": 0,
+      "to": 1000,
+      "step": 100,
+      "labels": "all",
+      "marks": [
+       700,
+       1000
+      ]
+     },
+     {
+      "k": "scale",
+      "mode": "dial",
+      "value": 700,
+      "max": 1000,
+      "step": 100,
+      "minor": 2,
+      "unit": "g"
+     }
+    ]
+   },
+   "g3": {
+    "say": "1 kg is 1,000 g. Now the units are the same.",
+    "ask": "How many grams are in 1 kg?",
+    "right": "1 kg = 1,000 g. 700 g < 1 kg",
+    "mistake": "Writes 700 g > 1 kg: looks at 700 and 1, not at g and kg."
+   },
+   "steps": {
+    "goal": "We find: <, > or = for 700 g and 1 kg.",
+    "steps": [
+     "The units are different: g and kg.",
+     "1 kg = 1,000 g. That is 10 weights of 100 g.",
+     "Draw 700 g and 1,000 g as bars. 700 g is shorter.",
+     "So write <: 700 g < 1 kg."
+    ],
+    "why": "The open side of the sign faces the heavier amount.",
+    "say": [
+     "Look at the unit first.",
+     "1 kg is 1,000 g.",
+     "700 g < 1 kg."
+    ],
+    "answer": "1 kg = 1,000 g, so 700 g < 1 kg.",
+    "keep": [
+     {
+      "k": "own"
+     },
+     {
+      "k": "gk",
+      "p": [
+       [
+        "bar",
+        [
+         [
+          "1 kg",
+          [
+           [
+            100,
+            "100",
+            "b"
+           ],
+           [
+            100,
+            "100",
+            "b"
+           ],
+           [
+            100,
+            "100",
+            "b"
+           ],
+           [
+            100,
+            "100",
+            "b"
+           ],
+           [
+            100,
+            "100",
+            "b"
+           ],
+           [
+            100,
+            "100",
+            "b"
+           ],
+           [
+            100,
+            "100",
+            "b"
+           ],
+           [
+            100,
+            "100",
+            "b"
+           ],
+           [
+            100,
+            "100",
+            "b"
+           ],
+           [
+            100,
+            "100",
+            "b"
+           ]
+          ]
+         ]
+        ]
+       ],
+       [
+        "eq",
+        "1 kg = {b:1,000 g}",
+        34
+       ]
+      ]
+     },
+     {
+      "k": "gk",
+      "p": [
+       [
+        "bar",
+        [
+         [
+          "700 g",
+          [
+           [
+            100,
+            "100",
+            "r"
+           ],
+           [
+            100,
+            "100",
+            "r"
+           ],
+           [
+            100,
+            "100",
+            "r"
+           ],
+           [
+            100,
+            "100",
+            "r"
+           ],
+           [
+            100,
+            "100",
+            "r"
+           ],
+           [
+            100,
+            "100",
+            "r"
+           ],
+           [
+            100,
+            "100",
+            "r"
+           ]
+          ]
+         ],
+         [
+          "1 kg",
+          [
+           [
+            100,
+            "100",
+            "b"
+           ],
+           [
+            100,
+            "100",
+            "b"
+           ],
+           [
+            100,
+            "100",
+            "b"
+           ],
+           [
+            100,
+            "100",
+            "b"
+           ],
+           [
+            100,
+            "100",
+            "b"
+           ],
+           [
+            100,
+            "100",
+            "b"
+           ],
+           [
+            100,
+            "100",
+            "b"
+           ],
+           [
+            100,
+            "100",
+            "b"
+           ],
+           [
+            100,
+            "100",
+            "b"
+           ],
+           [
+            100,
+            "100",
+            "b"
+           ]
+          ]
+         ]
+        ]
+       ],
+       [
+        "eq",
+        "{r:700 g}   ?   {b:1,000 g}",
+        34
+       ]
+      ]
+     },
+     {
+      "k": "gk",
+      "p": [
+       [
+        "bar",
+        [
+         [
+          "700 g",
+          [
+           [
+            100,
+            "100",
+            "r"
+           ],
+           [
+            100,
+            "100",
+            "r"
+           ],
+           [
+            100,
+            "100",
+            "r"
+           ],
+           [
+            100,
+            "100",
+            "r"
+           ],
+           [
+            100,
+            "100",
+            "r"
+           ],
+           [
+            100,
+            "100",
+            "r"
+           ],
+           [
+            100,
+            "100",
+            "r"
+           ]
+          ]
+         ],
+         [
+          "1 kg",
+          [
+           [
+            100,
+            "100",
+            "b"
+           ],
+           [
+            100,
+            "100",
+            "b"
+           ],
+           [
+            100,
+            "100",
+            "b"
+           ],
+           [
+            100,
+            "100",
+            "b"
+           ],
+           [
+            100,
+            "100",
+            "b"
+           ],
+           [
+            100,
+            "100",
+            "b"
+           ],
+           [
+            100,
+            "100",
+            "b"
+           ],
+           [
+            100,
+            "100",
+            "b"
+           ],
+           [
+            100,
+            "100",
+            "b"
+           ],
+           [
+            100,
+            "100",
+            "b"
+           ]
+          ]
+         ]
+        ]
+       ],
+       [
+        "eq",
+        "{r:700 g} < {b:1,000 g}",
+        34
+       ]
+      ]
+     }
+    ],
+    "pic": {
+     "first": true,
+     "see": []
+    },
+    "boxes": [
+     "1,000",
+     "<"
+    ]
+   },
+   "materials": "1 bag of 1 kg, gram weights, 1 balance",
+   "show": [
+    "<"
+   ]
+  }
+ }
+}

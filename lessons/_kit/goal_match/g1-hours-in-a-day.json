@@ -1,0 +1,694 @@
+{
+ "id": "G1_Hours_in_a_day",
+ "module": "g1_hours_in_a_day",
+ "gap": "“Each time happens 2 times in a day” is half of the goal, but the Exit asked when a new day starts. I Do 2 printed the fact and did not ask it.",
+ "new": {
+  "exit-1": {
+   "item": "dict(wide=True, prompt=\"How many times does 7 o’clock come in 1 day?\", svg=clock(7, 0, r=110), work=AN(fr(\"{B} times\"), \"2\"), a=\"2 times (7 in the morning and 7 at night)\")",
+   "g": {
+    "intro": "In this problem we think about 7 o’clock.",
+    "teach": "The hour hand goes around 2 times in 1 day, so it points to 7 two times.",
+    "how": [
+     "Find 7 in the morning.",
+     "Find 7 at night.",
+     "Write 2."
+    ],
+    "say": "7 in the *morning*. / 7 at *night*. | 7 o’clock comes / [2] times in 1 day.",
+    "tier": "Ask: what do you do at 7 in the morning? What do you do at 7 at night?",
+    "watch": "Writing 1. Response: “It is 7 in the morning. When is it 7 again?”",
+    "concrete": [
+     "Set a toy clock to 7. Act out waking up.",
+     "Turn the hour hand around 1 time, back to 7.",
+     "Act out the evening at home. Count: 2 times."
+    ],
+    "visual": [
+     "Draw a sun. Write 7 under it.",
+     "Draw a moon. Write 7 under it.",
+     "Count: 2."
+    ],
+    "words": "The hour hand goes around 2 times, so each time comes 2 times.",
+    "best": [
+     {
+      "k": "clock",
+      "time": "7:00",
+      "digital": false,
+      "hands": true
+     },
+     {
+      "k": "sorter",
+      "items": [
+       "in the morning",
+       "at night"
+      ],
+      "groups": [
+       "it is light",
+       "it is dark"
+      ],
+      "answers": [
+       0,
+       1
+      ],
+      "work": {
+       "do": "boxes",
+       "items": [
+        [
+         "word morning",
+         0,
+         "7 in the morning: we wake up"
+        ],
+        [
+         "word night",
+         1,
+         "7 at night: it is dark"
+        ]
+       ],
+       "boxes": [
+        "morning",
+        "night"
+       ],
+       "ask": "7 o’clock comes in the [morning]. Does it come again?",
+       "fin": "7 o’clock comes [2 times] in 1 day.",
+       "why": "The hour hand goes around 2 times in 1 day.",
+       "echo": "7 o’clock comes <b>2 times</b> in 1 day.",
+       "eq": [
+        "Morning and night:",
+        "2 times"
+       ],
+       "hot": 1
+      }
+     },
+     {
+      "k": "numberline",
+      "from": 0,
+      "to": 24,
+      "step": 1,
+      "labels": [
+       0,
+       6,
+       12,
+       18,
+       24
+      ],
+      "jumps": [
+       [
+        0,
+        12,
+        "12 hours"
+       ],
+       [
+        12,
+        24,
+        "12 hours"
+       ]
+      ],
+      "marks": [
+       {
+        "at": 7,
+        "label": "7"
+       },
+       {
+        "at": 19,
+        "label": "7"
+       }
+      ]
+     }
+    ]
+   },
+   "g3": {
+    "say": "Show me what you learned today on your own.",
+    "ask": "When is it 7 o’clock? When is it 7 o’clock again?",
+    "right": "1: 24 hours · 2: 2 times",
+    "mistake": "Writes 1 time: forgets that 7 o’clock comes again at night."
+   },
+   "steps": {
+    "goal": "We find: how many times 7 o’clock comes in 1 day.",
+    "steps": [
+     "The clock shows 7. It is 7 in the morning.",
+     "The hour hand goes around. Now it is 7 at night.",
+     "So 7 o’clock comes 2 times in 1 day."
+    ],
+    "why": "The hour hand goes around 2 times in 1 day.",
+    "say": [
+     "7 in the morning.",
+     "7 at night.",
+     "7 o’clock comes 2 times."
+    ],
+    "answer": "7 o’clock comes 2 times in 1 day.",
+    "keep": [
+     {
+      "k": "gk",
+      "p": [
+       [
+        "clk",
+        7,
+        0,
+        {
+         "lab": "in the morning",
+         "r": 90
+        }
+       ]
+      ]
+     },
+     {
+      "k": "gk",
+      "p": [
+       [
+        "row",
+        [
+         "clk",
+         7,
+         0,
+         {
+          "lab": "in the morning",
+          "r": 80
+         }
+        ],
+        [
+         "clk",
+         7,
+         0,
+         {
+          "lab": "at night",
+          "r": 80
+         }
+        ],
+        {
+         "gap": 50
+        }
+       ]
+      ]
+     },
+     [
+      {
+       "k": "gk",
+       "p": [
+        [
+         "row",
+         [
+          "clk",
+          7,
+          0,
+          {
+           "lab": "in the morning",
+           "r": 80
+          }
+         ],
+         [
+          "clk",
+          7,
+          0,
+          {
+           "lab": "at night",
+           "r": 80
+          }
+         ],
+         {
+          "gap": 50
+         }
+        ]
+       ]
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "eq",
+         "{b:2} times in 1 day",
+         36
+        ]
+       ]
+      }
+     ]
+    ],
+    "pic": {
+     "first": true,
+     "see": []
+    }
+   },
+   "line": "Knows that each time comes 2 times in 1 day.",
+   "materials": "1 toy clock",
+   "pick": []
+  },
+  "ido-1": {
+   "item": "dict(prompt=\"1. How many times does 12 o’clock come in 1 day? 2. When does a new day start?\", svg=clock(12, 0, r=110), work=AN(fr(\"{B} times\"), \"2\") + choices([\"12 at night\", \"12 in the day\", \"8 in the morning\"]), a=\"2 times; 12 at night\", notes=\"The hour hand goes around 2 times in 1 day, so 12 comes 2 times: at night, when we sleep, and in the day, when we eat lunch. Every time comes 2 times. The old day ends and a new day starts at 12 at night.\")",
+   "g": {
+    "intro": "In this problem we think about 12 o’clock.",
+    "teach": "The hour hand goes around 2 times, so each time comes 2 times a day. A new day starts at 12 at night.",
+    "how": [
+     "12 comes in the day. We eat lunch.",
+     "12 comes again at night. We sleep.",
+     "Count: 2 times. Write 2.",
+     "A new day starts at 12 at night. Circle it."
+    ],
+    "say": "12 in the day / and 12 at night: / [2] *times* a day. | A new day starts / at 12 at [night].",
+    "tier": "Choice of 2: show 12 at night and 12 in the day. Ask, when do we sleep?",
+    "watch": "Circling 8 in the morning. Response: “We are asleep when the new day starts.”",
+    "concrete": [
+     "Set a toy clock to 12. Act out sleep: 12 at night. A new day starts.",
+     "Turn the hour hand around 1 time to 12.",
+     "Act out lunch: 12 in the day. Count: 2 times."
+    ],
+    "visual": [
+     "Draw a long bar for 1 day. Draw a moon at the start and a sun in the middle.",
+     "Write 12 under the moon and under the sun. Count: 2.",
+     "Point to the moon: a new day starts here."
+    ],
+    "words": "The hour hand goes around 2 times, so each time comes 2 times.",
+    "best": [
+     {
+      "k": "clock",
+      "time": "12:00",
+      "digital": false,
+      "hands": true
+     },
+     {
+      "k": "numberline",
+      "from": 0,
+      "to": 24,
+      "step": 1,
+      "labels": [
+       0,
+       6,
+       12,
+       18,
+       24
+      ],
+      "jumps": [
+       [
+        0,
+        12,
+        "12 hours"
+       ],
+       [
+        12,
+        24,
+        "12 hours"
+       ]
+      ]
+     },
+     {
+      "k": "sorter",
+      "items": [
+       "night",
+       "day"
+      ],
+      "groups": [
+       "a new day starts",
+       "middle of the day"
+      ],
+      "answers": [
+       0,
+       1
+      ],
+      "work": {
+       "do": "boxes",
+       "items": [
+        [
+         "word night",
+         0,
+         "12 at night: the old day ends"
+        ],
+        [
+         "word day",
+         1,
+         "12 in the day: we eat lunch"
+        ]
+       ],
+       "boxes": [
+        "a new day starts",
+        "middle of the day"
+       ],
+       "ask": "12 comes 2 times in 1 day: at [night] and in the [day].",
+       "fin": "A new day starts at [12 at night].",
+       "why": "After 12 at night it is the next day.",
+       "echo": "A new day starts at 12 at <b>night</b>.",
+       "eq": [
+        "A new day starts:",
+        "12 at night"
+       ],
+       "hot": 0
+      }
+     }
+    ]
+   },
+   "g3": {
+    "say": "Each time comes 2 times in 1 day.",
+    "ask": "When is it 12 o’clock? When is it 12 again?",
+    "right": "2 times; 12 at night",
+    "mistake": "Writes 1 time: forgets 12 at night."
+   },
+   "steps": {
+    "goal": "We find: how many times 12 comes, and when a new day starts.",
+    "steps": [
+     "12 o’clock comes at night. We sleep.",
+     "12 o’clock comes again in the day. We eat lunch.",
+     "Count the times: 2 times in 1 day.",
+     "The old day ends at 12 at night. So a new day starts at 12 at night."
+    ],
+    "why": "The hour hand goes around 2 times in 1 day, so each time comes 2 times.",
+    "say": [
+     "12 at night. 12 in the day.",
+     "12 o’clock comes 2 times.",
+     "A new day starts at 12 at night."
+    ],
+    "answer": "12 o’clock comes 2 times in 1 day. A new day starts at 12 at night.",
+    "keep": [
+     {
+      "k": "gk",
+      "p": [
+       [
+        "clk",
+        12,
+        0,
+        {
+         "lab": "at night",
+         "r": 90
+        }
+       ]
+      ]
+     },
+     {
+      "k": "gk",
+      "p": [
+       [
+        "row",
+        [
+         "clk",
+         12,
+         0,
+         {
+          "lab": "at night",
+          "r": 80
+         }
+        ],
+        [
+         "clk",
+         12,
+         0,
+         {
+          "lab": "in the day",
+          "r": 80
+         }
+        ],
+        {
+         "gap": 50
+        }
+       ]
+      ]
+     },
+     {
+      "k": "gk",
+      "p": [
+       [
+        "row",
+        [
+         "clk",
+         12,
+         0,
+         {
+          "lab": "at night",
+          "r": 80
+         }
+        ],
+        [
+         "clk",
+         12,
+         0,
+         {
+          "lab": "in the day",
+          "r": 80
+         }
+        ],
+        {
+         "gap": 50
+        }
+       ],
+       [
+        "eq",
+        "{b:2} times in 1 day",
+        36
+       ]
+      ]
+     },
+     {
+      "k": "gk",
+      "p": [
+       [
+        "t",
+        "A new day starts at:",
+        "k",
+        28
+       ],
+       [
+        "opt",
+        [
+         [
+          "12 at night",
+          "now"
+         ],
+         "12 in the day",
+         "8 in the morning"
+        ],
+        {
+         "per": 3
+        }
+       ]
+      ]
+     }
+    ],
+    "pic": {
+     "first": true,
+     "see": []
+    }
+   },
+   "materials": "1 toy clock",
+   "pick": [
+    0
+   ]
+  },
+  "youdo-3": {
+   "item": "dict(stars=2, prompt=\"The clock shows 9 o’clock. Circle both times in 1 day.\", svg=clock(9, 0, r=110), work=choices([\"9 in the morning\", \"9 at night\", \"noon\"]), a=\"9 in the morning and 9 at night\")",
+   "g": {
+    "intro": "In this problem we find the 2 times for 9 o’clock.",
+    "teach": "9 o’clock comes 2 times in 1 day: in the morning and at night.",
+    "how": [
+     "Read the clock: 9 o’clock.",
+     "Find 9 in the morning. Circle it.",
+     "Find 9 at night. Circle it.",
+     "Noon is 12, not 9."
+    ],
+    "say": "The clock shows 9. | 9 in the [morning] / and 9 at [night]: / *2 times* in 1 day.",
+    "tier": "Read each choice aloud. Ask, is it 9 o’clock? Say yes or no.",
+    "watch": "Circling only 1. Response: “It is 9 in the morning. When is it 9 again?”",
+    "concrete": [
+     "Set a toy clock to 9. Act out school: 9 in the morning.",
+     "Turn the hour hand around 1 time to 9.",
+     "Act out bed: 9 at night."
+    ],
+    "visual": [
+     "Draw a sun. Write 9 under it.",
+     "Draw a moon. Write 9 under it."
+    ],
+    "words": "The hour hand comes back to 9. Each time comes 2 times.",
+    "best": [
+     {
+      "k": "clock",
+      "time": "9:00",
+      "digital": false,
+      "hands": true
+     },
+     {
+      "k": "sorter",
+      "items": [
+       "in the morning",
+       "at night"
+      ],
+      "groups": [
+       "it is light",
+       "it is dark"
+      ],
+      "answers": [
+       0,
+       1
+      ],
+      "work": {
+       "do": "boxes",
+       "items": [
+        [
+         "word morning",
+         0,
+         "9 in the morning: we are at school"
+        ],
+        [
+         "word night",
+         1,
+         "9 at night: it is dark"
+        ]
+       ],
+       "boxes": [
+        "morning",
+        "night"
+       ],
+       "ask": "9 o’clock comes in the [morning]. Does it come again?",
+       "fin": "9 o’clock comes [2 times] in 1 day.",
+       "why": "The hour hand goes around 2 times in 1 day.",
+       "echo": "9 o’clock comes <b>2 times</b> in 1 day.",
+       "eq": [
+        "Morning and night:",
+        "2 times"
+       ],
+       "hot": 1
+      }
+     },
+     {
+      "k": "numberline",
+      "from": 0,
+      "to": 24,
+      "step": 1,
+      "labels": [
+       0,
+       6,
+       12,
+       18,
+       24
+      ],
+      "jumps": [
+       [
+        0,
+        12,
+        "12 hours"
+       ],
+       [
+        12,
+        24,
+        "12 hours"
+       ]
+      ],
+      "marks": [
+       {
+        "at": 9,
+        "label": "9"
+       },
+       {
+        "at": 21,
+        "label": "9"
+       }
+      ]
+     }
+    ]
+   },
+   "g3": {
+    "say": "Each time comes 2 times. Find both.",
+    "ask": "When is it 9 o’clock? When is it 9 again?",
+    "right": "9 in the morning and 9 at night",
+    "mistake": "Circles only 9 in the morning: finds 1 time, not 2."
+   },
+   "steps": {
+    "goal": "We find: the 2 times in 1 day when the clock shows 9.",
+    "steps": [
+     "The clock shows 9. It can be 9 in the morning.",
+     "The hour hand goes around. Now it is 9 at night.",
+     "Noon is 12, not 9.",
+     "So circle 9 in the morning and 9 at night."
+    ],
+    "why": "The hour hand goes around 2 times in 1 day.",
+    "say": [
+     "9 in the morning.",
+     "9 at night.",
+     "9 o’clock comes 2 times."
+    ],
+    "answer": "9 in the morning and 9 at night.",
+    "keep": [
+     {
+      "k": "gk",
+      "p": [
+       [
+        "clk",
+        9,
+        0,
+        {
+         "lab": "in the morning",
+         "r": 90
+        }
+       ]
+      ]
+     },
+     {
+      "k": "gk",
+      "p": [
+       [
+        "row",
+        [
+         "clk",
+         9,
+         0,
+         {
+          "lab": "in the morning",
+          "r": 80
+         }
+        ],
+        [
+         "clk",
+         9,
+         0,
+         {
+          "lab": "at night",
+          "r": 80
+         }
+        ],
+        {
+         "gap": 50
+        }
+       ]
+      ]
+     },
+     {
+      "k": "gk",
+      "p": [
+       [
+        "clk",
+        12,
+        0,
+        {
+         "lab": "noon is 12",
+         "r": 90
+        }
+       ]
+      ]
+     },
+     {
+      "k": "gk",
+      "p": [
+       [
+        "opt",
+        [
+         [
+          "9 in the morning",
+          "now"
+         ],
+         [
+          "9 at night",
+          "now"
+         ],
+         "noon"
+        ],
+        {
+         "per": 3
+        }
+       ]
+      ]
+     }
+    ],
+    "pic": {
+     "first": true,
+     "see": []
+    }
+   },
+   "materials": "1 toy clock",
+   "pick": [
+    0,
+    1
+   ]
+  }
+ }
+}

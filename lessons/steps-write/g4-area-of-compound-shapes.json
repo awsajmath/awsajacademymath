@@ -183,20 +183,23 @@
  "exit-1": {
   "goal": "We find: the area of the shape.",
   "steps": [
-   "The whole rectangle is 8 m by 6 m. The cut-out corner is inside it.",
-   "The whole rectangle: 6 rows of 8: 8 × 6 = 48 m².",
-   "Cut-out corner: 4 rows of 3: 3 × 4 = 12 m².",
-   "So 48 − 12 = 36. The area is 36 m²."
+   "The dashed lines show the whole rectangle: 10 m by 5 m.",
+   "The whole rectangle: 5 rows of 10: 10 × 5 = 50 m².",
+   "The cut-out: 2 rows of 4: 4 × 2 = 8 m².",
+   "So 50 − 8 = 42. The area is 42 m²."
   ],
   "why": "Find the whole area. Take away the part that is cut out.",
   "say": [
    "Find the whole area.",
-   "Take away the cut-out corner.",
-   "The area is 36 m²."
+   "Take away the cut-out.",
+   "The area is 42 m²."
   ],
-  "answer": "The area is 36 m².",
-  "note": "The answer key is empty. The answer (36 m²) is worked out from the card's numbers.",
-  "keep": [{"k": "shape", "shapes": [{"p": [[0, 0], [8, 0], [8, 6], [0, 6]], "sides": ["8 m", "", "", "6 m"], "cut": [[5, 2, 5, 6], [5, 2, 8, 2]]}]}, [{"k": "shape", "shapes": [{"p": [[0, 0], [8, 0], [8, 6], [0, 6]], "sides": ["8 m", "", "", "6 m"], "cut": [[5, 2, 5, 6], [5, 2, 8, 2]], "grid": true}], "h": 250}, {"k": "eq", "rows": ["8 × 6 = 48 m²"]}], [{"k": "shape", "shapes": [{"p": [[0, 0], [3, 0], [3, 4], [0, 4]], "sides": ["3 m", "4 m"], "grid": true, "c": "o", "t": "cut-out corner"}], "h": 250}, {"k": "eq", "rows": ["3 × 4 = 12 m²"]}], [{"k": "shape", "shapes": [{"p": [[0, 0], [8, 0], [8, 2], [5, 2], [5, 6], [0, 6]], "sides": ["8 m", "", "3 m", "4 m", "", "6 m"]}], "h": 250}, {"k": "eq", "rows": ["48 − 12 = 36 m²"]}]]
+  "answer": "The area is 42 m².",
+  "keep": [{"k": "shape", "shapes": [{"p": [[0, 0], [10, 0], [10, 5], [0, 5]], "sides": ["10 m", "", "", "5 m"], "cut": [[6, 3, 6, 5], [6, 3, 10, 3]]}]}, [{"k": "shape", "shapes": [{"p": [[0, 0], [10, 0], [10, 5], [0, 5]], "sides": ["10 m", "", "", "5 m"], "cut": [[6, 3, 6, 5], [6, 3, 10, 3]], "grid": true}], "h": 250}, {"k": "eq", "rows": ["10 × 5 = 50 m²"]}], [{"k": "shape", "shapes": [{"p": [[0, 0], [4, 0], [4, 2], [0, 2]], "sides": ["4 m", "2 m"], "grid": true, "c": "o", "t": "cut-out"}], "h": 220}, {"k": "eq", "rows": ["4 × 2 = 8 m²"]}], [{"k": "shape", "shapes": [{"p": [[0, 0], [10, 0], [10, 3], [6, 3], [6, 5], [0, 5]], "sides": ["10 m", "3 m", "4 m", "2 m", "6 m", "5 m"]}], "h": 250}, {"k": "eq", "rows": ["50 − 8 = 42 m²"]}]],
+  "pic": {"first": true, "see": []},
+  "boxes": [
+   "42"
+  ]
  },
  "youdo-1": {
   "goal": "We find: the area of the shape.",

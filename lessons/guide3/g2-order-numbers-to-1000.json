@@ -138,11 +138,11 @@
   },
   {
    "n": 16,
-   "say": "Start at the first star and go as far as you can.",
-   "ask": "Which number is smallest?",
+   "say": "Same hundreds for 384 and 348, so compare the tens.",
+   "ask": "What is the order, greatest first?",
    "look_for": {
-    "right": "125, 152, 215",
-    "mistake": "Puts 152 before 125: does not compare the tens."
+    "right": "438, 384, 348",
+    "mistake": "Writing the smallest first."
    }
   },
   {
@@ -159,17 +159,17 @@
    "say": "Mark your own work with a colored pen.",
    "ask": "Which number is smallest?",
    "look_for": {
-    "right": "1: 125, 152, 215 · 2: 258 , 528 , 852. The numbers are 258, 285, 528, 582, 825 and 852.",
+    "right": "1: 438, 384, 348 · 2: 258 , 528 , 852. The numbers are 258, 285, 528, 582, 825 and 852.",
     "mistake": "Puts 152 before 125: does not compare the tens."
    }
   },
   {
    "n": 19,
    "say": "Work alone, then check how you feel.",
-   "ask": "What is the order, smallest first?",
+   "ask": "Which number is first: smallest or greatest?",
    "look_for": {
-    "right": "405, 412, 429, 718",
-    "mistake": "Ordering by the ones."
+    "right": "405, 412, 718 · 718, 412, 405",
+    "mistake": "Writes 412 before 405: compares the ones, 2 and 5."
    }
   },
   {
@@ -192,11 +192,11 @@
   },
   {
    "n": 22,
-   "say": "Same hundreds for 384 and 348, so compare the tens.",
-   "ask": "What is the order, greatest first?",
+   "say": "Start at the first star and go as far as you can.",
+   "ask": "Which number is smallest?",
    "look_for": {
-    "right": "438, 384, 348",
-    "mistake": "Writing the smallest first."
+    "right": "125, 152, 215",
+    "mistake": "Puts 152 before 125: does not compare the tens."
    }
   },
   {

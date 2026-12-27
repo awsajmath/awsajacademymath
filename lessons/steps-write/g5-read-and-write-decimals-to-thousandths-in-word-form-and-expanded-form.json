@@ -196,21 +196,26 @@
   "answer": "7 tenths"
  },
  "youdo-1": {
-  "asks": {"n": 4, "2": "Which place is the 5 in? Does its value need a 0 first?"},
-  "goal": "We find: 0.25 in expanded form.",
+  "goal": "We find: 3.648 in expanded form with fractions.",
   "steps": [
-   "Write 0.25 in a place value chart.",
-   "The 2 is in the tenths: write 0, the point, then the digit.",
-   "The 5 is in the hundredths: write 0, the point, a 0 for the tenths, then the digit.",
-   "So 0.25 = 0.2 + 0.05."
+   "Write 3.648 in a chart: 3 ones, 6 tenths, 4 hundredths, 8 thousandths.",
+   "6 tenths is 6 × 1/10.",
+   "4 hundredths is 4 × 1/100. 8 thousandths is 8 × 1/1000.",
+   "So the boxes are 6, 4 and 8."
   ],
-  "why": "Each digit is worth that many of its column: 0.25 = 0.2 + 0.05.",
+  "why": "The digit says how many. The fraction names the place.",
   "say": [
-   "Find each digit's column.",
-   "Write each value.",
-   "0.25 = 0.2 + 0.05."
+   "Each digit times its place.",
+   "6 tenths, 4 hundredths, 8 thousandths."
   ],
-  "answer": "0.25 = 0.2 + 0.05."
+  "answer": "3 × 1 + 6 × 1/10 + 4 × 1/100 + 8 × 1/1000",
+  "pic": {"first": true, "see": []},
+  "keep": [{"k": "pv", "cols": "O . t h th", "rows": ["3.648"]}, [{"k": "pv", "cols": "O . t h th", "rows": ["3.648"], "hl": ["t"], "h": 170}, {"k": "eq", "rows": ["6 × 1/10"]}], [{"k": "pv", "cols": "O . t h th", "rows": ["3.648"], "hl": ["h", "th"], "h": 170}, {"k": "eq", "rows": ["4 × 1/100 + 8 × 1/1000"], "size": 30}], [{"k": "pv", "cols": "O . t h th", "rows": ["3.648"], "h": 170}, {"k": "gk", "p": [["eq", "3 × 1 + {b:6} × 1/10 + {b:4} × 1/100 + {b:8} × 1/1000", 28]]}]],
+  "boxes": [
+   "6",
+   "4",
+   "8"
+  ]
  },
  "youdo-3": {
   "asks": {"n": 4, "3": "How do we say 637 with the word \"thousandths\"?"},
@@ -246,22 +251,29 @@
   "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["? = ?"]}]]], "write": [[{"k": "own", "h": 120}, {"k": "pv", "cols": "O . t h th", "rows": ["6.___"]}, {"k": "eq", "rows": ["six and ? = ?"]}], [{"k": "own", "h": 120}, {"k": "pv", "cols": "O . t h th", "rows": ["6.___"]}, {"k": "eq", "rows": ["six and forty-two thousandths = ?"]}], [{"k": "own", "h": 120}, {"k": "pv", "cols": "O . t h th", "rows": ["6.042"]}, {"k": "eq", "rows": ["six and forty-two thousandths = ?"]}], [{"k": "own"}, {"k": "eq", "rows": ["six and forty-two thousandths = 6.042", "forty-two and six thousandths = 42.006"]}]]}
  },
  "exit-0": {
-  "asks": {"n": 4, "3": "What are the tenths, hundredths and thousandths digits?"},
-  "goal": "We find: 5.093 in expanded form with fractions.",
+  "goal": "We find: 5.093 in expanded form with fractions, then in words.",
   "steps": [
    "Write 5.093 in a place value chart.",
-   "Each digit times its place: ones × 1, tenths × 1/10, hundredths × 1/100, thousandths × 1/1000.",
-   "Look at the tenths, hundredths and thousandths digits. Each one goes in a box.",
-   "So the boxes are 0, 9 and 3."
+   "Each digit times its place: 0 × 1/10, 9 × 1/100, 3 × 1/1000.",
+   "Words: say the whole number, then “and”.",
+   "Read the digits after the point: 093 is 93. The last place is thousandths.",
+   "So the boxes are 0, 9, 3 and 93. In words: five and ninety-three thousandths."
   ],
-  "why": "Each digit is worth that many of its place: 1, 1/10, 1/100 or 1/1000.",
+  "why": "Each digit is worth that many of its place. 9 hundredths and 3 thousandths are 93 thousandths.",
   "say": [
    "Each digit times its place.",
-   "Write each digit in its box."
+   "Whole number, then “and”.",
+   "Then say “thousandths”."
   ],
-  "answer": "5.093 = 5 × 1 + 0 × 1/10 + 9 × 1/100 + 3 × 1/1000.",
-  "note": "Empty Exit key; the answer is worked out from the card. The 0 tenths is written as 0 × 1/10, as the card's teaching point shows.",
-  "keep": [{"k": "pv", "cols": "O . t h th", "rows": ["5.093"]}, [{"k": "pv", "cols": "O . t h th", "rows": ["5.093"], "h": 170}, {"k": "eq", "rows": ["5.093 = 5 × 1 + ? × 1/10", "+ ? × 1/100 + ? × 1/1000"], "size": 32}], [{"k": "pv", "cols": "O . t h th", "rows": ["5.093"], "hl": ["t", "h", "th"], "h": 170}, {"k": "eq", "rows": ["5.093 = 5 × 1 + ? × 1/10", "+ ? × 1/100 + ? × 1/1000"], "size": 32}], [{"k": "pv", "cols": "O . t h th", "rows": ["5.093"], "hl": ["t", "h", "th"], "h": 170}, {"k": "gk", "p": [["eq", "5.093 = 5 × 1 + {b:0} × 1/10", 32], ["eq", "+ {b:9} × 1/100 + {b:3} × 1/1000", 32]]}]]
+  "answer": "5 × 1 + 0 × 1/10 + 9 × 1/100 + 3 × 1/1000. Five and ninety-three thousandths.",
+  "pic": {"first": true, "see": []},
+  "keep": [{"k": "pv", "cols": "O . t h th", "rows": ["5.093"]}, [{"k": "pv", "cols": "O . t h th", "rows": ["5.093"], "hl": ["t", "h", "th"], "h": 170}, {"k": "eq", "rows": ["0 × 1/10 + 9 × 1/100", "+ 3 × 1/1000"], "size": 32}], [{"k": "pv", "cols": "O . t h th", "rows": ["5.093"], "hl": ["O"], "h": 170}, {"k": "eq", "rows": ["5 and ..."]}], [{"k": "pv", "cols": "O . t h th", "rows": ["5.093"], "hl": ["t", "h", "th"], "h": 170}, {"k": "eq", "rows": ["? thousandths"]}], [{"k": "pv", "cols": "O . t h th", "rows": ["5.093"], "h": 150}, {"k": "gk", "p": [["eq", "5 × 1 + {b:0} × 1/10 + {b:9} × 1/100 + {b:3} × 1/1000", 28]]}, {"k": "gk", "p": [["eq", "5 and {b:93} thousandths", 32]]}]],
+  "boxes": [
+   "0",
+   "9",
+   "3",
+   "93"
+  ]
  },
  "youdo-2": {
   "goal": "We find: 3 + 0.4 + 0.06 as one number.",

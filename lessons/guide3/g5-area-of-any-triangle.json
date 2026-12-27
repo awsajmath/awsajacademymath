@@ -84,11 +84,11 @@
   },
   {
    "n": 10,
-   "say": "The height meets the base at a right angle.",
-   "ask": "What are the base and the height?",
+   "say": "Double the area to get the rectangle.",
+   "ask": "What is the height?",
    "look_for": {
-    "right": "base 6 cm, height 4 cm, area 12 square cm",
-    "mistake": "Using 7 cm, the slanted side."
+    "right": "The rectangle is 24 square cm. 8 × ___ = 24, so the height is 3 cm.",
+    "mistake": "Writing 1.5 by dividing 12 by 8."
    }
   },
   {
@@ -120,11 +120,11 @@
   },
   {
    "n": 14,
-   "say": "Double the area to get the rectangle.",
-   "ask": "What is the height?",
+   "say": "The height meets the base at a right angle.",
+   "ask": "What are the base and the height?",
    "look_for": {
-    "right": "The rectangle is 24 square cm. 8 × ___ = 24, so the height is 3 cm.",
-    "mistake": "Writing 1.5 by dividing 12 by 8."
+    "right": "base 6 cm, height 4 cm, area 12 square cm",
+    "mistake": "Using 7 cm, the slanted side."
    }
   },
   {

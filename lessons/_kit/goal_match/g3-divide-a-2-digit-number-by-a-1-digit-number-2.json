@@ -1,0 +1,315 @@
+{
+ "id": "G3_Divide_2digit_by_1digit_2",
+ "module": "g3_divide_2digit_by_1digit_2",
+ "gap": "Exit question 2 asked only for full boxes. The goal says: say the remainder. No I Do has a story that hides the remainder.",
+ "new": {
+  "exit-1": {
+   "item": "dict(wide=True, prompt=\"Sara has 44 dates. She puts 6 in each box.\", work=AN(fr(f\"{BOX} full boxes\") + fr(f\"{BOX} dates left over\"), \"7\", \"2\"), a=\"7 full boxes, 2 dates left over (44 ÷ 6 = 7 r 2)\")",
+   "g": {
+    "intro": "In this problem Sara puts dates in boxes.",
+    "teach": "7 boxes of 6 is 42. 2 dates are left over. 44 ÷ 6 = 7 r 2.",
+    "how": [
+     "How many 6s are in 44? 7 × 6 = 42.",
+     "44 − 42 = 2 left over.",
+     "7 full boxes, 2 dates left over."
+    ],
+    "say": "What is left over / is the *remainder*. | 44 ÷ 6 = [7 r 2]. / [7] full boxes, / [2] dates left over.",
+    "tier": "Do 14 dates first: 2 full boxes, 2 left over.",
+    "watch": "Writing 8 full boxes. Response: “Is the last box full?”",
+    "concrete": [
+     "Count out 44 counters. They are the dates.",
+     "Put 6 in each cup until you cannot fill one more.",
+     "Count the full cups. Count the counters left."
+    ],
+    "visual": [
+     "Draw a number line from 0 to 48.",
+     "Jump in 6s. Stop before you pass 44.",
+     "Count the jumps. Count on from 42 to 44."
+    ],
+    "words": "How many full boxes? How many are left over?",
+    "best": [
+     {
+      "k": "equalgroups",
+      "groups": 7,
+      "each": 6,
+      "total": 44,
+      "remainder": 2
+     },
+     {
+      "k": "sharemat",
+      "total": 44,
+      "each": 6,
+      "mode": "group",
+      "plate": "box",
+      "answer": 7
+     },
+     {
+      "k": "multchart",
+      "col": 6,
+      "hit": [
+       7,
+       6
+      ]
+     }
+    ]
+   },
+   "g3": {
+    "say": "Do the exit ticket on your own.",
+    "ask": "How many dates are left over?",
+    "right": "1: 15 r 2 · 2: 7 full boxes, 2 left over",
+    "mistake": "Writes 8 full boxes: counts the 2 dates as a box."
+   },
+   "steps": {
+    "goal": "We find: how many full boxes, and how many dates are left over.",
+    "steps": [
+     "Draw a number line. Mark 44.",
+     "Jump 6 at a time: 6, 12, 18 ... 42. Count the jumps: 7 full boxes.",
+     "The next jump passes 44. From 42 to 44 is 2. They are left over.",
+     "So 44 ÷ 6 = 7 r 2: 7 full boxes, 2 dates left over."
+    ],
+    "why": "Each jump is 1 full box of 6. The gap at the end is the remainder.",
+    "say": [
+     "Jump 6 at a time.",
+     "Count the jumps: 7.",
+     "2 dates are left over."
+    ],
+    "answer": "44 ÷ 6 = 7 r 2. 7 full boxes, 2 dates left over.",
+    "keep": [
+     {
+      "k": "line",
+      "lo": 0,
+      "hi": 48,
+      "step": 6,
+      "lab": [
+       0,
+       6,
+       12,
+       18,
+       24,
+       30,
+       36,
+       42
+      ],
+      "pts": [
+       [
+        44,
+        "44",
+        "r"
+       ]
+      ],
+      "jumps": []
+     },
+     {
+      "k": "line",
+      "lo": 0,
+      "hi": 48,
+      "step": 6,
+      "lab": [
+       0,
+       6,
+       12,
+       18,
+       24,
+       30,
+       36,
+       42
+      ],
+      "pts": [
+       [
+        44,
+        "44",
+        "r"
+       ]
+      ],
+      "jumps": [
+       [
+        0,
+        6,
+        "6"
+       ],
+       [
+        6,
+        12,
+        "6"
+       ],
+       [
+        12,
+        18,
+        "6"
+       ],
+       [
+        18,
+        24,
+        "6"
+       ],
+       [
+        24,
+        30,
+        "6"
+       ],
+       [
+        30,
+        36,
+        "6"
+       ],
+       [
+        36,
+        42,
+        "6"
+       ]
+      ]
+     },
+     {
+      "k": "line",
+      "lo": 0,
+      "hi": 48,
+      "step": 6,
+      "lab": [
+       0,
+       6,
+       12,
+       18,
+       24,
+       30,
+       36,
+       42
+      ],
+      "pts": [
+       [
+        44,
+        "44",
+        "r"
+       ]
+      ],
+      "jumps": [
+       [
+        0,
+        6,
+        "6"
+       ],
+       [
+        6,
+        12,
+        "6"
+       ],
+       [
+        12,
+        18,
+        "6"
+       ],
+       [
+        18,
+        24,
+        "6"
+       ],
+       [
+        24,
+        30,
+        "6"
+       ],
+       [
+        30,
+        36,
+        "6"
+       ],
+       [
+        36,
+        42,
+        "6"
+       ]
+      ],
+      "shade": [
+       [
+        42,
+        44,
+        "r"
+       ]
+      ]
+     },
+     [
+      {
+       "k": "line",
+       "lo": 0,
+       "hi": 48,
+       "step": 6,
+       "lab": [
+        0,
+        6,
+        12,
+        18,
+        24,
+        30,
+        36,
+        42
+       ],
+       "pts": [
+        [
+         44,
+         "44",
+         "r"
+        ]
+       ],
+       "jumps": [
+        [
+         0,
+         6,
+         "6"
+        ],
+        [
+         6,
+         12,
+         "6"
+        ],
+        [
+         12,
+         18,
+         "6"
+        ],
+        [
+         18,
+         24,
+         "6"
+        ],
+        [
+         24,
+         30,
+         "6"
+        ],
+        [
+         30,
+         36,
+         "6"
+        ],
+        [
+         36,
+         42,
+         "6"
+        ]
+       ],
+       "shade": [
+        [
+         42,
+         44,
+         "r"
+        ]
+       ],
+       "h": 230
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "44 ÷ 6 = 7 r 2"
+       ]
+      }
+     ]
+    ],
+    "pic": {
+     "first": true,
+     "see": []
+    }
+   },
+   "line": "Fills 7 boxes and names the remainder: 2.",
+   "materials": "44 counters, 8 cups"
+  }
+ }
+}

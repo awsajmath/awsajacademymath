@@ -240,23 +240,24 @@
   "answer": "6,241 < 62,401 < 62,410 < 64,210."
  },
  "exit-0": {
-  "asks": {"n": 5, "2": "Which column is the first with different digits?"},
-  "goal": "We find: <, > or = for 418,532 and 418,352.",
+  "asks": {"n": 4, "2": "Which place is the first with different digits?"},
+  "boxes": [
+   ">"
+  ],
+  "goal": "We find: <, > or = for 48,532 and 48,352.",
   "steps": [
    "Line up the digits. Start at the left.",
-   "The hundred thousands, ten thousands and thousands are the same.",
+   "The ten thousands and the thousands are the same.",
    "Compare the hundreds: 5 and 3.",
-   "5 is greater than 3.",
-   "So write >: 418,532 > 418,352."
+   "So write >: 48,532 > 48,352."
   ],
   "why": "The first different column decides: 5 hundreds is more than 3 hundreds.",
   "say": [
    "Start at the left.",
    "First different column: the hundreds.",
-   "418,532 is greater than 418,352."
+   "48,532 is greater than 48,352."
   ],
-  "answer": "418,532 > 418,352.",
-  "note": "Answer key is empty; the answer is worked out from the card numbers."
+  "answer": "48,532 > 48,352."
  },
  "exit-1": {
   "asks": {"n": 5, "3": "908 and 972 have the same hundreds. What do we compare next?"},

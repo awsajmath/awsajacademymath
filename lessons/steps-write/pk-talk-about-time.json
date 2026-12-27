@@ -283,29 +283,21 @@
   }
  },
  "wedo-3": {
-  "asks": {"n": 3, "2": "Which toast cooked less: light or dark?"},
-  "goal": "We find: the toast that was in for a short time.",
+  "goal": "We find: yesterday and tomorrow.",
   "steps": [
-   "Look at the 2 pieces of toast.",
-   "Look at the color of each one.",
-   "So circle the light toast. It was in a short time."
+   "Today is Monday. Find Monday.",
+   "Go back 1 day. That is yesterday.",
+   "So yesterday was Sunday and tomorrow is Tuesday."
   ],
-  "why": "A longer time in the toaster makes darker toast.",
+  "why": "Yesterday is before today. Tomorrow is after today.",
   "say": [
-   "Light toast: a short time.",
-   "Dark toast: a long time."
+   "Today is Monday.",
+   "Yesterday was Sunday.",
+   "Tomorrow is Tuesday."
   ],
-  "answer": "The light toast on the left was in the toaster for a short time. Circle it.",
-  "pic": {
-   "fp": "1qjorkc",
-   "first": true,
-   "see": [],
-   "write": [
-    {"k": "own", "crop": [-3.8, -3.8, 369.8, 175.5]},
-    {"k": "own", "marks": [["ring", 7, 7, 154, 154], ["ring", 205, 7, 154, 154]], "crop": [-3.8, -3.8, 369.8, 175.5]},
-    {"k": "own", "marks": [["path", "M15 1h138a14 14 0 0 1 14 14v138a14 14 0 0 1 -14 14h-138a14 14 0 0 1 -14 -14v-138a14 14 0 0 1 14 -14Z", "b"]], "crop": [-3.8, -3.8, 369.8, 175.5]}
-   ]
-  }
+  "answer": "Yesterday was Sunday. Tomorrow is Tuesday.",
+  "keep": [{"k": "own", "marks": [["ring", 101, 2, 94, 142]], "crop": [-6, -52, 692, 204]}, {"k": "own", "marks": [["ring", 101, 2, 94, 142], ["path", "M148 -2Q100.0 -46 62 -8", "o"], ["path", "M70 -20L58 -5L76 -4", "o"], ["ring", 5, 2, 94, 142, "b"]], "crop": [-6, -52, 692, 204]}, {"k": "own", "marks": [["path", "M148 -2Q100.0 -46 62 -8", "o"], ["path", "M70 -20L58 -5L76 -4", "o"], ["path", "M148 -2Q196.0 -46 234 -8", "o"], ["path", "M226 -20L238 -5L220 -4", "o"], ["ring", 5, 2, 94, 142, "b"], ["ring", 197, 2, 94, 142, "b"]], "crop": [-6, -52, 692, 204]}],
+  "pic": {"first": true, "see": []}
  },
  "youdo-0": {
   "asks": {"n": 3, "2": "Which timer has no sand on top?"},
@@ -349,29 +341,21 @@
   "answer": "Yesterday was Thursday. Circle Thursday."
  },
  "exit-0": {
-  "goal": "We find: which day was yesterday.",
+  "goal": "We find: yesterday and tomorrow.",
   "steps": [
-   "Today is Wednesday. Find Wednesday.",
-   "Go back 1 day. Which day is it?",
-   "So circle Tuesday. Tuesday was yesterday."
+   "Today is Thursday. Find Thursday.",
+   "Go back 1 day. That is yesterday.",
+   "So yesterday was Wednesday and tomorrow is Friday."
   ],
-  "why": "Yesterday is the day before today.",
+  "why": "Yesterday is before today. Tomorrow is after today.",
   "say": [
-   "Today is Wednesday.",
-   "Go back 1 day.",
-   "Yesterday was Tuesday."
+   "Today is Thursday.",
+   "Yesterday was Wednesday.",
+   "Tomorrow is Friday."
   ],
-  "answer": "Yesterday was Tuesday. Circle Tuesday.",
-  "pic": {
-   "fp": "1qoyeh2",
-   "first": true,
-   "see": [],
-   "write": [
-    {"k": "own", "marks": [["ring", 288, 0, 104, 146]], "crop": [0.0, -5.7, 680.0, 155.7]},
-    {"k": "own", "marks": [["ring", 192, 0, 104, 146]], "crop": [0.0, -5.7, 680.0, 155.7]},
-    {"k": "own", "marks": [["path", "M207 1h74a14 14 0 0 1 14 14v116a14 14 0 0 1 -14 14h-74a14 14 0 0 1 -14 -14v-116a14 14 0 0 1 14 -14Z", "b"]], "crop": [0.0, -5.7, 680.0, 155.7]}
-   ]
-  }
+  "answer": "Yesterday was Wednesday. Tomorrow is Friday.",
+  "keep": [{"k": "own", "marks": [["ring", 389, 2, 94, 142]], "crop": [-6, -52, 692, 204]}, {"k": "own", "marks": [["ring", 389, 2, 94, 142], ["path", "M436 -2Q388.0 -46 350 -8", "o"], ["path", "M358 -20L346 -5L364 -4", "o"], ["ring", 293, 2, 94, 142, "b"]], "crop": [-6, -52, 692, 204]}, {"k": "own", "marks": [["path", "M436 -2Q388.0 -46 350 -8", "o"], ["path", "M358 -20L346 -5L364 -4", "o"], ["path", "M436 -2Q484.0 -46 522 -8", "o"], ["path", "M514 -20L526 -5L508 -4", "o"], ["ring", 293, 2, 94, 142, "b"], ["x", 500, 62, 64, 64]], "crop": [-6, -52, 692, 204]}],
+  "pic": {"first": true, "see": []}
  },
  "youdo-1": {
   "goal": "We find: how many marbles Huda collected.",

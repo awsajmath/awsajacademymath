@@ -65,22 +65,30 @@
   "answer": "504 − 238 = 266."
  },
  "exit-0": {
-  "asks": {"n": 3, "2": "Start at 1.2 and count on. What is in each box?"},
-  "goal": "We find: the numbers in the boxes, counting in tenths.",
+  "asks": {"n": 5, "3": "Share 20 tenths into 5 equal parts. How big is each part?"},
+  "goal": "We find: the missing numbers, and what each interval on line 2 is worth.",
   "steps": [
-   "1 to 2 has 10 equal intervals. Each interval is 0.1 (1 tenth).",
-   "Start at 1.2. Count on 0.1 for each jump to each box. Say each number.",
-   "So 1.3, 1.4, 1.5. The boxes are 1.3, 1.4 and 1.5."
+   "Line 1: 1 to 2 has 10 equal intervals. Each one is 0.1.",
+   "Start at 1.2. Count on: 1.3, 1.4, 1.5.",
+   "Line 2: 0 to 2 has 5 equal intervals.",
+   "2 wholes are 20 tenths. Share 20 tenths into 5: 4 tenths each.",
+   "So the boxes are 1.3, 1.4 and 1.5. Each interval on line 2 is 0.4."
   ],
-  "why": "10 tenths make 1 whole. Each jump from 1 to 2 is 0.1.",
+  "why": "Count the intervals first. Then share the tenths into that many equal parts.",
   "say": [
-   "Each jump is 0.1.",
-   "I count on from 1.2.",
-   "Say each number."
+   "1.3, 1.4, 1.5.",
+   "Share 20 tenths into 5.",
+   "Each interval is 0.4."
   ],
-  "answer": "The boxes are 1.3, 1.4 and 1.5.",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
-  "keep": [{"k": "line", "lo": 1, "hi": 2, "step": 0.1, "ask": [1.3, 1.4, 1.5], "jumps": [[1, 1.1, "0.1"]]}, {"k": "line", "lo": 1, "hi": 2, "step": 0.1, "ask": [1.3, 1.4, 1.5], "ring": [1.2], "jumps": [[1.2, 1.3, "+0.1"], [1.3, 1.4, "+0.1"], [1.4, 1.5, "+0.1"]]}, {"k": "line", "lo": 1, "hi": 2, "step": 0.1, "ring": [1.3, 1.4, 1.5], "jumps": [[1.2, 1.3, "+0.1"], [1.3, 1.4, "+0.1"], [1.4, 1.5, "+0.1"]]}]
+  "answer": "1.3, 1.4, 1.5. Each interval is 0.4.",
+  "boxes": [
+   "1.3",
+   "1.4",
+   "1.5",
+   "0.4"
+  ],
+  "keep": [{"k": "line", "lo": 1, "hi": 2, "step": 0.1, "ask": [1.3, 1.4, 1.5], "jumps": [[1, 1.1, "0.1"]]}, {"k": "line", "lo": 1, "hi": 2, "step": 0.1, "ring": [1.3, 1.4, 1.5], "jumps": [[1.2, 1.3, "+0.1"], [1.3, 1.4, "+0.1"], [1.4, 1.5, "+0.1"]]}, {"k": "line", "lo": 0, "hi": 2, "step": 0.4, "lab": [0, 2], "jumps": [[0.0, 0.4, "1"], [0.4, 0.8, "2"], [0.8, 1.2, "3"], [1.2, 1.6, "4"], [1.6, 2.0, "5"]]}, {"k": "bar", "rows": [{"n": [5, 4, "4", "b"], "top": "20 tenths"}]}, {"k": "line", "lo": 0, "hi": 2, "step": 0.4, "lab": [0, 0.4, 0.8, 1.2, 1.6, 2], "jumps": [[0.0, 0.4, "0.4"], [0.4, 0.8, "0.4"], [0.8, 1.2, "0.4"], [1.2, 1.6, "0.4"], [1.6, 2.0, "0.4"]]}],
+  "pic": {"first": true, "see": []}
  },
  "exit-1": {
   "asks": {"n": 4, "3": "Share 10 tenths into 5 equal parts. How much is each interval?"},
