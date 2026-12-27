@@ -259,38 +259,21 @@
   "pic": {"fp": "1m2ra23", "make": [["Build 4,821. Count the hundreds: 8. 5 or more rounds up.", {"k": "pv", "cols": "Th H T O", "cnt": [{"Th": 4, "H": 8, "T": 2, "O": 1}], "hl": ["H"]}], ["Put 1 more thousand. Take the small counters off. Now it is 5 thousands.", {"k": "pv", "cols": "Th H T O", "cnt": [{"Th": 5}], "add": {"Th": 1}}], ["Build 3,109. Count the hundreds: 1. It stays at 3 thousands.", {"k": "pv", "cols": "Th H T O", "cnt": [{"Th": 3, "H": 1, "O": 9}], "hl": ["H"]}], ["Put the 5 thousands and the 3 thousands together. Are there 8?", {"k": "pv", "cols": "Th H T O", "cnt": [{"Th": 5}, {"Th": 3}]}]], "see": [["Find 4,821. It is past halfway. It rounds up to 5,000.", {"k": "line", "lo": 4000, "hi": 5000, "step": 100, "lab": "ends", "pts": [[4821, "4,821"]], "half": 4500}], ["Find 3,109. It is before halfway. It rounds to 3,000.", {"k": "line", "lo": 3000, "hi": 4000, "step": 100, "lab": "ends", "pts": [[3109, "3,109"]], "half": 3500}], ["Jump 5,000. Then jump 3,000 more. Where do you land?", {"k": "line", "lo": 0, "hi": 10000, "step": 1000, "lab": [0, 5000, 10000], "jumps": [[0, 5000, "5,000"], [5000, 8000, "3,000"]], "ask": [8000]}], ["So add 5,000 and 3,000. Circle True if the total is 8,000. Circle False if it is not.", [{"k": "eq", "rows": ["5,000 + 3,000 = ?"]}, {"k": "cards", "items": ["True", "False"]}]]], "write": [{"k": "rnd", "rd": {"kind": "est", "it": [["4,821", 3], ["3,109", 3]], "op": "+"}, "at": 0}, {"k": "rnd", "rd": {"kind": "est", "it": [["4,821", 3], ["3,109", 3]], "op": "+"}, "at": 1}, {"k": "rnd", "rd": {"kind": "est", "it": [["4,821", 3], ["3,109", 3]], "op": "+"}, "at": 2}, {"k": "rnd", "rd": {"kind": "est", "it": [["4,821", 3], ["3,109", 3]], "op": "+"}, "at": 3}, {"k": "rnd", "rd": {"kind": "est", "it": [["4,821", 3], ["3,109", 3]], "op": "+"}, "at": 4}, {"k": "rnd", "rd": {"kind": "est", "it": [["4,821", 3], ["3,109", 3]], "op": "+"}, "at": 5}, {"k": "rnd", "rd": {"kind": "est", "it": [["4,821", 3], ["3,109", 3]], "op": "+"}, "at": "end"}]}
  },
  "youdo-6": {
-  "goal": "We decide: can all the children fit on the bus for sure?",
+  "goal": "We find: 2 ways that work.",
   "steps": [
-   "About 30 can mean 25 up to 34.",
-   "About 40 can mean 35 up to 44.",
-   "The most is 34 + 44 = 78.",
-   "78 is more than 75 seats.",
-   "So circle No. There could be 78 children."
+   "Find 2 tens that make 70: 30 and 40.",
+   "Pick a number that rounds to 30: 32.",
+   "Pick a number that rounds to 40: 41.",
+   "So 32 + 41 is about 70."
   ],
-  "why": "Rounded numbers hide the real ones: 34 and 44 children would need 78 seats.",
+  "why": "Many numbers round to the same ten.",
   "say": [
-   "30 could be 34.",
-   "40 could be 44.",
-   "34 + 44 = 78.",
-   "They may not fit."
+   "Round first.",
+   "Then add.",
+   "32 + 41 → 30 + 40"
   ],
-  "answer": "No. Class A could have 34 and class B 44: 78 is more than 75.",
-  "pic": {
-   "fp": "vxh3vo",
-   "make": [
-    ["Class A is about 30. Make 34: 3 tens and 4 ones. It still rounds to 30.", {"k": "pv", "cols": "T O", "cnt": [{"T": 3, "O": 4}]}],
-    ["Class B is about 40. Make 44: 4 tens and 4 ones. It still rounds to 40.", {"k": "pv", "cols": "T O", "cnt": [{"T": 3, "O": 4}, {"T": 4, "O": 4}]}],
-    ["Put both classes together. Count the tens. Count the ones. Are 75 seats enough?", [{"k": "pv", "cols": "T O", "cnt": [{"T": 7, "O": 8}]}, {"k": "eq", "rows": ["75 seats"]}]]
-   ],
-   "see": [
-    ["Read the story two times. Circle 30, 40 and 75.", {"k": "story", "nums": ["about 30", "about 40", "75 seats"], "q": "Can all the children fit for sure?"}],
-    ["Class A: these numbers all round to 30. The greatest is 34.", {"k": "line", "lo": 20, "hi": 40, "step": 1, "lab": [20, 25, 30, 34, 40], "shade": [[25, 34, "y"]], "pts": [[34, "most"]]}],
-    ["Class B: these numbers all round to 40. The greatest is 44.", {"k": "line", "lo": 30, "hi": 50, "step": 1, "lab": [30, 35, 40, 44, 50], "shade": [[35, 44, "y"]], "pts": [[44, "most"]]}],
-    ["Think of the most children: 34 and 44. Draw a bar for the 75 seats under them.", {"k": "bar", "rows": [{"lab": "children", "top": "?", "parts": [[34, "34", "o"], [44, "44", "g"]]}, {"lab": "seats", "parts": [[75, "75", "w"]]}]}],
-    ["So decide: is there always a seat for every child? Circle Yes or No. Write why.", {"+": 1}]
-   ]
-  },
-  "fill": ["78"]
+  "answer": "32 + 41 → 30 + 40 · 18 + 52 → 20 + 50. Check: round each number. The 2 tens add to 70.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["? + ? → 30 + 40"]}]], "write": [{"k": "eq", "rows": ["? + ? → 30 + 40"]}, {"k": "eq", "rows": ["32 + ? → 30 + 40"]}, {"k": "eq", "rows": ["32 + 41 → 30 + 40"]}, {"k": "eq", "rows": ["32 + 41 → 30 + 40", "18 + 52 → 20 + 50"]}]}
  },
  "exit-0": {
   "goal": "We find: an estimate of 6,789 + 2,870.",

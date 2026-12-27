@@ -329,19 +329,19 @@
  "youdo-7": {
   "goal": "We find: 2 ways that work.",
   "steps": [
-   "24 ÷ 4 = 6, and 6 × 3 = 18.",
-   "The other side must be 18 too.",
-   "18 is 1 half of 36.",
-   "So 3 fourths of 24 = 1 half of 36."
+   "1 half of the number is 18.",
+   "The other half is 18 too.",
+   "18 + 18 = 36.",
+   "So 1/2 of 36 = 18."
   ],
-  "why": "Different fractions of different amounts can be equal.",
+  "why": "Equal parts make the whole.",
   "say": [
-   "Find the left side first.",
-   "It is 18.",
-   "3/4 of 24 = 1/2 of 36"
+   "Divide by the denominator.",
+   "Multiply by the numerator.",
+   "1/2 of 36 = 18"
   ],
-  "answer": "3/4 of 24 = 1/2 of 36 · 3/4 of 24 = 2/3 of 27. Check: both sides must be 18.",
-  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["3/4 of 24 = ?/? of ?"]}]], "write": [{"k": "eq", "rows": ["3/4 of 24 = ?/? of ?"]}, {"k": "eq", "rows": ["3/4 of 24 = ?/? of ?"]}, {"k": "eq", "rows": ["3/4 of 24 = 1/? of 36"]}, {"k": "eq", "rows": ["3/4 of 24 = 1/2 of 36", "3/4 of 24 = 2/3 of 27"]}]}
+  "answer": "1/2 of 36 = 18 · 2/3 of 27 = 18. 3 fourths of 24 and 1 third of 54 work too.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["1/2 of ? = 18"]}]], "write": [{"k": "eq", "rows": ["1/2 of ? = 18"]}, {"k": "eq", "rows": ["1/2 of ? = 18"]}, {"k": "eq", "rows": ["1/2 of 36 = 18"]}, {"k": "eq", "rows": ["1/2 of 36 = 18", "2/3 of 27 = 18"]}]}
  },
  "warm-1": {
   "goal": "We find: the perimeter of the square.",

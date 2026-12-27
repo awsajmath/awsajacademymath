@@ -460,18 +460,18 @@
  "youdo-8": {
   "goal": "We find: 2 ways that work.",
   "steps": [
-   "600 − 400 = 200 and 600 − 350 = 250.",
-   "So pick a number between 350 and 400: 365.",
-   "600 is 5 hundreds, 9 tens and 10 ones.",
-   "So 600 − 365 = 235."
+   "Pick 2 digits: 4 and 5. The number is 345.",
+   "600 has no tens and no ones. Exchange 1 hundred, then 1 ten.",
+   "10 − 5 = 5, 9 − 4 = 5 and 5 − 3 = 2.",
+   "So 600 − 345 = 255."
   ],
-  "why": "Taking away more gives a smaller answer.",
+  "why": "600 is 5 hundreds, 9 tens and 10 ones.",
   "say": [
-   "600 has no tens and no ones.",
-   "Exchange a hundred first.",
-   "600 − 365 = 235"
+   "Exchange 1 hundred.",
+   "Then exchange 1 ten.",
+   "600 − 345 = 255"
   ],
-  "answer": "600 − 365 = 235 · 600 − 381 = 219. Any number from 351 to 399, but not 360, 370...",
-  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["600 − ? = ?"]}]], "write": [{"k": "eq", "rows": ["600 − ? = ?"]}, {"k": "eq", "rows": ["600 − 365 = ?"]}, {"k": "eq", "rows": ["600 − 365 = ?"]}, {"k": "eq", "rows": ["600 − 365 = 235", "600 − 381 = 219"]}]}
+  "answer": "600 − 345 = 255 · 600 − 372 = 228. Any digits from 1 to 9 work. Check: add back to 600.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["600 − 345 = ?"]}]], "write": [{"k": "eq", "rows": ["600 − 345 = ?"]}, {"k": "eq", "rows": ["600 − 345 = ?"]}, {"k": "eq", "rows": ["600 − 345 = ?"]}, {"k": "eq", "rows": ["600 − 345 = 255", "600 − 372 = 228"]}]}
  }
 }

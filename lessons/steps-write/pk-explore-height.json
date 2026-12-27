@@ -399,31 +399,22 @@
   }
  },
  "youdo-3": {
-  "asks": {"n": 3, "1": "Must we draw higher or lower?"},
-  "goal": "We find: how to draw a taller tower.",
+  "asks": {"n": 4, "1": "Must a taller tower go higher or lower?"},
+  "goal": "We find: one that works.",
   "steps": [
-   "Look at the top of this tower.",
-   "Start on the ground. Draw higher.",
-   "So here is 1 way. It is taller."
+   "Look at the top of the purple tower.",
+   "Color a tower that goes higher.",
+   "Color a tower that stops lower.",
+   "So one is taller and one is shorter."
   ],
-  "why": "A taller tower goes up past the top of this one.",
+  "why": "We look at the tops when the bottoms are level.",
   "say": [
-   "Start on the ground.",
-   "Go past the top.",
-   "My tower is taller."
+   "This tower is taller.",
+   "This tower is shorter.",
+   "One is taller and one is shorter."
   ],
-  "answer": "The tower that is drawn is taller than the purple tower.",
-  "pic": {
-   "fp": "305oix",
-   "first": true,
-   "see": [],
-   "write": [
-    {"k": "own", "crop": [-10, 24, 236, 276], "marks": [["line", 8, 168, 206, 168, "o"]]},
-    {"k": "own", "crop": [-10, 24, 236, 276], "marks": [["line", 8, 168, 206, 168, "o"], ["paint", "M151 168h16v6h-16Z", "b", 1], ["paint", "M139 254h40v40h-40Z", "b", 1], ["paint", "M139 214h40v40h-40Z", "b", 1], ["paint", "M139 174h40v40h-40Z", "b", 1], ["arrow", 192, 288, 192, 104]]},
-    {"k": "own", "crop": [-10, 24, 236, 276], "marks": [["paint", "M151 88h16v6h-16Z", "b", 1], ["paint", "M139 254h40v40h-40Z", "b", 1], ["paint", "M139 214h40v40h-40Z", "b", 1], ["paint", "M139 174h40v40h-40Z", "b", 1], ["paint", "M139 134h40v40h-40Z", "b", 1], ["paint", "M139 94h40v40h-40Z", "b", 1]]}
-   ]
-  },
-  "note": "Any tower that starts on the ground and reaches higher than the purple tower is right."
+  "answer": "One is taller and one is shorter. Taller: 5, 6 or 7 squares. Shorter: 1, 2 or 3.",
+  "pic": {"first": true, "see": [], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, {"k": "own", "marks": [["paint", "M155 50.14h47.14v47.14h-47.14z", "r"], ["paint", "M155 97.29h47.14v47.14h-47.14z", "r"], ["paint", "M155 144.43h47.14v47.14h-47.14z", "r"], ["paint", "M155 191.57h47.14v47.14h-47.14z", "r"], ["paint", "M155 238.71h47.14v47.14h-47.14z", "r"], ["paint", "M155 285.86h47.14v47.14h-47.14z", "r"], ["paint", "M437.86 238.71h47.14v47.14h-47.14z", "b"], ["paint", "M437.86 285.86h47.14v47.14h-47.14z", "b"]]}]}
  },
  "youdo-4": {
   "asks": {"n": 4, "3": "Which towers are the same height?"},

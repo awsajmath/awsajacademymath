@@ -388,23 +388,23 @@
   "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["?, ? and ?: QR ? and ? dh"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["?, ? and ?: QR ? and ? dh"]}], [{"k": "own"}, {"k": "eq", "rows": ["?, ? and cake: QR ? and 25 dh"]}], [{"k": "own"}, {"k": "eq", "rows": ["?, ? and cake: QR 8 and 25 dh"]}], [{"k": "own"}, {"k": "eq", "rows": ["juice, juice and cake: QR 8 and 25 dh", "juice, cake and cake: QR 9 and 0 dh"]}]]}
  },
  "youdo-7": {
-  "asks": {"n": 4, "2": "What is the total? Is it less than QR 10?"},
+  "asks": {"n": 4, "1": "How many riyals is the book?"},
   "goal": "We find: 2 ways that work.",
   "steps": [
-   "Pick a price for the pen: QR 2 and 25 dh.",
-   "Add QR 1 and 50 dh: QR 3 and 75 dh.",
-   "The total is QR 6, and that is less than QR 10.",
-   "So the pen and the book can have these prices."
+   "The pen is QR 2 and 25 dh.",
+   "Add the riyals: 2 + 1 = 3.",
+   "Add the dirhams: 25 + 50 = 75.",
+   "So the book is QR 3 and 75 dh."
   ],
-  "why": "The difference between the prices is QR 1 and 50 dh.",
+  "why": "100 dh make QR 1, so we add riyals and dirhams apart.",
   "say": [
-   "Add QR 1 and 50 dh",
-   "to the pen price.",
+   "Add the riyals.",
+   "Then add the dirhams.",
    "pen: QR 2 and 25 dh book:",
    "QR 3 and 75 dh"
   ],
-  "answer": "Pen: QR 2 and 25 dh book: QR 3 and 75 dh · pen: QR 3 and 0 dh book: QR 4 and 50 dh. The pen must cost less than QR 4 and 25 dh.",
-  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["pen: QR 2 and 25 dh book: QR ? and ? dh"]}]], "write": [{"k": "eq", "rows": ["pen: QR 2 and 25 dh book: QR ? and ? dh"]}, {"k": "eq", "rows": ["pen: QR 2 and 25 dh book: QR 3 and 75 dh"]}, {"k": "eq", "rows": ["pen: QR 2 and 25 dh book: QR 3 and 75 dh"]}, {"k": "eq", "rows": ["pen: QR 2 and 25 dh book: QR 3 and 75 dh", "pen: QR 3 and 0 dh book: QR 4 and 50 dh"]}]}
+  "answer": "Pen: QR 2 and 25 dh book: QR 3 and 75 dh · pen: QR 4 and 0 dh book: QR 5 and 50 dh. Any price works for the pen. Add QR 1 and 50 dh.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["pen: QR 2 and 25 dh book: QR ? and ? dh"]}]], "write": [{"k": "eq", "rows": ["pen: QR 2 and 25 dh book: QR ? and ? dh"]}, {"k": "eq", "rows": ["pen: QR 2 and 25 dh book: QR 3 and ? dh"]}, {"k": "eq", "rows": ["pen: QR 2 and 25 dh book: QR 3 and 75 dh"]}, {"k": "eq", "rows": ["pen: QR 2 and 25 dh book: QR 3 and 75 dh", "pen: QR 4 and 0 dh book: QR 5 and 50 dh"]}]}
  },
  "ido-0": {
   "goal": "We find: how much the book costs.",

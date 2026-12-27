@@ -350,23 +350,22 @@
   "answer": "2,463 rounds to 2,460 (nearest 10), 2,500 (nearest 100) and 2,000 (nearest 1,000)."
  },
  "youdo-7": {
-  "asks": {"n": 5, "2": "Is 2,730 closer to 2,000 or to 3,000?"},
+  "asks": {"n": 4, "1": "Which hundreds digit makes it round up?"},
   "goal": "We find: 2 ways that work.",
   "steps": [
-   "To the nearest 1,000, look at the hundreds. Pick 7 hundreds.",
-   "To the nearest 100, look at the tens. Pick 3 tens.",
-   "2,730 is closer to 3,000 than to 2,000.",
-   "2,730 is closer to 2,700 than to 2,800.",
-   "So 2,730 works."
+   "Put 4 in the thousands place.",
+   "The hundreds digit must be 5 or more: use 6.",
+   "Put the other 2 cards last: 4,628.",
+   "So 4,628 rounds to 5,000."
   ],
-  "why": "The place next to it tells us how to round.",
+  "why": "4,500 is halfway between 4,000 and 5,000.",
   "say": [
-   "7 hundreds goes up.",
-   "3 tens goes down.",
-   "2,730 rounds to 3,000 and to 2,700."
+   "Look at the hundreds digit:",
+   "5 or more rounds up.",
+   "4,628 rounds to 5,000."
   ],
-  "answer": "2,730 rounds to 3,000 and to 2,700 · 5,620 rounds to 6,000 and to 5,600. Hundreds digit: 5 or more. Tens digit: 4 or less.",
-  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["? rounds to ? and to ?."]}]], "write": [{"k": "eq", "rows": ["? rounds to ? and to ?."]}, {"k": "eq", "rows": ["? rounds to ? and to ?."]}, {"k": "eq", "rows": ["2,730 rounds to 3,000 and to ?."]}, {"k": "eq", "rows": ["2,730 rounds to 3,000 and to 2,700."]}, {"k": "eq", "rows": ["2,730 rounds to 3,000 and to 2,700.", "5,620 rounds to 6,000 and to 5,600."]}]}
+  "answer": "4,628 rounds to 5,000 · 4,862 rounds to 5,000. 4,682 and 4,826 work too. There are 4 ways.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["? rounds to 5,000."]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["? rounds to 5,000."]}], [{"k": "own"}, {"k": "eq", "rows": ["? rounds to 5,000."]}], {"k": "own"}, [{"k": "own"}, {"k": "eq", "rows": ["4,628 rounds to 5,000.", "4,862 rounds to 5,000."]}]]}
  },
  "warm-0": {
   "goal": "We find: 8 × 5 = ?",

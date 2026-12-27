@@ -637,7 +637,7 @@
   "wedo-3": {"k": 1, "ask": "What number does Saturday get?", "n": 3, "step": "Touch each day once and count: Monday 2 ... Saturday 7.", "w": "038efe90"},
   "youdo-0": {"k": 3, "ask": "Move on 1 day. Where do we land?", "n": 4, "step": "So the day after Sunday is Monday. Circle Monday.", "w": "600cdbe6"},
   "youdo-3": {"k": 3, "ask": "Which day is between Thursday and Saturday?", "n": 4, "step": "So the missing day is Friday. Circle Friday.", "w": "d4f5cc56"},
-  "youdo-10": {"k": 1, "ask": "Which day is just before Tuesday?", "n": 4, "step": "The day before is Monday.", "w": "f15ae161"},
+  "youdo-10": {"k": 1, "ask": "Which day is just before Tuesday?", "n": 4, "step": "Go 1 back: Monday.", "w": "9d2254b0"},
   "exit-0": {"k": 1, "ask": "Is tomorrow 1 day before or after?", "n": 3, "step": "Tomorrow is 1 day after today. Step on 1 day.", "w": "b1f6b839"},
   "youdo-1": {"k": 3, "ask": "Move back 1 day. Where do we land?", "n": 4, "step": "So the day before Thursday is Wednesday. Circle Wednesday.", "w": "8942ab0f"},
   "youdo-4": {"k": 2, "ask": "Which do we say first: Tuesday or Wednesday?", "n": 4, "step": "We say Tuesday first. Then we say Wednesday.", "w": "4691ebe5"},
@@ -743,7 +743,7 @@
   "youdo-7": {"k": 2, "ask": "Do both red arrows point the same way?", "n": 3, "step": "So they end the same way. Circle Yes.", "w": "8afecc3c"},
   "exit-1": {"k": 1, "ask": "How many quarters does the arrow turn?", "n": 4, "step": "Follow the blue arrow. Count the quarters: 1.", "w": "ed21c3f1"},
   "youdo-8": {"k": 3, "ask": "Where does the arrow point now?", "n": 4, "step": "So draw the end arrow pointing down.", "w": "58e138dd"},
-  "youdo-10": {"k": 2, "ask": "Where do I look now?", "n": 4, "step": "I look to the front again.", "w": "19b6cdf5"}
+  "youdo-10": {"k": 1, "ask": "How much of the circle is left?", "n": 4, "step": "Half of the circle is left.", "w": "ddade49d"}
  },
  "k-doubles": {
   "warm-1": {"k": 2, "ask": "Which shape has 4 straight sides?", "n": 5, "step": "The shape in the middle has 4 straight sides.", "w": "d50b29b2"},
@@ -816,7 +816,7 @@
   "youdo-6": {"k": 2, "ask": "Is the second arrow before or after halfway?", "n": 4, "step": "Second arrow: after halfway, close to 35. About 37.", "w": "3c82f065"},
   "youdo-7": {"k": 2, "ask": "Is 46 before or after halfway?", "n": 4, "step": "46 is just past halfway.", "w": "6a67fc66"},
   "youdo-8": {"k": 1, "ask": "Where can the arrow near 30 go?", "n": 4, "step": "Draw an arrow a little before 30.", "w": "bf22c1a5"},
-  "youdo-9": {"k": 1, "ask": "Which arrow is halfway?", "n": 5, "step": "B is halfway from 30 to 50.", "w": "2acc1a9e"},
+  "youdo-9": {"k": 2, "ask": "The arrow is just before 40. What number could it be?", "n": 4, "step": "It is a little less than 40: 38.", "w": "a87364e8"},
   "exit-1": {"k": 2, "ask": "Is the arrow closer to 40 or 45?", "n": 4, "step": "It is between 40 and 45, close to 40.", "w": "08424aa6"},
   "youdo-10": {"k": 1, "ask": "Is 33 more or less than 35?", "n": 4, "step": "33 is less than 35.", "w": "af21ea83"},
   "youdo-11": {"k": 1, "ask": "Is the arrow before or after 50?", "n": 3, "step": "It is just before 50.", "w": "77ccafb4"}
@@ -951,7 +951,7 @@
   "youdo-9": {"k": 3, "ask": "What is a fourth of 8?", "n": 4, "step": "So a fourth of 8 is 2.", "w": "e4c7bfbb"},
   "exit-0": {"k": 3, "ask": "How many are in 1 group?", "n": 4, "step": "So a fourth of 16 is 4.", "w": "f4e0dfaa"},
   "youdo-5": {"k": 2, "ask": "How many plates do we circle?", "n": 4, "step": "A fourth is 1 of the 4 plates. Circle 1 plate.", "w": "c0df6431"},
-  "youdo-6": {"k": 1, "ask": "Can 4 plates share 10 equally?", "n": 5, "step": "Share 10: 2 on each plate and 2 left over. No.", "w": "45d23fee"},
+  "youdo-6": {"k": 2, "ask": "How many are in each group?", "n": 4, "step": "2 in each group, and 0 left over.", "w": "e1fa431b"},
   "exit-1": {"k": 2, "ask": "4 groups of 5 make what number?", "n": 4, "step": "Count them all: 5, 10, 15, 20.", "w": "ce923633"},
   "youdo-8": {"k": 2, "ask": "How many are in 1 equal part?", "n": 4, "step": "Count 1 part: 6.", "w": "6b2576c3"}
  },
@@ -1499,7 +1499,7 @@
   "youdo-2": {"k": 2, "ask": "How many cookies are on 1 plate?", "n": 4, "step": "Count 1 plate: 2.", "w": "f73b7a74"},
   "youdo-3": {"k": 2, "ask": "How many equal groups do fourths need?", "n": 4, "step": "Fourths need 4 equal groups.", "w": "9361b116"},
   "youdo-4": {"k": 1, "ask": "Can fourths have 3 groups?", "n": 4, "step": "Look at B: 3 groups. Fourths need 4. No.", "w": "f7503f75"},
-  "youdo-9": {"k": 2, "ask": "How many dots are in each group?", "n": 4, "step": "Each group has 2.", "w": "c143e0db"},
+  "youdo-9": {"k": 1, "ask": "How many dots are on each plate?", "n": 4, "step": "Each plate has 2 dots.", "w": "8005136a"},
   "exit-0": {"k": 2, "ask": "How many counters are in 1 group?", "n": 4, "step": "Count 1 group: 5.", "w": "e9d456f6"},
   "youdo-5": {"k": 1, "ask": "How many equal parts are there?", "n": 4, "step": "Count the equal parts: 4.", "w": "b20e251a"},
   "youdo-6": {"k": 1, "ask": "Are all the plates the same?", "n": 3, "step": "3, 3, 2 and 4 are not the same.", "w": "1a61bb80"},
@@ -2161,7 +2161,7 @@
   "youdo-4": {"k": 1, "ask": "What is 10 more than 10?", "n": 3, "step": "20. 2 tens.", "w": "7903e387"},
   "youdo-5": {"k": 1, "ask": "How many spaces are empty?", "n": 4, "step": "Count the empty spaces in the next frame: 10.", "w": "8ebe1559"},
   "youdo-6": {"k": 1, "ask": "How many counters are in each frame?", "n": 4, "step": "Each frame has only 1 counter.", "w": "c3f4f6a7"},
-  "youdo-8": {"k": 1, "ask": "How many ones does 1 ten make?", "n": 4, "step": "Open 1 ten. It makes 10 ones.", "w": "296f7b3f"},
+  "youdo-8": {"k": 1, "ask": "How many ones do 2 tens make?", "n": 4, "step": "2 tens is 10 and 10 more: 20.", "w": "584c428e"},
   "youdo-9": {"k": 2, "ask": "Are 20 ones and 2 tens the same?", "n": 4, "step": "20 ones is the same as 2 tens.", "w": "041163fb"},
   "youdo-10": {"k": 1, "ask": "Are there any loose pencils?", "n": 4, "step": "There are no loose pencils: 0 ones.", "w": "90ed0666"}
  },
@@ -2179,7 +2179,7 @@
   "youdo-2": {"k": 2, "ask": "Count in 1s. Where do you stop?", "n": 3, "step": "So 1, 2, 3. The total is 3.", "w": "7b5f4f0f"},
   "youdo-4": {"k": 2, "ask": "How much are 3 fives?", "n": 4, "step": "Count in 5s: 5, 10, 15.", "w": "8baf3361"},
   "youdo-5": {"k": 3, "ask": "How many dots did you count?", "n": 4, "step": "So the counter has 5 dots. Circle the 5 dh coin.", "w": "02324bfe"},
-  "youdo-6": {"k": 2, "ask": "How many 5s make 20?", "n": 4, "step": "That is 4 counters.", "w": "d506768b"},
+  "youdo-6": {"k": 1, "ask": "How many 5s make 10?", "n": 4, "step": "Count in 5s: 5, 10.", "w": "e8019eec"},
   "youdo-7": {"k": 1, "ask": "How much is set B worth?", "n": 3, "step": "B: each counter is worth 2. Count in 2s: 2, 4, 6.", "w": "3d6c47b5"},
   "exit-1": {"k": 1, "ask": "What do the dots tell us?", "n": 4, "step": "The number of dots is the value.", "w": "10f7cc34"},
   "youdo-8": {"k": 1, "ask": "How much is each counter worth?", "n": 4, "step": "Each counter is worth 2.", "w": "24241954"}

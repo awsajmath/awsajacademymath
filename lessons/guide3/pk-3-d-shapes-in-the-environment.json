@@ -19,5 +19,5 @@
   {"n": 17, "say": "Let's check our answers.", "ask": "What shape is the drum?", "look_for": {"right": "1: the ball and the orange · 2: drum to cylinder, party hat to cone, orange to sphere · 3: The ball, the gift box and the can work. Spheres: ball, orange. Cubes: box, number cube. Cylinders: can, drum.", "mistake": "Joins the party hat to the cylinder."}},
   {"n": 18, "say": "Find a cylinder, then a cube in our room.", "ask": "Which one is the cylinder?", "look_for": {"right": "The can: a curved surface and circle faces.", "mistake": "Points to a long box for a cube."}},
   {"n": 19, "say": "Look at the shapes.", "ask": "Which one is the cylinder?", "look_for": {"right": "The drum.", "mistake": "Circles the party hat: it is a cone."}},
-  {"n": 20, "say": "Draw a rectangular prism from our classroom.", "ask": "What is shaped like a rectangular prism?", "look_for": {"right": "Any rectangular prism object, like a book, a box or a brick.", "mistake": "Draws a ball: it is a sphere."}}
+  {"n": 20, "say": "A ball and an orange are both spheres.", "ask": "Does it roll? Does it have flat faces?", "look_for": {"right": "The ball and the orange are the same shape. Ball and orange, box and number cube, or can and drum.", "mistake": "Circles 2 things with the same color or size."}}
  ]}

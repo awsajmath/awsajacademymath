@@ -28,6 +28,6 @@
   "2801dc80a5": "Every vertex / has a *partner* / the same distance away. | I mark each, then join. / It is a [T shape].",
   "f00db42153": "[3] squares this side, / [3] squares on the other side. | The line goes / down the *middle*. / Both halves [match].",
   "c257ddd38b": "Start on the line / and end on the line. | Join the vertices and both sides [match].",
-  "7d8258d95e": "Draw the line first. / Then draw 2 matching sides. | Draw its line down the middle [too]."
+  "b54bfa5fa0": "Both sides of the line must match. | The rectangle has [4] sides, / and both sides match."
  }
 }

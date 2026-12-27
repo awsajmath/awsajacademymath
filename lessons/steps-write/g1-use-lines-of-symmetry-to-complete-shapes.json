@@ -489,21 +489,21 @@
   "pic": {"fp": "1musfs2", "first": true, "make": [["Trace each shape. Cut it out.", {"k": "own", "crop": [0, 0, 476, 176]}], ["Fold each shape top over bottom. Do the halves fit?", {"k": "own", "crop": [0, 0, 476, 176], "marks": [["line", 18, 70, 128, 70, "r"], ["line", 204, 56, 271.7, 56, "r"], ["line", 348, 73, 458, 73, "r"]]}], ["Open it. Now fold left over right. Do the halves fit?", {"k": "own", "crop": [0, 0, 476, 176], "marks": [["path", "M39 80Q73 36 107 80 M95 74L107 80L107 66", "o"], ["path", "M369 80Q403 36 437 80 M425 74L437 80L437 66", "o"], ["path", "M216 66Q238 34 260 66 M249 60L260 66L261 53", "o"]]}]], "see": [["Look at each shape. Where can it fold in half?", {"k": "own", "crop": [0, 0, 476, 176]}], ["Try a fold straight across. Do the top and bottom match?", {"k": "own", "crop": [0, 0, 476, 176], "marks": [["line", 18, 70, 128, 70, "r"], ["line", 204, 56, 271.7, 56, "r"], ["line", 348, 73, 458, 73, "r"]]}], ["The pentagon and the kite do not match this way.", {"k": "own", "crop": [0, 0, 476, 176], "marks": [["line", 18, 70, 128, 70, "r"], ["line", 204, 56, 271.7, 56, "r"], ["t", 73, 160, "does not fit", "r", 24], ["t", 238, 160, "does not fit", "r", 24]]}], ["Try left over right. Do the 2 sides match?", {"k": "own", "crop": [0, 0, 476, 176], "marks": [["path", "M39 80Q73 36 107 80 M95 74L107 80L107 66", "o"], ["path", "M369 80Q403 36 437 80 M425 74L437 80L437 66", "o"], ["path", "M216 66Q238 34 260 66 M249 60L260 66L261 53", "o"]]}], ["So draw a line on each shape where the 2 sides match.", {"k": "own", "crop": [0, 0, 476, 176], "marks": [["t", 73, 75, "?", "r", 30], ["t", 238, 75, "?", "r", 30], ["t", 403, 75, "?", "r", 30]]}]], "write": [{"k": "own", "crop": [0, 0, 476, 176], "marks": [["line", 18, 70, 128, 70, "r"], ["t", 73, 160, "does not fit", "r", 24]]}, {"k": "own", "crop": [0, 0, 476, 176], "marks": [["line", 18, 70, 128, 70, "r"], ["t", 73, 160, "does not fit", "r", 24], ["line", 204, 56, 271.7, 56, "r"], ["t", 238, 160, "does not fit", "r", 24]]}, {"k": "own", "crop": [0, 0, 476, 176], "marks": [["line", 18, 70, 128, 70, "r"], ["t", 73, 160, "does not fit", "r", 24], ["line", 204, 56, 271.7, 56, "r"], ["t", 238, 160, "does not fit", "r", 24], ["line", 348, 73, 458, 73, "r"], ["t", 403, 160, "fits", "g", 24]]}, {"k": "own", "crop": [0, 0, 476, 176], "marks": [["path", "M39 80Q73 36 107 80 M95 74L107 80L107 66", "o"], ["path", "M369 80Q403 36 437 80 M425 74L437 80L437 66", "o"], ["path", "M216 66Q238 34 260 66 M249 60L260 66L261 53", "o"], ["t", 73, 160, "fits", "g", 24], ["t", 238, 160, "fits", "g", 24], ["t", 403, 160, "fits", "g", 24]]}, {"k": "own", "crop": [0, 0, 476, 176], "marks": [["line", 73, 6, 73, 136, "b"], ["line", 237.8, 6, 237.8, 140, "b"], ["line", 403, 6, 403, 140, "b"]]}]}
  },
  "youdo-9": {
-  "asks": {"n": 4, "1": "The rectangle is 4 squares wide. Where is the middle line?"},
+  "asks": {"n": 4, "0": "How far does the top side go on each side?"},
   "goal": "We find: one that works.",
   "steps": [
-   "Draw a rectangle that is 4 squares wide.",
-   "Draw a line down the middle: 2 squares on each side.",
-   "Draw a trapezoid with 2 matching sides.",
-   "So draw its line down the middle too."
+   "Look at the top side. It goes 2 squares out on each side.",
+   "Go down 3 squares from each end.",
+   "Join the 2 ends at the bottom.",
+   "So the rectangle has 4 sides, and both sides match."
   ],
-  "why": "A line of symmetry makes 2 sides that match.",
+  "why": "Each corner has a partner the same distance from the line.",
   "say": [
-   "Draw the line first.",
-   "Then draw 2 matching sides.",
-   "Draw its line down the middle too."
+   "Both sides of the line must match.",
+   "The rectangle has 4 sides,",
+   "and both sides match."
   ],
-  "answer": "Draw its line down the middle too. Check: fold on the line. Both sides match.",
-  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, {"k": "own", "marks": [["path", "M58 62L258 62L258 212L58 212z", "b"], ["path", "M432 62L532 62L582 212L382 212z", "b"], ["line", 158, 32.0, 158, 241.99999999999997, "r"], ["line", 482, 32.0, 482, 241.99999999999997, "r"]]}]}
+  "answer": "The rectangle has 4 sides, and both sides match. Check: fold on the red line. Both sides match.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, {"k": "own", "marks": [["path", "M58 64L58 214L258 214L258 64", "b"], ["path", "M432 64L532 64L582 214L382 214z", "b"]]}]}
  }
 }

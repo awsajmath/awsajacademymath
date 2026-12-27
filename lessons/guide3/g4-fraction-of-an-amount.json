@@ -210,11 +210,11 @@
   },
   {
    "n": 24,
-   "say": "Find the left side first. It is 18.",
-   "ask": "18 is half of what number?",
+   "say": "Divide by the denominator. Multiply by the numerator.",
+   "ask": "Half of which number is 18?",
    "look_for": {
-    "right": "3/4 of 24 = 1/2 of 36 · 3/4 of 24 = 2/3 of 27. Check: both sides must be 18.",
-    "mistake": "Uses 24 on both sides with a different fraction."
+    "right": "1/2 of 36 = 18 · 2/3 of 27 = 18. 3 fourths of 24 and 1 third of 54 work too.",
+    "mistake": "Writes 9 in the first line. That is half of 18."
    }
   }
  ]

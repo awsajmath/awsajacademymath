@@ -471,21 +471,21 @@
   "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own", "marks": [["ring", 254, 208, 152, 48, "r"]]}, {"k": "own", "marks": [["ring", 254, 208, 152, 48, "r"], ["ring", 125.2, 40.9, 150.9, 150.9]]}, {"k": "own", "marks": [["paint", "M440 176L476 134H452V58H428V134H404z", "r"], ["ring", 254, 208, 152, 48, "r"]]}, {"k": "own", "marks": [["paint", "M440 176L476 134H452V58H428V134H404z", "r"], ["ring", 254, 208, 152, 48, "r"]]}]}
  },
  "youdo-10": {
-  "asks": {"n": 4, "2": "Where do I look now?"},
-  "goal": "We find: 2 ways that work.",
+  "asks": {"n": 4, "1": "How much of the circle is left?"},
+  "goal": "We find: an answer that works.",
   "steps": [
-   "Make a half turn. I look back.",
-   "Make a half turn again.",
-   "I look to the front again.",
+   "Pick a half turn.",
+   "Half of the circle is left.",
+   "Find a turn for that half: a half turn.",
    "So 2 half turns make a full turn."
   ],
-  "why": "After a full turn, we are back at the start.",
+  "why": "The 2 turns fill the whole circle.",
   "say": [
-   "Stand up.",
-   "Turn 2 times the same way.",
-   "half turn, then half turn"
+   "A full turn goes",
+   "all the way around.",
+   "2 half turns make a full turn."
   ],
-  "answer": "Half turn, then half turn · quarter turn, then three-quarter turn. Three-quarter, then quarter is right too. Turn the same way.",
-  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["half turn, then half turn"]}]], "write": [{"k": "eq", "rows": ["half turn, then half turn"]}, {"k": "eq", "rows": ["half turn, then half turn"]}, {"k": "eq", "rows": ["half turn, then half turn"]}, {"k": "eq", "rows": ["half turn, then half turn", "quarter turn, then three-quarter turn"]}]}
+  "answer": "2 half turns make a full turn. Quarter turn and three-quarter turn work too.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, {"k": "own", "marks": [["ring", 3, 2, 154, 200, "r"], ["ring", 323, 2, 154, 200, "r"]]}]}
  }
 }
