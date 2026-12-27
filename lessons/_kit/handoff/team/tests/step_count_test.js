@@ -19,7 +19,8 @@ async function counts(b, slug) {
     const W = t => new Promise(r => setTimeout(r, t)), P = window.AwsajPlayer, A = window.AwsajSteps, G = window.LESSON.guideProblems || {}, out = [], vis = q => [...document.querySelectorAll(q)].find(e => e.offsetParent);
     const qs = [...new Set([...document.querySelectorAll('.pm [data-pm=steps]')].map(e => e.closest('.pm').dataset.q))].filter(q => !PARTS.length || PARTS.some(k => q.startsWith(k)));
     for (const q of qs) { const ix = [...P.slides].indexOf(document.querySelector(`.pm[data-q="${CSS.escape(q)}"]`).closest('section')); if (ix < 0) continue;
-      P.nav.go(ix); await W(60); A.open(q); await W(120); const of = vis('.ps-shof'); if (!of) { A.close(); continue; }   // the larger window (rounding and others) covers the Guide
+      P.nav.go(ix); await W(60); A.open(q); for (let k = 0; k < 60 && (A.state() || {}).problem !== q; k++) await W(50);   // it opens a little later on a busy computer: wait for this problem, never read the last one
+      await W(60); const of = vis('.ps-shof'); if (!of) { A.close(); continue; }   // the larger window (rounding and others) covers the Guide
       const o = { q, label: (G[q] || {}).label || '', num: (vis('.ps-shn') || {}).textContent || '', st: [] }; out.push(o);
       for (let k = 0; k < 24; k++) { const g = vis('.g3stepl'); o.st.push([(vis('.ps-shof') || {}).textContent || '', g ? g.textContent : '']);
         const n = [...document.querySelectorAll('.ps-next')].find(e => e.offsetParent && !e.disabled); if (!n || /Done/.test(n.textContent)) break; n.click(); await W(50); }
