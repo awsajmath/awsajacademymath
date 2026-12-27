@@ -49,7 +49,7 @@ const L = only.length ? only : all.filter((s, i) => i % every === 0);
   }));
   // You Do answers: each number in its own box (27 Dec: 1/9, 2/9, 4/9 was written 1/4, 9/9, 2/7 and a bar part held a 1)
   const cy = await b.newContext({ viewport: { width: 1366, height: 768 }, serviceWorkers: 'block' });
-  for (const [s, row, want] of [['g4-order-fractions-less-than-1', 3, '1/9 2/9 4/9 7/9'], ['g4-order-fractions-less-than-1', 4, '4/5 4/7 4/9 4/11'], ['g5-compare-and-order-numerator', 4, '4/5 4/7 4/11'], ['g4-convert-improper-fractions-to-mixed-numbers', 1, '']]) {
+  for (const [s, row, want] of [['g4-order-fractions-less-than-1', 3, '1/9 2/9 4/9 7/9'], ['g4-order-fractions-less-than-1', 4, '4/5 4/7 4/9 4/11'], ['g5-compare-and-order-numerator', 4, '4/5 4/7 4/11'], ['g4-convert-improper-fractions-to-mixed-numbers', 1, ''], ['g5-1-step-function-machines', 3, '']]) {
     const p = await cy.newPage(); await p.route(/player\/.*\.js(\?|$)|pdf\.min/, r => NEED.test(r.request().url()) ? r.continue() : r.abort());
     try {
       await p.goto(`http://127.0.0.1:${PORT}/lessons/${s}/?layout=aplus&bar=simple`, { timeout: 60000, waitUntil: 'domcontentloaded' });

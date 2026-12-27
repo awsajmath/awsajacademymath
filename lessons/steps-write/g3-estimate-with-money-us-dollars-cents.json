@@ -390,7 +390,7 @@
    "= QR 8.",
    "QR 11 and 70 dh"
   ],
-  "answer": "QR 11 and 70 dh · QR 12 and 20 dh · QR 11 and 95 dh. Prices that round to QR 12 work.",
+  "answer": "QR 11 and 70 dh · QR 12 and 20 dh · QR 11 and 95 dh. Prices from QR 11 and 51 dh to QR 12 and 50 dh work.",
   "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["QR ? and ? dh"]}]], "write": [{"k": "eq", "rows": ["QR ? and ? dh"]}, {"k": "eq", "rows": ["QR 11 and 70 dh"]}, {"k": "eq", "rows": ["QR 11 and 70 dh"]}, {"k": "eq", "rows": ["QR 11 and 70 dh", "QR 12 and 20 dh", "QR 11 and 95 dh"]}]}
  },
  "ido-2": {
