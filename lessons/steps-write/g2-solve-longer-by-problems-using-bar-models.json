@@ -1,5 +1,6 @@
 {
  "warm-1": {
+  "asks": {"n": 5, "0": "Where do we find a vertex on a triangle?"},
   "goal": "We find: how many vertices a triangle has.",
   "steps": [
    "A vertex is a corner where 2 sides meet.",
@@ -31,6 +32,7 @@
   "answer": "7 + 6 = 13."
  },
  "pre-1": {
+  "asks": {"n": 3, "1": "Which number is greater: 12 or 9?"},
   "goal": "We decide: which is longer: 12 cm or 9 cm?",
   "steps": [
    "12 is greater than 9.",
@@ -44,6 +46,7 @@
   "answer": "12 cm is longer than 9 cm."
  },
  "pre-2": {
+  "asks": {"n": 4, "2": "How many numbers did we count from 12 to 20?"},
   "goal": "We find: the whole is 20, one part is 12. What is the other part?",
   "steps": [
    "The whole is 20. One part is 12.",
@@ -60,6 +63,7 @@
   "answer": "The other part is 8."
  },
  "warm-2": {
+  "asks": {"n": 4, "2": "Does every dot have a partner?"},
   "goal": "We decide: is 17 odd or even.",
   "steps": [
    "Put 17 dots in pairs: 2 in each column.",
@@ -93,6 +97,7 @@
   "keep": [{"k": "gk", "p": [["nl", 15, 55, 10, {"j": [[45, 35, "−10", 1], [35, 25, "−10", 1]], "m": {"45": "r", "25": "?"}, "l": []}], ["eq", "4 tens − 2 tens = 2 tens", 30]]}, {"k": "gk", "p": [["b10", 0, 4, 5, {"x": [0, 2, 0]}], ["eq", "{r:5} ones stay", 30]]}, {"k": "gk", "p": [["nl", 15, 55, 10, {"j": [[45, 35, "−10", 0], [35, 25, "−10", 0]], "m": {"45": "r", "25": "b"}, "l": []}], ["eq", "45 − 20 = {b:25}", 38]]}]
  },
  "warm-3": {
+  "asks": {"n": 4, "2": "Which is less: 6 tens or 7 tens?"},
   "goal": "We decide: 67 < 76 or 67 > 76?",
   "steps": [
    "Compare the tens first.",
@@ -364,7 +369,7 @@
    "red 45 cm blue 30 cm"
   ],
   "answer": "Red 45 cm blue 30 cm · red 60 cm blue 45 cm · red 27 cm blue 12 cm. Check: red − blue = 15 cm.",
-  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["red ? cm blue 30 cm"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["red ? cm blue 30 cm"]}], [{"k": "own"}, {"k": "eq", "rows": ["red ? cm blue 30 cm"]}], {"k": "own"}, [{"k": "own", "marks": [["t", 278.0, 78.0, 30, "b", 32], ["t", 365.0, 168.0, 45, "r", 32]]}, {"k": "eq", "rows": ["red 45 cm blue 30 cm", "red 60 cm blue 45 cm", "red 27 cm blue 12 cm"]}]]}
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["red ? cm blue 30 cm"]}]]], "write": [[{"k": "own", "marks": [["t", 278.0, 78.0, 30, "b", 32]]}, {"k": "eq", "rows": ["red ? cm blue 30 cm"]}], [{"k": "own", "marks": [["t", 278.0, 78.0, 30, "b", 32], ["ring", 452.7, 53.3, 179.3, 60.4]]}, {"k": "eq", "rows": ["red ? cm blue 30 cm"]}], [{"k": "own", "marks": [["t", 278.0, 78.0, 30, "b", 32], ["t", 365.0, 168.0, 45, "r", 32]]}, {"k": "eq", "rows": ["red ? cm blue 30 cm"]}], [{"k": "own", "marks": [["t", 278.0, 78.0, 30, "b", 32], ["t", 365.0, 168.0, 45, "r", 32]]}, {"k": "eq", "rows": ["red 45 cm blue 30 cm", "red 60 cm blue 45 cm", "red 27 cm blue 12 cm"]}]]}
  },
  "ido-1": {
   "goal": "We find: how long the blue rope is.",

@@ -1,6 +1,7 @@
 // home_w2_test.js: Home wave 2 (UX redesign, 20 Dec; home/home.js + home.css): Your path (three moments), Current groups
 // (up to three group areas from My Teaching's groups), both pathway panels, the footer links and the step by step set-up.
 // Usage: serve the repo root (python3 -m http.server 8741), then: node home_w2_test.js 8741
+require('./teacher_view.js');
 const { chromium } = require('playwright');
 const PORT = process.argv[2] || '8741', BASE = `http://localhost:${PORT}/`;
 let pass = 0, fail = 0;
@@ -66,7 +67,8 @@ const noErr = (p, L) => { ok(!p.errs.length, `${L}: console errors ${p.errs.join
   ({ ctx, p } = await open(b, { awsaj_my_teaching_v1: MT }));
   await p.click('[data-act=opengroups]'); await p.waitForSelector('[data-hm2-group]', { timeout: 15000 });
   const A = await p.evaluate(() => [...document.querySelectorAll('[data-hm2-group]')].map(e => ({ id: e.dataset.hm2Group, dots: e.querySelectorAll('.hm2-dots i').length, now: e.querySelectorAll('.hm2-dots i.now').length, step: (e.querySelector('.hm2-asn') || {}).textContent, next: /Next:/.test(e.innerText), lesson: !!e.querySelector('[data-hm2-lesson]'), pdf: !!e.querySelector('[data-sheet-lesson]'), slides: !!e.querySelector('[data-open-lesson]'), up: !!e.querySelector('[data-hm2-up]'), w: e.getBoundingClientRect().width, top: e.getBoundingClientRect().top })));
-  ok(A.length === 3 && A.every(a => a.dots === 6 && a.now === 1 && a.step && a.next && a.up), 'three group areas, each with Your path (6 dots, the step in bold, Next:) and the upcoming assessment ' + JSON.stringify(A.map(a => [a.id, a.step])));
+  ok(await p.locator('[data-hm2-group=f1] .ns:not([hidden]) [data-ns-title]').count() === 1, 'the Intervention group shows its one next step (audit #42)');
+  ok(A.length === 3 && A.filter(a => a.id !== 'f1').every(a => a.dots === 6 && a.now === 1 && a.step && a.next && a.up), 'three group areas, each grade level one with Your path (6 dots, the step in bold, Next:) and the upcoming assessment ' + JSON.stringify(A.map(a => [a.id, a.step])));
   ok(A.every(a => Math.abs(a.top - A[0].top) < 2), 'the three areas side by side');
   ok(A.filter(a => a.lesson).every(a => a.pdf && a.slides), "today's lesson with PDF and Slides");
   ok(await p.evaluate(() => document.querySelector('[data-hm2-path]').dataset.hm2Path === 'slim'), 'while teaching: the slim path line');

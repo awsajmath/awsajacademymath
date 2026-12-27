@@ -30,6 +30,7 @@
   "answer": "The numbers are 2 and 1."
  },
  "ido-1": {
+  "asks": {"n": 4, "2": "Step back 1 from 7. Where are you?"},
   "goal": "We find: what comes before 7?",
   "steps": [
    "Find 7 on the track.",
@@ -45,6 +46,7 @@
   "answer": "Before 7 is 6."
  },
  "ido-2": {
+  "asks": {"n": 4, "3": "Count back from 3. What numbers?"},
   "goal": "We find: the numbers from 3 back to 0.",
   "steps": [
    "Start at 3.",
@@ -155,6 +157,7 @@
   "fill": ["4", "3", "2"]
  },
  "wedo-3": {
+  "asks": {"n": 4, "1": "Count back. What comes after 5?"},
   "goal": "We decide: is Majid right? 6, 5, 3, 2",
   "steps": [
    "Count back with Majid: 6, 5.",
@@ -171,6 +174,7 @@
   "answer": "False. Majid missed 4."
  },
  "youdo-0": {
+  "asks": {"n": 4, "1": "How does each tower change?"},
   "goal": "We find: the 2 numbers after 4, 3.",
   "steps": [
    "Point to the towers. Say 4, 3.",
@@ -202,6 +206,7 @@
   "fill": ["2", "1"]
  },
  "youdo-1": {
+  "asks": {"n": 4, "3": "Keep counting back. What comes after 6?"},
   "goal": "We find: the 2 numbers after 7, 6.",
   "steps": [
    "Point to the towers. Say 7, 6.",
@@ -233,6 +238,7 @@
   "fill": ["5", "4"]
  },
  "youdo-2": {
+  "asks": {"n": 4, "3": "What is 1 less than 4?"},
   "goal": "We find: the 2 numbers after 6, 5, 4.",
   "steps": [
    "Point to the towers. Say 6, 5, 4.",
@@ -264,6 +270,7 @@
   "fill": ["3", "2"]
  },
  "exit-0": {
+  "asks": {"n": 5, "3": "We said 5, 4, 3. What is next?"},
   "goal": "We find: count back from 5. Write the numbers.",
   "steps": [
    "Start at 5.",
@@ -282,6 +289,7 @@
   "keep": [{"k": "gk", "p": [["trk", ["5", "?", "", "", "", ""], {"now": 0}]]}, {"k": "gk", "p": [["trk", ["5", "?", "", "", "", ""], {"j": "−1"}]]}, {"k": "gk", "p": [["trk", ["5", "4", "3", "?", "", ""], {"j": "−1"}]]}, {"k": "gk", "p": [["trk", ["5", "4", "3", "2", "1", "?"], {"j": "−1"}]]}, {"k": "gk", "p": [["trk", ["5", "4", "3", "2", "1", "0"], {}]]}]
  },
  "exit-1": {
+  "asks": {"n": 4, "3": "Step back 1 from 8. Where are you?"},
   "goal": "We find: what comes before 8?",
   "steps": [
    "Find 8 on the track.",
@@ -314,6 +322,7 @@
   "answer": "The missing numbers are 3 and 1."
  },
  "youdo-4": {
+  "asks": {"n": 4, "2": "Step back 1 from 4. Where are you?"},
   "goal": "We find: what comes before 4?",
   "steps": [
    "Find 4 on the track.",
@@ -378,6 +387,7 @@
   "answer": "The numbers are 6, 5, 4."
  },
  "youdo-8": {
+  "asks": {"n": 4, "1": "Is the start greater or less than 6?"},
   "goal": "We find: an answer that works.",
   "steps": [
    "Put a finger on 6.",
@@ -391,7 +401,7 @@
    "Start on 9."
   ],
   "answer": "Start on 9 · Start on 7. 8 and 10 also work.",
-  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["Start on ?."]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["Start on ?."]}], [{"k": "own"}, {"k": "eq", "rows": ["Start on ?."]}], {"k": "own"}, [{"k": "own", "marks": [["path", "M548.8 115Q463 -69 377.2 115M377.2 115L376.12 98.03M377.2 115L390.89 104.92", "r"], ["path", "M434.4 115Q405.8 51 377.2 115M377.2 115L380.64 98.35M377.2 115L393.07 108.9", "b"], ["ring", 525.8, 138, 46, 36, "r"], ["ring", 411.4, 138, 46, 36, "b"]]}, {"k": "eq", "rows": ["Start on 9.", "Start on 7."]}]]}
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["Start on ?."]}]]], "write": [[{"k": "own", "marks": [["ring", 353.3, 138.5, 46.2, 35.5]]}, {"k": "eq", "rows": ["Start on ?."]}], [{"k": "own", "marks": [["ring", 411.9, 138.5, 46.2, 35.5], ["ring", 468.7, 138.5, 46.2, 35.5], ["ring", 525.5, 138.5, 46.2, 35.5], ["ring", 582.3, 138.5, 46.2, 35.5]]}, {"k": "eq", "rows": ["Start on ?."]}], [{"k": "own", "marks": [["path", "M548.8 115Q463 -69 377.2 115M377.2 115L376.12 98.03M377.2 115L390.89 104.92", "r"], ["ring", 525.8, 138, 46, 36, "r"]]}, {"k": "eq", "rows": ["Start on ?."]}], [{"k": "own", "marks": [["path", "M548.8 115Q463 -69 377.2 115M377.2 115L376.12 98.03M377.2 115L390.89 104.92", "r"], ["path", "M434.4 115Q405.8 51 377.2 115M377.2 115L380.64 98.35M377.2 115L393.07 108.9", "b"], ["ring", 525.8, 138, 46, 36, "r"], ["ring", 411.4, 138, 46, 36, "b"]]}, {"k": "eq", "rows": ["Start on 9.", "Start on 7."]}]]}
  },
  "youdo-9": {
   "goal": "We find: the missing numbers from 10 back to 0.",
@@ -431,6 +441,7 @@
   "fill": ["9", "7", "5", "3", "1"]
  },
  "warm-1": {
+  "asks": {"n": 4, "2": "Which shape has 3 straight sides?"},
   "goal": "We find: which shape is the triangle.",
   "steps": [
    "Look at each shape.",
@@ -447,6 +458,7 @@
   "answer": "The triangle is in the middle."
  },
  "warm-0": {
+  "asks": {"n": 3, "1": "Start at 5. What numbers come next?"},
   "goal": "We find: how many counters?",
   "steps": [
    "The top row is full: 5.",
@@ -567,6 +579,7 @@
   }
  },
  "youdo-10": {
+  "asks": {"n": 4, "1": "Count back. What comes after 8?"},
   "goal": "We decide: is Hamad right? 9, 8, 6, 5",
   "steps": [
    "Count back with Hamad: 9, 8.",
@@ -583,6 +596,7 @@
   "answer": "No. Hamad missed 7."
  },
  "youdo-11": {
+  "asks": {"n": 4, "1": "What number comes before 8?"},
   "goal": "We find: 2 ways that work.",
   "steps": [
    "Start on 8.",

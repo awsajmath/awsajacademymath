@@ -2,6 +2,7 @@
 //   Resources, Print, How this works and More (with its Settings, Feedback, Stations timer) stand in front of the panel,
 //   a running drill and the answers screen; a running round waits; a lesson button in More brings the lesson to the front
 //   node lessons/_kit/handoff/team/tests/nf_topbar_test.js PORT
+require('./teacher_view.js');
 const PW = ['/opt/node22/lib/node_modules/playwright', '/opt/node-tools/node_modules/playwright', 'playwright'].find(p => { try { require.resolve(p); return true; } catch (e) { return false; } });
 const { chromium } = require(PW), B = `http://localhost:${+(process.argv[2] || 8977)}`;
 let fails = 0, passes = 0; const ok = (c, m) => { if (c) passes++; else { fails++; console.log('  FAIL', m); } };

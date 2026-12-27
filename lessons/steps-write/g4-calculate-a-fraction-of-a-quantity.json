@@ -112,6 +112,7 @@
   "fill": ["10"]
  },
  "wedo-3": {
+  "asks": {"n": 3, "1": "What is 1⁄6 of 30? Is the sentence true?"},
   "goal": "We decide: true or false for each one.",
   "steps": [
    "3/5 of 10: 10 ÷ 5 = 2. 3 × 2 = 6, not 2. False.",
@@ -396,6 +397,7 @@
   "answer": "6 × 4 = 24."
  },
  "warm-1": {
+  "asks": {"n": 6, "2": "Look at 8. Is it 4 or less, or 5 or more?"},
   "goal": "We find: 482 rounded to the nearest 100.",
   "steps": [
    "Circle the hundreds digit: 4.",
@@ -447,6 +449,7 @@
   "answer": "4 in each group."
  },
  "pre-1": {
+  "asks": {"n": 3, "1": "How many equal parts make the whole when we say fifths?"},
   "goal": "We find: the denominator in 3 fifths.",
   "steps": [
    "The denominator tells how many equal parts are in the whole.",

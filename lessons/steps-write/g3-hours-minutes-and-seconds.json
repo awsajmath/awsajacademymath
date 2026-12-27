@@ -1,5 +1,6 @@
 {
  "pre-0": {
+  "asks": {"n": 3, "1": "Count in 5s once around the clock. Where do you stop?"},
   "goal": "We find: how many minutes are in 1 hour.",
   "steps": [
    "The long hand goes around once in 1 hour.",
@@ -116,6 +117,7 @@
   "keep": [{"k": "open", "stops": ["11:49", "", "?"], "at": [0.0, 23.3, 100.0]}, {"k": "open", "stops": ["11:49", "12:00", "?"], "at": [0.0, 23.3, 100.0], "jumps": [[0, 1, "+11 min"]]}, {"k": "open", "stops": ["11:49", "12:00", "?"], "at": [0.0, 23.3, 100.0], "jumps": [[0, 1, "+11 min"], [1, 2, "+41 min"]]}, {"k": "gk", "p": [["clk", 12, 41, {"lab": "12:41", "r": 100}]]}]
  },
  "wedo-3": {
+  "asks": {"n": 5, "2": "The second hand goes around once. How many seconds is that?"},
   "goal": "We decide: is 1 minute 100 seconds?",
   "steps": [
    "The second hand goes around once in 1 minute.",
@@ -165,6 +167,7 @@
   "answer": "300 seconds = 5 minutes."
  },
  "youdo-6": {
+  "asks": {"n": 4, "1": "1 minute is 60 seconds. How many seconds are 3 minutes?"},
   "goal": "We find: an answer that works.",
   "steps": [
    "1 minute = 60 seconds.",
@@ -181,6 +184,7 @@
   "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["? seconds"]}]], "write": [{"k": "eq", "rows": ["? seconds"]}, {"k": "eq", "rows": ["? seconds"]}, {"k": "eq", "rows": ["? seconds"]}, {"k": "eq", "rows": ["190 seconds", "200 seconds", "225 seconds"]}]}
  },
  "exit-0": {
+  "asks": {"n": 4, "2": "There are 4 bars of 60. Which multiplication can we use?"},
   "goal": "We find: 4 minutes in seconds.",
   "steps": [
    "1 minute is 60 seconds.",
@@ -243,6 +247,7 @@
   "keep": [{"k": "gk", "p": [["bar", [["", [[24, "24 hours", "r"]]]], {"top": "1 day"}]]}, 0, {"k": "open", "stops": ["0", "24", "48", "?"], "jumps": [[0, 1, "24"], [1, 2, "24"], [2, 3, "24"]]}, {"k": "bar", "rows": [{"parts": [[24, "24", "g"], [24, "24", "g"], [24, "24", "g"]], "top": "72 hours"}]}]
  },
  "youdo-2": {
+  "asks": {"n": 5, "1": "Is 2 seconds too short or too long to brush?"},
   "goal": "We decide: how long it takes to brush your teeth.",
   "steps": [
    "2 seconds is too short to brush.",
@@ -259,6 +264,7 @@
   "answer": "It takes 2 minutes to brush your teeth."
  },
  "youdo-4": {
+  "asks": {"n": 4, "2": "Change 4 minutes to seconds. How many seconds is it?"},
   "goal": "We decide: <, > or = for 4 minutes and 250 seconds.",
   "steps": [
    "Change to one unit: seconds.",
@@ -340,6 +346,7 @@
   "answer": "6 × 7 = 42."
  },
  "warm-1": {
+  "asks": {"n": 4, "1": "The short hand is past which number: 4 or 5?"},
   "goal": "We find: what time the clock shows.",
   "steps": [
    "Count in 5s from 12 to the long hand: 5, 10, 15, 20, 25, 30, 35.",
@@ -356,6 +363,7 @@
   "answer": "The time is 4:35."
  },
  "pre-2": {
+  "asks": {"n": 4, "1": "Which hour has the short hand just gone past?"},
   "goal": "We find: what time the clock shows.",
   "steps": [
    "Count in 5s from 12 to the long hand: 5, 10.",
@@ -421,6 +429,7 @@
   "keep": [{"k": "open", "stops": ["8:47", "", "?"], "at": [0.0, 26.5, 100.0]}, {"k": "open", "stops": ["8:47", "9:00", "?"], "at": [0.0, 26.5, 100.0], "jumps": [[0, 1, "+13 min"]]}, {"k": "open", "stops": ["8:47", "9:00", "?"], "at": [0.0, 26.5, 100.0], "jumps": [[0, 1, "+13 min"], [1, 2, "+36 min"]]}, {"k": "gk", "p": [["clk", 9, 36, {"lab": "9:36", "r": 100}]]}]
  },
  "youdo-9": {
+  "asks": {"n": 4, "1": "The minute hand goes around once. How many minutes is that?"},
   "goal": "We decide: is 1 hour 100 minutes?",
   "steps": [
    "The minute hand goes round once in 1 hour.",
@@ -439,6 +448,7 @@
   "pic": {"fp": "uqzexi", "first": true, "make": [["Take a clock. Put the long hand on 12.", {"k": "gk", "p": [["clk", 3, 0, {"r": 120}]]}], ["Turn the long hand once round, back to 12. This is 1 hour.", {"k": "gk", "p": [["clk", 4, 0, {"r": 120, "a": [0, 60]}]]}]], "see": [["Look at a clock. The long hand counts the minutes. It starts at 12.", {"k": "gk", "p": [["clk", 3, 0, {"r": 120}]]}], ["Count in 5s from 12: 5, 10, 15 ... Go all the way round.", {"k": "gk", "p": [["clk", 3, 15, {"r": 120, "a": [0, 15]}]]}], ["The long hand is back at 12. 1 hour is over. How many minutes did you count?", [{"k": "gk", "p": [["clk", 4, 0, {"r": 120, "a": [0, 60]}]]}, {"k": "eq", "rows": ["1 hour = ? minutes"]}]], ["So compare your number with 100. Circle True or False.", [{"k": "gk", "p": [["clk", 4, 0, {"r": 120, "a": [0, 60]}]]}, {"k": "eq", "rows": ["Hamad: 1 hour = 100 minutes"], "size": 30}]]], "write": [{"k": "gk", "p": [["clk", 4, 0, {"r": 120, "a": [0, 60]}]]}, [{"k": "gk", "p": [["clk", 4, 0, {"r": 120, "a": [0, 60]}]]}, {"k": "eq", "rows": ["12 × 5 = 60 minutes"]}], [{"k": "gk", "p": [["clk", 4, 0, {"r": 120, "a": [0, 60]}]]}, {"k": "eq", "rows": ["60 is not 100"]}], [{"k": "gk", "p": [["clk", 4, 0, {"r": 120, "a": [0, 60]}]]}, {"k": "eq", "rows": ["1 hour = 60 minutes"]}]]}
  },
  "youdo-10": {
+  "asks": {"n": 4, "1": "1 hour is 60 minutes. How many minutes are 3 hours?"},
   "goal": "We find: one that works.",
   "steps": [
    "1 day = 24 hours, so 2 days = 48 hours.",

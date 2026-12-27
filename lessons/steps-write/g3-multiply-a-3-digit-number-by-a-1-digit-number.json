@@ -1,5 +1,6 @@
 {
  "warm-3": {
+  "asks": {"n": 4, "2": "At how many vertices does the paper corner fit?"},
   "goal": "We find: how many right angles a rectangle has.",
   "steps": [
    "A right angle is a square corner.",

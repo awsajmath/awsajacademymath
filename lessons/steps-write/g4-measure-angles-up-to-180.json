@@ -1,5 +1,6 @@
 {
  "warm-2": {
+  "asks": {"n": 4, "2": "Which is less: 4 tenths or 5 tenths?"},
   "goal": "We find: the greater number, 0.45 or 0.5.",
   "steps": [
    "Write 0 in the empty places: 0.50. Now both have 2 decimal places.",
@@ -30,6 +31,7 @@
   "answer": "9 × 6 = 54."
  },
  "pre-1": {
+  "asks": {"n": 4, "3": "What is 360 shared into 4 equal parts?"},
   "goal": "We find: how many degrees in a right angle.",
   "steps": [
    "A full turn is 360°.",
@@ -203,6 +205,7 @@
   "seePics": [-1, -1, -1, -1, -1, {"k": "angle", "angles": [{"parts": [[135, "?"]], "t": "bigger"}, {"parts": [[90, "90°"]], "t": "square corner"}]}, {"k": "angle", "parts": [[135, "?"]], "from": 45, "prot": "l"}]
  },
  "youdo-6": {
+  "asks": {"n": 4, "2": "Is an obtuse angle bigger or smaller than a right angle?"},
   "goal": "We find: an answer that works.",
   "steps": [
    "Draw an angle smaller than a right angle.",
@@ -217,9 +220,10 @@
    "acute 50° obtuse 125°"
   ],
   "answer": "Acute 50° obtuse 125°. Acute: less than 90°. Obtuse: between 90° and 180°.",
-  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["acute ?° obtuse ?°"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["acute ?° obtuse ?°"]}], [{"k": "own"}, {"k": "eq", "rows": ["acute 50° obtuse ?°"]}], {"k": "own"}, [{"k": "own", "marks": [["line", 79.0, 173, 229.0, 173.0, "b"], ["line", 79.0, 173, 175.4181414529809, 58.093333532153295, "b"], ["path", "M117 173A38 38 0 0 0 103.43 143.89", "r"], ["t", 149.6920073888587, 140.03577558422543, "50°", "r", 24], ["t", 157.0, 203, "acute", "k", 25], ["line", 469.0, 173, 614.0, 173.0, "b"], ["line", 469.0, 173, 385.8314167290983, 54.22295357809621, "b"], ["path", "M507 173A38 38 0 0 0 447.2 141.87", "r"], ["t", 505.01639183233266, 103.8131550120987, "125°", "r", 24], ["t", 483.0, 203, "obtuse", "k", 25]]}, {"k": "eq", "rows": ["acute 50° obtuse 125°"]}]]}
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["acute ?° obtuse ?°"]}]]], "write": [[{"k": "own", "marks": [["line", 79.0, 173, 229.0, 173.0, "b"], ["line", 79.0, 173, 175.4181414529809, 58.093333532153295, "b"], ["path", "M117 173A38 38 0 0 0 103.43 143.89", "r"], ["t", 157.0, 203, "acute", "k", 25]]}, {"k": "eq", "rows": ["acute ?° obtuse ?°"]}], [{"k": "own", "marks": [["line", 79.0, 173, 229.0, 173.0, "b"], ["line", 79.0, 173, 175.4181414529809, 58.093333532153295, "b"], ["path", "M117 173A38 38 0 0 0 103.43 143.89", "r"], ["t", 149.6920073888587, 140.03577558422543, "50°", "r", 24], ["t", 157.0, 203, "acute", "k", 25]]}, {"k": "eq", "rows": ["acute 50° obtuse ?°"]}], [{"k": "own", "marks": [["line", 79.0, 173, 229.0, 173.0, "b"], ["line", 79.0, 173, 175.4181414529809, 58.093333532153295, "b"], ["path", "M117 173A38 38 0 0 0 103.43 143.89", "r"], ["t", 149.6920073888587, 140.03577558422543, "50°", "r", 24], ["t", 157.0, 203, "acute", "k", 25], ["line", 469.0, 173, 614.0, 173.0, "b"], ["line", 469.0, 173, 385.8314167290983, 54.22295357809621, "b"], ["path", "M507 173A38 38 0 0 0 447.2 141.87", "r"], ["t", 505.01639183233266, 103.8131550120987, "125°", "r", 24], ["t", 483.0, 203, "obtuse", "k", 25]]}, {"k": "eq", "rows": ["acute 50° obtuse ?°"]}], [{"k": "own", "marks": [["line", 79.0, 173, 229.0, 173.0, "b"], ["line", 79.0, 173, 175.4181414529809, 58.093333532153295, "b"], ["path", "M117 173A38 38 0 0 0 103.43 143.89", "r"], ["t", 149.6920073888587, 140.03577558422543, "50°", "r", 24], ["t", 157.0, 203, "acute", "k", 25], ["line", 469.0, 173, 614.0, 173.0, "b"], ["line", 469.0, 173, 385.8314167290983, 54.22295357809621, "b"], ["path", "M507 173A38 38 0 0 0 447.2 141.87", "r"], ["t", 505.01639183233266, 103.8131550120987, "125°", "r", 24], ["t", 483.0, 203, "obtuse", "k", 25]]}, {"k": "eq", "rows": ["acute 50° obtuse 125°"]}]]}
  },
  "exit-0": {
+  "asks": {"n": 6, "4": "Is the angle acute or obtuse?"},
   "goal": "We find: the size of the angle in degrees.",
   "steps": [
    "The middle of the protractor is on the vertex. Its 0 line is on one arm.",
@@ -298,6 +302,7 @@
   "answer": "The angle is 120°."
  },
  "youdo-2": {
+  "asks": {"n": 3, "1": "Is the angle bigger or smaller than the paper corner?"},
   "goal": "We decide: the name of the angle.",
   "steps": [
    "Put a paper corner on the angle, one side on a line.",
@@ -359,6 +364,7 @@
   "fill": ["5:15"]
  },
  "pre-0": {
+  "asks": {"n": 3, "2": "Which angle is smaller than the paper corner?"},
   "goal": "We find: the acute angle.",
   "steps": [
    "Acute means smaller than a right angle.",
@@ -383,6 +389,7 @@
   }
  },
  "ido-2": {
+  "asks": {"n": 4, "1": "Can an angle bigger than 90° be 30°?"},
   "goal": "We decide: is the angle 30°?",
   "steps": [
    "The angle is bigger than a right angle. It is more than 90°.",
@@ -416,6 +423,7 @@
   }
  },
  "wedo-2": {
+  "asks": {"n": 4, "1": "Is our angle wider or narrower than a right angle?"},
   "goal": "We find: the best estimate for the angle.",
   "steps": [
    "A right angle is 90°.",
@@ -446,6 +454,7 @@
   }
  },
  "youdo-5": {
+  "asks": {"n": 5, "3": "Does the row with 145 start at this arm?"},
   "goal": "We find: the mistake that Majid made.",
   "steps": [
    "The angle is smaller than a right angle. It is less than 90°. It cannot be 145°.",
@@ -480,6 +489,7 @@
   }
  },
  "youdo-7": {
+  "asks": {"n": 4, "1": "Start at arm A. Which arm makes an obtuse angle?"},
   "goal": "We find: all the answers that work.",
   "steps": [
    "Start with arm A. It is on 0.",
@@ -494,7 +504,7 @@
    "A and C: 110°"
   ],
   "answer": "A and C: 110° · B and D: 140°. Only 2 ways. The other angles are 40° and 70°.",
-  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["A and ?: ?°"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["A and ?: ?°"]}], {"k": "own"}, {"k": "own"}, [{"k": "own", "marks": [["path", "M382 318A62 62 0 0 0 298.79 259.74", "r"], ["path", "M405.8 246.01A112 112 0 0 0 208 318", "r"], ["t", 422.7141037598766, 284.6261646075057, "110°", "r", 27], ["t", 263.62544506625716, 279.97488256398924, "140°", "r", 27]]}, {"k": "eq", "rows": ["A and C: 110°", "B and D: 140°"]}]]}
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["A and ?: ?°"]}]]], "write": [[{"k": "own", "marks": [["ring", 609.5, 300.8, 28.4, 35.5], ["ring", 520.2, 290.7, 24.9, 28.4]]}, {"k": "eq", "rows": ["A and ?: ?°"]}], [{"k": "own", "marks": [["path", "M382 318A62 62 0 0 0 298.79 259.74", "r"], ["t", 422.7141037598766, 284.6261646075057, "110°", "r", 27], ["ring", 465.1, 164.7, 35.5, 32], ["ring", 226.7, 100.8, 42.6, 32]]}, {"k": "eq", "rows": ["A and ?: ?°"]}], [{"k": "own", "marks": [["path", "M382 318A62 62 0 0 0 298.79 259.74", "r"], ["path", "M405.8 246.01A112 112 0 0 0 208 318", "r"], ["t", 422.7141037598766, 284.6261646075057, "110°", "r", 27], ["t", 263.62544506625716, 279.97488256398924, "140°", "r", 27], ["ring", -2.3, 300.8, 35.5, 35.5], ["ring", 69.8, 290.2, 24.9, 28.4], ["ring", 218.9, 78.2, 39.1, 32], ["ring", 480.6, 145.1, 42.6, 39.1]]}, {"k": "eq", "rows": ["A and ?: ?°"]}], [{"k": "own", "marks": [["path", "M382 318A62 62 0 0 0 298.79 259.74", "r"], ["path", "M405.8 246.01A112 112 0 0 0 208 318", "r"], ["t", 422.7141037598766, 284.6261646075057, "110°", "r", 27], ["t", 263.62544506625716, 279.97488256398924, "140°", "r", 27]]}, {"k": "eq", "rows": ["A and C: 110°", "B and D: 140°"]}]]}
  },
  "youdo-8": {
   "goal": "We find: the size of the angle in degrees.",

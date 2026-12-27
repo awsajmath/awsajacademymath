@@ -19,6 +19,7 @@
 // Wording in the strips and pop-ups: "assessment" (never "test"), no em dash.
 //   python3 -m http.server PORT   (repo root)   then   node lessons/_kit/handoff/team/tests/strips_test.js PORT
 'use strict';
+require('./teacher_view.js');
 const PW = ['/opt/node22/lib/node_modules/playwright', '/opt/node-tools/node_modules/playwright', 'playwright'].find(p => { try { require.resolve(p); return true; } catch (e) { return false; } });
 const { chromium } = require(PW);
 const fs = require('fs'), path = require('path'), http = require('http');

@@ -323,6 +323,7 @@
   "seePics": [-1, {"k": "story", "nums": ["mean 3", "5 games", "2", "4", "3", "1"], "q": "How many goals in game 5?"}, [{"k": "bar", "rows": [{"lab": "level", "n": [5, 3, "3", "b"], "top": "?"}]}, {"k": "eq", "rows": ["5 × 3 = ?"]}], -1, -1, {"k": "eq", "rows": ["game 5: ? goals"]}]
  },
  "warm-1": {
+  "asks": {"n": 3, "1": "Is 130° less than or more than a right angle?"},
   "goal": "We decide: is 130° acute or obtuse?",
   "steps": [
    "A right angle is 90°.",
@@ -392,6 +393,7 @@
   "fill": ["4", "4", "4", "4", "4"]
  },
  "wedo-3": {
+  "asks": {"n": 4, "2": "Do we divide by the biggest number or by how many numbers?"},
   "goal": "We decide: is 18 ÷ 10 the way to find the mean?",
   "steps": [
    "Add the numbers: 3 + 5 + 10 = 18.",

@@ -1,5 +1,6 @@
 {
  "exit-0": {
+  "asks": {"n": 5, "4": "There are 6 vertices. How many sides, and what is its name?"},
   "goal": "We find: the name of the shape, and how we know.",
   "steps": [
    "Put a dot on one vertex to start.",
@@ -20,6 +21,7 @@
   "keep": [{"k": "own", "marks": [["dot", 18, 18, "r"]], "crop": [-6, -6, 150, 138]}, {"k": "own", "marks": [["dot", 18, 18, "r"], ["line", 42.0, 13.0, 42.0, 23.0, "r"], ["line", 61.0, 42.0, 71.0, 42.0, "r"], ["line", 93.0, 61.0, 93.0, 71.0, "r"], ["line", 115.0, 87.0, 125.0, 87.0, "r"], ["line", 69.0, 103.0, 69.0, 113.0, "r"], ["line", 13.0, 63.0, 23.0, 63.0, "r"]], "crop": [-6, -6, 150, 138]}, {"k": "own", "marks": [["dot", 18, 18, "r"], ["line", 42.0, 13.0, 42.0, 23.0, "r"], ["line", 61.0, 42.0, 71.0, 42.0, "r"], ["line", 93.0, 61.0, 93.0, 71.0, "r"], ["line", 115.0, 87.0, 125.0, 87.0, "r"], ["line", 69.0, 103.0, 69.0, 113.0, "r"], ["line", 13.0, 63.0, 23.0, 63.0, "r"], ["t", 42.0, 7.0, "1", "r", 13], ["t", 77.0, 42.0, "2", "r", 13], ["t", 93.0, 55.0, "3", "r", 13], ["t", 131.0, 87.0, "4", "r", 13], ["t", 69.0, 120.0, "5", "r", 13], ["t", 7.0, 63.0, "?", "r", 13]], "crop": [-6, -6, 150, 138]}, {"k": "own", "marks": [["dot", 18, 18, "r"], ["line", 42.0, 13.0, 42.0, 23.0, "r"], ["line", 61.0, 42.0, 71.0, 42.0, "r"], ["line", 93.0, 61.0, 93.0, 71.0, "r"], ["line", 115.0, 87.0, 125.0, 87.0, "r"], ["line", 69.0, 103.0, 69.0, 113.0, "r"], ["line", 13.0, 63.0, 23.0, 63.0, "r"], ["t", 42.0, 7.0, "1", "r", 13], ["t", 77.0, 42.0, "2", "r", 13], ["t", 93.0, 55.0, "3", "r", 13], ["t", 131.0, 87.0, "4", "r", 13], ["t", 69.0, 120.0, "5", "r", 13], ["t", 7.0, 63.0, "?", "r", 13]], "crop": [-6, -6, 150, 138]}, {"k": "own", "marks": [["dot", 18, 18, "r"], ["line", 42.0, 13.0, 42.0, 23.0, "r"], ["line", 61.0, 42.0, 71.0, 42.0, "r"], ["line", 93.0, 61.0, 93.0, 71.0, "r"], ["line", 115.0, 87.0, 125.0, 87.0, "r"], ["line", 69.0, 103.0, 69.0, 113.0, "r"], ["line", 13.0, 63.0, 23.0, 63.0, "r"], ["t", 42.0, 7.0, "1", "r", 13], ["t", 77.0, 42.0, "2", "r", 13], ["t", 93.0, 55.0, "3", "r", 13], ["t", 131.0, 87.0, "4", "r", 13], ["t", 69.0, 120.0, "5", "r", 13], ["t", 7.0, 63.0, "6", "r", 13]], "crop": [-6, -6, 150, 138]}]
  },
  "exit-1": {
+  "asks": {"n": 5, "3": "Can a triangle have a right angle?"},
   "goal": "We decide: if this shape is a triangle.",
   "steps": [
    "Count the sides: 1, 2, 3.",
@@ -38,6 +40,7 @@
   "answer": "Yes, it is a triangle: a triangle has 3 straight sides."
  },
  "ido-0": {
+  "asks": {"n": 5, "3": "What do we call a shape with 5 straight sides?"},
   "goal": "We find: the name of the shape, from its sides.",
   "steps": [
    "Check: is it closed? Are the sides straight? Yes.",
@@ -56,6 +59,7 @@
   "answer": "It has 5 straight sides, so it is a pentagon."
  },
  "ido-1": {
+  "asks": {"n": 5, "2": "Are all 3 sides straight?"},
   "goal": "We decide: if Dana is right that this shape is a triangle.",
   "steps": [
    "Count the sides: 1, 2, 3.",
@@ -74,6 +78,7 @@
   "answer": "False: it has a curved side, so it is not a triangle."
  },
  "pre-0": {
+  "asks": {"n": 5, "0": "What is a side of a shape?"},
   "goal": "We find: how many sides a triangle has.",
   "steps": [
    "Put a finger on one side. Mark the start.",
@@ -89,6 +94,7 @@
   "answer": "A triangle has 3 sides."
  },
  "pre-1": {
+  "asks": {"n": 6, "0": "What is a vertex?"},
   "goal": "We find: how many vertices a square has.",
   "steps": [
    "A vertex is where 2 sides meet.",
@@ -137,6 +143,7 @@
   "fill": ["6", "6"]
  },
  "wedo-1": {
+  "asks": {"n": 4, "2": "It has 4 straight sides. Is it a square?"},
   "goal": "We find: the name of the shape.",
   "steps": [
    "Put a dot on one vertex to start.",
@@ -170,6 +177,7 @@
   }
  },
  "wedo-2": {
+  "asks": {"n": 5, "3": "What is the same about A, B and C?"},
   "goal": "We decide: if Esraa is right that only shape A is a hexagon.",
   "steps": [
    "Count the sides of A: 6.",
@@ -188,6 +196,7 @@
   "answer": "False: A, B and C all have 6 straight sides, so they are all hexagons."
  },
  "wedo-3": {
+  "asks": {"n": 5, "1": "How many sides does A have? How many does B have?"},
   "goal": "We find: all the pentagons.",
   "steps": [
    "Count the sides of each shape. Write the number under it.",
@@ -205,6 +214,7 @@
   "answer": "A, C and E are pentagons."
  },
  "youdo-0": {
+  "asks": {"n": 4, "3": "What do we call a shape with 3 straight sides?"},
   "goal": "We find: the name of the shape.",
   "steps": [
    "Put a dot on one vertex to start.",
@@ -267,6 +277,7 @@
   "fill": ["5", "5"]
  },
  "youdo-2": {
+  "asks": {"n": 5, "3": "It has 4 right angles. Why is it not a square?"},
   "goal": "We find: the name of the shape.",
   "steps": [
    "Count the sides. There are 4 straight sides.",
@@ -301,6 +312,7 @@
   }
  },
  "youdo-3": {
+  "asks": {"n": 4, "3": "What do we call a shape with 6 straight sides?"},
   "goal": "We find: the name of each shape.",
   "steps": [
    "A has 4 equal sides and 4 right angles. A is a square.",
@@ -335,6 +347,7 @@
   }
  },
  "youdo-4": {
+  "asks": {"n": 4, "1": "Which shapes have 4 straight sides?"},
   "goal": "We find: all the quadrilaterals.",
   "steps": [
    "Count the sides of each shape. Write the number under it.",
@@ -352,6 +365,7 @@
   "answer": "A, B, D and F are quadrilaterals."
  },
  "youdo-5": {
+  "asks": {"n": 6, "2": "How many sides does a pentagon have?"},
   "goal": "We find: the name of a shape with 6 straight sides.",
   "steps": [
    "Read: 6 straight sides.",
@@ -402,6 +416,7 @@
   }
  },
  "youdo-7": {
+  "asks": {"n": 6, "4": "How do we know our shape is not a square?"},
   "goal": "We find: a quadrilateral that is not a square.",
   "steps": [
    "Choose 4 dots. Make the sides different lengths.",
@@ -421,6 +436,7 @@
   "note": "Key and guide say not a square means sides not all equal; a rhombus with no right angles (4 equal sides) is also a quadrilateral that is not a square, so accept it too."
  },
  "warm-2": {
+  "asks": {"n": 3, "1": "There are 2 equal parts. How many are shaded?"},
   "goal": "We decide: is 1 half shaded?",
   "steps": [
    "Count all the equal parts: 2. They are halves.",
@@ -453,6 +469,7 @@
   "answer": "46 + 27 = 73."
  },
  "warm-1": {
+  "asks": {"n": 4, "1": "The short hand is between 4 and 5. Which number is the hour?"},
   "goal": "We find: what time the clock shows.",
   "steps": [
    "Count in 5s from 12 to the long hand: 5, 10, 15.",
@@ -486,6 +503,7 @@
   "answer": "52 − 17 = 35."
  },
  "pre-2": {
+  "asks": {"n": 3, "1": "Trace B. Does the line come back to the start?"},
   "goal": "We decide: which shape is closed?",
   "steps": [
    "Trace A. There is a gap, and the line stops.",
@@ -524,6 +542,6 @@
    "triangle and hexagon"
   ],
   "answer": "Triangle and hexagon · square and pentagon. Any shape with 4 straight sides goes with a pentagon.",
-  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["triangle and ?"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["triangle and ?"]}], [{"k": "own"}, {"k": "eq", "rows": ["triangle and ?"]}], {"k": "own"}, [{"k": "own", "marks": [["path", "M20 174L140 174L20 54z", "r"], ["path", "M220 14L260 14L300 94L260 174L220 174L180 94z", "r"], ["path", "M380 94L460 94L460 174L380 174z", "b"], ["path", "M540 174L540 94L580 14L620 94L620 174z", "b"], ["t", 76.0, 242.0, "triangle", "r", 24], ["t", 240.0, 242.0, "hexagon", "r", 24], ["t", 420.0, 242.0, "square", "b", 24], ["t", 576.0, 242.0, "pentagon", "b", 24]]}, {"k": "eq", "rows": ["triangle and hexagon", "square and pentagon"]}]]}
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["triangle and ?"]}]]], "write": [[{"k": "own", "marks": [["path", "M20 174L140 174L20 54z", "r"], ["t", 76.0, 242.0, "triangle", "r", 24], ["t", 38.2, 124.2, "1", "k", 30], ["t", 98.5, 94.1, "2", "k", 30], ["t", 68.3, 193.5, "3", "k", 30]]}, {"k": "eq", "rows": ["triangle and ?"]}], [{"k": "own", "marks": [["path", "M20 174L140 174L20 54z", "r"], ["t", 76.0, 242.0, "triangle", "r", 24], ["t", 240.6, 94.1, "6 more", "k", 30]]}, {"k": "eq", "rows": ["triangle and ?"]}], [{"k": "own", "marks": [["path", "M20 174L140 174L20 54z", "r"], ["path", "M220 14L260 14L300 94L260 174L220 174L180 94z", "r"], ["t", 76.0, 242.0, "triangle", "r", 24], ["t", 240.0, 242.0, "hexagon", "r", 24], ["t", 240.6, 31.9, "1", "k", 30], ["t", 272.5, 69.2, "2", "k", 30], ["t", 272.5, 120.7, "3", "k", 30], ["t", 240.6, 156.2, "4", "k", 30], ["t", 210.4, 120.7, "5", "k", 30], ["t", 210.4, 69.2, "6", "k", 30]]}, {"k": "eq", "rows": ["triangle and ?"]}], [{"k": "own", "marks": [["path", "M20 174L140 174L20 54z", "r"], ["path", "M220 14L260 14L300 94L260 174L220 174L180 94z", "r"], ["path", "M380 94L460 94L460 174L380 174z", "b"], ["path", "M540 174L540 94L580 14L620 94L620 174z", "b"], ["t", 76.0, 242.0, "triangle", "r", 24], ["t", 240.0, 242.0, "hexagon", "r", 24], ["t", 420.0, 242.0, "square", "b", 24], ["t", 576.0, 242.0, "pentagon", "b", 24]]}, {"k": "eq", "rows": ["triangle and hexagon", "square and pentagon"]}]]}
  }
 }

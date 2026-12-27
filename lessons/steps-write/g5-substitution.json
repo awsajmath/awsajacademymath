@@ -255,6 +255,7 @@
   "answer": "a) 8 (20 − 12 = 8)."
  },
  "pre-1": {
+  "asks": {"n": 3, "1": "Does 4 + x mean 4 groups of x?"},
   "goal": "We find: what 4x means.",
   "steps": [
    "4x is 4 groups of x.",
@@ -277,6 +278,7 @@
   }
  },
  "wedo-2": {
+  "asks": {"n": 3, "1": "How did Khadija get 25 from 2 and 5?"},
   "goal": "We decide: is 2a = 25 when a = 5?",
   "steps": [
    "2a means 2 × a.",

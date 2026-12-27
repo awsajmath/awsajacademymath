@@ -140,6 +140,7 @@
   "answer": "3,947 ÷ 3 = 1,315 r 2."
  },
  "youdo-3": {
+  "asks": {"n": 5, "2": "In B, is the remainder less than the divisor?"},
   "goal": "We find: which answer is definitely wrong.",
   "steps": [
    "The remainder must be less than the divisor.",
@@ -241,6 +242,7 @@
   "answer": "63 ÷ 7 = 9."
  },
  "warm-2": {
+  "asks": {"n": 6, "2": "Look at 8. Is it 4 or less, or 5 or more?"},
   "goal": "We find: 785 rounded to the nearest 100.",
   "steps": [
    "Circle the hundreds digit: 7.",
@@ -283,6 +285,7 @@
   }
  },
  "pre-2": {
+  "asks": {"n": 3, "1": "Where do we find the divisor?"},
   "goal": "We find: the divisor in 85 ÷ 5.",
   "steps": [
    "85 is the number we share.",
@@ -356,6 +359,7 @@
   "answer": "7,415 ÷ 8 = 926 r 7."
  },
  "youdo-5": {
+  "asks": {"n": 5, "1": "How does a number end if it has a remainder of 1?"},
   "goal": "We find: the numbers with remainder 1 when we divide by 5.",
   "steps": [
    "Numbers in the 5s end in 0 or 5.",
@@ -496,6 +500,7 @@
   }
  },
  "exit-1": {
+  "asks": {"n": 5, "2": "If 9 are left, can we make one more group of 8?"},
   "goal": "We decide: can Saad get a remainder of 9 when he divides by 8?",
   "steps": [
    "The remainder is what is left after making groups of 8.",

@@ -1,5 +1,6 @@
 {
  "ido-2": {
+  "asks": {"n": 5, "3": "Where do the two lines meet?"},
   "goal": "We find: D, the 4th vertex of the rectangle. We plot it.",
   "steps": [
    "A rectangle has 4 right angles. Opposite sides are equal.",
@@ -18,6 +19,7 @@
   "answer": "D is at (5, 1)."
  },
  "pre-2": {
+  "asks": {"n": 5, "3": "We counted 2 vertices. One is left. What number is next?"},
   "goal": "We find: how many vertices a triangle has.",
   "steps": [
    "A vertex is a point where 2 sides meet.",
@@ -33,6 +35,7 @@
   "answer": "A triangle has 3 vertices."
  },
  "wedo-2": {
+  "asks": {"n": 5, "1": "AB is 3 squares. How long are the other sides?"},
   "goal": "We find: D, the 4th vertex of the square. We plot it.",
   "steps": [
    "Count the squares from A to B: 3.",
@@ -51,6 +54,7 @@
   "answer": "D is at (2, 4)."
  },
  "youdo-2": {
+  "asks": {"n": 5, "3": "Which shape has 5 vertices?"},
   "goal": "We find: how many vertices the shape has, and its name.",
   "steps": [
    "Put a dot on each vertex.",
@@ -68,6 +72,7 @@
   "answer": "It has 5 vertices, so it is a pentagon."
  },
  "youdo-3": {
+  "asks": {"n": 5, "3": "The lines meet at D. How far across and up?"},
   "goal": "We find: D, the 4th vertex of the rectangle. We plot it.",
   "steps": [
    "A rectangle has 4 right angles. Opposite sides are equal.",
@@ -86,6 +91,7 @@
   "answer": "D is at (6, 2)."
  },
  "youdo-7": {
+  "asks": {"n": 6, "3": "Does turning a shape change it?"},
   "goal": "We decide: is Eman right that this is not a square? Circle True or False.",
   "steps": [
    "Measure each side with a paper strip. All 4 are equal.",
@@ -119,6 +125,7 @@
   "answer": "8 × 4 = 32."
  },
  "warm-3": {
+  "asks": {"n": 6, "2": "Look at 6. Is it 4 or less, or 5 or more?"},
   "goal": "We find: 260 rounded to the nearest 100.",
   "steps": [
    "Circle the hundreds digit: 2.",
@@ -137,6 +144,7 @@
   "answer": "260 rounds to 300."
  },
  "pre-0": {
+  "asks": {"n": 3, "1": "We went 3 across. What do we do with the 5?"},
   "goal": "We find: where to plot (3, 5).",
   "steps": [
    "(3, 5): start at 0. Go 3 across on the x-axis.",
@@ -152,6 +160,7 @@
   "answer": "P at (3, 5)"
  },
  "pre-1": {
+  "asks": {"n": 3, "1": "We are right under B. How many squares up to B?"},
   "goal": "We find: the coordinates of B.",
   "steps": [
    "Start at 0. Go across the x-axis to 5, right under B.",
@@ -168,6 +177,7 @@
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  },
  "youdo-4": {
+  "asks": {"n": 4, "2": "How far across and how far up is C?"},
   "goal": "We find: the coordinates of each vertex.",
   "steps": [
    "Start at 0. Go across the x-axis to 1, then up to 1.",
@@ -184,6 +194,7 @@
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  },
  "warm-2": {
+  "asks": {"n": 4, "2": "How much is the jump from QR 2 to QR 5?"},
   "goal": "We find: QR 5 − QR 1 and 50 dh = ?",
   "steps": [
    "Count up from QR 1 and 50 dh to QR 5.",
@@ -201,6 +212,7 @@
   "keep": [{"k": "open", "stops": ["QR 1 and 50 dh", "QR 5"], "jumps": []}, {"k": "open", "stops": ["QR 1 and 50 dh", "QR 2", "QR 5"], "jumps": [[0, 1, "50 dh"]]}, {"k": "open", "stops": ["QR 1 and 50 dh", "QR 2", "QR 5"], "jumps": [[0, 1, "50 dh"], [1, 2, "QR 3"]]}, {"k": "open", "stops": ["QR 1 and 50 dh", "QR 2", "QR 5"], "jumps": [[0, 1, "50 dh"], [1, 2, "QR 3"], [0, 2, "QR 3 and 50 dh", "b"]]}]
  },
  "warm-1": {
+  "asks": {"n": 4, "2": "We are at 12:00. What time is it 10 minutes later?"},
   "goal": "We find: 11:40 plus 30 minutes.",
   "steps": [
    "Split 30 minutes: 20 and 10.",
@@ -218,6 +230,7 @@
   "keep": [{"k": "gk", "p": [["pw", "30", ["20", "10"]], ["t", "minutes", "k", 24]]}, {"k": "open", "stops": ["11:40", "12:00", "?"], "at": [0, 20, 30], "jumps": [[0, 1, "+20 min"]]}, {"k": "open", "stops": ["11:40", "12:00", "12:10"], "at": [0, 20, 30], "jumps": [[0, 1, "+20 min"], [1, 2, "+10 min"]]}, [{"k": "open", "stops": ["11:40", "12:00", "12:10"], "at": [0, 20, 30], "jumps": [[0, 1, "+20 min"], [1, 2, "+10 min"]]}, {"k": "gk", "p": [["eq", "11:40 + 30 minutes = {b:12:10}", 30]]}]]
  },
  "ido-0": {
+  "asks": {"n": 5, "3": "How long is each side? Which sides are equal?"},
   "goal": "We find: the name of the shape we draw.",
   "steps": [
    "Plot each point: across first, then up.",
@@ -251,6 +264,7 @@
   }
  },
  "wedo-0": {
+  "asks": {"n": 5, "3": "How long is each side? Are all the sides equal?"},
   "goal": "We find: the name of the shape we draw.",
   "steps": [
    "Plot each point: across first, then up.",
@@ -284,6 +298,7 @@
   }
  },
  "youdo-0": {
+  "asks": {"n": 5, "4": "Which shape has 4 square corners and equal opposite sides?"},
   "goal": "We find: the name of the shape we draw.",
   "steps": [
    "Plot each point: across first, then up.",
@@ -317,6 +332,7 @@
   }
  },
  "ido-1": {
+  "asks": {"n": 4, "2": "How many vertices and sides does the shape have?"},
   "goal": "We find: the name of the shape we draw.",
   "steps": [
    "Plot each point: across first, then up.",
@@ -349,6 +365,7 @@
   }
  },
  "youdo-1": {
+  "asks": {"n": 4, "3": "Which shape has 3 vertices and 3 sides?"},
   "goal": "We find: the name of the shape we draw.",
   "steps": [
    "Plot each point: across first, then up.",
@@ -381,6 +398,7 @@
   }
  },
  "wedo-1": {
+  "asks": {"n": 3, "2": "What do we call a shape with 4 vertices?"},
   "goal": "We find: the name of the shape.",
   "steps": [
    "Count the vertices: 1, 2, 3, 4.",
@@ -409,6 +427,7 @@
   }
  },
  "wedo-3": {
+  "asks": {"n": 4, "1": "Can the sides of a rectangle cross?"},
   "goal": "We decide: is Saad's shape a rectangle?",
   "steps": [
    "Join the points in Saad's order. The lines cross.",
@@ -439,6 +458,7 @@
   }
  },
  "youdo-6": {
+  "asks": {"n": 5, "3": "Go 2 right from 3. Which numbers change and which stay?"},
   "goal": "We find: 2 ways to make the square.",
   "steps": [
    "Side AB goes from (3, 1) to (3, 3). It is 2 squares long.",
@@ -532,6 +552,7 @@
   }
  },
  "exit-0": {
+  "asks": {"n": 5, "4": "How many straight sides does the shape have?"},
   "goal": "We find: the shape with corners A, B and C.",
   "steps": [
    "Plot A (1, 1). Go across 1, then up 1.",
@@ -550,6 +571,7 @@
   "keep": [{"k": "grid", "x": [0, 8], "y": [0, 6], "pts": [[1, 1, "A (1, 1)"]], "arrows": [[0, 0, 1, 0], [1, 0, 1, 1]]}, {"k": "grid", "x": [0, 8], "y": [0, 6], "pts": [[1, 1, "A (1, 1)"], [3, 4, "B (3, 4)"]], "arrows": [[0, 0, 3, 0], [3, 0, 3, 4]]}, {"k": "grid", "x": [0, 8], "y": [0, 6], "pts": [[1, 1, "A (1, 1)"], [3, 4, "B (3, 4)"], [6, 1, "C (6, 1)"]], "arrows": [[0, 0, 6, 0], [6, 0, 6, 1]]}, {"k": "grid", "x": [0, 8], "y": [0, 6], "pts": [[1, 1, "A (1, 1)"], [3, 4, "B (3, 4)"], [6, 1, "C (6, 1)"]], "arrows": [], "polys": [{"p": [[1, 1], [3, 4], [6, 1]], "c": "b"}]}, [{"k": "grid", "x": [0, 8], "y": [0, 6], "pts": [[1, 1, "A (1, 1)"], [3, 4, "B (3, 4)"], [6, 1, "C (6, 1)"]], "arrows": [], "polys": [{"p": [[1, 1], [3, 4], [6, 1]], "c": "b"}]}, {"k": "gk", "p": [["t", "3 straight sides: triangle", "b", 32]]}]]
  },
  "youdo-8": {
+  "asks": {"n": 5, "2": "Each side is 4. How do we get from A to D?"},
   "goal": "We find: D, the 4th vertex of the square. We plot it.",
   "steps": [
    "Count the squares from A to B: 4.",
@@ -568,6 +590,7 @@
   "answer": "D is at (3, 5)."
  },
  "youdo-9": {
+  "asks": {"n": 4, "2": "In which order can we join the points to make a rectangle?"},
   "goal": "We decide: is Khalid's shape a rectangle?",
   "steps": [
    "Join the points in Khalid's order. The lines cross.",
@@ -585,6 +608,7 @@
   "pic": {"fp": "tyzecj", "make": [["Put 4 pegs on a geoboard: (1, 2), (6, 5), (6, 2) and (1, 5).", {"k": "grid", "x": [0, 8], "y": [0, 6], "pts": [[1, 2, "", "o"], [6, 5, "", "o"], [6, 2, "", "o"], [1, 5, "", "o"]], "arrows": []}], ["Put string from peg to peg in Khalid's order: 1, 2, 3, 4, back to 1. Look at the middle.", {"k": "grid", "x": [0, 8], "y": [0, 6], "pts": [[1, 2, "1", "o"], [6, 5, "2", "o"], [6, 2, "3", "o"], [1, 5, "4", "o"]], "arrows": [], "polys": [{"p": [[1, 2], [6, 5], [6, 2], [1, 5]], "c": "g"}]}], ["Now put the string around the outside of the pegs. What is different?", {"k": "grid", "x": [0, 8], "y": [0, 6], "pts": [[1, 2, "", "o"], [6, 5, "", "o"], [6, 2, "", "o"], [1, 5, "", "o"]], "arrows": [], "polys": [{"p": [[1, 2], [6, 2], [6, 5], [1, 5]], "c": "g"}]}]], "see": [["Look at Khalid's shape. Follow the order: 1, 2, 3, 4, and back to 1.", {"k": "own", "marks": [["dot", 96.8, 214.4, "o"], ["dot", 316.8, 82.4, "o"], ["dot", 316.8, 214.4, "o"], ["dot", 96.8, 82.4, "o"], ["t", 76.8, 232.4, "1", "b", 26], ["t", 336.8, 64.4, "2", "b", 26], ["t", 336.8, 232.4, "3", "b", 26], ["t", 76.8, 64.4, "4", "b", 26]]}], ["Look inside the ring. The lines cross in the middle.", {"k": "own", "marks": [["ring", 180.8, 122.4, 52, 52]]}], ["A rectangle has 4 sides around the outside. Its sides do not cross. It has 4 square corners.", {"k": "shape", "shapes": [{"p": [[0, 0], [5, 0], [5, 3], [0, 3]], "right": [0, 1, 2, 3], "t": "a rectangle"}]}], ["So compare Khalid's shape with the rectangle. Circle True or False.", [{"k": "own"}, {"k": "gk", "p": [["sh", "rectangle", {"lab": "a rectangle"}]]}]]]}
  },
  "youdo-10": {
+  "asks": {"n": 4, "2": "We are at (1, 1). Where is the last vertex?"},
   "goal": "We find: one that works.",
   "steps": [
    "Start at (4, 3). Go 3 left to (1, 3).",
@@ -598,6 +622,6 @@
    "(1, 3) (1, 1) (4, 1)"
   ],
   "answer": "(1, 3) (1, 1) (4, 1). Example: (6, 3), (6, 5) and (4, 5) works too.",
-  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, [{"k": "own", "marks": [["path", "M330 198L172 198L172 303.33L330 303.33z", "b"], ["dot", 330.0, 198.0, "k"], ["t", 370.0, 172.0, "(4, 3)", "k", 23], ["dot", 172.0, 198.0, "r"], ["t", 208.0, 172.0, "(1, 3)", "r", 23], ["dot", 172.0, 303.3333333333333, "r"], ["t", 212.0, 281.3333333333333, "(1, 1)", "r", 23], ["dot", 330.0, 303.3333333333333, "r"], ["t", 374.0, 281.3333333333333, "(4, 1)", "r", 23]]}, {"k": "eq", "rows": ["(1, 3) (1, 1) (4, 1)"]}]]}
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own", "marks": [["dot", 330.0, 198.0, "k"], ["t", 370.0, 172.0, "(4, 3)", "k", 23], ["dot", 172.0, 198.0, "r"], ["t", 208.0, 172.0, "(1, 3)", "r", 23], ["arrow", 330.2, 197.1, 179.3, 197.1, "o"]]}, {"k": "own", "marks": [["dot", 330.0, 198.0, "k"], ["t", 370.0, 172.0, "(4, 3)", "k", 23], ["dot", 172.0, 198.0, "r"], ["t", 208.0, 172.0, "(1, 3)", "r", 23], ["dot", 172.0, 303.3333333333333, "r"], ["t", 212.0, 281.3333333333333, "(1, 1)", "r", 23], ["line", 330.2, 197.1, 172.2, 197.1, "o"], ["arrow", 172.2, 197.1, 172.2, 296.5, "o"]]}, {"k": "own", "marks": [["path", "M330 198L172 198L172 303.33L330 303.33z", "b"], ["dot", 330.0, 198.0, "k"], ["t", 370.0, 172.0, "(4, 3)", "k", 23], ["dot", 172.0, 198.0, "r"], ["t", 208.0, 172.0, "(1, 3)", "r", 23], ["dot", 172.0, 303.3333333333333, "r"], ["t", 212.0, 281.3333333333333, "(1, 1)", "r", 23], ["dot", 330.0, 303.3333333333333, "r"], ["t", 374.0, 281.3333333333333, "(4, 1)", "r", 23]]}, [{"k": "own", "marks": [["path", "M330 198L172 198L172 303.33L330 303.33z", "b"], ["dot", 330.0, 198.0, "k"], ["t", 370.0, 172.0, "(4, 3)", "k", 23], ["dot", 172.0, 198.0, "r"], ["t", 208.0, 172.0, "(1, 3)", "r", 23], ["dot", 172.0, 303.3333333333333, "r"], ["t", 212.0, 281.3333333333333, "(1, 1)", "r", 23], ["dot", 330.0, 303.3333333333333, "r"], ["t", 374.0, 281.3333333333333, "(4, 1)", "r", 23]]}, {"k": "eq", "rows": ["(1, 3) (1, 1) (4, 1)"]}]]}
  }
 }

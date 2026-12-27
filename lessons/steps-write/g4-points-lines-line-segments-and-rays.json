@@ -1,5 +1,6 @@
 {
  "pre-0": {
+  "asks": {"n": 8, "6": "Which number do we say for the last vertex?"},
   "goal": "We find: how many vertices a hexagon has.",
   "steps": [
    "A vertex is where 2 sides meet.",
@@ -16,6 +17,7 @@
   "answer": "A hexagon has 6 vertices."
  },
  "pre-1": {
+  "asks": {"n": 7, "5": "Which number do we say for the last side?"},
   "goal": "We find: how many sides a pentagon has.",
   "steps": [
    "Put a finger on one side of the pentagon. Mark it.",
@@ -102,6 +104,7 @@
   "fill": ["3"]
  },
  "pre-2": {
+  "asks": {"n": 3, "1": "Does B bend, or does it stay on the ruler?"},
   "goal": "We find: which one is straight, A or B?",
   "steps": [
    "Look at A. It bends away from the ruler.",
@@ -125,6 +128,7 @@
   }
  },
  "ido-0": {
+  "asks": {"n": 3, "1": "Does it go on forever or stop?"},
   "goal": "We find: the name of the figure with ends C and D.",
   "steps": [
    "Look at the ends: 2 dots. The dots are endpoints.",
@@ -154,6 +158,7 @@
   }
  },
  "ido-1": {
+  "asks": {"n": 3, "2": "Which letter do we write first?"},
   "goal": "We find: the name of the ray.",
   "steps": [
    "Find the endpoint. The ray starts at P.",
@@ -184,6 +189,7 @@
   "fill": ["P", "Q"]
  },
  "ido-2": {
+  "asks": {"n": 3, "2": "How do we show that the line goes on both ways?"},
   "goal": "We find: how to draw a line through A and B.",
   "steps": [
    "Put the ruler on A and B.",
@@ -218,6 +224,7 @@
   }
  },
  "youdo-4": {
+  "asks": {"n": 3, "1": "Do we stop at J and K or go past them?"},
   "goal": "We find: how to draw a line through J and K.",
   "steps": [
    "Put the ruler on J and K.",
@@ -252,6 +259,7 @@
   }
  },
  "wedo-0": {
+  "asks": {"n": 3, "2": "Which one has 1 endpoint and 1 arrow?"},
   "goal": "We find: which one is the ray?",
   "steps": [
    "A has 2 endpoints. It is a line segment.",
@@ -281,6 +289,7 @@
   }
  },
  "youdo-0": {
+  "asks": {"n": 3, "1": "Is C straight, or does it bend?"},
   "goal": "We find: which one is the line?",
   "steps": [
    "A has 1 endpoint and 1 arrow. It is a ray.",
@@ -310,6 +319,7 @@
   }
  },
  "wedo-1": {
+  "asks": {"n": 3, "2": "How many arrows does the ray need? Where?"},
   "goal": "We find: how to draw a ray from C through D.",
   "steps": [
    "Put the ruler on C and D. Start at C.",
@@ -375,6 +385,7 @@
   "fill": ["5"]
  },
  "wedo-3": {
+  "asks": {"n": 4, "1": "How many endpoints does this figure have?"},
   "goal": "We decide: is this a line segment?",
   "steps": [
    "A line segment has 2 endpoints.",
@@ -405,6 +416,7 @@
   }
  },
  "youdo-1": {
+  "asks": {"n": 3, "1": "Does it stop, or does it go on both ways?"},
   "goal": "We find: the name of the figure with points E and F.",
   "steps": [
    "Look at the ends: 2 arrows.",
@@ -434,6 +446,7 @@
   }
  },
  "youdo-2": {
+  "asks": {"n": 3, "2": "Where do we stop? Do we draw arrows?"},
   "goal": "We find: how to draw a line segment from E to F.",
   "steps": [
    "Put the ruler on E and F.",
@@ -468,6 +481,7 @@
   }
  },
  "youdo-3": {
+  "asks": {"n": 3, "2": "Which 2 letters name the line segment?"},
   "goal": "We find: the name of the line segment.",
   "steps": [
    "Find the 2 endpoints.",
@@ -497,6 +511,7 @@
   "fill": ["G", "H"]
  },
  "youdo-6": {
+  "asks": {"n": 5, "3": "How many arrows does a line segment have?"},
   "goal": "We find: one that works.",
   "steps": [
    "Draw 3 points that are not in a row.",
@@ -512,7 +527,7 @@
    "line AB"
   ],
   "answer": "Line AB · ray BC · line segment AC. Arrows: line 2, ray 1, line segment 0.",
-  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["line ?"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["line ?"]}], [{"k": "own"}, {"k": "eq", "rows": ["line ?"]}], [{"k": "own"}, {"k": "eq", "rows": ["line ?"]}], [{"k": "own"}, {"k": "eq", "rows": ["line ?"]}], [{"k": "own", "marks": [["arrow", 183.63636363636363, 232.1818181818182, 598.1818181818181, 232.1818181818182, "r"], ["arrow", 456.3636363636364, 232.1818181818182, 41.81818181818182, 232.1818181818182, "r"], ["arrow", 456.3636363636364, 232.1818181818182, 260.0, 35.81818181818182, "b"], ["line", 183.63636363636363, 232.1818181818182, 347.27272727272725, 123.0909090909091, "g"], ["dot", 183.63636363636363, 232.1818181818182, "k"], ["dot", 456.3636363636364, 232.1818181818182, "k"], ["dot", 347.27272727272725, 123.0909090909091, "k"], ["t", 183.63636363636363, 264.1818181818182, "A", "k", 30], ["t", 456.3636363636364, 264.1818181818182, "B", "k", 30], ["t", 373.27272727272725, 109.0909090909091, "C", "k", 30]]}, {"k": "eq", "rows": ["line AB", "ray BC", "line segment AC"]}]]}
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["line ?"]}]]], "write": [[{"k": "own", "marks": [["dot", 183.63636363636363, 232.1818181818182, "k"], ["dot", 456.3636363636364, 232.1818181818182, "k"], ["dot", 347.27272727272725, 123.0909090909091, "k"], ["t", 183.63636363636363, 264.1818181818182, "A", "k", 30], ["t", 456.3636363636364, 264.1818181818182, "B", "k", 30], ["t", 373.27272727272725, 109.0909090909091, "C", "k", 30]]}, {"k": "eq", "rows": ["line ?"]}], [{"k": "own", "marks": [["arrow", 183.63636363636363, 232.1818181818182, 598.1818181818181, 232.1818181818182, "r"], ["arrow", 456.3636363636364, 232.1818181818182, 41.81818181818182, 232.1818181818182, "r"], ["dot", 183.63636363636363, 232.1818181818182, "k"], ["dot", 456.3636363636364, 232.1818181818182, "k"], ["dot", 347.27272727272725, 123.0909090909091, "k"], ["t", 183.63636363636363, 264.1818181818182, "A", "k", 30], ["t", 456.3636363636364, 264.1818181818182, "B", "k", 30], ["t", 373.27272727272725, 109.0909090909091, "C", "k", 30]]}, {"k": "eq", "rows": ["line ?"]}], [{"k": "own", "marks": [["arrow", 183.63636363636363, 232.1818181818182, 598.1818181818181, 232.1818181818182, "r"], ["arrow", 456.3636363636364, 232.1818181818182, 41.81818181818182, 232.1818181818182, "r"], ["arrow", 456.3636363636364, 232.1818181818182, 260.0, 35.81818181818182, "b"], ["dot", 183.63636363636363, 232.1818181818182, "k"], ["dot", 456.3636363636364, 232.1818181818182, "k"], ["dot", 347.27272727272725, 123.0909090909091, "k"], ["t", 183.63636363636363, 264.1818181818182, "A", "k", 30], ["t", 456.3636363636364, 264.1818181818182, "B", "k", 30], ["t", 373.27272727272725, 109.0909090909091, "C", "k", 30]]}, {"k": "eq", "rows": ["line ?"]}], [{"k": "own", "marks": [["arrow", 183.63636363636363, 232.1818181818182, 598.1818181818181, 232.1818181818182, "r"], ["arrow", 456.3636363636364, 232.1818181818182, 41.81818181818182, 232.1818181818182, "r"], ["arrow", 456.3636363636364, 232.1818181818182, 260.0, 35.81818181818182, "b"], ["line", 183.63636363636363, 232.1818181818182, 347.27272727272725, 123.0909090909091, "g"], ["dot", 183.63636363636363, 232.1818181818182, "k"], ["dot", 456.3636363636364, 232.1818181818182, "k"], ["dot", 347.27272727272725, 123.0909090909091, "k"], ["t", 183.63636363636363, 264.1818181818182, "A", "k", 30], ["t", 456.3636363636364, 264.1818181818182, "B", "k", 30], ["t", 373.27272727272725, 109.0909090909091, "C", "k", 30]]}, {"k": "eq", "rows": ["line ?"]}], [{"k": "own", "marks": [["arrow", 183.63636363636363, 232.1818181818182, 598.1818181818181, 232.1818181818182, "r"], ["arrow", 456.3636363636364, 232.1818181818182, 41.81818181818182, 232.1818181818182, "r"], ["arrow", 456.3636363636364, 232.1818181818182, 260.0, 35.81818181818182, "b"], ["line", 183.63636363636363, 232.1818181818182, 347.27272727272725, 123.0909090909091, "g"], ["dot", 183.63636363636363, 232.1818181818182, "k"], ["dot", 456.3636363636364, 232.1818181818182, "k"], ["dot", 347.27272727272725, 123.0909090909091, "k"], ["t", 183.63636363636363, 264.1818181818182, "A", "k", 30], ["t", 456.3636363636364, 264.1818181818182, "B", "k", 30], ["t", 373.27272727272725, 109.0909090909091, "C", "k", 30]]}, {"k": "eq", "rows": ["line AB", "ray BC", "line segment AC"]}]]}
  },
  "youdo-5": {
   "goal": "We find: how many line segments are in the house.",
@@ -546,6 +561,7 @@
   "fill": ["5", "6"]
  },
  "youdo-7": {
+  "asks": {"n": 3, "2": "Which one needs an arrow: the ray or the line segment?"},
   "goal": "We find: how to draw ray MN and line segment NP.",
   "steps": [
    "Ray: put the ruler on M and N. Start at M and draw past N.",
@@ -581,6 +597,7 @@
   }
  },
  "exit-0": {
+  "asks": {"n": 4, "3": "Which one goes on forever in only 1 direction?"},
   "goal": "We decide: which one is the ray?",
   "steps": [
    "Look at A. It has 2 arrows. It is a line.",
@@ -608,6 +625,7 @@
     ["So circle the ray. It has 1 endpoint and 1 arrow.", {"k": "own", "marks": [["t", 435, 32, "2 arrows: line", "b", 26], ["t", 435, 106, "2 endpoints: segment", "b", 24], ["t", 435, 180, "?", "o", 34]], "crop": [0, 0, 555, 212]}]]}
  },
  "exit-1": {
+  "asks": {"n": 4, "3": "Does a line segment have arrows at its ends?"},
   "goal": "We decide: how to draw line segment RS.",
   "steps": [
    "Find the 2 endpoints: R and S.",
@@ -633,6 +651,7 @@
     ["So start at R. Draw a straight line. Where do you stop?", {"k": "own", "marks": [["path", "M44.8 135L286 74.7L292 99L51 159.3Z", "g"], ["line", 68, 126, 164, 102, "b"], ["ring", 242, 60, 36, 36]], "crop": [0, 0, 328, 175]}]]}
  },
  "youdo-8": {
+  "asks": {"n": 4, "2": "What other ray can start at Q?"},
   "goal": "We find: an answer that works.",
   "steps": [
    "Start at P. Go through Q. That is ray PQ.",
@@ -647,6 +666,6 @@
    "ray PQ"
   ],
   "answer": "Ray PQ · ray QR · ray QP. Also ray RQ. Ray PQ and ray PR are the same ray.",
-  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, [{"k": "own", "marks": [["arrow", 310, 60, 616, 60, "r"], ["dot", 310, 60, "r"], ["dot", 470, 60, "r"], ["t", 540, 28, "ray QR", "r", 26]]}, {"k": "eq", "rows": ["ray PQ", "ray QR", "ray QP"]}]]}
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own", "marks": [["dot", 150, 60, "r"], ["dot", 310, 60, "r"], ["t", 540.1, 25.9, "ray PQ", "k", 30], ["arrow", 150, 60, 616, 60, "r"]]}, {"k": "own", "marks": [["dot", 310, 60, "r"], ["dot", 469.9, 60, "r"], ["t", 540.1, 25.9, "ray QR", "k", 30], ["arrow", 310, 60, 616, 60, "r"]]}, {"k": "own", "marks": [["dot", 150, 60, "r"], ["dot", 310, 60, "r"], ["t", 80.1, 25.9, "ray QP", "k", 30], ["arrow", 310, 60, 24, 60, "r"]]}, [{"k": "own", "marks": [["arrow", 310, 60, 616, 60, "r"], ["dot", 310, 60, "r"], ["dot", 470, 60, "r"], ["t", 540, 28, "ray QR", "r", 26]]}, {"k": "eq", "rows": ["ray PQ", "ray QR", "ray QP"]}]]}
  }
 }

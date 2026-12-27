@@ -31,6 +31,7 @@
   "answer": "10 × 4 = 40."
  },
  "exit-0": {
+  "asks": {"n": 5, "1": "How many ice creams does half a star show?"},
   "goal": "We find: how many ice creams were sold on Friday.",
   "steps": [
    "Read the key: 1 star = 10 ice creams. Look at the Friday row.",
@@ -51,6 +52,7 @@
   "keep": [{"k": "own", "marks": [["ring", 62, 4, 335, 50], ["ring", 4, 371, 390, 54]]}, {"k": "own", "marks": [["ring", 272, 374, 28, 46], ["t", 340, 398, "5", "b", 26]]}, {"k": "own", "marks": [["ring", 174, 374, 94, 46], ["ring", 272, 374, 28, 46]]}, {"k": "own", "marks": [["t", 197, 436, "10", "b", 24], ["t", 246, 436, "20", "b", 24], ["t", 290, 436, "+5", "b", 24]], "crop": [0, 300, 401, 149]}, [{"k": "own", "marks": [["t", 197, 436, "10", "b", 24], ["t", 246, 436, "20", "b", 24], ["t", 290, 436, "25", "b", 24]], "crop": [0, 300, 401, 149]}, {"k": "eq", "rows": ["10 + 10 + 5 = 25"]}]]
  },
  "ido-0": {
+  "asks": {"n": 4, "2": "Each star is 10. How do we count the stars?"},
   "goal": "We find: how many ice creams were sold on Wednesday.",
   "steps": [
    "Find the Wednesday row. The key: 1 star = 10.",
@@ -89,6 +91,7 @@
   "seePics": [{"k": "own", "h": 290, "marks": [["ring", 4.0, 310.0, 391.0, 56.0], ["ring", 62.0, 6.0, 336.0, 48]]}, [{"k": "own", "h": 290, "marks": [["ring", 4.0, 310.0, 391.0, 56.0], ["ring", 223.8, 315.0, 25.0, 42.2]]}, {"k": "eq", "rows": ["half of 10 = 5"]}], {"k": "own", "h": 290, "marks": [["ring", 4.0, 310.0, 391.0, 56.0], ["ring", 175.0, 315.0, 44.0, 42.2], ["ring", 223.8, 315.0, 25.0, 42.2]]}, [{"k": "own", "h": 230, "marks": [["ring", 4.0, 310.0, 391.0, 56.0]]}, {"k": "own", "h": 110, "marks": [["t", 197.0, 336.1, "10", "k", 27], ["t", 236.3, 336.1, "+5", "k", 27]], "crop": [-1.0, 305.0, 401.0, 66.0]}, {"k": "eq", "rows": ["10 + 5 = ?"]}], [{"k": "own", "h": 230, "marks": [["ring", 4.0, 310.0, 391.0, 56.0]]}, {"k": "own", "h": 110, "marks": [["t", 197.0, 336.1, "10", "k", 27], ["t", 236.3, 336.1, "+5", "k", 27]], "crop": [-1.0, 305.0, 401.0, 66.0]}, {"k": "eq", "rows": ["10 + 5 = ?"]}]]
  },
  "wedo-1": {
+  "asks": {"n": 5, "3": "How do we find how many more?"},
   "goal": "We find: how many more were sold on Wednesday than on Tuesday.",
   "steps": [
    "Find the Wednesday row and the Tuesday row. The key: 1 star = 10.",
@@ -107,6 +110,7 @@
   "answer": "20 more were sold on Wednesday than on Tuesday."
  },
  "youdo-1": {
+  "asks": {"n": 5, "2": "How many white cars and red cars are there?"},
   "goal": "We find: how many more white cars than red cars.",
   "steps": [
    "Find the white row and the red row. The key: 1 square = 2.",
@@ -143,6 +147,7 @@
   "answer": "30 + 20 + 40 + 15 + 25 = 130 ice creams."
  },
  "youdo-3": {
+  "asks": {"n": 4, "2": "Count in 2s, 4 times. What numbers do you say?"},
   "goal": "We find: 3 ways that work.",
   "steps": [
    "Pick a key: 1 circle = 2 cars.",
@@ -158,7 +163,7 @@
    "Red has 8 cars."
   ],
   "answer": "1 circle = 2 cars. Red has 8 cars · 1 circle = 5 cars. Red has 20 cars · 1 circle = 10 cars. Red has 40 cars. Check: 4 groups of the key make the total.",
-  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["1 circle = 2 cars. Red has ? cars."]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["1 circle = 2 cars. Red has ? cars."]}], [{"k": "own"}, {"k": "eq", "rows": ["1 circle = 2 cars. Red has ? cars."]}], {"k": "own"}, [{"k": "own", "marks": [["t", 205, 122, 2, "r", 32], ["t", 309, 122, 4, "r", 32], ["t", 413, 122, 6, "r", 32], ["t", 517, 122, 8, "r", 32]]}, {"k": "eq", "rows": ["1 circle = 2 cars. Red has 8 cars.", "1 circle = 5 cars. Red has 20 cars.", "1 circle = 10 cars. Red has 40 cars."]}]]}
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["1 circle = 2 cars. Red has ? cars."]}]]], "write": [[{"k": "own", "marks": [["t", 205, 122, 2, "r", 32], ["ring", 171.3, 10.7, 69.2, 67.5]]}, {"k": "eq", "rows": ["1 circle = 2 cars. Red has ? cars."]}], [{"k": "own", "marks": [["t", 205, 122, 2, "r", 32], ["t", 205, 44.4, "1", "k", 30], ["t", 309.8, 44.4, "2", "k", 30], ["t", 412.8, 44.4, "3", "k", 30], ["t", 517.5, 44.4, "4", "k", 30]]}, {"k": "eq", "rows": ["1 circle = 2 cars. Red has ? cars."]}], [{"k": "own", "marks": [["t", 205, 122, 2, "r", 32], ["t", 309, 122, 4, "r", 32], ["t", 413, 122, 6, "r", 32], ["t", 517, 122, 8, "r", 32]]}, {"k": "eq", "rows": ["1 circle = 2 cars. Red has ? cars."]}], [{"k": "own", "marks": [["t", 205, 122, 2, "r", 32], ["t", 309, 122, 4, "r", 32], ["t", 413, 122, 6, "r", 32], ["t", 517, 122, 8, "r", 32]]}, {"k": "eq", "rows": ["1 circle = 2 cars. Red has 8 cars.", "1 circle = 5 cars. Red has 20 cars.", "1 circle = 10 cars. Red has 40 cars."]}]]}
  },
  "pre-2": {
   "goal": "We find: 40 − 15.",
@@ -206,6 +211,7 @@
   "answer": "5 × 6 = 30."
  },
  "warm-1": {
+  "asks": {"n": 4, "2": "Do the minutes change when we go on 1 hour?"},
   "goal": "We find: 1 hour after 3:15.",
   "steps": [
    "Start at 3:15.",
@@ -237,6 +243,7 @@
   "keep": [0, 0, {"k": "gk", "p": [["nl", 35, 85, 10, {"j": [[45, 55, "+10", 0], [55, 65, "+10", 0], [65, 75, "+10", 0]], "m": {"45": "r", "75": "b"}, "l": []}], ["eq", "45 + 30 = {b:75}", 38]]}]
  },
  "wedo-0": {
+  "asks": {"n": 4, "3": "Which row is the longest?"},
   "goal": "We find: the day with the most ice creams.",
   "steps": [
    "1 star is 10 ice creams.",
@@ -273,6 +280,7 @@
   }
  },
  "wedo-2": {
+  "asks": {"n": 4, "1": "How do we find Monday and Tuesday together?"},
   "goal": "We decide: are Monday and Tuesday together more than Wednesday?",
   "steps": [
    "Monday is 30. Tuesday is 20.",
@@ -337,6 +345,7 @@
   "fill": ["10", "7"]
  },
  "youdo-2": {
+  "asks": {"n": 5, "1": "How many cars do the blue squares show?"},
   "goal": "We find: all the colors with more than 8 cars.",
   "steps": [
    "Red: 5 squares, 10 cars. More than 8.",
@@ -426,6 +435,6 @@
    "Friday: 25 ice creams"
   ],
   "answer": "Friday: 25 ice creams · Friday: 30 ice creams · Friday: 35 ice creams. 2 and a half, 3, or 3 and a half circles.",
-  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["Friday: ? ice creams"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["Friday: ? ice creams"]}], [{"k": "own"}, {"k": "eq", "rows": ["Friday: ? ice creams"]}], {"k": "own"}, [{"k": "own", "marks": [["paint", "M261 148a21 21 0 1 0 42 0a21 21 0 1 0 -42 0z", "r"], ["paint", "M325 148a21 21 0 1 0 42 0a21 21 0 1 0 -42 0z", "r"], ["paint", "M418.4 127a21 21 0 0 0 0 42z", "r"]]}, {"k": "eq", "rows": ["Friday: 25 ice creams", "Friday: 30 ice creams", "Friday: 35 ice creams"]}]]}
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["Friday: ? ice creams"]}]]], "write": [[{"k": "own", "marks": [["t", 537.9, 90.5, "20", "k", 30], ["t", 537.9, 32, "40", "k", 30]]}, {"k": "eq", "rows": ["Friday: ? ice creams"]}], [{"k": "own", "marks": [["t", 537.9, 90.5, "20", "k", 30], ["t", 537.9, 32, "40", "k", 30], ["ring", 72.8, 122.5, 174, 51.5]]}, {"k": "eq", "rows": ["Friday: ? ice creams"]}], [{"k": "own", "marks": [["paint", "M261 148a21 21 0 1 0 42 0a21 21 0 1 0 -42 0z", "r"], ["paint", "M325 148a21 21 0 1 0 42 0a21 21 0 1 0 -42 0z", "r"], ["paint", "M418.4 127a21 21 0 0 0 0 42z", "r"], ["t", 498.9, 147.4, "20 + 5", "k", 30]]}, {"k": "eq", "rows": ["Friday: ? ice creams"]}], [{"k": "own", "marks": [["paint", "M261 148a21 21 0 1 0 42 0a21 21 0 1 0 -42 0z", "r"], ["paint", "M325 148a21 21 0 1 0 42 0a21 21 0 1 0 -42 0z", "r"], ["paint", "M418.4 127a21 21 0 0 0 0 42z", "r"]]}, {"k": "eq", "rows": ["Friday: 25 ice creams", "Friday: 30 ice creams", "Friday: 35 ice creams"]}]]}
  }
 }

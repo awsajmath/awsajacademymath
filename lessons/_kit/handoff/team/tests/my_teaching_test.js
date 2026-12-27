@@ -9,6 +9,7 @@
 // the stop pop-up (stop with the grade is suggested / keep going); the test days take over the card (domain test a must,
 // strand test again optional); ONE pop-up for all groups at a new domain; the link for another computer; a phone width.
 'use strict';
+require('./teacher_view.js');
 const PW = ['/opt/node22/lib/node_modules/playwright', '/opt/node-tools/node_modules/playwright', 'playwright'].find(p => { try { require.resolve(p); return true; } catch (e) { return false; } });
 const { chromium } = require(PW);
 const args = process.argv.slice(2), PORT = +(args.find(a => /^\d+$/.test(a)) || 8841), B = `http://127.0.0.1:${PORT}/`, SHOTS = args.find(a => !/^\d+$/.test(a));
@@ -117,7 +118,9 @@ const ok = (c, m) => { if (c) passes++; else { fails++; console.log('  FAIL', m)
   ok(/Make 1 to 3 groups/.test(await p.locator('[data-mt-dialog="guide"]').innerText()) && /generally best/i.test(await p.locator('[data-mt-dialog="guide"]').innerText()), 'How grouping works opens the grouping guidance');
   await p.keyboard.press('Escape'); await p.waitForTimeout(150);
   ok(await p.locator('[data-mt-dialog]').count() === 0 && await p.locator('[data-mt-page]').count() === 1, 'Escape closes the guidance and stays on the page');
-  // the intervention group follows the Grade 3 calendar
+  // the intervention group follows the Grade 3 calendar; its first step is Form A (audit #42), then the lessons
+  ok(/Give the strand assessment \(Form A\)/.test(await p.locator(`[data-mt-group="${F}"]`).innerText()), 'the one next step: Form A before the first lesson');
+  await p.evaluate(F => { const g = AwsajTeaching.store.get().groups.find(x => x.id === F); AwsajTeaching.store.give(F, 'strand:' + g.strand + ':d:1', 'g'); }, F); await p.waitForTimeout(300);
   ok(/follows the Grade 3 calendar/i.test(await p.locator(`[data-mt-group="${F}"]`).innerText()) && await p.locator(`[data-mt-group="${F}"] [data-mt-today] .ll-pdf`).count() === 1, 'the intervention group follows its calendar grade and has a lesson today');
   // both tests at the end of a domain are required for an Intervention group (Tim, 25 Dec): the strand retest (Form B) on the
   // school day before, then the grade level domain assessment; no lesson on those two days
@@ -146,14 +149,15 @@ const ok = (c, m) => { if (c) passes++; else { fails++; console.log('  FAIL', m)
   await p.click('[data-mt-stop]'); await p.waitForTimeout(300);
   ok(await p.locator('[data-mt-dialog="stop"]').count() === 0 && (await st()).groups[0].stop['d:1'] === 1, 'Stop with the grade is saved');
   ok(/FRACTIONS/i.test(await p.locator(card).innerText()) && +((await p.locator(card).innerText()).match(/come back to \((\d+)\)/i) || [])[1] >= 10, 'stopped on the new domain\'s first day: the group is on the new domain, the lessons left are on the list to come back to');
-  // ----- a new domain (Sun 17 Jan: Grade 3 Priority starts Fractions in W17): ONE pop-up for all groups
+  // ----- a new domain (Sun 17 Jan: Grade 3 Priority starts Fractions in W17): ONE pop-up for all grade level groups;
+  // an Intervention group has its one next step instead (audit #42)
   await day('2027-01-17'); await p.waitForSelector('[data-mt-dialog="next"]');
-  ok(await p.locator('[data-mt-next-group]').count() === 2, 'one pop-up lists both groups');
-  ok(await p.locator(`[data-mt-next-group="${F}"] [data-mt-f="strand"]`).inputValue() === 'fractions-decimals-percentages', 'the intervention group is offered the strand of the new domain');
-  ok(/Continue grade level/.test(await p.locator(`[data-mt-next-group="${A}"] .mt-seg .on`).innerText()) && /Continue intervention/.test(await p.locator(`[data-mt-next-group="${F}"] .mt-seg .on`).innerText()), 'each group is filled in: continue its pathway');
+  ok(await p.locator('[data-mt-next-group]').count() === 1, 'the pop-up lists the grade level group');
+  { const n = await p.evaluate(F => AwsajNext.stepOf(AwsajNext.groupNow(F)), F); ok(n.sl === 'fractions-decimals-percentages', 'the intervention group\'s next step is in the new domain\'s strand: ' + n.title); }
+  ok(/Continue grade level/.test(await p.locator(`[data-mt-next-group="${A}"] .mt-seg .on`).innerText()) , 'each group is filled in: continue its pathway');
   await shot('5-all-groups-pop-up');
   await p.click('[data-mt-confirm]'); await p.waitForTimeout(400); S = await st();
-  ok(await p.locator('[data-mt-dialog="next"]').count() === 0 && S.groups[1].strand === 'fractions-decimals-percentages' && S.groups[0].ok['d:2'] === 1, 'Confirm saves every group');
+  ok(await p.locator('[data-mt-dialog="next"]').count() === 0 && S.groups[0].ok['d:2'] === 1, 'Confirm saves every group');
   ok(/Fractions/i.test(await p.locator(card + ' .mt-what').innerText()), 'the grade level group is on the new domain');
   await p.reload(); await p.waitForSelector('[data-mt-group]'); await p.waitForTimeout(600);
   ok(await p.locator('[data-mt-dialog]').count() === 0, 'no pop-up again after Confirm');

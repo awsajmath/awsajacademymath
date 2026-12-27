@@ -1,5 +1,6 @@
 {
  "warm-1": {
+  "asks": {"n": 3, "1": "Count in 5s once around the clock. Where do you stop?"},
   "goal": "We find: the minutes in 1 hour.",
   "steps": [
    "The long hand goes around once in 1 hour.",
@@ -108,6 +109,7 @@
   "answer": "The missing number is 15."
  },
  "ido-0": {
+  "asks": {"n": 4, "1": "How many jumps of 10 make 70?"},
   "goal": "We find: the best scale for 0 to 70 km.",
   "steps": [
    "Try 1s. They need 70 jumps. That is too many.",
@@ -141,6 +143,7 @@
   "answer": "The missing numbers are 40 and 60."
  },
  "wedo-2": {
+  "asks": {"n": 6, "2": "Try 2s. Are 2, 6, 8 and 12 all on marks?"},
   "goal": "We find: the best scale for 2, 6, 8 and 12.",
   "steps": [
    "Try 1s. They need 12 jumps. That is a lot.",
@@ -159,6 +162,7 @@
   "keep": [-1, 0, 1, 2, 3, {"k": "gk", "p": [["opt", ["a) 1s", ["b) 2s", "now"], "c) 10s", "d) 100s"]], ["nl", 0, 12, 2, {"m": {"2": "r", "6": "r", "8": "r", "12": "r"}}]]}]
  },
  "wedo-3": {
+  "asks": {"n": 5, "3": "Did the distance change from hour 3 to hour 4?"},
   "goal": "We find: what the cyclist did from hour 3 to hour 4.",
   "steps": [
    "At hour 3 the distance is 30 km.",
@@ -191,6 +195,7 @@
   "answer": "The missing numbers are 15 and 20."
  },
  "youdo-2": {
+  "asks": {"n": 4, "2": "Where are the hours written on the graph?"},
   "goal": "We find: the axis for time.",
   "steps": [
    "A graph has an axis across and an axis up.",
@@ -206,6 +211,7 @@
   "answer": "Time goes on the axis a) across."
  },
  "youdo-3": {
+  "asks": {"n": 5, "3": "How many jumps of 100 make 500?"},
   "goal": "We find: the best scale for 100, 300, 400 and 500.",
   "steps": [
    "The greatest number is 500. The scale must reach it.",
@@ -240,6 +246,7 @@
   "keep": [0, 1, 2, {"k": "gk", "p": [["nl", 0, 10, 2, {"j": [[0, 2, "+2", 0], [2, 4, "+2", 0], [4, 6, "+2", 0], [6, 8, "+2", 0], [8, 10, "+2", 0]], "m": {"6": "b"}}], ["t", "Ali missed 6.", "b"]]}]
  },
  "youdo-5": {
+  "asks": {"n": 4, "2": "Look at 0, 5, 10, 20. Are the jumps equal?"},
   "goal": "We decide: True or False for each sentence.",
   "steps": [
    "Look at the hours. Time goes across. Across means horizontal.",
@@ -257,6 +264,7 @@
   "keep": [0, 1, {"k": "gk", "p": [["trk", ["0", "5", "10", "20"], {"j": ["+5", "+5", "+10"]}]]}, {"k": "gk", "p": [["tbl", [["Time goes on the horizontal axis.", "True"], ["Join the points with a ruler.", "True"], ["A scale can go 0, 5, 10, 20.", "False"]]]]}]
  },
  "youdo-7": {
+  "asks": {"n": 4, "2": "How many jumps of 10 did we make to 60?"},
   "goal": "We find: 3 ways that work.",
   "steps": [
    "Try jumps of 10.",
@@ -274,6 +282,7 @@
   "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["10s: ? jumps"]}]], "write": [{"k": "eq", "rows": ["10s: ? jumps"]}, {"k": "eq", "rows": ["10s: ? jumps"]}, {"k": "eq", "rows": ["10s: 6 jumps"]}, {"k": "eq", "rows": ["10s: 6 jumps", "5s: 12 jumps", "20s: 3 jumps"]}]}
  },
  "ido-1": {
+  "asks": {"n": 4, "1": "How far across and up do we go for hour 4?"},
   "goal": "We find: the points for the cyclist's line graph.",
   "steps": [
    "Hour 3: go across to 3 and up to 30.",
@@ -312,6 +321,7 @@
   }
  },
  "wedo-1": {
+  "asks": {"n": 5, "2": "Hour 4 is 35. Which 2 marks is it between?"},
   "goal": "We find: the points for the temperature line graph.",
   "steps": [
    "Hour 1: up to 20. Hour 2: up to 25, halfway between 20 and 30.",
@@ -352,6 +362,7 @@
   }
  },
  "youdo-1": {
+  "asks": {"n": 4, "3": "Join the points. Does the line go up or down?"},
   "goal": "We find: the points for the plant's line graph.",
   "steps": [
    "The first point is done: day 0, 2 cm.",
@@ -390,6 +401,7 @@
   }
  },
  "youdo-6": {
+  "asks": {"n": 4, "2": "9 is halfway between which 2 numbers on the scale?"},
   "goal": "We find: an answer that works.",
   "steps": [
    "Pick heights that go up from 2 to 12: 4, 6, 9.",
@@ -404,9 +416,10 @@
    "6 cm Day 3: 9 cm"
   ],
   "answer": "Day 1: 4 cm Day 2: 6 cm Day 3: 9 cm. Check: every point is higher than the last point.",
-  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, [{"k": "own", "marks": [["path", "M92 241L220.5 196L349 151L477.5 83.5L606 16", "r"], ["dot", 220.5, 196.00000000000003, "r"], ["dot", 349.0, 151.0, "r"], ["dot", 477.5, 83.5, "r"]]}, {"k": "eq", "rows": ["Day 1: 4 cm Day 2: 6 cm Day 3: 9 cm"]}]]}
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own", "marks": [["ring", 52.4, 179.3, 46.2, 35.5], ["ring", 52.4, 133.2, 46.2, 35.5], ["t", 71.9, 85.2, "9", "k", 30]]}, {"k": "own", "marks": [["dot", 220.5, 196.00000000000003, "r"], ["dot", 349.0, 151.0, "r"], ["dot", 477.5, 83.5, "r"]]}, {"k": "own", "marks": [["dot", 220.5, 196.00000000000003, "r"], ["dot", 349.0, 151.0, "r"], ["dot", 477.5, 83.5, "r"], ["ring", 52.4, 88.8, 46.2, 35.5], ["ring", 52.4, 42.6, 46.2, 35.5], ["line", 93.2, 84.3, 478.5, 84.3, "o"]]}, [{"k": "own", "marks": [["path", "M92 241L220.5 196L349 151L477.5 83.5L606 16", "r"], ["dot", 220.5, 196.00000000000003, "r"], ["dot", 349.0, 151.0, "r"], ["dot", 477.5, 83.5, "r"]]}, {"k": "eq", "rows": ["Day 1: 4 cm Day 2: 6 cm Day 3: 9 cm"]}]]}
  },
  "exit-1": {
+  "asks": {"n": 3, "1": "How far up do we go for hour 3 and hour 4?"},
   "goal": "We find: the points for the cars line graph.",
   "steps": [
    "Hour 1: up to 3. Hour 2: up to 5.",
@@ -441,6 +454,7 @@
   }
  },
  "exit-0": {
+  "asks": {"n": 6, "4": "How many steps of 10 make 60?"},
   "goal": "We decide: the best scale for the data.",
   "steps": [
    "Find the greatest number: 60. The scale must go up to 60.",

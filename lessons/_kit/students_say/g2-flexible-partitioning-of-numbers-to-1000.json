@@ -1,7 +1,7 @@
 {
  "slug": "g2-flexible-partitioning-of-numbers-to-1000",
  "scripts": {
-  "3c1478ad41": "9 needs 1 / to *make 10*. / 5 is 1 and 4. | 9 + 1 = 10. / 10 + 4 = [14].",
+  "3c1478ad41": "9 needs 1 / to *make 10*. / 5 is 1 and 4. | 9 + 1 = 10. / 10 + 4 = [14]. / 9 + 5 = [14].",
   "b467b971ed": "I count each side / *once*. | It has [6] sides.",
   "c23b00978f": "I count the *greatest* coins first. | 10, 20, 25, 26, [27]. / There are [27] dirhams.",
   "01af6de696": "I take away *tens*. / The 5 ones stay. | 7 tens − 4 tens / = [3] tens. / So 75 − 40 = [35].",

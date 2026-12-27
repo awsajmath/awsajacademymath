@@ -1,5 +1,6 @@
 {
  "wedo-3": {
+  "asks": {"n": 5, "2": "After 14, what number comes next?"},
   "goal": "We find: the missing numbers. 10, 11, ?, 13, 14, ?, 16, 17, ?, 19, 20",
   "steps": [
    "Each mark is 1 more.",
@@ -124,6 +125,7 @@
   }
  },
  "ido-0": {
+  "asks": {"n": 4, "3": "Where are you after 8 jumps?"},
   "goal": "We find: the number the arrow points to.",
   "steps": [
    "Each mark is 1 more.",
@@ -140,6 +142,7 @@
   "answer": "The arrow points to 8."
  },
  "ido-2": {
+  "asks": {"n": 3, "1": "Count on from 14. What comes next?"},
   "goal": "We find: the missing numbers.",
   "steps": [
    "Each mark is 1 more.",
@@ -155,6 +158,7 @@
   "answer": "The missing numbers are 15, 16 and 17."
  },
  "wedo-0": {
+  "asks": {"n": 4, "2": "What numbers come after 4?"},
   "goal": "We find: the number the arrow points to.",
   "steps": [
    "Each mark is 1.",
@@ -170,6 +174,7 @@
   "answer": "The arrow points to 6."
  },
  "wedo-2": {
+  "asks": {"n": 4, "3": "What number is 8 jumps after 10?"},
   "goal": "We find: the number the arrow points to.",
   "steps": [
    "Each mark is 1 more.",
@@ -223,6 +228,7 @@
   }
  },
  "youdo-0": {
+  "asks": {"n": 4, "3": "Where are you after 3 jumps?"},
   "goal": "We find: the number the arrow points to.",
   "steps": [
    "Each mark is 1 more.",
@@ -239,6 +245,7 @@
   "answer": "The arrow points to 3."
  },
  "exit-0": {
+  "asks": {"n": 4, "3": "Where are you after 7 jumps?"},
   "goal": "We find: the number the arrow points to.",
   "steps": [
    "Each mark is 1 more.",
@@ -255,6 +262,7 @@
   "answer": "The arrow points to 7."
  },
  "youdo-1": {
+  "asks": {"n": 3, "2": "What number is 1 more than 10?"},
   "goal": "We find: the number the arrow points to.",
   "steps": [
    "Each mark is 1 more.",
@@ -270,6 +278,7 @@
   "answer": "The arrow points to 11."
  },
  "youdo-2": {
+  "asks": {"n": 4, "3": "What number is 3 jumps after 10?"},
   "goal": "We find: the number the arrow points to.",
   "steps": [
    "Each mark is 1 more.",
@@ -286,6 +295,7 @@
   "answer": "The arrow points to 13."
  },
  "youdo-3": {
+  "asks": {"n": 3, "1": "What number is 1 more than 2?"},
   "goal": "We find: the missing numbers.",
   "steps": [
    "Each mark is 1 more.",
@@ -334,6 +344,7 @@
   }
  },
  "youdo-6": {
+  "asks": {"n": 4, "3": "Count the last row. Where do you stop?"},
   "goal": "We find: how many crayons.",
   "steps": [
    "Count the first 2 rows: 5, 10.",
@@ -372,6 +383,7 @@
   }
  },
  "youdo-8": {
+  "asks": {"n": 4, "2": "What number is 1 before 10?"},
   "goal": "We find: one that works.",
   "steps": [
    "Count the marks from 0 to 5.",
@@ -386,9 +398,10 @@
    "6 and 9"
   ],
   "answer": "6 and 9. 6, 7, 8, 9 and 10 are right. Count the marks.",
-  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["? and ?"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["? and ?"]}], [{"k": "own"}, {"k": "eq", "rows": ["6 and ?"]}], {"k": "own"}, [{"k": "own", "marks": [["arrow", 377.2, 38, 377.2, 84, "r"], ["t", 377.2, 24, "6", "r", 24], ["arrow", 548.8, 38, 548.8, 84, "b"], ["t", 548.8, 24, "9", "b", 24]]}, {"k": "eq", "rows": ["6 and 9"]}]]}
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["? and ?"]}]]], "write": [[{"k": "own", "marks": [["t", 91.4, 131.9, "1", "k", 30], ["t", 148.2, 131.9, "2", "k", 30], ["t", 205, 131.9, "3", "k", 30], ["t", 263.6, 131.9, "4", "k", 30], ["t", 320.4, 131.9, "5", "k", 30]]}, {"k": "eq", "rows": ["? and ?"]}], [{"k": "own", "marks": [["arrow", 377.2, 38, 377.2, 84, "r"], ["t", 377.2, 24, "6", "r", 24]]}, {"k": "eq", "rows": ["6 and ?"]}], [{"k": "own", "marks": [["arrow", 377.2, 38, 377.2, 84, "r"], ["t", 377.2, 24, "6", "r", 24], ["arrow", 548.8, 38, 548.8, 84, "b"], ["t", 548.8, 24, "9", "b", 24]]}, {"k": "eq", "rows": ["6 and ?"]}], [{"k": "own", "marks": [["arrow", 377.2, 38, 377.2, 84, "r"], ["t", 377.2, 24, "6", "r", 24], ["arrow", 548.8, 38, 548.8, 84, "b"], ["t", 548.8, 24, "9", "b", 24]]}, {"k": "eq", "rows": ["6 and 9"]}]]}
  },
  "youdo-9": {
+  "asks": {"n": 4, "2": "Is the arrow on 16? Why?"},
   "goal": "We decide: does the arrow point to 16?",
   "steps": [
    "15 is the middle mark.",
@@ -457,6 +470,7 @@
   "fill": ["15", "13", "15", "13"]
  },
  "warm-0": {
+  "asks": {"n": 3, "1": "Start at 5. What numbers come next?"},
   "goal": "We find: how many counters?",
   "steps": [
    "The top row is full: 5.",
@@ -548,6 +562,7 @@
   "fill": ["12", "14"]
  },
  "youdo-10": {
+  "asks": {"n": 4, "2": "What number is 3 marks before 10?"},
   "goal": "We decide: does the arrow point to 5?",
   "steps": [
    "Each mark is 1.",
@@ -565,6 +580,7 @@
   "pic": {"fp": "1dkcn8p", "make": [["Stand on 0 on a floor number line.", {"k": "line", "lo": 0, "hi": 10, "step": 1, "pts": [[0, "start"]]}], ["Walk to 5. Say each number.", {"k": "line", "lo": 0, "hi": 10, "step": 1, "pts": [[5, "5"]], "jumps": [[0, 1, ""], [1, 2, ""], [2, 3, ""], [3, 4, ""], [4, 5, ""]]}], ["Look at the card. Is the red arrow at 5?", [{"k": "own", "h": 130}, {"k": "line", "lo": 0, "hi": 10, "step": 1, "pts": [[5, "5"]]}]]], "see": [["Lulwa says the arrow points to 5. Look at the line.", {"k": "own", "crop": [-4, -34, 688, 180]}], ["Start at 0. Count each mark: 1, 2, 3 ...", {"k": "own", "crop": [-4, -34, 688, 180], "marks": [["path", "M38.0,46 Q64.6,-2 91.2,45 m0,1 l-13,-5 M91.2,45 l1,-14", "g"], ["path", "M99.2,46 Q125.8,-2 152.4,45 m0,1 l-13,-5 M152.4,45 l1,-14", "g"], ["path", "M160.4,46 Q187.0,-2 213.6,45 m0,1 l-13,-5 M213.6,45 l1,-14", "g"], ["t", 95.2, 110, "1", "b", 28], ["t", 156.4, 110, "2", "b", 28], ["t", 217.6, 110, "3", "b", 28]]}], ["Keep counting. Stop at 5.", {"k": "own", "crop": [-4, -34, 688, 180], "marks": [["path", "M38.0,46 Q64.6,-2 91.2,45 m0,1 l-13,-5 M91.2,45 l1,-14", "g"], ["path", "M99.2,46 Q125.8,-2 152.4,45 m0,1 l-13,-5 M152.4,45 l1,-14", "g"], ["path", "M160.4,46 Q187.0,-2 213.6,45 m0,1 l-13,-5 M213.6,45 l1,-14", "g"], ["path", "M221.6,46 Q248.2,-2 274.8,45 m0,1 l-13,-5 M274.8,45 l1,-14", "g"], ["t", 95.2, 110, "1", "b", 28], ["t", 156.4, 110, "2", "b", 28], ["t", 217.6, 110, "3", "b", 28], ["t", 278.8, 110, "4", "b", 28]]}], ["Here is 5. Is the red arrow on it?", {"k": "own", "crop": [-4, -34, 688, 180], "marks": [["t", 95.2, 110, "1", "b", 28], ["t", 156.4, 110, "2", "b", 28], ["t", 217.6, 110, "3", "b", 28], ["t", 278.8, 110, "4", "b", 28], ["t", 340.0, 110, "5", "b", 28], ["path", "M320.0,110 a20,20 0 1,0 40,0 a20,20 0 1,0 -40,0", "b"]]}], ["So circle True or False.", [{"k": "own", "crop": [-4, -34, 688, 180], "h": 150, "marks": [["t", 95.2, 110, "1", "b", 28], ["t", 156.4, 110, "2", "b", 28], ["t", 217.6, 110, "3", "b", 28], ["t", 278.8, 110, "4", "b", 28], ["t", 340.0, 110, "5", "b", 28], ["path", "M320.0,110 a20,20 0 1,0 40,0 a20,20 0 1,0 -40,0", "b"]]}, {"k": "gk", "p": [["eq", "“The arrow points to 5.”", 34], ["opt", ["True", "False"]]]}]]], "write": [{"k": "own", "crop": [-4, -34, 688, 180], "marks": [["path", "M38.0,46 Q64.6,-2 91.2,45 m0,1 l-13,-5 M91.2,45 l1,-14", "g"], ["path", "M99.2,46 Q125.8,-2 152.4,45 m0,1 l-13,-5 M152.4,45 l1,-14", "g"], ["path", "M160.4,46 Q187.0,-2 213.6,45 m0,1 l-13,-5 M213.6,45 l1,-14", "g"], ["t", 95.2, 110, "1", "b", 28], ["t", 156.4, 110, "2", "b", 28], ["t", 217.6, 110, "3", "b", 28]]}, {"k": "own", "crop": [-4, -34, 688, 180], "marks": [["path", "M642.0,46 Q615.4,-2 588.8,45 l13,-4 M588.8,45 l-1,-14", "g"], ["path", "M580.8,46 Q554.2,-2 527.6,45 l13,-4 M527.6,45 l-1,-14", "g"], ["path", "M519.6,46 Q493.0,-2 466.4,45 l13,-4 M466.4,45 l-1,-14", "g"], ["t", 462.4, 110, "?", "b", 28]]}, {"k": "own", "crop": [-4, -34, 688, 180], "marks": [["path", "M642.0,46 Q615.4,-2 588.8,45 l13,-4 M588.8,45 l-1,-14", "g"], ["path", "M580.8,46 Q554.2,-2 527.6,45 l13,-4 M527.6,45 l-1,-14", "g"], ["path", "M519.6,46 Q493.0,-2 466.4,45 l13,-4 M466.4,45 l-1,-14", "g"], ["t", 584.8, 110, "9", "b", 28], ["t", 523.6, 110, "8", "b", 28], ["t", 462.4, 110, "7", "b", 34]]}, [{"k": "own", "crop": [-4, -34, 688, 180], "h": 150, "marks": [["t", 95.2, 110, "1", "b", 30], ["t", 156.4, 110, "2", "b", 30], ["t", 217.6, 110, "3", "b", 30], ["t", 278.8, 110, "4", "b", 30], ["t", 340.0, 110, "5", "b", 30], ["t", 401.2, 110, "6", "b", 30], ["t", 462.4, 110, "7", "b", 30], ["path", "M435.4,110 a27,27 0 1,0 54,0 a27,27 0 1,0 -54,0", "b"]]}, {"k": "gk", "p": [["eq", "“The arrow points to 5.”", 34], ["opt", ["True", "False"]]]}]]}
  },
  "youdo-11": {
+  "asks": {"n": 5, "3": "After 18, what number comes next?"},
   "goal": "We find: the missing numbers. 10, 11, 12, ?, 14, 15, ?, 17, 18, ?, 20",
   "steps": [
    "Each mark is 1 more.",
@@ -581,6 +597,7 @@
   "answer": "The missing numbers are 13, 16 and 19."
  },
  "youdo-12": {
+  "asks": {"n": 4, "3": "What number is 6 jumps after 10?"},
   "goal": "We find: the number the arrow points to.",
   "steps": [
    "Each mark is 1 more.",
@@ -597,6 +614,7 @@
   "answer": "The arrow points to 16."
  },
  "youdo-13": {
+  "asks": {"n": 4, "2": "What number comes after 17?"},
   "goal": "We find: an answer that works.",
   "steps": [
    "Cover 3 numbers. I see 14 and then 18.",
@@ -611,6 +629,6 @@
    "15, 16, 17"
   ],
   "answer": "15, 16, 17. Lift your hand to check.",
-  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["?, ?, ?"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["?, ?, ?"]}], {"k": "own"}, {"k": "own"}, [{"k": "own", "marks": [["fill", 294.0, 87, 166.39999999999998, 38, "y"], ["ring", 294.0, 87, 166.39999999999998, 38, "r"]]}, {"k": "eq", "rows": ["15, 16, 17"]}]]}
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["?, ?, ?"]}]]], "write": [[{"k": "own", "marks": [["fill", 294.0, 87, 166.39999999999998, 38, "y"], ["ring", 294.0, 87, 166.39999999999998, 38, "r"]]}, {"k": "eq", "rows": ["?, ?, ?"]}], [{"k": "own", "marks": [["fill", 294.0, 87, 166.39999999999998, 38, "y"], ["ring", 294.0, 87, 166.39999999999998, 38, "r"], ["t", 319.6, 32.4, "15", "k", 30], ["t", 376.4, 32.4, "16", "k", 30], ["t", 433.2, 32.4, "17", "k", 30]]}, {"k": "eq", "rows": ["?, ?, ?"]}], [{"k": "own", "marks": [["fill", 294.0, 87, 166.39999999999998, 38, "y"], ["ring", 294.0, 87, 166.39999999999998, 38, "r"], ["ring", 466.9, 89.2, 46.2, 35.5]]}, {"k": "eq", "rows": ["?, ?, ?"]}], [{"k": "own", "marks": [["fill", 294.0, 87, 166.39999999999998, 38, "y"], ["ring", 294.0, 87, 166.39999999999998, 38, "r"]]}, {"k": "eq", "rows": ["15, 16, 17"]}]]}
  }
 }

@@ -26,7 +26,7 @@
   {"n": 24, "say": "Let's estimate the number at the arrow.", "ask": "What number is at the arrow?", "look_for": {"right": "about 41 (accept 41 or 42). It is closer to 40.", "mistake": "Writes 45: does not see it is closer to 40."}},
   {"n": 25, "say": "Reem puts 33 in the wrong place.", "ask": "Where does 33 go?", "look_for": {"right": "left of 35 (33 is less than 35)", "mistake": "Circles right of 35: thinks 33 is more than 35."}},
   {"n": 26, "say": "The arrow is close to 50, so let's estimate.", "ask": "What number could it be?", "look_for": {"right": "about 49 (accept 48 or 49)", "mistake": "Writes 50: reads close to 50 as on 50."}},
-  {"n": 27, "say": "Let's estimate the numbers at 3 arrows.", "ask": "What number could each arrow show?", "look_for": {"right": "A about 34 · B 40 · C about 47", "mistake": "B: writes 45, thinks halfway is always a 5."}},
+  {"n": 27, "say": "Close to 40 is a little less or a little more.", "ask": "Is your arrow before 40 or after 40?", "look_for": {"right": "It is about 38 · It is about 42. Good numbers: 37, 38, 39, 41, 42 and 43.", "mistake": "Draws the arrow close to 30."}},
   {"n": 28, "say": "Let's find the arrow for 46.", "ask": "Which arrow shows 46?", "look_for": {"right": "B", "mistake": "Circles C at 49: puts 46 too close to 50."}},
   {"n": 29, "say": "Let's estimate the numbers at 2 arrows.", "ask": "What numbers do the arrows show?", "look_for": {"right": "about 31 (31 or 32) · about 37 (36, 37 or 38)", "mistake": "Writes 30 and 40: reads only the labeled marks."}},
   {"n": 30, "say": "Let's write a number between 30 and 35.", "ask": "What number is between 30 and 35?", "look_for": {"right": "31, 32, 33 or 34", "mistake": "Writes 30 or 35: uses an end, not a number between."}}

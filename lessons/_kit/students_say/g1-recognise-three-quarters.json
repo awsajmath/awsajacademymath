@@ -1,7 +1,7 @@
 {
  "slug": "g1-recognise-three-quarters",
  "scripts": {
-  "24678e7d10": "6 is 4 and 2. / I stop at *10* first. | 14 − 4 = 10. / 10 − 2 = [8].",
+  "24678e7d10": "6 is 4 and 2. / I stop at *10* first. | 14 − 4 = 10. / 10 − 2 = [8]. / 14 − 6 = [8].",
   "f79f993547": "10 more / adds *1 ten*. / The ones stay the same. | 10 more than 34 / is [44].",
   "5706b52a2d": "A *face* is flat. / Some faces are at the back. | A cube has / [6] faces.",
   "6b34137650": "Counting in 2s / *adds 2* each time. | 2, 4, 6, 8, / [10].",

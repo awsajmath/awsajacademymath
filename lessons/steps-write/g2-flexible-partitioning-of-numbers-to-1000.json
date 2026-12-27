@@ -16,6 +16,7 @@
   "answer": "9 + 5 = 14."
  },
  "warm-1": {
+  "asks": {"n": 4, "1": "How can we count every side and not miss one?"},
   "goal": "We find: how many sides the shape has.",
   "steps": [
    "Put a finger on one side. Mark the start.",
@@ -45,6 +46,7 @@
   "answer": "1 hundred = 10 tens."
  },
  "pre-1": {
+  "asks": {"n": 3, "1": "Which column is the 3 in?"},
   "goal": "We find: the value of the 3 in 234.",
   "steps": [
    "Find the 3 in 234.",
@@ -76,6 +78,7 @@
   "answer": "234 = 100 + 130 + 4."
  },
  "ido-1": {
+  "asks": {"n": 5, "1": "10 uses 1 of the tens. How many tens are left?"},
   "goal": "We find: the missing part in 226 = 200 + 10 + ?.",
   "steps": [
    "226 is 2 hundreds, 2 tens and 6 ones.",
@@ -214,6 +217,7 @@
   "answer": "The missing part is 140. 243 = 100 + 140 + 3."
  },
  "youdo-5": {
+  "asks": {"n": 5, "4": "What is 10 ones + 7 ones?"},
   "goal": "We find: the missing part in 427 = 400 + 10 + ?.",
   "steps": [
    "427 is 4 hundreds, 2 tens and 7 ones.",
@@ -368,6 +372,7 @@
   "answer": "25 tens is 250."
  },
  "youdo-7": {
+  "asks": {"n": 3, "1": "18 ones is 18. What is 18 tens?"},
   "goal": "We decide: is 180 the same as 18 ones?",
   "steps": [
    "18 ones is only 18.",
@@ -416,6 +421,7 @@
   "keep": [0, 0, {"k": "gk", "p": [["nl", 25, 85, 10, {"j": [[75, 65, "−10", 0], [65, 55, "−10", 0], [55, 45, "−10", 0], [45, 35, "−10", 0]], "m": {"75": "r", "35": "b"}, "l": []}], ["eq", "75 − 40 = {b:35}", 38]]}]
  },
  "pre-2": {
+  "asks": {"n": 3, "1": "How many small cubes are in the rod?"},
   "goal": "We find: 1 ten = ? ones",
   "steps": [
    "1 ten is 1 rod.",

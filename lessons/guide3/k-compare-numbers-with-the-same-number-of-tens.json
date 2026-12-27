@@ -160,7 +160,7 @@
    "ask": "What is your answer?",
    "look_for": {
     "right": "54 < 58 · 71 = 71",
-    "mistake": "Writing &lt; for 71 and 71."
+    "mistake": "Writing < for 71 and 71."
    }
   },
   {

@@ -18,6 +18,7 @@
 //     the answer row on every step; the place a step works on wider than the others; at the end the right blocks in every
 //     place of every row, no two overlapping, the answer row's digits the answer.
 'use strict';
+require('./teacher_view.js');
 require('./tools_ready.js');
 const PW = ['/opt/node22/lib/node_modules/playwright', '/opt/node-tools/node_modules/playwright', 'playwright'].find(p => { try { require.resolve(p); return true; } catch (e) { return false; } });
 const { chromium } = require(PW);
@@ -95,9 +96,10 @@ async function gloss(b) {
     if (r.k2 && u) ok(near(r.k2.front.w, 10 * u) && near(r.k2.front.h, 10 * u) && r.k2.lines === 18, `${tag}: a flat is 10 x 10 cubes (${r.k2.front.w} x ${r.k2.front.h}, cube ${u}, ${r.k2.lines} lines)`);
     if (r.k3 && r.k2) ok(near(r.k3.front.w, r.k2.front.w) && near(r.k3.front.h, r.k2.front.h), `${tag}: a big cube's front face is one flat (${r.k3.front.w} vs ${r.k2.front.w})`);
     if (r.k3 && u) ok(near(r.k3.front.w, 10 * u), `${tag}: a big cube's front face is 10 cubes wide`);
-    // the old strong colours, hundreds green: the block's own colour, also when it is re-valued in decimal mode
-    const col = { 0: 'rgb(232, 53, 46)', 1: 'rgb(255, 210, 31)', 2: 'rgb(63, 155, 58)', 3: 'rgb(61, 139, 224)' };
-    [0, 1, 2, 3].forEach(k => { const x = r['k' + k]; if (x) ok(x.fill === col[k], `${tag}: block ${k} is ${col[k]} (${x.fill})`); });
+    // hundreds green, tens yellow, ones red; in decimals the color follows the PLACE (tenths pink, hundredths purple, thousandths teal; audit #35)
+    const col = { '-3': 'rgb(46, 159, 176)', '-2': 'rgb(125, 91, 166)', '-1': 'rgb(232, 111, 166)', 0: 'rgb(232, 53, 46)', 1: 'rgb(255, 210, 31)', 2: 'rgb(63, 155, 58)', 3: 'rgb(61, 139, 224)' };
+    const off = cfg.whole ? { rod: 1, flat: 2, cube: 3 }[cfg.whole] : 0;
+    [0, 1, 2, 3].forEach(k => { const x = r['k' + k]; if (x) ok(x.fill === col[k - off], `${tag}: block ${k} is ${col[k - off]} (${x.fill})`); });
   }
   // a column of 10 or more: a plain thicker outline, no glow
   await tool(p, { k: 'base10', a: 9, op: 'show', cols: ['T', 'O'] });

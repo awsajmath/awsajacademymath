@@ -90,6 +90,7 @@
   "answer": "700 cm = 7 m."
  },
  "ido-2": {
+  "asks": {"n": 3, "1": "How many meters are in 300 cm?"},
   "goal": "We find: 316 cm = ? m ? cm.",
   "steps": [
    "Split 316: 300 and 16.",
@@ -197,6 +198,7 @@
   "keep": [{"k": "bar", "rows": [{"parts": [[1, "100 cm", "y"]], "top": "1 m"}]}, [{"k": "bar", "rows": [{"n": [9, 100, "100", "y"], "top": "9 m"}]}, {"k": "eq", "rows": ["9 × 100 = ?"]}], [{"k": "bar", "rows": [{"n": [9, 100, "100", "y"], "top": "9 m = 900 cm"}]}, {"k": "eq", "rows": ["9 × 100 = 900"]}]]
  },
  "exit-1": {
+  "asks": {"n": 3, "1": "200 cm is the same as how many meters?"},
   "goal": "We find: 265 cm = ? m ? cm.",
   "steps": [
    "Split 265: 200 and 65.",
@@ -229,6 +231,7 @@
   "answer": "500 cm = 5 m."
  },
  "youdo-4": {
+  "asks": {"n": 3, "1": "How many whole meters are in 380 cm?"},
   "goal": "We find: 380 cm = ? m ? cm.",
   "steps": [
    "Split 380: 300 and 80.",
@@ -292,6 +295,7 @@
   "fill": ["200", "400"]
  },
  "youdo-6": {
+  "asks": {"n": 4, "3": "3 m and how many cm make 4 m?"},
   "goal": "We find: 3 ways that work.",
   "steps": [
    "4 m is 3 m and 1 m more.",

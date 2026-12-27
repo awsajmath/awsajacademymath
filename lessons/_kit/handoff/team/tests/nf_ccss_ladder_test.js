@@ -3,6 +3,7 @@
 // calendar level. Board round: a G3 lesson shows its level and the topic of the week strip; "Use the topic facts" makes
 // the topic the pick and "Back to the ladder" returns. Print: the topic strip sits in the sheet's foot without making it taller.
 //   node lessons/_kit/handoff/team/tests/nf_ccss_ladder_test.js PORT
+require('./teacher_view.js');
 const PW = ['/opt/node22/lib/node_modules/playwright', '/opt/node-tools/node_modules/playwright', 'playwright'].find(p => { try { require.resolve(p); return true; } catch (e) { return false; } });
 const { chromium } = require(PW);
 const fs = require('fs'), path = require('path');
@@ -21,13 +22,13 @@ ok(!D.levels.flatMap(L => L.facts).some(f => /\b1[12] ×|× 1[12]\b/.test(f.t)),
 const wk = new Set(); (D.topics || []).forEach(t => { for (let w = t.weeks[0]; w <= t.weeks[1]; w++) wk.add(w); });
 ok(wk.size === 38, 'a topic for each of the 38 weeks (' + wk.size + ')');
 ok((D.topics || []).every(t => t.skills.every(id => D.skills.some(s => s.id === id))), 'every topic skill exists');
-ok(D.lessons['g3-round-to-the-nearest-10'] === 1 && D.lessons['g3-multiply-by-10'] === 2 && D.lessons['g3-what-is-area'] === 10, 'lessons at their calendar level');
+ok(D.lessons['g3-round-to-the-nearest-10'] === 1 && D.lessons['g3-multiply-by-10'] === 4 && D.lessons['g3-what-is-area'] === 10, 'lessons at their calendar level');
 
 // PK, K and Grade 1 (helper nfa, 20 Dec): 18 levels named after their new skill, no x or / (times tables from Grade 3),
 // numbers within the grade's counting range, a topic for every week, lessons at their calendar level
 const EARLY = { PK: { top: 20, names: { 2: 'How many? 1 to 3', 12: 'Doubles to 10' }, lessons: { 'pk-1-more': 3, 'pk-find-9-and-10': 10 } },
   K: { top: 100, names: { 1: 'How many? (to 10)', 6: 'Teen numbers: 10 and some more', 13: 'Add within 5' }, lessons: { 'k-count-objects': 1, 'k-understand-11-12-and-13': 6, 'k-number-bonds-to-10': 11 } },
-  G1: { top: 120, names: { 4: '10 more, 10 less', 11: 'Make 10 to add (8 + 5)' }, lessons: { 'g1-recognise-tens-and-ones': 1, 'g1-bonds-to-10': 10, 'g1-add-by-making-10': 11 } } };
+  G1: { top: 120, names: { 4: 'Make 10 (7 + □ = 10)', 5: 'Make 10 to add (8 + 5)' }, lessons: { 'g1-recognise-tens-and-ones': 1, 'g1-bonds-to-10': 3, 'g1-add-by-making-10': 3 } } };
 for (const [g, E] of Object.entries(EARLY)) {
   const G = JSON.parse(fs.readFileSync(path.join(ROOT, 'lessons/player/fluency/' + g + '.json'), 'utf8'));
   const lf = G.levels.flatMap(L => L.facts);
@@ -45,7 +46,7 @@ for (const [g, E] of Object.entries(EARLY)) {
   ok(!g_pk.levels.flatMap(L => L.facts).some(f => /[+−=]/.test(f.t)), 'PK: no written equations (pictures and spoken questions only)'); }
 // Grades 2, 4 and 5 (nfb, 20 Dec): same rules. G2 has no x or / at all (times tables start in Grade 3); G4 and G5 no 11s or 12s.
 const OTHER = {
-  G2: { names: [[0, 'Doubles and near doubles (7 + 7, 7 + 8)'], [1, '10 or 100 more or less'], [7, 'Bonds to 100 (35 + 65)']], lessons: { 'g2-find-1-10-or-100-more-or-less': 2, 'g2-add-and-subtract-100s': 3, 'g2-complements-to-100': 5, 'g2-tell-the-time-to-5-minutes': 10 } },
+  G2: { names: [[0, 'Doubles and near doubles (7 + 7, 7 + 8)'], [1, '10 or 100 more or less'], [4, 'Add and subtract two 2-digit numbers (34 + 25)'], [5, 'Bonds to 100 (35 + 65)']], lessons: { 'g2-find-1-10-or-100-more-or-less': 2, 'g2-add-and-subtract-100s': 3, 'g2-complements-to-100': 5, 'g2-tell-the-time-to-5-minutes': 10 } },
   G4: { names: [[0, '1,000, 10,000 and 100,000 more or less'], [3, 'Divide by 10, 100 and 1,000'], [16, 'Factor pairs to 100 (4 × □ = 64)']], lessons: { 'g4-powers-of-10': 1, 'g4-multiply-by-10-100-and-1000': 3, 'g4-factors': 17, 'g4-decimals-up-to-2-decimal-places': 10 } },
   G5: { names: [[0, 'Powers of 10 (10³ = 1,000)'], [5, 'Add and subtract fractions: unlike denominators (1/2 + 1/4)'], [8, 'Fractions as division (3 ÷ 4 = 3/4)']], lessons: { 'g5-powers-of-10': 1, 'g5-multiply-by-10-100-and-1000': 3, 'g5-fractions-as-division': 8, 'g5-round-any-integer': 15 } },
 };
@@ -74,7 +75,7 @@ for (const [g, X] of Object.entries(OTHER)) {
   const page = async () => { const p = await (await b.newContext({ viewport: { width: 1440, height: 900 } })).newPage(); p.on('pageerror', e => errs.push(e.message)); return p; };
   const S = (p, fn) => p.evaluate(f => new Function('r', f)(document.querySelector('#nfRoot').shadowRoot), fn);
   for (const [slug, lv, topic] of [['g3-round-to-the-nearest-10', 1, 'Round to 10 and 100'], ['g3-6-times-table-and-division-facts', 5, 'Add and subtract within 1,000'],
-      ['pk-1-more', 3, 'Count the dots (to 5)'], ['k-number-bonds-to-10', 11, 'Add and subtract within 10'], ['g1-bonds-to-10', 10, 'Add three numbers'], ['g2-add-and-subtract-100s', 3, 'Add and subtract within 1,000'], ['g4-multiply-by-10-100-and-1000', 3, 'bonds to 1,000'], ['g5-fractions-as-division', 8, 'Divide with unit fractions']]) {
+      ['pk-1-more', 3, 'Count the dots (to 5)'], ['k-number-bonds-to-10', 11, 'Add and subtract within 10'], ['g1-bonds-to-10', 3, 'Bonds to 100 with 10s'], ['g2-add-and-subtract-100s', 3, 'Add and subtract within 1,000'], ['g4-multiply-by-10-100-and-1000', 3, 'bonds to 1,000'], ['g5-fractions-as-division', 8, 'Divide with unit fractions']]) {
     const p = await page();
     await p.goto(`${B}/lessons/${slug}/?layout=aplus&bar=simple&nf=1`, { waitUntil: 'networkidle' });
     await p.waitForFunction(() => { const r = document.querySelector('#nfRoot'); return r && r.shadowRoot && r.shadowRoot.querySelector('.nftopic'); }, null, { timeout: 15000 }).catch(() => {});

@@ -4,6 +4,7 @@
    python3 -m http.server PORT   (at the repo root)   then   node lessons/_kit/handoff/team/tests/feedback_everywhere_test.js PORT [name]
    Notes are caught here: nothing is sent. (The print tabs open with no request catcher: Playwright holds their requests.) */
 'use strict';
+require('./teacher_view.js');
 const { chromium } = require('playwright'), PORT = process.argv[2] || 8123, B = `http://127.0.0.1:${PORT}/`, Q = '?layout=aplus&bar=simple';
 const W = (p, ms) => p.waitForTimeout(ms), les = (s, h) => 'lessons/' + s + '/' + Q + (h || ''), G3 = 'g3-identify-angles', X10 = 'g2-subtract-two-numbers-across-a-10';
 const tap = async (p, s) => { await p.locator(s).locator('visible=true').first().click({ timeout: 15000 }); await W(p, 700); };
@@ -29,7 +30,7 @@ const CASES = [
   ['Guide window', 'guides.html', js(() => window.AwsajGuides, () => AwsajGuides.open('groups', 0)), '.awg .sfb2'],
   ['Search results', 'index.html', async p => { await p.fill('.ss input', 'perimeter'); await p.waitForSelector('.ss-p .sfb2'); await W(p, 800); }, '.ss-p .sfb2', "Can't find a lesson"],
   ['This week ready', 'index.html', async p => { await W(p, 1500); await p.evaluate(async () => { const s = document.createElement('script'); s.src = 'home/weekready.js'; document.head.append(s); await new Promise(r => { s.onload = r; }); AwsajWeekReady.open(document.body, await AwsajProgressPage.loadAll(), { id: 'x', name: '5T', g: 'G3', path: 'standard' }); }); }, '.wkr .sfb2', 'Wrong lessons'],
-  ['Exit ticket corrections', les(X10), async p => { await js(() => window.AwsajEndLesson && window.AwsajExitFix, () => AwsajEndLesson.open())(p); await tap(p, '.fe-tm'); }, '#tmPage .pfb2', 'Reteach does not help'],
+  ['Exit ticket corrections', les(X10), async p => { await js(() => window.AwsajEndLesson && window.AwsajExitFix, () => AwsajEndLesson.open())(p); await tap(p, '.fe-t.tm button'); }, '#tmPage .pfb2', 'Reteach does not help'],
   ['Word card in a lesson', les(G3, '#slide=7'), async p => { await js(() => window.AwsajWords && AwsajWords.ready, () => 0)(p); await tap(p, '#kwLayer button'); }, '.wco .pfb2', 'Arabic is wrong'],
   ['Where we are', les(G3, '#sheet'), js(() => window.AwsajWhere && AwsajWhere.open, () => AwsajWhere.open()), '#wwbig .pfb2'],
   ['1 or 2 days', les('g5-short-division'), js(() => window.AwsajTwoDays && AwsajTwoDays.open, () => AwsajTwoDays.open()), '#twoStop .pfb2', 'Stops in the wrong place'],

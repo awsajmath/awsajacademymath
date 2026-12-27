@@ -1,5 +1,6 @@
 {
  "warm-2": {
+  "asks": {"n": 5, "3": "How many corners do you count?"},
   "goal": "We find: how many vertices a triangle has.",
   "steps": [
    "A vertex is a corner where 2 sides meet.",
@@ -49,6 +50,7 @@
   "answer": "30 + 20 = 50."
  },
  "pre-1": {
+  "asks": {"n": 3, "1": "Which glass has higher water?"},
   "goal": "We decide: which glass has more?",
   "steps": [
    "The glasses are the same.",
@@ -63,6 +65,7 @@
   "answer": "B has more."
  },
  "ido-1": {
+  "asks": {"n": 4, "2": "Which glass has less water?"},
   "goal": "We find: <, > or = for the water in A and B.",
   "steps": [
    "The glasses are the same.",
@@ -78,6 +81,7 @@
   "answer": "A < B."
  },
  "ido-2": {
+  "asks": {"n": 4, "2": "Does the water from the cup fill the bucket?"},
   "goal": "We decide: which has the greater capacity?",
   "steps": [
    "Capacity is the most it can hold.",
@@ -93,6 +97,7 @@
   "answer": "B, the bucket, has the greater capacity."
  },
  "wedo-1": {
+  "asks": {"n": 4, "2": "Is the water higher in A or in B?"},
   "goal": "We decide: is the volume in A more or less than in B?",
   "steps": [
    "The glasses are the same.",
@@ -108,6 +113,7 @@
   "answer": "The volume in A is more than the volume in B."
  },
  "wedo-3": {
+  "asks": {"n": 4, "2": "Which water line is lowest? Which is highest?"},
   "goal": "We find: the glasses in order, least water first.",
   "steps": [
    "The glasses are the same.",
@@ -123,6 +129,7 @@
   "answer": "The order is B, A, C."
  },
  "exit-0": {
+  "asks": {"n": 4, "2": "Which glass has less water? Which has more?"},
   "boxes": ["<"],
   "goal": "We find: <, > or = for the water in A and B.",
   "steps": [
@@ -141,6 +148,7 @@
   "keep": [{"k": "own", "marks": [["path", "M14,10 L14,114 L174,114 L174,10", "g"], ["path", "M234,10 L234,114 L394,114 L394,10", "g"]]}, {"k": "own", "marks": [["line", 16, 84.6, 172, 84.6, "r"], ["line", 236, 35.6, 392, 35.6, "r"]]}, {"k": "own", "marks": [["line", 16, 84.6, 172, 84.6, "r"], ["line", 236, 35.6, 392, 35.6, "r"], ["t", 96, 60, "less", "b", 30], ["t", 316, 75, "more", "b", 30]]}, [{"k": "own", "h": 220, "marks": [["line", 16, 84.6, 172, 84.6, "r"], ["line", 236, 35.6, 392, 35.6, "r"]]}, {"k": "gk", "p": [["eq", "A {b:<} B", 44]]}]]
  },
  "youdo-1": {
+  "asks": {"n": 4, "2": "Is the juice higher in A or in B?"},
   "goal": "We decide: which glass has more juice?",
   "steps": [
    "The glasses are the same.",
@@ -156,6 +164,7 @@
   "answer": "B has more juice."
  },
  "youdo-2": {
+  "asks": {"n": 4, "2": "Does the water from the mug fill the bath?"},
   "goal": "We decide: which has the greater capacity?",
   "steps": [
    "Capacity is the most it can hold.",
@@ -171,6 +180,7 @@
   "answer": "A, the bath, has the greater capacity."
  },
  "youdo-4": {
+  "asks": {"n": 4, "2": "Is the water in A higher or lower than in B?"},
   "goal": "We decide: is the volume in A more or less than in B?",
   "steps": [
    "The glasses are the same.",
@@ -186,6 +196,7 @@
   "answer": "The volume in A is less than the volume in B."
  },
  "youdo-5": {
+  "asks": {"n": 5, "2": "Is the water in C higher than in A?"},
   "goal": "We decide: which glasses have more water than A?",
   "steps": [
    "A is half full. Look across at its water line.",
@@ -202,6 +213,7 @@
   "answer": "B and D have more water than A."
  },
  "ido-0": {
+  "asks": {"n": 4, "2": "How far up the glass is the water?"},
   "goal": "We decide: is the glass full, half full or empty?",
   "steps": [
    "Look at the water line.",
@@ -231,6 +243,7 @@
   }
  },
  "wedo-0": {
+  "asks": {"n": 4, "2": "Which glass has only a little water?"},
   "goal": "We decide: which glass is nearly empty?",
   "steps": [
    "Nearly empty means a little water at the bottom.",
@@ -260,12 +273,13 @@
   }
  },
  "wedo-2": {
+  "asks": {"n": 4, "2": "The shapes are different. Is looking again enough?"},
   "goal": "We decide: how can Dhiyab check?",
   "steps": [
    "The bottle and the pot are different shapes.",
    "The bottle is thin and the pot is wide.",
    "Looking again is not enough.",
-   "So circle pour one into the other."
+   "So circle pour each into the same glass."
   ],
   "why": "Different shapes can trick our eyes. Pouring shows which has more.",
   "say": [
@@ -273,7 +287,7 @@
    "Looking is not enough.",
    "I pour to check."
   ],
-  "answer": "Dhiyab can pour one into the other.",
+  "answer": "Dhiyab can pour each into the same glass.",
   "pic": {
    "fp": "1e84f4m",
    "make": [
@@ -285,11 +299,12 @@
     ["Read what Dhiyab says.", [{"k": "own"}, {"k": "cards", "items": ["The tall bottle has more water than the pot."]}]],
     ["Look at the shapes. Bottle A is thin. Pot B is wide.", {"k": "own", "marks": [["arrow", 30, 200, 88, 200, "r"], ["arrow", 160, 200, 298, 200, "r"]]}],
     ["The water in A is higher, but A is thin.", {"k": "own", "marks": [["line", 8, 114.4, 100, 114.4, "r"], ["line", 150, 138, 308, 138, "r"]]}],
-    ["So can Dhiyab just look? Circle the way to check.", [{"k": "own"}, {"k": "cards", "items": ["pour one into the other", "look again"]}]]
+    ["So can Dhiyab just look? Circle the way to check.", [{"k": "own"}, {"k": "cards", "items": ["pour each into the same glass", "look again"]}]]
    ]
   }
  },
  "youdo-0": {
+  "asks": {"n": 4, "2": "Which glass has no water?"},
   "goal": "We decide: which glass is empty?",
   "steps": [
    "Empty means nothing in it.",
@@ -306,6 +321,7 @@
   "keep": [3, 0, 1, 3]
  },
  "youdo-3": {
+  "asks": {"n": 4, "2": "Is the water higher in A, in B, or the same?"},
   "goal": "We find: <, > or = for the water in A and B.",
   "steps": [
    "The tanks are the same.",
@@ -322,6 +338,7 @@
   "keep": [0, 1, 2, 3]
  },
  "youdo-6": {
+  "asks": {"n": 4, "2": "C needs less. Where do we draw the water?"},
   "goal": "We find: one that works.",
   "steps": [
    "A is half full.",
@@ -336,9 +353,10 @@
    "B > A and C < A."
   ],
   "answer": "B > A and C < A. B is more than half full. C is less than half full.",
-  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, {"k": "own", "marks": [["fill", 260, 38.5, 120, 161.5, "b"], ["line", 262, 38.5, 378, 38.5, "b"], ["fill", 450, 162.0, 120, 38.0, "b"], ["line", 452, 162.0, 568, 162.0, "b"]]}]}
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own", "marks": [["line", 70.1, 104.7, 190.8, 104.7, "o"]]}, {"k": "own", "marks": [["fill", 260, 38.5, 120, 161.5, "b"], ["line", 262, 38.5, 378, 38.5, "b"]]}, {"k": "own", "marks": [["fill", 260, 38.5, 120, 161.5, "b"], ["line", 262, 38.5, 378, 38.5, "b"], ["fill", 450, 162.0, 120, 38.0, "b"], ["line", 452, 162.0, 568, 162.0, "b"]]}, {"k": "own", "marks": [["fill", 260, 38.5, 120, 161.5, "b"], ["line", 262, 38.5, 378, 38.5, "b"], ["fill", 450, 162.0, 120, 38.0, "b"], ["line", 452, 162.0, 568, 162.0, "b"]]}]}
  },
  "youdo-7": {
+  "asks": {"n": 4, "1": "Is the water in A lower or higher than in B?"},
   "goal": "We decide: is each sentence true or false?",
   "steps": [
    "The glasses are the same. Find each water line.",
@@ -369,12 +387,13 @@
   }
  },
  "exit-1": {
+  "asks": {"n": 4, "3": "One is taller and one is wider. Is looking enough?"},
   "goal": "We decide: how can Asma check?",
   "steps": [
    "The glasses are different shapes.",
    "A is taller than B.",
    "B is wider than A.",
-   "So looking is not enough. Circle pour one into the other."
+   "So looking is not enough. Circle pour each into the same glass."
   ],
   "why": "Different shapes can trick our eyes. Pouring shows which holds more.",
   "say": [
@@ -382,7 +401,7 @@
    "Looking is not enough.",
    "I pour to check."
   ],
-  "answer": "Asma can pour one into the other.",
+  "answer": "Asma can pour each into the same glass.",
   "pic": {
    "fp": "1971jhr",
    "make": [
@@ -394,7 +413,7 @@
     ["Read what Asma says.", [{"k": "own"}, {"k": "cards", "items": ["The tall glass holds more."]}]],
     ["Look how high. A is taller than B.", {"k": "own", "marks": [["arrow", 96, 200, 96, 12, "r"], ["arrow", 292, 200, 292, 102, "r"]]}],
     ["Look how wide. B is wider than A.", {"k": "own", "marks": [["arrow", 16, 212, 72, 212, "r"], ["arrow", 136, 212, 282, 212, "r"]]}],
-    ["So can Asma just look? Circle the way to check.", [{"k": "own"}, {"k": "cards", "items": ["pour one into the other", "look at which is taller"]}]]
+    ["So can Asma just look? Circle the way to check.", [{"k": "own"}, {"k": "cards", "items": ["pour each into the same glass", "look at which is taller"]}]]
    ],
    "w": [
     0,
@@ -405,6 +424,7 @@
   }
  },
  "pre-2": {
+  "asks": {"n": 4, "1": "How many of the 7 dots have no partner?"},
   "goal": "We decide: is 7 greater than or less than 4.",
   "steps": [
    "Line up 7 dots and 4 dots, one under the other.",
@@ -422,6 +442,7 @@
   "keep": [{"k": "gk", "p": [["col", ["row", ["cu", [[7, "r"]], {"per": 10}], ["t", "7", "r", 30]], ["row", ["cu", [[4, "b"]], {"per": 10}], ["t", "4", "b", 30]]]]}, 0, 0, {"k": "eq", "rows": ["7 > 4"], "size": 56}]
  },
  "warm-3": {
+  "asks": {"n": 4, "1": "Are the parts of B the same size?"},
   "goal": "We find: the shape with 4 equal parts.",
   "steps": [
    "Equal parts are the same size.",
@@ -446,6 +467,7 @@
   }
  },
  "pre-0": {
+  "asks": {"n": 4, "2": "Which glass has water up to the top?"},
   "goal": "We find: which glass is full.",
   "steps": [
    "Full means the water is at the top. No more can go in.",
@@ -470,6 +492,7 @@
   }
  },
  "youdo-8": {
+  "asks": {"n": 4, "2": "Which water line is lowest? Which is highest?"},
   "goal": "We find: the glasses in order, least water first.",
   "steps": [
    "The glasses are the same.",
@@ -486,6 +509,7 @@
   "ask": "Order the glasses. Start with the least water. [C] [A] [B]"
  },
  "youdo-9": {
+  "asks": {"n": 3, "1": "Which holds more: the bottle or the bucket?"},
   "goal": "We find: one that works.",
   "steps": [
    "A bottle can fill the cup. It holds more.",
@@ -499,6 +523,6 @@
    "and less than the bucket."
   ],
   "answer": "The bottle holds more than the cup and less than the bucket. A jug, a bowl or a pot also works.",
-  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own"}, {"k": "own"}, [{"k": "own", "marks": [["paint", "M230 236V144Q230 120 249 114V96h26V114Q294 120 294 144V236z", "b"], ["paint", "M245 82h34v14h-34z", "r"], ["t", 262, 258, "bottle", "k", 26]]}, {"k": "eq", "rows": ["The bottle holds more than the cup and less than the bucket."]}]]}
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own", "marks": [["paint", "M230 236V144Q230 120 249 114V96h26V114Q294 120 294 144V236z", "b"], ["paint", "M245 82h34v14h-34z", "r"], ["t", 262, 258, "bottle", "k", 26]]}, {"k": "own", "marks": [["paint", "M230 236V144Q230 120 249 114V96h26V114Q294 120 294 144V236z", "b"], ["paint", "M245 82h34v14h-34z", "r"], ["t", 262, 258, "bottle", "k", 26], ["ring", 401.2, 1.8, 216.6, 234.4]]}, [{"k": "own", "marks": [["paint", "M230 236V144Q230 120 249 114V96h26V114Q294 120 294 144V236z", "b"], ["paint", "M245 82h34v14h-34z", "r"], ["t", 262, 258, "bottle", "k", 26]]}, {"k": "eq", "rows": ["The bottle holds more than the cup and less than the bucket."]}]]}
  }
 }

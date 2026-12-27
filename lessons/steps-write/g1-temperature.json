@@ -46,6 +46,7 @@
   "answer": "Half of 14 = 7."
  },
  "warm-2": {
+  "asks": {"n": 3, "1": "We said 10. What is one more ten?"},
   "goal": "We find: 2 tens = ?",
   "steps": [
    "Each ten is 10.",
@@ -61,6 +62,7 @@
   "answer": "2 tens is 20."
  },
  "pre-2": {
+  "asks": {"n": 3, "1": "Which has more tens: 25 or 18?"},
   "goal": "We find: the greater number, 25 or 18.",
   "steps": [
    "Compare the tens: 2 and 1.",
@@ -95,6 +97,7 @@
   "keep": [{"k": "line", "lo": 0, "hi": 20, "step": 2, "lab": 10, "u": " °C", "ring": [10, 20]}, {"k": "line", "lo": 0, "hi": 20, "step": 2, "lab": 10, "u": " °C", "jumps": [[0, 2, "?"], [2, 4, "?"], [4, 6, "?"], [6, 8, "?"], [8, 10, "?"]]}, {"k": "line", "lo": 0, "hi": 20, "step": 2, "lab": 10, "u": " °C", "jumps": [[10, 12, "?"]]}, {"k": "line", "lo": 0, "hi": 20, "step": 2, "lab": 10, "u": " °C", "jumps": [[10, 12, "+2"]], "pts": [[12, "12 °C"]]}]
  },
  "ido-0": {
+  "asks": {"n": 4, "3": "5 steps make 10 °C. How much is 1 step?"},
   "goal": "We find: what 1 mark is worth, then the temperature.",
   "steps": [
    "Find 2 labeled marks: 10 °C and 20 °C. There are 5 small steps between them.",
@@ -193,6 +196,7 @@
   "keep": [0, 2, {"k": "gk", "p": [["nl", 10, 20, 1, {"l": 1, "j": [[12, 17, "+5", 0]], "m": {"12": "r", "17": "b"}}], ["eq", "12 + 5 = {b:17} °C", 40]]}]
  },
  "youdo-0": {
+  "asks": {"n": 4, "2": "Start at 5. Where do we land after 4 marks?"},
   "goal": "We find: the temperature on the thermometer.",
   "steps": [
    "Each mark is 1 °C.",
@@ -210,6 +214,7 @@
   "keep": [1, 0, 2, {"k": "gk", "p": [["row", ["thm", 0, 20, 1, 9, {}], ["eq", "{b:9} °C", 48], {"gap": 70}]]}]
  },
  "youdo-1": {
+  "asks": {"n": 3, "1": "Count in 10s. Where does the red end?"},
   "goal": "We find: the temperature on the thermometer.",
   "steps": [
    "Each mark is 10 °C.",
@@ -244,6 +249,7 @@
   "keep": [1, {"k": "gk", "p": [["nl", 0, 20, 2, {"l": [0, 10, 20], "j": [[0, 2, "+2"], [2, 4, "+2"], [4, 6, "+2"], [6, 8, "+2"], [8, 10, "+2"]], "m": {}}], ["eq", "2 + 2 + 2 + 2 + 2 = 10", 32]]}, 2, {"k": "gk", "p": [["nl", 0, 20, 2, {"l": [0, 10, 20], "j": [[10, 12, "+2"], [12, 14, "+2"], [14, 16, "+2"]], "m": {"16": "?"}}]]}, {"k": "gk", "p": [["row", ["thm", 0, 20, 2, 16, {"l": 5}], ["col", ["eq", "1 mark = {b:2}", 36], ["eq", "{b:16} °C", 48]], {"gap": 50}]]}]
  },
  "youdo-5": {
+  "asks": {"n": 5, "3": "Is a colder temperature a smaller or a bigger number?"},
   "goal": "We find: the coldest temperature.",
   "steps": [
    "Draw a number line from 0 to 40. Mark 25.",
@@ -274,7 +280,7 @@
    "A 20 °C · B 30 °C"
   ],
   "answer": "A 20 °C · B 30 °C. Check: B is 10 more than A.",
-  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["A 20 °C · B ? °C"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["A 20 °C · B ? °C"]}], {"k": "own"}, {"k": "own"}, [{"k": "own", "marks": [["paint", "M286 49H83.17A23 23 0 1 0 83.17 67H286z", "r"], ["paint", "M374 199H83.17A23 23 0 1 0 83.17 217H374z", "r"]]}, {"k": "eq", "rows": ["A 20 °C · B 30 °C"]}]]}
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["A 20 °C · B ? °C"]}]]], "write": [[{"k": "own", "marks": [["ring", 262.7, 99.6, 46.2, 35.5]]}, {"k": "eq", "rows": ["A 20 °C · B ? °C"]}], [{"k": "own", "marks": [["ring", 349.7, 248.7, 46.2, 35.5]]}, {"k": "eq", "rows": ["A 20 °C · B ? °C"]}], [{"k": "own", "marks": [["paint", "M286 49H83.17A23 23 0 1 0 83.17 67H286z", "r"], ["paint", "M374 199H83.17A23 23 0 1 0 83.17 217H374z", "r"]]}, {"k": "eq", "rows": ["A 20 °C · B ? °C"]}], [{"k": "own", "marks": [["paint", "M286 49H83.17A23 23 0 1 0 83.17 67H286z", "r"], ["paint", "M374 199H83.17A23 23 0 1 0 83.17 217H374z", "r"]]}, {"k": "eq", "rows": ["A 20 °C · B 30 °C"]}]]}
  },
  "pre-0": {
   "goal": "We find: the missing number in 10, 20, 30, ?, 50.",
@@ -325,6 +331,7 @@
   "fill": ["6"]
  },
  "ido-2": {
+  "asks": {"n": 4, "3": "Where must the red line stop?"},
   "goal": "We find: where the red line stops for 30 °C.",
   "steps": [
    "Read the numbers: 0, 10, 20 and on.",
@@ -414,6 +421,7 @@
   }
  },
  "wedo-1": {
+  "asks": {"n": 4, "3": "What is 2 more than 36?"},
   "goal": "We decide: is Hamad right that it is 35 °C?",
   "steps": [
    "Each small mark is 2.",
@@ -484,6 +492,7 @@
   "fill": ["24"]
  },
  "youdo-7": {
+  "asks": {"n": 3, "2": "What is 1 more than 18?"},
   "goal": "We decide: is Reem right that it is 19 °C?",
   "steps": [
    "Each small mark is 1.",
@@ -551,6 +560,7 @@
   "pic": {"fp": "r6612o", "first": true, "make": [["Make a paper thermometer. Color it red up to 13.", {"k": "gk", "p": [["thm", 10, 20, 1, 13, {}]]}], ["It gets 6 °C warmer. Color up 6 more marks.", {"k": "gk", "p": [["thm", 10, 20, 1, 13, {"to": 19}]]}]], "see": [["Find 13 on the number line. Warmer means the number goes up.", {"k": "gk", "p": [["nl", 10, 20, 1, {"l": 1, "j": [], "m": {"13": "r"}}]]}], ["Jump on 6, one at a time. Count 1, 2, 3, 4, 5, 6.", {"k": "gk", "p": [["nl", 10, 20, 1, {"l": 1, "j": [[13, 14, "1", 1], [14, 15, "2", 1], [15, 16, "3", 1], [16, 17, "4", 1], [17, 18, "5", 1], [18, 19, "6", 1]], "m": {"13": "r", "19": "?"}}]]}], ["So write the number where you land.", {"k": "gk", "p": [["nl", 10, 20, 1, {"l": 1, "j": [[13, 19, "+6", 1]], "m": {"13": "r", "19": "?"}}], ["eq", "13 + 6 = [?]", 36]]}]], "write": [{"k": "gk", "p": [["nl", 10, 20, 1, {"l": 1, "j": [], "m": {"13": "r"}}]]}, {"k": "gk", "p": [["nl", 10, 20, 1, {"l": 1, "j": [[13, 14, "1", 1], [14, 15, "2", 1], [15, 16, "3", 1], [16, 17, "4", 1], [17, 18, "5", 1], [18, 19, "6", 1]], "m": {"13": "r"}}]]}, {"k": "gk", "p": [["nl", 10, 20, 1, {"l": 1, "j": [[13, 19, "+6", 0]], "m": {"13": "r", "19": "b"}}], ["eq", "13 + 6 = [19] °C", 36]]}]}
  },
  "youdo-10": {
+  "asks": {"n": 4, "2": "Count on in 2s from 12. Which marks are before 20?"},
   "goal": "We find: all the answers that work.",
   "steps": [
    "1 mark is 2 °C.",
@@ -565,6 +575,6 @@
    "12, 14, 16, 18 °C"
   ],
   "answer": "12, 14, 16, 18 °C. There are 4 temperatures. 11 °C is not on a mark.",
-  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["?, ?, ?, ? °C"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["?, ?, ?, ? °C"]}], [{"k": "own"}, {"k": "eq", "rows": ["12, ?, ?, ? °C"]}], {"k": "own"}, [{"k": "own", "marks": [["arrow", 374.0, 40, 374.0, 72, "r"], ["t", 374.0, 20, "12", "r", 28], ["arrow", 418.0, 40, 418.0, 72, "r"], ["t", 418.0, 20, "14", "r", 28], ["arrow", 462.0, 40, 462.0, 72, "r"], ["t", 462.0, 20, "16", "r", 28], ["arrow", 506.0, 40, 506.0, 72, "r"], ["t", 506.0, 20, "18", "r", 28]]}, {"k": "eq", "rows": ["12, 14, 16, 18 °C"]}]]}
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["?, ?, ?, ? °C"]}]]], "write": [[{"k": "own", "marks": [["line", 329.3, 104.9, 373.7, 104.9, "o"]]}, {"k": "eq", "rows": ["?, ?, ?, ? °C"]}], [{"k": "own", "marks": [["arrow", 374.0, 40, 374.0, 72, "r"], ["t", 374.0, 20, "12", "r", 28]]}, {"k": "eq", "rows": ["12, ?, ?, ? °C"]}], [{"k": "own", "marks": [["arrow", 374.0, 40, 374.0, 72, "r"], ["t", 374.0, 20, "12", "r", 28], ["arrow", 418.0, 40, 418.0, 72, "r"], ["t", 418.0, 20, "14", "r", 28], ["arrow", 462.0, 40, 462.0, 72, "r"], ["t", 462.0, 20, "16", "r", 28], ["arrow", 506.0, 40, 506.0, 72, "r"], ["t", 506.0, 20, "18", "r", 28]]}, {"k": "eq", "rows": ["12, ?, ?, ? °C"]}], [{"k": "own", "marks": [["arrow", 374.0, 40, 374.0, 72, "r"], ["t", 374.0, 20, "12", "r", 28], ["arrow", 418.0, 40, 418.0, 72, "r"], ["t", 418.0, 20, "14", "r", 28], ["arrow", 462.0, 40, 462.0, 72, "r"], ["t", 462.0, 20, "16", "r", 28], ["arrow", 506.0, 40, 506.0, 72, "r"], ["t", 506.0, 20, "18", "r", 28]]}, {"k": "eq", "rows": ["12, 14, 16, 18 °C"]}]]}
  }
 }

@@ -148,6 +148,7 @@
   "seePics": [{"k": "own", "h": 290, "marks": [["ring", 194.0, 28.1, 211.7, 34], ["ring", 364.0, 28.1, 184.4, 34]]}, {"k": "own", "h": 290, "marks": [["ring", 310.4, 106.9, 41.6, 211.1], ["ring", 348.0, 200.6, 41.6, 117.4]]}, {"k": "own", "h": 290, "marks": [["ring", 310.4, 106.9, 41.6, 211.1], ["ring", 348.0, 200.6, 41.6, 117.4], ["arrow", 312.4, 110.9, 71.4, 110.9], ["arrow", 350.0, 204.6, 71.4, 204.6], ["t", 331.2, 131.8, "13", "k", 25], ["t", 368.8, 225.5, "7", "k", 25]]}, [{"k": "own", "h": 290, "marks": [["t", 331.2, 131.8, "13", "k", 25], ["t", 368.8, 225.5, "7", "k", 25], ["line", 314.4, 204.6, 385.6, 204.6, "b"], ["ring", 311.4, 107.9, 39.6, 99.7], ["t", 384.8, 157.8, "?", "r", 30]]}, {"k": "eq", "rows": ["13 − 7 = ?"]}], [{"k": "own", "h": 290, "marks": [["t", 331.2, 131.8, "13", "k", 25], ["t", 368.8, 225.5, "7", "k", 25], ["line", 314.4, 204.6, 385.6, 204.6, "b"], ["ring", 311.4, 107.9, 39.6, 99.7], ["t", 384.8, 157.8, "?", "r", 30]]}, {"k": "eq", "rows": ["13 − 7 = ?"]}]]
  },
  "pre-0": {
+  "asks": {"n": 4, "1": "How much does the scale go up each time?"},
   "goal": "We find: how many children chose apples.",
   "steps": [
    "Find the Apples bar.",
@@ -165,6 +166,7 @@
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  },
  "wedo-0": {
+  "asks": {"n": 4, "1": "How much does the scale go up each time?"},
   "goal": "We find: how many children visited the museum in February.",
   "steps": [
    "Look at the key. Orange is Children.",
@@ -204,6 +206,7 @@
   "seePics": [{"k": "own", "h": 290, "marks": [["ring", 194.0, 28.1, 129.8, 34], ["ring", 364.0, 28.1, 157.1, 34]]}, {"k": "own", "h": 290, "marks": [["ring", 372.0, 135.0, 50.0, 183.0], ["ring", 418.0, 185.0, 50.0, 133.0]]}, {"k": "own", "h": 290, "marks": [["ring", 372.0, 135.0, 50.0, 183.0], ["ring", 418.0, 185.0, 50.0, 133.0], ["arrow", 374.0, 139.0, 71.4, 139.0], ["arrow", 420.0, 189.0, 71.4, 189.0], ["t", 397.0, 159.9, "700", "k", 19], ["t", 443.0, 209.9, "500", "k", 19]]}, [{"k": "own", "h": 290, "marks": [["t", 397.0, 159.9, "700", "k", 19], ["t", 443.0, 209.9, "500", "k", 19], ["line", 376.0, 189.0, 464.0, 189.0, "b"], ["ring", 373.0, 136.0, 48.0, 56.0], ["t", 339.2, 164.0, "?", "r", 30]]}, {"k": "eq", "rows": ["700 − 500 = ?"]}], [{"k": "own", "h": 290, "marks": [["t", 397.0, 159.9, "700", "k", 19], ["t", 443.0, 209.9, "500", "k", 19], ["line", 376.0, 189.0, 464.0, 189.0, "b"], ["ring", 373.0, 136.0, 48.0, 56.0], ["t", 339.2, 164.0, "?", "r", 30]]}, {"k": "eq", "rows": ["700 − 500 = ?"]}]]
  },
  "wedo-3": {
+  "asks": {"n": 6, "2": "Between which 2 numbers on the scale is 9?"},
   "goal": "We find: how tall to draw each Class B bar.",
   "steps": [
    "Look at the key. Class B is orange.",
@@ -222,6 +225,7 @@
   "answer": "Bars to 6, 9 (halfway between 8 and 10), 10 and 7 (halfway between 6 and 8)."
  },
  "youdo-0": {
+  "asks": {"n": 4, "3": "What number does the Football blue bar reach?"},
   "goal": "We find: how many Grade 4 students chose football.",
   "steps": [
    "Look at the key. Blue is Grade 4.",
@@ -239,6 +243,7 @@
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  },
  "youdo-1": {
+  "asks": {"n": 4, "3": "What number does the Basketball orange bar reach?"},
   "goal": "We find: how many Grade 5 students chose basketball.",
   "steps": [
    "Look at the key. Orange is Grade 5.",
@@ -311,7 +316,7 @@
    "Grade 4: 8 Grade 5: 12"
   ],
   "answer": "Grade 4: 8 Grade 5: 12. Check: the bars add to 20. Grade 5 is taller.",
-  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["Grade 4: ? Grade 5: ?"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["Grade 4: ? Grade 5: ?"]}], [{"k": "own"}, {"k": "eq", "rows": ["Grade 4: ? Grade 5: 12"]}], {"k": "own"}, [{"k": "own", "marks": [["fill", 260.0, 188.0, 70, 136.0, "g"], ["paint", "M330 324V120h70V324z", "g"], ["path", "M260 324V188h70V324z", "k"], ["path", "M330 324V120h70V324z", "k"], ["t", 295.0, 170.0, 8, "r", 26], ["t", 365.0, 102.0, 12, "r", 26]]}, {"k": "eq", "rows": ["Grade 4: 8 Grade 5: 12"]}]]}
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["Grade 4: ? Grade 5: ?"]}]]], "write": [[{"k": "own", "marks": [["line", 200, 154, 455, 154, "o"], ["ring", 156, 138, 44, 32]]}, {"k": "eq", "rows": ["Grade 4: ? Grade 5: ?"]}], [{"k": "own", "marks": [["ring", 156, 104, 44, 32]]}, {"k": "eq", "rows": ["Grade 4: ? Grade 5: 12"]}], [{"k": "own", "marks": [["ring", 156, 104, 44, 32], ["ring", 156, 172, 44, 32]]}, {"k": "eq", "rows": ["Grade 4: 8 Grade 5: 12"]}], [{"k": "own", "marks": [["fill", 260.0, 188.0, 70, 136.0, "g"], ["paint", "M330 324V120h70V324z", "g"], ["path", "M260 324V188h70V324z", "k"], ["path", "M330 324V120h70V324z", "k"], ["t", 295.0, 170.0, 8, "r", 26], ["t", 365.0, 102.0, 12, "r", 26]]}, {"k": "eq", "rows": ["Grade 4: 8 Grade 5: 12"]}]]}
  },
  "pre-1": {
   "goal": "We find: the next number in 2s.",
@@ -360,6 +365,7 @@
   "fill": ["5", "5"]
  },
  "wedo-2": {
+  "asks": {"n": 4, "3": "What is half of 200?"},
   "goal": "We decide: is each line on the museum scale worth 1?",
   "steps": [
    "The numbers go up in 200s: 0, 200, 400.",
@@ -392,6 +398,7 @@
   "fill": ["100", "100"]
  },
  "ido-1": {
+  "asks": {"n": 3, "2": "Which orange bar is the tallest?"},
   "goal": "We find: the day when the most children had home lunch.",
   "steps": [
    "Orange is home lunch. Look only at the orange bars.",
@@ -421,6 +428,7 @@
   }
  },
  "youdo-2": {
+  "asks": {"n": 3, "2": "Which orange bar is the tallest?"},
   "goal": "We find: the sport that the most Grade 5 students chose.",
   "steps": [
    "Orange is Grade 5. Look only at the orange bars.",
@@ -483,6 +491,7 @@
   "mid": {"3": ["4", null]}
  },
  "youdo-7": {
+  "asks": {"n": 3, "2": "Which grade has more students for swimming?"},
   "goal": "We decide: why is Mo wrong?",
   "steps": [
    "Blue is Grade 4. The blue swimming bar is at 10.",
@@ -528,6 +537,6 @@
    "Jan: 500 − 300 = 200"
   ],
   "answer": "Jan: 500 − 300 = 200 · Mar: 600 − 400 = 200 · May: 1,000 − 800 = 200. In March there are more children than adults.",
-  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["?: 500 − 300 = 200"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["?: 500 − 300 = 200"]}], [{"k": "own"}, {"k": "eq", "rows": ["?: 500 − 300 = 200"]}], [{"k": "own"}, {"k": "eq", "rows": ["?: 500 − 300 = 200"]}], [{"k": "own", "marks": [["ring", 115.6, 334, 72, 38, "r"], ["ring", 330.0, 334, 72, 38, "r"], ["ring", 544.4000000000001, 334, 72, 38, "r"]]}, {"k": "eq", "rows": ["Jan: 500 − 300 = 200", "Mar: 600 − 400 = 200", "May: 1,000 − 800 = 200"]}]]}
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["?: 500 − 300 = 200"]}]]], "write": [[{"k": "own", "marks": [["ring", 102, 173, 56, 34], ["ring", 146, 221, 56, 34]]}, {"k": "eq", "rows": ["?: 500 − 300 = ?"]}], [{"k": "own", "marks": [["ring", 115.6, 334, 72, 38, "r"]]}, {"k": "eq", "rows": ["Jan: 500 − 300 = 200"]}], [{"k": "own", "marks": [["ring", 115.6, 334, 72, 38, "r"], ["x", 235, 335, 48, 38], ["x", 448, 335, 48, 38]]}, {"k": "eq", "rows": ["Jan: 500 − 300 = 200"]}], [{"k": "own", "marks": [["ring", 115.6, 334, 72, 38, "r"], ["ring", 330.0, 334, 72, 38, "r"], ["ring", 544.4000000000001, 334, 72, 38, "r"]]}, {"k": "eq", "rows": ["Jan: 500 − 300 = 200", "Mar: 600 − 400 = 200", "May: 1,000 − 800 = 200"]}]]}
  }
 }

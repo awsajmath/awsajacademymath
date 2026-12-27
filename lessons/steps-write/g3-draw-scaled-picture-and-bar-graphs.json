@@ -66,6 +66,7 @@
   "answer": "246 + 138 = 384."
  },
  "exit-1": {
+  "asks": {"n": 5, "3": "We found 30 on the scale. What do we do next?"},
   "goal": "We find: where the Red bar stops.",
   "steps": [
    "Find Red along the bottom.",
@@ -84,6 +85,7 @@
   "keep": [{"k": "own", "marks": [["ring", 234, 226, 62, 38]]}, {"k": "own", "marks": [["ring", 20, 4, 46, 226]]}, {"k": "own", "marks": [["ring", 24, 50, 42, 36]]}, {"k": "own", "marks": [["ring", 24, 50, 42, 36], ["line", 70, 68, 310, 68, "r"]]}, {"k": "own", "marks": [["paint", "M220 218V68H310V218Z", "r", 1], ["path", "M220 218V68H310V218Z", "b"]]}]
  },
  "ido-1": {
+  "asks": {"n": 5, "3": "We found 20. Where does the top of the bar go?"},
   "goal": "We find: where the dates bar stops.",
   "steps": [
    "Find dates along the bottom.",
@@ -101,6 +103,7 @@
   "answer": "The dates bar stops at 20."
  },
  "youdo-1": {
+  "asks": {"n": 5, "3": "We found 8. How do we know where the red bar stops?"},
   "goal": "We find: where the red bar stops.",
   "steps": [
    "Find red along the bottom.",
@@ -118,6 +121,7 @@
   "answer": "The red bar stops at 8."
  },
  "wedo-0": {
+  "asks": {"n": 5, "3": "How do we find where the orange bar stops?"},
   "goal": "We find: where the dates bar and the orange bar stop.",
   "steps": [
    "Read the table: dates 20 and orange 10.",
@@ -135,6 +139,7 @@
   "answer": "Dates: the bar stops at 20. Orange: the bar stops at 10."
  },
  "wedo-2": {
+  "asks": {"n": 5, "3": "We found each number. Where does the top of each bar go?"},
   "goal": "We find: where each bar stops.",
   "steps": [
    "Read the table: red 30, blue 50 and white 40.",
@@ -151,6 +156,7 @@
   "answer": "Blue: the bar stops at 50. Red stops at 30, white at 40."
  },
  "youdo-3": {
+  "asks": {"n": 5, "3": "How do we find where the Tuesday bar stops?"},
   "goal": "We find: where the Monday and Tuesday bars stop.",
   "steps": [
    "Read the table: Monday 25 and Tuesday 35.",
@@ -168,6 +174,7 @@
   "answer": "Tuesday: the bar stops at 35. Monday stops at 25."
  },
  "warm-2": {
+  "asks": {"n": 4, "3": "There are 3 circles. Count in 2s. Where do you stop?"},
   "goal": "We find: how many chose pears.",
   "steps": [
    "Find the Pears row. The key: 1 circle = 2.",
@@ -184,6 +191,7 @@
   "answer": "6 children chose pears."
  },
  "pre-2": {
+  "asks": {"n": 4, "2": "1 circle is 10 riyals. What do we count in?"},
   "goal": "We find: how many riyals Ali has.",
   "steps": [
    "Find the Ali row. The key: 1 circle = 10.",
@@ -230,6 +238,7 @@
   "answer": "The missing number is 10."
  },
  "youdo-6": {
+  "asks": {"n": 4, "1": "Do 25, 15 and 10 make the right total?"},
   "goal": "We find: one that works.",
   "steps": [
    "Pick 3 different numbers from the scale: 25, 15, 10.",
@@ -244,7 +253,7 @@
    "Red 25 Blue 15 Green 10"
   ],
   "answer": "Red 25 Blue 15 Green 10. Also 30, 15, 5. Other numbers can work too.",
-  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, [{"k": "own", "marks": [["paint", "M96.1 89.67h117.8v208.33h-117.8z", "r"], ["paint", "M286.1 173h117.8v125h-117.8z", "b"], ["paint", "M476.1 214.67h117.8v83.33h-117.8z", "g"]]}, {"k": "eq", "rows": ["Red 25 Blue 15 Green 10"]}]]}
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own", "marks": [["ring", 11.5, 72.7, 46.2, 35.5], ["ring", 11.5, 154.4, 46.2, 35.5], ["ring", 11.5, 197, 46.2, 35.5]]}, {"k": "own", "marks": [["ring", 11.5, 72.7, 46.2, 35.5], ["ring", 11.5, 154.4, 46.2, 35.5], ["ring", 11.5, 197, 46.2, 35.5], ["t", 350, 150, "25 + 15 + 10 = 50", "k", 30]]}, {"k": "own", "marks": [["paint", "M96.1 89.67h117.8v208.33h-117.8z", "r"], ["paint", "M286.1 173h117.8v125h-117.8z", "b"], ["paint", "M476.1 214.67h117.8v83.33h-117.8z", "g"]]}, [{"k": "own", "marks": [["paint", "M96.1 89.67h117.8v208.33h-117.8z", "r"], ["paint", "M286.1 173h117.8v125h-117.8z", "b"], ["paint", "M476.1 214.67h117.8v83.33h-117.8z", "g"]]}, {"k": "eq", "rows": ["Red 25 Blue 15 Green 10"]}]]}
  },
  "ido-0": {
   "goal": "We find: how many circles Sara has.",
@@ -392,6 +401,7 @@
   }
  },
  "youdo-5": {
+  "asks": {"n": 4, "2": "We counted 10, 20, 30, 40. How many circles is that?"},
   "goal": "We find: 2 ways that work.",
   "steps": [
    "Choose a key: 1 circle = 10 riyals.",
@@ -405,9 +415,10 @@
    "1 circle = 10 riyals: 4 circles"
   ],
   "answer": "1 circle = 10 riyals: 4 circles · 1 circle = 5 riyals: 8 circles. Also 2 riyals and 20 circles, or 20 riyals and 2.",
-  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["1 circle = 10 riyals: ? circles"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["1 circle = 10 riyals: ? circles"]}], [{"k": "own"}, {"k": "eq", "rows": ["1 circle = 10 riyals: ? circles"]}], {"k": "own"}, [{"k": "own", "marks": [["paint", "M40 79a24 24 0 1 0 48 0a24 24 0 1 0 -48 0z", "y"], ["paint", "M102 79a24 24 0 1 0 48 0a24 24 0 1 0 -48 0z", "y"], ["paint", "M164 79a24 24 0 1 0 48 0a24 24 0 1 0 -48 0z", "y"], ["paint", "M226 79a24 24 0 1 0 48 0a24 24 0 1 0 -48 0z", "y"], ["line", 23.0, 161, 291.0, 161, "k"], ["paint", "M59 195a18 18 0 1 0 36 0a18 18 0 1 0 -36 0z", "y"], ["t", 175.0, 195, "= 10 riyals", "r", 25], ["paint", "M366 49a24 24 0 1 0 48 0a24 24 0 1 0 -48 0z", "y"], ["paint", "M428 49a24 24 0 1 0 48 0a24 24 0 1 0 -48 0z", "y"], ["paint", "M490 49a24 24 0 1 0 48 0a24 24 0 1 0 -48 0z", "y"], ["paint", "M552 49a24 24 0 1 0 48 0a24 24 0 1 0 -48 0z", "y"], ["paint", "M366 111a24 24 0 1 0 48 0a24 24 0 1 0 -48 0z", "y"], ["paint", "M428 111a24 24 0 1 0 48 0a24 24 0 1 0 -48 0z", "y"], ["paint", "M490 111a24 24 0 1 0 48 0a24 24 0 1 0 -48 0z", "y"], ["paint", "M552 111a24 24 0 1 0 48 0a24 24 0 1 0 -48 0z", "y"], ["line", 349.0, 161, 617.0, 161, "k"], ["paint", "M385 195a18 18 0 1 0 36 0a18 18 0 1 0 -36 0z", "y"], ["t", 501.0, 195, "= 5 riyals", "r", 25]]}, {"k": "eq", "rows": ["1 circle = 10 riyals: 4 circles", "1 circle = 5 riyals: 8 circles"]}]]}
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["1 circle = 10 riyals: ? circles"]}]]], "write": [[{"k": "own", "marks": [["line", 23.0, 161, 291.0, 161, "k"], ["paint", "M59 195a18 18 0 1 0 36 0a18 18 0 1 0 -36 0z", "y"], ["t", 175.0, 195, "= 10 riyals", "r", 25]]}, {"k": "eq", "rows": ["1 circle = 10 riyals: ? circles"]}], [{"k": "own", "marks": [["paint", "M40 79a24 24 0 1 0 48 0a24 24 0 1 0 -48 0z", "y"], ["paint", "M102 79a24 24 0 1 0 48 0a24 24 0 1 0 -48 0z", "y"], ["paint", "M164 79a24 24 0 1 0 48 0a24 24 0 1 0 -48 0z", "y"], ["paint", "M226 79a24 24 0 1 0 48 0a24 24 0 1 0 -48 0z", "y"], ["line", 23.0, 161, 291.0, 161, "k"], ["paint", "M59 195a18 18 0 1 0 36 0a18 18 0 1 0 -36 0z", "y"], ["t", 175.0, 195, "= 10 riyals", "r", 25], ["t", 64, 79, "10", "k", 30], ["t", 126, 79, "20", "k", 30], ["t", 188, 79, "30", "k", 30], ["t", 250, 79, "40", "k", 30]]}, {"k": "eq", "rows": ["1 circle = 10 riyals: ? circles"]}], [{"k": "own", "marks": [["paint", "M40 79a24 24 0 1 0 48 0a24 24 0 1 0 -48 0z", "y"], ["paint", "M102 79a24 24 0 1 0 48 0a24 24 0 1 0 -48 0z", "y"], ["paint", "M164 79a24 24 0 1 0 48 0a24 24 0 1 0 -48 0z", "y"], ["paint", "M226 79a24 24 0 1 0 48 0a24 24 0 1 0 -48 0z", "y"], ["line", 23.0, 161, 291.0, 161, "k"], ["paint", "M59 195a18 18 0 1 0 36 0a18 18 0 1 0 -36 0z", "y"], ["t", 175.0, 195, "= 10 riyals", "r", 25], ["t", 64, 79, "1", "k", 34], ["t", 126, 79, "2", "k", 34], ["t", 188, 79, "3", "k", 34], ["t", 250, 79, "4", "k", 34]]}, {"k": "eq", "rows": ["1 circle = 10 riyals: ? circles"]}], [{"k": "own", "marks": [["paint", "M40 79a24 24 0 1 0 48 0a24 24 0 1 0 -48 0z", "y"], ["paint", "M102 79a24 24 0 1 0 48 0a24 24 0 1 0 -48 0z", "y"], ["paint", "M164 79a24 24 0 1 0 48 0a24 24 0 1 0 -48 0z", "y"], ["paint", "M226 79a24 24 0 1 0 48 0a24 24 0 1 0 -48 0z", "y"], ["line", 23.0, 161, 291.0, 161, "k"], ["paint", "M59 195a18 18 0 1 0 36 0a18 18 0 1 0 -36 0z", "y"], ["t", 175.0, 195, "= 10 riyals", "r", 25], ["paint", "M366 49a24 24 0 1 0 48 0a24 24 0 1 0 -48 0z", "y"], ["paint", "M428 49a24 24 0 1 0 48 0a24 24 0 1 0 -48 0z", "y"], ["paint", "M490 49a24 24 0 1 0 48 0a24 24 0 1 0 -48 0z", "y"], ["paint", "M552 49a24 24 0 1 0 48 0a24 24 0 1 0 -48 0z", "y"], ["paint", "M366 111a24 24 0 1 0 48 0a24 24 0 1 0 -48 0z", "y"], ["paint", "M428 111a24 24 0 1 0 48 0a24 24 0 1 0 -48 0z", "y"], ["paint", "M490 111a24 24 0 1 0 48 0a24 24 0 1 0 -48 0z", "y"], ["paint", "M552 111a24 24 0 1 0 48 0a24 24 0 1 0 -48 0z", "y"], ["line", 349.0, 161, 617.0, 161, "k"], ["paint", "M385 195a18 18 0 1 0 36 0a18 18 0 1 0 -36 0z", "y"], ["t", 501.0, 195, "= 5 riyals", "r", 25]]}, {"k": "eq", "rows": ["1 circle = 10 riyals: 4 circles", "1 circle = 5 riyals: 8 circles"]}]]}
  },
  "exit-0": {
+  "asks": {"n": 4, "3": "How many 5s did we count to get to 20?"},
   "goal": "We find: how many circles show 20 books.",
   "steps": [
    "Read the key: 1 circle = 5 books.",

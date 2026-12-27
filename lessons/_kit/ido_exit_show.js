@@ -1,6 +1,7 @@
 // The "show" values of _kit/ido_exit/<slug>.json (what Show answer writes in the spaces of a new I Do problem) put into
 // player/show_answers.json, under the key of the slide (its words). node _kit/ido_exit_show.js [PORT] [slug ...]
 // (a server on the repository's root must be running)
+require('./handoff/team/tests/teacher_view.js');
 const { chromium } = require('playwright'), fs = require('fs'), path = require('path');
 const [PORT = '8123', ...only] = process.argv.slice(2), D = path.join(__dirname, 'ido_exit'), F = path.join(__dirname, '../player/show_answers.json');
 (async () => {

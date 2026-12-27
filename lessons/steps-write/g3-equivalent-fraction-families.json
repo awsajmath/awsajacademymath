@@ -24,6 +24,7 @@
   "fill": ["6", "2"]
  },
  "warm-3": {
+  "asks": {"n": 12, "5": "We have 500. What number is one ten more?"},
   "goal": "We find: the number for 5 hundreds, 2 tens, 4 ones.",
   "steps": [
    "Hundreds: 5. Tens: 2. Ones: 4.",
@@ -52,6 +53,7 @@
   "answer": "36 ÷ 4 = 9."
  },
  "warm-1": {
+  "asks": {"n": 4, "1": "Which hour has the short hand gone past?"},
   "goal": "We find: what time the clock shows.",
   "steps": [
    "Count in 5s from 12 to the long hand: 5, 10, 15.",
@@ -330,6 +332,7 @@
   "answer": "604 − 258 = 346."
  },
  "pre-0": {
+  "asks": {"n": 4, "2": "Where does the shading end on each bar?"},
   "goal": "We decide: do 1/2 and 2/4 have the same amount shaded?",
   "steps": [
    "The 2 bars are the same length.",
@@ -378,6 +381,7 @@
   "fill": ["5"]
  },
  "wedo-3": {
+  "asks": {"n": 4, "2": "Which is smaller: 1 fifth or 1 fourth?"},
   "goal": "We decide: is 2/5 equal to 2/4?",
   "steps": [
    "The bars are the same length.",
@@ -445,6 +449,7 @@
   }
  },
  "youdo-7": {
+  "asks": {"n": 4, "1": "Can splitting in halves ever give 9 parts?"},
   "goal": "We decide: can we find all the equivalent fractions with halves only?",
   "steps": [
    "Start with 1/3. Halves give 6 parts, then 12 parts, then 24 parts.",
@@ -478,6 +483,7 @@
   "box": ["3"]
  },
  "youdo-8": {
+  "asks": {"n": 4, "2": "Which is smaller: 1 sixth or 1 fourth?"},
   "goal": "We decide: is 3/6 equal to 3/4?",
   "steps": [
    "The bars are the same length.",
@@ -496,6 +502,7 @@
   "ask": "Yousef says 3/6 is equal to 3/4. Do you agree? {Yes|*No} // The shaded amounts are {the same|*different}"
  },
  "youdo-9": {
+  "asks": {"n": 4, "2": "Each fourth is now 2 parts. How many parts are shaded?"},
   "goal": "We find: an answer that works.",
   "steps": [
    "Split each fourth into 2 equal parts.",
@@ -510,9 +517,10 @@
    "3/4 = 6/8"
   ],
   "answer": "3/4 = 6/8 · 3/4 = 9/12 · 3/4 = 12/16. Also 15 twentieths or 30 fortieths.",
-  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["3/4 = ?/?"]}]], "write": [{"k": "eq", "rows": ["3/4 = ?/?"]}, {"k": "eq", "rows": ["3/4 = ?/8"]}, {"k": "eq", "rows": ["3/4 = 6/8"]}, {"k": "eq", "rows": ["3/4 = 6/8", "3/4 = 9/12", "3/4 = 12/16"]}]}
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["3/4 = ?/?"]}]], "write": [[{"k": "pad", "h": 120, "marks": [["paint", "M40 20h140v80h-140z", "b"], ["paint", "M180 20h140v80h-140z", "b"], ["paint", "M320 20h140v80h-140z", "b"], ["paint", "M460 20h140v80h-140z", "w"], ["line", 110, 20, 110, 100, "r"], ["line", 250, 20, 250, 100, "r"], ["line", 390, 20, 390, 100, "r"], ["line", 530, 20, 530, 100, "r"]]}, {"k": "eq", "rows": ["3/4 = ?/?"]}], [{"k": "pad", "h": 120, "marks": [["paint", "M40 20h70v80h-70z", "b"], ["paint", "M110 20h70v80h-70z", "b"], ["paint", "M180 20h70v80h-70z", "b"], ["paint", "M250 20h70v80h-70z", "b"], ["paint", "M320 20h70v80h-70z", "b"], ["paint", "M390 20h70v80h-70z", "b"], ["paint", "M460 20h70v80h-70z", "w"], ["paint", "M530 20h70v80h-70z", "w"], ["t", 75, 60, "1", "k", 32], ["t", 145, 60, "2", "k", 32], ["t", 215, 60, "3", "k", 32], ["t", 285, 60, "4", "k", 32], ["t", 355, 60, "5", "k", 32], ["t", 425, 60, "6", "k", 32], ["t", 495, 60, "7", "k", 32], ["t", 565, 60, "8", "k", 32]]}, {"k": "eq", "rows": ["3/4 = ?/8"]}], [{"k": "pad", "h": 120, "marks": [["paint", "M40 20h70v80h-70z", "b"], ["paint", "M110 20h70v80h-70z", "b"], ["paint", "M180 20h70v80h-70z", "b"], ["paint", "M250 20h70v80h-70z", "b"], ["paint", "M320 20h70v80h-70z", "b"], ["paint", "M390 20h70v80h-70z", "b"], ["paint", "M460 20h70v80h-70z", "w"], ["paint", "M530 20h70v80h-70z", "w"], ["t", 75, 60, "1", "k", 32], ["t", 145, 60, "2", "k", 32], ["t", 215, 60, "3", "k", 32], ["t", 285, 60, "4", "k", 32], ["t", 355, 60, "5", "k", 32], ["t", 425, 60, "6", "k", 32]]}, {"k": "eq", "rows": ["3/4 = 6/8"]}], [{"k": "pad", "h": 120, "marks": [["paint", "M40 20h70v80h-70z", "b"], ["paint", "M110 20h70v80h-70z", "b"], ["paint", "M180 20h70v80h-70z", "b"], ["paint", "M250 20h70v80h-70z", "b"], ["paint", "M320 20h70v80h-70z", "b"], ["paint", "M390 20h70v80h-70z", "b"], ["paint", "M460 20h70v80h-70z", "w"], ["paint", "M530 20h70v80h-70z", "w"]]}, {"k": "eq", "rows": ["3/4 = 6/8", "3/4 = 9/12", "3/4 = 12/16"]}]]}
  },
  "youdo-10": {
+  "asks": {"n": 4, "2": "How many sixths make 1 half?"},
   "goal": "We find: 2 ways that work.",
   "steps": [
    "6 must be a denominator. Put 1 on the other fraction.",
@@ -526,6 +534,6 @@
    "1/2 = 3/6"
   ],
   "answer": "1/2 = 3/6 · 1/3 = 2/6. These are the only 2 ways. The fractions can change places.",
-  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["1/? = ?/6"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["1/? = ?/6"]}], [{"k": "own"}, {"k": "eq", "rows": ["1/? = 3/6"]}], [{"k": "own"}, {"k": "eq", "rows": ["1/? = 3/6"]}], [{"k": "own"}, {"k": "eq", "rows": ["1/2 = 3/6", "1/3 = 2/6"]}]]}
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["1/? = ?/6"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["1/? = ?/6"]}], [{"k": "pad", "h": 84, "marks": [["paint", "M80 10h240v64h-240z", "b"], ["paint", "M320 10h240v64h-240z", "w"]]}, {"k": "own"}, {"k": "eq", "rows": ["1/? = 3/6"]}], [{"k": "pad", "h": 84, "marks": [["paint", "M80 10h80v64h-80z", "b"], ["paint", "M160 10h80v64h-80z", "b"], ["paint", "M240 10h80v64h-80z", "b"], ["paint", "M320 10h80v64h-80z", "w"], ["paint", "M400 10h80v64h-80z", "w"], ["paint", "M480 10h80v64h-80z", "w"], ["t", 120, 42, "1", "k", 32], ["t", 200, 42, "2", "k", 32], ["t", 280, 42, "3", "k", 32], ["t", 360, 42, "1", "k", 32], ["t", 440, 42, "2", "k", 32], ["t", 520, 42, "3", "k", 32]]}, {"k": "own"}, {"k": "eq", "rows": ["1/? = 3/6"]}], [{"k": "pad", "h": 84, "marks": [["paint", "M80 10h80v64h-80z", "b"], ["paint", "M160 10h80v64h-80z", "b"], ["paint", "M240 10h80v64h-80z", "b"], ["paint", "M320 10h80v64h-80z", "w"], ["paint", "M400 10h80v64h-80z", "w"], ["paint", "M480 10h80v64h-80z", "w"]]}, {"k": "own"}, {"k": "eq", "rows": ["1/2 = 3/6", "1/3 = 2/6"]}]]}
  }
 }

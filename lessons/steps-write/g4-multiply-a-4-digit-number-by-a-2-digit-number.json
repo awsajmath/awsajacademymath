@@ -14,6 +14,7 @@
   "answer": "9 × 7 = 63."
  },
  "warm-2": {
+  "asks": {"n": 6, "2": "Look at 3. Is it 4 or less, or 5 or more?"},
   "goal": "We find: 47,382 rounded to the nearest 1,000.",
   "steps": [
    "Circle the thousands digit: 7.",
@@ -353,6 +354,7 @@
   "fill": ["0", "0", "0", "0", "6"]
  },
  "wedo-1": {
+  "asks": {"n": 4, "2": "How many times as big must the tens line be?"},
   "goal": "We decide: is Jaber's tens line right?",
   "steps": [
    "The 4 in 42 is 4 tens. It is worth 40.",

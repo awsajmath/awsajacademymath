@@ -4,12 +4,14 @@
 //  - Passed and Not yet are kept for the group, by lesson, and show at once; another group has its own ticks
 //  - the lesson: Make it and See it with its Steps open, then exactly the plan's slides in order, then "Did the group pass?"
 //  - #slides without catch= is the full lesson, with nothing of this on it
-//  - the paper has 4 problems and the check, numbered from 1; the key has an answer for each
+//  - a check that asks 2 skills: 2 examples, each opens its Steps, then 3 problems (check_catchup.py says which)
+//  - the paper has the 3 or 4 problems and the check, numbered from 1; the key has an answer for each
 // usage: node catchup_test.js PORT [slug,slug,...]
+require('./teacher_view.js');
 const { chromium } = require('playwright');
 const fs = require('fs'), path = require('path'), ROOT = path.resolve(__dirname, '../../../../..');
 const PORT = process.argv[2] || 8000, BASE = `http://localhost:${PORT}/`, D = JSON.parse(fs.readFileSync(path.join(ROOT, 'lessons/intervention/catchup.json'), 'utf8'));
-const LIST = process.argv[3] ? process.argv[3].split(',') : ['pk-find-4-and-5', 'k-part-whole-model', 'g2-use-arrays', 'g4-factors', 'g5-the-first-quadrant'];
+const LIST = process.argv[3] ? process.argv[3].split(',') : ['pk-find-4-and-5', 'k-part-whole-model', 'g1-subtract-across-10', 'g2-use-arrays', 'g3-fractions-on-a-number-line', 'g4-factors', 'g5-the-first-quadrant'];
 const strandOf = s => Object.keys(D.strands).find(k => Object.values(D.strands[k]).some(L => L.includes(s)));
 let pass = 0, fail = 0; const ok = (c, m) => { if (c) pass++; else { fail++; console.log('  FAIL ' + m); } };
 const MD = 'multiplication-division-operations';
@@ -39,9 +41,13 @@ async function lesson(b, s) {
   const U = BASE + 'lessons/' + s + '/?layout=aplus&bar=simple#slides&pw=' + st, rdy = () => p.waitForFunction(() => window.AwsajSteps && window.AwsajSteps.ready && document.querySelector('#coachRow #partbar .pb-part'), null, { timeout: 45000 });
   await p.goto(U + '&catch=' + st); await rdy(); await p.waitForSelector('#partbar .g-cu'); await p.waitForTimeout(800);
   const plan = await p.evaluate(() => AwsajCatch.steps.map(x => x.i));
-  ok(plan.length === (D.lessons[s].two ? 6 : 7), s + ': Make it and See it, 4 problems, the check');
+  const L = D.lessons[s], S = L.s || [['I1', 'ido-0']];
+  ok(plan.length === S.length + L.p.length + L.c.length && S.length + L.p.length === 5, s + ': Make it and See it, the problems, the check');
+  ok(await p.evaluate(() => [...document.querySelectorAll('#partbar .g-cu .pb-name')].map(x => x.textContent).join('|')) === `Make it and See it|${L.p.length} problems|2 question check`, s + ': the parts row');
   ok(await p.evaluate(() => (AwsajSteps.state() || {}).open === true && AwsajPlayer.nav.cur() === AwsajCatch.steps[0].i), s + ': opens with the Steps of Make it and See it');
   await p.evaluate(() => AwsajSteps.close()); const seq = [plan[0]];
+  if (S.length > 1) { await p.evaluate(() => AwsajPlayer.nav.go(AwsajCatch.steps[0].i)); for (let i = 0; i < 40 && await p.evaluate(() => AwsajPlayer.nav.cur() === AwsajCatch.steps[0].i); i++) { await p.evaluate(() => AwsajPlayer.step(1)); await p.waitForTimeout(80); }
+    await p.waitForTimeout(500); ok(await p.evaluate(() => (AwsajSteps.state() || {}).open === true && AwsajPlayer.nav.cur() === AwsajCatch.steps[1].i), s + ': the second example opens its Steps'); await p.evaluate(() => AwsajSteps.close()); await p.evaluate(() => AwsajPlayer.nav.go(AwsajCatch.steps[0].i)); }
   for (let i = 0; i < 60 && !await p.evaluate(() => AwsajCatch.isOpen()); i++) { await p.evaluate(() => AwsajPlayer.step(1)); await p.waitForTimeout(50); const x = await p.evaluate(() => AwsajPlayer.nav.cur()); if (x !== seq[seq.length - 1]) seq.push(x); }
   ok(JSON.stringify(seq) === JSON.stringify(plan), s + ': Next walks the plan: ' + seq + ' not ' + plan);
   ok(await p.evaluate(() => AwsajCatch.isOpen()), s + ': Did the group pass?');
@@ -51,7 +57,7 @@ async function lesson(b, s) {
   await p.goto('about:blank'); await p.goto(U); await rdy(); ok(await p.evaluate(() => !window.AwsajCatch && !document.querySelector('.g-cu,.cu-s')), s + ': the full lesson has nothing of this');
   for (const k of ['', '&key']) { await p.goto(BASE + 'lessons/intervention/catchup-paper.html?l=' + s + k); await p.waitForFunction(() => window.__done, null, { timeout: 45000 });
     const r = await p.evaluate(() => ({ f: window.__fail, i: window.__info, n: [...document.querySelectorAll('.it')].map(x => x.dataset.n).join(''), a: document.querySelectorAll('.ak').length })), ck = '12';
-    ok(!r.f && r.n === (r.i.board ? '234' : '1234') + ck, s + ': the paper ' + k + ' ' + JSON.stringify(r)); if (k) ok(r.a === r.n.length && !r.i.noAns.length, s + ': an answer for each problem'); }
+    const want = L.p.map((x, i) => String(i + 1)).join(''), nb = (r.i || {}).board || 0; ok(!r.f && r.n.endsWith(ck) && r.n.length === want.length - nb + 2 && [...r.n.slice(0, -2)].every(x => want.includes(x)), s + ': the paper ' + k + ' ' + JSON.stringify(r)); if (k) ok(r.a === r.n.length && !r.i.noAns.length, s + ': an answer for each problem'); }
   ok(!errs.length, s + ' errors: ' + errs[0]); await c.close();
 }
 (async () => { const b = await chromium.launch(); let i = 0; await strandPage(b); await Promise.all([1, 2].map(async () => { while (i < LIST.length) { const s = LIST[i++]; try { await lesson(b, s); } catch (e) { ok(false, s + ': ' + e.message.slice(0, 200)); } } }));

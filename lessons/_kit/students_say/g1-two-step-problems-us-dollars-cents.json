@@ -1,10 +1,10 @@
 {
  "slug": "g1-two-step-problems-us-dollars-cents",
  "scripts": {
-  "719945efbf": "Take away *to 10* first. / 6 is 4 and 2. | 14 − 4 = 10. / 10 − 2 = [8].",
+  "719945efbf": "Take away *to 10* first. / 6 is 4 and 2. | 14 − 4 = 10. / 10 − 2 = [8]. / 14 − 6 = [8].",
   "58af809f84": "100 dh / make *QR 1*. / 50 and 50 make 100. | QR 5 and QR 1 / is [QR 6].",
   "b173e37142": "3 and 7 *make 10*. / 10 more is 20. | 13 + [7] = 20.",
-  "ad5cef156c": "Add *tens* like ones. / 4 + 3 = [7]. | 4 tens + 3 tens / = [7] tens / = [70].",
+  "ad5cef156c": "Add *tens* like ones. / 4 + 3 = [7]. | 4 tens + 3 tens / = [7] tens / = [70]. / 40 + 30 = [70].",
   "ab3aa1a59e": "*Total* means / all together. | QR 15 + QR 12 / = [QR 27].",
   "7b20232e3d": "*Left* means / what we still have. | QR 20 − QR 7 / = [QR 13].",
   "e3d0ead26d": "Whole take away a part / is the *other part*. | 10 − 6 = [4]. / The part is [QR 4].",

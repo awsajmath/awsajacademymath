@@ -5,6 +5,7 @@
 // (localStorage awsaj_trk, the sign-in lessons/feedback.html saves).
 //   python3 -m http.server PORT   (at the repo root)   then   node lessons/_kit/handoff/team/tests/xp_live_test.js PORT
 'use strict';
+require('./teacher_view.js');
 const { chromium } = require('playwright');
 const { execFileSync } = require('child_process');
 const fs = require('fs'), path = require('path');

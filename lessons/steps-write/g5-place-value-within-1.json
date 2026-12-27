@@ -46,6 +46,7 @@
   "answer": "0.5 = 5 tenths."
  },
  "pre-2": {
+  "asks": {"n": 4, "3": "Which digit is in the hundredths column?"},
   "goal": "We find: the missing number in 0.34 = 3 tenths and ? hundredths.",
   "steps": [
    "Write 0.34 in a place value chart.",
@@ -82,6 +83,7 @@
   "note": "The numbers are only in the card's picture; they are read from it and checked against the key."
  },
  "ido-1": {
+  "asks": {"n": 5, "2": "Which place is the 8 in? How do we write its value?"},
   "goal": "We find: 0.381 split by place value.",
   "steps": [
    "Write 0.381 in a place value chart.",
@@ -119,6 +121,7 @@
   "note": "The numbers are only in the card's picture; they are read from it and checked against the key."
  },
  "wedo-1": {
+  "asks": {"n": 5, "2": "We exchange 10 hundredths. Which column does the new counter go to?"},
   "goal": "We find: what 10 counters make in the next column to the left.",
   "steps": [
    "Ring 10 thousandths. Exchange the ring for a counter in the hundredths column.",
@@ -136,6 +139,7 @@
   "answer": "1; 1; 1."
  },
  "wedo-2": {
+  "asks": {"n": 6, "3": "0.208 has 0 hundredths. Does this 0 need a column?"},
   "goal": "We find: 0.208 in the place value chart.",
   "steps": [
    "Say each digit of 0.208 and its place.",
@@ -193,6 +197,7 @@
   "note": "The numbers are only in the card's picture; they are read from it and checked against the key."
  },
  "youdo-3": {
+  "asks": {"n": 6, "3": "Does 0.405 have a hundredths part?"},
   "goal": "We find: the missing parts in 0.648 = 0.6 + ? + 0.008 and 0.405 = ? + 0.005.",
   "steps": [
    "Write 0.648 in a place value chart. 0.6 and 0.008 are given.",
@@ -211,6 +216,7 @@
   "answer": "0.04; 0.4."
  },
  "exit-0": {
+  "asks": {"n": 5, "2": "There are no ones. What do we write in the ones?"},
   "goal": "We find: the number shown.",
   "steps": [
    "Count the counters in each column. Write each count in its box.",
@@ -231,6 +237,7 @@
   "keep": [{"k": "own"}, [{"k": "own", "h": 150}, {"k": "tab", "head": ["Ones", "Tenths", "Hundredths", "Thousandths"], "rows": [["?", "4", "6", "3"]], "hc": [1, 2, 3]}], [{"k": "own", "h": 150}, {"k": "tab", "head": ["Ones", "Tenths", "Hundredths", "Thousandths"], "rows": [["0", "4", "6", "3"]], "hc": [0]}], [{"k": "own", "h": 150}, {"k": "gk", "p": [["eq", "0 . 4 6 3", 44]]}], [{"k": "own", "h": 150}, {"k": "gk", "p": [["eq", "the number is {b:0.463}", 36]]}]]
  },
  "exit-1": {
+  "asks": {"n": 5, "2": "Which place is the 7 in, in 0.573?"},
   "goal": "We find: 0.573 split by place value.",
   "steps": [
    "Write 0.573 in a place value chart.",
@@ -250,6 +257,7 @@
   "keep": [{"k": "pv", "cols": "O . t h th", "rows": ["0.573"]}, [{"k": "pv", "cols": "O . t h th", "rows": ["0.573"], "ring": [[0, "t"]]}, {"k": "eq", "rows": ["0.5 + ? + ?"]}], [{"k": "pv", "cols": "O . t h th", "rows": ["0.573"], "ring": [[0, "h"]]}, {"k": "eq", "rows": ["0.5 + 0.07 + ?"]}], [{"k": "pv", "cols": "O . t h th", "rows": ["0.573"], "ring": [[0, "th"]]}, {"k": "eq", "rows": ["0.00?"]}], [{"k": "pv", "cols": "O . t h th", "rows": ["0.573"]}, {"k": "eq", "rows": ["0.573 = 0.5 + 0.07 + 0.003"]}]]
  },
  "youdo-2": {
+  "asks": {"n": 4, "1": "Which column is the 9 in?"},
   "goal": "We find: the value of the 9 in 0.392.",
   "steps": [
    "Write 0.392 in a place value chart.",
@@ -280,6 +288,7 @@
   "answer": "7 × 8 = 56."
  },
  "warm-2": {
+  "asks": {"n": 6, "2": "Look at 7. Is it 4 or less, or 5 or more?"},
   "goal": "We find: 3,748,215 rounded to the nearest million.",
   "steps": [
    "Circle the millions digit: 3.",
@@ -313,6 +322,7 @@
   "answer": "0.3 + 0.4 = 0.7."
  },
  "youdo-4": {
+  "asks": {"n": 5, "2": "Is the 3 in 0.3 in the tenths or the hundredths?"},
   "goal": "We find: the numbers with 3 hundredths.",
   "steps": [
    "a) 0.135: the 3 is in the hundredths. Yes.",
@@ -345,6 +355,7 @@
   }
  },
  "youdo-5": {
+  "asks": {"n": 4, "2": "0.4 and 0.400: does 0.400 have anything more?"},
   "goal": "We decide: is each sentence true?",
   "steps": [
    "0.07 is 7 hundredths, not 7 tenths: False.",
@@ -389,9 +400,10 @@
    "There are 4 numbers."
   ],
   "answer": "0.538, 0.583, 0.835 and 0.853. There are 4.",
-  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["The numbers are ?."]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["The numbers are ?."]}], [{"k": "own"}, {"k": "eq", "rows": ["The numbers are ?."]}], [{"k": "own"}, {"k": "eq", "rows": ["The numbers are ?."]}], [{"k": "own"}, {"k": "eq", "rows": ["The numbers are ?."]}]]}
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["The numbers are ?."]}]]], "write": [[{"k": "own", "h": 90}, {"k": "pv", "cols": "O . t h th", "rows": ["0.___"]}], [{"k": "own", "h": 90}, {"k": "pv", "cols": "O . t h th", "rows": ["0.5__", "0.8__"]}], [{"k": "own", "h": 90}, {"k": "pv", "cols": "O . t h th", "rows": ["0.538", "0.583", "0.835", "0.853"]}], [{"k": "own", "h": 90}, {"k": "pv", "cols": "O . t h th", "rows": ["0.538", "0.583", "0.835", "0.853"]}, {"k": "eq", "rows": ["There are 4 numbers."]}]]}
  },
  "youdo-7": {
+  "asks": {"n": 4, "2": "Which is a full column of hundredths: 0.1 or 0.07?"},
   "goal": "We find: why Jassim is wrong.",
   "steps": [
    "Jassim compares 7 and 1, but they are in different places.",

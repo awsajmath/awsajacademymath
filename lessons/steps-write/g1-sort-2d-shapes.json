@@ -1,5 +1,6 @@
 {
  "exit-0": {
+  "asks": {"n": 4, "2": "Which shape has 3 straight sides?"},
   "goal": "We decide: which word names this shape.",
   "steps": [
    "Put a finger on one side. Mark the start.",
@@ -18,6 +19,7 @@
   "keep": [{"k": "own", "marks": [["line", 18, 18, 128, 67.5, "r"], ["dot", 18, 18, "r"]], "h": 300}, {"k": "own", "marks": [["t", 80, 34, "1", "k", 25], ["t", 94, 104, "2", "k", 25], ["t", 22, 78, "3", "k", 25]], "h": 300}, [{"k": "own", "marks": [["t", 80, 34, "1", "k", 25], ["t", 94, 104, "2", "k", 25], ["t", 22, 78, "3", "k", 25]], "h": 260}, {"k": "gk", "p": [["opt", ["a) triangle", "b) trapezoid", "c) square"], {"per": 4}]]}], [{"k": "own", "marks": [["t", 80, 34, "1", "k", 25], ["t", 94, 104, "2", "k", 25], ["t", 22, 78, "3", "k", 25]], "h": 260}, {"k": "gk", "p": [["opt", [["a) triangle", "now"], "b) trapezoid", "c) square"], {"per": 4}]]}]]
  },
  "exit-1": {
+  "asks": {"n": 5, "3": "How many sides does each shape in the hexagons group have?"},
   "goal": "We decide: is Khawla right?",
   "steps": [
    "Count the sides of each shape in the triangles group.",
@@ -54,6 +56,7 @@
   }
  },
  "ido-0": {
+  "asks": {"n": 6, "2": "Count the sides of B. Which group does it go in?"},
   "goal": "We find: which shapes are triangles and which are squares.",
   "steps": [
    "Read the labels: triangles, squares.",
@@ -73,6 +76,7 @@
   "answer": "The triangles are A and C, and the squares are B and D."
  },
  "ido-1": {
+  "asks": {"n": 4, "1": "How many sides does every shape in group 1 have?"},
   "boxes": ["3", "4"],
   "goal": "We find: the sorting rule.",
   "steps": [
@@ -108,6 +112,7 @@
   "fill": ["3", "4"]
  },
  "pre-0": {
+  "asks": {"n": 3, "1": "Which shape has 5 sides: a pentagon or a hexagon?"},
   "goal": "We decide: is this shape a pentagon or a hexagon?",
   "steps": [
    "Count the sides: 1, 2, 3, 4, 5.",
@@ -123,6 +128,7 @@
   "answer": "The shape is a pentagon."
  },
  "pre-1": {
+  "asks": {"n": 3, "1": "Start at the dot. How many sides do you count?"},
   "goal": "We find: how many sides this shape has.",
   "steps": [
    "Put a start dot on one side.",
@@ -137,6 +143,7 @@
   "answer": "The shape has 4 sides."
  },
  "pre-2": {
+  "asks": {"n": 4, "2": "How many times do 2 sides meet?"},
   "goal": "We find: how many vertices this shape has.",
   "steps": [
    "A vertex is where 2 sides meet.",
@@ -153,6 +160,7 @@
   "answer": "The shape has 5 vertices."
  },
  "wedo-0": {
+  "asks": {"n": 6, "1": "Which shape in the squares group does not fit?"},
   "goal": "We find: Rashid's 2 mistakes.",
   "steps": [
    "Count the sides of every shape in each group.",
@@ -181,7 +189,7 @@
    ],
    "see": [
     ["Read the 2 labels: squares and pentagons. Look at the shapes.", {"k": "own"}],
-    ["A square has 4 equal sides. Look at these 2 shapes. Are their 4 sides equal?", {"k": "own", "marks": [["path", "M154.8 61L167.2 61L167.2 121L154.8 121Z", "r"], ["path", "M153 156.1L133.9 197L93 177.9L112.1 137Z", "r"]], "crop": [0, 0, 250, 212]}],
+    ["A square has 4 equal sides. A turned square is still a square. Look at the thin shape. Are its 4 sides equal?", {"k": "own", "marks": [["path", "M154.8 61L167.2 61L167.2 121L154.8 121Z", "r"]], "crop": [0, 0, 250, 212]}],
     ["A pentagon has 5 sides. Count the sides of this one.", {"k": "own", "marks": [["path", "M343 62.5L373 84.3L361.5 119.5L324.5 119.5L313 84.3Z", "b"]], "crop": [254, 0, 250, 212]}],
     ["It has 5 sides. It is in the right group.", {"k": "own", "marks": [["path", "M343 62.5L373 84.3L361.5 119.5L324.5 119.5L313 84.3Z", "b"], ["t", 365.6, 62.9, "1", "b", 20], ["t", 379.6, 105.9, "2", "b", 20], ["t", 343.0, 132.5, "3", "b", 20], ["t", 306.4, 105.9, "4", "b", 20], ["t", 320.4, 62.9, "5", "b", 20]], "crop": [254, 0, 250, 212]}],
     ["Count the sides of the other 2 shapes. Do they both have 5?", {"k": "own", "marks": [["path", "M434 65L449 91L434 117L404 117L389 91L404 65Z", "b"], ["path", "M355.6 141.6L401.8 148.5L411 178.5L374.1 192.4L351 171.6Z", "b"]], "crop": [254, 0, 250, 212]}],
@@ -190,6 +198,7 @@
   }
  },
  "wedo-1": {
+  "asks": {"n": 5, "1": "Count the sides of B. Is it a triangle?"},
   "goal": "We find: which shapes are triangles and which are not.",
   "steps": [
    "Count the sides of each shape. A triangle has 3.",
@@ -208,6 +217,7 @@
   "answer": "A, C and E are triangles, and B and D are not triangles."
  },
  "wedo-2": {
+  "asks": {"n": 5, "3": "Put the numbers of sides in order. Which order is fewest to most?"},
   "goal": "We find: the order of the shapes, fewest sides first.",
   "steps": [
    "Count the sides of each shape.",
@@ -244,6 +254,7 @@
   "box": ["B", "D", "C", "A"]
  },
  "wedo-3": {
+  "asks": {"n": 5, "2": "C has a straight side and a curved side. Which group?"},
   "goal": "We find: which shapes have straight sides and which have curved sides.",
   "steps": [
    "A has a curved edge. It goes in curved.",
@@ -295,6 +306,7 @@
   }
  },
  "youdo-0": {
+  "asks": {"n": 6, "2": "How many sides does the house shape have?"},
   "goal": "We find: which shapes are triangles and which are pentagons.",
   "steps": [
    "Read the labels: triangles 3 sides, pentagons 5 sides.",
@@ -314,6 +326,7 @@
   "answer": "The triangles are A, D and F, and the pentagons are B, C and E."
  },
  "youdo-1": {
+  "asks": {"n": 5, "3": "How many straight sides does the circle have?"},
   "goal": "We find: which shapes have 4 sides and which do not.",
   "steps": [
    "Count the sides of each shape.",
@@ -332,6 +345,7 @@
   "answer": "A, C and E have 4 sides, and B, D and F do not have 4 sides."
  },
  "youdo-2": {
+  "asks": {"n": 4, "1": "Hoop 1: what is the same?"},
   "goal": "We find: the sorting rule.",
   "steps": [
    "Look at the shape, not the color.",
@@ -372,6 +386,7 @@
   }
  },
  "youdo-3": {
+  "asks": {"n": 4, "2": "Which shape does not have 3 sides?"},
   "goal": "We decide: is Khawla right?",
   "steps": [
    "Read the label: 3 sides.",
@@ -390,6 +405,7 @@
   "note": "Key text is garbled: it fills the blank as 'One shape has 3 sides.' but then says the kite has 4 sides; the guide's echo gives 4. Entry uses 4 (the kite)."
  },
  "youdo-4": {
+  "asks": {"n": 5, "2": "E is a circle. How many straight sides does it have?"},
   "goal": "We find: the order of the shapes, fewest sides first.",
   "steps": [
    "Count the sides of each shape. Write the number under it.",
@@ -427,6 +443,7 @@
   "box": ["E", "D", "B", "A", "C"]
  },
  "youdo-5": {
+  "asks": {"n": 4, "2": "Each shape has 4 sides. How many vertices does it have?"},
   "goal": "We find: 2 different shapes with 4 sides, and how many vertices they have.",
   "steps": [
    "Use a ruler. Draw a square: 4 straight sides.",
@@ -444,6 +461,7 @@
   "answer": "For example, a square and a rectangle: they have 4 vertices each."
  },
  "youdo-6": {
+  "asks": {"n": 4, "1": "What other shape has 4 sides?"},
   "goal": "We find: one that works.",
   "steps": [
    "4 sides: draw a square.",
@@ -458,9 +476,10 @@
    "It has 5 sides."
   ],
   "answer": "Draw a pentagon too. It has 5 sides. Check: count the sides of all 4 shapes.",
-  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, {"k": "own", "marks": [["paint", "M62 126h84v84h-84z", "b"], ["paint", "M168 136h106v64h-106z", "g"], ["paint", "M422 126L467.03 204L376.97 204z", "r"], ["paint", "M536 120L583.55 154.55L565.39 210.45L506.61 210.45L488.45 154.55z", "y"]]}]}
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own", "marks": [["paint", "M62 126h84v84h-84z", "b"]]}, {"k": "own", "marks": [["paint", "M62 126h84v84h-84z", "b"], ["paint", "M168 136h106v64h-106z", "g"]]}, {"k": "own", "marks": [["paint", "M62 126h84v84h-84z", "b"], ["paint", "M168 136h106v64h-106z", "g"], ["paint", "M422 126L467.03 204L376.97 204z", "r"]]}, {"k": "own", "marks": [["paint", "M62 126h84v84h-84z", "b"], ["paint", "M168 136h106v64h-106z", "g"], ["paint", "M422 126L467.03 204L376.97 204z", "r"], ["paint", "M536 120L583.55 154.55L565.39 210.45L506.61 210.45L488.45 154.55z", "y"]]}]}
  },
  "youdo-7": {
+  "asks": {"n": 5, "2": "Which shapes have 3 sides?"},
   "goal": "We find: our own rule, the labels and the sort.",
   "steps": [
    "Look at all the shapes. Pick a rule about the shape.",
@@ -534,6 +553,7 @@
   "answer": "15 − 5 = 10."
  },
  "warm-1": {
+  "asks": {"n": 4, "2": "Which tens come after 20? How many tens in all?"},
   "goal": "We find: 7 tens = ?",
   "steps": [
    "Each ten is 10.",
@@ -549,6 +569,7 @@
   "answer": "7 tens is 70."
  },
  "warm-3": {
+  "asks": {"n": 3, "1": "Which number is the greatest: 6, 10 or 8?"},
   "goal": "We find: the tallest tower.",
   "steps": [
    "The towers are 6, 10 and 8 cubes tall.",

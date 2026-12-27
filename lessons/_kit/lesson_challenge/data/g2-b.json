@@ -715,25 +715,28 @@
   },
   "e": {
    "mode": "add",
-   "p": "2 parts make 6. Find 3 ways.",
+   "p": "2 parts make 6. The first one is done. Find 2 more ways.",
    "lines": [
-    "[2/{3}] of {9} = 6",
+    "[2/3] of 9 = 6",
     "[2/{4}] of {12} = 6",
     "[2/{5}] of {15} = 6"
    ],
-   "test": "F(2,v[0])*v[1]==6",
-   "find": "[(d,3*d) for d in range(2,13)]",
-   "also": "The second number is always 3 times the first number.",
-   "say": "If 2 parts make 6, 1 part is 3.",
-   "ask": "How many are in 1 part?",
-   "mistake": "Puts 6 in each part.",
+   "draw": {
+    "pic": "One bar with 3 equal parts, 3 in each part. The first 2 parts are red. Finished: a second bar with 4 equal parts, 3 in each, 2 red."
+   },
+   "test": "v==[] or v[1]==3*v[0]",
+   "find": "[(k,3*k) for k in range(4,11)]",
+   "also": "The whole is always 3 times the number of parts.",
+   "say": "1 part is always 3.",
+   "ask": "If 2 parts make 6, how much is 1 part?",
+   "mistake": "Changes the number of parts but keeps 9.",
    "steps": [
     "2 parts make 6, so 1 part is 3.",
-    "Pick 4 equal parts.",
-    "4 × 3 = 12.",
+    "Make 4 equal parts, with 3 in each part.",
+    "The whole is 4 × 3 = 12.",
     "So 2 fourths of 12 is 6."
    ],
-   "why": "The denominator tells how many parts of 3 there are."
+   "why": "More equal parts of 3 make a greater whole."
   }
  },
  "g2-number-line-to-100": {
@@ -1791,24 +1794,25 @@
   "e": {
    "mode": "swap",
    "slide": 25,
-   "p": "The hour is between 4 and 9. Write it in Roman numerals. Find 4 ways.",
+   "p": "Which numbers from 1 to 12 have 3 letters in Roman numerals? Find all 3.",
    "lines": [
-    "{V}, {VI}, {VII}, {VIII}"
+    "{3} = {III}",
+    "{7} = {VII}",
+    "{12} = {XII}"
    ],
    "words": true,
-   "find": "['V','VI','VII','VIII']",
-   "count": 4,
-   "also": "V = 5, VI = 6, VII = 7, VIII = 8.",
-   "say": "V is 5. Add I for each 1 more.",
-   "ask": "Which numeral is 5?",
-   "mistake": "Uses IV or IX. They are 4 and 9.",
+   "also": "VIII has 4 letters. These are the only 3.",
+   "say": "Count the letters: I, V and X.",
+   "ask": "How many letters are in VI? Add 1 more I.",
+   "mistake": "Writes VIII. It has 4 letters.",
    "steps": [
-    "The hours between 4 and 9 are 5, 6, 7 and 8.",
-    "5 is V.",
-    "Add I after V for 1 more: VI, VII, VIII.",
-    "So the hours are V, VI, VII and VIII."
+    "Write the numbers in Roman numerals from 1 to 12.",
+    "Count the letters in each one.",
+    "III, VII and XII have 3 letters.",
+    "So the numbers are 3, 7 and 12."
    ],
-   "why": "I after V means 1 more."
+   "why": "Each I after a letter adds 1 more.",
+   "open": "3, 7 and 12 are the only numbers."
   }
  },
  "g2-scaling": {
@@ -2423,25 +2427,24 @@
   "e": {
    "mode": "swap",
    "slide": 24,
-   "p": "Take 2 fractions away from 1 whole. 2 tenths are left. Find 3 ways.",
+   "p": "Take 2 fractions away from 9 tenths. 2 tenths are left. Find 2 ways.",
    "lines": [
-    "1 − [{3}/10] − [{5}/10] = [2/10]",
-    "1 − [{1}/10] − [{7}/10] = [2/10]",
-    "1 − [{4}/10] − [{4}/10] = [2/10]"
+    "[9/10] − [3/10] − [{4}/10] = [2/10]",
+    "[9/10] − [{1}/10] − [{6}/10] = [2/10]"
    ],
-   "test": "v[0]+v[1]==8 and min(v)>0",
-   "find": "[(a,8-a) for a in range(1,8)]",
-   "also": "The 2 numerators add to 8.",
-   "say": "1 whole is 10 tenths.",
-   "ask": "How many tenths go away in all?",
-   "mistake": "Takes away 2 tenths, not leaving 2 tenths.",
+   "test": "v[-1]==4 if len(v)==1 else sum(v)==7 and min(v)>0",
+   "find": "[(a,7-a) for a in range(1,7)]",
+   "also": "The 2 numerators add to 7.",
+   "say": "Take away tenths. The denominator stays 10.",
+   "ask": "How many tenths are left after you take 3 away?",
+   "mistake": "Takes away 7 tenths and then 3 tenths more.",
    "steps": [
-    "1 whole is 10 tenths.",
-    "2 tenths are left, so 8 tenths go away.",
-    "3 + 5 = 8.",
-    "So 1 − 3 tenths − 5 tenths = 2 tenths."
+    "Start with 9 tenths. Take away 3 tenths: 6 tenths.",
+    "2 tenths must be left.",
+    "Take away 4 tenths more.",
+    "So 9 tenths − 3 tenths − 4 tenths = 2 tenths."
    ],
-   "why": "1 whole can be written as 10 tenths."
+   "why": "The parts are the same size, so only the numerators change."
   }
  },
  "g2-subtract-lengths": {
@@ -3226,24 +3229,32 @@
   "e": {
    "mode": "swap",
    "slide": 24,
-   "p": "Use the same number 2 times. The answers must be whole numbers. Find 2 ways.",
+   "p": "Use a card 2 times. Both answers must be whole numbers. Find 2 ways.",
    "lines": [
     "[1/3] of {12} = {4}   [1/4] of {12} = {3}",
-    "[1/3] of {36} = {12}   [1/4] of {36} = {9}"
+    "[1/3] of {24} = {8}   [1/4] of {24} = {6}"
    ],
-   "test": "v[0]==v[2]==3*v[1]==4*v[3] and v[0]>0",
-   "find": "[(12*n,4*n,12*n,3*n) for n in range(1,9)]",
-   "also": "24 works too. The number must be in the 3s and 4s.",
-   "say": "Share the number into 3 parts, then into 4 parts.",
-   "ask": "Can you share your number equally by 3 and by 4?",
+   "draw": {
+    "cards": [
+     "8",
+     "12",
+     "15",
+     "24"
+    ]
+   },
+   "test": "v[0]==v[2] and v[1]*3==v[0] and v[3]*4==v[0] and v[0] in (8,12,15,24)",
+   "find": "[n for n in (8,12,15,24) if n%3==0 and n%4==0]",
+   "also": "8 does not share by 3. 15 does not share by 4.",
+   "say": "It must share into 3 groups and into 4.",
+   "ask": "Can you share this number into 3? Into 4?",
    "mistake": "Uses 15. It shares by 3, but not by 4.",
    "steps": [
-    "Try 12.",
-    "12 ÷ 3 = 4, so 1 third is 4.",
-    "12 ÷ 4 = 3, so 1 fourth is 3.",
-    "So 12 works for both."
+    "Try 12. Share it into 3 equal groups: 4.",
+    "Share it into 4 equal groups: 3.",
+    "Both answers are whole numbers.",
+    "So 12 works."
    ],
-   "why": "The same set can be shared in different ways."
+   "why": "12 is in the 3s and in the 4s."
   }
  },
  "g2-units-of-time": {

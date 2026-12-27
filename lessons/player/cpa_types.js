@@ -1931,8 +1931,12 @@ const by = z.el || z.g; g += (z.t != null ? (by ? '' : k) + fdpG(z.t, x + 4, y +
   const PLC = ['ones', 'tens', 'hundreds', 'thousands', 'ten thousands', 'hundred thousands', 'millions'];
   const PL1 = ['one', 'ten', 'hundred', 'thousand', 'ten thousand', 'hundred thousand', 'million'];
   const PHD = ['O', 'T', 'H', 'Th', 'TTh', 'HTh', 'M'];
-  const PCOL = ['#d62828', '#C98A00', '#2E7D32', '#1565C0', '#6A1B9A', '#00838F', '#AD1457'];
-  const PBG = ['#FDECEC', '#FFF6DA', '#E7F4E8', '#E8F0FB', '#F3E8F8', '#E0F4F5', '#FCE4EC'];
+  // Place value colors, one list for the slides, the Steps and the tools (audit #35, 26 Dec; lessons/_kit/model_colors.py):
+  // ones red, tens yellow, hundreds green, thousands blue, ten thousands purple, hundred thousands orange, millions teal,
+  // tenths pink, hundredths violet, thousandths teal. PVK: the darker shade for words and for white words on it.
+  const PVK = { 9: '#455A64', 6: '#0E7C69', 5: '#B84500', 4: '#6A1B9A', 3: '#1565C0', 2: '#2E7D32', 1: '#B87A00', 0: '#C62828', '-1': '#C2185B', '-2': '#5E3F8A', '-3': '#00727F' };
+  const PCOL = ['#d62828', '#C98A00', PVK[2], PVK[3], PVK[4], PVK[5], PVK[6]];
+  const PBG = ['#FDECEC', '#FFF6DA', '#E7F4E8', '#E8F0FB', '#F3E8F8', '#FCEBDD', '#DDF2ED'];
   const dgt = (v, n) => Array.from({ length: n }, (_, k) => Math.floor(v / 10 ** k) % 10);
   const ndig = v => Math.max(1, String(Math.abs(v)).length);
   const onePlace = v => { v = Math.abs(v); if (!v) return null; const k = ndig(v) - 1, m = v / 10 ** k; return Number.isInteger(m) && m >= 1 && m <= 9 ? { k, m } : null; };
@@ -3218,7 +3222,7 @@ const by = z.el || z.g; g += (z.t != null ? (by ? '' : k) + fdpG(z.t, x + 4, y +
   /* The pictures of fraction-of-set. fsTray: counters waiting at the top and b plates, circles or cups under them. fsRow: the same counters as an array
      (each row, or each side of a line, is 1 part). fsB: a bar in equal parts with the counters or the number in each part.
      fsWr tells them step by step: what each written step says, and nothing before it is said; the answer is blue on the last step. */
-  const FS_PV = { 1: '#e04a3a', 10: '#f2b705', 100: '#3f9b3a', 1000: '#2f6fd1', 10000: '#7d5ba6' }, FS_ONES = n => Array.from({ length: n }, () => ({ v: 0 }));
+  const FS_PV = { 1: '#e04a3a', 10: '#f2b705', 100: '#3f9b3a', 1000: '#2f6fbd', 10000: '#8e44ad' }, FS_ONES = n => Array.from({ length: n }, () => ({ v: 0 }));
   const fsPV = (N, b10) => { const o = []; String(N).split('').forEach((d, i, a) => { const v = Math.pow(10, a.length - 1 - i); for (let k = 0; k < +d; k++) o.push({ v, b10 }); }); return o; };   // 342: 3 hundreds, 4 tens, 2 ones
   function fsItem(it, x, y) {
     if (it.gone) return it.b10 ? '' : `<ellipse cx="${x}" cy="${y}" rx="13" ry="13" fill="none" stroke="#D3DAE3" stroke-width="1.6" stroke-dasharray="4 4"/>`;
@@ -3860,7 +3864,7 @@ const by = z.el || z.g; g += (z.t != null ? (by ? '' : k) + fdpG(z.t, x + 4, y +
      the number, arrows moving every digit 1, 2 or 3 places left (×) or right (÷), and empty boxes for the new digits. No step
      or picture shows the answer. Missing numbers ("÷ 10 = 36"), claims, comparing and stories with no fact are left out. */
   const P10_HD = { 6: 'M', 5: 'HTh', 4: 'TTh', 3: 'Th', 2: 'H', 1: 'T', 0: 'O', '-1': 't', '-2': 'h', '-3': 'th' };
-  const P10_COL = { 6: '#5D4037', 5: '#6A1B9A', 4: '#AD1457', 3: '#1565C0', 2: '#2E7D32', 1: '#C98A00', 0: '#d62828', '-1': '#C2185B', '-2': '#00838F', '-3': '#6D4C41' };
+  const P10_COL = Object.assign({}, PVK, { 1: '#C98A00', 0: '#d62828' });
   const P10_V = k => k >= 0 ? fmt(10 ** k) : '0.' + '0'.repeat(-k - 1) + '1';
   const P10_W = { 6: ['million', 'millions'], 5: ['hundred thousand', 'hundred thousands'], 4: ['ten thousand', 'ten thousands'], 3: ['thousand', 'thousands'], 2: ['hundred', 'hundreds'], 1: ['ten', 'tens'], 0: ['one', 'ones'], '-1': ['tenth', 'tenths'], '-2': ['hundredth', 'hundredths'], '-3': ['thousandth', 'thousandths'] };
   // digits of a number string by place: {k: digit}, and its places
@@ -7498,7 +7502,7 @@ const by = z.el || z.g; g += (z.t != null ? (by ? '' : k) + fdpG(z.t, x + 4, y +
   }
   // place value counters in their columns; ds: [ones, tenths, hundredths], tour: the column counted, dig: the digits under them
   function fdpCtr(ds, o) {
-    const nm = ['ones', 'tenths', 'hundredths'], lb = ['1', '0.1', '0.01'], cl = ['#E8A33D', '#E8609C', '#7E57C2'], use = ds[2] == null ? [0, 1] : [0, 1, 2], w = 180, W = use.length * w + 20; let s = '', n = 0;
+    const nm = ['ones', 'tenths', 'hundredths'], lb = ['1', '0.1', '0.01'], cl = ['#e04a3a', '#e86fa6', '#7d5ba6'], use = ds[2] == null ? [0, 1] : [0, 1, 2], w = 180, W = use.length * w + 20; let s = '', n = 0;
     use.forEach((c, i) => { const x = 10 + i * w; s += `<rect x="${x}" y="8" width="${w}" height="32" fill="${o.lit === c ? '#FFF3D6' : '#F1F4F8'}" stroke="${INK}" stroke-width="2"/>` + txt(x + w / 2, 25, nm[c], { size: 18, w: 600 }) + `<rect x="${x}" y="40" width="${w}" height="160" fill="#fff" stroke="${INK}" stroke-width="2"/><rect x="${x}" y="200" width="${w}" height="56" fill="#fff" stroke="${INK}" stroke-width="2"/>`;
       for (let k = 0; k < (ds[c] || 0); k++) { const cx = x + 36 + (k % 3) * 54, cy = 68 + Math.floor(k / 3) * 50, t = `<circle cx="${cx}" cy="${cy}" r="22" fill="${cl[c]}" stroke="${INK}" stroke-width="2"/>` + txt(cx, cy + 1, lb[c], { size: 13, fill: '#fff' }); s += t; if (o.tour.includes(c)) s += fdpG(n++, cx - 24, cy - 24, 48, 48); }
       if (o.dig[c] != null) s += (o.tour.includes(c) ? fdpAt(n - 1, txt(x + w / 2, 229, o.dig[c], { size: 36, w: 800, fill: o.ans ? BLUE : INK })) : txt(x + w / 2, 229, o.dig[c], { size: 36, w: 800, fill: o.ans ? BLUE : INK })); });
@@ -11144,8 +11148,8 @@ const by = z.el || z.g; g += (z.t != null ? (by ? '' : k) + fdpG(z.t, x + 4, y +
   const DPV_FULL = { 1: 'Tens', 0: 'Ones', '-1': 'Tenths', '-2': 'Hundredths', '-3': 'Thousandths' };
   const DPV_BG = { 1: '#FFF6DA', 0: '#f8cfca', '-1': '#fadbe8', '-2': '#e4ddf0', '-3': '#d2ecef' };   // the cards' heading colors
   // the cards' counter colors (10 gold, 1 red, 0.1 pink, 0.01 purple, 0.001 light teal), their label colors, and heading text colors
-  const DPV_COL = { 1: '#f2b705', 0: '#e04a3a', '-1': '#e86fa6', '-2': '#7d5ba6', '-3': '#d2ecef' }, DPV_LAB = { 1: '#222', 0: '#fff', '-1': '#fff', '-2': '#fff', '-3': '#222' };
-  const DPV_HC = { 1: '#8A6300', 0: '#C62828', '-1': '#C2185B', '-2': '#5E3F8A', '-3': '#00727F' };
+  const DPV_COL = { 1: '#f2b705', 0: '#e04a3a', '-1': '#e86fa6', '-2': '#7d5ba6', '-3': '#2e9fb0' }, DPV_LAB = { 1: '#222', 0: '#fff', '-1': '#fff', '-2': '#fff', '-3': '#222' };
+  const DPV_HC = Object.assign({}, PVK, { 1: '#8A6300' });
   const DPV_HD = { Tens: 1, Ones: 0, Tenths: -1, Hundredths: -2, Thousandths: -3, Tth: -1, Hth: -2, Thth: -3, T: 1, O: 0, t: -1, h: -2, th: -3 };
   const DPV_KN = { ten: 1, one: 0, whole: 0, tenth: -1, hundredth: -2, thousandth: -3 };
   const dpvNm = (k, n) => P10_W[k][n === 1 ? 0 : 1];
@@ -15199,7 +15203,7 @@ const by = z.el || z.g; g += (z.t != null ? (by ? '' : k) + fdpG(z.t, x + 4, y +
     const cw = (k, n) => !n ? 0 : pv ? per(k, n) * 50 + 14 : k === 2 ? per(k, n) * (10 * u + gap + 2) + 12 : k === 1 ? n * (u + gap) + 14 : per(k, n) * (u + 3) + 10;
     const ch = (k, n) => !n ? 0 : pv ? Math.ceil(n / per(k, n)) * 50 : k === 2 ? Math.ceil(n / per(k, n)) * (10 * u + gap + 2) : 10 * u + (k ? 0 : 27);
     const LW = rows.some(r => r.lab) ? Math.max(...rows.map(r => bmTw(r.lab || '', 24))) + 18 : 8, NW = Math.max(...rows.map(r => bmTw(r.num || '', 28))) + 18, colW = Array.from({ length: big }, (_, k) => Math.max(...rows.map(r => cw(k, (r.P[k] || []).length))));
-    const X = []; let x = LW; for (let k = big - 1; k >= 0; k--) { X[k] = x; x += colW[k]; } const W = Math.max(x + NW + 14, 300), COL = ['#F6C445', '#F2A0A4', '#A9D8AB', '#C9A9E6', '#9CC4EE'], EDGE = ['#8A6A00', '#A32025', '#2E7D32', '#6A1B9A', '#0D4C92'], LAB = ['1', '10', '100', '1,000', '10,000'];
+    const X = []; let x = LW; for (let k = big - 1; k >= 0; k--) { X[k] = x; x += colW[k]; } const W = Math.max(x + NW + 14, 300), COL = ['#F2A0A4', '#F6C445', '#A9D8AB', '#9CC4EE', '#C9A9E6'], EDGE = ['#A32025', '#8A6A00', '#2E7D32', '#0D4C92', '#6A1B9A'], LAB = ['1', '10', '100', '1,000', '10,000'];
     let y = 10, s = ''; const boxes = [];
     if (big < 3 && !pv && rows.length > 1 && !o.under) return bmSide(rows, o, u, gap);
     rows.forEach((r, i) => { const h = Math.max(...r.P.map((p, k) => ch(k, p.length)), 40);
@@ -19251,7 +19255,7 @@ const by = z.el || z.g; g += (z.t != null ? (by ? '' : k) + fdpG(z.t, x + 4, y +
   }
   // the columns so far: ts = the steps from the one that writes them; the digits, the small 1s and the exchanged digits come when they are said
   function mqColsAt(x, y, op, a, r, n, ts, write, fin, tour) {
-    const cw = 40, z = 34, dg = (v, k) => { const q = String(v); return k < q.length ? +q[q.length - 1 - k] : null; }, X = k => x + (n + 1) * cw - cw / 2 - k * cw, HD = ['O', 'T', 'H', 'Th', 'TTh'], C = ['#C98A00', '#D62828', '#2E7D32', '#6A1B9A', '#1565C0'], done = new Set(), up = {}, cur = [], cut = new Set(), top = y + 56; let last = -1, s = '';
+    const cw = 40, z = 34, dg = (v, k) => { const q = String(v); return k < q.length ? +q[q.length - 1 - k] : null; }, X = k => x + (n + 1) * cw - cw / 2 - k * cw, HD = ['O', 'T', 'H', 'Th', 'TTh'], C = PCOL, done = new Set(), up = {}, cur = [], cut = new Set(), top = y + 56; let last = -1, s = '';
     for (let k = 0; k < n; k++) cur[k] = dg(a[0], k) || 0; const exch = k => { let j = k + 1; while (j < n && !cur[j]) j++; if (j >= n) return; for (let i = j; i > k; i--) { cur[i]--; cur[i - 1] += 10; } for (let i = k; i <= j; i++) { up[i] = cur[i]; cut.add(i); } };
     if (write) ts.forEach(t => { const pre = /is (\d+) (\w+) and 10 (ones|tens|hundreds)/.exec(t); if (pre) { exch(MQ_PL.indexOf(pre[3])); return; }
       t.split(/(?<=[.?])\s+/).forEach(q => { const m = /^(Ones|Tens|Hundreds|Thousands)\b/.exec(q); if (m) last = MQ_PL.indexOf(m[1].toLowerCase()); if (last < 0) return; const e = /Exchange (?:1 (?:ten|hundred|thousand) for 10|10 (?:ones|tens|hundreds) for|for 1)/.test(q), res = /= (\d+)/.exec(q) || /: 0 are left/.test(q) && [0, 0];
@@ -27889,7 +27893,10 @@ const by = z.el || z.g; g += (z.t != null ? (by ? '' : k) + fdpG(z.t, x + 4, y +
       if (r.op === '×' && r.k < 2 || !r.k) return null;
       // how many jumps the card shows
       let nj = 4;
-      for (const S of mrSvgs(el)) { const c = mrItems(S).texts.filter(q => q.s === mrRs(r)).length; if (c >= 3 && c <= 8) { nj = c; break; } }
+      for (const S of mrSvgs(el)) {
+        const row = {}; mrItems(S).texts.filter(q => q.s === mrRs(r)).forEach(q => { const y = Math.round(q.y); row[y] = (row[y] || 0) + 1; });   // one row of jumps: a number line above the boxes has its own jump
+        const c = Math.max(0, ...Object.values(row)); if (c >= 3 && c <= 8) { nj = c; break; }
+      }
       // the card's own track (design check, 21 Dec): its boxes and the numbers it already gives
       let cells = null; const cv = mrCardTrack(el);
       if (cv && cv[0] === String(a) && cv.length >= 3 && cv.length <= 10) { let x = a; if (cv.every((q, i) => { if (i) x = mrDo(x, r); return q === null || mrNum(q) === x; }) && cv.includes(null)) { cells = cv; nj = cv.length - 1; } }
@@ -34838,7 +34845,7 @@ const by = z.el || z.g; g += (z.t != null ? (by ? '' : k) + fdpG(z.t, x + 4, y +
     pv(heads, rows, o) { o = o || {}; const LW = o.names ? Math.max(...o.names.map(q => gkWd(q, 21))) + 14 : 0, cw = Math.min(140, Math.max(84, ...heads.map(q => gkWd(q, 19) + 14))), hl = o.hl == null ? [] : [].concat(o.hl); let s = ''; heads.forEach((q, j) => { const x = LW + 2 + j * cw; s += gkR(x, 2, cw, 34, INK, hl.includes(j) ? '#FFE9A8' : '#EEF3FA', { rx: 0, sw: 2 }) + gkT(x + cw / 2, 20, q, 19); rows.forEach((r, i) => { const v = r[j], y = 36 + i * 54; s += gkR(x, y, cw, 54, INK, hl.includes(j) ? '#FFF8E1' : '#fff', { rx: 0, sw: 2 }) + (v == null || v === '' ? '' : gkT(x + cw / 2, y + 28, v, 32, v === '?' ? GOLD : hl.includes(j) ? '#8A5A00' : INK)); }); });
       if (o.pt != null) rows.forEach((r, i) => { s += gkO(LW + 2 + (o.pt + 1) * cw, 36 + i * 54 + 40, 5.5, RED, '#fff', 1.5); }); if (o.names) o.names.forEach((q, i) => { s += gkT(LW - 8, 36 + i * 54 + 28, q, 21, '#333', 'end'); }); return { w: LW + 4 + heads.length * cw, h: 38 + rows.length * 54, s }; },
     // place value counters in columns: values [1000, 100, 10, 1], counts [3, 4, 0, 2]; o.x crossed, o.a more in blue rings; o.v [0.1 ...] allowed
-    pvc(vals, cnt, o) { o = o || {}; const X = o.x || [], A = o.a || [], cw = 124, nm = { 1000: 'Thousands', 100: 'Hundreds', 10: 'Tens', 1: 'Ones', 0.1: 'Tenths', 0.01: 'Hundredths' }, col = { 1000: '#C2185B', 100: '#E07B00', 10: '#B8860B', 1: '#2E7D32', 0.1: '#1D7F8C', 0.01: '#7B3FB5' }, rows = Math.max(1, ...cnt.map((c, i) => Math.ceil((c + (A[i] || 0)) / 3))), H = 36 + Math.max(56, rows * 38 + 10); let s = '';
+    pvc(vals, cnt, o) { o = o || {}; const X = o.x || [], A = o.a || [], cw = 124, nm = { 1000: 'Thousands', 100: 'Hundreds', 10: 'Tens', 1: 'Ones', 0.1: 'Tenths', 0.01: 'Hundredths' }, col = { 1000: PVK[3], 100: PVK[2], 10: PVK[1], 1: PVK[0], 0.1: PVK[-1], 0.01: PVK[-2] }, rows = Math.max(1, ...cnt.map((c, i) => Math.ceil((c + (A[i] || 0)) / 3))), H = 36 + Math.max(56, rows * 38 + 10); let s = '';
       vals.forEach((v, j) => { const x = 2 + j * cw; s += gkR(x, 2, cw, 34, INK, '#EEF3FA', { rx: 0, sw: 2 }) + gkT(x + cw / 2, 20, nm[v] || v, 19) + gkR(x, 36, cw, H - 36, INK, '#fff', { rx: 0, sw: 2 }); const n = cnt[j], N = n + (A[j] || 0); for (let i = 0; i < N; i++) { const cx = x + 24 + (i % 3) * 38, cy = 60 + Math.floor(i / 3) * 38; s += gkO(cx, cy, 16.5, i < n ? '#fff' : '#DCE9FA', col[v] || INK, 3) + gkT(cx, cy + 1, gkNum(v).replace(',', ''), v >= 1000 || v < .1 ? 11 : v >= 100 || v < 1 ? 13 : 16, col[v]); if (X[j] && i >= N - X[j]) s += gkX(cx, cy, 10); } }); return { w: 4 + vals.length * cw, h: H + 2, s }; },
     // two sides and a circle for the sign
     cmp(a, b, z) { z = z || 34; const w1 = Math.max(80, gkWd(a, z) + 30), w2 = Math.max(80, gkWd(b, z) + 30), h = /\d\/\d/.test(a + ' ' + b) ? z * 2.3 : z * 1.8; return { w: w1 + w2 + 90, h: h + 6, s: gkR(3, 3, w1, h, RED, GK_F.r, { rx: 10 }) + gkT(3 + w1 / 2, 4 + h / 2, a, z, RED) + gkO(w1 + 45, 3 + h / 2, 25, '#FFF8E1', GOLD, 3) + gkT(w1 + 45, 4 + h / 2, '?', 26, GOLD) + gkR(w1 + 87, 3, w2, h, BLUE, GK_F.b, { rx: 10 }) + gkT(w1 + 87 + w2 / 2, 4 + h / 2, b, z, BLUE) }; },
@@ -35714,9 +35721,9 @@ const by = z.el || z.g; g += (z.t != null ? (by ? '' : k) + fdpG(z.t, x + 4, y +
     return [H, s]; } };
 
   /* pv: a place value chart. cols "TTh Th H T O . t h th" (a list as words); rows: numbers as text ("4,382", "3.05", "4?0" , "" empty row) or [label, number];
-     hl [col] shaded columns; ring [[row, col]]; cnt: rows of counters instead [{Th: 4, T: 3}]; add {col: k}: the last k counters of the first row are new (a gold ring; red in the ones, whose counters are gold); gone {col: k}: the last k crossed out;
+     hl [col] shaded columns; ring [[row, col]]; cnt: rows of counters instead [{Th: 4, T: 3}]; add {col: k}: the last k counters of the first row are new (a gold ring; red in the tens, whose counters are gold); gone {col: k}: the last k crossed out;
      move: [row1, row2] an arrow from each digit of row1 to the same digit in row2 (× or ÷ by 10, 100); same: keep all columns the same width */
-  const GH_P = ['M', 'HTh', 'TTh', 'Th', 'H', 'T', 'O', '.', 't', 'h', 'th'], GH_PV = { TM: 7, M: 6, HTh: 5, TTh: 4, Th: 3, H: 2, T: 1, O: 0, t: -1, h: -2, th: -3 }, GH_PC = { TM: '#455A64', M: '#6D4C41', HTh: '#00838F', TTh: '#6A1B9A', Th: '#C62828', H: '#1565C0', T: '#2E7D32', O: '#C98A00', t: '#AD1457', h: '#00695C', th: '#5D4037' },
+  const GH_P = ['M', 'HTh', 'TTh', 'Th', 'H', 'T', 'O', '.', 't', 'h', 'th'], GH_PV = { TM: 7, M: 6, HTh: 5, TTh: 4, Th: 3, H: 2, T: 1, O: 0, t: -1, h: -2, th: -3 }, GH_PC = { TM: PVK[9], M: PVK[6], HTh: PVK[5], TTh: PVK[4], Th: PVK[3], H: PVK[2], T: PVK[1], O: PVK[0], t: PVK[-1], h: PVK[-2], th: PVK[-3] },
     GH_PN = { TM: '10,000,000', M: '1,000,000', HTh: '100,000', TTh: '10,000', Th: '1,000', H: '100', T: '10', O: '1', t: '0.1', h: '0.01', th: '0.001' };
   GH.pv = { keys: 'cols rows hl ring cnt add gone move', draw(o) {
     const cnt0 = (o.cnt || []).length, cols = String(o.cols).split(/\s+/), nc = cols.filter(c => c !== '.').length, dot = cols.includes('.'), R0 = o.rows || [], lab = R0.some(r => Array.isArray(r)), LW = lab ? Math.min(170, Math.max(...R0.map(r => Array.isArray(r) ? ghW(r[0], 24) : 0)) + 18) : 6, CW = Math.min(cnt0 ? 150 : 124, (632 - LW - (dot ? 22 : 0)) / nc), x = {}; let cx = LW, s = '';
@@ -35727,7 +35734,7 @@ const by = z.el || z.g; g += (z.t != null ? (by ? '' : k) + fdpG(z.t, x + 4, y +
     cols.filter(c => c !== '.').forEach(c => { s += `<rect x="${x[c]}" y="4" width="${CW}" height="${HH}" fill="${GH_PC[c]}"/>` + txt(x[c] + CW / 2, 4 + HH / 2 + 1, c, { size: Math.min(26, CW * .42), fill: '#fff' }); if ((o.hl || []).includes(c)) s += `<rect x="${x[c]}" y="${4 + HH}" width="${CW}" height="${tot - HH}" fill="#FFF3C4"/>`; });
     let y = 4 + HH; const yR = [], D = [];
     cnt.forEach((r, ri) => { Object.keys(r).forEach(c => { if (x[c] == null) ghErr('pv counter column ' + c); const n = r[c], w = per * (rad * 2 + 5) - 5, nw = ri === 0 && o.add && o.add[c] || 0, gn = ri === 0 && o.gone && o.gone[c] || 0;
-      for (let i = 0; i < n; i++) { const px = x[c] + (CW - w) / 2 + rad + (i % per) * (rad * 2 + 5), py = y + 9 + rad + Math.floor(i / per) * (rad * 2 + 5); s += `<circle cx="${px}" cy="${py}" r="${rad}" fill="${GH_PC[c]}" fill-opacity="${i >= n - gn ? .3 : 1}" stroke="${i >= n - nw ? '#fff' : INK}" stroke-width="${i >= n - nw ? 2.4 : 1.4}"/>` + (i >= n - nw ? `<circle cx="${px}" cy="${py}" r="${rad + 1.4}" fill="none" stroke="${c === 'O' ? RED : '#F2A900'}" stroke-width="3.4"/>` : '') + (GH_PN[c].length < 6 ? txt(px, py + 1, GH_PN[c], { size: Math.min(15, rad * 2 / GH_PN[c].length * 1.35), fill: '#fff' }) : ''); if (i >= n - gn) s += ghCross(px - rad * .7, py - rad * .7, px + rad * .7, py + rad * .7, INK); } }); y += hs[ri]; });
+      for (let i = 0; i < n; i++) { const px = x[c] + (CW - w) / 2 + rad + (i % per) * (rad * 2 + 5), py = y + 9 + rad + Math.floor(i / per) * (rad * 2 + 5); s += `<circle cx="${px}" cy="${py}" r="${rad}" fill="${GH_PC[c]}" fill-opacity="${i >= n - gn ? .3 : 1}" stroke="${i >= n - nw ? '#fff' : INK}" stroke-width="${i >= n - nw ? 2.4 : 1.4}"/>` + (i >= n - nw ? `<circle cx="${px}" cy="${py}" r="${rad + 1.4}" fill="none" stroke="${c === 'T' ? RED : '#F2A900'}" stroke-width="3.4"/>` : '') + (GH_PN[c].length < 6 ? txt(px, py + 1, GH_PN[c], { size: Math.min(15, rad * 2 / GH_PN[c].length * 1.35), fill: '#fff' }) : ''); if (i >= n - gn) s += ghCross(px - rad * .7, py - rad * .7, px + rad * .7, py + rad * .7, INK); } }); y += hs[ri]; });
     const lines = [4 + HH]; { let yy = 4 + HH; cnt.forEach((_, i) => { yy += hs[i]; lines.push(yy); }); }
     R0.forEach((r, i) => { const str = Array.isArray(r) ? r[1] : r, m = place(str); D.push(m); if (o.move && i === o.move[1]) y += mv; yR.push(y); if (Array.isArray(r)) s += ghT(LW - 10, y + RH / 2, r[0], { size: 24, anchor: 'end', max: LW - 14 });
       Object.keys(m).forEach(c => { if (m[c] === '?' ) s += ghQ(x[c] + CW / 2, y + RH / 2, 42, 42); else if (m[c] !== '_') s += txt(x[c] + CW / 2, y + RH / 2 + 1, m[c], { size: 34 }); }); if (dot && /\./.test(str)) s += `<circle cx="${x['.'] + 11}" cy="${y + RH / 2 + 11}" r="4.5" fill="${INK}"/>`; y += RH; lines.push(y); });
@@ -35900,6 +35907,18 @@ const by = z.el || z.g; g += (z.t != null ? (by ? '' : k) + fdpG(z.t, x + 4, y +
   /* story: the story's numbers to circle: nums ["QR 60", "2/3"] one ringed chip each; q: the question sentence under them */
   GH.story = { keys: 'nums q', draw(o) { let s = '', x = 0; const w = o.nums.map(v => Math.max(76, ghW(v, 32) + (/\d\/\d/.test(v) ? 76 : 44))), tw = w.reduce((a, b) => a + b, 0) + (w.length - 1) * 16, k = Math.min(1, 624 / tw); x = (640 - tw * k) / 2; o.nums.forEach((v, i) => { s += `<ellipse cx="${x + w[i] * k / 2}" cy="50" rx="${w[i] * k / 2}" ry="40" fill="#FFF8E1" stroke="${GOLD}" stroke-width="4"/>` + ghT(x + w[i] * k / 2, 51, v, { size: 32, max: w[i] * k - (/\d\/\d/.test(v) ? 50 : 26) }); x += (w[i] + 16) * k; }); let H = 98; if (o.q) { const L = []; let c = ''; o.q.split(' ').forEach(v => { if (ghW(c + ' ' + v, 25) > 610) { L.push(c); c = v; } else c = (c + ' ' + v).trim(); }); L.push(c); L.forEach((l, i) => { s += ghT(320, 126 + i * 36, l, { size: 25, w: 600 }); }); H = 116 + L.length * 36; } return [H, s]; } };
 
+  // the marks drawn on a card's own picture, or on an empty sheet (u: one unit of the 640 sheet, k: its size on the sheet)
+  function ghMarks(L, u, k) { let m = '';
+    (L || []).forEach(q => { const [t, a, b, c, d, e] = q; if (t === 'ring') m += `<rect x="${a}" y="${b}" width="${c}" height="${d}" rx="${Math.min(c, d) / 3}" fill="none" stroke="${e ? ghe(e) : GOLD}" stroke-width="${5 * u}"/>`;
+      else if (t === 'oval') m += `<ellipse cx="${a + c / 2}" cy="${b + d / 2}" rx="${c / 2}" ry="${d / 2}" fill="none" stroke="${e ? ghe(e) : GOLD}" stroke-width="${5 * u}"/>`; else if (t === 'paint') m += `<path d="${a}" fill="${(c && { r: '#D62828', b: '#2F6FD1', g: '#3F9B3A', y: '#F2C300', o: '#F28C28', p: '#7C4DBC' }[b]) || ghf(b, 'y')}" stroke="#222" stroke-width="${2.5 * u}" stroke-linejoin="round"/>`;
+      else if (t === 'fill') m += `<rect x="${a}" y="${b}" width="${c}" height="${d}" fill="${ghf(e, 'y')}" fill-opacity="${e === 'w' ? 1 : .6}"/>`; else if (t === 'dot') m += `<circle cx="${a}" cy="${b}" r="${9 * u}" fill="${ghe(c || 'r')}"/>`;
+      else if (t === 't') m += `<g transform="translate(${a} ${b}) scale(${u})" stroke="#fff" stroke-width="6" paint-order="stroke">${ghL(0, 0, c, { size: e || 25, fill: ghe(d || 'k') })}</g>`; else if (t === 'line') m += `<line x1="${a}" y1="${b}" x2="${c}" y2="${d}" stroke="${ghe(e || 'r')}" stroke-width="${5 * u}" stroke-linecap="round"/>`;
+      else if (t === 'arrow') m += `<g transform="translate(${a} ${b}) scale(${u})">${ghArr(0, 0, (c - a) * k, (d - b) * k, e ? ghe(e) : GOLD, 5)}</g>`; else if (t === 'x') m += `<path d="M${a} ${b}L${a + c} ${b + d}M${a + c} ${b}L${a} ${b + d}" stroke="#B4530A" stroke-width="${5 * u}" stroke-linecap="round"/>`;
+      else if (t === 'path') m += `<path d="${a}" fill="none" stroke="${ghe(b || 'r')}" stroke-width="${6 * u}" stroke-linejoin="round"/>`; else ghErr('own mark ' + t); });
+    return m; }
+  /* pad: an empty sheet 640 wide and h high with marks on it (the marks of own), for a problem whose card has no picture */
+  GH.pad = { keys: 'h marks', draw(o) { if (!(o.h > 0 && o.h <= 420)) ghErr('pad height'); return [o.h, ghMarks(o.marks, 1, 1)]; } };
+
   /* own: the card's own picture, big, with marks drawn over it, so a step can point at a part of it. n: which picture of the card (0 the first); crop: [x, y, w, h] a part of it;
      marks, in the picture's own viewBox units: ["ring", x, y, w, h] a gold ring round a part ("b" after h: blue, the answer), ["oval", x, y, w, h, color] a round ring, ["paint", "M..Z", color, 1] a shape colored in (1: the strong color of the cards), ["fill", x, y, w, h, color], ["dot", x, y, color], ["t", x, y, "words", color, size], ["line" | "arrow", x1, y1, x2, y2, color], ["x", x, y, w, h] crossed out, ["path", "M..", color] an outline to trace.
      h: the tallest it may be (150: a small one that stays above a working picture).
@@ -35907,12 +35926,7 @@ const by = z.el || z.g; g += (z.t != null ? (by ? '' : k) + fdpG(z.t, x + 4, y +
   let ghEl = null;   // the problem being read (type gaps-g4-g5 below)
   GH.own = { keys: 'n crop marks h', draw(o) { const L = ghEl ? [...ghEl.querySelectorAll('svg')].filter(v => !(v.parentElement && v.parentElement.closest('svg')) && !v.closest('.answer, .kd, button')) : [], v = L[o.n || 0]; if (!v) ghErr('own: the card has no picture ' + (o.n || 0));
     const vb = o.crop || (v.getAttribute('viewBox') || `0 0 ${parseFloat(v.getAttribute('width')) || 640} ${parseFloat(v.getAttribute('height')) || 400}`).trim().split(/[\s,]+/).map(Number), k = Math.min(624 / vb[2], (o.h || 380) / vb[3]), W = vb[2] * k, H = vb[3] * k, u = 1 / k; let m = '';   // u: one unit of the 640 sheet
-    (o.marks || []).forEach(q => { const [t, a, b, c, d, e] = q; if (t === 'ring') m += `<rect x="${a}" y="${b}" width="${c}" height="${d}" rx="${Math.min(c, d) / 3}" fill="none" stroke="${e ? ghe(e) : GOLD}" stroke-width="${5 * u}"/>`;
-      else if (t === 'oval') m += `<ellipse cx="${a + c / 2}" cy="${b + d / 2}" rx="${c / 2}" ry="${d / 2}" fill="none" stroke="${e ? ghe(e) : GOLD}" stroke-width="${5 * u}"/>`; else if (t === 'paint') m += `<path d="${a}" fill="${(c && { r: '#D62828', b: '#2F6FD1', g: '#3F9B3A', y: '#F2C300', o: '#F28C28', p: '#7C4DBC' }[b]) || ghf(b, 'y')}" stroke="#222" stroke-width="${2.5 * u}" stroke-linejoin="round"/>`;
-      else if (t === 'fill') m += `<rect x="${a}" y="${b}" width="${c}" height="${d}" fill="${ghf(e, 'y')}" fill-opacity="${e === 'w' ? 1 : .6}"/>`; else if (t === 'dot') m += `<circle cx="${a}" cy="${b}" r="${9 * u}" fill="${ghe(c || 'r')}"/>`;
-      else if (t === 't') m += `<g transform="translate(${a} ${b}) scale(${u})" stroke="#fff" stroke-width="6" paint-order="stroke">${ghL(0, 0, c, { size: e || 25, fill: ghe(d || 'k') })}</g>`; else if (t === 'line') m += `<line x1="${a}" y1="${b}" x2="${c}" y2="${d}" stroke="${ghe(e || 'r')}" stroke-width="${5 * u}" stroke-linecap="round"/>`;
-      else if (t === 'arrow') m += `<g transform="translate(${a} ${b}) scale(${u})">${ghArr(0, 0, (c - a) * k, (d - b) * k, e ? ghe(e) : GOLD, 5)}</g>`; else if (t === 'x') m += `<path d="M${a} ${b}L${a + c} ${b + d}M${a + c} ${b}L${a} ${b + d}" stroke="#B4530A" stroke-width="${5 * u}" stroke-linecap="round"/>`;
-      else if (t === 'path') m += `<path d="${a}" fill="none" stroke="${ghe(b || 'r')}" stroke-width="${6 * u}" stroke-linejoin="round"/>`; else ghErr('own mark ' + t); });
+    m += ghMarks(o.marks, u, k);
     // a white fill over the foot of a crop hides the next row: stop the card's drawing there, or its tops show as a dashed line at the cut
     const cut = o.crop && (o.marks || []).find(q => q[0] === 'fill' && q[5] === 'w' && q[1] <= vb[0] && q[1] + q[3] >= vb[0] + vb[2] && q[2] > vb[1] && q[2] < vb[1] + vb[3] && q[2] + q[4] >= vb[1] + vb[3]), ch = cut ? cut[2] - vb[1] : 0;
     const card = cut ? `<svg x="${vb[0]}" y="${vb[1]}" width="${vb[2]}" height="${ch}" viewBox="${vb[0]} ${vb[1]} ${vb[2]} ${ch}">${v.innerHTML}</svg>` : v.innerHTML;

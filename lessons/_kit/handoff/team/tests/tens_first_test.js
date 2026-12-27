@@ -1,5 +1,6 @@
 // "Say the tens first" box for Arabic speakers in the Support tab (Tim, 25 Dec; lessons/player/tensfirst.js).
 //   node lessons/_kit/handoff/team/tests/tens_first_test.js PORT     (python3 -m http.server PORT from the repo root)
+require('./teacher_view.js');
 const PW = ['/opt/node22/lib/node_modules/playwright', '/opt/node-tools/node_modules/playwright', 'playwright'].find(p => { try { require.resolve(p); return true; } catch (e) { return false; } });
 const { chromium } = require(PW), PORT = process.argv[2] || 8123;
 let pass = 0, fail = 0; const ok = (c, m) => { if (c) pass++; else { fail++; console.log('  FAIL', m); } };

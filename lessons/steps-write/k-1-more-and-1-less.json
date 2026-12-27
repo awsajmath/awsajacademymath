@@ -30,6 +30,7 @@
   "answer": "9 comes before 10."
  },
  "warm-1": {
+  "asks": {"n": 5, "3": "Which shape has no corners?"},
   "goal": "We find: which shape is the circle.",
   "steps": [
    "Look at each shape.",
@@ -47,6 +48,7 @@
   "answer": "The circle is in the middle."
  },
  "pre-2": {
+  "asks": {"n": 4, "1": "Count on 1 from 6. What number?"},
   "goal": "We find: 1 more than 6. Circle it.",
   "steps": [
    "Start at 6.",
@@ -289,6 +291,7 @@
   "answer": "1 more than 17 is 18."
  },
  "youdo-8": {
+  "asks": {"n": 4, "1": "Is Yousef's number more or less than 15?"},
   "goal": "We find: Yousef's number.",
   "steps": [
    "1 less than Yousef's number is 15.",
@@ -320,6 +323,7 @@
   "fill": ["16"]
  },
  "exit-1": {
+  "asks": {"n": 3, "2": "What is 1 back from 13?"},
   "goal": "We find: the missing numbers.",
   "steps": [
    "13 is 1 more than a number. Step back 1 from 13.",
@@ -335,36 +339,20 @@
   "keep": [0, 1, {"k": "gk", "p": [["nl", 9, 15, 1, {"j": [[12, 13, "1 more"]], "m": {"12": "b", "13": "b"}, "l": 1}], ["eq", "13 is 1 more than {b:12}.", 32], ["eq", "12 is 1 less than {b:13}.", 32]]}]
  },
  "youdo-9": {
-  "boxes": ["12", "10"],
-  "goal": "We find: two numbers to complete the sentence.",
+  "goal": "We find: 2 ways that work.",
   "steps": [
-   "Pick a number, like 12.",
-   "1 less than 12 is 11.",
-   "11 is 1 more than the other number. Go back 1 from 11.",
-   "So 1 less than 12 is 1 more than 10."
+   "Point to 13.",
+   "Go 1 box on: 14.",
+   "14 is 1 more.",
+   "So 14 is 1 more than 13."
   ],
-  "why": "Both sides make 11. Any 2 numbers 2 apart work.",
+  "why": "Each box on the track is 1 more.",
   "say": [
-   "1 less than 12 is 11.",
-   "1 more than 10 is 11."
+   "1 more is the next number.",
+   "14 is 1 more than 13."
   ],
-  "answer": "1 less than 12 is 1 more than 10. (Any 2 numbers 2 apart work.)",
-  "pic": {
-   "fp": "qtt593",
-   "make": [
-    ["Put a counter on 12.", {"k": "line", "lo": 8, "hi": 16, "step": 1, "pts": [[12]], "lab": 1}],
-    ["Step back 1. You land on 11.", {"k": "line", "lo": 8, "hi": 16, "step": 1, "pts": [[12]], "jumps": [[12, 11, "1 less"]], "lab": 1}],
-    ["Which number is 1 step before 11?", {"k": "line", "lo": 8, "hi": 16, "step": 1, "ask": [10], "pts": [[12]], "jumps": [[12, 11, "1 less"], [10, 11, "1 more"]], "lab": 1}]
-   ],
-   "see": [
-    ["Pick a number on the track, like 15.", {"k": "own", "marks": [["ring", 276, 6, 50, 50]]}],
-    ["1 less than 15 is 14.", {"k": "own", "crop": [0, -50, 602, 114], "marks": [["ring", 276, 6, 50, 50], ["path", "M297 0 Q274.0 -40 251 0 M262 -5 L251 0 L252 -12", "r"], ["t", 274.0, -34, "1 less", "r", 20]]}],
-    ["14 is 1 more than which number? Look for the ?.", {"k": "own", "crop": [0, -50, 602, 114], "marks": [["fill", 169.0, 8.0, 48, 46, "w"], ["t", 193, 31, "?", "b", 26], ["ring", 276, 6, 50, 50], ["path", "M297 0 Q274.0 -40 251 0 M262 -5 L251 0 L252 -12", "r"], ["t", 300, -34, "1 less", "r", 20], ["path", "M197 0 Q220.0 -40 243 0 M232 -5 L243 0 L242 -12", "g"], ["t", 194, -34, "1 more", "g", 20]]}],
-    ["So write your 2 numbers.", {"k": "gk", "p": [["eq", "1 less than [?] is 1 more than [?]", 32]]}]
-   ]
-  },
-  "note": "Many answers. The first number is 2 more than the second: 12 and 10, 15 and 13.",
-  "fill": ["12", "10"]
+  "answer": "14 is 1 more than 13 · 18 is 1 more than 17. Any 2 numbers next to each other on the track.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["? is 1 more than 13."]}]]], "write": [[{"k": "own", "marks": [["ring", 138.0, 10, 54, 54, "r"]]}, {"k": "eq", "rows": ["? is 1 more than 13."]}], [{"k": "own", "marks": [["ring", 138.0, 10, 54, 54, "r"], ["ring", 200.0, 10, 54, 54, "r"]]}, {"k": "eq", "rows": ["? is 1 more than 13."]}], [{"k": "own", "marks": [["ring", 138.0, 10, 54, 54, "r"], ["ring", 200.0, 10, 54, 54, "r"]]}, {"k": "eq", "rows": ["? is 1 more than 13."]}], [{"k": "own", "marks": [["ring", 138.0, 10, 54, 54, "r"], ["ring", 200.0, 10, 54, 54, "r"], ["ring", 386.0, 10, 54, 54, "b"], ["ring", 448.0, 10, 54, 54, "b"]]}, {"k": "eq", "rows": ["14 is 1 more than 13.", "18 is 1 more than 17."]}]]}
  },
  "youdo-7": {
   "goal": "We find: 1 less and 1 more than 15.",
@@ -396,6 +384,7 @@
   "answer": "1 less than 20 is 19."
  },
  "warm-0": {
+  "asks": {"n": 3, "1": "Start at 5. What numbers come next?"},
   "goal": "We find: how many counters?",
   "steps": [
    "The top row is full: 5.",
@@ -411,6 +400,7 @@
   "answer": "There are 8 counters."
  },
  "warm-3": {
+  "asks": {"n": 3, "1": "5 red. What numbers do we say next?"},
   "goal": "We find: 5 red and 3 yellow. How many in all?",
   "steps": [
    "Count the red: 5.",
@@ -477,6 +467,6 @@
    "1 less is 12."
   ],
   "answer": "My number is 13. 1 less is 12. 1 more is 14 · My number is 18. 1 less is 17. 1 more is 19. There are 9 right answers. Check on the track.",
-  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["My number is 13. 1 less is ?. 1 more is ?."]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["My number is 13. 1 less is ?. 1 more is ?."]}], [{"k": "own"}, {"k": "eq", "rows": ["My number is 13. 1 less is 12. 1 more is ?."]}], {"k": "own"}, [{"k": "own", "marks": [["path", "M205.6 91Q177 31 148.4 91M148.4 91L152.37 74.47M148.4 91L164.46 85.41", "r"], ["t", 177.0, 41, "−1", "r", 26], ["path", "M205.6 91Q234.2 31 262.8 91M262.8 91L246.74 85.41M262.8 91L258.83 74.47", "r"], ["t", 234.2, 41, "+1", "r", 26], ["path", "M491.6 91Q463 31 434.4 91M434.4 91L438.37 74.47M434.4 91L450.46 85.41", "b"], ["t", 463.0, 41, "−1", "b", 26], ["path", "M491.6 91Q520.2 31 548.8 91M548.8 91L532.74 85.41M548.8 91L544.83 74.47", "b"], ["t", 520.2, 41, "+1", "b", 26], ["ring", 182.6, 114, 46, 36, "r"], ["ring", 468.6, 114, 46, 36, "b"]]}, {"k": "eq", "rows": ["My number is 13. 1 less is 12. 1 more is 14.", "My number is 18. 1 less is 17. 1 more is 19."]}]]}
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["My number is 13. 1 less is ?. 1 more is ?."]}]]], "write": [[{"k": "own", "marks": [["ring", 182.6, 114, 46, 36, "r"]]}, {"k": "eq", "rows": ["My number is 13. 1 less is ?. 1 more is ?."]}], [{"k": "own", "marks": [["path", "M205.6 91Q177 31 148.4 91M148.4 91L152.37 74.47M148.4 91L164.46 85.41", "r"], ["t", 177.0, 41, "−1", "r", 26], ["ring", 182.6, 114, 46, 36, "r"]]}, {"k": "eq", "rows": ["My number is 13. 1 less is 12. 1 more is ?."]}], [{"k": "own", "marks": [["path", "M205.6 91Q177 31 148.4 91M148.4 91L152.37 74.47M148.4 91L164.46 85.41", "r"], ["t", 177.0, 41, "−1", "r", 26], ["path", "M205.6 91Q234.2 31 262.8 91M262.8 91L246.74 85.41M262.8 91L258.83 74.47", "r"], ["t", 234.2, 41, "+1", "r", 26], ["ring", 182.6, 114, 46, 36, "r"]]}, {"k": "eq", "rows": ["My number is 13. 1 less is 12. 1 more is ?."]}], [{"k": "own", "marks": [["path", "M205.6 91Q177 31 148.4 91M148.4 91L152.37 74.47M148.4 91L164.46 85.41", "r"], ["t", 177.0, 41, "−1", "r", 26], ["path", "M205.6 91Q234.2 31 262.8 91M262.8 91L246.74 85.41M262.8 91L258.83 74.47", "r"], ["t", 234.2, 41, "+1", "r", 26], ["path", "M491.6 91Q463 31 434.4 91M434.4 91L438.37 74.47M434.4 91L450.46 85.41", "b"], ["t", 463.0, 41, "−1", "b", 26], ["path", "M491.6 91Q520.2 31 548.8 91M548.8 91L532.74 85.41M548.8 91L544.83 74.47", "b"], ["t", 520.2, 41, "+1", "b", 26], ["ring", 182.6, 114, 46, 36, "r"], ["ring", 468.6, 114, 46, 36, "b"]]}, {"k": "eq", "rows": ["My number is 13. 1 less is 12. 1 more is 14.", "My number is 18. 1 less is 17. 1 more is 19."]}]]}
  }
 }

@@ -55,13 +55,13 @@ html.aplus[data-look=dark][data-slides=match] #stage :is(img,video,.coin,.note,s
 html.aplus[data-look] .spage{filter:none!important}
 
 /* ---------- the Guide (all boxes) and the Support tab */
-html.ly44[data-look=dark] #guide :is(.g3moretools,.g3matw),html.ly44[data-look=dark] #guide :is(.g3teach,.g3lesson),html.ly44[data-look=dark] #guide .gbest-top{background:var(--lk-box)!important;border-color:var(--lk-edge)!important;color:var(--lk-text)}
-html.ly44[data-look=lavender] #guide :is(.g3moretools,.g3matw),html.ly44[data-look=lavender] #guide :is(.g3teach,.g3lesson),html.ly44[data-look=lavender] #guide .gbest-top{background:#fff!important;border-color:var(--lk-edge)!important;color:var(--lk-text)}
+html.ly44[data-look=dark] #guide .g3moretools,html.ly44[data-look=dark] #guide :is(.g3teach,.g3lesson),html.ly44[data-look=dark] #guide .gbest-top{background:var(--lk-box)!important;border-color:var(--lk-edge)!important;color:var(--lk-text)}
+html.ly44[data-look=lavender] #guide .g3moretools,html.ly44[data-look=lavender] #guide :is(.g3teach,.g3lesson),html.ly44[data-look=lavender] #guide .gbest-top{background:#fff!important;border-color:var(--lk-edge)!important;color:var(--lk-text)}
 html.ly44[data-look=dark] #guide :is(.g3moretools .g3mth,.g3teach>.g3gh2,.g3lesson>.g3gh2,.g3besth),html.ly44[data-look=lavender] #guide :is(.g3moretools .g3mth,.g3teach>.g3gh2,.g3lesson>.g3gh2,.g3besth){background:var(--lk-bar)!important;border-color:var(--lk-bar)!important}
 html.ly44[data-look=dark] #guide .g3besth,html.ly44[data-look=dark] #guide .gbest-top{border-color:var(--lk-edge)!important}
 html.ly44[data-look=dark] #guide .g3teach :is(.g3l,.g3idea,.g3stepsec){background:var(--lk-box)}
 html.ly44[data-look=lavender] #guide .g3teach :is(.g3l,.g3idea,.g3stepsec){background:#fff}
-html.ly44[data-look=dark] #guide .g3matw .g3mat,html.ly44[data-look=dark] #guide .g3matw .g3mat b{color:var(--lk-text)}
+html.ly44[data-look=dark] #apSupport .g3mat{background:var(--lk-box)}html.ly44[data-look=dark] #apSupport .g3mat,html.ly44[data-look=dark] #apSupport .g3mat b{color:var(--lk-text)}
 html.ly44[data-look=dark] #guide .g3moretools{color:var(--lk-text)}
 
 /* ---------- bottom bar */
@@ -602,7 +602,7 @@ html.aplus.ly44[data-look=light] #apTabbar #apTsz:hover,html.aplus.ly44[data-loo
 html.ly44[data-look=light] #guide .g3moretools .g3mth,html.ly44[data-look=light] #guide .g3teach>.g3gh2,html.ly44[data-look=light] #guide .g3lesson>.g3gh2{background:var(--wl-soft);color:var(--wl-ink)!important;border-bottom:2px solid var(--wl-ink)}
 html.ly44[data-look=light] #guide .g3besth{background:var(--wl-soft)!important}
 html.ly44[data-look=light] #guide .g3besth .g3secn{color:var(--wl-ink)!important}
-html.ly44[data-look=light] #guide :is(.g3moretools,.g3matw,.g3teach,.g3lesson,.gbest-top){background:#fff!important}
+html.ly44[data-look=light] #guide :is(.g3moretools,.g3teach,.g3lesson,.gbest-top){background:#fff!important}
 
 /* bottom bar */
 html.ly44[data-look=light] #lyBot{background:#fff;border-top:2px solid var(--wl-line)}

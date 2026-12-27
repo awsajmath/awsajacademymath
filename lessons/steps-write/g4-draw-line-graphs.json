@@ -15,6 +15,7 @@
   "answer": "3 km = 3,000 m."
  },
  "warm-3": {
+  "asks": {"n": 6, "2": "Look at 4. Is it 4 or less, or 5 or more?"},
   "goal": "We find: 734 rounded to the nearest 10.",
   "steps": [
    "Circle the tens digit: 3.",
@@ -52,6 +53,7 @@
   "answer": "31 + 79 = 110."
  },
  "pre-1": {
+  "asks": {"n": 3, "1": "We are at 3 across. Which way do we go now?"},
   "goal": "We find: where to plot (3, 4).",
   "steps": [
    "Start at 0. Go 3 across on the x-axis.",
@@ -145,6 +147,7 @@
   "fill": ["55"]
  },
  "wedo-1": {
+  "asks": {"n": 5, "3": "Which scale fits 75 in only 8 jumps?"},
   "goal": "We decide: the best scale for 15, 35, 50 and 75.",
   "steps": [
    "The biggest number is 75.",
@@ -178,6 +181,7 @@
   }
  },
  "wedo-3": {
+  "asks": {"n": 4, "1": "Must a scale go up in 1s?"},
   "goal": "We decide: True or False for each sentence.",
   "steps": [
    "Time goes across, on the horizontal axis. False.",
@@ -209,6 +213,7 @@
   "fill": ["✗", "✗", "✓"]
  },
  "youdo-1": {
+  "asks": {"n": 4, "2": "Which way does time move on a graph?"},
   "goal": "We decide: which axis is for time.",
   "steps": [
    "A graph has 2 axes. One goes across and one goes up.",
@@ -330,6 +335,7 @@
   "fill": ["30", "30"]
  },
  "youdo-7": {
+  "asks": {"n": 4, "2": "How many jumps of 10 make 80?"},
   "goal": "We find: an answer that works.",
   "steps": [
    "The scale goes 0, 10, 20, 30 and more.",
@@ -374,6 +380,7 @@
   }
  },
  "ido-0": {
+  "asks": {"n": 5, "2": "Is 45 on a line or between 2 lines?"},
   "goal": "We find: the dots for the horse's mass, and we join them.",
   "steps": [
    "Weeks go across. Mass goes up.",
@@ -414,6 +421,7 @@
   }
  },
  "wedo-0": {
+  "asks": {"n": 5, "4": "What do we write on each axis?"},
   "goal": "We find: the dots for the graph and the title of each axis.",
   "steps": [
    "Day 1 is 8 km: go across to 1 and up to 8.",
@@ -454,6 +462,7 @@
   }
  },
  "wedo-2": {
+  "asks": {"n": 4, "2": "Where is 51: on the 50 line or after it?"},
   "goal": "We decide: is Dalal right to plot 51 on the 50 line?",
   "steps": [
    "Dalal's red dot is on the 50 line.",
@@ -495,6 +504,7 @@
   }
  },
  "youdo-0": {
+  "asks": {"n": 5, "1": "The scale goes up in 2s. Where is 7?"},
   "goal": "We find: the dots for the plant's height, and we join them.",
   "steps": [
    "Week 1 is 4 cm: go across to 1 and up to 4.",
@@ -535,6 +545,7 @@
   }
  },
  "youdo-3": {
+  "asks": {"n": 4, "2": "Each line is 2 degrees. Where do we put 27?"},
   "goal": "We find: the dots for the temperature, and we join them.",
   "steps": [
    "The scale starts at 20. Each line is 2 degrees.",
@@ -572,6 +583,7 @@
   }
  },
  "youdo-6": {
+  "asks": {"n": 4, "1": "The line must stay the same. Where is the next point?"},
   "goal": "We find: our own problem that works.",
   "steps": [
    "Plot hour 0 at 2 and hour 1 at 6. The line goes up.",
@@ -586,9 +598,10 @@
    "6, 6 and 3."
   ],
   "answer": "The points are 2, 6, 6 and 3. Example: 2, 6, 6, 3. Joined points, titles on both axes.",
-  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, {"k": "own", "marks": [["path", "M237 288L299 164L361 164L423 257", "r"], ["dot", 237.0, 288.0, "r"], ["dot", 299.0, 164.0, "r"], ["dot", 361.0, 164.0, "r"], ["dot", 423.0, 257.0, "r"], ["t", 575.0, 351.0, "Time (h)", "b", 24], ["t", 78, 179.5, "Distance", "b", 24], ["t", 78, 209.5, "(km)", "b", 24]]}]}
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own", "marks": [["dot", 175, 288, "r"], ["dot", 206, 164, "r"], ["t", 575, 351, "Time (h)", "b", 24], ["t", 78, 179.5, "Distance", "b", 24], ["t", 78, 209.5, "(km)", "b", 24], ["path", "M175 288L206 164", "r"]]}, {"k": "own", "marks": [["dot", 175, 288, "r"], ["dot", 206, 164, "r"], ["dot", 237, 164, "r"], ["t", 575, 351, "Time (h)", "b", 24], ["t", 78, 179.5, "Distance", "b", 24], ["t", 78, 209.5, "(km)", "b", 24], ["path", "M175 288L206 164H237", "r"]]}, {"k": "own", "marks": [["path", "M175 288L206 164L237 164L268 257", "r"], ["dot", 175, 288, "r"], ["dot", 206, 164, "r"], ["dot", 237, 164, "r"], ["dot", 268, 257, "r"], ["t", 575, 351, "Time (h)", "b", 24], ["t", 78, 179.5, "Distance", "b", 24], ["t", 78, 209.5, "(km)", "b", 24]]}, {"k": "own", "marks": [["path", "M175 288L206 164L237 164L268 257", "r"], ["dot", 175, 288, "r"], ["dot", 206, 164, "r"], ["dot", 237, 164, "r"], ["dot", 268, 257, "r"], ["t", 575, 351, "Time (h)", "b", 24], ["t", 78, 179.5, "Distance", "b", 24], ["t", 78, 209.5, "(km)", "b", 24]]}]}
  },
  "exit-0": {
+  "asks": {"n": 4, "2": "Which scale has a mark for every number?"},
   "goal": "We decide: the best scale for 4, 7, 9 and 12.",
   "steps": [
    "The numbers are 4, 7, 9 and 12. The biggest is 12.",
@@ -615,6 +628,7 @@
     ["So circle the scale that is easy to read.", [{"k": "cards", "items": ["4", "7", "9", "12"]}, {"k": "cards", "items": ["a) 1s", "b) 10s", "c) 100s"]}]]]}
  },
  "exit-1": {
+  "asks": {"n": 5, "1": "Hour 2 has 5 cars. Where does the point go?"},
   "goal": "We find: the points for the cars each hour, joined with a ruler.",
   "steps": [
    "Read the table: hour 1 has 3 cars. Go across to 1, then up to 3. Plot a point.",

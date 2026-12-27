@@ -264,11 +264,11 @@
   },
   {
    "n": 30,
-   "say": "Move every vertex the same way.",
-   "ask": "How far up can the top vertex go?",
+   "say": "Right adds to x. Up adds to y.",
+   "ask": "Where is A now? Count from there.",
    "look_for": {
-    "right": "4 right and 2 up: (5, 3), (7, 3), (5, 6). It can move 1 to 5 right and 1 or 2 up.",
-    "mistake": "Moves only 1 vertex."
+    "right": "4 right and 2 up: A is at (5, 3) · 2 right and 1 up: A is at (3, 2). It can move 1 to 5 right and 1 or 2 up.",
+    "mistake": "Moves only 1 vertex. All 3 must move the same way."
    }
   }
  ]

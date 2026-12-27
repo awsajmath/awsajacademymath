@@ -1,5 +1,6 @@
 {
  "warm-3": {
+  "asks": {"n": 4, "1": "Which column is the 6 in?"},
   "goal": "We find: the value of the 6 in 3.164.",
   "steps": [
    "Find the 6 in 3.164.",
@@ -30,6 +31,7 @@
   "answer": "8 × 7 = 56."
  },
  "ido-1": {
+  "asks": {"n": 3, "1": "C is on the x-axis. Do we go up at all?"},
   "goal": "We find: the coordinates of B and C.",
   "steps": [
    "B is on the y-axis. Do not go across: 0 across. Go up to 8.",
@@ -46,6 +48,7 @@
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  },
  "wedo-0": {
+  "asks": {"n": 5, "3": "C is on the y-axis. How far across is it?"},
   "goal": "We find: the coordinates of A, B and C.",
   "steps": [
    "Start at 0 each time. Go across the x-axis, then up.",
@@ -64,6 +67,7 @@
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  },
  "youdo-0": {
+  "asks": {"n": 4, "2": "How far across is B? How far up?"},
   "goal": "We find: the coordinates of A and B.",
   "steps": [
    "Start at 0 each time. Go across the x-axis, then up.",
@@ -81,6 +85,7 @@
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  },
  "youdo-1": {
+  "asks": {"n": 4, "1": "Q is (6, 2). Which way do we go first? How far?"},
   "goal": "We find: where to plot P, Q and R.",
   "steps": [
    "P (3, 8): start at 0. Go 3 across, then 8 up.",
@@ -97,6 +102,7 @@
   "answer": "P: across 3, up 8. Q: across 6, up 2. R: across 5, up 5."
  },
  "youdo-2": {
+  "asks": {"n": 3, "1": "E is on the x-axis. How far up is it?"},
   "goal": "We find: the coordinates of D and E.",
   "steps": [
    "D is on the y-axis. Do not go across: 0 across. Go up to 7.",
@@ -131,6 +137,7 @@
   "answer": "1,245 × 3 = 3,735."
  },
  "ido-0": {
+  "asks": {"n": 3, "1": "We are right under A. How many squares up is it?"},
   "goal": "We find: the coordinates of point A.",
   "steps": [
    "Start at 0. Go across the x-axis until you are right under A: 2.",
@@ -146,6 +153,7 @@
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  },
  "pre-1": {
+  "asks": {"n": 3, "2": "The x-axis goes across. What is the name of the other axis?"},
   "goal": "We find: the axis that goes up.",
   "steps": [
    "The x-axis goes across.",
@@ -168,6 +176,7 @@
   }
  },
  "pre-2": {
+  "asks": {"n": 3, "2": "Which number is on the left in (5, 7)?"},
   "goal": "We find: the first number in (5, 7).",
   "steps": [
    "Read the pair from left to right.",
@@ -215,6 +224,7 @@
   }
  },
  "pre-0": {
+  "asks": {"n": 4, "3": "How many jumps are there from 0 to the dot?"},
   "goal": "We find: how far across from 0 the dot is.",
   "steps": [
    "Start at 0.",
@@ -246,6 +256,7 @@
   }
  },
  "wedo-1": {
+  "asks": {"n": 5, "1": "Look at A and B. Which number is the same?"},
   "boxes": ["8", "4"],
   "goal": "We find: a new point on the same line as A and B.",
   "steps": [
@@ -288,6 +299,7 @@
   }
  },
  "wedo-2": {
+  "asks": {"n": 5, "4": "We join A, B and C. What shape do we make?"},
   "goal": "We find: the name of the shape with corners A, B and C.",
   "steps": [
    "Label x across and y up. Write 0 at the origin. Number both lines 1 to 10.",
@@ -332,6 +344,7 @@
   }
  },
  "wedo-3": {
+  "asks": {"n": 4, "1": "The new corner is below (9, 5). Which number do we keep?"},
   "goal": "We find: the 4th corner of the rectangle.",
   "steps": [
    "The 3 corners are (3, 5), (9, 5) and (3, 1).",
@@ -370,6 +383,7 @@
   }
  },
  "youdo-3": {
+  "asks": {"n": 5, "4": "E is (0, 5). Which axis is it on?"},
   "goal": "We find: the places of A (8, 9) and E (0, 5) on a labeled grid.",
   "steps": [
    "Write x at the end of the line across. Write y at the top.",
@@ -412,6 +426,7 @@
   }
  },
  "youdo-7": {
+  "asks": {"n": 4, "3": "We have 3 corners of the square. Where is the last one?"},
   "goal": "We find: one that works.",
   "steps": [
    "Start at (4, 4). Choose sides of 3.",
@@ -426,9 +441,10 @@
    "(7, 4), (7, 7), (4, 7)"
   ],
   "answer": "(7, 4), (7, 7), (4, 7) · (2, 4), (2, 2), (4, 2). Check: all 4 sides are the same length.",
-  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["(?, 4), (?, ?), (4, ?)"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["(?, 4), (?, ?), (4, ?)"]}], {"k": "own"}, {"k": "own"}, [{"k": "own", "marks": [["path", "M297 230L396 230L396 131L297 131z", "r"], ["dot", 396.0, 230, "r"], ["dot", 396.0, 131, "r"], ["dot", 297.0, 131, "r"], ["path", "M297 230L231 230L231 296L297 296z", "b"], ["dot", 231.0, 230, "b"], ["dot", 231.0, 296, "b"], ["dot", 297.0, 296, "b"], ["dot", 297.0, 230, "k"]]}, {"k": "eq", "rows": ["(7, 4), (7, 7), (4, 7)", "(2, 4), (2, 2), (4, 2)"]}]]}
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["(?, 4), (?, ?), (4, ?)"]}]]], "write": [[{"k": "own", "marks": [["dot", 297.0, 230, "k"]]}, {"k": "eq", "rows": ["(?, 4), (?, ?), (4, ?)"]}], [{"k": "own", "marks": [["dot", 396.0, 230, "r"], ["dot", 297.0, 230, "k"], ["path", "M297 230H396", "r"], ["t", 444, 230, "(7, 4)", "k", 26]]}, {"k": "eq", "rows": ["(7, 4), (?, ?), (4, ?)"]}], [{"k": "own", "marks": [["dot", 396.0, 230, "r"], ["dot", 396.0, 131, "r"], ["dot", 297.0, 230, "k"], ["path", "M297 230H396V131", "r"], ["t", 444, 230, "(7, 4)", "k", 26], ["t", 444, 131, "(7, 7)", "k", 26]]}, {"k": "eq", "rows": ["(7, 4), (7, 7), (4, ?)"]}], [{"k": "own", "marks": [["path", "M297 230L396 230L396 131L297 131z", "r"], ["dot", 396.0, 230, "r"], ["dot", 396.0, 131, "r"], ["dot", 297.0, 131, "r"], ["path", "M297 230L231 230L231 296L297 296z", "b"], ["dot", 231.0, 230, "b"], ["dot", 231.0, 296, "b"], ["dot", 297.0, 296, "b"], ["dot", 297.0, 230, "k"]]}, {"k": "eq", "rows": ["(7, 4), (7, 7), (4, 7)", "(2, 4), (2, 2), (4, 2)"]}]]}
  },
  "youdo-4": {
+  "asks": {"n": 4, "1": "Start at 0. How far across is T?"},
   "goal": "We decide: is point T at (5, 2)?",
   "steps": [
    "(5, 2) means 5 across, then 2 up.",
@@ -461,6 +477,7 @@
   "fill": ["=T (2, 5)"]
  },
  "youdo-5": {
+  "asks": {"n": 4, "2": "The new corner is level with (7, 3). Which number do we keep?"},
   "goal": "We find: the 4th corner of the rectangle.",
   "steps": [
    "Plot (3, 6), (7, 3) and (7, 6). Go across first, then up.",
@@ -500,6 +517,7 @@
   }
  },
  "youdo-6": {
+  "asks": {"n": 5, "1": "Look at J and K. Which number is the same?"},
   "boxes": ["4", "9"],
   "goal": "We find: a new point on the same line as J and K.",
   "steps": [
@@ -542,6 +560,7 @@
   }
  },
  "youdo-8": {
+  "asks": {"n": 4, "1": "Go 1 across. How far up makes 5 in all?"},
   "goal": "We find: all the answers that work.",
   "steps": [
    "Start with 0 across: 5 up. This is (0, 5).",
@@ -557,8 +576,8 @@
    "4), (2, 3), (3,"
   ],
   "answer": "There are 6 points: (0, 5), (1, 4), (2, 3), (3, 2), (4, 1), (5, 0). (0, 5), (1, 4), (2, 3), (3, 2), (4, 1), (5, 0).",
-  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["The points are ?."]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["The points are ?."]}], [{"k": "own"}, {"k": "eq", "rows": ["The points are ?."]}], [{"k": "own"}, {"k": "eq", "rows": ["The points are ?."]}], [{"k": "own", "marks": [["dot", 165.0, 197, "r"], ["t", 205.0, 179, "(0, 5)", "r", 22], ["dot", 198.0, 230, "r"], ["t", 238.0, 212, "(1, 4)", "r", 22], ["dot", 231.0, 263, "r"], ["t", 271.0, 245, "(2, 3)", "r", 22], ["dot", 264.0, 296, "r"], ["t", 304.0, 278, "(3, 2)", "r", 22], ["dot", 297.0, 329, "r"], ["t", 337.0, 311, "(4, 1)", "r", 22], ["dot", 330.0, 362, "r"], ["t", 370.0, 344, "(5, 0)", "r", 22]]}, {"k": "eq", "rows": ["The points are ?."]}]]}
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["The points are ?."]}]]], "write": [[{"k": "own", "marks": [["dot", 165.0, 197, "r"], ["t", 205.0, 179, "(0, 5)", "r", 22]]}, {"k": "eq", "rows": ["The points are ?."]}], [{"k": "own", "marks": [["dot", 165.0, 197, "r"], ["t", 205.0, 179, "(0, 5)", "r", 22], ["dot", 198.0, 230, "r"], ["t", 238.0, 212, "(1, 4)", "r", 22], ["dot", 231.0, 263, "r"], ["t", 271.0, 245, "(2, 3)", "r", 22]]}, {"k": "eq", "rows": ["The points are ?."]}], [{"k": "own", "marks": [["dot", 165.0, 197, "r"], ["t", 205.0, 179, "(0, 5)", "r", 22], ["dot", 198.0, 230, "r"], ["t", 238.0, 212, "(1, 4)", "r", 22], ["dot", 231.0, 263, "r"], ["t", 271.0, 245, "(2, 3)", "r", 22], ["dot", 264.0, 296, "r"], ["t", 304.0, 278, "(3, 2)", "r", 22], ["dot", 297.0, 329, "r"], ["t", 337.0, 311, "(4, 1)", "r", 22], ["dot", 330.0, 362, "r"], ["t", 370.0, 344, "(5, 0)", "r", 22]]}, {"k": "eq", "rows": ["The points are ?."]}], [{"k": "own", "marks": [["dot", 165.0, 197, "r"], ["t", 205.0, 179, "(0, 5)", "r", 22], ["dot", 198.0, 230, "r"], ["t", 238.0, 212, "(1, 4)", "r", 22], ["dot", 231.0, 263, "r"], ["t", 271.0, 245, "(2, 3)", "r", 22], ["dot", 264.0, 296, "r"], ["t", 304.0, 278, "(3, 2)", "r", 22], ["dot", 297.0, 329, "r"], ["t", 337.0, 311, "(4, 1)", "r", 22], ["dot", 330.0, 362, "r"], ["t", 370.0, 344, "(5, 0)", "r", 22]]}, {"k": "eq", "rows": ["The points are (0, 5), (1, 4), (2, 3),", "(3, 2), (4, 1), (5, 0)."]}]]}
  },
- "exit-0": {"goal": "We find: the coordinates of a point 3 across and 5 up.", "steps": ["Start at 0. Go 3 across. The first number is 3.", "Then go 5 up. The second number is 5.", "So the coordinates are (3, 5)."], "why": "The first number tells across. The second number tells up.", "say": ["Go across first: 3.", "Then go up: 5.", "The point is (3, 5)."], "answer": "(3, 5)", "pic": {"fp": "pq2hz0", "first": true, "see": [["Start at 0. Go 3 across.", {"k": "grid", "x": [0, 8], "y": [0, 8], "arrows": [[0, 0, 3, 0]]}], ["Now go 5 up. Mark the point.", {"k": "grid", "x": [0, 8], "y": [0, 8], "pts": [[3, 5, "?", "b"]], "arrows": [[0, 0, 3, 0], [3, 0, 3, 5]]}]], "write": [{"k": "grid", "x": [0, 8], "y": [0, 8], "arrows": [[0, 0, 3, 0]]}, {"k": "grid", "x": [0, 8], "y": [0, 8], "pts": [[3, 5, "?", "b"]], "arrows": [[0, 0, 3, 0], [3, 0, 3, 5]]}, {"k": "grid", "x": [0, 8], "y": [0, 8], "pts": [[3, 5, "(3, 5)", "b"]], "arrows": [[0, 0, 3, 0], [3, 0, 3, 5]]}]}},
- "exit-1": {"goal": "We find: the coordinates of a point on the y-axis, 6 up.", "steps": ["The point is on the y-axis. Do not go across: 0 across.", "Go 6 up. The second number is 6.", "So the coordinates are (0, 6)."], "why": "A point on the y-axis is 0 across.", "say": ["On the y-axis: 0 across.", "Go up: 6.", "The point is (0, 6)."], "answer": "(0, 6)", "pic": {"fp": "3cx7qu", "first": true, "see": [["Start at 0. The y-axis goes up from 0.", {"k": "grid", "x": [0, 8], "y": [0, 8]}], ["Go 6 up on the y-axis. Mark the point. How far across is it?", {"k": "grid", "x": [0, 8], "y": [0, 8], "pts": [[0, 6, "?", "b"]], "arrows": [[0, 0, 0, 6]]}]], "write": [{"k": "grid", "x": [0, 8], "y": [0, 8]}, {"k": "grid", "x": [0, 8], "y": [0, 8], "pts": [[0, 6, "?", "b"]], "arrows": [[0, 0, 0, 6]]}, {"k": "grid", "x": [0, 8], "y": [0, 8], "pts": [[0, 6, "(0, 6)", "b"]], "arrows": [[0, 0, 0, 6]]}]}}
+ "exit-0": {"asks": {"n": 3, "1": "We go 5 up. Is 5 the first or the second number?"}, "goal": "We find: the coordinates of a point 3 across and 5 up.", "steps": ["Start at 0. Go 3 across. The first number is 3.", "Then go 5 up. The second number is 5.", "So the coordinates are (3, 5)."], "why": "The first number tells across. The second number tells up.", "say": ["Go across first: 3.", "Then go up: 5.", "The point is (3, 5)."], "answer": "(3, 5)", "pic": {"fp": "pq2hz0", "first": true, "see": [["Start at 0. Go 3 across.", {"k": "grid", "x": [0, 8], "y": [0, 8], "arrows": [[0, 0, 3, 0]]}], ["Now go 5 up. Mark the point.", {"k": "grid", "x": [0, 8], "y": [0, 8], "pts": [[3, 5, "?", "b"]], "arrows": [[0, 0, 3, 0], [3, 0, 3, 5]]}]], "write": [{"k": "grid", "x": [0, 8], "y": [0, 8], "arrows": [[0, 0, 3, 0]]}, {"k": "grid", "x": [0, 8], "y": [0, 8], "pts": [[3, 5, "?", "b"]], "arrows": [[0, 0, 3, 0], [3, 0, 3, 5]]}, {"k": "grid", "x": [0, 8], "y": [0, 8], "pts": [[3, 5, "(3, 5)", "b"]], "arrows": [[0, 0, 3, 0], [3, 0, 3, 5]]}]}},
+ "exit-1": {"asks": {"n": 3, "1": "We go 6 up. Is 6 the first or the second number?"}, "goal": "We find: the coordinates of a point on the y-axis, 6 up.", "steps": ["The point is on the y-axis. Do not go across: 0 across.", "Go 6 up. The second number is 6.", "So the coordinates are (0, 6)."], "why": "A point on the y-axis is 0 across.", "say": ["On the y-axis: 0 across.", "Go up: 6.", "The point is (0, 6)."], "answer": "(0, 6)", "pic": {"fp": "3cx7qu", "first": true, "see": [["Start at 0. The y-axis goes up from 0.", {"k": "grid", "x": [0, 8], "y": [0, 8]}], ["Go 6 up on the y-axis. Mark the point. How far across is it?", {"k": "grid", "x": [0, 8], "y": [0, 8], "pts": [[0, 6, "?", "b"]], "arrows": [[0, 0, 0, 6]]}]], "write": [{"k": "grid", "x": [0, 8], "y": [0, 8]}, {"k": "grid", "x": [0, 8], "y": [0, 8], "pts": [[0, 6, "?", "b"]], "arrows": [[0, 0, 0, 6]]}, {"k": "grid", "x": [0, 8], "y": [0, 8], "pts": [[0, 6, "(0, 6)", "b"]], "arrows": [[0, 0, 0, 6]]}]}}
 }

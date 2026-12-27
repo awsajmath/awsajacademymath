@@ -1,5 +1,6 @@
 {
  "warm-0": {
+  "asks": {"n": 4, "2": "What is the last number we say?"},
   "goal": "We find: how many dots?",
   "steps": [
    "Touch each dot.",
@@ -15,6 +16,7 @@
   "answer": "There are 9 dots."
  },
  "warm-1": {
+  "asks": {"n": 4, "3": "Count on from 13. What comes next?"},
   "goal": "We find: 12, 13, ?, ?",
   "steps": [
    "Start at 12. Then say 13.",
@@ -45,6 +47,7 @@
   }
  },
  "warm-2": {
+  "asks": {"n": 4, "2": "How many more from 5 to 7?"},
   "goal": "We find: the whole is 7, one part is 5. What is the other part?",
   "steps": [
    "The whole is 7.",
@@ -61,6 +64,7 @@
   "answer": "The other part is 2."
  },
  "warm-3": {
+  "asks": {"n": 4, "2": "Which shape has 3 sides?"},
   "goal": "We find: the triangle.",
   "steps": [
    "Look at the 3 shapes.",
@@ -92,6 +96,7 @@
   "answer": "4 + 5 = 9."
  },
  "pre-1": {
+  "asks": {"n": 4, "2": "How many did we count on?"},
   "goal": "We find: 5 + ? = 9",
   "steps": [
    "The whole is 9. One part is 5.",
@@ -108,6 +113,7 @@
   "answer": "The missing part is 4."
  },
  "pre-2": {
+  "asks": {"n": 3, "1": "Count on 5 from 10. What numbers?"},
   "goal": "We find: 1 full ten frame and 5 more. How many?",
   "steps": [
    "A full ten frame is 10.",
@@ -202,6 +208,7 @@
   "answer": "12 + 7 = 19 and 17 + 2 = 19."
  },
  "wedo-3": {
+  "asks": {"n": 5, "1": "Does 15 + 2 make 16?"},
   "goal": "We find: all the additions that make 16.",
   "steps": [
    "14 + 2: the ones make 6. 16. Yes.",
@@ -430,6 +437,7 @@
   "mid": {"2": ["17"], "3": ["17"]}
  },
  "youdo-9": {
+  "asks": {"n": 5, "2": "Does 11 + 8 make 18?"},
   "goal": "We find: all the additions that make 18.",
   "steps": [
    "11 + 7 has 1 ten and 8 ones. It is 18. Yes.",

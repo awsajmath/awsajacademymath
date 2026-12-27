@@ -2,6 +2,7 @@
 // decimal column Steps (lessons/player/probsteps.js decAtoms). No server: the repo is served through page routes.
 //   node lessons/_kit/money_column_scan.js [--write] [--json out.json] [--only slug,slug]
 // --write writes the counts to handoff/money-column/LIST.md.
+require('./handoff/team/tests/teacher_view.js');
 const PW = ['/opt/node22/lib/node_modules/playwright', '/opt/node-tools/node_modules/playwright', 'playwright'].find(p => { try { require.resolve(p); return true; } catch (e) { return false; } });
 const { chromium } = require(PW);
 const fs = require('fs'), path = require('path');

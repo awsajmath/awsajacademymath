@@ -1,5 +1,6 @@
 {
  "warm-3": {
+  "asks": {"n": 3, "1": "Which is less: 8 tens or 9 tens?"},
   "goal": "We find: the greater number, 389 or 398.",
   "steps": [
    "The hundreds are the same. Compare the tens: 8 and 9.",
@@ -31,6 +32,7 @@
   "answer": "10 × 6 = 60."
  },
  "warm-2": {
+  "asks": {"n": 4, "1": "Which hour has the short hand gone past?"},
   "goal": "We find: what time the clock shows.",
   "steps": [
    "Count in 5s from 12 to the long hand: 5, 10, 15, 20.",
@@ -47,6 +49,7 @@
   "answer": "The time is 9:20."
  },
  "exit-0": {
+  "asks": {"n": 3, "2": "7 equal intervals make 1 whole. What fraction is each one?"},
   "goal": "We find: the fraction for each interval.",
   "steps": [
    "Draw a line from 0 to 1 with 7 equal intervals.",
@@ -113,6 +116,7 @@
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  },
  "ido-2": {
+  "asks": {"n": 3, "2": "Count each jump in fourths. Which fraction is at the arrow?"},
   "goal": "We find: the fraction at the arrow.",
   "steps": [
    "0 to 1 has 4 equal intervals. Each interval is 1 fourth.",
@@ -162,6 +166,7 @@
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  },
  "youdo-2": {
+  "asks": {"n": 3, "2": "Count each jump in fifths. Which fraction is at the arrow?"},
   "goal": "We find: the fraction at the arrow.",
   "steps": [
    "0 to 1 has 5 equal intervals. Each interval is 1 fifth.",
@@ -178,6 +183,7 @@
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  },
  "exit-1": {
+  "asks": {"n": 4, "1": "Are the marks at 0 and 1 inside or at the ends?"},
   "goal": "We find: how many marks go between 0 and 1.",
   "steps": [
    "Draw a line from 0 to 1 with 5 equal intervals.",
@@ -225,6 +231,7 @@
   "keep": [{"k": "gk", "p": [["t", "2 intervals, 1 mark"], ["nl", 0, 2, 1, {"l": [0], "n": {"2": "1", "1": "mark 1"}}]]}, {"k": "gk", "p": [["t", "8 intervals, 7 marks"], ["nl", 0, 8, 1, {"l": [0], "n": {"8": "1"}}], ["eq", "8 − 1 = {r:7}"]]}, {"k": "gk", "p": [["t", "10 intervals, 9 marks"], ["nl", 0, 10, 1, {"l": [0], "n": {"10": "1"}}], ["eq", "10 − 1 = {r:9}"]]}, {"k": "tab", "head": ["intervals", "marks between"], "rows": [["8", "7"], ["10", "9"]]}]
  },
  "pre-0": {
+  "asks": {"n": 3, "2": "Count the spaces. How many are there?"},
   "goal": "We find: how many equal parts are in the bar.",
   "steps": [
    "The lines cut the bar into spaces.",
@@ -275,6 +282,7 @@
   }
  },
  "pre-2": {
+  "asks": {"n": 3, "1": "Which part is the biggest? Which part is small?"},
   "goal": "We decide: are the parts equal?",
   "steps": [
    "Equal parts are all the same size.",
@@ -297,6 +305,7 @@
   }
  },
  "wedo-1": {
+  "asks": {"n": 4, "1": "Which 2 numbers have marks already?"},
   "goal": "We find: how many marks make 4 equal intervals.",
   "steps": [
    "An interval is the space between 2 marks.",
@@ -332,6 +341,7 @@
   }
  },
  "wedo-2": {
+  "asks": {"n": 4, "2": "Look at the first and second intervals. Are they equal?"},
   "goal": "We decide: is each interval 1/5?",
   "steps": [
    "Count the intervals: 5.",
@@ -363,6 +373,7 @@
   }
  },
  "wedo-3": {
+  "asks": {"n": 4, "1": "How many jumps of 1⁄5 make 2⁄5?"},
   "goal": "We find: the letter at 2/5.",
   "steps": [
    "The line has 5 equal intervals. Each one is 1/5.",
@@ -399,6 +410,7 @@
   }
  },
  "youdo-3": {
+  "asks": {"n": 4, "2": "How many intervals are there now? What fraction is each one?"},
   "goal": "We find: how many marks make 3 equal intervals.",
   "steps": [
    "0 and 1 have marks already. They are the ends.",
@@ -434,6 +446,7 @@
   }
  },
  "youdo-6": {
+  "asks": {"n": 4, "2": "How many intervals is A from 0?"},
   "goal": "We find: an answer that works.",
   "steps": [
    "Split the first line into 4 equal intervals.",
@@ -448,9 +461,10 @@
    "A = 3/4"
   ],
   "answer": "A = 3/4 · A = 4/5. Also 1 half, 2 thirds, 5 sixths or 7 eighths.",
-  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["A = ?/4"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["A = ?/4"]}], [{"k": "own"}, {"k": "eq", "rows": ["A = ?/4"]}], {"k": "own"}, [{"k": "own", "marks": [["line", 180.0, 47, 180.0, 73, "r"], ["line", 320.0, 47, 320.0, 73, "r"], ["line", 460.0, 47, 460.0, 73, "r"], ["t", 460.0, 28, "A", "b", 30], ["t", 460.0, 98, "3/4", "b", 26], ["line", 152.0, 167, 152.0, 193, "r"], ["line", 264.0, 167, 264.0, 193, "r"], ["line", 376.0, 167, 376.0, 193, "r"], ["line", 488.0, 167, 488.0, 193, "r"], ["t", 488.0, 148, "A", "b", 30], ["t", 488.0, 218, "4/5", "b", 26]]}, {"k": "eq", "rows": ["A = 3/4", "A = 4/5"]}]]}
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["A = ?/4"]}]]], "write": [[{"k": "own", "marks": [["line", 180.0, 47, 180.0, 73, "r"], ["line", 320.0, 47, 320.0, 73, "r"], ["line", 460.0, 47, 460.0, 73, "r"]]}, {"k": "eq", "rows": ["A = ?/4"]}], [{"k": "own", "marks": [["line", 180.0, 47, 180.0, 73, "r"], ["line", 320.0, 47, 320.0, 73, "r"], ["line", 460.0, 47, 460.0, 73, "r"], ["t", 110, 28, "1/4", "k", 30], ["t", 250, 28, "1/4", "k", 30], ["t", 390, 28, "1/4", "k", 30], ["t", 530, 28, "1/4", "k", 30]]}, {"k": "eq", "rows": ["A = ?/4"]}], [{"k": "own", "marks": [["line", 180.0, 47, 180.0, 73, "r"], ["line", 320.0, 47, 320.0, 73, "r"], ["line", 460.0, 47, 460.0, 73, "r"], ["t", 460.0, 28, "A", "b", 30], ["t", 110, 28, "1", "k", 30], ["t", 250, 28, "2", "k", 30], ["t", 390, 28, "3", "k", 30]]}, {"k": "eq", "rows": ["A = ?/4"]}], [{"k": "own", "marks": [["line", 180.0, 47, 180.0, 73, "r"], ["line", 320.0, 47, 320.0, 73, "r"], ["line", 460.0, 47, 460.0, 73, "r"], ["t", 460.0, 28, "A", "b", 30], ["t", 460.0, 98, "3/4", "b", 26], ["line", 152.0, 167, 152.0, 193, "r"], ["line", 264.0, 167, 264.0, 193, "r"], ["line", 376.0, 167, 376.0, 193, "r"], ["line", 488.0, 167, 488.0, 193, "r"], ["t", 488.0, 148, "A", "b", 30], ["t", 488.0, 218, "4/5", "b", 26]]}, {"k": "eq", "rows": ["A = 3/4", "A = 4/5"]}]]}
  },
  "youdo-5": {
+  "asks": {"n": 4, "1": "There are 6 marks. How many equal intervals are there?"},
   "goal": "We decide: is the dot at 1/6?",
   "steps": [
    "Eman counted the marks. There are 6 marks.",
@@ -482,6 +496,7 @@
   }
  },
  "youdo-7": {
+  "asks": {"n": 4, "2": "How far is 6 eighths from 1? Is it too close?"},
   "goal": "We find: all the answers that work.",
   "steps": [
    "Each interval is 1 eighth.",
@@ -496,9 +511,11 @@
    "4 or 5 eighths."
   ],
   "answer": "3, 4 and 5 eighths.",
-  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["P = ?/8"]}]], "write": [{"k": "eq", "rows": ["P = ?/8"]}, {"k": "eq", "rows": ["P = ?/8"]}, {"k": "eq", "rows": ["P = ?/8"]}, {"k": "eq", "rows": ["P = ?/8"]}]}
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["P = ?/8"]}]], "write": [{"k": "eq", "rows": ["P = ?/8"]}, {"k": "eq", "rows": ["P = ?/8"]}, {"k": "eq", "rows": ["P = ?/8"]}, {"k": "eq", "rows": ["P = ?/8"]}]},
+  "ask": "A line from 0 to 1 has 8 equal intervals. P is more than 2 intervals from 0 and from 1. Find all the fractions. // P = [3] eighths , [4] eighths or [5] eighths"
  },
  "youdo-8": {
+  "asks": {"n": 4, "1": "How many jumps of 1⁄8 make 3⁄8?"},
   "goal": "We find: the letter at 3/8.",
   "steps": [
    "The line has 8 equal intervals. Each one is 1/8.",

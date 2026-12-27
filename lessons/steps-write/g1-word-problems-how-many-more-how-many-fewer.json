@@ -14,6 +14,7 @@
   "answer": "7 + 7 = 14."
  },
  "warm-1": {
+  "asks": {"n": 3, "1": "Which is more: 6 tens or 4 tens?"},
   "goal": "We decide: <, > or = for 64 and 46.",
   "steps": [
    "64 has 6 tens. 46 has 4 tens.",
@@ -1971,6 +1972,7 @@
   "answer": "14 − 5 = 9. Khalid has 9 dates."
  },
  "youdo-3": {
+  "asks": {"n": 4, "2": "We picked Omar's number. How do we find Sara's number?"},
   "goal": "We find: how many Sara and Omar could have.",
   "steps": [
    "Sara has 3 more than Omar.",
@@ -2795,6 +2797,7 @@
   ]
  },
  "youdo-6": {
+  "asks": {"n": 4, "2": "Do we add or take away to find Zain's number?"},
   "goal": "We decide: is Huda right?",
   "steps": [
    "Lina has more. Lina's bar is longer.",
@@ -3047,6 +3050,7 @@
   ]
  },
  "youdo-7": {
+  "asks": {"n": 4, "2": "We picked Hamad's number. How do we find Noor's number?"},
   "goal": "We find: how many Noor and Hamad could have.",
   "steps": [
    "Noor has 5 more than Hamad.",

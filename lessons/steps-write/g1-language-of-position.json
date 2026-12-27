@@ -31,6 +31,7 @@
   "answer": "8 + 7 = 15."
  },
  "warm-3": {
+  "asks": {"n": 4, "1": "Count the equal parts in B. Are they fourths?"},
   "goal": "We find: the shape with 1 fourth (quarter) shaded.",
   "steps": [
    "Count the equal parts in A: 4. 1 is shaded.",
@@ -47,6 +48,7 @@
   "answer": "A has 1 fourth (quarter) shaded."
  },
  "exit-1": {
+  "asks": {"n": 5, "3": "The book is on one side. What is on the other side?"},
   "boxes": ["book", "can"],
   "goal": "We find: the 2 things on each side of the ball.",
   "steps": [
@@ -67,6 +69,7 @@
   "seePics": [{"k": "own", "marks": [["ring", 108, 4, 96, 122.0]], "crop": [-6.0, -40, 324.0, 174.0]}, {"k": "own", "marks": [["arrow", 122, -16, 52, -16], ["arrow", 190, -16, 260, -16]], "crop": [-6.0, -40, 324.0, 174.0]}, {"k": "own", "marks": [["arrow", 122, -16, 52, -16], ["arrow", 190, -16, 260, -16], ["t", 156.0, 146.5, "? and ?", "r", 30]], "crop": [-6.0, -40, 324.0, 198.9]}]
  },
  "ido-0": {
+  "asks": {"n": 4, "1": "How can your hands help you find left?"},
   "goal": "We find: the shape just to the left of the square.",
   "steps": [
    "Put your finger on the square.",
@@ -83,6 +86,7 @@
   "answer": "B, the triangle."
  },
  "ido-1": {
+  "asks": {"n": 4, "2": "Is the triangle higher up or lower down than the square?"},
   "goal": "We decide: is the triangle above or below the square.",
   "steps": [
    "Put your finger on the square.",
@@ -99,6 +103,7 @@
   "answer": "above"
  },
  "ido-2": {
+  "asks": {"n": 5, "1": "What does between mean?"},
   "goal": "We find: the 2 things on each side of the car.",
   "steps": [
    "Put your finger on the car.",
@@ -119,6 +124,7 @@
   "makePics": [{"k": "own", "marks": [], "crop": [0.0, 0.0, 330.0, 136.0]}, {"k": "own", "marks": [["arrow", 131, -16, 55, -16], ["arrow", 199, -16, 275, -16]], "crop": [-6.0, -40, 342.0, 180.0]}]
  },
  "pre-1": {
+  "asks": {"n": 4, "2": "Is the cat higher or lower than the table top?"},
   "goal": "We decide: is the cat on or under the table.",
   "steps": [
    "Find the table. Then look at the cat.",
@@ -135,6 +141,7 @@
   "answer": "under"
  },
  "wedo-0": {
+  "asks": {"n": 4, "1": "How can your hands help you find right?"},
   "goal": "We find: the animal to the right of the frog.",
   "steps": [
    "Put your finger on the frog.",
@@ -151,6 +158,7 @@
   "answer": "the cat"
  },
  "wedo-1": {
+  "asks": {"n": 4, "2": "Which is higher up: the book or the ball?"},
   "goal": "We decide: is the book above or below the ball.",
   "steps": [
    "Put your finger on the ball.",
@@ -167,6 +175,7 @@
   "answer": "above"
  },
  "wedo-3": {
+  "asks": {"n": 4, "2": "Which way do we move from the ball?"},
   "goal": "We find: where to draw the star above the ball.",
   "steps": [
    "Put your finger on the ball.",
@@ -183,6 +192,7 @@
   "answer": "A star in the box above the ball (top middle)."
  },
  "youdo-0": {
+  "asks": {"n": 4, "2": "What is on the left side of the ball?"},
   "goal": "We find: the thing to the left of the ball.",
   "steps": [
    "Put your finger on the ball.",
@@ -201,6 +211,7 @@
   "seePics": [{"k": "gk", "p": [["row", ["em", "🍎", "apple"], ["em", "⚽", "ball"], ["em", "🚗", "car"], {"gap": 40}]]}, [{"k": "gk", "p": [["row", ["em", "🍎", "apple"], ["em", "⚽", "ball"], ["em", "🚗", "car"], {"gap": 40}]]}, {"k": "gk", "p": [["t", "← left of the ball: ?", "b", 28]]}], [{"k": "gk", "p": [["row", ["em", "🍎", "apple"], ["em", "⚽", "ball"], ["em", "🚗", "car"], {"gap": 40}]]}, {"k": "gk", "p": [["opt", ["apple", "car"], {"per": 2}]]}]]
  },
  "youdo-2": {
+  "asks": {"n": 4, "2": "Which animal is in the middle?"},
   "goal": "We find: the animal between the cat and the frog.",
   "steps": [
    "Put one finger on the cat and one on the frog.",
@@ -219,6 +230,7 @@
   "seePics": [{"k": "own", "marks": [["ring", 1, 4, 96, 128.0], ["ring", 233, 4, 96, 128.0]], "crop": [-6.0, -40, 342.0, 180.0]}, {"k": "own", "marks": [["arrow", 165, -36, 165, 4], ["ring", 1, 4, 96, 128.0], ["ring", 233, 4, 96, 128.0]], "crop": [-6.0, -40, 342.0, 180.0]}, {"k": "own", "marks": [["arrow", 165, -36, 165, 4], ["t", 165.0, 153.2, "the ?", "r", 30]], "crop": [-6.0, -40, 342.0, 206.3]}]
  },
  "youdo-4": {
+  "asks": {"n": 4, "2": "Is the cat lower down, or at the back?"},
   "goal": "We decide: is the cat below or behind the table.",
   "steps": [
    "Put your finger on the table.",
@@ -235,6 +247,7 @@
   "answer": "below"
  },
  "youdo-5": {
+  "asks": {"n": 4, "2": "Which way do we move from the car?"},
   "goal": "We find: where to draw the circle to the right of the car.",
   "steps": [
    "Put your finger on the car.",
@@ -251,6 +264,7 @@
   "answer": "A circle in the box to the right of the car (middle row, right)."
  },
  "youdo-7": {
+  "asks": {"n": 4, "2": "What is on the right side of the ball?"},
   "goal": "We find: 3 ways that work.",
   "steps": [
    "Pick a thing that is not at the end: the ball.",
@@ -265,9 +279,10 @@
    "and the car."
   ],
   "answer": "The ball is between the cat and the car · The car is between the ball and the apple · The ball is between the cat and the apple. The car is between the cat and the apple too.",
-  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["The ball is between the ? and the ?."]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["The ball is between the ? and the ?."]}], [{"k": "own"}, {"k": "eq", "rows": ["The ball is between the cat and the ?."]}], {"k": "own"}, [{"k": "own", "marks": [["ring", 164, 3, 152, 170, "r"], ["ring", 324, 3, 152, 170, "b"]]}, {"k": "eq", "rows": ["The ball is between the cat and the car.", "The car is between the ball and the apple.", "The ball is between the cat and the apple."]}]]}
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["The ball is between the ? and the ?."]}]]], "write": [[{"k": "own", "marks": [["ring", 164, 3, 152, 170, "r"]]}, {"k": "eq", "rows": ["The ball is between the ? and the ?."]}], [{"k": "own", "marks": [["ring", 164, 3, 152, 170, "r"], ["ring", 35.5, 7.1, 92.3, 163.3]]}, {"k": "eq", "rows": ["The ball is between the cat and the ?."]}], [{"k": "own", "marks": [["ring", 164, 3, 152, 170, "r"], ["ring", 330.2, 7.1, 142, 163.3]]}, {"k": "eq", "rows": ["The ball is between the cat and the ?."]}], [{"k": "own", "marks": [["ring", 164, 3, 152, 170, "r"], ["ring", 324, 3, 152, 170, "b"]]}, {"k": "eq", "rows": ["The ball is between the cat and the car.", "The car is between the ball and the apple.", "The ball is between the cat and the apple."]}]]}
  },
  "youdo-1": {
+  "asks": {"n": 4, "2": "From the dog to the cat, do we go up or down?"},
   "goal": "We decide: is the cat above or below the dog?",
   "steps": [
    "The cat is on the top shelf.",
@@ -285,6 +300,7 @@
   "keep": [{"k": "gk", "p": [["em", "🐱", "top shelf", 84], ["em", "🐶", null, 84]]}, {"k": "gk", "p": [["em", "🐱", "top shelf", 84], ["em", "🐶", "the shelf under it", 84]]}, {"k": "gk", "p": [["row", ["col", ["em", "🐱", null, 84], ["em", "🐶", null, 84]], ["em", "⬆️", "go up", 90], {"gap": 60}]]}, {"k": "gk", "p": [["row", ["col", ["em", "🐱", null, 84], ["em", "🐶", null, 84]], ["t", "The cat is above the dog.", "b", 24], {"gap": 30}], ["opt", ["above", "below"], {}]]}]
  },
  "youdo-3": {
+  "asks": {"n": 4, "1": "From the square to the circle, do you point left or right?"},
   "goal": "We decide: is the circle to the left of the square?",
   "steps": [
    "Start at the square.",
@@ -303,6 +319,7 @@
   "seePics": [-1, -1, {"k": "gk", "p": [["row", ["sh", "square", {"z": 110, "c": "b"}], ["t", "→", "r", 70], ["sh", "circle", {"z": 110, "c": "y"}]], ["t", "start at the square, point to the circle"]]}, {"k": "gk", "p": [["row", ["sh", "square", {"z": 110, "c": "b"}], ["t", "→", "r", 70], ["sh", "circle", {"z": 110, "c": "y"}]], ["row", ["t", "Tamim: left"], ["t", "←", "b", 50]]]}, -1]
  },
  "youdo-6": {
+  "asks": {"n": 4, "3": "Green was at the bottom and in the middle. Where can it go now?"},
   "goal": "We find: 3 ways that work.",
   "steps": [
    "Red is below blue, so blue is higher.",
@@ -318,7 +335,7 @@
    "green, blue, red."
   ],
   "answer": "The last way is green on top: green, blue, red. Red can be just below blue, or lower down.",
-  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, {"k": "own", "marks": [["paint", "M102.0 4h72v72h-72z", "b"], ["paint", "M102.0 76h72v72h-72z", "r"], ["paint", "M102.0 148h72v72h-72z", "g"], ["paint", "M284.0 4h72v72h-72z", "b"], ["paint", "M284.0 76h72v72h-72z", "g"], ["paint", "M284.0 148h72v72h-72z", "r"], ["paint", "M466.0 4h72v72h-72z", "g"], ["paint", "M466.0 76h72v72h-72z", "b"], ["paint", "M466.0 148h72v72h-72z", "r"]]}]}
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own"}, {"k": "own", "marks": [["paint", "M102.0 4h72v72h-72z", "b"], ["paint", "M102.0 76h72v72h-72z", "r"], ["paint", "M102.0 148h72v72h-72z", "g"]]}, {"k": "own", "marks": [["paint", "M102.0 4h72v72h-72z", "b"], ["paint", "M102.0 76h72v72h-72z", "r"], ["paint", "M102.0 148h72v72h-72z", "g"], ["paint", "M284.0 4h72v72h-72z", "b"], ["paint", "M284.0 76h72v72h-72z", "g"], ["paint", "M284.0 148h72v72h-72z", "r"]]}, {"k": "own", "marks": [["paint", "M102.0 4h72v72h-72z", "b"], ["paint", "M102.0 76h72v72h-72z", "r"], ["paint", "M102.0 148h72v72h-72z", "g"], ["paint", "M284.0 4h72v72h-72z", "b"], ["paint", "M284.0 76h72v72h-72z", "g"], ["paint", "M284.0 148h72v72h-72z", "r"], ["paint", "M466.0 4h72v72h-72z", "g"], ["paint", "M466.0 76h72v72h-72z", "b"], ["paint", "M466.0 148h72v72h-72z", "r"]]}]}
  },
  "warm-2": {
   "goal": "We find: how many sides a hexagon has.",
@@ -346,6 +363,7 @@
   "fill": ["4", "5", "6"]
  },
  "pre-0": {
+  "asks": {"n": 4, "2": "Does C have 3 straight sides?"},
   "goal": "We find: which shape is the triangle.",
   "steps": [
    "A triangle has 3 straight sides.",
@@ -371,6 +389,7 @@
   }
  },
  "pre-2": {
+  "asks": {"n": 3, "1": "The ball is at one end. What is at the other end?"},
   "goal": "We find: which one is in the middle.",
   "steps": [
    "The ball is at one end.",
@@ -394,6 +413,7 @@
   }
  },
  "wedo-2": {
+  "asks": {"n": 3, "1": "From the ball to the pear, do you go left or right?"},
   "goal": "We decide: is the pear to the right of the ball?",
   "steps": [
    "Start at the ball. Go to the pear.",
@@ -424,6 +444,7 @@
   }
  },
  "exit-0": {
+  "asks": {"n": 3, "1": "Which fruit is on the left?"},
   "goal": "We decide: is the apple to the right of the banana?",
   "steps": [
    "Find the apple and the banana.",

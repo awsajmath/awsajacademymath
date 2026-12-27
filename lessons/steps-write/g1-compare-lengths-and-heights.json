@@ -32,6 +32,7 @@
   "answer": "9 − 4 = 5."
  },
  "pre-2": {
+  "asks": {"n": 3, "1": "Which one reaches higher?"},
   "goal": "We decide: which is taller?",
   "steps": [
    "They stand on the same floor.",
@@ -46,6 +47,7 @@
   "answer": "B is taller."
  },
  "ido-0": {
+  "asks": {"n": 4, "3": "Which is longer: 7 cm or 10 cm?"},
   "goal": "We find: <, > or = for 7 cm and 10 cm.",
   "steps": [
    "Measure A from 0: 7 cm.",
@@ -61,6 +63,7 @@
   "answer": "7 cm < 10 cm."
  },
  "ido-1": {
+  "asks": {"n": 4, "2": "Which number is greater: 41 or 19?"},
   "goal": "We decide: is the plant taller or shorter than the bottle?",
   "steps": [
    "They stand on the same floor.",
@@ -77,6 +80,7 @@
   "note": "The numbers are only in the picture; they are taken from the guide and key."
  },
  "ido-2": {
+  "asks": {"n": 4, "2": "How many centimeters is 3 m?"},
   "goal": "We find: <, > or = for 3 m and 3 cm.",
   "steps": [
    "The numbers are the same: 3 and 3.",
@@ -93,6 +97,7 @@
   "answer": "3 m > 3 cm."
  },
  "wedo-0": {
+  "asks": {"n": 4, "3": "Which is longer: 8 cm or 5 cm?"},
   "goal": "We find: <, > or = for 8 cm and 5 cm.",
   "steps": [
    "Measure A from 0: 8 cm.",
@@ -108,6 +113,7 @@
   "answer": "8 cm > 5 cm."
  },
  "wedo-1": {
+  "asks": {"n": 4, "2": "Which number is greater: 12 or 9?"},
   "goal": "We decide: is A longer or shorter than B?",
   "steps": [
    "They start at the same line.",
@@ -124,6 +130,7 @@
   "note": "The numbers are only in the picture; they are taken from the guide and key."
  },
  "wedo-2": {
+  "asks": {"n": 4, "2": "Which length is the least? Which is the greatest?"},
   "goal": "We find: the lengths in order, shortest first.",
   "steps": [
    "They start at the same line.",
@@ -140,6 +147,7 @@
   "note": "The lengths are only in the picture, and the guide's teaching point is cut off at a \"<\" sign. The order B, A, C is from the key."
  },
  "youdo-6": {
+  "asks": {"n": 3, "1": "Shorter than 12 cm: where do we stop?"},
   "goal": "We find: all the answers that work.",
   "steps": [
    "Longer than 8 cm: start at 9.",
@@ -154,9 +162,10 @@
    "10 or 11 cm."
   ],
   "answer": "9, 10 and 11. Do not count 8 and 12.",
-  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["Line B could be ? cm."]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["Line B could be ? cm."]}], [{"k": "own"}, {"k": "eq", "rows": ["Line B could be ? cm."]}], [{"k": "own", "marks": [["dot", 377.2, 70, "r"], ["dot", 415.3333333333333, 70, "r"], ["dot", 453.46666666666664, 70, "r"]]}, {"k": "eq", "rows": ["Line B could be ? cm."]}]]}
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["Line B could be ? cm."]}]]], "write": [[{"k": "own", "marks": [["dot", 377.2, 70, "r"]]}, {"k": "eq", "rows": ["Line B could be ? cm."]}], [{"k": "own", "marks": [["dot", 377.2, 70, "r"], ["dot", 415.3333333333333, 70, "r"], ["dot", 453.46666666666664, 70, "r"]]}, {"k": "eq", "rows": ["Line B could be ? cm."]}], [{"k": "own", "marks": [["dot", 377.2, 70, "r"], ["dot", 415.3333333333333, 70, "r"], ["dot", 453.46666666666664, 70, "r"]]}, {"k": "eq", "rows": ["Line B could be ? cm."]}]]}
  },
  "exit-0": {
+  "asks": {"n": 4, "3": "Which is longer: 11 cm or 7 cm?"},
   "goal": "We find: <, > or = for 11 cm and 7 cm.",
   "steps": [
    "Measure A from 0: 11 cm.",
@@ -173,6 +182,7 @@
   "note": "Empty Exit key; the answer is from the guide."
  },
  "youdo-1": {
+  "asks": {"n": 4, "3": "Which is shorter: 14 cm or 17 cm?"},
   "goal": "We find: <, > or = for 14 cm and 17 cm.",
   "steps": [
    "14 is less than 17.",
@@ -186,6 +196,7 @@
   "answer": "14 cm < 17 cm."
  },
  "youdo-2": {
+  "asks": {"n": 4, "3": "Which sign goes between 9 cm and 6 cm?"},
   "goal": "We find: <, > or = for 9 cm and 6 cm.",
   "steps": [
    "Measure A from 0: 9 cm.",
@@ -201,6 +212,7 @@
   "answer": "9 cm > 6 cm."
  },
  "youdo-4": {
+  "asks": {"n": 4, "3": "Which is longer: 52 m or 25 m?"},
   "goal": "We find: <, > or = for 52 m and 25 m.",
   "steps": [
    "Compare the tens: 5 and 2. 52 is greater than 25.",
@@ -214,6 +226,7 @@
   "answer": "52 m > 25 m."
  },
  "youdo-5": {
+  "asks": {"n": 5, "2": "Is 10 cm longer than 10 cm?"},
   "goal": "We decide: which lengths are longer than 10 cm?",
   "steps": [
    "8 cm: 8 is less than 10. No.",
@@ -230,6 +243,7 @@
   "answer": "12 cm and 21 cm are longer than 10 cm."
  },
  "exit-1": {
+  "asks": {"n": 4, "2": "Which is the least: 13 or 10 or 6?"},
   "goal": "We find: the lengths in order, shortest first.",
   "steps": [
    "They start at the same line.",
@@ -246,6 +260,7 @@
   "note": "The numbers are only in the picture; they are taken from the guide and key."
  },
  "wedo-3": {
+  "asks": {"n": 5, "1": "How many centimeters is 1 m?"},
   "goal": "We decide: is Eman right that the pencil is longer?",
   "steps": [
    "Eman compares 15 and 2, but the units are not the same.",
@@ -264,6 +279,7 @@
   "keep": [0, 1, {"k": "bar", "rows": [{"lab": "1 m", "parts": [[100, "100 cm", "g"]]}, {"lab": "pencil", "parts": [[15, "15", "r"]]}]}, {"k": "bar", "rows": [{"lab": "tree 2 m", "parts": [[100, "100 cm", "g"], [100, "100 cm", "g"]]}, {"lab": "1 m", "parts": [[100, "100 cm", "g"]]}, {"lab": "pencil", "parts": [[15, "15", "r"]]}]}, {"k": "gk", "p": [["bar", [["tree 2 m", [[200, "200 cm", "g"]]], ["pencil", [[15, "15", "r"]]]]], ["opt", [["True", "dim"], ["False", "now"]]]]}]
  },
  "youdo-0": {
+  "asks": {"n": 4, "2": "Which number is less: 6 or 11?"},
   "goal": "We decide: which word fits?",
   "steps": [
    "Both are in cm.",
@@ -281,6 +297,7 @@
   "keep": [0, 1, {"k": "gk", "p": [["bar", [["A", [[6, "6 cm", "o"]]], ["B", [[11, "11 cm", "g"]]]]], ["eq", "6 cm < 11 cm", 32]]}, 2]
  },
  "youdo-3": {
+  "asks": {"n": 4, "3": "Which sign shows the same amount?"},
   "goal": "We find: <, > or = for the two lengths.",
   "steps": [
    "Read both lengths: 60 cm and 60 cm.",
@@ -297,6 +314,7 @@
   "note": "The numbers are only in the picture; they are taken from the guide and key."
  },
  "youdo-7": {
+  "asks": {"n": 5, "1": "Which is longer: a meter or a centimeter?"},
   "boxes": ["longer", "longer"],
   "goal": "We find: the words that show why Jaber is wrong.",
   "steps": [
@@ -316,6 +334,7 @@
   "keep": [0, 1, {"k": "gk", "p": [["bar", [["1 m", [[100, "100 cm", "g"]]], ["10 cm", [[10, "", "r"]]]]]]}, {"k": "gk", "p": [["bar", [["8 m", [[8, "8 m", "g"]]], ["1 m", [[1, "1 m", "b"]]]]]]}, {"k": "gk", "p": [["bar", [["8 m", [[800, "8 m", "g"]]], ["10 cm", [[10, "", "r"]]]]], ["eq", "A meter is {b:longer} than a centimeter.", 26], ["eq", "8 m is {b:longer} than 10 cm.", 26]]}]
  },
  "warm-2": {
+  "asks": {"n": 3, "1": "Which is greater: 4 tens or 1 ten?"},
   "goal": "We find: < or > for 41 and 19.",
   "steps": [
    "Compare the tens: 4 and 1.",
@@ -348,6 +367,7 @@
   "keep": [[{"k": "rule", "hi": 8, "unit": "cm", "obj": [0, 6, "pencil"]}, {"k": "line", "lo": 0, "hi": 8, "step": 1, "lab": 1, "ring": [0]}], [{"k": "rule", "hi": 8, "unit": "cm", "obj": [0, 6, "pencil"]}, {"k": "line", "lo": 0, "hi": 8, "step": 1, "lab": 1, "jumps": [[0, 1, "1"], [1, 2, "2"], [2, 3, "3"], [3, 4, "4"], [4, 5, "5"], [5, 6, "?"]]}], [{"k": "rule", "hi": 8, "unit": "cm", "obj": [0, 6, "pencil"]}, {"k": "line", "lo": 0, "hi": 8, "step": 1, "lab": 1, "jumps": [[0, 1, "1"], [1, 2, "2"], [2, 3, "3"], [3, 4, "4"], [4, 5, "5"], [5, 6, "6"]]}]]
  },
  "pre-1": {
+  "asks": {"n": 3, "1": "Which comes later when we count: 6 or 9?"},
   "goal": "We decide: which is more, 9 or 6?",
   "steps": [
    "Count up: 6, 7, 8, 9.",
@@ -363,6 +383,7 @@
   "keep": [{"k": "gk", "p": [["trk", ["6", "7", "8", "9"], {"j": "+1"}]]}, {"k": "gk", "p": [["nl", 0, 10, 1, {"j": [], "m": {"6": "b", "9": "r"}, "l": 1}]]}, {"k": "gk", "p": [["col", ["cu", [[9, "r"]]], ["cu", [[6, "b"]]]], ["cmp", "9", "6"]]}]
  },
  "youdo-8": {
+  "asks": {"n": 4, "2": "Which length is the least? Which is the greatest?"},
   "goal": "We find: the lengths in order, shortest first.",
   "steps": [
    "They start at the same line.",
@@ -380,6 +401,7 @@
   "ask": "Order the lengths. Start with the shortest. [A] [C] [B]"
  },
  "youdo-9": {
+  "asks": {"n": 5, "2": "Is 14 cm more or less than 1 m?"},
   "goal": "We decide: is Khalid right that the pen is longer?",
   "steps": [
    "Khalid compares 14 and 3, but the units are not the same.",
@@ -399,6 +421,7 @@
   "ask": "Khalid says: “The car is 3 m. The pen is 14 cm. The pen is longer because 14 > 3.” // Circle True or False. {True|*False}"
  },
  "pre-0": {
+  "asks": {"n": 4, "2": "Where does the crayon stop?"},
   "goal": "We find: how long the crayon is.",
   "steps": [
    "Put one end of the crayon at 0.",
@@ -415,6 +438,7 @@
   "answer": "The crayon is 5 cm long."
  },
  "youdo-10": {
+  "asks": {"n": 4, "1": "What length is 2 cm shorter than 9 cm?"},
   "goal": "We find: one that works.",
   "steps": [
    "Draw line A: 9 cm.",
@@ -429,6 +453,6 @@
    "A 9 cm > B 7 cm"
   ],
   "answer": "A 9 cm > B 7 cm. Check with a ruler. A is 2 cm longer than B.",
-  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["A 9 cm > B ? cm"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["A 9 cm > B ? cm"]}], {"k": "own"}, {"k": "own"}, [{"k": "own", "marks": [["line", 140, 90, 500, 90, "r"], ["line", 140, 190, 420, 190, "b"], ["t", 116, 90, "A", "r", 30], ["t", 116, 190, "B", "b", 30], ["t", 320, 56, "9 cm", "r", 28], ["t", 280, 156, "7 cm", "b", 28]]}, {"k": "eq", "rows": ["A 9 cm > B 7 cm"]}]]}
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["A 9 cm > B ? cm"]}]]], "write": [[{"k": "own", "marks": [["line", 140, 90, 500, 90, "r"], ["t", 116, 90, "A", "r", 30], ["t", 320, 56, "9 cm", "r", 28]]}, {"k": "eq", "rows": ["A 9 cm > B ? cm"]}], [{"k": "own", "marks": [["line", 140, 90, 500, 90, "r"], ["t", 116, 90, "A", "r", 30], ["t", 320, 56, "9 cm", "r", 28], ["line", 419, 189.8, 498.9, 189.8, "o"]]}, {"k": "eq", "rows": ["A 9 cm > B ? cm"]}], [{"k": "own", "marks": [["line", 140, 90, 500, 90, "r"], ["line", 140, 190, 420, 190, "b"], ["t", 116, 90, "A", "r", 30], ["t", 116, 190, "B", "b", 30], ["t", 320, 56, "9 cm", "r", 28], ["t", 280, 156, "7 cm", "b", 28]]}, {"k": "eq", "rows": ["A 9 cm > B ? cm"]}], [{"k": "own", "marks": [["line", 140, 90, 500, 90, "r"], ["line", 140, 190, 420, 190, "b"], ["t", 116, 90, "A", "r", 30], ["t", 116, 190, "B", "b", 30], ["t", 320, 56, "9 cm", "r", 28], ["t", 280, 156, "7 cm", "b", 28]]}, {"k": "eq", "rows": ["A 9 cm > B 7 cm"]}]]}
  }
 }

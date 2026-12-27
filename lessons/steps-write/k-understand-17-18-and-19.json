@@ -33,6 +33,7 @@
   }
  },
  "warm-1": {
+  "asks": {"n": 5, "0": "What is a side of a shape?"},
   "goal": "We find: how many sides a triangle has.",
   "steps": [
    "Put a finger on one side. Mark the start.",
@@ -65,6 +66,7 @@
   "answer": "The next number is 6."
  },
  "warm-0": {
+  "asks": {"n": 4, "2": "What numbers come after 6?"},
   "goal": "We find: how many apples?",
   "steps": [
    "Touch each apple once.",
@@ -81,6 +83,7 @@
   "answer": "There are 8 apples."
  },
  "warm-2": {
+  "asks": {"n": 3, "1": "Which side of the scale is down?"},
   "goal": "We decide: which is heavier?",
   "steps": [
    "Look at the scale. Down is heavier. Up is lighter.",
@@ -110,6 +113,7 @@
   "answer": "10 and 6 more is 16."
  },
  "ido-0": {
+  "asks": {"n": 3, "2": "How many counters are in the next frame?"},
   "goal": "We find: 17 = 1 ten and ? ones.",
   "steps": [
    "Point to the full frame: 1 ten.",
@@ -126,6 +130,7 @@
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  },
  "ido-1": {
+  "asks": {"n": 4, "2": "Which do we write first: ten or ones?"},
   "goal": "We find: the number on the ten frames.",
   "steps": [
    "The full frame is 1 ten: say 10.",
@@ -143,6 +148,7 @@
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  },
  "wedo-0": {
+  "asks": {"n": 4, "3": "How many yellow counters did you count?"},
   "goal": "We find: 19 = 1 ten and ? ones.",
   "steps": [
    "The red frame is full: 1 ten.",
@@ -177,6 +183,7 @@
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  },
  "wedo-2": {
+  "asks": {"n": 5, "3": "How many ones come after the ten?"},
   "goal": "We find: how many beads.",
   "steps": [
    "The 10 red beads are 1 ten: say 10.",
@@ -194,6 +201,7 @@
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  },
  "wedo-3": {
+  "asks": {"n": 4, "2": "How many tens? How many ones?"},
   "goal": "We decide: which number is on the ten frames?",
   "steps": [
    "The full frame is 10.",
@@ -232,6 +240,7 @@
   }
  },
  "youdo-0": {
+  "asks": {"n": 3, "2": "How many are in the next frame?"},
   "goal": "We find: 18 = 1 ten and ? ones.",
   "steps": [
    "Point to the full frame: 1 ten.",
@@ -248,6 +257,7 @@
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  },
  "youdo-1": {
+  "asks": {"n": 3, "2": "How many ones did you count?"},
   "goal": "We find: 19 = 1 ten and ? ones.",
   "steps": [
    "Point to the full frame: 1 ten.",
@@ -264,6 +274,7 @@
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  },
  "youdo-2": {
+  "asks": {"n": 3, "2": "How many counters are in the next frame?"},
   "goal": "We find: 17 = 1 ten and ? ones.",
   "steps": [
    "Point to the full frame: 1 ten.",
@@ -280,6 +291,7 @@
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  },
  "exit-0": {
+  "asks": {"n": 4, "2": "What does the first digit tell us?"},
   "goal": "We find: 19 = ? ten and ? ones.",
   "steps": [
    "Point to the full frame: it is the ten.",
@@ -298,6 +310,7 @@
   "keep": [{"k": "own", "marks": [["ring", 0, 0, 238, 100]]}, {"k": "own", "marks": [["t", 27, 149, "1", "k", 22], ["t", 73, 149, "2", "k", 22], ["t", 119, 149, "3", "k", 22], ["t", 165, 149, "4", "k", 22], ["t", 211, 149, "5", "k", 22], ["t", 27, 195, "6", "k", 22], ["t", 73, 195, "7", "k", 22], ["t", 119, 195, "8", "k", 22], ["t", 165, 195, "?", "k", 22]]}, [{"k": "own", "h": 170}, {"k": "gk", "p": [["pv", ["Tens", "Ones"], [["1", "9"]]]]}], [{"k": "own", "h": 170}, {"k": "gk", "p": [["pv", ["Tens", "Ones"], [["1", "9"]]], ["eq", "19 = {b:1} ten and {b:9} ones", 32]]}]]
  },
  "youdo-3": {
+  "asks": {"n": 4, "1": "Say 10. What numbers come next?"},
   "goal": "We find: the number on the ten frames.",
   "steps": [
    "The full frame is 1 ten: say 10.",
@@ -371,6 +384,7 @@
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  },
  "youdo-6": {
+  "asks": {"n": 4, "2": "Which do we write first: ten or ones?"},
   "goal": "We decide: which number do the rod and cubes show?",
   "steps": [
    "The rod is 10: 1 ten.",
@@ -404,6 +418,7 @@
   }
  },
  "youdo-7": {
+  "asks": {"n": 4, "3": "How many dots are in the next frame?"},
   "goal": "We find: how to draw 18 on ten frames.",
   "steps": [
    "The first frame is full: say 10.",
@@ -474,6 +489,7 @@
   }
  },
  "exit-1": {
+  "asks": {"n": 4, "2": "How many tens? How many ones?"},
   "goal": "We find: the number on the ten frames.",
   "steps": [
    "The full frame is 1 ten: say 10.",
@@ -491,6 +507,7 @@
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  },
  "pre-1": {
+  "asks": {"n": 4, "2": "Are there any empty spaces?"},
   "goal": "We decide: is the ten frame full.",
   "steps": [
    "Touch each space, 1 at a time.",
@@ -557,6 +574,7 @@
   "pic": {"fp": "156z1pj", "make": [["Put the number cards in order.", {"k": "cards", "items": ["11", "12", "13", "14", "15", "16", "18", "19"], "w": 9}], ["Touch each card. Say the number. Stop at 16.", {"k": "cards", "items": ["11", "12", "13", "14", "15", "16", "18", "19"], "w": 9, "now": [5]}], ["Touch the next card. Does 18 come just after 16?", {"k": "cards", "items": ["11", "12", "13", "14", "15", "16", "18", "19"], "w": 9, "now": [6]}], ["Move 18 and 19 along. One card is missing here.", {"k": "cards", "items": ["11", "12", "13", "14", "15", "16", "?", "18", "19"], "w": 9}]], "see": [["Look at Maryam's cards. Point and say each number.", {"k": "own"}], ["Count from 11. Stop at 16.", {"k": "own", "marks": [["ring", 363, 3, 64, 62]]}], ["Look at the next card. It is 18.", {"k": "own", "marks": [["ring", 435, 3, 64, 62]]}], ["Count on from 16. What comes next?", [{"k": "own", "h": 90, "marks": [["ring", 363, 3, 64, 62]]}, {"k": "gk", "p": [["trk", ["15", "16", "?", "18"], {"now": 2}]]}]], ["So write the missing number.", [{"k": "own", "h": 90}, {"k": "gk", "p": [["trk", ["15", "16", "?", "18"], {"now": 2}]]}]]], "first": true, "write": [{"k": "own"}, {"k": "own", "marks": [["ring", 2, 2, 426, 64]]}, {"k": "own", "marks": [["ring", 435, 3, 64, 62]]}, [{"k": "own", "h": 90, "marks": [["ring", 363, 3, 64, 62]]}, {"k": "gk", "p": [["trk", ["15", "16", "?", "18"], {"now": 2}]]}], [{"k": "own", "h": 90}, {"k": "gk", "p": [["trk", ["15", "16", "17", "18"], {"now": 2}]]}]]}
  },
  "youdo-11": {
+  "asks": {"n": 4, "3": "How many spaces have no counter?"},
   "goal": "We find: one that works.",
   "steps": [
    "Pick 18.",
@@ -572,6 +590,6 @@
    "2 empty spaces."
   ],
   "answer": "18 counters. 2 empty spaces. 17 has 3 empty spaces. 19 has 1.",
-  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["18 counters. ? empty spaces."]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["18 counters. ? empty spaces."]}], [{"k": "own"}, {"k": "eq", "rows": ["18 counters. ? empty spaces."]}], [{"k": "own"}, {"k": "eq", "rows": ["18 counters. ? empty spaces."]}], [{"k": "own", "marks": [["paint", "M16.4 34a21.6 21.6 0 1 0 43.2 0a21.6 21.6 0 1 0 -43.2 0z", "r"], ["paint", "M76.4 34a21.6 21.6 0 1 0 43.2 0a21.6 21.6 0 1 0 -43.2 0z", "r"], ["paint", "M136.4 34a21.6 21.6 0 1 0 43.2 0a21.6 21.6 0 1 0 -43.2 0z", "r"], ["paint", "M196.4 34a21.6 21.6 0 1 0 43.2 0a21.6 21.6 0 1 0 -43.2 0z", "r"], ["paint", "M256.4 34a21.6 21.6 0 1 0 43.2 0a21.6 21.6 0 1 0 -43.2 0z", "r"], ["paint", "M16.4 94a21.6 21.6 0 1 0 43.2 0a21.6 21.6 0 1 0 -43.2 0z", "r"], ["paint", "M76.4 94a21.6 21.6 0 1 0 43.2 0a21.6 21.6 0 1 0 -43.2 0z", "r"], ["paint", "M136.4 94a21.6 21.6 0 1 0 43.2 0a21.6 21.6 0 1 0 -43.2 0z", "r"], ["paint", "M196.4 94a21.6 21.6 0 1 0 43.2 0a21.6 21.6 0 1 0 -43.2 0z", "r"], ["paint", "M256.4 94a21.6 21.6 0 1 0 43.2 0a21.6 21.6 0 1 0 -43.2 0z", "r"], ["paint", "M340.4 34a21.6 21.6 0 1 0 43.2 0a21.6 21.6 0 1 0 -43.2 0z", "y"], ["paint", "M400.4 34a21.6 21.6 0 1 0 43.2 0a21.6 21.6 0 1 0 -43.2 0z", "y"], ["paint", "M460.4 34a21.6 21.6 0 1 0 43.2 0a21.6 21.6 0 1 0 -43.2 0z", "y"], ["paint", "M520.4 34a21.6 21.6 0 1 0 43.2 0a21.6 21.6 0 1 0 -43.2 0z", "y"], ["paint", "M580.4 34a21.6 21.6 0 1 0 43.2 0a21.6 21.6 0 1 0 -43.2 0z", "y"], ["paint", "M340.4 94a21.6 21.6 0 1 0 43.2 0a21.6 21.6 0 1 0 -43.2 0z", "y"], ["paint", "M400.4 94a21.6 21.6 0 1 0 43.2 0a21.6 21.6 0 1 0 -43.2 0z", "y"], ["paint", "M460.4 94a21.6 21.6 0 1 0 43.2 0a21.6 21.6 0 1 0 -43.2 0z", "y"]]}, {"k": "eq", "rows": ["18 counters. 2 empty spaces."]}]]}
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["18 counters. ? empty spaces."]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["18 counters. ? empty spaces."]}], [{"k": "own", "marks": [["paint", "M16.4 34a21.6 21.6 0 1 0 43.2 0a21.6 21.6 0 1 0 -43.2 0z", "r"], ["paint", "M76.4 34a21.6 21.6 0 1 0 43.2 0a21.6 21.6 0 1 0 -43.2 0z", "r"], ["paint", "M136.4 34a21.6 21.6 0 1 0 43.2 0a21.6 21.6 0 1 0 -43.2 0z", "r"], ["paint", "M196.4 34a21.6 21.6 0 1 0 43.2 0a21.6 21.6 0 1 0 -43.2 0z", "r"], ["paint", "M256.4 34a21.6 21.6 0 1 0 43.2 0a21.6 21.6 0 1 0 -43.2 0z", "r"], ["paint", "M16.4 94a21.6 21.6 0 1 0 43.2 0a21.6 21.6 0 1 0 -43.2 0z", "r"], ["paint", "M76.4 94a21.6 21.6 0 1 0 43.2 0a21.6 21.6 0 1 0 -43.2 0z", "r"], ["paint", "M136.4 94a21.6 21.6 0 1 0 43.2 0a21.6 21.6 0 1 0 -43.2 0z", "r"], ["paint", "M196.4 94a21.6 21.6 0 1 0 43.2 0a21.6 21.6 0 1 0 -43.2 0z", "r"], ["paint", "M256.4 94a21.6 21.6 0 1 0 43.2 0a21.6 21.6 0 1 0 -43.2 0z", "r"]]}, {"k": "eq", "rows": ["18 counters. ? empty spaces."]}], [{"k": "own", "marks": [["paint", "M16.4 34a21.6 21.6 0 1 0 43.2 0a21.6 21.6 0 1 0 -43.2 0z", "r"], ["paint", "M76.4 34a21.6 21.6 0 1 0 43.2 0a21.6 21.6 0 1 0 -43.2 0z", "r"], ["paint", "M136.4 34a21.6 21.6 0 1 0 43.2 0a21.6 21.6 0 1 0 -43.2 0z", "r"], ["paint", "M196.4 34a21.6 21.6 0 1 0 43.2 0a21.6 21.6 0 1 0 -43.2 0z", "r"], ["paint", "M256.4 34a21.6 21.6 0 1 0 43.2 0a21.6 21.6 0 1 0 -43.2 0z", "r"], ["paint", "M16.4 94a21.6 21.6 0 1 0 43.2 0a21.6 21.6 0 1 0 -43.2 0z", "r"], ["paint", "M76.4 94a21.6 21.6 0 1 0 43.2 0a21.6 21.6 0 1 0 -43.2 0z", "r"], ["paint", "M136.4 94a21.6 21.6 0 1 0 43.2 0a21.6 21.6 0 1 0 -43.2 0z", "r"], ["paint", "M196.4 94a21.6 21.6 0 1 0 43.2 0a21.6 21.6 0 1 0 -43.2 0z", "r"], ["paint", "M256.4 94a21.6 21.6 0 1 0 43.2 0a21.6 21.6 0 1 0 -43.2 0z", "r"], ["paint", "M340.4 34a21.6 21.6 0 1 0 43.2 0a21.6 21.6 0 1 0 -43.2 0z", "y"], ["paint", "M400.4 34a21.6 21.6 0 1 0 43.2 0a21.6 21.6 0 1 0 -43.2 0z", "y"], ["paint", "M460.4 34a21.6 21.6 0 1 0 43.2 0a21.6 21.6 0 1 0 -43.2 0z", "y"], ["paint", "M520.4 34a21.6 21.6 0 1 0 43.2 0a21.6 21.6 0 1 0 -43.2 0z", "y"], ["paint", "M580.4 34a21.6 21.6 0 1 0 43.2 0a21.6 21.6 0 1 0 -43.2 0z", "y"], ["paint", "M340.4 94a21.6 21.6 0 1 0 43.2 0a21.6 21.6 0 1 0 -43.2 0z", "y"], ["paint", "M400.4 94a21.6 21.6 0 1 0 43.2 0a21.6 21.6 0 1 0 -43.2 0z", "y"], ["paint", "M460.4 94a21.6 21.6 0 1 0 43.2 0a21.6 21.6 0 1 0 -43.2 0z", "y"]]}, {"k": "eq", "rows": ["18 counters. ? empty spaces."]}], [{"k": "own", "marks": [["paint", "M16.4 34a21.6 21.6 0 1 0 43.2 0a21.6 21.6 0 1 0 -43.2 0z", "r"], ["paint", "M76.4 34a21.6 21.6 0 1 0 43.2 0a21.6 21.6 0 1 0 -43.2 0z", "r"], ["paint", "M136.4 34a21.6 21.6 0 1 0 43.2 0a21.6 21.6 0 1 0 -43.2 0z", "r"], ["paint", "M196.4 34a21.6 21.6 0 1 0 43.2 0a21.6 21.6 0 1 0 -43.2 0z", "r"], ["paint", "M256.4 34a21.6 21.6 0 1 0 43.2 0a21.6 21.6 0 1 0 -43.2 0z", "r"], ["paint", "M16.4 94a21.6 21.6 0 1 0 43.2 0a21.6 21.6 0 1 0 -43.2 0z", "r"], ["paint", "M76.4 94a21.6 21.6 0 1 0 43.2 0a21.6 21.6 0 1 0 -43.2 0z", "r"], ["paint", "M136.4 94a21.6 21.6 0 1 0 43.2 0a21.6 21.6 0 1 0 -43.2 0z", "r"], ["paint", "M196.4 94a21.6 21.6 0 1 0 43.2 0a21.6 21.6 0 1 0 -43.2 0z", "r"], ["paint", "M256.4 94a21.6 21.6 0 1 0 43.2 0a21.6 21.6 0 1 0 -43.2 0z", "r"], ["paint", "M340.4 34a21.6 21.6 0 1 0 43.2 0a21.6 21.6 0 1 0 -43.2 0z", "y"], ["paint", "M400.4 34a21.6 21.6 0 1 0 43.2 0a21.6 21.6 0 1 0 -43.2 0z", "y"], ["paint", "M460.4 34a21.6 21.6 0 1 0 43.2 0a21.6 21.6 0 1 0 -43.2 0z", "y"], ["paint", "M520.4 34a21.6 21.6 0 1 0 43.2 0a21.6 21.6 0 1 0 -43.2 0z", "y"], ["paint", "M580.4 34a21.6 21.6 0 1 0 43.2 0a21.6 21.6 0 1 0 -43.2 0z", "y"], ["paint", "M340.4 94a21.6 21.6 0 1 0 43.2 0a21.6 21.6 0 1 0 -43.2 0z", "y"], ["paint", "M400.4 94a21.6 21.6 0 1 0 43.2 0a21.6 21.6 0 1 0 -43.2 0z", "y"], ["paint", "M460.4 94a21.6 21.6 0 1 0 43.2 0a21.6 21.6 0 1 0 -43.2 0z", "y"]]}, {"k": "eq", "rows": ["18 counters. 2 empty spaces."]}]]}
  }
 }

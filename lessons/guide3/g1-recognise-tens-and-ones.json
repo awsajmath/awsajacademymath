@@ -228,11 +228,11 @@
   },
   {
    "n": 26,
-   "say": "4 boxes is 40, so find what is left to 68.",
-   "ask": "What is 68 − 40?",
+   "say": "The first digit is the tens.",
+   "ask": "Which digit shows the tens?",
    "look_for": {
-    "right": "2 more tens and 8 more ones = 28 candles",
-    "mistake": "Writes 64, taking away 4 not 40."
+    "right": "3 tens 2 ones = 32 · 5 tens 2 ones = 52 · 5 tens 3 ones = 53. These are the only 3 ways.",
+    "mistake": "Makes 23. It has 2 tens and 3 ones."
    }
   },
   {

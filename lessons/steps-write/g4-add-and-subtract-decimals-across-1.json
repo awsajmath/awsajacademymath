@@ -14,6 +14,7 @@
   "answer": "9 × 6 = 54."
  },
  "warm-2": {
+  "asks": {"n": 6, "2": "Look at 7. Is it 4 or less, or 5 or more?"},
   "goal": "We find: 4.7 rounded to the nearest whole number.",
   "steps": [
    "Circle the ones digit: 4.",
@@ -406,6 +407,7 @@
   }
  },
  "youdo-7": {
+  "asks": {"n": 4, "1": "We take 0.78 to get to 1. How much more must we take?"},
   "goal": "We decide: is 1.78 − 0.8 more than 1?",
   "steps": [
    "0.8 is 0.80. 0.80 is more than 0.78.",

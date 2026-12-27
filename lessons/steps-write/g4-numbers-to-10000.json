@@ -1,5 +1,6 @@
 {
  "warm-3": {
+  "asks": {"n": 3, "1": "How many of the 4 parts are shaded?"},
   "goal": "We find: what fraction is shaded.",
   "steps": [
    "Count all the equal parts: 4. That is the denominator.",
@@ -15,6 +16,7 @@
   "answer": "3/4 is shaded."
  },
  "pre-0": {
+  "asks": {"n": 11, "6": "240 and one more ten: what number is it?"},
   "goal": "We find: the number shown.",
   "steps": [
    "Count the counters in each column. Hundreds: 2. Tens: 5. Ones: 3.",
@@ -31,6 +33,7 @@
   "note": "The numbers are only in the card's picture; they are read from it and checked against the key."
  },
  "pre-1": {
+  "asks": {"n": 3, "1": "Is the 4 in the hundreds, tens or ones?"},
   "goal": "We find: the value of the 4 in 348.",
   "steps": [
    "Find the 4 in 348.",
@@ -93,6 +96,7 @@
   "answer": "The number is 3,215."
  },
  "wedo-1": {
+  "asks": {"n": 4, "1": "Which column is the 7 in for 1,074?"},
   "goal": "We find: the value of the 7 in each number.",
   "steps": [
    "7,692: the 7 is in the thousands column.",
@@ -108,6 +112,7 @@
   "answer": "7,692: 7,000. 1,074: 70. 1,711: 700."
  },
  "wedo-2": {
+  "asks": {"n": 4, "2": "Which part of 2,607 is missing?"},
   "goal": "We find: the missing part in 2,607 = 2,000 + ? + 7.",
   "steps": [
    "Write 2,607 in a place value chart.",
@@ -160,6 +165,7 @@
   "note": "The numbers are only in the card's picture; they are read from it and checked against the key."
  },
  "youdo-2": {
+  "asks": {"n": 4, "1": "Which column is the 6 in?"},
   "goal": "We find: the value of the 6 in 6,215.",
   "steps": [
    "Write 6,215 in a place value chart. Find the 6.",
@@ -176,6 +182,7 @@
   "answer": "d) 6,000. The 6 is worth 6,000."
  },
  "exit-0": {
+  "asks": {"n": 4, "1": "Is the 7 in the ones or the thousands?"},
   "goal": "We find: the value of the 7 in 7,004.",
   "steps": [
    "Write 7,004 in a place value chart. Find the 7.",
@@ -211,6 +218,7 @@
   "note": "The numbers are only in the card's picture; they are read from it and checked against the key."
  },
  "youdo-6": {
+  "asks": {"n": 4, "2": "Which part of 5,094 is missing?"},
   "goal": "We find: the missing part in 5,094 = ? + 90 + 4.",
   "steps": [
    "Write 5,094 in a place value chart.",
@@ -256,6 +264,7 @@
   "answer": "7 × 3 = 21."
  },
  "warm-1": {
+  "asks": {"n": 4, "1": "Which hour has the short hand gone past?"},
   "goal": "We find: what time the clock shows.",
   "steps": [
    "Count in 5s from 12 to the long hand: 5, 10, 15.",
@@ -359,6 +368,7 @@
   "fill": ["3,050"]
  },
  "wedo-4": {
+  "asks": {"n": 4, "1": "Take 1 ten away. What do we write in the tens place?"},
   "goal": "We decide: is 6,510 − 10 = 650?",
   "steps": [
    "6,510 has 6 thousands, 5 hundreds and 1 ten.",
@@ -421,6 +431,7 @@
   "fill": ["5", "9"]
  },
  "youdo-5": {
+  "asks": {"n": 4, "1": "Which digit of 2,095 is in the hundreds place?"},
   "goal": "We decide: which numbers have a 2 in the hundreds place?",
   "steps": [
    "295: 3rd from the right is 2: yes.",
@@ -505,9 +516,10 @@
    "3,210"
   ],
   "answer": "3,210 · 2,022 · 1,401. Check: the 4 digits add to 6. The thousands cannot be 0.",
-  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["?"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["?"]}], [{"k": "own"}, {"k": "eq", "rows": ["?"]}], [{"k": "own"}, {"k": "eq", "rows": ["?"]}], [{"k": "own", "marks": [["paint", "M17.5 87a30 30 0 1 0 60 0a30 30 0 1 0 -60 0z", "y"], ["paint", "M85.5 87a30 30 0 1 0 60 0a30 30 0 1 0 -60 0z", "y"], ["paint", "M51.5 155a30 30 0 1 0 60 0a30 30 0 1 0 -60 0z", "y"], ["paint", "M176.5 121a30 30 0 1 0 60 0a30 30 0 1 0 -60 0z", "y"], ["paint", "M244.5 121a30 30 0 1 0 60 0a30 30 0 1 0 -60 0z", "y"], ["paint", "M369.5 121a30 30 0 1 0 60 0a30 30 0 1 0 -60 0z", "y"]]}, {"k": "eq", "rows": ["3,210", "2,022", "1,401"]}]]}
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["?"]}]]], "write": [[{"k": "own", "marks": [["paint", "M17.5 87a30 30 0 1 0 60 0a30 30 0 1 0 -60 0z", "y"], ["paint", "M85.5 87a30 30 0 1 0 60 0a30 30 0 1 0 -60 0z", "y"], ["paint", "M51.5 155a30 30 0 1 0 60 0a30 30 0 1 0 -60 0z", "y"]]}, {"k": "eq", "rows": ["?"]}], [{"k": "own", "marks": [["paint", "M17.5 87a30 30 0 1 0 60 0a30 30 0 1 0 -60 0z", "y"], ["paint", "M85.5 87a30 30 0 1 0 60 0a30 30 0 1 0 -60 0z", "y"], ["paint", "M51.5 155a30 30 0 1 0 60 0a30 30 0 1 0 -60 0z", "y"], ["paint", "M176.5 121a30 30 0 1 0 60 0a30 30 0 1 0 -60 0z", "y"], ["paint", "M244.5 121a30 30 0 1 0 60 0a30 30 0 1 0 -60 0z", "y"], ["paint", "M369.5 121a30 30 0 1 0 60 0a30 30 0 1 0 -60 0z", "y"]]}, {"k": "eq", "rows": ["?"]}], [{"k": "own", "marks": [["paint", "M17.5 87a30 30 0 1 0 60 0a30 30 0 1 0 -60 0z", "y"], ["paint", "M85.5 87a30 30 0 1 0 60 0a30 30 0 1 0 -60 0z", "y"], ["paint", "M51.5 155a30 30 0 1 0 60 0a30 30 0 1 0 -60 0z", "y"], ["paint", "M176.5 121a30 30 0 1 0 60 0a30 30 0 1 0 -60 0z", "y"], ["paint", "M244.5 121a30 30 0 1 0 60 0a30 30 0 1 0 -60 0z", "y"], ["paint", "M369.5 121a30 30 0 1 0 60 0a30 30 0 1 0 -60 0z", "y"], ["t", 47.5, 87, "1", "k", 34], ["t", 115.5, 87, "2", "k", 34], ["t", 81.5, 155, "3", "k", 34], ["t", 206.5, 121, "4", "k", 34], ["t", 274.5, 121, "5", "k", 34], ["t", 399.5, 121, "6", "k", 34], ["t", 562.1, 121, "0", "k", 30]]}, {"k": "eq", "rows": ["?"]}], [{"k": "own", "marks": [["paint", "M17.5 87a30 30 0 1 0 60 0a30 30 0 1 0 -60 0z", "y"], ["paint", "M85.5 87a30 30 0 1 0 60 0a30 30 0 1 0 -60 0z", "y"], ["paint", "M51.5 155a30 30 0 1 0 60 0a30 30 0 1 0 -60 0z", "y"], ["paint", "M176.5 121a30 30 0 1 0 60 0a30 30 0 1 0 -60 0z", "y"], ["paint", "M244.5 121a30 30 0 1 0 60 0a30 30 0 1 0 -60 0z", "y"], ["paint", "M369.5 121a30 30 0 1 0 60 0a30 30 0 1 0 -60 0z", "y"]]}, {"k": "eq", "rows": ["3,210", "2,022", "1,401"]}]]}
  },
  "youdo-9": {
+  "asks": {"n": 4, "1": "Take out the first 0. What number do we read?"},
   "goal": "We find: why 3,050 has a 0 in the hundreds place.",
   "steps": [
    "Write 3,050 in a chart: Th 3, H 0, T 5, O 0.",
@@ -539,6 +551,7 @@
   "fill": ["100s"]
  },
  "youdo-10": {
+  "asks": {"n": 4, "1": "Which card cannot go first?"},
   "goal": "We find: all the answers that work.",
   "steps": [
    "500 is 5 hundreds. Put 5 in the hundreds place.",
@@ -552,6 +565,6 @@
    "3,507"
   ],
   "answer": "3,507 · 3,570 · 7,503 · 7,530. 0 cannot go first, because then it has only 3 digits.",
-  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["?,5??"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["?,5??"]}], {"k": "own"}, {"k": "own"}, [{"k": "own"}, {"k": "eq", "rows": ["3,507", "3,570", "7,503"]}]]}
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["?,5??"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["?,5??"]}], [{"k": "own"}, {"k": "eq", "rows": ["3,5??", "7,5??"]}], [{"k": "own"}, {"k": "eq", "rows": ["3,507", "3,570", "7,503", "7,530"]}], [{"k": "own"}, {"k": "eq", "rows": ["3,507", "3,570", "7,503", "7,530"]}]]}
  }
 }

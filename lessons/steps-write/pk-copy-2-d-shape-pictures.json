@@ -105,6 +105,7 @@
   }
  },
  "wedo-1": {
+  "asks": {"n": 4, "2": "How can we make the triangles fit?"},
   "goal": "We find: how to copy the flower.",
   "steps": [
    "Look at the flower. Look at the outline.",
@@ -207,6 +208,7 @@
   }
  },
  "youdo-1": {
+  "asks": {"n": 4, "3": "What color must the sail be?"},
   "goal": "We find: the colors that match.",
   "steps": [
    "Look at the colors on top.",
@@ -261,28 +263,20 @@
   }
  },
  "youdo-3": {
-  "goal": "We find: the missing shape.",
+  "goal": "We find: one that works.",
   "steps": [
-   "Look at the dog on top.",
-   "What is missing here? Look at the top.",
-   "So draw a circle for the head."
+   "Draw a door and a window.",
+   "Copy the square, then the roof.",
+   "Copy the door and the window.",
+   "So both pictures are the same."
   ],
-  "why": "The head on the top dog is a circle.",
+  "why": "A copy has the same shapes in the same places.",
   "say": [
-   "The head is missing.",
-   "The head is a circle."
+   "Same shapes, same places.",
+   "Both pictures are the same."
   ],
-  "answer": "The missing shape is a circle. It is the head.",
-  "pic": {
-   "fp": "18b21rj",
-   "first": true,
-   "see": [],
-   "write": [
-    {"k": "own", "crop": [-60, -4, 399, 548]},
-    {"k": "own", "crop": [-60, -4, 399, 548], "marks": [["oval", 171, 46, 69, 69], ["t", 232, 344.5, "?", "k", 30]]},
-    {"k": "own", "crop": [-60, -4, 399, 548], "marks": [["paint", "M197 344.5a35 35 0 1 0 70 0a35 35 0 1 0 -70 0Z", "g", 1]]}
-   ]
-  }
+  "answer": "Both pictures are the same. Any 2 shapes work. The 2 pictures must match.",
+  "pic": {"first": true, "see": [], "write": [{"k": "own", "marks": [["path", "M91 188h54v84h-54z", "b"], ["path", "M171 180a28 28 0 1 1 56 0a28 28 0 1 1 -56 0z", "g"]]}, {"k": "own", "marks": [["path", "M91 188h54v84h-54z", "b"], ["path", "M171 180a28 28 0 1 1 56 0a28 28 0 1 1 -56 0z", "g"], ["path", "M393 128h180v144h-180z", "k"], ["path", "M365 128L483 22L601 128z", "r"]]}, {"k": "own", "marks": [["path", "M91 188h54v84h-54z", "b"], ["path", "M171 180a28 28 0 1 1 56 0a28 28 0 1 1 -56 0z", "g"], ["path", "M393 128h180v144h-180z", "k"], ["path", "M365 128L483 22L601 128z", "r"], ["path", "M417 188h54v84h-54z", "b"], ["path", "M497 180a28 28 0 1 1 56 0a28 28 0 1 1 -56 0z", "g"]]}, {"k": "own", "marks": [["path", "M91 188h54v84h-54z", "b"], ["path", "M171 180a28 28 0 1 1 56 0a28 28 0 1 1 -56 0z", "g"], ["path", "M393 128h180v144h-180z", "k"], ["path", "M365 128L483 22L601 128z", "r"], ["path", "M417 188h54v84h-54z", "b"], ["path", "M497 180a28 28 0 1 1 56 0a28 28 0 1 1 -56 0z", "g"]]}]}
  },
  "warm-0": {
   "goal": "We find: how many stars there are.",
@@ -430,6 +424,7 @@
   }
  },
  "youdo-4": {
+  "asks": {"n": 4, "3": "What is the same in both houses?"},
   "goal": "We find: our own problem that works.",
   "steps": [
    "Draw a square and a triangle on top of it.",
@@ -445,23 +440,22 @@
    "and places."
   ],
   "answer": "Both houses have the same shapes and places. Check: 3 shapes, the same places in both.",
-  "pic": {"first": true, "see": [], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, {"k": "own", "marks": [["path", "M89 100h130v118h-130z", "b"], ["path", "M89 100L154 18L219 100z", "r"], ["path", "M122 159a32 32 0 1 1 64 0a32 32 0 1 1 -64 0z", "g"], ["path", "M415 100h130v118h-130z", "b"], ["path", "M415 100L480 18L545 100z", "r"], ["path", "M448 159a32 32 0 1 1 64 0a32 32 0 1 1 -64 0z", "g"]]}]}
+  "pic": {"first": true, "see": [], "write": [{"k": "own", "marks": [["path", "M89 100h130v118h-130z", "b"], ["path", "M89 100L154 18L219 100z", "r"]]}, {"k": "own", "marks": [["path", "M89 100h130v118h-130z", "b"], ["path", "M89 100L154 18L219 100z", "r"], ["path", "M122 159a32 32 0 1 1 64 0a32 32 0 1 1 -64 0z", "g"]]}, {"k": "own", "marks": [["path", "M89 100h130v118h-130z", "b"], ["path", "M89 100L154 18L219 100z", "r"], ["path", "M122 159a32 32 0 1 1 64 0a32 32 0 1 1 -64 0z", "g"], ["path", "M415 100h130v118h-130z", "b"], ["path", "M415 100L480 18L545 100z", "r"], ["path", "M448 159a32 32 0 1 1 64 0a32 32 0 1 1 -64 0z", "g"]]}, {"k": "own", "marks": [["path", "M89 100h130v118h-130z", "b"], ["path", "M89 100L154 18L219 100z", "r"], ["path", "M122 159a32 32 0 1 1 64 0a32 32 0 1 1 -64 0z", "g"], ["path", "M415 100h130v118h-130z", "b"], ["path", "M415 100L480 18L545 100z", "r"], ["path", "M448 159a32 32 0 1 1 64 0a32 32 0 1 1 -64 0z", "g"]]}]}
  },
  "youdo-5": {
-  "goal": "We find: one that works.",
+  "asks": {"n": 3, "1": "How can we make a different picture?"},
+  "goal": "We find: an answer that works.",
   "steps": [
-   "Color the first house. Make the roof red.",
-   "Look at the copy. Make its roof red.",
-   "Do each shape the same way.",
-   "So the 2 houses match."
+   "Put the triangle on the square. Add the rectangle and the circle.",
+   "Now move the shapes to new places.",
+   "So the 2 pictures are different."
   ],
-  "why": "In a copy, each shape matches.",
+  "why": "The same shapes can make many pictures.",
   "say": [
-   "Pick your colors.",
-   "Then make the next one the same.",
-   "The 2 houses match."
+   "Same shapes, different places.",
+   "The 2 pictures are different."
   ],
-  "answer": "The 2 houses match. Any colors work. Each shape must match.",
-  "pic": {"first": true, "see": [], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, {"k": "own", "marks": [["paint", "M55 116h200v164h-200z", "y"], ["paint", "M25 116L155 8L285 116z", "r"], ["paint", "M83 180h62v100h-62z", "b"], ["paint", "M173 192a30 30 0 1 1 60 0a30 30 0 1 1 -60 0z", "g"], ["paint", "M385 116h200v164h-200z", "y"], ["paint", "M355 116L485 8L615 116z", "r"], ["paint", "M413 180h62v100h-62z", "b"], ["paint", "M503 192a30 30 0 1 1 60 0a30 30 0 1 1 -60 0z", "g"]]}]}
+  "answer": "The 2 pictures are different. Check: all 4 shapes are in each picture.",
+  "pic": {"first": true, "see": [], "write": [{"k": "own", "marks": [["path", "M116 190h92v92h-92z", "b"], ["path", "M104 190L162 118L220 190z", "r"], ["path", "M212 238h92v44h-92z", "g"], ["path", "M236 146a26 26 0 1 1 52 0a26 26 0 1 1 -52 0z", "o"]]}, {"k": "own", "marks": [["path", "M116 190h92v92h-92z", "b"], ["path", "M104 190L162 118L220 190z", "r"], ["path", "M212 238h92v44h-92z", "g"], ["path", "M236 146a26 26 0 1 1 52 0a26 26 0 1 1 -52 0z", "o"], ["path", "M396 232h176v44h-176z", "g"], ["path", "M400 160h72v72h-72z", "b"], ["path", "M482 232L524 162L566 232z", "r"], ["path", "M500 134a24 24 0 1 1 48 0a24 24 0 1 1 -48 0z", "o"]]}, {"k": "own", "marks": [["path", "M116 190h92v92h-92z", "b"], ["path", "M104 190L162 118L220 190z", "r"], ["path", "M212 238h92v44h-92z", "g"], ["path", "M236 146a26 26 0 1 1 52 0a26 26 0 1 1 -52 0z", "o"], ["path", "M396 232h176v44h-176z", "g"], ["path", "M400 160h72v72h-72z", "b"], ["path", "M482 232L524 162L566 232z", "r"], ["path", "M500 134a24 24 0 1 1 48 0a24 24 0 1 1 -48 0z", "o"]]}]}
  }
 }

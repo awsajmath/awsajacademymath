@@ -266,6 +266,7 @@
   }
  },
  "wedo-3": {
+  "asks": {"n": 3, "1": "Where is there space for the shop?"},
   "goal": "We find: where the shop goes on the map.",
   "steps": [
    "Find the park.",
@@ -338,6 +339,7 @@
   }
  },
  "youdo-2": {
+  "asks": {"n": 3, "1": "What is next to the trees now?"},
   "goal": "We find: where the park goes on the map.",
   "steps": [
    "Find the trees.",
@@ -438,6 +440,7 @@
   "note": "Open task: any house, school and place the child really passes is right."
  },
  "youdo-4": {
+  "asks": {"n": 4, "2": "Which other way can we go?"},
   "goal": "We find: 2 ways that work.",
   "steps": [
    "Start at the house.",
@@ -452,6 +455,6 @@
    "There are 2 ways to the school."
   ],
   "answer": "There are 2 ways to the school. The road past the park also works.",
-  "pic": {"first": true, "see": [], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, {"k": "own", "marks": [["path", "M100 199L146 199L146 96L494 96L494 199L526 199", "r"], ["path", "M100 213L146 213L146 316L494 316L494 213L526 213", "b"]]}]}
+  "pic": {"first": true, "see": [], "write": [{"k": "own", "marks": [["ring", 10.7, 143.3, 88.8, 92.3]]}, {"k": "own", "marks": [["path", "M100 199L146 199L146 96L494 96L494 199L526 199", "r"]]}, {"k": "own", "marks": [["path", "M100 199L146 199L146 96L494 96L494 199L526 199", "r"], ["path", "M100 213L146 213L146 316L494 316L494 213L526 213", "b"]]}, {"k": "own", "marks": [["path", "M100 199L146 199L146 96L494 96L494 199L526 199", "r"], ["path", "M100 213L146 213L146 316L494 316L494 213L526 213", "b"]]}]}
  }
 }

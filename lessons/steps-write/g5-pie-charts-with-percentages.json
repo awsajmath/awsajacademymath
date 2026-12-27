@@ -312,6 +312,7 @@
   "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["tennis ?% = ? people, swimming ?% = ? people"]}]], "write": [{"k": "eq", "rows": ["tennis ?% = ? people, swimming ?% = ? people"]}, {"k": "eq", "rows": ["tennis 25% = ? people, swimming 25% = ? people"]}, {"k": "eq", "rows": ["tennis 25% = 20 people, swimming 25% = 20 people"]}, {"k": "eq", "rows": ["tennis 25% = 20 people, swimming 25% = 20 people", "tennis 10% = 8 people, swimming 40% = 32 people"]}]}
  },
  "warm-3": {
+  "asks": {"n": 3, "1": "Is 120° less than or more than a right angle?"},
   "goal": "We decide: the type of a 120° angle.",
   "steps": [
    "A right angle is 90°. A straight line is 180°.",
@@ -357,6 +358,7 @@
   "fill": ["60"]
  },
  "youdo-7": {
+  "asks": {"n": 4, "2": "25% is 1 of 4 equal parts. What do we divide by?"},
   "goal": "We decide: does 25% mean 25 people here?",
   "steps": [
    "25% is 1 of 4 equal parts of the total.",

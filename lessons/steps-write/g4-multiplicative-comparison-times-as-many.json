@@ -1,5 +1,6 @@
 {
  "warm-3": {
+  "asks": {"n": 3, "1": "Which column is the 3 in?"},
   "goal": "We find: the value of the 3 in 6,305.",
   "steps": [
    "Find the 3 in 6,305.",
@@ -45,6 +46,7 @@
   "answer": "6 × 4 = 24."
  },
  "exit-0": {
+  "asks": {"n": 4, "2": "How many copies of 6 make 30?"},
   "goal": "We find: two sentences for 30 = 6 × 5.",
   "steps": [
    "Look at 30 = 6 × 5. Draw 6 rows of 5.",
@@ -62,6 +64,7 @@
   "keep": [{"k": "arr", "r": 6, "c": 5, "as": "dot", "top": "5", "side": "6"}, {"k": "bar", "rows": [{"lab": "5", "parts": [[5, "5", "o"]]}, {"lab": "30", "n": [6, 5, "5", "o"]}]}, {"k": "bar", "rows": [{"lab": "6", "parts": [[6, "6", "g"]]}, {"lab": "30", "n": [5, 6, "6", "g"]}]}, [{"k": "bar", "rows": [{"n": [6, 5, "5", "o"]}, {"n": [5, 6, "6", "g"]}]}, {"k": "eq", "rows": ["30 = [6] × 5", "30 = [5] × 6"]}]]
  },
  "ido-1": {
+  "asks": {"n": 4, "2": "How many copies of 5 make 35?"},
   "goal": "We find: two ways to say 35 = 5 × 7.",
   "steps": [
    "5 copies of 7 make 35.",
@@ -91,6 +94,7 @@
   "answer": "Double 8 = 2 × 8 = 16."
  },
  "wedo-1": {
+  "asks": {"n": 4, "2": "How many copies of 3 make 18?"},
   "goal": "We find: two sentences for 18 = 3 × 6.",
   "steps": [
    "3 copies of 6 make 18.",
@@ -106,6 +110,7 @@
   "answer": "18 is 3 times as many as 6. 18 is 6 times as many as 3."
  },
  "youdo-1": {
+  "asks": {"n": 4, "2": "Which number tells how many times?"},
   "goal": "We find: the missing number. 20 is ? times as many as 5.",
   "steps": [
    "Find the big number: 20.",
@@ -121,6 +126,7 @@
   "answer": "20 is 4 times as many as 5."
  },
  "youdo-3": {
+  "asks": {"n": 4, "2": "How many copies of 6 make 42?"},
   "goal": "We find: two sentences for 42 = 6 × 7.",
   "steps": [
    "6 copies of 7 make 42.",
@@ -246,6 +252,7 @@
   "keep": [0, 1, 2, 3, 4, [{"k": "bar", "rows": [{"lab": "Pen", "parts": [[4, "QR 4", "r"]]}, {"lab": "Book", "n": [5, 4, "4", "b"], "under": [[0, 4, "QR 20"]]}]}, {"k": "eq", "rows": ["b = 5 × 4 = 20"]}]]
  },
  "youdo-4": {
+  "asks": {"n": 4, "1": "How many bars of 4 make 24?"},
   "goal": "We find: the equation for 24 is 6 times as many as 4.",
   "steps": [
    "Draw a bar for 4.",
@@ -281,6 +288,7 @@
   "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["36 is ? times as many as ?."]}]], "write": [{"k": "eq", "rows": ["36 is ? times as many as ?."]}, {"k": "eq", "rows": ["36 is 4 times as many as 9."]}, {"k": "eq", "rows": ["36 is 4 times as many as 9."]}, {"k": "eq", "rows": ["36 is 4 times as many as 9.", "36 is 9 times as many as 4.", "36 is 6 times as many as 6."]}]}
  },
  "ido-0": {
+  "asks": {"n": 6, "3": "How many bars of 3 do we draw for Bilal?"},
   "goal": "We find: the equation and the sentence for 12 and 3.",
   "steps": [
    "Read the story two times.",
@@ -381,6 +389,7 @@
   }
  },
  "youdo-0": {
+  "asks": {"n": 4, "1": "How many copies of 7 are in the big bar?"},
   "goal": "We find: the equation for the bars.",
   "steps": [
    "The big bar is 28. The small bar is 7.",
@@ -509,6 +518,6 @@
    "= 3 × Row A 4"
   ],
   "answer": "Row B 12 = 3 × Row A 4. Row A can have 1, 2, 3, 4 or 5 squares.",
-  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["Row B ? = 3 × Row A 4"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["Row B ? = 3 × Row A 4"]}], [{"k": "own"}, {"k": "eq", "rows": ["Row B ? = 3 × Row A 4"]}], {"k": "own"}, [{"k": "own", "marks": [["fill", 106, 3, 35, 35, "r"], ["fill", 141, 3, 35, 35, "r"], ["fill", 176, 3, 35, 35, "r"], ["fill", 211, 3, 35, 35, "r"], ["fill", 106, 73, 35, 35, "b"], ["fill", 141, 73, 35, 35, "b"], ["fill", 176, 73, 35, 35, "b"], ["fill", 211, 73, 35, 35, "b"], ["fill", 246, 73, 35, 35, "b"], ["fill", 281, 73, 35, 35, "b"], ["fill", 316, 73, 35, 35, "b"], ["fill", 351, 73, 35, 35, "b"], ["fill", 386, 73, 35, 35, "b"], ["fill", 421, 73, 35, 35, "b"], ["fill", 456, 73, 35, 35, "b"], ["fill", 491, 73, 35, 35, "b"], ["line", 246, 73, 246, 108, "k"], ["line", 386, 73, 386, 108, "k"]]}, {"k": "eq", "rows": ["Row B 12 = 3 × Row A 4"]}]]}
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["Row B ? = 3 × Row A 4"]}]]], "write": [[{"k": "own", "marks": [["fill", 106, 3, 35, 35, "r"], ["fill", 141, 3, 35, 35, "r"], ["fill", 176, 3, 35, 35, "r"], ["fill", 211, 3, 35, 35, "r"]]}, {"k": "eq", "rows": ["Row B ? = 3 × Row A 4"]}], [{"k": "own", "marks": [["fill", 106, 3, 35, 35, "r"], ["fill", 141, 3, 35, 35, "r"], ["fill", 176, 3, 35, 35, "r"], ["fill", 211, 3, 35, 35, "r"], ["path", "M106 73h140v35h-140zM246 73h140v35h-140zM386 73h140v35h-140z", "b"]]}, {"k": "eq", "rows": ["Row B ? = 3 × Row A 4"]}], [{"k": "own", "marks": [["fill", 106, 3, 35, 35, "r"], ["fill", 141, 3, 35, 35, "r"], ["fill", 176, 3, 35, 35, "r"], ["fill", 211, 3, 35, 35, "r"], ["fill", 106, 73, 35, 35, "b"], ["fill", 141, 73, 35, 35, "b"], ["fill", 176, 73, 35, 35, "b"], ["fill", 211, 73, 35, 35, "b"], ["fill", 246, 73, 35, 35, "b"], ["fill", 281, 73, 35, 35, "b"], ["fill", 316, 73, 35, 35, "b"], ["fill", 351, 73, 35, 35, "b"], ["fill", 386, 73, 35, 35, "b"], ["fill", 421, 73, 35, 35, "b"], ["fill", 456, 73, 35, 35, "b"], ["fill", 491, 73, 35, 35, "b"], ["line", 246, 73, 246, 108, "k"], ["line", 386, 73, 386, 108, "k"], ["t", 123.5, 90.5, "1", "k", 26.2], ["t", 158.5, 90.5, "2", "k", 26.2], ["t", 193.5, 90.5, "3", "k", 26.2], ["t", 228.5, 90.5, "4", "k", 26.2], ["t", 263.5, 90.5, "5", "k", 26.2], ["t", 298.5, 90.5, "6", "k", 26.2], ["t", 333.5, 90.5, "7", "k", 26.2], ["t", 368.5, 90.5, "8", "k", 26.2], ["t", 403.5, 90.5, "9", "k", 26.2], ["t", 438.5, 90.5, "10", "k", 26.2], ["t", 473.5, 90.5, "11", "k", 26.2], ["t", 508.5, 90.5, "12", "k", 26.2]]}, {"k": "eq", "rows": ["Row B ? = 3 × Row A 4"]}], [{"k": "own", "marks": [["fill", 106, 3, 35, 35, "r"], ["fill", 141, 3, 35, 35, "r"], ["fill", 176, 3, 35, 35, "r"], ["fill", 211, 3, 35, 35, "r"], ["fill", 106, 73, 35, 35, "b"], ["fill", 141, 73, 35, 35, "b"], ["fill", 176, 73, 35, 35, "b"], ["fill", 211, 73, 35, 35, "b"], ["fill", 246, 73, 35, 35, "b"], ["fill", 281, 73, 35, 35, "b"], ["fill", 316, 73, 35, 35, "b"], ["fill", 351, 73, 35, 35, "b"], ["fill", 386, 73, 35, 35, "b"], ["fill", 421, 73, 35, 35, "b"], ["fill", 456, 73, 35, 35, "b"], ["fill", 491, 73, 35, 35, "b"], ["line", 246, 73, 246, 108, "k"], ["line", 386, 73, 386, 108, "k"]]}, {"k": "eq", "rows": ["Row B 12 = 3 × Row A 4"]}]]}
  }
 }

@@ -103,6 +103,7 @@
   "makePics": [-1, {"k": "open", "stops": ["QR 8 and 20 dh", "QR 15 and 50 dh"], "jumps": []}, {"k": "gk", "p": [["mon", ["c50", "c25", "c5"], {}], ["t", "QR 8 and 20 dh → QR 9", "b", 30]]}, {"k": "gk", "p": [["mon", ["c50", "c25", "c5", "n5", "n1"], {}], ["t", "QR 8 and 20 dh → QR 15", "b", 30]]}, {"k": "gk", "p": [["mon", ["c50", "c25", "c5", "n5", "n1", "c10", "c10", "c10", "c10", "c10"], {}], ["t", "QR 8 and 20 dh → QR 15 and 50 dh", "b", 30]]}, {"k": "gk", "p": [["mon", ["n5", "n1", "n1", "c25", "c5"], {}], ["t", "100 dh → QR 1", "g", 30]]}, {"k": "gk", "p": [["mon", ["n5", "n1", "n1", "c25", "c5"], {}], ["t", "?", "r", 40]]}]
  },
  "pre-0": {
+  "asks": {"n": 3, "2": "How many jumps of 10 dh go from 50 to 100?"},
   "goal": "We find: QR 1 − 50 dh = ?",
   "steps": [
    "QR 1 is 100 dh.",
@@ -151,6 +152,7 @@
   "answer": "QR 5 and 75 dh"
  },
  "youdo-1": {
+  "asks": {"n": 4, "1": "How many dirhams get us to the next riyal, QR 7?"},
   "goal": "We find: QR 10 − QR 6 and 40 dh = ?",
   "steps": [
    "Draw a number line from QR 6 and 40 dh to QR 10.",
@@ -314,6 +316,7 @@
   "keep": [1, 3, -1, -1, {"k": "gk", "p": [["bar", [["", [[675, "675 dh", "r"], [325, "325 dh", "b"]]]], {"top": "1,000 dh"}], ["opt", [["a) 1,000 dh + 675 dh", "dim"], ["b) 1,000 dh − 675 dh", "now"], ["c) 675 dh − 1,000 dh", "dim"]], {"z": 24, "per": 1}], ["eq", "QR {b:3} and {b:25} dh", 34]]}]
  },
  "wedo-3": {
+  "asks": {"n": 5, "3": "What is the gap? Is it the same as Hamad's?"},
   "goal": "We decide: is the book QR 3 and 45 dh cheaper?",
   "steps": [
    "Find the gap between the 2 prices.",
@@ -385,22 +388,23 @@
   "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["?, ? and ?: QR ? and ? dh"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["?, ? and ?: QR ? and ? dh"]}], [{"k": "own"}, {"k": "eq", "rows": ["?, ? and cake: QR ? and 25 dh"]}], [{"k": "own"}, {"k": "eq", "rows": ["?, ? and cake: QR 8 and 25 dh"]}], [{"k": "own"}, {"k": "eq", "rows": ["juice, juice and cake: QR 8 and 25 dh", "juice, cake and cake: QR 9 and 0 dh"]}]]}
  },
  "youdo-7": {
+  "asks": {"n": 4, "1": "How many riyals is the book?"},
   "goal": "We find: 2 ways that work.",
   "steps": [
-   "Pick a price for the pen: QR 2 and 25 dh.",
-   "Add QR 1 and 50 dh: QR 3 and 75 dh.",
-   "The total is QR 6, and that is less than QR 10.",
-   "So the pen and the book can have these prices."
+   "The pen is QR 2 and 25 dh.",
+   "Add the riyals: 2 + 1 = 3.",
+   "Add the dirhams: 25 + 50 = 75.",
+   "So the book is QR 3 and 75 dh."
   ],
-  "why": "The difference between the prices is QR 1 and 50 dh.",
+  "why": "100 dh make QR 1, so we add riyals and dirhams apart.",
   "say": [
-   "Add QR 1 and 50 dh",
-   "to the pen price.",
+   "Add the riyals.",
+   "Then add the dirhams.",
    "pen: QR 2 and 25 dh book:",
    "QR 3 and 75 dh"
   ],
-  "answer": "Pen: QR 2 and 25 dh book: QR 3 and 75 dh · pen: QR 3 and 0 dh book: QR 4 and 50 dh. The pen must cost less than QR 4 and 25 dh.",
-  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["pen: QR 2 and 25 dh book: QR ? and ? dh"]}]], "write": [{"k": "eq", "rows": ["pen: QR 2 and 25 dh book: QR ? and ? dh"]}, {"k": "eq", "rows": ["pen: QR 2 and 25 dh book: QR 3 and 75 dh"]}, {"k": "eq", "rows": ["pen: QR 2 and 25 dh book: QR 3 and 75 dh"]}, {"k": "eq", "rows": ["pen: QR 2 and 25 dh book: QR 3 and 75 dh", "pen: QR 3 and 0 dh book: QR 4 and 50 dh"]}]}
+  "answer": "Pen: QR 2 and 25 dh book: QR 3 and 75 dh · pen: QR 4 and 0 dh book: QR 5 and 50 dh. Any price works for the pen. Add QR 1 and 50 dh.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["pen: QR 2 and 25 dh book: QR ? and ? dh"]}]], "write": [{"k": "eq", "rows": ["pen: QR 2 and 25 dh book: QR ? and ? dh"]}, {"k": "eq", "rows": ["pen: QR 2 and 25 dh book: QR 3 and ? dh"]}, {"k": "eq", "rows": ["pen: QR 2 and 25 dh book: QR 3 and 75 dh"]}, {"k": "eq", "rows": ["pen: QR 2 and 25 dh book: QR 3 and 75 dh", "pen: QR 4 and 0 dh book: QR 5 and 50 dh"]}]}
  },
  "ido-0": {
   "goal": "We find: how much the book costs.",
@@ -453,6 +457,7 @@
   "pic": {"fp": "1dli7vw", "first": true, "make": [["Take a QR 10 note. This is all the money.", {"k": "gk", "p": [["mon", ["n10"]]]}], ["Exchange it for 10 notes of QR 1.", {"k": "gk", "p": [["mon", ["n1", "n1", "n1", "n1", "n1", "n1", "n1", "n1", "n1", "n1"]]]}], ["Exchange 1 of these notes for 100 dh in coins.", {"k": "gk", "p": [["mon", ["n1", "n1", "n1", "n1", "n1", "n1", "n1", "n1", "n1", "c50", "c25", "c10", "c10", "c5"]]]}], ["Pay for the ball: QR 3 and 85 dh. How much is left?", {"k": "gk", "p": [["mon", ["n1", "n1", "n1", "n1", "n1", "n1", "n1", "n1", "n1", "c50", "c25", "c10", "c10", "c5"], {"x": [6, 7, 8, 9, 10, 11]}]]}]], "see": [["QR 10 is 1,000 dh. Draw a bar for all the money.", {"k": "bar", "rows": [{"top": "1,000 dh", "parts": [[1000, "QR 10", "o"]]}]}], ["The ball costs QR 3 and 85 dh. That is 385 dh. Mark this part.", {"k": "bar", "rows": [{"top": "1,000 dh", "parts": [[385, "385 dh", "o"], [615, "", "w"]]}]}], ["The ? part is the change. Do you add or take away to find it?", {"k": "bar", "rows": [{"top": "1,000 dh", "parts": [[385, "385 dh", "o"], [615, "?", "w"]]}]}], ["So circle the calculation that finds the ? part.", [{"k": "bar", "rows": [{"top": "1,000 dh", "parts": [[385, "385 dh", "o"], [615, "?", "w"]]}]}, {"k": "gk", "p": [["opt", ["a) 385 dh − 1,000 dh", "b) 1,000 dh + 385 dh", "c) 1,000 dh − 385 dh"], {"per": 1, "z": 24}]]}]]], "write": [{"k": "bar", "rows": [{"top": "1,000 dh", "parts": [[385, "385 dh", "o"], [615, "", "w"]]}]}, [{"k": "bar", "rows": [{"top": "1,000 dh", "parts": [[385, "385 dh", "o"], [615, "?", "w"]]}]}, {"k": "eq", "rows": ["1,000 − 385 = ?"]}], [{"k": "bar", "rows": [{"top": "1,000 dh", "parts": [[385, "385 dh", "o"], [615, "615 dh", "b"]]}]}, {"k": "eq", "rows": ["1,000 − 385 = 615"]}], [{"k": "bar", "rows": [{"top": "1,000 dh", "parts": [[385, "385 dh", "o"], [615, "615 dh", "b"]]}]}, {"k": "eq", "rows": ["615 dh = 600 dh + 15 dh"]}], [{"k": "bar", "rows": [{"top": "1,000 dh", "parts": [[385, "385 dh", "o"], [615, "615 dh", "b"]]}]}, {"k": "gk", "p": [["eq", "QR {b:6} and {b:15} dh", 36]]}]]}
  },
  "youdo-9": {
+  "asks": {"n": 5, "3": "What is the gap? Is it the same as Dana's?"},
   "goal": "We decide: is the ball QR 3 and 35 dh cheaper?",
   "steps": [
    "Find the gap between the 2 prices.",

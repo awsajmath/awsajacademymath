@@ -15,6 +15,7 @@
   "answer": "7 × 2 = 14."
  },
  "warm-1": {
+  "asks": {"n": 3, "1": "How many jumps of 10 did we make to 40?"},
   "goal": "We find: 40 ÷ 10 = ?",
   "steps": [
    "Count up in 10s to 40: 10, 20, 30, 40.",
@@ -78,6 +79,7 @@
   "answer": "2 × 8 = 16."
  },
  "pre-1": {
+  "asks": {"n": 3, "1": "How many jumps of 8 did we make to 16?"},
   "goal": "We find: 16 ÷ 8 = ?",
   "steps": [
    "Count up in 8s to 16: 8, 16.",
@@ -144,6 +146,7 @@
   "fill": ["32", "40", "48", "56", "64"]
  },
  "ido-1": {
+  "asks": {"n": 6, "3": "How many groups of 8 are in 24?"},
   "goal": "We find: 2 × facts and 2 ÷ facts for 3 rows of 8.",
   "steps": [
    "Count the rows: 3. Each row has 8.",
@@ -181,6 +184,7 @@
   "keep": [{"k": "arr", "r": 5, "c": 8, "as": "dot", "top": "5 × 8 = 40"}, {"k": "arr", "r": 7, "c": 8, "as": "dot", "rcuts": [5], "top": "5 rows and 2 more rows"}, {"k": "line", "lo": 0, "hi": 56, "step": 8, "lab": 8, "jumps": [[0, 40, "5 × 8"], [40, 48, "+8"], [48, 56, "+8"]], "ring": [56]}, {"k": "line", "lo": 0, "hi": 56, "step": 8, "lab": 8, "jumps": [[40, 32, "−8"]], "ring": [32]}, {"k": "eq", "rows": ["40 + 16 = 56", "40 − 8 = 32"]}]
  },
  "wedo-0": {
+  "asks": {"n": 4, "1": "Start at 0. What numbers does Amir land on?"},
   "goal": "We find: where does Amir end after 7 jumps of 8?",
   "steps": [
    "Amir starts at 0.",
@@ -214,6 +218,7 @@
   "answer": "6 × 8 = 48, 7 × 8 = 56, and 72 ÷ 8 = 9."
  },
  "wedo-2": {
+  "asks": {"n": 4, "1": "5 groups of 8: do we add 5 and 8 or multiply?"},
   "goal": "We find: how many people in 5 boats with 8 in each?",
   "steps": [
    "There are 5 boats. Each boat has 8 people.",
@@ -230,6 +235,7 @@
   "answer": "There are 40 people."
  },
  "wedo-3": {
+  "asks": {"n": 5, "3": "We count 8, 16, 24, 32. How many 8s make 32?"},
   "goal": "We decide: is Khadija right that 32 is in the 4 and 8 times-tables?",
   "steps": [
    "Count in 4s to 32: 4, 8, 12, 16, 20, 24, 28, 32.",
@@ -299,6 +305,7 @@
   "answer": "4 × 8 = 32 and 8 × 8 = 64."
  },
  "youdo-2": {
+  "asks": {"n": 4, "2": "What do we say when we count in 8s, 4 times?"},
   "goal": "We find: how many in 4 groups of 8?",
   "steps": [
    "Count the groups: 4.",
@@ -331,6 +338,7 @@
   "keep": [0, 1, {"k": "gk", "p": [["eq", "[40] ÷ 8 = 5", 40], ["eq", "8 × [10] = 80", 40]]}]
  },
  "youdo-4": {
+  "asks": {"n": 4, "1": "There are 8 equal rows of 4. What do we multiply?"},
   "goal": "We find: how many seeds does Ali plant?",
   "steps": [
    "Ali plants 8 rows. Each row has 4 seeds.",
@@ -347,6 +355,7 @@
   "answer": "Ali plants 32 seeds."
  },
  "youdo-5": {
+  "asks": {"n": 6, "3": "Look at the count in 8s. Is 48 there?"},
   "goal": "We decide: which number is in the 8 times-table? We circle 1.",
   "steps": [
    "Count in 8s: 8, 16, 24, 32, 40, 48, 56, 64.",
@@ -364,6 +373,7 @@
   "answer": "48 is in the 8 times table, so the answer is b) 48."
  },
  "youdo-6": {
+  "asks": {"n": 4, "0": "10 × 8 = 80. How can we use it for 9 × 8?"},
   "goal": "We decide: true or false: 9 × 8 = 72, 64 ÷ 8 = 7, 6 × 8 = 8 × 6.",
   "steps": [
    "Check 9 × 8. 10 × 8 = 80. 80 − 8 = 72. True.",
@@ -432,6 +442,7 @@
   "keep": [[{"k": "arr", "r": 10, "c": 8, "h": 210}, {"k": "eq", "rows": ["10 × 8 = 80"]}], [{"k": "arr", "r": 10, "c": 8, "xo": 8, "h": 210}, {"k": "eq", "rows": ["9 × 8 = ?"]}], {"k": "line", "lo": 0, "hi": 80, "step": 8, "jumps": [[0, 80, "10 × 8"], [80, 72, "−8", "b"]], "ring": [72]}, [{"k": "line", "lo": 0, "hi": 80, "step": 8, "jumps": [[0, 80, "10 × 8"], [80, 72, "−8", "b"]], "ring": [72], "h": 200}, {"k": "eq", "rows": ["80 − 8 = 72", "9 × 8 = 72"]}]]
  },
  "youdo-8": {
+  "asks": {"n": 4, "1": "There are 9 equal groups of 8. What do we multiply?"},
   "goal": "We find: how many children at 9 tables with 8 at each?",
   "steps": [
    "There are 9 tables. Each table has 8 children.",

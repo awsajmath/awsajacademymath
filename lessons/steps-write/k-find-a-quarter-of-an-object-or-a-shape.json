@@ -1,5 +1,6 @@
 {
  "exit-0": {
+  "asks": {"n": 5, "3": "How many parts do we color?"},
   "goal": "We find: how to split the rectangle into 4 equal parts and color a fourth.",
   "steps": [
    "Draw 1 line up and down through the middle.",
@@ -20,6 +21,7 @@
   "keep": [-1, -1, -1, -1, -1]
  },
  "exit-1": {
+  "asks": {"n": 4, "2": "How many of the parts are colored?"},
   "goal": "We decide: is a fourth colored?",
   "steps": [
    "Count the parts: 4.",
@@ -39,6 +41,7 @@
   "keep": [-1, -1, -1, -1]
  },
  "ido-0": {
+  "asks": {"n": 5, "2": "How many parts do 2 lines make?"},
   "goal": "We find: how to split the circle into 4 equal parts with 2 lines.",
   "steps": [
    "Draw 1 line up and down through the middle.",
@@ -57,6 +60,7 @@
   "answer": "Draw 1 line up and down and 1 line across, both through the middle."
  },
  "ido-1": {
+  "asks": {"n": 5, "2": "How many strips are one fourth?"},
   "goal": "We find: a fourth of the rectangle, and color it.",
   "steps": [
    "Count the strips: 4.",
@@ -74,6 +78,7 @@
   "answer": "Color any 1 of the 4 equal strips."
  },
  "pre-0": {
+  "asks": {"n": 3, "1": "How many parts can you count?"},
   "goal": "We find: how many equal parts.",
   "steps": [
    "Touch each part once.",
@@ -88,6 +93,7 @@
   "answer": "There are 4 equal parts."
  },
  "pre-1": {
+  "asks": {"n": 5, "3": "Are part 1 and part 2 equal?"},
   "goal": "We decide: are the parts equal?",
   "steps": [
    "Look at each part.",
@@ -103,6 +109,7 @@
   "answer": "No, the parts are not equal."
  },
  "pre-2": {
+  "asks": {"n": 4, "1": "Are the 4 parts the same size?"},
   "goal": "We decide: is a fourth colored?",
   "steps": [
    "Count the parts: 4.",
@@ -120,6 +127,7 @@
   "answer": "Yes, a fourth is colored."
  },
  "wedo-0": {
+  "asks": {"n": 5, "2": "How can we make 4 parts now?"},
   "goal": "We find: how to split the pizza into fourths.",
   "steps": [
    "Fourths means 4 equal parts.",
@@ -138,6 +146,7 @@
   "answer": "2 lines through the middle split the pizza into 4 equal parts."
  },
  "wedo-1": {
+  "asks": {"n": 5, "2": "How many triangles are one fourth?"},
   "goal": "We find: a fourth of the square, and color it.",
   "steps": [
    "Count the triangles: 4.",
@@ -155,6 +164,7 @@
   "answer": "Color any 1 of the 4 triangles."
  },
  "wedo-2": {
+  "asks": {"n": 5, "2": "How many parts are a fourth?"},
   "goal": "We decide: is Hamad right that all 4 colored parts are a fourth?",
   "steps": [
    "Count the parts: 4.",
@@ -173,6 +183,7 @@
   "answer": "Circle False, because Hamad colored the whole, not a fourth."
  },
  "wedo-3": {
+  "asks": {"n": 4, "1": "Are the parts the same size?"},
   "goal": "We decide: is a fourth colored, and are the parts equal?",
   "steps": [
    "Count the parts: 4.",
@@ -190,6 +201,7 @@
   "answer": "No, a fourth is not colored, because the parts are not equal."
  },
  "youdo-0": {
+  "asks": {"n": 4, "2": "How many parts do we color?"},
   "goal": "We find: a fourth of the circle, and color it.",
   "steps": [
    "Count the parts: 4.",
@@ -206,6 +218,7 @@
   "answer": "Color 1 of the 4 equal parts."
  },
  "youdo-1": {
+  "asks": {"n": 4, "2": "How many small squares do we color?"},
   "goal": "We find: a fourth of the square, and color it.",
   "steps": [
    "Count the small squares: 4.",
@@ -222,6 +235,7 @@
   "answer": "Color 1 of the 4 small squares."
  },
  "youdo-2": {
+  "asks": {"n": 5, "2": "Where do we draw the next line?"},
   "goal": "We find: how to split the sandwich into fourths.",
   "steps": [
    "Fourths means 4 equal parts.",
@@ -239,6 +253,7 @@
   "answer": "2 lines through the middle split the sandwich into 4 equal parts."
  },
  "youdo-3": {
+  "asks": {"n": 4, "1": "Does B have 4 equal parts?"},
   "goal": "We decide: which shape shows a fourth?",
   "steps": [
    "Look at A: the parts are not equal. No.",
@@ -256,6 +271,7 @@
   "answer": "B shows a fourth, so circle B."
  },
  "youdo-4": {
+  "asks": {"n": 5, "2": "How can 2 parts become 4 parts?"},
   "goal": "We find: how to split the chocolate bar into fourths.",
   "steps": [
    "Fourths means 4 equal parts.",
@@ -272,6 +288,7 @@
   "answer": "Draw 3 lines to make 4 equal strips (or 2 lines, 1 each way, to make 4 equal parts)."
  },
  "youdo-5": {
+  "asks": {"n": 5, "2": "Is the middle triangle the same size?"},
   "goal": "We find: a fourth of the triangle, and color it.",
   "steps": [
    "Count the small triangles: 4.",
@@ -289,6 +306,7 @@
   "answer": "Color 1 of the 4 small triangles."
  },
  "youdo-6": {
+  "asks": {"n": 6, "2": "What is another way to make 4 parts?"},
   "goal": "We find: 2 different ways to show a fourth.",
   "steps": [
    "Square 1: draw 2 lines through the middle, up and across.",
@@ -333,6 +351,7 @@
   }
  },
  "youdo-7": {
+  "asks": {"n": 4, "1": "Are all the parts the same size?"},
   "goal": "We decide: is Majid right, and are the parts equal?",
   "steps": [
    "Count the parts: 4.",
@@ -365,6 +384,7 @@
   "answer": "4 + 4 = 8."
  },
  "warm-1": {
+  "asks": {"n": 3, "1": "Which line goes further?"},
   "goal": "We decide: which line is longer?",
   "steps": [
    "They start at the same line.",
@@ -420,6 +440,7 @@
   "fill": ["15"]
  },
  "youdo-8": {
+  "asks": {"n": 4, "2": "How many equal parts are there now?"},
   "goal": "We find: our own problem that works.",
   "steps": [
    "Draw a rectangle.",
@@ -434,6 +455,6 @@
    "A fourth is colored."
   ],
   "answer": "A fourth is colored. 4 parts the same size. 1 part is colored.",
-  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, {"k": "own", "marks": [["paint", "M180 35h140v90h-140z", "r"], ["path", "M180 35h280v180h-280zM320 35v180M180 125h280", "k"]]}]}
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own", "marks": [["path", "M180.0,35.0H460.0V215.0H180.0Z", "k"]]}, {"k": "own", "marks": [["path", "M180 35h280v180h-280zM320 35v180M180 125h280", "k"]]}, {"k": "own", "marks": [["paint", "M180 35h140v90h-140z", "r"], ["path", "M180 35h280v180h-280zM320 35v180M180 125h280", "k"]]}, {"k": "own", "marks": [["paint", "M180 35h140v90h-140z", "r"], ["path", "M180 35h280v180h-280zM320 35v180M180 125h280", "k"]]}]}
  }
 }

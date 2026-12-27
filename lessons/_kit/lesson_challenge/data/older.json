@@ -1,0 +1,794 @@
+{
+ "g1-four-operations-with-mass": {
+  "e2": {
+   "mode": "swap",
+   "q": "youdo-7",
+   "slide": 25,
+   "p": "Each bag is 5 kg. The total is more than 12 kg. Find 2 ways.",
+   "lines": [
+    "{3} bags = {15} kg",
+    "{4} bags = {20} kg"
+   ],
+   "test": "v[1]==5*v[0] and v[1]>12",
+   "find": "[(k,5*k) for k in range(3,11)]",
+   "also": "Any number of bags from 3 up works.",
+   "say": "Count in 5s to find the total mass.",
+   "ask": "Is 2 bags enough? Count in 5s.",
+   "mistake": "Writes 2 bags. 10 kg is less than 12 kg.",
+   "steps": [
+    "Count in 5s: 5, 10, 15.",
+    "15 kg is more than 12 kg.",
+    "That is 3 bags.",
+    "So 3 bags are 15 kg."
+   ],
+   "why": "Each bag adds 5 kg more."
+  }
+ },
+ "g1-introduce-the-multiplication-symbol": {
+  "e2": {
+   "mode": "swap",
+   "q": "youdo-7",
+   "slide": 24,
+   "p": "Draw 12 dots in equal groups. Find 2 ways. Write the multiplications.",
+   "lines": [
+    "{3} × {4} = 12",
+    "{2} × {6} = 12"
+   ],
+   "draw": {
+    "blank": 2
+   },
+   "test": "v[0]*v[1]==12",
+   "find": "[(a,12//a) for a in (1,2,3,4,6,12)]",
+   "also": "4 × 3, 6 × 2, 1 × 12 and 12 × 1 work too.",
+   "say": "Groups times how many in each group.",
+   "ask": "Does each group have the same number of dots?",
+   "mistake": "Draws groups that are not equal.",
+   "steps": [
+    "Draw 3 groups.",
+    "Put 1 dot in each group. Go on to 12 dots.",
+    "There are 4 dots in each group.",
+    "So 3 × 4 = 12."
+   ],
+   "why": "× means equal groups."
+  }
+ },
+ "g1-recognise-tens-and-ones": {
+  "e2": {
+   "mode": "swap",
+   "q": "youdo-8",
+   "slide": 26,
+   "p": "Use 2 cards. Make a number with more tens than ones. Find 3 ways.",
+   "lines": [
+    "{3} tens {2} ones = {32}",
+    "{5} tens {2} ones = {52}",
+    "{5} tens {3} ones = {53}"
+   ],
+   "draw": {
+    "cards": [
+     "2",
+     "3",
+     "5"
+    ]
+   },
+   "test": "v[0]*10+v[1]==v[2] and v[0]>v[1] and v[0] in (2,3,5) and v[1] in (2,3,5)",
+   "find": "[(a,b) for a in (2,3,5) for b in (2,3,5) if a>b]",
+   "count": 3,
+   "also": "These are the only 3 ways.",
+   "say": "The first digit is the tens.",
+   "ask": "Which digit shows the tens?",
+   "mistake": "Makes 23. It has 2 tens and 3 ones.",
+   "steps": [
+    "Pick 2 cards: 3 and 2.",
+    "Put the greater one in the tens: 3 tens.",
+    "The other one is the ones: 2 ones.",
+    "So 3 tens and 2 ones make 32."
+   ],
+   "why": "The place of a digit tells its value."
+  }
+ },
+ "g1-bonds-to-100-tens": {
+  "e2": {
+   "mode": "swap",
+   "q": "youdo-7",
+   "slide": 25,
+   "p": "Use 3 different tens. Make 100. Find 2 ways.",
+   "lines": [
+    "{20} + {30} + {50} = 100",
+    "{10} + {30} + {60} = 100"
+   ],
+   "test": "sum(v)==100 and len(set(v))==3 and all(x%10==0 and x>0 for x in v)",
+   "find": "[(a,b,100-a-b) for a in range(10,100,10) for b in range(a+10,100,10) if 100-a-b>b]",
+   "also": "10 + 20 + 70 and 10 + 40 + 50 work too.",
+   "say": "The 3 numbers must make 10 tens.",
+   "ask": "Which 3 numbers make 10?",
+   "mistake": "Uses the same number 2 times.",
+   "steps": [
+    "Think of ones first: 2 + 3 + 5 = 10.",
+    "Make each number tens: 20, 30 and 50.",
+    "2 tens + 3 tens + 5 tens = 10 tens.",
+    "So 20 + 30 + 50 = 100."
+   ],
+   "why": "10 tens make 100."
+  }
+ },
+ "g1-multiplication-sentences": {
+  "e2": {
+   "mode": "swap",
+   "q": "youdo-7",
+   "slide": 24,
+   "p": "Use 2 cards. Make an answer greater than 12. Find 2 ways.",
+   "lines": [
+    "{3} × {5} = {15}",
+    "{4} × {5} = {20}"
+   ],
+   "draw": {
+    "cards": [
+     "2",
+     "3",
+     "4",
+     "5"
+    ]
+   },
+   "test": "v[0]*v[1]==v[2] and v[2]>12 and v[0]!=v[1]",
+   "find": "[(a,b) for a in (2,3,4,5) for b in (2,3,4,5) if a!=b and a*b>12]",
+   "also": "5 × 3 = 15 and 5 × 4 = 20 work too.",
+   "say": "Greater numbers make a greater answer.",
+   "ask": "Is your answer greater than 12?",
+   "mistake": "Uses 3 × 4. The answer is 12, not greater.",
+   "steps": [
+    "Pick 2 cards: 3 and 5.",
+    "3 groups of 5: count in 5s to 15.",
+    "15 is greater than 12.",
+    "So 3 × 5 = 15 works."
+   ],
+   "why": "More groups, or bigger groups, make a greater answer."
+  }
+ },
+ "g1-word-problems-put-together-and-take-apart": {
+  "y2": {
+   "mode": "swap",
+   "q": "youdo-3",
+   "slide": 17,
+   "p": "Ali has 11 cars. More are in the box than on the floor. Find 3 ways.",
+   "lines": [
+    "box {6} + floor {5} = 11",
+    "box {8} + floor {3} = 11",
+    "box {10} + floor {1} = 11"
+   ],
+   "test": "v[0]+v[1]==11 and v[0]>v[1]",
+   "find": "[(a,11-a) for a in range(6,11)]",
+   "also": "7 and 4, and 9 and 2, work too.",
+   "say": "The 2 parts make 11.",
+   "ask": "Are there more cars in the box?",
+   "mistake": "Writes 5 in the box and 6 on the floor.",
+   "steps": [
+    "Pick a number for the box: 6.",
+    "Count on to 11: 5 more.",
+    "6 is more than 5, so the box has more.",
+    "So 6 + 5 = 11 works."
+   ],
+   "why": "One whole can be made of many pairs of parts."
+  }
+ },
+ "g2-draw-polygons": {
+  "y2": {
+   "mode": "swap",
+   "q": "youdo-6",
+   "slide": 18,
+   "p": "Draw 2 different shapes. Each has 4 sides. They are not rectangles.",
+   "draw": {
+    "dots": [
+     13,
+     6
+    ]
+   },
+   "open": "Each shape is closed and has 4 straight sides. It does not have 4 square corners.",
+   "also": "Check: 4 straight sides. The corners are not all square.",
+   "say": "4 sides and 4 vertices.",
+   "ask": "Does it have 4 square corners?",
+   "mistake": "Draws a square. A square is a rectangle too.",
+   "steps": [
+    "Draw a long side at the bottom.",
+    "Draw a shorter side above it.",
+    "Join the ends with a ruler.",
+    "So the shape has 4 sides, and it is not a rectangle."
+   ],
+   "why": "Any closed shape with 4 straight sides has 4 vertices."
+  }
+ },
+ "g2-estimate-on-a-number-line-to-1000": {
+  "e2": {
+   "mode": "swap",
+   "q": "youdo-9",
+   "slide": 27,
+   "p": "Halfway between 2 numbers is 500. What could the numbers be? Find 2 ways.",
+   "lines": [
+    "400 and {600}",
+    "{300} and {700}"
+   ],
+   "draw": {
+    "line": [
+     0,
+     1000,
+     100
+    ]
+   },
+   "test": "v[-1]==600 if len(v)==1 else v[0]+v[1]==1000 and v[0]<500",
+   "find": "[(500-k,500+k) for k in range(50,550,50)]",
+   "also": "200 and 800, 100 and 900, and 450 and 550 work too.",
+   "say": "Both numbers are the same distance from 500.",
+   "ask": "How far is 400 from 500?",
+   "mistake": "Writes 400 and 500. Then 500 is not in the middle.",
+   "steps": [
+    "Find 400 and 500 on the line.",
+    "400 is 100 less than 500.",
+    "Go the same distance to the right: 600.",
+    "So 500 is halfway between 400 and 600."
+   ],
+   "why": "Halfway is the same distance from both numbers."
+  }
+ },
+ "g2-link-multiplication-and-division": {
+  "e2": {
+   "mode": "swap",
+   "q": "youdo-7",
+   "slide": 22,
+   "p": "The counters are tens. Draw equal rows. Write 2 facts.",
+   "lines": [
+    "{2} × {30} = {60}",
+    "{60} ÷ {2} = {30}"
+   ],
+   "draw": {
+    "blank": 1
+   },
+   "test": "(v[0]*v[1]==v[2] or v[0]==v[1]*v[2])",
+   "find": "[(r,10*c) for r in range(2,5) for c in range(2,6)]",
+   "also": "Any equal rows work. 3 rows of 4 tens: 3 × 40 = 120.",
+   "say": "Multiplication and division use the same array.",
+   "ask": "How many tens are in each row?",
+   "mistake": "Counts each counter as 1, not as 10.",
+   "steps": [
+    "Draw 2 rows with 3 tens in each row.",
+    "Each row is 30. Count all the tens: 60.",
+    "Write the multiplication: 2 × 30 = 60.",
+    "So the division is 60 ÷ 2 = 30."
+   ],
+   "why": "Division takes the same equal rows apart."
+  }
+ },
+ "g2-measure-in-centimetres-and-millimetres": {
+  "y2": {
+   "mode": "swap",
+   "q": "youdo-6",
+   "slide": 17,
+   "p": "Bilal says the glue stick is 6 cm and 4 mm long. Bilal is wrong. Find the right length.",
+   "lines": [
+    "It is {5} cm and {4} mm long."
+   ],
+   "draw": {
+    "pic": "The lesson's ruler with a glue stick above it, from 1 cm to 6 cm and 4 mm."
+   },
+   "test": "v==[5,4]",
+   "find": "[(5,4)]",
+   "closed": true,
+   "intro": "In this problem we find the mistake.",
+   "tier": "Point to the left end of the glue stick. Ask, is it at 0? Then count the centimeters together.",
+   "also": "The glue stick starts at 1, not at 0.",
+   "say": "Start at 0, or count from the start.",
+   "ask": "Where does the glue stick start?",
+   "mistake": "Reads the end mark and does not look at the start.",
+   "steps": [
+    "Look at the left end. It starts at 1 cm, not at 0.",
+    "Count the centimeters from 1 to 6: 5 cm.",
+    "Then there are 4 mm more.",
+    "So the glue stick is 5 cm and 4 mm long."
+   ],
+   "why": "The length is the space between the 2 ends."
+  }
+ },
+ "g3-subtract-two-4-digit-numbers-no-exchange": {
+  "e2": {
+   "mode": "swap",
+   "q": "youdo-7",
+   "slide": 25,
+   "p": "Aisha works out 7,586 − 314 = 4,446. Aisha is wrong. Line up the digits. Find the answer.",
+   "lines": [
+    "7,586 − 314 = {7,272}"
+   ],
+   "draw": {
+    "pic": "The column subtraction Aisha wrote: 314 is under the 7, 5 and 8 of 7,586, not under the ones."
+   },
+   "test": "v[0]==7586-314",
+   "find": "[7272]",
+   "closed": true,
+   "intro": "In this problem we find the mistake.",
+   "tier": "Write 7,586 on squared paper. Ask, where do the 4 ones go? Then subtract together.",
+   "also": "Aisha did not put ones under ones.",
+   "say": "Ones go under ones.",
+   "ask": "Which digit is in the ones place?",
+   "mistake": "Lines up the numbers on the left side.",
+   "steps": [
+    "Look at 314. The 4 is ones.",
+    "Put the 4 under the 6 ones.",
+    "Subtract the ones, tens and hundreds: 2, 7 and 2.",
+    "So 7,586 − 314 = 7,272."
+   ],
+   "why": "We subtract digits that have the same place value."
+  }
+ },
+ "g4-compare-volume": {
+  "y2": {
+   "mode": "swap",
+   "q": "youdo-6",
+   "slide": 19,
+   "p": "Each layer is the same. The volume is greater than 12 cm³ and less than 18 cm³. Find 3 ways.",
+   "lines": [
+    "{7} cubes in a layer × {2} layers = {14} cm³",
+    "{5} cubes in a layer × {3} layers = {15} cm³",
+    "{4} cubes in a layer × {4} layers = {16} cm³"
+   ],
+   "test": "v[0]*v[1]==v[2] and 12<v[2]<18",
+   "find": "[(a,b) for a in range(1,18) for b in range(1,18) if 12<a*b<18]",
+   "also": "8 cubes and 2 layers work too, or 1 layer of 13 cubes.",
+   "say": "Cubes in 1 layer times layers is the volume.",
+   "ask": "How many cubes are in 2 layers?",
+   "mistake": "Uses 12 or 18. The volume must be between them.",
+   "steps": [
+    "Pick a number of layers: 2.",
+    "Pick the cubes in 1 layer: 7.",
+    "2 layers of 7 cubes are 14 cubes.",
+    "So the volume is 14 cm³. It is between 12 and 18."
+   ],
+   "why": "Each layer adds the same number of cubes."
+  }
+ },
+ "g4-multi-step-addition-and-subtraction-problems": {
+  "e2": {
+   "mode": "swap",
+   "q": "youdo-7",
+   "slide": 26,
+   "p": "A shop has 2,000 pens. It sells 100 more on Tuesday than on Monday. Find 2 ways.",
+   "lines": [
+    "Monday {500}, Tuesday {600}, left {900}",
+    "Monday {300}, Tuesday {400}, left {1,300}"
+   ],
+   "test": "v[1]==v[0]+100 and v[2]==2000-v[0]-v[1] and v[2]>=0",
+   "find": "[(m,m+100,1900-2*m) for m in range(100,951,50)]",
+   "also": "Monday can be any number up to 950.",
+   "say": "First find Tuesday. Then find how many are left.",
+   "ask": "How many pens does the shop sell on both days?",
+   "mistake": "Takes away only Tuesday's pens.",
+   "steps": [
+    "Pick a number for Monday: 500.",
+    "Tuesday is 100 more: 600.",
+    "Both days: 500 + 600 = 1,100.",
+    "So 2,000 − 1,100 = 900 pens are left."
+   ],
+   "why": "We take away the pens from both days."
+  }
+ },
+ "g4-problem-solving-with-coordinates": {
+  "e2": {
+   "mode": "swap",
+   "q": "youdo-7",
+   "slide": 24,
+   "p": "One side of a rectangle is drawn. Find the other 2 vertices. Find 2 ways.",
+   "lines": [
+    "({6}, {1}) and ({6}, {5})",
+    "({9}, {1}) and ({9}, {5})"
+   ],
+   "draw": {
+    "pic": "A grid from 0 to 10 across and 0 to 7 up. A line goes from (2, 1) to (2, 5), with both points labeled. Finished: 2 rectangles that share this side, one to x = 6 and one to x = 9."
+   },
+   "test": "v[0]==v[2] and v[1]==1 and v[3]==5 and v[0]!=2",
+   "find": "[x for x in range(0,11) if x!=2]",
+   "also": "Both x-coordinates are the same. The y-coordinates stay 1 and 5.",
+   "say": "Go across. The y-coordinate stays the same.",
+   "ask": "What stays the same when you go straight across?",
+   "mistake": "Uses 2 different x-coordinates. The side is not vertical.",
+   "steps": [
+    "Start at (2, 1). Go 4 squares right: (6, 1).",
+    "Start at (2, 5). Go 4 squares right: (6, 5).",
+    "Join the 4 vertices.",
+    "So the other vertices are (6, 1) and (6, 5)."
+   ],
+   "why": "Sides across from each other in a rectangle are equal."
+  }
+ },
+ "g4-regular-and-irregular-polygons": {
+  "y2": {
+   "mode": "swap",
+   "q": "youdo-6",
+   "slide": 18,
+   "p": "Draw 2 irregular polygons. One has 4 right angles. One has 5 sides.",
+   "draw": {
+    "grid": [
+     14,
+     7
+    ]
+   },
+   "open": "The first is a rectangle that is not a square. The second has 5 sides that are not all equal.",
+   "also": "Check: a square is regular, so it does not work.",
+   "say": "Irregular: the sides or the angles are not all equal.",
+   "ask": "Are all the sides equal? Are all the angles equal?",
+   "mistake": "Draws a square. A square is regular.",
+   "steps": [
+    "Draw a rectangle with a long side and a short side.",
+    "It has 4 right angles, but the sides are not all equal.",
+    "Draw a shape with 5 sides. Make 1 side longer.",
+    "So both polygons are irregular."
+   ],
+   "why": "A regular polygon needs equal sides and equal angles."
+  }
+ },
+ "g4-round-to-check-answers": {
+  "y2": {
+   "mode": "swap",
+   "q": "youdo-6",
+   "slide": 17,
+   "p": "Round to the nearest 10. The estimate is 70 children. How many could be in each class? Find 2 ways.",
+   "lines": [
+    "{32} + {41} → {30} + {40}",
+    "{18} + {52} → {20} + {50}"
+   ],
+   "test": "v[2]+v[3]==70 and v[2]-5<=v[0]<v[2]+5 and v[3]-5<=v[1]<v[3]+5 and v[2]%10==0",
+   "find": "[(a,70-a) for a in range(10,70,10)]",
+   "also": "Check: round each number. The 2 tens add to 70.",
+   "say": "Round first. Then add.",
+   "ask": "Which 2 tens add to 70?",
+   "mistake": "Writes 35 for 30. 35 rounds up to 40.",
+   "steps": [
+    "Find 2 tens that make 70: 30 and 40.",
+    "Pick a number that rounds to 30: 32.",
+    "Pick a number that rounds to 40: 41.",
+    "So 32 + 41 is about 70."
+   ],
+   "why": "Many numbers round to the same ten.",
+   "wide": true
+  }
+ },
+ "g5-shapes-same-area": {
+  "e2": {
+   "mode": "swap",
+   "q": "youdo-7",
+   "slide": 24,
+   "p": "Each square is 1 cm². Draw 2 different shapes with an area of 10 cm². They are not rectangles.",
+   "draw": {
+    "grid": [
+     14,
+     6
+    ]
+   },
+   "open": "Each shape covers 10 squares and is not a rectangle.",
+   "also": "Check: count 10 squares in each shape.",
+   "say": "Different shapes can have the same area.",
+   "ask": "How many squares does your shape cover?",
+   "mistake": "Counts the sides of the shape, not the squares.",
+   "steps": [
+    "Draw a rectangle with 8 squares: 4 by 2.",
+    "Add 2 squares on one side.",
+    "Count all the squares: 8 + 2 = 10.",
+    "So the shape has an area of 10 cm² and is not a rectangle."
+   ],
+   "why": "Area counts the squares inside, not the shape."
+  }
+ },
+ "k-1-more-1-less": {
+  "e2": {
+   "mode": "swap",
+   "q": "youdo-9",
+   "slide": 28,
+   "p": "Circle 2 numbers. One is 1 more than the other.",
+   "draw": {
+    "cards": [
+     "32",
+     "35",
+     "36",
+     "38",
+     "39"
+    ]
+   },
+   "open": "35 and 36 are circled, or 38 and 39.",
+   "also": "35 and 36, or 38 and 39.",
+   "say": "1 more is the next number.",
+   "ask": "What is 1 more than 35? Can you see it?",
+   "mistake": "Circles 36 and 38. 38 is 2 more.",
+   "steps": [
+    "Look at 35.",
+    "Say the next number: 36.",
+    "Find 36 on a card.",
+    "So 36 is 1 more than 35."
+   ],
+   "why": "The next number is always 1 more."
+  }
+ },
+ "k-1-more-and-1-less": {
+  "e2": {
+   "mode": "swap",
+   "q": "youdo-9",
+   "slide": 27,
+   "p": "Pick numbers from the track. Make it true. Find 2 ways.",
+   "lines": [
+    "{14} is 1 more than {13}.",
+    "{18} is 1 more than {17}."
+   ],
+   "draw": {
+    "pic": "A track of 10 boxes with the numbers 11 to 20. Finished: 13 and 14 have a red ring, 17 and 18 have a blue ring."
+   },
+   "test": "v[0]==v[1]+1 and 11<=v[1]<=19",
+   "find": "[k for k in range(11,20)]",
+   "also": "Any 2 numbers next to each other on the track.",
+   "say": "1 more is the next number.",
+   "ask": "Which number comes next on the track?",
+   "mistake": "Writes 13 is 1 more than 14.",
+   "steps": [
+    "Point to 13.",
+    "Go 1 box on: 14.",
+    "14 is 1 more.",
+    "So 14 is 1 more than 13."
+   ],
+   "why": "Each box on the track is 1 more."
+  }
+ },
+ "k-estimate-on-a-number-line-to-50": {
+  "e2": {
+   "mode": "swap",
+   "q": "youdo-9",
+   "slide": 27,
+   "p": "Draw an arrow close to 40. Write the number. Find 2 ways.",
+   "lines": [
+    "It is about {38}.",
+    "It is about {42}."
+   ],
+   "draw": {
+    "pic": "A number line from 30 to 50 with marks at 30, 40 and 50. Finished: a red arrow at 38 and a blue arrow at 42."
+   },
+   "test": "v[0] in (37,38,39,41,42,43)",
+   "find": "[37,38,39,41,42,43]",
+   "also": "Good numbers: 37, 38, 39, 41, 42 and 43.",
+   "say": "Close to 40 is a little less or a little more.",
+   "ask": "Is your arrow before 40 or after 40?",
+   "mistake": "Draws the arrow close to 30.",
+   "steps": [
+    "Find 40 on the line.",
+    "Draw an arrow just before 40.",
+    "It is a little less than 40: 38.",
+    "So the arrow is about 38."
+   ],
+   "why": "Numbers close to 40 are near it on the line."
+  }
+ },
+ "pk-3-d-shapes-in-the-environment": {
+  "e2": {
+   "mode": "swap",
+   "q": "youdo-3",
+   "slide": 20,
+   "p": "Circle 2 things that are the same shape.",
+   "draw": {
+    "pic": "6 things in 2 rows: a ball, a present, a can, an orange, a drum, a number cube. Finished: the ball and the orange are circled."
+   },
+   "open": "2 spheres, 2 cubes or 2 cylinders are circled.",
+   "also": "Ball and orange, box and number cube, or can and drum.",
+   "say": "A ball and an orange are both spheres.",
+   "ask": "Does it roll? Does it have flat faces?",
+   "mistake": "Circles 2 things with the same color or size.",
+   "steps": [
+    "Look at the ball. It is a sphere.",
+    "Find one more sphere: the orange.",
+    "So the ball and the orange are the same shape."
+   ],
+   "why": "Things with the same shape look different but match.",
+   "wide": true
+  }
+ },
+ "pk-compare-capacity": {
+  "e2": {
+   "mode": "swap",
+   "q": "youdo-3",
+   "slide": 20,
+   "p": "Color a cup. Circle a cup that holds more.",
+   "draw": {
+    "pic": "4 cups with a handle on a line, from small to big but mixed: middle, smallest, biggest, big. Finished: the smallest cup is blue and the biggest cup has a red ring."
+   },
+   "open": "The circled cup is bigger than the colored cup.",
+   "also": "The circled cup must be bigger than the colored cup.",
+   "say": "The bigger cup holds more.",
+   "ask": "Which cup needs more water to fill it?",
+   "mistake": "Colors the biggest cup. No cup holds more.",
+   "steps": [
+    "Color a small cup.",
+    "Look for a bigger cup.",
+    "So the bigger cup holds more."
+   ],
+   "why": "A bigger cup has more room inside.",
+   "wide": true
+  }
+ },
+ "pk-copy-2-d-shape-pictures": {
+  "e2": {
+   "mode": "swap",
+   "q": "youdo-3",
+   "slide": 20,
+   "p": "Draw 2 more shapes. Then copy the picture.",
+   "draw": {
+    "pic": "2 boxes. The first has a big square with a triangle roof. The second is empty. Finished: a circle window and a rectangle door in the first box, and the same house in the second box."
+   },
+   "open": "The first picture has 2 more shapes. The copy has the same shapes in the same places.",
+   "also": "Any 2 shapes work. The 2 pictures must match.",
+   "say": "Same shapes, same places.",
+   "ask": "Where is this shape in your copy?",
+   "mistake": "Copies the shapes but puts them in different places.",
+   "steps": [
+    "Draw a door and a window.",
+    "Copy the square, then the roof.",
+    "Copy the door and the window.",
+    "So both pictures are the same."
+   ],
+   "why": "A copy has the same shapes in the same places.",
+   "wide": true
+  }
+ },
+ "pk-create-own-maps-and-plans-from-story-situations": {
+  "e2": {
+   "mode": "swap",
+   "q": "youdo-3",
+   "slide": 20,
+   "p": "Draw 2 different ways to the house.",
+   "draw": {
+    "pic": "A green map. A child on the left, a house on the right, and 3 trees in the middle. Finished: a red path that goes over the trees and a blue path that goes under the trees."
+   },
+   "open": "2 lines go from the child to the house. They go different ways.",
+   "also": "Both lines start at the child and end at the house.",
+   "say": "Start here. End at the house.",
+   "ask": "Can you go another way?",
+   "mistake": "Draws the same line 2 times.",
+   "steps": [
+    "Start at the child. Go over the trees to the house.",
+    "Start again. Go under the trees to the house.",
+    "So there are 2 ways to the house."
+   ],
+   "why": "There can be more than one way to a place."
+  }
+ },
+ "pk-explore-height": {
+  "e2": {
+   "mode": "swap",
+   "q": "youdo-3",
+   "slide": 20,
+   "p": "Color 1 tower taller. Color 1 tower shorter.",
+   "draw": {
+    "pic": "A grid 7 squares tall. A purple tower 4 squares high is in the middle. There is room for a tower on each side. Finished: a red tower 6 high on the left and a blue tower 2 high on the right."
+   },
+   "open": "One tower is more than 4 squares high. The other is less than 4 squares high.",
+   "also": "Taller: 5, 6 or 7 squares. Shorter: 1, 2 or 3.",
+   "say": "This tower is taller. This tower is shorter.",
+   "ask": "Does it go higher than the purple tower?",
+   "mistake": "Colors a tower the same height.",
+   "steps": [
+    "Look at the top of the purple tower.",
+    "Color a tower that goes higher.",
+    "Color a tower that stops lower.",
+    "So one is taller and one is shorter."
+   ],
+   "why": "We look at the tops when the bottoms are level.",
+   "wide": true
+  }
+ },
+ "pk-identify-and-name-shapes-with-4-sides": {
+  "e2": {
+   "mode": "swap",
+   "q": "youdo-3",
+   "slide": 22,
+   "p": "Color the shapes with 4 sides. Draw 1 more.",
+   "draw": {
+    "pic": "A row of 5 shapes: a square, a triangle, a tall rectangle, a circle, a square that is turned. Then an empty box. Finished: the 3 shapes with 4 sides are yellow, and a wide rectangle is drawn in the box."
+   },
+   "open": "The square, the rectangle and the turned square are colored. The new shape has 4 straight sides.",
+   "also": "There are 3 to color. Count 4 sides on the new one.",
+   "say": "Count the sides: 1, 2, 3, 4.",
+   "ask": "Is it still a square when it is turned?",
+   "mistake": "Does not color the turned square.",
+   "steps": [
+    "Count the sides of each shape.",
+    "Color each shape with 4 sides.",
+    "Draw one more shape with 4 sides.",
+    "So all these shapes have 4 sides."
+   ],
+   "why": "A shape keeps its 4 sides when it is turned."
+  }
+ },
+ "pk-make-arrangements-of-10": {
+  "e2": {
+   "mode": "swap",
+   "q": "youdo-5",
+   "slide": 23,
+   "p": "Draw 10 dots 2 ways. Count each one.",
+   "draw": {
+    "blank": 2
+   },
+   "open": "Each box has 10 dots. The 2 boxes look different.",
+   "also": "Any 2 ways work. Each box has 10 dots.",
+   "say": "It looks different. It is still 10.",
+   "ask": "How do you know this one is 10?",
+   "mistake": "Draws a different number of dots in the second box.",
+   "steps": [
+    "Draw 10 dots in 2 rows.",
+    "Draw 10 dots in a different way.",
+    "Count each box: 10 and 10.",
+    "So both boxes have 10 dots."
+   ],
+   "why": "Moving the dots does not change how many."
+  }
+ },
+ "pk-my-day-and-night": {
+  "e2": {
+   "mode": "swap",
+   "q": "youdo-3",
+   "slide": 19,
+   "p": "Draw 2 things you do at night: first, then.",
+   "draw": {
+    "boxes": [
+     "first",
+     "then"
+    ]
+   },
+   "open": "2 things we do at night, in the order the child does them.",
+   "also": "Night things: pajamas, a story, brush teeth, go to bed.",
+   "say": "First I brush my teeth. Then I sleep.",
+   "ask": "What do you do before you go to bed?",
+   "mistake": "Draws a day thing, like going to school.",
+   "steps": [
+    "Think of night. Draw what you do first.",
+    "Draw what you do after that.",
+    "So first I brush my teeth, then I sleep."
+   ],
+   "why": "First comes before then."
+  }
+ },
+ "pk-sort-objects-to-a-type": {
+  "e2": {
+   "mode": "swap",
+   "q": "youdo-4",
+   "slide": 22,
+   "p": "Color 3 that go together. Say why.",
+   "draw": {
+    "pic": "6 things, not colored: a leaf, a car, a leaf, a car, a leaf, a car. They are mixed in 2 rows. Finished: the 3 leaves are green."
+   },
+   "open": "3 leaves or 3 cars are colored.",
+   "also": "3 leaves go together. 3 cars go together too.",
+   "say": "These are all leaves.",
+   "ask": "What is the same about these 3?",
+   "mistake": "Colors 2 leaves and 1 car.",
+   "steps": [
+    "Find a leaf. Color it.",
+    "Find 2 more leaves.",
+    "So the 3 leaves go together."
+   ],
+   "why": "Things of one type go together.",
+   "wide": true
+  }
+ },
+ "pk-subitise-0-to-5": {
+  "e2": {
+   "mode": "swap",
+   "q": "youdo-4",
+   "slide": 21,
+   "p": "Draw 4 dots on each plate. Make them look different.",
+   "draw": {
+    "pic": "2 big empty plates side by side. Finished: 4 dots in a square on the first plate, and 4 dots in a row on the second plate."
+   },
+   "open": "Each plate has 4 dots. The 2 plates look different.",
+   "also": "Any 2 patterns work. Each plate has 4 dots.",
+   "say": "I see 4. I see 4 here too.",
+   "ask": "Can you see 4 without counting?",
+   "mistake": "Draws the same pattern 2 times.",
+   "steps": [
+    "Draw 4 dots in a square.",
+    "Draw 4 dots in a row.",
+    "So both plates have 4 dots."
+   ],
+   "why": "4 is still 4 in a new pattern.",
+   "wide": true
+  }
+ }
+}

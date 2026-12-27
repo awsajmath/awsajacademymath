@@ -460,6 +460,7 @@
   "fill": ["5", "900°", "6", "1,080°"]
  },
  "youdo-0": {
+  "asks": {"n": 4, "3": "How many triangles do the 3 lines make?"},
   "goal": "We find: how many triangles are in the hexagon.",
   "steps": [
    "Start at A. Draw a line to each far vertex.",

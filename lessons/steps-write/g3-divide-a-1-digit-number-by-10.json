@@ -1,5 +1,6 @@
 {
  "warm-3": {
+  "asks": {"n": 3, "1": "Count on from 25. Where do we stop?"},
   "goal": "We find: the total of 25 dh, 25 dh, 10 dh and 5 dh.",
   "steps": [
    "Start with the biggest coin: 25 dh.",
@@ -211,6 +212,7 @@
   "makePics": [{"k": "pv", "cols": "O . t", "cnt": [{"O": 9}, {}]}, {"k": "pv", "cols": "O . t", "cnt": [{"O": 9}, {"t": 1}], "gone": {"O": 1}}, {"k": "pv", "cols": "O . t", "cnt": [{"O": 9}, {"t": 9}], "gone": {"O": 9}, "hl": ["t"]}, {"k": "pv", "cols": "O . t", "cnt": [{"t": 9}], "rows": ["?.?"]}]
  },
  "ido-2": {
+  "asks": {"n": 5, "2": "Which place is to the right of the ones?"},
   "goal": "We find: 3 ÷ 10 on the place value chart.",
   "steps": [
    "Write 3 in the ones.",
@@ -244,6 +246,7 @@
   "fill": ["3"]
  },
  "wedo-2": {
+  "asks": {"n": 4, "2": "Are 4 tenths and 0.4 the same number?"},
   "goal": "We decide: who is correct, Dana, Ahmed, both or neither.",
   "steps": [
    "Try 4 ÷ 10 Dana's way: 4 tenths.",
@@ -309,6 +312,7 @@
   "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["0.3 < ? ÷ 10 < 0.8"]}]], "write": [{"k": "eq", "rows": ["0.3 < ? ÷ 10 < 0.8"]}, {"k": "eq", "rows": ["0.3 < ? ÷ 10 < 0.8"]}, {"k": "eq", "rows": ["0.3 < ? ÷ 10 < 0.8"]}, {"k": "eq", "rows": ["0.3 < ? ÷ 10 < 0.8"]}]}
  },
  "youdo-4": {
+  "asks": {"n": 4, "1": "Is 6 ÷ 10 equal to 60 or 0.6?"},
   "goal": "We decide: true or false for each one.",
   "steps": [
    "4 ÷ 10: the 4 moves 1 place right. 0.4. True.",

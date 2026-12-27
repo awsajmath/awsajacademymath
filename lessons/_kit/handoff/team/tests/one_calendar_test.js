@@ -5,6 +5,7 @@
 // following the Grade 3 calendar). The day is pretended to be Sun 3 Jan 2027 (window.AWSAJ_TODAY).
 //   python3 -m http.server PORT   (at the repo root)   then   node lessons/_kit/handoff/team/tests/one_calendar_test.js PORT
 'use strict';
+require('./teacher_view.js');
 const PW = ['/opt/node22/lib/node_modules/playwright', '/opt/node-tools/node_modules/playwright', 'playwright'].find(p => { try { require.resolve(p); return true; } catch (e) { return false; } });
 const { chromium } = require(PW);
 const PORT = +(process.argv.slice(2).find(a => /^\d+$/.test(a)) || 8841), BASE = `http://127.0.0.1:${PORT}/`;
@@ -67,12 +68,13 @@ const LINE = 'Week 15 · lesson 38 of 40 · Operations and Algebra, lesson 2 of 
 
   // ---- My Teaching
   await p.click('[data-nav=track]'); await p.waitForSelector('[data-mt-group="gT"]', { timeout: 20000 }); await p.waitForTimeout(800);
+  await p.evaluate(async () => { window.__D = await AwsajProgressPage.loadAll(); });
   const MT = await p.evaluate(() => { const t = document.querySelector('[data-mt-group="gT"]'), f = document.querySelector('[data-mt-group="gF"]');
-    return { l: t && (t.querySelector('[data-mt-today] [data-mt-lline]') || {}).textContent, fw: f && (f.querySelector('.mt-when') || {}).textContent,
+    return { l: t && (t.querySelector('[data-mt-today] [data-mt-lline]') || {}).textContent, fw: f && (() => { const x = AwsajTeaching.assess(AwsajTeaching.view(AwsajTeaching.store.get().groups.find(g => g.id === 'gF'), window.__D), window.__D).all.filter(y => y.kind === 'strand2')[0]; return x ? x.key + ' ' + x.date : ''; })(),
       req: t ? t.querySelectorAll('[data-aw-req="1"]').length : 0, sug: t ? t.querySelectorAll('[data-aw-req="0"]').length : 0, where: t ? t.querySelectorAll('[data-aw-where]').length : 0,
       skip: t ? t.querySelectorAll('[data-mt-skip]').length : 0, rule: !!document.querySelector('.mt-coming [data-aw-rule]') }; });
   ok((MT.l || '').indexOf(LINE) === 0, 'My Teaching: today tile says "' + LINE + '": ' + MT.l);
-  ok(/in 2 school days/.test(MT.fw || ''), 'My Teaching: Falcons strand retest in 2 school days (Tue 5 Jan), before the domain assessment on Wed 6 Jan (Tim, 25 Dec: both tests): ' + MT.fw);
+  ok(/strand2.*2027-01-05/.test(MT.fw || ''), 'My Teaching: Falcons strand retest on Tue 5 Jan (the soonest assessment on the poster), before the domain assessment on Wed 6 Jan (Tim, 25 Dec: both tests): ' + MT.fw);
   ok(MT.req >= 1 && MT.sug >= 1, 'My Teaching: REQUIRED and SUGGESTED tags: ' + MT.req + ' / ' + MT.sug);
   ok(MT.where >= 3, 'My Teaching: unit and domain lines: ' + MT.where);
   ok(MT.skip >= 1, 'My Teaching: Skip on a suggested one (S02: the small suggested line under the required Upcoming assessment)');
@@ -124,7 +126,7 @@ const LINE = 'Week 15 · lesson 38 of 40 · Operations and Algebra, lesson 2 of 
   ok(PL.k === 'Week 15 · lesson 38 of 40', 'player header: ' + PL.k);
   ok(PL.u === 'Operations and Algebra · lesson 2 of 4', 'player unit bar: ' + PL.u);
   await p.evaluate(() => window.AwsajEndLesson && AwsajEndLesson.open(true)); await p.waitForSelector('#flEnd .fe-meta', { timeout: 10000 });
-  const EC = await p.evaluate(() => ({ meta: document.querySelector('#flEnd .fe-meta').textContent, nl: (document.querySelector('#flEnd .fe-t.nl small') || {}).textContent,
+  const EC = await p.evaluate(() => ({ meta: document.querySelector('#flEnd .fe-meta').textContent, nl: (document.querySelector('#flEnd .fe-next small') || {}).textContent,
     ua: (document.querySelector('#flEnd .fe-t.ua') || {}).textContent || '', req: document.querySelectorAll('#flEnd .fe-t.ua [data-aw-req]').length, where: !!document.querySelector('#flEnd .fe-t.ua [data-aw-where]') }));
   ok(EC.meta.indexOf('Grade 3 · ' + LINE) === 0, 'End card: "Grade 3 · ' + LINE + '": ' + EC.meta);
   ok(/Week 15 · lesson 39 of 40/.test(EC.nl || ''), 'End card next lesson: ' + EC.nl);
