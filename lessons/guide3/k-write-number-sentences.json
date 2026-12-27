@@ -156,20 +156,20 @@
   },
   {
    "n": 18,
-   "say": "Let's find 2 ways to make 6.",
-   "ask": "What are 2 ways to make 6?",
-   "look_for": {
-    "right": "Any 2, e.g. 5 + 1 = 6, 3 + 3 = 6, 6 + 0 = 6",
-    "mistake": "Writes 5 + 1 = 6 twice: does not find a new way."
-   }
-  },
-  {
-   "n": 19,
    "say": "Let's find the whole and write the sentence.",
    "ask": "What is the number sentence?",
    "look_for": {
     "right": "The whole is 6. 2 + 4 = 6",
     "mistake": "Writes 2 + 4 = 4: copies a part as the whole."
+   }
+  },
+  {
+   "n": 19,
+   "say": "Let's find 2 ways to make 6.",
+   "ask": "What are 2 ways to make 6?",
+   "look_for": {
+    "right": "Any 2, e.g. 5 + 1 = 6, 3 + 3 = 6, 6 + 0 = 6",
+    "mistake": "Writes 5 + 1 = 6 twice: does not find a new way."
    }
   },
   {

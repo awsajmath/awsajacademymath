@@ -174,20 +174,20 @@
   },
   {
    "n": 20,
-   "say": "Let's draw a triangle below the circle.",
-   "ask": "Can you draw a triangle below the circle?",
-   "look_for": {
-    "right": "a triangle under the circle",
-    "mistake": "Draws it beside the circle."
-   }
-  },
-  {
-   "n": 21,
    "say": "Let's use 2 cubes.",
    "ask": "Is it above or below?",
    "look_for": {
     "right": "above",
     "mistake": "Circles below: looks at the green cube first."
+   }
+  },
+  {
+   "n": 21,
+   "say": "Let's draw a triangle below the circle.",
+   "ask": "Can you draw a triangle below the circle?",
+   "look_for": {
+    "right": "a triangle under the circle",
+    "mistake": "Draws it beside the circle."
    }
   },
   {
@@ -210,15 +210,6 @@
   },
   {
    "n": 24,
-   "say": "Let's draw 2 shapes.",
-   "ask": "Can you draw a circle below the star?",
-   "look_for": {
-    "right": "A circle under the star and a heart over the star.",
-    "mistake": "Swaps above and below."
-   }
-  },
-  {
-   "n": 25,
    "say": "Let's draw a square below the triangle.",
    "ask": "Can you draw a square below the triangle?",
    "look_for": {
@@ -227,12 +218,21 @@
    }
   },
   {
-   "n": 26,
+   "n": 25,
    "say": "Pick a place for red. Blue is below red.",
    "ask": "Is red higher than blue?",
    "look_for": {
     "right": "Red is above blue. There are 3 ways. Green can be in any place.",
     "mistake": "Colors blue above red."
+   }
+  },
+  {
+   "n": 26,
+   "say": "Let's draw 2 shapes.",
+   "ask": "Can you draw a circle below the star?",
+   "look_for": {
+    "right": "A circle under the star and a heart over the star.",
+    "mistake": "Swaps above and below."
    }
   }
  ]
