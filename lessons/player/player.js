@@ -1092,7 +1092,7 @@
     const col = btnCol(sec); if (col) side = Math.max(side, Math.ceil(1600 - col + 12));
     sec.dataset.fillcol = col ? Math.round(col) : '';
     Object.assign(area.style, { top: top + 'px', left: side + 'px', right: side + 'px' });
-    const talk = sec.querySelector(':scope > .talkf');      // Talk first (We Do 1): the problem fills the room over the two answers
+    const talk0 = sec.querySelector(':scope > .talkf'), talk = talk0 && talk0.style.display !== 'none' ? talk0 : null; if (talk0 && !talk) area.style.removeProperty('bottom');      /* put away while the slide has new numbers (newnums.js) */      // Talk first (We Do 1): the problem fills the room over the two answers
     // important: stems.css sets the area's bottom for the "I can" line with !important, which let the Talk first box cover the
     // picture on teachers' screens (Tim, 26 Dec; test browsers have the line off, open a lesson with ?stems=auto to see it)
     if (talk) area.style.setProperty('bottom', Math.ceil(900 - slideRect(talk).y + 16) + 'px', 'important');
