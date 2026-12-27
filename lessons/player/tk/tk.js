@@ -1420,7 +1420,7 @@
     if (!small(0.55)) {
       m.add('wy-eqrow'); e.style.removeProperty('--eqs'); if (sm) sm.style.fontSize = Math.max(0.8, parseFloat(was)) + 'em';
       if (!small(sm ? 0.8 : 0.62)) {
-        m.add('wy-eqwrap'); e.style.setProperty('--eqs', '0.8');
+        m.add('wy-eqwrap'); e.style.setProperty('--eqs', '0.85'); if (sm) sm.style.fontSize = '1em';
         if (sm && !sm.querySelector('.eq-brk')) sm.querySelectorAll('.eq-w').forEach(w => { const x = w.textContent, at = x.indexOf(';'); if (at < 0 || w.children.length) return;
           const b = document.createElement('i'); b.className = 'eq-brk'; w.after(b); w.textContent = x.slice(0, at + 1).trim(); const r = x.slice(at + 1).trim(); if (r) { const s = document.createElement('span'); s.className = 'eq-w'; s.textContent = r; b.after(s); } });
       }

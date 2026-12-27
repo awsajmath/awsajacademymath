@@ -28,10 +28,12 @@
     // all: these steps work the whole problem, so tk.js does not cut it into parts
     const d = SM.demo(ctx, { kind: 'x-' + w.do, eq: p.eq, steps: p.steps.map((x, i) => ({ say: x.say, run: S => { S.work = w; S.dm = { wk: i }; }, mo: K.move(p, i) })) }); return d && Object.assign(d, { all: 1 });
   }
+  // a tool tapped while the slide was still coming in found no steps (1 of 4,000 taps in a test): it looks once more, half a second later
+  const again = ctx => { if (ctx._gap2 || ctx.part) return; ctx._gap2 = 1; setTimeout(() => { try { const G = here(); if (G && !ctx.dplan && !ctx.stp && !ctx.part && ctx.root.isConnected && ctx.opts.problem == null && !ctx.opts.store && pick(G, ctx.def, ctx.key, fromOf(ctx))) ctx.load(); } catch (e) { /* the tool stays as it is */ } }, 500); };
   // only the tools that have steps in this lesson are touched, and the tools that may open in their place
   const MINE = new Set(Object.values((window.AwsajToolSteps || {})[slug] || {}).flatMap(Object.keys));
   if ([...MINE].some(k => (TK.defs[k] || {}).redirect)) ['placescene', 'equalgroups', 'factorpairs', 'partwhole'].forEach(k => MINE.add(k));
-  [...new Set([...MINE].map(k => TK.defs[k]).filter(Boolean))].forEach(def => { if (!def._wk) { K.tool(def); def._wk = 1; } const d0 = def.demo; def.demo = function (ctx, P) { return (bare(def, ctx.key, fromOf(ctx)) && plan(ctx, P)) || (d0 ? d0.call(this, ctx, P) : null) || plan(ctx, P); };
+  [...new Set([...MINE].map(k => TK.defs[k]).filter(Boolean))].forEach(def => { if (!def._wk) { K.tool(def); def._wk = 1; } const d0 = def.demo; def.demo = function (ctx, P) { const r = (bare(def, ctx.key, fromOf(ctx)) && plan(ctx, P)) || (d0 ? d0.call(this, ctx, P) : null) || plan(ctx, P); if (!r) again(ctx); return r; };
     // a button with no numbers of its own ({ k: 'partwhole' }) opens loaded all the same when its steps are here
     const f0 = def.fromScreen; def.fromScreen = () => { if (bare(def)) return { gap: 1 }; const c = f0 ? f0.call(def) : null; if (c) return c; try { const G = here(); return G && pick(G, def) ? { gap: 1 } : null; } catch (e) { return null; } }; });
   // a tool the teacher opened while this file was still on its way: it opens again on the problem, now with its steps
