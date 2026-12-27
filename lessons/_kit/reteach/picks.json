@@ -4935,5 +4935,11 @@
 "ffd895d3de72": "r:youdo-0",
 "ffe3f589c9bd": "s:1",
 "ffea1aa6bec1": "s:0",
-"ffeea0d9068e": "s:0"
+"ffeea0d9068e": "s:0",
+"25e2a4834f3e": {"x":[["Is 5 × 7 = 35 even or odd?","odd"],["Is 4 × 6 = 24 even or odd?","even"]]},
+"456d16249851": {"x":[["A ribbon starts at cube 1 and ends at cube 5. How many cubes long is it?","5 cubes"],["A pencil starts at cube 2 and ends at cube 5. How many cubes long is it?","4 cubes"]]},
+"578214b64d52": {"x":[["Draw a square. Split it into 4 equal parts (fourths). Shade 1 part.","4 equal parts, 1 shaded"],["Draw a rectangle. Split it into 3 equal parts (thirds). Shade 1 part.","3 equal parts, 1 shaded"]]},
+"67697d3b56b9": {"x":[["Choose the tool to measure a pencil: a ruler or a meter stick?","a ruler"],["Choose the tool to measure a classroom door: a ruler or a meter stick?","a meter stick"]]},
+"ac103ab01e0e": {"x":[["The whole is 1. The parts are 2/8, 3/8 and ___.","3/8"],["The whole is 1. The parts are 1/6, 4/6 and ___.","1/6"]]},
+"f93db1d1a5a9": {"x":[["Sara says 201 × 4 = 844. Is Sara correct?","No. 201 × 4 = 804"],["Omar says 302 × 3 = 906. Is Omar correct?","Yes. 302 × 3 = 906"]]}
 }
