@@ -1119,6 +1119,536 @@
    ]
   }
  ],
+ "g3-area-as-multiplication": [
+  {
+   "q": "row-1",
+   "pre": "&quot;rows&quot;: 4, &quot;cols&quot;: 6, &quot;showTotal&quot;: true}]\"></div><h5>Teacher words</h5><p>“4 × 6 is 4 groups of 6.”</p><h5>More ideas</h5><p>Use 2 × 6 = 12, then double it.</p></details>",
+   "post": "</div><div class=\"gq\"><div class=\"gqh\">Check 6</div><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;grid&quot;, &",
+   "items": [
+    {
+     "old": {
+      "k": "areamodel",
+      "a": 4,
+      "b": 6,
+      "units": true
+     },
+     "new": {
+      "k": "areamodel",
+      "a": 6,
+      "b": 4,
+      "units": true
+     },
+     "why": "rows of squares as on the slide (3 rows of 5, not 5 rows of 3)"
+    }
+   ]
+  },
+  {
+   "q": "row-2",
+   "pre": ";: &quot;grid&quot;, &quot;rows&quot;: 2, &quot;cols&quot;: 3}]\"></div><h5>Teacher words</h5><p>“Count each square once.”</p><h5>More ideas</h5><p>Count the top row, then the bottom row.</p></details>",
+   "post": "</div><div class=\"gq\"><div class=\"gqh\">Check 7</div><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;array&quot;, ",
+   "items": [
+    {
+     "old": {
+      "k": "areamodel",
+      "a": 2,
+      "b": 3,
+      "units": true
+     },
+     "new": {
+      "k": "areamodel",
+      "a": 3,
+      "b": 2,
+      "units": true
+     },
+     "why": "rows of squares as on the slide (3 rows of 5, not 5 rows of 3)"
+    }
+   ]
+  },
+  {
+   "q": "row-3",
+   "pre": "ot;k&quot;: &quot;array&quot;, &quot;rows&quot;: 3, &quot;cols&quot;: 5}]\"></div><h5>Teacher words</h5><p>“3 rows of 5 is 3 × 5.”</p><h5>More ideas</h5><p>Count the dots 1 by 1 to check.</p></details>",
+   "post": "</div>",
+   "items": [
+    {
+     "old": {
+      "k": "areamodel",
+      "a": 3,
+      "b": 5,
+      "units": true
+     },
+     "new": {
+      "k": "areamodel",
+      "a": 5,
+      "b": 3,
+      "units": true
+     },
+     "why": "rows of squares as on the slide (3 rows of 5, not 5 rows of 3)"
+    }
+   ]
+  },
+  {
+   "q": "row-4",
+   "pre": " &quot;cols&quot;: 5}]\"></div><h5>Teacher words</h5><p>“3 rows of 5 squares. 3 × 5 counts every square.”</p><h5>More ideas</h5><p>Count the tiles 1 by 1 first, then by rows: the same 15.</p></details>",
+   "post": "",
+   "items": [
+    {
+     "old": {
+      "k": "areamodel",
+      "a": 3,
+      "b": 5,
+      "units": true
+     },
+     "new": {
+      "k": "areamodel",
+      "a": 5,
+      "b": 3,
+      "units": true
+     },
+     "why": "rows of squares as on the slide (3 rows of 5, not 5 rows of 3)"
+    }
+   ]
+  },
+  {
+   "q": "row-5",
+   "pre": "s&quot;: 6}]\"></div><h5>Teacher words</h5><p>“The side lengths tell the rows and the squares in each row: 4 × 6.”</p><h5>More ideas</h5><p>Sketch only the first row, then count the rows.</p></details>",
+   "post": "",
+   "items": [
+    {
+     "old": {
+      "k": "areamodel",
+      "a": 4,
+      "b": 6,
+      "units": true
+     },
+     "new": {
+      "k": "areamodel",
+      "a": 6,
+      "b": 4,
+      "units": true
+     },
+     "why": "rows of squares as on the slide (3 rows of 5, not 5 rows of 3)"
+    }
+   ]
+  },
+  {
+   "q": "row-6",
+   "pre": "s&quot;: 7}]\"></div><h5>Teacher words</h5><p>“The side lengths tell the rows and the squares in each row: 3 × 7.”</p><h5>More ideas</h5><p>Sketch only the first row, then count the rows.</p></details>",
+   "post": "",
+   "items": [
+    {
+     "old": {
+      "k": "areamodel",
+      "a": 3,
+      "b": 7,
+      "units": true
+     },
+     "new": {
+      "k": "areamodel",
+      "a": 7,
+      "b": 3,
+      "units": true
+     },
+     "why": "rows of squares as on the slide (3 rows of 5, not 5 rows of 3)"
+    }
+   ]
+  },
+  {
+   "q": "row-7",
+   "pre": " &quot;cols&quot;: 4}]\"></div><h5>Teacher words</h5><p>“5 rows of 4 squares. 5 × 4 counts every square.”</p><h5>More ideas</h5><p>Count the tiles 1 by 1 first, then by rows: the same 20.</p></details>",
+   "post": "",
+   "items": [
+    {
+     "old": {
+      "k": "areamodel",
+      "a": 5,
+      "b": 4,
+      "units": true
+     },
+     "new": {
+      "k": "areamodel",
+      "a": 4,
+      "b": 5,
+      "units": true
+     },
+     "why": "rows of squares as on the slide (3 rows of 5, not 5 rows of 3)"
+    }
+   ]
+  },
+  {
+   "q": "row-8",
+   "pre": "s&quot;: 8}]\"></div><h5>Teacher words</h5><p>“The side lengths tell the rows and the squares in each row: 2 × 8.”</p><h5>More ideas</h5><p>Sketch only the first row, then count the rows.</p></details>",
+   "post": "",
+   "items": [
+    {
+     "old": {
+      "k": "areamodel",
+      "a": 2,
+      "b": 8,
+      "units": true
+     },
+     "new": {
+      "k": "areamodel",
+      "a": 8,
+      "b": 2,
+      "units": true
+     },
+     "why": "rows of squares as on the slide (3 rows of 5, not 5 rows of 3)"
+    }
+   ]
+  },
+  {
+   "q": "row-9",
+   "pre": "ws&quot;: 3, &quot;cols&quot;: 6}]\"></div><h5>Teacher words</h5><p>“Area is the squares inside, not the sides added.”</p><h5>More ideas</h5><p>Count 1 row of 6, then add rows: 6, 12, 18.</p></details>",
+   "post": "",
+   "items": [
+    {
+     "old": {
+      "k": "areamodel",
+      "a": 3,
+      "b": 6,
+      "units": true
+     },
+     "new": {
+      "k": "areamodel",
+      "a": 6,
+      "b": 3,
+      "units": true
+     },
+     "why": "rows of squares as on the slide (3 rows of 5, not 5 rows of 3)"
+    }
+   ]
+  },
+  {
+   "q": "row-10",
+   "pre": "s&quot;: 5}]\"></div><h5>Teacher words</h5><p>“The side lengths tell the rows and the squares in each row: 4 × 5.”</p><h5>More ideas</h5><p>Sketch only the first row, then count the rows.</p></details>",
+   "post": "",
+   "items": [
+    {
+     "old": {
+      "k": "areamodel",
+      "a": 4,
+      "b": 5,
+      "units": true
+     },
+     "new": {
+      "k": "areamodel",
+      "a": 5,
+      "b": 4,
+      "units": true
+     },
+     "why": "rows of squares as on the slide (3 rows of 5, not 5 rows of 3)"
+    }
+   ]
+  },
+  {
+   "q": "row-11",
+   "pre": ": [&quot;area&quot;]}]\"></div><h5>Teacher words</h5><p>“2 rows of 5 squares. 2 × 5 counts every square.”</p><h5>More ideas</h5><p>Count the tiles 1 by 1 first, then by rows: the same 10.</p></details>",
+   "post": "",
+   "items": [
+    {
+     "old": {
+      "k": "areamodel",
+      "a": 2,
+      "b": 5,
+      "units": true
+     },
+     "new": {
+      "k": "areamodel",
+      "a": 5,
+      "b": 2,
+      "units": true
+     },
+     "why": "rows of squares as on the slide (3 rows of 5, not 5 rows of 3)"
+    }
+   ]
+  },
+  {
+   "q": "row-12",
+   "pre": "s&quot;: 4}]\"></div><h5>Teacher words</h5><p>“The side lengths tell the rows and the squares in each row: 3 × 4.”</p><h5>More ideas</h5><p>Sketch only the first row, then count the rows.</p></details>",
+   "post": "",
+   "items": [
+    {
+     "old": {
+      "k": "areamodel",
+      "a": 3,
+      "b": 4,
+      "units": true
+     },
+     "new": {
+      "k": "areamodel",
+      "a": 4,
+      "b": 3,
+      "units": true
+     },
+     "why": "rows of squares as on the slide (3 rows of 5, not 5 rows of 3)"
+    }
+   ]
+  },
+  {
+   "q": "row-13",
+   "pre": "s&quot;: 7}]\"></div><h5>Teacher words</h5><p>“The side lengths tell the rows and the squares in each row: 2 × 7.”</p><h5>More ideas</h5><p>Sketch only the first row, then count the rows.</p></details>",
+   "post": "",
+   "items": [
+    {
+     "old": {
+      "k": "areamodel",
+      "a": 2,
+      "b": 7,
+      "units": true
+     },
+     "new": {
+      "k": "areamodel",
+      "a": 7,
+      "b": 2,
+      "units": true
+     },
+     "why": "rows of squares as on the slide (3 rows of 5, not 5 rows of 3)"
+    }
+   ]
+  },
+  {
+   "q": "row-17",
+   "pre": " &quot;cols&quot;: 6}]\"></div><h5>Teacher words</h5><p>“5 rows of 6 squares. 5 × 6 counts every square.”</p><h5>More ideas</h5><p>Count the tiles 1 by 1 first, then by rows: the same 30.</p></details>",
+   "post": "</div><div class=\"gq\"><div class=\"gqh\">Exit 2</div><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;grid&quot;, &q",
+   "items": [
+    {
+     "old": {
+      "k": "areamodel",
+      "a": 5,
+      "b": 6,
+      "units": true
+     },
+     "new": {
+      "k": "areamodel",
+      "a": 6,
+      "b": 5,
+      "units": true
+     },
+     "why": "rows of squares as on the slide (3 rows of 5, not 5 rows of 3)"
+    }
+   ]
+  },
+  {
+   "q": "row-18",
+   "pre": "uot;a&quot;: 9, &quot;b&quot;: 8}]\"></div><h5>Teacher words</h5><p>“The rug is 9 rows of 8 square feet.”</p><h5>More ideas</h5><p>Exit ticket: support only after the student tries alone.</p></details>",
+   "post": "</div>",
+   "items": [
+    {
+     "old": {
+      "k": "areamodel",
+      "a": 9,
+      "b": 8,
+      "units": true
+     },
+     "new": {
+      "k": "areamodel",
+      "a": 8,
+      "b": 9,
+      "units": true
+     },
+     "why": "rows of squares as on the slide (3 rows of 5, not 5 rows of 3)"
+    }
+   ]
+  },
+  {
+   "q": "row-19",
+   "pre": "uot;: 4, &quot;cols&quot;: 7}]\"></div><h5>Teacher words</h5><p>“Area is the squares inside, not the sides added.”</p><h5>More ideas</h5><p>Count 1 row of 7, then add rows: 7, 14, 21, 28.</p></details>",
+   "post": "",
+   "items": [
+    {
+     "old": {
+      "k": "areamodel",
+      "a": 4,
+      "b": 7,
+      "units": true
+     },
+     "new": {
+      "k": "areamodel",
+      "a": 7,
+      "b": 4,
+      "units": true
+     },
+     "why": "rows of squares as on the slide (3 rows of 5, not 5 rows of 3)"
+    }
+   ]
+  },
+  {
+   "q": "row-20",
+   "pre": "s&quot;: 7}]\"></div><h5>Teacher words</h5><p>“The side lengths tell the rows and the squares in each row: 5 × 7.”</p><h5>More ideas</h5><p>Sketch only the first row, then count the rows.</p></details>",
+   "post": "",
+   "items": [
+    {
+     "old": {
+      "k": "areamodel",
+      "a": 5,
+      "b": 7,
+      "units": true
+     },
+     "new": {
+      "k": "areamodel",
+      "a": 7,
+      "b": 5,
+      "units": true
+     },
+     "why": "rows of squares as on the slide (3 rows of 5, not 5 rows of 3)"
+    }
+   ]
+  },
+  {
+   "q": "row-21",
+   "pre": "i>Count the squares in 1 row.</li></ol><h5>Teacher words</h5><p>“3 rows of how many make 24? 24 ÷ 3 = 8.”</p><h5>More ideas</h5><p>Use the 3s column of the multiplication chart: find 24.</p></details>",
+   "post": "",
+   "items": [
+    {
+     "old": {
+      "k": "areamodel",
+      "a": 3,
+      "b": 8,
+      "units": true
+     },
+     "new": {
+      "k": "areamodel",
+      "a": 8,
+      "b": 3,
+      "units": true
+     },
+     "why": "rows of squares as on the slide (3 rows of 5, not 5 rows of 3)"
+    }
+   ]
+  },
+  {
+   "q": "row-22",
+   "pre": "s&quot;: 8}]\"></div><h5>Teacher words</h5><p>“The side lengths tell the rows and the squares in each row: 4 × 8.”</p><h5>More ideas</h5><p>Sketch only the first row, then count the rows.</p></details>",
+   "post": "",
+   "items": [
+    {
+     "old": {
+      "k": "areamodel",
+      "a": 4,
+      "b": 8,
+      "units": true
+     },
+     "new": {
+      "k": "areamodel",
+      "a": 8,
+      "b": 4,
+      "units": true
+     },
+     "why": "rows of squares as on the slide (3 rows of 5, not 5 rows of 3)"
+    }
+   ]
+  },
+  {
+   "q": "row-23",
+   "pre": "&quot;rows&quot;: 4, &quot;cols&quot;: 6, &quot;showTotal&quot;: true}]\"></div><h5>Teacher words</h5><p>“4 × 6 is 4 groups of 6.”</p><h5>More ideas</h5><p>Use 2 × 6 = 12, then double it.</p></details>",
+   "post": "",
+   "items": [
+    {
+     "old": {
+      "k": "areamodel",
+      "a": 4,
+      "b": 6,
+      "units": true
+     },
+     "new": {
+      "k": "areamodel",
+      "a": 6,
+      "b": 4,
+      "units": true
+     },
+     "why": "rows of squares as on the slide (3 rows of 5, not 5 rows of 3)"
+    }
+   ]
+  },
+  {
+   "q": "row-24",
+   "pre": ";: &quot;grid&quot;, &quot;rows&quot;: 2, &quot;cols&quot;: 3}]\"></div><h5>Teacher words</h5><p>“Count each square once.”</p><h5>More ideas</h5><p>Count the top row, then the bottom row.</p></details>",
+   "post": "",
+   "items": [
+    {
+     "old": {
+      "k": "areamodel",
+      "a": 2,
+      "b": 3,
+      "units": true
+     },
+     "new": {
+      "k": "areamodel",
+      "a": 3,
+      "b": 2,
+      "units": true
+     },
+     "why": "rows of squares as on the slide (3 rows of 5, not 5 rows of 3)"
+    }
+   ]
+  },
+  {
+   "q": "row-25",
+   "pre": "ot;k&quot;: &quot;array&quot;, &quot;rows&quot;: 3, &quot;cols&quot;: 5}]\"></div><h5>Teacher words</h5><p>“3 rows of 5 is 3 × 5.”</p><h5>More ideas</h5><p>Count the dots 1 by 1 to check.</p></details>",
+   "post": "",
+   "items": [
+    {
+     "old": {
+      "k": "areamodel",
+      "a": 3,
+      "b": 5,
+      "units": true
+     },
+     "new": {
+      "k": "areamodel",
+      "a": 5,
+      "b": 3,
+      "units": true
+     },
+     "why": "rows of squares as on the slide (3 rows of 5, not 5 rows of 3)"
+    }
+   ]
+  },
+  {
+   "q": "row-26",
+   "pre": " &quot;cols&quot;: 6}]\"></div><h5>Teacher words</h5><p>“5 rows of 6 squares. 5 × 6 counts every square.”</p><h5>More ideas</h5><p>Count the tiles 1 by 1 first, then by rows: the same 30.</p></details>",
+   "post": "",
+   "items": [
+    {
+     "old": {
+      "k": "areamodel",
+      "a": 5,
+      "b": 6,
+      "units": true
+     },
+     "new": {
+      "k": "areamodel",
+      "a": 6,
+      "b": 5,
+      "units": true
+     },
+     "why": "rows of squares as on the slide (3 rows of 5, not 5 rows of 3)"
+    }
+   ]
+  },
+  {
+   "q": "row-27",
+   "pre": "uot;a&quot;: 9, &quot;b&quot;: 8}]\"></div><h5>Teacher words</h5><p>“The rug is 9 rows of 8 square feet.”</p><h5>More ideas</h5><p>Exit ticket: support only after the student tries alone.</p></details>",
+   "post": "",
+   "items": [
+    {
+     "old": {
+      "k": "areamodel",
+      "a": 9,
+      "b": 8,
+      "units": true
+     },
+     "new": {
+      "k": "areamodel",
+      "a": 8,
+      "b": 9,
+      "units": true
+     },
+     "why": "rows of squares as on the slide (3 rows of 5, not 5 rows of 3)"
+    }
+   ]
+  }
+ ],
  "g4-estimate-area": [
   {
    "q": "exit-1",

@@ -182,9 +182,11 @@
     const K = done.filter(d => light(d[1]) < .72); if (K.length) v.querySelectorAll('line, polyline, path').forEach(e => { if (e._ssl || done.some(d => d[2] === e)) return; const st = getComputedStyle(e), c = hex(st.stroke); if (hex(st.fill) || !c || !S.name(c)) return; const b = e.getBoundingClientRect(), d = on(b); if (!d || !(light(d[1]) < .72)) return; e._ssl = 1; e.style.filter = 'drop-shadow(0 0 1.2px #fff) drop-shadow(0 0 1.2px #fff)'; });
   }
   /* ---------------- 2. shaded parts */
+  // a circle with a number in it (a part-whole model) is not a shaded part
+  const numIn = (R, t) => R.r.S.some(v => [...v.querySelectorAll('text')].some(e => { const b = e.getBoundingClientRect(); return /\d/.test(e.textContent) && near(b.left + b.width / 2, t.cx, t.w * .3) && near(b.top + b.height / 2, t.cy, t.h * .3); }));
   function learnPart(ctx, R, each, has) {
     // answer cards and pictures of things have other colors: only parts next to parts, or a figure on its own
-    let F = R.flat.filter(t => tinted(t.c)); const P = cut(R.flat).filter(t => tinted(t.c)); if (P.length) F = P; if (!F.length) return null;
+    let F = R.flat.filter(t => tinted(t.c) && !(t.k === 'circle' && numIn(R, t))); const P = cut(R.flat).filter(t => tinted(t.c)); if (P.length) F = P; if (!F.length) return null;
     const C = []; F.forEach(t => { const g = C.find(q => q.c === t.c); if (g) g.k++; else C.push({ c: t.c, k: 1 }); }); if (C.length > 2 || ctx.def.key === 'piegraph' && C.length < 2) return null;
     let O = 0, G = 0, both = false; each(() => { const v = picOf(ctx); if (!v) return; const L = parts(v), o = L.filter(t => t.f === 'o'), g = L.filter(t => t.f === 'g'); O = Math.max(O, o.length); G = Math.max(G, g.length); if (o.some(a => g.some(b => near(a.cy, b.cy, 4) && near(a.h, b.h, 4) && touch(a, b)))) both = true; });
     if (!O && !G) return null; const m = {};

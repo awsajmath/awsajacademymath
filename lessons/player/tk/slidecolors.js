@@ -325,12 +325,12 @@
   const probText = S => { if (S.txt == null) { const k = S.el.cloneNode(true); k.querySelectorAll('.answer, .a, .aval, .wansv, svg, button, style, script').forEach(e => e.remove()); S.txt = (k.textContent || '').replace(/\s+/g, ' '); } return S.txt; };
   const picOf = ctx => ctx.v && ctx.v.box && ctx.v.box.querySelector('svg');
   // tools whose counters or cubes stand for the things on the slide, and tools that show their lengths
-  const COUNT = /^(tenframe|counters|countmat|dotcards|dice|partwhole|partmat|cube|equalgroups|array|sharemat|share|compare|matchline|storymat|factfamily)$/, LONG = /^(cube|barchart|barmodel|compare)$/;
-  const MINE = /^(tenframe|counters|countmat|dotcards|dice|partwhole|partmat|factfamily|array)$/;      // the ones whose parts may all take one color, with a ring for the second
+  const COUNT = /^(tenframe|counters|countmat|dotcards|dice|partwhole|partmat|cube|equalgroups|array|factorpairs|sharemat|share|compare|matchline|storymat|factfamily)$/, LONG = /^(cube|barchart|barmodel|compare)$/;
+  const MINE = /^(tenframe|counters|countmat|dotcards|dice|partwhole|partmat|factfamily|array|factorpairs)$/;      // the ones whose parts may all take one color, with a ring for the second
   // look at the tool's own steps (each: draw one step, quietly) and find its colors on the slide -> ctx.sl { M: { from: to }, W: { word: word } }
   function learn(ctx, each) {
     ctx.sl = null; paintVars(ctx); const isN = COUNT.test(ctx.def.key), isL = LONG.test(ctx.def.key); if (!isN && !isL) return;
-    const S = read(); if (!S) return;
+    let S = read(); if (!S) return; if (/^(array|factorpairs)$/.test(ctx.def.key) && S.disc.length === 1 && S.disc[0].k === 1) S = Object.assign({}, S, { disc: [], like: [] });      // one circle round a number is not a counter
     // the colors the steps name for the slide's own things ("the yellow ball"), not for the tool's ("the red tower")
     const raw = ((ctx.dplan && ctx.dplan.steps) || []).map(z => String(z.say)).join(' ').replace(/<[^>]*>/g, ' ').replace(/\s+/g, ' '), text = raw.replace(ROLE, ''), said = new Set((text.toLowerCase().match(new RegExp(`\\b(${WORDS})\\b`, 'g')) || []));
     said.at = n => text.toLowerCase().lastIndexOf(n);
@@ -346,7 +346,7 @@
     const asked = mine ? (el => { const L = []; [...el.matchAll(new RegExp(`\\b(\\d+) (${WORDS})\\b`, 'gi'))].forEach(m => { const n = m[2].toLowerCase(); if (!L.some(q => q.n === n)) L.push({ c: PAINT[n], n, k: +m[1] }); }); return L; })(probText(S)) : [];
     if (asked.length) { if (!P.length) P.push(asked); else P.forEach((s, i) => { const x = asked.filter(q => !s.some(g => g.n === q.n)); if (x.length) P[i] = s.concat(x); }); }
     // everything to count on the slide has one color: then so have the tool's things, however many it shows (box A of two boxes)
-    const all = P.flat(), one = all.length && all.every(q => q.n === all[0].n) ? all[0] : null, pw = /^(partwhole|partmat|factfamily)$/.test(ctx.def.key), rows = ctx.def.key === 'array' && !/\b(split|add the parts)\b/i.test(raw);      // rows are seen without a ring; 5 columns and 1 more are not
+    const all = P.flat(), one = all.length && all.every(q => q.n === all[0].n) ? all[0] : null, pw = /^(partwhole|partmat|factfamily)$/.test(ctx.def.key), rows = /^(array|factorpairs)$/.test(ctx.def.key) && !/\b(split|add the parts)\b/i.test(raw);      // rows are seen without a ring; 5 columns and 1 more are not
     // the slide's things one by one, in the order they are drawn: 4 red and 2 yellow stay 4 and 2 on a ten frame that counts 5 and 1
     const row = mine && ctx.def.key !== 'countmat' && !one && P.length && !/\b(each|every|equal) groups?\b/i.test(raw) ? [S.T.filter(t => t.k === 'disc'), S.T.filter(t => t.k === 'cube'), S.like, (S.each || []).filter(t => t.c).sort((a, b) => a.e.compareDocumentPosition(b.e) & 4 ? -1 : 1)].map(L => { const mx = Math.max(0, ...L.map(t => t.z || 0)); return L.filter(t => (t.z || 0) >= mx * .6).map(t => t.c); }).filter(L => L.length > 1 && L.length < 21) : [];
     // "Make 5 counters green. The blue ones are the other part.": these two need 2 colors, and here blue is not the answer's
@@ -368,7 +368,7 @@
     // bars of a sum are not the two pictures of its story: only a problem about long, tall ... or the same proportions
     const isCmp = ctx.def.key === 'cube' && /\b(long|short|tall|high|height|length|bigger|smaller)/i.test(S.el.textContent || '');
     each(() => {
-      if (ctx.def.key === 'cube' && ctx.s.work && ctx.s.work.do === 'stack') return;      // its pictures come in the slide's colors already
+      if (ctx.def.key === 'cube' && ctx.s.work && (ctx.s.work.do === 'stack' || ctx.s.work.do === 'ratio' && ctx.s.work.cols)) return;      // these set-ups have the slide's colors already
       if (ctx.def.key === 'matchline' && !(ctx.s.dm && ctx.s.dm.m)) return;      // cards: each picture has its own color already
       const v = picOf(ctx); if (!v || v.querySelector('.sl-cut')) return; const T = flat(v); if (!T) return;
       const d = sets(T, 'disc'), q = sets(T, 'cube'), b = bars(T);
