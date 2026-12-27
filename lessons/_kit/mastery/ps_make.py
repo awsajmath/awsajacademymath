@@ -20,6 +20,19 @@ PIC = dict(
     fish=[('circle', ci(40, 50, 30)), ('triangle', [(68, 50), (96, 26), (96, 74)])],
     face=[('circle', ci(50, 52, 44)), ('circle', ci(34, 42, 6)), ('circle', ci(66, 42, 6)), ('triangle', [(50, 50), (58, 64), (42, 64)])])
 def cen(p): return (p[1], p[2]) if p[0] == 'c' else (sum(a for a, _ in p) / len(p), sum(b for _, b in p) / len(p))
+def spots(n, miss=()):
+    """where each part's number goes: its middle, or the free place in it that is farthest from the other numbers when a later part
+    lies on its middle (the window on the house), so that no number hides another"""
+    C = {i: cen(p) for i, (_, p) in enumerate(PIC[n]) if i not in miss}; d = lambda a, b: ((a[0] - b[0]) ** 2 + (a[1] - b[1]) ** 2) ** .5
+    for i in list(C):
+        p = PIC[n][i][1]; rest = [C[j] for j in C if j != i]
+        if not rest or min(d(C[i], q) for q in rest) >= 20: continue
+        if not any(j > i and d(C[i], C[j]) < 20 for j in C): continue
+        if p[0] == 'c': G = [(p[1] + dx, p[2] + dy) for dx in range(-50, 51, 2) for dy in range(-50, 51, 2) if d((dx, dy), (0, 0)) <= p[3] - 11]
+        else:
+            X, Y = [a for a, _ in p], [b for _, b in p]; G = [(x, y) for x in range(int(min(X)) + 11, int(max(X)) - 10) for y in range(int(min(Y)) + 11, int(max(Y)) - 10)]
+        if G: C[i] = max(G, key=lambda g: (round(min(d(g, q) for q in rest), 1), -abs(g[0] - cen(p)[0])))
+    return C
 def pict(n, x, y, z, only=None, miss=(), col=None, num=False, hole=(), swap=None, f=W):
     """a picture round x, y; miss = parts left out; hole = parts only as a dashed place; col = {part: color}; swap = {part: (shape, points)}"""
     o = ''
@@ -27,7 +40,7 @@ def pict(n, x, y, z, only=None, miss=(), col=None, num=False, hole=(), swap=None
         if swap and i in swap: s, p = swap[i]
         if i in miss: continue
         o += shp_(p, (col or {}).get(i, '#ddd' if i in hole else f), i in hole)
-    if num: o += ''.join(nb(round(a, 1), round(b, 1), i + 1) for i, (_, p) in enumerate(PIC[n]) if i not in miss for a, b in [cen(p)])
+    if num: o += ''.join(nb(round(a, 1), round(b, 1), i + 1) for i, (a, b) in spots(n, miss).items())
     q = z / 100; return f'<g transform="translate({x - z / 2:.1f} {y - z / 2:.1f}) scale({q:.3f})">{o}</g>'
 def nb(x, y, n, c=RE): return f'<circle cx="{x}" cy="{y}" r="9.5" fill="#fff" stroke="{c}" stroke-width="1.6"/>' + tx(x, y + 6, n, 16, c)
 CC_ = (LB, LO, HH, TT, OO)

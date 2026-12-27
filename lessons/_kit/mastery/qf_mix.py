@@ -36,8 +36,9 @@ def uline(u, n, A=None, B=None, col=False):
     for i in range(n * u.tk + 1): j = i % u.tk == 0; o += ln(x0 + i * s / u.tk, 74 if j else 79, x0 + i * s / u.tk, 94 if j else 89, '#111', 2.4 if j else 1.2)
     for i in range(n + 1): o += tx(round(min(x0 + i * s, 198), 1), 113, '0' if not i else str(i) if u.w or n > 3 else f'{i} {u.b}', 15)
     if u.w: o += tx(110, 131, u.b + 's', 14, '#333', 'middle', 400)
-    for v, nm, c in ((A, 'A', BL), (B, 'B', OR)):
-        if v is not None: x = x0 + v / u.k * s; o += ln(x, 58, x, 82, c, 3) + tx(round(x, 1), 50, nm, 20, c)
+    push = max(0, 18 - abs(A - B) / u.k * s) / 2 if A is not None and B is not None and A != B else 0      # 2 marks close together: their letters move apart
+    for v, nm, c, w in ((A, 'A', BL, B), (B, 'B', OR, A)):
+        if v is not None: x = x0 + v / u.k * s; o += ln(x, 58, x, 82, c, 3) + tx(round(x + (0 if not push else push if v > w else -push), 1), 50, nm, 20, c)
     return svg(138 if u.w else 122, o)
 CW = {'m': ('longer', 'shorter', 'Which is longer?', 'long'), 'kg': ('heavier', 'lighter', 'Which is heavier?', 'heavy'), 'L': ('more', 'less', 'Which is more?', 'much'), 'km': ('longer', 'shorter', 'Which is longer?', 'long')}
 def cvT(u, r, vals, gap, name='How to compare with 2 units', top=None):
