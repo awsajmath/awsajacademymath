@@ -47,5 +47,21 @@ const L = only.length ? only : all.filter((s, i) => i % every === 0);
       await p.close();
     }
   }));
+  // You Do answers: each number in its own box (27 Dec: 1/9, 2/9, 4/9 was written 1/4, 9/9, 2/7 and a bar part held a 1)
+  const cy = await b.newContext({ viewport: { width: 1366, height: 768 }, serviceWorkers: 'block' });
+  for (const [s, row, want] of [['g4-order-fractions-less-than-1', 3, '1/9 2/9 4/9 7/9'], ['g4-order-fractions-less-than-1', 4, '4/5 4/7 4/9 4/11'], ['g5-compare-and-order-numerator', 4, '4/5 4/7 4/11'], ['g4-convert-improper-fractions-to-mixed-numbers', 1, ''], ['g5-1-step-function-machines', 3, '']]) {
+    const p = await cy.newPage(); await p.route(/player\/.*\.js(\?|$)|pdf\.min/, r => NEED.test(r.request().url()) ? r.continue() : r.abort());
+    try {
+      await p.goto(`http://127.0.0.1:${PORT}/lessons/${s}/?layout=aplus&bar=simple`, { timeout: 60000, waitUntil: 'domcontentloaded' });
+      await p.waitForFunction(() => window.AwsajPlayer && AwsajPlayer.slides && AwsajPlayer.nav && window.AwsajMagic, null, { timeout: 30000 });
+      const got = await p.evaluate(async row => {
+        const i = AwsajPlayer.slides.findIndex(x => x.querySelector('.ylist.ans')); AwsajPlayer.nav.go(i); await new Promise(r => setTimeout(r, 80)); AwsajMagic.ans.toggle(); await new Promise(r => setTimeout(r, 80));
+        const F = [...AwsajPlayer.slides[i].querySelectorAll('.ylist.ans > li')[row - 1].querySelectorAll('svg [data-mg-rev="1"]')].map(e => { const r = e.getBoundingClientRect(); return { t: [].concat(e._mg || []).map(m => m.textContent).join(''), x: r.x, y: r.y }; }).sort((a, b) => Math.abs(a.x - b.x) > 5 ? a.x - b.x : a.y - b.y);
+        return F.map((f, k) => f.t + (k % 2 ? ' ' : '/')).join('').trim();
+      }, row);
+      ok(got === want, `${s} You Do answers ${row}: "${got}", wanted "${want}"`);
+    } catch (e) { ok(false, `${s}: ${String(e).slice(0, 120)}`); }
+    await p.close();
+  }
   await b.close(); console.log(`answer_keys_fill_test: ${L.length} lessons, ${filled} boxes, ${passes} passed, ${fails} failed`); process.exit(fails ? 1 : 0);
 })();

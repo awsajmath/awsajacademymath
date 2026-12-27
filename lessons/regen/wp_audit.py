@@ -52,16 +52,20 @@ def lesson_rows():
             rows.setdefault((r["lesson"], r["part"], r["n"]), r["text"].split(" | ")[0])
     for r in cpv.rows()[0]:
         rows.setdefault((r["lesson"], r["part"], r["n"]), r["text"].split(" | ")[0])
-    # the mixed review days (index.json "review_days"): made in one file, so read from the lesson list
+    # and the lessons made in one file, which those readers skip (word problem lessons, mixed review days): the lesson list
     import contextlib, html, io
     sys.path.insert(0, str(cpv.KIT))
     with contextlib.redirect_stdout(io.StringIO()):
         import lessons as LS
     days = {d["id"] for d in json.loads((ROOT / "lessons" / "index.json").read_text(encoding="utf-8")).get("review_days", [])}
     for L in LS.LESSONS:
-        for part in ("wedo", "youdo") if L["id"] in days else ():
+        for part in ("ido", "wedo", "youdo", "exit"):
             for n, p in enumerate(L.get(part) or []):
-                rows[(L["id"], part, n)] = html.unescape(re.sub(r"<[^>]+>", " ", cs._text(p.get("prompt"))))
+                k, t = (L["id"], part, n), html.unescape(re.sub(r"<[^>]+>", " ", cs._text(p.get("prompt"))))
+                if L["id"] in days:
+                    rows[k] = t
+                else:
+                    rows.setdefault(k, t)
     return rows
 
 

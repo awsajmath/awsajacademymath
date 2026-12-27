@@ -745,6 +745,12 @@ def _model5(lines, head):
             if 0 < p - x <= 2 and name[x] not in made and (_F(p) in set(nums + hn) or p >= 100):
                 cons.append("%d-%d=%s" % (p, p - x, name[x]))
                 made.add(name[x])
+    for x in vs:  # "Use 9 ÷ 3 = 3.": one 3 is the letter, the other stays 3 (9 is always 3 times the letter), so never "Use 6 ÷ 2 = 2."
+        k = "%d*%s=" % (x, name[x])
+        z = next((c.split("=")[1] for c in cons if c.startswith(k)), None)
+        if z:
+            a, z = "{%s}" % name[x], "{%s}" % z
+            lead = lead.replace("%s ÷ %s = %s" % (z, a, a), "%s ÷ %s = %d" % (z, a, x)).replace("%s × %s = %s" % (a, a, z), "%d × %s = %s" % (x, a, z))
     return {"tpl": tpl, "cls": ",".join(cls), "cons": ";".join(cons), "lead": lead, "name": name, "nm": nm}
 
 

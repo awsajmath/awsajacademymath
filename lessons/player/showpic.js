@@ -107,7 +107,7 @@
       }
     }
     // the words on the writing lines ("because ____"), in order
-    const lines = [...sec.querySelectorAll('.wline')].filter(e => !e.closest('.answer')); (d.w || []).forEach((w, i) => { if (!w || !lines[i] || lines[i].firstChild) return; const s = document.createElement('span'); s.className = 'mg-word'; s.setAttribute('data-mg', 'word'); s.textContent = w; lines[i].appendChild(s); });
+    const lines = [...sec.querySelectorAll('.wline')].filter(e => !e.closest('.answer')); (d.w || []).forEach((w, i) => { if (!w || !lines[i] || lines[i].firstChild) return; const s = document.createElement('span'); s.className = 'mg-word'; s.setAttribute('data-mg', 'word'); try { window.AwsajMagic.ans.fracText(s, w); } catch (e) { s.textContent = w; } lines[i].appendChild(s); });
     const ch = choices(sec);
     (d.p || []).forEach(i => ch[i] && ch[i].classList.add('mg-pick')); (d.x || []).forEach(i => ch[i] && ch[i].classList.add('mg-out'));
     return true;
