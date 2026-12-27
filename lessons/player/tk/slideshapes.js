@@ -127,6 +127,7 @@
     if (!col.length && !flatSol.length && !/^(shapes2d|patternblocks|paperfold)$/.test(key)) return null;
     const CC = [...new Set(col.map(t => t.c))], sh = { K: {}, F, mix: mix && CC.length === 1 ? CC[0] : '', no: new Set(), white: !col.length, sol: flatSol, has }, seen = {}, tone = {}; let hit = 0;
     if (mix && !sh.mix) return null;
+    if (key === 'paperfold' && CC.length === 1 && col.every(t => /^(curve|circle)$/.test(t.k))) sh.mix = CC[0];      // slices of a circle on the slide, a strip in the tool: the shaded parts
     each(() => { const v = picOf(ctx); if (!v) return; if (flatSol.length) hit += solids(v).filter(z => solFor(sh, z)).length; plan(ctx, sh, v).forEach(([t, c]) => { hit++; const n = t.c && S.name(t.c); if (n && c) (tone[n] = tone[n] || new Set()).add(c); if (n && c) (seen[n] = seen[n] || new Set()).add(word(c)); }); });
     // a color the steps name must stay the color in the picture: its word changes too, or the shape keeps its color
     const W = {}, all = Object.keys(seen).filter(has); if (all.length === 2) { const [a, b] = all.map(n => [...tone[n]]); if (a.length === 1 && b.length === 1 && word(a[0]) === word(b[0]) && Math.abs(light(a[0]) - light(b[0])) > .1) { const i = light(a[0]) > light(b[0]) ? 0 : 1; seen[all[i]] = new Set(['light ' + word(a[0])]); } } all.forEach(n => { const to = [...seen[n]]; if (to.length === 1 && to[0] === n) return; if (to.length !== 1 || to[0] === 'white' || new RegExp(`\\b${n}\\b`).test(prob) || all.some(m => m !== n && seen[m].has(to[0]))) sh.no.add(n); else W[n] = to[0]; });
