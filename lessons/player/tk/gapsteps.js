@@ -18,6 +18,8 @@
   }
   // only the tools that have steps in this lesson are touched
   const MINE = new Set(Object.values((window.AwsajGaps || {})[slug] || {}).flatMap(Object.keys));
-  [...MINE].map(k => TK.defs[k]).filter(Boolean).forEach(def => { if (!def._wk) { K.tool(def); def._wk = 1; } const d0 = def.demo; def.demo = function (ctx, P) { return (d0 ? d0.call(this, ctx, P) : null) || plan(ctx, P); }; });
+  [...MINE].map(k => TK.defs[k]).filter(Boolean).forEach(def => { if (!def._wk) { K.tool(def); def._wk = 1; } const d0 = def.demo; def.demo = function (ctx, P) { return (d0 ? d0.call(this, ctx, P) : null) || plan(ctx, P); };
+    // a button with no numbers of its own ({ k: 'partwhole' }) opens loaded all the same when its steps are here
+    const f0 = def.fromScreen; def.fromScreen = () => { const c = f0 ? f0.call(def) : null; if (c) return c; try { const G = here(); return G && G[def.key] && inRow(def.key) ? { gap: 1 } : null; } catch (e) { return null; } }; });
   window.AwsajGapSteps = { mark, here };
 })();
