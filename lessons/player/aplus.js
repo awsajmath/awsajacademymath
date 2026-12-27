@@ -1951,7 +1951,10 @@
     }, true);
     window.addEventListener('resize', () => { render(); layout(false); setTimeout(fitHosted, 60); });
     // A+ / A− on a kit tool: its tab, band or split grows or shrinks with it (tool audit A8)
-    document.addEventListener('wy-zoom', () => { render(); schedule(false); setTimeout(fitHosted, 60); });
+    // In the panel a tool has the panel's size (fitTool), so its own A+ / A− (More) moves that size: before 27 Dec the press was undone at once
+    document.addEventListener('wy-zoom', e => { const w = Object.values(W).find(x => x.el === e.target), z = e.detail && e.detail.z;
+      if (w && w.where === 'tab' && z && Math.abs(z - Math.max(0.7, Math.min(1.45, tzNow))) > 0.01) A.textSize(z / 0.8 * 100);      // 0.8: the panel's 100%
+      render(); schedule(false); setTimeout(fitHosted, 60); });
     // a band's kit tool asks for the height it needs (tk.js fit): lay out again (once per frame)
     let wantQ = 0;
     document.addEventListener('wy-want', e => {

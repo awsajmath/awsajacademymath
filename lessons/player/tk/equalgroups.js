@@ -31,7 +31,7 @@
 .wyt .eg-plate.eg-out { stroke: #1857b8; stroke-width: 10; }
 .wyt .eg-big { fill: var(--ink); font-weight: 800; pointer-events: none; }
 /* every label at least 16 px at normal size, growing with A+ (tool audit: small text) */
-.wyt[data-tool="equalgroups"] .wy-tb, html.aplus .wyt[data-tool="equalgroups"].narrow .wy-f, .wyt[data-tool="equalgroups"] .wy-f { font-size: calc(16px * var(--z, 1)); }`;
+.wyt[data-tool="equalgroups"] .wy-tb, html.aplus .wyt[data-tool="equalgroups"].narrow .wy-f, .wyt[data-tool="equalgroups"] .wy-f, .wyt[data-tool="equalgroups"] .wy-note, .wyt[data-tool="equalgroups"] .wy-c .wy-cl.wy-cl { font-size: max(16px, calc(16px * var(--z, 1))); }`;
     document.head.appendChild(st);
   }
   const RED = '#e63946', W = 1200, PILE = { x: 30, y: 8, w: W - 60 }, IR = 15, ISP = 40, PER_ROW = 26;

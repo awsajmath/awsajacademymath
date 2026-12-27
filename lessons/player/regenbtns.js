@@ -652,7 +652,7 @@ fitAll();addEventListener('resize',fitAll);if(document.fonts)document.fonts.read
     }
     if (L.mwSheet) return [];   // an MW4K sheet has no lesson problems to match
     const d = await (await fetch(DIR + 'regen_matches.json')).json();
-    const ms = ((d && d.lessons) || {})[L.id] || [];
+    const ms = (((d && d.lessons) || {})[L.id] || []).filter(m => m[1] >= 0);   // -1: for the Extra practice sheet only
     SPECS = (d && d.specs) || [];
     // the homework's questions (homework.js): from the paper's matches, by the question's item id
     let hw = [];

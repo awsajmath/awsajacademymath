@@ -42,7 +42,12 @@ NEW = 'best_new_rows.json'
 COL = 'best_fixes_colors.json'
 
 
-def slugs(): return sorted(set(fixes()) | set(fixes(BACK)) | set(fixes(NEW)) | set(fixes(COL)))
+# fifth list, the same form: number line, place value chart, base-ten blocks, array and counting stick where they do not suit the
+# problem (Tim, 27 Dec: such a tool comes off); mostly another tool that works the problem stands in its place
+SHOW = 'best_fixes_showme.json'
+
+
+def slugs(): return sorted(set(fixes()) | set(fixes(BACK)) | set(fixes(NEW)) | set(fixes(COL)) | set(fixes(SHOW)))
 
 
 def _forms(s, esc):
@@ -73,7 +78,8 @@ def _sub(text, slug, esc):
     text, b, miss2 = _pass(text, fixes(BACK).get(slug) or [], esc)
     text, c, miss3 = _new(text, fixes(NEW).get(slug) or [], esc)
     text, d, miss4 = _pass(text, fixes(COL).get(slug) or [], esc)
-    return text, a + b + c + d, miss + miss2 + miss3 + miss4
+    text, e, miss5 = _pass(text, fixes(SHOW).get(slug) or [], esc)
+    return text, a + b + c + d + e, miss + miss2 + miss3 + miss4 + miss5
 
 
 def _pass(text, F, esc):
@@ -110,7 +116,7 @@ def apply_text(text, slug):
 
 def apply_lesson(L, slug):
     """Every string in the lesson dict, before it is rendered."""
-    if slug not in fixes() and slug not in fixes(BACK) and slug not in fixes(NEW) and slug not in fixes(COL): return 0
+    if slug not in slugs(): return 0
     n, seen = [0], set()
     def walk(o, fn):
         if isinstance(o, str):
@@ -124,12 +130,12 @@ def apply_lesson(L, slug):
         return o
     def full(o):
         t, k, miss = _sub(o, slug, False); n[0] += k; m = set(miss)
-        seen.update(f['q'] for F in (fixes(), fixes(BACK), fixes(NEW), fixes(COL)) for f in F.get(slug) or [] if f['q'] not in m)
+        seen.update(f['q'] for F in (fixes(), fixes(BACK), fixes(NEW), fixes(COL), fixes(SHOW)) for f in F.get(slug) or [] if f['q'] not in m)
         return t
     walk(L, full)
     # the guide text of a built page is sometimes edited after the render, so its longer context is not in the lesson
     # source: such a row is found by the 60 characters on each side, when only 1 row of the lesson has them
-    for name in ('best_fixes_smd.json', BACK, COL):
+    for name in ('best_fixes_smd.json', BACK, COL, SHOW):
         for f in fixes(name).get(slug) or []:
             if f['q'] in seen: continue
             near = dict(f, pre=f['pre'][-60:], post=f['post'][:60]); hits = [0]
