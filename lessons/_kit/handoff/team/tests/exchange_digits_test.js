@@ -11,12 +11,12 @@ const { chromium } = require(PW), fs = require('fs'), path = require('path'), PO
 let pass = 0, fail = 0; const ok = (c, m) => { if (c) pass++; else { fail++; console.log('FAIL', m); } };
 const DIVIDE = ['g4-short-division', 'g4-divide-a-4-digit-number-by-a-1-digit-number', 'g4-divide-with-remainders', 'g5-short-division', 'g5-divide-decimals-by-integers'];
 // lesson: [[slide, small digits]]
-const TIMES = { 'g3-multiply-a-2-digit-number-by-a-1-digit-number': [[10, '1'], [13, '1'], [20, '1'], [24, '4']], 'g3-multiply-a-3-digit-number-by-a-1-digit-number': [[9, '1'], [12, '2']],
+const TIMES = { 'g3-multiply-a-2-digit-number-by-a-1-digit-number': [[10, '1'], [13, '1'], [22, '1'], [24, '4']], 'g3-multiply-a-3-digit-number-by-a-1-digit-number': [[9, '1'], [12, '2']],
   'g4-multiply-up-to-a-4-digit-number-by-a-1-digit-number': [[21, '1,2']], 'g4-multiply-a-2-digit-number-by-a-2-digit-number': [[9, '1,1,2'], [13, '1,1,1'], [20, '1,2']],
   'g4-multiply-a-3-digit-number-by-a-2-digit-number': [[9, '1,1,1,1'], [17, '1,1']], 'g4-multiply-a-4-digit-number-by-a-2-digit-number': [[9, '1,1,1'], [10, '1,1,1,1,1']],
   'g5-multiply-decimals-by-integers': [[10, '2'], [17, '2,3'], [24, '5']], 'g5-multiply-up-to-a-4-digit-number-by-a-2-digit-number': [[8, '1,1,2,4'], [9, '1,1,2,2,2,2']] };
 // lesson: slides (counted from 1) where Show answer draws the answer into the picture
-const LATE = { 'g4-subtract-from-a-mixed-number': [8, 12, 21], 'g4-subtract-two-mixed-numbers': [8, 14, 26], 'g3-divide-a-2-digit-number-by-a-1-digit-number-1': [8, 9, 10], 'g3-convert-between-pounds-and-pence': [10, 12], 'g3-multiply-by-10': [9, 22],
+const LATE = { 'g4-subtract-from-a-mixed-number': [8, 12, 20], 'g4-subtract-two-mixed-numbers': [8, 14, 25], 'g3-divide-a-2-digit-number-by-a-1-digit-number-1': [8, 9, 10], 'g3-convert-between-pounds-and-pence': [10, 12], 'g3-multiply-by-10': [9, 22],
   'g2-turns-and-angles': [9, 14], 'k-make-equal-groups-grouping': [8], 'g4-recognise-equivalent-fractions': [9, 10], 'g5-factors': [10], 'g4-multiply-up-to-a-4-digit-number-by-a-1-digit-number': [9, 10] };
 
 const dividing = () => {   // in the page: [what the small digits must be, what they are] of the open slide's short division
