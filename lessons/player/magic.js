@@ -48,8 +48,8 @@
 #stage .mg-out{text-decoration:line-through;text-decoration-color:#c62828;text-decoration-thickness:.12em}
 #stage .mg-hid{visibility:hidden!important}
 /* Check and Warm-up boxes with the answer already in the page: a ring (ringa: drawn, ringb and mgr, mgq: round a choice) or words (mgb) that Show answer shows */
-:is(.ccell:has(.mg-note),.ccell[data-mg-rev="1"],section[data-mg-rev="1"],.ccell:has(.aval:not(.stephide))) .ringa{visibility:visible}
-:is(.ccell:has(.mg-note),.ccell[data-mg-rev="1"],section[data-mg-rev="1"],.ccell:has(.aval:not(.stephide))) .ringb{box-shadow:0 0 0 5px #C62828}
+:is(.ccell:has(.mg-note),.ccell[data-mg-rev="1"],section[data-mg-rev="1"],.wcell.wshow,:is(.ccell,.acell):has(.aval:not(.stephide))) .ringa{visibility:visible}
+:is(.ccell:has(.mg-note),.ccell[data-mg-rev="1"],section[data-mg-rev="1"],.wcell.wshow,:is(.ccell,.acell):has(.aval:not(.stephide))) .ringb{box-shadow:0 0 0 5px #C62828}
 .mgr,.mgq{padding:0 .25em;border-radius:.4em;white-space:nowrap}
 [data-mg-rev="1"] .mgr,.ccell:not(:has(.stephide)) .mgq{box-shadow:0 0 0 4px #c62828}
 :is(.acell,.ccell):has(.stephide) .mgb{visibility:hidden}
@@ -1677,12 +1677,50 @@
       rightPills(pills, textOf(v).trim().replace(/^=\s*/, '')).forEach(x => x.classList.add('mg-key'));
     });
   }
+  // a white part of a bar or a shape beside its shaded parts is not a space to write in
+  function partOf(e) {
+    if (!(e instanceof SVGElement) || e.getAttribute('data-cell') === '1') return false;
+    const r = e.getBoundingClientRect(), T = [...e.ownerSVGElement.querySelectorAll('text')].map(t => t.getBoundingClientRect());
+    return [...e.ownerSVGElement.querySelectorAll(e.tagName)].some(o => { if (o === e || WHITE.test(o.getAttribute('fill') || 'none')) return false; const q = o.getBoundingClientRect();
+      return Math.abs(q.width - r.width) < 1.5 && Math.abs(q.height - r.height) < 1.5 && !T.some(t => t.left + t.width / 2 > q.left && t.left + t.width / 2 < q.right && t.top + t.height / 2 > q.top && t.top + t.height / 2 < q.bottom); });
+  }
+  // the spaces that a class can see (a problem that its picture writes too keeps its words hidden, data-dup), when the answer has one plain
+  // reading for them: a fraction, a sign between two numbers, a number and its remainder, or one number
+  function seenFill(p, a) {
+    const see = e => e.getClientRects().length > 0, pair = String(a).trim().match(/^\(?([−-]?\d+)(?:, | and )([−-]?\d+)\)?$/);
+    let main = flat(noParen(a)).replace(/^[a-e]\)\s*/, ''), all = slotsIn(p).filter(see);
+    if (!all.length) all = [...p.querySelectorAll('svg')].flatMap(v => !v.parentElement.closest('svg') && /=/.test(textOf(v)) ? svgCells(v, true) : []).filter(see);
+    if (!all.length || all.some(s => s.hasAttribute('data-mg-on'))) return false;
+    const own = all.filter(s => s.hasAttribute('data-an')), mix = main.match(/^(\d+) (\d+\/\d+)$/), rest = all.filter(s => !own.includes(s));
+    if (own.length && (!rest.length || wholeFrac(rest, main))) { own.forEach(s => { showSlot(s, s.getAttribute('data-an'), true); s.setAttribute('data-mg-rev', '1'); }); return true; }
+    if (wholeFrac(all, main)) return true;
+    // "2 1/6 = 1 [ ]/6": the whole number is there already
+    if (mix && all.length === 1 && [...p.querySelectorAll('svg text')].some(t => see(t) && t.textContent.trim().split(/\s+/).pop() === mix[1]) && wholeFrac(all, mix[2])) return true;
+    const sign = all.length === 1 && main.match(/^(\S+) ([<>=]) (\S+)$/), rem = all.length === 2 && main.match(/^(\d+) r (\d+)$/);
+    const pic = [...p.querySelectorAll('svg text, .ctxt, .atxt, .wtxt')].filter(see).map(t => t.textContent).join(' ');
+    // "[ ] tenths": 7 tenths
+    const unit = all.length === 1 && main.match(/^(\d+) ([a-z]+)$/i); if (unit && new RegExp('\\b' + unit[2] + '\\s*$', 'i').test(pic)) main = unit[1];
+    const v = pair && all.length === 2 ? [pair[1], pair[2]] : sign && !/[<>=]/.test(pic) ? [sign[2]] : rem ? [rem[1], rem[2]] : all.length === 1 && /^\d[\d,.]*$/.test(main) ? [main]
+      : all.length > 1 && /^\d+(, \d+)+$/.test(main) && main.split(', ').length === all.length ? main.split(', ') : null;
+    if (!v || all.some(partOf)) return false;
+    all.forEach((s, i) => { showSlot(s, v[i], true); s.setAttribute('data-mg-rev', '1'); });
+    return true;
+  }
+  // the answers slides again: the drawn boxes of the problem fill in while its answer shows (boxes with a place for each digit hold theirs already)
+  function keyFill(v, on) {
+    const c = v.matches('.aval') && v.closest('.acell, .ccell'); if (!c) return;
+    if (!on) { hideIn(c); return; }
+    if (c.querySelector('.ringa')) return;
+    const held = [...c.querySelectorAll('.jbox')].some(b => b.getClientRects().length);
+    try { const t = textOf(v).trim().replace(/^=\s*/, ''); if (seenFill(c, t) || (!held && cellFill(c, t))) c.setAttribute('data-mg-red', '1'); } catch (e) { }
+  }
   // a Check or Warm-up problem without choice boxes: the red ring round its right choice (showpic.js), only when the answer names just one
   const ringOne = (p, a) => { try { return !!window.AwsajShowPic && window.AwsajShowPic.ringOne(p, a); } catch (e) { return false; } };
   function cellShow(p, S) {
     const a = probAns(S || { kind: 'slide' }, p); if (!a) return false;
     const right = rightPills([...p.querySelectorAll('.sch, .spick')].filter(x => !x.closest('.wansv')), a);
     if (right.length) { right.forEach(c => c.classList.add('mg-pick')); return true; }
+    if (p.matches('.wcell') && p.querySelector('.ringa, .ringb')) return true;      // the page holds the answer drawn: it shows now (MARK_CSS)
     const r = ringOne(p, a); return cellFill(p, a) || r;
   }
   function cellFill(p, a) {
@@ -1692,7 +1730,7 @@
     // new numbers in the box (newnums.js): each space holds its own answer
     const own = p.classList.contains('nn-on') ? [...p.querySelectorAll('.sbox, svg [data-cell="1"]')] : [];
     if (own.length && own.every(b => b.hasAttribute('data-an'))) { own.forEach(b => { if (!b.hasAttribute('data-mg-on')) showSlot(b, b.getAttribute('data-an'), true); b.setAttribute('data-mg-rev', '1'); }); return true; }
-    if (wholeFrac(slotsIn(p), main)) return true;
+    if (seenFill(p, a)) return true;
     const R = solve(p, a, false), all = [...R.boxes, ...R.cells]; if (!all.length) return false;
     let v = all.map(s => R.vals.get(s) || ''), unit = false;
     const sign = all.length === 1 && (/^[<>=]$/.test(v[0]) || /<[^<>]*>|compare/i.test(prompt(p))) && (main.match(/[<>=]/g) || []);      // "Write <, > or =": the sign, not a number
@@ -1785,7 +1823,7 @@
     if (keyUrl()) { if (onQuestion()) location.assign(keyUrl() + '&reveal=1#slide=' + (cur() + 1)); return false; }
     const S = ansScope(); if (!S) return false;
     // an answers slide (Warm-up, Check, You Do answers): the answer in focus, or every answer at once, then hidden again
-    if (S.steps) { ringKeys(); const on = S.steps.some(x => x.classList.contains('stephide')); S.steps.forEach(x => x.classList.toggle('stephide', !on)); return on; }
+    if (S.steps) { ringKeys(); const on = S.steps.some(x => x.classList.contains('stephide')); S.steps.forEach(x => { x.classList.toggle('stephide', !on); keyFill(x, on); }); return on; }
     if (S.parts) {
       const was = partsOn(S), on = !ansShown();
       showParts(S, S.one < 0 ? (on ? S.all.map((c, i) => i) : []) : on ? [...was, S.one] : was.filter(i => i !== S.one)); return on;

@@ -144,6 +144,8 @@
     if (fr(a)) r.setStartBefore(fr(a)); else r.setStart(a[0], a[1]); if (fr(z)) r.setEndAfter(fr(z)); else r.setEnd(z[0], z[1] + 1);
     const s = document.createElement('span'); s.className = 'mg-one'; try { r.surroundContents(s); } catch (e) { return false; }
     if (!s.firstElementChild) s.classList.add('mg-tok');      // plain words: a ring like the others (magic.js)
+    // words too long for one line of a narrow card break as they did before
+    const w0 = s.getBoundingClientRect(), pr = p.getBoundingClientRect(); if (w0.right > pr.right - 4 || w0.left < pr.left + 4) s.style.whiteSpace = 'normal';
     // a comma or "?" after it gets a little room, when the line stays one line
     const box = s.closest('div') || p, h = box.offsetHeight; if (/^[,.?!:;]/.test((s.nextSibling || {}).data || '')) { s.style.marginRight = '.16em'; if (box.offsetHeight !== h) s.style.marginRight = ''; }
     return true;
