@@ -67,6 +67,33 @@ def change(lessons, main=None, only=None):
             L.update(was); print(f'goal_match/{slug}.json NOT USED: {type(e).__name__}: {e}', file=sys.stderr)
 
 
+# the rules of lettered choices; a sheet that had no choices before has none of them in its shared style
+CHOICES = """<style data-choices>
+.cell.chbot { display: flex !important; flex-direction: column; }
+.cell.chbot > .gapfill { flex: 1 1 auto; min-height: 8mm; }
+.lch { font-size: calc(20pt * var(--fs) * var(--k)); line-height: 1.1; flex: none; }
+.lch.bot { margin-top: auto; display: grid; grid-auto-flow: column; justify-content: start; column-gap: 7mm; row-gap: 2.2mm; padding: 1mm 0 1.5mm 1mm; }
+.lch.mid { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; column-gap: 7mm; row-gap: 2mm; margin: 2mm 0; }
+.lch.inplace { column-gap: 14mm; }
+.lch .lc { display: inline-flex; align-items: center; gap: 0.55em; white-space: nowrap; }
+.lch .L { flex: none; font: 700 0.575em/1 Lexend, sans-serif; width: 2.1em; height: 2.1em; border-radius: 50%; border: 1px solid #1f4e8c; color: #1f4e8c; display: inline-flex; align-items: center; justify-content: center; box-sizing: border-box; }
+.lch .v { line-height: 1.1; }
+.lch.pic { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; column-gap: 6mm; row-gap: 2mm; }
+.lch.pic .L { border: 2px solid #333; color: #8a94a0; width: 2.4em; height: 2.4em; }
+.lch.pic .v { display: inline-flex; align-items: center; justify-content: center; border: 2px solid #777; border-radius: 3mm; padding: 1.5mm; }
+.lch.pic .v svg, .lch.pic .v img { max-height: calc(var(--wpic) * 1.2 * var(--k)); width: auto; max-width: 100%; }
+</style>"""
+
+
+def choice_rules(path):
+    """a sheet that now has lettered choices gets their rules (without them the letters and words run together)"""
+    h = open(path, encoding='utf-8').read()
+    if 'class="lch' not in h or '<style data-choices>' in h: return
+    css = [os.path.join(os.path.dirname(path), m) for m in re.findall(r'<link[^>]*href="([^"?]+\.css)', h)]
+    if any('.lch' in open(c, encoding='utf-8').read() for c in css if os.path.exists(c)) or re.search(r'<style[^>]*>[^<]*\.lch', h): return
+    open(path, 'w', encoding='utf-8').write(h.replace('</head>', CHOICES + '</head>', 1))
+
+
 def apply(slug, d, L):
     """[the changed printed pages, "file@ids"], or None (nothing to do)"""
     page = os.path.join(LES, slug, 'index.html'); t = open(page, encoding='utf-8').read()
@@ -83,6 +110,7 @@ def apply(slug, d, L):
     t = MARKS.sub('', open(page, encoding='utf-8').read()).rstrip('\n')
     open(page, 'w', encoding='utf-8').write(t + '\n' + '\n'.join(kept + [mark]) + '\n')
     IE.third(slug, d) if any(q.startswith('ido') for q in ids(halves(d)[0])) else None
+    for f in pages: choice_rules(os.path.join(LES, f) if not os.path.isabs(f) else f)
     return [f + '@' + ','.join(sorted(q)) for f, q in pages.items()]
 
 
