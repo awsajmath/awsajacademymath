@@ -1,0 +1,95 @@
+{
+ "slug": "g2-mixed-review-5",
+ "slides": [
+  {
+   "n": 1,
+   "say": "Today we solve 8 new problems from 4 old lessons.",
+   "ask": "What do we do first with a new problem?",
+   "look_for": {
+    "right": "We read it and say what we need to find.",
+    "mistake": "Adds the numbers before reading."
+   }
+  },
+  {
+   "n": 2,
+   "say": "We need to find the number in the picture.",
+   "ask": "What does each piece stand for?",
+   "look_for": {
+    "right": "325",
+    "mistake": "Writes the digits in the wrong order: 523."
+   }
+  },
+  {
+   "n": 3,
+   "say": "We need to find 573 + 264.",
+   "ask": "Which column do we add first?",
+   "look_for": {
+    "right": "837",
+    "mistake": "Forgets to add the exchanged 1."
+   }
+  },
+  {
+   "n": 4,
+   "say": "We need to find the time on the clock.",
+   "ask": "Which hand shows the hour?",
+   "look_for": {
+    "right": "9:25",
+    "mistake": "Writes 5:09: mixes up the hands."
+   }
+  },
+  {
+   "n": 5,
+   "say": "We need to find how many cards Omar has now.",
+   "ask": "Do we put together or take away?",
+   "look_for": {
+    "right": "62 cards",
+    "mistake": "Forgets to add the exchanged 1."
+   }
+  },
+  {
+   "n": 6,
+   "say": "We need to find the time on the clock.",
+   "ask": "Which hand shows the hour?",
+   "look_for": {
+    "right": "5:10",
+    "mistake": "Writes 2:05: mixes up the hands."
+   }
+  },
+  {
+   "n": 7,
+   "say": "We need to find how many more beads Noor has.",
+   "ask": "Do we put together or compare?",
+   "look_for": {
+    "right": "25 beads",
+    "mistake": "Adds: 73 + 48 = 121."
+   }
+  },
+  {
+   "n": 8,
+   "say": "We need to find how many pencils there are.",
+   "ask": "What does each piece stand for?",
+   "look_for": {
+    "right": "503 pencils",
+    "mistake": "Writes 53: forgets the 0 tens."
+   }
+  },
+  {
+   "n": 9,
+   "say": "We need to find how many blocks there are in all.",
+   "ask": "Do we put together or take away?",
+   "look_for": {
+    "right": "645 blocks",
+    "mistake": "Forgets to add the exchanged 1."
+   }
+  },
+  {
+   "n": 10,
+   "say": "Check your work and fix 1 problem with a colored pen.",
+   "ask": "Which problem was hard for you?",
+   "look_for": {
+    "right": "5: 5:10 · 6: 25 beads · 7: 503 pencils · 8: 645 blocks",
+    "mistake": "Misses 2 problems from the same old lesson: teach that lesson again."
+   }
+  }
+ ]
+}

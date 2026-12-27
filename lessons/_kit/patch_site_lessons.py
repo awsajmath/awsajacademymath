@@ -19,7 +19,7 @@ another grade's White Rose year (e.g. a G3 lesson from WRM Year 3) is also found
 """
 import json, re, sys
 site, idx = sys.argv[1], sys.argv[2]
-L = json.load(open(idx, encoding='utf-8'))['lessons']
+L = json.load(open(idx, encoding='utf-8')); L = L['lessons'] + L.get('review_days', [])     # the mixed review days open like a lesson (review_days.py)
 # must match clNorm in LOOKUP below
 import os; sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from us_titles import cl_norm as norm, us_title, JS_SP   # US/UK: recognize = recognise, liters = litres (keys are the US form)

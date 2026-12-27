@@ -1,0 +1,13 @@
+{
+ "slug": "g1-mixed-review-31",
+ "scripts": {
+  "2eb2db700e": "Start at 40. / Count on in 1s. | The arrow is at [46].",
+  "d35a00f51d": "Look at the lines inside. / Count the triangles. | [6] triangles make the hexagon.",
+  "d4340130a5": "A full frame is 10. / We have 6. | [4] more make 10.",
+  "ccb7d6c226": "4 is the shortest. / 9 is the longest. | [4,] [6,] [9].",
+  "492ca05339": "A full frame is 10. / We have 2. | [8] more make 10.",
+  "a4a87c6b03": "10 is the longest. / 5 is the shortest. | [10,] [8,] [5].",
+  "4a448141d5": "Look at the lines inside. / Count the squares. | [4] squares make the shape.",
+  "38c5591658": "Start at 80. / Count on in 1s. | The arrow is at [84]."
+ }
+}

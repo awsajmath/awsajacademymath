@@ -1,0 +1,95 @@
+{
+ "slug": "g2-mixed-review-22",
+ "slides": [
+  {
+   "n": 1,
+   "say": "Today we solve 8 new problems from 4 old lessons.",
+   "ask": "What do we do first with a new problem?",
+   "look_for": {
+    "right": "We read it and say what we need to find.",
+    "mistake": "Adds the numbers before reading."
+   }
+  },
+  {
+   "n": 2,
+   "say": "We need to find how many pens there are at the end.",
+   "ask": "What happens first?",
+   "look_for": {
+    "right": "52 − 24 = 28; 28 + 30 = 58",
+    "mistake": "Stops at 28: does only step 1."
+   }
+  },
+  {
+   "n": 3,
+   "say": "We need to find 472 − 238.",
+   "ask": "Which column is first?",
+   "look_for": {
+    "right": "234",
+    "mistake": "Takes the small digit from the big digit."
+   }
+  },
+  {
+   "n": 4,
+   "say": "We need to find how much money there is.",
+   "ask": "Which coin do we count first?",
+   "look_for": {
+    "right": "76 dh",
+    "mistake": "Writes 5: counts the coins, not their value."
+   }
+  },
+  {
+   "n": 5,
+   "say": "We need to find the number that is 10 more than 284.",
+   "ask": "Which digit changes?",
+   "look_for": {
+    "right": "294",
+    "mistake": "Writes 285: changes the ones."
+   }
+  },
+  {
+   "n": 6,
+   "say": "We need to find how much money there is.",
+   "ask": "Which coin do we count first?",
+   "look_for": {
+    "right": "90 dh",
+    "mistake": "Writes 5: counts the coins, not their value."
+   }
+  },
+  {
+   "n": 7,
+   "say": "We need to find the number that is 100 less than 642.",
+   "ask": "Which digit changes?",
+   "look_for": {
+    "right": "542",
+    "mistake": "Writes 641: changes the ones."
+   }
+  },
+  {
+   "n": 8,
+   "say": "We need to find how many eggs are left.",
+   "ask": "Do we put together or take away?",
+   "look_for": {
+    "right": "535 eggs",
+    "mistake": "Takes the small digit from the big digit."
+   }
+  },
+  {
+   "n": 9,
+   "say": "We need to find how many cups there are at the end.",
+   "ask": "What happens first?",
+   "look_for": {
+    "right": "26 + 34 = 60; 60 − 15 = 45",
+    "mistake": "Stops at 60: does only step 1."
+   }
+  },
+  {
+   "n": 10,
+   "say": "Check your work and fix 1 problem with a colored pen.",
+   "ask": "Which problem was hard for you?",
+   "look_for": {
+    "right": "5: 90 dh · 6: 542 · 7: 535 eggs · 8: 26 + 34 = 60; 60 − 15 = 45",
+    "mistake": "Misses 2 problems from the same old lesson: teach that lesson again."
+   }
+  }
+ ]
+}

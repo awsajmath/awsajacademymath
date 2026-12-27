@@ -729,6 +729,15 @@
   "exit-1": {"k": 2, "ask": "We divide by 1,000. Which way do the digits move?", "n": 4, "step": "÷ 1,000: every digit moves 3 places to the right.", "w": "69249f52"},
   "youdo-4": {"k": 2, "ask": "Is 25 L too big or too small for a cup?", "n": 4, "step": "25 L and 250 L are far too big. 25 mL is a spoonful.", "w": "e3bbdfac"}
  },
+ "g4-mixed-review-2": {
+  "wedo-3": {"k": 0, "ask": "Which 2 ten thousands is it between?", "n": 3, "step": "638,415 is between 630,000 and 640,000.", "w": "6a079306"},
+  "youdo-1": {"k": 0, "ask": "Which 2 hundred thousands is it between?", "n": 3, "step": "452,700 is between 400,000 and 500,000.", "w": "221b0592"},
+  "youdo-3": {"k": 1, "ask": "Are the parts the same size?", "n": 3, "step": "Both have 3 parts. Fourths are bigger parts than fifths.", "w": "7138b142"}
+ },
+ "g4-mixed-review-3": {
+  "wedo-2": {"k": 0, "ask": "Which place do we compare first?", "n": 3, "step": "Look at the ones: 0 and 0. They are the same.", "w": "15820fee"},
+  "youdo-3": {"k": 0, "ask": "Which place do we compare first?", "n": 3, "step": "Look at the ones: 3 and 3. They are the same.", "w": "89b94cdf"}
+ },
  "g4-multi-step-word-problems-divide-and-interpret-the-remainder": {
   "warm-3": {"k": 1, "ask": "Must the missing number be more or less than 38?", "n": 3, "step": "To keep the total the same, the missing number is 3 less than 38.", "w": "8504e4d4"}
  },

@@ -1,0 +1,390 @@
+{
+ "wedo-0": {
+  "goal": "We find: the missing part.",
+  "steps": [
+   "375 has 3 hundreds. 200 uses 2 of them.",
+   "1 hundred and 7 tens are left. That is 17 tens.",
+   "17 tens is 170. The missing part is 170."
+  ],
+  "why": "1 hundred is the same as 10 tens.",
+  "say": [
+   "1 hundred is 10 tens.",
+   "17 tens is 170.",
+   "The missing part is 170."
+  ],
+  "answer": "The missing part is 170.",
+  "keep": [
+   {
+    "k": "pv",
+    "cols": "H T O",
+    "cnt": [
+     {
+      "H": 3,
+      "T": 7,
+      "O": 5
+     }
+    ]
+   },
+   {
+    "k": "pv",
+    "cols": "H T O",
+    "cnt": [
+     {
+      "H": 2,
+      "T": 17,
+      "O": 5
+     }
+    ]
+   },
+   {
+    "k": "own",
+    "marks": [
+     [
+      "t",
+      164,
+      182,
+      "170",
+      "b",
+      58.7
+     ]
+    ]
+   }
+  ]
+ },
+ "wedo-1": {
+  "goal": "We find: 371 − 46.",
+  "steps": [
+   "1 one is not enough to take 6. Exchange: 11 − 6 = 5.",
+   "6 tens − 4 tens = 2 tens.",
+   "3 hundreds stay. The answer is 325."
+  ],
+  "why": "When the top digit is too small, exchange 1 from the next column.",
+  "say": [
+   "Start with the ones.",
+   "Not enough? Exchange.",
+   "The answer is 325."
+  ],
+  "answer": "The answer is 325.",
+  "keep": [
+   {
+    "k": "col",
+    "op": "−",
+    "rows": [
+     "371",
+     "46"
+    ],
+    "heads": true,
+    "hi": [
+     0
+    ],
+    "ans": "__5",
+    "ex": {
+     "0": "11",
+     "1": "6"
+    }
+   },
+   {
+    "k": "col",
+    "op": "−",
+    "rows": [
+     "371",
+     "46"
+    ],
+    "heads": true,
+    "hi": [
+     1
+    ],
+    "ans": "_25",
+    "ex": {
+     "0": "11",
+     "1": "6"
+    }
+   },
+   {
+    "k": "col",
+    "op": "−",
+    "rows": [
+     "371",
+     "46"
+    ],
+    "heads": true,
+    "hi": [
+     2
+    ],
+    "ans": "325",
+    "ex": {
+     "0": "11",
+     "1": "6"
+    }
+   }
+  ]
+ },
+ "wedo-2": {
+  "asks": {"n": 3, "0": "Does each one have a partner?"},
+  "goal": "We find: whether 17 is odd or even.",
+  "steps": [
+   "Put them in pairs. Each one needs a partner.",
+   "There are 8 pairs. 1 is left over.",
+   "17 is odd."
+  ],
+  "why": "Even numbers make pairs. Odd numbers have 1 left over.",
+  "say": [
+   "Put them in pairs.",
+   "1 is left over.",
+   "17 is odd."
+  ],
+  "answer": "17 is odd.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   {
+    "k": "own"
+   },
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "17 is [odd]"
+     ]
+    }
+   ]
+  ]
+ },
+ "wedo-3": {
+  "asks": {"n": 3, "0": "Is it before noon or after noon?"},
+  "goal": "We find: the right time.",
+  "steps": [
+   "Look at the picture. It is in the morning.",
+   "The time from midnight to noon is a.m.",
+   "The time is 7:15 a.m."
+  ],
+  "why": "a.m. goes from midnight to noon. p.m. goes from noon to midnight.",
+  "say": [
+   "It is in the morning.",
+   "Morning is a.m.",
+   "The time is 7:15 a.m."
+  ],
+  "answer": "The time is 7:15 a.m.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   {
+    "k": "own"
+   },
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "[7:15 a.m.]"
+     ]
+    }
+   ]
+  ]
+ },
+ "youdo-0": {
+  "asks": {"n": 3, "0": "Does each one have a partner?"},
+  "goal": "We find: whether 12 is odd or even.",
+  "steps": [
+   "Put them in pairs. Each one needs a partner.",
+   "There are 6 pairs. None is left over. The 2 rows are the same.",
+   "12 is even. 12 = 6 + 6."
+  ],
+  "why": "Even numbers make pairs. Odd numbers have 1 left over.",
+  "say": [
+   "Put them in pairs.",
+   "Each one has a partner.",
+   "12 is even."
+  ],
+  "answer": "12 is even.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   {
+    "k": "own"
+   },
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "12 is [even]"
+     ]
+    }
+   ]
+  ]
+ },
+ "youdo-1": {
+  "asks": {"n": 3, "0": "Is it before noon or after noon?"},
+  "goal": "We find: the right time.",
+  "steps": [
+   "Look at the picture. It is at night.",
+   "The time from noon to midnight is p.m.",
+   "The time is 9:45 p.m."
+  ],
+  "why": "a.m. goes from midnight to noon. p.m. goes from noon to midnight.",
+  "say": [
+   "It is at night.",
+   "Night is p.m.",
+   "The time is 9:45 p.m."
+  ],
+  "answer": "The time is 9:45 p.m.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   {
+    "k": "own"
+   },
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "[9:45 p.m.]"
+     ]
+    }
+   ]
+  ]
+ },
+ "youdo-2": {
+  "goal": "We find: the number in the picture.",
+  "steps": [
+   "Count the hundreds: 1. That is 100.",
+   "Count the tens: 13. 13 tens is 130.",
+   "Count the ones: 7. 100 + 130 + 7 = 237."
+  ],
+  "why": "10 tens make 1 hundred, so 13 tens is 1 hundred and 3 tens.",
+  "say": [
+   "13 tens is 130.",
+   "100 and 130 is 230.",
+   "The number is 237."
+  ],
+  "answer": "The number is 237.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   {
+    "k": "own"
+   },
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "100 + 130 + 7 = [237]"
+     ]
+    }
+   ]
+  ]
+ },
+ "youdo-3": {
+  "goal": "We find: how many rolls are left.",
+  "steps": [
+   "Some go away, so subtract: 195 − 68.",
+   "5 ones are not enough to take 8. Exchange: 15 − 8 = 7.",
+   "8 tens − 6 tens = 2 tens.",
+   "1 hundred stays. 127 rolls are left."
+  ],
+  "why": "When the top digit is too small, exchange 1 from the next column.",
+  "say": [
+   "Some go away, so subtract.",
+   "Not enough? Exchange.",
+   "The answer is 127 rolls."
+  ],
+  "answer": "The answer is 127 rolls.",
+  "keep": [
+   {
+    "k": "bar",
+    "rows": [
+     {
+      "parts": [
+       [
+        68,
+        "68",
+        "o"
+       ],
+       [
+        127,
+        "?",
+        "b"
+       ]
+      ],
+      "top": "195"
+     }
+    ]
+   },
+   {
+    "k": "col",
+    "op": "−",
+    "rows": [
+     "195",
+     "68"
+    ],
+    "heads": true,
+    "hi": [
+     0
+    ],
+    "ans": "__7",
+    "ex": {
+     "0": "15",
+     "1": "8"
+    }
+   },
+   {
+    "k": "col",
+    "op": "−",
+    "rows": [
+     "195",
+     "68"
+    ],
+    "heads": true,
+    "hi": [
+     1
+    ],
+    "ans": "_27",
+    "ex": {
+     "0": "15",
+     "1": "8"
+    }
+   },
+   {
+    "k": "col",
+    "op": "−",
+    "rows": [
+     "195",
+     "68"
+    ],
+    "heads": true,
+    "hi": [
+     2
+    ],
+    "ans": "127",
+    "ex": {
+     "0": "15",
+     "1": "8"
+    }
+   }
+  ]
+ }
+}

@@ -1,0 +1,95 @@
+{
+ "slug": "g2-mixed-review-12",
+ "slides": [
+  {
+   "n": 1,
+   "say": "Today we solve 8 new problems from 4 old lessons.",
+   "ask": "What do we do first with a new problem?",
+   "look_for": {
+    "right": "We read it and say what we need to find.",
+    "mistake": "Adds the numbers before reading."
+   }
+  },
+  {
+   "n": 2,
+   "say": "We need to find how many small squares there are in all.",
+   "ask": "What is 1 big square worth?",
+   "look_for": {
+    "right": "500",
+    "mistake": "Writes 5: counts the big squares only."
+   }
+  },
+  {
+   "n": 3,
+   "say": "We need to find 759 − 325.",
+   "ask": "Are there enough ones?",
+   "look_for": {
+    "right": "434",
+    "mistake": "Adds: 759 + 325 = 1084."
+   }
+  },
+  {
+   "n": 4,
+   "say": "We need to find how many people are on the bus now.",
+   "ask": "What happens first?",
+   "look_for": {
+    "right": "25 + 13 = 38; 38 − 10 = 28",
+    "mistake": "Stops after step 1: 38."
+   }
+  },
+  {
+   "n": 5,
+   "say": "We need to find all the right angles.",
+   "ask": "What does a right angle look like?",
+   "look_for": {
+    "right": "B and D",
+    "mistake": "Circles only D: does not see that B is turned."
+   }
+  },
+  {
+   "n": 6,
+   "say": "We need to find how many cards they have in all.",
+   "ask": "What happens first?",
+   "look_for": {
+    "right": "17 + 5 = 22; 17 + 22 = 39",
+    "mistake": "Adds 17 + 5 = 22 and stops: that is only Ali’s cards."
+   }
+  },
+  {
+   "n": 7,
+   "say": "We need to find how many right angles the shape has.",
+   "ask": "How can we check a corner?",
+   "look_for": {
+    "right": "2",
+    "mistake": "Says 4: it has 4 corners, but 2 are not square corners."
+   }
+  },
+  {
+   "n": 8,
+   "say": "We need to find how many hundreds and tens there are.",
+   "ask": "How many tens make 1 hundred?",
+   "look_for": {
+    "right": "1 hundred and 3 tens",
+    "mistake": "Writes 13 hundreds: does not make a group of 10."
+   }
+  },
+  {
+   "n": 9,
+   "say": "We need to find how many dates are left.",
+   "ask": "Do we put together or take away?",
+   "look_for": {
+    "right": "334 dates",
+    "mistake": "Adds: 587 + 253 = 840."
+   }
+  },
+  {
+   "n": 10,
+   "say": "Check your work and fix 1 problem with a colored pen.",
+   "ask": "Which problem was hard for you?",
+   "look_for": {
+    "right": "5: 17 + 5 = 22; 17 + 22 = 39 · 6: 2 · 7: 1 hundred and 3 tens · 8: 334 dates",
+    "mistake": "Misses 2 problems from the same old lesson: teach that lesson again."
+   }
+  }
+ ]
+}

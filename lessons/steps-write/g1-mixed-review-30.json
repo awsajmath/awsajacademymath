@@ -1,0 +1,636 @@
+{
+ "wedo-0": {
+  "asks": {"n": 3, "1": "How many ones are there now?"},
+  "goal": "We find: the ones that go with 30 to make 44.",
+  "steps": [
+   "The rods are 3 tens. That is 30.",
+   "Count the cubes: 14 ones.",
+   "44 = 30 + 14. The answer is 14."
+  ],
+  "why": "1 ten is the same as 10 ones.",
+  "say": [
+   "3 tens is 30.",
+   "There are 14 ones.",
+   "30 and 14 make 44."
+  ],
+  "answer": "30 and 14 make 44.",
+  "keep": [
+   {
+    "k": "gk",
+    "p": [
+     [
+      "b10",
+      0,
+      3,
+      0,
+      {}
+     ]
+    ]
+   },
+   {
+    "k": "gk",
+    "p": [
+     [
+      "b10",
+      0,
+      3,
+      14
+     ]
+    ]
+   },
+   [
+    {
+     "k": "gk",
+     "p": [
+      [
+       "b10",
+       0,
+       3,
+       14
+      ]
+     ]
+    },
+    {
+     "k": "gk",
+     "p": [
+      [
+       "eq",
+       "44 = 30 + [14]",
+       34
+      ]
+     ]
+    }
+   ]
+  ]
+ },
+ "wedo-1": {
+  "goal": "We find: how many beads there are.",
+  "steps": [
+   "The parts are 8 beads and 9 beads.",
+   "Put the parts together: 8 + 9 = 17.",
+   "The answer is 17 beads."
+  ],
+  "why": "The bar shows the whole and the 2 parts.",
+  "say": [
+   "Tell the story.",
+   "Add: 8 + 9.",
+   "The answer is 17 beads."
+  ],
+  "answer": "The answer is 17 beads.",
+  "keep": [
+   {
+    "k": "gk",
+    "p": [
+     [
+      "bar",
+      [
+       [
+        "",
+        [
+         [
+          8,
+          8,
+          "b"
+         ],
+         [
+          9,
+          9,
+          "g"
+         ]
+        ]
+       ]
+      ],
+      {
+       "top": "?"
+      }
+     ]
+    ]
+   },
+   {
+    "k": "gk",
+    "p": [
+     [
+      "bar",
+      [
+       [
+        "",
+        [
+         [
+          8,
+          8,
+          "b"
+         ],
+         [
+          9,
+          9,
+          "g"
+         ]
+        ]
+       ]
+      ],
+      {
+       "top": "17"
+      }
+     ]
+    ]
+   },
+   [
+    {
+     "k": "gk",
+     "p": [
+      [
+       "bar",
+       [
+        [
+         "",
+         [
+          [
+           8,
+           8,
+           "b"
+          ],
+          [
+           9,
+           9,
+           "g"
+          ]
+         ]
+        ]
+       ],
+       {
+        "top": "17"
+       }
+      ]
+     ]
+    },
+    {
+     "k": "gk",
+     "p": [
+      [
+       "eq",
+       "8 + 9 = [17]",
+       34
+      ]
+     ]
+    }
+   ]
+  ]
+ },
+ "wedo-2": {
+  "goal": "We find: 42 + 5.",
+  "steps": [
+   "42 has 4 tens and 2 ones.",
+   "Look at the ones: 2 + 5 = 7. The tens stay the same.",
+   "42 + 5 = 47."
+  ],
+  "why": "Only the ones change.",
+  "say": [
+   "Look at the ones.",
+   "2 + 5 = 7.",
+   "The answer is 47."
+  ],
+  "answer": "The answer is 47.",
+  "keep": [
+   {
+    "k": "gk",
+    "p": [
+     [
+      "b10",
+      0,
+      4,
+      2,
+      {}
+     ]
+    ]
+   },
+   {
+    "k": "gk",
+    "p": [
+     [
+      "b10",
+      0,
+      4,
+      2,
+      {
+       "a": [
+        0,
+        0,
+        5
+       ]
+      }
+     ]
+    ]
+   },
+   [
+    {
+     "k": "gk",
+     "p": [
+      [
+       "b10",
+       0,
+       4,
+       7,
+       {}
+      ]
+     ]
+    },
+    {
+     "k": "gk",
+     "p": [
+      [
+       "eq",
+       "42 + 5 = [47]",
+       34
+      ]
+     ]
+    }
+   ]
+  ]
+ },
+ "wedo-3": {
+  "goal": "We find: half of 8.",
+  "steps": [
+   "There are 8 counters.",
+   "Half means 2 equal groups.",
+   "8 is 4 and 4. Half of 8 is 4."
+  ],
+  "why": "The 2 groups have the same number.",
+  "say": [
+   "Make 2 equal groups.",
+   "4 and 4 is 8.",
+   "Half of 8 is 4."
+  ],
+  "answer": "Half of 8 is 4.",
+  "keep": [
+   {
+    "k": "gk",
+    "p": [
+     [
+      "cu",
+      [
+       [
+        8,
+        "r"
+       ]
+      ]
+     ]
+    ]
+   },
+   {
+    "k": "gk",
+    "p": [
+     [
+      "arr",
+      2,
+      4,
+      {
+       "s": 1
+      }
+     ]
+    ]
+   },
+   [
+    {
+     "k": "gk",
+     "p": [
+      [
+       "arr",
+       2,
+       4,
+       {
+        "s": 1
+       }
+      ]
+     ]
+    },
+    {
+     "k": "gk",
+     "p": [
+      [
+       "eq",
+       "half of 8 = [4]",
+       34
+      ]
+     ]
+    }
+   ]
+  ]
+ },
+ "youdo-0": {
+  "goal": "We find: half of 18.",
+  "steps": [
+   "There are 18 dates.",
+   "Half means 2 equal groups.",
+   "18 is 9 and 9. Half of 18 is 9."
+  ],
+  "why": "The 2 groups have the same number.",
+  "say": [
+   "Make 2 equal groups.",
+   "9 and 9 is 18.",
+   "Half of 18 is 9."
+  ],
+  "answer": "Half of 18 is 9.",
+  "keep": [
+   {
+    "k": "gk",
+    "p": [
+     [
+      "cu",
+      [
+       [
+        18,
+        "r"
+       ]
+      ]
+     ]
+    ]
+   },
+   {
+    "k": "gk",
+    "p": [
+     [
+      "arr",
+      2,
+      9,
+      {
+       "s": 1
+      }
+     ]
+    ]
+   },
+   [
+    {
+     "k": "gk",
+     "p": [
+      [
+       "arr",
+       2,
+       9,
+       {
+        "s": 1
+       }
+      ]
+     ]
+    },
+    {
+     "k": "gk",
+     "p": [
+      [
+       "eq",
+       "half of 18 = [9]",
+       34
+      ]
+     ]
+    }
+   ]
+  ]
+ },
+ "youdo-1": {
+  "goal": "We find: 68 − 4.",
+  "steps": [
+   "68 has 6 tens and 8 ones.",
+   "Look at the ones: 8 − 4 = 4. The tens stay the same.",
+   "68 − 4 = 64."
+  ],
+  "why": "Only the ones change.",
+  "say": [
+   "Look at the ones.",
+   "8 − 4 = 4.",
+   "The answer is 64."
+  ],
+  "answer": "The answer is 64.",
+  "keep": [
+   {
+    "k": "gk",
+    "p": [
+     [
+      "b10",
+      0,
+      6,
+      8,
+      {}
+     ]
+    ]
+   },
+   {
+    "k": "gk",
+    "p": [
+     [
+      "b10",
+      0,
+      6,
+      8,
+      {
+       "x": [
+        0,
+        0,
+        4
+       ]
+      }
+     ]
+    ]
+   },
+   [
+    {
+     "k": "gk",
+     "p": [
+      [
+       "b10",
+       0,
+       6,
+       4,
+       {}
+      ]
+     ]
+    },
+    {
+     "k": "gk",
+     "p": [
+      [
+       "eq",
+       "68 − 4 = [64]",
+       34
+      ]
+     ]
+    }
+   ]
+  ]
+ },
+ "youdo-2": {
+  "goal": "We find: how many eggs.",
+  "steps": [
+   "The whole is 18 eggs. 6 are used.",
+   "Take away: 18 − 6 = 12.",
+   "The answer is 12 eggs."
+  ],
+  "why": "The bar shows the whole and the 2 parts.",
+  "say": [
+   "Tell the story.",
+   "Subtract: 18 − 6.",
+   "The answer is 12 eggs."
+  ],
+  "answer": "The answer is 12 eggs.",
+  "keep": [
+   {
+    "k": "gk",
+    "p": [
+     [
+      "bar",
+      [
+       [
+        "",
+        [
+         [
+          6,
+          6,
+          "b"
+         ],
+         [
+          12,
+          "?",
+          "g"
+         ]
+        ]
+       ]
+      ],
+      {
+       "top": "18"
+      }
+     ]
+    ]
+   },
+   {
+    "k": "gk",
+    "p": [
+     [
+      "bar",
+      [
+       [
+        "",
+        [
+         [
+          6,
+          6,
+          "b"
+         ],
+         [
+          12,
+          12,
+          "g"
+         ]
+        ]
+       ]
+      ],
+      {
+       "top": "18"
+      }
+     ]
+    ]
+   },
+   [
+    {
+     "k": "gk",
+     "p": [
+      [
+       "bar",
+       [
+        [
+         "",
+         [
+          [
+           6,
+           6,
+           "b"
+          ],
+          [
+           12,
+           12,
+           "g"
+          ]
+         ]
+        ]
+       ],
+       {
+        "top": "18"
+       }
+      ]
+     ]
+    },
+    {
+     "k": "gk",
+     "p": [
+      [
+       "eq",
+       "18 − 6 = [12]",
+       34
+      ]
+     ]
+    }
+   ]
+  ]
+ },
+ "youdo-3": {
+  "asks": {"n": 3, "1": "How many ones are there now?"},
+  "goal": "We find: the ones that go with 40 to make 62.",
+  "steps": [
+   "The rods are 4 tens. That is 40.",
+   "Count the cubes: 22 ones.",
+   "62 = 40 + 22. The answer is 22."
+  ],
+  "why": "1 ten is the same as 10 ones.",
+  "say": [
+   "4 tens is 40.",
+   "There are 22 ones.",
+   "40 and 22 make 62."
+  ],
+  "answer": "40 and 22 make 62.",
+  "keep": [
+   {
+    "k": "gk",
+    "p": [
+     [
+      "b10",
+      0,
+      4,
+      0,
+      {}
+     ]
+    ]
+   },
+   {
+    "k": "gk",
+    "p": [
+     [
+      "b10",
+      0,
+      4,
+      22
+     ]
+    ]
+   },
+   [
+    {
+     "k": "gk",
+     "p": [
+      [
+       "b10",
+       0,
+       4,
+       22
+      ]
+     ]
+    },
+    {
+     "k": "gk",
+     "p": [
+      [
+       "eq",
+       "62 = 40 + [22]",
+       34
+      ]
+     ]
+    }
+   ]
+  ]
+ }
+}

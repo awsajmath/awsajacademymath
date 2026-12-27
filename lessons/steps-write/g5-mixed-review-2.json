@@ -1,0 +1,613 @@
+{
+ "wedo-0": {
+  "goal": "We find: 587 ÷ 23.",
+  "steps": [
+   "Tens: 23 × 20 = 460. 587 − 460 = 127.",
+   "Ones: 23 × 5 = 115. 127 − 115 = 12.",
+   "20 + 5 = 25, and 12 is left. The answer is 25 r 12."
+  ],
+  "why": "We take away the tens groups first, then the ones groups.",
+  "say": [
+   "23 × 20 = 460.",
+   "127 is left. Take 5 groups.",
+   "The answer is 25 r 12."
+  ],
+  "answer": "The answer is 25 r 12.",
+  "keep": [
+   [
+    {
+     "k": "area",
+     "w": [
+      20,
+      5
+     ],
+     "h": [
+      23
+     ],
+     "wl": [
+      "20",
+      "?"
+     ],
+     "cells": [
+      [
+       "460",
+       ""
+      ]
+     ]
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "587 − 460 = [127]"
+     ]
+    }
+   ],
+   [
+    {
+     "k": "area",
+     "w": [
+      20,
+      5
+     ],
+     "h": [
+      23
+     ],
+     "wl": [
+      "20",
+      "5"
+     ],
+     "cells": [
+      [
+       "460",
+       "115"
+      ]
+     ]
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "127 − 115 = [12]"
+     ]
+    }
+   ],
+   [
+    {
+     "k": "area",
+     "w": [
+      20,
+      5
+     ],
+     "h": [
+      23
+     ],
+     "wl": [
+      "20",
+      "5"
+     ],
+     "cells": [
+      [
+       "460",
+       "115"
+      ]
+     ]
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "587 ÷ 23 = [25 r 12]"
+     ]
+    }
+   ]
+  ]
+ },
+ "wedo-1": {
+  "asks": {"n": 3, "0": "Which 2 hundredths is it between?"},
+  "goal": "We find: 4.736 rounded to the nearest hundredth.",
+  "steps": [
+   "4.736 is between 4.73 and 4.74.",
+   "Halfway is 4.735. 4.736 is more than halfway.",
+   "4.736 rounds to 4.74."
+  ],
+  "why": "5 or more goes up. 4 or less stays down.",
+  "say": [
+   "Find the 2 ends.",
+   "Is it past halfway?",
+   "4.736 rounds to 4.74."
+  ],
+  "answer": "4.736 rounds to 4.74.",
+  "keep": [
+   {
+    "k": "line",
+    "lo": 4.73,
+    "hi": 4.74,
+    "step": 0.001,
+    "lab": "ends",
+    "half": 4.735,
+    "pts": [
+     [
+      4.736,
+      "4.736",
+      "r"
+     ]
+    ],
+    "fmt": "d2"
+   },
+   {
+    "k": "line",
+    "lo": 4.73,
+    "hi": 4.74,
+    "step": 0.001,
+    "lab": "ends",
+    "half": 4.735,
+    "pts": [
+     [
+      4.736,
+      "4.736",
+      "r"
+     ]
+    ],
+    "fmt": "d2"
+   },
+   {
+    "k": "line",
+    "lo": 4.73,
+    "hi": 4.74,
+    "step": 0.001,
+    "lab": "ends",
+    "half": 4.735,
+    "pts": [
+     [
+      4.736,
+      "4.736",
+      "r"
+     ]
+    ],
+    "fmt": "d2",
+    "ring": [
+     4.74
+    ]
+   }
+  ]
+ },
+ "wedo-2": {
+  "goal": "We find: 3/4 × 3/5.",
+  "steps": [
+   "Multiply the 2 fractions: 3/4 × 3/5.",
+   "Top: 3 × 3 = 9. Bottom: 4 × 5 = 20.",
+   "3/4 × 3/5 = 9/20. The answer is 9/20."
+  ],
+  "why": "1 whole is cut into 20 equal parts. We take 9.",
+  "say": [
+   "Multiply the top numbers.",
+   "Multiply the bottom numbers.",
+   "The answer is 9/20."
+  ],
+  "answer": "The answer is 9/20.",
+  "keep": [
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "3/4 × 3/5"
+     ]
+    }
+   ],
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "3 × 3 = [9], 4 × 5 = [20]"
+     ]
+    }
+   ],
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "3/4 × 3/5 = [9/20]"
+     ]
+    }
+   ]
+  ]
+ },
+ "wedo-3": {
+  "asks": {"n": 3, "0": "Do we go across or up first?"},
+  "goal": "We find: the coordinates of A.",
+  "steps": [
+   "Start at 0. Go across to A: 3.",
+   "Go up to A: 7.",
+   "Write across first: (3, 7)."
+  ],
+  "why": "Go across first. Then go up.",
+  "say": [
+   "Go across: 3.",
+   "Go up: 7.",
+   "A is at (3, 7)."
+  ],
+  "answer": "A is at (3, 7).",
+  "keep": [
+   {
+    "k": "grid",
+    "x": [
+     0,
+     10
+    ],
+    "y": [
+     0,
+     10
+    ],
+    "pts": [
+     [
+      3,
+      0,
+      "3",
+      "r"
+     ]
+    ],
+    "polys": []
+   },
+   {
+    "k": "grid",
+    "x": [
+     0,
+     10
+    ],
+    "y": [
+     0,
+     10
+    ],
+    "pts": [
+     [
+      3,
+      7,
+      "A"
+     ]
+    ],
+    "polys": []
+   },
+   {
+    "k": "grid",
+    "x": [
+     0,
+     10
+    ],
+    "y": [
+     0,
+     10
+    ],
+    "pts": [
+     [
+      3,
+      7,
+      "A (3, 7)"
+     ]
+    ],
+    "polys": []
+   }
+  ]
+ },
+ "youdo-0": {
+  "asks": {"n": 3, "0": "Which 2 tenths is it between?"},
+  "goal": "We find: 3.28 rounded to the nearest tenth.",
+  "steps": [
+   "3.28 is between 3.2 and 3.3.",
+   "Halfway is 3.25. 3.28 is more than halfway.",
+   "3.28 rounds to 3.3 m."
+  ],
+  "why": "5 or more goes up. 4 or less stays down.",
+  "say": [
+   "Find the 2 ends.",
+   "Is it past halfway?",
+   "3.28 rounds to 3.3 m."
+  ],
+  "answer": "3.28 rounds to 3.3 m.",
+  "keep": [
+   {
+    "k": "line",
+    "lo": 3.2,
+    "hi": 3.3,
+    "step": 0.01,
+    "lab": "ends",
+    "half": 3.25,
+    "pts": [
+     [
+      3.28,
+      "3.28",
+      "r"
+     ]
+    ],
+    "fmt": "d1"
+   },
+   {
+    "k": "line",
+    "lo": 3.2,
+    "hi": 3.3,
+    "step": 0.01,
+    "lab": "ends",
+    "half": 3.25,
+    "pts": [
+     [
+      3.28,
+      "3.28",
+      "r"
+     ]
+    ],
+    "fmt": "d1"
+   },
+   {
+    "k": "line",
+    "lo": 3.2,
+    "hi": 3.3,
+    "step": 0.01,
+    "lab": "ends",
+    "half": 3.25,
+    "pts": [
+     [
+      3.28,
+      "3.28",
+      "r"
+     ]
+    ],
+    "fmt": "d1",
+    "ring": [
+     3.3
+    ]
+   }
+  ]
+ },
+ "youdo-1": {
+  "asks": {"n": 3, "0": "Do we go across or up first?"},
+  "goal": "We find: the letter at (8, 5).",
+  "steps": [
+   "Start at 0. Go 8 across.",
+   "Go 5 up.",
+   "The letter at (8, 5) is B."
+  ],
+  "why": "Go across first. Then go up.",
+  "say": [
+   "Go 8 across.",
+   "Go 5 up.",
+   "The letter is B."
+  ],
+  "answer": "The letter is B.",
+  "keep": [
+   {
+    "k": "grid",
+    "x": [
+     0,
+     10
+    ],
+    "y": [
+     0,
+     10
+    ],
+    "pts": [
+     [
+      8,
+      0,
+      "8",
+      "r"
+     ]
+    ],
+    "polys": []
+   },
+   {
+    "k": "grid",
+    "x": [
+     0,
+     10
+    ],
+    "y": [
+     0,
+     10
+    ],
+    "pts": [
+     [
+      8,
+      0,
+      "",
+      "r"
+     ],
+     [
+      8,
+      5,
+      "",
+      "r"
+     ]
+    ],
+    "polys": []
+   },
+   {
+    "k": "grid",
+    "x": [
+     0,
+     10
+    ],
+    "y": [
+     0,
+     10
+    ],
+    "pts": [
+     [
+      8,
+      5,
+      "B",
+      "r"
+     ]
+    ],
+    "polys": []
+   }
+  ]
+ },
+ "youdo-2": {
+  "goal": "We find: how many buses are needed.",
+  "steps": [
+   "Make equal groups, so divide: 450 ÷ 32.",
+   "Tens: 32 × 10 = 320. 450 − 320 = 130.",
+   "Ones: 32 × 4 = 128. 130 − 128 = 2.",
+   "2 are left. They need 1 more bus: 14 + 1 = 15. They need 15 buses."
+  ],
+  "why": "We take away the tens groups first, then the ones groups.",
+  "say": [
+   "32 × 10 = 320.",
+   "130 is left. Take 4 groups.",
+   "They need 15 buses."
+  ],
+  "answer": "They need 15 buses.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   [
+    {
+     "k": "area",
+     "w": [
+      10,
+      4
+     ],
+     "h": [
+      32
+     ],
+     "wl": [
+      "10",
+      "?"
+     ],
+     "cells": [
+      [
+       "320",
+       ""
+      ]
+     ]
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "450 − 320 = [130]"
+     ]
+    }
+   ],
+   [
+    {
+     "k": "area",
+     "w": [
+      10,
+      4
+     ],
+     "h": [
+      32
+     ],
+     "wl": [
+      "10",
+      "4"
+     ],
+     "cells": [
+      [
+       "320",
+       "128"
+      ]
+     ]
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "130 − 128 = [2]"
+     ]
+    }
+   ],
+   [
+    {
+     "k": "area",
+     "w": [
+      10,
+      4
+     ],
+     "h": [
+      32
+     ],
+     "wl": [
+      "10",
+      "4"
+     ],
+     "cells": [
+      [
+       "320",
+       "128"
+      ]
+     ]
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "450 ÷ 32 = [14 r 2]",
+      "[15] buses"
+     ]
+    }
+   ]
+  ]
+ },
+ "youdo-3": {
+  "goal": "We find: the part of the garden for carrots.",
+  "steps": [
+   "Multiply the 2 fractions: 2/5 × 2/3.",
+   "Top: 2 × 2 = 4. Bottom: 5 × 3 = 15.",
+   "2/5 × 2/3 = 4/15. The answer is 4/15."
+  ],
+  "why": "1 whole is cut into 15 equal parts. We take 4.",
+  "say": [
+   "Multiply the top numbers.",
+   "Multiply the bottom numbers.",
+   "The answer is 4/15."
+  ],
+  "answer": "The answer is 4/15.",
+  "keep": [
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "2/5 × 2/3"
+     ]
+    }
+   ],
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "2 × 2 = [4], 5 × 3 = [15]"
+     ]
+    }
+   ],
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "2/5 × 2/3 = [4/15]"
+     ]
+    }
+   ]
+  ]
+ }
+}

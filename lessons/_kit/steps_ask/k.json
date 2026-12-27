@@ -1250,6 +1250,148 @@
   "youdo-2": {"k": 1, "ask": "How many jumps from 4 to 10?", "n": 4, "step": "Jump to 10. Count the jumps: 1, 2, 3, 4, 5, 6.", "w": "e9865457"},
   "youdo-5": {"k": 3, "ask": "How many more from 4 to 7?", "n": 5, "step": "That is 3.", "w": "73034703"}
  },
+ "k-mixed-review-1": {
+  "wedo-2": {"k": 1, "ask": "Who has extra?", "n": 2, "step": "Noor has 2 extra. Ali has fewer.", "w": "1d15ad2f"},
+  "wedo-3": {"k": 0, "ask": "What does a triangle look like?", "n": 2, "step": "Think of a triangle: it has 3 sides.", "w": "d9644e02"},
+  "youdo-1": {"k": 0, "ask": "What do you see?", "n": 2, "step": "Look at the shape: it has 2 long, 2 short sides.", "w": "7ef8e40c"},
+  "youdo-3": {"k": 1, "ask": "Who has extra?", "n": 2, "step": "Sara has 2 extra. Sara has more.", "w": "5272a466"}
+ },
+ "k-mixed-review-10": {
+  "wedo-0": {"k": 0, "ask": "Do we go on or back?", "n": 2, "step": "Start at 8. Make 4 jumps back.", "w": "974364be"},
+  "wedo-1": {"k": 0, "ask": "Do the numbers get greater?", "n": 2, "step": "Start at 27. Count on.", "w": "e4b12e06"},
+  "wedo-2": {"k": 0, "ask": "Is the ten frame full?", "n": 2, "step": "There are 8 counters. 2 boxes are empty.", "w": "f804c710"},
+  "youdo-0": {"k": 0, "ask": "Do the numbers get greater?", "n": 2, "step": "Start at 43. Count on.", "w": "fe7096bd"}
+ },
+ "k-mixed-review-11": {
+  "wedo-1": {"k": 0, "ask": "How many counters are there?", "n": 2, "step": "Count the counters: 5.", "w": "2e06aeac"},
+  "wedo-3": {"k": 0, "ask": "Where do we start to count?", "n": 2, "step": "Start at 1 side. Touch each side 1 time.", "w": "69f61d87"},
+  "youdo-0": {"k": 0, "ask": "Where do we start to count?", "n": 2, "step": "Start at 1 side. Touch each side 1 time.", "w": "6f6f4b91"},
+  "youdo-2": {"k": 1, "ask": "How many are in a full row?", "n": 3, "step": "A full top row is 5. Count on from 5.", "w": "168fbf86"}
+ },
+ "k-mixed-review-12": {
+  "wedo-0": {"k": 0, "ask": "Do we know the whole?", "n": 2, "step": "The whole is 9. We see 4.", "w": "69e7fa00"},
+  "wedo-2": {"k": 1, "ask": "How many frames are full?", "n": 2, "step": "2 frames are full. 20 is 2 tens.", "w": "b0caf9ba"},
+  "youdo-0": {"k": 0, "ask": "Are both ten frames full?", "n": 2, "step": "There are 18 counters. 2 boxes are empty.", "w": "cbca9f14"},
+  "youdo-1": {"k": 0, "ask": "Do we know the whole?", "n": 2, "step": "The whole is 6. We see 3.", "w": "e57a4069"}
+ },
+ "k-mixed-review-13": {
+  "wedo-1": {"k": 0, "ask": "How many are in each box?", "n": 2, "step": "Each box has 10. Count in 10s.", "w": "e3ec9b65"},
+  "wedo-2": {"k": 1, "ask": "Is anyone left out?", "n": 2, "step": "1 child has no apple. The answer is no: there are 4 apples.", "w": "49a7671a"},
+  "wedo-3": {"k": 0, "ask": "Where is the front of the car?", "n": 2, "step": "Find the front of the car. It faces right.", "w": "21d6573c"},
+  "youdo-0": {"k": 0, "ask": "Do the numbers get greater?", "n": 2, "step": "Start at 10. Count on in 10s.", "w": "ca7965aa"},
+  "youdo-1": {"k": 0, "ask": "Where is the front of the car?", "n": 2, "step": "Find the front of the car. It faces left.", "w": "4868a722"},
+  "youdo-3": {"k": 1, "ask": "Is anyone left out?", "n": 2, "step": "No dog is left out. The answer is yes: there are 6 bones.", "w": "4284606f"}
+ },
+ "k-mixed-review-14": {
+  "wedo-1": {"k": 0, "ask": "Do the numbers get greater?", "n": 2, "step": "Start at 66. Count on.", "w": "b7eb745b"},
+  "wedo-2": {"k": 0, "ask": "Which are the tens?", "n": 2, "step": "1 bundle is 1 ten. 1 stick is 1 one.", "w": "e04ebab7"},
+  "wedo-3": {"k": 1, "ask": "Is it flat or round?", "n": 2, "step": "B is round all over. B can roll. Circle B.", "w": "8d9b3939"},
+  "youdo-0": {"k": 0, "ask": "Which ones are the same?", "n": 2, "step": "Look at the shapes: 3 of them are cones.", "w": "8bd341c9"},
+  "youdo-1": {"k": 0, "ask": "Which are the tens?", "n": 2, "step": "1 bundle is 1 ten. 1 stick is 1 one.", "w": "48d23eff"},
+  "youdo-2": {"k": 0, "ask": "Do the numbers get greater?", "n": 2, "step": "Start at 87. Count on.", "w": "529f9ef5"}
+ },
+ "k-mixed-review-15": {
+  "wedo-2": {"k": 0, "ask": "How many tens are there?", "n": 2, "step": "27 has 2 tens. That is 20.", "w": "a7cbc2a9"},
+  "wedo-3": {"k": 0, "ask": "How many cubes is each one?", "n": 2, "step": "The book is 6 cubes. The ball is 3 cubes.", "w": "0f7e1f70"},
+  "youdo-0": {"k": 0, "ask": "How many tens are there?", "n": 2, "step": "34 has 3 tens. That is 30.", "w": "b1f0264d"},
+  "youdo-2": {"k": 0, "ask": "How many cubes is each one?", "n": 2, "step": "The apple is 4 cubes. The watermelon is 9 cubes.", "w": "b996e7c2"}
+ },
+ "k-mixed-review-16": {
+  "wedo-0": {"k": 0, "ask": "Do we go on or back?", "n": 2, "step": "Start at 6. Make 3 jumps back.", "w": "7892f221"},
+  "wedo-1": {"k": 0, "ask": "How many are in each group?", "n": 2, "step": "Count the ten frames. There are 3 tens.", "w": "8ff4e34e"},
+  "wedo-3": {"k": 0, "ask": "What part repeats?", "n": 2, "step": "Find the part that repeats: circle, square.", "w": "a5b9c433"},
+  "youdo-0": {"k": 0, "ask": "How many are in each group?", "n": 2, "step": "Count the ten frames. There are 5 tens.", "w": "4692bf44"},
+  "youdo-1": {"k": 0, "ask": "What part repeats?", "n": 2, "step": "Find the part that repeats: triangle, triangle, circle.", "w": "abcc15d4"}
+ },
+ "k-mixed-review-17": {
+  "wedo-0": {"k": 0, "ask": "What are the 2 parts?", "n": 2, "step": "The parts are 6 and 3. The whole is 9.", "w": "c18f984d"},
+  "wedo-2": {"k": 1, "ask": "Who has extra?", "n": 2, "step": "3 are left over. Sara has 3 more.", "w": "95e1fe86"},
+  "youdo-1": {"k": 1, "ask": "Who has extra?", "n": 2, "step": "5 are left over. Hamad has 5 more.", "w": "0e04341a"},
+  "youdo-3": {"k": 0, "ask": "What are the 2 parts?", "n": 2, "step": "The parts are 1 and 6. The whole is 7.", "w": "5e4e4fa9"}
+ },
+ "k-mixed-review-18": {
+  "wedo-0": {"k": 0, "ask": "Do we know the whole?", "n": 2, "step": "Start at 2. Now there are 7.", "w": "42d0ed9e"},
+  "wedo-2": {"k": 0, "ask": "Which small shape do you see?", "n": 2, "step": "Touch each small triangle 1 time.", "w": "f201fa90"},
+  "wedo-3": {"k": 0, "ask": "Are the glasses the same size?", "n": 2, "step": "The glasses are the same size.", "w": "a9aa12d4"},
+  "youdo-0": {"k": 0, "ask": "Which small shape do you see?", "n": 2, "step": "Touch each small square 1 time.", "w": "61fc3fed"},
+  "youdo-1": {"k": 0, "ask": "Do we need a part or the whole?", "n": 2, "step": "The whole is 9. 1 part is 6.", "w": "c99619ad"},
+  "youdo-2": {"k": 0, "ask": "Are the glasses the same size?", "n": 2, "step": "The glasses are the same size.", "w": "54f54030"}
+ },
+ "k-mixed-review-19": {
+  "wedo-1": {"k": 0, "ask": "How many are in each group?", "n": 2, "step": "Count the bundles of 10. There are 7 tens.", "w": "96995265"},
+  "wedo-2": {"k": 0, "ask": "What number is halfway?", "n": 2, "step": "Halfway is 35. 38 is more than 35.", "w": "993e97e6"},
+  "wedo-3": {"k": 0, "ask": "Where does the arrow start?", "n": 2, "step": "Start: the gray arrow points up. End: the red arrow points down.", "w": "f6e5b4ab"},
+  "youdo-0": {"k": 0, "ask": "How many are in each group?", "n": 2, "step": "Count the bundles of 10. There are 9 tens.", "w": "76da37ff"},
+  "youdo-1": {"k": 0, "ask": "Where does the arrow start?", "n": 2, "step": "Start: the gray arrow points left. End: the red arrow points up.", "w": "f527be16"},
+  "youdo-3": {"k": 0, "ask": "What number is halfway?", "n": 2, "step": "Halfway is 45. 42 is less than 45.", "w": "dc4a7d43"}
+ },
+ "k-mixed-review-2": {
+  "wedo-1": {"k": 0, "ask": "Do the numbers get greater?", "n": 2, "step": "Start at 5. Count on.", "w": "58606b1b"},
+  "wedo-2": {"k": 0, "ask": "How many frames are full?", "n": 2, "step": "The first frame is full. That is 1 ten.", "w": "4faca4cd"},
+  "wedo-3": {"k": 0, "ask": "Do they start at the same line?", "n": 2, "step": "The 2 trains start at the same line.", "w": "648637ee"},
+  "youdo-0": {"k": 0, "ask": "Do they start at the same line?", "n": 2, "step": "The 2 towers start at the same line.", "w": "8cf3ab25"},
+  "youdo-2": {"k": 0, "ask": "Do the numbers get greater?", "n": 2, "step": "Start at 2. Count on.", "w": "f5ff58fa"}
+ },
+ "k-mixed-review-20": {
+  "wedo-1": {"k": 0, "ask": "What number is halfway?", "n": 2, "step": "Halfway is 15. 13 is less than 15.", "w": "0065bfa5"},
+  "wedo-2": {"k": 0, "ask": "Where is the front?", "n": 2, "step": "The one next to the flag is 1st.", "w": "f336706a"},
+  "wedo-3": {"k": 0, "ask": "What do the cups tell us?", "n": 2, "step": "Count the cups: A holds 3. B holds 5.", "w": "c3c9f250"},
+  "youdo-0": {"k": 0, "ask": "What do the cups tell us?", "n": 2, "step": "Count the cups: A holds 7. B holds 4.", "w": "382db197"},
+  "youdo-1": {"k": 0, "ask": "Where is the front?", "n": 2, "step": "Start at the front. The first one is 1st.", "w": "5bb3c029"},
+  "youdo-2": {"k": 0, "ask": "What number is halfway?", "n": 2, "step": "Halfway is 15. 18 is after 15.", "w": "f5bbe9f4"}
+ },
+ "k-mixed-review-21": {
+  "wedo-3": {"k": 0, "ask": "Where do we start to count?", "n": 2, "step": "Start at 1 corner. Touch each corner 1 time.", "w": "e4cdf8d8"},
+  "youdo-2": {"k": 0, "ask": "Where do we start to count?", "n": 2, "step": "Start at 1 corner. Touch each corner 1 time.", "w": "8059a688"}
+ },
+ "k-mixed-review-22": {
+  "wedo-3": {"k": 0, "ask": "How many sticks are there?", "n": 2, "step": "1 stick is 1 side. 3 sticks make 3 sides.", "w": "abbf396a"},
+  "youdo-1": {"k": 0, "ask": "How many sticks are there?", "n": 2, "step": "1 stick is 1 side. 6 sticks make 6 sides.", "w": "3dcddb52"}
+ },
+ "k-mixed-review-3": {
+  "wedo-1": {"k": 0, "ask": "Is the first frame full?", "n": 6, "step": "Count the tens. 10. 1 ten.", "w": "1494b88f"},
+  "wedo-2": {"k": 1, "ask": "Which side has more?", "n": 2, "step": "4 is less than 7. Write <.", "w": "a2efd70c"},
+  "wedo-3": {"k": 0, "ask": "What does a cone look like?", "n": 2, "step": "Think of a cone: it has a point and 1 circle.", "w": "27a892a1"},
+  "youdo-0": {"k": 1, "ask": "Which side has more?", "n": 2, "step": "9 is greater than 6. Write >.", "w": "278c160f"},
+  "youdo-2": {"k": 0, "ask": "What do you see?", "n": 2, "step": "Look at the shape: it has 2 circles like a can.", "w": "e7318164"},
+  "youdo-3": {"k": 0, "ask": "Do the numbers get greater?", "n": 2, "step": "Start at 12. Count on.", "w": "03d40c63"}
+ },
+ "k-mixed-review-4": {
+  "wedo-2": {"k": 0, "ask": "How many frames are full?", "n": 2, "step": "The first frame is full. That is 1 ten.", "w": "b193fd69"},
+  "wedo-3": {"k": 0, "ask": "What is the same in 1 group?", "n": 2, "step": "The left group: all red. The right group: all blue.", "w": "ac198ffc"},
+  "youdo-1": {"k": 0, "ask": "What is the same in 1 group?", "n": 2, "step": "The left group: big bears. The right group: small bears.", "w": "39a5642c"}
+ },
+ "k-mixed-review-5": {
+  "wedo-1": {"k": 0, "ask": "Do the numbers get smaller?", "n": 2, "step": "Start at 9. Count back.", "w": "0df0048e"},
+  "wedo-2": {"k": 1, "ask": "Does one side have more?", "n": 2, "step": "5 is equal to 5. Write =.", "w": "5367fa40"},
+  "wedo-3": {"k": 0, "ask": "Where do we start?", "n": 2, "step": "Put a finger on the ball.", "w": "474fffd7"},
+  "youdo-0": {"k": 0, "ask": "Where do we start?", "n": 2, "step": "Put a finger on the dog.", "w": "d24259ed"},
+  "youdo-1": {"k": 1, "ask": "Which side has more?", "n": 2, "step": "8 is greater than 4. Write >.", "w": "35d38879"},
+  "youdo-2": {"k": 0, "ask": "Do the numbers get smaller?", "n": 2, "step": "Start at 7. Count back.", "w": "77e0a266"}
+ },
+ "k-mixed-review-6": {
+  "wedo-2": {"k": 0, "ask": "How many frames are full?", "n": 2, "step": "The first frame is full. That is 1 ten.", "w": "73946374"},
+  "wedo-3": {"k": 0, "ask": "Which side is down?", "n": 2, "step": "Look at the scale. The watermelon side is down.", "w": "089422f1"},
+  "youdo-1": {"k": 0, "ask": "Do we need a part or the whole?", "n": 2, "step": "The whole is 10. 1 part is 8.", "w": "44ad6669"},
+  "youdo-2": {"k": 0, "ask": "Which side is down?", "n": 2, "step": "Look at the scale. The book side is down.", "w": "74c837de"}
+ },
+ "k-mixed-review-7": {
+  "wedo-2": {"k": 0, "ask": "How many are in a full ten frame?", "n": 2, "step": "Ali has 10 and 3: 13. Sara has 10 and 6: 16.", "w": "3510e302"},
+  "wedo-3": {"k": 0, "ask": "Which ones are the same?", "n": 2, "step": "Look at the shapes: 3 of them are triangles.", "w": "04cbcce0"},
+  "youdo-1": {"k": 0, "ask": "Which ones are the same?", "n": 2, "step": "Look at the shapes: 3 of them are rectangles.", "w": "1f1f4a44"},
+  "youdo-3": {"k": 1, "ask": "Which side has more?", "n": 2, "step": "19 is greater than 14. Write >.", "w": "3f8be686"}
+ },
+ "k-mixed-review-8": {
+  "wedo-3": {"k": 0, "ask": "Where is the top of the water?", "n": 2, "step": "Look for the top of the water.", "w": "17921b29"},
+  "youdo-0": {"k": 0, "ask": "Where is the top of the water?", "n": 2, "step": "Look for the top of the water.", "w": "1f712956"}
+ },
+ "k-mixed-review-9": {
+  "wedo-1": {"k": 0, "ask": "How many are in a full row?", "n": 2, "step": "A full top row is 5. Count on from 5.", "w": "acf9492c"},
+  "wedo-2": {"k": 0, "ask": "How can we find out?", "n": 2, "step": "The groups have 5, 8 and 6.", "w": "e88b944a"},
+  "wedo-3": {"k": 0, "ask": "Which one is higher?", "n": 2, "step": "Find the cup. It is on the top shelf.", "w": "ff2361a6"},
+  "youdo-2": {"k": 0, "ask": "Which one is higher?", "n": 2, "step": "Find the ball. It is on the bottom shelf.", "w": "11716b0a"},
+  "youdo-3": {"k": 0, "ask": "How many are in a full row?", "n": 2, "step": "A full top row is 5. Count on from 5.", "w": "3ba8fc1b"}
+ },
  "k-months-of-the-year": {
   "warm-3": {"k": 3, "ask": "Does a circle have corners?", "n": 5, "step": "Find the round shape with no corners.", "w": "b1793b00"},
   "pre-0": {"k": 1, "ask": "Which number do we say for Saturday?", "n": 3, "step": "Count them: Sunday 1 ... Saturday 7.", "w": "7cfc04ff"},

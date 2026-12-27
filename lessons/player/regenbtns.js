@@ -97,7 +97,8 @@
     const lis = yl ? [...yl.querySelectorAll('.ylist > li')] : [];
     const single = sl('You Do', s => s.querySelector(':scope > .badge.pb') && !s.dataset.ms && !/^Extra Practice/.test(bar(s)));
     const yd = Object.keys(GP).filter(k => k.startsWith('youdo-') && /^You Do \d+/.test(GP[k].label));
-    yd.forEach(k => { const i = num(k, 'You Do'), key = 'youdo-' + k.split('-')[1];
+    const y0 = yd.length ? Math.min(...yd.map(k => num(k, 'You Do'))) : 0;   // a mixed review day numbers its You Do 5 to 8
+    yd.forEach(k => { const i = num(k, 'You Do') - y0, key = 'youdo-' + k.split('-')[1];
       if (lis.length === yd.length) at[key] = { el: lis[i], kind: 'row' }; else if (single.length === yd.length) at[key] = { el: single[i], kind: 'slide' }; });
     const ex = Object.keys(GP).filter(k => k.startsWith('exit-') && /^Exit \d+/.test(GP[k].label));
     const es = sl('Exit')[0], eb = es ? [...es.querySelectorAll('.egrid > .ecell')] : [];

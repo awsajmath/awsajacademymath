@@ -1,0 +1,13 @@
+{
+ "slug": "g4-mixed-review-1",
+ "scripts": {
+  "617d62bf74": "Line up the ones. Start there. / Top digit too small? Exchange. | The answer is [25,417].",
+  "0434317753": "3 × 4 = [12]. / 2 × 4 = [8]. | 2/3 is equal to [8/12].",
+  "7cadb17080": "Go all the way around. / 12 + 5 = [17]. Double it. | The perimeter is [34] m.",
+  "be33ba2911": "Start with the ones. / Multiply every place. | The answer is [6,942].",
+  "7491499788": "Go all the way around. / 14 + 6 = [20]. Double it. | The perimeter is [40] m.",
+  "774ed7575b": "Start with the ones. / Multiply every place. | There are [4,952] seats.",
+  "c515ca0220": "Line up the ones. Start there. / Top digit too small? Exchange. | [17,316] seats are empty.",
+  "ddbd2ebd8b": "5 × 2 = [10]. / 3 × 2 = [6]. | 3/5 is equal to [6/10]."
+ }
+}

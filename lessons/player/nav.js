@@ -282,7 +282,7 @@
     if (ddOpen.stu) {
       // Extra Practice is part of the student pages (Tim, 15 Dec): on by default, a Parts switch like the sections
       const xpIn = canPart('extra');
-      h += row('lesson', 'file-text', 'Student sheet <em class="pm-today">For today</em>', xpIn ? 'Warm-up, lesson, exit ticket and Extra Practice' : 'Warm-up, lesson and exit ticket', 'Parts',
+      h += row('lesson', 'file-text', 'Student sheet <em class="pm-today">For today</em>', (window.LESSON || {}).review ? 'The 8 problems' : xpIn ? 'Warm-up, lesson, exit ticket and Extra Practice' : 'Warm-up, lesson and exit ticket', 'Parts',
         () => `<div class="pm-chips">${ST_SEC.filter(([k]) => stHas(k)).map(([k, , t]) => sw(k, t)).join('')}${xpIn ? sw('extra', 'Extra Practice') : ''}</div>`);
       // the builder (regenbtns.js): a new sheet from this lesson's problem types, each at its own level
       const RG = window.AwsajRegen;

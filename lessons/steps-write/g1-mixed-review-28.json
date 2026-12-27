@@ -1,0 +1,593 @@
+{
+ "wedo-0": {
+  "goal": "We find: 10 more than 26.",
+  "steps": [
+   "26 has 2 tens and 6 ones.",
+   "10 more: put in 1 ten. Now there are 3 tens.",
+   "10 more than 26 is 36."
+  ],
+  "why": "Only the tens change. The ones stay the same.",
+  "say": [
+   "10 more is 1 ten more.",
+   "The ones stay the same.",
+   "10 more than 26 is 36."
+  ],
+  "answer": "10 more than 26 is 36.",
+  "keep": [
+   {
+    "k": "gk",
+    "p": [
+     [
+      "b10",
+      0,
+      2,
+      6,
+      {}
+     ]
+    ]
+   },
+   {
+    "k": "gk",
+    "p": [
+     [
+      "b10",
+      0,
+      2,
+      6,
+      {
+       "a": [
+        0,
+        1,
+        0
+       ]
+      }
+     ]
+    ]
+   },
+   [
+    {
+     "k": "gk",
+     "p": [
+      [
+       "b10",
+       0,
+       3,
+       6,
+       {}
+      ]
+     ]
+    },
+    {
+     "k": "gk",
+     "p": [
+      [
+       "eq",
+       "26 + 10 = [36]",
+       34
+      ]
+     ]
+    }
+   ]
+  ]
+ },
+ "wedo-1": {
+  "goal": "We find: 6 + 3.",
+  "steps": [
+   "Start at 6.",
+   "Count on 3: 7, 8, 9.",
+   "6 + 3 = 9."
+  ],
+  "why": "Adding goes up the number line.",
+  "say": [
+   "Start at 6.",
+   "Count on 3.",
+   "We land on 9."
+  ],
+  "answer": "We land on 9.",
+  "keep": [
+   {
+    "k": "gk",
+    "p": [
+     [
+      "nl",
+      0,
+      10,
+      1,
+      {
+       "m": {
+        "6": "r"
+       }
+      }
+     ]
+    ]
+   },
+   {
+    "k": "gk",
+    "p": [
+     [
+      "nl",
+      0,
+      10,
+      1,
+      {
+       "j": [
+        [
+         6,
+         7,
+         ""
+        ],
+        [
+         7,
+         8,
+         ""
+        ],
+        [
+         8,
+         9,
+         ""
+        ]
+       ],
+       "m": {
+        "6": "r"
+       }
+      }
+     ]
+    ]
+   },
+   [
+    {
+     "k": "gk",
+     "p": [
+      [
+       "nl",
+       0,
+       10,
+       1,
+       {
+        "j": [
+         [
+          6,
+          7,
+          ""
+         ],
+         [
+          7,
+          8,
+          ""
+         ],
+         [
+          8,
+          9,
+          ""
+         ]
+        ],
+        "m": {
+         "9": "b"
+        }
+       }
+      ]
+     ]
+    },
+    {
+     "k": "gk",
+     "p": [
+      [
+       "eq",
+       "6 + 3 = [9]",
+       34
+      ]
+     ]
+    }
+   ]
+  ]
+ },
+ "wedo-2": {
+  "goal": "We find: the part that is shaded.",
+  "steps": [
+   "Count the equal parts: 4.",
+   "1 part is shaded.",
+   "1 of 4 equal parts is 1/4."
+  ],
+  "why": "The bottom number is all the equal parts. The top number is the shaded parts.",
+  "say": [
+   "There are 4 equal parts.",
+   "1 part is shaded.",
+   "It is 1/4."
+  ],
+  "answer": "It is 1/4.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   {
+    "k": "gk",
+    "p": [
+     [
+      "fr",
+      [
+       [
+        1,
+        4,
+        ""
+       ]
+      ]
+     ]
+    ]
+   },
+   {
+    "k": "gk",
+    "p": [
+     [
+      "fr",
+      [
+       [
+        1,
+        4,
+        "1/4"
+       ]
+      ]
+     ]
+    ]
+   }
+  ]
+ },
+ "wedo-3": {
+  "asks": {"n": 2, "0": "Where does the crayon end?"},
+  "goal": "We find: how long the crayon is.",
+  "steps": [
+   "The crayon starts at the first cube.",
+   "Count the cubes under the crayon. Stop at its end.",
+   "The crayon is 10 cubes long."
+  ],
+  "why": "The cubes touch. There are no gaps.",
+  "say": [
+   "Start at the first one.",
+   "Stop at the end.",
+   "It is 10 cubes long."
+  ],
+  "answer": "It is 10 cubes long.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   {
+    "k": "gk",
+    "p": [
+     [
+      "cu",
+      [
+       [
+        10,
+        "b"
+       ]
+      ],
+      {
+       "per": 10,
+       "lab": "10 cubes"
+      }
+     ]
+    ]
+   },
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "gk",
+     "p": [
+      [
+       "eq",
+       "[10] cubes",
+       34
+      ]
+     ]
+    }
+   ]
+  ]
+ },
+ "youdo-0": {
+  "asks": {"n": 3, "1": "How many equal parts are fourths?"},
+  "goal": "We find: the shape cut into fourths.",
+  "steps": [
+   "Look at the parts of each shape.",
+   "A: 3 equal parts. B: 4 equal parts. C: 4 parts, not equal.",
+   "Fourths are 4 equal parts. Circle B."
+  ],
+  "why": "Fourths are 4 equal parts.",
+  "say": [
+   "Count the parts.",
+   "Fourths are 4 equal parts.",
+   "Circle B."
+  ],
+  "answer": "Circle B.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   {
+    "k": "gk",
+    "p": [
+     [
+      "tbl",
+      [
+       [
+        "Shape",
+        "The parts"
+       ],
+       [
+        "A",
+        "3 equal parts"
+       ],
+       [
+        "B",
+        "4 equal parts"
+       ],
+       [
+        "C",
+        "4 parts, not equal"
+       ]
+      ],
+      {
+       "hl": [
+        [
+         2,
+         1
+        ]
+       ]
+      }
+     ]
+    ]
+   },
+   {
+    "k": "own",
+    "marks": [
+     [
+      "ring",
+      277.1,
+      141.8,
+      41.9,
+      38.4,
+      "r"
+     ]
+    ]
+   }
+  ]
+ },
+ "youdo-1": {
+  "goal": "We find: 10 less than 58.",
+  "steps": [
+   "58 has 5 tens and 8 ones.",
+   "10 less: take away 1 ten. Now there are 4 tens.",
+   "10 less than 58 is 48."
+  ],
+  "why": "Only the tens change. The ones stay the same.",
+  "say": [
+   "10 less is 1 ten less.",
+   "The ones stay the same.",
+   "10 less than 58 is 48."
+  ],
+  "answer": "10 less than 58 is 48.",
+  "keep": [
+   {
+    "k": "gk",
+    "p": [
+     [
+      "b10",
+      0,
+      5,
+      8,
+      {}
+     ]
+    ]
+   },
+   {
+    "k": "gk",
+    "p": [
+     [
+      "b10",
+      0,
+      5,
+      8,
+      {
+       "x": [
+        0,
+        1,
+        0
+       ]
+      }
+     ]
+    ]
+   },
+   [
+    {
+     "k": "gk",
+     "p": [
+      [
+       "b10",
+       0,
+       4,
+       8,
+       {}
+      ]
+     ]
+    },
+    {
+     "k": "gk",
+     "p": [
+      [
+       "eq",
+       "58 − 10 = [48]",
+       34
+      ]
+     ]
+    }
+   ]
+  ]
+ },
+ "youdo-2": {
+  "goal": "We find: how long the ribbon is.",
+  "steps": [
+   "The ribbon starts at the first cube.",
+   "Count the cubes under the ribbon. Stop at its end.",
+   "The ribbon is 8 cubes long."
+  ],
+  "why": "The cubes touch. There are no gaps.",
+  "say": [
+   "Start at the first one.",
+   "Stop at the end.",
+   "It is 8 cubes long."
+  ],
+  "answer": "It is 8 cubes long.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   {
+    "k": "gk",
+    "p": [
+     [
+      "cu",
+      [
+       [
+        8,
+        "b"
+       ]
+      ],
+      {
+       "per": 10,
+       "lab": "8 cubes"
+      }
+     ]
+    ]
+   },
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "gk",
+     "p": [
+      [
+       "eq",
+       "[8] cubes",
+       34
+      ]
+     ]
+    }
+   ]
+  ]
+ },
+ "youdo-3": {
+  "goal": "We find: 4 + 3.",
+  "steps": [
+   "Start at 4.",
+   "Count on 3: 5, 6, 7.",
+   "4 + 3 = 7."
+  ],
+  "why": "Adding goes up the number line.",
+  "say": [
+   "Start at 4.",
+   "Count on 3.",
+   "We land on 7."
+  ],
+  "answer": "We land on 7.",
+  "keep": [
+   {
+    "k": "gk",
+    "p": [
+     [
+      "nl",
+      0,
+      10,
+      1,
+      {
+       "m": {
+        "4": "r"
+       }
+      }
+     ]
+    ]
+   },
+   {
+    "k": "gk",
+    "p": [
+     [
+      "nl",
+      0,
+      10,
+      1,
+      {
+       "j": [
+        [
+         4,
+         5,
+         ""
+        ],
+        [
+         5,
+         6,
+         ""
+        ],
+        [
+         6,
+         7,
+         ""
+        ]
+       ],
+       "m": {
+        "4": "r"
+       }
+      }
+     ]
+    ]
+   },
+   [
+    {
+     "k": "gk",
+     "p": [
+      [
+       "nl",
+       0,
+       10,
+       1,
+       {
+        "j": [
+         [
+          4,
+          5,
+          ""
+         ],
+         [
+          5,
+          6,
+          ""
+         ],
+         [
+          6,
+          7,
+          ""
+         ]
+        ],
+        "m": {
+         "7": "b"
+        }
+       }
+      ]
+     ]
+    },
+    {
+     "k": "gk",
+     "p": [
+      [
+       "eq",
+       "4 + 3 = [7]",
+       34
+      ]
+     ]
+    }
+   ]
+  ]
+ }
+}

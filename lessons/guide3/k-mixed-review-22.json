@@ -1,0 +1,95 @@
+{
+ "slug": "k-mixed-review-22",
+ "slides": [
+  {
+   "n": 1,
+   "say": "Today we solve 8 new problems from 4 old lessons.",
+   "ask": "What do we do first?",
+   "look_for": {
+    "right": "We read it and say what we need to find.",
+    "mistake": "Adds the numbers before reading."
+   }
+  },
+  {
+   "n": 2,
+   "say": "We need to find double 4.",
+   "ask": "How many go in the empty box?",
+   "look_for": {
+    "right": "4 + 4 = 8",
+    "mistake": "Draws only 1 more: 5."
+   }
+  },
+  {
+   "n": 3,
+   "say": "We need to find the missing numbers.",
+   "ask": "Do we count on or back?",
+   "look_for": {
+    "right": "82, 85, 88",
+    "mistake": "Skips a number: writes 83 first."
+   }
+  },
+  {
+   "n": 4,
+   "say": "We need to find how many oranges are left.",
+   "ask": "Do we put together or take away?",
+   "look_for": {
+    "right": "8 − 6 = 2",
+    "mistake": "Counts all: writes 8."
+   }
+  },
+  {
+   "n": 5,
+   "say": "We need to find the shape we can make.",
+   "ask": "How many sticks are there?",
+   "look_for": {
+    "right": "triangle",
+    "mistake": "Picks square: does not count the sticks."
+   }
+  },
+  {
+   "n": 6,
+   "say": "We need to find the missing numbers.",
+   "ask": "Do we count on or back?",
+   "look_for": {
+    "right": "30, 60, 90",
+    "mistake": "Skips a number: writes 40 first."
+   }
+  },
+  {
+   "n": 7,
+   "say": "We need to find the shape we can make.",
+   "ask": "How many sticks are there?",
+   "look_for": {
+    "right": "hexagon",
+    "mistake": "Picks square: does not count the sticks."
+   }
+  },
+  {
+   "n": 8,
+   "say": "We need to find double 2.",
+   "ask": "How many go in the empty box?",
+   "look_for": {
+    "right": "2 + 2 = 4",
+    "mistake": "Draws only 1 more: 3."
+   }
+  },
+  {
+   "n": 9,
+   "say": "We need to find how many birds are left.",
+   "ask": "Do we put together or take away?",
+   "look_for": {
+    "right": "9 − 6 = 3",
+    "mistake": "Counts all: writes 9."
+   }
+  },
+  {
+   "n": 10,
+   "say": "Check your work and fix 1 problem in color.",
+   "ask": "Which problem was hard for you?",
+   "look_for": {
+    "right": "5: 30, 60, 90 · 6: hexagon · 7: 2 + 2 = 4 · 8: 9 − 6 = 3",
+    "mistake": "Misses 2 problems from the same old lesson: teach that lesson again."
+   }
+  }
+ ]
+}

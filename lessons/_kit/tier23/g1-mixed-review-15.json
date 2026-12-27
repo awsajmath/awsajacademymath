@@ -1,0 +1,13 @@
+{
+ "slug": "g1-mixed-review-15",
+ "lines": {
+  "da6b9a2969": "Give the first step: 53 = 40 + 10 + 3.",
+  "a5e02830fb": "Fewer: do 9 − 1 first. Then 9 − 4.",
+  "c0bf959774": "Give the first step: the front triangle has 3 edges.",
+  "4a30e6502c": "Smaller: do 7 + ? = 10 first. Then 70 + ? = 100.",
+  "70cb58babc": "Give the first step: the bottom is a square. It has 4 edges.",
+  "19fedb563f": "Smaller: do 1 + ? = 10 first. Then 10 + ? = 100.",
+  "4e5bc32616": "Give the first step: 71 = 50 + 20 + 1.",
+  "5b3f95f4a6": "Fewer: do 7 − 1 first. Then 7 − 3."
+ }
+}

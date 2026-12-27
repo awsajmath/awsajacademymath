@@ -58,7 +58,7 @@ def counting(ns, lays=('r', 'd')):
     return make
 
 
-def frame(n, x='red', size='ten'): return P('How many? □', n, 'pkFrame', [n, 0, x, x, size], 'There are / □.', 'A full row is five. Count on.')
+def frame(n, x='red', size='ten'): return P('How many? □', n, 'pkFrame', [n, 0, x, x, size], 'There is / □.' if n == 1 else 'There are / □.', 'A full row is five. Count on.')
 
 
 def frame_card(n, size='ten', free=True):
@@ -157,7 +157,7 @@ def taken_card(a, w):
 
 
 # ---------------------------------------------------------------- parts and wholes
-def part(w, a, k, q='How many in this ring? □'): return P(q, w - a, 'pkPart', [w, a, k], 'The other part is / □.', 'The card shows the whole. Count on from the part.')
+def part(w, a, k, q='How many in the other ring? □'): return P(q, w - a, 'pkPart', [w, a, k], 'The other part is / □.', 'The card shows the whole. Count on from the part.')
 
 
 def part_card(w, a, k='chick', free=False, q=None):
@@ -165,7 +165,7 @@ def part_card(w, a, k='chick', free=False, q=None):
     return ex(part(w, a, k, *([q] if q else [])), 'See the whole. / Find the other part.', (f'The whole is {w}.', 'pkMany', [k, w, 'r']), (f'{a} is a part.', 'pkPart', [w, a, k]), (f'{b} is the other part.', 'pkPart', [w, a, k, b], f'{a} and ' + '{%d}' % b + f' make {w}'), free=free)
 
 
-def parts_of(pairs, kinds, q='How many in this ring? □'):
+def parts_of(pairs, kinds, q='How many in the other ring? □'):
     def make():
         L = sorted(sample(pairs, 4))
         ks = sample(kinds, 4) if len(kinds) >= 4 else [one(*kinds) for _ in range(4)]
@@ -381,7 +381,7 @@ def back(L): return P('Count back. What is next? □', L[-1] - 1, 'pkNums', [L +
 def which(word, x, a, y, b):
     m, l = (x, y) if a > b else (y, x)
     if word == 'same':
-        return P('Are they the same?', 'yes' if a == b else 'no', 'pkTwo', [x, a, y, b], 'The same number? / □.', 'Match them one to one. No one left over: the same.')
+        return P('Is the number the same?', 'yes' if a == b else 'no', 'pkTwo', [x, a, y, b], 'The same number? / □.', 'Match them one to one. No one left over: the same.')
     return P(f'Which has {word}?', many(m if word == 'more' else l), 'pkTwo', [x, a, y, b], f'There are {word} / □.', 'Match them one to one. The longer row has more.')
 
 
@@ -496,7 +496,7 @@ def mass_card():
     return ex(P('Which is heavier?', 'car', *v), 'The heavy side goes down. / The light side goes up.', ('Look at the two sides.', *v), ('The car side is down.', *v), ('Down is heavier.', *v, '{car}'), free=True)
 
 
-def balance(k, n, c): return P('How many cubes? □', n, 'pkBalance', [k, [n, c], '='], 'It is the same as / □ cubes.', 'The two sides are level. Count the cubes.')
+def balance(k, n, c): return P('How many cubes? □', n, 'pkBalance', [k, [n, c], '='], 'It is the same as / □ cube.' if n == 1 else 'It is the same as / □ cubes.', 'The two sides are level. Count the cubes.')
 
 
 def balances():
@@ -598,7 +598,9 @@ def rules():
     k, (x, y) = one('ball', 'car', 'mug', 'balloon', 'flower'), sample(['red', 'yellow', 'green', 'blue'], 2)
     L = [odd_one(sample(FRUIT, 3), one(*THING)), odd_one(sample(ANIMAL, 3), one(*THING)), odd_one([f'{k}:{x}'] * 3, f'{k}:{y}', a=y, how='Three are the same color. One is different.'),
          odd_one(sample(THING, 3), one(*(FRUIT + ANIMAL))) if R.random() < .5 else odd_one(sample(ANIMAL, 3), one(*FRUIT))]
-    return L if len({p[1] for p in L}) == 4 else rules()
+    # three red things and one that is not: a second right answer, by color
+    red = lambda p: sum(x in ('apple', 'strawberry', 'car', 'sock') for x in p[2]['g']['v'][0]) == 3
+    return L if len({p[1] for p in L}) == 4 and not any(red(p) for p in L) else rules()
 
 
 def types():
@@ -607,7 +609,7 @@ def types():
     k = one('ball', 'star', 'flower', 'button', 'balloon')
     L = [odd_one(['leaf', 'maple', 'leaf:yellow'], one('stick', 'stone', 'acorn', 'feather', 'shell'), 'Which is not a leaf?', how='Three are leaves.'),
          odd_one(sample(ANIMAL, 3), one(*THING), 'Which is not an animal?', how='Three are animals.'),
-         odd_one([f'{x}:{c}' for x in sample(['ball', 'star', 'flower', 'button', 'balloon', 'mug'], 3)], f'{k}:{o}', f'Which is not {c}?', a=k, how='Look at the colors.'),
+         odd_one([f'{x}:{c}' for x in sample([z for z in ['ball', 'star', 'flower', 'button', 'balloon', 'mug'] if z != k], 3)], f'{k}:{o}', f'Which is not {c}?', a=k, how='Look at the colors.'),
          odd_one(sample(FRUIT, 3), one(*THING), 'Which is not a fruit?', how='Three are fruits.')]
     return L if len({p[1] for p in L}) == 4 else types()
 
@@ -639,7 +641,7 @@ def lunch():
     def box(L, q, ans, say): return P(q, ans, 'pkBox', [sample(L, 3), one('green', 'blue', 'orange', 'pink')], say, how)
     y = box(['sandwich', a, 'juice'], 'Is it a lunch set?', 'yes', 'Is it a lunch set? / □.')
     z = box(['sandwich', n[0], 'juice'], 'Is it a lunch set?', 'no', 'Is it a lunch set? / □.')
-    return sample([y, z], 2) + [box(['sandwich', b, n[1]], 'Which does not belong?', n[1], 'The □ / does not belong.'), box([c, n[2], 'juice'], 'Which does not belong?', n[2], 'The □ / does not belong.')]
+    return sample([y, z], 2) + [box(['sandwich', b, n[1]], 'Which is not for lunch?', n[1], 'The □ / is not for lunch.'), box([c, n[2], 'juice'], 'Which is not for lunch?', n[2], 'The □ / is not for lunch.')]
 
 
 THINGS = ['apple', 'banana', 'strawberry', 'pear', 'duck', 'fish', 'sheep', 'cat', 'dog', 'frog', 'bird', 'car', 'star', 'flower', 'button', 'shell', 'teddy', 'leaf', 'sock', 'hat', 'key', 'book', 'camel']
@@ -724,7 +726,7 @@ def purpose():
     def same(x, y, r): return P('Are they the same shape?', 'yes' if x == y else 'no', 'pkShapes', [[[x, c[0], 140, 0], [y, c[1] if x != y else c[0], 140, r]]], 'The same shape? / □.', 'Turning does not change the shape.')
     y = one(('triangle', 180), ('triangle', 90), ('rectangle', 90), ('rectangle', 45), ('triangle', 30))
     n = one(('triangle', 'square'), ('circle', 'square'), ('triangle', 'rectangle'), ('circle', 'triangle'))
-    need = [P('Which shape for wheels?', 'circle', 'pkScene', ['no wheels'], 'A wheel is a / □.', 'Wheels are round. They roll.'), P('Which shape for the roof?', 'triangle', 'pkScene', ['no roof'], 'The roof is a / □.', 'A roof has a point at the top.')]
+    need = [P('Which shape for wheels?', 'circle', 'pkScene', ['no wheels'], 'A wheel is a / □.', 'Wheels are round. They roll.'), P('Which shape makes a pointed roof?', 'triangle', 'pkScene', ['no roof'], 'The roof is a / □.', 'A roof has a point at the top.')]
     return sample([same(y[0], y[0], y[1]), same(*sample(n, 2), 0)], 2) + sample(need, 2)
 
 

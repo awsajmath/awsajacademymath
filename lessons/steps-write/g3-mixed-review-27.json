@@ -1,0 +1,368 @@
+{
+ "wedo-0": {
+  "goal": "We find: the 2 division facts for 6 × 8 = 48.",
+  "steps": [
+   "The total is 48. It goes first when we divide.",
+   "48 shared into 6 equal groups: 48 ÷ 6 = 8.",
+   "48 shared into 8 equal groups: 48 ÷ 8 = 6."
+  ],
+  "why": "Multiplication and division use the same 3 numbers.",
+  "say": [
+   "The total goes first.",
+   "48 ÷ 6 = 8.",
+   "48 ÷ 8 = 6."
+  ],
+  "answer": "48 ÷ 8 = 6.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   [
+    {
+     "k": "arr",
+     "r": 6,
+     "c": 8,
+     "rcuts": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "48 ÷ 6 = [8]"
+     ]
+    }
+   ],
+   [
+    {
+     "k": "arr",
+     "r": 6,
+     "c": 8,
+     "cuts": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "48 ÷ 8 = [6]"
+     ]
+    }
+   ]
+  ]
+ },
+ "wedo-1": {
+  "goal": "We find: the area of the whole rectangle.",
+  "steps": [
+   "First part: 5 × 4 = 20.",
+   "Next part: 5 × 3 = 15.",
+   "Add the parts: 20 + 15 = 35 square units."
+  ],
+  "why": "We can cut a rectangle into 2 parts. The area stays the same.",
+  "say": [
+   "Find each part.",
+   "Add the 2 parts.",
+   "The area is 35 square units."
+  ],
+  "answer": "The area is 35 square units.",
+  "keep": [
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "5 × 4 = 20"
+     ]
+    }
+   ],
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "5 × 3 = 15"
+     ]
+    }
+   ],
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "20 + 15 = [35]"
+     ]
+    }
+   ]
+  ]
+ },
+ "wedo-2": {
+  "goal": "We find: 16:10 on the 12-hour clock.",
+  "steps": [
+   "16 is more than 12, so the time is p.m.",
+   "Subtract 12 from the hour: 16 − 12 = 4.",
+   "The minutes stay the same. 16:10 is 4:10 p.m."
+  ],
+  "why": "On the 24-hour clock, hours after 12 are after noon.",
+  "say": [
+   "More than 12 is p.m.",
+   "Subtract 12 from the hour.",
+   "The time is 4:10 p.m."
+  ],
+  "answer": "The time is 4:10 p.m.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   {
+    "k": "line",
+    "lo": 0,
+    "hi": 24,
+    "step": 1,
+    "lab": [
+     0,
+     4,
+     12,
+     16,
+     24
+    ],
+    "jumps": [
+     [
+      16,
+      4,
+      "−12"
+     ]
+    ]
+   },
+   {
+    "k": "clock",
+    "times": [
+     "4:10"
+    ],
+    "names": [
+     "16:10 = 4:10 p.m."
+    ]
+   }
+  ]
+ },
+ "wedo-3": {
+  "goal": "We find: how many students there are.",
+  "steps": [
+   "There are 20 in all. Each group has 1.",
+   "Make groups of 1, so divide: 20 ÷ 1.",
+   "20 ÷ 1 = 20. There are 20 students."
+  ],
+  "why": "When we divide by 1, the number stays the same.",
+  "say": [
+   "20 in all.",
+   "Groups of 1.",
+   "There are 20 students."
+  ],
+  "answer": "There are 20 students.",
+  "keep": [
+   {
+    "k": "arr",
+    "r": 4,
+    "c": 5
+   },
+   [
+    {
+     "k": "arr",
+     "r": 4,
+     "c": 5
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "20 ÷ 1 = ?"
+     ]
+    }
+   ],
+   [
+    {
+     "k": "arr",
+     "r": 4,
+     "c": 5
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "20 ÷ 1 = [20]"
+     ]
+    }
+   ]
+  ]
+ },
+ "youdo-0": {
+  "goal": "We find: 17 ÷ 17 and 17 ÷ 1.",
+  "steps": [
+   "1 group of 17 makes 17, so 17 ÷ 17 = 1.",
+   "17 groups of 1 make 17, so 17 ÷ 1 = 17.",
+   "The answers are 1 and 17."
+  ],
+  "why": "A number divided by itself is 1. A number divided by 1 stays the same.",
+  "say": [
+   "Divide by itself: 1.",
+   "Divide by 1: it stays.",
+   "The answers are 1 and 17."
+  ],
+  "answer": "The answers are 1 and 17.",
+  "keep": [
+   {
+    "k": "eq",
+    "rows": [
+     "17 ÷ 17 = [1]"
+    ]
+   },
+   {
+    "k": "eq",
+    "rows": [
+     "17 ÷ 17 = 1",
+     "17 ÷ 1 = [17]"
+    ]
+   },
+   {
+    "k": "eq",
+    "rows": [
+     "17 ÷ 17 = [1]",
+     "17 ÷ 1 = [17]"
+    ]
+   }
+  ]
+ },
+ "youdo-1": {
+  "goal": "We find: how many legs there are in all.",
+  "steps": [
+   "There are 7 equal groups of 6.",
+   "Equal groups, so multiply: 7 × 6.",
+   "7 × 6 = 42. There are 42 legs."
+  ],
+  "why": "Every group has the same number, so we can multiply.",
+  "say": [
+   "7 groups of 6.",
+   "Equal groups, so multiply.",
+   "There are 42 legs."
+  ],
+  "answer": "There are 42 legs."
+ },
+ "youdo-2": {
+  "goal": "We find: the area of the whole rectangle.",
+  "steps": [
+   "First part: 7 × 5 = 35.",
+   "Next part: 7 × 4 = 28.",
+   "Add the parts: 35 + 28 = 63 square units."
+  ],
+  "why": "We can cut a rectangle into 2 parts. The area stays the same.",
+  "say": [
+   "Find each part.",
+   "Add the 2 parts.",
+   "The area is 63 square units."
+  ],
+  "answer": "The area is 63 square units.",
+  "keep": [
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "7 × 5 = 35"
+     ]
+    }
+   ],
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "7 × 4 = 28"
+     ]
+    }
+   ],
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "35 + 28 = [63]"
+     ]
+    }
+   ]
+  ]
+ },
+ "youdo-3": {
+  "goal": "We find: 22:35 on the 12-hour clock.",
+  "steps": [
+   "22 is more than 12, so the time is p.m.",
+   "Subtract 12 from the hour: 22 − 12 = 10.",
+   "The minutes stay the same. 22:35 is 10:35 p.m."
+  ],
+  "why": "On the 24-hour clock, hours after 12 are after noon.",
+  "say": [
+   "More than 12 is p.m.",
+   "Subtract 12 from the hour.",
+   "The time is 10:35 p.m."
+  ],
+  "answer": "The time is 10:35 p.m.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   {
+    "k": "line",
+    "lo": 0,
+    "hi": 24,
+    "step": 1,
+    "lab": [
+     0,
+     10,
+     12,
+     22,
+     24
+    ],
+    "jumps": [
+     [
+      22,
+      10,
+      "−12"
+     ]
+    ]
+   },
+   {
+    "k": "clock",
+    "times": [
+     "10:35"
+    ],
+    "names": [
+     "22:35 = 10:35 p.m."
+    ]
+   }
+  ]
+ }
+}

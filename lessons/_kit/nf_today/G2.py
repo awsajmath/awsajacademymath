@@ -237,7 +237,7 @@ def connect():
 
 
 def estimate():
-    def n3(): return rng(1, 8) * 100 + one(-14, -11, -9, -6, -4, 3, 6, 8, 12, 17) + 100
+    def n3(): return rng(1, 8) * 100 + one(-4, -3, -2, -1, 1, 2, 3, 4) + 100   # nearest 10 and nearest 100 give the same number
     def n2(): return rng(2, 6) * 10 + one(-2, -1, 1, 2)
     def r(x): return round(x / 100) * 100 if x > 99 else round(x / 10) * 10
     a, b, c, d, e, f = n3(), n2(), n3(), n2(), n3(), n3()
@@ -903,7 +903,7 @@ BIG = [('a teacher', 5, 'feet'), ('a classroom door', 7, 'feet'), ('a bus', 40, 
 
 def best_ft():
     x, n, u = one(*BIG)
-    return pic(f'How long is {x}?', f'{n} {u}', 'g2Chips', [f'{n} inches', f'{n} feet'], 'It is about / □.', 'Inches: small things. Feet: big things.')
+    return pic(f'How {"tall" if x in ("a teacher", "a classroom door", "a door") else "long"} is {x}?', f'{n} {u}', 'g2Chips', [f'{n} inches', f'{n} feet'], 'It is about / □.', 'Inches: small things. Feet: big things.')
 
 
 def inches():
@@ -1403,7 +1403,7 @@ def turns():
     P = [(f, q, c) for f in D for q in (1, 2) for c in (1, 0) if q == 1 or c]
     L = []
     for f, q, c in smp(P, 4):
-        L.append(pic('Where does it face now?', D[(D.index(f) + (q if c else 4 - q)) % 4], 'g2Comp', [f, 0, ['Quarter turn' if q == 1 else 'Half turn', 'clockwise' if c else 'counterclockwise']], 'Now it faces / □.', 'Clockwise: the way a clock goes.' if c else 'Counterclockwise: the other way.'))
+        L.append(pic('Where does it face after?', D[(D.index(f) + (q if c else 4 - q)) % 4], 'g2Comp', [f, 0, ['Quarter turn' if q == 1 else 'Half turn', 'clockwise' if c else 'counterclockwise']], 'It faces / □.', 'Clockwise: the way a clock goes.' if c else 'Counterclockwise: the other way.'))
     k = [str(x[2]['g']['v'][2]) for x in L]
     return L if len(set(k)) == 3 else turns()
 
@@ -1415,7 +1415,7 @@ SETS = [(['apple', 'banana', 'pear', 'grapes'], 'chose'), (['red', 'blue', 'gree
 def bar_read(n, v, st, mx, i): return pic(f'How many chose {n[i]}? □', v[i], 'g2Bars', [n, v, st, mx], f'□ children / chose {n[i]}.', 'Go across from the top of the bar.')
 
 
-def bar_more(n, v, st, mx, i, j): return pic(f'How many more {n[i]} than {n[j]}? □', v[i] - v[j], 'g2Bars', [n, v, st, mx], '□ more children.', 'Read both bars. Subtract.')
+def bar_more(n, v, st, mx, i, j): return pic(f'How many more: {n[i]} than {n[j]}? □', v[i] - v[j], 'g2Bars', [n, v, st, mx], '□ more children.', 'Read both bars. Subtract.')
 
 
 def bar_q():
@@ -1461,7 +1461,7 @@ def picto1():
     v, w = smp(range(2, 9), 4), smp(range(1, 8), 3)
     i, j = one(*[(x, y) for x in range(4) for y in range(4) if v[x] > v[y]])
     k = max(range(3), key=lambda x: w[x])
-    return [pic(f'How many chose {a[i]}? □', v[i], 'g2Picto', [a, v, 1], '□ children.', 'Count the circles.'), pic(f'How many more {a[i]} than {a[j]}? □', v[i] - v[j], 'g2Picto', [a, v, 1], '□ more children.', 'Match the rows. Count the extra.'),
+    return [pic(f'How many chose {a[i]}? □', v[i], 'g2Picto', [a, v, 1], '□ children.', 'Count the circles.'), pic(f'How many more: {a[i]} than {a[j]}? □', v[i] - v[j], 'g2Picto', [a, v, 1], '□ more children.', 'Match the rows. Count the extra.'),
             pic(f'How many chose {b[0]}? □', w[0], 'g2Picto', [b[:3], w, 1], '□ children.', 'Count the circles.'), pic('Which one has the most?', b[k], 'g2Picto', [b[:3], w, 1], 'The most children / chose □.', 'Look for the longest row.')]
 
 
@@ -1501,7 +1501,7 @@ def line_plot():
         if max(c) > 4 or c.count(max(c)) > 1:
             return p(w)
         i = one(*[k for k in range(5) if c[k]])
-        return [pic(f'How many are {lo + i} inches long? □', c[i], 'g2Plot', [lo, c], '□ ' + w + '.', 'Count the Xs above the number.'), pic('Most are how many inches? □', lo + c.index(max(c)), 'g2Plot', [lo, c], 'Most are / □ inches long.', 'Look for the tallest stack.')]
+        return [pic(f'How many are {lo + i} inches long? □', c[i], 'g2Plot', [lo, c], '□ ' + w + '.', 'Count the Xs above the number.'), pic('Which length has the most Xs? □', lo + c.index(max(c)), 'g2Plot', [lo, c], 'The most common length / is □ inches.', 'Look for the tallest stack.')]
     a, b, c = smp(['pencils', 'crayons', 'straws', 'spoons', 'ribbons'], 3)
     x, y, z = p(a), p(b), p(c)
     return [x[0], x[1], y[0], z[1]]
@@ -1519,7 +1519,7 @@ def two_way():
         return two_way()
     m = 0 if s[0] > s[1] else 1
     return [pic(f'How many {["boys", "girls"][j]} chose {r[i]}? □', v[i][j], 'g2Tab', [T], f'□ {["boys", "girls"][j]} / chose {r[i]}.', 'Find the row. Find the column.'), pic(f'How many chose {r[k]}? □', s[k], 'g2Tab', [T], f'□ children / chose {r[k]}.', 'Add the numbers in the row.'),
-            pic('What is the missing number? □', w - a, 'g2Tab', [[['', 'Class A', 'Class B', 'Total'], ['Car', a, '?', w]], 60, 82], 'The missing number / is □.', 'The total take away the part.'), pic(f'How many more chose {r[m]}? □', abs(s[0] - s[1]), 'g2Tab', [T], '□ more children.', 'Find both totals. Subtract.')]
+            pic('What is the missing number? □', w - a, 'g2Tab', [[['', 'Class A', 'Class B', 'Total'], ['Car', a, '?', w]], 60, 82], 'The missing number / is □.', 'The total take away the part.'), pic(f'How many more: {r[m]} than {r[1 - m]}? □', abs(s[0] - s[1]), 'g2Tab', [T], '□ more children.', 'Find both totals. Subtract.')]
 
 
 def table_len():

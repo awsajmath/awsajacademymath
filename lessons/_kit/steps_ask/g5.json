@@ -544,6 +544,23 @@
   "youdo-6": {"k": 2, "ask": "Which parts are bigger: ninths or twelfths?", "n": 4, "step": "Ninths are bigger parts than twelfths. 1/9 > 1/12: true.", "w": "f2c25aad"},
   "youdo-8": {"k": 1, "ask": "How much of the perimeter is 1 length and 1 width?", "n": 4, "step": "1 length and 1 width are half of 3: 6 fourths.", "w": "8c50b5bf"}
  },
+ "g5-mixed-review-2": {
+  "wedo-1": {"k": 0, "ask": "Which 2 hundredths is it between?", "n": 3, "step": "4.736 is between 4.73 and 4.74.", "w": "777669d7"},
+  "wedo-3": {"k": 0, "ask": "Do we go across or up first?", "n": 3, "step": "Start at 0. Go across to A: 3.", "w": "f00baafa"},
+  "youdo-0": {"k": 0, "ask": "Which 2 tenths is it between?", "n": 3, "step": "3.28 is between 3.2 and 3.3.", "w": "b00b73f6"},
+  "youdo-1": {"k": 0, "ask": "Do we go across or up first?", "n": 3, "step": "Start at 0. Go 8 across.", "w": "ab9e8e1b"}
+ },
+ "g5-mixed-review-4": {
+  "wedo-1": {"k": 1, "ask": "Which place do we compare first?", "n": 3, "step": "Look at the hundredths: 0 is less than 5.", "w": "31a51faa"},
+  "youdo-0": {"k": 1, "ask": "Which place do we compare first?", "n": 3, "step": "Compare the tenths, then the hundredths, then the thousandths.", "w": "c57768f2"}
+ },
+ "g5-mixed-review-6": {
+  "wedo-2": {"k": 0, "ask": "Do we go across or up first?", "n": 3, "step": "D is above B, so go 9 across.", "w": "9cdfbd2c"},
+  "youdo-0": {"k": 0, "ask": "Where do we start?", "n": 3, "step": "The school is at (2, 5).", "w": "3346c4b2"}
+ },
+ "g5-mixed-review-8": {
+  "wedo-3": {"k": 0, "ask": "What do the 2 axes show?", "n": 3, "step": "Find 4 hours at the bottom.", "w": "1965177d"}
+ },
  "g5-multiplication-as-scaling": {
   "pre-2": {"k": 1, "ask": "How many more fourths than 1 whole is 5⁄4?", "n": 3, "step": "5/4 is 4 fourths and 1 more fourth.", "w": "c3812c7d"},
   "ido-0": {"k": 1, "ask": "Is the factor 2 greater or less than 1?", "n": 3, "step": "Compare the factor with 1: 2 is greater than 1.", "w": "e4a1c48e"},

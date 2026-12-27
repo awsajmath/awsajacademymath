@@ -1,0 +1,395 @@
+{
+ "wedo-0": {
+  "goal": "We find: 10 more than 395.",
+  "steps": [
+   "10 more means add 1 ten.",
+   "9 tens and 1 more ten is 10 tens. That is 1 hundred and 0 tens.",
+   "10 more than 395 is 405."
+  ],
+  "why": "Only 1 place changes, but 10 tens make a new hundred.",
+  "say": [
+   "10 more: add 1 ten.",
+   "10 tens make 1 hundred.",
+   "10 more is 405."
+  ],
+  "answer": "10 more is 405.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   {
+    "k": "pv",
+    "cols": "H T O",
+    "rows": [
+     "395"
+    ],
+    "hl": [
+     "T"
+    ]
+   },
+   {
+    "k": "pv",
+    "cols": "H T O",
+    "rows": [
+     [
+      "start",
+      "395"
+     ],
+     [
+      "10 more",
+      "405"
+     ]
+    ],
+    "hl": [
+     "T"
+    ]
+   }
+  ]
+ },
+ "wedo-1": {
+  "goal": "We find: 573 − 247.",
+  "steps": [
+   "3 ones are not enough to take 7. Exchange: 13 − 7 = 6.",
+   "6 tens − 4 tens = 2 tens.",
+   "5 hundreds − 2 hundreds = 3 hundreds. The answer is 326."
+  ],
+  "why": "When the top digit is too small, exchange 1 from the next column.",
+  "say": [
+   "Start with the ones.",
+   "Not enough? Exchange.",
+   "The answer is 326."
+  ],
+  "answer": "The answer is 326.",
+  "keep": [
+   {
+    "k": "col",
+    "op": "−",
+    "rows": [
+     "573",
+     "247"
+    ],
+    "heads": true,
+    "hi": [
+     0
+    ],
+    "ans": "__6",
+    "ex": {
+     "0": "13",
+     "1": "6"
+    }
+   },
+   {
+    "k": "col",
+    "op": "−",
+    "rows": [
+     "573",
+     "247"
+    ],
+    "heads": true,
+    "hi": [
+     1
+    ],
+    "ans": "_26",
+    "ex": {
+     "0": "13",
+     "1": "6"
+    }
+   },
+   {
+    "k": "col",
+    "op": "−",
+    "rows": [
+     "573",
+     "247"
+    ],
+    "heads": true,
+    "hi": [
+     2
+    ],
+    "ans": "326",
+    "ex": {
+     "0": "13",
+     "1": "6"
+    }
+   }
+  ]
+ },
+ "wedo-2": {
+  "goal": "We find: how many counters there are in all.",
+  "steps": [
+   "Count the rows: 3.",
+   "Count 1 row: 5. Every row has 5.",
+   "5 + 5 + 5 = 15. There are 15 in all."
+  ],
+  "why": "The rows are equal, so we can add the same number.",
+  "say": [
+   "3 rows of 5.",
+   "Count in 5s.",
+   "There are 15 in all."
+  ],
+  "answer": "There are 15 in all.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   {
+    "k": "own"
+   },
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "5 + 5 + 5 = [15]"
+     ]
+    }
+   ]
+  ]
+ },
+ "wedo-3": {
+  "asks": {"n": 3, "0": "Which coin do we count first?"},
+  "goal": "We find: how much money there is.",
+  "steps": [
+   "Start with the greatest coin: 25.",
+   "Count on: 35, 45, 50, 51.",
+   "There are 51 dirhams."
+  ],
+  "why": "The number on the coin is its value.",
+  "say": [
+   "Start with 25.",
+   "Count on with each coin.",
+   "There are 51 dirhams."
+  ],
+  "answer": "There are 51 dirhams.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   {
+    "k": "own"
+   },
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "25 + 10 + 10 + 5 + 1 = [51]"
+     ]
+    }
+   ]
+  ]
+ },
+ "youdo-0": {
+  "goal": "We find: how many apples there are in all.",
+  "steps": [
+   "Count the rows: 5.",
+   "Count 1 row: 4. Every row has 4.",
+   "4 + 4 + 4 + 4 + 4 = 20. There are 20 in all."
+  ],
+  "why": "The rows are equal, so we can add the same number.",
+  "say": [
+   "5 rows of 4.",
+   "Count in 4s.",
+   "There are 20 in all."
+  ],
+  "answer": "There are 20 in all.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   {
+    "k": "own"
+   },
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "4 + 4 + 4 + 4 + 4 = [20]"
+     ]
+    }
+   ]
+  ]
+ },
+ "youdo-1": {
+  "asks": {"n": 3, "0": "Which coin do we count first?"},
+  "goal": "We find: how much money there is.",
+  "steps": [
+   "Start with the greatest coin: 50.",
+   "Count on: 60, 70, 75.",
+   "There are 75 dirhams."
+  ],
+  "why": "The number on the coin is its value.",
+  "say": [
+   "Start with 50.",
+   "Count on with each coin.",
+   "There are 75 dirhams."
+  ],
+  "answer": "There are 75 dirhams.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   {
+    "k": "own"
+   },
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "50 + 10 + 10 + 5 = [75]"
+     ]
+    }
+   ]
+  ]
+ },
+ "youdo-2": {
+  "goal": "We find: 100 less than 713.",
+  "steps": [
+   "100 less means take away 1 hundred.",
+   "7 hundreds becomes 6 hundreds.",
+   "100 less than 713 is 613."
+  ],
+  "why": "Only the hundreds digit changes.",
+  "say": [
+   "100 less: take away 1 hundred.",
+   "The hundreds digit changes.",
+   "100 less is 613."
+  ],
+  "answer": "100 less is 613.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   {
+    "k": "pv",
+    "cols": "H T O",
+    "rows": [
+     "713"
+    ],
+    "hl": [
+     "H"
+    ]
+   },
+   {
+    "k": "pv",
+    "cols": "H T O",
+    "rows": [
+     [
+      "start",
+      "713"
+     ],
+     [
+      "100 less",
+      "613"
+     ]
+    ],
+    "hl": [
+     "H"
+    ]
+   }
+  ]
+ },
+ "youdo-3": {
+  "goal": "We find: how many dates are left.",
+  "steps": [
+   "Some go away, so subtract: 351 − 126.",
+   "1 one is not enough to take 6. Exchange: 11 − 6 = 5.",
+   "4 tens − 2 tens = 2 tens.",
+   "3 hundreds − 1 hundred = 2 hundreds. 225 dates are left."
+  ],
+  "why": "When the top digit is too small, exchange 1 from the next column.",
+  "say": [
+   "Some go away, so subtract.",
+   "Not enough? Exchange.",
+   "The answer is 225 dates."
+  ],
+  "answer": "The answer is 225 dates.",
+  "keep": [
+   {
+    "k": "bar",
+    "rows": [
+     {
+      "parts": [
+       [
+        126,
+        "126",
+        "o"
+       ],
+       [
+        225,
+        "?",
+        "b"
+       ]
+      ],
+      "top": "351"
+     }
+    ]
+   },
+   {
+    "k": "col",
+    "op": "−",
+    "rows": [
+     "351",
+     "126"
+    ],
+    "heads": true,
+    "hi": [
+     0
+    ],
+    "ans": "__5",
+    "ex": {
+     "0": "11",
+     "1": "4"
+    }
+   },
+   {
+    "k": "col",
+    "op": "−",
+    "rows": [
+     "351",
+     "126"
+    ],
+    "heads": true,
+    "hi": [
+     1
+    ],
+    "ans": "_25",
+    "ex": {
+     "0": "11",
+     "1": "4"
+    }
+   },
+   {
+    "k": "col",
+    "op": "−",
+    "rows": [
+     "351",
+     "126"
+    ],
+    "heads": true,
+    "hi": [
+     2
+    ],
+    "ans": "225",
+    "ex": {
+     "0": "11",
+     "1": "4"
+    }
+   }
+  ]
+ }
+}
