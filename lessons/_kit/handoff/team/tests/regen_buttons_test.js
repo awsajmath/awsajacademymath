@@ -134,7 +134,7 @@ const MEASURE = sel => {
     {
       // a problem with 3 or more levels below and above (an I Do or We Do problem first)
       const lqs = await p.evaluate(qs => Promise.all(qs.map(q => window.AwsajRegen.ladder(q).then(L => ({ q, ok: L && L.at >= 3 && L.levels.length - 1 - L.at >= 3 })))), info.want.map(w => w.q));
-      const lq = info.want.find(w => /^(ido|wedo)-/.test(w.q) && lqs.find(x => x.q === w.q).ok) || info.want.find(w => lqs.find(x => x.q === w.q).ok) || first;
+      const lq = big.find(w => /^(ido|wedo)-/.test(w.q) && lqs.find(x => x.q === w.q).ok) || big.find(w => lqs.find(x => x.q === w.q).ok) || first;
       const ls = await p.evaluate(q => window.AwsajPlayer.slides.indexOf(document.querySelector(`#stage .pm[data-q="${q}"]`).closest('section')), lq.q);
       await p.evaluate(i => window.AwsajPlayer.nav.go(i), ls); await wait(1000);
       const L = await p.evaluate(q => window.AwsajRegen.ladder(q), lq.q);
@@ -235,7 +235,7 @@ const MEASURE = sel => {
       ok(back.t === 'Lesson set' && back.left === 0 && JSON.stringify(back.txt) === JSON.stringify(before), `${tag}: Lesson puts the lesson's own warm-up back (${back.t}, ${back.left})`);
       await p.evaluate(i => window.AwsajPlayer.nav.go(i), si); await wait(800);
     }
-    const hq = info.want.find(w => !w.hide.includes('h'));
+    const hq = big.find(w => !w.hide.includes('h'));
     if (hq) {
       const hs = await p.evaluate(q => window.AwsajPlayer.slides.indexOf(document.querySelector(`#stage .pm[data-q="${q}"]`).closest('section')), hq.q);
       await p.evaluate(i => window.AwsajPlayer.nav.go(i), hs); await wait(1000);

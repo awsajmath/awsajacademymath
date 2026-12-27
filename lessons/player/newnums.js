@@ -188,7 +188,7 @@
      problem ready to show: see newnums/README.md. KIT_OF: which kit file knows a problem type (its name's first match) */
   const KIT_OF = [
     [/^addsub_(?:column|cols|kcolumn|exch|estimate|digits)$|^multdiv_(?:column|divide|remainder|remq|remstory|divcheck|area|lines|tens|placediv|units|estimate|mental|usefactors|steps10)$/, 'written'],
-    [/^addsub_|^pw_|^check_addsub$|^check_as|^checkall_addsub$/, 'addsub'],
+    [/^addsub_(?!adjust$)|^pw_|^check_addsub$|^check_as|^checkall_addsub$/, 'addsub'],
     [/^multdiv_|^check_multdiv$|^checkall_multdiv$|^yn_|^times10$/, 'multdiv'],
     [/^fractions_dec|^check_decimal$|^checkall_decimal$/, 'decimals'],
     [/^fractions_|^check_fraction$|^checkall_frac/, 'fractions'],

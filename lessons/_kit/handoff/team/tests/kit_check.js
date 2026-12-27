@@ -19,6 +19,11 @@ for (const f of fs.readdirSync(dir).filter(f => f.endsWith('.jsonl'))) for (cons
       if (p.blocks.every((h, i) => h == null || h === x.blocks[i].html)) e('nothing changed');
       const note = C.note(p), l3 = C.lines3(p), st = C.steps(p), words = [note, JSON.stringify(l3), JSON.stringify(st), C.plainText(p), JSON.stringify(p.blocks)].join(' ');
       if (/undefined|NaN|\[object|Infinity|null[^,\]}]/.test(words.replace(/"null"/g, ''))) e('undefined or NaN in the words: ' + (/.{30}(?:undefined|NaN|\[object|Infinity|null[^,\]}]).{20}/.exec(words) || [])[0]);
+      // one empty box and cards to choose from: the card that is right says what goes in the box
+      { const H = p.blocks.map((h, i) => h == null ? x.blocks[i].html : h).join(' '), bx = [...H.matchAll(/data-an="([^"]*)"/g)].map(m => m[1].replace(/,/g, '')), cs = [...H.matchAll(/<span class="s(?:ch|pick)"[^>]*>(.*?)<\/span>(?!\s*<\/span>)/g)].map(m => text(m[1]).replace(/,/g, '')), a0 = text(String(p.answers[0])).replace(/,/g, '').replace(/^[a-e]\)\s*/, '');
+        if (bx.length === 1 && /^[\d.]+$/.test(a0) && cs.length > 1 && cs.some(c => c.replace(/^[a-e]\)\s*/, '') === a0) && a0 !== bx[0]) e('the right card says ' + a0 + ', the box holds ' + bx[0]); }
+      // what Show answer writes in the only box is in the answer the Guide gives
+      { const H = p.blocks.map((h, i) => h == null ? x.blocks[i].html : h).join(' '), bx = [...H.matchAll(/data-an="([^"]*)"/g)].map(m => m[1].replace(/[,\s]/g, '')); if (bx.length === 1 && /^[\d.]+$/.test(bx[0]) && !/^yn_/.test(x.type) && !text(p.answers.join(' ; ')).replace(/[,\s]/g, '').includes(bx[0])) e('the box holds ' + bx[0] + ', the answer is ' + p.answers.join('; ')); }
       if (!p.answers.length || p.answers.some(a => a == null || a === '')) e('no answer');
       for (const k2 of ['intro', 'point', 'steps', 'idea', 'last', 'ask', 'no', 'fix', 'tier', 'why', 'show']) if (!p.talk[k2] || !p.talk[k2].length) e('talk.' + k2 + ' is empty');
       for (const ch of (p.talk.idea + ' / ' + p.talk.last).split(' / ')) if (ch.replace(/[*[\]]/g, '').trim().split(/\s+/).filter(w => /[a-z0-9]/i.test(w)).length > 7) e('Class echo line over 7 words: ' + ch);
