@@ -1414,8 +1414,17 @@
     e.style.justifyContent = 'flex-start';
     // the boxes' own edges do not get smaller, so it may take a second and third try
     const small = lo => { for (let i = 0, z = 1; i < 4 && e.scrollWidth > e.clientWidth && z > lo; i++) { z = Math.max(lo, z * e.clientWidth / e.scrollWidth * 0.94); e.style.setProperty('--eqs', z.toFixed(3)); } return e.scrollWidth <= e.clientWidth; };
-    // still too long at the smallest size: its ends were cut off (27 Dec). It gets the first row to itself, the buttons the second; the longest ones go on to a second line there
-    if (!small(0.55)) { m.add('wy-eqrow'); e.style.removeProperty('--eqs'); if (!small(0.6)) m.add('wy-eqwrap'); }
+    // still too long at the smallest size: its ends were cut off (27 Dec). It gets the first row to itself, the buttons the second, in letters a
+    // class can read (smd.js made them small to fit on one line); the longest ones go on to a second line there, at a ";" when they have one
+    const sm = e.querySelector('.sm-eq'), was = sm && (sm.dataset.fs || (sm.dataset.fs = sm.style.fontSize)); if (sm) sm.style.fontSize = was;
+    if (!small(0.55)) {
+      m.add('wy-eqrow'); e.style.removeProperty('--eqs'); if (sm) sm.style.fontSize = Math.max(0.8, parseFloat(was)) + 'em';
+      if (!small(sm ? 0.8 : 0.62)) {
+        m.add('wy-eqwrap'); e.style.setProperty('--eqs', '0.8');
+        if (sm && !sm.querySelector('.eq-brk')) sm.querySelectorAll('.eq-w').forEach(w => { const x = w.textContent, at = x.indexOf(';'); if (at < 0 || w.children.length) return;
+          const b = document.createElement('i'); b.className = 'eq-brk'; w.after(b); w.textContent = x.slice(0, at + 1).trim(); const r = x.slice(at + 1).trim(); if (r) { const s = document.createElement('span'); s.className = 'eq-w'; s.textContent = r; b.after(s); } });
+      }
+    }
     e.style.justifyContent = '';
   }
   /* the same number in a sister tool (Tim, 21 Dec: Base-ten blocks <-> Place value chart counters, "maybe it should be its
