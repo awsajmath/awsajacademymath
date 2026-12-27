@@ -15,6 +15,7 @@
   "answer": "3 m = 300 cm."
  },
  "pre-1": {
+  "asks": {"n": 3, "1": "How many out of 100 is 17 hundredths?"},
   "goal": "We find: 17 hundredths as a percent.",
   "steps": [
    "Percent means out of 100.",
@@ -111,6 +112,7 @@
   "answer": "c) 85% is equal to 17/20."
  },
  "wedo-3": {
+  "asks": {"n": 4, "1": "How many hundredths is 7⁄10?"},
   "goal": "We decide: is each one true or false?",
   "steps": [
    "1/2 = 50/100 = 50%. True.",
@@ -224,6 +226,7 @@
   "answer": "Shade 9 columns: 9/10 = 90%."
  },
  "youdo-2": {
+  "asks": {"n": 3, "1": "How many out of 100 is 43⁄100?"},
   "goal": "We find: 43/100 as a percentage.",
   "steps": [
    "Percent means out of 100.",
@@ -255,6 +258,7 @@
   "answer": "3/4 = 75%."
  },
  "youdo-5": {
+  "asks": {"n": 4, "2": "What percent is 2⁄100?"},
   "goal": "We decide: which fractions equal 20%?",
   "steps": [
    "20% is 20 hundredths.",
@@ -399,6 +403,7 @@
   "fill": ["6"]
  },
  "youdo-8": {
+  "asks": {"n": 4, "2": "How many hundredths is 3⁄20?"},
   "goal": "We decide: is each one true or false?",
   "steps": [
    "9/10 = 90/100 = 90%, not 9%. False.",

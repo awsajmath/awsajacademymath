@@ -1,5 +1,6 @@
 {
  "wedo-0": {
+  "asks": {"n": 4, "2": "Is one count greater, or are they the same?"},
   "boxes": ["="],
   "goal": "We find: <, > or = for the volumes of A and B.",
   "steps": [
@@ -17,6 +18,7 @@
   "note": "The numbers are only in the picture; they are taken from the guide and key."
  },
  "wedo-1": {
+  "asks": {"n": 4, "2": "Which is less: 8 cubes or 12 cubes?"},
   "goal": "We find: <, > or = for the volumes of A and B.",
   "steps": [
    "Count the cubes in A: 8 cm³.",
@@ -33,6 +35,7 @@
   "note": "The numbers are only in the picture; they are taken from the guide and key."
  },
  "wedo-2": {
+  "asks": {"n": 5, "3": "Which count is the greatest?"},
   "goal": "We decide: which shape has the greatest volume?",
   "steps": [
    "Count the cubes in A: 4 cm³.",
@@ -50,6 +53,7 @@
   "note": "The numbers are only in the picture; they are taken from the guide and key."
  },
  "youdo-1": {
+  "asks": {"n": 4, "2": "Which is less: 5 cubes or 6 cubes?"},
   "goal": "We find: <, > or = for the volumes of A and B.",
   "steps": [
    "Count the cubes in A: 5 cm³.",
@@ -66,6 +70,7 @@
   "note": "The numbers are only in the picture; they are taken from the guide and key."
  },
  "youdo-2": {
+  "asks": {"n": 4, "2": "Which count is greater: 7 or 9?"},
   "goal": "We decide: which shape has the greater volume?",
   "steps": [
    "Count the cubes in A: 7 cm³.",
@@ -82,6 +87,7 @@
   "note": "The numbers are only in the picture; they are taken from the guide and key."
  },
  "exit-0": {
+  "asks": {"n": 4, "3": "Which has fewer cubes: A or B?"},
   "goal": "We find: <, > or = for the volumes of A and B.",
   "steps": [
    "Count the cubes in A. Each cube is 1 cm³.",
@@ -153,6 +159,7 @@
   }
  },
  "ido-1": {
+  "asks": {"n": 5, "3": "Which is greater: 6 cubes or 8 cubes?"},
   "goal": "We decide: is Amir right that A has the greater volume?",
   "steps": [
    "The cubes are the same size. Count them.",
@@ -205,6 +212,7 @@
   "keep": [[{"k": "box", "l": 3, "w": 2, "h": 1, "cubes": true, "t": "1 layer: 2 rows of 3"}], [{"k": "box", "l": 3, "w": 2, "h": 1, "cubes": true}, {"k": "eq", "rows": ["3 × 2 = ?"], "size": 36}], [{"k": "box", "l": 3, "w": 2, "h": 2, "cubes": true, "t": "2 equal layers"}], [{"k": "box", "l": 3, "w": 2, "h": 2, "cubes": true}, {"k": "eq", "rows": ["? × 2"], "size": 36}], [{"k": "box", "l": 3, "w": 2, "h": 2, "cubes": true}, {"k": "eq", "rows": ["3 × 2 = 6", "6 × 2 = 12"], "size": 34}]]
  },
  "wedo-3": {
+  "asks": {"n": 4, "1": "Are Joud's cubes and Badr's cubes the same size?"},
   "goal": "We decide: is Joud right that Badr's shape has the greater volume?",
   "steps": [
    "Joud has 8 big cubes. Badr has 12 small cubes.",
@@ -272,6 +280,7 @@
   "keep": [[{"k": "box", "l": 4, "w": 2, "h": 1, "cubes": true, "t": "1 layer: 2 rows of 4"}], [{"k": "box", "l": 4, "w": 2, "h": 1, "cubes": true}, {"k": "eq", "rows": ["4 × 2 = ?"], "size": 36}], [{"k": "box", "l": 4, "w": 2, "h": 2, "cubes": true, "t": "2 equal layers"}], [{"k": "box", "l": 4, "w": 2, "h": 2, "cubes": true}, {"k": "eq", "rows": ["? × 2"], "size": 36}], [{"k": "box", "l": 4, "w": 2, "h": 2, "cubes": true}, {"k": "eq", "rows": ["4 × 2 = 8", "8 × 2 = 16"], "size": 34}]]
  },
  "youdo-6": {
+  "asks": {"n": 4, "2": "How many cubes are in 2 layers of 7?"},
   "goal": "We find: 3 ways that work.",
   "steps": [
    "Pick a number of layers: 2.",
@@ -426,6 +435,7 @@
   "answer": "438 + 275 = 713."
  },
  "pre-1": {
+  "asks": {"n": 3, "2": "How many cubes do you count from bottom to top?"},
   "goal": "We find: how many cubes are in the tower.",
   "steps": [
    "Start at the bottom cube. Touch each cube once as you count it.",
@@ -442,6 +452,7 @@
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  },
  "warm-1": {
+  "asks": {"n": 4, "3": "Which number is further right: −3 or −7?"},
   "goal": "We decide: which is greater, −3 or −7.",
   "steps": [
    "Find −3 and −7 on the number line.",
@@ -458,6 +469,7 @@
   "keep": [-1, 0, [{"k": "line", "lo": -8, "hi": 1, "step": 1, "lab": 1, "pts": [[-3, "−3", "r"], [-7, "−7", "b"]]}, {"k": "gk", "p": [["t", "further right is greater →", "b", 26]]}], [{"k": "line", "lo": -8, "hi": 1, "step": 1, "lab": 1, "pts": [[-3, "−3", "r"], [-7, "−7", "b"]], "ring": [-3]}, {"k": "gk", "p": [["opt", [["−3", "now"], "−7"], {"per": 2}]]}]]
  },
  "pre-0": {
+  "asks": {"n": 3, "1": "8 is on the left of 12. Is it less or greater?"},
   "goal": "We decide: how 8 and 12 compare.",
   "steps": [
    "8 is on the left of 12 on the number line.",
@@ -480,6 +492,7 @@
   }
  },
  "youdo-8": {
+  "asks": {"n": 5, "3": "Which count is the greatest?"},
   "goal": "We decide: which shape has the greatest volume?",
   "steps": [
    "Count the cubes in A: 5 cm³.",
@@ -497,6 +510,7 @@
   "note": "The numbers are only in the picture; they are taken from the guide and key."
  },
  "youdo-9": {
+  "asks": {"n": 4, "2": "When can we compare volumes by counting cubes?"},
   "goal": "We decide: is Noor right that Hamad's shape has the greater volume?",
   "steps": [
    "Noor has 12 big cubes. Hamad has 16 small cubes.",

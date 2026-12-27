@@ -192,60 +192,6 @@
   },
   {
    "n": 22,
-   "say": "Count the bundles in tens.",
-   "ask": "How many bundles are there?",
-   "look_for": {
-    "right": "5 tens 4 ones · 54",
-    "mistake": "Writes 9, counting each bundle as 1."
-   }
-  },
-  {
-   "n": 23,
-   "say": "A bundle is 10 straws, so count the bundles in 10s.",
-   "ask": "How many bundles are there?",
-   "look_for": {
-    "right": "4 tens 3 ones · 43",
-    "mistake": "Writes 7, counting each bundle as 1."
-   }
-  },
-  {
-   "n": 24,
-   "say": "Find each ten first.",
-   "ask": "How many tens are there?",
-   "look_for": {
-    "right": "6 tens 5 ones · 65",
-    "mistake": "Writes 56, mixing up tens and ones."
-   }
-  },
-  {
-   "n": 25,
-   "say": "Touch each rod as you count.",
-   "ask": "How many rods are there?",
-   "look_for": {
-    "right": "8 tens 3 ones · 83",
-    "mistake": "Writes 38, swapping tens and ones."
-   }
-  },
-  {
-   "n": 26,
-   "say": "Count every bundle in tens.",
-   "ask": "How many bundles are there?",
-   "look_for": {
-    "right": "9 tens 4 ones · 94",
-    "mistake": "Writes 49, swapping tens and ones."
-   }
-  },
-  {
-   "n": 27,
-   "say": "Draw a long stick for each ten.",
-   "ask": "How many rods show 42?",
-   "look_for": {
-    "right": "4 rods and 2 cubes",
-    "mistake": "Draws 2 rods and 4 cubes."
-   }
-  },
-  {
-   "n": 28,
    "say": "Count the rods in tens.",
    "ask": "How many rods are there?",
    "look_for": {
@@ -254,7 +200,7 @@
    }
   },
   {
-   "n": 29,
+   "n": 23,
    "say": "The ones stay the same. The tens change.",
    "ask": "How many tens can it have?",
    "look_for": {
@@ -263,12 +209,66 @@
    }
   },
   {
-   "n": 30,
+   "n": 24,
    "say": "The first digit is the tens.",
    "ask": "Which digit shows the tens?",
    "look_for": {
     "right": "3 tens 2 ones = 32 · 5 tens 2 ones = 52 · 5 tens 3 ones = 53. These are the only 3 ways.",
     "mistake": "Makes 23. It has 2 tens and 3 ones."
+   }
+  },
+  {
+   "n": 25,
+   "say": "Count the bundles in tens.",
+   "ask": "How many bundles are there?",
+   "look_for": {
+    "right": "5 tens 4 ones · 54",
+    "mistake": "Writes 9, counting each bundle as 1."
+   }
+  },
+  {
+   "n": 26,
+   "say": "A bundle is 10 straws, so count the bundles in 10s.",
+   "ask": "How many bundles are there?",
+   "look_for": {
+    "right": "4 tens 3 ones · 43",
+    "mistake": "Writes 7, counting each bundle as 1."
+   }
+  },
+  {
+   "n": 27,
+   "say": "Find each ten first.",
+   "ask": "How many tens are there?",
+   "look_for": {
+    "right": "6 tens 5 ones · 65",
+    "mistake": "Writes 56, mixing up tens and ones."
+   }
+  },
+  {
+   "n": 28,
+   "say": "Draw a long stick for each ten.",
+   "ask": "How many rods show 42?",
+   "look_for": {
+    "right": "4 rods and 2 cubes",
+    "mistake": "Draws 2 rods and 4 cubes."
+   }
+  },
+  {
+   "n": 29,
+   "say": "Touch each rod as you count.",
+   "ask": "How many rods are there?",
+   "look_for": {
+    "right": "8 tens 3 ones · 83",
+    "mistake": "Writes 38, swapping tens and ones."
+   }
+  },
+  {
+   "n": 30,
+   "say": "Count every bundle in tens.",
+   "ask": "How many bundles are there?",
+   "look_for": {
+    "right": "9 tens 4 ones · 94",
+    "mistake": "Writes 49, swapping tens and ones."
    }
   }
  ]

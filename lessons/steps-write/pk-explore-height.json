@@ -273,6 +273,7 @@
   }
  },
  "wedo-3": {
+  "asks": {"n": 3, "1": "How can we make a taller tower?"},
   "goal": "We find: a tower that is taller than mine.",
   "steps": [
    "Look. My tower has 3 cubes.",
@@ -398,6 +399,7 @@
   }
  },
  "youdo-3": {
+  "asks": {"n": 4, "1": "Must a taller tower go higher or lower?"},
   "goal": "We find: one that works.",
   "steps": [
    "Look at the top of the purple tower.",
@@ -415,6 +417,7 @@
   "pic": {"first": true, "see": [], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, {"k": "own", "marks": [["paint", "M155 50.14h47.14v47.14h-47.14z", "r"], ["paint", "M155 97.29h47.14v47.14h-47.14z", "r"], ["paint", "M155 144.43h47.14v47.14h-47.14z", "r"], ["paint", "M155 191.57h47.14v47.14h-47.14z", "r"], ["paint", "M155 238.71h47.14v47.14h-47.14z", "r"], ["paint", "M155 285.86h47.14v47.14h-47.14z", "r"], ["paint", "M437.86 238.71h47.14v47.14h-47.14z", "b"], ["paint", "M437.86 285.86h47.14v47.14h-47.14z", "b"]]}]}
  },
  "youdo-4": {
+  "asks": {"n": 4, "3": "Which towers are the same height?"},
   "goal": "We find: one that works.",
   "steps": [
    "Color a tower 5 squares tall.",

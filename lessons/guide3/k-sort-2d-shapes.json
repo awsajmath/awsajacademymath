@@ -183,33 +183,6 @@
   },
   {
    "n": 21,
-   "say": "Now try this one on your own.",
-   "ask": "Are all 4 sides the same length?",
-   "look_for": {
-    "right": "squares (some are turned: 4 sides, all the same)",
-    "mistake": "Says a turned square is not a square."
-   }
-  },
-  {
-   "n": 22,
-   "say": "Let's sort by the number of sides.",
-   "ask": "Which letters go in each group?",
-   "look_for": {
-    "right": "3 sides: B, D · 4 sides: A, C, E",
-    "mistake": "Puts C with 3 sides: misses a short side."
-   }
-  },
-  {
-   "n": 23,
-   "say": "Let's sort triangles and not triangles.",
-   "ask": "Which letters go in each group?",
-   "look_for": {
-    "right": "triangles: A, D · not triangles: B, C",
-    "mistake": "Puts B with triangles: sees the triangle roof."
-   }
-  },
-  {
-   "n": 24,
    "say": "Let's see a new way to sort.",
    "ask": "How are the shapes sorted?",
    "look_for": {
@@ -218,7 +191,25 @@
    }
   },
   {
-   "n": 25,
+   "n": 22,
+   "say": "Now try this one on your own.",
+   "ask": "Are all 4 sides the same length?",
+   "look_for": {
+    "right": "squares (some are turned: 4 sides, all the same)",
+    "mistake": "Says a turned square is not a square."
+   }
+  },
+  {
+   "n": 23,
+   "say": "Let's sort by the number of sides.",
+   "ask": "Which letters go in each group?",
+   "look_for": {
+    "right": "3 sides: B, D · 4 sides: A, C, E",
+    "mistake": "Puts C with 3 sides: misses a short side."
+   }
+  },
+  {
+   "n": 24,
    "say": "Let's draw a shape that is not a triangle.",
    "ask": "What shape will you draw?",
    "look_for": {
@@ -227,12 +218,21 @@
    }
   },
   {
-   "n": 26,
+   "n": 25,
    "say": "Let's check Majid's groups.",
    "ask": "Is Majid correct?",
    "look_for": {
     "right": "No. All the shapes have 3 sides. They are all triangles.",
     "mistake": "Says yes because the shapes look different."
+   }
+  },
+  {
+   "n": 26,
+   "say": "Let's sort triangles and not triangles.",
+   "ask": "Which letters go in each group?",
+   "look_for": {
+    "right": "triangles: A, D · not triangles: B, C",
+    "mistake": "Puts B with triangles: sees the triangle roof."
    }
   }
  ]

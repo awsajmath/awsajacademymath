@@ -105,6 +105,7 @@
   }
  },
  "wedo-1": {
+  "asks": {"n": 4, "2": "How can we make the triangles fit?"},
   "goal": "We find: how to copy the flower.",
   "steps": [
    "Look at the flower. Look at the outline.",
@@ -207,6 +208,7 @@
   }
  },
  "youdo-1": {
+  "asks": {"n": 4, "3": "What color must the sail be?"},
   "goal": "We find: the colors that match.",
   "steps": [
    "Look at the colors on top.",
@@ -422,6 +424,7 @@
   }
  },
  "youdo-4": {
+  "asks": {"n": 4, "3": "What is the same in both houses?"},
   "goal": "We find: our own problem that works.",
   "steps": [
    "Draw a square and a triangle on top of it.",
@@ -440,6 +443,7 @@
   "pic": {"first": true, "see": [], "write": [{"k": "own", "marks": [["path", "M89 100h130v118h-130z", "b"], ["path", "M89 100L154 18L219 100z", "r"]]}, {"k": "own", "marks": [["path", "M89 100h130v118h-130z", "b"], ["path", "M89 100L154 18L219 100z", "r"], ["path", "M122 159a32 32 0 1 1 64 0a32 32 0 1 1 -64 0z", "g"]]}, {"k": "own", "marks": [["path", "M89 100h130v118h-130z", "b"], ["path", "M89 100L154 18L219 100z", "r"], ["path", "M122 159a32 32 0 1 1 64 0a32 32 0 1 1 -64 0z", "g"], ["path", "M415 100h130v118h-130z", "b"], ["path", "M415 100L480 18L545 100z", "r"], ["path", "M448 159a32 32 0 1 1 64 0a32 32 0 1 1 -64 0z", "g"]]}, {"k": "own", "marks": [["path", "M89 100h130v118h-130z", "b"], ["path", "M89 100L154 18L219 100z", "r"], ["path", "M122 159a32 32 0 1 1 64 0a32 32 0 1 1 -64 0z", "g"], ["path", "M415 100h130v118h-130z", "b"], ["path", "M415 100L480 18L545 100z", "r"], ["path", "M448 159a32 32 0 1 1 64 0a32 32 0 1 1 -64 0z", "g"]]}]}
  },
  "youdo-5": {
+  "asks": {"n": 3, "1": "How can we make a different picture?"},
   "goal": "We find: an answer that works.",
   "steps": [
    "Put the triangle on the square. Add the rectangle and the circle.",

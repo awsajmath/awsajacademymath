@@ -219,15 +219,6 @@
   },
   {
    "n": 25,
-   "say": "Let's count on 3.",
-   "ask": "Where do you end?",
-   "look_for": {
-    "right": "7",
-    "mistake": "Ends at 6: counts 4 as the first jump."
-   }
-  },
-  {
-   "n": 26,
    "say": "Let's check Khalid.",
    "ask": "Is it true or false?",
    "look_for": {
@@ -236,7 +227,7 @@
    }
   },
   {
-   "n": 27,
+   "n": 26,
    "say": "Let's count on 4.",
    "ask": "Where do you end?",
    "look_for": {
@@ -245,7 +236,7 @@
    }
   },
   {
-   "n": 28,
+   "n": 27,
    "say": "Let's complete a track from 3.",
    "ask": "What numbers are missing?",
    "look_for": {
@@ -254,7 +245,7 @@
    }
   },
   {
-   "n": 29,
+   "n": 28,
    "say": "Let's circle the number after 8.",
    "ask": "What comes after 8?",
    "look_for": {
@@ -263,21 +254,30 @@
    }
   },
   {
-   "n": 30,
-   "say": "Put 8 in any box. Then fill the track.",
-   "ask": "What comes just before 8?",
-   "look_for": {
-    "right": "6, 7, 8, 9 · 5, 6, 7, 8. 7, 8, 9, 10 also works.",
-    "mistake": "Always puts 8 in the first box, or misses a number."
-   }
-  },
-  {
-   "n": 31,
+   "n": 29,
    "say": "Let's count on 3 with no track.",
    "ask": "Where do you end?",
    "look_for": {
     "right": "10",
     "mistake": "Ends at 9: says 7 as the first count."
+   }
+  },
+  {
+   "n": 30,
+   "say": "Let's count on 3.",
+   "ask": "Where do you end?",
+   "look_for": {
+    "right": "7",
+    "mistake": "Ends at 6: counts 4 as the first jump."
+   }
+  },
+  {
+   "n": 31,
+   "say": "Put 8 in any box. Then fill the track.",
+   "ask": "What comes just before 8?",
+   "look_for": {
+    "right": "6, 7, 8, 9 · 5, 6, 7, 8. 7, 8, 9, 10 also works.",
+    "mistake": "Always puts 8 in the first box, or misses a number."
    }
   }
  ]

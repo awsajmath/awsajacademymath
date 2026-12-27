@@ -75,6 +75,7 @@
   }
  },
  "warm-3": {
+  "asks": {"n": 3, "2": "How many sides does the square have?"},
   "goal": "We find: the shape with 4 sides.",
   "steps": [
    "Look at the 3 shapes.",
@@ -149,6 +150,7 @@
   }
  },
  "ido-0": {
+  "asks": {"n": 3, "1": "What comes after blue?"},
   "goal": "We find: the repeat in the button pattern.",
   "steps": [
    "Say: pink, yellow, blue.",
@@ -173,6 +175,7 @@
   }
  },
  "ido-1": {
+  "asks": {"n": 3, "1": "What comes after the small acorn?"},
   "goal": "We find: the repeat in the acorn pattern.",
   "steps": [
    "Say: big, small, big, small.",
@@ -197,6 +200,7 @@
   }
  },
  "wedo-0": {
+  "asks": {"n": 3, "1": "Which fruit comes after the pear?"},
   "goal": "We find: the repeat in the fruit pattern.",
   "steps": [
    "Say: apple, banana, pear.",
@@ -221,6 +225,7 @@
   }
  },
  "wedo-1": {
+  "asks": {"n": 3, "1": "What do we do after jump?"},
   "goal": "We find: the repeat in the movement pattern.",
   "steps": [
    "Do it: clap, clap, jump.",
@@ -245,6 +250,7 @@
   }
  },
  "wedo-2": {
+  "asks": {"n": 4, "1": "Which color starts the next repeat?"},
   "goal": "We find: the repeat 3 times.",
   "steps": [
    "Say: red, yellow, yellow.",
@@ -321,6 +327,7 @@
   }
  },
  "youdo-2": {
+  "asks": {"n": 4, "3": "How do we color the next box?"},
   "goal": "We find: the repeat colored 2 times.",
   "steps": [
    "Say: green, red, blue.",
@@ -347,6 +354,7 @@
   }
  },
  "exit-0": {
+  "asks": {"n": 3, "1": "Which color starts the repeat again?"},
   "boxes": ["red, blue, blue"],
   "goal": "We find: the repeat in the cube pattern.",
   "steps": [
@@ -372,6 +380,7 @@
   }
  },
  "youdo-1": {
+  "asks": {"n": 3, "2": "Which colors are in 1 repeat?"},
   "goal": "We find: 1 repeat in the tower.",
   "steps": [
    "Start at the top. Say the colors.",
@@ -396,6 +405,7 @@
   }
  },
  "youdo-3": {
+  "asks": {"n": 4, "1": "Which color can go first now?"},
   "goal": "We find: an answer that works.",
   "steps": [
    "Color red, red, blue. Do it again.",
@@ -413,6 +423,7 @@
   "pic": {"first": true, "see": [], "write": [{"k": "own", "marks": [["paint", "M9 46a41 41 0 1 0 82 0a41 41 0 1 0 -82 0z", "r"], ["paint", "M107 46a41 41 0 1 0 82 0a41 41 0 1 0 -82 0z", "r"], ["paint", "M205 46a41 41 0 1 0 82 0a41 41 0 1 0 -82 0z", "b"], ["paint", "M353 46a41 41 0 1 0 82 0a41 41 0 1 0 -82 0z", "r"], ["paint", "M451 46a41 41 0 1 0 82 0a41 41 0 1 0 -82 0z", "r"], ["paint", "M549 46a41 41 0 1 0 82 0a41 41 0 1 0 -82 0z", "b"]]}, {"k": "own", "marks": [["paint", "M9 46a41 41 0 1 0 82 0a41 41 0 1 0 -82 0z", "r"], ["paint", "M107 46a41 41 0 1 0 82 0a41 41 0 1 0 -82 0z", "r"], ["paint", "M205 46a41 41 0 1 0 82 0a41 41 0 1 0 -82 0z", "b"], ["paint", "M353 46a41 41 0 1 0 82 0a41 41 0 1 0 -82 0z", "r"], ["paint", "M451 46a41 41 0 1 0 82 0a41 41 0 1 0 -82 0z", "r"], ["paint", "M549 46a41 41 0 1 0 82 0a41 41 0 1 0 -82 0z", "b"], ["paint", "M9 150a41 41 0 1 0 82 0a41 41 0 1 0 -82 0z", "b"]]}, {"k": "own", "marks": [["paint", "M9 46a41 41 0 1 0 82 0a41 41 0 1 0 -82 0z", "r"], ["paint", "M107 46a41 41 0 1 0 82 0a41 41 0 1 0 -82 0z", "r"], ["paint", "M205 46a41 41 0 1 0 82 0a41 41 0 1 0 -82 0z", "b"], ["paint", "M353 46a41 41 0 1 0 82 0a41 41 0 1 0 -82 0z", "r"], ["paint", "M451 46a41 41 0 1 0 82 0a41 41 0 1 0 -82 0z", "r"], ["paint", "M549 46a41 41 0 1 0 82 0a41 41 0 1 0 -82 0z", "b"], ["paint", "M9 150a41 41 0 1 0 82 0a41 41 0 1 0 -82 0z", "b"], ["paint", "M107 150a41 41 0 1 0 82 0a41 41 0 1 0 -82 0z", "r"], ["paint", "M205 150a41 41 0 1 0 82 0a41 41 0 1 0 -82 0z", "r"], ["paint", "M353 150a41 41 0 1 0 82 0a41 41 0 1 0 -82 0z", "b"], ["paint", "M451 150a41 41 0 1 0 82 0a41 41 0 1 0 -82 0z", "r"], ["paint", "M549 150a41 41 0 1 0 82 0a41 41 0 1 0 -82 0z", "r"]]}, {"k": "own", "marks": [["paint", "M9 46a41 41 0 1 0 82 0a41 41 0 1 0 -82 0z", "r"], ["paint", "M107 46a41 41 0 1 0 82 0a41 41 0 1 0 -82 0z", "r"], ["paint", "M205 46a41 41 0 1 0 82 0a41 41 0 1 0 -82 0z", "b"], ["paint", "M353 46a41 41 0 1 0 82 0a41 41 0 1 0 -82 0z", "r"], ["paint", "M451 46a41 41 0 1 0 82 0a41 41 0 1 0 -82 0z", "r"], ["paint", "M549 46a41 41 0 1 0 82 0a41 41 0 1 0 -82 0z", "b"], ["paint", "M9 150a41 41 0 1 0 82 0a41 41 0 1 0 -82 0z", "b"], ["paint", "M107 150a41 41 0 1 0 82 0a41 41 0 1 0 -82 0z", "r"], ["paint", "M205 150a41 41 0 1 0 82 0a41 41 0 1 0 -82 0z", "r"], ["paint", "M353 150a41 41 0 1 0 82 0a41 41 0 1 0 -82 0z", "b"], ["paint", "M451 150a41 41 0 1 0 82 0a41 41 0 1 0 -82 0z", "r"], ["paint", "M549 150a41 41 0 1 0 82 0a41 41 0 1 0 -82 0z", "r"]]}]}
  },
  "youdo-4": {
+  "asks": {"n": 4, "1": "What goes in the next box?"},
   "goal": "We find: our own problem that works.",
   "steps": [
    "Draw the repeat: stone, shell.",

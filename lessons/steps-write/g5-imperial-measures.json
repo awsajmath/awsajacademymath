@@ -184,6 +184,7 @@
   "answer": "7 pounds = 112 ounces."
  },
  "ido-0": {
+  "asks": {"n": 3, "2": "Which units are not metric?"},
   "goal": "We decide: which units are customary.",
   "steps": [
    "Metric units go in 10s, 100s and 1,000s: gram, liter, kilometer.",
@@ -277,6 +278,7 @@
   }
  },
  "wedo-3": {
+  "asks": {"n": 3, "1": "Does ≈ mean exactly or about?"},
   "goal": "We decide: is 1 inch exactly 2.5 cm?",
   "steps": [
    "The fact is 1 inch ≈ 2.5 cm.",
@@ -520,6 +522,7 @@
   "answer": "16 × 3 = 48."
  },
  "pre-2": {
+  "asks": {"n": 4, "2": "How many centimeters make 1 meter?"},
   "goal": "We decide: which unit is metric.",
   "steps": [
    "Metric units go in 10s, 100s and 1,000s.",

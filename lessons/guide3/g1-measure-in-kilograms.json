@@ -192,6 +192,15 @@
   },
   {
    "n": 22,
+   "say": "Think about heavy or light.",
+   "ask": "Is a dog heavy or light?",
+   "look_for": {
+    "right": "heavy; gram",
+    "mistake": "Says grams are better because they are small."
+   }
+  },
+  {
+   "n": 23,
    "say": "Add the weights.",
    "ask": "What is 2 + 1?",
    "look_for": {
@@ -200,7 +209,7 @@
    }
   },
   {
-   "n": 23,
+   "n": 24,
    "say": "Find the jump first.",
    "ask": "What comes after 12 in 2s?",
    "look_for": {
@@ -209,21 +218,12 @@
    }
   },
   {
-   "n": 24,
+   "n": 25,
    "say": "Read the number on the scale.",
    "ask": "What number is the pointer on?",
    "look_for": {
     "right": "b) 40 kg",
     "mistake": "Circles 4 kg, forgetting the zero."
-   }
-  },
-  {
-   "n": 25,
-   "say": "Think about heavy or light.",
-   "ask": "Is a dog heavy or light?",
-   "look_for": {
-    "right": "heavy; gram",
-    "mistake": "Says grams are better because they are small."
    }
   },
   {

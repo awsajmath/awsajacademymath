@@ -167,7 +167,7 @@ def same(slug, t=None):
     f = os.path.join(LES, slug, 'extra.html'); S = slides(slug, t or read(os.path.join(LES, slug, 'index.html')))
     if not S: return True
     if not os.path.exists(f): return False
-    x = read(f); on = [(m[1], int(m[2]), len(m[3] or '')) for m in re.finditer(r'data-q="([\w-]+)"[^>]*>(?:(?!data-q=).)*?<span class="num">(\d+)</span>(?:<span class="stars">(★*)</span>)?', x, re.S)]
+    x = read(f); on = [(m[1], int(m[2]), len(m[3] or '')) for m in re.finditer(r'data-q="([\w-]+)"[^>]*>(?:(?!data-q=).)*?<span class="num">(\d+)</span>(?:<div class="cpr">)?(?:<span class="stars">(★*)</span>)?', x, re.S)]
     return on == [(r['q'], r['n'], r['s']) for r in S]
 
 

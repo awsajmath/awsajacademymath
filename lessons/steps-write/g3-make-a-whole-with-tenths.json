@@ -1,5 +1,6 @@
 {
  "warm-1": {
+  "asks": {"n": 5, "3": "What do we call a shape with 6 straight sides?"},
   "goal": "We find: how many sides the shape has.",
   "steps": [
    "Put a finger on one side. Mark it.",
@@ -17,6 +18,7 @@
   "answer": "The shape has 6 sides, so it is a hexagon."
  },
  "warm-2": {
+  "asks": {"n": 2, "0": "Count on the notes. Start with the biggest. What do you say?"},
   "goal": "We find: the total of QR 5, QR 1 and QR 1.",
   "steps": [
    "Count on the notes: QR 5, QR 6, QR 7.",
@@ -46,6 +48,7 @@
   "answer": "7 + 3 = 10 and 0.7 + 0.3 = 1."
  },
  "ido-1": {
+  "asks": {"n": 5, "3": "How many tenths are white? What decimal is that?"},
   "goal": "We find: 0.6 + ? = 1, as a decimal and as fractions.",
   "steps": [
    "The square is 1 whole: 10 tenths.",
@@ -63,6 +66,7 @@
   "answer": "0.6 + 0.4 = 1, and 6/10 + 4/10 = 1."
  },
  "wedo-0": {
+  "asks": {"n": 4, "3": "How many tenths are on each side? Do they make 1 whole?"},
   "goal": "We find: the tenths on the left and on the right.",
   "steps": [
    "100 beads are 1 whole. Each row of 10 is 1 tenth.",
@@ -155,6 +159,7 @@
   }
  },
  "wedo-3": {
+  "asks": {"n": 4, "3": "How many tenths are shaded? How many are not?"},
   "goal": "We find: the shaded part and the white part as decimals.",
   "steps": [
    "The square is 1 whole. Each column is 1 tenth.",
@@ -186,6 +191,7 @@
   "answer": "0.8 + 0.2 = 1."
  },
  "youdo-3": {
+  "asks": {"n": 4, "3": "How many more tenths does 0.4 need? And 0.1?"},
   "goal": "We find: ? + 0.4 = 1 and ? + 0.1 = 1.",
   "steps": [
    "1 whole is 10 tenths.",
@@ -219,6 +225,7 @@
   "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["red 0.6 + blue ? = 1"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["red 0.6 + blue ? = 1"]}], [{"k": "own"}, {"k": "eq", "rows": ["red 0.6 + blue ? = 1"]}], {"k": "own"}, [{"k": "own", "marks": [["paint", "M121.76 46a30.24 30.24 0 1 0 60.48 0a30.24 30.24 0 1 0 -60.48 0z", "r"], ["paint", "M205.76 46a30.24 30.24 0 1 0 60.48 0a30.24 30.24 0 1 0 -60.48 0z", "r"], ["paint", "M289.76 46a30.24 30.24 0 1 0 60.48 0a30.24 30.24 0 1 0 -60.48 0z", "r"], ["paint", "M373.76 46a30.24 30.24 0 1 0 60.48 0a30.24 30.24 0 1 0 -60.48 0z", "r"], ["paint", "M457.76 46a30.24 30.24 0 1 0 60.48 0a30.24 30.24 0 1 0 -60.48 0z", "r"], ["paint", "M121.76 130a30.24 30.24 0 1 0 60.48 0a30.24 30.24 0 1 0 -60.48 0z", "r"], ["paint", "M205.76 130a30.24 30.24 0 1 0 60.48 0a30.24 30.24 0 1 0 -60.48 0z", "b"], ["paint", "M289.76 130a30.24 30.24 0 1 0 60.48 0a30.24 30.24 0 1 0 -60.48 0z", "b"], ["paint", "M373.76 130a30.24 30.24 0 1 0 60.48 0a30.24 30.24 0 1 0 -60.48 0z", "b"], ["paint", "M457.76 130a30.24 30.24 0 1 0 60.48 0a30.24 30.24 0 1 0 -60.48 0z", "b"]]}, {"k": "eq", "rows": ["red 0.6 + blue 0.4 = 1", "red 0.2 + blue 0.8 = 1"]}]]}
  },
  "exit-0": {
+  "asks": {"n": 4, "3": "How many more tenths does 1 tenth need to make 10 tenths?"},
   "goal": "We find: 0.1 + ? = 1, as a decimal and as fractions.",
   "steps": [
    "0.1 is 1 tenth.",
@@ -236,6 +243,7 @@
   "keep": [{"k": "own", "marks": [["ring", 4, 4, 15, 150]]}, {"k": "own", "marks": [["ring", 4, 4, 150, 150]]}, {"k": "own", "marks": [["t", 11.5, 79, "1", "k", 28], ["t", 26.5, 79, "2", "b", 28], ["t", 41.5, 79, "3", "b", 28], ["t", 56.5, 79, "4", "b", 28], ["t", 71.5, 79, "5", "b", 28], ["t", 86.5, 79, "6", "b", 28], ["t", 101.5, 79, "7", "b", 28], ["t", 116.5, 79, "8", "b", 28], ["t", 131.5, 79, "9", "b", 28], ["t", 146.5, 79, "10", "b", 28]]}, [{"k": "own", "marks": [["fill", 19, 4, 15, 150, "b"], ["fill", 34, 4, 15, 150, "b"], ["fill", 49, 4, 15, 150, "b"], ["fill", 64, 4, 15, 150, "b"], ["fill", 79, 4, 15, 150, "b"], ["fill", 94, 4, 15, 150, "b"], ["fill", 109, 4, 15, 150, "b"], ["fill", 124, 4, 15, 150, "b"], ["fill", 139, 4, 15, 150, "b"]], "h": 230}, {"k": "eq", "rows": ["0.1 + 0.9 = 1", "1/10 + 9/10 = 1"], "size": 32}]]
  },
  "youdo-1": {
+  "asks": {"n": 4, "3": "How many columns are shaded? How many are white?"},
   "goal": "We find: the shaded part and the white part as decimals.",
   "steps": [
    "The square is 1 whole. Each column is 1 tenth.",
@@ -335,6 +343,7 @@
   "keep": [{"k": "gk", "p": [["fr", [[9, 10, "0.9", "o"], [1, 10, "0.1", "g"]]]]}, {"k": "gk", "p": [["fr", [[9, 10, "", "o"]], {"g": [1]}], ["eq", "9 tenths + 1 tenth = 10 tenths", 30]]}, 2, {"k": "gk", "p": [["opt", [["Yes", "dim"], ["No", "now"]]], ["fr", [[9, 10, "", "o"]], {"g": [1]}], ["eq", "0.9 + 0.1 = {r:1}"]]}]
  },
  "pre-2": {
+  "asks": {"n": 3, "2": "Count the equal parts. How many tenths fill the bar?"},
   "goal": "We find: how many tenths make 1 whole.",
   "steps": [
    "The bar is 1 whole. Each equal part is 1 tenth.",

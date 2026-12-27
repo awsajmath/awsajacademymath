@@ -74,6 +74,7 @@
   "note": "The bar labels are only in the picture; they are taken from the guide and key."
  },
  "ido-1": {
+  "asks": {"n": 5, "1": "Are there any tenths in 4 hundredths?"},
   "goal": "We find: each shaded part as a percent and a decimal. Then we compare.",
   "steps": [
    "Percent means out of 100. A has 4 shaded squares: 4%.",
@@ -108,6 +109,7 @@
   "answer": "0.67 = 67 hundredths = 67%."
  },
  "wedo-1": {
+  "asks": {"n": 4, "1": "What digit goes in the tenths place?"},
   "goal": "We decide: which decimal is equal to 5%?",
   "steps": [
    "5% is 5 out of 100: 5 hundredths.",
@@ -137,6 +139,7 @@
   }
  },
  "wedo-2": {
+  "asks": {"n": 4, "1": "How many hundredths are in 6 tenths?"},
   "goal": "We decide: is Laith right that 0.6 is 6%?",
   "steps": [
    "0.6 is 6 tenths.",
@@ -152,6 +155,7 @@
   "answer": "No. 0.6 = 6 tenths = 60 hundredths = 60%."
  },
  "wedo-3": {
+  "asks": {"n": 4, "1": "What percent is 0.24?"},
   "boxes": ["<", "<", "="],
   "goal": "We find: <, > or = for each pair.",
   "steps": [
@@ -231,6 +235,7 @@
   "answer": "7% = 0.07 and 0.81 = 81%."
  },
  "youdo-3": {
+  "asks": {"n": 4, "1": "Is 0.01 the same as 1% or 10%?"},
   "goal": "We find: <, > or = for each pair.",
   "steps": [
    "Make both percents. 0.2 = 20%. 20% and 20%: equal.",
@@ -297,6 +302,7 @@
   "keep": [{"k": "sq100", "n": [30, 7], "names": ["30%", "7%"]}, [{"k": "sq100", "n": 30, "names": ["30%"]}, {"k": "eq", "rows": ["30/100 = 3/10"]}], [{"k": "sq100", "n": 7, "names": ["7%"]}, {"k": "eq", "rows": ["7/100"]}], [{"k": "sq100", "n": [30, 7], "names": ["30% = 0.3", "7% = 0.07"]}]]
  },
  "exit-1": {
+  "asks": {"n": 4, "1": "How many full columns do we shade for 0.6?"},
   "boxes": ["=", "="],
   "goal": "We find: <, > or = for 0.6 and 60%, and 0.05 and 5%.",
   "steps": [
@@ -315,6 +321,7 @@
   "keep": [{"k": "sq100", "n": [60, 5], "names": ["0.6", "0.05"]}, {"k": "sq100", "n": [60, 5], "names": ["0.6 = 60/100", "0.05"]}, {"k": "sq100", "n": [60, 5], "names": ["0.6 = 60/100", "0.05 = 5/100"]}, [{"k": "sq100", "n": [60, 5], "names": ["0.6 = 60%", "0.05 = 5%"]}, {"k": "eq", "rows": ["0.6 [=] 60%", "0.05 [=] 5%"], "size": 30}]]
  },
  "youdo-4": {
+  "asks": {"n": 5, "1": "Is 0.03 the same as 3% or 30%?"},
   "goal": "We find: the numbers in order, smallest first.",
   "steps": [
    "13% and 30% are percents already.",
@@ -363,6 +370,7 @@
   }
  },
  "youdo-5": {
+  "asks": {"n": 5, "2": "What percent is 0.05? Is it greater than 50%?"},
   "goal": "We decide: which decimals are greater than 50%?",
   "steps": [
    "50% = 0.5. 0.5: equal, not greater. No.",
@@ -396,6 +404,7 @@
   }
  },
  "youdo-7": {
+  "asks": {"n": 5, "2": "Does 4 hundredths have any tenths?"},
   "goal": "We decide: is Saad right that 4% is 0.4?",
   "steps": [
    "Percent means out of 100. 4% is 4 hundredths.",
@@ -460,6 +469,7 @@
   "answer": "460 + 350 = 810."
  },
  "youdo-8": {
+  "asks": {"n": 4, "2": "How many squares do we shade for 8%?"},
   "goal": "We decide: is Hamad right that 0.8 is 8%?",
   "steps": [
    "0.8 is 8 tenths.",
@@ -476,6 +486,7 @@
   "ask": "Hamad says: “0.8 is 8%.” Is Hamad right? {Yes|*No} // 0.8 = [80]%"
  },
  "youdo-9": {
+  "asks": {"n": 4, "1": "Which is less: 0.36 or 63%?"},
   "boxes": [">", "<", "="],
   "goal": "We find: <, > or = for each pair.",
   "steps": [
@@ -499,6 +510,7 @@
   ]
  },
  "youdo-10": {
+  "asks": {"n": 5, "2": "Which 2 percents could go between 25% and 40%?"},
   "goal": "We find: 2 ways that work.",
   "steps": [
    "0.4 is 40%.",

@@ -174,15 +174,6 @@
   },
   {
    "n": 20,
-   "say": "Draw 2 bars of 5 m for the blue rope.",
-   "ask": "How long is the blue rope?",
-   "look_for": {
-    "right": "10 m",
-    "mistake": "Writing 7: adding."
-   }
-  },
-  {
-   "n": 21,
    "say": "Draw 3 bars of 4 for Laith.",
    "ask": "How many cards does Laith have?",
    "look_for": {
@@ -191,12 +182,21 @@
    }
   },
   {
-   "n": 22,
+   "n": 21,
    "say": "Check Khalid's answer with the bar model.",
    "ask": "Is Khalid right?",
    "look_for": {
     "right": "No. 2 × 7 = 14. Khalid added 2.",
     "mistake": "Says yes: thinks twice as many means add 2."
+   }
+  },
+  {
+   "n": 22,
+   "say": "Draw 2 bars of 5 m for the blue rope.",
+   "ask": "How long is the blue rope?",
+   "look_for": {
+    "right": "10 m",
+    "mistake": "Writing 7: adding."
    }
   },
   {
@@ -219,20 +219,20 @@
   },
   {
    "n": 25,
-   "say": "Think about what times as many means: add or multiply.",
-   "ask": "Is Fatima right?",
-   "look_for": {
-    "right": "No. 3 × 4 = 12. 7 is 3 more, not 3 times.",
-    "mistake": "Says yes: thinks 3 times as many means add 3."
-   }
-  },
-  {
-   "n": 26,
    "say": "Draw the red dots first.",
    "ask": "How many dots are in 1 group?",
    "look_for": {
     "right": "2 red 6 blue · 4 red 12 blue. Check: make 1 blue group for the red dots, 3 times.",
     "mistake": "Draws 3 more blue dots, not 3 times as many."
+   }
+  },
+  {
+   "n": 26,
+   "say": "Think about what times as many means: add or multiply.",
+   "ask": "Is Fatima right?",
+   "look_for": {
+    "right": "No. 3 × 4 = 12. 7 is 3 more, not 3 times.",
+    "mistake": "Says yes: thinks 3 times as many means add 3."
    }
   }
  ]

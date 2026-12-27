@@ -219,6 +219,15 @@
   },
   {
    "n": 25,
+   "say": "Let's find all the full glasses.",
+   "ask": "Which glasses are full?",
+   "look_for": {
+    "right": "A and C",
+    "mistake": "Circles only A: stops at the first full glass."
+   }
+  },
+  {
+   "n": 26,
    "say": "Let's find nearly full.",
    "ask": "Which glass is nearly full?",
    "look_for": {
@@ -227,21 +236,12 @@
    }
   },
   {
-   "n": 26,
+   "n": 27,
    "say": "Think of a small thing and a big thing.",
    "ask": "Which one needs more water to be full?",
    "look_for": {
     "right": "Circle the bucket. Cup and bucket, spoon and bath are good answers.",
     "mistake": "Circles the smaller thing."
-   }
-  },
-  {
-   "n": 27,
-   "say": "Let's find all the full glasses.",
-   "ask": "Which glasses are full?",
-   "look_for": {
-    "right": "A and C",
-    "mistake": "Circles only A: stops at the first full glass."
    }
   }
  ]

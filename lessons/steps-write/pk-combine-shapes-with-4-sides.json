@@ -55,6 +55,7 @@
   }
  },
  "ido-1": {
+  "asks": {"n": 4, "3": "What shape did the square make?"},
   "goal": "We find: the shape we see when we fold a square.",
   "steps": [
    "Here is a square.",
@@ -267,6 +268,7 @@
   }
  },
  "youdo-3": {
+  "asks": {"n": 4, "1": "How else can we fold the square?"},
   "goal": "We find: one that works.",
   "steps": [
    "Fold a paper square side to side. Draw the line down.",
@@ -433,6 +435,7 @@
   }
  },
  "youdo-4": {
+  "asks": {"n": 4, "1": "What shape do 2 squares make?"},
   "goal": "We find: one that works.",
   "steps": [
    "Color 2 squares side by side.",

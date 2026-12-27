@@ -1,5 +1,6 @@
 {
  "warm-1": {
+  "asks": {"n": 5, "3": "Which shape is curved all the way around?"},
   "goal": "We find: the shape with no corners.",
   "steps": [
    "Look at each shape.",

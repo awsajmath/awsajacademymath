@@ -14,6 +14,7 @@
   "answer": "7 × 12 = 84."
  },
  "warm-3": {
+  "asks": {"n": 6, "2": "Look at 7. Is it 4 or less, or 5 or more?"},
   "goal": "We find: 4.67 rounded to the nearest tenth.",
   "steps": [
    "Circle the tenths digit: 6.",
@@ -32,6 +33,7 @@
   "answer": "4.67 rounds to 4.7."
  },
  "warm-2": {
+  "asks": {"n": 3, "1": "How many squares do we go up to reach B?"},
   "goal": "We find: the coordinates of B.",
   "steps": [
    "Start at 0. Go across the x-axis to 5, right under B.",
@@ -139,6 +141,7 @@
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  },
  "pre-2": {
+  "asks": {"n": 4, "3": "Which is less: 3 eighths or 5 eighths?"},
   "goal": "We find: the sign between 3/8 and 5/8.",
   "steps": [
    "Draw 2 bars the same length, each in 8 equal parts.",
@@ -357,6 +360,7 @@
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  },
  "youdo-7": {
+  "asks": {"n": 4, "1": "How many twelfths make 3 sixths?"},
   "goal": "We find: 3 ways that work.",
   "steps": [
    "1 third is 4 twelfths. 3 fourths is 9 twelfths.",
@@ -424,6 +428,7 @@
   "answer": "(12 − 4) × 3 = 24."
  },
  "pre-1": {
+  "asks": {"n": 4, "3": "Which is the first number in both lists?"},
   "goal": "We find: the first common multiple of 4 and 6.",
   "steps": [
    "Count in 4s: 4, 8, 12, 16.",
@@ -517,6 +522,7 @@
   }
  },
  "youdo-12": {
+  "asks": {"n": 4, "2": "How many twelfths is 5 sixths?"},
   "goal": "We find: 3 ways that work.",
   "steps": [
    "Try 5 sixths. Use twelfths.",
@@ -534,6 +540,7 @@
   "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["3/4 < 5/? < 1"]}]], "write": [{"k": "eq", "rows": ["3/4 < 5/? < 1"]}, {"k": "eq", "rows": ["3/4 < 5/? < 1"]}, {"k": "eq", "rows": ["3/4 < 5/? < 1"]}, {"k": "eq", "rows": ["3/4 < 5/6 < 1", "3/4 < 7/8 < 1", "3/4 < 4/5 < 1"]}]}
  },
  "exit-1": {
+  "asks": {"n": 3, "1": "Are the parts in 3⁄5 and 2⁄5 the same size?"},
   "goal": "We decide: true or false?",
   "steps": [
    "Think of 3/5 and 2/5. They have the same denominator.",

@@ -183,6 +183,15 @@
   },
   {
    "n": 21,
+   "say": "Change each turn into right angles, then add.",
+   "ask": "How many right angles did Saad turn?",
+   "look_for": {
+    "right": "A quarter turn is 1 right angle, a half turn is 2: 3 in all.",
+    "mistake": "Writes 2: counts the half turn but forgets the quarter turn."
+   }
+  },
+  {
+   "n": 22,
    "say": "Put the checker on the corner.",
    "ask": "Is this a right angle?",
    "look_for": {
@@ -191,7 +200,7 @@
    }
   },
   {
-   "n": 22,
+   "n": 23,
    "say": "Check each corner with the checker.",
    "ask": "How many right angles does the triangle have?",
    "look_for": {
@@ -200,21 +209,12 @@
    }
   },
   {
-   "n": 23,
+   "n": 24,
    "say": "Read each sentence and think about quarter turns.",
    "ask": "Is the third sentence true?",
    "look_for": {
     "right": "True. True. False (it is still a right angle).",
     "mistake": "Circles True for sentence 3: thinks turning changes the angle."
-   }
-  },
-  {
-   "n": 24,
-   "say": "Change each turn into right angles, then add.",
-   "ask": "How many right angles did Saad turn?",
-   "look_for": {
-    "right": "A quarter turn is 1 right angle, a half turn is 2: 3 in all.",
-    "mistake": "Writes 2: counts the half turn but forgets the quarter turn."
    }
   },
   {

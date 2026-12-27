@@ -14,6 +14,7 @@
   "answer": "9 × 7 = 63."
  },
  "warm-2": {
+  "asks": {"n": 6, "2": "Look at 8. Is it 4 or less, or 5 or more?"},
   "goal": "We find: 682 rounded to the nearest 100.",
   "steps": [
    "Circle the hundreds digit: 6.",
@@ -63,6 +64,7 @@
   "fill": ["45", "45"]
  },
  "exit-1": {
+  "asks": {"n": 5, "2": "How many degrees is half a right angle?"},
   "goal": "We find: about how big the angle is.",
   "steps": [
    "Put a paper corner (90°) on the angle, one side on a line.",
@@ -100,6 +102,7 @@
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  },
  "pre-0": {
+  "asks": {"n": 4, "1": "Is the angle bigger or smaller than the corner?"},
   "goal": "We decide: is the angle acute, obtuse or reflex.",
   "steps": [
    "Put a paper corner on the angle, one side on a line.",
@@ -135,6 +138,7 @@
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  },
  "youdo-3": {
+  "asks": {"n": 4, "2": "Is the angle nearer to 45° or to 90°?"},
   "goal": "We find: about how big the angle is.",
   "steps": [
    "Put a paper corner (90°) on the angle, one side on a line.",
@@ -234,6 +238,7 @@
   "mid": {"2": ["3"]}
  },
  "ido-0": {
+  "asks": {"n": 3, "1": "Is the angle more or less than 45°?"},
   "goal": "We find: the best estimate for the angle.",
   "steps": [
    "The angle is less than 90°. It is not 110°.",
@@ -262,6 +267,7 @@
   }
  },
  "wedo-1": {
+  "asks": {"n": 3, "1": "Is it a little or a lot more than 90°?"},
   "goal": "We find: the best estimate for the angle.",
   "steps": [
    "The angle is more than 90°. It is not 10°.",
@@ -317,6 +323,7 @@
   }
  },
  "youdo-1": {
+  "asks": {"n": 3, "1": "Is the angle as big as a straight line?"},
   "goal": "We find: the best estimate for the angle.",
   "steps": [
    "The angle is more than 90°. It is not 60°.",
@@ -345,6 +352,7 @@
   }
  },
  "youdo-2": {
+  "asks": {"n": 3, "1": "Is the angle near 45° or much less?"},
   "goal": "We find: the best estimate for the angle.",
   "steps": [
    "The angle is less than 90°. It is not 100°.",
@@ -402,6 +410,7 @@
   "fill": ["45°"]
  },
  "wedo-2": {
+  "asks": {"n": 3, "1": "Is 150° more or less than 90°?"},
   "goal": "We decide: is this angle about 150°?",
   "steps": [
    "The angle fits inside a right angle. It is less than 90°.",
@@ -429,6 +438,7 @@
   }
  },
  "wedo-3": {
+  "asks": {"n": 4, "1": "Does the arc stop before or after 3 right angles?"},
   "goal": "We find: the best estimate for the angle.",
   "steps": [
    "The arc goes past a straight line. The angle is more than 180°. It is not 100°.",
@@ -458,6 +468,7 @@
   }
  },
  "youdo-6": {
+  "asks": {"n": 4, "1": "What size could an angle a little smaller than 90° be?"},
   "goal": "We find: one that works.",
   "steps": [
    "Think of a right angle. It is 90°.",
@@ -474,6 +485,7 @@
   "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["about ?° about ?°"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["about ?° about ?°"]}], [{"k": "own"}, {"k": "eq", "rows": ["about 80° about ?°"]}], {"k": "own"}, [{"k": "own", "marks": [["line", 76.92, 183, 226.92000000000002, 183.0, "b"], ["line", 76.92, 183, 102.96722665003956, 35.27883704816881, "b"], ["path", "M114.92 183A38 38 0 0 0 83.52 145.58", "r"], ["t", 171.90951094675327, 131.57699122507685, "about 80°", "r", 26], ["line", 458.36, 183, 608.36, 183.0, "b"], ["line", 458.36, 183, 419.5371432346219, 38.11112605663976, "b"], ["path", "M496.36 183A38 38 0 0 0 448.52 146.29", "r"], ["t", 533.8464171970813, 119.53173277670119, "about 105°", "r", 26]]}, {"k": "eq", "rows": ["about 80° about 105°"]}]]}
  },
  "youdo-5": {
+  "asks": {"n": 5, "2": "Is C close to a right angle?"},
   "goal": "We find: all the angles that are about 90°.",
   "steps": [
    "A is just less than a right angle: about 90°.",
@@ -504,6 +516,7 @@
   }
  },
  "youdo-7": {
+  "asks": {"n": 4, "1": "Is this angle wider or narrower than a right angle?"},
   "boxes": ["more", "120"],
   "goal": "We find: why Mo is wrong, and a better estimate.",
   "steps": [
@@ -537,6 +550,7 @@
   "fill": ["120"]
  },
  "exit-0": {
+  "asks": {"n": 4, "1": "Is this angle bigger or smaller than a right angle?"},
   "goal": "We find: the best estimate for the angle.",
   "steps": [
    "Look at the angle. Compare it with a right angle.",

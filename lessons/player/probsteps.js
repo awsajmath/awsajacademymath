@@ -3953,6 +3953,10 @@
       if (both && L) { const seen = (L.text + ' ' + (L.change || '')).replace(/\s*[\/\u2044]\s*/g, '\u2044').replace(/\s+/g, ' ');
         if (!both.split(' = ').every(x => seen.includes(x.replace(/\s+[A-Za-z]+$/, '')))) { const c = L.change || '', a = ansCore(src.answer);
           L.change = c.endsWith(a) ? c.slice(0, c.length - a.length) + both : c ? c + ' · ' + both : both; if (L.say) L.say = L.say.replace(/\s*$/, '') + ' ' + both + '.'; } } } catch (e) { }
+    // a question written for one step (steps-write "asks": {"n": how many steps, "2": the question of the third step}): the class
+    // answers before the step shows. Left out when the steps are not the ones it was written for (lessons/_kit/steps_ask.py)
+    { const Z = src.steps, m = Z.length; if (m > 2 && Z[m - 1].text && Z[m - 1].text === Z[m - 2].text) Z.splice(m - 2, 1); }   // the answer is said once
+    try { const A = src.example ? null : ((src.write || await writeOf(it.q)) || {}).asks; if (A && A.n === src.steps.length) src.steps.forEach((x, i) => { if (A[i]) x.own = A[i]; }); } catch (e) { }
     return it.data;
   }
   // the last step's line in the Guide: ASK is a question, and the reason is what the teacher listens for (it stood in ASK itself)
@@ -4408,7 +4412,10 @@
     let qtext = cs ? (cs.stem + ' \u0001 ' + cs.after).trim() : data.src.prompt;   // \u0001: where the choices go
     // a number sentence with nothing after its = ("10 + 10 + 10 ="; round 6): an answer box there, filled on the last step
     if (!/□/.test(qtext) && !data.src.example && nums(ansCore(data.src.answer || '')).length === 1 && !/[⁄\/%]/.test(qtext + ' ' + (data.src.answer || '')) && /\d\s*[+−\-×÷*]\s*\d[\d\s+−\-×÷*]*=\s*$/.test(qtext.trim())) qtext = qtext.trim() + ' □';
-    qline.innerHTML = `<span class="ps-qt">${stackFr(noteHTML(qtext.replace(/\s*\.\s*\./g, '.').replace(/^[\s.]+|[\s.]+$/g, ''), given, [], false)).replace(/□/g, () => ansBox(boxes[bi], bi++, data))}</span>`;
+    // number sentences on their own lines on the slide ("8 + □ = 15", "7 + □ = 15") come here as one line: each keeps together, with a gap before it
+    qtext = qtext.replace(/(=\s*(?:\d[\d,]*(?:\.\d+)?|□))\s+(?=(?:\d[\d,]*(?:\.\d+)?|□)\s*[+−×÷]\s*(?:\d|□))/g, '$1 \u0002 ');
+    const qh = stackFr(noteHTML(qtext.replace(/\s*\.\s*\./g, '.').replace(/^[\s.]+|[\s.]+$/g, ''), given, [], false)).replace(/□/g, () => ansBox(boxes[bi], bi++, data));
+    qline.innerHTML = `<span class="ps-qt">${qh.split(/\s*\u0002\s*/).map((t, j) => j ? `<span class="ps-eqs">${t}</span>` : t).join(' ')}</span>`;
     if (cs) { const qt = qline.querySelector('.ps-qt'); qt.innerHTML = qt.innerHTML.replace('\u0001', `<span class="ps-chs">${cs.ch.map((t, j) => `<span class="ps-ch" data-i="${j}">${esc(t)}</span>`).join('')}</span>`); }
     // a box after a whole sentence ("Multiply 24 × 15."): room before it, and wide enough to look like a place for the answer
     qline.querySelectorAll('.ps-abox').forEach(b => { const t = b.previousSibling; if (t && t.nodeType === 3 && /[.!?]\s*$/.test(t.data) && b.querySelectorAll(':scope>.jd').length === 1) b.classList.add('ps-after'); });
@@ -5045,6 +5052,7 @@
   function askOf(text, o) {
     if (window.AWSAJ_ASK_OFF) return null;   // checks that go one step a click
     o = o || {}; const t0 = String(text || ''), t = t0.replace(/\u00a0/g, ' '), from = o.from || 0;
+    if (o.own) return from ? null : { text: o.own, res: null, more: [], at: t.length, own: true };   // a question written for this step (steps-write "asks")
     if (o.split) return from ? null : { text: o.split, res: null, more: nums(t.slice(o.split.length)).map(fmt), at: t.length };
     if (/^\s*check\b/i.test(t) || /\b(true|false|wrong|right|correct|mistake|we know)\b/i.test(t)) return null;
     const val = x => String(x).replace(/^(?:QR |\$)/, '').replace(/\u2044/g, '/').replace(/[%\u00b0]$/, ''), said = String(o.said || '').replace(/\u00a0/g, ' ').replace(/\u2044/g, '/'), NV = /\d+ \d+\/\d+|\d+\/\d+|(?:\d{1,3}(?:,\d{3})+|\d+)(?:\.\d+)?/g, vals = x => String(x || '').replace(/\u2044/g, '/').match(NV) || [], P = vals(o.prompt), A = vals(o.ans).concat(nums(o.ans || '').map(fmt));
@@ -5114,8 +5122,8 @@
     cuStop(st);
     k = Math.max(0, Math.min(M - 1, k)); st.k = k;
     const wasAsk = !!st.ask, S0 = data.src.steps, sk = S0[k] || {};
-    const ask = st.ask = first && st.view !== 'all' && !sk.decide && !(MGC[st.it.q] || {})[k] ? askOf(sk.text, { split: sk.split, said: S0.slice(0, k).map(x => x.text).join(' '), prompt: data.src.prompt, ans: ansCore(data.src.answer), known: k < M - 1, last: k === M - 1, from: +first === first ? first : 0 }) : null;
-    const kp = ask && k === M - 1 && k ? k - 1 : k, atEnd = k === M - 1 && !ask;   // the last step asks over the work done so far
+    const ask = st.ask = first && st.view !== 'all' && !sk.decide && !(MGC[st.it.q] || {})[k] ? askOf(sk.text, { own: sk.own, split: sk.split, said: S0.slice(0, k).map(x => x.text).join(' '), prompt: data.src.prompt, ans: ansCore(data.src.answer), known: k < M - 1, last: k === M - 1, from: +first === first ? first : 0 }) : null;
+    const kp = ask && (k === M - 1 || ask.own) && k ? k - 1 : k, atEnd = k === M - 1 && !ask;   // the last step, and a question written by hand, ask over the work done so far
     const part = partOfStep(pl, k), ansNums = nums(ansCore(data.src.answer));   // the answer itself, not its working in brackets
     // the pictures: one per part, up to the current part (a later part shows from its first step)
     const wrap = box.querySelector('.ps-parts');
@@ -5193,7 +5201,7 @@
     if (st.short) shortLook(st);
     const gl = stepGuide(data)[k] || {}, P1 = st.pre && window.AwsajCPA ? st.pre.lines.length : 0;   // the Guide (guide3.js) follows the whole walk: Make it, See it, Write it, Know it
     window.dispatchEvent(new CustomEvent('probsteps:step', { detail: { problem: st.it.q, part: gl.part || part + 1, step: k + 1, total: M, guide: gl,
-      stage: 'write', at: P1 + k + 1, of: P1 ? P1 + M + 1 : M, stAt: k + 1, stOf: M, text: sk.text, ask: ask ? ask.text : '' } }));
+      stage: 'write', at: P1 + k + 1, of: P1 ? P1 + M + 1 : M, stAt: k + 1, stOf: M, text: sk.text, ask: ask ? ask.text : '', own: !!(ask && ask.own) } }));
   }
   // rounding's "You decide" (M14, mockup D from A step 3): Rest or Up, tapped before the next step shows what happens; the
   // choice is answered (Yes, or Look again) and kept while the steps are open
@@ -5420,7 +5428,7 @@
     return on;
   }
   const shOf = (st, k) => Math.max(0, st.grp.findIndex(g => g.indexOf(k) >= 0));
-  const shAsk = (st, k) => { const S0 = st.data.src.steps, M = S0.length; return askOf((S0[k] || {}).text, { split: S0[k].split, said: S0.slice(0, k).map(x => x.text).join(' '), prompt: st.data.src.prompt, ans: ansCore(st.data.src.answer), known: k < M - 1, last: k === M - 1, from: 0 }); };
+  const shAsk = (st, k) => { const S0 = st.data.src.steps, M = S0.length; return askOf((S0[k] || {}).text, { own: S0[k].own, split: S0[k].split, said: S0.slice(0, k).map(x => x.text).join(' '), prompt: st.data.src.prompt, ans: ansCore(st.data.src.answer), known: k < M - 1, last: k === M - 1, from: 0 }); };
   // a card: its question first (when one of its steps asks), else the whole card
   function shGroup(st, g, first) { const G = st.grp[Math.max(0, Math.min(st.grp.length - 1, g))], j = first ? G.find(k => shAsk(st, k)) : null; st.kn = false; st.pi = -1; if (j != null) show(st, j, true); else show(st, G[G.length - 1], false); }
   function shNext(st) {
@@ -5467,7 +5475,9 @@
     st.grp.forEach((G, i) => { if (i > g) return; const now = i === g, K = now ? G.filter(k => k <= st.k) : G;
       C.push(card(P0 + i, shortWords(st, K.map(k => now && st.ask && k === st.k ? st.ask.text : src[k].text), K[K.length - 1] === M - 1 && !(now && st.ask), !now), K[K.length - 1] === M - 1 && !(now && st.ask) ? ' ps-clast' : '')); });
     if (st.kn) { const w = box.querySelector('.ps-big .ps-w'), c = w ? w.cloneNode(true) : null; if (c) c.querySelectorAll('.cpa-tag').forEach(e => e.remove()); K0.innerHTML = c ? `<b class="ps-cn">${N}</b><span class="ps-cb">${c.innerHTML}</span>` : ''; }
-    K0.hidden = !st.kn; box.classList.toggle('ps-shknow', !!st.kn);   // Know it: a strip under the picture and the cards, so every step stays on screen
+    // no Know it card after the answer (exit tickets and others): its reason comes with the last step
+    const why = !st.kn && !st.know && !st.ask && g === st.grp.length - 1 && st.k === M - 1 && window.AwsajCPA && AwsajCPA.whyH ? AwsajCPA.whyH(st) : ''; if (why) K0.innerHTML = `<span class="ps-cb">${why}</span>`;
+    K0.classList.toggle('ps-whyonly', !!why); K0.hidden = !st.kn && !why; box.classList.toggle('ps-shknow', !!st.kn || !!why);   // Know it: a strip under the picture and the cards, so every step stays on screen
     if (at < P0 + st.grp.length - 1) C.push('<li class="ps-cnext" aria-hidden="true"></li>');
     L.innerHTML = C.join('');
     { const pa = box.querySelector('.ps-parts'); box.classList.toggle('ps-shnop', !pa.querySelector('svg, img, table') && !pa.textContent.trim() && !box.querySelector('.ps-cardpic')); }   // no picture: the cards in the middle
@@ -5807,7 +5817,8 @@
     _resolve: q => S.byQ[q] ? resolve(S.byQ[q]).then(d => d ? { inv: (S.inv || {})[q] || '', invSkip: d.src.invSkip || '', key: d.src.example ? '' : String((d.src.keys || [])[0] || ansCore(d.src.pageAns || '')), from: d.src.from, vis: d.model.kind === 'parts' ? d.model.parts.map(x => x && x.vis).join('+') : d.model.kind } : null, () => null) : Promise.resolve(null),
     _boxes: q => S.byQ[q] ? resolve(S.byQ[q]).then(d => d ? { a: d.src.answer, p: d.src.prompt, an: (d.it.boxes || []).map(b => b.an || ''), v: (d.it.boxes || []).map((b, i) => String(ansVal(d, i) || '')) } : null, () => null) : Promise.resolve(null),
     // what every step asks before it answers (checks): {prompt, answer, steps: [{t, ask}]}
-    _asks: q => S.byQ[q] ? resolve(S.byQ[q]).then(d => d ? { prompt: d.src.prompt, answer: d.src.answer, steps: d.src.steps.map((x, k, A) => ({ t: x.text, ask: x.decide ? null : askOf(x.text, { split: x.split, said: A.slice(0, k).map(y => y.text).join(' '), prompt: d.src.prompt, ans: ansCore(d.src.answer), known: k < A.length - 1, last: k === A.length - 1 }) })) } : null, () => null) : Promise.resolve(null),
+    _why: q => S.byQ[q] ? resolve(S.byQ[q]).then(d => d ? String(d.src.why || '') : '', () => '') : Promise.resolve(''),
+    _asks: q => S.byQ[q] ? resolve(S.byQ[q]).then(d => d ? { prompt: d.src.prompt, answer: d.src.answer, steps: d.src.steps.map((x, k, A) => ({ t: x.text, ask: x.decide ? null : askOf(x.text, { own: x.own, split: x.split, said: A.slice(0, k).map(y => y.text).join(' '), prompt: d.src.prompt, ans: ansCore(d.src.answer), known: k < A.length - 1, last: k === A.length - 1 }) })) } : null, () => null) : Promise.resolve(null),
     picBad: () => Object.assign({}, S.picBad || {}), bars: () => Object.assign({}, S.bars || {}), facts: () => Object.assign({}, S.facts || {}),
     unfit: () => S.unfit.slice(), unfitWhy: () => Object.assign({}, S.unfitWhy), guideNew: () => S.guideNew.slice(), dropped: () => S.dropped.slice(),
     list: () => S.list.map(it => ({ q: it.q, kind: it.kind, sources: [it.m ? 'engine' : '', it.paper ? 'paper' : '', it.guide ? 'guide' : ''].filter(Boolean) })),
@@ -5836,8 +5847,8 @@
       S.byQ[q] = it; S.list.push(it);
     });
     const finish = async () => {
-      // no steps in the lesson itself, but checked ones with pictures in steps-write: they are its source (resolve reads them first)
-      for (const it of S.list) if (!(it.m || it.guide || it.paper)) { const w = await writeOf(it.q); it.write = !!(w && (w.pic || L.paper) && (w.steps || []).length); }
+      // no steps in the lesson itself, but checked ones with pictures (or "show": true) in steps-write: they are its source (resolve reads them first)
+      for (const it of S.list) if (!(it.m || it.guide || it.paper)) { const w = await writeOf(it.q); it.write = !!(w && (w.pic || w.show || L.paper) && (w.steps || []).length); }
       S.list = S.list.filter(it => { if (it.m || it.guide || it.paper || it.write || ownSrc(it)) return true; delete S.byQ[it.q]; return false; });
       S.list.forEach(placeButton);
       window.AwsajSteps.ready = true;

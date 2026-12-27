@@ -183,15 +183,6 @@
   },
   {
    "n": 21,
-   "say": "Look at how far the hand goes around the clock.",
-   "ask": "Which turn is it?",
-   "look_for": {
-    "right": "c) three-quarter turn clockwise",
-    "mistake": "Circles b): stops counting the quarters at 6."
-   }
-  },
-  {
-   "n": 22,
    "say": "Count the quarter turns for each one.",
    "ask": "Do 2 quarter turns make a three-quarter turn?",
    "look_for": {
@@ -200,12 +191,21 @@
    }
   },
   {
-   "n": 23,
+   "n": 22,
    "say": "Draw where the arrow faces after turn 1.",
    "ask": "What turn goes from N to S?",
    "look_for": {
     "right": "Quarter turn clockwise, then quarter turn clockwise · three-quarter turn clockwise, then quarter turn counterclockwise. 2 quarter turns counterclockwise work too.",
     "mistake": "Makes 2 half turns. Then it faces N again."
+   }
+  },
+  {
+   "n": 23,
+   "say": "Look at how far the hand goes around the clock.",
+   "ask": "Which turn is it?",
+   "look_for": {
+    "right": "c) three-quarter turn clockwise",
+    "mistake": "Circles b): stops counting the quarters at 6."
    }
   }
  ]

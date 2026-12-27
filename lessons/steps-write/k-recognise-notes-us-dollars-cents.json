@@ -1,5 +1,6 @@
 {
  "warm-1": {
+  "asks": {"n": 4, "3": "Where is the round shape?"},
   "goal": "We find: the circle.",
   "steps": [
    "Look at each shape.",
@@ -17,6 +18,7 @@
   "answer": "The circle is in the middle."
  },
  "warm-3": {
+  "asks": {"n": 3, "1": "Which is less: 1 ten or 2 tens?"},
   "goal": "We find: the greater number, 19 or 23.",
   "steps": [
    "Compare the tens: 1 and 2.",
@@ -32,6 +34,7 @@
   "answer": "23 is the greater number."
  },
  "pre-2": {
+  "asks": {"n": 3, "1": "Which is greater: 5 tens or 1 ten?"},
   "goal": "We find: the smaller number, 50 or 10.",
   "steps": [
    "Compare the tens: 5 and 1.",
@@ -88,6 +91,7 @@
   }
  },
  "warm-2": {
+  "asks": {"n": 3, "2": "What number comes after 13?"},
   "goal": "We find: the number at the arrow.",
   "steps": [
    "Start at 10.",
@@ -168,6 +172,7 @@
   "fill": ["10"]
  },
  "ido-1": {
+  "asks": {"n": 4, "2": "Which is greater: 4 or 5?"},
   "goal": "We decide: which is worth more, A or B?",
   "steps": [
    "A has 4 QR 1 notes. Count: 1, 2, 3, 4. A is 4 riyals.",
@@ -184,6 +189,7 @@
   "answer": "B is worth more. A is 4 riyals and B is 5 riyals."
  },
  "ido-2": {
+  "asks": {"n": 3, "1": "Do we look at number or size?"},
   "goal": "We find: which note is worth more.",
   "steps": [
    "Read the numbers: 5 and 50.",
@@ -215,6 +221,7 @@
   }
  },
  "wedo-0": {
+  "asks": {"n": 4, "1": "Which note is the next smallest?"},
   "goal": "We find: the notes in order, smallest first.",
   "steps": [
    "The smallest number is 1.",
@@ -312,6 +319,7 @@
   "fill": ["10", "10"]
  },
  "wedo-3": {
+  "asks": {"n": 3, "1": "Which notes do we not count?"},
   "goal": "We find: how many QR 10 notes there are.",
   "steps": [
    "Look for 10 on each note.",
@@ -344,6 +352,7 @@
   "fill": ["4"]
  },
  "youdo-0": {
+  "asks": {"n": 3, "2": "What does the last note say?"},
   "goal": "We find: the QR 50 note.",
   "steps": [
    "One note says 5. That is not 50.",
@@ -373,6 +382,7 @@
   }
  },
  "youdo-3": {
+  "asks": {"n": 3, "2": "Which is greater: 10 or 50?"},
   "goal": "We find: which note is worth more.",
   "steps": [
    "Read the numbers: 10 and 50.",
@@ -434,6 +444,7 @@
   "fill": ["5"]
  },
  "youdo-2": {
+  "asks": {"n": 3, "1": "Which notes do we not count?"},
   "goal": "We find: how many QR 1 notes there are.",
   "steps": [
    "Look for 1 on each note.",
@@ -466,6 +477,7 @@
   "fill": ["3"]
  },
  "youdo-4": {
+  "asks": {"n": 3, "2": "Which is less: 10 or 1?"},
   "goal": "We find: which note is worth less.",
   "steps": [
    "Read the numbers: 10 and 1.",
@@ -496,6 +508,7 @@
   }
  },
  "youdo-5": {
+  "asks": {"n": 4, "1": "Which note is the greatest?"},
   "goal": "We find: the notes in order, greatest first.",
   "steps": [
    "Read the numbers: 5, 50, 1.",
@@ -535,6 +548,7 @@
   "fill": ["5", "1"]
  },
  "youdo-6": {
+  "asks": {"n": 3, "2": "Does any note say 30?"},
   "goal": "We decide: is there a QR 30 note?",
   "steps": [
    "Read the notes here: 1, 5, 10, 50.",
@@ -564,6 +578,7 @@
   }
  },
  "youdo-7": {
+  "asks": {"n": 3, "0": "How much do 2 QR 5 notes make?"},
   "goal": "We decide: is Lulwa right?",
   "steps": [
    "Lulwa has two QR 5 notes: 5 + 5 = 10.",
@@ -595,6 +610,7 @@
   }
  },
  "exit-1": {
+  "asks": {"n": 3, "1": "Which number is the smallest now?"},
   "goal": "We find: the notes in order, smallest first.",
   "steps": [
    "The smallest number is 1. Write 1 first.",
@@ -649,6 +665,7 @@
   "keep": [{"k": "own", "marks": [["ring", -8, -8, 144, 88], ["t", 64, 100, "QR 10", "b", 26]], "crop": [-12, -12, 324, 288]}, {"k": "own", "marks": [["t", 64, 96, "QR 10", "b", 26], ["t", 168, 36, "1", "b", 26], ["t", 168, 114, "2", "b", 26], ["t", 168, 192, "3", "b", 26]]}, {"k": "bar", "rows": [{"lab": "A", "parts": [[10, "QR 10", "g"]]}, {"lab": "B", "parts": [[3, "QR 3", "y"]]}]}, {"k": "own", "marks": [["ring", -14, -12, 156, 290], ["t", 64, 96, "QR 10", "b", 26]], "crop": [-18, -16, 336, 298]}]
  },
  "youdo-8": {
+  "asks": {"n": 3, "1": "Which notes do we not count?"},
   "goal": "We find: how many QR 50 notes there are.",
   "steps": [
    "Look for 50 on each note.",
@@ -668,6 +685,7 @@
   ]
  },
  "youdo-9": {
+  "asks": {"n": 4, "1": "Which is greater: 5 or 10?"},
   "goal": "We find: 3 ways that work.",
   "steps": [
    "Pick cards 5 and 10.",
@@ -685,6 +703,7 @@
   "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, [{"k": "own"}, {"k": "eq", "rows": ["QR 10 is worth more than QR 5.", "QR 50 is worth more than QR 10.", "QR 5 is worth more than QR 1."]}]]}
  },
  "youdo-10": {
+  "asks": {"n": 4, "2": "Is 3 more or less than 5?"},
   "goal": "We find: one that works.",
   "steps": [
    "Draw 3 QR 1 notes.",

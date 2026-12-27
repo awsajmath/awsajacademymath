@@ -1,10 +1,11 @@
 {
  "warm-1": {
+  "asks": {"n": 3, "2": "How many corners does a triangle have?"},
   "goal": "We find: the triangle.",
   "steps": [
    "Look at the 3 shapes.",
    "Dot the corners. Count them.",
-   "So the triangle has 3 sides. Circle it."
+   "So the triangle has 3 corners. Circle it."
   ],
   "why": "A triangle has 3 sides and 3 corners.",
   "say": [
@@ -123,6 +124,7 @@
   }
  },
  "pre-1": {
+  "asks": {"n": 3, "2": "Which ten frame is full?"},
   "goal": "We find: the ten frame with 10.",
   "steps": [
    "Look at the 2 ten frames.",
@@ -469,6 +471,7 @@
   }
  },
  "youdo-4": {
+  "asks": {"n": 3, "2": "How many groups have 10?"},
   "goal": "We find: every group of 10.",
   "steps": [
    "Look at the 3 groups of buttons.",
@@ -494,6 +497,7 @@
   }
  },
  "youdo-5": {
+  "asks": {"n": 4, "1": "How else can 10 dots look?"},
   "goal": "We find: one that works.",
   "steps": [
    "Draw 10 dots in 2 rows.",
@@ -511,6 +515,7 @@
   "pic": {"first": true, "see": [], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, {"k": "own", "marks": [["paint", "M30 85a19 19 0 1 0 38 0a19 19 0 1 0 -38 0z", "r"], ["paint", "M84 85a19 19 0 1 0 38 0a19 19 0 1 0 -38 0z", "r"], ["paint", "M138 85a19 19 0 1 0 38 0a19 19 0 1 0 -38 0z", "r"], ["paint", "M192 85a19 19 0 1 0 38 0a19 19 0 1 0 -38 0z", "r"], ["paint", "M246 85a19 19 0 1 0 38 0a19 19 0 1 0 -38 0z", "r"], ["paint", "M30 145a19 19 0 1 0 38 0a19 19 0 1 0 -38 0z", "r"], ["paint", "M84 145a19 19 0 1 0 38 0a19 19 0 1 0 -38 0z", "r"], ["paint", "M138 145a19 19 0 1 0 38 0a19 19 0 1 0 -38 0z", "r"], ["paint", "M192 145a19 19 0 1 0 38 0a19 19 0 1 0 -38 0z", "r"], ["paint", "M246 145a19 19 0 1 0 38 0a19 19 0 1 0 -38 0z", "r"], ["paint", "M464 43a19 19 0 1 0 38 0a19 19 0 1 0 -38 0z", "r"], ["paint", "M437 91a19 19 0 1 0 38 0a19 19 0 1 0 -38 0z", "r"], ["paint", "M491 91a19 19 0 1 0 38 0a19 19 0 1 0 -38 0z", "r"], ["paint", "M410 139a19 19 0 1 0 38 0a19 19 0 1 0 -38 0z", "r"], ["paint", "M464 139a19 19 0 1 0 38 0a19 19 0 1 0 -38 0z", "r"], ["paint", "M518 139a19 19 0 1 0 38 0a19 19 0 1 0 -38 0z", "r"], ["paint", "M383 187a19 19 0 1 0 38 0a19 19 0 1 0 -38 0z", "r"], ["paint", "M437 187a19 19 0 1 0 38 0a19 19 0 1 0 -38 0z", "r"], ["paint", "M491 187a19 19 0 1 0 38 0a19 19 0 1 0 -38 0z", "r"], ["paint", "M545 187a19 19 0 1 0 38 0a19 19 0 1 0 -38 0z", "r"]]}]}
  },
  "youdo-6": {
+  "asks": {"n": 4, "1": "7 and how many more make 10?"},
   "goal": "We find: one that works.",
   "steps": [
    "Draw 7 dots here.",

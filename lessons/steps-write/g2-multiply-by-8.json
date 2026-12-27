@@ -125,6 +125,7 @@
   "answer": "5 × 2 = 10."
  },
  "ido-0": {
+  "asks": {"n": 4, "1": "How can we write 4 bags of 8 apples with ×?"},
   "goal": "We find: 4 bags, 8 apples in each bag. How many apples?",
   "steps": [
    "4 bags. 8 apples in each bag.",
@@ -141,6 +142,7 @@
   "answer": "There are 32 apples."
  },
  "ido-1": {
+  "asks": {"n": 4, "2": "There are 5 parts of 8. How do we find the whole?"},
   "goal": "We find: the whole of the bar model.",
   "steps": [
    "Count the parts: 5.",
@@ -189,6 +191,7 @@
   "answer": "2 × 8 = 16."
  },
  "wedo-1": {
+  "asks": {"n": 4, "1": "Count in 8s, 6 times. What numbers do you say?"},
   "goal": "We find: how many counters?",
   "steps": [
    "There are 6 groups of 8.",
@@ -240,6 +243,7 @@
   "answer": "Rashid has 48 seeds."
  },
  "youdo-0": {
+  "asks": {"n": 3, "1": "Count in 8s, 2 times. What numbers do you say?"},
   "goal": "We find: how many counters?",
   "steps": [
    "There are 2 groups of 8.",
@@ -255,6 +259,7 @@
   "answer": "There are 16 counters."
  },
  "youdo-1": {
+  "asks": {"n": 4, "2": "There are 3 parts of 8. How do we find the whole?"},
   "goal": "We find: the whole of the bar model.",
   "steps": [
    "Count the parts: 3.",
@@ -303,6 +308,7 @@
   "answer": "4 × 4 = 16 and 4 × 8 = 32."
  },
  "youdo-4": {
+  "asks": {"n": 4, "1": "How can we write the legs of 3 spiders with ×?"},
   "goal": "We find: a spider has 8 legs. How many legs do 3 spiders have?",
   "steps": [
    "1 spider has 8 legs. There are 3 spiders.",
@@ -319,6 +325,7 @@
   "answer": "3 spiders have 24 legs."
  },
  "youdo-5": {
+  "asks": {"n": 4, "1": "What happens when we turn the array around?"},
   "goal": "We decide: which is the same as 7 × 8? Circle a, b or c.",
   "steps": [
    "a) 7 + 8? No. That is adding: 15.",
@@ -335,6 +342,7 @@
   "answer": "8 × 7 is the same as 7 × 8, so the answer is b) 8 × 7."
  },
  "youdo-6": {
+  "asks": {"n": 4, "2": "Count in 8s, 6 times. Do you get 42?"},
   "goal": "We decide: true or false: 2 × 8 = 16, 8 × 3 = 3 × 8, 6 × 8 = 42.",
   "steps": [
    "Check 2 × 8. Count in 8s: 8, 16. True.",
@@ -351,6 +359,7 @@
   "answer": "2 × 8 = 16 is true, 8 × 3 = 3 × 8 is true, and 6 × 8 = 42 is false."
  },
  "youdo-7": {
+  "asks": {"n": 4, "2": "Do 24 dates fit the rule: fewer than 40?"},
   "goal": "We find: 3 ways that work.",
   "steps": [
    "Pick 3 bags.",

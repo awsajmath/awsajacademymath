@@ -174,15 +174,6 @@
   },
   {
    "n": 20,
-   "say": "Change 1 day into hours first.",
-   "ask": "Is 1 day more or less than 20 hours?",
-   "look_for": {
-    "right": "> (1 day is 24 hours)",
-    "mistake": "Writes <: compares 1 and 20."
-   }
-  },
-  {
-   "n": 21,
    "say": "Think about which takes more time.",
    "ask": "Which activity takes longer?",
    "look_for": {
@@ -191,12 +182,21 @@
    }
   },
   {
-   "n": 22,
+   "n": 21,
    "say": "Change each time to seconds first.",
    "ask": "Which time is the shortest?",
    "look_for": {
     "right": "B, A, C",
     "mistake": "Writes B, C, A: orders the numbers 1, 2, 80 and ignores the units."
+   }
+  },
+  {
+   "n": 22,
+   "say": "Change 1 day into hours first.",
+   "ask": "Is 1 day more or less than 20 hours?",
+   "look_for": {
+    "right": "> (1 day is 24 hours)",
+    "mistake": "Writes <: compares 1 and 20."
    }
   },
   {
@@ -219,20 +219,20 @@
   },
   {
    "n": 25,
-   "say": "Change each time to seconds first.",
-   "ask": "Which time is the shortest?",
-   "look_for": {
-    "right": "B, C, A",
-    "mistake": "Writes A, B, C: orders 2, 90, 100 and ignores the units."
-   }
-  },
-  {
-   "n": 26,
    "say": "Change 3 days into hours first.",
    "ask": "Is 3 days longer than 70 hours?",
    "look_for": {
     "right": "True. 3 days = 72 hours. 72 > 70.",
     "mistake": "Circles False: compares 3 and 70."
+   }
+  },
+  {
+   "n": 26,
+   "say": "Change each time to seconds first.",
+   "ask": "Which time is the shortest?",
+   "look_for": {
+    "right": "B, C, A",
+    "mistake": "Writes A, B, C: orders 2, 90, 100 and ignores the units."
    }
   },
   {

@@ -210,20 +210,20 @@
   },
   {
    "n": 24,
-   "say": "A riyal is worth more than a dirham.",
-   "ask": "Which is more, QR 3 or 30 dh?",
-   "look_for": {
-    "right": "Ali (a riyal is worth more than a dirham)",
-    "mistake": "Picks Sara because 30 is bigger than 3."
-   }
-  },
-  {
-   "n": 25,
    "say": "Count the value, not the coins.",
    "ask": "How much is in B?",
    "look_for": {
     "right": "No: A is 20 dh, B is 35 dh",
     "mistake": "Agrees with Badr because A has more coins."
+   }
+  },
+  {
+   "n": 25,
+   "say": "A riyal is worth more than a dirham.",
+   "ask": "Which is more, QR 3 or 30 dh?",
+   "look_for": {
+    "right": "Ali (a riyal is worth more than a dirham)",
+    "mistake": "Picks Sara because 30 is bigger than 3."
    }
   },
   {

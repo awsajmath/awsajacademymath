@@ -1,5 +1,6 @@
 {
  "warm-0": {
+  "asks": {"n": 8, "6": "We counted 5 sides. What number comes next?"},
   "goal": "We find: how many sides a hexagon has.",
   "steps": [
    "Put a finger on one side of the hexagon. Mark it.",
@@ -14,6 +15,7 @@
   "answer": "A hexagon has 6 sides."
  },
  "ido-0": {
+  "asks": {"n": 5, "2": "Which column is the first with different digits?"},
   "goal": "We find: <, > or = for 110,010 and 102,320.",
   "steps": [
    "Line up the digits. Start at the left.",
@@ -31,6 +33,7 @@
   "answer": "110,010 > 102,320."
  },
  "ido-1": {
+  "asks": {"n": 5, "2": "Look at the other numbers. Which columns are the same?"},
   "goal": "We find: the numbers in order, greatest first.",
   "steps": [
    "Line up the digits. Start at the left.",
@@ -49,6 +52,7 @@
   "note": "Some numbers are only in the card picture or choice chips."
  },
  "wedo-0": {
+  "asks": {"n": 5, "3": "Which is less: 2 thousands or 6 thousands?"},
   "goal": "We find: <, > or = for 382,145 and 386,145.",
   "steps": [
    "Line up the digits. Start at the left.",
@@ -66,6 +70,7 @@
   "answer": "382,145 < 386,145."
  },
  "wedo-1": {
+  "asks": {"n": 5, "1": "Which columns have the same digits in both numbers?"},
   "goal": "We find: <, > or = for 477,380 and 477,308.",
   "steps": [
    "Line up the digits. Start at the left.",
@@ -83,6 +88,7 @@
   "answer": "477,380 > 477,308."
  },
  "wedo-2": {
+  "asks": {"n": 4, "2": "96,121 and 96,211: which has fewer hundreds?"},
   "goal": "We find: <, > or = for each pair.",
   "steps": [
    "Line up the digits. Start at the left.",
@@ -99,6 +105,7 @@
   "answer": "726,189 > 725,189 and 96,121 < 96,211."
  },
  "wedo-3": {
+  "asks": {"n": 4, "1": "Which number has no hundred thousands?"},
   "goal": "We find: < or > for 100,001 and 64,032.",
   "steps": [
    "Count the digits: 100,001 has 6. 64,032 has 5.",
@@ -115,6 +122,7 @@
   "answer": "100,001 > 64,032."
  },
  "youdo-0": {
+  "asks": {"n": 5, "2": "Which column is the first with different digits?"},
   "goal": "We find: <, > or = for 365,008 and 356,008.",
   "steps": [
    "Line up the digits. Start at the left.",
@@ -132,6 +140,7 @@
   "answer": "365,008 > 356,008."
  },
  "youdo-1": {
+  "asks": {"n": 4, "2": "Which has no ten thousands: 8,999 or 10,000?"},
   "goal": "We find: <, > or = for each pair.",
   "steps": [
    "Line up the digits. Start at the left.",
@@ -148,6 +157,7 @@
   "answer": "52,400 > 52,040 and 8,999 < 10,000."
  },
  "exit-0": {
+  "asks": {"n": 4, "1": "Which has fewer hundreds: 538,204 or 538,402?"},
   "goal": "We find: <, > or = for each pair.",
   "steps": [
    "Line up the digits. Start at the left.",
@@ -166,6 +176,7 @@
   "keep": [-1, -1, -1, -1]
  },
  "exit-1": {
+  "asks": {"n": 4, "2": "50,500 and 55,000: which column do we compare?"},
   "goal": "We find: the numbers in order, smallest first.",
   "steps": [
    "Line up the digits. Start at the left.",
@@ -184,6 +195,7 @@
   "keep": [-1, -1, -1, -1]
  },
  "youdo-3": {
+  "asks": {"n": 5, "2": "What number is 40,000 + 6?"},
   "goal": "We find: <, > or = for each pair.",
   "steps": [
    "Line up the places. Find the first place that is different.",
@@ -202,6 +214,7 @@
   "pic": {"fp": "y94qml", "make": [["Build 599,999 with counters. Add 1 more to the ones.", {"k": "pv", "cols": "HTh TTh Th H T O", "cnt": [{"HTh": 5, "TTh": 9, "Th": 9, "H": 9, "T": 9, "O": 10}], "add": {"O": 1}, "hl": ["O"]}], ["Exchange 10 for 1 in every column. Now you have 6 hundred thousands. Which number came after?", {"k": "pv", "cols": "HTh TTh Th H T O", "cnt": [{"HTh": 6}], "add": {"HTh": 1}, "hl": ["HTh"]}], ["Second pair. Take 4 ten thousands and 6 ones. This is 40,000 + 6.", {"k": "pv", "cols": "TTh Th H T O", "cnt": [{"TTh": 4, "O": 6}]}], ["Build 40,006 under it. Is any column different?", {"k": "pv", "cols": "TTh Th H T O", "cnt": [{"TTh": 4, "O": 6}, {"TTh": 4, "O": 6}]}]], "see": [["First pair. Line up the ones. Compare hundred thousands: 6 and 5.", {"k": "pv", "cols": "HTh TTh Th H T O", "rows": ["600,000", "599,999"], "hl": ["HTh"]}], ["Check on a number line. Which number is further right?", {"k": "line", "lo": 599995, "hi": 600005, "step": 1, "lab": [599995, 600005], "pts": [[599999, "599,999", "b"], [600000, "600,000"]]}], ["Second pair. Write 40,000 and 6 in one chart. The 6 goes in the ones.", {"k": "pv", "cols": "TTh Th H T O", "rows": ["40,000", "6"], "hl": ["TTh", "O"]}], ["Now write the 2 sides of the second pair, one under the other. Compare every column.", {"k": "pv", "cols": "TTh Th H T O", "rows": [["left side", "40,006"], ["right side", "40,006"]]}], ["So write <, > or = in each box.", {"k": "eq", "rows": ["600,000 ? 599,999", "40,000 + 6 ? 40,006"]}]]}
  },
  "youdo-4": {
+  "asks": {"n": 4, "2": "Which column is different in 100,010 and 100,001?"},
   "goal": "We find: the greatest number.",
   "steps": [
    "Line up the digits. Start at the left.",
@@ -218,6 +231,7 @@
   "answer": "100,010 is the greatest number."
  },
  "youdo-5": {
+  "asks": {"n": 5, "2": "Which has no hundred thousands: 54,321 or 543,210?"},
   "goal": "We decide: is each one true or false?",
   "steps": [
    "Line up the digits. Start at the left.",
@@ -264,6 +278,7 @@
   "answer": "8 × 7 = 56."
  },
  "wedo-4": {
+  "asks": {"n": 4, "1": "Which number has ten thousands? How many?"},
   "goal": "We decide: is Dana right that 7,489 > 74,890?",
   "steps": [
    "Dana compared the thousands, 7 and 4. Start at the greatest place.",
@@ -301,6 +316,7 @@
   }
  },
  "youdo-2": {
+  "asks": {"n": 5, "2": "Compare the tens. Which is less: 7,096 or 7,069?"},
   "goal": "We find: the numbers in order, smallest first.",
   "steps": [
    "Line up the digits. Start at the left.",
@@ -319,6 +335,7 @@
   "note": "Some numbers are only in the card picture or choice chips."
  },
  "youdo-6": {
+  "asks": {"n": 3, "1": "Which 6-digit number is less than 101,000?"},
   "goal": "We find: 2 ways that work.",
   "steps": [
    "The first number is more than 99,000 and has 5 digits: 99,500.",
@@ -335,6 +352,7 @@
   "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["99,000 < 99,500 < ? < 101,000"]}]], "write": [{"k": "eq", "rows": ["99,000 < 99,500 < ? < 101,000"]}, {"k": "eq", "rows": ["99,000 < 99,500 < 100,200 < 101,000"]}, {"k": "eq", "rows": ["99,000 < 99,500 < 100,200 < 101,000", "99,000 < 99,999 < 100,001 < 101,000"]}]}
  },
  "youdo-7": {
+  "asks": {"n": 4, "2": "Which column is the first with different digits?"},
   "goal": "We decide: is Mariam right that 318,240 is less than 318,420?",
   "steps": [
    "Line up the places.",
@@ -410,6 +428,7 @@
   "answer": "612 − 348 = 264."
  },
  "pre-0": {
+  "asks": {"n": 3, "1": "Which number has a thousand?"},
   "goal": "We find: < or > for 1,003 and 978.",
   "steps": [
    "Count the digits. 1,003 has 4 digits. 978 has 3 digits.",
@@ -457,6 +476,7 @@
   "fill": ["0", "2", "1", "5", "1"]
  },
  "youdo-8": {
+  "asks": {"n": 4, "1": "7 or more is too big. Which digit works?"},
   "goal": "We find: 3 ways that work.",
   "steps": [
    "The second number is less than 370,000, so the digit is not 7 or more.",

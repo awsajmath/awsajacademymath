@@ -192,6 +192,24 @@
   },
   {
    "n": 22,
+   "say": "Let's circle 4 balls and count the rest.",
+   "ask": "How many balls are not circled?",
+   "look_for": {
+    "right": "4 circled; 5 not circled",
+    "mistake": "Writes 9: counts all the balls."
+   }
+  },
+  {
+   "n": 23,
+   "say": "Noor must count out 4 but takes all the cubes.",
+   "ask": "Is it true or false?",
+   "look_for": {
+    "right": "False. Noor needs only 4 cubes.",
+    "mistake": "Circles True: thinks taking all the cubes is fine."
+   }
+  },
+  {
+   "n": 24,
    "say": "Let's count the frogs and write the number.",
    "ask": "What is the number?",
    "look_for": {
@@ -200,30 +218,12 @@
    }
   },
   {
-   "n": 23,
-   "say": "Let's count apples and write the number.",
-   "ask": "What is the number?",
-   "look_for": {
-    "right": "7",
-    "mistake": "Writes 4 (one row)."
-   }
-  },
-  {
-   "n": 24,
+   "n": 25,
    "say": "Let's circle 6 cars.",
    "ask": "Can you circle 6 cars?",
    "look_for": {
     "right": "6 cars circled; 6",
     "mistake": "Circles all 9 cars."
-   }
-  },
-  {
-   "n": 25,
-   "say": "Let's circle 4 balls and count the rest.",
-   "ask": "How many balls are not circled?",
-   "look_for": {
-    "right": "4 circled; 5 not circled",
-    "mistake": "Writes 9: counts all the balls."
    }
   },
   {
@@ -237,20 +237,20 @@
   },
   {
    "n": 27,
+   "say": "Let's count apples and write the number.",
+   "ask": "What is the number?",
+   "look_for": {
+    "right": "7",
+    "mistake": "Writes 4 (one row)."
+   }
+  },
+  {
+   "n": 28,
    "say": "Count 3 balls. Then stop.",
    "ask": "Did you pick a new group of 3?",
    "look_for": {
     "right": "Any 3 balls, but not the same 3 in both boxes.",
     "mistake": "Does not stop at 3."
-   }
-  },
-  {
-   "n": 28,
-   "say": "Noor must count out 4 but takes all the cubes.",
-   "ask": "Is it true or false?",
-   "look_for": {
-    "right": "False. Noor needs only 4 cubes.",
-    "mistake": "Circles True: thinks taking all the cubes is fine."
    }
   }
  ]

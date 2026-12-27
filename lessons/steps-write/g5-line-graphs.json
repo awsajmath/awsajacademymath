@@ -1,20 +1,19 @@
 {
  "warm-1": {
-  "goal": "We find: 180 − 40 = ?",
+  "goal": "We find: the other angle.",
   "steps": [
-   "180 is 18 tens. 40 is 4 tens.",
-   "Think 18 − 4 = 14.",
-   "14 tens is 140.",
-   "So 180 − 40 = 140."
+   "Angles on a straight line make 180°.",
+   "One angle is 40°. Take 40 from 180.",
+   "180 − 40 = 140.",
+   "So the other angle is 140°."
   ],
-  "why": "18 − 4 = 14, so 18 tens − 4 tens = 14 tens.",
+  "why": "40° and 140° make 180°.",
   "say": [
-   "180 is 18 tens.",
-   "40 is 4 tens.",
-   "18 − 4 = 14.",
-   "180 − 40 = 140."
+   "A straight line is 180°.",
+   "180 − 40 = 140.",
+   "The other angle is 140°."
   ],
-  "answer": "180 − 40 = 140."
+  "answer": "The other angle is 140°."
  },
  "warm-0": {
   "goal": "We find: 11 × 7 = ?",
@@ -82,6 +81,7 @@
   "answer": "2,476 + 3,859 = 6,335."
  },
  "exit-0": {
+  "asks": {"n": 4, "3": "How many km does the line show at 5 hours?"},
   "goal": "We find: how far the bike has gone after 5 hours.",
   "steps": [
    "Find 5 hours at the bottom. Go up to the line.",
@@ -121,6 +121,7 @@
   "seePics": [{"k": "own", "h": 330, "marks": [["ring", 264.3, 8.3, 111.6, 32.2], ["ring", 142.7, 8.3, 80.4, 32.2]]}, {"k": "own", "h": 330, "marks": [["ring", 237.0, 336.4, 73.3, 43.0], ["line", 273.7, 333.7, 273.7, 266.2, "o"], ["arrow", 273.7, 266.2, 102.7, 266.2], ["dot", 273.7, 266.2, "r"], ["t", 240.6, 289.1, "10", "k", 25]]}, {"k": "own", "h": 330, "marks": [["dot", 273.7, 266.2, "r"], ["t", 240.6, 289.1, "10", "k", 25], ["ring", 237.0, 336.4, 73.3, 43.0], ["line", 273.7, 333.7, 273.7, 165.0, "o"], ["arrow", 273.7, 165.0, 102.7, 165.0], ["dot", 273.7, 165.0, "r"], ["t", 278.8, 135.7, "25", "k", 25]]}, [{"k": "own", "h": 330, "marks": [["ring", 237.0, 336.4, 73.3, 43.0], ["line", 273.7, 333.7, 273.7, 266.2, "o"], ["arrow", 273.7, 266.2, 102.7, 266.2], ["dot", 273.7, 266.2, "r"], ["t", 240.6, 289.1, "10", "k", 25], ["ring", 237.0, 336.4, 73.3, 43.0], ["line", 273.7, 333.7, 273.7, 165.0, "o"], ["arrow", 273.7, 165.0, 102.7, 165.0], ["dot", 273.7, 165.0, "r"], ["t", 278.8, 135.7, "25", "k", 25]]}, {"k": "eq", "rows": ["25 − 10"]}], [{"k": "own", "h": 330, "marks": [["dot", 273.7, 266.2, "r"], ["t", 240.6, 289.1, "10", "k", 25], ["dot", 273.7, 165.0, "r"], ["t", 278.8, 135.7, "25", "k", 25], ["line", 273.7, 266.2, 273.7, 165.0, "r"], ["dot", 273.7, 266.2, "r"], ["dot", 273.7, 165.0, "r"], ["t", 317.0, 215.6, "?", "r", 30]]}, {"k": "eq", "rows": ["25 − 10 = ?"]}], [{"k": "own", "h": 330, "marks": [["dot", 273.7, 266.2, "r"], ["t", 240.6, 289.1, "10", "k", 25], ["dot", 273.7, 165.0, "r"], ["t", 278.8, 135.7, "25", "k", 25], ["line", 273.7, 266.2, 273.7, 165.0, "r"], ["dot", 273.7, 266.2, "r"], ["dot", 273.7, 165.0, "r"], ["t", 317.0, 215.6, "?", "r", 30]]}, {"k": "eq", "rows": ["25 − 10 = ?"]}]]
  },
  "ido-0": {
+  "asks": {"n": 4, "3": "How many km does the line show at 2 hours?"},
   "goal": "We find: how far the bike has gone after 2 hours.",
   "steps": [
    "Find 2 hours at the bottom. Go up to the line.",
@@ -172,6 +173,7 @@
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  },
  "youdo-0": {
+  "asks": {"n": 4, "1": "How much does the scale go up each time?"},
   "goal": "We find: how far the bike has gone after 1 hour.",
   "steps": [
    "Find 1 hour at the bottom. Go up to the line.",
@@ -267,6 +269,7 @@
   "fill": ["20", "20", "20", "20"]
  },
  "pre-0": {
+  "asks": {"n": 3, "1": "How far up do we go to reach P?"},
   "goal": "We find: the coordinates of point P.",
   "steps": [
    "Start at 0. Go across 2.",
@@ -330,6 +333,7 @@
   }
  },
  "wedo-2": {
+  "asks": {"n": 4, "2": "How many liters does the line show at 3 minutes?"},
   "goal": "We decide: does the tank have 30 liters after 3 minutes?",
   "steps": [
    "Find 3 minutes at the bottom.",
@@ -361,6 +365,7 @@
   }
  },
  "wedo-3": {
+  "asks": {"n": 5, "2": "How far up do we go for Day 4?"},
   "goal": "We find: the missing number in the table and the last 2 points on the graph.",
   "steps": [
    "Find Day 3 on the graph. Go up to the point, then across. It is 7 km.",
@@ -380,6 +385,7 @@
   "ask": "Read the graph. Fill in the table. Draw the last 2 points. Join them in order."
  },
  "youdo-6": {
+  "asks": {"n": 4, "3": "What does the line look like when the bike stops?"},
   "goal": "We find: one that works.",
   "steps": [
    "Start at 0 hours and 0 km.",
@@ -430,6 +436,7 @@
   }
  },
  "youdo-5": {
+  "asks": {"n": 4, "3": "Which month is under the point at 15°C?"},
   "goal": "We find: the month when London is 15°C.",
   "steps": [
    "London is the blue line.",

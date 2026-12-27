@@ -375,6 +375,7 @@
     const t = String(W.ask || W.text || '').replace(/\u00a0/g, ' ').trim(), sg = STG[W.stage], lab = `${sg[0]} · step ${W.at} of ${W.of}`;
     const R = { ask: '', askFrom: 'step', ok: '', ok2: '', okFrom: 'step', no: '', stepLab: lab, step: true };
     if (W.stage === 'know') return Object.assign(R, { say: 'Say it with me.', ask: 'How do you know?', ok: tidy(W.why || '') });
+    if (W.own) return Object.assign(R, { say: 'Think first. Then tell a partner.', ask: tidy(t) });   // a question written for this step: the class talks before the answer shows
     let a = ''; if (W.ask) a = askEq(t); else for (const [re, q] of ASKS) { const m = /\bnot (it |them )?count\b/i.test(t) && /count/.test(re) ? null : re.exec(t); if (m) { a = typeof q === 'string' ? q : q(t, m); break; } }
     return Object.assign(R, { say: tidy(t), ask: a || (W.stage === 'make' ? 'What does this show in our problem?' : 'How does the picture help us?') });
   }
@@ -835,10 +836,11 @@
     const keep = S.filter((t, i) => { const W = [...stems(t)]; return i === S.length - 1 || /^(yes|no|true|false)\b/i.test(t) || W.filter(w => said.has(w)).length < W.length * .6; });
     return keep.length < S.length ? keep.join(' ') : ok;
   }
-  function mustCard(L, h, lab) {
+  // mat: the problem's Materials line, only when it needs something; mustTop puts the buttons and Best tools over it (Tim, 27 Dec)
+  function mustCard(L, h, lab, mat) {
     const M = mustLines(L, h), d = document.createElement('div'); d.className = 'g3own g3must'; d.dataset.words = M.words;
     let first = true; const box = (c, name, body) => { const t = `<div class="g3l g3m-${c}"><span class="g3k">${name}</span>${first ? lab : ''}${body}</div>`; first = false; return t; };
-    d.innerHTML = (L.stepLab ? `<div class="g3stepl" aria-live="polite">${esc(L.stepLab)}</div>` : '') +
+    d.innerHTML = (mat ? `<p class="g3mmat"><b>Materials</b> <span>${esc(mat)}</span></p>` : '') + (L.stepLab ? `<div class="g3stepl" aria-live="polite">${esc(L.stepLab)}</div>` : '') +
       (M.say ? box('say', 'Say', `<p>“${frHtml(sayDec(M.say))}”</p>`) : '') +
       (M.ask ? box('ask', 'Ask', `<p>“${frHtml(M.ask)}”</p>`) : '') +
       (M.ok ? box('ok', 'Look for', `<p><span class="g3i" aria-label="right">✓</span>${frHtml(M.ok)}</p>`) : '') +
@@ -887,6 +889,9 @@
         return `<button type="button" class="g3mtb" title="${esc(b.title || 'Open it with this problem')}"><span class="g3mtn">${i + 1}</span>${ic ? `<span class="g3mti" aria-hidden="true">${esc(ic)}</span>` : ''}<span>${esc(t.slice(ic.length).trim())}</span></button>`; }).join(''), () => tools);
       row.dataset.n = tools.length;          // equal buttons that fill their rows (guide3.css; Tim, 26 Dec: "2x2, not one by itself")
       two.hidden = !big.length; box.hidden = !tools.length;
+      // too long for the screen: a little closer together, so nothing scrolls away
+      must.classList.remove('tight'); let sc = must.parentElement; while (sc && !/auto|scroll/.test(getComputedStyle(sc).overflowY)) sc = sc.parentElement;
+      if (sc && sc.clientHeight && sc.scrollHeight > sc.clientHeight + 1) must.classList.add('tight');
       mustIO.disconnect(); const sb = two.querySelector('.g3show'); if (sb) mustIO.observe(sb); else showSeen(false);
     };
     mustFill();
@@ -1004,7 +1009,7 @@
     C.say = C.say.map(it => { const els = it.els.filter(e => { const x = e.querySelector && e.querySelector('.tws-tell'), hide = x && norm2(txt(x)).replace(/^tell students /, '') === norm2(L.say);
       if (hide) mv(e, document.createElement('div')); return !hide; }); return els.length ? Object.assign({}, it, { els }) : null; }).filter(Boolean);
     if (AP) {        // the short view beside the full one: the class on #guide shows one or the other
-      gHead.before(viewBar(gHead.querySelector('.g3fb'))); gHead.before(mustCard(L, h, lab)); guide.classList.toggle('g3mustv', isMust());
+      gHead.before(viewBar(gHead.querySelector('.g3fb'))); gHead.before(mustCard(L, h, lab, mat)); guide.classList.toggle('g3mustv', isMust());
     }
     if (AP) { teachFill(card, C, best, top, bestUp, matH, L); mustTop(document.querySelector('#guide .g3must'), top); supFill(SUP, C, best, label); finish(gb, card, top, guide, SUP, fk); return; }
     // the Guide part: Your groups, then each section switched on

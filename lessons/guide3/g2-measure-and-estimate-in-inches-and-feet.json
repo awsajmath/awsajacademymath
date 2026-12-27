@@ -228,20 +228,20 @@
   },
   {
    "n": 26,
-   "say": "Line up the end of the crayon with 0.",
-   "ask": "How long is the crayon?",
-   "look_for": {
-    "right": "4 inches",
-    "mistake": "Writes 5: reads the next number after the end."
-   }
-  },
-  {
-   "n": 27,
    "say": "1 foot is 12 inches. 2 feet is 24 inches.",
    "ask": "How many inches are in 1 foot?",
    "look_for": {
     "right": "15 inches · 18 inches · 20 inches. Any whole number from 13 to 23.",
     "mistake": "Writes 12. That is equal to 1 foot."
+   }
+  },
+  {
+   "n": 27,
+   "say": "Line up the end of the crayon with 0.",
+   "ask": "How long is the crayon?",
+   "look_for": {
+    "right": "4 inches",
+    "mistake": "Writes 5: reads the next number after the end."
    }
   }
  ]

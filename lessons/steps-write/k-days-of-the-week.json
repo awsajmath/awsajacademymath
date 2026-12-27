@@ -1,5 +1,6 @@
 {
  "pre-0": {
+  "asks": {"n": 4, "2": "Is 3 before or after 4?"},
   "goal": "We find: the number after 4. Is it 3 or 5?",
   "steps": [
    "After means the next number.",
@@ -15,6 +16,7 @@
   "answer": "The number after 4 is 5."
  },
  "pre-1": {
+  "asks": {"n": 5, "3": "Is 8 before or after 7?"},
   "goal": "We find: the number before 7. Is it 6 or 8?",
   "steps": [
    "Before means just behind.",
@@ -47,6 +49,7 @@
   "answer": "8 − 3 = 5."
  },
  "wedo-3": {
+  "asks": {"n": 3, "1": "What number does Saturday get?"},
   "goal": "We find: how many days are in a week.",
   "steps": [
    "Touch the first day: Sunday. Say 1.",
@@ -62,6 +65,7 @@
   "answer": "There are 7 days in a week."
  },
  "warm-0": {
+  "asks": {"n": 4, "2": "Count on from 6. Where do we stop?"},
   "goal": "We find: how many apples?",
   "steps": [
    "Touch each apple once.",
@@ -78,6 +82,7 @@
   "answer": "There are 9 apples."
  },
  "pre-2": {
+  "asks": {"n": 3, "1": "What number do you say last?"},
   "goal": "We find: how many stars?",
   "steps": [
    "Touch each star once.",
@@ -93,6 +98,7 @@
   "answer": "There are 7 stars."
  },
  "exit-1": {
+  "asks": {"n": 4, "2": "Which 2 days are not school days?"},
   "goal": "We find: the 2 weekend days.",
   "steps": [
    "School days are Sunday to Thursday.",
@@ -110,6 +116,7 @@
   "keep": [0, {"k": "gk", "p": [["trk", ["Sunday", "Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"], {"now": [0, 1, 2, 3, 4], "per": 4}], ["opt", [["Sunday", "now"], "Friday", ["Monday", "now"], "Saturday"], {"per": 4, "z": 24}]]}, {"k": "gk", "p": [["trk", ["Sunday", "Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"], {"now": [0, 1, 2, 3, 4], "per": 4}], ["opt", ["Sunday", ["Friday", "now"], "Monday", ["Saturday", "now"]], {"per": 4, "z": 24}]]}, {"k": "gk", "p": [["t", "School: Sunday, Monday, Tuesday, Wednesday, Thursday", "n", 22], ["t", "Weekend: Friday, Saturday", "b", 26], ["opt", ["Sunday", "Friday", "Monday", "Saturday"], {"per": 4, "z": 26}]]}]
  },
  "youdo-5": {
+  "asks": {"n": 5, "1": "Is Friday a school day?"},
   "goal": "We find: all the school days.",
   "steps": [
    "School days are Sunday to Thursday.",
@@ -128,6 +135,7 @@
   "keep": [0, 1, 2, 3, {"k": "gk", "p": [["t", "School: Sunday, Monday, Tuesday, Wednesday, Thursday", "b", 22], ["t", "Weekend: Friday, Saturday", "n", 26], ["opt", ["Sunday", "Friday", "Tuesday", "Saturday", "Thursday"], {"per": 3}]]}]
  },
  "warm-1": {
+  "asks": {"n": 4, "3": "Which is earlier: school or wake up?"},
   "goal": "We find: what happens first, school or wake up.",
   "steps": [
    "First means earlier.",
@@ -177,6 +185,7 @@
   "box": ["40"]
  },
  "ido-0": {
+  "asks": {"n": 4, "3": "Which day is between Monday and Wednesday?"},
   "goal": "We find: the missing day.",
   "steps": [
    "Read the day before the gap: Monday.",
@@ -209,6 +218,7 @@
   "box": ["Tue"]
  },
  "ido-1": {
+  "asks": {"n": 4, "3": "Which day comes after Wednesday?"},
   "goal": "We find: the day tomorrow.",
   "steps": [
    "Find today: Wednesday.",
@@ -239,6 +249,7 @@
   }
  },
  "wedo-0": {
+  "asks": {"n": 4, "1": "Is yesterday the day before or after?"},
   "goal": "We find: the day yesterday.",
   "steps": [
    "Find today: Monday.",
@@ -269,6 +280,7 @@
   }
  },
  "wedo-1": {
+  "asks": {"n": 4, "1": "What color are Sunday and Monday?"},
   "goal": "We find: the weekend days.",
   "steps": [
    "The weekend days are pink.",
@@ -299,6 +311,7 @@
   }
  },
  "wedo-2": {
+  "asks": {"n": 4, "2": "Which day comes after Saturday?"},
   "goal": "We decide: is Badr right that the week stops after Saturday?",
   "steps": [
    "Find Saturday.",
@@ -329,6 +342,7 @@
   }
  },
  "youdo-0": {
+  "asks": {"n": 4, "3": "Move on 1 day. Where do we land?"},
   "goal": "We find: the day after Sunday.",
   "steps": [
    "Find Sunday.",
@@ -359,6 +373,7 @@
   }
  },
  "youdo-3": {
+  "asks": {"n": 4, "3": "Which day is between Thursday and Saturday?"},
   "goal": "We find: the missing day.",
   "steps": [
    "Read the day before the gap: Thursday.",
@@ -391,6 +406,7 @@
   "box": ["Fri"]
  },
  "youdo-1": {
+  "asks": {"n": 4, "3": "Move back 1 day. Where do we land?"},
   "goal": "We find: the day before Thursday.",
   "steps": [
    "Find Thursday.",
@@ -452,6 +468,7 @@
   "fill": ["5"]
  },
  "youdo-4": {
+  "asks": {"n": 4, "2": "Which do we say first: Tuesday or Wednesday?"},
   "goal": "We decide: does Tuesday come after Wednesday?",
   "steps": [
    "Find Tuesday and Wednesday.",
@@ -482,6 +499,7 @@
   }
  },
  "youdo-6": {
+  "asks": {"n": 4, "1": "Which day comes after Monday?"},
   "goal": "We find: an answer that works.",
   "steps": [
    "Pick a blue day: Monday.",
@@ -499,6 +517,7 @@
   "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own", "marks": [["ring", 94.1, 7.1, 87, 83.4]]}, {"k": "own", "marks": [["ring", 94.1, 7.1, 87, 83.4], ["ring", 186.4, 7.1, 87, 83.4]]}, {"k": "own", "marks": [["ring", 94.1, 7.1, 87, 83.4], ["ring", 186.4, 7.1, 87, 83.4]]}, {"k": "own", "marks": [["ring", 90, 4, 185, 92, "r"]]}]}
  },
  "youdo-7": {
+  "asks": {"n": 4, "3": "After Saturday, which day starts the week?"},
   "goal": "We find: the day tomorrow.",
   "steps": [
    "Find today: Saturday.",
@@ -529,6 +548,7 @@
   }
  },
  "exit-0": {
+  "asks": {"n": 3, "1": "Is tomorrow 1 day before or after?"},
   "goal": "We find: the day after Monday.",
   "steps": [
    "Find today on the track: Monday.",
@@ -545,6 +565,7 @@
   "keep": [{"k": "own", "marks": [["ring", 106, 6, 96, 62]], "crop": [0, -56, 408, 166]}, {"k": "own", "marks": [["ring", 106, 6, 96, 62], ["arrow", 154, -12, 250, -12, "b"], ["t", 204, -36, "1 day after", "b", 28]], "crop": [0, -56, 408, 166]}, [{"k": "own", "marks": [["ring", 206, 6, 96, 62], ["arrow", 154, -12, 250, -12, "b"], ["t", 204, -36, "1 day after", "b", 28]], "crop": [0, -56, 408, 166]}, {"k": "gk", "p": [["opt", ["Sunday", ["Tuesday", "now"]], {"per": 2}]]}]]
  },
  "youdo-8": {
+  "asks": {"n": 3, "1": "What number does Tuesday get?"},
   "goal": "We find: how many days are in 1 week.",
   "steps": [
    "Touch the first day, Wednesday. Say 1.",
@@ -562,6 +583,7 @@
   "ask": "Start on Wednesday. How many days are in 1 week? Count. // [7] days"
  },
  "youdo-9": {
+  "asks": {"n": 4, "2": "Which day comes just before Sunday?"},
   "goal": "We decide: is Badr right that no day comes before Sunday?",
   "steps": [
    "Find Sunday.",
@@ -579,6 +601,7 @@
   "pic": {"fp": "iy4elc", "make": [["Lay the 7 day cards in a line. Say the days.", {"k": "gk", "p": [["trk", ["Sun", "Mon", "Tue", "Wed", "Thu", "Fri", "Sat"], {"per": 7}]]}], ["Now lay the cards in a circle. Start at Sunday.", {"k": "own", "crop": [0, 0, 488, 300], "marks": [["fill", -2, -2, 492, 80, "w"], ["path", "M206,18 h76 v40 h-76 Z", "r"], ["t", 244, 38, "Sun", "k", 26], ["path", "M333,60 h76 v40 h-76 Z", "k"], ["t", 371, 80, "Mon", "k", 26], ["path", "M364,155 h76 v40 h-76 Z", "k"], ["t", 402, 175, "Tue", "k", 26], ["path", "M276,231 h76 v40 h-76 Z", "k"], ["t", 314, 251, "Wed", "k", 26], ["path", "M136,231 h76 v40 h-76 Z", "k"], ["t", 174, 251, "Thu", "k", 26], ["path", "M48,155 h76 v40 h-76 Z", "k"], ["t", 86, 175, "Fri", "k", 26], ["path", "M79,60 h76 v40 h-76 Z", "k"], ["t", 117, 80, "Sat", "k", 26], ["arrow", 291, 43, 330, 55, "g"], ["arrow", 397, 112, 406, 141, "g"], ["arrow", 383, 208, 355, 232, "g"], ["arrow", 264, 261, 221, 261, "g"], ["arrow", 131, 230, 104, 207, "g"], ["arrow", 82, 139, 92, 110, "g"]]}], ["Move a counter back from Sunday. Is there a day?", {"k": "own", "crop": [0, 0, 488, 300], "marks": [["fill", -2, -2, 492, 80, "w"], ["path", "M206,18 h76 v40 h-76 Z", "r"], ["t", 244, 38, "Sun", "k", 26], ["path", "M333,60 h76 v40 h-76 Z", "k"], ["t", 371, 80, "Mon", "k", 26], ["path", "M364,155 h76 v40 h-76 Z", "k"], ["t", 402, 175, "Tue", "k", 26], ["path", "M276,231 h76 v40 h-76 Z", "k"], ["t", 314, 251, "Wed", "k", 26], ["path", "M136,231 h76 v40 h-76 Z", "k"], ["t", 174, 251, "Thu", "k", 26], ["path", "M48,155 h76 v40 h-76 Z", "k"], ["t", 86, 175, "Fri", "k", 26], ["path", "M79,60 h76 v40 h-76 Z", "k"], ["t", 117, 80, "Sat", "k", 26], ["arrow", 291, 43, 330, 55, "g"], ["arrow", 397, 112, 406, 141, "g"], ["arrow", 383, 208, 355, 232, "g"], ["arrow", 264, 261, 221, 261, "g"], ["arrow", 131, 230, 104, 207, "g"], ["arrow", 82, 139, 92, 110, "g"], ["arrow", 197, 43, 161, 54, "b"], ["t", 244, 150, "Before Sun?", "b", 28]]}]], "see": [["Read it two times. Teacher reads, class says it back. Point to each day.", {"k": "own"}], ["Find Sunday.", {"k": "own", "marks": [["path", "M196,4 h96 v66 h-96 Z", "r"]]}], ["Move back 1 day. Is there a day before Sunday?", {"k": "own", "crop": [0, -46, 488, 124], "marks": [["path", "M196,4 h96 v66 h-96 Z", "r"], ["path", "M244,0 Q196.0,-30 151,-3 M161,-6 L151,-3 L151,-14", "g"], ["t", 196.0, -30, "1 day back", "g", 22]]}], ["So is Badr right? Circle True or False.", [{"k": "own", "h": 130}, {"k": "gk", "p": [["opt", ["True", "False"]]]}]]]}
  },
  "youdo-10": {
+  "asks": {"n": 4, "1": "Which day is just before Tuesday?"},
   "goal": "We find: an answer that works.",
   "steps": [
    "Circle Tuesday.",

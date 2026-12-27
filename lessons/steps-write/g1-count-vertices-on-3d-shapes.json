@@ -31,6 +31,7 @@
   "answer": "30 + 20 = 50."
  },
  "warm-2": {
+  "asks": {"n": 8, "7": "How many are 5 tens and 2 ones?"},
   "goal": "We find: how many? Count the tens and ones.",
   "steps": [
    "Count the tens in 10s: 10, 20, 30, 40, 50.",
@@ -47,6 +48,7 @@
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  },
  "warm-1": {
+  "asks": {"n": 8, "7": "We counted each side once. How many sides in all?"},
   "goal": "We find: how many sides the hexagon has.",
   "steps": [
    "Put a finger on one side. Mark the start.",
@@ -149,6 +151,7 @@
   "keep": [{"k": "own", "crop": [-10, -8, 222, 204], "marks": [["ring", 129, 160, 16, 16], ["ring", 57, 113, 16, 16]]}, {"k": "own", "crop": [-10, -8, 222, 204], "marks": [["dot", 16, 154.6, "r"], ["t", 4, 154.6, "1", "k", 26], ["dot", 137.1, 168.1, "r"], ["t", 137.1, 182.1, "2", "k", 26], ["dot", 186, 134.7, "r"], ["t", 199, 134.7, "3", "k", 26], ["dot", 64.9, 121.2, "r"], ["t", 61.900000000000006, 108.2, "4", "k", 26]]}, {"k": "own", "crop": [-10, -8, 222, 204], "marks": [["dot", 16, 154.6, "r"], ["t", 4, 154.6, "1", "k", 26], ["dot", 137.1, 168.1, "r"], ["t", 137.1, 182.1, "2", "k", 26], ["dot", 186, 134.7, "r"], ["t", 199, 134.7, "3", "k", 26], ["dot", 64.9, 121.2, "r"], ["t", 61.900000000000006, 108.2, "4", "k", 26], ["dot", 101, 16, "b"], ["t", 118, 12, "1", "b", 26]]}, [{"k": "own", "h": 300, "crop": [-10, -8, 222, 204], "marks": [["dot", 16, 154.6, "r"], ["t", 4, 154.6, "1", "k", 26], ["dot", 137.1, 168.1, "r"], ["t", 137.1, 182.1, "2", "k", 26], ["dot", 186, 134.7, "r"], ["t", 199, 134.7, "3", "k", 26], ["dot", 64.9, 121.2, "r"], ["t", 61.900000000000006, 108.2, "4", "k", 26], ["dot", 101, 16, "b"], ["t", 118, 12, "1", "b", 26]]}, {"k": "gk", "p": [["eq", "4 + 1 = [?]", 36]]}], [{"k": "own", "h": 300, "crop": [-10, -8, 222, 204], "marks": [["dot", 16, 154.6, "r"], ["t", 4, 154.6, "1", "k", 26], ["dot", 137.1, 168.1, "r"], ["t", 137.1, 182.1, "2", "k", 26], ["dot", 186, 134.7, "r"], ["t", 199, 134.7, "3", "k", 26], ["dot", 64.9, 121.2, "r"], ["t", 61.900000000000006, 108.2, "4", "k", 26], ["dot", 101, 16, "b"], ["t", 118, 12, "1", "b", 26]]}, {"k": "gk", "p": [["eq", "4 + 1 = {b:5}", 36]]}]]
  },
  "pre-1": {
+  "asks": {"n": 3, "1": "How many flat circle faces does A have?"},
   "goal": "We find: which shape is a cylinder.",
   "steps": [
    "A cylinder has 2 flat circle faces.",
@@ -172,6 +175,7 @@
   }
  },
  "pre-2": {
+  "asks": {"n": 3, "2": "In how many places do 2 sides meet?"},
   "goal": "We find: how many vertices a triangle has.",
   "steps": [
    "A vertex is where 2 sides meet.",
@@ -233,6 +237,7 @@
   }
  },
  "wedo-0": {
+  "asks": {"n": 4, "2": "How many vertices at the back have no dot?"},
   "goal": "We decide: is Rashid right that a cube has 7 vertices?",
   "steps": [
    "Rashid has 7 dots.",
@@ -265,6 +270,7 @@
   "box": ["8"]
  },
  "wedo-1": {
+  "asks": {"n": 3, "1": "Is the point at the top a vertex?"},
   "goal": "We find: how many vertices a cone has.",
   "steps": [
    "The bottom edge is curved. It has no corner point.",
@@ -334,6 +340,7 @@
   "fill": ["8", "5", "6"]
  },
  "wedo-3": {
+  "asks": {"n": 4, "3": "How many vertices are 4 on top and 4 on the bottom?"},
   "goal": "We decide: is Esraa right that a rectangular prism has 8 vertices?",
   "steps": [
    "Count the top vertices: 4.",
@@ -366,6 +373,7 @@
   "box": ["4", "8"]
  },
  "youdo-3": {
+  "asks": {"n": 4, "2": "What is the order from fewest to most vertices?"},
   "goal": "We find: the order of the shapes, fewest vertices first.",
   "steps": [
    "Count the vertices of each shape.",
@@ -398,6 +406,7 @@
   "box": ["D", "C", "A", "B"]
  },
  "youdo-6": {
+  "asks": {"n": 4, "1": "The top has 6 vertices. How many does the bottom have?"},
   "goal": "We decide: is Dana right that it has 11 vertices?",
   "steps": [
    "Count the top vertices: 6.",
@@ -465,6 +474,7 @@
   }
  },
  "youdo-2": {
+  "asks": {"n": 4, "2": "Which shape has no corner points?"},
   "goal": "We find: another shape with 0 vertices.",
   "steps": [
    "A, the cone, comes to a point: 1 vertex.",
@@ -502,6 +512,7 @@
   }
  },
  "youdo-4": {
+  "asks": {"n": 4, "2": "Which number is bigger: 8 or 0?"},
   "goal": "We decide: does a cube have more or fewer vertices than a sphere?",
   "steps": [
    "A cube has 8 vertices.",
@@ -539,6 +550,7 @@
   }
  },
  "youdo-5": {
+  "asks": {"n": 4, "1": "How many vertices does a cone have? Where?"},
   "goal": "We decide: does a sphere have more or fewer vertices than a cone?",
   "steps": [
    "A sphere has 0 vertices. It is round all over.",
@@ -576,6 +588,7 @@
   }
  },
  "exit-1": {
+  "asks": {"n": 4, "2": "Which number is smaller: 0 or 8?"},
   "goal": "We decide: does a cylinder have more or fewer vertices than a cube?",
   "steps": [
    "A cylinder has 0 vertices. It has no corner points.",
@@ -613,6 +626,7 @@
   }
  },
  "youdo-7": {
+  "asks": {"n": 4, "2": "How many vertices does a square-based pyramid have?"},
   "goal": "We find: an answer that works.",
   "steps": [
    "A cube has 8 vertices.",
@@ -630,6 +644,7 @@
   "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["a cube"]}]], "write": [{"k": "eq", "rows": ["a cube"]}, {"k": "eq", "rows": ["a cube"]}, {"k": "eq", "rows": ["a cube"]}, {"k": "eq", "rows": ["a cube", "a triangular prism", "a square-based pyramid"]}]}
  },
  "youdo-8": {
+  "asks": {"n": 4, "3": "How many vertices are 3 in front and 3 at the back?"},
   "goal": "We decide: is Aisha right that a triangular prism has 8 vertices?",
   "steps": [
    "Count the front vertices: 3.",
@@ -670,6 +685,7 @@
   "ask": "These shapes are in order, fewest vertices first. Circle the shape in the wrong place. {A|B|C|*D}"
  },
  "youdo-10": {
+  "asks": {"n": 3, "1": "Which other shape has 8 vertices, like a cube?"},
   "goal": "We find: 2 ways that work.",
   "steps": [
    "A cube has 8 vertices.",

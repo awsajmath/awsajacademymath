@@ -1399,17 +1399,22 @@
      "week": 5,
      "unit_week": 5,
      "block": "Number & Operations in Base Ten",
-     "subtitle": "Counting and place value",
+     "subtitle": "Multiplication and division · Counting and place value",
      "paper": "quiz-g4-priority/w05.pdf",
      "key": "quiz-g4-priority/w05-key.pdf",
      "html": "quiz-g4-priority/w05.html",
      "key_html": "quiz-g4-priority/w05-key.html",
-     "pages": 1,
-     "minutes": 4,
+     "pages": 2,
+     "minutes": 6,
      "merged_weeks": [],
      "sampled_out": [],
      "left_out": [],
      "lessons": [
+      {
+       "slug": "g4-multiply-by-10-100-and-1000",
+       "id": "G4_Multiply_by_10_100_and_1000",
+       "title": "Multiply by 10, 100 and 1,000"
+      },
       {
        "slug": "g4-multiply-and-divide-multiples-of-10-using-basic-facts-e-g-90-x-50-300-30",
        "id": "G4_Multiply_divide_multiples_of_10_basic_facts",
@@ -1418,46 +1423,92 @@
      ],
      "gate": {
       "fail": 0,
-      "warn": 5,
+      "warn": 4,
       "findings": [
        {
         "level": "WARN",
         "where": "quiz-g4-priority W05",
-        "rule": "count",
-        "msg": "only 3 questions"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-g4-priority W05",
         "rule": "balance",
-        "msg": "1 on this week, 2 review (decision 3: 1 per new lesson + 2 review)"
+        "msg": "2 on this week, 2 review (decision 3: 1 per new lesson + 2 review)"
        },
        {
         "level": "WARN",
         "where": "quiz-g4-priority W05",
         "rule": "count",
-        "msg": "3 questions (aim 7)"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-g4-priority W05 1",
-        "rule": "numbers",
-        "msg": "no number to change: as the lesson has it"
+        "msg": "4 questions (aim 7)"
        },
        {
         "level": "WARN",
         "where": "quiz-g4-priority W05 2",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-g4-priority W05 3",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
        }
       ],
       "layout_fail": 0,
-      "layout_warn": 1
+      "layout_warn": 5
      },
      "items": [
       {
        "id": "quiz-g4-priority-w05-1",
        "n": 1,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "4.NBT.A.1"
+       ],
+       "prompt": "Complete.",
+       "form_prompt": "Complete. 8 × 10 = (a) ___ 8 × 100 = (b) ___ 8 × 1,000 = (c) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "80; 800; 8,000",
+       "accept": [
+        "80; 800; 8,000",
+        "80; 800; 8000",
+        "80, 800, 8,000"
+       ],
+       "paper_answer": "80, 800 and 8,000",
+       "answer_full": "80, 800 and 8,000",
+       "points": 1,
+       "help": "Complete. What is 8 times 10? What is 8 times 100?",
+       "read_aloud": "Complete. What is 8 times 10? What is 8 times 100?",
+       "model_boxes": false,
+       "answer_line": "8 × 10 = ___ 8 × 100 = ___ 8 × 1,000 = ___",
+       "scoring": "auto",
+       "picture": false,
+       "image": null,
+       "picture_ref": null,
+       "source_lesson": {
+        "id": "G4_Multiply_by_10_100_and_1000",
+        "title": "Multiply by 10, 100 and 1,000",
+        "url": "/lessons/g4-multiply-by-10-100-and-1000/",
+        "slug": "g4-multiply-by-10-100-and-1000",
+        "week": "W05",
+        "problem": "You Do 2",
+        "helper": ""
+       },
+       "how": "numbers changed",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {
+        "7": "8",
+        "70": "80",
+        "700": "800",
+        "7000": "8000"
+       },
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-g4-priority-w05-2",
+       "n": 2,
        "section": "week",
        "review_of": null,
        "ccss": [
@@ -1495,7 +1546,7 @@
         "helper": ""
        },
        "how": "as in the lesson, no number to change",
-       "reuse": "swapped in for a question above the grade or not taught yet",
+       "reuse": "a lesson problem no other assessment uses",
        "numbers_changed": {},
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
@@ -1503,8 +1554,8 @@
        }
       },
       {
-       "id": "quiz-g4-priority-w05-2",
-       "n": 2,
+       "id": "quiz-g4-priority-w05-3",
+       "n": 3,
        "section": "review",
        "review_of": {
         "week": 4,
@@ -1554,8 +1605,8 @@
        }
       },
       {
-       "id": "quiz-g4-priority-w05-3",
-       "n": 3,
+       "id": "quiz-g4-priority-w05-4",
+       "n": 4,
        "section": "review",
        "review_of": {
         "week": 1,
@@ -1613,7 +1664,7 @@
        }
       }
      ],
-     "topic": "Multiply and divide tens and hundreds"
+     "topic": "Multiply by 10, 100 and 1,000; multiples of 10"
     },
     "w06": {
      "name": "Week 6 quiz",
@@ -2354,50 +2405,43 @@
      "key": "quiz-g4-priority/w08-key.pdf",
      "html": "quiz-g4-priority/w08.html",
      "key_html": "quiz-g4-priority/w08-key.html",
-     "pages": 1,
-     "minutes": 6,
+     "pages": 2,
+     "minutes": 8,
      "merged_weeks": [],
      "sampled_out": [],
      "left_out": [],
      "lessons": [
       {
-       "slug": "g4-divide-with-an-area-model",
-       "id": "G4_Divide_with_an_area_model",
-       "title": "Divide with an area model"
-      },
-      {
        "slug": "g3-multiply-a-2-digit-number-by-a-1-digit-number",
        "id": "G3_Multiply_2digit_by_1digit",
        "title": "Multiply a 2-digit number by a 1-digit number"
+      },
+      {
+       "slug": "g3-multiply-a-3-digit-number-by-a-1-digit-number",
+       "id": "G3_Multiply_a_3_digit_number_by_a_1_digit_number",
+       "title": "Multiply a 3-digit number by a 1-digit number"
+      },
+      {
+       "slug": "g4-multiply-a-2-digit-number-by-a-2-digit-number-area-model",
+       "id": "G4_Multiply_2digit_by_2digit_area_model",
+       "title": "Multiply a 2-digit number by a 2-digit number (area model)"
       }
      ],
      "gate": {
       "fail": 0,
-      "warn": 7,
+      "warn": 6,
       "findings": [
        {
         "level": "WARN",
         "where": "quiz-g4-priority W08",
-        "rule": "balance",
-        "msg": "2 on this week, 2 review (decision 3: 1 per new lesson + 2 review)"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-g4-priority W08",
         "rule": "count",
-        "msg": "4 questions (aim 7)"
+        "msg": "5 questions (aim 7)"
        },
        {
         "level": "WARN",
         "where": "quiz-g4-priority W08 1",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-g4-priority W08 1",
-        "rule": "repeat",
-        "msg": "the same as another assessment question (the lesson has no other)"
        },
        {
         "level": "WARN",
@@ -2413,66 +2457,24 @@
        },
        {
         "level": "WARN",
-        "where": "quiz-g4-priority W08 3",
+        "where": "quiz-g4-priority W08 4",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-g4-priority W08 4",
         "rule": "repeat",
         "msg": "the same as another assessment question (the lesson has no other)"
        }
       ],
       "layout_fail": 0,
-      "layout_warn": 0
+      "layout_warn": 2
      },
      "items": [
       {
        "id": "quiz-g4-priority-w08-1",
        "n": 1,
-       "section": "week",
-       "review_of": null,
-       "ccss": [
-        "4.NBT.B.6"
-       ],
-       "prompt": "Find 72 ÷ 3. Use the area model.",
-       "form_prompt": "Find 72 ÷ 3. Use the area model. 72 ÷ 3 = ___",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "24",
-       "accept": [
-        "24"
-       ],
-       "paper_answer": "24",
-       "answer_full": "24 (20 + 4)",
-       "points": 1,
-       "help": "Find 72 ÷ 3. Use the area model. What is 72 divided by 3?",
-       "read_aloud": "Find 72 ÷ 3. Use the area model. What is 72 divided by 3?",
-       "model_boxes": false,
-       "answer_line": "72 ÷ 3 = ___",
-       "scoring": "auto",
-       "picture": true,
-       "image": null,
-       "picture_ref": {
-        "html": "quiz-g4-priority/w08.html",
-        "cell": "youdo-0"
-       },
-       "source_lesson": {
-        "id": "G4_Divide_with_an_area_model",
-        "title": "Divide with an area model",
-        "url": "/lessons/g4-divide-with-an-area-model/",
-        "slug": "g4-divide-with-an-area-model",
-        "week": "W08",
-        "problem": "Exit ticket 1",
-        "helper": ""
-       },
-       "how": "as in the lesson, no number to change",
-       "reuse": "same question as another assessment",
-       "numbers_changed": {},
-       "next": {
-        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
-        "most_miss": "Teach the lesson again to the whole class."
-       }
-      },
-      {
-       "id": "quiz-g4-priority-w08-2",
-       "n": 2,
        "section": "week",
        "review_of": null,
        "ccss": [
@@ -2499,7 +2501,7 @@
        "image": null,
        "picture_ref": {
         "html": "quiz-g4-priority/w08.html",
-        "cell": "youdo-1"
+        "cell": "youdo-0"
        },
        "source_lesson": {
         "id": "G3_Multiply_2digit_by_1digit",
@@ -2519,8 +2521,108 @@
        }
       },
       {
+       "id": "quiz-g4-priority-w08-2",
+       "n": 2,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "4.NBT.B.5"
+       ],
+       "prompt": "Amal says 301 × 3 = 933. Is Amal correct?",
+       "form_prompt": "Amal says 301 × 3 = 933. Is Amal correct?",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "No",
+        "Yes"
+       ],
+       "answer": "No",
+       "accept": [
+        "No",
+        "no"
+       ],
+       "paper_answer": "No",
+       "answer_full": "No. 0 tens × 3 = 0 tens. 301 × 3 = 903.",
+       "points": 1,
+       "help": "Amal says 301 × 3 = 933. Is Amal correct? Is it No or Yes?",
+       "read_aloud": "Amal says 301 × 3 = 933. Is Amal correct? Is it No or Yes?",
+       "model_boxes": false,
+       "answer_line": "No Yes 301 × 3 = ___",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-g4-priority/w08.html",
+        "cell": "youdo-1"
+       },
+       "source_lesson": {
+        "id": "G3_Multiply_a_3_digit_number_by_a_1_digit_number",
+        "title": "Multiply a 3-digit number by a 1-digit number",
+        "url": "/lessons/g3-multiply-a-3-digit-number-by-a-1-digit-number/",
+        "slug": "g3-multiply-a-3-digit-number-by-a-1-digit-number",
+        "week": "W08",
+        "problem": "You Do 5",
+        "helper": "colwork"
+       },
+       "how": "as in the lesson, no number to change, choices in a new order",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
        "id": "quiz-g4-priority-w08-3",
        "n": 3,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "4.NBT.B.5"
+       ],
+       "prompt": "Find 13 × 24. Complete the area model.",
+       "form_prompt": "Find 13 × 24. Complete the area model. Total: ___",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "312",
+       "accept": [
+        "312"
+       ],
+       "paper_answer": "200 + 60 + 40 + 12 = 312",
+       "answer_full": "200 + 60 + 40 + 12 = 312",
+       "points": 1,
+       "help": "Find 13 × 24. Complete the area model.",
+       "read_aloud": "Find 13 × 24. Complete the area model.",
+       "model_boxes": false,
+       "answer_line": "Total: ___",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-g4-priority/w08.html",
+        "cell": "youdo-2"
+       },
+       "source_lesson": {
+        "id": "G4_Multiply_2digit_by_2digit_area_model",
+        "title": "Multiply a 2-digit number by a 2-digit number (area model)",
+        "url": "/lessons/g4-multiply-a-2-digit-number-by-a-2-digit-number-area-model/",
+        "slug": "g4-multiply-a-2-digit-number-by-a-2-digit-number-area-model",
+        "week": "W08",
+        "problem": "You Do 2",
+        "helper": "agrid"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-g4-priority-w08-4",
+       "n": 4,
        "section": "review",
        "review_of": {
         "week": 6,
@@ -2552,7 +2654,7 @@
        "image": null,
        "picture_ref": {
         "html": "quiz-g4-priority/w08.html",
-        "cell": "youdo-2"
+        "cell": "youdo-3"
        },
        "source_lesson": {
         "id": "G4_Add_whole_numbers_more_than_four_digits",
@@ -2572,8 +2674,8 @@
        }
       },
       {
-       "id": "quiz-g4-priority-w08-4",
-       "n": 4,
+       "id": "quiz-g4-priority-w08-5",
+       "n": 5,
        "section": "review",
        "review_of": {
         "week": 4,
@@ -2626,20 +2728,20 @@
        }
       }
      ],
-     "topic": "Divide with an area model; multiply 2-digit numbers"
+     "topic": "Multiply by 1-digit and 2-digit numbers"
     },
     "w09": {
      "name": "Week 9 quiz",
      "week": 9,
      "unit_week": 9,
      "block": "Number & Operations in Base Ten",
-     "subtitle": "Number and operations in base ten",
+     "subtitle": "Multiplication and division",
      "paper": "quiz-g4-priority/w09.pdf",
      "key": "quiz-g4-priority/w09-key.pdf",
      "html": "quiz-g4-priority/w09.html",
      "key_html": "quiz-g4-priority/w09-key.html",
-     "pages": 1,
-     "minutes": 4,
+     "pages": 2,
+     "minutes": 8,
      "merged_weeks": [],
      "sampled_out": [],
      "left_out": [],
@@ -2648,6 +2750,16 @@
        "slug": "g2-divide-a-2-digit-number-by-a-1-digit-number-with-remainders",
        "id": "G2_Divide_2digit_by_1digit_with_remainders",
        "title": "Divide a 2-digit number by a 1-digit number - with remainders"
+      },
+      {
+       "slug": "g4-divide-with-an-area-model",
+       "id": "G4_Divide_with_an_area_model",
+       "title": "Divide with an area model"
+      },
+      {
+       "slug": "g3-divide-a-3-digit-number-by-a-1-digit-number",
+       "id": "G3_Divide_a_3_digit_number_by_a_1_digit_number",
+       "title": "Divide a 3-digit number by a 1-digit number"
       }
      ],
      "gate": {
@@ -2658,19 +2770,7 @@
         "level": "WARN",
         "where": "quiz-g4-priority W09",
         "rule": "count",
-        "msg": "only 3 questions"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-g4-priority W09",
-        "rule": "balance",
-        "msg": "1 on this week, 2 review (decision 3: 1 per new lesson + 2 review)"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-g4-priority W09",
-        "rule": "count",
-        "msg": "3 questions (aim 7)"
+        "msg": "5 questions (aim 7)"
        },
        {
         "level": "WARN",
@@ -2695,10 +2795,22 @@
         "where": "quiz-g4-priority W09 3",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-g4-priority W09 4",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-g4-priority W09 5",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
        }
       ],
       "layout_fail": 0,
-      "layout_warn": 0
+      "layout_warn": 3
      },
      "items": [
       {
@@ -2754,31 +2866,27 @@
       {
        "id": "quiz-g4-priority-w09-2",
        "n": 2,
-       "section": "review",
-       "review_of": {
-        "week": 8,
-        "gap": 1,
-        "lesson": "G4_Divide_with_an_area_model"
-       },
+       "section": "week",
+       "review_of": null,
        "ccss": [
         "4.NBT.B.6"
        ],
-       "prompt": "Find 345 ÷ 5. Use the area model.",
-       "form_prompt": "Find 345 ÷ 5. Use the area model. 345 ÷ 5 = ___",
+       "prompt": "Find 72 ÷ 3. Use the area model.",
+       "form_prompt": "Find 72 ÷ 3. Use the area model. 72 ÷ 3 = ___",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "69",
+       "answer": "24",
        "accept": [
-        "69"
+        "24"
        ],
-       "paper_answer": "69",
-       "answer_full": "69 (60 + 9)",
+       "paper_answer": "24",
+       "answer_full": "24 (20 + 4)",
        "points": 1,
-       "help": "Find 345 ÷ 5. Use the area model. What is 345 divided by 5?",
-       "read_aloud": "Find 345 ÷ 5. Use the area model. What is 345 divided by 5?",
+       "help": "Find 72 ÷ 3. Use the area model. What is 72 divided by 3?",
+       "read_aloud": "Find 72 ÷ 3. Use the area model. What is 72 divided by 3?",
        "model_boxes": false,
-       "answer_line": "345 ÷ 5 = ___",
+       "answer_line": "72 ÷ 3 = ___",
        "scoring": "auto",
        "picture": true,
        "image": null,
@@ -2791,8 +2899,8 @@
         "title": "Divide with an area model",
         "url": "/lessons/g4-divide-with-an-area-model/",
         "slug": "g4-divide-with-an-area-model",
-        "week": "W08",
-        "problem": "Exit ticket 2",
+        "week": "W09",
+        "problem": "Exit ticket 1",
         "helper": ""
        },
        "how": "as in the lesson, no number to change",
@@ -2806,6 +2914,101 @@
       {
        "id": "quiz-g4-priority-w09-3",
        "n": 3,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "4.NBT.B.6"
+       ],
+       "prompt": "Find the answers.",
+       "form_prompt": "Find the answers.",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "321; 221",
+       "accept": [
+        "321; 221",
+        "321, 221"
+       ],
+       "paper_answer": "321; 221",
+       "answer_full": "321; 221",
+       "points": 1,
+       "help": "Find the answers.",
+       "read_aloud": "Find the answers.",
+       "model_boxes": false,
+       "answer_line": "963 ÷ 3 = 884 ÷ 4 =",
+       "scoring": "auto",
+       "picture": false,
+       "image": null,
+       "picture_ref": null,
+       "source_lesson": {
+        "id": "G3_Divide_a_3_digit_number_by_a_1_digit_number",
+        "title": "Divide a 3-digit number by a 1-digit number",
+        "url": "/lessons/g3-divide-a-3-digit-number-by-a-1-digit-number/",
+        "slug": "g3-divide-a-3-digit-number-by-a-1-digit-number",
+        "week": "W09",
+        "problem": "You Do 2",
+        "helper": ""
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-g4-priority-w09-4",
+       "n": 4,
+       "section": "review",
+       "review_of": {
+        "week": 8,
+        "gap": 1,
+        "lesson": "G3_Multiply_a_3_digit_number_by_a_1_digit_number"
+       },
+       "ccss": [
+        "4.NBT.B.5"
+       ],
+       "prompt": "Work it out.",
+       "form_prompt": "Work it out.",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "856",
+       "accept": [
+        "856"
+       ],
+       "paper_answer": "856",
+       "answer_full": "856",
+       "points": 1,
+       "help": "Work it out.",
+       "read_aloud": "Work it out.",
+       "model_boxes": false,
+       "answer_line": "214 × 4 =",
+       "scoring": "auto",
+       "picture": false,
+       "image": null,
+       "picture_ref": null,
+       "source_lesson": {
+        "id": "G3_Multiply_a_3_digit_number_by_a_1_digit_number",
+        "title": "Multiply a 3-digit number by a 1-digit number",
+        "url": "/lessons/g3-multiply-a-3-digit-number-by-a-1-digit-number/",
+        "slug": "g3-multiply-a-3-digit-number-by-a-1-digit-number",
+        "week": "W08",
+        "problem": "Exit ticket 1",
+        "helper": ""
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-g4-priority-w09-5",
+       "n": 5,
        "section": "review",
        "review_of": {
         "week": 5,
@@ -2855,7 +3058,7 @@
        }
       }
      ],
-     "topic": "Divide with remainders"
+     "topic": "Divide by a 1-digit number; remainders"
     },
     "w10": {
      "name": "Week 10 quiz",
@@ -4999,8 +5202,8 @@
      "key": "quiz-g4-priority/w17-key.pdf",
      "html": "quiz-g4-priority/w17.html",
      "key_html": "quiz-g4-priority/w17-key.html",
-     "pages": 1,
-     "minutes": 6,
+     "pages": 2,
+     "minutes": 8,
      "merged_weeks": [],
      "sampled_out": [],
      "left_out": [],
@@ -5009,6 +5212,11 @@
        "slug": "g4-multiply-a-unit-fraction-by-an-integer",
        "id": "G4_Multiply_a_unit_fraction_by_an_integer",
        "title": "Multiply a unit fraction by an integer"
+      },
+      {
+       "slug": "g4-multiply-a-non-unit-fraction-by-an-integer",
+       "id": "G4_Multiply_a_non_unit_fraction_by_an_integer",
+       "title": "Multiply a non-unit fraction by an integer"
       },
       {
        "slug": "g4-add-tenths-and-hundredths-rename-tenths-as-hundredths",
@@ -5023,14 +5231,8 @@
        {
         "level": "WARN",
         "where": "quiz-g4-priority W17",
-        "rule": "balance",
-        "msg": "2 on this week, 2 review (decision 3: 1 per new lesson + 2 review)"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-g4-priority W17",
         "rule": "count",
-        "msg": "4 questions (aim 7)"
+        "msg": "5 questions (aim 7)"
        },
        {
         "level": "WARN",
@@ -5055,10 +5257,16 @@
         "where": "quiz-g4-priority W17 4",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-g4-priority W17 5",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
        }
       ],
       "layout_fail": 0,
-      "layout_warn": 0
+      "layout_warn": 2
      },
      "items": [
       {
@@ -5115,6 +5323,55 @@
        "section": "week",
        "review_of": null,
        "ccss": [
+        "4.NF.B.4"
+       ],
+       "prompt": "Multiply. Write a mixed number.",
+       "form_prompt": "Multiply. Write a mixed number. 3 × 5/8 = (a) ___ = (b) ___ For (a), type a fraction. For (b), type a mixed number. Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "15/8; 1 7/8",
+       "accept": [
+        "15/8; 1 7/8",
+        "15/8, 1 7/8",
+        "15/8; 1; 7/8",
+        "15/8, 1, 7/8",
+        "15/8 = 1 7/8"
+       ],
+       "paper_answer": "15/8 = 1 7/8",
+       "answer_full": "15/8 = 1 7/8",
+       "points": 1,
+       "help": "Multiply. Write a mixed number. What numbers are missing in the number sentence?",
+       "read_aloud": "Multiply. Write a mixed number. What numbers are missing in the number sentence?",
+       "model_boxes": false,
+       "answer_line": "3 × 5/8 = ___ / = ___ ___ /",
+       "scoring": "auto",
+       "picture": false,
+       "image": null,
+       "picture_ref": null,
+       "source_lesson": {
+        "id": "G4_Multiply_a_non_unit_fraction_by_an_integer",
+        "title": "Multiply a non-unit fraction by an integer",
+        "url": "/lessons/g4-multiply-a-non-unit-fraction-by-an-integer/",
+        "slug": "g4-multiply-a-non-unit-fraction-by-an-integer",
+        "week": "W17",
+        "problem": "You Do 4",
+        "helper": ""
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-g4-priority-w17-3",
+       "n": 3,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
         "4.NF.C.5"
        ],
        "prompt": "Find 15/100 + 6/10.",
@@ -5141,7 +5398,7 @@
        "image": null,
        "picture_ref": {
         "html": "quiz-g4-priority/w17.html",
-        "cell": "youdo-1"
+        "cell": "youdo-2"
        },
        "source_lesson": {
         "id": "G4_Add_tenths_and_hundredths",
@@ -5161,8 +5418,8 @@
        }
       },
       {
-       "id": "quiz-g4-priority-w17-3",
-       "n": 3,
+       "id": "quiz-g4-priority-w17-4",
+       "n": 4,
        "section": "review",
        "review_of": {
         "week": 16,
@@ -5197,7 +5454,7 @@
        "image": null,
        "picture_ref": {
         "html": "quiz-g4-priority/w17.html",
-        "cell": "youdo-2"
+        "cell": "youdo-3"
        },
        "source_lesson": {
         "id": "G4_Subtract_two_mixed_numbers",
@@ -5209,7 +5466,7 @@
         "helper": "E"
        },
        "how": "as in the lesson, no number to change, choices in a new order",
-       "reuse": "a lesson problem no other assessment uses",
+       "reuse": "same lesson problem as another assessment, as the lesson has it",
        "numbers_changed": {},
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
@@ -5217,8 +5474,8 @@
        }
       },
       {
-       "id": "quiz-g4-priority-w17-4",
-       "n": 4,
+       "id": "quiz-g4-priority-w17-5",
+       "n": 5,
        "section": "review",
        "review_of": {
         "week": 13,
@@ -5254,7 +5511,7 @@
        "image": null,
        "picture_ref": {
         "html": "quiz-g4-priority/w17.html",
-        "cell": "youdo-3"
+        "cell": "youdo-4"
        },
        "source_lesson": {
         "id": "G4_Decompose_a_fraction",
@@ -5274,7 +5531,7 @@
        }
       }
      ],
-     "topic": "Multiply a unit fraction; add tenths and hundredths"
+     "topic": "Multiply fractions by whole numbers; add tenths and hundredths"
     },
     "w18": {
      "name": "Week 8 quiz",

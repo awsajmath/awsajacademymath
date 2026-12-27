@@ -192,6 +192,15 @@
   },
   {
    "n": 22,
+   "say": "Let's check Majid's idea.",
+   "ask": "Is Majid right?",
+   "look_for": {
+    "right": "False. It points to 17.",
+    "mistake": "Circles True: does not count on from 15."
+   }
+  },
+  {
+   "n": 23,
    "say": "Let's read an arrow.",
    "ask": "What number is the arrow pointing to?",
    "look_for": {
@@ -200,21 +209,12 @@
    }
   },
   {
-   "n": 23,
+   "n": 24,
    "say": "Let's write missing numbers.",
    "ask": "What are the missing numbers?",
    "look_for": {
     "right": "3, 6, 8",
     "mistake": "Writes 4 for 3: skips a number."
-   }
-  },
-  {
-   "n": 24,
-   "say": "Let's find 1 more.",
-   "ask": "What is 1 more than 16?",
-   "look_for": {
-    "right": "17",
-    "mistake": "Writes 15: finds 1 less, not 1 more."
    }
   },
   {
@@ -246,15 +246,6 @@
   },
   {
    "n": 28,
-   "say": "Let's check Majid's idea.",
-   "ask": "Is Majid right?",
-   "look_for": {
-    "right": "False. It points to 17.",
-    "mistake": "Circles True: does not count on from 15."
-   }
-  },
-  {
-   "n": 29,
    "say": "Let's find 1 less.",
    "ask": "What is 1 less than 19?",
    "look_for": {
@@ -263,7 +254,7 @@
    }
   },
   {
-   "n": 30,
+   "n": 29,
    "say": "Let's count more crayons.",
    "ask": "How many crayons are there?",
    "look_for": {
@@ -272,7 +263,7 @@
    }
   },
   {
-   "n": 31,
+   "n": 30,
    "say": "Let's count crayons.",
    "ask": "How many crayons are there?",
    "look_for": {
@@ -281,12 +272,21 @@
    }
   },
   {
-   "n": 32,
+   "n": 31,
    "say": "Count the marks from 0. Go past 5.",
    "ask": "How many marks after 0 is your arrow?",
    "look_for": {
     "right": "6 and 9. 6, 7, 8, 9 and 10 are right. Count the marks.",
     "mistake": "Counts the 0 mark as 1."
+   }
+  },
+  {
+   "n": 32,
+   "say": "Let's find 1 more.",
+   "ask": "What is 1 more than 16?",
+   "look_for": {
+    "right": "17",
+    "mistake": "Writes 15: finds 1 less, not 1 more."
    }
   }
  ]

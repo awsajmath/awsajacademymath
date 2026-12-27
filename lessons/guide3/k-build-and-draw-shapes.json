@@ -192,6 +192,15 @@
   },
   {
    "n": 22,
+   "say": "Let's draw a shape with 4 sides.",
+   "ask": "Can you draw a shape with 4 sides?",
+   "look_for": {
+    "right": "for example a rectangle 3 dots by 2 dots",
+    "mistake": "Draws a square: all 4 sides the same."
+   }
+  },
+  {
+   "n": 23,
    "say": "Let's draw a rectangle.",
    "ask": "Can you draw a rectangle?",
    "look_for": {
@@ -200,21 +209,12 @@
    }
   },
   {
-   "n": 23,
+   "n": 24,
    "say": "Joud says a square needs 3 sticks.",
    "ask": "Is Joud right?",
    "look_for": {
     "right": "False. A square needs 4 sticks.",
     "mistake": "Circles True: forgets a square has 4 sides."
-   }
-  },
-  {
-   "n": 24,
-   "say": "Let's draw a shape with 4 sides.",
-   "ask": "Can you draw a shape with 4 sides?",
-   "look_for": {
-    "right": "for example a rectangle 3 dots by 2 dots",
-    "mistake": "Draws a square: all 4 sides the same."
    }
   }
  ]

@@ -210,6 +210,15 @@
   },
   {
    "n": 24,
+   "say": "Let's count 7 groups of 5 in 5s.",
+   "ask": "How many in all?",
+   "look_for": {
+    "right": "35",
+    "mistake": "Writes 12: adds 7 and 5."
+   }
+  },
+  {
+   "n": 25,
    "say": "Let's count the fingers in 5s.",
    "ask": "How many fingers in all?",
    "look_for": {
@@ -218,21 +227,12 @@
    }
   },
   {
-   "n": 25,
+   "n": 26,
    "say": "Use 10 dots each time. Make the groups equal.",
    "ask": "Can you make groups of 5? Groups of 2?",
    "look_for": {
     "right": "2 groups of 5 · 5 groups of 2. 10 groups of 1 and 1 group of 10 also work.",
     "mistake": "Makes 10, but the groups are not equal."
-   }
-  },
-  {
-   "n": 26,
-   "say": "Let's count 7 groups of 5 in 5s.",
-   "ask": "How many in all?",
-   "look_for": {
-    "right": "35",
-    "mistake": "Writes 12: adds 7 and 5."
    }
   }
  ]

@@ -94,6 +94,7 @@
   }
  },
  "warm-3": {
+  "asks": {"n": 6, "2": "Look at 5. Is it 4 or less, or 5 or more?"},
   "goal": "We find: 3,456,789 rounded to the nearest 100,000.",
   "steps": [
    "Circle the hundred thousands digit: 4.",

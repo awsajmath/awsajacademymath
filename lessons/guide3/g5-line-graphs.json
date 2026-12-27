@@ -201,20 +201,20 @@
   },
   {
    "n": 23,
-   "say": "Read both lines for March and subtract.",
-   "ask": "How much colder is London?",
-   "look_for": {
-    "right": "25 − 10 = 15",
-    "mistake": "Adding: 30."
-   }
-  },
-  {
-   "n": 24,
    "say": "Find what one square is worth on the distance axis.",
    "ask": "Why is Mo wrong?",
    "look_for": {
     "right": "4; 12",
     "mistake": "Writes 3: counts 3 squares up, as if one square is 1 km."
+   }
+  },
+  {
+   "n": 24,
+   "say": "Read both lines for March and subtract.",
+   "ask": "How much colder is London?",
+   "look_for": {
+    "right": "25 − 10 = 15",
+    "mistake": "Adding: 30."
    }
   },
   {

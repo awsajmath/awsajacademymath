@@ -201,20 +201,20 @@
   },
   {
    "n": 23,
-   "say": "Look for two ones that make 10.",
-   "ask": "What is 19 + 11 + 36?",
-   "look_for": {
-    "right": "9 + 1 = 10. Tens 50, ones 16. 66",
-    "mistake": "Writing 56: losing the new ten."
-   }
-  },
-  {
-   "n": 24,
    "say": "Add the tens, then the ones, to check Ray's sum.",
    "ask": "Is Ray right?",
    "look_for": {
     "right": "No. 75. Ray forgot the ten made by the ones",
     "mistake": "Says yes: keeps only the 5 from 15 ones, like Ray."
+   }
+  },
+  {
+   "n": 24,
+   "say": "Look for two ones that make 10.",
+   "ask": "What is 19 + 11 + 36?",
+   "look_for": {
+    "right": "9 + 1 = 10. Tens 50, ones 16. 66",
+    "mistake": "Writing 56: losing the new ten."
    }
   },
   {

@@ -192,15 +192,6 @@
   },
   {
    "n": 22,
-   "say": "Let's check Rashid.",
-   "ask": "Is Rashid right?",
-   "look_for": {
-    "right": "No. Each cup must be full.",
-    "mistake": "Says Yes: counts cups that are not full."
-   }
-  },
-  {
-   "n": 23,
    "say": "Let's compare capacity.",
    "ask": "Which has the greater capacity?",
    "look_for": {
@@ -209,7 +200,7 @@
    }
   },
   {
-   "n": 24,
+   "n": 23,
    "say": "Let's fill 2 buckets.",
    "ask": "How many cups fill 2 buckets?",
    "look_for": {
@@ -218,7 +209,7 @@
    }
   },
   {
-   "n": 25,
+   "n": 24,
    "say": "Let's compare capacity.",
    "ask": "Which has the greater capacity?",
    "look_for": {
@@ -227,21 +218,30 @@
    }
   },
   {
-   "n": 26,
-   "say": "Draw the glasses. Count 2 cups for each glass.",
-   "ask": "How many cups does 1 glass need?",
-   "look_for": {
-    "right": "3 glasses. 6 cups. 4 glasses are 8 cups. 5 glasses are 10 cups.",
-    "mistake": "Counts 1 cup for each glass: 3 cups."
-   }
-  },
-  {
-   "n": 27,
+   "n": 25,
    "say": "Let's fill a bucket with pitchers.",
    "ask": "How many cups fill the bucket?",
    "look_for": {
     "right": "15 (5, 10, 15)",
     "mistake": "Writes 8 (5 + 3)."
+   }
+  },
+  {
+   "n": 26,
+   "say": "Let's check Rashid.",
+   "ask": "Is Rashid right?",
+   "look_for": {
+    "right": "No. Each cup must be full.",
+    "mistake": "Says Yes: counts cups that are not full."
+   }
+  },
+  {
+   "n": 27,
+   "say": "Draw the glasses. Count 2 cups for each glass.",
+   "ask": "How many cups does 1 glass need?",
+   "look_for": {
+    "right": "3 glasses. 6 cups. 4 glasses are 8 cups. 5 glasses are 10 cups.",
+    "mistake": "Counts 1 cup for each glass: 3 cups."
    }
   }
  ]

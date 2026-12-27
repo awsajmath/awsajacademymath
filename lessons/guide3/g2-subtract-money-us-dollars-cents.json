@@ -201,20 +201,20 @@
   },
   {
    "n": 23,
-   "say": "80 dh − 90 dh is not enough, so exchange QR 1.",
-   "ask": "How much is left?",
-   "look_for": {
-    "right": "QR 2 and 90 dh",
-    "mistake": "Writes QR 3 and 10 dh: does 90 − 80, not exchanges QR 1."
-   }
-  },
-  {
-   "n": 24,
    "say": "Look at how close the two amounts are.",
    "ask": "What is the difference?",
    "look_for": {
     "right": "15 dh. Count on: the amounts are close.",
     "mistake": "Counting back from QR 4 and 85 dh."
+   }
+  },
+  {
+   "n": 24,
+   "say": "80 dh − 90 dh is not enough, so exchange QR 1.",
+   "ask": "How much is left?",
+   "look_for": {
+    "right": "QR 2 and 90 dh",
+    "mistake": "Writes QR 3 and 10 dh: does 90 − 80, not exchanges QR 1."
    }
   },
   {

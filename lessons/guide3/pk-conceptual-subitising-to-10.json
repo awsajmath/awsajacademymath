@@ -174,20 +174,20 @@
   },
   {
    "n": 20,
-   "say": "Now try this one on your own.",
-   "ask": "How many are in each group?",
-   "look_for": {
-    "right": "7",
-    "mistake": "Counts only 1 group."
-   }
-  },
-  {
-   "n": 21,
    "say": "Look at the plates.",
    "ask": "Which 2 plates show 8?",
    "look_for": {
     "right": "4 and 4 (top left) and 5 and 3 (bottom).",
     "mistake": "Circles 6 and 1: that is 7."
+   }
+  },
+  {
+   "n": 21,
+   "say": "Now try this one on your own.",
+   "ask": "How many are in each group?",
+   "look_for": {
+    "right": "7",
+    "mistake": "Counts only 1 group."
    }
   },
   {

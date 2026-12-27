@@ -81,6 +81,7 @@
   }
  },
  "wedo-1": {
+  "asks": {"n": 4, "3": "4 and how many more make 6?"},
   "goal": "We find: 2 plates that make 6.",
   "steps": [
    "Say the whole: 6.",
@@ -108,6 +109,7 @@
   }
  },
  "wedo-2": {
+  "asks": {"n": 4, "3": "5 and what make 9?"},
   "goal": "We find: 2 plates that make 9.",
   "steps": [
    "Say the whole: 9.",
@@ -135,6 +137,7 @@
   }
  },
  "wedo-3": {
+  "asks": {"n": 4, "3": "Which plate goes with 6 to make 8?"},
   "goal": "We find: 2 plates that make 8.",
   "steps": [
    "Say the whole: 8.",
@@ -162,6 +165,7 @@
   }
  },
  "youdo-0": {
+  "asks": {"n": 4, "3": "3 and how many more make 5?"},
   "goal": "We find: 2 plates that make 5.",
   "steps": [
    "Say the whole: 5.",
@@ -189,6 +193,7 @@
   }
  },
  "youdo-1": {
+  "asks": {"n": 4, "3": "Which plate goes with 4 to make 6?"},
   "goal": "We find: 2 plates that make 6.",
   "steps": [
    "Say the whole: 6.",
@@ -216,6 +221,7 @@
   }
  },
  "exit-0": {
+  "asks": {"n": 4, "3": "5 and what make 8?"},
   "boxes": ["5", "3"],
   "goal": "We find: 2 plates that make 8.",
   "steps": [
@@ -244,6 +250,7 @@
   }
  },
  "youdo-2": {
+  "asks": {"n": 4, "3": "4 and how many more make 7?"},
   "goal": "We find: 2 plates that make 7.",
   "steps": [
    "Say the whole: 7.",
@@ -271,6 +278,7 @@
   }
  },
  "youdo-4": {
+  "asks": {"n": 4, "3": "7 and what make 10?"},
   "goal": "We find: 2 plates that make 10.",
   "steps": [
    "Say the whole: 10.",
@@ -495,6 +503,7 @@
   }
  },
  "youdo-5": {
+  "asks": {"n": 3, "2": "4 and how many more make 8?"},
   "goal": "We find: 2 parts that make 8.",
   "steps": [
    "Draw 4 dots on this side.",

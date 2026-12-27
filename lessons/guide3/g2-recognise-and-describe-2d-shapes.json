@@ -192,6 +192,15 @@
   },
   {
    "n": 22,
+   "say": "A quadrilateral has 4 straight sides.",
+   "ask": "What quadrilateral did you draw?",
+   "look_for": {
+    "right": "Any closed shape with 4 straight sides that is not a square.",
+    "mistake": "Draws a square: misses the word not in the task."
+   }
+  },
+  {
+   "n": 23,
    "say": "A triangle has 3 straight sides.",
    "ask": "Is this shape a triangle?",
    "look_for": {
@@ -200,7 +209,7 @@
    }
   },
   {
-   "n": 23,
+   "n": 24,
    "say": "A quadrilateral has 4 straight sides.",
    "ask": "Which shapes are quadrilaterals?",
    "look_for": {
@@ -209,21 +218,12 @@
    }
   },
   {
-   "n": 24,
+   "n": 25,
    "say": "Match each shape name to its number of sides.",
    "ask": "What shape has 6 straight sides?",
    "look_for": {
     "right": "b) hexagon",
     "mistake": "Circles pentagon: mixes up pentagon (5 sides) and hexagon (6 sides)."
-   }
-  },
-  {
-   "n": 25,
-   "say": "A quadrilateral has 4 straight sides.",
-   "ask": "What quadrilateral did you draw?",
-   "look_for": {
-    "right": "Any closed shape with 4 straight sides that is not a square.",
-    "mistake": "Draws a square: misses the word not in the task."
    }
   }
  ]

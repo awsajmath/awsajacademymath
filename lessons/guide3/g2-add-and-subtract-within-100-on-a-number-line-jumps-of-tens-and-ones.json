@@ -183,15 +183,6 @@
   },
   {
    "n": 21,
-   "say": "Start at 56 and jump back 2 tens.",
-   "ask": "What is 56 − 20?",
-   "look_for": {
-    "right": "46, 36 · 56 − 20 = 36",
-    "mistake": "Jumping forward to 76."
-   }
-  },
-  {
-   "n": 22,
    "say": "Lulwa gets 3 tens, so we draw 3 jumps of 10.",
    "ask": "How many riyals does Lulwa have now?",
    "look_for": {
@@ -200,7 +191,25 @@
    }
   },
   {
+   "n": 22,
+   "say": "Jump 2 tens. Then jump the ones.",
+   "ask": "Where are you after 2 jumps of 10?",
+   "look_for": {
+    "right": "43 + 24 = 67. Check: the number you add is 21 to 29.",
+    "mistake": "Makes the tens jumps but forgets the ones."
+   }
+  },
+  {
    "n": 23,
+   "say": "Start at 56 and jump back 2 tens.",
+   "ask": "What is 56 − 20?",
+   "look_for": {
+    "right": "46, 36 · 56 − 20 = 36",
+    "mistake": "Jumping forward to 76."
+   }
+  },
+  {
+   "n": 24,
    "say": "Look at where the jumps start and which way they go.",
    "ask": "What number sentence do the jumps show?",
    "look_for": {
@@ -209,7 +218,7 @@
    }
   },
   {
-   "n": 24,
+   "n": 25,
    "say": "Jump 2 tens, then 2 ones.",
    "ask": "What is 37 + 22?",
    "look_for": {
@@ -218,21 +227,12 @@
    }
   },
   {
-   "n": 25,
+   "n": 26,
    "say": "Jump back 2 tens, then 1 one.",
    "ask": "What is 49 − 21?",
    "look_for": {
     "right": "2 tens and 1 one · 39, 29, 28 · 49 − 21 = 28",
     "mistake": "Answering 38: jumping back only 1 ten."
-   }
-  },
-  {
-   "n": 26,
-   "say": "Jump 2 tens. Then jump the ones.",
-   "ask": "Where are you after 2 jumps of 10?",
-   "look_for": {
-    "right": "43 + 24 = 67. Check: the number you add is 21 to 29.",
-    "mistake": "Makes the tens jumps but forgets the ones."
    }
   }
  ]

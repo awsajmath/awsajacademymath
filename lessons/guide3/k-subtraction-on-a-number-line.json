@@ -210,6 +210,15 @@
   },
   {
    "n": 24,
+   "say": "Let's find the start: ___ − 5 = 4.",
+   "ask": "What is the missing number?",
+   "look_for": {
+    "right": "9. 9 − 5 = 4 (start on 4, count on 5 to 9)",
+    "mistake": "Writes 1: takes 4 from 5."
+   }
+  },
+  {
+   "n": 25,
    "say": "The jumps show 8 − 3.",
    "ask": "Which one is the answer?",
    "look_for": {
@@ -218,7 +227,7 @@
    }
   },
   {
-   "n": 25,
+   "n": 26,
    "say": "Noor has 10 shells and gives 7 away.",
    "ask": "What is 10 − 7?",
    "look_for": {
@@ -227,21 +236,12 @@
    }
   },
   {
-   "n": 26,
+   "n": 27,
    "say": "Pick a number less than 4. Jump back to it.",
    "ask": "How many jumps from 8 to your number?",
    "look_for": {
     "right": "8 − 5 = 3 · 8 − 7 = 1. 8 − 6 = 2 and 8 − 8 = 0 also work.",
     "mistake": "Lands on 4. 4 is not less than 4."
-   }
-  },
-  {
-   "n": 27,
-   "say": "Let's find the start: ___ − 5 = 4.",
-   "ask": "What is the missing number?",
-   "look_for": {
-    "right": "9. 9 − 5 = 4 (start on 4, count on 5 to 9)",
-    "mistake": "Writes 1: takes 4 from 5."
    }
   }
  ]

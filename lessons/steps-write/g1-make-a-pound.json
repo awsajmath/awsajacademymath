@@ -30,6 +30,7 @@
   "answer": "7 + 3 = 10."
  },
  "warm-2": {
+  "asks": {"n": 3, "1": "Start at 10 dh. What numbers do we count next?"},
   "goal": "We find: the total of 10 dh, 10 dh, 5 dh and 1 dh.",
   "steps": [
    "Start with the biggest coin: 10 dh.",
@@ -45,6 +46,7 @@
   "answer": "The total is 26 dh."
  },
  "pre-2": {
+  "asks": {"n": 3, "1": "Start at 25 dh. What is 10 dh more?"},
   "goal": "We find: the total of 25 dh, 10 dh and 10 dh.",
   "steps": [
    "Start with the biggest coin: 25 dh.",
@@ -60,6 +62,7 @@
   "answer": "The total is 45 dh."
  },
  "ido-0": {
+  "asks": {"n": 4, "3": "We are at 90. What does the last coin make?"},
   "goal": "We decide: do the coins make QR 1?",
   "steps": [
    "Each coin is 10 dh. Count in 10s.",
@@ -111,6 +114,7 @@
   "keep": [{"k": "open", "stops": ["32 dh", "100 dh"], "at": [0, 2]}, {"k": "open", "stops": ["32 dh", "40 dh", "100 dh"], "jumps": [[0, 1, "8 dh"]]}, {"k": "open", "stops": ["32 dh", "40 dh", "100 dh"], "jumps": [[0, 1, "8 dh"], [1, 2, "60 dh"]]}, {"k": "open", "stops": ["32 dh", "40 dh", "100 dh"], "jumps": [[0, 1, "8 dh"], [1, 2, "60 dh"], [0, 2, "68 dh", "b"]]}]
  },
  "wedo-0": {
+  "asks": {"n": 4, "2": "How many jumps of 25 make 100?"},
   "goal": "We find: how many 25 dh coins make QR 1.",
   "steps": [
    "QR 1 is 100 dh.",
@@ -127,6 +131,7 @@
   "answer": "4 coins of 25 dh make QR 1."
  },
  "wedo-1": {
+  "asks": {"n": 3, "2": "How many jumps of 10 dh are there from 70 dh to 100 dh?"},
   "goal": "We find: 70 dh + ? = 100 dh",
   "steps": [
    "Draw a number line from 70 dh to 100 dh.",
@@ -199,6 +204,7 @@
   }
  },
  "youdo-0": {
+  "asks": {"n": 4, "1": "What is 50 and 50 more?"},
   "goal": "We find: how many 50 dh coins make QR 1.",
   "steps": [
    "QR 1 is 100 dh.",
@@ -250,6 +256,7 @@
   "keep": [{"k": "line", "lo": 40, "hi": 100, "step": 5, "lab": [45, 50, 100], "jumps": [[45, 50, "5"]]}, {"k": "line", "lo": 40, "hi": 100, "step": 5, "lab": [45, 50, 100], "jumps": [[45, 50, "5"], [50, 100, "50"]]}, {"k": "bar", "rows": [{"lab": "", "parts": [[45, "45 dh", "r"], [5, "5", "y"], [50, "50", "b"]], "top": "100 dh"}]}, {"k": "bar", "rows": [{"lab": "", "parts": [[45, "45 dh", "r"], [55, "55 dh", "b"]], "top": "100 dh"}]}]
  },
  "exit-0": {
+  "asks": {"n": 4, "2": "How many jumps of 10 make 100?"},
   "goal": "We find: how many 10 dh coins make QR 1.",
   "steps": [
    "QR 1 is 100 dh.",
@@ -355,6 +362,7 @@
   "keep": [{"k": "open", "stops": ["64 dh", "100 dh"], "at": [0, 2]}, {"k": "open", "stops": ["64 dh", "70 dh", "100 dh"], "jumps": [[0, 1, "6 dh"]]}, {"k": "open", "stops": ["64 dh", "70 dh", "100 dh"], "jumps": [[0, 1, "6 dh"], [1, 2, "30 dh"]]}, {"k": "open", "stops": ["64 dh", "70 dh", "100 dh"], "jumps": [[0, 1, "6 dh"], [1, 2, "30 dh"], [0, 2, "36 dh", "b"]]}]
  },
  "youdo-6": {
+  "asks": {"n": 4, "2": "Which coins can make the other 50 dh?"},
   "goal": "We find: 3 ways that work.",
   "steps": [
    "QR 1 is 100 dh.",
@@ -391,6 +399,7 @@
   "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["? dh + ? dh = 100 dh"]}]], "write": [{"k": "eq", "rows": ["? dh + ? dh = 100 dh"]}, {"k": "eq", "rows": ["? dh + 5 dh = 100 dh"]}, {"k": "eq", "rows": ["95 dh + 5 dh = 100 dh"]}, {"k": "eq", "rows": ["95 dh + 5 dh = 100 dh", "92 dh + 8 dh = 100 dh", "99 dh + 1 dh = 100 dh"]}]}
  },
  "pre-0": {
+  "asks": {"n": 4, "2": "How many more is 10 than 6?"},
   "goal": "We find: 6 + ? = 10",
   "steps": [
    "The whole is 10. One part is 6.",

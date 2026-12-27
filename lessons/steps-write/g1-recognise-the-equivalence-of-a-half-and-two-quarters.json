@@ -1,5 +1,6 @@
 {
  "exit-0": {
+  "asks": {"n": 6, "4": "Compare the bars. Where do the colored parts end?"},
   "goal": "We decide: is 1/2 of the top bar the same amount as 2/4 of the bottom bar?",
   "steps": [
    "Top bar: count the equal parts: 2.",
@@ -55,6 +56,7 @@
   "fill": ["10", "10"]
  },
  "ido-0": {
+  "asks": {"n": 5, "3": "Do the 2 shaded parts end at the same place?"},
   "goal": "We find: how many fourths make 1 half of the bar.",
   "steps": [
    "Check: the 2 bars are the same length.",
@@ -72,6 +74,7 @@
   "answer": "1 half = 2 fourths (1/2 = 2/4)."
  },
  "ido-1": {
+  "asks": {"n": 4, "1": "What does 2⁄4 of the circle mean?"},
   "goal": "We find: 2/4 of the circle, and we decide if it is the same amount as 1/2.",
   "steps": [
    "Count the equal parts of the circle: 4.",
@@ -195,6 +198,7 @@
   }
  },
  "pre-2": {
+  "asks": {"n": 3, "2": "How many of the 4 parts are shaded?"},
   "goal": "We find: how many equal parts, and how many parts are shaded.",
   "steps": [
    "Count all the equal parts: 4.",
@@ -219,6 +223,7 @@
   "fill": ["4", "2"]
  },
  "wedo-0": {
+  "asks": {"n": 5, "4": "Do 1⁄2 and 2⁄4 fill the same space?"},
   "goal": "We decide: is the same amount shaded in the 2 circles?",
   "steps": [
    "The 2 circles are the same size.",
@@ -251,6 +256,7 @@
   }
  },
  "wedo-1": {
+  "asks": {"n": 4, "3": "Look at the shaded part. How much of the square is it?"},
   "goal": "We find: the fraction that is the same amount as 2/4 of the square.",
   "steps": [
    "Count the equal parts of the square: 4 triangles.",
@@ -300,6 +306,7 @@
   "answer": "2/4 of 16 = 8."
  },
  "wedo-3": {
+  "asks": {"n": 4, "1": "Are the parts of 2⁄4 bigger or smaller than 1⁄2?"},
   "goal": "We decide: is Dana right that 2/4 is more than 1/2?",
   "steps": [
    "Look at the 2 bars: same length.",
@@ -332,6 +339,7 @@
   }
  },
  "youdo-0": {
+  "asks": {"n": 5, "2": "Is half of shape C shaded?"},
   "goal": "We find: the shapes that show 1/2 shaded.",
   "steps": [
    "A: half of A is shaded. Circle A.",
@@ -367,6 +375,7 @@
   }
  },
  "youdo-1": {
+  "asks": {"n": 3, "2": "How many of the 4 parts do we color for 2⁄4?"},
   "goal": "We find: 2/4 of the bar, and color it.",
   "steps": [
    "Count the equal parts of the bar: 4.",
@@ -402,6 +411,7 @@
   }
  },
  "youdo-2": {
+  "asks": {"n": 6, "5": "Which circle has more color, or is it the same?"},
   "goal": "We decide: is 1/2 of the first circle the same amount as 2/4 of the second?",
   "steps": [
    "First circle: count the equal parts: 2.",
@@ -459,6 +469,7 @@
   "answer": "1/2 of 12 = 6."
  },
  "youdo-4": {
+  "asks": {"n": 5, "2": "There are 3 in each group. How many in 2 groups?"},
   "goal": "We find: 2/4 of 12.",
   "steps": [
    "Share 12 into 4 equal groups: 3 in each.",
@@ -509,6 +520,7 @@
   "fill": ["2"]
  },
  "youdo-6": {
+  "asks": {"n": 4, "1": "How many parts make 2 fourths?"},
   "goal": "We find: 3 ways that work.",
   "steps": [
    "Each square has 4 equal parts.",
@@ -576,6 +588,7 @@
   "answer": "15 − 8 = 7."
  },
  "warm-2": {
+  "asks": {"n": 3, "1": "Start at 10 dh. What do we count on to?"},
   "goal": "We find: the total of 10 dh, 10 dh, 5 dh and 1 dh.",
   "steps": [
    "Start with the biggest coin: 10 dh.",
@@ -591,6 +604,7 @@
   "answer": "The total is 26 dirhams."
  },
  "warm-1": {
+  "asks": {"n": 7, "6": "What do 3 tens and 7 ones make?"},
   "goal": "We find: the number the tens and ones show.",
   "steps": [
    "Count the tens in 10s: 10, 20, 30.",
@@ -607,6 +621,7 @@
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  },
  "youdo-8": {
+  "asks": {"n": 4, "3": "Does one shaded part go further than the other?"},
   "goal": "We decide: is Lulwa right that 1/2 is more than 2/4?",
   "steps": [
    "Look at the 2 bars: same length.",

@@ -60,6 +60,7 @@
   "answer": "43 × 2 = 86 and 12 × 4 = 48."
  },
  "youdo-4": {
+  "asks": {"n": 4, "2": "Multiply the tens and the ones. Is 23 × 3 equal to 66?"},
   "goal": "We decide: true or false for each one.",
   "steps": [
    "11 × 5: 10 × 5 = 50, 1 × 5 = 5. 55. True.",
@@ -309,6 +310,7 @@
   "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["?? × 3 = ?"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["?? × 3 = ?"]}], [{"k": "own"}, {"k": "eq", "rows": ["?1 × 3 = ?"]}], [{"k": "own"}, {"k": "eq", "rows": ["?1 × 3 = ?"]}], [{"k": "own"}, {"k": "eq", "rows": ["?1 × 3 = 63"]}], [{"k": "own"}, {"k": "eq", "rows": ["21 × 3 = 63", "12 × 4 = 48", "34 × 2 = 68"]}]]}
  },
  "pre-1": {
+  "asks": {"n": 3, "0": "How many tens and ones are in 24?"},
   "goal": "We find: the tens part and the ones part of 24.",
   "steps": [
    "24 has 2 tens and 4 ones.",

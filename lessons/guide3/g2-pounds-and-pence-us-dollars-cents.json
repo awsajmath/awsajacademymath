@@ -192,6 +192,15 @@
   },
   {
    "n": 22,
+   "say": "Count the value, not the number of coins.",
+   "ask": "Is Luay right?",
+   "look_for": {
+    "right": "No. 6 coins is 6 dirhams. 3 coins is 75 dirhams.",
+    "mistake": "Says yes: counts the coins, not their value."
+   }
+  },
+  {
+   "n": 23,
    "say": "Add the values of the 4 coins.",
    "ask": "Can you make 1 riyal with coins?",
    "look_for": {
@@ -200,7 +209,7 @@
    }
   },
   {
-   "n": 23,
+   "n": 24,
    "say": "Find two coins that add to 60 dirhams.",
    "ask": "Which coins make 60 dirhams?",
    "look_for": {
@@ -209,21 +218,12 @@
    }
   },
   {
-   "n": 24,
+   "n": 25,
    "say": "Look for 2 riyals, then 35 dirhams.",
    "ask": "Which shows 2 riyals and 35 dirhams?",
    "look_for": {
     "right": "A",
     "mistake": "Circles C: sees 2 riyals and does not count the dirhams."
-   }
-  },
-  {
-   "n": 25,
-   "say": "Count the value, not the number of coins.",
-   "ask": "Is Luay right?",
-   "look_for": {
-    "right": "No. 6 coins is 6 dirhams. 3 coins is 75 dirhams.",
-    "mistake": "Says yes: counts the coins, not their value."
    }
   },
   {

@@ -201,6 +201,15 @@
   },
   {
    "n": 23,
+   "say": "Find the middle mark between the two hundreds.",
+   "ask": "What number is halfway?",
+   "look_for": {
+    "right": "350",
+    "mistake": "Writes 305: adds 5, not half of 100."
+   }
+  },
+  {
+   "n": 24,
    "say": "Count on in 100s from 0.",
    "ask": "What are the missing numbers?",
    "look_for": {
@@ -209,21 +218,12 @@
    }
   },
   {
-   "n": 24,
+   "n": 25,
    "say": "Find the number in the middle of the two ends.",
    "ask": "What number is halfway?",
    "look_for": {
     "right": "500",
     "mistake": "Writes 400: counts one jump from 300, not to the middle."
-   }
-  },
-  {
-   "n": 25,
-   "say": "Find the middle mark between the two hundreds.",
-   "ask": "What number is halfway?",
-   "look_for": {
-    "right": "350",
-    "mistake": "Writes 305: adds 5, not half of 100."
    }
   },
   {
@@ -246,6 +246,15 @@
   },
   {
    "n": 28,
+   "say": "Find what each interval is worth, then count back.",
+   "ask": "What number is B?",
+   "look_for": {
+    "right": "350",
+    "mistake": "Writes 400: counts back 1 jump of 50, not 2."
+   }
+  },
+  {
+   "n": 29,
    "say": "Find what each interval is worth, then count on.",
    "ask": "What number is it?",
    "look_for": {
@@ -254,21 +263,12 @@
    }
   },
   {
-   "n": 29,
+   "n": 30,
    "say": "Count on in 50s.",
    "ask": "How much are 2 intervals worth?",
    "look_for": {
     "right": "Start 0, end 500 · start 200, end 700 · start 500, end 1,000. The end is always 500 more than the start.",
     "mistake": "Adds only 1 interval of 50."
-   }
-  },
-  {
-   "n": 30,
-   "say": "Find what each interval is worth, then count back.",
-   "ask": "What number is B?",
-   "look_for": {
-    "right": "350",
-    "mistake": "Writes 400: counts back 1 jump of 50, not 2."
    }
   }
  ]

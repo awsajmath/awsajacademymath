@@ -96,6 +96,7 @@
   "answer": "9 × 7 = 63."
  },
  "youdo-0": {
+  "asks": {"n": 4, "1": "Which amount is the whole bar: 3,000 g or 500 g?"},
   "goal": "We find: how much rice is left, in g.",
   "steps": [
    "Change 3 kg to g: 1 kg is 1,000 g. 3 kg = 3,000 g.",
@@ -238,6 +239,7 @@
   ]
  },
  "wedo-3": {
+  "asks": {"n": 4, "2": "How many mL are in 3 L?"},
   "goal": "We decide: is each sentence True or False?",
   "steps": [
    "1.5 m = 150 cm. 150 + 50 = 200 cm = 2 m. True.",
@@ -540,6 +542,7 @@
   "ask": "A fish is 58 cm long. A dolphin is 4 times as long as the fish. How long is the dolphin? Write the answer in meters. // 4 × 58 cm = [232] cm, [232] cm = [2.32] m"
  },
  "youdo-9": {
+  "asks": {"n": 4, "1": "What is 2 L + 600 mL in mL?"},
   "goal": "We decide: is each sentence True or False?",
   "steps": [
    "1.2 m = 120 cm. 120 + 80 = 200 cm = 2 m. True.",

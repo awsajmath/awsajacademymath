@@ -15,6 +15,7 @@
   "answer": "The next number is 20."
  },
  "warm-2": {
+  "asks": {"n": 5, "3": "We counted 2 sides. What number comes next?"},
   "goal": "We find: how many sides a triangle has.",
   "steps": [
    "Put a finger on one side. Mark the start.",
@@ -63,6 +64,7 @@
   "answer": "30 + 20 = 50."
  },
  "wedo-3": {
+  "asks": {"n": 3, "1": "There are 2 groups. How many 10s do we write?"},
   "goal": "We find: 2 × 10 as an addition.",
   "steps": [
    "2 × 10 means 2 groups of 10.",
@@ -77,6 +79,7 @@
   "answer": "2 × 10 = 10 + 10."
  },
  "youdo-3": {
+  "asks": {"n": 3, "1": "How many 10s do we write for 3 groups?"},
   "goal": "We find: 3 × 10 as an addition.",
   "steps": [
    "3 × 10 means 3 groups of 10.",
@@ -91,6 +94,7 @@
   "answer": "3 × 10 = 10 + 10 + 10."
  },
  "exit-1": {
+  "asks": {"n": 3, "1": "How many groups of 2 are there?"},
   "goal": "We find: 2 + 2 + 2 + 2 + 2 as a multiplication.",
   "steps": [
    "Make 1 jump of 2 for each 2: 2, 4, 6, 8, 10.",
@@ -106,6 +110,7 @@
   "answer": "2 + 2 + 2 + 2 + 2 is 5 × 2."
  },
  "wedo-2": {
+  "asks": {"n": 3, "1": "How many jumps of 5 did we make?"},
   "goal": "We find: 5 + 5 + 5 as a multiplication.",
   "steps": [
    "Make 1 jump of 5 for each 5: 5, 10, 15.",
@@ -121,6 +126,7 @@
   "answer": "5 + 5 + 5 is 3 × 5."
  },
  "youdo-2": {
+  "asks": {"n": 3, "2": "How do we write 4 groups of 2 with ×?"},
   "goal": "We find: 2 + 2 + 2 + 2 as a multiplication.",
   "steps": [
    "Make 1 jump of 2 for each 2: 2, 4, 6, 8.",
@@ -173,6 +179,7 @@
   "keep": [-1, {"k": "grp", "n": 5, "each": 4, "as": "dot", "c": "r", "ring": [0, 1, 2, 3, 4], "names": ["1", "2", "3", "4", "5"]}, 0, 1, [{"k": "line", "lo": 0, "hi": 20, "step": 1, "lab": 4, "jumps": [[0, 4, "+4"], [4, 8, "+4"], [8, 12, "+4"], [12, 16, "+4"], [16, 20, "+4"]], "ring": [20]}, {"k": "eq", "rows": ["4 + 4 + 4 + 4 + 4 = 20", "5 × 4 = 20"], "size": 32}]]
  },
  "pre-1": {
+  "asks": {"n": 3, "1": "How many are in 1 group?"},
   "goal": "We find: how many groups, and how many in each group.",
   "steps": [
    "Count the groups: 3.",
@@ -285,6 +292,7 @@
   "seePics": [-1, [{"k": "grp", "n": 2, "each": 4, "as": "dot", "c": "g", "names": ["4", " "]}, {"k": "eq", "rows": ["4, ?"]}], [{"k": "grp", "n": 2, "each": 4, "as": "dot", "c": "g", "names": ["4", " "]}, {"k": "eq", "rows": ["2 × 4 = ?", "4 + 4 = ?"], "size": 30}]]
  },
  "youdo-4": {
+  "asks": {"n": 5, "2": "Share 12 into 3 equal groups. How many are in each?"},
   "goal": "We find: the missing number in 3 × ? = 12.",
   "steps": [
    "3 equal groups make 12.",
@@ -320,6 +328,7 @@
   "seePics": [{"k": "line", "lo": 0, "hi": 8, "step": 1, "lab": [0, 4, 8], "jumps": [[0, 4, "+4"], [4, 8, "+4"]], "ring": [8]}, {"k": "line", "lo": 0, "hi": 8, "step": 1, "lab": [0, 4, 8], "jumps": [[0, 4, "1"], [4, 8, "?"]], "ring": [8]}]
  },
  "warm-1": {
+  "asks": {"n": 4, "1": "What does between 46 and 48 mean?"},
   "goal": "We find: the number between 46 and 48.",
   "steps": [
    "Between means after 46 and before 48.",
@@ -353,6 +362,7 @@
   "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["5 + 5 + 5 = ? → 3 × 5 = ?"]}]], "write": [{"k": "eq", "rows": ["5 + 5 + 5 = ? → 3 × 5 = ?"]}, {"k": "eq", "rows": ["5 + 5 + 5 = 15 → 3 × 5 = 15"]}, {"k": "eq", "rows": ["5 + 5 + 5 = 15 → 3 × 5 = 15"]}, {"k": "eq", "rows": ["5 + 5 + 5 = 15 → 3 × 5 = 15", "2 + 2 + 2 = 6 → 3 × 2 = 6"]}]}
  },
  "youdo-7": {
+  "asks": {"n": 4, "2": "How many dots are in each group?"},
   "goal": "We find: 2 ways that work.",
   "steps": [
    "Draw 3 groups.",

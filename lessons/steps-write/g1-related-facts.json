@@ -61,6 +61,7 @@
   "answer": "8 − 3 = 5."
  },
  "warm-1": {
+  "asks": {"n": 3, "1": "What is 10 and 10 more?"},
   "goal": "We find: 2 tens = ?",
   "steps": [
    "Each ten is 10.",
@@ -76,6 +77,7 @@
   "answer": "2 tens is 20."
  },
  "pre-1": {
+  "asks": {"n": 5, "3": "We have 30. What is one more ten?"},
   "goal": "We find: 4 ten rods = ?",
   "steps": [
    "Each ten is 10.",
@@ -91,6 +93,7 @@
   "answer": "4 tens is 40."
  },
  "warm-2": {
+  "asks": {"n": 3, "1": "Which is less: 3 tens or 9 tens?"},
   "goal": "We find: the greater number, 39 or 93.",
   "steps": [
    "Compare the tens: 3 and 9.",

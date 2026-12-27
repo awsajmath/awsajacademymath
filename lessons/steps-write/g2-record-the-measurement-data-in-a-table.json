@@ -1,5 +1,6 @@
 {
  "warm-0": {
+  "asks": {"n": 3, "1": "Start at 25. How do we count on with the other coins?"},
   "goal": "We find: the total of 25 dh, 5 dh and 1 dh.",
   "steps": [
    "Start with the biggest coin: 25 dh.",
@@ -95,6 +96,7 @@
   "answer": "2 pencils are 7 inches long."
  },
  "wedo-3": {
+  "asks": {"n": 6, "3": "How many times do you see 6 in the list?"},
   "goal": "We find: how many of each length.",
   "steps": [
    "The lengths are 6, 4, 6, 5, 6.",
@@ -131,6 +133,7 @@
   "seePics": [{"k": "own", "h": 320, "marks": [["fill", 156.0, 106.0, 142.0, 42.0, "w"], ["t", 227.0, 127.0, "?", "r", 26], ["path", "M5.0 105.0L149.0 105.0L149.0 149.0L5.0 149.0z", "o"], ["path", "M155.0 5.0L299.0 5.0L299.0 49.0L155.0 49.0z", "o"], ["arrow", 126.0, 143.0, 174.0, 143.0]]}, {"k": "own", "h": 320, "marks": [["fill", 156.0, 106.0, 142.0, 42.0, "w"], ["t", 227.0, 127.0, "?", "r", 26], ["path", "M155.0 105.0L299.0 105.0L299.0 149.0L155.0 149.0z", "o"]]}, {"k": "own", "h": 320, "marks": [["fill", 156.0, 106.0, 142.0, 42.0, "w"], ["t", 227.0, 127.0, "?", "r", 26], ["path", "M155.0 105.0L299.0 105.0L299.0 149.0L155.0 149.0z", "o"]]}]
  },
  "youdo-4": {
+  "asks": {"n": 6, "4": "How can we check that we counted all 5 lengths?"},
   "goal": "We find: how many of each length.",
   "steps": [
    "The lengths are 3, 5, 3, 4, 3.",
@@ -169,6 +172,7 @@
   "seePics": [{"k": "own", "h": 320, "marks": [["path", "M5.0 55.0L149.0 55.0L149.0 99.0L5.0 99.0z", "o"], ["path", "M5.0 105.0L149.0 105.0L149.0 149.0L5.0 149.0z", "o"], ["path", "M155.0 55.0L299.0 55.0L299.0 99.0L155.0 99.0z", "o"], ["path", "M155.0 105.0L299.0 105.0L299.0 149.0L155.0 149.0z", "o"]]}, {"k": "bar", "rows": [{"lab": "Mariam", "parts": [[8, "8", "r"]]}, {"lab": "Hamad", "parts": [[6, "6", "b"], [2, "?", "w", "d"]]}]}, [{"k": "bar", "rows": [{"lab": "Mariam", "parts": [[8, "8", "r"]]}, {"lab": "Hamad", "parts": [[6, "6", "b"], [2, "?", "w", "d"]]}]}, {"k": "eq", "rows": ["8 − 6 = ?"]}], [{"k": "bar", "rows": [{"lab": "Mariam", "parts": [[8, "8", "r"]]}, {"lab": "Hamad", "parts": [[6, "6", "b"], [2, "?", "w", "d"]]}]}, {"k": "eq", "rows": ["8 − 6 = ?"]}]]
  },
  "youdo-6": {
+  "asks": {"n": 4, "1": "There are 5 children. Is 3 children more than half?"},
   "goal": "We find: an answer that works.",
   "steps": [
    "There are 5 children.",
@@ -390,6 +394,7 @@
   "fill": ["4", "7", "9"]
  },
  "ido-1": {
+  "asks": {"n": 4, "1": "Compare 6 and 3. Which is longer: the pencil or the crayon?"},
   "goal": "We find: the longest object in the table.",
   "steps": [
    "All the lengths are in inches. We can compare the numbers.",
@@ -421,6 +426,7 @@
   }
  },
  "wedo-1": {
+  "asks": {"n": 4, "2": "Whose pencil is shorter: Ali’s or Omar’s?"},
   "goal": "We find: who has the shortest pencil.",
   "steps": [
    "All the lengths are in inches. We can compare the numbers.",
@@ -452,6 +458,7 @@
   }
  },
  "youdo-1": {
+  "asks": {"n": 4, "2": "Which is longer: the ribbon or the glue?"},
   "goal": "We find: the longest object in the table.",
   "steps": [
    "All the lengths are in centimeters. We can compare the numbers.",
@@ -483,6 +490,7 @@
   }
  },
  "exit-1": {
+  "asks": {"n": 4, "2": "Which is shorter: the key or the brush?"},
   "goal": "We find: the shortest object in the table.",
   "steps": [
    "All the lengths are in inches. We can compare the numbers.",
@@ -514,6 +522,7 @@
   }
  },
  "exit-0": {
+  "asks": {"n": 4, "1": "Each object starts at 0. Where do we read its length?"},
   "goal": "We find: the length of each object.",
   "steps": [
    "Look at the start of each object. It is lined up with 0.",

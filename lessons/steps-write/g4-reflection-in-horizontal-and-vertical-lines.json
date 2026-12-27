@@ -14,6 +14,7 @@
   "answer": "8 × 9 = 72."
  },
  "warm-3": {
+  "asks": {"n": 6, "2": "Look at 4. Is it 4 or less, or 5 or more?"},
   "goal": "We find: 6,482 rounded to the nearest 1,000.",
   "steps": [
    "Circle the thousands digit: 6.",
@@ -32,6 +33,7 @@
   "answer": "6,482 rounds to 6,000."
  },
  "ido-0": {
+  "asks": {"n": 4, "2": "Which coordinate changes: x or y?"},
   "goal": "We find: the coordinates of the image of A.",
   "steps": [
    "Count the squares from A (2, 6) straight across to the line: 3.",
@@ -49,6 +51,7 @@
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  },
  "ido-1": {
+  "asks": {"n": 5, "1": "How many squares right of the line is A′?"},
   "goal": "We find: the reflected triangle, and the coordinate that stays the same.",
   "steps": [
    "A (1, 6) is 4 squares left of the line.",
@@ -67,6 +70,7 @@
   "pic": {"first": 1, "make": [["Copy the triangle on grid paper. Fold the paper on the dashed line.", {"k": "grid", "x": [0, 10], "y": [0, 7], "mirror": "x=5", "polys": [{"p": [[1, 6], [4, 6], [4, 3]], "c": "b"}], "pts": [[1, 6, "A", "r"]], "arrows": []}], ["Push a pin through A. Open the paper. The hole is A′.", {"k": "grid", "x": [0, 10], "y": [0, 7], "mirror": "x=5", "polys": [{"p": [[1, 6], [4, 6], [4, 3]], "c": "b"}], "pts": [[1, 6, "A", "r"], [9, 6, "?", "r"]], "arrows": []}], ["Push a pin through the other 2 vertices. Join the holes.", {"k": "grid", "x": [0, 10], "y": [0, 7], "mirror": "x=5", "polys": [{"p": [[1, 6], [4, 6], [4, 3]], "c": "b"}, {"p": [[9, 6], [6, 6], [6, 3]], "c": "y"}], "pts": [[1, 6, "A", "r"], [9, 6, "A′", "r"]], "arrows": []}]], "see": [["Count from A to the line: 4 squares.", {"k": "grid", "x": [0, 10], "y": [0, 7], "mirror": "x=5", "polys": [{"p": [[1, 6], [4, 6], [4, 3]], "c": "b"}], "pts": [[1, 6, "A", "r"]], "arrows": [[1, 6, 5, 6, "4"]]}], ["Count 4 squares on the other side. Stay in the same row.", {"k": "grid", "x": [0, 10], "y": [0, 7], "mirror": "x=5", "polys": [{"p": [[1, 6], [4, 6], [4, 3]], "c": "b"}], "pts": [[1, 6, "A", "r"], [9, 6, "?", "r"]], "arrows": [[1, 6, 5, 6, "4"], [5, 6, 9, 6, "4"]]}], ["Do the same with each vertex. Join them.", {"k": "grid", "x": [0, 10], "y": [0, 7], "mirror": "x=5", "polys": [{"p": [[1, 6], [4, 6], [4, 3]], "c": "b"}, {"p": [[9, 6], [6, 6], [6, 3]], "c": "y"}], "pts": [[1, 6, "A", "r"], [9, 6, "A′", "r"]], "arrows": []}], ["So read A and A′. Did the point go up or down?", [{"k": "grid", "x": [0, 10], "y": [0, 7], "mirror": "x=5", "polys": [{"p": [[1, 6], [4, 6], [4, 3]], "c": "b"}, {"p": [[9, 6], [6, 6], [6, 3]], "c": "y"}], "pts": [[1, 6, "A", "r"], [9, 6, "A′", "r"]], "arrows": []}, {"k": "eq", "rows": ["A (1, 6)     A′ (9, ?)"]}]]], "write": [{"k": "grid", "x": [0, 10], "y": [0, 7], "mirror": "x=5", "polys": [{"p": [[1, 6], [4, 6], [4, 3]], "c": "b"}], "pts": [[1, 6, "A", "r"]], "arrows": [[5, 6, 1, 6, "4"]]}, {"k": "grid", "x": [0, 10], "y": [0, 7], "mirror": "x=5", "polys": [{"p": [[1, 6], [4, 6], [4, 3]], "c": "b"}], "pts": [[1, 6, "A", "r"], [9, 6, "A′", "r"]], "arrows": [[5, 6, 1, 6, "4"], [5, 6, 9, 6, "4"]]}, {"k": "grid", "x": [0, 10], "y": [0, 7], "mirror": "x=5", "polys": [{"p": [[1, 6], [4, 6], [4, 3]], "c": "b"}], "pts": [[1, 6, "A", "r"], [9, 6, "A′", "r"], [6, 6, "", "g"], [6, 3, "", "g"]], "arrows": [[5, 3, 4, 3], [5, 3, 6, 3]]}, {"k": "grid", "x": [0, 10], "y": [0, 7], "mirror": "x=5", "polys": [{"p": [[1, 6], [4, 6], [4, 3]], "c": "b"}, {"p": [[9, 6], [6, 6], [6, 3]], "c": "y"}], "pts": [[1, 6, "A", "r"], [9, 6, "A′", "r"]], "arrows": []}, [{"k": "grid", "x": [0, 10], "y": [0, 7], "mirror": "x=5", "polys": [{"p": [[1, 6], [4, 6], [4, 3]], "c": "b"}, {"p": [[9, 6], [6, 6], [6, 3]], "c": "y"}], "pts": [[1, 6, "A", "r"], [9, 6, "A′", "r"]], "arrows": []}, {"k": "tab", "head": ["", "x", "y"], "rows": [["A", "1", "6"], ["A′", "9", "6"]], "first": true, "hc": [2]}]]}
  },
  "ido-2": {
+  "asks": {"n": 4, "1": "How many squares above the line are (5, 7) and (2, 7)?"},
   "goal": "We find: the vertices of the reflected rectangle.",
   "steps": [
    "(2, 5) and (5, 5) are 1 square above the line. Count 1 below it.",
@@ -84,6 +88,7 @@
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  },
  "pre-0": {
+  "asks": {"n": 4, "2": "How far up is A?"},
   "goal": "We find: the coordinates of A.",
   "steps": [
    "Start at 0. Go across the x-axis to 3, right under A.",
@@ -100,6 +105,7 @@
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  },
  "warm-1": {
+  "asks": {"n": 4, "2": "Does x change when the point moves up?"},
   "goal": "We find: the new point after (5, 2) moves 3 up.",
   "steps": [
    "Find (5, 2): 5 across, 2 up. The move starts here.",
@@ -116,6 +122,7 @@
   "answer": "(5, 5)"
  },
  "wedo-1": {
+  "asks": {"n": 5, "3": "Does each new vertex stay in its row or its column?"},
   "goal": "We find: the vertices of the reflected L shape.",
   "steps": [
    "(1, 1) and (1, 4) are 4 squares left of the line. Count 4 right of it.",
@@ -134,6 +141,7 @@
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  },
  "wedo-2": {
+  "asks": {"n": 4, "1": "How far below the line does (2, 7) go?"},
   "goal": "We find: the vertices of the reflected triangle.",
   "steps": [
    "(2, 5) and (6, 5) are 1 square above the line. Count 1 below it.",
@@ -151,6 +159,7 @@
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  },
  "youdo-0": {
+  "asks": {"n": 4, "1": "How many squares do we count on the other side?"},
   "goal": "We find: the coordinates of the image of B.",
   "steps": [
    "Count the squares from B (1, 3) straight across to the line: 3.",
@@ -168,6 +177,7 @@
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  },
  "youdo-1": {
+  "asks": {"n": 4, "1": "How many squares from the line are (3, 3) and (3, 7)?"},
   "goal": "We find: the vertices of the reflected rectangle.",
   "steps": [
    "(1, 3) and (1, 7) are 4 squares left of the line. Count 4 right of it.",
@@ -184,6 +194,7 @@
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  },
  "youdo-2": {
+  "asks": {"n": 4, "2": "Does each new vertex stay in its row or its column?"},
   "goal": "We find: the vertices of the reflected square.",
   "steps": [
    "(4, 5) and (6, 5) are 1 square above the line. Count 1 below it.",
@@ -201,6 +212,7 @@
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  },
  "youdo-4": {
+  "asks": {"n": 4, "1": "(5, 7) is 3 squares above the line. Where is its image?"},
   "goal": "We find: the vertices of the reflected triangle.",
   "steps": [
    "(3, 5) and (7, 5) are 1 square above the line. Count 1 below it.",
@@ -218,6 +230,7 @@
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  },
  "youdo-5": {
+  "asks": {"n": 4, "1": "Does a vertex on the line move?"},
   "goal": "We find: the vertices of the reflected triangle.",
   "steps": [
    "(5, 2) and (5, 6) are on the line: 0 squares away.",
@@ -235,6 +248,7 @@
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  },
  "warm-2": {
+  "asks": {"n": 4, "1": "How many right angles make a full turn?"},
   "goal": "We find: how many degrees in a right angle.",
   "steps": [
    "A full turn is 360°.",
@@ -283,6 +297,7 @@
   "answer": "Yes."
  },
  "wedo-3": {
+  "asks": {"n": 4, "1": "What is the same in (2, 6) and (8, 6)?"},
   "goal": "We decide: is Faisal right?",
   "steps": [
    "A (2, 6) reflects in x = 5. The image is at (8, 6).",
@@ -313,6 +328,7 @@
   }
  },
  "youdo-3": {
+  "asks": {"n": 4, "1": "Go 3 squares past the mirror. What is the new x?"},
   "goal": "We find: where the image of A is.",
   "steps": [
    "A is at x = 2. The mirror is at x = 5. 5 − 2 = 3 squares.",
@@ -349,6 +365,7 @@
   }
  },
  "wedo-0": {
+  "asks": {"n": 4, "2": "In B, is the image also 2 squares from the line?"},
   "goal": "We decide: which picture is a reflection in the dashed line, A or B?",
   "steps": [
    "The blue corner (3, 5) is 2 squares from the line.",
@@ -382,6 +399,7 @@
   }
  },
  "youdo-6": {
+  "asks": {"n": 4, "2": "How many squares right of the line is the image?"},
   "goal": "We find: 2 ways that work.",
   "steps": [
    "Plot A. Draw the line x = 6.",
@@ -471,6 +489,7 @@
   "keep": [{"k": "cards", "items": ["the x-coordinate", "the y-coordinate"]}, {"k": "grid", "x": [0, 8], "y": [0, 5], "mirror": "x=4", "pts": [[2, 3, "(2, 3)", "r"]], "arrows": []}, {"k": "grid", "x": [0, 8], "y": [0, 5], "mirror": "x=4", "pts": [[2, 3, "(2, 3)", "r"], [6, 3, "(6, 3)", "b"]], "arrows": [[2, 3, 6, 3, ""]]}, {"k": "tab", "head": ["", "x", "y"], "rows": [["point", "2", "3"], ["image", "6", "3"]], "first": true}, [{"k": "tab", "head": ["", "x", "y"], "rows": [["point", "2", "3"], ["image", "6", "3"]], "first": true, "hc": [2]}, {"k": "cards", "items": ["the x-coordinate", "the y-coordinate"], "now": [1], "dim": [0]}]]
  },
  "youdo-8": {
+  "asks": {"n": 5, "2": "How far above the line is the image of (2, 3)?"},
   "goal": "We find: one that works.",
   "steps": [
    "Draw a triangle with vertices (2, 3), (6, 3) and (6, 4).",

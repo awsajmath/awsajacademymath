@@ -224,6 +224,7 @@
   }
  },
  "youdo-3": {
+  "asks": {"n": 4, "3": "Which shape is above the square?"},
   "goal": "We find: one that works.",
   "steps": [
    "Draw a triangle higher up than the square.",
@@ -414,6 +415,7 @@
   }
  },
  "youdo-4": {
+  "asks": {"n": 4, "2": "Where does the last shape go?"},
   "goal": "We find: one that works.",
   "steps": [
    "Draw a circle.",

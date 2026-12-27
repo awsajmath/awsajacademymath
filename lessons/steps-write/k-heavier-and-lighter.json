@@ -76,6 +76,7 @@
   "answer": "B, the pencil, is light."
  },
  "ido-0": {
+  "asks": {"n": 4, "1": "Which side is down?"},
   "goal": "We decide: which is heavier?",
   "steps": [
    "Look at the scale. Down is heavier. Up is lighter.",
@@ -91,6 +92,7 @@
   "answer": "The apple is heavier."
  },
  "ido-1": {
+  "asks": {"n": 4, "1": "Which side is up?"},
   "goal": "We decide: which is lighter?",
   "steps": [
    "Look at the scale. Down is heavier. Up is lighter.",
@@ -106,6 +108,7 @@
   "answer": "The pencil is lighter."
  },
  "wedo-0": {
+  "asks": {"n": 4, "1": "Which side went down?"},
   "goal": "We decide: which is heavier?",
   "steps": [
    "Look at the scale. Down is heavier. Up is lighter.",
@@ -121,6 +124,7 @@
   "answer": "The melon is heavier."
  },
  "youdo-0": {
+  "asks": {"n": 4, "1": "Which side is down?"},
   "goal": "We decide: which is heavier?",
   "steps": [
    "Look at the scale. Down is heavier. Up is lighter.",
@@ -136,6 +140,7 @@
   "answer": "The book is heavier."
  },
  "youdo-1": {
+  "asks": {"n": 4, "1": "Which side is up?"},
   "goal": "We decide: which is lighter?",
   "steps": [
    "Look at the scale. Down is heavier. Up is lighter.",
@@ -151,6 +156,7 @@
   "answer": "The spoon is lighter."
  },
  "youdo-3": {
+  "asks": {"n": 4, "1": "Is the car side up or down?"},
   "goal": "We decide: is the car heavier or lighter than the ball?",
   "steps": [
    "Look at the scale. Down is heavier. Up is lighter.",
@@ -166,6 +172,7 @@
   "answer": "The car is heavier than the ball."
  },
  "exit-0": {
+  "asks": {"n": 4, "2": "Is the ball side up or down?"},
   "goal": "We decide: is the bucket heavier or lighter than the ball?",
   "steps": [
    "Look at the scale. Down is heavier. Up is lighter.",
@@ -183,6 +190,7 @@
   "keep": [-1, -1, -1, -1]
  },
  "ido-2": {
+  "asks": {"n": 4, "0": "Look at the scale. Is a side down?"},
   "goal": "We decide: are the two sides the same or not the same?",
   "steps": [
    "Look at the scale. Is a side down? No.",
@@ -213,6 +221,7 @@
   }
  },
  "wedo-1": {
+  "asks": {"n": 4, "1": "Which side went down?"},
   "goal": "We decide: is Majid right that the balloon is heavier?",
   "steps": [
    "Look at the scale. Down is heavier. Up is lighter.",
@@ -243,6 +252,7 @@
   }
  },
  "wedo-2": {
+  "asks": {"n": 4, "1": "Is the ball side up or down?"},
   "goal": "We decide: is Majid right that the ball is heavier?",
   "steps": [
    "Look at the scale. Down is heavier. Up is lighter.",
@@ -273,6 +283,7 @@
   }
  },
  "wedo-3": {
+  "asks": {"n": 4, "1": "Is it heavy?"},
   "goal": "We find: all the words for the car.",
   "steps": [
    "Think of a real car.",
@@ -302,6 +313,7 @@
   }
  },
  "youdo-2": {
+  "asks": {"n": 4, "0": "Look at the scale. Is a side down?"},
   "goal": "We decide: are the two sides the same or not the same?",
   "steps": [
    "Look at the scale. Is a side down? No.",
@@ -332,6 +344,7 @@
   }
  },
  "youdo-4": {
+  "asks": {"n": 4, "1": "Must the ball go up or down?"},
   "goal": "We decide: which picture shows the ball lighter than the bottle?",
   "steps": [
    "The lighter side goes up.",
@@ -362,6 +375,7 @@
   }
  },
  "youdo-5": {
+  "asks": {"n": 4, "3": "Is the bigger thing heavier here?"},
   "goal": "We decide: is Majid right that the bag is heavier?",
   "steps": [
    "Look at the scale. Down is heavier. Up is lighter.",
@@ -392,6 +406,7 @@
   }
  },
  "youdo-6": {
+  "asks": {"n": 4, "2": "Which is heavier: a book or a pencil?"},
   "goal": "We find: an answer that works.",
   "steps": [
    "Side A is down.",
@@ -409,6 +424,7 @@
   "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own", "marks": [["ring", 16.8, 107, 230.8, 39.1]]}, {"k": "own", "marks": [["ring", 16.8, 107, 230.8, 39.1]]}, {"k": "own", "marks": [["paint", "M72 39h116v68h-116z", "b"], ["line", 88.24000000000001, 42.0, 88.24000000000001, 104.0, "k"], ["paint", "M111.44 53.96h53.36v14.96h-53.36z", "y"], ["paint", "M440 34h113.6v24h-113.6z", "y"], ["paint", "M440 34h14.4v24h-14.4z", "r"], ["paint", "M553.6 34L580 46L553.6 58z", "o"]]}, {"k": "own", "marks": [["paint", "M72 39h116v68h-116z", "b"], ["line", 88.24000000000001, 42.0, 88.24000000000001, 104.0, "k"], ["paint", "M111.44 53.96h53.36v14.96h-53.36z", "y"], ["paint", "M440 34h113.6v24h-113.6z", "y"], ["paint", "M440 34h14.4v24h-14.4z", "r"], ["paint", "M553.6 34L580 46L553.6 58z", "o"]]}]}
  },
  "youdo-7": {
+  "asks": {"n": 4, "2": "Which picture has the book side down?"},
   "goal": "We decide: which picture is right for a book and a pencil?",
   "steps": [
    "A book is heavier than a pencil.",
@@ -439,6 +455,7 @@
   }
  },
  "exit-1": {
+  "asks": {"n": 4, "1": "Is it heavy?"},
   "goal": "We find: all the words for the melon.",
   "steps": [
    "Think of a real melon.",
@@ -507,6 +524,7 @@
   "box": ["50"]
  },
  "pre-1": {
+  "asks": {"n": 4, "2": "How many red counters have no match?"},
   "goal": "We find: which row has more.",
   "steps": [
    "Look at the red row and the blue row.",
@@ -531,6 +549,7 @@
   }
  },
  "youdo-8": {
+  "asks": {"n": 4, "1": "Is it heavy?"},
   "goal": "We find: all the words for the camel.",
   "steps": [
    "Think of a real camel.",
@@ -547,6 +566,7 @@
   "pic": {"fp": "e82ygi", "make": [["Look at a toy camel. Think of a real camel.", {"k": "own"}], ["Stand next to a real camel. Could you lift it?", {"k": "own", "marks": [["path", "M180,98 a8,8 0 1,0 16,0 a8,8 0 1,0 -16,0", "k"], ["line", 188, 106, 188, 128, "k"], ["line", 188, 128, 181, 146, "k"], ["line", 188, 128, 195, 146, "k"], ["line", 188, 112, 177, 121, "k"], ["line", 188, 112, 199, 121, "k"], ["t", 188, 161, "you", "k", 24]], "crop": [0, 22, 222, 154]}], ["Hold up the word cards that fit.", [{"k": "own", "h": 150}, {"k": "cards", "items": ["heavy", "light", "large", "small"]}]]], "see": [["Look at the camel. Think of a real camel.", {"k": "own"}], ["Think: a real camel and you on a big scale. Which side goes down?", [{"k": "own", "h": 140}, {"k": "gk", "p": [["bal", "camel", "you", -1], ["opt", ["heavy", "light"]]]}]], ["Look at you next to a real camel. Is the camel large or small?", [{"k": "own", "marks": [["path", "M180,98 a8,8 0 1,0 16,0 a8,8 0 1,0 -16,0", "k"], ["line", 188, 106, 188, 128, "k"], ["line", 188, 128, 181, 146, "k"], ["line", 188, 128, 195, 146, "k"], ["line", 188, 112, 177, 121, "k"], ["line", 188, 112, 199, 121, "k"], ["t", 188, 161, "you", "k", 24]], "crop": [0, 22, 222, 154]}, {"k": "gk", "p": [["opt", ["large", "small"]]]}]], ["So circle all the words for the camel.", [{"k": "own", "h": 170}, {"k": "gk", "p": [["opt", ["heavy", "light", "large", "small"]]]}]]]}
  },
  "youdo-9": {
+  "asks": {"n": 4, "2": "Which is hard to lift?"},
   "goal": "We find: one that works.",
   "steps": [
    "Draw a chair.",

@@ -201,15 +201,6 @@
   },
   {
    "n": 23,
-   "say": "Bilal has 2 fewer candies than Joud.",
-   "ask": "What is 9 − 2?",
-   "look_for": {
-    "right": "9 − 2 = 7. Bilal has 7 candies.",
-    "mistake": "Writes 8 (counted the start)."
-   }
-  },
-  {
-   "n": 24,
    "say": "Maryam says 10 − 2 = 9.",
    "ask": "What is 10 − 2?",
    "look_for": {
@@ -218,12 +209,21 @@
    }
   },
   {
-   "n": 25,
+   "n": 24,
    "say": "Pick a number for Sara. Add 2 for Ali.",
    "ask": "Who has more apples?",
    "look_for": {
     "right": "Sara 3 · Ali 5 · Sara 6 · Ali 8. Check: jump 2 forward from Sara to Ali.",
     "mistake": "Gives Sara 2 more, not Ali."
+   }
+  },
+  {
+   "n": 25,
+   "say": "Bilal has 2 fewer candies than Joud.",
+   "ask": "What is 9 − 2?",
+   "look_for": {
+    "right": "9 − 2 = 7. Bilal has 7 candies.",
+    "mistake": "Writes 8 (counted the start)."
    }
   },
   {

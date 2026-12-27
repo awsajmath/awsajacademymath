@@ -174,24 +174,6 @@
   },
   {
    "n": 20,
-   "say": "Count on 20 minutes from 3:10.",
-   "ask": "What time is it 20 minutes later?",
-   "look_for": {
-    "right": "3:30",
-    "mistake": "Moving the short hand to 4."
-   }
-  },
-  {
-   "n": 21,
-   "say": "Count on 40 minutes from 12:00.",
-   "ask": "What is the end time?",
-   "look_for": {
-    "right": "b) 12:40",
-    "mistake": "Circles 1:40: adds 1 hour as well as 40 minutes."
-   }
-  },
-  {
-   "n": 22,
    "say": "Take 60 minutes out for 1 hour, then see what is left.",
    "ask": "What is 85 minutes in hours and minutes?",
    "look_for": {
@@ -200,7 +182,7 @@
    }
   },
   {
-   "n": 23,
+   "n": 21,
    "say": "Count on to 11:00 first, then count the minutes left.",
    "ask": "What time is 35 minutes after 10:50?",
    "look_for": {
@@ -209,7 +191,16 @@
    }
   },
   {
-   "n": 24,
+   "n": 22,
+   "say": "Count on 20 minutes from 3:10.",
+   "ask": "What time is it 20 minutes later?",
+   "look_for": {
+    "right": "3:30",
+    "mistake": "Moving the short hand to 4."
+   }
+  },
+  {
+   "n": 23,
    "say": "Count back 30 minutes from 10:50.",
    "ask": "When does math start?",
    "look_for": {
@@ -218,12 +209,21 @@
    }
   },
   {
-   "n": 25,
+   "n": 24,
    "say": "Change 80 minutes into hours and minutes first.",
    "ask": "When does the show end?",
    "look_for": {
     "right": "False: 80 minutes = 1 hour and 20 minutes, so 5:20 p.m.",
     "mistake": "Circles True: adds 80 to the minutes like a number."
+   }
+  },
+  {
+   "n": 25,
+   "say": "Count on 40 minutes from 12:00.",
+   "ask": "What is the end time?",
+   "look_for": {
+    "right": "b) 12:40",
+    "mistake": "Circles 1:40: adds 1 hour as well as 40 minutes."
    }
   },
   {
