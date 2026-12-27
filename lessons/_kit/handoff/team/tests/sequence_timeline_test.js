@@ -4,6 +4,7 @@
 // intervention pathway runs through the rungs grade to grade; it works on slides, the Sheet view and the paper player;
 // Settings turns it off; the classic player has no row.
 //   node lessons/_kit/handoff/team/tests/sequence_timeline_test.js PORT
+require('./teacher_view.js');
 const PW = ['/opt/node22/lib/node_modules/playwright', '/opt/node-tools/node_modules/playwright', 'playwright'].find(p => { try { require.resolve(p); return true; } catch (e) { return false; } });
 const { chromium } = require(PW);
 const fs = require('fs'), path = require('path');

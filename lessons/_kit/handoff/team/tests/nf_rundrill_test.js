@@ -5,6 +5,7 @@
 // tray; Four boxes and Chain change How many; the gold Start plays. Home page: grade and level are kept on the
 // device, the doors open the same panel, nothing about students is saved (only awsajNF:* keys are written).
 //   node lessons/_kit/handoff/team/tests/nf_rundrill_test.js PORT
+require('./teacher_view.js');
 const PW = ['/opt/node22/lib/node_modules/playwright', '/opt/node-tools/node_modules/playwright', 'playwright'].find(p => { try { require.resolve(p); return true; } catch (e) { return false; } });
 const { chromium } = require(PW);
 const fs = require('fs'), path = require('path');

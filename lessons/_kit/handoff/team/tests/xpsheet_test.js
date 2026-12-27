@@ -22,6 +22,7 @@
 //   node lessons/_kit/handoff/team/tests/xpsheet_test.js PORT [--quick] [--all OUT.json]   (SHOT=<folder> saves screenshots)
 // Serve the repo root first: python3 -m http.server PORT
 'use strict';
+require('./teacher_view.js');
 const fs = require('fs'), path = require('path');
 const PW = ['/opt/node22/lib/node_modules/playwright', '/opt/node-tools/node_modules/playwright', 'playwright'].find(p => { try { require.resolve(p); return true; } catch (e) { return false; } });
 const { chromium } = require(PW);

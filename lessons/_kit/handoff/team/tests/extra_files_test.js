@@ -1,6 +1,7 @@
 // extra_files_test.js: Extra files and How we teach (home/extra.js; Tim, 26 Dec, second audit #34): every file link of the old
 // Fluency Up!, Power Up! and Common Core coverage pages is on Extra files, and the old addresses open it.
 // Usage: serve the repo root (python3 -m http.server 8741), then: node extra_files_test.js 8741
+require('./teacher_view.js');
 const { chromium } = require('playwright');
 const BASE = `http://127.0.0.1:${process.argv[2] || 8741}/`;
 let pass = 0, fail = 0; const ok = (c, m) => { if (c) pass++; else { fail++; console.log('  FAIL ' + m); } };

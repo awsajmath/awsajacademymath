@@ -3,6 +3,7 @@
 // STAGED copy of the site: python3 lessons/_kit/publish.py --stage DIR; cd DIR; python3 -m http.server 8102)
 // that every per-lesson path still gives the same JSON as the repo file, on a lesson page and in the print view.
 // Usage: node databundles_test.js [port]
+require('./teacher_view.js');
 const fs = require('fs'), path = require('path'), { execSync } = require('child_process');
 const ROOT = path.resolve(__dirname, '../../../../..');
 let pass = 0, fail = 0;

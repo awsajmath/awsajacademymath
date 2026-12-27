@@ -2,6 +2,7 @@
 // pages to print open in the same window, and closing leaves the page where it was.
 //   python3 -m http.server PORT   (at the repo root)   then   node lessons/_kit/handoff/team/tests/printpop_test.js PORT [--shots DIR]
 'use strict';
+require('./teacher_view.js');
 const { chromium } = require('playwright');
 const PORT = process.argv[2] || '8741', BASE = `http://127.0.0.1:${PORT}/`, si = process.argv.indexOf('--shots'), DIR = si > 0 ? process.argv[si + 1] : '';
 const S = 'g5-divide-a-whole-number-by-a-unit-fraction';

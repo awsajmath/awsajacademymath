@@ -511,7 +511,8 @@
    "4 or 5 eighths."
   ],
   "answer": "3, 4 and 5 eighths.",
-  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["P = ?/8"]}]], "write": [{"k": "eq", "rows": ["P = ?/8"]}, {"k": "eq", "rows": ["P = ?/8"]}, {"k": "eq", "rows": ["P = ?/8"]}, {"k": "eq", "rows": ["P = ?/8"]}]}
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["P = ?/8"]}]], "write": [{"k": "eq", "rows": ["P = ?/8"]}, {"k": "eq", "rows": ["P = ?/8"]}, {"k": "eq", "rows": ["P = ?/8"]}, {"k": "eq", "rows": ["P = ?/8"]}]},
+  "ask": "A line from 0 to 1 has 8 equal intervals. P is more than 2 intervals from 0 and from 1. Find all the fractions. // P = [3] eighths , [4] eighths or [5] eighths"
  },
  "youdo-8": {
   "asks": {"n": 4, "1": "How many jumps of 1⁄8 make 3⁄8?"},

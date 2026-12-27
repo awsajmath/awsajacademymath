@@ -14,6 +14,7 @@
 // model with the entry's own steps, the number line alone, no mountain and no rhyme, the So line last, the answer and Why).
 //   node lessons/_kit/handoff/team/tests/rounding_steps_test.js PORT
 // Serve the repo root first: python3 -m http.server PORT
+require('./teacher_view.js');
 const PW = ['/opt/node22/lib/node_modules/playwright', '/opt/node-tools/node_modules/playwright', 'playwright'].find(p => { try { require.resolve(p); return true; } catch (e) { return false; } });
 const { chromium } = require('./long_steps');
 const PORT = +(process.argv[2] || 8977);

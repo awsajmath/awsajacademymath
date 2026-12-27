@@ -5,6 +5,7 @@
 // - a tap on a dot focuses that problem on the sheet and zooms in to it; on the slides a tap goes to that slide;
 // - a click on a part's space or name goes to its first slide or problem; pointer cursor and hover highlight (see the end).
 //   node partdots_test.js PORT     (serve the repo root first: python3 -m http.server PORT)
+require('./teacher_view.js');
 const PW = ['/opt/node22/lib/node_modules/playwright', '/opt/node-tools/node_modules/playwright', 'playwright'].find(p => { try { require.resolve(p); return true; } catch (e) { return false; } });
 const { chromium } = require(PW);
 const PORT = +(process.argv[2] || 8977), BASE = `http://127.0.0.1:${PORT}/`;

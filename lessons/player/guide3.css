@@ -329,7 +329,6 @@ html.aplus[data-theme=dark] #apSupport .doc{color:#E6EDF7}html.aplus[data-theme=
 /* one Best tools box (Tim, 22 Dec): the other tools are buttons in its row (guide3.js joinTools) */
 #guide .g3moretools.g3joined{display:none!important}
 #guide .gbest .g3xh{font-size:17px;line-height:1;flex:none}
-:is(#guide,#apSupport) .g3matw .g3mat{margin:0 0 8px}
 #apSupport .g3supgrp{margin:0 0 12px}
 html.aplus[data-theme=dark] :is(#guide,#apSupport) .g3idea,html.aplus[data-theme=dark] :is(#guide,#apSupport) .g3moretools{background:#1b2433;color:#E6EDF7}
 :is(#guide,#apSupport) .g3-say .g3tsub p,:is(#guide,#apSupport) .g3-say .g3tsub .tws-say{font-size:17px;font-weight:600;color:#14243a}
@@ -442,10 +441,6 @@ html[data-look=dark] #guide .g3echob[aria-pressed=true]{background:#8FB8F0;color
 html[data-look=dark] #guide .g3m-echo{--mc:#8FB8F0}
 html[data-look=dark] #guide .g3must .g3l.g3m-echo{background:#22344D}
 html[data-look=dark] #guide .g3m-echo .st-n{color:#8FB8F0}
-/* Must say: what to bring, one line under Best tools (audit #36; Tim, 27 Dec) */
-#guide .g3must .g3mmat{margin:0 0 5px;padding:3px 11px;border:2px solid #6B6158;border-radius:10px;background:#F6F1E7;font:600 16px/1.25 Lexend,sans-serif;color:#1A1614}
-#guide .g3must .g3mmat b{margin-right:5px;font-weight:800;color:#5A3D00}
-html[data-look=dark] #guide .g3must .g3mmat{background:var(--lk-box);border-color:#A39887;color:var(--lk-text)}html[data-look=dark] #guide .g3must .g3mmat b{color:#F6C96A}
 #guide .g3must.tight .g3m2{margin-bottom:5px}#guide .g3must.tight .g3m2 button{min-height:40px}
-#guide .g3must.tight :is(.g3mt,.g3l,.g3mmat){margin-bottom:3px}#guide .g3must.tight :is(.g3l,.g3mmat){padding-top:1px;padding-bottom:2px}
+#guide .g3must.tight :is(.g3mt,.g3l){margin-bottom:3px}#guide .g3must.tight .g3l{padding-top:1px;padding-bottom:2px}
 #guide .g3must.tight .g3l p{font-size:16px;line-height:1.2}

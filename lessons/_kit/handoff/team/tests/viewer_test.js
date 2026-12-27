@@ -5,6 +5,7 @@
 // own Back; Back returns to the same grade page and rings the same row in gold, scroll kept; Ctrl-click is still a normal link
 // (new tab, no viewer); Print opens the viewer and prints; the grade page lesson list, a strand page and My Teaching open it too.
 'use strict';
+require('./teacher_view.js');
 const PW = ['/opt/node22/lib/node_modules/playwright', '/opt/node-tools/node_modules/playwright', 'playwright'].find(p => { try { require.resolve(p); return true; } catch (e) { return false; } });
 const { chromium } = require(PW);
 const args = process.argv.slice(2), PORT = +(args.find(a => /^\d+$/.test(a)) || 8841), B = `http://127.0.0.1:${PORT}/`, SHOTS = args.find(a => !/^\d+$/.test(a));

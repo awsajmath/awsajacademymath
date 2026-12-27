@@ -5,6 +5,7 @@
 //  - every problem number of a round fits in the top bar, with 10, 20 and 30 problems, on a small laptop
 //  - "Type a code" on Print takes the whole code and brings the same sheet back; a wrong code says so
 //  - on the Number Fluency page the Help and Feedback buttons of the page are not over the panel; Help explains the screen that is open
+require('./teacher_view.js');
 const { chromium } = require('playwright'), B = `http://127.0.0.1:${process.argv[2] || 8000}/`;
 let good = 0, bad = 0; const ok = (c, m) => { if (c) good++; else { bad++; console.log('  FAIL', m); } };
 (async () => {

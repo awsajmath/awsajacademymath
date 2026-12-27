@@ -2,6 +2,7 @@
    node lessons/_kit/handoff/team/tests/problems_test.js [port] [slug,slug | 1/4]      (needs a server at the repo root; 1/4 = the first of four parts, to run side by side)
    Every problem with Arabic has its two buttons; the Arabic words fit on the slide, under the title bar and clear of the
    buttons; the sound is the problem's own; English is read one sentence at a time; the PDF view has the buttons too. */
+require('./teacher_view.js');
 const { chromium } = require('playwright'), fs = require('fs'), path = require('path');
 const ROOT = path.resolve(__dirname, '../../../../..'), PORT = +process.argv[2] || 8811, ONE = process.argv[3], SHOTS = process.env.SHOTS;
 const IX = JSON.parse(fs.readFileSync(ROOT + '/lessons/player/wordproblems/index.json')), PT = /^(\d+)\/(\d+)$/.exec(ONE || ''), L = PT ? IX.filter((x, i) => i % PT[2] === PT[1] - 1) : ONE ? ONE.split(',') : IX;

@@ -153,7 +153,90 @@
    "Count in 3s.",
    "8 × 3 = 24."
   ],
-  "answer": "There are 24 counters."
+  "answer": "There are 24 counters.",
+  "pic": {
+   "first": true,
+   "make": [
+    [
+     "Make 8 groups of 3 counters.",
+     {
+      "k": "grp",
+      "n": 8,
+      "each": 3
+     }
+    ]
+   ],
+   "see": [
+    [
+     "8 boxes. 3 counters in each box.",
+     {
+      "k": "own"
+     }
+    ],
+    [
+     "That is 8 groups of 3.",
+     {
+      "k": "own"
+     }
+    ],
+    [
+     "Count in 3s.",
+     {
+      "k": "grp",
+      "n": 8,
+      "each": 3,
+      "names": [
+       "3",
+       "6",
+       "9",
+       "12",
+       "15",
+       "18",
+       "21",
+       "24"
+      ]
+     }
+    ]
+   ],
+   "write": [
+    {
+     "k": "own"
+    },
+    {
+     "k": "own"
+    },
+    {
+     "k": "grp",
+     "n": 8,
+     "each": 3,
+     "names": [
+      "3",
+      "6",
+      "9",
+      "12",
+      "15",
+      "18",
+      "21",
+      "24"
+     ]
+    },
+    {
+     "k": "grp",
+     "n": 8,
+     "each": 3,
+     "names": [
+      "3",
+      "6",
+      "9",
+      "12",
+      "15",
+      "18",
+      "21",
+      "24"
+     ]
+    }
+   ]
+  }
  },
  "wedo-1": {
   "goal": "We find: two multiplication sentences for the array.",

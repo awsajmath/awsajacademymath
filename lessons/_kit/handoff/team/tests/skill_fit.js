@@ -1,5 +1,6 @@
 // Mastery skill pages: does every problem fit its place on the page (and on the answer key), with pictures big enough to read?
 //   python3 -m http.server PORT  (at the repo root), then  node lessons/_kit/handoff/team/tests/skill_fit.js PORT [slug start]
+require('./teacher_view.js');
 const { chromium } = require('playwright'), fs = require('fs'), path = require('path');
 const PORT = process.argv[2] || 8123, ONLY = process.argv[3] || '', DIR = path.join(__dirname, '../../../..');
 const Q = fs.readdirSync(DIR).filter(d => d.startsWith(ONLY) && fs.existsSync(path.join(DIR, d, 'mastery.js')) && /"skill":\[/.test(fs.readFileSync(path.join(DIR, d, 'mastery.js'), 'utf8')));

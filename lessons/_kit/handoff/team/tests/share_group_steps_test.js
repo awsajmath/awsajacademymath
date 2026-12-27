@@ -1,5 +1,6 @@
 // The Steps of sharing and grouping problems (audit 26-04a-02): the plates fill with the right number of counters, and the
 // rings go round real groups, never round every counter.   node share_group_steps_test.js [PORT]
+require('./teacher_view.js');
 const { chromium } = require('playwright');
 const PORT = process.argv[2] || 8977;
 // lesson, problem, kind, groups, in each group

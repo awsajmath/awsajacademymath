@@ -1,5 +1,6 @@
 // home_test.js: the home app's My class, Today, This week, assessments and print pack (home/home.js; Simplify 1, 4, 5, 10).
 // Usage: serve the repo root (python3 -m http.server 8977), then: node home_test.js 8977
+require('./teacher_view.js');
 const { chromium } = require('playwright');
 // a lesson's one data file (lessons/bundles/<slug>.z: "AWZ1", length, deflated JSON; databundles.js), changed by fn
 const editBundle = async (r, fn) => {

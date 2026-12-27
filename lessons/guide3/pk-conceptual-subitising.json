@@ -14,7 +14,7 @@
   {"n": 12, "say": "Let's see 8 a different way.", "ask": "What are the parts now?", "look_for": {"right": "5 and 3 are the parts; the whole is 8.", "mistake": "Says 5 as the whole."}},
   {"n": 13, "say": "Let's find the small groups.", "ask": "What do you see?", "look_for": {"right": "5 and 2 are the parts; the whole is 7.", "mistake": "Says 8: counts a dot twice."}},
   {"n": 14, "say": "Let's see 7 a different way.", "ask": "What are the parts now?", "look_for": {"right": "4 and 3 are the parts; the whole is 7.", "mistake": "Counts in ones and loses track."}},
-  {"n": 15, "say": "Find the parts.", "ask": "What is the whole?", "look_for": {"right": "6", "mistake": "Circles 6: counts only the big part."}},
+  {"n": 15, "say": "Find the parts.", "ask": "What is the whole?", "look_for": {"right": "6", "mistake": "Circles 7: counts one dot twice."}},
   {"n": 16, "say": "Now try this one on your own.", "ask": "What are the 2 parts?", "look_for": {"right": "7", "mistake": "Circles 1 part."}},
   {"n": 17, "say": "Draw 2 loops in each box. Use all the dots.", "ask": "What 2 parts do you see?", "look_for": {"right": "4 and 3 make 7, and 2 and 5 make 7. 6 and 1 also works.", "mistake": "Leaves some dots outside the loops."}},
   {"n": 18, "say": "Let's check our answers.", "ask": "What are 5 and 2 in all?", "look_for": {"right": "1: 6 (5 and 1) · 2: 7 (5 and 2) · 3: 4 and 3 make 7, and 2 and 5 make 7. 6 and 1 also works.", "mistake": "Circles 8: counts a dot twice."}},
