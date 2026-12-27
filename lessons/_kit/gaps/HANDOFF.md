@@ -47,6 +47,7 @@ Join the newest main; no conflict marks (`git grep -lE '^(<<<<<<< |>>>>>>> )'`);
 - A button with no numbers of its own ({ k: 'partwhole' }) used to open empty; gapsteps.js now loads it when its steps exist. If a tool still says none in play.js, look at `resolve()` in tk.js first.
 
 ## Old steps seen to be wrong (not changed yet)
+**Also mend lists/tools-to-mend.csv (168 single tools of the finished problems): 23 have no Show me, 145 miss part of the answer, most of them older steps.** This list and the lines below are part 4 of Tim's prompt.
 - g1-divide-by-5 youdo-7 equalgroups, array: "Now divide by 20"
 - g1-recognise-three-quarters youdo-9 paperfold: says red, the cubes are green
 - g1-tell-time-to-the-hour youdo-8 countingstick: 15 minutes, the slide shows 10
