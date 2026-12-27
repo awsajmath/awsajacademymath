@@ -13,7 +13,7 @@
   // the sheet in a frame, only this problem's page, at the top left corner: the same place on the screen and on paper
   function frame(item, host) {
     return new Promise(res => {
-      const f = document.createElement('iframe'); f.title = 'Problem ' + item.n; f.scrolling = 'no'; f.tabIndex = -1; f.style.width = '210mm'; f.style.height = '297mm'; host.appendChild(f);
+      const f = document.createElement('iframe'); f.title = 'Problem ' + item.n; f.scrolling = 'no'; f.tabIndex = -1; f.style.width = '210mm'; f.style.height = '340mm'; host.appendChild(f);
       f.onload = async () => { const d = f.contentDocument, c = d && d.querySelector('[data-q="' + item.key + '"]'); if (!c) return res(null);
         const pg = c.closest('.page') || d.body, st = d.createElement('style');
         st.textContent = 'html,body{margin:0!important;padding:0!important;background:#fff!important;overflow:hidden!important}.page{display:none!important}.page.cu1{display:block!important;position:absolute!important;left:0!important;top:0!important;margin:0!important;box-shadow:none!important}' +
@@ -22,10 +22,19 @@
         d.head.appendChild(st); pg.classList.add('cu1'); c.classList.add('cu2');
         const ns = c.querySelectorAll('.num'); if (ns.length === 1) ns[0].textContent = item.n;
         try { await d.fonts.ready; } catch (e) { } await new Promise(r => setTimeout(r, 30));
+        roomFor(d, c);
         const r = c.getBoundingClientRect(); let ans = ''; try { ans = (JSON.parse((d.getElementById('aw-key') || {}).textContent || '{}').q || {})[item.key] || ''; } catch (e) { }
-        res(Object.assign(item, { f, x: r.left, y: r.top, w: r.width, h: r.height, end: Math.min(r.height, inkEnd(d, c) + 6 * MM), ans: typeof ans === 'string' ? ans : [].concat(ans).join(', ') })); };
+        const ink = inkEnd(d, c), h = Math.max(r.height, ink + 1 * MM);                                     // a full box can run a little past its own edge
+        res(Object.assign(item, { f, x: r.left, y: r.top, w: r.width, h, end: Math.min(h, ink + 6 * MM), ans: typeof ans === 'string' ? ans : [].concat(ans).join(', ') })); };
       f.onerror = () => res(null); f.src = src(item.code);
     });
+  }
+  // a drawing taller than its place on the sheet runs into the words above and below it: this paper has room, so the box grows
+  function roomFor(d, c) {
+    for (let i = 0; i < 4; i++) { let more = 0;
+      c.querySelectorAll('.vis').forEach(v => [...v.children].forEach(g => { if (g.tagName.toLowerCase() === 'svg') more = Math.max(more, g.getBoundingClientRect().height + 2 * MM - v.getBoundingClientRect().height); }));
+      if (more < 1) return;
+      const h = c.getBoundingClientRect().height + more; c.style.cssText += `;align-self:flex-start!important;flex-shrink:0!important;height:${h}px!important;max-height:none!important`; }
   }
   // where a box's drawing and words end: the sheet stretches its boxes to fill a page, so there can be empty room below
   function inkEnd(d, c) {
