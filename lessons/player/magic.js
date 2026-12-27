@@ -1223,7 +1223,7 @@
     });
   }
   function solve(prob, ans, sheet) {
-    if (cache.has(prob)) return cache.get(prob);
+    const kept = cache.get(prob); if (kept && [...kept.boxes, ...kept.cells].every(s => s.isConnected)) return kept;      // new numbers in the slide bring new boxes (newnums.js)
     const S = slotsOf(prob, sheet), vals = new Map();
     S.cells = S.cells.filter(c => c.getAttribute('opacity') !== '0');      // an unseen box only says "no boxes on this drawing"
     const seen = nums(textOf(prob));
@@ -1605,6 +1605,7 @@
     S.line.querySelectorAll('.lps').forEach(x => x.classList.toggle('lpoff', !!cut));
     if (!on.length) return;
     fillLine(S);
+    if (S.all.some(c => c.classList.contains('nn-on'))) S.all.forEach((c, i) => { if (on.includes(i) && !c.querySelector('.mg-pick') && cellShow(c)) { S.root.setAttribute('data-mg-red', '1'); S.root.setAttribute('data-mg-rev', '1'); } });      // new numbers in one of its problems (newnums.js)
     if (cut) S.all.forEach((c, i) => { if (!on.includes(i)) { hideIn(c); c.classList.add('ansoff'); } });
   }
   const partsOn = S => (S.line.hidden ? [] : S.all.map((c, i) => i).filter(i => !S.all[i].classList.contains('ansoff')));
@@ -1680,6 +1681,9 @@
     const main = flat(noParen(a)), sq = s => String(s).replace(/\s+/g, '').toLowerCase();
     const pills = [...p.querySelectorAll('.sch, .spick')].filter(x => !x.closest('.wansv'));
     if (pills.length) { const right = rightPills(pills, a); right.forEach(c => c.classList.add('mg-pick')); return right.length > 0; }
+    // new numbers in the box (newnums.js): each space holds its own answer
+    const own = p.classList.contains('nn-on') ? [...p.querySelectorAll('.sbox, svg [data-cell="1"]')] : [];
+    if (own.length && own.every(b => b.hasAttribute('data-an'))) { own.forEach(b => { if (!b.hasAttribute('data-mg-on')) showSlot(b, b.getAttribute('data-an'), true); b.setAttribute('data-mg-rev', '1'); }); return true; }
     if (wholeFrac(slotsIn(p), main)) return true;
     const R = solve(p, a, false), all = [...R.boxes, ...R.cells]; if (!all.length) return false;
     let v = all.map(s => R.vals.get(s) || ''), unit = false;
@@ -1743,14 +1747,14 @@
     if (window.AwsajShowPic && window.AwsajShowPic.draw(S.root, slideKey(S.root))) { S.root.setAttribute('data-mg-red', '1'); S.root.setAttribute('data-mg-rev', '1'); }
   }
   function fillBoxes(S) {
-    const d = SHOWN[slideKey(S.root)];
+    const NN = window.AwsajNewNums, d = NN && NN.marks && NN.marks(S.root) || SHOWN[slideKey(S.root)];      // new numbers in the slide bring their own (newnums.js)
     // boxes and table cells that hold their answer (data-an, written by the lesson)
     const own = [...S.root.querySelectorAll('.sbox[data-an], svg [data-cell="1"][data-an]')].filter(b => !b.closest('.answer'));
     own.forEach(b => { if (!b.hasAttribute('data-mg-on')) showSlot(b, b.getAttribute('data-an'), true); b.setAttribute('data-mg-rev', '1'); });
     if (own.length) { S.root.setAttribute('data-mg-red', '1'); S.root.setAttribute('data-mg-rev', '1'); }
     if (!d) return;
-    const v = Array.isArray(d) ? d : d.v, all = slotsIn(S.root); if (all.length !== v.length) return;
-    const fill = (s, x) => { if (!s || x === '') return; if (!s.hasAttribute('data-mg-on')) showSlot(s, x, true); s.setAttribute('data-mg-rev', '1'); };
+    const v = Array.isArray(d) ? d : d.v || [], all = slotsIn(S.root); if (all.length !== v.length && !(d.nn && !v.length)) return;
+    const fill = (s, x) => { if (!s || x == null || x === '') return; if (!s.hasAttribute('data-mg-on')) showSlot(s, x, true); s.setAttribute('data-mg-rev', '1'); };
     const at = d.at ? shapesIn(S.root) : []; for (const i in d.at || {}) fill(at[i], d.at[i]);
     all.forEach((s, i) => fill(s, v[i]));
     // the choice to circle: pick = its place among the choice boxes; ring = the letter on the picture ("A")
