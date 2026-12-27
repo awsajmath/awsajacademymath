@@ -1117,6 +1117,7 @@
   // the plan for a problem and its shapes (Pattern blocks and Paper folding ask too)
   function planFor(L, I) {
     if (!SM || !I || !I.text) return null; L = L.map(s => ({ n: s.n, reg: typeof s.reg === 'string' ? s.reg : s.reg !== false, rot: s.rot || 0 })); if (L.length === 1 && !L[0].rot && /upside down/i.test(I.text) && /triangle/.test(L[0].n)) L[0].rot = 180;
+    if (window.AwsajSlideShapes) L = window.AwsajSlideShapes.fit(L, geom);      // the slide's order and outlines (tk/slideshapes.js)
     if (NOT2D.test(I.low.replace(/\d(?=d\) )/g, '')) && !/count the triangles|3 cubes/.test(I.low)) return null;
     // which shape fits a space: only when the answer names it and turns it (the space is on the slide, not in the set-up)
     if (/fits the /.test(I.low)) return I.exact && /turn it/.test(I.answer) ? turnPlan(L, { ...I, low: 'turn it to make it fit' }) : null;
