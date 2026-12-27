@@ -5139,8 +5139,9 @@
   "why": "The ones digit shows the multiples of 5 and 10.",
   "say": [
    "Look at the ones digit.",
-   "5s, not 10s:",
-   "65 5s and 10s:"
+   "5s, not 10s: 65",
+   "5s and 10s: 80",
+   "neither: 72"
   ],
   "answer": "5s, not 10s: 65 5s and 10s: 80 neither: 72. Check the ones digit: 5, then 0, then any other digit.",
   "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["5s, not 10s: 65 5s and 10s: ? neither: ?"]}]], "write": [{"k": "eq", "rows": ["5s, not 10s: 65 5s and 10s: ? neither: ?"]}, {"k": "eq", "rows": ["5s, not 10s: 65 5s and 10s: 80 neither: ?"]}, {"k": "eq", "rows": ["5s, not 10s: 65 5s and 10s: 80 neither: 72"]}, {"k": "eq", "rows": ["5s, not 10s: 65 5s and 10s: 80 neither: 72"]}]}

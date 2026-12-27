@@ -168,7 +168,7 @@
    "say": "Count the counters in each column.",
    "ask": "How many counters are in the hundreds?",
    "look_for": {
-    "right": "2 hundreds, 1 tens, 1 ones = 211 · 1 hundreds, 0 tens, 3 ones = 103 · 4 hundreds, 0 tens, 0 ones = 400. The hundreds need 1 or more. There are 10 numbers.",
+    "right": "2 hundreds, 1 ten, 1 one = 211 · 2 hundreds, 0 tens, 2 ones = 202 · 4 hundreds, 0 tens, 0 ones = 400. The hundreds need 1 or more. There are 10 numbers.",
     "mistake": "Forgets the 0 and writes 13, not 103."
    }
   },
@@ -177,7 +177,7 @@
    "say": "Let's check your candy answers.",
    "ask": "Which counters are missing to make 452?",
    "look_for": {
-    "right": "1: 243 · 2: 152 · 3: 2 hundreds, 0 tens, 1 one are missing. · 4: 2 hundreds, 1 tens, 1 ones = 211 · 1 hundreds, 0 tens, 3 ones = 103 · 4 hundreds, 0 tens, 0 ones = 400. The hundreds need 1 or more. There are 10 numbers.",
+    "right": "1: 243 · 2: 152 · 3: 2 hundreds, 0 tens, 1 one are missing. · 4: 2 hundreds, 1 ten, 1 one = 211 · 2 hundreds, 0 tens, 2 ones = 202 · 4 hundreds, 0 tens, 0 ones = 400. The hundreds need 1 or more. There are 10 numbers.",
     "mistake": "Writes 234 for problem 1: swaps the tens and ones."
    }
   },

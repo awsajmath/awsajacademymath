@@ -472,8 +472,8 @@
   "say": [
    "Quarter past: minute hand on 3.",
    "Half past: on 6.",
-   "quarter past 4",
-   "= 15 minutes past 4"
+   "half past 8",
+   "= 30 minutes past 8"
   ],
   "answer": "Quarter past 4 = 15 minutes past 4 · half past 8 = 30 minutes past 8. Any hours from 1 to 12 are right.",
   "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["quarter past 4 = ? minutes past 4"]}]]], "write": [[{"k": "own", "marks": [["line", 172.0, 134, 223.56796711893028, 173.56949288556683, "b"], ["line", 172.0, 134, 273.4, 133.99999999999997, "r"]]}, {"k": "eq", "rows": ["quarter past 4 = ? minutes past 4"]}], [{"k": "own", "marks": [["line", 172.0, 134, 223.56796711893028, 173.56949288556683, "b"], ["line", 172.0, 134, 273.4, 133.99999999999997, "r"], ["ring", 197.9, 33.8, 46.2, 35.5], ["ring", 235.2, 64, 46.2, 35.5], ["ring", 251.2, 115.5, 46.2, 35.5]]}, {"k": "eq", "rows": ["quarter past 4 = ? minutes past 4"]}], [{"k": "own", "marks": [["line", 172.0, 134, 223.56796711893028, 173.56949288556683, "b"], ["line", 172.0, 134, 273.4, 133.99999999999997, "r"], ["line", 468.0, 134, 405.21482129121057, 150.82323793166384, "b"], ["line", 468.0, 134, 468.00000000000006, 235.4, "r"]]}, {"k": "eq", "rows": ["quarter past 4 = ? minutes past 4"]}], [{"k": "own", "marks": [["line", 172.0, 134, 223.56796711893028, 173.56949288556683, "b"], ["line", 172.0, 134, 273.4, 133.99999999999997, "r"], ["line", 468.0, 134, 405.21482129121057, 150.82323793166384, "b"], ["line", 468.0, 134, 468.00000000000006, 235.4, "r"]]}, {"k": "eq", "rows": ["quarter past 4 = 15 minutes past 4", "half past 8 = 30 minutes past 8"]}]]}

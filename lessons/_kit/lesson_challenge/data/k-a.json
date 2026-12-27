@@ -144,7 +144,8 @@
     "Just after 34 is 35.",
     "So 1 less is 33 and 1 more is 35."
    ],
-   "why": "1 less is just before. 1 more is just after."
+   "why": "1 less is just before. 1 more is just after.",
+   "echo": "1 less: [33] / My number: [34] / 1 more: [35]"
   },
   "e": {
    "mode": "swap",
@@ -478,7 +479,8 @@
     "Start on 7. Jump back 2: 6, 5.",
     "So 7 − 2 = 5."
    ],
-   "why": "We can land on 5 from both sides."
+   "why": "We can land on 5 from both sides.",
+   "echo": "[7] − [2] = 5"
   },
   "e": {
    "mode": "swap",
@@ -1850,7 +1852,8 @@
     "Find card 10.",
     "So double 5 is 10."
    ],
-   "why": "Double means add the same number again."
+   "why": "Double means add the same number again.",
+   "echo": "Double [5] is [10]."
   }
  },
  "k-equal-parts": {
@@ -1942,7 +1945,8 @@
     "43 is less than 45.",
     "So 43 goes left of 45."
    ],
-   "why": "Numbers get smaller to the left."
+   "why": "Numbers get smaller to the left.",
+   "echo": "4[3] goes left of 45."
   },
   "e": {
    "mode": "swap",

@@ -1178,7 +1178,8 @@
     "Now we have 3 tenths and 15 hundredths.",
     "So 4 and 5 works, and 3 and 15 works too."
    ],
-   "why": "An exchange does not change the value."
+   "why": "An exchange does not change the value.",
+   "echo": "0.45 = [3] tenths and [15] hundredths"
   }
  },
  "g5-place-value-within-1": {
@@ -1592,7 +1593,8 @@
     "y is negative: −1 or −2.",
     "So the points are (1, −1), (1, −2), (2, −1) and (2, −2)."
    ],
-   "why": "The signs of x and y give the quadrant."
+   "why": "The signs of x and y give the quadrant.",
+   "echo": "The points are (1, −1), / (1, −2), (2, −1) / and (2, −[2])."
   }
  },
  "g5-read-and-write-decimals-to-thousandths-in-word-form-and-expanded-form": {
@@ -2391,7 +2393,7 @@
    "test": "v[1]==v[3]==-2 and v[0]!=v[2] and v[0]!=3 and v[2]!=3 or v[0]==v[2]==3 and v[1]!=v[3] and v[1]!=-2 and v[3]!=-2",
    "find": "[(x,-2) for x in range(-5,6) if x!=3]",
    "also": "Horizontal: y is −2. Vertical: x is 3.",
-   "say": "On a horizontal line, y stays the same.",
+   "say": "On a vertical line, x stays the same.",
    "ask": "Which number stays the same on a vertical line?",
    "mistake": "Changes x and y, so the point is not on a line.",
    "steps": [
@@ -2400,7 +2402,8 @@
     "The vertical line goes up and down. x is always 3.",
     "So (3, 4) and (3, 0) are on the vertical line."
    ],
-   "why": "All points on a horizontal line have the same y."
+   "why": "All points on a horizontal line have the same y.",
+   "echo": "vertical: ([3], [4]), / ([3], [0])"
   }
  },
  "g5-solve-problems-with-division": {
@@ -2784,7 +2787,8 @@
     "3 across: 2 up. 4 across: 1 up. 5 across: 0 up.",
     "So there are 6 points: (0, 5), (1, 4), (2, 3), (3, 2), (4, 1), (5, 0)."
    ],
-   "why": "The points make a straight line from axis to axis."
+   "why": "The points make a straight line from axis to axis.",
+   "echo": "There are 6 points: / (0, 5), (1, 4), (2, 3), / (3, 2), (4, 1), (5, [0])."
   }
  },
  "g5-the-mean": {

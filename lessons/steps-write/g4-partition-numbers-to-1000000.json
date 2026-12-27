@@ -620,7 +620,7 @@
   "say": [
    "We can exchange 1",
    "thousand for 10 hundreds.",
-   "5,240 = 5,000 + 200 + 40"
+   "5,240 = 4,000 + 1,200 + 40"
   ],
   "answer": "5,240 = 5,000 + 200 + 40 · 5,240 = 4,000 + 1,200 + 40 · 5,240 = 5,000 + 100 + 140. There are many ways. Check: the 3 parts add to 5,240.",
   "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["5,240 = ? + ? + ?"]}]], "write": [{"k": "eq", "rows": ["5,240 = ? + ? + ?"]}, {"k": "eq", "rows": ["5,240 = ? + ? + ?"]}, {"k": "eq", "rows": ["5,240 = ? + ? + ?"]}, {"k": "eq", "rows": ["5,240 = 5,000 + 200 + 40", "5,240 = 4,000 + 1,200 + 40", "5,240 = 5,000 + 100 + 140"]}]}

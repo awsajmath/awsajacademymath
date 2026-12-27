@@ -353,7 +353,8 @@
   "why": "The place of a digit tells its value.",
   "say": [
    "60 is 6 tens.",
-   "362 , 861 , 465"
+   "In 362,",
+   "the 6 is worth 60."
   ],
   "answer": "362 , 861 , 465. The 6 must be the middle digit.",
   "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["? , ? , ?"]}]], "write": [[{"k": "pad", "h": 70, "marks": [["paint", "M130 8h14v54h-14z", "b"], ["paint", "M196 8h14v54h-14z", "b"], ["paint", "M262 8h14v54h-14z", "b"], ["paint", "M328 8h14v54h-14z", "b"], ["paint", "M394 8h14v54h-14z", "b"], ["paint", "M460 8h14v54h-14z", "b"]]}, {"k": "eq", "rows": ["? , ? , ?"]}], [{"k": "tab", "head": ["hundreds", "tens", "ones"], "rows": [["", "6", ""]]}, {"k": "eq", "rows": ["? , ? , ?"]}], [{"k": "tab", "head": ["hundreds", "tens", "ones"], "rows": [["3", "6", "2"]]}, {"k": "eq", "rows": ["362 , ? , ?"]}], [{"k": "tab", "head": ["hundreds", "tens", "ones"], "rows": [["3", "6", "2"]]}, {"k": "eq", "rows": ["362 , 861 , 465"]}]]}
