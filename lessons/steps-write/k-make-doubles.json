@@ -1,5 +1,6 @@
 {
  "warm-1": {
+  "asks": {"n": 4, "2": "Which shape has 3 straight sides?"},
   "goal": "We find: which shape is the triangle.",
   "steps": [
    "Look at each shape.",
@@ -31,6 +32,7 @@
   "answer": "2 + 2 = 4."
  },
  "warm-2": {
+  "asks": {"n": 4, "2": "How many dots have no partner?"},
   "goal": "We find: the greater number, 14 or 19.",
   "steps": [
    "Line up 14 dots and 19 dots, one under the other.",
@@ -210,7 +212,7 @@
    "Circle 4, 10 and 14."
   ],
   "answer": "Circle 4, 10 and 14. 4 is double 2. 10 is double 5. 14 is double 7.",
-  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, {"k": "own", "marks": [["ring", 125.0, 1, 70, 86, "r"], ["ring", 365.0, 1, 70, 86, "r"], ["ring", 445.0, 1, 70, 86, "r"]]}]}
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own", "marks": [["ring", 125.0, 1, 70, 86, "r"]]}, {"k": "own", "marks": [["ring", 125.0, 1, 70, 86, "r"], ["ring", 206.8, 1.8, 67.5, 85.2], ["ring", 286.7, 1.8, 67.5, 85.2]]}, {"k": "own", "marks": [["ring", 125.0, 1, 70, 86, "r"], ["ring", 365.0, 1, 70, 86, "r"], ["ring", 445.0, 1, 70, 86, "r"]]}, {"k": "own", "marks": [["ring", 125.0, 1, 70, 86, "r"], ["ring", 365.0, 1, 70, 86, "r"], ["ring", 445.0, 1, 70, 86, "r"]]}]}
  },
  "youdo-7": {
   "goal": "We find: how many cookies there were first.",
@@ -231,6 +233,7 @@
   "answer": "5. Double 5 is 10."
  },
  "warm-0": {
+  "asks": {"n": 4, "2": "Which number tells how many?"},
   "goal": "We find: how many cubes.",
   "steps": [
    "Start at one end.",
@@ -285,6 +288,7 @@
   "fill": ["50"]
  },
  "pre-0": {
+  "asks": {"n": 4, "2": "Are 3 and 2 the same number?"},
   "goal": "We decide: are the 2 groups equal?",
   "steps": [
    "Count plate 1: 3 apples.",
@@ -309,6 +313,7 @@
   }
  },
  "pre-2": {
+  "asks": {"n": 4, "3": "What is 3 more than 4?"},
   "goal": "We find: how many fingers.",
   "steps": [
    "The first hand has 4 fingers.",
@@ -333,6 +338,7 @@
   "fill": ["7"]
  },
  "wedo-1": {
+  "asks": {"n": 4, "1": "Double 5 is 5 and what number?"},
   "goal": "We find: the addition for each double.",
   "steps": [
    "Double 3 is 3 and 3. Find 3 + 3.",
@@ -371,6 +377,7 @@
   }
  },
  "youdo-3": {
+  "asks": {"n": 4, "2": "Double 6 is 6 and what number?"},
   "goal": "We find: the addition for each double.",
   "steps": [
    "Double 1 is 1 and 1. Find 1 + 1.",
@@ -409,6 +416,7 @@
   }
  },
  "wedo-2": {
+  "asks": {"n": 4, "3": "Are 4 and 3 a double?"},
   "goal": "We decide: is it a double?",
   "steps": [
    "Count plate 1: 4 cookies.",
@@ -440,6 +448,7 @@
   "fill": ["4", "3"]
  },
  "wedo-3": {
+  "asks": {"n": 4, "3": "What is 3 more than 3?"},
   "goal": "We decide: is double 3 the same as 4?",
   "steps": [
    "Double 3 is 3 and 3 more.",
@@ -471,6 +480,7 @@
   "fill": ["6"]
  },
  "youdo-8": {
+  "asks": {"n": 4, "2": "How many more did Khalid add?"},
   "goal": "We decide: is double 5 the same as 6?",
   "steps": [
    "Double 5 is 5 and 5 more.",

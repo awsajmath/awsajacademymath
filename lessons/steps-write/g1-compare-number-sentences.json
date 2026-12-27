@@ -1,5 +1,6 @@
 {
  "warm-3": {
+  "asks": {"n": 4, "2": "How many sides does the square have?"},
   "goal": "We find: the shape with 4 sides.",
   "steps": [
    "Put a finger on one side. Count each side once.",
@@ -48,6 +49,7 @@
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  },
  "pre-0": {
+  "asks": {"n": 3, "1": "Which is less: 6 ones or 8 ones?"},
   "goal": "We find: the greater number, 26 or 28.",
   "steps": [
    "The tens are the same. Compare the ones: 6 and 8.",
@@ -97,6 +99,7 @@
   "keep": [{"k": "gk", "p": [["b10", 0, 4, 7, {"a": [0, 1, 0]}], ["eq", "4 tens + 1 ten = 5 tens", 30]]}, {"k": "gk", "p": [["b10", 0, 4, 7, {"a": [0, 1, 0]}], ["eq", "5 tens and {r:7} ones", 30]]}, {"k": "gk", "p": [["nl", 40, 60, 1, {"j": [[47, 57, "+10"]], "m": {"47": "r", "57": "b"}, "l": [40, 50, 60]}], ["eq", "47 + 10 = {b:57}", 38]]}]
  },
  "pre-2": {
+  "asks": {"n": 4, "1": "What number is 4 tens and 5 ones?"},
   "goal": "We decide: is 40 + 5 equal to 45?",
   "steps": [
    "40 is 4 tens. 5 is 5 ones.",
@@ -130,6 +133,7 @@
   "keep": [{"k": "gk", "p": [["nl", 0, 20, 1, {"j": [[14, 9, "−5"]], "m": {"14": "r", "9": "b"}, "l": [0, 5]}], ["eq", "14 − 5 = {b:9}", 38]]}, {"k": "gk", "p": [["nl", 0, 20, 1, {"j": [[14, 9, "−5", 0], [14, 19, "+5"]], "m": {"14": "r", "9": "b", "19": "b"}, "l": [0, 5]}], ["eq", "14 + 5 = {b:19}", 38]]}, {"k": "gk", "p": [["nl", 0, 20, 1, {"j": [[14, 9, "−5", 0], [14, 19, "+5", 0]], "m": {"14": "r", "9": "b", "19": "b"}, "l": [0, 5]}], ["eq", "9 < 19", 38]]}, {"k": "gk", "p": [["cmp", "14 − 5", "14 + 5"], ["eq", "{r:9} < {b:19}", 38], ["opt", ["Yes", "No"], {}]]}]
  },
  "youdo-1": {
+  "asks": {"n": 4, "1": "22 is on both sides. What do we compare?"},
   "goal": "We find: <, > or = for 7 + 22 and 4 + 22.",
   "steps": [
    "Both sides have 22.",
@@ -164,6 +168,7 @@
   "keep": [{"k": "gk", "p": [["b10", 0, 3, 4], ["eq", "30 + 4 = 34"]]}, {"k": "gk", "p": [["bar", [["", [[29, "29", "b"], [1, "1", "g"], [4, "4", "b"]]]], {"top": "29 + 5"}], ["eq", "30 + 4 = 34"]]}, {"k": "gk", "p": [["bar", [["30 + 4", [[30, "30", "r"], [4, "4", "r"]]], ["29 + 5", [[29, "29", "b"], [5, "5", "b"]]]], {"right": ""}], ["eq", "{r:34} and {b:34}"]]}, {"k": "gk", "p": [["bar", [["30 + 4", [[30, "30", "r"], [4, "4", "r"]]], ["29 + 5", [[29, "29", "b"], [5, "5", "b"]]]]], ["eq", "{r:30 + 4} = {b:29 + 5}"]]}]
  },
  "youdo-3": {
+  "asks": {"n": 4, "1": "What is 12 + 6?"},
   "goal": "We decide: is 17 the same as 12 + 6?",
   "steps": [
    "= means “is the same as”.",
@@ -199,6 +204,7 @@
   "keep": [0, 1, 2, 3, {"k": "gk", "p": [["row", ["opt", ["20 − 5"], {"z": 36}], ["eq", "{b:>}", 50], ["opt", ["20 − 6"], {"z": 36}], {"gap": 16}], ["eq", "{r:15} {b:>} {b:14}", 36]]}]
  },
  "youdo-6": {
+  "asks": {"n": 4, "1": "What is 10 + 5?"},
   "goal": "We decide: is 16 the same as 10 + 5?",
   "steps": [
    "= means “is the same as”.",
@@ -232,6 +238,7 @@
   "keep": [{"k": "gk", "p": [["nl", 0, 20, 1, {"j": [[20, 13, "−7"]], "m": {"20": "r", "13": "b"}, "l": [0, 5, 10, 15, 20]}], ["eq", "20 − 7 = {b:13}", 38]]}, {"k": "gk", "p": [["nl", 0, 20, 1, {"j": [[8, 13, "+5"]], "m": {"8": "r", "13": "b"}, "l": [0, 5, 10, 15, 20]}], ["eq", "8 + 5 = {b:13}", 38]]}, {"k": "gk", "p": [["nl", 0, 20, 1, {"j": [[20, 13, "−7"]], "m": {"20": "r", "13": "b"}, "l": [0, 5, 10, 15, 20]}], ["nl", 0, 20, 1, {"j": [[8, 13, "+5"]], "m": {"8": "r", "13": "b"}, "l": [0, 5, 10, 15, 20]}]]}, {"k": "gk", "p": [["eq", "20 − 7 = 8 + 5", 38], ["eq", "{b:13} = {b:13}", 38], ["opt", ["True", "False"], {}]]}]
  },
  "youdo-8": {
+  "asks": {"n": 4, "2": "Which is greater: 11 or 10?"},
   "goal": "We find: 2 ways that work.",
   "steps": [
    "Put 8 and 3 on the left: 11.",
@@ -249,6 +256,7 @@
   "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["8 + 3 > ? + ?"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["8 + 3 > ? + ?"]}], {"k": "own"}, {"k": "own"}, [{"k": "own"}, {"k": "eq", "rows": ["8 + 3 > 6 + 4", "8 + 6 > 4 + 3"]}]]}
  },
  "youdo-9": {
+  "asks": {"n": 4, "2": "Do we take away more than 4 or less than 4?"},
   "goal": "We find: all the answers that work.",
   "steps": [
    "Both sides start with 20.",
@@ -400,6 +408,7 @@
   }
  },
  "youdo-4": {
+  "asks": {"n": 3, "2": "Cross out 4 from 9. How many are left?"},
   "goal": "We find: the symbol for 10 − 5 and 9 − 4.",
   "steps": [
    "Top row: cross out 5. 10 − 5 = 5.",
@@ -429,6 +438,7 @@
   }
  },
  "wedo-2": {
+  "asks": {"n": 4, "2": "When we take away more, is more or less left?"},
   "goal": "We decide: is Ahmed right that 45 − 24 is greater?",
   "steps": [
    "Both sides start with 45.",
@@ -461,6 +471,7 @@
   "fill": ["34", "21"]
  },
  "exit-0": {
+  "asks": {"n": 3, "2": "9 is more than 5. Which side is more?"},
   "goal": "We find: <, > or = for 13 + 5 and 13 + 9.",
   "steps": [
    "Both sides have 13.",

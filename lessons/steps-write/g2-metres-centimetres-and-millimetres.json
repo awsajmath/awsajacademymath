@@ -44,6 +44,7 @@
   "answer": "1 m = 100 cm."
  },
  "wedo-2": {
+  "asks": {"n": 3, "0": "How many cm are the same as 10 mm?"},
   "goal": "We find: 10 mm = ? cm.",
   "steps": [
    "10 mm = 1 cm.",
@@ -73,6 +74,7 @@
   "answer": "1 m = 100 cm."
  },
  "ido-0": {
+  "asks": {"n": 4, "2": "Is 1 m too short or too long for a crayon?"},
   "goal": "We decide: the best unit for a crayon.",
   "steps": [
    "Think of a real crayon. It is about as long as a hand.",
@@ -106,6 +108,7 @@
   }
  },
  "ido-1": {
+  "asks": {"n": 4, "2": "Which is more: 100 cm or 80 cm?"},
   "goal": "We decide: <, > or = for 1 m and 80 cm.",
   "steps": [
    "The units are different: m and cm.",
@@ -128,6 +131,7 @@
   "pic": {"first": true, "make": [["Lay down a meter stick. How many cm is it?", {"k": "bar", "rows": [{"lab": "1 m", "parts": [[100, "? cm", "b"]]}]}], ["Lay a string of 80 cm under it. Which one is longer?", {"k": "bar", "rows": [{"lab": "1 m", "parts": [[100, "? cm", "b"]]}, {"lab": "80 cm", "parts": [[80, "80 cm", "g"]]}]}]], "see": [["Draw a bar for 1 m. Write it in cm.", {"k": "bar", "rows": [{"lab": "1 m", "parts": [[100, "? cm", "b"]]}]}], ["So draw a bar for 80 cm. Compare the 2 bars.", {"k": "bar", "rows": [{"lab": "1 m", "parts": [[100, "? cm", "b"]]}, {"lab": "80 cm", "parts": [[80, "80 cm", "g"]]}]}]]}
  },
  "ido-2": {
+  "asks": {"n": 4, "3": "Which is longer: 70 mm or 65 mm?"},
   "goal": "We find: 7 cm in mm, and the longer length.",
   "steps": [
    "1 cm = 10 mm, so 7 cm = 70 mm.",
@@ -143,6 +147,7 @@
   "answer": "7 cm = 70 mm. Circle 7 cm. It is longer."
  },
  "wedo-0": {
+  "asks": {"n": 4, "1": "Is 1 cm a good size for a football field?"},
   "goal": "We decide: the best unit for a football field.",
   "steps": [
    "A real football field is very long.",
@@ -182,6 +187,7 @@
   }
  },
  "wedo-1": {
+  "asks": {"n": 3, "1": "Is a real ant longer or shorter than 1 cm?"},
   "goal": "We decide: the best unit for an ant.",
   "steps": [
    "Think of a real ant.",
@@ -212,6 +218,7 @@
   }
  },
  "wedo-3": {
+  "asks": {"n": 4, "3": "Which is longer: 40 mm or 6 mm?"},
   "goal": "We find: which animal is longer.",
   "steps": [
    "1 cm = 10 mm, so 4 cm = 40 mm.",
@@ -227,6 +234,7 @@
   "answer": "4 cm = 40 mm. Circle the worm. It is longer."
  },
  "youdo-0": {
+  "asks": {"n": 3, "1": "Is a real door taller or shorter than a meter stick?"},
   "goal": "We decide: the best unit for a door.",
   "steps": [
    "Think of a real door.",
@@ -257,6 +265,7 @@
   }
  },
  "youdo-1": {
+  "asks": {"n": 4, "1": "1 cm is 10 mm. How many mm are in 6 cm?"},
   "goal": "We find: 6 cm in mm, and the longer length.",
   "steps": [
    "1 cm = 10 mm, so 6 cm = 60 mm.",
@@ -272,6 +281,7 @@
   "answer": "6 cm = 60 mm. Circle 6 cm. It is longer."
  },
  "youdo-2": {
+  "asks": {"n": 4, "2": "How can we write both lengths in mm?"},
   "goal": "We decide: <, > or = for 1 cm and 1 mm.",
   "steps": [
    "1 cm = 10 mm.",
@@ -287,6 +297,7 @@
   "answer": "1 cm > 1 mm. Write >."
  },
  "youdo-6": {
+  "asks": {"n": 4, "2": "Which number is between 60 and 70?"},
   "goal": "We find: an answer that works.",
   "steps": [
    "6 cm = 60 mm.",
@@ -304,6 +315,7 @@
   "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["6 cm < ? mm < 7 cm"]}]], "write": [{"k": "eq", "rows": ["6 cm < ? mm < 7 cm"]}, {"k": "eq", "rows": ["6 cm < ? mm < 7 cm"]}, {"k": "eq", "rows": ["6 cm < ? mm < 7 cm"]}, {"k": "eq", "rows": ["6 cm < 61 mm < 7 cm", "6 cm < 65 mm < 7 cm", "6 cm < 68 mm < 7 cm"]}]}
  },
  "exit-0": {
+  "asks": {"n": 4, "2": "How can we write both lengths in cm?"},
   "goal": "We decide: <, > or = for 50 cm and 1 m.",
   "steps": [
    "1 m = 100 cm.",
@@ -320,6 +332,7 @@
   "note": "The Exit key is empty; the answer is worked out from the guide."
  },
  "exit-1": {
+  "asks": {"n": 3, "2": "Which is longer: 94 mm or 80 mm?"},
   "goal": "We find: 8 cm in mm, and the longer length.",
   "steps": [
    "1 cm = 10 mm, so 8 cm = 80 mm.",
@@ -352,6 +365,7 @@
   "answer": "The order is 2 cm, 98 cm, 3 m."
  },
  "youdo-5": {
+  "asks": {"n": 4, "3": "mm is too small and m is too long. Which unit fits?"},
   "goal": "We decide: the best unit for an eraser.",
   "steps": [
    "Think of a real eraser. It fits in your hand.",
@@ -400,6 +414,7 @@
   }
  },
  "pre-2": {
+  "asks": {"n": 3, "1": "Which is greater: 1,000 mm or 1 mm?"},
   "goal": "We decide: which is longer: 1 m or 1 mm?",
   "steps": [
    "1 m = 1,000 mm.",
@@ -430,6 +445,7 @@
   "answer": "65 − 21 = 44."
  },
  "warm-2": {
+  "asks": {"n": 3, "1": "Which numbers are even?"},
   "goal": "We find: the odd number.",
   "steps": [
    "Look at the ones digit of each number. The tens are always in pairs.",
@@ -470,6 +486,7 @@
   "fill": ["60"]
  },
  "youdo-8": {
+  "asks": {"n": 4, "2": "Which is longer: 1 cm or 1 mm?"},
   "goal": "We find: 3 ways that work.",
   "steps": [
    "The number is 8 on both sides.",

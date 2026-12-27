@@ -153,6 +153,7 @@
   "answer": "False. 22 + 88 = 110 hundredths, more than 1; 0.22 + 0.78 = 1."
  },
  "wedo-3": {
+  "asks": {"n": 4, "3": "How many tenths are there from 6 tenths to 10 tenths?"},
   "goal": "We decide: which is the complement of 0.6 to 1?",
   "steps": [
    "0.6 is 6 tenths. 1 whole is 10 tenths.",
@@ -216,6 +217,7 @@
   }
  },
  "youdo-6": {
+  "asks": {"n": 4, "2": "The hundredths make 1 more tenth. What must the tenths make?"},
   "goal": "We find: 2 ways that work.",
   "steps": [
    "The hundredths must make 10: 2 and 8.",
@@ -250,6 +252,7 @@
   "keep": [-1, -1, -1, -1]
  },
  "exit-1": {
+  "asks": {"n": 4, "3": "How many thousandths are there from 385 to 1,000?"},
   "goal": "We find: how long the rest of the ribbon is.",
   "steps": [
    "1 m is 1,000 thousandths of a meter.",
@@ -297,6 +300,7 @@
   "answer": "64 + 36 = 100, so 0.64 + 0.36 = 1."
  },
  "youdo-4": {
+  "asks": {"n": 4, "2": "How many thousandths are in 0.999? How many are in 1?"},
   "goal": "We find: 1 = 0.01 + ? and 1 = 0.999 + ?.",
   "steps": [
    "0.01 is 1 hundredth. 1 whole is 100 hundredths.",
@@ -377,6 +381,7 @@
   }
  },
  "youdo-7": {
+  "asks": {"n": 4, "1": "We have 0.5. How much more makes 1?"},
   "goal": "We find: 2 ways that work.",
   "steps": [
    "Pick a decimal: 0.5.",
@@ -423,6 +428,7 @@
   "answer": "A square has 4 lines of symmetry."
  },
  "pre-0": {
+  "asks": {"n": 2, "1": "How many numbers did we count after 7?"},
   "goal": "We find: 7 + ? = 10.",
   "steps": [
    "Start at 7. Count on to 10: 8, 9, 10.",

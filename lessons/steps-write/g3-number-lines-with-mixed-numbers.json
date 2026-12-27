@@ -1,5 +1,6 @@
 {
  "warm-1": {
+  "asks": {"n": 3, "1": "How many dirhams do the 2 coins make?"},
   "goal": "We find: the total of QR 1, QR 1, 50 dh and 25 dh.",
   "steps": [
    "Count the QR 1 notes: QR 1, QR 2.",
@@ -30,6 +31,7 @@
   "answer": "7 × 6 = 42."
  },
  "exit-0": {
+  "asks": {"n": 3, "2": "Where do we land 4 sixths after 2?"},
   "goal": "We find: the number at the arrow.",
   "steps": [
    "2 to 3 has 6 equal intervals. Each interval is 1 sixth.",
@@ -65,6 +67,7 @@
   "keep": ["m0", 0, 0, {"k": "line", "lo": 3, "hi": 4, "step": 0.2, "lab": [3.0, 4.0], "fmt": "f5", "jumps": [[3.0, 3.2, "1/5"], [3.2, 3.4, "1/5"], [3.4, 3.6, "1/5"], [3.6, 3.8, "1/5"], [3.8, 4.0, "1/5"]]}]
  },
  "ido-1": {
+  "asks": {"n": 4, "3": "How many jumps after 3 is the arrow?"},
   "goal": "We find: the number at the arrow.",
   "steps": [
    "Each whole has 4 equal intervals. Each interval is 1 fourth.",
@@ -129,6 +132,7 @@
   "answer": "1/6"
  },
  "wedo-0": {
+  "asks": {"n": 4, "2": "What happens when we count 3 thirds?"},
   "goal": "We find: the missing numbers from 1 to 3.",
   "steps": [
    "1 to 2 has 3 equal intervals. Each interval is 1 third.",
@@ -146,6 +150,7 @@
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  },
  "wedo-1": {
+  "asks": {"n": 4, "3": "How many sixths after the whole number is each arrow?"},
   "goal": "We find: the numbers at the 2 arrows.",
   "steps": [
    "6 to 7 has 6 equal intervals. Each interval is 1 sixth.",
@@ -163,6 +168,7 @@
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  },
  "youdo-0": {
+  "asks": {"n": 3, "2": "Count on in fifths from 5. Which numbers do we say?"},
   "goal": "We find: the missing numbers after 5.",
   "steps": [
    "5 to 6 has 5 equal intervals. Each interval is 1 fifth.",
@@ -179,6 +185,7 @@
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  },
  "youdo-1": {
+  "asks": {"n": 4, "2": "How many fourths make 1 whole?"},
   "goal": "We find: the missing numbers from 3 to 5.",
   "steps": [
    "3 to 4 has 4 equal intervals. Each interval is 1 fourth.",
@@ -196,6 +203,7 @@
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  },
  "youdo-2": {
+  "asks": {"n": 4, "3": "How many thirds after the whole number is each arrow?"},
   "goal": "We find: the numbers at the 2 arrows.",
   "steps": [
    "7 to 8 has 3 equal intervals. Each interval is 1 third.",
@@ -213,6 +221,7 @@
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  },
  "youdo-3": {
+  "asks": {"n": 4, "3": "How many eighths after 2 is each arrow?"},
   "goal": "We find: the numbers at the 2 arrows.",
   "steps": [
    "2 to 3 has 8 equal intervals. Each interval is 1 eighth.",
@@ -270,6 +279,7 @@
   "fill": ["30"]
  },
  "ido-2": {
+  "asks": {"n": 4, "3": "Which comes first on the line: 3 intervals or 4 intervals?"},
   "goal": "We decide: is 5 3/8 to the left or right of the midpoint?",
   "steps": [
    "From 5 to 6 there are 8 equal intervals. Each one is 1/8.",
@@ -310,6 +320,7 @@
   }
  },
  "wedo-2": {
+  "asks": {"n": 4, "1": "Where do we start for 5 3⁄4? How many jumps?"},
   "goal": "We find: where 5 3/4 and 6 1/4 go on the line.",
   "steps": [
    "There are 4 equal intervals in each whole. Each one is 1/4.",
@@ -348,6 +359,7 @@
   }
  },
  "youdo-4": {
+  "asks": {"n": 4, "2": "Where do we start for 4 2⁄3? How many jumps?"},
   "goal": "We find: where 3 1/3 and 4 2/3 go on the line.",
   "steps": [
    "There are 3 equal intervals in each whole. Each one is 1/3.",
@@ -386,6 +398,7 @@
   }
  },
  "wedo-3": {
+  "asks": {"n": 4, "2": "Are there more marks or more intervals between 4 and 5?"},
   "goal": "We decide: is the line split into thirds?",
   "steps": [
    "There are 3 marks between 4 and 5. Marks are not the parts.",
@@ -452,6 +465,7 @@
   }
  },
  "youdo-5": {
+  "asks": {"n": 4, "2": "How many jumps of 1⁄4 make 2⁄4?"},
   "goal": "We find: the letter at 7 2/4.",
   "steps": [
    "There are 4 equal intervals from 7 to 8. Each one is 1/4.",
@@ -491,6 +505,7 @@
   "note": "A is at 6 2/4 and C is at 7 3/4."
  },
  "youdo-7": {
+  "asks": {"n": 4, "1": "There are 5 equal intervals. What fraction is each one?"},
   "goal": "We find: an answer that works.",
   "steps": [
    "Draw 4 marks. They make 5 equal intervals.",
@@ -508,6 +523,7 @@
   "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["2 ?/5"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["2 ?/5"]}], [{"k": "own"}, {"k": "eq", "rows": ["2 ?/5"]}], [{"k": "own"}, {"k": "eq", "rows": ["2 ?/5"]}], [{"k": "own", "marks": [["line", 148.4000000000001, 87, 148.4000000000001, 113, "b"], ["line", 262.79999999999995, 87, 262.79999999999995, 113, "b"], ["line", 377.20000000000005, 87, 377.20000000000005, 113, "b"], ["line", 491.5999999999999, 87, 491.5999999999999, 113, "b"], ["arrow", 377.20000000000005, 40, 377.20000000000005, 86, "r"], ["t", 377.20000000000005, 24, "2 3/5", "r", 24]]}, {"k": "eq", "rows": ["2 3/5"]}]]}
  },
  "exit-1": {
+  "asks": {"n": 5, "3": "Which is less: 1⁄3 or 1⁄2?"},
   "goal": "We decide: is 3 1/3 to the left or right of the midpoint?",
   "steps": [
    "Draw the number line from 3 to 4. Split it into 3 equal parts.",
@@ -543,6 +559,7 @@
   "ask": "Hamad says the line is split into sevenths because there are 7 marks between 6 and 7. Is Hamad right? {Yes|*No} // There are [8] intervals, so it shows [eighths]."
  },
  "youdo-9": {
+  "asks": {"n": 4, "3": "Which numerators are more than 4 and less than 8?"},
   "goal": "We find: all the answers that work.",
   "steps": [
    "8 eighths make 1 whole.",
@@ -556,6 +573,6 @@
    "The numerators are 5, 6 and 7."
   ],
   "answer": "5, 6 and 7. With 8, the number is 5.",
-  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["4 ?/8"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["4 ?/8"]}], [{"k": "own"}, {"k": "eq", "rows": ["4 ?/8"]}], [{"k": "own"}, {"k": "eq", "rows": ["4 ?/8"]}], [{"k": "own", "marks": [["dot", 390.0, 80, "b"], ["t", 390.0, 118, "5/8", "b", 24], ["dot", 460.0, 80, "b"], ["t", 460.0, 118, "6/8", "b", 24], ["dot", 530.0, 80, "b"], ["t", 530.0, 118, "7/8", "b", 24]]}, {"k": "eq", "rows": ["4 ?/8"]}]]}
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["4 ?/8"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["4 ?/8"]}], [{"k": "own"}, {"k": "eq", "rows": ["4 ?/8"]}], [{"k": "own"}, {"k": "eq", "rows": ["4 ?/8"]}], [{"k": "own", "marks": [["dot", 390.0, 80, "b"], ["t", 390.0, 118, "4 5/8", "b", 19], ["dot", 460.0, 80, "b"], ["t", 460.0, 118, "4 6/8", "b", 19], ["dot", 530.0, 80, "b"], ["t", 530.0, 118, "4 7/8", "b", 19]]}, {"k": "eq", "rows": ["4 ?/8"]}]]}
  }
 }

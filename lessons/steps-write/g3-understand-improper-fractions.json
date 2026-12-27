@@ -1,5 +1,6 @@
 {
  "exit-0": {
+  "asks": {"n": 4, "3": "Count in 4s for 3 bars. Where do we stop?"},
   "goal": "We find: how many fourths are in 3 wholes.",
   "steps": [
    "Each whole is 4 fourths.",
@@ -18,6 +19,7 @@
   "keep": [{"k": "frac", "items": [[4, 4, "1 whole", "b"]]}, {"k": "bar", "rows": [{"parts": [[1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"]], "lab": " "}, {"parts": [[1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"]], "lab": " "}, {"parts": [[1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"]], "lab": " "}]}, {"k": "bar", "rows": [{"parts": [[1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"]], "lab": "4"}, {"parts": [[1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"]], "lab": "8"}, {"parts": [[1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"]], "lab": "?"}]}, [{"k": "bar", "rows": [{"parts": [[1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"]], "lab": "4"}, {"parts": [[1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"]], "lab": "8"}, {"parts": [[1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"]], "lab": "12"}]}, {"k": "eq", "rows": ["3 wholes = 12/4"]}]]
  },
  "wedo-0": {
+  "asks": {"n": 4, "3": "Count in 3s for 4 bars. Where do we stop?"},
   "goal": "We find: how many thirds are in 4 wholes.",
   "steps": [
    "Each whole is 3 thirds.",
@@ -34,6 +36,7 @@
   "answer": "12 thirds (12/3)."
  },
  "warm-2": {
+  "asks": {"n": 4, "3": "Which bar has more parts shaded?"},
   "goal": "We decide: which fraction is greater, 2/6 or 5/6.",
   "steps": [
    "Draw 2 bars the same length, each in 6 equal parts.",
@@ -112,6 +115,7 @@
   }
  },
  "pre-0": {
+  "asks": {"n": 4, "2": "Count every part. How many thirds are there?"},
   "goal": "We find: how many thirds are in 1 whole.",
   "steps": [
    "The whole is cut into equal parts.",
@@ -136,6 +140,7 @@
   "fill": ["1/3", "1/3"]
  },
  "pre-1": {
+  "asks": {"n": 4, "2": "We have 4 parts. Do they fill the bar?"},
   "goal": "We find: how many wholes 4/4 makes.",
   "steps": [
    "The bottom 4 means 4 equal parts in 1 whole.",
@@ -230,6 +235,7 @@
   }
  },
  "ido-1": {
+  "asks": {"n": 4, "2": "Which numerators are the same as or greater than the denominator?"},
   "goal": "We find: the improper fractions.",
   "steps": [
    "Read each fraction. Look at the numerator and the denominator.",
@@ -395,6 +401,7 @@
   "fill": ["1/6"]
  },
  "wedo-3": {
+  "asks": {"n": 6, "4": "In 5⁄5 the numbers are the same. Is it improper?"},
   "goal": "We decide: is Jaber right about 2 improper fractions?",
   "steps": [
    "8/13: 8 is less than 13. Not improper.",
@@ -432,6 +439,7 @@
   "fill": ["3"]
  },
  "youdo-0": {
+  "asks": {"n": 4, "2": "How many groups of 4 fourths are in 8⁄4?"},
   "goal": "We find: how many wholes 4/4 and 8/4 make.",
   "steps": [
    "1 whole bar has 4 fourths.",
@@ -604,6 +612,7 @@
   "box": ["5", "3", "2"]
  },
  "youdo-4": {
+  "asks": {"n": 5, "2": "What comes after 5⁄3? How many wholes is it?"},
   "goal": "We find: the missing fractions on the number line.",
   "steps": [
    "Each jump is 1 third. The denominator stays 3.",
@@ -656,6 +665,7 @@
   "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["1 < ?/5 < 2"]}]], "write": [{"k": "eq", "rows": ["1 < ?/5 < 2"]}, {"k": "eq", "rows": ["1 < ?/5 < 2"]}, {"k": "eq", "rows": ["1 < ?/5 < 2"]}, {"k": "eq", "rows": ["1 < ?/5 < 2"]}]}
  },
  "exit-1": {
+  "asks": {"n": 4, "2": "Which numerators are the same as or more than the denominator?"},
   "goal": "We find: the improper fractions.",
   "steps": [
    "Read each fraction. Look at the numerator and the denominator.",
@@ -673,6 +683,7 @@
   "keep": [{"k": "own"}, {"k": "frac", "items": [[3, 5, "3/5", "o"], [2, 9, "2/9", "o"]]}, {"k": "frac", "items": [[5, 5, "5/5", "g"], [7, 4, "7/4", "g"]]}, {"k": "own", "marks": [["ring", 98, 1, 85, 110], ["ring", 195, 1, 85, 110]]}]
  },
  "youdo-8": {
+  "asks": {"n": 6, "1": "In 6⁄6 the numbers are the same. Is it improper?"},
   "goal": "We decide: is Yousef right about 2 improper fractions?",
   "steps": [
    "7/12: 7 is less than 12. Not improper.",

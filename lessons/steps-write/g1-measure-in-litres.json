@@ -32,6 +32,7 @@
   "answer": "16 − 5 = 11."
  },
  "exit-0": {
+  "asks": {"n": 3, "2": "Which number is at the top of the water?"},
   "goal": "We find: the volume of water.",
   "steps": [
    "Find the top of the water.",
@@ -64,6 +65,7 @@
   "answer": "2 L"
  },
  "ido-1": {
+  "asks": {"n": 5, "2": "How many liters is 1 line worth?"},
   "goal": "We decide: liters or milliliters. Then we find the volume.",
   "steps": [
    "A bucket is big. It holds a lot of water.",
@@ -162,6 +164,7 @@
   "answer": "7 L"
  },
  "youdo-3": {
+  "asks": {"n": 5, "3": "Does a bath hold more or less than 1 liter?"},
   "goal": "We decide: which one holds about 1 liter.",
   "steps": [
    "a) A spoon holds much less than 1 liter.",
@@ -240,6 +243,7 @@
   "answer": "The missing number is 8."
  },
  "wedo-2": {
+  "asks": {"n": 5, "2": "Does a can hold more or less than 1 liter?"},
   "goal": "We decide: do we measure a can of juice in liters?",
   "steps": [
    "1 liter is a big bottle of water.",
@@ -256,6 +260,7 @@
   "answer": "False. A can is small. I use milliliters."
  },
  "youdo-2": {
+  "asks": {"n": 4, "3": "How much is 1 line? Where is the water?"},
   "goal": "We find: what 1 line is worth, then the volume.",
   "steps": [
    "Find 2 labeled marks: 10 L and 20 L. There are 5 small steps between them.",
@@ -273,6 +278,7 @@
   "answer": "1 line = 2 L. The volume is 14 L."
  },
  "pre-2": {
+  "asks": {"n": 3, "2": "In which glass is the water at the top?"},
   "goal": "We find: the glass that is full.",
   "steps": [
    "Full means the water is at the top.",
@@ -376,7 +382,7 @@
    "= 10 L"
   ],
   "answer": "A 6 L + B 4 L = 10 L. Any 2 amounts that make 10 L are right.",
-  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["A ? L + B ? L = 10 L"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["A ? L + B ? L = 10 L"]}], [{"k": "own"}, {"k": "eq", "rows": ["A 6 L + B ? L = 10 L"]}], {"k": "own"}, [{"k": "own", "marks": [["fill", 96, 157.2, 180, 118.80000000000001, "b"], ["line", 98, 157.2, 274, 157.2, "b"], ["fill", 420, 196.8, 180, 79.19999999999999, "b"], ["line", 422, 196.8, 598, 196.8, "b"]]}, {"k": "eq", "rows": ["A 6 L + B 4 L = 10 L"]}]]}
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["A ? L + B ? L = 10 L"]}]]], "write": [[{"k": "own", "marks": [["ring", 35.5, 57, 71, 198.8]]}, {"k": "eq", "rows": ["A ? L + B ? L = 10 L"]}], [{"k": "own", "marks": [["fill", 96, 157.2, 180, 118.80000000000001, "b"], ["line", 98, 157.2, 274, 157.2, "b"]]}, {"k": "eq", "rows": ["A 6 L + B ? L = 10 L"]}], [{"k": "own", "marks": [["fill", 96, 157.2, 180, 118.80000000000001, "b"], ["line", 98, 157.2, 274, 157.2, "b"], ["fill", 420, 196.8, 180, 79.19999999999999, "b"], ["line", 422, 196.8, 598, 196.8, "b"]]}, {"k": "eq", "rows": ["A 6 L + B ? L = 10 L"]}], [{"k": "own", "marks": [["fill", 96, 157.2, 180, 118.80000000000001, "b"], ["line", 98, 157.2, 274, 157.2, "b"], ["fill", 420, 196.8, 180, 79.19999999999999, "b"], ["line", 422, 196.8, 598, 196.8, "b"]]}, {"k": "eq", "rows": ["A 6 L + B 4 L = 10 L"]}]]}
  },
  "youdo-5": {
   "goal": "We find: how many liters in all.",
@@ -413,6 +419,7 @@
   "fill": ["30"]
  },
  "youdo-7": {
+  "asks": {"n": 5, "2": "How many liters must each line be to reach 10 L?"},
   "goal": "We decide: is Khadija right that each line is worth 1 L?",
   "steps": [
    "There are 5 lines and the top is 10 L.",
@@ -447,6 +454,7 @@
   "fill": ["6"]
  },
  "exit-1": {
+  "asks": {"n": 4, "2": "Which unit measures a lot of water?"},
   "goal": "We decide: liters or milliliters for a bath.",
   "steps": [
    "A bath is big. It holds a lot of water.",
@@ -499,6 +507,6 @@
    "3 L"
   ],
   "answer": "3 L · 5 L · 9 L. 7 L also works. 1 L works too.",
-  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["? L"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["? L"]}], {"k": "own"}, {"k": "own"}, [{"k": "own", "marks": [["line", 203, 223.6, 407, 223.6, "b"], ["t", 446, 223.6, "3 L", "b", 30], ["line", 203, 182.0, 407, 182.0, "b"], ["t", 446, 182.0, "5 L", "b", 30], ["line", 203, 98.80000000000001, 407, 98.80000000000001, "b"], ["t", 446, 98.80000000000001, "9 L", "b", 30]]}, {"k": "eq", "rows": ["3 L", "5 L", "9 L"]}]]}
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["? L"]}]]], "write": [[{"k": "own", "marks": [["ring", 135.8, 62.3, 62.1, 195.3]]}, {"k": "eq", "rows": ["? L"]}], [{"k": "own", "marks": [["line", 203, 223.6, 407, 223.6, "b"], ["t", 446, 223.6, "3 L", "b", 30]]}, {"k": "eq", "rows": ["? L"]}], [{"k": "own", "marks": [["line", 203, 223.6, 407, 223.6, "b"], ["t", 446, 223.6, "3 L", "b", 30], ["line", 203, 182.0, 407, 182.0, "b"], ["t", 446, 182.0, "5 L", "b", 30]]}, {"k": "eq", "rows": ["? L"]}], [{"k": "own", "marks": [["line", 203, 223.6, 407, 223.6, "b"], ["t", 446, 223.6, "3 L", "b", 30], ["line", 203, 182.0, 407, 182.0, "b"], ["t", 446, 182.0, "5 L", "b", 30], ["line", 203, 98.80000000000001, 407, 98.80000000000001, "b"], ["t", 446, 98.80000000000001, "9 L", "b", 30]]}, {"k": "eq", "rows": ["3 L", "5 L", "9 L"]}]]}
  }
 }

@@ -82,6 +82,7 @@
   "answer": "6 × 4 = 24."
  },
  "pre-1": {
+  "asks": {"n": 3, "1": "Count in 5s, 3 times. Where do we stop?"},
   "goal": "We find: 3 rows of 5. 3 × 5 = ?",
   "steps": [
    "Count the rows: 3. Count one row: 5.",
@@ -97,6 +98,7 @@
   "answer": "3 rows of 5 is 15, so 3 × 5 = 15."
  },
  "pre-2": {
+  "asks": {"n": 3, "1": "How many do we count on from 5 to 7?"},
   "goal": "We find: how to split 7. 5 + ? = 7",
   "steps": [
    "Start at 5. We want 7.",
@@ -129,6 +131,7 @@
   "answer": "4 × 6 = 24 and 6 × 4 = 24."
  },
  "ido-1": {
+  "asks": {"n": 4, "2": "What does × 1 do to a number?"},
   "goal": "We find: 1 × 9 and 9 × 1.",
   "steps": [
    "1 row of 9 is 9.",
@@ -164,6 +167,7 @@
   "pic": {"first": 1, "make": [["Make 6 rows of 3 counters.", {"k": "arr", "r": 6, "c": 3, "top": "3", "side": "6"}], ["Lay a ruler under row 4. Now there are 4 rows and 2 rows.", [{"k": "arr", "r": 6, "c": 3, "rcuts": [4], "h": 230}, {"k": "gk", "p": [["eq", "6 = 4 + 2", 36]]}]], ["Count all the counters again. Is any counter lost?", [{"k": "arr", "r": 6, "c": 3, "rcuts": [4], "h": 230}, {"k": "gk", "p": [["eq", "(4 + 2) × 3 = ?", 36]]}]]], "see": [["Look at the 4 rows. 4 rows of 3 is 4 × 3.", [{"k": "arr", "r": 6, "c": 3, "rcuts": [4], "h": 230, "hr": [0, 1, 2, 3]}, {"k": "gk", "p": [["eq", "4 × 3 = ?", 36]]}]], ["Look at the 2 rows. 2 rows of 3 is 2 × 3.", [{"k": "arr", "r": 6, "c": 3, "rcuts": [4], "h": 230, "hr": [4, 5]}, {"k": "gk", "p": [["eq", "2 × 3 = ?", 36]]}]], ["Look at all the rows. The 2 parts make (4 + 2) rows.", [{"k": "arr", "r": 6, "c": 3, "rcuts": [4], "h": 230}, {"k": "gk", "p": [["eq", "(4 + 2) × 3 = ?", 36]]}]]]}
  },
  "wedo-0": {
+  "asks": {"n": 4, "1": "What is the same in 3 × 8 and 8 × 3?"},
   "goal": "We find: 8 × 3, using 3 × 8 = 24.",
   "steps": [
    "We know 3 × 8 = 24.",
@@ -214,6 +218,7 @@
   "answer": "5 × 4 = 20, 3 × 4 = 12, 8 × 4 = 32."
  },
  "wedo-3": {
+  "asks": {"n": 4, "1": "What is the same on both sides? What is different?"},
   "goal": "We decide: which property is 6 × 9 = 9 × 6?",
   "steps": [
    "Look at both sides: 6 × 9 and 9 × 6.",
@@ -246,6 +251,7 @@
   "answer": "2 × 5 = 10 and 5 × 2 = 10."
  },
  "youdo-1": {
+  "asks": {"n": 3, "1": "What does × 1 do to a number?"},
   "goal": "We find: 65 × 1 = ?",
   "steps": [
    "65 × 1 is 65 groups of 1.",
@@ -261,6 +267,7 @@
   "answer": "65 × 1 = 65."
  },
  "youdo-2": {
+  "asks": {"n": 4, "2": "We switch the factors. Does the product change?"},
   "goal": "We find: 9 × 4, using 4 × 9 = 36.",
   "steps": [
    "We know 4 × 9 = 36.",
@@ -346,6 +353,7 @@
   "answer": "9 × 1 = 9 shows identity."
  },
  "youdo-7": {
+  "asks": {"n": 4, "2": "We turn the rows. Does the number of counters change?"},
   "goal": "We find: 7 × 5, using 5 × 7 = 35.",
   "steps": [
    "We know 5 × 7 = 35.",
@@ -363,6 +371,7 @@
   "answer": "7 × 5 = 35."
  },
  "youdo-8": {
+  "asks": {"n": 4, "1": "Turn 3 rows of 4. What rows do we have now?"},
   "goal": "We find: one that works.",
   "steps": [
    "Draw 3 rows of 4 dots. That is 12.",
@@ -436,6 +445,7 @@
   "keep": [[{"k": "arr", "r": 4, "c": 12}, {"k": "gk", "p": [["eq", "4 × (7 + 5) = 48", 32]]}], [{"k": "arr", "r": 4, "c": 12, "cuts": [7]}, {"k": "gk", "p": [["eq", "(4 × 7) + (4 × 5) = ?", 32]]}], [{"k": "arr", "r": 4, "c": 12}, {"k": "arr", "r": 4, "c": 12, "cuts": [7]}, {"k": "gk", "p": [["eq", "same number of dots", 28]]}], [{"k": "arr", "r": 4, "c": 12, "cuts": [7]}, {"k": "gk", "p": [["eq", "(4 × 7) + (4 × 5) = {b:48}", 32]]}]]
  },
  "youdo-10": {
+  "asks": {"n": 4, "2": "The order changes. What happens to the total?"},
   "goal": "We decide: which property is 8 × 7 = 7 × 8?",
   "steps": [
    "Look at both sides: 8 × 7 and 7 × 8.",

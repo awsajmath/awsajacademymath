@@ -31,6 +31,7 @@
   "answer": "20 ÷ 5 = 4."
  },
  "warm-2": {
+  "asks": {"n": 3, "1": "To find the groups, do we count rings or dots?"},
   "goal": "We find: how many groups of 2.",
   "steps": [
    "Each ring has 2 dots. A ring is 1 group.",
@@ -120,6 +121,7 @@
   "answer": "8 + 8 = 16."
  },
  "ido-0": {
+  "asks": {"n": 4, "2": "How many rings of 8 are there?"},
   "goal": "We find: 16 flowers, 8 in each vase. How many vases?",
   "steps": [
    "16 flowers. 8 flowers in each vase.",
@@ -137,6 +139,7 @@
   "answer": "There are 2 vases."
  },
  "ido-1": {
+  "asks": {"n": 5, "3": "All 16 are dealt. How many cups are on 1 tray?"},
   "goal": "We find: share 16 cups onto 8 trays. How many on each tray?",
   "steps": [
    "16 cups. 8 trays.",
@@ -171,6 +174,7 @@
   "answer": "40 ÷ 8 = 5 and 40 ÷ 5 = 8."
  },
  "wedo-0": {
+  "asks": {"n": 5, "3": "All 32 are dealt. How many coins does 1 person have?"},
   "goal": "We find: 32 coins shared between 8 people. How many does each get?",
   "steps": [
    "32 coins. 8 people.",
@@ -188,6 +192,7 @@
   "answer": "Each person gets 4 coins."
  },
  "wedo-1": {
+  "asks": {"n": 5, "1": "We divide 24 by 8. How many equal parts are there?"},
   "goal": "We find: 24 in 8 equal parts. How much is each part?",
   "steps": [
    "The whole bar is 24.",
@@ -206,6 +211,7 @@
   "answer": "Each part is 3."
  },
  "wedo-2": {
+  "asks": {"n": 4, "2": "How many jumps of 8 did we make to 40?"},
   "goal": "We find: 40 kg of potatoes go into 8 kg bags. How many bags?",
   "steps": [
    "40 kg of potatoes. 8 kg in each bag.",
@@ -242,6 +248,7 @@
   "keep": [0, 1, 2, {"k": "gk", "p": [["nl", 48, 72, 8, {"j": [], "m": {"64": "r"}, "l": [48, 56, 72]}], ["eq", "8 × 8 = 64", 38]]}, 3, {"k": "gk", "p": [["eq", "4 × 8 = {b:32}", 38], ["eq", "8 × 8 = {b:64}", 38], ["opt", ["23", "28", "32", "64", "65"], {}]]}]
  },
  "youdo-0": {
+  "asks": {"n": 3, "1": "How many rings of 8 do you see?"},
   "goal": "We find: how many groups of 8?",
   "steps": [
    "Each ring has 8.",
@@ -257,6 +264,7 @@
   "answer": "There are 3 groups of 8."
  },
  "youdo-1": {
+  "asks": {"n": 4, "2": "All 8 are dealt. How many are on 1 plate?"},
   "goal": "We find: share 8 onto 8 plates. How many on each plate?",
   "steps": [
    "8 things. 8 plates.",
@@ -289,6 +297,7 @@
   "answer": "48 ÷ 8 = 6."
  },
  "youdo-3": {
+  "asks": {"n": 5, "3": "Share 32 into 4 equal parts. How much is each part?"},
   "goal": "We find: use the bar to find 32 ÷ 8 and 32 ÷ 4.",
   "steps": [
    "The whole bar is 32. Each part is 8.",
@@ -306,6 +315,7 @@
   "answer": "32 ÷ 8 = 4 and 32 ÷ 4 = 8."
  },
  "youdo-4": {
+  "asks": {"n": 5, "4": "How many jumps of 8 go from 0 to 56?"},
   "goal": "We decide: how many groups of 8 can you make from 56? Circle a, b or c.",
   "steps": [
    "Start at 0. Jump in 8s. Each jump is 1 group of 8.",
@@ -324,6 +334,7 @@
   "seePics": [-1, -1, {"k": "gk", "p": [["nl", 0, 64, 8, {"m": {"56": "r"}, "l": 1, "j": [[0, 8, "1", 1], [8, 16, "2", 1], [16, 24, "3", 1], [24, 32, "4", 1], [32, 40, "5", 1], [40, 48, "6", 1], [48, 56, "?", 1]]}]]}, -1]
  },
  "youdo-5": {
+  "asks": {"n": 4, "2": "We counted in 8s to 72. How many jumps is that?"},
   "goal": "We find: 72 pencils go into boxes of 8. How many boxes?",
   "steps": [
    "72 pencils. 8 pencils in each box.",
@@ -341,6 +352,7 @@
   "answer": "There are 9 boxes."
  },
  "youdo-6": {
+  "asks": {"n": 4, "2": "How many groups of 8 are in 8?"},
   "goal": "We decide: true or false: 80 ÷ 8 = 10, 36 ÷ 8 = 4, 8 ÷ 8 = 0.",
   "steps": [
    "Check 80 ÷ 8. 10 × 8 = 80. True.",
@@ -375,6 +387,7 @@
   "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["? − 2 = ? and 24 ÷ 8 = 3"]}]], "write": [{"k": "eq", "rows": ["? − 2 = ? and 24 ÷ 8 = 3"]}, {"k": "eq", "rows": ["? − 2 = 24 and 24 ÷ 8 = 3"]}, {"k": "eq", "rows": ["26 − 2 = 24 and 24 ÷ 8 = 3"]}, {"k": "eq", "rows": ["26 − 2 = 24 and 24 ÷ 8 = 3", "42 − 2 = 40 and 40 ÷ 8 = 5"]}]}
  },
  "exit-0": {
+  "asks": {"n": 5, "1": "How can we deal so each person gets the same number?"},
   "goal": "We find: 48 coins shared between 8 people. How many each?",
   "steps": [
    "48 coins. 8 people.",
@@ -411,6 +424,7 @@
   "keep": [{"k": "eq", "rows": ["5 × 8 = 40"]}, [{"k": "grp", "n": 5, "each": 8}, {"k": "eq", "rows": ["5 × 8 = 40"]}], [{"k": "line", "lo": 0, "hi": 40, "step": 8, "lab": 8, "jumps": [[0, 8, "8"], [8, 16, "8"], [16, 24, "8"], [24, 32, "8"], [32, 40, "8"]]}, {"k": "eq", "rows": ["40 ÷ 8 = ?"]}], [{"k": "grp", "n": 5, "each": 8, "names": ["1", "2", "3", "4", "5"]}, {"k": "eq", "rows": ["40 ÷ 8 = 5"]}]]
  },
  "youdo-8": {
+  "asks": {"n": 4, "2": "Which numbers come after 32 when we count in 8s?"},
   "goal": "We find: all the answers that work.",
   "steps": [
    "Count in 8s: 8, 16, 24, 32.",

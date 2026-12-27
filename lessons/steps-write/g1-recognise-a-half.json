@@ -1,5 +1,6 @@
 {
  "exit-0": {
+  "asks": {"n": 5, "1": "How many equal parts does the line make?"},
   "goal": "We find: the fraction when we split the square in half and shade 1 part.",
   "steps": [
    "Draw 1 line through the middle of the square.",
@@ -19,6 +20,7 @@
   "keep": [{"k": "own", "marks": [["line", 49, 4, 49, 94, "r"]], "h": 260}, {"k": "own", "marks": [["line", 49, 4, 49, 94, "k"], ["t", 26, 49, "1", "k", 25], ["t", 71, 49, "2", "k", 25]], "h": 260}, {"k": "own", "marks": [["fill", 6, 6, 43, 86, "b"], ["line", 49, 4, 49, 94, "k"]], "h": 260}, [{"k": "own", "marks": [["fill", 6, 6, 43, 86, "b"], ["line", 49, 4, 49, 94, "k"]], "h": 220}, {"k": "gk", "p": [["eq", "?/2", 60]]}], [{"k": "own", "marks": [["fill", 6, 6, 43, 86, "b"], ["line", 49, 4, 49, 94, "k"]], "h": 220}, {"k": "gk", "p": [["eq", "{b:1/2}", 60]]}]]
  },
  "exit-1": {
+  "asks": {"n": 4, "1": "Are they the same size?"},
   "goal": "We decide: is one half shaded? We explain why.",
   "steps": [
    "Look at the 2 parts.",
@@ -35,6 +37,7 @@
   "answer": "No, one half is not shaded, because the parts are not equal."
  },
  "ido-0": {
+  "asks": {"n": 4, "1": "Are they the same size?"},
   "goal": "We decide: is one half shaded?",
   "steps": [
    "Count the parts: 2.",
@@ -51,6 +54,7 @@
   "answer": "Yes, one half is shaded: 1 of 2 equal parts."
  },
  "ido-1": {
+  "asks": {"n": 5, "3": "Which number goes on the bottom: 1 or 2?"},
   "goal": "We find: the fraction when we split the circle in half and shade 1 part.",
   "steps": [
    "Draw 1 line through the middle of the circle.",
@@ -68,6 +72,7 @@
   "answer": "The fraction is 1/2 (one half)."
  },
  "ido-2": {
+  "asks": {"n": 4, "1": "Are they the same size?"},
   "goal": "We decide: is one half shaded?",
   "steps": [
    "Count the parts: 2.",
@@ -99,6 +104,7 @@
   "answer": "Yes, the 2 parts are equal."
  },
  "warm-1": {
+  "asks": {"n": 4, "2": "Are the 3 parts the same size?"},
   "goal": "We find: how many equal parts.",
   "steps": [
    "Look at the square.",
@@ -114,6 +120,7 @@
   "answer": "There are 3 equal parts."
  },
  "wedo-0": {
+  "asks": {"n": 5, "3": "How many parts does C have? Is it halves?"},
   "goal": "We find: all the shapes that show one half.",
   "steps": [
    "One half is 1 of 2 equal parts.",
@@ -131,6 +138,7 @@
   "answer": "A and B show one half."
  },
  "wedo-1": {
+  "asks": {"n": 3, "1": "There are 2 equal parts. How many do we color?"},
   "goal": "We find: how to color one half of the square.",
   "steps": [
    "Count the equal parts of the square: 2.",
@@ -145,6 +153,7 @@
   "answer": "Color 1 of the 2 equal parts."
  },
  "wedo-2": {
+  "asks": {"n": 5, "3": "Fold on the red line. Do both halves match?"},
   "goal": "We find: the other half of the house.",
   "steps": [
    "Find the red line. It is the fold line.",
@@ -187,6 +196,7 @@
   }
  },
  "wedo-3": {
+  "asks": {"n": 4, "1": "Can one half be bigger than the other half?"},
   "goal": "We decide: is Nouf's idea, “I shaded the bigger half,” true or false?",
   "steps": [
    "Look at the 2 parts. One part is bigger.",
@@ -203,6 +213,7 @@
   "answer": "False: halves are equal, so there is no bigger half."
  },
  "youdo-0": {
+  "asks": {"n": 4, "1": "Are they equal?"},
   "goal": "We decide: is one half of the kite shaded?",
   "steps": [
    "Count the parts: 2.",
@@ -219,6 +230,7 @@
   "answer": "Yes, one half is shaded."
  },
  "youdo-1": {
+  "asks": {"n": 3, "1": "How many parts do we color for one half?"},
   "goal": "We find: how to color one half of the circle.",
   "steps": [
    "Count the equal parts of the circle: 2.",
@@ -233,6 +245,7 @@
   "answer": "Color 1 of the 2 equal parts."
  },
  "youdo-2": {
+  "asks": {"n": 5, "1": "There are 2 equal parts. Where do we write 2?"},
   "goal": "We find: the fraction that is shaded.",
   "steps": [
    "Count the equal parts: 2.",
@@ -250,6 +263,7 @@
   "answer": "1/2 (one half) is shaded."
  },
  "youdo-3": {
+  "asks": {"n": 4, "3": "What do we call 1 of 2 equal parts?"},
   "goal": "We find: how much is shaded.",
   "steps": [
    "Count the equal parts. There are 2.",
@@ -282,6 +296,7 @@
   }
  },
  "youdo-4": {
+  "asks": {"n": 4, "1": "How many equal parts do halves need?"},
   "goal": "We decide: is one half shaded?",
   "steps": [
    "Count the parts: 3.",
@@ -299,6 +314,7 @@
   "note": "The guide's concrete/visual access says to fold on the line and find 2 parts that do not match, but the key and teaching point say the shape has 3 parts; the steps follow the key."
  },
  "youdo-5": {
+  "asks": {"n": 4, "1": "Where do we draw the line to make halves?"},
   "goal": "We find: where to draw 1 line to split the rectangle in half.",
   "steps": [
    "Find the middle of the rectangle.",
@@ -315,6 +331,7 @@
   "answer": "Draw 1 line through the middle of the rectangle."
  },
  "youdo-6": {
+  "asks": {"n": 4, "2": "We drew down and across. What other line makes halves?"},
   "goal": "We find: 3 ways that work.",
   "steps": [
    "Draw a line down the middle.",
@@ -328,9 +345,10 @@
    "Each square has 2 equal parts."
   ],
   "answer": "Each square has 2 equal parts. The other corner-to-corner line works too.",
-  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, {"k": "own", "marks": [["line", 102.0, 4, 102.0, 194, "r"], ["line", 225.0, 99.0, 415.0, 99.0, "r"], ["line", 443.0, 194, 633.0, 4, "r"]]}]}
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own", "marks": [["line", 102.0, 4, 102.0, 194, "r"]]}, {"k": "own", "marks": [["line", 102.0, 4, 102.0, 194, "r"], ["line", 225.0, 99.0, 415.0, 99.0, "r"]]}, {"k": "own", "marks": [["line", 102.0, 4, 102.0, 194, "r"], ["line", 225.0, 99.0, 415.0, 99.0, "r"], ["line", 443.0, 194, 633.0, 4, "r"]]}, {"k": "own", "marks": [["line", 102.0, 4, 102.0, 194, "r"], ["line", 225.0, 99.0, 415.0, 99.0, "r"], ["line", 443.0, 194, 633.0, 4, "r"]]}]}
  },
  "youdo-7": {
+  "asks": {"n": 4, "2": "Share 6 cubes onto 2 plates. How many on each?"},
   "goal": "We find: 3 ways that work.",
   "steps": [
    "Pick 6 cubes.",
@@ -345,7 +363,7 @@
    "One half of 6 is 3."
   ],
   "answer": "One half of 6 is 3 · One half of 10 is 5 · One half of 12 is 6. Check: the 2 plates have the same number.",
-  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["One half of 6 is ?."]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["One half of 6 is ?."]}], [{"k": "own"}, {"k": "eq", "rows": ["One half of 6 is ?."]}], {"k": "own"}, [{"k": "own", "marks": [["paint", "M82 96h44v44h-44z", "r"], ["paint", "M140 96h44v44h-44z", "r"], ["paint", "M198 96h44v44h-44z", "r"], ["paint", "M398 96h44v44h-44z", "r"], ["paint", "M456 96h44v44h-44z", "r"], ["paint", "M514 96h44v44h-44z", "r"]]}, {"k": "eq", "rows": ["One half of 6 is 3.", "One half of 10 is 5.", "One half of 12 is 6."]}]]}
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["One half of 6 is ?."]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["One half of 6 is ?."]}], [{"k": "own", "marks": [["paint", "M82 96h44v44h-44z", "r"], ["paint", "M140 96h44v44h-44z", "r"], ["paint", "M198 96h44v44h-44z", "r"], ["paint", "M398 96h44v44h-44z", "r"], ["paint", "M456 96h44v44h-44z", "r"], ["paint", "M514 96h44v44h-44z", "r"]]}, {"k": "eq", "rows": ["One half of 6 is ?."]}], [{"k": "own", "marks": [["paint", "M82 96h44v44h-44z", "r"], ["paint", "M140 96h44v44h-44z", "r"], ["paint", "M198 96h44v44h-44z", "r"], ["paint", "M398 96h44v44h-44z", "r"], ["paint", "M456 96h44v44h-44z", "r"], ["paint", "M514 96h44v44h-44z", "r"], ["t", 104, 118, "1", "k", 33], ["t", 162, 118, "2", "k", 33], ["t", 220, 118, "3", "k", 33], ["t", 420, 118, "1", "k", 33], ["t", 478, 118, "2", "k", 33], ["t", 536, 118, "3", "k", 33]]}, {"k": "eq", "rows": ["One half of 6 is ?."]}], [{"k": "own", "marks": [["paint", "M82 96h44v44h-44z", "r"], ["paint", "M140 96h44v44h-44z", "r"], ["paint", "M198 96h44v44h-44z", "r"], ["paint", "M398 96h44v44h-44z", "r"], ["paint", "M456 96h44v44h-44z", "r"], ["paint", "M514 96h44v44h-44z", "r"]]}, {"k": "eq", "rows": ["One half of 6 is 3.", "One half of 10 is 5.", "One half of 12 is 6."]}]]}
  },
  "warm-0": {
   "goal": "We find: 14 − 6 = ?",
@@ -364,6 +382,7 @@
   "answer": "14 − 6 = 8."
  },
  "warm-2": {
+  "asks": {"n": 3, "1": "Which is greater: 4 tens or 3 tens?"},
   "goal": "We find: the greater number, 43 or 34.",
   "steps": [
    "Compare the tens: 4 and 3.",
@@ -417,6 +436,7 @@
   }
  },
  "pre-1": {
+  "asks": {"n": 3, "1": "Are the parts the same size?"},
   "goal": "We find: how many equal parts.",
   "steps": [
    "The line cuts the circle into parts.",

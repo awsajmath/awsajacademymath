@@ -24,6 +24,7 @@
   }
  },
  "warm-1": {
+  "asks": {"n": 3, "2": "Which sky has the moon?"},
   "goal": "We find: the night sky.",
   "steps": [
    "Look at the 2 skies.",
@@ -48,6 +49,7 @@
   }
  },
  "warm-2": {
+  "asks": {"n": 3, "2": "Which pitcher has no water?"},
   "goal": "We find: the empty pitcher.",
   "steps": [
    "Look at the 3 pitchers.",
@@ -296,6 +298,7 @@
   }
  },
  "wedo-4": {
+  "asks": {"n": 3, "2": "Which number comes just before 32?"},
   "goal": "We find: the numbers when we count back from 32.",
   "steps": [
    "Start at 32. Point to it.",
@@ -466,6 +469,7 @@
   }
  },
  "youdo-5": {
+  "asks": {"n": 4, "1": "Which number comes after 29?"},
   "goal": "We find: 3 ways that work.",
   "steps": [
    "Pick 19. After 19 comes 20.",
@@ -483,6 +487,7 @@
   "pic": {"first": true, "see": [], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, [{"k": "own"}, {"k": "eq", "rows": ["After 19 comes 20.", "After 29 comes 30.", "After 30 comes 31."]}]]}
  },
  "youdo-6": {
+  "asks": {"n": 4, "2": "Which number comes after 19?"},
   "goal": "We find: an answer that works.",
   "steps": [
    "Pick 18.",

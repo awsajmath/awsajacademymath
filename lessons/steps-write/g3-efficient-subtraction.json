@@ -43,6 +43,7 @@
   "answer": "7 × 8 = 56."
  },
  "warm-3": {
+  "asks": {"n": 4, "1": "The short hand is past which number: 7 or 8?"},
   "goal": "We find: what time the clock shows.",
   "steps": [
    "Count in 5s from 12 to the long hand: 5, 10, 15, 20.",
@@ -78,6 +79,7 @@
   "answer": "700 − 348 = 352."
  },
  "pre-0": {
+  "asks": {"n": 4, "2": "How many jumps are there from 100 to 105?"},
   "goal": "We find: 105 − ? = 100",
   "steps": [
    "We take away the gap between 100 and 105.",
@@ -752,6 +754,7 @@
   ]
  },
  "youdo-4": {
+  "asks": {"n": 5, "2": "Look at 2,999 − 1,276. Did both numbers change?"},
   "goal": "We decide: which are equal to 3,000 − 1,276?",
   "steps": [
    "2,999 − 1,275: both are 1 less. Yes.",
@@ -1087,6 +1090,7 @@
   ]
  },
  "ido-1": {
+  "asks": {"n": 4, "1": "Take 1 off each tower. What is the difference now?"},
   "goal": "We find: what stays the same when we take 1 off both towers.",
   "steps": [
    "Compare the first towers. 6 − 4 = 2.",
@@ -2483,6 +2487,7 @@
   ]
  },
  "exit-1": {
+  "asks": {"n": 4, "3": "Both numbers are 1 less. Does the difference change?"},
   "goal": "We decide: is it true or false?",
   "steps": [
    "5,000 − 3,724: the difference is the gap.",

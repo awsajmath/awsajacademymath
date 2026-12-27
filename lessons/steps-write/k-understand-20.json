@@ -15,6 +15,7 @@
   "answer": "The missing number is 20."
  },
  "warm-1": {
+  "asks": {"n": 6, "0": "What is a corner of a shape?"},
   "goal": "We find: how many corners a square has.",
   "steps": [
    "Put a finger on 1 corner. Mark it with a dot.",
@@ -51,6 +52,7 @@
   "seePics": [{"k": "bar", "rows": [{"parts": [[5, "5", "r"], [1, "1", "b"]], "top": "?"}]}]
  },
  "warm-0": {
+  "asks": {"n": 4, "2": "What numbers come after 6?"},
   "goal": "We find: how many dots?",
   "steps": [
    "Touch each dot once.",
@@ -82,6 +84,7 @@
   "answer": "10 and 4 more is 14."
  },
  "wedo-1": {
+  "asks": {"n": 3, "1": "What is 10 more than 10?"},
   "goal": "We find: 2 tens = ?",
   "steps": [
    "Each ten is 10.",
@@ -114,6 +117,7 @@
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  },
  "ido-1": {
+  "asks": {"n": 4, "1": "Are any counters left over?"},
   "goal": "We find: the tens and ones in 10 and in 20.",
   "steps": [
    "1 full frame is 1 ten.",
@@ -130,6 +134,7 @@
   "answer": "10 is 1 ten and 0 ones. 20 is 2 tens. 20 is 20 ones in all."
  },
  "wedo-0": {
+  "asks": {"n": 4, "3": "How many dots did you count?"},
   "goal": "We find: 20 is ? ones.",
   "steps": [
    "20 is 2 tens: 2 full frames.",
@@ -146,6 +151,7 @@
   "answer": "20 is 20 ones."
  },
  "wedo-2": {
+  "asks": {"n": 4, "1": "A: are both frames full?"},
   "goal": "We decide: which ten frames show 20?",
   "steps": [
    "20 is 2 full ten frames.",
@@ -366,6 +372,7 @@
   }
  },
  "wedo-4": {
+  "asks": {"n": 4, "1": "Are there any single cubes?"},
   "goal": "We decide: which number do the rods show?",
   "steps": [
    "2 rods: 2 tens.",
@@ -1013,6 +1020,7 @@
   ]
  },
  "youdo-2": {
+  "asks": {"n": 4, "1": "What is each full frame worth?"},
   "goal": "We find: how many tens.",
   "steps": [
    "Both ten frames are full.",
@@ -1030,6 +1038,7 @@
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  },
  "exit-0": {
+  "asks": {"n": 4, "1": "Are there any extra counters?"},
   "goal": "We find: 20 = ? tens and ? ones.",
   "steps": [
    "Count the full frames: each is 1 ten.",
@@ -1218,6 +1227,7 @@
   ]
  },
  "youdo-3": {
+  "asks": {"n": 4, "2": "Count in tens. What comes after 10?"},
   "goal": "We find: the number on the 2 full ten frames.",
   "steps": [
    "Both ten frames are full.",
@@ -1235,6 +1245,7 @@
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  },
  "youdo-4": {
+  "asks": {"n": 3, "1": "What is 10 more than 10?"},
   "goal": "We find: how many beads.",
   "steps": [
    "The 10 red beads are 1 ten.",
@@ -1252,6 +1263,7 @@
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  },
  "youdo-5": {
+  "asks": {"n": 4, "1": "How many spaces are empty?"},
   "goal": "We find: how many counters to draw to make 20.",
   "steps": [
    "The first frame is full: 10.",
@@ -1268,6 +1280,7 @@
   "answer": "10 counters in the second frame"
  },
  "youdo-6": {
+  "asks": {"n": 4, "1": "How many counters are in each frame?"},
   "goal": "We decide: does this show 20?",
   "steps": [
    "Count the counters in each frame.",
@@ -1518,6 +1531,7 @@
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  },
  "youdo-8": {
+  "asks": {"n": 4, "1": "How many ones does 1 ten make?"},
   "goal": "We find: 2 ways that work.",
   "steps": [
    "20 is 2 tens and 0 ones.",
@@ -1580,6 +1594,7 @@
   }
  },
  "youdo-9": {
+  "asks": {"n": 4, "2": "Are 20 ones and 2 tens the same?"},
   "goal": "We decide: who has 20?",
   "steps": [
    "Amir has 20 ones. Count the cubes: 20.",
@@ -1975,6 +1990,7 @@
   }
  },
  "exit-1": {
+  "asks": {"n": 4, "2": "B: are both frames full?"},
   "goal": "We decide: which ten frames show 20?",
   "steps": [
    "20 is 2 full ten frames.",
@@ -2195,6 +2211,7 @@
   }
  },
  "pre-0": {
+  "asks": {"n": 2, "0": "How many tens is a full ten frame?"},
   "goal": "We find: how many counters fill a ten frame.",
   "steps": [
    "A ten frame has 2 rows of 5 spaces.",
@@ -2668,6 +2685,7 @@
   }
  },
  "youdo-10": {
+  "asks": {"n": 4, "1": "Are there any loose pencils?"},
   "goal": "We decide: which number do the packs show?",
   "steps": [
    "2 packs of 10: 2 tens.",
@@ -2998,6 +3016,7 @@
   }
  },
  "youdo-11": {
+  "asks": {"n": 4, "2": "How many counters are yellow?"},
   "goal": "We find: one that works.",
   "steps": [
    "Color 13 counters red.",
@@ -3012,164 +3031,6 @@
    "13 and 7 make 20."
   ],
   "answer": "13 and 7 make 20. Any 2 numbers that fill both frames are right.",
-  "pic": {
-   "first": true,
-   "see": [
-    [
-     "Look at the picture. What can we choose?",
-     [
-      {
-       "k": "own"
-      },
-      {
-       "k": "eq",
-       "rows": [
-        "13 and ? make 20."
-       ]
-      }
-     ]
-    ]
-   ],
-   "write": [
-    [
-     {
-      "k": "own"
-     },
-     {
-      "k": "eq",
-      "rows": [
-       "13 and ? make 20."
-      ]
-     }
-    ],
-    [
-     {
-      "k": "own"
-     },
-     {
-      "k": "eq",
-      "rows": [
-       "13 and ? make 20."
-      ]
-     }
-    ],
-    {
-     "k": "own"
-    },
-    [
-     {
-      "k": "own",
-      "marks": [
-       [
-        "paint",
-        "M16.4 34a21.6 21.6 0 1 0 43.2 0a21.6 21.6 0 1 0 -43.2 0z",
-        "r"
-       ],
-       [
-        "paint",
-        "M76.4 34a21.6 21.6 0 1 0 43.2 0a21.6 21.6 0 1 0 -43.2 0z",
-        "r"
-       ],
-       [
-        "paint",
-        "M136.4 34a21.6 21.6 0 1 0 43.2 0a21.6 21.6 0 1 0 -43.2 0z",
-        "r"
-       ],
-       [
-        "paint",
-        "M196.4 34a21.6 21.6 0 1 0 43.2 0a21.6 21.6 0 1 0 -43.2 0z",
-        "r"
-       ],
-       [
-        "paint",
-        "M256.4 34a21.6 21.6 0 1 0 43.2 0a21.6 21.6 0 1 0 -43.2 0z",
-        "r"
-       ],
-       [
-        "paint",
-        "M16.4 94a21.6 21.6 0 1 0 43.2 0a21.6 21.6 0 1 0 -43.2 0z",
-        "r"
-       ],
-       [
-        "paint",
-        "M76.4 94a21.6 21.6 0 1 0 43.2 0a21.6 21.6 0 1 0 -43.2 0z",
-        "r"
-       ],
-       [
-        "paint",
-        "M136.4 94a21.6 21.6 0 1 0 43.2 0a21.6 21.6 0 1 0 -43.2 0z",
-        "r"
-       ],
-       [
-        "paint",
-        "M196.4 94a21.6 21.6 0 1 0 43.2 0a21.6 21.6 0 1 0 -43.2 0z",
-        "r"
-       ],
-       [
-        "paint",
-        "M256.4 94a21.6 21.6 0 1 0 43.2 0a21.6 21.6 0 1 0 -43.2 0z",
-        "r"
-       ],
-       [
-        "paint",
-        "M340.4 34a21.6 21.6 0 1 0 43.2 0a21.6 21.6 0 1 0 -43.2 0z",
-        "r"
-       ],
-       [
-        "paint",
-        "M400.4 34a21.6 21.6 0 1 0 43.2 0a21.6 21.6 0 1 0 -43.2 0z",
-        "r"
-       ],
-       [
-        "paint",
-        "M460.4 34a21.6 21.6 0 1 0 43.2 0a21.6 21.6 0 1 0 -43.2 0z",
-        "r"
-       ],
-       [
-        "paint",
-        "M520.4 34a21.6 21.6 0 1 0 43.2 0a21.6 21.6 0 1 0 -43.2 0z",
-        "y"
-       ],
-       [
-        "paint",
-        "M580.4 34a21.6 21.6 0 1 0 43.2 0a21.6 21.6 0 1 0 -43.2 0z",
-        "y"
-       ],
-       [
-        "paint",
-        "M340.4 94a21.6 21.6 0 1 0 43.2 0a21.6 21.6 0 1 0 -43.2 0z",
-        "y"
-       ],
-       [
-        "paint",
-        "M400.4 94a21.6 21.6 0 1 0 43.2 0a21.6 21.6 0 1 0 -43.2 0z",
-        "y"
-       ],
-       [
-        "paint",
-        "M460.4 94a21.6 21.6 0 1 0 43.2 0a21.6 21.6 0 1 0 -43.2 0z",
-        "y"
-       ],
-       [
-        "paint",
-        "M520.4 94a21.6 21.6 0 1 0 43.2 0a21.6 21.6 0 1 0 -43.2 0z",
-        "y"
-       ],
-       [
-        "paint",
-        "M580.4 94a21.6 21.6 0 1 0 43.2 0a21.6 21.6 0 1 0 -43.2 0z",
-        "y"
-       ]
-      ]
-     },
-     {
-      "k": "eq",
-      "rows": [
-       "13 and 7 make 20."
-      ]
-     }
-    ]
-   ]
-  }
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["13 and ? make 20."]}]]], "write": [[{"k": "own", "marks": [["paint", "M16.4 34a21.6 21.6 0 1 0 43.2 0a21.6 21.6 0 1 0 -43.2 0z", "r"], ["paint", "M76.4 34a21.6 21.6 0 1 0 43.2 0a21.6 21.6 0 1 0 -43.2 0z", "r"], ["paint", "M136.4 34a21.6 21.6 0 1 0 43.2 0a21.6 21.6 0 1 0 -43.2 0z", "r"], ["paint", "M196.4 34a21.6 21.6 0 1 0 43.2 0a21.6 21.6 0 1 0 -43.2 0z", "r"], ["paint", "M256.4 34a21.6 21.6 0 1 0 43.2 0a21.6 21.6 0 1 0 -43.2 0z", "r"], ["paint", "M16.4 94a21.6 21.6 0 1 0 43.2 0a21.6 21.6 0 1 0 -43.2 0z", "r"], ["paint", "M76.4 94a21.6 21.6 0 1 0 43.2 0a21.6 21.6 0 1 0 -43.2 0z", "r"], ["paint", "M136.4 94a21.6 21.6 0 1 0 43.2 0a21.6 21.6 0 1 0 -43.2 0z", "r"], ["paint", "M196.4 94a21.6 21.6 0 1 0 43.2 0a21.6 21.6 0 1 0 -43.2 0z", "r"], ["paint", "M256.4 94a21.6 21.6 0 1 0 43.2 0a21.6 21.6 0 1 0 -43.2 0z", "r"], ["paint", "M340.4 34a21.6 21.6 0 1 0 43.2 0a21.6 21.6 0 1 0 -43.2 0z", "r"], ["paint", "M400.4 34a21.6 21.6 0 1 0 43.2 0a21.6 21.6 0 1 0 -43.2 0z", "r"], ["paint", "M460.4 34a21.6 21.6 0 1 0 43.2 0a21.6 21.6 0 1 0 -43.2 0z", "r"]]}, {"k": "eq", "rows": ["13 and ? make 20."]}], [{"k": "own", "marks": [["paint", "M16.4 34a21.6 21.6 0 1 0 43.2 0a21.6 21.6 0 1 0 -43.2 0z", "r"], ["paint", "M76.4 34a21.6 21.6 0 1 0 43.2 0a21.6 21.6 0 1 0 -43.2 0z", "r"], ["paint", "M136.4 34a21.6 21.6 0 1 0 43.2 0a21.6 21.6 0 1 0 -43.2 0z", "r"], ["paint", "M196.4 34a21.6 21.6 0 1 0 43.2 0a21.6 21.6 0 1 0 -43.2 0z", "r"], ["paint", "M256.4 34a21.6 21.6 0 1 0 43.2 0a21.6 21.6 0 1 0 -43.2 0z", "r"], ["paint", "M16.4 94a21.6 21.6 0 1 0 43.2 0a21.6 21.6 0 1 0 -43.2 0z", "r"], ["paint", "M76.4 94a21.6 21.6 0 1 0 43.2 0a21.6 21.6 0 1 0 -43.2 0z", "r"], ["paint", "M136.4 94a21.6 21.6 0 1 0 43.2 0a21.6 21.6 0 1 0 -43.2 0z", "r"], ["paint", "M196.4 94a21.6 21.6 0 1 0 43.2 0a21.6 21.6 0 1 0 -43.2 0z", "r"], ["paint", "M256.4 94a21.6 21.6 0 1 0 43.2 0a21.6 21.6 0 1 0 -43.2 0z", "r"], ["paint", "M340.4 34a21.6 21.6 0 1 0 43.2 0a21.6 21.6 0 1 0 -43.2 0z", "r"], ["paint", "M400.4 34a21.6 21.6 0 1 0 43.2 0a21.6 21.6 0 1 0 -43.2 0z", "r"], ["paint", "M460.4 34a21.6 21.6 0 1 0 43.2 0a21.6 21.6 0 1 0 -43.2 0z", "r"], ["paint", "M520.4 34a21.6 21.6 0 1 0 43.2 0a21.6 21.6 0 1 0 -43.2 0z", "y"], ["paint", "M580.4 34a21.6 21.6 0 1 0 43.2 0a21.6 21.6 0 1 0 -43.2 0z", "y"], ["paint", "M340.4 94a21.6 21.6 0 1 0 43.2 0a21.6 21.6 0 1 0 -43.2 0z", "y"], ["paint", "M400.4 94a21.6 21.6 0 1 0 43.2 0a21.6 21.6 0 1 0 -43.2 0z", "y"], ["paint", "M460.4 94a21.6 21.6 0 1 0 43.2 0a21.6 21.6 0 1 0 -43.2 0z", "y"], ["paint", "M520.4 94a21.6 21.6 0 1 0 43.2 0a21.6 21.6 0 1 0 -43.2 0z", "y"], ["paint", "M580.4 94a21.6 21.6 0 1 0 43.2 0a21.6 21.6 0 1 0 -43.2 0z", "y"]]}, {"k": "eq", "rows": ["13 and ? make 20."]}], [{"k": "own", "marks": [["paint", "M16.4 34a21.6 21.6 0 1 0 43.2 0a21.6 21.6 0 1 0 -43.2 0z", "r"], ["paint", "M76.4 34a21.6 21.6 0 1 0 43.2 0a21.6 21.6 0 1 0 -43.2 0z", "r"], ["paint", "M136.4 34a21.6 21.6 0 1 0 43.2 0a21.6 21.6 0 1 0 -43.2 0z", "r"], ["paint", "M196.4 34a21.6 21.6 0 1 0 43.2 0a21.6 21.6 0 1 0 -43.2 0z", "r"], ["paint", "M256.4 34a21.6 21.6 0 1 0 43.2 0a21.6 21.6 0 1 0 -43.2 0z", "r"], ["paint", "M16.4 94a21.6 21.6 0 1 0 43.2 0a21.6 21.6 0 1 0 -43.2 0z", "r"], ["paint", "M76.4 94a21.6 21.6 0 1 0 43.2 0a21.6 21.6 0 1 0 -43.2 0z", "r"], ["paint", "M136.4 94a21.6 21.6 0 1 0 43.2 0a21.6 21.6 0 1 0 -43.2 0z", "r"], ["paint", "M196.4 94a21.6 21.6 0 1 0 43.2 0a21.6 21.6 0 1 0 -43.2 0z", "r"], ["paint", "M256.4 94a21.6 21.6 0 1 0 43.2 0a21.6 21.6 0 1 0 -43.2 0z", "r"], ["paint", "M340.4 34a21.6 21.6 0 1 0 43.2 0a21.6 21.6 0 1 0 -43.2 0z", "r"], ["paint", "M400.4 34a21.6 21.6 0 1 0 43.2 0a21.6 21.6 0 1 0 -43.2 0z", "r"], ["paint", "M460.4 34a21.6 21.6 0 1 0 43.2 0a21.6 21.6 0 1 0 -43.2 0z", "r"], ["paint", "M520.4 34a21.6 21.6 0 1 0 43.2 0a21.6 21.6 0 1 0 -43.2 0z", "y"], ["paint", "M580.4 34a21.6 21.6 0 1 0 43.2 0a21.6 21.6 0 1 0 -43.2 0z", "y"], ["paint", "M340.4 94a21.6 21.6 0 1 0 43.2 0a21.6 21.6 0 1 0 -43.2 0z", "y"], ["paint", "M400.4 94a21.6 21.6 0 1 0 43.2 0a21.6 21.6 0 1 0 -43.2 0z", "y"], ["paint", "M460.4 94a21.6 21.6 0 1 0 43.2 0a21.6 21.6 0 1 0 -43.2 0z", "y"], ["paint", "M520.4 94a21.6 21.6 0 1 0 43.2 0a21.6 21.6 0 1 0 -43.2 0z", "y"], ["paint", "M580.4 94a21.6 21.6 0 1 0 43.2 0a21.6 21.6 0 1 0 -43.2 0z", "y"], ["t", 542, 34, "1", "k", 32.4], ["t", 602, 34, "2", "k", 32.4], ["t", 362, 94, "3", "k", 32.4], ["t", 422, 94, "4", "k", 32.4], ["t", 482, 94, "5", "k", 32.4], ["t", 542, 94, "6", "k", 32.4], ["t", 602, 94, "7", "k", 32.4]]}, {"k": "eq", "rows": ["13 and ? make 20."]}], [{"k": "own", "marks": [["paint", "M16.4 34a21.6 21.6 0 1 0 43.2 0a21.6 21.6 0 1 0 -43.2 0z", "r"], ["paint", "M76.4 34a21.6 21.6 0 1 0 43.2 0a21.6 21.6 0 1 0 -43.2 0z", "r"], ["paint", "M136.4 34a21.6 21.6 0 1 0 43.2 0a21.6 21.6 0 1 0 -43.2 0z", "r"], ["paint", "M196.4 34a21.6 21.6 0 1 0 43.2 0a21.6 21.6 0 1 0 -43.2 0z", "r"], ["paint", "M256.4 34a21.6 21.6 0 1 0 43.2 0a21.6 21.6 0 1 0 -43.2 0z", "r"], ["paint", "M16.4 94a21.6 21.6 0 1 0 43.2 0a21.6 21.6 0 1 0 -43.2 0z", "r"], ["paint", "M76.4 94a21.6 21.6 0 1 0 43.2 0a21.6 21.6 0 1 0 -43.2 0z", "r"], ["paint", "M136.4 94a21.6 21.6 0 1 0 43.2 0a21.6 21.6 0 1 0 -43.2 0z", "r"], ["paint", "M196.4 94a21.6 21.6 0 1 0 43.2 0a21.6 21.6 0 1 0 -43.2 0z", "r"], ["paint", "M256.4 94a21.6 21.6 0 1 0 43.2 0a21.6 21.6 0 1 0 -43.2 0z", "r"], ["paint", "M340.4 34a21.6 21.6 0 1 0 43.2 0a21.6 21.6 0 1 0 -43.2 0z", "r"], ["paint", "M400.4 34a21.6 21.6 0 1 0 43.2 0a21.6 21.6 0 1 0 -43.2 0z", "r"], ["paint", "M460.4 34a21.6 21.6 0 1 0 43.2 0a21.6 21.6 0 1 0 -43.2 0z", "r"], ["paint", "M520.4 34a21.6 21.6 0 1 0 43.2 0a21.6 21.6 0 1 0 -43.2 0z", "y"], ["paint", "M580.4 34a21.6 21.6 0 1 0 43.2 0a21.6 21.6 0 1 0 -43.2 0z", "y"], ["paint", "M340.4 94a21.6 21.6 0 1 0 43.2 0a21.6 21.6 0 1 0 -43.2 0z", "y"], ["paint", "M400.4 94a21.6 21.6 0 1 0 43.2 0a21.6 21.6 0 1 0 -43.2 0z", "y"], ["paint", "M460.4 94a21.6 21.6 0 1 0 43.2 0a21.6 21.6 0 1 0 -43.2 0z", "y"], ["paint", "M520.4 94a21.6 21.6 0 1 0 43.2 0a21.6 21.6 0 1 0 -43.2 0z", "y"], ["paint", "M580.4 94a21.6 21.6 0 1 0 43.2 0a21.6 21.6 0 1 0 -43.2 0z", "y"]]}, {"k": "eq", "rows": ["13 and 7 make 20."]}]]}
  }
 }

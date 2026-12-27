@@ -32,6 +32,7 @@
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  },
  "pre-0": {
+  "asks": {"n": 6, "2": "We have 20. What is one more?"},
   "goal": "We find: 2 tens and 6 ones = ?",
   "steps": [
    "Count the tens in 10s: 10, 20.",
@@ -47,6 +48,7 @@
   "answer": "2 tens and 6 ones is 26."
  },
  "ido-0": {
+  "asks": {"n": 9, "4": "We have 40. What is one more ten?"},
   "goal": "We find: the tens, the ones and the number in the chart.",
   "steps": [
    "Count the rods under Tens. Each rod is 1 ten.",
@@ -64,6 +66,7 @@
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  },
  "ido-1": {
+  "asks": {"n": 6, "5": "How many rods and how many cubes show 25?"},
   "goal": "We find: how to draw 25 in a place value chart.",
   "steps": [
    "Say 25. The first digit tells the tens.",
@@ -214,6 +217,7 @@
   "fill": ["2", "32"]
  },
  "wedo-2": {
+  "asks": {"n": 5, "4": "How many rods go in Tens? How many cubes in Ones?"},
   "goal": "We find: how to draw 47 in a place value chart.",
   "steps": [
    "Say 47. The first digit tells the tens.",
@@ -297,6 +301,7 @@
   "fill": ["7", "5"]
  },
  "youdo-0": {
+  "asks": {"n": 6, "2": "Keep counting in 10s. How many tens are there?"},
   "goal": "We find: the tens, the ones and the number in the chart.",
   "steps": [
    "Count the rods under Tens. Each rod is 1 ten.",
@@ -314,6 +319,7 @@
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  },
  "youdo-1": {
+  "asks": {"n": 5, "3": "We have 70. How many ones are there?"},
   "goal": "We find: the tens, the ones and the number in the chart.",
   "steps": [
    "Count the rods under Tens. Each rod is 1 ten.",
@@ -331,6 +337,7 @@
   "note": "The numbers are only in the card's picture; they are taken from the key and guide. Card fault: the key and teaching point say \"1 one\" and \"1 cube\"; the entry says \"1 one\"."
  },
  "youdo-2": {
+  "asks": {"n": 6, "4": "Count on from 22. How many ones are there?"},
   "goal": "We find: the tens, the ones and the number in the chart.",
   "steps": [
    "Count the rods under Tens. Each rod is 1 ten.",
@@ -348,6 +355,7 @@
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  },
  "exit-0": {
+  "asks": {"n": 8, "6": "Count on from 42. How many ones are there?"},
   "goal": "We find: the tens, the ones and the number in the chart.",
   "steps": [
    "Count the rods under Tens. Each rod is 1 ten.",
@@ -398,6 +406,7 @@
   "fill": ["6"]
  },
  "youdo-4": {
+  "asks": {"n": 4, "2": "There are no tens. What is left in the number?"},
   "goal": "We find: the tens, the ones and the number in the chart.",
   "steps": [
    "Read the digit under Tens. It is 0: no tens.",
@@ -430,6 +439,7 @@
   "fill": ["9", "9"]
  },
  "youdo-5": {
+  "asks": {"n": 5, "4": "How many rods and how many cubes show 36?"},
   "goal": "We find: how to draw 36 in a place value chart.",
   "steps": [
    "Say 36. The first digit tells the tens.",
@@ -575,6 +585,7 @@
   "fill": ["3"]
  },
  "exit-1": {
+  "asks": {"n": 4, "2": "There are no ones. Which digit goes in Ones?"},
   "goal": "We find: how to write 60 in the chart.",
   "steps": [
    "Say 60. The first digit tells the tens.",
@@ -723,6 +734,7 @@
   ]
  },
  "youdo-11": {
+  "asks": {"n": 5, "4": "How many rods and how many cubes show 54?"},
   "goal": "We find: how to draw 54 in a place value chart.",
   "steps": [
    "Say 54. The first digit tells the tens.",
@@ -762,6 +774,7 @@
   ]
  },
  "youdo-13": {
+  "asks": {"n": 4, "3": "What number is 2 tens and 5 ones?"},
   "goal": "We find: one that works.",
   "steps": [
    "Draw 2 rods in Tens.",
@@ -777,9 +790,10 @@
    "The number is 25."
   ],
   "answer": "2 tens and 5 ones. The number is 25. Check: more cubes than rods, and 9 cubes or fewer.",
-  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["2 tens and ? ones. The number is ?."]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["2 tens and ? ones. The number is ?."]}], [{"k": "own"}, {"k": "eq", "rows": ["2 tens and 5 ones. The number is ?."]}], [{"k": "own"}, {"k": "eq", "rows": ["2 tens and 5 ones. The number is ?."]}], [{"k": "own", "marks": [["paint", "M163 73h16v16h-16zM163 89h16v16h-16zM163 105h16v16h-16zM163 121h16v16h-16zM163 137h16v16h-16zM163 153h16v16h-16zM163 169h16v16h-16zM163 185h16v16h-16zM163 201h16v16h-16zM163 217h16v16h-16z", "b"], ["paint", "M191 73h16v16h-16zM191 89h16v16h-16zM191 105h16v16h-16zM191 121h16v16h-16zM191 137h16v16h-16zM191 153h16v16h-16zM191 169h16v16h-16zM191 185h16v16h-16zM191 201h16v16h-16zM191 217h16v16h-16z", "b"], ["paint", "M395 110h28v28h-28z", "y"], ["paint", "M441 110h28v28h-28z", "y"], ["paint", "M487 110h28v28h-28z", "y"], ["paint", "M395 156h28v28h-28z", "y"], ["paint", "M441 156h28v28h-28z", "y"]]}, {"k": "eq", "rows": ["2 tens and 5 ones. The number is 25."]}]]}
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["2 tens and ? ones. The number is ?."]}]]], "write": [[{"k": "own", "marks": [["paint", "M163 73h16v16h-16zM163 89h16v16h-16zM163 105h16v16h-16zM163 121h16v16h-16zM163 137h16v16h-16zM163 153h16v16h-16zM163 169h16v16h-16zM163 185h16v16h-16zM163 201h16v16h-16zM163 217h16v16h-16z", "b"], ["paint", "M191 73h16v16h-16zM191 89h16v16h-16zM191 105h16v16h-16zM191 121h16v16h-16zM191 137h16v16h-16zM191 153h16v16h-16zM191 169h16v16h-16zM191 185h16v16h-16zM191 201h16v16h-16zM191 217h16v16h-16z", "b"]]}, {"k": "eq", "rows": ["2 tens and ? ones. The number is ?."]}], [{"k": "own", "marks": [["paint", "M163 73h16v16h-16zM163 89h16v16h-16zM163 105h16v16h-16zM163 121h16v16h-16zM163 137h16v16h-16zM163 153h16v16h-16zM163 169h16v16h-16zM163 185h16v16h-16zM163 201h16v16h-16zM163 217h16v16h-16z", "b"], ["paint", "M191 73h16v16h-16zM191 89h16v16h-16zM191 105h16v16h-16zM191 121h16v16h-16zM191 137h16v16h-16zM191 153h16v16h-16zM191 169h16v16h-16zM191 185h16v16h-16zM191 201h16v16h-16zM191 217h16v16h-16z", "b"], ["paint", "M395 110h28v28h-28z", "y"], ["paint", "M441 110h28v28h-28z", "y"], ["paint", "M487 110h28v28h-28z", "y"], ["paint", "M395 156h28v28h-28z", "y"], ["paint", "M441 156h28v28h-28z", "y"]]}, {"k": "eq", "rows": ["2 tens and 5 ones. The number is ?."]}], [{"k": "own", "marks": [["paint", "M163 73h16v16h-16zM163 89h16v16h-16zM163 105h16v16h-16zM163 121h16v16h-16zM163 137h16v16h-16zM163 153h16v16h-16zM163 169h16v16h-16zM163 185h16v16h-16zM163 201h16v16h-16zM163 217h16v16h-16z", "b"], ["paint", "M191 73h16v16h-16zM191 89h16v16h-16zM191 105h16v16h-16zM191 121h16v16h-16zM191 137h16v16h-16zM191 153h16v16h-16zM191 169h16v16h-16zM191 185h16v16h-16zM191 201h16v16h-16zM191 217h16v16h-16z", "b"], ["paint", "M395 110h28v28h-28z", "y"], ["paint", "M441 110h28v28h-28z", "y"], ["paint", "M487 110h28v28h-28z", "y"], ["paint", "M395 156h28v28h-28z", "y"], ["paint", "M441 156h28v28h-28z", "y"], ["t", 171, 153, "1", "k", 34], ["t", 199, 153, "2", "k", 34], ["t", 409, 124, "1", "k", 21], ["t", 455, 124, "2", "k", 21], ["t", 501, 124, "3", "k", 21], ["t", 409, 170, "4", "k", 21], ["t", 455, 170, "5", "k", 21]]}, {"k": "eq", "rows": ["2 tens and 5 ones. The number is ?."]}], [{"k": "own", "marks": [["paint", "M163 73h16v16h-16zM163 89h16v16h-16zM163 105h16v16h-16zM163 121h16v16h-16zM163 137h16v16h-16zM163 153h16v16h-16zM163 169h16v16h-16zM163 185h16v16h-16zM163 201h16v16h-16zM163 217h16v16h-16z", "b"], ["paint", "M191 73h16v16h-16zM191 89h16v16h-16zM191 105h16v16h-16zM191 121h16v16h-16zM191 137h16v16h-16zM191 153h16v16h-16zM191 169h16v16h-16zM191 185h16v16h-16zM191 201h16v16h-16zM191 217h16v16h-16z", "b"], ["paint", "M395 110h28v28h-28z", "y"], ["paint", "M441 110h28v28h-28z", "y"], ["paint", "M487 110h28v28h-28z", "y"], ["paint", "M395 156h28v28h-28z", "y"], ["paint", "M441 156h28v28h-28z", "y"]]}, {"k": "eq", "rows": ["2 tens and 5 ones. The number is 25."]}]]}
  },
  "youdo-14": {
+  "asks": {"n": 4, "3": "Put 5 in Tens and 3 in Ones. What number is it?"},
   "goal": "We find: an answer that works.",
   "steps": [
    "More than 50 needs 5 or more tens.",

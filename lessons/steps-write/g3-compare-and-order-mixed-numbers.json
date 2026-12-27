@@ -1,5 +1,6 @@
 {
  "warm-2": {
+  "asks": {"n": 3, "1": "How many dirhams do the coins make?"},
   "goal": "We find: the total of QR 1, 25 dh and 25 dh.",
   "steps": [
    "Start with the note: QR 1.",
@@ -30,6 +31,7 @@
   "answer": "7 × 6 = 42."
  },
  "warm-1": {
+  "asks": {"n": 4, "1": "The hour hand is near 5. Is it past 5?"},
   "goal": "We find: what time the clock shows.",
   "steps": [
    "Count in 5s from 12 to the minute hand: 5, 10, 15, 20, 25, 30, 35, 40, 45.",
@@ -46,6 +48,7 @@
   "answer": "The time is 4:45."
  },
  "pre-1": {
+  "asks": {"n": 6, "4": "Which number does the open side face?"},
   "goal": "We find: the sign for 7 ○ 4.",
   "steps": [
    "Draw 7 dots in a row. Draw 4 dots under it.",
@@ -84,6 +87,7 @@
   "answer": "345 + 278 = 623."
  },
  "pre-0": {
+  "asks": {"n": 4, "3": "Which is less: 3 eighths or 5 eighths?"},
   "goal": "We find: the sign between 3/8 and 5/8.",
   "steps": [
    "Draw 2 bars the same length, each in 8 equal parts.",
@@ -101,6 +105,7 @@
   "keep": [{"k": "frac", "items": [[0, 8, "3/8"], [0, 8, "5/8", "g"]]}, {"k": "frac", "items": [[3, 8, "3/8"], [5, 8, "5/8", "g"]]}, {"k": "frac", "items": [[3, 8, "3/8"], [5, 8, "5/8", "g"]]}, [{"k": "frac", "items": [[3, 8, "3/8"], [5, 8, "5/8", "g"]]}, {"k": "eq", "rows": ["3/8 < 5/8"]}]]
  },
  "ido-0": {
+  "asks": {"n": 4, "2": "Which is more: 2 wholes, or 1 whole and a part?"},
   "goal": "We decide: which is greater, 2 1/3 or 1 2/3.",
   "steps": [
    "Look at the wholes: 2 and 1.",
@@ -117,6 +122,7 @@
   "answer": "2 1/3 > 1 2/3 (2 1/3 is greater)."
  },
  "ido-1": {
+  "asks": {"n": 4, "3": "The wholes are the same. Which fraction is smaller?"},
   "goal": "We decide: which is smaller, 1 1/4 or 1 3/4.",
   "steps": [
    "Look at the wholes: 1 and 1. They are the same.",
@@ -133,6 +139,7 @@
   "answer": "1 1/4 < 1 3/4 (1 1/4 is smaller)."
  },
  "wedo-0": {
+  "asks": {"n": 4, "1": "Is a fraction part more or less than 1 whole?"},
   "goal": "We decide: < or > to compare 3 2/5 and 2 4/5.",
   "steps": [
    "Look at the wholes: 3 and 2.",
@@ -149,6 +156,7 @@
   "answer": "3 2/5 > 2 4/5"
  },
  "youdo-1": {
+  "asks": {"n": 4, "3": "The wholes are the same. Which fraction is greater?"},
   "goal": "We decide: < or > to compare 1 4/5 and 1 2/5.",
   "steps": [
    "Look at the wholes: 1 and 1. They are the same.",
@@ -165,6 +173,7 @@
   "answer": "1 4/5 > 1 2/5"
  },
  "exit-0": {
+  "asks": {"n": 3, "1": "Which has more wholes: 4 1⁄2 or 2 1⁄2?"},
   "goal": "We decide: < or > for each pair.",
   "steps": [
    "2 3/5 and 2 4/5: the wholes are the same. 3 fifths is less than 4 fifths.",
@@ -183,6 +192,7 @@
   "keep": [[{"k": "frac", "items": [[13, 5, "2 3/5", "o"], [14, 5, "2 4/5", "g"]], "h": 210}, {"k": "eq", "rows": ["2 3/5 ? 2 4/5"]}], [{"k": "frac", "items": [[9, 2, "4 1/2", "o"], [5, 2, "2 1/2", "g"]], "h": 210}, {"k": "eq", "rows": ["4 1/2 ? 2 1/2"]}], [{"k": "frac", "items": [[13, 5, "2 3/5", "o"], [14, 5, "2 4/5", "g"]], "h": 130}, {"k": "eq", "rows": ["2 3/5 [<] 2 4/5"], "size": 30, "h": 210}, {"k": "frac", "items": [[9, 2, "4 1/2", "o"], [5, 2, "2 1/2", "g"]], "h": 130}, {"k": "eq", "rows": ["4 1/2 [>] 2 1/2"], "size": 30}]]
  },
  "youdo-5": {
+  "asks": {"n": 4, "3": "The wholes are 3, 1, 3 and 2. Which number is last?"},
   "goal": "We find: the order from greatest to smallest.",
   "steps": [
    "Look at the wholes: 3, 1, 3 and 2.",
@@ -200,6 +210,7 @@
   "answer": "From greatest to smallest, the order is 3 5/8, 3 1/8, 2 3/8, 1 7/8."
  },
  "exit-1": {
+  "asks": {"n": 4, "2": "Which number has the most wholes?"},
   "goal": "We find: the order from smallest to greatest.",
   "steps": [
    "Look at the wholes: 1, 2 and 1.",
@@ -218,6 +229,7 @@
   "keep": [{"k": "own"}, {"k": "frac", "items": [[7, 4, "1 3/4", "o"], [5, 4, "1 1/4", "g"]]}, {"k": "frac", "items": [[7, 4, "1 3/4", "o"], [9, 4, "2 1/4", "b"], [5, 4, "1 1/4", "g"]], "ring": [1]}, [{"k": "frac", "items": [[5, 4, "1 1/4", "g"], [7, 4, "1 3/4", "o"], [9, 4, "2 1/4", "b"]], "h": 210}, {"k": "eq", "rows": ["1 1/4 < 1 3/4 < 2 1/4"]}]]
  },
  "youdo-3": {
+  "asks": {"n": 5, "3": "Is 3 1⁄4 greater or less than 3 2⁄4?"},
   "goal": "We find: all the numbers greater than 3 2/4.",
   "steps": [
    "3 3/4: same wholes. 3 fourths is more than 2 fourths. Greater.",
@@ -236,6 +248,7 @@
   "keep": [{"k": "gk", "p": [["fr", [[15, 4, "3 3/4", "o"], [14, 4, "3 2/4", "g"]]], ["eq", "3 3/4 > 3 2/4", 36]]}, {"k": "gk", "p": [["fr", [[11, 4, "2 3/4", "o"], [14, 4, "3 2/4", "g"]]], ["eq", "2 3/4 < 3 2/4", 36]]}, {"k": "gk", "p": [["fr", [[17, 4, "4 1/4", "o"], [14, 4, "3 2/4", "g"]]], ["eq", "4 1/4 > 3 2/4", 36]]}, {"k": "gk", "p": [["fr", [[13, 4, "3 1/4", "o"], [14, 4, "3 2/4", "g"]]], ["eq", "3 1/4 < 3 2/4", 36]]}, {"k": "gk", "p": [["fr", [[14, 4, "3 2/4", "g"], [15, 4, "3 3/4"], [17, 4, "4 1/4"]]], ["opt", [["3 3/4", "now"], "2 3/4", ["4 1/4", "now"], "3 1/4"], {"per": 4}]]}]
  },
  "youdo-6": {
+  "asks": {"n": 5, "3": "What did Dana forget to compare?"},
   "goal": "We decide: is Dana right or is Amir right?",
   "steps": [
    "3 2/5 has 3 wholes. 1 4/5 has 1 whole.",
@@ -254,6 +267,7 @@
   "seePics": [-1, -1, -1, {"k": "gk", "p": [["fr", [[17, 5, "3 2/5"], [9, 5, "1 4/5", "g"]]], ["cmp", "3 wholes", "1 whole"]]}, {"k": "gk", "p": [["fr", [[17, 5, "3 2/5"], [9, 5, "1 4/5", "g"]]], ["opt", ["Dana", "Amir"]]]}]
  },
  "pre-2": {
+  "asks": {"n": 3, "2": "How many parts are blue in the last bar?"},
   "goal": "We find: the mixed number for the bars.",
   "steps": [
    "Count the full bars: 1, 2. There are 2 wholes.",
@@ -278,6 +292,7 @@
   "fill": ["2", "1"]
  },
  "ido-2": {
+  "asks": {"n": 4, "2": "Which is less: 3 4⁄6 or 3 3⁄6?"},
   "goal": "We find: the order from smallest to greatest.",
   "steps": [
    "Compare the wholes: 1 < 3 < 5. 1 1/6 is first and 5 2/6 is last.",
@@ -311,6 +326,7 @@
   "box": ["1 1/6", "3 3/6", "3 4/6", "5 2/6"]
  },
  "wedo-1": {
+  "asks": {"n": 4, "1": "The wholes are the same. Which fraction is greater?"},
   "goal": "We decide: is 6 7/9 < 6 2/9 true or false?",
   "steps": [
    "Compare the wholes: 6 and 6 are the same.",
@@ -342,6 +358,7 @@
   }
  },
  "wedo-2": {
+  "asks": {"n": 4, "3": "How many steps after 2 is 2 3⁄4?"},
   "goal": "We find: the place of each mixed number on the line.",
   "steps": [
    "There are 4 equal steps from 1 to 2. Each step is 1/4.",
@@ -378,6 +395,7 @@
   }
  },
  "wedo-3": {
+  "asks": {"n": 4, "1": "Which has more wholes: 3 1⁄10 or 2 9⁄10?"},
   "goal": "We decide: do we agree with Amna?",
   "steps": [
    "Amna says 3 1/10 < 2 9/10.",
@@ -409,6 +427,7 @@
   }
  },
  "youdo-0": {
+  "asks": {"n": 4, "2": "Both have 1 half. What do we compare?"},
   "boxes": ["3 1/2", "2 1/2"],
   "goal": "We find: the 2 mixed numbers, and < or >.",
   "steps": [
@@ -445,6 +464,7 @@
   }
  },
  "youdo-2": {
+  "asks": {"n": 4, "2": "Is 6 8⁄9 more or less than 7?"},
   "goal": "We decide: < or > for each pair.",
   "steps": [
    "First pair: compare the wholes. 7 > 5.",
@@ -482,6 +502,7 @@
   }
  },
  "youdo-4": {
+  "asks": {"n": 4, "2": "Which is less: 2 1⁄5 or 2 4⁄5?"},
   "goal": "We find: the order from smallest to greatest.",
   "steps": [
    "4/5 has 0 wholes. It is less than 1, and it is first.",
@@ -514,6 +535,7 @@
   "box": ["4/5", "2 1/5", "2 4/5", "7 1/5"]
  },
  "youdo-7": {
+  "asks": {"n": 4, "2": "Is 3 wholes between 2 3⁄5 and 4 1⁄5?"},
   "goal": "We find: a number between 2 3/5 and 4 1/5.",
   "steps": [
    "The number must be greater than 2 3/5.",
@@ -547,6 +569,7 @@
   "box": ["3 1/5"]
  },
  "youdo-8": {
+  "asks": {"n": 4, "2": "Which numerator goes with the 1: 3 or 4?"},
   "goal": "We find: 2 ways that work.",
   "steps": [
    "Pick the wholes: 1 is less than 2.",

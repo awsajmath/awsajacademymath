@@ -31,6 +31,7 @@
   "answer": "Each area is 4 square units. The areas are the same."
  },
  "wedo-0": {
+  "asks": {"n": 3, "2": "We counted 5, 10. Where does the last row end?"},
   "goal": "We find: the area of the rectangle.",
   "steps": [
    "The rectangle has 3 rows of 5 squares.",
@@ -63,6 +64,7 @@
   "answer": "a has an area of 5 square units."
  },
  "wedo-3": {
+  "asks": {"n": 3, "1": "B has 2 rows of 4. What is its area?"},
   "boxes": ["6", "8", "<"],
   "goal": "We find: each area, then <, > or =.",
   "steps": [
@@ -95,6 +97,7 @@
   "keep": [1, [{"k": "grid", "x": [0, 7], "y": [0, 5], "noax": true, "polys": [{"p": [[1, 3], [2, 3], [2, 4], [1, 4]], "c": "b"}, {"p": [[2, 3], [3, 3], [3, 4], [2, 4]], "c": "b"}, {"p": [[3, 3], [4, 3], [4, 4], [3, 4]], "c": "b"}, {"p": [[1, 2], [2, 2], [2, 3], [1, 3]], "c": "b"}, {"p": [[2, 2], [3, 2], [3, 3], [2, 3]], "c": "b"}, {"p": [[3, 2], [4, 2], [4, 3], [3, 3]], "c": "b"}, {"p": [[4, 2], [5, 2], [5, 3], [4, 3]], "c": "b"}, {"p": [[5, 2], [6, 2], [6, 3], [5, 3]], "c": "b"}, {"p": [[1, 1], [2, 1], [2, 2], [1, 2]], "c": "b"}]}, {"k": "eq", "rows": ["3 + 5 = 8", "8 + 1 = ?"], "size": 32}], [{"k": "grid", "x": [0, 7], "y": [0, 5], "noax": true, "polys": [{"p": [[1, 3], [2, 3], [2, 4], [1, 4]], "c": "b"}, {"p": [[2, 3], [3, 3], [3, 4], [2, 4]], "c": "b"}, {"p": [[3, 3], [4, 3], [4, 4], [3, 4]], "c": "b"}, {"p": [[1, 2], [2, 2], [2, 3], [1, 3]], "c": "b"}, {"p": [[2, 2], [3, 2], [3, 3], [2, 3]], "c": "b"}, {"p": [[3, 2], [4, 2], [4, 3], [3, 3]], "c": "b"}, {"p": [[4, 2], [5, 2], [5, 3], [4, 3]], "c": "b"}, {"p": [[5, 2], [6, 2], [6, 3], [5, 3]], "c": "b"}, {"p": [[1, 1], [2, 1], [2, 2], [1, 2]], "c": "b"}]}, {"k": "eq", "rows": ["8 + 1 = 9", "Area = 9 square units"], "size": 32}]]
  },
  "youdo-1": {
+  "asks": {"n": 3, "2": "Row 1 ends on 6. Where does the last row end?"},
   "goal": "We find: the area of the rectangle.",
   "steps": [
    "The rectangle has 2 rows of 6 squares.",
@@ -143,6 +146,7 @@
   "keep": [{"k": "gk", "p": [["grid", 5, 5, {"f": [[1, 1, "r"], [2, 1, "r"], [3, 1, "r"], [1, 2, "b"], [2, 2, "b"], [3, 2, "b"], [4, 2, "b"], [1, 3, "g"]]}], ["eq", "{r:3}, {b:4}, {g:1}", 36]]}, {"k": "gk", "p": [["grid", 5, 5, {"f": [[1, 1, "r"], [2, 1, "r"], [3, 1, "r"], [1, 2, "b"], [2, 2, "b"], [3, 2, "b"], [4, 2, "b"], [1, 3, "g"]]}], ["eq", "{r:3} + {b:4} = 7", 36]]}, {"k": "gk", "p": [["grid", 5, 5, {"f": [[1, 1, "r"], [2, 1, "r"], [3, 1, "r"], [1, 2, "b"], [2, 2, "b"], [3, 2, "b"], [4, 2, "b"], [1, 3, "g"]]}], ["eq", "7 + {g:1} = 8", 36]]}]
  },
  "youdo-2": {
+  "asks": {"n": 3, "1": "B has 3 rows of 3. How many squares is that?"},
   "goal": "We find: the shape with the greater area.",
   "steps": [
    "Shape A: count the squares: 6.",
@@ -175,6 +179,7 @@
   "answer": "a and c have an area of 6 square units."
  },
  "exit-1": {
+  "asks": {"n": 3, "2": "A is 10 and B is 9. Which area is greater?"},
   "goal": "We find: the shape with the greater area.",
   "steps": [
    "Shape A: 2 rows of 5. Count in 5s: 5, 10. A is 10.",
@@ -204,6 +209,7 @@
   "answer": "7 × 4 = 28."
  },
  "pre-2": {
+  "asks": {"n": 4, "2": "We turned the array. Did the total change?"},
   "goal": "We find: the missing number. 5 × 4 = 4 × ?",
   "steps": [
    "5 × 4 is 5 rows of 4: 20.",
@@ -219,6 +225,7 @@
   "answer": "5 × 4 = 4 × 5."
  },
  "pre-1": {
+  "asks": {"n": 4, "2": "Some dots have no partner. Which number is more?"},
   "goal": "We find: the sign between 15 and 12.",
   "steps": [
    "Line up 15 dots and 12 dots, one under the other.",
@@ -269,6 +276,7 @@
   "answer": "23 × 3 = 69."
  },
  "warm-2": {
+  "asks": {"n": 5, "3": "Which are bigger parts: thirds or fourths?"},
   "goal": "We find: the sign between 1 fourth and 1 third.",
   "steps": [
    "Draw 2 bars the same length, in 4 and 3 equal parts.",
@@ -286,6 +294,7 @@
   "answer": "1 fourth < 1 third"
  },
  "pre-0": {
+  "asks": {"n": 3, "2": "Which shape has 4 equal sides and 4 right angles?"},
   "goal": "We find: the name of the shape.",
   "steps": [
    "Count the sides: 4 sides. All 4 sides are the same length.",
@@ -311,6 +320,7 @@
   }
  },
  "wedo-1": {
+  "asks": {"n": 4, "2": "Are the gaps part of the area? Did Khadija count them?"},
   "goal": "We decide: is the area exactly 20?",
   "steps": [
    "The area is all the space inside the rectangle.",
@@ -346,6 +356,7 @@
   }
  },
  "youdo-6": {
+  "asks": {"n": 4, "2": "We have 4 squares. How many more do we need?"},
   "goal": "We find: a shape with an area of 8 square units.",
   "steps": [
    "Each small square is 1 square unit.",
@@ -387,6 +398,7 @@
   }
  },
  "youdo-5": {
+  "asks": {"n": 4, "1": "Count B. Does it have 6 squares?"},
   "goal": "We decide: is each sentence True or False?",
   "steps": [
    "Count A: 8 squares. \"A has an area of 8\": True.",
@@ -421,6 +433,7 @@
   }
  },
  "youdo-7": {
+  "asks": {"n": 4, "2": "Which shape has the greater area: the longer or the shorter?"},
   "goal": "We decide: is Talal right?",
   "steps": [
    "Shape A is longer than shape B.",
@@ -471,6 +484,7 @@
   "answer": "c has an area of 7 square units."
  },
  "youdo-9": {
+  "asks": {"n": 3, "2": "A is 12 and B is 10. Which sign do we write?"},
   "boxes": ["12", "10", ">"],
   "goal": "We find: each area, then <, > or =.",
   "steps": [
@@ -488,6 +502,7 @@
   "ask": "Find each area. Then write <, > or =. // A = [12] square units. B = [10] square units. A [>] B"
  },
  "youdo-10": {
+  "asks": {"n": 4, "1": "A is 1 row of 6. What must B be like?"},
   "goal": "We find: one that works.",
   "steps": [
    "Draw A: 1 row of 6 squares.",

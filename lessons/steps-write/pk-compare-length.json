@@ -124,6 +124,7 @@
   }
  },
  "pre-1": {
+  "asks": {"n": 3, "2": "Where are the 2 ends?"},
   "goal": "We find: the 2 ends of the worm.",
   "steps": [
    "Look at the worm.",
@@ -430,6 +431,7 @@
   "note": "Any worm that starts at the line and goes past the end of the yellow worm is right."
  },
  "youdo-4": {
+  "asks": {"n": 4, "1": "How do we find a longer ribbon?"},
   "goal": "We find: all the answers that work.",
   "steps": [
    "Look at the end of the red ribbon.",
@@ -445,6 +447,6 @@
    "that go past the red one."
   ],
   "answer": "Find all 3. One ribbon is the same length.",
-  "pic": {"first": true, "see": [], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, {"k": "own", "marks": [["paint", "M24 56h504v34h-504z", "y"], ["paint", "M24 152h432v34h-432z", "y"], ["paint", "M24 248h576v34h-576z", "y"]]}]}
+  "pic": {"first": true, "see": [], "write": [{"k": "own", "marks": [["line", 383.5, 3.6, 383.5, 291.2, "o"]]}, {"k": "own", "marks": [["paint", "M24 56h504v34h-504z", "y"], ["line", 383.5, 3.6, 383.5, 291.2, "o"]]}, {"k": "own", "marks": [["paint", "M24 56h504v34h-504z", "y"], ["line", 383.5, 3.6, 383.5, 291.2, "o"]]}, {"k": "own", "marks": [["paint", "M24 56h504v34h-504z", "y"], ["paint", "M24 152h432v34h-432z", "y"], ["paint", "M24 248h576v34h-576z", "y"]]}]}
  }
 }

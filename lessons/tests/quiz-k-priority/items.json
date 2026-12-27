@@ -4571,11 +4571,16 @@
      "html": "quiz-k-priority/w16.html",
      "key_html": "quiz-k-priority/w16-key.html",
      "pages": 2,
-     "minutes": 6,
+     "minutes": 8,
      "merged_weeks": [],
      "sampled_out": [],
      "left_out": [],
      "lessons": [
+      {
+       "slug": "k-full-and-empty",
+       "id": "K_Full_and_empty",
+       "title": "Full and empty"
+      },
       {
        "slug": "k-measure-capacity",
        "id": "K_Measure_capacity",
@@ -4594,26 +4599,14 @@
        {
         "level": "WARN",
         "where": "quiz-k-priority W16",
-        "rule": "balance",
-        "msg": "2 on this week, 2 review (decision 3: 1 per new lesson + 2 review)"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-k-priority W16",
         "rule": "count",
-        "msg": "4 questions (aim 7)"
+        "msg": "5 questions (aim 7)"
        },
        {
         "level": "WARN",
-        "where": "quiz-k-priority W16 2",
+        "where": "quiz-k-priority W16 1",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-k-priority W16 2",
-        "rule": "repeat",
-        "msg": "the same as another assessment question (the lesson has no other)"
        },
        {
         "level": "WARN",
@@ -4623,18 +4616,82 @@
        },
        {
         "level": "WARN",
+        "where": "quiz-k-priority W16 3",
+        "rule": "repeat",
+        "msg": "the same as another assessment question (the lesson has no other)"
+       },
+       {
+        "level": "WARN",
         "where": "quiz-k-priority W16 4",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-k-priority W16 5",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
        }
       ],
       "layout_fail": 0,
-      "layout_warn": 2
+      "layout_warn": 0
      },
      "items": [
       {
        "id": "quiz-k-priority-w16-1",
        "n": 1,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "K.MD.A.1"
+       ],
+       "prompt": "Which can hold more? Circle.",
+       "form_prompt": "Which can hold more? Circle.",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "A",
+        "B"
+       ],
+       "answer": "A",
+       "accept": [
+        "A",
+        "a"
+       ],
+       "paper_answer": "A",
+       "answer_full": "A (the bucket)",
+       "points": 1,
+       "help": "Which can hold more? Circle. Is it A or B?",
+       "read_aloud": "Which can hold more? Circle. Is it A or B?",
+       "model_boxes": false,
+       "answer_line": "A B",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-k-priority/w16.html",
+        "cell": "youdo-0"
+       },
+       "source_lesson": {
+        "id": "K_Full_and_empty",
+        "title": "Full and empty",
+        "url": "/lessons/k-full-and-empty/",
+        "slug": "k-full-and-empty",
+        "week": "W16",
+        "problem": "You Do 1",
+        "helper": "glasses_ab"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-k-priority-w16-2",
+       "n": 2,
        "section": "week",
        "review_of": null,
        "ccss": [
@@ -4662,7 +4719,7 @@
        "image": null,
        "picture_ref": {
         "html": "quiz-k-priority/w16.html",
-        "cell": "youdo-0"
+        "cell": "youdo-1"
        },
        "source_lesson": {
         "id": "K_Measure_capacity",
@@ -4684,8 +4741,8 @@
        }
       },
       {
-       "id": "quiz-k-priority-w16-2",
-       "n": 2,
+       "id": "quiz-k-priority-w16-3",
+       "n": 3,
        "section": "week",
        "review_of": null,
        "ccss": [
@@ -4717,7 +4774,7 @@
        "image": null,
        "picture_ref": {
         "html": "quiz-k-priority/w16.html",
-        "cell": "youdo-1"
+        "cell": "youdo-2"
        },
        "source_lesson": {
         "id": "K_Compare_capacity",
@@ -4737,8 +4794,8 @@
        }
       },
       {
-       "id": "quiz-k-priority-w16-3",
-       "n": 3,
+       "id": "quiz-k-priority-w16-4",
+       "n": 4,
        "section": "review",
        "review_of": {
         "week": 15,
@@ -4773,7 +4830,7 @@
        "image": null,
        "picture_ref": {
         "html": "quiz-k-priority/w16.html",
-        "cell": "youdo-2"
+        "cell": "youdo-3"
        },
        "source_lesson": {
         "id": "K_Heavier_and_lighter",
@@ -4793,8 +4850,8 @@
        }
       },
       {
-       "id": "quiz-k-priority-w16-4",
-       "n": 4,
+       "id": "quiz-k-priority-w16-5",
+       "n": 5,
        "section": "review",
        "review_of": {
         "week": 8,
@@ -4826,7 +4883,7 @@
        "image": null,
        "picture_ref": {
         "html": "quiz-k-priority/w16.html",
-        "cell": "youdo-3"
+        "cell": "youdo-4"
        },
        "source_lesson": {
         "id": "K_Understand_20",
@@ -4846,7 +4903,7 @@
        }
       }
      ],
-     "topic": "Measure and compare capacity"
+     "topic": "Full and empty; measure and compare capacity"
     },
     "w17": {
      "name": "Week 1 quiz",
@@ -8223,13 +8280,13 @@
      "week": 29,
      "unit_week": 7,
      "block": "Operations & Algebraic Thinking",
-     "subtitle": "Measurement",
+     "subtitle": "Addition and subtraction · Measurement",
      "paper": "quiz-k-priority/w29.pdf",
      "key": "quiz-k-priority/w29-key.pdf",
      "html": "quiz-k-priority/w29.html",
      "key_html": "quiz-k-priority/w29-key.html",
      "pages": 2,
-     "minutes": 6,
+     "minutes": 8,
      "merged_weeks": [
       37,
       38
@@ -8264,6 +8321,11 @@
        "title": "Subtraction - finding the difference"
       },
       {
+       "slug": "k-missing-number-problems",
+       "id": "K_Missing_number_problems",
+       "title": "Missing number problems"
+      },
+      {
        "slug": "k-days-of-the-week",
        "id": "K_Days_of_the_week",
        "title": "Days of the week"
@@ -8286,14 +8348,8 @@
        {
         "level": "WARN",
         "where": "quiz-k-priority W29",
-        "rule": "balance",
-        "msg": "2 on this week, 2 review (decision 3: 1 per new lesson + 2 review)"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-k-priority W29",
         "rule": "count",
-        "msg": "4 questions (aim 7)"
+        "msg": "5 questions (aim 7)"
        },
        {
         "level": "WARN",
@@ -8316,18 +8372,24 @@
        {
         "level": "WARN",
         "where": "quiz-k-priority W29 3",
-        "rule": "numbers",
-        "msg": "no number to change: as the lesson has it"
+        "rule": "repeat",
+        "msg": "the same as another assessment question (the lesson has no other)"
        },
        {
         "level": "WARN",
         "where": "quiz-k-priority W29 4",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-k-priority W29 5",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
        }
       ],
       "layout_fail": 0,
-      "layout_warn": 1
+      "layout_warn": 0
      },
      "items": [
       {
@@ -8431,6 +8493,57 @@
       {
        "id": "quiz-k-priority-w29-3",
        "n": 3,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "K.OA.A.1"
+       ],
+       "prompt": "Use the number line. Find the missing number.",
+       "form_prompt": "Use the number line. Find the missing number. 2 + ___ = 10",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "8",
+       "accept": [
+        "8"
+       ],
+       "paper_answer": "8",
+       "answer_full": "8. 2 + 8 = 10",
+       "points": 1,
+       "help": "Use the number line. Find the missing number. What number is missing in 2 plus box equals 10?",
+       "read_aloud": "Use the number line. Find the missing number. What number is missing in 2 plus box equals 10?",
+       "model_boxes": false,
+       "answer_line": "2 + ___ = 10",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-k-priority/w29.html",
+        "cell": "youdo-2"
+       },
+       "source_lesson": {
+        "id": "K_Missing_number_problems",
+        "title": "Missing number problems",
+        "url": "/lessons/k-missing-number-problems/",
+        "slug": "k-missing-number-problems",
+        "week": "W29",
+        "problem": "You Do 3",
+        "helper": "nline"
+       },
+       "how": "numbers changed",
+       "reuse": "same question as another assessment",
+       "numbers_changed": {
+        "4": "2",
+        "6": "8"
+       },
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-k-priority-w29-4",
+       "n": 4,
        "section": "review",
        "review_of": {
         "week": 28,
@@ -8462,7 +8575,7 @@
        "image": null,
        "picture_ref": {
         "html": "quiz-k-priority/w29.html",
-        "cell": "youdo-2"
+        "cell": "youdo-3"
        },
        "source_lesson": {
         "id": "K_Add_by_counting_on_within_20",
@@ -8482,8 +8595,8 @@
        }
       },
       {
-       "id": "quiz-k-priority-w29-4",
-       "n": 4,
+       "id": "quiz-k-priority-w29-5",
+       "n": 5,
        "section": "review",
        "review_of": {
         "week": 25,
@@ -8514,7 +8627,7 @@
        "image": null,
        "picture_ref": {
         "html": "quiz-k-priority/w29.html",
-        "cell": "youdo-3"
+        "cell": "youdo-4"
        },
        "source_lesson": {
         "id": "K_Find_a_part",
@@ -8534,7 +8647,7 @@
        }
       }
      ],
-     "topic": "Subtract by counting back"
+     "topic": "Count back; missing numbers"
     }
    }
   }

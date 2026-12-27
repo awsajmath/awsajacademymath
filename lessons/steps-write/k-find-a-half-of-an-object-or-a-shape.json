@@ -1,5 +1,6 @@
 {
  "exit-0": {
+  "asks": {"n": 5, "3": "Are the 2 parts the same size?"},
   "goal": "We find: a line that splits the rectangle in half.",
   "steps": [
    "Find the middle of the rectangle.",
@@ -19,6 +20,7 @@
   "keep": [-1, -1, -1, -1, -1]
  },
  "exit-1": {
+  "asks": {"n": 5, "1": "Look at the 2 parts. Is one part bigger?"},
   "goal": "We decide: is the shape split in half, and are the parts equal?",
   "steps": [
    "Count the parts: 2.",
@@ -36,6 +38,7 @@
   "answer": "No, the shape is not split in half: the parts are not equal."
  },
  "ido-0": {
+  "asks": {"n": 5, "2": "Are the sides the same after the fold?"},
   "goal": "We find: a line that splits the house shape in half.",
   "steps": [
    "Look at the whole: a house shape.",
@@ -54,6 +57,7 @@
   "answer": "Draw a line from the top corner straight down to the middle of the bottom."
  },
  "ido-1": {
+  "asks": {"n": 5, "2": "What is another way to show half?"},
   "goal": "We find: 3 different ways to show a half.",
   "steps": [
    "Find the middle of each circle.",
@@ -102,6 +106,7 @@
   }
  },
  "pre-0": {
+  "asks": {"n": 4, "1": "Fold it in your head. Do the parts match?"},
   "goal": "We decide: is the circle cut in half?",
   "steps": [
    "Count the parts: 2.",
@@ -119,6 +124,7 @@
   "answer": "Yes, the circle is cut in half."
  },
  "pre-1": {
+  "asks": {"n": 4, "2": "Is one part bigger?"},
   "goal": "We decide: are the 2 parts equal?",
   "steps": [
    "Look at the big part.",
@@ -135,6 +141,7 @@
   "answer": "No, the 2 parts are not equal."
  },
  "pre-2": {
+  "asks": {"n": 3, "0": "Look at A. Shaded and white the same size?"},
   "goal": "We find: the square that shows a half.",
   "steps": [
    "Look at A. Shaded and white the same size? No.",
@@ -151,6 +158,7 @@
   "answer": "B shows a half."
  },
  "wedo-0": {
+  "asks": {"n": 4, "2": "Check: are the 2 parts the same size?"},
   "goal": "We find: a line that splits the book in half.",
   "steps": [
    "Find the middle of the book.",
@@ -167,6 +175,7 @@
   "answer": "Draw a line across the middle (or up and down the middle) of the book."
  },
  "wedo-1": {
+  "asks": {"n": 5, "2": "How many of the 2 parts is half?"},
   "goal": "We find: half of the rectangle to color.",
   "steps": [
    "Look at the dashed line.",
@@ -184,6 +193,7 @@
   "answer": "Color 1 of the 2 parts."
  },
  "wedo-2": {
+  "asks": {"n": 5, "1": "Do the arms match?"},
   "goal": "We find: a line that splits the plus shape in half.",
   "steps": [
    "Fold the plus shape in your head, up and down.",
@@ -202,6 +212,7 @@
   "answer": "Draw a line up and down (or across) the middle of the plus shape."
  },
  "wedo-3": {
+  "asks": {"n": 5, "2": "Where does the matching corner go?"},
   "goal": "We find: the other half of the triangle.",
   "steps": [
    "The red line is the fold.",
@@ -243,6 +254,7 @@
   }
  },
  "youdo-0": {
+  "asks": {"n": 4, "2": "Check: are the 2 parts the same size?"},
   "goal": "We find: a line that splits the ball in half.",
   "steps": [
    "Find the middle of the ball.",
@@ -259,6 +271,7 @@
   "answer": "Draw any line through the middle of the ball."
  },
  "youdo-1": {
+  "asks": {"n": 4, "2": "Check: are the 2 parts the same size?"},
   "goal": "We find: a line that splits the square in half.",
   "steps": [
    "Fold the square in your head so the edges match.",
@@ -275,6 +288,7 @@
   "answer": "Draw a line through the middle: up and down, across or corner to corner."
  },
  "youdo-2": {
+  "asks": {"n": 4, "2": "How many parts do we color?"},
   "goal": "We find: half of the rectangle to color.",
   "steps": [
    "Look at the dashed line.",
@@ -291,6 +305,7 @@
   "answer": "Color 1 of the 2 parts."
  },
  "youdo-3": {
+  "asks": {"n": 5, "2": "Do the 2 triangles match?"},
   "goal": "We find: half of the rectangle to color.",
   "steps": [
    "Look at the slant line, corner to corner.",
@@ -308,6 +323,7 @@
   "answer": "Color 1 of the 2 triangles."
  },
  "youdo-4": {
+  "asks": {"n": 4, "1": "Do the 2 sides match?"},
   "goal": "We find: a line that splits the heart in half.",
   "steps": [
    "Fold the heart in your head, top to bottom.",
@@ -324,6 +340,7 @@
   "answer": "Draw a line from the top dip straight down to the point."
  },
  "youdo-5": {
+  "asks": {"n": 5, "2": "Where do the matching corners go?"},
   "goal": "We find: the other half of the shape.",
   "steps": [
    "The red line is the fold.",
@@ -364,6 +381,7 @@
   }
  },
  "youdo-6": {
+  "asks": {"n": 5, "4": "Where can the line on square 3 go?"},
   "goal": "We find: 3 different ways to show a half.",
   "steps": [
    "Square 1: draw a line up and down the middle.",
@@ -412,6 +430,7 @@
   }
  },
  "youdo-7": {
+  "asks": {"n": 5, "1": "Is one part bigger?"},
   "goal": "We decide: is Majid's idea true or false, and are the parts equal?",
   "steps": [
    "Look at the 2 parts of the rectangle.",
@@ -444,6 +463,7 @@
   "answer": "6 + 4 = 10."
  },
  "warm-1": {
+  "asks": {"n": 3, "1": "Which line goes further?"},
   "goal": "We decide: which line is longer?",
   "steps": [
    "They start at the same line.",

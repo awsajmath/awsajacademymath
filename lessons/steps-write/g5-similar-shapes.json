@@ -29,6 +29,7 @@
   "answer": "12 ÷ 4 = 3."
  },
  "warm-1": {
+  "asks": {"n": 6, "2": "Look at 5. Is it 4 or less, or 5 or more?"},
   "goal": "We find: 4,650 rounded to the nearest 100.",
   "steps": [
    "Circle the hundreds digit: 6.",
@@ -181,6 +182,7 @@
   "fill": ["80°"]
  },
  "wedo-3": {
+  "asks": {"n": 5, "2": "In c), do we multiply each side or add 1?"},
   "goal": "We find: the triangle similar to A.",
   "steps": [
    "a) 2 × 2 = 4, 3 × 2 = 6, 4 × 2 = 8. Every side is × 2. Yes.",
@@ -438,6 +440,7 @@
   }
  },
  "youdo-0": {
+  "asks": {"n": 4, "3": "What number times 4 makes 8? Does it work for both?"},
   "goal": "We find: the scale factor from A to B.",
   "steps": [
    "Match the lengths, 4 cm and 8 cm.",

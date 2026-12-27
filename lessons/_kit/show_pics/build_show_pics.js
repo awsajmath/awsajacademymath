@@ -4,6 +4,9 @@
                                             {m: [marks], n: which picture, u: line width, more: [[picture, marks, line width]], w: [words on the writing
                                             lines]} = the same, with its own line width (Show me's marks with something added keep theirs)
      picks.json   {slug: {key: [choices]}}    the right choices, by place among the choice boxes ({x: [..]} = crossed out instead)
+     colors.json  {slug: {key: {"o": "#8a4a1e", "4-11": "#e85d9a"}}}   the slide's own colors on the marks: every shape of one letter,
+                                            or the marks at these places (from 0). Used on drawn.json and on Show me's picture
+                                            "" = this mark is left out (a red ring on a number that is not the answer)
      skip.json    {slug: {key: "why"}}        Show me's last picture is not used on this slide
      steps-write/<slug>.json                  Show me's own last picture of the problem (pic.write, else keep), used everywhere else
    key = slideKey + "." + picture code (AwsajMagic.slideKey, AwsajShowPic.hash).
@@ -17,7 +20,7 @@ const PW = ['/opt/node22/lib/node_modules/playwright', '/opt/node-tools/node_mod
 const { chromium } = require(PW), fs = require('fs'), path = require('path');
 const LES = path.join(__dirname, '../..'), A = process.argv.slice(2), CHECK = A.includes('--check'), LIST = A.includes('--list') && A[A.indexOf('--list') + 1];
 const read = (f, d) => fs.existsSync(f) ? JSON.parse(fs.readFileSync(f, 'utf8')) : d;
-const [DRAWN, PICKS, SKIP] = ['drawn', 'picks', 'skip'].map(n => read(path.join(__dirname, n + '.json'), {}));
+const [DRAWN, PICKS, SKIP, COLORS] = ['drawn', 'picks', 'skip', 'colors'].map(n => read(path.join(__dirname, n + '.json'), {}));
 const slugs = fs.readdirSync(LES).filter(s => /^(pk|k|g\d)/.test(s) && fs.existsSync(path.join(LES, s, 'index.html'))).sort();
 
 /* the slides of one lesson page (runs in the browser, on the page as it is written) */
@@ -63,19 +66,24 @@ function showMe(e, o) {
   return m.length ? { m, n, u: Math.max(b[0] / 624, b[1] / (w.h || 380)) } : null;
 }
 
+// colors.json: where each kind of mark keeps its color. A letter changes the shapes only (rings, arrows and written numbers stay red)
+const AT = { paint: 2, path: 2, dot: 3, c: 4, line: 5, fill: 5, t: 4, ring: 5, oval: 5, arrow: 5 };
+const paintAs = (m, K) => m.map((q, i) => { let to = null; for (const k in K) { const r = /^(\d+)(?:-(\d+))?$/.exec(k); if (r ? i >= +r[1] && i <= +(r[2] || r[1]) : !/^(t|ring|oval|arrow)$/.test(q[0]) && q[AT[q[0]]] === k) to = K[k]; } if (to === '') return null; if (!to || !AT[q[0]]) return q; q = q.slice(); q[AT[q[0]]] = to; return q; }).filter(Boolean);
+
 (async () => {
-  const b = await chromium.launch(), out = {}, list = [], seen = { drawn: new Set(), picks: new Set(), skip: new Set() }; let at = 0;
+  const b = await chromium.launch(), out = {}, list = [], seen = { drawn: new Set(), picks: new Set(), skip: new Set(), colors: new Set() }; let at = 0;
   await Promise.all([0, 1, 2, 3].map(async () => { const p = await b.newPage(); await p.setContent('<p>x'); await p.addScriptTag({ path: path.join(LES, 'player/showpic.js') });
     for (let s; (s = slugs[at++]);) { const html = fs.readFileSync(path.join(LES, s, 'index.html'), 'utf8'), id = (/window\.LESSON\s*=\s*\{"id":\s*"([^"]+)"/.exec(html) || [])[1]; if (!id) continue;
       const S = await p.evaluate(slidesOf, html), W = read(path.join(LES, 'steps-write', s + '.json'), {}), L = {};
       for (const o of S) { const d = (DRAWN[s] || {})[o.key], c = (PICKS[s] || {})[o.key], no = (SKIP[s] || {})[o.key], e = {};
         if (d) { seen.drawn.add(s + ' ' + o.key); const U = i => Math.max(o.box[i][0] / 640, o.box[i][1] / 400, .18); if (d.m || d.w) { if (d.m) { e.m = d.m; e.u = d.u || U(d.n || 0); if (d.n) e.n = d.n; if (d.more) e.more = d.more; } if (d.w) e.w = d.w; } else if (Array.isArray(d)) { e.m = d; e.u = U(0); } else { const [f, ...more] = Object.keys(d).map(Number); e.m = d[f]; e.u = U(f); if (f) e.n = f; if (more.length) e.more = more.map(i => [i, d[i], Math.round(U(i) * 1000) / 1000]); } } else if (no) seen.skip.add(s + ' ' + o.key); else { const w = o.q && showMe(W[o.q], o); if (w) { e.m = w.m; e.u = w.u; if (w.n) e.n = w.n; } }
+        const K = (COLORS[s] || {})[o.key]; if (K && e.m) { seen.colors.add(s + ' ' + o.key); e.m = paintAs(e.m, K); if (!e.m.length) { delete e.m; delete e.u; delete e.n; } }
         if (e.u) e.u = Math.round(e.u * 1000) / 1000;
         if (c) { seen.picks.add(s + ' ' + o.key); if (Array.isArray(c)) e.p = c; else e.x = c.x; }
         if (e.m || e.p || e.x || e.w) L[o.key] = e; if (LIST) list.push(Object.assign({ s, src: d ? 'drawn' : e.m ? 'showme' : '' }, o, { m: e.m, pick: e.p, out: e.x })); }
       if (Object.keys(L).length) out[s] = { id, L }; } }));
   await b.close(); let bad = 0;
-  for (const [n, F] of [['drawn', DRAWN], ['picks', PICKS], ['skip', SKIP]]) for (const s in F) for (const k in F[s]) if (!seen[n].has(s + ' ' + k)) { bad++; console.log(`  ${n}.json: no slide of ${s} has the key ${k} any more (its words, choices or picture changed)`); }
+  for (const [n, F] of [['drawn', DRAWN], ['picks', PICKS], ['skip', SKIP], ['colors', COLORS]]) for (const s in F) for (const k in F[s]) if (!seen[n].has(s + ' ' + k)) { bad++; console.log(`  ${n}.json: no slide of ${s} has the key ${k} any more (its words, choices or picture changed)`); }
   const G = {}; for (const s of slugs) if (out[s]) (G[/^(pk|k|g\d)/.exec(s)[1]] = G[/^(pk|k|g\d)/.exec(s)[1]] || {})[out[s].id] = out[s].L;
   for (const g in G) { const f = path.join(LES, 'player/showpic', g + '.json'), t = JSON.stringify(G[g]), n = Object.values(G[g]).flatMap(Object.values), was = fs.existsSync(f) ? fs.readFileSync(f, 'utf8') : '';
     console.log(`${g}: ${n.filter(e => e.m).length} finished pictures, ${n.filter(e => e.p || e.x).length} slides with choices, ${Math.round(t.length / 1024)} KB`);

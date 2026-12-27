@@ -283,6 +283,7 @@
   }
  },
  "youdo-3": {
+  "asks": {"n": 4, "2": "What does the picture look like now?"},
   "goal": "We find: one that works.",
   "steps": [
    "Draw a square on its corner.",
@@ -296,7 +297,7 @@
    "My kite has a turned square."
   ],
   "answer": "My kite has a turned square. A road sign or a window also works.",
-  "pic": {"first": true, "see": [], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, {"k": "own", "marks": [["path", "M320 157C290 184 356 196 326 236", "k"], ["paint", "M390.71 86L320 156.71L249.29 86L320 15.29z", "r"], ["line", 320, 16, 320, 156, "k"], ["line", 250, 86, 390, 86, "k"]]}]}
+  "pic": {"first": true, "see": [], "write": [{"k": "own", "marks": [["paint", "M390.71 86L320 156.71L249.29 86L320 15.29z", "r"], ["line", 320, 16, 320, 156, "k"], ["line", 250, 86, 390, 86, "k"]]}, {"k": "own", "marks": [["path", "M320 157C290 184 356 196 326 236", "k"], ["paint", "M390.71 86L320 156.71L249.29 86L320 15.29z", "r"], ["line", 320, 16, 320, 156, "k"], ["line", 250, 86, 390, 86, "k"]]}, {"k": "own", "marks": [["path", "M320 157C290 184 356 196 326 236", "k"], ["paint", "M390.71 86L320 156.71L249.29 86L320 15.29z", "r"], ["line", 320, 16, 320, 156, "k"], ["line", 250, 86, 390, 86, "k"]]}, {"k": "own", "marks": [["path", "M320 157C290 184 356 196 326 236", "k"], ["paint", "M390.71 86L320 156.71L249.29 86L320 15.29z", "r"], ["line", 320, 16, 320, 156, "k"], ["line", 250, 86, 390, 86, "k"]]}]}
  },
  "wedo-2": {
   "goal": "We find: the same shape when it is turned.",
@@ -431,6 +432,7 @@
   }
  },
  "youdo-4": {
+  "asks": {"n": 4, "1": "Where else can the point go?"},
   "goal": "We find: an answer that works.",
   "steps": [
    "Turn the triangle so its point is down. Draw it.",
@@ -445,6 +447,6 @@
    "I drew the triangle turned 2 ways."
   ],
   "answer": "I drew the triangle turned 2 ways. Point down, left or right all work.",
-  "pic": {"first": true, "see": [], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, {"k": "own", "marks": [["paint", "M340 150.97L282 50.51L398 50.51z", "b"], ["paint", "M592.97 100L492.51 158L492.51 42z", "b"]]}]}
+  "pic": {"first": true, "see": [], "write": [{"k": "own", "marks": [["paint", "M340 150.97L282 50.51L398 50.51z", "b"]]}, {"k": "own", "marks": [["paint", "M340 150.97L282 50.51L398 50.51z", "b"]]}, {"k": "own", "marks": [["paint", "M340 150.97L282 50.51L398 50.51z", "b"], ["paint", "M592.97 100L492.51 158L492.51 42z", "b"]]}, {"k": "own", "marks": [["paint", "M340 150.97L282 50.51L398 50.51z", "b"], ["paint", "M592.97 100L492.51 158L492.51 42z", "b"]]}]}
  }
 }

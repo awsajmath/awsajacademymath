@@ -316,6 +316,7 @@
   "answer": "8 + 6 = 14."
  },
  "warm-1": {
+  "asks": {"n": 3, "1": "Count on from 10. What do we say for the other coins?"},
   "goal": "We find: the total of 10 dh, 10 dh, 5 dh and 1 dh.",
   "steps": [
    "Start with the biggest coin: 10 dh.",
@@ -362,6 +363,7 @@
   "answer": "15 − 7 = 8."
  },
  "warm-2": {
+  "asks": {"n": 4, "1": "Which hour has the short hand gone past?"},
   "goal": "We find: what time the clock shows.",
   "steps": [
    "Count in 5s from 12 to the long hand: 5, 10, 15, 20, 25, 30.",

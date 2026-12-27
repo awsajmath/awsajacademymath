@@ -1,5 +1,6 @@
 {
  "pre-1": {
+  "asks": {"n": 5, "3": "4 parts are shaded. Is 4 the top or bottom number?"},
   "goal": "We find: what fraction of the bar is shaded.",
   "steps": [
    "Count all the equal parts in the bar: 5.",
@@ -18,6 +19,7 @@
   "answer": "4/5 (4 fifths) of the bar is shaded."
  },
  "pre-2": {
+  "asks": {"n": 6, "2": "What does the top number 3 tell us to do?"},
   "goal": "We find: how to shade 3 sevenths of the bar.",
   "steps": [
    "Count the equal parts in the bar: 7.",
@@ -36,6 +38,7 @@
   "answer": "Any 3 of the 7 parts are shaded."
  },
  "warm-2": {
+  "asks": {"n": 3, "1": "Count on from 50. What do we say for the other coins?"},
   "goal": "We find: the total of 50 dh, 10 dh, 10 dh, 5 dh and 1 dh.",
   "steps": [
    "Start with the biggest coin: 50 dh.",
@@ -65,6 +68,7 @@
   "answer": "6 hundreds, 3 tens and 2 ones = 632."
  },
  "warm-3": {
+  "asks": {"n": 4, "1": "Look at the short hand. Is the hour 8 or 9?"},
   "goal": "We find: what time the clock shows.",
   "steps": [
    "Count in 5s from 12 to the long hand: 5, 10, 15, 20, 25, 30, 35, 40, 45.",
@@ -477,6 +481,7 @@
   }
  },
  "exit-1": {
+  "asks": {"n": 4, "1": "Which numbers do we add: the top or the bottom?"},
   "goal": "We decide: is 2/5 + 1/5 = 3/10 true or false?",
   "steps": [
    "Both fractions are fifths. The parts stay fifths.",

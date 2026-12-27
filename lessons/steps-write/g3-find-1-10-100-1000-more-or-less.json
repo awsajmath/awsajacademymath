@@ -15,6 +15,7 @@
   "answer": "10 more than 132 is 142."
  },
  "ido-0": {
+  "asks": {"n": 4, "2": "To find less, what do we do in that place?"},
   "goal": "We find: 1,000, 100, 10 and 1 more and less than 3,615.",
   "steps": [
    "1,000 is thousands. 100 is hundreds. 10 is tens. 1 is ones.",
@@ -83,6 +84,7 @@
   "answer": "10 less than 1,302 is 1,292."
  },
  "wedo-2": {
+  "asks": {"n": 5, "2": "Which digit changes for 10 more? Which changes for 100 more?"},
   "goal": "We find: 100 less, 10 less, 10 more and 100 more than 3,567.",
   "steps": [
    "Read each heading. Find the place that changes.",
@@ -283,6 +285,7 @@
   "note": "Exit answer key is empty; 4,004 is from the guide."
  },
  "exit-1": {
+  "asks": {"n": 5, "1": "Is Rashid's number more or less than 3,942?"},
   "goal": "We find: Rashid's number.",
   "steps": [
    "Rashid's number + 1,000 is 3,942.",
@@ -336,6 +339,7 @@
   "box": ["2,806", "2,896", "2,916", "3,006"]
  },
  "youdo-7": {
+  "asks": {"n": 5, "2": "Mona takes away a 10 counter. What number is left?"},
   "goal": "We find: all the answers that work.",
   "steps": [
    "Take away a 1,000 counter: 2,241.",
@@ -368,6 +372,7 @@
   "answer": "9 × 4 = 36."
  },
  "warm-3": {
+  "asks": {"n": 4, "1": "Which hour has the short hand gone past?"},
   "goal": "We find: what time the clock shows.",
   "steps": [
    "Count in 5s from 12 to the long hand: 5, 10, 15, 20, 25.",
@@ -438,6 +443,7 @@
   }
  },
  "pre-2": {
+  "asks": {"n": 3, "1": "Put 10 rods together. What are they the same size as?"},
   "goal": "We decide: do ten tens make one ten or one hundred?",
   "steps": [
    "Count 10 tens: 10, 20, 30 ... 100.",

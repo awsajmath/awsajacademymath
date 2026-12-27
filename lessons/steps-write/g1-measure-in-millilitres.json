@@ -47,9 +47,10 @@
    "A 45 mL · B 50 mL"
   ],
   "answer": "A 45 mL · B 50 mL. 55 mL also works. The water is between 40 and 60.",
-  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["A ? mL · B ? mL"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["A ? mL · B ? mL"]}], [{"k": "own"}, {"k": "eq", "rows": ["A ? mL · B 50 mL"]}], {"k": "own"}, [{"k": "own", "marks": [["fill", 84, 191.4, 190, 102.6, "b"], ["line", 86, 191.4, 272, 191.4, "b"], ["fill", 410, 180.0, 190, 114.0, "b"], ["line", 412, 180.0, 598, 180.0, "b"]]}, {"k": "eq", "rows": ["A 45 mL · B 50 mL"]}]]}
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["A ? mL · B ? mL"]}]]], "write": [[{"k": "own", "marks": [["ring", 32.8, 186.4, 46.2, 35.5], ["ring", 32.8, 140.3, 46.2, 35.5]]}, {"k": "eq", "rows": ["A ? mL · B ? mL"]}], [{"k": "own", "marks": [["line", 84.3, 181.1, 123.4, 181.1, "o"]]}, {"k": "eq", "rows": ["A ? mL · B 50 mL"]}], [{"k": "own", "marks": [["fill", 84, 191.4, 190, 102.6, "b"], ["line", 86, 191.4, 272, 191.4, "b"]]}, {"k": "eq", "rows": ["A ? mL · B 50 mL"]}], [{"k": "own", "marks": [["fill", 84, 191.4, 190, 102.6, "b"], ["line", 86, 191.4, 272, 191.4, "b"], ["fill", 410, 180.0, 190, 114.0, "b"], ["line", 412, 180.0, 598, 180.0, "b"]]}, {"k": "eq", "rows": ["A 45 mL · B 50 mL"]}]]}
  },
  "warm-1": {
+  "asks": {"n": 8, "7": "What do 5 tens and 2 ones make?"},
   "goal": "We find: 5 tens and 2 ones = ?",
   "steps": [
    "Count the tens in 10s: 10, 20, 30, 40, 50.",
@@ -65,6 +66,7 @@
   "answer": "5 tens and 2 ones is 52."
  },
  "exit-0": {
+  "asks": {"n": 3, "2": "Which number is at the top of the water?"},
   "goal": "We find: the volume of water.",
   "steps": [
    "Find the top of the water.",
@@ -146,6 +148,7 @@
   "answer": "45 mL"
  },
  "ido-2": {
+  "asks": {"n": 4, "1": "4 equal steps make 20 mL. How much is each step?"},
   "goal": "We find: the volume of water.",
   "steps": [
    "Find 2 labeled marks: 20 mL and 40 mL. There are 4 small steps between them.",
@@ -230,6 +233,7 @@
   "answer": "65 mL"
  },
  "youdo-4": {
+  "asks": {"n": 4, "2": "How many steps is it from 0 to the water?"},
   "goal": "We find: the volume of water.",
   "steps": [
    "Find 2 labeled marks: 0 and 20 mL. There are 4 small steps between them.",
@@ -330,6 +334,7 @@
   "fill": ["40"]
  },
  "pre-0": {
+  "asks": {"n": 4, "2": "Where does the water in A stop?"},
   "goal": "We decide: which glass is full, A or B?",
   "steps": [
    "Full means no more water can go in.",
@@ -355,6 +360,7 @@
   }
  },
  "wedo-2": {
+  "asks": {"n": 3, "2": "We are at 60. How many more lines to 70?"},
   "goal": "We decide: where to draw the line for 70 mL.",
   "steps": [
    "Each line on the scale is 10 mL more.",
@@ -390,6 +396,7 @@
   }
  },
  "youdo-5": {
+  "asks": {"n": 3, "2": "We are at 30. How many more lines to 40?"},
   "goal": "We decide: where to draw the line for 40 mL.",
   "steps": [
    "Each line on the scale is 10 mL more.",
@@ -425,6 +432,7 @@
   }
  },
  "youdo-2": {
+  "asks": {"n": 4, "3": "What number is 1 line above 40?"},
   "goal": "We find: the volume of the water.",
   "steps": [
    "Each line on the scale is 10 mL more.",
@@ -494,6 +502,7 @@
   }
  },
  "youdo-8": {
+  "asks": {"n": 4, "2": "A is 20 mL. C is 80 mL. What can B be?"},
   "goal": "We find: one that works.",
   "steps": [
    "A has the least. Pick 20 mL.",
@@ -509,6 +518,6 @@
    "45 mL · C 80 mL"
   ],
   "answer": "A 20 mL · B 45 mL · C 80 mL. Check: the numbers get bigger from A to C.",
-  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["A 20 mL · B ? mL · C ? mL"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["A 20 mL · B ? mL · C ? mL"]}], [{"k": "own"}, {"k": "eq", "rows": ["A 20 mL · B ? mL · C 80 mL"]}], {"k": "own"}, [{"k": "own", "marks": [["fill", 58, 248.4, 140, 45.599999999999994, "b"], ["line", 60, 248.4, 196, 248.4, "b"], ["fill", 276, 191.4, 140, 102.6, "b"], ["line", 278, 191.4, 414, 191.4, "b"], ["fill", 494, 111.6, 140, 182.4, "b"], ["line", 496, 111.6, 632, 111.6, "b"]]}, {"k": "eq", "rows": ["A 20 mL · B 45 mL · C 80 mL"]}]]}
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["A 20 mL · B ? mL · C ? mL"]}]]], "write": [[{"k": "own", "marks": [["fill", 58, 248.4, 140, 45.599999999999994, "b"], ["line", 60, 248.4, 196, 248.4, "b"]]}, {"k": "eq", "rows": ["A 20 mL · B ? mL · C ? mL"]}], [{"k": "own", "marks": [["fill", 58, 248.4, 140, 45.599999999999994, "b"], ["line", 60, 248.4, 196, 248.4, "b"], ["fill", 494, 111.6, 140, 182.4, "b"], ["line", 496, 111.6, 632, 111.6, "b"]]}, {"k": "eq", "rows": ["A 20 mL · B ? mL · C 80 mL"]}], [{"k": "own", "marks": [["fill", 58, 248.4, 140, 45.599999999999994, "b"], ["line", 60, 248.4, 196, 248.4, "b"], ["fill", 276, 191.4, 140, 102.6, "b"], ["line", 278, 191.4, 414, 191.4, "b"], ["fill", 494, 111.6, 140, 182.4, "b"], ["line", 496, 111.6, 632, 111.6, "b"]]}, {"k": "eq", "rows": ["A 20 mL · B ? mL · C 80 mL"]}], [{"k": "own", "marks": [["fill", 58, 248.4, 140, 45.599999999999994, "b"], ["line", 60, 248.4, 196, 248.4, "b"], ["fill", 276, 191.4, 140, 102.6, "b"], ["line", 278, 191.4, 414, 191.4, "b"], ["fill", 494, 111.6, 140, 182.4, "b"], ["line", 496, 111.6, 632, 111.6, "b"]]}, {"k": "eq", "rows": ["A 20 mL · B 45 mL · C 80 mL"]}]]}
  }
 }

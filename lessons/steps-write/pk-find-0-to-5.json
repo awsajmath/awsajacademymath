@@ -169,6 +169,7 @@
   }
  },
  "ido-1": {
+  "asks": {"n": 4, "2": "What number does the fist show?"},
   "goal": "We find: which cards show 0.",
   "steps": [
    "0 means none. Look at each card.",
@@ -404,6 +405,7 @@
   }
  },
  "youdo-5": {
+  "asks": {"n": 4, "1": "Which cards show 4?"},
   "goal": "We find: all the answers that work.",
   "steps": [
    "Count each card.",
@@ -418,9 +420,10 @@
    "3 cards show 4."
   ],
   "answer": "3 cards show 4. There are 3 cards: 2 dot cards and the ducks.",
-  "pic": {"first": true, "see": [], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, {"k": "own", "marks": [["ring", 3, 3, 200, 132, "r"], ["ring", 220, 3, 200, 132, "r"], ["ring", 437, 3, 200, 132, "r"]]}]}
+  "pic": {"first": true, "see": [], "write": [{"k": "own", "marks": [["t", 22.2, 24.4, "4", "k", 30], ["t", 238.8, 24.4, "4", "k", 30], ["t", 457.1, 74.1, "4", "k", 30], ["t", 22.2, 173.6, "5", "k", 30], ["t", 238.8, 184.2, "3", "k", 30], ["t", 537, 216.2, "0", "k", 30]]}, {"k": "own", "marks": [["ring", 3, 3, 200, 132, "r"], ["ring", 220, 3, 200, 132, "r"], ["ring", 437, 3, 200, 132, "r"]]}, {"k": "own", "marks": [["ring", 3, 3, 200, 132, "r"], ["ring", 220, 3, 200, 132, "r"], ["ring", 437, 3, 200, 132, "r"], ["ring", 2.7, 150.5, 200.6, 131.4], ["ring", 219.2, 150.5, 200.6, 131.4], ["ring", 437.6, 150.5, 200.6, 131.4]]}, {"k": "own", "marks": [["ring", 3, 3, 200, 132, "r"], ["ring", 220, 3, 200, 132, "r"], ["ring", 437, 3, 200, 132, "r"]]}]}
  },
  "youdo-6": {
+  "asks": {"n": 4, "2": "When do we stop drawing dots?"},
   "goal": "We find: an answer that works.",
   "steps": [
    "Circle 4.",
@@ -435,6 +438,7 @@
    "4 dots match the number 4."
   ],
   "answer": "4 dots match the number 4. If you circle 0, draw no dots.",
-  "pic": {"first": true, "see": [], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, {"k": "own", "marks": [["paint", "M242 73a26 26 0 1 0 52 0a26 26 0 1 0 -52 0z", "r"], ["paint", "M346 73a26 26 0 1 0 52 0a26 26 0 1 0 -52 0z", "r"], ["paint", "M242 177a26 26 0 1 0 52 0a26 26 0 1 0 -52 0z", "r"], ["paint", "M346 177a26 26 0 1 0 52 0a26 26 0 1 0 -52 0z", "r"]]}]}
+  "pic": {"first": true, "see": [], "write": [{"k": "own"}, {"k": "own", "marks": [["paint", "M242 73a26 26 0 1 0 52 0a26 26 0 1 0 -52 0z", "r"], ["paint", "M346 73a26 26 0 1 0 52 0a26 26 0 1 0 -52 0z", "r"], ["paint", "M242 177a26 26 0 1 0 52 0a26 26 0 1 0 -52 0z", "r"], ["paint", "M346 177a26 26 0 1 0 52 0a26 26 0 1 0 -52 0z", "r"], ["t", 268, 73, "1", "k", 34], ["t", 372, 73, "2", "k", 34], ["t", 268, 177, "3", "k", 34], ["t", 372, 177, "4", "k", 34]]}, {"k": "own", "marks": [["paint", "M242 73a26 26 0 1 0 52 0a26 26 0 1 0 -52 0z", "r"], ["paint", "M346 73a26 26 0 1 0 52 0a26 26 0 1 0 -52 0z", "r"], ["paint", "M242 177a26 26 0 1 0 52 0a26 26 0 1 0 -52 0z", "r"], ["paint", "M346 177a26 26 0 1 0 52 0a26 26 0 1 0 -52 0z", "r"]]}, {"k": "own", "marks": [["paint", "M242 73a26 26 0 1 0 52 0a26 26 0 1 0 -52 0z", "r"], ["paint", "M346 73a26 26 0 1 0 52 0a26 26 0 1 0 -52 0z", "r"], ["paint", "M242 177a26 26 0 1 0 52 0a26 26 0 1 0 -52 0z", "r"], ["paint", "M346 177a26 26 0 1 0 52 0a26 26 0 1 0 -52 0z", "r"]]}]},
+  "ask": "Circle a number. {0|1|2|3|*4|5} // Draw that many dots."
  }
 }

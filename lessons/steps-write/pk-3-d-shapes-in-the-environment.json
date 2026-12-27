@@ -199,6 +199,7 @@
   "note": "A long box, like a cereal box, has rectangle faces. It is a rectangular prism, not a cube."
  },
  "wedo-0": {
+  "asks": {"n": 4, "3": "How many cylinders? How many spheres?"},
   "goal": "We find: the cylinders and the spheres on the shelf.",
   "steps": [
    "Look at the things on the shelf.",
@@ -306,6 +307,7 @@
   }
  },
  "youdo-0": {
+  "asks": {"n": 3, "2": "Which things have no flat part?"},
   "goal": "We find: the things that are spheres.",
   "steps": [
    "Look at the 4 things.",
@@ -405,6 +407,7 @@
   }
  },
  "youdo-3": {
+  "asks": {"n": 4, "2": "What shape is the front?"},
   "goal": "We find: something in our room that is a rectangular prism.",
   "steps": [
    "Look at this shape. It is a rectangular prism.",
@@ -433,6 +436,7 @@
   "note": "Any long box is right: a book, a box, an eraser, a cupboard."
  },
  "youdo-4": {
+  "asks": {"n": 4, "2": "Which thing here has circle ends?"},
   "goal": "We find: one that works.",
   "steps": [
    "Find a sphere: the ball.",
@@ -448,6 +452,6 @@
    "the gift box and the can work."
   ],
   "answer": "The ball, the gift box and the can work. Spheres: ball, orange. Cubes: box, number cube. Cylinders: can, drum.",
-  "pic": {"first": true, "see": [], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, {"k": "own", "marks": [["paint", "M52 84a58 58 0 1 1 116 0a58 58 0 1 1 -116 0z", "b"], ["paint", "M52 84Q110 43.4 168 84", "b"], ["paint", "M52 84Q110 124.6 168 84", "b"], ["paint", "M258 56.24L290.24 24L382 24L349.76 56.24z", "y"], ["paint", "M349.76 56.24L382 24L382 115.76L349.76 148z", "y"], ["paint", "M258 56.24h91.76v91.76h-91.76z", "y"], ["paint", "M295.88 56.24h16v91.76h-16z", "r"], ["paint", "M295.88 56.24L328.12 24L344.12 24L311.88 56.24z", "r"], ["paint", "M290 29a15 9 0 1 1 30 0a15 9 0 1 1 -30 0z", "r"], ["paint", "M320 29a15 9 0 1 1 30 0a15 9 0 1 1 -30 0z", "r"], ["paint", "M484 28v104a46 15 0 0 0 92 0v-104z", "g"], ["paint", "M484 28a46 15 0 1 1 92 0a46 15 0 1 1 -92 0z", "g"], ["paint", "M484 52a46 15 0 0 0 92 0v44a46 15 0 0 1 -92 0z", "g"], ["paint", "M523 28a15 5 0 1 1 30 0a15 5 0 1 1 -30 0z", "g"]]}]}
+  "pic": {"first": true, "see": [], "write": [{"k": "own", "marks": [["paint", "M52 84a58 58 0 1 1 116 0a58 58 0 1 1 -116 0z", "b"], ["paint", "M52 84Q110 43.4 168 84", "b"], ["paint", "M52 84Q110 124.6 168 84", "b"]]}, {"k": "own", "marks": [["paint", "M52 84a58 58 0 1 1 116 0a58 58 0 1 1 -116 0z", "b"], ["paint", "M52 84Q110 43.4 168 84", "b"], ["paint", "M52 84Q110 124.6 168 84", "b"], ["paint", "M258 56.24L290.24 24L382 24L349.76 56.24z", "y"], ["paint", "M349.76 56.24L382 24L382 115.76L349.76 148z", "y"], ["paint", "M258 56.24h91.76v91.76h-91.76z", "y"], ["paint", "M295.88 56.24h16v91.76h-16z", "r"], ["paint", "M295.88 56.24L328.12 24L344.12 24L311.88 56.24z", "r"], ["paint", "M290 29a15 9 0 1 1 30 0a15 9 0 1 1 -30 0z", "r"], ["paint", "M320 29a15 9 0 1 1 30 0a15 9 0 1 1 -30 0z", "r"]]}, {"k": "own", "marks": [["paint", "M52 84a58 58 0 1 1 116 0a58 58 0 1 1 -116 0z", "b"], ["paint", "M52 84Q110 43.4 168 84", "b"], ["paint", "M52 84Q110 124.6 168 84", "b"], ["paint", "M258 56.24L290.24 24L382 24L349.76 56.24z", "y"], ["paint", "M349.76 56.24L382 24L382 115.76L349.76 148z", "y"], ["paint", "M258 56.24h91.76v91.76h-91.76z", "y"], ["paint", "M295.88 56.24h16v91.76h-16z", "r"], ["paint", "M295.88 56.24L328.12 24L344.12 24L311.88 56.24z", "r"], ["paint", "M290 29a15 9 0 1 1 30 0a15 9 0 1 1 -30 0z", "r"], ["paint", "M320 29a15 9 0 1 1 30 0a15 9 0 1 1 -30 0z", "r"], ["paint", "M484 28v104a46 15 0 0 0 92 0v-104z", "g"], ["paint", "M484 28a46 15 0 1 1 92 0a46 15 0 1 1 -92 0z", "g"], ["paint", "M484 52a46 15 0 0 0 92 0v44a46 15 0 0 1 -92 0z", "g"], ["paint", "M523 28a15 5 0 1 1 30 0a15 5 0 1 1 -30 0z", "g"]]}, {"k": "own", "marks": [["paint", "M52 84a58 58 0 1 1 116 0a58 58 0 1 1 -116 0z", "b"], ["paint", "M52 84Q110 43.4 168 84", "b"], ["paint", "M52 84Q110 124.6 168 84", "b"], ["paint", "M258 56.24L290.24 24L382 24L349.76 56.24z", "y"], ["paint", "M349.76 56.24L382 24L382 115.76L349.76 148z", "y"], ["paint", "M258 56.24h91.76v91.76h-91.76z", "y"], ["paint", "M295.88 56.24h16v91.76h-16z", "r"], ["paint", "M295.88 56.24L328.12 24L344.12 24L311.88 56.24z", "r"], ["paint", "M290 29a15 9 0 1 1 30 0a15 9 0 1 1 -30 0z", "r"], ["paint", "M320 29a15 9 0 1 1 30 0a15 9 0 1 1 -30 0z", "r"], ["paint", "M484 28v104a46 15 0 0 0 92 0v-104z", "g"], ["paint", "M484 28a46 15 0 1 1 92 0a46 15 0 1 1 -92 0z", "g"], ["paint", "M484 52a46 15 0 0 0 92 0v44a46 15 0 0 1 -92 0z", "g"], ["paint", "M523 28a15 5 0 1 1 30 0a15 5 0 1 1 -30 0z", "g"]]}]}
  }
 }

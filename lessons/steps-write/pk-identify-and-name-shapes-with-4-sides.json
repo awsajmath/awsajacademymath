@@ -1,5 +1,6 @@
 {
  "exit-0": {
+  "asks": {"n": 3, "2": "Which shapes have 4 sides?"},
   "goal": "We find: the shapes with 4 sides.",
   "steps": [
    "Look at the 4 shapes.",
@@ -77,6 +78,7 @@
   }
  },
  "wedo-0": {
+  "asks": {"n": 3, "2": "How many shapes have 4 sides?"},
   "goal": "We find: the shapes with 4 sides.",
   "steps": [
    "Look at the 5 shapes.",
@@ -101,6 +103,7 @@
   }
  },
  "wedo-1": {
+  "asks": {"n": 3, "2": "Which hoop is for 4 sides?"},
   "goal": "We find: which hoop each shape goes in.",
   "steps": [
    "Look at the 2 hoops.",
@@ -124,6 +127,7 @@
   }
  },
  "wedo-2": {
+  "asks": {"n": 4, "3": "It is turned. How many sides now?"},
   "goal": "We find: if the turned shape is still a square.",
   "steps": [
    "Look at the 2 squares.",
@@ -150,6 +154,7 @@
   }
  },
  "wedo-3": {
+  "asks": {"n": 3, "2": "How many sticks make a square?"},
   "goal": "We find: how many sticks make a square.",
   "steps": [
    "Look at the sticks.",
@@ -174,6 +179,7 @@
   }
  },
  "youdo-0": {
+  "asks": {"n": 3, "2": "Is A, B or C the square?"},
   "goal": "We find: the square.",
   "steps": [
    "Look at A, B and C.",
@@ -198,6 +204,7 @@
   }
  },
  "youdo-1": {
+  "asks": {"n": 3, "2": "Which shapes have 4 sides?"},
   "goal": "We find: the shapes with 4 sides to color.",
   "steps": [
    "Look at A, B and C.",
@@ -223,6 +230,7 @@
   }
  },
  "youdo-2": {
+  "asks": {"n": 4, "3": "Which has 2 long and 2 short sides?"},
   "goal": "We find: the rectangle.",
   "steps": [
    "Look at A, B and C.",
@@ -249,6 +257,7 @@
   }
  },
  "youdo-3": {
+  "asks": {"n": 4, "1": "What kind of line joins the dots?"},
   "goal": "We find: a shape with 4 sides we can draw.",
   "steps": [
    "Draw 4 dots for corners.",
@@ -423,6 +432,7 @@
   }
  },
  "youdo-4": {
+  "asks": {"n": 3, "2": "Which shape has 4 sides?"},
   "goal": "We find: the rectangle.",
   "steps": [
    "Look at A, B and C.",
@@ -438,6 +448,7 @@
   "pic": {"first": true, "see": [], "write": [{"k": "own", "crop": [-8, -8, 630, 184]}, {"k": "own", "crop": [-8, -8, 630, 184], "marks": [["t", 128, 148, "?", "k", 30], ["t", 343, 148, "0", "k", 30], ["t", 546, 148, "3", "k", 30]]}, {"k": "own", "crop": [-8, -8, 630, 184], "marks": [["t", 128, 148, "4", "b", 36], ["t", 343, 148, "0", "k", 30], ["t", 546, 148, "3", "k", 30], ["path", "M69 17h119a14 14 0 0 1 14 14v60a14 14 0 0 1 -14 14h-119a14 14 0 0 1 -14 -14v-60a14 14 0 0 1 14 -14Z", "b"]]}]}
  },
  "youdo-5": {
+  "asks": {"n": 3, "2": "Which shapes have 4 sides?"},
   "goal": "We find: the shapes with 4 sides to color.",
   "steps": [
    "Look at A, B and C.",
@@ -454,6 +465,7 @@
   "pic": {"first": true, "see": [], "write": [{"k": "own", "crop": [-8, -8, 546, 184]}, {"k": "own", "crop": [-8, -8, 546, 184], "marks": [["t", 118, 148, "3", "k", 30], ["t", 313, 148, "4", "k", 30], ["t", 488, 148, "?", "k", 30]]}, {"k": "own", "crop": [-8, -8, 546, 184], "marks": [["t", 118, 148, "3", "k", 30], ["t", 313, 148, "4", "k", 30], ["t", 488, 148, "4", "b", 36], ["paint", "M274.5 23h77v77h-77Z", "g", 1], ["paint", "M464 17h48v88h-48Z", "b", 1]]}]}
  },
  "youdo-6": {
+  "asks": {"n": 4, "3": "What is the same about all 3 shapes?"},
   "goal": "We find: an answer that works.",
   "steps": [
    "Draw a square. All 4 sides are the same length.",
@@ -468,6 +480,6 @@
    "Each one has 4 sides."
   ],
   "answer": "I have 3 shapes. Each one has 4 sides. Any size works. Count 4 sides on each shape.",
-  "pic": {"first": true, "see": [], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, {"k": "own", "marks": [["path", "M66.15 106.31L204.62 106.31L204.62 244.77L66.15 244.77z", "r"], ["path", "M250.77 106.31L435.38 106.31L435.38 198.62L250.77 198.62z", "b"], ["path", "M527.69 60.15L573.85 60.15L573.85 290.92L527.69 290.92z", "g"]]}]}
+  "pic": {"first": true, "see": [], "write": [{"k": "own", "marks": [["path", "M66.15 106.31L204.62 106.31L204.62 244.77L66.15 244.77z", "r"]]}, {"k": "own", "marks": [["path", "M66.15 106.31L204.62 106.31L204.62 244.77L66.15 244.77z", "r"], ["path", "M250.77 106.31L435.38 106.31L435.38 198.62L250.77 198.62z", "b"]]}, {"k": "own", "marks": [["path", "M66.15 106.31L204.62 106.31L204.62 244.77L66.15 244.77z", "r"], ["path", "M250.77 106.31L435.38 106.31L435.38 198.62L250.77 198.62z", "b"], ["path", "M527.69 60.15L573.85 60.15L573.85 290.92L527.69 290.92z", "g"]]}, {"k": "own", "marks": [["path", "M66.15 106.31L204.62 106.31L204.62 244.77L66.15 244.77z", "r"], ["path", "M250.77 106.31L435.38 106.31L435.38 198.62L250.77 198.62z", "b"], ["path", "M527.69 60.15L573.85 60.15L573.85 290.92L527.69 290.92z", "g"]]}]}
  }
 }

@@ -2,7 +2,7 @@
  "slug": "g3-solve-addition-and-subtraction-word-problems-within-1000-using-bar-models",
  "scripts": {
   "9dff7011b1": "The digit's *place* / gives its value. | The 4 is in the [tens]. / It is worth [40].",
-  "e499664f27": "I take away 17 / in *parts*: 10, 2, 5. | 52 − 10 = [42]. / [42] − 2 = [40]. / [40] − 5 = [35].",
+  "e499664f27": "I take away 17 / in *parts*: 10, 2, 5. | 52 − 10 = [42]. / [42] − 2 = [40]. / [40] − 5 = [35]. / 52 − 17 = [35].",
   "73a4d4fb34": "74 is between / 70 and 80. / It is *closer* to [70]. | 74 rounds to [70].",
   "ed493b7a12": "I *round* to friendly numbers. / 398 is about [400]. / 205 is about [200]. | [400] + [200] = [600]. / 398 + 205 is about [600].",
   "cfe8410a5a": "Only the *hundreds* change. / 3 hundreds + 2 hundreds. | 345 + 200 = [545].",

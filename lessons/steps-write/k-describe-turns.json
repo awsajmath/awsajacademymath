@@ -23,6 +23,7 @@
   "fill": ["15"]
  },
  "warm-0": {
+  "asks": {"n": 4, "2": "Count on from 6. Where do we stop?"},
   "goal": "We find: how many apples?",
   "steps": [
    "Touch each apple once.",
@@ -39,6 +40,7 @@
   "answer": "There are 9 apples."
  },
  "warm-1": {
+  "asks": {"n": 3, "1": "Which ribbon stops first?"},
   "goal": "We decide: which ribbon is shorter?",
   "steps": [
    "They start at the same line.",
@@ -68,6 +70,7 @@
   "answer": "10 and 4 more is 14."
  },
  "exit-0": {
+  "asks": {"n": 4, "1": "How many quarters does the arrow turn?"},
   "goal": "We decide: what turn is it.",
   "steps": [
    "Look at the start: left. Look at the end: up.",
@@ -86,6 +89,7 @@
   "keep": [{"k": "own"}, {"k": "gk", "p": [["turn", 270, 90, "1"]]}, {"k": "gk", "p": [["turn", 270, 90, "1 quarter turn"]]}, {"k": "gk", "p": [["opt", [["a) quarter turn", "now"], "b) half turn", "c) full turn"], {"per": 3}]]}]
  },
  "exit-1": {
+  "asks": {"n": 4, "1": "How many quarters does the arrow turn?"},
   "goal": "We decide: is it a quarter turn or a half turn.",
   "steps": [
    "The gray arrow is the start: left. The red arrow is the end: up.",
@@ -102,6 +106,7 @@
   "answer": "This is a quarter turn."
  },
  "ido-0": {
+  "asks": {"n": 4, "1": "How many quarters does the arrow turn?"},
   "goal": "We decide: is it a quarter turn or a half turn.",
   "steps": [
    "The gray arrow is the start: up. The red arrow is the end: right.",
@@ -118,6 +123,7 @@
   "answer": "Quarter turn."
  },
  "ido-1": {
+  "asks": {"n": 4, "1": "How many quarters does the arrow turn?"},
   "goal": "We decide: is it a quarter turn or a half turn.",
   "steps": [
    "The gray arrow is the start: up. The red arrow is the end: down.",
@@ -134,6 +140,7 @@
   "answer": "Half turn."
  },
  "pre-2": {
+  "asks": {"n": 4, "2": "Where is the tip of the arrow?"},
   "goal": "We decide: does the arrow point up or down.",
   "steps": [
    "Look at the tip of the arrow.",
@@ -150,6 +157,7 @@
   "answer": "The arrow points up."
  },
  "wedo-0": {
+  "asks": {"n": 4, "1": "How many quarters does the arrow turn?"},
   "goal": "We decide: is it a quarter turn or a three-quarter turn.",
   "steps": [
    "The gray arrow is the start: right. The red arrow is the end.",
@@ -166,6 +174,7 @@
   "answer": "Three-quarter turn."
  },
  "wedo-1": {
+  "asks": {"n": 4, "1": "How many quarters does the arrow turn?"},
   "goal": "We decide: is it a half turn or a full turn.",
   "steps": [
    "The gray arrow is the start: up. The red arrow is the end: up.",
@@ -182,6 +191,7 @@
   "answer": "Full turn."
  },
  "wedo-2": {
+  "asks": {"n": 4, "2": "What turn do 2 quarter turns make?"},
   "goal": "We decide: what turn is it.",
   "steps": [
    "Look at the start: up. Look at the end: down.",
@@ -198,6 +208,7 @@
   "answer": "b) half turn."
  },
  "wedo-3": {
+  "asks": {"n": 4, "3": "Where does the arrow point now?"},
   "goal": "We find: where the arrow points after a quarter turn clockwise.",
   "steps": [
    "Lay your pencil on the arrow. It points up.",
@@ -214,6 +225,7 @@
   "answer": "An arrow pointing right."
  },
  "youdo-0": {
+  "asks": {"n": 4, "1": "How many quarters does the arrow turn?"},
   "goal": "We decide: is it a quarter turn or a half turn.",
   "steps": [
    "The gray arrow is the start: left. The red arrow is the end: right.",
@@ -230,6 +242,7 @@
   "answer": "Half turn."
  },
  "youdo-1": {
+  "asks": {"n": 4, "1": "How many quarters does the arrow turn?"},
   "goal": "We decide: is it a quarter turn or a half turn.",
   "steps": [
    "The gray arrow is the start: down. The red arrow is the end: left.",
@@ -246,6 +259,7 @@
   "answer": "Quarter turn."
  },
  "youdo-2": {
+  "asks": {"n": 4, "2": "4 quarters: is it all the way around?"},
   "goal": "We decide: is it a half turn or a full turn.",
   "steps": [
    "The gray arrow is the start: right. The red arrow is the end: right.",
@@ -262,6 +276,7 @@
   "answer": "Full turn."
  },
  "youdo-3": {
+  "asks": {"n": 4, "2": "What turn do 3 quarters make?"},
   "goal": "We decide: what turn is it.",
   "steps": [
    "The gray arrow is the start. The red arrow is the end.",
@@ -278,6 +293,7 @@
   "answer": "c) three-quarter turn."
  },
  "youdo-4": {
+  "asks": {"n": 4, "2": "What turn do 2 quarter turns make?"},
   "goal": "We decide: what turn is it.",
   "steps": [
    "Look at the start: left. Look at the end: right.",
@@ -294,6 +310,7 @@
   "answer": "b) half turn."
  },
  "youdo-5": {
+  "asks": {"n": 4, "1": "How many quarter turns make a half turn?"},
   "goal": "We find: where the arrow points after a half turn.",
   "steps": [
    "Lay your pencil on the arrow. It points up.",
@@ -310,6 +327,7 @@
   "answer": "An arrow pointing down."
  },
  "pre-0": {
+  "asks": {"n": 3, "1": "Are the parts the same size?"},
   "goal": "We find: the shape with 2 equal parts.",
   "steps": [
    "Shape A has 2 parts. Shape B has 4 parts.",
@@ -332,6 +350,7 @@
   }
  },
  "pre-1": {
+  "asks": {"n": 3, "1": "Are the parts the same size?"},
   "goal": "We find: the shape with 4 equal parts.",
   "steps": [
    "Shape A has 2 parts. Shape B has 4 parts.",
@@ -354,6 +373,7 @@
   }
  },
  "youdo-6": {
+  "asks": {"n": 4, "2": "Where does the arrow point now?"},
   "goal": "We decide: do 2 quarter turns make a half turn?",
   "steps": [
    "Start at the gray arrow. It points up.",
@@ -385,6 +405,7 @@
   }
  },
  "youdo-7": {
+  "asks": {"n": 3, "2": "Do both red arrows point the same way?"},
   "goal": "We decide: do Khadija and Mo end the same way?",
   "steps": [
    "Khadija's red arrow points right.",
@@ -415,6 +436,7 @@
   }
  },
  "youdo-8": {
+  "asks": {"n": 4, "3": "Where does the arrow point now?"},
   "goal": "We find: where the arrow points after a quarter turn clockwise.",
   "steps": [
    "Lay your pencil on the arrow. It points right.",
@@ -431,6 +453,7 @@
   "answer": "An arrow pointing down."
  },
  "youdo-9": {
+  "asks": {"n": 4, "3": "Where does the arrow point now?"},
   "goal": "We find: an answer that works.",
   "steps": [
    "Pick a half turn.",
@@ -445,9 +468,10 @@
    "The end arrow points down."
   ],
   "answer": "The end arrow points down. Quarter: right or left. Half: down. Full: up.",
-  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, {"k": "own", "marks": [["paint", "M440 176L476 134H452V58H428V134H404z", "r"], ["ring", 254, 208, 152, 48, "r"]]}]}
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own", "marks": [["ring", 254, 208, 152, 48, "r"]]}, {"k": "own", "marks": [["ring", 254, 208, 152, 48, "r"], ["ring", 125.2, 40.9, 150.9, 150.9]]}, {"k": "own", "marks": [["paint", "M440 176L476 134H452V58H428V134H404z", "r"], ["ring", 254, 208, 152, 48, "r"]]}, {"k": "own", "marks": [["paint", "M440 176L476 134H452V58H428V134H404z", "r"], ["ring", 254, 208, 152, 48, "r"]]}]}
  },
  "youdo-10": {
+  "asks": {"n": 4, "2": "Where do I look now?"},
   "goal": "We find: 2 ways that work.",
   "steps": [
    "Make a half turn. I look back.",

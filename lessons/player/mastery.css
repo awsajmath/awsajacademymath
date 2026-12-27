@@ -63,7 +63,7 @@ body.msview{margin:0;background:#fff}
 .ms-c{position:relative;border:.5px solid #1f4e8c;padding:3.5mm;display:flex;gap:4mm;min-height:0;min-width:0}.ms-c.h{background:#FFFDF3}
 .ms-n{flex:none;width:10mm;height:10mm;border-radius:50%;background:#1f4e8c;color:#fff;font:700 14pt/10mm Lexend,sans-serif;text-align:center}
 .ms-c .bd{flex:1;min-width:0}.ms-c .pr{font:700 24pt/1.25 Andika,sans-serif}.ms-c .pr.q{font-size:14pt;line-height:1.45}.ms-c.h .pr{font-size:17pt}.ms-c.h .pr.q{font-size:13pt;line-height:1.4}
-.ms-c .pr.q .sfrac{font-size:.86em}.ms-c .ms-ck{font-size:13pt;line-height:1.2}.ms-c .ms-ck .sfrac{font-size:.92em}
+.ms-c .pr.q .sfrac{font-size:.86em}.ms-c .ms-ck{font-size:13pt;line-height:1.2}.ms-c .ms-ck .sfrac{font-size:.92em}.ms-c.h .ms-ck{gap:.24em;margin-top:.3em;line-height:1.12}
 .ms-c.wk small{position:absolute;left:3mm;top:2mm;font:400 10.5pt Andika,sans-serif;color:#555}.ms-c.wk{align-items:center;justify-content:center}.ms-c.wk svg{height:86%;max-width:88%;margin-top:3mm}
 .msp.gk .ms-c .pr{font-size:30pt}.msp.gk .ms-c .pr.q{font-size:18pt}.msp.gk .ms-c.h .pr{font-size:22pt}.msp.gk .ms-c.h .pr.q{font-size:15.5pt}.msp.gk .ms-c .ms-ck{font-size:15pt}
 .msp.g1 .ms-c .pr{font-size:27pt}.msp.g1 .ms-c .pr.q{font-size:16pt}.msp.g1 .ms-c.h .pr{font-size:19pt}.msp.g1 .ms-c.h .pr.q{font-size:14pt}.msp.g1 .ms-c .ms-ck{font-size:14pt}

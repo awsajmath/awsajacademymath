@@ -1,5 +1,6 @@
 {
  "exit-0": {
+  "asks": {"n": 5, "3": "Which number goes on the bottom: 3 or 4?"},
   "boxes": ["3", "4"],
   "goal": "We find: three fourths of the circle, and we write the fraction.",
   "steps": [
@@ -21,6 +22,7 @@
   "keep": [{"k": "own", "marks": [["t", 112, 56, "1", "k", 25], ["t", 112, 112, "2", "k", 25], ["t", 56, 112, "3", "k", 25], ["t", 56, 56, "4", "k", 25]], "h": 300}, {"k": "frac", "as": "circle", "items": [[3, 4, "", "b"]]}, {"k": "own", "marks": [["t", 112, 56, "1", "k", 25], ["t", 112, 112, "2", "k", 25], ["t", 56, 112, "3", "k", 25], ["t", 56, 56, "4", "k", 25]], "h": 300}, [{"k": "frac", "as": "circle", "items": [[3, 4, "", "b"]]}, {"k": "gk", "p": [["eq", "?/4", 60]]}], [{"k": "frac", "as": "circle", "items": [[3, 4, "", "b"]]}, {"k": "gk", "p": [["eq", "{b:3/4}", 60]]}]]
  },
  "exit-1": {
+  "asks": {"n": 4, "2": "How many parts are not shaded?"},
   "goal": "We find: how much is not shaded.",
   "steps": [
    "Count all the equal parts: 4.",
@@ -52,6 +54,7 @@
   }
  },
  "ido-0": {
+  "asks": {"n": 4, "1": "Are the 4 parts the same size?"},
   "goal": "We find: how many equal parts the whole has, and how many are shaded.",
   "steps": [
    "Count all the parts: 4.",
@@ -69,6 +72,7 @@
   "answer": "The whole has 4 equal parts, and 3 parts are shaded."
  },
  "ido-1": {
+  "asks": {"n": 5, "1": "Where do we write the 4: top or bottom?"},
   "goal": "We find: the fraction that is shaded.",
   "steps": [
    "Count the equal parts: 4.",
@@ -87,6 +91,7 @@
   "answer": "3/4 is shaded."
  },
  "ido-2": {
+  "asks": {"n": 4, "1": "Check: are the 4 parts the same size?"},
   "goal": "We decide: does this show three fourths?",
   "steps": [
    "Count the parts: 4.",
@@ -103,6 +108,7 @@
   "answer": "No, it does not show three fourths, because the parts are not equal."
  },
  "pre-0": {
+  "asks": {"n": 3, "0": "Look at A: are the parts the same size?"},
   "goal": "We find: the shape that has 4 equal parts.",
   "steps": [
    "Look at A: are the parts the same size? Yes.",
@@ -117,6 +123,7 @@
   "answer": "A has 4 equal parts."
  },
  "pre-1": {
+  "asks": {"n": 5, "3": "How much of circle B is shaded?"},
   "goal": "We find: the circle that has 1 fourth shaded.",
   "steps": [
    "Look at A: count the parts: 4.",
@@ -134,6 +141,7 @@
   "answer": "Circle A."
  },
  "pre-2": {
+  "asks": {"n": 3, "1": "Touch the shaded parts. How many are there?"},
   "goal": "We find: how many fourths are shaded.",
   "steps": [
    "Count the equal parts: 4. They are fourths.",
@@ -148,6 +156,7 @@
   "answer": "2 fourths are shaded."
  },
  "wedo-0": {
+  "asks": {"n": 3, "2": "What do we call 3 of 4 equal parts?"},
   "goal": "We decide: is it one fourth or three fourths?",
   "steps": [
    "Count the equal parts: 4.",
@@ -179,6 +188,7 @@
   }
  },
  "wedo-1": {
+  "asks": {"n": 5, "2": "1 part is colored. How many more make three fourths?"},
   "goal": "We find: three fourths of the bar, and color it.",
   "steps": [
    "Count the equal parts of the bar: 4.",
@@ -196,6 +206,7 @@
   "answer": "Color any 3 of the 4 parts of the bar."
  },
  "wedo-2": {
+  "asks": {"n": 4, "2": "What fraction is 2 of 4 equal parts?"},
   "goal": "We decide: is Khawla right that this is three fourths?",
   "steps": [
    "Count the equal parts: 4.",
@@ -212,6 +223,7 @@
   "answer": "False: two fourths is shaded, not three fourths."
  },
  "wedo-3": {
+  "asks": {"n": 4, "3": "1 of the 4 cubes is blue. How many are red?"},
   "goal": "We find: how many of the 4 cubes are red.",
   "steps": [
    "Count all the cubes: 4.",
@@ -243,6 +255,7 @@
   "fill": ["3"]
  },
  "youdo-0": {
+  "asks": {"n": 3, "1": "How many of the 4 equal parts are shaded?"},
   "goal": "We find: how many fourths are shaded.",
   "steps": [
    "Count the equal parts: 4. They are fourths.",
@@ -258,6 +271,7 @@
   "answer": "3 fourths are shaded."
  },
  "youdo-1": {
+  "asks": {"n": 4, "1": "How many parts do we color for three fourths?"},
   "goal": "We find: three fourths of the square, and color it.",
   "steps": [
    "Count the equal parts of the square: 4.",
@@ -274,6 +288,7 @@
   "answer": "Color any 3 of the 4 parts of the square."
  },
  "youdo-2": {
+  "asks": {"n": 4, "2": "How much do 4 fourths make?"},
   "goal": "We find: how much is shaded.",
   "steps": [
    "Count the equal parts: 4.",
@@ -290,6 +305,7 @@
   "answer": "One whole is shaded."
  },
  "youdo-3": {
+  "asks": {"n": 5, "1": "Are the parts of B equal?"},
   "goal": "We find: all the shapes that show three fourths.",
   "steps": [
    "A: 4 equal parts, 3 shaded. Circle A.",
@@ -307,6 +323,7 @@
   "answer": "Circle A and C."
  },
  "youdo-4": {
+  "asks": {"n": 4, "2": "What is the name for 3 of 4 equal parts?"},
   "goal": "We find: how much of the triangle is shaded.",
   "steps": [
    "Count the equal parts of the triangle: 4.",
@@ -323,6 +340,7 @@
   "answer": "Three fourths is shaded."
  },
  "youdo-5": {
+  "asks": {"n": 5, "3": "Where do we write the 3: top or bottom?"},
   "goal": "We find: the fraction that is shaded.",
   "steps": [
    "Count the equal parts: 4.",
@@ -340,6 +358,7 @@
   "answer": "3/4 is shaded."
  },
  "youdo-6": {
+  "asks": {"n": 4, "1": "The tower has 4 cubes. How many cubes are three fourths?"},
   "goal": "We find: 4 ways that work.",
   "steps": [
    "The tower has 4 equal cubes.",
@@ -355,9 +374,10 @@
    "to a new place each time."
   ],
   "answer": "Move the yellow cube to a new place each time. There are only 4 ways. The yellow cube moves.",
-  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, {"k": "own", "marks": [["paint", "M65.0 4h60v60h-60z", "y"], ["paint", "M65.0 64h60v60h-60z", "g"], ["paint", "M65.0 124h60v60h-60z", "g"], ["paint", "M65.0 184h60v60h-60z", "g"], ["paint", "M215.0 4h60v60h-60z", "g"], ["paint", "M215.0 64h60v60h-60z", "y"], ["paint", "M215.0 124h60v60h-60z", "g"], ["paint", "M215.0 184h60v60h-60z", "g"], ["paint", "M365.0 4h60v60h-60z", "g"], ["paint", "M365.0 64h60v60h-60z", "g"], ["paint", "M365.0 124h60v60h-60z", "y"], ["paint", "M365.0 184h60v60h-60z", "g"], ["paint", "M515.0 4h60v60h-60z", "g"], ["paint", "M515.0 64h60v60h-60z", "g"], ["paint", "M515.0 124h60v60h-60z", "g"], ["paint", "M515.0 184h60v60h-60z", "y"]]}]}
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own", "marks": [["t", 95, 33.8, "1", "k", 30], ["t", 95, 94.2, "2", "k", 30], ["t", 95, 152.8, "3", "k", 30], ["t", 95, 213.2, "4", "k", 30]]}, {"k": "own", "marks": [["paint", "M65.0 64h60v60h-60z", "g"], ["paint", "M65.0 124h60v60h-60z", "g"], ["paint", "M65.0 184h60v60h-60z", "g"]]}, {"k": "own", "marks": [["paint", "M65.0 4h60v60h-60z", "y"], ["paint", "M65.0 64h60v60h-60z", "g"], ["paint", "M65.0 124h60v60h-60z", "g"], ["paint", "M65.0 184h60v60h-60z", "g"]]}, {"k": "own", "marks": [["paint", "M65.0 4h60v60h-60z", "y"], ["paint", "M65.0 64h60v60h-60z", "g"], ["paint", "M65.0 124h60v60h-60z", "g"], ["paint", "M65.0 184h60v60h-60z", "g"], ["paint", "M215.0 4h60v60h-60z", "g"], ["paint", "M215.0 64h60v60h-60z", "y"], ["paint", "M215.0 124h60v60h-60z", "g"], ["paint", "M215.0 184h60v60h-60z", "g"], ["paint", "M365.0 4h60v60h-60z", "g"], ["paint", "M365.0 64h60v60h-60z", "g"], ["paint", "M365.0 124h60v60h-60z", "y"], ["paint", "M365.0 184h60v60h-60z", "g"], ["paint", "M515.0 4h60v60h-60z", "g"], ["paint", "M515.0 64h60v60h-60z", "g"], ["paint", "M515.0 124h60v60h-60z", "g"], ["paint", "M515.0 184h60v60h-60z", "y"]]}]}
  },
  "youdo-7": {
+  "asks": {"n": 4, "1": "Check: are the parts the same size?"},
   "goal": "We find: the word that says why Ahmed is wrong.",
   "steps": [
    "Look at the parts of Ahmed's shape.",
@@ -437,6 +457,7 @@
   "answer": "10 more than 34 is 44."
  },
  "youdo-8": {
+  "asks": {"n": 4, "2": "What fraction is 1 of 4 equal parts?"},
   "goal": "We decide: is Noor right that this is three fourths?",
   "steps": [
    "Count the equal parts: 4.",
@@ -453,6 +474,7 @@
   "answer": "False: one fourth is shaded, not three fourths."
  },
  "youdo-9": {
+  "asks": {"n": 4, "3": "There are 4 cubes and 1 is blue. How many are green?"},
   "goal": "We find: how many of the 4 cubes are green.",
   "steps": [
    "Count all the cubes: 4.",
@@ -472,6 +494,7 @@
   ]
  },
  "youdo-10": {
+  "asks": {"n": 4, "1": "How many of the 4 parts do we color?"},
   "goal": "We find: one that works.",
   "steps": [
    "Draw a circle. Draw 1 line down and 1 line across the middle.",
@@ -486,6 +509,6 @@
    "Both shapes show three fourths."
   ],
   "answer": "Both shapes show three fourths. Check: 4 equal parts, 3 colored, 1 not colored.",
-  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, {"k": "own", "marks": [["paint", "M157 115L157 27A88 88 0 0 1 245 115z", "g"], ["paint", "M157 115L245 115A88 88 0 0 1 157 203z", "g"], ["paint", "M157 115L157 203A88 88 0 0 1 69 115z", "g"], ["oval", 69.0, 27.0, 176, 176, "k"], ["line", 69.0, 115.0, 245.0, 115.0, "k"], ["line", 157.0, 27.0, 157.0, 203.0, "k"], ["paint", "M353.0 70h65.0v90h-65.0z", "g"], ["paint", "M418.0 70h65.0v90h-65.0z", "g"], ["paint", "M483.0 70h65.0v90h-65.0z", "g"], ["path", "M353 70h65v90h-65zM418 70h65v90h-65zM483 70h65v90h-65zM548 70h65v90h-65z", "k"]]}]}
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own", "marks": [["oval", 69.0, 27.0, 176, 176, "k"], ["line", 69.0, 115.0, 245.0, 115.0, "k"], ["line", 157.0, 27.0, 157.0, 203.0, "k"]]}, {"k": "own", "marks": [["paint", "M157 115L157 27A88 88 0 0 1 245 115z", "g"], ["paint", "M157 115L245 115A88 88 0 0 1 157 203z", "g"], ["paint", "M157 115L157 203A88 88 0 0 1 69 115z", "g"], ["oval", 69.0, 27.0, 176, 176, "k"], ["line", 69.0, 115.0, 245.0, 115.0, "k"], ["line", 157.0, 27.0, 157.0, 203.0, "k"]]}, {"k": "own", "marks": [["paint", "M157 115L157 27A88 88 0 0 1 245 115z", "g"], ["paint", "M157 115L245 115A88 88 0 0 1 157 203z", "g"], ["paint", "M157 115L157 203A88 88 0 0 1 69 115z", "g"], ["oval", 69.0, 27.0, 176, 176, "k"], ["line", 69.0, 115.0, 245.0, 115.0, "k"], ["line", 157.0, 27.0, 157.0, 203.0, "k"], ["paint", "M353.0 70h65.0v90h-65.0z", "g"], ["paint", "M418.0 70h65.0v90h-65.0z", "g"], ["paint", "M483.0 70h65.0v90h-65.0z", "g"], ["path", "M353 70h65v90h-65zM418 70h65v90h-65zM483 70h65v90h-65zM548 70h65v90h-65z", "k"]]}, {"k": "own", "marks": [["paint", "M157 115L157 27A88 88 0 0 1 245 115z", "g"], ["paint", "M157 115L245 115A88 88 0 0 1 157 203z", "g"], ["paint", "M157 115L157 203A88 88 0 0 1 69 115z", "g"], ["oval", 69.0, 27.0, 176, 176, "k"], ["line", 69.0, 115.0, 245.0, 115.0, "k"], ["line", 157.0, 27.0, 157.0, 203.0, "k"], ["paint", "M353.0 70h65.0v90h-65.0z", "g"], ["paint", "M418.0 70h65.0v90h-65.0z", "g"], ["paint", "M483.0 70h65.0v90h-65.0z", "g"], ["path", "M353 70h65v90h-65zM418 70h65v90h-65zM483 70h65v90h-65zM548 70h65v90h-65z", "k"]]}]}
  }
 }

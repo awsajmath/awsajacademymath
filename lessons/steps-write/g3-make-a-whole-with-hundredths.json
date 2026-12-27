@@ -1,5 +1,6 @@
 {
  "warm-2": {
+  "asks": {"n": 3, "1": "Count on from 25 dh. What numbers do you say?"},
   "goal": "We find: the total of 25 dh, 25 dh, 10 dh and 5 dh.",
   "steps": [
    "Start with the biggest coin: 25 dh.",
@@ -30,6 +31,7 @@
   "answer": "0.7 + 0.3 = 1."
  },
  "ido-0": {
+  "asks": {"n": 4, "3": "What decimal is shaded? What decimal is not shaded?"},
   "goal": "We find: how much is shaded and how much more fills the whole.",
   "steps": [
    "The square is 1 whole: 100 small squares.",
@@ -62,6 +64,7 @@
   "answer": "40/100 + 60/100 = 1."
  },
  "wedo-0": {
+  "asks": {"n": 4, "3": "How many hundredths on each side make 1 whole?"},
   "goal": "We find: the hundredths on the left and on the right.",
   "steps": [
    "100 beads are 1 whole: each bead is 1 hundredth.",
@@ -126,6 +129,7 @@
   "keep": [{"k": "gk", "p": [["bar", [["", [[100, "100 cm", "r"]]]], {"top": "1 m"}], ["eq", "1 cm = 0.01 m", 32]]}, {"k": "gk", "p": [["bar", [["", [[36, "36 cm", "r"], [22, "22 cm", "b"], [42, "?", "e"]]]], {"top": "100 cm"}], ["eq", "36 + 22 = {b:58} cm", 32]]}, {"k": "gk", "p": [["nl", 50, 100, 10, {"j": [[58, 100, "+?"]], "m": {"58": "r", "100": "k"}, "l": [50, 70, 80, 90]}], ["eq", "58 + [?] = 100", 32]]}, {"k": "gk", "p": [["bar", [["", [[58, "58 cm", "p"], [42, "42 cm", "b"]]]], {"top": "100 cm = 1 m"}], ["eq", "42 cm = {b:0.42} m", 36]]}]
  },
  "youdo-0": {
+  "asks": {"n": 4, "3": "Which two decimals make this 1 whole?"},
   "goal": "We find: the shaded part and the white part as decimals.",
   "steps": [
    "The square is 1 whole: 100 small squares.",
@@ -157,6 +161,7 @@
   "answer": "75 + 25 = 100 and 0.75 + 0.25 = 1."
  },
  "youdo-3": {
+  "asks": {"n": 4, "3": "How many hundredths go with 19 to make 100?"},
   "goal": "We find: ? + 0.19 = 1 and ? + 0.01 = 1.",
   "steps": [
    "0.19 is 19 hundredths. 1 whole is 100 hundredths.",
@@ -209,6 +214,7 @@
   "keep": [{"k": "sq100", "n": 34, "names": ["0.34"]}, {"k": "sq100", "n": 34, "names": ["100 squares"]}, {"k": "line", "lo": 0, "hi": 100, "step": 10, "lab": 1, "pts": [[34, "34", "r"]], "jumps": [[34, 40, "+6"], [40, 50, "+10"], [50, 60, "+10"], [60, 70, "+10"], [70, 80, "+10"], [80, 90, "+10"], [90, 100, "+10"]]}, [{"k": "sq100", "n": 34, "n2": 66}, {"k": "eq", "rows": ["0.34 + 0.66 = 1", "34/100 + 66/100 = 1"], "size": 30}]]
  },
  "youdo-2": {
+  "asks": {"n": 4, "2": "How can we find the part that is not shaded?"},
   "goal": "We find: how much is shaded and how much more fills the whole.",
   "steps": [
    "The square is 1 whole: 100 small squares.",
@@ -226,6 +232,7 @@
   "note": "The numbers are only in the picture; they are taken from the guide and key."
  },
  "youdo-4": {
+  "asks": {"n": 4, "2": "How can we find the hundredths on the right?"},
   "goal": "We find: the beads on each side as decimals that make 1.",
   "steps": [
    "100 beads are 1 whole: each bead is 1 hundredth.",
@@ -293,6 +300,7 @@
   "answer": "No. 0.8 is 80 hundredths, so 0.8 + 0.2 = 1."
  },
  "pre-2": {
+  "asks": {"n": 4, "3": "10 columns of 10 small squares: how many hundredths?"},
   "goal": "We find: how many hundredths make 1 whole.",
   "steps": [
    "The hundred square is 1 whole.",
@@ -324,6 +332,7 @@
   "answer": "15 ÷ 3 = 5."
  },
  "warm-1": {
+  "asks": {"n": 4, "1": "The short hand is past which number: 8 or 9?"},
   "goal": "We find: what time the clock shows.",
   "steps": [
    "Count in 5s from 12 to the long hand: 5, 10, 15.",

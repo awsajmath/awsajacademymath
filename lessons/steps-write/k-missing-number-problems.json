@@ -1,5 +1,6 @@
 {
  "warm-0": {
+  "asks": {"n": 3, "2": "How many counters did we touch?"},
   "goal": "We find: how many counters?",
   "steps": [
    "Touch each counter once.",
@@ -14,6 +15,7 @@
   "answer": "There are 8 counters."
  },
  "warm-1": {
+  "asks": {"n": 4, "2": "Which line goes further?"},
   "goal": "We find: which line is longer?",
   "steps": [
    "The left ends line up.",
@@ -45,6 +47,7 @@
   "answer": "The next number is 70."
  },
  "warm-3": {
+  "asks": {"n": 4, "3": "What is 10 more than 80?"},
   "goal": "We find: the number the arrow is on.",
   "steps": [
    "Each big step on the line is 10.",
@@ -85,6 +88,7 @@
   "answer": "1 less than 6 is 5."
  },
  "pre-1": {
+  "asks": {"n": 3, "1": "What is 2 more than 4?"},
   "goal": "We find: 4 red and 2 yellow. How many in all?",
   "steps": [
    "Count the red: 4.",
@@ -99,6 +103,7 @@
   "answer": "There are 6 in all."
  },
  "pre-2": {
+  "asks": {"n": 3, "1": "What is 3 more than 4?"},
   "goal": "We find: the parts are 3 and 4. Which is the whole: 3, 7 or 4?",
   "steps": [
    "The parts are 3 and 4.",
@@ -133,6 +138,7 @@
   "seePics": [{"k": "gk", "p": ["t", "Find how many birds flew away.", "k", 26]}, {"k": "story", "nums": ["8", "6"], "q": "Find how many birds flew away."}, {"k": "bar", "rows": [{"parts": [[2, "?", "o", "d"], [6, "6", "r"]], "top": "8"}]}, [{"k": "bar", "rows": [{"parts": [[2, "?", "o", "d"], [6, "6", "r"]], "top": "8"}]}, {"k": "eq", "rows": ["8 − 6 = ?"]}], [{"k": "bar", "rows": [{"parts": [[2, "?", "o", "d"], [6, "6", "r"]], "top": "8"}]}, {"k": "eq", "rows": ["8 − 6 = ?"]}]]
  },
  "ido-1": {
+  "asks": {"n": 4, "1": "How many jumps from 3 to 9?"},
   "goal": "We find: 3 + ? = 9 on the number line",
   "steps": [
    "Start on 3.",
@@ -148,6 +154,7 @@
   "answer": "The missing number is 6."
  },
  "wedo-0": {
+  "asks": {"n": 3, "1": "How many jumps from 3 to 8?"},
   "goal": "We find: 3 frogs, now 8. How many jumped in?",
   "steps": [
    "First there are 3 frogs. That is a part.",
@@ -165,6 +172,7 @@
   "answer": "5 frogs jumped in."
  },
  "wedo-1": {
+  "asks": {"n": 4, "2": "How many more from 5 to 9?"},
   "goal": "We find: ? + 5 = 9",
   "steps": [
    "The whole is 9. One part is 5.",
@@ -181,6 +189,7 @@
   "answer": "The missing part is 4."
  },
  "wedo-2": {
+  "asks": {"n": 5, "1": "Can a part be bigger than the whole?"},
   "goal": "We decide: 5 + ? = 9. Majid says the missing number is 14. True or false?",
   "steps": [
    "The whole is 9.",
@@ -199,6 +208,7 @@
   "answer": "It is false. The missing number is 4."
  },
  "wedo-3": {
+  "asks": {"n": 5, "1": "Is 8 a part or the whole?"},
   "goal": "We find: Esraa's number. Esraa adds 3 and gets 8.",
   "steps": [
    "Esraa adds 3 and gets 8.",
@@ -216,6 +226,7 @@
   "answer": "Esraa's number is 5."
  },
  "youdo-0": {
+  "asks": {"n": 4, "2": "How many more from 3 to 5?"},
   "goal": "We find: 3 + ? = 5",
   "steps": [
    "The whole is 5. One part is 3.",
@@ -251,6 +262,7 @@
   "seePics": [{"k": "gk", "p": ["t", "Find how many apples were eaten.", "k", 26]}, {"k": "story", "nums": ["6", "4"], "q": "Find how many apples were eaten."}, {"k": "bar", "rows": [{"parts": [[2, "?", "o", "d"], [4, "4", "r"]], "top": "6"}]}, [{"k": "bar", "rows": [{"parts": [[2, "?", "o", "d"], [4, "4", "r"]], "top": "6"}]}, {"k": "eq", "rows": ["6 − 4 = ?"]}], [{"k": "bar", "rows": [{"parts": [[2, "?", "o", "d"], [4, "4", "r"]], "top": "6"}]}, {"k": "eq", "rows": ["6 − 4 = ?"]}]]
  },
  "youdo-2": {
+  "asks": {"n": 4, "1": "How many jumps from 4 to 10?"},
   "goal": "We find: 4 + ? = 10 on the number line",
   "steps": [
    "Start on 4.",
@@ -355,6 +367,7 @@
   "seePics": [{"k": "gk", "p": ["t", "Find how many birds flew away.", "k", 26]}, {"k": "story", "nums": ["9", "7"], "q": "Find how many birds flew away."}, {"k": "bar", "rows": [{"parts": [[2, "?", "o", "d"], [7, "7", "r"]], "top": "9"}]}, [{"k": "bar", "rows": [{"parts": [[2, "?", "o", "d"], [7, "7", "r"]], "top": "9"}]}, {"k": "eq", "rows": ["9 − 7 = ?"]}], [{"k": "bar", "rows": [{"parts": [[2, "?", "o", "d"], [7, "7", "r"]], "top": "9"}]}, {"k": "eq", "rows": ["9 − 7 = ?"]}]]
  },
  "youdo-5": {
+  "asks": {"n": 5, "3": "How many more from 4 to 7?"},
   "goal": "We find: Dana's number. Dana adds 4 and gets 7.",
   "steps": [
    "Dana adds 4 and gets 7.",
@@ -386,6 +399,6 @@
    "8 − 3 = 5"
   ],
   "answer": "8 − 3 = 5 · 6 − 1 = 5. 7 − 2, 9 − 4 and 10 − 5 also work.",
-  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["8 − ? = 5"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["8 − ? = 5"]}], [{"k": "own"}, {"k": "eq", "rows": ["8 − ? = 5"]}], {"k": "own"}, [{"k": "own", "marks": [["path", "M491.6 127Q405.8 -53 320 127M320 127L319.06 110.03M320 127L333.78 117.04", "r"], ["t", 421.8, 17, "−3", "r", 26], ["path", "M377.2 127Q348.6 67 320 127M320 127L323.97 110.47M320 127L336.06 121.41", "b"], ["t", 300.6, 77, "−1", "b", 26]]}, {"k": "eq", "rows": ["8 − 3 = 5", "6 − 1 = 5"]}]]}
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["8 − ? = 5"]}]]], "write": [[{"k": "own", "marks": [["ring", 468.7, 149.1, 46.2, 35.5]]}, {"k": "eq", "rows": ["8 − ? = 5"]}], [{"k": "own", "marks": [["path", "M491.6 127Q405.8 -53 320 127M320 127L319.06 110.03M320 127L333.78 117.04", "r"], ["t", 421.8, 17, "−3", "r", 26]]}, {"k": "eq", "rows": ["8 − ? = 5"]}], [{"k": "own", "marks": [["path", "M491.6 127Q405.8 -53 320 127M320 127L319.06 110.03M320 127L333.78 117.04", "r"], ["t", 421.8, 17, "−3", "r", 26]]}, {"k": "eq", "rows": ["8 − ? = 5"]}], [{"k": "own", "marks": [["path", "M491.6 127Q405.8 -53 320 127M320 127L319.06 110.03M320 127L333.78 117.04", "r"], ["t", 421.8, 17, "−3", "r", 26], ["path", "M377.2 127Q348.6 67 320 127M320 127L323.97 110.47M320 127L336.06 121.41", "b"], ["t", 300.6, 77, "−1", "b", 26]]}, {"k": "eq", "rows": ["8 − 3 = 5", "6 − 1 = 5"]}]]}
  }
 }
