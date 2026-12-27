@@ -442,5 +442,20 @@
   }
   // the one color of all the cubes and counters on the slide ('' = there are more, or none)
   function hue() { const S = read(); if (!S) return ''; const a = [S.disc, S.cube].flat(), L = a.length ? a : byColor(S.like); return L.length && L.every(q => q.n && q.n === L[0].n) ? L[0].c : ''; }
-  window.AwsajSlide = { hue, art, has, solid, things, shapes, shapeCol, oneOf, instead, others, story, FLAT, found, oneKind, kindFor, eachOf, setCol, main, icons, colorOf, name, read, learn, paint, words, label, PAINT, flat, barsOf: bars, tint, dark, light, circles, pieces, solidCol, longs: n => { const S = read(); return S ? longs(S, n) : []; }, match, cut };
+  // the one color of everything on the slide (a row of blue flags), '' = there are more
+  function tone() { const S = read(); if (!S || !S.T.length) return ''; return S.T.every(t => t.n === S.T[0].n) ? S.T[0].c : ''; }
+  // a clock face with I to XII on the slide: the tool's clock has them too
+  const ROMAN = ['', 'I', 'II', 'III', 'IV', 'V', 'VI', 'VII', 'VIII', 'IX', 'X', 'XI', 'XII'];
+  function hour(k) { const S = read(); if (S && S.roman == null) S.roman = S.S.some(v => { const t = [...v.querySelectorAll('text')].map(e => e.textContent.trim()); return t.includes('XII') && t.includes('VI') && t.includes('IX'); }); return S && S.roman ? ROMAN[k] : String(k); }
+  // the colors of the slide's bar graph, by the names under its bars; null = no such graph
+  function barCols(names) {
+    const S = read(); if (!S || names.length < 2) return null; const lc = t => String(t).trim().toLowerCase();
+    for (const v of S.S) {
+      const X = [...v.querySelectorAll('text')].map(e => ({ t: lc(e.textContent), b: e.getBoundingClientRect() })), B = [...v.querySelectorAll('rect')].map(e => ({ c: hex(getComputedStyle(e).fill), b: e.getBoundingClientRect() })).filter(q => q.c && q.c !== '#ffffff' && q.b.height > q.b.width * .15);
+      const L = names.map(n => X.find(q => q.t === lc(n))); if (L.some(q => !q) || Math.max(...L.map(q => q.b.top)) - Math.min(...L.map(q => q.b.top)) > 8) continue;
+      const C = L.map(q => { const x = q.b.left + q.b.width / 2, f = B.filter(z => x > z.b.left && x < z.b.right && z.b.bottom <= q.b.top + 4 && q.b.top - z.b.bottom < 40); return f.length === 1 ? f[0].c : ''; }); if (C.every(c => name(c))) return C;
+    }
+    return null;
+  }
+  window.AwsajSlide = { hue, tone, hour, barCols, art, has, solid, things, shapes, shapeCol, oneOf, instead, others, story, FLAT, found, oneKind, kindFor, eachOf, setCol, main, icons, colorOf, name, read, learn, paint, words, label, PAINT, flat, barsOf: bars, tint, dark, light, circles, pieces, solidCol, longs: n => { const S = read(); return S ? longs(S, n) : []; }, match, cut };
 })();

@@ -3915,6 +3915,25 @@
      "why": "the slide's own things and place"
     }
    ]
+  },
+  {
+   "q": "youdo-6",
+   "pre": "a-best=\"[{&quot;k&quot;: &quot;tenframe&quot;, &quot;count&quot;: 5}]\"></div><h5>Teacher words</h5><p>“5 is still 5 when we move the shells.”</p><h5>More ideas</h5><p>4 and 1 also works.</p></details>",
+   "post": "",
+   "items": [
+    {
+     "old": {
+      "k": "counters",
+      "n": 12,
+      "rows": 6
+     },
+     "new": {
+      "k": "counters",
+      "n": 5
+     },
+     "why": "5 shells to put in 2 groups, not 12 counters"
+    }
+   ]
   }
  ],
  "pk-represent-maps-with-models": [
