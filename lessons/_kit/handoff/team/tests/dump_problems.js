@@ -1,4 +1,5 @@
 // dump: every matched problem of every lesson, as the player holds it. node dump2.js part/of
+require('./teacher_view.js');
 const {chromium}=require('/opt/node22/lib/node_modules/playwright'),fs=require('fs');const ROOT='/home/claude/awsajacademymath/lessons/';
 const M=JSON.parse(fs.readFileSync(ROOT+'player/regen_matches.json')).lessons;const [a,n]=(process.argv[2]||'1/1').split('/').map(Number);let ds=fs.readdirSync(ROOT).filter(d=>/^(pk|k|g[1-5])-/.test(d)&&fs.existsSync(ROOT+d+'/index.html'));if(process.argv[3])ds=ds.filter(d=>new RegExp(process.argv[3]).test(d));ds=ds.filter((d,i)=>i%n===a-1);
 (async()=>{const b=await chromium.launch();let p=await b.newPage({viewport:{width:1366,height:768}});const out=fs.createWriteStream(`/tmp/ns/dump/${a}.jsonl`);let k=0;
