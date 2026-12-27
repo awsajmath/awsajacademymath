@@ -1,6 +1,6 @@
 /* The Catch-up path on a strand page (Tim, 25 Dec 2026: "Yes, all strands"; mockup site-audit-25dec/mockups/04-catch-up-path):
    a third view beside the Short path and the Full path. Only the most important lessons, about 15 minutes each: one Make it
-   and See it, 4 problems, a 2 question check. Pass: go on. Not yet: open the full lesson.
+   and See it, 3 or 4 problems, a 2 question check. Pass: go on. Not yet: open the full lesson.
    Data: catchup.json (lessons and problems). Ticks: ../player/catchstore.js (the group's, on this computer only).
    The lesson: ../player/catchup.js (#catch=<strand> on the lesson's address). The paper: catchup-paper.html.
    Loaded and drawn by pathway.js: window.AwsajCatchup.draw(box, { s, by, root, data }). An address #catch=<grade> on the strand
@@ -46,7 +46,7 @@
       return `<section class="cu-sec" data-cu-grade="${gr}"><h3><i style="background:${COL[gr][0]}"></i>${NAME[gr]}<small>${plural(X.length, 'lesson')}${d ? ' · ' + d + ' passed' : ''}</small></h3><ol class="cu-list">${X.map(x => card(o, x, no(x), now)).join('')}</ol></section>`; };
     const before = grades.filter(x => S().ORDER.indexOf(x) < fi);
     const who = gs.length > 1 ? `<label>Group <select data-cu-group>${gs.map(x => `<option value="${esc(x.id)}"${g && x.id === g.id ? ' selected' : ''}>${esc(x.name)}</option>`).join('')}</select></label>` : g ? `<span class="cu-who">Group <b>${esc(g.name)}</b></span>` : '';
-    box.innerHTML = `<div class="cu-rule"><p><b>Each lesson, about 15 minutes:</b> <span>Make it and See it</span><i>›</i><span>4 problems</span><i>›</i><span>2 question check</span></p><p><b class="y">Pass?</b> Go on. <b class="n">Not yet?</b> Open the full lesson.</p></div>` +
+    box.innerHTML = `<div class="cu-rule"><p><b>Each lesson, about 15 minutes:</b> <span>Make it and See it</span><i>›</i><span>3 or 4 problems</span><i>›</i><span>2 question check</span></p><p><b class="y">Pass?</b> Go on. <b class="n">Not yet?</b> Open the full lesson.</p></div>` +
       `<div class="cu-bar">${who}<label>Start at <select data-cu-start-grade>${grades.map(x => `<option value="${x}"${x === from ? ' selected' : ''}>${NAME[x]}</option>`).join('')}</select></label>` +
       `<span class="cu-pg"><b data-cu-done>${done} of ${mine.length}</b> passed<i class="cu-pb"><i style="width:${mine.length ? Math.round(100 * done / mine.length) : 0}%"></i></i></span>${now ? '' : '<b class="cu-all">Every lesson is passed. Give the strand retest.</b>'}</div>` +
       grades.filter(x => !before.includes(x)).map(sec).join('') +

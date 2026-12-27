@@ -163,7 +163,7 @@
   "pre-2": {"k": 2, "ask": "What is 1 more ten than 80?", "n": 3, "step": "So 80, 90, 100. The missing numbers are 90 and 100.", "w": "e378eaaa"},
   "wedo-3": {"k": 2, "ask": "How many tens are 2 tens and 9 tens?", "n": 4, "step": "Check 20 + 90. 2 tens + 9 tens = 11 tens.", "w": "76e5ee32"},
   "youdo-4": {"k": 1, "ask": "What is 2 + 7?", "n": 4, "step": "Check 20 + 70. 2 + 7 = 9, not 10. False.", "w": "f25249a6"},
-  "youdo-7": {"k": 2, "ask": "Which other pairs of numbers make 10?", "n": 4, "step": "Find 2 more bonds to 10: 5 + 5 and 7 + 3.", "w": "85169810"},
+  "youdo-7": {"k": 1, "ask": "If 2 + 3 + 5 = 10, which tens make 100?", "n": 4, "step": "Make each number tens: 20, 30 and 50.", "w": "93cbe6fd"},
   "youdo-8": {"k": 1, "ask": "How many tens are 5 tens and 6 tens?", "n": 4, "step": "Check 50 + 60. 5 tens + 6 tens = 11 tens.", "w": "1e9510ea"}
  },
  "g1-calculate-with-money": {
@@ -1028,7 +1028,7 @@
  "g1-four-operations-with-volume-and-capacity": {
   "wedo-3": {"k": 2, "ask": "1 ten is left. How do we share it into 2 cups?", "n": 4, "step": "Share the last ten: 5 and 5. Each cup has 10 + 5.", "w": "071b6e78"},
   "youdo-9": {"k": 1, "ask": "50 is 5 tens. How many tens can each cup get?", "n": 4, "step": "50 is 5 tens. Give each cup 2 tens.", "w": "0831bbe4"},
-  "youdo-10": {"k": 1, "ask": "We have 10 L. How much more makes 20 L?", "n": 4, "step": "I need 10 L more.", "w": "0a3be33e"}
+  "youdo-10": {"k": 1, "ask": "How many 2s make 10?", "n": 4, "step": "Count in 2s to 10: 2, 4, 6, 8, 10.", "w": "2055620f"}
  },
  "g1-hours-in-a-day": {
   "pre-0": {"k": 1, "ask": "Which hand shows the hour? Where does it point?", "n": 3, "step": "The short hand points to 8. That is the hour.", "w": "318df822"},
@@ -1083,7 +1083,7 @@
   "youdo-3": {"k": 1, "ask": "How many 10s do we write for 3 groups?", "n": 3, "step": "Write one 10 for each group: 3 numbers.", "w": "0fedf140"},
   "youdo-2": {"k": 2, "ask": "How do we write 4 groups of 2 with ×?", "n": 3, "step": "So 2 + 2 + 2 + 2 is 4 × 2.", "w": "b16d86fd"},
   "youdo-4": {"k": 2, "ask": "Share 12 into 3 equal groups. How many are in each?", "n": 5, "step": "Share 12 into 3 equal groups: 4 in each.", "w": "ed2616b2"},
-  "youdo-7": {"k": 2, "ask": "We make 8 rows with 16 dots. How many in each row?", "n": 4, "step": "8 rows with 2 in each row use all 16 too.", "w": "95734525"},
+  "youdo-7": {"k": 2, "ask": "How many dots are in each group?", "n": 4, "step": "There are 4 dots in each group.", "w": "d3528be5"},
   "exit-1": {"k": 1, "ask": "How many groups of 2 are there?", "n": 3, "step": "Count the jumps: 5. That is 5 groups of 2.", "w": "dcf8106b"}
  },
  "g1-introduction-to-parts-and-whole": {
@@ -2034,7 +2034,7 @@
   "youdo-5": {"k": 2, "ask": "We counted to the line. Where does the new vertex go?", "n": 5, "step": "Count the same number on the other side. Mark the new vertex. Do the same for each vertex.", "w": "79a26f38"},
   "youdo-7": {"k": 3, "ask": "The halves match. How far from the line is the other dot?", "n": 5, "step": "The dot on the other side is 2 squares from the line too.", "w": "249b11f7"},
   "youdo-8": {"k": 3, "ask": "Which fold fits every shape?", "n": 5, "step": "Now fold each shape left over right. The halves fit every time.", "w": "ba1331ea"},
-  "youdo-9": {"k": 1, "ask": "The rectangle is 4 squares wide. Where is the middle line?", "n": 4, "step": "Draw a line down the middle: 2 squares on each side.", "w": "57247e4b"}
+  "youdo-9": {"k": 0, "ask": "How far does the top side go on each side?", "n": 4, "step": "Look at the top side. It goes 2 squares out on each side.", "w": "1b719a9a"}
  },
  "g1-word-problems-how-many-more-how-many-fewer": {
   "warm-1": {"k": 1, "ask": "Which is more: 6 tens or 4 tens?", "n": 3, "step": "6 tens is more than 4 tens.", "w": "8b7a522e"},
@@ -2050,7 +2050,7 @@
  "g1-word-problems-put-together-and-take-apart": {
   "ido-2": {"k": 3, "ask": "Pick 3 for the first part. What is the other part?", "n": 4, "step": "So one way is 3 + 7 = 10. There are more ways.", "w": "531f03ce"},
   "wedo-2": {"k": 2, "ask": "We picked the first part. How do we find the other part?", "n": 4, "step": "Count on from that number to 8. That is the other part.", "w": "34e9d23e"},
-  "youdo-3": {"k": 3, "ask": "Put 5 cars in the box. How many are on the floor?", "n": 4, "step": "So one way is 5 + 6 = 11. There are more ways.", "w": "4a02ee3a"},
+  "youdo-3": {"k": 1, "ask": "How many more make 11?", "n": 4, "step": "Count on to 11: 5 more.", "w": "70c2d5ac"},
   "youdo-7": {"k": 1, "ask": "14 is the whole. Can the girls be more than 14?", "n": 4, "step": "Hamad added the 2 numbers. A part cannot be more than 14.", "w": "46b6e4ae"},
   "youdo-8": {"k": 3, "ask": "Put 4 shells in one jar. How many in the other jar?", "n": 4, "step": "So one way is 4 + 9 = 13. There are more ways.", "w": "13cfd4ab"}
  },

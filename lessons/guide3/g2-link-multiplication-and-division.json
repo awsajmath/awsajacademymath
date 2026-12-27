@@ -192,11 +192,11 @@
   },
   {
    "n": 22,
-   "say": "Work out 40 × 3 first, then 40 × 30.",
-   "ask": "Why is Amir wrong?",
+   "say": "Multiplication and division use the same array.",
+   "ask": "How many tens are in each row?",
    "look_for": {
-    "right": "120; 1,200. Both numbers are 10 times bigger, so the answer is 100 times bigger.",
-    "mistake": "Says 40 × 30 = 120: adds one zero, not two."
+    "right": "2 × 30 = 60 · 60 ÷ 2 = 30. Any equal rows work. 3 rows of 4 tens: 3 × 40 = 120.",
+    "mistake": "Counts each counter as 1, not as 10."
    }
   },
   {

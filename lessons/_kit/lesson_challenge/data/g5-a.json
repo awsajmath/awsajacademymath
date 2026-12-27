@@ -754,25 +754,26 @@
  "g5-area-of-a-triangle-counting-squares": {
   "e": {
    "mode": "add",
-   "p": "A triangle has full squares and half squares. Its area is 7 square cm. Find 3 ways.",
+   "p": "A triangle is half of a square. Its area is less than 20 square cm. Find 3 ways.",
    "lines": [
-    "{5} full + {4} half = 7 square cm",
-    "{6} full + {2} half = 7 square cm",
-    "{4} full + {6} half = 7 square cm"
+    "Square: {2} × {2} = {4}. Triangle: {2}",
+    "Square: {4} × {4} = {16}. Triangle: {8}",
+    "Square: {6} × {6} = {36}. Triangle: {18}"
    ],
-   "test": "v[0]>0 and v[1]>0 and v[0]+F(v[1],2)==7",
-   "find": "[(f,14-2*f) for f in range(1,7)]",
-   "also": "Also 3 and 8, 2 and 10, or 1 and 12.",
-   "say": "2 half squares make 1 full square.",
-   "ask": "How many half squares make 2 full squares?",
-   "mistake": "Counts each half square as 1: 5 full + 2 half.",
+   "test": "v[0]==v[1] and v[0]*v[1]==v[2] and v[3]*2==v[2] and v[3]<20",
+   "find": "[s for s in range(1,20) if F(s*s,2)<20]",
+   "also": "Sides of 1, 3 and 5 cm work too, with a half square.",
+   "say": "The triangle is half of the square.",
+   "ask": "What is the area of the square?",
+   "mistake": "Gives the area of the square. Does not halve it.",
    "steps": [
-    "Pick the full squares: 5.",
-    "7 − 5 = 2 more squares.",
-    "2 squares are 4 half squares.",
-    "So 5 full and 4 half squares make 7."
+    "Pick a side for the square: 4 cm.",
+    "Find the area of the square: 4 × 4 = 16.",
+    "Halve it: 16 ÷ 2 = 8.",
+    "So the triangle is 8 square cm. That is less than 20."
    ],
-   "why": "2 halves make 1 whole square."
+   "why": "A line from corner to corner cuts a square into 2 equal triangles.",
+   "one_line": true
   }
  },
  "g5-area-of-any-triangle": {
@@ -1112,24 +1113,36 @@
  "g5-compare-and-order-any-integers": {
   "y": {
    "mode": "add",
-   "p": "Write 2 numbers with 7 digits. Both start with 3, then 4. Find 2 ways.",
+   "p": "Use all 7 cards. Make a number between 4,500,000 and 5,000,000. Find 3 ways.",
    "lines": [
-    "{3,452,000} > {3,425,000}",
-    "{3,490,100} > {3,409,100}"
+    "{4,612,589}",
+    "{4,821,569}",
+    "{4,951,268}"
    ],
-   "test": "v[0]>v[1] and v[0]//100000==34 and v[1]//100000==34",
-   "find": "[(3400000+a,3400000+b) for a in range(20000,99999,11111) for b in range(5000,99999,20000) if a>b]",
-   "also": "Check: find the first place where the digits are different.",
-   "say": "Compare from the left, one place at a time.",
-   "ask": "The first 2 digits are the same. Which place is next?",
-   "mistake": "Makes the last digits greater, not the first different digits.",
+   "draw": {
+    "cards": [
+     "1",
+     "2",
+     "4",
+     "5",
+     "6",
+     "8",
+     "9"
+    ]
+   },
+   "test": "4500000<v[0]<5000000 and sorted(str(v[0]))==['1','2','4','5','6','8','9']",
+   "find": "[(4,d) for d in (5,6,8,9)]",
+   "also": "Start with 4. The next digit is 5, 6, 8 or 9.",
+   "say": "Compare the millions first. Then the hundred thousands.",
+   "ask": "Which digit must be in the millions place?",
+   "mistake": "Starts with 5. Then the number is greater than 5,000,000.",
    "steps": [
-    "Both numbers start with 3 millions and 4 hundred thousands.",
-    "Look at the ten thousands: pick 5 and 2.",
-    "5 is greater than 2.",
-    "So 3,452,000 > 3,425,000."
+    "The millions digit must be 4.",
+    "The next digit must be 5 or more: use 6.",
+    "Put the other cards in any order: 4,612,589.",
+    "So 4,612,589 is between 4,500,000 and 5,000,000."
    ],
-   "why": "The first different digit from the left decides."
+   "why": "The greatest place decides which number is greater."
   }
  },
  "g5-compare-and-order-denominator": {
@@ -2597,25 +2610,27 @@
   "e": {
    "mode": "swap",
    "slide": 23,
-   "p": "The perimeter of a rectangle is 8a. What could the 4 sides be? Find 2 ways.",
+   "p": "The perimeter of the rectangle is 8a. What could the length and the width be? Find 2 ways.",
    "lines": [
-    "{a} + {3a} + {a} + {3a} = 8a",
-    "{2a} + {2a} + {2a} + {2a} = 8a"
+    "length 3a and width {a}",
+    "length {2a} and width {2a}"
    ],
-   "test": "v[0]==v[2] and v[1]==v[3] and (v[0],v[1]) in [('a','3a'),('3a','a'),('2a','2a')]",
-   "find": "[('a','3a'),('2a','2a')]",
+   "draw": {
+    "pic": "A rectangle with the word length above it and the word width beside it. Inside it says perimeter = 8a. Finished: 3a on the top and the bottom, a on the left and the right."
+   },
    "words": true,
-   "also": "Check: sides across from each other are equal.",
-   "say": "Opposite sides of a rectangle are equal.",
-   "ask": "What do 1 long side and 1 short side make?",
-   "mistake": "Makes 2 sides add to 8a, and forgets the other 2.",
+   "also": "1 length and 1 width always make 4a.",
+   "open": "The length and the width add to 4a.",
+   "say": "Two lengths and two widths make 8a.",
+   "ask": "How many a are in the 2 long sides?",
+   "mistake": "Writes 5a, because 3a + 5a = 8a.",
    "steps": [
-    "Half of 8a is 4a.",
-    "1 length and 1 width make 4a.",
-    "Pick a and 3a.",
-    "So the sides are a, 3a, a and 3a."
+    "The 2 long sides are 3a + 3a = 6a.",
+    "8a take away 6a leaves 2a.",
+    "The 2 short sides share 2a.",
+    "So the width is a."
    ],
-   "why": "The perimeter is all 4 sides together."
+   "why": "Sides across from each other are equal."
   }
  },
  "g5-form-ordered-pairs-from-corresponding-terms": {
@@ -2697,25 +2712,24 @@
   "e": {
    "mode": "swap",
    "slide": 29,
-   "p": "When s = 4, c = 20. What could the formula be? Find 3 ways.",
+   "p": "When s = 4, c = 20. What could the formula be? Find 2 ways.",
    "lines": [
-    "c = {3}s + {8}",
-    "c = {4}s + {4}",
+    "c = 3s + {8}",
     "c = {2}s + {12}"
    ],
-   "test": "4*v[0]+v[1]==20",
-   "find": "[(a,20-4*a) for a in range(0,6)]",
-   "also": "Also s + 16, or 5s + 0.",
-   "say": "Put 4 for s. The answer must be 20.",
-   "ask": "What is 3 × 4? How many more to 20?",
-   "mistake": "Writes 4s + 20 and does not check.",
+   "test": "v==[8] if len(v)==1 else 4*v[0]+v[1]==20 and v[1]>=0",
+   "find": "[(k,20-4*k) for k in range(1,6)]",
+   "also": "4s + 4 and 5s + 0 work too.",
+   "say": "Put 4 in for s. Then find the missing number.",
+   "ask": "What is 3 × 4? How many more make 20?",
+   "mistake": "Writes 17, because 3 + 17 = 20. 3s means 3 × s.",
    "steps": [
-    "Pick 3s. When s = 4, 3 × 4 = 12.",
+    "Put 4 in for s: 3 × 4 = 12.",
+    "c must be 20.",
     "20 − 12 = 8.",
-    "Check: 3 × 4 + 8 = 20.",
-    "So c = 3s + 8 works."
+    "So c = 3s + 8."
    ],
-   "why": "A formula tells us what to do with s to get c."
+   "why": "3s means 3 times s."
   }
  },
  "g5-fraction-line-plots": {

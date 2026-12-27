@@ -210,11 +210,11 @@
   },
   {
    "n": 24,
-   "say": "Pick a value. Count in it until 20.",
-   "ask": "How many 5s make 20?",
+   "say": "Count in 2s, or count in 5s.",
+   "ask": "Count in 5s. When do you get to 10?",
    "look_for": {
-    "right": "4 counters. Each value is 5 · 2 counters. Each value is 10. 10 counters with a value of 2 also works.",
-    "mistake": "Mixes values, like 5 and 10."
+    "right": "2 counters of 5 make 10. 5 counters of 2, and 2 counters of 5.",
+    "mistake": "Circles 10 counters. Each counter is more than 1."
    }
   },
   {

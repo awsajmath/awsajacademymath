@@ -219,10 +219,10 @@
   },
   {
    "n": 25,
-   "say": "Share the number into 3 parts, then into 4 parts.",
-   "ask": "Can you share your number equally by 3 and by 4?",
+   "say": "It must share into 3 groups and into 4.",
+   "ask": "Can you share this number into 3? Into 4?",
    "look_for": {
-    "right": "1/3 of 12 = 4 1/4 of 12 = 3 · 1/3 of 36 = 12 1/4 of 36 = 9. 24 works too. The number must be in the 3s and 4s.",
+    "right": "1/3 of 12 = 4 1/4 of 12 = 3 · 1/3 of 24 = 8 1/4 of 24 = 6. 8 does not share by 3. 15 does not share by 4.",
     "mistake": "Uses 15. It shares by 3, but not by 4."
    }
   },

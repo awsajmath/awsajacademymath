@@ -276,7 +276,7 @@
   "wedo-3": {"k": 1, "ask": "Are Joud's cubes and Badr's cubes the same size?", "n": 4, "step": "The cubes are not the same size.", "w": "3635a2a2"},
   "youdo-1": {"k": 2, "ask": "Which is less: 5 cubes or 6 cubes?", "n": 4, "step": "5 is less than 6.", "w": "c8ed6669"},
   "youdo-2": {"k": 2, "ask": "Which count is greater: 7 or 9?", "n": 4, "step": "9 is greater than 7.", "w": "b1935ed5"},
-  "youdo-6": {"k": 3, "ask": "Which whole numbers are between 12 and 18?", "n": 4, "step": "So it could be 13, 14, 15, 16 or 17 cm³. Write one, for example 15 cm³.", "w": "9098e025"},
+  "youdo-6": {"k": 2, "ask": "How many cubes are in 2 layers of 7?", "n": 4, "step": "2 layers of 7 cubes are 14 cubes.", "w": "bbec35ee"},
   "exit-0": {"k": 3, "ask": "Which has fewer cubes: A or B?", "n": 4, "step": "So write <: A < B.", "w": "302fb8fb"},
   "youdo-8": {"k": 3, "ask": "Which count is the greatest?", "n": 5, "step": "8 is the greatest.", "w": "c8179fef"},
   "youdo-9": {"k": 2, "ask": "When can we compare volumes by counting cubes?", "n": 4, "step": "We can only compare by counting with cubes of the same size.", "w": "827e3fac"}
@@ -426,7 +426,7 @@
   "youdo-3": {"k": 2, "ask": "We divide by 1,000. How many places do the digits move?", "n": 4, "step": "32,000 ÷ 1,000: digits move 3 places right. 32,000 ÷ 1,000 = 32.", "w": "63da746f"},
   "youdo-4": {"k": 1, "ask": "What do 4 thousands become after ÷ 100?", "n": 4, "step": "4 thousands become 4 tens.", "w": "ac164007"},
   "youdo-5": {"k": 2, "ask": "What is 6,000 ÷ 10? Is it 60?", "n": 5, "step": "6,000 ÷ 10 = 600. No.", "w": "f46cca04"},
-  "youdo-6": {"k": 1, "ask": "Which number is 45 with the digits 1 place bigger?", "n": 4, "step": "So the first number is 1 place bigger: 450.", "w": "6f9600e4"},
+  "youdo-6": {"k": 2, "ask": "Which number divided by 100 is 400?", "n": 4, "step": "40,000 ÷ 100 = 400.", "w": "77f29423"},
   "wedo-3": {"k": 1, "ask": "Which way do the digits move when we multiply by 10?", "n": 4, "step": "× 10: every digit moves 1 place left.", "w": "c6544984"}
  },
  "g4-divide-with-an-area-model": {
@@ -511,7 +511,7 @@
   "youdo-3": {"k": 2, "ask": "Is 0.07 the same as 7 tenths or 7 hundredths?", "n": 4, "step": "0.07: 7 hundredths. No. 7/100: 7 hundredths. No.", "w": "dbd4f112"},
   "youdo-4": {"k": 2, "ask": "Is 5⁄10 equal to 0.5 or 0.05?", "n": 4, "step": "5/10 is 5 tenths: 0.5, not 0.05. False.", "w": "357d4c6f"},
   "youdo-6": {"k": 1, "ask": "What do 10 tenths make?", "n": 4, "step": "10 tenths make 1 whole.", "w": "be5f6eec"},
-  "youdo-7": {"k": 2, "ask": "3 of the 10 parts are red. How many are left?", "n": 4, "step": "7 parts are left for blue.", "w": "fa434266"}
+  "youdo-7": {"k": 2, "ask": "Where does the decimal point go?", "n": 4, "step": "Write 2, the decimal point, then 1.", "w": "fdc9bff0"}
  },
  "g4-equivalent-fractions-decimals-and-percentages": {
   "youdo-4": {"k": 1, "ask": "Which is 75 out of 100: 0.75 or 34%?", "n": 4, "step": "0.75: 75 hundredths. Yes. 34%: 34 out of 100. No.", "w": "00896a00"},
@@ -1049,7 +1049,7 @@
   "youdo-2": {"k": 2, "ask": "Which x and which y does P have?", "n": 3, "step": "So P is (12, 3) and Q is (5, 5).", "w": "aac50238"},
   "youdo-3": {"k": 2, "ask": "Which point has the same x-coordinate as C?", "n": 4, "step": "C is below (7, 14): the same x. It is level with (12, 5): the same y.", "w": "14711973"},
   "exit-0": {"k": 2, "ask": "Which point is right below the 4th vertex?", "n": 4, "step": "The 4th vertex is above (1, 2): the same x. It is as high as (6, 5): the same y.", "w": "1f80b69f"},
-  "youdo-7": {"k": 2, "ask": "Which y numbers on the cards do not fit?", "n": 4, "step": "The y numbers on 3 cards are 2, 7 and 10. They do not fit.", "w": "1bbe74b0"},
+  "youdo-7": {"k": 1, "ask": "Where is 4 squares right of (2, 5)?", "n": 4, "step": "Start at (2, 5). Go 4 squares right: (6, 5).", "w": "9a1a20eb"},
   "exit-1": {"k": 2, "ask": "We go 4 up. What happens to y?", "n": 4, "step": "Go 4 up. y is 2 + 4.", "w": "ec2cc65b"}
  },
  "g4-read-and-interpret-line-graphs": {
@@ -1167,7 +1167,7 @@
   "youdo-0": {"k": 1, "ask": "All the sides are equal. What about the angles?", "n": 4, "step": "Check the angles: all 6 are equal.", "w": "37e92478"},
   "youdo-1": {"k": 1, "ask": "The angles are equal. Are the sides equal too?", "n": 4, "step": "Check the sides: 6 cm and 3 cm. Not equal.", "w": "28dd48da"},
   "youdo-3": {"k": 1, "ask": "B has equal sides. Are its angles equal too?", "n": 5, "step": "B: rhombus, equal sides, angles not equal. Irregular.", "w": "b6d34bff"},
-  "youdo-6": {"k": 3, "ask": "What makes this shape irregular?", "n": 5, "step": "Check: the sides or angles are not all equal.", "w": "dd7e0686"},
+  "youdo-6": {"k": 1, "ask": "The angles are equal. Are all the sides equal?", "n": 4, "step": "It has 4 right angles, but the sides are not all equal.", "w": "b33efb4e"},
   "exit-0": {"k": 2, "ask": "The sides are all the same length. What about the angles?", "n": 4, "step": "Check its angles: all the same size.", "w": "1244497d"},
   "exit-1": {"k": 4, "ask": "The sides are equal but the angles are not. Is it regular?", "n": 5, "step": "So circle irregular.", "w": "a2b69450"},
   "youdo-2": {"k": 1, "ask": "Can a shape have all sides equal and be irregular?", "n": 5, "step": "a) A rhombus has all sides equal, but it is irregular.", "w": "2b77016d"},
@@ -1468,7 +1468,7 @@
   "youdo-7": {"k": 1, "ask": "Which coordinate does a move right change?", "n": 3, "step": "Right changes x. y stays 8.", "w": "82b9b94e"},
   "youdo-8": {"k": 1, "ask": "What is the new x-coordinate after 5 right?", "n": 4, "step": "5 right changes the x-coordinate: 3 + 5 = 8.", "w": "a5575190"},
   "youdo-10": {"k": 1, "ask": "2 right: do we add 2 to x or to y?", "n": 4, "step": "2 right: add 2 to each x-coordinate. 2 + 2. 5 + 2.", "w": "c4a03788"},
-  "youdo-13": {"k": 2, "ask": "Where does (3, 1) go?", "n": 5, "step": "(3, 1) goes to (7, 3).", "w": "f8b61de9"}
+  "youdo-13": {"k": 1, "ask": "What is the new x number?", "n": 4, "step": "Go 4 right: 1 + 4 = 5.", "w": "8f2a5858"}
  },
  "g4-two-way-tables": {
   "warm-1": {"k": 1, "ask": "Add 10 minutes, then 10 more. What time is it?", "n": 3, "step": "10 minutes after 9:15 is 9:25. 10 more is 9:35.", "w": "4a94782f"},

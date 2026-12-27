@@ -523,19 +523,19 @@
   }
  },
  "youdo-8": {
-  "goal": "We find: an answer that works.",
+  "goal": "We find: 3 ways that work.",
   "steps": [
-   "If 10% is 20, the number is 200. So it is less than 200.",
-   "If 25% is 25, the number is 100. So it is more than 100.",
-   "Try 120: 10% is 12 and 25% is 30.",
-   "So 120 works."
+   "Pick 10%: 21. It is between 20 and 30.",
+   "100% is 10 times 10%.",
+   "21 × 10 = 210.",
+   "So 10% of 210 = 21."
   ],
-  "why": "Each clue gives a limit for the number.",
+  "why": "10 groups of 10% make 100%.",
   "say": [
-   "Find 100% for each clue.",
-   "120"
+   "The number is 10 times its 10%.",
+   "10% of 210 = 21"
   ],
-  "answer": "120 · 140 · 160. 180 works too. There are 4 numbers.",
-  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["?"]}]], "write": [{"k": "eq", "rows": ["?"]}, {"k": "eq", "rows": ["?"]}, {"k": "eq", "rows": ["120"]}, {"k": "eq", "rows": ["120", "140", "160"]}]}
+  "answer": "10% of 210 = 21 · 10% of 250 = 25 · 10% of 280 = 28. Any number between 200 and 300 works.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["10% of ? = 21"]}]], "write": [{"k": "eq", "rows": ["10% of ? = 21"]}, {"k": "eq", "rows": ["10% of ? = 21"]}, {"k": "eq", "rows": ["10% of 210 = 21"]}, {"k": "eq", "rows": ["10% of 210 = 21", "10% of 250 = 25", "10% of 280 = 28"]}]}
  }
 }
