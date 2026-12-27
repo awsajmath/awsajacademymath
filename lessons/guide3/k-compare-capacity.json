@@ -192,15 +192,6 @@
   },
   {
    "n": 22,
-   "say": "Let's count the cups for A and B.",
-   "ask": "Is it true or false?",
-   "look_for": {
-    "right": "False. B is shorter but holds 5 cups.",
-    "mistake": "Circles True: looks at the height, not the cups."
-   }
-  },
-  {
-   "n": 23,
    "say": "Let's write a sign.",
    "ask": "Which sign: <, > or =?",
    "look_for": {
@@ -209,7 +200,7 @@
    }
   },
   {
-   "n": 24,
+   "n": 23,
    "say": "A holds 5 cubes and B holds 4 marbles.",
    "ask": "Can we compare?",
    "look_for": {
@@ -218,7 +209,7 @@
    }
   },
   {
-   "n": 25,
+   "n": 24,
    "say": "There are 3 containers.",
    "ask": "Which container has the greatest capacity?",
    "look_for": {
@@ -227,12 +218,21 @@
    }
   },
   {
-   "n": 26,
+   "n": 25,
    "say": "The first one has the greater capacity.",
    "ask": "Which number is greater?",
    "look_for": {
     "right": "7 cups > 3 cups · 5 cups > 4 cups. The first number must be greater than the second number.",
     "mistake": "Writes the smaller number first."
+   }
+  },
+  {
+   "n": 26,
+   "say": "Let's count the cups for A and B.",
+   "ask": "Is it true or false?",
+   "look_for": {
+    "right": "False. B is shorter but holds 5 cups.",
+    "mistake": "Circles True: looks at the height, not the cups."
    }
   }
  ]

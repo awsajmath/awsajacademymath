@@ -17,7 +17,7 @@ def pages_only(h):
     i = h.find('<style>@media screen { .knotes')
     if i < 0: return h, None
     j = h.index('<div class="knotes">', i)
-    notes = h[j + len('<div class="knotes">'):h.rindex('</div></body>')]
+    notes = h[j + len('<div class="knotes">'):re.search(r'</div>(?:<script[^>]*></script>)*</body>', h[j:]).start() + j]
     return h[:i] + '</body></html>', notes
 
 

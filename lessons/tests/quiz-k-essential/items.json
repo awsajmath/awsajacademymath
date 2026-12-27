@@ -4225,8 +4225,8 @@
        "ccss": [
         "K.NBT.A.1"
        ],
-       "prompt": "Draw 18. Fill the first ten frame. Draw the ones in the next frame.",
-       "form_prompt": "Draw 18. Fill the first ten frame. Draw the ones in the next frame. How many counters are in the next frame? Type the number.",
+       "prompt": "Draw 18. The first ten frame is full. Draw the ones in the next frame.",
+       "form_prompt": "Draw 18. The first ten frame is full. Draw the ones in the next frame. How many counters are in the next frame? Type the number.",
        "form": "rephrased",
        "kind": "number",
        "choices": [],
@@ -4240,8 +4240,8 @@
        "paper_answer": "10 counters in the first frame and 8 in the second frame",
        "answer_full": "10 counters in the first frame and 8 in the second frame",
        "points": 1,
-       "help": "Draw 18. Fill the first ten frame. Draw the ones in the next frame.",
-       "read_aloud": "Draw 18. Fill the first ten frame. Draw the ones in the next frame.",
+       "help": "Draw 18. The first ten frame is full. Draw the ones in the next frame.",
+       "read_aloud": "Draw 18. The first ten frame is full. Draw the ones in the next frame.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",

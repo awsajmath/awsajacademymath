@@ -1,71 +1,65 @@
 {
  "wedo-0": {
-  "goal": "We find: how many dots we draw.",
+  "goal": "We find: 15 × 6.",
   "steps": [
-   "Read the key: 1 dot is 4 pets.",
-   "Make groups of 4, so divide: 28 ÷ 4.",
-   "28 ÷ 4 = 7. Draw 7 dots."
+   "6 is 2 × 3, so multiply by 2 first.",
+   "15 × 2 = 30.",
+   "Then multiply by 3: 30 × 3 = 90. So 15 × 6 = 90."
   ],
-  "why": "Each dot is 4 pets, not 1.",
+  "why": "We can use a factor pair to make 2 easy steps.",
   "say": [
-   "1 dot is 4.",
-   "Count in 4s to 28.",
-   "We draw 7 dots."
+   "6 is 2 × 3.",
+   "15 × 2 = 30.",
+   "15 × 6 = 90."
   ],
-  "answer": "We draw 7 dots.",
+  "answer": "15 × 6 = 90.",
   "keep": [
    {
-    "k": "own"
-   },
-   {
-    "k": "tab",
-    "head": [
-     "",
-     "Dots"
-    ],
+    "k": "eq",
     "rows": [
-     [
-      "Cats",
-      "●●●"
-     ],
-     [
-      "Birds",
-      "?"
-     ],
-     [
-      "Fish",
-      "●●●●●"
-     ]
-    ],
-    "first": true
+     "15 × 6",
+     "15 × 2 × 3"
+    ]
    },
    [
     {
-     "k": "tab",
-     "head": [
-      "",
-      "Dots"
-     ],
+     "k": "bar",
      "rows": [
-      [
-       "Cats",
-       "●●●"
-      ],
-      [
-       "Birds",
-       "●●●●●●●"
-      ],
-      [
-       "Fish",
-       "●●●●●"
-      ]
-     ],
-     "first": true
+      {
+       "n": [
+        2,
+        15,
+        "15"
+       ],
+       "top": "30"
+      }
+     ]
     },
     {
      "k": "eq",
      "rows": [
-      "28 ÷ 4 = [7]"
+      "15 × 2 = 30"
+     ]
+    }
+   ],
+   [
+    {
+     "k": "bar",
+     "rows": [
+      {
+       "n": [
+        3,
+        30,
+        "30"
+       ],
+       "top": "90"
+      }
+     ]
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "30 × 3 = [90]"
      ]
     }
    ]
@@ -309,74 +303,69 @@
   ]
  },
  "youdo-2": {
-  "goal": "We find: where the bar for Nuts stops.",
+  "goal": "We find: 14 × 4.",
   "steps": [
-   "Read the bar for Dates: 30.",
-   "15 more, so add: 30 + 15 = 45.",
-   "The bar for Nuts stops at 45."
+   "4 is 2 × 2, so multiply by 2 first.",
+   "14 × 2 = 28.",
+   "Then multiply by 2: 28 × 2 = 56. So 14 × 4 = 56."
   ],
-  "why": "The top of a bar shows the number.",
+  "why": "We can use a factor pair to make 2 easy steps.",
   "say": [
-   "Dates is 30.",
-   "30 + 15 = 45.",
-   "The bar stops at 45."
+   "4 is 2 × 2.",
+   "14 × 2 = 28.",
+   "14 × 4 = 56."
   ],
-  "answer": "The bar stops at 45.",
+  "answer": "14 × 4 = 56.",
   "keep": [
    {
-    "k": "chart",
-    "cats": [
-     "Dates",
-     "Nuts",
-     "Figs"
-    ],
-    "vals": [
-     30,
-     null,
-     50
-    ],
-    "max": 60,
-    "step": 10,
-    "read": [
-     0
+    "k": "eq",
+    "rows": [
+     "14 × 4",
+     "14 × 2 × 2"
     ]
    },
-   {
-    "k": "chart",
-    "cats": [
-     "Dates",
-     "Nuts",
-     "Figs"
-    ],
-    "vals": [
-     30,
-     null,
-     50
-    ],
-    "max": 60,
-    "step": 10,
-    "read": [
-     0
-    ]
-   },
-   {
-    "k": "chart",
-    "cats": [
-     "Dates",
-     "Nuts",
-     "Figs"
-    ],
-    "vals": [
-     30,
-     45,
-     50
-    ],
-    "max": 60,
-    "step": 10,
-    "read": [
-     1
-    ]
-   }
+   [
+    {
+     "k": "bar",
+     "rows": [
+      {
+       "n": [
+        2,
+        14,
+        "14"
+       ],
+       "top": "28"
+      }
+     ]
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "14 × 2 = 28"
+     ]
+    }
+   ],
+   [
+    {
+     "k": "bar",
+     "rows": [
+      {
+       "n": [
+        2,
+        28,
+        "28"
+       ],
+       "top": "56"
+      }
+     ]
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "28 × 2 = [56]"
+     ]
+    }
+   ]
   ]
  },
  "youdo-3": {

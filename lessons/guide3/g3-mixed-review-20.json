@@ -30,11 +30,11 @@
   },
   {
    "n": 4,
-   "say": "We need to find which fraction is greater.",
-   "ask": "Are the parts the same size?",
+   "say": "We need to find the length of the missing side.",
+   "ask": "Which sides go the same way?",
    "look_for": {
-    "right": "2/3",
-    "mistake": "Picks 2/8 because 8 is more than 3."
+    "right": "5 cm",
+    "mistake": "Adds: 9 + 4 = 13."
    }
   },
   {
@@ -48,11 +48,11 @@
   },
   {
    "n": 6,
-   "say": "We need to find which fraction is greater.",
-   "ask": "Are the parts the same size?",
+   "say": "We need to find the length of the missing side.",
+   "ask": "Which sides go the same way?",
    "look_for": {
-    "right": "3/8 < 7/8",
-    "mistake": "Writes >: mixes up the 2 signs."
+    "right": "13 m",
+    "mistake": "Subtracts: 7 − 6 = 1."
    }
   },
   {
@@ -87,7 +87,7 @@
    "say": "Check your work and fix 1 problem with a colored pen.",
    "ask": "Which problem was hard for you?",
    "look_for": {
-    "right": "5: 3/8 < 7/8 · 6: 7 m · 7: 64 ÷ 8 = 8 beads · 8: 39 and 45",
+    "right": "5: 13 m · 6: 7 m · 7: 64 ÷ 8 = 8 beads · 8: 39 and 45",
     "mistake": "Misses 2 problems from the same old lesson: teach that lesson again."
    }
   }

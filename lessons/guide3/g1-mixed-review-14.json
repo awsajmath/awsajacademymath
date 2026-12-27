@@ -12,11 +12,11 @@
   },
   {
    "n": 2,
-   "say": "We need to find how many pears there are.",
-   "ask": "How many pears are on 1 plate?",
+   "say": "We need to find how many more make 100.",
+   "ask": "How many tens make 100?",
    "look_for": {
-    "right": "21 pears",
-    "mistake": "Adds: 7 + 3 = 10."
+    "right": "30",
+    "mistake": "Says 3: that is how many tens. 3 tens are 30."
    }
   },
   {
@@ -66,11 +66,11 @@
   },
   {
    "n": 8,
-   "say": "We need to find the 2 missing numbers.",
-   "ask": "How much more is 48 than 45?",
+   "say": "We need to find how many more make 100.",
+   "ask": "How many tens make 100?",
    "look_for": {
-    "right": "51 and 57",
-    "mistake": "Counts in 1s: 45, 48, 49."
+    "right": "90 riyals",
+    "mistake": "Says 9: that is how many tens. 9 tens are 90."
    }
   },
   {
@@ -87,7 +87,7 @@
    "say": "Check your work and fix 1 problem with a colored pen.",
    "ask": "Which problem was hard for you?",
    "look_for": {
-    "right": "5: 81 · 6: 8 animals · 7: 51 and 57 · 8: 1/8",
+    "right": "5: 81 · 6: 8 animals · 7: 90 riyals · 8: 1/8",
     "mistake": "Misses 2 problems from the same old lesson: teach that lesson again."
    }
   }

@@ -192,6 +192,15 @@
   },
   {
    "n": 22,
+   "say": "Take away the ones, then the tens.",
+   "ask": "What is 65 cm − 23 cm?",
+   "look_for": {
+    "right": "42 cm",
+    "mistake": "Leaving out cm."
+   }
+  },
+  {
+   "n": 23,
    "say": "Not enough ones, so exchange a ten.",
    "ask": "What is 94 cm − 57 cm?",
    "look_for": {
@@ -200,21 +209,12 @@
    }
   },
   {
-   "n": 23,
+   "n": 24,
    "say": "40 mm is 4 cm, and 1 m is 100 cm.",
    "ask": "Is 7 cm − 40 mm = 3 mm true?",
    "look_for": {
     "right": "False (40 mm = 4 cm, so 3 cm). True (100 − 60 = 40).",
     "mistake": "Circles True for row 1: takes 4 from 7 but keeps mm as the unit."
-   }
-  },
-  {
-   "n": 24,
-   "say": "Take away the ones, then the tens.",
-   "ask": "What is 65 cm − 23 cm?",
-   "look_for": {
-    "right": "42 cm",
-    "mistake": "Leaving out cm."
    }
   },
   {

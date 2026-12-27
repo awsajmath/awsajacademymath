@@ -39,7 +39,7 @@ const TOP = () => { const v = e => !!e && e.getBoundingClientRect().height > 0, 
       await p.click('#guide .g3echob'); await p.waitForTimeout(300); ok((await p.evaluate(TOP)).echoOn === 'true true', `${slug}: Class echo turns on`); await p.click('#guide .g3echob'); await p.waitForTimeout(300);
       await p.click('#guide .g3show'); await p.waitForTimeout(1500); ok(await p.evaluate(() => AwsajSteps.state().open), `${slug}: Show me opens the steps`);
       await p.click('#guide .g3show'); await p.waitForTimeout(500); ok(!(await p.evaluate(() => AwsajSteps.state().open)), `${slug}: Show me closes them`);
-      await p.click('#guide .g3mtb'); await p.waitForTimeout(1200); const t2 = await p.evaluate(TOP); ok(t2.open > 0, `${slug}: the first tool opens`); ok(t2.slide, `${slug}: Show me is behind the + on the Tools tab`);
+      await p.click('#guide .g3mtb'); await p.waitForTimeout(1200); await p.waitForFunction(TOPS => (0, eval)(TOPS)().slide, `(${TOP})`, { timeout: 8000 }).catch(() => { }); const t2 = await p.evaluate(TOP); ok(t2.open > 0, `${slug}: the first tool opens`); ok(t2.slide, `${slug}: Show me is behind the + on the Tools tab`);
       await p.click('.ap-tab[data-id="guide"]'); await p.waitForTimeout(700); ok(!(await p.evaluate(TOP)).slide, `${slug}: back on the Guide tab, Show me is in the Guide only`);
       if (await p.evaluate(() => !!(window.AwsajSteps && AwsajSteps.current && AwsajSteps.current()))) {
         await p.evaluate(() => AwsajSteps.open(AwsajSteps.current())); await p.waitForTimeout(1500); const s1 = await p.evaluate(ST);

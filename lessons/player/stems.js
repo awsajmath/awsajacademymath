@@ -49,9 +49,9 @@
   // heavier one and the lighter one"), so it never contradicts a slide (the Title slide's line can name one side only:
   // "I can find the heavier one." over "Which is lighter?"); else the Title slide's "I can"
   function ican() {
-    const si = String(L.studentIntro || L.student_intro || '').replace(/<[^>]+>/g, '').trim().split(/(?<=[.!?])\s/)[0];
-    const m = si.match(/^\W*in this lesson,? we (?:will|are going to) (.+?)[.!]?\W*$/i);
-    if (m) return m[1].trim();
+    const si = String(L.studentIntro || L.student_intro || '').replace(/<\/?[a-z][^>]*>/gi, '').trim().split(/(?<=[.!?])\s(?=[^a-z])/)[0];      // "use a.m. and p.m. We say ...": a.m. ends no sentence
+    const m = si.match(/^\W*in this lesson,? we (?:will|are going to) (.+?)[.!]?\s*$/i);      // the last sign stays: "+ and =", "<, > and =", "(÷ 2)"
+    if (m) return m[1].trim().replace(/\b([ap]\.m)$/, '$1.');
     const t = document.querySelector('#stage section[data-sec="Title"] .ican');
     let s = (t && t.textContent.trim()) || L.ican || L.iCan || '';
     return s.replace(/^\s*I can\s*/i, '').trim();

@@ -90,65 +90,39 @@
   ]
  },
  "wedo-2": {
-  "goal": "We find: the 3 answers.",
+  "goal": "We find: how many oranges in each basket.",
   "steps": [
-   "7 × 2 = 14.",
-   "4 is double 2, so double 14: 7 × 4 = 28.",
-   "8 is double 4, so double 28: 7 × 8 = 56."
+   "All the oranges: 36. Equal groups: 4.",
+   "Share equally, so divide: 36 ÷ 4.",
+   "9 × 4 = 36, so 36 ÷ 4 = 9."
   ],
-  "why": "When one number is 2 times as big, the answer is 2 times as big.",
+  "why": "To share equally is to divide.",
   "say": [
-   "Start with the 2s fact.",
-   "Double it. Double it again.",
-   "7 × 8 = 56."
+   "Share equally, so divide.",
+   "36 shared into 4 groups.",
+   "9 oranges in each basket."
   ],
-  "answer": "7 × 8 = 56.",
+  "answer": "9 oranges in each basket.",
   "keep": [
-   [
-    {
-     "k": "arr",
-     "r": 7,
-     "c": 2
-    },
-    {
-     "k": "eq",
-     "rows": [
-      "7 × 2 = 14"
-     ]
-    }
-   ],
-   [
-    {
-     "k": "arr",
-     "r": 7,
-     "c": 4,
-     "cuts": [
-      2
-     ]
-    },
-    {
-     "k": "eq",
-     "rows": [
-      "7 × 4 = 28"
-     ]
-    }
-   ],
-   [
-    {
-     "k": "arr",
-     "r": 7,
-     "c": 8,
-     "cuts": [
-      4
-     ]
-    },
-    {
-     "k": "eq",
-     "rows": [
-      "7 × 8 = [56]"
-     ]
-    }
-   ]
+   {
+    "k": "own"
+   },
+   {
+    "k": "own"
+   },
+   {
+    "k": "bar",
+    "rows": [
+     {
+      "n": [
+       4,
+       9,
+       "9"
+      ],
+      "top": "36"
+     }
+    ]
+   }
   ]
  },
  "wedo-3": {
@@ -366,33 +340,44 @@
   ]
  },
  "youdo-3": {
-  "goal": "We find: 8 × 9.",
+  "goal": "We find: 32 ÷ 4.",
   "steps": [
-   "8 is double 4.",
-   "So 8 × 9 is double 36: 36 + 36.",
-   "36 + 36 = 72. There are 72 dots."
+   "Halve 32: 32 ÷ 2 = 16.",
+   "Halve again: 16 ÷ 2 = 8.",
+   "Halving 2 times makes 4 equal parts, so 32 ÷ 4 = 8."
   ],
-  "why": "2 times as many groups makes 2 times the answer.",
+  "why": "To divide by 4, halve and then halve again.",
   "say": [
-   "8 is double 4.",
-   "So double 36.",
-   "There are 72 dots."
+   "Half of 32 is 16.",
+   "Half of 16 is 8.",
+   "32 ÷ 4 = 8."
   ],
-  "answer": "There are 72 dots.",
+  "answer": "32 ÷ 4 = 8.",
   "keep": [
    {
-    "k": "arr",
-    "r": 4,
-    "c": 9,
-    "side": "4",
-    "top": "9"
+    "k": "bar",
+    "rows": [
+     {
+      "n": [
+       2,
+       16,
+       "16"
+      ],
+      "top": "32"
+     }
+    ]
    },
    {
-    "k": "arr",
-    "r": 8,
-    "c": 9,
-    "rcuts": [
-     4
+    "k": "bar",
+    "rows": [
+     {
+      "n": [
+       4,
+       8,
+       "8"
+      ],
+      "top": "32"
+     }
     ]
    },
    [
@@ -401,18 +386,18 @@
      "rows": [
       {
        "n": [
-        2,
-        36,
-        "36"
+        4,
+        8,
+        "8"
        ],
-       "top": "72"
+       "top": "32"
       }
      ]
     },
     {
      "k": "eq",
      "rows": [
-      "8 × 9 = [72]"
+      "32 ÷ 4 = [8]"
      ]
     }
    ]

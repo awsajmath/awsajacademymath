@@ -192,24 +192,6 @@
   },
   {
    "n": 22,
-   "say": "Draw the circles first, then 5 in each.",
-   "ask": "What is 5 + 5?",
-   "look_for": {
-    "right": "2 circles with 5 in each · 10 altogether",
-    "mistake": "Draws 5 groups of 2."
-   }
-  },
-  {
-   "n": 23,
-   "say": "Say why with numbers.",
-   "ask": "How many are in each group?",
-   "look_for": {
-    "right": "No. One group has 4. The others have 5.",
-    "mistake": "Says Yes because they look the same."
-   }
-  },
-  {
-   "n": 24,
    "say": "Joined or spread out, count each group.",
    "ask": "How many are in each group?",
    "look_for": {
@@ -218,12 +200,30 @@
    }
   },
   {
-   "n": 25,
+   "n": 23,
    "say": "Count every group. Then choose.",
    "ask": "How many are in each group?",
    "look_for": {
     "right": "D (5, the others have 4)",
     "mistake": "Circles A: does not count every group."
+   }
+  },
+  {
+   "n": 24,
+   "say": "Count the plates, then count inside.",
+   "ask": "How many plates are there?",
+   "look_for": {
+    "right": "A",
+    "mistake": "Circles 4 groups of 2."
+   }
+  },
+  {
+   "n": 25,
+   "say": "Draw the circles first, then 5 in each.",
+   "ask": "What is 5 + 5?",
+   "look_for": {
+    "right": "2 circles with 5 in each · 10 altogether",
+    "mistake": "Draws 5 groups of 2."
    }
   },
   {
@@ -237,11 +237,11 @@
   },
   {
    "n": 27,
-   "say": "Count the plates, then count inside.",
-   "ask": "How many plates are there?",
+   "say": "Say why with numbers.",
+   "ask": "How many are in each group?",
    "look_for": {
-    "right": "A",
-    "mistake": "Circles 4 groups of 2."
+    "right": "No. One group has 4. The others have 5.",
+    "mistake": "Says Yes because they look the same."
    }
   },
   {

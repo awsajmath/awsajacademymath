@@ -231,7 +231,7 @@
   "youdo-1": {"k": 2, "ask": "The ones are the same. Which has fewer tenths?", "n": 4, "step": "4.5 and 4.8: same ones. Tenths: 5 and 8. 4.5 is less.", "w": "0bb2bfb1"},
   "youdo-2": {"k": 3, "ask": "Which has more tenths: 0.5 or 0.29?", "n": 5, "step": "0.5 and 0.29: write 0.5 as 0.50. Tenths: 5 and 2. 0.5 is greater.", "w": "861454bd"},
   "youdo-4": {"k": 3, "ask": "Is 2.05 greater or less than 2.5?", "n": 6, "step": "2.05: tenths 0 and 5. Less. 3.1: ones 3 and 2. Greater.", "w": "0e6367da"},
-  "youdo-5": {"k": 2, "ask": "Which has fewer tenths: 3.08 or 3.8?", "n": 4, "step": "3.08 and 3.8: write 3.8 as 3.80. Tenths: 0 and 8. 3.08 is less. False.", "w": "f2943f15"},
+  "youdo-5": {"k": 2, "ask": "Which has fewer tenths: 3.08 or 3.8?", "n": 4, "step": "3.08 and 3.8: write 3.8 as 3.80. Tenths: 0 and 8. 3.08 is less. False.", "w": "5ed56322"},
   "youdo-7": {"k": 3, "ask": "Is 3.1 greater or less than 3.19?", "n": 5, "step": "3.1 is 3.10, and 3.10 < 3.19.", "w": "45a34337"},
   "exit-1": {"k": 4, "ask": "Both have 0 ones. What do we compare next?", "n": 7, "step": "Compare the tenths: 5 and 7.", "w": "dbdcceb2"},
   "youdo-6": {"k": 1, "ask": "Are greater numbers to the left or to the right?", "n": 5, "step": "Find 0.34. The numbers to the right are greater. The digit must be more than 4.", "w": "0bc0c99c"}
@@ -933,8 +933,6 @@
  },
  "g3-mixed-review-11": {
   "wedo-0": {"k": 0, "ask": "Which hand shows the hour?", "n": 3, "step": "The short hand is just past 7. The hour is 7.", "w": "5fb3dd1d"},
-  "wedo-3": {"k": 0, "ask": "Do the 2 lines have the same length?", "n": 3, "step": "Find 1/2 on the top line.", "w": "ee5d7491"},
-  "youdo-0": {"k": 0, "ask": "Do the 2 lines have the same length?", "n": 3, "step": "Find 2/3 on the top line.", "w": "faebb513"},
   "youdo-2": {"k": 0, "ask": "Which hand shows the hour?", "n": 3, "step": "The short hand is nearly at 5. The hour is 4.", "w": "8245c37f"}
  },
  "g3-mixed-review-12": {
@@ -942,8 +940,11 @@
   "wedo-3": {"k": 0, "ask": "Which 2 thousands is 3,472 between?", "n": 3, "step": "3,472 is between 3,000 and 4,000.", "w": "a2864e24"},
   "youdo-0": {"k": 0, "ask": "Which 2 hundreds is 6,238 between?", "n": 3, "step": "6,238 is between 6,200 and 6,300.", "w": "05490437"}
  },
+ "g3-mixed-review-13": {
+  "wedo-3": {"k": 0, "ask": "Do the 2 lines have the same length?", "n": 3, "step": "Find 1/2 on the top line.", "w": "ee5d7491"},
+  "youdo-2": {"k": 0, "ask": "Do the 2 lines have the same length?", "n": 3, "step": "Find 2/3 on the top line.", "w": "faebb513"}
+ },
  "g3-mixed-review-15": {
-  "wedo-0": {"k": 0, "ask": "Which 2 riyals is it between?", "n": 3, "step": "QR 6 and 85 dh is between QR 6 and QR 7.", "w": "21630e62"},
   "wedo-1": {"k": 0, "ask": "Do we know the total?", "n": 3, "step": "6 groups of a number make 42.", "w": "d9764d0b"},
   "wedo-3": {"k": 0, "ask": "Around the shape, or inside the shape?", "n": 3, "step": "The area is the number of squares inside.", "w": "35dc4ed8"},
   "youdo-2": {"k": 0, "ask": "Around the shape, or inside the shape?", "n": 3, "step": "The area is the number of squares inside.", "w": "92023ee8"}
@@ -953,7 +954,8 @@
   "youdo-3": {"k": 0, "ask": "How many equal parts are there in all?", "n": 3, "step": "Count all the equal pieces: 10. That is the bottom number.", "w": "ae84076c"}
  },
  "g3-mixed-review-17": {
-  "wedo-3": {"k": 0, "ask": "Do we make more, or do we make groups?", "n": 3, "step": "370 is 3 hundreds and 7 tens. That is 37 tens.", "w": "ef3fb632"}
+  "wedo-3": {"k": 0, "ask": "Do we make more, or do we make groups?", "n": 3, "step": "370 is 3 hundreds and 7 tens. That is 37 tens.", "w": "ef3fb632"},
+  "wedo-2": {"k": 0, "ask": "Which 2 riyals is it between?", "n": 3, "step": "QR 6 and 85 dh is between QR 6 and QR 7.", "w": "21630e62"}
  },
  "g3-mixed-review-18": {
   "wedo-0": {"k": 0, "ask": "How many parts make 1 whole?", "n": 3, "step": "1 whole bar has 4 equal parts. That is the bottom number.", "w": "4aa857e0"}
@@ -968,9 +970,7 @@
   "youdo-3": {"k": 0, "ask": "Which 2 hundreds is 250 between?", "n": 3, "step": "250 is between 200 and 300.", "w": "1aafa35a"}
  },
  "g3-mixed-review-20": {
-  "wedo-1": {"k": 0, "ask": "What numbers do we say when we count in 3s?", "n": 3, "step": "Count in 3s: 12, 15, 18, 21, 24, 27, 30.", "w": "983bcd4c"},
-  "wedo-2": {"k": 1, "ask": "Are the parts the same size?", "n": 3, "step": "Both have 2 parts. Thirds are bigger parts than eighths.", "w": "d94cac12"},
-  "youdo-0": {"k": 1, "ask": "Are the parts the same size?", "n": 3, "step": "All the parts are eighths. 7 parts is more than 3 parts.", "w": "89d83ef4"}
+  "wedo-1": {"k": 0, "ask": "What numbers do we say when we count in 3s?", "n": 3, "step": "Count in 3s: 12, 15, 18, 21, 24, 27, 30.", "w": "983bcd4c"}
  },
  "g3-mixed-review-21": {
   "wedo-0": {"k": 0, "ask": "Do we know the total?", "n": 3, "step": "7 groups of a number make 49.", "w": "0606933e"}
@@ -981,7 +981,9 @@
  },
  "g3-mixed-review-24": {
   "wedo-1": {"k": 0, "ask": "What is special about an isosceles triangle?", "n": 3, "step": "An isosceles triangle has 2 equal sides.", "w": "55635c4b"},
-  "youdo-0": {"k": 0, "ask": "What is a right angle?", "n": 3, "step": "A right triangle has 1 square corner (a right angle).", "w": "f76933b5"}
+  "youdo-0": {"k": 0, "ask": "What is a right angle?", "n": 3, "step": "A right triangle has 1 square corner (a right angle).", "w": "f76933b5"},
+  "wedo-3": {"k": 1, "ask": "Are the parts the same size?", "n": 3, "step": "Both have 2 parts. Thirds are bigger parts than eighths.", "w": "d94cac12"},
+  "youdo-1": {"k": 1, "ask": "Are the parts the same size?", "n": 3, "step": "All the parts are eighths. 7 parts is more than 3 parts.", "w": "89d83ef4"}
  },
  "g3-mixed-review-25": {
   "wedo-1": {"k": 0, "ask": "Is the same amount shaded in each row?", "n": 3, "step": "Read straight down the wall. The same amount is 4 parts of 6: 4/6.", "w": "0f1b71d2"},

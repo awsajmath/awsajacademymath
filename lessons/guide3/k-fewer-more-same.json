@@ -210,33 +210,6 @@
   },
   {
    "n": 24,
-   "say": "Omar has 7, so draw fewer counters.",
-   "ask": "How many counters can you draw?",
-   "look_for": {
-    "right": "0 to 6 counters",
-    "mistake": "Draws 7: draws the same number, not fewer."
-   }
-  },
-  {
-   "n": 25,
-   "say": "Let's use 2 clues.",
-   "ask": "How many cubes could Hamad have?",
-   "look_for": {
-    "right": "4 or 5",
-    "mistake": "Writes 3 or 6: uses the clue numbers."
-   }
-  },
-  {
-   "n": 26,
-   "say": "Let's find the boxes with fewer than 5.",
-   "ask": "Which boxes have fewer than 5 balls?",
-   "look_for": {
-    "right": "A and C",
-    "mistake": "Circles only A."
-   }
-  },
-  {
-   "n": 27,
    "say": "Let's match Ali's cubes and Sara's cubes.",
    "ask": "Is it fewer, more or the same?",
    "look_for": {
@@ -245,7 +218,7 @@
    }
   },
   {
-   "n": 28,
+   "n": 25,
    "say": "Let's find who has fewer cookies.",
    "ask": "Who has fewer cookies?",
    "look_for": {
@@ -254,7 +227,7 @@
    }
   },
   {
-   "n": 29,
+   "n": 26,
    "say": "Let's draw 8 counters for Sara's apples.",
    "ask": "Can you draw 8 counters?",
    "look_for": {
@@ -263,7 +236,7 @@
    }
   },
   {
-   "n": 30,
+   "n": 27,
    "say": "Let's find the box with fewer apples.",
    "ask": "Which box has fewer apples?",
    "look_for": {
@@ -272,12 +245,39 @@
    }
   },
   {
-   "n": 31,
+   "n": 28,
    "say": "Ali has 4 cubes, so draw more for you.",
    "ask": "How many cubes can you draw?",
    "look_for": {
     "right": "5, 6 or 7 cubes",
     "mistake": "Draws 4: the same as Ali, not more."
+   }
+  },
+  {
+   "n": 29,
+   "say": "Omar has 7, so draw fewer counters.",
+   "ask": "How many counters can you draw?",
+   "look_for": {
+    "right": "0 to 6 counters",
+    "mistake": "Draws 7: draws the same number, not fewer."
+   }
+  },
+  {
+   "n": 30,
+   "say": "Let's use 2 clues.",
+   "ask": "How many cubes could Hamad have?",
+   "look_for": {
+    "right": "4 or 5",
+    "mistake": "Writes 3 or 6: uses the clue numbers."
+   }
+  },
+  {
+   "n": 31,
+   "say": "Let's find the boxes with fewer than 5.",
+   "ask": "Which boxes have fewer than 5 balls?",
+   "look_for": {
+    "right": "A and C",
+    "mistake": "Circles only A."
    }
   }
  ]
