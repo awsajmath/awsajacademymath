@@ -481,6 +481,6 @@
    "II = 2 IX = 9"
   ],
   "answer": "II = 2 IX = 9 · XI = 11 XII = 12. II = 2, IX = 9, XI = 11 and XII = 12.",
-  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["II = 2 ? = ?"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["II = 2 ? = ?"]}], {"k": "own"}, {"k": "own"}, {"k": "own"}, [{"k": "own"}, {"k": "eq", "rows": ["II = 2 IX = 9", "XI = 11 XII = 12"]}]]}
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["II = 2 ? = ?"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["II = 2 ? = ?"]}], [{"k": "own"}, {"k": "eq", "rows": ["II = 2", "IX = 9"]}], [{"k": "own"}, {"k": "eq", "rows": ["II = 2", "IX = 9", "XI = 11"]}], [{"k": "own"}, {"k": "eq", "rows": ["II = 2", "IX = 9", "XI = 11", "XII = 12"]}], [{"k": "own"}, {"k": "eq", "rows": ["II = 2 IX = 9", "XI = 11 XII = 12"]}]]}
  }
 }

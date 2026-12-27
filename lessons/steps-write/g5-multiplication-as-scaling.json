@@ -629,6 +629,6 @@
    "5/3 × 20 > 20"
   ],
   "answer": "5/3 × 20 > 20 · 8/3 × 20 > 20 · 8/5 × 20 > 20. The numerator is the greater card each time. There are 3 ways.",
-  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["?/? × 20 > 20"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["?/? × 20 > 20"]}], [{"k": "own"}, {"k": "eq", "rows": ["?/? × 20 > 20"]}], {"k": "own"}, [{"k": "own"}, {"k": "eq", "rows": ["5/3 × 20 > 20", "8/3 × 20 > 20", "8/5 × 20 > 20"]}]]}
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["?/? × 20 > 20"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["?/? × 20 > 20"]}], [{"k": "own"}, {"k": "eq", "rows": ["?/? > 1"]}], [{"k": "own"}, {"k": "eq", "rows": ["5/3 > 1"]}], [{"k": "own"}, {"k": "eq", "rows": ["5/3 × 20 > 20", "8/3 × 20 > 20", "8/5 × 20 > 20"]}]]}
  }
 }

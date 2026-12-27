@@ -525,6 +525,6 @@
    "and is symmetrical."
   ],
   "answer": "The rectangle has 4 sides and is symmetrical. Example: a rectangle and a rhombus. A square works too.",
-  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, {"k": "own", "marks": [["path", "M53 55L249 55L249 153L53 153z", "b"], ["path", "M489 30.5L538 128.5L489 226.5L440 128.5z", "b"]]}]}
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own", "marks": [["dot", 53, 55, "r"], ["dot", 53, 153, "r"]]}, {"k": "own", "marks": [["dot", 53, 55, "r"], ["dot", 53, 153, "r"], ["dot", 249, 55, "r"], ["dot", 249, 153, "r"]]}, {"k": "own", "marks": [["path", "M53 55L249 55L249 153L53 153z", "b"], ["dot", 53.0, 55.0, "r"], ["dot", 249.0, 55.0, "r"], ["dot", 249.0, 153.0, "r"], ["dot", 53.0, 153.0, "r"]]}, {"k": "own", "marks": [["path", "M53 55L249 55L249 153L53 153z", "b"], ["path", "M489 30.5L538 128.5L489 226.5L440 128.5z", "b"]]}]}
  }
 }

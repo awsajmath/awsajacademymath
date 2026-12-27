@@ -371,7 +371,7 @@
    "(3, −1) and (1, 2)."
   ],
   "answer": "The new vertices are (1, −1), (3, −1) and (1, 2). Check: each vertex moves 5 right and 2 down.",
-  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, {"k": "own", "marks": [["path", "M176 174L248 174L176 66z", "r"], ["dot", 176.0, 174, "r"], ["dot", 248.0, 174, "r"], ["dot", 176.0, 66, "r"], ["path", "M356 246L428 246L356 138z", "b"], ["t", 356.0, 228, "1", "k", 21], ["t", 428.0, 228, "3", "k", 21], ["dot", 356.0, 246, "b"], ["dot", 428.0, 246, "b"], ["dot", 356.0, 138, "b"]]}]}
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own", "marks": [["ring", 134, 24, 180, 180]]}, {"k": "own", "marks": [["path", "M176 174L248 174L176 66z", "r"], ["dot", 176.0, 174, "r"], ["dot", 248.0, 174, "r"], ["dot", 176.0, 66, "r"]]}, {"k": "own", "marks": [["path", "M176 174L248 174L176 66z", "r"], ["dot", 176.0, 174, "r"], ["dot", 248.0, 174, "r"], ["dot", 176.0, 66, "r"], ["arrow", 176, 66, 350, 136, "o"], ["arrow", 176, 174, 350, 244, "o"], ["arrow", 248, 174, 422, 244, "o"], ["t", 460, 66, "5 right, 2 down", "k", 28]]}, {"k": "own", "marks": [["path", "M176 174L248 174L176 66z", "r"], ["dot", 176.0, 174, "r"], ["dot", 248.0, 174, "r"], ["dot", 176.0, 66, "r"], ["path", "M356 246L428 246L356 138z", "b"], ["t", 356.0, 228, "1", "k", 21], ["t", 428.0, 228, "3", "k", 21], ["dot", 356.0, 246, "b"], ["dot", 428.0, 246, "b"], ["dot", 356.0, 138, "b"]]}]}
  },
  "pre-0": {
   "asks": {"n": 4, "3": "P is 3 down from 0. What is y?"},

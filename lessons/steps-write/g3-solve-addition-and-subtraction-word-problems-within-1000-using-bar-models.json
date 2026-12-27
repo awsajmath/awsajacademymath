@@ -304,7 +304,7 @@
    "Monday 200, Tuesday 150"
   ],
   "answer": "Monday 200, Tuesday 150 · Monday 125, Tuesday 225. Check: the 2 days add to 350.",
-  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["Monday ?, Tuesday 150"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["Monday ?, Tuesday 150"]}], {"k": "own"}, {"k": "own"}, [{"k": "own", "marks": [["t", 137.0, 152, 200, "r", 32], ["t", 350.5, 152, 150, "r", 32]]}, {"k": "eq", "rows": ["Monday 200, Tuesday 150", "Monday 125, Tuesday 225"]}]]}
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["Monday ?, Tuesday 150"]}]]], "write": [[{"k": "own", "marks": [["ring", 15.1, 79.9, 429.7, 99.4], ["t", 260.1, 154.5, "350", "k", 30]]}, {"k": "eq", "rows": ["Monday ?, Tuesday ?"]}], [{"k": "own", "marks": [["t", 137.0, 152, 200, "r", 32]]}, {"k": "eq", "rows": ["Monday 200, Tuesday ?"]}], [{"k": "own", "marks": [["t", 137.0, 152, 200, "r", 32], ["t", 350.5, 152, 150, "r", 32]]}, {"k": "eq", "rows": ["Monday 200, Tuesday 150"]}], [{"k": "own", "marks": [["t", 137.0, 152, 200, "r", 32], ["t", 350.5, 152, 150, "r", 32]]}, {"k": "eq", "rows": ["Monday 200, Tuesday 150", "Monday 125, Tuesday 225"]}]]}
  },
  "wedo-2": {
   "goal": "We find: the difference between 625 cm and 390 cm.",

@@ -453,7 +453,7 @@
    "13 × 24 = 312"
   ],
   "answer": "13 × 24 = 312 · 12 × 34 = 408 · 14 × 32 = 448. Also 14 × 23 = 322. Turned-around pairs do not count.",
-  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["13 × 24 = ?"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["13 × 24 = ?"]}], [{"k": "own"}, {"k": "eq", "rows": ["13 × 24 = ?"]}], {"k": "own"}, [{"k": "own"}, {"k": "eq", "rows": ["13 × 24 = 312", "12 × 34 = 408", "14 × 32 = 448"]}]]}
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["13 × 24 = ?"]}]]], "write": [[{"k": "own", "h": 90}, {"k": "pv", "cols": "T O", "rows": ["13", "24"], "ring": [[0, "T"], [1, "T"]]}, {"k": "eq", "rows": ["13 × 24 = ?"]}], [{"k": "own"}, {"k": "eq", "rows": ["13 × 24 = 260 + 52"]}], [{"k": "own"}, {"k": "eq", "rows": ["260 + 52 = 312"]}], [{"k": "own"}, {"k": "eq", "rows": ["13 × 24 = 312", "12 × 34 = 408", "14 × 32 = 448"]}]]}
  },
  "youdo-8": {
   "goal": "We find: 3 ways that work.",
