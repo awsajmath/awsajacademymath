@@ -129,13 +129,16 @@
   function strandName(D, id) { var s = strands(D).find(function (x) { return x.id === id; }); return s ? s.name : id; }
   function kOf(x) { return x.key || ("t:" + String(x.title || "").toLowerCase().replace(/[^a-z0-9]+/g, "-").slice(0, 80)); }
 
+  // a week's school days; a week with lessons and no school day (Pre-K, week 39) gives them to the last school week before it, so
+  // the last blocks of the year are never left out
+  function daysFor(wk) { var d = daysOf(wk), n = wn(wk || ""); for (var k = n - 1; !d.length && wk && k > 0; k--) d = daysOf("W" + (k < 10 ? "0" : "") + k); return d; }
   // a grade's domain blocks in calendar order, each with its first and last school day
   function calLists(grade, pace, D) {
     return setRetests((PP().gradeLists ? PP().gradeLists(grade, pace || "Standard", D) : []).map(function (L) {
       if (L.a === undefined) {
         var wks = []; L.lessons.forEach(function (x) { if (x.wk && wks.indexOf(x.wk) < 0) wks.push(x.wk); });
         wks.sort(function (a, b) { return wn(a) - wn(b); });
-        var da = daysOf(wks[0] || ""), dz = daysOf(wks[wks.length - 1] || "");
+        var da = daysFor(wks[0] || ""), dz = daysFor(wks[wks.length - 1] || "");
         L.wks = wks; L.a = da[0] || ""; L.z = dz[dz.length - 1] || "";
       }
       return L;
@@ -168,7 +171,7 @@
     if (L.sch) return L.edged || !L.z ? inside(L) : L.sch;
     var byWk = {}; L.lessons.forEach(function (x) { (byWk[x.wk] = byWk[x.wk] || []).push(x); });
     var seen = {};   // two calendar rows can share one built lesson: it is one lesson here
-    return (L.sch = L.lessons.map(function (x) { var w = byWk[x.wk], d = daysOf(x.wk), i = w.indexOf(x);
+    return (L.sch = L.lessons.map(function (x) { var w = byWk[x.wk], d = daysFor(x.wk), i = w.indexOf(x);
       // Tim, 17 Dec: assessments take their own day, so a lesson is on its own step's day (index.html maStepDay)
       return { x: x, key: kOf(x), date: stepDate(L, x.wk, x.si) || (d.length ? d[Math.min(d.length - 1, Math.ceil(i * d.length / w.length))] : "") }; })   // the first day of lesson i, as Home spreads a week's lessons (home.js posDay)
       .filter(function (q) { if (seen[q.key]) return false; seen[q.key] = 1; return true; }));
