@@ -210,11 +210,11 @@
   },
   {
    "n": 24,
-   "say": "Find every factor pair of 24.",
-   "ask": "What times 6 makes 24?",
+   "say": "Different shapes can have the same area.",
+   "ask": "How many squares does your shape cover?",
    "look_for": {
-    "right": "1 × 24, 2 × 12, 3 × 8, 4 × 6",
-    "mistake": "Missing 3 × 8."
+    "right": "Check: count 10 squares in each shape.",
+    "mistake": "Counts the sides of the shape, not the squares."
    }
   }
  ]

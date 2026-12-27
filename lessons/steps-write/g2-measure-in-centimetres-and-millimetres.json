@@ -411,35 +411,22 @@
   }
  },
  "youdo-6": {
-  "goal": "We decide: is the glue stick 6 cm and 4 mm long?",
+  "goal": "We find: the mistake.",
   "steps": [
-   "The glue stick starts at 6 mm, not at 0. It ends at 6 cm and 4 mm.",
-   "6 cm and 4 mm = 64 mm.",
-   "Take away the 6 mm before the start.",
-   "So 64 − 6 = 58 mm. Circle No. It is 5 cm and 8 mm long."
+   "Look at the left end. It starts at 1 cm, not at 0.",
+   "Count the centimeters from 1 to 6: 5 cm.",
+   "Then there are 4 mm more.",
+   "So the glue stick is 5 cm and 4 mm long."
   ],
-  "why": "The length is the space from the start to the end. We do not count the space before the start.",
+  "why": "The length is the space between the 2 ends.",
   "say": [
-   "It does not start at 0.",
-   "64 − 6 = 58 mm.",
-   "It is 5 cm and 8 mm."
+   "Start at 0,",
+   "or count from the start.",
+   "It is 5 cm",
+   "and 4 mm long."
   ],
-  "answer": "No. The glue stick starts at 6 mm, not at 0. It is 5 cm and 8 mm long.",
-  "pic": {
-   "fp": "7rdtke",
-   "make": [
-    ["Lay a glue stick on the ruler, as in the picture. Look at the start. It is not at 0.", {"k": "own", "marks": [["dot", 74.8, 50, "r"]]}],
-    ["Count the small marks from 0 to the start. This space is not part of the glue stick.", {"k": "own", "marks": [["fill", 46, 54, 28.8, 24, "o"]]}],
-    ["Cut a paper strip as long as the glue stick. Slide it to 0. Read the cm, then the mm.", {"k": "own", "marks": [["fill", 74.8, 45.5, 278.4, 8.5, "o"], ["arrow", 74.8, -10, 46, -10, "r"], ["t", 60, -28, "slide", "r", 18]], "crop": [0, -44, 456, 164]}]
-   ],
-   "see": [
-    ["Look at the glue stick. Find where it starts and where it ends.", {"k": "own", "marks": [["dot", 74.8, 50, "r"], ["dot", 353.2, 50, "r"]]}],
-    ["Bilal read only the end: 6 cm and 4 mm. The start is at 6 mm, not at 0.", {"k": "own", "marks": [["dot", 74.8, 50, "r"], ["fill", 46, 54, 28.8, 24, "o"]]}],
-    ["Jump from the start to 1 cm. This is 4 mm.", {"k": "own", "marks": [["path", "M74.8,0 Q84.4,-24 94,0", "r"], ["t", 84.4, -26.0, "4 mm", "r", 20]], "crop": [0, -44, 456, 164]}],
-    ["Jump from 1 cm to 6 cm. This is 5 cm. Then jump 4 mm to the end.", {"k": "own", "marks": [["path", "M74.8,0 Q84.4,-24 94,0", "r"], ["t", 84.4, -26.0, "4 mm", "r", 20], ["path", "M94,0 Q214.0,-24 334,0", "r"], ["t", 214.0, -26.0, "5 cm", "r", 20], ["path", "M334,0 Q343.6,-24 353.2,0", "r"], ["t", 343.6, -26.0, "4 mm", "r", 20]], "crop": [0, -44, 456, 164]}],
-    ["So put the 3 jumps together. Write the length. Circle Yes or No.", [{"k": "own", "marks": [["path", "M74.8,0 Q84.4,-24 94,0", "r"], ["t", 84.4, -26.0, "4 mm", "r", 20], ["path", "M94,0 Q214.0,-24 334,0", "r"], ["t", 214.0, -26.0, "5 cm", "r", 20], ["path", "M334,0 Q343.6,-24 353.2,0", "r"], ["t", 343.6, -26.0, "4 mm", "r", 20]], "crop": [0, -44, 456, 164]}, {"k": "cards", "items": ["Yes", "No"]}]]
-   ]
-  }
+  "answer": "It is 5 cm and 4 mm long. The glue stick starts at 1, not at 0.",
+  "pic": {"first": true, "see": [["Look at the picture. What is wrong?", [{"k": "own"}, {"k": "eq", "rows": ["It is ? cm and ? mm long."]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["It is ? cm and ? mm long."]}], [{"k": "own"}, {"k": "eq", "rows": ["It is 5 cm and ? mm long."]}], {"k": "own"}, [{"k": "own"}, {"k": "eq", "rows": ["It is 5 cm and 4 mm long."]}]]}
  },
  "youdo-7": {
   "goal": "We find: one that works.",

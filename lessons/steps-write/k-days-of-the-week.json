@@ -604,18 +604,19 @@
   "asks": {"n": 4, "1": "Which day is just before Tuesday?"},
   "goal": "We find: an answer that works.",
   "steps": [
-   "Pick Tuesday.",
-   "The day before is Monday.",
-   "The day after is Wednesday.",
-   "So I write Monday, Tuesday, Wednesday."
+   "Circle Tuesday.",
+   "Go 1 back: Monday.",
+   "Go 1 on: Wednesday.",
+   "So Monday is before and Wednesday is after Tuesday."
   ],
   "why": "The days always come in the same order.",
   "say": [
-   "Pick 1 day.",
-   "Say the days in order.",
-   "Before: Monday · My day: Tuesday · After: Wednesday"
+   "Before is 1 back.",
+   "After is 1 on.",
+   "Monday is before",
+   "and Wednesday is after Tuesday."
   ],
-  "answer": "Before: Monday · My day: Tuesday · After: Wednesday. There are 7 right answers. Check the week.",
-  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["Before: ? · My day: Tuesday · After: ?"]}]], "write": [{"k": "eq", "rows": ["Before: ? · My day: Tuesday · After: ?"]}, {"k": "eq", "rows": ["Before: Monday · My day: Tuesday · After: ?"]}, {"k": "eq", "rows": ["Before: Monday · My day: Tuesday · After: Wednesday"]}, {"k": "eq", "rows": ["Before: Monday · My day: Tuesday · After: Wednesday"]}]}
+  "answer": "Monday is before and Wednesday is after Tuesday. After Saturday comes Sunday. Every day works.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, {"k": "own", "marks": [["paint", "M105 10h64a10 10 0 0 1 10 10v60a10 10 0 0 1 -10 10h-64a10 10 0 0 1 -10 -10v-60a10 10 0 0 1 10 -10z", "y"], ["t", 137, 50, "Mon", "k", 32], ["paint", "M287 10h64a10 10 0 0 1 10 10v60a10 10 0 0 1 -10 10h-64a10 10 0 0 1 -10 -10v-60a10 10 0 0 1 10 -10z", "y"], ["t", 319, 50, "Wed", "k", 32], ["ring", 183, 5, 90, 90, "r"]]}]}
  }
 }

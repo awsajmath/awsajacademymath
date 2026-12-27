@@ -346,24 +346,20 @@
   "keep": [{"k": "gk", "p": [["arr", 2, 5, {}], ["eq", "2 rows of 5", 38]]}, {"k": "gk", "p": [["arr", 5, 2, {}], ["eq", "5 rows of 2", 38]]}, {"k": "gk", "p": [["row", ["col", ["arr", 2, 5, {}], ["eq", "{b:2} × {b:5} = 10", 38]], ["col", ["arr", 5, 2, {}], ["eq", "{b:5} × {b:2} = 10", 38]], {"gap": 70}]]}]
  },
  "youdo-7": {
-  "goal": "We find: the groups sentence and the multiplication.",
+  "goal": "We find: 2 ways that work.",
   "steps": [
-   "A pair is 2 shoes, so each pair is 1 group.",
-   "Count the pairs: 6.",
-   "Count in 1 group: 2.",
-   "Count in 2s: 2, 4, 6, 8, 10. Then 2 more.",
-   "So 6 groups of 2 = 12, and 6 × 2 = 12."
+   "Pick 2 cards: 3 and 5.",
+   "3 groups of 5: count in 5s to 15.",
+   "15 is greater than 12.",
+   "So 3 × 5 = 15 works."
   ],
-  "why": "The first number is the groups, the second is how many in each.",
+  "why": "More groups, or bigger groups, make a greater answer.",
   "say": [
-   "6 groups.",
-   "2 in each.",
-   "6 × 2 = 12."
+   "Greater numbers make a greater answer.",
+   "3 × 5 = 15"
   ],
-  "answer": "6 groups of 2 = 12. 6 × 2 = 12.",
-  "note": "The numbers are only in the card's picture; they are taken from the key and guide.",
-  "keep": [-1, -1, {"k": "grp", "n": 6, "each": 2, "as": "dot", "c": "b", "ring": [0], "names": ["2", "", "", "", "", ""]}, 1, [{"k": "grp", "n": 6, "each": 2, "as": "dot", "c": "b", "names": ["2", "4", "6", "8", "10", "12"]}, {"k": "eq", "rows": ["6 groups of 2", "6 × 2 = 12"], "size": 30}]],
-  "seePics": [-1, [{"k": "grp", "n": 6, "each": 2, "as": "dot", "c": "b", "names": ["2", "4", "6", "8", "10", " "]}, {"k": "eq", "rows": ["2, 4, 6, 8, 10, ?"]}], [{"k": "grp", "n": 6, "each": 2, "as": "dot", "c": "b", "names": ["2", "4", "6", "8", "10", " "]}, {"k": "eq", "rows": ["6 groups of 2", "6 × 2 = ?"], "size": 32}]]
+  "answer": "3 × 5 = 15 · 4 × 5 = 20. 5 × 3 = 15 and 5 × 4 = 20 work too.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["3 × 5 = ?"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["3 × 5 = ?"]}], {"k": "own"}, {"k": "own"}, [{"k": "own"}, {"k": "eq", "rows": ["3 × 5 = 15", "4 × 5 = 20"]}]]}
  },
  "warm-2": {
   "asks": {"n": 4, "2": "10 is more than 5. Which coin is more than 10?"},
