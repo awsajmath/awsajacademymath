@@ -92,7 +92,7 @@
     const s = r / 36;
     const inn = `<path d="M-44 -4Q0 26 44 -4L44 9Q0 40 -44 9Z" fill="#FFD34D" stroke="${OL}" stroke-width="${f2(3 / s)}"/>` +
       `<path d="${C(0, 0, 36)}${C(-5, -6, 34)}" fill="#5A1015" opacity=".22" fill-rule="evenodd"/>`;
-    return G(cx, cy, s, shaded(C(0, 0, 36), '#E5484D', inn, s) +
+    return G(cx, cy, s, shaded(C(0, 0, 36), '#F2C300', inn.replace('#FFD34D', '#FFE88A').replace('#5A1015', '#5A4A00'), s) +
       `<ellipse cx="-13" cy="-17" rx="11" ry="6.5" transform="rotate(-35 -13 -17)" fill="#fff" opacity=".92"/><circle cx="-25" cy="-3" r="3.2" fill="#fff" opacity=".9"/>`);
   }
   /* TEDDY BEAR sitting, facing us. (x, y) = bottom middle, ~222 tall */
@@ -235,7 +235,7 @@
   const cheek = (cx, cy) => P(E(cx, cy, 7, 4.5), '#EE8E86', 'opacity=".6"');
   // CAT sitting, facing us (~128 tall, 120 wide)
   function catSide(s) {
-    const fur = '#F4A04A', furD = '#DB7F2C', cr = '#FCE6C4';
+    const fur = '#A3A3A3', furD = '#7D7D7D', cr = '#E9E9E9';      // the cat on the slides is gray
     let o = shadow(4, -4, 56, 9);
     o += rope('M30 -14Q74 -12 68 -48Q64 -66 48 -62', 13, fur, s);
     o += `<path d="M58 -54q6 -4 12 -2" stroke="${furD}" stroke-width="${f2(5 / s)}" stroke-linecap="round" fill="none"/>`;
