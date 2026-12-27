@@ -1,0 +1,477 @@
+{
+ "wedo-0": {
+  "goal": "We find: how many pens there are at the end.",
+  "steps": [
+   "Step 1: some go away, so subtract. 52 − 24 = 28.",
+   "Step 2: more come, so add. 28 + 30 = 58.",
+   "There are 58 pens."
+  ],
+  "why": "The first answer helps us find the second answer.",
+  "say": [
+   "First, 52 − 24 = 28.",
+   "Next, 28 + 30 = 58.",
+   "There are 58 pens."
+  ],
+  "answer": "There are 58 pens.",
+  "keep": [
+   {
+    "k": "bar",
+    "rows": [
+     {
+      "parts": [
+       [
+        24,
+        "24",
+        "o"
+       ],
+       [
+        28,
+        "28",
+        "b"
+       ]
+      ],
+      "top": "52"
+     }
+    ]
+   },
+   {
+    "k": "bar",
+    "rows": [
+     {
+      "parts": [
+       [
+        28,
+        "28",
+        "o"
+       ],
+       [
+        30,
+        "30",
+        "b"
+       ]
+      ],
+      "top": "58"
+     }
+    ]
+   },
+   {
+    "k": "eq",
+    "rows": [
+     "52 − 24 = 28",
+     "28 + 30 = [58]"
+    ]
+   }
+  ]
+ },
+ "wedo-1": {
+  "goal": "We find: 472 − 238.",
+  "steps": [
+   "2 ones is not enough to take 8. Exchange: 12 − 8 = 4.",
+   "6 − 3 = 3 tens.",
+   "4 − 2 = 2 hundreds. The answer is 234."
+  ],
+  "why": "When there are not enough, exchange 1 from the next column.",
+  "say": [
+   "Start with the ones.",
+   "Not enough? Exchange.",
+   "The answer is 234."
+  ],
+  "answer": "The answer is 234.",
+  "keep": [
+   {
+    "k": "col",
+    "op": "−",
+    "rows": [
+     "472",
+     "238"
+    ],
+    "heads": true,
+    "hi": [
+     0
+    ],
+    "ans": "__4",
+    "ex": {
+     "0": "12",
+     "1": "6"
+    }
+   },
+   {
+    "k": "col",
+    "op": "−",
+    "rows": [
+     "472",
+     "238"
+    ],
+    "heads": true,
+    "hi": [
+     1
+    ],
+    "ans": "_34",
+    "ex": {
+     "0": "12",
+     "1": "6"
+    }
+   },
+   {
+    "k": "col",
+    "op": "−",
+    "rows": [
+     "472",
+     "238"
+    ],
+    "heads": true,
+    "hi": [
+     2
+    ],
+    "ans": "234",
+    "ex": {
+     "0": "12",
+     "1": "6"
+    }
+   }
+  ]
+ },
+ "wedo-2": {
+  "goal": "We find: how much money there is.",
+  "steps": [
+   "Start with the greatest coin: 50 dh.",
+   "Count on: 50, 60, 70, 75, 76.",
+   "There are 76 dh."
+  ],
+  "why": "Count the greatest coins first. Then count on.",
+  "say": [
+   "Start with the greatest coin.",
+   "Count on, coin by coin.",
+   "There are 76 dh."
+  ],
+  "answer": "There are 76 dh.",
+  "keep": [
+   {
+    "k": "money",
+    "items": [
+     "50 dh",
+     "10 dh",
+     "10 dh",
+     "5 dh",
+     "1 dh"
+    ]
+   },
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "50 → 60 → 70 → 75 → 76"
+     ]
+    }
+   ],
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "[76] dh"
+     ]
+    }
+   ]
+  ]
+ },
+ "wedo-3": {
+  "goal": "We find: the number that is 10 more than 284.",
+  "steps": [
+   "10 is 1 ten. Look at the tens: 8.",
+   "Add 1 ten: 8 tens become 9 tens.",
+   "The other digits stay the same. 10 more than 284 is 294."
+  ],
+  "why": "10 more changes only the tens digit here.",
+  "say": [
+   "10 is 1 ten.",
+   "Only the tens change.",
+   "10 more is 294."
+  ],
+  "answer": "10 more is 294.",
+  "keep": [
+   {
+    "k": "pv",
+    "cols": "H T O",
+    "rows": [
+     "284"
+    ],
+    "hl": [
+     "T"
+    ]
+   },
+   {
+    "k": "pv",
+    "cols": "H T O",
+    "rows": [
+     "284",
+     "294"
+    ],
+    "hl": [
+     "T"
+    ]
+   },
+   {
+    "k": "eq",
+    "rows": [
+     "284 + 10 = [294]"
+    ]
+   }
+  ]
+ },
+ "youdo-0": {
+  "goal": "We find: how much money there is.",
+  "steps": [
+   "Start with the greatest coin: 25 dh.",
+   "Count on: 25, 50, 75, 85, 90.",
+   "There are 90 dh."
+  ],
+  "why": "Count the greatest coins first. Then count on.",
+  "say": [
+   "Start with the greatest coin.",
+   "Count on, coin by coin.",
+   "There are 90 dh."
+  ],
+  "answer": "There are 90 dh.",
+  "keep": [
+   {
+    "k": "money",
+    "items": [
+     "25 dh",
+     "25 dh",
+     "25 dh",
+     "10 dh",
+     "5 dh"
+    ]
+   },
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "25 → 50 → 75 → 85 → 90"
+     ]
+    }
+   ],
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "[90] dh"
+     ]
+    }
+   ]
+  ]
+ },
+ "youdo-1": {
+  "goal": "We find: the number that is 100 less than 642.",
+  "steps": [
+   "100 is 1 hundred. Look at the hundreds: 6.",
+   "Take away 1 hundred: 6 hundreds become 5 hundreds.",
+   "The other digits stay the same. 100 less than 642 is 542."
+  ],
+  "why": "100 less changes only the hundreds digit here.",
+  "say": [
+   "100 is 1 hundred.",
+   "Only the hundreds change.",
+   "100 less is 542."
+  ],
+  "answer": "100 less is 542.",
+  "keep": [
+   {
+    "k": "pv",
+    "cols": "H T O",
+    "rows": [
+     "642"
+    ],
+    "hl": [
+     "H"
+    ]
+   },
+   {
+    "k": "pv",
+    "cols": "H T O",
+    "rows": [
+     "642",
+     "542"
+    ],
+    "hl": [
+     "H"
+    ]
+   },
+   {
+    "k": "eq",
+    "rows": [
+     "642 − 100 = [542]"
+    ]
+   }
+  ]
+ },
+ "youdo-2": {
+  "goal": "We find: how many eggs are left.",
+  "steps": [
+   "Some go away, so subtract: 860 − 325.",
+   "0 ones is not enough to take 5. Exchange: 10 − 5 = 5.",
+   "5 − 2 = 3 tens.",
+   "8 − 3 = 5 hundreds. The answer is 535 eggs."
+  ],
+  "why": "When there are not enough, exchange 1 from the next column.",
+  "say": [
+   "Start with the ones.",
+   "Not enough? Exchange.",
+   "The answer is 535 eggs."
+  ],
+  "answer": "The answer is 535 eggs.",
+  "keep": [
+   {
+    "k": "bar",
+    "rows": [
+     {
+      "parts": [
+       [
+        325,
+        "325",
+        "o"
+       ],
+       [
+        535,
+        "?",
+        "b"
+       ]
+      ],
+      "top": "860"
+     }
+    ]
+   },
+   {
+    "k": "col",
+    "op": "−",
+    "rows": [
+     "860",
+     "325"
+    ],
+    "heads": true,
+    "hi": [
+     0
+    ],
+    "ans": "__5",
+    "ex": {
+     "0": "10",
+     "1": "5"
+    }
+   },
+   {
+    "k": "col",
+    "op": "−",
+    "rows": [
+     "860",
+     "325"
+    ],
+    "heads": true,
+    "hi": [
+     1
+    ],
+    "ans": "_35",
+    "ex": {
+     "0": "10",
+     "1": "5"
+    }
+   },
+   {
+    "k": "col",
+    "op": "−",
+    "rows": [
+     "860",
+     "325"
+    ],
+    "heads": true,
+    "hi": [
+     2
+    ],
+    "ans": "535",
+    "ex": {
+     "0": "10",
+     "1": "5"
+    }
+   }
+  ]
+ },
+ "youdo-3": {
+  "goal": "We find: how many cups there are at the end.",
+  "steps": [
+   "Step 1: put together, so add. 26 + 34 = 60.",
+   "Step 2: some go away, so subtract. 60 − 15 = 45.",
+   "There are 45 cups."
+  ],
+  "why": "The first answer helps us find the second answer.",
+  "say": [
+   "First, 26 + 34 = 60.",
+   "Next, 60 − 15 = 45.",
+   "There are 45 cups."
+  ],
+  "answer": "There are 45 cups.",
+  "keep": [
+   {
+    "k": "bar",
+    "rows": [
+     {
+      "parts": [
+       [
+        26,
+        "26",
+        "o"
+       ],
+       [
+        34,
+        "34",
+        "b"
+       ]
+      ],
+      "top": "60"
+     }
+    ]
+   },
+   {
+    "k": "bar",
+    "rows": [
+     {
+      "parts": [
+       [
+        15,
+        "15",
+        "o"
+       ],
+       [
+        45,
+        "45",
+        "b"
+       ]
+      ],
+      "top": "60"
+     }
+    ]
+   },
+   {
+    "k": "eq",
+    "rows": [
+     "26 + 34 = 60",
+     "60 − 15 = [45]"
+    ]
+   }
+  ]
+ }
+}

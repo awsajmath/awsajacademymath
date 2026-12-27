@@ -1,0 +1,491 @@
+{
+ "wedo-0": {
+  "goal": "We find: the number in the picture.",
+  "steps": [
+   "Count the hundreds: 2 hundreds is 200.",
+   "Count the tens: 4 tens is 40.",
+   "Count the ones: 6.",
+   "200 + 40 + 6 = 246. The number is 246."
+  ],
+  "why": "Count the big pieces first. Then count the small pieces.",
+  "say": [
+   "Count the hundreds first.",
+   "Then count the tens and ones.",
+   "The number is 246."
+  ],
+  "answer": "The number is 246.",
+  "keep": [
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "2 hundreds = [200]"
+     ]
+    }
+   ],
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "4 tens = [40]"
+     ]
+    }
+   ],
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "6 ones = [6]"
+     ]
+    }
+   ],
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "200 + 40 + 6 = [246]"
+     ]
+    }
+   ]
+  ]
+ },
+ "wedo-1": {
+  "goal": "We find: 348 + 226.",
+  "steps": [
+   "8 + 6 = 14 ones. Write 4. Exchange 10 ones for 1 ten.",
+   "4 + 2 + 1 = 7 tens.",
+   "3 + 2 = 5 hundreds. The answer is 574."
+  ],
+  "why": "10 ones make 1 ten. 10 tens make 1 hundred.",
+  "say": [
+   "Start with the ones.",
+   "10 in a column? Exchange.",
+   "The answer is 574."
+  ],
+  "answer": "The answer is 574.",
+  "keep": [
+   {
+    "k": "col",
+    "op": "+",
+    "rows": [
+     "348",
+     "226"
+    ],
+    "heads": true,
+    "hi": [
+     0
+    ],
+    "ans": "__4",
+    "carry": {
+     "1": "1"
+    }
+   },
+   {
+    "k": "col",
+    "op": "+",
+    "rows": [
+     "348",
+     "226"
+    ],
+    "heads": true,
+    "hi": [
+     1
+    ],
+    "ans": "_74",
+    "carry": {
+     "1": "1"
+    }
+   },
+   {
+    "k": "col",
+    "op": "+",
+    "rows": [
+     "348",
+     "226"
+    ],
+    "heads": true,
+    "hi": [
+     2
+    ],
+    "ans": "574",
+    "carry": {
+     "1": "1"
+    }
+   }
+  ]
+ },
+ "wedo-2": {
+  "goal": "We find: the time on the clock.",
+  "steps": [
+   "The long hand is on 2. It is on the right side, so we say “past”.",
+   "Count in 5s from 12 to the long hand: 10.",
+   "The short hand is just past 4. It is 10 minutes past 4."
+  ],
+  "why": "On the right side we say past. On the left side we say to.",
+  "say": [
+   "Long hand: count in 5s.",
+   "Short hand: the hour.",
+   "10 minutes past 4."
+  ],
+  "answer": "10 minutes past 4.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   {
+    "k": "clock",
+    "times": [
+     "4:10"
+    ],
+    "names": [
+     "10 minutes"
+    ],
+    "shade": [
+     0,
+     10
+    ]
+   },
+   {
+    "k": "clock",
+    "times": [
+     "4:10"
+    ],
+    "names": [
+     "10 minutes past 4"
+    ],
+    "shade": [
+     0,
+     10
+    ]
+   }
+  ]
+ },
+ "wedo-3": {
+  "goal": "We find: how many children are left.",
+  "steps": [
+   "Take away a part, so subtract: 46 − 28.",
+   "6 ones is not enough to take 8. Exchange: 16 − 8 = 8. 3 − 2 = 1 ten.",
+   "46 − 28 = 18. The answer is 18 children."
+  ],
+  "why": "When we know the whole and 1 part, we subtract.",
+  "say": [
+   "The whole take away a part.",
+   "Start with the ones.",
+   "The answer is 18 children."
+  ],
+  "answer": "The answer is 18 children.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   {
+    "k": "col",
+    "op": "−",
+    "rows": [
+     "46",
+     "28"
+    ],
+    "heads": true,
+    "hi": [
+     1
+    ],
+    "ans": "18",
+    "ex": {
+     "0": "16",
+     "1": "3"
+    }
+   },
+   {
+    "k": "bar",
+    "rows": [
+     {
+      "parts": [
+       [
+        28,
+        "28",
+        "o"
+       ],
+       [
+        18,
+        "18",
+        "b"
+       ]
+      ],
+      "top": "46"
+     }
+    ]
+   }
+  ]
+ },
+ "youdo-0": {
+  "goal": "We find: the time on the clock.",
+  "steps": [
+   "The long hand is on 8. It is on the left side, so we say “to”.",
+   "Count in 5s from the long hand up to 12: 20.",
+   "The short hand is nearly at 7. It is 20 minutes to 7."
+  ],
+  "why": "On the right side we say past. On the left side we say to.",
+  "say": [
+   "Long hand: count in 5s.",
+   "Short hand: the hour.",
+   "20 minutes to 7."
+  ],
+  "answer": "20 minutes to 7.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   {
+    "k": "clock",
+    "times": [
+     "6:40"
+    ],
+    "names": [
+     "20 minutes"
+    ],
+    "shade": [
+     40,
+     60
+    ]
+   },
+   {
+    "k": "clock",
+    "times": [
+     "6:40"
+    ],
+    "names": [
+     "20 minutes to 7"
+    ],
+    "shade": [
+     40,
+     60
+    ]
+   }
+  ]
+ },
+ "youdo-1": {
+  "goal": "We find: how many stickers Sara got.",
+  "steps": [
+   "The whole is 60. One part is 34. Find the other part: 60 − 34.",
+   "0 ones is not enough to take 4. Exchange: 10 − 4 = 6. 5 − 3 = 2 tens.",
+   "60 − 34 = 26. The answer is 26 stickers."
+  ],
+  "why": "When we know the whole and 1 part, we subtract.",
+  "say": [
+   "The whole take away a part.",
+   "Start with the ones.",
+   "The answer is 26 stickers."
+  ],
+  "answer": "The answer is 26 stickers.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   {
+    "k": "col",
+    "op": "−",
+    "rows": [
+     "60",
+     "34"
+    ],
+    "heads": true,
+    "hi": [
+     1
+    ],
+    "ans": "26",
+    "ex": {
+     "0": "10",
+     "1": "5"
+    }
+   },
+   {
+    "k": "bar",
+    "rows": [
+     {
+      "parts": [
+       [
+        34,
+        "34",
+        "o"
+       ],
+       [
+        26,
+        "26",
+        "b"
+       ]
+      ],
+      "top": "60"
+     }
+    ]
+   }
+  ]
+ },
+ "youdo-2": {
+  "goal": "We find: the number in the picture.",
+  "steps": [
+   "Count the hundreds: 4 hundreds is 400.",
+   "Count the tens: 0 tens is 0.",
+   "Count the ones: 8.",
+   "400 + 0 + 8 = 408. The number is 408."
+  ],
+  "why": "Count the big pieces first. Then count the small pieces.",
+  "say": [
+   "Count the hundreds first.",
+   "Then count the tens and ones.",
+   "The number is 408."
+  ],
+  "answer": "The number is 408.",
+  "keep": [
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "4 hundreds = [400]"
+     ]
+    }
+   ],
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "0 tens = [0]"
+     ]
+    }
+   ],
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "8 ones = [8]"
+     ]
+    }
+   ],
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "400 + 0 + 8 = [408]"
+     ]
+    }
+   ]
+  ]
+ },
+ "youdo-3": {
+  "goal": "We find: how many children there are.",
+  "steps": [
+   "Put the 2 groups together, so add: 264 + 118.",
+   "4 + 8 = 12 ones. Write 2. Exchange 10 ones for 1 ten.",
+   "6 + 1 + 1 = 8 tens.",
+   "2 + 1 = 3 hundreds. The answer is 382 children."
+  ],
+  "why": "10 ones make 1 ten. 10 tens make 1 hundred.",
+  "say": [
+   "Start with the ones.",
+   "10 in a column? Exchange.",
+   "The answer is 382 children."
+  ],
+  "answer": "The answer is 382 children.",
+  "keep": [
+   {
+    "k": "bar",
+    "rows": [
+     {
+      "parts": [
+       [
+        264,
+        "264",
+        "o"
+       ],
+       [
+        118,
+        "118",
+        "b"
+       ]
+      ],
+      "top": "?"
+     }
+    ]
+   },
+   {
+    "k": "col",
+    "op": "+",
+    "rows": [
+     "264",
+     "118"
+    ],
+    "heads": true,
+    "hi": [
+     0
+    ],
+    "ans": "__2",
+    "carry": {
+     "1": "1"
+    }
+   },
+   {
+    "k": "col",
+    "op": "+",
+    "rows": [
+     "264",
+     "118"
+    ],
+    "heads": true,
+    "hi": [
+     1
+    ],
+    "ans": "_82",
+    "carry": {
+     "1": "1"
+    }
+   },
+   {
+    "k": "col",
+    "op": "+",
+    "rows": [
+     "264",
+     "118"
+    ],
+    "heads": true,
+    "hi": [
+     2
+    ],
+    "ans": "382",
+    "carry": {
+     "1": "1"
+    }
+   }
+  ]
+ }
+}

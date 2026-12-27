@@ -1,0 +1,424 @@
+{
+ "wedo-0": {
+  "goal": "We find: 40 + 20 and 400 + 200.",
+  "steps": [
+   "4 tens + 2 tens = 6 tens. 40 + 20 = 60.",
+   "4 hundreds + 2 hundreds = 6 hundreds. 400 + 200 = 600."
+  ],
+  "why": "Tens and hundreds work like ones.",
+  "say": [
+   "4 tens + 2 tens: 6 tens.",
+   "40 + 20 = 60.",
+   "400 + 200 = 600."
+  ],
+  "answer": "400 + 200 = 600.",
+  "keep": [
+   [
+    {
+     "k": "own",
+     "h": 190
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "4 tens + 2 tens = [6] tens",
+      "40 + 20 = [60]"
+     ]
+    }
+   ],
+   {
+    "k": "eq",
+    "rows": [
+     "40 + 20 = [60]",
+     "400 + 200 = [600]"
+    ]
+   }
+  ]
+ },
+ "wedo-1": {
+  "goal": "We find: the closer hundred.",
+  "steps": [
+   "Halfway between 400 and 500 is 450.",
+   "The arrow is after the middle, near 480.",
+   "So the arrow is closer to 500."
+  ],
+  "why": "After the middle, the closer number is 500.",
+  "say": [
+   "Halfway is 450.",
+   "The arrow is after 450.",
+   "It is closer to 500."
+  ],
+  "answer": "It is closer to 500.",
+  "keep": [
+   {
+    "k": "line",
+    "lo": 400,
+    "hi": 500,
+    "step": 10,
+    "lab": [
+     400,
+     450,
+     500
+    ],
+    "half": 450
+   },
+   {
+    "k": "line",
+    "lo": 400,
+    "hi": 500,
+    "step": 10,
+    "lab": [
+     400,
+     450,
+     500
+    ],
+    "half": 450,
+    "pts": [
+     [
+      480,
+      "",
+      "r"
+     ]
+    ]
+   },
+   {
+    "k": "line",
+    "lo": 400,
+    "hi": 500,
+    "step": 10,
+    "lab": [
+     400,
+     450,
+     500
+    ],
+    "ring": [
+     500
+    ],
+    "jumps": [
+     [
+      480,
+      500,
+      "closer"
+     ]
+    ],
+    "pts": [
+     [
+      480,
+      "",
+      "r"
+     ]
+    ]
+   }
+  ]
+ },
+ "wedo-2": {
+  "goal": "We find: how many days are in 2 weeks.",
+  "steps": [
+   "1 week is 7 days.",
+   "2 weeks is 7 + 7.",
+   "7 + 7 = 14. There are 14 days."
+  ],
+  "why": "Every week has 7 days.",
+  "say": [
+   "1 week is 7 days.",
+   "2 weeks is 7 + 7.",
+   "There are 14 days."
+  ],
+  "answer": "There are 14 days.",
+  "keep": [
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "1 week = 7 days"
+     ]
+    }
+   ],
+   {
+    "k": "bar",
+    "rows": [
+     {
+      "n": [
+       2,
+       7,
+       "7"
+      ],
+      "top": "?"
+     }
+    ]
+   },
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "2 weeks = [14] days"
+     ]
+    }
+   ]
+  ]
+ },
+ "wedo-3": {
+  "goal": "We find: the length to the nearest inch.",
+  "steps": [
+   "The pencil starts at 0. It ends between 5 and 6.",
+   "The end is closer to 6.",
+   "The pencil is about 6 inches long."
+  ],
+  "why": "Find the 2 closest numbers. Pick the closer one.",
+  "say": [
+   "The end is between 5 and 6.",
+   "It is closer to 6.",
+   "It is about 6 inches."
+  ],
+  "answer": "It is about 6 inches.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   {
+    "k": "rule",
+    "hi": 7,
+    "unit": "in",
+    "obj": [
+     0,
+     5.75,
+     "?"
+    ],
+    "mm": false
+   },
+   {
+    "k": "rule",
+    "hi": 7,
+    "unit": "in",
+    "obj": [
+     0,
+     5.75,
+     "about 6 inches"
+    ],
+    "mm": false
+   }
+  ]
+ },
+ "youdo-0": {
+  "goal": "We find: how many months old the baby is.",
+  "steps": [
+   "1 year is 12 months.",
+   "Put the 4 months with it: 12 + 4.",
+   "12 + 4 = 16. The baby is 16 months old."
+  ],
+  "why": "Every year has 12 months.",
+  "say": [
+   "1 year is 12 months.",
+   "4 more months: 12 + 4.",
+   "It is 16 months."
+  ],
+  "answer": "It is 16 months.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   {
+    "k": "bar",
+    "rows": [
+     {
+      "parts": [
+       [
+        12,
+        "12",
+        "o"
+       ],
+       [
+        4,
+        "4",
+        "b"
+       ]
+      ],
+      "top": "?"
+     }
+    ]
+   },
+   {
+    "k": "bar",
+    "rows": [
+     {
+      "parts": [
+       [
+        12,
+        "12",
+        "o"
+       ],
+       [
+        4,
+        "4",
+        "b"
+       ]
+      ],
+      "top": "16"
+     }
+    ]
+   }
+  ]
+ },
+ "youdo-1": {
+  "goal": "We find: the length to the nearest centimeter.",
+  "steps": [
+   "The straw starts at 0. It ends between 10 and 11.",
+   "The end is closer to 10.",
+   "The straw is about 10 cm long."
+  ],
+  "why": "Find the 2 closest numbers. Pick the closer one.",
+  "say": [
+   "The end is between 10 and 11.",
+   "It is closer to 10.",
+   "It is about 10 cm."
+  ],
+  "answer": "It is about 10 cm.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   {
+    "k": "rule",
+    "hi": 13,
+    "unit": "cm",
+    "obj": [
+     0,
+     10.2,
+     "?"
+    ],
+    "mm": true
+   },
+   {
+    "k": "rule",
+    "hi": 13,
+    "unit": "cm",
+    "obj": [
+     0,
+     10.2,
+     "about 10 cm"
+    ],
+    "mm": true
+   }
+  ]
+ },
+ "youdo-2": {
+  "goal": "We find: the closer hundred.",
+  "steps": [
+   "Halfway between 600 and 700 is 650.",
+   "The arrow is before the middle, near 630.",
+   "So the arrow is closer to 600."
+  ],
+  "why": "Before the middle, the closer number is 600.",
+  "say": [
+   "Halfway is 650.",
+   "The arrow is before 650.",
+   "It is closer to 600."
+  ],
+  "answer": "It is closer to 600.",
+  "keep": [
+   {
+    "k": "line",
+    "lo": 600,
+    "hi": 700,
+    "step": 10,
+    "lab": [
+     600,
+     650,
+     700
+    ],
+    "half": 650
+   },
+   {
+    "k": "line",
+    "lo": 600,
+    "hi": 700,
+    "step": 10,
+    "lab": [
+     600,
+     650,
+     700
+    ],
+    "half": 650,
+    "pts": [
+     [
+      630,
+      "",
+      "r"
+     ]
+    ]
+   },
+   {
+    "k": "line",
+    "lo": 600,
+    "hi": 700,
+    "step": 10,
+    "lab": [
+     600,
+     650,
+     700
+    ],
+    "ring": [
+     600
+    ],
+    "jumps": [
+     [
+      630,
+      600,
+      "closer"
+     ]
+    ],
+    "pts": [
+     [
+      630,
+      "",
+      "r"
+     ]
+    ]
+   }
+  ]
+ },
+ "youdo-3": {
+  "goal": "We find: 80 − 60 and 800 − 600.",
+  "steps": [
+   "8 tens − 6 tens = 2 tens. 80 − 60 = 20.",
+   "8 hundreds − 6 hundreds = 2 hundreds. 800 − 600 = 200."
+  ],
+  "why": "Tens and hundreds work like ones.",
+  "say": [
+   "8 tens − 6 tens: 2 tens.",
+   "80 − 60 = 20.",
+   "800 − 600 = 200."
+  ],
+  "answer": "800 − 600 = 200.",
+  "keep": [
+   [
+    {
+     "k": "own",
+     "h": 190
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "8 tens − 6 tens = [2] tens",
+      "80 − 60 = [20]"
+     ]
+    }
+   ],
+   {
+    "k": "eq",
+    "rows": [
+     "80 − 60 = [20]",
+     "800 − 600 = [200]"
+    ]
+   }
+  ]
+ }
+}

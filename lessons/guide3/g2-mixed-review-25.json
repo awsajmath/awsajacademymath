@@ -1,0 +1,95 @@
+{
+ "slug": "g2-mixed-review-25",
+ "slides": [
+  {
+   "n": 1,
+   "say": "Today we solve 8 new problems from 4 old lessons.",
+   "ask": "What do we do first with a new problem?",
+   "look_for": {
+    "right": "We read it and say what we need to find.",
+    "mistake": "Adds the numbers before reading."
+   }
+  },
+  {
+   "n": 2,
+   "say": "We need to find how many squares there are.",
+   "ask": "Which way do the rows go?",
+   "look_for": {
+    "right": "4 rows; 3 in each row; 12 squares",
+    "mistake": "Writes 7: adds 4 + 3."
+   }
+  },
+  {
+   "n": 3,
+   "say": "We need to find the missing numbers.",
+   "ask": "How much do the numbers go up each time?",
+   "look_for": {
+    "right": "35, 45",
+    "mistake": "Writes 31: counts in 1s."
+   }
+  },
+  {
+   "n": 4,
+   "say": "We need to find 274 + 163.",
+   "ask": "Which column is first?",
+   "look_for": {
+    "right": "437",
+    "mistake": "Forgets the exchanged 1: 337."
+   }
+  },
+  {
+   "n": 5,
+   "say": "We need to find the time in numbers.",
+   "ask": "Which hand shows the hour?",
+   "look_for": {
+    "right": "2:35",
+    "mistake": "Writes 2:07: reads the big number, not the minutes."
+   }
+  },
+  {
+   "n": 6,
+   "say": "We need to find how many beads there are.",
+   "ask": "Do we put together or take away?",
+   "look_for": {
+    "right": "627 beads",
+    "mistake": "Forgets the exchanged 1: 527."
+   }
+  },
+  {
+   "n": 7,
+   "say": "We need to find the time in numbers.",
+   "ask": "Which hand shows the hour?",
+   "look_for": {
+    "right": "10:25",
+    "mistake": "Writes 10:05: reads the big number, not the minutes."
+   }
+  },
+  {
+   "n": 8,
+   "say": "We need to find the missing numbers.",
+   "ask": "How much do the numbers go up each time?",
+   "look_for": {
+    "right": "30, 36",
+    "mistake": "Writes 29: counts in 1s."
+   }
+  },
+  {
+   "n": 9,
+   "say": "We need to find how many squares there are.",
+   "ask": "Which way do the rows go?",
+   "look_for": {
+    "right": "2 rows; 4 in each row; 8 squares",
+    "mistake": "Writes 6: adds 2 + 4."
+   }
+  },
+  {
+   "n": 10,
+   "say": "Check your work and fix 1 problem with a colored pen.",
+   "ask": "Which problem was hard for you?",
+   "look_for": {
+    "right": "5: 627 beads · 6: 10:25 · 7: 30, 36 · 8: 2 rows; 4 in each row; 8 squares",
+    "mistake": "Misses 2 problems from the same old lesson: teach that lesson again."
+   }
+  }
+ ]
+}

@@ -1,0 +1,424 @@
+{
+ "wedo-0": {
+  "goal": "We find: how many circles go in the Car row.",
+  "steps": [
+   "Read the number for Car: 8 children.",
+   "1 circle is 1 child, so draw 8 circles for Car."
+  ],
+  "why": "Each circle stands for 1 child.",
+  "say": [
+   "Car has 8 children.",
+   "1 circle for each child.",
+   "Draw 8 circles."
+  ],
+  "answer": "Draw 8 circles.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   {
+    "k": "tab",
+    "head": [
+     "Travel",
+     "Circles"
+    ],
+    "rows": [
+     [
+      "Bus",
+      "● ● ● ● ● ● "
+     ],
+     [
+      "Car",
+      "● ● ● ● ● ● ● ● "
+     ],
+     [
+      "Walk",
+      "● ● ● ● "
+     ]
+    ],
+    "hr": [
+     1
+    ],
+    "first": true
+   }
+  ]
+ },
+ "wedo-1": {
+  "goal": "We find: the number in the picture.",
+  "steps": [
+   "Count the tens: 4 tens is 40.",
+   "Count the ones: 8.",
+   "40 + 8 = 48. The number is 48."
+  ],
+  "why": "Count the big pieces first. Then count the small pieces.",
+  "say": [
+   "Count the tens first.",
+   "Then count the ones.",
+   "The number is 48."
+  ],
+  "answer": "The number is 48.",
+  "keep": [
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "4 tens = [40]"
+     ]
+    }
+   ],
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "8 ones = [8]"
+     ]
+    }
+   ],
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "40 + 8 = [48]"
+     ]
+    }
+   ]
+  ]
+ },
+ "wedo-2": {
+  "goal": "We find: how many inches are in 2 feet.",
+  "steps": [
+   "1 foot is 12 inches.",
+   "2 feet is 12 + 12.",
+   "12 + 12 = 24. There are 24 inches."
+  ],
+  "why": "A foot is longer than an inch, so there are more inches.",
+  "say": [
+   "1 foot is 12 inches.",
+   "Add 12, 2 times.",
+   "2 feet is 24 inches."
+  ],
+  "answer": "2 feet is 24 inches.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   {
+    "k": "bar",
+    "rows": [
+     {
+      "n": [
+       2,
+       12,
+       "12"
+      ],
+      "top": "?"
+     }
+    ]
+   },
+   {
+    "k": "bar",
+    "rows": [
+     {
+      "n": [
+       2,
+       12,
+       "12"
+      ],
+      "top": "24 inches"
+     }
+    ]
+   }
+  ]
+ },
+ "wedo-3": {
+  "goal": "We find: 320 − 50.",
+  "steps": [
+   "Start at 320. Jump 20 back to the hundred: 300.",
+   "50 is 20 and 30. Jump 30 more: 300 − 30 = 270.",
+   "So 320 − 50 = 270."
+  ],
+  "why": "Stop at the hundred first. Then do the rest.",
+  "say": [
+   "320 − 20 = 300.",
+   "300 − 30 = 270.",
+   "320 − 50 = 270."
+  ],
+  "answer": "320 − 50 = 270.",
+  "keep": [
+   {
+    "k": "line",
+    "lo": 270,
+    "hi": 320,
+    "step": 10,
+    "lab": [
+     320,
+     300
+    ],
+    "jumps": [
+     [
+      320,
+      300,
+      "−20"
+     ]
+    ]
+   },
+   {
+    "k": "line",
+    "lo": 270,
+    "hi": 320,
+    "step": 10,
+    "lab": [
+     270,
+     300,
+     320
+    ],
+    "jumps": [
+     [
+      320,
+      300,
+      "−20"
+     ],
+     [
+      300,
+      270,
+      "−30"
+     ]
+    ]
+   },
+   {
+    "k": "own",
+    "marks": [
+     [
+      "t",
+      40,
+      115,
+      "270",
+      "b",
+      26
+     ]
+    ]
+   }
+  ]
+ },
+ "youdo-0": {
+  "goal": "We find: 640 − 80.",
+  "steps": [
+   "Start at 640. Jump 40 back to the hundred: 600.",
+   "80 is 40 and 40. Jump 40 more: 600 − 40 = 560.",
+   "So 640 − 80 = 560."
+  ],
+  "why": "Stop at the hundred first. Then do the rest.",
+  "say": [
+   "640 − 40 = 600.",
+   "600 − 40 = 560.",
+   "640 − 80 = 560."
+  ],
+  "answer": "640 − 80 = 560.",
+  "keep": [
+   {
+    "k": "line",
+    "lo": 560,
+    "hi": 640,
+    "step": 10,
+    "lab": [
+     640,
+     600
+    ],
+    "jumps": [
+     [
+      640,
+      600,
+      "−40"
+     ]
+    ]
+   },
+   {
+    "k": "line",
+    "lo": 560,
+    "hi": 640,
+    "step": 10,
+    "lab": [
+     560,
+     600,
+     640
+    ],
+    "jumps": [
+     [
+      640,
+      600,
+      "−40"
+     ],
+     [
+      600,
+      560,
+      "−40"
+     ]
+    ]
+   },
+   {
+    "k": "own",
+    "marks": [
+     [
+      "t",
+      40,
+      115,
+      "560",
+      "b",
+      26
+     ]
+    ]
+   }
+  ]
+ },
+ "youdo-1": {
+  "goal": "We find: how many feet are in 4 yards.",
+  "steps": [
+   "1 yard is 3 feet.",
+   "4 yards is 3 + 3 + 3 + 3.",
+   "3 + 3 + 3 + 3 = 12. There are 12 feet."
+  ],
+  "why": "A yard is longer than a foot, so there are more feet.",
+  "say": [
+   "1 yard is 3 feet.",
+   "Add 3, 4 times.",
+   "4 yards is 12 feet."
+  ],
+  "answer": "4 yards is 12 feet.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   {
+    "k": "bar",
+    "rows": [
+     {
+      "n": [
+       4,
+       3,
+       "3"
+      ],
+      "top": "?"
+     }
+    ]
+   },
+   {
+    "k": "bar",
+    "rows": [
+     {
+      "n": [
+       4,
+       3,
+       "3"
+      ],
+      "top": "12 feet"
+     }
+    ]
+   }
+  ]
+ },
+ "youdo-2": {
+  "goal": "We find: the number in the picture.",
+  "steps": [
+   "Count the tens: 7 tens is 70.",
+   "Count the ones: 4.",
+   "70 + 4 = 74. The number is 74."
+  ],
+  "why": "Count the big pieces first. Then count the small pieces.",
+  "say": [
+   "Count the tens first.",
+   "Then count the ones.",
+   "The number is 74."
+  ],
+  "answer": "The number is 74.",
+  "keep": [
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "7 tens = [70]"
+     ]
+    }
+   ],
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "4 ones = [4]"
+     ]
+    }
+   ],
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "70 + 4 = [74]"
+     ]
+    }
+   ]
+  ]
+ },
+ "youdo-3": {
+  "goal": "We find: how many circles go in the Blue row.",
+  "steps": [
+   "Count the tally marks for Blue: 7 children.",
+   "1 circle is 1 child, so draw 7 circles for Blue."
+  ],
+  "why": "Each circle stands for 1 child.",
+  "say": [
+   "Blue has 7 children.",
+   "1 circle for each child.",
+   "Draw 7 circles."
+  ],
+  "answer": "Draw 7 circles.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   {
+    "k": "tab",
+    "head": [
+     "Color",
+     "Circles"
+    ],
+    "rows": [
+     [
+      "Red",
+      "● ● ● ● "
+     ],
+     [
+      "Blue",
+      "● ● ● ● ● ● ● "
+     ]
+    ],
+    "hr": [
+     1
+    ],
+    "first": true
+   }
+  ]
+ }
+}

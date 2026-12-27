@@ -1,0 +1,13 @@
+{
+ "slug": "g2-mixed-review-25",
+ "scripts": {
+  "67434a1108": "4 rows of 3. / Count in 3s. | There are [12] squares.",
+  "fa4dfb8374": "Count in 5s. / 30, then 35. | The numbers are 35 and [45].",
+  "930209a0bf": "Start with the ones. / 10 in a column? Exchange. | The answer is [437].",
+  "265757a493": "The hour is 2. / The minutes are 35. | The time is [2]:[35].",
+  "e6a5974081": "Start with the ones. / 10 in a column? Exchange. | The answer is [627] beads.",
+  "1164da584b": "The hour is 10. / The minutes are 25. | The time is [10]:[25].",
+  "4210353a35": "Count in 2s. / 28, then 30. | The numbers are 30 and [36].",
+  "5a3cce6127": "2 rows of 4. / Count in 4s. | There are [8] squares."
+ }
+}

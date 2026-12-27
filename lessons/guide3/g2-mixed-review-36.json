@@ -1,0 +1,95 @@
+{
+ "slug": "g2-mixed-review-36",
+ "slides": [
+  {
+   "n": 1,
+   "say": "Today we solve 8 new problems from 4 old lessons.",
+   "ask": "What do we do first with a new problem?",
+   "look_for": {
+    "right": "We read it and say what we need to find.",
+    "mistake": "Adds the numbers before reading."
+   }
+  },
+  {
+   "n": 2,
+   "say": "We need to find how many children chose blue.",
+   "ask": "How much is 1 group of tally marks?",
+   "look_for": {
+    "right": "12 children",
+    "mistake": "Writes 10: forgets the 2 marks at the end."
+   }
+  },
+  {
+   "n": 3,
+   "say": "We need to find how much shorter the shelf is.",
+   "ask": "Which one is longer?",
+   "look_for": {
+    "right": "37 cm",
+    "mistake": "Adds: 92 + 55 = 147."
+   }
+  },
+  {
+   "n": 4,
+   "say": "We need to find 246 + 30.",
+   "ask": "Which digit changes?",
+   "look_for": {
+    "right": "276",
+    "mistake": "Changes the wrong digit: 249."
+   }
+  },
+  {
+   "n": 5,
+   "say": "We need to find how many cards there are.",
+   "ask": "How many cards are in 1 pack?",
+   "look_for": {
+    "right": "400 cards",
+    "mistake": "Counts the packs in 10s and writes 80."
+   }
+  },
+  {
+   "n": 6,
+   "say": "We need to find how long the black ribbon is.",
+   "ask": "Is the black ribbon longer or shorter?",
+   "look_for": {
+    "right": "62 cm",
+    "mistake": "Adds: 86 + 24 = 110."
+   }
+  },
+  {
+   "n": 7,
+   "say": "We need to find the missing numbers.",
+   "ask": "How much do the numbers go up each time?",
+   "look_for": {
+    "right": "550, 700",
+    "mistake": "Writes 600 after 500: counts in 100s."
+   }
+  },
+  {
+   "n": 8,
+   "say": "We need to find how many children there are.",
+   "ask": "Do we put together or compare?",
+   "look_for": {
+    "right": "24 children",
+    "mistake": "Writes 8: reads only 1 row."
+   }
+  },
+  {
+   "n": 9,
+   "say": "We need to find 468 − 40.",
+   "ask": "Which digit changes?",
+   "look_for": {
+    "right": "428",
+    "mistake": "Changes the wrong digit: 464."
+   }
+  },
+  {
+   "n": 10,
+   "say": "Check your work and fix 1 problem with a colored pen.",
+   "ask": "Which problem was hard for you?",
+   "look_for": {
+    "right": "5: 62 cm · 6: 550, 700 · 7: 24 children · 8: 428",
+    "mistake": "Misses 2 problems from the same old lesson: teach that lesson again."
+   }
+  }
+ ]
+}

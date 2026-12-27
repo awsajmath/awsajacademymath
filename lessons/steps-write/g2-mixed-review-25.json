@@ -1,0 +1,457 @@
+{
+ "wedo-0": {
+  "goal": "We find: how many squares there are.",
+  "steps": [
+   "There are 4 rows.",
+   "Each row has 3 squares: 3 + 3 + 3 + 3.",
+   "3 + 3 + 3 + 3 = 12. There are 12 squares."
+  ],
+  "why": "All the squares are the same size. Each row has the same number.",
+  "say": [
+   "4 rows of 3.",
+   "Count in 3s.",
+   "There are 12 squares."
+  ],
+  "answer": "There are 12 squares.",
+  "keep": [
+   {
+    "k": "arr",
+    "r": 4,
+    "c": 3,
+    "as": "sq",
+    "hr": [
+     0,
+     1,
+     2,
+     3
+    ]
+   },
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "3 + 3 + 3 + 3"
+     ]
+    }
+   ],
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "3 + 3 + 3 + 3 = [12]"
+     ]
+    }
+   ]
+  ]
+ },
+ "wedo-1": {
+  "goal": "We find: the missing numbers.",
+  "steps": [
+   "The numbers go up by 5 each time.",
+   "30 and 5 more is 35.",
+   "40 and 5 more is 45. The missing numbers are 35 and 45."
+  ],
+  "why": "Each number is 5 more than the number before.",
+  "say": [
+   "Count in 5s.",
+   "30, then 35.",
+   "The numbers are 35 and 45."
+  ],
+  "answer": "The numbers are 35 and 45.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   {
+    "k": "line",
+    "lo": 20,
+    "hi": 50,
+    "step": 5,
+    "lab": 5,
+    "jumps": [
+     [
+      30,
+      35,
+      "+5"
+     ]
+    ]
+   },
+   {
+    "k": "own",
+    "marks": [
+     [
+      "t",
+      304,
+      34,
+      "35,",
+      "b",
+      47.1
+     ],
+     [
+      "t",
+      476,
+      34,
+      "45",
+      "b",
+      48.3
+     ]
+    ]
+   }
+  ]
+ },
+ "wedo-2": {
+  "goal": "We find: 274 + 163.",
+  "steps": [
+   "4 + 3 = 7 ones.",
+   "7 + 6 = 13 tens. Write 3. Exchange 10 tens for 1 hundred.",
+   "2 + 1 + 1 = 4 hundreds. The answer is 437."
+  ],
+  "why": "10 ones make 1 ten. 10 tens make 1 hundred.",
+  "say": [
+   "Start with the ones.",
+   "10 in a column? Exchange.",
+   "The answer is 437."
+  ],
+  "answer": "The answer is 437.",
+  "keep": [
+   {
+    "k": "col",
+    "op": "+",
+    "rows": [
+     "274",
+     "163"
+    ],
+    "heads": true,
+    "hi": [
+     0
+    ],
+    "ans": "__7"
+   },
+   {
+    "k": "col",
+    "op": "+",
+    "rows": [
+     "274",
+     "163"
+    ],
+    "heads": true,
+    "hi": [
+     1
+    ],
+    "ans": "_37",
+    "carry": {
+     "2": "1"
+    }
+   },
+   {
+    "k": "col",
+    "op": "+",
+    "rows": [
+     "274",
+     "163"
+    ],
+    "heads": true,
+    "hi": [
+     2
+    ],
+    "ans": "437",
+    "carry": {
+     "2": "1"
+    }
+   }
+  ]
+ },
+ "wedo-3": {
+  "goal": "We find: the time in numbers.",
+  "steps": [
+   "The short hand is past 2. The hour is 2.",
+   "The long hand is on 7. Count in 5s: 35 minutes.",
+   "The hour comes first. The time is 2:35."
+  ],
+  "why": "A digital clock shows the hour first, then the minutes.",
+  "say": [
+   "The hour is 2.",
+   "The minutes are 35.",
+   "The time is 2:35."
+  ],
+  "answer": "The time is 2:35.",
+  "keep": [
+   {
+    "k": "clock",
+    "times": [
+     "2:35"
+    ],
+    "names": [
+     "hour: 2"
+    ]
+   },
+   {
+    "k": "clock",
+    "times": [
+     "2:35"
+    ],
+    "names": [
+     "minutes: 35"
+    ],
+    "shade": [
+     0,
+     35
+    ]
+   },
+   {
+    "k": "clock",
+    "times": [
+     "2:35"
+    ],
+    "names": [
+     "2:35"
+    ]
+   }
+  ]
+ },
+ "youdo-0": {
+  "goal": "We find: how many beads there are.",
+  "steps": [
+   "Put the 2 groups together, so add: 382 + 245.",
+   "2 + 5 = 7 ones.",
+   "8 + 4 = 12 tens. Write 2. Exchange 10 tens for 1 hundred.",
+   "3 + 2 + 1 = 6 hundreds. The answer is 627 beads."
+  ],
+  "why": "10 ones make 1 ten. 10 tens make 1 hundred.",
+  "say": [
+   "Start with the ones.",
+   "10 in a column? Exchange.",
+   "The answer is 627 beads."
+  ],
+  "answer": "The answer is 627 beads.",
+  "keep": [
+   {
+    "k": "bar",
+    "rows": [
+     {
+      "parts": [
+       [
+        382,
+        "382",
+        "o"
+       ],
+       [
+        245,
+        "245",
+        "b"
+       ]
+      ],
+      "top": "?"
+     }
+    ]
+   },
+   {
+    "k": "col",
+    "op": "+",
+    "rows": [
+     "382",
+     "245"
+    ],
+    "heads": true,
+    "hi": [
+     0
+    ],
+    "ans": "__7"
+   },
+   {
+    "k": "col",
+    "op": "+",
+    "rows": [
+     "382",
+     "245"
+    ],
+    "heads": true,
+    "hi": [
+     1
+    ],
+    "ans": "_27",
+    "carry": {
+     "2": "1"
+    }
+   },
+   {
+    "k": "col",
+    "op": "+",
+    "rows": [
+     "382",
+     "245"
+    ],
+    "heads": true,
+    "hi": [
+     2
+    ],
+    "ans": "627",
+    "carry": {
+     "2": "1"
+    }
+   }
+  ]
+ },
+ "youdo-1": {
+  "goal": "We find: the time in numbers.",
+  "steps": [
+   "The short hand is past 10. The hour is 10.",
+   "The long hand is on 5. Count in 5s: 25 minutes.",
+   "The hour comes first. The time is 10:25."
+  ],
+  "why": "A digital clock shows the hour first, then the minutes.",
+  "say": [
+   "The hour is 10.",
+   "The minutes are 25.",
+   "The time is 10:25."
+  ],
+  "answer": "The time is 10:25.",
+  "keep": [
+   {
+    "k": "clock",
+    "times": [
+     "10:25"
+    ],
+    "names": [
+     "hour: 10"
+    ]
+   },
+   {
+    "k": "clock",
+    "times": [
+     "10:25"
+    ],
+    "names": [
+     "minutes: 25"
+    ],
+    "shade": [
+     0,
+     25
+    ]
+   },
+   {
+    "k": "clock",
+    "times": [
+     "10:25"
+    ],
+    "names": [
+     "10:25"
+    ]
+   }
+  ]
+ },
+ "youdo-2": {
+  "goal": "We find: the missing numbers.",
+  "steps": [
+   "The numbers go up by 2 each time.",
+   "28 and 2 more is 30.",
+   "34 and 2 more is 36. The missing numbers are 30 and 36."
+  ],
+  "why": "Each number is 2 more than the number before.",
+  "say": [
+   "Count in 2s.",
+   "28, then 30.",
+   "The numbers are 30 and 36."
+  ],
+  "answer": "The numbers are 30 and 36.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   {
+    "k": "line",
+    "lo": 26,
+    "hi": 38,
+    "step": 2,
+    "lab": 2,
+    "jumps": [
+     [
+      28,
+      30,
+      "+2"
+     ]
+    ]
+   },
+   {
+    "k": "own",
+    "marks": [
+     [
+      "t",
+      218,
+      34,
+      "30,",
+      "b",
+      47.1
+     ],
+     [
+      "t",
+      476,
+      34,
+      "36",
+      "b",
+      48.3
+     ]
+    ]
+   }
+  ]
+ },
+ "youdo-3": {
+  "goal": "We find: how many squares there are.",
+  "steps": [
+   "There are 2 rows.",
+   "Each row has 4 squares: 4 + 4.",
+   "4 + 4 = 8. There are 8 squares."
+  ],
+  "why": "All the squares are the same size. Each row has the same number.",
+  "say": [
+   "2 rows of 4.",
+   "Count in 4s.",
+   "There are 8 squares."
+  ],
+  "answer": "There are 8 squares.",
+  "keep": [
+   {
+    "k": "arr",
+    "r": 2,
+    "c": 4,
+    "as": "sq",
+    "hr": [
+     0,
+     1
+    ]
+   },
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "4 + 4"
+     ]
+    }
+   ],
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "4 + 4 = [8]"
+     ]
+    }
+   ]
+  ]
+ }
+}
