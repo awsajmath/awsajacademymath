@@ -210,20 +210,20 @@
   },
   {
    "n": 24,
-   "say": "Pick 1 kind of coin. Count to 50.",
-   "ask": "How many coins until you say 50?",
-   "look_for": {
-    "right": "2 coins of 25 dh · 5 coins of 10 dh · 10 coins of 5 dh. 1 coin of 50 dh and 50 coins of 1 dh work.",
-    "mistake": "Uses different coins: 25, 10, 10 and 5."
-   }
-  },
-  {
-   "n": 25,
    "say": "The value matters, not the size.",
    "ask": "Which coin is worth more?",
    "look_for": {
     "right": "25 dh: its value is more, size does not matter.",
     "mistake": "Circles 5 dh: thinks 5 is more because 5 is more than 2."
+   }
+  },
+  {
+   "n": 25,
+   "say": "Pick 1 kind of coin. Count to 50.",
+   "ask": "How many coins until you say 50?",
+   "look_for": {
+    "right": "2 coins of 25 dh · 5 coins of 10 dh · 10 coins of 5 dh. 1 coin of 50 dh and 50 coins of 1 dh work.",
+    "mistake": "Uses different coins: 25, 10, 10 and 5."
    }
   }
  ]

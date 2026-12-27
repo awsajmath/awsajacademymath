@@ -296,7 +296,7 @@ dialog .dcl button{height:48px;padding:0 22px;border:0;border-radius:10px;backgr
       '<button class="row" data-do="rec">' + IC.grid + '<span><b>Recording paper</b><small>for board rounds</small></span><span class="ch">' + IC.right + '</span></button>' +
       (/^G[345]$/.test(S.g) ? '<button class="row wmrow" data-do="written">' + IC.grid + '<span><b>Written methods</b><small>3 problems a week, no timer</small></span><span class="ch">' + IC.right + '</span></button>' : '') +
       '<button class="pb2 green" data-do="sheets">' + IC.printer + '<span><small>Print</small>Print a sheet</span><span class="r">' + gname(S.g) + ' · Level ' + S.l + '</span></button>' +
-      '<button class="pb2 blue" data-assign-nf="' + S.g + '.L' + S.l + '">' + IC.send + '<span><small>Assign</small>Seesaw or Google</span><span class="r">' + gname(S.g) + ' · Level ' + S.l + '</span></button>' +
+      '<button class="pb2 blue" title="Assign: send this level to students in Seesaw or Google Classroom." data-assign-nf="' + S.g + '.L' + S.l + '">' + IC.send + '<span><small>Assign</small>Seesaw or Google</span><span class="r">' + gname(S.g) + ' · Level ' + S.l + '</span></button>' +
       '<div class="mark"><b>' + IC.check + ' Mark a sheet with the class</b><form id="markF"><input id="markC" placeholder="NF-4821-3K7Q" aria-label="The sheet’s code" autocomplete="off" spellcheck="false"><button>Mark it ›</button></form></div></div></article>' +
       // 3 follow the ladder
       '<article class="door"><div class="dh"><span class="num">3</span>Level by level · through the year</div><div class="db">' +

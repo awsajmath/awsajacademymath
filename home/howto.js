@@ -24,6 +24,7 @@
   const LOOK = { light: 'Light: the usual look.', dark: 'Dark: a dark screen, easier on the eyes in a dim room.', lavender: 'Soft lavender: a calm, low-glare look.' };
   const NFDO = { steps: 'Choose step by step: which facts, which drill, how long, how many.', one: 'One student: a drill for one student at a time.',
     set: 'Settings: more choices for the drills.', sheets: 'Practice sheets: print a sheet with its answer key.', nod: 'Number of the Day: a printable page, levels 1 to 7.',
+    written: 'Written methods: 3 column problems a week, on the board or on paper. No timer.',
     rec: 'Recording paper: for scores during board rounds. Nothing is saved on the site.', nextlv: 'Next level: move the class up one level.',
     today: 'Start today\u2019s round: today\u2019s choices on the board, ready to go.', playlv: 'Play this level: a drill of this ladder level on the board.' };
   const DRILL = { paper: 'One at a time: one fact on the screen at a time.', four: 'Four boxes: four facts at once, in four boxes.', chain: 'Chain: each answer starts the next fact.', say: 'Say it: the class says the answer out loud.' };

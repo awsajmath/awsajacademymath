@@ -183,24 +183,6 @@
   },
   {
    "n": 21,
-   "say": "Let's read a calendar.",
-   "ask": "What day is November 19?",
-   "look_for": {
-    "right": "Thursday",
-    "mistake": "Circles Wednesday: reads the day for 18."
-   }
-  },
-  {
-   "n": 22,
-   "say": "Find Fri at the top. Go down.",
-   "ask": "Where does it say Fri?",
-   "look_for": {
-    "right": "April 3, 10, 17 and 24.",
-    "mistake": "Goes across the row, not down."
-   }
-  },
-  {
-   "n": 23,
    "say": "Let's find a missing month.",
    "ask": "Which month is missing?",
    "look_for": {
@@ -209,7 +191,7 @@
    }
   },
   {
-   "n": 24,
+   "n": 22,
    "say": "Let's check Hamad.",
    "ask": "Is Hamad right?",
    "look_for": {
@@ -218,16 +200,7 @@
    }
   },
   {
-   "n": 25,
-   "say": "Let's read a calendar.",
-   "ask": "What day is March 3?",
-   "look_for": {
-    "right": "Tuesday",
-    "mistake": "Circles Monday: reads the day for 2."
-   }
-  },
-  {
-   "n": 26,
+   "n": 23,
    "say": "Let's find the month before.",
    "ask": "Which month comes before October?",
    "look_for": {
@@ -236,12 +209,39 @@
    }
   },
   {
-   "n": 27,
+   "n": 24,
    "say": "Let's find the days in a month.",
    "ask": "How many days in April?",
    "look_for": {
     "right": "30",
     "mistake": "Writes 5: counts the rows, not the days."
+   }
+  },
+  {
+   "n": 25,
+   "say": "Let's read a calendar.",
+   "ask": "What day is November 19?",
+   "look_for": {
+    "right": "Thursday",
+    "mistake": "Circles Wednesday: reads the day for 18."
+   }
+  },
+  {
+   "n": 26,
+   "say": "Find Fri at the top. Go down.",
+   "ask": "Where does it say Fri?",
+   "look_for": {
+    "right": "April 3, 10, 17 and 24.",
+    "mistake": "Goes across the row, not down."
+   }
+  },
+  {
+   "n": 27,
+   "say": "Let's read a calendar.",
+   "ask": "What day is March 3?",
+   "look_for": {
+    "right": "Tuesday",
+    "mistake": "Circles Monday: reads the day for 2."
    }
   }
  ]

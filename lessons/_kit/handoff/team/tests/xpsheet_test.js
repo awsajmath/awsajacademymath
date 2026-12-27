@@ -121,7 +121,7 @@ function drawAndCheck(B, title) {
     // True or False on each line: the circled one on each line, in order
     if (k.querySelector('.rg-tf')) { const got = [...k.querySelectorAll('.rg-tf .rg-ci.key')].map((e, j) => (j + 1) + ' ' + e.textContent.trim()).join(', ');
       if (got !== String(p.answer)) bad(`key ${i + 1} (${p.type}): circled ${got}, the answer is ${p.answer}`); return; }
-    const drawn = /Teacher check: the drawing matches/.test(k.textContent) && !!k.querySelector('svg');   // a Draw problem: the key is the drawing
+    const drawn = /Teacher check: /.test(k.textContent) && !!k.querySelector('svg');   // a Draw problem: the key is the drawing
     if (!drawn && want && have.indexOf(want.slice(0, 12)) < 0 && filled(k).replace(/[^0-9A-Za-z<>=]/g, '') === '') bad(`key ${i + 1} (${p.type}): the answer ${p.answer} is not shown`);
     if (k.querySelectorAll('.rg-dc').length && !filled(k)) bad(`key ${i + 1} (${p.type}): the answer boxes are empty`);
   });

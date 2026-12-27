@@ -286,6 +286,8 @@
     if (w > 420) return w / Math.max(1, h) >= 2.4 ? 'wide' : 'big';
     if (String(p.frame || '').replace(/\[\]/g, '').length > 46 || String(p.prompt || '').length + String(p.story || '').length > 140) return 'big';
     if (p.choices && p.choices.style === 'list' && p.choices.items.join('').length > 60) return 'big';
+    // a story over a sum in columns with 5 or more places: on half a page its TTh, Th, H, T, O would print too small to read
+    if (p.type === 'addsub_column' && p.story && w >= 200 && /TTh/.test(p.picture)) return 'big';
     if (!p.picture && String(p.frame || '').indexOf('\n') < 0) return 'small';
     return 'half';
   }

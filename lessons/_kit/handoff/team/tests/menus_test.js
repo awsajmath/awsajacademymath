@@ -103,7 +103,7 @@ async function site(b, W, H) {
   const tiles = await p.evaluate(() => [...document.querySelectorAll('#maTiles [data-tile]')].map(e => { const r = e.getBoundingClientRect(); return { h: r.height, w: r.width, b: r.bottom }; }));
   ok(tiles.length === 7 && tiles.every(t => t.h >= 120 && t.w >= 140), `${L}: 7 big grade tiles ${JSON.stringify(tiles.map(t => [Math.round(t.w), Math.round(t.h)]))}`);
   ok(tiles.every(t => t.b <= H), `${L}: the grade tiles are on the first screen`);
-  ok(await p.evaluate(() => !document.querySelector('a[href*="feedback.html"]')), `${L}: no Feedback inbox link on the home page`);
+  ok(await p.evaluate(() => { const a = [...document.querySelectorAll('a[href*="feedback.html"]')]; return a.length === 1 && /Tim only/.test(a[0].textContent); }), `${L}: one small Feedback inbox link on the home page, "Tim only" (Tim, 18 Dec)`);
   await inv(p, `${L} home`);
   await shot(p, `site-home-${W}`);
   // 2 taps: the Grade 5 tile, then Open on a lesson (on screen, no scrolling)
@@ -180,7 +180,7 @@ async function site(b, W, H) {
   await p.click('.pw-tile[data-strand=measurement]'); await p.waitForSelector('.pw-rung', { timeout: 10000 });
   const lad = await p.evaluate(() => ({ url: location.pathname, rungs: [...document.querySelectorAll('.pw-rung')].map(r => r.dataset.grade), links: [...document.querySelectorAll('.pw-ls a')].map(a => new URL(a.href).pathname) }));
   ok(/\/lessons\/intervention\/measurement\/$/.test(lad.url) && lad.rungs[0] === 'PK' && lad.rungs[lad.rungs.length - 1] === 'G5' && lad.links.length > 10, `${L}: /lessons/intervention/measurement/ is the ladder ${JSON.stringify(lad.rungs)}`);
-  const miss2 = lad.links.filter(h => { const f = path.join(ROOT, decodeURIComponent(h)); return !fs.existsSync(/\.html$/.test(f) ? f : path.join(f, 'index.html')); });
+  const miss2 = lad.links.filter(h => { const f = path.join(ROOT, decodeURIComponent(h)); return !fs.existsSync(/\.(html|pdf)$/.test(f) ? f : path.join(f, 'index.html')); });
   ok(!miss2.length, `${L}: ladder page links are real lessons (${miss2.slice(0, 2).join(', ')})`);
   await inv(p, `${L} ladder page`);
   await shot(p, `page-ladder-measurement-${W}`);
