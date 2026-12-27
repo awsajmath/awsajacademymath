@@ -480,8 +480,8 @@
   "why": "A row total is all the children in that row.",
   "say": [
    "Pick the 2 totals first.",
-   "Apple: 5 + 4 = 9 Banana:",
-   "2 + 4 = 6"
+   "Apple: 5 + 4 = 9",
+   "Banana: 2 + 4 = 6"
   ],
   "answer": "Apple: 5 + 4 = 9 Banana: 2 + 4 = 6 · Apple: 7 + 3 = 10 Banana: 6 + 1 = 7. Check: Apple total − Banana total = 3.",
   "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["Apple: ? + ? = ? Banana: ? + ? = 6"]}]]], "write": [[{"k": "own", "marks": [["t", 535.0, 163.0, 6, "r", 32]]}, {"k": "eq", "rows": ["Apple: ? + ? = ? Banana: ? + ? = 6"]}], [{"k": "own", "marks": [["t", 535.0, 99.0, 9, "r", 32], ["t", 535.0, 163.0, 6, "r", 32]]}, {"k": "eq", "rows": ["Apple: ? + ? = 9 Banana: ? + ? = 6"]}], [{"k": "own", "marks": [["t", 255.0, 99.0, 5, "r", 32], ["t", 395.0, 99.0, 4, "r", 32], ["t", 535.0, 99.0, 9, "r", 32], ["t", 255.0, 163.0, 2, "r", 32], ["t", 395.0, 163.0, 4, "r", 32], ["t", 535.0, 163.0, 6, "r", 32]]}, {"k": "eq", "rows": ["Apple: ? + ? = 9 Banana: ? + ? = 6"]}], [{"k": "own", "marks": [["t", 255.0, 99.0, 5, "r", 32], ["t", 395.0, 99.0, 4, "r", 32], ["t", 535.0, 99.0, 9, "r", 32], ["t", 255.0, 163.0, 2, "r", 32], ["t", 395.0, 163.0, 4, "r", 32], ["t", 535.0, 163.0, 6, "r", 32]]}, {"k": "eq", "rows": ["Apple: 5 + 4 = 9 Banana: 2 + 4 = 6", "Apple: 7 + 3 = 10 Banana: 6 + 1 = 7"]}]]}

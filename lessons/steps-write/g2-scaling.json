@@ -261,8 +261,8 @@
   "why": "Times as many means equal groups.",
   "say": [
    "Think of equal groups that make 12.",
-   "Mona 6.",
-   "Omar has 2 times as many."
+   "Mona 4.",
+   "Omar has 3 times as many."
   ],
   "answer": "Mona 6. Omar has 2 times as many · Mona 4. Omar has 3 times as many · Mona 2. Omar has 6 times as many. 3 cards (4 times) and 1 card (12 times) work too.",
   "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["Mona ?. Omar has ? times as many."]}]], "write": [{"k": "eq", "rows": ["Mona ?. Omar has ? times as many."]}, {"k": "eq", "rows": ["Mona ?. Omar has ? times as many."]}, {"k": "eq", "rows": ["Mona ?. Omar has ? times as many."]}, {"k": "eq", "rows": ["Mona 6. Omar has 2 times as many.", "Mona 4. Omar has 3 times as many.", "Mona 2. Omar has 6 times as many."]}]}

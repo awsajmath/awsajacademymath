@@ -630,7 +630,8 @@
     "180 − 60 = 120, so b = 120°.",
     "So a = 60° and b = 120° works."
    ],
-   "why": "Half of 360° is 180°."
+   "why": "Half of 360° is 180°.",
+   "echo": "a = [60]°, / b = [120]°"
   }
  },
  "g5-area-and-perimeter": {
@@ -773,7 +774,8 @@
     "So the triangle is 8 square cm. That is less than 20."
    ],
    "why": "A line from corner to corner cuts a square into 2 equal triangles.",
-   "one_line": true
+   "one_line": true,
+   "echo": "Square: [4] × [4] = [16]. / Triangle: [8]"
   }
  },
  "g5-area-of-any-triangle": {
@@ -878,7 +880,8 @@
     "180 − 65 = 115. There is a 115° card.",
     "So 65° works with 25° and with 115°."
    ],
-   "why": "2 angles that fit together make 1 bigger angle."
+   "why": "2 angles that fit together make 1 bigger angle.",
+   "echo": "[65]° + [25]° = [90]° / [65]° + [115]° = [180]°"
   }
  },
  "g5-calculate-with-metric-measures": {
@@ -977,7 +980,8 @@
     "The radii are 8 ÷ 2 = 4 and 12 ÷ 2 = 6.",
     "So the diameters are 8 cm and 12 cm, and the radii are 4 cm and 6 cm."
    ],
-   "why": "The radius is half of the diameter."
+   "why": "The radius is half of the diameter.",
+   "echo": "diameters: [8] cm and [12] cm / radii: [4] cm and [6] cm"
   }
  },
  "g5-classify-two-dimensional-figures-in-a-hierarchy": {
@@ -1995,7 +1999,8 @@
     "So the angles are 200°, 100° and 60°."
    ],
    "why": "All the children together make the full circle, 360°.",
-   "one_line": true
+   "one_line": true,
+   "echo": "football: [20] children, [200]° / swimming: [10] children, [100]° / running: [6] children, [60]°"
   },
   "e": {
    "mode": "add",
@@ -2482,7 +2487,8 @@
     "4 × 6 = 24 and 5 × 5 = 25 work.",
     "So a can be 3, 4, 5, 6 or 7."
    ],
-   "why": "Both rules must be true."
+   "why": "Both rules must be true.",
+   "echo": "a = [3], b = [7] / a = [4], b = [6]"
   },
   "e": {
    "mode": "add",
@@ -2681,7 +2687,8 @@
     "The x terms are 0, 1, 2, 3.",
     "So the pairs are (0, 0), (1, 3), (2, 6) and (3, 9)."
    ],
-   "why": "The first number is x. The second number is y."
+   "why": "The first number is x. The second number is y.",
+   "echo": "(0, 0) (1, [3]) / (2, [6]) (3, [9])"
   }
  },
  "g5-formulae": {

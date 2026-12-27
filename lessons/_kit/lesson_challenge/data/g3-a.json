@@ -236,7 +236,8 @@
     "Both sides are 18.",
     "So 3 × 6 = 9 × 2."
    ],
-   "why": "1 group of 9 is 3 groups of 3."
+   "why": "1 group of 9 is 3 groups of 3.",
+   "echo": "3 × [6] = 9 × [2]"
   }
  },
  "g3-add-and-subtract-1s-10s-100s-and-1000s": {
@@ -340,7 +341,8 @@
     "Add 2 more fifths. I added 3 fifths in all.",
     "So 2 and 4 fifths + 3 fifths = 3 and 2 fifths."
    ],
-   "why": "5 fifths make 1 whole."
+   "why": "5 fifths make 1 whole.",
+   "echo": "[2] [4/5] + [3/5] = 3 2/5"
   }
  },
  "g3-add-two-4-digit-numbers-more-than-one-exchange": {
@@ -730,7 +732,8 @@
     "QR 10 − QR 7 and 25 dh = QR 2 and 75 dh.",
     "So he has more than QR 2 left."
    ],
-   "why": "The change is what is left from QR 10."
+   "why": "The change is what is left from QR 10.",
+   "echo": "Total: QR [7] and [25] dh / Left: QR [2] and [75] dh"
   },
   "e": {
    "mode": "swap",
@@ -970,7 +973,8 @@
     "Draw A with 2 rows of 6. The area is 12.",
     "So 12 > 9, and A has the greater area."
    ],
-   "why": "Area is the number of squares, not the number of rows."
+   "why": "Area is the number of squares, not the number of rows.",
+   "echo": "A = [12] squares / B = [9] squares"
   }
  },
  "g3-compare-numbers-to-10000": {
@@ -1155,11 +1159,11 @@
    "lines": [
     "{3} notes and {250} dh",
     "{5} notes and {50} dh",
-    "{1} notes and {450} dh"
+    "{4} notes and {150} dh"
    ],
    "test": "100*v[0]+v[1]==550 and v[0]>0",
    "find": "[(n,550-100*n) for n in range(1,6)]",
-   "also": "Also 4 and 150 dh, or 2 and 350 dh.",
+   "also": "Also 2 and 350 dh, or 1 and 450 dh.",
    "say": "1 note of QR 1 is the same as 100 dh.",
    "ask": "How many dirhams is QR 5 and 50 dh?",
    "mistake": "Uses 4 notes and 50 dh. Forgets 100 dh.",
@@ -1485,7 +1489,8 @@
     "Jump back 2 eighths again: 1 and 4 eighths.",
     "So 2, 1 and 6 eighths, 1 and 4 eighths works."
    ],
-   "why": "The jumps are equal when we take away the same fraction."
+   "why": "The jumps are equal when we take away the same fraction.",
+   "echo": "2, 1 [6/8], 1 [4/8]"
   }
  },
  "g3-count-squares": {
@@ -1767,7 +1772,8 @@
     "Divide by 100: 7 tenths and 5 hundredths.",
     "So 75 dh = QR 0.75."
    ],
-   "why": "Dividing by 100 moves every digit 2 places right."
+   "why": "Dividing by 100 moves every digit 2 places right.",
+   "echo": "[50] + [25] = [75] dh / [75] ÷ 100 = QR [0.75]"
   }
  },
  "g3-divide-a-2-digit-number-by-10": {
@@ -1938,7 +1944,8 @@
     "30 ÷ 3 = 10 and 9 ÷ 3 = 3.",
     "So 639 ÷ 3 = 213."
    ],
-   "why": "We can divide each part and add the answers."
+   "why": "We can divide each part and add the answers.",
+   "echo": "[639] ÷ 3 = [213]"
   },
   "e": {
    "mode": "add",
@@ -2032,7 +2039,8 @@
     "Now there are 2 notes and 14 coins.",
     "So 2 notes and 14 coins make QR 3 and 40 dh."
    ],
-   "why": "100 ÷ 10 = 10, so QR 1 is 10 coins."
+   "why": "100 ÷ 10 = 10, so QR 1 is 10 coins.",
+   "echo": "[2] notes and [14] coins"
   },
   "e": {
    "mode": "swap",
@@ -2164,7 +2172,8 @@
     "9 is halfway between 8 and 10.",
     "So the line goes up every day."
    ],
-   "why": "The line goes up when the plant grows."
+   "why": "The line goes up when the plant grows.",
+   "echo": "Day 1: [4] cm / Day 2: [6] cm / Day 3: [9] cm"
   },
   "e": {
    "mode": "swap",
@@ -2389,7 +2398,8 @@
     "2 fifths line up with 4 tenths.",
     "So 2 and 2 fifths = 2 and 4 tenths."
    ],
-   "why": "Equal fractions are at the same point."
+   "why": "Equal fractions are at the same point.",
+   "echo": "2 [2/5] = 2 [4/10]"
   },
   "e": {
    "mode": "swap",
@@ -2436,7 +2446,8 @@
     "Subtract 400 m: 1,100 − 400 = 700.",
     "So Noor runs 1 km 100 m and Hamad runs 700 m."
    ],
-   "why": "1 km = 1,000 m."
+   "why": "1 km = 1,000 m.",
+   "echo": "Noor: 1 km [100] m / Hamad: [700] m"
   },
   "e": {
    "mode": "add",
@@ -2661,7 +2672,8 @@
     "10 less: start with 0 tens, like 3,607.",
     "So 10 less than 3,607 is 3,597."
    ],
-   "why": "10 tens are 1 hundred."
+   "why": "10 tens are 1 hundred.",
+   "echo": "10 less than [3,607] is [3,597]."
   },
   "e": {
    "mode": "swap",
@@ -2738,7 +2750,8 @@
     "Pick 3 different numbers that add to 11: 2, 4 and 5.",
     "So 2 cm + 4 cm + 5 cm = 11 cm."
    ],
-   "why": "The steps on the right are as tall as the left side."
+   "why": "The steps on the right are as tall as the left side.",
+   "echo": "[2] cm + [4] cm / + [5] cm = 11 cm"
   }
  },
  "g3-find-the-rule-in-an-input-output-table": {
@@ -2762,7 +2775,8 @@
     "Use add 9: 5 + 9 = 14.",
     "So use multiply by 4 too: 5 × 4 = 20."
    ],
-   "why": "We need more pairs to be sure of the rule."
+   "why": "We need more pairs to be sure of the rule.",
+   "echo": "Rule: [multiply by 4] / In 3 → Out 12 / In 5 → Out [20]"
   },
   "e": {
    "mode": "swap",
@@ -2785,7 +2799,8 @@
     "The rule is multiply by 6.",
     "So In 4 with multiply by 6 makes Out 24."
    ],
-   "why": "The rule changes the input into the output."
+   "why": "The rule changes the input into the output.",
+   "echo": "In [4] → / Rule: [multiply by 6] → / Out 24"
   }
  },
  "g3-flexible-partitioning-of-numbers-to-10000": {
@@ -2809,7 +2824,8 @@
     "Now there are 2 thousands and 15 hundreds.",
     "So 2 thousands and 15 hundreds make 3,500."
    ],
-   "why": "An exchange does not change the number."
+   "why": "An exchange does not change the number.",
+   "echo": "[2] thousands and [15] hundreds"
   }
  },
  "g3-flexibly-partition-decimals": {
@@ -2833,7 +2849,8 @@
     "Exchange 1 tenth for 10 hundredths.",
     "So 1.64 = 1 + 0.5 + 0.14 too."
    ],
-   "why": "1 tenth is the same as 10 hundredths."
+   "why": "1 tenth is the same as 10 hundredths.",
+   "echo": "1.64 = [1] + [0.5] + [0.14]"
   },
   "e": {
    "mode": "add",
@@ -2868,7 +2885,8 @@
     "Give 1 tenth to 0.08 to make 0.18.",
     "So 0.5 + 0.18 = 0.68 too."
    ],
-   "why": "When one part is 1 tenth less, the other is 1 tenth more."
+   "why": "When one part is 1 tenth less, the other is 1 tenth more.",
+   "echo": "[0.5] + [0.18] = 0.68"
   }
  },
  "g3-fractions-on-a-number-line": {
@@ -2941,7 +2959,8 @@
     "3 fourths are 75 hundredths.",
     "So 3 fourths = 0.75."
    ],
-   "why": "A fraction and a decimal can show the same amount."
+   "why": "A fraction and a decimal can show the same amount.",
+   "echo": "[3/4] = [0.75]"
   },
   "e": {
    "mode": "swap",
@@ -3086,7 +3105,8 @@
     "Now there are 5 tenths and 18 hundredths.",
     "So 5 tenths + 18 hundredths = 68 hundredths."
    ],
-   "why": "10 hundredths = 1 tenth."
+   "why": "10 hundredths = 1 tenth.",
+   "echo": "68/100 = [5/10] + [18/100]"
   }
  },
  "g3-hundredths-on-a-place-value-chart": {

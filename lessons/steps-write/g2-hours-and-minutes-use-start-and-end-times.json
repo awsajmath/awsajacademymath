@@ -285,8 +285,8 @@
   "say": [
    "Jump 1 hour.",
    "Then jump 20 minutes.",
-   "From 3:00 p.m.",
-   "to 4:20 p.m."
+   "From 5:45 p.m.",
+   "to 7:05 p.m."
   ],
   "answer": "From 3:00 p.m. to 4:20 p.m · From 5:45 p.m. to 7:05 p.m. Check: count on 1 hour, then 20 minutes.",
   "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["From ?:? p.m. to ?:? p.m."]}]], "write": [{"k": "eq", "rows": ["From ?:? p.m. to ?:? p.m."]}, {"k": "eq", "rows": ["From ?:? p.m. to ?:? p.m."]}, {"k": "eq", "rows": ["From ?:00 p.m. to ?:? p.m."]}, {"k": "eq", "rows": ["From 3:00 p.m. to 4:20 p.m.", "From 5:45 p.m. to 7:05 p.m."]}]}

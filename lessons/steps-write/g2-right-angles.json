@@ -527,7 +527,7 @@
   "say": [
    "First write the right angles",
    "in each turn.",
-   "half turn + half turn"
+   "quarter turn + three-quarter turn"
   ],
   "answer": "Half turn + half turn · quarter turn + three-quarter turn · quarter turn + quarter turn + half turn. 4 quarter turns work too. Order does not matter.",
   "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["? + ?"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["? + ?"]}], [{"k": "own"}, {"k": "eq", "rows": ["? + ?"]}], [{"k": "own"}, {"k": "eq", "rows": ["? + ?"]}], [{"k": "own"}, {"k": "eq", "rows": ["half turn + half turn", "quarter turn + three-quarter turn", "quarter turn + quarter turn + half turn"]}]]}

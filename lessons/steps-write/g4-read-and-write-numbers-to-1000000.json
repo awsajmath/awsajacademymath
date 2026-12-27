@@ -568,6 +568,6 @@
    "three hundred five thousand, forty = 305,040"
   ],
   "answer": "Three hundred five thousand, forty = 305,040 · three hundred twenty-one thousand, six hundred = 321,600. Read the number out loud to check.",
-  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["three hundred five thousand, ? = ?"]}]], "write": [{"k": "eq", "rows": ["three hundred five thousand, ? = ?"]}, {"k": "eq", "rows": ["three hundred five thousand, forty = ?"]}, {"k": "eq", "rows": ["three hundred five thousand, forty = ?"]}, {"k": "eq", "rows": ["three hundred five thousand, forty = 305,040", "three hundred twenty-one thousand, six hundred = 321,600"]}]}
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["three hundred five thousand, ? = ?"]}]], "write": [{"k": "eq", "rows": ["three hundred five thousand, ? = ?"]}, {"k": "eq", "rows": ["three hundred five thousand, forty", "= ?"]}, {"k": "eq", "rows": ["three hundred five thousand, forty", "= ?"]}, {"k": "eq", "rows": ["three hundred five thousand, forty", "= 305,040", "three hundred twenty-one thousand, six hundred", "= 321,600"]}]}
  }
 }

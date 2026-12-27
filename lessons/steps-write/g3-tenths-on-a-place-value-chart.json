@@ -290,7 +290,7 @@
   "why": "1 one is the same as 10 tenths.",
   "say": [
    "Exchange 1 one for 10 tenths.",
-   "3.2 = 3 ones and 2 tenths"
+   "3.2 = 2 ones and 12 tenths"
   ],
   "answer": "3.2 = 3 ones and 2 tenths · 3.2 = 2 ones and 12 tenths · 3.2 = 0 ones and 32 tenths. Also 1 one and 22 tenths. There are 4 ways.",
   "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["3.2 = 3 ones and 2 tenths"]}]], "write": [{"k": "eq", "rows": ["3.2 = 3 ones and 2 tenths"]}, {"k": "eq", "rows": ["3.2 = 3 ones and 2 tenths"]}, {"k": "eq", "rows": ["3.2 = 3 ones and 2 tenths"]}, {"k": "eq", "rows": ["3.2 = 3 ones and 2 tenths", "3.2 = 2 ones and 12 tenths", "3.2 = 0 ones and 32 tenths"]}]}

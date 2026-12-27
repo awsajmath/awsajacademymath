@@ -366,8 +366,8 @@
   "say": [
    "1 kg is 1,000 g.",
    "Noor needs 700 g more.",
-   "300 g + 200",
-   "g + 500 g = 1 kg"
+   "300 g + 200 g",
+   "+ 500 g = 1 kg"
   ],
   "answer": "300 g + 200 g + 500 g = 1 kg · 300 g + 350 g + 350 g = 1 kg. The 2 bags add to 700 g.",
   "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["300 g + ? g + ? g = 1 kg"]}]], "write": [{"k": "eq", "rows": ["300 g + ? g + ? g = 1 kg"]}, {"k": "eq", "rows": ["300 g + ? g + ? g = 1 kg"]}, {"k": "eq", "rows": ["300 g + 200 g + 500 g = 1 kg"]}, {"k": "eq", "rows": ["300 g + 200 g + 500 g = 1 kg", "300 g + 350 g + 350 g = 1 kg"]}]}

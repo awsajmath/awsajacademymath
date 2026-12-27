@@ -472,7 +472,7 @@
    "than a sphere."
   ],
   "answer": "A cube has more edges than a sphere · A triangular prism has more edges than a square-based pyramid. 12 is more than 0. 9 is more than 8.",
-  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["A cube has more edges than a ?."]}]], "write": [{"k": "eq", "rows": ["A cube has more edges than a ?."]}, {"k": "eq", "rows": ["A cube has more edges than a sphere."]}, {"k": "eq", "rows": ["A cube has more edges than a sphere."]}, {"k": "eq", "rows": ["A cube has more edges than a sphere.", "A triangular prism has more edges than a square-based pyramid."]}]}
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["A cube has more edges than a ?."]}]], "write": [{"k": "eq", "rows": ["A cube has more edges than a ?."]}, {"k": "eq", "rows": ["A cube has more edges than a sphere."]}, {"k": "eq", "rows": ["A cube has more edges than a sphere."]}, {"k": "eq", "rows": ["A cube has more edges than a sphere.", "A triangular prism has more edges", "than a square-based pyramid."]}]}
  },
  "exit-1": {
   "goal": "We decide: do all 3D shapes have an even number of edges?",

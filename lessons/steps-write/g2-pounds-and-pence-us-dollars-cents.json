@@ -546,8 +546,8 @@
   "why": "Every coin has its own value.",
   "say": [
    "Start with the greatest coin.",
-   "50 dh + 25",
-   "dh + 10 dh = 85 dh"
+   "50 dh + 10 dh",
+   "+ 5 dh = 65 dh"
   ],
   "answer": "50 dh + 25 dh + 10 dh = 85 dh · 50 dh + 25 dh + 5 dh = 80 dh · 50 dh + 10 dh + 5 dh = 65 dh. These are the only 3 ways. Order does not matter.",
   "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["50 dh + ? dh + 10 dh = ? dh"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["50 dh + ? dh + 10 dh = ? dh"]}], [{"k": "own"}, {"k": "eq", "rows": ["50 dh + ? dh + 10 dh = ? dh"]}], [{"k": "own"}, {"k": "eq", "rows": ["50 dh + ? dh + 10 dh = ? dh"]}], [{"k": "own"}, {"k": "eq", "rows": ["50 dh + 25 dh + 10 dh = 85 dh", "50 dh + 25 dh + 5 dh = 80 dh", "50 dh + 10 dh + 5 dh = 65 dh"]}]]}

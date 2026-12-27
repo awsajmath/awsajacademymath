@@ -246,8 +246,8 @@
   "why": "1 day is 24 hours.",
   "say": [
    "Pick your sleep and school hours first.",
-   "sleep 10 + school",
-   "6 + other 8 = 24 hours"
+   "sleep 10 + school 6",
+   "+ other 8 = 24 hours"
   ],
   "answer": "Sleep 10 + school 6 + other 8 = 24 hours. Check: the 3 numbers add to 24.",
   "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["sleep 10 + school 6 + other ? = 24 hours"]}]], "write": [{"k": "eq", "rows": ["sleep 10 + school 6 + other ? = 24 hours"]}, {"k": "eq", "rows": ["sleep 10 + school 6 + other ? = 24 hours"]}, {"k": "eq", "rows": ["sleep 10 + school 6 + other 8 = 24 hours"]}, {"k": "eq", "rows": ["sleep 10 + school 6 + other 8 = 24 hours"]}]}

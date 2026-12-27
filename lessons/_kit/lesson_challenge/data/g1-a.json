@@ -26,7 +26,8 @@
     "10 more is 1 ten more: 67.",
     "So 10 less is 47 and 10 more is 67."
    ],
-   "why": "Only the tens digit changes by 1."
+   "why": "Only the tens digit changes by 1.",
+   "echo": "10 less: [47] / My number: [57] / 10 more: [67]"
   },
   "e": {
    "mode": "add",
@@ -1210,7 +1211,8 @@
     "E has 4 triangles: 4 faces.",
     "So B, D and E have a triangle face."
    ],
-   "why": "A face is a flat side of a shape."
+   "why": "A face is a flat side of a shape.",
+   "echo": "B: [5] faces / D: [5] faces / E: [4] faces"
   },
   "e": {
    "mode": "swap",
@@ -1440,7 +1442,8 @@
     "15 + 1 = 16.",
     "So the total is QR 16."
    ],
-   "why": "2 coins of 50 dh are QR 1."
+   "why": "2 coins of 50 dh are QR 1.",
+   "echo": "QR [10] + QR [5] / + 50 dh + 50 dh / = QR [16]"
   }
  },
  "g1-count-money-pence-us-dollars-cents": {
@@ -2006,7 +2009,8 @@
     "50 is 5 groups of 10.",
     "So 50 ÷ 10 = 5."
    ],
-   "why": "Count the groups of 10."
+   "why": "Count the groups of 10.",
+   "echo": "[50] ÷ 10 = [5]"
   }
  },
  "g1-divide-by-2": {
@@ -2107,7 +2111,8 @@
     "5 groups of 5 are 25.",
     "So A is 25 ÷ 5 = 5."
    ],
-   "why": "1 more group is 5 more."
+   "why": "1 more group is 5 more.",
+   "echo": "A: [25] ÷ 5 = [5] / B: [20] ÷ 5 = [4]"
   }
  },
  "g1-doubling-and-halving": {
@@ -2499,7 +2504,8 @@
     "5 + 5 + 5 = 15.",
     "So a third of 15 is 5."
    ],
-   "why": "A third is 1 of 3 equal groups."
+   "why": "A third is 1 of 3 equal groups.",
+   "echo": "1/3 of [15] = [5]"
   },
   "e": {
    "mode": "swap",
@@ -2598,7 +2604,8 @@
     "4 + 4 + 4 = 12.",
     "So a third of 12 is 4."
    ],
-   "why": "All the equal parts together make the whole."
+   "why": "All the equal parts together make the whole.",
+   "echo": "[1/3] of [12] = 4"
   },
   "e": {
    "mode": "swap",
@@ -2897,7 +2904,8 @@
     "24 − 16 = 8. 8 hours are left.",
     "So 10 + 6 + 8 = 24 hours."
    ],
-   "why": "1 day is 24 hours."
+   "why": "1 day is 24 hours.",
+   "echo": "sleep [10] + school [6] / + other [8] = 24 hours"
   },
   "e": {
    "mode": "add",

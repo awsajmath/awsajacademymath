@@ -250,7 +250,8 @@
     "1,000 − 500 = 500 mL for the last jug.",
     "So the jugs have 200, 300 and 500 mL."
    ],
-   "why": "The total stays 1,000 mL."
+   "why": "The total stays 1,000 mL.",
+   "echo": "[200] mL + [300] mL / + [500] mL = 1,000 mL"
   }
  },
  "g3-measure-in-kilometres-and-metres": {
@@ -359,7 +360,8 @@
     "Go half an inch more.",
     "So line B is 2 and 1 half inches long."
    ],
-   "why": "Half an inch is halfway between 2 inch marks."
+   "why": "Half an inch is halfway between 2 inch marks.",
+   "echo": "A = [2] inches / B = [2] [1/2] inches"
   }
  },
  "g3-multiples-of-3": {
@@ -1541,7 +1543,8 @@
     "Draw B: 5 cm by 2 cm. 5 + 2 + 5 + 2 = 14 cm.",
     "So A is 10 cm and B is 14 cm."
    ],
-   "why": "2 more cm on the length adds 4 cm in all."
+   "why": "2 more cm on the length adds 4 cm in all.",
+   "echo": "A = [10] cm / B = [14] cm"
   }
  },
  "g3-polygons": {
@@ -1698,7 +1701,7 @@
    "p": "Draw exactly 4 counters on the chart. Make a 3-digit number. Find 3 ways.",
    "lines": [
     "{2} hundreds, {1} tens, {1} ones = {211}",
-    "{1} hundreds, {0} tens, {3} ones = {103}",
+    "{2} hundreds, {0} tens, {2} ones = {202}",
     "{4} hundreds, {0} tens, {0} ones = {400}"
    ],
    "note": "Slide 18 is the only problem on missing counters, like Exit question 2.",
@@ -2094,7 +2097,8 @@
     "Add the dirhams: 25 + 50 = 75.",
     "So the book is QR 3 and 75 dh."
    ],
-   "why": "100 dh make QR 1, so we add riyals and dirhams apart."
+   "why": "100 dh make QR 1, so we add riyals and dirhams apart.",
+   "echo": "pen: QR 2 and 25 dh / book: QR [3] and [75] dh"
   }
  },
  "g3-subtract-from-mixed-numbers": {
@@ -2554,7 +2558,8 @@
     "10 tenths ÷ 5 = 2 tenths.",
     "So 5 intervals are 0.2 each."
    ],
-   "why": "All the intervals together make 1."
+   "why": "All the intervals together make 1.",
+   "echo": "[5] intervals. / Each interval is [0.2]."
   }
  },
  "g3-tenths-on-a-place-value-chart": {
@@ -2603,7 +2608,8 @@
     "Now there are 2 ones and 12 tenths.",
     "So 2 ones and 12 tenths is also 3.2."
    ],
-   "why": "1 one is the same as 10 tenths."
+   "why": "1 one is the same as 10 tenths.",
+   "echo": "3.2 = [2] ones and [12] tenths"
   }
  },
  "g3-the-3-6-and-9-times-tables": {
@@ -2642,7 +2648,7 @@
    "find": "[(5*b,b) for b in (3,6,9)]",
    "count": 3,
    "also": "30 is double 15. 45 is 15 + 30.",
-   "say": "5 groups of 3 is 15, so 15 ÷ 3 = 5.",
+   "say": "5 groups of 9 is 45, so 45 ÷ 9 = 5.",
    "ask": "What is 5 × 3?",
    "mistake": "Uses the same first number 3 times.",
    "steps": [
@@ -2651,7 +2657,8 @@
     "Use the 9s table: 5 × 9 = 45.",
     "So 45 ÷ 9 = 5."
    ],
-   "why": "Multiplication and division are related facts."
+   "why": "Multiplication and division are related facts.",
+   "echo": "[45] ÷ [9] = 5"
   }
  },
  "g3-thousands": {
@@ -2684,7 +2691,7 @@
    "lines": [
     "{3} thousands and {10} hundreds = 4,000",
     "{2} thousands and {20} hundreds = 4,000",
-    "{1} thousands and {30} hundreds = 4,000"
+    "{1} thousand and {30} hundreds = 4,000"
    ],
    "test": "1000*v[0]+100*v[1]==4000 and min(v)>0",
    "find": "[(a,40-10*a) for a in (1,2,3)]",
@@ -2729,7 +2736,8 @@
     "2 up: 4 + 2 = 6, so (3, 6).",
     "So 2 down is 4 − 2 = 2: (3, 2)."
    ],
-   "why": "Only 1 number changes for each move."
+   "why": "Only 1 number changes for each move.",
+   "echo": "([5], [4]) ([1], [4]) / ([3], [6]) ([3], [2])"
   },
   "e": {
    "mode": "swap",
@@ -3035,7 +3043,8 @@
     "Draw B: 2 rows of 4. That is 8 squares.",
     "So B has the greater area: 8 is more than 6."
    ],
-   "why": "The area is the squares inside, not the length."
+   "why": "The area is the squares inside, not the length.",
+   "echo": "A = [6] square units / B = [8] square units"
   }
  },
  "g3-write-money-using-decimals": {
@@ -3100,12 +3109,12 @@
    "lines": [
     "{3} weeks and {3} days",
     "{2} weeks and {10} days",
-    "{1} weeks and {17} days"
+    "{0} weeks and {24} days"
    ],
    "test": "7*v[0]+v[1]==24 and min(v)>=0",
    "find": "[(w,24-7*w) for w in range(4)]",
    "count": 4,
-   "also": "Also 0 weeks and 24 days.",
+   "also": "Also 1 week and 17 days.",
    "say": "3 weeks is 21 days. 21 + 3 = 24.",
    "ask": "How many days are in 2 weeks?",
    "mistake": "Uses 10 days in 1 week.",
