@@ -8,7 +8,7 @@
    {y:} {o:} {g:} are colored numbers and {a:} is the answer. Test: lessons/_kit/handoff/team/tests/showmore_test.js */
 (function () {
   'use strict';
-  const D = '(?:\\d{1,3}(?:,\\d{3})+(?:\\.\\d+)?|\\d+(?:\\.\\d+)?)', NB = '(?<![\\d/.,])', SUP = '⁰¹²³⁴⁵⁶⁷⁸⁹', NA = '(?![\\d/' + SUP + ']|[.,]\\d)', FR = '(?:\\d+ \\d+/\\d+|\\d+/\\d+)', V = '(?:' + FR + '|' + D + ')';
+  const D = '(?:\\d{1,3}(?:,\\d{3})+(?!\\d)(?:\\.\\d+)?|\\d+(?:\\.\\d+)?)', NB = '(?<![\\d/.,])', SUP = '⁰¹²³⁴⁵⁶⁷⁸⁹', NA = '(?![\\d/' + SUP + ']|[.,]\\d)', FR = '(?:\\d+ \\d+/\\d+|\\d+/\\d+)', V = '(?:' + FR + '|' + D + ')';
   const re = (s, f) => new RegExp(s, f || 'i'), all = (t, s) => [...String(t).matchAll(re(s, 'gi'))];
   const rnd = v => +(+v).toFixed(6), near = (a, b) => Math.abs(a - b) < 1e-6 * Math.max(1, Math.abs(a)), isI = v => near(v, Math.round(v));
   const num = t => { const s = String(t).replace(/,/g, '').replace('−', '-').trim(), m = s.match(/^(?:(\d+) )?(\d+)\/(\d+)$/); return m ? (+m[1] || 0) + m[2] / m[3] : parseFloat(s); };
@@ -96,6 +96,7 @@
   const pic = f => Object.assign(f, { pic: 1 });
   const RULES = {}, tryAll = (Q, R) => { for (const r of R) { let p = null; try { p = r(Q); } catch (e) { if (window.AWSAJ_MORE_LOG) console.log('MORE ' + e.stack); } if (p) { Q.rule = (RULES[Q.k] || []).findIndex(x => x.f === r); return p; } } return null; };
   window.AwsajShowMore = Q => {
+    Q.X = Q.X.replace(/(\d+)\. (\d+)/g, (m, a, b) => Q.W.includes(`${a}.${b}`) ? `${a}.${b}` : m);      // "4. 7": the picture's 4.7
     const R = (RULES[Q.k] || []).filter(r => !r.g || r.g.includes(Q.g)).map(r => r.f), p = tryAll(Q, R) || (Q.X !== Q.W && tryAll(Object.assign(Q, { W: Q.X }), R.filter(r => r.pic))) || null;
     const w = p && !Array.isArray(p) && p._p && Q.K.match(/^(\w+ is (?:right|wrong|correct|not correct))\b/); if (w) p._p.end.s += ` So {a:${w[1]}}.`; return p;
   };
