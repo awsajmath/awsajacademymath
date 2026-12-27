@@ -225,5 +225,14 @@
       let m = Q.X.match(re(`^\\W*(?:complete\\W+|find the missing number\\W+)?(${D}) × □? ?= (${D})${NA}\\W*$`)), s, z; if (m) { s = num(m[1]); z = num(m[2]); } else if ((m = Q.W.match(re(`(${D}) is how many times (?:the size of|as (?:much|big|many) as) (${D})${NA}`)))) { z = num(m[1]); s = num(m[2]); } if (!m) return null; const n = rnd(z / s); if (!isI(n) || n < 2 || n > 20 || !hit(Q, n)) return null; return jumps(n, s, 'n', { end: /how many times/i.test(Q.W) ? `${m[1]} is {a:${n}} times the size of ${m[2]}.` : `So ${fn(s)} × {a:${n}} = ${fn(z)}.` });
     },
   ];
-  window.AwsajShowMore.add('numberline', L);
+  // Grade 5: a number a step points at (yellow, orange, green) must be written on the line too, not only have a colored tick
+  const tidy = c => {
+    const E = c && c._p; if (!E || E.kind !== 'told' || c.labels === 'all' || c.labels === 'none') return c;
+    const open = !!c.open, mk = (c.marks || []).filter(v => typeof v === 'number'), set = Array.isArray(c.labels) ? c.labels : open ? mk : [c.from, c.to], add = [], same = (x, y) => Math.abs(x - y) < 1e-9;
+    E.st.concat(E.end).forEach(o => { const J = o.J || [], up = J.slice(0, o.n == null ? J.length : o.n).concat(J.slice(0, 1).map(j => ({ a: j.a, b: j.a }))); if (o.qt) return;
+      Object.keys(o.hi || {}).filter(v => o.hi[v] !== A).map(Number).forEach(v => { if (!(E.q || []).some(x => same(x, v)) && !set.concat(add).some(x => same(x, v)) && !up.some(j => same(j.a, v) || same(j.b, v))) add.push(v); }); });
+    if (add.length) c.labels = set.concat(add).sort((x, y) => x - y); return c;
+  };
+  const tidyG5 = window.AwsajShowMore.kit.tidyG5 = f => Object.assign(Q => { const r = f(Q); if (Q.g !== 'g5') return r; if (Array.isArray(r)) r.forEach(p => { if (p && p.set) p.set.forEach(tidy); }); else tidy(r); return r; }, f.pic ? { pic: 1 } : null);
+  window.AwsajShowMore.add('numberline', L.map(tidyG5));
 })();
