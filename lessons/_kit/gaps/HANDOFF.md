@@ -48,6 +48,8 @@ Join the newest main; no conflict marks (`git grep -lE '^(<<<<<<< |>>>>>>> )'`);
 
 ## Old steps seen to be wrong (not changed yet)
 **Also mend lists/tools-to-mend.csv (168 single tools of the finished problems): 23 have no Show me, 145 miss part of the answer, most of them older steps.** This list and the lines below are part 4 of Tim's prompt.
+**Also handoff/tool-check/LEFT_27DEC.md: 316 of the first three tools on 231 problems that are off because they miss part of the answer** (about half on the new two-question problems of 27 Dec). Skip any that the steps in this folder already mend.
+- g5-fractions-as-division ido-0 sharemat: shows 20 dates, not 22
 - g1-divide-by-5 youdo-7 equalgroups, array: "Now divide by 20"
 - g1-recognise-three-quarters youdo-9 paperfold: says red, the cubes are green
 - g1-tell-time-to-the-hour youdo-8 countingstick: 15 minutes, the slide shows 10
