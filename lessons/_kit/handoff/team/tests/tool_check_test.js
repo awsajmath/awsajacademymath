@@ -78,13 +78,13 @@ const SLUG = 'g2-multiply-by-3', Q = 'youdo-7';
   const e = await open({ 'g2-multiply-by-4': { [A.mark]: [1] } }), E = await e.row(); await e.x.close(); is(E.names.join() === A.names.join(), 'the same row in another lesson stays', E);
   const f = await open(OFF, true); await f.row(); await f.p.waitForTimeout(4500); const F = await f.p.evaluate(() => { const el = document.querySelector('.gbest-top[data-best]'); return { names: [...el.querySelectorAll('.gbb:not(.gbecho):not(.g3xt)')].map(z => z.dataset.k), echo: !!el.querySelector('.gbecho') }; }); await f.x.close();
   is(F.names.join() === left.join() && F.echo === A.echo, 'the list comes late: the row is drawn again', F);
-  // a tool after the first three (from the teacher notes): off the row and out of the numbers, the others stay; another problem's mark does nothing
+  // a tool after the first three (from the teacher notes): off the row and out of the numbers, the others stay; another set-up's mark does nothing
   const SX = 'g1-make-equal-groups-grouping', QX = 'pre-0', g = await open({}, false, SX, QX), G = await g.row();
   is(G.extra.length > 1, 'the row has tools after Class echo', G); if (G.extra.length) {
-    const X = await g.p.evaluate(q => { const el = document.querySelector('.gbest-top[data-best]'), z = [...el.querySelectorAll('.g3xt')].map(b => b._cfg); return { cfg: z, m: z.map(c => AwsajPlayer.extraMark(q, c)), other: z.map(c => AwsajPlayer.extraMark('youdo-99', c)) }; }, QX); await g.x.close();
+    const X = await g.p.evaluate(() => { const el = document.querySelector('.gbest-top[data-best]'), z = [...el.querySelectorAll('.g3xt')].map(b => b._cfg); return { cfg: z, m: z.map(c => AwsajPlayer.extraMark(c)), other: z.map(c => AwsajPlayer.extraMark(Object.assign({}, c, { n9: 99 }))) }; }); await g.x.close();
     is(X.cfg.every(Boolean), 'each extra button knows its set-up', X); const go = async m => { const h = await open({ [SX]: { [G.mark]: m } }, false, SX, QX), H = await h.row(); await h.x.close(); is(!h.errs.length, 'no script error (extra)', h.errs); return H; };
     const H = await go(X.m); is(!H.extra.length && H.names.join() === G.names.join() && H.echo === G.echo, 'all extra tools off: the best tools and Class echo stay', H);
-    is(H.nums.length === G.nums.length - G.extra.length, 'their numbers go too', [G.nums, H.nums]); const O = await go(X.other); is(O.extra.join() === G.extra.join(), 'the mark is for one problem', O);
+    is(H.nums.length === G.nums.length - G.extra.length, 'their numbers go too', [G.nums, H.nums]); const O = await go(X.other); is(O.extra.join() === G.extra.join(), 'the mark is for one set-up', O);
   }
   { const { faultsOf } = require(path.join(KIT, 'tool_check.js')), tool = (at, k, end) => ({ at, k, name: k, cfg: { k }, ...(end ? { parts: [{ steps: [end], eq: '' }] } : { none: 'no Show me' }) }), pr = o => Object.assign({ q: 'q', label: 'Q', words: '5 × 8 =', key: '40', mark: 'm', xmark: 'xa xb xc', tools: [tool(0, 'array'), tool('xa', 'cube'), tool('xb', 'hundred', 'So 5 × 6 = 30.'), tool('xc', 'counters', 'So 5 × 8 = 40.')] }, o), S0 = () => ({ faults: {}, fine: {} });
     const r = faultsOf(S0(), 'l', [pr()], true).out; is(r.map(f => f.k + f.off).join() === 'cube1,hundred1', 'an extra tool with no Show me or a wrong end is off, also with --keep; a Best tool with no Show me stays', r);

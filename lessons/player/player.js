@@ -3116,11 +3116,10 @@
   const offNow = () => { const el = document.querySelector('#guide > .gbest-top, #guideBody > .gbest-top'), off = el ? bestOff(el) : []; if (!off.length) return [];
     let raw = []; try { raw = JSON.parse(el.dataset.best); } catch (e) { } const B = bestParse(el, true);
     return B.list.map((c, i) => ({ c, at: B.at[i] })).filter(x => off.includes(x.at)).map(x => ({ k: x.c.k, was: (raw[x.at] || x.c).k, name: bestName(x.c, B.meta) })); };
-  // the other tools of the teacher notes, that join the row after Class echo (guide3.js): each has its own mark, made from the problem
-  // and its set-up, in the same list. AWSAJ_ALL_TOOLS: the tool check looks at every one of them
-  const extraMark = (q, cfg) => 'x' + rowMark(q + '|' + JSON.stringify(cfg || {}));
-  const extraOff = cfg => { if (!cfg || window.AWSAJ_ALL_TOOLS) return false; const el = document.querySelector('#guide > .gbest-top, #guideBody > .gbest-top'), off = el ? bestOff(el) : []; if (!off.length) return false;
-    const cp = currentProblem(); return !!cp && off.includes(extraMark(cp.key, cfg)); };
+  // the other tools of the teacher notes, that join the row after Class echo (guide3.js): each has its own mark, made from its
+  // set-up, in the list of the row it joins (so a problem that moves to another place in the lesson keeps its marks). AWSAJ_ALL_TOOLS: the tool check looks at every one of them
+  const extraMark = cfg => 'x' + rowMark(JSON.stringify(cfg || {}));
+  const extraOff = cfg => { if (!cfg || window.AWSAJ_ALL_TOOLS) return false; const el = document.querySelector('#guide > .gbest-top, #guideBody > .gbest-top'), off = el ? bestOff(el) : []; return off.includes(extraMark(cfg)); };
   Object.assign(window.AwsajPlayer, { bestFill, bestParse, bestOff, offNow, rowMark, toolSwap, extraMark, extraOff });
   // the list can arrive after the guide is drawn: the rows it names are drawn again
   if (PLAYER_DIR && !window.AwsajToolsOff) { const sc = document.createElement('script'); sc.src = PLAYER_DIR + 'toolsoff.js'; document.head.appendChild(sc);

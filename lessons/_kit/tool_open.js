@@ -30,7 +30,7 @@ async function readProblem(q) {
   const o = { q, label: it.label, at: cp && cp.key, text: TK.textOf(el), words: TK.textOf(el, false, true), key, tools: [] };
   if (!row || row.dataset.src === 'tools') return Object.assign(o, { norow: 1 });
   o.mark = P.rowMark(row.dataset.best || '');
-  o.xmark = AwsajTKextra(row, q).map(c => P.extraMark(q, c)).join(' ');
+  o.xmark = AwsajTKextra(row, q).map(c => P.extraMark(c)).join(' ');
   // unchanged since the last check: 1 its Best tools, 2 its other tools, 3 both
   const sm = window.awsajSame ? +await window.awsajSame(q, o.words, o.key, o.mark, o.label, o.xmark) : 0;
   if (sm) { o.same = sm; if (sm === 3) return o; }
@@ -57,7 +57,7 @@ async function readProblem(q) {
   };
   // after the first three: the other tools of the teacher notes, numbered on in the same row (guide3.js joinTools)
   const B = P.bestParse(row, true), X = AwsajTKextra(row, q); B.list = B.list.slice(0, 3); B.at = B.at.slice(0, 3);
-  X.forEach(c => { B.list.push(c); B.at.push(P.extraMark(q, c)); });
+  X.forEach(c => { B.list.push(c); B.at.push(P.extraMark(c)); });
   for (let j = 0; j < B.list.length; j++) {
     if (sm & (/^x/.test(B.at[j]) ? 2 : 1)) continue;
     const cfg = B.list[j], z = { at: B.at[j], k: cfg.k, name: P.TOOLS[cfg.k] ? P.TOOLS[cfg.k][0] : cfg.k, cfg };
