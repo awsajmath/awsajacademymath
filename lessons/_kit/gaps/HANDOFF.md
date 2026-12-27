@@ -40,6 +40,7 @@ Join the newest main; no conflict marks (`git grep -lE '^(<<<<<<< |>>>>>>> )'`);
 
 ## Traps
 
+- **2 or 3 ways: the number sentence at the top must name every way.** The last picture shows the last way, so a top line with only way 1 does not fit it. `toplines.json` holds the top lines of 70 tools that had this fault; `build.js` puts them in place of the one in the hand-written file.
 - **The name of the steps on the page is `AwsajToolSteps`.** Until 27 Dec it was `AwsajGaps`, a name that `cpa_types.js` also uses for its own pictures. The file that came last wiped out the other: a tool tapped early had no steps, and the Steps panel lost its written pictures. Before you give a page a new `window.` name, look for it in all of `lessons/player`.
 - Match a problem's row to its WHOLE note, not its first words: near-twin problems got each other's tool until that was fixed.
 - Problems of one lesson with the same words and answer are kept apart by their place ('youdo-3@mark').
