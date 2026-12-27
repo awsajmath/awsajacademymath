@@ -14,7 +14,7 @@ const SAYS = [
   ['g3-equivalent-fractions-on-a-number-line', 'ido-0', 'fractionlines', '? twelfths', '8 twelfths'],
   ['g1-divide-by-5', 'wedo-0', 'countingstick', '? jumps of 5 make 25', '5 jumps of 5'],
   ['g3-11-times-table-and-division-facts', 'exit-0', 'countingstick', '27 … ?', '… 90'],
-  ['g4-find-fractions-equivalent-to-a-non-unit-fraction', 'ido-2', 'fractionbar', '? fifteenths', '9 fifteenths'],
+  ['g4-find-fractions-equivalent-to-a-non-unit-fraction', 'ido-2', 'fractionbar', '? fourteenths', '6 fourteenths'],
   ['g1-compare-numbers', 'pre-2', 'compare', '14 is ? than 20', '14 is less'],
   ['g1-compare-lengths-and-heights', 'ido-0', 'unitmeasure', '7 ? 10', '<'],
   ['g3-count-squares', 'warm-3', 'column', '6 − 0 = ?', null],

@@ -62,6 +62,7 @@ const MEASURE = sel => {
 (async () => {
   const b = await chromium.launch();
   for (const [slug, g] of CASES) for (const lay of ['aplus', 'classic']) {
+    if (process.env.ONLY && process.env.ONLY !== g + '-' + lay) continue;   // ONLY=g3-classic runs one of the four alone
     const tag = `${slug} ${lay}`;
     const ctx = await b.newContext({ viewport: { width: 1366, height: 768 } }); const p = await ctx.newPage(); const errs = [];
     p.on('pageerror', e => errs.push(e.message));
@@ -70,7 +71,8 @@ const MEASURE = sel => {
     const info = await p.evaluate(async () => {
       const d = await (await fetch('../player/regen_matches.json')).json(), ms = d.lessons[window.LESSON.id] || [];
       const QK = { warm: 'warm', prereq: 'pre', ido: 'ido', wedo: 'wedo', youdo: 'youdo', exit: 'exit' };
-      const S = window.AwsajPlayer.slides, cl = [...document.querySelectorAll('#stage .pm')].filter(c => / same /.test(' ' + c.dataset.items + ' '));
+      const S = window.AwsajPlayer.slides, cl = [...document.querySelectorAll('#stage .pm')].filter(c => !/^hw-/.test(c.dataset.q)).filter(c =>   // the homework slides (hw-) are matched on their own
+          / same /.test(' ' + c.dataset.items + ' '));
       return { want: ms.map(m => ({ q: QK[m[0]] + '-' + m[1], hide: m[4] || '' })), have: cl.map(c => c.dataset.q),
         slides: [...new Set(cl.map(c => S.indexOf(c.closest('section'))))],
         onAnswers: [...document.querySelectorAll('#stage .pm')].filter(c => (c.closest('section').querySelector('.aval, .ylist.ans') || /Title|Learn/.test(c.closest('section').dataset.sec)) && (c.dataset.items || '') !== 'feedback').length,   // only Feedback there (Options everywhere, Tim 6 Dec)
@@ -285,7 +287,7 @@ const MEASURE = sel => {
     // the PDF view
     await p.evaluate(() => window.AwsajPlayer.setMode('sheet'));
     await p.waitForFunction(() => document.querySelectorAll('#sheet .pm').length > 0, null, { timeout: 15000 }).catch(() => { }); await wait(2500);
-    const sh = (await p.evaluate(MEASURE, '#sheet .pm')).filter(c => c.same);
+    const sh = (await p.evaluate(MEASURE, '#sheet .pm')).filter(c => c.same && !/^hw-/.test(c.q));
     const onSheet = await p.evaluate(want => { const m = window.AwsajPlayer.sheetMap || []; return want.filter(w => m.some(x => x.q === w.q)).length; }, info.want);
     ok(sh.length > 0 && sh.length === onSheet, `${tag}: PDF view: Easier / Same / Harder in the corner button of each matched sheet problem (${sh.length} of ${onSheet})`);
     ok(sh.every(c => c.min >= 6), `${tag}: PDF view: corner buttons drawn, sized with the page (S2: 6 px or more) (${sh.map(c => c.min).join(',')})`);
