@@ -1648,14 +1648,17 @@
     put.forEach(([s, v]) => { showSlot(s, v, true); s.setAttribute('data-mg-rev', '1'); });
     return true;
   }
-  function cellShow(p) {
-    const a = probAns({ kind: 'slide' }, p); if (!a) return false;
+  function cellShow(p, S) {
+    const a = probAns(S || { kind: 'slide' }, p); if (!a) return false;
     const main = flat(noParen(a)), sq = s => String(s).replace(/\s+/g, '').toLowerCase();
     const pills = [...p.querySelectorAll('.sch, .spick')].filter(x => !x.closest('.wansv'));
     if (pills.length) {
       const bare = t => t.replace(/^\(?[a-e]\)\s*/, ''), txt = pills.map(c => norm(textOf(c)));
       const want = main.split(/\s*(?:,(?!\d{3})|;|\band\b)\s*/i).map(norm).filter(Boolean), it = items(a);
       const right = pills.filter((c, i) => txt[i] && (it.includes(txt[i]) || it.includes(bare(txt[i]))));
+      // "a) 2 × 7" for the choice 2 × 7 or the choice a, and "(0, 0)": the answer names one choice exactly
+      const m = /^([a-e])\)\s*(.+)$/.exec(String(a).trim()), one = [m ? m[2] : String(a), m ? m[1] : ''].map(w => w && pills.filter((c, i) => txt[i] === norm(w))).find(r => r && r.length === 1);
+      if (one) { one[0].classList.add('mg-pick'); return true; }
       const got = right.map(c => norm(textOf(c)));
       if (!right.length || right.length === pills.length || new Set(got).size !== got.length || right.length !== want.length) return false;
       right.forEach(c => c.classList.add('mg-pick')); return true;
@@ -1690,6 +1693,7 @@
         if (S.kind === 'sheet') { R.right.forEach(c => c.classList.add('mg-circ')); ringed = true; }
         else ringed = ringWords(R.choices, R.right).length > 0;
       }
+      if (S.kind === 'slide' && !slots.length && !ringed && p.querySelector('.sch, .spick')) ringed = cellShow(p, S);      // Check slides: the right word or number in a box gets the ring, as on the Warm-up
       // boxes with one place for each digit hold their answer already (it shows now): no line too, when they hold all of it
       const kd = S.kind === 'slide' ? [...p.querySelectorAll('.jbox .kd.ans')].map(k => k.textContent).join('') : '';
       if (!slots.length && !ringed && !(kd && kd.replace(/\D/g, '') === noParen(a).replace(/\D/g, '') && (noParen(a).match(/[a-z]+/gi) || []).every(w => new RegExp('\\b' + w, 'i').test(textOf(p))))) {        // no box to write in: the answer under the problem

@@ -2,6 +2,7 @@
    - Talk first keeps the line that is the problem (choices, boxes) when no picture shows it, above the two answers
    - the yellow cells of a drawn table fill on Show answer
    - every clock has a blue hour hand and a red minute hand
+   - on "What do I already know?" Show answer rings the right choice, and Hide takes it off
    - the Steps ring the right choice, and their pictures use the problem's own numbers */
 const { chromium } = require('playwright'), fs = require('fs'), path = require('path'), PORT = process.argv[2] || 8123, L = path.join(__dirname, '../../../..');
 let pass = 0, fail = 0; const ok = (c, m) => { c ? pass++ : (fail++, console.log('FAIL', m)); };
@@ -24,6 +25,9 @@ pass++;
   async p => { const s = 'g3-find-the-rule-in-an-input-output-table'; await open(p, s); const N = await p.evaluate(() => AwsajPlayer.slides.map((x, i) => x.querySelector('svg [data-cell="1"][data-an]') && !/answers/i.test((x.querySelector('.bar') || {}).textContent || '') ? i : -1).filter(i => i >= 0));
     ok(N.length > 5, `${s}: only ${N.length} tables`); for (const n of N) { await p.evaluate(n => AwsajPlayer.nav.go(n), n); await p.waitForTimeout(250); await p.evaluate(() => AwsajPlayer.answer.toggle()); await p.waitForTimeout(300);
       const e = await p.evaluate(n => [...AwsajPlayer.slides[n].querySelectorAll('svg [data-cell="1"][data-an]')].filter(x => x.getAttribute('data-mg-rev') !== '1').length, n); ok(e === 0, `${s} slide ${n + 1}: ${e} cells stay empty`); } },
+  ...[['g1-count-sides-on-2d-shapes', 'circle,A'], ['g4-roman-numerals-to-1000', '15,9'], ['g4-factors', '2 × 7'], ['g3-round-to-the-nearest-10', '40,300']].map(([s, want]) => async p => { await open(p, s); await p.evaluate(() => AwsajPlayer.nav.go(4)); await p.waitForTimeout(400);
+    const got = async () => { await p.evaluate(() => AwsajPlayer.answer.toggle()); await p.waitForTimeout(300); return p.evaluate(() => [...AwsajPlayer.slides[4].querySelectorAll('.mg-pick')].map(e => e.textContent.trim()).join()); };
+    const a = await got(), z = await got(); ok(a === want, `${s} slide 5: ringed ${a}, not ${want}`); ok(z === '', `${s} slide 5: a ring stays after Hide`); }),
   ...STEPS.map(([s, q, want]) => async p => { await open(p, s); await p.evaluate(() => { window.AWSAJ_ASK_OFF = true; }); await p.evaluate(q => AwsajSteps.open(q), q); await p.waitForTimeout(900);
     for (let i = 0; i < 9; i++) { const last = await p.evaluate(() => /Done/.test((document.querySelector('.ps-layer') || {}).innerText || '')); if (last) break; await p.evaluate(() => AwsajSteps.next()); await p.waitForTimeout(350); }
     const r = await p.evaluate(w => [...document.querySelectorAll('.ps-layer *')].filter(e => !e.children.length && e.textContent.trim() === w).map(e => { let x = e, c = ''; for (let i = 0; i < 3 && x; i++) { c += ' ' + (x.getAttribute('class') || ''); x = x.parentElement; } return c; }), want); ok(r.some(c => /\b(on|right|ring|pick|yes|ans)\b|-(on|r|right|ring|ok)\b/.test(c)), `${s} ${q}: ${want} has no ring (${r.join(' | ')})`); })];
