@@ -494,7 +494,7 @@
   ];
   L.push(Q => { for (const [r, f] of WAYS) for (const t of Q.X === Q.W ? [Q.W] : [Q.X, Q.W]) { const m = t.replace(/\s+/g, ' ').trim().match(r); if (m) return f(m, Q) || null; } return null; });
   // a number line of the problem, set up on the stick (a swap for tools that cannot show a line): step, from, ask = the marks of the arrows
-  L.push(Q => {
+  L.unshift(Q => {
     const c = Q.c, A = Array.isArray(c.ask) ? c.ask.map(Number) : [], s = +c.step, f = +c.from || 0, W = Q.W; if (!A.length || A.length > 3 || !(s > 0) || !c.line || !/arrow|missing numbers|number line/i.test(W)) return null;
     const at = A.map(k => rnd(f + k * s)), n = Math.max(...A), dp = (String(s).split('.')[1] || '').length, w = v => dp ? v.toFixed(dp) : fn(v), all = at.map(v => `{a:${w(v)}}`), list = all.length < 2 ? all[0] : `${all.slice(0, -1).join(', ')} and ${all[all.length - 1]}`;
     if (Q.K ? !at.every((v, i) => hit(Q, v) || W.includes(w(v)) || new RegExp(`\\b${A[i]}(?:st|nd|rd|th) mark`).test(Q.K)) : +c.answer !== at[0]) return null;
