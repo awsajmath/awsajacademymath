@@ -201,11 +201,11 @@
   },
   {
    "n": 23,
-   "say": "Start with 1 fourth. Make 4 equal parts.",
-   "ask": "Can you make 2 groups and 4 groups?",
+   "say": "4 equal parts make the whole.",
+   "ask": "What do you get when you add the 4 parts?",
    "look_for": {
-    "right": "1/2 of 8 = 4 and 1/4 of 8 = 2 · 1/2 of 12 = 6 and 1/4 of 12 = 3. 16 and 20 work too. 10 does not share into 4 groups.",
-    "mistake": "Uses 2 different wholes, like 8 and 16."
+    "right": "1/4 of 8 = 2 · 1/4 of 12 = 3. 4 and 1, and 16 and 4, work too.",
+    "mistake": "Writes the number in 1 part as the whole."
    }
   },
   {

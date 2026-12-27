@@ -55,6 +55,7 @@
   }
  },
  "ido-1": {
+  "asks": {"n": 4, "3": "What shape did the square make?"},
   "goal": "We find: the shape we see when we fold a square.",
   "steps": [
    "Here is a square.",
@@ -267,6 +268,7 @@
   }
  },
  "youdo-3": {
+  "asks": {"n": 4, "1": "How else can we fold the square?"},
   "goal": "We find: one that works.",
   "steps": [
    "Fold a paper square side to side. Draw the line down.",
@@ -433,6 +435,7 @@
   }
  },
  "youdo-4": {
+  "asks": {"n": 4, "1": "What shape do 2 squares make?"},
   "goal": "We find: one that works.",
   "steps": [
    "Color 2 squares side by side.",
@@ -447,6 +450,6 @@
    "I made 2 different rectangles."
   ],
   "answer": "I made 2 different rectangles. A big square is right too.",
-  "pic": {"first": true, "see": [], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, {"k": "own", "marks": [["paint", "M68.8 65.8h62.8v62.8h-62.8z", "r"], ["paint", "M131.6 65.8h62.8v62.8h-62.8z", "r"], ["paint", "M320 65.8h62.8v62.8h-62.8z", "b"], ["paint", "M320 128.6h62.8v62.8h-62.8z", "b"], ["paint", "M382.8 65.8h62.8v62.8h-62.8z", "b"], ["paint", "M382.8 128.6h62.8v62.8h-62.8z", "b"], ["paint", "M445.6 65.8h62.8v62.8h-62.8z", "b"], ["paint", "M445.6 128.6h62.8v62.8h-62.8z", "b"]]}]}
+  "pic": {"first": true, "see": [], "write": [{"k": "own", "marks": [["paint", "M68.8 65.8h62.8v62.8h-62.8z", "r"], ["paint", "M131.6 65.8h62.8v62.8h-62.8z", "r"]]}, {"k": "own", "marks": [["paint", "M68.8 65.8h62.8v62.8h-62.8z", "r"], ["paint", "M131.6 65.8h62.8v62.8h-62.8z", "r"], ["ring", 62.8, 59.8, 137.6, 74.8]]}, {"k": "own", "marks": [["paint", "M68.8 65.8h62.8v62.8h-62.8z", "r"], ["paint", "M131.6 65.8h62.8v62.8h-62.8z", "r"], ["paint", "M320 65.8h62.8v62.8h-62.8z", "b"], ["paint", "M320 128.6h62.8v62.8h-62.8z", "b"], ["paint", "M382.8 65.8h62.8v62.8h-62.8z", "b"], ["paint", "M382.8 128.6h62.8v62.8h-62.8z", "b"], ["paint", "M445.6 65.8h62.8v62.8h-62.8z", "b"], ["paint", "M445.6 128.6h62.8v62.8h-62.8z", "b"]]}, {"k": "own", "marks": [["paint", "M68.8 65.8h62.8v62.8h-62.8z", "r"], ["paint", "M131.6 65.8h62.8v62.8h-62.8z", "r"], ["paint", "M320 65.8h62.8v62.8h-62.8z", "b"], ["paint", "M320 128.6h62.8v62.8h-62.8z", "b"], ["paint", "M382.8 65.8h62.8v62.8h-62.8z", "b"], ["paint", "M382.8 128.6h62.8v62.8h-62.8z", "b"], ["paint", "M445.6 65.8h62.8v62.8h-62.8z", "b"], ["paint", "M445.6 128.6h62.8v62.8h-62.8z", "b"]]}]}
  }
 }

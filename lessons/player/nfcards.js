@@ -261,10 +261,13 @@
     const key = t => (String(t).match(/\d+/g) || []).map(Number).sort((a, b) => a - b).join(), has = new Set(round.map(f => key(f.g ? JSON.stringify(f.g) + f.t : f.t)));
     const all = spec.slice(1).map(a => W[spec[0]](...a)); return all.find(c => { const k = key(c.k ? c.k.join(' ') : c.t); return !(k && has.has(k)) && !(c.also && has.has(key(c.also))); }) || null;
   }
+  // a lesson of fluency/today-<grade>.json as it is saved (build_nf_today.py pack: a text used often is a number in d.s) -> {name, card, sets}
+  const unpack = d => { const S = d.s || [], u = x => typeof x === 'number' ? S[x] : x;
+    return { name: d.name, card: d.card, sets: d.sets.map(L => L.map(([t, a, x]) => { const p = [u(t), a]; if (x) { if (Array.isArray(x)) { const g = { k: 'pic', n: u(x[0]), v: x[1] }; if (x[2] != null && x[2] !== '') g.say = u(x[2]); if (x[3] != null && x[3] !== '') g.how = u(x[3]); p.push({ g }); } else p.push(x); } return p; })) }; };
   /* pictures for a problem of today's skill: {g: {k: 'pic', n: name, v: [numbers]}} (numfluency.js gPic). A grade adds its own
      ways and pictures in nftoday-<grade>.js: AwsajNFCards.add(kit => ({ways: {...}, pics: {...}})) */
   const PIC = { frame, twoFrames, dots, rows2, line, blocks, bar, parts, grid, table };
   const kit = { BL, OR, INK, DB, DO, N, sum, rnd, fr, fx, E, A, B, O, svg, T, R, C, X, jumpHead, frame, twoFrames, dots, rows2, line, blocks, bar, parts, grid, area, split, table, PL, ONE, lg, cnt, list, W };
   const add = f => { const x = f(kit); Object.keys(x.ways || {}).concat(Object.keys(x.pics || {})).forEach(k => { if (W[k] || PIC[k]) throw new Error('nfcards: the name ' + k + ' is taken'); }); Object.assign(W, x.ways); Object.assign(PIC, x.pics); };
-  window.AwsajNFCards = { get, way, add, has: k => !!W[k], pic: (n, v) => PIC[n] ? PIC[n](...v) : '', hasPic: n => !!PIC[n], ids: Object.keys(S), all: id => S[id].slice(1).map(a => W[S[id][0]](...a)) };
+  window.AwsajNFCards = { get, way, add, unpack, has: k => !!W[k], pic: (n, v) => PIC[n] ? PIC[n](...v) : '', hasPic: n => !!PIC[n], ids: Object.keys(S), all: id => S[id].slice(1).map(a => W[S[id][0]](...a)) };
 })();

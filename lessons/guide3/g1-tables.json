@@ -210,20 +210,20 @@
   },
   {
    "n": 24,
-   "say": "Pick 2 fruits. Find the difference.",
-   "ask": "Which fruit has the bigger number?",
-   "look_for": {
-    "right": "5 more children chose orange than banana · 2 more children chose apple than grapes. Check: subtract the 2 numbers.",
-    "mistake": "Adds the 2 numbers, or puts the smaller fruit first."
-   }
-  },
-  {
-   "n": 25,
    "say": "The biggest number is the most popular.",
    "ask": "Which number is the biggest?",
    "look_for": {
     "right": "dog (12 is the biggest)",
     "mistake": "Circles cat: picks the smallest number."
+   }
+  },
+  {
+   "n": 25,
+   "say": "Pick 2 fruits. Find the difference.",
+   "ask": "Which fruit has the bigger number?",
+   "look_for": {
+    "right": "5 more children chose orange than banana · 2 more children chose apple than grapes. Check: subtract the 2 numbers.",
+    "mistake": "Adds the 2 numbers, or puts the smaller fruit first."
    }
   }
  ]

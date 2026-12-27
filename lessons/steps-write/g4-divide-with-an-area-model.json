@@ -390,6 +390,7 @@
   }
  },
  "pre-2": {
+  "asks": {"n": 3, "1": "Is 120 more or less than 96?"},
   "goal": "We decide: which fact is not more than 96?",
   "steps": [
    "4 × 20 = 80. 80 is less than 96. It fits.",

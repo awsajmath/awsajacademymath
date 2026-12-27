@@ -249,14 +249,22 @@
   // window.LESSON = __awz("<base64>") gives the first object, Object.assign(window.LESSON, __awz(1)) the second.
   // Packed: the JSON's byte length (4 bytes), then raw deflate of a list of pieces: text, or [start, length] of earlier text.
   var rest = null;
-  function unpack(b64) {
+  function unpackText(b64) {
     var s = atob(b64), b = new Uint8Array(s.length), i;
     for (i = 0; i < s.length; i++) b[i] = s.charCodeAt(i);
     var n = (b[0] | (b[1] << 8) | (b[2] << 16) | (b[3] << 24)) >>> 0, t = '';
     JSON.parse(new TextDecoder('utf-8').decode(tinf_uncompress(b.subarray(4), new Uint8Array(n)))).forEach(function (p) {
       t += typeof p === 'string' ? p : t.substr(p[0], p[1]); });
-    return JSON.parse(t);
+    return t;
   }
+  function unpack(b64) { return JSON.parse(unpackText(b64)); }
+  // the slides of a lesson page on the live site: <script>__awzw("<base64>");</script> stands where they were and writes them
+  // there while the page loads. window.awsajPageOf(html) puts them back in another lesson page's text; fetch() below does it by
+  // itself, so code that fetches a lesson page gets its slides as before.
+  window.__awzw = function (z) { document.write(unpackText(z)); };
+  window.awsajPageOf = function (html) {
+    return String(html || '').replace(/<script>__awzw\("([^"]*)"\);<\/script>/, function (m, z) { try { return unpackText(z); } catch (e) { return m; } });
+  };
   window.__awz = function (z) {
     if (z === 1) { var r = rest; rest = null; return r; }
     var two = unpack(z); rest = two[1]; return two[0];
@@ -310,8 +318,15 @@
       return Object.prototype.hasOwnProperty.call(d, t.key) ? JSON.stringify(d[t.key]) : null;
     } catch (e) { return null; }
   };
+  var PAGE = new RegExp('/lessons/' + G + '/(?:index\\.html)?$');
   window.fetch = function (input, init) {
     try {
+      var pu = new URL(typeof input === 'string' ? input : (input && input.url) || String(input), location.href);
+      if (pu.origin === location.origin && PAGE.test(decodeURIComponent(pu.pathname)) && !(init && /^head$/i.test(init.method || '')))
+        return real.apply(this, arguments).then(function (r) {
+          return !r.ok ? r : r.text().then(function (h) {
+            return new Response(window.awsajPageOf(h), { status: 200, headers: { 'Content-Type': 'text/html' } }); });
+        });
       var t = match(typeof input === 'string' ? input : (input && input.url) || String(input)), args = arguments, self = this;
       if (t) return load(t.bundle).then(function (d) {
         if (d && Object.prototype.hasOwnProperty.call(d, t.key))
@@ -1403,7 +1418,7 @@
     // re-audit 20 Dec (R05): the step, the Next line and "step 3 to do" come from home/path.js, the same as My Teaching
     var PI = window.AwsajPath.info(g, v, A, s);
     var ix = q ? v.seq.indexOf(q) : -1, wkItems = tb && wb ? wb.blocks.reduce(function (a, b) { return a.concat(b.items || []); }, []) : [];
-    return { g: g, v: v, A: A, q: q, qday: tb ? tb.d : "", test: test, nl: nl, free: free, qi: ix, left: PI.left, ended: PI.ended, ckey: PI.ckey, step: PI.step, next: PI.next, due: PI.due, later: PI.later, todo: PI.todo, name: PI.name, wkItems: wkItems, col: t.pathCol ? t.pathCol(v) : g.color };
+    return { g: g, v: v, A: A, q: q, qday: tb ? tb.d : "", test: test, nl: nl, free: free, qi: ix, left: PI.left, ended: PI.ended, ckey: PI.ckey, step: PI.step, next: PI.next, due: PI.due, later: PI.later, todo: PI.todo, name: PI.name, one: PI.one || null, wkItems: wkItems, col: PI.one && (window.AwsajStrandCol || {})[PI.one.strand] ? window.AwsajStrandCol[PI.one.strand][0] : t.pathCol ? t.pathCol(v) : g.color };
   }
 
   // ---------- Your path: 6 joined dots (black done, gold now, pale later)
@@ -1474,13 +1489,15 @@
   }
   function GroupArea(props) {
     var I = props.I, g = I.g, v = I.v, x = I.A.up, q = I.q, t = TT(), td = tday(), cl = q && t.clOf ? t.clOf(q.x) : null;
-    var sub = v.iv ? ["Intervention", strandNm(props.D, g.strand)] : ["Grade level", gradeOf(g.grade).name, g.pace];
+    var sub = v.iv ? ["Intervention", strandNm(props.D, I.one ? I.one.strand : g.strand)] : ["Grade level", gradeOf(g.grade).name, g.pace];
     var cls = !!props.cls;   // R08 B: "Your class (no groups yet)", the same card before any group is saved
     var go = function (e) { if (cls || e.target.closest("a,button,input,select,summary,details")) return; openGroup(props.onGo, g.id); };
-    var ring = !cls && (I.due || I.ended);
+    var ns = !cls && window.AwsajNext && window.AwsajNext.on(g), ring = !cls && !ns && (I.due || I.ended);
     var mk = cls ? h("button", { type: "button", className: "hm2-black hm2-mkg", "data-act": "makegroups", onClick: function () { openSetup2(3); } }, "Make groups \u203a") : null;
     return h("article", { className: "hm2-area" + (ring ? " ring" : "") + (cls ? " cls" : ""), "data-hm2-group": cls ? null : g.id, "data-hm2-class": cls ? g.grade : null, "data-cal-grade": v.iv ? null : g.grade, onClick: go, style: { "--pc": I.col } },
       h("div", { className: "hm2-ah" }, h("b", null, g.name), h("small", null, sub.filter(Boolean).join(" \u00b7 "))),
+      // audit #42: a group with the one next step shows only that card (home/nextstep.js), the same as My Teaching and its strand page
+      ns ? h(window.AwsajNext.Card, { id: g.id, flat: true }) : h(React.Fragment, null,
       h("div", { className: "hm2-ap" }, window.AwsajPath.Card(h, I, { after: mk ? h("div", { className: "hm2-mkw" }, mk) : null })),
       window.AwsajPath.Todo(h, I),
       I.ended ? h("div", { className: "hm2-asec" }, h("p", { className: "mono hm2-ak" }, "Unit finished" + (v.C ? ": " + v.C.name : "")),
@@ -1502,7 +1519,7 @@
             x.files && x.files.paper ? h("a", { className: "ll-b ll-pdf", href: x.files.paper, target: "_blank", rel: "noreferrer", title: "The paper (PDF) to print" }, Ic("play", 16), "Paper") : null)
           : h("small", null, "None coming up in this " + (v.iv ? "window." : "domain.")),
         // S02 A: required on top; the next suggested one waits under it as a small line with Paper and Skip
-        x && I.A.sug && t.SugLine ? h(t.SugLine, { x: I.A.sug, g: g }) : null),
+        x && I.A.sug && t.SugLine ? h(t.SugLine, { x: I.A.sug, g: g }) : null)),
       // R08: Print today's pack lives on the class card (folded), for the next lesson and its week
       cls && q && q.x.path ? h("details", { className: "hm2-asec hm2-packd", "data-hm2-pack": 1 }, h("summary", null, Ic("print", 18), "Print today's pack \u203a"),
         h(PrintPack, { id: "class", L: { path: q.x.path, sheet: (q.x.L && q.x.L.sheet) || q.x.sheet || "", title: q.x.title }, list: (I.wkItems || []).map(function (y) { return { path: y.x.path, sheet: (y.x.L && y.x.L.sheet) || y.x.sheet || "", title: y.x.title }; }) })) : null,
@@ -1562,6 +1579,7 @@
   }
   function GroupsRow(props) {
     var cls = props.cls, Is = cls ? [cls] : props.Is, td = tday(), more = props.total - Is.length, ps = React.useState(null), pop = ps[0];
+    var NX = window.AwsajNext, nX = NX ? NX.useData() : null;   // audit #42: the one next step (home/nextstep.js)
     var days = Is.map(function (I) { return I.qday; }).filter(Boolean).sort(), today = days.indexOf(td) >= 0, day = today ? td : days[0] || td;
     var close = function (back) { ps[1](null); if (back && pop && pop.at) pop.at.focus({ preventScroll: true }); };
     return h("div", { id: "hm2Row", className: "hm2-row", "data-hm2-row": cls ? "class" : "groups" },
@@ -1575,16 +1593,28 @@
         var g = I.g, q = I.q, x = I.A.up, due = x && x.date <= td, sub = cls ? gradeOf(g.grade).name : I.v.iv ? "Intervention" : gradeOf(g.grade).name;
         // an assessment day: its name on top, once; "Next" is then the next lesson, and the button opens the paper
         var ad = !cls && !I.ended && I.test && x && I.test.key === x.key, pap = ad && x.files && x.files.paper;
-        var note = I.ended ? "" : [ad ? (x.req ? "Required \u00b7 " : "") + niceD(x.date) + (x.date === td ? " (today)" : "") : (q || I.test) && I.qday !== day ? niceD(I.qday) : "", I.nl && !ad ? "Next lesson " + niceD(I.nl.d) + ": " + I.nl.q.x.title : "", due && !ad ? (x.date === td ? "Today: " : "To give: ") + x.name : I.later ? "Strand assessment not given yet" : ""].filter(Boolean).join(" \u00b7 ");
+        var note = I.ended ? "" : [ad ? (x.req ? "Required \u00b7 " : "") + niceD(x.date) + (x.date === td ? " (today)" : "") : (q || I.test) && I.qday !== day ? niceD(I.qday) : "", I.nl && !ad ? "Next lesson " + niceD(I.nl.d) + ": " + I.nl.q.x.title : "", due && !ad && (cls || x.date !== td) ? (x.date === td ? "Today: " : "To give: ") + x.name : I.later ? "Strand assessment not given yet" : ""].filter(Boolean).join(" \u00b7 ");
         // S07 A: Intervention = the strand's short name + the starting grade, on the strand colour; the full words in the hover tip
         var ivs = !cls && I.v.iv && g.strand, from = ivs && g.start ? gradeOf(g.start).name : "", sfull = ivs ? strandNm(props.D, g.strand) : "";
         var tip = ivs ? g.name + " \u00b7 Intervention \u00b7 " + sfull + (from ? ", from " + from : "") : "Open the full card: today's lesson, the next assessment and Your path";
         // S06 A: each row's next assessment (S02: the next REQUIRED one), with its tag, day and Paper
-        var xd = niceD(x && x.date) + (x && x.date < td ? " (not marked given yet)" : x && x.date === td ? " (today)" : "");
+        var xd = niceD(x && x.date) + (x && x.date < td ? " (not marked given yet)" : "");
         var nx = ad ? (I.nl ? h("div", { className: "hm2-rnx one", "data-hm2-rnl": I.nl.q.key, title: "Next lesson " + niceD(I.nl.d) + ": " + I.nl.q.x.title }, "Next: ", h("b", null, I.nl.q.x.title), " \u00b7 " + niceD(I.nl.d)) : null) : !cls && !I.ended && x ? h("div", { className: "hm2-rnx", "data-hm2-rnx": g.id, title: "Next assessment: " + (x.req ? "required" : "suggested") + ", " + x.name + " \u00b7 " + xd },
-          h("span", { className: "hm2-rnxk" }, "Next", h("span", { className: "hm2-rnxw" }, " assessment"), ":"),
+          h("span", { className: "hm2-rnxk" }, x.date === td ? "Today" : "Next", x.date === td ? null : h("span", { className: "hm2-rnxw" }, " assessment"), ":"),
           window.AwsajWhen ? AwsajWhen.Tag(h, !!x.req) : null, h("span", { className: "hm2-rnxt" }, h("b", null, x.name), h("span", { className: "hm2-rnxs" }, "\u00b7"), h("span", { className: "hm2-rnxd" }, xd)),
           x.files && x.files.paper ? h("a", { className: "hm2-rnxp", href: x.files.paper, target: "_blank", rel: "noreferrer", title: "The paper (PDF) to print" }, Ic("play", 13), "Paper") : null) : null;
+        var ns = !cls && NX && NX.on(g), st = ns && nX ? NX.now(NX.groupNow(g.id) || g, nX) : null;
+        // the row says the same step as the card; its button opens the paper, the lesson, or (start grade, step check) the card
+        if (ns) { var sx = st && I.v.nst && I.v.nst.key === st.key ? I.v.nst : null, sp = sx && st.req && sx.files && sx.files.paper, sq = st && st.lesson && NX.wayOf(g) !== "catch" ? I.v.seq.find(function (y) { return y.key === st.key; }) : null;
+          var say = !st ? "" : st.date && st.kind !== "wait" ? (st.req ? "Required \u00b7 " : "") + niceD(st.date) + (st.date === td ? " (today)" : st.late ? " (not marked given yet)" : "") : st.why;
+          return h("article", { key: g.id, className: "hm2-rc", "data-hm2-rc": g.id, "data-ns-row": st ? st.kind : "", style: { "--pc": I.col } },
+          h("button", { type: "button", className: "hm2-rn", title: tip, "aria-label": tip + ". Open the full card", onClick: openGroupsView }, h("b", null, g.name),
+            h("small", { className: "hm2-rstr", "data-hm2-rstr": g.strand }, h("i", null, STRAND_SHORT[st ? st.strand : g.strand] || sfull), from && (!st || st.strand === g.strand) ? " from " + from : "")),
+          h("div", { className: "hm2-rl" }, h("b", { "data-ns-title": 1, title: st ? st.title : "" }, st ? st.title : "\u2026"), say ? h("small", { className: st.date && st.date <= td ? "" : "calm" }, say) : null, st && (st.lesson || (ad && I.v.ns && I.v.ns.set)) ? nx : null),
+          sp ? h("a", { className: "hm2-black", "data-hm2-paper": g.id, href: sp, target: "_blank", rel: "noreferrer", title: "The paper (PDF) to print: " + sx.name }, "Paper")
+            : sq ? h("button", { type: "button", className: "hm2-black", "data-hm2-lessonbtn": g.id, "data-glance-pop": 1, "aria-haspopup": "dialog", "aria-expanded": !!(pop && pop.I.g.id === g.id), title: "This lesson's PDF, Slides, practice and help",
+              onClick: function (e) { var at = e.currentTarget; ps[1](pop && pop.I.g.id === g.id ? null : { at: at, I: I, q: sq, day: q && q.key === sq.key ? I.qday : I.nl ? I.nl.d : I.qday }); } }, "Lesson")
+            : h("button", { type: "button", className: "hm2-black", "data-ns-open": g.id, title: "Open this step, and its place in the order", onClick: openGroupsView }, "Open")); }
         return h("article", { key: g.id, className: "hm2-rc", "data-hm2-rc": g.id, style: { "--pc": I.col } },
           h("button", { type: "button", className: "hm2-rn", title: tip, "aria-label": ivs ? tip + ". Open the full card" : null, onClick: openGroupsView }, h("b", null, cls ? "My class" : g.name),
             ivs ? h("small", { className: "hm2-rstr", "data-hm2-rstr": g.strand }, h("i", null, STRAND_SHORT[g.strand] || sfull), from ? " from " + from : "") : h("small", null, sub)),
@@ -1621,7 +1651,7 @@
   }
   // the footer: the old "Across the whole curriculum" tiles live on here as links, with About this site
   function Foot(props) {
-    var P = [["howto", "How we teach"], ["ccss", "Common Core coverage"], ["fluency", "Fluency Up!"], ["boost", "Power Up!"], ["assess", "Assessments"], ["track", "My Teaching"]];
+    var P = [["howto", "How we teach"], ["extra", "Extra files"], ["assess", "Assessments"], ["track", "My Teaching"]];
     return h("footer", { className: "hm2-foot", "data-hm2-foot": 1 },
       h("span", { className: "hm2-fa" }, h("i", null, "E"), h("span", { className: "mono" }, "Elementary Math \u00b7 Doha \u00b7 SPED / ELL \u00b7 2026-2027")),
       h("nav", { "aria-label": "Across the whole curriculum" }, P.map(function (x) { return h("button", { key: x[0], type: "button", "data-hm2-page": x[0], onClick: function () { props.onGo({ p: x[0] }); window.scrollTo(0, 0); } }, x[1]); }),
@@ -1870,6 +1900,7 @@
   function HomeTop(props) {
     var c = props.c, banner = props.banner;
     useEvents([SEV, "awsaj-teaching-change"]);
+    if (window.AwsajNext) window.AwsajNext.useData();   // drawn again when the one next step is ready
     var D = useMtData(), s = sGet(), mt = mtGet(), groups = mt.groups;
     var os = React.useState(false), open = os[0], setOpen = os[1];
     var t = TT();

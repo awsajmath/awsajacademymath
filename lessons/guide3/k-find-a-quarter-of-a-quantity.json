@@ -210,11 +210,11 @@
   },
   {
    "n": 24,
-   "say": "Draw 4 plates. Share the counters.",
-   "ask": "Do all 4 plates have the same number?",
+   "say": "Give 1 to each group. Then go again.",
+   "ask": "Are there any counters left over?",
    "look_for": {
-    "right": "8, 12 and 16. The other numbers have 2 left over.",
-    "mistake": "Circles 10 because it makes 2 equal groups."
+    "right": "8 counters share into 4 equal groups. A and C. B has 2 left over.",
+    "mistake": "Circles B. 2 counters are left over."
    }
   },
   {

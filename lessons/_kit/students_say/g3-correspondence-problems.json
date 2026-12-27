@@ -4,7 +4,7 @@
   "eca20087b4": "6 groups of 7 / is 5 groups / and *1 more 7*. | 5 × 7 = [35]. / [35] + 7 = [42]. / So 6 × 7 = [42].",
   "dba0190524": "I read the *hour hand*, / then count minutes in 5s. | The hour hand is past [2]. / The minutes are [25]. / I circle [2:25].",
   "3b5383634b": "QR 1 is *100 dh*. / Count riyals, then dirhams. | 50 + 25 = [75] dh. / It is [QR 1 and 75 dh].",
-  "bc35fca2a0": "I multiply / *2 numbers first*, / then the next. | 2 × 3 = [6]. / [6] × 5 = [30].",
+  "bc35fca2a0": "I multiply / *2 numbers first*, / then the next. | 2 × 3 = [6]. / [6] × 5 = [30]. / 2 × 3 × 5 = [30].",
   "3f4aa78a88": "3 × 2 is / 3 *groups of 2*. | 2, 4, [6]. / 3 × 2 = [6].",
   "24df4d7d2f": "5 × 4 is / 5 *groups of 4*. | 4, 8, 12, 16, [20]. / 5 × 4 = [20].",
   "ad2015725d": "*Multiply* is / equal groups. | 3 groups of 2 / is [3 × 2].",
@@ -23,7 +23,6 @@
   "1fafdcd1ef": "*Missing factor*: / 4 × what = 12? | 4 × [3] = 12. / There are [3] caps.",
   "5ac55a95a3": "For each cone / there are *6 flavors*. / I think of equal groups. | I circle [3 × 6]. / 3 × 6 = [18].",
   "f44463bef4": "*3 sets*: / multiply all 3. | 2 × 3 = [6]. / [6] × 2 = [12]. / There are [12] meals.",
-  "a9464fe613": "A *combination* is / one from each set. | Both have cheese / and white bread. / They are the [same].",
   "eece50fc09": "For each bread / there are *5 fillings*. / Equal groups: multiply. | 4 × 5 = [20]. / There are [20] sandwiches.",
   "ec70c177de": "I *multiply*, / then compare. | Aisha: 3 × 5 = [15]. / Khadija: 2 × 6 = [12]. / [Aisha] has more.",
   "66bbdc208a": "For each cup / there are *4 juices*. / Equal groups: multiply. | 2 × 4 = [8]. / There are [8] drinks.",
@@ -34,6 +33,7 @@
   "c9d19fb119": "*3 sets*: / multiply all 3. | 3 × 2 = [6]. / [6] × 3 = [18]. / There are [18] meals.",
   "c7a0d44503": "For each cup / there are *4 juices*. / Equal groups: multiply. | 2 × 4 = [8]. / There are [8] drinks.",
   "33bec2f702": "Every sandwich can go with every drink. | [6] sandwiches × [3] drinks = 18",
-  "211bc5082d": "The filling is always egg. / Change the bread and the drink. | Omar has 2 × 2 / = [4] meals."
+  "211bc5082d": "The filling is always egg. / Change the bread and the drink. | Omar has 2 × 2 / = [4] meals.",
+  "63753ede84": "A *combination* is / one from each set. | Both have cheese / and white bread. / They are the [same]."
  }
 }

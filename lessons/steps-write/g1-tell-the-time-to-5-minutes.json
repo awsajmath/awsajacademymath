@@ -17,6 +17,7 @@
   "answer": "30 + 20 = 50."
  },
  "warm-2": {
+  "asks": {"n": 3, "1": "Has the short hand gone past 3 or past 4?"},
   "goal": "We find: what time the clock shows.",
   "steps": [
    "The long hand points to 6. It has gone half way around: half past.",
@@ -32,6 +33,7 @@
   "answer": "The time is half past 3."
  },
  "pre-2": {
+  "asks": {"n": 3, "1": "Which number has the short hand gone past?"},
   "goal": "We find: what time the clock shows.",
   "steps": [
    "The long hand points to 3. It has gone a quarter of the way around: quarter past.",
@@ -47,6 +49,7 @@
   "answer": "The time is quarter past 4."
  },
  "ido-0": {
+  "asks": {"n": 3, "1": "Which hour has the short hand just gone past?"},
   "goal": "We find: what time the clock shows.",
   "steps": [
    "Count in 5s from 12 to the long hand: 5, 10.",
@@ -62,6 +65,7 @@
   "answer": "The time is 10 minutes past 2."
  },
  "ido-1": {
+  "asks": {"n": 4, "2": "Which hour is the short hand going to?"},
   "goal": "We find: what time the clock shows.",
   "steps": [
    "The long hand is on the left: the “to” side.",
@@ -78,6 +82,7 @@
   "answer": "The time is 20 minutes to 4."
  },
  "wedo-0": {
+  "asks": {"n": 3, "1": "Has the short hand gone past 9 or past 10?"},
   "goal": "We find: what time the clock shows.",
   "steps": [
    "Count in 5s from 12 to the long hand: 5, 10, 15, 20, 25.",
@@ -93,6 +98,7 @@
   "answer": "The time is 25 minutes past 9."
  },
  "wedo-1": {
+  "asks": {"n": 4, "1": "Count back in 5s. How many minutes to the hour?"},
   "goal": "We find: what time the clock shows.",
   "steps": [
    "The long hand is on the left: the “to” side.",
@@ -109,6 +115,7 @@
   "answer": "The time is 5 minutes to 7."
  },
  "wedo-2": {
+  "asks": {"n": 3, "2": "At 20 minutes past, which number is the long hand on?"},
   "goal": "We find: where the hands go for 20 minutes past 3.",
   "steps": [
    "Count in 5s from 12: 5, 10, 15, 20. Stop there.",
@@ -124,6 +131,7 @@
   "answer": "The long hand points to 4. The short hand is between 3 and 4."
  },
  "youdo-0": {
+  "asks": {"n": 3, "1": "Which number has the short hand just gone past?"},
   "goal": "We find: what time the clock shows.",
   "steps": [
    "Count in 5s from 12 to the long hand: 5.",
@@ -139,6 +147,7 @@
   "answer": "The time is 5 minutes past 8."
  },
  "youdo-1": {
+  "asks": {"n": 3, "1": "Look at the short hand. Is the hour 1 or 2?"},
   "goal": "We find: what time the clock shows.",
   "steps": [
    "Count in 5s from 12 to the long hand: 5, 10, 15, 20, 25.",
@@ -154,6 +163,7 @@
   "answer": "The time is 25 minutes past 1."
  },
  "youdo-2": {
+  "asks": {"n": 3, "2": "At 10 minutes past, which number is the long hand on?"},
   "goal": "We find: where the hands go for 10 minutes past 11.",
   "steps": [
    "Count in 5s from 12: 5, 10. Stop there.",
@@ -169,6 +179,7 @@
   "answer": "The long hand points to 2. The short hand is just past 11."
  },
  "youdo-3": {
+  "asks": {"n": 4, "2": "Which hour is the short hand nearly at?"},
   "goal": "We find: what time the clock shows.",
   "steps": [
    "The long hand is on the left: the “to” side.",
@@ -185,6 +196,7 @@
   "answer": "The time is 10 minutes to 5."
  },
  "exit-0": {
+  "asks": {"n": 3, "1": "Look at the short hand. Is the hour 3 or 4?"},
   "goal": "We find: what time the clock shows.",
   "steps": [
    "Count in 5s from 12 to the long hand: 5, 10, 15, 20.",
@@ -202,6 +214,7 @@
   "keep": [[{"k": "own", "marks": [["path", "M100.0 10.0A90 90 0 0 1 177.9 145.0", "y"]], "h": 300}, {"k": "gk", "p": [["trk", ["5", "10", "15", "20"], {}]]}], {"k": "own", "marks": [["path", "M100.0 10.0A90 90 0 0 1 177.9 145.0", "y"], ["ring", 113, 83, 48, 48]]}, [{"k": "own", "marks": [["path", "M100.0 10.0A90 90 0 0 1 177.9 145.0", "y"]], "h": 300}, {"k": "gk", "p": [["eq", "{b:20} minutes past {b:3}", 38]]}]]
  },
  "youdo-4": {
+  "asks": {"n": 6, "3": "Where is the long hand at 4 minutes past?"},
   "goal": "We decide: which time the clock shows.",
   "steps": [
    "Count in 5s from 12 to the long hand: 5, 10, 15, 20.",
@@ -220,6 +233,7 @@
   "answer": "The time is 20 minutes past 7. Circle 20 minutes past 7."
  },
  "youdo-5": {
+  "asks": {"n": 4, "3": "Which number is the long hand on at 25 minutes to 6?"},
   "goal": "We find: where the hands go for 25 minutes to 6.",
   "steps": [
    "The “to” side is the left side.",
@@ -236,6 +250,7 @@
   "answer": "The long hand points to 7. The short hand is nearly at 6."
  },
  "exit-1": {
+  "asks": {"n": 4, "2": "Is the short hand at 8 yet?"},
   "goal": "We find: where the hands go for 10 minutes to 8.",
   "steps": [
    "The “to” side is the left side.",
@@ -285,6 +300,7 @@
   "answer": "The missing numbers are 45, 50 and 55."
  },
  "warm-3": {
+  "asks": {"n": 3, "1": "How many of the 2 parts make half?"},
   "goal": "We find: half of the shape.",
   "steps": [
    "The shape has 2 equal parts.",
@@ -314,6 +330,7 @@
   }
  },
  "pre-1": {
+  "asks": {"n": 3, "2": "The short hand shows the hour. Which hand shows the minutes?"},
   "goal": "We find: which hand is the minute hand.",
   "steps": [
    "The short hand shows the hour.",
@@ -337,6 +354,7 @@
   }
  },
  "wedo-3": {
+  "asks": {"n": 4, "3": "The long hand is on 2. How many minutes past 6?"},
   "goal": "We decide: is it 2 minutes past 6?",
   "steps": [
    "The short hand is just past 6.",
@@ -372,6 +390,7 @@
   "fill": ["10"]
  },
  "youdo-6": {
+  "asks": {"n": 4, "3": "How many minutes are 4 fives?"},
   "goal": "We decide: does 4 mean 4 minutes past?",
   "steps": [
    "The long hand is on 4.",
@@ -406,6 +425,7 @@
   "fill": ["20"]
  },
  "youdo-7": {
+  "asks": {"n": 4, "1": "Turn 5 and 10 around. What time do we get?"},
   "goal": "We find: an answer that works.",
   "steps": [
    "Pick 5 for the minutes and 10 for the hour.",
@@ -423,6 +443,7 @@
   "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, [{"k": "own"}, {"k": "eq", "rows": ["5 minutes past 10", "10 minutes past 5", "20 minutes past 10"]}]]}
  },
  "youdo-8": {
+  "asks": {"n": 4, "3": "Where is the minute hand at 10 minutes to 3?"},
   "goal": "We find: an answer that works.",
   "steps": [
    "10 minutes after 3 o'clock is 10 minutes past 3.",
@@ -437,6 +458,6 @@
    "10 minutes past 3"
   ],
   "answer": "10 minutes past 3 · 10 minutes to 3. The minute hand is on 2, then on 10.",
-  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, [{"k": "own", "marks": [["line", 172.0, 134, 236.75265537596346, 139.66512327859778, "b"], ["line", 172.0, 134, 259.81497594374207, 83.29999999999998, "r"], ["line", 468.0, 134, 532.7526553759635, 128.33487672140222, "b"], ["line", 468.0, 134, 380.18502405625793, 83.29999999999998, "r"]]}, {"k": "eq", "rows": ["10 minutes past 3", "10 minutes to 3"]}]]}
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own", "marks": [["line", 172.0, 134, 236.75265537596346, 139.66512327859778, "b"]]}, {"k": "own", "marks": [["line", 172.0, 134, 236.75265537596346, 139.66512327859778, "b"], ["line", 172.0, 134, 259.81497594374207, 83.29999999999998, "r"]]}, {"k": "own", "marks": [["line", 172.0, 134, 236.75265537596346, 139.66512327859778, "b"], ["line", 172.0, 134, 259.81497594374207, 83.29999999999998, "r"], ["ring", 361.3, 65.7, 46.2, 35.5]]}, [{"k": "own", "marks": [["line", 172.0, 134, 236.75265537596346, 139.66512327859778, "b"], ["line", 172.0, 134, 259.81497594374207, 83.29999999999998, "r"], ["line", 468.0, 134, 532.7526553759635, 128.33487672140222, "b"], ["line", 468.0, 134, 380.18502405625793, 83.29999999999998, "r"]]}, {"k": "eq", "rows": ["10 minutes past 3", "10 minutes to 3"]}]]}
  }
 }

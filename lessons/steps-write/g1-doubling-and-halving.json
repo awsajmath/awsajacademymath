@@ -45,6 +45,7 @@
   "answer": "Half of 14 = 7."
  },
  "warm-1": {
+  "asks": {"n": 8, "7": "How many are 4 tens and 3 ones?"},
   "goal": "We find: the number the tens and ones show.",
   "steps": [
    "Count the tens in 10s: 10, 20, 30, 40.",
@@ -61,6 +62,7 @@
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  },
  "warm-2": {
+  "asks": {"n": 5, "3": "We are at 12. How do we count the other ones?"},
   "goal": "We find: 1 ten and 7 ones = ?",
   "steps": [
    "1 ten is 10.",
@@ -183,6 +185,7 @@
   "answer": "16 ÷ 2 = 8."
  },
  "warm-3": {
+  "asks": {"n": 3, "1": "Which hand tells the hour? Where does it point?"},
   "goal": "We find: what time the clock shows.",
   "steps": [
    "The minute hand points to 12. That means o’clock.",
@@ -300,6 +303,7 @@
   "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["Double 3 = 6. Half of ? = ?."]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["Double 3 = 6. Half of ? = ?."]}], {"k": "own"}, {"k": "own"}, [{"k": "own"}, {"k": "eq", "rows": ["Double 3 = 6. Half of 14 = 7.", "Double 7 = 14. Half of 12 = 6."]}]]}
  },
  "pre-2": {
+  "asks": {"n": 4, "3": "Are 4 and 2 the same number?"},
   "goal": "We decide: are the 2 parts equal?",
   "steps": [
    "Count the top part: 4.",
@@ -387,6 +391,7 @@
   }
  },
  "youdo-6": {
+  "asks": {"n": 4, "2": "What is half of 6? Is that Khadija's number?"},
   "goal": "We decide: is Amir correct?",
   "steps": [
    "Half of Khadija's number is 6.",

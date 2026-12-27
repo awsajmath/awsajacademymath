@@ -31,6 +31,6 @@
   "835d1115c1": "3 thousands and / *1 more thousand* / is [4 thousands]. | 3,000 + 1,000 = [4,000].",
   "30818770a5": "7,800 is between / 7,000 and 8,000. / It is *closer* to 8,000. | 7,800 rounds to [8,000].",
   "08a32175f7": "10: check ones. / 100: check tens. / 1,000: check *hundreds*. | 5,768 rounds to / [5,770], [5,800] / and [6,000].",
-  "5712495df7": "7 hundreds goes up. / 3 tens goes down. | [2,730] rounds to [3,000] and to [2,700]."
+  "f5dc48291a": "Look at the hundreds digit: / 5 or more rounds up. | [4,628] rounds to 5,000."
  }
 }

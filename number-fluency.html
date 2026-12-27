@@ -13,6 +13,8 @@
 @font-face{font-family:Lexend;src:url(lessons/player/fonts/lexend-700.woff) format('woff');font-weight:700;font-display:swap}
 @font-face{font-family:Andika;src:url(lessons/player/fonts/andika-400.woff) format('woff');font-weight:400;font-display:swap}
 @font-face{font-family:Andika;src:url(lessons/player/fonts/andika-700.woff) format('woff');font-weight:700;font-display:swap}
+/* the open panel has its own Help and Feedback at the top; these two sat over its Next button */
+html.nf-over :is(#awHelpBtn,#sfbBtn){display:none!important}
 </style>
 <!-- Number Fluency home page (Tim 19 Dec, mockup ux-audit 43 option A "Three big doors"). The drills, print and marking
      are the lesson player's own Number Fluency panel (lessons/player/numfluency.js, home mode: html data-nf="home"),
@@ -271,7 +273,7 @@ dialog .dcl button{height:48px;padding:0 22px;border:0;border-radius:10px;backgr
     var opts = LV.map(function (x) { return '<option value="' + x[0] + '"' + (x[0] === S.l ? ' selected' : '') + '>Level ' + x[0] + ' of ' + nL + '</option>'; }).join('');
     var run = -1, prev = null;
     var steps = LV.map(function (x, i) { if (x[1] !== prev) { run++; prev = x[1]; } return '<button data-l="' + x[0] + '" class="' + (x[0] === S.l ? 'on' : '') + '" style="height:' + (22 + Math.round(i * 82 / Math.max(1, nL - 1))) + 'px;background:' + RUNS[run % RUNS.length] + '" title="Level ' + x[0] + ': ' + esc(x[1]) + '">' + x[0] + '</button>'; }).join('');
-    var drills = [['paper', 'One at a time'], ['four', 'Four boxes'], ['chain', 'Chain'], ['say', 'Say it']];
+    var drills = [['paper', 'One at a time'], ['four', 'Four boxes'], ['chain', 'Chain'], ['say', 'Say it']].filter(function (d) { return d[0] !== 'chain' || st.chain; });
     document.getElementById('app').innerHTML =
       '<section class="poster"><div class="pg"><div class="prow"><span class="kick">Number fluency · daily · 2 minutes · PK4 to Grade 5</span><span class="sp"></span></div>' +
       '<div class="ptitle"><span class="bolt">' + SV(ZAP) + '</span><h1>Number<em>fluency.<small>Fast facts every day, with the whole class.</small></em></h1></div></div>' +
@@ -307,13 +309,14 @@ dialog .dcl button{height:48px;padding:0 22px;border:0;border-radius:10px;backgr
       '</section>' +
       '<section class="every"><span class="kick">In every lesson</span><span class="chip g">PDF</span><span class="chip k">Slides</span><span class="chip w">Print</span><span class="chip f">' + SV(ZAP) + ' Fluency · 2 min</span>' +
       '<p>The same drill is one tap away in every lesson. The <b>Fluency · 2 min</b> button on each lesson row, and Number Fluency in the lesson player, open it at that lesson’s level.</p></section>' +
-      '<section class="older"><h3>Older fluency programs <small>Still here · from the Fluency Up! page</small></h3><div class="og">' +
+      '<section class="older"><h3>Older fluency programs <small>Still here · on the Extra files page</small></h3><div class="og">' +
       '<button class="op" data-do="older">' + '<span class="oi">' + IC.book + '</span><span><b>Fluency Bee</b> <small>White Rose. Year-long spine, K to Grade 3: slides, oral practice, a mini worksheet, trackers.</small></span><u>Open ›</u></button>' +
       '<button class="op" data-do="older">' + '<span class="oi">' + IC.star + '</span><span><b>Fluency Boost</b> <small>White Rose. A deck for each block, K to Grade 5. Autumn decks so far.</small></span><u>Open ›</u></button>' +
       '<button class="op" data-do="older">' + '<span class="oi">' + IC.tool + '</span><span><b>Fluency tools</b> <small>Rekenrek, ten frame and more to project while the class says the facts. IXL Fluency Zone.</small></span><u>Open ›</u></button>' +
       '</div></section>';
     fitBoard();
   }
+  document.addEventListener('awsaj-nf-ready', function () { if (!NF.isOpen()) draw(); });   // the sheet files are in: now it is known if Chain fits this level
   function panel(tab, d) { return NF.open(tab).then(function () { if (d) NF.act(d); }); }
   document.addEventListener('click', function (e) {
     var b = e.target.closest('button'); if (!b || !document.getElementById('app').contains(b)) return;

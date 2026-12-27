@@ -1061,20 +1061,20 @@
   "y": {
    "mode": "swap",
    "slide": 17,
-   "p": "Shade 3 squares on 1 side of the mirror line. Then make the pattern symmetrical.",
-   "open": "6 squares are shaded, 3 on each side of the line. If you fold on the line, they match.",
+   "p": "Shade 4 squares on 1 side of the mirror line. Then make the pattern symmetrical.",
    "draw": {
-    "pic": "A 6 by 6 grid of empty squares. A dashed diagonal mirror line goes from the top left corner to the bottom right corner. The finished picture shows 3 shaded squares above the line: row 1 column 3, row 2 column 4, row 2 column 5. Their reflections are below the line: row 3 column 1, row 4 column 2, row 5 column 2."
+    "pic": "A grid of empty squares, 8 wide and 5 tall, with a dashed red mirror line down the middle. Finished: 4 blue squares on the left and their 4 red reflections on the right."
    },
-   "also": "Check: 6 squares in all. Fold on the line: they match.",
+   "open": "8 squares are shaded, 4 on each side of the line. If you fold on the line, they match.",
+   "also": "Check: 8 squares in all. Fold on the line: they match.",
    "say": "Each square and its reflection are the same distance from the line.",
    "ask": "How far is this square from the mirror line?",
    "mistake": "Slides the squares. Does not reflect them.",
    "steps": [
-    "Shade 3 squares on 1 side.",
+    "Shade 4 squares on the left side.",
     "Count from each square to the mirror line.",
-    "Count the same distance on the other side.",
-    "So 3 more squares are shaded, and both sides match."
+    "Count the same distance on the right side.",
+    "So 4 more squares are shaded, and both sides match."
    ],
    "why": "A reflection is the same distance from the mirror line."
   },

@@ -48,6 +48,7 @@
   "answer": "The missing numbers are 20 and 10."
  },
  "wedo-2": {
+  "asks": {"n": 6, "0": "Count back in 10s. What comes after 50?"},
   "goal": "We decide: which numbers will Ebtisam say?",
   "steps": [
    "Count back in 10s from 50: 40, 30, 20, 10, 0.",
@@ -67,6 +68,7 @@
   "keep": [{"k": "gk", "p": [["nl", 0, 50, 10, {"j": [[50, 40, "−10"], [40, 30, "−10"], [30, 20, "−10"], [20, 10, "−10"], [10, 0, "−10"]], "m": {"50": "r", "40": "b", "30": "b", "20": "b", "10": "b", "0": "b"}, "l": 1}]]}, {"k": "gk", "p": [["nl", 0, 50, 10, {"j": [[50, 40, "−10"], [40, 30, "−10"], [30, 20, "−10"], [20, 10, "−10"], [10, 0, "−10"]], "m": {"50": "r", "40": "b", "30": "b", "20": "b", "10": "b", "0": "b"}, "l": 1}], ["opt", [["12", "now"], ["40", "now"], "30", "28", "20", "45", "10", "0"], {"per": 8, "z": 26}]]}, {"k": "gk", "p": [["nl", 0, 50, 10, {"j": [[50, 40, "−10"], [40, 30, "−10"], [30, 20, "−10"], [20, 10, "−10"], [10, 0, "−10"]], "m": {"50": "r", "40": "b", "30": "b", "20": "b", "10": "b", "0": "b"}, "l": 1}], ["opt", ["12", "40", ["30", "now"], ["28", "now"], "20", "45", "10", "0"], {"per": 8, "z": 26}]]}, {"k": "gk", "p": [["nl", 0, 50, 10, {"j": [[50, 40, "−10"], [40, 30, "−10"], [30, 20, "−10"], [20, 10, "−10"], [10, 0, "−10"]], "m": {"50": "r", "40": "b", "30": "b", "20": "b", "10": "b", "0": "b"}, "l": 1}], ["opt", ["12", "40", "30", "28", ["20", "now"], ["45", "now"], "10", "0"], {"per": 8, "z": 26}]]}, {"k": "gk", "p": [["nl", 0, 50, 10, {"j": [[50, 40, "−10"], [40, 30, "−10"], [30, 20, "−10"], [20, 10, "−10"], [10, 0, "−10"]], "m": {"50": "r", "40": "b", "30": "b", "20": "b", "10": "b", "0": "b"}, "l": 1}], ["opt", ["12", "40", "30", "28", "20", "45", ["10", "now"], ["0", "now"]], {"per": 8, "z": 26}]]}, {"k": "gk", "p": [["nl", 0, 50, 10, {"j": [[50, 40, "−10"], [40, 30, "−10"], [30, 20, "−10"], [20, 10, "−10"], [10, 0, "−10"]], "m": {"50": "r"}, "l": 1}], ["opt", ["12", "40", "30", "28", "20", "45", "10", "0"], {"per": 8, "z": 26}]]}]
  },
  "youdo-0": {
+  "asks": {"n": 4, "3": "What is 10 more than 20?"},
   "goal": "We find: how many trays and how many muffins?",
   "steps": [
    "Each tray has 10 muffins.",
@@ -98,6 +100,7 @@
   }
  },
  "youdo-1": {
+  "asks": {"n": 4, "3": "What is 10 and 10 more?"},
   "goal": "We find: how many groups and how many apples?",
   "steps": [
    "Each group has 10 apples.",
@@ -160,6 +163,7 @@
   "answer": "The missing numbers are 20 and 30."
  },
  "youdo-2": {
+  "asks": {"n": 4, "3": "How many full ten frames are there?"},
   "goal": "We find: how many full ten frames and how many counters?",
   "steps": [
    "A full ten frame has 10 counters.",
@@ -223,6 +227,7 @@
   "answer": "50 comes next."
  },
  "youdo-6": {
+  "asks": {"n": 5, "3": "Which is more: 5 bags or 4 bags?"},
   "goal": "We decide: does Tariq have enough? How many balloons does Tariq have?",
   "steps": [
    "Each bag has 10 balloons.",
@@ -254,6 +259,7 @@
   }
  },
  "youdo-7": {
+  "asks": {"n": 5, "2": "Does Dawood count frames or counters?"},
   "goal": "We decide: is Dawood right? How many counters are there?",
   "steps": [
    "There are 3 full frames.",
@@ -318,6 +324,7 @@
   "fill": ["26"]
  },
  "warm-1": {
+  "asks": {"n": 5, "3": "Which shape has no corners?"},
   "goal": "We find: which shape is the circle.",
   "steps": [
    "Look at each shape.",
@@ -335,6 +342,7 @@
   "answer": "The circle is the 3rd shape."
  },
  "warm-0": {
+  "asks": {"n": 3, "1": "What number do you say last?"},
   "goal": "We find: how many stars?",
   "steps": [
    "Touch each star once.",
@@ -350,6 +358,7 @@
   "answer": "There are 7 stars."
  },
  "pre-0": {
+  "asks": {"n": 3, "1": "2 rows of 5. How many spaces?"},
   "goal": "We find: how many counters a full ten frame has.",
   "steps": [
    "A ten frame has 2 rows of 5 spaces.",
@@ -364,6 +373,7 @@
   "answer": "10"
  },
  "pre-1": {
+  "asks": {"n": 4, "1": "Is 15 fifteen or fifty?"},
   "goal": "We find: which number is fifty?",
   "steps": [
    "Say fif-TY. It is 5 tens.",
@@ -421,6 +431,7 @@
   "fill": ["39"]
  },
  "warm-3": {
+  "asks": {"n": 4, "3": "Which is more: 6 or 9?"},
   "goal": "We decide: which group has more apples?",
   "steps": [
    "Count the first group: 6 apples.",
@@ -445,6 +456,7 @@
   }
  },
  "youdo-8": {
+  "asks": {"n": 5, "0": "Count back in 10s. What comes after 40?"},
   "goal": "We decide: which numbers will Ebtisam say?",
   "steps": [
    "Count back in 10s from 40: 30, 20, 10, 0.",
@@ -464,6 +476,7 @@
   "ask": "Ebtisam counts back in 10s from 40. Which numbers will Ebtisam say? Circle them. // {*30|14|*20|38|25|*10|3|*0}"
  },
  "youdo-9": {
+  "asks": {"n": 3, "1": "Count 3 bags in 10s. How many?"},
   "goal": "We find: one that works.",
   "steps": [
    "Draw 3 bags. Write 10 on each bag.",
@@ -478,9 +491,10 @@
    "30 in all."
   ],
   "answer": "3 bags of 10. 30 in all. 4 bags are 40. 5 bags are 50.",
-  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["3 bags of 10. ? in all."]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["3 bags of 10. ? in all."]}], {"k": "own"}, [{"k": "own", "marks": [["paint", "M148 70Q100 120 116 182Q174 202 232 182Q248 120 200 70L212 46H136z", "y"], ["line", 148, 70, 200, 70, "k"], ["t", 174, 138, "10", "k", 44], ["paint", "M294 70Q246 120 262 182Q320 202 378 182Q394 120 346 70L358 46H282z", "y"], ["line", 294, 70, 346, 70, "k"], ["t", 320, 138, "10", "k", 44], ["paint", "M440 70Q392 120 408 182Q466 202 524 182Q540 120 492 70L504 46H428z", "y"], ["line", 440, 70, 492, 70, "k"], ["t", 466, 138, "10", "k", 44]]}, {"k": "eq", "rows": ["3 bags of 10. 30 in all."]}]]}
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["3 bags of 10. ? in all."]}]]], "write": [[{"k": "own", "marks": [["paint", "M148 70Q100 120 116 182Q174 202 232 182Q248 120 200 70L212 46H136z", "y"], ["line", 148, 70, 200, 70, "k"], ["t", 174, 138, "10", "k", 44], ["paint", "M294 70Q246 120 262 182Q320 202 378 182Q394 120 346 70L358 46H282z", "y"], ["line", 294, 70, 346, 70, "k"], ["t", 320, 138, "10", "k", 44], ["paint", "M440 70Q392 120 408 182Q466 202 524 182Q540 120 492 70L504 46H428z", "y"], ["line", 440, 70, 492, 70, "k"], ["t", 466, 138, "10", "k", 44]]}, {"k": "eq", "rows": ["3 bags of 10. ? in all."]}], [{"k": "own", "marks": [["paint", "M148 70Q100 120 116 182Q174 202 232 182Q248 120 200 70L212 46H136z", "y"], ["line", 148, 70, 200, 70, "k"], ["t", 174, 138, "10", "k", 44], ["paint", "M294 70Q246 120 262 182Q320 202 378 182Q394 120 346 70L358 46H282z", "y"], ["line", 294, 70, 346, 70, "k"], ["t", 320, 138, "10", "k", 44], ["paint", "M440 70Q392 120 408 182Q466 202 524 182Q540 120 492 70L504 46H428z", "y"], ["line", 440, 70, 492, 70, "k"], ["t", 466, 138, "10", "k", 44], ["t", 174, 220.2, "10", "k", 30], ["t", 319.6, 220.2, "20", "k", 30], ["t", 465.1, 220.2, "30", "k", 30]]}, {"k": "eq", "rows": ["3 bags of 10. ? in all."]}], [{"k": "own", "marks": [["paint", "M148 70Q100 120 116 182Q174 202 232 182Q248 120 200 70L212 46H136z", "y"], ["line", 148, 70, 200, 70, "k"], ["t", 174, 138, "10", "k", 44], ["paint", "M294 70Q246 120 262 182Q320 202 378 182Q394 120 346 70L358 46H282z", "y"], ["line", 294, 70, 346, 70, "k"], ["t", 320, 138, "10", "k", 44], ["paint", "M440 70Q392 120 408 182Q466 202 524 182Q540 120 492 70L504 46H428z", "y"], ["line", 440, 70, 492, 70, "k"], ["t", 466, 138, "10", "k", 44]]}, {"k": "eq", "rows": ["3 bags of 10. 30 in all."]}]]}
  },
  "youdo-10": {
+  "asks": {"n": 4, "1": "What is 10 more than 10?"},
   "goal": "We find: 2 ways that work.",
   "steps": [
    "Start on 10.",

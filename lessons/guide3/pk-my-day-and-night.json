@@ -18,5 +18,5 @@
   {"n": 16, "say": "Let's check our answers.", "ask": "Is school in the day or at night?", "look_for": {"right": "1: the pajamas (on the right) · 2: the bed to night (moon); the school to day (sun) · 3: I go to school in the day and sleep at night. Day: eat breakfast. Night: put on pajamas.", "mistake": "Draws both lines to the same sky."}},
   {"n": 17, "say": "Find the things we do at night.", "ask": "What do we do at night?", "look_for": {"right": "The pajamas and the bed.", "mistake": "Circles only one night picture."}},
   {"n": 18, "say": "Find what we do in the day.", "ask": "When do we eat breakfast?", "look_for": {"right": "The breakfast bowl (on the right).", "mistake": "Circles the bed: mixes up day and night."}},
-  {"n": 19, "say": "Draw what you do at night.", "ask": "What do you do at night?", "look_for": {"right": "A night picture: sleeping, pajamas or a story.", "mistake": "Draws a day thing, like school."}}
+  {"n": 19, "say": "First I brush my teeth. Then I sleep.", "ask": "What do you do before you go to bed?", "look_for": {"right": "First I brush my teeth, then I sleep. Night things: pajamas, a story, brush teeth, go to bed.", "mistake": "Draws a day thing, like going to school."}}
  ]}

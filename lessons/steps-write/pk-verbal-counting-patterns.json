@@ -24,6 +24,7 @@
   }
  },
  "warm-1": {
+  "asks": {"n": 3, "2": "Which sky has the moon?"},
   "goal": "We find: the night sky.",
   "steps": [
    "Look at the 2 skies.",
@@ -48,6 +49,7 @@
   }
  },
  "warm-2": {
+  "asks": {"n": 3, "2": "Which pitcher has no water?"},
   "goal": "We find: the empty pitcher.",
   "steps": [
    "Look at the 3 pitchers.",
@@ -296,6 +298,7 @@
   }
  },
  "wedo-4": {
+  "asks": {"n": 3, "2": "Which number comes just before 32?"},
   "goal": "We find: the numbers when we count back from 32.",
   "steps": [
    "Start at 32. Point to it.",
@@ -466,23 +469,23 @@
   }
  },
  "youdo-5": {
-  "goal": "We find: 3 ways that work.",
+  "asks": {"n": 3, "1": "Which number comes after 29?"},
+  "goal": "We find: an answer that works.",
   "steps": [
-   "Pick 19. After 19 comes 20.",
-   "Pick 29. After 29 comes 30.",
-   "Pick 30. After 30 comes 31.",
-   "So there are 3 ways."
+   "Look at 29.",
+   "Say the next number: 30.",
+   "So 30 comes just after 29."
   ],
-  "why": "After a number with 9 comes a new ten.",
+  "why": "After 9 ones comes a new ten.",
   "say": [
-   "Pick a card.",
-   "Say the next number.",
-   "After 19 comes 20."
+   "After 29 comes 30.",
+   "30 comes just after 29."
   ],
-  "answer": "After 19 comes 20 · After 29 comes 30 · After 30 comes 31. There are only 3 ways with these cards.",
-  "pic": {"first": true, "see": [], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, [{"k": "own"}, {"k": "eq", "rows": ["After 19 comes 20.", "After 29 comes 30.", "After 30 comes 31."]}]]}
+  "answer": "19 and 20, 29 and 30, or 30 and 31.",
+  "pic": {"first": true, "see": [], "write": [{"k": "own"}, {"k": "own"}, {"k": "own", "marks": [["ring", 285.0, 1, 70, 86, "r"], ["ring", 365.0, 1, 70, 86, "r"]]}]}
  },
  "youdo-6": {
+  "asks": {"n": 4, "2": "Which number comes after 19?"},
   "goal": "We find: an answer that works.",
   "steps": [
    "Pick 18.",

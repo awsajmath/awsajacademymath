@@ -46,6 +46,7 @@ html.ly44 .fl-end .fe-ck svg{width:28px;height:28px}
 html.ly44 .fl-end .fe-meta{font:600 14px/1.3 Lexend,sans-serif;color:#E9DFC9}
 html.ly44 .fl-end .fe-x{position:absolute;top:12px;right:14px;z-index:1;display:inline-flex;align-items:center;gap:6px;height:38px;padding:0 12px;border:2px solid #F6EEDC;border-radius:8px;background:transparent;color:#fff;font:700 14px Archivo,Lexend,sans-serif;cursor:pointer}
 html.ly44 .fl-end .fe-x svg{width:18px;height:18px}
+html.ly44 .fl-end .fe-grp{max-width:760px}html.ly44 .fl-end .fe-gsay{margin:6px 0;font:600 22px/1.4 Lexend,sans-serif}html.ly44 .fl-end .fe-grp .fe-not{padding:0 22px}
 html.ly44 .fl-end .fe-mark{display:flex;gap:10px;margin-top:4px}
 html.ly44 .fl-end .fe-gold{flex:1;display:flex;align-items:center;justify-content:center;gap:10px;min-height:64px;padding:6px 18px;border:3px solid #1A1614;border-radius:10px;background:#F6C96A;color:#1A1614;
   font:800 24px/1.1 Archivo,Lexend,sans-serif;box-shadow:5px 5px 0 #1A1614;cursor:pointer}
@@ -57,13 +58,6 @@ html.ly44 .fl-end .fe-gs button{display:inline-flex;align-items:center;gap:7px;h
 html.ly44 .fl-end .fe-gs button i{width:12px;height:12px;border-radius:50%;border:1.5px solid #1A1614}
 html.ly44 .fl-end .fe-gs button.on{background:#1A1614;color:#F6C96A}
 html.ly44 .fl-end .fe-note{margin:0;font:500 14px Lexend,sans-serif;color:#3D3530}
-html.ly44 .fl-end .fe-tmw[hidden]{display:none}
-html.ly44 .fl-end .fe-tm{display:flex;align-items:center;gap:14px;width:100%;min-height:62px;padding:8px 14px 8px 18px;border:3px solid #1A1614;border-radius:10px;background:#F6C96A;color:#1A1614;box-shadow:4px 4px 0 #1A1614;text-align:left;cursor:pointer}
-html.ly44 .fl-end .fe-tm b{display:block;font:800 20px/1.2 Archivo,Lexend,sans-serif}
-html.ly44 .fl-end .fe-tm small{font:500 15px/1.3 Lexend,sans-serif}
-html.ly44 .fl-end .fe-tm i{margin-left:auto;flex:none;display:inline-flex;align-items:center;gap:5px;height:42px;padding:0 14px;border-radius:9px;background:#1A1614;color:#fff;font:700 16px Archivo,Lexend,sans-serif}
-html.ly44 .fl-end .fe-tm i svg{width:17px;height:17px}
-html.ly44 .fl-end .fe-wh{margin-top:4px;padding-top:10px;border-top:2px solid #1A1614;font:700 12px/1 'JetBrains Mono',ui-monospace,monospace;letter-spacing:.14em;text-transform:uppercase}
 html.ly44 .fl-end .fe-ts{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
 html.ly44 .fl-end .fe-t{display:flex;flex-direction:column;gap:5px;min-width:0;background:#fff;border:3px solid #1A1614;border-radius:10px;box-shadow:4px 4px 0 #1A1614;padding:0 12px 12px;overflow:hidden}
 html.ly44 .fl-end .fe-tk{display:flex;align-items:center;gap:7px;margin:0 -12px 4px;padding:8px 12px;background:#1A1614;color:#fff;font:700 13px/1.1 Archivo,Lexend,sans-serif}
@@ -105,3 +99,20 @@ html.ly44 .fl-tour .ft-skip{border:0;background:transparent;color:#fff;text-deco
 html.ly44 .fl-tour .ft-bk{border:2px solid #E9DFC9;background:transparent;color:#fff}
 html.ly44 .fl-tour .ft-nx{border:2px solid #F6C96A;background:#F6C96A;color:#1A1614}
 html.ly44 .fl-tour .ft-f button:focus-visible{outline:3px solid #fff;outline-offset:2px}
+
+/* the next lesson first on the End of lesson card (audit #30, 26 Dec) */
+html.ly44 .fl-end .fe-next{display:flex;align-items:center;gap:14px;width:100%;flex:none;min-height:66px;margin-top:4px;padding:8px 14px 8px 18px;border:3px solid #1A1614;border-radius:10px;background:#fff;color:#1A1614;box-shadow:4px 4px 0 #1A1614;text-align:left;cursor:pointer}
+html.ly44 .fl-end .fe-next:hover{background:#FFF8E6}
+html.ly44 .fl-end .fe-next small{display:block;margin-bottom:2px;font:600 14px/1.3 Lexend,sans-serif;color:#3D3530}
+html.ly44 .fl-end .fe-next b{font:800 21px/1.2 Archivo,Lexend,sans-serif}
+html.ly44 .fl-end .fe-next em{display:inline-block;padding:2px 8px;border-radius:6px;background:#1F4E8C;color:#fff;font:700 14px/1.3 Lexend,sans-serif;vertical-align:2px}
+html.ly44 .fl-end .fe-next i{margin-left:auto;flex:none;display:inline-flex;align-items:center;gap:5px;height:44px;padding:0 16px;border-radius:9px;background:#1A1614;color:#fff;font:700 17px Archivo,Lexend,sans-serif}
+html.ly44 .fl-end .fe-next i svg{width:18px;height:18px}
+html.ly44 .fl-end .fe-ts{grid-template-columns:repeat(auto-fit,minmax(200px,1fr))}
+html.ly44 .fl-end .fe-t[hidden]{display:none}
+html.ly44 .fl-end .fe-t.tm .fe-tk{background:#F6C96A;color:#1A1614}
+html.ly44 .fl-end .fe-who{display:flex;flex-wrap:wrap;align-items:center;gap:8px 14px}
+html[data-look=dark].ly44 .fl-end .fe-next{color:#1A1614}
+/* a short screen (Chromebook): everything in sight at once; the lesson's name is in the bar right above, so it goes here */
+@media (max-height:820px){html.ly44 .fl-end .fe-in{padding-bottom:12px}html.ly44 .fl-end .fe-hd{padding-top:11px;padding-bottom:10px}html.ly44 .fl-end .fe-k{display:none}html.ly44 .fl-end h2{margin:0 0 7px;font-size:30px}html.ly44 .fl-end h2 em{font-size:28px}html.ly44 .fl-end .fe-ck{width:34px;height:34px}
+html.ly44 .fl-end .fe-t{gap:3px;padding-bottom:9px}html.ly44 .fl-end .fe-t b{font-size:17px}html.ly44 .fl-end .fe-tb{padding-top:4px}html.ly44 .fl-end .fe-back{min-height:42px;font-size:17px}}

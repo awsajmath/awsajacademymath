@@ -347,6 +347,7 @@
   "answer": "4 5/6 − 2 = 2 5/6."
  },
  "pre-0": {
+  "asks": {"n": 4, "1": "What do the full bars make?"},
   "goal": "We find: 3 4/5 as a whole number + a fraction.",
   "steps": [
    "Draw 3 4/5: the full bars and the part bar.",

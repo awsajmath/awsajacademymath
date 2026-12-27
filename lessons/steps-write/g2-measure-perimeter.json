@@ -206,6 +206,7 @@
   "keep": [{"k": "bar", "rows": [{"parts": [[36, "36 cm", "r"], [20, "20 cm", "b"]]}]}, 0, {"k": "col", "op": "+", "rows": ["36", "20"], "ans": "?6", "heads": true, "hi": [0]}, {"k": "col", "op": "+", "rows": ["36", "20"], "ans": "?6", "heads": true, "hi": [1]}, {"k": "bar", "rows": [{"parts": [[36, "36 cm", "r"], [20, "20 cm", "b"]], "top": "56 cm"}]}]
  },
  "warm-3": {
+  "asks": {"n": 4, "2": "Put 3 dots in pairs. How many are left over?"},
   "goal": "We decide: is 63 odd or even.",
   "steps": [
    "Look at the ones digit of 63: 3.",
@@ -238,6 +239,7 @@
   "answer": "The missing number is 20."
  },
  "pre-0": {
+  "asks": {"n": 6, "0": "What is a side of a shape?"},
   "goal": "We find: how many sides a square has.",
   "steps": [
    "Start at one corner.",
@@ -253,6 +255,7 @@
   "answer": "A square has 4 sides."
  },
  "pre-2": {
+  "asks": {"n": 3, "1": "Where does the first space on a ruler start and end?"},
   "goal": "We decide: do we start at 0 or at 1?",
   "steps": [
    "The length is the space from the start to the end.",
@@ -286,6 +289,7 @@
   "keep": [-1, {"k": "gk", "p": [["rect", ["8 cm", "8 cm", "8 cm", "8 cm"], {"r": 1, "t": "sticky note"}]]}, {"k": "gk", "p": [["rect", ["8 cm", "8 cm", "8 cm", "8 cm"], {"r": 1, "t": "sticky note"}], ["eq", "8 + 8 + 8 + 8 = [?]", 34]]}, {"k": "gk", "p": [["rect", ["8 cm", "8 cm", "8 cm", "8 cm"], {"r": 1, "t": "sticky note"}], ["eq", "8 + 8 + 8 + 8 = {b:32} cm", 34]]}]
  },
  "wedo-2": {
+  "asks": {"n": 5, "2": "What do we know about opposite sides of a rectangle?"},
   "goal": "We decide: can the top be 8 cm and the bottom 6 cm?",
   "steps": [
    "The top and the bottom are opposite sides.",
@@ -302,6 +306,7 @@
   "answer": "No. Opposite sides of a rectangle are equal. Faisal needs to measure again."
  },
  "youdo-4": {
+  "asks": {"n": 4, "2": "Which 4 numbers do we add to find this perimeter?"},
   "boxes": ["5", "2", "14"],
   "goal": "We find: the perimeter of an eraser.",
   "steps": [
@@ -320,6 +325,7 @@
   "keep": [0, {"k": "gk", "p": [["rect", ["5 cm", "2 cm", "5 cm", "2 cm"], {"r": 2.5, "t": "eraser"}]]}, {"k": "gk", "p": [["rect", ["5 cm", "2 cm", "5 cm", "2 cm"], {"r": 2.5, "t": "eraser"}], ["eq", "5 + 2 + 5 + 2 = [?]", 36]]}, {"k": "gk", "p": [["rect", ["5 cm", "2 cm", "5 cm", "2 cm"], {"r": 2.5, "t": "eraser"}], ["eq", "5 + 2 + 5 + 2 = {b:14} cm", 36]]}]
  },
  "youdo-5": {
+  "asks": {"n": 3, "1": "Add every side of the rectangle. Do you get 8 cm?"},
   "goal": "We decide: true or false for each one.",
   "steps": [
    "Square: 5 + 5 + 5 + 5 = 20 cm. It is the same as 20. True.",

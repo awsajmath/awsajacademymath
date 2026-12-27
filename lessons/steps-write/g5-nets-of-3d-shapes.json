@@ -65,6 +65,7 @@
   "answer": "A cube has 6 faces."
  },
  "pre-2": {
+  "asks": {"n": 4, "2": "What do you see about the sides and the corners?"},
   "goal": "We find: what shape the faces of a cube are.",
   "steps": [
    "Look at one face of the cube.",
@@ -145,6 +146,7 @@
   "answer": "6 faces."
  },
  "wedo-3": {
+  "asks": {"n": 5, "3": "Which shape has 6 faces, and 2 of them can be squares?"},
   "goal": "We find: the 3D shape that the net makes.",
   "steps": [
    "The net has 4 rectangles and 2 squares. That is 6 faces.",
@@ -177,6 +179,7 @@
   }
  },
  "youdo-7": {
+  "asks": {"n": 5, "2": "Where can the last square go to make the bottom?"},
   "goal": "We find: a net of a cube that is not a cross.",
   "steps": [
    "A cube has 6 faces. Draw 4 squares in a row for the 4 sides.",
@@ -218,6 +221,7 @@
   "note": "Many answers. A cube has 11 different nets. With 4 squares in a row, the top can go above any square and the bottom below any square. The cross has both on the second (or third) square."
  },
  "pre-1": {
+  "asks": {"n": 4, "1": "What shape are the faces between the 2 ends?"},
   "goal": "We find: the name of this 3D shape.",
   "steps": [
    "Look at the 2 ends. They are the same: 2 triangles.",
@@ -245,6 +249,7 @@
   "fill": ["triangular"]
  },
  "ido-0": {
+  "asks": {"n": 5, "1": "Fold the row of 5 in B. Do any squares land together?"},
   "goal": "We find: all the nets that make a cube.",
   "steps": [
    "A has a row of 4 and 1 square on each side. It closes. Yes.",
@@ -280,6 +285,7 @@
   }
  },
  "ido-1": {
+  "asks": {"n": 5, "2": "Fold the net. Which faces close the ends?"},
   "goal": "We find: which 3D shape this net makes.",
   "steps": [
    "Count the rectangles: 3.",
@@ -350,6 +356,7 @@
   }
  },
  "wedo-0": {
+  "asks": {"n": 4, "2": "Fold the triangles up. Where do they meet?"},
   "goal": "We find: which 3D shape this net makes.",
   "steps": [
    "Count the squares: 1. It is the base.",
@@ -381,6 +388,7 @@
   }
  },
  "wedo-1": {
+  "asks": {"n": 4, "2": "Are all these faces squares, or are they rectangles?"},
   "goal": "We find: how many faces, and which shape the net makes.",
   "steps": [
    "Count the faces of the net: 6.",
@@ -413,6 +421,7 @@
   }
  },
  "wedo-2": {
+  "asks": {"n": 4, "1": "Can 4 squares around one corner fold to a cube?"},
   "goal": "We find: all the nets of a cube.",
   "steps": [
    "A has a column of 4 and 1 square on each side. It closes. Yes.",
@@ -446,6 +455,7 @@
   }
  },
  "youdo-3": {
+  "asks": {"n": 5, "3": "Does D have enough squares to cover a cube?"},
   "goal": "We find: all the nets of a cube.",
   "steps": [
    "A has a row of 5. Square 5 lands on square 1. No.",
@@ -481,6 +491,7 @@
   }
  },
  "youdo-6": {
+  "asks": {"n": 4, "2": "The net has 3 triangles. Will the shape close?"},
   "goal": "We decide: does Dhiyab's net make a square-based pyramid?",
   "steps": [
    "A square has 4 sides. The pyramid needs 1 triangle on each side: 4 triangles.",
@@ -512,6 +523,7 @@
   }
  },
  "youdo-1": {
+  "asks": {"n": 4, "1": "1 triangle is the base. What do the 3 others do?"},
   "goal": "We find: which 3D shape this net makes.",
   "steps": [
    "Count the faces: 4 triangles.",
@@ -543,6 +555,7 @@
   }
  },
  "youdo-2": {
+  "asks": {"n": 4, "1": "Which choice does not have 6 faces?"},
   "goal": "We find: which 3D shape this net makes.",
   "steps": [
    "Count the faces of the net: 6.",
@@ -575,6 +588,7 @@
   }
  },
  "youdo-5": {
+  "asks": {"n": 4, "2": "Which shape has 1 square base and 4 triangles?"},
   "goal": "We find: the shape with 1 square and 4 triangles.",
   "steps": [
    "A has 6 squares and no triangles. No.",
@@ -623,6 +637,7 @@
   "keep": [[{"k": "shape", "shapes": [{"p": [[0, 0], [2, 0], [1, 1.7]], "t": "2 triangles"}, {"p": [[0, 0], [3, 0], [3, 2], [0, 2]], "t": "3 rectangles"}]}, {"k": "eq", "rows": ["3 + 2 = 5 faces"]}], {"k": "gk", "p": [["row", ["sol", "cube", "cube: 6 faces"], ["sol", "cuboid", "rectangular prism: 6 faces"]]]}, {"k": "gk", "p": [["sol", "prism", "triangular prism: 5 faces"]]}]
  },
  "youdo-8": {
+  "asks": {"n": 5, "2": "Does a square-based pyramid have only triangles?"},
   "goal": "We find: the 3D shape that the net makes.",
   "steps": [
    "The net has 4 triangles. That is 4 faces.",
@@ -641,6 +656,7 @@
   "ask": "A net has 4 triangles and no other faces. Which 3D shape does it make? Circle. // {a) square-based pyramid|b) triangular prism|c) cube|*d) triangular-based pyramid}"
  },
  "youdo-9": {
+  "asks": {"n": 4, "2": "Which face of the cube is missing?"},
   "goal": "We find: 2 ways that work.",
   "steps": [
    "4 squares in a row fold around the cube.",

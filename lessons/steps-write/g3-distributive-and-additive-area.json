@@ -302,6 +302,7 @@
   "answer": "A = 35, B = 21. 35 + 21 = 56. So 7 × 8 = 56."
  },
  "warm-1": {
+  "asks": {"n": 6, "2": "Look at 4. Is it 4 or less, or 5 or more?"},
   "goal": "We find: 347 rounded to the nearest 100.",
   "steps": [
    "Circle the hundreds digit: 3.",
@@ -320,6 +321,7 @@
   "answer": "347 rounds to 300."
  },
  "warm-2": {
+  "asks": {"n": 4, "1": "Is the hour 7 or 8? How do you know?"},
   "goal": "We find: what time the clock shows.",
   "steps": [
    "Count in 5s from 12 to the long hand: 5, 10, 15.",
@@ -370,6 +372,7 @@
   "answer": "56 + 27 = 83."
  },
  "wedo-3": {
+  "asks": {"n": 4, "1": "How do we write the orange rows with ×?"},
   "goal": "We find: the number sentence that matches the picture.",
   "steps": [
    "Blue: 4 rows of 4 is 4 × 4.",

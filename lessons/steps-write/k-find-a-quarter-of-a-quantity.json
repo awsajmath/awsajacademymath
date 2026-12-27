@@ -1,5 +1,6 @@
 {
  "exit-0": {
+  "asks": {"n": 4, "3": "How many are in 1 group?"},
   "goal": "We find: a fourth of 16, shared into 4 equal groups.",
   "steps": [
    "Count all the counters: 16.",
@@ -17,6 +18,7 @@
   "keep": [-1, -1, -1, -1]
  },
  "exit-1": {
+  "asks": {"n": 4, "2": "4 groups of 5 make what number?"},
   "goal": "We find: how many in all when a fourth is 5.",
   "steps": [
    "A fourth is 1 of 4 equal groups.",
@@ -34,6 +36,7 @@
   "answer": "There are 20 in all."
  },
  "ido-0": {
+  "asks": {"n": 5, "2": "How many plates are a fourth?"},
   "goal": "We find: a fourth of 12.",
   "steps": [
    "Count them all: 12.",
@@ -70,6 +73,7 @@
   "answer": "A fourth of 8 is 2."
  },
  "wedo-0": {
+  "asks": {"n": 5, "3": "How many are on 1 plate?"},
   "goal": "We find: a fourth of 16.",
   "steps": [
    "Count them all: 16.",
@@ -87,6 +91,7 @@
   "answer": "A fourth of 16 is 4."
  },
  "wedo-1": {
+  "asks": {"n": 5, "3": "How many are on 1 plate now?"},
   "goal": "We find: a fourth of 8, by sharing 8 counters onto the plates.",
   "steps": [
    "Count the counters: 8.",
@@ -105,6 +110,7 @@
   "answer": "There are 2 on each plate, so a fourth of 8 is 2."
  },
  "wedo-2": {
+  "asks": {"n": 4, "2": "How many plates make 4?"},
   "goal": "We decide: is Amal right that a fourth of 8 is 4?",
   "steps": [
    "Share 8 onto 4 equal plates.",
@@ -135,6 +141,7 @@
   }
  },
  "wedo-3": {
+  "asks": {"n": 4, "2": "How many are in 1 part?"},
   "goal": "We find: a fourth of 20.",
   "steps": [
    "The whole bar is 20.",
@@ -152,6 +159,7 @@
   "answer": "A fourth of 20 is 5."
  },
  "youdo-0": {
+  "asks": {"n": 4, "2": "How many does each plate get?"},
   "goal": "We find: a fourth of 4.",
   "steps": [
    "Count them all: 4.",
@@ -199,6 +207,7 @@
   "fill": ["2"]
  },
  "youdo-2": {
+  "asks": {"n": 4, "2": "Do all the plates have the same?"},
   "goal": "We decide: are the 4 groups equal?",
   "steps": [
    "Count each plate: 1, 3, 1, 3.",
@@ -229,6 +238,7 @@
   }
  },
  "youdo-3": {
+  "asks": {"n": 5, "3": "How many are on each plate now?"},
   "goal": "We find: a fourth of 12, by sharing 12 counters onto the plates.",
   "steps": [
    "Count the counters: 12.",
@@ -247,6 +257,7 @@
   "answer": "There are 3 on each plate, so a fourth of 12 is 3."
  },
  "youdo-4": {
+  "asks": {"n": 4, "1": "How many equal parts are in the bar?"},
   "goal": "We find: a fourth of 16.",
   "steps": [
    "The whole bar is 16.",
@@ -264,6 +275,7 @@
   "answer": "A fourth of 16 is 4."
  },
  "youdo-5": {
+  "asks": {"n": 4, "2": "How many plates do we circle?"},
   "goal": "We find: a fourth of the apples.",
   "steps": [
    "Count all the apples: 8.",
@@ -301,22 +313,22 @@
   "note": "Any 1 plate is right."
  },
  "youdo-6": {
-  "goal": "We find: all the answers that work.",
+  "asks": {"n": 4, "2": "How many are in each group?"},
+  "goal": "We find: an answer that works.",
   "steps": [
-   "Share 8: 2 on each plate. Yes.",
-   "Share 10: 2 on each plate and 2 left over. No.",
-   "Share 12: 3 on each plate. Yes.",
-   "Share 14: 2 left over. No. Share 16: 4 each. Yes.",
-   "So circle 8, 12 and 16."
+   "Look at C: 8 counters.",
+   "Put 1 in each of 4 groups. Then put 1 more in each.",
+   "2 in each group, and 0 left over.",
+   "So 8 counters share into 4 equal groups."
   ],
   "why": "4 equal groups must use all the counters.",
   "say": [
-   "Draw 4 plates.",
-   "Share the counters.",
-   "Circle 8, 12 and 16."
+   "Give 1 to each group.",
+   "Then go again.",
+   "8 counters share into 4 equal groups."
   ],
-  "answer": "8, 12 and 16. The other numbers have 2 left over.",
-  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, {"k": "own"}, {"k": "own", "marks": [["ring", 125.0, 1, 70, 86, "r"], ["ring", 285.0, 1, 70, 86, "r"], ["ring", 445.0, 1, 70, 86, "r"]]}]}
+  "answer": "8 counters share into 4 equal groups. A and C. B has 2 left over.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, {"k": "own", "marks": [["ring", 3, 3, 156, 166, "b"], ["ring", 383, 3, 254, 166, "b"]]}]}
  },
  "youdo-7": {
   "goal": "We find: half of 12 and a fourth of 12.",
@@ -396,6 +408,7 @@
   "answer": "Half of 8 is 4."
  },
  "pre-2": {
+  "asks": {"n": 4, "3": "What do 1 ten and 2 ones make?"},
   "goal": "We find: how many counters?",
   "steps": [
    "Touch each counter once.",
@@ -445,6 +458,7 @@
   "answer": "Double 3 is 6."
  },
  "pre-0": {
+  "asks": {"n": 3, "1": "Which shape has 4 equal parts?"},
   "goal": "We decide: which shape shows a fourth?",
   "steps": [
    "A fourth is 1 of 4 equal parts.",
@@ -467,6 +481,7 @@
   }
  },
  "youdo-8": {
+  "asks": {"n": 4, "2": "How many are in 1 equal part?"},
   "goal": "We find: a fourth of 24.",
   "steps": [
    "The whole bar is 24.",
@@ -485,6 +500,7 @@
   "ask": "Complete the sentence. // A fourth of 24 is [6]."
  },
  "youdo-9": {
+  "asks": {"n": 4, "3": "What is a fourth of 8?"},
   "goal": "We find: one that works.",
   "steps": [
    "Draw 2 dots in each box.",
@@ -499,6 +515,6 @@
    "A fourth of 8 is 2."
   ],
   "answer": "A fourth of 8 is 2. A fourth of 4 is 1. A fourth of 12 is 3.",
-  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["A fourth of ? is 2."]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["A fourth of ? is 2."]}], {"k": "own"}, {"k": "own"}, [{"k": "own", "marks": [["paint", "M38.52 93a15.48 15.48 0 1 0 30.96 0a15.48 15.48 0 1 0 -30.96 0z", "r"], ["paint", "M81.52 93a15.48 15.48 0 1 0 30.96 0a15.48 15.48 0 1 0 -30.96 0z", "r"], ["paint", "M201.52 93a15.48 15.48 0 1 0 30.96 0a15.48 15.48 0 1 0 -30.96 0z", "y"], ["paint", "M244.52 93a15.48 15.48 0 1 0 30.96 0a15.48 15.48 0 1 0 -30.96 0z", "y"], ["paint", "M364.52 93a15.48 15.48 0 1 0 30.96 0a15.48 15.48 0 1 0 -30.96 0z", "b"], ["paint", "M407.52 93a15.48 15.48 0 1 0 30.96 0a15.48 15.48 0 1 0 -30.96 0z", "b"], ["paint", "M527.52 93a15.48 15.48 0 1 0 30.96 0a15.48 15.48 0 1 0 -30.96 0z", "r"], ["paint", "M570.52 93a15.48 15.48 0 1 0 30.96 0a15.48 15.48 0 1 0 -30.96 0z", "r"]]}, {"k": "eq", "rows": ["A fourth of 8 is 2."]}]]}
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["A fourth of ? is 2."]}]]], "write": [[{"k": "own", "marks": [["paint", "M38.52 93a15.48 15.48 0 1 0 30.96 0a15.48 15.48 0 1 0 -30.96 0z", "r"], ["paint", "M81.52 93a15.48 15.48 0 1 0 30.96 0a15.48 15.48 0 1 0 -30.96 0z", "r"], ["paint", "M201.52 93a15.48 15.48 0 1 0 30.96 0a15.48 15.48 0 1 0 -30.96 0z", "y"], ["paint", "M244.52 93a15.48 15.48 0 1 0 30.96 0a15.48 15.48 0 1 0 -30.96 0z", "y"], ["paint", "M364.52 93a15.48 15.48 0 1 0 30.96 0a15.48 15.48 0 1 0 -30.96 0z", "b"], ["paint", "M407.52 93a15.48 15.48 0 1 0 30.96 0a15.48 15.48 0 1 0 -30.96 0z", "b"], ["paint", "M527.52 93a15.48 15.48 0 1 0 30.96 0a15.48 15.48 0 1 0 -30.96 0z", "r"], ["paint", "M570.52 93a15.48 15.48 0 1 0 30.96 0a15.48 15.48 0 1 0 -30.96 0z", "r"]]}, {"k": "eq", "rows": ["A fourth of ? is 2."]}], [{"k": "own", "marks": [["paint", "M38.52 93a15.48 15.48 0 1 0 30.96 0a15.48 15.48 0 1 0 -30.96 0z", "r"], ["paint", "M81.52 93a15.48 15.48 0 1 0 30.96 0a15.48 15.48 0 1 0 -30.96 0z", "r"], ["paint", "M201.52 93a15.48 15.48 0 1 0 30.96 0a15.48 15.48 0 1 0 -30.96 0z", "y"], ["paint", "M244.52 93a15.48 15.48 0 1 0 30.96 0a15.48 15.48 0 1 0 -30.96 0z", "y"], ["paint", "M364.52 93a15.48 15.48 0 1 0 30.96 0a15.48 15.48 0 1 0 -30.96 0z", "b"], ["paint", "M407.52 93a15.48 15.48 0 1 0 30.96 0a15.48 15.48 0 1 0 -30.96 0z", "b"], ["paint", "M527.52 93a15.48 15.48 0 1 0 30.96 0a15.48 15.48 0 1 0 -30.96 0z", "r"], ["paint", "M570.52 93a15.48 15.48 0 1 0 30.96 0a15.48 15.48 0 1 0 -30.96 0z", "r"], ["t", 54, 93, "1", "k", 23.2], ["t", 97, 93, "2", "k", 23.2], ["t", 217, 93, "3", "k", 23.2], ["t", 260, 93, "4", "k", 23.2], ["t", 380, 93, "5", "k", 23.2], ["t", 423, 93, "6", "k", 23.2], ["t", 543, 93, "7", "k", 23.2], ["t", 586, 93, "8", "k", 23.2]]}, {"k": "eq", "rows": ["A fourth of ? is 2."]}], [{"k": "own", "marks": [["paint", "M38.52 93a15.48 15.48 0 1 0 30.96 0a15.48 15.48 0 1 0 -30.96 0z", "r"], ["paint", "M81.52 93a15.48 15.48 0 1 0 30.96 0a15.48 15.48 0 1 0 -30.96 0z", "r"], ["paint", "M201.52 93a15.48 15.48 0 1 0 30.96 0a15.48 15.48 0 1 0 -30.96 0z", "y"], ["paint", "M244.52 93a15.48 15.48 0 1 0 30.96 0a15.48 15.48 0 1 0 -30.96 0z", "y"], ["paint", "M364.52 93a15.48 15.48 0 1 0 30.96 0a15.48 15.48 0 1 0 -30.96 0z", "b"], ["paint", "M407.52 93a15.48 15.48 0 1 0 30.96 0a15.48 15.48 0 1 0 -30.96 0z", "b"], ["paint", "M527.52 93a15.48 15.48 0 1 0 30.96 0a15.48 15.48 0 1 0 -30.96 0z", "r"], ["paint", "M570.52 93a15.48 15.48 0 1 0 30.96 0a15.48 15.48 0 1 0 -30.96 0z", "r"], ["ring", 32.5, 71.5, 86, 43]]}, {"k": "eq", "rows": ["A fourth of ? is 2."]}], [{"k": "own", "marks": [["paint", "M38.52 93a15.48 15.48 0 1 0 30.96 0a15.48 15.48 0 1 0 -30.96 0z", "r"], ["paint", "M81.52 93a15.48 15.48 0 1 0 30.96 0a15.48 15.48 0 1 0 -30.96 0z", "r"], ["paint", "M201.52 93a15.48 15.48 0 1 0 30.96 0a15.48 15.48 0 1 0 -30.96 0z", "y"], ["paint", "M244.52 93a15.48 15.48 0 1 0 30.96 0a15.48 15.48 0 1 0 -30.96 0z", "y"], ["paint", "M364.52 93a15.48 15.48 0 1 0 30.96 0a15.48 15.48 0 1 0 -30.96 0z", "b"], ["paint", "M407.52 93a15.48 15.48 0 1 0 30.96 0a15.48 15.48 0 1 0 -30.96 0z", "b"], ["paint", "M527.52 93a15.48 15.48 0 1 0 30.96 0a15.48 15.48 0 1 0 -30.96 0z", "r"], ["paint", "M570.52 93a15.48 15.48 0 1 0 30.96 0a15.48 15.48 0 1 0 -30.96 0z", "r"]]}, {"k": "eq", "rows": ["A fourth of 8 is 2."]}]]}
  }
 }

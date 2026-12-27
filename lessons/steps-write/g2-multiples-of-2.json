@@ -103,6 +103,7 @@
   "answer": "8 + 7 = 15."
  },
  "warm-1": {
+  "asks": {"n": 5, "2": "Is 45 in the 10s count? How do you know?"},
   "goal": "We decide: which of 30, 45, 70 are multiples of 10?",
   "steps": [
    "Count in 10s: 10, 20, 30, 40, 50, 60, 70.",
@@ -152,6 +153,7 @@
   "answer": "2 × 6 = 10 + 2 = 12. 2 × 15 = 20 + 10 = 30."
  },
  "youdo-7": {
+  "asks": {"n": 4, "1": "Count in 2s, 9 times. Do you get 19?"},
   "goal": "We decide: true or false. Then we finish the sentence about 19.",
   "steps": [
    "2 × 8: count in 2s, 8 times: 2, 4, 6, 8, 10, 12, 14, 16. True.",
@@ -225,6 +227,7 @@
   "answer": "Example: 82, 84 and 86. Any three even numbers from 82 to 98 are right."
  },
  "youdo-6": {
+  "asks": {"n": 5, "1": "What happens when we put the 2 left over dots together?"},
   "goal": "We decide: do two odd numbers add to a multiple of 2?",
   "steps": [
    "3 and 5 are odd. Each one has 1 dot left over.",
@@ -243,6 +246,7 @@
   "keep": [0, 1, 2, 3, {"k": "gk", "p": [["eq", "3 + 5 = [8]", 34], ["eq", "7 + 9 = [16]", 34], ["opt", [["Yes", "now"], "No"]]]}]
  },
  "pre-2": {
+  "asks": {"n": 3, "1": "To find the number of groups, what do we count?"},
   "goal": "We find: how many groups of 2.",
   "steps": [
    "1 plate has 2 dots. It is 1 group of 2.",
@@ -271,6 +275,7 @@
   }
  },
  "ido-2": {
+  "asks": {"n": 4, "2": "Put 4 ones in pairs. How many are left over?"},
   "goal": "We decide: is 194 a multiple of 2?",
   "steps": [
    "194 = 100 + 90 + 4.",
@@ -303,6 +308,7 @@
   }
  },
  "wedo-1": {
+  "asks": {"n": 5, "3": "Look down a shaded column. What stays the same?"},
   "boxes": ["0", "2", "4", "6", "8"],
   "goal": "We find: the multiples of 2 to 30 and their ones digits.",
   "steps": [
@@ -382,6 +388,7 @@
   }
  },
  "wedo-3": {
+  "asks": {"n": 5, "3": "Which numbers here end in 1, 3, 5, 7 or 9?"},
   "goal": "We decide: which numbers are even and which are odd?",
   "steps": [
    "Even numbers end in 0, 2, 4, 6 or 8.",
@@ -424,6 +431,7 @@
   }
  },
  "youdo-3": {
+  "asks": {"n": 4, "1": "Which numbers here end in 0, 2, 4, 6 or 8?"},
   "goal": "We decide: which numbers are multiples of 2?",
   "steps": [
    "Multiples of 2 end in 0, 2, 4, 6 or 8.",
@@ -458,7 +466,7 @@
     {"k": "own"},
     {"k": "own", "marks": [["line", 36, 42.6, 47.7, 42.6, "r"], ["line", 197.9, 42.6, 209.6, 42.6, "r"], ["line", 119.9, 102.6, 131.6, 102.6, "r"]]},
     {"k": "own", "marks": [["line", 114, 42.6, 125.7, 42.6, "r"], ["line", 41.9, 102.6, 53.599999999999994, 102.6, "r"], ["line", 192, 102.6, 203.7, 102.6, "r"]]},
-    {"k": "own", "marks": [["path", "M167,2 H217 Q226,2 226,11 V43 Q226,52 217,52 H167 Q158,52 158,43 V11 Q158,2 167,2 Z", "b"], ["path", "M89,62 H139 Q148,62 148,71 V103 Q148,112 139,112 H89 Q80,112 80,103 V71 Q80,62 89,62 Z", "b"]], "crop": [-4, -4, 236, 122]}
+    {"k": "own", "marks": [["path", "M11,2 H61 Q70,2 70,11 V43 Q70,52 61,52 H11 Q2,52 2,43 V11 Q2,2 11,2 Z", "b"], ["path", "M167,2 H217 Q226,2 226,11 V43 Q226,52 217,52 H167 Q158,52 158,43 V11 Q158,2 167,2 Z", "b"], ["path", "M89,62 H139 Q148,62 148,71 V103 Q148,112 139,112 H89 Q80,112 80,103 V71 Q80,62 89,62 Z", "b"]], "crop": [-4, -4, 236, 122]}
    ]
   }
  },
@@ -496,6 +504,7 @@
   "fill": ["12", "6", "12"]
  },
  "exit-1": {
+  "asks": {"n": 4, "2": "Put 4 ones in pairs. Are any left over?"},
   "goal": "We decide: is 354 a multiple of 2?",
   "steps": [
    "Hundreds and tens always make pairs. Look at the ones.",
@@ -527,6 +536,7 @@
   }
  },
  "exit-0": {
+  "asks": {"n": 4, "3": "What is 2 more than 30? What is 2 less?"},
   "goal": "We find: the next multiple of 2 after 30, and the one before 30.",
   "steps": [
    "Start at 30. Multiples of 2 go up in 2s.",
@@ -558,6 +568,7 @@
   "answer": "8 groups of 2. 8 × 2 = 16. 16 is a multiple of 2."
  },
  "youdo-9": {
+  "asks": {"n": 5, "1": "Which numbers here end in 0, 2, 4, 6 or 8?"},
   "goal": "We decide: which numbers are even and which are odd?",
   "steps": [
    "Even numbers end in 0, 2, 4, 6 or 8.",
@@ -592,6 +603,7 @@
   "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["3 + ? = 20"]}]], "write": [{"k": "eq", "rows": ["3 + ? = 20"]}, {"k": "eq", "rows": ["3 + 17 = 20"]}, {"k": "eq", "rows": ["3 + 17 = 20"]}, {"k": "eq", "rows": ["3 + 17 = 20", "9 + 11 = 20", "5 + 15 = 20"]}]}
  },
  "youdo-11": {
+  "asks": {"n": 4, "2": "Which digits are even?"},
   "goal": "We find: all the answers that work.",
   "steps": [
    "Look at the ones digit.",

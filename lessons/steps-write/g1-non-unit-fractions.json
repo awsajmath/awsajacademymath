@@ -15,6 +15,7 @@
   "answer": "The next number is 60."
  },
  "exit-0": {
+  "asks": {"n": 5, "1": "Is 5 the top number or the bottom number?"},
   "goal": "We find: the fraction when 4 of 5 equal parts are shaded.",
   "steps": [
    "Count all the equal parts: 5.",
@@ -34,6 +35,7 @@
   "keep": [{"k": "own", "marks": [["t", 32, 49, "1", "k", 26], ["t", 88, 49, "2", "k", 26], ["t", 144, 49, "3", "k", 26], ["t", 200, 49, "4", "k", 26], ["t", 256, 49, "5", "k", 26]]}, [{"k": "own", "marks": [["t", 32, 49, "1", "k", 26], ["t", 88, 49, "2", "k", 26], ["t", 144, 49, "3", "k", 26], ["t", 200, 49, "4", "k", 26], ["t", 256, 49, "5", "k", 26]]}, {"k": "gk", "p": [["eq", "?/5", 60]]}], [{"k": "own", "marks": [["t", 32, 49, "1", "k", 26], ["t", 88, 49, "2", "k", 26], ["t", 144, 49, "3", "k", 26], ["t", 200, 49, "4", "k", 26]]}, {"k": "gk", "p": [["eq", "?/5", 60]]}], [{"k": "own", "marks": [["t", 32, 49, "1", "k", 26], ["t", 88, 49, "2", "k", 26], ["t", 144, 49, "3", "k", 26], ["t", 200, 49, "4", "k", 26]]}, {"k": "gk", "p": [["eq", "4/5", 60]]}], [{"k": "own"}, {"k": "gk", "p": [["eq", "{b:4/5}", 60]]}, {"k": "gk", "p": [["t", "four fifths", "b", 28]]}]]
  },
  "exit-1": {
+  "asks": {"n": 5, "2": "Is the top number of 2⁄3 greater than 1?"},
   "goal": "We find: the non-unit fraction.",
   "steps": [
    "A non-unit fraction has a top number greater than 1.",
@@ -68,6 +70,7 @@
   }
  },
  "ido-0": {
+  "asks": {"n": 5, "3": "Which number goes on the bottom: 3 or 4?"},
   "goal": "We find: the shaded fraction of the triangle.",
   "steps": [
    "Check the parts are equal.",
@@ -85,6 +88,7 @@
   "answer": "4 equal parts, 3 parts shaded: 3/4 is shaded."
  },
  "ido-1": {
+  "asks": {"n": 5, "2": "Do shaded parts need to touch?"},
   "boxes": ["2", "3"],
   "goal": "We find: the shaded fraction.",
   "steps": [
@@ -103,6 +107,7 @@
   "answer": "3 equal parts, 2 parts shaded: 2/3 is shaded."
  },
  "ido-2": {
+  "asks": {"n": 5, "3": "The top number of 2⁄3 is 2. What kind of fraction is it?"},
   "goal": "We decide: which is a non-unit fraction, A or B?",
   "steps": [
    "A: 3 equal parts, 1 shaded. That is 1/3.",
@@ -136,6 +141,7 @@
   }
  },
  "pre-0": {
+  "asks": {"n": 3, "1": "Do we count the parts or the lines?"},
   "goal": "We find: how many equal parts.",
   "steps": [
    "Check the parts are the same size.",
@@ -150,6 +156,7 @@
   "answer": "There are 3 equal parts."
  },
  "pre-1": {
+  "asks": {"n": 3, "1": "Which parts do we count?"},
   "goal": "We find: how many parts are shaded.",
   "steps": [
    "Touch each shaded part.",
@@ -164,6 +171,7 @@
   "answer": "3 parts are shaded."
  },
  "pre-2": {
+  "asks": {"n": 5, "3": "Are the 2 parts the same size?"},
   "goal": "We decide: are the parts equal?",
   "steps": [
    "Look at the 2 parts.",
@@ -179,6 +187,7 @@
   "answer": "No, the parts are not equal."
  },
  "wedo-0": {
+  "asks": {"n": 5, "3": "Where do we write the 2 circled balls?"},
   "boxes": ["2", "3"],
   "goal": "We find: the circled fraction.",
   "steps": [
@@ -212,6 +221,7 @@
   "fill": ["2"]
  },
  "wedo-1": {
+  "asks": {"n": 5, "1": "Where do we write 4: top or bottom?"},
   "goal": "We find: the shaded fraction.",
   "steps": [
    "Count all the cubes: 4 equal parts.",
@@ -229,6 +239,7 @@
   "answer": "2/4 (two fourths) is shaded."
  },
  "wedo-2": {
+  "asks": {"n": 5, "3": "How many parts of C are shaded? Unit or non-unit?"},
   "goal": "We find: the non-unit fractions.",
   "steps": [
    "A non-unit fraction has more than 1 part shaded.",
@@ -264,6 +275,7 @@
   }
  },
  "wedo-3": {
+  "asks": {"n": 5, "2": "Which number tells how many parts to shade?"},
   "goal": "We find: how to shade 3/4 of the square.",
   "steps": [
    "The bottom number 4 is the equal parts.",
@@ -281,6 +293,7 @@
   "answer": "Any 3 of the 4 equal parts are shaded."
  },
  "youdo-0": {
+  "asks": {"n": 5, "3": "Where do we write the 3 shaded parts?"},
   "boxes": ["3", "5"],
   "goal": "We find: the shaded fraction of the bar.",
   "steps": [
@@ -299,6 +312,7 @@
   "answer": "5 equal parts, 3 shaded: 3/5 is shaded."
  },
  "youdo-1": {
+  "asks": {"n": 5, "4": "3 equal parts, 2 shaded. What is the fraction?"},
   "goal": "We find: the shaded fraction of the circle.",
   "steps": [
    "Count all the equal parts: 3.",
@@ -316,6 +330,7 @@
   "answer": "2/3 (two thirds) is shaded."
  },
  "youdo-2": {
+  "asks": {"n": 5, "2": "How many of the 4 cubes are shaded?"},
   "goal": "We find: the shaded fraction of the tower.",
   "steps": [
    "Count all the cubes: 4 equal parts.",
@@ -353,6 +368,7 @@
   "keep": [{"k": "gk", "p": [["opt", ["1/2", "3/4", "2/3", "1/5", "4/5"], {}]]}, {"k": "gk", "p": [["opt", ["1/2", ["3/4", "now"], "2/3", "1/5", "4/5"], {}], ["fr", [[3, 4, "3/4", "o"]]]]}, {"k": "gk", "p": [["opt", ["1/2", "3/4", ["2/3", "now"], "1/5", "4/5"], {}], ["fr", [[2, 3, "2/3", "o"]]]]}, {"k": "gk", "p": [["opt", ["1/2", "3/4", "2/3", "1/5", ["4/5", "now"]], {}], ["fr", [[4, 5, "4/5", "o"]]]]}, {"k": "gk", "p": [["opt", [["1/2", "now"], "3/4", "2/3", ["1/5", "now"], "4/5"], {}], ["fr", [[1, 2, "1/2", "o"], [1, 5, "1/5", "g"]]]]}, {"k": "gk", "p": [["opt", [["1/2", "dim"], ["3/4", "now"], ["2/3", "now"], ["1/5", "dim"], ["4/5", "now"]], {}], ["fr", [[3, 4, "3/4"], [2, 3, "2/3"], [4, 5, "4/5"]]]]}]
  },
  "youdo-4": {
+  "asks": {"n": 5, "1": "There are 4 apples. Does 4 go on top or bottom?"},
   "goal": "We find: the circled fraction.",
   "steps": [
    "Count all the apples: 4. That is 4 equal parts.",
@@ -385,6 +401,7 @@
   "fill": ["3"]
  },
  "youdo-5": {
+  "asks": {"n": 5, "2": "What does the top number 2 tell us?"},
   "goal": "We find: how to shade 2/5 of the bar.",
   "steps": [
    "The bottom number 5 is the equal parts.",
@@ -402,6 +419,7 @@
   "answer": "Any 2 of the 5 equal parts are shaded."
  },
  "youdo-6": {
+  "asks": {"n": 5, "2": "All 3 equal parts are shaded. What do they make?"},
   "goal": "We decide: is Ebtisam's idea that 3/3 is not a fraction true or false?",
   "steps": [
    "3/3 means 3 of 3 equal parts.",
@@ -421,6 +439,7 @@
   "keep": [0, {"k": "gk", "p": [["pie", [[3, 3]]], ["eq", "{r:3} of {r:3} parts", 38]]}, {"k": "gk", "p": [["fr", [[3, 3, "3/3"]]], ["t", "the whole", "k", 26]]}, 2, {"k": "gk", "p": [["pie", [[3, 3, "3/3"]]], ["opt", ["True", "False"], {}]]}]
  },
  "youdo-7": {
+  "asks": {"n": 4, "2": "Which number goes on top: 3 or 5?"},
   "goal": "We find: one that works.",
   "steps": [
    "Draw a bar with 5 equal parts.",
@@ -435,7 +454,7 @@
    "3/5"
   ],
   "answer": "3/5. Check: equal parts, and the top number is more than 1.",
-  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["?/5"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["?/5"]}], {"k": "own"}, {"k": "own"}, [{"k": "own", "marks": [["paint", "M120.0 50h80.0v100h-80.0z", "r"], ["paint", "M200.0 50h80.0v100h-80.0z", "r"], ["paint", "M280.0 50h80.0v100h-80.0z", "r"], ["path", "M120 50h80v100h-80zM200 50h80v100h-80zM280 50h80v100h-80zM360 50h80v100h-80zM440 50h80v100h-80z", "k"]]}, {"k": "eq", "rows": ["3/5"]}]]}
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["?/5"]}]]], "write": [[{"k": "own", "marks": [["path", "M120 50h80v100h-80zM200 50h80v100h-80zM280 50h80v100h-80zM360 50h80v100h-80zM440 50h80v100h-80z", "k"]]}, {"k": "eq", "rows": ["?/5"]}], [{"k": "own", "marks": [["paint", "M120.0 50h80.0v100h-80.0z", "r"], ["paint", "M200.0 50h80.0v100h-80.0z", "r"], ["paint", "M280.0 50h80.0v100h-80.0z", "r"], ["path", "M120 50h80v100h-80zM200 50h80v100h-80zM280 50h80v100h-80zM360 50h80v100h-80zM440 50h80v100h-80z", "k"]]}, {"k": "eq", "rows": ["?/5"]}], [{"k": "own", "marks": [["paint", "M120.0 50h80.0v100h-80.0z", "r"], ["paint", "M200.0 50h80.0v100h-80.0z", "r"], ["paint", "M280.0 50h80.0v100h-80.0z", "r"], ["path", "M120 50h80v100h-80zM200 50h80v100h-80zM280 50h80v100h-80zM360 50h80v100h-80zM440 50h80v100h-80z", "k"], ["t", 160, 100, "1", "k", 34], ["t", 240, 100, "2", "k", 34], ["t", 320, 100, "3", "k", 34]]}, {"k": "eq", "rows": ["?/5"]}], [{"k": "own", "marks": [["paint", "M120.0 50h80.0v100h-80.0z", "r"], ["paint", "M200.0 50h80.0v100h-80.0z", "r"], ["paint", "M280.0 50h80.0v100h-80.0z", "r"], ["path", "M120 50h80v100h-80zM200 50h80v100h-80zM280 50h80v100h-80zM360 50h80v100h-80zM440 50h80v100h-80z", "k"]]}, {"k": "eq", "rows": ["3/5"]}]]}
  },
  "warm-0": {
   "goal": "We find: 10 − 4 = ?",
@@ -469,6 +488,7 @@
   "answer": "15 dh"
  },
  "warm-2": {
+  "asks": {"n": 4, "2": "Look at the ones. Which is less: 45 or 40?"},
   "goal": "We find: the order of 45, 54 and 40, smallest first.",
   "steps": [
    "54 has 5 tens. It is the biggest.",
@@ -496,6 +516,7 @@
   "box": ["40", "45", "54"]
  },
  "youdo-8": {
+  "asks": {"n": 5, "1": "How many parts of A are shaded? Unit or non-unit?"},
   "goal": "We find: the non-unit fractions.",
   "steps": [
    "A non-unit fraction has more than 1 part shaded.",
@@ -516,6 +537,7 @@
   "ask": "Circle the non-unit fractions. {A|*B|*C}"
  },
  "youdo-9": {
+  "asks": {"n": 5, "2": "There are 3 equal parts. How many do we shade?"},
   "goal": "We find: how to shade 2/3 of the rectangle.",
   "steps": [
    "The bottom number 3 is the equal parts.",
@@ -533,6 +555,7 @@
   "answer": "Any 2 of the 3 equal parts are shaded."
  },
  "youdo-10": {
+  "asks": {"n": 4, "2": "3 is on top. Which card can go on the bottom?"},
   "goal": "We find: 3 ways that work.",
   "steps": [
    "A non-unit fraction has more than 1 on top.",

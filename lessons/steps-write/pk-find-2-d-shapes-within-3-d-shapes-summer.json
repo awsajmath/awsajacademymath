@@ -372,6 +372,7 @@
   }
  },
  "youdo-3": {
+  "asks": {"n": 4, "1": "Which other shape has a circle face?"},
   "goal": "We find: an answer that works.",
   "steps": [
    "The can has circle faces.",
@@ -387,9 +388,10 @@
    "or the cone."
   ],
   "answer": "It could be the can or the cone. There are 2: the can and the cone.",
-  "pic": {"first": true, "see": [], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, {"k": "own", "marks": [["ring", 385.9156626506024, 13.0, 88.16867469879517, 122.0, "r"], ["ring", 296.7142857142857, 161.0, 106.57142857142857, 122.0, "r"]]}]}
+  "pic": {"first": true, "see": [], "write": [{"k": "own", "marks": [["ring", 385.9156626506024, 13.0, 88.16867469879517, 122.0, "r"]]}, {"k": "own", "marks": [["ring", 385.9156626506024, 13.0, 88.16867469879517, 122.0, "r"], ["ring", 296.7142857142857, 161.0, 106.57142857142857, 122.0, "r"]]}, {"k": "own", "marks": [["ring", 385.9156626506024, 13.0, 88.16867469879517, 122.0, "r"], ["ring", 296.7142857142857, 161.0, 106.57142857142857, 122.0, "r"], ["ring", 240.6, 20.2, 103, 106.5], ["ring", 501.5, 20.2, 120.7, 106.5], ["ring", 441.2, 178.2, 138.5, 95.9]]}, {"k": "own", "marks": [["ring", 385.9156626506024, 13.0, 88.16867469879517, 122.0, "r"], ["ring", 296.7142857142857, 161.0, 106.57142857142857, 122.0, "r"]]}]}
  },
  "youdo-4": {
+  "asks": {"n": 4, "2": "Which shape has triangle faces?"},
   "goal": "We find: one that works.",
   "steps": [
    "Draw a triangle.",
@@ -405,6 +407,6 @@
    "of the pyramid."
   ],
   "answer": "The triangle is a face of the pyramid. Square: cube. Circle: can or cone.",
-  "pic": {"first": true, "see": [], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, {"k": "own", "marks": [["path", "M86 50.41L148 157.8L24 157.8z", "b"], ["ring", 398.0, 61.46153846153847, 116.0, 105.53846153846153, "r"]]}]}
+  "pic": {"first": true, "see": [], "write": [{"k": "own", "marks": [["path", "M86 50.41L148 157.8L24 157.8z", "b"]]}, {"k": "own", "marks": [["path", "M86 50.41L148 157.8L24 157.8z", "b"], ["ring", 184.6, 55.7, 103, 103], ["ring", 303.6, 38, 83.4, 120.7], ["ring", 399.5, 68.2, 113.6, 95.9], ["ring", 525.5, 43.3, 103, 117.2]]}, {"k": "own", "marks": [["path", "M86 50.41L148 157.8L24 157.8z", "b"], ["ring", 398.0, 61.46153846153847, 116.0, 105.53846153846153, "r"]]}, {"k": "own", "marks": [["path", "M86 50.41L148 157.8L24 157.8z", "b"], ["ring", 398.0, 61.46153846153847, 116.0, 105.53846153846153, "r"]]}]}
  }
 }

@@ -25,7 +25,8 @@ for (const g of process.argv.slice(2).length ? process.argv.slice(2) : ['PK', 'K
   if (!fs.existsSync(P('fluency/today-' + g + '.json'))) continue;
   if (fs.existsSync(P('nftoday-' + g + '.js'))) require(P('nftoday-' + g + '.js'));
   const T = JSON.parse(fs.readFileSync(P('fluency/today-' + g + '.json'), 'utf8')); asked = []; sure = 0; const b0 = bad;
-  for (const [slug, d] of Object.entries(T)) {
+  for (const [slug, raw] of Object.entries(T)) {
+    const d = C.unpack(raw);
     const m = fs.readFileSync(path.join(ROOT, 'lessons', slug, 'index.html'), 'utf8').match(/<section data-sec="Exit[\s\S]*?<\/section>/);
     const h = m ? m[0].replace(/<style[\s\S]*?<\/style>/g, '').replace(/<[^>]+>/g, ' ').replace(/&minus;/g, '−').replace(/&times;/g, '×').replace(/&divide;/g, '÷').split('Answer:')[0].replace(/\s+/g, ' ').replace(/(\d) (?=\d)/g, '$1') : '';
     const SUM = /[\d,.]+ [+−×÷] [\d,.]+(?: [+−×÷] [\d,.]+)*/g, exit = new Set(h.match(SUM) || []), odd = new Set();
@@ -42,7 +43,7 @@ for (const g of process.argv.slice(2).length ? process.argv.slice(2) : ['PK', 'K
       });
       let c = null; try { c = C.way(d.card, s.map(x => Object.assign({ t: x[0] }, x[2]))); } catch (e) { no(slug, 'card: ' + e.message); return; }
       if (!c) no(slug, 'no card example left for ' + s.map(x => x[0]).join(' | ') + ' (add one more example)');
-      else { if (c.steps.length !== 3 || /undefined|NaN/.test(JSON.stringify(c))) no(slug, 'broken card'); if (!c.echo.split(' / ').every(x => x.split(' ').length <= 7)) no(slug, 'long echo: ' + c.echo); c.steps.forEach(x => { if (x[0].replace(/<[^>]+>/g, '').length > 46) no(slug, 'long step: ' + x[0]); }); }
+      else { s.forEach(([t, a, x]) => { if (x && x.g && x.g.k === 'pic' && t === c.q && c.steps.some(y => y[1].includes(C.pic(x.g.n, x.g.v)))) no(slug, 'the card shows a problem of the round: ' + t); }); if (c.steps.length !== 3 || /undefined|NaN/.test(JSON.stringify(c))) no(slug, 'broken card'); if (!c.echo.split(' / ').every(x => x.split(' ').length <= 7)) no(slug, 'long echo: ' + c.echo); c.steps.forEach(x => { if (x[0].replace(/<[^>]+>/g, '').length > 46) no(slug, 'long step: ' + x[0]); }); }
     });
     if (odd.size) asked.push(slug + '  ' + [...odd].slice(0, 6).join('  |  '));
   }

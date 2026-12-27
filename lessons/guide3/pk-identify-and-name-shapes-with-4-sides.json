@@ -192,11 +192,11 @@
   },
   {
    "n": 22,
-   "say": "Draw a shape with 4 sides.",
-   "ask": "What shape did you draw?",
+   "say": "Count the sides: 1, 2, 3, 4.",
+   "ask": "Is it still a square when it is turned?",
    "look_for": {
-    "right": "A square or a rectangle (4 straight sides).",
-    "mistake": "Draws a circle, with no sides."
+    "right": "There are 3 to color. Count 4 sides on the new one.",
+    "mistake": "Does not color the turned square."
    }
   }
  ]

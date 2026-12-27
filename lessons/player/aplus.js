@@ -131,7 +131,7 @@
     //  - opened from the website (index.html): awsajReturn as before; its name is awsajReturn.label when the site saves one,
     //    else read from the site's view (localStorage awsaj_route: null = Home, {g} = a grade, {p} = a page);
     //  - else Home.
-    const SITE_PAGES = { track: 'My Teaching', assess: 'Assessments', ccss: 'Common Core coverage', fluency: 'Fluency Up!', boost: 'Power Up!', howto: 'How we teach', progress: 'Progress', flashback: 'Flashback' };
+    const SITE_PAGES = { track: 'My Teaching', assess: 'Assessments', extra: 'Extra files', howto: 'How we teach', progress: 'Progress' };
     const STRANDS = { 'counting-place-value': 'Counting and Place Value', 'addition-subtraction': 'Addition and Subtraction', 'multiplication-division-operations': 'Multiplication and Division',
       'fractions-decimals-percentages': 'Fractions, Decimals and Percentages', measurement: 'Measurement', geometry: 'Geometry', 'statistics-data': 'Statistics and Data', 'operations-algebra': 'Operations and Algebra' };
     const gradeWord = id => { id = String(id || '').toUpperCase(); return id === 'PK' ? 'PK4' : id === 'K' ? 'Kindergarten' : /^G\d$/.test(id) ? 'Grade ' + id.slice(1) : ''; };

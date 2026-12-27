@@ -49,6 +49,7 @@
   "answer": "7 × 6 = 42."
  },
  "wedo-2": {
+  "asks": {"n": 4, "2": "45 × 100 is too much. How much do we take away?"},
   "goal": "We decide: true or false for each one.",
   "steps": [
    "64 × 5: × 5 is × 10, then halve. 640 ÷ 2 = 320. True.",
@@ -64,6 +65,7 @@
   "answer": "True; True; False (45 × 99 = 4,500 − 45)."
  },
  "warm-2": {
+  "asks": {"n": 6, "2": "Look at 4. Is it 4 or less, or 5 or more?"},
   "goal": "We find: 3,748,215 rounded to the nearest 100,000.",
   "steps": [
    "Circle the hundred thousands digit: 7.",
@@ -204,6 +206,7 @@
   "fill": ["3,140", "3,140"]
  },
  "pre-2": {
+  "asks": {"n": 3, "2": "How many 4s did we count to get to 28?"},
   "goal": "We find: the missing number in 28 = 4 × ?",
   "steps": [
    "Count in 4s: 4, 8, 12, 16, 20, 24, 28.",
@@ -227,6 +230,7 @@
   "fill": ["7", "7"]
  },
  "warm-3": {
+  "asks": {"n": 4, "1": "How many tenths does each number have?"},
   "goal": "We decide: how 0.7 and 0.65 compare.",
   "steps": [
    "Look at the tenths first.",
@@ -548,6 +552,7 @@
   "keep": [{"k": "own"}, [{"k": "own", "marks": [["ring", 56, 6, 448, 50]], "h": 230}, {"k": "eq", "rows": ["53 × 100 = 5,300"], "size": 36}], [{"k": "own", "marks": [["ring", 436, 58, 68, 152]], "h": 230}, {"k": "eq", "rows": ["5,300 − 53 = ?"], "size": 36}], {"k": "line", "lo": 5240, "hi": 5300, "step": 10, "lab": [5250, 5300], "pts": [[5247, "?", "o"]], "jumps": [[5300, 5250, "− 50"], [5250, 5247, "− 3"]]}, [{"k": "own", "h": 230}, {"k": "gk", "p": [["eq", "53 × 99 = 5,300 − 53 = {b:5,247}", 34]]}]]
  },
  "youdo-8": {
+  "asks": {"n": 4, "1": "72 × 100 is too much. How much do we take away?"},
   "goal": "We decide: true or false for each one.",
   "steps": [
    "48 × 5: × 5 is × 10, then halve. 480 ÷ 2 = 240. True.",

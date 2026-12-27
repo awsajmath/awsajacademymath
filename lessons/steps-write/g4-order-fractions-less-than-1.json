@@ -99,6 +99,7 @@
   "answer": "Descending order: 10/12, 2/6, 1/4, 5/24."
  },
  "ido-1": {
+  "asks": {"n": 5, "3": "Which parts are biggest: ninths, sevenths or twelfths?"},
   "goal": "We find: the order of 5/9, 5/7 and 5/12, greatest first.",
   "steps": [
    "Draw 3 bars the same length, in 9, 7 and 12 parts.",
@@ -134,6 +135,7 @@
   "answer": "Smallest first: 1/5, 3/10, 3/4 (4/20, 6/20, 15/20)."
  },
  "pre-0": {
+  "asks": {"n": 5, "3": "Which is more: 3 parts or 9 parts?"},
   "goal": "We decide: which is greater, 3/12 or 9/12.",
   "steps": [
    "Draw 2 bars the same length, each in 12 equal parts.",
@@ -151,6 +153,7 @@
   "answer": "9/12 (circle 9/12)."
  },
  "wedo-1": {
+  "asks": {"n": 5, "2": "With more parts in a whole, are the parts bigger or smaller?"},
   "goal": "We find: the order of 3/5, 3/10 and 3/8, greatest first.",
   "steps": [
    "Draw 3 bars the same length, in 5, 10 and 8 parts.",
@@ -235,6 +238,7 @@
   "keep": [{"k": "line", "lo": 13, "hi": 20, "step": 1, "lab": "ends"}, {"k": "line", "lo": 13, "hi": 20, "step": 1, "lab": 1, "jumps": [[13, 14, "1"], [14, 15, "1"], [15, 16, "1"], [16, 17, "1"], [17, 18, "1"], [18, 19, "1"], [19, 20, "1"]]}, {"k": "line", "lo": 13, "hi": 20, "step": 1, "lab": 1, "jumps": [[13, 14, "1"], [14, 15, "1"], [15, 16, "1"], [16, 17, "1"], [17, 18, "1"], [18, 19, "1"], [19, 20, "1"], [13, 20, "QR 7", "b"]]}]
  },
  "pre-2": {
+  "asks": {"n": 4, "1": "When you climb up stairs, do you start low or high?"},
   "goal": "We decide: what comes first in ascending order?",
   "steps": [
    "Ascending means going up, like stairs.",
@@ -258,6 +262,7 @@
   }
  },
  "ido-0": {
+  "asks": {"n": 4, "2": "Which is the smallest: 5, 1, 8 or 3 parts?"},
   "goal": "We find: the order of the 4 fractions, smallest first.",
   "steps": [
    "The denominators are the same: 9. All the parts are the same size.",
@@ -299,6 +304,7 @@
   }
  },
  "wedo-0": {
+  "asks": {"n": 4, "3": "Which numerator is the smallest? Which is the greatest?"},
   "goal": "We find: 2/8, 7/8 and 5/8 in ascending order.",
   "steps": [
    "Ascending means smallest first.",
@@ -338,6 +344,7 @@
   }
  },
  "youdo-0": {
+  "asks": {"n": 4, "1": "Are the parts the same size? How do you know?"},
   "goal": "We find: 3/8, 7/8 and 5/8 in ascending order.",
   "steps": [
    "Ascending means smallest first.",
@@ -412,6 +419,7 @@
   "box": ["1", "2", "2", "5", "1", "10"]
  },
  "youdo-1": {
+  "asks": {"n": 4, "2": "Which parts are the smallest: thirds, fifths or sevenths?"},
   "goal": "We find: the order of 2/5, 2/3 and 2/7, smallest first.",
   "steps": [
    "Each fraction has 2 parts. The numerators are the same.",
@@ -483,6 +491,7 @@
   "box": [null, "11", "12", "13"]
  },
  "youdo-7": {
+  "asks": {"n": 4, "1": "Do bigger parts have a greater or smaller denominator?"},
   "goal": "We find: denominators that make 4/? greater than 4/10 and less than 4/5.",
   "steps": [
    "All the numerators are 4. The size of the parts decides.",

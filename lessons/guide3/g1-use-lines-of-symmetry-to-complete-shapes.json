@@ -219,11 +219,11 @@
   },
   {
    "n": 25,
-   "say": "Draw the line first. Then draw 2 matching sides.",
-   "ask": "Do both sides match when you fold?",
+   "say": "Both sides of the line must match.",
+   "ask": "How many squares is this corner from the red line?",
    "look_for": {
-    "right": "Draw its line down the middle too. Check: fold on the line. Both sides match.",
-    "mistake": "Draws a line that is not in the middle."
+    "right": "The rectangle has 4 sides, and both sides match. Check: fold on the red line. Both sides match.",
+    "mistake": "Draws the shape on one side of the line only."
    }
   }
  ]

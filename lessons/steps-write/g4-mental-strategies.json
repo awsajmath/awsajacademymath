@@ -31,6 +31,7 @@
   "answer": "9 + 7 = 16."
  },
  "warm-2": {
+  "asks": {"n": 4, "3": "How many m are 10 parts of 100 m?"},
   "goal": "We find: 1 km = ? m. Is it 10, 100 or 1,000?",
   "steps": [
    "Kilo means 1,000.",
@@ -204,6 +205,7 @@
   "fill": ["807"]
  },
  "pre-2": {
+  "asks": {"n": 3, "1": "3 tens are 30. What is the other part?"},
   "goal": "We find: the missing part of 8,030.",
   "steps": [
    "8,030 has 8 thousands and 3 tens.",
@@ -413,6 +415,7 @@
   }
  },
  "youdo-4": {
+  "asks": {"n": 4, "2": "We take away 100, not 98. How many do we give back?"},
   "goal": "We decide: True or False for each equation.",
   "steps": [
    "5,000 − 1,000 = 4,000, then 1 back: 4,001. True.",
@@ -614,19 +617,20 @@
   "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["6,250 − 2,999 = ?"]}]], "write": [{"k": "eq", "rows": ["6,250 − 2,999 = ?"]}, {"k": "eq", "rows": ["6,250 − 2,999 = ?"]}, {"k": "eq", "rows": ["6,250 − 2,999 = 3,251"]}, {"k": "eq", "rows": ["6,250 − 2,999 = 3,251", "6,250 − 2,499 = 3,751"]}]}
  },
  "youdo-9": {
-  "goal": "We find: 3 ways that work.",
+  "goal": "We find: 2 ways that work.",
   "steps": [
-   "13,000 is 13 thousands.",
-   "9 + 4 = 13.",
-   "9 thousands + 4 thousands = 13 thousands.",
-   "So 9,000 + 4,000 = 13,000."
+   "Pick a number that ends in 99: 1,999.",
+   "It is 1 less than 2,000.",
+   "2,000 + 3,000 = 5,000, so add 1 to 3,000.",
+   "So 1,999 + 3,001 = 5,000."
   ],
-  "why": "The same fact works for ones and for thousands.",
+  "why": "1 less in one number is 1 more in the other number.",
   "say": [
-   "Find 2 digits that add to 13.",
-   "9,000 + 4,000 = 13,000"
+   "Round and adjust.",
+   "1,999 is almost 2,000.",
+   "1,999 + 3,001 = 5,000"
   ],
-  "answer": "9,000 + 4,000 = 13,000 · 8,000 + 5,000 = 13,000 · 7,000 + 6,000 = 13,000. You can also turn the digits around.",
-  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["?,000 + ?,000 = 13,000"]}]], "write": [{"k": "eq", "rows": ["?,000 + ?,000 = 13,000"]}, {"k": "eq", "rows": ["9,000 + 4,000 = 13,000"]}, {"k": "eq", "rows": ["9,000 + 4,000 = 13,000"]}, {"k": "eq", "rows": ["9,000 + 4,000 = 13,000", "8,000 + 5,000 = 13,000", "7,000 + 6,000 = 13,000"]}]}
+  "answer": "1,999 + 3,001 = 5,000 · 2,499 + 2,501 = 5,000. The other number always ends in 01.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["1,999 + ? = 5,000"]}]], "write": [{"k": "eq", "rows": ["1,999 + ? = 5,000"]}, {"k": "eq", "rows": ["1,999 + ? = 5,000"]}, {"k": "eq", "rows": ["1,999 + ? = 5,000"]}, {"k": "eq", "rows": ["1,999 + 3,001 = 5,000", "2,499 + 2,501 = 5,000"]}]}
  }
 }

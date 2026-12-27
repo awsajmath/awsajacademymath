@@ -123,6 +123,7 @@
   "answer": "3,000 mm = 3 m."
  },
  "exit-0": {
+  "asks": {"n": 6, "3": "What do 5 ones become when we multiply by 1,000?"},
   "goal": "We find: 15 L = ? mL.",
   "steps": [
    "1 L = 1,000 mL. Big to small: multiply by 1,000.",
@@ -143,6 +144,7 @@
   "keep": [{"k": "tab", "head": ["L", "mL"], "rows": [["1", "1,000"], ["15", "?"]], "side": [], "top": [[0, 1, "× 1,000"]]}, {"k": "pv", "cols": "TTh Th H T O", "rows": ["15", ""], "same": true}, {"k": "pv", "cols": "TTh Th H T O", "rows": ["15", "??,???"], "move": [0, 1], "same": true}, {"k": "pv", "cols": "TTh Th H T O", "rows": ["15", "15,???"], "move": [0, 1], "same": true}, {"k": "pv", "cols": "TTh Th H T O", "rows": ["15", "15,000"], "move": [0, 1], "same": true, "hl": ["H", "T", "O"]}, [{"k": "tab", "head": ["L", "mL"], "rows": [["1", "1,000"], ["15", "15,000"]], "top": [[0, 1, "× 1,000"]]}, {"k": "eq", "rows": ["15 L = 15,000 mL"]}]]
  },
  "exit-1": {
+  "asks": {"n": 4, "2": "We divide by 1,000. Which way do the digits move?"},
   "goal": "We find: 47,500 mm = ? m.",
   "steps": [
    "1 m = 1,000 mm. Small to big: divide by 1,000.",
@@ -197,6 +199,7 @@
   "answer": "2.5 L = 2,500 mL."
  },
  "wedo-2": {
+  "asks": {"n": 3, "1": "How many mL is half a liter?"},
   "goal": "We find: the greater capacity.",
   "steps": [
    "1 L = 1,000 mL. 1.5 L is 1 L and half a liter.",
@@ -256,6 +259,7 @@
   }
  },
  "youdo-3": {
+  "asks": {"n": 4, "2": "How many mL are 1 L and 250 mL together?"},
   "goal": "We decide: True or False for each.",
   "steps": [
    "5 L = 5 × 1,000 = 5,000 mL, not 500 mL. False.",
@@ -304,6 +308,7 @@
   "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["2,000 mL + ? mL = ? mL"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["2,000 mL + ? mL = ? mL"]}], [{"k": "own"}, {"k": "eq", "rows": ["2,000 mL + 1,250 mL = ? mL"]}], {"k": "own"}, [{"k": "own"}, {"k": "eq", "rows": ["2,000 mL + 1,250 mL = 3,250 mL", "2,000 mL + 750 mL = 2,750 mL"]}]]}
  },
  "youdo-4": {
+  "asks": {"n": 4, "2": "Is 25 L too big or too small for a cup?"},
   "goal": "We decide: the best estimate for a cup.",
   "steps": [
    "1 L is a big bottle.",
@@ -442,6 +447,7 @@
   "answer": "635 − 248 = 387."
  },
  "warm-2": {
+  "asks": {"n": 3, "1": "How many tenths do 40 hundredths make?"},
   "boxes": ["="],
   "goal": "We decide: <, > or = for 0.4 and 0.40.",
   "steps": [

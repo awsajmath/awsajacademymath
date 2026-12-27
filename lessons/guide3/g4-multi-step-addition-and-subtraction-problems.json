@@ -228,11 +228,11 @@
   },
   {
    "n": 26,
-   "say": "Take off the difference first, then halve.",
-   "ask": "What are the two numbers?",
+   "say": "First find Tuesday. Then find how many are left.",
+   "ask": "How many pens does the shop sell on both days?",
    "look_for": {
-    "right": "5,284 ÷ 2 = 2,642. The numbers are 2,642 and 3,842.",
-    "mistake": "Writes 3,242 and 3,242: halves 6,484 without taking off the difference."
+    "right": "Monday 500, Tuesday 600, left 900 · Monday 300, Tuesday 400, left 1,300. Monday can be any number up to 950.",
+    "mistake": "Takes away only Tuesday's pens."
    }
   },
   {

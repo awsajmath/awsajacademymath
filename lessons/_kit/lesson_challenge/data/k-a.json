@@ -799,24 +799,22 @@
  "k-compare-mass": {
   "y": {
    "mode": "add",
-   "p": "The book is 3 cubes heavier than the can. Find 2 ways.",
-   "lines": [
-    "Book {7} − can {4} = 3 cubes",
-    "Book {5} − can {2} = 3 cubes"
-   ],
-   "test": "v[0]-v[1]==3 and 1<=v[1] and v[0]<=10",
-   "find": "[(b+3,b) for b in range(1,8)]",
-   "also": "Check: book cubes take away can cubes is 3.",
-   "say": "Pick cubes for the can. The book has 3 more.",
-   "ask": "Which one needs more cubes?",
-   "mistake": "Gives the can more cubes than the book.",
+   "p": "The book is 3 cubes heavier than the can. Draw the cubes.",
+   "draw": {
+    "pic": "2 boxes with names under them: can, book. Finished: 2 cubes in the first box and 5 cubes in the second box."
+   },
+   "open": "The book has 3 more cubes than the can.",
+   "also": "Check: the book has 3 more cubes than the can.",
+   "say": "Heavier means more cubes.",
+   "ask": "Does the book have 3 more cubes?",
+   "mistake": "Draws 3 cubes for the book.",
    "steps": [
-    "Pick 4 cubes for the can.",
-    "3 more than 4 is 7.",
-    "The book is 7 cubes.",
-    "So 7 − 4 = 3 cubes."
+    "Draw 2 cubes for the can.",
+    "Draw 2 cubes for the book too.",
+    "Draw 3 more for the book: 5.",
+    "So the book has 3 more cubes than the can."
    ],
-   "why": "The heavier one has more cubes."
+   "why": "3 cubes heavier means 3 more cubes."
   },
   "e": {
    "mode": "swap",
@@ -1575,21 +1573,20 @@
  "k-days-of-the-week": {
   "y": {
    "mode": "add",
-   "p": "Pick a day. Write the day before and after.",
-   "lines": [
-    "Before: {Monday} · My day: {Tuesday} · After: {Wednesday}"
-   ],
-   "find": "[(['Sunday', 'Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday'][i-1],['Sunday', 'Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday'][i],['Sunday', 'Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday'][(i+1)%7]) for i in range(7)]",
-   "words": true,
-   "also": "There are 7 right answers. Check the week.",
-   "say": "Pick 1 day. Say the days in order.",
+   "p": "Circle a day. Color the day before and the day after.",
+   "draw": {
+    "pic": "The 7 days in a row of boxes: Sun, Mon, Tue, Wed, Thu, Fri, Sat. Finished: Tue has a red ring, Mon and Wed are yellow."
+   },
+   "open": "The 2 colored days are next to the circled day.",
+   "also": "After Saturday comes Sunday. Every day works.",
+   "say": "Before is 1 back. After is 1 on.",
    "ask": "Which day comes next?",
-   "mistake": "Mixes up before and after.",
+   "mistake": "Colors 2 days after the circled day.",
    "steps": [
-    "Pick Tuesday.",
-    "The day before is Monday.",
-    "The day after is Wednesday.",
-    "So I write Monday, Tuesday, Wednesday."
+    "Circle Tuesday.",
+    "Go 1 back: Monday.",
+    "Go 1 on: Wednesday.",
+    "So Monday is before and Wednesday is after Tuesday."
    ],
    "why": "The days always come in the same order.",
    "one_line": true
@@ -1773,24 +1770,22 @@
   },
   "e": {
    "mode": "add",
-   "p": "Make a full turn with 2 turns. Find 2 ways.",
-   "lines": [
-    "{half} turn, then {half} turn",
-    "{quarter} turn, then {three-quarter} turn"
-   ],
-   "find": "[('half','half'),('quarter','three-quarter'),('three-quarter','quarter')]",
-   "words": true,
-   "also": "Three-quarter, then quarter is right too. Turn the same way.",
-   "say": "Stand up. Turn 2 times the same way.",
-   "ask": "Which way do you look after the first turn?",
-   "mistake": "Uses 2 quarter turns. They make only a half turn.",
+   "p": "Circle 2 turns. Together they make a full turn.",
+   "draw": {
+    "pic": "4 cards in a row. Each has a circle with a turn shaded and its words: half turn, quarter turn, half turn, three-quarter turn. Finished: the 2 half turns are circled in red."
+   },
+   "open": "2 half turns are circled, or the quarter turn and the three-quarter turn.",
+   "also": "Quarter turn and three-quarter turn work too.",
+   "say": "A full turn goes all the way around.",
+   "ask": "How much is left to go all the way around?",
+   "mistake": "Circles a half turn and a quarter turn.",
    "steps": [
-    "Make a half turn. I look back.",
-    "Make a half turn again.",
-    "I look to the front again.",
+    "Pick a half turn.",
+    "Half of the circle is left.",
+    "Find a turn for that half: a half turn.",
     "So 2 half turns make a full turn."
    ],
-   "why": "After a full turn, we are back at the start."
+   "why": "The 2 turns fill the whole circle."
   }
  },
  "k-doubles": {
@@ -2240,28 +2235,20 @@
   "e": {
    "mode": "swap",
    "slide": 24,
-   "p": "Circle all the numbers you can share into 4 equal groups.",
+   "p": "Circle the sets you can share into 4 equal groups.",
    "draw": {
-    "cards": [
-     "8",
-     "10",
-     "12",
-     "14",
-     "16"
-    ]
+    "pic": "3 boxes: A has 4 counters, B has 6 counters, C has 8 counters, in rows of 2. Finished: A and C have a red ring."
    },
-   "find": "[n for n in (8,10,12,14,16) if n%4==0]",
-   "count": 3,
-   "also": "8, 12 and 16. The other numbers have 2 left over.",
-   "say": "Draw 4 plates. Share the counters.",
-   "ask": "Do all 4 plates have the same number?",
-   "mistake": "Circles 10 because it makes 2 equal groups.",
+   "open": "A and C are circled.",
+   "also": "A and C. B has 2 left over.",
+   "say": "Give 1 to each group. Then go again.",
+   "ask": "Are there any counters left over?",
+   "mistake": "Circles B. 2 counters are left over.",
    "steps": [
-    "Share 8: 2 on each plate. Yes.",
-    "Share 10: 2 on each plate and 2 left over. No.",
-    "Share 12: 3 on each plate. Yes.",
-    "Share 14: 2 left over. No. Share 16: 4 each. Yes.",
-    "So circle 8, 12 and 16."
+    "Look at C: 8 counters.",
+    "Put 1 in each of 4 groups. Then put 1 more in each.",
+    "2 in each group, and 0 left over.",
+    "So 8 counters share into 4 equal groups."
    ],
    "why": "4 equal groups must use all the counters."
   }

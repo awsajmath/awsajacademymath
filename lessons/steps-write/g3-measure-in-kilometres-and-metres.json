@@ -1,5 +1,6 @@
 {
  "warm-2": {
+  "asks": {"n": 7, "5": "Count the last side. What number do we say?"},
   "goal": "We find: how many sides a pentagon has.",
   "steps": [
    "Put a finger on one side. Mark it.",
@@ -49,6 +50,7 @@
   "answer": "460 ÷ 10 = 46."
  },
  "pre-0": {
+  "asks": {"n": 3, "2": "How many cm marks are there in 1 m?"},
   "goal": "We find: 1 m = ? cm.",
   "steps": [
    "Look at a meter stick.",
@@ -140,6 +142,7 @@
   "answer": "2 km 400 m = 2,400 m."
  },
  "exit-0": {
+  "asks": {"n": 3, "2": "10 parts of 100 m: how many meters is that?"},
   "goal": "We find: 1 kilometer = ? meters.",
   "steps": [
    "Think of 1 km as 10 equal parts of 100 m.",
@@ -156,6 +159,7 @@
   "keep": [{"k": "bar", "rows": [{"lab": "", "parts": [[100, "100", "b"], [100, "100", "b"], [100, "100", "b"], [100, "100", "b"], [100, "100", "b"], [100, "100", "b"], [100, "100", "b"], [100, "100", "b"], [100, "100", "b"], [100, "100", "b"]], "top": "1 km"}]}, {"k": "line", "lo": 0, "hi": 1000, "step": 100, "lab": 1, "ask": [1000], "jumps": [[0, 100, ""], [100, 200, ""], [200, 300, ""], [300, 400, ""], [400, 500, ""], [500, 600, ""], [600, 700, ""], [700, 800, ""], [800, 900, ""], [900, 1000, ""]]}, [{"k": "line", "lo": 0, "hi": 1000, "step": 100, "lab": 1, "ring": [1000], "jumps": [[0, 100, ""], [100, 200, ""], [200, 300, ""], [300, 400, ""], [400, 500, ""], [500, 600, ""], [600, 700, ""], [700, 800, ""], [800, 900, ""], [900, 1000, ""]]}, {"k": "gk", "p": [["eq", "1 kilometer = {b:1,000} meters", 36]]}]]
  },
  "wedo-0": {
+  "asks": {"n": 4, "2": "Which units are too small for a long road?"},
   "goal": "We decide: the best unit from Doha to Al Khor.",
   "steps": [
    "Doha to Al Khor is a long road.",
@@ -222,6 +226,7 @@
   "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["4 km ?00 m = ? m"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["4 km ?00 m = ? m"]}], [{"k": "own"}, {"k": "eq", "rows": ["4 km 300 m = ? m"]}], {"k": "own"}, [{"k": "own"}, {"k": "eq", "rows": ["4 km 300 m = 4,300 m", "5 km 400 m = 5,400 m"]}]]}
  },
  "exit-1": {
+  "asks": {"n": 3, "2": "Which is greater: 5,600 m or 5,060 m?"},
   "goal": "We decide: which is greater.",
   "steps": [
    "1 km = 1,000 m, so 5 km 600 m = 5,600 m.",
@@ -239,6 +244,7 @@
   "keep": [[{"k": "bar", "rows": [{"lab": "a", "parts": [[1000, "1 km", "b"], [1000, "1 km", "b"], [1000, "1 km", "b"], [1000, "1 km", "b"], [1000, "1 km", "b"], [600, "600", "g"]], "top": "5 km 600 m"}]}, {"k": "gk", "p": [["eq", "5,000 + 600 = 5,600 m", 36]]}], [{"k": "bar", "rows": [{"lab": "a", "parts": [[5000, "5,000", "b"], [600, "600", "g"]], "top": "5,600 m"}, {"lab": "b", "parts": [[5000, "5,000", "b"], [60, "", "g"]], "top": "5,060 m"}]}, {"k": "pv", "cols": "Th H T O", "rows": [["a", "5,600"], ["b", "5,060"]], "same": true, "hl": ["H"]}], [{"k": "bar", "rows": [{"lab": "a", "parts": [[5000, "5,000", "b"], [600, "600", "g"]], "top": "5,600 m"}, {"lab": "b", "parts": [[5000, "5,000", "b"], [60, "", "g"]], "top": "5,060 m"}]}, {"k": "gk", "p": [["eq", "5,600 m > 5,060 m", 34], ["opt", [["a) 5 km 600 m", "now"], "b) 5,060 m"], {"per": 4}]]}]]
  },
  "youdo-2": {
+  "asks": {"n": 4, "2": "Which units are too small? Which unit is too big?"},
   "goal": "We decide: the best unit for a football field.",
   "steps": [
    "A football field is about 100 m long.",
@@ -254,6 +260,7 @@
   "answer": "Circle c) m."
  },
  "youdo-4": {
+  "asks": {"n": 4, "2": "Take 1 km from 1,500 m. How many meters are left?"},
   "goal": "We decide: True or False for each.",
   "steps": [
    "1 km = 1,000 m, not 100 m. False.",
@@ -271,6 +278,7 @@
   "keep": [0, 1, 2, {"k": "gk", "p": [["col", ["row", ["opt", [["True", "dim"], ["False", "now"]], {"z": 24}], ["eq", "1 km = 100 m", 30], {"gap": 30}], ["row", ["opt", [["True", "now"], ["False", "dim"]], {"z": 24}], ["eq", "2 km = 2,000 m", 30], {"gap": 30}], ["row", ["opt", [["True", "now"], ["False", "dim"]], {"z": 24}], ["eq", "1,500 m = 1 km 500 m", 30], {"gap": 30}]]]}]
  },
  "youdo-5": {
+  "asks": {"n": 3, "2": "Which is shortest: 1,200 m, 900 m or 2,000 m?"},
   "goal": "We find: the lengths in order, shortest first.",
   "steps": [
    "Change to m: 1 km 200 m = 1,200 m.",
@@ -286,6 +294,7 @@
   "answer": "The order is 900 m, 1 km 200 m, 2 km."
  },
  "youdo-7": {
+  "asks": {"n": 4, "3": "We jumped 50 and then 300. How many meters is that?"},
   "goal": "We find: how many more meters make 1 km.",
   "steps": [
    "1 km = 1,000 m.",
@@ -336,6 +345,7 @@
   "answer": "345 + 128 = 473."
  },
  "pre-2": {
+  "asks": {"n": 3, "1": "Why are m and km not good for a pencil?"},
   "goal": "We decide: cm, m or km for a pencil.",
   "steps": [
    "A pencil is short. It fits in your hand.",
@@ -351,6 +361,7 @@
   "keep": [0, 1, {"k": "gk", "p": [["row", ["em", "✏️", "pencil"], ["opt", ["cm", "m", "km"], {}], {"gap": 50}]]}]
  },
  "youdo-8": {
+  "asks": {"n": 4, "2": "Which number is between 1,900 and 2,100?"},
   "goal": "We find: 3 ways that work.",
   "steps": [
    "1 km = 1,000 m, so 1 km 900 m = 1,900 m.",

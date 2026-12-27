@@ -237,11 +237,11 @@
   },
   {
    "n": 27,
-   "say": "Start with the 5 L bottles. Count in 5s.",
-   "ask": "How many more liters to make 20?",
+   "say": "Count in 2s, or in 5s, to 10.",
+   "ask": "How many 2s make 10?",
    "look_for": {
-    "right": "2 bottles of 5 L and 5 bottles of 2 L · 4 bottles of 5 L and 0 bottles of 2 L. 0 bottles of 5 L and 10 of 2 L also works.",
-    "mistake": "Uses 1 bottle of 5 L. Then 2 L bottles cannot make 20 L."
+    "right": "5 bottles of 2 L = 10 L · 2 bottles of 5 L = 10 L. 10 bottles of 1 L works too.",
+    "mistake": "Writes 2 bottles of 2 L. That is only 4 L."
    }
   }
  ]

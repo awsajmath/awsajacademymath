@@ -150,7 +150,7 @@
    "say": "Each square and its reflection are the same distance from the line.",
    "ask": "How far is this square from the mirror line?",
    "look_for": {
-    "right": "3 more squares are shaded, and both sides match. Check: 6 squares in all. Fold on the line: they match.",
+    "right": "4 more squares are shaded, and both sides match. Check: 8 squares in all. Fold on the line: they match.",
     "mistake": "Slides the squares. Does not reflect them."
    }
   },
@@ -159,7 +159,7 @@
    "say": "Let's check your answers.",
    "ask": "How do we reflect over a diagonal line?",
    "look_for": {
-    "right": "1: 3 more squares on the right · 2: 5 more squares below · 3: 3 more squares are shaded, and both sides match. Check: 6 squares in all. Fold on the line: they match.",
+    "right": "1: 3 more squares on the right · 2: 5 more squares below · 3: 4 more squares are shaded, and both sides match. Check: 8 squares in all. Fold on the line: they match.",
     "mistake": "Reflects straight across for box 3, not over the diagonal."
    }
   },
@@ -219,20 +219,20 @@
   },
   {
    "n": 25,
-   "say": "Draw half of the shape first. Then reflect it.",
-   "ask": "Are both sides the same distance from the line?",
-   "look_for": {
-    "right": "The rectangle has 4 sides and is symmetrical. Example: a rectangle and a rhombus. A square works too.",
-    "mistake": "The 2 sides of the shape do not match."
-   }
-  },
-  {
-   "n": 26,
    "say": "Complete the shape, then name it.",
    "ask": "Are all 4 sides equal?",
    "look_for": {
     "right": "square",
     "mistake": "Names it a rectangle: does not check the sides."
+   }
+  },
+  {
+   "n": 26,
+   "say": "Draw half of the shape first. Then reflect it.",
+   "ask": "Are both sides the same distance from the line?",
+   "look_for": {
+    "right": "The rectangle has 4 sides and is symmetrical. Example: a rectangle and a rhombus. A square works too.",
+    "mistake": "The 2 sides of the shape do not match."
    }
   }
  ]

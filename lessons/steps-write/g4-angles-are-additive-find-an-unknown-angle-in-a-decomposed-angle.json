@@ -391,6 +391,7 @@
   "fill": ["55", "55"]
  },
  "pre-2": {
+  "asks": {"n": 4, "3": "Which angle is the same as a square corner?"},
   "goal": "We find: the right angle.",
   "steps": [
    "A right angle is a square corner, 90°.",

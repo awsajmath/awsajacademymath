@@ -1,5 +1,6 @@
 {
  "exit-0": {
+  "asks": {"n": 4, "2": "The sides are all the same length. What about the angles?"},
   "goal": "We find: the 2 rules for a regular polygon.",
   "steps": [
    "Think of a square: it is regular.",
@@ -17,6 +18,7 @@
   "keep": [{"k": "shape", "shapes": [{"p": [[0, 0], [5, 0], [5, 5], [0, 5]], "t": "square"}]}, [{"k": "shape", "shapes": [{"p": [[0, 0], [5, 0], [5, 5], [0, 5]], "sides": ["5 cm", "5 cm", "5 cm", "5 cm"], "ticks": [1, 1, 1, 1]}]}, {"k": "eq", "rows": ["sides: ?"]}], [{"k": "shape", "shapes": [{"p": [[0, 0], [5, 0], [5, 5], [0, 5]], "right": [0, 1, 2, 3], "ang": ["90°", "90°", "90°", "90°"]}]}, {"k": "eq", "rows": ["angles: ?"]}], [{"k": "shape", "shapes": [{"p": [[0, 0], [5, 0], [5, 5], [0, 5]], "ticks": [1, 1, 1, 1], "right": [0, 1, 2, 3]}]}, {"k": "tab", "head": ["All the sides are", "All the angles are"], "rows": [["equal", "equal"]]}]]
  },
  "exit-1": {
+  "asks": {"n": 5, "4": "The sides are equal but the angles are not. Is it regular?"},
   "goal": "We decide: is a shape with 5 equal sides and unequal angles regular or irregular?",
   "steps": [
    "Regular needs equal sides and equal angles.",
@@ -35,6 +37,7 @@
   "keep": [{"k": "cards", "items": ["regular", "irregular"]}, {"k": "tab", "head": ["Regular shape", "This shape"], "rows": [["equal sides", "?"], ["equal angles", "?"]]}, [{"k": "shape", "shapes": [{"p": [[0, 0], [4, 0], [4, 4], [2, 7.464], [0, 4]], "ticks": [1, 1, 1, 1, 1]}]}, {"k": "tab", "head": ["Regular shape", "This shape"], "rows": [["equal sides", "yes"], ["equal angles", "?"]], "hr": [0]}], [{"k": "shape", "shapes": [{"p": [[0, 0], [4, 0], [4, 4], [2, 7.464], [0, 4]], "ang": ["90°", "90°", "150°", "60°", "150°"]}]}, {"k": "tab", "head": ["Regular shape", "This shape"], "rows": [["equal sides", "yes"], ["equal angles", "no"]], "hr": [1]}], [{"k": "shape", "shapes": [{"p": [[0, 0], [4, 0], [4, 4], [2, 7.464], [0, 4]], "ticks": [1, 1, 1, 1, 1], "ang": ["90°", "90°", "150°", "60°", "150°"]}]}, {"k": "cards", "items": ["regular", "irregular"], "now": [1], "dim": [0]}]]
  },
  "ido-0": {
+  "asks": {"n": 4, "2": "B has 4 right angles. Are its sides all equal?"},
   "goal": "We decide: is each shape, A and B, regular or irregular?",
   "steps": [
    "Regular needs equal sides and equal angles.",
@@ -68,6 +71,7 @@
   "fill": [null, null, "no"]
  },
  "ido-1": {
+  "asks": {"n": 4, "2": "Are 60° and 120° equal angles?"},
   "goal": "We decide: is this rhombus regular or irregular?",
   "steps": [
    "Check the sides: all 4 are equal.",
@@ -84,6 +88,7 @@
   "answer": "It is irregular because the sides are equal but the angles are not."
  },
  "ido-2": {
+  "asks": {"n": 4, "2": "Which rules are true: equal sides, equal angles or both?"},
   "goal": "We decide: is this pentagon regular or irregular?",
   "steps": [
    "Check the sides: 5 equal marks, so 5 equal sides.",
@@ -116,6 +121,7 @@
   }
  },
  "pre-0": {
+  "asks": {"n": 4, "1": "Is a circle closed?"},
   "goal": "We decide: is a circle a polygon?",
   "steps": [
    "A polygon is a closed shape with straight sides.",
@@ -132,6 +138,7 @@
   "answer": "No, a circle is not a polygon."
  },
  "pre-1": {
+  "asks": {"n": 8, "7": "How many sides did we count?"},
   "goal": "We find: how many sides a hexagon has.",
   "steps": [
    "Put a finger on one side of the hexagon. Mark it.",
@@ -146,6 +153,7 @@
   "answer": "A hexagon has 6 sides."
  },
  "wedo-0": {
+  "asks": {"n": 6, "3": "Do the 2 lines in C ever meet?"},
   "boxes": ["A", "C", "D", "A", "D"],
   "goal": "We find: the shapes with acute angles and the shapes with parallel lines.",
   "steps": [
@@ -192,6 +200,7 @@
   }
  },
  "wedo-1": {
+  "asks": {"n": 5, "3": "D is a rectangle. Are all its sides equal?"},
   "boxes": ["A", "C", "B", "D"],
   "goal": "We find: which shapes are regular and which are irregular.",
   "steps": [
@@ -228,6 +237,7 @@
   "fill": ["A, C", "B, D"]
  },
  "wedo-2": {
+  "asks": {"n": 5, "3": "Does an isosceles triangle have all sides equal?"},
   "goal": "We decide: is a triangle always regular? True or False.",
   "steps": [
    "Regular needs equal sides and equal angles.",
@@ -244,6 +254,7 @@
   "answer": "False: only an equilateral triangle is regular."
  },
  "wedo-3": {
+  "asks": {"n": 4, "2": "Are all the angles equal?"},
   "goal": "We decide: is this square and triangle shape regular or irregular?",
   "steps": [
    "Check the sides: all sides are equal.",
@@ -260,6 +271,7 @@
   "answer": "It is irregular because the sides are equal but the angles (90°, 150°, 60°) are not."
  },
  "youdo-0": {
+  "asks": {"n": 4, "1": "All the sides are equal. What about the angles?"},
   "goal": "We decide: is this hexagon regular or irregular?",
   "steps": [
    "Check the sides: all 6 have the same mark. Equal.",
@@ -275,6 +287,7 @@
   "answer": "The hexagon is regular."
  },
  "youdo-1": {
+  "asks": {"n": 4, "1": "The angles are equal. Are the sides equal too?"},
   "goal": "We decide: is this rectangle regular or irregular?",
   "steps": [
    "Check the angles: 4 right angles. Equal.",
@@ -291,6 +304,7 @@
   "answer": "The rectangle is irregular."
  },
  "youdo-2": {
+  "asks": {"n": 5, "1": "Can a shape have all sides equal and be irregular?"},
   "goal": "We decide: what makes a polygon regular?",
   "steps": [
    "a) A rhombus has all sides equal, but it is irregular.",
@@ -306,6 +320,7 @@
   "answer": "b) all sides equal and all angles equal."
  },
  "youdo-3": {
+  "asks": {"n": 5, "1": "B has equal sides. Are its angles equal too?"},
   "boxes": ["A", "C"],
   "goal": "We find: all the regular polygons.",
   "steps": [
@@ -346,6 +361,7 @@
   }
  },
  "youdo-4": {
+  "asks": {"n": 4, "3": "The angles are not equal. Is the shape regular?"},
   "goal": "We decide: is a shape with 5 equal sides and unequal angles regular or irregular?",
   "steps": [
    "Regular needs equal sides and equal angles.",
@@ -378,25 +394,25 @@
   "answer": "It has 8 sides. The perimeter is 32 cm."
  },
  "youdo-6": {
-  "goal": "We decide: how to draw an irregular quadrilateral on the grid.",
+  "asks": {"n": 4, "1": "The angles are equal. Are all the sides equal?"},
+  "goal": "We find: one that works.",
   "steps": [
-   "Use a ruler. Draw straight lines on the grid.",
-   "Draw 4 sides of different lengths.",
-   "Close the shape: 4 sides, 4 vertices.",
-   "Check: the sides or angles are not all equal.",
-   "So the shape is an irregular quadrilateral."
+   "Draw a rectangle with a long side and a short side.",
+   "It has 4 right angles, but the sides are not all equal.",
+   "Draw a shape with 5 sides. Make 1 side longer.",
+   "So both polygons are irregular."
   ],
-  "why": "It has 4 straight sides that are not all equal, so it is irregular.",
+  "why": "A regular polygon needs equal sides and equal angles.",
   "say": [
-   "Irregular means",
-   "sides or angles not all equal.",
-   "I draw 4 straight sides,",
-   "not all equal."
+   "Irregular: the sides or the angles",
+   "are not all equal.",
+   "Both polygons are irregular."
   ],
-  "answer": "Any quadrilateral with sides or angles not all equal, for example 4 sides of different lengths.",
-  "note": "Open answer: any irregular quadrilateral is correct."
+  "answer": "Both polygons are irregular. Check: a square is regular, so it does not work.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, {"k": "own", "marks": [["path", "M50.86 92.71L275.14 92.71L275.14 227.29L50.86 227.29z", "r"], ["path", "M364.86 272.14L364.86 137.57L454.57 47.86L544.29 137.57L544.29 272.14z", "b"]]}]}
  },
  "youdo-7": {
+  "asks": {"n": 5, "3": "Are the 4 sides equal? Are there right angles?"},
   "goal": "We decide: how to draw a shape with 4 equal sides that is not regular.",
   "steps": [
    "Use a ruler. Draw a side 5 squares across.",
@@ -429,6 +445,7 @@
   "answer": "8 × 9 = 72."
  },
  "warm-3": {
+  "asks": {"n": 6, "2": "Look at 7. Is it 4 or less, or 5 or more?"},
   "goal": "We find: 4,672 rounded to the nearest 100.",
   "steps": [
    "Circle the hundreds digit: 6.",
@@ -447,6 +464,7 @@
   "answer": "4,672 rounds to 4,700."
  },
  "pre-2": {
+  "asks": {"n": 3, "1": "Is 60° more or less than 90°?"},
   "goal": "We decide: is a 60° angle acute?",
   "steps": [
    "Acute is less than 90°.",
@@ -492,6 +510,7 @@
   "fill": ["60"]
  },
  "warm-2": {
+  "asks": {"n": 4, "1": "Is 2⁄3 half, less than half or more than half?"},
   "goal": "We find: the fraction equal to 1/2.",
   "steps": [
    "2/4: 2 parts out of 4 is half of the parts. It is the same as 1/2. Yes.",
@@ -515,6 +534,7 @@
   }
  },
  "youdo-8": {
+  "asks": {"n": 4, "1": "What sizes are the angles?"},
   "goal": "We decide: is this shape with a square and 2 triangles regular or irregular?",
   "steps": [
    "Check the sides: all sides are equal.",

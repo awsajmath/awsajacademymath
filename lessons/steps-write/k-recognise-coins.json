@@ -17,6 +17,7 @@
   "answer": "The next number is 40."
  },
  "warm-1": {
+  "asks": {"n": 4, "3": "Which shape has 4 equal sides?"},
   "goal": "We find: the square.",
   "steps": [
    "Look at each shape.",
@@ -34,6 +35,7 @@
   "answer": "The square is the 2nd shape."
  },
  "warm-0": {
+  "asks": {"n": 3, "1": "What numbers do we say?"},
   "goal": "We find: how many apples?",
   "steps": [
    "Touch each apple once.",
@@ -49,6 +51,7 @@
   "answer": "There are 7 apples."
  },
  "warm-3": {
+  "asks": {"n": 3, "1": "Which is less: 2 tens or 5 tens?"},
   "goal": "We find: the greater number, 25 or 52.",
   "steps": [
    "Compare the tens: 2 and 5.",
@@ -64,6 +67,7 @@
   "answer": "52 is the greater number."
  },
  "pre-0": {
+  "asks": {"n": 4, "1": "How many tens does 52 have?"},
   "goal": "We find: which number is 25?",
   "steps": [
    "Twenty-five is 2 tens and 5 ones.",
@@ -80,6 +84,7 @@
   "answer": "25 is twenty-five: 2 tens and 5 ones."
  },
  "pre-1": {
+  "asks": {"n": 4, "1": "Is 5 the same as 5 tens?"},
   "goal": "We find: which number is 50?",
   "steps": [
    "Fifty is 5 tens.",
@@ -96,6 +101,7 @@
   "answer": "50 is fifty: 5 tens."
  },
  "pre-2": {
+  "asks": {"n": 4, "2": "Which comes later when we count?"},
   "goal": "We find: which is more, 10 or 1?",
   "steps": [
    "1 is just 1 dot.",
@@ -111,6 +117,7 @@
   "answer": "10 is more than 1."
  },
  "ido-0": {
+  "asks": {"n": 3, "1": "What tells us the coin's name?"},
   "goal": "We find: the 10 dh coin.",
   "steps": [
    "Read each number: 1, 5, 10, 25, 50.",
@@ -176,6 +183,7 @@
   "fill": ["3", "2"]
  },
  "wedo-0": {
+  "asks": {"n": 3, "2": "Which coin says 25?"},
   "goal": "We find: the 25 dh coin.",
   "steps": [
    "Read each number: 5, 25, 1, 50.",
@@ -207,6 +215,7 @@
   }
  },
  "youdo-0": {
+  "asks": {"n": 3, "2": "Which coin says 1?"},
   "goal": "We find: the 1 dh coin.",
   "steps": [
    "Read each number: 10, 25, 1, 5.",
@@ -306,6 +315,7 @@
   "fill": ["✓", "✗", "✓", "✓", "4"]
  },
  "exit-1": {
+  "asks": {"n": 4, "3": "How many 25 dh coins are there?"},
   "goal": "We find: how many 25 dh coins.",
   "steps": [
    "Read the number on each coin.",
@@ -372,6 +382,7 @@
   }
  },
  "wedo-2": {
+  "asks": {"n": 3, "2": "Which is greatest: 10, 50 or 5?"},
   "goal": "We find: the coin with the greatest value.",
   "steps": [
    "Read each number: 10, 50, 5.",
@@ -404,6 +415,7 @@
   }
  },
  "youdo-3": {
+  "asks": {"n": 3, "2": "Which number is the smallest?"},
   "goal": "We find: the coin with the smallest value.",
   "steps": [
    "Read each number: 25, 5, 10, 1.",
@@ -436,6 +448,7 @@
   }
  },
  "youdo-4": {
+  "asks": {"n": 4, "1": "Is QR 1 round and hard?"},
   "goal": "We decide: is Tamim right?",
   "steps": [
    "A coin is round and hard.",
@@ -467,6 +480,7 @@
   }
  },
  "exit-0": {
+  "asks": {"n": 3, "2": "Which coin says 50?"},
   "goal": "We find: the 50 dh coin.",
   "steps": [
    "Read the number on each coin: 5, 50, 10.",
@@ -483,6 +497,7 @@
   "keep": [{"k": "own", "marks": [["t", 33, 84, "5", "k", 22], ["t", 110, 84, "50", "k", 22], ["t", 188, 84, "10", "k", 22]], "crop": [0, -4, 222, 104]}, {"k": "own", "marks": [["arrow", 110, 96, 110, 72, "r"]], "crop": [0, -4, 222, 104]}, {"k": "own", "marks": [["ring", 74, -1, 72, 72], ["t", 110, 86, "50 dh", "b", 22]], "crop": [0, -4, 222, 104]}]
  },
  "youdo-5": {
+  "asks": {"n": 3, "2": "Which number is the greatest?"},
   "goal": "We find: the coin with the greatest value.",
   "steps": [
    "Read each number: 25, 5, 10.",
@@ -499,6 +514,7 @@
   "pic": {"fp": "k066gd", "make": [["Lay out these coins.", {"k": "own", "crop": [-6, -8, 234, 86]}], ["Put a number card under each coin.", {"k": "own", "crop": [-6, -8, 234, 120], "marks": [["path", "M16,76 h40 v30 h-40 Z", "k"], ["t", 36, 91, "25", "k", 34], ["path", "M91,76 h40 v30 h-40 Z", "k"], ["t", 111, 91, "5", "k", 34], ["path", "M164,76 h40 v30 h-40 Z", "k"], ["t", 184, 91, "10", "k", 34]]}], ["Put the cards in order. Which number is the smallest?", [{"k": "own", "crop": [-6, -8, 234, 120], "h": 170, "marks": [["path", "M16,76 h40 v30 h-40 Z", "k"], ["t", 36, 91, "25", "k", 26], ["path", "M91,76 h40 v30 h-40 Z", "k"], ["t", 111, 91, "5", "k", 26], ["path", "M164,76 h40 v30 h-40 Z", "k"], ["t", 184, 91, "10", "k", 26]]}, {"k": "gk", "p": [["trk", ["?", "?", "?"]]]}]], ["5 is the smallest. Put it first. Now put the others in order.", [{"k": "own", "crop": [-6, -8, 234, 120], "h": 170, "marks": [["path", "M16,76 h40 v30 h-40 Z", "k"], ["t", 36, 91, "25", "k", 26], ["path", "M164,76 h40 v30 h-40 Z", "k"], ["t", 184, 91, "10", "k", 26]]}, {"k": "gk", "p": [["trk", ["5", "?", "?"]]]}]]], "see": [["Point to each coin. Read its number.", {"k": "own", "crop": [-6, -8, 234, 86]}], ["The value is the number on the coin. Find 25 on the line.", [{"k": "own", "crop": [-6, -8, 234, 86], "h": 130, "marks": [["path", "M1,35 a35,35 0 1,0 70,0 a35,35 0 1,0 -70,0", "r"]]}, {"k": "line", "lo": 0, "hi": 30, "step": 5, "lab": [0, 5, 10, 15, 20, 25, 30]}]], ["25 is here. Now find 5 on the line.", [{"k": "own", "crop": [-6, -8, 234, 86], "h": 130, "marks": [["path", "M79,35 a32,32 0 1,0 64,0 a32,32 0 1,0 -64,0", "r"]]}, {"k": "line", "lo": 0, "hi": 30, "step": 5, "lab": [0, 5, 10, 15, 20, 25, 30], "pts": [[25, "25 dh", "r"]]}]], ["5 is here. Now find 10 on the line.", [{"k": "own", "crop": [-6, -8, 234, 86], "h": 130, "marks": [["path", "M151,35 a33,33 0 1,0 66,0 a33,33 0 1,0 -66,0", "r"]]}, {"k": "line", "lo": 0, "hi": 30, "step": 5, "lab": [0, 5, 10, 15, 20, 25, 30], "pts": [[25, "25 dh", "r"], [5, "5 dh", "r"]]}]], ["10 is here. Numbers to the right are greater. Which is the greatest?", [{"k": "own", "crop": [-6, -8, 234, 86], "h": 130}, {"k": "line", "lo": 0, "hi": 30, "step": 5, "lab": [0, 5, 10, 15, 20, 25, 30], "pts": [[25, "25 dh", "r"], [5, "5 dh", "r"], [10, "10 dh", "r"]]}]], ["So circle the coin with the greatest value.", {"k": "own", "crop": [-6, -8, 234, 86]}]], "first": true, "write": [{"k": "own", "crop": [-6, -8, 234, 86]}, [{"k": "own", "crop": [-6, -8, 234, 86], "h": 130}, {"k": "line", "lo": 0, "hi": 30, "step": 5, "lab": [0, 5, 10, 15, 20, 25, 30], "pts": [[25, "25 dh", "r"], [5, "5 dh", "r"], [10, "10 dh", "r"]]}], {"k": "own", "crop": [-6, -8, 234, 86], "marks": [["path", "M1,35 a35,35 0 1,0 70,0 a35,35 0 1,0 -70,0", "b"]]}]}
  },
  "youdo-6": {
+  "asks": {"n": 4, "1": "Is 1 more or less than 5?"},
   "goal": "We find: all the answers that work.",
   "steps": [
    "Read the first coin: 10 dh. 10 is more than 5.",
@@ -512,9 +528,10 @@
    "Circle 4 coins."
   ],
   "answer": "4 coins: 10 dh, 50 dh, 25 dh and 10 dh.",
-  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, {"k": "own", "marks": [["ring", 2.3333333333333357, 4, 102, 102, "r"], ["ring", 215.66666666666669, 4, 102, 102, "r"], ["ring", 429.0, 4, 102, 102, "r"], ["ring", 535.6666666666666, 4, 102, 102, "r"]]}]}
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own", "marks": [["ring", 2.3333333333333357, 4, 102, 102, "r"]]}, {"k": "own", "marks": [["ring", 2.3333333333333357, 4, 102, 102, "r"], ["ring", 126, 19.1, 67.5, 67.5]]}, {"k": "own", "marks": [["ring", 2.3333333333333357, 4, 102, 102, "r"], ["ring", 215.66666666666669, 4, 102, 102, "r"], ["ring", 429.0, 4, 102, 102, "r"], ["ring", 535.6666666666666, 4, 102, 102, "r"]]}, {"k": "own", "marks": [["ring", 2.3333333333333357, 4, 102, 102, "r"], ["ring", 215.66666666666669, 4, 102, 102, "r"], ["ring", 429.0, 4, 102, 102, "r"], ["ring", 535.6666666666666, 4, 102, 102, "r"]]}]}
  },
  "youdo-7": {
+  "asks": {"n": 4, "2": "How many more coins make 5 coins?"},
   "goal": "We find: one that works.",
   "steps": [
    "Pick 10 dh and 5 dh.",
@@ -530,6 +547,6 @@
    "of 5 dh"
   ],
   "answer": "3 coins of 10 dh · 2 coins of 5 dh. Any 2 kinds are right. There are 5 coins in all.",
-  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["? coins of 10 dh · ? coins of 5 dh"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["? coins of 10 dh · ? coins of 5 dh"]}], [{"k": "own"}, {"k": "eq", "rows": ["3 coins of 10 dh · ? coins of 5 dh"]}], {"k": "own"}, [{"k": "own", "marks": [["paint", "M164 72a46 46 0 1 0 92 0a46 46 0 1 0 -92 0z", "y"], ["t", 210, 72, "10 dh", "k", 28], ["paint", "M274 72a46 46 0 1 0 92 0a46 46 0 1 0 -92 0z", "y"], ["t", 320, 72, "10 dh", "k", 28], ["paint", "M384 72a46 46 0 1 0 92 0a46 46 0 1 0 -92 0z", "y"], ["t", 430, 72, "10 dh", "k", 28], ["paint", "M223 178a42 42 0 1 0 84 0a42 42 0 1 0 -84 0z", "o"], ["t", 265, 178, "5 dh", "k", 28], ["paint", "M333 178a42 42 0 1 0 84 0a42 42 0 1 0 -84 0z", "o"], ["t", 375, 178, "5 dh", "k", 28]]}, {"k": "eq", "rows": ["3 coins of 10 dh · 2 coins of 5 dh"]}]]}
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["? coins of 10 dh · ? coins of 5 dh"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["? coins of 10 dh · ? coins of 5 dh"]}], [{"k": "own", "marks": [["paint", "M164 72a46 46 0 1 0 92 0a46 46 0 1 0 -92 0z", "y"], ["t", 210, 72, "10 dh", "k", 28], ["paint", "M274 72a46 46 0 1 0 92 0a46 46 0 1 0 -92 0z", "y"], ["t", 320, 72, "10 dh", "k", 28], ["paint", "M384 72a46 46 0 1 0 92 0a46 46 0 1 0 -92 0z", "y"], ["t", 430, 72, "10 dh", "k", 28]]}, {"k": "eq", "rows": ["3 coins of 10 dh · ? coins of 5 dh"]}], [{"k": "own", "marks": [["paint", "M164 72a46 46 0 1 0 92 0a46 46 0 1 0 -92 0z", "y"], ["t", 210, 72, "10 dh", "k", 28], ["paint", "M274 72a46 46 0 1 0 92 0a46 46 0 1 0 -92 0z", "y"], ["t", 320, 72, "10 dh", "k", 28], ["paint", "M384 72a46 46 0 1 0 92 0a46 46 0 1 0 -92 0z", "y"], ["t", 430, 72, "10 dh", "k", 28], ["paint", "M223 178a42 42 0 1 0 84 0a42 42 0 1 0 -84 0z", "o"], ["t", 265, 178, "5 dh", "k", 28], ["paint", "M333 178a42 42 0 1 0 84 0a42 42 0 1 0 -84 0z", "o"], ["t", 375, 178, "5 dh", "k", 28]]}, {"k": "eq", "rows": ["3 coins of 10 dh · ? coins of 5 dh"]}], [{"k": "own", "marks": [["paint", "M164 72a46 46 0 1 0 92 0a46 46 0 1 0 -92 0z", "y"], ["t", 210, 72, "10 dh", "k", 28], ["paint", "M274 72a46 46 0 1 0 92 0a46 46 0 1 0 -92 0z", "y"], ["t", 320, 72, "10 dh", "k", 28], ["paint", "M384 72a46 46 0 1 0 92 0a46 46 0 1 0 -92 0z", "y"], ["t", 430, 72, "10 dh", "k", 28], ["paint", "M223 178a42 42 0 1 0 84 0a42 42 0 1 0 -84 0z", "o"], ["t", 265, 178, "5 dh", "k", 28], ["paint", "M333 178a42 42 0 1 0 84 0a42 42 0 1 0 -84 0z", "o"], ["t", 375, 178, "5 dh", "k", 28]]}, {"k": "eq", "rows": ["3 coins of 10 dh · 2 coins of 5 dh"]}]]}
  }
 }
