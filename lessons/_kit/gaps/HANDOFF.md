@@ -39,6 +39,8 @@ See the last lines of this file ("Not done").
 Join the newest main; no conflict marks (`git grep -lE '^(<<<<<<< |>>>>>>> )'`); `python3 lessons/_kit/build_assess_help.py --check`; `python3 lessons/_kit/publish.py --write` then `--check`; `python3 lessons/_kit/check_copies.py` must say 0 differ, commit copies.json; `node lessons/_kit/handoff/team/tests/showmore_test.js` 0 failed. One merge at a time, only when no publish runs. It is live when both "Publish GitHub Pages" and "Deploy Cloudflare site" pass at your merge or a later one. Packed site size stays under 900 MB (815 MB on 27 Dec), files under 19,000.
 
 ## Traps
+
+- **The name of the steps on the page is `AwsajToolSteps`.** Until 27 Dec it was `AwsajGaps`, a name that `cpa_types.js` also uses for its own pictures. The file that came last wiped out the other: a tool tapped early had no steps, and the Steps panel lost its written pictures. Before you give a page a new `window.` name, look for it in all of `lessons/player`.
 - Match a problem's row to its WHOLE note, not its first words: near-twin problems got each other's tool until that was fixed.
 - Problems of one lesson with the same words and answer are kept apart by their place ('youdo-3@mark').
 - `cards` steps: keep `<` outside `*...*`. `bx` marks the answer with [ ], the others with *...*.
