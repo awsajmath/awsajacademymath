@@ -12,11 +12,11 @@
   },
   {
    "n": 2,
-   "say": "We need to find how many more squares make an area of 12.",
-   "ask": "How many squares do we have now?",
+   "say": "We need to find the number for Monday.",
+   "ask": "What is 1 circle worth?",
    "look_for": {
-    "right": "5 squares",
-    "mistake": "Writes 12: does not count the squares we have."
+    "right": "14 books",
+    "mistake": "Counts the circles as 1 each: 4."
    }
   },
   {
@@ -66,11 +66,11 @@
   },
   {
    "n": 8,
-   "say": "We need to find how many squares in each row.",
-   "ask": "Do we make more, or do we share?",
+   "say": "We need to find how many more votes Red has.",
+   "ask": "What is 1 circle worth?",
    "look_for": {
-    "right": "18 ÷ 3 = 6 squares",
-    "mistake": "Multiplies or subtracts: 18 − 3 = 15."
+    "right": "30 votes",
+    "mistake": "Counts circles: 5 − 2 = 3."
    }
   },
   {
@@ -87,7 +87,7 @@
    "say": "Check your work and fix 1 problem with a colored pen.",
    "ask": "Which problem was hard for you?",
    "look_for": {
-    "right": "5: 48 liters · 6: 5 × 2 = 10; 10 × 8 = 80 · 7: 18 ÷ 3 = 6 squares · 8: 4 × 70 = 280 cups",
+    "right": "5: 48 liters · 6: 5 × 2 = 10; 10 × 8 = 80 · 7: 30 votes · 8: 4 × 70 = 280 cups",
     "mistake": "Misses 2 problems from the same old lesson: teach that lesson again."
    }
   }

@@ -41,7 +41,21 @@
    [
     {
      "k": "own",
-     "h": 230
+     "h": 230,
+     "marks": [
+      [
+       "svg",
+       "<rect x=\"179.9\" y=\"174.5\" width=\"16.3\" height=\"18.9\" fill=\"white\"/>"
+      ],
+      [
+       "t",
+       188,
+       183.5,
+       "13",
+       "b",
+       37
+      ]
+     ]
     },
     {
      "k": "eq",
@@ -213,53 +227,54 @@
   ]
  },
  "wedo-3": {
-  "goal": "We find: how many more make 100.",
+  "asks": {"n": 3, "0": "How many pears are on 1 plate?"},
+  "goal": "We find: how many pears there are.",
   "steps": [
-   "70 is 7 tens. 100 is 10 tens.",
-   "7 tens and 3 tens make 10 tens.",
-   "70 + 30 = 100. The missing number is 30."
+   "Each plate has 3. Count in 3s.",
+   "3, 6, 9, 12, 15, 18, 21.",
+   "7 plates have 21 pears."
   ],
-  "why": "10 tens make 100.",
+  "why": "Every plate has the same number, so we can count in 3s.",
   "say": [
-   "100 is 10 tens.",
-   "7 and 3 make 10.",
-   "The missing number is 30."
+   "Count in 3s.",
+   "Say 1 number for each plate.",
+   "There are 21 pears."
   ],
-  "answer": "The missing number is 30.",
+  "answer": "There are 21 pears.",
   "keep": [
    [
     {
      "k": "own",
-     "h": 190
+     "h": 230
     },
     {
      "k": "eq",
      "rows": [
-      "70 + ? = 100"
+      "3, 6, 9 ..."
      ]
     }
    ],
    [
     {
      "k": "own",
-     "h": 190
+     "h": 230
     },
     {
      "k": "eq",
      "rows": [
-      "7 tens + 3 tens = 10 tens"
+      "3, 6, 9, 12, 15, 18, 21"
      ]
     }
    ],
    [
     {
      "k": "own",
-     "h": 190
+     "h": 230
     },
     {
      "k": "eq",
      "rows": [
-      "70 + [30] = 100"
+      "7 plates: [21] pears"
      ]
     }
    ]
@@ -319,56 +334,62 @@
   ]
  },
  "youdo-1": {
-  "goal": "We find: how many more make 100.",
+  "goal": "We find: the 2 missing numbers.",
   "steps": [
-   "10 is 1 ten. 100 is 10 tens.",
-   "1 ten and 9 tens make 10 tens.",
-   "10 + 90 = 100. The missing number is 90."
+   "Count in 3s: each number is 3 more.",
+   "3 more than 48 is 51.",
+   "3 more than 54 is 57."
   ],
-  "why": "10 tens make 100.",
+  "why": "We add 3 each time.",
   "say": [
-   "100 is 10 tens.",
-   "1 and 9 make 10.",
-   "The missing number is 90."
+   "Add 3 each time.",
+   "48 and 3 more is 51.",
+   "The numbers are 51 and 57."
   ],
-  "answer": "The missing number is 90.",
+  "answer": "The numbers are 51 and 57.",
   "keep": [
-   [
-    {
-     "k": "own",
-     "h": 190
-    },
-    {
-     "k": "eq",
-     "rows": [
-      "10 + ? = 100"
+   {
+    "k": "own"
+   },
+   {
+    "k": "gk",
+    "p": [
+     [
+      "trk",
+      [
+       45,
+       48,
+       51,
+       54,
+       "?"
+      ],
+      {
+       "now": 2
+      }
      ]
-    }
-   ],
-   [
-    {
-     "k": "own",
-     "h": 190
-    },
-    {
-     "k": "eq",
-     "rows": [
-      "1 ten + 9 tens = 10 tens"
+    ]
+   },
+   {
+    "k": "own",
+    "marks": [
+     [
+      "t",
+      270,
+      44,
+      "51",
+      "b",
+      65.9
+     ],
+     [
+      "t",
+      486,
+      44,
+      "57",
+      "b",
+      65.9
      ]
-    }
-   ],
-   [
-    {
-     "k": "own",
-     "h": 190
-    },
-    {
-     "k": "eq",
-     "rows": [
-      "10 + [90] = 100"
-     ]
-    }
-   ]
+    ]
+   }
   ]
  },
  "youdo-2": {
@@ -413,7 +434,21 @@
    [
     {
      "k": "own",
-     "h": 230
+     "h": 230,
+     "marks": [
+      [
+       "svg",
+       "<rect x=\"179.9\" y=\"174.5\" width=\"16.3\" height=\"18.9\" fill=\"white\"/>"
+      ],
+      [
+       "t",
+       188,
+       183.5,
+       "21",
+       "b",
+       37
+      ]
+     ]
     },
     {
      "k": "eq",
