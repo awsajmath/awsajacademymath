@@ -32,6 +32,7 @@
   "answer": "8 − 4 = 4."
  },
  "warm-2": {
+  "asks": {"n": 3, "1": "Start at 25. Where do 25, 10 and 1 more take us?"},
   "goal": "We find: the total of 25 dh, 25 dh, 10 dh and 1 dh.",
   "steps": [
    "Start with the biggest coin: 25 dh.",
@@ -47,6 +48,7 @@
   "answer": "The total is 61 dirhams."
  },
  "warm-3": {
+  "asks": {"n": 8, "3": "Which digit shows that there are no tens?"},
   "goal": "We find: the number for 3 hundreds, 0 tens, 6 ones.",
   "steps": [
    "Hundreds: 3. Tens: 0. Ones: 6.",
@@ -235,6 +237,7 @@
   "makePics": [{"k": "gk", "p": [["b10", 3, 8, 6, {"lab": "386"}]]}, {"k": "gk", "p": [["b10", 3, 8, 6, {"x": [1, 5, 4]}]]}, {"k": "gk", "p": [["b10", 2, 3, 2, {"lab": "?"}]]}]
  },
  "pre-0": {
+  "asks": {"n": 3, "1": "What does each digit in 769 tell us?"},
   "goal": "We find: the tens in 769.",
   "steps": [
    "Write 769 in a place value chart.",
@@ -282,6 +285,7 @@
   "answer": "True. 849 − 36 = 813."
  },
  "youdo-4": {
+  "asks": {"n": 5, "1": "Look at 571 − 238. Is 1 enough to take 8?"},
   "goal": "We find: all that need no exchange.",
   "steps": [
    "685 − 432: 5 and 2, 8 and 3, 6 and 4. All big enough.",
@@ -302,7 +306,7 @@
  "wedo-1": {
   "goal": "We decide: is Maha right that 476 − 52 is 956?",
   "steps": [
-   "Maha put 52 under the hundreds and tens, and added.",
+   "Maha put 52 under the hundreds and tens.",
    "52 is 5 tens and 2 ones. Line it up again.",
    "Ones: 6 − 2 = 4.",
    "Tens: 7 − 5 = 2.",

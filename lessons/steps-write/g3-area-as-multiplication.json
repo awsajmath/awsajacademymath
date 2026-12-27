@@ -1,5 +1,6 @@
 {
  "warm-2": {
+  "asks": {"n": 4, "1": "How many of the 4 parts are shaded?"},
   "goal": "We find: the fraction that is shaded.",
   "steps": [
    "Count all the equal parts: 4. That is the denominator.",
@@ -16,6 +17,7 @@
   "answer": "3/4 is shaded."
  },
  "pre-1": {
+  "asks": {"n": 3, "2": "Row 1 ends on 3. Where does row 2 end?"},
   "goal": "We find: how many squares.",
   "steps": [
    "2 rows of 3 squares.",
@@ -198,7 +200,7 @@
    "3 × 6 = 18 square units"
   ],
   "answer": "3 × 6 = 18 square units · 2 × 9 = 18 square units. A turned rectangle (6 × 3) is the same rectangle.",
-  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, [{"k": "own", "marks": [["fill", 47.86666666666667, 3.0, 251.2, 125.6, "y"], ["path", "M47.87 3h251.2v125.6h-251.2z", "r"], ["t", 173.46666666666667, 65.8, "3 × 6", "k", 26], ["fill", 47.86666666666667, 170.46666666666667, 376.8, 83.73333333333333, "y"], ["path", "M47.87 170.47h376.8v83.73h-376.8z", "r"], ["t", 236.26666666666668, 212.33333333333334, "2 × 9", "k", 26]]}, {"k": "eq", "rows": ["3 × 6 = 18 square units", "2 × 9 = 18 square units"]}]]}
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own", "marks": [["t", 173.46666666666667, 65.8, "3 × 6", "k", 26]]}, {"k": "own", "marks": [["fill", 47.86666666666667, 3.0, 251.2, 125.6, "y"], ["path", "M47.87 3h251.2v125.6h-251.2z", "r"], ["t", 173.46666666666667, 65.8, "3 × 6", "k", 26]]}, {"k": "own", "marks": [["fill", 47.86666666666667, 3.0, 251.2, 125.6, "y"], ["path", "M47.87 3h251.2v125.6h-251.2z", "r"], ["t", 173.46666666666667, 65.8, "3 × 6", "k", 26], ["fill", 47.86666666666667, 170.46666666666667, 376.8, 83.73333333333333, "y"], ["path", "M47.87 170.47h376.8v83.73h-376.8z", "r"], ["t", 236.26666666666668, 212.33333333333334, "2 × 9", "k", 26]]}, [{"k": "own", "marks": [["fill", 47.86666666666667, 3.0, 251.2, 125.6, "y"], ["path", "M47.87 3h251.2v125.6h-251.2z", "r"], ["t", 173.46666666666667, 65.8, "3 × 6", "k", 26], ["fill", 47.86666666666667, 170.46666666666667, 376.8, 83.73333333333333, "y"], ["path", "M47.87 170.47h376.8v83.73h-376.8z", "r"], ["t", 236.26666666666668, 212.33333333333334, "2 × 9", "k", 26]]}, {"k": "eq", "rows": ["3 × 6 = 18 square units", "2 × 9 = 18 square units"]}]]}
  },
  "exit-0": {
   "goal": "We find: the area of the rectangle.",

@@ -1,5 +1,6 @@
 {
  "pre-2": {
+  "asks": {"n": 5, "1": "Are the top bar's parts the same size?"},
   "goal": "We find: which bar has 4 equal parts.",
   "steps": [
    "Top bar: count the parts: 4.",
@@ -226,7 +227,7 @@
    "2/4"
   ],
   "answer": "2/4 · 3/6 · 4/8. Also 6 twelfths.",
-  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["?/?"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["?/?"]}], [{"k": "own"}, {"k": "eq", "rows": ["?/4"]}], [{"k": "own"}, {"k": "eq", "rows": ["?/4"]}], [{"k": "own"}, {"k": "eq", "rows": ["2/4", "3/6", "4/8"]}]]}
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["?/?"]}]]], "write": [[{"k": "own", "marks": [["ring", 401, 0, 78, 88]]}, {"k": "pad", "h": 66, "marks": [["path", "M20.0 4h75.0v58h-75.0z", "k"], ["path", "M95.0 4h75.0v58h-75.0z", "k"], ["path", "M170.0 4h75.0v58h-75.0z", "k"], ["path", "M245.0 4h75.0v58h-75.0z", "k"], ["path", "M320.0 4h75.0v58h-75.0z", "k"], ["path", "M395.0 4h75.0v58h-75.0z", "k"], ["path", "M470.0 4h75.0v58h-75.0z", "k"], ["path", "M545.0 4h75.0v58h-75.0z", "k"]]}, {"k": "eq", "rows": ["?/8"]}], [{"k": "own", "marks": [["ring", 401, 0, 78, 88], ["ring", 241, 0, 78, 88]]}, {"k": "pad", "h": 66, "marks": [["path", "M20.0 4h75.0v58h-75.0z", "k"], ["path", "M95.0 4h75.0v58h-75.0z", "k"], ["path", "M170.0 4h75.0v58h-75.0z", "k"], ["path", "M245.0 4h75.0v58h-75.0z", "k"], ["path", "M320.0 4h75.0v58h-75.0z", "k"], ["path", "M395.0 4h75.0v58h-75.0z", "k"], ["path", "M470.0 4h75.0v58h-75.0z", "k"], ["path", "M545.0 4h75.0v58h-75.0z", "k"], ["line", 320, 0, 320, 66, "r"], ["t", 57.5, 33, "1", "k", 30], ["t", 132.5, 33, "2", "k", 30], ["t", 207.5, 33, "3", "k", 30], ["t", 282.5, 33, "4", "k", 30]]}, {"k": "eq", "rows": ["4/8"]}], [{"k": "own"}, {"k": "pad", "h": 66, "marks": [["paint", "M20.0 4h75.0v58h-75.0z", "o"], ["paint", "M95.0 4h75.0v58h-75.0z", "o"], ["paint", "M170.0 4h75.0v58h-75.0z", "o"], ["paint", "M245.0 4h75.0v58h-75.0z", "o"], ["path", "M20.0 4h75.0v58h-75.0z", "k"], ["path", "M95.0 4h75.0v58h-75.0z", "k"], ["path", "M170.0 4h75.0v58h-75.0z", "k"], ["path", "M245.0 4h75.0v58h-75.0z", "k"], ["path", "M320.0 4h75.0v58h-75.0z", "k"], ["path", "M395.0 4h75.0v58h-75.0z", "k"], ["path", "M470.0 4h75.0v58h-75.0z", "k"], ["path", "M545.0 4h75.0v58h-75.0z", "k"]]}, {"k": "eq", "rows": ["4/8"]}], [{"k": "own"}, {"k": "pad", "h": 66, "marks": [["paint", "M20.0 4h75.0v58h-75.0z", "o"], ["paint", "M95.0 4h75.0v58h-75.0z", "o"], ["paint", "M170.0 4h75.0v58h-75.0z", "o"], ["paint", "M245.0 4h75.0v58h-75.0z", "o"], ["path", "M20.0 4h75.0v58h-75.0z", "k"], ["path", "M95.0 4h75.0v58h-75.0z", "k"], ["path", "M170.0 4h75.0v58h-75.0z", "k"], ["path", "M245.0 4h75.0v58h-75.0z", "k"], ["path", "M320.0 4h75.0v58h-75.0z", "k"], ["path", "M395.0 4h75.0v58h-75.0z", "k"], ["path", "M470.0 4h75.0v58h-75.0z", "k"], ["path", "M545.0 4h75.0v58h-75.0z", "k"]]}, {"k": "eq", "rows": ["2/4", "3/6", "4/8"]}]]}
  },
  "warm-2": {
   "goal": "We find: 63 − 27.",
@@ -311,6 +312,7 @@
   }
  },
  "ido-0": {
+  "asks": {"n": 5, "3": "Where does the shading end on the 2 bars?"},
   "goal": "We decide: is the same amount shaded?",
   "steps": [
    "The 2 bars are the same length.",
@@ -345,6 +347,7 @@
   "box": ["2"]
  },
  "wedo-0": {
+  "asks": {"n": 4, "2": "Where does 2⁄4 end on the bar?"},
   "goal": "We decide: is 2/4 the same amount as 1/2?",
   "steps": [
    "Shade 2 of the 4 parts on the bottom bar.",
@@ -383,6 +386,7 @@
   }
  },
  "wedo-2": {
+  "asks": {"n": 4, "2": "Which is more: 1⁄2 or 3⁄5?"},
   "goal": "We decide: is 1/2 equivalent to 3/5?",
   "steps": [
    "Find the end of 1/2 on the wall.",
@@ -414,6 +418,7 @@
   }
  },
  "youdo-4": {
+  "asks": {"n": 4, "2": "Which is less: 1⁄4 or 2⁄10?"},
   "goal": "We decide: is 1/4 equivalent to 2/10?",
   "steps": [
    "Find the end of 1/4 on the wall.",
@@ -445,6 +450,7 @@
   }
  },
  "wedo-3": {
+  "asks": {"n": 4, "1": "Which parts are smaller: fourths or fifths?"},
   "goal": "We decide: do we agree with Fatima?",
   "steps": [
    "The 2 bars are the same length. Each has 2 shaded parts.",
@@ -477,6 +483,7 @@
   }
  },
  "exit-1": {
+  "asks": {"n": 4, "2": "Do 1⁄3 and 2⁄6 end at the same place?"},
   "goal": "We decide: is 1/3 equivalent to 2/6?",
   "steps": [
    "The 2 bars are the same length.",
@@ -509,6 +516,7 @@
   "fill": ["2/6"]
  },
  "youdo-6": {
+  "asks": {"n": 4, "2": "How many parts are shaded now?"},
   "goal": "We find: an answer that works.",
   "steps": [
    "Draw a bar with 3 equal parts. Shade 1.",
@@ -523,6 +531,6 @@
    "1/3 = 2/6"
   ],
   "answer": "1/3 = 2/6 · 1/3 = 3/9 · 1/3 = 4/12. Check: the denominator is 3 times the numerator.",
-  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["1/3 = ?/?"]}]], "write": [{"k": "eq", "rows": ["1/3 = ?/?"]}, {"k": "eq", "rows": ["1/3 = 2/?"]}, {"k": "eq", "rows": ["1/3 = 2/6"]}, {"k": "eq", "rows": ["1/3 = 2/6", "1/3 = 3/9", "1/3 = 4/12"]}]}
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["1/3 = ?/?"]}]], "write": [[{"k": "pad", "h": 66, "marks": [["paint", "M20.0 4h200.0v58h-200.0z", "o"], ["path", "M20.0 4h200.0v58h-200.0z", "k"], ["path", "M220.0 4h200.0v58h-200.0z", "k"], ["path", "M420.0 4h200.0v58h-200.0z", "k"]]}, {"k": "eq", "rows": ["1/3 = ?/?"]}], [{"k": "pad", "h": 66, "marks": [["paint", "M20.0 4h200.0v58h-200.0z", "o"], ["path", "M20.0 4h200.0v58h-200.0z", "k"], ["path", "M220.0 4h200.0v58h-200.0z", "k"], ["path", "M420.0 4h200.0v58h-200.0z", "k"], ["line", 120, 4, 120, 62, "b"], ["line", 320, 4, 320, 62, "b"], ["line", 520, 4, 520, 62, "b"]]}, {"k": "eq", "rows": ["1/3 = ?/6"]}], [{"k": "pad", "h": 66, "marks": [["paint", "M20.0 4h200.0v58h-200.0z", "o"], ["path", "M20.0 4h200.0v58h-200.0z", "k"], ["path", "M220.0 4h200.0v58h-200.0z", "k"], ["path", "M420.0 4h200.0v58h-200.0z", "k"], ["line", 120, 4, 120, 62, "b"], ["line", 320, 4, 320, 62, "b"], ["line", 520, 4, 520, 62, "b"], ["t", 70, 33, "1", "k", 30], ["t", 170, 33, "2", "k", 30]]}, {"k": "eq", "rows": ["1/3 = 2/6"]}], [{"k": "pad", "h": 134, "marks": [["paint", "M20.0 4h200.0v58h-200.0z", "o"], ["path", "M20.0 4h200.0v58h-200.0z", "k"], ["path", "M220.0 4h200.0v58h-200.0z", "k"], ["path", "M420.0 4h200.0v58h-200.0z", "k"], ["paint", "M20.0 72h100.0v58h-100.0z", "o"], ["paint", "M120.0 72h100.0v58h-100.0z", "o"], ["path", "M20.0 72h100.0v58h-100.0z", "k"], ["path", "M120.0 72h100.0v58h-100.0z", "k"], ["path", "M220.0 72h100.0v58h-100.0z", "k"], ["path", "M320.0 72h100.0v58h-100.0z", "k"], ["path", "M420.0 72h100.0v58h-100.0z", "k"], ["path", "M520.0 72h100.0v58h-100.0z", "k"]]}, {"k": "eq", "rows": ["1/3 = 2/6", "1/3 = 3/9", "1/3 = 4/12"]}]]}
  }
 }

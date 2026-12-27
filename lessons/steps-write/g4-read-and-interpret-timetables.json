@@ -1,5 +1,6 @@
 {
  "pre-0": {
+  "asks": {"n": 3, "1": "Count in 5s around the clock. Where do you stop?"},
   "goal": "We find: the minutes in 1 hour.",
   "steps": [
    "The long hand goes around once in 1 hour.",
@@ -79,6 +80,7 @@
   "answer": "7 × 6 = 42."
  },
  "warm-2": {
+  "asks": {"n": 3, "1": "Is 45° more or less than 90°?"},
   "goal": "We decide: is 45° acute, right or obtuse?",
   "steps": [
    "A right angle is 90°.",
@@ -215,6 +217,7 @@
   ]
  },
  "pre-2": {
+  "asks": {"n": 3, "2": "Which lesson is in the same row as 09:40?"},
   "goal": "We find: what starts at 09:40.",
   "steps": [
    "Find 09:40 in the Time column.",
@@ -309,6 +312,7 @@
   }
  },
  "ido-0": {
+  "asks": {"n": 3, "2": "What time is in the Pool row of this column?"},
   "goal": "We find: when the 12:30 bus is at the Pool.",
   "steps": [
    "Find 12:30 in the Bus station row.",
@@ -542,6 +546,7 @@
   }
  },
  "wedo-1": {
+  "asks": {"n": 3, "1": "Do we go down the column or across the row?"},
   "goal": "We find: when the 10:01 train is at the Museum.",
   "steps": [
    "Find 10:01 in the Souq Road row.",
@@ -775,6 +780,7 @@
   }
  },
  "youdo-0": {
+  "asks": {"n": 3, "2": "What time is at School in the 07:00 column?"},
   "goal": "We find: when the 07:00 bus is at School.",
   "steps": [
    "Find 07:00 in the Palm Street row.",
@@ -1071,6 +1077,7 @@
   }
  },
  "youdo-1": {
+  "asks": {"n": 3, "2": "Which time is in the Market row of this column?"},
   "goal": "We find: when the 06:40 bus is at the Market.",
   "steps": [
    "Find 06:40 in the Palm Street row.",
@@ -1317,6 +1324,7 @@
   }
  },
  "ido-1": {
+  "asks": {"n": 4, "1": "Can Huda take the 13:20 bus?"},
   "goal": "We find: the next bus and when it is at the Library.",
   "steps": [
    "Look at the Health center row: 13:20, 14:20, 15:20.",
@@ -2111,6 +2119,7 @@
   }
  },
  "wedo-0": {
+  "asks": {"n": 3, "2": "Which train has a dash at Souq Road?"},
   "goal": "We find: the train that does not stop at Souq Road.",
   "steps": [
    "A time means the train stops. A dash means it does not stop.",
@@ -2650,6 +2659,7 @@
   ]
  },
  "youdo-6": {
+  "asks": {"n": 5, "3": "How long is the trip from the Sports Club to School?"},
   "goal": "We find: all the answers that work.",
   "steps": [
    "The bus is at Palm Street at 07:00.",
@@ -2664,7 +2674,7 @@
    "Palm Street to Market: 25 minutes"
   ],
   "answer": "Palm Street to Market: 25 minutes · Palm Street to School: 35 minutes · Sports Club to School: 23 minutes. These are the only 3 ways.",
-  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["Palm Street to ?: ? minutes"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["Palm Street to ?: ? minutes"]}], {"k": "own"}, {"k": "own"}, {"k": "own"}, [{"k": "own", "marks": [["fill", 354.0, 3, 136, 224, "y"], ["path", "M354 3h136v224h-136z", "r"], ["t", 422.0, 31.0, "07:00", "k", 28], ["t", 422.0, 87.0, "07:12", "k", 28], ["t", 422.0, 143.0, "07:25", "k", 28], ["t", 422.0, 199.0, "07:35", "k", 28]]}, {"k": "eq", "rows": ["Palm Street to Market: 25 minutes", "Palm Street to School: 35 minutes", "Sports Club to School: 23 minutes"]}]]}
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["Palm Street to ?: ? minutes"]}]]], "write": [[{"k": "own", "marks": [["ring", 369.3, 10.7, 106.5, 39.1]]}, {"k": "eq", "rows": ["Palm Street to ?: ? minutes"]}], [{"k": "own", "marks": [["ring", 369.3, 10.7, 106.5, 39.1], ["ring", 369.3, 122.5, 106.5, 39.1]]}, {"k": "eq", "rows": ["Palm Street to ?: ? minutes"]}], [{"k": "own", "marks": [["ring", 369.3, 10.7, 106.5, 39.1], ["ring", 369.3, 179.3, 106.5, 39.1]]}, {"k": "eq", "rows": ["Palm Street to ?: ? minutes"]}], [{"k": "own", "marks": [["ring", 369.3, 67.5, 106.5, 39.1], ["ring", 369.3, 179.3, 106.5, 39.1]]}, {"k": "eq", "rows": ["Palm Street to ?: ? minutes"]}], [{"k": "own", "marks": [["fill", 354.0, 3, 136, 224, "y"], ["path", "M354 3h136v224h-136z", "r"], ["t", 422.0, 31.0, "07:00", "k", 28], ["t", 422.0, 87.0, "07:12", "k", 28], ["t", 422.0, 143.0, "07:25", "k", 28], ["t", 422.0, 199.0, "07:35", "k", 28]]}, {"k": "eq", "rows": ["Palm Street to Market: 25 minutes", "Palm Street to School: 35 minutes", "Sports Club to School: 23 minutes"]}]]}
  },
  "youdo-2": {
   "goal": "We find: how long the trip from Palm Street to School takes.",
@@ -4138,6 +4148,7 @@
   ]
  },
  "youdo-3": {
+  "asks": {"n": 4, "1": "Which bus gets to School too late?"},
   "goal": "We find: the latest bus Sara can take.",
   "steps": [
    "The buses are at School at 07:15, 07:35 and 07:55.",
@@ -4560,6 +4571,7 @@
   }
  },
  "youdo-5": {
+  "asks": {"n": 3, "1": "When is the 09:10 train at City Center?"},
   "goal": "We decide: is each sentence true or false?",
   "steps": [
    "The 08:30 train has a dash at the Museum. It does not stop there. False.",
@@ -4911,6 +4923,7 @@
   }
  },
  "youdo-7": {
+  "asks": {"n": 4, "3": "How many dashes are in the 08:30 column?"},
   "goal": "We find: why the 08:30 train is faster.",
   "steps": [
    "From 08:10 to 09:33 is 1 hour 23 minutes.",
@@ -5352,6 +5365,7 @@
   }
  },
  "exit-0": {
+  "asks": {"n": 4, "3": "Which time is in our column at the Health center?"},
   "goal": "We find: the time the 13:30 bus arrives at the Health center.",
   "steps": [
    "Find the Bus station row. Find 13:30 in that row.",
@@ -6446,6 +6460,7 @@
   "ask": "Noor says: “The 08:10 train and the 09:10 train take the same time to City Center.” {True|*False} // The 08:10 train takes [2] minutes longer."
  },
  "youdo-9": {
+  "asks": {"n": 4, "2": "What time is 35 minutes after 14:00?"},
   "goal": "We find: an answer that works.",
   "steps": [
    "Pick a time at School: 14:00.",

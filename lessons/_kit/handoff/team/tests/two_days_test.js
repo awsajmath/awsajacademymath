@@ -1,4 +1,5 @@
 // The stop point after We Do in the 11 longest lessons (lessons/player/twodays.js). node two_days_test.js PORT
+require('./teacher_view.js');
 const { chromium } = require('playwright');
 const B = 'http://localhost:' + (process.argv[2] || 8123), SHOT = process.env.SHOT;
 let ok = 0, bad = 0; const t = (n, c, x) => { c ? ok++ : bad++; if (!c) console.log('FAIL', n, x === undefined ? '' : JSON.stringify(x)); };

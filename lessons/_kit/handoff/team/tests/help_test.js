@@ -4,10 +4,13 @@
 //  - Help names the area the teacher is on; Show me this page lights up its parts, with the light and the card on the screen
 //  - every How do I job lights up its first button; a job is done on the real page (press the lit button, it goes on)
 //  - while the light is on, a press outside it does nothing; Esc closes Help
+//  - the lit button does its own job in every How do I of a lesson (Next, Show answer, Guide, Tools...), and Set up my groups
+//    opens My groups when there are groups (presses)
 //  - how the curriculum works: six steps, the map, every box says something
 //   python3 -m http.server PORT   (repo root)   then   node lessons/_kit/handoff/team/tests/help_test.js PORT [only]
 //   SHOTS=folder saves a picture of each area; LIST=1 lists every part that is not on the screen (it shows in the middle).
 'use strict';
+require('./teacher_view.js');
 const PW = ['/opt/node22/lib/node_modules/playwright', '/opt/node-tools/node_modules/playwright', 'playwright'].find(p => { try { require.resolve(p); return true; } catch (e) { return false; } });
 const { chromium } = require(PW);
 const PORT = +(process.argv[2] || 8762), B = `http://127.0.0.1:${PORT}/`, ONLY = process.argv[3] || '', SHOTS = process.env.SHOTS || '', LIST = !!process.env.LIST;
@@ -17,6 +20,8 @@ const MT = { v: 1, name: 'Ms Noor', grades: ['G3'], groups: [
   { id: 't1', name: 'Tigers', path: 'grade', grade: 'G3', pace: 'Standard', since: '2026-12-01' },
   { id: 'f1', name: 'Falcons', path: 'iv', strand: 'counting-place-value', start: 'G1', follow: 'G3', since: '2026-12-01' }] };
 const LES = 'lessons/g3-fractions-on-a-number-line/index.html?layout=aplus&bar=simple';
+const CATCH = 'lessons/g4-factors/index.html?layout=aplus&bar=simple#slides&pw=multiplication-division-operations&catch=multiplication-division-operations';
+const shut = async p => { await p.waitForSelector('#partbar .g-cu'); await wait(p, 1500); await p.evaluate(() => window.AwsajSteps && window.AwsajSteps.close()); await wait(p, 300); };
 const wait = (p, n) => p.waitForTimeout(n);
 const route = r => p => p.addInitScript(r => { if (!sessionStorage.getItem('hr')) { sessionStorage.setItem('hr', 1); localStorage.setItem('awsaj_route', JSON.stringify(r)); } }, r);
 const nx = n => async p => { for (let i = 0; i < n; i++) { await p.click('#lyBot [data-sb=next]'); await wait(p, 350); } };
@@ -28,17 +33,19 @@ const A = [
   ['assign', 'index.html', route({ g: 'G3' }), p => p.evaluate(() => document.querySelector('.ll-asg').click())],
   ['teaching', 'index.html', route({ p: 'track' })], ['assess', 'index.html', route({ p: 'assess' })],
   ['assess-grade', 'index.html', route({ p: 'assess' }), p => p.click('[data-al-grade=G3]')], ['assess-strand', 'index.html', route({ p: 'assess' }), p => p.click('[data-al-strand=geometry]')],
-  ['standards', 'index.html', route({ p: 'ccss' })], ['fluencyup', 'index.html', route({ p: 'fluency' })], ['powerup', 'index.html', route({ p: 'boost' })],
+  ['extrafiles', 'index.html', route({ p: 'extra' })],
   ['howteach', 'index.html', route({ p: 'howto' })], ['progress', 'index.html', route({ p: 'progress' })],
   ['family', 'lessons/tests/view.html?paper=lessons/family/g3/domain-nf.pdf&mode=paper'], ['challengepaper', 'lessons/tests/view.html?paper=lessons/challenge/g1/addition-subtraction-key.pdf&mode=paper'], ['strands', 'lessons/intervention/index.html'], ['strand', 'lessons/intervention/geometry/index.html'],
   ['nf', 'number-fluency.html'], ['guides', 'guides.html'], ['about', 'about.html'], ['pd', 'lessons/pd/index.html'], ['pd', 'pd-mode.html'], ['feedback', 'lessons/feedback.html'],
   ['view', 'lessons/tests/view.html?paper=lessons/tests/g3-fractions/standard-pre.pdf&mode=paper&b=1&kb=1'], ['paper', 'lessons/paper/index.html?pdf=lessons/tests/g3-fractions/standard-pre.pdf'],
   ['paper', 'lessons/paper/index.html?pdf=lessons/tests/g3-fractions/standard-pre.pdf&layout=aplus&bar=simple'],
   ['testlists', 'lessons/tests/unit-tests.html'], ['key', 'lessons/tests/quiz-g2-standard/w03-key.html'], ['studentsheet', 'lessons/sheet/index.html'], ['wordcards', 'lessons/player/wordwall.html'], ['materials', 'lessons/materials/print.html?lesson=g3-fractions-on-a-number-line'],
+  // the Catch-up path has other parts than the full lesson and the Short path: its own Help (audit, 26 Dec)
+  ['catchlist', 'lessons/intervention/multiplication-division-operations/index.html', 0, p => p.click('.pw-views [data-view=catch]')], ['catchlesson', CATCH, 0, shut], ['catchend', CATCH, 0, async p => { await shut(p); await p.click('#flFin'); }],
   ['lesson', LES, 0, nx(2)],
   ['support', LES, 0, async p => { await nx(2)(p); await p.click('.ap-tab[data-id=support]'); }], ['tools', LES, 0, async p => { await nx(2)(p); await p.click('.ap-tab[data-id=tools]'); }],
   ['tool', LES, 0, async p => { await nx(3)(p); await p.locator('.g3mtb:visible').first().click(); await wait(p, 1500); }],
-  ['pdf', LES, 0, p => p.click('[data-lv=pdf]')], ['resources', LES, 0, p => p.click('#apRes')], ['corrections', LES, 0, async p => { await p.click('#flFin'); await wait(p, 500); await p.click('.fe-tm'); }], ['print-lesson', LES, 0, p => p.click('#apHdrPrint')],
+  ['pdf', LES, 0, p => p.click('[data-lv=pdf]')], ['resources', LES, 0, p => p.click('#apRes')], ['corrections', LES, 0, async p => { await p.click('#flFin'); await wait(p, 500); await p.click('.fe-t.tm button'); }], ['print-lesson', LES, 0, p => p.click('#apHdrPrint')],
   ['stations', LES, 0, p => p.click('#stChip')], ['finish', LES, 0, p => p.click('#flFin')], ['more', LES, 0, p => p.click('#sbMoreBtn')], ['clock', LES, 0, p => p.click('#coachChip')],
   ['steps', LES, 0, async p => { await nx(3)(p); await p.locator('.g3show:visible').first().click(); await wait(p, 900); }],
   ['nf-lesson', LES, 0, async p => { await p.click('#aphdr [data-sw=nf]'); await wait(p, 1200); }]
@@ -111,9 +118,29 @@ async function flows(b) {
   } catch (e) { ok(false, 'flows: ' + String(e.message).split('\n')[0]); }
   await ctx.close();
 }
+// second audit, 26 Dec: the lit button must do its job. A real press on the light, in a lesson and on Home
+async function presses(b) {
+  const go = async (url, mt) => { const ctx = await b.newContext({ viewport: { width: 1366, height: 768 } }); await ctx.route(/^https?:\/\/(?!127\.0\.0\.1)/, r => r.fulfill({ status: 204, body: '' }));
+    await ctx.addInitScript(mt => { sessionStorage.setItem('awsajSeen', '1'); if (mt) localStorage.setItem('awsaj_my_teaching_v1', JSON.stringify(mt)); }, mt); const p = await ctx.newPage(); p.setDefaultTimeout(8000); await p.goto(B + url); await p.waitForSelector('#awHelpBtn, #lyHow', { timeout: 20000 }); await wait(p, 1800); return p; };
+  const press = async p => { const q = await p.evaluate(() => { const h = document.querySelector('.ah-hole'); if (!h || h.hidden) return null; const r = h.getBoundingClientRect(); return [r.left + r.width / 2, r.top + r.height / 2]; }); if (q) await p.mouse.click(q[0], q[1]); await wait(p, 900); return !!q; };
+  const at = p => p.evaluate(() => (document.querySelector('.ah-f span') || {}).textContent || 'closed'), job = async (p, a, t) => { await p.evaluate(([a, t]) => new Promise(r => window.AwsajHelp.words(() => { window.AwsajHelp.job(a, window.AwsajHelpWords.AREAS.find(x => x.id === a).jobs.findIndex(j => j[0] === t)); r(); })), [a, t]); await wait(p, 500); };
+  try {
+    const p = await go(LES), bar = () => p.evaluate(() => document.querySelector('#lyBot').innerText.replace(/\s+/g, ' ')), tab = () => p.evaluate(() => document.querySelector('.ap-tab.on').dataset.id); await nx(3)(p);
+    const was = await bar(); await job(p, 'lesson', 'Go to the next problem'); await press(p); ok(was !== await bar() && await at(p) === 'closed', 'the lit Next goes to the next problem');
+    await job(p, 'lesson', 'Show the answer'); await press(p); ok(/Hide answer/.test(await bar()), 'the lit Show answer shows the answer'); await p.click('#lyBot [data-sb=answer]');
+    await job(p, 'lesson', 'Open a tool'); await press(p); ok(await tab() === 'tools' && /2 of 2/.test(await at(p)), 'the lit Tools opens and Help goes on'); await p.keyboard.press('Escape');
+    await job(p, 'lesson', 'Show the steps when students are stuck'); await press(p); ok(await tab() === 'guide' && /2 of 2/.test(await at(p)), 'the lit Guide opens and Help goes on');
+    await press(p); ok(!!(await p.$('.ps-layer')) && await at(p) === 'closed', 'the lit Show me opens the steps'); await p.keyboard.press('Escape'); await wait(p, 400);
+    await job(p, 'lesson', 'Teach in groups'); await press(p); ok(await p.evaluate(() => window.AwsajShort.on()), 'the lit 2 groups starts the group lesson');
+    await job(p, 'lesson', 'Finish the lesson'); await press(p); ok(await p.evaluate(() => { const e = document.getElementById('flEnd'); return !!e && !e.hidden; }), 'the lit Finish opens the end card'); await p.context().close();
+    const h = await go('index.html', MT); await job(h, 'home', 'Set up my groups'); await press(h); ok(/Step 2/.test(await at(h)) && !(await h.$('.wkr')), 'Set up my groups, with groups: opens Your groups, not Get this week ready');
+    await press(h); ok(/Step 3/.test(await at(h)) && !!(await h.$('[data-hm2-setup]')), 'and Change my groups opens the groups'); await h.context().close();
+    const n = await go('index.html'); await job(n, 'home', 'Set up my groups'); await press(n); ok(/Step 2/.test(await at(n)) && !!(await n.$('[data-hm2-setup]')), 'Set up my groups, first time: opens the 4 steps'); await n.context().close();
+  } catch (e) { ok(false, 'presses: ' + String(e.message).split('\n')[0]); }
+}
 (async () => {
   const b = await chromium.launch(), list = A.map((a, i) => [a, i]).filter(([a]) => !ONLY || ONLY.split(',').includes(a[0])); let k = 0;
   const work = async () => { while (k < list.length) { const [a, i] = list[k++]; await one(b, a, i); } };
-  await Promise.all([!ONLY || ONLY.split(',').includes('flows') ? flows(b) : 0, work(), work(), work(), work()]);
+  await Promise.all([!ONLY || ONLY.split(',').includes('flows') ? flows(b) : 0, !ONLY || ONLY.split(',').includes('presses') ? presses(b) : 0, work(), work(), work(), work()]);
   await b.close(); console.log(`help_test: ${passes} passed, ${fails} failed`); process.exit(fails ? 1 : 0);
 })();

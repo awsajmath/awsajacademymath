@@ -1,5 +1,6 @@
 {
  "warm-1": {
+  "asks": {"n": 5, "2": "How many pairs of parallel sides does a trapezoid often have?"},
   "goal": "We decide: which shape is always a parallelogram.",
   "steps": [
    "A parallelogram has 2 pairs of parallel sides.",
@@ -18,6 +19,7 @@
   "answer": "A rhombus is always a parallelogram."
  },
  "wedo-1": {
+  "asks": {"n": 5, "2": "Think of a long rectangle. Are all its sides equal?"},
   "goal": "We decide: is a rectangle always, sometimes or never a square?",
   "steps": [
    "A square is a rectangle with 4 equal sides.",
@@ -49,6 +51,7 @@
   "answer": "9 × 7 = 63."
  },
  "wedo-2": {
+  "asks": {"n": 4, "2": "What do 3 ones and 4 tenths become when we × 10?"},
   "goal": "We decide: is Khadija right that 3.4 × 10 = 3.40?",
   "steps": [
    "3.40 is the same as 3.4. The digits did not move.",
@@ -81,6 +84,7 @@
   "fill": ["4", "3", "34"]
  },
  "exit-1": {
+  "asks": {"n": 4, "2": "Which has more tenths: 0.60 or 0.58?"},
   "goal": "We decide: is 0.6 greater than 0.58?",
   "steps": [
    "Write 0.6 as 0.60. A 0 at the end keeps the value.",
@@ -147,6 +151,7 @@
   "answer": "3,452 − 1,267 = 2,185."
  },
  "pre-1": {
+  "asks": {"n": 4, "2": "We made 7 pairs. How many dots are left over?"},
   "goal": "We decide: is 15 odd or even.",
   "steps": [
    "Put 15 dots in pairs: 2 in each column.",
@@ -217,6 +222,7 @@
   }
  },
  "ido-1": {
+  "asks": {"n": 4, "1": "Look at 0.25 and 0.30. Which has fewer tenths?"},
   "goal": "We decide: is Eman right that 0.25 is greater than 0.3?",
   "steps": [
    "Write 0.3 as 0.30.",
@@ -234,6 +240,7 @@
   "pic": {"fp": "1wwj011", "make": [["Shade 0.25 on a hundred square. That is 25 hundredths: 25 squares.", {"k": "sq100", "n": [25, 0], "names": ["0.25", "0.3"]}], ["Shade 0.3 on another one. That is 3 tenths: 3 full columns.", {"+": 1, "n": [25, 30]}], ["Count the squares: 25 and 30. Which amount covers more?", {"+": 1, "n": [25, 30], "names": ["25 squares", "30 squares"]}]], "see": [["Write 0.25 and 0.3 in the chart. Line up the decimal points.", {"k": "pv", "cols": "O . t h", "rows": ["0.25", "0.3"]}], ["3 tenths are 30 hundredths. Write 0.3 as 0.30.", {"+": 1, "rows": ["0.25", "0.30"], "ring": [[1, "h"]]}], ["Compare the tenths first: 2 tenths and 3 tenths.", {"+": 1, "rows": ["0.25", "0.30"], "hl": ["t"], "ring": []}], ["Put both numbers on a line. Which one is further to the right?", {"k": "line", "lo": 0, "hi": 0.5, "step": 0.05, "lab": 0.1, "fmt": "d1", "pts": [[0.25, "0.25", "r"], [0.3, "0.30", "g"]]}], ["So is Eman right? Circle True or False. Write why.", {"k": "pv", "cols": "O . t h", "rows": ["0.25", "0.30"], "hl": ["t"]}]]}
  },
  "ido-2": {
+  "asks": {"n": 5, "3": "Is 0.05 also one half?"},
   "goal": "We find: the odd one out.",
   "steps": [
    "1/2 is one half.",
@@ -289,6 +296,7 @@
   }
  },
  "wedo-0": {
+  "asks": {"n": 4, "2": "Can each group of 6 split into groups of 3?"},
   "goal": "We decide: is a multiple of 6 always, sometimes or never a multiple of 3?",
   "steps": [
    "6 = 2 × 3. 6 is a multiple of 3.",
@@ -351,6 +359,7 @@
   "fill": ["6"]
  },
  "youdo-0": {
+  "asks": {"n": 4, "1": "Keep counting in 2s after 10. Do the ones digits change?"},
   "goal": "We decide: does an even number always, sometimes or never end in 0, 2, 4, 6 or 8?",
   "steps": [
    "Count in 2s: 2, 4, 6, 8, 10. These are even numbers.",
@@ -514,6 +523,7 @@
   }
  },
  "youdo-6": {
+  "asks": {"n": 4, "2": "Which of these sums are odd?"},
   "goal": "We find: all the answers that work.",
   "steps": [
    "Factor pairs of 36: 1 and 36, 2 and 18, 3 and 12, 4 and 9, 6 and 6.",
@@ -592,6 +602,7 @@
     ["So think of any 3 odd numbers. Circle always, sometimes or never.", [{"k": "gk", "p": [["grid", 8, 2, {"f": [[0, 0, "b"], [0, 1, "b"], [1, 0, "b"], [1, 1, "b"], [2, 0, "b"], [2, 1, "b"], [3, 0, "b"], [3, 1, "b"], [4, 0, "b"], [4, 1, "b"], [5, 0, "b"], [5, 1, "b"], [6, 0, "y"], [6, 1, "y"], [7, 0, "y"]]}]]}, {"k": "gk", "p": [["opt", ["always", "sometimes", "never"]]]}]]]}
  },
  "youdo-8": {
+  "asks": {"n": 4, "2": "How can we make another fraction equal to 3 fourths?"},
   "goal": "We find: our own problem that works.",
   "steps": [
    "Choose 3 fourths.",

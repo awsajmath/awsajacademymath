@@ -35,9 +35,9 @@
     rocket: () => [P('triangle', 92, 256, 62, 90, RED, 'fin'), P('triangle', 246, 256, 62, 90, RED, 'fin'), P('rectangle', 150, 110, 100, 236, GRY, 'body'),
       P('triangle', 150, 14, 100, 96, RED, 'top'), P('circle', 172, 150, 56, 56, BLU, 'window')],
     boat: () => [P('rectangle', 192, 40, 16, 236, BRN, 'mast'), P('triangle', 210, 56, 120, 196, YEL, 'sail', { right: true }), P('trapezoid', 50, 276, 300, 86, RED, 'bottom', { inv: true })],
-    dog: () => [P('rectangle', 30, 150, 74, 18, BRN, 'tail', { rot: -30 }), P('rectangle', 100, 266, 22, 92, BRN, 'leg'), P('rectangle', 138, 266, 22, 92, BRN, 'leg'),
-      P('rectangle', 230, 266, 22, 92, BRN, 'leg'), P('rectangle', 266, 266, 22, 92, BRN, 'leg'), P('rectangle', 90, 176, 210, 96, '#c98a4a', 'body'),
-      P('triangle', 252, 54, 40, 50, BRN, 'ear'), P('triangle', 318, 54, 40, 50, BRN, 'ear'), P('circle', 250, 80, 116, 116, '#e0a96d', 'head')],
+    // as on the slides: a triangle tail, a body, 2 legs, a head with 2 ears
+    dog: () => [P('rectangle', 100, 266, 30, 96, BLU, 'leg'), P('rectangle', 246, 266, 30, 96, BLU, 'leg'), P('rectangle', 82, 160, 212, 106, ORG, 'body'), P('triangle', 26, 112, 56, 56, YEL, 'tail', { rot: -90 }),
+      P('triangle', 252, 40, 40, 62, PUR, 'ear', { rot: -8 }), P('triangle', 306, 40, 40, 62, PUR, 'ear', { rot: 8 }), P('circle', 250, 92, 98, 98, GRN, 'head')],
     flower: () => {
       const out = [P('rectangle', 191, 230, 18, 166, GRN, 'stem')];
       for (let k = 0; k < 6; k++) { const a = k * 60, r = 100, cx = 200 + r * Math.sin(a * Math.PI / 180), cy = 134 - r * Math.cos(a * Math.PI / 180); out.push(P('triangle', cx - 27, cy - 30, 54, 60, k % 2 ? '#ec4f9b' : PUR, 'petal', { rot: a })); }

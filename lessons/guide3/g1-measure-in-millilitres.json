@@ -219,20 +219,20 @@
   },
   {
    "n": 25,
-   "say": "Least is the lowest water. Most is the highest.",
-   "ask": "Which beaker has the lowest water?",
-   "look_for": {
-    "right": "A 20 mL · B 45 mL · C 80 mL. Check: the numbers get bigger from A to C.",
-    "mistake": "Gives A the most water."
-   }
-  },
-  {
-   "n": 26,
    "say": "Read the water level.",
    "ask": "What is each line worth?",
    "look_for": {
     "right": "85 mL",
     "mistake": "Writes 81 mL: counts the line after 80 as 1."
+   }
+  },
+  {
+   "n": 26,
+   "say": "Least is the lowest water. Most is the highest.",
+   "ask": "Which beaker has the lowest water?",
+   "look_for": {
+    "right": "A 20 mL · B 45 mL · C 80 mL. Check: the numbers get bigger from A to C.",
+    "mistake": "Gives A the most water."
    }
   }
  ]

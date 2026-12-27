@@ -67,6 +67,7 @@
   "answer": "100 − 66 = 34."
  },
  "exit-0": {
+  "asks": {"n": 4, "3": "Which number is where the row and the column meet?"},
   "goal": "We find: how many boys go by bus.",
   "steps": [
    "Find the Boys row.",
@@ -106,6 +107,7 @@
   "keep": [{"k": "own", "marks": [["ring", 264, 132, 160, 64], ["ring", 264, 196, 160, 64]]}, [{"k": "own", "h": 230, "marks": [["ring", 114, 132, 410, 64]]}, {"k": "eq", "rows": ["22 − 9 = 13"]}], [{"k": "own", "h": 230, "marks": [["fill", 268, 136, 152, 56, "w"], ["t", 344, 164, "13", "b", 40], ["ring", 264, 68, 160, 192]]}, {"k": "eq", "rows": ["7 + 13 = 20"]}], [{"k": "own", "h": 230, "marks": [["fill", 268, 136, 152, 56, "w"], ["t", 344, 164, "13", "b", 40], ["fill", 268, 200, 152, 56, "w"], ["t", 344, 228, "20", "b", 40], ["ring", 114, 196, 410, 64]]}, {"k": "eq", "rows": ["22 + 20 = 42"]}], [{"k": "own", "h": 230, "marks": [["fill", 268, 136, 152, 56, "w"], ["t", 344, 164, "13", "b", 40], ["fill", 268, 200, 152, 56, "w"], ["t", 344, 228, "20", "b", 40]]}, {"k": "eq", "rows": ["a = 13", "b = 20"]}]]
  },
  "ido-0": {
+  "asks": {"n": 4, "2": "Where do we look for the girls in Art club?"},
   "goal": "We find: how many girls go to Art club.",
   "steps": [
    "Find the Art row.",
@@ -177,6 +179,7 @@
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  },
  "wedo-0": {
+  "asks": {"n": 4, "3": "Which number is in the Girls row and the Car column?"},
   "goal": "We find: how many girls go by car.",
   "steps": [
    "Find the Girls row.",
@@ -236,6 +239,7 @@
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  },
  "youdo-0": {
+  "asks": {"n": 4, "1": "Which column do we need?"},
   "goal": "We find: how many children in Grade 4 like bananas.",
   "steps": [
    "Find the Grade 4 row.",
@@ -256,6 +260,7 @@
   "seePics": [{"k": "own", "h": 320, "marks": [["fill", 243.0, 136.0, 137.0, 56.0, "w"], ["t", 311.5, 164.0, "?", "r", 26], ["path", "M6.0 135.0L482.0 135.0L482.0 193.0L6.0 193.0z", "o"]]}, {"k": "own", "h": 320, "marks": [["fill", 243.0, 136.0, 137.0, 56.0, "w"], ["t", 311.5, 164.0, "?", "r", 26], ["path", "M6.0 135.0L482.0 135.0L482.0 193.0L6.0 193.0z", "o"], ["path", "M242.0 6.0L381.0 6.0L381.0 258.0L242.0 258.0z", "b"]]}, {"k": "own", "h": 320, "marks": [["fill", 243.0, 136.0, 137.0, 56.0, "w"], ["t", 311.5, 164.0, "?", "r", 26], ["path", "M244.0 137.0L379.0 137.0L379.0 191.0L244.0 191.0z", "o"]]}, {"k": "own", "h": 320, "marks": [["fill", 243.0, 136.0, 137.0, 56.0, "w"], ["t", 311.5, 164.0, "?", "r", 26], ["path", "M244.0 137.0L379.0 137.0L379.0 191.0L244.0 191.0z", "o"]]}]
  },
  "youdo-1": {
+  "asks": {"n": 4, "1": "Which box shows all the children in the Apple column?"},
   "goal": "We find: how many children like apples altogether.",
   "steps": [
    "Find the Apple column.",
@@ -328,6 +333,7 @@
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  },
  "warm-1": {
+  "asks": {"n": 3, "1": "Add 10 minutes, then 10 more. What time is it?"},
   "goal": "We find: the time 25 minutes after 9:15.",
   "steps": [
    "Split 25 minutes: 10 + 10 + 5.",
@@ -455,7 +461,7 @@
    "6 cat, 6 dog"
   ],
   "answer": "Boys: 8 cat, 10 dog Girls: 6 cat, 6 dog · Boys: 5 cat, 13 dog Girls: 9 cat, 3 dog. Pick 1 number. The totals give the other 3.",
-  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["Boys: 8 cat, ? dog Girls: ? cat, ? dog"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["Boys: 8 cat, ? dog Girls: ? cat, ? dog"]}], [{"k": "own"}, {"k": "eq", "rows": ["Boys: 8 cat, 10 dog Girls: ? cat, ? dog"]}], {"k": "own"}, {"k": "own"}, [{"k": "own", "marks": [["t", 255.0, 87, 8, "r", 32], ["t", 395.0, 87, 10, "r", 32], ["t", 255.0, 143, 6, "r", 32], ["t", 395.0, 143, 6, "r", 32]]}, {"k": "eq", "rows": ["Boys: 8 cat, 10 dog Girls: 6 cat, 6 dog", "Boys: 5 cat, 13 dog Girls: 9 cat, 3 dog"]}]]}
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["Boys: 8 cat, ? dog Girls: ? cat, ? dog"]}]]], "write": [[{"k": "own", "marks": [["t", 255.0, 87, 8, "r", 32]]}, {"k": "eq", "rows": ["Boys: 8 cat, ? dog Girls: ? cat, ? dog"]}], [{"k": "own", "marks": [["t", 255.0, 87, 8, "r", 32], ["t", 395.0, 87, 10, "r", 32], ["ring", 239, 64, 31.9, 46], ["ring", 512.2, 69.3, 46.2, 35.5]]}, {"k": "eq", "rows": ["Boys: 8 cat, 10 dog Girls: ? cat, ? dog"]}], [{"k": "own", "marks": [["t", 255.0, 87, 8, "r", 32], ["t", 395.0, 87, 10, "r", 32], ["t", 255.0, 143, 6, "r", 32], ["ring", 239, 64, 31.9, 46], ["ring", 231.7, 181.2, 46.2, 35.5]]}, {"k": "eq", "rows": ["Boys: 8 cat, 10 dog Girls: ? cat, ? dog"]}], [{"k": "own", "marks": [["t", 255.0, 87, 8, "r", 32], ["t", 395.0, 87, 10, "r", 32], ["t", 255.0, 143, 6, "r", 32], ["t", 395.0, 143, 6, "r", 32], ["ring", 239, 120, 31.9, 46], ["ring", 512.2, 126.1, 46.2, 35.5]]}, {"k": "eq", "rows": ["Boys: 8 cat, 10 dog Girls: ? cat, ? dog"]}], [{"k": "own", "marks": [["t", 255.0, 87, 8, "r", 32], ["t", 395.0, 87, 10, "r", 32], ["t", 255.0, 143, 6, "r", 32], ["t", 395.0, 143, 6, "r", 32]]}, {"k": "eq", "rows": ["Boys: 8 cat, 10 dog Girls: 6 cat, 6 dog", "Boys: 5 cat, 13 dog Girls: 9 cat, 3 dog"]}]]}
  },
  "youdo-7": {
   "goal": "We find: the grand total, and what Mo did wrong.",

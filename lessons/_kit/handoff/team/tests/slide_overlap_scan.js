@@ -13,6 +13,7 @@
 //        [--only=regex] [--secs=Learn,We Do] [--out=file.jsonl] [--wait=MS] [--stems=1|0] [--stemsjs=FILE (an older stems.js, for before counts)]
 //   --every=N: every Nth lesson of each grade PK4 to G5 (1 = all); --intervention=N: also every Nth lesson of each
 //   intervention strand, opened as the pathway opens it (#slides&pw=strand). Exit code 1 when any hit.
+require('./teacher_view.js');
 const PW = ['/opt/node22/lib/node_modules/playwright', '/opt/node-tools/node_modules/playwright', 'playwright'].find(p => { try { require.resolve(p); return true; } catch (e) { return false; } });
 const { chromium } = require(PW);
 const fs = require('fs'), path = require('path');

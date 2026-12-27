@@ -52,6 +52,7 @@
   }
  },
  "ido-1": {
+  "asks": {"n": 4, "3": "3 sides, 3 corners. What shape is it?"},
   "goal": "We find: the name of this shape.",
   "steps": [
    "Look at this shape.",
@@ -104,6 +105,7 @@
   }
  },
  "wedo-1": {
+  "asks": {"n": 3, "2": "What shape is the mouse's face?"},
   "goal": "We find: the triangle in the mouse.",
   "steps": [
    "Look at the mouse.",
@@ -155,6 +157,7 @@
   }
  },
  "wedo-3": {
+  "asks": {"n": 3, "2": "How many corners does it have?"},
   "goal": "We find: the triangle in the bag.",
   "steps": [
    "A shape is in the bag.",
@@ -179,6 +182,7 @@
   }
  },
  "youdo-0": {
+  "asks": {"n": 3, "2": "How many shapes are triangles?"},
   "goal": "We find: the triangles.",
   "steps": [
    "Look at the 4 shapes.",
@@ -203,6 +207,7 @@
   }
  },
  "youdo-1": {
+  "asks": {"n": 3, "1": "How do we trace the circle?"},
   "goal": "We find: how to trace the circle.",
   "steps": [
    "Put your crayon on the green dot.",
@@ -254,6 +259,7 @@
   }
  },
  "youdo-3": {
+  "asks": {"n": 4, "1": "How many straight lines make a triangle?"},
   "goal": "We find: an answer that works.",
   "steps": [
    "Pick 3 dots that are not in a line.",
@@ -267,7 +273,7 @@
    "I have 2 different triangles."
   ],
   "answer": "I have 2 different triangles. Any size works. Count 3 sides and 3 corners.",
-  "pic": {"first": true, "see": [], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, {"k": "own", "marks": [["path", "M74.55 68.55L74.55 232.18L238.18 232.18z", "r"], ["path", "M456.36 14L347.27 286.73L565.45 286.73z", "b"]]}]}
+  "pic": {"first": true, "see": [], "write": [{"k": "own", "marks": [["dot", 74.55, 68.55, "r"], ["dot", 74.55, 232.18, "r"], ["dot", 238.18, 232.18, "r"]]}, {"k": "own", "marks": [["path", "M74.55 68.55L74.55 232.18L238.18 232.18z", "r"]]}, {"k": "own", "marks": [["path", "M74.55 68.55L74.55 232.18L238.18 232.18z", "r"], ["path", "M456.36 14L347.27 286.73L565.45 286.73z", "b"]]}, {"k": "own", "marks": [["path", "M74.55 68.55L74.55 232.18L238.18 232.18z", "r"], ["path", "M456.36 14L347.27 286.73L565.45 286.73z", "b"]]}]}
  },
  "warm-0": {
   "goal": "We find: the next number.",
@@ -367,6 +373,7 @@
   }
  },
  "pre-0": {
+  "asks": {"n": 3, "1": "What shape do you see 2 times?"},
   "goal": "We find: the 2 pictures that are the same.",
   "steps": [
    "Look at the 3 pictures.",
@@ -416,6 +423,7 @@
   }
  },
  "youdo-4": {
+  "asks": {"n": 4, "1": "What shape can the hat be?"},
   "goal": "We find: one that works.",
   "steps": [
    "Draw a circle for the head.",
@@ -430,6 +438,6 @@
    "My picture has circles and a triangle."
   ],
   "answer": "My picture has circles and a triangle. Look for at least 1 circle and 1 triangle.",
-  "pic": {"first": true, "see": [], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, {"k": "own", "marks": [["paint", "M248 160a72 72 0 1 0 144 0a72 72 0 1 0 -144 0z", "y"], ["paint", "M256 96L320 14L384 96z", "r"], ["paint", "M284 146a10 10 0 1 0 20 0a10 10 0 1 0 -20 0z", "b"], ["paint", "M336 146a10 10 0 1 0 20 0a10 10 0 1 0 -20 0z", "b"], ["path", "M288 184Q320 212 352 184", "k"]]}]}
+  "pic": {"first": true, "see": [], "write": [{"k": "own", "marks": [["paint", "M248 160a72 72 0 1 0 144 0a72 72 0 1 0 -144 0z", "y"]]}, {"k": "own", "marks": [["paint", "M248 160a72 72 0 1 0 144 0a72 72 0 1 0 -144 0z", "y"], ["paint", "M256 96L320 14L384 96z", "r"]]}, {"k": "own", "marks": [["paint", "M248 160a72 72 0 1 0 144 0a72 72 0 1 0 -144 0z", "y"], ["paint", "M256 96L320 14L384 96z", "r"], ["paint", "M284 146a10 10 0 1 0 20 0a10 10 0 1 0 -20 0z", "b"], ["paint", "M336 146a10 10 0 1 0 20 0a10 10 0 1 0 -20 0z", "b"]]}, {"k": "own", "marks": [["paint", "M248 160a72 72 0 1 0 144 0a72 72 0 1 0 -144 0z", "y"], ["paint", "M256 96L320 14L384 96z", "r"], ["paint", "M284 146a10 10 0 1 0 20 0a10 10 0 1 0 -20 0z", "b"], ["paint", "M336 146a10 10 0 1 0 20 0a10 10 0 1 0 -20 0z", "b"], ["path", "M288 184Q320 212 352 184", "k"]]}]}
  }
 }

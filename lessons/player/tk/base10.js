@@ -908,7 +908,8 @@
     },
     summary: ctx => { const s = ctx.s; return { op: s.op, off: s.off, places: exps(s), rows: [0, 1].map(r => Object.fromEntries(exps(s).map(e => [e, N(s, r, e)]))), value: [rowU(s, 0), two(s) ? rowU(s, 1) : null].map(u => u == null ? null : fmtU(s, u)), a: fmtU(s, s.aU), b: s.bU == null ? null : fmtU(s, s.bU), steps: s.log.length, coloured: Object.keys(s.col).length, ink: s.ink.length }; },
     draw(ctx) {
-      roomStyle(); const { s, v } = ctx; if (s.pm && PV().shareDraw(ctx, flatBlock)) { const w0 = ctx.root.querySelector(':scope > .b10-wside'); if (w0) w0.remove(); return; }
+      roomStyle(); const { s, v } = ctx; const wy = ctx.root.closest('.wyt') || ctx.root; [1, 2, 3].forEach(n => wy.classList.toggle('b10-d' + n, s.off === n));      // decimals: each place its own color (p1.css)
+      if (s.pm && PV().shareDraw(ctx, flatBlock)) { const w0 = ctx.root.querySelector(':scope > .b10-wside'); if (w0) w0.remove(); return; }
       if (s.tl) { endTween(ctx); ctx._sv = null; tellDraw(ctx); const w0 = ctx.root.querySelector(':scope > .b10-wside'); if (w0) w0.remove(); return; }
        s.cmpE = s.op === 'show' && two(s) ? exps(s).find(x => N(s, 0, x) !== N(s, 1, x)) : null;
       if (sumOn(ctx)) { sumDraw(ctx); const w0 = ctx.root.querySelector(':scope > .b10-wside'); if (w0) w0.remove(); return; }

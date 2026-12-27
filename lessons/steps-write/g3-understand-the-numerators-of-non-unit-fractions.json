@@ -1,5 +1,6 @@
 {
  "exit-0": {
+  "asks": {"n": 3, "1": "How many parts are shaded? Is that the numerator or denominator?"},
   "goal": "We find: the fraction that is shaded.",
   "steps": [
    "Count all the equal parts: 7. That is the denominator.",
@@ -16,6 +17,7 @@
   "keep": [-1, -1, -1]
  },
  "exit-1": {
+  "asks": {"n": 4, "1": "Each part is 1⁄6. How many parts make 5⁄6?"},
   "goal": "We find: how many groups of 1/6 make 5/6.",
   "steps": [
    "Each part of the whole is 1/6.",
@@ -33,6 +35,7 @@
   "keep": [{"k": "bar", "rows": [{"n": [6, 1, "1/6", "b"], "shade": 0}]}, {"k": "bar", "rows": [{"n": [6, 1, "1/6", "b"], "shade": 5}]}, [{"k": "bar", "rows": [{"n": [6, 1, ["1", "2", "3", "4", "5", ""], "b"], "shade": 5}]}, {"k": "eq", "rows": ["5/6 = ? groups of 1/6"]}], [{"k": "bar", "rows": [{"n": [6, 1, "1/6", "b"], "shade": 5, "under": [[0, 4, "5 groups of 1/6"]]}]}, {"k": "eq", "rows": ["5/6 is 5 groups of 1/6"]}]]
  },
  "ido-0": {
+  "asks": {"n": 5, "3": "2 parts are shaded. Where do we write the 2?"},
   "goal": "We find: the fraction of the circle that is shaded.",
   "steps": [
    "Count all the equal parts of the circle: 3.",
@@ -50,6 +53,7 @@
   "answer": "2/3 of the circle is shaded."
  },
  "ido-1": {
+  "asks": {"n": 5, "2": "What fraction is each shaded part?"},
   "goal": "We find: the fraction that is shaded, and how many groups of 1/5 it is.",
   "steps": [
    "Count all the equal parts: 5. Write 5 on the bottom.",
@@ -115,6 +119,7 @@
   }
  },
  "pre-0": {
+  "asks": {"n": 3, "2": "1 of 4 equal parts is shaded. What fraction is that?"},
   "goal": "We find: the fraction that is shaded.",
   "steps": [
    "Count all the equal parts: 4.",
@@ -130,6 +135,7 @@
   "answer": "1/4 is shaded."
  },
  "pre-1": {
+  "asks": {"n": 3, "1": "How many spaces are there?"},
   "goal": "We find: how many equal parts are in the bar.",
   "steps": [
    "Touch each space, not the lines.",
@@ -145,6 +151,7 @@
   "answer": "There are 6 equal parts in the bar."
  },
  "pre-2": {
+  "asks": {"n": 3, "1": "Are the 3 parts the same size?"},
   "goal": "We decide: are the parts equal?",
   "steps": [
    "Count the parts: 3.",
@@ -159,6 +166,7 @@
   "answer": "No, the parts are not equal."
  },
  "wedo-0": {
+  "asks": {"n": 5, "3": "3 parts are shaded. Where do we write the 3?"},
   "goal": "We find: the fraction of the square that is shaded.",
   "steps": [
    "Count all the equal parts of the square: 4.",
@@ -176,6 +184,7 @@
   "answer": "3/4 of the square is shaded."
  },
  "wedo-1": {
+  "asks": {"n": 5, "1": "What does the numerator 3 tell us to do?"},
   "goal": "We find: how to shade 3/8 of the bar.",
   "steps": [
    "The denominator 8: the bar has 8 equal parts.",
@@ -221,6 +230,7 @@
   "fill": ["1/4", "1/4"]
  },
  "wedo-3": {
+  "asks": {"n": 4, "2": "Which numerator is more than 1: in 1⁄2 or in 7⁄10?"},
   "goal": "We find: the non-unit fraction in each pair.",
   "steps": [
    "1/3 or 2/3: 2 is more than 1. Circle 2/3.",
@@ -238,6 +248,7 @@
   "keep": [0, 1, 2, {"k": "gk", "p": [["opt", ["1/3", ["2/3", "now"], ["5/9", "now"], "1/9", "1/2", ["7/10", "now"]], {"per": 2}]]}]
  },
  "youdo-0": {
+  "asks": {"n": 4, "2": "Which number goes in each box?"},
   "goal": "We find: how many out of how many equal parts are shaded.",
   "steps": [
    "Count all the equal parts: 8.",
@@ -255,6 +266,7 @@
   "answer": "5 out of 8 equal parts are shaded."
  },
  "youdo-1": {
+  "asks": {"n": 4, "2": "Which number goes on the bottom? Which goes on top?"},
   "goal": "We find: the fraction of the circle that is shaded.",
   "steps": [
    "Count all the equal parts of the circle: 5.",
@@ -271,6 +283,7 @@
   "answer": "2/5 of the circle is shaded."
  },
  "youdo-2": {
+  "asks": {"n": 4, "1": "Each part is 1⁄7. How many parts make 4⁄7?"},
   "goal": "We find: how many groups of 1/7 make 4/7.",
   "steps": [
    "Each part of the whole is 1/7.",
@@ -288,6 +301,7 @@
   "keep": [{"k": "bar", "rows": [{"n": [7, 1, "1/7", "b"], "shade": 0}]}, {"k": "bar", "rows": [{"n": [7, 1, "1/7", "b"], "shade": 4}]}, [{"k": "bar", "rows": [{"n": [7, 1, ["1", "2", "3", "4", "", "", ""], "b"], "shade": 4}]}, {"k": "eq", "rows": ["4/7 = ? groups of 1/7"]}], [{"k": "bar", "rows": [{"n": [7, 1, "1/7", "b"], "shade": 4, "under": [[0, 3, "4 groups of 1/7"]]}]}, {"k": "eq", "rows": ["4/7 is 4 groups of 1/7"]}]]
  },
  "youdo-3": {
+  "asks": {"n": 5, "1": "There are 5 parts. How many do we shade for 2⁄5?"},
   "goal": "We find: how to shade 2/5 of each shape.",
   "steps": [
    "Count the parts in the first shape: 5.",
@@ -338,6 +352,7 @@
   }
  },
  "youdo-5": {
+  "asks": {"n": 5, "1": "What number goes on top of a unit fraction?"},
   "boxes": ["1", "6", "2", "6"],
   "goal": "We find: a unit fraction and a non-unit fraction with denominator 6.",
   "steps": [
@@ -357,6 +372,7 @@
   "keep": [{"k": "frac", "items": [[0, 6, "?/6"], [0, 6, "?/6"]]}, {"k": "frac", "items": [[1, 6, "1/6"], [0, 6, "?/6"]]}, {"k": "frac", "items": [[1, 6, "1/6"], [4, 6, "?/6"]]}, {"k": "frac", "items": [[1, 6, "1/6"], [4, 6, "4/6"]]}, {"k": "gk", "p": [["fr", [[1, 6, "1/6"]]], ["t", "unit fraction: 1 part", "b", 24], ["fr", [[2, 6, "2/6", "g"], [3, 6, "3/6", "g"], [4, 6, "4/6", "g"], [5, 6, "5/6", "g"], [6, 6, "6/6", "g"]]], ["t", "non-unit fractions: more than 1 part", "g", 24]]}]
  },
  "youdo-6": {
+  "asks": {"n": 4, "1": "Reem says 3⁄5. Which parts did Reem count for the 5?"},
   "goal": "We decide: who is right, Reem, Wafa or Dhiyab?",
   "steps": [
    "Count all the equal parts: 8. Count the shaded parts: 3.",
@@ -419,6 +435,7 @@
   "box": ["3", "3"]
  },
  "warm-3": {
+  "asks": {"n": 3, "1": "Count on 10 and 10 and 5 from 50. Where do we stop?"},
   "goal": "We find: the total of 50 dh, 10 dh, 10 dh and 5 dh.",
   "steps": [
    "Start with the biggest coin: 50 dh.",
@@ -434,6 +451,7 @@
   "answer": "The total is 75 dirhams."
  },
  "warm-2": {
+  "asks": {"n": 3, "1": "Which column is the 3 in?"},
   "goal": "We find: the value of the 3 in 836.",
   "steps": [
    "Find the 3 in 836.",
@@ -481,6 +499,7 @@
   "answer": "73 − 28 = 45."
  },
  "youdo-8": {
+  "asks": {"n": 4, "1": "Which numerator is more than 1: in 1⁄8 or in 6⁄8?"},
   "goal": "We find: the non-unit fraction in each pair.",
   "steps": [
    "3/7 or 1/7: 3 is more than 1. Circle 3/7.",
@@ -499,6 +518,7 @@
   "pic": {"fp": "c07y1p", "first": true, "make": [["Make 3/7 and 1/7 with strips. Count the colored parts.", {"k": "frac", "items": [[3, 7, "3/7", "o"], [1, 7, "1/7", "o"]]}], ["Make 1/8 and 6/8. Count the colored parts.", {"k": "frac", "items": [[1, 8, "1/8", "o"], [6, 8, "6/8", "o"]]}], ["Make 5/12 and 1/4. Count the colored parts.", {"k": "frac", "items": [[5, 12, "5/12", "o"], [1, 4, "1/4", "o"]]}]], "see": [["A unit fraction has 1 part. A non-unit fraction has more than 1 part.", {"k": "frac", "items": [[1, 5, "1/5"], [2, 5, "2/5"]]}], ["Pair 1: 3/7 and 1/7. Which has more than 1 part?", {"k": "frac", "items": [[3, 7, "3/7", "o"], [1, 7, "1/7", "o"]]}], ["Pair 2: 1/8 and 6/8. Which has more than 1 part?", {"k": "frac", "items": [[1, 8, "1/8", "o"], [6, 8, "6/8", "o"]]}], ["Pair 3: 5/12 and 1/4. Which has more than 1 part?", {"k": "frac", "items": [[5, 12, "5/12", "o"], [1, 4, "1/4", "o"]]}], ["So circle the fraction with more than 1 part in each pair.", {"k": "gk", "p": [["opt", ["3/7", "1/7", "1/8", "6/8", "5/12", "1/4"], {"per": 2}]]}]], "write": [{"k": "frac", "items": [[3, 7, "3/7", "b"], [1, 7, "1/7", "o"]]}, {"k": "frac", "items": [[1, 8, "1/8", "o"], [6, 8, "6/8", "b"]]}, {"k": "frac", "items": [[5, 12, "5/12", "b"], [1, 4, "1/4", "o"]]}, {"k": "gk", "p": [["opt", [["3/7", "now"], "1/7", "1/8", ["6/8", "now"], ["5/12", "now"], "1/4"], {"per": 2}]]}]}
  },
  "youdo-9": {
+  "asks": {"n": 4, "1": "The fraction is less than 1. Which number is smaller: top or bottom?"},
   "goal": "We find: all the answers that work.",
   "steps": [
    "A unit fraction has 1 on top, so do not use 1.",
@@ -516,6 +536,7 @@
   "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["?/?"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["?/?"]}], [{"k": "own"}, {"k": "eq", "rows": ["?/?"]}], {"k": "own"}, [{"k": "own"}, {"k": "eq", "rows": ["2/5", "2/8", "5/8"]}]]}
  },
  "youdo-10": {
+  "asks": {"n": 4, "2": "The bar has 6 equal parts. What fraction is each part?"},
   "goal": "We find: one that works.",
   "steps": [
    "Draw a bar with 6 equal parts.",
@@ -530,6 +551,6 @@
    "4/6 is 4 groups of 1/6"
   ],
   "answer": "4/6 is 4 groups of 1/6. Check: the bar matches the numbers.",
-  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["?/6 is ? groups of ?/6"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["?/6 is ? groups of ?/6"]}], [{"k": "own"}, {"k": "eq", "rows": ["4/6 is 4 groups of ?/6"]}], {"k": "own"}, [{"k": "own", "marks": [["paint", "M116 81h68v88h-68z", "b"], ["paint", "M184 81h68v88h-68z", "b"], ["paint", "M252 81h68v88h-68z", "b"], ["paint", "M320 81h68v88h-68z", "b"], ["path", "M116 81h408v88h-408zM184 81v88M252 81v88M320 81v88M388 81v88M456 81v88", "k"]]}, {"k": "eq", "rows": ["4/6 is 4 groups of 1/6"]}]]}
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["?/6 is ? groups of ?/6"]}]]], "write": [[{"k": "own", "marks": [["path", "M116 81h408v88h-408zM184 81v88M252 81v88M320 81v88M388 81v88M456 81v88", "k"]]}, {"k": "eq", "rows": ["?/6 is ? groups of ?/6"]}], [{"k": "own", "marks": [["paint", "M116 81h68v88h-68z", "b"], ["paint", "M184 81h68v88h-68z", "b"], ["paint", "M252 81h68v88h-68z", "b"], ["paint", "M320 81h68v88h-68z", "b"], ["path", "M116 81h408v88h-408zM184 81v88M252 81v88M320 81v88M388 81v88M456 81v88", "k"]]}, {"k": "eq", "rows": ["4/6 is 4 groups of ?/6"]}], [{"k": "own", "marks": [["paint", "M116 81h68v88h-68z", "b"], ["paint", "M184 81h68v88h-68z", "b"], ["paint", "M252 81h68v88h-68z", "b"], ["paint", "M320 81h68v88h-68z", "b"], ["path", "M116 81h408v88h-408zM184 81v88M252 81v88M320 81v88M388 81v88M456 81v88", "k"], ["t", 150, 125, "1/6", "k", 30], ["t", 218, 125, "1/6", "k", 30], ["t", 286, 125, "1/6", "k", 30], ["t", 354, 125, "1/6", "k", 30], ["t", 422, 125, "1/6", "k", 30], ["t", 490, 125, "1/6", "k", 30]]}, {"k": "eq", "rows": ["4/6 is 4 groups of ?/6"]}], [{"k": "own", "marks": [["paint", "M116 81h68v88h-68z", "b"], ["paint", "M184 81h68v88h-68z", "b"], ["paint", "M252 81h68v88h-68z", "b"], ["paint", "M320 81h68v88h-68z", "b"], ["path", "M116 81h408v88h-408zM184 81v88M252 81v88M320 81v88M388 81v88M456 81v88", "k"]]}, {"k": "eq", "rows": ["4/6 is 4 groups of 1/6"]}]]}
  }
 }

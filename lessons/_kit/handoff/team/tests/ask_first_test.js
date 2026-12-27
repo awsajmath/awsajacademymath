@@ -2,6 +2,7 @@
    after show the answer as 13 - change for all problems"). Every problem of a few lessons is clicked through in the real page:
    while a step asks, its result is not in its words, not new in the picture and not in the answer box; the next click shows it
    on the same step number; Back never asks. Run: node lessons/_kit/handoff/team/tests/ask_first_test.js <port> [slug ...] */
+require('./teacher_view.js');
 const { chromium } = require('playwright');
 const port = process.argv[2] || 8991, SL = process.argv.slice(3).length ? process.argv.slice(3) : ['g2-add-fractions', 'g4-short-division', 'g1-add-by-making-10', 'g3-add-two-4-digit-numbers-one-exchange', 'g5-add-and-subtract-decimals', 'g3-perimeter-of-a-rectangle'];
 let ok = 0, bad = 0; const check = (c, m) => { if (c) ok++; else { bad++; console.log('  FAIL ' + m); } };

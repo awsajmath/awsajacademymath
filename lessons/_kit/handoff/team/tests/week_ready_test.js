@@ -1,6 +1,7 @@
 /* "Get this week ready" (home/weekready.js, home/weekpack.js): the button on Home, the window, both sets, the saved lessons.
    node week_ready_test.js [PORT]   (a web server at the site root on that port, default 8123)
    PK4 to Grade 5 weeks change with the calendar, so the day is fixed: Sunday 17 January 2027, week 17. */
+require('./teacher_view.js');
 const { chromium } = require('playwright');
 const B = 'http://127.0.0.1:' + (process.argv[2] || 8123) + '/';
 let bad = 0; const ok = (n, v, x) => { if (!v) bad++; console.log((v ? 'ok   ' : 'FAIL ') + n + (v || x === undefined ? '' : '  got: ' + JSON.stringify(x))); };
@@ -25,7 +26,7 @@ const jobs = {
     const { c, p } = await home([T3, FAL]); const on = () => p.$$eval('.wkr [data-p][aria-checked=true]', a => a.map(x => x.dataset.p).join());
     ok('two tabs, the first open', await p.locator('.wkr [role=tab]').count() === 2 && await p.getAttribute('.wkr [data-i="0"]', 'aria-selected') === 'true');
     ok('week and dates', /Week 17 · Sun 17 to Thu 21 Jan/.test(await p.innerText('.wkr-h')), await p.innerText('.wkr-h'));
-    ok('5 lessons ticked', await p.locator('.wkr [data-l][aria-checked=true]').count() === 5);
+    ok('4 lessons ticked (Mon 18 Jan has none on the calendar)', await p.locator('.wkr [data-l][aria-checked=true]').count() === 4);
     ok('starting ticks', await on() === 'warmup,sheet,exit,homework,fluency,wording,group,keys,materials', await on());
     ok('the name Tim asked for', await p.locator('.wkr >> text=Small group instruction pages').count() === 1);
     await p.click('.wkr [data-p=extra]'); await p.selectOption('.wkr [data-m=nf]', '3'); await p.click('.wkr [data-i="1"]');

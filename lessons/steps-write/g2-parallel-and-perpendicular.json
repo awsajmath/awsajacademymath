@@ -1,5 +1,6 @@
 {
  "exit-0": {
+  "asks": {"n": 5, "1": "Look at A. Does the gap change or stay the same?"},
   "goal": "We decide: the word for each pair of lines.",
   "steps": [
    "A: check the gap at both ends.",
@@ -20,6 +21,7 @@
   "keep": [{"k": "own", "marks": [["line", 47, 100.5, 87.3, 132.1, "o"], ["line", 107.3, 23.5, 147.6, 55, "o"]], "crop": [4, 2, 408, 240]}, {"k": "own", "marks": [["line", 47, 100.5, 87.3, 132.1, "o"], ["line", 107.3, 23.5, 147.6, 55, "o"], ["t", 95, 222, "parallel", "k", 40]], "crop": [4, 2, 408, 240]}, {"k": "own", "marks": [["line", 47, 100.5, 87.3, 132.1, "o"], ["line", 107.3, 23.5, 147.6, 55, "o"], ["t", 95, 222, "parallel", "k", 40], ["path", "M319,75 L355.372,54 L376.372,90.372 L340,111.372 Z", "b"]], "crop": [4, 2, 408, 240]}, {"k": "own", "marks": [["line", 47, 100.5, 87.3, 132.1, "o"], ["line", 107.3, 23.5, 147.6, 55, "o"], ["t", 95, 222, "parallel", "k", 40], ["path", "M319,75 L355.372,54 L376.372,90.372 L340,111.372 Z", "b"], ["t", 319, 222, "perpendicular", "k", 40]], "crop": [4, 2, 408, 240]}, {"k": "own", "marks": [["t", 95, 222, "parallel", "b", 40], ["t", 319, 222, "perpendicular", "b", 40]], "crop": [4, 2, 408, 240]}]
  },
  "exit-1": {
+  "asks": {"n": 6, "4": "How can we check that the lines are perpendicular?"},
   "goal": "We find: 2 parallel lines and 2 perpendicular lines.",
   "steps": [
    "Use a ruler and the grid lines.",
@@ -38,6 +40,7 @@
   "answer": "I drew 2 parallel lines that never meet and 2 perpendicular lines that meet at a right angle."
  },
  "ido-0": {
+  "asks": {"n": 5, "2": "Are the two gaps the same or different?"},
   "goal": "We decide: if these lines are parallel.",
   "steps": [
    "Look at the gap at the top.",
@@ -56,6 +59,7 @@
   "answer": "The lines are parallel."
  },
  "ido-1": {
+  "asks": {"n": 5, "3": "What happens when we make the lines longer?"},
   "goal": "We decide: if these lines are parallel.",
   "steps": [
    "Look at the gap at the top.",
@@ -73,6 +77,7 @@
   "answer": "The lines are not parallel."
  },
  "ido-2": {
+  "asks": {"n": 5, "3": "Does the paper corner fit? What angle is it?"},
   "goal": "We decide: if these lines are perpendicular.",
   "steps": [
    "Find where the 2 lines meet.",
@@ -91,6 +96,7 @@
   "answer": "The lines are perpendicular."
  },
  "pre-1": {
+  "asks": {"n": 5, "3": "The paper corner fits every vertex. How many right angles are there?"},
   "goal": "We find: how many right angles a rectangle has.",
   "steps": [
    "Put a paper corner at one vertex.",
@@ -108,6 +114,7 @@
   "answer": "A rectangle has 4 right angles."
  },
  "warm-1": {
+  "asks": {"n": 7, "0": "What is a side? How many times do we count each one?"},
   "goal": "We find: how many sides a pentagon has.",
   "steps": [
    "Look at the pentagon.",
@@ -124,6 +131,7 @@
   "answer": "A pentagon has 5 sides."
  },
  "wedo-0": {
+  "asks": {"n": 6, "1": "Look at A. Is the gap the same at both ends?"},
   "goal": "We find: all the pairs of parallel lines.",
   "steps": [
    "Check the gap at both ends of each pair.",
@@ -142,6 +150,7 @@
   "answer": "A and C are pairs of parallel lines."
  },
  "wedo-1": {
+  "asks": {"n": 6, "2": "From the new dot, how must we move to stay parallel?"},
   "goal": "We find: a line parallel to this line.",
   "steps": [
    "Count how the line moves: 2 squares across, 3 up.",
@@ -161,6 +170,7 @@
   "note": "Key example (5, 4) to (7, 1) goes 2 right and 3 down in usual grid numbering, not 3 up; check it against the drawn line. Grid points are also beyond G2, so the steps leave them out."
  },
  "wedo-2": {
+  "asks": {"n": 6, "3": "What angle do the lines make where they meet?"},
   "goal": "We decide: if Ebtisam is right that the lines are not perpendicular.",
   "steps": [
    "Make the short line longer with a ruler.",
@@ -179,6 +189,7 @@
   "answer": "No: made longer, the lines meet at a right angle, so they are perpendicular."
  },
  "youdo-0": {
+  "asks": {"n": 4, "2": "Look at B. Is the gap the same at both ends?"},
   "goal": "We find: the parallel lines.",
   "steps": [
    "Check the gap at both ends of each pair.",
@@ -195,6 +206,7 @@
   "answer": "B is the pair of parallel lines."
  },
  "youdo-1": {
+  "asks": {"n": 4, "2": "Look at B. Does a paper corner fit?"},
   "goal": "We find: the perpendicular lines.",
   "steps": [
    "Find where each pair of lines meets.",
@@ -211,6 +223,7 @@
   "answer": "B is the pair of perpendicular lines."
  },
  "youdo-2": {
+  "asks": {"n": 5, "3": "How can we check that the lines are parallel?"},
   "goal": "We find: a line parallel to this line.",
   "steps": [
    "The line goes straight across.",
@@ -227,6 +240,7 @@
   "answer": "I drew a line straight across on another grid line, parallel to the first line."
  },
  "youdo-3": {
+  "asks": {"n": 6, "2": "How can we check that the lines are parallel?"},
   "goal": "We find: 2 parallel lines and 2 perpendicular lines.",
   "steps": [
    "Use a ruler and the grid lines.",
@@ -245,6 +259,7 @@
   "answer": "I drew 2 parallel lines the same distance apart and 2 perpendicular lines that meet at a right angle."
  },
  "youdo-4": {
+  "asks": {"n": 5, "3": "Which shapes have perpendicular sides?"},
   "goal": "We find: the shapes with a right angle and the shapes with perpendicular sides.",
   "steps": [
    "Fit a paper corner at every vertex of each shape.",
@@ -263,6 +278,7 @@
   "answer": "A, C and E have a right angle, so A, C and E also have perpendicular sides."
  },
  "youdo-5": {
+  "asks": {"n": 5, "3": "How can we check that the lines meet at a right angle?"},
   "goal": "We find: a line perpendicular to this line.",
   "steps": [
    "The line goes straight up and down.",
@@ -280,6 +296,7 @@
   "answer": "I drew a line straight across that meets the up and down line at a right angle."
  },
  "youdo-6": {
+  "asks": {"n": 6, "4": "The gaps are the same. Does the length of the lines matter?"},
   "goal": "We decide: if Amir is right that the lines are not parallel.",
   "steps": [
    "Look at the gap at one end of the short line.",
@@ -298,6 +315,7 @@
   "answer": "False: the lines are always the same distance apart, so they are parallel."
  },
  "youdo-7": {
+  "asks": {"n": 4, "0": "How can we use 2 parallel lines to draw a shape?"},
   "goal": "We find: one that works.",
   "steps": [
    "Draw 2 parallel lines the same length. Join the ends. It is a rectangle.",
@@ -312,9 +330,10 @@
    "Both shapes have parallel sides."
   ],
   "answer": "Both shapes have parallel sides. Squares, rectangles and other shapes with parallel sides are right.",
-  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, {"k": "own", "marks": [["path", "M66.15 60.15L250.77 60.15L250.77 198.62L66.15 198.62z", "r"], ["path", "M343.08 198.62L573.85 198.62L527.69 60.15L389.23 60.15z", "b"]]}]}
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own", "marks": [["path", "M66.15 60.15L250.77 60.15L250.77 198.62L66.15 198.62z", "r"]]}, {"k": "own", "marks": [["path", "M66.15 60.15L250.77 60.15L250.77 198.62L66.15 198.62z", "r"], ["path", "M343.08 198.62L573.85 198.62", "b"], ["path", "M389.23 60.15L527.69 60.15", "b"]]}, {"k": "own", "marks": [["path", "M66.15 60.15L250.77 60.15L250.77 198.62L66.15 198.62z", "r"], ["path", "M343.08 198.62L573.85 198.62", "b"], ["path", "M389.23 60.15L527.69 60.15", "b"], ["path", "M343.08 198.62L389.23 60.15", "b"], ["path", "M573.85 198.62L527.69 60.15", "b"]]}, {"k": "own", "marks": [["path", "M66.15 60.15L250.77 60.15L250.77 198.62L66.15 198.62z", "r"], ["path", "M343.08 198.62L573.85 198.62", "b"], ["path", "M389.23 60.15L527.69 60.15", "b"], ["path", "M343.08 198.62L389.23 60.15", "b"], ["path", "M573.85 198.62L527.69 60.15", "b"]]}]}
  },
  "warm-3": {
+  "asks": {"n": 3, "1": "How can we count the seconds around the clock?"},
   "goal": "We find: the seconds in 1 minute.",
   "steps": [
    "The second hand goes around once in 1 minute.",
@@ -346,6 +365,7 @@
   "answer": "36 + 25 = 61."
  },
  "warm-2": {
+  "asks": {"n": 4, "3": "Which line goes straight up and down?"},
   "goal": "We find: the vertical line.",
   "steps": [
    "Vertical means straight up and down, like a flag pole.",
@@ -372,6 +392,7 @@
   }
  },
  "pre-0": {
+  "asks": {"n": 4, "2": "Is angle C smaller or bigger than the paper corner?"},
   "goal": "We find: the right angle.",
   "steps": [
    "A right angle is a square corner, like the corner of paper.",
@@ -398,6 +419,7 @@
   }
  },
  "pre-2": {
+  "asks": {"n": 4, "2": "Trace the line. Which way does your finger go?"},
   "goal": "We decide: is the line horizontal or vertical?",
   "steps": [
    "Horizontal lines go across, like the floor.",
@@ -422,6 +444,7 @@
   }
  },
  "youdo-8": {
+  "asks": {"n": 4, "2": "What kind of angles are at the corners?"},
   "goal": "We find: one that works.",
   "steps": [
    "Draw 2 lines that go across. Keep them the same distance apart.",
@@ -435,6 +458,6 @@
    "The third line is perpendicular to both."
   ],
   "answer": "The third line is perpendicular to both. Check: 2 lines never meet. The third makes square corners.",
-  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, {"k": "own", "marks": [["path", "M133.33 67.33L506.67 67.33", "b"], ["path", "M133.33 227.33L506.67 227.33", "b"], ["path", "M293.33 14L293.33 334", "r"], ["path", "M293.33 86L312 86L312 67.33", "k"], ["path", "M293.33 246L312 246L312 227.33", "k"]]}]}
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own", "marks": [["path", "M133.33 67.33L506.67 67.33", "b"], ["path", "M133.33 227.33L506.67 227.33", "b"]]}, {"k": "own", "marks": [["path", "M133.33 67.33L506.67 67.33", "b"], ["path", "M133.33 227.33L506.67 227.33", "b"], ["path", "M293.33 14L293.33 334", "r"]]}, {"k": "own", "marks": [["path", "M133.33 67.33L506.67 67.33", "b"], ["path", "M133.33 227.33L506.67 227.33", "b"], ["path", "M293.33 14L293.33 334", "r"], ["path", "M293.33 86L312 86L312 67.33", "k"], ["path", "M293.33 246L312 246L312 227.33", "k"]]}, {"k": "own", "marks": [["path", "M133.33 67.33L506.67 67.33", "b"], ["path", "M133.33 227.33L506.67 227.33", "b"], ["path", "M293.33 14L293.33 334", "r"], ["path", "M293.33 86L312 86L312 67.33", "k"], ["path", "M293.33 246L312 246L312 227.33", "k"]]}]}
  }
 }

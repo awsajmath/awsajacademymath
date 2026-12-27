@@ -1,5 +1,6 @@
 {
  "warm-3": {
+  "asks": {"n": 3, "1": "Count on the coins. How many dirhams is that?"},
   "goal": "We find: the total of QR 1, 50 dh and 25 dh.",
   "steps": [
    "Start with the note: QR 1.",
@@ -312,6 +313,7 @@
   "answer": "Each interval is 10. The arrow points to 7,140."
  },
  "youdo-5": {
+  "asks": {"n": 3, "1": "Count on in 200s from 2,200. What do we say?"},
   "goal": "We find: the missing numbers.",
   "steps": [
    "The marks go up in 200s.",
@@ -327,6 +329,7 @@
   "answer": "The missing numbers are 2,400, 2,600 and 2,800."
  },
  "youdo-7": {
+  "asks": {"n": 4, "3": "Which numbers are 100 less and 100 more than 2,400?"},
   "goal": "We find: what the missing numbers could be.",
   "steps": [
    "2,400 is in the middle of the line. Both jumps are the same size.",
@@ -361,6 +364,7 @@
   "fill": ["100", "100", "2,300", "2,500"]
  },
  "pre-2": {
+  "asks": {"n": 3, "1": "Do we count the gaps or the marks?"},
   "goal": "We find: how many intervals (gaps) from 0 to 1,000?",
   "steps": [
    "Put a finger on 0.",
@@ -405,6 +409,7 @@
   "answer": "1,000 ÷ 5 = 200."
  },
  "warm-2": {
+  "asks": {"n": 6, "2": "Look at 6. Is it 4 or less, or 5 or more?"},
   "goal": "We find: 460 rounded to the nearest 100.",
   "steps": [
    "Circle the hundreds digit: 4.",
@@ -423,6 +428,7 @@
   "answer": "460 rounds to 500."
  },
  "warm-1": {
+  "asks": {"n": 5, "3": "The parts are the same size. Which bar has more shaded?"},
   "goal": "We decide: which is greater, 3/8 or 5/8.",
   "steps": [
    "Draw 2 bars the same length, each in 8 equal parts.",
@@ -474,6 +480,7 @@
   "answer": "Each interval is 500. The arrows point to 1,500 and 3,500."
  },
  "youdo-10": {
+  "asks": {"n": 4, "2": "Where do we land 3 intervals after 2,000?"},
   "goal": "We find: 2 ways that work.",
   "steps": [
    "Each interval is 1,000.",
@@ -487,6 +494,6 @@
    "2,000 and 5,000"
   ],
   "answer": "2,000 and 5,000 · 6,500 and 9,500. Check: the greater number is 3,000 more.",
-  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["? and ?"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["? and ?"]}], [{"k": "own"}, {"k": "eq", "rows": ["2,000 and ?"]}], {"k": "own"}, [{"k": "own", "marks": [["arrow", 154.4, 50, 154.4, 90, "r"], ["t", 154.4, 34, "2,000", "r", 24], ["arrow", 320.0, 50, 320.0, 90, "r"], ["t", 320.0, 34, "5,000", "r", 24], ["arrow", 402.8, 50, 402.8, 90, "b"], ["t", 402.8, 34, "6,500", "b", 24], ["arrow", 568.4, 50, 568.4, 90, "b"], ["t", 568.4, 34, "9,500", "b", 24]]}, {"k": "eq", "rows": ["2,000 and 5,000", "6,500 and 9,500"]}]]}
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["? and ?"]}]]], "write": [[{"k": "own", "marks": [["line", 45.3, 102.9, 100.3, 102.9, "o"], ["t", 73.7, 60.3, "1,000", "k", 30]]}, {"k": "eq", "rows": ["? and ?"]}], [{"k": "own", "marks": [["arrow", 154.4, 50, 154.4, 90, "r"], ["t", 154.4, 34, "2,000", "r", 24]]}, {"k": "eq", "rows": ["2,000 and ?"]}], [{"k": "own", "marks": [["arrow", 154.4, 50, 154.4, 90, "r"], ["t", 154.4, 34, "2,000", "r", 24], ["arrow", 320.0, 50, 320.0, 90, "r"], ["t", 320.0, 34, "5,000", "r", 24], ["t", 182, 71, "1", "k", 30], ["t", 237, 71, "2", "k", 30], ["t", 292, 71, "3", "k", 30]]}, {"k": "eq", "rows": ["2,000 and ?"]}], [{"k": "own", "marks": [["arrow", 154.4, 50, 154.4, 90, "r"], ["t", 154.4, 34, "2,000", "r", 24], ["arrow", 320.0, 50, 320.0, 90, "r"], ["t", 320.0, 34, "5,000", "r", 24], ["arrow", 402.8, 50, 402.8, 90, "b"], ["t", 402.8, 34, "6,500", "b", 24], ["arrow", 568.4, 50, 568.4, 90, "b"], ["t", 568.4, 34, "9,500", "b", 24]]}, {"k": "eq", "rows": ["2,000 and 5,000", "6,500 and 9,500"]}]]}
  }
 }

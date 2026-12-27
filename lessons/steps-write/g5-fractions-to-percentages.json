@@ -15,6 +15,7 @@
   "answer": "3 m = 300 cm."
  },
  "pre-1": {
+  "asks": {"n": 3, "1": "How many out of 100 is 17 hundredths?"},
   "goal": "We find: 17 hundredths as a percent.",
   "steps": [
    "Percent means out of 100.",
@@ -111,6 +112,7 @@
   "answer": "c) 85% is equal to 17/20."
  },
  "wedo-3": {
+  "asks": {"n": 4, "1": "How many hundredths is 7⁄10?"},
   "goal": "We decide: is each one true or false?",
   "steps": [
    "1/2 = 50/100 = 50%. True.",
@@ -224,6 +226,7 @@
   "answer": "Shade 9 columns: 9/10 = 90%."
  },
  "youdo-2": {
+  "asks": {"n": 3, "1": "How many out of 100 is 43⁄100?"},
   "goal": "We find: 43/100 as a percentage.",
   "steps": [
    "Percent means out of 100.",
@@ -255,6 +258,7 @@
   "answer": "3/4 = 75%."
  },
  "youdo-5": {
+  "asks": {"n": 4, "2": "What percent is 2⁄100?"},
   "goal": "We decide: which fractions equal 20%?",
   "steps": [
    "20% is 20 hundredths.",
@@ -285,7 +289,7 @@
    "= 40% green = 30%"
   ],
   "answer": "Red 3/10 = 30% blue 2/5 = 40% green = 30%. Check: the 3 percents add to 100%.",
-  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["red 3/10 = 30% blue ?/5 = ?% green = 30%"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["red 3/10 = 30% blue ?/5 = ?% green = 30%"]}], {"k": "own"}, {"k": "own"}, [{"k": "own", "marks": [["fill", 155.0, 3.0, 99.0, 330.0, "r"], ["t", 204.5, 168.0, "30%", "k", 30], ["fill", 254.0, 3.0, 132.0, 330.0, "b"], ["t", 320.0, 168.0, "40%", "k", 30], ["fill", 386.0, 3.0, 99.0, 330.0, "g"], ["t", 435.5, 168.0, "30%", "k", 30]]}, {"k": "eq", "rows": ["red 3/10 = 30% blue 2/5 = 40% green = 30%"]}]]}
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["red 3/10 = 30% blue ?/5 = ?% green = 30%"]}]]], "write": [[{"k": "own", "marks": [["fill", 155.0, 3.0, 99.0, 330.0, "r"], ["t", 204.5, 168.0, "30%", "k", 30]]}, {"k": "eq", "rows": ["red 3/10 = 30% blue ?/5 = ?% green = ?%"]}], [{"k": "own", "marks": [["fill", 155.0, 3.0, 99.0, 330.0, "r"], ["t", 204.5, 168.0, "30%", "k", 30], ["fill", 254.0, 3.0, 132.0, 330.0, "b"], ["t", 320.0, 168.0, "40%", "k", 30]]}, {"k": "eq", "rows": ["red 3/10 = 30% blue 2/5 = 40% green = ?%"]}], [{"k": "own", "marks": [["fill", 155.0, 3.0, 99.0, 330.0, "r"], ["t", 204.5, 168.0, "30%", "k", 30], ["fill", 254.0, 3.0, 132.0, 330.0, "b"], ["t", 320.0, 168.0, "40%", "k", 30], ["t", 435, 168, "30 left", "k", 22]]}, {"k": "eq", "rows": ["red 3/10 = 30% blue 2/5 = 40% green = ?%"]}], [{"k": "own", "marks": [["fill", 155.0, 3.0, 99.0, 330.0, "r"], ["t", 204.5, 168.0, "30%", "k", 30], ["fill", 254.0, 3.0, 132.0, 330.0, "b"], ["t", 320.0, 168.0, "40%", "k", 30], ["fill", 386.0, 3.0, 99.0, 330.0, "g"], ["t", 435.5, 168.0, "30%", "k", 30]]}, {"k": "eq", "rows": ["red 3/10 = 30% blue 2/5 = 40% green = 30%"]}]]}
  },
  "exit-1": {
   "goal": "We find: 3 fifths as a percentage, and the × number.",
@@ -399,6 +403,7 @@
   "fill": ["6"]
  },
  "youdo-8": {
+  "asks": {"n": 4, "2": "How many hundredths is 3⁄20?"},
   "goal": "We decide: is each one true or false?",
   "steps": [
    "9/10 = 90/100 = 90%, not 9%. False.",

@@ -110,6 +110,7 @@
   "answer": "The mean is 7."
  },
  "pre-2": {
+  "asks": {"n": 4, "2": "Do both lines stop at this point or go on?"},
   "goal": "We decide: do the 2 lines cross?",
   "steps": [
    "Trace each line. Both are straight.",
@@ -169,6 +170,7 @@
   "fill": ["62"]
  },
  "wedo-0": {
+  "asks": {"n": 4, "1": "Which angle faces b across the point?"},
   "goal": "We find: the size of angle b.",
   "steps": [
    "The 2 lines are straight and they cross.",
@@ -236,6 +238,7 @@
   "fill": ["110"]
  },
  "youdo-0": {
+  "asks": {"n": 4, "2": "a and 48° face each other. What do we know about them?"},
   "goal": "We find: the size of angle a.",
   "steps": [
    "The 2 lines are straight and they cross.",
@@ -303,6 +306,7 @@
   "fill": ["105"]
  },
  "exit-1": {
+  "asks": {"n": 4, "2": "What kind of angles are a and 140°? Are they equal?"},
   "goal": "We find: the size of angle a.",
   "steps": [
    "The 2 lines are straight and they cross.",
@@ -370,6 +374,7 @@
   "fill": ["118", "118"]
  },
  "ido-2": {
+  "asks": {"n": 4, "2": "Is the other line straight too?"},
   "goal": "We decide: are the 2 marked angles vertical angles?",
   "steps": [
    "Vertical angles need 2 straight lines that cross.",
@@ -402,6 +407,7 @@
   }
  },
  "wedo-2": {
+  "asks": {"n": 5, "1": "Are a and c side by side or across the point?"},
   "goal": "We find: all the pairs of vertical angles.",
   "steps": [
    "a and b are side by side on a line. No.",
@@ -520,9 +526,10 @@
    "70°, 110°, 70°, 110°"
   ],
   "answer": "70°, 110°, 70°, 110°. Check: opposite angles are equal. Angles side by side add to 180°.",
-  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["70°, ?°, 70°, ?°"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["70°, ?°, 70°, ?°"]}], [{"k": "own"}, {"k": "eq", "rows": ["70°, ?°, 70°, ?°"]}], {"k": "own"}, [{"k": "own", "marks": [["line", 471.5431281934635, 18.888359275056487, 168.45687180653653, 231.11164072494353, "k"], ["line", 168.4568718065365, 18.8883592750565, 471.5431281934634, 231.11164072494358, "k"], ["t", 392.0, 125.0, "70°", "r", 28], ["t", 320.0, 79.0, "110°", "r", 28], ["t", 248.0, 124.99999999999999, "70°", "r", 28], ["t", 320.0, 171.0, "110°", "r", 28]]}, {"k": "eq", "rows": ["70°, 110°, 70°, 110°"]}]]}
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["70°, ?°, 70°, ?°"]}]]], "write": [[{"k": "own", "marks": [["line", 471.5431281934635, 18.888359275056487, 168.45687180653653, 231.11164072494353, "k"], ["line", 168.4568718065365, 18.8883592750565, 471.5431281934634, 231.11164072494358, "k"], ["t", 392.0, 125.0, "70°", "r", 28]]}, {"k": "eq", "rows": ["70°, ?°, ?°, ?°"]}], [{"k": "own", "marks": [["line", 471.5431281934635, 18.888359275056487, 168.45687180653653, 231.11164072494353, "k"], ["line", 168.4568718065365, 18.8883592750565, 471.5431281934634, 231.11164072494358, "k"], ["t", 392.0, 125.0, "70°", "r", 28], ["t", 248.0, 124.99999999999999, "70°", "r", 28]]}, {"k": "eq", "rows": ["70°, ?°, 70°, ?°"]}], [{"k": "own", "marks": [["line", 471.5431281934635, 18.888359275056487, 168.45687180653653, 231.11164072494353, "k"], ["line", 168.4568718065365, 18.8883592750565, 471.5431281934634, 231.11164072494358, "k"], ["t", 392.0, 125.0, "70°", "r", 28], ["t", 320.0, 79.0, "110°", "r", 28], ["t", 248.0, 124.99999999999999, "70°", "r", 28]]}, {"k": "eq", "rows": ["70°, 110°, 70°, ?°"]}], [{"k": "own", "marks": [["line", 471.5431281934635, 18.888359275056487, 168.45687180653653, 231.11164072494353, "k"], ["line", 168.4568718065365, 18.8883592750565, 471.5431281934634, 231.11164072494358, "k"], ["t", 392.0, 125.0, "70°", "r", 28], ["t", 320.0, 79.0, "110°", "r", 28], ["t", 248.0, 124.99999999999999, "70°", "r", 28], ["t", 320.0, 171.0, "110°", "r", 28]]}, {"k": "eq", "rows": ["70°, 110°, 70°, 110°"]}]]}
  },
  "youdo-4": {
+  "asks": {"n": 4, "1": "Do a and b face each other, or are they side by side?"},
   "goal": "We decide: is Bilal right that a and b are equal?",
   "steps": [
    "Vertical angles are equal. They face each other.",
@@ -555,6 +562,7 @@
   "fill": ["180"]
  },
  "youdo-5": {
+  "asks": {"n": 4, "1": "Look at B. Are both lines straight?"},
   "goal": "We find: the pictures with vertical angles.",
   "steps": [
    "A: 2 straight lines that cross. Yes.",
@@ -601,7 +609,7 @@
    "a = 160°, b = 20°"
   ],
   "answer": "A = 160°, b = 20° · a = 155°, b = 25°. a is more than 150° and less than 180°.",
-  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["a = ?°, b = ?°"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["a = ?°, b = ?°"]}], [{"k": "own"}, {"k": "eq", "rows": ["a = ?°, b = ?°"]}], [{"k": "own"}, {"k": "eq", "rows": ["a = 160°, b = ?°"]}], [{"k": "own", "marks": [["t", 320, 30, "160°", "r", 28], ["t", 320, 214, "160°", "r", 28], ["t", 478, 122, "20°", "r", 28]]}, {"k": "eq", "rows": ["a = 160°, b = 20°", "a = 155°, b = 25°"]}]]}
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["a = ?°, b = ?°"]}]]], "write": [[{"k": "own", "marks": [["ring", 300, 49, 40, 36], ["ring", 300, 160, 40, 36]]}, {"k": "eq", "rows": ["a = ?°, b = ?°"]}], [{"k": "own", "marks": [["t", 320, 30, "more than 150°", "k", 28], ["t", 320, 214, "more than 150°", "k", 28]]}, {"k": "eq", "rows": ["a = ?°, b = ?°"]}], [{"k": "own", "marks": [["t", 320, 30, "160°", "r", 28], ["t", 320, 214, "160°", "r", 28]]}, {"k": "eq", "rows": ["a = 160°, b = ?°"]}], [{"k": "own", "marks": [["t", 320, 30, "160°", "r", 28], ["t", 320, 214, "160°", "r", 28], ["t", 478, 122, "20°", "r", 28]]}, {"k": "eq", "rows": ["a = 160°, b = 20°", "a = 155°, b = 25°"]}]]}
  },
  "exit-0": {
   "goal": "We find: angles x and y.",

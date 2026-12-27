@@ -1,5 +1,6 @@
 {
  "warm-3": {
+  "asks": {"n": 5, "3": "How do we know when to stop counting?"},
   "goal": "We find: how many corners the shape has.",
   "steps": [
    "A corner is a vertex, where 2 sides meet.",
@@ -18,6 +19,7 @@
   "note": "The card says corners; G2 uses vertex, so the first step pairs them (a corner is a vertex)."
  },
  "youdo-6": {
+  "asks": {"n": 6, "4": "How do we close the shape?"},
   "goal": "We find: a shape with 2 horizontal sides and 2 vertical sides.",
   "steps": [
    "Use a ruler. Draw along the grid lines.",
@@ -36,6 +38,7 @@
   "answer": "I drew a rectangle (or a square) with 2 horizontal sides and 2 vertical sides."
  },
  "warm-1": {
+  "asks": {"n": 4, "2": "How many jumps of 5 did we make?"},
   "goal": "We find: how long from 2:10 to 2:45.",
   "steps": [
    "Start at 2:10.",
@@ -85,6 +88,7 @@
   "answer": "34 + 25 = 59."
  },
  "pre-0": {
+  "asks": {"n": 3, "1": "Does the other line fit along the paper corner?"},
   "goal": "We decide: is this a right angle?",
   "steps": [
    "Put a paper corner on the angle, one side on a line.",
@@ -100,6 +104,7 @@
   "answer": "Yes, it is a right angle."
  },
  "pre-1": {
+  "asks": {"n": 3, "2": "Which angle is less than 90°?"},
   "goal": "We decide: which angle is acute.",
   "steps": [
    "Acute is less than 90°.",
@@ -115,6 +120,7 @@
   "answer": "B."
  },
  "exit-1": {
+  "asks": {"n": 4, "1": "Horizontal means straight across. What does vertical mean?"},
   "goal": "We find: how to draw 1 horizontal line and 1 vertical line.",
   "steps": [
    "Horizontal means straight across.",
@@ -131,6 +137,7 @@
   "keep": [0, 1, 2, {"k": "gk", "p": [["grid", 6, 5, {"p": [[[[1, 4], [4, 4]], "r"], [[[5, 1], [5, 3]], "b"]], "d": [[1, 4, "r"], [4, 4, "r"], [5, 1, "b"], [5, 3, "b"]]}], ["row", ["t", "across", "r", 26], ["t", "up and down", "b", 26], {"gap": 40}]]}]
  },
  "wedo-2": {
+  "asks": {"n": 4, "1": "Which way does a horizontal line go?"},
   "goal": "We find: how to draw a horizontal line 4 squares long.",
   "steps": [
    "Start on a corner.",
@@ -147,6 +154,7 @@
   "keep": [1, {"k": "gk", "p": [["grid", 7, 4, {"d": [[1, 2, "r"]], "a": [[1, 2, 3, 2]]}]]}, 2, {"k": "gk", "p": [["grid", 7, 4, {"p": [[[[1, 2], [5, 2]], "b"]], "d": [[1, 2, "b"], [5, 2, "b"]]}], ["t", "straight across, 4 squares", "b", 26]]}]
  },
  "youdo-2": {
+  "asks": {"n": 4, "1": "Which way does a vertical line go?"},
   "goal": "We find: how to draw a vertical line 3 squares long.",
   "steps": [
    "Start on a corner.",
@@ -163,6 +171,7 @@
   "keep": [1, {"k": "gk", "p": [["grid", 5, 5, {"d": [[2, 1, "r"]], "a": [[2, 1, 2, 3]]}]]}, 2, {"k": "gk", "p": [["grid", 5, 5, {"p": [[[[2, 1], [2, 4]], "b"]], "d": [[2, 1, "b"], [2, 4, "b"]]}], ["t", "up and down, 3 squares", "b", 26]]}]
  },
  "pre-2": {
+  "asks": {"n": 3, "2": "Does the line stay on the ruler all the way?"},
   "goal": "We decide: is this line straight?",
   "steps": [
    "A straight line does not bend.",
@@ -186,6 +195,7 @@
   }
  },
  "ido-0": {
+  "asks": {"n": 4, "3": "Which lines go straight across?"},
   "boxes": ["B", "C"],
   "goal": "We find: the 2 horizontal lines.",
   "steps": [
@@ -218,6 +228,7 @@
   }
  },
  "youdo-0": {
+  "asks": {"n": 4, "2": "Does line C go straight across?"},
   "boxes": ["A", "D"],
   "goal": "We find: the 2 horizontal lines.",
   "steps": [
@@ -250,6 +261,7 @@
   }
  },
  "ido-1": {
+  "asks": {"n": 4, "3": "Which lines go straight up and down?"},
   "boxes": ["A", "C"],
   "goal": "We find: the 2 vertical lines.",
   "steps": [
@@ -282,6 +294,7 @@
   }
  },
  "youdo-1": {
+  "asks": {"n": 4, "3": "Which lines go straight up and down?"},
   "boxes": ["B", "C"],
   "goal": "We find: the 2 vertical lines.",
   "steps": [
@@ -314,6 +327,7 @@
   }
  },
  "wedo-0": {
+  "asks": {"n": 5, "3": "Which way do the sides of D go?"},
   "goal": "We decide: H, V, both or neither for each shape.",
   "steps": [
    "A has sides across and sides up and down: both.",
@@ -347,6 +361,7 @@
   }
  },
  "wedo-1": {
+  "asks": {"n": 4, "2": "Which way does the line in C go?"},
   "goal": "We decide: is each line of symmetry horizontal, vertical or neither?",
   "steps": [
    "A: the line goes straight up and down. It is vertical.",
@@ -379,6 +394,7 @@
   }
  },
  "wedo-3": {
+  "asks": {"n": 5, "2": "Do O and S have a straight line?"},
   "goal": "We find: all the letters with a vertical line.",
   "steps": [
    "T has 1 part straight up and down: yes.",
@@ -411,6 +427,7 @@
   }
  },
  "youdo-3": {
+  "asks": {"n": 4, "2": "Which way does line C go?"},
   "goal": "We decide: is each line horizontal, vertical or neither?",
   "steps": [
    "A slopes. It is neither.",
@@ -442,6 +459,7 @@
   }
  },
  "youdo-4": {
+  "asks": {"n": 4, "1": "Are both ends of the slanted line at the same height?"},
   "goal": "We decide: is a long slanted line horizontal?",
   "steps": [
    "Horizontal means straight across.",
@@ -473,6 +491,7 @@
   }
  },
  "youdo-5": {
+  "asks": {"n": 4, "2": "Which way do the sides of B go?"},
   "goal": "We find: the shape with horizontal and vertical lines.",
   "steps": [
    "A: all 4 sides slope.",
@@ -503,6 +522,7 @@
   }
  },
  "youdo-7": {
+  "asks": {"n": 4, "2": "What kind of side can close this shape?"},
   "goal": "We find: one that works.",
   "steps": [
    "Draw a horizontal side: straight across.",
@@ -518,9 +538,10 @@
    "and 1 vertical side."
   ],
   "answer": "The triangle has 1 horizontal and 1 vertical side. All the other sides must be slanted.",
-  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, {"k": "own", "marks": [["path", "M50.86 47.86L50.86 227.29L230.29 227.29z", "r"], ["path", "M320 47.86L320 227.29L544.29 227.29L499.43 92.71z", "b"]]}]}
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own", "marks": [["path", "M50.86 47.86h179.43", "r"]]}, {"k": "own", "marks": [["path", "M50.86 47.86h179.43", "r"], ["path", "M50.86 47.86v179.43", "r"]]}, {"k": "own", "marks": [["path", "M50.86 47.86h179.43", "r"], ["path", "M50.86 47.86v179.43", "r"], ["path", "M230.29 47.86L50.86 227.29", "r"]]}, {"k": "own", "marks": [["path", "M50.86 47.86h179.43", "r"], ["path", "M50.86 47.86v179.43", "r"], ["path", "M230.29 47.86L50.86 227.29", "r"], ["path", "M320 47.86L320 227.29L544.29 227.29L499.43 92.71z", "b"]]}]}
  },
  "exit-0": {
+  "asks": {"n": 3, "2": "Which line is horizontal: the line across or the line down?"},
   "goal": "We decide: horizontal or vertical for each line.",
   "steps": [
    "Draw a line across the page. It goes from side to side.",

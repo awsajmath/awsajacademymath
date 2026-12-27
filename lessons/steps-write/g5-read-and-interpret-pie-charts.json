@@ -292,6 +292,7 @@
   }
  },
  "ido-0": {
+  "asks": {"n": 4, "1": "Does football go past the half line?"},
   "goal": "We decide: more or less than 1/2, and more or less than 1/4.",
   "steps": [
    "1/2 is one side of a line through the center.",
@@ -403,6 +404,7 @@
   }
  },
  "youdo-0": {
+  "asks": {"n": 4, "3": "How many parts does banana have? Is that the most?"},
   "goal": "We find: the fruit that the most children chose.",
   "steps": [
    "The biggest part of the chart shows the most children.",
@@ -536,6 +538,7 @@
   }
  },
  "youdo-8": {
+  "asks": {"n": 4, "1": "The pie has 8 parts. How many parts can be red?"},
   "goal": "We find: one that works.",
   "steps": [
    "The pie has 8 equal parts.",
@@ -550,6 +553,6 @@
    "1 part is left for green."
   ],
   "answer": "1 part is left for green. Red is 1, 2 or 3 parts. Blue is 3 or more.",
-  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, {"k": "own", "marks": [["paint", "M320 144L320 6A138 138 0 0 1 417.58 46.42z", "r"], ["paint", "M320 144L417.58 46.42A138 138 0 0 1 458 144z", "r"], ["paint", "M320 144L458 144A138 138 0 0 1 417.58 241.58z", "r"], ["paint", "M320 144L417.58 241.58A138 138 0 0 1 320 282z", "b"], ["paint", "M320 144L320 282A138 138 0 0 1 222.42 241.58z", "b"], ["paint", "M320 144L222.42 241.58A138 138 0 0 1 182 144z", "b"], ["paint", "M320 144L182 144A138 138 0 0 1 222.42 46.42z", "b"], ["paint", "M320 144L222.42 46.42A138 138 0 0 1 320 6z", "g"]]}]}
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own", "marks": [["t", 354.4, 60.9, "1", "k", 32], ["t", 403.1, 109.6, "2", "k", 32], ["t", 403.1, 178.4, "3", "k", 32], ["t", 354.4, 227.1, "4", "k", 32], ["t", 285.6, 227.1, "5", "k", 32], ["t", 236.9, 178.4, "6", "k", 32], ["t", 236.9, 109.6, "7", "k", 32], ["t", 285.6, 60.9, "8", "k", 32]]}, {"k": "own", "marks": [["paint", "M320 144L320 6A138 138 0 0 1 417.58 46.42z", "r"], ["paint", "M320 144L417.58 46.42A138 138 0 0 1 458 144z", "r"], ["paint", "M320 144L458 144A138 138 0 0 1 417.58 241.58z", "r"]]}, {"k": "own", "marks": [["paint", "M320 144L320 6A138 138 0 0 1 417.58 46.42z", "r"], ["paint", "M320 144L417.58 46.42A138 138 0 0 1 458 144z", "r"], ["paint", "M320 144L458 144A138 138 0 0 1 417.58 241.58z", "r"], ["paint", "M320 144L417.58 241.58A138 138 0 0 1 320 282z", "b"], ["paint", "M320 144L320 282A138 138 0 0 1 222.42 241.58z", "b"], ["paint", "M320 144L222.42 241.58A138 138 0 0 1 182 144z", "b"], ["paint", "M320 144L182 144A138 138 0 0 1 222.42 46.42z", "b"]]}, {"k": "own", "marks": [["paint", "M320 144L320 6A138 138 0 0 1 417.58 46.42z", "r"], ["paint", "M320 144L417.58 46.42A138 138 0 0 1 458 144z", "r"], ["paint", "M320 144L458 144A138 138 0 0 1 417.58 241.58z", "r"], ["paint", "M320 144L417.58 241.58A138 138 0 0 1 320 282z", "b"], ["paint", "M320 144L320 282A138 138 0 0 1 222.42 241.58z", "b"], ["paint", "M320 144L222.42 241.58A138 138 0 0 1 182 144z", "b"], ["paint", "M320 144L182 144A138 138 0 0 1 222.42 46.42z", "b"], ["paint", "M320 144L222.42 46.42A138 138 0 0 1 320 6z", "g"]]}]}
  }
 }

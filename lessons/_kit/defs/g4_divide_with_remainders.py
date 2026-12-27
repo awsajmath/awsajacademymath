@@ -293,7 +293,7 @@ SUP = {
         dsup(9743, 6, 1623, 5, "“5 is less than 6, so it is the remainder.”"),
         sup(["Counters in groups of 7: with 6 left no new group; with 7 left a new group.", "Try groups of 4 and 9 the same way."], ["Draw dots; the most left over is 1 less than the group size."],
             "“The greatest remainder is 1 less than the divisor.”", [EG(13, 7), EG(17, 9)]),
-        sup(["Counters for students: groups of 8 for each van.", "31 full groups, 6 left: they need 1 more van."], ["Bar model: 254 in groups of 8."], "“Every student needs a seat.”",
+        sup(["Build 254 with place value counters: 25 tens and 4 ones. Make groups of 8 tens: 3 groups are 30 vans.", "Exchange the ten that is left for 10 ones: 14 ones fill 1 more van. 31 full vans, 6 left: they need 1 more van."], ["Bar model: 254 in groups of 8."], "“Every student needs a seat.”",
             [{"k": "barmodel", "mode": "group", "total": 254, "each": 8, "groups": "?", "answer": 32}]),
     ],
     "youdo": [

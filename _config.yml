@@ -71,6 +71,7 @@ exclude:
   - "pd/jan3/img/wb-support.png"
   - "pd/jan3/img/wb-timer.png"
   - "pd/jan3/img/wb-today.png"
+  - "8805"
   - "*.bundle"
   - "*.lock"
   - "README.md"

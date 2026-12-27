@@ -219,20 +219,20 @@
   },
   {
    "n": 25,
-   "say": "Draw a gate for every 5.",
-   "ask": "Which color needs more marks?",
-   "look_for": {
-    "right": "Red 7 + blue 5 = 12. Red can be any number from 7 to 12.",
-    "mistake": "Draws 6 and 6. Then red does not have more."
-   }
-  },
-  {
-   "n": 26,
    "say": "Count the gates in 5s, then the extra marks.",
    "ask": "How many gates are there?",
    "look_for": {
     "right": "11",
     "mistake": "Writes 3: counts each gate as 1."
+   }
+  },
+  {
+   "n": 26,
+   "say": "Draw a gate for every 5.",
+   "ask": "Which color needs more marks?",
+   "look_for": {
+    "right": "Red 7 + blue 5 = 12. Red can be any number from 7 to 12.",
+    "mistake": "Draws 6 and 6. Then red does not have more."
    }
   }
  ]

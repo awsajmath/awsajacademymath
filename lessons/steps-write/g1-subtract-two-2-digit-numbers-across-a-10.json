@@ -16,6 +16,7 @@
   "answer": "11 − 5 = 6."
  },
  "pre-1": {
+  "asks": {"n": 2, "1": "How many ones make 1 ten?"},
   "goal": "We find: 1 ten = ? ones.",
   "steps": [
    "Look at 1 ten rod.",
@@ -47,6 +48,7 @@
   "answer": "15 − 6 = 9. Circle 9."
  },
  "warm-1": {
+  "asks": {"n": 4, "2": "Which has fewer ones: 85 or 80?"},
   "goal": "We find: the greatest number, 58, 85 or 80.",
   "steps": [
    "Compare the tens: 5, 8 and 8.",
@@ -446,6 +448,7 @@
   "answer": "Joud did 9 − 5. We must exchange first. 65 − 29 = 36."
  },
  "pre-0": {
+  "asks": {"n": 3, "2": "We take the 3 ones from 13. What is left?"},
   "goal": "We find: 13 − 3 = ?",
   "steps": [
    "13 is 10 and 3.",
@@ -490,6 +493,7 @@
   ]
  },
  "wedo-0": {
+  "asks": {"n": 4, "1": "56 − 38: are there enough ones?"},
   "goal": "We decide: do we need an exchange?",
   "steps": [
    "56 − 32: 6 ones take away 2 ones. There are enough.",
@@ -793,6 +797,7 @@
   "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["? − 18 = 27"]}]], "write": [{"k": "eq", "rows": ["? − 18 = 27"]}, {"k": "eq", "rows": ["45 − 18 = 27"]}, {"k": "eq", "rows": ["45 − 18 = 27"]}, {"k": "eq", "rows": ["45 − 18 = 27", "52 − 25 = 27"]}]}
  },
  "youdo-0": {
+  "asks": {"n": 4, "2": "3 tens became 2 tens. Where did 1 ten go?"},
   "goal": "We find: the 2 numbers, and what we notice.",
   "steps": [
    "Top: 3 tens and 1 one is 30 + 1.",

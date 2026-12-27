@@ -94,6 +94,7 @@
   "answer": "False. 2 × 6 + 6 = 12 + 6 = 18, and 2 and 6 are even."
  },
  "warm-1": {
+  "asks": {"n": 6, "2": "Look at 3. Is it 4 or less, or 5 or more?"},
   "goal": "We find: 7,350 rounded to the nearest thousand.",
   "steps": [
    "Circle the thousands digit: 7.",
@@ -205,6 +206,7 @@
   }
  },
  "youdo-2": {
+  "asks": {"n": 4, "3": "What is 10 − 3? What is 10 − 7?"},
   "goal": "We find: y when x + y = 10.",
   "steps": [
    "x and y make 10. Take x away from 10 to find y.",
@@ -236,6 +238,7 @@
   "mid": {"3": ["7", null]}
  },
  "youdo-3": {
+  "asks": {"n": 5, "2": "Is 4 − 9 equal to 5?"},
   "goal": "We decide: which pairs make p − q = 5?",
   "steps": [
    "a) 9 − 4 = 5. Yes.",
@@ -269,6 +272,7 @@
   }
  },
  "youdo-4": {
+  "asks": {"n": 4, "1": "Does ab mean a + b or a × b?"},
   "goal": "We decide: is each line true or false?",
   "steps": [
    "a + b: 4 + 5 = 9. True.",
@@ -298,6 +302,7 @@
   }
  },
  "ido-0": {
+  "asks": {"n": 4, "2": "When a goes up by 1, what happens to b?"},
   "goal": "We find: every pair of whole numbers with a + b = 5.",
   "steps": [
    "Start at a = 0: 0 + 5 = 5.",
@@ -330,6 +335,7 @@
   "fill": ["4", "3", "2", "1", "0"]
  },
  "youdo-0": {
+  "asks": {"n": 4, "2": "a goes up by 1. Does b go up or down?"},
   "goal": "We find: every pair of whole numbers with a + b = 4.",
   "steps": [
    "Start at a = 0: 0 + 4 = 4.",

@@ -1,5 +1,6 @@
 {
  "warm-1": {
+  "asks": {"n": 4, "2": "How many straight sides does a triangle have?"},
   "goal": "We find: the triangle.",
   "steps": [
    "Look at each shape.",
@@ -33,6 +34,7 @@
   "answer": "40 + 30 = 70."
  },
  "warm-2": {
+  "asks": {"n": 3, "1": "Start at 50. Where do 10 and 10 and 5 take us?"},
   "goal": "We find: the total of 50 dh, 10 dh, 10 dh and 5 dh.",
   "steps": [
    "Start with the biggest coin: 50 dh.",
@@ -48,6 +50,7 @@
   "answer": "The total is 75 dirhams."
  },
  "pre-1": {
+  "asks": {"n": 5, "3": "We count hundreds. What number comes after 300?"},
   "goal": "We find: the number for 4 hundreds.",
   "steps": [
    "Hundreds: 4. Tens: 0. Ones: 0.",
@@ -64,6 +67,7 @@
   "answer": "4 hundreds is 400."
  },
  "pre-2": {
+  "asks": {"n": 2, "0": "How many hundreds do 10 tens make?"},
   "goal": "We find: 10 tens = ?",
   "steps": [
    "Count in 10s, 1 ten at a time.",
@@ -78,6 +82,7 @@
   "answer": "10 tens = 100."
  },
  "ido-0": {
+  "asks": {"n": 13, "5": "We have 500. What number comes next when we count tens?"},
   "goal": "We find: the number shown.",
   "steps": [
    "Count each kind of block. Write each count in its box.",
@@ -95,6 +100,7 @@
   "note": "The numbers are only in the card's picture; they are read from it and checked against the key."
  },
  "ido-1": {
+  "asks": {"n": 8, "3": "We have 300. What number is 1 ten more?"},
   "goal": "We find: the number shown.",
   "steps": [
    "The pieces are mixed up. Put each kind in its own column.",
@@ -113,6 +119,7 @@
   "note": "The numbers are only in the card's picture; they are read from it and checked against the key."
  },
  "wedo-0": {
+  "asks": {"n": 9, "6": "We have 360. What number comes next when we count ones?"},
   "goal": "We find: the number for 3 hundreds, 6 tens and 2 ones.",
   "steps": [
    "Write each count in its column.",
@@ -144,6 +151,7 @@
   "note": "The parts are only in the card's part-whole model."
  },
  "youdo-0": {
+  "asks": {"n": 9, "4": "We have 400. What number comes next when we count tens?"},
   "goal": "We find: the number shown.",
   "steps": [
    "Count each kind of block. Write each count in its box.",
@@ -161,6 +169,7 @@
   "note": "The numbers are only in the card's picture; they are read from it and checked against the key."
  },
  "youdo-1": {
+  "asks": {"n": 11, "7": "We have 520. What number comes next when we count ones?"},
   "goal": "We find: the number shown.",
   "steps": [
    "The pieces are mixed up. Put each kind in its own column.",
@@ -179,6 +188,7 @@
   "note": "The numbers are only in the card's picture; they are read from it and checked against the key."
  },
  "exit-0": {
+  "asks": {"n": 11, "2": "The hundreds are done. What do we count next?"},
   "goal": "We find: the number shown.",
   "steps": [
    "Count each kind of block. Write each count in its box.",
@@ -211,6 +221,7 @@
   "note": "The parts are only in the card's part-whole model."
  },
  "youdo-4": {
+  "asks": {"n": 5, "3": "What do we draw in the ones column?"},
   "goal": "We find: how to draw 540.",
   "steps": [
    "Write 540 in a place value chart.",
@@ -246,6 +257,7 @@
   "answer": "The missing part is 40. 540 = 500 + 40."
  },
  "exit-1": {
+  "asks": {"n": 5, "3": "What do we draw in the tens column?"},
   "goal": "We find: how to draw 307.",
   "steps": [
    "Write 307 in a place value chart.",
@@ -294,6 +306,7 @@
   }
  },
  "wedo-2": {
+  "asks": {"n": 5, "2": "How many crayons are in 4 boxes of 10?"},
   "goal": "We find: the crayons to circle for 342.",
   "steps": [
    "342 is 3 hundreds, 4 tens and 2 ones.",
@@ -432,6 +445,7 @@
   "fill": ["2", "2", "2"]
  },
  "youdo-6": {
+  "asks": {"n": 4, "1": "Keep 3 in the hundreds. What other number can we make?"},
   "goal": "We find: all the answers that work.",
   "steps": [
    "Put 3 in the hundreds. Then 0 and 7: 307.",
@@ -445,7 +459,7 @@
    "307 , 370 , 703 , 730"
   ],
   "answer": "307 , 370 , 703 , 730. 307, 370, 703 and 730.",
-  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["307 , ? , ? , ?"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["307 , ? , ? , ?"]}], [{"k": "own"}, {"k": "eq", "rows": ["307 , 370 , ? , ?"]}], [{"k": "own"}, {"k": "eq", "rows": ["307 , 370 , ? , ?"]}], [{"k": "own"}, {"k": "eq", "rows": ["307 , 370 , 703 , 730"]}]]}
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["307 , ? , ? , ?"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["307 , ? , ? , ?"]}], [{"k": "own"}, {"k": "eq", "rows": ["307 , 370 , ? , ?"]}], [{"k": "own"}, {"k": "eq", "rows": ["307 , 370 , 7?? , 7??"]}], [{"k": "own"}, {"k": "eq", "rows": ["307 , 370 , 703 , 730"]}]]}
  },
  "warm-3": {
   "goal": "We find: how much longer the pencil is.",
@@ -543,6 +557,6 @@
    "430"
   ],
   "answer": "430 · 250 · 331. The number could be 232, 241, 250, 331, 340 or 430.",
-  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["?"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["?"]}], [{"k": "own"}, {"k": "eq", "rows": ["?"]}], [{"k": "own"}, {"k": "eq", "rows": ["?"]}], [{"k": "own", "marks": [["paint", "M424 62h12.5v125h-12.5z", "y"], ["paint", "M566 62h12.5v125h-12.5z", "y"], ["t", 501, 124, 250, "r", 42]]}, {"k": "eq", "rows": ["430", "250", "331"]}]]}
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["?"]}]]], "write": [[{"k": "own", "marks": [["t", 67.5, 109.4, "100", "k", 30], ["t", 205.9, 109.4, "200", "k", 30], ["t", 312.5, 192.8, "230", "k", 30]]}, {"k": "eq", "rows": ["?"]}], [{"k": "own", "marks": [["paint", "M384 62h125v125h-125z", "g"], ["path", "M396.5 62v125M409.0 62v125M421.5 62v125M434.0 62v125M446.5 62v125M459.0 62v125M471.5 62v125M484.0 62v125M496.5 62v125M384 74.5h125M384 87.0h125M384 99.5h125M384 112.0h125M384 124.5h125M384 137.0h125M384 149.5h125M384 162.0h125M384 174.5h125", "g"], ["path", "M384 62h125v125h-125z", "k"], ["paint", "M566 171h15v15h-15z", "r"]]}, {"k": "eq", "rows": ["?"]}], [{"k": "own", "marks": [["paint", "M384 62h125v125h-125z", "g"], ["path", "M396.5 62v125M409.0 62v125M421.5 62v125M434.0 62v125M446.5 62v125M459.0 62v125M471.5 62v125M484.0 62v125M496.5 62v125M384 74.5h125M384 87.0h125M384 99.5h125M384 112.0h125M384 124.5h125M384 137.0h125M384 149.5h125M384 162.0h125M384 174.5h125", "g"], ["path", "M384 62h125v125h-125z", "k"], ["paint", "M566 171h15v15h-15z", "r"], ["t", 573, 130, 331, "r", 42]]}, {"k": "eq", "rows": ["?"]}], [{"k": "own", "marks": [["paint", "M384 62h125v125h-125z", "g"], ["path", "M396.5 62v125M409.0 62v125M421.5 62v125M434.0 62v125M446.5 62v125M459.0 62v125M471.5 62v125M484.0 62v125M496.5 62v125M384 74.5h125M384 87.0h125M384 99.5h125M384 112.0h125M384 124.5h125M384 137.0h125M384 149.5h125M384 162.0h125M384 174.5h125", "g"], ["path", "M384 62h125v125h-125z", "k"], ["paint", "M566 171h15v15h-15z", "r"], ["t", 573, 130, 331, "r", 42]]}, {"k": "eq", "rows": ["430", "250", "331"]}]]}
  }
 }

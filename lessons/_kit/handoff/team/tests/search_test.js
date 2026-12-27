@@ -4,6 +4,7 @@
      node lessons/_kit/handoff/team/tests/search_test.js --find           the search alone, no browser
      node lessons/_kit/handoff/team/tests/search_test.js 8741 --tools     writes lessons/_kit/search_tools.json from the player
    The last browser part compares the player's tools with search_tools.json: when it fails, run --tools, then build_search.py. */
+require('./teacher_view.js');
 require('./tools_ready.js');
 const fs = require('fs'), path = require('path');
 const ROOT = path.join(__dirname, '../../../../..'), S = require(path.join(ROOT, 'home/search.js'));
@@ -43,7 +44,7 @@ async function pages() {
   const inside = p => p.evaluate(() => { const r = document.querySelector('.ss-p').getBoundingClientRect(), i = document.querySelector('.ss-b').getBoundingClientRect(); return r.left >= 0 && r.right <= innerWidth + 1 && r.bottom <= innerHeight + 1 && i.left >= 0 && i.right <= innerWidth + 1 && r.width > 280; });
   const jobs = [];
   // every page has the box, on one row at laptop and board sizes, and the list stays on the screen
-  const P = [['Home', 'index.html', {}], ['grade page', 'index.html', { awsaj_route: '{"g":"G3"}' }], ['Assessments', 'index.html', { awsaj_route: '{"p":"assess"}' }], ['My Teaching', 'index.html', { awsaj_route: '{"p":"track"}' }], ['Standards', 'index.html', { awsaj_route: '{"p":"ccss"}' }],
+  const P = [['Home', 'index.html', {}], ['grade page', 'index.html', { awsaj_route: '{"g":"G3"}' }], ['Assessments', 'index.html', { awsaj_route: '{"p":"assess"}' }], ['My Teaching', 'index.html', { awsaj_route: '{"p":"track"}' }], ['Extra files', 'index.html', { awsaj_route: '{"p":"extra"}' }],
     ['Home, Intervention', 'index.html', { awsaj_pathway: 'intervention' }], ['strand page', 'lessons/intervention/geometry/', {}], ['Intervention pathway', 'lessons/intervention/', {}], ['Number Fluency', 'number-fluency.html', {}], ['Guides', 'guides.html', {}]];
   P.forEach(([n, u, ls]) => jobs.push(async () => {
     const p = await page(u, { ls }); await p.waitForTimeout(600);

@@ -6,6 +6,7 @@
 // concrete and a visual tool row, top/bottom guide positions keep one guide with the row, the teacher-wording print lists
 // "Best tools:" as text, no console errors. Other lessons (no best): guide, old Tools row and its buttons still work, and
 // the top row falls back to "Tools". Run at 1920x1080 and 1366x768.
+require('./teacher_view.js');
 require('./tools_ready.js');
 const PW = ['/opt/node22/lib/node_modules/playwright', '/opt/node-tools/node_modules/playwright', 'playwright'].find(p => { try { require.resolve(p); return true; } catch (e) { return false; } });
 const { chromium } = require(PW);
@@ -18,9 +19,9 @@ const OTHERS = dd >= 0 ? argv.slice(dd + 1) : ['g1-add-equal-groups', 'g1-non-un
   'g1-measure-in-litres', 'g1-recognise-equal-groups', 'g1-count-money-pounds-and-pence']; // enrichment lessons: no best tools by design;
 const MIME = { '.html': 'text/html', '.js': 'text/javascript', '.css': 'text/css', '.json': 'application/json', '.pdf': 'application/pdf', '.svg': 'image/svg+xml', '.png': 'image/png', '.woff2': 'font/woff2', '.woff': 'font/woff', '.ttf': 'font/ttf' };
 let fails = 0, passes = 0;
-// APLUS=1: the A+ layout is on (lessons/_kit/handoff/team/APLUS.md): the support card lives in the 🧩 Support tab (#apSupport)
+// The A+ layout is on, as teachers have it (APLUS=0: the classic layout) (lessons/_kit/handoff/team/APLUS.md): the support card lives in the 🧩 Support tab (#apSupport)
 // instead of a closed card at the end of the guide; the rest of the guide (best row, boxes, Expand all) is the same.
-const AP = process.env.APLUS === '1';
+const AP = process.env.APLUS !== '0', VIEW = AP ? '' : '?layout=classic&bar=full';
 const SUP = AP ? '#apSupport .ap-sup' : '#guideBody details.gsupport';
 const ok = (c, m) => { if (c) passes++; else { fails++; console.log('  FAIL', m); } };
 
@@ -28,7 +29,7 @@ async function slideWith(pg, pred) {   // first slide index whose guide note mat
   return pg.evaluate(p => { const f = new Function('h', 'return ' + p); return (window.LESSON.guideSlides || []).findIndex(h => f(h || '')); }, pred);
 }
 async function go(pg, base, slug, i) {
-  await pg.goto('about:blank'); await pg.goto(`${base}/lessons/${slug}/index.html#slide=${i + 1}`); await pg.waitForTimeout(700);
+  await pg.goto('about:blank'); await pg.goto(`${base}/lessons/${slug}/index.html${VIEW}#slide=${i + 1}`); await pg.waitForTimeout(700);
   await pg.evaluate(() => { if (!document.getElementById('guide').classList.contains('open')) window.AwsajPlayer.guide(true); });
   await pg.waitForTimeout(250);
 }
@@ -184,7 +185,7 @@ srv.listen(0, async () => {
   if (SHOTS) fs.mkdirSync(SHOTS, { recursive: true });
   const b = await chromium.launch();
   for (const [w, h] of [[1920, 1080], [1366, 768]]) {
-    const vp = `${w}x${h}`, ctx = await b.newContext({ viewport: { width: w, height: h } }), pg = await ctx.newPage(); await pg.addInitScript(() => { try { localStorage.setItem('awsajPlayer:guideView', 'full'); } catch (e) { } }); if (process.env.APLUS === '1') await ctx.addInitScript(() => { try { localStorage.setItem('awsajPlayer:layout', 'aplus'); Object.keys(localStorage).filter(k => k.startsWith('awsajPlayer:aplus:deck:')).forEach(k => localStorage.removeItem(k)); } catch (e) { } });   // the A+ layout on (APLUS.md); each visit starts with a fresh deck (A+ remembers a lesson's open tools)
+    const vp = `${w}x${h}`, ctx = await b.newContext({ viewport: { width: w, height: h } }), pg = await ctx.newPage(); await pg.addInitScript(() => { try { localStorage.setItem('awsajPlayer:guideView', 'full'); } catch (e) { } }); if (process.env.APLUS !== '0') await ctx.addInitScript(() => { try { localStorage.setItem('awsajPlayer:layout', 'aplus'); Object.keys(localStorage).filter(k => k.startsWith('awsajPlayer:aplus:deck:')).forEach(k => localStorage.removeItem(k)); } catch (e) { } });   // the A+ layout on (APLUS.md); each visit starts with a fresh deck (A+ remembers a lesson's open tools)
     for (const s of PILOTS) { console.log(vp, 'pilot', s); await pilot(pg, base, s, vp); }
     for (const s of OTHERS) { console.log(vp, 'other', s); await other(pg, base, s, vp); }
     await ctx.close();

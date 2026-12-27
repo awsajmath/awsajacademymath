@@ -329,7 +329,6 @@ html.aplus[data-theme=dark] #apSupport .doc{color:#E6EDF7}html.aplus[data-theme=
 /* one Best tools box (Tim, 22 Dec): the other tools are buttons in its row (guide3.js joinTools) */
 #guide .g3moretools.g3joined{display:none!important}
 #guide .gbest .g3xh{font-size:17px;line-height:1;flex:none}
-:is(#guide,#apSupport) .g3matw .g3mat{margin:0 0 8px}
 #apSupport .g3supgrp{margin:0 0 12px}
 html.aplus[data-theme=dark] :is(#guide,#apSupport) .g3idea,html.aplus[data-theme=dark] :is(#guide,#apSupport) .g3moretools{background:#1b2433;color:#E6EDF7}
 :is(#guide,#apSupport) .g3-say .g3tsub p,:is(#guide,#apSupport) .g3-say .g3tsub .tws-say{font-size:17px;font-weight:600;color:#14243a}
@@ -442,3 +441,6 @@ html[data-look=dark] #guide .g3echob[aria-pressed=true]{background:#8FB8F0;color
 html[data-look=dark] #guide .g3m-echo{--mc:#8FB8F0}
 html[data-look=dark] #guide .g3must .g3l.g3m-echo{background:#22344D}
 html[data-look=dark] #guide .g3m-echo .st-n{color:#8FB8F0}
+#guide .g3must.tight .g3m2{margin-bottom:5px}#guide .g3must.tight .g3m2 button{min-height:40px}
+#guide .g3must.tight :is(.g3mt,.g3l){margin-bottom:3px}#guide .g3must.tight .g3l{padding-top:1px;padding-bottom:2px}
+#guide .g3must.tight .g3l p{font-size:16px;line-height:1.2}

@@ -1,5 +1,6 @@
 {
  "warm-1": {
+  "asks": {"n": 5, "3": "Does a circle have corners?"},
   "goal": "We find: which shape is the circle.",
   "steps": [
    "Look at each shape.",
@@ -17,6 +18,7 @@
   "answer": "The round shape with no corners is the circle."
  },
  "youdo-6": {
+  "asks": {"n": 4, "2": "Where can Sara stand?"},
   "goal": "We find: 2 ways that work.",
   "steps": [
    "Draw 5 dots. Mark the front.",
@@ -32,7 +34,7 @@
    "Sara is 3rd."
   ],
   "answer": "Ali is 1st. Sara is 3rd · Ali is 2nd. Sara is 5th. Ali's position comes first. There are 10 ways.",
-  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["Ali is ?. Sara is ?."]}]], "write": [{"k": "eq", "rows": ["Ali is ?. Sara is ?."]}, {"k": "eq", "rows": ["Ali is 1st. Sara is ?."]}, {"k": "eq", "rows": ["Ali is 1st. Sara is 3rd."]}, {"k": "eq", "rows": ["Ali is 1st. Sara is 3rd.", "Ali is 2nd. Sara is 5th."]}]}
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["Ali is ?. Sara is ?."]}]], "write": [[{"k": "pad", "h": 152, "marks": [["paint", "M160 70a30 30 0 1 0 60 0a30 30 0 1 0 -60 0z", "r"], ["paint", "M250 70a30 30 0 1 0 60 0a30 30 0 1 0 -60 0z", "r"], ["paint", "M340 70a30 30 0 1 0 60 0a30 30 0 1 0 -60 0z", "r"], ["paint", "M430 70a30 30 0 1 0 60 0a30 30 0 1 0 -60 0z", "r"], ["paint", "M520 70a30 30 0 1 0 60 0a30 30 0 1 0 -60 0z", "r"], ["t", 84, 70, "front", "k", 30]]}, {"k": "eq", "rows": ["Ali is ?. Sara is ?."]}], [{"k": "pad", "h": 152, "marks": [["paint", "M160 70a30 30 0 1 0 60 0a30 30 0 1 0 -60 0z", "r"], ["paint", "M250 70a30 30 0 1 0 60 0a30 30 0 1 0 -60 0z", "r"], ["paint", "M340 70a30 30 0 1 0 60 0a30 30 0 1 0 -60 0z", "r"], ["paint", "M430 70a30 30 0 1 0 60 0a30 30 0 1 0 -60 0z", "r"], ["paint", "M520 70a30 30 0 1 0 60 0a30 30 0 1 0 -60 0z", "r"], ["t", 84, 70, "front", "k", 30], ["paint", "M160 70a30 30 0 1 0 60 0a30 30 0 1 0 -60 0z", "b"], ["t", 190, 130, "Ali", "k", 30], ["t", 190, 18, "1st", "k", 30]]}, {"k": "eq", "rows": ["Ali is 1st. Sara is ?."]}], [{"k": "pad", "h": 152, "marks": [["paint", "M160 70a30 30 0 1 0 60 0a30 30 0 1 0 -60 0z", "r"], ["paint", "M250 70a30 30 0 1 0 60 0a30 30 0 1 0 -60 0z", "r"], ["paint", "M340 70a30 30 0 1 0 60 0a30 30 0 1 0 -60 0z", "r"], ["paint", "M430 70a30 30 0 1 0 60 0a30 30 0 1 0 -60 0z", "r"], ["paint", "M520 70a30 30 0 1 0 60 0a30 30 0 1 0 -60 0z", "r"], ["t", 84, 70, "front", "k", 30], ["paint", "M160 70a30 30 0 1 0 60 0a30 30 0 1 0 -60 0z", "b"], ["t", 190, 130, "Ali", "k", 30], ["t", 190, 18, "1st", "k", 30], ["paint", "M340 70a30 30 0 1 0 60 0a30 30 0 1 0 -60 0z", "g"], ["t", 370, 130, "Sara", "k", 30], ["t", 370, 18, "3rd", "k", 30]]}, {"k": "eq", "rows": ["Ali is 1st. Sara is 3rd."]}], [{"k": "pad", "h": 152, "marks": [["paint", "M160 70a30 30 0 1 0 60 0a30 30 0 1 0 -60 0z", "r"], ["paint", "M250 70a30 30 0 1 0 60 0a30 30 0 1 0 -60 0z", "r"], ["paint", "M340 70a30 30 0 1 0 60 0a30 30 0 1 0 -60 0z", "r"], ["paint", "M430 70a30 30 0 1 0 60 0a30 30 0 1 0 -60 0z", "r"], ["paint", "M520 70a30 30 0 1 0 60 0a30 30 0 1 0 -60 0z", "r"], ["t", 84, 70, "front", "k", 30], ["paint", "M160 70a30 30 0 1 0 60 0a30 30 0 1 0 -60 0z", "b"], ["t", 190, 130, "Ali", "k", 30], ["t", 190, 18, "1st", "k", 30], ["paint", "M340 70a30 30 0 1 0 60 0a30 30 0 1 0 -60 0z", "g"], ["t", 370, 130, "Sara", "k", 30], ["t", 370, 18, "3rd", "k", 30]]}, {"k": "eq", "rows": ["Ali is 1st. Sara is 3rd.", "Ali is 2nd. Sara is 5th."]}]]}
  },
  "warm-0": {
   "goal": "We find: 3 + 3 = ?",
@@ -66,6 +68,7 @@
   "answer": "9 − 4 = 5."
  },
  "warm-2": {
+  "asks": {"n": 3, "1": "Which side is up?"},
   "goal": "We decide: which is lighter?",
   "steps": [
    "Look at the scale. Down is heavier. Up is lighter.",
@@ -133,6 +136,7 @@
   "fill": ["6"]
  },
  "pre-2": {
+  "asks": {"n": 3, "2": "Which car is next to the flag?"},
   "goal": "We find: the car at the front.",
   "steps": [
    "Find the flag. It shows the front.",
@@ -157,6 +161,7 @@
   }
  },
  "ido-0": {
+  "asks": {"n": 3, "1": "Which cube is 2nd?"},
   "goal": "We find: the 3rd cube.",
   "steps": [
    "Start at the flag. The red cube is 1st.",
@@ -193,6 +198,7 @@
   }
  },
  "wedo-1": {
+  "asks": {"n": 4, "3": "Which shape comes after 3rd?"},
   "goal": "We find: the 4th shape.",
   "steps": [
    "Start at the flag. The circle is 1st.",
@@ -232,6 +238,7 @@
   }
  },
  "wedo-2": {
+  "asks": {"n": 4, "2": "Which cube comes after 4th?"},
   "goal": "We find: the 5th cube.",
   "steps": [
    "Start at the flag. The first cube is 1st.",
@@ -271,6 +278,7 @@
   }
  },
  "youdo-0": {
+  "asks": {"n": 3, "2": "What position is this next apple?"},
   "goal": "We find: the 2nd apple.",
   "steps": [
    "Start at the flag. The apple next to it is 1st.",
@@ -306,6 +314,7 @@
   }
  },
  "youdo-3": {
+  "asks": {"n": 4, "2": "Which cube comes after 3rd?"},
   "goal": "We find: the 4th cube.",
   "steps": [
    "Start at the flag. The first cube is 1st.",
@@ -344,6 +353,7 @@
   }
  },
  "youdo-4": {
+  "asks": {"n": 4, "2": "Which ball comes after 4th?"},
   "goal": "We find: the 5th ball.",
   "steps": [
    "Start at the flag. The first ball is 1st.",
@@ -383,6 +393,7 @@
   }
  },
  "ido-1": {
+  "asks": {"n": 4, "3": "Which car has nothing after it?"},
   "goal": "We find: the last car.",
   "steps": [
    "The flag shows the front.",
@@ -414,6 +425,7 @@
   }
  },
  "youdo-1": {
+  "asks": {"n": 4, "1": "Where is the last cube?"},
   "goal": "We find: the last cube.",
   "steps": [
    "The flag shows the front.",
@@ -445,6 +457,7 @@
   }
  },
  "wedo-0": {
+  "asks": {"n": 4, "2": "Which letters end 3rd and third?"},
   "goal": "We decide: which word goes with 1st, 2nd and 3rd.",
   "steps": [
    "1st and first both end with st.",
@@ -483,6 +496,7 @@
   }
  },
  "wedo-3": {
+  "asks": {"n": 4, "1": "Which cube is 1st now?"},
   "goal": "We find: the position of the yellow cube now.",
   "steps": [
    "Take the red cube away.",
@@ -521,6 +535,7 @@
   }
  },
  "youdo-2": {
+  "asks": {"n": 4, "3": "What position comes after 1st?"},
   "goal": "We find: the position of the star.",
   "steps": [
    "Start at the flag.",
@@ -557,6 +572,7 @@
   }
  },
  "youdo-5": {
+  "asks": {"n": 5, "1": "Which cube is 1st from the right?"},
   "goal": "We find: the position of the green cube.",
   "steps": [
    "The front is on the right. Start there.",
@@ -598,6 +614,7 @@
   }
  },
  "youdo-7": {
+  "asks": {"n": 4, "1": "How many cubes are in 3rd place?"},
   "goal": "We decide: does 3rd mean 3 cubes?",
   "steps": [
    "Count from the flag: 1st, 2nd, 3rd.",
@@ -631,6 +648,7 @@
   }
  },
  "exit-1": {
+  "asks": {"n": 4, "2": "Is there a star after this one?"},
   "goal": "We find: the 5th star. We decide if it is last.",
   "steps": [
    "Start at the flag. Say 1st, 2nd, 3rd, 4th.",
@@ -671,6 +689,7 @@
   }
  },
  "exit-0": {
+  "asks": {"n": 3, "2": "Which picture comes after 2nd?"},
   "goal": "We find: which one is 3rd.",
   "steps": [
    "Start at the front. The flag shows the front.",
@@ -687,6 +706,7 @@
   "keep": [{"k": "own", "marks": [["ring", 2, 2, 62, 120]]}, {"k": "own", "marks": [["t", 110, 108, "1st", "b", 26], ["t", 208, 108, "2nd", "b", 26], ["t", 306, 108, "?", "b", 26]]}, {"k": "own", "marks": [["t", 110, 108, "1st", "b", 26], ["t", 208, 108, "2nd", "b", 26], ["t", 306, 108, "3rd", "b", 26], ["ring", 264, 6, 84, 86]]}]
  },
  "youdo-8": {
+  "asks": {"n": 4, "1": "Which cube is 1st now?"},
   "goal": "We find: the position of the blue cube now.",
   "steps": [
    "Take the yellow cube away.",
@@ -704,6 +724,7 @@
   "pic": {"fp": "1e2jnq9", "make": [["Line up a yellow, a red, a green and a blue cube.", {"k": "own", "crop": [-4, -34, 450, 162]}], ["Take the yellow cube away.", {"k": "own", "marks": [["fill", 70, 6, 78, 78, "w"]], "crop": [-4, -34, 450, 162]}], ["Which cube is next to the flag now?", {"k": "own", "marks": [["fill", 70, 6, 78, 78, "w"], ["t", 205, 100, "?", "r", 34], ["arrow", 205, -30, 205, -2, "r"]], "crop": [-4, -34, 450, 162]}], ["The red cube. Now it is 1st. Keep counting to blue.", {"k": "own", "marks": [["fill", 70, 6, 78, 78, "w"], ["t", 205, 100, "1st", "b", 26]], "crop": [-4, -34, 450, 162]}]], "see": [["Look at the line. Find the blue cube.", {"k": "own", "marks": [["ring", 358, 6, 78, 78]], "crop": [-4, -34, 450, 162]}], ["The yellow cube is taken away. Cross it out.", {"k": "own", "marks": [["x", 76, 12, 66, 66]], "crop": [-4, -34, 450, 162]}], ["Count again from the flag. Which cube is 1st now?", {"k": "own", "marks": [["x", 76, 12, 66, 66]], "crop": [-4, -34, 450, 162]}], ["The red cube is 1st now. The green cube is 2nd. What position comes next?", {"k": "own", "marks": [["x", 76, 12, 66, 66], ["t", 205, 100, "1st", "b", 26], ["t", 301, 100, "2nd", "b", 26], ["t", 397, 100, "?", "r", 34], ["arrow", 397, -30, 397, -2, "r"]], "crop": [-4, -34, 450, 162]}], ["So circle the position of the blue cube.", [{"k": "own", "marks": [["x", 76, 12, 66, 66], ["t", 205, 100, "1st", "b", 26], ["t", 301, 100, "2nd", "b", 26]], "crop": [-4, -34, 450, 162]}, {"k": "gk", "p": [["opt", ["a) 2nd", "b) 3rd", "c) 4th"]]]}]]], "write": [{"k": "own", "marks": [["x", 76, 12, 66, 66]], "crop": [-4, -34, 450, 162]}, {"k": "own", "marks": [["x", 76, 12, 66, 66], ["t", 205, 100, "1st", "b", 26]], "crop": [-4, -34, 450, 162]}, [{"k": "own", "marks": [["x", 76, 12, 66, 66], ["t", 205, 100, "1st", "b", 26], ["t", 301, 100, "2nd", "b", 26]], "crop": [-4, -34, 450, 162]}, {"k": "gk", "p": [["opt", ["a) 2nd", "b) 3rd", "c) 4th"]]]}], [{"k": "own", "marks": [["x", 76, 12, 66, 66], ["t", 205, 100, "1st", "b", 26], ["t", 301, 100, "2nd", "b", 26], ["t", 397, 100, "3rd", "b", 26]], "crop": [-4, -34, 450, 162]}, {"k": "gk", "p": [["opt", ["a) 2nd", ["b) 3rd", "now"], "c) 4th"]]]}]]}
  },
  "youdo-9": {
+  "asks": {"n": 4, "2": "What position is the last box?"},
   "goal": "We find: one that works.",
   "steps": [
    "Start at the front. Count 1st, 2nd.",
@@ -719,6 +740,6 @@
    "Draw any other shapes."
   ],
   "answer": "Boxes 2 and 5 are circles. The others can be any shape.",
-  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, {"k": "own", "marks": [["paint", "M120.56 26.56h58.88v58.88h-58.88z", "b"], ["paint", "M226 56a32 32 0 1 0 64 0a32 32 0 1 0 -64 0z", "r"], ["paint", "M366 27L401.2 86.2H330.8z", "y"], ["paint", "M444.56 26.56h58.88v58.88h-58.88z", "b"], ["paint", "M550 56a32 32 0 1 0 64 0a32 32 0 1 0 -64 0z", "r"]]}]}
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own", "marks": [["t", 149.1, 54.2, "1st", "k", 30], ["t", 257.4, 54.2, "2nd", "k", 30]]}, {"k": "own", "marks": [["paint", "M226 56a32 32 0 1 0 64 0a32 32 0 1 0 -64 0z", "r"]]}, {"k": "own", "marks": [["paint", "M226 56a32 32 0 1 0 64 0a32 32 0 1 0 -64 0z", "r"], ["paint", "M550 56a32 32 0 1 0 64 0a32 32 0 1 0 -64 0z", "r"]]}, {"k": "own", "marks": [["paint", "M120.56 26.56h58.88v58.88h-58.88z", "b"], ["paint", "M226 56a32 32 0 1 0 64 0a32 32 0 1 0 -64 0z", "r"], ["paint", "M366 27L401.2 86.2H330.8z", "y"], ["paint", "M444.56 26.56h58.88v58.88h-58.88z", "b"], ["paint", "M550 56a32 32 0 1 0 64 0a32 32 0 1 0 -64 0z", "r"]]}]}
  }
 }

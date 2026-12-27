@@ -197,6 +197,7 @@
   "answer": "3 lines of symmetry."
  },
  "youdo-4": {
+  "asks": {"n": 5, "2": "A blue square is next to the line. Where is its partner?"},
   "goal": "We find: the squares to shade so the pattern is symmetrical.",
   "steps": [
    "Take 1 blue square. Count to the line: count every square, the blue one too.",
@@ -215,6 +216,7 @@
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  },
  "youdo-7": {
+  "asks": {"n": 4, "2": "2 squares are shaded. Where do the other 2 squares go?"},
   "goal": "We find: 2 ways that work.",
   "steps": [
    "Draw a line on the grid.",
@@ -230,9 +232,10 @@
    "of symmetry."
   ],
   "answer": "The 4 squares have a line of symmetry. Check: fold on the line. The shaded squares match.",
-  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, {"k": "own", "marks": [["fill", 89.73333333333333, 86.73333333333333, 41.86666666666667, 41.86666666666667, "b"], ["fill", 131.6, 128.6, 41.86666666666667, 41.86666666666667, "b"], ["fill", 173.46666666666667, 128.6, 41.86666666666667, 41.86666666666667, "b"], ["fill", 215.33333333333334, 86.73333333333333, 41.86666666666667, 41.86666666666667, "b"], ["line", 173.46666666666667, 44.86666666666667, 173.46666666666667, 212.33333333333334, "r"], ["fill", 424.6666666666667, 44.86666666666667, 41.86666666666667, 41.86666666666667, "b"], ["fill", 424.6666666666667, 86.73333333333333, 41.86666666666667, 41.86666666666667, "b"], ["fill", 424.6666666666667, 128.6, 41.86666666666667, 41.86666666666667, "b"], ["fill", 466.53333333333336, 86.73333333333333, 41.86666666666667, 41.86666666666667, "b"], ["line", 382.8, 107.66666666666667, 550.2666666666667, 107.66666666666667, "r"]]}]}
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own", "marks": [["line", 173.46666666666667, 44.86666666666667, 173.46666666666667, 212.33333333333334, "r"]]}, {"k": "own", "marks": [["fill", 89.73333333333333, 86.73333333333333, 41.86666666666667, 41.86666666666667, "b"], ["fill", 131.6, 128.6, 41.86666666666667, 41.86666666666667, "b"], ["line", 173.46666666666667, 44.86666666666667, 173.46666666666667, 212.33333333333334, "r"]]}, {"k": "own", "marks": [["fill", 89.73333333333333, 86.73333333333333, 41.86666666666667, 41.86666666666667, "b"], ["fill", 131.6, 128.6, 41.86666666666667, 41.86666666666667, "b"], ["fill", 173.46666666666667, 128.6, 41.86666666666667, 41.86666666666667, "b"], ["fill", 215.33333333333334, 86.73333333333333, 41.86666666666667, 41.86666666666667, "b"], ["line", 173.46666666666667, 44.86666666666667, 173.46666666666667, 212.33333333333334, "r"]]}, {"k": "own", "marks": [["fill", 89.73333333333333, 86.73333333333333, 41.86666666666667, 41.86666666666667, "b"], ["fill", 131.6, 128.6, 41.86666666666667, 41.86666666666667, "b"], ["fill", 173.46666666666667, 128.6, 41.86666666666667, 41.86666666666667, "b"], ["fill", 215.33333333333334, 86.73333333333333, 41.86666666666667, 41.86666666666667, "b"], ["line", 173.46666666666667, 44.86666666666667, 173.46666666666667, 212.33333333333334, "r"], ["fill", 424.6666666666667, 44.86666666666667, 41.86666666666667, 41.86666666666667, "b"], ["fill", 424.6666666666667, 86.73333333333333, 41.86666666666667, 41.86666666666667, "b"], ["fill", 424.6666666666667, 128.6, 41.86666666666667, 41.86666666666667, "b"], ["fill", 466.53333333333336, 86.73333333333333, 41.86666666666667, 41.86666666666667, "b"], ["line", 382.8, 107.66666666666667, 550.2666666666667, 107.66666666666667, "r"]]}]}
  },
  "warm-1": {
+  "asks": {"n": 3, "1": "Does a move right change the y-coordinate?"},
   "goal": "We find: the new point when (2, 3) moves 3 right.",
   "steps": [
    "Start at (2, 3). Right changes the x-coordinate: 2 + 3 = 5.",
@@ -248,6 +251,7 @@
   "answer": "(5, 3)"
  },
  "pre-2": {
+  "asks": {"n": 7, "5": "We counted 4 sides. One side is left. What number is next?"},
   "goal": "We find: how many sides a pentagon has.",
   "steps": [
    "Check off each side as you count.",
@@ -262,6 +266,7 @@
   "answer": "A pentagon has 5 sides."
  },
  "pre-1": {
+  "asks": {"n": 4, "2": "What does diagonal mean?"},
   "goal": "We decide: which line is diagonal?",
   "steps": [
    "Line A is horizontal. It goes straight across.",
@@ -288,6 +293,7 @@
   }
  },
  "wedo-0": {
+  "asks": {"n": 6, "2": "Fold the pentagon. Do the 2 halves match?"},
   "goal": "We find: the shapes that have a line of symmetry.",
   "steps": [
    "A: yes. The 2 halves of the triangle match.",
@@ -365,6 +371,7 @@
   }
  },
  "wedo-3": {
+  "asks": {"n": 4, "1": "Can a slanted line through the center work too?"},
   "goal": "We decide: does a circle have only 2 lines of symmetry?",
   "steps": [
    "Lulwa found 2 lines. Both lines are right.",
@@ -398,6 +405,7 @@
   }
  },
  "youdo-6": {
+  "asks": {"n": 4, "2": "Vertical and horizontal do not work. Which other line can we try?"},
   "goal": "We decide: is Ali right that there is no line of symmetry?",
   "steps": [
    "A vertical line does not work.",
@@ -432,6 +440,7 @@
   }
  },
  "youdo-2": {
+  "asks": {"n": 4, "2": "Fold the rectangle corner to corner. Do the halves match?"},
   "goal": "We find: how many lines of symmetry a rectangle has.",
   "steps": [
    "Up and down: the halves match. This line works.",
@@ -471,6 +480,7 @@
   }
  },
  "youdo-5": {
+  "asks": {"n": 6, "2": "How many lines of symmetry does the square have?"},
   "goal": "We find: the shapes with more than 1 line of symmetry.",
   "steps": [
    "A: the rectangle has 2 lines.",
@@ -507,6 +517,7 @@
   }
  },
  "exit-0": {
+  "asks": {"n": 6, "3": "Fold C from top to bottom. Do the halves match?"},
   "goal": "We decide: which shapes have a line of symmetry.",
   "steps": [
    "Fold each shape in your head. The 2 halves must match.",
@@ -536,6 +547,7 @@
     ["So circle each shape with 2 halves that match.", {"k": "own"}]]}
  },
  "youdo-8": {
+  "asks": {"n": 5, "3": "Can we fold the heart another way and still match?"},
   "goal": "We find: one that works.",
   "steps": [
    "Draw a shape with 2 matching halves: a heart.",
@@ -552,6 +564,6 @@
    "of symmetry."
   ],
   "answer": "The heart has exactly 1 line of symmetry. Examples: a heart, or a triangle with only 2 equal sides.",
-  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, {"k": "own"}, {"k": "own", "marks": [["path", "M157 78C143 34 65 30 65 92C65 138 123 164 157 196C191 164 249 138 249 92C249 30 171 34 157 78z", "r"], ["line", 157.0, 18, 157.0, 212, "b"], ["path", "M483 38L541 194L425 194z", "r"], ["line", 483.0, 18, 483.0, 212, "b"]]}]}
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own", "marks": [["path", "M157 78C143 34 65 30 65 92C65 138 123 164 157 196C191 164 249 138 249 92C249 30 171 34 157 78z", "r"]]}, {"k": "own", "marks": [["path", "M157 78C143 34 65 30 65 92C65 138 123 164 157 196C191 164 249 138 249 92C249 30 171 34 157 78z", "r"], ["line", 157.0, 18, 157.0, 212, "b"]]}, {"k": "own", "marks": [["path", "M157 78C143 34 65 30 65 92C65 138 123 164 157 196C191 164 249 138 249 92C249 30 171 34 157 78z", "r"], ["line", 157.0, 18, 157.0, 212, "b"]]}, {"k": "own", "marks": [["path", "M157 78C143 34 65 30 65 92C65 138 123 164 157 196C191 164 249 138 249 92C249 30 171 34 157 78z", "r"], ["line", 157.0, 18, 157.0, 212, "b"], ["line", 50, 108, 264, 108, "o"], ["x", 272, 94, 28, 28]]}, {"k": "own", "marks": [["path", "M157 78C143 34 65 30 65 92C65 138 123 164 157 196C191 164 249 138 249 92C249 30 171 34 157 78z", "r"], ["line", 157.0, 18, 157.0, 212, "b"], ["path", "M483 38L541 194L425 194z", "r"], ["line", 483.0, 18, 483.0, 212, "b"]]}]}
  }
 }

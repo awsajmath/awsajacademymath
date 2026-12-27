@@ -1,5 +1,6 @@
 {
  "warm-1": {
+  "asks": {"n": 4, "1": "How many sides do you count around the shape?"},
   "goal": "We find: how many sides this shape has.",
   "steps": [
    "Put a finger on one side. Mark it as the start.",
@@ -377,6 +378,7 @@
   "answer": "8 − 5 = 3."
  },
  "warm-2": {
+  "asks": {"n": 3, "1": "Start at 25. What do we say for each 10 dh?"},
   "goal": "We find: the total of 25 dh, 10 dh and 10 dh.",
   "steps": [
    "Start with the biggest coin: 25 dh.",
@@ -405,6 +407,7 @@
   "answer": "461 has 4 hundreds."
  },
  "pre-2": {
+  "asks": {"n": 8, "5": "We have 500. What do we say for one more ten?"},
   "goal": "We find: the number for 5 hundreds and 2 tens.",
   "steps": [
    "Hundreds: 5. Tens: 2. Ones: 0.",

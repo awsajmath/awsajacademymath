@@ -37,7 +37,8 @@
     ]
    },
    "lessons": [
-    "k-count-objects"
+    "k-count-objects",
+    "k-count-objects-from-a-larger-group"
    ]
   },
   "K-c-cnt20": {
@@ -52,7 +53,8 @@
    },
    "lessons": [
     "k-count-on-from-any-number",
-    "k-count-backwards-within-10"
+    "k-count-backwards-within-10",
+    "k-count-within-20"
    ]
   },
   "K-c-gt10": {
@@ -81,7 +83,9 @@
    },
    "lessons": [
     "k-1-more",
-    "k-1-more-and-1-less"
+    "k-1-more-and-1-less",
+    "k-1-less",
+    "k-1-more-1-less"
    ]
   },
   "K-c-tens": {
@@ -98,7 +102,8 @@
    },
    "lessons": [
     "k-count-in-10s",
-    "k-tens-to-100"
+    "k-tens-to-100",
+    "k-20-30-40-and-50"
    ]
   },
   "K-c-c100": {
@@ -124,7 +129,9 @@
    },
    "lessons": [
     "k-understand-11-12-and-13",
-    "k-understand-10"
+    "k-understand-10",
+    "k-understand-14-15-and-16",
+    "k-understand-17-18-and-19"
    ]
   },
   "K-c-hm20": {
@@ -141,7 +148,8 @@
    },
    "lessons": [
     "k-understand-11-12-and-13",
-    "k-groups-of-tens-and-ones"
+    "k-groups-of-tens-and-ones",
+    "k-understand-20"
    ]
   },
   "K-c-parts5": {
@@ -186,7 +194,8 @@
    },
    "lessons": [
     "k-addition-add-together",
-    "k-addition-add-more"
+    "k-addition-add-more",
+    "k-addition-problems"
    ]
   },
   "K-c-sub5": {
@@ -202,7 +211,9 @@
    },
    "lessons": [
     "k-subtraction-find-a-part",
-    "k-add-and-subtract-within-5-written-vertically-column-form"
+    "k-add-and-subtract-within-5-written-vertically-column-form",
+    "k-subtraction-take-away-cross-out-how-many-left",
+    "k-subtraction-take-away-how-many-left"
    ]
   },
   "K-c-parts10": {
@@ -236,14 +247,15 @@
    ]
   },
   {
-   "mix": {
-    "K-c-cnt20": 24,
-    "K-c-hm10": 10,
-    "K-c-cnt10r": 6
-   },
    "new": [
     "K-c-cnt20"
-   ]
+   ],
+   "mix": {
+    "K-c-cnt20": 22,
+    "K-c-hm10": 8,
+    "K-c-ml20": 6,
+    "K-c-cnt10r": 4
+   }
   },
   {
    "mix": {
@@ -268,16 +280,17 @@
    ]
   },
   {
-   "mix": {
-    "K-c-tens": 14,
-    "K-c-c100": 16,
-    "K-c-ml20": 6,
-    "K-c-gt10": 4
-   },
    "new": [
     "K-c-tens",
     "K-c-c100"
-   ]
+   ],
+   "mix": {
+    "K-c-tens": 12,
+    "K-c-c100": 14,
+    "K-c-ml20": 6,
+    "K-c-gt10": 4,
+    "K-c-hm20": 4
+   }
   },
   {
    "mix": {
@@ -341,26 +354,28 @@
    ]
   },
   {
-   "mix": {
-    "K-c-make10": 22,
-    "K-c-parts5": 10,
-    "K-c-ml20": 4,
-    "K-c-c100": 4
-   },
    "new": [
     "K-c-make10"
-   ]
+   ],
+   "mix": {
+    "K-c-make10": 22,
+    "K-c-parts5": 6,
+    "K-c-parts10": 8,
+    "K-c-ml20": 2,
+    "K-c-c100": 2
+   }
   },
   {
-   "mix": {
-    "K-c-add5": 24,
-    "K-c-parts5": 6,
-    "K-c-make10": 6,
-    "K-c-tens": 4
-   },
    "new": [
     "K-c-add5"
-   ]
+   ],
+   "mix": {
+    "K-c-add5": 24,
+    "K-c-parts5": 4,
+    "K-c-make10": 4,
+    "K-c-parts10": 4,
+    "K-c-tens": 4
+   }
   },
   {
    "mix": {

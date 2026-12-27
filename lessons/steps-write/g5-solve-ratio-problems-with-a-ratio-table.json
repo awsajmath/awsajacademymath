@@ -318,6 +318,7 @@
   "answer": "56 dogs"
  },
  "youdo-6": {
+  "asks": {"n": 4, "2": "Share 18 blue into 6 groups. How many in each group?"},
   "goal": "We find: 3 ways that work.",
   "steps": [
    "Choose 6 groups.",
@@ -390,6 +391,7 @@
   }
  },
  "youdo-8": {
+  "asks": {"n": 4, "1": "Red is × 2. What must we do to blue?"},
   "goal": "We decide: is 2 to 3 the same as 4 to 5?",
   "steps": [
    "Red goes from 2 to 4: 2 × 2 = 4.",

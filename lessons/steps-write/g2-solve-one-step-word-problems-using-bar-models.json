@@ -1,5 +1,6 @@
 {
  "warm-3": {
+  "asks": {"n": 7, "0": "What is a vertex?"},
   "goal": "We find: how many vertices a pentagon has.",
   "steps": [
    "A pentagon has 5 straight sides.",
@@ -17,6 +18,7 @@
   "answer": "A pentagon has 5 vertices."
  },
  "warm-2": {
+  "asks": {"n": 3, "1": "Start at 25. Where do 25 and 10 and 5 take us?"},
   "goal": "We find: the total of 25 dh, 25 dh, 10 dh and 5 dh.",
   "steps": [
    "Start with the biggest coin: 25 dh.",
@@ -32,6 +34,7 @@
   "answer": "The total is 65 dirhams."
  },
  "pre-0": {
+  "asks": {"n": 4, "2": "How many numbers did we count from 6 to 10?"},
   "goal": "We find: the other part when the whole is 10 and one part is 6.",
   "steps": [
    "The whole is 10. One part is 6.",
@@ -48,6 +51,7 @@
   "answer": "The other part is 4."
  },
  "warm-1": {
+  "asks": {"n": 10, "6": "We have 360. What number comes next when we count ones?"},
   "goal": "We find: the number for 3 hundreds, 6 tens, 9 ones.",
   "steps": [
    "Hundreds: 3. Tens: 6. Ones: 9.",
@@ -288,6 +292,7 @@
   "answer": "35 + 20 = 55."
  },
  "pre-1": {
+  "asks": {"n": 4, "2": "We know the 2 parts. How do we find the whole?"},
   "goal": "We decide: add or subtract to find how many altogether?",
   "steps": [
    "Altogether means the whole.",
@@ -390,7 +395,7 @@
    "= 60 60 − 38 = 22"
   ],
   "answer": "38 + 22 = 60 60 − 38 = 22. Check: your 2 parts add to 60.",
-  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["38 + ? = 60 60 − 38 = ?"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["38 + ? = 60 60 − 38 = ?"]}], {"k": "own"}, {"k": "own"}, [{"k": "own", "marks": [["t", 213.66666666666666, 124.0, 38, "r", 32], ["t", 503.66666666666663, 124.0, 22, "r", 32]]}, {"k": "eq", "rows": ["38 + 22 = 60 60 − 38 = 22"]}]]}
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["38 + ? = 60 60 − 38 = ?"]}]]], "write": [[{"k": "own", "marks": [["t", 213.66666666666666, 124.0, 38, "r", 32]]}, {"k": "eq", "rows": ["38 + ? = 60 60 − 38 = ?"]}], [{"k": "own", "marks": [["t", 213.66666666666666, 124.0, 38, "r", 32], ["t", 503.66666666666663, 124.0, 22, "r", 32]]}, {"k": "eq", "rows": ["38 + ? = 60 60 − 38 = ?"]}], [{"k": "own", "marks": [["t", 213.66666666666666, 124.0, 38, "r", 32], ["t", 503.66666666666663, 124.0, 22, "r", 32], ["ring", 164.2, 94.1, 101.2, 58.6], ["ring", 453.6, 94.1, 101.2, 58.6]]}, {"k": "eq", "rows": ["38 + ? = 60 60 − 38 = ?"]}], [{"k": "own", "marks": [["t", 213.66666666666666, 124.0, 38, "r", 32], ["t", 503.66666666666663, 124.0, 22, "r", 32]]}, {"k": "eq", "rows": ["38 + 22 = 60 60 − 38 = 22"]}]]}
  },
  "youdo-1": {
   "goal": "We decide: does 56 − 31 = ? match the story?",
@@ -580,6 +585,7 @@
   "pic": {"fp": "1t9t6fb", "first": true, "make": [["Build the 14 boats that sailed away. Build the 32 boats that are left.", {"k": "gk", "p": [["row", ["b10", 0, 1, 4, {"lab": "14 sailed away"}], ["b10", 0, 3, 2, {"lab": "32 left"}], {"gap": 70}]]}], ["Put them together again. How many boats were there at first?", {"k": "gk", "p": [["b10", 0, 4, 6, {"lab": "? boats at first"}]]}]], "see": [["Read the story two times. Circle 14 and 32.", {"k": "story", "nums": ["14", "32"], "q": "How many boats were there at first?"}], ["Look at the bar. 14 sailed away. 32 are left.", {"k": "own", "marks": [["t", 52.7, 116, "sailed away", "r", 21], ["t", 212.7, 116, "left", "b", 21]], "crop": [0, 0, 328, 130]}], ["The top is all the boats at first. Add the parts: 14 + 32 = ?", [{"k": "own", "marks": [["t", 52.7, 116, "sailed away", "r", 21], ["t", 212.7, 116, "left", "b", 21]], "h": 230, "crop": [0, 0, 328, 130]}, {"k": "eq", "rows": ["14 + 32 = ?"]}]], ["So add in columns. Start with the ones. Write the number of boats.", {"k": "col", "op": "+", "rows": ["14", "32"], "ans": "?", "heads": true, "hi": [0]}]], "write": [{"k": "own", "marks": [["t", 52.7, 116, "sailed away", "r", 21], ["t", 212.7, 116, "left", "b", 21]], "crop": [0, 0, 328, 130]}, [{"k": "own", "marks": [["t", 52.7, 116, "sailed away", "r", 21], ["t", 212.7, 116, "left", "b", 21]], "h": 230, "crop": [0, 0, 328, 130]}, {"k": "eq", "rows": ["? − 14 = 32"]}], [{"k": "own", "marks": [["t", 52.7, 116, "sailed away", "r", 21], ["t", 212.7, 116, "left", "b", 21]], "h": 230, "crop": [0, 0, 328, 130]}, {"k": "eq", "rows": ["14 + 32 = ?"]}], {"k": "col", "op": "+", "rows": ["14", "32"], "ans": "_6", "heads": true, "hi": [0]}, {"k": "col", "op": "+", "rows": ["14", "32"], "ans": "46", "heads": true, "hi": [1]}, [{"k": "own", "marks": [["t", 52.7, 116, "sailed away", "r", 21], ["t", 212.7, 116, "left", "b", 21], ["fill", 140, 8, 48, 38, "w"], ["t", 164, 27, "46", "b", 42]], "h": 230, "crop": [0, 0, 328, 130]}, {"k": "eq", "rows": ["46 − 14 = 32"]}]]}
  },
  "youdo-10": {
+  "asks": {"n": 4, "2": "How do we find the difference between 25 and 40?"},
   "goal": "We find: 3 ways that work.",
   "steps": [
    "Pick 40 for Omar.",
@@ -595,6 +601,6 @@
    "40 − 25 = 15 more."
   ],
   "answer": "Omar 40. 40 − 25 = 15 more · Omar 52. 52 − 25 = 27 more · Omar 30. 30 − 25 = 5 more. Any number more than 25 works. Check: 25 + the difference.",
-  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["Omar 40. 40 − 25 = ? more."]}]], "write": [{"k": "eq", "rows": ["Omar 40. 40 − 25 = ? more."]}, {"k": "eq", "rows": ["Omar 40. 40 − 25 = ? more."]}, {"k": "eq", "rows": ["Omar 40. 40 − 25 = ? more."]}, {"k": "eq", "rows": ["Omar 40. 40 − 25 = 15 more.", "Omar 52. 52 − 25 = 27 more.", "Omar 30. 30 − 25 = 5 more."]}]}
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["Omar 40. 40 − 25 = ? more."]}]], "write": [{"k": "eq", "rows": ["Omar 40. 40 − 25 = ? more."]}, [{"k": "bar", "rows": [{"lab": "Noor", "parts": [[25, "25", "b"]]}, {"lab": "Omar", "parts": [[40, "40", "o"]]}]}, {"k": "eq", "rows": ["Omar 40. 40 − 25 = ? more."]}], [{"k": "bar", "rows": [{"lab": "Noor", "parts": [[25, "25", "b"], [15, "?", "y", "d"]]}, {"lab": "Omar", "parts": [[40, "40", "o"]]}]}, {"k": "eq", "rows": ["Omar 40. 40 − 25 = ? more."]}], [{"k": "bar", "rows": [{"lab": "Noor", "parts": [[25, "25", "b"], [15, "15 more", "y", "d"]]}, {"lab": "Omar", "parts": [[40, "40", "o"]]}]}, {"k": "eq", "rows": ["Omar 40. 40 − 25 = 15 more.", "Omar 52. 52 − 25 = 27 more.", "Omar 30. 30 − 25 = 5 more."]}]]}
  }
 }

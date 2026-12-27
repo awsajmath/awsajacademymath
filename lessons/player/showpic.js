@@ -1,7 +1,7 @@
 /* Show answer finishes the picture (Tim, 25 Dec): the hands on the clock, the bars, the lines that match, the shaded parts, and a red
    ring round the right choice. magic.js calls draw() when Show answer opens on a slide and clear() when it closes.
    The marks and choices are made ahead of time by lessons/_kit/show_pics/build_show_pics.js, one file for each grade:
-     showpic/<grade>.json = {lesson id: {key: {m: [marks], n: which picture (0), u: one line-width unit, more: [[picture, marks, unit]] for an exit ticket with 2 pictures, p: [right choices], x: [crossed out]}}}
+     showpic/<grade>.json = {lesson id: {key: {m: [marks], n: which picture (0), u: one line-width unit, more: [[picture, marks, unit]] for an exit ticket with 2 pictures, p: [right choices], x: [crossed out], w: [words on the writing lines]}}}
    The key is made from the slide's words, its answer, its choices and its pictures, so a changed slide shows no old marks:
    run the build again. Marks are in the picture's own viewBox units (the "own" marks of cpa_types.js, plus hand, hub and c). */
 'use strict';
@@ -10,6 +10,7 @@
   const C = { r: RED, b: '#1565C0', g: '#2E7D32', k: '#222', o: '#EF6C00', y: '#F2C300', p: '#6A1B9A', w: '#fff', n: '#222', m: '#777' };
   const PAINT = { r: '#D62828', b: '#2F6FD1', g: '#3F9B3A', y: '#F2C300', o: '#F28C28', p: '#7C4DBC' };
   const UI = '.answer, .kd, button, .pm, .ps-layer, .cpa-pill, .cpa-chips, .fbb, .ps-btn, .wansv, .bar, .badge, [data-mg]';
+  const DRAWN = 'path, rect, circle, ellipse, line, polygon, polyline, text, image, use';
   const pics = sec => [...sec.querySelectorAll('svg')].filter(v => !(v.parentElement && v.parentElement.closest('svg')) && !v.closest(UI));
   const choices = sec => [...sec.querySelectorAll('.spick, .sch')].filter(e => !e.closest('.answer'));
   // where each part of the pictures is, as a short code (colors are left out: Magic color changes them)
@@ -25,7 +26,7 @@
   }
 
   function svgOf(marks, u) {
-    let m = ''; const col = (c, d) => C[c] || d || RED;
+    let m = ''; const col = (c, d) => C[c] || (/^#/.test(c) ? c : d) || RED;   // a letter, or the slide's own color as #rrggbb (colors.json)
     // lines of one color drawn after each other (a shape colored in with many lines): all their white edges go under all of them
     let edge = '', ink = '', inkCol = ''; const flush = () => { m += edge + ink; edge = ink = inkCol = ''; };
     const seg = (d, stroke, w) => { if (stroke !== inkCol) flush(); inkCol = stroke; const p = (c, o, z) => `<path d="${d}" fill="none" stroke="${c}"${o} stroke-width="${z}" stroke-linecap="round" stroke-linejoin="round"/>`; edge += p('#fff', ' stroke-opacity=".85"', w + 3.5 * u); ink += p(stroke, '', w); return ''; };
@@ -58,6 +59,7 @@
       else if (t === 'arrow') { const A = Math.atan2(d - b, c - a), h = 14 * u; seg(`M${a} ${b}L${c} ${d}M${c - h * Math.cos(A - .5)} ${d - h * Math.sin(A - .5)}L${c} ${d}L${c - h * Math.cos(A + .5)} ${d - h * Math.sin(A + .5)}`, col(e), 5 * u); }
       else if (t === 'x') seg(`M${a} ${b}L${a + c} ${b + d}M${a + c} ${b}L${a} ${b + d}`, RED, 5 * u);
       else if (t === 'path') jump(a, col(b)) || seg(a, col(b), 6 * u);
+      else if (t === 'svg') m += a;       // a ready drawing, in the picture's own units (an object that moves, a second glass)
     }
     flush(); return m;
   }
@@ -92,21 +94,28 @@
         const v = all[n]; if (!v) continue;
         const g = document.createElementNS(NS, 'g'); g.setAttribute('data-mg', 'pic'); g.setAttribute('pointer-events', 'none'); g.innerHTML = svgOf(marks, u || 1);
         v.setAttribute('data-mg-over', JSON.stringify([v.getAttribute('style'), v.getAttribute('viewBox')])); v.style.overflow = 'visible'; v.appendChild(g);
+        // parts of the question's picture that the finished picture replaces: ['hide', place among its drawn parts, ...]
+        const parts = [...v.querySelectorAll(DRAWN)].filter(e => !e.closest('[data-mg]')); marks.forEach(q => q[0] === 'hide' && q.slice(1).forEach(i => parts[i] && parts[i].classList.add('mg-hid')));
         // a number that Show answer has just written in its box is not written twice (nor hidden under a white patch)
         const full = [...v.querySelectorAll('[data-mg-on]')].map(b => b.getBoundingClientRect()), inside = (x, y, b) => x > b.left && x < b.right && y > b.top && y < b.bottom, mid = e => { const r = e.getBoundingClientRect(); return [r.left + r.width / 2, r.top + r.height / 2]; };
+        // counters drawn in a box of a chart: the number that Show answer wrote in that box would sit behind them, so it goes and the counters keep theirs
+        const dots = [...g.querySelectorAll('circle')].map(mid); v.querySelectorAll('[data-mg-on]').forEach(b => { const r = b.getBoundingClientRect(); if (!b._mg || !dots.some(d => inside(...d, r))) return; [].concat(b._mg).forEach(e => { e.style.display = 'none'; }); full.splice(full.findIndex(f => f.left === r.left && f.top === r.top), 1); });
         const T = [...g.querySelectorAll('text')], white = [...g.querySelectorAll('rect[fill="#fff"][fill-opacity="1"]')];
         full.forEach(b => { const t = T.filter(e => e.isConnected && inside(...mid(e), b)), w = white.filter(e => e.isConnected && inside((b.left + b.right) / 2, (b.top + b.bottom) / 2, e.getBoundingClientRect())); if (!t.length) w.forEach(e => e.remove()); else if (!w.length) t.forEach(e => e.remove()); });
         fit(sec, v, g);
       }
     }
+    // the words on the writing lines ("because ____"), in order
+    const lines = [...sec.querySelectorAll('.wline')].filter(e => !e.closest('.answer')); (d.w || []).forEach((w, i) => { if (!w || !lines[i] || lines[i].firstChild) return; const s = document.createElement('span'); s.className = 'mg-word'; s.setAttribute('data-mg', 'word'); s.textContent = w; lines[i].appendChild(s); });
     const ch = choices(sec);
     (d.p || []).forEach(i => ch[i] && ch[i].classList.add('mg-pick')); (d.x || []).forEach(i => ch[i] && ch[i].classList.add('mg-out'));
     return true;
   }
   function clear(root) {
-    root.querySelectorAll('g[data-mg="pic"]').forEach(g => g.remove());
+    root.querySelectorAll('.mg-hid').forEach(e => e.classList.remove('mg-hid'));
+    root.querySelectorAll('g[data-mg="pic"], .mg-word').forEach(g => g.remove());
     root.querySelectorAll('svg[data-mg-over]').forEach(v => { const [st, vb] = JSON.parse(v.getAttribute('data-mg-over')); [['style', st], ['viewBox', vb]].forEach(([k, x]) => x == null ? v.removeAttribute(k) : v.setAttribute(k, x)); v.removeAttribute('data-mg-over'); });
     root.querySelectorAll('.mg-out').forEach(x => x.classList.remove('mg-out'));
   }
-  window.AwsajShowPic = { draw, clear, hash, pics, choices, svgOf, ready, data: () => DATA };
+  window.AwsajShowPic = { DRAWN, draw, clear, hash, pics, choices, svgOf, ready, data: () => DATA };
 })();

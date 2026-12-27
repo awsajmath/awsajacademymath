@@ -1,6 +1,7 @@
 // ELL box in the Support tab (Tim, 22 Dec; guide3.js echoLine): on every problem the box shows the Class echo with its answers
 // filled in (Tim, 22 Dec), never the raw script, before and after Show answer.
 //   node lessons/_kit/handoff/team/tests/ell_box_test.js PORT [slug ...]     (python3 -m http.server PORT from the repo root)
+require('./teacher_view.js');
 const PW = ['/opt/node22/lib/node_modules/playwright', '/opt/node-tools/node_modules/playwright', 'playwright'].find(p => { try { require.resolve(p); return true; } catch (e) { return false; } });
 const { chromium } = require(PW);
 const [PORT, ...A] = process.argv.slice(2);

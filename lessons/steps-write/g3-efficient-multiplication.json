@@ -1,5 +1,6 @@
 {
  "warm-2": {
+  "asks": {"n": 3, "1": "How many dirhams do the coins make?"},
   "goal": "We find: the total of QR 5, QR 1, 25 dh and 25 dh.",
   "steps": [
    "Count on the notes: QR 5, QR 6.",
@@ -16,6 +17,7 @@
   "answer": "The total is QR 6 and 50 dh."
  },
  "warm-1": {
+  "asks": {"n": 3, "1": "Which column is the 6 in?"},
   "goal": "We find: the value of the 6 in 615.",
   "steps": [
    "Find the 6 in 615.",
@@ -128,7 +130,118 @@
    "2 × 6 = 12.",
    "30 + 12 = 42."
   ],
-  "answer": "5 × 6 = 30, 2 × 6 = 12, 30 + 12 = 42."
+  "answer": "5 × 6 = 30, 2 × 6 = 12, 30 + 12 = 42.",
+  "pic": {
+   "first": true,
+   "make": [
+    [
+     "Make 7 rows of 6 counters.",
+     {
+      "k": "arr",
+      "r": 7,
+      "c": 6,
+      "side": "7",
+      "top": "6"
+     }
+    ]
+   ],
+   "see": [
+    [
+     "7 rows of 6.",
+     {
+      "k": "arr",
+      "r": 7,
+      "c": 6,
+      "side": "7",
+      "top": "6"
+     }
+    ],
+    [
+     "Split 7 rows into 5 rows and 2 rows.",
+     [
+      {
+       "k": "arr",
+       "r": 5,
+       "c": 6,
+       "side": "5",
+       "top": "6"
+      },
+      {
+       "k": "arr",
+       "r": 2,
+       "c": 6,
+       "side": "2",
+       "c1": "b"
+      }
+     ]
+    ]
+   ],
+   "write": [
+    [
+     {
+      "k": "arr",
+      "r": 5,
+      "c": 6,
+      "side": "5",
+      "top": "6"
+     },
+     {
+      "k": "arr",
+      "r": 2,
+      "c": 6,
+      "side": "2",
+      "c1": "b"
+     }
+    ],
+    {
+     "k": "arr",
+     "r": 5,
+     "c": 6,
+     "side": "5",
+     "top": "6"
+    },
+    {
+     "k": "arr",
+     "r": 2,
+     "c": 6,
+     "side": "2",
+     "top": "6",
+     "c1": "b"
+    },
+    [
+     {
+      "k": "arr",
+      "r": 5,
+      "c": 6,
+      "side": "5",
+      "top": "6"
+     },
+     {
+      "k": "arr",
+      "r": 2,
+      "c": 6,
+      "side": "2",
+      "c1": "b"
+     }
+    ],
+    [
+     {
+      "k": "arr",
+      "r": 5,
+      "c": 6,
+      "side": "5",
+      "top": "6"
+     },
+     {
+      "k": "arr",
+      "r": 2,
+      "c": 6,
+      "side": "2",
+      "c1": "b"
+     }
+    ]
+   ]
+  }
  },
  "wedo-1": {
   "goal": "We find: 4 × 9. We use 4 × 10.",
@@ -228,6 +341,7 @@
   "answer": "50 + 30 = 80 and 8 × 10 = 80. I like halve and double because it is one easy step (either way, with a reason)."
  },
  "warm-3": {
+  "asks": {"n": 4, "1": "Which hour has the short hand just gone past?"},
   "goal": "We find: what time the clock shows.",
   "steps": [
    "Count in 5s from 12 to the long hand: 5, 10.",

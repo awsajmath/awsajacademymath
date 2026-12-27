@@ -94,7 +94,7 @@
   function show(id) { words(() => { const a = area(id) || here()[0]; start({ a, kind: 'show', name: nameOf(a), steps: a.see.map(s => ({ t: s[0], d: s[1], sel: s[2] })) }); }); }
   function job(id, n, i) {
     words(() => { const a = area(id), j = a && a.jobs[n]; if (!j) return;
-      start({ a, kind: 'job', n, name: j[0], steps: j[1].map(s => ({ t: j[0], d: s[0], sel: s[1], press: s[2] === 'press' || s[2] === 'go', go: s[2] === 'go' })) }, i); });
+      start({ a, kind: 'job', n, name: j[0], steps: (typeof j[1] === 'function' ? j[1](find) : j[1]).map(s => ({ t: j[0], d: s[0], sel: s[1], press: s[2] === 'press' || s[2] === 'go', go: s[2] === 'go' })) }, i); });
   }
   function start(r, i) {
     close(true); run = r; r.i = i || 0; r.el = null;
@@ -142,27 +142,37 @@
   function step(d) {
     const j = run.i + d; if (j < 0) return;
     if (j >= run.steps.length) return close();
-    run.i = j; draw();
+    run.i = j; run.did = null; draw();
   }
   // while the light is on, only Help and the lit button can be pressed; pressing the lit button does it, then goes on
+  // A press made by the page's own code goes through: many buttons (Next, Show answer) press an older, hidden button.
+  // A tab works on pointerup and may send no click of its own: a press that began and ended on the lit button counts.
+  let began = null;
+  // the lit button was pressed: it does its own job first, then Help goes on (or closes after the last step)
+  function done(s) {
+    const r = run, i = r.i, last = i === r.steps.length - 1; if (r.did === i) return; r.did = i;
+    if (s.go && !last) { try { sessionStorage.setItem(RUN, JSON.stringify({ a: r.a.id, n: r.n, i: i + 1, t: Date.now() })); } catch (x) { } }
+    r.t = setTimeout(() => { if (run === r && r.i === i) { if (last) close(true); else step(1); } }, last ? 80 : 350);
+  }
+  const inside = (e, r) => e.clientX >= r.left && e.clientX <= r.right && e.clientY >= r.top && e.clientY <= r.bottom;
   function guard(e) {
     const path = e.composedPath ? e.composedPath() : [e.target], ask = path.find(x => x.dataset && x.dataset.help != null);
+    if (run && !e.isTrusted && !path.includes(box) && !ask) return;
     // a press in Help, or on a Help button, is for Help only: a menu or a window under it stays open
-    if ((box && path.includes(box)) || (ask && !run)) { e.stopImmediatePropagation(); if (e.type === 'click') pressed(e, ask); return; }
+    if ((box && path.includes(box)) || (ask && !run)) { if (e.type === 'pointerup') return; e.stopImmediatePropagation(); if (e.type === 'click') pressed(e, ask); return; }
     if (!run || !box) return;
-    const s = run.steps[run.i], hit = run.el && path.includes(run.el);
+    const s = run.steps[run.i], on = !!run.el && path.includes(run.el);
+    if (e.type === 'pointerdown') began = on ? { r: run.el.getBoundingClientRect() } : null;
+    const hit = on || (/^(pointerup|click)$/.test(e.type) && !!began && inside(e, began.r));
+    if (e.type === 'pointerup') { if (hit && began && s.press) done(s); return; }
     if (hit && s.press) {
-      if (e.type !== 'click') return;
-      const r = run, i = r.i, last = i === r.steps.length - 1;
-      if (s.go && !last) { try { sessionStorage.setItem(RUN, JSON.stringify({ a: r.a.id, n: r.n, i: i + 1, t: Date.now() })); } catch (x) { } }
-      if (last) { setTimeout(() => { if (run === r) close(true); }, 0); return; }
-      r.t = setTimeout(() => { if (run === r && r.i === i) step(1); }, 350);
+      if (e.type === 'click') done(s);
       return;
     }
     e.preventDefault(); e.stopPropagation(); if (e.stopImmediatePropagation) e.stopImmediatePropagation();
     if (e.type === 'click') { const c = box.querySelector('.ah-card'); c.classList.remove('nudge'); void c.offsetWidth; c.classList.add('nudge'); }
   }
-  ['pointerdown', 'mousedown', 'touchstart', 'click'].forEach(t => window.addEventListener(t, guard, { capture: true, passive: false }));
+  ['pointerdown', 'mousedown', 'touchstart', 'pointerup', 'click'].forEach(t => window.addEventListener(t, guard, { capture: true, passive: false }));
 
   /* ---------- how the curriculum works: the story (6 steps), and the map */
   let cur = 0;
@@ -194,7 +204,7 @@
   function go(to) {
     close(true);
     if (typeof to === 'object') { try { localStorage.setItem('awsaj_route', JSON.stringify(to.route)); sessionStorage.setItem('awsajSeen', '1'); } catch (e) { } location.href = BASE + 'index.html'; }
-    else if (to === 'lesson') { if (inPlayer()) return show('lesson'); try { sessionStorage.setItem(RUN, JSON.stringify({ a: 'lesson', show: 1, t: Date.now() })); } catch (e) { } location.href = BASE + W.CURR.sample; }
+    else if (to === 'lesson') { if (inPlayer()) return show(document.documentElement.classList.contains('cu-on') ? 'catchlesson' : 'lesson'); try { sessionStorage.setItem(RUN, JSON.stringify({ a: 'lesson', show: 1, t: Date.now() })); } catch (e) { } location.href = BASE + W.CURR.sample; }
     else location.href = BASE + to;
   }
 
@@ -230,7 +240,7 @@
   const SPOTS = [
     ['.prp-h > .prp-x', 'print'], ['.asg-h > .asg-x', 'assign'], ['.wkr-x', 'weekready'],
     ['.rh > .rx', 'resources'], ['.nph > .npx', 'print-lesson'], ['#stPanel .st-h > [data-st-act="setup"]', 'stations'],
-    ['.ps-layer .ps-x', 'steps'], ['.fe-x[data-fe="close"]', 'finish'], ['.sh-h > [data-x]', 'settings-lesson'], ['.np-top > .np-x', 'nowriting'],
+    ['.ps-layer .ps-x', 'steps'], ['.fe-grp > .fe-x', 'groupend'], ['.fe-x[data-fe="close"]', 'finish'], ['#cuEnd .cu-x', 'catchend'], ['.sh-h > [data-x]', 'settings-lesson'], ['.np-top > .np-x', 'nowriting'],
     ['.hm2-sbar > .mono', 'setup'], ['#maSetup .hm-x', 'settings'], ['.sp-h > .sp-x', 'standard'], ['.ch-h > .ch-x', 'challenge'], ['.gp-h > .gp-x', 'grouplesson'], ['.mr-h > .mr-x', 'moreresources'],
     ['.pwl-ph > .pwl-x', 'lessonlinks'], ['.tm-h > [data-tm="close"]', 'corrections'], ['.wwb-n > .wwb-x', 'whereweare'], ['.bd-top > .bd-pages', 'board'], ['.shh > .sx', 'lesson']];
   function spots() {

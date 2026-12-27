@@ -1,5 +1,6 @@
 {
  "pre-1": {
+  "asks": {"n": 3, "1": "What does the top number of the fraction count?"},
   "goal": "We find: the fraction when 4 of 10 equal parts are shaded.",
   "steps": [
    "10 equal parts: each part is 1 tenth.",
@@ -61,6 +62,7 @@
   "answer": "2 tenths and 6 hundredths. 26/100 is shaded."
  },
  "wedo-0": {
+  "asks": {"n": 4, "3": "How many beads are on the left? How many on the right?"},
   "goal": "We find: the fractions on the left and the right of the Rekenrek.",
   "steps": [
    "The Rekenrek has 100 beads: each bead is 1 hundredth.",
@@ -78,6 +80,7 @@
   "note": "The numbers are only in the picture; they are taken from the guide and key."
  },
  "wedo-1": {
+  "asks": {"n": 4, "2": "1⁄100 is 1 small square. How many squares is 1⁄10?"},
   "goal": "We decide: is Badr right that 1/100 is greater than 1/10?",
   "steps": [
    "More equal parts make each part smaller.",
@@ -108,6 +111,7 @@
   }
  },
  "wedo-2": {
+  "asks": {"n": 5, "2": "How many squares is 6⁄100? Is it equal to 6 tenths?"},
   "goal": "We decide: which are equal to 6 tenths?",
   "steps": [
    "6 tenths is 6 columns: 60 small squares.",
@@ -125,6 +129,7 @@
   "keep": [0, 1, 2, 3, [{"k": "gk", "p": [["opt", [["6/10", "now"], ["60/100", "now"], ["6/100", "dim"], ["60 hundredths", "now"]], {}]]}, {"k": "sq100", "n": [60, 60, 60], "names": ["6/10", "60/100", "60 hundredths"]}]]
  },
  "youdo-0": {
+  "asks": {"n": 4, "3": "How many of the 100 squares are shaded?"},
   "goal": "We find: the fraction that is shaded.",
   "steps": [
    "Count the full columns in 10s: 10, 20.",
@@ -142,6 +147,7 @@
   "note": "The numbers are only in the picture; they are taken from the guide and key."
  },
  "youdo-1": {
+  "asks": {"n": 4, "2": "40 squares are shaded. How many more make 45?"},
   "goal": "We find: 45/100 on the hundred square.",
   "steps": [
    "45/100 is 45 small squares.",
@@ -204,6 +210,7 @@
   }
  },
  "exit-0": {
+  "asks": {"n": 4, "3": "How many of the 100 squares are shaded?"},
   "boxes": ["7", "100"],
   "goal": "We find: the fraction that is shaded.",
   "steps": [
@@ -236,6 +243,7 @@
   "answer": "8 hundredths = 8/100 and 65 hundredths = 65/100."
  },
  "youdo-4": {
+  "asks": {"n": 4, "1": "How many tenths are 5 full columns?"},
   "goal": "We find: 57/100 as tenths and hundredths.",
   "steps": [
    "57/100 is 57 small squares.",
@@ -267,6 +275,7 @@
   "fill": ["5", "7"]
  },
  "youdo-5": {
+  "asks": {"n": 4, "1": "Which is greater: 1 square or 1 column?"},
   "goal": "We decide: is each one true or false?",
   "steps": [
    "4/10 is 4 columns: 40 squares. 4/10 = 40/100: True.",
@@ -283,6 +292,7 @@
   "keep": [0, 1, 2, {"k": "gk", "p": [["tbl", [["", "True or False?"], ["4/10 = 40/100", "True"], ["1/100 is greater than 1/10", "False"], ["25/100 = 2/10 + 5/100", "True"]], {"hl": [[1, 1], [2, 1], [3, 1]]}]]}]
  },
  "youdo-7": {
+  "asks": {"n": 4, "2": "After the exchange, how many tenths and hundredths are there?"},
   "goal": "We find: 3 ways that work.",
   "steps": [
    "6 tenths are 60 hundredths. 8 more make 68.",
@@ -316,6 +326,7 @@
   "answer": "3/10 = 30/100 and 20/100 = 2/10."
  },
  "pre-0": {
+  "asks": {"n": 3, "2": "All 10 tenths are shaded. How many whole bars is that?"},
   "goal": "We find: how many wholes 10 tenths make.",
   "steps": [
    "Each tenth is 1 of 10 equal parts of a bar.",
@@ -391,6 +402,7 @@
   "answer": "6 tenths, 7 tenths, 8 tenths."
  },
  "youdo-8": {
+  "asks": {"n": 5, "1": "How many squares is 90⁄100? How many is 9⁄100?"},
   "goal": "We decide: which are equal to 9 tenths?",
   "steps": [
    "9 tenths is 9 columns: 90 small squares.",
@@ -408,6 +420,7 @@
   "keep": [0, 1, 2, 3, [{"k": "gk", "p": [["opt", [["90/100", "now"], ["9/100", "dim"], ["90 hundredths", "now"], ["9/10", "now"]], {}]]}, {"k": "sq100", "n": [90, 90, 90], "names": ["90/100", "90 hundredths", "9/10"]}]]
  },
  "youdo-9": {
+  "asks": {"n": 4, "2": "Which number is between 30 and 40?"},
   "goal": "We find: an answer that works.",
   "steps": [
    "3 tenths = 30 hundredths.",
@@ -421,6 +434,6 @@
    "3/10 < 35/100 < 4/10"
   ],
   "answer": "3/10 < 35/100 < 4/10 · 3/10 < 32/100 < 4/10 · 3/10 < 39/100 < 4/10. Any number from 31 to 39 works.",
-  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["3/10 < ?/100 < 4/10"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["3/10 < ?/100 < 4/10"]}], [{"k": "own"}, {"k": "eq", "rows": ["3/10 < ?/100 < 4/10"]}], {"k": "own"}, [{"k": "own", "marks": [["fill", 155.0, 3.0, 33.0, 33.0, "b"], ["fill", 155.0, 36.0, 33.0, 33.0, "b"], ["fill", 155.0, 69.0, 33.0, 33.0, "b"], ["fill", 155.0, 102.0, 33.0, 33.0, "b"], ["fill", 155.0, 135.0, 33.0, 33.0, "b"], ["fill", 155.0, 168.0, 33.0, 33.0, "b"], ["fill", 155.0, 201.0, 33.0, 33.0, "b"], ["fill", 155.0, 234.0, 33.0, 33.0, "b"], ["fill", 155.0, 267.0, 33.0, 33.0, "b"], ["fill", 155.0, 300.0, 33.0, 33.0, "b"], ["fill", 188.0, 3.0, 33.0, 33.0, "b"], ["fill", 188.0, 36.0, 33.0, 33.0, "b"], ["fill", 188.0, 69.0, 33.0, 33.0, "b"], ["fill", 188.0, 102.0, 33.0, 33.0, "b"], ["fill", 188.0, 135.0, 33.0, 33.0, "b"], ["fill", 188.0, 168.0, 33.0, 33.0, "b"], ["fill", 188.0, 201.0, 33.0, 33.0, "b"], ["fill", 188.0, 234.0, 33.0, 33.0, "b"], ["fill", 188.0, 267.0, 33.0, 33.0, "b"], ["fill", 188.0, 300.0, 33.0, 33.0, "b"], ["fill", 221.0, 3.0, 33.0, 33.0, "b"], ["fill", 221.0, 36.0, 33.0, 33.0, "b"], ["fill", 221.0, 69.0, 33.0, 33.0, "b"], ["fill", 221.0, 102.0, 33.0, 33.0, "b"], ["fill", 221.0, 135.0, 33.0, 33.0, "b"], ["fill", 221.0, 168.0, 33.0, 33.0, "b"], ["fill", 221.0, 201.0, 33.0, 33.0, "b"], ["fill", 221.0, 234.0, 33.0, 33.0, "b"], ["fill", 221.0, 267.0, 33.0, 33.0, "b"], ["fill", 221.0, 300.0, 33.0, 33.0, "b"], ["fill", 254.0, 3.0, 33.0, 33.0, "b"], ["fill", 254.0, 36.0, 33.0, 33.0, "b"], ["fill", 254.0, 69.0, 33.0, 33.0, "b"], ["fill", 254.0, 102.0, 33.0, 33.0, "b"], ["fill", 254.0, 135.0, 33.0, 33.0, "b"]]}, {"k": "eq", "rows": ["3/10 < 35/100 < 4/10", "3/10 < 32/100 < 4/10", "3/10 < 39/100 < 4/10"]}]]}
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["3/10 < ?/100 < 4/10"]}]]], "write": [[{"k": "own", "marks": [["path", "M154.4 2.8h99.4v330.2h-99.4z", "b"], ["t", 395.9, 167.9, "30", "k", 30]]}, {"k": "eq", "rows": ["3/10 < ?/100 < 4/10"]}], [{"k": "own", "marks": [["path", "M154.4 2.8h132.1v330.2h-132.1z", "b"], ["t", 395.9, 167.9, "40", "k", 30]]}, {"k": "eq", "rows": ["3/10 < ?/100 < 4/10"]}], [{"k": "own", "marks": [["path", "M154.4 2.8h99.4v330.2h-99.4z", "b"], ["path", "M154.4 2.8h132.1v330.2h-132.1z", "b"], ["t", 390.6, 167.9, "30 < 35 < 40", "k", 30]]}, {"k": "eq", "rows": ["3/10 < ?/100 < 4/10"]}], [{"k": "own", "marks": [["fill", 155.0, 3.0, 33.0, 33.0, "b"], ["fill", 155.0, 36.0, 33.0, 33.0, "b"], ["fill", 155.0, 69.0, 33.0, 33.0, "b"], ["fill", 155.0, 102.0, 33.0, 33.0, "b"], ["fill", 155.0, 135.0, 33.0, 33.0, "b"], ["fill", 155.0, 168.0, 33.0, 33.0, "b"], ["fill", 155.0, 201.0, 33.0, 33.0, "b"], ["fill", 155.0, 234.0, 33.0, 33.0, "b"], ["fill", 155.0, 267.0, 33.0, 33.0, "b"], ["fill", 155.0, 300.0, 33.0, 33.0, "b"], ["fill", 188.0, 3.0, 33.0, 33.0, "b"], ["fill", 188.0, 36.0, 33.0, 33.0, "b"], ["fill", 188.0, 69.0, 33.0, 33.0, "b"], ["fill", 188.0, 102.0, 33.0, 33.0, "b"], ["fill", 188.0, 135.0, 33.0, 33.0, "b"], ["fill", 188.0, 168.0, 33.0, 33.0, "b"], ["fill", 188.0, 201.0, 33.0, 33.0, "b"], ["fill", 188.0, 234.0, 33.0, 33.0, "b"], ["fill", 188.0, 267.0, 33.0, 33.0, "b"], ["fill", 188.0, 300.0, 33.0, 33.0, "b"], ["fill", 221.0, 3.0, 33.0, 33.0, "b"], ["fill", 221.0, 36.0, 33.0, 33.0, "b"], ["fill", 221.0, 69.0, 33.0, 33.0, "b"], ["fill", 221.0, 102.0, 33.0, 33.0, "b"], ["fill", 221.0, 135.0, 33.0, 33.0, "b"], ["fill", 221.0, 168.0, 33.0, 33.0, "b"], ["fill", 221.0, 201.0, 33.0, 33.0, "b"], ["fill", 221.0, 234.0, 33.0, 33.0, "b"], ["fill", 221.0, 267.0, 33.0, 33.0, "b"], ["fill", 221.0, 300.0, 33.0, 33.0, "b"], ["fill", 254.0, 3.0, 33.0, 33.0, "b"], ["fill", 254.0, 36.0, 33.0, 33.0, "b"], ["fill", 254.0, 69.0, 33.0, 33.0, "b"], ["fill", 254.0, 102.0, 33.0, 33.0, "b"], ["fill", 254.0, 135.0, 33.0, 33.0, "b"]]}, {"k": "eq", "rows": ["3/10 < 35/100 < 4/10", "3/10 < 32/100 < 4/10", "3/10 < 39/100 < 4/10"]}]]}
  }
 }

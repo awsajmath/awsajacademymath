@@ -1,5 +1,6 @@
 {
  "warm-1": {
+  "asks": {"n": 3, "2": "Which shapes have no corners?"},
   "goal": "We find: the shapes that are circles.",
   "steps": [
    "Look at the 3 shapes.",
@@ -50,6 +51,7 @@
   }
  },
  "warm-2": {
+  "asks": {"n": 3, "1": "Where is \"under the table\"?"},
   "goal": "We find: the ball under the table.",
   "steps": [
    "Look at the 2 pictures.",
@@ -150,6 +152,7 @@
   }
  },
  "ido-0": {
+  "asks": {"n": 3, "2": "What do 2 and 2 make?"},
   "goal": "We find: how many dots we see at once.",
   "steps": [
    "Look at the dots. Do not count.",
@@ -175,6 +178,7 @@
   }
  },
  "ido-1": {
+  "asks": {"n": 3, "2": "What do 2 and 3 make?"},
   "goal": "We find: how many dots we see at once.",
   "steps": [
    "Look at the dots. Do not count.",
@@ -200,6 +204,7 @@
   }
  },
  "wedo-0": {
+  "asks": {"n": 3, "2": "2 and 2 is how many dots?"},
   "goal": "We find: how many dots we see at once.",
   "steps": [
    "Look at the new plate of dots.",
@@ -225,6 +230,7 @@
   }
  },
  "wedo-1": {
+  "asks": {"n": 3, "2": "What do 3 and 1 make?"},
   "goal": "We find: how many dots we see at once.",
   "steps": [
    "Look at the dots. Do not count.",
@@ -250,6 +256,7 @@
   }
  },
  "wedo-2": {
+  "asks": {"n": 3, "2": "How many dots are there in all?"},
   "goal": "We find: how many dots we see at once.",
   "steps": [
    "Look at the dots. Do not count.",
@@ -302,6 +309,7 @@
   }
  },
  "wedo-4": {
+  "asks": {"n": 3, "2": "3 and 1 more is how many?"},
   "goal": "We find: which number to throw the beanbag on.",
   "steps": [
    "Look at the dots. Do not count.",
@@ -327,6 +335,7 @@
   }
  },
  "youdo-0": {
+  "asks": {"n": 3, "2": "Which plate has 4 dots?"},
   "goal": "We find: the plate with 4 dots.",
   "steps": [
    "Look at the 3 plates of dots.",
@@ -352,6 +361,7 @@
   }
  },
  "exit-0": {
+  "asks": {"n": 4, "3": "How many dots are on each plate?"},
   "goal": "We find: how many dots are on each plate.",
   "steps": [
    "Look at the dots on each plate.",
@@ -379,6 +389,7 @@
   }
  },
  "youdo-1": {
+  "asks": {"n": 3, "2": "Which plate has 5: left or right?"},
   "goal": "We find: the plate with 5 dots.",
   "steps": [
    "Look at the 2 plates of dots.",
@@ -404,6 +415,7 @@
   }
  },
  "youdo-2": {
+  "asks": {"n": 3, "2": "Which plate has 4: left or right?"},
   "goal": "We find: the plate with 4 dots.",
   "steps": [
    "Look at the 2 plates of dots.",
@@ -456,6 +468,7 @@
   }
  },
  "youdo-4": {
+  "asks": {"n": 3, "2": "Which plates both have 5 dots?"},
   "goal": "We find: the 2 plates with 5 dots.",
   "steps": [
    "Look at the 3 plates of dots.",
@@ -507,6 +520,7 @@
   "note": "Any 5 dots are right. Dots in small groups (2 and 3) are easiest to see at once."
  },
  "youdo-6": {
+  "asks": {"n": 4, "1": "How else can we draw 4 dots?"},
   "goal": "We find: one that works.",
   "steps": [
    "Draw 4 dots in a square, like a dice.",
@@ -521,6 +535,6 @@
    "Both plates show 4."
   ],
   "answer": "Both plates show 4. 3 dots and 1 more dot also works.",
-  "pic": {"first": true, "see": [], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, {"k": "own", "marks": [["paint", "M99 92a19 19 0 1 0 38 0a19 19 0 1 0 -38 0z", "r"], ["paint", "M183 92a19 19 0 1 0 38 0a19 19 0 1 0 -38 0z", "r"], ["paint", "M99 176a19 19 0 1 0 38 0a19 19 0 1 0 -38 0z", "r"], ["paint", "M183 176a19 19 0 1 0 38 0a19 19 0 1 0 -38 0z", "r"], ["paint", "M386 134a19 19 0 1 0 38 0a19 19 0 1 0 -38 0z", "r"], ["paint", "M436 134a19 19 0 1 0 38 0a19 19 0 1 0 -38 0z", "r"], ["paint", "M486 134a19 19 0 1 0 38 0a19 19 0 1 0 -38 0z", "r"], ["paint", "M536 134a19 19 0 1 0 38 0a19 19 0 1 0 -38 0z", "r"]]}]}
+  "pic": {"first": true, "see": [], "write": [{"k": "own", "marks": [["paint", "M99 92a19 19 0 1 0 38 0a19 19 0 1 0 -38 0z", "r"], ["paint", "M183 92a19 19 0 1 0 38 0a19 19 0 1 0 -38 0z", "r"], ["paint", "M99 176a19 19 0 1 0 38 0a19 19 0 1 0 -38 0z", "r"], ["paint", "M183 176a19 19 0 1 0 38 0a19 19 0 1 0 -38 0z", "r"]]}, {"k": "own", "marks": [["paint", "M99 92a19 19 0 1 0 38 0a19 19 0 1 0 -38 0z", "r"], ["paint", "M183 92a19 19 0 1 0 38 0a19 19 0 1 0 -38 0z", "r"], ["paint", "M99 176a19 19 0 1 0 38 0a19 19 0 1 0 -38 0z", "r"], ["paint", "M183 176a19 19 0 1 0 38 0a19 19 0 1 0 -38 0z", "r"], ["paint", "M386 134a19 19 0 1 0 38 0a19 19 0 1 0 -38 0z", "r"], ["paint", "M436 134a19 19 0 1 0 38 0a19 19 0 1 0 -38 0z", "r"], ["paint", "M486 134a19 19 0 1 0 38 0a19 19 0 1 0 -38 0z", "r"], ["paint", "M536 134a19 19 0 1 0 38 0a19 19 0 1 0 -38 0z", "r"]]}, {"k": "own", "marks": [["paint", "M99 92a19 19 0 1 0 38 0a19 19 0 1 0 -38 0z", "r"], ["paint", "M183 92a19 19 0 1 0 38 0a19 19 0 1 0 -38 0z", "r"], ["paint", "M99 176a19 19 0 1 0 38 0a19 19 0 1 0 -38 0z", "r"], ["paint", "M183 176a19 19 0 1 0 38 0a19 19 0 1 0 -38 0z", "r"], ["paint", "M386 134a19 19 0 1 0 38 0a19 19 0 1 0 -38 0z", "r"], ["paint", "M436 134a19 19 0 1 0 38 0a19 19 0 1 0 -38 0z", "r"], ["paint", "M486 134a19 19 0 1 0 38 0a19 19 0 1 0 -38 0z", "r"], ["paint", "M536 134a19 19 0 1 0 38 0a19 19 0 1 0 -38 0z", "r"]]}, {"k": "own", "marks": [["paint", "M99 92a19 19 0 1 0 38 0a19 19 0 1 0 -38 0z", "r"], ["paint", "M183 92a19 19 0 1 0 38 0a19 19 0 1 0 -38 0z", "r"], ["paint", "M99 176a19 19 0 1 0 38 0a19 19 0 1 0 -38 0z", "r"], ["paint", "M183 176a19 19 0 1 0 38 0a19 19 0 1 0 -38 0z", "r"], ["paint", "M386 134a19 19 0 1 0 38 0a19 19 0 1 0 -38 0z", "r"], ["paint", "M436 134a19 19 0 1 0 38 0a19 19 0 1 0 -38 0z", "r"], ["paint", "M486 134a19 19 0 1 0 38 0a19 19 0 1 0 -38 0z", "r"], ["paint", "M536 134a19 19 0 1 0 38 0a19 19 0 1 0 -38 0z", "r"]]}]}
  }
 }

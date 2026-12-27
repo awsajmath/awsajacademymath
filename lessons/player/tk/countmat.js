@@ -82,7 +82,8 @@
       const n = clamp(int(cfg.n, Object.keys(cfg).length ? 7 : 7), 0, 30), lay = LAYS.includes(cfg.layout) ? cfg.layout : 'line';
       const it = Array.from({ length: n }, (_, i) => ({ id: i, n: 0 }));
       const tg = cfg.target != null ? clamp(int(cfg.target, 0), 0, 30) : null;
-      return { it, nid: n, kraw: String(cfg.kind || 'counter'), kind: P1.kindOf(cfg.kind), lay, seed: 7, from: clamp(int(cfg.start_from, 0), 0, 100), target: tg,
+      const kr = String(!cfg.kind || cfg.kind === 'counter' ? (window.AwsajSlide && window.AwsajSlide.oneKind(n)) || 'counter' : cfg.kind);      // no picture named: the slide's
+      return { it, nid: n, kraw: kr, kind: P1.kindOf(kr), lay, seed: 7, from: clamp(int(cfg.start_from, 0), 0, 100), target: tg,
         done: cfg.done_side === true, speak: cfg.speak !== false, track: cfg.track === true, hide: false, rev: {} };
     },
     fix(ctx) { const s = ctx.s; if (!Array.isArray(s.it)) s.it = []; s.nid = Math.max(s.nid || 0, ...s.it.map(x => x.id + 1), 0); },

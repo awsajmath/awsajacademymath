@@ -228,11 +228,11 @@
   },
   {
    "n": 26,
-   "say": "5 equal parts: A is at 2 fifths.",
-   "ask": "How many equal parts will your line have?",
+   "say": "Count the intervals, not the lines.",
+   "ask": "How many equal parts do the lines make?",
    "look_for": {
-    "right": "A = 2/3 · A = 2/5 · A = 2/10. Any denominator that is 3 or more.",
-    "mistake": "Writes 2 halves. That is 1, not inside."
+    "right": "3 lines inside: each interval is 1/4 · 4 lines inside: each interval is 1/5. The number of parts is always 1 more than the lines.",
+    "mistake": "Writes 1 third for 3 lines. Counts lines, not parts."
    }
   }
  ]

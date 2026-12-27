@@ -1,6 +1,7 @@
 // Answer slides start hidden (Tim 23 Dec): Warm-up answers, Check answers and You Do answers show no answer (green line, red
 // box digits) on arrival, forward, by a jump or coming back. Next never shows one (Tim 26 Dec); Show answer shows all, then hides all.
 //   python3 -m http.server PORT (repo root)   then   node lessons/_kit/handoff/team/tests/answer_slides_hidden_test.js PORT [lesson,lesson]
+require('./teacher_view.js');
 const { chromium } = require('playwright');
 const PORT = process.argv[2] || '8000', BASE = `http://127.0.0.1:${PORT}/`;
 const LESSONS = ['g5-understand-percentages', 'g3-divide-a-1-digit-number-by-10', 'k-find-a-quarter-of-an-object-or-a-shape', 'pk-sharing', 'g5-compare-and-order-any-integers', 'g3-patterns-on-the-multiplication-table']

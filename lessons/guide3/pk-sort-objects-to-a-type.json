@@ -21,5 +21,5 @@
   {"n": 19, "say": "Let's check our answers.", "ask": "How many leaves did you circle?", "look_for": {"right": "1: the 3 acorns · 2: the 3 star buttons · 3: the 3 leaves · 4: One box is leaves and one is not leaves. Anything that is not a leaf works.", "mistake": "Circles only the green leaf, not the red and brown."}},
   {"n": 20, "say": "Sort the toys and tell me your rule.", "ask": "What is your rule?", "look_for": {"right": "The 3 cars: these are cars, these are not.", "mistake": "Sorts but cannot say the rule."}},
   {"n": 21, "say": "Look at the picture on each hoop.", "ask": "Is it a leaf or a stone?", "look_for": {"right": "Leaves to the leaf hoop, stones to the stone hoop.", "mistake": "Joins a stone to the leaf hoop: misses the picture."}},
-  {"n": 22, "say": "This hoop has fruit.", "ask": "What else belongs?", "look_for": {"right": "Any fruit drawn in the hoop.", "mistake": "Draws a thing that is not fruit, like a ball."}}
+  {"n": 22, "say": "These are all leaves.", "ask": "What is the same about these 3?", "look_for": {"right": "3 leaves go together. 3 cars go together too.", "mistake": "Colors 2 leaves and 1 car."}}
  ]}

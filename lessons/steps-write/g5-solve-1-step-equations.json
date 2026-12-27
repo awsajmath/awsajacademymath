@@ -49,6 +49,7 @@
   "answer": "5,031 − 2,784 = 2,247."
  },
  "exit-0": {
+  "asks": {"n": 5, "1": "What can we do to both sides to leave only y?"},
   "goal": "We find: y in y + 5 = 11.",
   "steps": [
    "The scale is level: y + 5 on one side, 11 on the other.",
@@ -68,6 +69,7 @@
   "keep": [{"k": "bal", "l": ["y", "5"], "r": ["11"]}, {"k": "bal", "l": ["y"], "r": ["11", "− 5"]}, {"k": "bar", "rows": [{"parts": [[6, "y", "o"], [5, "5", "b"]], "top": "11"}]}, [{"k": "bar", "rows": [{"parts": [[6, "y", "o"], [5, "5", "b"]], "top": "11"}]}, {"k": "eq", "rows": ["11 − 5 = ?"], "size": 36}], [{"k": "bar", "rows": [{"parts": [[6, "6", "o"], [5, "5", "b"]], "top": "11"}]}, {"k": "gk", "p": [["eq", "y = 11 − 5 = {b:6}", 36]]}]]
  },
  "exit-1": {
+  "asks": {"n": 5, "3": "21 is 3 equal parts. How do we find 1 part?"},
   "goal": "We find: x in 3x = 21.",
   "steps": [
    "The scale is level: 3x on one side, 21 on the other.",
@@ -104,6 +106,7 @@
   "answer": "x = 5."
  },
  "ido-1": {
+  "asks": {"n": 5, "1": "What is the inverse of × 3?"},
   "goal": "We find: c in 3c = 9.",
   "steps": [
    "The scale is level: 3c on one side, 9 on the other.",
@@ -396,7 +399,7 @@
    "x + 5 = 11"
   ],
   "answer": "X + 5 = 11 · x − 2 = 4 · 3x = 18. Check: put 6 in place of x.",
-  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["x + ? = ?"]}]], "write": [{"k": "eq", "rows": ["x + ? = ?"]}, {"k": "eq", "rows": ["x + 5 = 11"]}, {"k": "eq", "rows": ["x + 5 = 11"]}, {"k": "eq", "rows": ["x + 5 = 11", "x − 2 = 4", "3x = 18"]}]}
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["x + ? = ?"]}]], "write": [{"k": "eq", "rows": ["x = 6", "6 + ? = ?"]}, {"k": "eq", "rows": ["6 + 5 = 11"]}, {"k": "eq", "rows": ["6 + 5 = 11", "6 − 2 = 4", "3 × 6 = 18"]}, {"k": "eq", "rows": ["x + 5 = 11", "x − 2 = 4", "3x = 18"]}]}
  },
  "youdo-12": {
   "goal": "We find: all the answers that work.",
@@ -528,6 +531,7 @@
   "fill": ["28", "28"]
  },
  "pre-2": {
+  "asks": {"n": 4, "2": "How can we write a + a + a with ×?"},
   "goal": "We find: the equation for the bar.",
   "steps": [
    "Count the equal parts: 3.",

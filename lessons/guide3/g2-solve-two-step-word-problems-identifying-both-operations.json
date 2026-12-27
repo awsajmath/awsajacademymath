@@ -192,20 +192,20 @@
   },
   {
    "n": 22,
-   "say": "Step 1: add the 2 prices. Step 2: subtract from 50.",
-   "ask": "How much do the 2 things cost altogether?",
-   "look_for": {
-    "right": "12 + 15 = 27 50 − 27 = 23 · 12 + 20 = 32 50 − 32 = 18 · 15 + 20 = 35 50 − 35 = 15. These are the only 3 ways. Order does not matter.",
-    "mistake": "Buys 12 and 28. Then exactly 10 dirhams are left."
-   }
-  },
-  {
-   "n": 23,
    "say": "First find how many beads Amy has.",
    "ask": "How many beads do they have altogether?",
    "look_for": {
     "right": "+, + · 34 + 15 = 49 · 34 + 49 = 83",
     "mistake": "Answering 49: only Amy's beads."
+   }
+  },
+  {
+   "n": 23,
+   "say": "Step 1: add the 2 prices. Step 2: subtract from 50.",
+   "ask": "How much do the 2 things cost altogether?",
+   "look_for": {
+    "right": "12 + 15 = 27 50 − 27 = 23 · 12 + 20 = 32 50 − 32 = 18 · 15 + 20 = 35 50 − 35 = 15. These are the only 3 ways. Order does not matter.",
+    "mistake": "Buys 12 and 28. Then exactly 10 dirhams are left."
    }
   }
  ]

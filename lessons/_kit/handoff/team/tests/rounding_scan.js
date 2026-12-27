@@ -7,6 +7,7 @@
 //   node lessons/_kit/handoff/team/tests/rounding_scan.js PORT pages.txt out.jsonl [jobs]
 // pages.txt: one page per line (lessons/<slug>/index.html, lessons/paper/?src=..., lessons/paper/?pdf=...-key.pdf)
 // Serve the repo root first: python3 -m http.server PORT
+require('./teacher_view.js');
 const PW = ['/opt/node22/lib/node_modules/playwright', '/opt/node-tools/node_modules/playwright', 'playwright'].find(p => { try { require.resolve(p); return true; } catch (e) { return false; } });
 const { chromium } = require(PW);
 const fs = require('fs');

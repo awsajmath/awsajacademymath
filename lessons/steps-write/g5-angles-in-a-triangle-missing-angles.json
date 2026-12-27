@@ -128,6 +128,7 @@
   "answer": "x = 60°."
  },
  "pre-1": {
+  "asks": {"n": 3, "1": "What do we know about vertical angles?"},
   "goal": "We find: a, the angle opposite 71°.",
   "steps": [
    "The 2 lines cross. a faces 71°.",
@@ -302,7 +303,7 @@
    "= 60° c = 70°"
   ],
   "answer": "A = 50° b = 60° c = 70° · a = 90° b = 60° c = 30°. b is always 60°. a and c add to 120°.",
-  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["a = ?° b = ?° c = ?°"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["a = ?° b = ?° c = ?°"]}], [{"k": "own"}, {"k": "eq", "rows": ["a = ?° b = 60° c = ?°"]}], [{"k": "own"}, {"k": "eq", "rows": ["a = 50° b = 60° c = ?°"]}], [{"k": "own", "marks": [["t", 358.8393472388333, 38, "a = 50°", "r", 26], ["t", 400, 254, "b = 60°", "r", 26], ["t", 215.5011813226576, 254, "c = 70°", "r", 26]]}, {"k": "eq", "rows": ["a = 50° b = 60° c = 70°", "a = 90° b = 60° c = 30°"]}]]}
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["a = ?° b = ?° c = ?°"]}]]], "write": [[{"k": "own", "marks": [["line", 195, 226, 600, 226, "o"], ["ring", 334, 182, 34, 36], ["ring", 408, 149, 76, 36]]}, {"k": "eq", "rows": ["a = ?° b = ?° c = ?°"]}], [{"k": "own", "marks": [["t", 400, 254, "b = 60°", "r", 26]]}, {"k": "eq", "rows": ["a = ?° b = 60° c = ?°"]}], [{"k": "own", "marks": [["t", 358.8393472388333, 38, "a = 50°", "r", 26], ["t", 400, 254, "b = 60°", "r", 26]]}, {"k": "eq", "rows": ["a = 50° b = 60° c = ?°"]}], [{"k": "own", "marks": [["t", 358.8393472388333, 38, "a = 50°", "r", 26], ["t", 400, 254, "b = 60°", "r", 26], ["t", 215.5011813226576, 254, "c = 70°", "r", 26]]}, {"k": "eq", "rows": ["a = 50° b = 60° c = 70°", "a = 90° b = 60° c = 30°"]}]]}
  },
  "ido-1": {
   "goal": "We find: a first, then b.",
@@ -412,6 +413,7 @@
   }
  },
  "wedo-3": {
+  "asks": {"n": 4, "1": "Which angle is on a straight line with b?"},
   "goal": "We decide: is Amal's reason right?",
   "steps": [
    "In the triangle we know only 60°. b and c are both unknown.",
@@ -473,6 +475,7 @@
   "fill": ["60°"]
  },
  "youdo-1": {
+  "asks": {"n": 4, "3": "a faces 75° across the crossing. Which reason fits?"},
   "goal": "We decide: which reason goes with a = 75°?",
   "steps": [
    "Straight line: a is not next to 75°. This does not fit.",
@@ -566,6 +569,7 @@
   }
  },
  "youdo-5": {
+  "asks": {"n": 3, "1": "Are vertical angles equal or different?"},
   "goal": "We find: a.",
   "steps": [
    "2 straight lines cross. a faces 75°.",
@@ -635,6 +639,6 @@
    "= 70° d = 110°"
   ],
   "answer": "A = 70° b = 110° c = 70° d = 110° · a = 45° b = 135° c = 45° d = 135°. a = c, b = d. a + b = 180°.",
-  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["a = 70° b = ?° c = 70° d = ?°"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["a = 70° b = ?° c = 70° d = ?°"]}], {"k": "own"}, {"k": "own"}, [{"k": "own", "marks": [["t", 198.0, 139.99999999999997, "70°", "r", 28], ["t", 320.0, 40.0, "110°", "r", 28], ["t", 442.0, 140.0, "70°", "r", 28], ["t", 320.0, 240.0, "110°", "r", 28]]}, {"k": "eq", "rows": ["a = 70° b = 110° c = 70° d = 110°", "a = 45° b = 135° c = 45° d = 135°"]}]]}
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["a = 70° b = ?° c = 70° d = ?°"]}]]], "write": [[{"k": "own", "marks": [["t", 198.0, 139.99999999999997, "70°", "r", 28]]}, {"k": "eq", "rows": ["a = 70° b = ?° c = ?° d = ?°"]}], [{"k": "own", "marks": [["t", 198.0, 139.99999999999997, "70°", "r", 28], ["t", 320.0, 40.0, "110°", "r", 28], ["line", 132, 272, 509, 9, "o"]]}, {"k": "eq", "rows": ["a = 70° b = 110° c = ?° d = ?°"]}], [{"k": "own", "marks": [["t", 198.0, 139.99999999999997, "70°", "r", 28], ["t", 320.0, 40.0, "110°", "r", 28], ["ring", 233, 124, 40, 36], ["ring", 368, 124, 40, 36], ["oval", 300, 64, 40, 40, "b"], ["oval", 300, 175, 40, 40, "b"]]}, {"k": "eq", "rows": ["a = 70° b = 110° c = ?° d = ?°"]}], [{"k": "own", "marks": [["t", 198.0, 139.99999999999997, "70°", "r", 28], ["t", 320.0, 40.0, "110°", "r", 28], ["t", 442.0, 140.0, "70°", "r", 28], ["t", 320.0, 240.0, "110°", "r", 28]]}, {"k": "eq", "rows": ["a = 70° b = 110° c = 70° d = 110°", "a = 45° b = 135° c = 45° d = 135°"]}]]}
  }
 }

@@ -2,6 +2,7 @@
 // Checked at two screen sizes: the plan opens with the answer hidden; every sum said in a step is right; the digits under the line
 // at the last step are the total; the step card and the equation are not cut; Try it takes the right digits and marks a wrong one;
 // a word problem with the 3 numbers works, and a problem with other numbers gets no steps.
+require('./teacher_view.js');
 require('./tools_ready.js');
 const { chromium } = require(process.env.PW || '/opt/node-tools/node_modules/playwright');
 const PORT = process.argv[2] || 8000, L = 'g3-add-two-4-digit-numbers-more-than-one-exchange';

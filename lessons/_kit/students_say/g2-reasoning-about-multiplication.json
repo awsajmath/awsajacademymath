@@ -1,7 +1,7 @@
 {
  "slug": "g2-reasoning-about-multiplication",
  "scripts": {
-  "66e79db60f": "6 is 1 and 5. / I *make 10* first. | 9 + 1 = [10]. / 10 + 5 = [15].",
+  "66e79db60f": "6 is 1 and 5. / I *make 10* first. | 9 + 1 = [10]. / 10 + 5 = [15]. / 9 + 6 = [15].",
   "6a17ce4ce7": "I start with the *greatest* coin / and count on. | 50, 60, [65]. / There are [65] dirhams.",
   "c7201a160c": "7 and 3 make 10, / so 7 tens and [3] tens / make *10 tens*. | 70 + [30] = 100.",
   "b899fcb3c7": "28 is 2 less than 30. / I take away 30, / then *add 2 back*. | 73 − 30 = [43]. / [43] + 2 = [45]. / 73 − 28 = [45].",

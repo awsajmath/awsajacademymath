@@ -2,6 +2,7 @@
 // link, and the student page (write, type, undo, erase, reload, save as PDF; no Guide, no answers).
 //   python3 -m http.server PORT   (at the repo root)   then   node lessons/_kit/handoff/team/tests/assign_test.js PORT [--shots DIR]
 'use strict';
+require('./teacher_view.js');
 const { chromium } = require('playwright'), fs = require('fs');
 const PORT = process.argv[2] || '8741', BASE = `http://127.0.0.1:${PORT}/`, si = process.argv.indexOf('--shots'), DIR = si > 0 ? process.argv[si + 1] : '';
 const S = 'g5-multiply-fractions-by-integers';
@@ -9,7 +10,7 @@ let pass = 0, fail = 0; const ok = (c, m) => { if (c) pass++; else { fail++; con
 const pagesOf = async d => (fs.readFileSync(await d.path(), 'latin1').match(/\/Type\/Page\//g) || []).length;
 (async () => {
   const b = await chromium.launch(), ctx = await b.newContext({ viewport: { width: 1440, height: 860 }, deviceScaleFactor: DIR ? 2 : 1, permissions: ['clipboard-read', 'clipboard-write'] });
-  await ctx.addInitScript(() => { window.AWSAJ_TODAY = '2027-01-05'; });
+  await ctx.addInitScript(() => { window.AWSAJ_TODAY = '2026-12-08'; });   // the week this lesson is taught: the grade page opens on this week
   await ctx.route(/^https?:\/\/(?!127\.0\.0\.1)/, r => r.fulfill({ status: 204, body: '' }));
   const errs = [], page = async (u, vp) => { const p = await ctx.newPage(); if (vp) await p.setViewportSize(vp); p.on('pageerror', e => errs.push(u + ' ' + e.message)); await p.goto(BASE + u); return p; };
   const shot = (p, n) => (DIR ? p.screenshot({ path: `${DIR}/${n}.png` }) : null);

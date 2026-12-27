@@ -32,6 +32,7 @@
   "answer": "7 + 6 = 13."
  },
  "warm-1": {
+  "asks": {"n": 3, "1": "Count in 5s from 12 to 6. What do we say?"},
   "goal": "We find: half an hour in minutes.",
   "steps": [
    "Draw a clock. Shade half of it: 12 around to the 6.",
@@ -47,6 +48,7 @@
   "answer": "Half an hour = 30 minutes."
  },
  "pre-1": {
+  "asks": {"n": 4, "1": "How many tens and ones are in 14?"},
   "goal": "We find: 14 = 10 + ?",
   "steps": [
    "The whole is 14. One part is 10.",
@@ -173,6 +175,7 @@
   "answer": "46 + 37 = 83 and 517 + 234 = 751."
  },
  "warm-2": {
+  "asks": {"n": 3, "1": "The hundreds are the same. Which number has more tens?"},
   "goal": "We decide: which is more, 452 or 425?",
   "steps": [
    "The hundreds are the same: 4.",

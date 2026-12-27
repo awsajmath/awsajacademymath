@@ -17,6 +17,7 @@
   "keep": [{"k": "open", "stops": ["9:50", "", "?"], "at": [0.0, 40.0, 100.0]}, {"k": "open", "stops": ["9:50", "10:00", "?"], "at": [0.0, 40.0, 100.0], "jumps": [[0, 1, "+10 min"]]}, {"k": "open", "stops": ["9:50", "10:00", "?"], "at": [0.0, 40.0, 100.0], "jumps": [[0, 1, "+10 min"], [1, 2, "+15 min"]]}, {"k": "open", "stops": ["9:50", "10:00", "10:15"], "at": [0.0, 40.0, 100.0], "jumps": [[0, 1, "+10 min"], [1, 2, "+15 min"]]}]
  },
  "pre-0": {
+  "asks": {"n": 4, "2": "2 × 4 = 8. Do we need to try more numbers?"},
   "goal": "We find: all the factors of 8.",
   "steps": [
    "Go in order. Start at 1: 1 × 8 = 8.",
@@ -33,6 +34,7 @@
   "answer": "The factors of 8 are 1, 2, 4 and 8."
  },
  "pre-1": {
+  "asks": {"n": 3, "1": "We count in 3s. How many jumps to land on 12?"},
   "goal": "We decide: is 3 a factor of 12?",
   "steps": [
    "Count in 3s: 3, 6, 9, 12.",
@@ -48,6 +50,7 @@
   "answer": "Yes, 3 is a factor of 12. 3 × 4 = 12."
  },
  "ido-0": {
+  "asks": {"n": 5, "4": "7 has 2 factors. 8 has 4. Which one is prime?"},
   "goal": "We find: the factors of 7 and 8, and if they are prime or composite.",
   "steps": [
    "7 makes only 1 row of 7. Its factors are 1 and 7.",
@@ -82,6 +85,7 @@
   "fill": ["2", "4"]
  },
  "ido-1": {
+  "asks": {"n": 4, "1": "How many factors does 1 have?"},
   "goal": "We decide: is 1 prime? Is 2 prime?",
   "steps": [
    "A prime has exactly 2 factors.",
@@ -114,6 +118,7 @@
   "fill": ["=not prime", "=prime"]
  },
  "ido-2": {
+  "asks": {"n": 5, "2": "We ring 3. Which numbers do we cross out now?"},
   "goal": "We find: the prime numbers to 30.",
   "steps": [
    "Cross out 1. It has only 1 factor.",
@@ -153,6 +158,7 @@
   }
  },
  "wedo-0": {
+  "asks": {"n": 4, "2": "What are the factors of 9? Are there more than 2?"},
   "goal": "We decide: is 9 prime?",
   "steps": [
    "A prime has exactly 2 factors.",
@@ -169,6 +175,7 @@
   "answer": "No. 9 = 3 × 3, so its factors are 1, 3 and 9. 9 is composite."
  },
  "wedo-1": {
+  "asks": {"n": 4, "2": "2 has exactly 2 factors. Is 2 prime? Is it even?"},
   "goal": "We decide: is it true that all prime numbers are odd?",
   "steps": [
    "A prime has exactly 2 factors.",
@@ -199,6 +206,7 @@
   }
  },
  "wedo-2": {
+  "asks": {"n": 5, "3": "Look at every end. Can we split any more?"},
   "goal": "We find: the prime factors of 24 with a factor tree.",
   "steps": [
    "Split 24: 24 = 4 × 6.",
@@ -264,6 +272,7 @@
   "fill": ["19", "19", "19", "19"]
  },
  "youdo-0": {
+  "asks": {"n": 5, "3": "Which numbers here are 2 × 2 and 2 × 3?"},
   "goal": "We decide: which of 1 to 7 are prime?",
   "steps": [
    "A prime has exactly 2 factors.",
@@ -338,6 +347,7 @@
   }
  },
  "youdo-3": {
+  "asks": {"n": 5, "3": "How can you make 9 and 10 with smaller factors?"},
   "boxes": ["2", "3", "5", "7", "11", "4", "6", "8", "9", "10"],
   "goal": "We find: 5 prime numbers and 5 composite numbers.",
   "steps": [
@@ -421,6 +431,7 @@
   "keep": [{"k": "eq", "rows": ["prime: exactly 2 factors"]}, {"k": "tab", "head": ["÷ 2", "÷ 3", "÷ 5"], "rows": [["15 left 1", "10 left 1", "6 left 1"]]}, {"k": "eq", "rows": ["1 × 31 = 31"]}, {"k": "cards", "items": ["Yes", "No"], "now": [0]}]
  },
  "youdo-2": {
+  "asks": {"n": 4, "1": "Does any number from 2 to 12 divide 13 exactly?"},
   "goal": "We find: the factors of 13. We decide: is 13 prime?",
   "steps": [
    "Go in order. Start at 1: 1 × 13 = 13.",
@@ -478,6 +489,7 @@
   }
  },
  "youdo-5": {
+  "asks": {"n": 5, "1": "45 = 9 × 5. Which part can we not split?"},
   "boxes": ["3", "3", "5"],
   "goal": "We find: the prime factors of 45 with a factor tree.",
   "steps": [
@@ -545,6 +557,7 @@
   }
  },
  "exit-1": {
+  "asks": {"n": 5, "2": "2 is prime. How can we split 15?"},
   "goal": "We find: the prime factors of 30 with a factor tree.",
   "steps": [
    "Split 30: 30 = 2 × 15.",
@@ -578,6 +591,7 @@
   "fill": ["5", "5"]
  },
  "warm-2": {
+  "asks": {"n": 3, "1": "The ones are the same. Which place do we compare next?"},
   "goal": "We find: the smallest number, 0.5, 0.45 or 0.54.",
   "steps": [
    "Write 0 in the empty places: 0.50. Now each has 2 decimal places.",
@@ -668,6 +682,7 @@
   "ask": "Is 69 prime? Use a divisibility rule. Circle Yes or No. {Yes|*No} // 6 + 9 = [15], 69 = 3 × [23]"
  },
  "youdo-9": {
+  "asks": {"n": 4, "2": "Is 31 prime? What are its factors?"},
   "goal": "We find: an answer that works.",
   "steps": [
    "Pick a prime: 13.",

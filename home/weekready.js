@@ -54,18 +54,17 @@
     return typeof d.days === 'number' && d.days < out.length ? out.slice(0, Math.max(0, d.days)) : out;
   }
   function nextWeek(wk) { var W = (window.PACING || {}).weekDates || {}; return Object.keys(W).filter(function (k) { return W[k] && W[k].start && wn(k) > wn(wk) && daysOf(k).length; }).sort(function (a, b) { return wn(a) - wn(b); })[0] || ''; }
-  // [{ q, day, done }]: this week as Home shows it; next week = the lessons after those, one a school day
+  // [{ q, day, done }]: this week as Home shows it; next week = the lessons after those, by the day plan
   function weekOf(g, D, next) {
-    var t = T(), v = t.view(g, D); if (!v.C) return null;
+    var t = T(), v = t.view(g, D); if (!v.C) return null; g = v.g;
     var w = t.week(v), items = [], out = { v: v, wk: w.wk, items: items };
     if (!next) w.blocks.forEach(function (b) { b.items.forEach(function (q) { if (!items.some(function (y) { return y.q.key === q.key; })) items.push({ q: q, day: b.d, done: !!g.marks[q.key] }); }); });
     else {
       out.wk = nextWeek(w.wk);
-      var here = {}; w.shown.forEach(function (q) { here[q.key] = 1; });
-      var rest = (v.stopped ? [] : v.seq).filter(function (q) { return !g.marks[q.key] && !q.pre && !here[q.key]; });
-      var L = v.next || (v.lists || [])[(v.lists || []).indexOf(v.C) + 1]; if (!v.iv && L && L.lessons) rest = rest.concat(t.sched(L).filter(function (q) { return !g.marks[q.key]; }));
-      var test = v.iv ? (v.tests || []).filter(function (x) { return x.kind === 'domain' || x.kind === 'strand2'; }).map(function (x) { return x.date; }) : [];
-      daysOf(out.wk).forEach(function (d) { if (test.indexOf(d) < 0 && rest.length) items.push({ q: rest.shift(), day: d, done: false }); });
+      // the same day plan as My Teaching (home/teaching.js plan): an assessment keeps its day, a lesson is never before its day
+      var P = t.plan(v).on, rest = [];
+      var L = v.next || (v.lists || [])[(v.lists || []).indexOf(v.C) + 1]; if (!v.iv && L && L.lessons) rest = t.sched(L).filter(function (q) { return !g.marks[q.key]; });
+      daysOf(out.wk).forEach(function (d) { if (P[d]) items.push({ q: P[d], day: d, done: false }); else if (!t.dayTest(v, d) && rest.length && rest[0].date <= d) items.push({ q: rest.shift(), day: d, done: false }); });
     }
     out.items = items.filter(function (x) { return x.q.x.path; });
     out.none = items.filter(function (x) { return !x.q.x.path; });       // on the calendar, but not built on the site

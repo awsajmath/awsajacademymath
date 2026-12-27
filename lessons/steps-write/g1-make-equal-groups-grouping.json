@@ -33,6 +33,7 @@
   "answer": "40 − 20 = 20."
  },
  "warm-2": {
+  "asks": {"n": 7, "2": "We have 20. What is one more ten?"},
   "goal": "We find: 3 tens and 6 ones = ?",
   "steps": [
    "Count the tens in 10s: 10, 20, 30.",
@@ -98,6 +99,7 @@
   "answer": "30 ÷ 10 = 3."
  },
  "wedo-0": {
+  "asks": {"n": 4, "2": "How many groups of 3 are in 15?"},
   "goal": "We find: how many groups of 3 in 15 counters.",
   "steps": [
    "There are 15 counters.",
@@ -114,6 +116,7 @@
   "answer": "There are 5 groups. 15 ÷ 3 = 5."
  },
  "wedo-1": {
+  "asks": {"n": 4, "2": "We counted 5, 10, 15, 20. How many groups is that?"},
   "goal": "We find: how many groups of 5 in 20.",
   "steps": [
    "There are 20 counters.",
@@ -160,6 +163,7 @@
   "answer": "12 ÷ 4 = 3."
  },
  "youdo-2": {
+  "asks": {"n": 4, "2": "How many groups of 3 did we circle?"},
   "goal": "We find: how many groups of 3 in 18 counters.",
   "steps": [
    "There are 18 counters.",
@@ -262,6 +266,7 @@
   "makePics": [-1, {"k": "arr", "r": 2, "c": 6, "hc": [0]}, {"k": "arr", "r": 2, "c": 6, "hc": [0, 1, 2, 3, 4, 5]}]
  },
  "youdo-5": {
+  "asks": {"n": 5, "4": "35 dots are in rings of 5. How many groups is that?"},
   "goal": "We find: how many groups of 5 in 35, then circle it.",
   "steps": [
    "Draw 35 dots.",
@@ -281,6 +286,7 @@
   "makePics": [-1, {"k": "arr", "r": 7, "c": 5, "hr": [0]}, {"k": "arr", "r": 7, "c": 5, "hr": [0, 1, 2, 3, 4, 5, 6]}]
  },
  "wedo-3": {
+  "asks": {"n": 5, "2": "Do groups of 5 work for 40? Are any left?"},
   "goal": "We decide: do 40 counters only make groups of 4 and 10?",
   "steps": [
    "Test groups of 5: 5, 10, 15, 20, 25, 30, 35, 40.",
@@ -339,6 +345,7 @@
   "fill": ["20", "25"]
  },
  "pre-0": {
+  "asks": {"n": 4, "3": "One plate has only 2. Are the groups equal?"},
   "goal": "We decide: are the groups equal?",
   "steps": [
    "The first plate has 3.",
@@ -414,6 +421,7 @@
   "fill": ["3"]
  },
  "youdo-8": {
+  "asks": {"n": 4, "1": "Are any counters left when we make groups of 3?"},
   "goal": "We decide: can 30 counters only make equal groups of 5 or 10?",
   "steps": [
    "Test groups of 3. Count in 3s until you reach 30.",

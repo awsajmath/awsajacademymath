@@ -1,5 +1,6 @@
 {
  "pre-1": {
+  "asks": {"n": 5, "3": "4 parts are shaded. Is 4 the top or bottom number?"},
   "goal": "We find: what fraction of the bar is shaded.",
   "steps": [
    "Count all the equal parts in the bar: 5.",
@@ -18,6 +19,7 @@
   "answer": "4/5 (4 fifths) of the bar is shaded."
  },
  "pre-2": {
+  "asks": {"n": 6, "2": "What does the top number 3 tell us to do?"},
   "goal": "We find: how to shade 3 sevenths of the bar.",
   "steps": [
    "Count the equal parts in the bar: 7.",
@@ -36,6 +38,7 @@
   "answer": "Any 3 of the 7 parts are shaded."
  },
  "warm-2": {
+  "asks": {"n": 3, "1": "Count on from 50. What do we say for the other coins?"},
   "goal": "We find: the total of 50 dh, 10 dh, 10 dh, 5 dh and 1 dh.",
   "steps": [
    "Start with the biggest coin: 50 dh.",
@@ -65,6 +68,7 @@
   "answer": "6 hundreds, 3 tens and 2 ones = 632."
  },
  "warm-3": {
+  "asks": {"n": 4, "1": "Look at the short hand. Is the hour 8 or 9?"},
   "goal": "We find: what time the clock shows.",
   "steps": [
    "Count in 5s from 12 to the long hand: 5, 10, 15, 20, 25, 30, 35, 40, 45.",
@@ -443,7 +447,7 @@
    "4/10 + 5/10 = 9/10"
   ],
   "answer": "4/10 + 5/10 = 9/10. The 2 numerators add to 9.",
-  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["?/10 + ?/10 = 9/10"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["?/10 + ?/10 = 9/10"]}], [{"k": "own"}, {"k": "eq", "rows": ["4/10 + ?/10 = 9/10"]}], {"k": "own"}, [{"k": "own", "marks": [["paint", "M6 3h62.8v62.8h-62.8z", "r"], ["paint", "M68.8 3h62.8v62.8h-62.8z", "r"], ["paint", "M131.6 3h62.8v62.8h-62.8z", "r"], ["paint", "M194.4 3h62.8v62.8h-62.8z", "r"], ["paint", "M257.2 3h62.8v62.8h-62.8z", "b"], ["paint", "M320 3h62.8v62.8h-62.8z", "b"], ["paint", "M382.8 3h62.8v62.8h-62.8z", "b"], ["paint", "M445.6 3h62.8v62.8h-62.8z", "b"], ["paint", "M508.4 3h62.8v62.8h-62.8z", "b"]]}, {"k": "eq", "rows": ["4/10 + 5/10 = 9/10"]}]]}
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["?/10 + ?/10 = 9/10"]}]]], "write": [[{"k": "own", "marks": [["t", 37.4, 34.4, "1", "k", 34], ["t", 100.2, 34.4, "2", "k", 34], ["t", 163, 34.4, "3", "k", 34], ["t", 225.8, 34.4, "4", "k", 34], ["t", 288.6, 34.4, "5", "k", 34], ["t", 351.4, 34.4, "6", "k", 34], ["t", 414.2, 34.4, "7", "k", 34], ["t", 477, 34.4, "8", "k", 34], ["t", 539.8, 34.4, "9", "k", 34], ["t", 603.6, 33.7, "10", "k", 30]]}, {"k": "eq", "rows": ["?/10 + ?/10 = 9/10"]}], [{"k": "own", "marks": [["paint", "M6 3h62.8v62.8h-62.8z", "r"], ["paint", "M68.8 3h62.8v62.8h-62.8z", "r"], ["paint", "M131.6 3h62.8v62.8h-62.8z", "r"], ["paint", "M194.4 3h62.8v62.8h-62.8z", "r"]]}, {"k": "eq", "rows": ["4/10 + ?/10 = 9/10"]}], [{"k": "own", "marks": [["paint", "M6 3h62.8v62.8h-62.8z", "r"], ["paint", "M68.8 3h62.8v62.8h-62.8z", "r"], ["paint", "M131.6 3h62.8v62.8h-62.8z", "r"], ["paint", "M194.4 3h62.8v62.8h-62.8z", "r"], ["paint", "M257.2 3h62.8v62.8h-62.8z", "b"], ["paint", "M320 3h62.8v62.8h-62.8z", "b"], ["paint", "M382.8 3h62.8v62.8h-62.8z", "b"], ["paint", "M445.6 3h62.8v62.8h-62.8z", "b"], ["paint", "M508.4 3h62.8v62.8h-62.8z", "b"]]}, {"k": "eq", "rows": ["4/10 + ?/10 = 9/10"]}], [{"k": "own", "marks": [["paint", "M6 3h62.8v62.8h-62.8z", "r"], ["paint", "M68.8 3h62.8v62.8h-62.8z", "r"], ["paint", "M131.6 3h62.8v62.8h-62.8z", "r"], ["paint", "M194.4 3h62.8v62.8h-62.8z", "r"], ["paint", "M257.2 3h62.8v62.8h-62.8z", "b"], ["paint", "M320 3h62.8v62.8h-62.8z", "b"], ["paint", "M382.8 3h62.8v62.8h-62.8z", "b"], ["paint", "M445.6 3h62.8v62.8h-62.8z", "b"], ["paint", "M508.4 3h62.8v62.8h-62.8z", "b"]]}, {"k": "eq", "rows": ["4/10 + 5/10 = 9/10"]}]]}
  },
  "youdo-4": {
   "goal": "We find: the total of 1/4 and 2/4.",
@@ -477,6 +481,7 @@
   }
  },
  "exit-1": {
+  "asks": {"n": 4, "1": "Which numbers do we add: the top or the bottom?"},
   "goal": "We decide: is 2/5 + 1/5 = 3/10 true or false?",
   "steps": [
    "Both fractions are fifths. The parts stay fifths.",

@@ -126,6 +126,7 @@
   "answer": "5 × 10 = 50. c = QR 70."
  },
  "warm-1": {
+  "asks": {"n": 6, "2": "Look at 8. Is it 4 or less, or 5 or more?"},
   "goal": "We find: 6,482 rounded to the nearest 100.",
   "steps": [
    "Circle the hundreds digit: 4.",
@@ -282,6 +283,7 @@
   }
  },
  "wedo-1": {
+  "asks": {"n": 5, "1": "Which 2 letters does y = 2x + 5 join?"},
   "goal": "We decide: which one is a formula?",
   "steps": [
    "a) 3a + 1 has no = sign. It is an expression.",
@@ -376,23 +378,24 @@
   "fill": ["2d+5"]
  },
  "youdo-12": {
-  "goal": "We find: 3 ways that work.",
+  "goal": "We find: 2 ways that work.",
   "steps": [
-   "Pick 3s. When s = 4, 3 × 4 = 12.",
+   "Put 4 in for s: 3 × 4 = 12.",
+   "c must be 20.",
    "20 − 12 = 8.",
-   "Check: 3 × 4 + 8 = 20.",
-   "So c = 3s + 8 works."
+   "So c = 3s + 8."
   ],
-  "why": "A formula tells us what to do with s to get c.",
+  "why": "3s means 3 times s.",
   "say": [
-   "Put 4 for s.",
-   "The answer must be 20.",
+   "Put 4 in for s.",
+   "Then find the missing number.",
    "c = 3s + 8"
   ],
-  "answer": "C = 3s + 8 · c = 4s + 4 · c = 2s + 12. Also s + 16, or 5s + 0.",
-  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["c = 3s + ?"]}]], "write": [{"k": "eq", "rows": ["c = 3s + ?"]}, {"k": "eq", "rows": ["c = 3s + 8"]}, {"k": "eq", "rows": ["c = 3s + 8"]}, {"k": "eq", "rows": ["c = 3s + 8", "c = 4s + 4", "c = 2s + 12"]}]}
+  "answer": "C = 3s + 8 · c = 2s + 12. 4s + 4 and 5s + 0 work too.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["c = 3s + ?"]}]], "write": [{"k": "eq", "rows": ["c = 3s + ?"]}, {"k": "eq", "rows": ["c = 3s + ?"]}, {"k": "eq", "rows": ["c = 3s + 8"]}, {"k": "eq", "rows": ["c = 3s + 8", "c = 2s + 12"]}]}
  },
  "youdo-10": {
+  "asks": {"n": 4, "1": "How do we get the wheels from the bicycles?"},
   "goal": "We find: a formula for the wheels, w.",
   "steps": [
    "Each bicycle has 2 wheels.",
@@ -423,6 +426,7 @@
   "fill": ["2b"]
  },
  "youdo-3": {
+  "asks": {"n": 4, "1": "How do we get the legs from the ants?"},
   "goal": "We find: a formula for the legs, l.",
   "steps": [
    "Each ant has 6 legs.",
@@ -500,6 +504,7 @@
   "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["p = 1, c = 25"]}]], "write": [{"k": "eq", "rows": ["p = 1, c = 25"]}, {"k": "eq", "rows": ["p = 1, c = 25"]}, {"k": "eq", "rows": ["p = 1, c = 25"]}, {"k": "eq", "rows": ["p = 1, c = 25", "p = 2, c = 30", "p = 3, c = 35"]}]}
  },
  "pre-1": {
+  "asks": {"n": 4, "3": "What do we do to the squares to get the circles?"},
   "goal": "We find: the rule from squares to circles.",
   "steps": [
    "1 square has 2 circles.",
@@ -594,6 +599,7 @@
   "fill": ["20", "50"]
  },
  "exit-0": {
+  "asks": {"n": 4, "1": "How do we find the cost of k km?"},
   "goal": "We find: a formula for the cost, c.",
   "steps": [
    "Circle QR 3 to start and QR 2 for each km.",

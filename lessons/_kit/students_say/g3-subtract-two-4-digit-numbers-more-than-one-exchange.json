@@ -2,7 +2,7 @@
  "slug": "g3-subtract-two-4-digit-numbers-more-than-one-exchange",
  "scripts": {
   "7d7d293fe0": "7 ones is 5 or more, / so I [round up]. | 47 is between 40 and 50. / 47 rounds to [50].",
-  "fdc7eb9b3d": "I take away 28 / in *parts*. | 72 − 20 = [52]. / [52] − 2 = [50]. / [50] − 6 = [44].",
+  "fdc7eb9b3d": "I take away 28 / in *parts*. | 72 − 20 = [52]. / [52] − 2 = [50]. / [50] − 6 = [44]. / 72 − 28 = [44].",
   "9dff7011b1": "The digit's *place* / gives its value. | The 4 is in the [tens]. / It is worth [40].",
   "f277620927": "14 ones: / I *exchange* 10 ones for 1 ten. | 5 + 3 + 1 = [9]. / 58 + 36 = [94].",
   "2bf521dc17": "2 − 8? Not enough. / I *exchange* 1 ten / for 10 ones. | 12 − 8 = [4]. / 3 − 1 = [2]. / 42 − 18 = [24].",
@@ -28,6 +28,6 @@
   "2793018685": "I work out each one, / or *check by adding*. | 803 − 456 = 347: [true]. / 401 − 276 = [125]: [false]. / 600 − 358 = 242: [true].",
   "d8fd665a7a": "*2 exchanges*: / in the ones / and in the tens. | 11 − 8 = [3]. / 15 − 7 = [8]. / 461 − 278 = [183].",
   "d3a8e3fb83": "We *exchange* 1 ten. / Then we exchange 1 hundred. | [523] − [268] = [255]",
-  "12a634f0e0": "600 has no tens and no ones. / *Exchange* a hundred first. | 600 − [365] = [235]"
+  "970832a49f": "*Exchange* 1 hundred. / Then exchange 1 ten. | 600 − 3[4][5] = [255]"
  }
 }

@@ -385,6 +385,7 @@
   }
  },
  "youdo-3": {
+  "asks": {"n": 4, "2": "Which shapes make a circle print?"},
   "goal": "We find: all the answers that work.",
   "steps": [
    "The cubes make square prints.",
@@ -399,9 +400,10 @@
    "I circle the 2 cylinders."
   ],
   "answer": "There are 2: the tall and the short cylinder.",
-  "pic": {"first": true, "see": [], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, {"k": "own", "marks": [["ring", 150, 9, 76, 190, "r"], ["ring", 412, 113, 132, 86, "r"]]}]}
+  "pic": {"first": true, "see": [], "write": [{"k": "own", "marks": [["ring", 16.9, 81.7, 103, 110.1], ["ring", 561.9, 117.2, 67.5, 74.6]]}, {"k": "own", "marks": [["ring", 247.7, 78.1, 156.2, 113.6]]}, {"k": "own", "marks": [["ring", 143, 2, 90, 204], ["ring", 405, 106, 146, 100]]}, {"k": "own", "marks": [["ring", 150, 9, 76, 190, "r"], ["ring", 412, 113, 132, 86, "r"]]}]}
  },
  "youdo-4": {
+  "asks": {"n": 4, "1": "What shape is a cylinder's flat face?"},
   "goal": "We find: an answer that works.",
   "steps": [
    "Pick the cube. Its face is a square. Draw a square.",
@@ -417,6 +419,6 @@
    "and a circle."
   ],
   "answer": "The prints are a square and a circle. The rectangular prism prints a rectangle.",
-  "pic": {"first": true, "see": [], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, {"k": "own", "marks": [["ring", 50.51282051282051, 4.0, 118.97435897435898, 124.0, "r"], ["ring", 265.5421686746988, 4.000000000000014, 88.9156626506024, 123.99999999999999, "r"], ["path", "M73 162h74v74h-74z", "b"], ["path", "M271 199a39 39 0 1 0 78 0a39 39 0 1 0 -78 0z", "b"]]}]}
+  "pic": {"first": true, "see": [], "write": [{"k": "own", "marks": [["ring", 50.51282051282051, 4.0, 118.97435897435898, 124.0, "r"], ["path", "M73 162h74v74h-74z", "b"]]}, {"k": "own", "marks": [["ring", 50.51282051282051, 4.0, 118.97435897435898, 124.0, "r"], ["ring", 265.5421686746988, 4.000000000000014, 88.9156626506024, 123.99999999999999, "r"], ["path", "M73 162h74v74h-74z", "b"]]}, {"k": "own", "marks": [["ring", 50.51282051282051, 4.0, 118.97435897435898, 124.0, "r"], ["ring", 265.5421686746988, 4.000000000000014, 88.9156626506024, 123.99999999999999, "r"], ["path", "M73 162h74v74h-74z", "b"], ["path", "M271 199a39 39 0 1 0 78 0a39 39 0 1 0 -78 0z", "b"]]}, {"k": "own", "marks": [["ring", 50.51282051282051, 4.0, 118.97435897435898, 124.0, "r"], ["ring", 265.5421686746988, 4.000000000000014, 88.9156626506024, 123.99999999999999, "r"], ["path", "M73 162h74v74h-74z", "b"], ["path", "M271 199a39 39 0 1 0 78 0a39 39 0 1 0 -78 0z", "b"]]}]}
  }
 }

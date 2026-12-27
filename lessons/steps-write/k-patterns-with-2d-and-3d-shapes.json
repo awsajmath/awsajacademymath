@@ -25,6 +25,7 @@
   "box": ["16"]
  },
  "warm-0": {
+  "asks": {"n": 3, "1": "What numbers do we say?"},
   "goal": "We find: how many balls?",
   "steps": [
    "Touch each ball once.",
@@ -40,6 +41,7 @@
   "answer": "There are 7 balls."
  },
  "warm-1": {
+  "asks": {"n": 3, "1": "Which pencil goes further?"},
   "goal": "We decide: which pencil is longer?",
   "steps": [
    "They start at the same line.",
@@ -54,6 +56,7 @@
   "answer": "A is longer."
  },
  "exit-0": {
+  "asks": {"n": 4, "1": "Which part of the pattern repeats?"},
   "goal": "We find: the next 2 shapes in the pattern.",
   "steps": [
    "Touch each shape and say its name.",
@@ -72,6 +75,7 @@
   "keep": [{"k": "own", "marks": [["t", 30, 82, "circle", "k", 20], ["t", 104, 82, "circle", "k", 20], ["t", 178, 82, "square", "k", 20], ["t", 252, 82, "circle", "k", 20], ["t", 326, 82, "circle", "k", 20], ["t", 400, 82, "square", "k", 20]], "crop": [-6, -8, 598, 104]}, {"k": "own", "marks": [["ring", -2, -3, 212, 70], ["ring", 220, -3, 212, 70]], "crop": [-6, -8, 598, 104]}, {"k": "own", "marks": [["ring", -2, -3, 212, 70], ["ring", 220, -3, 212, 70], ["arrow", 436, 86, 470, 68, "r"], ["t", 384, 86, "start again", "r", 20]], "crop": [-6, -8, 598, 104]}, {"k": "own", "marks": [["ring", -2, -3, 212, 70], ["ring", 220, -3, 212, 70], ["fill", 444, 0, 142, 64, "w"], ["path", "M449,32 a27,27 0 1 0 54,0 a27,27 0 1 0 -54,0", "b"], ["path", "M527,32 a27,27 0 1 0 54,0 a27,27 0 1 0 -54,0", "b"], ["t", 476, 82, "circle", "b", 20], ["t", 554, 82, "circle", "b", 20]], "crop": [-6, -8, 598, 104]}]
  },
  "ido-0": {
+  "asks": {"n": 4, "1": "Which part of the pattern repeats?"},
   "goal": "We find: the pattern and the next shape.",
   "steps": [
    "Touch each shape and say its name.",
@@ -89,6 +93,7 @@
   "note": "The shapes are only in the card's picture; they are taken from the key and guide."
  },
  "wedo-0": {
+  "asks": {"n": 4, "1": "Which solids repeat?"},
   "goal": "We find: the next shape in the pattern.",
   "steps": [
    "Touch each solid and say its name.",
@@ -106,6 +111,7 @@
   "note": "The shapes are only in the card's picture; they are taken from the key and guide."
  },
  "youdo-0": {
+  "asks": {"n": 4, "1": "Which 2 colors repeat?"},
   "goal": "We find: the next 2 shapes in the pattern.",
   "steps": [
    "Touch each circle and say its color.",
@@ -123,6 +129,7 @@
   "note": "The shapes are only in the card's picture; they are taken from the key and guide."
  },
  "youdo-1": {
+  "asks": {"n": 4, "3": "What comes after the last rectangle?"},
   "goal": "We find: the next shape in the pattern.",
   "steps": [
    "Touch each shape and say its name.",
@@ -140,6 +147,7 @@
   "note": "The shapes are only in the card's picture; they are taken from the key and guide."
  },
  "youdo-2": {
+  "asks": {"n": 4, "1": "Which part of the row repeats?"},
   "goal": "We find: the next shape in the pattern.",
   "steps": [
    "Touch each shape and say its name.",
@@ -157,6 +165,7 @@
   "note": "The shapes are only in the card's picture; they are taken from the key and guide."
  },
  "youdo-3": {
+  "asks": {"n": 4, "3": "Which 2 shapes go in the gap?"},
   "goal": "We decide: which 2 shapes fit the gap.",
   "steps": [
    "Touch each shape and say its name.",
@@ -174,6 +183,7 @@
   "note": "The shapes are only in the card's picture; they are taken from the key and guide."
  },
  "youdo-4": {
+  "asks": {"n": 4, "1": "Which solids repeat?"},
   "goal": "We find: the next shape in the pattern.",
   "steps": [
    "Touch each solid and say its name.",
@@ -191,6 +201,7 @@
   "note": "The shapes are only in the card's picture; they are taken from the key and guide."
  },
  "pre-2": {
+  "asks": {"n": 4, "1": "Which part repeats?"},
   "goal": "We find: the next word. up, down, up, down, ?",
   "steps": [
    "Read: up, down, up, down.",
@@ -207,6 +218,7 @@
   "answer": "The next word is up."
  },
  "warm-3": {
+  "asks": {"n": 3, "2": "Which shape is round all over?"},
   "goal": "We find: the sphere.",
   "steps": [
    "A sphere is round all over, like a ball.",
@@ -230,6 +242,7 @@
   }
  },
  "pre-0": {
+  "asks": {"n": 3, "1": "Which shape can we hold?"},
   "goal": "We find: the 3D shape.",
   "steps": [
    "A is a triangle. It is flat. It is 2D.",
@@ -255,6 +268,7 @@
   }
  },
  "pre-1": {
+  "asks": {"n": 3, "2": "Which solid has square faces?"},
   "goal": "We find: the name of the shape.",
   "steps": [
    "Count the sides of one face: 4. It is a square.",
@@ -284,6 +298,7 @@
   }
  },
  "ido-1": {
+  "asks": {"n": 3, "2": "What comes after the cube?"},
   "goal": "We find: the 2 shapes that come next.",
   "steps": [
    "Say the shapes: cube, pyramid, sphere, cube.",
@@ -320,6 +335,7 @@
   }
  },
  "wedo-1": {
+  "asks": {"n": 4, "3": "What comes after 1 circle?"},
   "goal": "We find: the next shape.",
   "steps": [
    "Say the shapes: circle, circle, square, circle.",
@@ -357,6 +373,7 @@
   }
  },
  "wedo-2": {
+  "asks": {"n": 4, "2": "Is the order the same?"},
   "goal": "We decide: is Fatima correct?",
   "steps": [
    "The first 3 are cube, pyramid, sphere.",
@@ -388,6 +405,7 @@
   }
  },
  "wedo-3": {
+  "asks": {"n": 3, "1": "What do we draw after the triangle?"},
   "goal": "We find: a pattern that repeats rectangle, square, triangle.",
   "steps": [
    "Draw rectangle, square, triangle.",
@@ -423,6 +441,7 @@
   }
  },
  "youdo-5": {
+  "asks": {"n": 3, "1": "How many times do we draw the part?"},
   "goal": "We find: the first 6 shapes in the pattern.",
   "steps": [
    "The part is circle, circle, square. It has 3 shapes.",
@@ -458,6 +477,7 @@
   }
  },
  "youdo-6": {
+  "asks": {"n": 4, "2": "Are the last 2 shapes the same?"},
   "goal": "We decide: is this a repeating pattern?",
   "steps": [
    "The first 2 shapes are triangle, square.",
@@ -489,6 +509,7 @@
   }
  },
  "youdo-7": {
+  "asks": {"n": 3, "1": "How do we make the shapes repeat?"},
   "goal": "We find: our own repeating pattern with 2 shapes.",
   "steps": [
    "Choose 2 shapes, for example circle and square.",
@@ -524,6 +545,7 @@
   "note": "Many answers are possible. Any 2 shapes that repeat in the same order are correct."
  },
  "exit-1": {
+  "asks": {"n": 3, "1": "What comes after each square?"},
   "goal": "We find: the part that repeats.",
   "steps": [
    "Say the shapes: square, triangle, square, triangle.",
@@ -553,6 +575,7 @@
   }
  },
  "youdo-8": {
+  "asks": {"n": 3, "1": "What do we draw after the rectangle?"},
   "goal": "We find: a pattern that repeats triangle, circle, rectangle.",
   "steps": [
    "Draw triangle, circle, rectangle.",
@@ -569,6 +592,7 @@
   "pic": {"fp": "169oma3", "make": [["Take 3 shape cards: triangle, circle, rectangle.", {"k": "gk", "p": [["row", ["sh", "triangle", {"c": "g", "z": 90}], ["sh", "circle", {"c": "b", "z": 90}], ["sh", "rectangle", {"c": "p", "z": 90}], {"gap": 30}]]}], ["Lay them in the first 3 boxes. Keep the order.", {"k": "own", "crop": [-6, -6, 434, 74], "marks": [["path", "M31,11 L51,47 L11,47 Z", "g"], ["path", "M85,31 a18,18 0 1,0 36,0 a18,18 0 1,0 -36,0 Z", "b"], ["path", "M153,19 h44 v24 h-44 Z", "p"]]}], ["Take the same 3 cards again. Which one goes first?", [{"k": "own", "crop": [-6, -6, 434, 74], "marks": [["path", "M31,11 L51,47 L11,47 Z", "g"], ["path", "M85,31 a18,18 0 1,0 36,0 a18,18 0 1,0 -36,0 Z", "b"], ["path", "M153,19 h44 v24 h-44 Z", "p"], ["t", 247, 31, "?", "r", 34]]}, {"k": "gk", "p": [["row", ["sh", "circle", {"c": "b", "z": 90}], ["sh", "triangle", {"c": "g", "z": 90}], ["sh", "rectangle", {"c": "p", "z": 90}], {"gap": 30}]]}]]], "see": [["The part is triangle, circle, rectangle. There are 6 boxes.", [{"k": "gk", "p": [["row", ["sh", "triangle", {"c": "g", "z": 90}], ["sh", "circle", {"c": "b", "z": 90}], ["sh", "rectangle", {"c": "p", "z": 90}], {"gap": 30}]]}, {"k": "own", "crop": [-6, -6, 434, 74]}]], ["Draw the part in the first 3 boxes: triangle, circle, rectangle.", {"k": "own", "crop": [-6, -6, 434, 74], "marks": [["path", "M31,11 L51,47 L11,47 Z", "g"], ["path", "M85,31 a18,18 0 1,0 36,0 a18,18 0 1,0 -36,0 Z", "b"], ["path", "M153,19 h44 v24 h-44 Z", "p"]]}], ["Put a ring around the part. Now it starts again.", {"k": "own", "crop": [-6, -6, 434, 74], "marks": [["path", "M31,11 L51,47 L11,47 Z", "g"], ["path", "M85,31 a18,18 0 1,0 36,0 a18,18 0 1,0 -36,0 Z", "b"], ["path", "M153,19 h44 v24 h-44 Z", "p"], ["path", "M-2,-3 h210 v68 h-210 Z", "g"]]}], ["Point to box 4. Which shape starts the part?", {"k": "own", "crop": [-6, -6, 434, 74], "marks": [["path", "M31,11 L51,47 L11,47 Z", "g"], ["path", "M85,31 a18,18 0 1,0 36,0 a18,18 0 1,0 -36,0 Z", "b"], ["path", "M153,19 h44 v24 h-44 Z", "p"], ["path", "M-2,-3 h210 v68 h-210 Z", "g"], ["t", 247, 31, "?", "r", 34]]}], ["So draw the same part again in the last 3 boxes.", {"k": "own", "crop": [-6, -6, 434, 74], "marks": [["path", "M31,11 L51,47 L11,47 Z", "g"], ["path", "M85,31 a18,18 0 1,0 36,0 a18,18 0 1,0 -36,0 Z", "b"], ["path", "M153,19 h44 v24 h-44 Z", "p"], ["path", "M-2,-3 h210 v68 h-210 Z", "g"], ["t", 247, 31, "?", "r", 34], ["t", 319, 31, "?", "r", 34], ["t", 391, 31, "?", "r", 34]]}]], "write": [{"k": "own", "crop": [-6, -6, 434, 74], "marks": [["path", "M31,11 L51,47 L11,47 Z", "g"], ["path", "M85,31 a18,18 0 1,0 36,0 a18,18 0 1,0 -36,0 Z", "b"], ["path", "M153,19 h44 v24 h-44 Z", "p"]]}, {"k": "own", "crop": [-6, -6, 434, 74], "marks": [["path", "M31,11 L51,47 L11,47 Z", "g"], ["path", "M85,31 a18,18 0 1,0 36,0 a18,18 0 1,0 -36,0 Z", "b"], ["path", "M153,19 h44 v24 h-44 Z", "p"], ["path", "M-2,-3 h210 v68 h-210 Z", "g"]]}, {"k": "own", "crop": [-6, -6, 434, 74], "marks": [["path", "M31,11 L51,47 L11,47 Z", "g"], ["path", "M85,31 a18,18 0 1,0 36,0 a18,18 0 1,0 -36,0 Z", "b"], ["path", "M153,19 h44 v24 h-44 Z", "p"], ["path", "M-2,-3 h210 v68 h-210 Z", "g"], ["path", "M247,11 L267,47 L227,47 Z", "g"], ["path", "M301,31 a18,18 0 1,0 36,0 a18,18 0 1,0 -36,0 Z", "b"], ["path", "M369,19 h44 v24 h-44 Z", "p"]]}]}
  },
  "youdo-9": {
+  "asks": {"n": 4, "2": "What different part can row 2 repeat?"},
   "goal": "We find: an answer that works.",
   "steps": [
    "Row 1: repeat circle, square.",
@@ -583,6 +607,6 @@
    "There are 2 different patterns."
   ],
   "answer": "There are 2 different patterns. Circle, square, triangle, then again, also works.",
-  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, {"k": "own", "marks": [["paint", "M237 52a30 30 0 1 0 60 0a30 30 0 1 0 -60 0z", "r"], ["paint", "M344.4 24.4h55.2v55.2h-55.2z", "b"], ["paint", "M447 52a30 30 0 1 0 60 0a30 30 0 1 0 -60 0z", "r"], ["paint", "M554.4 24.4h55.2v55.2h-55.2z", "b"], ["paint", "M239.4 134.4h55.2v55.2h-55.2z", "b"], ["paint", "M342 162a30 30 0 1 0 60 0a30 30 0 1 0 -60 0z", "r"], ["paint", "M449.4 134.4h55.2v55.2h-55.2z", "b"], ["paint", "M554.4 134.4h55.2v55.2h-55.2z", "b"]]}]}
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own", "marks": [["ring", 10.6, 5, 182.9, 95.9]]}, {"k": "own", "marks": [["paint", "M237 52a30 30 0 1 0 60 0a30 30 0 1 0 -60 0z", "r"], ["paint", "M344.4 24.4h55.2v55.2h-55.2z", "b"], ["paint", "M447 52a30 30 0 1 0 60 0a30 30 0 1 0 -60 0z", "r"], ["paint", "M554.4 24.4h55.2v55.2h-55.2z", "b"]]}, {"k": "own", "marks": [["paint", "M237 52a30 30 0 1 0 60 0a30 30 0 1 0 -60 0z", "r"], ["paint", "M344.4 24.4h55.2v55.2h-55.2z", "b"], ["paint", "M447 52a30 30 0 1 0 60 0a30 30 0 1 0 -60 0z", "r"], ["paint", "M554.4 24.4h55.2v55.2h-55.2z", "b"], ["paint", "M239.4 134.4h55.2v55.2h-55.2z", "b"], ["paint", "M342 162a30 30 0 1 0 60 0a30 30 0 1 0 -60 0z", "r"], ["paint", "M449.4 134.4h55.2v55.2h-55.2z", "b"], ["paint", "M554.4 134.4h55.2v55.2h-55.2z", "b"]]}, {"k": "own", "marks": [["paint", "M237 52a30 30 0 1 0 60 0a30 30 0 1 0 -60 0z", "r"], ["paint", "M344.4 24.4h55.2v55.2h-55.2z", "b"], ["paint", "M447 52a30 30 0 1 0 60 0a30 30 0 1 0 -60 0z", "r"], ["paint", "M554.4 24.4h55.2v55.2h-55.2z", "b"], ["paint", "M239.4 134.4h55.2v55.2h-55.2z", "b"], ["paint", "M342 162a30 30 0 1 0 60 0a30 30 0 1 0 -60 0z", "r"], ["paint", "M449.4 134.4h55.2v55.2h-55.2z", "b"], ["paint", "M554.4 134.4h55.2v55.2h-55.2z", "b"]]}]}
  }
 }

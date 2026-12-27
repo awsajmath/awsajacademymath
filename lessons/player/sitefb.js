@@ -33,7 +33,7 @@
     ['Homework paper', () => /\/lessons\/paper\//.test(location.pathname), ['Wrong problems', 'Too long', 'Layout is off', 'Print problem']],
     ['Assessments', () => /weekly-quizzes|domain-exams|\/tests\//.test(location.pathname) || crumb() === 'Assessments', ['Wrong test for this week', 'Answer key is wrong', 'Print problem', 'Hard to find']],
     ['Intervention pathway', () => /\/intervention\//.test(location.pathname), ['Wrong strand order', 'A lesson is missing', 'Gap in the chain', 'A button doesn\'t work']],
-    ['Lessons list', () => !!crumb() && !/^(Assessments|Standards|Resources|How we teach|My Teaching|Class progress|Fluency Up!|Power Up!)$/.test(crumb()),
+    ['Lessons list', () => !!crumb() && !/^(Assessments|Standards|Resources|How we teach|My Teaching|Class progress|Extra files)$/.test(crumb()),
       ['Wrong week or order', 'A button doesn\'t work', 'A resource is missing', 'Support chip is wrong']],
     ['Home', () => /(\/|index\.html)$/.test(location.pathname) && !crumb(), ['Can\'t find a lesson', 'Numbers don\'t match', 'Link is broken', 'Slow']]];
   /* A page we make to print, in a tab of its own (practice pages, Number Fluency sheets, the lesson's print document): it gets the

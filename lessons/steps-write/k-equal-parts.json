@@ -1,5 +1,6 @@
 {
  "warm-2": {
+  "asks": {"n": 5, "2": "Which shape has 4 straight sides?"},
   "goal": "We find: which shape is the square.",
   "steps": [
    "Look at each shape.",
@@ -17,6 +18,7 @@
   "answer": "The square is the 2nd shape."
  },
  "exit-0": {
+  "asks": {"n": 4, "0": "Look at A. Are the parts the same size?"},
   "goal": "We find: the shape with equal parts.",
   "steps": [
    "Look at A. Are the parts the same size? No.",
@@ -33,6 +35,7 @@
   "keep": [-1, -1, -1, -1]
  },
  "exit-1": {
+  "asks": {"n": 4, "2": "Are 4 and 4 the same number?"},
   "goal": "We decide: are the groups equal?",
   "steps": [
    "Count the first plate: 4.",
@@ -63,6 +66,7 @@
   }
  },
  "ido-0": {
+  "asks": {"n": 4, "2": "Do the parts match?"},
   "goal": "We decide: are the parts equal?",
   "steps": [
    "Count the parts: 2.",
@@ -79,6 +83,7 @@
   "answer": "The parts are equal."
  },
  "ido-1": {
+  "asks": {"n": 4, "2": "Are 4 and 2 the same number?"},
   "goal": "We decide: are Sara's and Omar's groups equal?",
   "steps": [
    "Count one plate: 4.",
@@ -111,6 +116,7 @@
   }
  },
  "wedo-0": {
+  "asks": {"n": 5, "3": "Are 5 and 3 the same number?"},
   "goal": "We decide: are Sara's and Omar's groups equal?",
   "steps": [
    "Count one plate: 5.",
@@ -145,6 +151,7 @@
   "box": ["5", "3"]
  },
  "wedo-1": {
+  "asks": {"n": 4, "1": "Are A's 2 parts the same size?"},
   "goal": "We find: the shape with equal parts.",
   "steps": [
    "Look at A. It is cut in the middle.",
@@ -160,6 +167,7 @@
   "answer": "A has equal parts."
  },
  "wedo-2": {
+  "asks": {"n": 4, "3": "3 and 3: equal or not equal?"},
   "goal": "We decide: are Ali's and Noor's groups equal?",
   "steps": [
    "Count one plate: 3.",
@@ -191,6 +199,7 @@
   }
  },
  "youdo-0": {
+  "asks": {"n": 4, "0": "Look at A. Is one part bigger?"},
   "goal": "We find: the shape with equal parts.",
   "steps": [
    "Look at A. Is one part bigger? Yes.",
@@ -206,6 +215,7 @@
   "answer": "B has equal parts."
  },
  "youdo-1": {
+  "asks": {"n": 4, "3": "2 and 2: equal or not equal?"},
   "goal": "We decide: are the groups equal?",
   "steps": [
    "Count the first plate: 2.",
@@ -236,6 +246,7 @@
   }
  },
  "youdo-2": {
+  "asks": {"n": 6, "0": "Look at A. Are the 2 parts the same size?"},
   "goal": "We find: the shapes with equal parts, and how many.",
   "steps": [
    "Look at A. Are the 2 parts the same size? Yes.",
@@ -253,6 +264,7 @@
   "answer": "2 shapes have equal parts: A and C."
  },
  "youdo-3": {
+  "asks": {"n": 4, "2": "Are 4 and 3 the same number?"},
   "goal": "We decide: are the groups equal?",
   "steps": [
    "Count the first plate: 4.",
@@ -283,6 +295,7 @@
   }
  },
  "youdo-4": {
+  "asks": {"n": 5, "1": "Are all 4 parts the same size?"},
   "goal": "We find: the square with 4 equal parts.",
   "steps": [
    "Look at A. Count the parts: 4.",
@@ -300,6 +313,7 @@
   "answer": "A has 4 equal parts."
  },
  "youdo-5": {
+  "asks": {"n": 5, "3": "Check: are the 2 parts the same size?"},
   "goal": "We find: a line that makes 2 equal parts.",
   "steps": [
    "Fold a paper square so the sides match.",
@@ -347,6 +361,7 @@
   "answer": "4 + 2 = 6."
  },
  "warm-1": {
+  "asks": {"n": 3, "1": "Count on from 5. Where do we stop?"},
   "goal": "We find: how many counters?",
   "steps": [
    "The top row is full: 5.",
@@ -458,6 +473,7 @@
   }
  },
  "youdo-7": {
+  "asks": {"n": 4, "1": "Sara has 4. How many for Omar?"},
   "goal": "We find: one that works.",
   "steps": [
    "Draw 4 dots for Sara.",
@@ -472,6 +488,6 @@
    "4 and 4"
   ],
   "answer": "4 and 4. Any number is right if both groups match.",
-  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, [{"k": "own", "marks": [["paint", "M86.28 67a18.72 18.72 0 1 0 37.44 0a18.72 18.72 0 1 0 -37.44 0z", "r"], ["paint", "M138.28 67a18.72 18.72 0 1 0 37.44 0a18.72 18.72 0 1 0 -37.44 0z", "r"], ["paint", "M190.28 67a18.72 18.72 0 1 0 37.44 0a18.72 18.72 0 1 0 -37.44 0z", "r"], ["paint", "M86.28 119a18.72 18.72 0 1 0 37.44 0a18.72 18.72 0 1 0 -37.44 0z", "r"], ["paint", "M412.28 67a18.72 18.72 0 1 0 37.44 0a18.72 18.72 0 1 0 -37.44 0z", "y"], ["paint", "M464.28 67a18.72 18.72 0 1 0 37.44 0a18.72 18.72 0 1 0 -37.44 0z", "y"], ["paint", "M516.28 67a18.72 18.72 0 1 0 37.44 0a18.72 18.72 0 1 0 -37.44 0z", "y"], ["paint", "M412.28 119a18.72 18.72 0 1 0 37.44 0a18.72 18.72 0 1 0 -37.44 0z", "y"]]}, {"k": "eq", "rows": ["4 and 4"]}]]}
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own", "marks": [["paint", "M86.28 67a18.72 18.72 0 1 0 37.44 0a18.72 18.72 0 1 0 -37.44 0z", "r"], ["paint", "M138.28 67a18.72 18.72 0 1 0 37.44 0a18.72 18.72 0 1 0 -37.44 0z", "r"], ["paint", "M190.28 67a18.72 18.72 0 1 0 37.44 0a18.72 18.72 0 1 0 -37.44 0z", "r"], ["paint", "M86.28 119a18.72 18.72 0 1 0 37.44 0a18.72 18.72 0 1 0 -37.44 0z", "r"]]}, {"k": "own", "marks": [["paint", "M86.28 67a18.72 18.72 0 1 0 37.44 0a18.72 18.72 0 1 0 -37.44 0z", "r"], ["paint", "M138.28 67a18.72 18.72 0 1 0 37.44 0a18.72 18.72 0 1 0 -37.44 0z", "r"], ["paint", "M190.28 67a18.72 18.72 0 1 0 37.44 0a18.72 18.72 0 1 0 -37.44 0z", "r"], ["paint", "M86.28 119a18.72 18.72 0 1 0 37.44 0a18.72 18.72 0 1 0 -37.44 0z", "r"], ["paint", "M412.28 67a18.72 18.72 0 1 0 37.44 0a18.72 18.72 0 1 0 -37.44 0z", "y"], ["paint", "M464.28 67a18.72 18.72 0 1 0 37.44 0a18.72 18.72 0 1 0 -37.44 0z", "y"], ["paint", "M516.28 67a18.72 18.72 0 1 0 37.44 0a18.72 18.72 0 1 0 -37.44 0z", "y"], ["paint", "M412.28 119a18.72 18.72 0 1 0 37.44 0a18.72 18.72 0 1 0 -37.44 0z", "y"]]}, {"k": "own", "marks": [["paint", "M86.28 67a18.72 18.72 0 1 0 37.44 0a18.72 18.72 0 1 0 -37.44 0z", "r"], ["paint", "M138.28 67a18.72 18.72 0 1 0 37.44 0a18.72 18.72 0 1 0 -37.44 0z", "r"], ["paint", "M190.28 67a18.72 18.72 0 1 0 37.44 0a18.72 18.72 0 1 0 -37.44 0z", "r"], ["paint", "M86.28 119a18.72 18.72 0 1 0 37.44 0a18.72 18.72 0 1 0 -37.44 0z", "r"], ["paint", "M412.28 67a18.72 18.72 0 1 0 37.44 0a18.72 18.72 0 1 0 -37.44 0z", "y"], ["paint", "M464.28 67a18.72 18.72 0 1 0 37.44 0a18.72 18.72 0 1 0 -37.44 0z", "y"], ["paint", "M516.28 67a18.72 18.72 0 1 0 37.44 0a18.72 18.72 0 1 0 -37.44 0z", "y"], ["paint", "M412.28 119a18.72 18.72 0 1 0 37.44 0a18.72 18.72 0 1 0 -37.44 0z", "y"], ["t", 105, 67, "1", "k", 28.1], ["t", 157, 67, "2", "k", 28.1], ["t", 209, 67, "3", "k", 28.1], ["t", 105, 119, "4", "k", 28.1], ["t", 431, 67, "1", "k", 28.1], ["t", 483, 67, "2", "k", 28.1], ["t", 535, 67, "3", "k", 28.1], ["t", 431, 119, "4", "k", 28.1]]}, [{"k": "own", "marks": [["paint", "M86.28 67a18.72 18.72 0 1 0 37.44 0a18.72 18.72 0 1 0 -37.44 0z", "r"], ["paint", "M138.28 67a18.72 18.72 0 1 0 37.44 0a18.72 18.72 0 1 0 -37.44 0z", "r"], ["paint", "M190.28 67a18.72 18.72 0 1 0 37.44 0a18.72 18.72 0 1 0 -37.44 0z", "r"], ["paint", "M86.28 119a18.72 18.72 0 1 0 37.44 0a18.72 18.72 0 1 0 -37.44 0z", "r"], ["paint", "M412.28 67a18.72 18.72 0 1 0 37.44 0a18.72 18.72 0 1 0 -37.44 0z", "y"], ["paint", "M464.28 67a18.72 18.72 0 1 0 37.44 0a18.72 18.72 0 1 0 -37.44 0z", "y"], ["paint", "M516.28 67a18.72 18.72 0 1 0 37.44 0a18.72 18.72 0 1 0 -37.44 0z", "y"], ["paint", "M412.28 119a18.72 18.72 0 1 0 37.44 0a18.72 18.72 0 1 0 -37.44 0z", "y"]]}, {"k": "eq", "rows": ["4 and 4"]}]]}
  }
 }

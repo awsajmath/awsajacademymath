@@ -2,19 +2,19 @@
  "about": "Weekly quizzes: grade level (per grade, pacing and week) and pathway review-day quizzes (per strand, grade step and week). Built by lessons/_kit/render_weekly_quiz.py. Not read by assess.js yet. The site serves one student PDF and one key PDF per week (files); the HTML sources and items.json stay on GitHub (git_only).",
  "generated": "2026-12-26",
  "counts": {
-  "quizzes": 819,
-  "questions": 3945,
-  "week": 2733,
-  "as_is": 3018,
-  "same_question": 680,
-  "new_problem": 3130,
+  "quizzes": 821,
+  "questions": 3968,
+  "week": 2751,
+  "as_is": 3034,
+  "same_question": 679,
+  "new_problem": 3153,
   "gate_fail": 0,
-  "gate_warn": 4646,
+  "gate_warn": 4651,
   "layout_fail": 1,
-  "layout_warn": 1335,
-  "review": 1212,
-  "same_problem": 135,
-  "numbers": 927
+  "layout_warn": 1351,
+  "review": 1217,
+  "same_problem": 136,
+  "numbers": 934
  },
  "quizzes": [
   {
@@ -5404,7 +5404,7 @@
    "week": 16,
    "title": "Week 3 quiz",
    "subtitle": "Measurement",
-   "topic": "Measure and compare capacity",
+   "topic": "Full and empty; measure and compare capacity",
    "files": {
     "paper": "lessons/tests/quiz-k-priority/w16.pdf",
     "key": "lessons/tests/quiz-k-priority/w16-key.pdf"
@@ -5415,9 +5415,10 @@
     "items": "lessons/tests/quiz-k-priority/items.json"
    },
    "path": "versions.priority.forms.w16.items",
-   "questions": 4,
+   "questions": 5,
    "review": 2,
    "lessons": [
+    "k-full-and-empty",
     "k-measure-capacity",
     "k-compare-capacity"
    ],
@@ -5832,8 +5833,8 @@
    "strand": null,
    "week": 29,
    "title": "Week 7 quiz",
-   "subtitle": "Measurement",
-   "topic": "Subtract by counting back",
+   "subtitle": "Addition and subtraction · Measurement",
+   "topic": "Count back; missing numbers",
    "files": {
     "paper": "lessons/tests/quiz-k-priority/w29.pdf",
     "key": "lessons/tests/quiz-k-priority/w29-key.pdf"
@@ -5844,11 +5845,12 @@
     "items": "lessons/tests/quiz-k-priority/items.json"
    },
    "path": "versions.priority.forms.w29.items",
-   "questions": 4,
+   "questions": 5,
    "review": 2,
    "lessons": [
     "k-subtraction-counting-back",
     "k-subtraction-finding-the-difference",
+    "k-missing-number-problems",
     "k-days-of-the-week",
     "k-before-and-after",
     "k-months-of-the-year"
@@ -9395,8 +9397,46 @@
    "grade": "G1",
    "pacing": "essential",
    "strand": null,
-   "week": 21,
+   "week": 20,
    "title": "Week 1 quiz",
+   "subtitle": "Addition and subtraction",
+   "topic": "Add three numbers",
+   "files": {
+    "paper": "lessons/tests/quiz-g1-essential/w20.pdf",
+    "key": "lessons/tests/quiz-g1-essential/w20-key.pdf"
+   },
+   "git_only": {
+    "html": "lessons/tests/quiz-g1-essential/w20.html",
+    "key_html": "lessons/tests/quiz-g1-essential/w20-key.html",
+    "items": "lessons/tests/quiz-g1-essential/items.json"
+   },
+   "path": "versions.essential.forms.w20.items",
+   "questions": 3,
+   "review": 2,
+   "lessons": [
+    "g1-add-three-1-digit-numbers"
+   ],
+   "ccss": [
+    "1.MD.A.1",
+    "1.MD.A.2",
+    "1.MD.C.4",
+    "1.OA.A.2",
+    "1.OA.B.3"
+   ],
+   "merged_weeks": [],
+   "gate": {
+    "fail": 0,
+    "warn": 7,
+    "layout_fail": 0
+   }
+  },
+  {
+   "kind": "grade",
+   "grade": "G1",
+   "pacing": "essential",
+   "strand": null,
+   "week": 21,
+   "title": "Week 2 quiz",
    "subtitle": "Addition and subtraction",
    "topic": "Count on; fact families; add and subtract 1s",
    "files": {
@@ -9438,7 +9478,7 @@
    "pacing": "essential",
    "strand": null,
    "week": 22,
-   "title": "Week 2 quiz",
+   "title": "Week 3 quiz",
    "subtitle": "Addition and subtraction",
    "topic": "Subtract across 10; missing numbers to 20",
    "files": {
@@ -9467,7 +9507,7 @@
    "merged_weeks": [],
    "gate": {
     "fail": 0,
-    "warn": 5,
+    "warn": 4,
     "layout_fail": 0
    }
   },
@@ -9477,7 +9517,7 @@
    "pacing": "essential",
    "strand": null,
    "week": 23,
-   "title": "Week 3 quiz",
+   "title": "Week 4 quiz",
    "subtitle": "Addition and subtraction",
    "topic": "Missing numbers; word problems to 20",
    "files": {
@@ -9516,7 +9556,7 @@
    "pacing": "essential",
    "strand": null,
    "week": 24,
-   "title": "Week 4 quiz",
+   "title": "Week 5 quiz",
    "subtitle": "Addition and subtraction · Multiplication and division",
    "topic": "One-step word problems to 20",
    "files": {
@@ -11002,7 +11042,7 @@
    "week": 8,
    "title": "Week 8 quiz",
    "subtitle": "Addition and subtraction",
-   "topic": "Add and subtract 2-digit and 3-digit numbers",
+   "topic": "Add across a 10 or 100; subtract across a 10",
    "files": {
     "paper": "lessons/tests/quiz-g2-priority/w08.pdf",
     "key": "lessons/tests/quiz-g2-priority/w08-key.pdf"
@@ -11020,7 +11060,7 @@
     "g2-add-two-numbers-across-a-10",
     "g1-subtract-two-2-digit-numbers-across-a-10",
     "g2-subtract-two-numbers-across-a-10",
-    "g2-add-2-digit-and-3-digit-numbers"
+    "g2-add-two-numbers-across-a-100"
    ],
    "ccss": [
     "2.MD.B.6",
@@ -11032,7 +11072,7 @@
    "merged_weeks": [],
    "gate": {
     "fail": 0,
-    "warn": 4,
+    "warn": 3,
     "layout_fail": 0
    }
   },
@@ -11044,7 +11084,7 @@
    "week": 9,
    "title": "Week 9 quiz",
    "subtitle": "Addition and subtraction",
-   "topic": "Estimate, check, and add up to four numbers",
+   "topic": "Subtract across a 100; estimate; add up to four numbers",
    "files": {
     "paper": "lessons/tests/quiz-g2-priority/w09.pdf",
     "key": "lessons/tests/quiz-g2-priority/w09-key.pdf"
@@ -11055,22 +11095,24 @@
     "items": "lessons/tests/quiz-g2-priority/items.json"
    },
    "path": "versions.priority.forms.w09.items",
-   "questions": 5,
-   "review": 1,
+   "questions": 7,
+   "review": 2,
    "lessons": [
+    "g2-subtract-two-numbers-across-a-100",
+    "g2-add-2-digit-and-3-digit-numbers",
     "g2-subtract-a-2-digit-number-from-a-3-digit-number",
     "g2-estimate-answers",
-    "g2-inverse-operations",
     "g2-add-up-to-four-two-digit-numbers"
    ],
    "ccss": [
     "2.NBT.B.6",
-    "2.NBT.B.7"
+    "2.NBT.B.7",
+    "2.OA.B.2"
    ],
    "merged_weeks": [],
    "gate": {
     "fail": 0,
-    "warn": 6,
+    "warn": 5,
     "layout_fail": 0
    }
   },
@@ -11081,8 +11123,8 @@
    "strand": null,
    "week": 10,
    "title": "Week 10 quiz",
-   "subtitle": "Measurement",
-   "topic": "Add and subtract on a number line to 100",
+   "subtitle": "Addition and subtraction",
+   "topic": "Check your work with the inverse",
    "files": {
     "paper": "lessons/tests/quiz-g2-priority/w10.pdf",
     "key": "lessons/tests/quiz-g2-priority/w10-key.pdf"
@@ -11096,10 +11138,9 @@
    "questions": 3,
    "review": 2,
    "lessons": [
-    "g2-add-and-subtract-within-100-on-a-number-line-jumps-of-tens-and-ones"
+    "g2-inverse-operations"
    ],
    "ccss": [
-    "2.MD.B.6",
     "2.NBT.B.5",
     "2.NBT.B.7",
     "2.NBT.B.8"
@@ -11119,7 +11160,7 @@
    "week": 11,
    "title": "Week 1 quiz",
    "subtitle": "Measurement",
-   "topic": "Meters, centimeters and millimeters",
+   "topic": "Add and subtract on a number line; measure in m, cm and mm",
    "files": {
     "paper": "lessons/tests/quiz-g2-priority/w11.pdf",
     "key": "lessons/tests/quiz-g2-priority/w11-key.pdf"
@@ -11130,9 +11171,10 @@
     "items": "lessons/tests/quiz-g2-priority/items.json"
    },
    "path": "versions.priority.forms.w11.items",
-   "questions": 4,
+   "questions": 5,
    "review": 2,
    "lessons": [
+    "g2-add-and-subtract-within-100-on-a-number-line-jumps-of-tens-and-ones",
     "g2-measure-in-metres-and-centimetres",
     "g2-measure-in-millimetres",
     "g2-measure-in-centimetres-and-millimetres"
@@ -11142,12 +11184,13 @@
     "2.MD.A.2",
     "2.MD.B.6",
     "2.NBT.B.5",
+    "2.NBT.B.7",
     "2.NBT.B.8"
    ],
    "merged_weeks": [],
    "gate": {
     "fail": 0,
-    "warn": 5,
+    "warn": 4,
     "layout_fail": 0
    }
   },
@@ -14262,7 +14305,8 @@
    "review": 0,
    "lessons": [
     "g3-round-to-the-nearest-10",
-    "g3-round-to-the-nearest-100"
+    "g3-round-to-the-nearest-100",
+    "g3-round-to-the-nearest-10-100-or-1000"
    ],
    "ccss": [
     "3.NBT.A.1"
@@ -14281,8 +14325,8 @@
    "strand": null,
    "week": 2,
    "title": "Week 2 quiz",
-   "subtitle": "Counting and place value · Addition and subtraction",
-   "topic": "Add 3-digit numbers with one exchange",
+   "subtitle": "Addition and subtraction",
+   "topic": "Add 3-digit numbers with exchanges",
    "files": {
     "paper": "lessons/tests/quiz-g3-priority/w02.pdf",
     "key": "lessons/tests/quiz-g3-priority/w02-key.pdf"
@@ -14293,11 +14337,11 @@
     "items": "lessons/tests/quiz-g3-priority/items.json"
    },
    "path": "versions.priority.forms.w02.items",
-   "questions": 3,
+   "questions": 4,
    "review": 2,
    "lessons": [
-    "g3-round-to-the-nearest-10-100-or-1000",
-    "g3-add-two-4-digit-numbers-one-exchange"
+    "g3-add-two-4-digit-numbers-one-exchange",
+    "g3-add-two-4-digit-numbers-more-than-one-exchange"
    ],
    "ccss": [
     "3.NBT.A.1",
@@ -14318,7 +14362,7 @@
    "week": 3,
    "title": "Week 3 quiz",
    "subtitle": "Addition and subtraction",
-   "topic": "Add and subtract word problems to 1,000",
+   "topic": "Subtract 3-digit numbers; word problems to 1,000",
    "files": {
     "paper": "lessons/tests/quiz-g3-priority/w03.pdf",
     "key": "lessons/tests/quiz-g3-priority/w03-key.pdf"
@@ -14329,9 +14373,11 @@
     "items": "lessons/tests/quiz-g3-priority/items.json"
    },
    "path": "versions.priority.forms.w03.items",
-   "questions": 3,
+   "questions": 5,
    "review": 2,
    "lessons": [
+    "g3-subtract-two-4-digit-numbers-one-exchange",
+    "g3-subtract-two-4-digit-numbers-more-than-one-exchange",
     "g3-solve-addition-and-subtraction-word-problems-within-1000-using-bar-models"
    ],
    "ccss": [
@@ -14342,7 +14388,7 @@
    "merged_weeks": [],
    "gate": {
     "fail": 0,
-    "warn": 5,
+    "warn": 6,
     "layout_fail": 0
    }
   },
@@ -14391,7 +14437,7 @@
    "week": 5,
    "title": "Week 1 quiz",
    "subtitle": "Multiplication and division",
-   "topic": "Divide by grouping and sharing",
+   "topic": "Group and share; link multiply and divide",
    "files": {
     "paper": "lessons/tests/quiz-g3-priority/w05.pdf",
     "key": "lessons/tests/quiz-g3-priority/w05-key.pdf"
@@ -14402,16 +14448,19 @@
     "items": "lessons/tests/quiz-g3-priority/items.json"
    },
    "path": "versions.priority.forms.w05.items",
-   "questions": 4,
+   "questions": 5,
    "review": 2,
    "lessons": [
     "g1-make-equal-groups-grouping",
-    "g1-make-equal-groups-sharing"
+    "g1-make-equal-groups-sharing",
+    "g2-link-multiplication-and-division"
    ],
    "ccss": [
     "3.NBT.A.1",
     "3.OA.A.1",
-    "3.OA.A.2"
+    "3.OA.A.2",
+    "3.OA.B.6",
+    "3.OA.C.7"
    ],
    "merged_weeks": [],
    "gate": {
@@ -14820,10 +14869,48 @@
    "grade": "G3",
    "pacing": "priority",
    "strand": null,
-   "week": 17,
+   "week": 16,
    "title": "Week 1 quiz",
    "subtitle": "Fractions",
-   "topic": "Parts of a fraction; compare; improper fractions",
+   "topic": "Unit fractions and denominators",
+   "files": {
+    "paper": "lessons/tests/quiz-g3-priority/w16.pdf",
+    "key": "lessons/tests/quiz-g3-priority/w16-key.pdf"
+   },
+   "git_only": {
+    "html": "lessons/tests/quiz-g3-priority/w16.html",
+    "key_html": "lessons/tests/quiz-g3-priority/w16-key.html",
+    "items": "lessons/tests/quiz-g3-priority/items.json"
+   },
+   "path": "versions.priority.forms.w16.items",
+   "questions": 3,
+   "review": 2,
+   "lessons": [
+    "g2-understand-the-denominators-of-unit-fractions"
+   ],
+   "ccss": [
+    "3.NF.A.1",
+    "3.OA.A.3",
+    "3.OA.C.7",
+    "3.OA.D.8",
+    "3.OA.D.9"
+   ],
+   "merged_weeks": [],
+   "gate": {
+    "fail": 0,
+    "warn": 6,
+    "layout_fail": 0
+   }
+  },
+  {
+   "kind": "grade",
+   "grade": "G3",
+   "pacing": "priority",
+   "strand": null,
+   "week": 17,
+   "title": "Week 2 quiz",
+   "subtitle": "Fractions",
+   "topic": "Parts of a fraction; compare fractions",
    "files": {
     "paper": "lessons/tests/quiz-g3-priority/w17.pdf",
     "key": "lessons/tests/quiz-g3-priority/w17-key.pdf"
@@ -14837,22 +14924,21 @@
    "questions": 6,
    "review": 2,
    "lessons": [
-    "g2-understand-the-denominators-of-unit-fractions",
     "g3-understand-the-numerators-of-non-unit-fractions",
-    "g3-compare-and-order-non-unit-fractions",
-    "g3-understand-improper-fractions"
+    "g3-understand-the-whole",
+    "g2-compare-and-order-unit-fractions",
+    "g3-compare-and-order-non-unit-fractions"
    ],
    "ccss": [
+    "3.NBT.A.2",
     "3.NF.A.1",
-    "3.NF.A.3.C",
     "3.NF.A.3.D",
-    "3.OA.B.5",
-    "3.OA.D.8"
+    "3.OA.B.5"
    ],
    "merged_weeks": [],
    "gate": {
     "fail": 0,
-    "warn": 5,
+    "warn": 4,
     "layout_fail": 0
    }
   },
@@ -14862,9 +14948,9 @@
    "pacing": "priority",
    "strand": null,
    "week": 18,
-   "title": "Week 2 quiz",
+   "title": "Week 3 quiz",
    "subtitle": "Fractions",
-   "topic": "Equivalent fractions",
+   "topic": "Improper and equivalent fractions",
    "files": {
     "paper": "lessons/tests/quiz-g3-priority/w18.pdf",
     "key": "lessons/tests/quiz-g3-priority/w18-key.pdf"
@@ -14875,24 +14961,27 @@
     "items": "lessons/tests/quiz-g3-priority/items.json"
    },
    "path": "versions.priority.forms.w18.items",
-   "questions": 5,
+   "questions": 6,
    "review": 2,
    "lessons": [
+    "g3-understand-improper-fractions",
     "g2-equivalent-fractions-as-bar-models",
     "g3-equivalent-fractions-on-a-number-line",
     "g3-equivalent-fraction-families"
    ],
    "ccss": [
+    "3.NF.A.1",
     "3.NF.A.2",
     "3.NF.A.3.A",
     "3.NF.A.3.B",
+    "3.NF.A.3.C",
     "3.OA.B.5",
     "3.OA.D.9"
    ],
    "merged_weeks": [],
    "gate": {
     "fail": 0,
-    "warn": 7,
+    "warn": 8,
     "layout_fail": 0
    }
   },
@@ -18198,8 +18287,8 @@
    "strand": null,
    "week": 5,
    "title": "Week 5 quiz",
-   "subtitle": "Counting and place value",
-   "topic": "Multiply and divide tens and hundreds",
+   "subtitle": "Multiplication and division · Counting and place value",
+   "topic": "Multiply by 10, 100 and 1,000; multiples of 10",
    "files": {
     "paper": "lessons/tests/quiz-g4-priority/w05.pdf",
     "key": "lessons/tests/quiz-g4-priority/w05-key.pdf"
@@ -18210,9 +18299,10 @@
     "items": "lessons/tests/quiz-g4-priority/items.json"
    },
    "path": "versions.priority.forms.w05.items",
-   "questions": 3,
+   "questions": 4,
    "review": 2,
    "lessons": [
+    "g4-multiply-by-10-100-and-1000",
     "g4-multiply-and-divide-multiples-of-10-using-basic-facts-e-g-90-x-50-300-30"
    ],
    "ccss": [
@@ -18224,7 +18314,7 @@
    "merged_weeks": [],
    "gate": {
     "fail": 0,
-    "warn": 5,
+    "warn": 4,
     "layout_fail": 0
    }
   },
@@ -18314,7 +18404,7 @@
    "week": 8,
    "title": "Week 8 quiz",
    "subtitle": "Multiplication and division",
-   "topic": "Divide with an area model; multiply 2-digit numbers",
+   "topic": "Multiply by 1-digit and 2-digit numbers",
    "files": {
     "paper": "lessons/tests/quiz-g4-priority/w08.pdf",
     "key": "lessons/tests/quiz-g4-priority/w08-key.pdf"
@@ -18325,22 +18415,22 @@
     "items": "lessons/tests/quiz-g4-priority/items.json"
    },
    "path": "versions.priority.forms.w08.items",
-   "questions": 4,
+   "questions": 5,
    "review": 2,
    "lessons": [
-    "g4-divide-with-an-area-model",
-    "g3-multiply-a-2-digit-number-by-a-1-digit-number"
+    "g3-multiply-a-2-digit-number-by-a-1-digit-number",
+    "g3-multiply-a-3-digit-number-by-a-1-digit-number",
+    "g4-multiply-a-2-digit-number-by-a-2-digit-number-area-model"
    ],
    "ccss": [
     "4.NBT.A.3",
     "4.NBT.B.4",
-    "4.NBT.B.5",
-    "4.NBT.B.6"
+    "4.NBT.B.5"
    ],
    "merged_weeks": [],
    "gate": {
     "fail": 0,
-    "warn": 7,
+    "warn": 6,
     "layout_fail": 0
    }
   },
@@ -18351,8 +18441,8 @@
    "strand": null,
    "week": 9,
    "title": "Week 9 quiz",
-   "subtitle": "Number and operations in base ten",
-   "topic": "Divide with remainders",
+   "subtitle": "Multiplication and division",
+   "topic": "Divide by a 1-digit number; remainders",
    "files": {
     "paper": "lessons/tests/quiz-g4-priority/w09.pdf",
     "key": "lessons/tests/quiz-g4-priority/w09-key.pdf"
@@ -18363,10 +18453,12 @@
     "items": "lessons/tests/quiz-g4-priority/items.json"
    },
    "path": "versions.priority.forms.w09.items",
-   "questions": 3,
+   "questions": 5,
    "review": 2,
    "lessons": [
-    "g2-divide-a-2-digit-number-by-a-1-digit-number-with-remainders"
+    "g2-divide-a-2-digit-number-by-a-1-digit-number-with-remainders",
+    "g4-divide-with-an-area-model",
+    "g3-divide-a-3-digit-number-by-a-1-digit-number"
    ],
    "ccss": [
     "4.NBT.A.1",
@@ -18654,7 +18746,7 @@
    "week": 17,
    "title": "Week 7 quiz",
    "subtitle": "Fractions and decimals",
-   "topic": "Multiply a unit fraction; add tenths and hundredths",
+   "topic": "Multiply fractions by whole numbers; add tenths and hundredths",
    "files": {
     "paper": "lessons/tests/quiz-g4-priority/w17.pdf",
     "key": "lessons/tests/quiz-g4-priority/w17-key.pdf"
@@ -18665,10 +18757,11 @@
     "items": "lessons/tests/quiz-g4-priority/items.json"
    },
    "path": "versions.priority.forms.w17.items",
-   "questions": 4,
+   "questions": 5,
    "review": 2,
    "lessons": [
     "g4-multiply-a-unit-fraction-by-an-integer",
+    "g4-multiply-a-non-unit-fraction-by-an-integer",
     "g4-add-tenths-and-hundredths-rename-tenths-as-hundredths"
    ],
    "ccss": [
@@ -22303,7 +22396,7 @@
    "week": 9,
    "title": "Week 9 quiz",
    "subtitle": "Fractions and decimals",
-   "topic": "Add, subtract and multiply decimals",
+   "topic": "Multiply and divide decimals; add and subtract",
    "files": {
     "paper": "lessons/tests/quiz-g5-priority/w09.pdf",
     "key": "lessons/tests/quiz-g5-priority/w09-key.pdf"
@@ -22314,11 +22407,13 @@
     "items": "lessons/tests/quiz-g5-priority/items.json"
    },
    "path": "versions.priority.forms.w09.items",
-   "questions": 4,
+   "questions": 6,
    "review": 2,
    "lessons": [
+    "g5-multiply-decimals-by-integers",
     "g5-multiply-decimals-by-decimals",
-    "g5-add-and-subtract-decimals"
+    "g5-add-and-subtract-decimals",
+    "g5-divide-decimals-by-integers"
    ],
    "ccss": [
     "5.NBT.B.6",
@@ -22327,7 +22422,7 @@
    "merged_weeks": [],
    "gate": {
     "fail": 0,
-    "warn": 4,
+    "warn": 2,
     "layout_fail": 0
    }
   },
@@ -22375,7 +22470,7 @@
    "week": 11,
    "title": "Week 1 quiz",
    "subtitle": "Fractions and decimals",
-   "topic": "Add and subtract fractions and mixed numbers",
+   "topic": "Add and subtract fractions; multi-step problems",
    "files": {
     "paper": "lessons/tests/quiz-g5-priority/w11.pdf",
     "key": "lessons/tests/quiz-g5-priority/w11-key.pdf"
@@ -22392,17 +22487,19 @@
     "g5-add-and-subtract-simple-fractions",
     "g5-add-and-subtract-any-two-fractions",
     "g5-add-mixed-numbers",
-    "g5-subtract-mixed-numbers"
+    "g5-subtract-mixed-numbers",
+    "g5-multi-step-problems"
    ],
    "ccss": [
     "5.NBT.A.3",
     "5.NBT.B.7",
-    "5.NF.A.1"
+    "5.NF.A.1",
+    "5.NF.A.2"
    ],
    "merged_weeks": [],
    "gate": {
     "fail": 0,
-    "warn": 7,
+    "warn": 6,
     "layout_fail": 0
    }
   },

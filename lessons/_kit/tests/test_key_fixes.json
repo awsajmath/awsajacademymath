@@ -26749,6 +26749,56 @@
     ]
    ],
    "sig_now": "0caf4b0b8f58"
+  },
+  {
+   "sig": "cb3ff1d333d4",
+   "q": "Use the bar. Complete. 2/7 × 3 =",
+   "seen_in": "g4-fractions-b/priority-pre 8",
+   "why": "There is one answer, a fraction, but the online words asked for answers in order.",
+   "online": {
+    "form_prompt": "Use the bar. Complete. 2/7 × 3 = ___ Type the fraction.",
+    "kind": "text",
+    "answer": "6/7",
+    "accept": [
+     "6/7",
+     "2/7 × 3 = 6/7"
+    ],
+    "scoring": "auto",
+    "choices": []
+   }
+  },
+  {
+   "sig": "9286713e391f",
+   "q": "Multiply. 2/9 × 4 =",
+   "seen_in": "g4-fractions-b/priority-pre 9",
+   "why": "There is one answer, a fraction, but the online words asked for answers in order.",
+   "online": {
+    "form_prompt": "Multiply. 2/9 × 4 = ___ Type the fraction.",
+    "kind": "text",
+    "answer": "8/9",
+    "accept": [
+     "8/9",
+     "2/9 × 4 = 8/9"
+    ],
+    "scoring": "auto",
+    "choices": []
+   }
+  },
+  {
+   "sig": "1d10178c4625",
+   "q": "What fraction of the bar is shaded?",
+   "seen_in": "g3-fractions/priority-pre 5",
+   "why": "The online words did not say to type a fraction.",
+   "online": {
+    "form_prompt": "What fraction of the bar is shaded? ___ Type the fraction.",
+    "kind": "text",
+    "answer": "5/8",
+    "accept": [
+     "5/8"
+    ],
+    "scoring": "auto",
+    "choices": []
+   }
   }
  ]
 }

@@ -1,5 +1,6 @@
 {
  "exit-0": {
+  "asks": {"n": 5, "4": "What shape has 4 sides, all the same?"},
   "goal": "We find: how many sides the shape has, and its name.",
   "steps": [
    "Each stick is 1 side. Do not count the balls.",
@@ -18,6 +19,7 @@
   "keep": [-1, -1, -1, -1, -1]
  },
  "exit-1": {
+  "asks": {"n": 6, "4": "How many sides are long? How many short?"},
   "goal": "We decide: how to draw a rectangle on the dots.",
   "steps": [
    "Use a ruler. Join the dots with straight lines.",
@@ -36,6 +38,7 @@
   "answer": "I drew a rectangle with 2 long sides and 2 short sides."
  },
  "ido-0": {
+  "asks": {"n": 5, "3": "What shape has 3 sides?"},
   "goal": "We find: how many sides the shape has, and its name.",
   "steps": [
    "Each stick is 1 side. Do not count the balls.",
@@ -53,6 +56,7 @@
   "answer": "It has 3 sides. It is a triangle."
  },
  "ido-1": {
+  "asks": {"n": 5, "1": "How many sides are missing?"},
   "goal": "We find: the last side of the square.",
   "steps": [
    "Count the sticks: 1, 2, 3.",
@@ -70,6 +74,7 @@
   "answer": "I draw the 4th side along the dashed line."
  },
  "pre-0": {
+  "asks": {"n": 5, "2": "Which shape has 4 straight sides?"},
   "goal": "We find: which shape is the square.",
   "steps": [
    "Look at each shape.",
@@ -87,6 +92,7 @@
   "answer": "The square is the 2nd shape."
  },
  "pre-1": {
+  "asks": {"n": 5, "4": "How many sides did we count?"},
   "goal": "We find: how many sides a triangle has.",
   "steps": [
    "Put a finger on one side. Mark it.",
@@ -103,6 +109,7 @@
   "answer": "A triangle has 3 sides."
  },
  "pre-2": {
+  "asks": {"n": 6, "5": "How many corners did we count?"},
   "goal": "We find: how many corners a square has.",
   "steps": [
    "A corner is where 2 sides meet.",
@@ -119,6 +126,7 @@
   "answer": "A square has 4 corners."
  },
  "wedo-1": {
+  "asks": {"n": 5, "2": "Can a triangle have 4 sides?"},
   "goal": "We find: how many sides the shape has, and its name.",
   "steps": [
    "Each stick is 1 side. Do not count the balls.",
@@ -136,6 +144,7 @@
   "answer": "It has 4 sides. It is a rectangle."
  },
  "wedo-2": {
+  "asks": {"n": 5, "3": "Are the 4 sides the same length?"},
   "goal": "We decide: how to draw a square on the dots.",
   "steps": [
    "Start at a dot. Use a ruler.",
@@ -155,6 +164,7 @@
   "note": "Key says 'for example 2 dots by 2 dots'; guide says 'go 2 across, 2 down'. Steps follow the guide; any square on the dots is right."
  },
  "youdo-1": {
+  "asks": {"n": 5, "1": "How many sides are missing?"},
   "goal": "We find: the last side of the triangle.",
   "steps": [
    "Count the sticks: 1, 2.",
@@ -172,6 +182,7 @@
   "answer": "I draw the 3rd side along the dashed line."
  },
  "youdo-5": {
+  "asks": {"n": 6, "3": "Where does the last side go?"},
   "goal": "We decide: how to draw a triangle on the dots.",
   "steps": [
    "Choose 3 dots that are not in a line.",
@@ -190,6 +201,7 @@
   "answer": "I drew a triangle with 3 straight sides and 3 corners."
  },
  "youdo-6": {
+  "asks": {"n": 5, "1": "How many sticks does a square need?"},
   "goal": "We decide: can Joud build a square with 3 sticks? Circle True or False.",
   "steps": [
    "A square has 4 sides.",
@@ -207,6 +219,7 @@
   "answer": "False: a square needs 4 sticks, not 3."
  },
  "youdo-7": {
+  "asks": {"n": 5, "3": "Are all 4 sides the same length?"},
   "goal": "We decide: how to draw a shape with 4 sides that is not a square.",
   "steps": [
    "Use a ruler. Join the dots with straight lines.",
@@ -224,6 +237,7 @@
   "note": "make_it and see_it say to make and draw a square; this card asks for a 4-sided shape that is not a square."
  },
  "warm-0": {
+  "asks": {"n": 3, "1": "The top row has 5. What comes next?"},
   "goal": "We find: how many counters?",
   "steps": [
    "The top row is full: 5.",
@@ -239,6 +253,7 @@
   "answer": "There are 8 counters."
  },
  "warm-1": {
+  "asks": {"n": 3, "1": "Which line goes further?"},
   "goal": "We decide: which line is longer?",
   "steps": [
    "They start at the same line.",
@@ -293,6 +308,7 @@
   "box": ["17"]
  },
  "wedo-0": {
+  "asks": {"n": 4, "3": "Which shape uses 4 sticks?"},
   "goal": "We decide: which shape can we build?",
   "steps": [
    "Count the sticks: 4.",
@@ -324,6 +340,7 @@
   }
  },
  "wedo-3": {
+  "asks": {"n": 4, "2": "When do we stop counting?"},
   "goal": "We find: how many sides the shape has.",
   "steps": [
    "Start at one stick. Say 1.",
@@ -361,6 +378,7 @@
   }
  },
  "youdo-0": {
+  "asks": {"n": 4, "3": "How many sides? What shape is it?"},
   "goal": "We find: how many sides the shape has.",
   "steps": [
    "Start at one stick. Say 1.",
@@ -398,6 +416,7 @@
   }
  },
  "youdo-2": {
+  "asks": {"n": 4, "3": "Which shape uses 3 sticks?"},
   "goal": "We decide: which shape can we build?",
   "steps": [
    "Count the sticks: 3.",
@@ -465,6 +484,7 @@
   }
  },
  "youdo-4": {
+  "asks": {"n": 4, "3": "How many sides did we count?"},
   "goal": "We find: how many sides the shape has.",
   "steps": [
    "Start at one stick. Say 1.",

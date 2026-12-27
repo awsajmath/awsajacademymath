@@ -15,6 +15,7 @@
   "answer": "The next number is 70."
  },
  "warm-1": {
+  "asks": {"n": 6, "3": "A triangle has 3 sides. How many sides does a square have?"},
   "goal": "We find: which shape has 4 sides.",
   "steps": [
    "Count the sides of each shape, one side at a time.",
@@ -32,6 +33,7 @@
   "answer": "The square has 4 sides."
  },
  "warm-2": {
+  "asks": {"n": 3, "1": "Start at 25. How do we count on with the other coins?"},
   "goal": "We find: the total of 25 dh, 10 dh, 5 dh and 5 dh.",
   "steps": [
    "Start with the biggest coin: 25 dh.",
@@ -95,6 +97,7 @@
   "answer": "The number is 65."
  },
  "wedo-0": {
+  "asks": {"n": 5, "2": "4 equal intervals make 40. How much is each interval worth?"},
   "goal": "We find: the missing numbers.",
   "steps": [
    "The line starts at 0. It ends at 40.",
@@ -128,6 +131,7 @@
   "answer": "The missing numbers are 10, 20, 30, 40 and 50. Each interval is worth 10."
  },
  "wedo-2": {
+  "asks": {"n": 5, "2": "10 equal intervals make 50. How much is each interval?"},
   "goal": "We decide: does this line count up in 5s?",
   "steps": [
    "The line starts at 0. It ends at 50.",
@@ -162,6 +166,7 @@
   "answer": "Each interval is worth 10. Draw arrows on the 3rd and 8th marks after 0."
  },
  "wedo-4": {
+  "asks": {"n": 4, "2": "Halfway is 25. Is the arrow before or after halfway?"},
   "goal": "We find: the 2 marks the arrow is between, and about what number it shows.",
   "steps": [
    "The arrow is between 20 and 30.",
@@ -178,6 +183,7 @@
   "answer": "It is between 20 and 30, closer to 30. It is about 28."
  },
  "youdo-0": {
+  "asks": {"n": 3, "0": "How much do the marks go up each time?"},
   "goal": "We find: the missing numbers.",
   "steps": [
    "The marks go up in 10s.",
@@ -193,6 +199,7 @@
   "answer": "The missing numbers are 30, 40, 70 and 90."
  },
  "youdo-1": {
+  "asks": {"n": 4, "0": "How much more is each mark?"},
   "goal": "We find: the missing numbers.",
   "steps": [
    "Each mark is 1 more.",
@@ -310,9 +317,10 @@
    "67, 68 or 69."
   ],
   "answer": "66, 67, 68 and 69. 65 is exactly halfway.",
-  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["The arrow could be at ?."]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["The arrow could be at ?."]}], [{"k": "own"}, {"k": "eq", "rows": ["The arrow could be at ?."]}], [{"k": "own"}, {"k": "eq", "rows": ["The arrow could be at ?."]}], [{"k": "own", "marks": [["line", 411.52, 92, 428.68, 92, "r"], ["path", "M411.52 80V60H428.68V80", "r"], ["t", 420.1, 36, "66, 67, 68, 69", "r", 28]]}, {"k": "eq", "rows": ["The arrow could be at ?."]}]]}
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["The arrow could be at ?."]}]]], "write": [[{"k": "own", "marks": [["line", 406.7, 75, 406.7, 110.5, "o"], ["t", 406.7, 57.3, "65", "k", 30]]}, {"k": "eq", "rows": ["The arrow could be at ?."]}], [{"k": "own", "marks": [["line", 406.7, 75, 406.7, 110.5, "o"], ["t", 382.6, 59, "65", "k", 30], ["arrow", 411, 66.1, 490.9, 66.1, "o"]]}, {"k": "eq", "rows": ["The arrow could be at ?."]}], [{"k": "own", "marks": [["line", 406.7, 75, 406.7, 110.5, "o"], ["line", 435.1, 75, 435.1, 110.5, "o"], ["t", 387.9, 57.3, "65", "k", 30], ["t", 457.2, 57.3, "70", "k", 30]]}, {"k": "eq", "rows": ["The arrow could be at ?."]}], [{"k": "own", "marks": [["line", 411.52, 92, 428.68, 92, "r"], ["path", "M411.52 80V60H428.68V80", "r"], ["t", 420.1, 36, "66, 67, 68, 69", "r", 28]]}, {"k": "eq", "rows": ["The arrow could be at ?."]}]]}
  },
  "youdo-7": {
+  "asks": {"n": 4, "2": "Which two tens is 79 between? Which one is closer?"},
   "goal": "We decide: where 27, 48 and 79 go.",
   "steps": [
    "27 is between 20 and 30. It is just past halfway, 25.",
@@ -346,6 +354,7 @@
   "answer": "Draw the arrow halfway between 70 and 80."
  },
  "pre-2": {
+  "asks": {"n": 3, "1": "Do we count the spaces or the marks?"},
   "goal": "We find: how many intervals (spaces) from 0 to 20?",
   "steps": [
    "Touch each space from 0 to 20.",
@@ -375,6 +384,7 @@
   "answer": "100 ÷ 10 = 10."
  },
  "warm-3": {
+  "asks": {"n": 4, "1": "Look at the short hand. Which hour has it gone past?"},
   "goal": "We find: what time the clock shows.",
   "steps": [
    "Count in 5s from 12 to the long hand: 5, 10, 15, 20, 25, 30, 35, 40, 45.",
@@ -406,6 +416,7 @@
   "answer": "48 + 30 = 78."
  },
  "youdo-8": {
+  "asks": {"n": 4, "2": "Halfway is 35. Is the arrow before or after halfway?"},
   "boxes": ["30", "40", "30"],
   "goal": "We find: the 2 marks the arrow is between, and about what number it shows.",
   "steps": [
@@ -445,6 +456,7 @@
   "pic": {"fp": "1r4fzvq", "first": true, "make": [["Hold a counting stick with 10 equal parts. One end is 0. The other end is 100.", {"k": "line", "lo": 0, "hi": 100, "step": 10, "lab": "ends"}], ["Point to each mark. Count in 10s from 0.", {"k": "line", "lo": 0, "hi": 100, "step": 10, "lab": "ends", "jumps": [[0, 10, "10"], [10, 20, "20"]]}], ["Put a counter on 40 and a counter on 70. Which marks are they?", [{"k": "line", "lo": 0, "hi": 100, "step": 10, "lab": "ends"}, {"k": "cards", "items": ["40", "70"]}]]], "see": [["Look at the number line. Only 0 and 100 have numbers.", {"k": "own", "crop": [0, -42, 400, 152]}], ["Count the intervals. How much is each one? 100 ÷ 10 = ?", [{"k": "own", "h": 110}, {"k": "line", "lo": 0, "hi": 100, "step": 10, "lab": "ends", "jumps": [[0, 10, "1"], [10, 20, "2"], [20, 30, "3"], [30, 40, "4"], [40, 50, "5"], [50, 60, "6"], [60, 70, "7"], [70, 80, "8"], [80, 90, "9"], [90, 100, "10"]]}]], ["Each interval is 10. Count on in 10s from 0.", [{"k": "own", "h": 110}, {"k": "line", "lo": 0, "hi": 100, "step": 10, "lab": "ends", "jumps": [[0, 10, "10"], [10, 20, "20"], [20, 30, "30"]]}]], ["So count to 40, then to 70. Draw an arrow at each mark.", [{"k": "own", "h": 200, "crop": [0, -42, 400, 152]}, {"k": "cards", "items": ["40", "70"]}]]], "write": [[{"k": "own", "h": 110}, {"k": "line", "lo": 0, "hi": 100, "step": 10, "lab": "ends", "jumps": [[0, 10, "1"], [10, 20, "2"], [20, 30, "3"], [30, 40, "4"], [40, 50, "5"], [50, 60, "6"], [60, 70, "7"], [70, 80, "8"], [80, 90, "9"], [90, 100, "10"]]}], [{"k": "own", "h": 170, "crop": [0, -42, 400, 152]}, {"k": "line", "lo": 0, "hi": 100, "step": 10, "lab": "ends", "jumps": [[0, 10, "?"]]}], {"k": "own", "marks": [["t", 67.2, 80, "10", "n", 19], ["t", 100.4, 80, "20", "n", 19], ["t", 133.6, 80, "30", "n", 19], ["t", 166.8, 80, "40", "n", 19], ["arrow", 166.8, -16, 166.8, 38, "r"], ["t", 166.8, -28, "40", "r", 26]], "crop": [0, -42, 400, 152]}, {"k": "own", "marks": [["t", 67.2, 80, "10", "n", 19], ["t", 100.4, 80, "20", "n", 19], ["t", 133.6, 80, "30", "n", 19], ["t", 166.8, 80, "40", "n", 19], ["t", 200.0, 80, "50", "n", 19], ["t", 233.2, 80, "60", "n", 19], ["t", 266.4, 80, "70", "n", 19], ["arrow", 166.8, -16, 166.8, 38, "r"], ["t", 166.8, -28, "40", "r", 26], ["arrow", 266.4, -16, 266.4, 38, "r"], ["t", 266.4, -28, "70", "r", 26]], "crop": [0, -42, 400, 152]}, {"k": "own", "marks": [["t", 67.2, 80, "10", "n", 19], ["t", 100.4, 80, "20", "n", 19], ["t", 133.6, 80, "30", "n", 19], ["t", 166.8, 80, "40", "n", 19], ["t", 200.0, 80, "50", "n", 19], ["t", 233.2, 80, "60", "n", 19], ["t", 266.4, 80, "70", "n", 19], ["arrow", 166.8, -16, 166.8, 38, "b"], ["t", 166.8, -28, "40", "b", 26], ["arrow", 266.4, -16, 266.4, 38, "b"], ["t", 266.4, -28, "70", "b", 26]], "crop": [0, -42, 400, 152]}]}
  },
  "youdo-10": {
+  "asks": {"n": 5, "2": "8 equal intervals make 40. How much is each interval?"},
   "goal": "We decide: does this line count up in 5s?",
   "steps": [
    "The line starts at 0. It ends at 40.",
@@ -496,6 +508,6 @@
    "each interval is worth 10"
   ],
   "answer": "0 to 50: each interval is worth 10 · 0 to 10: each interval is worth 2 · 0 to 100: each interval is worth 20. 0 to 5 and 0 to 25 work too.",
-  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["0 to ?: each interval is worth ?"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["0 to ?: each interval is worth ?"]}], [{"k": "own"}, {"k": "eq", "rows": ["0 to 50: each interval is worth ?"]}], {"k": "own"}, [{"k": "own", "marks": [["t", 164.0, 78, 10, "b", 28], ["t", 268.0, 78, 20, "b", 28], ["t", 372.0, 78, 30, "b", 28], ["t", 476.0, 78, 40, "b", 28], ["t", 580.0, 78, 50, "r", 28]]}, {"k": "eq", "rows": ["0 to 50: each interval is worth 10", "0 to 10: each interval is worth 2", "0 to 100: each interval is worth 20"]}]]}
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["0 to ?: each interval is worth ?"]}]]], "write": [[{"k": "own", "marks": [["t", 111.8, 11, "1", "k", 22], ["t", 214.8, 11, "2", "k", 22], ["t", 319.6, 11, "3", "k", 22], ["t", 424.3, 11, "4", "k", 22], ["t", 527.3, 11, "5", "k", 22]]}, {"k": "eq", "rows": ["0 to ?: each interval is worth ?"]}], [{"k": "own", "marks": [["t", 580.0, 78, 50, "r", 28]]}, {"k": "eq", "rows": ["0 to 50: each interval is worth ?"]}], [{"k": "own", "marks": [["t", 580.0, 78, 50, "r", 28], ["t", 111.8, 11, "10", "k", 22], ["t", 214.8, 11, "10", "k", 22], ["t", 319.6, 11, "10", "k", 22], ["t", 424.3, 11, "10", "k", 22], ["t", 527.3, 11, "10", "k", 22]]}, {"k": "eq", "rows": ["0 to 50: each interval is worth ?"]}], [{"k": "own", "marks": [["t", 164.0, 78, 10, "b", 28], ["t", 268.0, 78, 20, "b", 28], ["t", 372.0, 78, 30, "b", 28], ["t", 476.0, 78, 40, "b", 28], ["t", 580.0, 78, 50, "r", 28]]}, {"k": "eq", "rows": ["0 to 50: each interval is worth 10", "0 to 10: each interval is worth 2", "0 to 100: each interval is worth 20"]}]]}
  }
 }

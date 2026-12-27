@@ -240,6 +240,7 @@
   "seePics": [-1, [{"k": "own", "n": 0}, {"k": "eq", "rows": ["35° + 75° = ?"], "size": 34}], [{"k": "own", "n": 0}, {"k": "eq", "rows": ["35° + 75° = 110°", "180° − 110° = ?"], "size": 32}], [{"k": "own", "n": 0}, {"k": "eq", "rows": ["d = ?"], "size": 36}]]
  },
  "youdo-6": {
+  "asks": {"n": 4, "1": "One angle is 90°. How many degrees are left?"},
   "goal": "We find: 3 ways that work.",
   "steps": [
    "The 3 angles add to 180°.",
@@ -409,6 +410,7 @@
   }
  },
  "warm-1": {
+  "asks": {"n": 3, "2": "Which angle is smaller than the square corner?"},
   "goal": "We find: the acute angle.",
   "steps": [
    "An acute angle is smaller than a square corner (90°).",

@@ -1,10 +1,10 @@
 {
  "slug": "g1-subtract-two-2-digit-numbers-not-across-a-10",
  "scripts": {
-  "96bc93aada": "9 needs 1 / to *make 10*. / 6 is 1 and 5. | 9 + 1 = 10. / 10 + 5 = [15].",
+  "96bc93aada": "9 needs 1 / to *make 10*. / 6 is 1 and 5. | 9 + 1 = 10. / 10 + 5 = [15]. / 9 + 6 = [15].",
   "658f4b5b37": "69 and 1 more / makes a *new ten*. | After 69 / comes [70].",
   "b76c65b0a8": "I count the *greatest* coins first. / Then I count on. | 10, 20, [25]. / There are [25] dirhams.",
-  "b8d4aef7c0": "I take away *tens* / like ones. / 6 − 2 = [4]. | 6 tens − 2 tens / = [4] tens / = [40].",
+  "b8d4aef7c0": "I take away *tens* / like ones. / 6 − 2 = [4]. | 6 tens − 2 tens / = [4] tens / = [40]. / 60 − 20 = [40].",
   "b5b1922949": "*Take away* makes it less. | 8 take away 7 / is [1].",
   "60563da370": "I take away *ones*. / Only the ones change. | 8 − 7 = [1]. / So 48 − 7 = [41].",
   "c1b92a5c2f": "I take away *tens*. / Only the tens change. | 5 tens − 2 tens / = [3] tens. / 58 − 20 = [38].",

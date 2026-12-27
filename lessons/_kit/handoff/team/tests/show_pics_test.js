@@ -6,6 +6,7 @@
      python3 -m http.server PORT (repo root)   then   node lessons/_kit/handoff/team/tests/show_pics_test.js PORT [every=N | part=1/3 | only=slug,..]
    every=N looks at one lesson in N (default 12, under a minute); part=1/3 looks at a third of all the lessons */
 'use strict';
+require('./teacher_view.js');
 const PW = ['/opt/node22/lib/node_modules/playwright', '/opt/node-tools/node_modules/playwright', 'playwright'].find(p => { try { require.resolve(p); return true; } catch (e) { return false; } });
 const { chromium } = require(PW), fs = require('fs'), path = require('path');
 const A = process.argv.slice(2), PORT = +(A.find(a => /^\d+$/.test(a)) || 8773), arg = k => (A.find(a => a.startsWith(k + '=')) || '').split('=')[1];

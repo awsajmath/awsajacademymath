@@ -6,6 +6,7 @@
 //   mark      (--key) a True/False or Yes/No question with no right answer marked
 // node lessons/_kit/tests/board_questions_test.js PORT [--key] [--part 1/4] [folder or folder/form ...]
 // Test the published copy too: publish.py --stage DIR, then serve DIR and give its port.
+require('../handoff/team/tests/teacher_view.js');
 const { chromium } = require('playwright'), fs = require('fs'), path = require('path');
 const arg = process.argv.slice(2), port = arg.shift(), key = arg.includes('--key');
 const pi = arg.indexOf('--part'), [part, parts] = pi >= 0 ? arg.splice(pi, 2)[1].split('/').map(Number) : [1, 1];

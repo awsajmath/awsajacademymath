@@ -7,6 +7,7 @@
 // chip sits at the right end of the lesson-parts row; the toolbar is the bottom bar (Back, the count, Next, Clear, Show
 // answer) with the pens on the left rail; the bottom bar folds to a "Buttons" handle.
 //   node lessons/_kit/handoff/team/tests/simplify_coach_test.js PORT [--shots DIR]
+require('./teacher_view.js');
 const PW = ['/opt/node22/lib/node_modules/playwright', '/opt/node-tools/node_modules/playwright', 'playwright'].find(p => { try { require.resolve(p); return true; } catch (e) { return false; } });
 const { chromium } = require(PW);
 const argv = process.argv.slice(2), si = argv.indexOf('--shots'), SHOTS = si >= 0 ? argv.splice(si, 2)[1] : '';
@@ -102,7 +103,8 @@ const box = (p, s) => p.evaluate(s => { const e = document.querySelector(s); if 
     await p.click('#coachPop [data-ct=plan]'); await p.waitForTimeout(200);
     ok(await p.$$eval('#coachPlan .cp-r', x => x.length) === 5, `${tag}: Plan lists the 5 parts`);
     const tot0 = await p.$eval('#coachPlan .cp-tot b', e => parseInt(e.textContent));
-    ok(g === 'pk4' ? tot0 < 40 : tot0 >= 40, `${tag}: grade default (${tot0} min)`);
+
+    ok(await p.evaluate(() => { const m = window.AwsajParts.minutes(); return window.AwsajCoach.plan().every(q => q.min === m[q.name]); }) && tot0 > 10, `${tag}: the clock has the minutes of the bar (${tot0} min)`);
     await p.click('#coachPlan .cp-r[data-p="We Do"] .cp-pm[data-d="1"]'); await p.click('#coachPlan .cp-r[data-p="Exit"] input[data-k=on]');
     const tot1 = await p.$eval('#coachPlan .cp-tot b', e => parseInt(e.textContent));
     const exitMin = await p.evaluate(() => window.AwsajCoach.plan().find(x => x.name === 'Exit').min);

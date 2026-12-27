@@ -15,7 +15,7 @@
     ['fractions-decimals-percentages', 'bars', 'Fractions'], ['measurement', 'ruler', 'Measure'], ['geometry', 'shape', 'Shapes'], ['statistics-data', 'chart', 'Data'], ['operations-algebra', 'algebra', 'Algebra']];
   const NAME = { 'counting-place-value': 'Counting and Place Value', 'addition-subtraction': 'Addition and Subtraction', 'multiplication-division-operations': 'Multiplication and Division',
     'fractions-decimals-percentages': 'Fractions, Decimals and Percentages', 'measurement': 'Measurement', 'geometry': 'Geometry', 'statistics-data': 'Statistics and Data', 'operations-algebra': 'Operations and Algebra' };
-  const PAGES = [['fluency', 'Fluency Up!', 'star'], ['boost', 'Power Up!', 'bolt'], ['assess', 'Assessments', 'check'], ['ccss', 'Standards', 'flag'], ['howto', 'How we teach', 'teach']];
+  const PAGES = [['assess', 'Assessments', 'check'], ['howto', 'How we teach', 'teach'], ['extra', 'Extra files', 'star']];
   const STEPS = [0.85, 1, 1.15, 1.3, 1.45];
   const get = (k, d) => { try { const v = localStorage.getItem(k); return v == null ? d : v; } catch (e) { return d; } };
   const set = (k, v) => { try { localStorage.setItem(k, v); } catch (e) { } };
@@ -78,7 +78,7 @@
       `<a href="${root}number-fluency.html" data-nav="fluency" class="ma-tb sb-b" title="Number Fluency: 2 minutes a day of quick facts"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" fill="#B8860B" style="flex:none">${IC.nf}</svg>Number Fluency</a>` +
       `<div role="group" aria-label="Pathway" class="ma-toppw"><button type="button" data-top-pathway="grade" aria-pressed="false" title="Show the Grade level pathway">Grade level</button><button type="button" data-top-pathway="intervention" aria-pressed="true" title="Show the Intervention pathway">Intervention</button></div>` +
       `<span class="ma-pills">${pills}</span>` +
-      `<div class="sb-more"><button type="button" class="ma-tb sb-b" data-nav="school" aria-haspopup="menu" aria-expanded="false" title="More pages: Fluency Up!, Power Up!, Standards, How we teach, PD guides">More${svg('down', 18)}</button>` +
+      `<div class="sb-more"><button type="button" class="ma-tb sb-b" data-nav="school" aria-haspopup="menu" aria-expanded="false" title="More pages: Assessments, How we teach, Extra files, PD guides">More${svg('down', 18)}</button>` +
       `<div class="sb-menu" role="menu" aria-label="Whole school" hidden>${PAGES.map(([p, label, icon]) => rt(`{"p":"${p}"}`, svg(icon) + esc(label), `role="menuitem" data-page="${p}"`)).join('')}<a role="menuitem" class="sb-pd" href="${root}lessons/pd/" data-act="pd">${svg('teach')}PD guides</a></div></div>` +
       `<span class="sb-sp"></span><span class="sb-ts" title="Text size · remembered on this device"></span>`;
     const crumbs = document.createElement('nav'); crumbs.className = 'ma-crumbs'; crumbs.setAttribute('aria-label', 'You are here');

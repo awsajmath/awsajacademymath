@@ -66,6 +66,7 @@
   "makePics": [-1, {"k": "box", "l": 6, "w": 3, "h": 4, "cubes": true}]
  },
  "youdo-6": {
+  "asks": {"n": 4, "1": "Do we add or multiply length, width and height?"},
   "goal": "We decide: true or false for each one.",
   "steps": [
    "2 × 3 × 4 = 24 and 4 × 3 × 2 = 24. The order does not matter. True.",
@@ -81,6 +82,7 @@
   "answer": "True. False (multiply). True (5 × 5 × 5 = 125)."
  },
  "warm-1": {
+  "asks": {"n": 6, "2": "Look at 6. Is it 4 or less, or 5 or more?"},
   "goal": "We find: 3,462 rounded to the nearest 100.",
   "steps": [
    "Circle the hundreds digit: 4.",

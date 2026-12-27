@@ -84,6 +84,7 @@
   "answer": "800 − 300 = 500."
  },
  "warm-3": {
+  "asks": {"n": 3, "1": "Start at 25. Where do 25 and 10 more take us?"},
   "goal": "We find: the total of 25 dh, 25 dh and 10 dh.",
   "steps": [
    "Start with the biggest coin: 25 dh.",
@@ -198,6 +199,7 @@
   "answer": "52 + 4 = 56."
  },
  "wedo-0": {
+  "asks": {"n": 4, "1": "Are the tens digits the same or different?"},
   "goal": "We find: which digit changed from 315 to 335.",
   "steps": [
    "Hundreds: 3 and 3. Same.",
@@ -461,6 +463,7 @@
   "fill": ["3", "4"]
  },
  "exit-0": {
+  "asks": {"n": 5, "2": "Are the tens digits the same or not the same?"},
   "goal": "We find: which digit changed.",
   "steps": [
    "Write 452 above 482. Compare each digit.",

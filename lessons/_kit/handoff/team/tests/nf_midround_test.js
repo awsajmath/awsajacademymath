@@ -4,6 +4,7 @@
 //   - Easier / Harder also work without a pause, in every drill; the Magic pen colors and does not pause
 //   - the pen marks of one problem are gone on the next, in the round and on the big answer cards
 //   node lessons/_kit/handoff/team/tests/nf_midround_test.js PORT
+require('./teacher_view.js');
 const PW = ['/opt/node22/lib/node_modules/playwright', '/opt/node-tools/node_modules/playwright', 'playwright'].find(p => { try { require.resolve(p); return true; } catch (e) { return false; } });
 const { chromium } = require(PW), B = `http://localhost:${+(process.argv[2] || 8977)}`;
 let fails = 0, passes = 0; const ok = (c, m) => { if (c) passes++; else { fails++; console.log('  FAIL', m); } };
@@ -11,7 +12,7 @@ let fails = 0, passes = 0; const ok = (c, m) => { if (c) passes++; else { fails+
   const b = await chromium.launch();
   const start = async (set, picks) => {
     const p = await b.newPage({ viewport: { width: 1366, height: 768 } }); p.on('pageerror', e => ok(false, 'page error ' + e.message));
-    await p.addInitScript(([s, k]) => { localStorage.setItem('awsajNF:set', JSON.stringify(Object.assign({ sec: 7, count: 10, round: 'one', who: 'class', answer: 'paper', beeps3: false, scard: false, echoEnd: false, sound: 'off', reveal: 'big', kSay: 1 }, s))); if (k) sessionStorage.setItem('awsajNF:picks:g1-measure-in-centimetres', JSON.stringify(k)); }, [set, picks]);
+    await p.addInitScript(([s, k]) => { localStorage.setItem('awsajNF:set', JSON.stringify(Object.assign({ sec: 7, count: 10, round: 'one', who: 'class', answer: 'paper', beeps3: false, scard: false, echoEnd: false, sound: 'off', reveal: 'big', kSay: 1, tfirst: false }, s))); if (k) sessionStorage.setItem('awsajNF:picks:g1-measure-in-centimetres', JSON.stringify(k)); }, [set, picks]);
     await p.goto(`${B}/lessons/g1-measure-in-centimetres/index.html?layout=aplus&bar=simple`); await p.waitForFunction(() => window.AwsajNF && document.getElementById('apNF'), null, { timeout: 30000 });
     await p.evaluate(() => window.AwsajNF.open('pick')); await p.waitForTimeout(500);
     await p.evaluate(w => window.AwsajNF.act({ act: 'play', who: w }), set.who || 'class'); await p.locator(`#nfRoot [data-act=asksec][data-v="${set.sec || 7}"]`).click(); await p.waitForSelector('#nfRoot .tstrip');

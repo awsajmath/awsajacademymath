@@ -157,10 +157,10 @@
   {
    "n": 18,
    "say": "The midpoint is 4 and 4 eighths.",
-   "ask": "What is half of 8 eighths?",
+   "ask": "How many eighths are at the midpoint?",
    "look_for": {
     "right": "5, 6 and 7. With 8, the number is 5.",
-    "mistake": "Writes 4, but that is the midpoint."
+    "mistake": "Writes 4. That number is on the midpoint."
    }
   },
   {

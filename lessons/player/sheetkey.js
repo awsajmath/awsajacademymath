@@ -17,7 +17,8 @@
     '.awk.m{font-size:3.7mm}.awk.l{font-size:3.1mm}' +
     '.cband + .cgrid > .awk{margin:1.2mm 1.4mm 0}' +
     '.awk.ov{position:absolute;left:1.6mm;right:1.6mm;bottom:1.4mm;margin:0;box-shadow:0 0 0 1mm rgba(255,255,255,.85)}' +
-    'body.awkey .cell > .vis, body.awkey .cell > .ans{zoom:.86}body.awkey .wcell > .vis{zoom:.8}' +
+    '.awkey .cell > .vis, .awkey .cell > .ans{zoom:.86}.awkey .wcell > .vis{zoom:.8}' +
+    '.awkey .page{contain:size}' +   // printed as one whole piece, so the boxes print the way they were fitted on the screen (an answer lay over the next problem)
     '.awk-h{color:' + RED + ';font:800 4.2mm Lexend,Andika,sans-serif;letter-spacing:.04em}' +
     '#awk-bar{position:sticky;top:0;z-index:50;display:flex;flex-wrap:wrap;gap:8px;align-items:center;padding:8px 12px;background:#FBF7EF;' +
     'border-bottom:1px solid #D6CDBD;font:15px Archivo,Lexend,sans-serif;color:#1A1614}' +
@@ -77,7 +78,7 @@
         var d = document.createElement('div'); d.className = 'awk' + (a.length > 90 ? ' l' : a.length > 40 ? ' m' : '');
         d.textContent = a; (c.querySelector('.cband + .cgrid') || c.querySelector(':scope > .mleft') || c).appendChild(d); }); });
     // measure only when the sheet's shared style and its fonts are in
-    var ready = function () { (document.fonts && document.fonts.ready || Promise.resolve()).then(fitAll); };
+    var ready = function () { (document.fonts && document.fonts.ready || Promise.resolve()).then(fitAll).then(function () { window.AwsajKeyReady = 1; }); };
     if (document.readyState === 'complete') ready(); else window.addEventListener('load', ready);
     var bar = document.createElement('div'); bar.id = 'awk-bar';
     var lk = function (k, label, href) { return '<a href="' + href + '"' + (k === here ? ' class="on"' : '') + '>' + label + '</a>'; };

@@ -135,10 +135,6 @@
 "l": "g3-9-times-table-and-division-facts",
 "q": "youdo-5"
 },
-"033dc2670049": {
-"l": "k-subtraction-counting-back",
-"q": "youdo-6"
-},
 "03722227f69a": {
 "l": "g3-calculate-with-money-us-dollars-cents",
 "q": "exit-0"
@@ -227,10 +223,6 @@
 "l": "g5-dual-bar-charts",
 "q": "youdo-5"
 },
-"05107c9268aa": {
-"l": "g3-count-squares",
-"q": "youdo-2"
-},
 "0520e18121b3": {
 "l": "g3-build-a-line-plot-from-inch-measurements",
 "q": "youdo-3"
@@ -318,10 +310,6 @@
 "071c37eee54e": {
 "l": "g4-common-multiples",
 "q": "youdo-4"
-},
-"071e830b4483": {
-"l": "g4-multi-step-addition-and-subtraction-problems",
-"q": "youdo-7"
 },
 "0756832b5d0e": {
 "l": "g4-use-fractions-as-operators",
@@ -1039,10 +1027,6 @@
 "l": "g5-solve-problems-with-division",
 "q": "youdo-1"
 },
-"15f1bd84bc6c": {
-"l": "pk-explore-sharing",
-"q": "youdo-3"
-},
 "160b1485db1a": {
 "l": "g2-flexible-partitioning-of-numbers-to-1000",
 "q": "youdo-4"
@@ -1367,10 +1351,6 @@
 "l": "g2-multiplication-equal-groups",
 "q": "youdo-3"
 },
-"1daee9a90062": {
-"l": "pk-copy-and-continue-patterns",
-"q": "youdo-1"
-},
 "1db19531a6e5": {
 "l": "pk-find-4-and-5",
 "q": "exit-0"
@@ -1595,10 +1575,6 @@
 "l": "pk-make-pairs-odd-and-even",
 "q": "youdo-1"
 },
-"2253c5946752": {
-"l": "g4-multiply-a-2-digit-number-by-a-2-digit-number",
-"q": "youdo-4"
-},
 "2266e345d7a3": {
 "l": "k-describe-position-left-and-right",
 "q": "exit-1"
@@ -1819,10 +1795,6 @@
 "l": "pk-copy-and-continue-patterns",
 "q": "youdo-2"
 },
-"25d9db1cd285": {
-"l": "pk-build-numbers-beyond-10-14-20",
-"q": "youdo-5"
-},
 "25e2a4834f3e": {
 "l": "g3-patterns-on-the-multiplication-table",
 "q": "youdo-5"
@@ -1958,14 +1930,6 @@
 "27c2077324be": {
 "l": "k-1-more-and-1-less",
 "q": "youdo-3"
-},
-"280f646f7ae9": {
-"l": "g4-multi-step-addition-and-subtraction-problems",
-"q": "youdo-6"
-},
-"2827c8f316ea": {
-"l": "g4-measurement-word-problems-distance-time-mass-money-and-capacity",
-"q": "youdo-2"
 },
 "2854127e4f38": {
 "l": "g4-read-and-interpret-timetables",
@@ -2831,10 +2795,6 @@
 "l": "k-describe-position-forwards-and-backwards",
 "q": "youdo-3"
 },
-"3801fe684b28": {
-"l": "pk-compare-amounts",
-"q": "youdo-5"
-},
 "3807ec14b389": {
 "l": "g5-convert-customary-units-of-length-inches-feet-yards-miles",
 "q": "youdo-1"
@@ -2871,17 +2831,9 @@
 "l": "g5-volume-of-a-cuboid",
 "q": "youdo-4"
 },
-"39373e2a2b43": {
-"l": "g4-multiplicative-comparison-times-as-many",
-"q": "youdo-4"
-},
 "39579e8a3cdc": {
 "l": "g3-count-squares",
 "q": "youdo-1"
-},
-"395fc3bb0a6e": {
-"l": "g1-unit-fractions",
-"q": "youdo-5"
 },
 "396eb0b69169": {
 "l": "g1-interpret-pictograms-1-1",
@@ -3062,10 +3014,6 @@
 "3cab6165846e": {
 "l": "k-sort-objects",
 "q": "youdo-0"
-},
-"3cd3be8d26bc": {
-"l": "g4-subtract-from-a-mixed-number",
-"q": "youdo-7"
 },
 "3ce7d16b4a2f": {
 "l": "g1-add-by-making-10",
@@ -3307,17 +3255,13 @@
 "l": "pk-explore-simple-patterns",
 "q": "youdo-1"
 },
-"420c4364e960": {
+"c6fcd5c6d72a": {
 "l": "g4-numbers-to-1000000",
 "q": "youdo-0"
 },
 "420ff1ca8c14": {
 "l": "g2-add-up-to-four-two-digit-numbers",
 "q": "youdo-4"
-},
-"423f51aaf23a": {
-"l": "pk-compose-shapes",
-"q": "youdo-3"
 },
 "424a3a450eca": {
 "l": "g5-dual-bar-charts",
@@ -3403,10 +3347,6 @@
 "l": "k-patterns-with-2d-and-3d-shapes",
 "q": "exit-1"
 },
-"43b9352c0411": {
-"l": "k-compare-capacity",
-"q": "youdo-2"
-},
 "43e2e090ff54": {
 "l": "g4-multiplicative-comparison-times-as-many",
 "q": "exit-1"
@@ -3470,10 +3410,6 @@
 "44f4fffa81af": {
 "l": "g1-recognise-tens-and-ones",
 "q": "exit-0"
-},
-"44ffe7077395": {
-"l": "g5-add-and-subtract-simple-fractions",
-"q": "youdo-7"
 },
 "45060e0aa41a": {
 "l": "k-compose-shapes-from-smaller-shapes",
@@ -4187,7 +4123,7 @@
 "l": "g4-convert-between-metric-and-imperial-units",
 "q": "youdo-2"
 },
-"569b015cd8cf": {
+"ba960291a601": {
 "l": "g5-compare-digit-values-a-digit-is-worth-10-times-the-place-to-its-right-and-1-10-of-the-place-to-its-left",
 "q": "youdo-4"
 },
@@ -4227,7 +4163,7 @@
 "l": "g3-calculate-with-money-us-dollars-cents",
 "q": "exit-1"
 },
-"5759669038c6": {
+"888bd85618d1": {
 "l": "g5-compare-digit-values-a-digit-is-worth-10-times-the-place-to-its-right-and-1-10-of-the-place-to-its-left",
 "q": "youdo-2"
 },
@@ -4602,10 +4538,6 @@
 "5e5289723f00": {
 "l": "g4-find-fractions-equivalent-to-a-unit-fraction",
 "q": "youdo-1"
-},
-"5e58058e244e": {
-"l": "g4-add-two-mixed-numbers",
-"q": "youdo-7"
 },
 "5e61128a5050": {
 "l": "g2-find-1-10-or-100-more-or-less",
@@ -5059,10 +4991,6 @@
 "l": "g3-subtract-two-fractions",
 "q": "youdo-2"
 },
-"671a0e89a33d": {
-"l": "pk-decompose-shapes",
-"q": "youdo-3"
-},
 "6722e4a55b25": {
 "l": "k-sort-2d-shapes",
 "q": "exit-1"
@@ -5130,10 +5058,6 @@
 "68811db9df85": {
 "l": "g1-add-by-making-10",
 "q": "youdo-2"
-},
-"688684d787c0": {
-"l": "g5-classify-two-dimensional-figures-in-a-hierarchy",
-"q": "youdo-8"
 },
 "6887b937b7b8": {
 "l": "g4-sort-shapes-by-lines-and-angles",
@@ -5547,7 +5471,7 @@
 "l": "g3-perimeter-of-a-rectangle",
 "q": "youdo-0"
 },
-"6f89679bf910": {
+"8b5b9d736782": {
 "l": "g5-numbers-to-10000000",
 "q": "youdo-0"
 },
@@ -5574,10 +5498,6 @@
 "7034fcb0ab3c": {
 "l": "g3-perimeter-of-a-rectangle",
 "q": "youdo-1"
-},
-"704b9dcdea37": {
-"l": "g3-count-squares",
-"q": "youdo-2"
 },
 "706594a3631f": {
 "l": "k-count-backwards-within-10",
@@ -5611,10 +5531,6 @@
 "l": "g4-round-to-check-answers",
 "q": "youdo-2"
 },
-"70bcb3d75056": {
-"l": "pk-add-more",
-"q": "youdo-3"
-},
 "70d5590b552d": {
 "l": "k-compare-lengths-and-heights",
 "q": "youdo-0"
@@ -5635,7 +5551,7 @@
 "l": "g1-numbers-to-20",
 "q": "youdo-0"
 },
-"716a4427dd03": {
+"a26781e4292e": {
 "l": "g4-numbers-to-1000000",
 "q": "youdo-0"
 },
@@ -6663,10 +6579,6 @@
 "l": "pk-use-3-d-shapes-for-tasks",
 "q": "youdo-0"
 },
-"8808145f7b60": {
-"l": "g5-consolidation-of-arithmetic",
-"q": "youdo-8"
-},
 "884fc0d0ff3e": {
 "l": "g4-lengths-and-angles-in-shapes",
 "q": "youdo-3"
@@ -6863,10 +6775,6 @@
 "l": "g5-reason-from-known-facts",
 "q": "youdo-0"
 },
-"8c1280ca1374": {
-"l": "g4-classify-angles",
-"q": "youdo-4"
-},
 "8c2901734fe9": {
 "l": "g4-points-lines-line-segments-and-rays",
 "q": "youdo-1"
@@ -6886,10 +6794,6 @@
 "8cc0c96f2231": {
 "l": "g4-two-way-tables",
 "q": "youdo-4"
-},
-"8d079b566cf2": {
-"l": "pk-sharing",
-"q": "youdo-3"
 },
 "8d0e33a7fa3a": {
 "l": "g5-read-and-write-numbers-to-10000000",
@@ -6947,7 +6851,7 @@
 "l": "pk-find-1-2-and-3",
 "q": "youdo-0"
 },
-"8e12abd34158": {
+"7c493f21d0ae": {
 "l": "g5-compare-digit-values-a-digit-is-worth-10-times-the-place-to-its-right-and-1-10-of-the-place-to-its-left",
 "q": "exit-1"
 },
@@ -7255,10 +7159,6 @@
 "l": "g2-the-3-times-table",
 "q": "exit-0"
 },
-"941915a2975d": {
-"l": "pk-copy-and-continue-simple-patterns",
-"q": "youdo-3"
-},
 "9428e7cf393f": {
 "l": "k-build-and-draw-shapes",
 "q": "youdo-0"
@@ -7291,10 +7191,6 @@
 "l": "g3-round-to-the-nearest-10",
 "q": "youdo-1"
 },
-"94ca0d010e2c": {
-"l": "pk-recognise-and-name-3-d-shapes",
-"q": "youdo-3"
-},
 "94d071e1f30d": {
 "l": "pk-find-0-to-5",
 "q": "youdo-1"
@@ -7322,10 +7218,6 @@
 "950a4d8c71ea": {
 "l": "k-sort-3d-shapes",
 "q": "youdo-0"
-},
-"9512c1298623": {
-"l": "g1-find-a-quarter",
-"q": "youdo-6"
 },
 "9524ffe31860": {
 "l": "k-20-30-40-and-50",
@@ -7402,10 +7294,6 @@
 "9705dac81b37": {
 "l": "g3-divide-a-2-digit-number-by-a-1-digit-number-1",
 "q": "exit-1"
-},
-"97275afe88a2": {
-"l": "g1-unit-fractions",
-"q": "youdo-6"
 },
 "97290c365f66": {
 "l": "g1-count-on-to-120",
@@ -7575,7 +7463,7 @@
 "l": "k-understand-17-18-and-19",
 "q": "youdo-3"
 },
-"9b4990af1c07": {
+"ffbb3583d0aa": {
 "l": "g5-numbers-to-10000000",
 "q": "youdo-5"
 },
@@ -7842,10 +7730,6 @@
 "a0bb7c611466": {
 "l": "k-compose-shapes-from-smaller-shapes",
 "q": "youdo-2"
-},
-"a0bb9104bf6b": {
-"l": "g5-fraction-line-plots",
-"q": "youdo-7"
 },
 "a0dcaa9ec24e": {
 "l": "g4-add-whole-numbers-with-more-than-four-digits",
@@ -8183,10 +8067,6 @@
 "l": "g5-solve-problems-with-multiplication",
 "q": "youdo-2"
 },
-"a837c10dfd86": {
-"l": "pk-find-2-d-shapes-within-3-d-shapes",
-"q": "youdo-3"
-},
 "a843dbd5ea5c": {
 "l": "g1-10-more-10-less",
 "q": "exit-0"
@@ -8299,7 +8179,7 @@
 "l": "g2-add-and-subtract-mass",
 "q": "youdo-1"
 },
-"aac6f326e7da": {
+"b11cec22f591": {
 "l": "g5-numbers-to-10000000",
 "q": "exit-0"
 },
@@ -8471,10 +8351,6 @@
 "l": "g2-odd-and-even-numbers",
 "q": "exit-0"
 },
-"af6ef3526c5d": {
-"l": "pk-sort-objects-to-a-type",
-"q": "youdo-4"
-},
 "af70621ea0b1": {
 "l": "g3-understand-improper-fractions",
 "q": "exit-0"
@@ -8487,7 +8363,7 @@
 "l": "g5-multiply-decimals-by-decimals",
 "q": "youdo-1"
 },
-"af94ec889f42": {
+"6385e7c019ac": {
 "l": "g2-multiply-by-3",
 "q": "exit-1"
 },
@@ -8534,10 +8410,6 @@
 "b1212233da6a": {
 "l": "g3-divide-a-2-digit-number-by-a-1-digit-number-1",
 "q": "youdo-1"
-},
-"b121af3503e5": {
-"l": "k-number-bonds-to-10",
-"q": "youdo-4"
 },
 "b146e9c3d4b6": {
 "l": "pk-composition-of-1-2-and-3",
@@ -8819,10 +8691,6 @@
 "l": "k-describe-position-left-and-right",
 "q": "youdo-3"
 },
-"4a0af12b2915": {
-"l": "g5-multiply-fractions-by-integers",
-"q": "youdo-4"
-},
 "b6b6687e2cc0": {
 "l": "g2-read-and-write-numbers-to-1000-in-words-numerals-and-expanded-form",
 "q": "youdo-0"
@@ -8854,10 +8722,6 @@
 "b7198a641ea0": {
 "l": "g1-recognise-tens-and-ones",
 "q": "exit-1"
-},
-"b7407b2cf87d": {
-"l": "g4-multiply-up-to-a-4-digit-number-by-a-1-digit-number",
-"q": "youdo-6"
 },
 "b74fe0b739b9": {
 "l": "g5-reasoning-tasks",
@@ -9374,10 +9238,6 @@
 "c207db8a7110": {
 "l": "g3-comparison-sum-and-difference",
 "q": "youdo-5"
-},
-"c20992371060": {
-"l": "pk-composition-of-4-and-5",
-"q": "youdo-3"
 },
 "c258ce471230": {
 "l": "k-compare-lengths-and-heights",
@@ -10023,10 +9883,6 @@
 "l": "g4-two-way-tables",
 "q": "exit-0"
 },
-"d01a9c1702c2": {
-"l": "g5-add-mixed-numbers",
-"q": "youdo-7"
-},
 "d065f724195c": {
 "l": "g2-flexible-partitioning-of-numbers-to-1000",
 "q": "youdo-4"
@@ -10531,10 +10387,6 @@
 "l": "g2-use-scales",
 "q": "exit-1"
 },
-"db384228d5e7": {
-"l": "g5-add-and-subtract-simple-fractions",
-"q": "youdo-6"
-},
 "db3e185a750d": {
 "l": "g5-generate-two-sequences-using-two-different-rules",
 "q": "youdo-0"
@@ -10919,7 +10771,7 @@
 "l": "g4-convert-units-of-time",
 "q": "youdo-2"
 },
-"e311597aa4b3": {
+"d25f51acd968": {
 "l": "g5-read-and-write-decimals-to-thousandths-in-word-form-and-expanded-form",
 "q": "youdo-1"
 },
@@ -11131,14 +10983,6 @@
 "l": "k-compare-lengths-and-heights",
 "q": "youdo-1"
 },
-"e85d396c73b2": {
-"l": "pk-combine-2-groups",
-"q": "youdo-5"
-},
-"e86cd3898fcf": {
-"l": "pk-play-with-and-build-doubles",
-"q": "youdo-3"
-},
 "e885f5ec8710": {
 "l": "g2-subtract-a-2-digit-number-from-a-3-digit-number",
 "q": "youdo-4"
@@ -11163,7 +11007,7 @@
 "l": "k-partition-into-tens-and-ones",
 "q": "youdo-3"
 },
-"e8ffb927a94a": {
+"1ea5f8456a49": {
 "l": "g5-compare-digit-values-a-digit-is-worth-10-times-the-place-to-its-right-and-1-10-of-the-place-to-its-left",
 "q": "youdo-2"
 },
@@ -11191,7 +11035,7 @@
 "l": "g2-interpret-pictograms",
 "q": "youdo-4"
 },
-"e948c02d96b4": {
+"0fea7b24d395": {
 "l": "g5-compare-digit-values-a-digit-is-worth-10-times-the-place-to-its-right-and-1-10-of-the-place-to-its-left",
 "q": "youdo-4"
 },
@@ -11383,17 +11227,9 @@
 "l": "g1-interpret-pictograms-1-1",
 "q": "exit-0"
 },
-"ede5145591e0": {
-"l": "pk-compare-size",
-"q": "youdo-3"
-},
 "edebb84d92f2": {
 "l": "g1-introduction-to-parts-and-whole",
 "q": "youdo-0"
-},
-"ee01e9eac005": {
-"l": "pk-identify-and-name-circles-and-triangles",
-"q": "youdo-3"
 },
 "ee1ed4ecf6a9": {
 "l": "k-1-more-and-1-less",
@@ -11483,7 +11319,7 @@
 "l": "pk-find-9-and-10",
 "q": "youdo-5"
 },
-"ef9b3b4e77ba": {
+"75d1a26b9b66": {
 "l": "g3-multiply-a-3-digit-number-by-a-1-digit-number",
 "q": "youdo-0"
 },
@@ -11594,10 +11430,6 @@
 "f192ec0d9810": {
 "l": "g4-measurement-word-problems-distance-time-mass-money-and-capacity",
 "q": "youdo-5"
-},
-"f19e78436f0f": {
-"l": "g5-fraction-line-plots",
-"q": "youdo-6"
 },
 "f1a5b4176772": {
 "l": "g2-tell-the-time-to-the-minute",
@@ -11774,10 +11606,6 @@
 "f538576ab0d5": {
 "l": "g3-triangles",
 "q": "youdo-3"
-},
-"f5518a4c10b4": {
-"l": "pk-find-4-and-5",
-"q": "youdo-6"
 },
 "f554f4318087": {
 "l": "g5-solve-multi-step-problems",
@@ -12107,7 +11935,7 @@
 "l": "g3-add-two-4-digit-numbers-one-exchange",
 "q": "exit-1"
 },
-"fcad94cb9531": {
+"ac5dab33d182": {
 "l": "g5-compare-digit-values-a-digit-is-worth-10-times-the-place-to-its-right-and-1-10-of-the-place-to-its-left",
 "q": "youdo-0"
 },
@@ -12415,10 +12243,6 @@
 "l": "g3-estimate-with-money-us-dollars-cents",
 "q": "exit-1"
 },
-"18037209e3bd": {
-"l": "g3-divide-by-10",
-"q": "youdo-0"
-},
 "ef40fded2420": {
 "l": "g3-estimate-with-money-us-dollars-cents",
 "q": "youdo-3"
@@ -12555,14 +12379,6 @@
 "l": "g2-hours-and-minutes-use-start-and-end-times",
 "q": "youdo-3"
 },
-"1704923c7971": {
-"l": "g3-one-step-multiplication-and-division-word-problems",
-"q": "youdo-9"
-},
-"23e841c712a2": {
-"l": "g3-one-step-multiplication-and-division-word-problems",
-"q": "youdo-8"
-},
 "a06f216a0102": {
 "l": "g1-the-5-and-10-times-tables",
 "q": "exit-1"
@@ -12603,10 +12419,6 @@
 "l": "g4-subtract-whole-numbers-with-more-than-four-digits",
 "q": "youdo-3"
 },
-"2b71973be0e4": {
-"l": "g4-multi-step-addition-and-subtraction-problems",
-"q": "youdo-7"
-},
 "d120823dc21f": {
 "l": "g4-place-value-10-times-and-one-tenth-of-a-digit-s-value",
 "q": "exit-1"
@@ -12635,7 +12447,7 @@
 "l": "g4-subtract-whole-numbers-with-more-than-four-digits",
 "q": "youdo-1"
 },
-"396a72bb5e4f": {
+"72975b342eba": {
 "l": "g3-multiply-a-3-digit-number-by-a-1-digit-number",
 "q": "youdo-0"
 },
@@ -12723,7 +12535,7 @@
 "l": "g3-write-money-using-decimals",
 "q": "exit-1"
 },
-"e10a2b0c62c5": {
+"94e5bf7113d4": {
 "l": "g4-numbers-to-1000000",
 "q": "youdo-0"
 },
@@ -13175,10 +12987,6 @@
 "l": "g5-mixed-questions-with-fractions",
 "q": "youdo-2"
 },
-"22d03123bb91": {
-"l": "g5-multiply-fractions-by-integers",
-"q": "youdo-4"
-},
 "0fc3b6b7ff6a": {
 "l": "g5-divide-any-fraction-by-an-integer",
 "q": "youdo-2"
@@ -13203,7 +13011,7 @@
 "l": "g5-numbers-to-1000000",
 "q": "youdo-6"
 },
-"31a4cc0b642a": {
+"541fd17e1c69": {
 "l": "g5-numbers-to-1000000",
 "q": "youdo-0"
 },
@@ -13383,7 +13191,7 @@
 "l": "g5-fraction-line-plots",
 "q": "youdo-0"
 },
-"155bb9e02f15": {
+"30934d5f8e94": {
 "l": "g5-compare-digit-values-a-digit-is-worth-10-times-the-place-to-its-right-and-1-10-of-the-place-to-its-left",
 "q": "youdo-4"
 },

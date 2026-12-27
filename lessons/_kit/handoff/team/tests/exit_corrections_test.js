@@ -1,11 +1,12 @@
 // "Exit ticket corrections" (Tim, 26 Dec; lessons/player/exitcorrections.js, words in lessons/_kit/exit_corrections/words/). Checks:
 //   - build.py --check: every number sentence is true, the answers are the exit slide's own, the json is up to date
 //   - every lesson with a page: every wrong answer shows 3 steps, nothing scrolls, is cut or is an empty picture; the printed page is one landscape page (Letter and A4)
-//   - 1 of every 25 lessons is opened for real: the gold row on the Finish card opens the page; a lesson with no page has no gold row
+//   - 1 of every 25 lessons is opened for real: the gold row on the Finish card opens the page; a lesson with no page has no corrections tile
 //   - keys: arrows change the wrong answer, Escape closes only this page, the slide behind does not move
 //   node lessons/_kit/handoff/team/tests/exit_corrections_test.js [PORT] [shotsDir] [dataDir]   (a server on the repo root; 8841)
 //   dataDir = the folder build.py wrote for a few word files: checks only those lessons. shotsDir gets one picture of every page (.jpg) and the printed pages (.pdf).
 //   PART=2/4 does the second quarter of the lessons, so that 4 runs can share the work.
+require('./teacher_view.js');
 const PW = ['/opt/node22/lib/node_modules/playwright', '/opt/node-tools/node_modules/playwright', 'playwright'].find(p => { try { require.resolve(p); return true; } catch (e) { return false; } });
 const { chromium } = require(PW), fs = require('fs'), path = require('path'), { spawnSync } = require('child_process');
 const PORT = process.argv[2] || 8841, SHOTS = process.argv[3], ROOT = path.join(__dirname, '../../../../..'), SOME = process.argv[4], DIR = SOME || path.join(ROOT, 'lessons/exit-corrections'), [PN, PT] = (process.env.PART || '1/1').split('/').map(Number);
@@ -41,14 +42,14 @@ const pages = pdf => (pdf.toString('latin1').match(/\/Type\s*\/Page[^s]/g) || []
     } catch (e) { ok(false, `${s}: ${e.message.split('\n')[0]}`); } } await c.close(); }));
   ok(!errs.length, 'page errors: ' + [...new Set(errs)].join(' | '));
   // a few for real
-  i = 0; await Promise.all([0, 1, 2].map(async () => { const p = await b.newPage(size); while (i < REAL.length) { const s = REAL[i++]; try { await open(p, s); await p.click('.fe-tm'); const f = await p.evaluate(FIT); ok(!f.length && await p.locator('#tmPage .tm-s > div').count() === 3, `${s}, opened for real: ${f.join(' | ')}`); } catch (e) { ok(false, `${s}, opened for real: ${e.message.split('\n')[0]}`); } } await p.close(); }));
+  i = 0; await Promise.all([0, 1, 2].map(async () => { const p = await b.newPage(size); while (i < REAL.length) { const s = REAL[i++]; try { await open(p, s); await p.click('.fe-t.tm button'); const f = await p.evaluate(FIT); ok(!f.length && await p.locator('#tmPage .tm-s > div').count() === 3, `${s}, opened for real: ${f.join(' | ')}`); } catch (e) { ok(false, `${s}, opened for real: ${e.message.split('\n')[0]}`); } } await p.close(); }));
   if (!SOME && PN === 1) {
     const p = await b.newPage(size), at = () => p.evaluate(() => [...document.querySelectorAll('#stage section')].findIndex(x => x.classList.contains('on')));
-    await open(p, 'g2-subtract-two-numbers-across-a-10'); await p.click('.fe-tm'); const a = await at();
+    await open(p, 'g2-subtract-two-numbers-across-a-10'); await p.click('.fe-t.tm button'); const a = await at();
     await p.keyboard.press('ArrowDown'); ok(await p.evaluate(() => /54/.test(document.querySelector('#tmPage .tm-mean > b').textContent)), 'arrow down: the next wrong answer');
     await p.keyboard.press('ArrowRight'); await p.keyboard.press('PageDown'); await p.waitForTimeout(400); ok(await at() === a, 'the slide behind does not move');
     await p.keyboard.press('Escape'); ok(await p.evaluate(() => !window.AwsajExitFix.isOpen() && window.AwsajEndLesson.isOpen()), 'Escape closes this page, the Finish card stays');
-    if (NONE) { await open(p, NONE); await p.waitForTimeout(900); ok(!(await p.locator('.fe-tm').count()), `a lesson with no page has no gold row (${NONE})`); }
+    if (NONE) { await open(p, NONE); await p.waitForTimeout(900); ok(!(await p.locator('.fe-t.tm:not([hidden])').count()), `a lesson with no page has no corrections tile (${NONE})`); }
   }
   await b.close(); console.log(`exit_corrections_test: ${S.length} lessons, ${pass} passed, ${fail} failed`); process.exit(fail ? 1 : 0);
 })();

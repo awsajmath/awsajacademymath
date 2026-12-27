@@ -22,5 +22,5 @@
   {"n": 20, "say": "Count 6 and 4, then move them.", "ask": "How many in all?", "look_for": {"right": "6 here and 4 here. 10 in all. Still 10 when moved.", "mistake": "Counts again after moving and gets a new number."}},
   {"n": 21, "say": "Put a finger on one and count around.", "ask": "How many in the circle?", "look_for": {"right": "10 (still 10)", "mistake": "Circles 9 or 8: loses the start of the circle."}},
   {"n": 22, "say": "Count each group of buttons.", "ask": "Which groups show 10?", "look_for": {"right": "2 groups: the 2 rows of 5 and the circle.", "mistake": "Circles only the rows of 5."}},
-  {"n": 23, "say": "Draw 10 dots your way.", "ask": "How do you know there are 10?", "look_for": {"right": "Any way to lay out 10 dots.", "mistake": "Draws 9 or 11 dots."}}
+  {"n": 23, "say": "It looks different. It is still 10.", "ask": "How do you know this one is 10?", "look_for": {"right": "Any 2 ways work. Each box has 10 dots.", "mistake": "Draws a different number of dots in the second box."}}
  ]}

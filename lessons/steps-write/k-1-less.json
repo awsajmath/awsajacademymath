@@ -1,5 +1,6 @@
 {
  "pre-2": {
+  "asks": {"n": 4, "2": "Step back 1 from 5. Where are you?"},
   "goal": "We find: what comes before 5?",
   "steps": [
    "Find 5 on the track.",
@@ -15,6 +16,7 @@
   "answer": "Before 5 is 4."
  },
  "warm-1": {
+  "asks": {"n": 4, "3": "Which shape has 4 sides, all the same?"},
   "goal": "We find: the square.",
   "steps": [
    "Look at the 3 shapes.",
@@ -271,6 +273,7 @@
   "answer": "1 less than 8 is 7."
  },
  "youdo-5": {
+  "asks": {"n": 4, "1": "Count back 1 from 10. What number?"},
   "goal": "We find: 1 less than 10. Circle it.",
   "steps": [
    "Start at 10.",
@@ -377,6 +380,7 @@
   "box": ["8", "6", "5"]
  },
  "youdo-7": {
+  "asks": {"n": 3, "2": "Jump back 1 from 3. Where are you?"},
   "goal": "We find: the number that is 1 less than 3.",
   "steps": [
    "Count the dots: 3.",
@@ -391,6 +395,7 @@
   "answer": "2 is 1 less than 3."
  },
  "warm-0": {
+  "asks": {"n": 3, "1": "Touch each apple. What numbers do you say?"},
   "goal": "We find: how many apples?",
   "steps": [
    "Touch each apple once.",
@@ -433,6 +438,7 @@
   }
  },
  "warm-3": {
+  "asks": {"n": 3, "2": "Which word says 3?"},
   "goal": "We find: the word for 3.",
   "steps": [
    "Read each word out loud.",
@@ -509,6 +515,6 @@
    "1 less than 8 is 7."
   ],
   "answer": "1 less than 8 is 7 · 1 less than 5 is 4. Check: the second number is 1 step back.",
-  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["1 less than 8 is ?."]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["1 less than 8 is ?."]}], [{"k": "own"}, {"k": "eq", "rows": ["1 less than 8 is ?."]}], {"k": "own"}, [{"k": "own", "marks": [["path", "M491.6 91Q463 23 434.4 91M434.4 91L437.35 74.26M434.4 91L450.08 84.43", "r"], ["t", 463.0, 37, "1 less", "r", 26], ["path", "M320 91Q291.4 23 262.8 91M262.8 91L265.75 74.26M262.8 91L278.48 84.43", "b"], ["t", 291.4, 37, "1 less", "b", 26]]}, {"k": "eq", "rows": ["1 less than 8 is 7.", "1 less than 5 is 4."]}]]}
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["1 less than 8 is ?."]}]]], "write": [[{"k": "own", "marks": [["ring", 468.7, 115.4, 46.2, 35.5]]}, {"k": "eq", "rows": ["1 less than 8 is ?."]}], [{"k": "own", "marks": [["path", "M491.6 91Q463 23 434.4 91M434.4 91L437.35 74.26M434.4 91L450.08 84.43", "r"], ["t", 463.0, 37, "1 less", "r", 26]]}, {"k": "eq", "rows": ["1 less than 8 is ?."]}], [{"k": "own", "marks": [["path", "M491.6 91Q463 23 434.4 91M434.4 91L437.35 74.26M434.4 91L450.08 84.43", "r"], ["t", 463.0, 37, "1 less", "r", 26], ["ring", 411.9, 115.4, 46.2, 35.5]]}, {"k": "eq", "rows": ["1 less than 8 is ?."]}], [{"k": "own", "marks": [["path", "M491.6 91Q463 23 434.4 91M434.4 91L437.35 74.26M434.4 91L450.08 84.43", "r"], ["t", 463.0, 37, "1 less", "r", 26], ["path", "M320 91Q291.4 23 262.8 91M262.8 91L265.75 74.26M262.8 91L278.48 84.43", "b"], ["t", 291.4, 37, "1 less", "b", 26]]}, {"k": "eq", "rows": ["1 less than 8 is 7.", "1 less than 5 is 4."]}]]}
  }
 }

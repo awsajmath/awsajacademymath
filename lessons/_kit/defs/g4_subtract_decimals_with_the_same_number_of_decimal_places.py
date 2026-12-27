@@ -261,7 +261,7 @@ _SUP = {
     "exit": [
         _sub("7.43", "2.18", "5.25", "3 hundredths is not enough: exchange 1 tenth for 10 hundredths."),
         ([{"k": "coins", "coins": [1, 1, 1, 1, 0.5], "price": "QR 1.75", "grade": "Grade 4"}, _c("4.50", "1.75")],
-         ["Make QR 4.50: 4 QR 1 coins and a QR 0.50 coin.", "Pay QR 1.75: exchange coins when you need to.", "Count what is left: QR 2.75."],
+         ["Make QR 4.50: 4 QR 1 notes and a QR 0.50 coin.", "Pay QR 1.75: exchange coins when you need to.", "Count what is left: QR 2.75."],
          ["Draw a number line from 1.75 to 4.50.", "Jump to 2.00, then to 4.00, then to 4.50.", "0.25 + 2.00 + 0.50 = 2.75."],
          "“Spend means subtract. Exchange when a place is too small.”"),
     ],

@@ -1,5 +1,6 @@
 {
  "warm-3": {
+  "asks": {"n": 3, "1": "Start at 25. How do we count on with the other coins?"},
   "goal": "We find: the total of 25 dh, 25 dh, 10 dh and 5 dh.",
   "steps": [
    "Start with the biggest coin: 25 dh.",
@@ -15,6 +16,7 @@
   "answer": "The total is 65 dirhams."
  },
  "warm-0": {
+  "asks": {"n": 8, "4": "We have 40. What do we count on now: tens or ones?"},
   "goal": "We find: 4 tens and 6 ones = ?",
   "steps": [
    "Count the tens in 10s: 10, 20, 30, 40.",
@@ -30,6 +32,7 @@
   "answer": "4 tens and 6 ones is 46."
  },
  "warm-2": {
+  "asks": {"n": 4, "1": "Look at the short hand. Which hour has it gone past?"},
   "goal": "We find: what time the clock shows.",
   "steps": [
    "Count in 5s from 12 to the long hand: 5, 10, 15, 20, 25, 30.",
@@ -100,6 +103,7 @@
   "answer": "There are 4 equal groups of 3. 3 + 3 + 3 + 3 = 12."
  },
  "youdo-0": {
+  "asks": {"n": 4, "2": "How can we check that the groups are equal?"},
   "fill": ["4", "3"],
   "goal": "We find: how many equal groups, and how many in each.",
   "steps": [
@@ -127,6 +131,7 @@
     ["So write how many groups. Then write how many in each.", [{"k": "grp", "n": 4, "each": 3, "c": "o"}, {"k": "eq", "rows": ["? equal groups of ?"]}]]]}
  },
  "youdo-1": {
+  "asks": {"n": 4, "2": "Does every bag have the same number?"},
   "fill": ["4", "5"],
   "goal": "We find: how many equal groups, and how many in each.",
   "steps": [
@@ -171,6 +176,7 @@
   "answer": "57 + 36 = 93."
  },
  "wedo-2": {
+  "asks": {"n": 4, "3": "All 12 dots are dealt. How many are in each group?"},
   "goal": "We find: how many in each group when we share 12 into 3.",
   "steps": [
    "Draw 3 circles for the 3 groups. Draw 12 dots.",
@@ -203,6 +209,7 @@
   "answer": "There are 2 coins in each group."
  },
  "pre-2": {
+  "asks": {"n": 3, "1": "Are 4 and 2 equal groups? Why?"},
   "goal": "We decide: does equal mean the same or different?",
   "steps": [
    "Equal groups: 4 and 4. The number is the same.",
@@ -218,6 +225,7 @@
   "keep": [0, 1, {"k": "gk", "p": [["grp", 2, 4, {"lab": "4"}], ["eq", "equal = {b:the same}", 38]]}]
  },
  "pre-0": {
+  "asks": {"n": 4, "3": "We counted 4. Count on. How many counters are there?"},
   "goal": "We find: how many counters are in the group.",
   "steps": [
    "Touch each counter one time.",
@@ -243,6 +251,7 @@
   "fill": ["6"]
  },
  "pre-1": {
+  "asks": {"n": 4, "2": "Do all the plates have the same number?"},
   "goal": "We decide: are the groups equal or not equal?",
   "steps": [
    "Count each plate: 4, 4 and 3.",
@@ -268,6 +277,7 @@
   }
  },
  "wedo-0": {
+  "asks": {"n": 5, "1": "Look at B. Do all the groups have the same number?"},
   "goal": "We decide: which pictures have equal groups?",
   "steps": [
    "A: 2 and 2. The same number.",
@@ -303,6 +313,7 @@
   }
  },
  "wedo-1": {
+  "asks": {"n": 5, "2": "Middle picture: how many groups? How many dots in each?"},
   "goal": "We decide: which picture goes with each card?",
   "steps": [
    "Count the groups first. Then count the dots in 1 group.",
@@ -344,6 +355,7 @@
   }
  },
  "youdo-6": {
+  "asks": {"n": 4, "2": "When do we stop? How many counters are in each circle?"},
   "goal": "We find: 2 ways that work.",
   "steps": [
    "Draw 3 circles.",
@@ -357,9 +369,10 @@
    "3 equal groups of 4"
   ],
   "answer": "3 equal groups of 4 · 2 equal groups of 6. 4 groups of 3 and 6 groups of 2 also work.",
-  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["3 equal groups of ?"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["3 equal groups of ?"]}], [{"k": "own"}, {"k": "eq", "rows": ["3 equal groups of ?"]}], {"k": "own"}, [{"k": "own", "marks": [["oval", 30.0, 9.0, 100.0, 100.0, "b"], ["paint", "M51.65 42.12a11.48 11.48 0 1 0 22.95 0a11.48 11.48 0 1 0 -22.95 0z", "r"], ["paint", "M85.4 42.12a11.48 11.48 0 1 0 22.95 0a11.48 11.48 0 1 0 -22.95 0z", "r"], ["paint", "M51.65 75.88a11.48 11.48 0 1 0 22.95 0a11.48 11.48 0 1 0 -22.95 0z", "r"], ["paint", "M85.4 75.88a11.48 11.48 0 1 0 22.95 0a11.48 11.48 0 1 0 -22.95 0z", "r"], ["oval", 184.0, 9.0, 100.0, 100.0, "b"], ["paint", "M205.65 42.12a11.48 11.48 0 1 0 22.95 0a11.48 11.48 0 1 0 -22.95 0z", "r"], ["paint", "M239.4 42.12a11.48 11.48 0 1 0 22.95 0a11.48 11.48 0 1 0 -22.95 0z", "r"], ["paint", "M205.65 75.88a11.48 11.48 0 1 0 22.95 0a11.48 11.48 0 1 0 -22.95 0z", "r"], ["paint", "M239.4 75.88a11.48 11.48 0 1 0 22.95 0a11.48 11.48 0 1 0 -22.95 0z", "r"], ["oval", 30.0, 121.0, 100.0, 100.0, "b"], ["paint", "M51.65 154.12a11.48 11.48 0 1 0 22.95 0a11.48 11.48 0 1 0 -22.95 0z", "r"], ["paint", "M85.4 154.12a11.48 11.48 0 1 0 22.95 0a11.48 11.48 0 1 0 -22.95 0z", "r"], ["paint", "M51.65 187.88a11.48 11.48 0 1 0 22.95 0a11.48 11.48 0 1 0 -22.95 0z", "r"], ["paint", "M85.4 187.88a11.48 11.48 0 1 0 22.95 0a11.48 11.48 0 1 0 -22.95 0z", "r"], ["oval", 335.0, 44.0, 142.0, 142.0, "b"], ["paint", "M363.19 99.03a10.86 10.86 0 1 0 21.73 0a10.86 10.86 0 1 0 -21.73 0z", "r"], ["paint", "M395.14 99.03a10.86 10.86 0 1 0 21.73 0a10.86 10.86 0 1 0 -21.73 0z", "r"], ["paint", "M427.09 99.03a10.86 10.86 0 1 0 21.73 0a10.86 10.86 0 1 0 -21.73 0z", "r"], ["paint", "M363.19 130.97a10.86 10.86 0 1 0 21.73 0a10.86 10.86 0 1 0 -21.73 0z", "r"], ["paint", "M395.14 130.97a10.86 10.86 0 1 0 21.73 0a10.86 10.86 0 1 0 -21.73 0z", "r"], ["paint", "M427.09 130.97a10.86 10.86 0 1 0 21.73 0a10.86 10.86 0 1 0 -21.73 0z", "r"], ["oval", 489.0, 44.0, 142.0, 142.0, "b"], ["paint", "M517.19 99.03a10.86 10.86 0 1 0 21.73 0a10.86 10.86 0 1 0 -21.73 0z", "r"], ["paint", "M549.14 99.03a10.86 10.86 0 1 0 21.73 0a10.86 10.86 0 1 0 -21.73 0z", "r"], ["paint", "M581.09 99.03a10.86 10.86 0 1 0 21.73 0a10.86 10.86 0 1 0 -21.73 0z", "r"], ["paint", "M517.19 130.97a10.86 10.86 0 1 0 21.73 0a10.86 10.86 0 1 0 -21.73 0z", "r"], ["paint", "M549.14 130.97a10.86 10.86 0 1 0 21.73 0a10.86 10.86 0 1 0 -21.73 0z", "r"], ["paint", "M581.09 130.97a10.86 10.86 0 1 0 21.73 0a10.86 10.86 0 1 0 -21.73 0z", "r"]]}, {"k": "eq", "rows": ["3 equal groups of 4", "2 equal groups of 6"]}]]}
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["3 equal groups of ?"]}]]], "write": [[{"k": "own", "marks": [["oval", 30.0, 9.0, 100.0, 100.0, "b"], ["oval", 184.0, 9.0, 100.0, 100.0, "b"], ["oval", 30.0, 121.0, 100.0, 100.0, "b"]]}, {"k": "eq", "rows": ["3 equal groups of ?"]}], [{"k": "own", "marks": [["oval", 30.0, 9.0, 100.0, 100.0, "b"], ["paint", "M51.65 42.12a11.48 11.48 0 1 0 22.95 0a11.48 11.48 0 1 0 -22.95 0z", "r"], ["paint", "M85.4 42.12a11.48 11.48 0 1 0 22.95 0a11.48 11.48 0 1 0 -22.95 0z", "r"], ["oval", 184.0, 9.0, 100.0, 100.0, "b"], ["paint", "M205.65 42.12a11.48 11.48 0 1 0 22.95 0a11.48 11.48 0 1 0 -22.95 0z", "r"], ["paint", "M239.4 42.12a11.48 11.48 0 1 0 22.95 0a11.48 11.48 0 1 0 -22.95 0z", "r"], ["oval", 30.0, 121.0, 100.0, 100.0, "b"], ["paint", "M51.65 154.12a11.48 11.48 0 1 0 22.95 0a11.48 11.48 0 1 0 -22.95 0z", "r"], ["paint", "M85.4 154.12a11.48 11.48 0 1 0 22.95 0a11.48 11.48 0 1 0 -22.95 0z", "r"]]}, {"k": "eq", "rows": ["3 equal groups of ?"]}], [{"k": "own", "marks": [["oval", 30.0, 9.0, 100.0, 100.0, "b"], ["paint", "M51.65 42.12a11.48 11.48 0 1 0 22.95 0a11.48 11.48 0 1 0 -22.95 0z", "r"], ["paint", "M85.4 42.12a11.48 11.48 0 1 0 22.95 0a11.48 11.48 0 1 0 -22.95 0z", "r"], ["paint", "M51.65 75.88a11.48 11.48 0 1 0 22.95 0a11.48 11.48 0 1 0 -22.95 0z", "r"], ["paint", "M85.4 75.88a11.48 11.48 0 1 0 22.95 0a11.48 11.48 0 1 0 -22.95 0z", "r"], ["oval", 184.0, 9.0, 100.0, 100.0, "b"], ["paint", "M205.65 42.12a11.48 11.48 0 1 0 22.95 0a11.48 11.48 0 1 0 -22.95 0z", "r"], ["paint", "M239.4 42.12a11.48 11.48 0 1 0 22.95 0a11.48 11.48 0 1 0 -22.95 0z", "r"], ["paint", "M205.65 75.88a11.48 11.48 0 1 0 22.95 0a11.48 11.48 0 1 0 -22.95 0z", "r"], ["paint", "M239.4 75.88a11.48 11.48 0 1 0 22.95 0a11.48 11.48 0 1 0 -22.95 0z", "r"], ["oval", 30.0, 121.0, 100.0, 100.0, "b"], ["paint", "M51.65 154.12a11.48 11.48 0 1 0 22.95 0a11.48 11.48 0 1 0 -22.95 0z", "r"], ["paint", "M85.4 154.12a11.48 11.48 0 1 0 22.95 0a11.48 11.48 0 1 0 -22.95 0z", "r"], ["paint", "M51.65 187.88a11.48 11.48 0 1 0 22.95 0a11.48 11.48 0 1 0 -22.95 0z", "r"], ["paint", "M85.4 187.88a11.48 11.48 0 1 0 22.95 0a11.48 11.48 0 1 0 -22.95 0z", "r"], ["t", 63.1, 42.1, "1", "k", 20], ["t", 96.9, 42.1, "2", "k", 20], ["t", 63.1, 75.9, "3", "k", 20], ["t", 96.9, 75.9, "4", "k", 20], ["t", 217.1, 42.1, "5", "k", 20], ["t", 250.9, 42.1, "6", "k", 20], ["t", 217.1, 75.9, "7", "k", 20], ["t", 250.9, 75.9, "8", "k", 20], ["t", 63.1, 154.1, "9", "k", 20], ["t", 96.9, 154.1, "10", "k", 20], ["t", 63.1, 187.9, "11", "k", 20], ["t", 96.9, 187.9, "12", "k", 20]]}, {"k": "eq", "rows": ["3 equal groups of ?"]}], [{"k": "own", "marks": [["oval", 30.0, 9.0, 100.0, 100.0, "b"], ["paint", "M51.65 42.12a11.48 11.48 0 1 0 22.95 0a11.48 11.48 0 1 0 -22.95 0z", "r"], ["paint", "M85.4 42.12a11.48 11.48 0 1 0 22.95 0a11.48 11.48 0 1 0 -22.95 0z", "r"], ["paint", "M51.65 75.88a11.48 11.48 0 1 0 22.95 0a11.48 11.48 0 1 0 -22.95 0z", "r"], ["paint", "M85.4 75.88a11.48 11.48 0 1 0 22.95 0a11.48 11.48 0 1 0 -22.95 0z", "r"], ["oval", 184.0, 9.0, 100.0, 100.0, "b"], ["paint", "M205.65 42.12a11.48 11.48 0 1 0 22.95 0a11.48 11.48 0 1 0 -22.95 0z", "r"], ["paint", "M239.4 42.12a11.48 11.48 0 1 0 22.95 0a11.48 11.48 0 1 0 -22.95 0z", "r"], ["paint", "M205.65 75.88a11.48 11.48 0 1 0 22.95 0a11.48 11.48 0 1 0 -22.95 0z", "r"], ["paint", "M239.4 75.88a11.48 11.48 0 1 0 22.95 0a11.48 11.48 0 1 0 -22.95 0z", "r"], ["oval", 30.0, 121.0, 100.0, 100.0, "b"], ["paint", "M51.65 154.12a11.48 11.48 0 1 0 22.95 0a11.48 11.48 0 1 0 -22.95 0z", "r"], ["paint", "M85.4 154.12a11.48 11.48 0 1 0 22.95 0a11.48 11.48 0 1 0 -22.95 0z", "r"], ["paint", "M51.65 187.88a11.48 11.48 0 1 0 22.95 0a11.48 11.48 0 1 0 -22.95 0z", "r"], ["paint", "M85.4 187.88a11.48 11.48 0 1 0 22.95 0a11.48 11.48 0 1 0 -22.95 0z", "r"], ["oval", 335.0, 44.0, 142.0, 142.0, "b"], ["paint", "M363.19 99.03a10.86 10.86 0 1 0 21.73 0a10.86 10.86 0 1 0 -21.73 0z", "r"], ["paint", "M395.14 99.03a10.86 10.86 0 1 0 21.73 0a10.86 10.86 0 1 0 -21.73 0z", "r"], ["paint", "M427.09 99.03a10.86 10.86 0 1 0 21.73 0a10.86 10.86 0 1 0 -21.73 0z", "r"], ["paint", "M363.19 130.97a10.86 10.86 0 1 0 21.73 0a10.86 10.86 0 1 0 -21.73 0z", "r"], ["paint", "M395.14 130.97a10.86 10.86 0 1 0 21.73 0a10.86 10.86 0 1 0 -21.73 0z", "r"], ["paint", "M427.09 130.97a10.86 10.86 0 1 0 21.73 0a10.86 10.86 0 1 0 -21.73 0z", "r"], ["oval", 489.0, 44.0, 142.0, 142.0, "b"], ["paint", "M517.19 99.03a10.86 10.86 0 1 0 21.73 0a10.86 10.86 0 1 0 -21.73 0z", "r"], ["paint", "M549.14 99.03a10.86 10.86 0 1 0 21.73 0a10.86 10.86 0 1 0 -21.73 0z", "r"], ["paint", "M581.09 99.03a10.86 10.86 0 1 0 21.73 0a10.86 10.86 0 1 0 -21.73 0z", "r"], ["paint", "M517.19 130.97a10.86 10.86 0 1 0 21.73 0a10.86 10.86 0 1 0 -21.73 0z", "r"], ["paint", "M549.14 130.97a10.86 10.86 0 1 0 21.73 0a10.86 10.86 0 1 0 -21.73 0z", "r"], ["paint", "M581.09 130.97a10.86 10.86 0 1 0 21.73 0a10.86 10.86 0 1 0 -21.73 0z", "r"]]}, {"k": "eq", "rows": ["3 equal groups of 4", "2 equal groups of 6"]}]]}
  },
  "youdo-2": {
+  "asks": {"n": 4, "2": "Look at B. Are the numbers in the groups the same?"},
   "goal": "We decide: are the groups in A and in B equal?",
   "steps": [
    "Equal groups have the same number in every group.",
@@ -391,6 +404,7 @@
   }
  },
  "youdo-4": {
+  "asks": {"n": 5, "2": "Middle picture: how many groups? How many dots in each?"},
   "goal": "We decide: which picture goes with each card?",
   "steps": [
    "Count the groups first. Then count the dots in 1 group.",
@@ -477,6 +491,7 @@
   "note": "4 groups of 2 can also be circled along the rows: 2 pairs in each row. The total is the same."
  },
  "youdo-7": {
+  "asks": {"n": 4, "1": "How can we make the second group the same as the first?"},
   "goal": "We find: 2 ways that work.",
   "steps": [
    "The groups have 5, 3 and 4 counters.",
@@ -491,9 +506,10 @@
    "3 equal groups of 5"
   ],
   "answer": "3 equal groups of 5 · 3 equal groups of 3. Any 3 groups with the same number are right.",
-  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, [{"k": "own", "marks": [["paint", "M335 41a12 12 0 1 0 24 0a12 12 0 1 0 -24 0z", "r"], ["paint", "M281 95a12 12 0 1 0 24 0a12 12 0 1 0 -24 0z", "r"], ["paint", "M508 68a12 12 0 1 0 24 0a12 12 0 1 0 -24 0z", "r"], ["x", 133, 169, 28, 28], ["x", 79, 223, 28, 28], ["x", 533, 169, 28, 28]]}, {"k": "eq", "rows": ["3 equal groups of 5", "3 equal groups of 3"]}]]}
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own", "marks": [["t", 211.3, 67.2, "5", "k", 30], ["t", 410.1, 67.2, "3", "k", 30], ["t", 609, 67.2, "4", "k", 30]]}, {"k": "own", "marks": [["paint", "M335 41a12 12 0 1 0 24 0a12 12 0 1 0 -24 0z", "r"], ["paint", "M281 95a12 12 0 1 0 24 0a12 12 0 1 0 -24 0z", "r"]]}, {"k": "own", "marks": [["paint", "M335 41a12 12 0 1 0 24 0a12 12 0 1 0 -24 0z", "r"], ["paint", "M281 95a12 12 0 1 0 24 0a12 12 0 1 0 -24 0z", "r"], ["paint", "M508 68a12 12 0 1 0 24 0a12 12 0 1 0 -24 0z", "r"]]}, [{"k": "own", "marks": [["paint", "M335 41a12 12 0 1 0 24 0a12 12 0 1 0 -24 0z", "r"], ["paint", "M281 95a12 12 0 1 0 24 0a12 12 0 1 0 -24 0z", "r"], ["paint", "M508 68a12 12 0 1 0 24 0a12 12 0 1 0 -24 0z", "r"], ["x", 133, 169, 28, 28], ["x", 79, 223, 28, 28], ["x", 533, 169, 28, 28]]}, {"k": "eq", "rows": ["3 equal groups of 5", "3 equal groups of 3"]}]]}
  },
  "exit-1": {
+  "asks": {"n": 4, "2": "Look at B. Are the numbers in the groups the same?"},
   "goal": "We decide: are the groups in A and in B equal?",
   "steps": [
    "Each group needs the same number.",
@@ -527,6 +543,7 @@
   }
  },
  "exit-0": {
+  "asks": {"n": 4, "3": "Keep counting in 3s for 4 circles. How many dots altogether?"},
   "goal": "We find: how many there are in 4 equal groups of 3.",
   "steps": [
    "Draw 4 circles for the groups.",

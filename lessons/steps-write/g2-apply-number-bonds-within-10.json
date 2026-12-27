@@ -16,6 +16,7 @@
   "answer": "9 + 4 = 13."
  },
  "warm-1": {
+  "asks": {"n": 4, "1": "We have 20. What is 5 more?"},
   "goal": "We find: how much money, 10 dh, 10 dh, 5 dh, 1 dh.",
   "steps": [
    "Start with the 10 dh coins: 10, 20.",
@@ -32,6 +33,7 @@
   "answer": "There are 26 dirhams."
  },
  "warm-2": {
+  "asks": {"n": 3, "1": "What do we call 4 equal parts?"},
   "goal": "We decide: halves, thirds or fourths.",
   "steps": [
    "Count the equal parts: 4.",
@@ -46,6 +48,7 @@
   "answer": "The bar is split into fourths."
  },
  "warm-3": {
+  "asks": {"n": 4, "2": "We made 3 pairs. Is any dot left over?"},
   "goal": "We decide: is 7 odd or even?",
   "steps": [
    "Put 7 dots in pairs: 2 in each column.",
@@ -77,6 +80,7 @@
   "answer": "10 − 7 is 3."
  },
  "pre-1": {
+  "asks": {"n": 3, "1": "Count on from 5 to 8. How many is that?"},
   "goal": "We find: the other part when the whole is 8 and one part is 5.",
   "steps": [
    "The whole is 8. One part is 5.",
@@ -92,6 +96,7 @@
   "answer": "The other part is 3."
  },
  "pre-2": {
+  "asks": {"n": 5, "3": "We have 30. What is one more ten?"},
   "goal": "We find: 4 tens = ?",
   "steps": [
    "Each counter is 10.",
