@@ -4,7 +4,7 @@
  "gap": "The goal is to draw and name. The Exit did not ask for a name with letters.",
  "new": {
   "exit-0": {
-   "item": "dict(prompt=\"Circle the name. Write the letters.\", svg=figure(\"ray\", a=(255, 70), b=(75, 70), labs=(\"T\", \"M\")), work=NAMES() + AN(frame(BOX), \"TM\"), a=\"ray TM\")",
+   "item": "dict(prompt=\"Circle the name. Write the letters.\", svg=figure(\"ray\", a=(255, 70), b=(75, 70), labs=(\"T\", \"M\")), work=NAMES() + AN(frame(f\"Letters: {BOX}\"), \"TM\"), a=\"ray TM\")",
    "g": {
     "intro": "In this problem we name a figure.",
     "teach": "1 endpoint and 1 arrow: a ray. The endpoint letter comes first: ray TM.",

@@ -4,7 +4,7 @@
  "gap": "The goal is to reflect points and shapes in the x-axis and the y-axis. The Exit asks only a shape in the x-axis.",
  "new": {
   "exit-0": {
-   "item": "dict(prompt=\"Reflect the triangle in the x-axis. Draw it. Then reflect P in the y-axis.\", svg=big_pic(qgrid(n=4, cell=44, fs=22, shapes=[([(1, 1), (3, 1), (1, 4)], BLU_F)], pts=[(-4, -2, \"P\")]), 5), work=AN(fr(\"P: ({B}, {B})\"), \"4\", \"−2\"), a=\"Triangle (1, −1), (3, −1), (1, −4). P moves to (4, −2).\")",
+   "item": "dict(prompt=\"Reflect the triangle in the x-axis. Draw it. Reflect P in the y-axis.\", svg=big_pic(qgrid(n=4, cell=44, fs=22, shapes=[([(1, 1), (3, 1), (1, 4)], BLU_F)], pts=[(-4, -2, \"P\")]), 5), work=AN(fr(\"P: ({B}, {B})\"), \"4\", \"−2\"), a=\"Triangle (1, −1), (3, −1), (1, −4). P moves to (4, −2).\")",
    "g": {
     "intro": "In this problem we reflect a triangle and a point.",
     "teach": "In the x-axis, the triangle flips down: y changes sign. In the y-axis, P flips across: x changes sign.",

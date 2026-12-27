@@ -220,13 +220,15 @@
    },
    "line": "A triangle of the same size at (−2, −4), (1, −4), (−2, −2).",
    "materials": "1 grid, tracing paper, 1 ruler",
-   "draw": [
-    [
-     "path",
-     "M83.2,356 L203.2,356 L83.2,276 Z",
-     "b"
+   "draw": {
+    "0": [
+     [
+      "path",
+      "M83.2,356 L203.2,356 L83.2,276 Z",
+      "b"
+     ]
     ]
-   ]
+   }
   },
   "ido-2": {
    "item": "dict(prompt=\"Complete the translation from (−4, 1) to (2, −3).\", svg=None, work=AN(fr(\"{B} squares right and {B} squares down\"), \"6\", \"4\"), a=\"6 squares right and 4 squares down\")",
@@ -714,6 +716,19 @@
    "show": [
     "−2"
    ]
+  },
+  "exit-1": {
+   "item": "dict(OLD, work=AN(fr(\"{B} squares right\")+fr(\"{B} squares down\"),\"4\",\"3\"))",
+   "fix": [],
+   "draw": {
+    "0": [
+     [
+      "path",
+      "M83.2,356 L203.2,356 L83.2,276 Z",
+      "b"
+     ]
+    ]
+   }
   }
  }
 }

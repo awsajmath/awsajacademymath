@@ -65,7 +65,7 @@
     "say": "I start at the left. What is left goes to the next place.",
     "ask": "What do I do with the 1 hundred that is left?",
     "right": "243",
-    "mistake": "Writes 213: forgets the 1 hundred that is left, so divides 7 tens by 4, not 17 tens."
+    "mistake": "Writes 218: forgets the 1 hundred that is left, so divides 7 tens by 4, not 17 tens."
    },
    "steps": {
     "goal": "We find: 972 ÷ 4.",

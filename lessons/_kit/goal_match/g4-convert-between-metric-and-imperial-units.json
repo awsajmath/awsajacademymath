@@ -256,7 +256,7 @@
    ]
   },
   "exit-0": {
-   "item": "dict(wide=True, prompt=\"1 inch ≈ 2.5 cm. Convert.\", svg=dnl(\"inches\", \"cm\", [0, 2, 4, \"\", \"\", \"\", \"\", \"\"], [0, 5, 10, 15, 20, 25, 30, 35], w=470), work=AN(big(\"35 cm is about {B} inches\"), \"14\"), a=\"14 inches\")",
+   "item": "dict(wide=True, prompt=\"1 inch ≈ 2.5 cm. Convert.\", svg=dnl(\"inches\", \"cm\", [0, 2, 4, \"\", \"\", \"\", \"\", \"\"], [0, 5, 10, 15, 20, 25, 30, 35], w=470, fs=30, gap=78), work=AN(big(\"35 cm is about {B} inches\"), \"14\"), a=\"14 inches\")",
    "g": {
     "intro": "In this problem we go the other way: cm to inches.",
     "teach": "2 inches is about 5 cm. 35 cm is 7 groups of 5 cm, so it is 7 groups of 2 inches: 14 inches.",

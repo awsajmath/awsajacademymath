@@ -4,7 +4,7 @@
  "gap": "The goal is to name the parts of a circle and use diameter = 2 × radius. The Exit only doubles and halves.",
  "new": {
   "exit-0": {
-   "item": "dict(prompt=\"Line A is 9 cm. What is line A? Circle. How long is line B?\", work=fixed(circ(r=110, pad=60, fs=44, lines=[dict(p1=(0, 0), p2=on(45), col=\"#1c1c1c\"), dict(p1=on(280), p2=on(100), col=\"#1c1c1c\")], labels=[(0.88, -0.86, \"A\"), (1.22, 0.24, \"B\")]), 32) + fr(pick(\"radius\", \"diameter\", \"center\")) + AN(fr(\"B = {B} cm\"), \"18\"), a=\"radius; line B is 18 cm\")",
+   "item": "dict(prompt=\"Line A is 9 cm. Circle its name. How long is line B?\", work=fixed(circ(r=110, pad=60, fs=44, lines=[dict(p1=(0, 0), p2=on(45), col=\"#1c1c1c\"), dict(p1=on(280), p2=on(100), col=\"#1c1c1c\")], labels=[(0.88, -0.86, \"A\"), (1.22, 0.24, \"B\")]), 32) + fr(pick(\"radius\", \"diameter\", \"center\")) + AN(fr(\"B = {B} cm\"), \"18\"), a=\"radius; line B is 18 cm\")",
    "g": {
     "intro": "In this problem we name a line in a circle. Then we find the length of the other line.",
     "teach": "A radius goes from the center to the edge. A diameter goes edge to edge through the center: 2 × 9 = 18 cm.",

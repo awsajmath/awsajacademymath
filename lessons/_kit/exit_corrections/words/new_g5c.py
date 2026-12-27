@@ -79,3 +79,17 @@ D['g5-ratio-and-fractions'] = [Q('Blue is 3/10. red : white = 5 : 3', '3/10; 5 :
         s('Match the words and numbers', TB(['red', 'white'], ['5', '3'], h=1, z=30, hi=[(1, 0)]), 'Which color is named first? Red. So **5** goes first.'),
         s('Write the ratio', E('red : white', '**5 : 3**'), 'red to white is **5 : 3**. And blue is **3/10**.')],
         ('1/4 of the cars are red. The rest are white. red : white = ?', '1 : 3', '3 : 1'), use=CUBES)])]
+
+# ---- 35 miles in km
+MK = lambda n, **o: BM([(1, '5', 'b')] * n, [(1, '8', 'y')] * n, l=['miles', 'km'], **o)
+D['g5-miles-and-kilometres'] = [Q('35 miles ≈ 56 km', '56', [
+    W('38', 'Added 3', '5 and 8 are 3 apart, so they added 3: **35 + 3 = 38**. But **every** 5 miles gives 8 km.', 'Count the 5s in 35. Take as many 8s.', [
+        s('Show 5 miles and 8 km', MK(1), '5 miles is about 8 km. Same distance, 2 names.'),
+        s('Make 35 miles', MK(7), 'How many 5s make 35? (**7**) So I need 7 eights too.'),
+        s('Multiply', E('7 × 5 = 35 miles', '7 × 8 = **56** km'), '7 × 8 = 56. 35 miles ≈ **56** km.')],
+        ('Convert 10 miles to km.', '16 km', '13 km'), use='cubes in 2 colors'),
+    W('280', 'Did not divide by 5', 'Did **35 × 8 = 280**. But 8 km is for **5** miles, not for 1 mile.', 'First 35 ÷ 5. Then × 8.', [
+        s('Is 1 mile 8 km?', MK(1), '8 km is for **5** miles. It is not for 1 mile.'),
+        s('Divide by 5', BM([(1, '5', 'b')] * 7, top='35 miles'), '35 ÷ 5 = **7** groups of 5 miles.'),
+        s('Multiply by 8', MK(7), '7 groups of 8 km. 7 × 8 = 56. 35 miles ≈ **56** km.')],
+        ('Convert 30 miles to km.', '48 km', '240 km'), use='cubes in 2 colors')], short='35 miles in km'), g5_2.D['g5-miles-and-kilometres'][1]]

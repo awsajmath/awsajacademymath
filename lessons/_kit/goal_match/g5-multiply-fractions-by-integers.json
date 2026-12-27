@@ -10,7 +10,7 @@
  ],
  "new": {
   "wedo-3": {
-   "item": "dict(OLD, prompt=\"How many bags does the horse eat in 4 weeks?\", svg=story([\"A horse eats\", (\"m\", 3, 1, 2)], [\"bags of hay a week.\"], fs=34), a=\"3 × 4 = 12; 1/2 × 4 = 2; 12 + 2 = 14 bags\")",
+   "item": "dict(OLD, prompt=\"How many bags does the horse eat in 4 weeks?\", svg=story([\"A horse eats\", (\"m\", 3, 1, 2)], [\"bags of hay a week.\"], fs=34), a=\"3 × 4 = 12; 1/2 × 4 = 2; 12 + 2 = 14 bags\", work=AN(__import__('defs._yb49',fromlist=['fr']).fr(\"{B} bags\"), \"14\"))",
    "text": [
     [
      "of food",
@@ -31,8 +31,407 @@
     [
      "dog",
      "horse"
+    ],
+    [
+     "Cans",
+     "Bags"
     ]
-   ]
+   ],
+   "steps": {
+    "goal": "We find: how many bags the horse eats in 4 weeks.",
+    "steps": [
+     "1 week is 3 whole bags and 1 half bag.",
+     "Whole bags for 4 weeks: 4 × 3 = 12.",
+     "Half bags for 4 weeks: 4 × 1/2 = 2.",
+     "So 12 + 2 = 14. The horse eats 14 bags."
+    ],
+    "why": "3 1/2 is 3 and 1/2. We multiply both parts by 4.",
+    "say": [
+     "4 times 3 is 12.",
+     "4 halves make 2.",
+     "The horse eats 14 bags."
+    ],
+    "answer": "The horse eats 14 bags in 4 weeks.",
+    "keep": [
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "lab": "1 week",
+        "parts": [
+         [
+          1,
+          "1",
+          "b"
+         ],
+         [
+          1,
+          "1",
+          "b"
+         ],
+         [
+          1,
+          "1",
+          "b"
+         ],
+         [
+          0.5,
+          "1/2",
+          "y"
+         ]
+        ]
+       }
+      ]
+     },
+     [
+      {
+       "k": "bar",
+       "rows": [
+        {
+         "lab": "week 1",
+         "parts": [
+          [
+           1,
+           "1",
+           "b"
+          ],
+          [
+           1,
+           "1",
+           "b"
+          ],
+          [
+           1,
+           "1",
+           "b"
+          ],
+          [
+           0.5,
+           "",
+           "w"
+          ]
+         ]
+        },
+        {
+         "lab": "week 2",
+         "parts": [
+          [
+           1,
+           "1",
+           "b"
+          ],
+          [
+           1,
+           "1",
+           "b"
+          ],
+          [
+           1,
+           "1",
+           "b"
+          ],
+          [
+           0.5,
+           "",
+           "w"
+          ]
+         ]
+        },
+        {
+         "lab": "week 3",
+         "parts": [
+          [
+           1,
+           "1",
+           "b"
+          ],
+          [
+           1,
+           "1",
+           "b"
+          ],
+          [
+           1,
+           "1",
+           "b"
+          ],
+          [
+           0.5,
+           "",
+           "w"
+          ]
+         ]
+        },
+        {
+         "lab": "week 4",
+         "parts": [
+          [
+           1,
+           "1",
+           "b"
+          ],
+          [
+           1,
+           "1",
+           "b"
+          ],
+          [
+           1,
+           "1",
+           "b"
+          ],
+          [
+           0.5,
+           "",
+           "w"
+          ]
+         ]
+        }
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "4 × 3 = 12"
+       ]
+      }
+     ],
+     [
+      {
+       "k": "bar",
+       "rows": [
+        {
+         "lab": "week 1",
+         "parts": [
+          [
+           1,
+           "1",
+           "w"
+          ],
+          [
+           1,
+           "1",
+           "w"
+          ],
+          [
+           1,
+           "1",
+           "w"
+          ],
+          [
+           0.5,
+           "half",
+           "y"
+          ]
+         ]
+        },
+        {
+         "lab": "week 2",
+         "parts": [
+          [
+           1,
+           "1",
+           "w"
+          ],
+          [
+           1,
+           "1",
+           "w"
+          ],
+          [
+           1,
+           "1",
+           "w"
+          ],
+          [
+           0.5,
+           "half",
+           "y"
+          ]
+         ]
+        },
+        {
+         "lab": "week 3",
+         "parts": [
+          [
+           1,
+           "1",
+           "w"
+          ],
+          [
+           1,
+           "1",
+           "w"
+          ],
+          [
+           1,
+           "1",
+           "w"
+          ],
+          [
+           0.5,
+           "half",
+           "y"
+          ]
+         ]
+        },
+        {
+         "lab": "week 4",
+         "parts": [
+          [
+           1,
+           "1",
+           "w"
+          ],
+          [
+           1,
+           "1",
+           "w"
+          ],
+          [
+           1,
+           "1",
+           "w"
+          ],
+          [
+           0.5,
+           "half",
+           "y"
+          ]
+         ]
+        }
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "4 halves = 2 bags"
+       ]
+      }
+     ],
+     [
+      {
+       "k": "bar",
+       "rows": [
+        {
+         "lab": "week 1",
+         "parts": [
+          [
+           1,
+           "1",
+           "b"
+          ],
+          [
+           1,
+           "1",
+           "b"
+          ],
+          [
+           1,
+           "1",
+           "b"
+          ],
+          [
+           0.5,
+           "1/2",
+           "y"
+          ]
+         ]
+        },
+        {
+         "lab": "week 2",
+         "parts": [
+          [
+           1,
+           "1",
+           "b"
+          ],
+          [
+           1,
+           "1",
+           "b"
+          ],
+          [
+           1,
+           "1",
+           "b"
+          ],
+          [
+           0.5,
+           "1/2",
+           "y"
+          ]
+         ]
+        },
+        {
+         "lab": "week 3",
+         "parts": [
+          [
+           1,
+           "1",
+           "b"
+          ],
+          [
+           1,
+           "1",
+           "b"
+          ],
+          [
+           1,
+           "1",
+           "b"
+          ],
+          [
+           0.5,
+           "1/2",
+           "y"
+          ]
+         ]
+        },
+        {
+         "lab": "week 4",
+         "parts": [
+          [
+           1,
+           "1",
+           "b"
+          ],
+          [
+           1,
+           "1",
+           "b"
+          ],
+          [
+           1,
+           "1",
+           "b"
+          ],
+          [
+           0.5,
+           "1/2",
+           "y"
+          ]
+         ]
+        }
+       ]
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "eq",
+         "12 + 2 = {b:14} bags",
+         36
+        ]
+       ]
+      }
+     ]
+    ],
+    "pic": {
+     "first": true,
+     "see": []
+    }
+   }
   }
  }
 }

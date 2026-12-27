@@ -97,7 +97,7 @@ D['g5-translations'] = [Q('The triangle goes 3 left and 5 down', '(1, 1) goes to
         S('Pick 1 vertex', G5(pt=[(1, 1, '', 'r')]), '“Start at the vertex (1, 1).”'),
         S('Count 3 left, 5 down', G5((1, 1, -2, 1), (-2, 1, -2, -4), pt=[(1, 1, '', 'r'), (-2, -4, '', 'b')]), '“3 left, 5 down. The same vertex is now at **(−2, −4)**.”'),
         S('Move every vertex', G5(new=1), '“The new triangle is at **(−2, −4), (1, −4), (−2, −2)**.”')],
-        ('Vertex (−4, 2) of a square moves 6 right. Where is it now?', '(2, 2)', '(3, 2)'), use=CGRID),
+        ('A 1 by 1 square: left corner (−4, 2). Move it 6 right.', '(2, 2)', '(3, 2)'), use=CGRID),
     W('Moved it right', 'Went the wrong way', 'Went 3 right: (4, −4) (7, −4) (4, −2). **Left** makes x smaller.', 'Left goes to smaller x numbers.', [
         S('Point left', G5((1, 1, -2, 1)), '“Which way is left? From 1 go to 0, −1, **−2**.”'),
         S('Then go down', G5((1, 1, -2, 1), (-2, 1, -2, -4), pt=[(-2, -4, '', 'b')]), '“Down 5: from 1 to **−4**.”'),

@@ -1,0 +1,207 @@
+{
+ "id": "G5_Convert_customary_units_of_length",
+ "module": "g5_convert_customary_length",
+ "gap": "The goal names miles, and no I Do shows them.",
+ "swap": [],
+ "new": {
+  "ido-1": {
+   "item": "dict(OLD, prompt=\"Convert yards to feet. Then convert miles to feet. 1&nbsp;mile&nbsp;=&nbsp;5,280&nbsp;feet.\", work=AN(frame(f'6 yards = {BOX} feet')+frame(f'3 miles = {BOX} feet'),\"18\",\"15,840\"), a=\"18; 15,840\")",
+   "g": {
+    "intro": "We convert 6 yards to feet, then 3 miles to feet.",
+    "teach": "Big unit to small unit: multiply. 1 yard is 3 feet. 1 mile is 5,280 feet.",
+    "how": [
+     "1 yard = 3 feet.",
+     "6 × 3 = 18 feet.",
+     "1 mile = 5,280 feet.",
+     "3 × 5,280 = 15,840 feet."
+    ],
+    "say": "Big to small: *multiply*. | 6 × 3 = [18]. / 6 yards = [18] feet. | 3 × 5,280 = [15,840]. / 3 miles = [15,840] feet.",
+    "tier": "Smaller: 2 yards to feet first (2 × 3 = 6). Then 6 yards.",
+    "watch": "Writing 2 (6 ÷ 3). Response: “Yards are big. More feet.”",
+    "concrete": [
+     "Lay 6 yard strips in a row. Each yard is 3 feet: 18 feet.",
+     "Write 5,280 feet on 3 cards. Each card is 1 mile.",
+     "Add the cards: 5,280 + 5,280 + 5,280 = 15,840."
+    ],
+    "visual": [
+     "Bar model: 6 equal parts of 3 feet.",
+     "Bar model: 3 equal parts of 5,280 feet."
+    ],
+    "words": "Feet are smaller, so there are more of them: multiply.",
+    "best": [
+     {
+      "k": "barmodel",
+      "mode": "equal",
+      "groups": 6,
+      "each": 3,
+      "total": "?",
+      "unit": "feet",
+      "answer": 18
+     },
+     {
+      "k": "barmodel",
+      "mode": "equal",
+      "groups": 3,
+      "each": 5280,
+      "total": "?",
+      "unit": "feet",
+      "answer": 15840
+     },
+     {
+      "k": "convert",
+      "pair": "mi-ft",
+      "rows": [
+       1,
+       2,
+       3
+      ]
+     }
+    ]
+   },
+   "g3": {
+    "say": "Feet are smaller than yards and miles. So I multiply.",
+    "ask": "How many feet are in 1 mile?",
+    "right": "18 feet; 15,840 feet",
+    "mistake": "Writes 2 for 6 yards: divides by 3."
+   },
+   "steps": {
+    "goal": "We find: 6 yards and 3 miles in feet.",
+    "steps": [
+     "1 yard = 3 feet. Yards to feet is big to small, so multiply.",
+     "6 × 3 = 18. So 6 yards = 18 feet.",
+     "1 mile = 5,280 feet. Miles to feet is big to small, so multiply again.",
+     "So 3 × 5,280 = 15,840. 3 miles = 15,840 feet."
+    ],
+    "why": "Feet are the smaller unit, so we need more of them.",
+    "say": [
+     "Big to small: multiply.",
+     "6 yards = 18 feet.",
+     "3 miles = 15,840 feet."
+    ],
+    "answer": "6 yards = 18 feet. 3 miles = 15,840 feet.",
+    "keep": [
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "lab": "",
+        "n": [
+         6,
+         3,
+         "3",
+         "b"
+        ],
+        "top": "6 yards",
+        "under": [
+         [
+          0,
+          5,
+          "? feet"
+         ]
+        ]
+       }
+      ]
+     },
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "lab": "",
+        "n": [
+         6,
+         3,
+         "3",
+         "b"
+        ],
+        "top": "6 yards",
+        "under": [
+         [
+          0,
+          5,
+          "18 feet"
+         ]
+        ]
+       }
+      ]
+     },
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "lab": "",
+        "n": [
+         3,
+         1,
+         "5,280",
+         "y"
+        ],
+        "top": "3 miles",
+        "under": [
+         [
+          0,
+          2,
+          "? feet"
+         ]
+        ]
+       }
+      ]
+     },
+     [
+      {
+       "k": "bar",
+       "rows": [
+        {
+         "lab": "",
+         "n": [
+          3,
+          1,
+          "5,280",
+          "y"
+         ],
+         "top": "3 miles",
+         "under": [
+          [
+           0,
+           2,
+           "15,840 feet"
+          ]
+         ]
+        }
+       ]
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "eq",
+         "6 yards = {b:18} feet",
+         34
+        ],
+        [
+         "eq",
+         "3 miles = {b:15,840} feet",
+         34
+        ]
+       ]
+      }
+     ]
+    ],
+    "pic": {
+     "first": true,
+     "see": []
+    }
+   },
+   "materials": "6 yard strips of paper, 3 cards",
+   "draw": [
+    [
+     "t",
+     374,
+     102,
+     "18",
+     "r",
+     32
+    ]
+   ]
+  }
+ }
+}

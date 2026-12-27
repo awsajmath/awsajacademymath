@@ -7,5 +7,26 @@
    "youdo-1",
    "youdo-9"
   ]
- ]
+ ],
+ "new": {
+  "youdo-5": {
+   "item": "dict(OLD, prompt=OLD[\"prompt\"].replace(\"dog food\", \"cat food\").replace(\"The dog eats\", \"The cat eats\"))",
+   "text": [
+    [
+     "dog food",
+     "cat food"
+    ],
+    [
+     "The dog",
+     "The cat"
+    ]
+   ],
+   "show": [
+    "4",
+    "4",
+    "2",
+    "2"
+   ]
+  }
+ }
 }

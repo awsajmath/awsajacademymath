@@ -448,22 +448,24 @@
    },
    "line": "T (−3, −4) and a dot left 2, up 5: reads and plots with signs.",
    "materials": "1 big grid with 4 quadrants, 2 counters",
-   "draw": [
-    [
-     "dot",
-     212,
-     68,
-     "r"
-    ],
-    [
-     "t",
-     176,
-     58,
-     "V",
-     "r",
-     34
+   "draw": {
+    "0": [
+     [
+      "dot",
+      212,
+      68,
+      "r"
+     ],
+     [
+      "t",
+      176,
+      58,
+      "V",
+      "r",
+      34
+     ]
     ]
-   ],
+   },
    "show": [
     "−3",
     "−4",
@@ -472,6 +474,36 @@
    "pick": [
     3
    ]
+  },
+  "exit-1": {
+   "item": "dict(OLD, prompt=\"Circle the quadrant of the point (2,&nbsp;−6).\")",
+   "fix": [],
+   "show": [
+    "−3",
+    "−4",
+    ""
+   ],
+   "pick": [
+    3
+   ],
+   "draw": {
+    "0": [
+     [
+      "dot",
+      212,
+      68,
+      "r"
+     ],
+     [
+      "t",
+      176,
+      58,
+      "V",
+      "r",
+      34
+     ]
+    ]
+   }
   }
  }
 }

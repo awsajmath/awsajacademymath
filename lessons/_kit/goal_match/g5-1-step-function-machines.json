@@ -4,7 +4,7 @@
  "gap": "The goal has 2 parts. The Exit asked only for the output, never for the input.",
  "new": {
   "exit-0": {
-   "item": "dict(wide=True, prompt=\"Find the output of machine A. Find the input of machine B. Work backward.\", svg=__import__('defs._g5_algebra',fromlist=['vstack']).vstack(machine(50,[\"× 2\"],\"?\"),machine(\"?\",[\"− 8\"],34),gap=34), work=AN(f'<p class=\"frame\">A: output = {BOX}</p><p class=\"frame\">B: input = {BOX}</p>',\"100\",\"42\"), a=\"A: 100. B: 42 (34 + 8)\")",
+   "item": "dict(wide=True, prompt=\"Find the output of machine A. Find the input of machine B. Work backward.\", svg=__import__('defs._g5_algebra',fromlist=['vstack']).vstack(__import__('defs._g5_algebra',fromlist=['hstack']).hstack('<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 40 102\" width=\"40\" height=\"102\"><text x=\"20\" y=\"74\" font-size=\"40\" font-weight=\"700\" text-anchor=\"middle\" font-family=\"Andika,Lexend,sans-serif\" fill=\"#1c1c1c\">A</text></svg>',machine(50,[\"× 2\"],\"?\"),gap=14),__import__('defs._g5_algebra',fromlist=['hstack']).hstack('<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 40 102\" width=\"40\" height=\"102\"><text x=\"20\" y=\"74\" font-size=\"40\" font-weight=\"700\" text-anchor=\"middle\" font-family=\"Andika,Lexend,sans-serif\" fill=\"#1c1c1c\">B</text></svg>',machine(\"?\",[\"− 8\"],34),gap=14),gap=34), work=AN(f'<p class=\"frame\">A: output = {BOX}</p><p class=\"frame\">B: input = {BOX}</p>',\"100\",\"42\"), a=\"A: 100. B: 42 (34 + 8)\")",
    "g": {
     "intro": "In this problem we find an output and an input.",
     "teach": "Forward: do the rule, 50 × 2 = 100. Backward: do the inverse. The inverse of − 8 is + 8, so 34 + 8 = 42.",
@@ -167,6 +167,276 @@
    ],
    "line": "Does the rule for the output: 100. Does the inverse for the input: 42.",
    "materials": "9 ten rods, 12 ones cubes"
+  },
+  "ido-0": {
+   "item": "dict(OLD, prompt=\"Dana's goats. Each goat has 4 legs. Complete the table. Write the rule.\", svg=OLD['svg'].replace('Dogs','Goats'), work=AN(OLD['work'],'×'), notes=OLD.get('notes','').replace('dog','goat'))",
+   "text": [
+    [
+     "Dogs",
+     "Goats"
+    ],
+    [
+     "dogs",
+     "goats"
+    ],
+    [
+     "dog",
+     "goat"
+    ]
+   ],
+   "g3": {
+    "say": "Each goat has 4 legs, so the rule is × 4.",
+    "ask": "How many legs do 3 goats have?",
+    "right": "12, 20, 40. The rule is × 4.",
+    "mistake": "Writes 24 for 10 goats: adds 4 to 20 instead of doing 10 × 4."
+   },
+   "materials": "5 goat cards (paper), 20 cubes",
+   "show": [
+    "×",
+    "12",
+    "20",
+    "40"
+   ],
+   "steps": {
+    "goal": "We find: the legs for 3, 5 and 10 goats, and the rule.",
+    "steps": [
+     "Each goat has 4 legs. Legs = groups of 4.",
+     "3 goats: 3 × 4 = 12.",
+     "5 goats: 5 × 4 = 20.",
+     "10 goats: 10 × 4 = 40.",
+     "So the legs are 12, 20 and 40. The rule is × 4."
+    ],
+    "why": "The rule must work for every number of goats. Each new goat brings 4 more legs.",
+    "say": [
+     "Each goat has 4 legs.",
+     "We multiply the goats by 4.",
+     "The rule is times 4."
+    ],
+    "answer": "The missing numbers are 12, 20 and 40. The rule is × 4.",
+    "boxes": [
+     "×"
+    ],
+    "keep": [
+     {
+      "k": "own",
+      "marks": [
+       [
+        "path",
+        "M114,6 H246 V118 H114 Z",
+        "y"
+       ],
+       [
+        "t",
+        282,
+        92,
+        "?",
+        "r",
+        30
+       ],
+       [
+        "t",
+        350,
+        92,
+        "?",
+        "r",
+        30
+       ],
+       [
+        "t",
+        418,
+        92,
+        "?",
+        "r",
+        30
+       ]
+      ]
+     },
+     [
+      {
+       "k": "own",
+       "marks": [
+        [
+         "t",
+         282,
+         92,
+         "12",
+         "r",
+         30
+        ],
+        [
+         "t",
+         350,
+         92,
+         "?",
+         "r",
+         30
+        ],
+        [
+         "t",
+         418,
+         92,
+         "?",
+         "r",
+         30
+        ]
+       ],
+       "h": 150
+      },
+      {
+       "k": "bar",
+       "rows": [
+        {
+         "lab": "3 goats",
+         "n": [
+          3,
+          4,
+          "4"
+         ],
+         "top": "12"
+        }
+       ]
+      }
+     ],
+     [
+      {
+       "k": "own",
+       "marks": [
+        [
+         "t",
+         282,
+         92,
+         "12",
+         "r",
+         30
+        ],
+        [
+         "t",
+         350,
+         92,
+         "20",
+         "r",
+         30
+        ],
+        [
+         "t",
+         418,
+         92,
+         "?",
+         "r",
+         30
+        ]
+       ],
+       "h": 150
+      },
+      {
+       "k": "bar",
+       "rows": [
+        {
+         "lab": "5 goats",
+         "n": [
+          5,
+          4,
+          "4"
+         ],
+         "top": "20"
+        }
+       ]
+      }
+     ],
+     [
+      {
+       "k": "own",
+       "marks": [
+        [
+         "t",
+         282,
+         92,
+         "12",
+         "r",
+         30
+        ],
+        [
+         "t",
+         350,
+         92,
+         "20",
+         "r",
+         30
+        ],
+        [
+         "t",
+         418,
+         92,
+         "40",
+         "r",
+         30
+        ]
+       ],
+       "h": 150
+      },
+      {
+       "k": "bar",
+       "rows": [
+        {
+         "lab": "10 goats",
+         "n": [
+          10,
+          4,
+          "4"
+         ],
+         "top": "40"
+        }
+       ]
+      }
+     ],
+     [
+      {
+       "k": "own",
+       "marks": [
+        [
+         "t",
+         282,
+         92,
+         "12",
+         "r",
+         30
+        ],
+        [
+         "t",
+         350,
+         92,
+         "20",
+         "r",
+         30
+        ],
+        [
+         "t",
+         418,
+         92,
+         "40",
+         "r",
+         30
+        ]
+       ],
+       "h": 150
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "eq",
+         "The rule is {b:×} 4",
+         38
+        ]
+       ]
+      }
+     ]
+    ],
+    "pic": {
+     "first": true,
+     "see": []
+    }
+   }
   }
  }
 }

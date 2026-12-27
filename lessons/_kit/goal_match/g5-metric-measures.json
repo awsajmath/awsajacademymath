@@ -236,7 +236,7 @@
    "materials": "9 unit cards, 1 can, 1 L bottle"
   },
   "exit-0": {
-   "item": "dict(wide=True, prompt=\"Write the best unit: cm, m, g, kg, mL or L.\", svg=objrow([\"book\", \"tank\"], s=110, gap=50), work=AN(fr(\"length of a book: {B}\") + fr(\"capacity of a fish tank: {B}\"), \"cm\", \"L\"), a=\"book: cm. fish tank: L.\")",
+   "item": "dict(wide=True, prompt=\"Write the best unit: cm, m, g, kg, mL or L.\", svg=objrow([\"book\", \"tank\"], s=90, gap=30), work=AN(fr(\"length of a book: {B}\") + fr(\"capacity of a tank: {B}\"), \"cm\", \"L\"), a=\"book: cm. fish tank: L.\")",
    "g": {
     "intro": "In this problem we choose a unit of length and a unit of capacity.",
     "teach": "Length of a book: cm. Capacity of a fish tank: L.",

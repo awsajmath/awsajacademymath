@@ -62,23 +62,37 @@ D['g4-measurement-word-problems-distance-time-mass-money-and-capacity'] = [g4_3.
         S('Read the clock', CK((9, 55, '9:55'), hi='m'), '“The trip ends at **9:55 a.m.**”')],
         ('Start 3:10. It is 1 hour 25 minutes long. End?', '4:35', '4:10'), use=CLOCK)], short='The end time')]
 
-BOXES = lambda n, w='8': [(1, w, 'b')] * n
-D['g4-multi-step-word-problems-divide-and-interpret-the-remainder'] = [Q('50 ÷ 8 = 6 r 2: 6 full boxes, 7 for all', '6 full, 7 for all', [
-    W('6 and 6', 'Dropped it both times', '6 full boxes is right. But 6 boxes hold **6 × 8 = 48** books. 2 books have no box.', 'All the books: the last 2 need a box.', [
-        S('Fill 6 boxes', BM(BOXES(6), top='48 books'), '“6 × 8 = 48. That is 6 **full** boxes.”'),
-        S('Find the last 2 books', BM(BOXES(6) + [(.6, '2', 'y')], top='50 books'), '“50 − 48 = 2. Are **all** the books in a box?” (No)'),
-        S('Give them 1 more box', TB(['full boxes', '6'], ['boxes for all', '7'], hi=[(1, None)]), '“6 + 1 = 7. 6 full boxes, and **7 boxes** for all 50 books.”')],
+BOXES = lambda n, w='7': [(1, w, 'b')] * n
+D['g4-multi-step-word-problems-divide-and-interpret-the-remainder'] = [Q('59 ÷ 7 = 8 r 3: 8 full boxes, 9 for all', '8 full, 9 for all', [
+    W('8 and 8', 'Dropped it both times', '8 full boxes is right. But 8 boxes hold **8 × 7 = 56** books. 3 books have no box.', 'All the books: the last 3 need a box.', [
+        S('Fill 8 boxes', BM(BOXES(8), top='56 books'), '“8 × 7 = 56. That is 8 **full** boxes.”'),
+        S('Find the last 3 books', BM(BOXES(8) + [(.6, '3', 'y')], top='59 books'), '“59 − 56 = 3. Are **all** the books in a box?” (No)'),
+        S('Give them 1 more box', TB(['full boxes', '8'], ['boxes for all', '9'], hi=[(1, None)]), '“8 + 1 = 9. 8 full boxes, and **9 boxes** for all 59 books.”')],
         ('30 books, 8 in a box. Full boxes? For all?', '3 and 4', '3 and 3'), show=1, use='counters and cups'),
-    W('7 and 7', 'Rounded up both times', '7 boxes for all is right. But the last box has only 2 books. It is not **full**.', 'Full means 8 books in the box.', [
-        S('Look at the last box', BM([(2, '2', 'y'), (6, 'empty', 'w')], top='box 7'), '“2 books are in it. Is this box full?” (No)'),
-        S('Count only the full boxes', BM(BOXES(6) + [(.6, '2', 'y')], top='50 books'), '“Count the boxes with **8**: 1, 2, 3, 4, 5, 6.”'),
-        S('Answer both questions', TB(['full boxes', '6'], ['boxes for all', '7'], hi=[(0, None)]), '“**6** full boxes. **7** boxes for all the books.”')],
+    W('9 and 9', 'Rounded up both times', '9 boxes for all is right. But the last box has only 3 books. It is not **full**.', 'Full means 7 books in the box.', [
+        S('Look at the last box', BM([(3, '3', 'y'), (4, 'empty', 'w')], top='box 9'), '“3 books are in it. Is this box full?” (No)'),
+        S('Count only the full boxes', BM(BOXES(8) + [(.6, '3', 'y')], top='59 books'), '“Count the boxes with **7**: 1, 2, 3, 4, 5, 6, 7, 8.”'),
+        S('Answer both questions', TB(['full boxes', '8'], ['boxes for all', '9'], hi=[(0, None)]), '“**8** full boxes. **9** boxes for all the books.”')],
         ('30 books, 8 in a box. Full boxes? For all?', '3 and 4', '4 and 4'), use='counters and cups'),
-    W('6 and 8', 'Added the remainder', 'Added **6 + 2 = 8** for all the books. But 2 is books, not boxes.', '2 books fit in 1 box, not in 2 boxes.', [
-        S('Say what each number is', TB(['6', 'full boxes'], ['r 2', 'books left'], hi=[(1, None)]), '“The remainder is 2 **books**.”'),
-        S('How many boxes for 2 books?', BM([(2, '2', 'y'), (6, 'empty', 'w')], top='1 more box'), '“2 books fit in **1** box.”'),
-        S('Add 1 box', TB(['full boxes', '6'], ['boxes for all', '7'], hi=[(1, None)]), '“6 + 1 = 7. 6 full boxes, and **7 boxes** for all 50 books.”')],
+    W('8 and 11', 'Added the remainder', 'Added **8 + 3 = 11** for all the books. But 3 is books, not boxes.', '3 books fit in 1 box, not in 3 boxes.', [
+        S('Say what each number is', TB(['8', 'full boxes'], ['r 3', 'books left'], hi=[(1, None)]), '“The remainder is 3 **books**.”'),
+        S('How many boxes for 3 books?', BM([(3, '3', 'y'), (4, 'empty', 'w')], top='1 more box'), '“3 books fit in **1** box.”'),
+        S('Add 1 box', TB(['full boxes', '8'], ['boxes for all', '9'], hi=[(1, None)]), '“8 + 1 = 9. 8 full boxes, and **9 boxes** for all 59 books.”')],
         ('30 books, 8 in a box. Full boxes? For all?', '3 and 4', '3 and 9'), use='counters and cups')])]
+
+AM = g4_1.AM
+D['g4-divide-with-an-area-model'] = [Q('87 ÷ 3 = 29', '29', [
+    W('Started with 30', '3 × 30 is more than 87', 'Started with **3 × 30 = 90**. That is more than 87, so 30 groups do not fit.', 'Try 10, 20, 30. Stop before 87.', [
+        S('Try the tens', TB(['3 × 10', '30'], ['3 × 20', '60'], ['3 × 30', '90'], hi=[(1, None)]), '“Which is the biggest that fits in 87? **60**. 90 is too much.”'),
+        S('Take away 60', AM(3, 60, 27, top=[20, '?']), '“87 − 60 = 27. **27** are left. Write it in the second box.”'),
+        S('Divide what is left', AM(3, 60, 27, top=[20, 9]), '“27 ÷ 3 = 9. 20 + 9 = 29. **87 ÷ 3 = 29**”')],
+        ('84 ÷ 3: do we start with 20 or 30?', '20', '30'), show=0, use='an area model'),
+    W('20', 'Forgot the 27 left', 'Wrote 20 and stopped. **3 × 20 = 60**, so 27 are still left.', '87 − 60 = 27. Divide the 27 too.', [
+        S('Show what is done', AM(3, 60, '?', top=[20, '?']), '“3 × 20 = 60. We need 87. How many are left?” (27)'),
+        S('Divide the 27', AM(3, 60, 27, top=[20, 9]), '“27 ÷ 3 = **9**. Write 9 on top.”'),
+        S('Add the top', PW('29', '20', '9', hi='w'), '“20 + 9 = 29. **87 ÷ 3 = 29**”')],
+        ('84 ÷ 3 =', '28', '20'), use='an area model')], short='87 ÷ 3'),
+    g4_1.D['g4-divide-with-an-area-model'][1]]
 
 J40 = lambda n: hops(40, n)
 _m = 'g4-multiply-and-divide-multiples-of-10-using-basic-facts-e-g-90-x-50-300-30'

@@ -107,7 +107,7 @@
    ]
   },
   "exit-0": {
-   "item": "dict(OLD, work=AN(frame(f\"The 9 moves {BOX} place(s) left.\") + frame(f\"900 is {BOX} times 90.\") + frame(f\"500 ÷ 10 = {BOX}\"), \"1\", \"10\", \"50\"), a=\"1 place · 10 times · 50\")",
+   "item": "dict(OLD, work=AN(frame(f\"From 90 to 900, the 9 moves {BOX} place(s) left.\") + frame(f\"900 is {BOX} times 90.\") + frame(f\"500 ÷ 10 = {BOX}\"), \"1\", \"10\", \"50\"), a=\"1 place · 10 times · 50\")",
    "text": [
     [
      "Tier 2-3",

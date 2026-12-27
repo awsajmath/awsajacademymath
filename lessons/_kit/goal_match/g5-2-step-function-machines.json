@@ -4,7 +4,7 @@
  "gap": "The goal has 2 parts. The Exit asked only for the output, never for the input.",
  "new": {
   "exit-0": {
-   "item": "dict(wide=True, prompt=\"Find the output of machine A. Find the input of machine B. Work backward.\", svg=pair(machine(3,[\"× 5\",\"+ 4\"],\"?\"),machine(\"?\",[\"× 4\",\"+ 3\"],31)), work=AN(f'<p class=\"frame\">A: output = {BOX}</p><p class=\"frame\">B: input = {BOX}</p>',\"19\",\"7\"), a=\"A: 15, then 19. B: 28, then 7.\")",
+   "item": "dict(wide=True, prompt=\"Find the output of machine A. Find the input of machine B. Work backward.\", svg=pair(__import__('defs._g5_algebra',fromlist=['hstack']).hstack('<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 40 102\" width=\"40\" height=\"102\"><text x=\"20\" y=\"74\" font-size=\"40\" font-weight=\"700\" text-anchor=\"middle\" font-family=\"Andika,Lexend,sans-serif\" fill=\"#1c1c1c\">A</text></svg>',machine(3,[\"× 5\",\"+ 4\"],\"?\"),gap=14),__import__('defs._g5_algebra',fromlist=['hstack']).hstack('<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 40 102\" width=\"40\" height=\"102\"><text x=\"20\" y=\"74\" font-size=\"40\" font-weight=\"700\" text-anchor=\"middle\" font-family=\"Andika,Lexend,sans-serif\" fill=\"#1c1c1c\">B</text></svg>',machine(\"?\",[\"× 4\",\"+ 3\"],31),gap=14)), work=AN(f'<p class=\"frame\">A: output = {BOX}</p><p class=\"frame\">B: input = {BOX}</p>',\"19\",\"7\"), a=\"A: 15, then 19. B: 28, then 7.\")",
    "g": {
     "intro": "In this problem we go forward, then backward.",
     "teach": "A: 3 × 5 = 15, 15 + 4 = 19. B: undo the last box first. 31 − 3 = 28, 28 ÷ 4 = 7.",

@@ -10,117 +10,121 @@
  ],
  "new": {
   "exit-0": {
-   "item": "dict(wide=True, prompt=\"A teacher has 50 books. A box holds 8 books.\", work=AN(S(\"50 ÷ 8 = □\", \"How many full boxes? □\", \"Boxes needed for all 50 books? □\"), \"6 r 2\", \"6\", \"7\"), a=\"50 ÷ 8 = 6 r 2. Drop it: 6 full boxes. Round up: 7 boxes for all.\")",
+   "item": "dict(wide=True, prompt=\"A teacher has 59 books. A box holds 7 books.\", work=AN(S(\"59 ÷ 7 = □\", \"How many full boxes? □\", \"Boxes needed for all 59 books? □\"), \"8 r 3\", \"8\", \"9\"), a=\"59 ÷ 7 = 8 r 3. Drop it: 8 full boxes. Round up: 9 boxes for all.\")",
    "g": {
     "intro": "In this problem we divide 1 time and answer 2 questions.",
-    "teach": "50 ÷ 8 = 6 r 2. Full boxes: drop the 2. Boxes for all the books: round up.",
+    "teach": "59 ÷ 7 = 8 r 3. Full boxes: drop the 3. Boxes for all the books: round up.",
     "how": [
-     "6 × 8 = 48. 50 − 48 = 2. So 50 ÷ 8 = 6 r 2.",
-     "Full boxes: the 2 books do not fill a box. 6.",
-     "All 50 books: the 2 books need a box too. 7."
+     "8 × 7 = 56. 59 − 56 = 3. So 59 ÷ 7 = 8 r 3.",
+     "Full boxes: the 3 books do not fill a box. 8.",
+     "All 59 books: the 3 books need a box too. 9."
     ],
-    "say": "50 ÷ 8 = [6] r [2]. / *Full* boxes: I drop it. [6]. | *All* the books: I round up. / [7] boxes.",
+    "say": "59 ÷ 7 = [8] r [3]. / *Full* boxes: I drop it. [8]. | *All* the books: I round up. / [9] boxes.",
     "tier": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
     "watch": "Writing the same number for both questions. Note it: which question do they not read?",
     "concrete": [
-     "Count out 50 counters for the books.",
-     "Put 8 in each cup: 6 cups, 2 left.",
-     "Count the full cups: 6. Put the 2 in 1 more cup: 7."
+     "Count out 59 counters for the books.",
+     "Put 7 in each cup: 8 cups, 3 left.",
+     "Count the full cups: 8. Put the 3 in 1 more cup: 9."
     ],
     "visual": [
-     "Draw 6 rings of 8 dots and 2 dots left.",
-     "Write 50 ÷ 8 = 6 r 2.",
+     "Draw 8 rings of 7 dots and 3 dots left.",
+     "Write 59 ÷ 7 = 8 r 3.",
      "Read each question again."
     ],
-    "words": "Same division, 2 questions. What do the 2 books mean each time?",
+    "words": "Same division, 2 questions. What do the 3 books mean each time?",
     "best": [
      {
       "k": "equalgroups",
-      "groups": 6,
-      "each": 8,
-      "total": 50,
-      "remainder": 2,
+      "groups": 8,
+      "each": 7,
+      "total": 59,
+      "remainder": 3,
       "item": "books"
      },
      {
       "k": "barmodel",
       "mode": "group",
-      "total": 50,
-      "each": 8,
+      "total": 59,
+      "each": 7,
       "groups": "?",
       "unit": "books",
-      "answer": "6 r 2"
+      "answer": "8 r 3"
      },
      {
       "k": "multchart",
-      "col": 8
+      "col": 7
      }
     ]
    },
    "g3": {
     "say": "Work alone and show me what you learned today.",
-    "ask": "What do we do with the 2 books left?",
-    "right": "6 r 2 · 6 full boxes · 7 boxes for all",
-    "mistake": "Writes 6 boxes for all: 2 books have no box."
+    "ask": "What do we do with the 3 books left?",
+    "right": "8 r 3 · 8 full boxes · 9 boxes for all",
+    "mistake": "Writes 8 boxes for all: 3 books have no box."
    },
    "steps": {
-    "goal": "We find: the full boxes, and the boxes for all 50 books.",
+    "goal": "We find: the full boxes, and the boxes for all 59 books.",
     "boxes": [
-     "6 r 2",
-     "6",
-     "7"
+     "8 r 3",
+     "8",
+     "9"
     ],
     "steps": [
-     "Put 50 books in groups of 8. Count in 8s to 48.",
-     "That is 6 groups, and 2 books are left. 50 ÷ 8 = 6 r 2.",
-     "Full boxes: the 2 books do not fill a box. Drop them. 6 full boxes.",
-     "All the books: the 2 books need 1 more box. So round up: 7 boxes."
+     "Put 59 books in groups of 7. Count in 7s to 56.",
+     "That is 8 groups, and 3 books are left. 59 ÷ 7 = 8 r 3.",
+     "Full boxes: the 3 books do not fill a box. Drop them. 8 full boxes.",
+     "All the books: the 3 books need 1 more box. So round up: 9 boxes."
     ],
     "why": "The division is the same. The question tells us what to do with the remainder.",
     "say": [
-     "50 ÷ 8 = 6 r 2.",
-     "Full boxes: drop the 2.",
+     "59 ÷ 7 = 8 r 3.",
+     "Full boxes: drop the 3.",
      "All the books: 1 more box."
     ],
-    "answer": "50 ÷ 8 = 6 r 2. 6 full boxes. 7 boxes for all 50 books.",
+    "answer": "59 ÷ 7 = 8 r 3. 8 full boxes. 9 boxes for all 59 books.",
     "keep": [
      {
       "k": "grp",
-      "n": 6,
-      "each": 8,
+      "n": 8,
+      "each": 7,
       "as": "dot",
       "ring": [],
       "names": [
-       "8",
-       "16",
-       "24",
-       "32",
-       "40",
-       "48"
+       "7",
+       "14",
+       "21",
+       "28",
+       "35",
+       "42",
+       "49",
+       "56"
       ],
-      "left": 2
+      "left": 3
      },
      [
       {
        "k": "grp",
-       "n": 6,
-       "each": 8,
+       "n": 8,
+       "each": 7,
        "as": "dot",
        "ring": [],
        "names": [
-        "8",
-        "16",
-        "24",
-        "32",
-        "40",
-        "48"
+        "7",
+        "14",
+        "21",
+        "28",
+        "35",
+        "42",
+        "49",
+        "56"
        ],
-       "left": 2
+       "left": 3
       },
       {
        "k": "eq",
        "rows": [
-        "50 ÷ 8 = 6 r 2"
+        "59 ÷ 7 = 8 r 3"
        ],
        "size": 30
       }
@@ -128,8 +132,8 @@
      [
       {
        "k": "grp",
-       "n": 6,
-       "each": 8,
+       "n": 8,
+       "each": 7,
        "as": "dot",
        "ring": [],
        "names": [
@@ -138,14 +142,16 @@
         "box 3",
         "box 4",
         "box 5",
-        "box 6"
+        "box 6",
+        "box 7",
+        "box 8"
        ],
-       "left": 2
+       "left": 3
       },
       {
        "k": "eq",
        "rows": [
-        "6 full boxes"
+        "8 full boxes"
        ],
        "size": 30
       }
@@ -153,8 +159,8 @@
      [
       {
        "k": "grp",
-       "n": 6,
-       "each": 8,
+       "n": 8,
+       "each": 7,
        "as": "dot",
        "ring": [],
        "names": [
@@ -163,14 +169,16 @@
         "box 3",
         "box 4",
         "box 5",
-        "box 6"
+        "box 6",
+        "box 7",
+        "box 8"
        ],
-       "left": 2
+       "left": 3
       },
       {
        "k": "eq",
        "rows": [
-        "6 + 1 = 7 boxes"
+        "8 + 1 = 9 boxes"
        ],
        "size": 30
       }
@@ -182,9 +190,9 @@
     }
    },
    "line": "Drops for full boxes, rounds up for all.",
-   "materials": "50 counters, 7 cups",
+   "materials": "59 counters, 9 cups",
    "show": [
-    "6 r 2"
+    "8 r 3"
    ]
   }
  }

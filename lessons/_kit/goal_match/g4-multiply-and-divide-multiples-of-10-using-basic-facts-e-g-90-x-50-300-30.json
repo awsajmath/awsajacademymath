@@ -443,6 +443,185 @@
    },
    "line": "Uses a fact to multiply and to divide.",
    "materials": "42 hundred counters, 32 ten counters"
+  },
+  "wedo-3": {
+   "item": "dict(OLD, prompt=\"Find 280 ÷ 70.\", svg=\"\", work=AN(CF(\"280 = 28 tens\", \"70 = 7 tens\", \"28 tens ÷ 7 tens = {B}\", \"280 ÷ 70 = {B}\"), \"4\", \"4\"), a=\"4; 4\")",
+   "g": {
+    "intro": "We find 280 ÷ 70.",
+    "teach": "280 is 28 tens and 70 is 7 tens. 28 tens ÷ 7 tens is the same as 28 ÷ 7.",
+    "how": [
+     "280 is 28 tens. 70 is 7 tens.",
+     "Basic fact: 28 ÷ 7 = 4.",
+     "So 280 ÷ 70 = 4."
+    ],
+    "say": "28 tens ÷ 7 tens. / Use the *fact*: 28 ÷ 7. | It is [4]. / 280 ÷ 70 = [4].",
+    "tier": "Smaller: 140 ÷ 70 first. How many 70s make 140? 2.",
+    "watch": "Writing 40. Response: “How many 70s make 280? Count: 70, 140, 210.”",
+    "concrete": [
+     "Take 28 ten counters: 280.",
+     "Make groups of 7 tens (70).",
+     "Count the groups: 4."
+    ],
+    "visual": [
+     "Number line 0 to 280 in jumps of 70.",
+     "Count the jumps: 4."
+    ],
+    "words": "How many groups of 7 tens are in 28 tens?",
+    "best": [
+     {
+      "k": "numberline",
+      "from": 0,
+      "to": 280,
+      "step": 70,
+      "labels": "all",
+      "jumps": [
+       [
+        0,
+        70,
+        "70"
+       ],
+       [
+        70,
+        140,
+        "70"
+       ],
+       [
+        140,
+        210,
+        "70"
+       ],
+       [
+        210,
+        280,
+        "70"
+       ]
+      ]
+     },
+     {
+      "k": "multchart",
+      "col": 7,
+      "hit": [
+       4,
+       7
+      ]
+     },
+     {
+      "k": "equalgroups",
+      "groups": 4,
+      "each": 70,
+      "total": 280
+     }
+    ]
+   },
+   "g3": {
+    "say": "Work with a partner. Change both numbers to tens. Then use the fact.",
+    "ask": "What is 28 ÷ 7?",
+    "right": "4; 4",
+    "mistake": "Writes 40: keeps a zero that is not needed."
+   },
+   "steps": {
+    "goal": "We find: 280 ÷ 70.",
+    "steps": [
+     "280 is 28 tens. 70 is 7 tens.",
+     "Jump in 70s to 280. Count the jumps: 4.",
+     "So 28 tens ÷ 7 tens = 4 and 280 ÷ 70 = 4."
+    ],
+    "why": "Both numbers are in tens, so it is the same as 28 ÷ 7. Check: 4 × 70 = 280.",
+    "say": [
+     "280 is 28 tens.",
+     "70 is 7 tens.",
+     "28 ÷ 7 = 4."
+    ],
+    "answer": "280 ÷ 70 = 4. (28 tens ÷ 7 tens = 4.)",
+    "keep": [
+     {
+      "k": "tab",
+      "head": [
+       "Number",
+       "In tens"
+      ],
+      "rows": [
+       [
+        "280",
+        "28 tens"
+       ],
+       [
+        "70",
+        "7 tens"
+       ]
+      ]
+     },
+     {
+      "k": "line",
+      "lo": 0,
+      "hi": 280,
+      "step": 70,
+      "jumps": [
+       [
+        0,
+        70,
+        "1"
+       ],
+       [
+        70,
+        140,
+        "2"
+       ],
+       [
+        140,
+        210,
+        "3"
+       ],
+       [
+        210,
+        280,
+        "4"
+       ]
+      ]
+     },
+     [
+      {
+       "k": "line",
+       "lo": 0,
+       "hi": 280,
+       "step": 70,
+       "jumps": [
+        [
+         0,
+         70,
+         "1"
+        ],
+        [
+         70,
+         140,
+         "2"
+        ],
+        [
+         140,
+         210,
+         "3"
+        ],
+        [
+         210,
+         280,
+         "4"
+        ]
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "280 ÷ 70 = 4"
+       ]
+      }
+     ]
+    ],
+    "pic": {
+     "first": true,
+     "see": []
+    }
+   },
+   "materials": "28 ten counters"
   }
  }
 }
