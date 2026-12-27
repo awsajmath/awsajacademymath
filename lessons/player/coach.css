@@ -212,13 +212,11 @@ html.aplus.ly44 #apTabbar .ap-tab.on::after,html.aplus.ly44 #apTabbar .ap-tab.on
 html.aplus.ly44 #apTabbar .ap-tab .tbadge{background:#E8742A;color:#fff}
 html.aplus.ly44 #apTabbar #apTsz,html.aplus.ly44 #apTabbar #apCollapse{color:#fff;border:2px solid rgba(246,238,220,.75);border-radius:7px;width:44px;height:44px;margin:0 2px}
 html.aplus.ly44 #apTabbar #apTsz:hover,html.aplus.ly44 #apTabbar #apCollapse:hover{background:rgba(255,255,255,.12)}
-html.ly44 #guide .g3moretools,html.ly44 #guide .g3matw{border:3px solid var(--ly-ink);border-radius:4px;background:var(--ly-cream);overflow:hidden}
+html.ly44 #guide .g3moretools{border:3px solid var(--ly-ink);border-radius:4px;background:var(--ly-cream);overflow:hidden}
 html.ly44 #guide .g3moretools{padding:0 8px 8px}
 html.ly44 #guide .g3moretools{border-style:solid;color:var(--ly-ink)}
 html.ly44 #guide .g3moretools .g3mth{display:block;flex:0 0 calc(100% + 16px);margin:0 -8px 2px;padding:7px 10px;background:var(--ly-ink);color:#fff;font-size:0;text-align:left}
 html.ly44 #guide .g3moretools .g3mth::before{content:'Best tools';font:800 13px/1 var(--ly-head);letter-spacing:.08em;text-transform:uppercase}
-html.ly44 #guide .g3matw .g3mat{margin:0;padding:7px 10px;background:transparent;border:0}
-html.ly44 #guide .g3matw .g3mat b{font:800 14px/1 var(--ly-head)}
 html.ly44 #guide .g3teach,html.ly44 #guide .g3lesson{border:3px solid var(--ly-ink)!important;border-radius:4px;background:var(--ly-cream)!important;padding-top:0!important;overflow:hidden}
 html.ly44 #guide .g3teach > .g3gh2,html.ly44 #guide .g3lesson > .g3gh2{margin:0 -14px 10px;padding:8px 14px;background:var(--ly-ink);color:#fff!important;font:800 13px/1 var(--ly-head);letter-spacing:.08em;text-transform:uppercase}
 html.ly44 #guide .g3teach .g3l,html.ly44 #guide .g3teach .g3idea,html.ly44 #guide .g3teach .g3stepsec{background:#fff}
@@ -277,7 +275,7 @@ html.ly44 .ly-fullg{display:none}
 html.ly44.ly-both .ly-fullg{display:flex;align-items:center;justify-content:center;gap:6px;width:calc(100% - 16px);margin:8px;height:40px;border:2px solid var(--ly-ink);border-radius:7px;background:var(--ly-gold);color:var(--ly-ink);font:800 14px/1 var(--ly-head);cursor:pointer;flex:none}
 html.ly44.ly-both .ly-fullg svg{width:18px;height:18px}
 html.aplus.ly44.ly-both #apTabbar #apTsz,html.aplus.ly44.ly-both #apTabbar #apScroll,html.aplus.ly44.ly-both #apPins .ap-tab:not(.on){display:none!important}
-html.ly44.ly-both #guide .gh,html.ly44.ly-both #guide .g3ph,html.ly44.ly-both #guide .g3moretools,html.ly44.ly-both #guide .g3matw,html.ly44.ly-both #guide .g3lesson,
+html.ly44.ly-both #guide .gh,html.ly44.ly-both #guide .g3ph,html.ly44.ly-both #guide .g3moretools,html.ly44.ly-both #guide .g3lesson,
 html.ly44.ly-both #guide .g3-look,html.ly44.ly-both #guide .g3-ss,html.ly44.ly-both #guide #gWhole,html.ly44.ly-both #guide .g3t-say{display:none!important}
 /* ---------- How this works: the labeled map */
 .ly-map{position:fixed;inset:0;z-index:300;background:rgba(26,22,20,.5)}
