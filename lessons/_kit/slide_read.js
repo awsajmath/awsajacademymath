@@ -8,7 +8,7 @@ function pageCode() {
   const wait = ms => new Promise(r => setTimeout(r, ms)), P = () => window.AwsajPlayer;
   const NOT = '.pm, .bar, .ps-layer, style, script, template, .fbb, .hear-b, .hear-l, .hear-br, .cpa-pill, .cpa-chips, .tick, .badge, .st, .wtag, .fillwork';
   const ANS = '.kd, .jp, .mg-a, .wansv, .answer, .aval, .a, .mg-note, [data-mg], .mg-pick, .lp';
-  const BOX = '.jbox, .sbox, .dbox', FRAC = '.sfrac, .fr, .frac';
+  const BOX = '.jbox, .sbox, .dbox', FRAC = '.sfrac, .fr, .frac, .mg-fr';
   const seen = e => { const c = getComputedStyle(e); return c.visibility !== 'hidden' && c.display !== 'none' && +c.opacity > .05; };
   const shown = e => { if (getComputedStyle(e).visibility === 'hidden') return false; for (let x = e; x && x.tagName !== 'SECTION'; x = x.parentElement) { const c = getComputedStyle(x); if (c.display === 'none' || +c.opacity <= .05) return false; } return true; };
   const dotted = n => { if (!n.classList.contains('ans') || !shown(n)) return false; const c = getComputedStyle(n, '::after').backgroundColor; return !/^rgba\(.*, 0\)$|^rgb\(255, 255, 255\)$/.test(c); };      // the decimal point's ring is filled in
