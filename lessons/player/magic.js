@@ -1037,7 +1037,7 @@
     if (slot.matches('.cq')) return { before: textOf(slot), after: '' };
     const line = slot.parentNode.closest('p, .frame, .u, li, .cband, .atxt, .ctxt, .wtxt, .etxt, .say') || slot.parentNode;
     const d = slot.ownerDocument, r = d.createRange();
-    const part = (a, b) => { const c = d.createElement('div'); c.appendChild(a); c.querySelectorAll('.box, .sbox, .mg-blank').forEach(x => x.replaceWith(' \u25a1 ')); return textOf(c); };
+    const part = (a, b) => { const c = d.createElement('div'); c.appendChild(a); c.querySelectorAll('.aval').forEach(x => x.remove()); c.querySelectorAll('.box, .sbox, .mg-blank').forEach(x => x.replaceWith(' \u25a1 ')); return textOf(c); };
     r.setStart(line, 0); r.setEndBefore(slot); const bf = part(r.cloneContents());
     r.setStartAfter(slot); r.setEnd(line, line.childNodes.length); const af = part(r.cloneContents());
     return { before: bf.split('\u25a1').pop().trim(), after: af.split('\u25a1')[0].trim(), full: bf.trim() };
@@ -1810,7 +1810,8 @@
       if (!(unit || rest === '' || w0 === main || (rest && line && sq(line).startsWith(sq(rest))) || (all.length > 1 && /\d/.test(main) && !/[a-z=]/i.test(main) && fracNums(main).join() === v.join()))) return false;
     }
     if (all.some(partOf)) return false;      // a white part of a bar is no answer box
-    if (all.length > 1 && all.some(s => s instanceof SVGElement)) { v = byPlace(all, main); if (!v) return false; }
+    const twice = all.length === 2 && R.boxes.length === 1 && R.cells.length === 1 && v[0] === v[1] && v[0] === main;      // the same space in the words and in the picture
+    if (!twice && all.length > 1 && all.some(s => s instanceof SVGElement)) { v = byPlace(all, main); if (!v) return false; }
     all.forEach((s, i) => { if (!s.hasAttribute('data-mg-on')) showSlot(s, v[i], unit); s.setAttribute('data-mg-rev', '1'); });
     return true;
   }
