@@ -7,6 +7,7 @@
 //     "Last used ... · Suggested now ..." and keeps the teacher's pick
 //   - Print for a K group hides the timed and crowded pages ("Not for PK4/K"), shows them for Grade 3; NOD Level 5 is within 1,000
 //   node lessons/_kit/handoff/team/tests/nf_groups_test.js PORT
+require('./teacher_view.js');
 const PW = ['/opt/node22/lib/node_modules/playwright', '/opt/node-tools/node_modules/playwright', 'playwright'].find(p => { try { require.resolve(p); return true; } catch (e) { return false; } });
 const { chromium } = require(PW);
 const PORT = +(process.argv[2] || 8977), B = `http://localhost:${PORT}`;

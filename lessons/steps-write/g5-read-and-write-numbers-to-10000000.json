@@ -617,7 +617,7 @@
    "three million, two hundred = 3,000,200"
   ],
   "answer": "Three million, two hundred = 3,000,200 · five million, forty thousand = 5,040,000. Check: count the words. Then check the zeros.",
-  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["? = ?"]}]], "write": [{"k": "eq", "rows": ["? = ?"]}, {"k": "eq", "rows": ["? = ?"]}, {"k": "eq", "rows": ["? = ?"]}, {"k": "eq", "rows": ["three million, two hundred = 3,000,200", "five million, forty thousand = 5,040,000"]}]}
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["? = ?"]}]], "write": [{"k": "eq", "rows": ["three million, ? = ?"]}, {"k": "eq", "rows": ["three million, two hundred = ?"]}, [{"k": "pv", "cols": "M HTh TTh Th H T O", "rows": ["3000200"]}, {"k": "eq", "rows": ["three million, two hundred = ?"]}], {"k": "eq", "rows": ["three million, two hundred = 3,000,200", "five million, forty thousand = 5,040,000"]}]}
  },
  "youdo-11": {
   "asks": {"n": 4, "2": "How do we write twelve with 3 digits?"},

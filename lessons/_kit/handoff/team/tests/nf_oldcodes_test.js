@@ -3,6 +3,7 @@
 // the site made them before the change. New codes (v3) read today's facts, and come back as the sheet they were made from.
 //   node lessons/_kit/handoff/team/tests/nf_oldcodes_test.js PORT
 //   ... PORT --write     writes nf_oldcodes.json (only from a site that still makes the older codes)
+require('./teacher_view.js');
 const { chromium } = require(['/opt/node22/lib/node_modules/playwright', 'playwright'].find(p => { try { require.resolve(p); return true; } catch (e) { return false; } }));
 const fs = require('fs'), path = require('path'), FILE = path.join(__dirname, 'nf_oldcodes.json');
 const PORT = +(process.argv[2] || 8977), WRITE = process.argv.includes('--write');

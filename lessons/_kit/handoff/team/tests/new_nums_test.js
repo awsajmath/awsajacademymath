@@ -6,6 +6,7 @@
 // - Show me plays the new numbers; "First problem" brings the lesson's own slide, Guide and pen lines back exactly.
 //   node lessons/_kit/handoff/team/tests/new_nums_test.js PORT [how many = 25, or all] [seed = 1] [screenshot dir] [part, as 1/3]
 // Serve the repo root first: python3 -m http.server PORT
+require('./teacher_view.js');
 const PW = ['/opt/node22/lib/node_modules/playwright', '/opt/node-tools/node_modules/playwright', 'playwright'].find(p => { try { require.resolve(p); return true; } catch (e) { return false; } });
 const { chromium } = require(PW), fs = require('fs'), path = require('path');
 const PORT = +(process.argv[2] || 8977), ALL = process.argv[3] === 'all', N = +(ALL ? 9999 : process.argv[3] || 25), SEED = +(process.argv[4] || 1), SHOTS = process.argv[5] || '', PART = (process.argv[6] || '1/1').split('/').map(Number);

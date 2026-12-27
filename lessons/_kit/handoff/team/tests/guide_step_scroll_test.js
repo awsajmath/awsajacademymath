@@ -3,6 +3,7 @@
 // The panel is scrolled to the Steps box; every tap on next, back and a dot leaves the arrows at the same height on screen.
 // A new problem still starts at the top.
 'use strict';
+require('./teacher_view.js');
 const { chromium } = require('./long_steps');
 const PORT = process.argv[2] || 8841, SHOT = process.argv[3];
 let pass = 0, fail = 0; const ok = (c, m) => { if (c) pass++; else { fail++; console.log('  FAIL ' + m); } };

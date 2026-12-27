@@ -6,6 +6,7 @@
 // - the PDF view: a tap on any problem of page 1 focuses it and zooms in to it, the first problem too (it is the one
 //   already focused when the view opens on its slide).
 //   node bigview_test.js PORT     (serve the repo root first: python3 -m http.server PORT)
+require('./teacher_view.js');
 const PW = ['/opt/node22/lib/node_modules/playwright', '/opt/node-tools/node_modules/playwright', 'playwright'].find(p => { try { require.resolve(p); return true; } catch (e) { return false; } });
 const { chromium } = require(PW);
 const PORT = +(process.argv[2] || 8977), BASE = `http://127.0.0.1:${PORT}/`;

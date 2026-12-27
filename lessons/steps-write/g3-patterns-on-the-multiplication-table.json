@@ -523,7 +523,7 @@
    "The numbers are 6, 12 and 18."
   ],
   "answer": "6, 12 and 18.",
-  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["?"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["?"]}], [{"k": "own"}, {"k": "eq", "rows": ["?"]}], [{"k": "own"}, {"k": "eq", "rows": ["?"]}], [{"k": "own", "marks": [["oval", 182, 75, 47, 31, "r"], ["oval", 125, 110, 47, 31, "r"], ["oval", 182, 145, 47, 31, "r"], ["oval", 125, 215, 47, 31, "r"], ["oval", 182, 215, 47, 31, "r"], ["oval", 125, 320, 47, 31, "r"]]}, {"k": "eq", "rows": ["?"]}]]}
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["?"]}]]], "write": [[{"k": "own", "marks": [["ring", 123.4, 39.1, 51.5, 348]]}, {"k": "eq", "rows": ["?"]}], [{"k": "own", "marks": [["ring", 180.2, 39.1, 51.5, 243.2]]}, {"k": "eq", "rows": ["?"]}], [{"k": "own", "marks": [["oval", 182, 75, 47, 31, "r"], ["oval", 125, 110, 47, 31, "r"], ["oval", 182, 145, 47, 31, "r"], ["oval", 125, 215, 47, 31, "r"], ["oval", 182, 215, 47, 31, "r"], ["oval", 125, 320, 47, 31, "r"]]}, {"k": "eq", "rows": ["?"]}], [{"k": "own", "marks": [["oval", 182, 75, 47, 31, "r"], ["oval", 125, 110, 47, 31, "r"], ["oval", 182, 145, 47, 31, "r"], ["oval", 125, 215, 47, 31, "r"], ["oval", 182, 215, 47, 31, "r"], ["oval", 125, 320, 47, 31, "r"]]}, {"k": "eq", "rows": ["6, 12 and 18"]}]]}
  },
  "exit-0": {
   "goal": "We find: the 2 missing numbers in the 4 column.",

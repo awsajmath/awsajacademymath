@@ -459,6 +459,6 @@
    "1/3 × 2/5 < 1/2"
   ],
   "answer": "1/3 × 2/5 < 1/2 · 1/2 × 3/5 < 1/2. Check: 2 times the top product is less than the bottom product.",
-  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["1/? × 2/? < 1/2"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["1/? × 2/? < 1/2"]}], {"k": "own"}, {"k": "own"}, [{"k": "own"}, {"k": "eq", "rows": ["1/3 × 2/5 < 1/2", "1/2 × 3/5 < 1/2"]}]]}
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["1/? × 2/? < 1/2"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["1/? × 2/? = 2/?"]}], [{"k": "own"}, {"k": "eq", "rows": ["1/3 × 2/5 = 2/15"]}], [{"k": "own"}, {"k": "eq", "rows": ["1/3 × 2/5 = 2/15"]}], [{"k": "own"}, {"k": "eq", "rows": ["1/3 × 2/5 < 1/2", "1/2 × 3/5 < 1/2"]}]]}
  }
 }

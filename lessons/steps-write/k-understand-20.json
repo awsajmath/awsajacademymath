@@ -1547,7 +1547,7 @@
    "and 10 + 10 show 20."
   ],
   "answer": "There are 3: 2 tens, 20 ones and 10 + 10.",
-  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, {"k": "own", "marks": [["ring", 52.0, 1, 172.0, 86, "r"], ["ring", 416.0, 1, 172.0, 86, "r"], ["ring", 325.0, 97, 172.0, 86, "r"]]}]}
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own", "marks": [["ring", 140.2, 94.1, 175.8, 90.5]]}, {"k": "own", "marks": [["ring", 52.0, 1, 172.0, 86, "r"]]}, {"k": "own", "marks": [["ring", 52.0, 1, 172.0, 86, "r"], ["ring", 416.0, 1, 172.0, 86, "r"], ["ring", 325.0, 97, 172.0, 86, "r"]]}, {"k": "own", "marks": [["ring", 52.0, 1, 172.0, 86, "r"], ["ring", 416.0, 1, 172.0, 86, "r"], ["ring", 325.0, 97, 172.0, 86, "r"]]}]}
  },
  "youdo-9": {
   "asks": {"n": 4, "2": "Are 20 ones and 2 tens the same?"},

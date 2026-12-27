@@ -501,7 +501,7 @@
    "It is about 38."
   ],
   "answer": "It is about 38 · It is about 42. Good numbers: 37, 38, 39, 41, 42 and 43.",
-  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["It is about ?."]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["It is about ?."]}], [{"k": "own"}, {"k": "eq", "rows": ["It is about ?."]}], {"k": "own"}, [{"k": "own", "marks": [["arrow", 248.8, 46, 262.8, 98, "r"], ["t", 240.8, 28, "38", "r", 30], ["arrow", 391.2, 46, 377.2, 98, "b"], ["t", 399.2, 28, "42", "b", 30]]}, {"k": "eq", "rows": ["It is about 38.", "It is about 42."]}]]}
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["It is about ?."]}]]], "write": [[{"k": "own", "marks": [["ring", 297.4, 129.8, 46.2, 35.5]]}, {"k": "eq", "rows": ["It is about ?."]}], [{"k": "own", "marks": [["arrow", 248.8, 46, 262.8, 98, "r"]]}, {"k": "eq", "rows": ["It is about ?."]}], [{"k": "own", "marks": [["arrow", 248.8, 46, 262.8, 98, "r"], ["t", 240.8, 28, "38", "r", 30]]}, {"k": "eq", "rows": ["It is about ?."]}], [{"k": "own", "marks": [["arrow", 248.8, 46, 262.8, 98, "r"], ["t", 240.8, 28, "38", "r", 30], ["arrow", 391.2, 46, 377.2, 98, "b"], ["t", 399.2, 28, "42", "b", 30]]}, {"k": "eq", "rows": ["It is about 38.", "It is about 42."]}]]}
  },
  "exit-1": {
   "asks": {"n": 4, "2": "Is the arrow closer to 40 or 45?"},

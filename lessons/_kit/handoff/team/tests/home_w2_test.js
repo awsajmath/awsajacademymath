@@ -1,6 +1,7 @@
 // home_w2_test.js: Home wave 2 (UX redesign, 20 Dec; home/home.js + home.css): Your path (three moments), Current groups
 // (up to three group areas from My Teaching's groups), both pathway panels, the footer links and the step by step set-up.
 // Usage: serve the repo root (python3 -m http.server 8741), then: node home_w2_test.js 8741
+require('./teacher_view.js');
 const { chromium } = require('playwright');
 const PORT = process.argv[2] || '8741', BASE = `http://localhost:${PORT}/`;
 let pass = 0, fail = 0;

@@ -538,7 +538,7 @@
    "and 1 vertical side."
   ],
   "answer": "The triangle has 1 horizontal and 1 vertical side. All the other sides must be slanted.",
-  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, {"k": "own", "marks": [["path", "M50.86 47.86L50.86 227.29L230.29 227.29z", "r"], ["path", "M320 47.86L320 227.29L544.29 227.29L499.43 92.71z", "b"]]}]}
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own", "marks": [["path", "M50.86 47.86h179.43", "r"]]}, {"k": "own", "marks": [["path", "M50.86 47.86h179.43", "r"], ["path", "M50.86 47.86v179.43", "r"]]}, {"k": "own", "marks": [["path", "M50.86 47.86h179.43", "r"], ["path", "M50.86 47.86v179.43", "r"], ["path", "M230.29 47.86L50.86 227.29", "r"]]}, {"k": "own", "marks": [["path", "M50.86 47.86h179.43", "r"], ["path", "M50.86 47.86v179.43", "r"], ["path", "M230.29 47.86L50.86 227.29", "r"], ["path", "M320 47.86L320 227.29L544.29 227.29L499.43 92.71z", "b"]]}]}
  },
  "exit-0": {
   "asks": {"n": 3, "2": "Which line is horizontal: the line across or the line down?"},

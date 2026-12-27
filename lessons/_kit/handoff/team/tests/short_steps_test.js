@@ -6,6 +6,7 @@
 // - the question first, then the answer; Back, a tap on an earlier card, Start over; Done closes
 // - "More steps" opens the long version with every See it and Make it step
 // - every card in view, and the Guide panel is not covered
+require('./teacher_view.js');
 const { chromium } = require('playwright');
 const PORT = +(process.argv[2] || 8977);
 let pass = 0, fail = 0;

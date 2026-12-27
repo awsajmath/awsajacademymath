@@ -3,6 +3,7 @@
 // ringed, "slide k of n"), pill Assessment (Today only; Homework is a part) from lessons/papers/<slug>/parts.json
 // ("coming" without a deck); it replaces Contents; the slide keeps its size; nothing cut off at 1366 px.
 //   node lessons/_kit/handoff/team/tests/simplify_partbar_test.js PORT
+require('./teacher_view.js');
 const PW = ['/opt/node22/lib/node_modules/playwright', '/opt/node-tools/node_modules/playwright', 'playwright'].find(p => { try { require.resolve(p); return true; } catch (e) { return false; } });
 const { chromium } = require(PW);
 // a lesson's one data file (lessons/bundles/<slug>.z: "AWZ1", length, deflated JSON; databundles.js), changed by fn
@@ -88,8 +89,8 @@ const manifest = (slug, today) => ({ format: 'awsaj-parts/1', lesson: slug, part
     console.log(`${tag}: ${passes} pass, ${fails} fail so far`);
   }
   // the old layout (no simple bar): Contents stays, no part bar
-  const p = await b.newPage(); await p.goto(`http://localhost:${PORT}/lessons/pk-compare-mass/index.html?layout=classic`); await p.waitForTimeout(2000);
-  ok(!(await p.$('#partbar')) && await p.$eval('#navToc', e => !!e.offsetParent), 'webdriver without ?bar=simple: Contents stays, no part bar');
+  const p = await b.newPage(); await p.goto(`http://localhost:${PORT}/lessons/pk-compare-mass/index.html?layout=classic&bar=full`); await p.waitForTimeout(2000);
+  ok(!(await p.$('#partbar')) && await p.$eval('#navToc', e => !!e.offsetParent), '?bar=full: Contents stays, no part bar');
   await b.close();
   console.log(`simplify_partbar: ${passes} passed, ${fails} failed`);
   process.exit(fails ? 1 : 0);
