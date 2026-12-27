@@ -1659,6 +1659,10 @@
     const line = rows.flatMap(w => w.u.sort((a, b) => a.x - b.x));
     if (line.length !== want.length || line.some((u, i) => u.b.length !== want[i].v.length)) return null;
     if (want.some((w, i) => w.by && (line[i + 1].l - line[i].r > (line[i].r - line[i].l) * 1.5 || line[i + 1].l < line[i].r - 2 || line[i].top > line[i + 1].end || line[i].end < line[i + 1].top))) return null;      // the whole number stands beside its fraction
+    // a table with gaps in more than one row and column: its key may go row by row or column by column ("4, 10, 9, 32" for bicycles and
+    // wheels), so it fills only when both ways are the same, or when the numbers go up (or down) row by row, as on a number track
+    const cols = rows.length > 1 ? [...line].sort((a, b) => Math.abs(a.x - b.x) < Math.min(a.r - a.l, b.r - b.l) * .5 ? a.top - b.top : a.x - b.x) : line, num = want.map(w => (w.v.length === 1 ? +w.v[0].replace(/,/g, '') : NaN));
+    if (cols.some((u, i) => u !== line[i]) && !num.every((k, i) => !i || k > num[i - 1]) && !num.every((k, i) => !i || k < num[i - 1])) return null;
     const out = new Map(); line.forEach((u, i) => u.b.forEach((b, k) => out.set(b.s, want[i].v[k]))); return all.map(s => out.get(s));
   }
   function wholeFrac(all, main) {
@@ -1749,8 +1753,8 @@
     if (c.querySelector('.ringa')) return;
     if (c.matches('li')) {      // You Do answers: the red ring round the right choice
       const pills = [...c.querySelectorAll('.q .sch, .q .spick')]; let right = pills.length ? rightPills(pills, textOf(v).trim().replace(/^=\s*/, '')) : [];
-      // "No. 40 hundredths is more", "False: ...": the first word is the choice, when the problem asks it once
-      const w = !right.length && pills.length === 2 && /^(yes|no|true|false)\b/i.exec(textOf(v).trim()); if (w) right = pills.filter(x => norm(textOf(x)) === norm(w[1]));
+      // "No. 40 hundredths is more", "False: ...": the first word is the choice, when the problem asks it once ("8 · 16 · Yes, both are even": the part that says it)
+      const w = !right.length && pills.length === 2 && (L => L.length === 1 && L[0])(textOf(v).split(/\s·\s/).map(x => /^(yes|no|true|false)\b/i.exec(x.trim())).filter(Boolean)); if (w) right = pills.filter(x => norm(textOf(x)) === norm(w[1]));
       if (pills.length) { if (right.length && right.length < pills.length) { right.forEach(x => x.classList.add('mg-pick')); c.setAttribute('data-mg-red', '1'); } return; }
       if (ringOne(c, textOf(v).trim())) { c.setAttribute('data-mg-red', '1'); return; }      // choices in the drawing
     }
