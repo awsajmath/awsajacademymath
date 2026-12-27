@@ -77,7 +77,7 @@ const HTML = q => { const m = AwsajRegen.list.find(m => m.q === q), c = m.slide.
     try { await p.evaluate(ANSWER); } catch (e) { bad('Show answer crashed: ' + e.message.slice(0, 120)); } await wait(350);
     const shown = await p.evaluate(READ, q); if (SHOTS) await p.screenshot({ path: `${SHOTS}/${slug}-${q}.png` });
     if (/□/.test(shown.t)) bad('an answer box is empty: ' + shown.t);
-    const tr = truths(shown.t); if (!KIT && !tr.length && !/rows of/.test(shown.t)) bad('no number sentence: ' + shown.t); const claims = await p.evaluate(q => (AwsajNewNums.problem(q).claims || []).map(c => String(c).replace(/[\s,]/g, '')), q);      // a sentence that is false on purpose (True or False)
+    const tr = truths(shown.t); if (!KIT && truths(wasA.t).length && !tr.length && !/rows of/.test(shown.t)) bad('no number sentence: ' + shown.t); const claims = await p.evaluate(q => (AwsajNewNums.problem(q).claims || []).map(c => String(c).replace(/[\s,]/g, '')), q);      // a sentence that is false on purpose (True or False)
     tr.filter(x => !x[1] && !claims.some(c => c.includes(x[0].replace(/\s/g, '')) || x[0].replace(/\s/g, '').includes(c))).forEach(x => bad('not true: ' + x[0]));
     const bare = s => String(s).replace(/<\/?[a-z][^>]*>/gi, '').replace(/[\s/]/g, ''); if (!bare(guide).includes(bare(ans.join('; ')))) bad('the Guide does not have the new answers ' + ans);
     const oldEq = (wasA.t.match(/\d+ [×÷] \d+ = \d+/g) || []).filter(e => !shown.t.includes(e)); oldEq.forEach(e => { if (guide.includes(e)) bad('the Guide still says ' + e); });

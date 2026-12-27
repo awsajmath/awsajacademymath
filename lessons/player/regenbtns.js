@@ -549,7 +549,7 @@ fitAll();addEventListener('resize',fitAll);if(document.fonts)document.fonts.read
     Object.keys(WS.cur).forEach(q => { const e = (P.sheetMap || []).find(x => x.q === q && pages[x.p]); if (!e) return;
       const o = pages[e.p].el.querySelector(`.rgw-sheet[data-q="${q}"]`); if (!o || o.dataset.code !== WS.cur[q].p.code) { const m = R.list.find(x => x.q === q); if (m) drawSheetWarm(m); } });
   }
-  R.warm = { set: warmSet, name: setName, open: o => WS.open && WS.open(o !== false), state: () => ({ k: WS.k, n: WS.n, made: !!WS.made, level: WS.level || null, cur: Object.keys(WS.cur).map(q => ({ q, code: WS.cur[q].p.code, level: WS.cur[q].j == null ? null : WS.cur[q].j + 1, answer: WS.cur[q].p.answer, same: !!WS.cur[q].same })) }) };
+  R.warm = { set: warmSet, name: setName, open: o => WS.open && WS.open(o !== false), state: () => ({ k: WS.k, n: WS.n, made: !!WS.made, level: WS.level || null, inSlide: Object.keys(WS.inl).map(q => ({ q, same: !!WS.inl[q].same })), cur: Object.keys(WS.cur).map(q => ({ q, code: WS.cur[q].p.code, level: WS.cur[q].j == null ? null : WS.cur[q].j + 1, answer: WS.cur[q].p.answer, same: !!WS.cur[q].same })) }) };
 
   /* ---------------------------------------------------------------- on / off (More > Problem buttons: probmenu.js) */
   /* ---------------------------------------------------------------- Extra Practice builder (M19, Tim 11 Dec, mockup
