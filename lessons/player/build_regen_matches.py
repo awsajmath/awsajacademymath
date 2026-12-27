@@ -9,7 +9,8 @@ and writes ONE small data file for the player (no problem text):
     {"v": 1, "lessons": {lessonId: [[part, n, type, params, hide], ...]}}
     (a word problem tagged by hand in lessons/regen/banks/wp_tags.json gets the word-problem bank's type: wp_tagged)
     lessonId = the lesson def's id (= window.LESSON.id on the lesson page)
-    part     = "prereq" | "ido" | "wedo" | "youdo" | "exit";  n = the problem's index in that list of the def
+    part     = "prereq" | "ido" | "wedo" | "youdo" | "exit";  n = the problem's index in that list of the def (-1: no buttons,
+               only the Extra practice sheet reads it)
     params   = the engine params: grade, the wording's parameters and tier (the lesson problem's own size: coverage.py
                params_for / tiers_for for CPV, coverage_strands.py params_for / tiers_for for the strands)
     hide     = "" or "e" (Regen.canEasier is false: no Easier button), "h" (Regen.canHarder is false: no Harder button), "eh"
@@ -120,7 +121,8 @@ def collect():
     k = [i for i, it in enumerate(out) if "key" in it[5] or "n" in it[5]]
     for i, Q in zip(k, cs.tiers_for([(out[i][4], out[i][5]) for i in k])):
         out[i] = out[i][:5] + (Q,) + out[i][6:]
-    return hand_tagged(wp_tagged(out)), skipped
+    now = lesson_words()
+    return closed(hand_tagged(wp_tagged(out, now), now)), skipped
 
 
 REVIEW_NOT = [  # read by a person, 27 Dec: the type's new problem trains another skill than the review problem, so no buttons: (type, words)
@@ -179,7 +181,54 @@ def review_matches():
     return [x for x in out if not any(x[4] == t and re.search(w, x[6], re.I) for t, w in REVIEW_NOT)]
 
 
-def wp_tagged(out):
+def lesson_words():
+    """{(lesson, part, n): "the prompt | the work"} of every problem as the lessons have it now"""
+    import contextlib, io
+    sys.path.insert(0, str(cpv.KIT))
+    with contextlib.redirect_stdout(io.StringIO()), contextlib.redirect_stderr(io.StringIO()):
+        import lessons as LS
+    clean = lambda t: re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", " ", re.sub(r"<svg.*?</svg>", "[PIC]", t, flags=re.S)))).strip()
+    return {(L["id"], part, n): clean(cs._text(p.get("prompt")) + " | " + cs._text(p.get("work") or p.get("q")))
+            for L in LS.LESSONS for part in PARTS for n, p in enumerate(L.get(part) or [])}
+
+
+def words(s):
+    return re.sub(r"[^a-z0-9]+", " ", html.unescape(re.sub(r"<[^>]+>", " ", s.replace("[PIC]", " "))).lower()).strip()
+
+
+def same_problem(q, text):
+    """is a tag's own copy of its problem (q) still the problem the lesson has (text)? Names and small wording edits are fine."""
+    a, b = words(q), words(text)
+    if not a or not b or a in b or b in a:
+        return True
+    A, B = set(a.split()), set(b.split())
+    return len(A & B) > 0.8 * len(A | B) and re.findall(r"\d+", a) == re.findall(r"\d+", b)
+
+
+# an open problem ("Find 3 ways.", "Use 2 cards to make ..."): the engine's types ask for one answer, so a new problem would be
+# another, easier kind. No buttons, except for a type that asks for ways itself
+OPEN = re.compile(r"\bfind (?:all |all the )?(?:\d )?(?:different )?ways\b|\bfind both ways|\bfind all \d\b|\bfind \d (?:numbers|ways)\b|\bin 2 different ways|"
+                  r"\buse (?:all )?\d (?:blue |red )?cards?\b|\buse the cards\. make|\bchoose \d cards|\bpick a (?:whole|number)|\bwhat could\b|"
+                  r"\bmake \d+\. add one time|\bone (?:is 1 more than|comes just after) the other|\bmake \d facts|\bfind all the (?:numbers|ways|numerators|points|equivalent)", re.I)
+OPEN_OK = {"pv_ways", "match_ways", "fractions_twoways", "fl_open", "multdiv_combos", "est_arrow"}
+NOT = [("pk_draw", r"^\W*Circle"), ("addsub_objects", r"\btake some away")]  # read by a person, 27 Dec: the type makes another kind: (type, words)
+
+
+def closed(out):
+    """the matches without the open problems. A lesson whose only taught match was an open one keeps it as n = -1: no slide has
+    it, so no buttons, and the Extra practice sheet (xpsheet.js) still knows the lesson's skill"""
+    ok = lambda it: (it[4] in OPEN_OK or not OPEN.search(it[6])) and not any(it[4] == t and re.search(w, it[6], re.I) for t, w in NOT)
+    taught = lambda it: it[2] in PARTS[1:]
+    left = [it for it in out if ok(it)]
+    have = {it[1] for it in left if taught(it)}
+    for it in out:
+        if not ok(it) and taught(it) and it[1] not in have:
+            have.add(it[1])
+            left.append(it[:3] + (-1,) + it[4:])
+    return left
+
+
+def wp_tagged(out, now):
     """the word-problem bank (L1, Tim 11 Dec): a word problem tagged BY HAND in lessons/regen/banks/wp_tags.json gets the
     bank's type for its schema (wp_puttogether ...), its unknown and its band; the tag replaces any match the wording rules
     made. No regex picks a bank type: an untagged problem never gets one (lessons/regen/wp_audit.py checks this)."""
@@ -187,6 +236,9 @@ def wp_tagged(out):
     at = {(it[1], it[2], it[3]): i for i, it in enumerate(out)}
     for key, tg in tags.items():
         l, part, n = key.split("|")
+        if not same_problem(tg["q"], now.get((l, part, int(n)), "")):
+            print(f"  old tag, not used (the lesson has another problem there now): {key}")
+            continue
         g = "K" if l.startswith("K_") else l.split("_")[0]
         row = (g, l, part, int(n), tg["type"], {"grade": g, "tier": tg["band"], "unknown": tg["unknown"]}, tg["q"])
         i = at.get((l, part, int(n)))
@@ -197,13 +249,16 @@ def wp_tagged(out):
     return out
 
 
-def hand_tagged(out):
+def hand_tagged(out, now):
     """number problems matched BY HAND in lessons/regen/banks/hand_tags.json (the wording rules do not know their words):
     the engine type and its params as written there; the tag replaces any match the wording rules made."""
     tags = json.loads((REGEN / "banks" / "hand_tags.json").read_text(encoding="utf-8"))["tags"]
     at = {(it[1], it[2], it[3]): i for i, it in enumerate(out)}
     for key, tg in tags.items():
         l, part, n = key.split("|")
+        if not same_problem(tg["q"], now.get((l, part, int(n)), "")):
+            print(f"  old tag, not used (the lesson has another problem there now): {key}")
+            continue
         row = (tg["params"]["grade"], l, part, int(n), tg["type"], dict(tg["params"]), tg["q"])
         i = at.get((l, part, int(n)))
         if i is None:
@@ -224,7 +279,7 @@ def warm_rows():
     with contextlib.redirect_stdout(io.StringIO()), contextlib.redirect_stderr(io.StringIO()):
         import lessons as LS
         import render_html as RH
-    out = []
+    out, other = [], page_other()
     clean = lambda x: re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", " ", x))).strip()
     for L in LS.LESSONS:
         g = str(L.get("grade", ""))
@@ -238,8 +293,17 @@ def warm_rows():
             q = re.sub(r"<svg.*?</svg>", "[PIC]", q, flags=re.S)
             cut = re.search(r"<(p|div)\b", q)
             head, rest = (q[:cut.start()], q[cut.start():]) if cut else ("", q)
-            out.append(dict(grade=grade, lesson=L["id"], part="warm", n=i, text=clean(head) + " | " + clean(rest), answer=html.unescape(str(w.get("a", ""))), pic=pic))
+            row = dict(grade=grade, lesson=L["id"], part="warm", n=i, text=clean(head) + " | " + clean(rest), answer=html.unescape(str(w.get("a", ""))), pic=pic)
+            shown = other.get(f"{L['id']}|warm|{i}", {}).get("as")
+            if shown:   # the slide shows another problem than the def: matched by the slide's
+                row.update(text=shown[0], answer=shown[1], pic=[])
+            out.append(row)
     return out
+
+
+def page_other():
+    """{"lesson|part|n": {"slide", "as"}}: the problems whose slide shows another problem than the def (banks/page_other.json)"""
+    return json.loads((REGEN / "banks" / "page_other.json").read_text(encoding="utf-8"))["pages"]
 
 
 def check(items):
@@ -711,6 +775,13 @@ def wp_ladder(t, P, g):
 WP_BELOW = {("wp_puttogether", "K"): ["w3", "w5"], ("wp_takeaway", "K"): ["w3", "w5"], ("wp_equalgroups", "G2"): ["pic", "small"]}
 
 
+def slide_words(el):
+    """the words on the slide, no pictures (lessons/regen/banks/page_other.json keeps them)"""
+    e = el[0] if isinstance(el, list) else el
+    t = " ".join(x for x in e.find_all(string=True) if x.find_parent("svg") is None)
+    return re.sub(r"[^a-z0-9+×÷−]+", " ", t.lower()).strip()[:160]
+
+
 def nums(s):
     return {x.replace(",", "") for x in re.findall(r"\d[\d,]*\d|\d", s)}
 
@@ -746,6 +817,7 @@ def main():
     pages = lesson_pages()
     slots = {}
     by = defaultdict(Counter)
+    other = page_other()
     data = defaultdict(list)
     for (g, l, part, n, t, P, text), e in zip(items, errs):
         if isinstance(e, str):
@@ -755,6 +827,9 @@ def main():
         if l not in slots:
             slots.clear()  # one lesson's page at a time (every page at once took 4.7 GB)
             slots[l] = page_slots(pages[l]) if l in pages else None
+        if n < 0:   # for the Extra practice sheet only (closed)
+            data[l].append([part, n, t, {k: v for k, v in P.items() if v is not None}, ""])
+            continue
         el = (slots[l] or {}).get((part, n))
         if el is None:
             why = "no page" if l not in pages else "no map" if slots[l] is None else "not placed"
@@ -766,6 +841,12 @@ def main():
         have = set().union(*(nums(x.get_text(" ")) for x in (el if isinstance(el, list) else [el])))
         if len(want - have) > len(want) // 2:
             by[g]["text differs"] += 1
+            continue
+        o = other.get(f"{l}|{part}|{n}")
+        if o and (o["slide"] != slide_words(el) or "as" not in o):
+            by[g]["other problem"] += 1
+            if o["slide"] != slide_words(el):
+                print(f"  page_other.json: {l}|{part}|{n} has new words on its slide, read it again: no buttons")
             continue
         by[g]["on screen"] += 1
         # the 5th item: what to hide ("e": no Easier, the lesson problem is already the easiest kind; "h": no Harder)
@@ -797,7 +878,7 @@ def main():
             un = by[g]["not placed"] + by[g]["text differs"] + by[g]["no page"] + by[g]["no map"]
             print(f"  {g:3} matched {by[g]['matched']:5}  on screen {by[g]['on screen']:5}  unmatched {un:4}"
                   f" (count off {by[g]['not placed']}, numbers differ {by[g]['text differs']}, no page {by[g]['no page']},"
-                  f" no problem map {by[g]['no map']})  engine failed {by[g]['engine']}")
+                  f" no problem map {by[g]['no map']}), another problem on the slide {by[g]['other problem']}  engine failed {by[g]['engine']}")
     print(f"  all: matched {tot['matched']}  on screen {tot['on screen']}  count off {tot['not placed']}  numbers differ {tot['text differs']}"
           f"  no page {tot['no page']}  no map {tot['no map']}  engine failed {tot['engine']}")
     if a.report:
