@@ -1685,6 +1685,7 @@
     demo(ctx, P) {
       if (ctx.loaded && ctx.loaded._p) { const T = toldPlan(ctx.loaded._p); return { eq: fitRow(ctx, T.eq), steps: T.steps.map((st, i) => Object.assign(st, { anim: st.anim || stepAnim(i) })) }; }
       if (/missing digits?/i.test(String((P && P.text) || ''))) return null;      // the set-up has the missing digits filled in
+      if (/make a division with no remainder|which is larger, \d+\s*\/\s*\d+ or \d+%/i.test(String((P && P.text) || '').replace(/\s+/g, ' '))) return null;      // the loaded number is only one part (more/pvchart.js works the problem)
       const pl = this.plan(ctx, P || {}); if (!pl) return null;
       HAND.counts(pl.steps, JSON.parse(ctx.start), CA, { ones: 'counters', given: pl.pm ? undefined : givenOf(P, pl.v == null ? milli(JSON.parse(ctx.start)) / 1000 : nv(pl.v)) });
       return Object.assign(pl, { eq: fitRow(ctx, pl.eq), steps: pl.steps.map((st, i) => Object.assign(st, { anim: st.anim || stepAnim(i) })) });
