@@ -44,24 +44,24 @@
   {
    "id": "G1_Calculate_with_money-exit-2",
    "n": 2,
-   "prompt": "Omar has 30 dh. Sara has 22 dh. How much more does Omar have?",
+   "prompt": "Omar has 40 dh. Sara has 34 dh. How much more does Omar have?",
    "kind": "number",
-   "answer_line": "30 dh − 22 dh = ___ dh",
-   "read_aloud": "Say: \"Omar has 30 dh. Sara has 22 dh. How much more does Omar have?\"",
+   "answer_line": "40 dh − 34 dh = ⟦6⟧ dh",
+   "read_aloud": "Say: \"Omar has 40 dh. Sara has 34 dh. How much more does Omar have?\"",
    "ccss": "2.MD.C.8",
    "source_lesson": {
     "title": "Calculate with money",
     "url": "lessons/g1-calculate-with-money/",
     "problem": "Exit 2"
    },
-   "answer": "8 dh",
-   "answer_full": "8 dh",
-   "work": "<p class=\"frame\">30 dh − 22 dh = <span class=\"box\"></span> dh</p>",
+   "answer": "6 dh",
+   "answer_full": "6 dh",
+   "work": "<p class=\"frame\">40 dh − 34 dh = <span class=\"box\" data-an=\"6\"></span> dh</p>",
    "boxes": 1,
    "teacher": {
     "introduce": "In this problem we find how much more.",
-    "ell": "Read the question aloud.",
-    "tier2": "Read aloud."
+    "ell": "Students say: “I *count up* / from 34 to 40. | 40 − 34 = [6]. / Omar has [6 dh] more.”",
+    "tier2": "First find 10 − 4. Then 40 − 34."
    }
   }
  ]

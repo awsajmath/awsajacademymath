@@ -157,10 +157,10 @@
   {
    "n": 18,
    "say": "Show me what you learned today on your own.",
-   "ask": "How many sides does a triangle have?",
+   "ask": "How many sides does each shape have?",
    "look_for": {
-    "right": "a) triangle (3 sides)",
-    "mistake": "Circles trapezoid: the turned triangle does not look like a usual triangle."
+    "right": "A and D: 4 sides. B and C: 6 sides. The groups can change places.",
+    "mistake": "Puts C with A: goes by the look and does not count the sides."
    }
   },
   {

@@ -75,11 +75,11 @@
   },
   {
    "n": 9,
-   "say": "Eighths are smaller parts than fifths.",
-   "ask": "Which is greater, 3 eighths or 3 fifths?",
+   "say": "Same numerator. I look at the size of the parts.",
+   "ask": "Which parts are the smallest: fifths, eighths or tenths?",
    "look_for": {
-    "right": "3/8 < 3/5",
-    "mistake": "Writing > because 8 is greater than 5."
+    "right": "3/10, 3/8, 3/5",
+    "mistake": "Writes 3/5, 3/8, 3/10: orders the bottom numbers 5, 8, 10."
    }
   },
   {
@@ -138,11 +138,11 @@
   },
   {
    "n": 16,
-   "say": "Same denominator, so compare the numerators.",
-   "ask": "Which sign goes between 3 eighths and 3 eighths?",
+   "say": "The parts are eighths, so compare the numerators.",
+   "ask": "Which fractions are greater than 3 eighths?",
    "look_for": {
-    "right": "5/7 > 2/7 and 3/8 = 3/8",
-    "mistake": "Writes < or > for 3/8 and 3/8: forgets = when they are the same."
+    "right": "5/8 and 7/8",
+    "mistake": "Circling only 7 eighths."
    }
   },
   {
@@ -177,26 +177,26 @@
    "say": "Let's check your You Do answers.",
    "ask": "What is the order from smallest to greatest?",
    "look_for": {
-    "right": "1: 4/6 > 1/6 · 2: 2/5 < 4/5 · 3: 5/7 > 2/7 and 3/8 = 3/8 · 4: 3/4 > 3/8 · 5: 2/9 < 2/5 and 4/7 > 4/12 · 6: 2/9 < 2/7 < 2/5 < 2/3 · 2/9 < 2/8 < 2/4 < 2/3. Use 4, 5, 6, 7 or 8. Write the bigger number first.",
+    "right": "1: 4/6 > 1/6 · 2: 2/5 < 4/5 · 3: 5/8 and 7/8 · 4: 3/4 > 3/8 · 5: 2/9 < 2/5 and 4/7 > 4/12 · 6: 2/9 < 2/7 < 2/5 < 2/3 · 2/9 < 2/8 < 2/4 < 2/3. Use 4, 5, 6, 7 or 8. Write the bigger number first.",
     "mistake": "3: writes < or > for 3 eighths and 3 eighths."
    }
   },
   {
    "n": 21,
    "say": "Work alone, then check how you feel.",
-   "ask": "Which sign goes between 4 ninths and 4 ninths?",
+   "ask": "Which parts are bigger, ninths or fifths?",
    "look_for": {
-    "right": "6/8 > 3/8 and 4/9 = 4/9",
-    "mistake": "Writes > for 4/9 and 4/9: forgets = when they are the same."
+    "right": "1: 4/9 < 4/5 · 2: 1/8, 3/8, 6/8",
+    "mistake": "Writes 4/9 > 4/5: thinks 9 is bigger, so the fraction is bigger."
    }
   },
   {
    "n": 22,
-   "say": "The parts are eighths, so compare the numerators.",
-   "ask": "Which fractions are greater than 3 eighths?",
+   "say": "Same denominator, so compare the numerators.",
+   "ask": "Which sign goes between 3 eighths and 3 eighths?",
    "look_for": {
-    "right": "5/8 and 7/8",
-    "mistake": "Circling only 7 eighths."
+    "right": "5/7 > 2/7 and 3/8 = 3/8",
+    "mistake": "Writes < or > for 3/8 and 3/8: forgets = when they are the same."
    }
   },
   {

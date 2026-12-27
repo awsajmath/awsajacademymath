@@ -310,7 +310,25 @@
     }
    },
    "line": "Finds each line is 5 mL, then reads 75 mL.",
-   "materials": "1 beaker with a line for each 5 mL, water"
+   "materials": "1 beaker with a line for each 5 mL, water",
+   "draw": [
+    [
+     "line",
+     80,
+     91.5,
+     310,
+     91.5,
+     "r"
+    ],
+    [
+     "t",
+     262,
+     74,
+     "75 mL",
+     "r",
+     24
+    ]
+   ]
   }
  }
 }

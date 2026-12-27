@@ -21,10 +21,10 @@
   {
    "id": "G4_Read_and_interpret_line_graphs-exit-1",
    "n": 1,
-   "prompt": "The heart rate is 100 at minute 8 and 95 at minute 9. Find how much it falls.",
+   "prompt": "How much does it fall from minute 8 to 9?",
    "kind": "text",
-   "answer_line": "___ − ___ = ___",
-   "read_aloud": "Say: \"The heart rate is 100 at minute 8 and 95 at minute 9. Find how much it falls.\"",
+   "answer_line": "⟦100⟧ − ⟦95⟧ = ⟦5⟧",
+   "read_aloud": "Say: \"How much does it fall from minute 8 to 9?\" Point to the picture.",
    "ccss": "5.G.A.2",
    "source_lesson": {
     "title": "Read and interpret line graphs",
@@ -33,33 +33,34 @@
    },
    "answer": "100 − 95 = 5",
    "answer_full": "100 − 95 = 5",
-   "work": "<p class=\"frame\"><span class=\"box\"></span> − <span class=\"box\"></span> = <span class=\"box\"></span></p>",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 560 300\" width=\"560\" height=\"300\"><rect x=\"133.8\" y=\"36.0\" width=\"384.2\" height=\"162.0\" fill=\"#fff\" data-cell=\"0\"/><line x1=\"133.8\" y1=\"36.0\" x2=\"133.8\" y2=\"198.0\" stroke=\"#b9c4d0\" stroke-width=\"1.2\"/><line x1=\"210.6\" y1=\"36.0\" x2=\"210.6\" y2=\"198.0\" stroke=\"#b9c4d0\" stroke-width=\"1.2\"/><line x1=\"287.5\" y1=\"36.0\" x2=\"287.5\" y2=\"198.0\" stroke=\"#b9c4d0\" stroke-width=\"1.2\"/><line x1=\"364.3\" y1=\"36.0\" x2=\"364.3\" y2=\"198.0\" stroke=\"#b9c4d0\" stroke-width=\"1.2\"/><line x1=\"441.2\" y1=\"36.0\" x2=\"441.2\" y2=\"198.0\" stroke=\"#b9c4d0\" stroke-width=\"1.2\"/><line x1=\"518.0\" y1=\"36.0\" x2=\"518.0\" y2=\"198.0\" stroke=\"#b9c4d0\" stroke-width=\"1.2\"/><line x1=\"133.8\" y1=\"36.0\" x2=\"518.0\" y2=\"36.0\" stroke=\"#b9c4d0\" stroke-width=\"1.6\"/><line x1=\"133.8\" y1=\"42.8\" x2=\"518.0\" y2=\"42.8\" stroke=\"#b9c4d0\" stroke-width=\"1.2\"/><line x1=\"133.8\" y1=\"49.5\" x2=\"518.0\" y2=\"49.5\" stroke=\"#b9c4d0\" stroke-width=\"1.2\"/><line x1=\"133.8\" y1=\"56.2\" x2=\"518.0\" y2=\"56.2\" stroke=\"#b9c4d0\" stroke-width=\"1.2\"/><line x1=\"133.8\" y1=\"63.0\" x2=\"518.0\" y2=\"63.0\" stroke=\"#b9c4d0\" stroke-width=\"1.6\"/><line x1=\"133.8\" y1=\"69.8\" x2=\"518.0\" y2=\"69.8\" stroke=\"#b9c4d0\" stroke-width=\"1.2\"/><line x1=\"133.8\" y1=\"76.5\" x2=\"518.0\" y2=\"76.5\" stroke=\"#b9c4d0\" stroke-width=\"1.2\"/><line x1=\"133.8\" y1=\"83.2\" x2=\"518.0\" y2=\"83.2\" stroke=\"#b9c4d0\" stroke-width=\"1.2\"/><line x1=\"133.8\" y1=\"90.0\" x2=\"518.0\" y2=\"90.0\" stroke=\"#b9c4d0\" stroke-width=\"1.6\"/><line x1=\"133.8\" y1=\"96.8\" x2=\"518.0\" y2=\"96.8\" stroke=\"#b9c4d0\" stroke-width=\"1.2\"/><line x1=\"133.8\" y1=\"103.5\" x2=\"518.0\" y2=\"103.5\" stroke=\"#b9c4d0\" stroke-width=\"1.2\"/><line x1=\"133.8\" y1=\"110.2\" x2=\"518.0\" y2=\"110.2\" stroke=\"#b9c4d0\" stroke-width=\"1.2\"/><line x1=\"133.8\" y1=\"117.0\" x2=\"518.0\" y2=\"117.0\" stroke=\"#b9c4d0\" stroke-width=\"1.6\"/><line x1=\"133.8\" y1=\"123.8\" x2=\"518.0\" y2=\"123.8\" stroke=\"#b9c4d0\" stroke-width=\"1.2\"/><line x1=\"133.8\" y1=\"130.5\" x2=\"518.0\" y2=\"130.5\" stroke=\"#b9c4d0\" stroke-width=\"1.2\"/><line x1=\"133.8\" y1=\"137.2\" x2=\"518.0\" y2=\"137.2\" stroke=\"#b9c4d0\" stroke-width=\"1.2\"/><line x1=\"133.8\" y1=\"144.0\" x2=\"518.0\" y2=\"144.0\" stroke=\"#b9c4d0\" stroke-width=\"1.6\"/><line x1=\"133.8\" y1=\"150.8\" x2=\"518.0\" y2=\"150.8\" stroke=\"#b9c4d0\" stroke-width=\"1.2\"/><line x1=\"133.8\" y1=\"157.5\" x2=\"518.0\" y2=\"157.5\" stroke=\"#b9c4d0\" stroke-width=\"1.2\"/><line x1=\"133.8\" y1=\"164.2\" x2=\"518.0\" y2=\"164.2\" stroke=\"#b9c4d0\" stroke-width=\"1.2\"/><line x1=\"133.8\" y1=\"171.0\" x2=\"518.0\" y2=\"171.0\" stroke=\"#b9c4d0\" stroke-width=\"1.6\"/><line x1=\"133.8\" y1=\"177.8\" x2=\"518.0\" y2=\"177.8\" stroke=\"#b9c4d0\" stroke-width=\"1.2\"/><line x1=\"133.8\" y1=\"184.5\" x2=\"518.0\" y2=\"184.5\" stroke=\"#b9c4d0\" stroke-width=\"1.2\"/><line x1=\"133.8\" y1=\"191.2\" x2=\"518.0\" y2=\"191.2\" stroke=\"#b9c4d0\" stroke-width=\"1.2\"/><line x1=\"133.8\" y1=\"198.0\" x2=\"518.0\" y2=\"198.0\" stroke=\"#b9c4d0\" stroke-width=\"1.6\"/><line x1=\"133.8\" y1=\"198.0\" x2=\"543.2\" y2=\"198.0\" stroke=\"#222\" stroke-width=\"2.6\"/><line x1=\"133.8\" y1=\"198.0\" x2=\"133.8\" y2=\"28.0\" stroke=\"#222\" stroke-width=\"2.6\"/><text x=\"133.8\" y=\"232.5\" font-family=\"Andika, sans-serif\" font-size=\"27\" font-weight=\"400\" fill=\"#222\" text-anchor=\"middle\">4</text><text x=\"210.6\" y=\"232.5\" font-family=\"Andika, sans-serif\" font-size=\"27\" font-weight=\"400\" fill=\"#222\" text-anchor=\"middle\">5</text><text x=\"287.5\" y=\"232.5\" font-family=\"Andika, sans-serif\" font-size=\"27\" font-weight=\"400\" fill=\"#222\" text-anchor=\"middle\">6</text><text x=\"364.3\" y=\"232.5\" font-family=\"Andika, sans-serif\" font-size=\"27\" font-weight=\"400\" fill=\"#222\" text-anchor=\"middle\">7</text><text x=\"441.2\" y=\"232.5\" font-family=\"Andika, sans-serif\" font-size=\"27\" font-weight=\"400\" fill=\"#222\" text-anchor=\"middle\">8</text><text x=\"518.0\" y=\"232.5\" font-family=\"Andika, sans-serif\" font-size=\"27\" font-weight=\"400\" fill=\"#222\" text-anchor=\"middle\">9</text><line x1=\"126.80000000000001\" y1=\"198.0\" x2=\"133.8\" y2=\"198.0\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"122.8\" y=\"207.9\" font-family=\"Andika, sans-serif\" font-size=\"27\" font-weight=\"400\" fill=\"#222\" text-anchor=\"end\">0</text><line x1=\"126.80000000000001\" y1=\"171.0\" x2=\"133.8\" y2=\"171.0\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"122.8\" y=\"180.9\" font-family=\"Andika, sans-serif\" font-size=\"27\" font-weight=\"400\" fill=\"#222\" text-anchor=\"end\">20</text><line x1=\"126.80000000000001\" y1=\"144.0\" x2=\"133.8\" y2=\"144.0\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"122.8\" y=\"153.9\" font-family=\"Andika, sans-serif\" font-size=\"27\" font-weight=\"400\" fill=\"#222\" text-anchor=\"end\">40</text><line x1=\"126.80000000000001\" y1=\"117.0\" x2=\"133.8\" y2=\"117.0\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"122.8\" y=\"126.9\" font-family=\"Andika, sans-serif\" font-size=\"27\" font-weight=\"400\" fill=\"#222\" text-anchor=\"end\">60</text><line x1=\"126.80000000000001\" y1=\"90.0\" x2=\"133.8\" y2=\"90.0\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"122.8\" y=\"99.9\" font-family=\"Andika, sans-serif\" font-size=\"27\" font-weight=\"400\" fill=\"#222\" text-anchor=\"end\">80</text><line x1=\"126.80000000000001\" y1=\"63.0\" x2=\"133.8\" y2=\"63.0\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"122.8\" y=\"72.9\" font-family=\"Andika, sans-serif\" font-size=\"27\" font-weight=\"400\" fill=\"#222\" text-anchor=\"end\">100</text><line x1=\"126.80000000000001\" y1=\"36.0\" x2=\"133.8\" y2=\"36.0\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"122.8\" y=\"45.9\" font-family=\"Andika, sans-serif\" font-size=\"27\" font-weight=\"400\" fill=\"#222\" text-anchor=\"end\">120</text><text x=\"325.9\" y=\"276.0\" font-family=\"Andika, sans-serif\" font-size=\"32\" font-weight=\"700\" fill=\"#2f6fd0\" text-anchor=\"middle\">time (minutes)</text><text x=\"27.0\" y=\"117.0\" font-family=\"Andika, sans-serif\" font-size=\"32\" font-weight=\"700\" fill=\"#d62828\" text-anchor=\"middle\" transform=\"rotate(-90 27.0 117.0)\">heart rate</text><path d=\"M133.8 63.0 L210.6 49.5 L287.5 49.5 L364.3 49.5 L441.2 63.0 L518.0 69.8\" fill=\"none\" stroke=\"#d62828\" stroke-width=\"3.2\" stroke-linejoin=\"round\" stroke-dasharray=\"9 6\"/><circle cx=\"133.8\" cy=\"63.0\" r=\"6.5\" fill=\"#d62828\" stroke=\"#fff\" stroke-width=\"2\" data-cell=\"0\"/><circle cx=\"210.6\" cy=\"49.5\" r=\"6.5\" fill=\"#d62828\" stroke=\"#fff\" stroke-width=\"2\" data-cell=\"0\"/><circle cx=\"287.5\" cy=\"49.5\" r=\"6.5\" fill=\"#d62828\" stroke=\"#fff\" stroke-width=\"2\" data-cell=\"0\"/><circle cx=\"364.3\" cy=\"49.5\" r=\"6.5\" fill=\"#d62828\" stroke=\"#fff\" stroke-width=\"2\" data-cell=\"0\"/><circle cx=\"441.2\" cy=\"63.0\" r=\"6.5\" fill=\"#d62828\" stroke=\"#fff\" stroke-width=\"2\" data-cell=\"0\"/><circle cx=\"518.0\" cy=\"69.8\" r=\"6.5\" fill=\"#d62828\" stroke=\"#fff\" stroke-width=\"2\" data-cell=\"0\"/></svg>",
+   "work": "<p class=\"frame\"><span class=\"box\" data-an=\"100\"></span> − <span class=\"box\" data-an=\"95\"></span> = <span class=\"box\" data-an=\"5\"></span></p>",
    "teacher": {
-    "introduce": "In this problem we find a fall.",
-    "ell": "Read the question aloud.",
-    "tier2": "Read aloud."
+    "introduce": "In this problem we read 2 points on the graph. Then we find the difference.",
+    "ell": "Students say: “I go *up*, then *across*. / Minute 8: [100]. / Minute 9: [95]. | 100 − 95 = [5]. / It falls by [5].”",
+    "tier2": "Find minute 8 only. Put a ruler up, then across: 100."
    }
   },
   {
    "id": "G4_Read_and_interpret_line_graphs-exit-2",
    "n": 2,
-   "prompt": "Can you read the exact heart rate at 2 and a half minutes? Circle Yes or No. Explain why.",
+   "prompt": "Can you read the exact heart rate at 4 and a half minutes? Circle. Explain why.",
    "kind": "text",
    "answer_line": "Yes No",
-   "read_aloud": "Say: \"Can you read the exact heart rate at 2 and a half minutes? Circle Yes or No. Explain why.\"",
+   "read_aloud": "Say: \"Can you read the exact heart rate at 4 and a half minutes? Circle. Explain why.\"",
    "ccss": "5.G.A.2",
    "source_lesson": {
     "title": "Read and interpret line graphs",
     "url": "lessons/g4-read-and-interpret-line-graphs/",
     "problem": "Exit 2"
    },
-   "answer": "No. There is no reading there, only an estimate.",
-   "answer_full": "No. There is no reading there, only an estimate.",
+   "answer": "No. There is no point there, only an estimate.",
+   "answer_full": "No. There is no point there, only an estimate.",
    "work": "<p class=\"frame\"><span class=\"pick\">Yes</span> <span class=\"pick\">No</span></p><div class=\"wline\"></div>",
    "teacher": {
-    "introduce": "In this problem we explain.",
-    "ell": "Read the question aloud.",
-    "tier2": "Read aloud."
+    "introduce": "In this problem we decide: is it exact, or an estimate?",
+    "ell": "Students say: “There is [no] point there, / so it is an *estimate*. | I circle [No].”",
+    "tier2": "Point to minute 4. Is there a point? Yes. Then ask about 4 and a half."
    }
   }
  ]

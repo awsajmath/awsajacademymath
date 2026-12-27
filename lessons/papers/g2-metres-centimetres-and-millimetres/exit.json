@@ -21,23 +21,24 @@
   {
    "id": "G2_Metres_centimetres_and_millimetres-exit-1",
    "n": 1,
-   "prompt": "Write <, > or =.",
+   "prompt": "Circle the best unit to measure the bus.",
    "kind": "text",
-   "answer_line": "50 cm ___ 1 m",
-   "read_aloud": "Say: \"Write <, > or =.\"",
+   "answer_line": "mm cm m",
+   "read_aloud": "Say: \"Circle the best unit to measure the bus.\" Point to the picture.",
    "ccss": "2.MD.A.1, 4.MD.A.1",
    "source_lesson": {
     "title": "Meters, centimeters and millimeters",
     "url": "lessons/g2-metres-centimetres-and-millimetres/",
     "problem": "Exit 1"
    },
-   "answer": "< (1 m = 100 cm)",
-   "answer_full": "< (1 m = 100 cm)",
-   "work": "<p class=\"big\">50 cm <span class=\"box\"></span> 1 m</p>",
+   "answer": "m",
+   "answer_full": "m",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 150 90\" width=\"150.0\" height=\"90.0\"><rect x=\"10\" y=\"18\" width=\"130\" height=\"52\" rx=\"8\" fill=\"#f2c300\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"20\" y=\"26\" width=\"20\" height=\"18\" fill=\"#bfe0f7\" stroke=\"#222\" stroke-width=\"1.2\"/><rect x=\"46\" y=\"26\" width=\"20\" height=\"18\" fill=\"#bfe0f7\" stroke=\"#222\" stroke-width=\"1.2\"/><rect x=\"72\" y=\"26\" width=\"20\" height=\"18\" fill=\"#bfe0f7\" stroke=\"#222\" stroke-width=\"1.2\"/><rect x=\"98\" y=\"26\" width=\"20\" height=\"18\" fill=\"#bfe0f7\" stroke=\"#222\" stroke-width=\"1.2\"/><circle cx=\"38\" cy=\"72\" r=\"10\" fill=\"#333\"/><circle cx=\"112\" cy=\"72\" r=\"10\" fill=\"#333\"/></svg>",
+   "work": "<p class=\"choices\"><span class=\"ch\">mm</span><span class=\"ch\">cm</span><span class=\"ch\">m</span></p>",
    "teacher": {
-    "introduce": "Compare 50 cm and 1 m.",
-    "ell": "Read aloud. Frame: “1 m is ___ cm, so 50 cm is ___ than 1 m.”",
-    "tier2": "Allow a meter stick."
+    "introduce": "In this problem we choose the best unit for a real bus.",
+    "ell": "Students say: “A bus is very *long*. | The best unit is [m].”",
+    "tier2": "Show 1 cm with 2 fingers and 1 m with 2 arms. Which fits a bus?"
    }
   },
   {

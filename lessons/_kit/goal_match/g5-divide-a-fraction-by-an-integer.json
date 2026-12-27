@@ -178,7 +178,11 @@
     }
    },
    "line": "1 fifth ÷ 4 = 1 twentieth: divides a unit fraction by splitting every part.",
-   "materials": "1 paper strip in 5 equal parts"
+   "materials": "1 paper strip in 5 equal parts",
+   "show": [
+    "2",
+    "7"
+   ]
   }
  }
 }

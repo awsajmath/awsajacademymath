@@ -136,37 +136,25 @@
   "fill": ["78", "87", "78"]
  },
  "youdo-11": {
-  "goal": "We find: the price of 1 shirt.",
+  "goal": "We find: how much each student pays.",
   "steps": [
-   "67 tens hold two 28s: 2 tens. 2 × 28 = 56.",
-   "67 − 56 = 11 tens left. Bring down the 2: 112.",
-   "28 × 4 = 112. 4 ones, 0 left.",
-   "So 672 ÷ 28 = 24. 1 shirt costs QR 24."
+   "32 hundreds ÷ 32 is 1 hundred.",
+   "6 tens cannot be shared by 32. Write 0 tens.",
+   "64 ones: 64 ÷ 32 = 2.",
+   "So 3,264 ÷ 32 = 102. Each student pays QR 102."
   ],
-  "why": "28 equal prices make QR 672. We share the tens first, then the ones.",
+  "why": "When a place is too small to share, we write 0 there. The 0 keeps the other digits in their places.",
   "say": [
-   "I share 672 by 28.",
-   "2 tens and 4 ones.",
-   "1 shirt costs 24 riyals."
+   "1 hundred each.",
+   "0 tens each.",
+   "2 ones each."
   ],
-  "answer": "1 shirt costs QR 24.",
-  "pic": {
-   "fp": "i8rsyw",
-   "make": [
-    ["Make QR 672 with counters: 6 hundreds, 7 tens, 2 ones.", {"k": "pv", "cols": "H T O", "cnt": [{"H": 6, "T": 7, "O": 2}]}],
-    ["Pay QR 10 for each of 28 shirts: QR 280. Exchange 1 hundred for 10 tens. Take 280 away.", {"k": "pv", "cols": "H T O", "cnt": [{"H": 5, "T": 17, "O": 2}], "gone": {"H": 2, "T": 8}}],
-    ["Pay QR 10 more for each shirt. Take 280 away again.", {"k": "pv", "cols": "H T O", "cnt": [{"H": 3, "T": 9, "O": 2}], "gone": {"H": 2, "T": 8}}],
-    ["QR 112 is left. Share it by the 28 shirts. How many more riyals for each shirt?", {"k": "pv", "cols": "H T O", "cnt": [{"H": 1, "T": 1, "O": 2}]}]
-   ],
-   "see": [
-    ["Read the story two times. Circle QR 672 and 28 shirts.", {"k": "story", "nums": ["QR 672", "28 shirts"], "q": "How much is 1 shirt?"}],
-    ["Draw a bar for all the money. 28 equal prices make QR 672.", {"k": "bar", "rows": [{"top": "QR 672", "parts": [[672, "28 × ?", "w"]]}]}],
-    ["28 × 20 = 560. Cut off 560. 112 is left.", {"k": "bar", "rows": [{"top": "QR 672", "parts": [[560, "28 × 20 = 560", "o"], [112, "112", "w"]]}]}],
-    ["How many 28s make 112? Jump in 28s.", {"k": "line", "lo": 0, "hi": 112, "step": 28, "jumps": [[0, 28, "28"], [28, 56, "28"], [56, 84, "28"], [84, 112, "28"]]}],
-    ["So count the jumps. Add them to 20. Write the price of 1 shirt.", {"k": "bar", "rows": [{"top": "QR 672", "parts": [[560, "28 × 20", "o"], [112, "28 × ?", "g"]]}]}]
-   ]
-  },
-  "fill": ["4"]
+  "answer": "Each student pays QR 102.",
+  "pic": {"fp": "8hz718", "make": [["Make QR 3,264 with counters.", {"k": "pv", "cols": "Th H T O", "cnt": [{"Th": 3, "H": 2, "T": 6, "O": 4}]}], ["32 students pay QR 100 each: QR 3,200. Take 3,200 away.", {"k": "pv", "cols": "Th H T O", "cnt": [{"Th": 3, "H": 2, "T": 6, "O": 4}], "gone": {"Th": 3, "H": 2}}], ["QR 64 is left. If each of 32 students pays QR 10, that is 320. Is there enough?", {"k": "pv", "cols": "Th H T O", "cnt": [{"T": 6, "O": 4}]}], ["Exchange the tens for ones: 64 ones. Give 1 to each student until all are gone.", {"k": "arr", "r": 2, "c": 32, "top": "32 students"}]], "see": [["Read the story two times. Circle QR 3,264 and 32 students.", {"k": "story", "nums": ["QR 3,264", "32 students"], "q": "How much does each student pay?"}], ["Draw a bar for all the money. 32 equal shares make QR 3,264.", {"k": "bar", "rows": [{"top": "QR 3,264", "parts": [[3264, "32 × ?", "w"]]}]}], ["32 × 100 = 3,200. Cut off 3,200. Zoom in on the thin part: 64 is left.", {"k": "bar", "rows": [{"top": "QR 3,264", "parts": [[3200, "32 × 100 = 3,200", "o"], [64, "", "g"]]}, {"parts": [[64, "64 left", "g"]]}], "fit": 1}], ["64 is less than 320. No tens for each student. Write 0 in the tens.", {"k": "pv", "cols": "H T O", "rows": [["Each", "10?"]], "hl": ["T"]}], ["So find how many 32s make 64. Write it in the ones. Read the share.", {"k": "pv", "cols": "H T O", "rows": [["Each", "10?"]], "hl": ["O"]}]]},
+  "fill": [
+   "2"
+  ],
+  "mid": {"3": ["2"]}
  },
  "youdo-12": {
   "goal": "We find: an answer that works.",
@@ -217,38 +205,24 @@
   "fill": ["832"]
  },
  "youdo-5": {
-  "goal": "We find: how much each student pays.",
+  "goal": "We find: the price of 1 shirt.",
   "steps": [
-   "32 hundreds ÷ 32 is 1 hundred.",
-   "6 tens cannot be shared by 32. Write 0 tens.",
-   "64 ones: 64 ÷ 32 = 2.",
-   "So 3,264 ÷ 32 = 102. Each student pays QR 102."
+   "67 tens hold two 28s: 2 tens. 2 × 28 = 56.",
+   "67 − 56 = 11 tens left. Bring down the 2: 112.",
+   "28 × 4 = 112. 4 ones, 0 left.",
+   "So 672 ÷ 28 = 24. 1 shirt costs QR 24."
   ],
-  "why": "When a place is too small to share, we write 0 there. The 0 keeps the other digits in their places.",
+  "why": "28 equal prices make QR 672. We share the tens first, then the ones.",
   "say": [
-   "1 hundred each.",
-   "0 tens each.",
-   "2 ones each."
+   "I share 672 by 28.",
+   "2 tens and 4 ones.",
+   "1 shirt costs 24 riyals."
   ],
-  "answer": "Each student pays QR 102.",
-  "pic": {
-   "fp": "8hz718",
-   "make": [
-    ["Make QR 3,264 with counters.", {"k": "pv", "cols": "Th H T O", "cnt": [{"Th": 3, "H": 2, "T": 6, "O": 4}]}],
-    ["32 students pay QR 100 each: QR 3,200. Take 3,200 away.", {"k": "pv", "cols": "Th H T O", "cnt": [{"Th": 3, "H": 2, "T": 6, "O": 4}], "gone": {"Th": 3, "H": 2}}],
-    ["QR 64 is left. If each of 32 students pays QR 10, that is 320. Is there enough?", {"k": "pv", "cols": "Th H T O", "cnt": [{"T": 6, "O": 4}]}],
-    ["Exchange the tens for ones: 64 ones. Give 1 to each student until all are gone.", {"k": "arr", "r": 2, "c": 32, "top": "32 students"}]
-   ],
-   "see": [
-    ["Read the story two times. Circle QR 3,264 and 32 students.", {"k": "story", "nums": ["QR 3,264", "32 students"], "q": "How much does each student pay?"}],
-    ["Draw a bar for all the money. 32 equal shares make QR 3,264.", {"k": "bar", "rows": [{"top": "QR 3,264", "parts": [[3264, "32 × ?", "w"]]}]}],
-    ["32 × 100 = 3,200. Cut off 3,200. Zoom in on the thin part: 64 is left.", {"k": "bar", "rows": [{"top": "QR 3,264", "parts": [[3200, "32 × 100 = 3,200", "o"], [64, "", "g"]]}, {"parts": [[64, "64 left", "g"]]}], "fit": 1}],
-    ["64 is less than 320. No tens for each student. Write 0 in the tens.", {"k": "pv", "cols": "H T O", "rows": [["Each", "10?"]], "hl": ["T"]}],
-    ["So find how many 32s make 64. Write it in the ones. Read the share.", {"k": "pv", "cols": "H T O", "rows": [["Each", "10?"]], "hl": ["O"]}]
-   ]
-  },
-  "fill": ["2"],
-  "mid": {"3": ["2"]}
+  "answer": "1 shirt costs QR 24.",
+  "pic": {"fp": "i8rsyw", "make": [["Make QR 672 with counters: 6 hundreds, 7 tens, 2 ones.", {"k": "pv", "cols": "H T O", "cnt": [{"H": 6, "T": 7, "O": 2}]}], ["Pay QR 10 for each of 28 shirts: QR 280. Exchange 1 hundred for 10 tens. Take 280 away.", {"k": "pv", "cols": "H T O", "cnt": [{"H": 5, "T": 17, "O": 2}], "gone": {"H": 2, "T": 8}}], ["Pay QR 10 more for each shirt. Take 280 away again.", {"k": "pv", "cols": "H T O", "cnt": [{"H": 3, "T": 9, "O": 2}], "gone": {"H": 2, "T": 8}}], ["QR 112 is left. Share it by the 28 shirts. How many more riyals for each shirt?", {"k": "pv", "cols": "H T O", "cnt": [{"H": 1, "T": 1, "O": 2}]}]], "see": [["Read the story two times. Circle QR 672 and 28 shirts.", {"k": "story", "nums": ["QR 672", "28 shirts"], "q": "How much is 1 shirt?"}], ["Draw a bar for all the money. 28 equal prices make QR 672.", {"k": "bar", "rows": [{"top": "QR 672", "parts": [[672, "28 × ?", "w"]]}]}], ["28 × 20 = 560. Cut off 560. 112 is left.", {"k": "bar", "rows": [{"top": "QR 672", "parts": [[560, "28 × 20 = 560", "o"], [112, "112", "w"]]}]}], ["How many 28s make 112? Jump in 28s.", {"k": "line", "lo": 0, "hi": 112, "step": 28, "jumps": [[0, 28, "28"], [28, 56, "28"], [56, 84, "28"], [84, 112, "28"]]}], ["So count the jumps. Add them to 20. Write the price of 1 shirt.", {"k": "bar", "rows": [{"top": "QR 672", "parts": [[560, "28 × 20", "o"], [112, "28 × ?", "g"]]}]}]]},
+  "fill": [
+   "4"
+  ]
  },
  "youdo-6": {
   "goal": "We find: 3 ways that work.",
@@ -844,29 +818,22 @@
   }
  },
  "exit-1": {
-  "goal": "We find: the missing number in 6,480 ÷ ☐ = 360.",
+  "goal": "We find: the missing number in 812 ÷ ? = 29.",
   "steps": [
-   "6,120 ÷ 17 = 360. This means 17 groups of 360 make 6,120.",
-   "6,480 is 360 more than 6,120.",
-   "360 more is 1 more group of 360: 17 + 1.",
-   "So 17 + 1 = 18, and 6,480 ÷ 18 = 360."
+   "812 ÷ ? = 29 means ? × 29 = 812. Divide 812 by 29.",
+   "81 ÷ 29: 2 × 29 = 58. Write 2 in the tens place.",
+   "81 − 58 = 23. Bring down the 2: 232.",
+   "232 ÷ 29: 8 × 29 = 232. Write 8 in the ones place.",
+   "So 812 ÷ 29 = 28, and 812 ÷ 28 = 29."
   ],
-  "why": "1 more group of 360 is 360 more. Check: 360 × 18 = 6,480.",
+  "why": "Division facts come in pairs: 12 ÷ 3 = 4 and 12 ÷ 4 = 3. Check: 28 × 29 = 812.",
   "say": [
-   "17 groups make 6,120.",
-   "6,480 is 1 more group.",
-   "It is 18 groups."
+   "The whole is 812.",
+   "Divide it by 29.",
+   "The missing number is 28."
   ],
-  "answer": "6,480 ÷ 18 = 360.",
-  "keep": [{"k": "eq", "rows": ["17 groups of 360 = 6,120", "? groups of 360 = 6,480"], "size": 30}, {"k": "bar", "rows": [{"parts": [[6120, "6,120", "r"], [1500, "360", "b"]], "top": "6,480"}]}, [{"k": "bar", "rows": [{"parts": [[6120, "17 groups", "r"], [1500, "1 group", "b"]], "top": "6,480"}]}, {"k": "eq", "rows": ["17 + 1 = ?"]}], {"k": "eq", "rows": ["6,480 ÷ 18 = 360"]}],
-  "pic": {"fp": "17aerqs", "make": [
-    ["Make 17 bags. Put a 360 card in each bag. This is 6,120.", [{"k": "grp", "n": 17, "each": 1, "as": "txt", "t": "360"}, {"k": "eq", "rows": ["17 groups of 360 = 6,120"], "size": 30}]],
-    ["We need 6,480. How much more do we need?", [{"k": "grp", "n": 17, "each": 1, "as": "txt", "t": "360"}, {"k": "eq", "rows": ["6,480 − 6,120 = ?"], "size": 30}]],
-    ["We need 360 more. Make 1 more bag. How many bags now?", [{"k": "grp", "n": 17, "each": 1, "as": "txt", "t": "360"}, {"k": "bar", "rows": [{"parts": [[6120, "17 bags", "o"], [360, "", "g"]], "under": [[1, 1, "+ 1"]], "top": "? bags"}]}]]], "see": [
-    ["17 groups of 360 make 6,120.", {"k": "bar", "rows": [{"top": "6,120", "n": [17, 360, "", "o"], "under": [[0, 16, "17 groups of 360"]]}]}],
-    ["The new total is 6,480. How much greater is it?", {"k": "bar", "rows": [{"top": "6,480", "parts": [[6120, "6,120", "o"], [360, "", "g"]], "under": [[1, 1, "?"]]}]}],
-    ["6,480 is 360 greater. How many more groups of 360 is that?", {"k": "bar", "rows": [{"top": "6,480", "parts": [[360, "", "o"], [360, "", "o"], [360, "", "o"], [360, "", "o"], [360, "", "o"], [360, "", "o"], [360, "", "o"], [360, "", "o"], [360, "", "o"], [360, "", "o"], [360, "", "o"], [360, "", "o"], [360, "", "o"], [360, "", "o"], [360, "", "o"], [360, "", "o"], [360, "", "o"], [360, "", "g"]], "under": [[0, 16, "17 groups of 360"], [17, 17, "360"]]}]}],
-    ["So add the extra group to 17. Write the missing number.", [{"k": "bar", "rows": [{"top": "6,480", "parts": [[360, "", "o"], [360, "", "o"], [360, "", "o"], [360, "", "o"], [360, "", "o"], [360, "", "o"], [360, "", "o"], [360, "", "o"], [360, "", "o"], [360, "", "o"], [360, "", "o"], [360, "", "o"], [360, "", "o"], [360, "", "o"], [360, "", "o"], [360, "", "o"], [360, "", "o"], [360, "", "g"]], "under": [[0, 16, "17 groups"], [17, 17, "+ 1"]]}]}, {"k": "eq", "rows": ["6,480 ÷ ? = 360"]}]]]}
+  "answer": "The missing number is 28: 812 ÷ 28 = 29.",
+  "keep": [{"k": "eq", "rows": ["812 ÷ ? = 29", "812 ÷ 29 = ?"], "size": 36}, {"k": "tab", "head": ["groups of 29", "total"], "rows": [["1 × 29", "29"], ["2 × 29", "58"], ["3 × 29", "87"]], "hl": [[1, 0], [1, 1]]}, {"k": "eq", "rows": ["81 − 58 = 23", "Bring down 2: 232"], "size": 36}, {"k": "tab", "head": ["groups of 29", "total"], "rows": [["1 × 29", "29"], ["2 × 29", "58"], ["3 × 29", "87"], ["4 × 29", "116"], ["5 × 29", "145"], ["6 × 29", "174"], ["7 × 29", "203"], ["8 × 29", "232"]], "hl": [[7, 0], [7, 1]]}, {"k": "eq", "rows": ["812 ÷ 29 = 28", "812 ÷ 28 = 29"], "size": 36}]
  },
  "exit-0": {
   "goal": "We find: 714 ÷ 42 with long division.",

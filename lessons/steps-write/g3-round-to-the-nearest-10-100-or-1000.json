@@ -226,23 +226,25 @@
   "answer": "7,329 rounds to 7,300."
  },
  "youdo-2": {
-  "asks": {"n": 6, "2": "Look at 7. Is it 4 or less, or 5 or more?"},
-  "goal": "We find: 6,700 rounded to the nearest 1,000.",
+  "asks": {"n": 8, "1": "The neighbor is 6. What does 8,962 round to?"},
+  "goal": "We find: 8,962 to the nearest 100, 1,705 to the nearest 1,000, 7,511 to the nearest 1,000.",
   "steps": [
-   "Circle the thousands digit: 6.",
-   "Underline its neighbor: 7. The neighbor decides.",
-   "Look at 7. Is it 4 or less, or 5 or more? || 7 is 5 or more. Up the score.",
-   "6 thousands and 1 more is how many? || 7 thousands.",
-   "Every digit to the right of the thousands becomes 0.",
-   "So 6,700 rounds to 7,000."
+   "8,962: circle the hundreds digit, 9. Its neighbor is 6.",
+   "6 is 5 or more. Up the score. 8,962 rounds to 9,000.",
+   "1,705: circle the thousands digit, 1. Its neighbor is 7.",
+   "7 is 5 or more. Up the score. 1,705 rounds to 2,000.",
+   "7,511: circle the thousands digit, 7. Its neighbor is 5.",
+   "5 is 5 or more. Up the score. 7,511 rounds to 8,000.",
+   "Check on the number line. Each number goes to its nearer end.",
+   "So 8,962 → 9,000, 1,705 → 2,000, 7,511 → 8,000."
   ],
-  "why": "6,700 is after halfway, 6,500, so it is nearer 7,000.",
+  "why": "Each number goes to the nearer multiple.",
   "say": [
-   "7 is 5 or more.",
-   "Up the score.",
-   "6,700 rounds to 7,000."
+   "Circle the place.",
+   "Underline its neighbor.",
+   "The neighbor decides."
   ],
-  "answer": "6,700 rounds to 7,000."
+  "answer": "8,962 rounds to 9,000, 1,705 rounds to 2,000, 7,511 rounds to 8,000."
  },
  "exit-0": {
   "asks": {"n": 5, "2": "Is 7,126 before or after halfway?"},
@@ -302,25 +304,23 @@
   "answer": "2,004 rounds to 2,000 (nearest 10), 2,000 (nearest 100) and 2,000 (nearest 1,000)."
  },
  "youdo-4": {
-  "asks": {"n": 8, "1": "The neighbor is 6. What does 8,962 round to?"},
-  "goal": "We find: 8,962 to the nearest 100, 1,705 to the nearest 1,000, 7,511 to the nearest 1,000.",
+  "asks": {"n": 6, "2": "Look at 7. Is it 4 or less, or 5 or more?"},
+  "goal": "We find: 6,700 rounded to the nearest 1,000.",
   "steps": [
-   "8,962: circle the hundreds digit, 9. Its neighbor is 6.",
-   "6 is 5 or more. Up the score. 8,962 rounds to 9,000.",
-   "1,705: circle the thousands digit, 1. Its neighbor is 7.",
-   "7 is 5 or more. Up the score. 1,705 rounds to 2,000.",
-   "7,511: circle the thousands digit, 7. Its neighbor is 5.",
-   "5 is 5 or more. Up the score. 7,511 rounds to 8,000.",
-   "Check on the number line. Each number goes to its nearer end.",
-   "So 8,962 → 9,000, 1,705 → 2,000, 7,511 → 8,000."
+   "Circle the thousands digit: 6.",
+   "Underline its neighbor: 7. The neighbor decides.",
+   "Look at 7. Is it 4 or less, or 5 or more? || 7 is 5 or more. Up the score.",
+   "6 thousands and 1 more is how many? || 7 thousands.",
+   "Every digit to the right of the thousands becomes 0.",
+   "So 6,700 rounds to 7,000."
   ],
-  "why": "Each number goes to the nearer multiple.",
+  "why": "6,700 is after halfway, 6,500, so it is nearer 7,000.",
   "say": [
-   "Circle the place.",
-   "Underline its neighbor.",
-   "The neighbor decides."
+   "7 is 5 or more.",
+   "Up the score.",
+   "6,700 rounds to 7,000."
   ],
-  "answer": "8,962 rounds to 9,000, 1,705 rounds to 2,000, 7,511 rounds to 8,000."
+  "answer": "6,700 rounds to 7,000."
  },
  "youdo-5": {
   "asks": {"n": 9, "1": "4,499: look at the digit next to the thousands. Up the score, or let it rest?"},

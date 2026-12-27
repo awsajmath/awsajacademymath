@@ -23,7 +23,7 @@
    "n": 1,
    "prompt": "Square: 1 unit by 1 unit. Find the shaded area.",
    "kind": "text",
-   "answer_line": "2/3 × 3/4 = ___ square units",
+   "answer_line": "3/5 × 3/4 = ___ square units",
    "read_aloud": "Say: \"Square: 1 unit by 1 unit. Find the shaded area.\" Point to the picture.",
    "ccss": "5.NF.B.4.B",
    "source_lesson": {
@@ -31,14 +31,14 @@
     "url": "lessons/g5-find-the-area-of-a-rectangle-with-fractional-side-lengths/",
     "problem": "Exit 1"
    },
-   "answer": "6/12 square units (= 1/2)",
-   "answer_full": "6/12 square units (= 1/2)",
-   "svg": "<svg data-write=\"1\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 304 316.4\" width=\"304\" height=\"316.4\"><rect x=\"56.0\" y=\"6.0\" width=\"240.0\" height=\"240.0\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.4\"/><rect x=\"56\" y=\"66.0\" width=\"160.0\" height=\"180.0\" fill=\"#cfe3f7\" stroke=\"#1f4e8c\" stroke-width=\"3\"/><line x1=\"136.0\" y1=\"6\" x2=\"136.0\" y2=\"246\" stroke=\"#777\" stroke-width=\"1.2\" stroke-dasharray=\"5 4\"/><line x1=\"216.0\" y1=\"6\" x2=\"216.0\" y2=\"246\" stroke=\"#777\" stroke-width=\"1.2\" stroke-dasharray=\"5 4\"/><line x1=\"56\" y1=\"66.0\" x2=\"296\" y2=\"66.0\" stroke=\"#777\" stroke-width=\"1.2\" stroke-dasharray=\"5 4\"/><line x1=\"56\" y1=\"126.0\" x2=\"296\" y2=\"126.0\" stroke=\"#777\" stroke-width=\"1.2\" stroke-dasharray=\"5 4\"/><line x1=\"56\" y1=\"186.0\" x2=\"296\" y2=\"186.0\" stroke=\"#777\" stroke-width=\"1.2\" stroke-dasharray=\"5 4\"/><line x1=\"56.0\" y1=\"6\" x2=\"56.0\" y2=\"246\" stroke=\"#222\" stroke-width=\"2.4\"/><line x1=\"56\" y1=\"6.0\" x2=\"296\" y2=\"6.0\" stroke=\"#222\" stroke-width=\"2.4\"/><line x1=\"296.0\" y1=\"6\" x2=\"296.0\" y2=\"246\" stroke=\"#222\" stroke-width=\"2.4\"/><line x1=\"56\" y1=\"246.0\" x2=\"296\" y2=\"246.0\" stroke=\"#222\" stroke-width=\"2.4\"/><rect x=\"56\" y=\"66.0\" width=\"160.0\" height=\"180.0\" fill=\"none\" stroke=\"#1f4e8c\" stroke-width=\"3.4\"/><text x=\"136.0\" y=\"268.2\" font-family=\"Andika, sans-serif\" font-size=\"27.2\" font-weight=\"700\" fill=\"#1f4e8c\" text-anchor=\"middle\">2</text><line x1=\"123.8\" y1=\"273.2\" x2=\"148.2\" y2=\"273.2\" stroke=\"#1f4e8c\" stroke-width=\"2\"/><text x=\"136.0\" y=\"299.0\" font-family=\"Andika, sans-serif\" font-size=\"27.2\" font-weight=\"700\" fill=\"#1f4e8c\" text-anchor=\"middle\">3</text><text x=\"28.8\" y=\"153.0\" font-family=\"Andika, sans-serif\" font-size=\"27.2\" font-weight=\"700\" fill=\"#1f4e8c\" text-anchor=\"middle\">3</text><line x1=\"16.6\" y1=\"158.0\" x2=\"41.0\" y2=\"158.0\" stroke=\"#1f4e8c\" stroke-width=\"2\"/><text x=\"28.8\" y=\"183.8\" font-family=\"Andika, sans-serif\" font-size=\"27.2\" font-weight=\"700\" fill=\"#1f4e8c\" text-anchor=\"middle\">4</text></svg>",
-   "work": "<p class=\"frame\">2/3 × 3/4 = <span class=\"box\"></span> square units</p>",
+   "answer": "9/20 square units",
+   "answer_full": "9/20 square units",
+   "svg": "<svg data-write=\"1\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 304 316.4\" width=\"304\" height=\"316.4\"><rect x=\"56.0\" y=\"6.0\" width=\"240.0\" height=\"240.0\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.4\"/><rect x=\"56\" y=\"66.0\" width=\"144.0\" height=\"180.0\" fill=\"#cfe3f7\" stroke=\"#1f4e8c\" stroke-width=\"3\"/><line x1=\"104.0\" y1=\"6\" x2=\"104.0\" y2=\"246\" stroke=\"#777\" stroke-width=\"1.2\" stroke-dasharray=\"5 4\"/><line x1=\"152.0\" y1=\"6\" x2=\"152.0\" y2=\"246\" stroke=\"#777\" stroke-width=\"1.2\" stroke-dasharray=\"5 4\"/><line x1=\"200.0\" y1=\"6\" x2=\"200.0\" y2=\"246\" stroke=\"#777\" stroke-width=\"1.2\" stroke-dasharray=\"5 4\"/><line x1=\"248.0\" y1=\"6\" x2=\"248.0\" y2=\"246\" stroke=\"#777\" stroke-width=\"1.2\" stroke-dasharray=\"5 4\"/><line x1=\"56\" y1=\"66.0\" x2=\"296\" y2=\"66.0\" stroke=\"#777\" stroke-width=\"1.2\" stroke-dasharray=\"5 4\"/><line x1=\"56\" y1=\"126.0\" x2=\"296\" y2=\"126.0\" stroke=\"#777\" stroke-width=\"1.2\" stroke-dasharray=\"5 4\"/><line x1=\"56\" y1=\"186.0\" x2=\"296\" y2=\"186.0\" stroke=\"#777\" stroke-width=\"1.2\" stroke-dasharray=\"5 4\"/><line x1=\"56.0\" y1=\"6\" x2=\"56.0\" y2=\"246\" stroke=\"#222\" stroke-width=\"2.4\"/><line x1=\"56\" y1=\"6.0\" x2=\"296\" y2=\"6.0\" stroke=\"#222\" stroke-width=\"2.4\"/><line x1=\"296.0\" y1=\"6\" x2=\"296.0\" y2=\"246\" stroke=\"#222\" stroke-width=\"2.4\"/><line x1=\"56\" y1=\"246.0\" x2=\"296\" y2=\"246.0\" stroke=\"#222\" stroke-width=\"2.4\"/><rect x=\"56\" y=\"66.0\" width=\"144.0\" height=\"180.0\" fill=\"none\" stroke=\"#1f4e8c\" stroke-width=\"3.4\"/><text x=\"128.0\" y=\"268.2\" font-family=\"Andika, sans-serif\" font-size=\"27.2\" font-weight=\"700\" fill=\"#1f4e8c\" text-anchor=\"middle\">3</text><line x1=\"115.8\" y1=\"273.2\" x2=\"140.2\" y2=\"273.2\" stroke=\"#1f4e8c\" stroke-width=\"2\"/><text x=\"128.0\" y=\"299.0\" font-family=\"Andika, sans-serif\" font-size=\"27.2\" font-weight=\"700\" fill=\"#1f4e8c\" text-anchor=\"middle\">5</text><text x=\"28.8\" y=\"153.0\" font-family=\"Andika, sans-serif\" font-size=\"27.2\" font-weight=\"700\" fill=\"#1f4e8c\" text-anchor=\"middle\">3</text><line x1=\"16.6\" y1=\"158.0\" x2=\"41.0\" y2=\"158.0\" stroke=\"#1f4e8c\" stroke-width=\"2\"/><text x=\"28.8\" y=\"183.8\" font-family=\"Andika, sans-serif\" font-size=\"27.2\" font-weight=\"700\" fill=\"#1f4e8c\" text-anchor=\"middle\">4</text></svg>",
+   "work": "<p class=\"frame\">3/5 × 3/4 = <span class=\"box\" data-an=\"9/20\"></span> square units</p>",
    "teacher": {
-    "introduce": "We find the shaded area: 2/3 by 3/4.",
-    "ell": "Remind once: count the parts in the unit square.",
-    "tier2": "Allow color pencils."
+    "introduce": "We find the shaded area: 3/5 by 3/4.",
+    "ell": "Students say: “1 unit square / has 5 × 4 = [20 parts]. | [9] are shaded. / 3 fifths × 3 fourths / = [9 twentieths].”",
+    "tier2": "Smaller: 1 fifth × 1 fourth first (1 of 20 parts)."
    }
   },
   {

@@ -1,31 +1,20 @@
 {
  "exit-0": {
-  "goal": "We find: the triangle and how we know.",
+  "goal": "We find: the name of each shape.",
   "steps": [
-   "Look at the 3 shapes.",
-   "Touch the corners. Find 3.",
-   "Trace the sides. Are they straight?",
-   "So the middle shape is a triangle."
+   "Look at the first shape. Is it round?",
+   "Yes. It is a circle. Now count these corners.",
+   "3 corners. It is a triangle. Look at the last one.",
+   "So we see a circle, a triangle and a circle."
   ],
-  "why": "A triangle has 3 straight sides and 3 corners.",
+  "why": "A circle is round. A triangle has 3 straight sides and 3 corners.",
   "say": [
-   "3 straight sides.",
-   "3 corners.",
-   "It is a triangle."
+   "Round: a circle.",
+   "3 sides, 3 corners: a triangle."
   ],
-  "answer": "The middle shape is a triangle. It has 3 straight sides and 3 corners.",
-  "note": "Answer key is empty; answer taken from the guide. The card's position is not given (the ELL frame shows [middle]).",
-  "pic": {
-   "fp": "1t21np2",
-   "first": true,
-   "see": [],
-   "write": [
-    {"k": "own", "crop": [-8, -8, 602, 198]},
-    {"k": "own", "crop": [-8, -8, 602, 198], "marks": [["dot", 228, 20, "y"], ["dot", 395, 20, "y"], ["dot", 311, 176, "y"], ["t", 250, 36, "1", "k", 30], ["t", 373, 36, "2", "k", 30], ["t", 311, 140, "?", "k", 30]]},
-    {"k": "own", "crop": [-8, -8, 602, 198], "marks": [["path", "M228 20L395 20L311 176Z", "r"], ["dot", 228, 20, "y"], ["dot", 395, 20, "y"], ["dot", 311, 176, "y"], ["t", 250, 36, "1", "k", 30], ["t", 373, 36, "2", "k", 30], ["t", 311, 140, "3", "k", 30]]},
-    {"k": "own", "crop": [-8, -8, 602, 198], "marks": [["path", "M228 20L395 20L311 176Z", "r"], ["dot", 228, 20, "y"], ["dot", 395, 20, "y"], ["dot", 311, 176, "y"], ["t", 250, 36, "1", "k", 30], ["t", 373, 36, "2", "k", 30], ["t", 311, 140, "3", "b", 38], ["path", "M226 2h172a14 14 0 0 1 14 14v158a14 14 0 0 1 -14 14h-172a14 14 0 0 1 -14 -14v-158a14 14 0 0 1 14 -14Z", "b"]]}
-   ]
-  }
+  "answer": "The shapes are a circle, a triangle and a circle.",
+  "keep": [{"k": "own", "marks": [["oval", 6, 8, 160, 160]]}, {"k": "own", "marks": [["t", 86, 212, "circle", "b", 36], ["dot", 228, 20, "r"], ["dot", 398, 20, "r"], ["dot", 313, 176, "r"]]}, {"k": "own", "marks": [["t", 86, 212, "circle", "b", 36], ["t", 313, 212, "triangle", "b", 36], ["oval", 460, 31, 120, 120]]}, {"k": "own", "marks": [["t", 86, 212, "circle", "b", 36], ["t", 313, 212, "triangle", "b", 36], ["t", 520, 212, "circle", "b", 36]]}],
+  "pic": {"first": true, "see": []}
  },
  "ido-0": {
   "goal": "We find: the name of this shape.",

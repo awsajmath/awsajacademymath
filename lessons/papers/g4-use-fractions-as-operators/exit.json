@@ -21,23 +21,23 @@
   {
    "id": "G4_Use_fractions_as_operators-exit-1",
    "n": 1,
-   "prompt": "Find 3/5 of 10 and 10 × 3/5. Same or different?",
+   "prompt": "Find both. Circle the easier way.",
    "kind": "text",
-   "answer_line": "3/5 of 10 = ___\n10 × 3/5 = ___\nsame different",
-   "read_aloud": "Say: \"Find 3/5 of 10 and 10 × 3/5. Same or different?\"",
+   "answer_line": "3/5 of 10 = ⟦6⟧\n10 × 3/5 = ⟦6⟧\n3/5 of 10 10 × 3/5\nIt is easier because ___.",
+   "read_aloud": "Say: \"Find both. Circle the easier way.\"",
    "ccss": "4.NF.B.4",
    "source_lesson": {
     "title": "Use fractions as operators",
     "url": "lessons/g4-use-fractions-as-operators/",
     "problem": "Exit 1"
    },
-   "answer": "6. 6. Same.",
-   "answer_full": "6. 6. Same.",
-   "work": "<p class=\"frame\">3/5 of 10 = <span class=\"box\"></span></p><p class=\"frame\">10 × 3/5 = <span class=\"box\"></span></p><p class=\"frame\"><span class=\"pick\">same</span> <span class=\"pick\">different</span></p>",
+   "answer": "6. 6. 3/5 of 10 is easier: 5 is a factor of 10. (× is right too, with a good reason.)",
+   "answer_full": "6. 6. 3/5 of 10 is easier: 5 is a factor of 10. (× is right too, with a good reason.)",
+   "work": "<p class=\"frame\">3/5 of 10 = <span class=\"box\" data-an=\"6\"></span></p><p class=\"frame\">10 × 3/5 = <span class=\"box\" data-an=\"6\"></span></p><p class=\"frame\"><span class=\"pick\">3/5 of 10</span> <span class=\"pick\">10 × 3/5</span></p><p class=\"frame\">It is easier because ___.</p>",
    "teacher": {
-    "introduce": "In this problem we compare 3 fifths of 10 and 10 × 3 fifths.",
-    "ell": "Read it aloud.",
-    "tier2": "Allow a fraction bar."
+    "introduce": "In this problem we find both answers. Then we choose the easier way and say why.",
+    "ell": "Students say: “10 ÷ 5 × 3 = [6]. / 30 fifths = [6]. | 5 is a *factor* of 10, / so I can [divide] first.”",
+    "tier2": "Exit: no change to the task. Read it aloud; answer by pointing or saying. A good reason for × is right too."
    }
   },
   {

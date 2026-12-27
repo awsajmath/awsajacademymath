@@ -21,24 +21,23 @@
   {
    "id": "G5_Mental_calculations_and_estimation-exit-1",
    "n": 1,
-   "prompt": "Work out 57 + 35 in your head. Say your strategy.",
-   "kind": "number",
-   "answer_line": "57 + 35 = ___\nI used",
-   "read_aloud": "Say: \"Work out 57 + 35 in your head. Say your strategy.\"",
+   "prompt": "Estimate first. Then work out 398 + 213 in your head. Say your strategy.",
+   "kind": "text",
+   "answer_line": "398 + 213 ≈ ⟦400⟧ + ⟦200⟧ = ⟦600⟧\n398 + 213 = ⟦611⟧\nI used",
+   "read_aloud": "Say: \"Estimate first. Then work out 398 + 213 in your head. Say your strategy.\"",
    "ccss": "5.OA.A.2, 4.NBT.A.3",
    "source_lesson": {
     "title": "Mental calculations and estimation",
     "url": "lessons/g5-mental-calculations-and-estimation/",
     "problem": "Exit 1"
    },
-   "answer": "92 (e.g. 50 + 30 = 80, 7 + 5 = 12, 80 + 12 = 92)",
-   "answer_full": "92 (e.g. 50 + 30 = 80, 7 + 5 = 12, 80 + 12 = 92)",
-   "work": "<p class=\"frame\">57 + 35 = <span class=\"box\"></span></p><p class=\"frame\" style=\"line-height:11mm\">I used <span class=\"wl\" style=\"display:inline-block;width:11em;max-width:75%;height:1em;border-bottom:1.5px solid currentColor\"></span></p>",
-   "boxes": 2,
+   "answer": "400 + 200 = 600; 611 (e.g. 400 + 213 − 2)",
+   "answer_full": "400 + 200 = 600; 611 (e.g. 400 + 213 − 2)",
+   "work": "<p class=\"frame\" style=\"line-height:10mm\"><span class=\"nw\">398 + 213 ≈ <span class=\"box sm\" data-an=\"400\"></span> + <span class=\"box sm\" data-an=\"200\"></span> = <span class=\"box sm\" data-an=\"600\"></span></span></p><p class=\"frame\" style=\"line-height:10mm\">398 + 213 = <span class=\"box sm\" data-an=\"611\"></span></p><p class=\"frame\" style=\"line-height:11mm\">I used <span class=\"wl\" style=\"display:inline-block;width:11em;max-width:75%;height:1em;border-bottom:1.5px solid currentColor\"></span></p>",
    "teacher": {
-    "introduce": "In this problem we add 57 + 35 and say our strategy.",
-    "ell": "Read it aloud. Point to the strategy card.",
-    "tier2": "Strategy card allowed. No other help."
+    "introduce": "In this problem we estimate, then we add in our head.",
+    "ell": "Students say: “First I *estimate*: / [400] + [200] = [600]. | I *round and adjust*: / 400 + 213 = [613]. / [613] − 2 = [611].”",
+    "tier2": "Smaller: 39 + 13 first. 40 + 13 = 53, then take away 1."
    }
   },
   {

@@ -18,22 +18,27 @@
   "answer": "10 × 600 = 6,000."
  },
  "youdo-3": {
-  "goal": "We find: 10 × 80.",
+  "asks": {"n": 4, "3": "7 tens is how many times 7 ones?"},
+  "goal": "We find: how many times 7 is 70.",
   "steps": [
-   "10 × 80 is the same as 80 × 10.",
-   "Write 80 in a place value chart: 8 tens.",
-   "× 10: every digit moves 1 place to the left.",
-   "8 tens become 8 hundreds.",
-   "Write 0 in each empty place up to the ones.",
-   "So 10 × 80 = 800."
+   "The 7 in 7 is 7 ones.",
+   "The 7 in 70 is 7 tens.",
+   "The 7 is 1 place to the left.",
+   "So 70 = 10 × 7. 70 is 10 times 7."
   ],
-  "why": "Every digit moves 1 place left, so the number is 10 times bigger. Check: 800 ÷ 10 = 80.",
+  "why": "10 ones make 1 ten. One place to the left is 10 times as much.",
   "say": [
-   "× 10: 1 place left.",
-   "Write 0 in the ones.",
-   "10 × 80 = 800."
+   "Same digit, different place.",
+   "1 place to the left.",
+   "It is 10 times as much."
   ],
-  "answer": "10 × 80 = 800."
+  "answer": "70 is 10 times 7.",
+  "pic": {"fp": "fhm57f", "make": [["Put down 7 cubes. This is 7.", {"k": "gk", "p": [["b10", 0, 0, 7]]}], ["Put down 7 rods of 10. This is 70.", {"k": "gk", "p": [["b10", 0, 7, 0], ["b10", 0, 0, 7]]}], ["Take 1 rod. Put cubes on it until it is full. How many cubes do you need?", {"k": "gk", "p": [["b10", 0, 1, 0], ["b10", 0, 0, 2]]}], ["Do this with all 7 rods. How many times 7 is 70?", [{"k": "gk", "p": [["b10", 0, 7, 0], ["b10", 0, 0, 7]]}, {"k": "eq", "rows": ["70 = ? × 7"]}]]], "see": [["Look at the chart. Find the 7 in 70. Find the 7 in 7.", {"k": "own", "marks": [["fill", 424, 112, 96, 44, "w"], ["t", 452, 133, "× ?", "b", 30], ["ring", 194.0, 55.0, 80, 64], ["ring", 286.0, 129.0, 80, 64]]}], ["The 7 in 7 is in the ones. How many places left is the 7 in 70?", {"k": "own", "marks": [["fill", 424, 112, 96, 44, "w"], ["t", 452, 133, "× ?", "b", 30], ["arrow", 306.0, 145.0, 256.0, 109.0, "r"], ["t", 234.0, 161.0, "?", "r", 20]]}], ["The 7 is 1 place to the left, in the tens.", {"k": "own", "marks": [["fill", 424, 112, 96, 44, "w"], ["t", 452, 133, "× ?", "b", 30], ["arrow", 306.0, 145.0, 256.0, 109.0, "r"], ["t", 234.0, 161.0, "1 place", "r", 20]]}], ["Now put 7 under 70. We drew 2. How many fit?", [{"k": "own", "marks": [["fill", 424, 112, 96, 44, "w"], ["t", 452, 133, "× ?", "b", 30]], "h": 150}, {"k": "bar", "rows": [{"parts": [[10, "70", "o"]]}, {"parts": [[1, "7", "g"], [1, "7", "g"], [8, "?", "w", "d"]]}]}]], ["So write how many times 7 fits into 70.", [{"k": "own", "marks": [["fill", 424, 112, 96, 44, "w"], ["t", 452, 133, "× ?", "b", 30]], "h": 150}, {"k": "eq", "rows": ["70 = ? × 7"]}]]]},
+  "fill": [
+   "10",
+   "10",
+   "10"
+  ]
  },
  "youdo-4": {
   "goal": "We find: 900 ÷ 10.",
@@ -328,72 +333,37 @@
   "fill": ["10", "10", "10"]
  },
  "youdo-1": {
-  "asks": {"n": 4, "3": "8 thousands is how many times 8 hundreds?"},
-  "goal": "We find: how many times 800 is 8,000.",
+  "goal": "We find: one tenth of 4,000. 4,000 ÷ 10 = ?",
   "steps": [
-   "The 8 in 800 is 8 hundreds.",
-   "The 8 in 8,000 is 8 thousands.",
-   "The 8 is 1 place to the left.",
-   "So 8,000 = 10 × 800. 8,000 is 10 times 800."
+   "One tenth means ÷ 10: one place to the right.",
+   "The 4 is in the thousands. Move it to the hundreds.",
+   "4 thousands become 4 hundreds.",
+   "So 4,000 ÷ 10 = 400."
   ],
-  "why": "10 hundreds make 1 thousand. One place to the left is 10 times as much.",
+  "why": "10 × 400 = 4,000.",
   "say": [
-   "Same digit, different place.",
-   "1 place to the left.",
-   "It is 10 times as much."
+   "4 thousands become 4 hundreds.",
+   "4,000 ÷ 10 = 400."
   ],
-  "answer": "8,000 is 10 times 800.",
-  "pic": {
-   "fp": "ytf02e",
-   "make": [
-    ["Put 8 counters in the hundreds. This is 800.", {"k": "pv", "cols": "Th H T O", "cnt": [{"H": 8}]}],
-    ["Put 8 counters in the thousands under them. This is 8,000.", {"k": "pv", "cols": "Th H T O", "cnt": [{"H": 8}, {"Th": 8}]}],
-    ["Look at 1 thousand. Make it from hundreds. How many hundreds do you need?", {"k": "bar", "rows": [{"top": "1,000", "parts": [[1, "100", "b"], [1, "100", "b"], [8, "?", "w", "d"]]}]}],
-    ["Do this with all 8 thousands. How many times 800 is 8,000?", [{"k": "pv", "cols": "Th H T O", "cnt": [{"H": 8}, {"Th": 8}]}, {"k": "eq", "rows": ["8,000 = ? × 800"]}]]
-   ],
-   "see": [
-    ["Look at the chart. Find the 8 in 8,000. Find the 8 in 800.", {"k": "own", "marks": [["fill", 424, 112, 96, 44, "w"], ["t", 452, 133, "× ?", "b", 30], ["ring", 10.0, 55.0, 80, 64], ["ring", 102.0, 129.0, 80, 64]]}],
-    ["The 8 in 800 is in the hundreds. How many places left is the 8 in 8,000?", {"k": "own", "marks": [["fill", 424, 112, 96, 44, "w"], ["t", 452, 133, "× ?", "b", 30], ["arrow", 122.0, 145.0, 72.0, 109.0, "r"], ["t", 50.0, 161.0, "?", "r", 20]]}],
-    ["The 8 is 1 place to the left, in the thousands.", {"k": "own", "marks": [["fill", 424, 112, 96, 44, "w"], ["t", 452, 133, "× ?", "b", 30], ["arrow", 122.0, 145.0, 72.0, 109.0, "r"], ["t", 50.0, 161.0, "1 place", "r", 20]]}],
-    ["Now put 800 under 8,000. We drew 2. How many fit?", [{"k": "own", "marks": [["fill", 424, 112, 96, 44, "w"], ["t", 452, 133, "× ?", "b", 30]], "h": 150}, {"k": "bar", "rows": [{"parts": [[10, "8,000", "o"]]}, {"parts": [[1, "800", "g"], [1, "800", "g"], [8, "?", "w", "d"]]}]}]],
-    ["So write how many times 800 fits into 8,000.", [{"k": "own", "marks": [["fill", 424, 112, 96, 44, "w"], ["t", 452, 133, "× ?", "b", 30]], "h": 150}, {"k": "eq", "rows": ["8,000 = ? × 800"]}]]
-   ]
-  },
-  "fill": ["10", "10", "10"]
+  "answer": "4,000 ÷ 10 = 400."
  },
  "youdo-2": {
-  "asks": {"n": 4, "3": "7 tens is how many times 7 ones?"},
-  "goal": "We find: how many times 7 is 70.",
+  "goal": "We find: 10 × 80.",
   "steps": [
-   "The 7 in 7 is 7 ones.",
-   "The 7 in 70 is 7 tens.",
-   "The 7 is 1 place to the left.",
-   "So 70 = 10 × 7. 70 is 10 times 7."
+   "10 × 80 is the same as 80 × 10.",
+   "Write 80 in a place value chart: 8 tens.",
+   "× 10: every digit moves 1 place to the left.",
+   "8 tens become 8 hundreds.",
+   "Write 0 in each empty place up to the ones.",
+   "So 10 × 80 = 800."
   ],
-  "why": "10 ones make 1 ten. One place to the left is 10 times as much.",
+  "why": "Every digit moves 1 place left, so the number is 10 times bigger. Check: 800 ÷ 10 = 80.",
   "say": [
-   "Same digit, different place.",
-   "1 place to the left.",
-   "It is 10 times as much."
+   "× 10: 1 place left.",
+   "Write 0 in the ones.",
+   "10 × 80 = 800."
   ],
-  "answer": "70 is 10 times 7.",
-  "pic": {
-   "fp": "fhm57f",
-   "make": [
-    ["Put down 7 cubes. This is 7.", {"k": "gk", "p": [["b10", 0, 0, 7]]}],
-    ["Put down 7 rods of 10. This is 70.", {"k": "gk", "p": [["b10", 0, 7, 0], ["b10", 0, 0, 7]]}],
-    ["Take 1 rod. Put cubes on it until it is full. How many cubes do you need?", {"k": "gk", "p": [["b10", 0, 1, 0], ["b10", 0, 0, 2]]}],
-    ["Do this with all 7 rods. How many times 7 is 70?", [{"k": "gk", "p": [["b10", 0, 7, 0], ["b10", 0, 0, 7]]}, {"k": "eq", "rows": ["70 = ? × 7"]}]]
-   ],
-   "see": [
-    ["Look at the chart. Find the 7 in 70. Find the 7 in 7.", {"k": "own", "marks": [["fill", 424, 112, 96, 44, "w"], ["t", 452, 133, "× ?", "b", 30], ["ring", 194.0, 55.0, 80, 64], ["ring", 286.0, 129.0, 80, 64]]}],
-    ["The 7 in 7 is in the ones. How many places left is the 7 in 70?", {"k": "own", "marks": [["fill", 424, 112, 96, 44, "w"], ["t", 452, 133, "× ?", "b", 30], ["arrow", 306.0, 145.0, 256.0, 109.0, "r"], ["t", 234.0, 161.0, "?", "r", 20]]}],
-    ["The 7 is 1 place to the left, in the tens.", {"k": "own", "marks": [["fill", 424, 112, 96, 44, "w"], ["t", 452, 133, "× ?", "b", 30], ["arrow", 306.0, 145.0, 256.0, 109.0, "r"], ["t", 234.0, 161.0, "1 place", "r", 20]]}],
-    ["Now put 7 under 70. We drew 2. How many fit?", [{"k": "own", "marks": [["fill", 424, 112, 96, 44, "w"], ["t", 452, 133, "× ?", "b", 30]], "h": 150}, {"k": "bar", "rows": [{"parts": [[10, "70", "o"]]}, {"parts": [[1, "7", "g"], [1, "7", "g"], [8, "?", "w", "d"]]}]}]],
-    ["So write how many times 7 fits into 70.", [{"k": "own", "marks": [["fill", 424, 112, 96, 44, "w"], ["t", 452, 133, "× ?", "b", 30]], "h": 150}, {"k": "eq", "rows": ["70 = ? × 7"]}]]
-   ]
-  },
-  "fill": ["10", "10", "10"]
+  "answer": "10 × 80 = 800."
  },
  "youdo-10": {
   "asks": {"n": 4, "2": "The 2 in 200 is how many places to the left?"},

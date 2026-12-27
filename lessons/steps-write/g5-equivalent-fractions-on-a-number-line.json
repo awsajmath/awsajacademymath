@@ -46,23 +46,22 @@
   "answer": "63 ÷ 9 = 7."
  },
  "exit-1": {
-  "goal": "We find: 6/10 in its simplest form.",
+  "goal": "We find: the fraction at the point, in its simplest form.",
   "steps": [
-   "List the factors of 6: 1, 2, 3, 6.",
-   "List the factors of 10: 1, 2, 5, 10.",
-   "The biggest common factor is 2.",
-   "Divide the top and the bottom by 2: 6 ÷ 2 and 10 ÷ 2.",
+   "Count the equal parts from 0 to 1. There are 10.",
+   "The point is 6 parts from 0. It is 6/10.",
+   "6 and 10 can both be divided by 2.",
    "So 6 ÷ 2 = 3 and 10 ÷ 2 = 5. 6/10 = 3/5."
   ],
-  "why": "Dividing the numerator and the denominator by the same number keeps the same value.",
+  "why": "2 small parts make 1 bigger part. The point does not move. Only its name changes.",
   "say": [
-   "The biggest common factor is 2.",
-   "Divide top and bottom.",
-   "6/10 = 3/5."
+   "6 parts out of 10.",
+   "Divide both by 2.",
+   "Same point, simpler name."
   ],
-  "answer": "6/10 = 3/5 in its simplest form.",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
-  "keep": [{"k": "tab", "rows": [["6", "1", "2", "3", "", "6", ""], ["10", "", "", "", "", "", ""]], "first": true, "ring": []}, {"k": "tab", "rows": [["6", "1", "2", "3", "", "6", ""], ["10", "1", "2", "", "5", "", "10"]], "first": true, "ring": []}, {"k": "tab", "rows": [["6", "1", "2", "3", "", "6", ""], ["10", "1", "2", "", "5", "", "10"]], "first": true, "ring": [[0, 2], [1, 2]]}, [{"k": "own", "marks": [["t", 156.4, 33.5, "?", "o", 64], ["t", 156.4, 89.5, "?", "o", 64]], "h": 210}, {"k": "gk", "p": [["eq", "6 ÷ 2 = [?]", 38], ["eq", "10 ÷ 2 = [?]", 38]]}], [{"k": "own", "marks": [["t", 156.4, 33.5, "3", "b", 68], ["t", 156.4, 89.5, "5", "b", 68]], "h": 200}, {"k": "frac", "items": [[6, 10, "6/10", "b"], [3, 5, "3/5", "g"]]}]]
+  "answer": "6/10 = 3/5.",
+  "keep": [{"k": "frac", "items": [[0, 10, "", "b"]]}, {"k": "frac", "items": [[6, 10, "6/10", "b"]]}, [{"k": "frac", "items": [[6, 10, "6/10", "b"]]}, {"k": "gk", "p": [["eq", "6 ÷ 2 = [?]", 36], ["eq", "10 ÷ 2 = [?]", 36]]}], [{"k": "frac", "items": [[6, 10, "6/10", "b"], [3, 5, "3/5", "g"]]}, {"k": "gk", "p": [["eq", "6/10 = {b:3/5}", 36]]}]],
+  "pic": {"first": true, "see": []}
  },
  "pre-1": {
   "goal": "We find: the missing numerator in 1/3 = ?/9.",
@@ -467,37 +466,22 @@
   "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["1 4/6 = 1 ?/?"]}]]], "write": [[{"k": "own", "marks": [["dot", 510.6666666666667, 92, "r"], ["t", 505.9966666666667, 44, 1, "r", 26], ["t", 524.0666666666667, 27.44, 4, "r", 23], ["t", 524.0666666666667, 61.94, 6, "r", 23], ["line", 517.3966666666668, 44, 530.7366666666667, 44, "r"], ["t", 368.1, 122, "1", "k", 26], ["t", 415.7, 122, "2", "k", 26], ["t", 463.3, 122, "3", "k", 26], ["t", 510.9, 122, "4", "k", 26]]}, {"k": "eq", "rows": ["1 4/6 = 1 ?/?"]}], [{"k": "own", "marks": [["dot", 510.6666666666667, 92, "r"], ["t", 505.9966666666667, 44, 1, "r", 26], ["t", 524.0666666666667, 27.44, 4, "r", 23], ["t", 524.0666666666667, 61.94, 6, "r", 23], ["line", 517.3966666666668, 44, 530.7366666666667, 44, "r"], ["ring", 512.5, 12, 23, 30], ["ring", 512.5, 47, 23, 30]]}, {"k": "eq", "rows": ["1 4/6 = 1 ?/?"]}], [{"k": "own", "marks": [["dot", 510.6666666666667, 92, "r"], ["t", 505.9966666666667, 44, 1, "r", 26], ["t", 524.0666666666667, 27.44, 4, "r", 23], ["t", 524.0666666666667, 61.94, 6, "r", 23], ["line", 517.3966666666668, 44, 530.7366666666667, 44, "r"], ["t", 583, 26, "÷ 2 = 2", "k", 24], ["t", 583, 62, "÷ 2 = 3", "k", 24]]}, {"k": "eq", "rows": ["1 4/6 = 1 ?/?"]}], [{"k": "own", "marks": [["dot", 463.0, 92, "r"], ["t", 448.33, 44, 1, "r", 26], ["t", 466.4, 27.44, 3, "r", 23], ["t", 466.4, 61.94, 6, "r", 23], ["line", 459.72999999999996, 44, 473.07, 44, "r"], ["dot", 510.6666666666667, 92, "r"], ["t", 505.9966666666667, 44, 1, "r", 26], ["t", 524.0666666666667, 27.44, 4, "r", 23], ["t", 524.0666666666667, 61.94, 6, "r", 23], ["line", 517.3966666666668, 44, 530.7366666666667, 44, "r"]]}, {"k": "eq", "rows": ["1 4/6 = 1 2/3", "1 3/6 = 1 1/2"]}]]}
  },
  "wedo-2": {
-  "goal": "We find: the fraction at the end of each jump of 3/5.",
+  "goal": "We find: the fraction at the point, in its simplest form.",
   "steps": [
-   "Jump 1 ends at 3/5.",
-   "Jump 2: 3/5 + 3/5 = 6/5. 5/5 = 1, and 1/5 is left: 6/5 = 1 1/5.",
-   "Jump 3: add 3/5 again. 5/5 make 1. Count the fifths after 1.",
-   "So 6/5 + 3/5 = 9/5 = 1 4/5. The fractions are 3/5, 6/5 = 1 1/5 and 9/5 = 1 4/5."
+   "Count the equal parts from 0 to 1. There are 12.",
+   "The point is 10 parts from 0. It is 10/12.",
+   "10 and 12 can both be divided by 2.",
+   "So 10 ÷ 2 = 5 and 12 ÷ 2 = 6. 10/12 = 5/6."
   ],
-  "why": "The parts stay the same size. Only the number of parts goes up by 3.",
+  "why": "2 small parts make 1 bigger part. The point does not move. Only its name changes.",
   "say": [
-   "3 fifths, 6 fifths, 9 fifths.",
-   "5 fifths make 1.",
-   "Past 1, write a mixed number."
+   "10 parts out of 12.",
+   "Divide both by 2.",
+   "Same point, simpler name."
   ],
-  "answer": "The fractions are 3/5, 6/5 = 1 1/5 and 9/5 = 1 4/5.",
-  "pic": {
-   "fp": "1wtplrb",
-   "make": [
-    ["Take fifth pieces. 5 of them make 1 whole. Put down 3 pieces: 3/5.", {"k": "frac", "items": [[3, 5, "3/5"]]}],
-    ["Put down 3 more pieces. Fill the first whole. Then start the next whole.", {"k": "frac", "items": [[6, 5]]}],
-    ["Take 3 more pieces. Put them in the empty places. How many pieces are there now?", {"k": "bar", "rows": [{"lab": "so far", "parts": [[1, "1/5"], [1, "1/5"], [1, "1/5"], [1, "1/5"], [1, "1/5"], [1, "1/5"], [1, "", "w", "d"], [1, "", "w", "d"], [1, "", "w", "d"], [1, "", "w", "d"]], "under": [[0, 4, "1 whole"], [5, 9, "1 whole"]]}, {"lab": "3 more", "parts": [[1, "1/5", "g"], [1, "1/5", "g"], [1, "1/5", "g"]]}]}]
-   ],
-   "see": [
-    ["Look at the 3 jumps. Each jump is 3/5. The first jump starts at 0.", {"k": "own", "marks": [], "crop": [0, 10, 338, 206]}],
-    ["Count the equal parts from 0 to 1.", {"k": "own", "marks": [["t", 42.0, 174, "1", "b", 20], ["t", 70.0, 174, "2", "b", 20], ["t", 98.0, 174, "3", "b", 20], ["t", 70, 82.25, "?", "b", 28], ["t", 154, 82.25, "?", "b", 28], ["t", 238, 82.25, "?", "b", 28]], "crop": [0, 10, 338, 206]}],
-    ["There are 5. Write 5 at the bottom of each fraction.", {"k": "own", "marks": [["t", 42.0, 174, "1", "b", 20], ["t", 70.0, 174, "2", "b", 20], ["t", 98.0, 174, "3", "b", 20], ["t", 126.0, 174, "4", "b", 20], ["t", 154.0, 174, "5", "b", 20], ["t", 70, 82.25, "5", "b", 28], ["t", 154, 82.25, "5", "b", 28], ["t", 238, 82.25, "5", "b", 28]], "crop": [0, 10, 338, 206]}],
-    ["The first jump is 3 parts. The second jump is 3 more. Count on from 3.", {"k": "own", "marks": [["fill", 29.5, 140, 25.0, 16, "b"], ["fill", 57.5, 140, 25.0, 16, "b"], ["fill", 85.5, 140, 25.0, 16, "b"], ["fill", 113.5, 140, 25.0, 16, "o"], ["fill", 141.5, 140, 25.0, 16, "o"], ["fill", 169.5, 140, 25.0, 16, "o"], ["t", 70, 40.75, "?", "r", 28], ["t", 70, 82.25, "5", "b", 28], ["t", 154, 40.75, "?", "r", 28], ["t", 154, 82.25, "5", "b", 28], ["t", 238, 82.25, "5", "b", 28]], "crop": [0, 10, 338, 206]}],
-    ["Now do the third jump. Count the parts after 1. They tell the mixed number.", {"k": "own", "marks": [["fill", 29.5, 140, 25.0, 16, "b"], ["fill", 57.5, 140, 25.0, 16, "b"], ["fill", 85.5, 140, 25.0, 16, "b"], ["fill", 113.5, 140, 25.0, 16, "o"], ["fill", 141.5, 140, 25.0, 16, "o"], ["fill", 169.5, 140, 25.0, 16, "o"], ["fill", 197.5, 140, 25.0, 16, "g"], ["fill", 225.5, 140, 25.0, 16, "g"], ["fill", 253.5, 140, 25.0, 16, "g"], ["t", 182.0, 174, "1", "g", 20], ["t", 266.0, 174, "?", "r", 20], ["t", 70, 40.75, "?", "r", 28], ["t", 70, 82.25, "5", "b", 28], ["t", 154, 40.75, "?", "r", 28], ["t", 154, 82.25, "5", "b", 28], ["t", 238, 40.75, "?", "r", 28], ["t", 238, 82.25, "5", "b", 28]], "crop": [0, 10, 338, 206]}],
-    ["So write the fraction at the end of each jump. Past 1, write a mixed number or whole number too.", {"k": "own", "marks": [["t", 70, 40.75, "?", "r", 28], ["t", 70, 82.25, "5", "b", 28], ["t", 154, 40.75, "?", "r", 28], ["t", 154, 82.25, "5", "b", 28], ["t", 238, 40.75, "?", "r", 28], ["t", 238, 82.25, "5", "b", 28]], "crop": [0, 10, 338, 206]}]
-   ]
-  },
-  "fill": ["3", "6", "9"]
+  "answer": "10/12 = 5/6.",
+  "keep": [{"k": "frac", "items": [[0, 12, "", "b"]]}, {"k": "frac", "items": [[10, 12, "10/12", "b"]]}, [{"k": "frac", "items": [[10, 12, "10/12", "b"]]}, {"k": "gk", "p": [["eq", "10 ÷ 2 = [?]", 36], ["eq", "12 ÷ 2 = [?]", 36]]}], [{"k": "frac", "items": [[10, 12, "10/12", "b"], [5, 6, "5/6", "g"]]}, {"k": "gk", "p": [["eq", "10/12 = {b:5/6}", 36]]}]],
+  "pic": {"first": true, "see": []}
  },
  "youdo-5": {
   "goal": "We find: the fraction at the end of each jump of 2/3.",

@@ -75,11 +75,11 @@
   },
   {
    "n": 9,
-   "say": "Look at the gap between the two columns.",
-   "ask": "How many more chose chocolate?",
+   "say": "Read the table. Then shade up to the number.",
+   "ask": "What number do I shade up to for rice?",
    "look_for": {
-    "right": "9 − 7 = 2 more",
-    "mistake": "Writes 16, adding the columns."
+    "right": "rice 9 blocks, soup 4 blocks; 5 more",
+    "mistake": "Writes 13: adds the 2 columns."
    }
   },
   {
@@ -175,10 +175,10 @@
   {
    "n": 20,
    "say": "Show me what you learned today on your own.",
-   "ask": "How many more like yellow than red?",
+   "ask": "How many more like yellow? What do I shade up to for apple?",
    "look_for": {
-    "right": "1: 10 − 3 = 7 more · 2: 3",
-    "mistake": "Writes 13, adding the columns."
+    "right": "1: 10 − 3 = 7 more · 2: apple 6 blocks, banana 8 blocks",
+    "mistake": "Writes 13, adding the columns. Shades only 1 block for 6."
    }
   },
   {

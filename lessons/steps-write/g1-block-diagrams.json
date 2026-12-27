@@ -83,23 +83,23 @@
   "keep": [{"k": "own"}, {"k": "own"}, {"k": "gk", "p": [["bar", [["yellow", [[10, "10", "y"]]], ["red", [[3, "3", "r"]]]]]]}, {"k": "gk", "p": [["bar", [["yellow", [[10, "10", "y"]]], ["red", [[3, "3", "r"], [7, "?", "e"]]]]], ["eq", "10 − 3 = [?]", 38]]}, {"k": "gk", "p": [["bar", [["yellow", [[10, "10", "y"]]], ["red", [[3, "3", "r"], [7, "7", "e"]]]]], ["eq", "10 − 3 = {b:7}", 38]]}]
  },
  "exit-1": {
-  "asks": {"n": 4, "3": "How many blocks are shaded for mint?"},
-  "goal": "We find: how many children chose mint.",
+  "asks": {"n": 4, "2": "How high do we shade for banana?"},
+  "goal": "We find: how many blocks to shade for each fruit.",
   "steps": [
-   "Find the mint column.",
-   "Each shaded block is 1.",
-   "Count the shaded blocks in the mint column.",
-   "So there are 3 shaded blocks. 3 children chose mint."
+   "Read the table. Apple is 6.",
+   "Find 6 on the scale. Shade up to 6.",
+   "Banana is 8. Find 8 on the scale.",
+   "So shade 6 blocks for apple and 8 blocks for banana."
   ],
-  "why": "Each shaded block is 1, so we count the shaded blocks.",
+  "why": "1 block is 1 child.",
   "say": [
-   "Find the mint column.",
-   "Each block is 1.",
-   "3 children chose mint."
+   "Read the number.",
+   "Find it on the scale.",
+   "Shade up to it."
   ],
-  "answer": "3 children chose mint.",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the card's picture.",
-  "keep": [{"k": "own", "marks": [["ring", 146, 293, 88, 26]]}, {"k": "own", "marks": [["ring", 144, 261, 92, 22], ["t", 190, 272, "1 child", "k", 20]]}, {"k": "own", "marks": [["ring", 146, 293, 88, 26], ["t", 190, 272, "1", "k", 25], ["t", 190, 246, "2", "k", 25], ["t", 190, 220, "3", "k", 25]]}, {"k": "own", "marks": [["ring", 142, 207, 96, 78], ["t", 190, 185, "3 children", "b", 26]]}]
+  "answer": "Apple 6 blocks, banana 8 blocks.",
+  "keep": [{"k": "own", "marks": [["ring", 4, 56, 296, 48]]}, {"k": "own", "marks": [["ring", 358, 114, 28, 28], ["fill", 390, 129, 110, 156, "y"], ["line", 390, 129, 500, 129, "r"], ["t", 445, 144, "6", "r", 24]]}, {"k": "own", "marks": [["ring", 4, 108, 296, 48], ["ring", 358, 62, 28, 28], ["fill", 390, 129, 110, 156, "y"], ["line", 390, 129, 500, 129, "r"], ["t", 445, 144, "6", "r", 24]]}, {"k": "own", "marks": [["fill", 390, 129, 110, 156, "y"], ["line", 390, 129, 500, 129, "r"], ["t", 445, 144, "6", "r", 24], ["fill", 500, 77, 110, 208, "y"], ["line", 500, 77, 610, 77, "r"], ["t", 555, 92, "8", "r", 24]]}],
+  "pic": {"first": true, "see": []}
  },
  "ido-0": {
   "goal": "We find: how many children chose strawberry.",
@@ -118,22 +118,23 @@
   "answer": "7 children chose strawberry."
  },
  "ido-1": {
-  "goal": "We find: how many more chose chocolate than strawberry.",
+  "goal": "We find: the blocks to shade, and how many more chose rice.",
   "steps": [
-   "Find the chocolate column and the strawberry column. Each shaded block is 1.",
-   "Count the shaded blocks in each column.",
-   "Chocolate is 9 and strawberry is 7.",
-   "Subtract to find how many more.",
-   "So 9 − 7 = 2. 2 more chose chocolate than strawberry."
+   "Rice is 9. Find 9 on the scale. Draw a line.",
+   "Shade from the bottom up to 9.",
+   "Soup is 4. Shade up to 4.",
+   "Look at the gap between the 2 tops.",
+   "So 9 − 4 = 5. 5 more chose rice than soup."
   ],
-  "why": "The difference between the two numbers tells how many more.",
+  "why": "1 block is 1 child. The gap is the extra children.",
   "say": [
-   "Chocolate is 9.",
-   "Strawberry is 7.",
-   "9 − 7 = 2.",
-   "2 more chose chocolate than strawberry."
+   "Rice: shade 9.",
+   "Soup: shade 4.",
+   "9 − 4 = 5. 5 more."
   ],
-  "answer": "2 more chose chocolate than strawberry."
+  "answer": "Rice 9 blocks, soup 4 blocks. 9 − 4 = 5. 5 more chose rice.",
+  "keep": [{"k": "own", "marks": [["ring", 4, 56, 296, 48], ["ring", 358, 36, 28, 28], ["line", 390, 51, 500, 51, "r"]]}, {"k": "own", "marks": [["ring", 4, 56, 296, 48], ["fill", 390, 51, 110, 234, "y"], ["line", 390, 51, 500, 51, "r"], ["t", 445, 66, "9", "r", 24]]}, {"k": "own", "marks": [["ring", 4, 108, 296, 48], ["fill", 390, 51, 110, 234, "y"], ["line", 390, 51, 500, 51, "r"], ["t", 445, 66, "9", "r", 24], ["fill", 500, 181, 110, 104, "y"], ["line", 500, 181, 610, 181, "r"], ["t", 555, 196, "4", "r", 24]]}, {"k": "own", "marks": [["fill", 390, 51, 110, 234, "y"], ["line", 390, 51, 500, 51, "r"], ["t", 445, 66, "9", "r", 24], ["fill", 500, 181, 110, 104, "y"], ["line", 500, 181, 610, 181, "r"], ["t", 555, 196, "4", "r", 24], ["arrow", 555, 175, 555, 57, "b"], ["t", 585, 115, "?", "b", 30]]}, [{"k": "own", "marks": [["fill", 390, 51, 110, 234, "y"], ["line", 390, 51, 500, 51, "r"], ["t", 445, 66, "9", "r", 24], ["fill", 500, 181, 110, 104, "y"], ["line", 500, 181, 610, 181, "r"], ["t", 555, 196, "4", "r", 24], ["arrow", 555, 175, 555, 57, "b"], ["t", 585, 115, "5", "b", 30]]}, {"k": "gk", "p": [["eq", "9 − 4 = {b:5}", 38]]}]],
+  "pic": {"first": true, "see": []}
  },
  "warm-1": {
   "asks": {"n": 4, "1": "What is 5 and another gate?"},

@@ -84,11 +84,11 @@
   },
   {
    "n": 10,
-   "say": "More cubes means heavier.",
-   "ask": "Which balances more cubes?",
+   "say": "I look at the scale. Then I say how I know.",
+   "ask": "Which side is down?",
    "look_for": {
-    "right": "can",
-    "mistake": "Circles the cup because it is bigger."
+    "right": "heavier; its side is down",
+    "mistake": "Says it is heavier because it is bigger: uses size, not the scale."
    }
   },
   {
@@ -166,10 +166,10 @@
   {
    "n": 19,
    "say": "Show me what you learned today on your own.",
-   "ask": "Which side is down?",
+   "ask": "Is the cup side up or down?",
    "look_for": {
-    "right": "ball: its side is down",
-    "mistake": "Circles the apple because its side is up."
+    "right": "lighter; its side is up",
+    "mistake": "Circles lighter because the cup is small: uses size, not the scale."
    }
   },
   {

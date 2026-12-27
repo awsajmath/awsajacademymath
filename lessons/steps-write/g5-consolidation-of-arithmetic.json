@@ -320,23 +320,21 @@
   "answer": "342 × 6 = 2,052."
  },
  "ido-1": {
-  "goal": "We find: 2,345 + 1,786.",
+  "goal": "We find: 972 ÷ 4.",
   "steps": [
-   "Write 2,345 and 1,786 in columns, ones under ones.",
-   "Ones: 5 + 6 = 11. Write 1. Exchange 10 ones for 1 ten: a small 1 under the tens.",
-   "Tens: 4 + 8 + the exchanged 1 = 13. Write 3. Exchange 10 tens for 1 hundred.",
-   "Hundreds: 3 + 7 + the exchanged 1 = 11. Write 1. Exchange 10 hundreds for 1 thousand.",
-   "Thousands: 2 + 1 + the exchanged 1 = 4. Write 4.",
-   "So 2,345 + 1,786 = 4,131."
+   "Write 972 under the division bar and 4 in front.",
+   "Hundreds: 9 ÷ 4 = 2 r 1. Write 2 above. Exchange: 1 small before the next digit.",
+   "Tens: 17 ÷ 4 = 4 r 1. Write 4 above. Exchange: 1 small before the next digit.",
+   "Ones: 12 ÷ 4 = 3. Write 3 above.",
+   "So 972 ÷ 4 = 243."
   ],
-  "why": "10 in one column makes 1 in the next column. We exchange.",
+  "why": "We divide each place from the left. What is left is exchanged into the next place. Check: 243 × 4 = 972.",
   "say": [
-   "Line up the ones.",
-   "Start with the ones.",
-   "10 or more: exchange 10 for 1.",
-   "2,345 + 1,786 = 4,131."
+   "Divide from the left.",
+   "Write what is left small.",
+   "972 ÷ 4 = 243."
   ],
-  "answer": "2,345 + 1,786 = 4,131."
+  "answer": "972 ÷ 4 = 243."
  },
  "wedo-1": {
   "goal": "We find: 7.5 − 2.38.",
@@ -479,22 +477,20 @@
   "makePics": [-1, -1, {"k": "area", "w": [50, 6], "h": [20, 4], "cells": [["10 flats", "12 rods"], ["20 rods", "24 cubes"]]}, {"k": "tab", "head": ["", "flats", "rods", "cubes"], "rows": [["count", "10", "32", "24"], ["exchange cubes", "10", "34", "4"], ["exchange rods", "13", "?", "4"]], "first": true}]
  },
  "youdo-4": {
-  "goal": "We find: 2/5 + 1/5.",
+  "goal": "We find: 64 × 35.",
   "steps": [
-   "Draw a bar in 5 equal parts. Shade 2 fifths in orange.",
-   "Shade 1 fifth more in green, next to the orange parts.",
-   "The parts are all fifths. Add the numerators. The denominator stays 5.",
-   "So 2 + 1 = 3: 2/5 + 1/5 = 3/5."
+   "35 is 3 tens and 5 ones.",
+   "Multiply by the ones: 64 × 5 = 320.",
+   "Multiply by the tens: 64 × 30 = 1,920.",
+   "So 320 + 1,920 = 2,240. 64 × 35 = 2,240."
   ],
-  "why": "The parts are all fifths. We count them, and the denominator stays 5.",
+  "why": "35 groups of 64 is 5 groups of 64 and 30 groups of 64.",
   "say": [
-   "Fifths stay fifths.",
-   "I add the numerators.",
-   "The denominator stays 5."
+   "64 × 5 = 320.",
+   "64 × 30 = 1,920.",
+   "Add the 2 rows: 2,240."
   ],
-  "answer": "3/5",
-  "keep": [{"k": "bar", "rows": [{"parts": [[1, null, "o"], [1, null, "o"], [1, null, "w"], [1, null, "w"], [1, null, "w"]], "under": [[0, 1, "2/5"]]}]}, {"k": "bar", "rows": [{"parts": [[1, null, "o"], [1, null, "o"], [1, null, "g"], [1, null, "w"], [1, null, "w"]], "under": [[0, 1, "2/5"], [2, 2, "1/5"]]}]}, {"k": "bar", "rows": [{"parts": [[1, null, "o"], [1, null, "o"], [1, null, "g"], [1, null, "w"], [1, null, "w"]], "under": [[0, 2, "?"]]}]}, {"k": "bar", "rows": [{"parts": [[1, null, "o"], [1, null, "o"], [1, null, "g"], [1, null, "w"], [1, null, "w"]], "under": [[0, 2, "3/5"]]}]}],
-  "seePics": [{"k": "bar", "rows": [{"parts": [[1, null, "o"], [1, null, "o"], [1, null, "w"], [1, null, "w"], [1, null, "w"]], "under": [[0, 1, "2/5"]]}]}, {"k": "bar", "rows": [{"parts": [[1, null, "o"], [1, null, "o"], [1, null, "g"], [1, null, "w"], [1, null, "w"]], "under": [[0, 1, "2/5"], [2, 2, "1/5"]]}]}, {"k": "bar", "rows": [{"parts": [[1, null, "o"], [1, null, "o"], [1, null, "g"], [1, null, "w"], [1, null, "w"]], "under": [[0, 2, "?"]]}]}]
+  "answer": "64 × 35 = 2,240."
  },
  "wedo-3": {
   "goal": "We find: the best estimate of 49 × 31.",
@@ -582,19 +578,21 @@
   "pic": {"first": true, "make": [["Make a row of 9 counters. Take away 4. This is 9 − 4.", {"k": "arr", "r": 1, "c": 9, "on": 5}], ["× 6 means 6 of these rows. Make 6 rows of 5.", {"k": "arr", "r": 6, "c": 5}], ["Count all the counters by 5s.", {"k": "eq", "rows": ["5 × 6 = ?"]}]], "see": [["Circle the parentheses. Do this part first: 9 − 4 = 5.", {"k": "eq", "rows": ["(9 − 4) × 6"]}], ["Write 5 in place of (9 − 4).", {"k": "eq", "rows": ["(9 − 4) × 6", "5 × 6"]}], ["So draw a bar with 6 parts of 5. Write the value.", [{"k": "bar", "rows": [{"n": [6, 5, "5", "o"], "top": "?"}]}, {"k": "eq", "rows": ["5 × 6 = ?"]}]]], "write": [{"k": "eq", "rows": ["(9 − 4) × 6"]}, {"k": "eq", "rows": ["(9 − 4) × 6", "5 × 6"]}, [{"k": "bar", "rows": [{"n": [6, 5, "5", "o"], "top": "?"}]}, {"k": "eq", "rows": ["5 × 6 = ?"]}]]}
  },
  "youdo-12": {
-  "goal": "We find: 64 × 35.",
+  "goal": "We find: 2/5 + 1/5.",
   "steps": [
-   "35 is 3 tens and 5 ones.",
-   "Multiply by the ones: 64 × 5 = 320.",
-   "Multiply by the tens: 64 × 30 = 1,920.",
-   "So 320 + 1,920 = 2,240. 64 × 35 = 2,240."
+   "Draw a bar in 5 equal parts. Shade 2 fifths in orange.",
+   "Shade 1 fifth more in green, next to the orange parts.",
+   "The parts are all fifths. Add the numerators. The denominator stays 5.",
+   "So 2 + 1 = 3: 2/5 + 1/5 = 3/5."
   ],
-  "why": "35 groups of 64 is 5 groups of 64 and 30 groups of 64.",
+  "why": "The parts are all fifths. We count them, and the denominator stays 5.",
   "say": [
-   "64 × 5 = 320.",
-   "64 × 30 = 1,920.",
-   "Add the 2 rows: 2,240."
+   "Fifths stay fifths.",
+   "I add the numerators.",
+   "The denominator stays 5."
   ],
-  "answer": "64 × 35 = 2,240."
+  "answer": "3/5",
+  "keep": [{"k": "bar", "rows": [{"parts": [[1, null, "o"], [1, null, "o"], [1, null, "w"], [1, null, "w"], [1, null, "w"]], "under": [[0, 1, "2/5"]]}]}, {"k": "bar", "rows": [{"parts": [[1, null, "o"], [1, null, "o"], [1, null, "g"], [1, null, "w"], [1, null, "w"]], "under": [[0, 1, "2/5"], [2, 2, "1/5"]]}]}, {"k": "bar", "rows": [{"parts": [[1, null, "o"], [1, null, "o"], [1, null, "g"], [1, null, "w"], [1, null, "w"]], "under": [[0, 2, "?"]]}]}, {"k": "bar", "rows": [{"parts": [[1, null, "o"], [1, null, "o"], [1, null, "g"], [1, null, "w"], [1, null, "w"]], "under": [[0, 2, "3/5"]]}]}],
+  "seePics": [{"k": "bar", "rows": [{"parts": [[1, null, "o"], [1, null, "o"], [1, null, "w"], [1, null, "w"], [1, null, "w"]], "under": [[0, 1, "2/5"]]}]}, {"k": "bar", "rows": [{"parts": [[1, null, "o"], [1, null, "o"], [1, null, "g"], [1, null, "w"], [1, null, "w"]], "under": [[0, 1, "2/5"], [2, 2, "1/5"]]}]}, {"k": "bar", "rows": [{"parts": [[1, null, "o"], [1, null, "o"], [1, null, "g"], [1, null, "w"], [1, null, "w"]], "under": [[0, 2, "?"]]}]}]
  }
 }

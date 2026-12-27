@@ -30,21 +30,22 @@
   "answer": "9 × 8 = 72."
  },
  "ido-2": {
-  "goal": "We find: 3.6 ÷ 0.4. We make the divisor a whole number.",
+  "goal": "We find: 3.6 ÷ 0.4, then 0.36 ÷ 0.04.",
   "steps": [
-   "The divisor is 0.4. Multiply it by 10 to make a whole number: 4.",
-   "Multiply 3.6 by 10 too: 36.",
-   "Both numbers are 10 times bigger. The number of groups stays the same.",
-   "Divide the new whole numbers: 36 ÷ 4.",
-   "So 36 ÷ 4 = 9, and 3.6 ÷ 0.4 = 9."
+   "The divisor 0.4 is in tenths. Multiply both numbers by 10: 36 ÷ 4.",
+   "36 ÷ 4 = 9, so 3.6 ÷ 0.4 = 9.",
+   "The divisor 0.04 is in hundredths. Multiply both numbers by 100: 36 ÷ 4.",
+   "So 3.6 ÷ 0.4 = 9 and 0.36 ÷ 0.04 = 9."
   ],
-  "why": "Both numbers are 10 times bigger, so the number of groups does not change.",
+  "why": "Both numbers get bigger the same way, so the number of groups does not change.",
   "say": [
-   "I multiply both by 10.",
-   "Now I divide 36 by 4.",
-   "3.6 ÷ 0.4 = 9."
+   "Tenths: × 10 both.",
+   "Hundredths: × 100 both.",
+   "The answer is 9 each time."
   ],
-  "answer": "3.6 ÷ 0.4 = 36 ÷ 4 = 9."
+  "answer": "3.6 ÷ 0.4 = 9 and 0.36 ÷ 0.04 = 9.",
+  "keep": [{"k": "pv", "cols": "T O . t", "rows": [["3.6", "3.6"], ["× 10", "36"], ["0.4", "0.4"], ["× 10", "4"]]}, [{"k": "line", "lo": 0, "hi": 36, "step": 4, "jumps": [[0, 4, "1"], [4, 8, "2"], [8, 12, "3"], [12, 16, "4"], [16, 20, "5"], [20, 24, "6"], [24, 28, "7"], [28, 32, "8"], [32, 36, "9"]]}, {"k": "eq", "rows": ["36 ÷ 4 = 9"], "size": 34}], {"k": "pv", "cols": "T O . t h", "rows": [["0.36", "0.36"], ["× 100", "36"], ["0.04", "0.04"], ["× 100", "4"]]}, {"k": "gk", "p": [["eq", "3.6 ÷ 0.4 = 36 ÷ 4 = {b:9}", 36], ["eq", "0.36 ÷ 0.04 = 36 ÷ 4 = {b:9}", 36]]}],
+  "pic": {"first": true, "see": []}
  },
  "pre-1": {
   "goal": "We find: 0.6 × 10 = ?",

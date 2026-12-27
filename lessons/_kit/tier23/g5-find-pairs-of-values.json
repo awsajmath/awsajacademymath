@@ -26,6 +26,8 @@
   "9922301311": "Give the first step: 2 × 6 = 12 is written. Student adds 6 and checks if 2 and 6 are odd.",
   "70eaaf6b95": "Give the first step: e = 6, f = 0 is written. Student does e = 7, 8.",
   "7bd02993ec": "Show 2 answers: 1 that works and 1 that does not. Ask, which one works? Then find 1 more.",
-  "b0fc0cac66": "Show 2 answers: 1 that works and 1 that does not. Ask, which one works? Then find 1 more."
+  "b0fc0cac66": "Show 2 answers: 1 that works and 1 that does not. Ask, which one works? Then find 1 more.",
+  "84fb43f62c": "Prerequisite first: the factor pairs of 6 (1 × 6, 2 × 3). Then 15.",
+  "3f6f811a65": "Exit: no change to the task. Read it aloud; answer by pointing or saying."
  }
 }

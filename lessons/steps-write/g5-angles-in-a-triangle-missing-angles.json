@@ -14,22 +14,26 @@
   "answer": "8 × 6 = 48."
  },
  "exit-0": {
-  "boxes": ["62", "line"],
-  "goal": "We find: angle d on the straight line and the reason.",
+  "boxes": [
+   "65",
+   "60"
+  ],
+  "goal": "We find: b, then c, and the reason for c.",
   "steps": [
-   "118° and d are on a straight line.",
-   "A straight line is 180°.",
-   "Take 118° from 180°.",
-   "So 180° − 118° = 62°. d = 62° because angles on a straight line add to 180°."
+   "b and 115° are on a straight line. They add to 180°.",
+   "180 − 115 = 65. b = 65°. Write it in the triangle.",
+   "Now we know 2 angles of the triangle: 55 + 65 = 120.",
+   "So 180 − 120 = 60. c = 60°. Circle triangle: its angles add to 180°."
   ],
-  "why": "The angles on a straight line make a half turn, 180°. Check: all the angles add to 180°.",
+  "why": "A straight line is 180°. The 3 angles of a triangle make 180° too.",
   "say": [
-   "Angles on a line make 180°.",
-   "180° − 118° = 62°."
+   "b is on the straight line.",
+   "180 − 115 = 65.",
+   "180 − 120 = 60."
   ],
-  "answer": "d = 62° because angles on a straight line add to 180°.",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
-  "keep": [{"k": "own"}, {"k": "bar", "rows": [{"parts": [[180, "180°", "y"]]}]}, [{"k": "bar", "rows": [{"parts": [[118, "118°", "b"], [62, "d", "y"]], "top": "180°"}]}, {"k": "eq", "rows": ["180° − 118° = ?"]}], [{"k": "bar", "rows": [{"parts": [[118, "118°", "b"], [62, "62°", "y"]], "top": "180°"}]}, {"k": "eq", "rows": ["180° − 118° = 62°"]}]]
+  "answer": "b = 65° (straight line) and c = 60° (triangle).",
+  "keep": [[{"k": "own", "marks": [], "h": 230}, {"k": "bar", "rows": [{"parts": [[115, "115°", "o"], [65, "b", "g"]], "top": "180° (straight line)"}]}], [{"k": "own", "marks": [], "h": 230}, {"k": "bar", "rows": [{"parts": [[115, "115°", "o"], [65, "65°", "g"]], "top": "180° (straight line)"}]}], [{"k": "own", "marks": [], "h": 230}, {"k": "bar", "rows": [{"parts": [[55, "55°", "b"], [65, "65°", "g"], [60, "c", "p"]], "top": "180° (triangle)"}]}], [{"k": "own", "marks": [], "h": 230}, {"k": "bar", "rows": [{"parts": [[55, "55°", "b"], [65, "65°", "g"], [60, "60°", "p"]], "top": "180° (triangle)"}]}]],
+  "pic": {"first": true, "see": []}
  },
  "pre-0": {
   "goal": "We find: angle d.",
@@ -189,37 +193,26 @@
   "fill": ["50°", "70°"]
  },
  "ido-2": {
-  "goal": "We find: b first, then c.",
+  "boxes": [
+   "40",
+   "50"
+  ],
+  "goal": "We find: b, then c, and the reason for c.",
   "steps": [
-   "b is on a straight line with 140°. The 2 angles make 180°.",
-   "Take 140 away from 180 to find b. Write b in the triangle.",
-   "The 3 angles of the triangle make 180°. Take 90 and b away from 180 to find c.",
-   "So b = 180 − 140 = 40° and c = 180 − 90 − 40 = 50°."
+   "b and 140° are on a straight line. They add to 180°.",
+   "180 − 140 = 40. b = 40°. Write it in the triangle.",
+   "Now we know 2 angles of the triangle: 90 + 40 = 130.",
+   "So 180 − 130 = 50. c = 50°. Circle triangle: its angles add to 180°."
   ],
   "why": "A straight line is 180°. The 3 angles of a triangle make 180° too.",
   "say": [
    "b is on the straight line.",
-   "180 minus 140 is 40.",
-   "180 minus 130 is 50."
+   "180 − 140 = 40.",
+   "180 − 130 = 50."
   ],
   "answer": "b = 40° (straight line) and c = 50° (triangle).",
-  "pic": {
-   "fp": "q95rkt",
-   "make": [
-    ["Put a protractor on the straight line. Turn from 0° to 140°.", {"k": "angle", "parts": [[140, "140°", "o"]], "turn": 180, "prot": true}],
-    ["Keep turning to the end of the line, 180°. This last part is b. Count on from 140.", {"k": "angle", "parts": [[140, "140°", "o"], [40, "b", "g"]], "turn": 180, "prot": true}],
-    ["Cut out a paper triangle like this. Its corners are 90°, b and c.", {"k": "own", "marks": [["path", "M26,328.1 L78.0,328.1 A52,52 0 0 0 26.0,276.1 Z", "o"], ["path", "M386,328.1 L346.2,294.7 A52,52 0 0 0 334.0,328.1 Z", "g"], ["path", "M26,26 L26.0,78.0 A52,52 0 0 0 65.8,59.4 Z", "p"]]}],
-    ["Tear off the corners. Put 90° and b on a straight edge. Corner c fills the gap.", {"k": "angle", "parts": [[90, "90°", "o"], [40, "b", "g"], [50, "c = ?", "p"]], "turn": 180}]
-   ],
-   "see": [
-    ["Look at b. It sits on a straight line next to 140°.", {"k": "own", "marks": [["path", "M386,328.1 L446.0,328.1 A60,60 0 0 0 340.0,289.5 Z", "o"], ["path", "M386,328.1 L346.2,294.7 A52,52 0 0 0 334.0,328.1 Z", "g"]]}],
-    ["Draw a bar for the straight line: 180°. One part is 140°. The other part is b.", [{"k": "own", "marks": [["path", "M386,328.1 L446.0,328.1 A60,60 0 0 0 340.0,289.5 Z", "o"], ["path", "M386,328.1 L346.2,294.7 A52,52 0 0 0 334.0,328.1 Z", "g"]], "h": 170}, {"k": "bar", "rows": [{"parts": [[140, "140°", "o"], [40, "b = ?", "g"]], "top": "180° (straight line)"}]}]],
-    ["Now look inside the triangle. The angles are 90° (the square corner), b and c.", {"k": "own", "marks": [["path", "M26,328.1 L78.0,328.1 A52,52 0 0 0 26.0,276.1 Z", "o"], ["path", "M386,328.1 L346.2,294.7 A52,52 0 0 0 334.0,328.1 Z", "g"], ["path", "M26,26 L26.0,78.0 A52,52 0 0 0 65.8,59.4 Z", "p"]]}],
-    ["Draw a bar for the triangle: 180° too. The parts are 90°, b and c.", [{"k": "own", "marks": [["path", "M26,328.1 L78.0,328.1 A52,52 0 0 0 26.0,276.1 Z", "o"], ["path", "M386,328.1 L346.2,294.7 A52,52 0 0 0 334.0,328.1 Z", "g"], ["path", "M26,26 L26.0,78.0 A52,52 0 0 0 65.8,59.4 Z", "p"]], "h": 170}, {"k": "bar", "rows": [{"parts": [[90, "90°", "o"], [40, "b", "g"], [50, "c = ?", "p"]], "top": "180° (triangle)"}]}]],
-    ["So find b first. Then take both known angles away from 180 to find c.", [{"k": "own", "marks": [["path", "M386,328.1 L446.0,328.1 A60,60 0 0 0 340.0,289.5 Z", "o"], ["path", "M386,328.1 L346.2,294.7 A52,52 0 0 0 334.0,328.1 Z", "g"], ["path", "M26,328.1 L78.0,328.1 A52,52 0 0 0 26.0,276.1 Z", "o"], ["path", "M26,26 L26.0,78.0 A52,52 0 0 0 65.8,59.4 Z", "p"]], "h": 170}, {"k": "bar", "rows": [{"parts": [[140, "140°", "o"], [40, "b = ?", "g"]], "top": "180° (straight line)"}, {"parts": [[90, "90°", "o"], [40, "b", "g"], [50, "c = ?", "p"]], "top": "180° (triangle)"}]}]]
-   ]
-  },
-  "fill": ["40°", "50°"]
+  "keep": [[{"k": "own", "marks": [], "h": 230}, {"k": "bar", "rows": [{"parts": [[140, "140°", "o"], [40, "b", "g"]], "top": "180° (straight line)"}]}], [{"k": "own", "marks": [], "h": 230}, {"k": "bar", "rows": [{"parts": [[140, "140°", "o"], [40, "40°", "g"]], "top": "180° (straight line)"}]}], [{"k": "own", "marks": [], "h": 230}, {"k": "bar", "rows": [{"parts": [[90, "90°", "b"], [40, "40°", "g"], [50, "c", "p"]], "top": "180° (triangle)"}]}], [{"k": "own", "marks": [], "h": 230}, {"k": "bar", "rows": [{"parts": [[90, "90°", "b"], [40, "40°", "g"], [50, "50°", "p"]], "top": "180° (triangle)"}]}]],
+  "pic": {"first": true, "see": []}
  },
  "wedo-1": {
   "goal": "We find: b first, then c.",

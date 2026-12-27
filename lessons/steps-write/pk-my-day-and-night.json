@@ -238,28 +238,21 @@
   }
  },
  "wedo-2": {
-  "goal": "We find: how many sleeps until the party.",
+  "goal": "We say: what I do in the day and at night.",
   "steps": [
-   "Look. 1 cube is 1 sleep.",
-   "Touch each cube. Count. How many sleeps?",
-   "So there are 3 sleeps until the party."
+   "Look at the sun. It is day. What do I do?",
+   "In the day, I play. Now look at the moon.",
+   "It is night. What do I do?",
+   "So I play in the day. I read at night."
   ],
-  "why": "Each sleep is 1 night. Take away 1 cube each morning.",
+  "why": "The sun is up in the day. We see the moon at night.",
   "say": [
-   "1, 2, 3.",
-   "3 sleeps until the party."
+   "In the day, I play.",
+   "At night, I read a story."
   ],
-  "answer": "There are 3 sleeps until the party.",
-  "pic": {
-   "fp": "1dk6t3d",
-   "first": true,
-   "see": [],
-   "write": [
-    {"k": "own", "crop": [-8, -8, 434, 144], "marks": [["fill", 300, 92, 120, 40, "w"]]},
-    {"k": "own", "crop": [-8, -8, 434, 144], "marks": [["fill", 300, 92, 120, 40, "w"], ["t", 361, 109, "?", "k", 30], ["t", 41, 64, "1", "k", 38], ["t", 127, 64, "2", "k", 38], ["t", 213, 64, "?", "k", 38]]},
-    {"k": "own", "crop": [-8, -8, 434, 144], "marks": [["t", 41, 64, "1", "k", 38], ["t", 127, 64, "2", "k", 38], ["t", 213, 64, "3", "b", 46]]}
-   ]
-  }
+  "answer": "In the day, I play. At night, I read a story.",
+  "pic": {"first": true, "see": []},
+  "keep": [{"k": "own", "marks": [["ring", 158, 7, 54, 54]], "crop": [-8, -8, 506, 203]}, {"k": "own", "marks": [["ring", -3, -4, 226, 195, "b"], ["ring", 425, 11, 52, 52]], "crop": [-8, -8, 506, 203]}, {"k": "own", "marks": [["ring", 267, -4, 226, 195]], "crop": [-8, -8, 506, 203]}, {"k": "own", "marks": [["ring", -3, -4, 226, 195, "b"], ["ring", 267, -4, 226, 195, "b"]], "crop": [-8, -8, 506, 203]}]
  },
  "youdo-0": {
   "goal": "We find: what we do at night.",
@@ -336,28 +329,21 @@
   }
  },
  "exit-0": {
-  "goal": "We find: what we do at night.",
+  "goal": "We find: what we do at night and in the day.",
   "steps": [
    "Look at the 4 pictures.",
-   "Touch each one. Day or night?",
-   "So pajamas and sleep are night. Circle them."
+   "Night is dark. Circle pajamas and bed.",
+   "2 are left. When do we do them?",
+   "So we go to school and eat in the day."
   ],
-  "why": "Night is dark. We put on pajamas and sleep.",
+  "why": "We sleep when it is dark. We go to school when it is light.",
   "say": [
-   "Pajamas and sleep: night.",
+   "Pajamas and bed: night.",
    "School and breakfast: day."
   ],
-  "answer": "We put on pajamas and sleep at night.",
-  "pic": {
-   "fp": "kifjk8",
-   "first": true,
-   "see": [],
-   "write": [
-    {"k": "own", "crop": [-8, -8, 994, 161]},
-    {"k": "own", "crop": [-8, -8, 994, 161], "marks": [["path", "M71.0 -3h145a14 14 0 0 1 14 14v123a14 14 0 0 1 -14 14h-145a14 14 0 0 1 -14 -14v-123a14 14 0 0 1 14 -14Z", "y"], ["path", "M321.4 -3h145a14 14 0 0 1 14 14v123a14 14 0 0 1 -14 14h-145a14 14 0 0 1 -14 -14v-123a14 14 0 0 1 14 -14Z", "y"], ["path", "M571.8 -3h145a14 14 0 0 1 14 14v123a14 14 0 0 1 -14 14h-145a14 14 0 0 1 -14 -14v-123a14 14 0 0 1 14 -14Z", "y"], ["path", "M822.2 -3h145a14 14 0 0 1 14 14v123a14 14 0 0 1 -14 14h-145a14 14 0 0 1 -14 -14v-123a14 14 0 0 1 14 -14Z", "y"]]},
-    {"k": "own", "crop": [-8, -8, 994, 161], "marks": [["path", "M71.0 -3h145a14 14 0 0 1 14 14v123a14 14 0 0 1 -14 14h-145a14 14 0 0 1 -14 -14v-123a14 14 0 0 1 14 -14Z", "b"], ["path", "M571.8 -3h145a14 14 0 0 1 14 14v123a14 14 0 0 1 -14 14h-145a14 14 0 0 1 -14 -14v-123a14 14 0 0 1 14 -14Z", "b"]]}
-   ]
-  }
+  "answer": "Night: the pajamas and the bed. Day: school and breakfast.",
+  "pic": {"first": true, "see": []},
+  "keep": [{"k": "own", "marks": [], "crop": [-8, -9, 995.2, 205.4]}, {"k": "own", "marks": [["ring", 55.0, -5, 177, 155, "b"], ["ring", 555.8, -5, 177, 155, "b"]], "crop": [-8, -9, 995.2, 205.4]}, {"k": "own", "marks": [["ring", 55.0, -5, 177, 155, "b"], ["ring", 555.8, -5, 177, 155, "b"], ["ring", 305.4, -5, 177, 155], ["ring", 806.2, -5, 177, 155]], "crop": [-8, -9, 995.2, 205.4]}, {"k": "own", "marks": [["ring", 55.0, -5, 177, 155, "b"], ["ring", 555.8, -5, 177, 155, "b"], ["t", 394, 176, "day", "r", 34], ["t", 895, 176, "day", "r", 34]], "crop": [-8, -9, 995.2, 205.4]}]
  },
  "youdo-3": {
   "goal": "We find: one that works.",

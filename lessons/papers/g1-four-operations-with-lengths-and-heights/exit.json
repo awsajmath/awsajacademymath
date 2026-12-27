@@ -21,24 +21,24 @@
   {
    "id": "G1_Four_operations_with_lengths_and_heights-exit-1",
    "n": 1,
-   "prompt": "A ribbon is 45 cm. Another is 30 cm. Find the length altogether.",
-   "kind": "number",
-   "answer_line": "45 + 30 = ___ cm",
-   "read_aloud": "Say: \"A ribbon is 45 cm. Another is 30 cm. Find the length altogether.\"",
+   "prompt": "1. How long are the ribbons altogether? 2. How much longer is A?",
+   "kind": "text",
+   "answer_line": "1. ⟦90⟧ cm\n2. ⟦50⟧ cm",
+   "read_aloud": "Say: \"1. How long are the ribbons altogether? 2. How much longer is A?\" Point to the picture.",
    "ccss": "1.MD.A.1, 2.MD.B.5",
    "source_lesson": {
     "title": "Four operations with lengths and heights",
     "url": "lessons/g1-four-operations-with-lengths-and-heights/",
     "problem": "Exit 1"
    },
-   "answer": "75 cm",
-   "answer_full": "75 cm",
-   "work": "<p class=\"frame\">45 + 30 = <span class=\"box\"></span> cm</p>",
-   "boxes": 2,
+   "answer": "1. 90 cm  2. 50 cm",
+   "answer_full": "1. 90 cm  2. 50 cm",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 410 122\" width=\"410\" height=\"122\"><text x=\"16\" y=\"38\" font-family=\"Andika, sans-serif\" font-size=\"28\" font-weight=\"700\" text-anchor=\"middle\">A</text><rect x=\"38\" y=\"4\" width=\"350\" height=\"48\" fill=\"#f6c9c4\" stroke=\"#222\" stroke-width=\"2.4\"/><text x=\"213.0\" y=\"37\" font-family=\"Andika, sans-serif\" font-size=\"26\" text-anchor=\"middle\">70 cm</text><text x=\"16\" y=\"102\" font-family=\"Andika, sans-serif\" font-size=\"28\" font-weight=\"700\" text-anchor=\"middle\">B</text><rect x=\"38\" y=\"68\" width=\"100\" height=\"48\" fill=\"#cfe3f7\" stroke=\"#222\" stroke-width=\"2.4\"/><text x=\"88.0\" y=\"101\" font-family=\"Andika, sans-serif\" font-size=\"26\" text-anchor=\"middle\">20 cm</text></svg>",
+   "work": "<p class=\"frame\">1. <span class=\"box\" data-an=\"90\"></span> cm</p><p class=\"frame\">2. <span class=\"box\" data-an=\"50\"></span> cm</p>",
    "teacher": {
-    "introduce": "In this problem we find the length altogether.",
-    "ell": "Read the prompt aloud once.",
-    "tier2": "No help: this is the check."
+    "introduce": "In this problem we add 2 lengths, then we subtract.",
+    "ell": "Students say: “*Altogether* means add. / 70 + 20 = [90] cm. | *How much longer* / means subtract. / 70 − 20 = [50] cm.”",
+    "tier2": "First 7 + 2 and 7 − 2. Then 7 tens and 2 tens."
    }
   },
   {

@@ -166,10 +166,10 @@
   {
    "n": 19,
    "say": "Show me what you learned today on your own.",
-   "ask": "How many counters in all?",
+   "ask": "What do the rows show? What do the columns show?",
    "look_for": {
-    "right": "18 · 3 × 6 = 18",
-    "mistake": "Writes 3 + 6 = 9, adding rows and the row size."
+    "right": "6 + 6 + 6 = 18 · 6 × 3 = 18",
+    "mistake": "Writes 3 × 3 = 9: counts the rows, not the columns."
    }
   },
   {

@@ -93,11 +93,11 @@
   },
   {
    "n": 11,
-   "say": "Read the hour the hand has passed.",
-   "ask": "Which hour has the hour hand just passed?",
+   "say": "The long hand is on 9. Is it past or to?",
+   "ask": "Which hour comes next?",
    "look_for": {
-    "right": "8",
-    "mistake": "Says quarter past 9."
+    "right": "quarter to 8",
+    "mistake": "Writes 7: gives the hour it has passed."
    }
   },
   {
@@ -166,10 +166,10 @@
   {
    "n": 19,
    "say": "Show me what you learned today on your own.",
-   "ask": "Where is the minute hand at quarter past?",
+   "ask": "Where is the long hand at quarter past? At quarter to?",
    "look_for": {
-    "right": "minute hand to 3; hour hand just past 12",
-    "mistake": "Draws the minute hand on 12."
+    "right": "A: quarter past 10 · B: long hand to 9, short hand nearly at 3",
+    "mistake": "Draws the long hand on 3 for quarter to: shows quarter past."
    }
   },
   {

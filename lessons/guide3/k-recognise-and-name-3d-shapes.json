@@ -75,11 +75,11 @@
   },
   {
    "n": 9,
-   "say": "Let's match shapes to objects.",
-   "ask": "Which shape matches each object?",
+   "say": "I say the name. Then I find the thing.",
+   "ask": "What is the name of this shape?",
    "look_for": {
-    "right": "sphere to ball, cylinder to can, rectangular prism to box",
-    "mistake": "Matches the cylinder to the ball: both have a curved surface."
+    "right": "cylinder to can, rectangular prism to box, cone to hat, pyramid to tent",
+    "mistake": "Matches the cone to the tent: both have a point."
    }
   },
   {
@@ -175,10 +175,10 @@
   {
    "n": 20,
    "say": "Show me what you learned today.",
-   "ask": "Which one is the cylinder?",
+   "ask": "Which one is the cone? Which one is the pyramid?",
    "look_for": {
-    "right": "B",
-    "mistake": "Circles C, the cone: both have a round face."
+    "right": "cone: B · pyramid: D",
+    "mistake": "Circles A for the cone: a cylinder has circles too, but no point."
    }
   },
   {

@@ -111,11 +111,11 @@
   },
   {
    "n": 13,
-   "say": "4/8 is the same as 1/2.",
-   "ask": "What is 4/8 of 20?",
+   "say": "We check with a bar in 7 equal parts.",
+   "ask": "What did Rashid divide by?",
    "look_for": {
-    "right": "No. 4/8 is the same as 1/2. Half of 20 is 10.",
-    "mistake": "Agrees with Rashid: divides 20 by 4."
+    "right": "No. 2/7 of 28 = 8",
+    "mistake": "Says yes: divides by the numerator, 28 ÷ 2 = 14."
    }
   },
   {
@@ -175,10 +175,10 @@
   {
    "n": 20,
    "say": "Work alone and show me what you learned today.",
-   "ask": "What is 2/5 of 15?",
+   "ask": "What is 1/5 of 30? What is 3/5 of 30?",
    "look_for": {
-    "right": "6 (2 parts of 3)",
-    "mistake": "Writes 3: forgets to multiply by 2."
+    "right": "6. 18.",
+    "mistake": "Writes 6 two times: forgets to multiply by 3."
    }
   },
   {

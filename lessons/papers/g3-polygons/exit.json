@@ -21,24 +21,24 @@
   {
    "id": "G3_Polygons-exit-1",
    "n": 1,
-   "prompt": "This polygon has 8 straight sides. Write the name.",
+   "prompt": "Name the shape. Is it regular?",
    "kind": "text",
-   "answer_line": "It is an ___ .\nIts sides are\nequal different",
-   "read_aloud": "Say: \"This polygon has 8 straight sides. Write the name.\" Point to the picture.",
+   "answer_line": "It is an ___.\nregular irregular",
+   "read_aloud": "Say: \"Name the shape. Is it regular?\" Point to the picture.",
    "ccss": "3.G.A.1",
    "source_lesson": {
     "title": "Polygons",
     "url": "lessons/g3-polygons/",
     "problem": "Exit 1"
    },
-   "answer": "octagon; equal",
-   "answer_full": "octagon; equal",
-   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 147 147\" width=\"147\" height=\"147\"><g transform=\"translate(4.0,4.0)\"><polygon points=\"92.4,14.0 124.9,46.5 124.9,92.4 92.4,124.9 46.5,124.9 14.0,92.4 14.0,46.5 46.5,14.0\" fill=\"#cfe0f5\" stroke=\"#222\" stroke-width=\"4\" stroke-linejoin=\"round\"/><line x1=\"100.9\" y1=\"38.0\" x2=\"116.4\" y2=\"22.5\" stroke=\"#222\" stroke-width=\"3\"/><line x1=\"113.9\" y1=\"69.4\" x2=\"135.9\" y2=\"69.4\" stroke=\"#222\" stroke-width=\"3\"/><line x1=\"100.9\" y1=\"100.9\" x2=\"116.4\" y2=\"116.4\" stroke=\"#222\" stroke-width=\"3\"/><line x1=\"69.4\" y1=\"113.9\" x2=\"69.4\" y2=\"135.9\" stroke=\"#222\" stroke-width=\"3\"/><line x1=\"38.0\" y1=\"100.9\" x2=\"22.5\" y2=\"116.4\" stroke=\"#222\" stroke-width=\"3\"/><line x1=\"25.0\" y1=\"69.4\" x2=\"3.0\" y2=\"69.4\" stroke=\"#222\" stroke-width=\"3\"/><line x1=\"38.0\" y1=\"38.0\" x2=\"22.5\" y2=\"22.5\" stroke=\"#222\" stroke-width=\"3\"/><line x1=\"69.4\" y1=\"25.0\" x2=\"69.4\" y2=\"3.0\" stroke=\"#222\" stroke-width=\"3\"/></g></svg>",
-   "work": "<p class=\"frame\">It is an <span class=\"box\"></span>.</p><p class=\"frame\">Its sides are</p><p class=\"frame\"><span class=\"pick\">equal</span> <span class=\"pick\">different</span></p>",
+   "answer": "octagon; irregular",
+   "answer_full": "octagon; irregular",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 212 156\" width=\"212\" height=\"156\"><g transform=\"translate(4.0,4.0)\"><polygon points=\"54.0,14.0 150.0,14.0 190.0,54.0 190.0,94.0 150.0,134.0 54.0,134.0 14.0,94.0 14.0,54.0\" fill=\"#cfe0f5\" stroke=\"#222\" stroke-width=\"4\" stroke-linejoin=\"round\"/></g></svg>",
+   "work": "<p class=\"frame\">It is an <span class=\"box\" data-an=\"octagon\"></span>.</p><p class=\"frame\"><span class=\"pick\">regular</span> <span class=\"pick\">irregular</span></p>",
    "teacher": {
-    "introduce": "In this problem we name an octagon.",
-    "ell": "Read aloud.",
-    "tier2": "Read aloud; no prompting."
+    "introduce": "In this problem we name a polygon and check if it is regular.",
+    "ell": "Students say: “8 sides: [octagon]. | The *sides* are not all equal. / It is [irregular].”",
+    "tier2": "First name it only. Mark the side where you start."
    }
   },
   {

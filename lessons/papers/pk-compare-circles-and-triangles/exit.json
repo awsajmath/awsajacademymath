@@ -21,23 +21,23 @@
   {
    "id": "PK_Compare_circles_and_triangles-exit-1",
    "n": 1,
-   "prompt": "Is this a triangle? Say how you know.",
+   "prompt": "Same shape or different? Say why.",
    "kind": "text",
    "answer_line": "",
-   "read_aloud": "Say: \"Is this a triangle? Say how you know.\" Point to the picture.",
+   "read_aloud": "Say: \"Same shape or different? Say why.\" Point to the picture.",
    "ccss": "K.G.B.4",
    "source_lesson": {
     "title": "Compare circles and triangles",
     "url": "lessons/pk-compare-circles-and-triangles/",
     "problem": "Exit 1"
    },
-   "answer": "yes: “It has 3 straight sides and 3 corners.” (Turning does not change the shape.)",
-   "answer_full": "yes: “It has 3 straight sides and 3 corners.” (Turning does not change the shape.)",
-   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 232 232\" width=\"232\" height=\"232\"><polygon points=\"23.6,6.0 23.6,215.0 215.0,215.0\" fill=\"#8e5cc0\" stroke=\"#222\" stroke-width=\"3\" stroke-linejoin=\"round\" transform=\"rotate(90 116.0 116.0)\"/></svg>",
+   "answer": "The green triangle is the same shape: 3 straight sides, 3 corners. The circle is different: it is round.",
+   "answer_full": "The green triangle is the same shape: 3 straight sides, 3 corners. The circle is different: it is round.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 644.0 244.0\" width=\"644.0\" height=\"244.0\"><g transform=\"translate(0.00,0.00) scale(1.0000,1.0000) translate(-0.0,-0.0)\"><g transform=\"translate(0.00,2.00) scale(1.0000,1.0000) translate(-0.0,-0.0)\"><rect x=\"3\" y=\"3\" width=\"182.0\" height=\"182.0\" rx=\"14\" fill=\"#fff7d6\" stroke=\"#777\" stroke-width=\"2.4\"/><g transform=\"translate(13.00,13.00) scale(1.0000,1.0000) translate(-0.0,-0.0)\"><polygon points=\"81.0,6.0 156.0,144.0 6.0,144.0\" fill=\"#8e5cc0\" stroke=\"#222\" stroke-width=\"3\" stroke-linejoin=\"round\" transform=\"rotate(0 81.0 81.0)\"/></g></g><g transform=\"translate(206.00,0.00) scale(1.0000,1.0000) translate(-0.0,-0.0)\"><line data-sep=\"1\" x1=\"7\" y1=\"4\" x2=\"7\" y2=\"188.0\" stroke=\"#9aa3ad\" stroke-width=\"3\" stroke-dasharray=\"8 7\" stroke-linecap=\"round\"/></g><g transform=\"translate(238.00,0.00) scale(1.0000,1.0000) translate(-0.0,-0.0)\"><rect x=\"2\" y=\"2\" width=\"402.0\" height=\"188.0\" rx=\"18\" fill=\"#eef1f5\" stroke=\"#c3cad3\" stroke-width=\"2\"/><g transform=\"translate(14.00,14.00) scale(1.0000,1.0000) translate(-0.0,-0.0)\"><g transform=\"translate(0.00,0.00) scale(1.0000,1.0000) translate(-0.0,-0.0)\"><rect x=\"3\" y=\"3\" width=\"158.0\" height=\"158.0\" rx=\"14\" fill=\"#fffdf7\" stroke=\"#777\" stroke-width=\"2.4\"/><g transform=\"translate(11.00,11.00) scale(1.0000,1.0000) translate(-0.0,-0.0)\"><polygon points=\"16.4,6.0 16.4,129.5 129.5,129.5\" fill=\"#7cc45a\" stroke=\"#222\" stroke-width=\"3\" stroke-linejoin=\"round\" transform=\"rotate(90 71.0 71.0)\"/></g></g><g transform=\"translate(214.00,0.00) scale(1.0000,1.0000) translate(-0.0,-0.0)\"><rect x=\"3\" y=\"3\" width=\"158.0\" height=\"158.0\" rx=\"14\" fill=\"#fffdf7\" stroke=\"#777\" stroke-width=\"2.4\"/><g transform=\"translate(11.00,11.00) scale(1.0000,1.0000) translate(-0.0,-0.0)\"><circle cx=\"71.0\" cy=\"71.0\" r=\"65.0\" fill=\"#8e5cc0\" stroke=\"#222\" stroke-width=\"3\"/></g></g></g></g></g><g transform=\"translate(312.00,196.00) scale(1.0000,1.0000) translate(-0.0,-0.0)\"></g></svg>",
    "teacher": {
-    "introduce": "Look at this shape. Is it a triangle?",
-    "ell": "Frame: “I know because ___.”",
-    "tier2": "Allow a real tile to turn."
+    "introduce": "In this problem we compare 2 shapes with my shape.",
+    "ell": "Students say: “3 *corners*: / the [same] shape. | It is round: / a [different] shape.”",
+    "tier2": "Show only 2 paper shapes: 1 triangle, 1 circle. Same or different?"
    }
   }
  ]

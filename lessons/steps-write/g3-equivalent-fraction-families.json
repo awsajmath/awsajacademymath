@@ -88,23 +88,28 @@
   "keep": [{"k": "frac", "items": [[2, 3, "2/3", "b"]]}, {"k": "frac", "items": [[2, 3, "2/3", "b"], [0, 9, "?/9", "b"]]}, {"k": "frac", "items": [[2, 3, "2/3", "b"], [6, 9, "?/9", "b"]]}, [{"k": "frac", "items": [[2, 3, "2/3", "b"], [6, 9, "6/9", "b"]]}, {"k": "gk", "p": [["eq", "2/3 = {b:6/9}", 36]]}]]
  },
  "exit-1": {
-  "goal": "We find: one fraction equal to 4/6.",
+  "goal": "We find: 2 fractions equal to 4/6.",
   "steps": [
-   "Draw a bar in 6 equal parts. Shade 4.",
-   "Split every part into 2. The shaded length stays the same.",
-   "Numerator: 4 × 2 = 8.",
-   "Denominator: 6 × 2 = 12.",
-   "So 4/6 = 8/12."
+   "The bar has 6 equal parts. 4 are shaded.",
+   "Split every sixth into 2. Now 8 of 12 parts are shaded.",
+   "Split every sixth into 3. Now 12 of 18 parts are shaded.",
+   "So 4/6 = 8/12 = 12/18."
   ],
-  "why": "Multiplying the top and bottom by the same number keeps the same amount.",
+  "why": "The shaded length stays the same. Only the size of the parts changes.",
   "say": [
-   "I split every part into 2.",
-   "4 × 2 = 8.",
-   "6 × 2 = 12."
+   "I choose the split.",
+   "I split every part.",
+   "4/6 = 8/12 = 12/18."
   ],
-  "answer": "4/6 = 8/12 (2/3 is also correct).",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
-  "keep": [{"k": "frac", "items": [[4, 6, "4/6", "b"]]}, {"k": "frac", "items": [[4, 6, "4/6", "b"], [8, 12, "?", "b"]]}, [{"k": "frac", "items": [[4, 6, "4/6", "b"], [8, 12, "?", "b"]]}, {"k": "eq", "rows": ["4 × 2 = 8"], "size": 36}], [{"k": "frac", "items": [[4, 6, "4/6", "b"], [8, 12, "?", "b"]]}, {"k": "eq", "rows": ["4 × 2 = 8", "6 × 2 = 12"], "size": 36}], [{"k": "frac", "items": [[4, 6, "4/6", "b"], [8, 12, "8/12", "b"]]}, {"k": "gk", "p": [["eq", "4/6 = {b:8/12}", 36]]}]]
+  "answer": "4/6 = 8/12 = 12/18. 2/3 is right too.",
+  "boxes": [
+   "8",
+   "12",
+   "12",
+   "18"
+  ],
+  "keep": [{"k": "frac", "items": [[4, 6, "4/6", "b"]]}, [{"k": "frac", "items": [[4, 6, "4/6", "b"], [8, 12, "8/12", "b"]]}, {"k": "eq", "rows": ["4/6 = 8/12"]}], [{"k": "frac", "items": [[4, 6, "4/6", "b"], [12, 18, "12/18", "b"]]}, {"k": "eq", "rows": ["4/6 = 12/18"]}], [{"k": "frac", "items": [[4, 6, "4/6", "b"], [8, 12, "8/12", "b"], [12, 18, "12/18", "b"]]}, {"k": "eq", "rows": ["4/6 = 8/12 = 12/18"]}]],
+  "pic": {"first": true, "see": []}
  },
  "ido-0": {
   "goal": "We find: 3/5 = ?/10.",
@@ -142,22 +147,28 @@
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  },
  "ido-2": {
-  "goal": "We find: 1/4 = ?/12.",
+  "goal": "We find: 2 fractions equal to 1/4.",
   "steps": [
-   "Split the top bar into 4 equal parts. Shade 1.",
-   "Split each part of the bottom bar into 3: 12 parts.",
-   "Count the parts on the bottom bar, up to the gold line.",
-   "So it is 3 twelfths: 1/4 = 3/12."
+   "The bar has 4 equal parts. 1 is shaded.",
+   "Choose a split: 2. Split every fourth into 2. Now 2 of 8 parts are shaded.",
+   "Choose a new split: 3. Split every fourth into 3. Now 3 of 12 parts are shaded.",
+   "So 1/4 = 2/8 = 3/12."
   ],
-  "why": "The shaded length stays the same; the parts are smaller and there are more of them.",
+  "why": "The shaded length stays the same. Only the size of the parts changes.",
   "say": [
-   "I split every part into 3.",
-   "12 parts, 3 shaded.",
-   "1 fourth = 3 twelfths."
+   "I choose the split.",
+   "I split every part.",
+   "1/4 = 2/8 = 3/12."
   ],
-  "answer": "1/4 = 3/12.",
-  "note": "The numbers are only in the card's picture; they are taken from the key and guide.",
-  "keep": [0, 1, 1, {"k": "frac", "items": [[1, 4, "1/4", "b"], [3, 12, "3/12", "b"]]}]
+  "answer": "1/4 = 2/8 = 3/12. Other splits are right too, for example 4/16.",
+  "boxes": [
+   "2",
+   "8",
+   "3",
+   "12"
+  ],
+  "keep": [{"k": "frac", "items": [[1, 4, "1/4", "b"]]}, [{"k": "frac", "items": [[1, 4, "1/4", "b"], [2, 8, "2/8", "b"]]}, {"k": "eq", "rows": ["1/4 = 2/8"]}], [{"k": "frac", "items": [[1, 4, "1/4", "b"], [3, 12, "3/12", "b"]]}, {"k": "eq", "rows": ["1/4 = 3/12"]}], [{"k": "frac", "items": [[1, 4, "1/4", "b"], [2, 8, "2/8", "b"], [3, 12, "3/12", "b"]]}, {"k": "eq", "rows": ["1/4 = 2/8 = 3/12"]}]],
+  "pic": {"first": true, "see": []}
  },
  "wedo-0": {
   "goal": "We find: 2/4 = ?/8 = ?/12.",

@@ -1,21 +1,24 @@
 {
  "exit-0": {
-  "goal": "We find: the diameter when the radius is 9 cm.",
+  "goal": "We find: the name of line A and the length of line B.",
   "steps": [
-   "The radius goes from the center to the edge. It is 9 cm.",
-   "A diameter is 2 radii, end to end.",
-   "Diameter = 2 × radius. Work out 2 × 9.",
-   "So 2 × 9 = 18. The diameter is 18 cm."
+   "Line A goes from the center to the edge.",
+   "So line A is a radius. It is 9 cm.",
+   "Line B goes edge to edge through the center. It is a diameter: 2 radii.",
+   "So 2 × 9 = 18. Line B is 18 cm."
   ],
-  "why": "Two radii of 9 cm go edge to edge through the center: 9 + 9 = 18.",
+  "why": "2 radii of 9 cm go edge to edge through the center: 9 + 9 = 18.",
   "say": [
-   "A diameter is 2 radii.",
-   "2 × 9 = 18.",
-   "The diameter is 18 cm."
+   "Line A is a radius.",
+   "Line B is a diameter.",
+   "2 × 9 = 18 cm."
   ],
-  "answer": "The diameter is 18 cm.",
-  "note": "Answer key is empty; answer taken from the guide (18 cm).",
-  "keep": [{"k": "own", "crop": [80, 80, 236, 236]}, {"k": "own", "marks": [["line", 198, 198, 120.2, 275.8, "b"], ["t", 212, 262, "9 cm", "b", 58]], "crop": [80, 80, 236, 236]}, [{"k": "own", "marks": [["line", 198, 198, 120.2, 275.8, "b"], ["t", 212, 262, "9 cm", "b", 38]], "h": 250, "crop": [80, 80, 236, 236]}, {"k": "gk", "p": [["eq", "2 × 9 = [?]", 38]]}], [{"k": "own", "marks": [["line", 198, 198, 120.2, 275.8, "b"], ["t", 212, 262, "9 cm", "b", 38]], "h": 250, "crop": [80, 80, 236, 236]}, {"k": "gk", "p": [["eq", "2 × 9 = {b:18} cm", 38]]}]]
+  "answer": "Line A is a radius. Line B is 18 cm.",
+  "keep": [{"k": "own", "marks": [["line", 170, 170, 247.8, 92.2, "r"]]}, {"k": "own", "marks": [["line", 170, 170, 247.8, 92.2, "r"], ["t", 196, 112, "9", "r", 36]]}, {"k": "own", "marks": [["line", 61.7, 150.9, 278.3, 189.1, "b"], ["t", 112, 196, "9", "b", 36], ["t", 224, 212, "9", "b", 36]]}, [{"k": "own", "marks": [["line", 61.7, 150.9, 278.3, 189.1, "b"], ["t", 112, 196, "9", "b", 36], ["t", 224, 212, "9", "b", 36]], "h": 250}, {"k": "gk", "p": [["eq", "2 × 9 = {b:18} cm", 38]]}]],
+  "pic": {"first": true, "see": []},
+  "boxes": [
+   "18"
+  ]
  },
  "exit-1": {
   "goal": "We find: the radius when the diameter is 7 m.",

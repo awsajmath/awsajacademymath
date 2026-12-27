@@ -26,6 +26,8 @@
   "570b9770a6": "I check an addition / with *subtraction*. | 74 − 46 = [28], [not 38]. / Talal is [not correct]. / 46 + 38 = [84].",
   "53a8babae9": "I take away *both parts*. / Then I *add back* to check. | 90 − 35 = [55]. / [55] − 25 = [30] pages left. / [30] + 25 + 35 = 90.",
   "41a6c66c82": "40 and 24 make 64. / Take 24 away. / 40 is left. | [40] + [24] = 64 / and 64 − [24] = [40]",
-  "7015cf6e0f": "35 + 28 = 63, / so 63 − 28 = 35. | [63] − [28] = [35]. / Check: [35] + [28] = 63"
+  "7015cf6e0f": "35 + 28 = 63, / so 63 − 28 = 35. | [63] − [28] = [35]. / Check: [35] + [28] = 63",
+  "113b2c8829": "The *inverse* of + is −. / 82 − 39 = [43]. / A is correct. | The *inverse* of − is +. / 65 + 26 = [91], not 81. / B is not correct.",
+  "48991d6274": "I check + with *minus*. / 52 − 28 = [24], not 34. | I check − with *plus*. / 36 + 24 = [60]. / [B] is correct."
  }
 }

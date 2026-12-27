@@ -175,10 +175,10 @@
   {
    "n": 20,
    "say": "Work alone and show me what you learned today.",
-   "ask": "What are the 2 rules for a regular polygon?",
+   "ask": "What do we check in a regular polygon?",
    "look_for": {
     "right": "1: equal; equal · 2: irregular",
-    "mistake": "Writes only the sides rule."
+    "mistake": "2: Circles regular: checks the sides, not the angles."
    }
   },
   {

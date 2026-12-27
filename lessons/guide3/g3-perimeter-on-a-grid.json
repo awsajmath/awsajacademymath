@@ -120,11 +120,11 @@
   },
   {
    "n": 14,
-   "say": "In this problem we find the perimeter of a square.",
-   "ask": "What do you do first?",
+   "say": "Count each side, then add them all.",
+   "ask": "What is the perimeter?",
    "look_for": {
-    "right": "3 + 3 + 3 + 3 = 12 cm",
-    "mistake": "Writes 9 (squares inside)."
+    "right": "18 cm",
+    "mistake": "Writes 14 cm: counts the squares inside and finds the area."
    }
   },
   {
@@ -150,17 +150,17 @@
    "say": "Let's check your answers.",
    "ask": "What is 8 × 4?",
    "look_for": {
-    "right": "1: 12 cm · 2: False, 14 cm · 3: A = 10 cm B = 14 cm. Easy way: make 1 side of A 2 cm longer.",
+    "right": "1: 18 cm · 2: False, 14 cm · 3: A = 10 cm B = 14 cm. Easy way: make 1 side of A 2 cm longer.",
     "mistake": "Writes 12 cm for the octagon: adds 8 + 4."
    }
   },
   {
    "n": 18,
    "say": "Do the exit ticket on your own.",
-   "ask": "What is 7 + 2 + 7 + 2?",
+   "ask": "How many sides does the shape have?",
    "look_for": {
-    "right": "7 + 2 + 7 + 2 = 18 cm",
-    "mistake": "Writes 14 cm: counts the squares inside."
+    "right": "2 + 2 + 4 + 2 + 6 + 4 = 20 cm",
+    "mistake": "Writes 16 cm: counts the squares inside."
    }
   },
   {
@@ -183,11 +183,11 @@
   },
   {
    "n": 21,
-   "say": "Count each side, then add them all.",
-   "ask": "What is the perimeter?",
+   "say": "In this problem we find the perimeter of a square.",
+   "ask": "What do you do first?",
    "look_for": {
-    "right": "18 cm",
-    "mistake": "Writes 14 cm: counts the squares inside and finds the area."
+    "right": "3 + 3 + 3 + 3 = 12 cm",
+    "mistake": "Writes 9 (squares inside)."
    }
   },
   {

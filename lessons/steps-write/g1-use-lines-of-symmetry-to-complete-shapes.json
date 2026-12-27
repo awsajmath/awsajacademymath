@@ -393,42 +393,23 @@
   }
  },
  "wedo-2": {
-  "asks": {"n": 6, "3": "Fold the parallelogram. Do the halves match?"},
-  "goal": "We decide: which shapes have a line of symmetry?",
+  "asks": {"n": 4, "2": "How far is each new vertex from the line?"},
+  "goal": "We find: the other half of the shape.",
   "steps": [
-   "A, the triangle: the halves do not match.",
-   "B, the rectangle: the halves match.",
-   "C, the house: the halves match.",
-   "D, the parallelogram: the halves do not match.",
-   "E, the hexagon: the halves match.",
-   "So circle B, C and E."
+   "Find the 3 vertices that are not on the line.",
+   "Count the squares to the line: 1, 2 and 1.",
+   "Count the same on the other side. Mark each vertex.",
+   "So join the vertices with a ruler. It is a hexagon."
   ],
-  "why": "A shape has a line of symmetry when the 2 halves match on a fold.",
+  "why": "Each vertex has a partner the same distance from the line.",
   "say": [
-   "Fold the shape.",
-   "The halves match.",
-   "It has a line of symmetry."
+   "1, 2, 1 on this side.",
+   "1, 2, 1 on the other side.",
+   "Then I join."
   ],
-  "answer": "B, C and E have a line of symmetry.",
-  "pic": {
-   "fp": "1060jl1",
-   "make": [
-    ["Trace the 5 shapes on paper. Cut them out.", {"k": "own"}],
-    ["Fold B down the middle. Do the halves match?", {"k": "own", "marks": [["path", "M201 -2V4 M201 8V14 M201 18V24 M201 28V34 M201 38V44 M201 48V54 M201 58V64 M201 68V74 M201 78V84 M201 88V94 M201 98V104 M201 108V114", "r"]], "crop": [134, -6, 134, 174], "h": 300}],
-    ["Fold A. Do the halves match? Try the blue fold.", {"k": "own", "marks": [["path", "M67 -2V4 M67 8V14 M67 18V24 M67 28V34 M67 38V44 M67 48V54 M67 58V64 M67 68V74 M67 78V84 M67 88V94 M67 98V104 M67 108V114", "r"], ["path", "M7 58H13 M17 58H23 M27 58H33 M37 58H43 M47 58H53 M57 58H63 M67 58H73 M77 58H83 M87 58H93 M97 58H103 M107 58H113 M117 58H123", "b"]], "crop": [0, -6, 134, 174], "h": 300}],
-    ["Fold the other shapes: C, D and E. Which ones match?", {"k": "own", "marks": [["path", "M275 -4H665V116H275Z", "o"]], "crop": [0, -10, 670, 188]}]
-   ],
-   "see": [
-    ["Look at the 5 shapes. We fold each shape on a line.", {"k": "own"}],
-    ["A: fold on the line. Red shows the flipped shape. Does it match?", {"k": "own", "marks": [["path", "M97 8L97 108L37 108Z", "r"], ["path", "M67 -4V2 M67 6V12 M67 16V22 M67 26V32 M67 36V42 M67 46V52 M67 56V62 M67 66V72 M67 76V82 M67 86V92 M67 96V102 M67 106V112 M67 116V122", "n"]], "crop": [0, -8, 670, 186]}],
-    ["B: fold on the line. Red shows the flipped shape. Do the halves match?", {"k": "own", "marks": [["path", "M251 33L151 33L151 83L251 83Z", "r"], ["path", "M201 -4V2 M201 6V12 M201 16V22 M201 26V32 M201 36V42 M201 46V52 M201 56V62 M201 66V72 M201 76V82 M201 86V92 M201 96V102 M201 106V112 M201 116V122", "n"]], "crop": [0, -8, 670, 186]}],
-    ["C: fold on the line. Red shows the flipped shape. Does it match?", {"k": "own", "marks": [["path", "M335 8L291.5 47.1L291.5 108L378.5 108L378.5 47.1Z", "r"], ["path", "M335 -4V2 M335 6V12 M335 16V22 M335 26V32 M335 36V42 M335 46V52 M335 56V62 M335 66V72 M335 76V82 M335 86V92 M335 96V102 M335 106V112 M335 116V122", "n"]], "crop": [0, -8, 670, 186]}],
-    ["D: fold on the line. Red shows the flipped shape. Do the halves match?", {"k": "own", "marks": [["path", "M495.9 34.9L419 34.9L442.1 81.1L519 81.1Z", "r"], ["path", "M469 -4V2 M469 6V12 M469 16V22 M469 26V32 M469 36V42 M469 46V52 M469 56V62 M469 66V72 M469 76V82 M469 86V92 M469 96V102 M469 106V112 M469 116V122", "n"]], "crop": [0, -8, 670, 186]}],
-    ["E: fold on the line. Red shows the flipped shape. Does it match?", {"k": "own", "marks": [["path", "M578 14.7L553 58L578 101.3L628 101.3L653 58L628 14.7Z", "r"], ["path", "M603 -4V2 M603 6V12 M603 16V22 M603 26V32 M603 36V42 M603 46V52 M603 56V62 M603 66V72 M603 76V82 M603 86V92 M603 96V102 M603 106V112 M603 116V122", "n"]], "crop": [0, -8, 670, 186]}],
-    ["So circle each shape that matches when we fold it.", {"k": "own"}]
-   ]
-  },
-  "box": [null, "✓", "✓", null, "✓"]
+  "answer": "A hexagon: the new vertices are 1, 2 and 1 squares right of the line.",
+  "keep": [{"k": "own", "marks": [["dot", 76, 44, "r"], ["dot", 44, 108, "r"], ["dot", 76, 172, "r"]]}, {"k": "own", "marks": [["dot", 76, 44, "r"], ["dot", 44, 108, "r"], ["dot", 76, 172, "r"], ["arrow", 76, 44, 105, 44, "r"], ["t", 92, 34, "1", "k", 24], ["arrow", 44, 108, 105, 108, "r"], ["t", 76, 98, "2", "k", 24], ["arrow", 76, 172, 105, 172, "r"], ["t", 92, 192, "1", "k", 24]]}, {"k": "own", "marks": [["dot", 76, 44, "r"], ["dot", 44, 108, "r"], ["dot", 76, 172, "r"], ["dot", 140, 44, "b"], ["dot", 172, 108, "b"], ["dot", 140, 172, "b"], ["arrow", 108, 44, 134, 44, "b"], ["t", 124, 34, "1", "k", 24], ["arrow", 108, 108, 166, 108, "b"], ["t", 140, 98, "2", "k", 24], ["arrow", 108, 172, 134, 172, "b"], ["t", 124, 192, "1", "k", 24]]}, {"k": "own", "marks": [["dot", 140, 44, "b"], ["dot", 172, 108, "b"], ["dot", 140, 172, "b"], ["path", "M108,44 L140,44 L172,108 L140,172 L108,172", "b"]]}],
+  "pic": {"first": true, "see": []}
  },
  "youdo-4": {
   "asks": {"n": 6, "1": "Fold the parallelogram. Do the halves match?"},

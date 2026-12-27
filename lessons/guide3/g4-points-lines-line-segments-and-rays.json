@@ -193,10 +193,10 @@
   {
    "n": 22,
    "say": "Work alone and show me what you learned today.",
-   "ask": "Which one is the ray?",
+   "ask": "Which letter comes first in the name?",
    "look_for": {
-    "right": "1: C · 2: A straight segment from R to S, no arrows",
-    "mistake": "Circles A: picks the line with 2 arrows."
+    "right": "1: ray TM · 2: A straight segment from R to S, no arrows",
+    "mistake": "Writes MT: does not start at the endpoint."
    }
   },
   {

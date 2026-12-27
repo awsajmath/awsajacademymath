@@ -175,10 +175,10 @@
   {
    "n": 20,
    "say": "Show me what you learned today.",
-   "ask": "Is the bucket heavier or lighter?",
+   "ask": "A: which is heavier? B: which is lighter?",
    "look_for": {
-    "right": "heavier",
-    "mistake": "Circles lighter: mixes up the two words."
+    "right": "A: the bottle. B: the ball.",
+    "mistake": "Circles the spoon: thinks the heavier side goes up."
    }
   },
   {

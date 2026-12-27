@@ -195,22 +195,24 @@
   "answer": "The time is 4 minutes to 9."
  },
  "exit-0": {
-  "asks": {"n": 3, "1": "Which hour has the short hand gone past?"},
-  "goal": "We find: what time the clock shows.",
+  "asks": {"n": 5, "1": "Which hour has the short hand passed on clock A?"},
+  "goal": "We find: the time on clock A and the time on clock B.",
   "steps": [
-   "Count in 5s from 12: 5, 10, 15. Then count on the small marks in 1s: 16, 17, 18.",
-   "The short hand is between 6 and 7. It has gone past 6. That is the hour.",
-   "So the time is 18 minutes past 6."
+   "Clock A: count in 5s from 12: 5, 10, 15. Then count on in 1s: 16, 17, 18.",
+   "The short hand is past 6. A is 18 minutes past 6.",
+   "Clock B: the long hand is on the “to” side. Count back from 12: 5, 10, then 11.",
+   "The short hand is going to 8.",
+   "So A is 18 minutes past 6 and B is 11 minutes to 8."
   ],
-  "why": "The long hand shows 18 minutes, and the short hand has gone past 6.",
+  "why": "A: the hand is after 12. B: the hand is before 12. Check: 49 + 11 = 60.",
   "say": [
-   "Count in 5s, then in 1s.",
-   "The short hand is past 6.",
-   "It is 18 minutes past 6."
+   "A: 18 minutes past 6.",
+   "B: count back from 12.",
+   "11 minutes to 8."
   ],
-  "answer": "The time is 18 minutes past 6.",
-  "note": "Exit key is empty on the card; the time 6:18 is read from the card’s clock.",
-  "keep": [{"k": "own", "crop": [-22, -16, 244, 232], "marks": [["t", 153.5, 7.3, "5", "o", 24], ["t", 192.7, 46.5, "10", "o", 24], ["t", 207.0, 100.0, "15", "o", 24], ["t", 200.4, 139.8, "18", "r", 24]]}, {"k": "own", "crop": [-22, -16, 244, 232], "marks": [["ring", 88, 154, 24, 24], ["ring", 55, 145, 24, 24]]}, [{"k": "own", "crop": [-22, -16, 244, 232], "h": 250, "marks": [["t", 153.5, 7.3, "5", "o", 24], ["t", 192.7, 46.5, "10", "o", 24], ["t", 207.0, 100.0, "15", "o", 24], ["t", 200.4, 139.8, "18", "r", 24]]}, {"k": "eq", "rows": ["18 minutes past 6"]}]]
+  "answer": "A is 18 minutes past 6. B is 11 minutes to 8.",
+  "keep": [{"k": "gk", "p": [["clk", 6, 18, {"r": 120, "a": [0, 18]}]]}, [{"k": "gk", "p": [["clk", 6, 18, {"r": 120, "a": [0, 18]}]]}, {"k": "eq", "rows": ["18 minutes past 6"]}], {"k": "gk", "p": [["clk", 7, 49, {"r": 120, "a": [49, 60]}]]}, {"k": "gk", "p": [["clk", 7, 49, {"r": 120, "a": [49, 60], "lab": "going to 8"}]]}, [{"k": "own", "marks": []}, {"k": "eq", "rows": ["A: 18 minutes past 6", "B: 11 minutes to 8"]}]],
+  "pic": {"first": true, "see": []}
  },
  "youdo-1": {
   "asks": {"n": 3, "1": "It is 3 minutes past. Which hour is it?"},

@@ -32,6 +32,7 @@
   "4dc1f90612": "Say it first: 33, 32, 31, 30, 29 together. Then ask, where did Ali turn around?",
   "c597d2d90f": "Give the first step: say 38, 39, 40, 41 together. Student says the next number.",
   "df249f158f": "Do 1 way together. Then the student makes a different one.",
-  "b55715f259": "Do 1 way together. Then the student makes a different one."
+  "b55715f259": "Do 1 way together. Then the student makes a different one.",
+  "750eb8c493": "Exit: no change to the task. Read it aloud; answer by pointing or saying."
  }
 }

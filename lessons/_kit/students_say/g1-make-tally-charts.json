@@ -30,6 +30,7 @@
   "e51dfbeda0": "Each *gate* is 5. / I count in 5s, then on. | 5, 10, [11]. / There are [11].",
   "debcc4bd16": "Each *gate* is 5. / I count in 5s, then on. | 5, 10, 15, 16, [17]. / There are [17].",
   "07b1040b12": "Each gate is 5. / Then count the extra marks. | [11], [12], [13], [14]",
-  "76b8bb51ed": "Draw a gate for every 5. | red [7] + blue [5] = 12"
+  "76b8bb51ed": "Draw a gate for every 5. | red [7] + blue [5] = 12",
+  "7437a2d925": "*1 mark* for each shape. / The 5th mark / goes across. | Square: [9]. / Circle: [6]."
  }
 }

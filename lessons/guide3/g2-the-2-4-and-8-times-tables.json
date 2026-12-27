@@ -93,11 +93,11 @@
   },
   {
    "n": 11,
-   "say": "To divide by 8, halve 3 times.",
-   "ask": "What is 48 ÷ 8?",
+   "say": "Double 8 is 16. Now double again.",
+   "ask": "How many times do we double for × 8?",
    "look_for": {
-    "right": "24; 12; 6. 48 ÷ 8 = 6.",
-    "mistake": "Halves only twice and writes 12."
+    "right": "16; 32; 64",
+    "mistake": "Writes 48: adds 16 to 32. Double 32 is 64."
    }
   },
   {
@@ -148,10 +148,10 @@
   {
    "n": 17,
    "say": "Work alone, then check how you feel.",
-   "ask": "What is 5 × 8?",
+   "ask": "How many times do you double for × 8?",
    "look_for": {
-    "right": "1: 24; 48 · 2: 10; 20; 40",
-    "mistake": "Writes 6 × 8 = 36: adds 24 + 12."
+    "right": "1: 24; 48 · 2: 18; 36; 72",
+    "mistake": "Writes 9 × 8 = 54: adds 18 to 36. Double 36 is 72."
    }
   },
   {

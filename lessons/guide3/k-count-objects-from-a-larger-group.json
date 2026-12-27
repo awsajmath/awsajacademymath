@@ -129,11 +129,11 @@
   },
   {
    "n": 15,
-   "say": "Now try this one on your own.",
-   "ask": "Which cubes do you count?",
+   "say": "Let's circle 4 balls.",
+   "ask": "Can you circle 4 balls?",
    "look_for": {
-    "right": "5",
-    "mistake": "Counts all the cubes."
+    "right": "4 balls circled; 4",
+    "mistake": "Circles all 7 balls."
    }
   },
   {
@@ -150,7 +150,7 @@
    "say": "Mark your work with a colored pen.",
    "ask": "Which problems did you get right?",
    "look_for": {
-    "right": "1: 5 · 2: 5 circled. 3 not circled. Check: the 2 numbers make 8 apples.",
+    "right": "1: 4 balls circled; 4 · 2: 5 circled. 3 not circled. Check: the 2 numbers make 8 apples.",
     "mistake": "Writes 8: counts all the cubes."
    }
   },
@@ -183,11 +183,11 @@
   },
   {
    "n": 21,
-   "say": "Let's circle 4 balls.",
-   "ask": "Can you circle 4 balls?",
+   "say": "Now try this one on your own.",
+   "ask": "Which cubes do you count?",
    "look_for": {
-    "right": "4 balls circled; 4",
-    "mistake": "Circles all 7 balls."
+    "right": "5",
+    "mistake": "Counts all the cubes."
    }
   },
   {

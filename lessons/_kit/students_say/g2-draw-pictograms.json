@@ -20,7 +20,7 @@
   "494e8da034": "1 circle is *2*. / I count in 2s. | 2, 4, 6, 8, 10, 12. / 12 is [6] circles.",
   "9b538ac689": "1 circle is *10*. / I count in 10s. | [6], [2], [5], / [5] and [8] circles.",
   "77e8b538a5": "*In all* means add. / *How many more* / means compare. | 8 + 4 + 6 + 3 / = [21] children. / 8 − 3 = [5] more.",
-  "41a13b2ab8": "1 circle is *2*. / A leftover 1 / is half a circle. | Cats [2], dogs [5], / fish [3 and a half].",
+  "41a13b2ab8": "1 circle is *2*. / A leftover 1 / is half a circle. | Cats [2], birds [5], / fish [3 and a half].",
   "b54a5fad6f": "50 *shared* into 5 squares. | 50 ÷ 5 = [10]. / 1 square = [10] children.",
   "25920695e6": "The best *key* / makes few circles / with easy counting. | 1 circle = [5]. / That is [2], [4] / and [9] circles.",
   "62b9873299": "The *key* is 1. / 1 square is 1 vote. | Apple [8], banana [4], / grapes [6], melon [3].",
@@ -29,6 +29,8 @@
   "8f7290fe05": "8 *shared* into 4 triangles. | 8 ÷ 4 = [2]. / 1 triangle = [2] children.",
   "67bacb3cd9": "5 circles show 10. / *1 circle* is [2]. | Orange is [3] circles. / Banana is / [5 and a half] circles.",
   "129da5eb3b": "If 1 circle is 5 children, / 4 circles are 20. | 1 circle = [5] children. / Draw [4] circles.",
-  "2a2a8f5877": "Half a circle is 1 pet. | Draw 2 circles, 4 circles, / and [3] and a half circles."
+  "2a2a8f5877": "Half a circle is 1 pet. | Draw 2 circles, 4 circles, / and [3] and a half circles.",
+  "d1a20dff4a": "A *good key* / gives a few circles. | 1 circle is [2]. / Apple [5], orange [3], / banana [5 and a half].",
+  "9d170f50d0": "A *good key* / gives a few circles. | 1 circle = [10]. / 40 is [4] circles."
  }
 }

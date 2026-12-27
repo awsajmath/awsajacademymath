@@ -47,21 +47,22 @@
   "answer": "10 tens make 1 hundred."
  },
  "exit-1": {
-  "asks": {"n": 3, "2": "How many strips of 1 ten did we count?"},
-  "goal": "We find: 1 hundred = ? tens.",
+  "goal": "We find: 736 − 274 = .",
   "steps": [
-   "Split 1 hundred into tens. Each strip is 1 ten.",
-   "Count the strips.",
-   "So 1 hundred = 10 tens."
+   "Write 736 over 274, ones under ones.",
+   "Ones: 6 − 4 = 2.",
+   "Tens: 3 is less than 7.",
+   "Exchange 1 hundred: 13 − 7 = 6.",
+   "Hundreds: 7 is now 6. 6 − 2 = 4.",
+   "So 736 − 274 = 462."
   ],
-  "why": "1 hundred is the same as 10 tens. We can exchange 1 hundred for 10 tens.",
+  "why": "1 hundred is 10 tens, so the number stays the same.",
   "say": [
-   "Split 1 hundred into tens.",
-   "1 hundred = 10 tens."
+   "Ones under ones.",
+   "I exchange 1 hundred for 10 tens.",
+   "736 − 274 = 462."
   ],
-  "answer": "1 hundred = 10 tens.",
-  "note": "The Exit key is empty; the answer is worked out from the card's numbers.",
-  "keep": [{"k": "gk", "p": [["row", ["b10", 1, 0, 0], ["t", "=", "k", 50], ["b10", 0, 10, 0]]]}, [{"k": "gk", "p": [["b10", 0, 10, 0]]}, {"k": "cards", "items": ["1", "2", "3", "4", "5", "6", "7", "8", "9", "?"], "w": 10}], [{"k": "gk", "p": [["row", ["b10", 1, 0, 0], ["t", "=", "k", 50], ["b10", 0, 10, 0]]]}, {"k": "gk", "p": [["eq", "1 hundred = {b:10} tens", 44]]}]]
+  "answer": "736 − 274 = 462."
  },
  "warm-0": {
   "goal": "We find: 92 − 45 = ?",

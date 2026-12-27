@@ -147,11 +147,11 @@
   },
   {
    "n": 17,
-   "say": "Mona has 4 cubes and Khalid has 7.",
-   "ask": "Does Mona have fewer or more?",
+   "say": "Match the cubes.",
+   "ask": "Who has extra cubes?",
    "look_for": {
-    "right": "fewer",
-    "mistake": "Circles more: answers for Khalid, not Mona."
+    "right": "more",
+    "mistake": "Circles fewer: answers for Mona."
    }
   },
   {
@@ -168,17 +168,17 @@
    "say": "Mark your work with a colored pen.",
    "ask": "Which problems did you get right?",
    "look_for": {
-    "right": "1: fewer · 2: fewer · 3: Ali has 6. Sara has 3. Sara's number must be less than Ali's number.",
+    "right": "1: fewer · 2: more · 3: Ali has 6. Sara has 3. Sara's number must be less than Ali's number.",
     "mistake": "Circles more: answers for Ali, not Sara."
    }
   },
   {
    "n": 20,
    "say": "Show me what you learned today.",
-   "ask": "Which box has fewer balls?",
+   "ask": "Does Jassim have fewer, more or the same?",
    "look_for": {
-    "right": "A (6)",
-    "mistake": "Circles B: picks the box with more."
+    "right": "more",
+    "mistake": "Circles fewer: answers for Maha."
    }
   },
   {

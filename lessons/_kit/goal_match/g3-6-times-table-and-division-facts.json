@@ -229,8 +229,6 @@
    "line": "Finds the missing factor 6 and the missing total 18.",
    "materials": "36 counters",
    "show": [
-    "6",
-    "18",
     "9",
     "6"
    ]

@@ -604,22 +604,22 @@
   "fill": ["3", "3"]
  },
  "exit-0": {
-  "asks": {"n": 4, "3": "2, 4, then 2 more. How many altogether?"},
-  "goal": "We find: how many altogether in 3 equal groups of 2.",
+  "goal": "We find: which groups are equal, and how many.",
   "steps": [
-   "Draw 3 circles. These are the 3 groups.",
-   "Draw 2 dots in each circle.",
-   "Count in 2s: 2, 4, then 2 more.",
-   "So 3 equal groups of 2 make 6 altogether."
+   "Count each group in A: 4, 4, 3. Not the same number.",
+   "Count each group in B: 4, 4, 4. The same number. B is equal.",
+   "Look at B. There are 3 groups. Each group has 4.",
+   "So there are 3 equal groups of 4. 4 + 4 + 4 = 12 altogether."
   ],
-  "why": "2 + 2 + 2 = 6.",
+  "why": "Equal groups have the same number in each group.",
   "say": [
-   "3 groups.",
-   "2 in each group.",
-   "2, 4, 6."
+   "A is not equal.",
+   "B is equal: 4, 4, 4.",
+   "3 equal groups of 4."
   ],
-  "answer": "3 equal groups of 2. 6 altogether.",
-  "keep": [{"k": "gk", "p": [["grp", 3, 2, {"k": "ring", "t": " ", "lab": ["1", "2", "3"]}]]}, {"k": "gk", "p": [["grp", 3, 2, {"k": "ring"}]]}, {"k": "gk", "p": [["grp", 3, 2, {"k": "ring", "lab": ["2", "4", "?"]}]]}, {"k": "gk", "p": [["grp", 3, 2, {"k": "ring", "lab": ["2", "4", "6"]}], ["eq", "{b:3} equal groups of {b:2}", 34], ["eq", "{b:6} altogether", 34]]}]
+  "answer": "B. 3 equal groups of 4. 12 altogether.",
+  "keep": [{"k": "own", "marks": [["t", 37.6, 138, "4", "r", 28], ["t", 112.8, 138, "4", "r", 28], ["t", 188, 138, "3", "r", 28]], "crop": [0, -4, 500, 154]}, {"k": "own", "marks": [["t", 37.6, 138, "4", "r", 28], ["t", 112.8, 138, "4", "r", 28], ["t", 188, 138, "3", "r", 28], ["t", 305.2, 138, "4", "b", 28], ["t", 380.4, 138, "4", "b", 28], ["t", 455.6, 138, "4", "b", 28]], "crop": [0, -4, 500, 154]}, {"k": "own", "marks": [["t", 37.6, 138, "4", "r", 28], ["t", 112.8, 138, "4", "r", 28], ["t", 188, 138, "3", "r", 28], ["ring", 268, 0, 226, 108, "r"], ["t", 305.2, 138, "1", "b", 28], ["t", 380.4, 138, "2", "b", 28], ["t", 455.6, 138, "3", "b", 28]], "crop": [0, -4, 500, 154]}, [{"k": "own", "marks": [["ring", 268, 0, 226, 108, "r"], ["t", 305.2, 138, "4", "b", 28], ["t", 380.4, 138, "4", "b", 28], ["t", 455.6, 138, "4", "b", 28]], "crop": [0, -4, 500, 154]}, {"k": "gk", "p": [["eq", "4 + 4 + 4 = {b:12}", 36]]}]],
+  "pic": {"first": true, "see": []}
  },
  "youdo-8": {
   "asks": {"n": 4, "3": "How many counters are on each plate?"},

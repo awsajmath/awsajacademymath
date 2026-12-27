@@ -75,11 +75,11 @@
   },
   {
    "n": 9,
-   "say": "Each tenth of the bar is 10%.",
-   "ask": "What percent is shaded?",
+   "say": "I count in 10s. I stop at 40.",
+   "ask": "What percent is each part?",
    "look_for": {
-    "right": "10%; 60%",
-    "mistake": "Writes 6%: counts parts, not percent."
+    "right": "10%. 40% is 4 parts.",
+    "mistake": "Says each part is 1%: thinks the bar has 100 parts."
    }
   },
   {
@@ -157,10 +157,10 @@
   {
    "n": 18,
    "say": "Work alone and show me what you learned today.",
-   "ask": "What percent is 24 squares?",
+   "ask": "What percent is 24 squares? How many parts are 80%?",
    "look_for": {
-    "right": "1: 24% · 2: 30% (not 3%)",
-    "mistake": "Writes 76%: counts the unshaded part."
+    "right": "1: 24% · 2: 8 parts shaded",
+    "mistake": "1: Writes 76%: counts the unshaded part."
    }
   },
   {

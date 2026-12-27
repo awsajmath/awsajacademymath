@@ -75,20 +75,26 @@
   "note": "The numbers are only in the picture; they are taken from the guide and key."
  },
  "ido-1": {
-  "goal": "We find: the shaded part as a fraction and a decimal.",
+  "boxes": [
+   "9",
+   "100"
+  ],
+  "goal": "We find: 0.09 as a fraction.",
   "steps": [
-   "Each small square is 1 hundredth: 0.01.",
-   "There is no full column: 0 tenths.",
-   "Count the small squares in 1s.",
-   "So 9/100 = 0.09."
+   "Read the places: 0.09 has 0 tenths and 9 hundredths.",
+   "1 hundredth is 1 small square. 9 squares are shaded.",
+   "Hundredths are over 100.",
+   "So 0.09 = 9/100."
   ],
-  "why": "9 squares are 9 hundredths, with 0 tenths.",
+  "why": "0.09 is 9 out of 100 equal parts.",
   "say": [
-   "Each square is 0.01.",
-   "9 hundredths is 0.09."
+   "0.09 is 9 hundredths.",
+   "Hundredths are over 100.",
+   "0.09 = 9/100."
   ],
-  "answer": "9/100 = 0.09.",
-  "note": "The numbers are only in the picture; they are taken from the guide and key."
+  "answer": "0.09 = 9/100.",
+  "pic": {"first": true, "see": []},
+  "keep": [{"k": "pv", "cols": "O . t h", "rows": ["0.09"], "hl": ["h"]}, {"k": "sq100", "n": 9, "names": ["9 squares"]}, [{"k": "sq100", "n": 9, "names": ["9 hundredths"]}, {"k": "eq", "rows": ["0.09 = ?/100"], "size": 38}], [{"k": "sq100", "n": 9, "names": ["9 hundredths"]}, {"k": "eq", "rows": ["0.09 = 9/100"], "size": 38}]]
  },
  "ido-2": {
   "goal": "We find: 4/5 and 123/500 as decimals.",
@@ -126,36 +132,27 @@
   "answer": "7/20 = 35/100 = 0.35."
  },
  "wedo-1": {
-  "goal": "We find: 146/200 simplified to hundredths, then as a decimal.",
+  "boxes": [
+   "6",
+   "10",
+   "6",
+   "100"
+  ],
+  "goal": "We find: 0.6 and 0.06 as fractions.",
   "steps": [
-   "200 is more than 100. Divide to make it 100.",
-   "200 ÷ 2 = 100.",
-   "Divide the top by 2 too.",
-   "So 146/200 = 73/100 = 0.73."
+   "0.6 has 1 place after the point: 6 tenths.",
+   "0.06 has 2 places after the point: 6 hundredths.",
+   "Tenths are over 10. Hundredths are over 100.",
+   "So 0.6 = 6/10 and 0.06 = 6/100."
   ],
-  "why": "Dividing the top and the bottom by 2 keeps the value.",
+  "why": "The place of the last digit tells the size of the parts.",
   "say": [
-   "Divide both by 2.",
-   "146/200 is 73/100.",
-   "That is 0.73."
+   "0.6 is 6 tenths.",
+   "0.06 is 6 hundredths."
   ],
-  "answer": "146/200 = 73/100 = 0.73.",
-  "pic": {
-   "fp": "19dh67t",
-   "make": [
-    ["Take 2 hundred squares: 200 small squares. Color 146 of them.", {"k": "sq100", "n": [100, 46], "names": ["100", "46"]}],
-    ["Move colored squares until both hundred squares have the same number.", {"k": "sq100", "n": [73, 73], "names": ["?", "?"]}],
-    ["Take 1 hundred square. Count the colored squares out of 100.", {"k": "sq100", "n": 73, "names": ["?"]}]
-   ],
-   "see": [
-    ["We want 100 equal parts, but we have 200. Cut 200 into 2 equal parts: 200 ÷ 2 = 100.", {"k": "bar", "rows": [{"n": [2, 100, "100", "o"], "top": "200", "shade": 0}]}],
-    ["Draw 146 under it. Cut it into 2 equal parts too.", {"k": "bar", "rows": [{"n": [2, 100, "100", "o"], "top": "200", "shade": 0}, {"n": [2, 73, "", "o"], "top": "146"}]}],
-    ["One part of 146 goes with one part of 200. Find 146 ÷ 2.", {"k": "bar", "rows": [{"n": [2, 100, "100", "o"], "top": "200", "shade": 0}, {"n": [2, 73, ["?", ""], "o"], "top": "146"}]}],
-    ["Now the bottom number is 100: hundredths. Hundredths go 2 places after the point.", [{"k": "eq", "rows": ["146/200 = ?/100"]}, {"k": "pv", "cols": "O . t h", "rows": ["0.??"], "hl": ["t", "h"]}]],
-    ["So write the fraction out of 100. Then write the decimal.", {"k": "eq", "rows": ["146/200 = ?/100 = ?"]}]
-   ]
-  },
-  "fill": ["73", "0.73"]
+  "answer": "0.6 = 6/10 and 0.06 = 6/100.",
+  "pic": {"first": true, "see": []},
+  "keep": [{"k": "sq100", "n": 60, "names": ["0.6 = 6 tenths"]}, {"k": "sq100", "n": [60, 6], "names": ["0.6", "0.06 = 6 hundredths"]}, [{"k": "sq100", "n": [60, 6], "names": ["0.6", "0.06"]}, {"k": "eq", "rows": ["0.6 = ?/10", "0.06 = ?/100"], "size": 34}], [{"k": "sq100", "n": [60, 6], "names": ["0.6", "0.06"]}, {"k": "eq", "rows": ["0.6 = 6/10", "0.06 = 6/100"], "size": 34}]]
  },
  "wedo-2": {
   "goal": "We find: 1/8 with denominator 1,000, then as a decimal.",
@@ -224,19 +221,19 @@
   "note": "The numbers are only in the picture; they are taken from the guide and key."
  },
  "youdo-1": {
-  "goal": "We find: 3/10, 9/100 and 41/100 as decimals.",
+  "goal": "We find: 0.7 and 0.07 as fractions.",
   "steps": [
-   "Tenths: 1 place after the point. 3/10 is 3 tenths.",
-   "Hundredths: 2 places. 9/100 has no tenths.",
-   "41/100 is 4 tenths and 1 hundredth.",
-   "So 3/10 = 0.3, 9/100 = 0.09 and 41/100 = 0.41."
+   "0.7 has 1 place after the point: 7 tenths.",
+   "0.07 has 2 places: 7 hundredths.",
+   "Tenths are over 10. Hundredths are over 100.",
+   "So 0.7 = 7/10 and 0.07 = 7/100."
   ],
-  "why": "Tenths take 1 place and hundredths take 2 places after the point.",
+  "why": "1 place after the point is tenths; 2 places is hundredths.",
   "say": [
-   "Tenths: 1 place.",
-   "Hundredths: 2 places."
+   "0.7 is 7 tenths.",
+   "0.07 is 7 hundredths."
   ],
-  "answer": "3/10 = 0.3, 9/100 = 0.09 and 41/100 = 0.41."
+  "answer": "0.7 = 7/10 and 0.07 = 7/100."
  },
  "youdo-3": {
   "goal": "We find: 3/5 and 11/25 with denominator 100, then as decimals.",
@@ -306,47 +303,42 @@
   "keep": [{"k": "frac", "items": [[17, 20, "17/20"]]}, [{"k": "eq", "rows": ["20 × 5 = 100", "17/20 = ?/100"]}], [{"k": "eq", "rows": ["17 × 5 = 85", "17/20 = 85/100"]}], [{"k": "sq100", "n": 85}, {"k": "eq", "rows": ["17/20 = 85/100 = 0.85"]}]]
  },
  "exit-1": {
-  "boxes": ["274", "0.274"],
-  "goal": "We find: 137/500 as a decimal.",
+  "boxes": [
+   "8",
+   "10",
+   "8",
+   "100"
+  ],
+  "goal": "We find: 0.8 and 0.08 as fractions.",
   "steps": [
-   "Make the denominator 1,000: 500 × 2 = 1,000.",
-   "Multiply the top by 2 too: 137 × 2 = 274.",
-   "Thousandths go 3 places after the point.",
-   "So 137/500 = 274/1,000 = 0.274."
+   "0.8 has 1 place after the point: 8 tenths.",
+   "0.08 has 2 places after the point: 8 hundredths.",
+   "Tenths are over 10. Hundredths are over 100.",
+   "So 0.8 = 8/10 and 0.08 = 8/100."
   ],
-  "why": "500 × 2 = 1,000, and 137 × 2 = 274.",
+  "why": "The place of the last digit tells the size of the parts.",
   "say": [
-   "Make the denominator 1,000.",
-   "137/500 is 274/1,000.",
-   "That is 0.274."
+   "0.8 is 8 tenths.",
+   "0.08 is 8 hundredths."
   ],
-  "answer": "137/500 = 274/1,000 = 0.274.",
-  "note": "Empty Exit key; the answer is worked out from the guide.",
-  "keep": [{"k": "eq", "rows": ["500 × 2 = 1,000", "137/500 = ?/1,000"]}, {"k": "eq", "rows": ["137 × 2 = 274", "137/500 = 274/1,000"]}, [{"k": "pv", "cols": "O . t h th", "rows": ["0.???"], "hl": ["t", "h", "th"]}, {"k": "eq", "rows": ["274 thousandths"]}], [{"k": "pv", "cols": "O . t h th", "rows": ["0.274"]}, {"k": "eq", "rows": ["137/500 = 274/1,000 = 0.274"]}]],
-  "pic": {"fp": "xwv6sm", "make": [
-    ["Take a strip of 500 tiny parts. Color 137 parts.", {"k": "bar", "rows": [{"parts": [[137, "137", "o"], [363, "", "w"]], "top": "500 parts"}]}],
-    ["Cut every part into 2. How many parts now? How many are colored?", {"k": "bar", "rows": [{"parts": [[137, "137", "o"], [363, "", "w"]], "top": "500 parts"}, {"parts": [[137, "?", "o"], [363, "", "w"]], "top": "? parts"}]}],
-    ["274 of 1,000 parts. Now put 274 thousandths on the chart.", [{"k": "bar", "rows": [{"parts": [[137, "274", "o"], [363, "", "w"]], "top": "1,000 parts"}]}, {"k": "pv", "cols": "O . t h th", "rows": ["0.???"], "hl": ["t", "h", "th"]}]]], "see": [
-    ["Look at 137/500. A denominator of 1,000 makes it easy to write a decimal.", {"k": "eq", "rows": ["137/500 = ?/1,000"]}],
-    ["Draw 500 and 1,000. 500 times what is 1,000?", [{"k": "bar", "rows": [{"parts": [[500, "500", "o"]]}, {"parts": [[500, "500", "o"], [500, "500", "o"]], "top": "1,000"}]}, {"k": "eq", "rows": ["500 × ? = 1,000"]}]],
-    ["500 × 2 = 1,000. Multiply the top by 2 too.", [{"k": "bar", "rows": [{"parts": [[137, "137", "g"]]}, {"parts": [[137, "137", "g"], [137, "137", "g"]], "top": "?"}]}, {"k": "eq", "rows": ["137 × 2 = ?"]}]],
-    ["137 × 2 = 274. 274 thousandths: the last digit goes in thousandths.", [{"k": "eq", "rows": ["137/500 = 274/1,000"]}, {"k": "pv", "cols": "O . t h th", "rows": ["0.??4"], "hl": ["th"]}]],
-    ["So write the other digits. Then write the decimal.", [{"k": "eq", "rows": ["137/500 = 274/1,000 = ?"]}, {"k": "pv", "cols": "O . t h th", "rows": ["0.??4"], "hl": ["t", "h"]}]]]}
+  "answer": "0.8 = 8/10 and 0.08 = 8/100.",
+  "pic": {"first": true, "see": []},
+  "keep": [{"k": "sq100", "n": 80, "names": ["0.8 = 8 tenths"]}, {"k": "sq100", "n": [80, 8], "names": ["0.8", "0.08 = 8 hundredths"]}, [{"k": "sq100", "n": [80, 8], "names": ["0.8", "0.08"]}, {"k": "eq", "rows": ["0.8 = ?/10", "0.08 = ?/100"], "size": 34}], [{"k": "sq100", "n": [80, 8], "names": ["0.8", "0.08"]}, {"k": "eq", "rows": ["0.8 = 8/10", "0.08 = 8/100"], "size": 34}]]
  },
  "youdo-2": {
-  "goal": "We find: 0.7 and 0.07 as fractions.",
+  "goal": "We find: 3/10, 9/100 and 41/100 as decimals.",
   "steps": [
-   "0.7 has 1 place after the point: 7 tenths.",
-   "0.07 has 2 places: 7 hundredths.",
-   "Tenths are over 10. Hundredths are over 100.",
-   "So 0.7 = 7/10 and 0.07 = 7/100."
+   "Tenths: 1 place after the point. 3/10 is 3 tenths.",
+   "Hundredths: 2 places. 9/100 has no tenths.",
+   "41/100 is 4 tenths and 1 hundredth.",
+   "So 3/10 = 0.3, 9/100 = 0.09 and 41/100 = 0.41."
   ],
-  "why": "1 place after the point is tenths; 2 places is hundredths.",
+  "why": "Tenths take 1 place and hundredths take 2 places after the point.",
   "say": [
-   "0.7 is 7 tenths.",
-   "0.07 is 7 hundredths."
+   "Tenths: 1 place.",
+   "Hundredths: 2 places."
   ],
-  "answer": "0.7 = 7/10 and 0.07 = 7/100."
+  "answer": "3/10 = 0.3, 9/100 = 0.09 and 41/100 = 0.41."
  },
  "youdo-4": {
   "goal": "We decide: which are equal to 0.75?",

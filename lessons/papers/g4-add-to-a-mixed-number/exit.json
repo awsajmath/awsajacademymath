@@ -21,25 +21,25 @@
   {
    "id": "G4_Add_to_a_mixed_number-exit-1",
    "n": 1,
-   "prompt": "Find 3 4/7 + 2/7.",
+   "prompt": "Find 3 4/7 + 5.",
    "kind": "text",
    "answer_line": "",
-   "read_aloud": "Say: \"Find 3 4/7 + 2/7.\" Point to the picture.",
+   "read_aloud": "Say: \"Find 3 4/7 + 5.\" Point to the picture.",
    "ccss": "4.NF.B.3",
    "source_lesson": {
     "title": "Add to a mixed number",
     "url": "lessons/g4-add-to-a-mixed-number/",
     "problem": "Exit 1"
    },
-   "answer": "3 4/7 + 2/7 = 3 6/7",
-   "answer_full": "3 4/7 + 2/7 = 3 6/7",
-   "svg": "<svg data-write=\"1\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 369 109\" width=\"369\" height=\"109\"><svg x=\"0.0\" y=\"0\" width=\"369.0\" height=\"109.0\" viewBox=\"0 0 369 109\"><text x=\"21.78\" y=\"70.5\" font-family=\"Andika, sans-serif\" font-size=\"48\" font-weight=\"700\" text-anchor=\"middle\">3</text><line x1=\"50.910000000000004\" y1=\"53.4\" x2=\"83.71000000000001\" y2=\"53.4\" stroke=\"#222\" stroke-width=\"2.5\"/><text x=\"67.31\" y=\"43.9\" font-family=\"Andika, sans-serif\" font-size=\"38\" font-weight=\"700\" text-anchor=\"middle\">4</text><text x=\"67.31\" y=\"90.64\" font-family=\"Andika, sans-serif\" font-size=\"38\" font-weight=\"700\" text-anchor=\"middle\">7</text><text x=\"118.51\" y=\"66.7\" font-family=\"Andika, sans-serif\" font-size=\"38\" font-weight=\"700\" text-anchor=\"middle\">+</text><line x1=\"153.31\" y1=\"53.4\" x2=\"186.11\" y2=\"53.4\" stroke=\"#222\" stroke-width=\"2.5\"/><text x=\"169.71\" y=\"43.9\" font-family=\"Andika, sans-serif\" font-size=\"38\" font-weight=\"700\" text-anchor=\"middle\">2</text><text x=\"169.71\" y=\"90.64\" font-family=\"Andika, sans-serif\" font-size=\"38\" font-weight=\"700\" text-anchor=\"middle\">7</text><text x=\"220.91\" y=\"66.7\" font-family=\"Andika, sans-serif\" font-size=\"38\" font-weight=\"700\" text-anchor=\"middle\">=</text><rect x=\"248.36\" y=\"21.1\" width=\"49.199999999999996\" height=\"64.6\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\" rx=\"3\" data-cell=\"1\"/><line x1=\"305.56\" y1=\"53.4\" x2=\"361.16\" y2=\"53.4\" stroke=\"#222\" stroke-width=\"2.5\"/><rect x=\"309.61\" y=\"8.5\" width=\"47.5\" height=\"39.9\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\" rx=\"3\" data-cell=\"1\"/><text x=\"333.36\" y=\"90.64\" font-family=\"Andika, sans-serif\" font-size=\"38\" font-weight=\"700\" text-anchor=\"middle\">7</text></svg></svg>",
+   "answer": "3 + 5 = 8; 8 4/7",
+   "answer_full": "3 + 5 = 8; 8 4/7",
+   "svg": "<svg data-write=\"1\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 345 109\" width=\"345\" height=\"109\"><text x=\"21.78\" y=\"70.5\" font-family=\"Andika, sans-serif\" font-size=\"48\" font-weight=\"700\" text-anchor=\"middle\">3</text><line x1=\"50.910000000000004\" y1=\"53.4\" x2=\"83.71000000000001\" y2=\"53.4\" stroke=\"#222\" stroke-width=\"2.5\"/><text x=\"67.31\" y=\"43.9\" font-family=\"Andika, sans-serif\" font-size=\"38\" font-weight=\"700\" text-anchor=\"middle\">4</text><text x=\"67.31\" y=\"90.64\" font-family=\"Andika, sans-serif\" font-size=\"38\" font-weight=\"700\" text-anchor=\"middle\">7</text><text x=\"118.51\" y=\"66.7\" font-family=\"Andika, sans-serif\" font-size=\"38\" font-weight=\"700\" text-anchor=\"middle\">+</text><text x=\"157.41\" y=\"66.7\" font-family=\"Andika, sans-serif\" font-size=\"38\" font-weight=\"700\" text-anchor=\"middle\">5</text><text x=\"196.31\" y=\"66.7\" font-family=\"Andika, sans-serif\" font-size=\"38\" font-weight=\"700\" text-anchor=\"middle\">=</text><rect x=\"223.76000000000002\" y=\"21.1\" width=\"49.199999999999996\" height=\"64.6\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\" rx=\"3\"/><line x1=\"280.96000000000004\" y1=\"53.4\" x2=\"336.56000000000006\" y2=\"53.4\" stroke=\"#222\" stroke-width=\"2.5\"/><rect x=\"285.01000000000005\" y=\"8.5\" width=\"47.5\" height=\"39.9\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\" rx=\"3\"/><text x=\"308.76000000000005\" y=\"90.64\" font-family=\"Andika, sans-serif\" font-size=\"38\" font-weight=\"700\" text-anchor=\"middle\">7</text></svg>",
+   "inline_answer": true,
    "teacher": {
-    "introduce": "We find 3 4/7 + 2/7.",
-    "ell": "Frame: “The whole stays ___. I add the parts.”",
-    "tier2": "Bars: shade the parts in two colors and count them on a bar of 7."
-   },
-   "inline_answer": true
+    "introduce": "We find 3 4/7 + 5.",
+    "ell": "Students say: “I *add the wholes*. / The fraction stays. | 3 + 5 = [8]. / The total is / [8 and 4 sevenths].”",
+    "tier2": "Exit: no change to the task. Read it aloud; answer by pointing or saying."
+   }
   },
   {
    "id": "G4_Add_to_a_mixed_number-exit-2",

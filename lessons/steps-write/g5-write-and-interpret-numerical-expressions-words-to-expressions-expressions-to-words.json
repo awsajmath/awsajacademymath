@@ -111,7 +111,7 @@
   ],
   "answer": "5 × (9 + 6).",
   "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
-  "keep": [[{"k": "own", "marks": [["ring", 1, 1, 212, 53]]}, {"k": "eq", "rows": ["9 + 6"], "size": 36}], [{"k": "own", "marks": [["ring", 1, 80, 212, 53]]}, {"k": "eq", "rows": ["9 + 6      × 5"], "size": 36}], [{"k": "own", "marks": [["ring", 1, 1, 212, 53]]}, {"k": "eq", "rows": ["(9 + 6)      × 5"], "size": 36}], [{"k": "own"}, {"k": "gk", "p": [["eq", "{b:5 × (9 + 6)}", 44]]}]]
+  "keep": [[{"k": "eq", "rows": ["[add 9 and 6], then multiply by 5"], "size": 30}, {"k": "eq", "rows": ["9 + 6"], "size": 36}], [{"k": "eq", "rows": ["add 9 and 6, [then multiply by 5]"], "size": 30}, {"k": "eq", "rows": ["9 + 6      × 5"], "size": 36}], [{"k": "eq", "rows": ["[add 9 and 6], then multiply by 5"], "size": 30}, {"k": "eq", "rows": ["(9 + 6)      × 5"], "size": 36}], [{"k": "eq", "rows": ["add 9 and 6, then multiply by 5"], "size": 30}, {"k": "gk", "p": [["eq", "{b:5 × (9 + 6)}", 44]]}]]
  },
  "ido-0": {
   "asks": {"n": 4, "2": "× comes before +. How can we make 8 + 7 come first?"},

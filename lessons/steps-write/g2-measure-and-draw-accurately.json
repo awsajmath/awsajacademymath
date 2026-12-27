@@ -48,23 +48,23 @@
   "answer": "36 + 27 = 63."
  },
  "exit-0": {
-  "asks": {"n": 4, "2": "Do we count the jumps or the marks?"},
-  "goal": "We find: how long the line is.",
+  "asks": {"n": 4, "1": "Where does the line end on the ruler?"},
+  "goal": "We find: how long the line is. Then we draw a 10 cm line.",
   "steps": [
-   "One end of the line is lined up with 0.",
-   "Jump 1 cm at a time to the other end.",
-   "Count the jumps, not the marks.",
-   "So there are 7 jumps. The line is 7 cm long."
+   "The line starts at 0. Follow the other end down.",
+   "It ends at 7. The line is 7 cm long.",
+   "Draw: put 0 of the ruler on a dot. Make a dot at 10.",
+   "So join the dots. The new line is 10 cm long."
   ],
-  "why": "Each jump is 1 cm. The number of jumps from 0 is the length.",
+  "why": "The number of cm from 0 is the length.",
   "say": [
    "Start at 0.",
-   "Jump 1 cm at a time.",
-   "It is 7 cm long."
+   "It is 7 cm long.",
+   "Dot at 0, dot at 10. Join."
   ],
-  "answer": "The line is 7 cm long.",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
-  "keep": [{"k": "own", "marks": [["ring", 12, 72, 28, 32], ["dot", 26, 22, "r"]], "crop": [0, -34, 470, 142]}, {"k": "own", "marks": [["path", "M26,18 Q49,-12 72,18", "o"], ["path", "M72,18 Q95,-12 118,18", "o"], ["path", "M118,18 Q141,-12 164,18", "o"], ["path", "M164,18 Q187,-12 210,18", "o"], ["path", "M210,18 Q233,-12 256,18", "o"], ["path", "M256,18 Q279,-12 302,18", "o"], ["path", "M302,18 Q325,-12 348,18", "o"]], "crop": [0, -34, 470, 142]}, {"k": "own", "marks": [["path", "M26,18 Q49,-12 72,18", "o"], ["path", "M72,18 Q95,-12 118,18", "o"], ["path", "M118,18 Q141,-12 164,18", "o"], ["path", "M164,18 Q187,-12 210,18", "o"], ["path", "M210,18 Q233,-12 256,18", "o"], ["path", "M256,18 Q279,-12 302,18", "o"], ["path", "M302,18 Q325,-12 348,18", "o"], ["t", 49.0, -12, "1", "k", 27], ["t", 95.0, -12, "2", "k", 27], ["t", 141.0, -12, "3", "k", 27], ["t", 187.0, -12, "4", "k", 27], ["t", 233.0, -12, "5", "k", 27], ["t", 279.0, -12, "6", "k", 27], ["t", 325.0, -12, "?", "k", 27]], "crop": [0, -34, 470, 142]}, [{"k": "own", "marks": [["path", "M26,18 Q49,-12 72,18", "o"], ["path", "M72,18 Q95,-12 118,18", "o"], ["path", "M118,18 Q141,-12 164,18", "o"], ["path", "M164,18 Q187,-12 210,18", "o"], ["path", "M210,18 Q233,-12 256,18", "o"], ["path", "M256,18 Q279,-12 302,18", "o"], ["path", "M302,18 Q325,-12 348,18", "o"], ["t", 49.0, -12, "1", "b", 27], ["t", 95.0, -12, "2", "b", 27], ["t", 141.0, -12, "3", "b", 27], ["t", 187.0, -12, "4", "b", 27], ["t", 233.0, -12, "5", "b", 27], ["t", 279.0, -12, "6", "b", 27], ["t", 325.0, -12, "7", "b", 27]], "crop": [0, -34, 470, 142]}, {"k": "gk", "p": [["t", "7 jumps of 1 cm = 7 cm", "b", 30]]}]]
+  "answer": "7 cm, and a line 10 cm long.",
+  "keep": [{"k": "own", "marks": [["ring", 12, 72, 28, 32]]}, {"k": "own", "marks": [["ring", 12, 72, 28, 32], ["ring", 332, 72, 32, 32]]}, {"k": "line", "lo": 0, "hi": 12, "step": 1, "lab": 1, "pts": [[0, "0", "r"], [10, "10", "r"]]}, [{"k": "bar", "rows": [{"parts": [[10, "10 cm", "r"], [2, "", "n"]], "lab": ""}], "h": 90}, {"k": "line", "lo": 0, "hi": 12, "step": 1, "lab": 1, "pts": [[0, "0", "r"], [10, "10", "r"]], "h": 150}]],
+  "pic": {"first": true, "see": []}
  },
  "ido-0": {
   "goal": "We find: how long the line is.",
@@ -151,22 +151,22 @@
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  },
  "ido-1": {
-  "goal": "We find: how long the line is in mm.",
+  "goal": "We find: how long the line is in mm. Then we draw it.",
   "steps": [
-   "Each cm has 10 small steps. 1 cm = 10 mm.",
-   "The line starts at 0. The last cm mark is 4 cm.",
-   "4 cm = 40 mm.",
-   "Count the small marks after 4 cm, 1 mm each.",
-   "So 40 + 5 = 45. The line is 45 mm long."
+   "The line starts at 0. The last cm mark is 4 cm. That is 40 mm.",
+   "Count 5 small marks more: 40 + 5 = 45. The line is 45 mm.",
+   "Draw: put 0 of the ruler on a dot. Make a dot at 45 mm.",
+   "So join the 2 dots. The new line is 45 mm too."
   ],
-  "why": "1 cm is 10 mm. We add the small marks after the last cm.",
+  "why": "Both lines go from 0 to 45 mm on the ruler.",
   "say": [
    "4 cm is 40 mm.",
-   "Count on the small marks.",
-   "It is 45 mm long."
+   "40 + 5 = 45.",
+   "Dot at 0, dot at 45. Join."
   ],
-  "answer": "The line is 45 mm long.",
-  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+  "answer": "45 mm, and a line 45 mm long.",
+  "keep": [{"k": "own", "marks": [["ring", 250, 72, 32, 34, "r"], ["line", 26, 22, 266, 22, "r"], ["t", 146, 8, "40 mm", "k", 24]], "crop": [0, -50, 532, 158]}, [{"k": "own", "marks": [["ring", 250, 72, 32, 34, "r"], ["line", 26, 22, 266, 22, "r"], ["t", 146, 8, "40 mm", "k", 24], ["line", 266, 22, 296, 22, "o"], ["t", 290, 8, "5", "k", 24]], "h": 180, "crop": [0, -50, 532, 158]}, {"k": "eq", "rows": ["40 + 5 = 45"]}], {"k": "own", "marks": [["dot", 26, -30, "r"], ["dot", 296, -30, "r"]], "crop": [0, -50, 532, 158]}, {"k": "own", "marks": [["dot", 26, -30, "r"], ["dot", 296, -30, "r"], ["line", 26, -30, 296, -30, "r"]], "crop": [0, -50, 532, 158]}],
+  "pic": {"first": true, "see": []}
  },
  "wedo-1": {
   "goal": "We find: how long the line is in mm.",

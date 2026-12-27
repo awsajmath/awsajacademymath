@@ -66,11 +66,11 @@
   },
   {
    "n": 8,
-   "say": "Let's count the bead string in 10s.",
-   "ask": "What numbers do you say?",
+   "say": "Each block is 10. Count with me.",
+   "ask": "What comes next? What comes next when we go back?",
    "look_for": {
-    "right": "10, 20, 30, 40, 50",
-    "mistake": "Counts every bead."
+    "right": "30, 40, 50. Back: 30, 20, 10.",
+    "mistake": "Writes 21, 22: counts in 1s, not 10s."
    }
   },
   {
@@ -148,10 +148,10 @@
   {
    "n": 17,
    "say": "Show me what you learned today.",
-   "ask": "What numbers are missing?",
+   "ask": "What numbers are missing on each track?",
    "look_for": {
-    "right": "20, 30",
-    "mistake": "Writes 11 and 12: counts on 1, not 10."
+    "right": "20, 40 and 40, 30",
+    "mistake": "Writes 11 after 10: counts in 1s, not 10s."
    }
   },
   {

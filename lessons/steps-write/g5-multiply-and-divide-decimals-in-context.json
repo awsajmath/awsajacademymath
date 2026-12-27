@@ -195,7 +195,7 @@
   "goal": "We find: how much Rashid got each time.",
   "steps": [
    "Read the story two times. Circle 7 and 29.40.",
-   "Draw a bar: QR 29.40 in 7 equal parts. 1 part is missing: divide.",
+   "Draw a bar: QR 29.40 in 7 equal parts. 1 part is missing: circle ÷.",
    "Write 7 outside and 29.40 inside. Put the decimal point on top. 2 tens will not share into 7. Look at 29 ones.",
    "Ones: 29 ÷ 7 = 4 r 1. Exchange the 1 one left for 10 tenths: 10 + 4 = 14 tenths.",
    "Tenths: 14 ÷ 7 = 2. There are no hundredths: write 0.",
@@ -208,45 +208,44 @@
    "Rashid got QR 4.20."
   ],
   "answer": "QR 29.40 ÷ 7 = QR 4.20. Rashid got QR 4.20 each time.",
-  "keep": [1, 3, 6, {"k": "tab", "head": ["", "T", "O", ".", "t", "h"], "rows": [["answer", "", "4", ".", "?", "?"], ["7 )", "2", "9", ".", "14", "0"]], "first": true}, {"k": "tab", "head": ["", "T", "O", ".", "t", "h"], "rows": [["answer", "", "4", ".", "2", "0"], ["7 )", "2", "9", ".", "14", "0"]], "first": true}, [{"k": "tab", "head": ["", "T", "O", ".", "t", "h"], "rows": [["answer", "", "4", ".", "2", "0"], ["7 )", "2", "9", ".", "14", "0"]], "first": true}, {"k": "eq", "rows": ["QR 29.40 ÷ 7 = QR 4.20"]}]]
+  "pic": {"first": true, "see": []},
+  "keep": [{"k": "story", "nums": ["7 times", "QR 29.40"], "q": "How much each time?"}, [{"k": "bar", "rows": [{"lab": "", "parts": [[1, "?", "w"], [1, "?", "w"], [1, "?", "w"], [1, "?", "w"], [1, "?", "w"], [1, "?", "w"], [1, "?", "w"]], "top": "QR 29.40"}]}, {"k": "eq", "rows": ["1 part is missing: ÷"], "size": 30}], {"k": "tab", "head": ["", "T", "O", ".", "t", "h"], "rows": [["answer", "", "", ".", "", ""], ["7 )", "2", "9", ".", "4", "0"]], "first": true}, {"k": "tab", "head": ["", "T", "O", ".", "t", "h"], "rows": [["answer", "", "4", ".", "", ""], ["7 )", "2", "9", ".", "14", "0"]], "first": true}, {"k": "tab", "head": ["", "T", "O", ".", "t", "h"], "rows": [["answer", "", "4", ".", "2", "0"], ["7 )", "2", "9", ".", "14", "0"]], "first": true}, [{"k": "bar", "rows": [{"lab": "", "parts": [[1, "4.20", "g"], [1, "4.20", "g"], [1, "4.20", "g"], [1, "4.20", "g"], [1, "4.20", "g"], [1, "4.20", "g"], [1, "4.20", "g"]], "top": "QR 29.40"}]}, {"k": "eq", "rows": ["QR 29.40 ÷ 7 = QR 4.20"], "size": 32}]]
  },
  "exit-0": {
-  "goal": "We find: the length of one rod.",
+  "goal": "We find: the length of 1 rod.",
   "steps": [
    "Read the story two times. Circle 7 and 0.84.",
-   "Draw a bar: 0.84 m in 7 equal parts. 1 part is missing: divide.",
-   "Write 7 outside and 0.84 inside. Put the decimal point on top, over the point inside.",
-   "There are no ones: write 0 on top. Tenths: 8 ÷ 7 = 1 r 1.",
-   "Exchange the 1 tenth left for 10 hundredths: 10 + 4 = 14. Hundredths: 14 ÷ 7 = 2.",
-   "So 0.84 ÷ 7 = 0.12. One rod is 0.12 m long."
+   "Cut the bar into 7 equal parts. All 7 parts are 0.84 m. 1 part is missing: circle ÷.",
+   "0.84 is 84 hundredths. Work out 84 ÷ 7.",
+   "So 84 hundredths ÷ 7 = 12 hundredths. 1 rod is 0.12 m long."
   ],
-  "why": "We know the whole and one part is missing, so we divide.",
+  "why": "We know the whole and one part is missing, so we divide. Check: 0.12 × 7 = 0.84.",
   "say": [
    "One part is missing.",
    "I divide 0.84 by 7.",
-   "One rod is 0.12 m."
+   "1 rod is 0.12 m."
   ],
-  "answer": "0.84 m ÷ 7 = 0.12 m. One rod is 0.12 m long.",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
-  "keep": [{"k": "story", "nums": ["7 rods", "0.84 m"], "q": "How long is one rod?"}, {"k": "bar", "rows": [{"lab": "", "parts": [[1, "?", "w"], [1, "?", "w"], [1, "?", "w"], [1, "?", "w"], [1, "?", "w"], [1, "?", "w"], [1, "?", "w"]], "top": "0.84 m"}]}, {"k": "tab", "head": ["", "O", ".", "t", "h"], "rows": [["answer", "", ".", "", ""], ["7 )", "0", ".", "8", "4"]], "first": true}, {"k": "tab", "head": ["", "O", ".", "t", "h"], "rows": [["answer", "0", ".", "1", ""], ["7 )", "0", ".", "8", "¹4"]], "first": true}, {"k": "tab", "head": ["", "O", ".", "t", "h"], "rows": [["answer", "0", ".", "1", "2"], ["7 )", "0", ".", "8", "¹4"]], "first": true}, [{"k": "bar", "rows": [{"lab": "", "parts": [[1, "0.12", "b"], [1, "0.12", "b"], [1, "0.12", "b"], [1, "0.12", "b"], [1, "0.12", "b"], [1, "0.12", "b"], [1, "0.12", "b"]], "top": "0.84 m"}]}, {"k": "gk", "p": [["eq", "0.84 ÷ 7 = {b:0.12}", 36], ["eq", "one rod = {b:0.12 m}", 36]]}]]
+  "answer": "0.84 m ÷ 7 = 0.12 m. 1 rod is 0.12 m long.",
+  "pic": {"first": true, "see": []},
+  "keep": [{"k": "story", "nums": ["7 rods", "0.84 m"], "q": "How long is 1 rod?"}, [{"k": "bar", "rows": [{"lab": "", "parts": [[1, "?", "w"], [1, "?", "w"], [1, "?", "w"], [1, "?", "w"], [1, "?", "w"], [1, "?", "w"], [1, "?", "w"]], "top": "0.84 m"}]}, {"k": "eq", "rows": ["1 part is missing: ÷"], "size": 30}], [{"k": "bar", "rows": [{"lab": "", "parts": [[1, "?", "w"], [1, "?", "w"], [1, "?", "w"], [1, "?", "w"], [1, "?", "w"], [1, "?", "w"], [1, "?", "w"]], "top": "0.84 m"}]}, {"k": "eq", "rows": ["84 hundredths ÷ 7 = ?"], "size": 30}], [{"k": "bar", "rows": [{"lab": "", "parts": [[1, "0.12", "g"], [1, "0.12", "g"], [1, "0.12", "g"], [1, "0.12", "g"], [1, "0.12", "g"], [1, "0.12", "g"], [1, "0.12", "g"]], "top": "0.84 m"}]}, {"k": "eq", "rows": ["0.84 ÷ 7 = 0.12"], "size": 34}]]
  },
  "exit-1": {
-  "goal": "We find: 5 × QR 1.09 = ?",
+  "goal": "We find: the cost of 5 bottles.",
   "steps": [
-   "Draw a bar model with 5 equal parts. Each part is QR 1.09.",
+   "Draw a bar with 5 equal parts. Each part is QR 1.09. The whole is missing: circle ×.",
    "Multiply the riyals: 5 × QR 1 = QR 5.",
-   "Multiply the dirhams: 5 × 9 dh = 45 dh.",
-   "So 5 bottles cost QR 5 and 45 dh. With a point, that is QR 5.45."
+   "Multiply the dirhams: 5 × 9 dirhams = 45 dirhams.",
+   "So 5 bottles cost 5 riyals and 45 dirhams: QR 5.45."
   ],
-  "why": "Each one costs the same. Equal parts mean we multiply.",
+  "why": "Each bottle costs the same. We know one part, and the whole is missing, so we multiply.",
   "say": [
-   "5 equal parts.",
+   "The whole is missing.",
    "Multiply riyals, then dirhams.",
    "QR 5.45."
   ],
-  "answer": "QR 5.45",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the card's numbers.",
-  "keep": [{"k": "bar", "rows": [{"lab": "", "parts": [[1, "QR 1.09", "g"], [1, "QR 1.09", "g"], [1, "QR 1.09", "g"], [1, "QR 1.09", "g"], [1, "QR 1.09", "g"]], "top": "?"}]}, [{"k": "bar", "rows": [{"lab": "", "parts": [[1, "QR 1.09", "g"], [1, "QR 1.09", "g"], [1, "QR 1.09", "g"], [1, "QR 1.09", "g"], [1, "QR 1.09", "g"]], "top": "?"}]}, {"k": "tab", "head": ["", "Riyals", "Dirhams"], "rows": [["1 bottle", "1", "9"], ["5 bottles", "5", "?"]], "first": true, "hc": [1]}], [{"k": "bar", "rows": [{"lab": "", "parts": [[1, "QR 1.09", "g"], [1, "QR 1.09", "g"], [1, "QR 1.09", "g"], [1, "QR 1.09", "g"], [1, "QR 1.09", "g"]], "top": "?"}]}, {"k": "tab", "head": ["", "Riyals", "Dirhams"], "rows": [["1 bottle", "1", "9"], ["5 bottles", "5", "45"]], "first": true, "hc": [2]}], [{"k": "bar", "rows": [{"lab": "", "parts": [[1, "QR 1.09", "g"], [1, "QR 1.09", "g"], [1, "QR 1.09", "g"], [1, "QR 1.09", "g"], [1, "QR 1.09", "g"]], "top": "QR 5.45"}]}, {"k": "gk", "p": [["eq", "5 × QR 1.09 = {b:QR 5.45}", 36]]}]]
+  "answer": "QR 1.09 × 5 = QR 5.45",
+  "pic": {"first": true, "see": []},
+  "keep": [[{"k": "bar", "rows": [{"lab": "", "parts": [[1, "QR 1.09", "g"], [1, "QR 1.09", "g"], [1, "QR 1.09", "g"], [1, "QR 1.09", "g"], [1, "QR 1.09", "g"]], "top": "?"}]}, {"k": "eq", "rows": ["the whole is missing: ×"], "size": 30}], [{"k": "bar", "rows": [{"lab": "", "parts": [[1, "QR 1.09", "g"], [1, "QR 1.09", "g"], [1, "QR 1.09", "g"], [1, "QR 1.09", "g"], [1, "QR 1.09", "g"]], "top": "?"}]}, {"k": "tab", "head": ["", "Riyals", "Dirhams"], "rows": [["1 bottle", "1", "9"], ["5 bottles", "5", "?"]], "first": true, "hc": [1]}], [{"k": "bar", "rows": [{"lab": "", "parts": [[1, "QR 1.09", "g"], [1, "QR 1.09", "g"], [1, "QR 1.09", "g"], [1, "QR 1.09", "g"], [1, "QR 1.09", "g"]], "top": "?"}]}, {"k": "tab", "head": ["", "Riyals", "Dirhams"], "rows": [["1 bottle", "1", "9"], ["5 bottles", "5", "45"]], "first": true, "hc": [2]}], [{"k": "bar", "rows": [{"lab": "", "parts": [[1, "QR 1.09", "g"], [1, "QR 1.09", "g"], [1, "QR 1.09", "g"], [1, "QR 1.09", "g"], [1, "QR 1.09", "g"]], "top": "QR 5.45"}]}, {"k": "eq", "rows": ["QR 1.09 × 5 = QR 5.45"], "size": 32}]]
  },
  "youdo-2": {
   "goal": "We find: how much Hamad saved each week.",
@@ -270,7 +269,7 @@
  "wedo-2": {
   "goal": "We find: 5 × QR 3.29, then the change from QR 20.",
   "steps": [
-   "Draw a bar model. The whole is QR 20, the money paid.",
+   "Draw a bar model. 2 QR 10 notes make QR 20. The whole is QR 20.",
    "Riyals: 5 × QR 3 = QR 15. Dirhams: 5 × 29 dh = 145 dh.",
    "Exchange 100 dh for QR 1. The cost is QR 16.45.",
    "Count up. Jump from QR 16.45 to QR 17: 55 dh.",
@@ -284,8 +283,8 @@
    "The change is QR 3.55."
   ],
   "answer": "QR 16.45; QR 3.55",
-  "keep": [0, {"k": "bar", "rows": [{"parts": [[1, "QR 3", "b"], [1, "QR 3", "b"], [1, "QR 3", "b"], [1, "QR 3", "b"], [1, "QR 3", "b"]], "top": "QR 15"}, {"parts": [[1, "29 dh", "g"], [1, "29 dh", "g"], [1, "29 dh", "g"], [1, "29 dh", "g"], [1, "29 dh", "g"]], "top": "145 dh"}], "fit": true}, [{"k": "bar", "rows": [{"parts": [[100, "100 dh", "g"], [45, "45 dh", "b"]], "top": "145 dh"}, {"parts": [[100, "QR 1", "y"], [45, "45 dh", "b"]]}]}, {"k": "eq", "rows": ["QR 15 + QR 1 + 45 dh = QR 16.45"]}], {"k": "open", "stops": ["QR 16.45", "QR 17", "QR 20"], "jumps": [[0, 1, "55 dh"]]}, {"k": "open", "stops": ["QR 16.45", "QR 17", "QR 20"], "jumps": [[0, 1, "55 dh"], [1, 2, "QR 3"]]}, {"k": "open", "stops": ["QR 16.45", "QR 17", "QR 20"], "jumps": [[0, 1, "55 dh"], [1, 2, "QR 3"], [0, 2, "QR 3.55", "b"]]}],
-  "makePics": [-1, {"k": "grp", "n": 5, "each": 1, "as": "txt", "t": "QR 3.29"}, {"k": "gk", "p": [["mon", ["n1", "n1", "n1", "n1", "n1", "n1", "n1", "n1", "n1", "n1", "n1", "n1", "n1", "n1", "n1"], {}]]}, {"k": "grp", "n": 5, "each": 1, "as": "txt", "t": "29 dh"}, {"k": "gk", "p": [["mon", ["n10", "n5", "n1", "c25", "c10", "c10"], {}], ["t", "100 dh → QR 1", "g", 30]]}, {"k": "open", "stops": ["QR 16.45", "QR 20"], "jumps": []}, {"k": "gk", "p": [["mon", ["c50", "c5"], {}], ["t", "QR 16.45 → QR 17", "b", 30]]}, {"k": "gk", "p": [["mon", ["c50", "c5", "n1", "n1", "n1"], {}], ["t", "QR 16.45 → QR 20", "b", 30]]}, {"k": "gk", "p": [["mon", ["c50", "c5", "n1", "n1", "n1"], {}], ["t", "?", "r", 40]]}]
+  "keep": [{"k": "bar", "rows": [{"parts": [[16.45, "5 comics", "b"], [3.55, "change ?", "w"]], "top": "QR 20"}]}, {"k": "bar", "rows": [{"parts": [[1, "QR 3", "b"], [1, "QR 3", "b"], [1, "QR 3", "b"], [1, "QR 3", "b"], [1, "QR 3", "b"]], "top": "QR 15"}, {"parts": [[1, "29 dh", "g"], [1, "29 dh", "g"], [1, "29 dh", "g"], [1, "29 dh", "g"], [1, "29 dh", "g"]], "top": "145 dh"}], "fit": true}, [{"k": "bar", "rows": [{"parts": [[100, "100 dh", "g"], [45, "45 dh", "b"]], "top": "145 dh"}, {"parts": [[100, "QR 1", "y"], [45, "45 dh", "b"]]}]}, {"k": "eq", "rows": ["QR 15 + QR 1 + 45 dh = QR 16.45"]}], {"k": "open", "stops": ["QR 16.45", "QR 17", "QR 20"], "jumps": [[0, 1, "55 dh"]]}, {"k": "open", "stops": ["QR 16.45", "QR 17", "QR 20"], "jumps": [[0, 1, "55 dh"], [1, 2, "QR 3"]]}, {"k": "open", "stops": ["QR 16.45", "QR 17", "QR 20"], "jumps": [[0, 1, "55 dh"], [1, 2, "QR 3"], [0, 2, "QR 3.55", "b"]]}],
+  "pic": {"first": true, "see": []}
  },
  "pre-2": {
   "asks": {"n": 3, "1": "Do we know the whole, or must we find it?"},

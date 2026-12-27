@@ -140,20 +140,19 @@
   "answer": "10% of 90 = 9."
  },
  "youdo-3": {
-  "goal": "We find: 75% of 60.",
+  "goal": "We find: 25% of 48.",
   "steps": [
-   "Draw a bar for 60 in 4 equal parts. Each part is 25%.",
-   "Find 25%: 60 ÷ 4 = 15.",
-   "75% is 3 parts: 3 × 15 = 45.",
-   "So 75% of 60 = 45."
+   "Draw a bar for 48 in 4 equal parts. Each part is 25%.",
+   "Find 25%: 48 ÷ 4 = 12.",
+   "So 25% of 48 = 12."
   ],
-  "why": "25% is 15, and 75% is 3 parts: 3 × 15 = 45.",
+  "why": "4 equal parts of 12 make 48.",
   "say": [
-   "25%: 60 ÷ 4 = 15.",
-   "3 parts: 3 × 15 = 45.",
-   "75% of 60 is 45."
+   "25% is 1 part.",
+   "48 ÷ 4 = 12.",
+   "25% of 48 is 12."
   ],
-  "answer": "75% of 60 = 45."
+  "answer": "25% of 48 = 12."
  },
  "youdo-6": {
   "goal": "We find: 3 ways that work.",
@@ -425,18 +424,19 @@
   "fill": ["20"]
  },
  "youdo-9": {
-  "goal": "We find: 25% of 48.",
+  "goal": "We find: 75% of 60.",
   "steps": [
-   "Draw a bar for 48 in 4 equal parts. Each part is 25%.",
-   "Find 25%: 48 ÷ 4 = 12.",
-   "So 25% of 48 = 12."
+   "Draw a bar for 60 in 4 equal parts. Each part is 25%.",
+   "Find 25%: 60 ÷ 4 = 15.",
+   "75% is 3 parts: 3 × 15 = 45.",
+   "So 75% of 60 = 45."
   ],
-  "why": "4 equal parts of 12 make 48.",
+  "why": "25% is 15, and 75% is 3 parts: 3 × 15 = 45.",
   "say": [
-   "25% is 1 part.",
-   "48 ÷ 4 = 12.",
-   "25% of 48 is 12."
+   "25%: 60 ÷ 4 = 15.",
+   "3 parts: 3 × 15 = 45.",
+   "75% of 60 is 45."
   ],
-  "answer": "25% of 48 = 12."
+  "answer": "75% of 60 = 45."
  }
 }

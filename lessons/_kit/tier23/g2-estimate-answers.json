@@ -26,6 +26,8 @@
   "91ddf57696": "Give the first step: 22 + 21 = 43 is written. Ask, is 43 more than 40?",
   "e61be5b90b": "Give the first step: 604 is close to 600 is written. Student rounds 38, then adds.",
   "10064cd67a": "Give the first number. The student finds the rest, then tries a different first number.",
-  "57657a1724": "Give the first number. The student finds the rest, then tries a different first number."
+  "57657a1724": "Give the first number. The student finds the rest, then tries a different first number.",
+  "cb3cf304fa": "Do the estimate only: 600 − 200. Then check the exact answer 415.",
+  "c51c86e2ae": "Exit: no change to the task. Read it aloud; answer by pointing or saying."
  }
 }

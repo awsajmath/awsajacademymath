@@ -84,11 +84,11 @@
   },
   {
    "n": 10,
-   "say": "Check if the hour hand has reached 6 yet.",
-   "ask": "What is the time?",
+   "say": "Count in 5s to find 40 minutes on the clock.",
+   "ask": "Where does the minute hand go?",
    "look_for": {
-    "right": "5:55",
-    "mistake": "Writes 6:05: mixes up 5 minutes to 6 and 5 minutes past 6."
+    "right": "minute hand on 8; hour hand between 10 and 11",
+    "mistake": "Puts the minute hand on 4: reads 40 minutes as 4."
    }
   },
   {
@@ -111,11 +111,11 @@
   },
   {
    "n": 13,
-   "say": "Count in 5s to find 40 minutes on the clock.",
-   "ask": "Where does the minute hand go?",
+   "say": "Check if the hour hand has reached 6 yet.",
+   "ask": "What is the time?",
    "look_for": {
-    "right": "minute hand on 8; hour hand between 10 and 11",
-    "mistake": "Puts the minute hand on 4: reads 40 minutes as 4."
+    "right": "5:55",
+    "mistake": "Writes 6:05: mixes up 5 minutes to 6 and 5 minutes past 6."
    }
   },
   {
@@ -129,11 +129,11 @@
   },
   {
    "n": 15,
-   "say": "Start at the first star and go as far as you can.",
-   "ask": "What is the time?",
+   "say": "Count in 5s to find 25 minutes on the clock.",
+   "ask": "Where does the minute hand go?",
    "look_for": {
-    "right": "7:10",
-    "mistake": "Writes 10:7: puts the minutes before the hour."
+    "right": "minute hand on 5; hour hand between 4 and 5",
+    "mistake": "Putting the minute hand on 25."
    }
   },
   {
@@ -159,17 +159,17 @@
    "say": "Let's check your You Do answers.",
    "ask": "What is the time in problem 2?",
    "look_for": {
-    "right": "1: 7:10 · 2: 8:05 · 3: 3:57 5:37 7:35 7:53. Not 3:75 or 5:73. There are only 60 minutes.",
+    "right": "1: minute hand on 5; hour hand between 4 and 5 · 2: 8:05 · 3: 3:57 5:37 7:35 7:53. Not 3:75 or 5:73. There are only 60 minutes.",
     "mistake": "Writes 8:50 for 2: forgets the 0 in 8:05."
    }
   },
   {
    "n": 19,
-   "say": "Work alone, then check how you feel.",
-   "ask": "What is the time?",
+   "say": "Show me what you learned today on your own.",
+   "ask": "What time is it on clock A? Where do the hands go for 6:20?",
    "look_for": {
-    "right": "9:45",
-    "mistake": "Writes 10:45: reads the hour hand as 10, the next hour."
+    "right": "A: 9:45 · B: long hand on 4, short hand between 6 and 7",
+    "mistake": "Writes 10:45 for A: reads the next hour."
    }
   },
   {
@@ -192,6 +192,15 @@
   },
   {
    "n": 22,
+   "say": "Start at the first star and go as far as you can.",
+   "ask": "What is the time?",
+   "look_for": {
+    "right": "7:10",
+    "mistake": "Writes 10:7: puts the minutes before the hour."
+   }
+  },
+  {
+   "n": 23,
    "say": "Count in 5s to find 50 minutes on the clock.",
    "ask": "Where does the minute hand go?",
    "look_for": {
@@ -200,7 +209,7 @@
    }
   },
   {
-   "n": 23,
+   "n": 24,
    "say": "Think about which number goes first on a digital clock.",
    "ask": "Is Hamad right?",
    "look_for": {
@@ -209,21 +218,12 @@
    }
   },
   {
-   "n": 24,
+   "n": 25,
    "say": "Find the hour first, then count the minutes past.",
    "ask": "What is the time?",
    "look_for": {
     "right": "10:50",
     "mistake": "Writes 11:50: reads the hour hand as 11, the next hour."
-   }
-  },
-  {
-   "n": 25,
-   "say": "Count in 5s to find 25 minutes on the clock.",
-   "ask": "Where does the minute hand go?",
-   "look_for": {
-    "right": "minute hand on 5; hour hand between 4 and 5",
-    "mistake": "Putting the minute hand on 25."
    }
   },
   {

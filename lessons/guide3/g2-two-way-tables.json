@@ -84,11 +84,11 @@
   },
   {
    "n": 10,
-   "say": "The total is 10, and one part is 5.",
-   "ask": "What is the missing number?",
+   "say": "I look across the row, then down the column.",
+   "ask": "Which numbers do we add for the Class A total?",
    "look_for": {
-    "right": "5",
-    "mistake": "Adds 10 + 5 = 15."
+    "right": "5 and 9",
+    "mistake": "Adds across the Total row, not down Class A."
    }
   },
   {
@@ -166,10 +166,10 @@
   {
    "n": 19,
    "say": "Work alone, then check how you feel.",
-   "ask": "How many more chose Football than Rugby?",
+   "ask": "Do we add across or down for the Football total?",
    "look_for": {
-    "right": "1: 20 · 2: 5",
-    "mistake": "Writes 19 for card 2: adds 12 + 7."
+    "right": "1: 39; 21 more · 2: 25 + 12 = 37",
+    "mistake": "2: writes 39: adds across the row, not down Class 3."
    }
   },
   {

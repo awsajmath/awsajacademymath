@@ -30,19 +30,18 @@
   "answer": "1 m = 100 cm."
  },
  "ido-1": {
-  "goal": "We find: 10 feet = ? inches.",
+  "goal": "We find: 5 feet = ? inches and 5 feet 8 inches = ? inches.",
   "steps": [
-   "1 foot = 12 inches.",
-   "Each row adds 12 inches. Do the same to both sides.",
-   "So 10 feet = 10 × 12 = 120 inches."
+   "5 feet: 1 foot = 12 inches. 5 × 12 = 60.",
+   "5 feet 8 inches: 60 + 8 = 68.",
+   "So 5 feet = 60 inches and 5 feet 8 inches = 68 inches."
   ],
-  "why": "Each foot is 12 inches. Check: 120 ÷ 12 = 10.",
+  "why": "Each foot is 12 inches. 5 feet is 60 inches, and 8 inches more makes 68 inches.",
   "say": [
    "1 foot = 12 inches.",
-   "Big to small: multiply.",
-   "10 feet = 120 inches."
+   "5 feet = 60 inches."
   ],
-  "answer": "10 feet = 120 inches."
+  "answer": "5 feet = 60 inches and 5 feet 8 inches = 68 inches."
  },
  "wedo-0": {
   "goal": "We find: 40 pints = ? gallons.",
@@ -61,18 +60,19 @@
   "answer": "40 pints = 5 gallons."
  },
  "wedo-1": {
-  "goal": "We find: 5 feet = ? inches and 5 feet 8 inches = ? inches.",
+  "goal": "We find: 10 feet = ? inches.",
   "steps": [
-   "5 feet: 1 foot = 12 inches. 5 × 12 = 60.",
-   "5 feet 8 inches: 60 + 8 = 68.",
-   "So 5 feet = 60 inches and 5 feet 8 inches = 68 inches."
+   "1 foot = 12 inches.",
+   "Each row adds 12 inches. Do the same to both sides.",
+   "So 10 feet = 10 × 12 = 120 inches."
   ],
-  "why": "Each foot is 12 inches. 5 feet is 60 inches, and 8 inches more makes 68 inches.",
+  "why": "Each foot is 12 inches. Check: 120 ÷ 12 = 10.",
   "say": [
    "1 foot = 12 inches.",
-   "5 feet = 60 inches."
+   "Big to small: multiply.",
+   "10 feet = 120 inches."
   ],
-  "answer": "5 feet = 60 inches and 5 feet 8 inches = 68 inches."
+  "answer": "10 feet = 120 inches."
  },
  "youdo-0": {
   "goal": "We find: 1 foot = ? inches.",

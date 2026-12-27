@@ -24,7 +24,7 @@
   {"n": 21, "say": "Now try this one on your own.", "ask": "What does 9h mean?", "look_for": {"right": "39", "mistake": "Circles True: adds 9 and 4, not multiplies."}},
   {"n": 22, "say": "5p means 5 × p. Then add 20.", "ask": "What is c when p = 4?", "look_for": {"right": "P = 1, c = 25 · p = 2, c = 30 · p = 3, c = 35. p = 4 does not work: c is 40.", "mistake": "Adds 5 + p + 20."}},
   {"n": 23, "say": "Check your answers and fix any mistakes.", "ask": "What is c when h = 2?", "look_for": {"right": "1: 24 · 2: 21 cm² · 3: 8 · 20 · 50 · 4: 6a · 5: 18; 21 · 6: 50; QR 70 · 7: 39 · False: 9 times 4 is 36, then add 3 · 8: P = 1, c = 25 · p = 2, c = 30 · p = 3, c = 35. p = 4 does not work: c is 40.", "mistake": "Writes 45 for 5: adds 2 + 3 first, then multiplies by 9."}},
-  {"n": 24, "say": "Do the exit ticket on your own, then check how you feel.", "ask": "What is c when h = 5?", "look_for": {"right": "1: 2k + 3 · 2: 45; 48", "mistake": "Writes 72 for 2: adds 5 + 3 first, then multiplies by 9."}},
+  {"n": 24, "say": "Do the exit ticket on your own, then check how you feel.", "ask": "What does c represent? What is 8 × 6?", "look_for": {"right": "1: 2k + 3 · 2: b) the cost; 53", "mistake": "Writes 88 for 2: adds 6 + 5 first, then multiplies by 8."}},
   {"n": 25, "say": "w = 4c means 4 times c.", "ask": "How many wheels does 1 car have?", "look_for": {"right": "w = 24", "mistake": "Writes 46: puts the 4 and the 6 side by side."}},
   {"n": 26, "say": "A square has 4 equal sides.", "ask": "What is 4 × 9?", "look_for": {"right": "P = 36 cm", "mistake": "Writes 13: adds 4 and 9."}},
   {"n": 27, "say": "Each bicycle has 2 wheels.", "ask": "How many wheels on 3 bicycles?", "look_for": {"right": "w = 2b", "mistake": "Writes b + 2."}},

@@ -21,24 +21,24 @@
   {
    "id": "G5_Vertically_opposite_angles-exit-1",
    "n": 1,
-   "prompt": "Find x and y.",
+   "prompt": "Find y. Circle the reason.",
    "kind": "text",
-   "answer_line": "x = ___ °   y = ___ °",
-   "read_aloud": "Say: \"Find x and y.\" Point to the picture.",
+   "answer_line": "y = ⟦132⟧ °\nstraight line vertical angles",
+   "read_aloud": "Say: \"Find y. Circle the reason.\" Point to the picture.",
    "ccss": "4.MD.C.7",
    "source_lesson": {
     "title": "Vertical angles",
     "url": "lessons/g5-vertically-opposite-angles/",
     "problem": "Exit 1"
    },
-   "answer": "x = 48° (straight line); y = 132° (vertical angles)",
-   "answer_full": "x = 48° (straight line); y = 132° (vertical angles)",
-   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 352 302\" width=\"352\" height=\"302\"><line x1=\"326.0\" y1=\"165.0\" x2=\"26.0\" y2=\"165.0\" stroke=\"#222\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"75.6\" y1=\"53.5\" x2=\"276.4\" y2=\"276.5\" stroke=\"#222\" stroke-width=\"5\" stroke-linecap=\"round\"/><g transform=\"translate(176.0,165.0)\"><path d=\"M40.0,0.0 A40,40 0 0 0 -26.8,-29.7\" fill=\"none\" stroke=\"#2f6fd1\" stroke-width=\"3.4\"/><path d=\"M-37.5,-41.6 A56,56 0 0 0 -56.0,-0.0\" fill=\"none\" stroke=\"#2f6fd1\" stroke-width=\"3.4\"/><path d=\"M-40.0,-0.0 A40,40 0 0 0 26.8,29.7\" fill=\"none\" stroke=\"#2f6fd1\" stroke-width=\"3.4\"/></g><circle cx=\"176.0\" cy=\"165.0\" r=\"6\" fill=\"#222\" data-cell=\"0\"/><text x=\"225.1\" y=\"72.1\" font-family=\"Andika, sans-serif\" font-size=\"48\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">132°</text><text x=\"81.1\" y=\"140.1\" font-family=\"Andika, sans-serif\" font-size=\"48\" font-weight=\"700\" fill=\"#d62828\" text-anchor=\"middle\">x</text><text x=\"142.7\" y=\"257.0\" font-family=\"Andika, sans-serif\" font-size=\"48\" font-weight=\"700\" fill=\"#d62828\" text-anchor=\"middle\">y</text></svg>",
-   "work": "<p class=\"frame\">x = <span class=\"box\"></span> °&nbsp;&nbsp; y = <span class=\"box\"></span> °</p>",
+   "answer": "y = 132°; vertical angles are equal",
+   "answer_full": "y = 132°; vertical angles are equal",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 352 302\" width=\"352\" height=\"302\"><line x1=\"326.0\" y1=\"165.0\" x2=\"26.0\" y2=\"165.0\" stroke=\"#222\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"75.6\" y1=\"53.5\" x2=\"276.4\" y2=\"276.5\" stroke=\"#222\" stroke-width=\"5\" stroke-linecap=\"round\"/><g transform=\"translate(176.0,165.0)\"><path d=\"M40.0,0.0 A40,40 0 0 0 -26.8,-29.7\" fill=\"none\" stroke=\"#2f6fd1\" stroke-width=\"3.4\"/><path d=\"M-40.0,-0.0 A40,40 0 0 0 26.8,29.7\" fill=\"none\" stroke=\"#2f6fd1\" stroke-width=\"3.4\"/></g><circle cx=\"176.0\" cy=\"165.0\" r=\"6\" fill=\"#222\" data-cell=\"0\"/><text x=\"225.1\" y=\"72.1\" font-family=\"Andika, sans-serif\" font-size=\"48\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">132°</text><text x=\"142.7\" y=\"257.0\" font-family=\"Andika, sans-serif\" font-size=\"48\" font-weight=\"700\" fill=\"#d62828\" text-anchor=\"middle\">y</text></svg>",
+   "work": "<p class=\"frame\">y = <span class=\"box\" data-an=\"132\"></span> °</p><p class=\"choices\"><span class=\"ch\">straight line</span><span class=\"ch\">vertical angles</span></p>",
    "teacher": {
-    "introduce": "In this problem we find 2 angles.",
-    "ell": "Read the question aloud.",
-    "tier2": "Read aloud; no prompting."
+    "introduce": "In this problem we find an angle and give the reason.",
+    "ell": "Students say: “y faces *132°*. / Vertical angles are *equal*. | y = [132°].”",
+    "tier2": "Color y and the angle across from it. Ask: are they the same size?"
    }
   },
   {

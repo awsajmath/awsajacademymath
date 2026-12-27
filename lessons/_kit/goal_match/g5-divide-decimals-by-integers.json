@@ -427,7 +427,23 @@
     ]
    },
    "line": "2.06: makes the answer 100 times smaller and says why.",
-   "materials": "2 place value charts, counters"
+   "materials": "2 place value charts, counters",
+   "show": [
+    "",
+    "2",
+    "",
+    "4",
+    "4",
+    ""
+   ],
+   "draw": {
+    "0": [
+     [
+      "svg",
+      "<text x=\"151.9\" y=\"69.2\" font-family=\"Andika, sans-serif\" font-size=\"19.8\" font-weight=\"700\" fill=\"#C62828\" text-anchor=\"middle\" dominant-baseline=\"central\">1</text><text x=\"197.9\" y=\"69.2\" font-family=\"Andika, sans-serif\" font-size=\"19.8\" font-weight=\"700\" fill=\"#C62828\" text-anchor=\"middle\" dominant-baseline=\"central\">1</text>"
+     ]
+    ]
+   }
   }
  }
 }

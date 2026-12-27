@@ -57,24 +57,22 @@
   "answer": "427,241 rounds to 400,000."
  },
  "ido-2": {
-  "asks": {"n": 6, "2": "Look at 8. Is it 4 or less, or 5 or more?"},
-  "goal": "We find: 32,847 rounded to the nearest 1,000.",
+  "goal": "We find: 6,420,000 rounded to the nearest 1,000,000, and why.",
   "steps": [
-   "Circle the thousands digit: 2.",
-   "Underline its neighbor: 8. The neighbor decides.",
-   "Look at 8. Is it 4 or less, or 5 or more? || 8 is 5 or more. Up the score.",
-   "2 thousands and 1 more is how many? || 3 thousands.",
-   "Every digit to the right of the thousands becomes 0.",
-   "So 32,847 rounds to 33,000. Ahmed is not right."
+   "6,420,000 is between 6,000,000 and 7,000,000.",
+   "Mark the midpoint: 6,500,000.",
+   "The hundred thousands digit is 4. 6,420,000 is before the midpoint.",
+   "So 6,420,000 rounds to 6,000,000."
   ],
-  "why": "32,847 is after 32,500, so it is nearer 33,000. The hundreds digit, 8, tells us.",
+  "why": "Before the midpoint, 6,000,000 is closer. That is the reason.",
   "say": [
-   "8 is 5 or more.",
-   "Up the score.",
-   "It rounds to 33,000."
+   "The hundred thousands digit is 4.",
+   "It is before the midpoint.",
+   "6,420,000 rounds to 6,000,000."
   ],
-  "answer": "32,847 rounds to 33,000. We look at the hundreds digit, 8, not the 2.",
-  "pic": {"fp": "4shvh6", "make": [["Make a floor number line. Put a card at each end: 32,000 and 33,000.", {"k": "line", "lo": 32000, "hi": 33000, "step": 100, "lab": [32000, 33000]}], ["Which number is halfway? Put an empty card there.", {"k": "line", "lo": 32000, "hi": 33000, "step": 100, "lab": [32000, 33000], "ask": [32500]}], ["Halfway is 32,500. Write it on the card.", {"k": "line", "lo": 32000, "hi": 33000, "step": 100, "lab": [32000, 32500, 33000]}], ["Stand on 32,847. Which end is closer to you?", {"k": "line", "lo": 32000, "hi": 33000, "step": 100, "lab": [32000, 32500, 33000], "pts": [[32847, "32,847", "r"]]}]], "see": [["Look at the line. The red arrow is at 32,847.", {"k": "own", "marks": [["t", 550, 14, "32,847", "r", 26]]}], ["Ahmed looks at the 2. What place is the 2 in?", [{"k": "own", "marks": [["t", 550, 14, "32,847", "r", 26]], "h": 130}, {"k": "pv", "cols": "TTh Th H T O", "rows": ["32,847"], "ring": [[0, "Th"]]}]], ["The 2 is thousands. We look one place to the right: the hundreds.", [{"k": "own", "marks": [["t", 550, 14, "32,847", "r", 26]], "h": 130}, {"k": "pv", "cols": "TTh Th H T O", "rows": ["32,847"], "hl": ["H"]}]], ["8 hundreds. Halfway is 5 hundreds. Is the red arrow before or after halfway?", {"k": "own", "marks": [["ring", 292, 110, 116, 44], ["t", 550, 14, "32,847", "r", 26]]}], ["So circle the end that is closer. Write the number.", {"k": "own", "marks": [["t", 550, 14, "32,847", "r", 26], ["t", 350, 30, "rounds to ?", "b", 28]]}]], "write": [{"k": "rnd", "rd": {"kind": "one", "it": [["32,847", 3]]}, "at": 0}, {"k": "rnd", "rd": {"kind": "one", "it": [["32,847", 3]]}, "at": 1}, {"k": "rnd", "rd": {"kind": "one", "it": [["32,847", 3]]}, "at": 2}, {"k": "rnd", "rd": {"kind": "one", "it": [["32,847", 3]]}, "at": 3}, {"k": "rnd", "rd": {"kind": "one", "it": [["32,847", 3]]}, "at": 4}, {"k": "rnd", "rd": {"kind": "one", "it": [["32,847", 3]]}, "at": "end"}]}
+  "answer": "6,000,000. The hundred thousands digit is 4, so 6,420,000 is before the midpoint, 6,500,000.",
+  "pic": {"first": true, "see": []},
+  "keep": [{"k": "line", "lo": 6000000, "hi": 7000000, "step": 100000, "lab": "ends"}, {"k": "line", "lo": 6000000, "hi": 7000000, "step": 100000, "lab": [6000000, 6500000, 7000000], "half": 6500000}, {"k": "line", "lo": 6000000, "hi": 7000000, "step": 100000, "lab": [6000000, 6500000, 7000000], "half": 6500000, "pts": [[6420000, "6,420,000", "r"]]}, {"k": "line", "lo": 6000000, "hi": 7000000, "step": 100000, "lab": [6000000, 6500000, 7000000], "half": 6500000, "pts": [[6420000, "6,420,000", "r"]], "ring": [6000000]}]
  },
  "wedo-0": {
   "asks": {"n": 6, "2": "Look at 3. Is it 4 or less, or 5 or more?"},

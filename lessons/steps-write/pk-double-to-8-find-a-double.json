@@ -174,29 +174,20 @@
   }
  },
  "ido-1": {
-  "goal": "We decide: is it a double or not?",
+  "goal": "We find: the double.",
   "steps": [
-   "Look at the first group. How many?",
-   "1 banana. How many in the next group?",
-   "So 1 and 3 is not a double."
+   "Look at the 2 cards with dots.",
+   "How many on each side? Same or not?",
+   "So 2 and 2 is the double. Circle it."
   ],
-  "why": "A double is the same number again. 1 and 3 are not the same.",
+  "why": "A double has the same number on both sides.",
   "say": [
-   "1 banana and 3 bananas.",
-   "They are not the same.",
-   "Not a double."
+   "2 and 2 are the same.",
+   "1 and 3 are not.",
+   "2 and 2 is a double."
   ],
-  "answer": "1 and 3 is not a double.",
-  "pic": {
-   "fp": "18kmwbs",
-   "first": true,
-   "see": [],
-   "write": [
-    {"k": "own", "crop": [-4, -4, 474, 140]},
-    {"k": "own", "crop": [-4, -4, 474, 140], "marks": [["t", 48, 112, "1", "k", 40], ["t", 265, 107, "1", "k", 34], ["t", 347, 107, "2", "k", 34], ["t", 429, 107, "?", "k", 34]]},
-    {"k": "own", "crop": [-4, -4, 474, 140], "marks": [["t", 48, 112, "1", "b", 44], ["t", 347, 112, "3", "b", 44]]}
-   ]
-  }
+  "answer": "2 and 2 is the double. It is the top card.",
+  "pic": {"fp": "bxsf6s", "first": true, "see": [], "write": [{"k": "own", "crop": [-10, -8, 208, 274]}, {"k": "own", "crop": [-10, -8, 208, 274], "marks": [["t", 49, 113, "2", "k", 32], ["t", 139, 113, "2", "k", 32], ["t", 49, 242, "1", "k", 32], ["t", 139, 242, "3", "k", 32]]}, {"k": "own", "crop": [-10, -8, 208, 274], "marks": [["t", 49, 110, "2", "b", 32], ["t", 139, 110, "2", "b", 32], ["path", "M11 -3h166a14 14 0 0 1 14 14v99a14 14 0 0 1 -14 14h-166a14 14 0 0 1 -14 -14v-99a14 14 0 0 1 14 -14Z", "b"]]}]}
  },
  "wedo-0": {
   "goal": "We decide: is it a double or not?",
@@ -386,43 +377,25 @@
    "2 and 4 are not.",
    "3 and 3 is a double."
   ],
-  "answer": "The 3 and 3 domino. Double 3 is 6.",
-  "pic": {
-   "fp": "21c0jb",
-   "first": true,
-   "see": [],
-   "write": [
-    {"k": "own", "crop": [-8, -8, 532, 168]},
-    {"k": "own", "crop": [-8, -8, 532, 168], "marks": [["t", 59, 138, "3", "k", 36], ["t", 169, 138, "3", "k", 36], ["t", 347, 138, "2", "k", 36], ["t", 457, 138, "4", "k", 36]]},
-    {"k": "own", "crop": [-8, -8, 532, 168], "marks": [["t", 59, 134, "3", "b", 36], ["t", 169, 134, "3", "b", 36], ["path", "M11 -3h206a14 14 0 0 1 14 14v129a14 14 0 0 1 -14 14h-206a14 14 0 0 1 -14 -14v-129a14 14 0 0 1 14 -14Z", "b"]]}
-   ]
-  },
-  "note": "Next, children show 4 fingers and 4 fingers: “Double 4 is 8.”"
+  "answer": "3 and 3 is the double. It is the card on the left.",
+  "pic": {"first": true, "see": []},
+  "keep": [{"k": "own", "marks": [], "crop": [-8, -9, 532, 174]}, {"k": "own", "marks": [["t", 59, 138, "3", "k", 34], ["t", 169, 138, "3", "k", 34], ["t", 347, 138, "2", "k", 34], ["t", 457, 138, "4", "k", 34]], "crop": [-8, -9, 532, 174]}, {"k": "own", "marks": [["t", 59, 138, "3", "b", 34], ["t", 169, 138, "3", "b", 34], ["ring", -4, -5, 236, 166, "b"]], "crop": [-8, -9, 532, 174]}]
  },
  "youdo-3": {
-  "goal": "We find: the double.",
+  "goal": "We decide: is it a double or not?",
   "steps": [
-   "Look at the 2 cards with dots.",
-   "How many on each side? Same or not?",
-   "So 2 and 2 is the double. Circle it."
+   "Look at the first group. How many?",
+   "1 banana. How many in the next group?",
+   "So 1 and 3 is not a double."
   ],
-  "why": "A double has the same number on both sides.",
+  "why": "A double is the same number again. 1 and 3 are not the same.",
   "say": [
-   "2 and 2 are the same.",
-   "1 and 3 are not.",
-   "2 and 2 is a double."
+   "1 banana and 3 bananas.",
+   "They are not the same.",
+   "Not a double."
   ],
-  "answer": "2 and 2 is the double. It is the top card.",
-  "pic": {
-   "fp": "bxsf6s",
-   "first": true,
-   "see": [],
-   "write": [
-    {"k": "own", "crop": [-10, -8, 208, 274]},
-    {"k": "own", "crop": [-10, -8, 208, 274], "marks": [["t", 49, 113, "2", "k", 32], ["t", 139, 113, "2", "k", 32], ["t", 49, 242, "1", "k", 32], ["t", 139, 242, "3", "k", 32]]},
-    {"k": "own", "crop": [-10, -8, 208, 274], "marks": [["t", 49, 110, "2", "b", 32], ["t", 139, 110, "2", "b", 32], ["path", "M11 -3h166a14 14 0 0 1 14 14v99a14 14 0 0 1 -14 14h-166a14 14 0 0 1 -14 -14v-99a14 14 0 0 1 14 -14Z", "b"]]}
-   ]
-  }
+  "answer": "1 and 3 is not a double.",
+  "pic": {"fp": "18kmwbs", "first": true, "see": [], "write": [{"k": "own", "crop": [-4, -4, 474, 140]}, {"k": "own", "crop": [-4, -4, 474, 140], "marks": [["t", 48, 112, "1", "k", 40], ["t", 265, 107, "1", "k", 34], ["t", 347, 107, "2", "k", 34], ["t", 429, 107, "?", "k", 34]]}, {"k": "own", "crop": [-4, -4, 474, 140], "marks": [["t", 48, 112, "1", "b", 44], ["t", 347, 112, "3", "b", 44]]}]}
  },
  "youdo-4": {
   "goal": "We find: the double.",

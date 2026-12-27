@@ -29,6 +29,8 @@
   "717fa682d1": "I check each way. / × 5 is / *× 10, then halve*. | [True], [false], [true]. / 72 × 99 = 7,200 − 72.",
   "251ac2269e": "16 = 8 × 2. / I use *factors*. | 2 × 6 = [12]. / 8 × [12] = [96].",
   "7021bd84d1": "Multiply by 100. / Then *adjust*. | [12] × 99 = [1,188]",
-  "239e93a520": "Make 1 number smaller / and the other number bigger. | 24 × 15 = [12] × [30]"
+  "239e93a520": "Make 1 number smaller / and the other number bigger. | 24 × 15 = [12] × [30]",
+  "191556b7c2": "99 is *1 less* than 100. / I take away 1 group of [63]. | 63 × 100 = [6,300]. / 6,300 − 63 = [6,237]. / It costs QR [6,237].",
+  "e884725c29": "99 is *1 less* than 100. / I take away 1 box: [57]. | 57 × 100 = [5,700]. / 5,700 − 57 = [5,643] dates."
  }
 }

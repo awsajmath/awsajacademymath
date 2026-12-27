@@ -21,24 +21,25 @@
   {
    "id": "G3_Lines_of_symmetry-exit-1",
    "n": 1,
-   "prompt": "Circle the shapes that have a line of symmetry.",
-   "kind": "text",
-   "answer_line": "A B C D",
-   "read_aloud": "Say: \"Circle the shapes that have a line of symmetry.\" Point to the picture.",
+   "prompt": "Draw all the lines of symmetry. Write how many.",
+   "kind": "number",
+   "answer_line": "⟦2⟧ lines",
+   "read_aloud": "Say: \"Draw all the lines of symmetry. Write how many.\" Point to the picture.",
    "ccss": "3.G.A.1, 4.G.A.3",
    "source_lesson": {
     "title": "Lines of symmetry",
     "url": "lessons/g3-lines-of-symmetry/",
     "problem": "Exit 1"
    },
-   "answer": "A and C",
-   "answer_full": "A and C",
-   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 864 272\" width=\"864\" height=\"272\"><g transform=\"translate(4.0,4.0)\"><polygon points=\"28.0,56.0 168.0,56.0 168.0,140.0 28.0,140.0\" fill=\"#fde2c8\" stroke=\"#222\" stroke-width=\"4\" stroke-linejoin=\"round\" data-cell=\"0\"/></g><text x=\"102.0\" y=\"248.0\" font-family=\"Andika, sans-serif\" font-size=\"44\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#222\">A</text><g transform=\"translate(224.0,4.0)\"><polygon points=\"35.0,154.0 164.5,154.0 77.0,35.0\" fill=\"#e2ecd8\" stroke=\"#222\" stroke-width=\"4\" stroke-linejoin=\"round\" data-cell=\"0\"/></g><text x=\"322.0\" y=\"248.0\" font-family=\"Andika, sans-serif\" font-size=\"44\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#222\">B</text><g transform=\"translate(444.0,4.0)\"><polygon points=\"98.0,28.0 140.0,73.5 98.0,168.0 56.0,73.5\" fill=\"#d8f0ee\" stroke=\"#222\" stroke-width=\"4\" stroke-linejoin=\"round\" data-cell=\"0\"/></g><text x=\"542.0\" y=\"248.0\" font-family=\"Andika, sans-serif\" font-size=\"44\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#222\">C</text><g transform=\"translate(664.0,4.0)\"><polygon points=\"59.5,56.0 168.0,56.0 136.5,140.0 28.0,140.0\" fill=\"#fde2e2\" stroke=\"#222\" stroke-width=\"4\" stroke-linejoin=\"round\" data-cell=\"0\"/></g><text x=\"762.0\" y=\"248.0\" font-family=\"Andika, sans-serif\" font-size=\"44\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#222\">D</text></svg>",
-   "work": "<p class=\"choices\"><span class=\"ch\">A</span><span class=\"ch\">B</span><span class=\"ch\">C</span><span class=\"ch\">D</span></p>",
+   "answer": "2 diagonal lines",
+   "answer_full": "2 diagonal lines",
+   "svg": "<svg data-write=\"1\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 280 280\" width=\"280\" height=\"280\"><polygon points=\"40.0,40.0 170.0,40.0 170.0,110.0 240.0,110.0 240.0,240.0 110.0,240.0 110.0,170.0 40.0,170.0\" fill=\"#fde2c8\" stroke=\"#222\" stroke-width=\"4\" stroke-linejoin=\"round\" data-cell=\"0\"/></svg>",
+   "work": "<p class=\"frame\"><span class=\"box\" data-an=\"2\"></span> lines</p>",
+   "boxes": 1,
    "teacher": {
-    "introduce": "In this problem we circle all that apply.",
-    "ell": "Read the question aloud.",
-    "tier2": "Read aloud; no prompting."
+    "introduce": "In this problem we find and draw all the lines of symmetry.",
+    "ell": "Students say: “I try every fold. / The 2 halves must *match*. | The lines are *diagonal*. / There are [2] lines.”",
+    "tier2": "Fold a paper copy. Try 1 diagonal fold first."
    }
   },
   {

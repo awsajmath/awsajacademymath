@@ -175,10 +175,10 @@
   {
    "n": 20,
    "say": "Do the exit ticket on your own, then check how you feel.",
-   "ask": "What are all the factors of 24?",
+   "ask": "What are all the factors of 28?",
    "look_for": {
-    "right": "1: 1, 2, 3, 4, 6, 8, 12, 24 · 2: 30: 1, 2, 3, 5, 6, 10, 15, 30. Common: 1, 2, 3, 6.",
-    "mistake": "Writes 1, 2, 4, 6, 12, 24 for 1: misses the pair 3 × 8."
+    "right": "1: 1, 2, 4, 7, 14, 28 · 2: 42: 1, 2, 3, 6, 7, 14, 21, 42. Common: 1, 2, 7, 14.",
+    "mistake": "Writes 1, 2, 14, 28 for 1: misses the pair 4 × 7."
    }
   },
   {

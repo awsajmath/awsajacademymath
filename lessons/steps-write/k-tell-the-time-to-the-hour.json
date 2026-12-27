@@ -177,22 +177,22 @@
   "answer": "The long hand points to 12. The short hand points to 1."
  },
  "exit-0": {
-  "asks": {"n": 3, "1": "Which number tells the hour?"},
-  "goal": "We find: what time the clock shows.",
+  "goal": "We find: the time, and the hands for 11 o’clock.",
   "steps": [
-   "The long hand points to 12. That means o’clock.",
-   "The short hand points to 7. That is the hour.",
-   "So the time is 7 o’clock."
+   "First clock: the long hand is on 12. That means o’clock.",
+   "The short hand is on 7. It is 7 o’clock.",
+   "Empty clock: draw the long hand to 12.",
+   "So draw the short hand to 11. It is 11 o’clock."
   ],
-  "why": "The long hand on 12 means o’clock, and the short hand shows the hour.",
+  "why": "The long hand on 12 means o’clock. The short hand shows the hour.",
   "say": [
-   "The long hand is on 12.",
-   "That means o’clock.",
-   "It is 7 o’clock."
+   "It is 7 o’clock.",
+   "Long hand to 12.",
+   "Short hand to 11."
   ],
-  "answer": "The time is 7 o’clock.",
-  "note": "Exit key is empty on the card; the time 7:00 is read from the card’s clock.",
-  "keep": [{"k": "own"}, {"k": "own"}, {"k": "gk", "p": [["clk", 7, 0, {"r": 100}], ["t", "7 o’clock", "b", 34]]}]
+  "answer": "7 o’clock. For 11 o’clock: long hand to 12, short hand to 11.",
+  "keep": [{"k": "own", "marks": [["ring", 82, 10, 36, 32, "r"]]}, {"k": "own", "marks": [["ring", 44, 140, 30, 30, "b"]]}, {"k": "own", "marks": [["paint", "M357 100V38H363V100Z", "r", 1]]}, {"k": "own", "marks": [["paint", "M357 100V38H363V100Z", "r", 1], ["paint", "M356 102L335.5 66L342.5 62L364 98Z", "b", 1]]}],
+  "pic": {"first": true, "see": []}
  },
  "youdo-2": {
   "asks": {"n": 5, "1": "Which number does the short hand point to?"},

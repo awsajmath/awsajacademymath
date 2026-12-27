@@ -129,21 +129,22 @@
   "answer": "1,205 × 4 = 4,820."
  },
  "exit-0": {
-  "goal": "We find: the squares on each side.",
+  "goal": "We find: the real length of wall A. Then we draw wall B.",
   "steps": [
-   "Ratio table: 1 square, 2 cm.",
-   "Write 8 in the cm column. 2 × ? = 8.",
-   "So 8 ÷ 2 = 4 squares on each side."
+   "Each square is 3 m. Count the squares in wall A: 6.",
+   "6 squares of 3 m: 6 × 3 = 18. Wall A is 18 m.",
+   "Wall B is 9 m. How many 3s make 9? 9 ÷ 3 = 3 squares.",
+   "So wall A is 18 m. Draw wall B 3 squares long."
   ],
-  "why": "Each square stands for 2 cm. We count how many 2s make 8.",
+  "why": "1 square stands for 3 m. We multiply to read and divide to draw.",
   "say": [
-   "1 square is 2 cm.",
-   "How many 2s make 8?",
-   "4 squares."
+   "1 square is 3 m.",
+   "6 squares are 18 m.",
+   "9 m is 3 squares."
   ],
-  "answer": "4 squares",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
-  "keep": [{"k": "tab", "head": ["squares", "cm"], "rows": [["1", "2"]]}, [{"k": "tab", "head": ["squares", "cm"], "rows": [["1", "2"], ["?", "8"]]}, {"k": "eq", "rows": ["2 × ? = 8"], "size": 36}], [{"k": "tab", "head": ["squares", "cm"], "rows": [["1", "2"], ["4", "8"]], "h": 190}, {"k": "shape", "shapes": [{"p": [[0, 0], [4, 0], [4, 4], [0, 4]], "grid": true, "c": "b", "sides": ["4 squares = 8 cm", "", "", ""]}], "h": 210}]]
+  "answer": "Wall A is 18 m. Wall B is 3 squares long.",
+  "keep": [{"k": "own", "marks": [["t", 55, 62, "1", "r", 20], ["t", 89, 62, "2", "r", 20], ["t", 123, 62, "3", "r", 20], ["t", 157, 62, "4", "r", 20], ["t", 191, 62, "5", "r", 20], ["t", 225, 62, "6", "r", 20]]}, [{"k": "own", "marks": [["t", 55, 62, "1", "r", 20], ["t", 89, 62, "2", "r", 20], ["t", 123, 62, "3", "r", 20], ["t", 157, 62, "4", "r", 20], ["t", 191, 62, "5", "r", 20], ["t", 225, 62, "6", "r", 20]], "h": 230}, {"k": "eq", "rows": ["6 × 3 = 18"], "size": 34}], [{"k": "own", "h": 230}, {"k": "eq", "rows": ["9 ÷ 3 = 3"], "size": 34}], [{"k": "own", "marks": [["fill", 38, 106, 102, 34, "y"], ["line", 38, 106, 140, 106, "r"], ["line", 140, 106, 140, 140, "r"], ["line", 140, 140, 38, 140, "r"], ["line", 38, 140, 38, 106, "r"], ["t", 89, 130, "B", "r", 22]], "h": 230}, {"k": "gk", "p": [["eq", "A = {b:18} m", 34]]}]],
+  "pic": {"first": true, "see": []}
  },
  "youdo-0": {
   "goal": "We find: the squares for a 10 cm line.",

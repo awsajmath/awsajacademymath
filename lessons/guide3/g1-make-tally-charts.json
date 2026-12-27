@@ -166,10 +166,10 @@
   {
    "n": 19,
    "say": "Show me what you learned today on your own.",
-   "ask": "How many gates are in 14?",
+   "ask": "How many marks are in 1 gate?",
    "look_for": {
-    "right": "2 gates and 4 marks",
-    "mistake": "Draws 14 marks with no gates."
+    "right": "square 9 (1 gate, 4 marks) · circle 6 (1 gate, 1 mark)",
+    "mistake": "Draws 9 single marks: no gate for 5."
    }
   },
   {

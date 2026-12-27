@@ -99,20 +99,22 @@
   "fill": ["137"]
  },
  "ido-2": {
-  "goal": "We find: 75 seconds in minutes and seconds.",
+  "goal": "We find: 135 seconds in minutes and seconds.",
   "steps": [
    "1 minute is 60 seconds.",
-   "Draw a bar of 75. Cut off 60 seconds: 1 minute.",
-   "75 − 60 = 15 seconds are left.",
-   "So 75 seconds = 1 minute and 15 seconds."
+   "Count in 60s: 60, 120. That is 2 minutes.",
+   "135 − 120 = 15 seconds are left.",
+   "So 135 seconds = 2 minutes and 15 seconds."
   ],
-  "why": "1 minute is 60 seconds, and 60 + 15 = 75.",
+  "why": "2 groups of 60 is 120, and 15 more is 135.",
   "say": [
-   "1 minute is 60 seconds.",
-   "Cut off 60: 1 minute.",
+   "Count in 60s: 60, 120.",
+   "That is 2 minutes.",
    "15 seconds are left."
   ],
-  "answer": "75 seconds = 1 minute and 15 seconds."
+  "answer": "135 seconds = 2 minutes and 15 seconds.",
+  "keep": [{"k": "bar", "rows": [{"parts": [[60, "60", "b"], [75, "", "n"]], "top": "135 seconds", "lab": ""}]}, {"k": "bar", "rows": [{"parts": [[60, "60", "b"], [60, "60", "b"], [15, "?", "n"]], "under": [[0, 2, "2 minutes"]], "top": "135 seconds"}]}, [{"k": "bar", "rows": [{"parts": [[60, "60", "b"], [60, "60", "b"], [15, "15", "y"]], "under": [[0, 2, "120"]], "top": "135 seconds"}]}, {"k": "eq", "rows": ["135 − 120 = 15"]}], [{"k": "bar", "rows": [{"parts": [[60, "60", "b"], [60, "60", "b"], [15, "15", "y"]], "under": [[0, 2, "2 minutes"]], "top": "135 seconds"}]}, {"k": "gk", "p": [["eq", "{b:2} minutes and {b:15} seconds", 32]]}]],
+  "pic": {"first": true, "see": []}
  },
  "wedo-0": {
   "goal": "We find: 1 minute and 30 seconds in seconds.",
@@ -216,20 +218,21 @@
   "fill": ["Sara", "Omar", "Ali"]
  },
  "youdo-0": {
-  "asks": {"n": 3, "1": "How can we count the seconds around the clock?"},
-  "goal": "We find: the seconds in 1 minute.",
+  "goal": "We decide: which time is the same as 100 seconds.",
   "steps": [
-   "The second hand goes around once in 1 minute.",
-   "Count in 5s around the clock: 5, 10, 15 ... 60.",
-   "So 1 minute = 60 seconds."
+   "1 minute is 60 seconds. Cut 60 off 100.",
+   "Find the seconds left: 100 − 60 = 40.",
+   "Read a), c) and d). They are not 100 seconds.",
+   "So circle b) 1 minute and 40 seconds."
   ],
-  "why": "12 jumps of 5 seconds take the second hand all the way around: 60.",
+  "why": "60 + 40 = 100, so 100 seconds is 1 minute and 40 seconds.",
   "say": [
-   "The second hand goes around once.",
-   "Count in 5s.",
-   "1 minute is 60 seconds."
+   "100 has one 60 in it.",
+   "100 − 60 = 40.",
+   "1 minute and 40 seconds."
   ],
-  "answer": "1 minute = 60 seconds."
+  "answer": "100 seconds is b) 1 minute and 40 seconds.",
+  "keep": [1, {"k": "gk", "p": [["bar", [["", [[60, "1 minute", "b"], [40, "40 s", "y"]]]], {"top": "100 seconds"}], ["eq", "100 − 60 = [40]", 34]]}, {"k": "gk", "p": [["bar", [["", [[60, "1 minute", "b"], [40, "40 s", "y"]]]], {"top": "100 seconds"}], ["tbl", [["a) 1 minute", "60 seconds"], ["c) 2 minutes", "120 seconds"], ["d) 10 minutes", "600 seconds"]]]]}, {"k": "gk", "p": [["bar", [["", [[60, "1 minute", "b"], [40, "40 s", "y"]]]], {"top": "100 seconds"}], ["opt", ["a) 1 minute", ["b) 1 minute and 40 seconds", "now"], "c) 2 minutes", "d) 10 minutes"]]]}]
  },
  "youdo-3": {
   "goal": "We find: 4 minutes and 42 seconds in seconds.",
@@ -355,21 +358,20 @@
   "answer": "2 minutes = 120 seconds."
  },
  "youdo-4": {
-  "goal": "We decide: which time is the same as 100 seconds.",
+  "asks": {"n": 3, "1": "How can we count the seconds around the clock?"},
+  "goal": "We find: the seconds in 1 minute.",
   "steps": [
-   "1 minute is 60 seconds. Cut 60 off 100.",
-   "Find the seconds left: 100 − 60 = 40.",
-   "Read a), c) and d). They are not 100 seconds.",
-   "So circle b) 1 minute and 40 seconds."
+   "The second hand goes around once in 1 minute.",
+   "Count in 5s around the clock: 5, 10, 15 ... 60.",
+   "So 1 minute = 60 seconds."
   ],
-  "why": "60 + 40 = 100, so 100 seconds is 1 minute and 40 seconds.",
+  "why": "12 jumps of 5 seconds take the second hand all the way around: 60.",
   "say": [
-   "100 has one 60 in it.",
-   "100 − 60 = 40.",
-   "1 minute and 40 seconds."
+   "The second hand goes around once.",
+   "Count in 5s.",
+   "1 minute is 60 seconds."
   ],
-  "answer": "100 seconds is b) 1 minute and 40 seconds.",
-  "keep": [1, {"k": "gk", "p": [["bar", [["", [[60, "1 minute", "b"], [40, "40 s", "y"]]]], {"top": "100 seconds"}], ["eq", "100 − 60 = [40]", 34]]}, {"k": "gk", "p": [["bar", [["", [[60, "1 minute", "b"], [40, "40 s", "y"]]]], {"top": "100 seconds"}], ["tbl", [["a) 1 minute", "60 seconds"], ["c) 2 minutes", "120 seconds"], ["d) 10 minutes", "600 seconds"]]]]}, {"k": "gk", "p": [["bar", [["", [[60, "1 minute", "b"], [40, "40 s", "y"]]]], {"top": "100 seconds"}], ["opt", ["a) 1 minute", ["b) 1 minute and 40 seconds", "now"], "c) 2 minutes", "d) 10 minutes"]]]}]
+  "answer": "1 minute = 60 seconds."
  },
  "youdo-5": {
   "goal": "We decide: <, > or = for 89 seconds and 1 minute and 34 seconds.",

@@ -21,24 +21,24 @@
   {
    "id": "G3_Hours_minutes_and_seconds-exit-1",
    "n": 1,
-   "prompt": "Convert 4 minutes to seconds.",
+   "prompt": "Convert 8 hours to minutes.",
    "kind": "number",
-   "answer_line": "4 minutes = ___ seconds",
-   "read_aloud": "Say: \"Convert 4 minutes to seconds.\"",
+   "answer_line": "8 hours = ⟦480⟧ minutes",
+   "read_aloud": "Say: \"Convert 8 hours to minutes.\"",
    "ccss": "3.MD.A.1",
    "source_lesson": {
     "title": "Hours, minutes and seconds",
     "url": "lessons/g3-hours-minutes-and-seconds/",
     "problem": "Exit 1"
    },
-   "answer": "240",
-   "answer_full": "240",
-   "work": "<p class=\"frame\">4 minutes = <span class=\"box\"></span> seconds</p>",
+   "answer": "480",
+   "answer_full": "480",
+   "work": "<p class=\"frame\">8 hours = <span class=\"box\" data-an=\"480\"></span> minutes</p>",
    "boxes": 3,
    "teacher": {
-    "introduce": "In this problem we convert minutes.",
-    "ell": "Read the question aloud.",
-    "tier2": "Read aloud; no prompting."
+    "introduce": "In this problem we change hours to minutes.",
+    "ell": "Students say: “1 hour is 60 minutes. / Big to small: I *multiply*. | 8 × 60 = [480]. / 8 hours = [480] minutes.”",
+    "tier2": "Start with 2 hours: 60 + 60. Then count in 60s."
    }
   },
   {

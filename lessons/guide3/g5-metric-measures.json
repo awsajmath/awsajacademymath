@@ -75,11 +75,11 @@
   },
   {
    "n": 9,
-   "say": "A car is very heavy.",
-   "ask": "What unit is best for a car?",
+   "say": "First I ask what I measure. Then I choose a small or a big unit.",
+   "ask": "What do we measure: length, mass or capacity?",
    "look_for": {
-    "right": "car: t. apple: g. bag of rice: kg.",
-    "mistake": "Chooses kg: knows a car is heavy but forgets the bigger unit, the ton (t)."
+    "right": "Pool: m. Car: t. Can: mL.",
+    "mistake": "Writes km for the pool: a km is 1,000 m, far too long."
    }
   },
   {
@@ -184,10 +184,10 @@
   {
    "n": 21,
    "say": "Work on your own now.",
-   "ask": "What unit is best?",
+   "ask": "What do we measure for each one?",
    "look_for": {
-    "right": "mL",
-    "mistake": "Picks L: thinks of a big container."
+    "right": "Book: cm. Fish tank: L.",
+    "mistake": "Writes kg for the fish tank: thinks of how heavy it is, not how much it holds."
    }
   },
   {

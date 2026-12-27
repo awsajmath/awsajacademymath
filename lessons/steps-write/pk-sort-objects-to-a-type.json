@@ -377,54 +377,6 @@
   }
  },
  "youdo-2": {
-  "goal": "We find: all the leaves.",
-  "steps": [
-   "Look at all the things.",
-   "Here is a leaf. Can you find more?",
-   "So these 3 are leaves. Circle them."
-  ],
-  "why": "Leaves can be red, brown or green.",
-  "say": [
-   "Look at the shape.",
-   "3 leaves."
-  ],
-  "answer": "There are 3 leaves.",
-  "pic": {
-   "fp": "136agj6",
-   "first": true,
-   "see": [],
-   "write": [
-    {"k": "own", "crop": [4, 8, 648, 150]},
-    {"k": "own", "crop": [4, 8, 648, 150], "marks": [["ring", 108, 20, 81, 60]]},
-    {"k": "own", "crop": [4, 8, 648, 150], "marks": [["path", "M122 20h53a14 14 0 0 1 14 14v32a14 14 0 0 1 -14 14h-53a14 14 0 0 1 -14 -14v-32a14 14 0 0 1 14 -14Z", "b"], ["path", "M32 85h53a14 14 0 0 1 14 14v32a14 14 0 0 1 -14 14h-53a14 14 0 0 1 -14 -14v-32a14 14 0 0 1 14 -14Z", "b"], ["path", "M231 87h53a14 14 0 0 1 14 14v32a14 14 0 0 1 -14 14h-53a14 14 0 0 1 -14 -14v-32a14 14 0 0 1 14 -14Z", "b"]]}
-   ]
-  }
- },
- "exit-0": {
-  "goal": "We find: all the cars.",
-  "steps": [
-   "Look at all the toys.",
-   "Here is a car. Can you find more?",
-   "So these 3 are cars. Circle them."
-  ],
-  "why": "A car has wheels.",
-  "say": [
-   "These are cars.",
-   "These are not cars."
-  ],
-  "answer": "There are 3 cars.",
-  "pic": {
-   "fp": "fsm0d4",
-   "first": true,
-   "see": [],
-   "write": [
-    {"k": "own", "crop": [20, 8, 458, 202]},
-    {"k": "own", "crop": [20, 8, 458, 202], "marks": [["ring", 224, 24, 104, 81]]},
-    {"k": "own", "crop": [20, 8, 458, 202], "marks": [["path", "M238 24h76a14 14 0 0 1 14 14v53a14 14 0 0 1 -14 14h-76a14 14 0 0 1 -14 -14v-53a14 14 0 0 1 14 -14Z", "b"], ["path", "M381 36h76a14 14 0 0 1 14 14v53a14 14 0 0 1 -14 14h-76a14 14 0 0 1 -14 -14v-53a14 14 0 0 1 14 -14Z", "b"], ["path", "M167 126h76a14 14 0 0 1 14 14v53a14 14 0 0 1 -14 14h-76a14 14 0 0 1 -14 -14v-53a14 14 0 0 1 14 -14Z", "b"]]}
-   ]
-  }
- },
- "youdo-3": {
   "goal": "We find: the hoop for each thing.",
   "steps": [
    "Look at each hoop. Leaves here. Stones here.",
@@ -438,17 +390,39 @@
    "Stones go with stones."
   ],
   "answer": "The leaf goes to the leaf hoop. The 2 stones go to the stone hoop.",
-  "pic": {
-   "fp": "1prd91b",
-   "first": true,
-   "see": [],
-   "write": [
-    {"k": "own", "crop": [-4, 8, 440, 364], "marks": [["ring", 37, 138, 124, 124], ["ring", 271, 138, 124, 124]]},
-    {"k": "own", "crop": [-4, 8, 440, 364], "marks": [["ring", 168, 11, 92, 68]]},
-    {"k": "own", "crop": [-4, 8, 440, 364], "marks": [["path", "M213 74L160 300", "b"], ["ring", 14, 14, 90, 66], ["ring", 327, 14, 90, 66]]},
-    {"k": "own", "crop": [-4, 8, 440, 364], "marks": [["path", "M213 74L160 300", "b"], ["path", "M84 74Q215 130 278 304", "b"], ["path", "M396 74Q428 180 386 302", "b"]]}
-   ]
-  }
+  "pic": {"fp": "1prd91b", "first": true, "see": [], "write": [{"k": "own", "crop": [-4, 8, 440, 364], "marks": [["ring", 37, 138, 124, 124], ["ring", 271, 138, 124, 124]]}, {"k": "own", "crop": [-4, 8, 440, 364], "marks": [["ring", 168, 11, 92, 68]]}, {"k": "own", "crop": [-4, 8, 440, 364], "marks": [["path", "M213 74L160 300", "b"], ["ring", 14, 14, 90, 66], ["ring", 327, 14, 90, 66]]}, {"k": "own", "crop": [-4, 8, 440, 364], "marks": [["path", "M213 74L160 300", "b"], ["path", "M84 74Q215 130 278 304", "b"], ["path", "M396 74Q428 180 386 302", "b"]]}]}
+ },
+ "exit-0": {
+  "goal": "We find: which hoop each toy goes in.",
+  "steps": [
+   "Look at the first toy. Is it a car?",
+   "Yes. It goes here. Is the ball a car?",
+   "No. It goes here. Where does teddy go?",
+   "So these are cars. These are not cars."
+  ],
+  "why": "We ask 1 question for every toy: is it a car?",
+  "say": [
+   "These are cars.",
+   "These are not cars."
+  ],
+  "answer": "2 toys are cars. The ball and teddy are not cars.",
+  "keep": [{"k": "own", "marks": [["ring", 26.0, 4, 104, 92.0]]}, {"k": "own", "marks": [["path", "M78 98L89 202", "b"], ["ring", 168.0, 2, 100, 96.0]]}, {"k": "own", "marks": [["path", "M78 98L89 202", "b"], ["path", "M218 98L407 202", "b"], ["ring", 308.0, 2, 100, 96.0]]}, {"k": "own", "marks": [["path", "M78 98L89 202", "b"], ["path", "M218 98L407 202", "b"], ["path", "M358 98L477 202", "b"], ["path", "M498 98L179 202", "b"]]}],
+  "pic": {"first": true, "see": []}
+ },
+ "youdo-3": {
+  "goal": "We find: all the leaves.",
+  "steps": [
+   "Look at all the things.",
+   "Here is a leaf. Can you find more?",
+   "So these 3 are leaves. Circle them."
+  ],
+  "why": "Leaves can be red, brown or green.",
+  "say": [
+   "Look at the shape.",
+   "3 leaves."
+  ],
+  "answer": "There are 3 leaves.",
+  "pic": {"fp": "136agj6", "first": true, "see": [], "write": [{"k": "own", "crop": [4, 8, 648, 150]}, {"k": "own", "crop": [4, 8, 648, 150], "marks": [["ring", 108, 20, 81, 60]]}, {"k": "own", "crop": [4, 8, 648, 150], "marks": [["path", "M122 20h53a14 14 0 0 1 14 14v32a14 14 0 0 1 -14 14h-53a14 14 0 0 1 -14 -14v-32a14 14 0 0 1 14 -14Z", "b"], ["path", "M32 85h53a14 14 0 0 1 14 14v32a14 14 0 0 1 -14 14h-53a14 14 0 0 1 -14 -14v-32a14 14 0 0 1 14 -14Z", "b"], ["path", "M231 87h53a14 14 0 0 1 14 14v32a14 14 0 0 1 -14 14h-53a14 14 0 0 1 -14 -14v-32a14 14 0 0 1 14 -14Z", "b"]]}]}
  },
  "youdo-4": {
   "goal": "We find: one that works.",

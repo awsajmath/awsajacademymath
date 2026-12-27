@@ -20,14 +20,14 @@
   {"n": 17, "say": "Now try this one on your own.", "ask": "What is 69 + 23?", "look_for": {"right": "92, 115, 138, 161, 184", "mistake": "Adds 20 each time, not 23."}},
   {"n": 18, "say": "Now try this one on your own.", "ask": "How many 23s are in 94 tens?", "look_for": {"right": "41", "mistake": "Uses the multiple that is too big."}},
   {"n": 19, "say": "Now try this one on your own.", "ask": "What is 16 × 52?", "look_for": {"right": "True: 16 × 52 = 832", "mistake": "Does not check with multiplication."}},
-  {"n": 20, "say": "Now try this one on your own.", "ask": "How much does each student pay?", "look_for": {"right": "QR 102", "mistake": "Writes QR 12: leaves out the 0 in the tens."}},
+  {"n": 20, "say": "672 riyals is shared by 28 shirts.", "ask": "How many 28s in 67?", "look_for": {"right": "QR 24", "mistake": "Multiplies 672 by 28."}},
   {"n": 21, "say": "Write the multiples of your number first.", "ask": "Is 72 a multiple of 12?", "look_for": {"right": "720 ÷ 24 = 30 · 720 ÷ 12 = 60 · 720 ÷ 15 = 48. Also 16, 18, 20, 30, 36 and 40.", "mistake": "Divides by 14, but there is a remainder."}},
   {"n": 22, "say": "Now try this one on your own.", "ask": "What times 124 makes 2,852?", "look_for": {"right": "b) 23", "mistake": "Does not check with multiplication."}},
-  {"n": 23, "say": "Check your answers and fix any mistakes.", "ask": "Is 832 ÷ 16 equal to 52?", "look_for": {"right": "1: 21 · 2: 34 · 3: 92, 115, 138, 161, 184 · 4: 41 · 5: True: 16 × 52 = 832 · 6: QR 102 (3,264 ÷ 32) · 7: 720 ÷ 24 = 30 · 720 ÷ 12 = 60 · 720 ÷ 15 = 48. Also 16, 18, 20, 30, 36 and 40. · 8: b) 23 (124 × 23 = 2,852)", "mistake": "Item 7: writes 31 flags: uses only the stars and forgets the hearts."}},
-  {"n": 24, "say": "Do the exit ticket on your own, then check how you feel.", "ask": "What is 714 ÷ 42?", "look_for": {"right": "1: 17 · 2: 18 (360 × 18 = 6,480)", "mistake": "Item 2: writes 16: thinks a bigger total needs a smaller divisor."}},
+  {"n": 23, "say": "Check your answers and fix any mistakes.", "ask": "Is 832 ÷ 16 equal to 52?", "look_for": {"right": "1: 21 · 2: 34 · 3: 92, 115, 138, 161, 184 · 4: 41 · 5: True: 16 × 52 = 832 · 6: QR 24 (672 ÷ 28) · 7: 720 ÷ 24 = 30 · 720 ÷ 12 = 60 · 720 ÷ 15 = 48. Also 16, 18, 20, 30, 36 and 40. · 8: b) 23 (124 × 23 = 2,852)", "mistake": "Item 7: writes 31 flags: uses only the stars and forgets the hearts."}},
+  {"n": 24, "say": "Do the exit ticket on your own, then check how you feel.", "ask": "What is 714 ÷ 42? How do you find the missing number in 2?", "look_for": {"right": "1: 17 · 2: 28 (812 ÷ 29)", "mistake": "Writes 23,548 for 2: multiplies 812 × 29."}},
   {"n": 25, "say": "Use the multiples of 11.", "ask": "How many 11s in 35?", "look_for": {"right": "32", "mistake": "Writes 3 and stops: does not bring down the 2."}},
   {"n": 26, "say": "Use the multiples of 12.", "ask": "How many 12s in 50?", "look_for": {"right": "42", "mistake": "Writes 24: swaps the digits."}},
   {"n": 27, "say": "Use the multiples of 24.", "ask": "How many 24s in 86?", "look_for": {"right": "36", "mistake": "Forgets to subtract 72 before the next digit."}},
-  {"n": 28, "say": "672 riyals is shared by 28 shirts.", "ask": "How many 28s in 67?", "look_for": {"right": "QR 24", "mistake": "Multiplies 672 by 28."}},
+  {"n": 28, "say": "Now try this one on your own.", "ask": "How much does each student pay?", "look_for": {"right": "QR 102", "mistake": "Writes QR 12: leaves out the 0 in the tens."}},
   {"n": 29, "say": "With no remainder, the number is a multiple of 12.", "ask": "12 × what number ends in 8?", "look_for": {"right": "408 ÷ 12 = 34 · 468 ÷ 12 = 39. Only 408 and 468 work.", "mistake": "Writes 2, but 428 ÷ 12 has a remainder."}}
  ]}

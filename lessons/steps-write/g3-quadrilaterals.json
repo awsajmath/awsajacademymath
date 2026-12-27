@@ -63,21 +63,23 @@
   "note": "The guide does not say what is wrong with B; the step says it is not a closed shape with 4 straight sides."
  },
  "ido-1": {
-  "asks": {"n": 4, "1": "There are 4 right angles. Are all the sides equal?"},
-  "goal": "We decide: the name of the shape.",
+  "asks": {"n": 4, "2": "Which shape has 2 pairs of parallel sides but no right angles?"},
+  "goal": "We decide: which shape is a parallelogram with no right angles.",
   "steps": [
-   "Test each angle with a paper corner: 4 right angles.",
-   "Compare the sides: 2 long, 2 short. Not all equal.",
-   "4 right angles, sides not all equal: a rectangle.",
-   "So circle rectangle."
+   "A has 4 right angles. Its sides are not all equal: a rectangle.",
+   "The arrows show parallel sides. They never meet. B has 1 pair: a trapezoid.",
+   "C has 2 pairs of parallel sides and no right angles: a parallelogram.",
+   "So C is the parallelogram with no right angles."
   ],
-  "why": "It has 4 right angles but its sides are not all equal, so it is a rectangle, not a square.",
+  "why": "We name a shape by its angles and by its parallel sides.",
   "say": [
-   "4 right angles,",
-   "sides not all equal.",
-   "It is a rectangle."
+   "4 right angles: rectangle.",
+   "1 pair of parallel sides: trapezoid.",
+   "2 pairs: parallelogram."
   ],
-  "answer": "The shape is a rectangle."
+  "answer": "C is a parallelogram with no right angles.",
+  "pic": {"first": true, "see": []},
+  "keep": [{"k": "shape", "shapes": [{"p": [[0, 0], [6, 0], [6, 3.4], [0, 3.4]], "right": [0, 1, 2, 3], "c": "b", "t": "rectangle"}]}, {"k": "shape", "shapes": [{"p": [[0, 0], [6, 0], [4.6, 3.4], [1.4, 3.4]], "c": "o", "t": "trapezoid", "trace": [0, 2]}]}, {"k": "shape", "shapes": [{"p": [[0, 0], [5, 0], [6.4, 3.4], [1.4, 3.4]], "c": "g", "t": "parallelogram", "trace": [0, 1, 2, 3]}]}, {"k": "shape", "shapes": [{"p": [[0, 0], [6, 0], [6, 3.4], [0, 3.4]], "right": [0, 1, 2, 3], "c": "b", "t": "A rectangle"}, {"p": [[0, 0], [6, 0], [4.6, 3.4], [1.4, 3.4]], "c": "o", "t": "B trapezoid"}, {"p": [[0, 0], [5, 0], [6.4, 3.4], [1.4, 3.4]], "c": "g", "t": "C parallelogram"}]}]
  },
  "ido-2": {
   "asks": {"n": 4, "2": "Which shape has 4 equal sides and no right angles?"},

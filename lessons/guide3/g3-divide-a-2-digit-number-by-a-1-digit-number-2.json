@@ -166,10 +166,10 @@
   {
    "n": 19,
    "say": "Do the exit ticket on your own.",
-   "ask": "How many full boxes can Sara fill?",
+   "ask": "How many dates are left over?",
    "look_for": {
-    "right": "1: 15 r 2 · 2: 8 full boxes",
-    "mistake": "Says 9 boxes: counts the 2 dates as a box."
+    "right": "1: 15 r 2 · 2: 7 full boxes, 2 left over",
+    "mistake": "Writes 8 full boxes: counts the 2 dates as a box."
    }
   },
   {

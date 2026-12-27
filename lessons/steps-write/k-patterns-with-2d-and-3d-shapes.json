@@ -56,23 +56,22 @@
   "answer": "A is longer."
  },
  "exit-0": {
-  "asks": {"n": 4, "1": "Which part of the pattern repeats?"},
-  "goal": "We find: the next 2 shapes in the pattern.",
+  "goal": "We find: the part that repeats and the next 2 shapes.",
   "steps": [
-   "Touch each shape and say its name.",
-   "The part that repeats is circle, circle, square. Ring each part.",
-   "The last ring is full. Start the part again.",
-   "So the next 2 shapes are circle, then circle. Draw 2 circles."
+   "Touch each shape. Say its name.",
+   "The part triangle, square, square repeats. Circle it.",
+   "It comes 2 times. Now start the part again.",
+   "So the next 2 shapes are triangle, square. Draw them."
   ],
-  "why": "Circle, circle, square repeats in the same order. After the end of the part, it starts again.",
+  "why": "The same part comes again in the same order.",
   "say": [
-   "Circle, circle, square repeats.",
+   "Triangle, square, square repeats.",
    "Start the part again.",
-   "Next comes circle, then circle."
+   "Next: triangle, square."
   ],
-  "answer": "circle, circle",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
-  "keep": [{"k": "own", "marks": [["t", 30, 82, "circle", "k", 20], ["t", 104, 82, "circle", "k", 20], ["t", 178, 82, "square", "k", 20], ["t", 252, 82, "circle", "k", 20], ["t", 326, 82, "circle", "k", 20], ["t", 400, 82, "square", "k", 20]], "crop": [-6, -8, 598, 104]}, {"k": "own", "marks": [["ring", -2, -3, 212, 70], ["ring", 220, -3, 212, 70]], "crop": [-6, -8, 598, 104]}, {"k": "own", "marks": [["ring", -2, -3, 212, 70], ["ring", 220, -3, 212, 70], ["arrow", 436, 86, 470, 68, "r"], ["t", 384, 86, "start again", "r", 20]], "crop": [-6, -8, 598, 104]}, {"k": "own", "marks": [["ring", -2, -3, 212, 70], ["ring", 220, -3, 212, 70], ["fill", 444, 0, 142, 64, "w"], ["path", "M449,32 a27,27 0 1 0 54,0 a27,27 0 1 0 -54,0", "b"], ["path", "M527,32 a27,27 0 1 0 54,0 a27,27 0 1 0 -54,0", "b"], ["t", 476, 82, "circle", "b", 20], ["t", 554, 82, "circle", "b", 20]], "crop": [-6, -8, 598, 104]}]
+  "answer": "Triangle, square, square repeats. The next 2 shapes are triangle, square.",
+  "keep": [{"k": "own", "marks": [["t", 30, 82, "triangle", "k", 17], ["t", 104, 82, "square", "k", 17], ["t", 178, 82, "square", "k", 17], ["t", 252, 82, "triangle", "k", 17], ["t", 326, 82, "square", "k", 17], ["t", 400, 82, "square", "k", 17]], "crop": [-6, -8, 598, 104]}, {"k": "own", "marks": [["ring", -4, -3, 218, 70]], "crop": [-6, -8, 598, 104]}, {"k": "own", "marks": [["ring", -4, -3, 218, 70], ["ring", 218, -3, 218, 70], ["arrow", 436, 86, 470, 68, "r"], ["t", 384, 86, "start again", "r", 20]], "crop": [-6, -8, 598, 104]}, {"k": "own", "marks": [["ring", -4, -3, 218, 70], ["path", "M476,10 L500,52 H452 Z", "b"], ["path", "M533,11 h42 v42 h-42 Z", "b"], ["t", 476, 82, "triangle", "b", 17], ["t", 554, 82, "square", "b", 17]], "crop": [-6, -8, 598, 104]}],
+  "pic": {"first": true, "see": []}
  },
  "ido-0": {
   "asks": {"n": 4, "1": "Which part of the pattern repeats?"},
@@ -298,6 +297,24 @@
   }
  },
  "ido-1": {
+  "goal": "We find: the part that repeats and the next 2 shapes.",
+  "steps": [
+   "Touch each shape. Say its name.",
+   "The part circle, circle, square repeats. Circle it.",
+   "It comes 2 times. Now start the part again.",
+   "So the next 2 shapes are circle, circle. Draw them."
+  ],
+  "why": "The same part comes again in the same order.",
+  "say": [
+   "Circle, circle, square repeats.",
+   "Start the part again.",
+   "Next: circle, circle."
+  ],
+  "answer": "Circle, circle, square repeats. The next 2 shapes are circle, circle.",
+  "keep": [{"k": "own", "marks": [["t", 30, 82, "circle", "k", 17], ["t", 104, 82, "circle", "k", 17], ["t", 178, 82, "square", "k", 17], ["t", 252, 82, "circle", "k", 17], ["t", 326, 82, "circle", "k", 17], ["t", 400, 82, "square", "k", 17]], "crop": [-6, -8, 598, 104]}, {"k": "own", "marks": [["ring", -4, -3, 218, 70]], "crop": [-6, -8, 598, 104]}, {"k": "own", "marks": [["ring", -4, -3, 218, 70], ["ring", 218, -3, 218, 70], ["arrow", 436, 86, 470, 68, "r"], ["t", 384, 86, "start again", "r", 20]], "crop": [-6, -8, 598, 104]}, {"k": "own", "marks": [["ring", -4, -3, 218, 70], ["path", "M452,32 a24,24 0 1 0 48,0 a24,24 0 1 0 -48,0", "b"], ["path", "M530,32 a24,24 0 1 0 48,0 a24,24 0 1 0 -48,0", "b"], ["t", 476, 82, "circle", "b", 17], ["t", 554, 82, "circle", "b", 17]], "crop": [-6, -8, 598, 104]}],
+  "pic": {"first": true, "see": []}
+ },
+ "wedo-1": {
   "asks": {"n": 3, "2": "What comes after the cube?"},
   "goal": "We find: the 2 shapes that come next.",
   "steps": [
@@ -312,65 +329,7 @@
    "Next: pyramid, sphere."
   ],
   "answer": "A is correct. A pyramid and then a sphere come next.",
-  "pic": {
-   "fp": "g5ki3c",
-   "make": [
-    ["Lay a cube, a pyramid, a sphere and a cube.", {"k": "own", "crop": [-8, -8, 446, 114]}],
-    ["Put a string around cube, pyramid, sphere.", {"k": "own", "crop": [-8, -8, 446, 114], "marks": [["path", "M-3,-3 h325 v104 h-325 Z", "g"]]}],
-    ["The cube comes again. What comes after a cube?", {"k": "own", "crop": [-8, -8, 612, 114], "marks": [["path", "M-3,-3 h325 v104 h-325 Z", "g"], ["ring", 330, -3, 101, 104], ["t", 475, 49, "?", "r", 34], ["t", 555, 49, "?", "r", 34]]}]
-   ],
-   "see": [
-    ["Say the shapes: cube, pyramid, sphere, cube.", {"k": "own", "crop": [-8, -8, 640, 280], "marks": [["path", "M84.2,224 h15.6 a9,9 0 0,1 9,9 v21.5 a9,9 0 0,1 -9,9 h-15.6 a9,9 0 0,1 -9,-9 v-21.5 a9,9 0 0,1 9,-9 Z", "k"], ["path", "M305.2,224 h15.6 a9,9 0 0,1 9,9 v21.5 a9,9 0 0,1 -9,9 h-15.6 a9,9 0 0,1 -9,-9 v-21.5 a9,9 0 0,1 9,-9 Z", "k"], ["path", "M525.2,224 h15.6 a9,9 0 0,1 9,9 v21.5 a9,9 0 0,1 -9,9 h-15.6 a9,9 0 0,1 -9,-9 v-21.5 a9,9 0 0,1 9,-9 Z", "k"]]}],
-    ["Look for the cube. Where does it come again?", {"k": "own", "crop": [-8, -8, 640, 280], "marks": [["ring", -3, -3, 101, 104], ["path", "M84.2,224 h15.6 a9,9 0 0,1 9,9 v21.5 a9,9 0 0,1 -9,9 h-15.6 a9,9 0 0,1 -9,-9 v-21.5 a9,9 0 0,1 9,-9 Z", "k"], ["path", "M305.2,224 h15.6 a9,9 0 0,1 9,9 v21.5 a9,9 0 0,1 -9,9 h-15.6 a9,9 0 0,1 -9,-9 v-21.5 a9,9 0 0,1 9,-9 Z", "k"], ["path", "M525.2,224 h15.6 a9,9 0 0,1 9,9 v21.5 a9,9 0 0,1 -9,9 h-15.6 a9,9 0 0,1 -9,-9 v-21.5 a9,9 0 0,1 9,-9 Z", "k"]]}],
-    ["It comes again here. The pattern starts again.", {"k": "own", "crop": [-8, -8, 640, 280], "marks": [["ring", -3, -3, 101, 104], ["ring", 330, -3, 101, 104], ["path", "M84.2,224 h15.6 a9,9 0 0,1 9,9 v21.5 a9,9 0 0,1 -9,9 h-15.6 a9,9 0 0,1 -9,-9 v-21.5 a9,9 0 0,1 9,-9 Z", "k"], ["path", "M305.2,224 h15.6 a9,9 0 0,1 9,9 v21.5 a9,9 0 0,1 -9,9 h-15.6 a9,9 0 0,1 -9,-9 v-21.5 a9,9 0 0,1 9,-9 Z", "k"], ["path", "M525.2,224 h15.6 a9,9 0 0,1 9,9 v21.5 a9,9 0 0,1 -9,9 h-15.6 a9,9 0 0,1 -9,-9 v-21.5 a9,9 0 0,1 9,-9 Z", "k"]]}],
-    ["The green part repeats. Say it: cube, pyramid, sphere.", {"k": "own", "crop": [-8, -8, 640, 280], "marks": [["path", "M-3,-3 h325 v104 h-325 Z", "g"], ["ring", 330, -3, 101, 104], ["path", "M84.2,224 h15.6 a9,9 0 0,1 9,9 v21.5 a9,9 0 0,1 -9,9 h-15.6 a9,9 0 0,1 -9,-9 v-21.5 a9,9 0 0,1 9,-9 Z", "k"], ["path", "M305.2,224 h15.6 a9,9 0 0,1 9,9 v21.5 a9,9 0 0,1 -9,9 h-15.6 a9,9 0 0,1 -9,-9 v-21.5 a9,9 0 0,1 9,-9 Z", "k"], ["path", "M525.2,224 h15.6 a9,9 0 0,1 9,9 v21.5 a9,9 0 0,1 -9,9 h-15.6 a9,9 0 0,1 -9,-9 v-21.5 a9,9 0 0,1 9,-9 Z", "k"]]}],
-    ["Point to the 2 empty boxes. What comes after the cube?", {"k": "own", "crop": [-8, -8, 640, 280], "marks": [["path", "M-3,-3 h325 v104 h-325 Z", "g"], ["t", 475, 49, "?", "r", 34], ["t", 555, 49, "?", "r", 34], ["path", "M84.2,224 h15.6 a9,9 0 0,1 9,9 v21.5 a9,9 0 0,1 -9,9 h-15.6 a9,9 0 0,1 -9,-9 v-21.5 a9,9 0 0,1 9,-9 Z", "k"], ["path", "M305.2,224 h15.6 a9,9 0 0,1 9,9 v21.5 a9,9 0 0,1 -9,9 h-15.6 a9,9 0 0,1 -9,-9 v-21.5 a9,9 0 0,1 9,-9 Z", "k"], ["path", "M525.2,224 h15.6 a9,9 0 0,1 9,9 v21.5 a9,9 0 0,1 -9,9 h-15.6 a9,9 0 0,1 -9,-9 v-21.5 a9,9 0 0,1 9,-9 Z", "k"]]}],
-    ["So circle A, B or C.", {"k": "own", "crop": [-8, -8, 640, 280], "marks": [["t", 475, 49, "?", "r", 34], ["t", 555, 49, "?", "r", 34], ["path", "M84.2,224 h15.6 a9,9 0 0,1 9,9 v21.5 a9,9 0 0,1 -9,9 h-15.6 a9,9 0 0,1 -9,-9 v-21.5 a9,9 0 0,1 9,-9 Z", "k"], ["path", "M305.2,224 h15.6 a9,9 0 0,1 9,9 v21.5 a9,9 0 0,1 -9,9 h-15.6 a9,9 0 0,1 -9,-9 v-21.5 a9,9 0 0,1 9,-9 Z", "k"], ["path", "M525.2,224 h15.6 a9,9 0 0,1 9,9 v21.5 a9,9 0 0,1 -9,9 h-15.6 a9,9 0 0,1 -9,-9 v-21.5 a9,9 0 0,1 9,-9 Z", "k"]]}]
-   ],
-   "write": [
-    {"k": "own", "crop": [-8, -8, 640, 280], "marks": [["path", "M84.2,224 h15.6 a9,9 0 0,1 9,9 v21.5 a9,9 0 0,1 -9,9 h-15.6 a9,9 0 0,1 -9,-9 v-21.5 a9,9 0 0,1 9,-9 Z", "k"], ["path", "M305.2,224 h15.6 a9,9 0 0,1 9,9 v21.5 a9,9 0 0,1 -9,9 h-15.6 a9,9 0 0,1 -9,-9 v-21.5 a9,9 0 0,1 9,-9 Z", "k"], ["path", "M525.2,224 h15.6 a9,9 0 0,1 9,9 v21.5 a9,9 0 0,1 -9,9 h-15.6 a9,9 0 0,1 -9,-9 v-21.5 a9,9 0 0,1 9,-9 Z", "k"]]},
-    {"k": "own", "crop": [-8, -8, 640, 280], "marks": [["path", "M-3,-3 h325 v104 h-325 Z", "g"], ["ring", 330, -3, 101, 104], ["path", "M84.2,224 h15.6 a9,9 0 0,1 9,9 v21.5 a9,9 0 0,1 -9,9 h-15.6 a9,9 0 0,1 -9,-9 v-21.5 a9,9 0 0,1 9,-9 Z", "k"], ["path", "M305.2,224 h15.6 a9,9 0 0,1 9,9 v21.5 a9,9 0 0,1 -9,9 h-15.6 a9,9 0 0,1 -9,-9 v-21.5 a9,9 0 0,1 9,-9 Z", "k"], ["path", "M525.2,224 h15.6 a9,9 0 0,1 9,9 v21.5 a9,9 0 0,1 -9,9 h-15.6 a9,9 0 0,1 -9,-9 v-21.5 a9,9 0 0,1 9,-9 Z", "k"]]},
-    {"k": "own", "marks": [["path", "M84.2,224 h15.6 a9,9 0 0,1 9,9 v21.5 a9,9 0 0,1 -9,9 h-15.6 a9,9 0 0,1 -9,-9 v-21.5 a9,9 0 0,1 9,-9 Z", "k"], ["path", "M305.2,224 h15.6 a9,9 0 0,1 9,9 v21.5 a9,9 0 0,1 -9,9 h-15.6 a9,9 0 0,1 -9,-9 v-21.5 a9,9 0 0,1 9,-9 Z", "k"], ["path", "M525.2,224 h15.6 a9,9 0 0,1 9,9 v21.5 a9,9 0 0,1 -9,9 h-15.6 a9,9 0 0,1 -9,-9 v-21.5 a9,9 0 0,1 9,-9 Z", "k"], ["path", "M475.0,25.0 L449.0,67.0 L501.0,67.0 Z", "p"], ["path", "M475.0,33.4 L456.8,62.8 L493.2,62.8 Z", "p"], ["path", "M475.0,41.8 L464.6,58.6 L485.4,58.6 Z", "p"], ["path", "M475.0,49.6 L471.9,54.7 L478.1,54.7 Z", "p"], ["path", "M532,49 a23,23 0 1,0 46,0 a23,23 0 1,0 -46,0", "r"], ["path", "M537,49 a18,18 0 1,0 36,0 a18,18 0 1,0 -36,0", "r"], ["path", "M542,49 a13,13 0 1,0 26,0 a13,13 0 1,0 -26,0", "r"], ["path", "M547,49 a8,8 0 1,0 16,0 a8,8 0 1,0 -16,0", "r"], ["dot", 555, 49, "r"], ["ring", -4, 126, 188, 142]], "crop": [-8, -8, 640, 280]}
-   ]
-  }
- },
- "wedo-1": {
-  "asks": {"n": 4, "3": "What comes after 1 circle?"},
-  "goal": "We find: the next shape.",
-  "steps": [
-   "Say the shapes: circle, circle, square, circle.",
-   "The part circle, circle, square repeats.",
-   "The part has started again with 1 circle.",
-   "So the next shape is a circle. Draw a circle."
-  ],
-  "why": "The same part comes again in the same order.",
-  "say": [
-   "Circle, circle, square.",
-   "It repeats.",
-   "Next: a circle."
-  ],
-  "answer": "The next shape is a circle.",
-  "pic": {
-   "fp": "8phhen",
-   "make": [
-    ["Lay the shapes: circle, circle, square, circle.", {"k": "own", "crop": [-8, -8, 306, 82]}],
-    ["Put a string around circle, circle, square.", {"k": "own", "crop": [-8, -8, 306, 82], "marks": [["path", "M-4,-4 h222 v74 h-222 Z", "g"]]}],
-    ["The part starts again. What shape do you lay now?", {"k": "own", "crop": [-8, -8, 386, 82], "marks": [["path", "M-4,-4 h222 v74 h-222 Z", "g"], ["t", 337, 33, "?", "r", 34]]}]
-   ],
-   "see": [
-    ["Say the shapes: circle, circle, square, circle.", {"k": "own", "crop": [-8, -8, 386, 82]}],
-    ["The green part repeats. How many shapes are in it?", {"k": "own", "crop": [-8, -8, 386, 82], "marks": [["path", "M-4,-4 h222 v74 h-222 Z", "g"]]}],
-    ["It has 3 shapes: circle, circle, square.", {"k": "own", "crop": [-8, -8, 386, 82], "marks": [["path", "M-4,-4 h222 v74 h-222 Z", "g"], ["t", 31, 33, "1", "k", 34], ["t", 107, 33, "2", "k", 34], ["t", 183, 33, "3", "k", 34]]}],
-    ["Now it starts again. This circle is number 1.", {"k": "own", "crop": [-8, -8, 386, 82], "marks": [["path", "M-4,-4 h222 v74 h-222 Z", "g"], ["t", 31, 33, "1", "k", 34], ["t", 107, 33, "2", "k", 34], ["t", 183, 33, "3", "k", 34], ["t", 259, 33, "1", "k", 34], ["t", 337, 33, "?", "r", 34]]}],
-    ["So find number 2 in the green part. Draw it.", {"k": "own", "crop": [-8, -8, 386, 82], "marks": [["path", "M-4,-4 h222 v74 h-222 Z", "g"], ["t", 31, 33, "1", "k", 34], ["t", 107, 33, "2", "k", 34], ["t", 183, 33, "3", "k", 34], ["t", 259, 33, "1", "k", 34], ["t", 337, 33, "?", "r", 34]]}]
-   ],
-   "write": [
-    {"k": "own", "crop": [-8, -8, 386, 82]},
-    {"k": "own", "crop": [-8, -8, 386, 82], "marks": [["path", "M-4,-4 h222 v74 h-222 Z", "g"], ["t", 31, 33, "1", "k", 34], ["t", 107, 33, "2", "k", 34], ["t", 183, 33, "3", "k", 34]]},
-    {"k": "own", "crop": [-8, -8, 386, 82], "marks": [["path", "M-4,-4 h222 v74 h-222 Z", "g"], ["t", 31, 33, "1", "k", 34], ["t", 107, 33, "2", "k", 34], ["t", 183, 33, "3", "k", 34], ["t", 259, 33, "1", "k", 34], ["t", 337, 33, "?", "r", 34]]},
-    {"k": "own", "crop": [-8, -8, 386, 82], "marks": [["path", "M-4,-4 h222 v74 h-222 Z", "g"], ["t", 31, 33, "1", "k", 34], ["t", 107, 33, "2", "k", 34], ["t", 183, 33, "3", "k", 34], ["t", 259, 33, "1", "k", 34], ["path", "M310.86,33 a26.14,26.14 0 1,0 52.29,0 a26.14,26.14 0 1,0 -52.29,0 M312.96,33 a24.04,24.04 0 1,0 48.08,0 a24.04,24.04 0 1,0 -48.08,0 M315.06,33 a21.94,21.94 0 1,0 43.88,0 a21.94,21.94 0 1,0 -43.88,0 M317.17,33 a19.83,19.83 0 1,0 39.67,0 a19.83,19.83 0 1,0 -39.67,0 M319.27,33 a17.73,17.73 0 1,0 35.46,0 a17.73,17.73 0 1,0 -35.46,0 M321.37,33 a15.63,15.63 0 1,0 31.26,0 a15.63,15.63 0 1,0 -31.26,0 M323.48,33 a13.52,13.52 0 1,0 27.05,0 a13.52,13.52 0 1,0 -27.05,0 M325.58,33 a11.42,11.42 0 1,0 22.84,0 a11.42,11.42 0 1,0 -22.84,0 M327.68,33 a9.32,9.32 0 1,0 18.64,0 a9.32,9.32 0 1,0 -18.64,0 M329.78,33 a7.22,7.22 0 1,0 14.43,0 a7.22,7.22 0 1,0 -14.43,0 M331.89,33 a5.11,5.11 0 1,0 10.22,0 a5.11,5.11 0 1,0 -10.22,0 M333.99,33 a3.01,3.01 0 1,0 6.02,0 a3.01,3.01 0 1,0 -6.02,0", "r"], ["dot", 337, 33, "r"], ["path", "M365,33 L364.76,36.65 L364.05,40.25 L362.87,43.72 L361.25,47 L359.21,50.05 L356.8,52.8 L354.05,55.21 L351,57.25 L347.72,58.87 L344.25,60.05 L340.65,60.76 L337,61 L333.35,60.76 L329.75,60.05 L326.28,58.87 L323,57.25 L319.95,55.21 L317.2,52.8 L314.79,50.05 L312.75,47 L311.13,43.72 L309.95,40.25 L309.24,36.65 L309,33 L309.24,29.35 L309.95,25.75 L311.13,22.28 L312.75,19 L314.79,15.95 L317.2,13.2 L319.95,10.79 L323,8.75 L326.28,7.13 L329.75,5.95 L333.35,5.24 L337,5 L340.65,5.24 L344.25,5.95 L347.72,7.13 L351,8.75 L354.05,10.79 L356.8,13.2 L359.21,15.95 L361.25,19 L362.87,22.28 L364.05,25.75 L364.76,29.35 L365,33 Z", "k"], ["t", 337, 33, "2", "k", 34]]}
-   ]
-  }
+  "pic": {"make": [["Lay a cube, a pyramid, a sphere and a cube.", {"k": "own", "crop": [-8, -8, 446, 114]}], ["Put a string around cube, pyramid, sphere.", {"k": "own", "crop": [-8, -8, 446, 114], "marks": [["path", "M-3,-3 h325 v104 h-325 Z", "g"]]}], ["The cube comes again. What comes after a cube?", {"k": "own", "crop": [-8, -8, 612, 114], "marks": [["path", "M-3,-3 h325 v104 h-325 Z", "g"], ["ring", 330, -3, 101, 104], ["t", 475, 49, "?", "r", 34], ["t", 555, 49, "?", "r", 34]]}]], "see": [["Say the shapes: cube, pyramid, sphere, cube.", {"k": "own", "crop": [-8, -8, 640, 280], "marks": [["path", "M84.2,224 h15.6 a9,9 0 0,1 9,9 v21.5 a9,9 0 0,1 -9,9 h-15.6 a9,9 0 0,1 -9,-9 v-21.5 a9,9 0 0,1 9,-9 Z", "k"], ["path", "M305.2,224 h15.6 a9,9 0 0,1 9,9 v21.5 a9,9 0 0,1 -9,9 h-15.6 a9,9 0 0,1 -9,-9 v-21.5 a9,9 0 0,1 9,-9 Z", "k"], ["path", "M525.2,224 h15.6 a9,9 0 0,1 9,9 v21.5 a9,9 0 0,1 -9,9 h-15.6 a9,9 0 0,1 -9,-9 v-21.5 a9,9 0 0,1 9,-9 Z", "k"]]}], ["Look for the cube. Where does it come again?", {"k": "own", "crop": [-8, -8, 640, 280], "marks": [["ring", -3, -3, 101, 104], ["path", "M84.2,224 h15.6 a9,9 0 0,1 9,9 v21.5 a9,9 0 0,1 -9,9 h-15.6 a9,9 0 0,1 -9,-9 v-21.5 a9,9 0 0,1 9,-9 Z", "k"], ["path", "M305.2,224 h15.6 a9,9 0 0,1 9,9 v21.5 a9,9 0 0,1 -9,9 h-15.6 a9,9 0 0,1 -9,-9 v-21.5 a9,9 0 0,1 9,-9 Z", "k"], ["path", "M525.2,224 h15.6 a9,9 0 0,1 9,9 v21.5 a9,9 0 0,1 -9,9 h-15.6 a9,9 0 0,1 -9,-9 v-21.5 a9,9 0 0,1 9,-9 Z", "k"]]}], ["It comes again here. The pattern starts again.", {"k": "own", "crop": [-8, -8, 640, 280], "marks": [["ring", -3, -3, 101, 104], ["ring", 330, -3, 101, 104], ["path", "M84.2,224 h15.6 a9,9 0 0,1 9,9 v21.5 a9,9 0 0,1 -9,9 h-15.6 a9,9 0 0,1 -9,-9 v-21.5 a9,9 0 0,1 9,-9 Z", "k"], ["path", "M305.2,224 h15.6 a9,9 0 0,1 9,9 v21.5 a9,9 0 0,1 -9,9 h-15.6 a9,9 0 0,1 -9,-9 v-21.5 a9,9 0 0,1 9,-9 Z", "k"], ["path", "M525.2,224 h15.6 a9,9 0 0,1 9,9 v21.5 a9,9 0 0,1 -9,9 h-15.6 a9,9 0 0,1 -9,-9 v-21.5 a9,9 0 0,1 9,-9 Z", "k"]]}], ["The green part repeats. Say it: cube, pyramid, sphere.", {"k": "own", "crop": [-8, -8, 640, 280], "marks": [["path", "M-3,-3 h325 v104 h-325 Z", "g"], ["ring", 330, -3, 101, 104], ["path", "M84.2,224 h15.6 a9,9 0 0,1 9,9 v21.5 a9,9 0 0,1 -9,9 h-15.6 a9,9 0 0,1 -9,-9 v-21.5 a9,9 0 0,1 9,-9 Z", "k"], ["path", "M305.2,224 h15.6 a9,9 0 0,1 9,9 v21.5 a9,9 0 0,1 -9,9 h-15.6 a9,9 0 0,1 -9,-9 v-21.5 a9,9 0 0,1 9,-9 Z", "k"], ["path", "M525.2,224 h15.6 a9,9 0 0,1 9,9 v21.5 a9,9 0 0,1 -9,9 h-15.6 a9,9 0 0,1 -9,-9 v-21.5 a9,9 0 0,1 9,-9 Z", "k"]]}], ["Point to the 2 empty boxes. What comes after the cube?", {"k": "own", "crop": [-8, -8, 640, 280], "marks": [["path", "M-3,-3 h325 v104 h-325 Z", "g"], ["t", 475, 49, "?", "r", 34], ["t", 555, 49, "?", "r", 34], ["path", "M84.2,224 h15.6 a9,9 0 0,1 9,9 v21.5 a9,9 0 0,1 -9,9 h-15.6 a9,9 0 0,1 -9,-9 v-21.5 a9,9 0 0,1 9,-9 Z", "k"], ["path", "M305.2,224 h15.6 a9,9 0 0,1 9,9 v21.5 a9,9 0 0,1 -9,9 h-15.6 a9,9 0 0,1 -9,-9 v-21.5 a9,9 0 0,1 9,-9 Z", "k"], ["path", "M525.2,224 h15.6 a9,9 0 0,1 9,9 v21.5 a9,9 0 0,1 -9,9 h-15.6 a9,9 0 0,1 -9,-9 v-21.5 a9,9 0 0,1 9,-9 Z", "k"]]}], ["So circle A, B or C.", {"k": "own", "crop": [-8, -8, 640, 280], "marks": [["t", 475, 49, "?", "r", 34], ["t", 555, 49, "?", "r", 34], ["path", "M84.2,224 h15.6 a9,9 0 0,1 9,9 v21.5 a9,9 0 0,1 -9,9 h-15.6 a9,9 0 0,1 -9,-9 v-21.5 a9,9 0 0,1 9,-9 Z", "k"], ["path", "M305.2,224 h15.6 a9,9 0 0,1 9,9 v21.5 a9,9 0 0,1 -9,9 h-15.6 a9,9 0 0,1 -9,-9 v-21.5 a9,9 0 0,1 9,-9 Z", "k"], ["path", "M525.2,224 h15.6 a9,9 0 0,1 9,9 v21.5 a9,9 0 0,1 -9,9 h-15.6 a9,9 0 0,1 -9,-9 v-21.5 a9,9 0 0,1 9,-9 Z", "k"]]}]], "write": [{"k": "own", "crop": [-8, -8, 640, 280], "marks": [["path", "M84.2,224 h15.6 a9,9 0 0,1 9,9 v21.5 a9,9 0 0,1 -9,9 h-15.6 a9,9 0 0,1 -9,-9 v-21.5 a9,9 0 0,1 9,-9 Z", "k"], ["path", "M305.2,224 h15.6 a9,9 0 0,1 9,9 v21.5 a9,9 0 0,1 -9,9 h-15.6 a9,9 0 0,1 -9,-9 v-21.5 a9,9 0 0,1 9,-9 Z", "k"], ["path", "M525.2,224 h15.6 a9,9 0 0,1 9,9 v21.5 a9,9 0 0,1 -9,9 h-15.6 a9,9 0 0,1 -9,-9 v-21.5 a9,9 0 0,1 9,-9 Z", "k"]]}, {"k": "own", "crop": [-8, -8, 640, 280], "marks": [["path", "M-3,-3 h325 v104 h-325 Z", "g"], ["ring", 330, -3, 101, 104], ["path", "M84.2,224 h15.6 a9,9 0 0,1 9,9 v21.5 a9,9 0 0,1 -9,9 h-15.6 a9,9 0 0,1 -9,-9 v-21.5 a9,9 0 0,1 9,-9 Z", "k"], ["path", "M305.2,224 h15.6 a9,9 0 0,1 9,9 v21.5 a9,9 0 0,1 -9,9 h-15.6 a9,9 0 0,1 -9,-9 v-21.5 a9,9 0 0,1 9,-9 Z", "k"], ["path", "M525.2,224 h15.6 a9,9 0 0,1 9,9 v21.5 a9,9 0 0,1 -9,9 h-15.6 a9,9 0 0,1 -9,-9 v-21.5 a9,9 0 0,1 9,-9 Z", "k"]]}, {"k": "own", "marks": [["path", "M84.2,224 h15.6 a9,9 0 0,1 9,9 v21.5 a9,9 0 0,1 -9,9 h-15.6 a9,9 0 0,1 -9,-9 v-21.5 a9,9 0 0,1 9,-9 Z", "k"], ["path", "M305.2,224 h15.6 a9,9 0 0,1 9,9 v21.5 a9,9 0 0,1 -9,9 h-15.6 a9,9 0 0,1 -9,-9 v-21.5 a9,9 0 0,1 9,-9 Z", "k"], ["path", "M525.2,224 h15.6 a9,9 0 0,1 9,9 v21.5 a9,9 0 0,1 -9,9 h-15.6 a9,9 0 0,1 -9,-9 v-21.5 a9,9 0 0,1 9,-9 Z", "k"], ["path", "M475.0,25.0 L449.0,67.0 L501.0,67.0 Z", "p"], ["path", "M475.0,33.4 L456.8,62.8 L493.2,62.8 Z", "p"], ["path", "M475.0,41.8 L464.6,58.6 L485.4,58.6 Z", "p"], ["path", "M475.0,49.6 L471.9,54.7 L478.1,54.7 Z", "p"], ["path", "M532,49 a23,23 0 1,0 46,0 a23,23 0 1,0 -46,0", "r"], ["path", "M537,49 a18,18 0 1,0 36,0 a18,18 0 1,0 -36,0", "r"], ["path", "M542,49 a13,13 0 1,0 26,0 a13,13 0 1,0 -26,0", "r"], ["path", "M547,49 a8,8 0 1,0 16,0 a8,8 0 1,0 -16,0", "r"], ["dot", 555, 49, "r"], ["ring", -4, 126, 188, 142]], "crop": [-8, -8, 640, 280]}]}
  },
  "wedo-2": {
   "asks": {"n": 4, "2": "Is the order the same?"},

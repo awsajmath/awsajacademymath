@@ -29,6 +29,7 @@
   "cfa2c4b4b3": "Give the fact: 1 square is 6 m, 2 squares are 12 m. Student finds 7 squares.",
   "8052286564": "Give the first step: 6 ÷ 3 = 2 squares is written. Student does 30 ÷ 3.",
   "c601d4944e": "Give the first number. The student finds the rest, then tries a different first number.",
-  "dab8cbe520": "Show 2 answers: 1 that works and 1 that does not. Ask, which one works? Then find 1 more."
+  "dab8cbe520": "Show 2 answers: 1 that works and 1 that does not. Ask, which one works? Then find 1 more.",
+  "43ff1d7a48": "Exit: no change to the task. Read it aloud; answer by pointing or saying."
  }
 }

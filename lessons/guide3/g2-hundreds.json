@@ -111,11 +111,11 @@
   },
   {
    "n": 13,
-   "say": "Each box has 100 pencils, so we count the boxes in 100s.",
-   "ask": "How many pencils are in 4 boxes?",
+   "say": "Each hundred is 10 tens.",
+   "ask": "How many tens are in 1 hundred?",
    "look_for": {
-    "right": "400 pencils",
-    "mistake": "Writing 4 pencils."
+    "right": "300 = 30 tens",
+    "mistake": "Writes 3 tens: counts the hundreds."
    }
   },
   {
@@ -166,10 +166,10 @@
   {
    "n": 19,
    "say": "Work alone, then check how you feel.",
-   "ask": "How many tens are in 600?",
+   "ask": "What comes after 800? How many tens are in 600?",
    "look_for": {
-    "right": "10 · 60",
-    "mistake": "Writing 6 tens in 600."
+    "right": "900 · 60",
+    "mistake": "Writes 6 tens for 600: counts the hundreds."
    }
   },
   {

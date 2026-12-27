@@ -101,21 +101,19 @@
   "answer": "12 has 1 ten and 2 ones."
  },
  "exit-1": {
-  "asks": {"n": 5, "3": "What number comes after 12?"},
-  "goal": "We find: 1 ten and 3 ones = ?",
+  "goal": "We find: 1 ten and 1 one = ?",
   "steps": [
    "1 ten is 10.",
-   "Count on 3 ones from 10.",
-   "So 1 ten is 10. 3 more ones: 13."
+   "Count on 1 one from 10.",
+   "So 1 ten and 1 one is 11."
   ],
-  "why": "1 ten is 10. 3 more ones make 13.",
+  "why": "1 ten is 10. 1 more one makes 11.",
   "say": [
    "1 ten is 10.",
-   "Then count on the ones.",
-   "1 ten and 3 ones is 13."
+   "Then count on 1.",
+   "1 ten and 1 one is 11."
   ],
-  "answer": "1 ten and 3 ones is 13.",
-  "note": "Exit answer key is empty; the answer is worked out from the guide."
+  "answer": "1 ten and 1 one is 11."
  },
  "youdo-1": {
   "asks": {"n": 4, "3": "How many full frames? How many ones?"},

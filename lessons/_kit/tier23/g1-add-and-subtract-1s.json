@@ -37,6 +37,7 @@
   "6b3583339c": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
   "18da3b20d6": "Fewer: do 83 + 5 only. Point to the fact 3 + 5 = 8 first.",
   "840ab91adc": "Give the first number. The student finds the rest, then tries a different first number.",
-  "219d1ec74e": "Show 2 answers: 1 that works and 1 that does not. Ask, which one works? Then find 1 more."
+  "219d1ec74e": "Show 2 answers: 1 that works and 1 that does not. Ask, which one works? Then find 1 more.",
+  "6e5b6c675d": "Start at 19. Count back 2 first. Then count back 4."
  }
 }

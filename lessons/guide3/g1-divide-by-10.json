@@ -129,11 +129,11 @@
   },
   {
    "n": 15,
-   "say": "Count in 10s to find each missing number.",
-   "ask": "What divided by 10 makes 2?",
+   "say": "Count the jumps of 10 on the number line to 80.",
+   "ask": "How many boxes is 80 dates?",
    "look_for": {
-    "right": "20 · 60",
-    "mistake": "Writes 12 for ___ ÷ 10 = 2: adds 10 instead of making groups of 10."
+    "right": "80 ÷ 10 = 8 boxes",
+    "mistake": "Writes 70, taking away 10."
    }
   },
   {
@@ -150,7 +150,7 @@
    "say": "Mark your own work with a colored pen.",
    "ask": "What is 30 ÷ 10?",
    "look_for": {
-    "right": "1: 6 packs · 2: 20 · 60 · 3: 40 ÷ 10 = 4 boxes · 50 ÷ 10 = 5 boxes · 60 ÷ 10 = 6 boxes. There are 3 answers: 40, 50 and 60.",
+    "right": "1: 6 packs · 2: 80 ÷ 10 = 8 boxes · 3: 40 ÷ 10 = 4 boxes · 50 ÷ 10 = 5 boxes · 60 ÷ 10 = 6 boxes. There are 3 answers: 40, 50 and 60.",
     "mistake": "Writes 12 for ___ ÷ 10 = 2: adds 10 instead of making groups of 10."
    }
   },
@@ -192,11 +192,11 @@
   },
   {
    "n": 22,
-   "say": "Count the jumps of 10 on the number line to 80.",
-   "ask": "How many boxes is 80 dates?",
+   "say": "Count in 10s to find each missing number.",
+   "ask": "What divided by 10 makes 2?",
    "look_for": {
-    "right": "80 ÷ 10 = 8 boxes",
-    "mistake": "Writes 70, taking away 10."
+    "right": "20 · 60",
+    "mistake": "Writes 12 for ___ ÷ 10 = 2: adds 10 instead of making groups of 10."
    }
   },
   {

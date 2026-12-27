@@ -36,6 +36,8 @@
   "8b4d263949": "Pair it: 700 + 30 + 3 is 733, then 700 + 3. Ask, how many tens now?",
   "954a95bf26": "Partly done: 300 + 50 is written. Student says what the 1 is worth.",
   "2af926a7e0": "Show 2 answers: 1 that works and 1 that does not. Ask, which one works? Then find 1 more.",
-  "e5281c8b62": "Give the first number. The student finds the rest, then tries a different first number."
+  "e5281c8b62": "Give the first number. The student finds the rest, then tries a different first number.",
+  "456692850e": "Prerequisite first: write the numeral for five hundred. Then add 8 ones.",
+  "695c97b8a5": "Exit: no change to the task. Read it aloud; answer by pointing or saying."
  }
 }

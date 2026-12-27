@@ -28,6 +28,8 @@
   "c95c942f3d": "I *split* the L / into 2 rectangles, / then add the areas. | A = [16], B = [12]. / [16] + [12] = [28] square m.",
   "27b243b640": "The floor is / *2 rectangles*. / I add the areas. | A = [36], B = [15]. / [36] + [15] = [51] square m.",
   "fc249c1934": "9 is 5 and 4. / I *split* into easy facts. | 6 × 5 = [30]. / 6 × 4 = [24]. / 6 × 9 = [54].",
-  "6440b957de": "The 2 parts add to 20. | A [12] + B [8] / = 20 square units"
+  "6440b957de": "The 2 parts add to 20. | A [12] + B [8] / = 20 square units",
+  "bd299a8e18": "I *split* the L / into 2 rectangles. / I add the areas. | A = [12], B = [9]. / 12 + 9 = [21].",
+  "02a985edaa": "I *split* the L / into 2 rectangles. / I add the areas. | A = [12], B = [12]. / 12 + 12 = [24]."
  }
 }

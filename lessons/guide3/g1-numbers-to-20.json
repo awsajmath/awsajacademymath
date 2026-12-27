@@ -75,11 +75,11 @@
   },
   {
    "n": 9,
-   "say": "Count the dots, then write the numeral and the word.",
-   "ask": "How many dots are there?",
+   "say": "Top row is 10, then count the bottom row.",
+   "ask": "What is 10 + 8?",
    "look_for": {
-    "right": "6, six",
-    "mistake": "Writes the word sicks."
+    "right": "c) eighteen (18)",
+    "mistake": "Circles b) eighty: mixes up eighteen (18) with eighty (80)."
    }
   },
   {
@@ -184,10 +184,10 @@
   {
    "n": 21,
    "say": "Show me what you learned today on your own.",
-   "ask": "What is 10 + 1?",
+   "ask": "What number comes after 10, 11?",
    "look_for": {
-    "right": "10 + 1 = 11",
-    "mistake": "Writes 101, putting 10 and 1 side by side."
+    "right": "10 + 2 = 12; twelve",
+    "mistake": "Circles twenty: hears “twe” and does not count the tens."
    }
   },
   {
@@ -228,11 +228,11 @@
   },
   {
    "n": 26,
-   "say": "Top row is 10, then count the bottom row.",
-   "ask": "What is 10 + 8?",
+   "say": "Count the dots, then write the numeral and the word.",
+   "ask": "How many dots are there?",
    "look_for": {
-    "right": "c) eighteen (18)",
-    "mistake": "Circles b) eighty: mixes up eighteen (18) with eighty (80)."
+    "right": "6, six",
+    "mistake": "Writes the word sicks."
    }
   },
   {

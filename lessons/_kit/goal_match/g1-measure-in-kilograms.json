@@ -269,7 +269,17 @@
     }
    },
    "line": "Reads a mark between 2 numbers.",
-   "materials": "1 scale in kilograms, 1 number line 0 to 20"
+   "materials": "1 scale in kilograms, 1 number line 0 to 20",
+   "draw": [
+    [
+     "t",
+     40,
+     238,
+     "13",
+     "r",
+     26
+    ]
+   ]
   }
  }
 }

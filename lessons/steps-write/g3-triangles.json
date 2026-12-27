@@ -1,23 +1,25 @@
 {
  "exit-0": {
-  "asks": {"n": 4, "1": "Are any 2 the same?"},
-  "goal": "We decide: the type of triangle with sides of 6 cm, 6 cm and 4 cm.",
+  "asks": {"n": 4, "2": "No sides are equal. What do we call the triangle?"},
+  "boxes": [
+   "scalene"
+  ],
+  "goal": "We find: 2 names for this triangle.",
   "steps": [
-   "Read the 3 lengths: 6 cm, 6 cm, 4 cm.",
-   "Are any 2 the same? Yes: 6 cm and 6 cm.",
-   "2 equal sides: isosceles.",
-   "So circle b) isosceles."
+   "Look at the angles. The square mark shows 1 right angle: right.",
+   "Look at the sides: 3 cm, 4 cm and 5 cm. No sides are equal.",
+   "No equal sides: scalene.",
+   "So it is right and scalene."
   ],
-  "why": "2 sides are 6 cm. The third side is 4 cm, so only 2 sides are equal.",
+  "why": "It has a right angle and no equal sides, so both names fit.",
   "say": [
-   "6 cm, 6 cm, 4 cm.",
-   "2 equal sides.",
-   "It is isosceles.",
-   "I circle b."
+   "1 right angle: right.",
+   "No equal sides: scalene.",
+   "Right and scalene."
   ],
-  "answer": "It is an isosceles triangle.",
-  "note": "The answer key is empty. The answer (c, scalene) is taken from the guide.",
-  "keep": [{"k": "gk", "p": [["opt", ["a) equilateral", "b) isosceles", "c) scalene"], {"per": 1}]]}, {"k": "bar", "rows": [{"lab": "6 cm", "parts": [[6, "6", "o"]]}, {"lab": "6 cm", "parts": [[6, "6", "g"]]}, {"lab": "4 cm", "parts": [[4, "4", "b"]]}]}, {"k": "shape", "shapes": [{"p": [[0, 0], [4, 0], [2, 5.657]], "sides": ["4 cm", "6 cm", "6 cm"]}]}, {"k": "gk", "p": [["opt", ["a) equilateral", ["b) isosceles", "now"], "c) scalene"], {"per": 1}]]}]
+  "answer": "It is right and scalene.",
+  "pic": {"first": true, "see": []},
+  "keep": [{"k": "own", "marks": [["ring", 74, 108, 32, 32]]}, {"k": "bar", "rows": [{"lab": "3 cm", "parts": [[3, "3", "o"]]}, {"lab": "4 cm", "parts": [[4, "4", "g"]]}, {"lab": "5 cm", "parts": [[5, "5", "b"]]}]}, {"k": "gk", "p": [["opt", ["equilateral", "isosceles", ["scalene", "now"]], {"per": 1}]]}, {"k": "shape", "shapes": [{"p": [[0, 0], [4, 0], [0, 3]], "sides": ["4 cm", "5 cm", "3 cm"], "right": [0], "t": "right and scalene"}]}]
  },
  "exit-1": {
   "asks": {"n": 4, "2": "Can a triangle have a curved side?"},
@@ -64,21 +66,21 @@
   "answer": "The triangle is D."
  },
  "ido-1": {
-  "asks": {"n": 4, "2": "What do we call a triangle with 2 equal sides?"},
-  "goal": "We decide: the name of the triangle.",
+  "asks": {"n": 3, "1": "How many equal sides are there? What name fits?"},
+  "goal": "We find: 2 names for this triangle.",
   "steps": [
-   "Look at the marks on the sides.",
-   "2 sides have marks: 2 equal sides.",
-   "2 equal sides: isosceles.",
-   "So it is isosceles."
+   "Look at the square mark: 1 right angle. Right.",
+   "Look at the side marks: 2 equal sides. Isosceles.",
+   "So it is right and isosceles."
   ],
-  "why": "The marks show exactly 2 equal sides, so it is isosceles.",
+  "why": "It has a right angle and 2 equal sides, so both names fit.",
   "say": [
-   "The marks show equal sides.",
-   "2 sides are equal,",
-   "so it is isosceles."
+   "The square mark",
+   "shows a right angle.",
+   "2 marks show 2 equal sides.",
+   "Right and isosceles."
   ],
-  "answer": "It is an isosceles triangle."
+  "answer": "It is a right isosceles triangle."
  },
  "ido-2": {
   "asks": {"n": 4, "1": "Are any 2 the same?"},
@@ -149,21 +151,21 @@
   "answer": "No, Rashid is not right: it is an equilateral triangle."
  },
  "wedo-1": {
-  "asks": {"n": 3, "1": "How many equal sides are there? What name fits?"},
-  "goal": "We find: 2 names for this triangle.",
+  "asks": {"n": 4, "2": "What do we call a triangle with 2 equal sides?"},
+  "goal": "We decide: the name of the triangle.",
   "steps": [
-   "Look at the square mark: 1 right angle. Right.",
-   "Look at the side marks: 2 equal sides. Isosceles.",
-   "So it is right and isosceles."
+   "Look at the marks on the sides.",
+   "2 sides have marks: 2 equal sides.",
+   "2 equal sides: isosceles.",
+   "So it is isosceles."
   ],
-  "why": "It has a right angle and 2 equal sides, so both names fit.",
+  "why": "The marks show exactly 2 equal sides, so it is isosceles.",
   "say": [
-   "The square mark",
-   "shows a right angle.",
-   "2 marks show 2 equal sides.",
-   "Right and isosceles."
+   "The marks show equal sides.",
+   "2 sides are equal,",
+   "so it is isosceles."
   ],
-  "answer": "It is a right isosceles triangle."
+  "answer": "It is an isosceles triangle."
  },
  "wedo-2": {
   "asks": {"n": 6, "3": "A has no marks. What type of triangle is it?"},

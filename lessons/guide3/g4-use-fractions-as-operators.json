@@ -75,10 +75,10 @@
   },
   {
    "n": 9,
-   "say": "Find 1 part, then 2 parts.",
-   "ask": "What are 2/3 of 6 and 2/3 × 6?",
+   "say": "Both ways give the same answer. I choose the easier way.",
+   "ask": "Is 3 a factor of 6? Which way is easier?",
    "look_for": {
-    "right": "4. 4.",
+    "right": "4. 4. 2/3 of 6 is easier.",
     "mistake": "Writes 2: finds only 1 part."
    }
   },
@@ -184,10 +184,10 @@
   {
    "n": 21,
    "say": "Work alone and show me what you learned today.",
-   "ask": "Are 3/5 of 10 and 10 × 3/5 the same?",
+   "ask": "Which way is easier? Why?",
    "look_for": {
-    "right": "6. 6. Same.",
-    "mistake": "Says different: thinks × and of are not the same."
+    "right": "6. 6. 3/5 of 10 is easier: 5 is a factor of 10.",
+    "mistake": "Writes 2 for 3/5 of 10: finds only 1 part."
    }
   },
   {

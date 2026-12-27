@@ -34,6 +34,7 @@
   "3d84522bdb": "I count the *marks* / from 0. | The arrow is on [7]. / It is [True].",
   "6877c910d1": "I *count on* / from 5. | 6, 7, [8]. / This mark is [8].",
   "a0a264dd0c": "Start after 4. / Stop before 9. | Circle 5, 6, 7 and [8].",
-  "10d39c4c6f": "*Jump* one way. / Then start again and jump back. | I land on [8]."
+  "10d39c4c6f": "*Jump* one way. / Then start again and jump back. | I land on [8].",
+  "819992e570": "I circle [3]. | I count the *jumps*. / From 4 to 9 / is [5] jumps."
  }
 }

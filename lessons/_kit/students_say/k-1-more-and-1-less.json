@@ -32,6 +32,7 @@
   "3038588e89": "12 is *1 more* / than Sara's number. / So I go back 1. | Sara's number / is [11].",
   "8974f7a07f": "16 and *1 more* / is the next number. | 1 more than 16 / is [17].",
   "39497ba19a": "Go back 1. / Then go forward 1. | My number is [13]. / 1 less is [12]. / 1 more is [14].",
-  "0d4fb3f8ff": "*1 more* is the next number. | [14] is 1 more than [13]."
+  "0d4fb3f8ff": "*1 more* is the next number. | [14] is 1 more than [13].",
+  "49272a73eb": "*1 more* is after. / *1 less* is before. | 1 more than 19 is [20]. / 1 less than 16 is [15]."
  }
 }

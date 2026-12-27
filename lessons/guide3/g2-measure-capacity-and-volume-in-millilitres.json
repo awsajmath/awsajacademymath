@@ -174,11 +174,11 @@
   },
   {
    "n": 20,
-   "say": "Work alone, then check how you feel.",
-   "ask": "What is the volume?",
+   "say": "Show me what you learned today on your own.",
+   "ask": "What is 1 interval worth? What is the volume?",
    "look_for": {
-    "right": "400 mL",
-    "mistake": "Writes 4: counts the marks, not 100 mL for each."
+    "right": "1 interval = 100 mL; volume = 400 mL",
+    "mistake": "Writes 4 mL: counts the marks, not 100 mL for each."
    }
   },
   {

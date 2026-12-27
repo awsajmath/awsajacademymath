@@ -84,11 +84,11 @@
   },
   {
    "n": 10,
-   "say": "60 seconds make 1 minute, and 15 are left.",
-   "ask": "What is 75 seconds in minutes and seconds?",
+   "say": "I take out as many 60s as I can. Then I look at what is left.",
+   "ask": "How many 60s fit in 135?",
    "look_for": {
-    "right": "1 minute and 15 seconds",
-    "mistake": "Writes 7 minutes and 5 seconds: reads the 7 tens as minutes."
+    "right": "2 minutes and 15 seconds",
+    "mistake": "Writes 1 minute and 35 seconds: takes out 100, not 60s."
    }
   },
   {
@@ -129,11 +129,11 @@
   },
   {
    "n": 15,
-   "say": "Start at the first star and go as far as you can.",
-   "ask": "How many seconds are in 1 minute?",
+   "say": "Remember, 1 minute is 60 seconds.",
+   "ask": "Which time is the same as 100 seconds?",
    "look_for": {
-    "right": "60",
-    "mistake": "Writes 100 for 1: thinks a minute has 100 seconds."
+    "right": "b) 1 minute and 40 seconds",
+    "mistake": "Circles 1 minute: thinks 100 seconds is 1 minute."
    }
   },
   {
@@ -159,7 +159,7 @@
    "say": "Let's check your You Do answers.",
    "ask": "How many seconds is 4 minutes and 42 seconds?",
    "look_for": {
-    "right": "1: 60 · 2: 282 (240 + 42) · 3: 2 minutes and 10 seconds = 130 seconds · 2 minutes and 5 seconds = 125 seconds · 2 minutes and 20 seconds = 140 seconds. Any time from 121 to 149 seconds is right.",
+    "right": "1: b) 1 minute and 40 seconds · 2: 282 (240 + 42) · 3: 2 minutes and 10 seconds = 130 seconds · 2 minutes and 5 seconds = 125 seconds · 2 minutes and 20 seconds = 140 seconds. Any time from 121 to 149 seconds is right.",
     "mistake": "Writes 442 for 2: puts the 4 minutes next to 42."
    }
   },
@@ -192,20 +192,20 @@
   },
   {
    "n": 22,
+   "say": "Start at the first star and go as far as you can.",
+   "ask": "How many seconds are in 1 minute?",
+   "look_for": {
+    "right": "60",
+    "mistake": "Writes 100 for 1: thinks a minute has 100 seconds."
+   }
+  },
+  {
+   "n": 23,
    "say": "The fastest time is the fewest seconds.",
    "ask": "Who was fastest?",
    "look_for": {
     "right": "Noor, Maryam, Khalid",
     "mistake": "Putting Khalid first: the most seconds."
-   }
-  },
-  {
-   "n": 23,
-   "say": "Remember, 1 minute is 60 seconds.",
-   "ask": "Which time is the same as 100 seconds?",
-   "look_for": {
-    "right": "b) 1 minute and 40 seconds",
-    "mistake": "Circles 1 minute: thinks 100 seconds is 1 minute."
    }
   },
   {

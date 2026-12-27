@@ -28,6 +28,8 @@
   "32c50bc2ee": "Choice of 2: is 5 to 8 before or after 8:00? Then circle.",
   "cda1dda6c4": "Choice of 2: is night before midnight a.m. or p.m.? Then read 11:40.",
   "c8bf56128e": "Give the first number. The student finds the rest, then tries a different first number.",
-  "ae8cc1534f": "Give the first number. The student finds the rest, then tries a different first number."
+  "ae8cc1534f": "Give the first number. The student finds the rest, then tries a different first number.",
+  "4db3172a54": "First ask: has the hour hand reached 8? Then count in 5s together.",
+  "54b95eed02": "Read only the hour first. Then count in 5s together."
  }
 }

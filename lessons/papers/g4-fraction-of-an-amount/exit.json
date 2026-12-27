@@ -43,23 +43,23 @@
   {
    "id": "G4_Fraction_of_an_amount-exit-2",
    "n": 2,
-   "prompt": "True or false? 2/3 of 60 = 1/3 of 120. Circle. Explain.",
+   "prompt": "True or false? 3/4 of 32 = 8. Circle. Explain.",
    "kind": "text",
    "answer_line": "True False",
-   "read_aloud": "Say: \"True or false? 2/3 of 60 = 1/3 of 120. Circle. Explain.\"",
+   "read_aloud": "Say: \"True or false? 3/4 of 32 = 8. Circle. Explain.\"",
    "ccss": "4.NF.B.4",
    "source_lesson": {
     "title": "Fraction of an amount",
     "url": "lessons/g4-fraction-of-an-amount/",
     "problem": "Exit 2"
    },
-   "answer": "True: both are 40.",
-   "answer_full": "True: both are 40.",
+   "answer": "False: 32 ÷ 4 = 8 and 8 × 3 = 24.",
+   "answer_full": "False: 32 ÷ 4 = 8 and 8 × 3 = 24.",
    "work": "<p class=\"frame\"><span class=\"pick\">True</span> <span class=\"pick\">False</span></p><div class=\"wline\"></div>",
    "teacher": {
-    "introduce": "In this problem we decide true or false.",
-    "ell": "Read it aloud. Frame: “It is true because ___.”",
-    "tier2": "Allow a fraction bar."
+    "introduce": "In this problem we decide true or false. Then we explain.",
+    "ell": "Students say: “1 part is [8]. | 3 fourths is *3 parts*. / 8 × 3 = [24]. | It is [false].”",
+    "tier2": "Exit: no change to the task. Read it aloud; answer by pointing or saying."
    }
   }
  ]

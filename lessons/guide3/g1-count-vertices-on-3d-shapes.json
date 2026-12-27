@@ -75,11 +75,11 @@
   },
   {
    "n": 9,
-   "say": "Count the front, then the back.",
-   "ask": "How many vertices are at the front?",
+   "say": "I count the bottom, then the top.",
+   "ask": "How many vertices are at the bottom?",
    "look_for": {
-    "right": "3 at the front and 3 at the back. A triangular prism has 6 vertices.",
-    "mistake": "Counts only the front and says 3."
+    "right": "3 + 1 = 4 vertices",
+    "mistake": "Writes 3: forgets the point at the top."
    }
   },
   {
@@ -129,11 +129,11 @@
   },
   {
    "n": 15,
-   "say": "Count the corner points, then check the back.",
-   "ask": "How many vertices does the pyramid have?",
+   "say": "Count the front, then the back.",
+   "ask": "How many vertices are at the front?",
    "look_for": {
-    "right": "A triangle-based pyramid has 4 vertices.",
-    "mistake": "Says 3, missing the point at the top."
+    "right": "6 vertices",
+    "mistake": "Writes 3: counts only the front triangle."
    }
   },
   {
@@ -168,7 +168,7 @@
    "say": "Mark your own work with a colored pen.",
    "ask": "How many vertices does a hexagonal prism have?",
    "look_for": {
-    "right": "1: A triangle-based pyramid has 4 vertices. · 2: D (4), C (6), A (8), B (10) · 3: No. 6 vertices on the top and 6 on the bottom: 12 vertices. · 4: Cube and rectangular prism: 8 vertices · sphere and cylinder: 0 vertices. 8 and 8, or 0 and 0. Check: both numbers match.",
+    "right": "1: A triangular prism has 6 vertices. · 2: D (4), C (6), A (8), B (10) · 3: No. 6 vertices on the top and 6 on the bottom: 12 vertices. · 4: Cube and rectangular prism: 8 vertices · sphere and cylinder: 0 vertices. 8 and 8, or 0 and 0. Check: both numbers match.",
     "mistake": "Says 6, counting only the top."
    }
   },

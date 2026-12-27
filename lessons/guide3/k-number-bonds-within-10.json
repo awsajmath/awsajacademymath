@@ -75,11 +75,11 @@
   },
   {
    "n": 9,
-   "say": "I know the whole and 1 part. I count on to find the other part.",
-   "ask": "2 and what make 7?",
+   "say": "I make 7 in 2 ways.",
+   "ask": "What are the parts? What is the whole?",
    "look_for": {
-    "right": "5. 2 + 5 = 7",
-    "mistake": "Writes 9: adds 7 and 2."
+    "right": "Any 2 ways, e.g. 5 + 2 = 7 and 6 + 1 = 7",
+    "mistake": "Writes the same way 2 times: 5 + 2 and 5 + 2."
    }
   },
   {
@@ -157,10 +157,10 @@
   {
    "n": 18,
    "say": "Show me what you learned today.",
-   "ask": "What is the other part?",
+   "ask": "What are 2 ways to make 8?",
    "look_for": {
-    "right": "2. 6 + 2 = 8",
-    "mistake": "Writes 14 (adding the whole and part)."
+    "right": "Any 2 ways, e.g. 5 + 3 = 8 and 6 + 2 = 8",
+    "mistake": "Writes the same way 2 times: 5 + 3 and 5 + 3."
    }
   },
   {

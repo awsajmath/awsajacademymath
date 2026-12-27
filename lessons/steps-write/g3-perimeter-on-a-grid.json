@@ -95,17 +95,18 @@
  "youdo-0": {
   "goal": "We find: the perimeter of the shape.",
   "steps": [
-   "Count the square sides on each side: 3, 3, 3, 3.",
-   "Check off each side as you add it: 3 + 3 = 6. 6 + 3 = 9.",
-   "So 9 + 3 = 12. The perimeter is 12 cm."
+   "Count the square sides on each side: 2, 2, 3, 2, 5, 4.",
+   "Check off each side as you add it: 2 + 2 = 4. 4 + 3 = 7.",
+   "Keep going: 7 + 2 = 9. 9 + 5 = 14.",
+   "So 14 + 4 = 18. The perimeter is 18 cm."
   ],
   "why": "Each square side is 1 cm. We count the edge, not the squares inside.",
   "say": [
    "Count the edge, not inside.",
    "Add each side once.",
-   "The perimeter is 12 cm."
+   "The perimeter is 18 cm."
   ],
-  "answer": "The perimeter is 12 cm."
+  "answer": "The perimeter is 18 cm."
  },
  "youdo-6": {
   "goal": "We find: one that works.",
@@ -127,19 +128,20 @@
  "exit-0": {
   "goal": "We find: the perimeter of the shape.",
   "steps": [
-   "Count the square sides on each side: 7, 2, 7, 2.",
-   "Check off each side as you add it: 7 + 2 = 9. 9 + 7 = 16.",
-   "So 16 + 2 = 18. The perimeter is 18 cm."
+   "Count the square sides on each side: 2, 2, 4, 2, 6, 4.",
+   "Check off each side as you add it: 2 + 2 = 4. 4 + 4 = 8.",
+   "Keep going: 8 + 2 = 10. 10 + 6 = 16.",
+   "So 16 + 4 = 20. The perimeter is 20 cm."
   ],
   "why": "Each square side is 1 cm. We count the edge, not the squares inside.",
   "say": [
    "Count the edge, not inside.",
    "Add each side once.",
-   "The perimeter is 18 cm."
+   "The perimeter is 20 cm."
   ],
-  "answer": "The perimeter is 18 cm.",
-  "note": "The answer key is empty. The answer (18 cm) is worked out from the card's numbers.",
-  "keep": [-1, -1, -1]
+  "answer": "The perimeter is 20 cm.",
+  "keep": [{"k": "own", "marks": [["t", 86, 34, "2", "r", 28], ["t", 144, 94, "2", "r", 28], ["t", 206, 114, "4", "r", 28], ["t", 304, 174, "2", "r", 28], ["t", 166, 234, "6", "r", 28], ["t", 28, 136, "4", "r", 28]]}, {"k": "own", "marks": [["t", 86, 34, "2", "r", 28], ["t", 144, 94, "2", "r", 28], ["t", 206, 114, "4", "r", 28], ["t", 304, 174, "2", "r", 28], ["t", 166, 234, "6", "r", 28], ["t", 28, 136, "4", "r", 28], ["path", "M46 46 L126 46 L126 126 L286 126", "r"], ["dot", 46, 46, "r"]]}, {"k": "own", "marks": [["t", 86, 34, "2", "r", 28], ["t", 144, 94, "2", "r", 28], ["t", 206, 114, "4", "r", 28], ["t", 304, 174, "2", "r", 28], ["t", 166, 234, "6", "r", 28], ["t", 28, 136, "4", "r", 28], ["path", "M46 46 L126 46 L126 126 L286 126 L286 206 L46 206", "r"], ["dot", 46, 46, "r"]]}, {"k": "own", "marks": [["t", 86, 34, "2", "r", 28], ["t", 144, 94, "2", "r", 28], ["t", 206, 114, "4", "r", 28], ["t", 304, 174, "2", "r", 28], ["t", 166, 234, "6", "r", 28], ["t", 28, 136, "4", "r", 28], ["path", "M46 46 L126 46 L126 126 L286 126 L286 206 L46 206 L46 46", "r"], ["dot", 46, 46, "r"]]}],
+  "pic": {"first": true, "see": []}
  },
  "youdo-1": {
   "goal": "We find: the perimeter of the shape.",
@@ -174,18 +176,17 @@
  "youdo-4": {
   "goal": "We find: the perimeter of the shape.",
   "steps": [
-   "Count the square sides on each side: 2, 2, 3, 2, 5, 4.",
-   "Check off each side as you add it: 2 + 2 = 4. 4 + 3 = 7.",
-   "Keep going: 7 + 2 = 9. 9 + 5 = 14.",
-   "So 14 + 4 = 18. The perimeter is 18 cm."
+   "Count the square sides on each side: 3, 3, 3, 3.",
+   "Check off each side as you add it: 3 + 3 = 6. 6 + 3 = 9.",
+   "So 9 + 3 = 12. The perimeter is 12 cm."
   ],
   "why": "Each square side is 1 cm. We count the edge, not the squares inside.",
   "say": [
    "Count the edge, not inside.",
    "Add each side once.",
-   "The perimeter is 18 cm."
+   "The perimeter is 12 cm."
   ],
-  "answer": "The perimeter is 18 cm."
+  "answer": "The perimeter is 12 cm."
  },
  "youdo-5": {
   "goal": "We find: the perimeter of the shape.",

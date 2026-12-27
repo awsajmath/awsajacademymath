@@ -175,10 +175,10 @@
   {
    "n": 20,
    "say": "Show me what you learned today on your own.",
-   "ask": "Is the apple on the left or right?",
+   "ask": "Where do we start? Which way is left?",
    "look_for": {
-    "right": "False. The apple is to the left of the banana.",
-    "mistake": "Says True, mixing up left and right."
+    "right": "left: B · below: D",
+    "mistake": "Writes C for left: mixes up left and right."
    }
   },
   {

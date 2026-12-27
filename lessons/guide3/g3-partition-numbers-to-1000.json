@@ -156,11 +156,11 @@
   },
   {
    "n": 18,
-   "say": "In this problem we break apart 173.",
-   "ask": "What do you do first?",
+   "say": "Count the hundreds, tens and ones.",
+   "ask": "How many tens are there?",
    "look_for": {
-    "right": "173 = 100 + 70 + 3",
-    "mistake": "Writes 7 for the tens part."
+    "right": "507 = 500 + 7",
+    "mistake": "Writes 57: leaves out the place holder."
    }
   },
   {
@@ -177,7 +177,7 @@
    "say": "Let's check your answers.",
    "ask": "What are 7 tens worth?",
    "look_for": {
-    "right": "1: 364 = 300 + 60 + 4 · 2: 452 = 400 + 50 + 2 · 3: 173 = 100 + 70 + 3 · 4: 431 = 400 + 30 + 1 · 125 = 100 + 20 + 5. A digit can be 0. Example: 800 or 530.",
+    "right": "1: 364 = 300 + 60 + 4 · 2: 452 = 400 + 50 + 2 · 3: 507 = 500 + 7 · 4: 431 = 400 + 30 + 1 · 125 = 100 + 20 + 5. A digit can be 0. Example: 800 or 530.",
     "mistake": "Writes 5 for the tens in 452: counts rods as ones."
    }
   },
@@ -228,20 +228,20 @@
   },
   {
    "n": 26,
+   "say": "In this problem we break apart 173.",
+   "ask": "What do you do first?",
+   "look_for": {
+    "right": "173 = 100 + 70 + 3",
+    "mistake": "Writes 7 for the tens part."
+   }
+  },
+  {
+   "n": 27,
    "say": "Find the value of each missing part.",
    "ask": "What is the 8 in 804 worth?",
    "look_for": {
     "right": "300 · 40 · 800",
     "mistake": "Writes 804 = 8 + 4: uses the digits."
-   }
-  },
-  {
-   "n": 27,
-   "say": "Count the hundreds, tens and ones.",
-   "ask": "How many tens are there?",
-   "look_for": {
-    "right": "507 = 500 + 7",
-    "mistake": "Writes 57: leaves out the place holder."
    }
   },
   {

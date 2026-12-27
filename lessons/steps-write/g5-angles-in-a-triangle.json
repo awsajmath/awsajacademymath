@@ -38,7 +38,7 @@
    "The angles in a triangle add to 180°.",
    "Add the angles you know: 58° + 37° = 95°.",
    "Take 95° from 180°.",
-   "So 180° − 95° = 85°. x = 85° because angles in a triangle add to 180°."
+   "So 180° − 95° = 85°. x = 85°."
   ],
   "why": "The 3 angles of a triangle add to 180°. Check: all the angles add to 180°.",
   "say": [
@@ -47,8 +47,7 @@
    "180° − 95° = 85°."
   ],
   "answer": "x = 85° because angles in a triangle add to 180°.",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
-  "keep": [{"k": "own", "marks": [["ring", 95, 215, 110, 66], ["ring", 322, 215, 110, 66], ["ring", 190, 100, 68, 62]]}, [{"k": "own", "h": 230}, {"k": "bar", "rows": [{"parts": [[180, "180°", "y"]]}]}], [{"k": "own", "h": 230}, {"k": "bar", "rows": [{"parts": [[58, "58°", "b"], [37, "37°", "g"], [85, "x", "y"]], "top": "180°"}]}, {"k": "eq", "rows": ["58° + 37° = 95°"]}], [{"k": "own", "h": 230}, {"k": "bar", "rows": [{"parts": [[95, "95°", "b"], [85, "x", "y"]], "top": "180°"}]}, {"k": "eq", "rows": ["180° − 95° = ?"]}], [{"k": "own", "h": 230, "marks": [["t", 222, 196, "85°", "b", 42]]}, {"k": "bar", "rows": [{"parts": [[95, "95°", "b"], [85, "85°", "y"]], "top": "180°"}]}, {"k": "eq", "rows": ["180° − 95° = 85°"]}]]
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
  },
  "exit-1": {
   "goal": "We find: angle p in the triangle.",
@@ -86,7 +85,6 @@
    "180° − 139° = 41°."
   ],
   "answer": "x = 41°.",
-  "keep": [0, [{"k": "angle", "from": 0, "parts": [[92, "92°", "b"], [47, "47°", "g"], [41, "x", "y"]]}, {"k": "eq", "rows": ["92° + 47° + x = 180°"], "size": 34}], [{"k": "own", "n": 0}, {"k": "eq", "rows": ["92° + 47° = 139°"], "size": 34}], [{"k": "own", "n": 0}, {"k": "eq", "rows": ["180° − 139° = ?"], "size": 34}], [{"k": "own", "n": 0}, {"k": "eq", "rows": ["180° − 139° = 41°      x = 41°"], "size": 30}]],
   "seePics": [-1, [{"k": "angle", "from": 0, "parts": [[92, "92°", "b"], [47, "47°", "g"], [41, "x", "y"]]}, {"k": "eq", "rows": ["92° + 47° + x = 180°"], "size": 34}], [{"k": "own", "n": 0}, {"k": "eq", "rows": ["92° + 47° = ?"], "size": 34}], [{"k": "own", "n": 0}, {"k": "eq", "rows": ["92° + 47° = 139°", "180° − 139° = ?"], "size": 32}], [{"k": "own", "n": 0}, {"k": "eq", "rows": ["x = ?"], "size": 36}]]
  },
  "ido-2": {

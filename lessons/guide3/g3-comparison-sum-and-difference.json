@@ -75,11 +75,11 @@
   },
   {
    "n": 9,
-   "say": "I add the hours for every day.",
-   "ask": "How many hours on Thursday?",
+   "say": "First I read the key. Then I find each row. In all means add.",
+   "ask": "How many points is a quarter circle?",
    "look_for": {
-    "right": "19 hours",
-    "mistake": "Skips Thursday because its bar is 0."
+    "right": "8 + 10 + 5 = 23 points",
+    "mistake": "Counts circles, not points: writes 7 or 8."
    }
   },
   {
@@ -175,10 +175,10 @@
   {
    "n": 20,
    "say": "Do the exit ticket on your own.",
-   "ask": "What is 5 − 3?",
+   "ask": "What is 5 − 3? What is a quarter circle?",
    "look_for": {
-    "right": "1: 2 · 2: 11",
-    "mistake": "Writes 8 for box 1: adds instead of subtracts."
+    "right": "1: 2 · 2: 21",
+    "mistake": "Writes 24 for 2: counts the quarter circle as 4 points."
    }
   },
   {

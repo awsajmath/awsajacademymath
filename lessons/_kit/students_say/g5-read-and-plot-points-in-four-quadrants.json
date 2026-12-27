@@ -28,6 +28,8 @@
   "e3e268bead": "*x comes first*. / Across, then up. | Left [2], up [4]. / R is at [(−2, 4)].",
   "4fe3c0c2ca": "*Down from 0* / is negative. | Right 4, down 1. / The point is [(4, −1)].",
   "928b697b58": "Go across first. / Then go up or down. | ([4], [2]), ([−3], [2]), / ([−3], [−1]), ([4], [−1])",
-  "e64c26503f": "In the 4th *quadrant*, / go right and then down. | The points are (1, −1), (1, / −2), (2, / −1) and (2, −[2])."
+  "e64c26503f": "In the 4th *quadrant*, / go right and then down. | The points are (1, −1), (1, / −2), (2, / −1) and (2, −[2]).",
+  "7a6c5a99de": "C: left [2], down [3]. / C is [(−2, −3)]. | S: right [4], / then *down* [5].",
+  "ecaf0641ec": "T: left [3], down [4]. / T is [(−3, −4)]. | V: *left* [2], / then up [5]."
  }
 }

@@ -166,10 +166,10 @@
   {
    "n": 19,
    "say": "Show me what you learned today on your own.",
-   "ask": "Which glass has less?",
+   "ask": "Which has more water? Which can hold more?",
    "look_for": {
-    "right": "A < B",
-    "mistake": "Writes >, pointing the sign the wrong way."
+    "right": "1: A > B · 2: pot",
+    "mistake": "Writes A < B: the open side is by the one with less."
    }
   },
   {

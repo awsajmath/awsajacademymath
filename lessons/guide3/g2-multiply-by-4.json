@@ -175,10 +175,10 @@
   {
    "n": 20,
    "say": "Work alone, then check how you feel.",
-   "ask": "What two facts match the array?",
+   "ask": "Double 12 is 24. What is double 24?",
    "look_for": {
-    "right": "4 × 5 = 20, 5 × 4 = 20",
-    "mistake": "Writing the same fact twice."
+    "right": "24 · 48 · 12 × 4 = 48",
+    "mistake": "Writes 24 for 4 rows: doubles one time only."
    }
   },
   {

@@ -30,6 +30,7 @@
   "84ab70c01f": "A *ray* has / 1 endpoint and 1 arrow. | [C] has 1 endpoint / and 1 arrow. / I circle [C].",
   "abfa9931a5": "A *ray* has / 1 endpoint and 1 arrow. | B has 1 endpoint / and 1 arrow. / I circle [B].",
   "2efab7c03f": "A *line* has 2 arrows. / A ray has 1. | line [AB]",
-  "e8c4f518ba": "Start at a point. / Go one way forever. | ray [PQ]"
+  "e8c4f518ba": "Start at a point. / Go one way forever. | ray [PQ]",
+  "2d47b71c7b": "1 endpoint, 1 arrow: / it is a [ray]. | The *endpoint* comes first. / It is ray [TM]."
  }
 }

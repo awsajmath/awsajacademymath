@@ -21,24 +21,24 @@
   {
    "id": "G1_Draw_2D_shapes-exit-1",
    "n": 1,
-   "prompt": "Draw a shape with 5 straight sides. Name it.",
+   "prompt": "Draw a shape with 5 straight sides. Count the vertices.",
    "kind": "text",
-   "answer_line": "It is a ________",
-   "read_aloud": "Say: \"Draw a shape with 5 straight sides. Name it.\" Point to the picture.",
+   "answer_line": "It has ⟦5⟧ vertices",
+   "read_aloud": "Say: \"Draw a shape with 5 straight sides. Count the vertices.\" Point to the picture.",
    "ccss": "1.G.A.1, 2.G.A.1, K.G.B.5",
    "source_lesson": {
     "title": "Draw 2D shapes",
     "url": "lessons/g1-draw-2d-shapes/",
     "problem": "Exit 1"
    },
-   "answer": "pentagon (5 sides and 5 vertices)",
-   "answer_full": "pentagon (5 sides and 5 vertices)",
+   "answer": "It has 5 vertices (a pentagon)",
+   "answer_full": "It has 5 vertices (a pentagon)",
    "svg": "<svg data-write=\"1\" style=\"min-height:30mm\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 324 204\" width=\"324\" height=\"204\"><line x1=\"12\" y1=\"12\" x2=\"12\" y2=\"192\" stroke=\"#aab6c2\" stroke-width=\"1.4\"/><line x1=\"42\" y1=\"12\" x2=\"42\" y2=\"192\" stroke=\"#aab6c2\" stroke-width=\"1.4\"/><line x1=\"72\" y1=\"12\" x2=\"72\" y2=\"192\" stroke=\"#aab6c2\" stroke-width=\"1.4\"/><line x1=\"102\" y1=\"12\" x2=\"102\" y2=\"192\" stroke=\"#aab6c2\" stroke-width=\"1.4\"/><line x1=\"132\" y1=\"12\" x2=\"132\" y2=\"192\" stroke=\"#aab6c2\" stroke-width=\"1.4\"/><line x1=\"162\" y1=\"12\" x2=\"162\" y2=\"192\" stroke=\"#aab6c2\" stroke-width=\"1.4\"/><line x1=\"192\" y1=\"12\" x2=\"192\" y2=\"192\" stroke=\"#aab6c2\" stroke-width=\"1.4\"/><line x1=\"222\" y1=\"12\" x2=\"222\" y2=\"192\" stroke=\"#aab6c2\" stroke-width=\"1.4\"/><line x1=\"252\" y1=\"12\" x2=\"252\" y2=\"192\" stroke=\"#aab6c2\" stroke-width=\"1.4\"/><line x1=\"282\" y1=\"12\" x2=\"282\" y2=\"192\" stroke=\"#aab6c2\" stroke-width=\"1.4\"/><line x1=\"312\" y1=\"12\" x2=\"312\" y2=\"192\" stroke=\"#aab6c2\" stroke-width=\"1.4\"/><line x1=\"12\" y1=\"12\" x2=\"312\" y2=\"12\" stroke=\"#aab6c2\" stroke-width=\"1.4\"/><line x1=\"12\" y1=\"42\" x2=\"312\" y2=\"42\" stroke=\"#aab6c2\" stroke-width=\"1.4\"/><line x1=\"12\" y1=\"72\" x2=\"312\" y2=\"72\" stroke=\"#aab6c2\" stroke-width=\"1.4\"/><line x1=\"12\" y1=\"102\" x2=\"312\" y2=\"102\" stroke=\"#aab6c2\" stroke-width=\"1.4\"/><line x1=\"12\" y1=\"132\" x2=\"312\" y2=\"132\" stroke=\"#aab6c2\" stroke-width=\"1.4\"/><line x1=\"12\" y1=\"162\" x2=\"312\" y2=\"162\" stroke=\"#aab6c2\" stroke-width=\"1.4\"/><line x1=\"12\" y1=\"192\" x2=\"312\" y2=\"192\" stroke=\"#aab6c2\" stroke-width=\"1.4\"/></svg>",
-   "work": "<p class=\"frame\">It is a ________</p>",
+   "work": "<p class=\"frame\">It has <span class=\"box\" data-an=\"5\"></span> vertices</p>",
    "teacher": {
     "introduce": "In this problem we draw a shape with 5 straight sides.",
-    "ell": "Read the prompt aloud.",
-    "tier2": "Allow a ruler and a shape tile to trace."
+    "ell": "Students say: “I draw *5 sides*. / I join to the start. | It has [5] vertices.”",
+    "tier2": "First task: draw a triangle. Count 3 sides and 3 vertices."
    }
   },
   {

@@ -107,20 +107,22 @@
   "answer": "8 L = 8,000 mL."
  },
  "youdo-1": {
-  "goal": "We find: 3,000 mm = ? m.",
+  "goal": "We find: 3,500 mm = ? m.",
   "steps": [
-   "1,000 mm = 1 m.",
-   "How many groups of 1,000 mm are in 3,000 mm?",
-   "mm to m is small to big, so divide.",
-   "So 3,000 mm = 3,000 ÷ 1,000 = 3 m."
+   "1,000 mm = 1 m. Small to big: divide by 1,000.",
+   "Write 3,500 in a place value chart.",
+   "÷ 1,000: every digit moves 3 places to the right.",
+   "So 3,500 mm = 3.5 m."
   ],
-  "why": "3 groups of 1,000 mm make 3,000 mm. Check: 3 × 1,000 = 3,000.",
+  "why": "3 m is 3,000 mm. 500 mm more is half a meter. Check: 3.5 × 1,000 = 3,500.",
   "say": [
    "1,000 mm = 1 m.",
    "Small to big: divide.",
-   "3,000 mm = 3 m."
+   "3,500 mm = 3.5 m."
   ],
-  "answer": "3,000 mm = 3 m."
+  "answer": "3,500 mm = 3.5 m.",
+  "keep": [{"k": "tab", "head": ["m", "mm"], "rows": [["1", "1,000"], ["?", "3,500"]], "side": [], "top": [[1, 0, "÷ 1,000"]]}, {"k": "pv", "cols": "Th H T O . t", "rows": ["3,500", ""], "same": true}, {"k": "pv", "cols": "Th H T O . t", "rows": ["3,500", "3.5"], "same": true, "move": [0, 1]}, {"k": "eq", "rows": ["3,500 mm = 3.5 m"]}],
+  "pic": {"first": true, "see": []}
  },
  "exit-0": {
   "asks": {"n": 6, "3": "What do 5 ones become when we multiply by 1,000?"},
