@@ -8,11 +8,12 @@ Tim's rule: a Best tool must open with the problem's own numbers and work throug
 - 1,770 more problems (b1 to b8.js), all lessons that are not in lists/lessons-left.txt: written and checked with check.js, being published from the project thread.
 Do not edit a1 to b8.js. Use new file names (c1.js, c2.js, ...).
 
-## Done on 27 Dec, second project (c1 to c44.js)
+## Done on 27 Dec, second project (c1 to c50.js)
 - **c1 to c29.js**: the 483 lessons of lists/lessons-left.txt. Counted in a real browser: 3,132 slide problems had a first-three tool with no steps, or a short row (968 of them Extra Practice). All written, read a second time, played. Live with PR 585.
 - **c31 to c40.js**: old steps that stopped before the whole answer (the list below, lists/tools-to-mend.csv where it still held, handoff/tool-check/LEFT_27DEC.md, and what the tool check found): about 700 tools on 446 problems. `swap(id, 'tool', 'tool', work)` (the same name twice) from c31.js on gives the data `first: 1`: gapsteps.js then asks these steps before the tool's own, and the button stays as it is.
 - **c42.js**: 30 rows that showed the same tool two times: the second one is another tool now.
 - **c43.js, c44.js**: a last count of all 1,090 lessons in a real browser (scan, then click) found 45 tools with no Show me in lessons of the first part: all written. Open tasks ("Find 2 ways") that showed only 1 way: mended.
+- **c45 to c50.js**: the last steps of 1,446 open or three-star problems were read in the lessons of the first part. About 515 tools that stopped too early or answered another question: mended. A tool that shows 1 way and says "Now find another way" was kept where the key does not list every way.
 - **Mastery**: 16 doubtful tools and about 900 sharemat were clicked in a real browser: all open their steps. 12,824 mastery rows show only 1 or 2 tools on purpose: they are left as they are.
 - The thermometer's upward arrows (extra_d_shapes.js) now point up.
 
