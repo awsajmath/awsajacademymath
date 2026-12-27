@@ -82,13 +82,18 @@ def shape(P, labels=None, H=150, cols=None, sq=(), z=14, ends=None, extra=None, 
     ticks = small lines on each side (equal sides); names = letters outside the corners; extra(points) = more lines (svg, points)"""
     x0, x1, y0, y1 = min(p[0] for p in P), max(p[0] for p in P), min(p[1] for p in P), max(p[1] for p in P); k = max(x1 - x0, y1 - y0); n = len(P)
     def f(R):
-        Q = [((x - x0) / k * R, -(y - y0) / k * R) for x, y in P]; b, o, t = Box(), '', ''; b.add(*Q); g = (sum(q[0] for q in Q) / n, sum(q[1] for q in Q) / n)
+        Q = [((x - x0) / k * R, -(y - y0) / k * R) for x, y in P]; b, o, t = Box(), '', ''; b.add(*Q); done = []; g = (sum(q[0] for q in Q) / n, sum(q[1] for q in Q) / n)
         for i, v in enumerate(Q):
             a, c = Q[(i + 1) % n], Q[i - 1]; d0, d1 = math.degrees(math.atan2(-(a[1] - v[1]), a[0] - v[0])), math.degrees(math.atan2(-(c[1] - v[1]), c[0] - v[0])); ang = (d1 - d0) % 360; L = labels[i] if labels else ''; C = cols[i] if cols else None
             m = d0 + ang / 2; ex = max(tw(L, z) / 2 * abs(math.cos(math.radians(m))), z * .5 * abs(math.sin(math.radians(m)))) + 2; ar = min(19 if C else 14, max(9, R * .22))
             if i in sq: o += (wedge(v, ar + 2, d0, d0 + 90, C[0], 'none') if C else '') + corner(v, d0, 11, C[1] if C else '#111')
             elif L or C: o += wedge(v, ar, d0, d0 + ang, C[0] if C else 'none', C[1] if C else '#111')
-            if L: q = pt(v, max(lab_at(v, d0, d0 + ang, L, z, R)[1], ar + ex + (2 if i not in sq else 0)), m); b.text(q, L, z); t += put(q, L, z, C[1] if C else '#111')
+            if L:
+                r0 = max(lab_at(v, d0, d0 + ang, L, z, R)[1], ar + ex + (2 if i not in sq else 0)); q = pt(v, r0, m); w = tw(L, z) / 2; hit = lambda q: any(abs(q[0] - u[0]) < w + u[2] - 1 and abs(q[1] - u[1]) < z * .72 for u in done)
+                cut = lambda q: any(abs(A_[0] + (B_[0] - A_[0]) * e / 60 - q[0]) < w + 1 and abs(A_[1] + (B_[1] - A_[1]) * e / 60 - q[1]) < z * .42 for A_, B_ in zip(Q, Q[1:] + Q[:1]) for e in range(61))
+                # 2 angles close together: this one goes along its corner, clear of the other words and of every side, or stands outside its corner
+                if hit(q): q = next((p for e, p in sorted(((j * 3 + abs(s) * ang / 8, pt(v, r0 + j * 3, m + s * ang / 10)) for j in range(4) for s in range(-3, 4)), key=lambda e: e[0]) if not hit(p) and not cut(p)), next((p for s in (0, 25, -25, 45, -45) for p in [pt(v, 9 + w * abs(math.cos(math.radians(m + s))) + z * .5 * abs(math.sin(math.radians(m + s))), m + 180 + s)] if not hit(p) and not cut(p)), q))
+                done.append((*q, w)); b.text(q, L, z); t += put(q, L, z, C[1] if C else '#111')
             if names and names[i]: q = pt(v, 12, d0 + ang / 2 + 180); b.text(q, names[i], z); t += put(q, names[i], z)
             m = ((v[0] + a[0]) / 2, (v[1] + a[1]) / 2); h = math.dist(a, v) or 1; nx, ny = -(a[1] - v[1]) / h, (a[0] - v[0]) / h      # outward
             if sides and sides[i]: w = tw(sides[i], z) / 2; q = (m[0] + nx * (7 + w * abs(nx) + z * .5 * abs(ny)), m[1] + ny * (7 + w * abs(nx) + z * .5 * abs(ny))); b.text(q, sides[i], z); t += put(q, sides[i], z)

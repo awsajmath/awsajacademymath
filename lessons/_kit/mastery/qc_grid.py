@@ -1,7 +1,7 @@
 """Mastery Practice: coordinates, translations and reflections, Grade 3 to 5 (14 lessons). The grid is the question; on each back page
 2 grids are read and 2 are drawn on. Across is blue, up (or down) is orange, the new point is green.
 Gr = a grid with real squares; L = one lesson (its numbers, its letters); every kind of problem is a function of L with draw=True or False."""
-import random
+import random, re
 from draw import *
 from content import P
 from column import WHO, index
@@ -18,24 +18,38 @@ def way(dx, dy): return AND([f'{sq(d)} {f(d)}' for d, f in ((dx, lr), (dy, ud)) 
 def sm(a, d): return f'{m(a)} {"+" if d > 0 else "−"} {abs(d)}'
 def lt(x, y, s, z=16, c='#111', a='middle'): return tx(round(x, 1), round(y, 1), s, z, c, a).replace('<text ', '<text paint-order="stroke" stroke="#fff" stroke-width="4" stroke-linejoin="round" ')
 
+# a label that may move: at = a point's letter, mx / my = the count of a move across / up
+def tag(t, k, x, y): return f'<!--{k} {x:.1f} {y:.1f}-->{t}'
+TEXT, LABEL, SIZE = re.compile(r'<text .*?</text>'), re.compile(r'<!--(at|mx|my) ([\d.-]+) ([\d.-]+)-->(<text .*?</text>)'), re.compile(r'font-size="([\d.]+)"')
+AT = [(9, -7), (-9, -7), (-10, 18), (9, 18), (0, -10), (0, 21), (14, 6), (-14, 6), (15, -10), (-15, -10), (15, 20), (-15, 20), (20, 6), (-20, 6)]
+def box(t):
+    """the ink of a <text>: left, top, right, bottom"""
+    x, y, z = float(re.search(r' x="([\d.-]+)"', t)[1]), float(re.search(r' y="([\d.-]+)"', t)[1]), float(SIZE.search(t)[1]); w = z * .6 * len(re.sub('<[^>]*>', '', t)); x -= w if 'anchor="end"' in t else w / 2 if 'anchor="middle"' in t else 0
+    return x, y - z * .74, x + w, y
+def over(a, b): return max(0, min(a[2], b[2]) - max(a[0], b[0])) * max(0, min(a[3], b[3]) - max(a[1], b[1]))
+DOT = lambda b: [(float(x), float(y)) for x, y in re.findall(r'<circle cx="([\d.-]+)" cy="([\d.-]+)" r="4.6"', b)]
+def on(t, dots): return any(over(box(t), (x - 5, y - 5, x + 5, y + 5)) > 2 for x, y in dots)
 class Gr:
     """a grid from x0 to x1 and y0 to y1. axes = numbers on the axes; without them it is squares only"""
     def __init__(g, x0, x1, y0, y1, axes=True, size=150):
         g.x0, g.x1, g.y0, g.y1, g.axes = x0, x1, y0, y1, axes; g.s = s = size / max(x1 - x0, y1 - y0); g.neg = x0 < 0 or y0 < 0
         g.l = 24 if axes and not g.neg else 18 if axes else 12; g.t = 20 if axes else 12; g.W = round(g.l + (x1 - x0) * s + (24 if axes else 12)); g.H = round(g.t + (y1 - y0) * s + (24 if axes else 12))
-        g.z = 13 if s > (17 if g.neg else 14.5) else 11.5 if s > 12 else 10
+        g.z = min(13, round(s * .6, 1)) if g.neg else 13 if s > 14.5 else 11.5 if s > 12 else 10      # 4 quadrants: −3 −2 −1 stand apart
     def X(g, v): return g.l + (v - g.x0) * g.s
     def Y(g, v): return g.t + (g.y1 - v) * g.s
     def base(g):
         X, Y = g.X, g.Y; o = ''.join(f'<path d="M{X(i):.1f} {Y(g.y0):.1f}V{Y(g.y1):.1f}" stroke="#aab" stroke-width="1"/>' for i in range(g.x0, g.x1 + 1)) + ''.join(f'<path d="M{X(g.x0):.1f} {Y(j):.1f}H{X(g.x1):.1f}" stroke="#aab" stroke-width="1"/>' for j in range(g.y0, g.y1 + 1))
         if not g.axes: return o
         o += f'<path d="M{X(0):.1f} {Y(g.y0):.1f}V{Y(g.y1) - 5:.1f}M{X(g.x0):.1f} {Y(0):.1f}H{X(g.x1) + 5:.1f}" stroke="#111" stroke-width="2.2"/>' + tx(X(g.x1) + 11, Y(0) + 4, 'x', 14) + tx(X(0), Y(g.y1) - 8, 'y', 14)
-        # the numbers of a grid with 4 quadrants stand in white, next to their axis
-        n = (lambda x, y, t, a='middle': lt(x, y, t, g.z, '#333', a)) if g.neg else (lambda x, y, t, a='middle': tx(round(x, 1), round(y, 1), t, g.z, '#333', a))
+        return o if g.neg else o + g.nums()
+    def nums(g, dots=()):
+        """the numbers of the axes. In a grid with 4 quadrants they stand in white next to their axis, on top of every line; one that would stand on a point goes to the other side of its axis"""
+        X, Y = g.X, g.Y; o = ''
+        n = (lambda x, y, t, a='middle': lt(x, y, t, g.z, '#333', a).replace('stroke-width="4"', 'stroke-width="2.5"')) if g.neg else (lambda x, y, t, a='middle': tx(round(x, 1), round(y, 1), t, g.z, '#333', a))
         for i in range(g.x0, g.x1 + 1):
-            if i or not g.neg: o += n(X(i), Y(0) + g.z + 3, m(i))
+            if i or not g.neg: v = n(X(i), Y(0) + g.z + (1.5 if g.neg else 3), m(i)); o += n(X(i), Y(0) - 4, m(i)) if g.neg and on(v, dots) and not on(n(X(i), Y(0) - 4, m(i)), dots) else v
         for j in range(g.y0, g.y1 + 1):
-            if j: o += n(X(0) - 5, Y(j) + g.z * .36, m(j), 'end')
+            if j: v = n(X(0) - (3.5 if g.neg else 5), Y(j) + g.z * .36, m(j), 'end'); w = n(X(0) + 3.5, Y(j) + g.z * .36, m(j), 'start'); o += w if g.neg and on(v, dots) and not on(w, dots) else v
         return o
     def dot(g, p, n='', c='#111', mid=None):
         """a point and its letter; mid = the middle of its shape: the letter stands outside"""
@@ -43,16 +57,37 @@ class Gr:
         if mid: dx, dy = (11 if p[0] > mid[0] else -11), (-8 if p[1] > mid[1] else 18)
         elif g.neg: dx, dy = (9 if p[0] >= 0 else -10), (-7 if p[1] >= 0 else 18)      # away from the axes and their numbers
         elif p[0] == g.x1: dx = -9
-        return f'<circle cx="{x:.1f}" cy="{y:.1f}" r="4.6" fill="{c}"/>' + (lt(x + dx, y + dy, n, 16, c) if n else '')
+        return f'<circle cx="{x:.1f}" cy="{y:.1f}" r="4.6" fill="{c}"/>' + (tag(lt(x + dx, y + dy, n, 16, c), 'at', x, y) if n else '')
     def poly(g, pts, c='#111', f='none', dash=False): return f'<path d="M' + 'L'.join(f'{g.X(x):.1f} {g.Y(y):.1f}' for x, y in pts) + f'Z" fill="{f}" stroke="{c}" stroke-width="2.6" stroke-linejoin="round"' + (' stroke-dasharray="6 4"' if dash else '') + '/>'
     def line(g, a, b, c='#111', w=2.6, dash=False): return f'<path d="M{g.X(a[0]):.1f} {g.Y(a[1]):.1f}L{g.X(b[0]):.1f} {g.Y(b[1]):.1f}" stroke="{c}" stroke-width="{w}"' + (' stroke-dasharray="7 5"' if dash else '') + '/>'
     def move(g, p, dx, dy, lab=True, only=''):
         """across in blue, then up or down in orange, from p"""
         x, y = p; o = ''; z = 15
-        if dx and only != 'y': o += arr(g.X(x), g.Y(y), g.X(x + dx), g.Y(y), BL) + (lt(g.X(x + dx / 2), g.Y(y) + (-5 if dy < 0 or g.Y(y) + 16 > g.H - 2 or g.axes and y == 0 else 16), abs(dx), z, BL) if lab else '')
-        if dy and only != 'x': o += arr(g.X(x + dx), g.Y(y), g.X(x + dx), g.Y(y + dy), OR) + (lt(g.X(x + dx) + (9 if dx >= 0 and g.X(x + dx) + 18 < g.W else -9), g.Y(y + dy / 2) + 5, abs(dy), z, OR) if lab else '')
+        if dx and only != 'y': o += arr(g.X(x), g.Y(y), g.X(x + dx), g.Y(y), BL) + (tag(lt(g.X(x + dx / 2), g.Y(y) + (-5 if dy < 0 or g.Y(y) + 16 > g.H - 2 or g.axes and y == 0 else 16), abs(dx), z, BL), 'mx', g.X(x + dx / 2), g.Y(y)) if lab else '')
+        if dy and only != 'x': o += arr(g.X(x + dx), g.Y(y), g.X(x + dx), g.Y(y + dy), OR) + (tag(lt(g.X(x + dx) + (9 if dx >= 0 and g.X(x + dx) + 18 < g.W else -9), g.Y(y + dy / 2) + 5, abs(dy), z, OR), 'my', g.X(x + dx), g.Y(y + dy / 2)) if lab else '')
         return o
-    def svg(g, b=''): return svg(g.H, g.base() + b, g.W)
+    def svg(g, b=''): return svg(g.H, g.base() + g.clear(b) + (g.nums(DOT(b)) if g.axes and g.neg else ''), g.W)
+    def clear(g, b):
+        """a letter next to its point, or the count of a move, that stands on a number, a line or another letter moves to a free place beside the same point"""
+        n = [(m_[0], box(m_[0])) for m_ in TEXT.finditer(g.nums(DOT(b)) if g.axes else '')]; L = list(LABEL.finditer(b)); own = LABEL.sub('', b)
+        fix = [q for _, q in n] + [box(v[0]) for v in TEXT.finditer(g.base())] + [box(m_[0]) for m_ in TEXT.finditer(own)]; dots = DOT(own); seg = []
+        for x1, y1, x2, y2 in re.findall(r'<line x1="([\d.-]+)" y1="([\d.-]+)" x2="([\d.-]+)" y2="([\d.-]+)"', own): seg.append((float(x1), float(y1), float(x2), float(y2)))
+        for d in re.findall(r'<path d="M([^"]*L[^"]*)" (?:fill="[^"]*" )?stroke=', own):
+            q = [tuple(map(float, v.split())) for v in d.strip('Z').split('L')]; q += [q[0]] if d.endswith('Z') else []; seg += [(*u, *v) for u, v in zip(q, q[1:])]
+        def cost(q):
+            x0, y0, x1, y1 = q
+            if x0 < 1 or y0 < 1 or x1 > g.W - 1 or y1 > g.H - 1: return 1e6
+            o = sum(4 * over(q, k) for k in fix) + sum(4 * over((x0 - 4, y0, x1 + 4, y1), k) for k in put) + sum(4 * over(q, (x - 4.6, y - 4.6, x + 4.6, y + 4.6)) for x, y in dots)
+            return o + sum(3 for a in seg for i in range(41) if x0 < a[0] + (a[2] - a[0]) * i / 40 < x1 and y0 < a[1] + (a[3] - a[1]) * i / 40 < y1)
+        put, new, had = [], {}, {}
+        for k in sorted(L, key=lambda k: k[1] != 'at'):
+            x, y = float(k[2]), float(k[3]); a, z = k[4], float(SIZE.search(k[4])[1]); q0 = float(re.search(r' x="([\d.-]+)"', a)[1]), float(re.search(r' y="([\d.-]+)"', a)[1])
+            P_ = [(x + i, y + j) for i, j in AT] if k[1] == 'at' else [(x + i, y + j) for i in (0, -6, 6, -12, 12) for j in (-5, 15)] if k[1] == 'mx' else [(x + i, y + j) for j in (5, 0, 10, -6, 16) for i in (9, -9)]
+            to = lambda p: re.sub(r' y="[\d.-]+"', f' y="{p[1]:g}"', re.sub(r' x="[\d.-]+"', f' x="{p[0]:g}"', a, count=1), count=1)
+            same = (k[2], k[3], re.sub('<[^>]*>', '', a))      # the same letter once more, in green: on the same place
+            if k[1] == 'at' and same in had: new[k.start()] = to(had[same]); continue
+            best = a if cost(box(a)) < 4 else min([a] + [to((round(p[0], 1), round(p[1], 1))) for p in P_], key=lambda v: cost(box(v)) + (0 if v == a else .5)); put.append(box(best)); had[same] = float(re.search(r' x="([\d.-]+)"', best)[1]), float(re.search(r' y="([\d.-]+)"', best)[1]); new[k.start()] = best
+        return LABEL.sub(lambda k: new[k.start()], b)
 def mid(S): return sum(p[0] for p in S) / len(S), sum(p[1] for p in S) / len(S)
 
 class L:
