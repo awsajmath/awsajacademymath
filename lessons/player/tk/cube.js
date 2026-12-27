@@ -272,9 +272,11 @@
 
   // a thing of a length, drawn from x to the right
   const OBJ = { ribbon: '#e58ab5', brush: '#b07a45', pencil: '#f5c518', straw: '#ec7fb0', marker: '#3b7dd8', eraser: '#f7b6d2', crayon: '#e5484d', 'glue stick': '#7fb9e2', pen: '#3b7dd8', line: '#3b7dd8', worm: '#7ccf6a', spoon: '#9aa4ae', key: '#f5c518', car: '#e5484d', 'purple rod': '#9b59b6' };
-  const objG = (t, l, h) => { const c = OBJ[t] || '#7fb9e2', s = `stroke="${INK}" stroke-width="4" stroke-linejoin="round"`; if (t === 'line') return `<rect x="0" y="${-h * .12}" width="${l}" height="${h * .24}" fill="${c}"/>`; const tip = /pencil|pen|crayon|marker/.test(t) ? h * .7 : 0;
+  const objG = (t, l, h, more) => { const c = OBJ[t] || '#7fb9e2', s = `stroke="${INK}" stroke-width="4" stroke-linejoin="round"`; if (t === 'line') return `<rect x="0" y="${-h * .12}" width="${l}" height="${h * .24}" fill="${c}"/>`; const tip = /pencil|pen|crayon|marker/.test(t) ? h * .7 : 0;
+    // the slide has this one thing: its own drawing (tk/slidecolors.js)
+    const S = window.AwsajSlide, g = S && S.longs && !more && t !== 'line' && l > h * 2 ? S.longs(1)[0] : null; if (g && g.n && g.w > g.h * 2) { const q = Math.min(h * 1.15, l * g.h / g.w), v = S.cut(g, 0, -q / 2, l, q); if (v) return v; }
     return (tip ? `<path d="M${l - tip} ${-h / 2}L${l} 0L${l - tip} ${h / 2}Z" fill="#f0d2a4" ${s}/>` : '') + `<rect x="0" y="${-h / 2}" width="${l - tip}" height="${h}" rx="${/worm|spoon|straw/.test(t) ? h / 2 : 8}" fill="${c}" ${s}/>` + (t === 'brush' ? `<rect x="${l * .7}" y="${-h * .62}" width="${l * .3}" height="${h * 1.24}" rx="6" fill="#5b6673" ${s}/>` : t === 'pencil' ? `<rect x="0" y="${-h / 2}" width="${h * .5}" height="${h}" fill="#ec7fb0" ${s}/>` : t === 'worm' ? `<circle cx="${l - h * .4}" cy="${-h * .1}" r="${h * .1}" fill="${INK}"/>` : '') + txt('', 1); };
-  const obj = (t, x, yy, l, h, ex) => Object.assign({ id: 'obj' + ((ex && ex.i) || ''), x, y: yy, g: objG(t, l, h) + (l > wide(t, 40) + h && !/line|brush/.test(t) ? `<g transform="translate(${l / 2} 0)">${txt(t, 40, INK)}</g>` : ''), in: 'fade' }, ex);
+  const obj = (t, x, yy, l, h, ex) => Object.assign({ id: 'obj' + ((ex && ex.i) || ''), x, y: yy, g: objG(t, l, h, ex && ex.i) + (l > wide(t, 40) + h && !/line|brush/.test(t) ? `<g transform="translate(${l / 2} 0)">${txt(t, 40, INK)}</g>` : ''), in: 'fade' }, ex);
 
   add('units', w => {
     const U = w.units, len = w.len, st = [{ say: `Here is the ${y(w.obj)}. Line up the cubes with one end.`, d: { n: 0 } }];
