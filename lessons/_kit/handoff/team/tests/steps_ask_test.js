@@ -5,6 +5,7 @@
 // - the question shows alone in its card, before the words of its step, and the next press shows the step
 // - every card is in view, the Guide asks the same question, and the last screen says why
 // - no page errors
+require('./teacher_view.js');
 const { chromium } = require('playwright'), fs = require('fs'), path = require('path');
 const PORT = +(process.argv[2] || 8977), N = +(process.argv[3] || 2); let seed = +(process.argv[4] || 1);
 const KIT = path.join(__dirname, '../../..'), rnd = () => (seed = (seed * 16807) % 2147483647) / 2147483647;

@@ -1,6 +1,7 @@
 // Looks (UX wave 3, looks.js + looks.css): Light / Dark / Soft lavender, one choice in the player's More menu and on
 // number-fluency.html, saved on the device (awsajPlayer:aplus:theme), shared by the lesson player and Number Fluency.
 //   python3 -m http.server PORT   (at the repo root)   then   node lessons/_kit/handoff/team/tests/looks_test.js PORT
+require('./teacher_view.js');
 const { chromium } = require('playwright');
 const { execFileSync } = require('child_process');
 const path = require('path');

@@ -505,7 +505,7 @@
    "3 tens 2 ones = 32"
   ],
   "answer": "3 tens 2 ones = 32 · 5 tens 2 ones = 52 · 5 tens 3 ones = 53. These are the only 3 ways.",
-  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["3 tens 2 ones = ?"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["3 tens 2 ones = ?"]}], [{"k": "own"}, {"k": "eq", "rows": ["3 tens 2 ones = ?"]}], [{"k": "own"}, {"k": "eq", "rows": ["3 tens 2 ones = ?"]}], [{"k": "own"}, {"k": "eq", "rows": ["3 tens 2 ones = 32", "5 tens 2 ones = 52", "5 tens 3 ones = 53"]}]]}
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["3 tens 2 ones = ?"]}]]], "write": [[{"k": "own", "marks": [["ring", 283.2, -1.6, 74.6, 88.8], ["ring", 205, -1.6, 74.6, 88.8]]}, {"k": "eq", "rows": ["? tens ? ones = ?"]}], [{"k": "own", "marks": [["ring", 283.2, -1.6, 74.6, 88.8]]}, {"k": "eq", "rows": ["3 tens ? ones = ?"]}], [{"k": "own", "marks": [["ring", 205, -1.6, 74.6, 88.8]]}, {"k": "eq", "rows": ["3 tens 2 ones = ?"]}], [{"k": "own", "marks": []}, {"k": "eq", "rows": ["3 tens 2 ones = 32", "5 tens 2 ones = 52", "5 tens 3 ones = 53"]}]]}
  },
  "exit-1": {
   "goal": "We decide: is the number 14?",

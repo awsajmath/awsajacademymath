@@ -7,6 +7,7 @@
 //  - Whole class: every slide again; #slides opens the full lesson even after a Group lesson in the same tab
 //  - the row never runs off its place; the opening slide and the title bars show the standard
 // usage: node group_lesson_test.js PORT [slug,slug,...]      (no slugs: three lessons of every grade, about 1 minute)
+require('./teacher_view.js');
 const { chromium } = require('playwright');
 const PORT = process.argv[2] || 8000, BASE = `http://localhost:${PORT}/`;
 const DEF = ['pk-create-simple-patterns', 'pk-3-d-shapes-in-the-environment', 'k-sort-3d-shapes', 'k-order-objects-and-numbers', 'k-the-number-line', 'g1-subtract-from-a-10', 'g1-add-by-making-10', 'g1-10-more-10-less',

@@ -550,7 +550,7 @@
    "270,318"
   ],
   "answer": "270,318 · 871,320 · 172,308. Check: _7_,3_ _. The first digit cannot be 0.",
-  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["?"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["?"]}], [{"k": "own"}, {"k": "eq", "rows": ["?"]}], [{"k": "own"}, {"k": "eq", "rows": ["?"]}], [{"k": "own"}, {"k": "eq", "rows": ["270,318", "871,320", "172,308"]}]]}
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["?"]}]]], "write": [[{"k": "own", "h": 80}, {"k": "pv", "cols": "HTh TTh Th H T O", "rows": ["_7____"]}], [{"k": "own", "h": 80}, {"k": "pv", "cols": "HTh TTh Th H T O", "rows": ["_7_3__"]}], [{"k": "own", "h": 80}, {"k": "pv", "cols": "HTh TTh Th H T O", "rows": ["270318"]}], [{"k": "own"}, {"k": "eq", "rows": ["270,318", "871,320", "172,308"]}]]}
  },
  "youdo-11": {
   "asks": {"n": 4, "2": "3 columns are empty. What do we put there?"},
@@ -567,6 +567,6 @@
    "503,900 = 500,000 + 3,000 + 900"
   ],
   "answer": "503,900 = 500,000 + 3,000 + 900 · 420,006 = 400,000 + 20,000 + 6. Check: 1 part for each digit that is not 0.",
-  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["? = ? + ? + ?"]}]], "write": [{"k": "eq", "rows": ["? = ? + ? + ?"]}, {"k": "eq", "rows": ["? = ? + ? + ?"]}, {"k": "eq", "rows": ["? = ? + ? + ?"]}, {"k": "eq", "rows": ["503,900 = 500,000 + 3,000 + 900", "420,006 = 400,000 + 20,000 + 6"]}]}
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["? = ? + ? + ?"]}]], "write": [[{"k": "pad", "h": 112, "marks": [["paint", "M194 8h72v94h-72z", "y"], ["t", 230, 56, "5", "k", 44], ["paint", "M284 8h72v94h-72z", "y"], ["t", 320, 56, "3", "k", 44], ["paint", "M374 8h72v94h-72z", "y"], ["t", 410, 56, "9", "k", 44]]}, {"k": "eq", "rows": ["? = ? + ? + ?"]}], [{"k": "pv", "cols": "HTh TTh Th H T O", "rows": ["5_39__"]}, {"k": "eq", "rows": ["? = ? + ? + ?"]}], [{"k": "pv", "cols": "HTh TTh Th H T O", "rows": ["503900"]}, {"k": "eq", "rows": ["? = ? + ? + ?"]}], {"k": "eq", "rows": ["503,900 = 500,000 + 3,000 + 900", "420,006 = 400,000 + 20,000 + 6"]}]}
  }
 }

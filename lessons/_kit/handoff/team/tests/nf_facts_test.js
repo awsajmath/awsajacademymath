@@ -5,6 +5,7 @@
 // problem, whose key box holds that problem's answer (it had none for cards, ladder, half pages and chains, and the wrong pages for
 // the 2-page practice).
 //   node lessons/_kit/handoff/team/tests/nf_facts_test.js PORT
+require('./teacher_view.js');
 const PW = ['/opt/node22/lib/node_modules/playwright', '/opt/node-tools/node_modules/playwright', 'playwright'].find(p => { try { require.resolve(p); return true; } catch (e) { return false; } });
 const { chromium } = require(PW), fs = require('fs'), path = require('path');
 const ROOT = path.resolve(__dirname, '../../../../..'), B = `http://localhost:${+(process.argv[2] || 8977)}`;

@@ -8,6 +8,7 @@
 //   - each unit's word wall shows its cards and prints 4 a page; Print cards opens the lesson's own words
 //   node lessons/_kit/handoff/team/tests/wordcards_test.js [PORT] [walls | lessons | cards | FROM-TO]   (a server on the repo root; 8841)
 //   All unit walls and 3 lessons of each grade when nothing is chosen; FROM-TO walks those lessons of the list of all 952
+require('./teacher_view.js');
 const PW = ['/opt/node22/lib/node_modules/playwright', '/opt/node-tools/node_modules/playwright', 'playwright'].find(p => { try { require.resolve(p); return true; } catch (e) { return false; } });
 const { chromium } = require(PW), PORT = process.argv[2] || 8841, B = `http://localhost:${PORT}/lessons/`;
 const WORDS = require('../../../../player/wordcards/words.json'), UNITS = require('../../../../player/wordcards/units.json');

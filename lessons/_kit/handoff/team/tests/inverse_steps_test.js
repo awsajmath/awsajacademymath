@@ -12,6 +12,7 @@
 //   node lessons/_kit/handoff/team/tests/inverse_steps_test.js PORT --all 1/8 --record   (one eighth of every page; writes
 //        handoff/inverse-ops/routed-1of8.json for inverse_scan.py list)
 // Serve the repo root first: python3 -m http.server PORT
+require('./teacher_view.js');
 const fs = require('fs'), path = require('path');
 const PW = ['/opt/node22/lib/node_modules/playwright', '/opt/node-tools/node_modules/playwright', 'playwright'].find(p => { try { require.resolve(p); return true; } catch (e) { return false; } });
 const { chromium } = require('./long_steps');

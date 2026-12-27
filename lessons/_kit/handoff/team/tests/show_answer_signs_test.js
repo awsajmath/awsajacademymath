@@ -1,5 +1,6 @@
 /* Show answer puts the sign (<, > or =), never a number, between two values; an answer with its unit goes in its box;
    the boxes of a Check slide fill in. Usage: node show_answer_signs_test.js PORT */
+require('./teacher_view.js');
 const { chromium } = require('playwright');
 const PORT = process.argv[2] || 8000;
 const SLIDES = [   // lesson, slide (from 0), problem on the slide (from 0), what its spaces show

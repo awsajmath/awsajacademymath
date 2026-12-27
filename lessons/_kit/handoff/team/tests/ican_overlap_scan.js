@@ -9,6 +9,7 @@
 //   intervention strand, opened as the pathway opens it (#slides&pw=strand). Defaults: --every=1 --intervention=3.
 // Counts: "overlaps" = content crossing the I can chip or its text (must be 0); "in band" = slide content (inside the
 // fill area) whose top is above the I can line's bottom, i.e. content that does not start below the line (must be 0).
+require('./teacher_view.js');
 const PW = ['/opt/node22/lib/node_modules/playwright', '/opt/node-tools/node_modules/playwright', 'playwright'].find(p => { try { require.resolve(p); return true; } catch (e) { return false; } });
 const { chromium } = require(PW);
 const fs = require('fs'), path = require('path');

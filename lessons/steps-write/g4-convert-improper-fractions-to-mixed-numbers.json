@@ -486,7 +486,7 @@
    "9/2 = 4 1/2"
   ],
   "answer": "9/2 = 4 1/2 · 7/5 = 1 2/5. Also 5 halves, 7 halves, 9 fifths and 9 sevenths.",
-  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["9/? = ? ?/?"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["9/? = ? ?/?"]}], {"k": "own"}, {"k": "own"}, [{"k": "own"}, {"k": "eq", "rows": ["9/2 = 4 1/2", "7/5 = 1 2/5"]}]]}
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["9/? = ? ?/?"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["9/2 = ? ?/?"]}], [{"k": "own"}, {"k": "eq", "rows": ["9/2 = 4 ?/?"]}], [{"k": "own"}, {"k": "eq", "rows": ["9/2 = 4 1/2"]}], [{"k": "own"}, {"k": "eq", "rows": ["9/2 = 4 1/2", "7/5 = 1 2/5"]}]]}
  },
  "exit-1": {
   "goal": "We find: 31/8 as a mixed number. Does the denominator change?",

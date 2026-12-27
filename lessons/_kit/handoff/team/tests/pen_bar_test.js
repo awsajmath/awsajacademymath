@@ -1,4 +1,5 @@
 'use strict';
+require('./teacher_view.js');
 require('./tools_ready.js');
 /* The pen bar at the left (Tim, 23 Dec): a second tap turns a pen off, its options open from the tab beside it, and the
    buttons can be put in the teacher's own order, kept in the browser.

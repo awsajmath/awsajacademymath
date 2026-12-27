@@ -3,6 +3,7 @@
 //   - packets for 1 to 10 days: a page for each day, Monday to Friday for 5, the answer keys at the end
 //   - no problem twice side by side on any day; the code on a page rebuilds that very page in Mark a sheet
 //   node lessons/_kit/handoff/team/tests/nf_drillsheets_test.js PORT
+require('./teacher_view.js');
 const PW = ['/opt/node22/lib/node_modules/playwright', '/opt/node-tools/node_modules/playwright', 'playwright'].find(p => { try { require.resolve(p); return true; } catch (e) { return false; } });
 const { chromium } = require(PW), B = `http://localhost:${+(process.argv[2] || 8977)}`;
 let fails = 0, passes = 0; const ok = (c, m) => { if (c) passes++; else { fails++; console.log('  FAIL', m); } };
