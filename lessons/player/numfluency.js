@@ -174,6 +174,8 @@ html.nf-over :is(#navResBox,#navPrintBox,#lyMap,#sbMore,#apSet,#stPanel){z-index
 .nf .top .ttl{display:flex;flex-direction:column;min-width:0}.nf .top .ttl b{font:700 21px Lexend;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.nf .top .ttl small{font:400 14px Lexend;color:var(--mute)}
 .nf .steps{display:flex;align-items:center;gap:7px;flex-wrap:nowrap;overflow:hidden;padding:7px}
 .nf .steps .n{width:34px;height:34px;font-size:15px}
+@media(max-width:1500px){.nf .top.rnd .fbw{display:none}.nf .top.rnd .steps{gap:4px;padding:7px}.nf .top.rnd .steps .n{width:30px;height:30px}}
+.nf .top.rnd .steps.lots{flex-wrap:wrap;gap:3px;padding:5px;min-width:200px}.nf .top.rnd .steps.lots .n{width:24px;height:24px;font-size:12px}
 .nf .stage{flex:1;min-height:0;display:flex;flex-direction:column;gap:12px;padding:12px}
 .nf .pc{position:relative;flex:1;min-height:0;background:#fff;border:2px solid #1F4E8C;border-radius:6px;display:flex;align-items:center;justify-content:center;overflow:hidden}
 .nf .pc>.n{position:absolute;left:18px;top:18px}.nf .pc .sk{position:absolute;right:20px;top:14px;font:400 22px Lexend;color:#38557A;max-width:45%;text-align:right}
@@ -1616,8 +1618,8 @@ h1{font:700 22px Andika,Lexend,sans-serif;text-align:center;margin:6px 0 0}.gl{f
       return f.back != null && !m && i !== G.i ? `<span class="n back" title="Comes back from problem ${f.back + 1}">${I('redo')}</span>` : `<span class="${cls}">${m === 'r' ? I('check') : i + 1}</span>`; }).join('');
   }
   function top(sub) {
-    return `<div class="top"><button class="b" data-act="stop">${I('x')} Stop</button>${TILE(40)}<div class="ttl"><b>${esc(title())}</b><small>${sub}</small></div><span class="sp"></span>
-      <div class="steps">${steps()}</div><button class="b" data-act="fb" title="Feedback on Number Fluency: tell us what is wrong or what you need">${I('chat')} Feedback</button>${helpB()}<button class="b" data-act="snd">${I(SET.sound === 'off' ? 'mute' : 'vol')} Sound ${SET.sound === 'off' ? 'off' : 'on'}</button>${G.end || G.ask ? '' : `<button class="b" data-act="pause">${I(G.paused ? 'play' : 'pause')} ${G.paused ? 'Go on' : 'Pause'}</button>`}</div>`;
+    return `<div class="top rnd"><button class="b" data-act="stop">${I('x')} Stop</button>${TILE(40)}<div class="ttl"><b>${esc(title())}</b><small>${sub}</small></div><span class="sp"></span>
+      <div class="steps${G.list && G.list.length > 12 && !G.hd ? ' lots' : ''}">${steps()}</div><button class="b" data-act="fb" title="Feedback on Number Fluency: tell us what is wrong or what you need">${I('chat')} <span class="fbw">Feedback</span></button>${helpB()}<button class="b" data-act="snd">${I(SET.sound === 'off' ? 'mute' : 'vol')} Sound ${SET.sound === 'off' ? 'off' : 'on'}</button>${G.end || G.ask ? '' : `<button class="b" data-act="pause">${I(G.paused ? 'play' : 'pause')} ${G.paused ? 'Go on' : 'Pause'}</button>`}</div>`;
   }
   const subOf = () => G.mode === 'one' ? 'One student · says it out loud' : G.mode === 'say' ? 'Whole class · say it, around the class' : G.mode === 'four' ? 'Whole class · four boxes · work in the same box on your paper' : G.mode === 'chain' ? 'Whole class · chain · write each total on your paper' : 'Whole class · write the answer on your paper';
   function countIn() {
