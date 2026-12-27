@@ -1,0 +1,479 @@
+{
+ "wedo-0": {
+  "goal": "We find: 864 ÷ 6.",
+  "steps": [
+   "Break apart: 864 = 600 + 264.",
+   "600 ÷ 6 = 100 and 264 ÷ 6 = 44.",
+   "100 + 44 = 144. The answer is 144."
+  ],
+  "why": "Both parts can be divided by 6.",
+  "say": [
+   "864 is 600 and 264.",
+   "Divide each part. Then add.",
+   "The answer is 144."
+  ],
+  "answer": "The answer is 144.",
+  "keep": [
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "864 = 600 + 264"
+     ]
+    }
+   ],
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "600 ÷ 6 = [100]"
+     ]
+    }
+   ],
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "100 + 44 = [144]"
+     ]
+    }
+   ]
+  ]
+ },
+ "wedo-1": {
+  "goal": "We find: 6/7 ÷ 3.",
+  "steps": [
+   "There are 6 shaded parts to share by 3.",
+   "6 parts ÷ 3 = 2 parts each.",
+   "6/7 ÷ 3 = 2/7."
+  ],
+  "why": "All the shares are equal.",
+  "say": [
+   "Share 6 parts by 3.",
+   "6 ÷ 3 = 2.",
+   "The answer is 2/7."
+  ],
+  "answer": "The answer is 2/7.",
+  "keep": [
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "6 parts, 3 shares"
+     ]
+    }
+   ],
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "6 ÷ 3 = [2]"
+     ]
+    }
+   ],
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "6/7 ÷ 3 = [2/7]"
+     ]
+    }
+   ]
+  ]
+ },
+ "wedo-2": {
+  "goal": "We find: 4.7 × 10².",
+  "steps": [
+   "10² is 100.",
+   "Multiply by 100: every digit moves 2 places to the left.",
+   "4.7 × 10² is 470."
+  ],
+  "why": "The exponent 2 means × 10, 2 times.",
+  "say": [
+   "10² is 100.",
+   "Move 2 places to the left.",
+   "The answer is 470."
+  ],
+  "answer": "The answer is 470.",
+  "keep": [
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "10² = [100]"
+     ]
+    }
+   ],
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "4.7 × 100"
+     ]
+    }
+   ],
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "4.7 × 100 = [470]"
+     ]
+    }
+   ]
+  ]
+ },
+ "wedo-3": {
+  "goal": "We find: what 1 child gets.",
+  "steps": [
+   "Share equally, so divide: 2 ÷ 5.",
+   "Cut every whole into 5 parts. 1 share gets 1/5 from each whole.",
+   "2 × 1/5 = 2/5 cake."
+  ],
+  "why": "The top number is shared by the bottom number.",
+  "say": [
+   "Cut each whole into 5 parts.",
+   "Take 1 part from each whole.",
+   "The answer is 2/5 cake."
+  ],
+  "answer": "The answer is 2/5 cake.",
+  "keep": [
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "2 ÷ 5"
+     ]
+    }
+   ],
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "1 ÷ 5 = [1/5]"
+     ]
+    }
+   ],
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "2 ÷ 5 = [2/5]"
+     ]
+    }
+   ]
+  ]
+ },
+ "youdo-0": {
+  "goal": "We find: what 1 child gets.",
+  "steps": [
+   "Cut every part into 5 smaller parts.",
+   "Now the whole has 3 × 5 = 15 parts.",
+   "1/3 ÷ 5 = 1/15."
+  ],
+  "why": "All the shares are equal.",
+  "say": [
+   "Cut each part into 5.",
+   "3 × 5 = 15.",
+   "The answer is 1/15."
+  ],
+  "answer": "The answer is 1/15.",
+  "keep": [
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "1 part = 5 small parts"
+     ]
+    }
+   ],
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "3 × 5 = [15]"
+     ]
+    }
+   ],
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "1/3 ÷ 5 = [1/15]"
+     ]
+    }
+   ]
+  ]
+ },
+ "youdo-1": {
+  "goal": "We find: 3,600 ÷ 10³.",
+  "steps": [
+   "10³ is 1,000.",
+   "Divide by 1,000: every digit moves 3 places to the right.",
+   "3,600 ÷ 10³ is 3.6."
+  ],
+  "why": "The exponent 3 means ÷ 10, 3 times.",
+  "say": [
+   "10³ is 1,000.",
+   "Move 3 places to the right.",
+   "The answer is 3.6."
+  ],
+  "answer": "The answer is 3.6.",
+  "keep": [
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "10³ = [1,000]"
+     ]
+    }
+   ],
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "3,600 ÷ 1,000"
+     ]
+    }
+   ],
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "3,600 ÷ 1,000 = [3.6]"
+     ]
+    }
+   ]
+  ]
+ },
+ "youdo-2": {
+  "goal": "We find: how long each piece is.",
+  "steps": [
+   "Share equally, so divide: 3 ÷ 2.",
+   "Cut every whole into 2 parts. 1 share gets 1/2 from each whole.",
+   "3 × 1/2 = 3/2 = 1 1/2 m."
+  ],
+  "why": "The top number is shared by the bottom number.",
+  "say": [
+   "Cut each whole into 2 parts.",
+   "Take 1 part from each whole.",
+   "The answer is 1 1/2 m."
+  ],
+  "answer": "The answer is 1 1/2 m.",
+  "keep": [
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "3 ÷ 2"
+     ]
+    }
+   ],
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "1 ÷ 2 = [1/2]"
+     ]
+    }
+   ],
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "3 ÷ 2 = [3/2] = [1 1/2]"
+     ]
+    }
+   ]
+  ]
+ },
+ "youdo-3": {
+  "goal": "We find: how many full bags the shop can make.",
+  "steps": [
+   "Make equal groups, so divide: 310 ÷ 12.",
+   "Tens: 12 × 20 = 240. 310 − 240 = 70.",
+   "Ones: 12 × 5 = 60. 70 − 60 = 10.",
+   "10 are left. That is not enough for 1 more bag. It can make 25 full bags."
+  ],
+  "why": "We take away the tens groups first, then the ones groups.",
+  "say": [
+   "12 × 20 = 240.",
+   "70 is left. Take 5 groups.",
+   "It can make 25 full bags."
+  ],
+  "answer": "It can make 25 full bags.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   [
+    {
+     "k": "area",
+     "w": [
+      20,
+      5
+     ],
+     "h": [
+      12
+     ],
+     "wl": [
+      "20",
+      "?"
+     ],
+     "cells": [
+      [
+       "240",
+       ""
+      ]
+     ]
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "310 − 240 = [70]"
+     ]
+    }
+   ],
+   [
+    {
+     "k": "area",
+     "w": [
+      20,
+      5
+     ],
+     "h": [
+      12
+     ],
+     "wl": [
+      "20",
+      "5"
+     ],
+     "cells": [
+      [
+       "240",
+       "60"
+      ]
+     ]
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "70 − 60 = [10]"
+     ]
+    }
+   ],
+   [
+    {
+     "k": "area",
+     "w": [
+      20,
+      5
+     ],
+     "h": [
+      12
+     ],
+     "wl": [
+      "20",
+      "5"
+     ],
+     "cells": [
+      [
+       "240",
+       "60"
+      ]
+     ]
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "310 ÷ 12 = [25 r 10]",
+      "[25] bags"
+     ]
+    }
+   ]
+  ]
+ }
+}
