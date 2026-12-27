@@ -523,7 +523,7 @@
         go(r === 0 ? `None are left.<br>${S}` : r <= 10 ? `Count what is left: ${upto(1, r, 1, 1)}.<br>${S}` : r <= 20 ? `10 and ${r - 10} are left.<br>${S}` : `${SP('a', r)} are left.<br>${S}`, d => { if (r && r <= 10) num(d, 0, r); }); return st;
       }
       go(`Put out ${SP('o', a)}.`, () => ({ lay: 'tens', cap: cap(r), it: mk(a, 'o') }));
-      if (J.role !== 'r') { if (b > 20) return null; go(`Put in more to make ${SP('y', r)}.`, d => { d.it.push(...mk(b, 'g', a, a)); }); go(`Count the green: ${b <= 10 ? upto(1, b, 1, 1) : SP('a', b)}.<br>${S}`, d => { if (b <= 10) d.it.forEach(t => { if (t.c === 'g') t.n = t.at - a + 1; }); }); return st; }
+      if (J.role !== 'r') { if (b > 20) return null; if (!b) { go(`That is all ${SP('y', r)}. No more to put in: ${SP('a', 0)}.<br>${S}`); return st; } go(`Put in more to make ${SP('y', r)}.`, d => { d.it.push(...mk(b, 'g', a, a)); }); go(`Count the green: ${b <= 10 ? upto(1, b, 1, 1) : SP('a', b)}.<br>${S}`, d => { if (b <= 10) d.it.forEach(t => { if (t.c === 'g') t.n = t.at - a + 1; }); }); return st; }
       if (a % 10 && b < 10 && a % 10 + b > 10) {      // make the next ten: the first number's frame is filled from the second number
         const T = Math.ceil(a / 10) * 10, f = T - a, e = b - f;
         go(`Put out ${SP('g', b)} more.`, d => { d.it.push(...mk(b, 'g', T, a)); });

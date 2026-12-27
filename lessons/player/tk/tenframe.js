@@ -249,6 +249,7 @@
       if (b > 10) return null;
       // a + ▢ = 5: a five frame (round 2, Fable spec 12 Dec: "how many more make 5")
       st.push({ say: `Put in ${SP('o', a)} counter${a === 1 ? '' : 's'}.`, run: S => { blank(S, S0, one ? (r <= 5 ? 5 : 10) : 20, r === 5); put(S, 0, a, 'o'); } });
+      if (!b) { st.push({ say: `That is all ${SP('y', r)}. No more to put in: ${SP('a', 0)}.<br>${so}`, run: () => {} }); return st; }      // "Count the green: ." had nothing to count
       st.push({ say: r === 10 || r === 5 ? `Fill the frame. That makes ${SP('y', r)}.` : `Put in more counters to make ${SP('y', r)}.`, run: S => { put(S, a, b, 'g', 2); } });
       st.push({ say: `Count the green: ${upto(1, b, true)}.<br>${so}`, run: S => { S.num = {}; for (let x = 0; x < b; x++) S.num[a + x] = x + 1; } });
       return st;
