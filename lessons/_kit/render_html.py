@@ -673,6 +673,8 @@ def exit_paper(L, slug):
 
 
 # You Do rows show the problem itself, not only the instruction: its work line, or a small copy of its picture
+# the answers slide of a mixed review day: 4 rows of the same height (a picture row has no height of its own)
+YR_CSS = '<style>.ylist.rv{height:100%}.ylist.rv li{flex:1 1 0!important;min-height:0!important;font-size:38px!important;line-height:1.12!important;border-top:2px solid #e3ddd0}.ylist.rv li:first-child{border-top:0}.ylist.rv .st{display:none}.ylist.rv .q{flex:1;min-width:0}.ylist.rv .yw{font-size:1em!important;white-space:normal}.ylist.rv .jbox{--js:56px!important}.ylist.rv .sbox{height:56px!important}.ylist.rv li.ypicw .q,.ylist.rv li.ypic .q{flex-direction:row;gap:24px;justify-content:flex-start}.ylist.rv li.ypic .ymini,.ylist.rv li.ypicw .ymini{flex:1 0 250px;height:100%;margin:0}.ylist.rv li.ypic .yq,.ylist.rv li.ypicw .yq{flex:0 1 auto;text-align:left}.ylist.rv li .ymini svg,.ylist.rv li .ymini img{height:calc(100cqh - 12px)!important;max-width:100%!important}.ylist.rv .a{font-size:42px!important;width:400px!important;line-height:1.1!important}</style>'
 YD_CSS = ("<style>.ylist .yw{margin-left:.7em;color:#222;white-space:nowrap;font-size:1.45em}.ylist .ymini{display:inline-flex;align-items:center;margin-left:.7em;vertical-align:middle}"
           ".ylist .ymini svg,.ylist .ymini img{height:3.2em;width:auto;max-width:16em}.ylist .yw .sbox{height:.9em}"
           # a row with a picture (coordinator, 4 Dec): the prompt, then the picture (with its number choices) centered under it,
@@ -890,7 +892,7 @@ def build(L, youdo=None, extra=None, exits=None):
         elif i == 0: nt = notes_text("Now you try. Turn to page 3. Start at ★. Go as far as you can.", do="Check every student's first ★ problem within 2 minutes.") + "\n" + nt
         S.append(slide("You Do", bar("You Do", T, "You Do") + f'<b class="badge pb">{y0 + i + 1}</b>' + gside(f'<div class="prompt">{esc(st)}{pr}</div>', pbody(p)), nt, p["a"]))
     items = "".join(f'<li{_yc(r)}><b class="badge">{y0+i+1}</b><span class="st">{"" if rv else "★"*p["stars"]}</span><span class="q">{plain(p["prompt"])}{r}</span><span class="a">{esc(p.get("lc_row") or p["a"])}</span></li>' for i, p in enumerate(ys) for r in [yrow(p)])
-    S.append(slide("You Do", bar("You Do answers", T, "You Do") + YD_CSS + f'<ol class="ylist ans">{items}</ol>', notes_text(do="Students mark their own work with a colored pen.")))
+    S.append(slide("You Do", bar("You Do answers", T, "You Do") + YD_CSS + (YR_CSS if rv else "") + f'<ol class="ylist ans{" rv" if rv else ""}">{items}</ol>', notes_text(do="Students mark their own work with a colored pen.")))
     if rv: return S                         # no exit ticket and no Extra Practice on a review day
     def exit_body(p):                       # the exit slide shows the picture (img, svg, or a picture in the work) and the lines
         p = annotated(p)

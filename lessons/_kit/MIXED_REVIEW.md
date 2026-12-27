@@ -37,3 +37,6 @@ Look first at `lessons/g3-mixed-review-1/` to `-9/` (live), made by `defs/_g3_mi
    Run `mixed_review_check.py g2 1 2 3`: 0 faults.
 6. The calendar: add the weeks to `PLAN` in `review_days.py`, run it, then the scripts in its header, `build_number_fluency.py`,
    `check_copies.py`, `publish.py --write`.
+7. Steps ask before they tell: a problem whose steps hold no question gets one in `steps_ask/<grade>.json` (`steps_ask.py`). `--marks` puts the
+   questions back into the word files, so run it after a day is built again.
+8. `node lessons/_kit/slide_check.js g2-mixed-review-1 ...` reads every slide with Show answer pressed, the last one (You Do answers) too.

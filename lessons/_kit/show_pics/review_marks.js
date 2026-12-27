@@ -39,7 +39,7 @@ function boxesOf(i) {
       for (const o of list.filter(x => x.s === s && x.q)) { n++;
         const { boxes, whole, parts, letters } = await p.evaluate(boxesOf, o.i), a = String(o.a), marks = [], u = o.box[0] ? Math.max(o.box[0][0] / 640, o.box[0][1] / 400, .18) : 1, k = /^Shade/.test(o.p) ? parseInt(a, 10) : 0;
         if (k) parts.slice(0, k).forEach(q => marks.push(['fill', q.x, q.y, q.w, q.h, 'b']));
-        if (/^[A-F](?:(?:, | and )[A-F])*$/.test(a)) a.match(/[A-F]/g).forEach(l => { const r = letters[l]; if (r) marks.push(['ring', r.x - r.w * .18, r.y - r.h * .14, r.w * 1.36, r.h * 1.28, 'r']); });
+        if (/^[A-F](?:(?:, | and )[A-F])*$/.test(a) && !/^Order/.test(o.p)) a.match(/[A-F]/g).forEach(l => { const r = letters[l]; if (r) marks.push(['ring', r.x - r.w * .18, r.y - r.h * .14, r.w * 1.36, r.h * 1.28, 'r']); });
         { const t = a.match(/\d+/g) || []; if (whole && whole.length && !boxes.length && t.length === whole.length) whole.forEach((q, i) => marks.push(['t', q.x + q.w / 2, q.y + q.h / 2, t[i], 'r', q.h * .42 / u])); }
         const fr = a.match(/\d+\/\d+/g) || [], known = fr.length > 0 && boxes.length > 0 && boxes.every(q => q.den || q.num);
         if (boxes.length) { let t = known ? boxes.map(q => (fr.map(x => x.split('/')).find(x => q.den ? x[1] === q.den : x[0] === q.num) || [])[q.den ? 0 : 1]).filter(Boolean) :  a.match(/[<>=]|\d+(?:,\d{3})*/g) || []; const signs = boxes.filter(q => q.round).length;
