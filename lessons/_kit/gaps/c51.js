@@ -1,4 +1,5 @@
 /* Mended endings, grade 4: first-three tools whose Show me ended on a bare fact, or on only some of the answer. */
+const lines = (eq, S, why, echo, o) => work('lines', Object.assign({ eq, S, why, echo }, o)), ln = (n, t, j, p, nm) => Object.assign({ n, t, j: j || [], p: p || [] }, nm ? { nm } : {});
 const P = (w, p, o) => ({ P: Object.assign({ w, p }, o) }), B = (...b) => ({ B: { b } }), bar = (l, s, v, ok) => ({ l, s, v, ok }), R = (...r) => ({ r }), G = (...g) => ({ G: g }), RW = (...L) => ({ rows: L });
 const rp = (c, n) => c.repeat(n), same = (id, k, w) => swap(id, k, k, w), hw = { rg: ['w'] }, lab = L => Object.fromEntries(L.map((t, i) => [i, t]));
 const rw = (d, c, o) => { const w = Math.max(1, Math.ceil(c.length / d)); return Object.assign({ d, W: w, c: c.padEnd(w * d, 'w') }, o); };
