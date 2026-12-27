@@ -120,11 +120,11 @@
   },
   {
    "n": 14,
-   "say": "Start at 1 star and go as far as you can.",
-   "ask": "What is 16 + 4?",
+   "say": "Find the whole first.",
+   "ask": "Which number is the whole?",
    "look_for": {
-    "right": "20 · 20",
-    "mistake": "Writes 12, taking away 4."
+    "right": "4 · 9 · 4 · 9",
+    "mistake": "Writes 13 − 9 = 9, copying a number."
    }
   },
   {
@@ -150,7 +150,7 @@
    "say": "Mark your own work with a colored pen.",
    "ask": "Is 2 − 17 = 15 right?",
    "look_for": {
-    "right": "1: 20 · 20 · 2: No. 17 − 2 = 15 (the whole comes first). · 3: 5 + 2 = 7, 2 + 5 = 7, 7 + 6 = 13 or 6 + 7 = 13",
+    "right": "1: 4 · 9 · 4 · 9 · 2: No. 17 − 2 = 15 (the whole comes first). · 3: 5 + 2 = 7, 2 + 5 = 7, 7 + 6 = 13 or 6 + 7 = 13",
     "mistake": "Makes a fact with 3 cards that does not add up."
    }
   },
@@ -192,11 +192,11 @@
   },
   {
    "n": 22,
-   "say": "Find the whole first.",
-   "ask": "Which number is the whole?",
+   "say": "Start at 1 star and go as far as you can.",
+   "ask": "What is 16 + 4?",
    "look_for": {
-    "right": "4 · 9 · 4 · 9",
-    "mistake": "Writes 13 − 9 = 9, copying a number."
+    "right": "20 · 20",
+    "mistake": "Writes 12, taking away 4."
    }
   },
   {

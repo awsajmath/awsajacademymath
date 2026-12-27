@@ -1,0 +1,339 @@
+{
+ "id": "G4_Divide_with_remainders",
+ "module": "g4_divide_with_remainders",
+ "gap": "We Do 4 asked to round up in a story. No I Do shows it, the goal does not ask it, and it has its own lesson later.",
+ "new": {
+  "wedo-3": {
+   "item": "dict(prompt=\"2,546 dates go in boxes of 8. How many full boxes? How many left?\", svg=B(\"2546\", 8), a=\"2 ÷ 8 = 0 r 2, 25 ÷ 8 = 3 r 1, 14 ÷ 8 = 1 r 6, 66 ÷ 8 = 8 r 2. 2,546 ÷ 8 = 318 r 2: 318 full boxes, 2 dates left\")",
+   "g": {
+    "intro": "In this problem we find the full boxes and the dates that are left.",
+    "teach": "The answer is the number of full boxes. The remainder is the number of dates left.",
+    "how": [
+     "2 thousands cannot make a group of 8. Start with 25 hundreds.",
+     "25 ÷ 8 = 3 r 1. 14 ÷ 8 = 1 r 6. 66 ÷ 8 = 8 r 2.",
+     "318 full boxes. 2 dates are left."
+    ],
+    "say": "I *exchange* in each place. / 66 ÷ 8 = 8 r [2]. | [318] boxes are full. / [2] dates are left.",
+    "tier": "Smaller: 20 dates, 8 in each box (2 full boxes, 4 left). Then 2,546.",
+    "watch": "Writing 318 left and 2 boxes. Response: “Which number counts the boxes?”",
+    "concrete": [
+     "Take 20 counters for dates. Ring groups of 8.",
+     "2 full boxes, 4 left. Say what each number means.",
+     "Then divide 2,546 on a place value chart."
+    ],
+    "visual": [
+     "Bar model: 2,546 in groups of 8.",
+     "318 full groups and a small part of 2."
+    ],
+    "words": "What does the 318 count? What does the 2 count?",
+    "best": [
+     {
+      "k": "column",
+      "op": "÷",
+      "a": "2,546",
+      "b": 8,
+      "layout": "short"
+     },
+     {
+      "k": "pvchart",
+      "cols": [
+       "Th",
+       "H",
+       "T",
+       "O"
+      ],
+      "digits": "2,546"
+     },
+     {
+      "k": "areamodel",
+      "mode": "divide",
+      "area": 2546,
+      "b": 8,
+      "a": "?",
+      "answer": 318
+     }
+    ]
+   },
+   "g3": {
+    "say": "Work with a partner. Divide, then say what each number means.",
+    "ask": "What does the remainder 2 mean here?",
+    "right": "318 full boxes, 2 dates left",
+    "mistake": "Writes 38 r 2: leaves out the 1 in the tens."
+   },
+   "steps": {
+    "goal": "We find: how many full boxes, and how many dates are left.",
+    "steps": [
+     "Write 2,546 under the division bar and 8 in front.",
+     "Thousands: 2 is less than 8. Start with 25 hundreds.",
+     "Hundreds: 25 ÷ 8 = 3 r 1. Write 3 above. Exchange: 1 small before the next digit.",
+     "Tens: 14 ÷ 8 = 1 r 6. Write 1 above. Exchange: 6 small before the next digit.",
+     "Ones: 66 ÷ 8 = 8 r 2. Write 8 above. 2 is left: write r 2.",
+     "So 2,546 ÷ 8 = 318 r 2. 318 boxes are full. 2 dates are left."
+    ],
+    "why": "The remainder is what is left after making groups of 8.",
+    "say": [
+     "Divide each place from the left.",
+     "Write what is left small.",
+     "318 full boxes, 2 dates left."
+    ],
+    "answer": "2,546 ÷ 8 = 318 r 2. 318 full boxes, 2 dates left.",
+    "pic": {
+     "first": true,
+     "see": []
+    },
+    "keep": [
+     {
+      "k": "own",
+      "marks": [
+       [
+        "ring",
+        6,
+        86,
+        48,
+        48,
+        "b"
+       ]
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "ring",
+        58,
+        86,
+        100,
+        48,
+        "b"
+       ]
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "t",
+        134,
+        58,
+        "3",
+        "r",
+        32
+       ],
+       [
+        "t",
+        167,
+        102,
+        "1",
+        "b",
+        19
+       ]
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "t",
+        134,
+        58,
+        "3",
+        "r",
+        32
+       ],
+       [
+        "t",
+        167,
+        102,
+        "1",
+        "b",
+        19
+       ],
+       [
+        "t",
+        186,
+        58,
+        "1",
+        "r",
+        32
+       ],
+       [
+        "t",
+        219,
+        102,
+        "6",
+        "b",
+        19
+       ]
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "t",
+        134,
+        58,
+        "3",
+        "r",
+        32
+       ],
+       [
+        "t",
+        167,
+        102,
+        "1",
+        "b",
+        19
+       ],
+       [
+        "t",
+        186,
+        58,
+        "1",
+        "r",
+        32
+       ],
+       [
+        "t",
+        219,
+        102,
+        "6",
+        "b",
+        19
+       ],
+       [
+        "t",
+        238,
+        58,
+        "8",
+        "r",
+        32
+       ],
+       [
+        "t",
+        342,
+        58,
+        "2",
+        "r",
+        32
+       ]
+      ]
+     },
+     [
+      {
+       "k": "own",
+       "marks": [
+        [
+         "t",
+         134,
+         58,
+         "3",
+         "r",
+         32
+        ],
+        [
+         "t",
+         167,
+         102,
+         "1",
+         "b",
+         19
+        ],
+        [
+         "t",
+         186,
+         58,
+         "1",
+         "r",
+         32
+        ],
+        [
+         "t",
+         219,
+         102,
+         "6",
+         "b",
+         19
+        ],
+        [
+         "t",
+         238,
+         58,
+         "8",
+         "r",
+         32
+        ],
+        [
+         "t",
+         342,
+         58,
+         "2",
+         "r",
+         32
+        ]
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "318 full boxes, 2 dates left"
+       ],
+       "size": 30
+      }
+     ]
+    ]
+   },
+   "materials": "20 counters, a place value chart",
+   "draw": [
+    [
+     "t",
+     134,
+     58,
+     "3",
+     "r",
+     32
+    ],
+    [
+     "t",
+     167,
+     102,
+     "1",
+     "b",
+     19
+    ],
+    [
+     "t",
+     186,
+     58,
+     "1",
+     "r",
+     32
+    ],
+    [
+     "t",
+     219,
+     102,
+     "6",
+     "b",
+     19
+    ],
+    [
+     "t",
+     238,
+     58,
+     "8",
+     "r",
+     32
+    ],
+    [
+     "t",
+     342,
+     58,
+     "2",
+     "r",
+     32
+    ]
+   ]
+  }
+ }
+}

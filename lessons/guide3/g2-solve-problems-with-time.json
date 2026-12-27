@@ -84,11 +84,11 @@
   },
   {
    "n": 10,
-   "say": "Let's think how long each one really lasts.",
-   "ask": "Which time is the shortest?",
+   "say": "I know the end time. So I jump back.",
+   "ask": "Is the start before or after 2:10?",
    "look_for": {
-    "right": "45 seconds, 1 minute, quarter of an hour, 1 hour",
-    "mistake": "Putting 45 seconds last because 45 is big."
+    "right": "1:45",
+    "mistake": "Writes 2:35: jumps on 25 minutes, not back."
    }
   },
   {
@@ -129,20 +129,20 @@
   },
   {
    "n": 15,
-   "say": "Think how many hours are in a day and in a week.",
-   "ask": "Which has more hours, a day or a week?",
+   "say": "Count on 30 minutes from 2:15.",
+   "ask": "When does the game end?",
    "look_for": {
-    "right": "a week. A week has 7 days of 24 hours each.",
-    "mistake": "Circles a day because the word comes first."
+    "right": "2:45",
+    "mistake": "Writes 2:30: counts on 15 minutes, not 30."
    }
   },
   {
    "n": 16,
-   "say": "The long hand shows minutes and the short hand shows hours.",
-   "ask": "Where does the long hand point for 40 minutes?",
+   "say": "Find the end time first. Then go back.",
+   "ask": "Which way do we jump?",
    "look_for": {
-    "right": "Short hand between 10 and 11. Long hand on 8.",
-    "mistake": "Puts the long hand on 4 because 40 starts with 4."
+    "right": "11:20",
+    "mistake": "Writes 12:00: jumps on 20 minutes, not back."
    }
   },
   {
@@ -168,26 +168,26 @@
    "say": "Let's check your You Do answers.",
    "ask": "How long does Amna's homework last?",
    "look_for": {
-    "right": "1: a week. A week has 7 days of 24 hours each. · 2: Short hand between 10 and 11. Long hand on 8. · 3: 45 minutes; 8:15 p.m. · 4: Start 3:30 end 4:15 · start 3:40 end 4:25 · start 3:20 end 4:05. Start between 3:16 and 3:59.",
+    "right": "1: 2:45 · 2: 11:20 · 3: 45 minutes; 8:15 p.m. · 4: Start 3:30 end 4:15 · start 3:40 end 4:25 · start 3:20 end 4:05. Start between 3:16 and 3:59.",
     "mistake": "Writes 5:00 for 4: finds when the movie ends, not the homework time."
    }
   },
   {
    "n": 20,
    "say": "Work alone, then check how you feel.",
-   "ask": "When does the lesson end?",
+   "ask": "Do you go on or go back to find the start?",
    "look_for": {
-    "right": "1: 10:15 a.m. · 2: 75 minutes",
+    "right": "1: 10:15; 2:40 · 2: 75 minutes",
     "mistake": "Writes 9:75 for 1: adds 30 to 45 and does not pass the hour."
    }
   },
   {
    "n": 21,
-   "say": "Count on 30 minutes from 2:15.",
-   "ask": "When does the game end?",
+   "say": "Think how many hours are in a day and in a week.",
+   "ask": "Which has more hours, a day or a week?",
    "look_for": {
-    "right": "2:45",
-    "mistake": "Writes 2:30: counts on 15 minutes, not 30."
+    "right": "a week. A week has 7 days of 24 hours each.",
+    "mistake": "Circles a day because the word comes first."
    }
   },
   {

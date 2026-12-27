@@ -166,10 +166,10 @@
   {
    "n": 19,
    "say": "Do the exit ticket on your own, then check how you feel.",
-   "ask": "What is 312 × 23?",
+   "ask": "What is 2,316 × 40?",
    "look_for": {
-    "right": "1: 936; 6,240; 7,176 · 2: 2,580",
-    "mistake": "Writing 1,560 by missing the 0 in 6,240."
+    "right": "1: 4,632; 92,640; 97,272 · 2: 2,580",
+    "mistake": "Writes 13,896: forgets the 0 in 92,640."
    }
   },
   {

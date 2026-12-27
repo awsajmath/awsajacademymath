@@ -21,24 +21,24 @@
   {
    "id": "G5_Miles_and_kilometres-exit-1",
    "n": 1,
-   "prompt": "5 miles ≈ 8 km. Convert 20 miles to km.",
+   "prompt": "5 miles ≈ 8 km. Convert 35 miles to km.",
    "kind": "number",
-   "answer_line": "20 miles ≈ ___ km",
-   "read_aloud": "Say: \"5 miles ≈ 8 km. Convert 20 miles to km.\"",
+   "answer_line": "35 miles ≈ ___ km",
+   "read_aloud": "Say: \"5 miles ≈ 8 km. Convert 35 miles to km.\"",
    "ccss": "5.MD.A.1",
    "source_lesson": {
     "title": "Miles and kilometers",
     "url": "lessons/g5-miles-and-kilometres/",
     "problem": "Exit 1"
    },
-   "answer": "32",
-   "answer_full": "32",
-   "work": "<p class=\"frame\">20 miles ≈ <span class=\"box\"></span> km</p>",
+   "answer": "56",
+   "answer_full": "56",
+   "work": "<p class=\"frame\">35 miles ≈ <span class=\"box\"></span> km</p>",
    "boxes": 2,
    "teacher": {
     "introduce": "In this problem we convert miles to km.",
-    "ell": "Read the question aloud.",
-    "tier2": "Read aloud; no prompting."
+    "ell": "Students say: “35 is 5 × 7. / I *multiply both* by 7. | 8 × 7 = [56]. / 35 miles is about [56] km.”",
+    "tier2": "Smaller: 10 miles first. 10 is 5 × 2, so 8 × 2 = 16 km."
    }
   },
   {

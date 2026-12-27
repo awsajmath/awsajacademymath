@@ -444,19 +444,26 @@
   }
  },
  "exit-0": {
-  "asks": {"n": 3, "1": "Which fruit is on the left?"},
-  "goal": "We decide: is the apple to the right of the banana?",
+  "asks": {"n": 4, "1": "Which picture is on the left of the ball?"},
+  "goal": "We find: what is left of the ball, and what is below it.",
   "steps": [
-   "Find the apple and the banana.",
-   "The apple is on the left. The banana is on the right.",
-   "So circle False. The apple is to the left of the banana."
+   "Put your finger on the ball.",
+   "Left is the side of your L hand. Go left: the car, B.",
+   "Go back to the ball. Below means lower down: the book, D.",
+   "So left of the ball is B. Below the ball is D."
   ],
-  "why": "The apple is on the left side.",
+  "why": "We start at the ball each time.",
   "say": [
-   "The apple is to the left",
-   "of the banana."
+   "Start at the ball.",
+   "Left: the car, B.",
+   "Below: the book, D."
   ],
-  "answer": "False. The apple is to the left of the banana.",
-  "keep": [{"k": "own", "crop": [0, -34, 248, 188], "marks": [["ring", 4, 8, 104, 142], ["ring", 130, 8, 112, 142]]}, {"k": "own", "crop": [0, -34, 248, 188], "marks": [["t", 56, -16, "left", "b", 36], ["t", 186, -16, "right", "b", 36]]}, [{"k": "own", "h": 280, "crop": [0, -34, 248, 188], "marks": [["t", 56, -16, "left", "b", 34], ["t", 186, -16, "right", "b", 34]]}, {"k": "gk", "p": [["opt", ["True", ["False", "now"]], {"per": 2}]]}]]
+  "answer": "Left: B. Below: D.",
+  "keep": [{"k": "own", "marks": [["ring", 106, 106, 96, 96, "r"]]}, {"k": "own", "marks": [["ring", 106, 106, 96, 96, "r"], ["arrow", 116, 186, 70, 186, "b"]]}, {"k": "own", "marks": [["ring", 106, 106, 96, 96, "r"], ["arrow", 190, 168, 190, 226, "b"]]}, {"k": "own", "marks": [["ring", 22, 132, 76, 62, "b"], ["ring", 126, 220, 52, 66, "b"]]}],
+  "pic": {"first": true, "see": []},
+  "boxes": [
+   "B",
+   "D"
+  ]
  }
 }

@@ -114,23 +114,23 @@
   "answer": "The order is 95, 509, 590."
  },
  "exit-0": {
-  "asks": {"n": 4, "2": "Three numbers have 4 hundreds. What do we compare next?"},
-  "goal": "We find: 412, 718, 429 and 405 in order, smallest first.",
+  "asks": {"n": 5, "2": "412 and 405 have the same hundreds. Which is smaller?"},
+  "goal": "We find: 412, 718 and 405 in order, 2 ways.",
   "steps": [
    "Line up the digits. Start at the left.",
-   "Compare the hundreds: 4, 7, 4 and 4.",
-   "412, 429 and 405 have the same hundreds. Compare the tens: 1, 2 and 0.",
-   "So the order is 405, 412, 429, 718."
+   "Compare the hundreds: 4, 7 and 4. 718 is the greatest.",
+   "412 and 405 have the same hundreds. Compare the tens: 1 and 0. 405 is the smallest.",
+   "Smallest first: 405, 412, 718.",
+   "So greatest first is 718, 412, 405."
   ],
-  "why": "Start at the left. When the digits are the same, go to the next column.",
+  "why": "The numbers are the same. Only the order changes.",
   "say": [
-   "Line up the digits.",
    "Start at the left.",
    "Same digits? Go to the next column."
   ],
-  "answer": "The order is 405, 412, 429, 718.",
-  "note": "Answer key is empty; the answer is worked out from the card numbers.",
-  "keep": [-1, -1, -1, {"k": "cards", "items": ["405", "412", "429", "718"], "w": 4}]
+  "answer": "Smallest first: 405, 412, 718. Greatest first: 718, 412, 405.",
+  "keep": [{"k": "pv", "cols": "H T O", "rows": ["412", "718", "405"], "hl": []}, {"k": "pv", "cols": "H T O", "rows": ["412", "718", "405"], "hl": ["H"]}, {"k": "pv", "cols": "H T O", "rows": ["412", "405"], "hl": ["T"]}, {"k": "cards", "items": ["405", "412", "718"], "w": 3}, {"k": "cards", "items": ["718", "412", "405"], "w": 3}],
+  "pic": {"first": true, "see": []}
  },
  "youdo-1": {
   "asks": {"n": 4, "3": "Which is less: 670 or 607? Where does 760 go?"},
@@ -168,21 +168,26 @@
   "answer": "The order is 156, 165, 516, 561."
  },
  "youdo-3": {
-  "asks": {"n": 4, "2": "Which two numbers have the same hundreds? What do we compare next?"},
-  "goal": "We find: 384, 438 and 348 in order, greatest first.",
+  "asks": {"n": 3, "1": "152 and 125 both have 1 hundred. Which number is less?"},
+  "goal": "We find: the 3 numbers in order from smallest to greatest.",
   "steps": [
-   "Line up the digits. Start at the left.",
-   "Compare the hundreds: 3, 4 and 3.",
-   "384 and 348 have the same hundreds. Compare the tens: 8 and 4.",
-   "So the order is 438, 384, 348."
+   "152 has 1 hundred, 125 has 1 and 215 has 2. 215 is the greatest.",
+   "152 has 5 tens. 125 has 2 tens. 125 is less than 152.",
+   "So smallest first: 125, 152, 215."
   ],
-  "why": "Start at the left. When the digits are the same, go to the next column.",
+  "why": "The greatest place decides first. Same digit? The next place decides.",
   "say": [
-   "Line up the digits.",
-   "Start at the left.",
-   "Same digits? Go to the next column."
+   "Start at the greatest place.",
+   "Same digit? Move to the next place.",
+   "Smallest first."
   ],
-  "answer": "The order is 438, 384, 348."
+  "answer": "From smallest to greatest: 125, 152, 215.",
+  "pic": {"fp": "vo6qhi", "make": [["Build the 3 numbers with flats, rods and cubes.", {"k": "gk", "p": [["row", ["b10", 1, 5, 2, {"lab": "152"}], {"gap": 10}], ["row", ["b10", 1, 2, 5, {"lab": "125"}], {"gap": 10}], ["row", ["b10", 2, 1, 5, {"lab": "215"}], {"gap": 10}]]}], ["Look at the flats. Flats are hundreds. Which 2 numbers have the same flats?", {"k": "gk", "p": [["row", ["b10", 1, 5, 2, {"lab": "152"}], {"gap": 10}], ["row", ["b10", 1, 2, 5, {"lab": "125"}], {"gap": 10}], ["row", ["b10", 2, 1, 5, {"lab": "215"}], {"gap": 10}]]}], ["152 and 125 have the same flats. Put them together. Which one has fewer rods?", {"k": "gk", "p": [["row", ["b10", 1, 5, 2, {"lab": "152"}], {"gap": 10}], ["row", ["b10", 1, 2, 5, {"lab": "125"}], {"gap": 10}]]}], ["Now write each number on a card. Put the smallest number first.", [{"k": "cards", "items": ["152", "125", "215"]}, {"k": "cards", "items": ["?", "?", "?"]}]]], "see": [["Look at the chart. Point to each number: 152, 125, 215.", {"k": "own"}], ["Look at the hundreds first. How many hundreds does each number have?", [{"k": "own", "marks": [["path", "M34,33 H206 V159 H34 Z", "r"]], "h": 170}, {"k": "pv", "cols": "H T O", "rows": [["152", "???"], ["125", "???"], ["215", "???"]], "hl": ["H"]}]], ["The hundreds are 1, 1 and 2. 152 and 125 have the same hundreds.", [{"k": "own", "marks": [["path", "M34,33 H206 V159 H34 Z", "r"]], "h": 170}, {"k": "pv", "cols": "H T O", "rows": [["152", "1??"], ["125", "1??"], ["215", "2??"]], "hl": ["H"]}]], ["Now compare 152 and 125. How many tens does each one have?", [{"k": "own", "marks": [["path", "M206,33 H378 V159 H206 Z", "r"]], "h": 170}, {"k": "pv", "cols": "H T O", "rows": [["152", "1??"], ["125", "1??"]], "hl": ["T"]}]], ["152 has 5 tens. 125 has 2 tens.", [{"k": "own", "marks": [["path", "M206,33 H378 V159 H206 Z", "r"]], "h": 170}, {"k": "pv", "cols": "H T O", "rows": [["152", "15?"], ["125", "12?"]], "hl": ["T"]}]], ["So write the smallest number first. Then write the next two.", [{"k": "own", "h": 170}, {"k": "cards", "items": ["?", "?", "?"]}]]]},
+  "fill": [
+   "125",
+   "152",
+   "215"
+  ]
  },
  "youdo-5": {
   "asks": {"n": 5, "2": "Look at the tens. Is 499 greater or less than 450?"},
@@ -392,38 +397,21 @@
   "note": "The card's number list runs together in the lesson text; read with the key and guide."
  },
  "youdo-0": {
-  "asks": {"n": 3, "1": "152 and 125 both have 1 hundred. Which number is less?"},
-  "goal": "We find: the 3 numbers in order from smallest to greatest.",
+  "asks": {"n": 4, "2": "Which two numbers have the same hundreds? What do we compare next?"},
+  "goal": "We find: 384, 438 and 348 in order, greatest first.",
   "steps": [
-   "152 has 1 hundred, 125 has 1 and 215 has 2. 215 is the greatest.",
-   "152 has 5 tens. 125 has 2 tens. 125 is less than 152.",
-   "So smallest first: 125, 152, 215."
+   "Line up the digits. Start at the left.",
+   "Compare the hundreds: 3, 4 and 3.",
+   "384 and 348 have the same hundreds. Compare the tens: 8 and 4.",
+   "So the order is 438, 384, 348."
   ],
-  "why": "The greatest place decides first. Same digit? The next place decides.",
+  "why": "Start at the left. When the digits are the same, go to the next column.",
   "say": [
-   "Start at the greatest place.",
-   "Same digit? Move to the next place.",
-   "Smallest first."
+   "Line up the digits.",
+   "Start at the left.",
+   "Same digits? Go to the next column."
   ],
-  "answer": "From smallest to greatest: 125, 152, 215.",
-  "pic": {
-   "fp": "vo6qhi",
-   "make": [
-    ["Build the 3 numbers with flats, rods and cubes.", {"k": "gk", "p": [["row", ["b10", 1, 5, 2, {"lab": "152"}], {"gap": 10}], ["row", ["b10", 1, 2, 5, {"lab": "125"}], {"gap": 10}], ["row", ["b10", 2, 1, 5, {"lab": "215"}], {"gap": 10}]]}],
-    ["Look at the flats. Flats are hundreds. Which 2 numbers have the same flats?", {"k": "gk", "p": [["row", ["b10", 1, 5, 2, {"lab": "152"}], {"gap": 10}], ["row", ["b10", 1, 2, 5, {"lab": "125"}], {"gap": 10}], ["row", ["b10", 2, 1, 5, {"lab": "215"}], {"gap": 10}]]}],
-    ["152 and 125 have the same flats. Put them together. Which one has fewer rods?", {"k": "gk", "p": [["row", ["b10", 1, 5, 2, {"lab": "152"}], {"gap": 10}], ["row", ["b10", 1, 2, 5, {"lab": "125"}], {"gap": 10}]]}],
-    ["Now write each number on a card. Put the smallest number first.", [{"k": "cards", "items": ["152", "125", "215"]}, {"k": "cards", "items": ["?", "?", "?"]}]]
-   ],
-   "see": [
-    ["Look at the chart. Point to each number: 152, 125, 215.", {"k": "own"}],
-    ["Look at the hundreds first. How many hundreds does each number have?", [{"k": "own", "marks": [["path", "M34,33 H206 V159 H34 Z", "r"]], "h": 170}, {"k": "pv", "cols": "H T O", "rows": [["152", "???"], ["125", "???"], ["215", "???"]], "hl": ["H"]}]],
-    ["The hundreds are 1, 1 and 2. 152 and 125 have the same hundreds.", [{"k": "own", "marks": [["path", "M34,33 H206 V159 H34 Z", "r"]], "h": 170}, {"k": "pv", "cols": "H T O", "rows": [["152", "1??"], ["125", "1??"], ["215", "2??"]], "hl": ["H"]}]],
-    ["Now compare 152 and 125. How many tens does each one have?", [{"k": "own", "marks": [["path", "M206,33 H378 V159 H206 Z", "r"]], "h": 170}, {"k": "pv", "cols": "H T O", "rows": [["152", "1??"], ["125", "1??"]], "hl": ["T"]}]],
-    ["152 has 5 tens. 125 has 2 tens.", [{"k": "own", "marks": [["path", "M206,33 H378 V159 H206 Z", "r"]], "h": 170}, {"k": "pv", "cols": "H T O", "rows": [["152", "15?"], ["125", "12?"]], "hl": ["T"]}]],
-    ["So write the smallest number first. Then write the next two.", [{"k": "own", "h": 170}, {"k": "cards", "items": ["?", "?", "?"]}]]
-   ]
-  },
-  "fill": ["125", "152", "215"]
+  "answer": "The order is 438, 384, 348."
  },
  "youdo-4": {
   "asks": {"n": 3, "1": "250 and 205 have the same hundreds. What are their tens?"},

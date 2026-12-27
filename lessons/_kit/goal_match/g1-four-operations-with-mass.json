@@ -1,0 +1,406 @@
+{
+ "id": "G1_Four_operations_with_mass",
+ "module": "g1_four_operations_with_mass",
+ "gap": "The Exit added 2 times and never asked students to subtract. You Do had no subtraction. We Do 3 shared a mass, which is not the goal.",
+ "swap": [
+  [
+   "youdo-0",
+   "youdo-1"
+  ]
+ ],
+ "new": {
+  "exit-1": {
+   "item": "dict(wide=True, prompt=\"The rice is 70 kg. The flour is 30 kg. How much heavier is the rice?\", svg=sacks([\"rice 70 kg\", \"flour 30 kg\"], w=190, fs=28, gap=60), work=fr(\"{B} kg\"), a=\"40 kg\")",
+   "g": {
+    "intro": "In this problem we find how much heavier.",
+    "teach": "How much heavier is the gap between the 2 masses. We subtract: 70 − 30 = 40 kg.",
+    "how": [
+     "Read it two times. Class echo: teacher reads, class says it back.",
+     "Draw 2 bars: 70 and 30.",
+     "Subtract: 70 − 30 = 40.",
+     "Write kg."
+    ],
+    "say": "How much heavier? / I *subtract*. | 70 − 30 = [40]. / The rice is [40] kg heavier.",
+    "tier": "First 7 − 3 = 4. Then 7 tens − 3 tens.",
+    "watch": "Writing 100 (added). Response: “How much heavier: find the gap.”",
+    "concrete": [
+     "Use cubes. 1 cube stands for 10 kg.",
+     "Make a tower of 7 cubes and a tower of 3 cubes.",
+     "Stand them side by side. Count the extra cubes in 10s."
+    ],
+    "visual": [
+     "Draw 2 bars, one under the other.",
+     "Circle the gap.",
+     "Write 70 − 30 = 40."
+    ],
+    "words": "How much heavier is the gap between the bars: 40 kg.",
+    "best": [
+     {
+      "k": "barmodel",
+      "mode": "compare",
+      "bars": [
+       {
+        "label": "rice",
+        "value": 70
+       },
+       {
+        "label": "flour",
+        "value": 30
+       }
+      ],
+      "diff": "?"
+     },
+     {
+      "k": "base10",
+      "a": 70,
+      "b": 30,
+      "op": "show"
+     },
+     {
+      "k": "numberline",
+      "from": 30,
+      "to": 70,
+      "step": 10,
+      "labels": "all",
+      "jumps": [
+       [
+        30,
+        70,
+        "+40"
+       ]
+      ]
+     }
+    ]
+   },
+   "steps": {
+    "goal": "We find: how much heavier the rice is than the flour.",
+    "steps": [
+     "Draw 2 bars from the same start: 70 kg and 30 kg.",
+     "How much heavier? Find the gap.",
+     "Think in tens: 7 tens − 3 tens = 4 tens.",
+     "So 70 kg − 30 kg = 40 kg."
+    ],
+    "why": "The gap is the extra part, so we subtract.",
+    "say": [
+     "How much heavier? Subtract.",
+     "70 − 30 = 40.",
+     "The rice is 40 kg heavier."
+    ],
+    "answer": "70 kg − 30 kg = 40 kg. The rice is 40 kg heavier.",
+    "keep": [
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "parts": [
+         [
+          70,
+          "70 kg",
+          "r"
+         ]
+        ],
+        "lab": "rice"
+       },
+       {
+        "parts": [
+         [
+          30,
+          "30 kg",
+          "b"
+         ]
+        ],
+        "lab": "flour"
+       }
+      ]
+     },
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "parts": [
+         [
+          70,
+          "70 kg",
+          "r"
+         ]
+        ],
+        "lab": "rice"
+       },
+       {
+        "parts": [
+         [
+          30,
+          "30 kg",
+          "b"
+         ],
+         [
+          40,
+          "?",
+          "y",
+          "d"
+         ]
+        ],
+        "lab": "flour"
+       }
+      ]
+     },
+     {
+      "k": "gk",
+      "p": [
+       [
+        "b10",
+        0,
+        7,
+        0,
+        {
+         "x": [
+          0,
+          3,
+          0
+         ],
+         "lab": "7 tens − 3 tens = 4 tens"
+        }
+       ]
+      ]
+     },
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "parts": [
+         [
+          70,
+          "70 kg",
+          "r"
+         ]
+        ],
+        "lab": "rice"
+       },
+       {
+        "parts": [
+         [
+          30,
+          "30 kg",
+          "b"
+         ],
+         [
+          40,
+          "40 kg",
+          "y"
+         ]
+        ],
+        "lab": "flour"
+       }
+      ]
+     }
+    ]
+   },
+   "g3": {
+    "say": "Show me what you learned today on your own.",
+    "ask": "Do we add or subtract?",
+    "right": "1: 90 g · 2: 40 kg",
+    "mistake": "Writes 100 kg: adds to find how much heavier."
+   },
+   "line": "Subtracts to find how much heavier.",
+   "materials": "7 and 3 cubes (1 cube is 10 kg)"
+  },
+  "wedo-2": {
+   "item": "dict(prompt=\"The rice is 80 kg. The dates are 20 kg. How much heavier is the rice?\", svg=sacks([\"rice 80 kg\", \"dates 20 kg\"], w=190, fs=28, gap=60), work=AN(fr(\"{B} kg − {B} kg = {B} kg\"), \"80\", \"20\", \"60\"), a=\"80 − 20 = 60; 60 kg\")",
+   "g": {
+    "intro": "In this problem we find how much heavier.",
+    "teach": "How much heavier is the gap between the 2 masses. We subtract: 80 − 20 = 60 kg.",
+    "how": [
+     "Read it two times. Class echo: teacher reads, class says it back.",
+     "Draw 2 bars: 80 and 20.",
+     "Subtract: 80 − 20 = 60.",
+     "Write kg."
+    ],
+    "say": "How much heavier? / I *subtract*. | 80 − 20 = [60]. / The rice is [60] kg heavier.",
+    "tier": "First 8 − 2 = 6. Then 8 tens − 2 tens.",
+    "watch": "Writing 100 (added). Response: “How much heavier: find the gap.”",
+    "concrete": [
+     "Use cubes. 1 cube stands for 10 kg.",
+     "Make a tower of 8 cubes and a tower of 2 cubes.",
+     "Stand them side by side. Count the extra cubes in 10s."
+    ],
+    "visual": [
+     "Draw 2 bars, one under the other.",
+     "Circle the gap.",
+     "Write 80 − 20 = 60."
+    ],
+    "words": "How much heavier is the gap between the bars: 60 kg.",
+    "best": [
+     {
+      "k": "barmodel",
+      "mode": "compare",
+      "bars": [
+       {
+        "label": "rice",
+        "value": 80
+       },
+       {
+        "label": "dates",
+        "value": 20
+       }
+      ],
+      "diff": "?"
+     },
+     {
+      "k": "base10",
+      "a": 80,
+      "b": 20,
+      "op": "show"
+     },
+     {
+      "k": "numberline",
+      "from": 20,
+      "to": 80,
+      "step": 10,
+      "labels": "all",
+      "jumps": [
+       [
+        20,
+        80,
+        "+60"
+       ]
+      ]
+     }
+    ]
+   },
+   "steps": {
+    "goal": "We find: how much heavier the rice is than the dates.",
+    "steps": [
+     "Draw 2 bars from the same start: 80 kg and 20 kg.",
+     "How much heavier? Find the gap.",
+     "Think in tens: 8 tens − 2 tens = 6 tens.",
+     "So 80 kg − 20 kg = 60 kg."
+    ],
+    "why": "The gap is the extra part, so we subtract.",
+    "say": [
+     "How much heavier? Subtract.",
+     "80 − 20 = 60.",
+     "The rice is 60 kg heavier."
+    ],
+    "answer": "80 kg − 20 kg = 60 kg. The rice is 60 kg heavier.",
+    "keep": [
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "parts": [
+         [
+          80,
+          "80 kg",
+          "r"
+         ]
+        ],
+        "lab": "rice"
+       },
+       {
+        "parts": [
+         [
+          20,
+          "20 kg",
+          "b"
+         ]
+        ],
+        "lab": "dates"
+       }
+      ]
+     },
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "parts": [
+         [
+          80,
+          "80 kg",
+          "r"
+         ]
+        ],
+        "lab": "rice"
+       },
+       {
+        "parts": [
+         [
+          20,
+          "20 kg",
+          "b"
+         ],
+         [
+          60,
+          "?",
+          "y",
+          "d"
+         ]
+        ],
+        "lab": "dates"
+       }
+      ]
+     },
+     {
+      "k": "gk",
+      "p": [
+       [
+        "b10",
+        0,
+        8,
+        0,
+        {
+         "x": [
+          0,
+          2,
+          0
+         ],
+         "lab": "8 tens − 2 tens = 6 tens"
+        }
+       ]
+      ]
+     },
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "parts": [
+         [
+          80,
+          "80 kg",
+          "r"
+         ]
+        ],
+        "lab": "rice"
+       },
+       {
+        "parts": [
+         [
+          20,
+          "20 kg",
+          "b"
+         ],
+         [
+          60,
+          "60 kg",
+          "y"
+         ]
+        ],
+        "lab": "dates"
+       }
+      ]
+     }
+    ],
+    "pic": {
+     "first": true,
+     "see": []
+    }
+   },
+   "g3": {
+    "say": "How much heavier? I find the gap. I subtract.",
+    "ask": "Do we add or subtract?",
+    "right": "80 − 20 = 60 kg",
+    "mistake": "Writes 100 kg: adds to find how much heavier."
+   },
+   "materials": "8 and 2 cubes (1 cube is 10 kg)"
+  }
+ }
+}

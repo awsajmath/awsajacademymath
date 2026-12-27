@@ -100,7 +100,7 @@ def load(names):
     D = {}; err = []
     for n in names:
         for slug, q in importlib.import_module(n).D.items():
-            if slug in D: err.append(f'{slug}: in two word files')
+            if slug in D and not n.startswith('new_'): err.append(f'{slug}: in two word files')    # new_*.py: an exit ticket that changed, instead of its old words
             D[slug] = q
     return D, err
 
@@ -114,7 +114,7 @@ def files(D):
 
 if __name__ == '__main__':
     some = [a.replace('.py', '') for a in sys.argv[1:] if a[0] != '-']
-    D, err = load(some or sorted(os.path.basename(p)[:-3] for p in glob.glob(os.path.join(HERE, 'words', '*.py'))))
+    D, err = load(some or sorted((os.path.basename(p)[:-3] for p in glob.glob(os.path.join(HERE, 'words', '*.py'))), key=lambda n: (n.startswith('new_'), n)))
     err += check(D); fs = files(D); out = '/tmp/exit-corrections/' + '+'.join(some) if some else OUT; os.makedirs(out, exist_ok=True)
     for n, t in fs.items():
         p = os.path.join(out, n)

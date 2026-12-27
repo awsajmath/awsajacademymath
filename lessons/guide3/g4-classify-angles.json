@@ -175,10 +175,10 @@
   {
    "n": 20,
    "say": "Work alone and show me what you learned today.",
-   "ask": "Which shapes have an obtuse angle?",
+   "ask": "What is the name of angle A? Of angle B?",
    "look_for": {
-    "right": "B, D, F and H (hexagon, parallelogram, obtuse triangle, pentagon)",
-    "mistake": "Misses the obtuse angle in a triangle, or picks a rectangle."
+    "right": "A: obtuse · B: reflex",
+    "mistake": "B: writes obtuse: looks at the side with no red mark."
    }
   },
   {

@@ -23,7 +23,7 @@
    "n": 1,
    "prompt": "Find the missing numbers.",
    "kind": "text",
-   "answer_line": "10 × 5 = ___\n___ × 5 = 15",
+   "answer_line": "10 × 5 = ⟦50⟧\n⟦12⟧ × 5 = 60",
    "read_aloud": "Say: \"Find the missing numbers.\"",
    "ccss": "2.NBT.A.2, 2.OA.C.4",
    "source_lesson": {
@@ -31,13 +31,13 @@
     "url": "lessons/g1-the-5-times-table/",
     "problem": "Exit 1"
    },
-   "answer": "50 · 3",
-   "answer_full": "50 · 3",
-   "work": "<p class=\"frame\">10 × 5 = <span class=\"box\"></span></p><p class=\"frame\"><span class=\"box\"></span> × 5 = 15</p>",
+   "answer": "50 · 12",
+   "answer_full": "50 · 12",
+   "work": "<p class=\"frame\">10 × 5 = <span class=\"box\" data-an=\"50\"></span></p><p class=\"frame\"><span class=\"box\" data-an=\"12\"></span> × 5 = 60</p>",
    "teacher": {
-    "introduce": "In this problem we find missing numbers.",
-    "ell": "Read aloud.",
-    "tier2": "Read aloud; allow a 5s number line."
+    "introduce": "In this problem we find 2 missing numbers.",
+    "ell": "Students say: “I *count in 5s*. | 10 × 5 = [50]. / [12] × 5 = 60.”",
+    "tier2": "Give a number line in 5s to 60."
    }
   },
   {

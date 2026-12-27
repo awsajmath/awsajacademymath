@@ -1,0 +1,149 @@
+{
+ "id": "G4_Use_known_facts_to_add_and_subtract_decimals_within_1",
+ "module": "g4_use_known_facts_to_add_and_subtract_decimals_within_1",
+ "gap": "The goal is to add and subtract. The Exit asked only to add. We Do 4 needs an exchange that no I Do showed.",
+ "swap": [
+  [
+   "ido-1",
+   "wedo-3"
+  ]
+ ],
+ "new": {
+  "exit-0": {
+   "item": "dict(wide=True, prompt=\"I know 52 + 37 = 89 and 86 − 32 = 54. Use them.\", work=AN(frs(\"0.52 + 0.37 = {B}\", \"0.86 − 0.32 = {B}\"), \"0.89\", \"0.54\"), a=\"0.89; 0.54\")",
+   "g": {
+    "intro": "In this problem we use 2 facts we know. One adds. One subtracts.",
+    "teach": "The numbers are hundredths. 52 hundredths + 37 hundredths = 89 hundredths. The digits stay the same.",
+    "how": [
+     "Read the sign: + or −.",
+     "Find the fact with the same digits.",
+     "Write the answer in hundredths: 0.89 and 0.54."
+    ],
+    "say": "*Same digits*, same places. | 0.52 + 0.37 = [0.89]. | 0.86 − 0.32 = [0.54].",
+    "tier": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+    "watch": "Writing 8.9 or 5.4. Response: “How many hundredths? Is it more than 1 whole?”",
+    "concrete": [
+     "Cover 52 squares of a hundred square, then 37 more: 89 hundredths.",
+     "Cover 86 squares. Take away 32: 54 hundredths are left."
+    ],
+    "visual": [
+     "Shade 52 squares and 37 squares in 2 colors. Count: 89.",
+     "Shade 86 squares. Cross out 32. Count what is left: 54."
+    ],
+    "words": "52 + 37 = 89, so 52 hundredths + 37 hundredths = 89 hundredths.",
+    "best": [
+     {
+      "k": "decimalgrid",
+      "grid": 100,
+      "shaded": 52,
+      "shaded2": 37
+     },
+     {
+      "k": "numberline",
+      "from": 54,
+      "to": 86,
+      "open": true,
+      "jumps": [
+       [
+        86,
+        54,
+        "−32"
+       ]
+      ]
+     },
+     {
+      "k": "barmodel",
+      "mode": "partwhole",
+      "whole": "?",
+      "parts": [
+       52,
+       37
+      ],
+      "answer": 89
+     }
+    ]
+   },
+   "g3": {
+    "say": "Do the exit ticket on your own.",
+    "ask": "Which fact helps you add? Which fact helps you subtract?",
+    "right": "0.89; 0.54",
+    "mistake": "Writes 8.9: puts the point after the 8, not before it."
+   },
+   "steps": {
+    "goal": "We find: 0.52 + 0.37 and 0.86 − 0.32.",
+    "steps": [
+     "0.52 is 52 hundredths. 0.37 is 37 hundredths.",
+     "I know 52 + 37 = 89. So 0.52 + 0.37 = 0.89.",
+     "0.86 is 86 hundredths. Take away 32 hundredths.",
+     "I know 86 − 32 = 54. So 0.86 − 0.32 = 0.54."
+    ],
+    "why": "All the numbers are hundredths, so the facts for whole numbers work.",
+    "say": [
+     "52 + 37 = 89.",
+     "0.52 + 0.37 = 0.89.",
+     "0.86 − 0.32 = 0.54."
+    ],
+    "answer": "0.52 + 0.37 = 0.89 and 0.86 − 0.32 = 0.54.",
+    "keep": [
+     {
+      "k": "sq100",
+      "n": [
+       52,
+       37
+      ],
+      "names": [
+       "0.52",
+       "0.37"
+      ]
+     },
+     [
+      {
+       "k": "sq100",
+       "n": 52,
+       "n2": 37,
+       "h": 210
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "52 + 37 = 89",
+        "0.52 + 0.37 = 0.89"
+       ]
+      }
+     ],
+     {
+      "k": "sq100",
+      "n": [
+       86,
+       32
+      ],
+      "names": [
+       "0.86",
+       "take away 0.32"
+      ]
+     },
+     [
+      {
+       "k": "sq100",
+       "n": 54,
+       "h": 210
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "86 − 32 = 54",
+        "0.86 − 0.32 = 0.54"
+       ]
+      }
+     ]
+    ],
+    "pic": {
+     "first": true,
+     "see": []
+    }
+   },
+   "line": "Uses a fact to add and a fact to subtract hundredths.",
+   "materials": "1 hundred square, counters in 2 colors"
+  }
+ }
+}

@@ -1,0 +1,370 @@
+{
+ "id": "G3_Perimeter_on_a_grid",
+ "module": "g3_perimeter_on_a_grid",
+ "gap": "The Exit asks only for a rectangle. The goal is any shape on a grid, and I Do 3 shows a shape with 6 sides.",
+ "swap": [
+  [
+   "youdo-0",
+   "youdo-4"
+  ]
+ ],
+ "new": {
+  "exit-0": {
+   "item": "dict(wide=True, prompt=\"Each square is 1 cm. Find the perimeter of the shape.\", svg=pgrid(rect_cells(2, 4) | rect_cells(6, 2, 0, 2), s=40), work=AN(fr(\"Perimeter = {B} cm\"), \"20\"), a=\"2 + 2 + 4 + 2 + 6 + 4 = 20 cm\")",
+   "g": {
+    "intro": "In this problem we find the perimeter of a shape with 6 sides.",
+    "teach": "Count along the edge. Add all 6 sides: 2 + 2 + 4 + 2 + 6 + 4 = 20 cm.",
+    "how": [
+     "Put a dot at a corner.",
+     "Count the length of each side.",
+     "Add all 6 sides."
+    ],
+    "say": "I add *all 6* sides. | 2 + 2 + 4 + 2 + 6 + 4 / = [20] cm.",
+    "tier": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+    "watch": "Writing 16 (counts the squares inside) or missing a short side. Note it; do not correct now.",
+    "concrete": [
+     "Build the shape with 16 square tiles.",
+     "Lay a string around the edge.",
+     "Measure the string: 20 squares long."
+    ],
+    "visual": [
+     "Put a dot at a start corner.",
+     "Write the length on each side.",
+     "Check off each side as you add it."
+    ],
+    "words": "How many sides? Add every side once.",
+    "best": [
+     {
+      "k": "perimeter",
+      "sides": [
+       2,
+       2,
+       4,
+       2,
+       6,
+       4
+      ],
+      "show": "perimeter",
+      "units": "cm",
+      "walk": true
+     },
+     {
+      "k": "grid",
+      "cols": 8,
+      "rows": 6
+     },
+     {
+      "k": "geoboard",
+      "size": 7,
+      "shapes": [
+       [
+        [
+         0,
+         0
+        ],
+        [
+         6,
+         0
+        ],
+        [
+         6,
+         2
+        ],
+        [
+         2,
+         2
+        ],
+        [
+         2,
+         4
+        ],
+        [
+         0,
+         4
+        ]
+       ]
+      ],
+      "show": [
+       "perimeter"
+      ]
+     }
+    ]
+   },
+   "g3": {
+    "say": "Do the exit ticket on your own.",
+    "ask": "How many sides does the shape have?",
+    "right": "2 + 2 + 4 + 2 + 6 + 4 = 20 cm",
+    "mistake": "Writes 16 cm: counts the squares inside."
+   },
+   "steps": {
+    "goal": "We find: the perimeter of the shape.",
+    "steps": [
+     "Count the square sides on each side: 2, 2, 4, 2, 6, 4.",
+     "Check off each side as you add it: 2 + 2 = 4. 4 + 4 = 8.",
+     "Keep going: 8 + 2 = 10. 10 + 6 = 16.",
+     "So 16 + 4 = 20. The perimeter is 20 cm."
+    ],
+    "why": "Each square side is 1 cm. We count the edge, not the squares inside.",
+    "say": [
+     "Count the edge, not inside.",
+     "Add each side once.",
+     "The perimeter is 20 cm."
+    ],
+    "answer": "The perimeter is 20 cm.",
+    "keep": [
+     {
+      "k": "own",
+      "marks": [
+       [
+        "t",
+        86,
+        34,
+        "2",
+        "r",
+        28
+       ],
+       [
+        "t",
+        144,
+        94,
+        "2",
+        "r",
+        28
+       ],
+       [
+        "t",
+        206,
+        114,
+        "4",
+        "r",
+        28
+       ],
+       [
+        "t",
+        304,
+        174,
+        "2",
+        "r",
+        28
+       ],
+       [
+        "t",
+        166,
+        234,
+        "6",
+        "r",
+        28
+       ],
+       [
+        "t",
+        28,
+        136,
+        "4",
+        "r",
+        28
+       ]
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "t",
+        86,
+        34,
+        "2",
+        "r",
+        28
+       ],
+       [
+        "t",
+        144,
+        94,
+        "2",
+        "r",
+        28
+       ],
+       [
+        "t",
+        206,
+        114,
+        "4",
+        "r",
+        28
+       ],
+       [
+        "t",
+        304,
+        174,
+        "2",
+        "r",
+        28
+       ],
+       [
+        "t",
+        166,
+        234,
+        "6",
+        "r",
+        28
+       ],
+       [
+        "t",
+        28,
+        136,
+        "4",
+        "r",
+        28
+       ],
+       [
+        "path",
+        "M46 46 L126 46 L126 126 L286 126",
+        "r"
+       ],
+       [
+        "dot",
+        46,
+        46,
+        "r"
+       ]
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "t",
+        86,
+        34,
+        "2",
+        "r",
+        28
+       ],
+       [
+        "t",
+        144,
+        94,
+        "2",
+        "r",
+        28
+       ],
+       [
+        "t",
+        206,
+        114,
+        "4",
+        "r",
+        28
+       ],
+       [
+        "t",
+        304,
+        174,
+        "2",
+        "r",
+        28
+       ],
+       [
+        "t",
+        166,
+        234,
+        "6",
+        "r",
+        28
+       ],
+       [
+        "t",
+        28,
+        136,
+        "4",
+        "r",
+        28
+       ],
+       [
+        "path",
+        "M46 46 L126 46 L126 126 L286 126 L286 206 L46 206",
+        "r"
+       ],
+       [
+        "dot",
+        46,
+        46,
+        "r"
+       ]
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "t",
+        86,
+        34,
+        "2",
+        "r",
+        28
+       ],
+       [
+        "t",
+        144,
+        94,
+        "2",
+        "r",
+        28
+       ],
+       [
+        "t",
+        206,
+        114,
+        "4",
+        "r",
+        28
+       ],
+       [
+        "t",
+        304,
+        174,
+        "2",
+        "r",
+        28
+       ],
+       [
+        "t",
+        166,
+        234,
+        "6",
+        "r",
+        28
+       ],
+       [
+        "t",
+        28,
+        136,
+        "4",
+        "r",
+        28
+       ],
+       [
+        "path",
+        "M46 46 L126 46 L126 126 L286 126 L286 206 L46 206 L46 46",
+        "r"
+       ],
+       [
+        "dot",
+        46,
+        46,
+        "r"
+       ]
+      ]
+     }
+    ],
+    "pic": {
+     "first": true,
+     "see": []
+    }
+   },
+   "line": "Adds all 6 sides, with the unit.",
+   "materials": "square tiles, string"
+  }
+ }
+}

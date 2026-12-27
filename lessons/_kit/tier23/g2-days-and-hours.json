@@ -29,6 +29,9 @@
   "aed0820a70": "Choice of 2: show 7 a.m. and 7 p.m. on the day line. Ask, can we tell which?",
   "e36a8831c6": "Give the first step: 2 days = 48 hours is written. Student adds 24.",
   "e3e7ad593b": "Give the first number. The student finds the rest, then tries a different first number.",
-  "fc8c74cc4a": "Show 2 answers: 1 that works and 1 that does not. Ask, which one works? Then find 1 more."
+  "fc8c74cc4a": "Show 2 answers: 1 that works and 1 that does not. Ask, which one works? Then find 1 more.",
+  "4e00ea8fec": "Give 24 + 24. The student adds, then compares 50 and 48.",
+  "56e19a6820": "Do 48 hours first: 24 + 24 = 48. That is 2 days.",
+  "898ead38f1": "Do 48 hours first: 24, 48. That is 2 days."
  }
 }

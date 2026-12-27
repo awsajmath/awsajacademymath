@@ -213,21 +213,23 @@
   "answer": "The total is QR 2 and 66 dh."
  },
  "wedo-2": {
-  "asks": {"n": 4, "1": "How many more is 15 than 10?"},
-  "goal": "We find: the missing note.",
+  "asks": {"n": 3, "1": "How many dirhams do the coins make?"},
+  "goal": "We find: how much money in all.",
   "steps": [
-   "Look at the riyals: QR 10 + ? = QR 15.",
-   "Count on from 10 to 15: 5.",
-   "The 50 dh stays 50 dh.",
-   "So the missing note is QR 5."
+   "Count on the notes: QR 10, QR 20, QR 25.",
+   "Count on the coins: 25, 35, 40 dh.",
+   "So the total is QR 25 and 40 dh."
   ],
-  "why": "QR 10 + QR 5 + 50 dh = QR 15 and 50 dh.",
+  "why": "The notes make QR 25 and the coins make 40 dh.",
   "say": [
-   "Look at the riyals.",
-   "10 and 5 make 15.",
-   "The note is QR 5."
+   "Notes first.",
+   "The notes make QR 25.",
+   "The coins make 40 dh.",
+   "It is QR 25 and 40 dh."
   ],
-  "answer": "The missing note is QR 5."
+  "answer": "The total is QR 25 and 40 dh.",
+  "keep": [{"k": "gk", "p": [["row", ["mon", ["n10"], {"lab": "QR 10"}], ["mon", ["n10"], {"lab": "QR 20"}], ["mon", ["n5"], {"lab": "QR 25"}], {"gap": 24}]]}, {"k": "gk", "p": [["row", ["mon", ["c25"], {"lab": "25"}], ["mon", ["c10"], {"lab": "35"}], ["mon", ["c5"], {"lab": "40"}], {"gap": 24}]]}, {"k": "gk", "p": [["row", ["mon", ["n10", "n10", "n5"], {"lab": "QR 25"}], ["mon", ["c25", "c10", "c5"], {"lab": "40 dh"}], {"gap": 40}], ["eq", "{b:QR 25} and {b:40 dh}", 36]]}],
+  "pic": {"first": true, "see": []}
  },
  "wedo-3": {
   "asks": {"n": 4, "2": "Are riyals and dirhams the same unit?"},

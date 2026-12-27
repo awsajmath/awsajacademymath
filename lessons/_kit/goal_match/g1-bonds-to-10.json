@@ -1,0 +1,343 @@
+{
+ "id": "G1_Bonds_to_10",
+ "module": "g1_bonds_to_10",
+ "gap": "No I Do showed 10 = □ + □, which the Exit asks. We Do 4 was subtraction in columns, which is not the goal.",
+ "new": {
+  "ido-1": {
+   "item": "dict(OLD, work=AN(frs(\"10 + 0 = 10\", \"9 + {S} = 10\", \"8 + {S} = 10\", \"10 = {S} + 3\"), \"1\", \"2\", \"7\"), a=\"1, 2, 7 (10 = 7 + 3)\", notes=\"Take 1 red away, add 1 yellow each time. The last one starts with 10: 10 is the whole. 7 and 3 make 10.\")",
+   "g": {
+    "intro": "In this problem we find the bonds to 10 in order.",
+    "teach": "One part goes down 1. The other goes up 1. The whole stays 10. It can also be first: 10 = 7 + 3.",
+    "how": [
+     "Start: 10 + 0.",
+     "Change 1 red to yellow: 9 + 1.",
+     "Again: 8 + 2, then 7 + 3.",
+     "The last one starts with 10. Write 7."
+    ],
+    "say": "One part goes down 1. / The other goes up 1. / The *whole stays* 10. | 9 + [1] = 10. / 8 + [2] = 10. / 10 = [7] + 3.",
+    "tier": "Say 10 + 0 and 9 + 1 only. Ask, what changed? Then 8 + 2.",
+    "watch": "Writing 13 for 10 = □ + 3. Response: “10 is the whole. What goes with 3?”",
+    "concrete": [
+     "Fill a ten frame with 10 red counters.",
+     "Exchange 1 red for 1 yellow: 9 and 1.",
+     "Do it again: 8 and 2, then 7 and 3."
+    ],
+    "visual": [
+     "Draw a ten frame with 10 dots.",
+     "Color 1 dot yellow: 9 and 1.",
+     "Color 1 more: 8 and 2. Then 7 and 3."
+    ],
+    "words": "One part goes down 1. The other goes up 1. 10 is always the whole.",
+    "best": [
+     {
+      "k": "tenframe",
+      "count": 10
+     },
+     {
+      "k": "partwhole",
+      "whole": 10,
+      "parts": [
+       7,
+       3
+      ]
+     },
+     {
+      "k": "partmat",
+      "whole": 10,
+      "parts": [
+       7,
+       3
+      ],
+      "start": "whole"
+     }
+    ]
+   },
+   "g3": {
+    "say": "I change 1 red to yellow each time. The whole stays 10.",
+    "ask": "What goes with 3 to make 10?",
+    "right": "1, 2, 7",
+    "mistake": "Writes 13 for 10 = □ + 3: adds 10 and 3."
+   },
+   "steps": {
+    "goal": "We find: the bonds to 10, starting at 10 + 0.",
+    "steps": [
+     "Start: 10 + 0 = 10.",
+     "Change 1 red to yellow: 9 + 1 = 10.",
+     "Change 1 more: 8 + 2 = 10.",
+     "Change 1 more: 7 red and 3 yellow. 10 is first here.",
+     "So the missing numbers are 1, 2 and 7."
+    ],
+    "why": "One part goes down 1. The other goes up 1. The whole stays 10.",
+    "say": [
+     "One part goes down 1.",
+     "The other part goes up 1.",
+     "The whole stays 10."
+    ],
+    "answer": "The missing numbers are 1, 2 and 7.",
+    "keep": [
+     {
+      "k": "gk",
+      "p": [
+       [
+        "tf",
+        10,
+        0
+       ],
+       [
+        "eq",
+        "10 + 0 = 10",
+        36
+       ]
+      ]
+     },
+     {
+      "k": "gk",
+      "p": [
+       [
+        "tf",
+        9,
+        1,
+        {
+         "c2": "y"
+        }
+       ],
+       [
+        "eq",
+        "9 + {b:1} = 10",
+        36
+       ]
+      ]
+     },
+     {
+      "k": "gk",
+      "p": [
+       [
+        "tf",
+        8,
+        2,
+        {
+         "c2": "y"
+        }
+       ],
+       [
+        "eq",
+        "8 + {b:2} = 10",
+        36
+       ]
+      ]
+     },
+     {
+      "k": "gk",
+      "p": [
+       [
+        "tf",
+        7,
+        3,
+        {
+         "c2": "y"
+        }
+       ],
+       [
+        "eq",
+        "10 = [?] + 3",
+        36
+       ]
+      ]
+     },
+     {
+      "k": "gk",
+      "p": [
+       [
+        "tf",
+        7,
+        3,
+        {
+         "c2": "y"
+        }
+       ],
+       [
+        "eq",
+        "9 + {b:1} = 10",
+        32
+       ],
+       [
+        "eq",
+        "8 + {b:2} = 10",
+        32
+       ],
+       [
+        "eq",
+        "10 = {b:7} + 3",
+        32
+       ]
+      ]
+     }
+    ],
+    "pic": {
+     "first": true,
+     "see": []
+    }
+   },
+   "materials": "1 ten frame, 10 red and 3 yellow counters"
+  },
+  "wedo-3": {
+   "item": "dict(prompt=\"Which 2 cards make 10?\", svg=cards([5, 4, 9, 6, 2], w=100, h=90, fs=50, gap=18), work=AN(fr(\"{S} + {S} = 10\"), \"4\", \"6\"), a=\"4 + 6 = 10\", notes=\"Try each card. 9 needs 1. There is no 1. 4 needs 6. There is a 6.\")",
+   "g": {
+    "intro": "In this problem we find 2 cards that make 10.",
+    "teach": "For each card, ask what it needs to make 10. Then look for that card.",
+    "how": [
+     "5 needs 5. There is only one 5.",
+     "4 needs 6. There is a 6.",
+     "Write 4 + 6 = 10."
+    ],
+    "say": "What goes with 4 / to make *10*? | 4 needs [6]. / [4] + [6] = 10.",
+    "tier": "Use 3 cards only: 4, 9, 6.",
+    "watch": "Picking 5 and 4. Response: “Fill a ten frame with 5 and 4. Is it full?”",
+    "concrete": [
+     "Put 4 red counters on a ten frame.",
+     "Count the empty squares: 6.",
+     "Find the card 6."
+    ],
+    "visual": [
+     "Draw a ten frame. Draw 4 dots.",
+     "Draw dots in the empty squares. Count them: 6.",
+     "Write 4 + 6 = 10."
+    ],
+    "words": "4 needs 6 more to make 10. Is there a 6? Yes.",
+    "best": [
+     {
+      "k": "tenframe",
+      "count": 4
+     },
+     {
+      "k": "partwhole",
+      "whole": 10,
+      "parts": [
+       4,
+       6
+      ]
+     },
+     {
+      "k": "partmat",
+      "whole": 10,
+      "parts": [
+       4,
+       6
+      ],
+      "start": "whole"
+     }
+    ]
+   },
+   "g3": {
+    "say": "Pick a card. What does it need to make 10?",
+    "ask": "What does 9 need? Is it there?",
+    "right": "4 + 6 = 10",
+    "mistake": "Picks 5 and 4: that makes 9."
+   },
+   "steps": {
+    "goal": "We find: 2 cards that make 10.",
+    "steps": [
+     "Try 5. It needs 5 more. There is no other 5.",
+     "Try 4. It needs 6 more to fill the frame.",
+     "Look for 6. There is a 6.",
+     "So 4 + 6 = 10."
+    ],
+    "why": "4 and 6 fill the ten frame.",
+    "say": [
+     "4 needs 6.",
+     "4 and 6 make 10."
+    ],
+    "answer": "4 + 6 = 10.",
+    "keep": [
+     {
+      "k": "gk",
+      "p": [
+       [
+        "tf",
+        5,
+        0
+       ],
+       [
+        "eq",
+        "5 + ? = 10",
+        36
+       ]
+      ]
+     },
+     {
+      "k": "gk",
+      "p": [
+       [
+        "tf",
+        4,
+        0
+       ],
+       [
+        "eq",
+        "4 + ? = 10",
+        36
+       ]
+      ]
+     },
+     [
+      {
+       "k": "own",
+       "marks": [
+        [
+         "ring",
+         122,
+         2,
+         104,
+         96
+        ],
+        [
+         "ring",
+         358,
+         2,
+         104,
+         96
+        ]
+       ],
+       "h": 110
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "tf",
+         4,
+         0
+        ],
+        [
+         "eq",
+         "4 + ? = 10",
+         36
+        ]
+       ]
+      }
+     ],
+     {
+      "k": "gk",
+      "p": [
+       [
+        "tf",
+        4,
+        6
+       ],
+       [
+        "eq",
+        "{b:4} + {b:6} = 10",
+        36
+       ]
+      ]
+     }
+    ],
+    "pic": {
+     "first": true,
+     "see": []
+    }
+   },
+   "materials": "number cards 2, 4, 5, 6, 9, 1 ten frame, 10 counters"
+  }
+ }
+}

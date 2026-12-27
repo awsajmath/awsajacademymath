@@ -1,0 +1,315 @@
+{
+ "id": "G2_Multiples_of_2",
+ "module": "g2_multiples_of_2",
+ "gap": "Half of the goal is to tell if a number is even. The Exit did not ask it, and the I Do did not use the word.",
+ "new": {
+  "ido-2": {
+   "item": "dict(OLD, prompt=\"Is 194 even? Look at the ones digit.\", a=\"The ones digit is 4. Yes, 194 is even. It is a multiple of 2.\")",
+   "text": [
+    [
+     "Is 194 a multiple of 2?",
+     "Is 194 even?"
+    ],
+    [
+     "is 194 a multiple of 2?",
+     "is 194 even?"
+    ],
+    [
+     "194 is a multiple of 2",
+     "194 is even"
+    ]
+   ],
+   "pick": [
+    0
+   ],
+   "steps": {
+    "goal": "We decide: is 194 even?",
+    "steps": [
+     "194: look at the ones digit. It is 4.",
+     "Hundreds and tens always make pairs. So only the ones matter.",
+     "Make pairs with 4 ones. 0 are left over.",
+     "So yes, 194 is even. It is a multiple of 2."
+    ],
+    "why": "Hundreds and tens always split into 2s. Only the ones digit can leave 1 over.",
+    "say": [
+     "Look at the ones digit: 4.",
+     "4 is even.",
+     "194 is even."
+    ],
+    "answer": "The ones digit is 4. Yes, 194 is even.",
+    "keep": [
+     {
+      "k": "own",
+      "marks": [
+       [
+        "ring",
+        116,
+        12,
+        46,
+        62
+       ]
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "fill",
+        12,
+        12,
+        102,
+        60,
+        "w"
+       ]
+      ]
+     },
+     {
+      "k": "gk",
+      "p": [
+       [
+        "grp",
+        2,
+        2,
+        {
+         "k": "ring"
+        }
+       ],
+       [
+        "t",
+        "left over: 0",
+        "n",
+        24
+       ]
+      ]
+     },
+     [
+      {
+       "k": "own",
+       "h": 170
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "opt",
+         [
+          [
+           "Yes",
+           "now"
+          ],
+          "No"
+         ]
+        ]
+       ]
+      }
+     ]
+    ],
+    "pic": {
+     "first": true,
+     "see": []
+    },
+    "boxes": [
+     "4"
+    ]
+   }
+  },
+  "exit-0": {
+   "item": "dict(OLD, prompt=\"What is the next multiple of 2 after 138? Is 257 even?\", work=AN(frame(f\"Next: {BOX}\") + frame(f\"257: The ones digit is {BOX}.\"), \"140\", \"7\") + '<p class=\"frame\"><span class=\"pick\">Yes</span> <span class=\"pick\">No</span></p>', a=\"140 · The ones digit is 7. No, 257 is odd\")",
+   "g": {
+    "intro": "In this problem we find the next multiple of 2. Then we tell if a number is even.",
+    "teach": "Multiples of 2 go up in 2s. Even numbers end in 0, 2, 4, 6 or 8. 257 ends in 7, so it is not even.",
+    "how": [
+     "Count on 2 from 138: 140.",
+     "257: look at the ones digit. It is 7.",
+     "7 is odd, so circle No."
+    ],
+    "say": "I count on 2. / After 138 comes [140]. | The *ones digit* is [7]. / 257 is [not even].",
+    "tier": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+    "watch": "Circling Yes because 2 is even. Response: “Look at the ones digit, not the first digit.”",
+    "concrete": [
+     "Put a counter on 138 on a number line. Jump 2 on.",
+     "Take 7 cubes: the ones of 257.",
+     "Make pairs. 1 is left over, so it is not even."
+    ],
+    "visual": [
+     "Draw a jump of 2 from 138.",
+     "Point to the ones digit in 257: 7.",
+     "Draw 7 dots. Ring pairs. 1 is left."
+    ],
+    "words": "2 more. Then look at the ones digit.",
+    "best": [
+     {
+      "k": "numberline",
+      "from": 134,
+      "to": 142,
+      "step": 1,
+      "labels": "all",
+      "jumps": [
+       [
+        138,
+        140,
+        "+2"
+       ]
+      ]
+     },
+     {
+      "k": "pvchart",
+      "digits": 257
+     },
+     {
+      "k": "base10",
+      "a": 257,
+      "op": "show",
+      "cols": [
+       "H",
+       "T",
+       "O"
+      ]
+     }
+    ]
+   },
+   "g3": {
+    "say": "Work alone, then check how you feel.",
+    "ask": "How do you know if a number is even?",
+    "right": "1: 140 · 2: 7, No",
+    "mistake": "Writes 139: counts in 1s, not 2s."
+   },
+   "steps": {
+    "goal": "We find: the next multiple of 2 after 138. We tell if 257 is even.",
+    "steps": [
+     "138: count on 2. 138 + 2 = 140.",
+     "257: look at the ones digit. It is 7.",
+     "Make pairs with 7 ones. 1 is left over. 7 is odd.",
+     "So the next multiple is 140, and 257 is not even. Circle No."
+    ],
+    "why": "Even numbers end in 0, 2, 4, 6 or 8.",
+    "say": [
+     "2 more than 138 is 140.",
+     "257 ends in 7.",
+     "257 is not even."
+    ],
+    "answer": "The next multiple of 2 is 140. 257 is not even. It ends in 7.",
+    "keep": [
+     {
+      "k": "gk",
+      "p": [
+       [
+        "nl",
+        134,
+        142,
+        2,
+        {
+         "m": {
+          "138": "r",
+          "140": "b"
+         },
+         "l": 2,
+         "j": [
+          [
+           138,
+           140,
+           "+2",
+           1
+          ]
+         ]
+        }
+       ],
+       [
+        "eq",
+        "138, {b:140}",
+        36
+       ]
+      ]
+     },
+     {
+      "k": "gk",
+      "p": [
+       [
+        "pv",
+        [
+         "Hundreds",
+         "Tens",
+         "Ones"
+        ],
+        [
+         [
+          "2",
+          "5",
+          "7"
+         ]
+        ],
+        {
+         "hl": 2
+        }
+       ]
+      ]
+     },
+     {
+      "k": "gk",
+      "p": [
+       [
+        "grp",
+        3,
+        2,
+        {
+         "k": "ring"
+        }
+       ],
+       [
+        "cu",
+        [
+         [
+          1,
+          "r"
+         ]
+        ],
+        {
+         "per": 11,
+         "lab": "1 left over"
+        }
+       ]
+      ]
+     },
+     {
+      "k": "gk",
+      "p": [
+       [
+        "eq",
+        "138, {b:140}",
+        36
+       ],
+       [
+        "eq",
+        "257 ends in {b:7}",
+        36
+       ],
+       [
+        "opt",
+        [
+         "Yes",
+         [
+          "No",
+          "now"
+         ]
+        ]
+       ]
+      ]
+     }
+    ],
+    "pic": {
+     "first": true,
+     "see": []
+    },
+    "boxes": [
+     "140",
+     "7"
+    ]
+   },
+   "line": "140, and 257 is not even. Shows: counts on in 2s and uses the ones digit.",
+   "materials": "7 counters",
+   "pick": [
+    1
+   ]
+  }
+ }
+}

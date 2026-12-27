@@ -138,11 +138,11 @@
   },
   {
    "n": 16,
-   "say": "In this problem we subtract.",
-   "ask": "What is left?",
+   "say": "Find QR 10 − QR 4 and 35 dh, then circle it.",
+   "ask": "What is QR 4 and 35 dh + QR 5 and 65 dh?",
    "look_for": {
-    "right": "QR 4 and 40 dh",
-    "mistake": "Writes QR 10 and 80 dh (adds)."
+    "right": "b) QR 5 and 65 dh",
+    "mistake": "Circles a) QR 6 and 65 dh: forgets one riyal goes to dirhams."
    }
   },
   {
@@ -168,7 +168,7 @@
    "say": "Let's check your answers.",
    "ask": "How much does Ali spend in all?",
    "look_for": {
-    "right": "1: QR 6 and 80 dh · 2: QR 4 and 40 dh · 3: QR 6 and 25 dh · 4: Total: QR 7 and 25 dh Left: QR 2 and 75 dh · Total: QR 5 and 75 dh Left: QR 4 and 25 dh. Pen and notebook, or pen and ruler. These are the only 2.",
+    "right": "1: QR 6 and 80 dh · 2: b) QR 5 and 65 dh · 3: QR 6 and 25 dh · 4: Total: QR 7 and 25 dh Left: QR 2 and 75 dh · Total: QR 5 and 75 dh Left: QR 4 and 25 dh. Pen and notebook, or pen and ruler. These are the only 2.",
     "mistake": "Takes only one price from QR 10 for box 4."
    }
   },
@@ -192,11 +192,11 @@
   },
   {
    "n": 22,
-   "say": "Find QR 10 − QR 4 and 35 dh, then circle it.",
-   "ask": "What is QR 4 and 35 dh + QR 5 and 65 dh?",
+   "say": "In this problem we subtract.",
+   "ask": "What is left?",
    "look_for": {
-    "right": "b) QR 5 and 65 dh",
-    "mistake": "Circles a) QR 6 and 65 dh: forgets one riyal goes to dirhams."
+    "right": "QR 4 and 40 dh",
+    "mistake": "Writes QR 10 and 80 dh (adds)."
    }
   },
   {

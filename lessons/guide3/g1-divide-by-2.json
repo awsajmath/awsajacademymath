@@ -75,11 +75,11 @@
   },
   {
    "n": 9,
-   "say": "Each jump is 2.",
-   "ask": "How many jumps of 2 make 18?",
+   "say": "Give 1 to each plate, again and again.",
+   "ask": "How many are on each plate?",
    "look_for": {
-    "right": "9 jumps. 18 ÷ 2 = 9.",
-    "mistake": "Writes 18: reads the end number, not the jumps."
+    "right": "5 on each plate. 10 ÷ 2 = 5.",
+    "mistake": "Puts more on one plate than the other."
    }
   },
   {
@@ -120,11 +120,11 @@
   },
   {
    "n": 14,
-   "say": "Multiply and divide use the same numbers.",
-   "ask": "What is 16 ÷ 2?",
+   "say": "Let's share the 6 children into 2 teams, one at a time.",
+   "ask": "How many are in each team?",
    "look_for": {
-    "right": "8 × 2 = 16. 16 ÷ 2 = 8.",
-    "mistake": "Writes 16 ÷ 2 = 14, taking away 2."
+    "right": "3 in each team. 6 ÷ 2 = 3.",
+    "mistake": "Writes 2, the number of teams."
    }
   },
   {
@@ -150,26 +150,26 @@
    "say": "Mark your own work with a colored pen.",
    "ask": "What is 18 ÷ 2?",
    "look_for": {
-    "right": "1: 6 groups. 12 ÷ 2 = 6. · 2: 8 × 2 = 16. 16 ÷ 2 = 8. · 3: Yes. 9 groups of 2 make 18, so 18 in groups of 2 is 9 groups. · 4: 8 ÷ 2 = 4. Any number works if both plates are the same.",
+    "right": "1: 6 groups. 12 ÷ 2 = 6. · 2: 3 in each team. 6 ÷ 2 = 3. · 3: Yes. 9 groups of 2 make 18, so 18 in groups of 2 is 9 groups. · 4: 8 ÷ 2 = 4. Any number works if both plates are the same.",
     "mistake": "Writes 16 ÷ 2 = 14, taking away 2."
    }
   },
   {
    "n": 18,
    "say": "Show me what you learned today on your own.",
-   "ask": "How many jumps of 2 make 16?",
+   "ask": "How many groups of 2? How many on each plate?",
    "look_for": {
-    "right": "8",
-    "mistake": "Writes 14, taking away 2."
+    "right": "10 groups · 8 on each plate",
+    "mistake": "Writes 14 for 16 ÷ 2: takes away 2."
    }
   },
   {
    "n": 19,
-   "say": "Give 1 to each plate, again and again.",
-   "ask": "How many are on each plate?",
+   "say": "Each jump is 2.",
+   "ask": "How many jumps of 2 make 18?",
    "look_for": {
-    "right": "5 on each plate. 10 ÷ 2 = 5.",
-    "mistake": "Puts more on one plate than the other."
+    "right": "9 jumps. 18 ÷ 2 = 9.",
+    "mistake": "Writes 18: reads the end number, not the jumps."
    }
   },
   {
@@ -192,11 +192,11 @@
   },
   {
    "n": 22,
-   "say": "Let's share the 6 children into 2 teams, one at a time.",
-   "ask": "How many are in each team?",
+   "say": "Multiply and divide use the same numbers.",
+   "ask": "What is 16 ÷ 2?",
    "look_for": {
-    "right": "3 in each team. 6 ÷ 2 = 3.",
-    "mistake": "Writes 2, the number of teams."
+    "right": "8 × 2 = 16. 16 ÷ 2 = 8.",
+    "mistake": "Writes 16 ÷ 2 = 14, taking away 2."
    }
   },
   {

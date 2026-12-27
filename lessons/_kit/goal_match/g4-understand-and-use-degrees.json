@@ -1,0 +1,153 @@
+{
+ "id": "G4_Understand_and_use_degrees",
+ "module": "g4_understand_and_use_degrees",
+ "gap": "We Do 4 and You Do 3 asked for acute, right and obtuse angles. That is not this goal and no I Do shows it.",
+ "swap": [
+  [
+   "youdo-3",
+   "youdo-4"
+  ]
+ ],
+ "new": {
+  "wedo-3": {
+   "item": "dict(prompt=\"The minute hand turns from 3 to 12. Circle the degrees.\", svg=clock_turn(3, 12), work=mc([\"90°\", \"180°\", \"270°\", \"360°\"]), a=\"c) 270°\")",
+   "g": {
+    "intro": "In this problem the minute hand turns from 3 to 12.",
+    "teach": "Count the quarter turns: 3 to 6, 6 to 9, 9 to 12. That is 3 quarter turns: 90 + 90 + 90 = 270°.",
+    "how": [
+     "Start at 3. Go to 6: 1 quarter turn.",
+     "Go to 9, then 12: 3 quarter turns.",
+     "90 + 90 + 90 = 270. Circle c)."
+    ],
+    "say": "I count the *quarter turns*. | 90 + 90 + 90 = [270]. / It turns [270]°.",
+    "tier": "Move a clock hand from 3 to 6 only: 1 quarter turn, 90°.",
+    "watch": "Circling 90°. Response: “The hand goes past 6 and 9. Count each quarter turn.”",
+    "concrete": [
+     "Put the minute hand of a clock on 3.",
+     "Move it to 6, 9 and 12. Count the quarter turns: 3.",
+     "90 + 90 + 90 = 270°."
+    ],
+    "visual": [
+     "Draw a clock in 4 quarters.",
+     "Shade from 3 to 12: 3 quarters. Write 90° in each."
+    ],
+    "words": "Each quarter turn is 90°. How many quarter turns?",
+    "best": [
+     {
+      "k": "clock",
+      "time": "12:15",
+      "to": "1:00"
+     },
+     {
+      "k": "angle",
+      "deg": 270,
+      "split": 90
+     },
+     {
+      "k": "turns",
+      "start": "right",
+      "turn": "three-quarter",
+      "dir": "clockwise",
+      "end": true
+     }
+    ]
+   },
+   "g3": {
+    "say": "Count the quarter turns. Start at 3.",
+    "ask": "How many quarter turns from 3 to 12?",
+    "right": "c) 270°",
+    "mistake": "Circles 90°: thinks of 12 to 3."
+   },
+   "steps": {
+    "goal": "We find: how many degrees the minute hand turns from 3 to 12.",
+    "steps": [
+     "A quarter turn is 90°. 3 to 6 is 1 quarter turn.",
+     "6 to 9 is 1 more quarter turn. 90 + 90 = 180.",
+     "9 to 12 is 1 more quarter turn. 180 + 90 = 270.",
+     "So 3 to 12 is 270°. Circle c)."
+    ],
+    "why": "3 to 12 is 3 of the 4 quarters of the clock.",
+    "say": [
+     "3 quarter turns.",
+     "90 + 90 + 90 = 270.",
+     "It turns 270°."
+    ],
+    "answer": "c) 270°",
+    "keep": [
+     {
+      "k": "own",
+      "marks": [
+       [
+        "path",
+        "M120 120L230 120A110 110 0 0 1 120 230Z",
+        "g"
+       ]
+      ]
+     },
+     [
+      {
+       "k": "own",
+       "marks": [
+        [
+         "path",
+         "M120 120L230 120A110 110 0 0 1 10 120Z",
+         "g"
+        ]
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "90 + 90 = 180"
+       ]
+      }
+     ],
+     [
+      {
+       "k": "own",
+       "marks": [
+        [
+         "path",
+         "M120 120L230 120A110 110 0 1 1 120 10Z",
+         "g"
+        ]
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "180 + 90 = 270"
+       ]
+      }
+     ],
+     [
+      {
+       "k": "own",
+       "marks": [
+        [
+         "path",
+         "M120 120L230 120A110 110 0 1 1 120 10Z",
+         "g"
+        ]
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "270°"
+       ]
+      }
+     ]
+    ],
+    "pic": {
+     "first": true,
+     "see": []
+    }
+   },
+   "materials": "1 clock with hands that move",
+   "pick": [
+    2
+   ]
+  }
+ }
+}

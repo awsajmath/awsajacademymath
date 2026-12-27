@@ -21,24 +21,24 @@
   {
    "id": "K_Full_and_empty-exit-1",
    "n": 1,
-   "prompt": "Which can hold the most water? Circle.",
+   "prompt": "Circle the one that can hold more. Circle the words for the glass.",
    "kind": "text",
-   "answer_line": "A B",
-   "read_aloud": "Say: \"Which can hold the most water? Circle.\" Point to the picture.",
+   "answer_line": "empty nearly empty nearly full full",
+   "read_aloud": "Say: \"Circle the one that can hold more. Circle the words for the glass.\" Point to the picture.",
    "ccss": "K.MD.A.1",
    "source_lesson": {
     "title": "Full and empty",
     "url": "lessons/k-full-and-empty/",
     "problem": "Exit 1"
    },
-   "answer": "B (the bucket)",
-   "answer_full": "B (the bucket)",
-   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340.0 192.0\" width=\"340.0\" height=\"192.0\"><svg x=\"0\" y=\"0\" width=\"136.0\" height=\"142.0\" viewBox=\"0 0 136 142\"><svg x=\"0.0\" y=\"0.0\" width=\"136.0\" height=\"98.0\" viewBox=\"0 0 136.0 98.0\"><path d=\"M10,10 L10,90.0 L90.0,90.0 L90.0,10\" fill=\"none\" stroke=\"#222\" stroke-width=\"3.4\"/><path d=\"M90.0,30.0 Q122.0,30.0 118.0,50.0 Q114.0,67.6 90.0,66.0\" fill=\"none\" stroke=\"#222\" stroke-width=\"3.4\"/></svg><text x=\"68.0\" y=\"132.0\" font-family=\"Andika, sans-serif\" font-size=\"30\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">A</text></svg><svg x=\"186.0\" y=\"0\" width=\"154.0\" height=\"192.0\" viewBox=\"0 0 154 192\"><svg x=\"0.0\" y=\"0.0\" width=\"154.0\" height=\"148.0\" viewBox=\"0 0 154.0 148.0\"><polygon points=\"10,25.6 140.0,25.6 120.5,140.0 29.5,140.0\" fill=\"none\" stroke=\"#222\" stroke-width=\"3.4\" data-cell=\"0\"/><path d=\"M16,25.6 Q75.0,-22.5 134.0,25.6\" fill=\"none\" stroke=\"#222\" stroke-width=\"3\"/></svg><text x=\"77.0\" y=\"182.0\" font-family=\"Andika, sans-serif\" font-size=\"30\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">B</text></svg></svg>",
-   "work": "<p class=\"choices\"><span class=\"ch\">A</span><span class=\"ch\">B</span></p>",
+   "answer": "The bucket can hold more. The glass is nearly empty.",
+   "answer_full": "The bucket can hold more. The glass is nearly empty.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 318.0 202.0\" width=\"318.0\" height=\"202.0\"><svg x=\"0\" y=\"0\" width=\"154.0\" height=\"192.0\" viewBox=\"0 0 154 192\"><svg x=\"0.0\" y=\"0.0\" width=\"154.0\" height=\"148.0\" viewBox=\"0 0 154.0 148.0\"><polygon points=\"10,25.6 140.0,25.6 120.5,140.0 29.5,140.0\" fill=\"none\" stroke=\"#222\" stroke-width=\"3.4\" data-cell=\"0\"/><path d=\"M16,25.6 Q75.0,-22.5 134.0,25.6\" fill=\"none\" stroke=\"#222\" stroke-width=\"3\"/></svg><text x=\"77.0\" y=\"182.0\" font-family=\"Andika, sans-serif\" font-size=\"30\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">bucket</text></svg><svg x=\"204.0\" y=\"0\" width=\"114.0\" height=\"202.0\" viewBox=\"0 0 114 202\"><svg x=\"0.0\" y=\"0.0\" width=\"114.0\" height=\"158.0\" viewBox=\"0 0 114.0 158.0\"><rect x=\"12\" y=\"129.9\" width=\"86.0\" height=\"18.1\" fill=\"#8cc8f0\" data-cell=\"0\"/><path d=\"M10,10 L10,150.0 L100.0,150.0 L100.0,10\" fill=\"none\" stroke=\"#222\" stroke-width=\"3.4\"/></svg><text x=\"57.0\" y=\"192.0\" font-family=\"Andika, sans-serif\" font-size=\"30\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">glass</text></svg></svg>",
+   "work": "<p class=\"choices\"><span class=\"ch\">empty</span><span class=\"ch\">nearly empty</span><span class=\"ch\">nearly full</span><span class=\"ch\">full</span></p>",
    "teacher": {
-    "introduce": "In this problem we compare a cup and a bucket.",
-    "ell": "Read the question aloud.",
-    "tier2": "Read aloud; no prompting."
+    "introduce": "In this problem we compare a bucket and a glass. Then we say how full the glass is.",
+    "ell": "Students say: “The [bucket] / can hold *more*. | The glass has a little water. / It is [nearly empty].”",
+    "tier2": "First task: is there water in the glass? Yes or no."
    }
   },
   {

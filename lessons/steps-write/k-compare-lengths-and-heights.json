@@ -95,21 +95,20 @@
   "answer": "The pen is longer than the pencil."
  },
  "ido-1": {
-  "asks": {"n": 5, "1": "Tall or short?"},
-  "goal": "We find: all the words for the tree.",
+  "asks": {"n": 4, "2": "Which reaches higher: Ali or the tree?"},
+  "goal": "We decide: which is taller, Ali or the tree?",
   "steps": [
-   "Look at the tree and the flower.",
-   "Tall or short? The tree is tall.",
-   "Heavy or light? The tree is heavy.",
-   "Large or small? The tree is large.",
-   "So circle tall, heavy and large."
+   "They stand on the same floor.",
+   "Put your finger on the top of each one.",
+   "The tree reaches higher.",
+   "So circle the tree. It is taller."
   ],
-  "why": "More than 1 word can fit. Next to the flower, the tree is tall, heavy and large.",
+  "why": "On the same ground, the one that reaches higher is taller.",
   "say": [
-   "More than 1 word can fit.",
-   "The tree is tall, heavy and large."
+   "Same ground.",
+   "Higher is taller."
   ],
-  "answer": "The tree is tall, heavy and large."
+  "answer": "The tree is taller."
  },
  "wedo-0": {
   "asks": {"n": 4, "2": "Which train goes further?"},
@@ -208,36 +207,39 @@
   "answer": "B is longer."
  },
  "youdo-4": {
-  "asks": {"n": 4, "2": "Which stops first: A or B?"},
-  "goal": "We decide: is A longer or shorter than B?",
+  "asks": {"n": 5, "1": "Is it heavy?"},
+  "goal": "We find: all the words for the elephant.",
   "steps": [
-   "They start at the same line.",
-   "Put your finger on the end of each one.",
-   "A stops first. B goes further.",
-   "So circle shorter. A is shorter than B."
+   "Look at the elephant.",
+   "Is it heavy? Yes.",
+   "Is it large? Yes.",
+   "Is it long? Yes.",
+   "So circle heavy, large and long."
   ],
-  "why": "B goes further, so A is shorter than B and B is longer than A.",
+  "why": "More than 1 word can fit. Next to a butterfly, an elephant is heavy, large and long.",
   "say": [
-   "B goes further.",
-   "A is shorter."
+   "More than 1 word can fit.",
+   "The elephant is heavy, large and long."
   ],
-  "answer": "A is shorter than B."
+  "answer": "The elephant is heavy, large and long.",
+  "pic": {"fp": "km3nw3", "make": [["Put a book and a leaf on a balance. Say heavy, light.", {"k": "gk", "p": [["bal", "book", "leaf", -1]]}], ["Show a long ribbon and a short ribbon. Say long, short.", {"k": "bar", "rows": [{"lab": "long", "parts": [[10, "", "r"]]}, {"lab": "short", "parts": [[3, "", "b"]]}]}], ["Show a large circle and a small circle. Say large, small.", {"k": "own", "marks": [["fill", -20, -20, 420, 220, "w"], ["path", "M50,86 a60,60 0 1,0 120,0 a60,60 0 1,0 -120,0 M52,86 a58,58 0 1,0 116,0 a58,58 0 1,0 -116,0 M54,86 a56,56 0 1,0 112,0 a56,56 0 1,0 -112,0 M56,86 a54,54 0 1,0 108,0 a54,54 0 1,0 -108,0 M58,86 a52,52 0 1,0 104,0 a52,52 0 1,0 -104,0 M60,86 a50,50 0 1,0 100,0 a50,50 0 1,0 -100,0 M62,86 a48,48 0 1,0 96,0 a48,48 0 1,0 -96,0 M64,86 a46,46 0 1,0 92,0 a46,46 0 1,0 -92,0 M66,86 a44,44 0 1,0 88,0 a44,44 0 1,0 -88,0 M68,86 a42,42 0 1,0 84,0 a42,42 0 1,0 -84,0 M70,86 a40,40 0 1,0 80,0 a40,40 0 1,0 -80,0 M72,86 a38,38 0 1,0 76,0 a38,38 0 1,0 -76,0 M74,86 a36,36 0 1,0 72,0 a36,36 0 1,0 -72,0 M76,86 a34,34 0 1,0 68,0 a34,34 0 1,0 -68,0 M78,86 a32,32 0 1,0 64,0 a32,32 0 1,0 -64,0 M80,86 a30,30 0 1,0 60,0 a30,30 0 1,0 -60,0 M82,86 a28,28 0 1,0 56,0 a28,28 0 1,0 -56,0 M84,86 a26,26 0 1,0 52,0 a26,26 0 1,0 -52,0 M86,86 a24,24 0 1,0 48,0 a24,24 0 1,0 -48,0 M88,86 a22,22 0 1,0 44,0 a22,22 0 1,0 -44,0 M90,86 a20,20 0 1,0 40,0 a20,20 0 1,0 -40,0 M92,86 a18,18 0 1,0 36,0 a18,18 0 1,0 -36,0 M94,86 a16,16 0 1,0 32,0 a16,16 0 1,0 -32,0 M96,86 a14,14 0 1,0 28,0 a14,14 0 1,0 -28,0 M98,86 a12,12 0 1,0 24,0 a12,12 0 1,0 -24,0 M100,86 a10,10 0 1,0 20,0 a10,10 0 1,0 -20,0 M102,86 a8,8 0 1,0 16,0 a8,8 0 1,0 -16,0 M104,86 a6,6 0 1,0 12,0 a6,6 0 1,0 -12,0 M106,86 a4,4 0 1,0 8,0 a4,4 0 1,0 -8,0 M108,86 a2,2 0 1,0 4,0 a2,2 0 1,0 -4,0", "g"], ["path", "M254,86 a16,16 0 1,0 32,0 a16,16 0 1,0 -32,0 M256,86 a14,14 0 1,0 28,0 a14,14 0 1,0 -28,0 M258,86 a12,12 0 1,0 24,0 a12,12 0 1,0 -24,0 M260,86 a10,10 0 1,0 20,0 a10,10 0 1,0 -20,0 M262,86 a8,8 0 1,0 16,0 a8,8 0 1,0 -16,0 M264,86 a6,6 0 1,0 12,0 a6,6 0 1,0 -12,0 M266,86 a4,4 0 1,0 8,0 a4,4 0 1,0 -8,0 M268,86 a2,2 0 1,0 4,0 a2,2 0 1,0 -4,0", "o"], ["t", 110, 160, "large", "k", 28], ["t", 270, 160, "small", "k", 28]]}]], "see": [["Look at the elephant. Look at the butterfly next to it.", {"k": "own"}], ["Read heavy and light. Which word fits the elephant?", [{"k": "own"}, {"k": "gk", "p": [["opt", ["heavy", "light"]]]}]], ["Read large and small. Which word fits the elephant?", [{"k": "own"}, {"k": "gk", "p": [["opt", ["large", "small"]]]}]], ["Read long and short. Which word fits the elephant?", [{"k": "own"}, {"k": "gk", "p": [["opt", ["long", "short"]]]}]], ["So circle all the words for the elephant.", [{"k": "own"}, {"k": "gk", "p": [["opt", ["short", "long", "heavy", "light", "large", "small"], {"per": 3}]]}]]]}
  },
  "youdo-5": {
-  "asks": {"n": 4, "2": "Which reaches higher: Ali or the tree?"},
-  "goal": "We decide: which is taller, Ali or the tree?",
+  "asks": {"n": 5, "1": "Tall or short?"},
+  "goal": "We find: all the words for the tree.",
   "steps": [
-   "They stand on the same floor.",
-   "Put your finger on the top of each one.",
-   "The tree reaches higher.",
-   "So circle the tree. It is taller."
+   "Look at the tree and the flower.",
+   "Tall or short? The tree is tall.",
+   "Heavy or light? The tree is heavy.",
+   "Large or small? The tree is large.",
+   "So circle tall, heavy and large."
   ],
-  "why": "On the same ground, the one that reaches higher is taller.",
+  "why": "More than 1 word can fit. Next to the flower, the tree is tall, heavy and large.",
   "say": [
-   "Same ground.",
-   "Higher is taller."
+   "More than 1 word can fit.",
+   "The tree is tall, heavy and large."
   ],
-  "answer": "The tree is taller."
+  "answer": "The tree is tall, heavy and large."
  },
  "exit-1": {
   "asks": {"n": 4, "2": "Which stops first: the crayon or the pencil?"},
@@ -287,64 +289,38 @@
   }
  },
  "youdo-3": {
-  "asks": {"n": 5, "1": "Is it heavy?"},
-  "goal": "We find: all the words for the elephant.",
+  "asks": {"n": 4, "2": "Which stops first: A or B?"},
+  "goal": "We decide: is A longer or shorter than B?",
   "steps": [
-   "Look at the elephant.",
-   "Is it heavy? Yes.",
-   "Is it large? Yes.",
-   "Is it long? Yes.",
-   "So circle heavy, large and long."
+   "They start at the same line.",
+   "Put your finger on the end of each one.",
+   "A stops first. B goes further.",
+   "So circle shorter. A is shorter than B."
   ],
-  "why": "More than 1 word can fit. Next to a butterfly, an elephant is heavy, large and long.",
+  "why": "B goes further, so A is shorter than B and B is longer than A.",
   "say": [
-   "More than 1 word can fit.",
-   "The elephant is heavy, large and long."
+   "B goes further.",
+   "A is shorter."
   ],
-  "answer": "The elephant is heavy, large and long.",
-  "pic": {
-   "fp": "km3nw3",
-   "make": [
-    ["Put a book and a leaf on a balance. Say heavy, light.", {"k": "gk", "p": [["bal", "book", "leaf", -1]]}],
-    ["Show a long ribbon and a short ribbon. Say long, short.", {"k": "bar", "rows": [{"lab": "long", "parts": [[10, "", "r"]]}, {"lab": "short", "parts": [[3, "", "b"]]}]}],
-    ["Show a large circle and a small circle. Say large, small.", {"k": "own", "marks": [["fill", -20, -20, 420, 220, "w"], ["path", "M50,86 a60,60 0 1,0 120,0 a60,60 0 1,0 -120,0 M52,86 a58,58 0 1,0 116,0 a58,58 0 1,0 -116,0 M54,86 a56,56 0 1,0 112,0 a56,56 0 1,0 -112,0 M56,86 a54,54 0 1,0 108,0 a54,54 0 1,0 -108,0 M58,86 a52,52 0 1,0 104,0 a52,52 0 1,0 -104,0 M60,86 a50,50 0 1,0 100,0 a50,50 0 1,0 -100,0 M62,86 a48,48 0 1,0 96,0 a48,48 0 1,0 -96,0 M64,86 a46,46 0 1,0 92,0 a46,46 0 1,0 -92,0 M66,86 a44,44 0 1,0 88,0 a44,44 0 1,0 -88,0 M68,86 a42,42 0 1,0 84,0 a42,42 0 1,0 -84,0 M70,86 a40,40 0 1,0 80,0 a40,40 0 1,0 -80,0 M72,86 a38,38 0 1,0 76,0 a38,38 0 1,0 -76,0 M74,86 a36,36 0 1,0 72,0 a36,36 0 1,0 -72,0 M76,86 a34,34 0 1,0 68,0 a34,34 0 1,0 -68,0 M78,86 a32,32 0 1,0 64,0 a32,32 0 1,0 -64,0 M80,86 a30,30 0 1,0 60,0 a30,30 0 1,0 -60,0 M82,86 a28,28 0 1,0 56,0 a28,28 0 1,0 -56,0 M84,86 a26,26 0 1,0 52,0 a26,26 0 1,0 -52,0 M86,86 a24,24 0 1,0 48,0 a24,24 0 1,0 -48,0 M88,86 a22,22 0 1,0 44,0 a22,22 0 1,0 -44,0 M90,86 a20,20 0 1,0 40,0 a20,20 0 1,0 -40,0 M92,86 a18,18 0 1,0 36,0 a18,18 0 1,0 -36,0 M94,86 a16,16 0 1,0 32,0 a16,16 0 1,0 -32,0 M96,86 a14,14 0 1,0 28,0 a14,14 0 1,0 -28,0 M98,86 a12,12 0 1,0 24,0 a12,12 0 1,0 -24,0 M100,86 a10,10 0 1,0 20,0 a10,10 0 1,0 -20,0 M102,86 a8,8 0 1,0 16,0 a8,8 0 1,0 -16,0 M104,86 a6,6 0 1,0 12,0 a6,6 0 1,0 -12,0 M106,86 a4,4 0 1,0 8,0 a4,4 0 1,0 -8,0 M108,86 a2,2 0 1,0 4,0 a2,2 0 1,0 -4,0", "g"], ["path", "M254,86 a16,16 0 1,0 32,0 a16,16 0 1,0 -32,0 M256,86 a14,14 0 1,0 28,0 a14,14 0 1,0 -28,0 M258,86 a12,12 0 1,0 24,0 a12,12 0 1,0 -24,0 M260,86 a10,10 0 1,0 20,0 a10,10 0 1,0 -20,0 M262,86 a8,8 0 1,0 16,0 a8,8 0 1,0 -16,0 M264,86 a6,6 0 1,0 12,0 a6,6 0 1,0 -12,0 M266,86 a4,4 0 1,0 8,0 a4,4 0 1,0 -8,0 M268,86 a2,2 0 1,0 4,0 a2,2 0 1,0 -4,0", "o"], ["t", 110, 160, "large", "k", 28], ["t", 270, 160, "small", "k", 28]]}]
-   ],
-   "see": [
-    ["Look at the elephant. Look at the butterfly next to it.", {"k": "own"}],
-    ["Read heavy and light. Which word fits the elephant?", [{"k": "own"}, {"k": "gk", "p": [["opt", ["heavy", "light"]]]}]],
-    ["Read large and small. Which word fits the elephant?", [{"k": "own"}, {"k": "gk", "p": [["opt", ["large", "small"]]]}]],
-    ["Read long and short. Which word fits the elephant?", [{"k": "own"}, {"k": "gk", "p": [["opt", ["long", "short"]]]}]],
-    ["So circle all the words for the elephant.", [{"k": "own"}, {"k": "gk", "p": [["opt", ["short", "long", "heavy", "light", "large", "small"], {"per": 3}]]}]]
-   ]
-  }
+  "answer": "A is shorter than B."
  },
  "exit-0": {
-  "asks": {"n": 5, "1": "Is it light?"},
-  "goal": "We find: all the words for the butterfly.",
+  "goal": "We find: the longer pencil and the taller child.",
   "steps": [
-   "Look at the butterfly.",
-   "Is it light? Yes.",
-   "Is it small? Yes.",
-   "Is it short? Yes.",
-   "So circle light, small and short."
+   "The pencils start at the same line.",
+   "A goes further. A is longer.",
+   "The children stand on the same floor.",
+   "D goes higher.",
+   "So circle A and D."
   ],
-  "why": "More than 1 word can fit. Next to an elephant, a butterfly is light, small and short.",
+  "why": "Longer goes further. Taller goes higher.",
   "say": [
-   "More than 1 word can fit.",
-   "The butterfly is light, small and short."
+   "A goes further. A is longer.",
+   "D goes higher. D is taller."
   ],
-  "answer": "The butterfly is light, small and short.",
-  "note": "Empty Exit key; the answer is from the guide.",
-  "keep": [{"k": "own", "marks": [["ring", 304, 112, 78, 64]], "crop": [-6, -6, 400, 190], "h": 300}, [{"k": "own", "marks": [["ring", 304, 112, 78, 64]], "crop": [-6, -6, 400, 190], "h": 210}, {"k": "gk", "p": [["opt", ["heavy", ["light", "now"]], {"per": 2, "z": 26}]]}], [{"k": "own", "marks": [["ring", 304, 112, 78, 64]], "crop": [-6, -6, 400, 190], "h": 170}, {"k": "gk", "p": [["opt", ["heavy", ["light", "now"]], {"per": 2, "z": 26}], ["opt", ["large", ["small", "now"]], {"per": 2, "z": 26}]]}], [{"k": "own", "marks": [["ring", 304, 112, 78, 64]], "crop": [-6, -6, 400, 190], "h": 140}, {"k": "gk", "p": [["opt", ["heavy", ["light", "now"]], {"per": 2, "z": 26}], ["opt", ["large", ["small", "now"]], {"per": 2, "z": 26}], ["opt", ["long", ["short", "now"]], {"per": 2, "z": 26}]]}], [{"k": "own", "marks": [["ring", 304, 112, 78, 64]], "crop": [-6, -6, 400, 190], "h": 170}, {"k": "gk", "p": [["opt", ["short", "long", "heavy", "light", "large", "small"], {"per": 3}]]}]],
-  "pic": {"fp": "1vm02uh", "make": [
-    ["Hold a paper butterfly. Try to pick up a chair. Which is heavy?", [{"k": "own", "crop": [300, 112, 90, 64], "h": 130}, {"k": "gk", "p": [["row", ["em", "🪑", "chair", 90]]]}, {"k": "gk", "p": [["opt", ["heavy", "light"]]]}]],
-    ["Put your hands around each one. Which one is large?", [{"k": "own", "marks": [["ring", 38, 28, 208, 140], ["ring", 310, 117, 72, 56]], "crop": [-6, -6, 400, 196], "h": 250}, {"k": "gk", "p": [["opt", ["large", "small"]]]}]],
-    ["Lay a string under each one. Which string is long?", [{"k": "own", "marks": [["line", 44, 178, 238, 178, "r"], ["line", 317, 178, 375, 178, "r"]], "crop": [-6, -6, 400, 196], "h": 250}, {"k": "gk", "p": [["opt", ["long", "short"]]]}]]], "see": [
-    ["Look at the butterfly. We need words for the butterfly only.", {"k": "own", "marks": [["ring", 310, 117, 72, 56]], "crop": [-6, -6, 400, 196]}],
-    ["Can you lift a butterfly? Is it heavy or light?", [{"k": "own", "marks": [["ring", 310, 117, 72, 56]], "crop": [-6, -6, 400, 196], "h": 240}, {"k": "gk", "p": [["opt", ["heavy", "light"]]]}]],
-    ["Look at the elephant next to it. Is the butterfly large or small?", [{"k": "own", "marks": [["ring", 38, 28, 208, 140], ["ring", 310, 117, 72, 56]], "crop": [-6, -6, 400, 196], "h": 240}, {"k": "gk", "p": [["opt", ["large", "small"]]]}]],
-    ["Look at the red lines. Is the butterfly long or short?", [{"k": "own", "marks": [["line", 44, 178, 238, 178, "r"], ["line", 317, 178, 375, 178, "r"]], "crop": [-6, -6, 400, 196], "h": 240}, {"k": "gk", "p": [["opt", ["long", "short"]]]}]],
-    ["So circle all the words for the butterfly.", [{"k": "own", "marks": [["ring", 310, 117, 72, 56]], "crop": [-6, -6, 400, 196], "h": 190}, {"k": "gk", "p": [["opt", ["short", "long", "heavy", "light", "large", "small"], {"w": 400}]]}]]]}
+  "answer": "A is longer. D is taller.",
+  "pic": {"first": true, "see": []},
+  "keep": [{"k": "own", "marks": [["line", 47, -4, 47, 124, "r"]]}, {"k": "own", "marks": [["line", 277, 0, 277, 120, "r"], ["ring", 42, 0, 242, 52, "b"]]}, {"k": "own", "marks": [["ring", 42, 0, 242, 52, "b"], ["line", 349, 196, 569, 196, "r"]]}, {"k": "own", "marks": [["ring", 42, 0, 242, 52, "b"], ["line", 460, 5, 560, 5, "r"]]}, {"k": "own", "marks": [["ring", 42, 0, 242, 52, "b"], ["ring", 459, 1, 100, 200, "b"]]}]
  },
  "youdo-6": {
   "goal": "We decide: which pencil is longer?",

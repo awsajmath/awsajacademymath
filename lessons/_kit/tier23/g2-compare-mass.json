@@ -29,6 +29,8 @@
   "2c9879c8f8": "Give the fact: 1 kg = 1,000 g is written. Ask, which is more, 800 or 1,000?",
   "830933bb2f": "Point: student points to each long mark from 0 as the class counts in 100s.",
   "6e593995e7": "Show 2 answers: 1 that works and 1 that does not. Ask, which one works? Then find 1 more.",
-  "3aa3c60e80": "Give the first number. The student finds the rest, then tries a different first number."
+  "3aa3c60e80": "Give the first number. The student finds the rest, then tries a different first number.",
+  "78d1bd0bc3": "Smaller: hold a 1 kg bag and a 100 g weight. Which is heavier?",
+  "8a328ef137": "Say 1 kg = 1,000 g first. Then compare 1,000 and 600."
  }
 }

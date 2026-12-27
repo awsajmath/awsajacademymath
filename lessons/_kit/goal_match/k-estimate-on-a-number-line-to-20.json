@@ -1,0 +1,200 @@
+{
+ "id": "K_Estimate_on_a_number_line_to_20",
+ "module": "k_estimate_on_a_number_line_to_20",
+ "gap": "The Exit gave 2 arrows to choose from. The goal is to place a number, and no You Do drew an arrow.",
+ "swap": [
+  [
+   "youdo-0",
+   "youdo-4"
+  ]
+ ],
+ "new": {
+  "exit-0": {
+   "item": "dict(wide=True, prompt=\"Draw an arrow to estimate 14.\", svg=kdraw(10, 20, 10, label_list=[10, 15, 20], mid=H), work=\"\", a=\"just before 15, between 10 and 15\")",
+   "g": {
+    "intro": "In this problem we draw an arrow for 14.",
+    "teach": "Halfway is 15. 14 is 1 less, so it goes just before halfway.",
+    "how": [
+     "Find halfway: 15.",
+     "14 is less than 15.",
+     "Draw the arrow just before halfway."
+    ],
+    "say": "*Halfway* is 15. / 14 is [less] than 15. | It goes / just [before] halfway.",
+    "tier": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+    "watch": "Drawing the arrow after halfway. Response: “Is 14 more or less than 15?”",
+    "concrete": [
+     "Fold a 10 to 20 paper strip in half. The fold is 15.",
+     "Put a counter just before the fold: 14.",
+     "Draw the arrow in the same place."
+    ],
+    "visual": [
+     "Point to the blue mark: 15.",
+     "Say: 14 is before 15.",
+     "Draw the arrow close to the mark, on the left."
+    ],
+    "words": "Find halfway first. Is 14 before or after?",
+    "best": [
+     {
+      "k": "numberline",
+      "from": 10,
+      "to": 20,
+      "labels": "ends",
+      "marks": [
+       15
+      ]
+     },
+     {
+      "k": "estimateline",
+      "from": 10,
+      "to": 20,
+      "half": true,
+      "ticks": "none",
+      "n": 14
+     },
+     {
+      "k": "rekenrek",
+      "beads": 20,
+      "show": 14
+     }
+    ]
+   },
+   "g3": {
+    "say": "Show me what you learned today.",
+    "ask": "Where is halfway? Does 14 go before or after?",
+    "right": "An arrow just before halfway.",
+    "mistake": "Draws the arrow after halfway: thinks 14 is more than 15."
+   },
+   "steps": {
+    "goal": "We decide: where 14 goes on the number line.",
+    "steps": [
+     "The line goes from 10 to 20. Halfway is 15.",
+     "14 is less than 15. It goes before halfway.",
+     "14 is between 10 and 15.",
+     "So draw the arrow between 10 and 15, close to 15."
+    ],
+    "why": "14 is 1 less than 15, so it goes just before halfway.",
+    "say": [
+     "Halfway is 15.",
+     "14 is less than 15.",
+     "It goes before halfway."
+    ],
+    "answer": "Draw the arrow between 10 and 15, close to 15.",
+    "pic": {
+     "first": true,
+     "see": []
+    },
+    "keep": [
+     {
+      "k": "own",
+      "marks": [
+       [
+        "t",
+        340,
+        128,
+        "15",
+        "b",
+        32
+       ]
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "t",
+        340,
+        128,
+        "15",
+        "b",
+        32
+       ],
+       [
+        "arrow",
+        330,
+        40,
+        250,
+        40,
+        "r"
+       ],
+       [
+        "t",
+        290,
+        18,
+        "before",
+        "r",
+        26
+       ]
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "t",
+        340,
+        128,
+        "15",
+        "b",
+        32
+       ],
+       [
+        "path",
+        "M36,72 L338,72",
+        "r"
+       ]
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "t",
+        340,
+        128,
+        "15",
+        "b",
+        32
+       ],
+       [
+        "t",
+        279,
+        14,
+        "14",
+        "r",
+        30
+       ],
+       [
+        "arrow",
+        279,
+        38,
+        279,
+        66,
+        "r"
+       ]
+      ]
+     }
+    ]
+   },
+   "draw": [
+    [
+     "t",
+     279,
+     14,
+     "14",
+     "r",
+     30
+    ],
+    [
+     "arrow",
+     279,
+     38,
+     279,
+     66,
+     "r"
+    ]
+   ],
+   "line": "Draws the arrow just before halfway.",
+   "materials": "1 paper strip (10 to 20), 1 counter"
+  }
+ }
+}

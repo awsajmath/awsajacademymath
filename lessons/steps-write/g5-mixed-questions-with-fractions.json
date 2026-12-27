@@ -208,37 +208,22 @@
   "answer": "3 fourths ÷ 3 = 1 fourth (1/4)."
  },
  "ido-1": {
-  "goal": "We find: the 2 answers, in the right order.",
+  "goal": "We find: the operation, then the rice Omar needs.",
   "steps": [
-   "Line 1: parentheses first. 2/3 + 2/3 = 4/3.",
-   "Then multiply by 3: 4/3 × 3 = 12/3. 3 thirds make 1 whole.",
-   "Line 2: × first. 2/3 × 3 = 6/3 = 2.",
-   "Then add 2/3 to 2.",
-   "So line 1 is 12/3 = 4. Line 2 is 2/3 + 2 = 2 2/3."
+   "Omar makes 1/2 of the recipe. “Of” means multiply. Circle c).",
+   "Write the mixed number as a fraction: 1 1/2 = 3/2.",
+   "Split every half into 2: that makes 6 fourths. Half of them is 3 fourths.",
+   "So 1/2 × 3/2 = 3/4. Omar needs 3/4 cup of rice."
   ],
-  "why": "The numbers are the same, but the order is different.",
+  "why": "Half of 6 fourths is 3 fourths.",
   "say": [
-   "Parentheses first.",
-   "Then × before +."
+   "“Of” means multiply.",
+   "1 1/2 is 3 halves.",
+   "Half of it is 3/4 cup."
   ],
-  "answer": "(2/3 + 2/3) × 3 = 4. 2/3 + 2/3 × 3 = 2 2/3.",
-  "pic": {
-   "fp": "1cyjlq6",
-   "make": [
-    ["Line 1: do the parentheses first. Put 2/3 and 2/3 together: 4 thirds.", {"k": "bar", "rows": [{"lab": "1 whole", "parts": [[3, "", "n"]]}, {"lab": "2/3 + 2/3", "parts": [[1, "1/3", "o"], [1, "1/3", "o"], [1, "1/3", "g"], [1, "1/3", "g"]]}]}],
-    ["Then × 3. Make 3 groups of 4 thirds. Count the thirds. How many wholes is it?", {"k": "frac", "items": [[4, 3], [4, 3], [4, 3]]}],
-    ["Line 2: no parentheses, × goes first. Make 3 groups of 2 thirds. That is 6 thirds: 2 wholes.", {"k": "frac", "items": [[2, 3], [2, 3], [2, 3]]}],
-    ["Then add. Put 1 more 2/3 with the 2 wholes. Count again.", {"k": "frac", "items": [[6, 3], [2, 3, null, "g"]]}]
-   ],
-   "see": [
-    ["Ring the part to do first. Parentheses go first. If there are no parentheses, × goes before +.", {"k": "eq", "rows": ["[(2/3 + 2/3)] × 3", "2/3 + [2/3 × 3]"]}],
-    ["Line 1: 2/3 + 2/3 = 4/3. Then × 3: make 3 jumps of 4/3.", {"k": "line", "lo": 0, "hi": 5, "step": 0.3333333333333333, "lab": [0, 1, 2, 3, 4, 5], "jumps": [[0.0, 1.3333333333333333, "+ 4/3"], [1.3333333333333333, 2.6666666666666665, "+ 4/3"], [2.6666666666666665, 4.0, "+ 4/3"]], "ask": [4]}],
-    ["Line 2: × first. Make 3 jumps of 2/3. They land on 2.", {"k": "line", "lo": 0, "hi": 5, "step": 0.3333333333333333, "lab": [0, 1, 2, 3, 4, 5], "jumps": [[0.0, 0.6666666666666666, "+ 2/3"], [0.6666666666666666, 1.3333333333333333, "+ 2/3"], [1.3333333333333333, 2.0, "+ 2/3"]]}],
-    ["Then add the other 2/3. Make 1 more jump from 2. Count the small marks after 2.", {"k": "line", "lo": 0, "hi": 5, "step": 0.3333333333333333, "lab": [0, 1, 2, 3, 4, 5], "jumps": [[0.0, 0.6666666666666666, "+ 2/3"], [0.6666666666666666, 1.3333333333333333, "+ 2/3"], [1.3333333333333333, 2.0, "+ 2/3"], [2.0, 2.6666666666666665, "+ 2/3"]]}],
-    ["So write each answer. The 2 answers are different.", {"k": "eq", "rows": ["(2/3 + 2/3) × 3 = ?", "2/3 + 2/3 × 3 = ?"]}]
-   ]
-  },
-  "fill": ["4", "2 2/3"]
+  "answer": "c) 1/2 × 1 1/2. Omar needs 3/4 cup of rice.",
+  "keep": [{"k": "cards", "items": ["1 1/2 + 1/2", "1 1/2 − 1/2", "1/2 × 1 1/2"], "now": [2]}, [{"k": "frac", "items": [[3, 2, "3/2"]]}, {"k": "eq", "rows": ["1 1/2 = 3/2"]}], [{"k": "frac", "items": [[3, 2, "6 fourths", "o", 2]]}, {"k": "eq", "rows": ["half of 6 fourths = ?"]}], [{"k": "frac", "items": [[3, 4, "3/4", "b"]]}, {"k": "eq", "rows": ["1/2 × 3/2 = 3/4"]}]],
+  "pic": {"first": true, "see": []}
  },
  "warm-3": {
   "asks": {"n": 4, "2": "Which is the first column that is different?"},
@@ -265,35 +250,25 @@
   }
  },
  "wedo-1": {
-  "goal": "We find: how much rice Omar needs.",
+  "goal": "We find: the 2 answers, in the right order.",
   "steps": [
-   "1/2 of the recipe means 1/2 × 1 1/2.",
-   "1 1/2 = 3/2.",
-   "Multiply the tops and multiply the bottoms.",
-   "So 1/2 × 3/2 = 3/4. Omar needs 3/4 cup of rice."
+   "Line 1: parentheses first. 2/3 + 2/3 = 4/3.",
+   "Then multiply by 3: 4/3 × 3 = 12/3. 3 thirds make 1 whole.",
+   "Line 2: × first. 2/3 × 3 = 6/3 = 2.",
+   "Then add 2/3 to 2.",
+   "So line 1 is 12/3 = 4. Line 2 is 2/3 + 2 = 2 2/3."
   ],
-  "why": "Half of 6 fourths is 3 fourths.",
+  "why": "The numbers are the same, but the order is different.",
   "say": [
-   "1 1/2 is 3 halves.",
-   "Take half of it."
+   "Parentheses first.",
+   "Then × before +."
   ],
-  "answer": "Omar needs 3/4 cup of rice.",
-  "pic": {
-   "fp": "ndatd2",
-   "make": [
-    ["Take paper strips for 1 1/2 cups: 1 whole strip and 1 half. That is 3 halves.", {"k": "frac", "items": [[3, 2]]}],
-    ["Omar needs half. Fold every half into 2 equal parts. Now the parts are fourths.", {"k": "frac", "items": [[3, 2, null, "o", 2]]}],
-    ["Cut out the 6 fourths. Share them into 2 equal groups. Count Omar's fourths.", {"k": "grp", "n": 2, "each": 3, "as": "txt", "t": "1/4 + 1/4 + 1/4", "ring": [0], "names": ["Omar uses", "not used"]}]
-   ],
-   "see": [
-    ["Read the story two times. Circle 1 1/2 cups and 1/2.", {"k": "story", "nums": ["1 1/2 cups", "1/2"], "q": "How much rice does Omar need?"}],
-    ["Draw a bar for 1 1/2 cups. It is 3 halves.", {"k": "bar", "rows": [{"top": "1 1/2 cups", "n": [3, 2.0, "1/2", "o"], "shade": 3}]}],
-    ["Cut every half into 2 equal parts. Each part is 1/4 cup. Count 6 fourths.", {"k": "bar", "rows": [{"top": "1 1/2 cups", "n": [6, 1.0, "1/4", "o"], "shade": 6}]}],
-    ["Omar makes half of the recipe. Shade half of the 6 parts.", {"k": "bar", "rows": [{"top": "1 1/2 cups", "n": [6, 1.0, "1/4", "o"], "shade": 3, "under": [[0, 2, "Omar"]]}]}],
-    ["So count the shaded fourths. Write how much rice Omar needs.", {"k": "bar", "rows": [{"top": "1 1/2 cups", "n": [6, 1.0, "1/4", "o"], "shade": 3, "under": [[0, 2, "?"]]}]}]
-   ]
-  },
-  "fill": ["3/4"]
+  "answer": "(2/3 + 2/3) × 3 = 4. 2/3 + 2/3 × 3 = 2 2/3.",
+  "pic": {"make": [["Line 1: do the parentheses first. Put 2/3 and 2/3 together: 4 thirds.", {"k": "bar", "rows": [{"lab": "1 whole", "parts": [[3, "", "n"]]}, {"lab": "2/3 + 2/3", "parts": [[1, "1/3", "o"], [1, "1/3", "o"], [1, "1/3", "g"], [1, "1/3", "g"]]}]}], ["Then × 3. Make 3 groups of 4 thirds. Count the thirds. How many wholes is it?", {"k": "frac", "items": [[4, 3], [4, 3], [4, 3]]}], ["Line 2: no parentheses, × goes first. Make 3 groups of 2 thirds. That is 6 thirds: 2 wholes.", {"k": "frac", "items": [[2, 3], [2, 3], [2, 3]]}], ["Then add. Put 1 more 2/3 with the 2 wholes. Count again.", {"k": "frac", "items": [[6, 3], [2, 3, null, "g"]]}]], "see": [["Ring the part to do first. Parentheses go first. If there are no parentheses, × goes before +.", {"k": "eq", "rows": ["[(2/3 + 2/3)] × 3", "2/3 + [2/3 × 3]"]}], ["Line 1: 2/3 + 2/3 = 4/3. Then × 3: make 3 jumps of 4/3.", {"k": "line", "lo": 0, "hi": 5, "step": 0.3333333333333333, "lab": [0, 1, 2, 3, 4, 5], "jumps": [[0.0, 1.3333333333333333, "+ 4/3"], [1.3333333333333333, 2.6666666666666665, "+ 4/3"], [2.6666666666666665, 4.0, "+ 4/3"]], "ask": [4]}], ["Line 2: × first. Make 3 jumps of 2/3. They land on 2.", {"k": "line", "lo": 0, "hi": 5, "step": 0.3333333333333333, "lab": [0, 1, 2, 3, 4, 5], "jumps": [[0.0, 0.6666666666666666, "+ 2/3"], [0.6666666666666666, 1.3333333333333333, "+ 2/3"], [1.3333333333333333, 2.0, "+ 2/3"]]}], ["Then add the other 2/3. Make 1 more jump from 2. Count the small marks after 2.", {"k": "line", "lo": 0, "hi": 5, "step": 0.3333333333333333, "lab": [0, 1, 2, 3, 4, 5], "jumps": [[0.0, 0.6666666666666666, "+ 2/3"], [0.6666666666666666, 1.3333333333333333, "+ 2/3"], [1.3333333333333333, 2.0, "+ 2/3"], [2.0, 2.6666666666666665, "+ 2/3"]]}], ["So write each answer. The 2 answers are different.", {"k": "eq", "rows": ["(2/3 + 2/3) × 3 = ?", "2/3 + 2/3 × 3 = ?"]}]]},
+  "fill": [
+   "4",
+   "2 2/3"
+  ]
  },
  "wedo-2": {
   "goal": "We find: (2/3 + 2/3) ÷ 3.",
@@ -394,37 +369,6 @@
   "fill": ["1 1/8"]
  },
  "youdo-5": {
-  "goal": "We find: the perimeter of the square.",
-  "steps": [
-   "A square has 4 equal sides.",
-   "Add the 4 sides: 4 × 3/4 = 12/4.",
-   "4 fourths make 1 m.",
-   "So 12/4 = 3. The perimeter is 3 m. Circle a)."
-  ],
-  "why": "The perimeter is the length all the way around.",
-  "say": [
-   "4 sides of 3 fourths.",
-   "12 fourths is 3 wholes."
-  ],
-  "answer": "a) The perimeter is 3 m.",
-  "pic": {
-   "fp": "vs0awo",
-   "make": [
-    ["Take 4 strips of 1 m. Color 3/4 m on each. Each colored part is 1 side of the square.", {"k": "frac", "items": [[3, 4, "side 1", "o"], [3, 4, "side 2", "g"], [3, 4, "side 3", "p"], [3, 4, "side 4", "y"]]}],
-    ["Put the 4 colored parts in one long line. Each has 3 fourths. Count the fourths: 12.", {"k": "bar", "rows": [{"parts": [[1, "1/4", "o"], [1, "1/4", "o"], [1, "1/4", "o"], [1, "1/4", "g"], [1, "1/4", "g"], [1, "1/4", "g"], [1, "1/4", "p"], [1, "1/4", "p"], [1, "1/4", "p"], [1, "1/4", "y"], [1, "1/4", "y"], [1, "1/4", "y"]]}]}],
-    ["4 fourths make 1 m. Make groups of 4 fourths. Count the groups.", {"+": 1, "rows": [{"parts": [[1, "1/4", "o"], [1, "1/4", "o"], [1, "1/4", "o"], [1, "1/4", "g"], [1, "1/4", "g"], [1, "1/4", "g"], [1, "1/4", "p"], [1, "1/4", "p"], [1, "1/4", "p"], [1, "1/4", "y"], [1, "1/4", "y"], [1, "1/4", "y"]], "under": [[0, 3, "1 m"], [4, 7, "1 m"], [8, 11, "1 m"]]}]}]
-   ],
-   "see": [
-    ["Draw the square. It has 4 equal sides. Write 3/4 m on each side.", {"k": "shape", "shapes": [{"p": [[0, 0], [3, 0], [3, 3], [0, 3]], "sides": ["3/4 m", "3/4 m", "3/4 m", "3/4 m"], "right": [0, 1, 2, 3], "ticks": [1, 1, 1, 1]}]}],
-    ["The perimeter is all the way around: 4 sides. Draw the 4 sides in one line.", {"k": "bar", "rows": [{"top": "?", "parts": [[3, "3/4", "o"], [3, "3/4", "g"], [3, "3/4", "p"], [3, "3/4", "y"]]}]}],
-    ["Cut every side into fourths. 4 × 3 = 12 fourths.", {"k": "bar", "rows": [{"top": "?", "parts": [[1, "1/4", "o"], [1, "1/4", "o"], [1, "1/4", "o"], [1, "1/4", "g"], [1, "1/4", "g"], [1, "1/4", "g"], [1, "1/4", "p"], [1, "1/4", "p"], [1, "1/4", "p"], [1, "1/4", "y"], [1, "1/4", "y"], [1, "1/4", "y"]]}]}],
-    ["4 fourths make 1 m. Put the fourths in groups of 4.", {"k": "bar", "rows": [{"top": "?", "parts": [[1, "1/4", "o"], [1, "1/4", "o"], [1, "1/4", "o"], [1, "1/4", "g"], [1, "1/4", "g"], [1, "1/4", "g"], [1, "1/4", "p"], [1, "1/4", "p"], [1, "1/4", "p"], [1, "1/4", "y"], [1, "1/4", "y"], [1, "1/4", "y"]], "under": [[0, 3, "1 m"], [4, 7, "1 m"], [8, 11, "1 m"]]}]}],
-    ["So count the meters. Circle that perimeter.", {"+": 1}]
-   ]
-  },
-  "fill": ["3 m"]
- },
- "youdo-6": {
   "asks": {"n": 4, "2": "Which parts are bigger: ninths or twelfths?"},
   "goal": "We decide: true or false for each one.",
   "steps": [
@@ -441,6 +385,25 @@
   ],
   "answer": "2/3 + 2/3 × 3 = 4: False (it is 2 2/3). (2/3 + 2/3) × 3 = 4: True. 1/9 > 1/12: True.",
   "pic": {"fp": "5azdic", "make": [["Line 1 has no parentheses. × goes first. Make 3 groups of 2/3: 2 wholes.", {"k": "frac", "items": [[2, 3], [2, 3], [2, 3]]}], ["Then add 1 more 2/3. Put it with the 2 wholes. Is it 4 wholes?", {"k": "frac", "items": [[6, 3], [2, 3, null, "g"]]}], ["Line 2 has parentheses. 2/3 + 2/3 is 4 thirds. Make 3 groups. Count the thirds. Is it 4 wholes?", {"k": "frac", "items": [[4, 3], [4, 3], [4, 3]]}], ["Line 3: put a 1/9 strip over a 1/12 strip. Which part is longer?", {"k": "frac", "items": [[1, 9, "1/9"], [1, 12, "1/12", "g"]]}]], "see": [["Lines 1 and 2: ring what goes first. Parentheses go first. Then × goes before +.", {"k": "eq", "rows": ["2/3 + [2/3 × 3]", "[(2/3 + 2/3)] × 3"]}], ["Line 1: 3 jumps of 2/3 land on 2. Then 1 more jump of 2/3. Look at 4.", {"k": "line", "lo": 0, "hi": 5, "step": 0.3333333333333333, "lab": [0, 1, 2, 3, 4, 5], "jumps": [[0.0, 0.6666666666666666, "+ 2/3"], [0.6666666666666666, 1.3333333333333333, "+ 2/3"], [1.3333333333333333, 2.0, "+ 2/3"], [2.0, 2.6666666666666665, "+ 2/3"]], "ring": [4]}], ["Line 2: 2/3 + 2/3 = 4/3. Make 3 jumps of 4/3. Look at 4.", {"k": "line", "lo": 0, "hi": 5, "step": 0.3333333333333333, "lab": [0, 1, 2, 3, 4, 5], "jumps": [[0.0, 1.3333333333333333, "+ 4/3"], [1.3333333333333333, 2.6666666666666665, "+ 4/3"], [2.6666666666666665, 4.0, "+ 4/3"]], "ring": [4]}], ["Line 3: cut one whole into 9 parts and one into 12 parts. Compare 1 part of each.", {"k": "frac", "items": [[1, 9, "1/9"], [1, 12, "1/12", "g"]]}], ["So answer the question in each row. Circle True or False.", {"k": "tab", "head": ["line", "look at"], "rows": [["2/3 + 2/3 × 3 = 4", "Does it make 4?"], ["(2/3 + 2/3) × 3 = 4", "Does it make 4?"], ["1/9 > 1/12", "Is 1/9 greater?"]]}]], "write": [{"k": "line", "lo": 0, "hi": 5, "step": 0.3333333333333333, "lab": [0, 1, 2, 3, 4, 5], "jumps": [[0.0, 0.6666666666666666, "+ 2/3"], [0.6666666666666666, 1.3333333333333333, "+ 2/3"], [1.3333333333333333, 2.0, "+ 2/3"], [2.0, 2.6666666666666665, "+ 2/3"]], "ring": [4]}, {"k": "line", "lo": 0, "hi": 5, "step": 0.3333333333333333, "lab": [0, 1, 2, 3, 4, 5], "jumps": [[0.0, 1.3333333333333333, "+ 4/3"], [1.3333333333333333, 2.6666666666666665, "+ 4/3"], [2.6666666666666665, 4.0, "+ 4/3"]], "ring": [4]}, {"k": "frac", "items": [[1, 9, "1/9"], [1, 12, "1/12", "g"]]}, {"k": "tab", "head": ["line", "check", "answer"], "rows": [["2/3 + 2/3 × 3 = 4", "It makes 2 2/3", "False"], ["(2/3 + 2/3) × 3 = 4", "It makes 4", "True"], ["1/9 > 1/12", "1/9 is greater", "True"]], "hc": [2]}]}
+ },
+ "youdo-6": {
+  "goal": "We find: the perimeter of the square.",
+  "steps": [
+   "A square has 4 equal sides.",
+   "Add the 4 sides: 4 × 3/4 = 12/4.",
+   "4 fourths make 1 m.",
+   "So 12/4 = 3. The perimeter is 3 m. Circle a)."
+  ],
+  "why": "The perimeter is the length all the way around.",
+  "say": [
+   "4 sides of 3 fourths.",
+   "12 fourths is 3 wholes."
+  ],
+  "answer": "a) The perimeter is 3 m.",
+  "pic": {"fp": "vs0awo", "make": [["Take 4 strips of 1 m. Color 3/4 m on each. Each colored part is 1 side of the square.", {"k": "frac", "items": [[3, 4, "side 1", "o"], [3, 4, "side 2", "g"], [3, 4, "side 3", "p"], [3, 4, "side 4", "y"]]}], ["Put the 4 colored parts in one long line. Each has 3 fourths. Count the fourths: 12.", {"k": "bar", "rows": [{"parts": [[1, "1/4", "o"], [1, "1/4", "o"], [1, "1/4", "o"], [1, "1/4", "g"], [1, "1/4", "g"], [1, "1/4", "g"], [1, "1/4", "p"], [1, "1/4", "p"], [1, "1/4", "p"], [1, "1/4", "y"], [1, "1/4", "y"], [1, "1/4", "y"]]}]}], ["4 fourths make 1 m. Make groups of 4 fourths. Count the groups.", {"+": 1, "rows": [{"parts": [[1, "1/4", "o"], [1, "1/4", "o"], [1, "1/4", "o"], [1, "1/4", "g"], [1, "1/4", "g"], [1, "1/4", "g"], [1, "1/4", "p"], [1, "1/4", "p"], [1, "1/4", "p"], [1, "1/4", "y"], [1, "1/4", "y"], [1, "1/4", "y"]], "under": [[0, 3, "1 m"], [4, 7, "1 m"], [8, 11, "1 m"]]}]}]], "see": [["Draw the square. It has 4 equal sides. Write 3/4 m on each side.", {"k": "shape", "shapes": [{"p": [[0, 0], [3, 0], [3, 3], [0, 3]], "sides": ["3/4 m", "3/4 m", "3/4 m", "3/4 m"], "right": [0, 1, 2, 3], "ticks": [1, 1, 1, 1]}]}], ["The perimeter is all the way around: 4 sides. Draw the 4 sides in one line.", {"k": "bar", "rows": [{"top": "?", "parts": [[3, "3/4", "o"], [3, "3/4", "g"], [3, "3/4", "p"], [3, "3/4", "y"]]}]}], ["Cut every side into fourths. 4 × 3 = 12 fourths.", {"k": "bar", "rows": [{"top": "?", "parts": [[1, "1/4", "o"], [1, "1/4", "o"], [1, "1/4", "o"], [1, "1/4", "g"], [1, "1/4", "g"], [1, "1/4", "g"], [1, "1/4", "p"], [1, "1/4", "p"], [1, "1/4", "p"], [1, "1/4", "y"], [1, "1/4", "y"], [1, "1/4", "y"]]}]}], ["4 fourths make 1 m. Put the fourths in groups of 4.", {"k": "bar", "rows": [{"top": "?", "parts": [[1, "1/4", "o"], [1, "1/4", "o"], [1, "1/4", "o"], [1, "1/4", "g"], [1, "1/4", "g"], [1, "1/4", "g"], [1, "1/4", "p"], [1, "1/4", "p"], [1, "1/4", "p"], [1, "1/4", "y"], [1, "1/4", "y"], [1, "1/4", "y"]], "under": [[0, 3, "1 m"], [4, 7, "1 m"], [8, 11, "1 m"]]}]}], ["So count the meters. Circle that perimeter.", {"+": 1}]]},
+  "fill": [
+   "3 m"
+  ]
  },
  "youdo-7": {
   "goal": "We find: 2 ways that work.",
@@ -494,22 +457,22 @@
   "fill": ["7 4/5 m"]
  },
  "exit-1": {
-  "goal": "We find: 3/4 + 3/4 × 4.",
+  "goal": "We find: the milk for half of the recipe.",
   "steps": [
-   "Look for × and +. Do × before +.",
-   "Do 3/4 × 4 first: 4 groups of 3 fourths make 12 fourths. That is 3 wholes.",
-   "Now add: 3/4 + 3.",
-   "So 3/4 + 3/4 × 4 = 3 3/4."
+   "Mona makes 1/2 of the recipe. “Of” means multiply: 1/2 × 1 3/4.",
+   "Write the mixed number as a fraction: 1 3/4 = 7/4.",
+   "Split every fourth into 2: that makes 14 eighths. Half of them is 7 eighths.",
+   "So 1/2 × 7/4 = 7/8. Mona needs 7/8 cup of milk."
   ],
-  "why": "There are no parentheses, so × comes before +.",
+  "why": "Half of 14 eighths is 7 eighths.",
   "say": [
-   "× before +.",
-   "3/4 × 4 = 3.",
-   "3/4 + 3 = 3 3/4."
+   "“Of” means multiply.",
+   "1 3/4 is 7 fourths.",
+   "Half of it is 7/8 cup."
   ],
-  "answer": "3 3/4",
-  "keep": [{"k": "eq", "rows": ["3/4 + [3/4 × 4]"]}, [{"k": "frac", "items": [[3, 4, "3/4", "r"], [3, 4, "3/4", "b"], [3, 4, "3/4", "g"], [3, 4, "3/4", "y"]]}, {"k": "eq", "rows": ["3/4 × 4 = 12/4 = 3"]}], [{"k": "frac", "items": [[3, 4, "3/4", "r"], [12, 4, "3", "b"]]}, {"k": "eq", "rows": ["3/4 + 3 = ?"]}], [{"k": "frac", "items": [[3, 4, "3/4", "r"], [12, 4, "3", "b"]]}, {"k": "eq", "rows": ["3/4 + 3/4 × 4 = 3 3/4"]}]],
-  "pic": {"make": [["× goes first. Make 4 groups of 3/4 with fraction strips.", [{"k": "eq", "rows": ["3/4 + [3/4 × 4]"]}, {"k": "frac", "items": [[3, 4, "3/4"], [3, 4, "3/4"], [3, 4, "3/4"]]}]], ["Put the 12 fourths together. How many wholes do they make?", [{"k": "eq", "rows": ["3/4 × 4 = ?"]}, {"k": "frac", "items": [[12, 4]]}]], ["They make 3 wholes. Now add 3/4 more. How much in all?", [{"k": "eq", "rows": ["3/4 + 3 = ?"]}, {"k": "frac", "items": [[3, 4, "3/4", "g"], [12, 4, "3"]]}]]], "see": [["Look at the signs: + and ×. Which one goes first?", {"k": "eq", "rows": ["3/4 + 3/4 × 4"]}], ["× goes first. Make 4 jumps of 3/4. Where do you land?", [{"k": "eq", "rows": ["3/4 + [3/4 × 4]"]}, {"k": "line", "lo": 0, "hi": 4, "step": 0.3333333333333333, "lab": [0, 1, 4], "jumps": [[0, 0.6666666666666666, "3/4"], [0.6666666666666666, 1.3333333333333333, "3/4"], [1.3333333333333333, 3, "3/4"]], "ask": [3]}]], ["You land on 3. Now do 3/4 + 3.", [{"k": "eq", "rows": ["3/4 + [3]"]}, {"k": "line", "lo": 0, "hi": 4, "step": 0.3333333333333333, "lab": [0, 1, 3, 4], "jumps": [[0, 0.6666666666666666, "3/4"], [0.6666666666666666, 1.3333333333333333, "3/4"], [1.3333333333333333, 3, "3/4"]], "ring": [3]}]], ["So jump 3/4 more. Write where you land.", [{"k": "eq", "rows": ["3/4 + 3 = ?"]}, {"k": "line", "lo": 0, "hi": 4, "step": 0.3333333333333333, "lab": [0, 1, 3, 4], "jumps": [[0, 0.6666666666666666, "3/4"], [0.6666666666666666, 1.3333333333333333, "3/4"], [1.3333333333333333, 3, "3/4"], [3, 2.6666666666666665, "+ 3/4"]], "pts": [[2.6666666666666665, "?"]]}]]]}
+  "answer": "Mona needs 7/8 cup of milk.",
+  "keep": [{"k": "eq", "rows": ["1/2 of 1 3/4", "1/2 × 1 3/4"]}, [{"k": "frac", "items": [[7, 4, "7/4"]]}, {"k": "eq", "rows": ["1 3/4 = 7/4"]}], [{"k": "frac", "items": [[7, 4, "14 eighths", "o", 2]]}, {"k": "eq", "rows": ["half of 14 eighths = ?"]}], [{"k": "frac", "items": [[7, 8, "7/8", "b"]]}, {"k": "eq", "rows": ["1/2 × 7/4 = 7/8"]}]],
+  "pic": {"first": true, "see": []}
  },
  "exit-0": {
   "goal": "We find: the perimeter of the rectangle.",

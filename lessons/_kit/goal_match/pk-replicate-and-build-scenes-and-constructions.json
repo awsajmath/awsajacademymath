@@ -1,0 +1,245 @@
+{
+ "id": "PK_Replicate_and_build_scenes_and_constructions",
+ "module": "pk_replicate_and_build_scenes_and_constructions",
+ "gap": "The goal is to copy a scene. The Exit asked only to circle the cat behind the tree.",
+ "new": {
+  "exit-0": {
+   "item": "dict(wide=True, prompt=\"Copy the scene. Draw the ball. Say where it is.\", svg=_w(side(F(scene([(\"tree\", 80, 190, 150), (\"ball\", 190, 196, 54), (\"house\", 290, 190, 120)], 370, 230)), F(scene([(\"tree\", 80, 190, 150), (\"house\", 290, 190, 120)], 370, 230)), gap=36)), work=\"\", a=\"a ball drawn in between the tree and the house. “The ball is in between the tree and the house.”\")",
+   "g": {
+    "intro": "In this problem we copy the scene. We draw the ball.",
+    "teach": "A copy has the same things in the same places.",
+    "how": [
+     "Look at the first picture.",
+     "Find the ball: in between.",
+     "Draw it in the same place.",
+     "Say where it is."
+    ],
+    "say": "Same thing, / *same place*. | The ball is / [in between] the tree / and the house.",
+    "tier": "Use toys: put the ball in between the 2 toys first.",
+    "watch": "Drawing the ball next to the house, on the far side. Response: “Look at the first picture.”",
+    "concrete": [
+     "Put a toy tree and a toy house on a mat.",
+     "Put a ball in between them.",
+     "Copy it on a mat next to it."
+    ],
+    "visual": [
+     "Point to the ball in the first picture.",
+     "Point to the same place in the copy.",
+     "Draw the ball."
+    ],
+    "words": "What is on each side of the ball? Draw it in the same place.",
+    "best": [
+     {
+      "k": "placescene",
+      "scene": "park",
+      "items": [
+       [
+        "ball",
+        "between",
+        "tree",
+        "house"
+       ]
+      ],
+      "ask": "between",
+      "hide": true
+     },
+     {
+      "k": "topview",
+      "job": "row",
+      "ask": "between",
+      "items": [
+       "tree",
+       "ball",
+       "house"
+      ],
+      "of": "ball",
+      "boxes": true
+     },
+     {
+      "k": "topview",
+      "items": [
+       [
+        0,
+        1,
+        "tree"
+       ],
+       [
+        1,
+        1,
+        "ball"
+       ],
+       [
+        2,
+        1,
+        "house"
+       ]
+      ],
+      "cols": 3,
+      "rows": 3,
+      "view": "side",
+      "copy": true,
+      "words": true
+     }
+    ]
+   },
+   "g3": {
+    "say": "Copy the scene. Draw the ball.",
+    "ask": "Where is the ball?",
+    "right": "In between the tree and the house.",
+    "mistake": "Draws the ball in another place."
+   },
+   "steps": {
+    "goal": "We find: the same place for the ball.",
+    "steps": [
+     "Look at the first picture. Find the ball.",
+     "What is on each side of it?",
+     "The tree and the house. Find them here.",
+     "So draw the ball in between."
+    ],
+    "why": "A copy has the same things in the same places.",
+    "say": [
+     "The tree is on this side.",
+     "The house is on that side.",
+     "The ball is in between."
+    ],
+    "answer": "The ball is in between the tree and the house.",
+    "keep": [
+     {
+      "k": "own",
+      "crop": [
+       -4,
+       -4,
+       828,
+       260
+      ],
+      "marks": [
+       [
+        "oval",
+        171,
+        150,
+        60,
+        60
+       ]
+      ]
+     },
+     {
+      "k": "own",
+      "crop": [
+       -4,
+       -4,
+       828,
+       260
+      ],
+      "marks": [
+       [
+        "oval",
+        171,
+        150,
+        60,
+        60
+       ],
+       [
+        "ring",
+        33,
+        46,
+        112,
+        164
+       ],
+       [
+        "ring",
+        231,
+        76,
+        140,
+        136
+       ]
+      ]
+     },
+     {
+      "k": "own",
+      "crop": [
+       -4,
+       -4,
+       828,
+       260
+      ],
+      "marks": [
+       [
+        "ring",
+        461,
+        46,
+        112,
+        164
+       ],
+       [
+        "ring",
+        659,
+        76,
+        140,
+        136
+       ],
+       [
+        "t",
+        629,
+        180,
+        "?",
+        "k",
+        40
+       ]
+      ]
+     },
+     {
+      "k": "own",
+      "crop": [
+       -4,
+       -4,
+       828,
+       260
+      ],
+      "marks": [
+       [
+        "paint",
+        "M608 180a21 21 0 1 0 42 0a21 21 0 1 0 -42 0Z",
+        "y",
+        1
+       ],
+       [
+        "paint",
+        "M608 180Q629 166.3 650 180Q629 166.3 608 180Z",
+        "y",
+        1
+       ],
+       [
+        "oval",
+        599,
+        150,
+        60,
+        60,
+        "b"
+       ]
+      ]
+     }
+    ],
+    "pic": {
+     "first": true,
+     "see": []
+    }
+   },
+   "materials": "1 toy tree, 1 toy house, 1 ball",
+   "line": "Draws the ball in between the tree and the house, and says so.",
+   "draw": [
+    [
+     "paint",
+     "M608 180a21 21 0 1 0 42 0a21 21 0 1 0 -42 0Z",
+     "y",
+     1
+    ],
+    [
+     "paint",
+     "M608 180Q629 166.3 650 180Q629 166.3 608 180Z",
+     "y",
+     1
+    ]
+   ]
+  }
+ }
+}

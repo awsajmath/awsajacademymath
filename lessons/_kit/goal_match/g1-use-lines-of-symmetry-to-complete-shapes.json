@@ -1,0 +1,353 @@
+{
+ "id": "G1_Use_lines_of_symmetry_to_complete_shapes",
+ "module": "g1_use_lines_of_symmetry_to_complete_shapes",
+ "gap": "We Do 3 (circle the shapes that have a line of symmetry) was last lesson's skill and no I Do shows it. The goal is to complete a shape.",
+ "new": {
+  "wedo-2": {
+   "item": "dict(prompt=\"Complete the shape. Count the squares.\", wide=True, svg=half([(3, 1), (2, 1), (1, 3), (2, 5), (3, 5)], fill=\"purple\"), work=\"\", a=\"a hexagon: 1, 2 and 1 squares right\", notes=\"Partners: A counts the squares to each vertex, B marks the vertex on the other side: 1, 2, 1. Join with a ruler. It has 6 sides: a hexagon.\")",
+   "g": {
+    "intro": "In this problem we complete a shape with slanted sides.",
+    "teach": "Each vertex has its own count: 1, 2 and 1 squares from the line. Count the same on the other side.",
+    "how": [
+     "Top vertex: 1 square. Mark 1 on the other side.",
+     "Middle vertex: 2 squares. Mark 2.",
+     "Bottom vertex: 1 square. Mark 1.",
+     "Join with a ruler. It is a hexagon."
+    ],
+    "say": "I count *1, 2, 1* / on this side. | I count [1], [2], [1] / on the other side. / Then I join.",
+    "tier": "Partly done: mark the top and bottom vertices. The student marks the middle one, then joins.",
+    "watch": "Marking the middle vertex 1 square away. Response: “Count from the line: 1, 2.”",
+    "concrete": [
+     "Make the half shape on a geoboard.",
+     "Stand a small mirror on the line. Look in it.",
+     "Stretch a second band to match."
+    ],
+    "visual": [
+     "Point to each vertex. Count the squares to the red line.",
+     "Mark a dot the same number on the other side.",
+     "Join the dots with a ruler."
+    ],
+    "words": "How many squares is this vertex from the line?",
+    "best": [
+     {
+      "k": "paperfold",
+      "job": "mirror",
+      "sh": "shape",
+      "pts": [
+       [
+        0,
+        -120
+       ],
+       [
+        60,
+        -120
+       ],
+       [
+        120,
+        0
+       ],
+       [
+        60,
+        120
+       ],
+       [
+        0,
+        120
+       ]
+      ],
+      "ask": "draw",
+      "also": "The other half matches. It is a *hexagon*."
+     },
+     {
+      "k": "geoboard",
+      "size": 5,
+      "shapes": [
+       [
+        [
+         1,
+         0
+        ],
+        [
+         3,
+         0
+        ],
+        [
+         4,
+         2
+        ],
+        [
+         3,
+         4
+        ],
+        [
+         1,
+         4
+        ],
+        [
+         0,
+         2
+        ]
+       ]
+      ],
+      "show": [
+       "sides",
+       "vertices"
+      ]
+     },
+     {
+      "k": "grid",
+      "cols": 6,
+      "rows": 6
+     }
+    ]
+   },
+   "g3": {
+    "say": "Each vertex has a partner the same distance from the line.",
+    "ask": "How many squares is the middle vertex from the line?",
+    "right": "New vertices 1, 2 and 1 squares right of the line. It is a hexagon.",
+    "mistake": "Draws the same half again: a copy, not a mirror."
+   },
+   "steps": {
+    "goal": "We find: the other half of the shape.",
+    "steps": [
+     "Find the 3 vertices that are not on the line.",
+     "Count the squares to the line: 1, 2 and 1.",
+     "Count the same on the other side. Mark each vertex.",
+     "So join the vertices with a ruler. It is a hexagon."
+    ],
+    "why": "Each vertex has a partner the same distance from the line.",
+    "say": [
+     "1, 2, 1 on this side.",
+     "1, 2, 1 on the other side.",
+     "Then I join."
+    ],
+    "answer": "A hexagon: the new vertices are 1, 2 and 1 squares right of the line.",
+    "keep": [
+     {
+      "k": "own",
+      "marks": [
+       [
+        "dot",
+        76,
+        44,
+        "r"
+       ],
+       [
+        "dot",
+        44,
+        108,
+        "r"
+       ],
+       [
+        "dot",
+        76,
+        172,
+        "r"
+       ]
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "dot",
+        76,
+        44,
+        "r"
+       ],
+       [
+        "dot",
+        44,
+        108,
+        "r"
+       ],
+       [
+        "dot",
+        76,
+        172,
+        "r"
+       ],
+       [
+        "arrow",
+        76,
+        44,
+        105,
+        44,
+        "r"
+       ],
+       [
+        "t",
+        92,
+        34,
+        "1",
+        "k",
+        24
+       ],
+       [
+        "arrow",
+        44,
+        108,
+        105,
+        108,
+        "r"
+       ],
+       [
+        "t",
+        76,
+        98,
+        "2",
+        "k",
+        24
+       ],
+       [
+        "arrow",
+        76,
+        172,
+        105,
+        172,
+        "r"
+       ],
+       [
+        "t",
+        92,
+        192,
+        "1",
+        "k",
+        24
+       ]
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "dot",
+        76,
+        44,
+        "r"
+       ],
+       [
+        "dot",
+        44,
+        108,
+        "r"
+       ],
+       [
+        "dot",
+        76,
+        172,
+        "r"
+       ],
+       [
+        "dot",
+        140,
+        44,
+        "b"
+       ],
+       [
+        "dot",
+        172,
+        108,
+        "b"
+       ],
+       [
+        "dot",
+        140,
+        172,
+        "b"
+       ],
+       [
+        "arrow",
+        108,
+        44,
+        134,
+        44,
+        "b"
+       ],
+       [
+        "t",
+        124,
+        34,
+        "1",
+        "k",
+        24
+       ],
+       [
+        "arrow",
+        108,
+        108,
+        166,
+        108,
+        "b"
+       ],
+       [
+        "t",
+        140,
+        98,
+        "2",
+        "k",
+        24
+       ],
+       [
+        "arrow",
+        108,
+        172,
+        134,
+        172,
+        "b"
+       ],
+       [
+        "t",
+        124,
+        192,
+        "1",
+        "k",
+        24
+       ]
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "dot",
+        140,
+        44,
+        "b"
+       ],
+       [
+        "dot",
+        172,
+        108,
+        "b"
+       ],
+       [
+        "dot",
+        140,
+        172,
+        "b"
+       ],
+       [
+        "path",
+        "M108,44 L140,44 L172,108 L140,172 L108,172",
+        "b"
+       ]
+      ]
+     }
+    ],
+    "pic": {
+     "first": true,
+     "see": []
+    }
+   },
+   "materials": "1 small mirror, 1 ruler",
+   "draw": [
+    [
+     "path",
+     "M108,44 L140,44 L172,108 L140,172 L108,172",
+     "r"
+    ]
+   ]
+  }
+ }
+}

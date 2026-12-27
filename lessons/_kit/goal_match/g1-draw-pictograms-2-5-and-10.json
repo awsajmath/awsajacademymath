@@ -1,0 +1,433 @@
+{
+ "id": "G1_Draw_pictograms_2_5_and_10",
+ "module": "g1_draw_pictograms_2_5_and_10",
+ "gap": "I Do 2, We Do 3 and You Do 4 use half a circle. The Exit never asked for one.",
+ "new": {
+  "exit-1": {
+   "item": "dict(wide=True, prompt=\"Draw 9 days. 1 circle = 2 days.\", svg=pictogram([\"sun\"],[None],key=\"2 days\",head=(\"Weather\",\"Picture graph\"),given=[9],ghead=\"Days\",slots=5), work=\"\", a=\"4 circles and a half circle\")",
+   "g": {
+    "intro": "In this problem the key is 2. We draw 9 days.",
+    "teach": "2, 4, 6, 8 is 4 circles. 1 more day is half a circle.",
+    "how": [
+     "Count in 2s: 2, 4, 6, 8. Draw 4 circles.",
+     "1 more makes 9.",
+     "Draw half a circle for 1."
+    ],
+    "say": "1 circle is 2 days. / 2, 4, 6, 8: [4] circles. | *1 more* day / is [half] a circle.",
+    "tier": "First task: count in 2s to 8 and draw 4 circles.",
+    "watch": "Drawing 5 circles. Response: “5 circles is 10. How do we show only 1 more?”",
+    "concrete": [
+     "Take 9 cubes. Snap them in 2s.",
+     "4 towers of 2 and 1 cube left over.",
+     "A tower is a circle. The 1 cube is half a circle."
+    ],
+    "visual": [
+     "Write 2, 4, 6, 8 over the circles.",
+     "Draw half a circle for the last 1.",
+     "Write 9 over it."
+    ],
+    "words": "1 circle is 2. Half a circle is 1.",
+    "best": [
+     {
+      "k": "pictogram",
+      "mode": "picture",
+      "cats": [
+       "sun"
+      ],
+      "vals": [
+       9
+      ],
+      "key": 2,
+      "unit": "days",
+      "icon": "circle"
+     },
+     {
+      "k": "numberline",
+      "from": 0,
+      "to": 10,
+      "step": 1,
+      "labels": "all",
+      "jumps": [
+       [
+        0,
+        2,
+        "+2"
+       ],
+       [
+        2,
+        4,
+        "+2"
+       ],
+       [
+        4,
+        6,
+        "+2"
+       ],
+       [
+        6,
+        8,
+        "+2"
+       ],
+       [
+        8,
+        9,
+        "+1"
+       ]
+      ]
+     },
+     {
+      "k": "counters",
+      "n": 9,
+      "rows": 2
+     }
+    ]
+   },
+   "g3": {
+    "say": "Show me what you learned today on your own.",
+    "ask": "What does half a circle show?",
+    "right": "1: tennis 2, football 5 circles · 2: 4 circles and a half circle",
+    "mistake": "Draws 9 circles: one for each day, not one for 2."
+   },
+   "steps": {
+    "goal": "We find: how many circles show 9 days.",
+    "steps": [
+     "Look at the key: 1 circle = 2 days.",
+     "Count in 2s: 2, 4, 6, 8. Draw a circle for each 2.",
+     "9 is 1 more than 8. 1 is half of 2.",
+     "So draw 4 circles and half a circle."
+    ],
+    "why": "1 circle is 2 days, so half a circle is 1 day.",
+    "say": [
+     "2, 4, 6, 8: 4 circles.",
+     "1 more is half a circle."
+    ],
+    "answer": "4 circles and half a circle.",
+    "keep": [
+     {
+      "k": "own",
+      "marks": [
+       [
+        "ring",
+        262,
+        4,
+        222,
+        52
+       ]
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "ring",
+        136,
+        131,
+        94,
+        54
+       ],
+       [
+        "path",
+        "M246,158 a16,16 0 1,0 32,0 a16,16 0 1,0 -32,0 Z",
+        "b"
+       ],
+       [
+        "path",
+        "M292,158 a16,16 0 1,0 32,0 a16,16 0 1,0 -32,0 Z",
+        "b"
+       ],
+       [
+        "path",
+        "M338,158 a16,16 0 1,0 32,0 a16,16 0 1,0 -32,0 Z",
+        "b"
+       ],
+       [
+        "path",
+        "M384,158 a16,16 0 1,0 32,0 a16,16 0 1,0 -32,0 Z",
+        "b"
+       ],
+       [
+        "t",
+        262,
+        206,
+        "2",
+        "k",
+        22
+       ],
+       [
+        "t",
+        308,
+        206,
+        "4",
+        "k",
+        22
+       ],
+       [
+        "t",
+        354,
+        206,
+        "6",
+        "k",
+        22
+       ],
+       [
+        "t",
+        400,
+        206,
+        "8",
+        "k",
+        22
+       ]
+      ],
+      "crop": [
+       0,
+       0,
+       505,
+       222
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "path",
+        "M246,158 a16,16 0 1,0 32,0 a16,16 0 1,0 -32,0 Z",
+        "b"
+       ],
+       [
+        "path",
+        "M292,158 a16,16 0 1,0 32,0 a16,16 0 1,0 -32,0 Z",
+        "b"
+       ],
+       [
+        "path",
+        "M338,158 a16,16 0 1,0 32,0 a16,16 0 1,0 -32,0 Z",
+        "b"
+       ],
+       [
+        "path",
+        "M384,158 a16,16 0 1,0 32,0 a16,16 0 1,0 -32,0 Z",
+        "b"
+       ],
+       [
+        "t",
+        262,
+        206,
+        "2",
+        "k",
+        22
+       ],
+       [
+        "t",
+        308,
+        206,
+        "4",
+        "k",
+        22
+       ],
+       [
+        "t",
+        354,
+        206,
+        "6",
+        "k",
+        22
+       ],
+       [
+        "t",
+        400,
+        206,
+        "8",
+        "k",
+        22
+       ],
+       [
+        "t",
+        446,
+        206,
+        "9",
+        "r",
+        22
+       ],
+       [
+        "t",
+        446,
+        158,
+        "?",
+        "r",
+        30
+       ]
+      ],
+      "crop": [
+       0,
+       0,
+       505,
+       222
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "path",
+        "M246,158 a16,16 0 1,0 32,0 a16,16 0 1,0 -32,0 Z",
+        "b"
+       ],
+       [
+        "path",
+        "M292,158 a16,16 0 1,0 32,0 a16,16 0 1,0 -32,0 Z",
+        "b"
+       ],
+       [
+        "path",
+        "M338,158 a16,16 0 1,0 32,0 a16,16 0 1,0 -32,0 Z",
+        "b"
+       ],
+       [
+        "path",
+        "M384,158 a16,16 0 1,0 32,0 a16,16 0 1,0 -32,0 Z",
+        "b"
+       ],
+       [
+        "path",
+        "M446,142 a16,16 0 0,0 0,32 Z",
+        "b"
+       ],
+       [
+        "t",
+        262,
+        206,
+        "2",
+        "k",
+        22
+       ],
+       [
+        "t",
+        308,
+        206,
+        "4",
+        "k",
+        22
+       ],
+       [
+        "t",
+        354,
+        206,
+        "6",
+        "k",
+        22
+       ],
+       [
+        "t",
+        400,
+        206,
+        "8",
+        "k",
+        22
+       ],
+       [
+        "t",
+        446,
+        206,
+        "9",
+        "k",
+        22
+       ]
+      ],
+      "crop": [
+       0,
+       0,
+       505,
+       222
+      ]
+     }
+    ],
+    "pic": {
+     "first": true,
+     "see": []
+    }
+   },
+   "line": "Draws 4 circles and half a circle for 9.",
+   "materials": "9 cubes, 5 paper circles",
+   "draw": {
+    "0": [
+     [
+      "c",
+      278,
+      158,
+      15,
+      "b"
+     ],
+     [
+      "c",
+      322,
+      158,
+      15,
+      "b"
+     ],
+     [
+      "c",
+      278,
+      218,
+      15,
+      "b"
+     ],
+     [
+      "c",
+      322,
+      218,
+      15,
+      "b"
+     ],
+     [
+      "c",
+      366,
+      218,
+      15,
+      "b"
+     ],
+     [
+      "c",
+      410,
+      218,
+      15,
+      "b"
+     ],
+     [
+      "c",
+      454,
+      218,
+      15,
+      "b"
+     ]
+    ],
+    "1": [
+     [
+      "path",
+      "M246,158 a16,16 0 1,0 32,0 a16,16 0 1,0 -32,0 Z",
+      "b"
+     ],
+     [
+      "path",
+      "M292,158 a16,16 0 1,0 32,0 a16,16 0 1,0 -32,0 Z",
+      "b"
+     ],
+     [
+      "path",
+      "M338,158 a16,16 0 1,0 32,0 a16,16 0 1,0 -32,0 Z",
+      "b"
+     ],
+     [
+      "path",
+      "M384,158 a16,16 0 1,0 32,0 a16,16 0 1,0 -32,0 Z",
+      "b"
+     ],
+     [
+      "path",
+      "M446,142 a16,16 0 0,0 0,32 Z",
+      "b"
+     ]
+    ]
+   }
+  }
+ }
+}

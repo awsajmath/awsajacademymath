@@ -32,22 +32,23 @@
   "answer": "16 − 5 = 11."
  },
  "exit-0": {
-  "asks": {"n": 3, "2": "Which number is at the top of the water?"},
-  "goal": "We find: the volume of water.",
+  "goal": "We find: what each line is worth, then the volume.",
   "steps": [
-   "Find the top of the water.",
-   "The top of the water is right on a labeled mark.",
-   "So read the label. The volume is 4 L."
+   "Look from 0 to 10 L. There are 2 steps.",
+   "2 equal steps make 10. 5 + 5 = 10. Each line is 5 L.",
+   "Find the top of the water. It is 1 line above 20 L.",
+   "So 20 + 5 = 25. The volume is 25 L."
   ],
-  "why": "When the top of the water is on a label, the label is the reading.",
+  "why": "The 2 equal steps share 10 L.",
   "say": [
-   "The water is on a label.",
-   "I read the label.",
-   "The volume is 4 L."
+   "5 and 5 make 10.",
+   "Each line is 5 L.",
+   "20 and 5 more is 25.",
+   "The volume is 25 L."
   ],
-  "answer": "4 L",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the scale.",
-  "keep": [{"k": "own", "marks": [["line", 146, 214.4, 299, 214.4, "r"]]}, {"k": "own", "marks": [["line", 146, 214.4, 299, 214.4, "r"], ["ring", 78, 194, 66, 42]]}, [{"k": "own", "marks": [["line", 146, 214.4, 299, 214.4, "r"], ["ring", 78, 194, 66, 42]], "h": 280}, {"k": "gk", "p": [["eq", "{b:4} L", 38]]}]]
+  "answer": "Line = 5 L. The volume is 25 L.",
+  "keep": [{"k": "own", "marks": [["path", "M190,322 Q225,301 190,282", "r"], ["path", "M190,276 Q225,255 190,236", "r"], ["t", 232, 304, "1", "r", 28], ["t", 232, 258, "2", "r", 28]]}, {"k": "own", "marks": [["path", "M190,322 Q225,301 190,282", "r"], ["path", "M190,276 Q225,255 190,236", "r"], ["t", 236, 304, "5", "r", 28], ["t", 236, 258, "5", "r", 28]]}, {"k": "own", "marks": [["line", 146, 95.7, 300, 95.7, "r"], ["ring", 40, 119, 100, 44, "b"]]}, [{"k": "own", "marks": [["ring", 40, 119, 100, 44, "b"], ["path", "M190,139 Q225,118 190,99", "r"], ["t", 240, 120, "+5", "r", 28]], "h": 250}, {"k": "gk", "p": [["eq", "20 + 5 = {b:25} L", 40]]}]],
+  "pic": {"first": true, "see": []}
  },
  "ido-0": {
   "goal": "We find: the volume of water.",
@@ -85,20 +86,22 @@
   "pic": {"first": true, "make": [["Show a bucket. Does it hold a lot or a little?", {"k": "gk", "p": [["em", "🪣", "a bucket", 110]]}], ["Show a spoon. Does it hold a lot or a little?", {"k": "gk", "p": [["em", "🥄", "a spoon", 110]]}], ["Pour water in a bucket up to this line. Count in 2s.", {"k": "gk", "p": [["jug", 10, 2, 8, {"u": "L", "l": 2}]]}]], "see": [["A lot: liters. A little: milliliters. Which one is a bucket?", {"k": "gk", "p": [["row", ["em", "🪣", "a bucket: ?", 100], ["em", "🥄", "a spoon: milliliters", 100], {"gap": 60}]]}], ["Read 2 numbers: 2 and 4. Each line is 2 more.", {"k": "gk", "p": [["jug", 10, 2, 8, {"u": "L", "l": 2}]]}], ["Find the top of the water. Which line is it on?", {"k": "gk", "p": [["jug", 10, 2, 8, {"u": "L", "l": 2}]]}]]}
  },
  "ido-2": {
-  "goal": "We find: the volume of water.",
+  "asks": {"n": 4, "3": "How much is 1 line? Where is the water?"},
+  "goal": "We find: what 1 line is worth, then the volume.",
   "steps": [
-   "Find the top of the water.",
-   "It is halfway between 2 L and 4 L.",
-   "From 2 L to 4 L is 2 L. Find half of 2 L.",
-   "So half of 2 L is 1 L. 2 + 1 = 3. The volume is 3 L."
+   "Find 2 labeled marks: 10 L and 20 L. There are 5 small steps between them.",
+   "5 steps make 10 L. Count in equal jumps until you land on 10.",
+   "Start at 10 L. Count on 2 steps.",
+   "So 1 line is 2 L. 12, 14. The volume is 14 L."
   ],
-  "why": "Halfway between 2 marks is half the jump past the first mark.",
+  "why": "The 5 equal steps share 10 L. We count on from the last label.",
   "say": [
-   "It is halfway.",
-   "Halfway between 2 and 4 is 3.",
-   "The volume is 3 L."
+   "1 line is 2 L.",
+   "I start at 10.",
+   "I count on 2 steps.",
+   "The volume is 14 L."
   ],
-  "answer": "3 L"
+  "answer": "1 line = 2 L. The volume is 14 L."
  },
  "pre-0": {
   "goal": "We find: the volume of water.",
@@ -132,6 +135,7 @@
   "answer": "1 line = 5 L. The volume is 15 L."
  },
  "youdo-0": {
+  "asks": {"n": 3, "2": "Which number is at the top of the water?"},
   "goal": "We find: the volume of water.",
   "steps": [
    "Find the top of the water.",
@@ -260,22 +264,20 @@
   "answer": "False. A can is small. I use milliliters."
  },
  "youdo-2": {
-  "asks": {"n": 4, "3": "How much is 1 line? Where is the water?"},
-  "goal": "We find: what 1 line is worth, then the volume.",
+  "goal": "We find: the volume of water.",
   "steps": [
-   "Find 2 labeled marks: 10 L and 20 L. There are 5 small steps between them.",
-   "5 steps make 10 L. Count in equal jumps until you land on 10.",
-   "Start at 10 L. Count on 2 steps.",
-   "So 1 line is 2 L. 12, 14. The volume is 14 L."
+   "Find the top of the water.",
+   "It is halfway between 2 L and 4 L.",
+   "From 2 L to 4 L is 2 L. Find half of 2 L.",
+   "So half of 2 L is 1 L. 2 + 1 = 3. The volume is 3 L."
   ],
-  "why": "The 5 equal steps share 10 L. We count on from the last label.",
+  "why": "Halfway between 2 marks is half the jump past the first mark.",
   "say": [
-   "1 line is 2 L.",
-   "I start at 10.",
-   "I count on 2 steps.",
-   "The volume is 14 L."
+   "It is halfway.",
+   "Halfway between 2 and 4 is 3.",
+   "The volume is 3 L."
   ],
-  "answer": "1 line = 2 L. The volume is 14 L."
+  "answer": "3 L"
  },
  "pre-2": {
   "asks": {"n": 3, "2": "In which glass is the water at the top?"},

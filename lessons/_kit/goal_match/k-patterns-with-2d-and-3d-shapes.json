@@ -1,0 +1,1150 @@
+{
+ "id": "K_Patterns_with_2D_and_3D_shapes",
+ "module": "k_patterns_with_2d_and_3d_shapes",
+ "gap": "The Exit did not ask for the part that repeats, and no I Do showed a part with 2 the same.",
+ "new": {
+  "ido-1": {
+   "item": "dict(wide=True, prompt=\"Circle the part that repeats. Draw the next 2 shapes.\", svg=prow([(\"circle\", \"red\"), (\"circle\", \"red\"), (\"square\", \"blue\")] * 2, blanks=2, s=54), a=\"circle, circle, square repeats. Next: circle, circle\", notes=\"Touch and say: circle, circle, square, circle, circle, square. Circle the part that repeats. Then start the part again: circle, circle.\")",
+   "g": {
+    "intro": "In this problem we find the part that repeats. Then we draw what comes next.",
+    "teach": "The part is circle, circle, square. It has 2 circles. After the square, the part starts again.",
+    "how": [
+     "Touch and say each shape.",
+     "Circle the part: circle, circle, square.",
+     "The part starts again: circle, circle.",
+     "Draw 2 circles."
+    ],
+    "say": "[Circle], [circle], [square] / *repeats*. | Next comes / [circle], [circle].",
+    "tier": "Fewer: find only the next shape.",
+    "watch": "Circling only circle, square. Response: “Say it from the start. How many circles come first?”",
+    "concrete": [
+     "Lay shape cards: circle, circle, square, 2 times.",
+     "Put a string around the part that repeats.",
+     "Lay the next 2 cards."
+    ],
+    "visual": [
+     "Point to each shape. Say its name.",
+     "Draw a line around circle, circle, square.",
+     "Draw the next 2 shapes in the boxes."
+    ],
+    "words": "Which part comes again and again?",
+    "best": [
+     {
+      "k": "patternmaker",
+      "pattern": "AAB",
+      "items": "shapes",
+      "things": [
+       "circle",
+       "square"
+      ],
+      "len": 6,
+      "next": 2
+     },
+     {
+      "k": "patternblocks",
+      "job": "line",
+      "items": [
+       "circle",
+       "circle",
+       "square",
+       "circle",
+       "circle",
+       "square"
+      ],
+      "unit": 3,
+      "next": 2,
+      "ask": "next"
+     },
+     {
+      "k": "shapes2d",
+      "shapes": [
+       "circle",
+       "square"
+      ],
+      "task": {
+       "t": "row",
+       "items": [
+        "circle red",
+        "circle red",
+        "square blue",
+        "circle red",
+        "circle red",
+        "square blue"
+       ],
+       "unit": 3,
+       "next": 2
+      }
+     }
+    ]
+   },
+   "g3": {
+    "say": "I say the shapes. I find the part that repeats.",
+    "ask": "Which part repeats? What comes next?",
+    "right": "circle, circle, square repeats. Next: circle, circle.",
+    "mistake": "Draws circle, square: thinks 1 circle comes before each square."
+   },
+   "steps": {
+    "goal": "We find: the part that repeats and the next 2 shapes.",
+    "steps": [
+     "Touch each shape. Say its name.",
+     "The part circle, circle, square repeats. Circle it.",
+     "It comes 2 times. Now start the part again.",
+     "So the next 2 shapes are circle, circle. Draw them."
+    ],
+    "why": "The same part comes again in the same order.",
+    "say": [
+     "Circle, circle, square repeats.",
+     "Start the part again.",
+     "Next: circle, circle."
+    ],
+    "answer": "Circle, circle, square repeats. The next 2 shapes are circle, circle.",
+    "keep": [
+     {
+      "k": "own",
+      "marks": [
+       [
+        "t",
+        30,
+        82,
+        "circle",
+        "k",
+        17
+       ],
+       [
+        "t",
+        104,
+        82,
+        "circle",
+        "k",
+        17
+       ],
+       [
+        "t",
+        178,
+        82,
+        "square",
+        "k",
+        17
+       ],
+       [
+        "t",
+        252,
+        82,
+        "circle",
+        "k",
+        17
+       ],
+       [
+        "t",
+        326,
+        82,
+        "circle",
+        "k",
+        17
+       ],
+       [
+        "t",
+        400,
+        82,
+        "square",
+        "k",
+        17
+       ]
+      ],
+      "crop": [
+       -6,
+       -8,
+       598,
+       104
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "ring",
+        -4,
+        -3,
+        218,
+        70
+       ]
+      ],
+      "crop": [
+       -6,
+       -8,
+       598,
+       104
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "ring",
+        -4,
+        -3,
+        218,
+        70
+       ],
+       [
+        "ring",
+        218,
+        -3,
+        218,
+        70
+       ],
+       [
+        "arrow",
+        436,
+        86,
+        470,
+        68,
+        "r"
+       ],
+       [
+        "t",
+        384,
+        86,
+        "start again",
+        "r",
+        20
+       ]
+      ],
+      "crop": [
+       -6,
+       -8,
+       598,
+       104
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "ring",
+        -4,
+        -3,
+        218,
+        70
+       ],
+       [
+        "path",
+        "M452,32 a24,24 0 1 0 48,0 a24,24 0 1 0 -48,0",
+        "b"
+       ],
+       [
+        "path",
+        "M530,32 a24,24 0 1 0 48,0 a24,24 0 1 0 -48,0",
+        "b"
+       ],
+       [
+        "t",
+        476,
+        82,
+        "circle",
+        "b",
+        17
+       ],
+       [
+        "t",
+        554,
+        82,
+        "circle",
+        "b",
+        17
+       ]
+      ],
+      "crop": [
+       -6,
+       -8,
+       598,
+       104
+      ]
+     }
+    ],
+    "pic": {
+     "first": true,
+     "see": []
+    }
+   },
+   "materials": "shape cards: 6 circles, 2 squares, 1 string",
+   "draw": [
+    [
+     "ring",
+     -4,
+     -3,
+     218,
+     70
+    ],
+    [
+     "path",
+     "M452,32 a24,24 0 1 0 48,0 a24,24 0 1 0 -48,0",
+     "r"
+    ],
+    [
+     "path",
+     "M530,32 a24,24 0 1 0 48,0 a24,24 0 1 0 -48,0",
+     "r"
+    ]
+   ]
+  },
+  "wedo-1": {
+   "like": "ido-1",
+   "item": "dict(OLD)",
+   "g": {
+    "intro": "In this problem 3D shapes make a pattern.",
+    "teach": "Cube, pyramid, sphere repeats. After the cube comes a pyramid, then a sphere.",
+    "how": [
+     "Say: cube, pyramid, sphere, cube.",
+     "The part cube, pyramid, sphere repeats.",
+     "After the cube: pyramid, sphere.",
+     "A fits. Circle A."
+    ],
+    "say": "Cube, pyramid, sphere / *repeats*. | Next comes [pyramid], [sphere]. / I pick [A].",
+    "tier": "Fewer: find only the next shape. Then the one after.",
+    "watch": "Choosing B (cube, pyramid). Response: “What comes right after the cube?”",
+    "concrete": [
+     "Lay real shapes in a row: cube, pyramid, sphere, cube.",
+     "Put a string around cube, pyramid, sphere.",
+     "Say it again. Lay a pyramid, then a sphere."
+    ],
+    "visual": [
+     "Point to each shape. Say its name.",
+     "Point to the 2 empty boxes.",
+     "Find pyramid, sphere at A. Circle A."
+    ],
+    "words": "What comes after the cube? And then?",
+    "best": [
+     {
+      "k": "patternmaker",
+      "pattern": "ABC",
+      "items": "shapes",
+      "things": [
+       "cube",
+       "pyramid",
+       "sphere"
+      ],
+      "cols": {
+       "cube": "yellow",
+       "pyramid": "purple",
+       "sphere": "red"
+      },
+      "len": 4,
+      "next": 2
+     },
+     {
+      "k": "shapes3d",
+      "shapes": [
+       "cube",
+       "square pyramid",
+       "sphere"
+      ]
+     },
+     {
+      "k": "patternmaker",
+      "pattern": "ABC",
+      "items": "shapes",
+      "things": [
+       "cube",
+       "pyramid",
+       "sphere"
+      ],
+      "cols": {
+       "cube": "yellow",
+       "pyramid": "purple",
+       "sphere": "red"
+      },
+      "len": 4,
+      "next": 2
+     }
+    ]
+   },
+   "g3": {
+    "say": "Say the shapes with me.",
+    "ask": "What comes after the cube?",
+    "right": "A (pyramid, sphere)",
+    "mistake": "Picks B: starts with the cube again."
+   },
+   "steps": {
+    "goal": "We find: the 2 shapes that come next.",
+    "steps": [
+     "Say the shapes: cube, pyramid, sphere, cube.",
+     "The part cube, pyramid, sphere repeats.",
+     "So after the cube come pyramid, sphere. Circle A."
+    ],
+    "why": "The same part comes again in the same order.",
+    "say": [
+     "Cube, pyramid, sphere.",
+     "It repeats.",
+     "Next: pyramid, sphere."
+    ],
+    "answer": "A is correct. A pyramid and then a sphere come next.",
+    "pic": {
+     "fp": "g5ki3c",
+     "make": [
+      [
+       "Lay a cube, a pyramid, a sphere and a cube.",
+       {
+        "k": "own",
+        "crop": [
+         -8,
+         -8,
+         446,
+         114
+        ]
+       }
+      ],
+      [
+       "Put a string around cube, pyramid, sphere.",
+       {
+        "k": "own",
+        "crop": [
+         -8,
+         -8,
+         446,
+         114
+        ],
+        "marks": [
+         [
+          "path",
+          "M-3,-3 h325 v104 h-325 Z",
+          "g"
+         ]
+        ]
+       }
+      ],
+      [
+       "The cube comes again. What comes after a cube?",
+       {
+        "k": "own",
+        "crop": [
+         -8,
+         -8,
+         612,
+         114
+        ],
+        "marks": [
+         [
+          "path",
+          "M-3,-3 h325 v104 h-325 Z",
+          "g"
+         ],
+         [
+          "ring",
+          330,
+          -3,
+          101,
+          104
+         ],
+         [
+          "t",
+          475,
+          49,
+          "?",
+          "r",
+          34
+         ],
+         [
+          "t",
+          555,
+          49,
+          "?",
+          "r",
+          34
+         ]
+        ]
+       }
+      ]
+     ],
+     "see": [
+      [
+       "Say the shapes: cube, pyramid, sphere, cube.",
+       {
+        "k": "own",
+        "crop": [
+         -8,
+         -8,
+         640,
+         280
+        ],
+        "marks": [
+         [
+          "path",
+          "M84.2,224 h15.6 a9,9 0 0,1 9,9 v21.5 a9,9 0 0,1 -9,9 h-15.6 a9,9 0 0,1 -9,-9 v-21.5 a9,9 0 0,1 9,-9 Z",
+          "k"
+         ],
+         [
+          "path",
+          "M305.2,224 h15.6 a9,9 0 0,1 9,9 v21.5 a9,9 0 0,1 -9,9 h-15.6 a9,9 0 0,1 -9,-9 v-21.5 a9,9 0 0,1 9,-9 Z",
+          "k"
+         ],
+         [
+          "path",
+          "M525.2,224 h15.6 a9,9 0 0,1 9,9 v21.5 a9,9 0 0,1 -9,9 h-15.6 a9,9 0 0,1 -9,-9 v-21.5 a9,9 0 0,1 9,-9 Z",
+          "k"
+         ]
+        ]
+       }
+      ],
+      [
+       "Look for the cube. Where does it come again?",
+       {
+        "k": "own",
+        "crop": [
+         -8,
+         -8,
+         640,
+         280
+        ],
+        "marks": [
+         [
+          "ring",
+          -3,
+          -3,
+          101,
+          104
+         ],
+         [
+          "path",
+          "M84.2,224 h15.6 a9,9 0 0,1 9,9 v21.5 a9,9 0 0,1 -9,9 h-15.6 a9,9 0 0,1 -9,-9 v-21.5 a9,9 0 0,1 9,-9 Z",
+          "k"
+         ],
+         [
+          "path",
+          "M305.2,224 h15.6 a9,9 0 0,1 9,9 v21.5 a9,9 0 0,1 -9,9 h-15.6 a9,9 0 0,1 -9,-9 v-21.5 a9,9 0 0,1 9,-9 Z",
+          "k"
+         ],
+         [
+          "path",
+          "M525.2,224 h15.6 a9,9 0 0,1 9,9 v21.5 a9,9 0 0,1 -9,9 h-15.6 a9,9 0 0,1 -9,-9 v-21.5 a9,9 0 0,1 9,-9 Z",
+          "k"
+         ]
+        ]
+       }
+      ],
+      [
+       "It comes again here. The pattern starts again.",
+       {
+        "k": "own",
+        "crop": [
+         -8,
+         -8,
+         640,
+         280
+        ],
+        "marks": [
+         [
+          "ring",
+          -3,
+          -3,
+          101,
+          104
+         ],
+         [
+          "ring",
+          330,
+          -3,
+          101,
+          104
+         ],
+         [
+          "path",
+          "M84.2,224 h15.6 a9,9 0 0,1 9,9 v21.5 a9,9 0 0,1 -9,9 h-15.6 a9,9 0 0,1 -9,-9 v-21.5 a9,9 0 0,1 9,-9 Z",
+          "k"
+         ],
+         [
+          "path",
+          "M305.2,224 h15.6 a9,9 0 0,1 9,9 v21.5 a9,9 0 0,1 -9,9 h-15.6 a9,9 0 0,1 -9,-9 v-21.5 a9,9 0 0,1 9,-9 Z",
+          "k"
+         ],
+         [
+          "path",
+          "M525.2,224 h15.6 a9,9 0 0,1 9,9 v21.5 a9,9 0 0,1 -9,9 h-15.6 a9,9 0 0,1 -9,-9 v-21.5 a9,9 0 0,1 9,-9 Z",
+          "k"
+         ]
+        ]
+       }
+      ],
+      [
+       "The green part repeats. Say it: cube, pyramid, sphere.",
+       {
+        "k": "own",
+        "crop": [
+         -8,
+         -8,
+         640,
+         280
+        ],
+        "marks": [
+         [
+          "path",
+          "M-3,-3 h325 v104 h-325 Z",
+          "g"
+         ],
+         [
+          "ring",
+          330,
+          -3,
+          101,
+          104
+         ],
+         [
+          "path",
+          "M84.2,224 h15.6 a9,9 0 0,1 9,9 v21.5 a9,9 0 0,1 -9,9 h-15.6 a9,9 0 0,1 -9,-9 v-21.5 a9,9 0 0,1 9,-9 Z",
+          "k"
+         ],
+         [
+          "path",
+          "M305.2,224 h15.6 a9,9 0 0,1 9,9 v21.5 a9,9 0 0,1 -9,9 h-15.6 a9,9 0 0,1 -9,-9 v-21.5 a9,9 0 0,1 9,-9 Z",
+          "k"
+         ],
+         [
+          "path",
+          "M525.2,224 h15.6 a9,9 0 0,1 9,9 v21.5 a9,9 0 0,1 -9,9 h-15.6 a9,9 0 0,1 -9,-9 v-21.5 a9,9 0 0,1 9,-9 Z",
+          "k"
+         ]
+        ]
+       }
+      ],
+      [
+       "Point to the 2 empty boxes. What comes after the cube?",
+       {
+        "k": "own",
+        "crop": [
+         -8,
+         -8,
+         640,
+         280
+        ],
+        "marks": [
+         [
+          "path",
+          "M-3,-3 h325 v104 h-325 Z",
+          "g"
+         ],
+         [
+          "t",
+          475,
+          49,
+          "?",
+          "r",
+          34
+         ],
+         [
+          "t",
+          555,
+          49,
+          "?",
+          "r",
+          34
+         ],
+         [
+          "path",
+          "M84.2,224 h15.6 a9,9 0 0,1 9,9 v21.5 a9,9 0 0,1 -9,9 h-15.6 a9,9 0 0,1 -9,-9 v-21.5 a9,9 0 0,1 9,-9 Z",
+          "k"
+         ],
+         [
+          "path",
+          "M305.2,224 h15.6 a9,9 0 0,1 9,9 v21.5 a9,9 0 0,1 -9,9 h-15.6 a9,9 0 0,1 -9,-9 v-21.5 a9,9 0 0,1 9,-9 Z",
+          "k"
+         ],
+         [
+          "path",
+          "M525.2,224 h15.6 a9,9 0 0,1 9,9 v21.5 a9,9 0 0,1 -9,9 h-15.6 a9,9 0 0,1 -9,-9 v-21.5 a9,9 0 0,1 9,-9 Z",
+          "k"
+         ]
+        ]
+       }
+      ],
+      [
+       "So circle A, B or C.",
+       {
+        "k": "own",
+        "crop": [
+         -8,
+         -8,
+         640,
+         280
+        ],
+        "marks": [
+         [
+          "t",
+          475,
+          49,
+          "?",
+          "r",
+          34
+         ],
+         [
+          "t",
+          555,
+          49,
+          "?",
+          "r",
+          34
+         ],
+         [
+          "path",
+          "M84.2,224 h15.6 a9,9 0 0,1 9,9 v21.5 a9,9 0 0,1 -9,9 h-15.6 a9,9 0 0,1 -9,-9 v-21.5 a9,9 0 0,1 9,-9 Z",
+          "k"
+         ],
+         [
+          "path",
+          "M305.2,224 h15.6 a9,9 0 0,1 9,9 v21.5 a9,9 0 0,1 -9,9 h-15.6 a9,9 0 0,1 -9,-9 v-21.5 a9,9 0 0,1 9,-9 Z",
+          "k"
+         ],
+         [
+          "path",
+          "M525.2,224 h15.6 a9,9 0 0,1 9,9 v21.5 a9,9 0 0,1 -9,9 h-15.6 a9,9 0 0,1 -9,-9 v-21.5 a9,9 0 0,1 9,-9 Z",
+          "k"
+         ]
+        ]
+       }
+      ]
+     ],
+     "write": [
+      {
+       "k": "own",
+       "crop": [
+        -8,
+        -8,
+        640,
+        280
+       ],
+       "marks": [
+        [
+         "path",
+         "M84.2,224 h15.6 a9,9 0 0,1 9,9 v21.5 a9,9 0 0,1 -9,9 h-15.6 a9,9 0 0,1 -9,-9 v-21.5 a9,9 0 0,1 9,-9 Z",
+         "k"
+        ],
+        [
+         "path",
+         "M305.2,224 h15.6 a9,9 0 0,1 9,9 v21.5 a9,9 0 0,1 -9,9 h-15.6 a9,9 0 0,1 -9,-9 v-21.5 a9,9 0 0,1 9,-9 Z",
+         "k"
+        ],
+        [
+         "path",
+         "M525.2,224 h15.6 a9,9 0 0,1 9,9 v21.5 a9,9 0 0,1 -9,9 h-15.6 a9,9 0 0,1 -9,-9 v-21.5 a9,9 0 0,1 9,-9 Z",
+         "k"
+        ]
+       ]
+      },
+      {
+       "k": "own",
+       "crop": [
+        -8,
+        -8,
+        640,
+        280
+       ],
+       "marks": [
+        [
+         "path",
+         "M-3,-3 h325 v104 h-325 Z",
+         "g"
+        ],
+        [
+         "ring",
+         330,
+         -3,
+         101,
+         104
+        ],
+        [
+         "path",
+         "M84.2,224 h15.6 a9,9 0 0,1 9,9 v21.5 a9,9 0 0,1 -9,9 h-15.6 a9,9 0 0,1 -9,-9 v-21.5 a9,9 0 0,1 9,-9 Z",
+         "k"
+        ],
+        [
+         "path",
+         "M305.2,224 h15.6 a9,9 0 0,1 9,9 v21.5 a9,9 0 0,1 -9,9 h-15.6 a9,9 0 0,1 -9,-9 v-21.5 a9,9 0 0,1 9,-9 Z",
+         "k"
+        ],
+        [
+         "path",
+         "M525.2,224 h15.6 a9,9 0 0,1 9,9 v21.5 a9,9 0 0,1 -9,9 h-15.6 a9,9 0 0,1 -9,-9 v-21.5 a9,9 0 0,1 9,-9 Z",
+         "k"
+        ]
+       ]
+      },
+      {
+       "k": "own",
+       "marks": [
+        [
+         "path",
+         "M84.2,224 h15.6 a9,9 0 0,1 9,9 v21.5 a9,9 0 0,1 -9,9 h-15.6 a9,9 0 0,1 -9,-9 v-21.5 a9,9 0 0,1 9,-9 Z",
+         "k"
+        ],
+        [
+         "path",
+         "M305.2,224 h15.6 a9,9 0 0,1 9,9 v21.5 a9,9 0 0,1 -9,9 h-15.6 a9,9 0 0,1 -9,-9 v-21.5 a9,9 0 0,1 9,-9 Z",
+         "k"
+        ],
+        [
+         "path",
+         "M525.2,224 h15.6 a9,9 0 0,1 9,9 v21.5 a9,9 0 0,1 -9,9 h-15.6 a9,9 0 0,1 -9,-9 v-21.5 a9,9 0 0,1 9,-9 Z",
+         "k"
+        ],
+        [
+         "path",
+         "M475.0,25.0 L449.0,67.0 L501.0,67.0 Z",
+         "p"
+        ],
+        [
+         "path",
+         "M475.0,33.4 L456.8,62.8 L493.2,62.8 Z",
+         "p"
+        ],
+        [
+         "path",
+         "M475.0,41.8 L464.6,58.6 L485.4,58.6 Z",
+         "p"
+        ],
+        [
+         "path",
+         "M475.0,49.6 L471.9,54.7 L478.1,54.7 Z",
+         "p"
+        ],
+        [
+         "path",
+         "M532,49 a23,23 0 1,0 46,0 a23,23 0 1,0 -46,0",
+         "r"
+        ],
+        [
+         "path",
+         "M537,49 a18,18 0 1,0 36,0 a18,18 0 1,0 -36,0",
+         "r"
+        ],
+        [
+         "path",
+         "M542,49 a13,13 0 1,0 26,0 a13,13 0 1,0 -26,0",
+         "r"
+        ],
+        [
+         "path",
+         "M547,49 a8,8 0 1,0 16,0 a8,8 0 1,0 -16,0",
+         "r"
+        ],
+        [
+         "dot",
+         555,
+         49,
+         "r"
+        ],
+        [
+         "ring",
+         -4,
+         126,
+         188,
+         142
+        ]
+       ],
+       "crop": [
+        -8,
+        -8,
+        640,
+        280
+       ]
+      }
+     ]
+    }
+   },
+   "materials": "2 cubes, 1 pyramid, 1 sphere, 1 string",
+   "draw": [
+    [
+     "ring",
+     6,
+     128,
+     176,
+     136
+    ]
+   ]
+  },
+  "exit-0": {
+   "item": "dict(wide=True, prompt=\"Circle the part that repeats. Draw the next 2 shapes.\", svg=prow([TR, SQ, SQ] * 2, blanks=2, s=54), a=\"triangle, square, square repeats. Next: triangle, square\")",
+   "g": {
+    "intro": "In this problem we find the part that repeats and draw what comes next.",
+    "teach": "The part is triangle, square, square. After it, the part starts again with a triangle.",
+    "how": [
+     "Touch and say each shape.",
+     "Circle the part: triangle, square, square.",
+     "The part starts again: triangle, square.",
+     "Draw them."
+    ],
+    "say": "[Triangle], [square], [square] / *repeats*. | Next comes / [triangle], [square].",
+    "tier": "Find the part that repeats first. Then draw 1 shape.",
+    "watch": "Drawing triangle, triangle (2 of the wrong shape). Response: “Say the part again. How many triangles?”",
+    "concrete": [
+     "Lay shape cards: triangle, square, square, 2 times.",
+     "Put a string around the part that repeats.",
+     "Lay the next 2 cards."
+    ],
+    "visual": [
+     "Point to each shape. Say its name.",
+     "Draw a line around triangle, square, square.",
+     "Draw the next 2 shapes in the boxes."
+    ],
+    "words": "Which part comes again and again? What comes next?",
+    "best": [
+     {
+      "k": "patternmaker",
+      "pattern": "ABB",
+      "items": "shapes",
+      "things": [
+       "triangle",
+       "square"
+      ],
+      "len": 6,
+      "next": 2
+     },
+     {
+      "k": "patternblocks",
+      "job": "line",
+      "items": [
+       "triangle",
+       "square",
+       "square",
+       "triangle",
+       "square",
+       "square"
+      ],
+      "unit": 3,
+      "next": 2,
+      "ask": "next"
+     },
+     {
+      "k": "shapes2d",
+      "shapes": [
+       "triangle",
+       "square"
+      ],
+      "task": {
+       "t": "row",
+       "items": [
+        "triangle yellow",
+        "square blue",
+        "square blue",
+        "triangle yellow",
+        "square blue",
+        "square blue"
+       ],
+       "unit": 3,
+       "next": 2
+      }
+     }
+    ]
+   },
+   "g3": {
+    "say": "Show me what you learned today.",
+    "ask": "Which part repeats? What comes next?",
+    "right": "triangle, square, square repeats. Next: triangle, square.",
+    "mistake": "Draws square, triangle: does not start the part again."
+   },
+   "steps": {
+    "goal": "We find: the part that repeats and the next 2 shapes.",
+    "steps": [
+     "Touch each shape. Say its name.",
+     "The part triangle, square, square repeats. Circle it.",
+     "It comes 2 times. Now start the part again.",
+     "So the next 2 shapes are triangle, square. Draw them."
+    ],
+    "why": "The same part comes again in the same order.",
+    "say": [
+     "Triangle, square, square repeats.",
+     "Start the part again.",
+     "Next: triangle, square."
+    ],
+    "answer": "Triangle, square, square repeats. The next 2 shapes are triangle, square.",
+    "keep": [
+     {
+      "k": "own",
+      "marks": [
+       [
+        "t",
+        30,
+        82,
+        "triangle",
+        "k",
+        17
+       ],
+       [
+        "t",
+        104,
+        82,
+        "square",
+        "k",
+        17
+       ],
+       [
+        "t",
+        178,
+        82,
+        "square",
+        "k",
+        17
+       ],
+       [
+        "t",
+        252,
+        82,
+        "triangle",
+        "k",
+        17
+       ],
+       [
+        "t",
+        326,
+        82,
+        "square",
+        "k",
+        17
+       ],
+       [
+        "t",
+        400,
+        82,
+        "square",
+        "k",
+        17
+       ]
+      ],
+      "crop": [
+       -6,
+       -8,
+       598,
+       104
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "ring",
+        -4,
+        -3,
+        218,
+        70
+       ]
+      ],
+      "crop": [
+       -6,
+       -8,
+       598,
+       104
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "ring",
+        -4,
+        -3,
+        218,
+        70
+       ],
+       [
+        "ring",
+        218,
+        -3,
+        218,
+        70
+       ],
+       [
+        "arrow",
+        436,
+        86,
+        470,
+        68,
+        "r"
+       ],
+       [
+        "t",
+        384,
+        86,
+        "start again",
+        "r",
+        20
+       ]
+      ],
+      "crop": [
+       -6,
+       -8,
+       598,
+       104
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "ring",
+        -4,
+        -3,
+        218,
+        70
+       ],
+       [
+        "path",
+        "M476,10 L500,52 H452 Z",
+        "b"
+       ],
+       [
+        "path",
+        "M533,11 h42 v42 h-42 Z",
+        "b"
+       ],
+       [
+        "t",
+        476,
+        82,
+        "triangle",
+        "b",
+        17
+       ],
+       [
+        "t",
+        554,
+        82,
+        "square",
+        "b",
+        17
+       ]
+      ],
+      "crop": [
+       -6,
+       -8,
+       598,
+       104
+      ]
+     }
+    ],
+    "pic": {
+     "first": true,
+     "see": []
+    }
+   },
+   "line": "Finds the part that repeats and goes on: triangle, square.",
+   "materials": "shape cards: 3 triangles, 5 squares, 1 string",
+   "draw": [
+    [
+     "ring",
+     -4,
+     -3,
+     218,
+     70
+    ],
+    [
+     "path",
+     "M476,10 L500,52 H452 Z",
+     "r"
+    ],
+    [
+     "path",
+     "M533,11 h42 v42 h-42 Z",
+     "r"
+    ]
+   ]
+  }
+ }
+}

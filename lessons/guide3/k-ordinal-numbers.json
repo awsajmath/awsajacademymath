@@ -175,9 +175,9 @@
   {
    "n": 20,
    "say": "Show me what you learned today.",
-   "ask": "Which one is 3rd?",
+   "ask": "Which one is 3rd? Which one is last?",
    "look_for": {
-    "right": "the apple",
+    "right": "3rd: the ball. Last: the book.",
     "mistake": "Circles 3 things, not the 3rd one."
    }
   },

@@ -1,42 +1,23 @@
 {
  "exit-0": {
-  "asks": {"n": 5, "0": "What makes a rhombus?"},
-  "goal": "We decide: are all rhombuses squares? True or False.",
+  "asks": {"n": 5, "1": "Which shape has 4 equal sides?"},
+  "goal": "We find: every name for a shape with 4 equal sides and no right angles.",
   "steps": [
-   "What makes a rhombus? 4 equal sides.",
-   "What makes a square? 4 equal sides and 4 right angles.",
-   "Look at the corners of the rhombus. They are not right angles.",
-   "So a rhombus is not always a square. Circle False.",
-   "So write the missing word: a square must have 4 right angles."
+   "No right angles: it is not a rectangle and not a square.",
+   "4 equal sides: it is a rhombus.",
+   "Go up the tree. A rhombus is a parallelogram.",
+   "Go up again. A parallelogram is a quadrilateral.",
+   "So circle quadrilateral, parallelogram and rhombus."
   ],
-  "why": "Both shapes have 4 equal sides. Only the square must have 4 right angles.",
+  "why": "A shape has all the properties, and all the names, above it in the tree.",
   "say": [
-   "Both have 4 equal sides.",
-   "A square must have 4 right angles.",
-   "All rhombuses are squares: false."
+   "4 equal sides: a rhombus.",
+   "Go up the tree.",
+   "It has 3 names."
   ],
-  "answer": "False. A square must have 4 right angles.",
-  "pic": {
-   "fp": "483ui2",
-   "first": true,
-   "make": [
-    ["Make a rhombus with 4 equal straws. Push it so it leans.", {"k": "own", "marks": [["path", "M90,20 L160,78 L90,136 L20,78 Z", "b"]]}],
-    ["Now push the straws until the corners are right angles. Which shape is it now?", {"k": "own", "marks": [["ring", 231, 10, 24, 24], ["ring", 337, 10, 24, 24], ["ring", 337, 116, 24, 24], ["ring", 231, 116, 24, 24]]}]
-   ],
-   "see": [
-    ["Look at the rhombus. Trace its 4 sides. Are they equal?", {"k": "own", "marks": [["path", "M90,20 L160,78 L90,136 L20,78 Z", "b"]]}],
-    ["Look at the square. Trace its 4 sides. Then look at its corners.", {"k": "own", "marks": [["path", "M241,20 h110 v110 h-110 Z", "b"], ["ring", 231, 10, 24, 24], ["ring", 337, 10, 24, 24], ["ring", 337, 116, 24, 24], ["ring", 231, 116, 24, 24]]}],
-    ["Look at the corners of the rhombus. Are they right angles?", {"k": "own", "marks": [["ring", 74, 10, 32, 30], ["ring", 136, 64, 32, 30], ["ring", 74, 116, 32, 30], ["ring", 12, 64, 32, 30]]}],
-    ["The sides are equal in both. The corners are different. So circle True or False. Then write the missing word.", {"k": "own", "marks": [["ring", 74, 10, 32, 30], ["ring", 136, 64, 32, 30], ["ring", 74, 116, 32, 30], ["ring", 12, 64, 32, 30], ["ring", 231, 10, 24, 24], ["ring", 337, 10, 24, 24], ["ring", 337, 116, 24, 24], ["ring", 231, 116, 24, 24]]}]
-   ],
-   "w": [
-    0,
-    1,
-    2,
-    3,
-    1
-   ]
-  }
+  "answer": "quadrilateral, parallelogram, rhombus",
+  "keep": [{"k": "own", "marks": [["x", 63, 169, 80, 54], ["x", 175, 251, 80, 54]]}, {"k": "own", "marks": [["x", 63, 169, 80, 54], ["x", 175, 251, 80, 54], ["ring", 223, 165, 208, 62, "r"]]}, {"k": "own", "marks": [["x", 63, 169, 80, 54], ["x", 175, 251, 80, 54], ["ring", 223, 165, 208, 62, "r"], ["ring", 111, 83, 208, 62, "r"]]}, {"k": "own", "marks": [["x", 63, 169, 80, 54], ["x", 175, 251, 80, 54], ["ring", 223, 165, 208, 62, "r"], ["ring", 111, 83, 208, 62, "r"], ["ring", 111, 1, 208, 62, "r"]]}, {"k": "own", "marks": [["x", 63, 169, 80, 54], ["x", 175, 251, 80, 54], ["ring", 223, 165, 208, 62, "r"], ["ring", 111, 83, 208, 62, "r"], ["ring", 111, 1, 208, 62, "r"]]}],
+  "pic": {"first": true, "see": []}
  },
  "exit-1": {
   "asks": {"n": 3, "0": "What makes a rhombus?"},

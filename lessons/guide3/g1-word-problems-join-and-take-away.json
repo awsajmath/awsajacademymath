@@ -75,11 +75,11 @@
   },
   {
    "n": 9,
-   "say": "13 is the whole, so find the missing part.",
-   "ask": "What goes with 7 to make 13?",
+   "say": "16 is the whole, so find the missing part.",
+   "ask": "What is 16 − 7?",
    "look_for": {
-    "right": "13 − ? = 7 · ? = 6 grapes",
-    "mistake": "Writes 20, adding."
+    "right": "16 − 7 = 9 cupcakes",
+    "mistake": "Writes 23, adding."
    }
   },
   {
@@ -120,20 +120,20 @@
   },
   {
    "n": 14,
-   "say": "16 is the whole, so find the missing part.",
-   "ask": "What is 16 − 7?",
+   "say": "13 is the whole, so find the missing part.",
+   "ask": "What goes with 7 to make 13?",
    "look_for": {
-    "right": "16 − 7 = 9 cupcakes",
-    "mistake": "Writes 23, adding."
+    "right": "13 − ? = 7 · ? = 6 grapes",
+    "mistake": "Writes 20, adding."
    }
   },
   {
    "n": 15,
-   "say": "The whole is missing, so add.",
-   "ask": "What is 6 + 5?",
+   "say": "14 is the whole, so find the missing part.",
+   "ask": "What is 14 − 6?",
    "look_for": {
-    "right": "6 + 5 = 11 ducks",
-    "mistake": "Writes 1, taking away."
+    "right": "14 − 6 = 8 pencils",
+    "mistake": "Writes 20, adding."
    }
   },
   {
@@ -159,26 +159,26 @@
    "say": "Mark your own work with a colored pen.",
    "ask": "Was the missing number the whole or a part?",
    "look_for": {
-    "right": "1: 6 + 5 = 11 ducks · 2: 9 + ? = 12 · ? = 3 stickers · 3: More than one answer. One way: 11 − 4 = 7.",
+    "right": "1: 14 − 6 = 8 pencils · 2: 9 + ? = 12 · ? = 3 stickers · 3: More than one answer. One way: 11 − 4 = 7.",
     "mistake": "Adds every number in the story."
    }
   },
   {
    "n": 19,
-   "say": "13 is the whole, so find the missing part.",
-   "ask": "What goes with 6 to make 13?",
+   "say": "Show me what you learned today on your own.",
+   "ask": "What goes with 6 to make 13? What is 13 − 3?",
    "look_for": {
-    "right": "6 + ? = 13 · ? = 7 beads",
-    "mistake": "Writes 19, adding."
+    "right": "6 + 7 = 13 · 13 − 3 = 10",
+    "mistake": "Writes 19 for the first box: adds 6 and 13."
    }
   },
   {
    "n": 20,
-   "say": "14 is the whole, so find the missing part.",
-   "ask": "What is 14 − 6?",
+   "say": "The whole is missing, so add.",
+   "ask": "What is 6 + 5?",
    "look_for": {
-    "right": "14 − 6 = 8 pencils",
-    "mistake": "Writes 20, adding."
+    "right": "6 + 5 = 11 ducks",
+    "mistake": "Writes 1, taking away."
    }
   },
   {

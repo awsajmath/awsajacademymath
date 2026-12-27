@@ -94,7 +94,7 @@
   "answer": "Shape A has an area of 6 squares."
  },
  "youdo-0": {
-  "asks": {"n": 3, "2": "We are at 8. What is 4 more?"},
+  "asks": {"n": 3, "2": "We counted 4, 8. Where does the last row end?"},
   "goal": "We find: the area of the rectangle.",
   "steps": [
    "The rectangle has 3 rows of 4 squares.",
@@ -142,22 +142,22 @@
   "keep": [{"k": "own", "marks": [["t", 158, 26, "3", "r", 40], ["t", 202, 70, "4", "r", 40], ["t", 246, 114, "3", "r", 40], ["t", 246, 158, "1", "r", 40]]}, [{"k": "own", "marks": [["t", 158, 26, "3", "r", 40], ["t", 202, 70, "4", "r", 40], ["t", 246, 114, "3", "r", 40], ["t", 246, 158, "1", "r", 40], ["ring", 4, 4, 176, 132]], "h": 260}, {"k": "gk", "p": [["eq", "3 + 4 = 7", 36], ["eq", "7 + 3 = 10", 36]]}], [{"k": "own", "marks": [["t", 158, 26, "3", "r", 40], ["t", 202, 70, "4", "r", 40], ["t", 246, 114, "3", "r", 40], ["t", 246, 158, "1", "r", 40]], "h": 260}, {"k": "gk", "p": [["eq", "10 + 1 = {b:11} squares", 36]]}]]
  },
  "exit-1": {
-  "asks": {"n": 3, "2": "We counted 4, 8. Where does the last row end?"},
+  "asks": {"n": 3, "2": "We counted 7, 14. Where does the last row end?"},
   "goal": "We find: the area of the rectangle.",
   "steps": [
-   "The rectangle has 3 rows of 4 squares.",
-   "Count in 4s, one row at a time: 4, 8.",
-   "So the last row ends on 12. The area is 12 squares."
+   "The rectangle has 3 rows of 7 squares.",
+   "Count in 7s, one row at a time: 7, 14.",
+   "So the last row ends on 21. The area is 21 squares."
   ],
-  "why": "3 rows of 4 squares. Counting in 4s, one row at a time, counts every square.",
+  "why": "Counting in 7s, one row at a time, counts every square.",
   "say": [
-   "3 rows of 4.",
-   "Count in 4s.",
-   "The area is 12 squares."
+   "3 rows of 7.",
+   "Count in 7s.",
+   "The area is 21 squares."
   ],
-  "answer": "The area is 12 squares.",
-  "note": "The answer key is empty. The answer (12 squares) is worked out from the card's numbers.",
-  "keep": [[{"k": "arr", "r": 3, "c": 4, "as": "sq", "on": 0}, {"k": "gk", "p": [["t", "3 rows of 4", "k", 30]]}], [{"k": "arr", "r": 3, "c": 4, "as": "sq", "on": 8}, {"k": "gk", "p": [["eq", "4,  8,  [?]", 36]]}], [{"k": "arr", "r": 3, "c": 4, "as": "sq", "on": 12}, {"k": "gk", "p": [["eq", "4,  8,  {b:12}", 36], ["eq", "area = {b:12} squares", 36]]}]]
+  "answer": "The area is 21 squares.",
+  "keep": [[{"k": "arr", "r": 3, "c": 7, "as": "sq", "on": 0}, {"k": "gk", "p": [["t", "3 rows of 7", "k", 30]]}], [{"k": "arr", "r": 3, "c": 7, "as": "sq", "on": 14}, {"k": "gk", "p": [["eq", "7,  14,  [?]", 36]]}], [{"k": "arr", "r": 3, "c": 7, "as": "sq", "on": 21}, {"k": "gk", "p": [["eq", "7,  14,  {b:21}", 36], ["eq", "area = {b:21} squares", 36]]}]],
+  "pic": {"first": true, "see": []}
  },
  "youdo-1": {
   "goal": "We find: the area of the shape.",

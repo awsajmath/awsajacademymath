@@ -63,22 +63,26 @@
   "answer": "40,075"
  },
  "exit-0": {
-  "goal": "We find: how many squares are in step 4.",
+  "goal": "We find: how many squares are added, and how many are in step 4.",
+  "boxes": [
+   "3",
+   "11"
+  ],
   "steps": [
-   "Count the squares in each step. Write the numbers: 2, 5, 8.",
-   "How many more each step? Look at the jumps: +3 each time.",
-   "Draw step 4 with 3 more squares than step 3. Add 3 to 8.",
+   "Count the squares in each step: 2, 5, 8.",
+   "2 + 3 = 5 and 5 + 3 = 8. Each step adds 3 squares.",
+   "Draw step 4: 8 squares and 3 more.",
    "So 8 + 3 = 11. Step 4 has 11 squares."
   ],
   "why": "Each step adds the same 3 squares. Step 4 is 3 more than step 3.",
   "say": [
    "Each step adds 3 squares.",
    "Add 3 to step 3.",
-   "Draw 3 more squares."
+   "8 + 3 = 11."
   ],
-  "answer": "Step 4 has 11 squares (2, 5, 8, 11).",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
-  "keep": [[{"k": "bar", "rows": [{"lab": "step 1", "parts": [[1, "", "b"], [1, "", "b"]]}, {"lab": "step 2", "parts": [[1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"]]}, {"lab": "step 3", "parts": [[1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"]]}]}, {"k": "eq", "rows": ["2,  5,  8"]}], {"k": "open", "stops": ["2", "5", "8", "?"], "jumps": [[0, 1, "+3"], [1, 2, "+3"], [2, 3, "+3"]]}, [{"k": "bar", "rows": [{"lab": "step 3", "parts": [[1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"]]}, {"lab": "step 4", "parts": [[1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "y"], [1, "", "y"], [1, "", "y"]]}]}, {"k": "eq", "rows": ["8 + 3 = ?"]}], [{"k": "bar", "rows": [{"lab": "step 3", "parts": [[1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"]]}, {"lab": "step 4", "parts": [[1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "y"], [1, "", "y"], [1, "", "y"]]}]}, {"k": "eq", "rows": ["8 + 3 = 11"]}]]
+  "answer": "Each step adds 3. Step 4 has 11 squares (2, 5, 8, 11).",
+  "keep": [[{"k": "bar", "rows": [{"lab": "step 1", "parts": [[1, "", "b"], [1, "", "b"]]}, {"lab": "step 2", "parts": [[1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"]]}, {"lab": "step 3", "parts": [[1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"]]}]}, {"k": "eq", "rows": ["2,  5,  8"]}], {"k": "open", "stops": ["2", "5", "8"], "jumps": [[0, 1, "+3"], [1, 2, "+3"]]}, [{"k": "bar", "rows": [{"lab": "step 3", "parts": [[1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"]]}, {"lab": "step 4", "parts": [[1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "y"], [1, "", "y"], [1, "", "y"]]}]}, {"k": "eq", "rows": ["8 + 3 = ?"]}], [{"k": "bar", "rows": [{"lab": "step 3", "parts": [[1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"]]}, {"lab": "step 4", "parts": [[1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "y"], [1, "", "y"], [1, "", "y"]]}]}, {"k": "eq", "rows": ["8 + 3 = 11"]}]],
+  "pic": {"first": true, "see": []}
  },
  "exit-1": {
   "goal": "We find: how many squares are in step 5.",
@@ -118,22 +122,22 @@
   "keep": [{"k": "own", "marks": [], "crop": [0, 0, 504, 162]}, 1, {"k": "own", "marks": [["ring", 138.8, 48, 28, 28], ["ring", 182.8, 92, 28, 28], ["ring", 253.7, 26, 28, 28], ["ring", 319.7, 92, 28, 28]], "crop": [0, 0, 504, 162]}, {"k": "own", "marks": [["fill", 385.7, 30, 20, 20, "b"], ["fill", 385.7, 52, 20, 20, "b"], ["fill", 385.7, 74, 20, 20, "b"], ["fill", 385.7, 96, 20, 20, "b"], ["fill", 407.7, 96, 20, 20, "b"], ["fill", 429.7, 96, 20, 20, "b"], ["fill", 451.7, 96, 20, 20, "b"], ["fill", 385.7, 8, 20, 20, "o"], ["fill", 473.7, 96, 20, 20, "o"]], "crop": [0, 0, 504, 162]}, {"k": "open", "stops": ["3", "5", "7", "?"], "jumps": [[0, 1, "+ 2"], [1, 2, "+ 2"], [2, 3, "+ 2"]]}, [{"k": "open", "stops": ["3", "5", "7", "9"], "jumps": [[0, 1, "+ 2"], [1, 2, "+ 2"], [2, 3, "+ 2"]]}, {"k": "eq", "rows": ["7 + 2 = 9"]}]]
  },
  "ido-1": {
-  "goal": "We find: where the new squares go, and steps 4 and 5.",
+  "goal": "We find: how many squares are added each step.",
   "steps": [
-   "Count the squares in each step. Write the numbers: 2, 4, 6.",
-   "How many more each step? Look at the jumps: +2 each time. Each step adds a new column of 2.",
-   "Add 2 for step 4. Add 2 again for step 5.",
-   "So step 4: 6 + 2 = 8. Step 5: 8 + 2 = 10. The new squares are a column of 2."
+   "Step 1 to step 2: 1 + 2 = 3. We add 2.",
+   "Step 2 to step 3: 3 + 3 = 6. We add 3.",
+   "The new row is 1 square longer each time.",
+   "So the next step adds 4. 6 + 4 = 10. Step 4 has 10 squares."
   ],
-  "why": "Each step adds one column of 2. We add 2 for each new step.",
+  "why": "Some patterns do not add the same number. Here we add 1 more each time.",
   "say": [
-   "Each step adds a column of 2.",
-   "Add 2 for step 4.",
-   "Add 2 again for step 5."
+   "First add 2.",
+   "Then add 3.",
+   "Then add 4.",
+   "Step 4 has 10 squares."
   ],
-  "answer": "Each step adds a column of 2. Step 4: 8, step 5: 10.",
-  "note": "The numbers are only in the card's picture; they are taken from the key and guide.",
-  "keep": [{"k": "own", "marks": []}, 1, 2, [{"k": "open", "stops": ["2", "4", "6", "8", "10"], "jumps": [[0, 1, "+ 2"], [1, 2, "+ 2"], [2, 3, "+ 2"], [3, 4, "+ 2"]]}, {"k": "eq", "rows": ["6 + 2 = 8", "8 + 2 = 10"]}]]
+  "answer": "It adds 2, then 3, then 4. Step 4 has 10 squares.",
+  "pic": {"fp": "mwi6do", "make": [["Build step 1 with 1 blue tile. Put a row of 2 orange tiles under it. This is step 2.", {"k": "own", "marks": [["fill", 1027.3, 8.8, 28.4, 28.4, "b"], ["path", "M1026.5,8.0 h30 v30 h-30 Z", "n"], ["t", 1041.5, 56, "Step 1", "k", 22], ["fill", 1135.5, 8.8, 28.4, 28.4, "o"], ["path", "M1134.8,8.0 h30 v30 h-30 Z", "n"], ["fill", 1165.5, 8.8, 28.4, 28.4, "o"], ["path", "M1164.8,8.0 h30 v30 h-30 Z", "n"], ["t", 1164.8, 56, "2 new tiles", "k", 22]], "crop": [1000, 0, 232, 74], "h": 230}], ["Take step 2: 3 tiles. Put a row of 3 orange tiles under it. This is step 3.", {"k": "own", "marks": [["fill", 1012.3, 8.8, 28.4, 28.4, "b"], ["path", "M1011.5,8.0 h30 v30 h-30 Z", "n"], ["fill", 1012.3, 38.8, 28.4, 28.4, "b"], ["path", "M1011.5,38.0 h30 v30 h-30 Z", "n"], ["fill", 1042.3, 38.8, 28.4, 28.4, "b"], ["path", "M1041.5,38.0 h30 v30 h-30 Z", "n"], ["t", 1041.5, 86, "Step 2", "k", 22], ["fill", 1120.5, 38.8, 28.4, 28.4, "o"], ["path", "M1119.8,38.0 h30 v30 h-30 Z", "n"], ["fill", 1150.5, 38.8, 28.4, 28.4, "o"], ["path", "M1149.8,38.0 h30 v30 h-30 Z", "n"], ["fill", 1180.5, 38.8, 28.4, 28.4, "o"], ["path", "M1179.8,38.0 h30 v30 h-30 Z", "n"], ["t", 1164.8, 86, "3 new tiles", "k", 22]], "crop": [1000, 0, 232, 104], "h": 260}], ["Take step 3: 6 tiles. How long must the next new row be? Build it. Count.", {"k": "own", "marks": [["fill", 1010.8, 8.8, 28.4, 28.4, "b"], ["path", "M1010.0,8.0 h30 v30 h-30 Z", "n"], ["fill", 1010.8, 38.8, 28.4, 28.4, "b"], ["path", "M1010.0,38.0 h30 v30 h-30 Z", "n"], ["fill", 1040.8, 38.8, 28.4, 28.4, "b"], ["path", "M1040.0,38.0 h30 v30 h-30 Z", "n"], ["fill", 1010.8, 68.8, 28.4, 28.4, "b"], ["path", "M1010.0,68.0 h30 v30 h-30 Z", "n"], ["fill", 1040.8, 68.8, 28.4, 28.4, "b"], ["path", "M1040.0,68.0 h30 v30 h-30 Z", "n"], ["fill", 1070.8, 68.8, 28.4, 28.4, "b"], ["path", "M1070.0,68.0 h30 v30 h-30 Z", "n"], ["t", 1055.0, 116, "Step 3", "k", 22], ["fill", 1219.5, 68.8, 28.4, 28.4, "o"], ["path", "M1218.8,68.0 h30 v30 h-30 Z", "n"], ["t", 1233.8, 116, "how many new tiles?", "k", 22]], "crop": [1000, 0, 344, 134], "h": 280}]], "see": [["Look at the steps. The orange squares are new in each step.", {"k": "own", "marks": [["ring", 151.76, 60, 62, 34], ["ring", 261.68, 60, 90, 34]]}], ["Count the new squares in step 2. From 1 to 3 is + 2.", {"k": "own", "marks": [["ring", 151.76, 60, 62, 34], ["path", "M152,258 Q180.5,290 209,258", "r"], ["t", 180.5, 289, "+ 2", "r", 22], ["path", "M152,258 Q182,290 209,258", "r"]], "crop": [-6, 0, 378, 304]}], ["Count the new squares in step 3. From 3 to 6 is + 3. It is not the same number.", {"k": "own", "marks": [["ring", 261.68, 60, 90, 34], ["path", "M152,258 Q180.5,290 209,258", "r"], ["t", 180.5, 289, "+ 2", "r", 22], ["path", "M215,258 Q242.0,290 269,258", "r"], ["t", 242.0, 289, "+ 3", "r", 22]], "crop": [-6, 0, 378, 304]}], ["So look: + 2, then + 3. Write what comes next. Then find step 4.", {"k": "own", "marks": [["path", "M152,258 Q180.5,290 209,258", "r"], ["t", 180.5, 289, "+ 2", "r", 22], ["path", "M215,258 Q242.0,290 269,258", "r"], ["t", 242.0, 289, "+ 3", "r", 22], ["path", "M275,258 Q303.5,290 332,258", "r"], ["t", 303.5, 289, "+ ?", "r", 22], ["ring", 303, 203, 58, 52]], "crop": [-6, 0, 378, 304]}]], "write": [{"k": "own", "marks": [["ring", 151.76, 60, 62, 34], ["path", "M152,258 Q180.5,290 209,258", "r"], ["t", 180.5, 289, "+ 2", "r", 22], ["path", "M152,258 Q182,290 209,258", "r"]], "crop": [-6, 0, 378, 304]}, {"k": "own", "marks": [["ring", 261.68, 60, 90, 34], ["path", "M152,258 Q180.5,290 209,258", "r"], ["t", 180.5, 289, "+ 2", "r", 22], ["path", "M215,258 Q242.0,290 269,258", "r"], ["t", 242.0, 289, "+ 3", "r", 22]], "crop": [-6, 0, 378, 304]}, {"k": "own", "marks": [["ring", 261.68, 60, 90, 34], ["path", "M152,258 Q180.5,290 209,258", "r"], ["t", 180.5, 289, "+ 2", "r", 22], ["path", "M215,258 Q242.0,290 269,258", "r"], ["t", 242.0, 289, "+ 3", "r", 22], ["ring", 151.76, 60, 62, 34]], "crop": [-6, 0, 378, 304]}, {"k": "own", "marks": [["path", "M152,258 Q180.5,290 209,258", "r"], ["t", 180.5, 289, "+ 2", "r", 22], ["path", "M215,258 Q242.0,290 269,258", "r"], ["t", 242.0, 289, "+ 3", "r", 22], ["path", "M275,258 Q303.5,290 332,258", "r"], ["ring", 303, 203, 58, 52], ["t", 303.5, 289, "+ 4", "b", 24], ["t", 332, 227, "10", "b", 30]], "crop": [-6, 0, 378, 304]}]}
  },
  "ido-2": {
   "goal": "We find: how many squares are in step 4.",
@@ -327,41 +331,22 @@
   }
  },
  "wedo-1": {
-  "goal": "We find: how many squares are added each step.",
+  "goal": "We find: where the new squares go, and steps 4 and 5.",
   "steps": [
-   "Step 1 to step 2: 1 + 2 = 3. We add 2.",
-   "Step 2 to step 3: 3 + 3 = 6. We add 3.",
-   "The new row is 1 square longer each time.",
-   "So the next step adds 4. 6 + 4 = 10. Step 4 has 10 squares."
+   "Count the squares in each step. Write the numbers: 2, 4, 6.",
+   "How many more each step? Look at the jumps: +2 each time. Each step adds a new column of 2.",
+   "Add 2 for step 4. Add 2 again for step 5.",
+   "So step 4: 6 + 2 = 8. Step 5: 8 + 2 = 10. The new squares are a column of 2."
   ],
-  "why": "Some patterns do not add the same number. Here we add 1 more each time.",
+  "why": "Each step adds one column of 2. We add 2 for each new step.",
   "say": [
-   "First add 2.",
-   "Then add 3.",
-   "Then add 4.",
-   "Step 4 has 10 squares."
+   "Each step adds a column of 2.",
+   "Add 2 for step 4.",
+   "Add 2 again for step 5."
   ],
-  "answer": "It adds 2, then 3, then 4. Step 4 has 10 squares.",
-  "pic": {
-   "fp": "mwi6do",
-   "make": [
-    ["Build step 1 with 1 blue tile. Put a row of 2 orange tiles under it. This is step 2.", {"k": "own", "marks": [["fill", 1027.3, 8.8, 28.4, 28.4, "b"], ["path", "M1026.5,8.0 h30 v30 h-30 Z", "n"], ["t", 1041.5, 56, "Step 1", "k", 22], ["fill", 1135.5, 8.8, 28.4, 28.4, "o"], ["path", "M1134.8,8.0 h30 v30 h-30 Z", "n"], ["fill", 1165.5, 8.8, 28.4, 28.4, "o"], ["path", "M1164.8,8.0 h30 v30 h-30 Z", "n"], ["t", 1164.8, 56, "2 new tiles", "k", 22]], "crop": [1000, 0, 232, 74], "h": 230}],
-    ["Take step 2: 3 tiles. Put a row of 3 orange tiles under it. This is step 3.", {"k": "own", "marks": [["fill", 1012.3, 8.8, 28.4, 28.4, "b"], ["path", "M1011.5,8.0 h30 v30 h-30 Z", "n"], ["fill", 1012.3, 38.8, 28.4, 28.4, "b"], ["path", "M1011.5,38.0 h30 v30 h-30 Z", "n"], ["fill", 1042.3, 38.8, 28.4, 28.4, "b"], ["path", "M1041.5,38.0 h30 v30 h-30 Z", "n"], ["t", 1041.5, 86, "Step 2", "k", 22], ["fill", 1120.5, 38.8, 28.4, 28.4, "o"], ["path", "M1119.8,38.0 h30 v30 h-30 Z", "n"], ["fill", 1150.5, 38.8, 28.4, 28.4, "o"], ["path", "M1149.8,38.0 h30 v30 h-30 Z", "n"], ["fill", 1180.5, 38.8, 28.4, 28.4, "o"], ["path", "M1179.8,38.0 h30 v30 h-30 Z", "n"], ["t", 1164.8, 86, "3 new tiles", "k", 22]], "crop": [1000, 0, 232, 104], "h": 260}],
-    ["Take step 3: 6 tiles. How long must the next new row be? Build it. Count.", {"k": "own", "marks": [["fill", 1010.8, 8.8, 28.4, 28.4, "b"], ["path", "M1010.0,8.0 h30 v30 h-30 Z", "n"], ["fill", 1010.8, 38.8, 28.4, 28.4, "b"], ["path", "M1010.0,38.0 h30 v30 h-30 Z", "n"], ["fill", 1040.8, 38.8, 28.4, 28.4, "b"], ["path", "M1040.0,38.0 h30 v30 h-30 Z", "n"], ["fill", 1010.8, 68.8, 28.4, 28.4, "b"], ["path", "M1010.0,68.0 h30 v30 h-30 Z", "n"], ["fill", 1040.8, 68.8, 28.4, 28.4, "b"], ["path", "M1040.0,68.0 h30 v30 h-30 Z", "n"], ["fill", 1070.8, 68.8, 28.4, 28.4, "b"], ["path", "M1070.0,68.0 h30 v30 h-30 Z", "n"], ["t", 1055.0, 116, "Step 3", "k", 22], ["fill", 1219.5, 68.8, 28.4, 28.4, "o"], ["path", "M1218.8,68.0 h30 v30 h-30 Z", "n"], ["t", 1233.8, 116, "how many new tiles?", "k", 22]], "crop": [1000, 0, 344, 134], "h": 280}]
-   ],
-   "see": [
-    ["Look at the steps. The orange squares are new in each step.", {"k": "own", "marks": [["ring", 151.76, 60, 62, 34], ["ring", 261.68, 60, 90, 34]]}],
-    ["Count the new squares in step 2. From 1 to 3 is + 2.", {"k": "own", "marks": [["ring", 151.76, 60, 62, 34], ["path", "M152,258 Q180.5,290 209,258", "r"], ["t", 180.5, 289, "+ 2", "r", 22], ["path", "M152,258 Q182,290 209,258", "r"]], "crop": [-6, 0, 378, 304]}],
-    ["Count the new squares in step 3. From 3 to 6 is + 3. It is not the same number.", {"k": "own", "marks": [["ring", 261.68, 60, 90, 34], ["path", "M152,258 Q180.5,290 209,258", "r"], ["t", 180.5, 289, "+ 2", "r", 22], ["path", "M215,258 Q242.0,290 269,258", "r"], ["t", 242.0, 289, "+ 3", "r", 22]], "crop": [-6, 0, 378, 304]}],
-    ["So look: + 2, then + 3. Write what comes next. Then find step 4.", {"k": "own", "marks": [["path", "M152,258 Q180.5,290 209,258", "r"], ["t", 180.5, 289, "+ 2", "r", 22], ["path", "M215,258 Q242.0,290 269,258", "r"], ["t", 242.0, 289, "+ 3", "r", 22], ["path", "M275,258 Q303.5,290 332,258", "r"], ["t", 303.5, 289, "+ ?", "r", 22], ["ring", 303, 203, 58, 52]], "crop": [-6, 0, 378, 304]}]
-   ],
-   "write": [
-    {"k": "own", "marks": [["ring", 151.76, 60, 62, 34], ["path", "M152,258 Q180.5,290 209,258", "r"], ["t", 180.5, 289, "+ 2", "r", 22], ["path", "M152,258 Q182,290 209,258", "r"]], "crop": [-6, 0, 378, 304]},
-    {"k": "own", "marks": [["ring", 261.68, 60, 90, 34], ["path", "M152,258 Q180.5,290 209,258", "r"], ["t", 180.5, 289, "+ 2", "r", 22], ["path", "M215,258 Q242.0,290 269,258", "r"], ["t", 242.0, 289, "+ 3", "r", 22]], "crop": [-6, 0, 378, 304]},
-    {"k": "own", "marks": [["ring", 261.68, 60, 90, 34], ["path", "M152,258 Q180.5,290 209,258", "r"], ["t", 180.5, 289, "+ 2", "r", 22], ["path", "M215,258 Q242.0,290 269,258", "r"], ["t", 242.0, 289, "+ 3", "r", 22], ["ring", 151.76, 60, 62, 34]], "crop": [-6, 0, 378, 304]},
-    {"k": "own", "marks": [["path", "M152,258 Q180.5,290 209,258", "r"], ["t", 180.5, 289, "+ 2", "r", 22], ["path", "M215,258 Q242.0,290 269,258", "r"], ["t", 242.0, 289, "+ 3", "r", 22], ["path", "M275,258 Q303.5,290 332,258", "r"], ["ring", 303, 203, 58, 52], ["t", 303.5, 289, "+ 4", "b", 24], ["t", 332, 227, "10", "b", 30]], "crop": [-6, 0, 378, 304]}
-   ]
-  }
+  "answer": "Each step adds a column of 2. Step 4: 8, step 5: 10.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide.",
+  "keep": [{"k": "own", "marks": []}, 1, 2, [{"k": "open", "stops": ["2", "4", "6", "8", "10"], "jumps": [[0, 1, "+ 2"], [1, 2, "+ 2"], [2, 3, "+ 2"], [3, 4, "+ 2"]]}, {"k": "eq", "rows": ["6 + 2 = 8", "8 + 2 = 10"]}]]
  },
  "wedo-2": {
   "goal": "We find: the number of squares in steps 4 and 5.",

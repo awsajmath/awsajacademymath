@@ -1,0 +1,489 @@
+{
+ "id": "PK_My_day_and_night",
+ "module": "pk_my_day_and_night",
+ "gap": "The Exit asked only about night. We Do 3 counted sleeps, which no I Do shows. Now both ask about day and night.",
+ "new": {
+  "wedo-2": {
+   "item": "dict(OLD, prompt=\"What do I do in the day? What do I do at night?\", svg=side(act(\"play\", False, 220), act(\"book\", True, 220), gap=50), a=\"“In the day, I play. At night, I read a story.”\")",
+   "g": {
+    "intro": "In this problem we say what we do in the day and at night.",
+    "teach": "Sun: day. Moon: night. We play in the day. We read a story at night.",
+    "how": [
+     "Point to the sun: day.",
+     "Say: “In the day, I play.”",
+     "Point to the moon: night.",
+     "Say: “At night, I read a story.”"
+    ],
+    "say": "In the *day*, / I [play]. | At *night*, / I [read a story].",
+    "tier": "Show only the sun picture first. Is it day or night?",
+    "watch": "Saying only “play”. Response: “When do you play? Say: In the day, I play.”",
+    "concrete": [
+     "Hold up a paper sun. Act: play ball.",
+     "Hold up a paper moon. Act: read a book."
+    ],
+    "visual": [
+     "Point to the sun, then to the child.",
+     "Point to the moon, then to the book."
+    ],
+    "words": "What do I do in the day? What do I do at night?",
+    "best": [
+     {
+      "k": "sequencecards",
+      "cards": [
+       "playing",
+       "bedtime story"
+      ],
+      "mode": "sort",
+      "groups": [
+       "day",
+       "night"
+      ]
+     },
+     {
+      "k": "timeline",
+      "start": "7:00",
+      "end": "19:00",
+      "ticks": 60,
+      "task": {
+       "t": "strip",
+       "c": [
+        [
+         "play",
+         "day"
+        ],
+        [
+         "story",
+         "night"
+        ]
+       ],
+       "fin": "Play goes at [a:day]. The story goes at [a:night].",
+       "echo": "Play: *day*. Story: *night*.",
+       "h": "Play:",
+       "show": "day. Story: night",
+       "ans": [
+        "in the day, i play"
+       ]
+      }
+     }
+    ]
+   },
+   "g3": {
+    "say": "Look at the sun and the moon.",
+    "ask": "What do I do in the day? At night?",
+    "right": "“In the day, I play. At night, I read a story.”",
+    "mistake": "Says only the thing, not day or night."
+   },
+   "steps": {
+    "goal": "We say: what I do in the day and at night.",
+    "steps": [
+     "Look at the sun. It is day. What do I do?",
+     "In the day, I play. Now look at the moon.",
+     "It is night. What do I do?",
+     "So I play in the day. I read at night."
+    ],
+    "why": "The sun is up in the day. We see the moon at night.",
+    "say": [
+     "In the day, I play.",
+     "At night, I read a story."
+    ],
+    "answer": "In the day, I play. At night, I read a story.",
+    "pic": {
+     "first": true,
+     "see": []
+    },
+    "keep": [
+     {
+      "k": "own",
+      "marks": [
+       [
+        "ring",
+        158,
+        7,
+        54,
+        54
+       ]
+      ],
+      "crop": [
+       -8,
+       -8,
+       506,
+       203
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "ring",
+        -3,
+        -4,
+        226,
+        195,
+        "b"
+       ],
+       [
+        "ring",
+        425,
+        11,
+        52,
+        52
+       ]
+      ],
+      "crop": [
+       -8,
+       -8,
+       506,
+       203
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "ring",
+        267,
+        -4,
+        226,
+        195
+       ]
+      ],
+      "crop": [
+       -8,
+       -8,
+       506,
+       203
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "ring",
+        -3,
+        -4,
+        226,
+        195,
+        "b"
+       ],
+       [
+        "ring",
+        267,
+        -4,
+        226,
+        195,
+        "b"
+       ]
+      ],
+      "crop": [
+       -8,
+       -8,
+       506,
+       203
+      ]
+     }
+    ]
+   },
+   "materials": "1 ball, 1 book, a paper sun and moon"
+  },
+  "exit-0": {
+   "item": "dict(OLD, prompt=\"Circle what we do at night. What do we do in the day?\", a=\"Night: the pajamas and the bed. “In the day, I go to school and eat breakfast.”\")",
+   "g": {
+    "intro": "In this problem we say what we do at night and in the day.",
+    "teach": "Night is dark: pajamas and bed. Day is light: school and breakfast.",
+    "how": [
+     "Name each picture.",
+     "Circle the 2 night pictures.",
+     "Say: “In the day, I go to school.”"
+    ],
+    "say": "At *night*: / [pajamas] and [bed]. | In the *day*: / [school] and [breakfast].",
+    "tier": "Use only the bed and the school first.",
+    "watch": "Circling only 1 night picture. Response: “Ask for each one: day or night?”",
+    "concrete": [
+     "Hold up each picture card.",
+     "Put it by the sun or the moon card."
+    ],
+    "visual": [
+     "Point to each picture. Say day or night.",
+     "Circle the ones for night."
+    ],
+    "words": "What do we do at night? What do we do in the day?",
+    "best": [
+     {
+      "k": "sequencecards",
+      "cards": [
+       "pajamas",
+       "bed",
+       "school"
+      ],
+      "mode": "sort",
+      "groups": [
+       "day",
+       "night"
+      ]
+     },
+     {
+      "k": "sorter",
+      "items": [
+       "pajamas",
+       "school",
+       "bed",
+       "breakfast"
+      ],
+      "groups": [
+       "night",
+       "day"
+      ],
+      "answers": [
+       0,
+       1,
+       0,
+       1
+      ],
+      "work": {
+       "do": "boxes",
+       "items": [
+        [
+         "word pajamas",
+         0,
+         "A: we put on pajamas before bed"
+        ],
+        [
+         "word school",
+         1,
+         "B: we go to school in the day"
+        ],
+        [
+         "word bed",
+         0,
+         "C: we sleep when it is dark"
+        ],
+        [
+         "word breakfast",
+         1,
+         "D: we eat breakfast in the day"
+        ]
+       ],
+       "boxes": [
+        "night",
+        "day"
+       ],
+       "ask": "Night is when it is dark. When do we do each thing?",
+       "fin": "Night: [A and C]. Day: B and D.",
+       "why": "We sleep at night.",
+       "echo": "<b>Pajamas</b> and <b>bed</b> are for night.",
+       "eq": [
+        "Night:",
+        "A and C"
+       ],
+       "hot": 0
+      }
+     },
+     {
+      "k": "clock",
+      "time": "8:00",
+      "label": "Clock: bedtime 8:00 (night)",
+      "task": {
+       "t": "day",
+       "when": "night",
+       "p": [
+        [
+         "pajamas",
+         "A"
+        ],
+        [
+         "school",
+         "B"
+        ],
+        [
+         "bed",
+         "C"
+        ],
+        [
+         "breakfast",
+         "D"
+        ]
+       ],
+       "pick": [
+        0,
+        2
+       ],
+       "say": "At night we put on pajamas and go to bed: [a:A and C].",
+       "echo": "*A* and *C* are at night.",
+       "ans": [],
+       "h": "At night:",
+       "show": "A, C"
+      }
+     }
+    ]
+   },
+   "g3": {
+    "say": "Circle night. Then tell me about the day.",
+    "ask": "What do we do at night? In the day?",
+    "right": "Circles the pajamas and the bed. Says school or breakfast for day.",
+    "mistake": "Circles only 1 night picture."
+   },
+   "steps": {
+    "goal": "We find: what we do at night and in the day.",
+    "steps": [
+     "Look at the 4 pictures.",
+     "Night is dark. Circle pajamas and bed.",
+     "2 are left. When do we do them?",
+     "So we go to school and eat in the day."
+    ],
+    "why": "We sleep when it is dark. We go to school when it is light.",
+    "say": [
+     "Pajamas and bed: night.",
+     "School and breakfast: day."
+    ],
+    "answer": "Night: the pajamas and the bed. Day: school and breakfast.",
+    "pic": {
+     "first": true,
+     "see": []
+    },
+    "keep": [
+     {
+      "k": "own",
+      "marks": [],
+      "crop": [
+       -8,
+       -9,
+       995.2,
+       205.4
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "ring",
+        55.0,
+        -5,
+        177,
+        155,
+        "b"
+       ],
+       [
+        "ring",
+        555.8,
+        -5,
+        177,
+        155,
+        "b"
+       ]
+      ],
+      "crop": [
+       -8,
+       -9,
+       995.2,
+       205.4
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "ring",
+        55.0,
+        -5,
+        177,
+        155,
+        "b"
+       ],
+       [
+        "ring",
+        555.8,
+        -5,
+        177,
+        155,
+        "b"
+       ],
+       [
+        "ring",
+        305.4,
+        -5,
+        177,
+        155
+       ],
+       [
+        "ring",
+        806.2,
+        -5,
+        177,
+        155
+       ]
+      ],
+      "crop": [
+       -8,
+       -9,
+       995.2,
+       205.4
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "ring",
+        55.0,
+        -5,
+        177,
+        155,
+        "b"
+       ],
+       [
+        "ring",
+        555.8,
+        -5,
+        177,
+        155,
+        "b"
+       ],
+       [
+        "t",
+        394,
+        176,
+        "day",
+        "r",
+        34
+       ],
+       [
+        "t",
+        895,
+        176,
+        "day",
+        "r",
+        34
+       ]
+      ],
+      "crop": [
+       -8,
+       -9,
+       995.2,
+       205.4
+      ]
+     }
+    ]
+   },
+   "materials": "4 picture cards, a paper sun and moon",
+   "draw": [
+    [
+     "ring",
+     55.0,
+     -5,
+     177,
+     155,
+     "r"
+    ],
+    [
+     "ring",
+     555.8,
+     -5,
+     177,
+     155,
+     "r"
+    ]
+   ],
+   "line": "Circles the pajamas and the bed. Says 1 thing for the day."
+  }
+ }
+}

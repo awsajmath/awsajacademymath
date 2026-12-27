@@ -75,11 +75,11 @@
   },
   {
    "n": 9,
-   "say": "Let's take 1 counter from 35.",
-   "ask": "What is 1 less than 35?",
+   "say": "Let's find 1 less than 39 on a track.",
+   "ask": "What is 1 less than 39?",
    "look_for": {
-    "right": "1 less than 35 is 34.",
-    "mistake": "Says 36: adds 1 instead of taking 1 away."
+    "right": "38 is 1 less than 39.",
+    "mistake": "Writes 40: steps right, not left."
    }
   },
   {
@@ -102,11 +102,11 @@
   },
   {
    "n": 12,
-   "say": "Let's find 1 less than 39 on a track.",
-   "ask": "What is 1 less than 39?",
+   "say": "Let's take 1 counter from 35.",
+   "ask": "What is 1 less than 35?",
    "look_for": {
-    "right": "38 is 1 less than 39.",
-    "mistake": "Writes 40: steps right, not left."
+    "right": "1 less than 35 is 34.",
+    "mistake": "Says 36: adds 1 instead of taking 1 away."
    }
   },
   {
@@ -175,10 +175,10 @@
   {
    "n": 20,
    "say": "Show me what you learned today.",
-   "ask": "What is 1 less than 40?",
+   "ask": "What is 1 more than 40? What is 1 less?",
    "look_for": {
-    "right": "39",
-    "mistake": "Writes 41: steps right on the track, not left."
+    "right": "41 and 39",
+    "mistake": "Writes 39 for 1 more: steps the wrong way."
    }
   },
   {

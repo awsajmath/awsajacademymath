@@ -1,0 +1,191 @@
+{
+ "id": "G1_Related_facts",
+ "module": "g1_related_facts",
+ "gap": "We Do 3 and You Do 2 asked for fact families to 20. The goal is a related fact with tens.",
+ "swap": [
+  [
+   "youdo-3",
+   "youdo-1"
+  ]
+ ],
+ "new": {
+  "wedo-2": {
+   "item": "dict(prompt=\"Find 8 − 5. Then find 80 − 50.\", svg=\"\", work=AN(eqs(\"8 − 5 = {B}\", \"80 − 50 = {B}\"), \"3\", \"30\"), a=\"3 · 30\", notes=\"Ask: 8 ones take away 5 ones? 3 ones. So 8 tens take away 5 tens? 3 tens: 30.\")",
+   "g": {
+    "intro": "In this problem we use 8 − 5 to find 80 − 50.",
+    "teach": "8 ones take away 5 ones is 3 ones. 8 tens take away 5 tens is 3 tens: 30.",
+    "how": [
+     "Find 8 − 5 = 3.",
+     "80 is 8 tens. 50 is 5 tens.",
+     "8 tens take away 5 tens is 3 tens.",
+     "Write 30."
+    ],
+    "say": "8 tens *take away* 5 tens / is 3 tens. | 8 − 5 = [3], / so 80 − 50 = [30].",
+    "tier": "Do 8 − 5 with cubes. Then change each cube for a rod.",
+    "watch": "Writing 3 for 80 − 50. Response: “3 what? 3 tens is 30.”",
+    "concrete": [
+     "Put out 8 cubes. Take away 5. 3 are left.",
+     "Put out 8 ten rods. Take away 5. 3 are left.",
+     "Count the rods: 10, 20, 30."
+    ],
+    "visual": [
+     "Draw 8 dots. Cross out 5.",
+     "Draw 8 sticks for tens. Cross out 5.",
+     "Write 3 and 30."
+    ],
+    "words": "8 ones take away 5 ones is 3 ones, so 8 tens take away 5 tens is 3 tens: 30.",
+    "best": [
+     {
+      "k": "base10",
+      "a": 80,
+      "b": 50,
+      "op": "-",
+      "cols": [
+       "T",
+       "O"
+      ]
+     },
+     {
+      "k": "bundles",
+      "tens": 8,
+      "ones": 0
+     },
+     {
+      "k": "partwhole",
+      "whole": 80,
+      "parts": [
+       50,
+       30
+      ]
+     }
+    ]
+   },
+   "g3": {
+    "say": "Find the ones fact first. Then use it for the tens.",
+    "ask": "How many tens is 80?",
+    "right": "3; 30",
+    "mistake": "Writes 3 for 80 − 50: forgets that they are tens."
+   },
+   "steps": {
+    "goal": "We find: 8 − 5 and 80 − 50.",
+    "steps": [
+     "8 − 5: take 5 ones from 8 ones.",
+     "3 ones are left. 8 − 5 = 3.",
+     "80 − 50: take 5 tens from 8 tens.",
+     "So 3 tens are left. 80 − 50 = 30."
+    ],
+    "why": "The facts match: one is in ones, the other is in tens.",
+    "say": [
+     "8 minus 5 is 3.",
+     "8 tens minus 5 tens",
+     "is 3 tens: 30."
+    ],
+    "answer": "8 − 5 = 3 and 80 − 50 = 30.",
+    "keep": [
+     {
+      "k": "gk",
+      "p": [
+       [
+        "b10",
+        0,
+        0,
+        8,
+        {
+         "x": [
+          0,
+          0,
+          5
+         ]
+        }
+       ],
+       [
+        "eq",
+        "8 − 5 = ?",
+        38
+       ]
+      ]
+     },
+     {
+      "k": "gk",
+      "p": [
+       [
+        "b10",
+        0,
+        0,
+        8,
+        {
+         "x": [
+          0,
+          0,
+          5
+         ]
+        }
+       ],
+       [
+        "eq",
+        "8 − 5 = {b:3}",
+        38
+       ]
+      ]
+     },
+     {
+      "k": "gk",
+      "p": [
+       [
+        "b10",
+        0,
+        8,
+        0,
+        {
+         "x": [
+          0,
+          5,
+          0
+         ]
+        }
+       ],
+       [
+        "eq",
+        "80 − 50 = ?",
+        38
+       ]
+      ]
+     },
+     {
+      "k": "gk",
+      "p": [
+       [
+        "b10",
+        0,
+        8,
+        0,
+        {
+         "x": [
+          0,
+          5,
+          0
+         ]
+        }
+       ],
+       [
+        "eq",
+        "8 − 5 = {b:3}",
+        34
+       ],
+       [
+        "eq",
+        "80 − 50 = {b:30}",
+        34
+       ]
+      ]
+     }
+    ],
+    "pic": {
+     "first": true,
+     "see": []
+    }
+   },
+   "materials": "8 cubes, 8 ten rods"
+  }
+ }
+}

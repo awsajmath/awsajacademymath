@@ -1,0 +1,170 @@
+{
+ "id": "G2_Metres_centimetres_and_millimetres",
+ "module": "g2_metres_centimetres_and_millimetres",
+ "gap": "The goal is to choose mm, cm or m, and compare lengths. Both Exit questions only compared.",
+ "new": {
+  "exit-0": {
+   "item": "dict(prompt=\"Circle the best unit to measure the bus.\", svg=icon(\"bus\"), work=UNITS(), a=\"m\")",
+   "g": {
+    "intro": "In this problem we choose the best unit for a real bus.",
+    "teach": "A real bus is very long, so we use the longest unit: meters.",
+    "how": [
+     "Think of a real bus. It is very long.",
+     "mm and cm are too small.",
+     "Circle m."
+    ],
+    "say": "A bus is very *long*. | The best unit is [m].",
+    "tier": "Show 1 cm with 2 fingers and 1 m with 2 arms. Which fits a bus?",
+    "watch": "Circling cm because the picture is small. Response: “Think of a real bus.”",
+    "concrete": [
+     "Look at 1 cm on a ruler.",
+     "Look at a meter stick.",
+     "Think: which one is quicker for a real bus?"
+    ],
+    "visual": [
+     "Point to the bus. Say: a real bus is long.",
+     "Show a tiny space for 1 mm, a finger for 1 cm, 1 big step for 1 m."
+    ],
+    "words": "Think of the real thing, not the picture.",
+    "best": [
+     {
+      "k": "sorter",
+      "items": [
+       "bus",
+       "crayon",
+       "ant"
+      ],
+      "groups": [
+       "mm",
+       "cm",
+       "m"
+      ],
+      "answers": [
+       2,
+       1,
+       0
+      ]
+     },
+     {
+      "k": "convert",
+      "pair": "m-cm",
+      "rows": [
+       1
+      ]
+     },
+     {
+      "k": "convert",
+      "pair": "cm-mm",
+      "rows": [
+       1
+      ]
+     }
+    ]
+   },
+   "g3": {
+    "say": "Work alone, then check how you feel.",
+    "ask": "Is a real bus short or long?",
+    "right": "1: m · 2: 80 mm, so 94 mm is longer",
+    "mistake": "1: circles cm: looks at the small picture, not a real bus."
+   },
+   "steps": {
+    "goal": "We decide: the best unit for a bus.",
+    "steps": [
+     "A real bus is very long.",
+     "1 mm and 1 cm are too small for a bus.",
+     "1 m is 1 big step. A bus is about 10 big steps.",
+     "So circle m."
+    ],
+    "why": "A bus is very long, so meters fit.",
+    "say": [
+     "A bus is very long.",
+     "Use meters.",
+     "Circle m."
+    ],
+    "answer": "Circle m.",
+    "keep": [
+     {
+      "k": "own"
+     },
+     [
+      {
+       "k": "own",
+       "h": 140
+      },
+      {
+       "k": "rule",
+       "hi": 10,
+       "unit": "cm",
+       "mm": true,
+       "mark": [
+        [
+         1,
+         "1 cm"
+        ]
+       ]
+      }
+     ],
+     [
+      {
+       "k": "own",
+       "h": 140
+      },
+      {
+       "k": "line",
+       "lo": 0,
+       "hi": 10,
+       "step": 1,
+       "lab": [
+        0,
+        10
+       ],
+       "u": " m",
+       "jumps": [
+        [
+         0,
+         1,
+         "1 step"
+        ]
+       ]
+      }
+     ],
+     [
+      {
+       "k": "own",
+       "h": 170
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "opt",
+         [
+          "mm",
+          "cm",
+          [
+           "m",
+           "now"
+          ]
+         ],
+         {
+          "per": 4
+         }
+        ]
+       ]
+      }
+     ]
+    ],
+    "pic": {
+     "first": true,
+     "see": []
+    }
+   },
+   "line": "Chooses meters for a long thing.",
+   "materials": "1 cm ruler, 1 meter stick",
+   "pick": [
+    2,
+    3
+   ]
+  }
+ }
+}

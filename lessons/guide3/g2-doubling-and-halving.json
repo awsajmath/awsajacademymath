@@ -166,10 +166,10 @@
   {
    "n": 19,
    "say": "Work alone, then check how you feel.",
-   "ask": "What is double 8?",
+   "ask": "What is double 8? What is half of 20?",
    "look_for": {
-    "right": "8 + 8 = 16, 8 × 2 = 16, double 8 = 16",
-    "mistake": "Writing 10: adding 2."
+    "right": "8 × 2 = 16, 20 ÷ 2 = 10",
+    "mistake": "Writes 10 for double 8: adds 2."
    }
   },
   {

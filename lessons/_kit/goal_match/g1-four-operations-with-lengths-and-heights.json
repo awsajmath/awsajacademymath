@@ -1,0 +1,555 @@
+{
+ "id": "G1_Four_operations_with_lengths_and_heights",
+ "module": "g1_four_operations_with_lengths_and_heights",
+ "gap": "The Exit only added. No I Do shows double or half, and We Do 4 shared 12 cm into 6 parts, which is not the goal.",
+ "new": {
+  "exit-0": {
+   "item": "dict(wide=True, prompt=\"1. How long are the ribbons altogether? 2. How much longer is A?\", svg=__import__(\"svg\")._svg(410, 122, \"\".join(f'<text x=\"16\" y=\"{y+34}\" font-family=\"Andika, sans-serif\" font-size=\"28\" font-weight=\"700\" text-anchor=\"middle\">{n}</text><rect x=\"38\" y=\"{y}\" width=\"{5*w}\" height=\"48\" fill=\"{c}\" stroke=\"#222\" stroke-width=\"2.4\"/><text x=\"{38+2.5*w}\" y=\"{y+33}\" font-family=\"Andika, sans-serif\" font-size=\"26\" text-anchor=\"middle\">{w} cm</text>' for n, w, y, c in ((\"A\", 70, 4, \"#f6c9c4\"), (\"B\", 20, 68, \"#cfe3f7\")))), work=AN(fr(\"1. {B} cm\").replace(\"{B}\", BOX) + fr(\"2. {B} cm\").replace(\"{B}\", BOX), \"90\", \"50\"), a=\"1. 90 cm  2. 50 cm\")",
+   "g": {
+    "intro": "In this problem we add 2 lengths, then we subtract.",
+    "teach": "Altogether: add. 70 + 20 = 90 cm. How much longer: subtract. 70 − 20 = 50 cm.",
+    "how": [
+     "Read it two times. Class echo: teacher reads, class says it back.",
+     "1. Altogether: 70 + 20 = 90.",
+     "2. How much longer: 70 − 20 = 50.",
+     "Point to cm each time."
+    ],
+    "say": "*Altogether* means add. / 70 + 20 = [90] cm. | *How much longer* / means subtract. / 70 − 20 = [50] cm.",
+    "tier": "First 7 + 2 and 7 − 2. Then 7 tens and 2 tens.",
+    "watch": "Writing 90 cm two times. Response: “How much longer? Find the gap.”",
+    "concrete": [
+     "1 cube stands for 10 cm. Make a train of 7 and a train of 2.",
+     "Put them end to end. Count in 10s: 90.",
+     "Put them side by side. Count the extra cubes: 50."
+    ],
+    "visual": [
+     "Draw the 2 ribbons end to end. Write 90.",
+     "Draw them one under the other.",
+     "Circle the gap. Write 50."
+    ],
+    "words": "Altogether is add. How much longer is subtract.",
+    "best": [
+     {
+      "k": "barmodel",
+      "mode": "compare",
+      "bars": [
+       {
+        "label": "A",
+        "value": 70
+       },
+       {
+        "label": "B",
+        "value": 20
+       }
+      ],
+      "diff": "?",
+      "unit": "cm"
+     },
+     {
+      "k": "barmodel",
+      "mode": "partwhole",
+      "whole": "?",
+      "parts": [
+       70,
+       20
+      ],
+      "unit": "cm"
+     },
+     {
+      "k": "base10",
+      "a": 70,
+      "b": 20,
+      "op": "show"
+     }
+    ]
+   },
+   "g3": {
+    "say": "Show me what you learned today on your own.",
+    "ask": "Do we add or subtract?",
+    "right": "1: 90 cm · 2: 50 cm",
+    "mistake": "Writes 90 cm for question 2: adds to find how much longer."
+   },
+   "steps": {
+    "goal": "We find: how long altogether, and how much longer A is.",
+    "steps": [
+     "Altogether: put the ribbons end to end.",
+     "Add the tens: 70 + 20 = 90 cm.",
+     "How much longer is A? Find the gap.",
+     "Subtract the tens: 70 − 20 = 50 cm.",
+     "So it is 90 cm altogether. A is 50 cm longer."
+    ],
+    "why": "Altogether joins the 2 parts. How much longer is the gap.",
+    "say": [
+     "Altogether: 70 + 20 = 90.",
+     "How much longer: 70 − 20 = 50."
+    ],
+    "answer": "90 cm altogether. A is 50 cm longer.",
+    "keep": [
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "parts": [
+         [
+          70,
+          "70 cm",
+          "r"
+         ],
+         [
+          20,
+          "20 cm",
+          "b"
+         ]
+        ],
+        "top": "?"
+       }
+      ]
+     },
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "parts": [
+         [
+          70,
+          "70 cm",
+          "r"
+         ],
+         [
+          20,
+          "20 cm",
+          "b"
+         ]
+        ],
+        "top": "90 cm"
+       }
+      ]
+     },
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "parts": [
+         [
+          70,
+          "70 cm",
+          "r"
+         ]
+        ],
+        "lab": "A"
+       },
+       {
+        "parts": [
+         [
+          20,
+          "20 cm",
+          "b"
+         ],
+         [
+          50,
+          "?",
+          "y",
+          "d"
+         ]
+        ],
+        "lab": "B"
+       }
+      ]
+     },
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "parts": [
+         [
+          70,
+          "70 cm",
+          "r"
+         ]
+        ],
+        "lab": "A"
+       },
+       {
+        "parts": [
+         [
+          20,
+          "20 cm",
+          "b"
+         ],
+         [
+          50,
+          "50 cm",
+          "y"
+         ]
+        ],
+        "lab": "B"
+       }
+      ]
+     },
+     {
+      "k": "gk",
+      "p": [
+       [
+        "eq",
+        "70 + 20 = {b:90} cm",
+        38
+       ],
+       [
+        "eq",
+        "70 − 20 = {b:50} cm",
+        38
+       ]
+      ]
+     }
+    ],
+    "pic": {
+     "first": true,
+     "see": []
+    }
+   },
+   "line": "Adds for altogether and subtracts for how much longer.",
+   "materials": "9 cubes (1 cube is 10 cm), 2 paper strips"
+  },
+  "ido-2": {
+   "item": "dict(wide=True, prompt=\"A ribbon is 6 cm. 1. Double it. 2. Find half of it.\", svg=__import__(\"svg\")._svg(320, 104, \"\".join(f'<rect x=\"{10+50*i}\" y=\"4\" width=\"50\" height=\"50\" fill=\"#cfe3f7\" stroke=\"#222\" stroke-width=\"2.4\"/>' for i in range(6)) + '<text x=\"160\" y=\"92\" font-family=\"Andika, sans-serif\" font-size=\"28\" text-anchor=\"middle\">6 cm</text>'), work=AN(fr(f\"Double 6 cm = {BOX} cm\") + fr(f\"Half of 6 cm = {BOX} cm\"), \"12\", \"3\"), a=\"12 cm; 3 cm\", notes=\"SAY: “Double is 2 of the same: 6 + 6 = 12 cm. Half is 1 of 2 equal parts: 3 + 3 = 6, so half of 6 cm is 3 cm.” Fold a 6 cm strip to show half.\")",
+   "g": {
+    "intro": "In this problem we double 6 cm and halve 6 cm.",
+    "teach": "Double: 2 of the same, 6 + 6 = 12. Half: 2 equal parts, 3 and 3, so half is 3.",
+    "how": [
+     "Double: put 2 ribbons of 6 cm end to end.",
+     "6 + 6 = 12. Write 12.",
+     "Half: fold the ribbon into 2 equal parts.",
+     "3 + 3 = 6. Half of 6 cm is 3 cm."
+    ],
+    "say": "*Double* means 2 times. / 6 + 6 = [12] cm. | *Half* means / 2 equal parts. / Half of 6 cm is [3] cm.",
+    "tier": "Smaller: double 2 cm and half of 2 cm first. Then 6 cm.",
+    "watch": "Writing 8 for double (6 + 2). Response: “Double is 6 and 6 again.”",
+    "concrete": [
+     "Make a train of 6 cubes. 1 cube is 1 cm.",
+     "Make 1 more train of 6. Put them together: 12.",
+     "Break 6 cubes into 2 equal parts: 3 and 3."
+    ],
+    "visual": [
+     "Point to the 6 squares.",
+     "Draw 6 more squares: 12 squares.",
+     "Draw a line in the middle of the 6: 3 and 3."
+    ],
+    "words": "Double is 6 and 6. Half is 1 of 2 equal parts.",
+    "best": [
+     {
+      "k": "cube",
+      "towers": [
+       6,
+       6
+      ]
+     },
+     {
+      "k": "barmodel",
+      "mode": "equal",
+      "groups": 2,
+      "each": 6,
+      "total": "?",
+      "answer": 12,
+      "unit": "cm"
+     },
+     {
+      "k": "barmodel",
+      "mode": "share",
+      "total": 6,
+      "groups": 2,
+      "each": "?",
+      "answer": 3,
+      "unit": "cm"
+     }
+    ]
+   },
+   "g3": {
+    "say": "Double makes it longer. Half makes it shorter.",
+    "ask": "What does double mean? What does half mean?",
+    "right": "12 cm; 3 cm",
+    "mistake": "Writes 8 cm for double: adds 2."
+   },
+   "steps": {
+    "goal": "We find: double 6 cm, and half of 6 cm.",
+    "steps": [
+     "Double means 2 of the same: 6 cm and 6 cm.",
+     "6 + 6 = 12. Double 6 cm is 12 cm.",
+     "Half means 2 equal parts. Cut 6 cm in the middle.",
+     "3 + 3 = 6. So half of 6 cm is 3 cm."
+    ],
+    "why": "Double is 2 times 6. Half is 1 of 2 equal parts of 6.",
+    "say": [
+     "6 + 6 = 12.",
+     "Half of 6 is 3.",
+     "Say cm."
+    ],
+    "answer": "Double 6 cm is 12 cm. Half of 6 cm is 3 cm.",
+    "keep": [
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "parts": [
+         [
+          6,
+          "6 cm",
+          "b"
+         ],
+         [
+          6,
+          "6 cm",
+          "b"
+         ]
+        ],
+        "top": "?"
+       }
+      ]
+     },
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "parts": [
+         [
+          6,
+          "6 cm",
+          "b"
+         ],
+         [
+          6,
+          "6 cm",
+          "b"
+         ]
+        ],
+        "top": "12 cm"
+       }
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "line",
+        160,
+        0,
+        160,
+        60,
+        "r"
+       ]
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "line",
+        160,
+        0,
+        160,
+        60,
+        "r"
+       ],
+       [
+        "t",
+        85,
+        29,
+        "3 cm",
+        "r",
+        28
+       ],
+       [
+        "t",
+        235,
+        29,
+        "3 cm",
+        "r",
+        28
+       ]
+      ]
+     }
+    ],
+    "pic": {
+     "first": true,
+     "see": []
+    }
+   },
+   "materials": "12 cubes, a 6 cm paper strip"
+  },
+  "wedo-3": {
+   "item": "dict(wide=True, prompt=\"A red ribbon is 40 cm. A blue ribbon is 30 cm. How long are they altogether?\", svg=svg.bar_model([40, 30], whole=\"?\", unit=4.6, h=56, fs=26), work=fr(f\"{BOX} cm\"), a=\"70 cm\", notes=\"ASK: “Do we add or subtract?” Altogether: add. 4 tens + 3 tens = 7 tens. 70 cm.\")",
+   "g": {
+    "intro": "In this problem we find the length altogether.",
+    "teach": "Altogether means put the 2 parts together. 40 + 30 = 70 cm.",
+    "how": [
+     "Read it two times. Class echo: teacher reads, class says it back.",
+     "The parts are 40 and 30. Find the whole.",
+     "4 tens + 3 tens = 7 tens.",
+     "Write 70. Point to cm."
+    ],
+    "say": "*Altogether* means add. | 40 + 30 = [70]. / It is [70] cm.",
+    "tier": "First 4 + 3 = 7. Then 4 tens + 3 tens.",
+    "watch": "Writing 10 (subtracted). Response: “Altogether: put them together.”",
+    "concrete": [
+     "Lay 4 ten rods in a line. That is 40 cm.",
+     "Lay 3 more ten rods. That is 30 cm.",
+     "Count in 10s: 70 cm."
+    ],
+    "visual": [
+     "Point to the 2 parts: 40 and 30.",
+     "Point to the whole: ?",
+     "Write 70 in the whole."
+    ],
+    "words": "Altogether: join the parts. Add.",
+    "best": [
+     {
+      "k": "barmodel",
+      "mode": "partwhole",
+      "whole": "?",
+      "parts": [
+       40,
+       30
+      ],
+      "unit": "cm"
+     },
+     {
+      "k": "numberline",
+      "from": 40,
+      "to": 70,
+      "step": 10,
+      "labels": "all",
+      "jumps": [
+       [
+        40,
+        70,
+        "+30"
+       ]
+      ]
+     },
+     {
+      "k": "base10",
+      "a": 40,
+      "b": 30,
+      "op": "+"
+     }
+    ]
+   },
+   "g3": {
+    "say": "Altogether: do we add or subtract?",
+    "ask": "What are the 2 parts?",
+    "right": "70 cm",
+    "mistake": "Writes 10 cm: subtracts."
+   },
+   "steps": {
+    "goal": "We find: how long the 2 ribbons are altogether.",
+    "steps": [
+     "The parts are 40 cm and 30 cm.",
+     "Altogether is the whole. We add.",
+     "4 tens + 3 tens = 7 tens.",
+     "So 40 cm + 30 cm = 70 cm."
+    ],
+    "why": "Altogether means we join the parts.",
+    "say": [
+     "Altogether means add.",
+     "4 tens + 3 tens = 7 tens.",
+     "It is 70 cm."
+    ],
+    "answer": "40 + 30 = 70 cm.",
+    "keep": [
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "parts": [
+         [
+          40,
+          "40 cm",
+          "r"
+         ],
+         [
+          30,
+          "30 cm",
+          "b"
+         ]
+        ]
+       }
+      ]
+     },
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "parts": [
+         [
+          40,
+          "40 cm",
+          "r"
+         ],
+         [
+          30,
+          "30 cm",
+          "b"
+         ]
+        ],
+        "top": "?"
+       }
+      ]
+     },
+     {
+      "k": "gk",
+      "p": [
+       [
+        "row",
+        [
+         "b10",
+         0,
+         4,
+         0,
+         {
+          "lab": "4 tens"
+         }
+        ],
+        [
+         "b10",
+         0,
+         3,
+         0,
+         {
+          "lab": "3 tens"
+         }
+        ],
+        {
+         "gap": 50
+        }
+       ]
+      ]
+     },
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "parts": [
+         [
+          40,
+          "40 cm",
+          "r"
+         ],
+         [
+          30,
+          "30 cm",
+          "b"
+         ]
+        ],
+        "top": "70 cm"
+       }
+      ]
+     }
+    ],
+    "pic": {
+     "first": true,
+     "see": []
+    }
+   },
+   "materials": "7 ten rods"
+  }
+ }
+}

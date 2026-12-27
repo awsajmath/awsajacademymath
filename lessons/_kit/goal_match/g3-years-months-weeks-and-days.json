@@ -1,0 +1,276 @@
+{
+ "id": "G3_Years_months_weeks_and_days",
+ "module": "g3_years_months_weeks_and_days",
+ "gap": "We Do 2 reads a date on a calendar. That is not the goal and no I Do shows it. Days to weeks was only in Extra Practice.",
+ "new": {
+  "wedo-1": {
+   "item": "dict(prompt=\"Jassim is away for 49 days. How many weeks is that?\", svg=\"\", work=AN(fr(\"49 days = {B} weeks\"), \"7\"), a=\"7 weeks\", notes=\"1 week = 7 days. How many 7s make 49? 49 ÷ 7 = 7 weeks.\")",
+   "g": {
+    "intro": "In this problem we change days to weeks.",
+    "teach": "1 week = 7 days. Days to weeks: divide by 7.",
+    "how": [
+     "1 week is 7 days.",
+     "How many 7s make 49? 7, 14, 21, 28, 35, 42, 49.",
+     "That is 7 sevens: 49 ÷ 7 = 7 weeks."
+    ],
+    "say": "Days to weeks: *divide*. | 49 ÷ 7 = [7]. / 49 days = [7] weeks.",
+    "tier": "Start with 14 days. Circle groups of 7.",
+    "watch": "Writing 343 (multiplies). Response: “7 days make only 1 week. Is the number of weeks big or small?”",
+    "concrete": [
+     "Count out 49 cubes, 1 for each day.",
+     "Make groups of 7. Each group is 1 week.",
+     "Count the groups: 7."
+    ],
+    "visual": [
+     "Draw a line from 0 to 49.",
+     "Jump in 7s. Count the jumps: 7."
+    ],
+    "words": "How many days are in 1 week? Do we multiply or divide?",
+    "best": [
+     {
+      "k": "numberline",
+      "from": 0,
+      "to": 49,
+      "step": 7,
+      "labels": "all",
+      "jumps": [
+       [
+        0,
+        7,
+        "+7"
+       ],
+       [
+        7,
+        14,
+        "+7"
+       ],
+       [
+        14,
+        21,
+        "+7"
+       ],
+       [
+        21,
+        28,
+        "+7"
+       ],
+       [
+        28,
+        35,
+        "+7"
+       ],
+       [
+        35,
+        42,
+        "+7"
+       ],
+       [
+        42,
+        49,
+        "+7"
+       ]
+      ]
+     },
+     {
+      "k": "convert",
+      "pair": "wk-d",
+      "rows": [
+       1,
+       2,
+       7
+      ]
+     },
+     {
+      "k": "countingstick",
+      "step": 7
+     }
+    ]
+   },
+   "g3": {
+    "say": "In this problem we change days to weeks.",
+    "ask": "How many 7s make 49?",
+    "right": "7 weeks",
+    "mistake": "Writes 343 weeks: multiplies by 7."
+   },
+   "steps": {
+    "goal": "We find: 49 days in weeks.",
+    "steps": [
+     "1 week is 7 days.",
+     "How many 7s make 49? Jump in 7s to 49.",
+     "Count the jumps: 7. 49 ÷ 7 = 7.",
+     "So 49 days = 7 weeks."
+    ],
+    "why": "7 weeks is 7 × 7 = 49 days.",
+    "say": [
+     "1 week is 7 days.",
+     "49 ÷ 7 = 7.",
+     "It is 7 weeks."
+    ],
+    "answer": "49 days = 7 weeks.",
+    "pic": {
+     "first": true,
+     "see": []
+    },
+    "keep": [
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "n": [
+         7,
+         1,
+         "",
+         "b"
+        ],
+        "top": "1 week = 7 days"
+       }
+      ]
+     },
+     {
+      "k": "line",
+      "lo": 0,
+      "hi": 49,
+      "step": 7,
+      "jumps": [
+       [
+        0,
+        7,
+        "+7"
+       ],
+       [
+        7,
+        14,
+        "+7"
+       ],
+       [
+        14,
+        21,
+        "+7"
+       ],
+       [
+        21,
+        28,
+        "+7"
+       ],
+       [
+        28,
+        35,
+        "+7"
+       ],
+       [
+        35,
+        42,
+        "+7"
+       ],
+       [
+        42,
+        49,
+        "+7"
+       ]
+      ]
+     },
+     [
+      {
+       "k": "line",
+       "lo": 0,
+       "hi": 49,
+       "step": 7,
+       "jumps": [
+        [
+         0,
+         7,
+         "+7"
+        ],
+        [
+         7,
+         14,
+         "+7"
+        ],
+        [
+         14,
+         21,
+         "+7"
+        ],
+        [
+         21,
+         28,
+         "+7"
+        ],
+        [
+         28,
+         35,
+         "+7"
+        ],
+        [
+         35,
+         42,
+         "+7"
+        ],
+        [
+         42,
+         49,
+         "+7"
+        ],
+        [
+         0,
+         7,
+         "1",
+         "b"
+        ],
+        [
+         7,
+         14,
+         "2",
+         "b"
+        ],
+        [
+         14,
+         21,
+         "3",
+         "b"
+        ],
+        [
+         21,
+         28,
+         "4",
+         "b"
+        ],
+        [
+         28,
+         35,
+         "5",
+         "b"
+        ],
+        [
+         35,
+         42,
+         "6",
+         "b"
+        ],
+        [
+         42,
+         49,
+         "7",
+         "b"
+        ]
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "49 ÷ 7 = 7"
+       ]
+      }
+     ],
+     {
+      "k": "eq",
+      "rows": [
+       "49 days = 7 weeks"
+      ]
+     }
+    ]
+   },
+   "materials": "49 cubes"
+  }
+ }
+}

@@ -84,11 +84,11 @@
   },
   {
    "n": 10,
-   "say": "3/4 is less than 1.",
-   "ask": "Is 3/4 × 8 more or less than 8?",
+   "say": "Do not multiply. Compare the fraction with 1.",
+   "ask": "Is 3/2 less than 1 or greater than 1?",
    "look_for": {
-    "right": "< ( 3/4 is less than 1)",
-    "mistake": "Chooses >: thinks multiplying always makes a number bigger."
+    "right": "3/4 × 8 < 8 · 3/2 × 8 > 8",
+    "mistake": "Writes > for both: thinks multiplying always makes more."
    }
   },
   {
@@ -120,11 +120,11 @@
   },
   {
    "n": 14,
-   "say": "The blue rope is 3 times as long.",
-   "ask": "How long is the blue rope?",
+   "say": "Do not multiply. Look at the fraction.",
+   "ask": "Is 4/3 less than 1 or greater than 1?",
    "look_for": {
-    "right": "24 m",
-    "mistake": "Writes 11 m: adds 8 + 3 instead of multiplying."
+    "right": "longer (4/3 is greater than 1)",
+    "mistake": "Circles shorter: thinks every fraction is less than 1."
    }
   },
   {
@@ -202,10 +202,10 @@
   {
    "n": 23,
    "say": "Work on your own now.",
-   "ask": "Is 3/5 more or less than 1?",
+   "ask": "Is 7/5 more or less than 1? Is 3/5 more or less than 1?",
    "look_for": {
-    "right": "< ( 3/5 is less than 1)",
-    "mistake": "Thinks multiplying always makes more."
+    "right": "7/5 × 40 > 40 · 3/5 × 40 < 40",
+    "mistake": "Writes > for both: thinks multiplying always makes more."
    }
   },
   {

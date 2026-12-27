@@ -21,45 +21,47 @@
   {
    "id": "K_Hours_minutes_and_seconds-exit-1",
    "n": 1,
-   "prompt": "Jump 1 time. Circle the unit.",
+   "prompt": "Take a bath. Circle the unit.",
    "kind": "text",
    "answer_line": "seconds minutes hours",
-   "read_aloud": "Say: \"Jump 1 time. Circle the unit.\"",
+   "read_aloud": "Say: \"Take a bath. Circle the unit.\" Point to the picture.",
    "ccss": "1.MD.B.3",
    "source_lesson": {
     "title": "Hours, minutes and seconds",
     "url": "lessons/k-hours-minutes-and-seconds/",
     "problem": "Exit 1"
    },
-   "answer": "seconds",
-   "answer_full": "seconds",
+   "answer": "minutes",
+   "answer_full": "minutes",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 198 240\" width=\"198\" height=\"240\"><rect data-cell=\"0\" x=\"4\" y=\"4\" width=\"190\" height=\"232\" rx=\"14\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.6\"/><g transform=\"translate(4,4)\"><path d=\"M22 96H168Q166 146 140 150H50Q24 146 22 96Z\" fill=\"#fff\" stroke=\"#222\" stroke-width=\"2.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M56 150v12M134 150v12\" fill=\"none\" stroke=\"#222\" stroke-width=\"2.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M34 96Q34 40 52 40Q68 40 68 56\" fill=\"none\" stroke=\"#8d98a4\" stroke-width=\"8\"/><circle data-cell=\"0\" cx=\"52\" cy=\"92\" r=\"13\" fill=\"#cfe6f8\" stroke=\"#5f9bd6\" stroke-width=\"2\"/><circle data-cell=\"0\" cx=\"76\" cy=\"86\" r=\"17\" fill=\"#cfe6f8\" stroke=\"#5f9bd6\" stroke-width=\"2\"/><circle data-cell=\"0\" cx=\"104\" cy=\"90\" r=\"15\" fill=\"#cfe6f8\" stroke=\"#5f9bd6\" stroke-width=\"2\"/><circle data-cell=\"0\" cx=\"130\" cy=\"86\" r=\"17\" fill=\"#cfe6f8\" stroke=\"#5f9bd6\" stroke-width=\"2\"/><circle data-cell=\"0\" cx=\"152\" cy=\"93\" r=\"11\" fill=\"#cfe6f8\" stroke=\"#5f9bd6\" stroke-width=\"2\"/><circle data-cell=\"0\" cx=\"112\" cy=\"62\" r=\"8\" fill=\"#cfe6f8\" stroke=\"#5f9bd6\" stroke-width=\"2\"/><circle data-cell=\"0\" cx=\"134\" cy=\"52\" r=\"6\" fill=\"#cfe6f8\" stroke=\"#5f9bd6\" stroke-width=\"2\"/></g><text x=\"99.0\" y=\"220\" font-family=\"Andika, sans-serif\" font-size=\"26\" text-anchor=\"middle\" fill=\"#222\">take a bath</text></svg>",
    "work": "<p class=\"choices\"><span class=\"ch\">seconds</span><span class=\"ch\">minutes</span><span class=\"ch\">hours</span></p>",
    "teacher": {
-    "introduce": "In this problem we pick a unit.",
-    "ell": "Read the question aloud.",
-    "tier2": "Read aloud; no prompting."
+    "introduce": "In this problem we pick the unit for: take a bath.",
+    "ell": "Students say: “Take a bath: / it is short. | It takes [minutes].”",
+    "tier2": "Clap 1 time. Is a bath longer than a clap?"
    }
   },
   {
    "id": "K_Hours_minutes_and_seconds-exit-2",
    "n": 2,
-   "prompt": "1 minute is 60 seconds. Circle True or False.",
+   "prompt": "Fly to London. Circle the unit.",
    "kind": "text",
-   "answer_line": "True False",
-   "read_aloud": "Say: \"1 minute is 60 seconds. Circle True or False.\"",
+   "answer_line": "seconds minutes hours",
+   "read_aloud": "Say: \"Fly to London. Circle the unit.\" Point to the picture.",
    "ccss": "1.MD.B.3",
    "source_lesson": {
     "title": "Hours, minutes and seconds",
     "url": "lessons/k-hours-minutes-and-seconds/",
     "problem": "Exit 2"
    },
-   "answer": "True",
-   "answer_full": "True",
-   "work": "<p class=\"frame\"><span class=\"pick\">True</span> <span class=\"pick\">False</span></p>",
+   "answer": "hours",
+   "answer_full": "hours",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 198 240\" width=\"198\" height=\"240\"><rect data-cell=\"0\" x=\"4\" y=\"4\" width=\"190\" height=\"232\" rx=\"14\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.6\"/><g transform=\"translate(4,4)\"><rect data-cell=\"0\" x=\"10\" y=\"10\" width=\"170\" height=\"150\" rx=\"10\" fill=\"#dff0fb\"/><ellipse cx=\"50\" cy=\"132\" rx=\"28\" ry=\"12\" fill=\"#fff\"/><ellipse cx=\"142\" cy=\"38\" rx=\"26\" ry=\"11\" fill=\"#fff\"/><path d=\"M40 62L22 40H40L62 74Z\" fill=\"#8a1538\" stroke=\"#222\" stroke-width=\"2.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M30 84Q30 72 52 72H132Q164 74 170 92Q160 104 134 104H56Q34 102 30 84Z\" fill=\"#fff\" stroke=\"#222\" stroke-width=\"2.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M84 92H116L84 138H68Z\" fill=\"#c9d3dc\" stroke=\"#222\" stroke-width=\"2.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M88 72H110L92 46H80Z\" fill=\"#c9d3dc\" stroke=\"#222\" stroke-width=\"2.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M146 82Q158 84 162 92H146Z\" fill=\"#9ecbe8\" stroke=\"#222\" stroke-width=\"2\"/><circle data-cell=\"0\" cx=\"62\" cy=\"84\" r=\"4\" fill=\"#5f9bd6\"/><circle data-cell=\"0\" cx=\"78\" cy=\"84\" r=\"4\" fill=\"#5f9bd6\"/><circle data-cell=\"0\" cx=\"94\" cy=\"84\" r=\"4\" fill=\"#5f9bd6\"/><circle data-cell=\"0\" cx=\"110\" cy=\"84\" r=\"4\" fill=\"#5f9bd6\"/><circle data-cell=\"0\" cx=\"126\" cy=\"84\" r=\"4\" fill=\"#5f9bd6\"/></g><text x=\"99.0\" y=\"220\" font-family=\"Andika, sans-serif\" font-size=\"26\" text-anchor=\"middle\" fill=\"#222\">fly to London</text></svg>",
+   "work": "<p class=\"choices\"><span class=\"ch\">seconds</span><span class=\"ch\">minutes</span><span class=\"ch\">hours</span></p>",
    "teacher": {
-    "introduce": "In this problem we check a fact.",
-    "ell": "Read the question aloud.",
-    "tier2": "Read aloud."
+    "introduce": "In this problem we pick the unit for: fly to London.",
+    "ell": "Students say: “Fly to London: / it is long. | It takes [hours].”",
+    "tier2": "Show Qatar and London on a map. Is it near or far?"
    }
   }
  ]

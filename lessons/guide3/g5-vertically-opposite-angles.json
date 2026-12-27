@@ -174,11 +174,11 @@
   },
   {
    "n": 20,
-   "say": "Do the exit ticket on your own, then check how you feel.",
-   "ask": "Which angle is on a straight line with 132°?",
+   "say": "Find the angle, then circle the reason.",
+   "ask": "Which angle is across from y? What do we call them?",
    "look_for": {
-    "right": "x = 48° (straight line); y = 132° (vertical angles)",
-    "mistake": "Writing x = 132°: thinks x is opposite."
+    "right": "y = 132°; vertical angles",
+    "mistake": "Writes 48°: does 180 − 132, as if y is next to 132°."
    }
   },
   {

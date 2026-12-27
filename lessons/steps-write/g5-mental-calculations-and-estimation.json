@@ -446,36 +446,22 @@
   "fill": ["52"]
  },
  "ido-1": {
-  "goal": "We find: 34 − 29.",
+  "goal": "We find: about how much 403 − 298 is, then the answer.",
   "steps": [
-   "Add 1 to both numbers.",
-   "34 + 1 = 35.",
-   "29 + 1 = 30.",
-   "So 35 − 30 = 5. 34 − 29 = 5."
+   "Round to the nearest 100: 403 ≈ 400 and 298 ≈ 300.",
+   "400 − 300 = 100. The answer is about 100.",
+   "Now add 2 to both numbers: 405 and 300.",
+   "So 405 − 300 = 105. 403 − 298 = 105, close to 100."
   ],
-  "why": "When both numbers go up by 1, the difference stays the same.",
+  "why": "When both numbers go up by 2, the difference stays the same.",
   "say": [
-   "Add 1 to both.",
-   "The difference is the same.",
-   "35 minus 30 is easy."
+   "About 100.",
+   "Add 2 to both.",
+   "405 minus 300 is easy."
   ],
-  "answer": "34 − 29 = 5.",
-  "pic": {
-   "fp": "1edlp4",
-   "make": [
-    ["Cut 2 paper strips: 34 and 29. The gap is 34 − 29.", {"k": "bar", "rows": [{"parts": [[34, "34", "r"]]}, {"parts": [[29, "29", "b"], [5, "?", "w", "d"]]}]}],
-    ["Put 1 more on each strip. 34 + 1 = ? and 29 + 1 = ?", {"k": "bar", "rows": [{"parts": [[34, "34", "r"], [1, "", "o"]]}, {"parts": [[29, "29", "b"], [1, "", "o"], [5, "?", "w", "d"]]}]}],
-    ["34 + 1 = 35 and 29 + 1 = 30. Did the gap change? How long is it?", {"k": "bar", "rows": [{"parts": [[35, "35", "r"]]}, {"parts": [[30, "30", "b"], [5, "?", "w", "d"]]}]}]
-   ],
-   "see": [
-    ["Look at the box: “Same difference”. 29 is hard to take away. 30 is easy.", {"k": "own", "marks": []}],
-    ["The answer is the jump from 29 to 34.", [{"k": "own", "marks": [["ring", 10, 50, 102, 34]], "h": 110}, {"k": "line", "lo": 20, "hi": 40, "step": 10, "jumps": [[29, 34, "?"]], "pts": [[29, "29", "b"], [34, "34", "r"]]}]],
-    ["Add 1 to both numbers. 34 + 1 = ? and 29 + 1 = ?", [{"k": "eq", "rows": ["34 + 1 = ?", "29 + 1 = ?"]}, {"k": "line", "lo": 20, "hi": 40, "step": 10, "jumps": [[29, 34, "?"]], "pts": [[29, "29", "b"], [34, "34", "r"]]}]],
-    ["34 + 1 = 35 and 29 + 1 = 30. The 2 dots move 1 step. The jump stays the same.", [{"k": "eq", "rows": ["34 + 1 = 35", "29 + 1 = 30"]}, {"k": "line", "lo": 20, "hi": 40, "step": 10, "jumps": [[30, 35, "?"]], "pts": [[30, "30", "b"], [35, "35", "r"]]}]],
-    ["So write 35 − 30. It is the same as 34 − 29.", [{"k": "own", "marks": [["ring", 127, 50, 102, 34]], "h": 110}, {"k": "line", "lo": 20, "hi": 40, "step": 10, "jumps": [[30, 35, "?"]], "pts": [[30, "30", "b"], [35, "35", "r"]]}]]
-   ]
-  },
-  "fill": ["5"]
+  "answer": "403 − 298 ≈ 100. 403 − 298 = 105.",
+  "keep": [{"k": "eq", "rows": ["403 ≈ 400", "298 ≈ 300"], "size": 36}, {"k": "eq", "rows": ["403 − 298 ≈ 400 − 300", "about 100"], "size": 32}, {"k": "eq", "rows": ["403 + 2 = 405", "298 + 2 = 300"], "size": 36}, [{"k": "eq", "rows": ["403 − 298 = 405 − 300"], "size": 32}, {"k": "gk", "p": [["eq", "405 − 300 = {b:105}", 36]]}]],
+  "pic": {"first": true, "see": []}
  },
  "ido-2": {
   "goal": "We find: 36 × 5.",
@@ -566,21 +552,22 @@
   "fill": ["93,000"]
  },
  "exit-0": {
-  "goal": "We find: 57 + 35 in our head.",
+  "goal": "We find: about how much 398 + 213 is, then the answer.",
   "steps": [
-   "Split 35 into 30 and 5.",
-   "Add the tens first: 57 + 30 = 87.",
-   "Add the ones: 87 + 5 = 92.",
-   "So 57 + 35 = 92. I added the tens, then the ones."
+   "Round to the nearest 100: 398 ≈ 400 and 213 ≈ 200.",
+   "400 + 200 = 600. The answer is about 600.",
+   "398 is 2 less than 400. 400 + 213 = 613.",
+   "So take away 2: 613 − 2 = 611. I used round and adjust."
   ],
-  "why": "Adding 30 and then 5 is the same as adding 35.",
+  "why": "400 is 2 more than 398, so 613 is 2 too many.",
   "say": [
-   "35 is 30 and 5.",
-   "57 + 30 = 87.",
-   "87 + 5 = 92."
+   "About 600.",
+   "400 + 213 = 613.",
+   "Take away 2."
   ],
-  "answer": "57 + 35 = 92. I added the tens, then the ones.",
-  "keep": [[{"k": "eq", "rows": ["35 = 30 + 5"]}, {"k": "open", "stops": ["57", "?", "?"], "jumps": []}], {"k": "open", "stops": ["57", "87", "?"], "jumps": [[0, 1, "+ 30"]]}, {"k": "open", "stops": ["57", "87", "92"], "jumps": [[0, 1, "+ 30"], [1, 2, "+ 5"]]}, [{"k": "open", "stops": ["57", "87", "92"], "jumps": [[0, 1, "+ 30"], [1, 2, "+ 5"]]}, {"k": "gk", "p": [["eq", "57 + 35 = {b:92}", 36]]}]]
+  "answer": "398 + 213 ≈ 600. 398 + 213 = 611.",
+  "keep": [{"k": "eq", "rows": ["398 ≈ 400", "213 ≈ 200"], "size": 36}, {"k": "eq", "rows": ["398 + 213 ≈ 400 + 200", "about 600"], "size": 32}, {"k": "open", "stops": ["213", "613"], "jumps": [[0, 1, "+ 400"]]}, [{"k": "open", "stops": ["213", "611", "613"], "jumps": [[0, 2, "+ 400"], [2, 1, "− 2"]]}, {"k": "gk", "p": [["eq", "398 + 213 = {b:611}", 36]]}]],
+  "pic": {"first": true, "see": []}
  },
  "youdo-8": {
   "asks": {"n": 4, "2": "What is 310 to the nearest 100?"},

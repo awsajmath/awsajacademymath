@@ -29,6 +29,8 @@
   "1244cf0277": "*Heavier* than 5 / means more than 5. | For example, / I draw [6] cubes.",
   "901efc6ae0": "More cubes / is *heavier*. | 8 is more than 3. / The [car] is heavier.",
   "919d5cb191": "Think of holding a book / in your hand. | The pencil is lighter / and the car is [heavier].",
-  "c919157b1a": "*Heavier* means more cubes. | The book has [3] more cubes / than the can."
+  "c919157b1a": "*Heavier* means more cubes. | The book has [3] more cubes / than the can.",
+  "b78738c6ca": "The pear is [4] cubes. / The crayon is [1] cube. | *More* cubes is heavier. / The [pear] is heavier.",
+  "b36b81fea3": "The can is [5] cubes. / The pear is [3] cubes. | *Fewer* cubes is lighter. / The [pear] is lighter."
  }
 }

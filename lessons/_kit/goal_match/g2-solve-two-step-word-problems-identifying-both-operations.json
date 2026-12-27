@@ -1,0 +1,11 @@
+{
+ "id": "G2_Two_step_word_problems",
+ "module": "g2_two_step_word_problems",
+ "gap": "No I Do showed more than, then altogether.",
+ "swap": [
+  [
+   "ido-1",
+   "wedo-2"
+  ]
+ ]
+}

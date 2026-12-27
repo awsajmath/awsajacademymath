@@ -75,11 +75,11 @@
   },
   {
    "n": 9,
-   "say": "These lines get closer, so they would meet.",
-   "ask": "Are these lines parallel?",
+   "say": "Look at which way the line goes on the grid.",
+   "ask": "How did you draw your parallel line?",
    "look_for": {
-    "right": "not parallel",
-    "mistake": "Saying parallel because they do not touch."
+    "right": "Any horizontal line on the grid, for example from (1, 3) to (6, 3).",
+    "mistake": "Drawing a slanted line."
    }
   },
   {
@@ -166,10 +166,10 @@
   {
    "n": 19,
    "say": "Work alone, then check how you feel.",
-   "ask": "Which pair is perpendicular?",
+   "ask": "Which pair has a square corner? Is the gap the same all the way?",
    "look_for": {
-    "right": "A: parallel. B: perpendicular.",
-    "mistake": "Swapping the 2 words."
+    "right": "C; any line straight up and down",
+    "mistake": "Writes A: the lines cross, but not at a right angle."
    }
   },
   {
@@ -183,11 +183,11 @@
   },
   {
    "n": 21,
-   "say": "Look at which way the line goes on the grid.",
-   "ask": "How did you draw your parallel line?",
+   "say": "These lines get closer, so they would meet.",
+   "ask": "Are these lines parallel?",
    "look_for": {
-    "right": "Any horizontal line on the grid, for example from (1, 3) to (6, 3).",
-    "mistake": "Drawing a slanted line."
+    "right": "not parallel",
+    "mistake": "Saying parallel because they do not touch."
    }
   },
   {

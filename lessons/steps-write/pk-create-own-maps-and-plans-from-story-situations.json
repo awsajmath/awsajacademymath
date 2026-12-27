@@ -173,31 +173,22 @@
   }
  },
  "ido-1": {
-  "goal": "We find: the order on the path.",
+  "goal": "We find: where to draw each place in the story.",
   "steps": [
    "Put your finger on Red Riding Hood.",
-   "Follow the path. What is first?",
-   "Trees. Then ducks. What is next?",
-   "So it is trees, ducks, wolf, Grandma's house."
+   "Follow the path. What comes first?",
+   "First a river. Draw it. What is next?",
+   "So next is a cave. Draw it."
   ],
-  "why": "The path shows what comes first, next and last.",
+  "why": "The map shows the story in order.",
   "say": [
-   "First the trees.",
-   "Then the ducks and the wolf.",
-   "Last is Grandma's house."
+   "First, the river.",
+   "Next, the cave.",
+   "Finally, Grandma's house."
   ],
-  "answer": "The order is trees, ducks, wolf, Grandma's house.",
-  "pic": {
-   "fp": "tl4jbm",
-   "first": true,
-   "see": [],
-   "write": [
-    {"k": "own", "crop": [-2, -2, 664, 324], "marks": [["ring", 64, 172, 60, 80]]},
-    {"k": "own", "crop": [-2, -2, 664, 324], "marks": [["t", 185, 262, "?", "k", 30]]},
-    {"k": "own", "crop": [-2, -2, 664, 324], "marks": [["t", 185, 262, "1", "k", 30], ["t", 330, 75, "2", "k", 30], ["t", 476, 278, "?", "k", 30]]},
-    {"k": "own", "crop": [-2, -2, 664, 324], "marks": [["t", 185, 262, "1", "b", 34], ["t", 330, 75, "2", "b", 34], ["t", 476, 278, "3", "b", 34], ["t", 594, 192, "4", "b", 34]]}
-   ]
-  }
+  "answer": "First the river, next the cave. The path ends at Grandma's house.",
+  "keep": [{"k": "own", "marks": [["ring", 64, 168, 60, 86]]}, {"k": "own", "marks": [["t", 233, 208, "?", "k", 40]]}, {"k": "own", "marks": [["paint", "M217.6 164Q244 186 222 208Q202.2 230 228.6 252L248.4 252Q222 230 241.8 208Q263.8 186 237.4 164Z", "b", 1], ["t", 427, 125, "?", "k", 40]]}, {"k": "own", "marks": [["paint", "M217.6 164Q244 186 222 208Q202.2 230 228.6 252L248.4 252Q222 230 241.8 208Q263.8 186 237.4 164Z", "b", 1], ["paint", "M383 154.4Q387.4 92.8 427 95Q466.6 92.8 471 154.4Z", "o", 1], ["paint", "M407.2 154.4Q409.4 119.2 427 119.2Q444.6 119.2 446.8 154.4Z", "n", 1]]}],
+  "pic": {"first": true, "see": []}
  },
  "wedo-0": {
   "goal": "We find: what comes after the ducks.",
@@ -353,29 +344,22 @@
   }
  },
  "exit-0": {
-  "goal": "We find: the end of the path.",
+  "goal": "We find: where to draw each place in the story.",
   "steps": [
    "Put your finger on the green dot.",
-   "Follow the path. Where does it end?",
-   "So the path ends at the park."
+   "Follow the path. What comes first?",
+   "First a tree. Draw it. What is next?",
+   "So next is a house. Draw it."
   ],
-  "why": "The end of the path is the last place.",
+  "why": "The map shows the story in order.",
   "say": [
-   "Start at the green dot.",
-   "Follow the path.",
-   "It led me to the park."
+   "First, the tree.",
+   "Next, the house.",
+   "Finally, the park."
   ],
-  "answer": "The path ends at the park.",
-  "pic": {
-   "fp": "97e5at",
-   "first": true,
-   "see": [],
-   "write": [
-    {"k": "own", "crop": [-2, -2, 564, 254], "marks": [["ring", 22, 137, 70, 36]]},
-    {"k": "own", "crop": [-2, -2, 564, 254], "marks": [["path", "M92 163Q127 151.75 160 105Q220 70 280 155Q340 190 400 105Q427 89.25 450 96M446.3 90.0L452 97L443.4 99.7", "r"]]},
-    {"k": "own", "crop": [-2, -2, 564, 254], "marks": [["path", "M92 163Q127 151.75 160 105Q220 70 280 155Q340 190 400 105Q427 89.25 450 96M446.3 90.0L452 97L443.4 99.7", "r"], ["path", "M470 60h71a14 14 0 0 1 14 14v57a14 14 0 0 1 -14 14h-71a14 14 0 0 1 -14 -14v-57a14 14 0 0 1 14 -14Z", "b"]]}
-   ]
-  }
+  "answer": "First the tree, next the house. The path ends at the park.",
+  "keep": [{"k": "own", "marks": [["ring", 20, 162, 66, 44]]}, {"k": "own", "marks": [["t", 233, 196, "?", "k", 40]]}, {"k": "own", "marks": [["paint", "M227.5 200h11v43.7h-11Z", "o", 1], ["paint", "M200.8 188.5a32.2 32.2 0 1 0 64.4 0a32.2 32.2 0 1 0 -64.4 0Z", "g", 1], ["t", 427, 116, "?", "k", 40]]}, {"k": "own", "marks": [["paint", "M227.5 200h11v43.7h-11Z", "o", 1], ["paint", "M200.8 188.5a32.2 32.2 0 1 0 64.4 0a32.2 32.2 0 1 0 -64.4 0Z", "g", 1], ["paint", "M394.8 113.4h64.4v41.4h-64.4Z", "y", 1], ["paint", "M385.6 113.4L427 78.9L468.4 113.4Z", "r", 1]]}],
+  "pic": {"first": true, "see": []}
  },
  "youdo-1": {
   "goal": "We find: where the map leads.",

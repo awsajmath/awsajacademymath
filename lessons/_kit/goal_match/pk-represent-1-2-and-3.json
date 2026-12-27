@@ -1,0 +1,775 @@
+{
+ "id": "PK_Represent_1_2_and_3",
+ "module": "pk_represent_1_2_and_3",
+ "gap": "The goal is to show a number in different ways. The Exit asked for 1 way, and no I Do or We Do showed 1 number in 2 ways.",
+ "new": {
+  "wedo-2": {
+   "item": "dict(wide=True, prompt=\"Show 1 in 2 ways: counters and apples.\", svg=side(ff(0, s=84), A.plate([], s=190), gap=50), a=\"1 counter and 1 apple\", notes=\"Give each child a five frame, counters and a paper plate. SAY: 'Show me 1 with a counter.' Then: 'Show me 1 apple.' Children draw or use toy apples. ASK: 'Are they the same number?' All say: '1 counter. 1 apple. Both are 1.'\")",
+   "g": {
+    "intro": "In this problem we show 1 in 2 ways.",
+    "teach": "1 can be 1 counter or 1 apple. The number is the same.",
+    "how": [
+     "Put 1 counter on the frame.",
+     "Draw 1 apple on the plate.",
+     "Count both: 1 and 1."
+    ],
+    "say": "1 *counter*. / 1 apple. | Both are [1].",
+    "tier": "Use real things: 1 counter in a box, 1 apple on a plate.",
+    "watch": "Drawing 2 apples. Response: “Count with me. Stop at 1.”",
+    "concrete": [
+     "Put 1 counter on a five frame.",
+     "Put 1 toy apple on a plate.",
+     "Count both. The same number?"
+    ],
+    "visual": [
+     "Draw 1 dot in the frame.",
+     "Draw 1 apple on the plate."
+    ],
+    "words": "Show me 1. Now show me 1 in a new way.",
+    "best": [
+     {
+      "k": "tenframe",
+      "count": 1,
+      "five": true
+     },
+     {
+      "k": "objects",
+      "items": [
+       {
+        "kind": "apple",
+        "n": 1,
+        "color": "red"
+       }
+      ]
+     },
+     {
+      "k": "matchline",
+      "a": 1,
+      "b": 1,
+      "kind_a": "counter",
+      "kind_b": "counter",
+      "work": {
+       "do": "each",
+       "a": 1,
+       "b": 1,
+       "top": "red counter",
+       "bot": "apple",
+       "ask": "draw"
+      }
+     }
+    ]
+   },
+   "g3": {
+    "say": "Show me 1 in 2 ways.",
+    "ask": "How many counters? How many apples?",
+    "right": "1 counter and 1 apple.",
+    "mistake": "Fills the frame: does not stop at 1."
+   },
+   "steps": {
+    "goal": "We find: 2 ways to show 1.",
+    "steps": [
+     "Look at the five frame and the plate.",
+     "Put 1 counter. Count: 1.",
+     "Now draw 1 apple. Count: 1.",
+     "So 1 counter and 1 apple both show 1."
+    ],
+    "why": "We can show the same number with counters or with apples.",
+    "say": [
+     "1 counter.",
+     "1 apple.",
+     "Both are 1."
+    ],
+    "answer": "1 counter and 1 apple. Both show 1.",
+    "keep": [
+     {
+      "k": "own",
+      "marks": []
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "paint",
+        "M16,99a30,30 0 1,0 60,0a30,30 0 1,0 -60,0Z",
+        "r",
+        1
+       ],
+       [
+        "t",
+        46,
+        161.0,
+        "1",
+        "b",
+        30
+       ]
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "paint",
+        "M16,99a30,30 0 1,0 60,0a30,30 0 1,0 -60,0Z",
+        "r",
+        1
+       ],
+       [
+        "path",
+        "M577.0 81.0Q579.0 67.0 587.0 63.0",
+        "g"
+       ],
+       [
+        "paint",
+        "M556,99a21,21 0 1,0 42,0a21,21 0 1,0 -42,0Z",
+        "r",
+        1
+       ]
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "paint",
+        "M16,99a30,30 0 1,0 60,0a30,30 0 1,0 -60,0Z",
+        "r",
+        1
+       ],
+       [
+        "t",
+        46,
+        161.0,
+        "1",
+        "b",
+        30
+       ],
+       [
+        "path",
+        "M577.0 81.0Q579.0 67.0 587.0 63.0",
+        "g"
+       ],
+       [
+        "paint",
+        "M556,99a21,21 0 1,0 42,0a21,21 0 1,0 -42,0Z",
+        "r",
+        1
+       ],
+       [
+        "t",
+        577,
+        150,
+        "1",
+        "b",
+        30
+       ]
+      ]
+     }
+    ],
+    "pic": {
+     "first": true,
+     "see": []
+    }
+   },
+   "materials": "1 five frame, 1 counter, 1 plate, 1 toy apple",
+   "draw": [
+    [
+     "paint",
+     "M16,99a30,30 0 1,0 60,0a30,30 0 1,0 -60,0Z",
+     "r",
+     1
+    ],
+    [
+     "path",
+     "M577.0 81.0Q579.0 67.0 587.0 63.0",
+     "g"
+    ],
+    [
+     "paint",
+     "M556,99a21,21 0 1,0 42,0a21,21 0 1,0 -42,0Z",
+     "r",
+     1
+    ]
+   ]
+  },
+  "exit-0": {
+   "item": "dict(wide=True, prompt=\"Show 3 in 2 ways: counters and apples.\", svg=side(ff(0, s=84), A.plate([], s=190), gap=50), work=\"\", a=\"3 counters and 3 apples\")",
+   "g": {
+    "intro": "In this problem we show 3 in 2 ways.",
+    "teach": "3 can be 3 counters or 3 apples. The number is the same.",
+    "how": [
+     "Put 3 counters on the frame.",
+     "Draw 3 apples on the plate.",
+     "Count both: 3 and 3."
+    ],
+    "say": "3 *counters*. / 3 apples. | Both are [3].",
+    "tier": "Do 1 first: 1 counter and 1 apple.",
+    "watch": "Drawing 4 apples. Response: “Count with me. Stop at 3.”",
+    "concrete": [
+     "Put 3 counters on a five frame.",
+     "Put 3 toy apples on a plate.",
+     "Count both. The same number?"
+    ],
+    "visual": [
+     "Draw 3 dots in the frame, 1 in each box.",
+     "Draw 3 apples on the plate."
+    ],
+    "words": "Show me 3. Now show me 3 in a new way.",
+    "best": [
+     {
+      "k": "tenframe",
+      "count": 3,
+      "five": true
+     },
+     {
+      "k": "objects",
+      "items": [
+       {
+        "kind": "apple",
+        "n": 3,
+        "color": "red"
+       }
+      ]
+     },
+     {
+      "k": "matchline",
+      "a": 3,
+      "b": 3,
+      "kind_a": "counter",
+      "kind_b": "counter",
+      "work": {
+       "do": "each",
+       "a": 3,
+       "b": 3,
+       "top": "red counter",
+       "bot": "apple",
+       "ask": "draw"
+      }
+     }
+    ]
+   },
+   "g3": {
+    "say": "Show me 3 in 2 ways.",
+    "ask": "How many counters? How many apples?",
+    "right": "3 counters and 3 apples.",
+    "mistake": "Fills the frame: does not stop at 3."
+   },
+   "steps": {
+    "goal": "We find: 2 ways to show 3.",
+    "steps": [
+     "Look at the five frame and the plate.",
+     "Put 3 counters. Count: 1, 2, 3.",
+     "Now draw 3 apples. Count: 1, 2, 3.",
+     "So 3 counters and 3 apples both show 3."
+    ],
+    "why": "We can show the same number with counters or with apples.",
+    "say": [
+     "3 counters.",
+     "3 apples.",
+     "Both are 3."
+    ],
+    "answer": "3 counters and 3 apples. Both show 3.",
+    "keep": [
+     {
+      "k": "own",
+      "marks": []
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "paint",
+        "M16,99a30,30 0 1,0 60,0a30,30 0 1,0 -60,0Z",
+        "r",
+        1
+       ],
+       [
+        "paint",
+        "M100,99a30,30 0 1,0 60,0a30,30 0 1,0 -60,0Z",
+        "r",
+        1
+       ],
+       [
+        "paint",
+        "M184,99a30,30 0 1,0 60,0a30,30 0 1,0 -60,0Z",
+        "r",
+        1
+       ],
+       [
+        "t",
+        46,
+        161.0,
+        "1",
+        "b",
+        30
+       ],
+       [
+        "t",
+        130,
+        161.0,
+        "2",
+        "b",
+        30
+       ],
+       [
+        "t",
+        214,
+        161.0,
+        "3",
+        "b",
+        30
+       ]
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "paint",
+        "M16,99a30,30 0 1,0 60,0a30,30 0 1,0 -60,0Z",
+        "r",
+        1
+       ],
+       [
+        "paint",
+        "M100,99a30,30 0 1,0 60,0a30,30 0 1,0 -60,0Z",
+        "r",
+        1
+       ],
+       [
+        "paint",
+        "M184,99a30,30 0 1,0 60,0a30,30 0 1,0 -60,0Z",
+        "r",
+        1
+       ],
+       [
+        "path",
+        "M577.0 47.0Q579.0 33.0 587.0 29.0",
+        "g"
+       ],
+       [
+        "paint",
+        "M556,65a21,21 0 1,0 42,0a21,21 0 1,0 -42,0Z",
+        "r",
+        1
+       ],
+       [
+        "path",
+        "M543.0 109.0Q545.0 95.0 553.0 91.0",
+        "g"
+       ],
+       [
+        "paint",
+        "M522,127a21,21 0 1,0 42,0a21,21 0 1,0 -42,0Z",
+        "r",
+        1
+       ],
+       [
+        "path",
+        "M611.0 109.0Q613.0 95.0 621.0 91.0",
+        "g"
+       ],
+       [
+        "paint",
+        "M590,127a21,21 0 1,0 42,0a21,21 0 1,0 -42,0Z",
+        "r",
+        1
+       ]
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "paint",
+        "M16,99a30,30 0 1,0 60,0a30,30 0 1,0 -60,0Z",
+        "r",
+        1
+       ],
+       [
+        "paint",
+        "M100,99a30,30 0 1,0 60,0a30,30 0 1,0 -60,0Z",
+        "r",
+        1
+       ],
+       [
+        "paint",
+        "M184,99a30,30 0 1,0 60,0a30,30 0 1,0 -60,0Z",
+        "r",
+        1
+       ],
+       [
+        "t",
+        46,
+        161.0,
+        "1",
+        "b",
+        30
+       ],
+       [
+        "t",
+        130,
+        161.0,
+        "2",
+        "b",
+        30
+       ],
+       [
+        "t",
+        214,
+        161.0,
+        "3",
+        "b",
+        30
+       ],
+       [
+        "path",
+        "M577.0 47.0Q579.0 33.0 587.0 29.0",
+        "g"
+       ],
+       [
+        "paint",
+        "M556,65a21,21 0 1,0 42,0a21,21 0 1,0 -42,0Z",
+        "r",
+        1
+       ],
+       [
+        "path",
+        "M543.0 109.0Q545.0 95.0 553.0 91.0",
+        "g"
+       ],
+       [
+        "paint",
+        "M522,127a21,21 0 1,0 42,0a21,21 0 1,0 -42,0Z",
+        "r",
+        1
+       ],
+       [
+        "path",
+        "M611.0 109.0Q613.0 95.0 621.0 91.0",
+        "g"
+       ],
+       [
+        "paint",
+        "M590,127a21,21 0 1,0 42,0a21,21 0 1,0 -42,0Z",
+        "r",
+        1
+       ]
+      ]
+     }
+    ],
+    "pic": {
+     "first": true,
+     "see": []
+    }
+   },
+   "materials": "1 five frame, 3 counters, 1 plate, 3 toy apples",
+   "draw": [
+    [
+     "paint",
+     "M16,99a30,30 0 1,0 60,0a30,30 0 1,0 -60,0Z",
+     "r",
+     1
+    ],
+    [
+     "paint",
+     "M100,99a30,30 0 1,0 60,0a30,30 0 1,0 -60,0Z",
+     "r",
+     1
+    ],
+    [
+     "paint",
+     "M184,99a30,30 0 1,0 60,0a30,30 0 1,0 -60,0Z",
+     "r",
+     1
+    ],
+    [
+     "path",
+     "M577.0 47.0Q579.0 33.0 587.0 29.0",
+     "g"
+    ],
+    [
+     "paint",
+     "M556,65a21,21 0 1,0 42,0a21,21 0 1,0 -42,0Z",
+     "r",
+     1
+    ],
+    [
+     "path",
+     "M543.0 109.0Q545.0 95.0 553.0 91.0",
+     "g"
+    ],
+    [
+     "paint",
+     "M522,127a21,21 0 1,0 42,0a21,21 0 1,0 -42,0Z",
+     "r",
+     1
+    ],
+    [
+     "path",
+     "M611.0 109.0Q613.0 95.0 621.0 91.0",
+     "g"
+    ],
+    [
+     "paint",
+     "M590,127a21,21 0 1,0 42,0a21,21 0 1,0 -42,0Z",
+     "r",
+     1
+    ]
+   ],
+   "line": "Shows 3 in 2 ways and stops at 3 each time."
+  },
+  "ido-1": {
+   "item": "dict(wide=True, prompt=\"Show 2 in 2 ways: counters and apples.\", svg=side(ff(0, s=84), A.plate([], s=190), gap=50), a=\"2 counters and 2 apples\", notes=\"Give each child a five frame, counters and a paper plate. SAY: 'Show me 2 with counters.' Then: 'Show me 2 apples.' Children draw or use toy apples. ASK: 'Are they the same number?' All say: '2 counters. 2 apples. Both are 2.'\")",
+   "g": {
+    "intro": "In this problem we show 2 in 2 ways.",
+    "teach": "2 can be 2 counters or 2 apples. The number is the same.",
+    "how": [
+     "Put 2 counters on the frame.",
+     "Draw 2 apples on the plate.",
+     "Count both: 2 and 2."
+    ],
+    "say": "2 *counters*. / 2 apples. | Both are [2].",
+    "tier": "Do 1 first: 1 counter and 1 apple.",
+    "watch": "Drawing 3 apples. Response: “Count with me. Stop at 2.”",
+    "concrete": [
+     "Put 2 counters on a five frame.",
+     "Put 2 toy apples on a plate.",
+     "Count both. The same number?"
+    ],
+    "visual": [
+     "Draw 2 dots in the frame, 1 in each box.",
+     "Draw 2 apples on the plate."
+    ],
+    "words": "I show 2. Now I show 2 in a new way.",
+    "best": [
+     {
+      "k": "tenframe",
+      "count": 2,
+      "five": true
+     },
+     {
+      "k": "objects",
+      "items": [
+       {
+        "kind": "apple",
+        "n": 2,
+        "color": "red"
+       }
+      ]
+     },
+     {
+      "k": "matchline",
+      "a": 2,
+      "b": 2,
+      "kind_a": "counter",
+      "kind_b": "counter",
+      "work": {
+       "do": "each",
+       "a": 2,
+       "b": 2,
+       "top": "red counter",
+       "bot": "apple",
+       "ask": "draw"
+      }
+     }
+    ]
+   },
+   "g3": {
+    "say": "I show 2 with counters. Then I show 2 with apples.",
+    "ask": "How many counters? How many apples?",
+    "right": "2 counters and 2 apples.",
+    "mistake": "Fills the frame: does not stop at 2."
+   },
+   "steps": {
+    "goal": "We find: 2 ways to show 2.",
+    "steps": [
+     "Look at the five frame and the plate.",
+     "Put 2 counters. Count: 1, 2.",
+     "Now draw 2 apples. Count: 1, 2.",
+     "So 2 counters and 2 apples both show 2."
+    ],
+    "why": "We can show the same number with counters or with apples.",
+    "say": [
+     "2 counters.",
+     "2 apples.",
+     "Both are 2."
+    ],
+    "answer": "2 counters and 2 apples. Both show 2.",
+    "keep": [
+     {
+      "k": "own",
+      "marks": []
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "paint",
+        "M16,99a30,30 0 1,0 60,0a30,30 0 1,0 -60,0Z",
+        "r",
+        1
+       ],
+       [
+        "paint",
+        "M100,99a30,30 0 1,0 60,0a30,30 0 1,0 -60,0Z",
+        "r",
+        1
+       ],
+       [
+        "t",
+        46,
+        161.0,
+        "1",
+        "b",
+        30
+       ],
+       [
+        "t",
+        130,
+        161.0,
+        "2",
+        "b",
+        30
+       ]
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "paint",
+        "M16,99a30,30 0 1,0 60,0a30,30 0 1,0 -60,0Z",
+        "r",
+        1
+       ],
+       [
+        "paint",
+        "M100,99a30,30 0 1,0 60,0a30,30 0 1,0 -60,0Z",
+        "r",
+        1
+       ],
+       [
+        "path",
+        "M545.0 81.0Q547.0 67.0 555.0 63.0",
+        "g"
+       ],
+       [
+        "paint",
+        "M524,99a21,21 0 1,0 42,0a21,21 0 1,0 -42,0Z",
+        "r",
+        1
+       ],
+       [
+        "path",
+        "M609.0 81.0Q611.0 67.0 619.0 63.0",
+        "g"
+       ],
+       [
+        "paint",
+        "M588,99a21,21 0 1,0 42,0a21,21 0 1,0 -42,0Z",
+        "r",
+        1
+       ]
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "paint",
+        "M16,99a30,30 0 1,0 60,0a30,30 0 1,0 -60,0Z",
+        "r",
+        1
+       ],
+       [
+        "paint",
+        "M100,99a30,30 0 1,0 60,0a30,30 0 1,0 -60,0Z",
+        "r",
+        1
+       ],
+       [
+        "t",
+        46,
+        161.0,
+        "1",
+        "b",
+        30
+       ],
+       [
+        "t",
+        130,
+        161.0,
+        "2",
+        "b",
+        30
+       ],
+       [
+        "path",
+        "M545.0 81.0Q547.0 67.0 555.0 63.0",
+        "g"
+       ],
+       [
+        "paint",
+        "M524,99a21,21 0 1,0 42,0a21,21 0 1,0 -42,0Z",
+        "r",
+        1
+       ],
+       [
+        "path",
+        "M609.0 81.0Q611.0 67.0 619.0 63.0",
+        "g"
+       ],
+       [
+        "paint",
+        "M588,99a21,21 0 1,0 42,0a21,21 0 1,0 -42,0Z",
+        "r",
+        1
+       ]
+      ]
+     }
+    ],
+    "pic": {
+     "first": true,
+     "see": []
+    }
+   },
+   "materials": "1 five frame, 2 counters, 1 plate, 2 toy apples",
+   "draw": [
+    [
+     "paint",
+     "M16,99a30,30 0 1,0 60,0a30,30 0 1,0 -60,0Z",
+     "r",
+     1
+    ],
+    [
+     "paint",
+     "M100,99a30,30 0 1,0 60,0a30,30 0 1,0 -60,0Z",
+     "r",
+     1
+    ],
+    [
+     "path",
+     "M545.0 81.0Q547.0 67.0 555.0 63.0",
+     "g"
+    ],
+    [
+     "paint",
+     "M524,99a21,21 0 1,0 42,0a21,21 0 1,0 -42,0Z",
+     "r",
+     1
+    ],
+    [
+     "path",
+     "M609.0 81.0Q611.0 67.0 619.0 63.0",
+     "g"
+    ],
+    [
+     "paint",
+     "M588,99a21,21 0 1,0 42,0a21,21 0 1,0 -42,0Z",
+     "r",
+     1
+    ]
+   ]
+  }
+ }
+}

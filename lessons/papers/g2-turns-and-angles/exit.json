@@ -21,23 +21,24 @@
   {
    "id": "G2_Turns_and_angles-exit-1",
    "n": 1,
-   "prompt": "Aisha faces N. She makes a quarter turn clockwise. Circle where she faces now.",
+   "prompt": "The arrow turns from E to N. Circle the turn.",
    "kind": "text",
-   "answer_line": "N E S W",
-   "read_aloud": "Say: \"Aisha faces N. She makes a quarter turn clockwise. Circle where she faces now.\"",
+   "answer_line": "a) quarter turn clockwise b) quarter turn counterclockwise c) half turn clockwise d) half turn counterclockwise",
+   "read_aloud": "Say: \"The arrow turns from E to N. Circle the turn.\" Point to the picture.",
    "ccss": "2.G.A.1",
    "source_lesson": {
     "title": "Turns and angles",
     "url": "lessons/g2-turns-and-angles/",
     "problem": "Exit 1"
    },
-   "answer": "E",
-   "answer_full": "E",
-   "work": "<p class=\"choices\"><span class=\"ch\">N</span><span class=\"ch\">E</span><span class=\"ch\">S</span><span class=\"ch\">W</span></p>",
+   "answer": "b) quarter turn counterclockwise",
+   "answer_full": "b) quarter turn counterclockwise",
+   "svg": "<svg data-write=\"1\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"-74.5 0.0 433.0 284.0\" width=\"433.0\" height=\"284\"><circle cx=\"142\" cy=\"142\" r=\"96\" fill=\"#f4f8fc\" stroke=\"#9fb3c8\" stroke-width=\"3\" stroke-dasharray=\"10 8\"/><text x=\"142.0\" y=\"30.8\" font-family=\"Andika, sans-serif\" font-size=\"30\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">N</text><text x=\"264.0\" y=\"152.8\" font-family=\"Andika, sans-serif\" font-size=\"30\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">E</text><text x=\"142.0\" y=\"274.8\" font-family=\"Andika, sans-serif\" font-size=\"30\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">S</text><text x=\"20.0\" y=\"152.8\" font-family=\"Andika, sans-serif\" font-size=\"30\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">W</text><g transform=\"translate(142,142) rotate(90)\" opacity=\"0.35\"><polygon points=\"0,-52.800000000000004 32.736000000000004,-6.336 11.616000000000001,-6.336 11.616000000000001,52.800000000000004 -11.616000000000001,52.800000000000004 -11.616000000000001,-6.336 -32.736000000000004,-6.336\" fill=\"#888\" stroke=\"#222\" stroke-width=\"3\" stroke-linejoin=\"round\"/></g><path d=\"M215.2,126.4 A74.88,74.88 0 0 0 155.0,68.3\" fill=\"none\" stroke=\"#ef8a17\" stroke-width=\"6\"/><polygon points=\"141.2,65.8 156.7,58.4 153.3,78.1\" fill=\"#ef8a17\"/><g transform=\"translate(142,142) rotate(0)\"><polygon points=\"0,-52.800000000000004 32.736000000000004,-6.336 11.616000000000001,-6.336 11.616000000000001,52.800000000000004 -11.616000000000001,52.800000000000004 -11.616000000000001,-6.336 -32.736000000000004,-6.336\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"3\" stroke-linejoin=\"round\"/></g></svg>",
+   "work": "<p class=\"choices\"><span class=\"ch\">a) quarter turn clockwise</span><span class=\"ch\">b) quarter turn counterclockwise</span><span class=\"ch\">c) half turn clockwise</span><span class=\"ch\">d) half turn counterclockwise</span></p>",
    "teacher": {
-    "introduce": "In this problem we find where Aisha faces.",
-    "ell": "Read the question aloud.",
-    "tier2": "Read aloud."
+    "introduce": "In this problem we say the size and the direction of a turn.",
+    "ell": "Students say: “E to N is 1 [quarter] turn. | It goes *the other way* / from a clock. | It is [counterclockwise].”",
+    "tier2": "Ask for the size only first: a quarter turn or a half turn?"
    }
   },
   {

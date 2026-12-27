@@ -75,11 +75,11 @@
   },
   {
    "n": 9,
-   "say": "Look for the tallest home lunch bar.",
-   "ask": "Which day has the most home lunch?",
+   "say": "The numbers on the scale go up in 2s.",
+   "ask": "Where does the bar for 9 end?",
    "look_for": {
-    "right": "Mon (11)",
-    "mistake": "Choosing the tallest bar of either color."
+    "right": "Bars to 6, 9 (halfway between 8 and 10), 10 and 7 (halfway between 6 and 8).",
+    "mistake": "Drawing the bar for 9 at the 9th line."
    }
   },
   {
@@ -120,11 +120,11 @@
   },
   {
    "n": 14,
-   "say": "The numbers on the scale go up in 2s.",
-   "ask": "Where does the bar for 9 end?",
+   "say": "Look for the tallest home lunch bar.",
+   "ask": "Which day has the most home lunch?",
    "look_for": {
-    "right": "Bars to 6, 9 (halfway between 8 and 10), 10 and 7 (halfway between 6 and 8).",
-    "mistake": "Drawing the bar for 9 at the 9th line."
+    "right": "Mon (11)",
+    "mistake": "Choosing the tallest bar of either color."
    }
   },
   {
@@ -174,11 +174,11 @@
   },
   {
    "n": 20,
-   "say": "Do the exit ticket on your own, then check how you feel.",
-   "ask": "How many had school lunch on Thursday?",
+   "say": "Read both Thursday bars first. Then compare.",
+   "ask": "What is each Thursday bar? How many more is 15 than 5?",
    "look_for": {
-    "right": "15",
-    "mistake": "Reading 14 or 16 from the wrong line."
+    "right": "15 children · 10 more children",
+    "mistake": "Writes 5 more: reads the home lunch bar and does not subtract."
    }
   },
   {

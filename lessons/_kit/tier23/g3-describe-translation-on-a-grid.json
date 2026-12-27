@@ -31,6 +31,7 @@
   "6db7726bf2": "Choice of 2: show only c) and one wrong choice. Count across first.",
   "eeb3b81cc1": "Choice of 2: 4 up or 4 down? Then count the jumps.",
   "83f2c20a6f": "Show 2 answers: 1 that works and 1 that does not. Ask, which one works? Then find 1 more.",
-  "206a97ffd1": "Give the first number. The student finds the rest, then tries a different first number."
+  "206a97ffd1": "Give the first number. The student finds the rest, then tries a different first number.",
+  "d643a53536": "Exit: no change to the task. Read it aloud; answer by pointing or saying."
  }
 }

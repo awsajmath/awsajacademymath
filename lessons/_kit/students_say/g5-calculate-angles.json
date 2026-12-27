@@ -28,6 +28,7 @@
   "89157aba77": "Angles around a point / make *360°*. | 150 + 115 = [265]. / 360° − [265]° = [95°]. / a = [95°].",
   "d29749f1c4": "The rays go / *all the way around* / 1 point. | A full turn / is [360°].",
   "d5c63ba5cb": "*Angles around a point* add to 360°. | [110]° + [120]° + [130]° = 360°",
-  "3c959b2e05": "A *right angle* is 90°. / A straight line is 180°. | [25]° + [65]° / = [90]° [35]° + [55]° = [90]°"
+  "3c959b2e05": "A *right angle* is 90°. / A straight line is 180°. | [25]° + [65]° / = [90]° [35]° + [55]° = [90]°",
+  "6109d959d0": "A straight line is *180°*. / 180 − 58 = [122]. | A full turn is *360°*. / 140 + 105 = [245]. / 360 − 245 = [115]."
  }
 }

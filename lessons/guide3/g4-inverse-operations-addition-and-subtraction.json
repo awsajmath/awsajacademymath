@@ -138,11 +138,11 @@
   },
   {
    "n": 16,
-   "say": "Line up the ones, then add each column from the right.",
-   "ask": "What is 763 + 4,072?",
+   "say": "Subtract the part from the whole.",
+   "ask": "What is the missing part?",
    "look_for": {
-    "right": "4,835 (check: 4,835 − 763 = 4,072)",
-    "mistake": "Writes 4,735: does not exchange 13 tens for 1 hundred and 3 tens."
+    "right": "3,500",
+    "mistake": "Writes 8,500: adds 6,000 + 2,500 instead of subtracting."
    }
   },
   {
@@ -159,7 +159,7 @@
    "say": "Mark your own work with a colored pen.",
    "ask": "What did you get for each problem?",
    "look_for": {
-    "right": "1: 1,740 + 2,356 · 2: 4,835 (check: 4,835 − 763 = 4,072) · 3: 3,200 + 1,800 = 5,000 · 5,000 − 1,800 = 3,200. Check: both facts use the same 3 numbers.",
+    "right": "1: 1,740 + 2,356 · 2: 3,500 · 3: 3,200 + 1,800 = 5,000 · 5,000 − 1,800 = 3,200. Check: both facts use the same 3 numbers.",
     "mistake": "Circles 4,096 + 2,356 for problem 1: adds the whole and a part."
    }
   },
@@ -183,11 +183,11 @@
   },
   {
    "n": 21,
-   "say": "Subtract the part from the whole.",
-   "ask": "What is the missing part?",
+   "say": "Line up the ones, then add each column from the right.",
+   "ask": "What is 763 + 4,072?",
    "look_for": {
-    "right": "3,500",
-    "mistake": "Writes 8,500: adds 6,000 + 2,500 instead of subtracting."
+    "right": "4,835 (check: 4,835 − 763 = 4,072)",
+    "mistake": "Writes 4,735: does not exchange 13 tens for 1 hundred and 3 tens."
    }
   },
   {

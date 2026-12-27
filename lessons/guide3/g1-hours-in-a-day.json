@@ -75,11 +75,11 @@
   },
   {
    "n": 9,
-   "say": "12 comes 2 times a day. A new day starts at 12 at night.",
-   "ask": "When does a new day start?",
+   "say": "Each time comes 2 times in 1 day.",
+   "ask": "When is it 12 o’clock? When is it 12 again?",
    "look_for": {
-    "right": "12 at night",
-    "mistake": "Circles 8 in the morning: thinks the day starts when we wake up."
+    "right": "2 times; 12 at night",
+    "mistake": "Writes 1 time: forgets 12 at night."
    }
   },
   {
@@ -138,11 +138,11 @@
   },
   {
    "n": 16,
-   "say": "The hour hand goes around 2 times.",
-   "ask": "What is 12 + 12?",
+   "say": "Each time comes 2 times. Find both.",
+   "ask": "When is it 9 o’clock? When is it 9 again?",
    "look_for": {
-    "right": "24",
-    "mistake": "Writes 14, adding 12 and 2."
+    "right": "9 in the morning and 9 at night",
+    "mistake": "Circles only 9 in the morning: finds 1 time, not 2."
    }
   },
   {
@@ -159,17 +159,17 @@
    "say": "Mark your own work with a colored pen.",
    "ask": "What is 11 + 6?",
    "look_for": {
-    "right": "1: 24 hours · 2: 24 · 3: Sleep 10 + school 6 + other 8 = 24 hours. Check: the 3 numbers add to 24.",
+    "right": "1: 24 hours · 2: 9 in the morning and 9 at night · 3: Sleep 10 + school 6 + other 8 = 24 hours. Check: the 3 numbers add to 24.",
     "mistake": "Writes 17 for Lina, forgetting to take away from 24."
    }
   },
   {
    "n": 19,
    "say": "Show me what you learned today on your own.",
-   "ask": "When does a new day start?",
+   "ask": "When is it 7 o’clock? When is it 7 o’clock again?",
    "look_for": {
-    "right": "1: 24 hours · 2: b) midnight",
-    "mistake": "Circles a) noon: thinks the new day starts at 12 in the daytime."
+    "right": "1: 24 hours · 2: 2 times",
+    "mistake": "Writes 1 time: forgets that 7 o’clock comes again at night."
    }
   },
   {

@@ -184,10 +184,10 @@
   {
    "n": 21,
    "say": "Show me what you learned today.",
-   "ask": "Is each group half?",
+   "ask": "Which has 2 equal groups? How many in all?",
    "look_for": {
-    "right": "Yes. 2 equal groups of 6.",
-    "mistake": "Circles No: does not count each group to check."
+    "right": "A. Each group is half of 12.",
+    "mistake": "Circles B: sees 2 groups and does not check that they are equal."
    }
   },
   {

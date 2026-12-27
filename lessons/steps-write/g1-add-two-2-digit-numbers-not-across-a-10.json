@@ -191,23 +191,23 @@
   "keep": [{"k": "col", "op": "+", "rows": ["21", "13"], "ans": "??", "heads": true}, {"k": "col", "op": "+", "rows": ["21", "13"], "ans": "?4", "heads": true, "hi": [0, 1]}, {"k": "col", "op": "+", "rows": ["17", "32"], "ans": "?9", "heads": true, "hi": [0, 1]}, {"k": "eq", "rows": ["21 + 13 = 34", "17 + 32 = 49"]}]
  },
  "wedo-3": {
-  "goal": "We find: how many marbles Khalid has, then how many altogether.",
+  "goal": "We find: how many marbles Mariam has now.",
   "steps": [
-   "Read it two times. Teacher reads, class says it back.",
-   "Circle 12 and 13.",
-   "Draw a Compare bar. Mariam’s bar is 12. Khalid’s bar is the same and 13 more. Both bars together are the ? box.",
-   "Step 1: Khalid has 13 more than Mariam: 12 + 13 = 25.",
-   "Step 2: add Mariam’s 12 and 25.",
-   "So 12 + 25 = 37. Khalid has 25 marbles. They have 37 marbles altogether."
+   "Mariam has 42. Mariam gets 37 more. We add.",
+   "Ones: 2 + 7 = 9.",
+   "Tens: 4 + 3 = 7.",
+   "So 42 + 37 = 79. Mariam has 79 marbles now."
   ],
-  "why": "Step 1 finds the second bar. Both bars together make the whole.",
+  "why": "Ones go with ones and tens go with tens.",
   "say": [
-   "Step 1: 12 + 13 = 25.",
-   "Step 2: 12 + 25 = 37."
+   "Ones first, then tens.",
+   "2 + 7 = 9 ones.",
+   "4 + 3 = 7 tens.",
+   "42 + 37 = 79."
   ],
-  "answer": "Khalid has 25. Altogether 12 + 25 = 37.",
-  "keep": [0, 1, 2, [{"k": "gk", "p": [["bar", [["Mariam", [[12, "12", "r"]]], ["Khalid", [[25, "25", "b"]]]], {"right": "?"}]]}, {"k": "eq", "rows": ["12 + 13 = 25"]}], [{"k": "gk", "p": [["bar", [["Mariam", [[12, "12", "r"]]], ["Khalid", [[25, "25", "b"]]]], {"right": "?"}]]}, {"k": "eq", "rows": ["12 + 25 = ?"]}], [{"k": "gk", "p": [["bar", [["Mariam", [[12, "12", "r"]]], ["Khalid", [[25, "25", "b"]]]], {"right": "37"}]]}, {"k": "eq", "rows": ["12 + 25 = 37"]}]],
-  "seePics": [{"k": "gk", "p": ["t", "Find how many marbles Khalid has, then how many altogether.", "k", 26]}, {"k": "story", "nums": ["12", "13"], "q": "Find how many marbles Khalid has, then how many altogether."}, {"k": "gk", "p": [["bar", [["Mariam", [[12, "12", "r"]]], ["Khalid", [[12, "12", "r"], [13, "13", "b"]]]], {"right": "?"}]]}, {"k": "col", "op": "+", "rows": ["12", "13"], "ans": "?", "heads": true, "hi": [0]}, [{"k": "gk", "p": [["bar", [["Mariam", [[12, "12", "r"]]], ["Khalid", [[12, "12", "r"], [13, "13", "b"]]]], {"right": "?"}]]}, {"k": "eq", "rows": ["12 + 13 = ?"]}], [{"k": "gk", "p": [["bar", [["Mariam", [[12, "12", "r"]]], ["Khalid", [[25, "Step 1", "y"]]]], {"right": "?"}]]}, {"k": "eq", "rows": ["12 + _ = ?"]}], [{"k": "gk", "p": [["bar", [["Mariam", [[12, "12", "r"]]], ["Khalid", [[12, "12", "r"], [13, "13", "b"]]]], {"right": "?"}]]}, {"k": "eq", "rows": ["12 + 13 = ?", "12 + _ = ?"]}]]
+  "answer": "42 + 37 = 79 marbles.",
+  "keep": [{"k": "bar", "rows": [{"parts": [[42, "42", "r"], [37, "37", "b"]], "top": "?"}]}, {"k": "col", "op": "+", "rows": ["42", "37"], "ans": "?9", "heads": true, "hi": [0]}, {"k": "col", "op": "+", "rows": ["42", "37"], "ans": "79", "heads": true, "hi": [1]}, [{"k": "bar", "rows": [{"parts": [[42, "42", "r"], [37, "37", "b"]], "top": "79"}]}, {"k": "eq", "rows": ["42 + 37 = 79"]}]],
+  "pic": {"first": true, "see": []}
  },
  "youdo-3": {
   "goal": "We find: how many stickers Noor has, then how many altogether.",

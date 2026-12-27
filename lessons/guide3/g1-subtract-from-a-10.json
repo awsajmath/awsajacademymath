@@ -93,11 +93,11 @@
   },
   {
    "n": 11,
-   "say": "Find how many in all, then how many given away.",
-   "ask": "What is 3 + 4?",
+   "say": "Count the packs in 10s. Then use the bond to 10.",
+   "ask": "How many are left in the open pack?",
    "look_for": {
-    "right": "3 + 4 = 7 given away. 60 − 7 = 53.",
-    "mistake": "Writes 67, adding 7."
+    "right": "10 − 7 = 3, 60 − 7 = 53",
+    "mistake": "Writes 63: uses the bond but does not take away a ten."
    }
   },
   {

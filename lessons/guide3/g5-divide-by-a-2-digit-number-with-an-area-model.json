@@ -75,11 +75,11 @@
   },
   {
    "n": 9,
-   "say": "Watch: 14 × 20 = 280, then I take it away.",
-   "ask": "What is left after 280?",
+   "say": "I try 40: too big. So I use 30.",
+   "ask": "Is 29 × 40 more than 986?",
    "look_for": {
-    "right": "27 (20 + 7)",
-    "mistake": "Starts with 14 × 30 = 420: more than 378."
+    "right": "34 (30 + 4)",
+    "mistake": "Starts with 29 × 40 = 1,160: more than 986."
    }
   },
   {

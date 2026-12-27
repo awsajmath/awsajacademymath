@@ -21,24 +21,23 @@
   {
    "id": "G4_Calculate_a_fraction_of_a_quantity-exit-1",
    "n": 1,
-   "prompt": "1/5 of 15 = 3. Use this to find 2/5 of 15.",
-   "kind": "number",
-   "answer_line": "2/5 of 15 = ___",
-   "read_aloud": "Say: \"1/5 of 15 = 3. Use this to find 2/5 of 15.\"",
+   "prompt": "Find 3/5 of 30.",
+   "kind": "text",
+   "answer_line": "1/5 of 30 = ⟦6⟧\n3/5 of 30 = ⟦18⟧",
+   "read_aloud": "Say: \"Find 3/5 of 30.\"",
    "ccss": "4.NF.B.4",
    "source_lesson": {
     "title": "Calculate a fraction of a quantity",
     "url": "lessons/g4-calculate-a-fraction-of-a-quantity/",
     "problem": "Exit 1"
    },
-   "answer": "6 (2 parts of 3)",
-   "answer_full": "6 (2 parts of 3)",
-   "work": "<p class=\"frame\">2/5 of 15 = <span class=\"box\"></span></p>",
-   "boxes": 1,
+   "answer": "6. 18.",
+   "answer_full": "6. 18.",
+   "work": "<p class=\"frame\">1/5 of 30 = <span class=\"box\" data-an=\"6\"></span></p><p class=\"frame\">3/5 of 30 = <span class=\"box\" data-an=\"18\"></span></p>",
    "teacher": {
-    "introduce": "In this problem we use a unit fraction.",
-    "ell": "Read it aloud.",
-    "tier2": "Allow counters."
+    "introduce": "In this problem we find 3 fifths of 30.",
+    "ell": "Students say: “I find *1 fifth* first. | 30 ÷ 5 = [6]. / 3 × 6 = [18]. | 3 fifths of 30 is [18].”",
+    "tier2": "Exit: no change to the task. Read it aloud; answer by pointing or saying."
    }
   },
   {

@@ -28,6 +28,8 @@
   "e855ddce9a": "Same numerator. / Fifths are [bigger parts] / than sevenths. | [3 fifths] is greater / than 3 sevenths.",
   "6ae359cd4d": "Same-size parts: / *more parts* is greater. | 5 ninths is [less] / than 7 ninths.",
   "a1fdc41b5e": "The numerators are the same, / so look at the *denominators*. | 2/9 < [2/7] < [2/5] < 2/3",
-  "30d02930cf": "The parts are all tenths. / Compare the *numerators*. | The numerators are 3, / 4, 5 and [6]."
+  "30d02930cf": "The parts are all tenths. / Compare the *numerators*. | The numerators are 3, / 4, 5 and [6].",
+  "acaa5a54d3": "Same numerator. / More equal parts means / *smaller parts*. | 3 tenths is less than [3 eighths]. / 3 eighths is less than [3 fifths].",
+  "82f2f19e70": "Same numerator: / look at the *size* of the parts. | 4 ninths is [less] / than 4 fifths. | [1/8], [3/8], [6/8]."
  }
 }

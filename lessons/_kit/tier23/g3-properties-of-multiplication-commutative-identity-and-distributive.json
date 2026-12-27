@@ -31,6 +31,7 @@
   "e4b152a30b": "Pair it: 3 × 2 and 2 × 3 first. Then 3 × 8 and 8 × 3.",
   "988a513494": "Give the first step: 4 × 3 = 12 is written. Student finds 2 × 3, then adds.",
   "00986eccba": "Give the first number. The student finds the rest, then tries a different first number.",
-  "a19380d68e": "Show 2 answers: 1 that works and 1 that does not. Ask, which one works? Then find 1 more."
+  "a19380d68e": "Show 2 answers: 1 that works and 1 that does not. Ask, which one works? Then find 1 more.",
+  "7d4efb674a": "Exit: no change to the task. Read it aloud; answer by pointing or saying."
  }
 }

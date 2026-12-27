@@ -111,11 +111,11 @@
   },
   {
    "n": 13,
-   "say": "Use 35 + 24 = 59 to help you add in columns.",
-   "ask": "What is 350 + 240?",
+   "say": "Use the fact. Say it with tens.",
+   "ask": "350 is how many tens?",
    "look_for": {
-    "right": "590",
-    "mistake": "Lining up 240 under the wrong columns."
+    "right": "59 tens. 590.",
+    "mistake": "Writes 59 for 350 + 240: forgets that the numbers are tens."
    }
   },
   {

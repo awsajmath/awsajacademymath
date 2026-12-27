@@ -184,10 +184,10 @@
   {
    "n": 21,
    "say": "Work alone, then check how you feel.",
-   "ask": "What is the next multiple of 2 after 30?",
+   "ask": "How do you know if a number is even?",
    "look_for": {
-    "right": "32 · 28",
-    "mistake": "Writes 31 and 29: counts in 1s, not 2s."
+    "right": "1: 140 · 2: 7, No",
+    "mistake": "Writes 139: counts in 1s, not 2s."
    }
   },
   {

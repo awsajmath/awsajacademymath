@@ -129,11 +129,11 @@
   },
   {
    "n": 15,
-   "say": "Now try this one on your own.",
-   "ask": "Is 43 more or less than 45?",
+   "say": "Let's draw arrows to 22 and 27.",
+   "ask": "Where do 22 and 27 go?",
    "look_for": {
-    "right": "left of 45",
-    "mistake": "Puts it after 45."
+    "right": "22 a little left of 25 · 27 a little right of 25",
+    "mistake": "Puts 22 and 27 on the wrong side of 25."
    }
   },
   {
@@ -150,7 +150,7 @@
    "say": "Mark your work with a colored pen.",
    "ask": "Which problems did you get right?",
    "look_for": {
-    "right": "1: left of 45 · 2: 41 goes left of 45 · 43 goes left of 45 · 44 goes left of 45. 0 and 2 also work.",
+    "right": "1: 22 a little left of halfway (between 20 and 25) · 27 a little right of halfway (between 25 and 30) · 2: 41 goes left of 45 · 43 goes left of 45 · 44 goes left of 45. 0 and 2 also work.",
     "mistake": "Circles right of 45: thinks 43 is more than 45."
    }
   },
@@ -159,8 +159,8 @@
    "say": "Show me what you learned today.",
    "ask": "Where does 38 go?",
    "look_for": {
-    "right": "right of 35",
-    "mistake": "Circles left of 35: thinks 38 is less than 35."
+    "right": "Halfway is 35. The arrow is right of halfway, near 40.",
+    "mistake": "Draws the arrow left of 35: does not find halfway first."
    }
   },
   {
@@ -210,11 +210,11 @@
   },
   {
    "n": 24,
-   "say": "Let's draw arrows to 22 and 27.",
-   "ask": "Where do 22 and 27 go?",
+   "say": "Now try this one on your own.",
+   "ask": "Is 43 more or less than 45?",
    "look_for": {
-    "right": "22 a little left of 25 · 27 a little right of 25",
-    "mistake": "Puts 22 and 27 on the wrong side of 25."
+    "right": "left of 45",
+    "mistake": "Puts it after 45."
    }
   },
   {

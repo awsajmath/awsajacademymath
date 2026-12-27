@@ -1,0 +1,416 @@
+{
+ "id": "G4_Perimeter_of_rectilinear_shapes",
+ "module": "g4_perimeter_of_rectilinear_shapes",
+ "gap": "The Exit gave all 6 sides. The goal is also to find a side that is not given.",
+ "new": {
+  "exit-0": {
+   "item": "dict(wide=True, prompt=\"Find a. Then find the perimeter.\", svg=lab([(0, 0), (3, 0), (3, 3), (11, 3), (11, 5), (0, 5)], [3, 3, \"a\", 2, 11, 5], sc=36, fs=32), work=AN(frs(\"a = {B} cm\", \"Perimeter = {B} cm\"), \"8\", \"32\"), a=\"a = 11 − 3 = 8 cm; 32 cm\")",
+   "g": {
+    "intro": "In this problem we find a side that is not given. Then we find the perimeter.",
+    "teach": "3 and a make the long side, 11. So a = 11 − 3 = 8. Then add all 6 sides: 32 cm.",
+    "how": [
+     "Find the side across from a: 11 cm.",
+     "a = 11 − 3 = 8 cm.",
+     "Add all 6 sides: 3 + 3 + 8 + 2 + 11 + 5 = 32 cm."
+    ],
+    "say": "The 2 short sides / make the *long side*. | a = 11 − 3 = [8]. / The perimeter is [32] cm.",
+    "tier": "Make a train of 11 cubes. Break off 3. Count what is left: 8.",
+    "watch": "Writing 24 (adds only the 5 numbers). Response: “How many sides? How many numbers did you add?”",
+    "concrete": [
+     "Copy the shape on grid paper, 11 squares by 5 squares.",
+     "Lay a strip of 3 on the bottom side, 11. The rest is a: 8.",
+     "Walk around the shape. Check off 6 sides."
+    ],
+    "visual": [
+     "Bar model: 11 on top, 3 and a below.",
+     "Write 8 on side a. Number the 6 sides and add."
+    ],
+    "words": "Which long side is across from a?",
+    "best": [
+     {
+      "k": "barmodel",
+      "mode": "partwhole",
+      "whole": 11,
+      "parts": [
+       3,
+       "?"
+      ]
+     },
+     {
+      "k": "grid",
+      "cols": 12,
+      "rows": 6
+     },
+     {
+      "k": "numberline",
+      "from": 0,
+      "to": 35,
+      "step": 1,
+      "labels": [
+       0,
+       3,
+       6,
+       14,
+       16,
+       27,
+       32
+      ],
+      "jumps": [
+       [
+        0,
+        3,
+        "3"
+       ],
+       [
+        3,
+        6,
+        "3"
+       ],
+       [
+        6,
+        14,
+        "8"
+       ],
+       [
+        14,
+        16,
+        "2"
+       ],
+       [
+        16,
+        27,
+        "11"
+       ],
+       [
+        27,
+        32,
+        "5"
+       ]
+      ]
+     }
+    ]
+   },
+   "g3": {
+    "say": "Work alone and show me what you learned today.",
+    "ask": "How long is a? What is the perimeter?",
+    "right": "a = 8 cm · Perimeter = 32 cm",
+    "mistake": "Writes 24 cm: leaves out side a."
+   },
+   "steps": {
+    "goal": "We find: side a, then the perimeter.",
+    "steps": [
+     "Look at the side across from a. It is 11 cm.",
+     "3 and a make 11. So a = 11 − 3 = 8 cm.",
+     "Add each side once: 3 + 3 + 8 = 14.",
+     "Keep going: 14 + 2 + 11 = 27.",
+     "So 27 + 5 = 32. a = 8 cm. The perimeter is 32 cm."
+    ],
+    "why": "The 2 short sides together are as long as the side across from them. Then we add every side once.",
+    "say": [
+     "3 and a make 11.",
+     "a is 8 cm.",
+     "The perimeter is 32 cm."
+    ],
+    "answer": "a = 8 cm. The perimeter is 32 cm.",
+    "keep": [
+     {
+      "k": "shape",
+      "shapes": [
+       {
+        "p": [
+         [
+          0,
+          5
+         ],
+         [
+          3,
+          5
+         ],
+         [
+          3,
+          2
+         ],
+         [
+          11,
+          2
+         ],
+         [
+          11,
+          0
+         ],
+         [
+          0,
+          0
+         ]
+        ],
+        "sides": [
+         "3 cm",
+         "3 cm",
+         "a",
+         "2 cm",
+         "11 cm",
+         "5 cm"
+        ],
+        "trace": [
+         4
+        ]
+       }
+      ]
+     },
+     [
+      {
+       "k": "shape",
+       "shapes": [
+        {
+         "p": [
+          [
+           0,
+           5
+          ],
+          [
+           3,
+           5
+          ],
+          [
+           3,
+           2
+          ],
+          [
+           11,
+           2
+          ],
+          [
+           11,
+           0
+          ],
+          [
+           0,
+           0
+          ]
+         ],
+         "sides": [
+          "3 cm",
+          "3 cm",
+          "a",
+          "2 cm",
+          "11 cm",
+          "5 cm"
+         ],
+         "trace": [
+          0,
+          2
+         ]
+        }
+       ]
+      },
+      {
+       "k": "bar",
+       "rows": [
+        {
+         "parts": [
+          [
+           11,
+           "11 cm",
+           "r"
+          ]
+         ]
+        },
+        {
+         "parts": [
+          [
+           3,
+           "3 cm",
+           "o"
+          ],
+          [
+           8,
+           "a = ?",
+           "g"
+          ]
+         ]
+        }
+       ]
+      }
+     ],
+     [
+      {
+       "k": "shape",
+       "shapes": [
+        {
+         "p": [
+          [
+           0,
+           5
+          ],
+          [
+           3,
+           5
+          ],
+          [
+           3,
+           2
+          ],
+          [
+           11,
+           2
+          ],
+          [
+           11,
+           0
+          ],
+          [
+           0,
+           0
+          ]
+         ],
+         "sides": [
+          "3 cm",
+          "3 cm",
+          "8 cm",
+          "2 cm",
+          "11 cm",
+          "5 cm"
+         ],
+         "trace": [
+          0,
+          1,
+          2
+         ]
+        }
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "3 + 3 + 8 = 14"
+       ]
+      }
+     ],
+     [
+      {
+       "k": "shape",
+       "shapes": [
+        {
+         "p": [
+          [
+           0,
+           5
+          ],
+          [
+           3,
+           5
+          ],
+          [
+           3,
+           2
+          ],
+          [
+           11,
+           2
+          ],
+          [
+           11,
+           0
+          ],
+          [
+           0,
+           0
+          ]
+         ],
+         "sides": [
+          "3 cm",
+          "3 cm",
+          "8 cm",
+          "2 cm",
+          "11 cm",
+          "5 cm"
+         ],
+         "trace": [
+          0,
+          1,
+          2,
+          3,
+          4
+         ]
+        }
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "14 + 2 + 11 = 27"
+       ]
+      }
+     ],
+     [
+      {
+       "k": "shape",
+       "shapes": [
+        {
+         "p": [
+          [
+           0,
+           5
+          ],
+          [
+           3,
+           5
+          ],
+          [
+           3,
+           2
+          ],
+          [
+           11,
+           2
+          ],
+          [
+           11,
+           0
+          ],
+          [
+           0,
+           0
+          ]
+         ],
+         "sides": [
+          "3 cm",
+          "3 cm",
+          "8 cm",
+          "2 cm",
+          "11 cm",
+          "5 cm"
+         ],
+         "trace": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+         ]
+        }
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "27 + 5 = 32"
+       ]
+      }
+     ]
+    ],
+    "pic": {
+     "first": true,
+     "see": []
+    },
+    "boxes": [
+     "8",
+     "32"
+    ]
+   },
+   "line": "Finds a = 8 cm and adds all 6 sides: 32 cm.",
+   "materials": "grid paper, 11 cubes, a colored pencil"
+  }
+ }
+}

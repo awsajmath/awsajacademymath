@@ -120,11 +120,11 @@
   },
   {
    "n": 14,
-   "say": "Take off the 40 extra, then halve.",
-   "ask": "Is Lulwa right?",
+   "say": "85 is how many fewer. It is not the boys.",
+   "ask": "What must we find first?",
    "look_for": {
-    "right": "False. 600 + 640 = 1,240. 1,200 − 40 = 1,160. 580 boys, 620 girls.",
-    "mistake": "Agrees with Lulwa: does not check the total."
+    "right": "True. Boys: 535. All: 1,155.",
+    "mistake": "Adds 620 + 85 = 705: thinks 85 is the number of boys."
    }
   },
   {

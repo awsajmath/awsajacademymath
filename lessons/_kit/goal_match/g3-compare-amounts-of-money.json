@@ -1,0 +1,11 @@
+{
+ "id": "G3_Compare_amounts_of_money",
+ "module": "g3_compare_amounts_of_money",
+ "gap": "The Exit asks for <, > or = when the riyals are the same. No I Do writes a sign.",
+ "swap": [
+  [
+   "ido-2",
+   "wedo-2"
+  ]
+ ]
+}

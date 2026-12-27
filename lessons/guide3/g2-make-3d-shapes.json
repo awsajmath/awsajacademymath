@@ -84,11 +84,11 @@
   },
   {
    "n": 10,
-   "say": "A square-based pyramid has 4 edges at the bottom and 4 going up.",
-   "ask": "How many straws are there?",
+   "say": "A face is flat, like the side of a box.",
+   "ask": "How many faces are hidden?",
    "look_for": {
-    "right": "8 straws; 5 clay balls",
-    "mistake": "Writes 4 straws: counts only the edges around the base."
+    "right": "6 faces, 12 edges, 8 vertices",
+    "mistake": "Writes 3 faces: counts only the faces we can see."
    }
   },
   {
@@ -102,11 +102,11 @@
   },
   {
    "n": 12,
-   "say": "Count the cubes, including the hidden ones.",
-   "ask": "How many cubes make this shape?",
+   "say": "Count with your partner: 1 counts faces, 1 counts vertices.",
+   "ask": "Did you count the face at the bottom?",
    "look_for": {
-    "right": "6",
-    "mistake": "Writes 3: counts only the top row of cubes."
+    "right": "5 faces and 5 vertices",
+    "mistake": "Writes 4 faces: forgets the square at the bottom."
    }
   },
   {
@@ -147,11 +147,11 @@
   },
   {
    "n": 17,
-   "say": "Count the straws and balls a square-based pyramid needs.",
-   "ask": "Can Ali make a square-based pyramid?",
+   "say": "Look at the edges of shape A and shape B.",
+   "ask": "Is it a new shape?",
    "look_for": {
-    "right": "Yes. It needs 8 straws and 5 clay balls.",
-    "mistake": "Circles No: thinks Ali must use all 10 straws."
+    "right": "No. It is the same shape, turned: the edges are the same lengths.",
+    "mistake": "Circles Yes: thinks a turned shape is a new shape."
    }
   },
   {
@@ -168,17 +168,17 @@
    "say": "Let's check your You Do answers.",
    "ask": "Can Ali make a square-based pyramid?",
    "look_for": {
-    "right": "1: 6 straws; 4 clay balls · 2: 9 straws; 6 clay balls · 3: Yes. It needs 8 straws and 5 clay balls. · 4: Cube and triangular pyramid: 18 straws · triangular prism and square-based pyramid: 17 straws · triangular prism and triangular prism: 18 straws. Straws: cube 12, triangular prism 9, square pyramid 8, triangular pyramid 6.",
+    "right": "1: 6 straws; 4 clay balls · 2: 9 straws; 6 clay balls · 3: No. It is the same shape, turned: the edges are the same lengths. · 4: Cube and triangular pyramid: 18 straws · triangular prism and square-based pyramid: 17 straws · triangular prism and triangular prism: 18 straws. Straws: cube 12, triangular prism 9, square pyramid 8, triangular pyramid 6.",
     "mistake": "Circling No because the numbers are not exact."
    }
   },
   {
    "n": 20,
    "say": "Work alone, then check how you feel.",
-   "ask": "How many straws make a square-based pyramid?",
+   "ask": "How many faces are hidden on the prism?",
    "look_for": {
-    "right": "1: 8 straws; 5 clay balls · 2: True. It has 12 edges.",
-    "mistake": "1: writes 4 straws: counts only the edges around the base."
+    "right": "1: 8 straws; 5 clay balls · 2: 5 faces",
+    "mistake": "2: writes 2 faces: counts only the faces we can see."
    }
   },
   {
@@ -219,11 +219,11 @@
   },
   {
    "n": 25,
-   "say": "Look at the edges of shape A and shape B.",
-   "ask": "Is it a new shape?",
+   "say": "Count the straws and balls a square-based pyramid needs.",
+   "ask": "Can Ali make a square-based pyramid?",
    "look_for": {
-    "right": "No. It is the same shape, turned: the edges are the same lengths.",
-    "mistake": "Circles Yes: thinks a turned shape is a new shape."
+    "right": "Yes. It needs 8 straws and 5 clay balls.",
+    "mistake": "Circles No: thinks Ali must use all 10 straws."
    }
   },
   {

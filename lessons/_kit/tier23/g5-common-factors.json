@@ -28,6 +28,8 @@
   "1f99651974": "Choice of 2: test only b) 5 and c) 6 with 20. Ask, no remainder?",
   "0c5a5de1f6": "Pattern first: 2 × 4 = 8, 2 × 5 = 10, 2 × 6 = 12. Ask, is 2 always a factor of an even number?",
   "6fc945da2a": "Give the first number. The student finds the rest, then tries a different first number.",
-  "836c086ffc": "Give the first number. The student finds the rest, then tries a different first number."
+  "836c086ffc": "Give the first number. The student finds the rest, then tries a different first number.",
+  "3fdc5d7906": "Smaller: list the factors of 14 first (1, 2, 7, 14).",
+  "36c30e237b": "Smaller: the common factors of 14 and 21 first (1 and 7)."
  }
 }

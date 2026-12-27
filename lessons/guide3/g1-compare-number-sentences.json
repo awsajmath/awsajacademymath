@@ -75,11 +75,11 @@
   },
   {
    "n": 9,
-   "say": "= means the same as. I work out each side.",
-   "ask": "What is 18 − 6? What is 7 + 5?",
+   "say": "I work out each side. Then I compare.",
+   "ask": "What is 17 − 3? What is 17 − 8?",
    "look_for": {
-    "right": "11 + 3 < 11 + 8. True: 12 = 12.",
-    "mistake": "Circles False: looks at the numbers, not at the value of each side."
+    "right": "17 − 3 > 17 − 8. True: 12 = 12.",
+    "mistake": "Writes < because 3 is less than 8: looks at what we take away, not at what is left."
    }
   },
   {

@@ -397,37 +397,21 @@
   }
  },
  "wedo-3": {
-  "goal": "We find: 748 − 20.",
+  "goal": "We find: 583 − 200, and which digit changes.",
   "steps": [
-   "Ones: 8 − 0 = 8.",
-   "Tens: 4 − 2 = 2.",
-   "Hundreds: 7 stays the same. There is nothing to take away.",
-   "So 748 − 20 = 728."
+   "200 is 2 hundreds.",
+   "5 hundreds − 2 hundreds = 3 hundreds.",
+   "The tens and ones stay: 383.",
+   "So 583 − 200 = 383. The hundreds digit changes. Circle hundreds."
   ],
-  "why": "20 is 2 tens and 0 ones. Only the tens digit changes.",
+  "why": "We take away hundreds only, so only the hundreds digit changes.",
   "say": [
-   "Ones first: 8 − 0 = 8.",
-   "Tens: 4 − 2 = 2.",
-   "748 − 20 = 728."
+   "200 is 2 hundreds.",
+   "Only the hundreds digit changes."
   ],
-  "answer": "748 − 20 = 728.",
-  "pic": {
-   "fp": "1jc0d63",
-   "make": [
-    ["Build 748: 7 flats, 4 rods and 8 cubes.", {"k": "gk", "p": [["b10", 7, 4, 8, {"lab": "748"}]]}],
-    ["The other number is 20. How many rods make 20?", {"k": "gk", "p": [["row", ["b10", 7, 4, 8, {"lab": "748"}], ["t", "20 = ? rods", "n", 28]]]}],
-    ["20 is 2 rods. Point to 2 rods in 748.", {"k": "gk", "p": [["row", ["b10", 7, 4, 8, {"lab": "748"}], ["b10", 0, 2, 0, {"lab": "20"}]]]}],
-    ["Now you take away 2 rods. Count the hundreds, the tens and the ones.", {"k": "gk", "p": [["b10", 7, 4, 8, {"lab": "748 − 20 = ?"}], ["t", "? hundreds, ? tens, ? ones", "n", 26]]}]
-   ],
-   "see": [
-    ["Look at the columns. 20 is 2 tens and 0 ones. The 2 is under T.", {"k": "own", "marks": [["path", "M114,104 h124 v60 h-124 Z", "p"]]}],
-    ["Start with the ones. 8 − 0 = ?", {"k": "own", "marks": [["path", "M178,40 h60 V232 h-60 Z", "p"], ["t", 208, 201, "?", "r", 36]]}],
-    ["8 − 0 = 8. Write 8 ones.", {"k": "own", "marks": [["path", "M178,40 h60 V232 h-60 Z", "p"], ["t", 208, 201, "8", "b", 36]]}],
-    ["Now the tens. 4 tens − 2 tens = ?", {"k": "own", "marks": [["path", "M114,40 h60 V232 h-60 Z", "p"], ["t", 208, 201, "8", "b", 36], ["t", 144, 201, "?", "r", 36]]}],
-    ["So write the tens. Take away nothing in the hundreds. Write the hundreds.", {"k": "own", "marks": [["t", 208, 201, "8", "b", 36], ["t", 144, 201, "?", "r", 36], ["t", 80, 201, "?", "r", 36]]}]
-   ]
-  },
-  "fill": ["2", "7"]
+  "answer": "583 − 200 = 383. The hundreds digit changes.",
+  "keep": [{"k": "gk", "p": [["b10", 2, 0, 0, {"lab": "200"}]]}, {"k": "gk", "p": [["b10", 5, 8, 3, {"x": [2, 0, 0]}]]}, {"k": "pv", "cols": "H T O", "rows": ["583", "383"], "hl": ["H"]}, [{"k": "pv", "cols": "H T O", "rows": ["583", "383"], "hl": ["H"]}, {"k": "gk", "p": [["opt", [["hundreds", "now"], "tens", "ones"], {"per": 3}]]}]],
+  "pic": {"first": true, "see": []}
  },
  "youdo-2": {
   "goal": "We find: 405 + 30.",

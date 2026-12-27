@@ -1,0 +1,197 @@
+{
+ "id": "G1_Tell_the_time_to_5_minutes",
+ "module": "g1_tell_the_time_to_5_minutes",
+ "gap": "The Exit only asked a “minutes past” time. The lesson teaches past and to. 20 minutes past 3 was also in We Do 3.",
+ "new": {
+  "exit-0": {
+   "item": "dict(wide=True, prompt=\"Write each time.\", svg=__import__(\"defs._yb43\", fromlist=[\"labeled\"]).labeled([clk(11, 20, r=90), clk(1, 50, r=90)], gap=40), work=AN(fr(\"A: {B} minutes past {B}\") + fr(\"B: {B} minutes to {B}\"), \"20\", \"11\", \"10\", \"2\"), a=\"A: 20 minutes past 11. B: 10 minutes to 2\")",
+   "g": {
+    "intro": "In this problem we read a past time and a to time.",
+    "teach": "A: count in 5s from 12 to the long hand. B: count in 5s from the long hand to 12.",
+    "how": [
+     "A: 5, 10, 15, 20. The short hand is past 11.",
+     "Write 20 minutes past 11.",
+     "B: 5, 10 to go to 12. The next hour is 2.",
+     "Write 10 minutes to 2."
+    ],
+    "say": "Right side: *past*. / 5, 10, 15, [20]. / [20] minutes past [11]. | Left side: *to*. / 5, [10]. / [10] minutes to [2].",
+    "tier": "Do clock A first. Write 5, 10, 15 next to the numbers.",
+    "watch": "Writing 10 minutes to 1. Response: “To means the NEXT hour. Which hour comes next?”",
+    "concrete": [
+     "Copy each time on a toy clock.",
+     "A: count in 5s from 12 to the long hand.",
+     "B: count in 5s from the long hand to 12."
+    ],
+    "visual": [
+     "On A, write 5, 10, 15, 20 next to 1, 2, 3, 4.",
+     "On B, write 5, 10 next to 11, 10.",
+     "Circle the hour: 11 on A, 2 on B."
+    ],
+    "words": "Past: count from 12. To: count to 12, then say the next hour.",
+    "best": [
+     {
+      "k": "clock",
+      "time": "1:50",
+      "digital": false,
+      "hands": true
+     },
+     {
+      "k": "clock",
+      "time": "11:20",
+      "digital": false,
+      "hands": true
+     },
+     {
+      "k": "countingstick",
+      "step": 5,
+      "ask": [
+       4
+      ],
+      "answer": 20
+     }
+    ]
+   },
+   "g3": {
+    "say": "Show me what you learned today on your own.",
+    "ask": "Is the long hand on the past side or the to side?",
+    "right": "A: 20 minutes past 11 · B: 10 minutes to 2",
+    "mistake": "Writes 10 minutes to 1: gives the hour it has passed."
+   },
+   "steps": {
+    "goal": "We find: the time on clock A and on clock B.",
+    "steps": [
+     "A: count in 5s from 12 to the long hand: 5, 10, 15, 20.",
+     "The short hand has gone past 11. It is 20 minutes past 11.",
+     "B: from the long hand to 12 is 5, 10 minutes.",
+     "The short hand is nearly at 2. So it is 10 minutes to 2."
+    ],
+    "why": "On the right side we say past. On the left side we say to and the next hour.",
+    "say": [
+     "A is 20 minutes past 11.",
+     "B is 10 minutes to 2."
+    ],
+    "answer": "A shows 20 minutes past 11. B shows 10 minutes to 2.",
+    "keep": [
+     [
+      {
+       "k": "own",
+       "marks": [
+        [
+         "path",
+         "M104 9A91 91 0 0 1 182.8 145.5",
+         "y"
+        ]
+       ]
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "trk",
+         [
+          "5",
+          "10",
+          "15",
+          "20"
+         ],
+         {}
+        ]
+       ]
+      }
+     ],
+     [
+      {
+       "k": "own",
+       "marks": [
+        [
+         "path",
+         "M104 9A91 91 0 0 1 182.8 145.5",
+         "y"
+        ],
+        [
+         "ring",
+         49,
+         17,
+         38,
+         36,
+         "r"
+        ]
+       ]
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "eq",
+         "{b:20} minutes past {b:11}",
+         34
+        ]
+       ]
+      }
+     ],
+     [
+      {
+       "k": "own",
+       "marks": [
+        [
+         "path",
+         "M344 9A91 91 0 0 0 265.2 54.5",
+         "y"
+        ]
+       ]
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "trk",
+         [
+          "5",
+          "10"
+         ],
+         {}
+        ]
+       ]
+      }
+     ],
+     [
+      {
+       "k": "own",
+       "marks": [
+        [
+         "path",
+         "M344 9A91 91 0 0 0 265.2 54.5",
+         "y"
+        ],
+        [
+         "ring",
+         384,
+         48,
+         38,
+         38,
+         "r"
+        ]
+       ]
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "eq",
+         "{b:10} minutes to {b:2}",
+         34
+        ]
+       ]
+      }
+     ]
+    ],
+    "pic": {
+     "first": true,
+     "see": []
+    }
+   },
+   "line": "Reads a past time and a to time.",
+   "materials": "1 toy clock"
+  }
+ }
+}

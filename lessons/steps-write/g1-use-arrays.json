@@ -437,21 +437,22 @@
   "answer": "Yes, we can see both 4 × 5 and 5 × 4."
  },
  "exit-0": {
-  "goal": "We find: how many counters?",
+  "goal": "We find: the rows as an addition. The columns as a multiplication.",
   "steps": [
-   "Count the rows: 3. Each row has 6.",
-   "Add the rows: 6 + 6 = 12. Then add 6 more.",
-   "3 rows of 6 is 3 × 6.",
-   "So there are 18 counters. 6 + 6 + 6 = 18. 3 × 6 = 18."
+   "Go across. There are 3 rows. Each row has 6.",
+   "Add the rows: 6 + 6 + 6 = 18.",
+   "Go down. There are 6 columns. Each column has 3.",
+   "So 6 columns of 3 is 6 × 3 = 18."
   ],
-  "why": "3 rows of 6 make 18.",
+  "why": "The counters are the same, so the total is the same.",
   "say": [
-   "3 rows of 6.",
-   "6 + 6 + 6 = 18.",
-   "3 × 6 = 18."
+   "Rows: 6 + 6 + 6 = 18.",
+   "6 columns of 3.",
+   "Columns: 6 × 3 = 18."
   ],
-  "answer": "There are 18 counters. 3 × 6 = 18.",
-  "keep": [{"k": "arr", "r": 3, "c": 6, "as": "dot", "top": "3 rows of 6"}, {"k": "arr", "r": 3, "c": 6, "as": "dot", "hr": [0, 1]}, {"k": "arr", "r": 3, "c": 6, "as": "dot", "rcuts": [1, 2]}, [{"k": "arr", "r": 3, "c": 6, "as": "dot", "rcuts": [1, 2], "h": 150}, {"k": "eq", "rows": ["6 + 6 + 6 = 18", "3 × 6 = 18"], "h": 90}]]
+  "answer": "6 + 6 + 6 = 18. 6 × 3 = 18.",
+  "keep": [{"k": "arr", "r": 3, "c": 6, "as": "dot", "hr": [0, 1, 2]}, [{"k": "arr", "r": 3, "c": 6, "as": "dot", "rcuts": [1, 2], "h": 170}, {"k": "gk", "p": [["eq", "6 + 6 + 6 = {b:18}", 36]]}], {"k": "arr", "r": 3, "c": 6, "as": "dot", "hc": [0, 1, 2, 3, 4, 5]}, [{"k": "arr", "r": 3, "c": 6, "as": "dot", "cuts": [1, 2, 3, 4, 5], "h": 170}, {"k": "gk", "p": [["eq", "6 × 3 = {b:18}", 36]]}]],
+  "pic": {"first": true, "see": []}
  },
  "exit-1": {
   "asks": {"n": 4, "2": "How much is 3 × 3? Is it 6?"},

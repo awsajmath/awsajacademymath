@@ -35,6 +35,8 @@
   "aefec89512": "One part / for *each digit*. / The digit's place gives its value. | The 5 is worth [50]. / The 4 is worth [4].",
   "200ae80fad": "We can *exchange* 1 / thousand for 10 hundreds. | 5,240 = [5,000] + [200] + [40]",
   "e71eec57e0": "Write 0 / when a place has no card. | [300,000] + [5,000] + [9] = [305,009]",
-  "b5967173fd": "The *comma* is where / I say thousand. | [Twenty-six thousand], / [forty-five]."
+  "b5967173fd": "The *comma* is where / I say thousand. | [Twenty-six thousand], / [forty-five].",
+  "14e3674de1": "I *exchange* 1 ten thousand / for 10 thousands. | 10 and 2 is [12] thousands. / That is [12,000].",
+  "3f1a7a8bf7": "I *exchange* 1 thousand / for 10 hundreds. | 10 and 2 is [12] hundreds. / That is [1,200]."
  }
 }

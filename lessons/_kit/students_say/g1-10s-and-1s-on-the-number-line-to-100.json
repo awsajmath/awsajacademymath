@@ -35,6 +35,8 @@
   "403d0057da": "Count on from 20 / or *count back* from 30. | The arrows show / [23] and [28].",
   "0e8ac3145f": "Each *interval* is worth 1. / Count on from 60. | 61, 62, 63, [64]. / It is [64].",
   "7356af5de5": "Start at 70. / Look before and after it. | There are [6] numbers.",
-  "6abc9bdc66": "The end / is 10 more than the start. | It starts at [30]. / It ends at [40]."
+  "6abc9bdc66": "The end / is 10 more than the start. | It starts at [30]. / It ends at [40].",
+  "0218a643fd": "Each interval is *1*. / I start at 40 / and count on. | The arrow is on [47]. / 42 is [2] marks after 40.",
+  "2ac9a15826": "Each interval is *1*. / I start at 50 / and count on. | The arrow is on [53]. / 58 is [8] marks after 50."
  }
 }

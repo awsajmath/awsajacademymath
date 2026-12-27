@@ -150,21 +150,21 @@
  "wedo-1": {
   "goal": "We find: 27 + 6 = ?",
   "steps": [
-   "Write 6 under the 7: ones under ones.",
-   "Add the ones: 7 + 6 = 13.",
-   "13 is 1 ten and 3 ones.",
-   "Write 3 in the ones. The 1 ten goes with the tens.",
-   "Add the tens: 2 + 1 = 3.",
-   "So 27 + 6 = 33."
+   "27 needs 3 to make the next ten, 30.",
+   "6 is 3 and 3.",
+   "Start at 27. Jump 3 to 30.",
+   "Jump 3 more.",
+   "So 27 + 3 = 30 and 30 + 3 = 33. 27 + 6 = 33."
   ],
-  "why": "13 ones make 1 ten and 3 ones. The ten goes with the tens.",
+  "why": "We make the next ten first. Then we add the rest.",
   "say": [
-   "Ones under ones.",
-   "7 + 6 = 13.",
-   "Write 3. The ten goes up.",
-   "2 + 1 = 3 tens."
+   "27 needs 3 to make 30.",
+   "6 is 3 and 3.",
+   "27 + 6 = 33."
   ],
-  "answer": "27 + 6 = 33."
+  "answer": "27 + 3 = 30. 30 + 3 = 33. 27 + 6 = 33.",
+  "keep": [{"k": "gk", "p": [["nl", 26, 34, 1, {"j": [], "m": {"27": "r", "30": "y"}, "l": 1}]]}, {"k": "gk", "p": [["pw", "6", ["3", "3"]]]}, {"k": "gk", "p": [["nl", 26, 34, 1, {"j": [[27, 30, "+3"]], "m": {"27": "r", "30": "y"}, "l": 1}]]}, {"k": "gk", "p": [["nl", 26, 34, 1, {"j": [[27, 30, "+3", 0], [30, 33, "+3"]], "m": {"27": "r", "30": "y", "33": "?"}, "l": 1}]]}, {"k": "gk", "p": [["nl", 26, 34, 1, {"j": [[27, 30, "+3", 0], [30, 33, "+3", 0]], "m": {"27": "r", "30": "y", "33": "b"}, "l": 1}], ["eq", "27 + 6 = {b:33}", 38]]}],
+  "pic": {"first": true, "see": []}
  },
  "wedo-2": {
   "goal": "We find: 25 + 7 = ?",
@@ -255,23 +255,22 @@
   "keep": [{"k": "gk", "p": [["tf", 9, 0, {"e": 1}], ["eq", "{r:9} + [?] = 10", 38]]}, 0, 1, {"k": "gk", "p": [["nl", 8, 16, 1, {"j": [[9, 10, "+1", 0], [10, 15, "+?", 1]], "m": {"9": "r", "10": "k", "15": "?"}}]]}, {"k": "gk", "p": [["nl", 8, 16, 1, {"j": [[9, 10, "+1", 0], [10, 15, "+5", 1]], "m": {"9": "r", "10": "k", "15": "b"}}], ["eq", "{r:9} + {b:6} = [15]", 40]]}]
  },
  "youdo-3": {
-  "goal": "We find: 38 + 5 = ?",
+  "goal": "We find: 47 + 5 = ?",
   "steps": [
-   "Write 5 under the 8: ones under ones.",
-   "Add the ones: 8 + 5 = 13.",
-   "13 is 1 ten and 3 ones.",
-   "Write 3 in the ones. The 1 ten goes with the tens.",
-   "Add the tens: 3 + 1 = 4.",
-   "So 38 + 5 = 43."
+   "How many does 47 need to make the next ten?",
+   "Split 5: fill the ten, then the rest.",
+   "Start at 47. Jump to the next ten.",
+   "Jump the rest.",
+   "So 47 + 3 = 50 and 50 + 2 = 52. 47 + 5 = 52."
   ],
-  "why": "Check: 38 + 2 = 40, 40 + 3 = 43.",
+  "why": "We make the next ten first. Then we add the rest.",
   "say": [
-   "Ones under ones.",
-   "8 + 5 = 13.",
-   "Write 3. The ten goes up.",
-   "3 + 1 = 4 tens."
+   "47 needs 3 to make 50.",
+   "5 is 3 and 2.",
+   "47 + 5 = 52."
   ],
-  "answer": "38 + 5 = 43."
+  "answer": "47 + 3 = 50. 50 + 2 = 52. 47 + 5 = 52.",
+  "keep": [{"k": "gk", "p": [["row", ["b10", 0, 4, 0], ["tf", 7, 0, {"e": 1}]], ["eq", "{r:47} + [?] = 50", 38]]}, 0, 1, {"k": "gk", "p": [["nl", 46, 53, 1, {"j": [[47, 50, "+3", 0], [50, 52, "+?", 1]], "m": {"47": "r", "50": "k", "52": "?"}}]]}, {"k": "gk", "p": [["nl", 46, 53, 1, {"j": [[47, 50, "+3", 0], [50, 52, "+2", 1]], "m": {"47": "r", "50": "k", "52": "b"}}], ["eq", "{r:47} + {b:5} = [52]", 40]]}]
  },
  "youdo-4": {
   "asks": {"n": 5, "1": "How many does 8 need to make 10?"},
@@ -312,22 +311,23 @@
   "answer": "14 + 7 = 21, 13 + 9 = 22, 19 + 6 = 25 and 4 + 19 = 23."
  },
  "youdo-6": {
-  "goal": "We find: 47 + 5 = ?",
+  "goal": "We find: 38 + 5 = ?",
   "steps": [
-   "How many does 47 need to make the next ten?",
-   "Split 5: fill the ten, then the rest.",
-   "Start at 47. Jump to the next ten.",
-   "Jump the rest.",
-   "So 47 + 3 = 50 and 50 + 2 = 52. 47 + 5 = 52."
+   "Write 5 under the 8: ones under ones.",
+   "Add the ones: 8 + 5 = 13.",
+   "13 is 1 ten and 3 ones.",
+   "Write 3 in the ones. The 1 ten goes with the tens.",
+   "Add the tens: 3 + 1 = 4.",
+   "So 38 + 5 = 43."
   ],
-  "why": "We make the next ten first. Then we add the rest.",
+  "why": "Check: 38 + 2 = 40, 40 + 3 = 43.",
   "say": [
-   "47 needs 3 to make 50.",
-   "5 is 3 and 2.",
-   "47 + 5 = 52."
+   "Ones under ones.",
+   "8 + 5 = 13.",
+   "Write 3. The ten goes up.",
+   "3 + 1 = 4 tens."
   ],
-  "answer": "47 + 3 = 50. 50 + 2 = 52. 47 + 5 = 52.",
-  "keep": [{"k": "gk", "p": [["row", ["b10", 0, 4, 0], ["tf", 7, 0, {"e": 1}]], ["eq", "{r:47} + [?] = 50", 38]]}, 0, 1, {"k": "gk", "p": [["nl", 46, 53, 1, {"j": [[47, 50, "+3", 0], [50, 52, "+?", 1]], "m": {"47": "r", "50": "k", "52": "?"}}]]}, {"k": "gk", "p": [["nl", 46, 53, 1, {"j": [[47, 50, "+3", 0], [50, 52, "+2", 1]], "m": {"47": "r", "50": "k", "52": "b"}}], ["eq", "{r:47} + {b:5} = [52]", 40]]}]
+  "answer": "38 + 5 = 43."
  },
  "youdo-7": {
   "goal": "We decide: is Majid right? 17 + 5 = 21?",

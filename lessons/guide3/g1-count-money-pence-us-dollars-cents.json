@@ -165,11 +165,11 @@
   },
   {
    "n": 19,
-   "say": "Add the ones first, then the tens.",
-   "ask": "What is 25 + 36?",
+   "say": "Start with the coin worth the most.",
+   "ask": "Which coin is worth the most?",
    "look_for": {
-    "right": "61 dh",
-    "mistake": "Writes 51 dh, forgetting to exchange 10 ones for a ten."
+    "right": "76 dh",
+    "mistake": "Writes 5 dh: counts the 5 coins, not their value."
    }
   },
   {
@@ -195,7 +195,7 @@
    "say": "Mark your own work with a colored pen.",
    "ask": "How much does Omar have?",
    "look_for": {
-    "right": "1: 50 dh · 2: 20 dh · 3: 25 dh · 4: 46 dh · 5: 96 dh · 6: 61 dh · 7: Omar (41 dh). Sara has 40 dh. · 8: 50 + 25 + 10 = 85 dh · 50 + 10 + 5 = 65 dh. You need 50 dh. 50 + 5 + 1 is too small.",
+    "right": "1: 50 dh · 2: 20 dh · 3: 25 dh · 4: 46 dh · 5: 96 dh · 6: 76 dh · 7: Omar (41 dh). Sara has 40 dh. · 8: 50 + 25 + 10 = 85 dh · 50 + 10 + 5 = 65 dh. You need 50 dh. 50 + 5 + 1 is too small.",
     "mistake": "Says Sara has more because she has more coins."
    }
   },

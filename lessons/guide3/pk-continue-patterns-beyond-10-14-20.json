@@ -18,7 +18,7 @@
   {"n": 16, "say": "Now try this one on your own.", "ask": "What number comes just before the gap?", "look_for": {"right": "16", "mistake": "Picks the tower next to it."}},
   {"n": 17, "say": "Circle your tower first. Then color 2 towers.", "ask": "What comes just before? What comes just after?", "look_for": {"right": "Color 15 and 17. If you circle 18, color 17 and 19.", "mistake": "Colors 2 towers that both come after."}},
   {"n": 18, "say": "Let's check our answers.", "ask": "What comes after 15?", "look_for": {"right": "1: 14 · 2: 16 · 3: Color 15 and 17. If you circle 18, color 17 and 19.", "mistake": "Circles 18: skips a number."}},
-  {"n": 19, "say": "Find the missing tower.", "ask": "Which tower is missing?", "look_for": {"right": "13: 13 comes after 12 and before 14.", "mistake": "Says 14: the tower after the gap."}},
+  {"n": 19, "say": "Count along the towers.", "ask": "Which tower is missing?", "look_for": {"right": "17: 17 comes after 16.", "mistake": "Says 18: the tower after the gap."}},
   {"n": 20, "say": "Now try this one on your own.", "ask": "What number comes just before the gap?", "look_for": {"right": "19", "mistake": "Picks the tower next to it."}},
   {"n": 21, "say": "Look at the numbers.", "ask": "What comes after 19?", "look_for": {"right": "20.", "mistake": "Circles 18: the number before."}},
   {"n": 22, "say": "Look at the numbers.", "ask": "What comes before 20?", "look_for": {"right": "19 (on the right).", "mistake": "Circles 21: the number after."}},

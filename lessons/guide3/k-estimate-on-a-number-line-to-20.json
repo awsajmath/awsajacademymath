@@ -138,11 +138,11 @@
   },
   {
    "n": 16,
-   "say": "Now try this one on your own.",
-   "ask": "How many jumps from 19 to 20?",
+   "say": "Let's draw an arrow for 16.",
+   "ask": "Where does the arrow for 16 go?",
    "look_for": {
-    "right": "20",
-    "mistake": "Circles 10: 19 starts with 1."
+    "right": "just after 15 (between 15 and 20, near 15)",
+    "mistake": "Draws it at 20: does not find halfway first."
    }
   },
   {
@@ -159,17 +159,17 @@
    "say": "Mark your work with a colored pen.",
    "ask": "Which problems did you get right?",
    "look_for": {
-    "right": "1: 20 · 2: 16, 17, 19. Any 3 of 16, 17, 18 and 19.",
+    "right": "1: just after 15 (between 15 and 20, near 15) · 2: 16, 17, 19. Any 3 of 16, 17, 18 and 19.",
     "mistake": "Circles 10: sees the 1 in 19 and thinks 10."
    }
   },
   {
    "n": 19,
    "say": "Show me what you learned today.",
-   "ask": "Which arrow shows 14?",
+   "ask": "Where is halfway? Does 14 go before or after?",
    "look_for": {
-    "right": "A",
-    "mistake": "Circles B: does not check 14 is before halfway."
+    "right": "An arrow just before halfway.",
+    "mistake": "Draws the arrow after halfway: thinks 14 is more than 15."
    }
   },
   {
@@ -201,11 +201,11 @@
   },
   {
    "n": 23,
-   "say": "Let's draw an arrow for 16.",
-   "ask": "Where does the arrow for 16 go?",
+   "say": "Now try this one on your own.",
+   "ask": "How many jumps from 19 to 20?",
    "look_for": {
-    "right": "just after 15 (between 15 and 20, near 15)",
-    "mistake": "Draws it at 20: does not find halfway first."
+    "right": "20",
+    "mistake": "Circles 10: 19 starts with 1."
    }
   },
   {

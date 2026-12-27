@@ -28,6 +28,8 @@
   "e4f0cad9f1": "Fewer: match the 2 multiply ones first (8 × 40, 4 × 800). Then the 2 divide ones.",
   "9fc9f196e2": "Smaller: 12 × 2 first (24). Then × 10.",
   "9cea647d9b": "Give the first number. The student finds the rest, then tries a different first number.",
-  "d00b32a514": "Give the first number. The student finds the rest, then tries a different first number."
+  "d00b32a514": "Give the first number. The student finds the rest, then tries a different first number.",
+  "e9ca3d583c": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "13660d1ae9": "Exit: no change to the task. Read it aloud; answer by pointing or saying."
  }
 }

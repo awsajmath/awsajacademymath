@@ -150,22 +150,23 @@
   }
  },
  "ido-1": {
-  "asks": {"n": 4, "2": "How many jumps from 2 to 7?"},
-  "goal": "We find: the other part. The whole is 7. One part is 2.",
+  "goal": "We find: 2 ways to make 7.",
   "steps": [
-   "The whole is 7. One part is 2.",
-   "Start at 2. Count on to 7.",
-   "Count the jumps: 5 jumps.",
-   "So the other part is 5. 2 + 5 = 7."
+   "Way 1. Color 5 red. Color the rest yellow.",
+   "Count the parts: 5 red and 2 yellow.",
+   "Way 2. Color 6 red. 1 is yellow.",
+   "So 5 + 2 = 7 and 6 + 1 = 7."
   ],
-  "why": "2 and 5 make 7.",
+  "why": "The parts change, but the whole stays 7. Any 2 ways are right.",
   "say": [
-   "The whole is 7.",
-   "One part is 2.",
-   "2 + 5 = 7."
+   "The parts change.",
+   "The whole stays 7.",
+   "5 + 2 = 7.",
+   "6 + 1 = 7."
   ],
-  "answer": "The other part is 5.",
-  "keep": [{"k": "gk", "p": [["pw", "7", ["2", "?"]]]}, {"k": "line", "lo": 0, "hi": 10, "step": 1, "ring": [2, 7], "jumps": [[2, 3, ""], [3, 4, ""], [4, 5, ""], [5, 6, ""], [6, 7, ""]], "lab": 1}, [{"k": "line", "lo": 0, "hi": 10, "step": 1, "ring": [2, 7], "jumps": [[2, 3, "1"], [3, 4, "2"], [4, 5, "3"], [5, 6, "4"], [6, 7, "5"]], "lab": 1}, {"k": "gk", "p": [["eq", "2 + [?] = 7", 38]]}], {"k": "gk", "p": [["pw", "7", ["2", "5"]], ["eq", "2 + {b:5} = 7", 38]]}]
+  "answer": "For example, 5 + 2 = 7 and 6 + 1 = 7.",
+  "keep": [{"k": "gk", "p": [["cu", [[5, "r"], [2, "y"]], {"per": 11}]]}, {"k": "gk", "p": [["cu", [[5, "r"], [2, "y"]], {"per": 11}], ["eq", "{b:5} + {b:2} = 7", 38]]}, {"k": "gk", "p": [["cu", [[5, "r"], [2, "y"]], {"per": 11}], ["eq", "5 + 2 = 7", 38], ["cu", [[6, "r"], [1, "y"]], {"per": 11}], ["eq", "[?] + [?] = 7", 38]]}, {"k": "gk", "p": [["cu", [[5, "r"], [2, "y"]], {"per": 11}], ["eq", "{b:5} + {b:2} = 7", 38], ["cu", [[6, "r"], [1, "y"]], {"per": 11}], ["eq", "{b:6} + {b:1} = 7", 38]]}],
+  "pic": {"first": true, "see": []}
  },
  "wedo-0": {
   "goal": "We find: the number sentence for the dots",
@@ -534,21 +535,23 @@
   "fill": ["0", "0"]
  },
  "exit-0": {
-  "goal": "We find: the whole is 8. One part is 6. What is the other part?",
+  "goal": "We find: 2 ways to make 8.",
   "steps": [
-   "The whole is 8. One part is 6.",
-   "Start at 6. Count on to 8.",
-   "Count the jumps. How many?",
-   "So the other part is 2. 6 + 2 = 8."
+   "Way 1. Color 5 red. Color the rest yellow.",
+   "Count the parts: 5 red and 3 yellow.",
+   "Way 2. Color 6 red. 2 are yellow.",
+   "So 5 + 3 = 8 and 6 + 2 = 8."
   ],
-  "why": "6 and 2 make 8.",
+  "why": "The parts change, but the whole stays 8. Any 2 ways are right.",
   "say": [
-   "The whole is 8.",
-   "One part is 6.",
+   "The parts change.",
+   "The whole stays 8.",
+   "5 + 3 = 8.",
    "6 + 2 = 8."
   ],
-  "answer": "The other part is 2.",
-  "keep": [{"k": "gk", "p": [["pw", "8", ["6", "?"]]]}, {"k": "line", "lo": 0, "hi": 10, "step": 1, "ring": [6], "jumps": [[6, 7, ""], [7, 8, ""]], "lab": 1}, [{"k": "line", "lo": 0, "hi": 10, "step": 1, "ring": [6, 8], "jumps": [[6, 7, "1"], [7, 8, "?"]], "lab": 1}, {"k": "gk", "p": [["eq", "6 + [?] = 8", 38]]}], {"k": "gk", "p": [["pw", "8", ["6", "2"]], ["eq", "6 + {b:2} = 8", 38]]}]
+  "answer": "For example, 5 + 3 = 8 and 6 + 2 = 8.",
+  "keep": [{"k": "gk", "p": [["cu", [[5, "r"], [3, "y"]], {"per": 11}]]}, {"k": "gk", "p": [["cu", [[5, "r"], [3, "y"]], {"per": 11}], ["eq", "{b:5} + {b:3} = 8", 38]]}, {"k": "gk", "p": [["cu", [[5, "r"], [3, "y"]], {"per": 11}], ["eq", "5 + 3 = 8", 38], ["cu", [[6, "r"], [2, "y"]], {"per": 11}], ["eq", "[?] + [?] = 8", 38]]}, {"k": "gk", "p": [["cu", [[5, "r"], [3, "y"]], {"per": 11}], ["eq", "{b:5} + {b:3} = 8", 38], ["cu", [[6, "r"], [2, "y"]], {"per": 11}], ["eq", "{b:6} + {b:2} = 8", 38]]}],
+  "pic": {"first": true, "see": []}
  },
  "exit-1": {
   "asks": {"n": 4, "2": "Is the whole more than 5?"},

@@ -1,0 +1,425 @@
+{
+ "id": "PK_Compare_length",
+ "module": "pk_compare_length",
+ "gap": "The Exit asked only for longer. I Do 2 lines up the ends, but students never did it.",
+ "new": {
+  "wedo-1": {
+   "item": "dict(OLD, prompt=\"Line up the ends. Find the longer pencil.\", svg=lengths([(\"pencil\", 200, BLU, 170), (\"pencil\", 320, RED, 0)], start=False), a=\"the red pencil. “The red pencil is longer than the blue pencil.”\")",
+   "g": {
+    "intro": "In this problem we line up the ends first.",
+    "teach": "The pencils do not start at the same place. Slide the blue pencil back. Then compare.",
+    "how": [
+     "Look at the left ends. They do not match.",
+     "Slide the blue pencil back.",
+     "Now look: the red pencil goes further."
+    ],
+    "say": "I *line up* / the ends first. | The [red] pencil / is longer.",
+    "tier": "Use 2 real pencils and the edge of a book.",
+    "watch": "Choosing blue because it goes further right. Response: “Did they start at the same place? Line them up.”",
+    "concrete": [
+     "Put 2 pencils on the table, not lined up.",
+     "Push both against a book.",
+     "Now look: which goes further?"
+    ],
+    "visual": [
+     "Draw a start line.",
+     "Draw both pencils from the line.",
+     "Compare the other ends."
+    ],
+    "words": "Do they start at the same place? What do we do first?",
+    "best": [
+     {
+      "k": "unitmeasure",
+      "mode": "length",
+      "items": [
+       {
+        "name": "blue pencil",
+        "len": 5,
+        "color": "blue"
+       },
+       {
+        "name": "red pencil",
+        "len": 8,
+        "color": "red"
+       }
+      ],
+      "unit": "cubes",
+      "units": false,
+      "aligned": false
+     },
+     {
+      "k": "matchline",
+      "a": 5,
+      "b": 8,
+      "mode": "lengths"
+     },
+     {
+      "k": "cube",
+      "towers": [
+       5,
+       8
+      ]
+     }
+    ]
+   },
+   "g3": {
+    "say": "Line up the ends first.",
+    "ask": "Do they start at the same place?",
+    "right": "The red pencil",
+    "mistake": "Picks blue: it goes further right, but it starts later."
+   },
+   "steps": {
+    "goal": "We find: the longer pencil.",
+    "steps": [
+     "Look at the left ends. Do they match?",
+     "No. Slide the blue pencil back.",
+     "Look at the other ends. Which sticks out?",
+     "So the red pencil is longer."
+    ],
+    "why": "We can only compare when both start at the same place.",
+    "say": [
+     "Line up the ends.",
+     "The red pencil sticks out.",
+     "The red pencil is longer."
+    ],
+    "answer": "The red pencil is longer than the blue pencil.",
+    "pic": {
+     "first": true,
+     "see": []
+    },
+    "keep": [
+     {
+      "k": "own",
+      "marks": [
+       [
+        "ring",
+        -2,
+        76,
+        24,
+        42
+       ],
+       [
+        "ring",
+        168,
+        12,
+        24,
+        42
+       ]
+      ],
+      "crop": [
+       -8,
+       -8,
+       402,
+       146
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "fill",
+        170,
+        12,
+        214,
+        42,
+        "w"
+       ],
+       [
+        "paint",
+        "M6 18h161l39 15l-39 15h-161Z",
+        "b",
+        1
+       ],
+       [
+        "line",
+        6,
+        4,
+        6,
+        126,
+        "o"
+       ]
+      ],
+      "crop": [
+       -8,
+       -8,
+       402,
+       146
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "fill",
+        170,
+        12,
+        214,
+        42,
+        "w"
+       ],
+       [
+        "paint",
+        "M6 18h161l39 15l-39 15h-161Z",
+        "b",
+        1
+       ],
+       [
+        "line",
+        6,
+        4,
+        6,
+        126,
+        "o"
+       ],
+       [
+        "line",
+        206,
+        8,
+        206,
+        122,
+        "r"
+       ]
+      ],
+      "crop": [
+       -8,
+       -8,
+       402,
+       146
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "fill",
+        170,
+        12,
+        214,
+        42,
+        "w"
+       ],
+       [
+        "paint",
+        "M6 18h161l39 15l-39 15h-161Z",
+        "b",
+        1
+       ],
+       [
+        "line",
+        6,
+        4,
+        6,
+        126,
+        "o"
+       ],
+       [
+        "ring",
+        -3,
+        76,
+        334,
+        42,
+        "b"
+       ]
+      ],
+      "crop": [
+       -8,
+       -8,
+       402,
+       146
+      ]
+     }
+    ]
+   },
+   "materials": "2 pencils, 1 book",
+   "draw": [
+    [
+     "ring",
+     -3,
+     76,
+     334,
+     42,
+     "r"
+    ]
+   ]
+  },
+  "exit-0": {
+   "item": "dict(OLD, prompt=\"Circle the longer one. Which one is shorter?\", a=\"the purple ribbon is circled. “The pencil is shorter than the ribbon.”\")",
+   "g": {
+    "intro": "In this problem we find the longer one and the shorter one.",
+    "teach": "Both start at the line. The one that goes further is longer.",
+    "how": [
+     "Look: both start at the line.",
+     "The ribbon goes further. Circle it.",
+     "Say: “The pencil is shorter.”"
+    ],
+    "say": "Both *start* at the line. | The [ribbon] is longer. / The [pencil] is shorter.",
+    "tier": "Use a real pencil and a long ribbon.",
+    "watch": "Circling the pencil. Response: “Look at the other ends. Which goes further?”",
+    "concrete": [
+     "Give the child a real pencil and a ribbon.",
+     "Line up the left ends on a table edge.",
+     "Find the one that goes further. Find the one that stops first."
+    ],
+    "visual": [
+     "Touch the start line.",
+     "Run a finger to the other end of each."
+    ],
+    "words": "Which goes further? Which stops first?",
+    "best": [
+     {
+      "k": "unitmeasure",
+      "mode": "length",
+      "items": [
+       {
+        "name": "orange pencil",
+        "len": 6,
+        "color": "orange"
+       },
+       {
+        "name": "purple ribbon",
+        "len": 9,
+        "color": "purple"
+       }
+      ],
+      "unit": "cubes",
+      "units": false
+     },
+     {
+      "k": "matchline",
+      "a": 6,
+      "b": 9,
+      "mode": "lengths"
+     },
+     {
+      "k": "cube",
+      "towers": [
+       6,
+       9
+      ]
+     }
+    ]
+   },
+   "g3": {
+    "say": "Look at both ends.",
+    "ask": "Which is longer? Which is shorter?",
+    "right": "The ribbon is circled. “The pencil is shorter.”",
+    "mistake": "Circles the pencil: picks the one on top."
+   },
+   "steps": {
+    "goal": "We find: which one is longer and which one is shorter.",
+    "steps": [
+     "Look. Both start at the line.",
+     "Look at the other ends. Which sticks out?",
+     "The ribbon is longer. Circle it.",
+     "So the pencil is shorter."
+    ],
+    "why": "The longer one goes further from the line. The shorter one stops first.",
+    "say": [
+     "The ribbon is longer.",
+     "The pencil is shorter."
+    ],
+    "answer": "The ribbon is longer. The pencil is shorter.",
+    "pic": {
+     "first": true,
+     "see": []
+    },
+    "keep": [
+     {
+      "k": "own",
+      "marks": [
+       [
+        "ring",
+        12,
+        2,
+        26,
+        132
+       ]
+      ],
+      "crop": [
+       -8,
+       -8,
+       380,
+       152
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "line",
+        254,
+        6,
+        254,
+        130,
+        "r"
+       ]
+      ],
+      "crop": [
+       -8,
+       -8,
+       380,
+       152
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "ring",
+        16,
+        76,
+        344,
+        48,
+        "b"
+       ]
+      ],
+      "crop": [
+       -8,
+       -8,
+       380,
+       152
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "ring",
+        16,
+        76,
+        344,
+        48,
+        "b"
+       ],
+       [
+        "ring",
+        16,
+        12,
+        244,
+        42
+       ]
+      ],
+      "crop": [
+       -8,
+       -8,
+       380,
+       152
+      ]
+     }
+    ]
+   },
+   "materials": "1 pencil, 1 ribbon",
+   "draw": [
+    [
+     "ring",
+     16,
+     76,
+     344,
+     48,
+     "r"
+    ]
+   ],
+   "line": "Circles the ribbon and says the pencil is shorter."
+  }
+ }
+}

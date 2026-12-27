@@ -111,11 +111,11 @@
   },
   {
    "n": 13,
-   "say": "Let's write 3,472 in parts, then in words.",
-   "ask": "How do we say 3,472?",
+   "say": "Say each column first. Then write what it is worth.",
+   "ask": "What is the 4 worth?",
    "look_for": {
-    "right": "3,000 + 400 + 70 + 2; three thousand, four hundred seventy-two",
-    "mistake": "Says three four seven two: reads the digits."
+    "right": "3,000 + 400 + 70 + 2",
+    "mistake": "Writes 3 + 4 + 7 + 2: writes the digits, not their values."
    }
   },
   {

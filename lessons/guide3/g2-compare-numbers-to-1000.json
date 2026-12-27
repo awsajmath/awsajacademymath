@@ -75,11 +75,11 @@
   },
   {
    "n": 9,
-   "say": "The hundreds are the same, so I compare the tens.",
-   "ask": "Which sign goes between 401 and 426?",
+   "say": "Start at the left. Same? Go to the next column.",
+   "ask": "Which column is different first?",
    "look_for": {
-    "right": "401 < 426",
-    "mistake": "Writes >: thinks the open side points to the smaller number."
+    "right": "401 < 426 · 426 > 423",
+    "mistake": "Stops at the tens for 426 and 423 and writes =."
    }
   },
   {

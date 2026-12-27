@@ -338,54 +338,6 @@
   }
  },
  "youdo-2": {
-  "goal": "We find: how many dots there are.",
-  "steps": [
-   "Look at the dots.",
-   "Touch and count the dots. How many?",
-   "So there are 5 dots. Circle 5."
-  ],
-  "why": "The last number we say tells how many.",
-  "say": [
-   "1, 2, 3, 4, 5.",
-   "5 dots."
-  ],
-  "answer": "There are 5 dots.",
-  "pic": {
-   "fp": "9swfmd",
-   "first": true,
-   "see": [],
-   "write": [
-    {"k": "own", "crop": [-8, -8, 298, 250]},
-    {"k": "own", "crop": [-8, -8, 298, 250], "marks": [["t", 110.2, 28.2, "1", "k", 26], ["t", 171.8, 28.2, "2", "k", 26], ["t", 141, 59, "3", "k", 26], ["t", 110.2, 89.8, "4", "k", 26], ["t", 171.8, 89.8, "?", "k", 26]]},
-    {"k": "own", "crop": [-8, -8, 298, 250], "marks": [["t", 110.2, 28.2, "1", "k", 26], ["t", 171.8, 28.2, "2", "k", 26], ["t", 141, 59, "3", "k", 26], ["t", 110.2, 89.8, "4", "k", 26], ["t", 171.8, 89.8, "5", "b", 32], ["path", "M114 140h54a14 14 0 0 1 14 14v68a14 14 0 0 1 -14 14h-54a14 14 0 0 1 -14 -14v-68a14 14 0 0 1 14 -14Z", "b"]]}
-   ]
-  }
- },
- "exit-0": {
-  "goal": "We find: how many apples there are.",
-  "steps": [
-   "Look at the apples.",
-   "Touch and count the apples. How many?",
-   "So there are 3 apples. Circle 3."
-  ],
-  "why": "The last number we say tells how many.",
-  "say": [
-   "1, 2, 3.",
-   "3 apples."
-  ],
-  "answer": "There are 3 apples.",
-  "pic": {
-   "fp": "13d167x",
-   "first": true,
-   "see": [],
-   "write": [
-    {"k": "own", "crop": [-8, -8, 494, 224]},
-    {"k": "own", "crop": [-8, -8, 494, 224], "marks": [["t", 113, 56, "1", "k", 36], ["t", 239, 56, "2", "k", 36], ["t", 365, 56, "?", "k", 36]]},
-    {"k": "own", "crop": [-8, -8, 494, 224], "marks": [["t", 113, 56, "1", "k", 36], ["t", 239, 56, "2", "k", 36], ["t", 365, 56, "3", "b", 42], ["path", "M259 127h42a14 14 0 0 1 14 14v54a14 14 0 0 1 -14 14h-42a14 14 0 0 1 -14 -14v-54a14 14 0 0 1 14 -14Z", "b"]]}
-   ]
-  }
- },
- "youdo-3": {
   "goal": "We find: how to show 3 counters.",
   "steps": [
    "Look at the five frame. It is empty.",
@@ -398,16 +350,40 @@
    "3 counters."
   ],
   "answer": "There are 3 counters in 3 boxes.",
-  "pic": {
-   "fp": "1b9md91",
-   "first": true,
-   "see": [],
-   "write": [
-    {"k": "own", "crop": [-8, -8, 474, 114]},
-    {"k": "own", "crop": [-8, -8, 474, 114], "marks": [["paint", "M19 49a30 30 0 1 0 60 0a30 30 0 1 0 -60 0Z", "r", 1], ["paint", "M109 49a30 30 0 1 0 60 0a30 30 0 1 0 -60 0Z", "r", 1], ["t", 49, 49, "1", "k", 34], ["t", 139, 49, "2", "k", 34], ["t", 229, 49, "?", "k", 34]]},
-    {"k": "own", "crop": [-8, -8, 474, 114], "marks": [["paint", "M19 49a30 30 0 1 0 60 0a30 30 0 1 0 -60 0Z", "r", 1], ["paint", "M109 49a30 30 0 1 0 60 0a30 30 0 1 0 -60 0Z", "r", 1], ["paint", "M199 49a30 30 0 1 0 60 0a30 30 0 1 0 -60 0Z", "r", 1], ["t", 49, 49, "1", "k", 34], ["t", 139, 49, "2", "k", 34], ["t", 229, 49, "3", "b", 40]]}
-   ]
-  }
+  "pic": {"fp": "1b9md91", "first": true, "see": [], "write": [{"k": "own", "crop": [-8, -8, 474, 114]}, {"k": "own", "crop": [-8, -8, 474, 114], "marks": [["paint", "M19 49a30 30 0 1 0 60 0a30 30 0 1 0 -60 0Z", "r", 1], ["paint", "M109 49a30 30 0 1 0 60 0a30 30 0 1 0 -60 0Z", "r", 1], ["t", 49, 49, "1", "k", 34], ["t", 139, 49, "2", "k", 34], ["t", 229, 49, "?", "k", 34]]}, {"k": "own", "crop": [-8, -8, 474, 114], "marks": [["paint", "M19 49a30 30 0 1 0 60 0a30 30 0 1 0 -60 0Z", "r", 1], ["paint", "M109 49a30 30 0 1 0 60 0a30 30 0 1 0 -60 0Z", "r", 1], ["paint", "M199 49a30 30 0 1 0 60 0a30 30 0 1 0 -60 0Z", "r", 1], ["t", 49, 49, "1", "k", 34], ["t", 139, 49, "2", "k", 34], ["t", 229, 49, "3", "b", 40]]}]}
+ },
+ "exit-0": {
+  "goal": "We show: 2 in 2 ways.",
+  "steps": [
+   "Look at the number. It is 2.",
+   "Draw counters: 1, 2. Stop.",
+   "Now use your fingers. How many?",
+   "So 2 counters and 2 fingers show 2."
+  ],
+  "why": "Counters, fingers and the number all show 2.",
+  "say": [
+   "2 counters.",
+   "2 fingers.",
+   "They show 2."
+  ],
+  "answer": "2 counters and 2 fingers both show 2.",
+  "pic": {"first": true, "see": []},
+  "keep": [{"k": "own", "marks": [["ring", -3, -3, 104, 124]], "crop": [-8, -8, 622, 134]}, {"k": "own", "marks": [["paint", "M164 59a33 33 0 1 0 66 0a33 33 0 1 0 -66 0Z", "r", 1], ["paint", "M254 59a33 33 0 1 0 66 0a33 33 0 1 0 -66 0Z", "r", 1], ["t", 197, 59, "1", "k", 30], ["t", 287, 59, "2", "k", 30]], "crop": [-8, -8, 622, 134]}, {"k": "own", "marks": [["paint", "M164 59a33 33 0 1 0 66 0a33 33 0 1 0 -66 0Z", "r", 1], ["paint", "M254 59a33 33 0 1 0 66 0a33 33 0 1 0 -66 0Z", "r", 1], ["ring", 158, 20, 168, 78]], "crop": [-8, -8, 622, 134]}, {"k": "own", "marks": [["paint", "M164 59a33 33 0 1 0 66 0a33 33 0 1 0 -66 0Z", "r", 1], ["paint", "M254 59a33 33 0 1 0 66 0a33 33 0 1 0 -66 0Z", "r", 1], ["ring", -3, -3, 104, 124, "b"]], "crop": [-8, -8, 622, 134]}]
+ },
+ "youdo-3": {
+  "goal": "We find: how many dots there are.",
+  "steps": [
+   "Look at the dots.",
+   "Touch and count the dots. How many?",
+   "So there are 5 dots. Circle 5."
+  ],
+  "why": "The last number we say tells how many.",
+  "say": [
+   "1, 2, 3, 4, 5.",
+   "5 dots."
+  ],
+  "answer": "There are 5 dots.",
+  "pic": {"fp": "9swfmd", "first": true, "see": [], "write": [{"k": "own", "crop": [-8, -8, 298, 250]}, {"k": "own", "crop": [-8, -8, 298, 250], "marks": [["t", 110.2, 28.2, "1", "k", 26], ["t", 171.8, 28.2, "2", "k", 26], ["t", 141, 59, "3", "k", 26], ["t", 110.2, 89.8, "4", "k", 26], ["t", 171.8, 89.8, "?", "k", 26]]}, {"k": "own", "crop": [-8, -8, 298, 250], "marks": [["t", 110.2, 28.2, "1", "k", 26], ["t", 171.8, 28.2, "2", "k", 26], ["t", 141, 59, "3", "k", 26], ["t", 110.2, 89.8, "4", "k", 26], ["t", 171.8, 89.8, "5", "b", 32], ["path", "M114 140h54a14 14 0 0 1 14 14v68a14 14 0 0 1 -14 14h-54a14 14 0 0 1 -14 -14v-68a14 14 0 0 1 14 -14Z", "b"]]}]}
  },
  "youdo-4": {
   "goal": "We find: the number that matches each picture.",

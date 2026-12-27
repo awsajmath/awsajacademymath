@@ -12,7 +12,7 @@
   {"n": 10, "say": "Talk to your partner about who is right and why.", "ask": "Which lunch box is a set?", "look_for": {"right": "Sara: The second lunch box: sandwich, apple, drink.", "mistake": "Nasser: does not see the ball."}},
   {"n": 11, "say": "Look inside each lunch box.", "ask": "Is this set the same as my set?", "look_for": {"right": "Yes: both have a sandwich, an apple and a drink.", "mistake": "Looks at the boxes, not the things inside."}},
   {"n": 12, "say": "Something is missing from the set.", "ask": "What is missing?", "look_for": {"right": "The apple.", "mistake": "Points to the empty space but does not name it."}},
-  {"n": 13, "say": "Make a set of red, blue and yellow buttons.", "ask": "Which colors are in your set?", "look_for": {"right": "Any red, blue and yellow button.", "mistake": "Takes 2 red buttons and no blue."}},
+  {"n": 13, "say": "Find 3 things for the lunch box.", "ask": "Do we eat or drink it?", "look_for": {"right": "The sandwich, the apple and the drink.", "mistake": "Circles the ball: does not ask if we eat it."}},
   {"n": 14, "say": "Check each color in each set.", "ask": "Which set does not match?", "look_for": {"right": "The last set: 2 red buttons, no blue.", "mistake": "Picks a set that has all 3 colors."}},
   {"n": 15, "say": "Now try this one on your own.", "ask": "Which thing is not food or drink?", "look_for": {"right": "the first lunch box", "mistake": "Picks the box with a thing that is not food."}},
   {"n": 16, "say": "Look at what is in each box.", "ask": "Which lunch box is a set?", "look_for": {"right": "The second lunch box: sandwich, apple, drink.", "mistake": "Circles the box with the car."}},

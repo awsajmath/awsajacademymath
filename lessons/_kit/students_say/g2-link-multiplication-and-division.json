@@ -26,6 +26,9 @@
   "6370d94a68": "2 rows of 6 is 12. / 1 *array* gives / 4 *related facts*. | 6 × 2 = [12]. / 12 ÷ 2 = [6]. / 12 ÷ 6 = [2].",
   "c74be796f3": "240 is 24 tens. / 24 tens ÷ 4 = 6 tens. | 240 ÷ [4] = [60]",
   "544bd98d2b": "12 ÷ 4 = 3, / so 120 ÷ 4 = 30. | 120 ÷ [4] boxes = [30] pencils",
-  "7b83f6423a": "Multiplication and division use the same *array*. | [2] × [30] = [60]"
+  "7b83f6423a": "Multiplication and division use the same *array*. | [2] × [30] = [60]",
+  "9fa26cecfc": "3 × 4 = 12, / so 3 × 4 *tens* = 12 *tens*. | 3 × 40 = [120]. / 120 ÷ 3 = [40].",
+  "bdab5d3470": "16 ÷ 4 = 4, / so 16 *tens* ÷ 4 / = 4 *tens*. | 160 ÷ 4 = [40]. / It is [False].",
+  "131810c925": "2 × 7 = 14, / so 2 × 7 *tens* / = 14 *tens*. | 2 × 70 = [140]. / 14 ÷ 2 = [7]."
  }
 }

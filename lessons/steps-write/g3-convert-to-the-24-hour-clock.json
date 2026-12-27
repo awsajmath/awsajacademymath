@@ -66,21 +66,27 @@
   "answer": "8:45 p.m. is 20:45."
  },
  "ido-2": {
-  "asks": {"n": 4, "1": "What is midnight on the 24-hour clock?"},
-  "goal": "We find: 12:41 a.m. on the 24-hour clock.",
+  "asks": {"n": 4, "1": "Midnight is 00. How do we write 12:41 a.m.?"},
+  "boxes": [
+   "00:41",
+   "12:41"
+  ],
+  "goal": "We find: 12:41 a.m. and 12:41 p.m. on the 24-hour clock.",
   "steps": [
-   "Find 12:41 a.m. on the day line. It is just after midnight.",
-   "Midnight is 00 on the 24-hour clock.",
-   "The minutes stay 41.",
-   "So 12:41 a.m. is 00:41."
+   "Find both times on the day line.",
+   "12:41 a.m. is just after midnight. Midnight is 00: 00:41.",
+   "12:41 p.m. is just after noon. The hour stays 12: 12:41.",
+   "So 12:41 a.m. is 00:41, and 12:41 p.m. is 12:41."
   ],
-  "why": "The day starts at midnight, 00:00 on the 24-hour clock.",
+  "why": "The 24-hour clock starts at midnight, 00:00. After 12 hours it is noon, 12:00.",
   "say": [
-   "12 a.m. is midnight.",
-   "Midnight is 00.",
-   "It is 00:41."
+   "12 a.m. is midnight: 00.",
+   "12 p.m. is noon: 12.",
+   "00:41 and 12:41."
   ],
-  "answer": "12:41 a.m. is 00:41."
+  "answer": "12:41 a.m. is 00:41. 12:41 p.m. is 12:41.",
+  "pic": {"first": true, "see": []},
+  "keep": [{"k": "line", "lo": 0, "hi": 24, "step": 1, "lab": [0, 12, 24], "pts": [[0.6833333333333333, "12:41 a.m.", "b"], [12.683333333333334, "12:41 p.m.", "r"]], "jumps": []}, [{"k": "line", "lo": 0, "hi": 24, "step": 1, "lab": [0, 12, 24], "pts": [[0, "midnight", "g"]], "jumps": [], "h": 170}, {"k": "gk", "p": [["row", ["dig", "12:41"], ["t", "a.m. →", "k", 36], ["dig", "00:41"], {"gap": 24}]]}], [{"k": "line", "lo": 0, "hi": 24, "step": 1, "lab": [0, 12, 24], "pts": [[12, "noon", "g"]], "jumps": [], "h": 170}, {"k": "gk", "p": [["row", ["dig", "12:41"], ["t", "p.m. →", "k", 36], ["dig", "12:41"], {"gap": 24}]]}], {"k": "tab", "head": ["", "24-hour clock"], "rows": [["12:41 a.m.", "00:41"], ["12:41 p.m.", "12:41"]]}]
  },
  "wedo-0": {
   "goal": "We find: 3:15 p.m. on the 24-hour clock.",
@@ -148,23 +154,27 @@
   }
  },
  "wedo-3": {
-  "asks": {"n": 5, "1": "What time is 1 hour after 11:30 p.m.?"},
-  "goal": "We find: the time 1 hour 15 minutes after 11:30 p.m., on the 24-hour clock.",
+  "asks": {"n": 4, "1": "Midnight is 00. How do we write 12:20 a.m.?"},
+  "boxes": [
+   "00:20",
+   "12:20"
+  ],
+  "goal": "We find: 12:20 a.m. and 12:20 p.m. on the 24-hour clock.",
   "steps": [
-   "Start at 11:30 p.m.",
-   "Jump on 1 hour to 12:30 a.m.",
-   "Jump on 15 minutes to 12:45 a.m.",
-   "It is just after midnight. On the 24-hour clock, the hour is 00.",
-   "So 1 hour 15 minutes later it is 00:45."
+   "Find both times on the day line.",
+   "12:20 a.m. is just after midnight. Midnight is 00: 00:20.",
+   "12:20 p.m. is just after noon. The hour stays 12: 12:20.",
+   "So 12:20 a.m. is 00:20, and 12:20 p.m. is 12:20."
   ],
-  "why": "From 11:30 p.m. to 12:45 a.m. is 1 hour and 15 minutes.",
+  "why": "The 24-hour clock starts at midnight, 00:00. After 12 hours it is noon, 12:00.",
   "say": [
-   "Start at 11:30 p.m.",
-   "Jump the hours first.",
-   "It ends at 12:45 a.m."
+   "12 a.m. is midnight: 00.",
+   "12 p.m. is noon: 12.",
+   "00:20 and 12:20."
   ],
-  "answer": "1 hour 15 minutes later it is 00:45.",
-  "keep": [{"k": "open", "stops": ["11:30", "", "?"], "at": [0.0, 76.9, 100.0]}, {"k": "open", "stops": ["11:30", "12:30", "?"], "at": [0.0, 76.9, 100.0], "jumps": [[0, 1, "+1 h"]]}, {"k": "open", "stops": ["11:30", "12:30", "12:45"], "at": [0.0, 76.9, 100.0], "jumps": [[0, 1, "+1 h"], [1, 2, "+15 min"]]}, {"k": "tab", "head": ["", "hours", "minutes", ""], "rows": [["12-hour", "12", "45", "a.m."], ["24-hour", "00", "?", ""]], "first": true}, {"k": "tab", "head": ["", "hours", "minutes", ""], "rows": [["12-hour", "12", "45", "a.m."], ["24-hour", "00", "45", ""]], "first": true}]
+  "answer": "12:20 a.m. is 00:20. 12:20 p.m. is 12:20.",
+  "pic": {"first": true, "see": []},
+  "keep": [{"k": "line", "lo": 0, "hi": 24, "step": 1, "lab": [0, 12, 24], "pts": [[0.3333333333333333, "12:20 a.m.", "b"], [12.333333333333334, "12:20 p.m.", "r"]], "jumps": []}, [{"k": "line", "lo": 0, "hi": 24, "step": 1, "lab": [0, 12, 24], "pts": [[0, "midnight", "g"]], "jumps": [], "h": 170}, {"k": "gk", "p": [["row", ["dig", "12:20"], ["t", "a.m. →", "k", 36], ["dig", "00:20"], {"gap": 24}]]}], [{"k": "line", "lo": 0, "hi": 24, "step": 1, "lab": [0, 12, 24], "pts": [[12, "noon", "g"]], "jumps": [], "h": 170}, {"k": "gk", "p": [["row", ["dig", "12:20"], ["t", "p.m. →", "k", 36], ["dig", "12:20"], {"gap": 24}]]}], {"k": "tab", "head": ["", "24-hour clock"], "rows": [["12:20 a.m.", "00:20"], ["12:20 p.m.", "12:20"]]}]
  },
  "youdo-0": {
   "goal": "We find: 4:00 p.m. on the 24-hour clock.",

@@ -1,0 +1,877 @@
+{
+ "id": "G5_Read_and_interpret_pie_charts",
+ "module": "g5_read_and_interpret_pie_charts",
+ "gap": "The Exit, I Do 2 and You Do 4 printed the fraction, so students did not have to read the pie chart.",
+ "new": {
+  "ido-1": {
+   "item": "dict(OLD, prompt=\"30 children chose a color. What fraction chose red? How many is that?\", svg=pie([2, 2, 1], [\"blue\", \"red\", \"green\"], div=5, r=140, shade=[\"#5fb5ee\", \"#ef7f6c\", \"#8fd18a\"]), work=AN(fr(__import__(\"defs._yb42_g5\", fromlist=[\"fbx\"]).fbx() + \" of 30 = {B}\"), \"2\", \"5\", \"12\"), a=\"2/5 of 30 = 12\")",
+   "g": {
+    "intro": "In this problem we read a fraction from a pie chart.",
+    "teach": "Red is 2 of 5 equal parts: 2/5. Then we find 2/5 of 30.",
+    "how": [
+     "Count all the parts: 5. Count red: 2. Write 2/5.",
+     "1 part: 30 ÷ 5 = 6.",
+     "2 parts: 2 × 6 = 12."
+    ],
+    "say": "5 *equal parts*. / Red is [2] parts: [2/5]. | 30 ÷ 5 = [6]. / 2 × 6 = [12].",
+    "tier": "Count the parts first: red is ___ of 5 parts. Then find 1 part.",
+    "watch": "Writing 2 for how many. Response: “2 parts. How many children in 1 part?”",
+    "concrete": [
+     "Cut a paper circle into 5 equal parts. Color 2 parts for red.",
+     "Write 6 on each part: 30 ÷ 5 = 6.",
+     "Add the 2 parts: 12."
+    ],
+    "visual": [
+     "Bar of 30 in 5 parts of 6.",
+     "Shade 2 parts: 12."
+    ],
+    "words": "How many equal parts? How many are red?",
+    "best": [
+     {
+      "k": "barmodel",
+      "mode": "share",
+      "total": 30,
+      "groups": 5,
+      "each": "?",
+      "answer": 6
+     },
+     {
+      "k": "fractionbar",
+      "den": 5,
+      "shaded": 2
+     },
+     {
+      "k": "fractioncircles",
+      "den": 5,
+      "shaded": 2
+     }
+    ]
+   },
+   "g3": {
+    "say": "First read the fraction. Then find that fraction of the total.",
+    "ask": "How many equal parts? How many are red?",
+    "right": "2/5 of 30 = 12",
+    "mistake": "Writes 1/3: counts 3 colors, not 5 equal parts."
+   },
+   "steps": {
+    "boxes": [
+     "2",
+     "5",
+     "12"
+    ],
+    "goal": "We find: the fraction for red, and how many children.",
+    "steps": [
+     "The circle has 5 equal parts. It is all 30 children.",
+     "Red is 2 of the 5 parts: 2/5.",
+     "Find 1 part: 30 ÷ 5 = 6.",
+     "So 2 parts are 2 × 6 = 12. 2/5 of 30 = 12."
+    ],
+    "why": "1 part is 6, and 2/5 is 2 parts.",
+    "say": [
+     "Red is 2 of 5 parts.",
+     "1 part is 6.",
+     "2 × 6 = 12."
+    ],
+    "answer": "2/5 of 30 = 12 children.",
+    "keep": [
+     [
+      {
+       "k": "pie",
+       "pies": [
+        {
+         "parts": [
+          [
+           1,
+           "blue",
+           "b"
+          ],
+          [
+           1,
+           "blue",
+           "b"
+          ],
+          [
+           1,
+           "red",
+           "r"
+          ],
+          [
+           1,
+           "red",
+           "r"
+          ],
+          [
+           1,
+           "green",
+           "g"
+          ]
+         ]
+        }
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "5 equal parts = 30"
+       ]
+      }
+     ],
+     [
+      {
+       "k": "pie",
+       "pies": [
+        {
+         "parts": [
+          [
+           1,
+           "blue",
+           "b"
+          ],
+          [
+           1,
+           "blue",
+           "b"
+          ],
+          [
+           1,
+           "red",
+           "r"
+          ],
+          [
+           1,
+           "red",
+           "r"
+          ],
+          [
+           1,
+           "green",
+           "g"
+          ]
+         ],
+         "ring": [
+          2,
+          3
+         ]
+        }
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "red: 2/5"
+       ]
+      }
+     ],
+     [
+      {
+       "k": "pie",
+       "pies": [
+        {
+         "parts": [
+          [
+           1,
+           "6",
+           "b"
+          ],
+          [
+           1,
+           "6",
+           "b"
+          ],
+          [
+           1,
+           "6",
+           "r"
+          ],
+          [
+           1,
+           "6",
+           "r"
+          ],
+          [
+           1,
+           "6",
+           "g"
+          ]
+         ]
+        }
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "30 ÷ 5 = 6"
+       ]
+      }
+     ],
+     [
+      {
+       "k": "pie",
+       "pies": [
+        {
+         "parts": [
+          [
+           1,
+           "",
+           "b"
+          ],
+          [
+           1,
+           "",
+           "b"
+          ],
+          [
+           1,
+           "6",
+           "r"
+          ],
+          [
+           1,
+           "6",
+           "r"
+          ],
+          [
+           1,
+           "",
+           "g"
+          ]
+         ],
+         "ring": [
+          2,
+          3
+         ]
+        }
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "2 × 6 = 12"
+       ]
+      }
+     ]
+    ],
+    "pic": {
+     "first": true,
+     "see": []
+    }
+   },
+   "materials": "1 paper circle, counters"
+  },
+  "youdo-3": {
+   "item": "dict(OLD, prompt=\"1,200 people counted the TVs at home. What fraction have 2 TVs? How many is that?\", work=AN(fr(__import__(\"defs._yb42_g5\", fromlist=[\"fbx\"]).fbx()) + fr(\"of 1,200 = {B}\"), \"3\", \"10\", \"360\"), a=\"3/10 of 1,200 = 360\")",
+   "g": {
+    "intro": "In this problem we read a fraction from a pie chart.",
+    "teach": "2 TVs is 3 of 10 equal parts: 3/10. Then we find 3/10 of 1,200.",
+    "how": [
+     "Count all the parts: 10. Count 2 TVs: 3. Write 3/10.",
+     "1 part: 1,200 ÷ 10 = 120.",
+     "3 parts: 3 × 120 = 360."
+    ],
+    "say": "10 *equal parts*. / 2 TVs is [3] parts: [3/10]. | 1,200 ÷ 10 = [120]. / 3 × 120 = [360].",
+    "tier": "Count the parts first: 2 TVs is ___ of 10 parts. Then find 1 part.",
+    "watch": "Writing 3 for how many. Response: “3 parts. How many people in 1 part?”",
+    "concrete": [
+     "Cut a paper circle into 10 equal parts. Color 3 parts for 2 TVs.",
+     "Write 120 on each part: 1,200 ÷ 10 = 120.",
+     "Add the 3 parts: 360."
+    ],
+    "visual": [
+     "Bar of 1,200 in 10 parts of 120.",
+     "Shade 3 parts: 360."
+    ],
+    "words": "How many equal parts? How many are 2 TVs?",
+    "best": [
+     {
+      "k": "barmodel",
+      "mode": "share",
+      "total": 1200,
+      "groups": 10,
+      "each": "?",
+      "answer": 120
+     },
+     {
+      "k": "fractionbar",
+      "den": 10,
+      "shaded": 3
+     },
+     {
+      "k": "fractioncircles",
+      "den": 10,
+      "shaded": 3
+     }
+    ]
+   },
+   "g3": {
+    "say": "First read the fraction. Then find that fraction of the total.",
+    "ask": "How many equal parts? How many are 2 TVs?",
+    "right": "3/10 of 1,200 = 360",
+    "mistake": "Writes 1/4: counts 4 colors, not 10 equal parts."
+   },
+   "steps": {
+    "boxes": [
+     "3",
+     "10",
+     "360"
+    ],
+    "goal": "We find: the fraction for 2 TVs, and how many people.",
+    "steps": [
+     "The circle has 10 equal parts. It is all 1,200 people.",
+     "2 TVs is 3 of the 10 parts: 3/10.",
+     "Find 1 part: 1,200 ÷ 10 = 120.",
+     "So 3 parts are 3 × 120 = 360. 3/10 of 1,200 = 360."
+    ],
+    "why": "1 part is 120, and 3/10 is 3 parts.",
+    "say": [
+     "2 TVs is 3 of 10 parts.",
+     "1 part is 120.",
+     "3 × 120 = 360."
+    ],
+    "answer": "3/10 of 1,200 = 360 people.",
+    "keep": [
+     [
+      {
+       "k": "pie",
+       "pies": [
+        {
+         "parts": [
+          [
+           1,
+           "1 TV",
+           "b"
+          ],
+          [
+           1,
+           "1 TV",
+           "b"
+          ],
+          [
+           1,
+           "2 TVs",
+           "o"
+          ],
+          [
+           1,
+           "2 TVs",
+           "o"
+          ],
+          [
+           1,
+           "2 TVs",
+           "o"
+          ],
+          [
+           1,
+           "3 TVs",
+           "g"
+          ],
+          [
+           1,
+           "3 TVs",
+           "g"
+          ],
+          [
+           1,
+           "3 TVs",
+           "g"
+          ],
+          [
+           1,
+           "3 TVs",
+           "g"
+          ],
+          [
+           1,
+           "4 TVs",
+           "y"
+          ]
+         ]
+        }
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "10 equal parts = 1,200"
+       ]
+      }
+     ],
+     [
+      {
+       "k": "pie",
+       "pies": [
+        {
+         "parts": [
+          [
+           1,
+           "1 TV",
+           "b"
+          ],
+          [
+           1,
+           "1 TV",
+           "b"
+          ],
+          [
+           1,
+           "2 TVs",
+           "o"
+          ],
+          [
+           1,
+           "2 TVs",
+           "o"
+          ],
+          [
+           1,
+           "2 TVs",
+           "o"
+          ],
+          [
+           1,
+           "3 TVs",
+           "g"
+          ],
+          [
+           1,
+           "3 TVs",
+           "g"
+          ],
+          [
+           1,
+           "3 TVs",
+           "g"
+          ],
+          [
+           1,
+           "3 TVs",
+           "g"
+          ],
+          [
+           1,
+           "4 TVs",
+           "y"
+          ]
+         ],
+         "ring": [
+          2,
+          3,
+          4
+         ]
+        }
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "2 TVs: 3/10"
+       ]
+      }
+     ],
+     [
+      {
+       "k": "pie",
+       "pies": [
+        {
+         "parts": [
+          [
+           1,
+           "120",
+           "b"
+          ],
+          [
+           1,
+           "120",
+           "b"
+          ],
+          [
+           1,
+           "120",
+           "o"
+          ],
+          [
+           1,
+           "120",
+           "o"
+          ],
+          [
+           1,
+           "120",
+           "o"
+          ],
+          [
+           1,
+           "120",
+           "g"
+          ],
+          [
+           1,
+           "120",
+           "g"
+          ],
+          [
+           1,
+           "120",
+           "g"
+          ],
+          [
+           1,
+           "120",
+           "g"
+          ],
+          [
+           1,
+           "120",
+           "y"
+          ]
+         ]
+        }
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "1,200 ÷ 10 = 120"
+       ]
+      }
+     ],
+     [
+      {
+       "k": "pie",
+       "pies": [
+        {
+         "parts": [
+          [
+           1,
+           "",
+           "b"
+          ],
+          [
+           1,
+           "",
+           "b"
+          ],
+          [
+           1,
+           "120",
+           "o"
+          ],
+          [
+           1,
+           "120",
+           "o"
+          ],
+          [
+           1,
+           "120",
+           "o"
+          ],
+          [
+           1,
+           "",
+           "g"
+          ],
+          [
+           1,
+           "",
+           "g"
+          ],
+          [
+           1,
+           "",
+           "g"
+          ],
+          [
+           1,
+           "",
+           "g"
+          ],
+          [
+           1,
+           "",
+           "y"
+          ]
+         ],
+         "ring": [
+          2,
+          3,
+          4
+         ]
+        }
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "3 × 120 = 360"
+       ]
+      }
+     ]
+    ],
+    "pic": {
+     "first": true,
+     "see": []
+    }
+   },
+   "materials": "1 paper circle, counters"
+  },
+  "exit-0": {
+   "item": "dict(OLD, prompt=\"100 children counted the TVs at home. What fraction have 1 TV? How many children is that?\", work=AN(fr(__import__(\"defs._yb42_g5\", fromlist=[\"fbx\"]).fbx() + \" of 100 = {B}\"), \"3\", \"5\", \"60\"), a=\"3/5 of 100 = 60\")",
+   "g": {
+    "intro": "In this problem we read a fraction from a pie chart.",
+    "teach": "1 TV is 3 of 5 equal parts: 3/5. Then we find 3/5 of 100.",
+    "how": [
+     "Count all the parts: 5. Count 1 TV: 3. Write 3/5.",
+     "1 part: 100 ÷ 5 = 20.",
+     "3 parts: 3 × 20 = 60."
+    ],
+    "say": "5 *equal parts*. / 1 TV is [3] parts: [3/5]. | 100 ÷ 5 = [20]. / 3 × 20 = [60].",
+    "tier": "Count the parts first: 1 TV is ___ of 5 parts. Then find 1 part.",
+    "watch": "Writing 3 for how many. Response: “3 parts. How many children in 1 part?”",
+    "concrete": [
+     "Cut a paper circle into 5 equal parts. Color 3 parts for 1 TV.",
+     "Write 20 on each part: 100 ÷ 5 = 20.",
+     "Add the 3 parts: 60."
+    ],
+    "visual": [
+     "Bar of 100 in 5 parts of 20.",
+     "Shade 3 parts: 60."
+    ],
+    "words": "How many equal parts? How many are 1 TV?",
+    "best": [
+     {
+      "k": "barmodel",
+      "mode": "share",
+      "total": 100,
+      "groups": 5,
+      "each": "?",
+      "answer": 20
+     },
+     {
+      "k": "fractionbar",
+      "den": 5,
+      "shaded": 3
+     },
+     {
+      "k": "fractioncircles",
+      "den": 5,
+      "shaded": 3
+     }
+    ]
+   },
+   "g3": {
+    "say": "First read the fraction. Then find that fraction of the total.",
+    "ask": "How many equal parts? How many are 1 TV?",
+    "right": "3/5 of 100 = 60",
+    "mistake": "Writes 1/3: counts 3 colors, not 5 equal parts."
+   },
+   "steps": {
+    "boxes": [
+     "3",
+     "5",
+     "60"
+    ],
+    "goal": "We find: the fraction for 1 TV, and how many children.",
+    "steps": [
+     "The circle has 5 equal parts. It is all 100 children.",
+     "1 TV is 3 of the 5 parts: 3/5.",
+     "Find 1 part: 100 ÷ 5 = 20.",
+     "So 3 parts are 3 × 20 = 60. 3/5 of 100 = 60."
+    ],
+    "why": "1 part is 20, and 3/5 is 3 parts.",
+    "say": [
+     "1 TV is 3 of 5 parts.",
+     "1 part is 20.",
+     "3 × 20 = 60."
+    ],
+    "answer": "3/5 of 100 = 60 children.",
+    "keep": [
+     [
+      {
+       "k": "pie",
+       "pies": [
+        {
+         "parts": [
+          [
+           1,
+           "1 TV",
+           "b"
+          ],
+          [
+           1,
+           "1 TV",
+           "b"
+          ],
+          [
+           1,
+           "1 TV",
+           "b"
+          ],
+          [
+           1,
+           "2 TVs",
+           "o"
+          ],
+          [
+           1,
+           "0 TVs",
+           "g"
+          ]
+         ]
+        }
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "5 equal parts = 100"
+       ]
+      }
+     ],
+     [
+      {
+       "k": "pie",
+       "pies": [
+        {
+         "parts": [
+          [
+           1,
+           "1 TV",
+           "b"
+          ],
+          [
+           1,
+           "1 TV",
+           "b"
+          ],
+          [
+           1,
+           "1 TV",
+           "b"
+          ],
+          [
+           1,
+           "2 TVs",
+           "o"
+          ],
+          [
+           1,
+           "0 TVs",
+           "g"
+          ]
+         ],
+         "ring": [
+          0,
+          1,
+          2
+         ]
+        }
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "1 TV: 3/5"
+       ]
+      }
+     ],
+     [
+      {
+       "k": "pie",
+       "pies": [
+        {
+         "parts": [
+          [
+           1,
+           "20",
+           "b"
+          ],
+          [
+           1,
+           "20",
+           "b"
+          ],
+          [
+           1,
+           "20",
+           "b"
+          ],
+          [
+           1,
+           "20",
+           "o"
+          ],
+          [
+           1,
+           "20",
+           "g"
+          ]
+         ]
+        }
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "100 ÷ 5 = 20"
+       ]
+      }
+     ],
+     [
+      {
+       "k": "pie",
+       "pies": [
+        {
+         "parts": [
+          [
+           1,
+           "20",
+           "b"
+          ],
+          [
+           1,
+           "20",
+           "b"
+          ],
+          [
+           1,
+           "20",
+           "b"
+          ],
+          [
+           1,
+           "",
+           "o"
+          ],
+          [
+           1,
+           "",
+           "g"
+          ]
+         ],
+         "ring": [
+          0,
+          1,
+          2
+         ]
+        }
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "3 × 20 = 60"
+       ]
+      }
+     ]
+    ],
+    "pic": {
+     "first": true,
+     "see": []
+    }
+   },
+   "materials": "1 paper circle, counters",
+   "line": "3/5 of 100 = 60. Shows: reads the fraction, then finds it."
+  }
+ }
+}

@@ -97,20 +97,22 @@
   "answer": "The long hand points to 9. The short hand is nearly at 6."
  },
  "wedo-1": {
-  "asks": {"n": 3, "1": "Which hour has the short hand gone past?"},
+  "asks": {"n": 3, "1": "The short hand is between 7 and 8. Which hour is next?"},
   "goal": "We find: what time the clock shows.",
   "steps": [
-   "The long hand points to 3. It has gone a quarter of the way around: quarter past.",
-   "The short hand is between 8 and 9. It has gone past 8.",
-   "So the time is quarter past 8."
+   "The long hand is on 9. A quarter to go: quarter to.",
+   "The short hand is between 7 and 8. The next hour is 8.",
+   "So the time is quarter to 8."
   ],
-  "why": "A quarter of the way around is 15 minutes, so it is 15 minutes past 8.",
+  "why": "It is 15 minutes before 8 o’clock.",
   "say": [
-   "The long hand is on 3.",
-   "That means quarter past.",
-   "It is quarter past 8."
+   "The long hand is on 9.",
+   "That means quarter to.",
+   "It is quarter to 8."
   ],
-  "answer": "The time is quarter past 8."
+  "answer": "The time is quarter to 8.",
+  "keep": [{"k": "own", "marks": [["path", "M100 9A91 91 0 0 0 9 100", "y"]]}, {"k": "own", "marks": [["path", "M100 9A91 91 0 0 0 9 100", "y"], ["ring", 24, 114, 38, 38, "r"]]}, [{"k": "own", "marks": [["path", "M100 9A91 91 0 0 0 9 100", "y"]], "h": 260}, {"k": "gk", "p": [["eq", "quarter to {b:8}", 38]]}]],
+  "pic": {"first": true, "see": []}
  },
  "wedo-2": {
   "asks": {"n": 3, "2": "Which number does the long hand point to at quarter past?"},
@@ -194,22 +196,22 @@
   "answer": "The long hand points to 9. The short hand is nearly at 9."
  },
  "exit-0": {
-  "asks": {"n": 3, "1": "At quarter past, is the short hand still on the hour?"},
-  "goal": "We find: where the hands go for quarter past 12.",
+  "asks": {"n": 4, "3": "Is it 3 o’clock yet at quarter to 3?"},
+  "goal": "We find: the time on clock A, and the hands for clock B.",
   "steps": [
-   "Quarter past: the long hand goes a quarter of the way around from 12.",
-   "The short hand has gone past the hour. It is between the hour and the next number.",
-   "So draw both hands: the long hand points to 3, and the short hand is between 12 and 1."
+   "A: the long hand is on 3. That is quarter past.",
+   "The short hand is just past 10. So it is quarter past 10.",
+   "B: quarter to. Draw the long hand to 9.",
+   "It is not 3 yet. So draw the short hand between 2 and 3, nearly at 3."
   ],
-  "why": "Quarter past is 15 minutes past the hour.",
+  "why": "Quarter past is after the hour. Quarter to is before the hour.",
   "say": [
-   "The long hand shows the minutes.",
-   "The short hand shows the hour.",
-   "Draw quarter past 12."
+   "Long hand on 3: quarter past 10.",
+   "Long hand on 9: quarter to 3."
   ],
-  "answer": "The long hand points to 3. The short hand is between 12 and 1.",
-  "note": "Exit key is empty on the card; the time 12:15 is read from the card’s clock.",
-  "keep": [{"k": "own", "marks": [["path", "M124.0 13.0A91 91 0 0 1 215.0 104.0", "y"], ["line", 124, 104, 187.9, 104.0, "r"]]}, {"k": "own", "marks": [["ring", 110, 14, 64, 40], ["line", 124, 104, 129.9, 59.3, "b"], ["line", 124, 104, 187.9, 104.0, "r"]]}, {"k": "own", "marks": [["line", 124, 104, 129.9, 59.3, "b"], ["line", 124, 104, 187.9, 104.0, "r"]]}]
+  "answer": "A shows quarter past 10. On B the long hand is on 9 and the short hand is nearly at 3.",
+  "keep": [{"k": "own", "marks": [["path", "M104 9A91 91 0 0 1 195 100", "y"]]}, [{"k": "own", "marks": [["path", "M104 9A91 91 0 0 1 195 100", "y"], ["ring", 12, 42, 40, 36, "r"]]}, {"k": "gk", "p": [["eq", "quarter past {b:10}", 36]]}], {"k": "own", "marks": [["line", 344, 100, 282, 100, "r"]]}, {"k": "own", "marks": [["line", 344, 100, 282, 100, "r"], ["line", 344, 100, 383.7, 94.8, "b"]]}],
+  "pic": {"first": true, "see": []}
  },
  "youdo-2": {
   "asks": {"n": 5, "1": "Which hour is the short hand going to?"},

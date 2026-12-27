@@ -1,0 +1,434 @@
+{
+ "id": "K_Fewer_more_same",
+ "module": "k_fewer_more_same",
+ "gap": "The Exit asked only for fewer, in boxes that no I Do shows. Now students choose fewer, more or same. Every word problem had the answer fewer.",
+ "new": {
+  "exit-0": {
+   "item": "dict(wide=True, prompt=\"Jassim has 9 cubes. Maha has 7 cubes. Circle the word.\", svg=kcompare([(\"Jassim\", 9), (\"Maha\", 7)], s=46), work=fr(\"Jassim has ...\") + FMS, a=\"more\")",
+   "g": {
+    "intro": "In this problem we say if Jassim has fewer, more or the same.",
+    "teach": "Match the cubes. Jassim has 2 extra, so Jassim has more.",
+    "how": [
+     "Match each cube.",
+     "Find the row with extra: Jassim.",
+     "Circle more."
+    ],
+    "say": "Jassim has 2 *extra*. | Jassim has [more]. / Maha has fewer.",
+    "tier": "3 cubes and 1 cube first. Who has more?",
+    "watch": "Circling fewer. Response: “Look at Jassim. Does Jassim have extra?”",
+    "concrete": [
+     "Make a row of 9 cubes for Jassim.",
+     "Make a row of 7 under it for Maha.",
+     "Match the cubes. Find the extra."
+    ],
+    "visual": [
+     "Point to the 2 rows on the slide.",
+     "Match each cube with a finger.",
+     "Point to the 2 extra cubes."
+    ],
+    "words": "Who has extra cubes?",
+    "best": [
+     {
+      "k": "matchline",
+      "a": 9,
+      "b": 7,
+      "kind_a": "cube",
+      "kind_b": "cube",
+      "mode": "objects"
+     },
+     {
+      "k": "cube",
+      "towers": [
+       9,
+       7
+      ]
+     },
+     {
+      "k": "compare",
+      "a": 9,
+      "b": 7
+     }
+    ]
+   },
+   "g3": {
+    "say": "Show me what you learned today.",
+    "ask": "Does Jassim have fewer, more or the same?",
+    "right": "more",
+    "mistake": "Circles fewer: answers for Maha."
+   },
+   "steps": {
+    "goal": "We decide: does Jassim have fewer, more or the same?",
+    "steps": [
+     "Match each cube with a partner.",
+     "Jassim has 2 extra cubes.",
+     "So Jassim has more."
+    ],
+    "why": "The row with extra cubes has more.",
+    "say": [
+     "Jassim has 2 extra.",
+     "Jassim has more.",
+     "Maha has fewer."
+    ],
+    "answer": "Jassim has more.",
+    "keep": [
+     {
+      "k": "own",
+      "marks": [
+       [
+        "line",
+        158.6,
+        56,
+        158.6,
+        86,
+        "b"
+       ],
+       [
+        "line",
+        214.6,
+        56,
+        214.6,
+        86,
+        "b"
+       ],
+       [
+        "line",
+        270.6,
+        56,
+        270.6,
+        86,
+        "b"
+       ],
+       [
+        "line",
+        326.6,
+        56,
+        326.6,
+        86,
+        "b"
+       ],
+       [
+        "line",
+        382.6,
+        56,
+        382.6,
+        86,
+        "b"
+       ],
+       [
+        "line",
+        438.6,
+        56,
+        438.6,
+        86,
+        "b"
+       ],
+       [
+        "line",
+        494.6,
+        56,
+        494.6,
+        86,
+        "b"
+       ]
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "line",
+        158.6,
+        56,
+        158.6,
+        86,
+        "b"
+       ],
+       [
+        "line",
+        214.6,
+        56,
+        214.6,
+        86,
+        "b"
+       ],
+       [
+        "line",
+        270.6,
+        56,
+        270.6,
+        86,
+        "b"
+       ],
+       [
+        "line",
+        326.6,
+        56,
+        326.6,
+        86,
+        "b"
+       ],
+       [
+        "line",
+        382.6,
+        56,
+        382.6,
+        86,
+        "b"
+       ],
+       [
+        "line",
+        438.6,
+        56,
+        438.6,
+        86,
+        "b"
+       ],
+       [
+        "line",
+        494.6,
+        56,
+        494.6,
+        86,
+        "b"
+       ],
+       [
+        "ring",
+        526,
+        5,
+        110,
+        56
+       ]
+      ]
+     },
+     [
+      {
+       "k": "own",
+       "marks": [
+        [
+         "ring",
+         526,
+         5,
+         110,
+         56
+        ]
+       ],
+       "h": 200
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "opt",
+         [
+          "fewer",
+          [
+           "more",
+           "now"
+          ],
+          "same"
+         ],
+         {
+          "per": 3
+         }
+        ]
+       ]
+      }
+     ]
+    ]
+   },
+   "line": "Circles more: matches the 2 rows and finds the extra.",
+   "materials": "16 cubes",
+   "pick": [
+    1
+   ]
+  },
+  "youdo-1": {
+   "item": "dict(OLD, work=fr(\"Khalid has ...\") + choices([\"fewer\", \"more\"]), a=\"more\")",
+   "g": {
+    "intro": "In this problem we say what Khalid has.",
+    "teach": "Khalid has 3 extra cubes, so Khalid has more.",
+    "how": [
+     "Match each cube.",
+     "Find the row with extra: Khalid.",
+     "Circle more."
+    ],
+    "say": "Khalid has 3 *extra*. | Khalid has [more]. / Mona has fewer.",
+    "tier": "2 cubes and 1 cube first. Who has extra?",
+    "watch": "Circling fewer. Response: “Who has extra?”",
+    "concrete": [
+     "Make a row of 4 cubes for Mona.",
+     "Make a row of 7 under it for Khalid.",
+     "Match the cubes. Find the extra."
+    ],
+    "visual": [
+     "Point to the 2 rows on the slide.",
+     "Match each cube with a finger.",
+     "Point to the 3 extra cubes."
+    ],
+    "words": "Look at Khalid. Does Khalid have extra?",
+    "best": [
+     {
+      "k": "matchline",
+      "a": 4,
+      "b": 7,
+      "kind_a": "cube",
+      "kind_b": "cube",
+      "mode": "objects"
+     },
+     {
+      "k": "cube",
+      "towers": [
+       4,
+       7
+      ]
+     },
+     {
+      "k": "compare",
+      "a": 4,
+      "b": 7
+     }
+    ]
+   },
+   "g3": {
+    "say": "Match the cubes.",
+    "ask": "Who has extra cubes?",
+    "right": "more",
+    "mistake": "Circles fewer: answers for Mona."
+   },
+   "steps": {
+    "goal": "We decide: does Khalid have fewer or more?",
+    "steps": [
+     "Match each cube with a partner.",
+     "Khalid has 3 extra cubes.",
+     "So Khalid has more."
+    ],
+    "why": "The row with extra cubes has more.",
+    "say": [
+     "Khalid has 3 extra.",
+     "Khalid has more."
+    ],
+    "answer": "Khalid has more.",
+    "keep": [
+     {
+      "k": "own",
+      "marks": [
+       [
+        "line",
+        159.6,
+        56,
+        159.6,
+        90,
+        "b"
+       ],
+       [
+        "line",
+        217.6,
+        56,
+        217.6,
+        90,
+        "b"
+       ],
+       [
+        "line",
+        275.6,
+        56,
+        275.6,
+        90,
+        "b"
+       ],
+       [
+        "line",
+        333.6,
+        56,
+        333.6,
+        90,
+        "b"
+       ]
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "line",
+        159.6,
+        56,
+        159.6,
+        90,
+        "b"
+       ],
+       [
+        "line",
+        217.6,
+        56,
+        217.6,
+        90,
+        "b"
+       ],
+       [
+        "line",
+        275.6,
+        56,
+        275.6,
+        90,
+        "b"
+       ],
+       [
+        "line",
+        333.6,
+        56,
+        333.6,
+        90,
+        "b"
+       ],
+       [
+        "ring",
+        365,
+        84,
+        172,
+        56
+       ]
+      ]
+     },
+     [
+      {
+       "k": "own",
+       "marks": [
+        [
+         "ring",
+         365,
+         84,
+         172,
+         56
+        ]
+       ],
+       "h": 200
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "opt",
+         [
+          "fewer",
+          [
+           "more",
+           "now"
+          ]
+         ],
+         {
+          "per": 2
+         }
+        ]
+       ]
+      }
+     ]
+    ]
+   },
+   "materials": "11 cubes",
+   "pick": [
+    1
+   ]
+  }
+ }
+}

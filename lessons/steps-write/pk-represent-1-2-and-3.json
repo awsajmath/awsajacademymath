@@ -176,20 +176,22 @@
   }
  },
  "ido-1": {
-  "goal": "We find: how many counters to put on the five frame.",
+  "goal": "We find: 2 ways to show 2.",
   "steps": [
-   "Look at the claps.",
-   "Count the claps. How many?",
-   "So put 2 counters on the frame."
+   "Look at the five frame and the plate.",
+   "Put 2 counters. Count: 1, 2.",
+   "Now draw 2 apples. Count: 1, 2.",
+   "So 2 counters and 2 apples both show 2."
   ],
-  "why": "We put 1 counter for each clap.",
+  "why": "We can show the same number with counters or with apples.",
   "say": [
-   "Clap, clap.",
-   "2 claps.",
-   "2 counters."
+   "2 counters.",
+   "2 apples.",
+   "Both are 2."
   ],
-  "answer": "There are 2 claps, so we put 2 counters on the five frame.",
-  "pic": {"fp": "adyubv", "first": true, "see": [], "write": [{"k": "own", "crop": [-6, -6, 654, 164]}, {"k": "own", "crop": [-6, -6, 654, 164], "marks": [["t", 54, 131, "1", "k", 34], ["t", 170, 131, "? ", "o", 34]]}, {"k": "own", "crop": [-6, -6, 654, 164], "marks": [["t", 54, 131, "1", "k", 34], ["t", 170, 131, "2", "b", 42], ["paint", "M297 54a26 26 0 1 0 52 0a26 26 0 1 0 -52 0Z", "r", 1], ["paint", "M367 54a26 26 0 1 0 52 0a26 26 0 1 0 -52 0Z", "r", 1]]}]}
+  "answer": "2 counters and 2 apples. Both show 2.",
+  "keep": [{"k": "own", "marks": []}, {"k": "own", "marks": [["paint", "M16,99a30,30 0 1,0 60,0a30,30 0 1,0 -60,0Z", "r", 1], ["paint", "M100,99a30,30 0 1,0 60,0a30,30 0 1,0 -60,0Z", "r", 1], ["t", 46, 161.0, "1", "b", 30], ["t", 130, 161.0, "2", "b", 30]]}, {"k": "own", "marks": [["paint", "M16,99a30,30 0 1,0 60,0a30,30 0 1,0 -60,0Z", "r", 1], ["paint", "M100,99a30,30 0 1,0 60,0a30,30 0 1,0 -60,0Z", "r", 1], ["path", "M545.0 81.0Q547.0 67.0 555.0 63.0", "g"], ["paint", "M524,99a21,21 0 1,0 42,0a21,21 0 1,0 -42,0Z", "r", 1], ["path", "M609.0 81.0Q611.0 67.0 619.0 63.0", "g"], ["paint", "M588,99a21,21 0 1,0 42,0a21,21 0 1,0 -42,0Z", "r", 1]]}, {"k": "own", "marks": [["paint", "M16,99a30,30 0 1,0 60,0a30,30 0 1,0 -60,0Z", "r", 1], ["paint", "M100,99a30,30 0 1,0 60,0a30,30 0 1,0 -60,0Z", "r", 1], ["t", 46, 161.0, "1", "b", 30], ["t", 130, 161.0, "2", "b", 30], ["path", "M545.0 81.0Q547.0 67.0 555.0 63.0", "g"], ["paint", "M524,99a21,21 0 1,0 42,0a21,21 0 1,0 -42,0Z", "r", 1], ["path", "M609.0 81.0Q611.0 67.0 619.0 63.0", "g"], ["paint", "M588,99a21,21 0 1,0 42,0a21,21 0 1,0 -42,0Z", "r", 1]]}],
+  "pic": {"first": true, "see": []}
  },
  "wedo-0": {
   "goal": "We find: how many plates there are.",
@@ -241,29 +243,22 @@
   }
  },
  "wedo-2": {
-  "goal": "We find: how many spoons there are.",
+  "goal": "We find: 2 ways to show 1.",
   "steps": [
-   "Look at the spoons.",
-   "Touch each spoon. Count. How many?",
-   "So there are 3 spoons."
+   "Look at the five frame and the plate.",
+   "Put 1 counter. Count: 1.",
+   "Now draw 1 apple. Count: 1.",
+   "So 1 counter and 1 apple both show 1."
   ],
-  "why": "The last number we say tells how many.",
+  "why": "We can show the same number with counters or with apples.",
   "say": [
-   "Touch and count.",
-   "1, 2, 3.",
-   "3 spoons in all."
+   "1 counter.",
+   "1 apple.",
+   "Both are 1."
   ],
-  "answer": "There are 3 spoons in all.",
-  "pic": {
-   "fp": "q26n3n",
-   "first": true,
-   "see": [],
-   "write": [
-    {"k": "own", "crop": [-6, -6, 430, 146]},
-    {"k": "own", "crop": [-6, -6, 430, 146], "marks": [["t", 42, 126, "1", "k", 34], ["t", 192, 126, "2", "k", 34], ["t", 342, 126, "?", "k", 34]]},
-    {"k": "own", "crop": [-6, -6, 430, 146], "marks": [["t", 42, 126, "1", "k", 34], ["t", 192, 126, "2", "k", 34], ["t", 342, 126, "3", "b", 42]]}
-   ]
-  }
+  "answer": "1 counter and 1 apple. Both show 1.",
+  "keep": [{"k": "own", "marks": []}, {"k": "own", "marks": [["paint", "M16,99a30,30 0 1,0 60,0a30,30 0 1,0 -60,0Z", "r", 1], ["t", 46, 161.0, "1", "b", 30]]}, {"k": "own", "marks": [["paint", "M16,99a30,30 0 1,0 60,0a30,30 0 1,0 -60,0Z", "r", 1], ["path", "M577.0 81.0Q579.0 67.0 587.0 63.0", "g"], ["paint", "M556,99a21,21 0 1,0 42,0a21,21 0 1,0 -42,0Z", "r", 1]]}, {"k": "own", "marks": [["paint", "M16,99a30,30 0 1,0 60,0a30,30 0 1,0 -60,0Z", "r", 1], ["t", 46, 161.0, "1", "b", 30], ["path", "M577.0 81.0Q579.0 67.0 587.0 63.0", "g"], ["paint", "M556,99a21,21 0 1,0 42,0a21,21 0 1,0 -42,0Z", "r", 1], ["t", 577, 150, "1", "b", 30]]}],
+  "pic": {"first": true, "see": []}
  },
  "wedo-3": {
   "goal": "We find: how many candles go on the cake.",
@@ -381,30 +376,22 @@
   }
  },
  "exit-0": {
-  "asks": {"n": 3, "2": "How many boxes are full now?"},
-  "goal": "We find: how to show 3 on the five frame.",
+  "goal": "We find: 2 ways to show 3.",
   "steps": [
-   "Look at the five frame.",
-   "Put counters in the boxes. Count.",
-   "So 3 counters are on the frame."
+   "Look at the five frame and the plate.",
+   "Put 3 counters. Count: 1, 2, 3.",
+   "Now draw 3 apples. Count: 1, 2, 3.",
+   "So 3 counters and 3 apples both show 3."
   ],
-  "why": "We put 1 counter in each box and stop at 3.",
+  "why": "We can show the same number with counters or with apples.",
   "say": [
-   "1, 2, 3.",
-   "Stop at 3.",
-   "3 counters."
+   "3 counters.",
+   "3 apples.",
+   "Both are 3."
   ],
-  "answer": "There are 3 counters on the five frame.",
-  "pic": {
-   "fp": "1gmuhfb",
-   "first": true,
-   "see": [],
-   "write": [
-    {"k": "own", "crop": [-6, -6, 520, 150]},
-    {"k": "own", "crop": [-6, -6, 520, 150], "marks": [["paint", "M20 54a34 34 0 1 0 68 0a34 34 0 1 0 -68 0Z", "r", 1], ["paint", "M120 54a34 34 0 1 0 68 0a34 34 0 1 0 -68 0Z", "r", 1], ["t", 54, 132, "1", "k", 34], ["t", 154, 132, "2", "k", 34], ["t", 254, 132, "?", "k", 34]]},
-    {"k": "own", "crop": [-6, -6, 520, 150], "marks": [["paint", "M20 54a34 34 0 1 0 68 0a34 34 0 1 0 -68 0Z", "r", 1], ["paint", "M120 54a34 34 0 1 0 68 0a34 34 0 1 0 -68 0Z", "r", 1], ["paint", "M220 54a34 34 0 1 0 68 0a34 34 0 1 0 -68 0Z", "r", 1], ["t", 54, 132, "1", "k", 34], ["t", 154, 132, "2", "k", 34], ["t", 254, 132, "3", "b", 42]]}
-   ]
-  }
+  "answer": "3 counters and 3 apples. Both show 3.",
+  "keep": [{"k": "own", "marks": []}, {"k": "own", "marks": [["paint", "M16,99a30,30 0 1,0 60,0a30,30 0 1,0 -60,0Z", "r", 1], ["paint", "M100,99a30,30 0 1,0 60,0a30,30 0 1,0 -60,0Z", "r", 1], ["paint", "M184,99a30,30 0 1,0 60,0a30,30 0 1,0 -60,0Z", "r", 1], ["t", 46, 161.0, "1", "b", 30], ["t", 130, 161.0, "2", "b", 30], ["t", 214, 161.0, "3", "b", 30]]}, {"k": "own", "marks": [["paint", "M16,99a30,30 0 1,0 60,0a30,30 0 1,0 -60,0Z", "r", 1], ["paint", "M100,99a30,30 0 1,0 60,0a30,30 0 1,0 -60,0Z", "r", 1], ["paint", "M184,99a30,30 0 1,0 60,0a30,30 0 1,0 -60,0Z", "r", 1], ["path", "M577.0 47.0Q579.0 33.0 587.0 29.0", "g"], ["paint", "M556,65a21,21 0 1,0 42,0a21,21 0 1,0 -42,0Z", "r", 1], ["path", "M543.0 109.0Q545.0 95.0 553.0 91.0", "g"], ["paint", "M522,127a21,21 0 1,0 42,0a21,21 0 1,0 -42,0Z", "r", 1], ["path", "M611.0 109.0Q613.0 95.0 621.0 91.0", "g"], ["paint", "M590,127a21,21 0 1,0 42,0a21,21 0 1,0 -42,0Z", "r", 1]]}, {"k": "own", "marks": [["paint", "M16,99a30,30 0 1,0 60,0a30,30 0 1,0 -60,0Z", "r", 1], ["paint", "M100,99a30,30 0 1,0 60,0a30,30 0 1,0 -60,0Z", "r", 1], ["paint", "M184,99a30,30 0 1,0 60,0a30,30 0 1,0 -60,0Z", "r", 1], ["t", 46, 161.0, "1", "b", 30], ["t", 130, 161.0, "2", "b", 30], ["t", 214, 161.0, "3", "b", 30], ["path", "M577.0 47.0Q579.0 33.0 587.0 29.0", "g"], ["paint", "M556,65a21,21 0 1,0 42,0a21,21 0 1,0 -42,0Z", "r", 1], ["path", "M543.0 109.0Q545.0 95.0 553.0 91.0", "g"], ["paint", "M522,127a21,21 0 1,0 42,0a21,21 0 1,0 -42,0Z", "r", 1], ["path", "M611.0 109.0Q613.0 95.0 621.0 91.0", "g"], ["paint", "M590,127a21,21 0 1,0 42,0a21,21 0 1,0 -42,0Z", "r", 1]]}],
+  "pic": {"first": true, "see": []}
  },
  "youdo-3": {
   "asks": {"n": 3, "1": "Where does the candle go?"},

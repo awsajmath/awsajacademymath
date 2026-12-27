@@ -1,0 +1,273 @@
+{
+ "id": "K_Fact_families_the_eight_facts",
+ "module": "k_fact_families_the_eight_facts",
+ "gap": "The Exit asked 2 subtract facts only. The goal is add facts and subtract facts, also with = first.",
+ "new": {
+  "exit-0": {
+   "item": "dict(wide=True, prompt=\"Finish the 4 facts.\", svg=labels_only(pw(7, [2, 5], r=34, fs=30)), work=AN(TC(ad(2, 5) + ad(5, None, 7, eq_first=True), sb(7, 2) + sb(7, 5, eq_first=True)), \"7\", \"5\", \"2\", \"2\"), a=f\"2 + 5 = 7, 7 = 5 + 2, 7 {M} 2 = 5, 2 = 7 {M} 5\")",
+   "g": {
+    "intro": "In this problem we write 2 add facts and 2 subtract facts.",
+    "teach": "2 and 5 are the parts. 7 is the whole. Add: part and part make the whole. Subtract: the whole goes first.",
+    "how": [
+     "Point to the whole: 7.",
+     "Add the parts: 2 + 5 = 7, 7 = 5 + 2.",
+     "Take away 2: 7 − 2 = 5.",
+     "Take away 5: 2 = 7 − 5."
+    ],
+    "say": "2 and 5 are *parts*. / 7 is the *whole*. | 2 + 5 = [7]. / 7 − 2 = [5].",
+    "tier": "Do the 2 add facts first. Then the 2 subtract facts.",
+    "watch": "Writing 9 for 7 − 2 (adds). Response: “Look at the sign. Take 2 away from 7.”",
+    "concrete": [
+     "Put 2 red and 5 yellow counters on a part-whole mat.",
+     "Push them together: 7. Say the add facts.",
+     "Take 1 part away. Say what is left."
+    ],
+    "visual": [
+     "Draw the model: 7 on top, 2 and 5 below.",
+     "Cover the 2. What is left? 5.",
+     "Cover the 5. What is left? 2."
+    ],
+    "words": "Which number is the whole? Which are the parts?",
+    "best": [
+     {
+      "k": "partwhole",
+      "whole": 7,
+      "parts": [
+       2,
+       5
+      ]
+     },
+     {
+      "k": "factfamily",
+      "whole": 7,
+      "parts": [
+       2,
+       5
+      ],
+      "facts": 8
+     },
+     {
+      "k": "tenframe",
+      "count": 2,
+      "count2": 5
+     }
+    ]
+   },
+   "g3": {
+    "say": "Show me what you learned today.",
+    "ask": "What is the whole? What are the parts?",
+    "right": "2 + 5 = 7, 7 = 5 + 2, 7 − 2 = 5, 2 = 7 − 5",
+    "mistake": "Writes 9 for 7 − 2: adds instead of takes away."
+   },
+   "steps": {
+    "goal": "We find: 4 facts for 2, 5 and 7.",
+    "steps": [
+     "7 is the whole. 2 and 5 are the parts.",
+     "Add the parts: 2 + 5 = 7. 7 = 5 + 2.",
+     "Take away 2 from 7: 5 are left.",
+     "Take away 5 from 7: 2 are left.",
+     "So 2 + 5 = 7, 7 = 5 + 2, 7 − 2 = 5, 2 = 7 − 5."
+    ],
+    "why": "2 and 5 make 7. Take 1 part away and the other part is left.",
+    "say": [
+     "2 and 5 are parts.",
+     "7 is the whole.",
+     "2 + 5 = 7.",
+     "7 − 2 = 5."
+    ],
+    "answer": "2 + 5 = 7, 7 = 5 + 2, 7 − 2 = 5, 2 = 7 − 5.",
+    "keep": [
+     {
+      "k": "own",
+      "marks": [
+       [
+        "ring",
+        47,
+        1,
+        74,
+        74
+       ]
+      ],
+      "h": 250
+     },
+     [
+      {
+       "k": "own",
+       "marks": [
+        [
+         "ring",
+         1,
+         89,
+         74,
+         74
+        ],
+        [
+         "ring",
+         93,
+         89,
+         74,
+         74
+        ]
+       ],
+       "h": 190
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "cu",
+         [
+          [
+           2,
+           "r"
+          ],
+          [
+           5,
+           "y"
+          ]
+         ],
+         {
+          "per": 11
+         }
+        ],
+        [
+         "eq",
+         "2 + 5 = {b:7}",
+         36
+        ],
+        [
+         "eq",
+         "7 = 5 + {b:2}",
+         36
+        ]
+       ]
+      }
+     ],
+     [
+      {
+       "k": "own",
+       "marks": [
+        [
+         "ring",
+         1,
+         89,
+         74,
+         74
+        ]
+       ],
+       "h": 190
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "cu",
+         [
+          [
+           7,
+           "r"
+          ]
+         ],
+         {
+          "x": 2,
+          "per": 11
+         }
+        ],
+        [
+         "eq",
+         "7 − 2 = {b:5}",
+         38
+        ]
+       ]
+      }
+     ],
+     [
+      {
+       "k": "own",
+       "marks": [
+        [
+         "ring",
+         93,
+         89,
+         74,
+         74
+        ]
+       ],
+       "h": 190
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "cu",
+         [
+          [
+           7,
+           "r"
+          ]
+         ],
+         {
+          "x": 5,
+          "per": 11
+         }
+        ],
+        [
+         "eq",
+         "{b:2} = 7 − 5",
+         38
+        ]
+       ]
+      }
+     ],
+     [
+      {
+       "k": "own",
+       "marks": [],
+       "h": 150
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "row",
+         [
+          "col",
+          [
+           "eq",
+           "2 + 5 = {b:7}",
+           32
+          ],
+          [
+           "eq",
+           "7 = 5 + {b:2}",
+           32
+          ]
+         ],
+         [
+          "col",
+          [
+           "eq",
+           "7 − 2 = {b:5}",
+           32
+          ],
+          [
+           "eq",
+           "{b:2} = 7 − 5",
+           32
+          ]
+         ]
+        ]
+       ]
+      }
+     ]
+    ],
+    "pic": {
+     "first": true,
+     "see": []
+    }
+   },
+   "line": "Writes add facts and subtract facts for 2, 5 and 7, with the whole in the right place.",
+   "materials": "1 part-whole mat, 7 counters in 2 colors"
+  }
+ }
+}

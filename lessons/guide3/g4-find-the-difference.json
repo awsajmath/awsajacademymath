@@ -120,11 +120,11 @@
   },
   {
    "n": 14,
-   "say": "Both numbers are below 0, so do not jump to 0.",
-   "ask": "What is the difference between −11 and −7?",
+   "say": "Now we choose the answer. First, picture the number line.",
+   "ask": "Is −7 on the same side of 0 as 11?",
    "look_for": {
-    "right": "a) 4",
-    "mistake": "Picks b) 18: adds 11 + 7."
+    "right": "b) 18",
+    "mistake": "Circles 4: does 11 − 7 and forgets it is −7."
    }
   },
   {

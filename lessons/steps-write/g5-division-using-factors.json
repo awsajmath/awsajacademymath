@@ -282,35 +282,22 @@
   "fill": ["25"]
  },
  "youdo-4": {
-  "goal": "We find: 1,275 ÷ 15 with factors.",
+  "goal": "We find: 1,350 ÷ 18 with a factor pair.",
   "steps": [
-   "15 = 5 × 3. Divide by 5, then by 3.",
-   "1,275 ÷ 5 = 255.",
-   "So 255 ÷ 3 = 85, and 1,275 ÷ 15 = 85."
+   "Pick a factor pair of 18: 2 × 9 = 18.",
+   "Divide by 2 first, then by 9. Work out 1,350 ÷ 2.",
+   "1,350 ÷ 2 = 675. Now work out 675 ÷ 9.",
+   "So 675 ÷ 9 = 75. 1,350 ÷ 18 = 75."
   ],
-  "why": "5 parts, each cut into 3, make 15 parts.",
+  "why": "2 × 9 = 18, so ÷ 2 and then ÷ 9 is the same as ÷ 18. 3 × 6 works too.",
   "say": [
-   "15 is 5 times 3.",
-   "Divide by 5, then by 3.",
-   "255 ÷ 3 = 85."
+   "18 = 2 × 9.",
+   "1,350 ÷ 2 = 675.",
+   "675 ÷ 9 = 75."
   ],
-  "answer": "1,275 ÷ 15 = 85.",
-  "pic": {
-   "fp": "nqo6f6",
-   "make": [
-    ["Take 15 cubes. Make 5 rows of 3. This shows 15 = 5 × 3.", {"k": "arr", "r": 5, "c": 3, "as": "cube", "side": "5", "top": "3"}],
-    ["Make 1,275 with counters: 1 thousand, 2 hundreds, 7 tens, 5 ones.", {"k": "pv", "cols": "Th H T O", "cnt": [{"Th": 1, "H": 2, "T": 7, "O": 5}]}],
-    ["Share 1,275 into 5 equal groups. Exchange what is left over. Each group gets 255.", {"k": "grp", "n": 5, "t": "255", "as": "txt"}],
-    ["Take one group of 255. Share it into 3 equal groups. How much is in each?", {"k": "grp", "n": 3, "t": "?", "as": "txt"}]
-   ],
-   "see": [
-    ["Draw a bar for 1,275. Cut it into 5 parts. 1,275 ÷ 5 = 255.", {"k": "bar", "rows": [{"top": "1,275", "n": [5, 255, "255", "o"]}]}],
-    ["Cut every part into 3. 5 × 3 = 15 small parts. This is ÷ 15.", {"k": "frac", "items": [[0, 5, "1,275", "o", 3]]}],
-    ["Look at 1 part: 255. Cut it into 3 equal parts.", {"k": "bar", "rows": [{"top": "1,275", "n": [5, 255, "255", "o"], "shade": 1}, {"top": "1 part: 255", "n": [3, 85, "", "g"]}], "fit": true}],
-    ["So write how much 1 small part is.", {"k": "bar", "rows": [{"top": "1,275", "n": [5, 255, "255", "o"], "shade": 1}, {"top": "1 part: 255", "n": [3, 85, ["?", "", ""], "g"]}], "fit": true}]
-   ]
-  },
-  "fill": ["85"]
+  "answer": "18 = 2 × 9. 1,350 ÷ 18 = 75.",
+  "keep": [{"k": "tree", "t": [18, 2, 9]}, [{"k": "tree", "t": [18, 2, 9]}, {"k": "mach", "in": "1,350", "ops": ["÷ 2", "÷ 9"], "out": "?", "mid": ["?"]}], {"k": "mach", "in": "1,350", "ops": ["÷ 2", "÷ 9"], "out": "?", "mid": ["675"]}, [{"k": "mach", "in": "1,350", "ops": ["÷ 2", "÷ 9"], "out": "75", "mid": ["675"]}, {"k": "gk", "p": [["eq", "1,350 ÷ 18 = {b:75}", 36]]}]],
+  "pic": {"first": true, "see": []}
  },
  "youdo-5": {
   "goal": "We decide: which ways find 3,024 ÷ 36?",

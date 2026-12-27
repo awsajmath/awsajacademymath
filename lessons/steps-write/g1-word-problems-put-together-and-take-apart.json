@@ -2921,22 +2921,23 @@
   ]
  },
  "exit-0": {
-  "goal": "We find: how many spoons and forks there are in all.",
+  "goal": "We find: how many in all, and how many cars are blue.",
   "steps": [
    "Read it two times. Teacher reads, class says it back.",
-   "Circle 8 and 7.",
-   "Draw a Put together bar. The parts are 8 and 7. The whole is the ? box.",
-   "Add the parts: 8 + 7.",
-   "Start at 8. Count on 7.",
-   "So 8 + 7 = 15. There are 15 spoons and forks in all."
+   "In all: the parts are 13 and 4. The whole is missing.",
+   "Add the parts: 13 + 4 = 17.",
+   "The cars: the whole is 13. 7 are red. The blue part is missing.",
+   "So 7 and 6 make 13. 6 cars are blue."
   ],
-  "why": "The whole is missing. We add the parts. Check: 15 − 7 = 8.",
+  "why": "The whole is missing: add. A part is missing: count on.",
   "say": [
-   "The whole is missing.",
-   "8 + 7 = 15.",
-   "There are 15 spoons and forks in all."
+   "13 + 4 = 17 in all.",
+   "7 and 6 make 13.",
+   "6 cars are blue."
   ],
-  "answer": "8 + 7 = 15. There are 15 spoons and forks in all."
+  "answer": "17 cars and buses in all. 6 cars are blue.",
+  "keep": [{"k": "own", "marks": []}, {"k": "bar", "rows": [{"parts": [[13, "13", "b"], [4, "4", "y"]], "top": "?"}]}, [{"k": "bar", "rows": [{"parts": [[13, "13", "b"], [4, "4", "y"]], "top": "17"}]}, {"k": "eq", "rows": ["13 + 4 = 17"]}], {"k": "bar", "rows": [{"parts": [[7, "7", "r"], [6, "?", "b"]], "top": "13"}]}, [{"k": "bar", "rows": [{"parts": [[7, "7", "r"], [6, "6", "b"]], "top": "13"}]}, {"k": "eq", "rows": ["7 + 6 = 13"]}]],
+  "pic": {"first": true, "see": []}
  },
  "exit-1": {
   "goal": "We find: how many chairs are black.",

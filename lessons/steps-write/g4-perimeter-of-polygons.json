@@ -174,22 +174,27 @@
   "answer": "1 side is 7 cm."
  },
  "exit-0": {
-  "goal": "We find: the perimeter of the regular pentagon.",
+  "goal": "We find: the perimeter of A and of B.",
   "steps": [
-   "The pentagon is regular. All 5 sides are equal. Each side is 5 cm.",
-   "5 sides of 5 cm: 5 × 5.",
-   "Count in 5s, 5 jumps: 5, 10, 15, 20.",
-   "So 5 × 5 = 25. The perimeter is 25 cm."
+   "A: the sides are not all equal. Add every side.",
+   "4 + 5 + 7 + 4 = 20. The perimeter of A is 20 cm.",
+   "B is regular. All 5 sides are 5 cm.",
+   "5 sides of 5 cm: 5 × 5 = 25.",
+   "So A is 20 cm and B is 25 cm."
   ],
-  "why": "All 5 sides are the same length. 5 sides of 5 is 5 × 5.",
+  "why": "Perimeter is the distance all the way around. We count every side once.",
   "say": [
-   "All the sides are equal.",
-   "Count in 5s, 5 jumps.",
-   "The perimeter is 25 cm."
+   "Add every side of A: 20.",
+   "B has 5 equal sides.",
+   "5 × 5 = 25."
   ],
-  "answer": "The perimeter is 25 cm.",
-  "note": "The answer key is empty. The answer (25 cm) is worked out from the card's numbers.",
-  "keep": [{"k": "shape", "shapes": [{"reg": 5, "sides": ["5 cm", "5 cm", "5 cm", "5 cm", "5 cm"], "ticks": [1, 1, 1, 1, 1]}]}, [{"k": "shape", "shapes": [{"reg": 5, "sides": ["5 cm", "5 cm", "5 cm", "5 cm", "5 cm"], "ticks": [1, 1, 1, 1, 1]}]}, {"k": "eq", "rows": ["5 × 5 = ?"]}], {"k": "line", "lo": 0, "hi": 25, "step": 5, "lab": [0, 5, 10, 15, 20], "jumps": [[0, 5, "+5"], [5, 10, "+5"], [10, 15, "+5"], [15, 20, "+5"], [20, 25, "+5"]], "ask": [25]}, [{"k": "line", "lo": 0, "hi": 25, "step": 5, "lab": 5, "jumps": [[0, 5, "+5"], [5, 10, "+5"], [10, 15, "+5"], [15, 20, "+5"], [20, 25, "+5"]]}, {"k": "eq", "rows": ["5 × 5 = 25"]}]]
+  "answer": "The perimeter of A is 20 cm. The perimeter of B is 25 cm.",
+  "keep": [{"k": "shape", "shapes": [{"p": [[0, 4], [4, 4], [7, 0], [0, 0]], "sides": ["4 cm", "5 cm", "7 cm", "4 cm"]}]}, [{"k": "shape", "shapes": [{"p": [[0, 4], [4, 4], [7, 0], [0, 0]], "sides": ["4 cm", "5 cm", "7 cm", "4 cm"], "trace": [0, 1, 2, 3]}]}, {"k": "eq", "rows": ["4 + 5 + 7 + 4 = 20"]}], {"k": "shape", "shapes": [{"reg": 5, "sides": ["5 cm", "5 cm", "5 cm", "5 cm", "5 cm"], "ticks": [1, 1, 1, 1, 1]}]}, [{"k": "shape", "shapes": [{"reg": 5, "sides": ["5 cm", "5 cm", "5 cm", "5 cm", "5 cm"], "ticks": [1, 1, 1, 1, 1]}]}, {"k": "eq", "rows": ["5 × 5 = 25"]}], {"k": "tab", "head": ["", "perimeter"], "rows": [["A", "20 cm"], ["B", "25 cm"]]}],
+  "pic": {"first": true, "see": []},
+  "boxes": [
+   "20",
+   "25"
+  ]
  },
  "youdo-5": {
   "goal": "We find: the perimeter of the rectangle.",

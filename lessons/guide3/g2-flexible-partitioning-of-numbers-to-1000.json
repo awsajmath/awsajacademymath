@@ -175,10 +175,10 @@
   {
    "n": 20,
    "say": "Work alone, then check how you feel.",
-   "ask": "What is 345 = 100 + ___ + 5?",
+   "ask": "Where did the other hundred go?",
    "look_for": {
-    "right": "1: 240 · 2: True. Both make 454.",
-    "mistake": "Writes 140 for 1: exchanges only 1 hundred, not 2."
+    "right": "1: 140 · 2: True. Both make 454.",
+    "mistake": "Writes 40 for 1: forgets to exchange 1 hundred."
    }
   },
   {

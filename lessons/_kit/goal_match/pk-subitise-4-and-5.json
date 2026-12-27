@@ -1,0 +1,11 @@
+{
+ "id": "PK_Subitise_4_and_5",
+ "module": "pk_subitise_4_and_5",
+ "gap": "Both You Do problems were about 4 dots. The goal and the Exit also ask for 5.",
+ "swap": [
+  [
+   "youdo-0",
+   "youdo-1"
+  ]
+ ]
+}

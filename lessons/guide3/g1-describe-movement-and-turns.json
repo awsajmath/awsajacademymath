@@ -157,10 +157,10 @@
   {
    "n": 18,
    "say": "Show me what you learned today on your own.",
-   "ask": "Which way does a left turn go?",
+   "ask": "How many squares to the corner?",
    "look_for": {
-    "right": "counterclockwise",
-    "mistake": "Circles clockwise: mixes up which way a left turn goes."
+    "right": "3 squares, right turn, 1 square",
+    "mistake": "Writes 4: counts the start square."
    }
   },
   {

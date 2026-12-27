@@ -29,6 +29,8 @@
   "89fdd62d88": "Fewer: test 42 and 58 only. Add the digits, then ask, is it in the 3s?",
   "5ccfee102d": "Fewer: do A and B only. Say across, then up, for each.",
   "2ed34e58b9": "Show 2 answers: 1 that works and 1 that does not. Ask, which one works? Then find 1 more.",
-  "e902d77cb3": "Do 1 way together. Then the student makes a different one."
+  "e902d77cb3": "Do 1 way together. Then the student makes a different one.",
+  "e4d8b1e394": "Plot (2, 1) first: across 2, up 1.",
+  "702dfd4d59": "Plot (1, 2) first: across 1, up 2."
  }
 }

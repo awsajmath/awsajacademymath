@@ -166,10 +166,10 @@
   {
    "n": 19,
    "say": "Show me what you learned today.",
-   "ask": "What is the number?",
+   "ask": "How many ones? How many beads?",
    "look_for": {
-    "right": "14",
-    "mistake": "Writes 41: writes the ones first."
+    "right": "6 ones · 16",
+    "mistake": "Writes 16 ones: counts the ten as ones too."
    }
   },
   {

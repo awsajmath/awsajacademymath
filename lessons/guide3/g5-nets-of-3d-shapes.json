@@ -175,10 +175,10 @@
   {
    "n": 20,
    "say": "Do the exit ticket on your own, then check how you feel.",
-   "ask": "How many squares are in the net of a cube?",
+   "ask": "Which 2 squares of net A fold to the same place? Which shapes do you see in net 2?",
    "look_for": {
-    "right": "1: 6 · 2: c) triangular prism",
-    "mistake": "Says 4: counts the squares around the sides and forgets the top and bottom."
+    "right": "1: B and C · 2: b) rectangular prism",
+    "mistake": "Circles A too: counts 6 squares and does not fold."
    }
   },
   {

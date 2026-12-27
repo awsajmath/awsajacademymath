@@ -201,11 +201,11 @@
   },
   {
    "n": 23,
-   "say": "Work alone, then check how you feel.",
-   "ask": "Where do the hands go for 8:20?",
+   "say": "Show me what you learned today on your own.",
+   "ask": "Where do the hands go for 4:40? How do we say it with “to”?",
    "look_for": {
-    "right": "Long hand on 4. Short hand between 8 and 9.",
-    "mistake": "Puts the long hand on 2: thinks 20 minutes means the number 2."
+    "right": "Long hand on 8, short hand between 4 and 5. 20 minutes to 5.",
+    "mistake": "Writes 20 minutes to 4: names the hour just gone."
    }
   },
   {

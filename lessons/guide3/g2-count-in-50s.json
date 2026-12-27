@@ -75,11 +75,11 @@
   },
   {
    "n": 9,
-   "say": "Count in 5s, then count in 50s and look at the numbers.",
-   "ask": "What is under 15?",
+   "say": "Take away 50 each time.",
+   "ask": "What is 50 less than 850?",
    "look_for": {
-    "right": "Under 15 is 150. Under 25 is 250.",
-    "mistake": "Writing 105 or 155 under 15."
+    "right": "800, 700, 650",
+    "mistake": "Writes 900 after 850: counts on, not back."
    }
   },
   {
@@ -111,11 +111,11 @@
   },
   {
    "n": 13,
-   "say": "Take away 50 each time.",
-   "ask": "What is 50 less than 850?",
+   "say": "Count in 5s, then count in 50s and look at the numbers.",
+   "ask": "What is under 15?",
    "look_for": {
-    "right": "800, 700, 650",
-    "mistake": "Writes 900 after 850: counts on, not back."
+    "right": "Under 15 is 150. Under 25 is 250.",
+    "mistake": "Writing 105 or 155 under 15."
    }
   },
   {
@@ -147,11 +147,11 @@
   },
   {
    "n": 17,
-   "say": "Count in 50s for each pack.",
-   "ask": "How many cards are in 3 packs of 50?",
+   "say": "Take away 50 each time.",
+   "ask": "What number comes before 600 on this track?",
    "look_for": {
-    "right": "150 cards",
-    "mistake": "Writes 3: counts the packs, not the cards."
+    "right": "650, 500, 400, 350",
+    "mistake": "Writes 550 in the first box: counts on from 600, not back to it."
    }
   },
   {
@@ -168,17 +168,17 @@
    "say": "Let's check your You Do answers.",
    "ask": "How many cards are in 6 packs of 50?",
    "look_for": {
-    "right": "1: 200 cards · 2: 300 cards · 3: 150 cards · 4: 400 → 450 → 500 → 550 · 400 → 350 → 300 → 350. You can land on 250, 350, 450 or 550.",
+    "right": "1: 200 cards · 2: 300 cards · 3: 650, 500, 400, 350 · 4: 400 → 450 → 500 → 550 · 400 → 350 → 300 → 350. You can land on 250, 350, 450 or 550.",
     "mistake": "Writing 6: counting the packs."
    }
   },
   {
    "n": 20,
    "say": "Work alone, then check how you feel.",
-   "ask": "What comes after 200 in 50s?",
+   "ask": "Does track 2 go up or down?",
    "look_for": {
-    "right": "100, 250, 300, 400",
-    "mistake": "Writes 210 after 200: adds 10, not 50."
+    "right": "500, 550 · 250, 200",
+    "mistake": "Writes 460 after 450: adds 10, not 50."
    }
   },
   {
@@ -219,11 +219,11 @@
   },
   {
    "n": 25,
-   "say": "Take away 50 each time.",
-   "ask": "What number comes before 600 on this track?",
+   "say": "Count in 50s for each pack.",
+   "ask": "How many cards are in 3 packs of 50?",
    "look_for": {
-    "right": "650, 500, 400, 350",
-    "mistake": "Writes 550 in the first box: counts on from 600, not back to it."
+    "right": "150 cards",
+    "mistake": "Writes 3: counts the packs, not the cards."
    }
   },
   {

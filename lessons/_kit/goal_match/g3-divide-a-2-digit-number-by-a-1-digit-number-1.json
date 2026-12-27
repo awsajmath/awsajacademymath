@@ -1,0 +1,705 @@
+{
+ "id": "G3_Divide_2digit_by_1digit_1",
+ "module": "g3_divide_2digit_by_1digit_1",
+ "gap": "The exit (63 ÷ 3) had no exchange, but most of the lesson exchanges a ten. We Do 4 split 68 into 60 and 8: no I Do shows 60 ÷ 4.",
+ "new": {
+  "wedo-3": {
+   "item": "dict(OLD, prompt=\"Amir breaks apart 68 into 40 and 28 to divide by 4. Complete.\", svg=pwd(68, [40, 28], 4), a=\"10 + 7 = 17. 68 ÷ 4 = 17\")",
+   "g": {
+    "intro": "In this problem we finish Amir's work: 68 ÷ 4.",
+    "teach": "6 tens into 4 groups: 1 ten each. 2 tens are left. Exchange them: 28 ones.",
+    "how": [
+     "40 ÷ 4 = 10.",
+     "28 ÷ 4 = 7.",
+     "10 + 7 = 17."
+    ],
+    "say": "68 is 40 and 28. / *Both parts divide* by 4. | 40 ÷ 4 = [10]. / 28 ÷ 4 = [7]. / [10] + [7] = [17].",
+    "tier": "Give 40 ÷ 4 = 10. Student does 28 ÷ 4 and adds.",
+    "watch": "Writing 1 + 7 = 8. Response: “40 is 4 tens. 4 tens ÷ 4 is 1 ten.”",
+    "concrete": [
+     "Build 68: 6 tens and 8 ones.",
+     "Deal the tens into 4 rows: 1 each. 2 tens are left.",
+     "Exchange the 2 tens: 28 ones. Deal them: 7 each."
+    ],
+    "visual": [
+     "Point to 40 and 28.",
+     "Divide each part by 4.",
+     "Add: 10 + 7 = 17."
+    ],
+    "words": "Share the tens. Exchange the tens left.",
+    "best": [
+     {
+      "k": "partwhole",
+      "whole": 68,
+      "parts": [
+       40,
+       28
+      ]
+     },
+     {
+      "k": "base10",
+      "a": 68,
+      "op": "show",
+      "cols": [
+       "T",
+       "O"
+      ]
+     },
+     {
+      "k": "pvchart",
+      "cols": [
+       "T",
+       "O"
+      ],
+      "digits": 68
+     }
+    ]
+   },
+   "g3": {
+    "say": "Why did Amir choose 40 and 28?",
+    "ask": "What is 28 ÷ 4?",
+    "right": "10 + 7 = 17. 68 ÷ 4 = 17",
+    "mistake": "Writes 1 + 7 = 8: loses the ten."
+   },
+   "steps": {
+    "goal": "We find: 68 ÷ 4 = ?",
+    "steps": [
+     "68 is 40 and 28. Both parts divide by 4.",
+     "40 ÷ 4: share 4 tens into 4 groups. 1 ten each: 10.",
+     "28 ÷ 4: count in 4s to 28. 7 jumps: 7.",
+     "So 68 ÷ 4 = 10 + 7 = 17."
+    ],
+    "why": "We split 68 into parts that 4 divides. We divide each part, then add.",
+    "say": [
+     "Split into parts.",
+     "Divide each part by 4.",
+     "10 + 7 = 17."
+    ],
+    "answer": "68 ÷ 4 = 17.",
+    "keep": [
+     {
+      "k": "own",
+      "marks": []
+     },
+     [
+      {
+       "k": "own",
+       "marks": [
+        [
+         "ring",
+         44,
+         166,
+         78,
+         58
+        ]
+       ],
+       "h": 230
+      },
+      {
+       "k": "grp",
+       "n": 4,
+       "each": 1,
+       "as": "txt",
+       "t": "10"
+      }
+     ],
+     [
+      {
+       "k": "own",
+       "marks": [
+        [
+         "t",
+         83,
+         193,
+         "10",
+         "k",
+         25
+        ],
+        [
+         "ring",
+         164,
+         166,
+         78,
+         58
+        ]
+       ],
+       "h": 230
+      },
+      {
+       "k": "line",
+       "lo": 0,
+       "hi": 28,
+       "step": 4,
+       "lab": [
+        0,
+        4,
+        8,
+        12,
+        16,
+        20,
+        24,
+        28
+       ],
+       "jumps": [
+        [
+         0,
+         4,
+         "+4"
+        ],
+        [
+         4,
+         8,
+         "+4"
+        ],
+        [
+         8,
+         12,
+         "+4"
+        ],
+        [
+         12,
+         16,
+         "+4"
+        ],
+        [
+         16,
+         20,
+         "+4"
+        ],
+        [
+         20,
+         24,
+         "+4"
+        ],
+        [
+         24,
+         28,
+         "+4"
+        ],
+        [
+         0,
+         4,
+         "1",
+         "b"
+        ],
+        [
+         4,
+         8,
+         "2",
+         "b"
+        ],
+        [
+         8,
+         12,
+         "3",
+         "b"
+        ],
+        [
+         12,
+         16,
+         "4",
+         "b"
+        ],
+        [
+         16,
+         20,
+         "5",
+         "b"
+        ],
+        [
+         20,
+         24,
+         "6",
+         "b"
+        ],
+        [
+         24,
+         28,
+         "7",
+         "b"
+        ]
+       ],
+       "h": 200
+      }
+     ],
+     {
+      "k": "own",
+      "marks": [
+       [
+        "t",
+        83,
+        196,
+        "10",
+        "k",
+        34
+       ],
+       [
+        "t",
+        203,
+        196,
+        "7",
+        "k",
+        34
+       ],
+       [
+        "t",
+        33,
+        261,
+        "10",
+        "b",
+        34
+       ],
+       [
+        "t",
+        125,
+        261,
+        "7",
+        "b",
+        34
+       ],
+       [
+        "t",
+        235,
+        261,
+        "17",
+        "b",
+        34
+       ]
+      ]
+     }
+    ],
+    "pic": {
+     "first": true,
+     "see": []
+    }
+   },
+   "materials": "6 ten rods, 28 cubes",
+   "draw": [
+    [
+     "t",
+     83,
+     196,
+     "10",
+     "r",
+     34
+    ],
+    [
+     "t",
+     203,
+     196,
+     "7",
+     "r",
+     34
+    ],
+    [
+     "t",
+     33,
+     261,
+     "10",
+     "r",
+     34
+    ],
+    [
+     "t",
+     125,
+     261,
+     "7",
+     "r",
+     34
+    ],
+    [
+     "t",
+     235,
+     261,
+     "17",
+     "r",
+     34
+    ]
+   ]
+  },
+  "exit-0": {
+   "item": "dict(wide=True, prompt=\"Break apart 78. Then divide by 3.\", svg=pwd(78, [None, None], 3), work=\"\", a=\"60 and 18. 20 + 6 = 26\")",
+   "g": {
+    "intro": "In this problem we break apart 78, then divide by 3.",
+    "teach": "7 tens into 3 groups: 2 tens each. 1 ten is left. Exchange it: 18 ones. So 78 is 60 and 18.",
+    "how": [
+     "78 is 60 and 18.",
+     "60 ÷ 3 = 20. 18 ÷ 3 = 6.",
+     "20 + 6 = 26."
+    ],
+    "say": "1 ten is left. / I *exchange* it / for 10 ones. | 78 is [60] and [18]. / [20] + [6] = [26]. / 78 ÷ 3 = [26].",
+    "tier": "Do 18 ÷ 3 = 6 first. Then 78 ÷ 3.",
+    "watch": "Writing 70 and 8. Response: “Can 3 groups share 7 tens? How many tens are left?”",
+    "concrete": [
+     "Build 78: 7 tens and 8 ones.",
+     "Deal the tens into 3 rows: 2 each. 1 ten is left.",
+     "Exchange it for 10 ones: 18 ones.",
+     "Deal the ones. Read one row."
+    ],
+    "visual": [
+     "Write 60 and 18 in the 2 empty circles.",
+     "Divide each part by 3.",
+     "Add the 2 answers."
+    ],
+    "words": "Share the tens. Exchange the ten that is left.",
+    "best": [
+     {
+      "k": "partwhole",
+      "whole": 78,
+      "parts": [
+       60,
+       18
+      ]
+     },
+     {
+      "k": "base10",
+      "a": 78,
+      "op": "show",
+      "cols": [
+       "T",
+       "O"
+      ]
+     },
+     {
+      "k": "pvchart",
+      "cols": [
+       "T",
+       "O"
+      ],
+      "digits": 78
+     }
+    ]
+   },
+   "g3": {
+    "say": "Do the exit ticket on your own.",
+    "ask": "How many tens can 3 groups share?",
+    "right": "60 and 18; 20 + 6 = 26 (30 and 48 is right too: 10 + 16)",
+    "mistake": "Breaks 78 into 70 and 8: 3 does not divide 70."
+   },
+   "steps": {
+    "goal": "We find: 78 ÷ 3 = ?",
+    "steps": [
+     "Share 7 tens into 3 groups: 2 tens each. 1 ten is left.",
+     "6 tens is 60. The 1 ten and 8 ones make 18. So 78 is 60 and 18.",
+     "60 ÷ 3 = 20.",
+     "18 ÷ 3 = 6. Count in 3s to 18: 6 jumps.",
+     "So 78 ÷ 3 = 20 + 6 = 26."
+    ],
+    "why": "3 divides 60 and 3 divides 18. We divide each part, then add.",
+    "say": [
+     "78 is 60 and 18.",
+     "Divide each part by 3.",
+     "20 + 6 = 26."
+    ],
+    "answer": "78 ÷ 3 = 26.",
+    "keep": [
+     {
+      "k": "gk",
+      "p": [
+       [
+        "row",
+        [
+         "b10",
+         0,
+         2,
+         0,
+         {
+          "lab": "group 1"
+         }
+        ],
+        [
+         "b10",
+         0,
+         2,
+         0,
+         {
+          "lab": "group 2"
+         }
+        ],
+        [
+         "b10",
+         0,
+         2,
+         0,
+         {
+          "lab": "group 3"
+         }
+        ],
+        [
+         "b10",
+         0,
+         1,
+         8,
+         {
+          "lab": "left"
+         }
+        ],
+        {
+         "gap": 34
+        }
+       ]
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "t",
+        83,
+        100,
+        "60",
+        "k",
+        34
+       ],
+       [
+        "t",
+        203,
+        100,
+        "18",
+        "k",
+        34
+       ]
+      ]
+     },
+     [
+      {
+       "k": "own",
+       "marks": [
+        [
+         "t",
+         83,
+         97,
+         "60",
+         "k",
+         25
+        ],
+        [
+         "t",
+         203,
+         97,
+         "18",
+         "k",
+         25
+        ],
+        [
+         "ring",
+         44,
+         166,
+         78,
+         58
+        ]
+       ],
+       "h": 230
+      },
+      {
+       "k": "grp",
+       "n": 3,
+       "each": 2,
+       "as": "txt",
+       "t": "10"
+      }
+     ],
+     [
+      {
+       "k": "own",
+       "marks": [
+        [
+         "t",
+         83,
+         97,
+         "60",
+         "k",
+         25
+        ],
+        [
+         "t",
+         203,
+         97,
+         "18",
+         "k",
+         25
+        ],
+        [
+         "t",
+         83,
+         193,
+         "20",
+         "k",
+         25
+        ],
+        [
+         "ring",
+         164,
+         166,
+         78,
+         58
+        ]
+       ],
+       "h": 230
+      },
+      {
+       "k": "line",
+       "lo": 0,
+       "hi": 18,
+       "step": 3,
+       "lab": [
+        0,
+        3,
+        6,
+        9,
+        12,
+        15,
+        18
+       ],
+       "jumps": [
+        [
+         0,
+         3,
+         "+3"
+        ],
+        [
+         3,
+         6,
+         "+3"
+        ],
+        [
+         6,
+         9,
+         "+3"
+        ],
+        [
+         9,
+         12,
+         "+3"
+        ],
+        [
+         12,
+         15,
+         "+3"
+        ],
+        [
+         15,
+         18,
+         "+3"
+        ],
+        [
+         0,
+         3,
+         "1",
+         "b"
+        ],
+        [
+         3,
+         6,
+         "2",
+         "b"
+        ],
+        [
+         6,
+         9,
+         "3",
+         "b"
+        ],
+        [
+         9,
+         12,
+         "4",
+         "b"
+        ],
+        [
+         12,
+         15,
+         "5",
+         "b"
+        ],
+        [
+         15,
+         18,
+         "6",
+         "b"
+        ]
+       ],
+       "h": 200
+      }
+     ],
+     {
+      "k": "own",
+      "marks": [
+       [
+        "t",
+        83,
+        100,
+        "60",
+        "k",
+        34
+       ],
+       [
+        "t",
+        203,
+        100,
+        "18",
+        "k",
+        34
+       ],
+       [
+        "t",
+        83,
+        196,
+        "20",
+        "k",
+        34
+       ],
+       [
+        "t",
+        203,
+        196,
+        "6",
+        "k",
+        34
+       ],
+       [
+        "t",
+        33,
+        261,
+        "20",
+        "b",
+        34
+       ],
+       [
+        "t",
+        125,
+        261,
+        "6",
+        "b",
+        34
+       ],
+       [
+        "t",
+        235,
+        261,
+        "26",
+        "b",
+        34
+       ]
+      ]
+     }
+    ],
+    "pic": {
+     "first": true,
+     "see": []
+    }
+   },
+   "line": "Breaks 78 into 60 and 18, divides each part: 26.",
+   "materials": "7 ten rods, 18 cubes",
+   "show": [
+    "60",
+    "18",
+    "20",
+    "6",
+    "20",
+    "6",
+    "26"
+   ]
+  }
+ }
+}

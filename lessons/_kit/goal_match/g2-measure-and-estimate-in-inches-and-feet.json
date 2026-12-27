@@ -1,0 +1,277 @@
+{
+ "id": "G2_Measure_estimate_inches_feet",
+ "module": "g2_measure_estimate_inches_feet",
+ "gap": "The Exit did not measure, and no I Do showed an object that does not start at 0.",
+ "swap": [
+  [
+   "ido-2",
+   "wedo-3"
+  ]
+ ],
+ "new": {
+  "exit-0": {
+   "item": "dict(prompt=\"1. Find the length of the spoon. 2. About how long is a bed? Circle.\", svg=ruler(8, 48, 7, \"spoon\"), work=IN + choices([\"6 cm\", \"6 inches\", \"6 feet\", \"6 meters\"]), a=\"7 inches · 6 feet\")",
+   "g": {
+    "intro": "In this problem we measure a spoon and estimate a bed.",
+    "teach": "Start at 0 and read the end: 7 inches. For the bed, picture each unit: 6 rulers fits.",
+    "how": [
+     "The spoon starts at 0. It ends at 7.",
+     "Picture 6 of each unit.",
+     "6 rulers is about a bed. Circle 6 feet."
+    ],
+    "say": "It starts at 0. / It ends at 7. / The spoon is [7] inches. | *6 rulers* is about a bed. / I circle [6 feet].",
+    "tier": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+    "watch": "Circling 6 inches. Note it: 6 inches is about as long as a hand.",
+    "concrete": [
+     "Lay a strip as long as the spoon on a ruler at 0.",
+     "Read the end: 7.",
+     "Lay 6 rulers end to end. Compare with a bed."
+    ],
+    "visual": [
+     "Point to 0. Slide to the end of the spoon.",
+     "Draw a bed.",
+     "Draw a ruler beside it to compare."
+    ],
+    "words": "Start at 0. Read the end. Small things: inches. Big things: feet.",
+    "best": [
+     {
+      "k": "ruler",
+      "unit": "in",
+      "length": 12,
+      "start": 0,
+      "end": 7
+     },
+     {
+      "k": "convert",
+      "pair": "ft-in",
+      "rows": [
+       1,
+       2,
+       6
+      ]
+     },
+     {
+      "k": "numberline",
+      "from": 0,
+      "to": 8,
+      "step": 1,
+      "labels": "all",
+      "marks": [
+       7
+      ]
+     }
+    ]
+   },
+   "g3": {
+    "say": "Work alone, then check how you feel.",
+    "ask": "Where does the spoon start?",
+    "right": "1: 7 inches · 2: 6 feet",
+    "mistake": "2: circles 6 inches: that is about as long as a hand."
+   },
+   "steps": {
+    "goal": "We find: the length of the spoon, and about how long a bed is.",
+    "steps": [
+     "The spoon starts at 0. It ends at 7. It is 7 inches long.",
+     "6 cm and 6 inches are as short as a finger and a hand. Too short.",
+     "6 meters is longer than a car. Too long.",
+     "So the spoon is 7 inches, and a bed is about 6 feet. Circle 6 feet."
+    ],
+    "why": "6 feet is 6 rulers, end to end. That is about as long as a bed.",
+    "say": [
+     "The spoon is 7 inches long.",
+     "6 inches is too short for a bed.",
+     "A bed is about 6 feet long."
+    ],
+    "answer": "7 inches. 6 feet.",
+    "keep": [
+     {
+      "k": "own",
+      "marks": [
+       [
+        "ring",
+        340,
+        88,
+        34,
+        38,
+        "r"
+       ]
+      ]
+     },
+     [
+      {
+       "k": "bar",
+       "rows": [
+        {
+         "parts": [
+          [
+           6,
+           "",
+           "r"
+          ]
+         ],
+         "lab": "6 cm"
+        },
+        {
+         "parts": [
+          [
+           15,
+           "",
+           "g"
+          ]
+         ],
+         "lab": "6 inches"
+        }
+       ]
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "opt",
+         [
+          [
+           "6 cm",
+           "dim"
+          ],
+          [
+           "6 inches",
+           "dim"
+          ],
+          "6 feet",
+          "6 meters"
+         ],
+         {
+          "per": 4
+         }
+        ]
+       ]
+      }
+     ],
+     [
+      {
+       "k": "bar",
+       "rows": [
+        {
+         "parts": [
+          [
+           6,
+           "",
+           "r"
+          ]
+         ],
+         "lab": "6 cm"
+        },
+        {
+         "parts": [
+          [
+           15,
+           "",
+           "g"
+          ]
+         ],
+         "lab": "6 inches"
+        },
+        {
+         "parts": [
+          [
+           183,
+           "",
+           "b"
+          ]
+         ],
+         "lab": "6 feet"
+        },
+        {
+         "parts": [
+          [
+           600,
+           "",
+           "y"
+          ]
+         ],
+         "lab": "6 meters"
+        }
+       ]
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "opt",
+         [
+          [
+           "6 cm",
+           "dim"
+          ],
+          [
+           "6 inches",
+           "dim"
+          ],
+          "6 feet",
+          [
+           "6 meters",
+           "dim"
+          ]
+         ],
+         {
+          "per": 4
+         }
+        ]
+       ]
+      }
+     ],
+     [
+      {
+       "k": "own",
+       "marks": [
+        [
+         "ring",
+         340,
+         88,
+         34,
+         38,
+         "r"
+        ]
+       ]
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "opt",
+         [
+          [
+           "6 cm",
+           "dim"
+          ],
+          [
+           "6 inches",
+           "dim"
+          ],
+          "6 feet",
+          [
+           "6 meters",
+           "dim"
+          ]
+         ],
+         {
+          "per": 4
+         }
+        ]
+       ]
+      }
+     ]
+    ],
+    "pic": {
+     "first": true,
+     "see": []
+    }
+   },
+   "line": "Measures 7 inches and estimates 6 feet.",
+   "materials": "1 paper strip 7 inches long, 6 foot rulers",
+   "pick": [
+    2
+   ]
+  }
+ }
+}

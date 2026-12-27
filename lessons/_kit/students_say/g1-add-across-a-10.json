@@ -34,6 +34,7 @@
   "62a894e6d7": "Jump to 30 first. / Then jump 2 more. | [27] + [5] = 32",
   "0591e1829c": "25 needs 5 / to *make 30*. / 7 is 5 and 2. | 25 + 5 = 30. / 30 + 2 = [32]. / 25 + 7 = [32].",
   "ff148f6b14": "78 needs 2 / to *make 80*. / 6 is 2 and 4. | 78 + 2 = 80. / 80 + 4 = [84]. / 78 + 6 = [84].",
-  "1afe726fdb": "*Make the ten* first. / Split the 5. | 8 needs [2]. / 10 + 3 = [13]. / 8 + 5 = [13]."
+  "1afe726fdb": "*Make the ten* first. / Split the 5. | 8 needs [2]. / 10 + 3 = [13]. / 8 + 5 = [13].",
+  "e714956bb0": "27 needs 3 / to *make 30*. / 6 is 3 and 3. | 27 + 3 = [30]. / 30 + 3 = [33]."
  }
 }

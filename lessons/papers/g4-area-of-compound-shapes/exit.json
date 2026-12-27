@@ -45,24 +45,25 @@
   {
    "id": "G4_Area_of_compound_shapes-exit-2",
    "n": 2,
-   "prompt": "A rectangle is 8 m by 6 m. A 3 m by 4 m corner is cut out. Find the area.",
+   "prompt": "Find the area. Whole − cut-out.",
    "kind": "number",
-   "answer_line": "___ m²",
-   "read_aloud": "Say: \"A rectangle is 8 m by 6 m. A 3 m by 4 m corner is cut out. Find the area.\"",
+   "answer_line": "⟦42⟧ m²",
+   "read_aloud": "Say: \"Find the area. Whole − cut-out.\" Point to the picture.",
    "ccss": "4.MD.A.3",
    "source_lesson": {
     "title": "Area of compound shapes",
     "url": "lessons/g4-area-of-compound-shapes/",
     "problem": "Exit 2"
    },
-   "answer": "36 m²",
-   "answer_full": "36 m²",
-   "work": "<p class=\"frame\"><span class=\"box sm\"></span> m²</p>",
+   "answer": "50 − 8 = 42 m²",
+   "answer_full": "50 − 8 = 42 m²",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 487 263\" width=\"487\" height=\"263\"><polygon points=\"93.7,56.4 273.7,56.4 273.7,116.4 393.7,116.4 393.7,206.4 93.7,206.4\" fill=\"#dcebfa\" stroke=\"#222\" stroke-width=\"4\" stroke-linejoin=\"round\" data-cell=\"0\"/><text x=\"183.7\" y=\"43.9\" font-family=\"Andika, sans-serif\" font-size=\"32\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">6 m</text><text x=\"325.5\" y=\"97.9\" font-family=\"Andika, sans-serif\" font-size=\"32\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">2 m</text><text x=\"333.7\" y=\"151.9\" font-family=\"Andika, sans-serif\" font-size=\"32\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">4 m</text><text x=\"445.5\" y=\"172.9\" font-family=\"Andika, sans-serif\" font-size=\"32\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">3 m</text><text x=\"243.7\" y=\"241.9\" font-family=\"Andika, sans-serif\" font-size=\"32\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">10 m</text><text x=\"41.8\" y=\"142.9\" font-family=\"Andika, sans-serif\" font-size=\"32\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">5 m</text><line x1=\"273.7\" y1=\"56.4\" x2=\"393.7\" y2=\"56.4\" stroke=\"#c0392b\" stroke-width=\"3.4\" stroke-dasharray=\"10 7\"/><line x1=\"393.7\" y1=\"56.4\" x2=\"393.7\" y2=\"116.4\" stroke=\"#c0392b\" stroke-width=\"3.4\" stroke-dasharray=\"10 7\"/></svg>",
+   "work": "<p class=\"frame\"><span class=\"box sm\" data-an=\"42\"></span> m²</p>",
    "boxes": 2,
    "teacher": {
     "introduce": "In this problem we subtract a cut-out.",
-    "ell": "Read the question aloud.",
-    "tier2": "Read aloud."
+    "ell": "Students say: “Whole rectangle / *take away* the cut-out. | 50 − 8 = [42]. / The area is [42] m².”",
+    "tier2": "Find the whole rectangle first: 5 rows of 10."
    }
   }
  ]

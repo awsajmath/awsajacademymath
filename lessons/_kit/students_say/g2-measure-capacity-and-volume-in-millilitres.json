@@ -29,6 +29,7 @@
   "060918df7a": "5 *equal parts* / share 1,000 mL. | Each interval is [200] mL. / The volume is [800] mL. / It is [false].",
   "df060df8eb": "5 *equal parts* / share 1,000 mL. | Each interval is [200] mL. / 200, 400, [600]. / The volume is [600] mL.",
   "cda108ca29": "The first mark after 100 / is 120 mL. | It is 120, 140, / 160 or [180] mL.",
-  "039ac0729a": "Equal *intervals* share 1,000 mL. | 10 intervals of [100] mL"
+  "039ac0729a": "Equal *intervals* share 1,000 mL. | 10 intervals of [100] mL",
+  "86ce9db895": "10 *equal parts*, / so 1 interval / is [100] mL. | 100, 200, 300, [400]. / The volume is [400] mL."
  }
 }

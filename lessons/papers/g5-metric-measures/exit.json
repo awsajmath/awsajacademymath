@@ -21,23 +21,24 @@
   {
    "id": "G5_Metric_measures-exit-1",
    "n": 1,
-   "prompt": "Circle the best unit for the capacity of a glass.",
+   "prompt": "Write the best unit: cm, m, g, kg, mL or L.",
    "kind": "text",
-   "answer_line": "mL L g cm",
-   "read_aloud": "Say: \"Circle the best unit for the capacity of a glass.\"",
+   "answer_line": "length of a book: ___\ncapacity of a tank: ___",
+   "read_aloud": "Say: \"Write the best unit: cm, m, g, kg, mL or L.\" Point to the picture.",
    "ccss": "5.MD.A.1",
    "source_lesson": {
     "title": "Metric measures",
     "url": "lessons/g5-metric-measures/",
     "problem": "Exit 1"
    },
-   "answer": "mL",
-   "answer_full": "mL",
-   "work": "<p class=\"choices\"><span class=\"ch\">mL</span><span class=\"ch\">L</span><span class=\"ch\">g</span><span class=\"ch\">cm</span></p>",
+   "answer": "book: cm. fish tank: L.",
+   "answer_full": "book: cm. fish tank: L.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 218.0 130.0\" width=\"218.0\" height=\"130.0\"><g transform=\"translate(4.0,0.0)\"><g transform=\"scale(0.900)\"><rect x=\"20\" y=\"18\" width=\"62\" height=\"74\" rx=\"4\" fill=\"#5b8fd6\" stroke=\"#222\" stroke-width=\"2.5\"/><rect x=\"20\" y=\"18\" width=\"12\" height=\"74\" fill=\"#3f6fb5\" stroke=\"#222\" stroke-width=\"2.5\"/><rect x=\"42\" y=\"34\" width=\"30\" height=\"12\" fill=\"white\"/></g></g><text x=\"49.0\" y=\"124.0\" font-family=\"Andika, sans-serif\" font-size=\"26\" font-weight=\"700\" text-anchor=\"middle\">A</text><g transform=\"translate(124.0,0.0)\"><g transform=\"scale(0.900)\"><rect x=\"12\" y=\"26\" width=\"76\" height=\"62\" fill=\"#bfe2f5\" stroke=\"#222\" stroke-width=\"2.5\"/><rect x=\"12\" y=\"40\" width=\"76\" height=\"48\" fill=\"#7fc0ea\"/><rect x=\"12\" y=\"26\" width=\"76\" height=\"62\" fill=\"none\" stroke=\"#222\" stroke-width=\"2.5\"/><path d=\"M36 62 C44 54 56 54 62 62 C56 70 44 70 36 62 Z M62 62 L70 56 L70 68 Z\" fill=\"#f6b26b\" stroke=\"#222\" stroke-width=\"1.5\"/></g></g><text x=\"169.0\" y=\"124.0\" font-family=\"Andika, sans-serif\" font-size=\"26\" font-weight=\"700\" text-anchor=\"middle\">B</text></svg>",
+   "work": "<p class=\"frame\">length of a book: <span class=\"box\" data-an=\"cm\"></span></p><p class=\"frame\">capacity of a tank: <span class=\"box\" data-an=\"L\"></span></p>",
    "teacher": {
-    "introduce": "In this problem we choose a unit of capacity.",
-    "ell": "Read it aloud.",
-    "tier2": "Allow the unit chart."
+    "introduce": "In this problem we choose a unit of length and a unit of capacity.",
+    "ell": "Students say: “What do I *measure*? / Is it small or big? | Length of a book: [cm]. / A fish tank holds [L].”",
+    "tier2": "Do the book only. Ask, is it longer or shorter than 1 m?"
    }
   },
   {

@@ -29,6 +29,8 @@
   "baec0bfaaf": "*Ones under ones*, / not under the first digit. | 438,321 + 421 = [438,742]. / It is [false].",
   "7d518d5810": "19,999 is *1 less* than 20,000. / I take away 20,000. / Then I add 1. | 52,318 − 20,000 = [32,318]. / 32,318 + 1 = [32,319]. / 52,318 − 19,999 = [32,319].",
   "5456f40922": "Pick 1 number. / Subtract it from 75,000. | [41,382] + [33,618] = 75,000",
-  "39cd491e8c": "Add 2 prices. / Is the total QR 45,500 or less? | QR [23,900] + QR [17,680] / = QR [41,580]"
+  "39cd491e8c": "Add 2 prices. / Is the total QR 45,500 or less? | QR [23,900] + QR [17,680] / = QR [41,580]",
+  "53c3d82fec": "0 − 5: not enough. / I *exchange* 1 ten. | 753,450 − 268,125 / = [485,325].",
+  "8b5cb32a5d": "Ones under ones. / Not enough? I *exchange*. | 81,342 − 36,518 / = [44,824]."
  }
 }

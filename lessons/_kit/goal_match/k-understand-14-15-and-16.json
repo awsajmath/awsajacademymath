@@ -1,0 +1,280 @@
+{
+ "id": "K_Understand_14_15_and_16",
+ "module": "k_understand_14_15_and_16",
+ "gap": "The Exit could be done by counting all in ones. The goal is 1 ten and some ones.",
+ "new": {
+  "exit-0": {
+   "item": "dict(wide=True, prompt=\"How many beads?\", svg=beadstring(16), work=AN(fr(\"1 ten and {B} ones. There are {B}.\"), \"6\", \"16\"), a=\"6 ones. There are 16.\")",
+   "g": {
+    "intro": "In this problem we count beads: 1 ten and some ones.",
+    "teach": "10 red beads are 1 ten. The white beads are the ones: 6. 1 ten and 6 ones is 16.",
+    "how": [
+     "See the 10 red beads: 1 ten.",
+     "Count the white beads: 6. Write 6.",
+     "Say 10. Count on to 16. Write 16."
+    ],
+    "say": "10 red beads / are *1 ten*. | 1 ten and [6] ones / is [16].",
+    "tier": "Smaller: 1 ten and 2 ones first: 12.",
+    "watch": "Writing 16 ones (counts all the beads). Response: “The red beads are the ten. Count only the white beads.”",
+    "concrete": [
+     "Use a 20-bead string: 10 red, then white.",
+     "Slide 10 red beads. Slide 6 white beads.",
+     "Say 10. Count on the white beads."
+    ],
+    "visual": [
+     "Point to the 10 red beads: 1 ten.",
+     "Count the white beads: the ones.",
+     "Write the ones. Then write how many beads."
+    ],
+    "words": "How many red beads? How many white beads?",
+    "best": [
+     {
+      "k": "rekenrek",
+      "beads": 20,
+      "show": 16
+     },
+     {
+      "k": "tenframe",
+      "count": 10,
+      "count2": 6,
+      "frames": 2
+     },
+     {
+      "k": "bundles",
+      "tens": 1,
+      "ones": 6
+     }
+    ]
+   },
+   "g3": {
+    "say": "Show me what you learned today.",
+    "ask": "How many ones? How many beads?",
+    "right": "6 ones · 16",
+    "mistake": "Writes 16 ones: counts the ten as ones too."
+   },
+   "steps": {
+    "goal": "We find: how many ones and how many beads.",
+    "steps": [
+     "The 10 red beads are 1 ten.",
+     "Count the white beads. They are the ones: 6.",
+     "1 ten and 6 ones. Write the ten first, then the ones.",
+     "So there are 16 beads: 1 ten and 6 ones."
+    ],
+    "why": "10 and 6 more is 16.",
+    "say": [
+     "10 red beads: 1 ten.",
+     "6 white beads: 6 ones.",
+     "1 ten and 6 ones is 16."
+    ],
+    "answer": "1 ten and 6 ones is 16.",
+    "keep": [
+     {
+      "k": "own",
+      "marks": [
+       [
+        "ring",
+        3,
+        -2,
+        388,
+        54
+       ],
+       [
+        "t",
+        194.0,
+        72,
+        "1 ten",
+        "b",
+        26
+       ]
+      ],
+      "crop": [
+       0,
+       -6,
+       639,
+       92
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "ring",
+        3,
+        -2,
+        388,
+        54
+       ],
+       [
+        "t",
+        194.0,
+        72,
+        "1 ten",
+        "b",
+        26
+       ],
+       [
+        "t",
+        419,
+        72,
+        "1",
+        "b",
+        24
+       ],
+       [
+        "t",
+        457,
+        72,
+        "2",
+        "b",
+        24
+       ],
+       [
+        "t",
+        495,
+        72,
+        "3",
+        "b",
+        24
+       ],
+       [
+        "t",
+        533,
+        72,
+        "4",
+        "b",
+        24
+       ],
+       [
+        "t",
+        571,
+        72,
+        "5",
+        "b",
+        24
+       ],
+       [
+        "t",
+        609,
+        72,
+        "6",
+        "b",
+        24
+       ]
+      ],
+      "crop": [
+       0,
+       -6,
+       639,
+       92
+      ]
+     },
+     [
+      {
+       "k": "own",
+       "marks": [
+        [
+         "ring",
+         3,
+         -2,
+         388,
+         54
+        ],
+        [
+         "t",
+         194.0,
+         72,
+         "1 ten",
+         "b",
+         26
+        ]
+       ],
+       "crop": [
+        0,
+        -6,
+        639,
+        92
+       ],
+       "h": 110
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "pv",
+         [
+          "Tens",
+          "Ones"
+         ],
+         [
+          [
+           "1",
+           "6"
+          ]
+         ]
+        ]
+       ]
+      }
+     ],
+     [
+      {
+       "k": "own",
+       "marks": [
+        [
+         "ring",
+         3,
+         -2,
+         388,
+         54
+        ],
+        [
+         "t",
+         194.0,
+         72,
+         "1 ten",
+         "b",
+         26
+        ]
+       ],
+       "crop": [
+        0,
+        -6,
+        639,
+        92
+       ],
+       "h": 110
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "pv",
+         [
+          "Tens",
+          "Ones"
+         ],
+         [
+          [
+           "1",
+           "6"
+          ]
+         ]
+        ],
+        [
+         "eq",
+         "10 + 6 = {b:16}",
+         34
+        ]
+       ]
+      }
+     ]
+    ],
+    "pic": {
+     "first": true,
+     "see": []
+    }
+   },
+   "line": "Shows 16 as 1 ten and 6 ones.",
+   "materials": "1 string of 20 beads"
+  }
+ }
+}

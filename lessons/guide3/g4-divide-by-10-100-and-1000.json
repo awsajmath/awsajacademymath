@@ -75,11 +75,11 @@
   },
   {
    "n": 9,
-   "say": "Dividing by 10 moves every digit 1 place to the right.",
-   "ask": "What is 380 ÷ 10?",
+   "say": "÷ 10 is 1 place right, ÷ 100 is 2 places, ÷ 1,000 is 3 places.",
+   "ask": "How does the 8 move for ÷ 1,000?",
    "look_for": {
-    "right": "38",
-    "mistake": "Writes 380: does not move the digits."
+    "right": "3 places right: 8. It is in the ones now.",
+    "mistake": "Writes 80: moves the 8 only 2 places."
    }
   },
   {
@@ -193,9 +193,9 @@
   {
    "n": 22,
    "say": "Work alone and show me what you learned today.",
-   "ask": "What is 4,700 ÷ 100?",
+   "ask": "How many places do the digits move for ÷ 100? For ÷ 1,000?",
    "look_for": {
-    "right": "47",
+    "right": "47 and 29",
     "mistake": "Writes 470: moves the digits only 1 place."
    }
   },

@@ -29,6 +29,7 @@
   "16a1bce104": "Give the first step: 4b = 24 is written. Student does 24 ÷ 4, then checks.",
   "e76ad5b7f2": "Give the first step: 2y = 12 is written. Student shares 12 into 2 boxes.",
   "73fd61f2a8": "Show 2 answers: 1 that works and 1 that does not. Ask, which one works? Then find 1 more.",
-  "4e8f660bc7": "Give the first number. The student finds the rest, then tries a different first number."
+  "4e8f660bc7": "Give the first number. The student finds the rest, then tries a different first number.",
+  "1ad14fb62e": "Exit: no change to the task. Read it aloud; answer by pointing or saying."
  }
 }

@@ -1,0 +1,158 @@
+{
+ "id": "G1_Subtract_from_a_10",
+ "module": "g1_subtract_from_a_10",
+ "gap": "We Do 3 was a 2-step story with no boxes for the answers. No I Do shows 2 steps, and it is not the goal.",
+ "new": {
+  "wedo-2": {
+   "item": "dict(prompt=\"Dana has 6 packs of 10 candies. Dana gives 7 away. How many are left?\", svg=packs10(6), work=AN(if_then(7, None, 60, 7, None), \"3\", \"53\"), a=\"If 10 − 7 = 3, then 60 − 7 = 53.\", notes=\"Ask: how many candies in 6 packs? 60. 10 − 7 = 3, so 60 − 7 = 53. 1 pack is open.\")",
+   "g": {
+    "intro": "In this problem we take 7 away from 6 tens.",
+    "teach": "6 packs of 10 is 60. 10 − 7 = 3, so 60 − 7 = 53. There is 1 ten fewer.",
+    "how": [
+     "Count the packs in 10s: 60.",
+     "Take 7 from 1 pack: 10 − 7 = 3.",
+     "5 full packs and 3 are left: 53."
+    ],
+    "say": "The *bond to 10* / gives the ones. / There is 1 ten fewer. | 10 − 7 = [3], / so 60 − 7 = [53].",
+    "tier": "Use 2 packs of 10 first: 20 − 7.",
+    "watch": "Writing 63. Response: “Dana gives candies away. Is it more or less than 60?”",
+    "concrete": [
+     "Put out 6 ten rods.",
+     "Exchange 1 rod for 10 cubes. Take away 7 cubes.",
+     "Count what is left: 5 rods and 3 cubes, 53."
+    ],
+    "visual": [
+     "Draw 6 boxes. Write 10 in each.",
+     "Change 1 box to 10 dots. Cross out 7.",
+     "Count: 50 and 3 is 53."
+    ],
+    "words": "10 − 7 = 3, so 60 − 7 = 53. 1 ten is used.",
+    "best": [
+     {
+      "k": "numberline",
+      "from": 50,
+      "to": 60,
+      "step": 1,
+      "jumps": [
+       [
+        60,
+        53,
+        "−7"
+       ]
+      ]
+     },
+     {
+      "k": "base10",
+      "a": 60,
+      "b": 7,
+      "op": "-",
+      "cols": [
+       "T",
+       "O"
+      ],
+      "answer": 53
+     },
+     {
+      "k": "tenframe",
+      "count": 10
+     }
+    ]
+   },
+   "g3": {
+    "say": "Count the packs in 10s. Then use the bond to 10.",
+    "ask": "How many are left in the open pack?",
+    "right": "10 − 7 = 3, 60 − 7 = 53",
+    "mistake": "Writes 63: uses the bond but does not take away a ten."
+   },
+   "steps": {
+    "goal": "We find: how many candies are left.",
+    "steps": [
+     "6 packs of 10 is 60 candies.",
+     "Take 7 from 1 pack: 10 − 7 = 3.",
+     "5 full packs stay. That is 50.",
+     "So 60 − 7 = 53. 53 candies are left."
+    ],
+    "why": "The bond to 10 gives the ones. There is 1 ten fewer.",
+    "say": [
+     "10 take away 7 is 3.",
+     "There is 1 ten fewer.",
+     "60 − 7 = 53."
+    ],
+    "answer": "60 − 7 = 53. 53 candies are left.",
+    "keep": [
+     {
+      "k": "gk",
+      "p": [
+       [
+        "b10",
+        0,
+        6,
+        0,
+        {
+         "lab": "60"
+        }
+       ]
+      ]
+     },
+     {
+      "k": "gk",
+      "p": [
+       [
+        "tf",
+        10,
+        0,
+        {
+         "x": 7
+        }
+       ],
+       [
+        "eq",
+        "10 − 7 = {b:3}",
+        38
+       ]
+      ]
+     },
+     {
+      "k": "gk",
+      "p": [
+       [
+        "b10",
+        0,
+        5,
+        3,
+        {}
+       ],
+       [
+        "eq",
+        "50 + 3 = ?",
+        38
+       ]
+      ]
+     },
+     {
+      "k": "gk",
+      "p": [
+       [
+        "b10",
+        0,
+        5,
+        3,
+        {}
+       ],
+       [
+        "eq",
+        "60 − 7 = {b:53}",
+        38
+       ]
+      ]
+     }
+    ],
+    "pic": {
+     "first": true,
+     "see": []
+    }
+   },
+   "materials": "6 ten rods, 10 cubes"
+  }
+ }
+}

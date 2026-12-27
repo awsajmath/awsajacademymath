@@ -538,227 +538,22 @@
   }
  },
  "ido-1": {
-  "asks": {"n": 3, "1": "Is the mat longer or shorter than the string?"},
-  "goal": "We decide: which is shorter, the bench or the mat?",
+  "asks": {"n": 4, "1": "Pull the string straight. Does it get longer?"},
+  "goal": "We decide: which path is longer, A or B?",
   "steps": [
-   "The bench is as long as the string.",
-   "The mat is shorter than the string.",
-   "So circle mat. The mat is shorter than the bench."
+   "Lay a string on path A. Follow every bend.",
+   "Pull the string straight. It does not get longer or shorter.",
+   "The string is longer than path B.",
+   "So circle A. Path A is longer than path B."
   ],
-  "why": "The string goes from one thing to the other, so we can compare 2 things that do not move.",
+  "why": "A string can bend. When we pull it straight, it shows how long the path is.",
   "say": [
-   "The bench is as long as the string.",
-   "The mat is shorter than the string.",
-   "The mat is shorter than the bench."
+   "A string can bend.",
+   "Pull it straight.",
+   "Path A is longer."
   ],
-  "answer": "The mat is shorter than the bench.",
-  "pic": {
-   "fp": "b23wof",
-   "first": true,
-   "make": [
-    [
-     "Take a real string. Lay it along the bench. Start at one end.",
-     {
-      "k": "own",
-      "marks": [
-       [
-        "fill",
-        0,
-        146,
-        557.0,
-        72,
-        "w"
-       ],
-       [
-        "dot",
-        127.0,
-        34,
-        "g"
-       ],
-       [
-        "dot",
-        127.0,
-        108,
-        "g"
-       ]
-      ]
-     }
-    ],
-    [
-     "Pull the string straight. Is the bench longer than the string, shorter, or the same?",
-     {
-      "k": "own",
-      "marks": [
-       [
-        "fill",
-        0,
-        146,
-        557.0,
-        72,
-        "w"
-       ],
-       [
-        "dot",
-        543.0,
-        34,
-        "r"
-       ],
-       [
-        "dot",
-        543.0,
-        108,
-        "r"
-       ]
-      ]
-     }
-    ],
-    [
-     "Move the same string to the mat. Start at one end again.",
-     {
-      "k": "own",
-      "marks": [
-       [
-        "fill",
-        0,
-        0,
-        557.0,
-        72,
-        "w"
-       ],
-       [
-        "dot",
-        127.0,
-        182,
-        "g"
-       ],
-       [
-        "dot",
-        127.0,
-        108,
-        "g"
-       ]
-      ]
-     }
-    ],
-    [
-     "Is the mat longer than the string, shorter, or the same?",
-     {
-      "k": "own",
-      "marks": [
-       [
-        "fill",
-        0,
-        0,
-        557.0,
-        72,
-        "w"
-       ],
-       [
-        "dot",
-        387.0,
-        182,
-        "r"
-       ],
-       [
-        "dot",
-        543.0,
-        108,
-        "r"
-       ]
-      ]
-     }
-    ]
-   ],
-   "see": [
-    [
-     "Look at the bench, the mat and the string. The string is orange.",
-     {
-      "k": "own"
-     }
-    ],
-    [
-     "They all start at the same place. Put your finger on the start.",
-     {
-      "k": "own",
-      "marks": [
-       [
-        "line",
-        127.0,
-        2,
-        127.0,
-        216.0,
-        "g"
-       ]
-      ]
-     }
-    ],
-    [
-     "Look at the other end of the bench and the string. Which goes farther? Or are they the same?",
-     {
-      "k": "own",
-      "marks": [
-       [
-        "dot",
-        543.0,
-        34,
-        "r"
-       ],
-       [
-        "dot",
-        543.0,
-        108,
-        "r"
-       ]
-      ]
-     }
-    ],
-    [
-     "The bench is as long as the string. Now look at the mat and the string. Which goes farther? Or are they the same?",
-     {
-      "k": "own",
-      "marks": [
-       [
-        "dot",
-        387.0,
-        182,
-        "r"
-       ],
-       [
-        "dot",
-        543.0,
-        108,
-        "r"
-       ]
-      ]
-     }
-    ],
-    [
-     "The mat is shorter than the string. So which one is shorter, the bench or the mat? Circle it.",
-     {
-      "k": "own",
-      "marks": [
-       [
-        "dot",
-        543.0,
-        34,
-        "r"
-       ],
-       [
-        "dot",
-        387.0,
-        182,
-        "r"
-       ]
-      ]
-     }
-    ]
-   ],
-   "w": [
-    2,
-    3,
-    4
-   ]
-  }
+  "answer": "Path A is longer than path B.",
+  "pic": {"fp": "2813e9", "first": true, "make": [["Make a path with bends. Lay a real string on it. Start at one end.", {"k": "own", "crop": [0, 0, 430, 218], "marks": [["dot", 34, 118, "g"]]}], ["Hold the string where the path stops. Pull the string straight.", {"k": "own", "crop": [440, 10, 630.0, 100], "marks": [["dot", 470, 78, "g"], ["dot", 950, 78, "r"]]}], ["Put the string next to path B. Start at the same place. Which goes farther?", {"k": "own", "crop": [440, 10, 630.0, 170], "marks": [["line", 470, 52, 470, 172, "g"]]}]], "see": [["Look at path A. It bends. Path B is straight.", {"k": "own"}], ["The orange string goes on path A. It follows every bend.", {"k": "own", "crop": [0, 0, 430, 218], "marks": [["dot", 34, 118, "g"], ["dot", 390, 74, "r"]]}], ["Now the same string is pulled straight. It starts at the same place as path B.", {"k": "own", "crop": [440, 10, 630.0, 170], "marks": [["line", 470, 52, 470, 172, "g"]]}], ["So look at the other ends. Which goes farther, the string or path B? Circle the longer path.", {"k": "own", "crop": [440, 10, 630.0, 170], "marks": [["dot", 950, 78, "r"], ["dot", 854, 134, "r"]]}]], "w": [1, 2, 3, 3]}
  },
  "ido-2": {
   "asks": {"n": 3, "1": "Is the picture longer or shorter than the string?"},
@@ -2099,183 +1894,21 @@
   }
  },
  "wedo-1": {
-  "asks": {"n": 4, "1": "Pull the string straight. Does it get longer?"},
-  "goal": "We decide: which path is longer, A or B?",
+  "asks": {"n": 3, "1": "Is the mat longer or shorter than the string?"},
+  "goal": "We decide: which is shorter, the bench or the mat?",
   "steps": [
-   "Lay a string on path A. Follow every bend.",
-   "Pull the string straight. It does not get longer or shorter.",
-   "The string is longer than path B.",
-   "So circle A. Path A is longer than path B."
+   "The bench is as long as the string.",
+   "The mat is shorter than the string.",
+   "So circle mat. The mat is shorter than the bench."
   ],
-  "why": "A string can bend. When we pull it straight, it shows how long the path is.",
+  "why": "The string goes from one thing to the other, so we can compare 2 things that do not move.",
   "say": [
-   "A string can bend.",
-   "Pull it straight.",
-   "Path A is longer."
+   "The bench is as long as the string.",
+   "The mat is shorter than the string.",
+   "The mat is shorter than the bench."
   ],
-  "answer": "Path A is longer than path B.",
-  "pic": {
-   "fp": "2813e9",
-   "first": true,
-   "make": [
-    [
-     "Make a path with bends. Lay a real string on it. Start at one end.",
-     {
-      "k": "own",
-      "crop": [
-       0,
-       0,
-       430,
-       218
-      ],
-      "marks": [
-       [
-        "dot",
-        34,
-        118,
-        "g"
-       ]
-      ]
-     }
-    ],
-    [
-     "Hold the string where the path stops. Pull the string straight.",
-     {
-      "k": "own",
-      "crop": [
-       440,
-       10,
-       630.0,
-       100
-      ],
-      "marks": [
-       [
-        "dot",
-        470,
-        78,
-        "g"
-       ],
-       [
-        "dot",
-        950,
-        78,
-        "r"
-       ]
-      ]
-     }
-    ],
-    [
-     "Put the string next to path B. Start at the same place. Which goes farther?",
-     {
-      "k": "own",
-      "crop": [
-       440,
-       10,
-       630.0,
-       170
-      ],
-      "marks": [
-       [
-        "line",
-        470,
-        52,
-        470,
-        172,
-        "g"
-       ]
-      ]
-     }
-    ]
-   ],
-   "see": [
-    [
-     "Look at path A. It bends. Path B is straight.",
-     {
-      "k": "own"
-     }
-    ],
-    [
-     "The orange string goes on path A. It follows every bend.",
-     {
-      "k": "own",
-      "crop": [
-       0,
-       0,
-       430,
-       218
-      ],
-      "marks": [
-       [
-        "dot",
-        34,
-        118,
-        "g"
-       ],
-       [
-        "dot",
-        390,
-        74,
-        "r"
-       ]
-      ]
-     }
-    ],
-    [
-     "Now the same string is pulled straight. It starts at the same place as path B.",
-     {
-      "k": "own",
-      "crop": [
-       440,
-       10,
-       630.0,
-       170
-      ],
-      "marks": [
-       [
-        "line",
-        470,
-        52,
-        470,
-        172,
-        "g"
-       ]
-      ]
-     }
-    ],
-    [
-     "So look at the other ends. Which goes farther, the string or path B? Circle the longer path.",
-     {
-      "k": "own",
-      "crop": [
-       440,
-       10,
-       630.0,
-       170
-      ],
-      "marks": [
-       [
-        "dot",
-        950,
-        78,
-        "r"
-       ],
-       [
-        "dot",
-        854,
-        134,
-        "r"
-       ]
-      ]
-     }
-    ]
-   ],
-   "w": [
-    1,
-    2,
-    3,
-    3
-   ]
-  }
+  "answer": "The mat is shorter than the bench.",
+  "pic": {"fp": "b23wof", "first": true, "make": [["Take a real string. Lay it along the bench. Start at one end.", {"k": "own", "marks": [["fill", 0, 146, 557.0, 72, "w"], ["dot", 127.0, 34, "g"], ["dot", 127.0, 108, "g"]]}], ["Pull the string straight. Is the bench longer than the string, shorter, or the same?", {"k": "own", "marks": [["fill", 0, 146, 557.0, 72, "w"], ["dot", 543.0, 34, "r"], ["dot", 543.0, 108, "r"]]}], ["Move the same string to the mat. Start at one end again.", {"k": "own", "marks": [["fill", 0, 0, 557.0, 72, "w"], ["dot", 127.0, 182, "g"], ["dot", 127.0, 108, "g"]]}], ["Is the mat longer than the string, shorter, or the same?", {"k": "own", "marks": [["fill", 0, 0, 557.0, 72, "w"], ["dot", 387.0, 182, "r"], ["dot", 543.0, 108, "r"]]}]], "see": [["Look at the bench, the mat and the string. The string is orange.", {"k": "own"}], ["They all start at the same place. Put your finger on the start.", {"k": "own", "marks": [["line", 127.0, 2, 127.0, 216.0, "g"]]}], ["Look at the other end of the bench and the string. Which goes farther? Or are they the same?", {"k": "own", "marks": [["dot", 543.0, 34, "r"], ["dot", 543.0, 108, "r"]]}], ["The bench is as long as the string. Now look at the mat and the string. Which goes farther? Or are they the same?", {"k": "own", "marks": [["dot", 387.0, 182, "r"], ["dot", 543.0, 108, "r"]]}], ["The mat is shorter than the string. So which one is shorter, the bench or the mat? Circle it.", {"k": "own", "marks": [["dot", 543.0, 34, "r"], ["dot", 387.0, 182, "r"]]}]], "w": [2, 3, 4]}
  },
  "youdo-4": {
   "asks": {"n": 4, "2": "Is the string longer or shorter than path B?"},

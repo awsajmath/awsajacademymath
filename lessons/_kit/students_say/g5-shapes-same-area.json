@@ -26,6 +26,8 @@
   "338b68b7ae": "I *split* the shape / and count row by row. | 3 + 6 + 6 = [15]. / The area is [15] cm².",
   "18b79cac0b": "Each *factor pair* / makes a rectangle. | [1 by 12], [2 by 6] / or [3 by 4].",
   "9282a353dd": "It is not a *rectangle*, / so I count rows. | 2 + 2 + 8 = [12]. / It is [false].",
-  "77d83c6a5a": "Different shapes can have the same *area*. | The shape has an area / of [10] cm² / and is not a rectangle."
+  "77d83c6a5a": "Different shapes can have the same *area*. | The shape has an area / of [10] cm² / and is not a rectangle.",
+  "40183dbf87": "Each *factor pair* / makes a rectangle. | 2 × [8] = 16. / 4 × [4] = 16. / They have the *same area*.",
+  "de5dc7918b": "Each *factor pair* / makes a rectangle. | [1 by 18], [2 by 9] / or [3 by 6]."
  }
 }

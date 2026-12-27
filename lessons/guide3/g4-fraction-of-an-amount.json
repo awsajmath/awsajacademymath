@@ -120,11 +120,11 @@
   },
   {
    "n": 14,
-   "say": "Share 28 into 4 equal parts to find 1/4.",
-   "ask": "What is 1/4 of 28?",
+   "say": "Find 1 part first.",
+   "ask": "What is 2/3 of 18?",
    "look_for": {
-    "right": "7",
-    "mistake": "Writes 24: takes 4 away from 28 instead of sharing."
+    "right": "12 (18 ÷ 3 = 6, 6 × 2 = 12)",
+    "mistake": "Writes 6: forgets to multiply by 2."
    }
   },
   {
@@ -159,26 +159,26 @@
    "say": "Mark your own work with a colored pen.",
    "ask": "What did you get for each problem?",
    "look_for": {
-    "right": "1: 7 · 2: b) 40 (48 ÷ 6 = 8, 8 × 5 = 40) · 3: 2/3 of 30 = 20 and 4/5 of 20 = 16, so 2/3 of 30 is greater. · 4: 5, 6 and 7. With 4, the answer is exactly 20.",
+    "right": "1: 12 (18 ÷ 3 = 6, 6 × 2 = 12) · 2: b) 40 (48 ÷ 6 = 8, 8 × 5 = 40) · 3: 2/3 of 30 = 20 and 4/5 of 20 = 16, so 2/3 of 30 is greater. · 4: 5, 6 and 7. With 4, the answer is exactly 20.",
     "mistake": "Picks a) 8 in problem 2: stops after 48 ÷ 6 and does not multiply by 5."
    }
   },
   {
    "n": 19,
    "say": "Work alone and show me what you learned today.",
-   "ask": "What is 4/5 of 40?",
+   "ask": "What is 4/5 of 40? Is 3/4 of 32 equal to 8?",
    "look_for": {
-    "right": "1: 8. 32. · 2: True: both are 40.",
-    "mistake": "Writes 8: forgets to multiply by 4."
+    "right": "1: 8. 32. · 2: False: 3/4 of 32 = 24.",
+    "mistake": "Writes 8 for 4/5 of 40: forgets to multiply by 4."
    }
   },
   {
    "n": 20,
-   "say": "Find 1 part first.",
-   "ask": "What is 2/3 of 18?",
+   "say": "Share 28 into 4 equal parts to find 1/4.",
+   "ask": "What is 1/4 of 28?",
    "look_for": {
-    "right": "12 (18 ÷ 3 = 6, 6 × 2 = 12)",
-    "mistake": "Writes 6: forgets to multiply by 2."
+    "right": "7",
+    "mistake": "Writes 24: takes 4 away from 28 instead of sharing."
    }
   },
   {

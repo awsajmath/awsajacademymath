@@ -1,0 +1,197 @@
+{
+ "id": "G5_Solve_problems_with_division",
+ "module": "g5_solve_problems_with_division",
+ "gap": "The goal is to choose a way and answer the question. The exit gave the way and had no question. No You Do had a remainder.",
+ "swap": [
+  [
+   "youdo-1",
+   "youdo-5"
+  ]
+ ],
+ "new": {
+  "exit-0": {
+   "item": "dict(wide=True, prompt=\"258 people go on a trip. A van holds 8 people. Pick a way to divide. How many vans are needed?\", svg=\"\", work=AN(frs(\"258 ÷ 8 = {B} r {B}\", \"{B} vans are needed.\"), \"32\", \"2\", \"33\"), a=\"32 r 2. 33 vans: the 2 people need a van too.\", multistep=True)",
+   "g": {
+    "intro": "In this problem we pick a way to divide, then answer the question.",
+    "teach": "240 ÷ 8 = 30. 18 ÷ 8 = 2 r 2. So 258 ÷ 8 = 32 r 2. The 2 people left need 1 more van: 33.",
+    "how": [
+     "Pick a way. Here: break apart 258 into 240 and 18.",
+     "240 ÷ 8 = 30. 18 ÷ 8 = 2 r 2.",
+     "258 ÷ 8 = 32 r 2.",
+     "2 people need a van too: 33 vans."
+    ],
+    "say": "I *break apart* 258 / into 240 and 18. | 258 ÷ 8 = [32] r [2]. / 2 people need a van too. / [33] vans are needed.",
+    "tier": "Smaller: 18 people, 8 in a van. 2 r 2, so 3 vans.",
+    "watch": "Writing 32 vans. Response: “Where do the last 2 people go?”",
+    "concrete": [
+     "Take 18 counters and some cups. Put 8 in each cup.",
+     "2 cups are full and 2 counters are left. They need 1 more cup.",
+     "240 more people fill 30 more vans."
+    ],
+    "visual": [
+     "Draw a part-whole model: 258 on top, 240 and 18 below.",
+     "Write ÷ 8 under each part: 30 and 2 r 2."
+    ],
+    "words": "Which part of 258 is easy to divide by 8? What do we do with the people who are left?",
+    "best": [
+     {
+      "k": "partwhole",
+      "whole": 258,
+      "parts": [
+       240,
+       18
+      ]
+     },
+     {
+      "k": "equalgroups",
+      "groups": 32,
+      "each": 8,
+      "total": 258,
+      "remainder": 2,
+      "item": "people"
+     },
+     {
+      "k": "column",
+      "op": "÷",
+      "a": "258",
+      "b": "8",
+      "mode": "steps"
+     }
+    ]
+   },
+   "g3": {
+    "say": "Do the exit ticket on your own, then check how you feel.",
+    "ask": "Which way will you pick? What does the remainder mean?",
+    "right": "32 r 2; 33 vans",
+    "mistake": "Writes 32 vans: leaves out the 2 people who are left."
+   },
+   "steps": {
+    "goal": "We find: how many vans are needed.",
+    "steps": [
+     "Pick a way. Break apart 258 into 240 and 18.",
+     "240 ÷ 8 = 30. That is 30 full vans.",
+     "18 ÷ 8 = 2 r 2. That is 2 more full vans.",
+     "258 ÷ 8 = 32 r 2. 2 people have no van.",
+     "So 32 + 1 = 33. 33 vans are needed."
+    ],
+    "why": "Everyone needs a place. The 2 people who are left need 1 more van.",
+    "say": [
+     "Pick an easy way.",
+     "32 vans are full.",
+     "2 people need 1 more van."
+    ],
+    "answer": "258 ÷ 8 = 32 r 2. 33 vans are needed.",
+    "keep": [
+     {
+      "k": "gk",
+      "p": [
+       [
+        "pw",
+        "258",
+        [
+         "240",
+         "18"
+        ]
+       ]
+      ]
+     },
+     [
+      {
+       "k": "gk",
+       "p": [
+        [
+         "pw",
+         "258",
+         [
+          "240",
+          "18"
+         ]
+        ]
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "240 ÷ 8 = 30"
+       ],
+       "size": 36
+      }
+     ],
+     [
+      {
+       "k": "grp",
+       "n": 2,
+       "each": 8,
+       "as": "dot"
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "18 ÷ 8 = 2 r 2"
+       ],
+       "size": 36
+      }
+     ],
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "parts": [
+         [
+          70,
+          "32 full vans",
+          "b"
+         ],
+         [
+          22,
+          "2 left",
+          "y"
+         ]
+        ],
+        "top": "258 people"
+       }
+      ]
+     },
+     [
+      {
+       "k": "bar",
+       "rows": [
+        {
+         "parts": [
+          [
+           70,
+           "32 full vans",
+           "b"
+          ],
+          [
+           22,
+           "1 more",
+           "g"
+          ]
+         ],
+         "top": "258 people"
+        }
+       ]
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "eq",
+         "32 + 1 = {b:33} vans",
+         36
+        ]
+       ]
+      }
+     ]
+    ],
+    "pic": {
+     "first": true,
+     "see": []
+    }
+   },
+   "line": "32 r 2, so 33 vans: picks a way to divide and answers the question.",
+   "materials": "18 counters, 3 cups"
+  }
+ }
+}

@@ -75,11 +75,11 @@
   },
   {
    "n": 9,
-   "say": "Count the hidden faces at the back too.",
-   "ask": "How many faces does the prism have?",
+   "say": "I look at the faces. They tell me the name.",
+   "ask": "What shape are the faces of A?",
    "look_for": {
-    "right": "6",
-    "mistake": "Writes 3: counts only the faces we can see."
+    "right": "A rectangular prism · B pyramid · C cone",
+    "mistake": "Says “rectangle” for A: names 1 face, not the solid shape."
    }
   },
   {
@@ -166,9 +166,9 @@
   {
    "n": 19,
    "say": "Work alone, then check how you feel.",
-   "ask": "How many faces, edges and vertices are there?",
+   "ask": "What is its name? How many faces, edges and vertices?",
    "look_for": {
-    "right": "6 faces, 12 edges, 8 vertices",
+    "right": "rectangular prism; 6 faces, 12 edges, 8 vertices",
     "mistake": "Writes 3 faces: counts only the faces we can see."
    }
   },

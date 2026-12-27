@@ -26,6 +26,8 @@
   "9fe1312067": "200 mL is / the *volume* now. / The pitcher is half full. | 2 × 200 = [400]. / The capacity is about [400] mL.",
   "ce0f3568a6": "It is a *quarter* full. / 4 quarters make it full. | 4 × 2,000 = [8,000] mL. / That is [8] L.",
   "18bd01a2ae": "1 L is 1,000 mL. | [4] cups of [250] mL / = 1 L",
-  "3a441fe58e": "The *capacity* / is 2 times the volume inside. | inside: [300] mL capacity: [600] mL"
+  "3a441fe58e": "The *capacity* / is 2 times the volume inside. | inside: [300] mL capacity: [600] mL",
+  "b64b268fb5": "It looks a *quarter* full. / 4 quarters make it full. | 4 × 2,000 = [8,000] mL. / That is [8] L.",
+  "8eca5870c1": "It looks *half* full. / 2 halves make the whole. | 350 + 350 = [700]. / The capacity is about [700] mL."
  }
 }

@@ -21,24 +21,24 @@
   {
    "id": "K_Months_of_the_year-exit-1",
    "n": 1,
-   "prompt": "Circle the month after May.",
+   "prompt": "Circle the month before and the month after.",
    "kind": "text",
-   "answer_line": "June March",
-   "read_aloud": "Say: \"Circle the month after May.\" Point to the picture.",
+   "answer_line": "October December August",
+   "read_aloud": "Say: \"Circle the month before and the month after.\" Point to the picture.",
    "ccss": "K.CC.A.1 (readiness)",
    "source_lesson": {
     "title": "Months of the year",
     "url": "lessons/k-months-of-the-year/",
     "problem": "Exit 1"
    },
-   "answer": "June",
-   "answer_full": "June",
-   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 546 74\" width=\"546\" height=\"74\"><rect data-cell=\"0\" x=\"4\" y=\"4\" width=\"170\" height=\"66\" rx=\"10\" fill=\"#fff8e1\" stroke=\"#222\" stroke-width=\"2.6\"/><text x=\"89.0\" y=\"47.1\" font-family=\"Andika, sans-serif\" font-size=\"28\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">April</text><rect data-cell=\"0\" x=\"188\" y=\"4\" width=\"170\" height=\"66\" rx=\"10\" fill=\"#fff8e1\" stroke=\"#222\" stroke-width=\"2.6\"/><text x=\"273.0\" y=\"47.1\" font-family=\"Andika, sans-serif\" font-size=\"28\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">May</text><rect data-cell=\"0\" x=\"372\" y=\"4\" width=\"170\" height=\"66\" rx=\"10\" fill=\"#fff8e1\" stroke=\"#222\" stroke-width=\"2.6\"/><text x=\"457.0\" y=\"47.1\" font-family=\"Andika, sans-serif\" font-size=\"28\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">?</text></svg>",
-   "work": "<p class=\"choices\"><span class=\"ch\">June</span><span class=\"ch\">March</span></p>",
+   "answer": "Before September: August. After September: October.",
+   "answer_full": "Before September: August. After September: October.",
+   "svg": "<svg data-write=\"1\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 546 74\" width=\"546\" height=\"74\"><rect x=\"4\" y=\"4\" width=\"170\" height=\"66\" rx=\"10\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.6\"/><rect x=\"188\" y=\"4\" width=\"170\" height=\"66\" rx=\"10\" fill=\"#fff8e1\" stroke=\"#222\" stroke-width=\"2.6\"/><text x=\"273.0\" y=\"47.1\" font-family=\"Andika, sans-serif\" font-size=\"28\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">September</text><rect x=\"372\" y=\"4\" width=\"170\" height=\"66\" rx=\"10\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.6\"/></svg>",
+   "work": "<p class=\"choices\"><span class=\"ch\">October</span><span class=\"ch\">December</span><span class=\"ch\">August</span></p>",
    "teacher": {
-    "introduce": "In this problem we find the month after.",
-    "ell": "Read the question aloud.",
-    "tier2": "Read aloud; no prompting."
+    "introduce": "In this problem we find the month before September and the month after September.",
+    "ell": "Students say: “August, September, October. | *Before* September / is [August]. | *After* September / is [October].”",
+    "tier2": "1 part first: What month comes after September?"
    }
   },
   {

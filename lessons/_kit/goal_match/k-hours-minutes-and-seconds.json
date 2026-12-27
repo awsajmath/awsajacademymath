@@ -1,0 +1,530 @@
+{
+ "id": "K_Hours_minutes_and_seconds",
+ "module": "k_hours_minutes_and_seconds",
+ "gap": "The Exit asked only for seconds, and the I Do showed only seconds. The goal is also minutes and hours. We Do 4 read race times, which is not the goal.",
+ "new": {
+  "exit-0": {
+   "item": "dict(wide=True, prompt=\"Take a bath. Circle the unit.\", svg=nc(__import__(\"svg\")._svg(198, 240, '<rect x=\"4\" y=\"4\" width=\"190\" height=\"232\" rx=\"14\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.6\"/><g transform=\"translate(4,4)\"><path d=\"M22 96H168Q166 146 140 150H50Q24 146 22 96Z\" fill=\"#fff\" stroke=\"#222\" stroke-width=\"2.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M56 150v12M134 150v12\" fill=\"none\" stroke=\"#222\" stroke-width=\"2.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M34 96Q34 40 52 40Q68 40 68 56\" fill=\"none\" stroke=\"#8d98a4\" stroke-width=\"8\"/><circle cx=\"52\" cy=\"92\" r=\"13\" fill=\"#cfe6f8\" stroke=\"#5f9bd6\" stroke-width=\"2\"/><circle cx=\"76\" cy=\"86\" r=\"17\" fill=\"#cfe6f8\" stroke=\"#5f9bd6\" stroke-width=\"2\"/><circle cx=\"104\" cy=\"90\" r=\"15\" fill=\"#cfe6f8\" stroke=\"#5f9bd6\" stroke-width=\"2\"/><circle cx=\"130\" cy=\"86\" r=\"17\" fill=\"#cfe6f8\" stroke=\"#5f9bd6\" stroke-width=\"2\"/><circle cx=\"152\" cy=\"93\" r=\"11\" fill=\"#cfe6f8\" stroke=\"#5f9bd6\" stroke-width=\"2\"/><circle cx=\"112\" cy=\"62\" r=\"8\" fill=\"#cfe6f8\" stroke=\"#5f9bd6\" stroke-width=\"2\"/><circle cx=\"134\" cy=\"52\" r=\"6\" fill=\"#cfe6f8\" stroke=\"#5f9bd6\" stroke-width=\"2\"/></g><text x=\"99.0\" y=\"220\" font-family=\"Andika, sans-serif\" font-size=\"26\" text-anchor=\"middle\" fill=\"#222\">take a bath</text>')), work=U3, a=\"minutes\")",
+   "g": {
+    "intro": "In this problem we pick the unit for: take a bath.",
+    "teach": "A bath takes about 20 minutes.",
+    "how": [
+     "Think: take a bath. How long is it?",
+     "It is short: not seconds.",
+     "Circle minutes."
+    ],
+    "say": "Take a bath: / it is short. | It takes [minutes].",
+    "tier": "Clap 1 time. Is a bath longer than a clap?",
+    "watch": "Circling seconds. Response: “Can you take a bath in 1 clap?”",
+    "concrete": [
+     "Act it out: get in, wash, get out.",
+     "Clap 1 time. Which is longer?",
+     "Put 3 unit cards on the desk. Point to minutes."
+    ],
+    "visual": [
+     "Point to the picture on the slide.",
+     "Say: very short, short or long?",
+     "Point to the unit."
+    ],
+    "words": "Is it very short, short or long?",
+    "best": [
+     {
+      "k": "sorter",
+      "items": [
+       "take a bath"
+      ],
+      "answers": [
+       1
+      ],
+      "groups": [
+       "seconds",
+       "minutes",
+       "hours"
+      ]
+     },
+     {
+      "k": "clock",
+      "time": "6:00",
+      "to": "6:20",
+      "task": {
+       "t": "unit",
+       "u": "minutes",
+       "what": "Take a bath",
+       "why": "A bath takes about 20 minutes."
+      }
+     },
+     {
+      "k": "timer",
+      "label": "Timer",
+      "minutes": 1
+     }
+    ]
+   },
+   "steps": {
+    "goal": "We decide: does it take seconds, minutes or hours to take a bath?",
+    "steps": [
+     "Think: take a bath. How long does it take?",
+     "Longer than a clap. Not as long as a school day.",
+     "So it takes minutes. Circle minutes."
+    ],
+    "why": "A bath takes about 20 minutes.",
+    "say": [
+     "It is short.",
+     "It takes minutes."
+    ],
+    "answer": "minutes",
+    "keep": [
+     {
+      "k": "gk",
+      "p": [
+       [
+        "em",
+        "🛁",
+        "take a bath"
+       ]
+      ]
+     },
+     {
+      "k": "gk",
+      "p": [
+       [
+        "opt",
+        [
+         "very short",
+         [
+          "short",
+          "now"
+         ],
+         "long"
+        ],
+        {
+         "per": 3
+        }
+       ]
+      ]
+     },
+     {
+      "k": "gk",
+      "p": [
+       [
+        "opt",
+        [
+         "seconds",
+         [
+          "minutes",
+          "now"
+         ],
+         "hours"
+        ],
+        {
+         "per": 3
+        }
+       ]
+      ]
+     }
+    ],
+    "pic": {
+     "first": true,
+     "see": []
+    }
+   },
+   "materials": "3 unit cards, 1 timer",
+   "pick": [
+    1,
+    5
+   ],
+   "g3": {
+    "say": "Show me what you learned today.",
+    "ask": "Seconds, minutes or hours?",
+    "right": "1: minutes · 2: hours",
+    "mistake": "1: circles seconds: thinks all short things take seconds."
+   },
+   "line": "Picks minutes for a bath."
+  },
+  "exit-1": {
+   "item": "dict(wide=True, prompt=\"Fly to London. Circle the unit.\", svg=nc(__import__(\"svg\")._svg(198, 240, '<rect x=\"4\" y=\"4\" width=\"190\" height=\"232\" rx=\"14\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.6\"/><g transform=\"translate(4,4)\"><rect x=\"10\" y=\"10\" width=\"170\" height=\"150\" rx=\"10\" fill=\"#dff0fb\"/><ellipse cx=\"50\" cy=\"132\" rx=\"28\" ry=\"12\" fill=\"#fff\"/><ellipse cx=\"142\" cy=\"38\" rx=\"26\" ry=\"11\" fill=\"#fff\"/><path d=\"M40 62L22 40H40L62 74Z\" fill=\"#8a1538\" stroke=\"#222\" stroke-width=\"2.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M30 84Q30 72 52 72H132Q164 74 170 92Q160 104 134 104H56Q34 102 30 84Z\" fill=\"#fff\" stroke=\"#222\" stroke-width=\"2.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M84 92H116L84 138H68Z\" fill=\"#c9d3dc\" stroke=\"#222\" stroke-width=\"2.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M88 72H110L92 46H80Z\" fill=\"#c9d3dc\" stroke=\"#222\" stroke-width=\"2.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M146 82Q158 84 162 92H146Z\" fill=\"#9ecbe8\" stroke=\"#222\" stroke-width=\"2\"/><circle cx=\"62\" cy=\"84\" r=\"4\" fill=\"#5f9bd6\"/><circle cx=\"78\" cy=\"84\" r=\"4\" fill=\"#5f9bd6\"/><circle cx=\"94\" cy=\"84\" r=\"4\" fill=\"#5f9bd6\"/><circle cx=\"110\" cy=\"84\" r=\"4\" fill=\"#5f9bd6\"/><circle cx=\"126\" cy=\"84\" r=\"4\" fill=\"#5f9bd6\"/></g><text x=\"99.0\" y=\"220\" font-family=\"Andika, sans-serif\" font-size=\"26\" text-anchor=\"middle\" fill=\"#222\">fly to London</text>')), work=U3, a=\"hours\")",
+   "g": {
+    "intro": "In this problem we pick the unit for: fly to London.",
+    "teach": "The plane trip is about 7 hours.",
+    "how": [
+     "Think: fly to London. How long is it?",
+     "It is long: not minutes.",
+     "Circle hours."
+    ],
+    "say": "Fly to London: / it is long. | It takes [hours].",
+    "tier": "Show Qatar and London on a map. Is it near or far?",
+    "watch": "Circling minutes. Response: “Is it as short as brushing your teeth?”",
+    "concrete": [
+     "Find Qatar and London on a map or a globe.",
+     "Move a toy plane slowly from Qatar to London.",
+     "Put 3 unit cards on the desk. Point to hours."
+    ],
+    "visual": [
+     "Point to the picture on the slide.",
+     "Say: very short, short or long?",
+     "Point to the unit."
+    ],
+    "words": "Is it very short, short or long?",
+    "best": [
+     {
+      "k": "sorter",
+      "items": [
+       "fly to London"
+      ],
+      "answers": [
+       2
+      ],
+      "groups": [
+       "seconds",
+       "minutes",
+       "hours"
+      ]
+     },
+     {
+      "k": "clock",
+      "time": "8:00",
+      "to": "3:00",
+      "task": {
+       "t": "unit",
+       "u": "hours",
+       "what": "Fly to London",
+       "why": "The plane trip is about 7 hours."
+      }
+     },
+     {
+      "k": "timer",
+      "label": "Timer",
+      "minutes": 1
+     }
+    ]
+   },
+   "steps": {
+    "goal": "We decide: does it take seconds, minutes or hours to fly to London?",
+    "steps": [
+     "Think: fly to London. How long does it take?",
+     "The plane flies far. It takes as long as a school day.",
+     "So it takes hours. Circle hours."
+    ],
+    "why": "The plane trip is about 7 hours.",
+    "say": [
+     "It is long.",
+     "It takes hours."
+    ],
+    "answer": "hours",
+    "keep": [
+     {
+      "k": "gk",
+      "p": [
+       [
+        "em",
+        "✈️",
+        "fly to London"
+       ]
+      ]
+     },
+     {
+      "k": "gk",
+      "p": [
+       [
+        "opt",
+        [
+         "very short",
+         "short",
+         [
+          "long",
+          "now"
+         ]
+        ],
+        {
+         "per": 3
+        }
+       ]
+      ]
+     },
+     {
+      "k": "gk",
+      "p": [
+       [
+        "opt",
+        [
+         "seconds",
+         "minutes",
+         [
+          "hours",
+          "now"
+         ]
+        ],
+        {
+         "per": 3
+        }
+       ]
+      ]
+     }
+    ],
+    "pic": {
+     "first": true,
+     "see": []
+    }
+   },
+   "materials": "3 unit cards, 1 timer",
+   "pick": [
+    1,
+    5
+   ],
+   "g3": {
+    "say": "Show me what you learned today.",
+    "ask": "Seconds, minutes or hours?",
+    "right": "1: minutes · 2: hours",
+    "mistake": "1: circles seconds: thinks all short things take seconds."
+   },
+   "line": "Picks hours for a long trip."
+  },
+  "ido-1": {
+   "item": "dict(wide=True, prompt=\"Which one takes hours? Circle it.\", svg=nc(__import__(\"svg\")._svg(418, 240, '<rect x=\"4\" y=\"4\" width=\"190\" height=\"232\" rx=\"14\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.6\"/><g transform=\"translate(4,4)\"><rect x=\"34\" y=\"18\" width=\"112\" height=\"136\" fill=\"#fff\" stroke=\"#222\" stroke-width=\"2.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"122\" cy=\"44\" r=\"12\" fill=\"#f2c94c\"/><path d=\"M58 92H106V134H58Z\" fill=\"#f6d28b\" stroke=\"#222\" stroke-width=\"2.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M50 92L82 62L114 92Z\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"2.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M76 134V110H88V134\" fill=\"#8a5a2b\" stroke=\"#222\" stroke-width=\"2.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M42 134H138\" stroke=\"#3f9b3a\" stroke-width=\"5\"/><path d=\"M126 118L160 70L172 78L138 126L124 130Z\" fill=\"#2f6fd1\" stroke=\"#222\" stroke-width=\"2.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><text x=\"99.0\" y=\"220\" font-family=\"Andika, sans-serif\" font-size=\"26\" text-anchor=\"middle\" fill=\"#222\">draw a picture</text><rect x=\"224\" y=\"4\" width=\"190\" height=\"232\" rx=\"14\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.6\"/><g transform=\"translate(224,4)\"><rect x=\"10\" y=\"10\" width=\"170\" height=\"70\" rx=\"8\" fill=\"#dff0fb\"/><circle cx=\"150\" cy=\"36\" r=\"16\" fill=\"#f2c94c\"/><path d=\"M10 74Q30 66 52 74T94 74T136 74T180 74V108H10Z\" fill=\"#5f9bd6\"/><path d=\"M10 104H180V152Q180 160 172 160H18Q10 160 10 152Z\" fill=\"#f3dfa8\"/><path d=\"M68 62V148\" stroke=\"#8a5a2b\" stroke-width=\"6\"/><path d=\"M22 72Q30 30 68 28Q106 30 114 72Q102 62 91 72Q80 62 68 72Q56 62 45 72Q34 62 22 72Z\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"2.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"130\" cy=\"132\" r=\"13\" fill=\"#fff\" stroke=\"#222\" stroke-width=\"2.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M118 128Q130 134 142 128\" fill=\"none\" stroke=\"#d62828\" stroke-width=\"4\"/></g><text x=\"319.0\" y=\"220\" font-family=\"Andika, sans-serif\" font-size=\"26\" text-anchor=\"middle\" fill=\"#222\">a beach day</text>')), work=choices([\"draw a picture\", \"a beach day\"]), a=\"A beach day takes hours.\", notes=\"Think about each one. Drawing a picture is short: minutes. A day at the beach is long: hours.\")",
+   "g": {
+    "intro": "In this problem we find the one that takes hours.",
+    "teach": "Minutes are short. Hours are long. A beach day is much longer than drawing a picture.",
+    "how": [
+     "Draw a picture: short. That is minutes.",
+     "A beach day: long. That is hours.",
+     "Circle a beach day."
+    ],
+    "say": "Draw a picture: / it takes [minutes]. | A beach day: / it takes [hours].",
+    "tier": "1 picture first: a beach day. Is it short or long?",
+    "watch": "Circling draw a picture. Response: “Do you draw all day?”",
+    "concrete": [
+     "Draw a small picture while a 1 minute timer runs.",
+     "Talk about a day at the beach: morning to evening.",
+     "Put each picture under a unit card."
+    ],
+    "visual": [
+     "Point to the 2 pictures on the slide.",
+     "Say short or long for each one.",
+     "Point to the long one."
+    ],
+    "words": "Is it short or long?",
+    "best": [
+     {
+      "k": "sorter",
+      "items": [
+       "draw a picture",
+       "a beach day"
+      ],
+      "answers": [
+       1,
+       2
+      ],
+      "groups": [
+       "seconds",
+       "minutes",
+       "hours"
+      ]
+     },
+     {
+      "k": "timer",
+      "label": "Timer",
+      "minutes": 1
+     },
+     {
+      "k": "clock",
+      "time": "8:00",
+      "to": "9:00"
+     }
+    ]
+   },
+   "g3": {
+    "say": "I think: short or long?",
+    "ask": "Which one is long?",
+    "right": "A beach day",
+    "mistake": "Circles draw a picture: mixes up minutes and hours."
+   },
+   "steps": {
+    "goal": "We decide: which one takes hours?",
+    "steps": [
+     "Draw a picture. This is short. It takes minutes.",
+     "A beach day. This is long. It takes hours.",
+     "So a beach day takes hours. Circle a beach day."
+    ],
+    "why": "Hours are long. Minutes are short.",
+    "say": [
+     "Drawing takes minutes.",
+     "A beach day takes hours."
+    ],
+    "answer": "A beach day takes hours.",
+    "keep": [
+     {
+      "k": "own",
+      "marks": [
+       [
+        "ring",
+        -2,
+        -2,
+        202,
+        246,
+        "b"
+       ],
+       [
+        "t",
+        99,
+        264,
+        "minutes",
+        "b",
+        30
+       ]
+      ],
+      "crop": [
+       -8,
+       -8,
+       434,
+       300
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "t",
+        99,
+        264,
+        "minutes",
+        "b",
+        30
+       ],
+       [
+        "t",
+        319,
+        264,
+        "hours",
+        "r",
+        30
+       ]
+      ],
+      "crop": [
+       -8,
+       -8,
+       434,
+       300
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "t",
+        99,
+        264,
+        "minutes",
+        "b",
+        30
+       ],
+       [
+        "t",
+        319,
+        264,
+        "hours",
+        "r",
+        30
+       ],
+       [
+        "ring",
+        218,
+        -2,
+        202,
+        246,
+        "r"
+       ]
+      ],
+      "crop": [
+       -8,
+       -8,
+       434,
+       300
+      ]
+     }
+    ],
+    "pic": {
+     "first": true,
+     "see": []
+    }
+   },
+   "materials": "1 timer, 3 unit cards, paper and a pencil",
+   "pick": [
+    1
+   ]
+  },
+  "wedo-3": {
+   "item": "dict(wide=True, prompt=\"60 seconds is 1 minute. Circle the longer time.\", svg=stopwatch(\"00:60\").replace('height=\"102.6\"', 'height=\"118\"'), work=choices([\"10 seconds\", \"1 minute\"]), a=\"1 minute\", notes=\"The stopwatch counts 60 seconds. That is 1 minute. 60 is more than 10, so 1 minute is longer.\")",
+   "g": {
+    "intro": "In this problem we learn that 1 minute is 60 seconds.",
+    "teach": "60 seconds is 1 minute. 60 is more than 10, so 1 minute is longer than 10 seconds.",
+    "how": [
+     "Read the stopwatch: 60 seconds.",
+     "Say it: 60 seconds is 1 minute.",
+     "Compare 60 and 10. 60 is more.",
+     "Circle 1 minute."
+    ],
+    "say": "1 *minute* is / [60] seconds. | 60 is more than 10. | [1 minute] is longer.",
+    "tier": "Feel it first: clap 10 times for 10 seconds. Then sit still for 1 minute. Which took longer?",
+    "watch": "Circling 10 seconds. Response: “10 is more than 1, but look at the word. 1 minute is 60 seconds.”",
+    "concrete": [
+     "Start a real stopwatch. Stop at 10 seconds.",
+     "Start again. Sit still and watch it go to 60 seconds.",
+     "Say: 60 seconds is 1 minute."
+    ],
+    "visual": [
+     "Point to the s on the stopwatch. Read the number above it: 60.",
+     "Read the 2 choices: 10 seconds, 1 minute.",
+     "Say 60 seconds for 1 minute. Which is more, 60 or 10?"
+    ],
+    "words": "I read the word, not only the number. 1 minute is 60 seconds.",
+    "best": [
+     {
+      "k": "timer",
+      "minutes": 1
+     },
+     {
+      "k": "numberline",
+      "from": 0,
+      "to": 60,
+      "step": 10,
+      "marks": [
+       10,
+       60
+      ]
+     },
+     {
+      "k": "compare",
+      "a": 60,
+      "b": 10
+     }
+    ]
+   },
+   "g3": {
+    "say": "60 seconds is 1 minute. I compare 60 and 10.",
+    "ask": "Which is longer, 10 seconds or 1 minute?",
+    "right": "1 minute. It is 60 seconds.",
+    "mistake": "Circles 10 seconds: sees 10 is more than 1."
+   },
+   "steps": {
+    "goal": "We find: the longer time, 10 seconds or 1 minute.",
+    "steps": [
+     "Read the stopwatch: 60 seconds.",
+     "60 seconds is 1 minute.",
+     "60 is more than 10.",
+     "So 1 minute is the longer time. Circle 1 minute."
+    ],
+    "why": "1 minute is 60 seconds, and 60 is more than 10.",
+    "say": [
+     "1 minute is 60 seconds.",
+     "60 is more than 10.",
+     "1 minute is longer."
+    ],
+    "answer": "1 minute is longer than 10 seconds."
+   },
+   "materials": "1 stopwatch or timer",
+   "pick": [
+    1
+   ]
+  }
+ }
+}

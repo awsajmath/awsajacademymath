@@ -111,11 +111,11 @@
   },
   {
    "n": 13,
-   "say": "Share 30 into 5 equal parts.",
-   "ask": "What is 30 ÷ 5?",
+   "say": "How much heavier? I find the gap. I subtract.",
+   "ask": "Do we add or subtract?",
    "look_for": {
-    "right": "6 g",
-    "mistake": "Writes 25 g, taking away 5."
+    "right": "80 − 20 = 60 kg",
+    "mistake": "Writes 100 kg: adds to find how much heavier."
    }
   },
   {
@@ -129,11 +129,11 @@
   },
   {
    "n": 15,
-   "say": "Start at 1 star and go as far as you can.",
-   "ask": "What is 10 + 70?",
+   "say": "How much heavier means subtract.",
+   "ask": "What is 50 − 20?",
    "look_for": {
-    "right": "80 g",
-    "mistake": "Writes 60 g, taking away."
+    "right": "30 g",
+    "mistake": "Writes 70 g, adding."
    }
   },
   {
@@ -159,26 +159,26 @@
    "say": "Mark your own work with a colored pen.",
    "ask": "What is 8 − 3?",
    "look_for": {
-    "right": "1: 80 g · 2: 77 kg · 3: 50 g + 10 g = 60 g · 40 g + 20 g = 60 g · 30 g + 20 g + 10 g = 60 g. There are 3 ways. A different order is the same way.",
+    "right": "1: 30 g · 2: 77 kg · 3: 50 g + 10 g = 60 g · 40 g + 20 g = 60 g · 30 g + 20 g + 10 g = 60 g. There are 3 ways. A different order is the same way.",
     "mistake": "Writes 11 kg, using 3 kg for the oranges."
    }
   },
   {
    "n": 19,
    "say": "Show me what you learned today on your own.",
-   "ask": "What is 40 + 50?",
+   "ask": "Do we add or subtract?",
    "look_for": {
-    "right": "1: 90 g · 2: 12 kg",
-    "mistake": "Writes 8 kg for 6 bags of 2 kg, adding."
+    "right": "1: 90 g · 2: 40 kg",
+    "mistake": "Writes 100 kg: adds to find how much heavier."
    }
   },
   {
    "n": 20,
-   "say": "How much heavier means subtract.",
-   "ask": "What is 50 − 20?",
+   "say": "Start at 1 star and go as far as you can.",
+   "ask": "What is 10 + 70?",
    "look_for": {
-    "right": "30 g",
-    "mistake": "Writes 70 g, adding."
+    "right": "80 g",
+    "mistake": "Writes 60 g, taking away."
    }
   },
   {

@@ -1,0 +1,187 @@
+{
+ "id": "PK_Continue_patterns_beyond_10_14_20",
+ "module": "pk_continue_patterns_beyond_10_14_20",
+ "gap": "The Exit had tower 13 missing, the same as We Do 1. The lesson is about 14 to 20.",
+ "new": {
+  "exit-0": {
+   "item": "dict(OLD, svg=stairs(15, 19, missing=(17,), s=16, gap=60), a=\"17: “17 comes after 16.”\")",
+   "g": {
+    "intro": "In this problem we find the missing tower.",
+    "teach": "After is 1 more. 1 more than 16 is 17.",
+    "how": [
+     "Count along: 15, 16.",
+     "Step to the gap: 17.",
+     "Say: “17 comes after 16.”"
+    ],
+    "say": "*After* is 1 more. | [17] comes / after [16].",
+    "tier": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+    "watch": "Saying 18, the tower after the gap. Note it; do not correct during the exit ticket.",
+    "concrete": [
+     "Build cube towers 15 to 19.",
+     "Take the 17 tower away.",
+     "Count along: 15, 16, gap. Build 17 again: 10 and 7."
+    ],
+    "visual": [
+     "Point along the number track: 16, the gap, 18.",
+     "The gap is 17."
+    ],
+    "words": "Count along the towers. Which one is missing?",
+    "best": [
+     {
+      "k": "numbertrack",
+      "from": 15,
+      "to": 19,
+      "hide": [
+       17
+      ]
+     },
+     {
+      "k": "cube",
+      "towers": [
+       15,
+       16,
+       17,
+       18,
+       19
+      ]
+     },
+     {
+      "k": "numcards",
+      "from": 15,
+      "to": 19,
+      "hide": [
+       17
+      ]
+     }
+    ]
+   },
+   "g3": {
+    "say": "Count along the towers.",
+    "ask": "Which tower is missing?",
+    "right": "17: 17 comes after 16.",
+    "mistake": "Says 18: the tower after the gap."
+   },
+   "steps": {
+    "goal": "We find: the missing tower.",
+    "steps": [
+     "Point and say: 15, 16.",
+     "Step 1 more. What comes after 16?",
+     "So tower 17 is missing."
+    ],
+    "why": "Each tower has 1 more cube.",
+    "say": [
+     "16, 17, 18.",
+     "17 comes after 16."
+    ],
+    "answer": "Tower 17 is missing. 17 comes after 16.",
+    "keep": [
+     {
+      "k": "own",
+      "marks": [
+       [
+        "ring",
+        2,
+        310,
+        60,
+        60
+       ],
+       [
+        "ring",
+        118,
+        310,
+        60,
+        60
+       ]
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "ring",
+        118,
+        310,
+        60,
+        60
+       ],
+       [
+        "path",
+        "M150 296Q206 252 262 298M259 286L262 298L250 295",
+        "o"
+       ]
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "fill",
+        240,
+        318,
+        48,
+        44,
+        "w"
+       ],
+       [
+        "fill",
+        242,
+        150,
+        44,
+        60,
+        "w"
+       ],
+       [
+        "t",
+        264,
+        341,
+        "17",
+        "b",
+        34
+       ],
+       [
+        "t",
+        264,
+        180,
+        "17",
+        "b",
+        34
+       ]
+      ]
+     }
+    ],
+    "pic": {
+     "first": true,
+     "see": []
+    },
+    "boxes": [
+     "17",
+     "16"
+    ]
+   },
+   "draw": [
+    [
+     "fill",
+     240,
+     318,
+     48,
+     44,
+     "w"
+    ],
+    [
+     "t",
+     264,
+     341,
+     "17",
+     "r",
+     34
+    ]
+   ],
+   "show": [
+    "17",
+    "16"
+   ],
+   "line": "Says 17 and tells what it comes after. Note who says 18.",
+   "materials": "cubes, a number track to 20"
+  }
+ }
+}

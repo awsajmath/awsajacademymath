@@ -1,0 +1,316 @@
+{
+ "id": "G2_Measure_capacity_and_volume_in_litres_and_millilitres",
+ "module": "g2_measure_capacity_and_volume_in_litres_and_millilitres",
+ "gap": "The goal is liters and milliliters, but the Exit and You Do only asked for mL.",
+ "swap": [
+  [
+   "youdo-3",
+   "youdo-4"
+  ]
+ ],
+ "new": {
+  "exit-0": {
+   "item": "dict(wide=True, prompt=\"Find the volume.\", svg=J(1250, maxv=2000, n=8, labels=[4, 8]), work=AN(fr(\"Each interval is {B} mL.\"), \"250\") + AN(fr(\"{B} L {B} mL\"), \"1\", \"250\"), a=\"250 mL; 1 L 250 mL\")",
+   "g": {
+    "intro": "In this problem we find 1 interval. Then we write liters and milliliters.",
+    "teach": "From 1 L to 2 L is 1,000 mL in 4 equal steps: 250 mL each. The water is 1 step past 1 L: 1 L 250 mL.",
+    "how": [
+     "Find 1 L and 2 L.",
+     "Count the steps between them: 4.",
+     "1,000 ÷ 4 = 250.",
+     "1 L and 1 step: 1 L 250 mL."
+    ],
+    "say": "4 *intervals* / share 1,000 mL. / Each interval is [250] mL. | The water is past 1 L. / The volume is / [1] L [250] mL.",
+    "tier": "Find the 1 L mark first. Is the water above it or below it?",
+    "watch": "Writing 1 L 100 mL (every step is 100). Response: “How many steps from 1 L to 2 L?”",
+    "concrete": [
+     "Pour 1 L of water into a 2 L pitcher.",
+     "Pour in 250 mL more.",
+     "Read 1 L first. Then read the mL."
+    ],
+    "visual": [
+     "Point to 1 L and 2 L.",
+     "Count the steps between them: 4.",
+     "Write 250 on 1 step."
+    ],
+    "words": "Read the liters first. Then count on in mL.",
+    "best": [
+     {
+      "k": "jug",
+      "value": 1250,
+      "max": 2000,
+      "step": 250,
+      "minor": 2,
+      "unit": "ml"
+     },
+     {
+      "k": "countingstick",
+      "step": 250,
+      "from": 1000,
+      "ask": [
+       1
+      ],
+      "answer": 1250
+     },
+     {
+      "k": "numberline",
+      "from": 0,
+      "to": 2000,
+      "step": 250,
+      "labels": [
+       0,
+       1000,
+       2000
+      ],
+      "marks": [
+       {
+        "at": 1250,
+        "show": "?",
+        "answer": 1250
+       }
+      ]
+     }
+    ]
+   },
+   "g3": {
+    "say": "Show me what you learned today on your own.",
+    "ask": "What is each interval worth?",
+    "right": "250 mL; 1 L 250 mL",
+    "mistake": "Writes 1 L 100 mL: thinks every interval is 100 mL."
+   },
+   "steps": {
+    "goal": "We find: what 1 interval is worth, then the volume.",
+    "steps": [
+     "Find 2 labeled marks: 1 L and 2 L. There are 4 small steps between them.",
+     "From 1 L to 2 L is 1,000 mL. Share it into 4 equal steps: 1,000 ÷ 4 = 250.",
+     "Start at 1 L. Count on 1 step.",
+     "So 1 interval is 250 mL. The volume is 1 L 250 mL."
+    ],
+    "why": "The 4 equal steps share 1,000 mL. We count on from 1 L.",
+    "say": [
+     "Each step is 250 mL.",
+     "I start at 1 L.",
+     "The volume is 1 L 250 mL."
+    ],
+    "answer": "Each interval is 250 mL. The volume is 1 L 250 mL.",
+    "keep": [
+     {
+      "k": "own",
+      "marks": [
+       [
+        "ring",
+        72,
+        32,
+        62,
+        38
+       ],
+       [
+        "ring",
+        72,
+        169,
+        62,
+        38
+       ],
+       [
+        "path",
+        "M180,187.0 Q200,169.9 180,156.8",
+        "o"
+       ],
+       [
+        "t",
+        210,
+        169.9,
+        "1",
+        "k",
+        24
+       ],
+       [
+        "path",
+        "M180,152.8 Q200,135.6 180,122.5",
+        "o"
+       ],
+       [
+        "t",
+        210,
+        135.6,
+        "2",
+        "k",
+        24
+       ],
+       [
+        "path",
+        "M180,118.5 Q200,101.4 180,88.2",
+        "o"
+       ],
+       [
+        "t",
+        210,
+        101.4,
+        "3",
+        "k",
+        24
+       ],
+       [
+        "path",
+        "M180,84.2 Q200,67.1 180,54.0",
+        "o"
+       ],
+       [
+        "t",
+        210,
+        67.1,
+        "4",
+        "k",
+        24
+       ]
+      ]
+     },
+     [
+      {
+       "k": "own",
+       "marks": [
+        [
+         "path",
+         "M180,187.0 Q200,169.9 180,156.8",
+         "o"
+        ],
+        [
+         "t",
+         220,
+         169.9,
+         "250",
+         "k",
+         24
+        ],
+        [
+         "path",
+         "M180,152.8 Q200,135.6 180,122.5",
+         "o"
+        ],
+        [
+         "t",
+         220,
+         135.6,
+         "250",
+         "k",
+         24
+        ],
+        [
+         "path",
+         "M180,118.5 Q200,101.4 180,88.2",
+         "o"
+        ],
+        [
+         "t",
+         220,
+         101.4,
+         "250",
+         "k",
+         24
+        ],
+        [
+         "path",
+         "M180,84.2 Q200,67.1 180,54.0",
+         "o"
+        ],
+        [
+         "t",
+         220,
+         67.1,
+         "250",
+         "k",
+         24
+        ]
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "1,000 ÷ 4 = 250"
+       ]
+      }
+     ],
+     {
+      "k": "own",
+      "marks": [
+       [
+        "ring",
+        72,
+        169,
+        62,
+        38
+       ],
+       [
+        "path",
+        "M180,187.0 Q200,169.9 180,156.8",
+        "o"
+       ],
+       [
+        "t",
+        210,
+        169.9,
+        "1",
+        "k",
+        24
+       ]
+      ]
+     },
+     [
+      {
+       "k": "own",
+       "marks": [
+        [
+         "ring",
+         72,
+         169,
+         62,
+         38
+        ],
+        [
+         "path",
+         "M180,187.0 Q200,169.9 180,156.8",
+         "o"
+        ],
+        [
+         "t",
+         220,
+         169.9,
+         "250",
+         "k",
+         24
+        ]
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "1 L 250 mL"
+       ]
+      }
+     ]
+    ],
+    "pic": {
+     "first": true,
+     "see": []
+    }
+   },
+   "materials": "1 pitcher of 2 L, water",
+   "line": "Finds 1 interval and reads past 1 L: 1 L 250 mL.",
+   "draw": [
+    [
+     "path",
+     "M180,187 Q202,170 180,155",
+     "r"
+    ],
+    [
+     "t",
+     226,
+     170,
+     "250",
+     "r",
+     26
+    ]
+   ]
+  }
+ }
+}

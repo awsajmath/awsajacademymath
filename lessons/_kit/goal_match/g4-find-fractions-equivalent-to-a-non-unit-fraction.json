@@ -1,0 +1,80 @@
+{
+ "id": "G4_Equivalent_to_a_non_unit_fraction",
+ "module": "g4_equivalent_non_unit_fraction",
+ "gap": "We Do 3 divided the numerator and the denominator. No I Do shows it and nothing after it uses it. The Exit asks for a missing denominator.",
+ "new": {
+  "wedo-2": {
+   "like": "youdo-3",
+   "item": "dict(prompt=\"Write the missing numbers.\", svg=arrows((5, 6), (20, None), (\"×\", None), (\"×\", None), ask=False), a=\"× 4: 5/6 = 20/24\")",
+   "g": {
+    "intro": "In this problem we find a missing denominator.",
+    "teach": "5 × 4 = 20, so the denominator is also × 4: 6 × 4 = 24.",
+    "how": [
+     "Look at the numerators: 5 × 4 = 20.",
+     "Write × 4 on both arrows.",
+     "6 × 4 = 24."
+    ],
+    "say": "*Whatever* I do to the top, / I do to the bottom. | 5 × 4 = [20]. / 6 × 4 = [24].",
+    "tier": "Give the arrows: × 4 is written on both. Student finds 6 × 4.",
+    "watch": "Writing 21 (adds 15 to both). Response: “5 times what is 20?”",
+    "concrete": [
+     "Fold a paper strip into 6 equal parts. Color 5 parts.",
+     "Split each part into 4. There are 24 small parts. 20 are colored."
+    ],
+    "visual": [
+     "Draw 2 bars the same length: 6 parts and 24 parts.",
+     "Shade 5 parts on the top bar and 20 on the bottom bar."
+    ],
+    "words": "5 times what is 20? Do the same to the 6.",
+    "best": [
+     {
+      "k": "fractionstrips",
+      "dens": [
+       1,
+       6,
+       24
+      ],
+      "line": "5/6"
+     },
+     {
+      "k": "fractionbar",
+      "den": 24,
+      "shaded": 20
+     },
+     {
+      "k": "multchart",
+      "col": 4
+     }
+    ]
+   },
+   "g3": {
+    "say": "Find the top arrow first. The bottom arrow is the same.",
+    "ask": "5 times what is 20?",
+    "right": "× 4 on both arrows: 5/6 = 20/24",
+    "mistake": "Writes 5/6 = 20/21: adds 15 to the top and the bottom."
+   },
+   "steps": {
+    "goal": "We find: the multiplier and the missing denominator for 5/6 = 20/?.",
+    "steps": [
+     "Look at the numerators: 5 × 4 = 20.",
+     "The number is 4. Write × 4 on both arrows.",
+     "Do the same to the denominator: 6 × 4 = 24.",
+     "So × 4 on both arrows, and 5/6 = 20/24."
+    ],
+    "why": "Multiplying top and bottom by the same number splits each part, so the amount stays the same.",
+    "say": [
+     "5 × 4 = 20.",
+     "6 × 4 = 24.",
+     "5/6 = 20/24."
+    ],
+    "answer": "× 4 on both arrows: 5/6 = 20/24"
+   },
+   "show": [
+    "4",
+    "24",
+    "4"
+   ],
+   "materials": "1 paper strip"
+  }
+ }
+}

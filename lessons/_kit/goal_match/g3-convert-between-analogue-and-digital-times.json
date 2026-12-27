@@ -1,0 +1,372 @@
+{
+ "id": "G3_Convert_between_analogue_and_digital_times",
+ "module": "g3_convert_between_analogue_and_digital_times",
+ "gap": "The Exit prints p.m., so students never choose a.m. or p.m. Its time, 5:15, is the answer of We Do 2.",
+ "new": {
+  "ido-1": {
+   "item": "dict(OLD, wide=True, prompt=\"It is evening. Write the time and a.m. or p.m.\", work=AN(fr(\"{B} {B}\"), \"7:55\", \"p.m.\"), a=\"7:55 p.m.\")",
+   "g": {
+    "intro": "In this problem we read a “to” time. Then we write a.m. or p.m.",
+    "teach": "5 minutes to 8 is 55 minutes past 7. Evening is after 12 noon, so it is p.m.",
+    "how": [
+     "The hour hand is not at 8 yet: the hour is 7.",
+     "Count in 5s to the long hand: 55. Write 7:55.",
+     "Evening is after noon. Write p.m."
+    ],
+    "say": "The hour hand / is *before 8*, / so the hour is 7. | It is [7:55]. / Evening is *after noon*: [p.m.]",
+    "tier": "First ask: has the hour hand reached 8? Then count in 5s together.",
+    "watch": "Writing 8:55 or 8:05. Response: “Has the hour hand reached 8 yet?”",
+    "concrete": [
+     "Set a real clock to 7:55.",
+     "The hour hand is past 7 but not yet at 8. Write 7.",
+     "Count the minute hand in 5s from 12: 55."
+    ],
+    "visual": [
+     "Point to the short blue hand. It is past 7 but not yet at 8.",
+     "Point to the long red hand. Count in 5s from 12: 55.",
+     "Point to the night picture: after noon, p.m."
+    ],
+    "words": "Which hour has it passed? Is evening before noon or after noon?",
+    "best": [
+     {
+      "k": "clock",
+      "time": "7:55"
+     },
+     {
+      "k": "numberline",
+      "from": 0,
+      "to": 60,
+      "step": 5,
+      "labels": "all",
+      "marks": [
+       {
+        "at": 55,
+        "show": "?",
+        "answer": 55
+       }
+      ],
+      "label": "Minutes past the hour"
+     },
+     {
+      "k": "countingstick",
+      "step": 5
+     }
+    ]
+   },
+   "g3": {
+    "say": "In this problem we read the time. Then we write a.m. or p.m.",
+    "ask": "Has the hour hand reached 8? Is evening a.m. or p.m.?",
+    "right": "7:55 p.m.",
+    "mistake": "Writes 8:55: the hour hand is close to 8, but it is still 7."
+   },
+   "show": [
+    "p.m."
+   ],
+   "steps": {
+    "boxes": [
+     "7:55",
+     "p.m."
+    ],
+    "goal": "We find: the digital time, and a.m. or p.m.",
+    "steps": [
+     "Count in 5s from 12 to the long hand: 5, 10, 15, 20, 25, 30, 35, 40, 45, 50, 55.",
+     "The short hand is nearly at 8, but not there yet. It has gone past 7. That is the hour.",
+     "Write the hour, then :, then the minutes: 7:55.",
+     "So it is 7:55. Evening is after 12 noon: write p.m."
+    ],
+    "why": "The long hand shows 55 minutes, and the short hand has gone past 7. Evening is after noon.",
+    "say": [
+     "Count in 5s to the long hand.",
+     "The short hand is past 7.",
+     "It is 7:55 p.m."
+    ],
+    "answer": "The time is 7:55 p.m."
+   },
+   "materials": "1 real clock"
+  },
+  "exit-0": {
+   "item": "dict(OLD, wide=True, prompt=\"It is morning. Write the time and a.m. or p.m.\", svg=clock(9, 35, r=100), work=AN(fr(\"{B} {B}\"), \"9:35\", \"a.m.\"), a=\"9:35 a.m.\")",
+   "g": {
+    "intro": "In this problem we read the time. Then we write a.m. or p.m.",
+    "teach": "The hour hand has passed 9. The minute hand on 7 is 35 minutes. Morning is before noon: a.m.",
+    "how": [
+     "Read the hour: 9.",
+     "Count in 5s to the long hand: 35.",
+     "Morning is before noon. Write a.m."
+    ],
+    "say": "The 7 means [35 minutes]. / It is [9:35]. | Morning is *before noon*: / [a.m.]",
+    "tier": "Read only the hour first. Then count in 5s together.",
+    "watch": "Writing 9:07 or 10:35. Note it.",
+    "concrete": [
+     "Set a real clock to match the slide clock.",
+     "Read the hour from the short hand.",
+     "Count the long hand in 5s from 12: 35."
+    ],
+    "visual": [
+     "Point to the short blue hand. Say the hour it has passed.",
+     "Count the long red hand in 5s from 12.",
+     "Write 9:35. Write a.m."
+    ],
+    "words": "Hour first. Then count the minutes past in 5s.",
+    "best": [
+     {
+      "k": "clock",
+      "time": "9:35"
+     },
+     {
+      "k": "numberline",
+      "from": 0,
+      "to": 60,
+      "step": 5,
+      "labels": "all",
+      "marks": [
+       {
+        "at": 35,
+        "show": "?",
+        "answer": 35
+       }
+      ],
+      "label": "Minutes past the hour"
+     },
+     {
+      "k": "countingstick",
+      "step": 5,
+      "ask": [
+       7
+      ]
+     }
+    ]
+   },
+   "g3": {
+    "say": "Do the exit ticket on your own.",
+    "ask": "Which hour has the short hand passed? Is morning a.m. or p.m.?",
+    "right": "9:35 a.m.",
+    "mistake": "Writes 9:07: reads the 7 as 7 minutes."
+   },
+   "show": [
+    "a.m."
+   ],
+   "steps": {
+    "boxes": [
+     "9:35",
+     "a.m."
+    ],
+    "goal": "We find: the digital time, and a.m. or p.m.",
+    "steps": [
+     "Count in 5s from 12 to the long hand: 5, 10, 15, 20, 25, 30, 35.",
+     "The short hand is between 9 and 10. It has gone past 9. That is the hour.",
+     "Write the hour, then :, then the minutes: 9:35.",
+     "So it is 9:35. Morning is before 12 noon: write a.m."
+    ],
+    "why": "The long hand shows 35 minutes, and the short hand has gone past 9. Morning is before noon.",
+    "say": [
+     "Count in 5s to the long hand.",
+     "The short hand is past 9.",
+     "It is 9:35 a.m."
+    ],
+    "answer": "The time is 9:35 a.m.",
+    "pic": {
+     "first": true,
+     "see": []
+    },
+    "keep": [
+     {
+      "k": "own",
+      "marks": [
+       [
+        "t",
+        153.5,
+        7.3,
+        "5",
+        "o",
+        24
+       ],
+       [
+        "t",
+        192.7,
+        46.5,
+        "10",
+        "o",
+        24
+       ],
+       [
+        "t",
+        207.0,
+        100.0,
+        "15",
+        "o",
+        24
+       ],
+       [
+        "t",
+        192.7,
+        153.5,
+        "20",
+        "o",
+        24
+       ],
+       [
+        "t",
+        153.5,
+        192.7,
+        "25",
+        "o",
+        24
+       ],
+       [
+        "t",
+        100.0,
+        207.0,
+        "30",
+        "o",
+        24
+       ],
+       [
+        "t",
+        46.5,
+        192.7,
+        "35",
+        "o",
+        24
+       ]
+      ],
+      "crop": [
+       -22,
+       -16,
+       244,
+       232
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "ring",
+        22.0,
+        88.0,
+        24,
+        24
+       ],
+       [
+        "ring",
+        30.8,
+        55.0,
+        24,
+        24
+       ]
+      ],
+      "crop": [
+       -22,
+       -16,
+       244,
+       232
+      ]
+     },
+     [
+      {
+       "k": "own",
+       "marks": [
+        [
+         "t",
+         153.5,
+         7.3,
+         "5",
+         "o",
+         24
+        ],
+        [
+         "t",
+         192.7,
+         46.5,
+         "10",
+         "o",
+         24
+        ],
+        [
+         "t",
+         207.0,
+         100.0,
+         "15",
+         "o",
+         24
+        ],
+        [
+         "t",
+         192.7,
+         153.5,
+         "20",
+         "o",
+         24
+        ],
+        [
+         "t",
+         153.5,
+         192.7,
+         "25",
+         "o",
+         24
+        ],
+        [
+         "t",
+         100.0,
+         207.0,
+         "30",
+         "o",
+         24
+        ],
+        [
+         "t",
+         46.5,
+         192.7,
+         "35",
+         "o",
+         24
+        ]
+       ],
+       "crop": [
+        -22,
+        -16,
+        244,
+        232
+       ],
+       "h": 230
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "dig",
+         "9:35"
+        ]
+       ]
+      }
+     ],
+     [
+      {
+       "k": "own",
+       "crop": [
+        -22,
+        -16,
+        244,
+        232
+       ],
+       "h": 230
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "eq",
+         "9:35 a.m.",
+         44
+        ]
+       ]
+      }
+     ]
+    ]
+   },
+   "line": "Reads the clock in 5s and chooses a.m. for the morning.",
+   "materials": "1 real clock"
+  }
+ }
+}

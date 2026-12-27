@@ -64,20 +64,20 @@
   "answer": "There are 7 days in a week."
  },
  "youdo-1": {
-  "asks": {"n": 3, "1": "Which number do we say for December?"},
-  "goal": "We find: how many months are in a year.",
+  "asks": {"n": 5, "2": "Step back 1 from October. Which month?"},
+  "goal": "We find: the month before October.",
   "steps": [
-   "Say the months, January to December.",
-   "Count them: January 1, February 2 ... December 12.",
-   "So there are 12 months in a year."
+   "Say: August, September, October, November.",
+   "Step back 1 from October. It is September.",
+   "November comes after October.",
+   "So circle September."
   ],
-  "why": "January to December is 12 months.",
+  "why": "September comes just before October.",
   "say": [
-   "Say the months.",
-   "Count them.",
-   "1 year is 12 months."
+   "August, September, October.",
+   "September is before October."
   ],
-  "answer": "There are 12 months in a year."
+  "answer": "September comes before October."
  },
  "pre-1": {
   "goal": "We find: the day before Friday.",
@@ -313,20 +313,20 @@
   "answer": "January is the first month of the year."
  },
  "youdo-4": {
-  "asks": {"n": 5, "2": "Step back 1 from October. Which month?"},
-  "goal": "We find: the month before October.",
+  "asks": {"n": 3, "1": "Which number do we say for December?"},
+  "goal": "We find: how many months are in a year.",
   "steps": [
-   "Say: August, September, October, November.",
-   "Step back 1 from October. It is September.",
-   "November comes after October.",
-   "So circle September."
+   "Say the months, January to December.",
+   "Count them: January 1, February 2 ... December 12.",
+   "So there are 12 months in a year."
   ],
-  "why": "September comes just before October.",
+  "why": "January to December is 12 months.",
   "say": [
-   "August, September, October.",
-   "September is before October."
+   "Say the months.",
+   "Count them.",
+   "1 year is 12 months."
   ],
-  "answer": "September comes before October."
+  "answer": "There are 12 months in a year."
  },
  "youdo-6": {
   "asks": {"n": 4, "2": "Which numbers are under April 3?"},
@@ -958,274 +958,23 @@
   ]
  },
  "ido-1": {
-  "asks": {"n": 4, "3": "Which month comes next after April?"},
-  "goal": "We find: the month after April.",
+  "goal": "We find: the month before and the month after April.",
   "steps": [
-   "Say the months in order.",
-   "Stop at April.",
-   "Say the next month.",
-   "So the month after April is May. Circle May."
+   "Say the months in order. Stop at April.",
+   "The month just before April is March.",
+   "Go on 1 month. The month after April is May.",
+   "So circle March and May."
   ],
-  "why": "May comes just after April.",
+  "why": "The months always go in the same order.",
   "say": [
-   "March, April, May.",
-   "May comes after April."
+   "March is before April.",
+   "May is after April."
   ],
-  "answer": "The month after April is May.",
-  "pic": {
-   "fp": "eknl3y",
-   "make": [
-    [
-     "Put the month cards in order. Leave the ? card face down.",
-     {
-      "k": "gk",
-      "p": [
-       [
-        "trk",
-        [
-         "January",
-         "February",
-         "March",
-         "April",
-         "?"
-        ],
-        {
-         "per": 4
-        }
-       ]
-      ]
-     }
-    ],
-    [
-     "Say the months from January. Stop at the ? card.",
-     {
-      "k": "gk",
-      "p": [
-       [
-        "trk",
-        [
-         "January",
-         "February",
-         "March",
-         "April",
-         "?"
-        ],
-        {
-         "per": 4,
-         "now": 4
-        }
-       ]
-      ]
-     }
-    ],
-    [
-     "Hold up May. Hold up June. Which card goes there?",
-     [
-      {
-       "k": "gk",
-       "p": [
-        [
-         "trk",
-         [
-          "January",
-          "February",
-          "March",
-          "April",
-          "?"
-         ],
-         {
-          "per": 4,
-          "now": 4
-         }
-        ]
-       ]
-      },
-      {
-       "k": "cards",
-       "items": [
-        "May",
-        "June"
-       ]
-      }
-     ]
-    ]
-   ],
-   "see": [
-    [
-     "Point to March, then April. We find the month after April.",
-     {
-      "k": "own"
-     }
-    ],
-    [
-     "Say the months in order from January. What do you say after April?",
-     [
-      {
-       "k": "own",
-       "crop": [
-        -4,
-        -2,
-        554,
-        80
-       ],
-       "marks": [
-        [
-         "fill",
-         375,
-         7,
-         164,
-         60,
-         "w"
-        ],
-        [
-         "t",
-         457,
-         37,
-         "?",
-         "b",
-         34
-        ]
-       ]
-      },
-      {
-       "k": "gk",
-       "p": [
-        [
-         "trk",
-         [
-          "January",
-          "February",
-          "March",
-          "April",
-          "?"
-         ],
-         {
-          "per": 4,
-          "now": 4
-         }
-        ]
-       ]
-      }
-     ]
-    ],
-    [
-     "Try May. Say: March, April, May. Is this the order?",
-     {
-      "k": "own",
-      "crop": [
-       -4,
-       -2,
-       554,
-       80
-      ],
-      "marks": [
-       [
-        "fill",
-        375,
-        7,
-        164,
-        60,
-        "w"
-       ],
-       [
-        "t",
-        457,
-        37,
-        "May",
-        "b",
-        30
-       ],
-       [
-        "path",
-        "M372.0,4.0 h170.0 v66.0 h-170.0 Z",
-        "b"
-       ]
-      ]
-     }
-    ],
-    [
-     "Try June. Say: March, April, June. Is this the order?",
-     {
-      "k": "own",
-      "crop": [
-       -4,
-       -2,
-       554,
-       80
-      ],
-      "marks": [
-       [
-        "fill",
-        375,
-        7,
-        164,
-        60,
-        "w"
-       ],
-       [
-        "t",
-        457,
-        37,
-        "June",
-        "b",
-        30
-       ],
-       [
-        "path",
-        "M372.0,4.0 h170.0 v66.0 h-170.0 Z",
-        "b"
-       ]
-      ]
-     }
-    ],
-    [
-     "So circle the month.",
-     [
-      {
-       "k": "own",
-       "crop": [
-        -4,
-        -2,
-        554,
-        80
-       ],
-       "marks": [
-        [
-         "fill",
-         375,
-         7,
-         164,
-         60,
-         "w"
-        ],
-        [
-         "t",
-         457,
-         37,
-         "?",
-         "b",
-         34
-        ]
-       ]
-      },
-      {
-       "k": "gk",
-       "p": [
-        [
-         "opt",
-         [
-          "May",
-          "June"
-         ]
-        ]
-       ]
-      }
-     ]
-    ]
-   ]
-  },
+  "answer": "Before April is March. After April is May.",
+  "keep": [{"k": "gk", "p": [["trk", ["?", "April", "?"], {"now": 1}]]}, {"k": "gk", "p": [["trk", ["March", "April", "?"], {"now": 0}], ["t", "March is before April", "b", 24]]}, {"k": "gk", "p": [["trk", ["March", "April", "May"], {"now": 2}], ["t", "May is after April", "b", 24]]}, {"k": "gk", "p": [["trk", ["March", "April", "May"], {"now": [0, 2]}], ["opt", [["May", "now"], ["March", "now"], "June"]]]}],
+  "pic": {"first": true, "see": []},
   "fill": [
-   "May",
+   "March",
    "May"
   ]
  },
@@ -1918,224 +1667,20 @@
   ]
  },
  "wedo-2": {
-  "asks": {"n": 4, "2": "What does the top of the column say?"},
-  "goal": "We find: the day of June 14.",
+  "goal": "We find: the month before November.",
   "steps": [
-   "Find 14 on the calendar.",
-   "Go up to the day names.",
-   "The top of the column says Sun.",
-   "So June 14 is a Sunday. Circle Sunday."
+   "Find November.",
+   "Before: go back 1 month.",
+   "So the month before November is October. Circle October."
   ],
-  "why": "The name at the top tells the day for each date under it.",
+  "why": "October comes just before November.",
   "say": [
-   "I find 14.",
-   "I go up.",
-   "It is a Sunday."
+   "September, October, November.",
+   "October is before November."
   ],
-  "answer": "June 14 is a Sunday.",
-  "pic": {
-   "fp": "w8xtmk",
-   "make": [
-    [
-     "Take a calendar page for June. Point to 14.",
-     {
-      "k": "own"
-     }
-    ],
-    [
-     "Put a counter on 14.",
-     {
-      "k": "own",
-      "marks": [
-       [
-        "path",
-        "M49,133 a3,3 0 1,0 6,0 a3,3 0 1,0 -6,0",
-        "y"
-       ],
-       [
-        "path",
-        "M44,133 a8,8 0 1,0 16,0 a8,8 0 1,0 -16,0",
-        "y"
-       ],
-       [
-        "path",
-        "M39,133 a13,13 0 1,0 26,0 a13,13 0 1,0 -26,0",
-        "y"
-       ],
-       [
-        "path",
-        "M34,133 a18,18 0 1,0 36,0 a18,18 0 1,0 -36,0",
-        "y"
-       ],
-       [
-        "path",
-        "M29,133 a23,23 0 1,0 46,0 a23,23 0 1,0 -46,0",
-        "y"
-       ],
-       [
-        "path",
-        "M24,133 a28,28 0 1,0 56,0 a28,28 0 1,0 -56,0",
-        "y"
-       ],
-       [
-        "t",
-        52,
-        133,
-        "14",
-        "k",
-        28
-       ]
-      ]
-     }
-    ],
-    [
-     "Slide the counter up. Stop at the day names.",
-     {
-      "k": "own",
-      "marks": [
-       [
-        "path",
-        "M49,133 a3,3 0 1,0 6,0 a3,3 0 1,0 -6,0",
-        "y"
-       ],
-       [
-        "path",
-        "M44,133 a8,8 0 1,0 16,0 a8,8 0 1,0 -16,0",
-        "y"
-       ],
-       [
-        "path",
-        "M39,133 a13,13 0 1,0 26,0 a13,13 0 1,0 -26,0",
-        "y"
-       ],
-       [
-        "path",
-        "M34,133 a18,18 0 1,0 36,0 a18,18 0 1,0 -36,0",
-        "y"
-       ],
-       [
-        "path",
-        "M29,133 a23,23 0 1,0 46,0 a23,23 0 1,0 -46,0",
-        "y"
-       ],
-       [
-        "path",
-        "M24,133 a28,28 0 1,0 56,0 a28,28 0 1,0 -56,0",
-        "y"
-       ],
-       [
-        "t",
-        52,
-        133,
-        "14",
-        "k",
-        28
-       ],
-       [
-        "arrow",
-        90,
-        162,
-        90,
-        64,
-        "r"
-       ],
-       [
-        "path",
-        "M4.0,54.0 h96.0 v114.0 h-96.0 Z",
-        "b"
-       ]
-      ]
-     }
-    ]
-   ],
-   "see": [
-    [
-     "Look at the calendar. Find June 14. It has a ring.",
-     {
-      "k": "own"
-     }
-    ],
-    [
-     "Put your finger on 14. Go up to the day names.",
-     {
-      "k": "own",
-      "marks": [
-       [
-        "arrow",
-        90,
-        162,
-        90,
-        64,
-        "r"
-       ],
-       [
-        "path",
-        "M4.0,54.0 h96.0 v114.0 h-96.0 Z",
-        "b"
-       ]
-      ]
-     }
-    ],
-    [
-     "Look at the first letters at the top. Find the same letters here.",
-     [
-      {
-       "k": "own",
-       "marks": [
-        [
-         "arrow",
-         90,
-         162,
-         90,
-         64,
-         "r"
-        ],
-        [
-         "path",
-         "M4.0,54.0 h96.0 v114.0 h-96.0 Z",
-         "b"
-        ]
-       ]
-      },
-      {
-       "k": "gk",
-       "p": [
-        [
-         "opt",
-         [
-          "Sunday",
-          "Monday",
-          "Tuesday"
-         ]
-        ]
-       ]
-      }
-     ]
-    ],
-    [
-     "So circle the day.",
-     [
-      {
-       "k": "own",
-       "h": 170
-      },
-      {
-       "k": "gk",
-       "p": [
-        [
-         "opt",
-         [
-          "Sunday",
-          "Monday",
-          "Tuesday"
-         ]
-        ]
-       ]
-      }
-     ]
-    ]
-   ]
-  }
+  "answer": "October",
+  "keep": [{"k": "gk", "p": [["trk", ["?", "November", "December"], {"now": 1}]]}, {"k": "gk", "p": [["trk", ["September", "?", "November"], {"now": 2}]]}, {"k": "gk", "p": [["trk", ["September", "October", "November"], {"now": 1}], ["opt", ["September", ["October", "now"]]]]}],
+  "pic": {"first": true, "see": []}
  },
  "youdo-2": {
   "asks": {"n": 4, "3": "Which month comes next after March?"},
@@ -3594,363 +3139,25 @@
   }
  },
  "exit-0": {
-  "goal": "We find: the month after May.",
+  "goal": "We find: the month before and the month after September.",
   "steps": [
-   "Say the months in order. Stop at May.",
-   "Which month comes next? Say the months again.",
-   "So June comes after May. Circle June."
+   "Say the months in order. Stop at September.",
+   "The month just before September is August.",
+   "Go on 1 month. The month after September is October.",
+   "So circle August and October."
   ],
   "why": "The months always go in the same order.",
   "say": [
-   "I say the months in order.",
-   "April, May, June.",
-   "June comes after May."
+   "August is before September.",
+   "October is after September."
   ],
-  "answer": "June",
-  "keep": [
-   {
-    "k": "gk",
-    "p": [
-     [
-      "trk",
-      [
-       "January",
-       "February",
-       "March",
-       "April",
-       "May"
-      ],
-      {
-       "now": 4,
-       "per": 5
-      }
-     ]
-    ]
-   },
-   {
-    "k": "gk",
-    "p": [
-     [
-      "trk",
-      [
-       "April",
-       "May",
-       "?"
-      ],
-      {
-       "now": 2
-      }
-     ],
-     [
-      "opt",
-      [
-       [
-        "June",
-        ""
-       ],
-       [
-        "March",
-        ""
-       ]
-      ]
-     ]
-    ]
-   },
-   {
-    "k": "gk",
-    "p": [
-     [
-      "trk",
-      [
-       "April",
-       "May",
-       "June"
-      ],
-      {
-       "now": 2
-      }
-     ],
-     [
-      "opt",
-      [
-       [
-        "June",
-        "now"
-       ],
-       [
-        "March",
-        "dim"
-       ]
-      ]
-     ]
-    ]
-   }
-  ],
-  "pic": {
-   "fp": "3hak0h",
-   "make": [
-    [
-     "Put the month cards in order. Turn over 1 card.",
-     {
-      "k": "gk",
-      "p": [
-       [
-        "trk",
-        [
-         "January",
-         "February",
-         "March",
-         "April",
-         "May",
-         "?",
-         "July",
-         "August",
-         "September",
-         "October",
-         "November",
-         "December"
-        ],
-        {
-         "per": 4
-        }
-       ]
-      ]
-     }
-    ],
-    [
-     "Say the months from January. Stop at May.",
-     {
-      "k": "gk",
-      "p": [
-       [
-        "trk",
-        [
-         "January",
-         "February",
-         "March",
-         "April",
-         "May",
-         "?",
-         "July",
-         "August",
-         "September",
-         "October",
-         "November",
-         "December"
-        ],
-        {
-         "per": 4,
-         "now": 4
-        }
-       ]
-      ]
-     }
-    ],
-    [
-     "Which card goes next, March or June? Try each one.",
-     [
-      {
-       "k": "gk",
-       "p": [
-        [
-         "trk",
-         [
-          "January",
-          "February",
-          "March",
-          "April",
-          "May",
-          "?",
-          "July",
-          "August",
-          "September",
-          "October",
-          "November",
-          "December"
-         ],
-         {
-          "per": 4,
-          "now": 5
-         }
-        ]
-       ]
-      },
-      {
-       "k": "cards",
-       "items": [
-        "March",
-        "June"
-       ]
-      }
-     ]
-    ]
-   ],
-   "see": [
-    [
-     "Point to April. Point to May. What comes after May?",
-     {
-      "k": "own",
-      "marks": [
-       [
-        "ring",
-        370,
-        2,
-        174,
-        70
-       ]
-      ],
-      "crop": [
-       -4,
-       -2,
-       554,
-       80
-      ]
-     }
-    ],
-    [
-     "Try March. Say: April, May, March. Is this the order?",
-     {
-      "k": "own",
-      "marks": [
-       [
-        "fill",
-        376,
-        8,
-        162,
-        58,
-        "w"
-       ],
-       [
-        "fill",
-        376,
-        8,
-        162,
-        58,
-        "w"
-       ],
-       [
-        "t",
-        457,
-        37,
-        "March",
-        "b",
-        32
-       ]
-      ],
-      "crop": [
-       -4,
-       -2,
-       554,
-       80
-      ]
-     }
-    ],
-    [
-     "Try June. Say: April, May, June. Is this the order?",
-     {
-      "k": "own",
-      "marks": [
-       [
-        "fill",
-        376,
-        8,
-        162,
-        58,
-        "w"
-       ],
-       [
-        "fill",
-        376,
-        8,
-        162,
-        58,
-        "w"
-       ],
-       [
-        "t",
-        457,
-        37,
-        "June",
-        "b",
-        32
-       ]
-      ],
-      "crop": [
-       -4,
-       -2,
-       554,
-       80
-      ]
-     }
-    ],
-    [
-     "Check. Say the months in order. Go past May.",
-     [
-      {
-       "k": "own",
-       "crop": [
-        -4,
-        -2,
-        554,
-        80
-       ]
-      },
-      {
-       "k": "gk",
-       "p": [
-        [
-         "trk",
-         [
-          "January",
-          "February",
-          "March",
-          "April",
-          "May",
-          "?",
-          "July",
-          "August",
-          "September",
-          "October",
-          "November",
-          "December"
-         ],
-         {
-          "per": 4,
-          "now": 5
-         }
-        ]
-       ]
-      }
-     ]
-    ],
-    [
-     "So circle the month after May.",
-     [
-      {
-       "k": "own",
-       "crop": [
-        -4,
-        -2,
-        554,
-        80
-       ]
-      },
-      {
-       "k": "gk",
-       "p": [
-        [
-         "opt",
-         [
-          "March",
-          "June"
-         ]
-        ]
-       ]
-      }
-     ]
-    ]
-   ]
-  }
+  "answer": "Before September is August. After September is October.",
+  "keep": [{"k": "gk", "p": [["trk", ["?", "September", "?"], {"now": 1}]]}, {"k": "gk", "p": [["trk", ["August", "September", "?"], {"now": 0}], ["t", "August is before September", "b", 24]]}, {"k": "gk", "p": [["trk", ["August", "September", "October"], {"now": 2}], ["t", "October is after September", "b", 24]]}, {"k": "gk", "p": [["trk", ["August", "September", "October"], {"now": [0, 2]}], ["opt", [["October", "now"], "December", ["August", "now"]]]]}],
+  "pic": {"first": true, "see": []},
+  "fill": [
+   "August",
+   "October"
+  ]
  },
  "youdo-8": {
   "asks": {"n": 4, "2": "Which month comes after November?"},

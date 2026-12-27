@@ -1,0 +1,188 @@
+{
+ "id": "G5_Divide_a_fraction_by_an_integer",
+ "module": "g5_divide_a_fraction_by_an_integer",
+ "gap": "Exit 2 (1/9 ÷ 3) is the same problem as I Do 2 and You Do 2.",
+ "new": {
+  "exit-1": {
+   "item": "dict(wide=True, prompt=\"Find the answer.\", work=AN(fr(\"1/5 ÷ 4 = {F}\"), \"1\", \"20\"), a=\"1/20\")",
+   "g": {
+    "intro": "In this problem we divide 1 fifth by 4.",
+    "teach": "1 part will not share into 4. Split every fifth into 4: the whole has 20 parts.",
+    "how": [
+     "1 fifth will not share into 4.",
+     "Split every fifth into 4 small parts.",
+     "5 × 4 = 20 small parts in the whole.",
+     "1 share is 1 over 20."
+    ],
+    "say": "1 will not share. / I *split* every fifth into 4. | 5 × 4 = [20] parts. / 1 fifth ÷ 4 / = [1 twentieth].",
+    "tier": "Smaller: 1 half ÷ 2 first (1 fourth). Then 1 fifth ÷ 4.",
+    "watch": "Writing 1 ninth (adds 5 + 4). Response: “How many small parts in the whole bar? 5 × 4.”",
+    "concrete": [
+     "Fold a paper strip into 5 equal parts. Shade 1.",
+     "Fold again so every part is split into 4.",
+     "Count all the small parts: 20. Our share is 1 of them."
+    ],
+    "visual": [
+     "Draw a bar of 5 parts. Shade 1.",
+     "Draw dashed lines to split every part into 4.",
+     "1 share is 1 small part of 20."
+    ],
+    "words": "We split every part, so all the parts stay equal. The whole has 5 × 4 = 20 parts.",
+    "best": [
+     {
+      "k": "fractionbar",
+      "den": 20,
+      "shaded": 1
+     },
+     {
+      "k": "fractionstrips",
+      "dens": [
+       1,
+       5,
+       20
+      ],
+      "shade": {
+       "20": 1,
+       "5": 1
+      }
+     },
+     {
+      "k": "paperfold",
+      "shape": "square",
+      "cols": 5,
+      "rows": 4,
+      "shadeCols": 1,
+      "shadeRows": 1
+     }
+    ]
+   },
+   "g3": {
+    "say": "Do the exit ticket on your own, then check how you feel.",
+    "ask": "Will the top number share? If not, what do we split?",
+    "right": "1: 2/7 · 2: 1/20",
+    "mistake": "Writes 1/9 for 2: adds 5 + 4 to find the parts."
+   },
+   "steps": {
+    "goal": "We find: 1/5 ÷ 4.",
+    "steps": [
+     "Draw a bar of 5 equal parts. Shade 1 part: 1/5.",
+     "1 part will not share into 4 equal groups. Split every part into 4.",
+     "1 share is 1 small part of the shaded part.",
+     "Count all the small parts in the whole: 5 × 4.",
+     "So 5 × 4 = 20 small parts, and 1 fifth ÷ 4 = 1/20."
+    ],
+    "why": "Splitting every part into 4 makes 20 equal parts in the whole. 1 share is 1 of them.",
+    "say": [
+     "I split every part into 4.",
+     "5 × 4 = 20 small parts.",
+     "1 share is 1/20."
+    ],
+    "answer": "1 fifth ÷ 4 = 1/20.",
+    "keep": [
+     {
+      "k": "frac",
+      "items": [
+       [
+        1,
+        5,
+        "1/5"
+       ]
+      ]
+     },
+     {
+      "k": "frac",
+      "items": [
+       [
+        1,
+        5,
+        "1/5",
+        "o",
+        4
+       ]
+      ]
+     },
+     {
+      "k": "frac",
+      "items": [
+       [
+        1,
+        5,
+        "1/5",
+        "o",
+        4
+       ],
+       [
+        1,
+        20,
+        "1 share",
+        "b"
+       ]
+      ]
+     },
+     [
+      {
+       "k": "frac",
+       "items": [
+        [
+         1,
+         5,
+         "1/5",
+         "o",
+         4
+        ],
+        [
+         1,
+         20,
+         "1 share",
+         "b"
+        ]
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "5 × 4 = ?"
+       ]
+      }
+     ],
+     [
+      {
+       "k": "frac",
+       "items": [
+        [
+         1,
+         5,
+         "1/5",
+         "o",
+         4
+        ],
+        [
+         1,
+         20,
+         "1/20",
+         "b"
+        ]
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "1/5 ÷ 4 = 1/20"
+       ]
+      }
+     ]
+    ],
+    "pic": {
+     "first": true,
+     "see": []
+    }
+   },
+   "line": "1 fifth ÷ 4 = 1 twentieth: divides a unit fraction by splitting every part.",
+   "materials": "1 paper strip in 5 equal parts",
+   "show": [
+    "2",
+    "7"
+   ]
+  }
+ }
+}

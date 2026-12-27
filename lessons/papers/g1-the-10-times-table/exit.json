@@ -45,24 +45,24 @@
   {
    "id": "G1_The_10_times_table-exit-2",
    "n": 2,
-   "prompt": "Kim is 6. Grandma is 10 times as old. How old is Grandma?",
+   "prompt": "Find the missing number.",
    "kind": "number",
-   "answer_line": "6 × 10 = ___",
-   "read_aloud": "Say: \"Kim is 6. Grandma is 10 times as old. How old is Grandma?\"",
+   "answer_line": "⟦4⟧ × 10 = 40",
+   "read_aloud": "Say: \"Find the missing number.\"",
    "ccss": "2.NBT.A.2, 3.OA.C.7",
    "source_lesson": {
     "title": "The 10 times-table",
     "url": "lessons/g1-the-10-times-table/",
     "problem": "Exit 2"
    },
-   "answer": "60 years old",
-   "answer_full": "60 years old",
-   "work": "<p class=\"frame\">6 × 10 = <span class=\"box\"></span></p>",
-   "boxes": 2,
+   "answer": "4",
+   "answer_full": "4",
+   "work": "<p class=\"frame\"><span class=\"box\" data-an=\"4\"></span> × 10 = 40</p>",
+   "boxes": 1,
    "teacher": {
-    "introduce": "In this problem Grandma is 10 times as old.",
-    "ell": "Read the question aloud.",
-    "tier2": "Read aloud."
+    "introduce": "In this problem we find how many 10s make 40.",
+    "ell": "Students say: “How many *10s* / make 40? | [4] × 10 = 40.”",
+    "tier2": "Put out ten rods until you reach 40. Count the rods."
    }
   }
  ]

@@ -202,10 +202,10 @@
   {
    "n": 23,
    "say": "Work alone and show me what you learned today.",
-   "ask": "What is 1,234 × 21?",
+   "ask": "What is 1,243 × 23?",
    "look_for": {
-    "right": "25,914 (1,234 + 24,680)",
-    "mistake": "Writes 3,702: forgets the 0 placeholder."
+    "right": "28,589 (3,729 + 24,860)",
+    "mistake": "Writes 6,215: forgets the 0 placeholder."
    }
   },
   {

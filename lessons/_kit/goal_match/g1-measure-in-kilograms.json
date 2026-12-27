@@ -1,0 +1,285 @@
+{
+ "id": "G1_Measure_in_kilograms",
+ "module": "g1_measure_in_kilograms",
+ "gap": "The Exit pointer was on a printed number, so it was easier than the lesson. I Do 3 teaches a pointer between 2 numbers.",
+ "new": {
+  "exit-0": {
+   "item": "dict(OLD, svg=K20(13), a=\"13 kg\")",
+   "g": {
+    "intro": "In this problem the pointer is between 2 numbers.",
+    "teach": "Each mark is 1 kg. The pointer is 1 mark after 12: 13 kg.",
+    "how": [
+     "Find 12 and 14.",
+     "Each mark is 1 kg.",
+     "Start at 12. Count on 1 mark.",
+     "Write 13 kg."
+    ],
+    "say": "Each mark is *1 kg*. / I start at 12. | 1 mark more is [13]. / The mass is [13] kg.",
+    "tier": "First say the number between 2 and 4. Then between 12 and 14.",
+    "watch": "Writing 12 kg. Response: “Is the pointer on 12, or past 12?”",
+    "concrete": [
+     "Put a counter on 12 on a number line, 0 to 20.",
+     "Move it 1 mark: 13.",
+     "Say it with the unit: 13 kg."
+    ],
+    "visual": [
+     "Point to 12 and 14 on the scale.",
+     "Point to the mark between them.",
+     "Write 13 kg."
+    ],
+    "words": "Start at 12. Count on 1 mark: 13 kg.",
+    "best": [
+     {
+      "k": "scale",
+      "mode": "dial",
+      "value": 13,
+      "max": 20,
+      "step": 2,
+      "minor": 2,
+      "unit": "kg"
+     },
+     {
+      "k": "numberline",
+      "from": 0,
+      "to": 20,
+      "step": 1,
+      "labels": [
+       0,
+       2,
+       4,
+       6,
+       8,
+       10,
+       12,
+       14,
+       16,
+       18,
+       20
+      ],
+      "marks": [
+       {
+        "at": 13,
+        "show": "?",
+        "answer": 13
+       }
+      ]
+     },
+     {
+      "k": "countingstick",
+      "step": 1,
+      "ask": [
+       1
+      ],
+      "answer": 13,
+      "from": 12
+     }
+    ]
+   },
+   "g3": {
+    "say": "Show me what you learned today on your own.",
+    "ask": "Which 2 numbers is the pointer between?",
+    "right": "13 kg",
+    "mistake": "Writes 12 kg: reads the number before the pointer."
+   },
+   "steps": {
+    "goal": "We find: the mass on the scale.",
+    "steps": [
+     "The pointer is between 12 kg and 14 kg.",
+     "From 12 to 14 is 2 small steps. Each step is 1 kg.",
+     "Start at 12 kg. Count on 1 step.",
+     "So 12 + 1 = 13. The mass is 13 kg."
+    ],
+    "why": "2 equal steps make 2 kg, so 1 step is 1 kg.",
+    "say": [
+     "Each step is 1 kg.",
+     "I start at 12.",
+     "12 and 1 more is 13.",
+     "The mass is 13 kg."
+    ],
+    "answer": "13 kg",
+    "keep": [
+     {
+      "k": "own",
+      "marks": [
+       [
+        "ring",
+        76.8,
+        211.3,
+        38,
+        38
+       ],
+       [
+        "ring",
+        47.0,
+        170.3,
+        38,
+        38
+       ]
+      ]
+     },
+     [
+      {
+       "k": "own",
+       "marks": [
+        [
+         "ring",
+         76.8,
+         211.3,
+         38,
+         38
+        ],
+        [
+         "ring",
+         47.0,
+         170.3,
+         38,
+         38
+        ]
+       ],
+       "h": 210
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "nl",
+         10,
+         16,
+         1,
+         {
+          "j": [
+           [
+            12,
+            13,
+            "1 kg"
+           ],
+           [
+            13,
+            14,
+            "1 kg"
+           ]
+          ],
+          "m": {},
+          "l": [
+           10,
+           12,
+           14,
+           16
+          ]
+         }
+        ]
+       ]
+      }
+     ],
+     [
+      {
+       "k": "own",
+       "marks": [
+        [
+         "ring",
+         76.8,
+         211.3,
+         38,
+         38
+        ]
+       ],
+       "h": 210
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "nl",
+         10,
+         16,
+         1,
+         {
+          "j": [
+           [
+            12,
+            13,
+            "+1"
+           ]
+          ],
+          "m": {
+           "12": "r",
+           "13": "?"
+          },
+          "l": [
+           10,
+           12,
+           14,
+           16
+          ]
+         }
+        ]
+       ]
+      }
+     ],
+     [
+      {
+       "k": "own",
+       "marks": [
+        [
+         "ring",
+         76.8,
+         211.3,
+         38,
+         38
+        ]
+       ],
+       "h": 210
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "nl",
+         10,
+         16,
+         1,
+         {
+          "j": [
+           [
+            12,
+            13,
+            "+1",
+            0
+           ]
+          ],
+          "m": {
+           "12": "r",
+           "13": "b"
+          },
+          "l": [
+           10,
+           12,
+           14,
+           16
+          ]
+         }
+        ]
+       ]
+      }
+     ]
+    ],
+    "pic": {
+     "first": true,
+     "see": []
+    }
+   },
+   "line": "Reads a mark between 2 numbers.",
+   "materials": "1 scale in kilograms, 1 number line 0 to 20",
+   "draw": [
+    [
+     "t",
+     40,
+     238,
+     "13",
+     "r",
+     26
+    ]
+   ]
+  }
+ }
+}

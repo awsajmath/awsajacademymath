@@ -75,11 +75,11 @@
   },
   {
    "n": 9,
-   "say": "First add what Maha spends, then take it from 50.",
-   "ask": "How many dirhams are left?",
+   "say": "First find how many cards Saad has.",
+   "ask": "How many cards do they have altogether?",
    "look_for": {
-    "right": "Step 1: add, 35 dirhams spent. Step 2: subtract, 50 − 35 = 15 dirhams",
-    "mistake": "Adding all three: 85."
+    "right": "Step 1: add, Saad has 37. Step 2: add, 24 + 37 = 61",
+    "mistake": "Answering 37: only Saad's cards."
    }
   },
   {
@@ -102,11 +102,11 @@
   },
   {
    "n": 12,
-   "say": "First find how many cards Saad has.",
-   "ask": "How many cards do they have altogether?",
+   "say": "First add what Maha spends, then take it from 50.",
+   "ask": "How many dirhams are left?",
    "look_for": {
-    "right": "Step 1: add, Saad has 37. Step 2: add, 24 + 37 = 61",
-    "mistake": "Answering 37: only Saad's cards."
+    "right": "Step 1: add, 35 dirhams spent. Step 2: subtract, 50 − 35 = 15 dirhams",
+    "mistake": "Adding all three: 85."
    }
   },
   {

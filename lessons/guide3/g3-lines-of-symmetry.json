@@ -183,11 +183,11 @@
   },
   {
    "n": 21,
-   "say": "In this problem we circle all that apply.",
-   "ask": "Which shapes fold into 2 matching halves?",
+   "say": "Do the exit ticket on your own.",
+   "ask": "Can a line of symmetry be diagonal?",
    "look_for": {
-    "right": "A and C",
-    "mistake": "Circles the parallelogram: its halves do not match when we fold it."
+    "right": "2 diagonal lines",
+    "mistake": "Draws a line straight down: the 2 halves do not match when we fold it."
    }
   },
   {

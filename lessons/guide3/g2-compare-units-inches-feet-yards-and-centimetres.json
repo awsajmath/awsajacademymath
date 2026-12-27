@@ -175,10 +175,10 @@
   {
    "n": 20,
    "say": "Work alone, then check how you feel.",
-   "ask": "How long is the brush in inches?",
+   "ask": "Which unit is smaller, an inch or a centimeter?",
    "look_for": {
-    "right": "5 inches · about 13 cm",
-    "mistake": "Writes 13 inches: reads the cm ruler for inches."
+    "right": "1: 5 inches, about 13 cm · 2: centimeters",
+    "mistake": "Circles inches: thinks the bigger unit gives the bigger number."
    }
   },
   {

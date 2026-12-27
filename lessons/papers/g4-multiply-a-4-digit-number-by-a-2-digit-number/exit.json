@@ -22,8 +22,8 @@
    "id": "G4_Multiply_4digit_by_2digit-exit-1",
    "n": 1,
    "prompt": "",
-   "kind": "text",
-   "answer_line": "1,234 × 21 =",
+   "kind": "number",
+   "answer_line": "1,243 × 23 = ⟦28,589⟧",
    "read_aloud": "Say: \"\"",
    "ccss": "5.NBT.B.5",
    "source_lesson": {
@@ -31,13 +31,14 @@
     "url": "lessons/g4-multiply-a-4-digit-number-by-a-2-digit-number/",
     "problem": "Exit 1"
    },
-   "answer": "25,914 (1,234 + 24,680)",
-   "answer_full": "25,914 (1,234 + 24,680)",
-   "work": "<p class=\"big\">1,234 × 21 =</p>",
+   "answer": "28,589 (3,729 + 24,860)",
+   "answer_full": "28,589 (3,729 + 24,860)",
+   "work": "<p class=\"frame\">1,243 × 23 = <span class=\"box\" data-an=\"28,589\"></span></p>",
+   "boxes": 5,
    "teacher": {
-    "introduce": "In this problem we multiply 1,234 by 21.",
-    "ell": "Read the question aloud.",
-    "tier2": "Read aloud; no prompting."
+    "introduce": "In this problem we multiply 1,243 by 23.",
+    "ell": "Students say: “I multiply by the *ones*, / then by the *tens*. | [3,729] + [24,860] / = [28,589].”",
+    "tier2": "Exit: no change to the task. Read it aloud; answer by pointing or saying."
    }
   },
   {

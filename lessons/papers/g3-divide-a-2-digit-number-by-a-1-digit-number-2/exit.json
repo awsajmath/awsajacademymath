@@ -43,24 +43,23 @@
   {
    "id": "G3_Divide_2digit_by_1digit_2-exit-2",
    "n": 2,
-   "prompt": "Sara has 50 dates. 6 dates fit in a box. How many boxes can Sara fill?",
-   "kind": "number",
-   "answer_line": "___ full boxes",
-   "read_aloud": "Say: \"Sara has 50 dates. 6 dates fit in a box. How many boxes can Sara fill?\"",
+   "prompt": "Sara has 44 dates. She puts 6 in each box.",
+   "kind": "text",
+   "answer_line": "⟦7⟧ full boxes\n⟦2⟧ dates left over",
+   "read_aloud": "Say: \"Sara has 44 dates. She puts 6 in each box.\"",
    "ccss": "3.OA.B.5, 4.NBT.B.6",
    "source_lesson": {
     "title": "Divide a 2-digit number by a 1-digit number (2)",
     "url": "lessons/g3-divide-a-2-digit-number-by-a-1-digit-number-2/",
     "problem": "Exit 2"
    },
-   "answer": "8 full boxes (50 ÷ 6 = 8 r 2)",
-   "answer_full": "8 full boxes (50 ÷ 6 = 8 r 2)",
-   "work": "<p class=\"frame\"><span class=\"box\"></span> full boxes</p>",
-   "boxes": 1,
+   "answer": "7 full boxes, 2 dates left over (44 ÷ 6 = 7 r 2)",
+   "answer_full": "7 full boxes, 2 dates left over (44 ÷ 6 = 7 r 2)",
+   "work": "<p class=\"frame\"><span class=\"box\" data-an=\"7\"></span> full boxes</p><p class=\"frame\"><span class=\"box\" data-an=\"2\"></span> dates left over</p>",
    "teacher": {
     "introduce": "In this problem Sara puts dates in boxes.",
-    "ell": "Read the task aloud once.",
-    "tier2": "No prompting."
+    "ell": "Students say: “What is left over / is the *remainder*. | 44 ÷ 6 = [7 r 2]. / [7] full boxes, / [2] dates left over.”",
+    "tier2": "Do 14 dates first: 2 full boxes, 2 left over."
    }
   }
  ]
