@@ -109,8 +109,56 @@ def parts(svg):
     R = tags(svg, 'rect'); assert len({round(at(e, 'width')) for e in R}) == 1; return len(R), sum(fill(e) != 'white' for e in R)
 
 
+def table(svg):
+    """{name: number in the same row}; tally marks are counted"""
+    T = texts(svg); M = [(float(y), len(re.findall('<line', g))) for y, g in re.findall(r'<g transform="translate\([\d.]+,([\d.]+)\)">((?:<line[^>]*>)+)</g>', svg)]
+    out = {}
+    for x, y, t in T:
+        if not t.isalpha(): continue
+        n = [int(b) for a, c, b in T if b.isdigit() and a > x and near(c, y, 2)] or [k for v, k in M if 0 < y - v < 45]
+        if n: out[t] = n[0]
+    return out
+
+
 def solve(q, svg, body):
     N = [int(x.replace(',', '')) for x in re.findall(r'\d[\d,]*', q)]; has = lambda p: re.search(p, q, re.I); clock = [list(map(int, x)) for x in re.findall(r'clock showing (\d+):(\d\d)', svg)]
+    # days 14 to 18
+    if has(r'^Each pack has 50'): k = [n for _, _, n in nums(svg)]; assert set(k) == {50}; return sum(k)
+    if has(r'^(Add|Subtract) \d+ . \d+\.') and not has(r'\d \+ \d+ \+') and blocks(svg):
+        a, b = N; assert blocks(svg) in ((a + b,) if has('^Add') else (a,)), blocks(svg); return a + b if has('^Add') else a - b
+    if has(r'^How many \w+days are in'):
+        d = q.split()[2][:3]; X = next(x for x, _, t in texts(svg) if t == d); D = [n for x, _, n in nums(svg) if near(x, X, 3)]; assert all(b - a == 7 for a, b in zip(D, D[1:])); return len(D)
+    if has(r'^Today is'): P = {n: (x, y) for x, y, n in nums(svg)}; d = N[0]; assert near(P[d][0], P[d + 7][0]) and P[d + 7][1] > P[d][1]; return d + 7
+    if has(r'dice show'): f = svg.count('fill="#fafafa"'); d = len(tags(svg, 'circle')); assert d % f == 0; return [f, d // f]
+    if has(r'^There are \d+ counters\. Ring'): t, e = N; assert len(tags(svg, 'circle')) == t and t % e == 0; return t // e
+    if has(r'^Break apart \d+ into tens') or has(r'One part is'):
+        n = N[0]; assert sum(fill(e) != 'white' for e in tags(svg, 'rect')) == n; return n - N[1] if len(N) > 1 else [n - n % 10, n % 10]
+    if has(r'Draw jumps of 10'):
+        T = sorted((x, n) for x, y, n in nums(svg)); c = at(tags(svg, 'circle')[0], 'cx'); a = T[0][1] + (c - T[0][0]) * (T[-1][1] - T[0][1]) / (T[-1][0] - T[0][0]); assert near(a, N[0], .1), a; return N[0] + N[1] if '+' in q else N[0] - N[1]
+    if has(r'^Draw the bar for'):
+        w = re.search(r'for (\w+)', q).group(1); t = table(svg); g = '<g transform' + svg.split('<g transform')[2]; b = bars(g); assert len(tags(g, 'rect')) == len(t) - 1 and all(b[k] == v for k, v in t.items() if k != w), (b, t); return t[w]
+    if has(r'^\w+ has QR \d+ and \d+ dh\. (He|She)'):
+        a, b = N[:2]
+        if len(N) == 4: assert money(svg) == (a, b); return [a - N[2], b - N[3]]
+        w = ' '.join(t for _, _, t in texts(svg)); return [a - int(re.search(r'QR (\d+)', w).group(1)), b - int(re.search(r'(\d+) dh', w).group(1))]
+    if has(r'closer to'): v, a, b = N; assert on_line(re.sub(r'<text[^>]*>%d</text>' % v, '', svg)) == v; return a if abs(v - a) < abs(v - b) else b
+    if has(r'halfway between'): assert on_line(svg) == sum(N) / 2; return sum(N) // 2
+    if has(r'cuts off'): return N[0] - N[1]
+    if has(r'hours is the trip'): return 24 * N[0] + N[1]
+    if has(r'hours of the day'): return 24 - N[0]
+    if has(r'^How many more make 20'): return 20 - len(tags(svg, 'circle'))
+    if has(r'^The whole is'): return N[0] - next(n for _, _, n in nums(svg) if n != N[0])
+    if has(r'^Use the jumps to'):
+        a, b = N; J = [int(t[1:]) for _, _, t in texts(svg) if re.fullmatch(r'[+−]\d+', t)]; assert sum(J) == b and all((t[0] == '+') == bool(has('add')) for _, _, t in texts(svg) if t[0] in '+−'); r = a + b if has('add') else a - b
+        P = {n: x for x, _, n in nums(svg)}; m = next(n for n in P if n != a); assert abs(m - a) in J and near(at(tags(svg, 'rect')[-1], 'x') + at(tags(svg, 'rect')[-1], 'width') / 2, P[a] + (P[m] - P[a]) * (r - a) / (m - a), 2); return r
+    if has(r'^Draw the circles for'):
+        w = re.search(r'for (\w+)', q).group(1); t = table(svg); assert len(tags(svg, 'circle')) == 1 + sum(v for k, v in t.items() if k != w); return t[w]
+    if has(r'^The \w+ is \d+ cm\. The'): a, b = N; return a + b if has(r'cm longer') else b - a
+    if has(r'Write it in riyals'): r, d = money(svg); assert not r; return list(divmod(d, 100))
+    if has(r'^How much money is there in dirhams'): r, d = money(svg); return 100 * r + d
+    if has(r'^How many children chose \w+\?'): return table(svg)[re.search(r'chose (\w+)', q).group(1).capitalize()]
+    if has(r'^How many children are there in all'): return sum(table(svg).values())
+    if has(r'cubes make this shape'): return svg.count('#8fc1ee')
     # days 10 to 13
     if has(r'tens and ones are there'):
         if has('A line is'): t = len(tags(svg, 'line')); o = len(tags(svg, 'circle'))

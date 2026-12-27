@@ -452,8 +452,8 @@ def ampm(src, h, m, am, prompt, when, tier, wrong):
 
 def count_in(src, st, start, hide, k, tier):
     V = [start + st * i for i in range(k)]; ask_ = [V[i] for i in hide]; J = [[a, a + st, f"+{st}"] for a in V[:-1]]; a = ", ".join(map(str, ask_)); f = V[hide[0] - 1]
-    return T(tier, P(src, f"Count in {st}s. Write the missing numbers.", a, [NL(start, V[-1], st, labels="all", jumps=J), {"k": "hundred", "shade": V}, tb(["Count on", "Number"], [[f"{x - st} and {st} more", f"{x}@{i + 1}"] for i, x in enumerate(ask_)], [f"{x - st} + {st} = |{x}|." for x in ask_[:-1]] + [f"{ask_[-1] - st} + {st} = {ask_[-1]}. Write [{a}]."], f"Each number is {st} more than the one before.", f"{a}.")], f"the missing numbers when we count in {st}s", [f"Each number is {st} more than the one before.", f"{f} and {st} more is {ask_[0]}." + (f" {ask_[0]} and {st} more is {ask_[1]}." if ask_[1] == ask_[0] + st else f" {V[hide[1] - 1]} and {st} more is {ask_[1]}."), f"{V[hide[2] - 1]} and {st} more is {ask_[2]}. The missing numbers are {ask_[0]}, {ask_[1]} and {ask_[2]}."],
-             f"Add {st} each time.", [f"Count in {st}s.", f"Add {st} each time.", f"{a}."], f"Counts in 1s: writes {f + 1} after {f}.", [f"Make {st} fingers for each count." if st == 5 else "Add 1 ten rod for each count.", "Say each number out loud."], [f"Draw a jump of {st} between the boxes.", "Write each number after the jump."], svg=trackp([None if i in hide else v for i, v in enumerate(V)], w=78), work="", ask=f"How much more is each number?", keep=[OWN, OWN, DONE]))
+    return T(tier, P(src, f"Count in {st}s. Write the missing numbers.", a, [NL(start, V[-1], st, labels="all", jumps=J), {"k": "hundred", "shade": V} if V[-1] <= 100 else SB([[str(x), i, f"{x - st} and {st} more is {x}"] for i, x in enumerate(ask_)], ["first box", "next box", "last box"], f"What is [{st}] more?", a, f"Each number is {st} more than the one before.", f"{a}.", "Write:"), tb(["Count on", "Number"], [[f"{x - st} and {st} more", f"{x}@{i + 1}"] for i, x in enumerate(ask_)], [f"{x - st} + {st} = |{x}|." for x in ask_[:-1]] + [f"{ask_[-1] - st} + {st} = {ask_[-1]}. Write [{a}]."], f"Each number is {st} more than the one before.", f"{a}.")], f"the missing numbers when we count in {st}s", [f"Each number is {st} more than the one before.", f"{f} and {st} more is {ask_[0]}." + (f" {ask_[0]} and {st} more is {ask_[1]}." if ask_[1] == ask_[0] + st else f" {V[hide[1] - 1]} and {st} more is {ask_[1]}."), f"{V[hide[2] - 1]} and {st} more is {ask_[2]}. The missing numbers are {ask_[0]}, {ask_[1]} and {ask_[2]}."],
+             f"Add {st} each time.", [f"Count in {st}s.", f"Add {st} each time.", f"{a}."], f"Counts in 1s: writes {f + 1} after {f}.", [f"Make {st} fingers for each count." if st == 5 else f"Add {st // 10} ten rods for each count." if st > 10 else "Add 1 ten rod for each count.", "Say each number out loud."], [f"Draw a jump of {st} between the boxes.", "Write each number after the jump."], svg=trackp([None if i in hide else v for i, v in enumerate(V)], w=78), work="", ask=f"How much more is each number?", keep=[OWN, OWN, DONE]))
 
 
 def change(src, price, pay, dh, thing_, name, kind, tier):
@@ -663,10 +663,233 @@ def d13():
             arrow_at(N, 750, 760, 10, 753, "Point: touch each mark. Say 751, 752, 753. Stop at the arrow.", "Writes 780: counts in 10s, not in 1s.", "1"),
             add_many(A, [15, 25, 13, 21], "Pair it: 1 student adds 15 + 25. 1 student adds 13 + 21. Put them together.", story="4 bags have 15, 25, 13 and 21 dates. How many dates are there in all?", unit="dates", what="how many dates there are in all")]
 
+# ------------------------------------------------------------ days 14 to 18
+def packs50(src, n, tier):
+    from defs.g2_count_in_50s import packs
+    t = 50 * n; seq = ", ".join(str(50 * i) for i in range(1, n + 1))
+    return T(tier, P(src, "Each pack has 50 cards. How many cards are there?", f"{t} cards", [NL(0, t + 50, 50, labels="all", jumps=[[50 * i, 50 * i + 50, "+50"] for i in range(n)]), PV(t), BAR([50] * n, "?", answer=t)], "how many cards there are", [f"Count the packs: {n}. Each pack has 50 cards.", f"Count in 50s: {seq}.", f"There are {t} cards."], "2 packs of 50 make 100.", ["Each pack is 50.", f"Count in 50s: {n} packs.", f"There are {t} cards."], f"Writes {n}: counts the packs, not the cards.", [f"Use {n} coins of 50 dirhams for the packs.", "Touch each coin. Count in 50s."], ["Ring 2 packs. Write 100.", "Count the rings and the pack that is left."], svg=packs(n), work=fr("{B} cards"), ask="How many cards are in 1 pack?", keep=[OWN, OWN, with_eq(OWN, f"[{t}] cards", h=240)]))
+
+
+def one_place(src, a, op, b, pic, tier):
+    """add or subtract tens or hundreds: only 1 digit changes"""
+    f = (lambda x, y: x + y) if op == "+" else (lambda x, y: x - y); r = f(a, b); p = 2 if b >= 100 else 1; U = 10 ** p; w = PL[p]; A, k = dg(a), b // U; q = f(A[p], k); same = "The tens and the ones" if p == 2 else "The hundreds and the ones"
+    st = 1 if op == "+" else -1; J = [[a + st * U * i, a + st * U * (i + 1), f"{op}{U}"] for i in range(k)]; lo, hi = min(a, r) // U * U, -(-max(a, r) // U) * U
+    return T(tier, P(src, f"{'Add' if op == '+' else 'Subtract'} {a} {op} {b}.", str(r), [B2(a, op, b), NL(lo, hi, U, labels="ends" if False else sorted({lo, hi, a, r}), jumps=J), tb(["Place", "Digit"], [[PL[i], f"{(q if i == p else A[i])}@{n + 1}"] for n, i in enumerate([p] + [i for i in (2, 1, 0) if i != p])], [f"{A[p]} {w} {op} {k} {w} = |{q}| {w}."] + [f"The {PL[i]} stay the same: |{A[i]}|." for i in (2, 1, 0) if i != p][:1] + [f"The {PL[[i for i in (2, 1, 0) if i != p][1]]} stay the same. The number is [{r}]."], f"{b} is {k} {w}. Only the {w} change.", f"{a} {op} {b} = {r}.")], f"{a} {op} {b}", [f"{b} is {k} {w}. Only the {w} change.", f"{A[p]} {w} {op} {k} {w} = {q} {w}.", f"{same} stay the same. {a} {op} {b} = {r}."], f"{b} has only {w}, so the other digits stay the same.", [f"{b} is {k} {w}.", f"Only the {w} change.", f"The answer is {r}."], f"{'Adds to' if op == '+' else 'Takes from'} the ones: writes {f(a, k)}.",
+             [f"Build {a} with base 10 blocks.", f"{'Put in' if op == '+' else 'Take away'} {k} {w}. Count again."], [f"Ring the {w} digit.", f"Change only that digit: {A[p]} {op} {k}."], svg=pic, work=fr("{B}"), ask="Which digit changes?", keep=K(3, f"{a} {op} {b} = [{r}]")))
+
+
+def count_days(src, name, start, nd, col, tier):
+    from defs._yb47 import calendar
+    dn = "Sunday Monday Tuesday Wednesday Thursday Friday Saturday".split()[col]; d1 = (col - start) % 7 + 1; D = list(range(d1, nd + 1, 7)); n = len(D); s_ = ", ".join(map(str, D[:-1])) + f" and {D[-1]}"
+    return T(tier, P(src, f"How many {dn}s are in {name}?", f"{n} {dn}s", [{"k": "tenframe", "count": n, "frames": 1}, BAR([1] * n, "?", answer=n), tb([dn, "Date"], [[["first", "second", "third", "fourth", "fifth"][i], f"{name} {d}@{i + 1}"] for i, d in enumerate(D)], [f"{name} |{d}| is a {dn}." for d in D[:-1]] + [f"{name} {D[-1]} is the last one: [{n} {dn}s]."], f"From one {dn} to the next is 7 days.", f"{n} {dn}s.")], f"how many {dn}s are in {name}", [f"Find {dn} at the top.", f"Go down the column: {s_}.", f"Count the dates: {n}. There are {n} {dn}s."], f"From one {dn} to the next is 1 week. That is 7 days.", [f"Find the {dn} column.", "Count the dates in it.", f"There are {n} {dn}s."], "Counts the 7 days at the top: 7.", ["Put a counter on each date in the column.", "Count the counters."], ["Color the column.", "Write 1, 2, 3 ... next to the dates."], svg=calendar(name, start, nd), work=fr("{B} " + dn + "s"), ask=f"Where is {dn}?", keep=K(3, f"[{n}] {dn}s", 300)))
+
+
+def next_week(src, name, start, nd, d, tier):
+    from defs._yb47 import calendar
+    e = d + 7
+    return T(tier, P(src, f"Today is {name} {d}. What is the date in 1 week?", f"{name} {e}", [NL(0, nd, 1, labels=[0, d, e, nd], jumps=[[d, e, "+7"]]), BAR([d, 7], "?", answer=e), tb(["Find", "Number"], [["today", f"{name} {d}@1"], ["1 week", "7 days@2"], ["in 1 week", f"{name} {e}@3"]], [f"Today is {name} |{d}|.", "1 week is |7| days.", f"{d} + 7 = {e}. The date is [{name} {e}]."], "1 week is 7 days.", f"The date is {name} {e}.")], "the date in 1 week", [f"Find {name} {d} on the calendar.", "1 week is 7 days. Go down 1 row.", f"{d} + 7 = {e}. The date is {name} {e}."], "1 week later is the same day of the week, 1 row down.", ["1 week is 7 days.", f"{d} + 7 = {e}.", f"The date is {name} {e}."], f"Writes {name} {d + 1}: goes on 1 day, not 1 week.", ["Put a finger on the ring.", "Jump 7 days. Say each date."], ["Draw an arrow down from the ring.", f"Write {d} + 7."], svg=calendar(name, start, nd, ring=(d,)), work=fr(name + " {B}"), ask="How many days are in 1 week?", keep=K(3, f"{d} + 7 = [{e}]", 300)))
+
+
+def equal_g(src, g, e, pic, box, tier):
+    return T(tier, P(src, f"What equal groups do the {box} show?", f"{g} equal groups of {e}", [EG(g, e), AR(g, e), tb(["Look at", "How many"], [["groups", f"{g}@1"], ["in each group", f"{e}@2"]], [f"Count the {box}: |{g}| groups.", f"Each one has {e}: [{g} equal groups of {e}]."], "Equal groups have the same number in each group.", f"{g} equal groups of {e}.")], "the number of equal groups", [f"Count the {box}: {g}.", f"Count the dots on each one: {e}. They are the same, so the groups are equal.", f"There are {g} equal groups of {e}."], "Equal groups have the same number in each group.", [f"There are {g} {box}.", f"Each one shows {e}.", f"{g} equal groups of {e}."], f"Writes {e} equal groups of {g}: mixes up the 2 numbers.", [f"Make each group with counters. Put {e} in each one.", "Count the groups."], [f"Draw {g} circles.", f"Put {e} dots in each one."], svg=pic, work=fr("{B} equal groups of {B}"), ask="Is each group the same?", keep=K(3, f"[{g}] equal groups of [{e}]")))
+
+
+def ring_g(src, t, e, tier):
+    g = t // e; r = 17; X = lambda i: 24 + i * 44
+    pic = svg._svg(48 + 44 * (t - 1), 50, "".join(f'<circle cx="{X(i)}" cy="25" r="{r}" fill="#2f86d6" stroke="#222" stroke-width="2.2"/>' for i in range(t))); f = " + ".join([str(e)] * g)
+    return T(tier, P(src, f"There are {t} counters. Ring groups of {e}. How many groups are there?", f"{g} groups", [EG(g, e), AR(g, e), NL(0, t, e, labels="all", jumps=[[e * i, e * i + e, f"+{e}"] for i in range(g)])], f"how many groups of {e} there are", [f"Ring {e} counters. That is 1 group.", f"Go on: {', '.join(str(e * i) for i in range(1, g + 1))}. All {t} counters are in a ring.", f"Count the rings: {g}. There are {g} groups of {e}."], "Equal groups have the same number in each group.", [f"Put {e} in each group.", f"Use all {t} counters.", f"There are {g} groups."], f"Writes {e}: that is how many are in each group.", [f"Take {t} counters.", f"Make groups of {e}. Count the groups."], [f"Draw a ring around each {e} counters.", "Write a number under each ring."], svg=pic, work=fr("{B} groups of " + str(e)), ask="How many go in each group?", keep=[OWN, {"k": "grp", "n": g, "each": e}, [{"k": "grp", "n": g, "each": e, "ring": 1} if False else {"k": "grp", "n": g, "each": e}, {"k": "eq", "rows": [f"[{g}] groups of {e}"]}]]))
+
+
+def d14():
+    F, A, Y, E = "Count in 50s", "Add and subtract 10s", "Years, months and days", "Make equal groups"
+    from defs._yb15 import plus_rods, pvs
+    from defs._yb18 import dice
+    row3 = svg.side_by_side(*[dice(5, s=92)] * 3, gap=46)
+    return [packs50(F, 7, "Fewer: count 2 packs first. 50 and 50 is 100."),
+            one_place(A, 135, "+", 40, NC(plus_rods(1, 3, 5, 4, s=9)), "Give the first step: 40 is 4 tens. 3 tens + 4 tens = 7 tens."),
+            count_days(Y, "July", 4, 31, 4, "Point: put a finger on Thursday. Move it down. Count each date."),
+            equal_g(E, 3, 5, NC(row3), "dice", "Say it first: 3 dice. Each one shows 5."),
+            one_place(A, 379, "−", 50, svg.base10_hto(3, 7, 9, s=10), "Act it out: build 379. Take away 5 ten rods. Count the rods that are left."),
+            next_week(Y, "May", 6, 31, 5, "Point: put a finger on the ring. Go down 1 row."),
+            ring_g(E, 15, 3, "Partly done: ring the first 2 groups. Students ring the others."),
+            count_in(F, 50, 550, [2, 3, 5], 6, "Pattern first: 550, 600. How much more is 600 than 550?")]
+
+
+def parts_of(src, n, a, given, tier):
+    """a 2-digit number and 2 parts; given: the first part is printed"""
+    b = n - a; t, o = n // 10, n % 10; k = a // 10; s_ = b == o
+    return T(tier, P(src, f"Break apart {n} into tens and ones." if s_ else f"Break apart {n}. One part is {a}. Find the other part.", f"{a} and {b}" if not given else str(b), [PWT(n, [a, b], 1), BAR([a, "?"], n, answer=b), NL(0, 10 * t + 10, 10, labels=sorted({0, a, n, 10 * t + 10}), jumps=[[a, n, f"+{b}"]]) if not s_ else AC(n)], f"the {'parts' if not given else 'other part'} of {n}", [f"{n} has {t} tens and {o} ones."] + ([f"{t} tens is {a}. {o} ones is {b}.", f"{n} = {a} + {b}. The parts are {a} and {b}."] if s_ else [f"{a} is {k} tens. Take {k} tens away: {t - k} tens and {o} ones are left.", f"{t - k} tens and {o} ones is {b}. The other part is {b}."]), f"The parts add up to {n}.", [f"{n} is {t} tens and {o} ones."] + ([f"{t} tens is {a}.", f"The parts are {a} and {b}."] if s_ else [f"Take {k} tens away.", f"The other part is {b}."]), f"Writes {t} and {o}: {t} tens is {a}, not {t}." if s_ else f"Writes {o}: forgets the {t - k} tens that are left.", [f"Build {n} with ten rods and ones cubes.", "Put it in 2 groups."], ["Draw a line for each ten and a dot for each one.", "Ring the first part."], svg=hstack(svg.base10(t, o, s=13), pwe(n, [a if given else None, None]), gap=40), work="", ask="How many tens are there?", keep=K(3, f"{n} = {a} + [{b}]" if given else f"{n} = [{a}] + [{b}]")))
+
+
+def jump_line(src, a, op, b, lo, hi, tier):
+    from defs._g2_numberline import ones_line
+    s = 1 if op == "+" else -1; r = a + s * b; t, o = b // 10, b % 10; pts = [a + s * 10 * i for i in range(t + 1)]; m = pts[-1]
+    J = [[x, x + s * 10, f"{op}10"] for x in pts[:-1]]; L = {"k": "line", "lo": lo, "hi": hi, "step": 5, "lab": 10}; w = "forward" if s > 0 else "back"; jt = f"{op}{o}"
+    return T(tier, P(src, f"Find {a} {op} {b}. Draw jumps of 10 and 1.", str(r), [NL(lo, hi, 5, labels=sorted({lo, a, m, r, hi}), jumps=J + [[m, r, jt]]), COL("+" if s > 0 else "-", a, b), tb(["Jump", "Land on"], [[f"{op}10", f"{x}@{i + 1}"] for i, x in enumerate(pts[1:])] + [[jt, f"{r}@{t + 1}"]], [f"Jump {w} 10: |{x}|." for x in pts[1:]] + [f"Jump {w} {o}: [{r}]."], "Jump the tens first. Then jump the ones.", f"{a} {op} {b} = {r}.")], f"{a} {op} {b}", [f"{b} is {t} tens and {o} ones. Start at {a}.", f"Jump {w} {t} tens: {', '.join(map(str, pts[1:]))}.", f"Jump {w} {o} ones: {', '.join(str(m + s * i) for i in range(1, o + 1))}. {a} {op} {b} = {r}."], "The tens and the ones can be separate jumps.", ["Jump the tens first.", "Then jump the ones.", f"We land on {r}."], f"Jumps only the tens and stops at {m}.", [f"Put a finger on {a}.", f"Jump {t} tens. Then jump {o} ones."], ["Draw a big jump for each ten.", "Draw a small jump for each one."], svg=ones_line(lo, hi, dots=[a]), work=fr(f"{a} {op} {b} = " + "{B}"), ask="Do we jump forward or back?",
+             keep=[dict(L, pts=[[a, str(a), "b"]]), dict(L, jumps=J), [dict(L, jumps=J + [[m, r, jt]]), {"k": "eq", "rows": [f"{a} {op} {b} = [{r}]"]}]]))
+
+
+def bar_missing(src, heads, cats, vals, i, step, top, unit, tier):
+    from defs._yb55 import bar_graph, ttable
+    v = vals[i]; half = v % step; near_ = f"halfway between {v - 1} and {v + 1}" if half else ""
+    pic = svg.side_by_side(ttable(list(heads), [[c, x] for c, x in zip(cats, vals)], w0=130, w=130, rh=50, fs=26), bar_graph(cats, [None if k == i else x for k, x in enumerate(vals)], top, step, H=240, cw=80, gap=26), gap=30)
+    return T(tier, P(src, f"Draw the bar for {cats[i]}. What number does it go up to?", str(v), [NL(0, top, 1, labels="all", jumps=[[0, v, f"{v}"]]), tb([heads[0], heads[1]], [[c, f"{x}@1" if k == i else str(x)] for k, (c, x) in enumerate(zip(cats, vals))], [f"Find {cats[i]} in the table. The bar goes up to [{v}]."], "The table gives the number for each bar.", f"The bar goes up to {v}."), SB([[f"{c}: {x}", 0 if k == i else 1, f"The {c} bar is not on the graph" if k == i else f"The {c} bar is on the graph"] for k, (c, x) in enumerate(zip(cats, vals))], ["draw this bar", "on the graph"], "Is the [bar] on the graph?", str(v), "The table gives the number for each bar.", f"The bar goes up to {v}.", "Bar:")], f"the bar for {cats[i]}", [f"Find {cats[i]} in the table: {v}.", f"The scale goes up in {step}s. " + (f"{v} is {near_}." if half else f"Find {v} on the scale."), f"Draw the bar for {cats[i]} up to {v}. Make it as wide as the others."], "The top of the bar shows the number in the table.", [f"The table says {v}.", f"The scale goes up in {step}s.", f"The bar goes up to {v}."], (f"Draws the bar up to {v + 1}: does not stop between the lines." if half else f"Reads the wrong row: draws the bar up to {vals[i - 1]}."), ["Build the bar with cubes. 1 cube is " + ("1 child." if unit == "children" else "1."), "Put it next to the other bars."], [f"Put a small line at {v} on the scale.", "Use a ruler to draw the top of the bar."], svg=pic, work=fr("up to {B}"), ask="Where do we find the number?", keep=[OWN, OWN, [{"k": "chart", "cats": cats, "vals": vals, "max": top, "step": step}, {"k": "eq", "rows": [f"{cats[i]}: [{v}]"]}]]))
+
+
+def sub_money(src, r1, d1, r2, d2, prompt, pic, tier):
+    q, d = r1 - r2, d1 - d2; A = f"{q} riyals and {d} dirhams"
+    return T(tier, P(src, prompt, A, [tb(["Money", "Left"], [["riyals", f"{q}@1"], ["dirhams", f"{d}@2"], ["in all", f"{A}@3"]], [f"Take away the riyals: {r1} − {r2} = |{q}|.", f"Take away the dirhams: {d1} − {d2} = |{d}|.", f"[{A}] are left."], "Riyals from riyals. Dirhams from dirhams.", f"{A} are left."), CN(*split_money(q, d)), SB([[f"QR {r1}", 0, "It is riyals"], [f"{d1} dh", 1, "It is dirhams"], [f"QR {r2}", 0, "It is riyals"], [f"{d2} dh", 1, "It is dirhams"]], ["riyals", "dirhams"], "Is it [riyals] or [dirhams]?", A, "Riyals from riyals. Dirhams from dirhams.", f"{A} are left.", "Left:")], "how much money is left", [f"Take away the riyals: {r1} − {r2} = {q}.", f"Take away the dirhams: {d1} − {d2} = {d}.", f"There are {q} riyals and {d} dirhams left."], "Take riyals from riyals. Take dirhams from dirhams.", ["Take away the riyals first.", "Then take away the dirhams.", f"{A} are left."], f"Adds: {r1} + {r2} = {r1 + r2} riyals.", [f"Make QR {r1} and {d1} dh with play money.", "Take away the money that is paid."], ["Write R and D at the top of 2 columns.", "Subtract in each column."], svg=pic, work=fr("{S} riyals and {S} dirhams"), ask="Does money go away or come?", keep=K(3, f"[{q}] riyals and [{d}] dirhams", 260)))
+
+
+def d15():
+    B, L, C_, M_ = "Break apart numbers to 100", "Add and subtract within 100 on a number line (jumps of tens and ones)", "Draw bar charts", "Subtract money (riyals and dirhams)"
+    from defs._yb19 import shop
+    return [parts_of(B, 75, 70, False, "Point: touch the ten rods. Count 10, 20, 30 ... Then touch the ones."),
+            jump_line(L, 35, "+", 24, 30, 70, "Partly done: draw the 2 jumps of 10. Students draw the 4 jumps of 1."),
+            bar_missing(C_, ("Pet", "Children"), ["Cat", "Bird", "Fish"], [3, 7, 5], 2, 1, 8, "children", "Point: put a finger on Fish in the table. Then find that number on the scale."),
+            sub_money(M_, 6, 75, 2, 30, "Noor has QR 6 and 75 dh. She pays QR 2 and 30 dh. How much money is left?", M([5, 1], [50, 25]), "Give the first step: 6 riyals − 2 riyals = 4 riyals."),
+            jump_line(L, 87, "−", 32, 50, 90, "Give the first step: start at 87. Jump back 10 to 77."),
+            sub_money(M_, 7, 80, 3, 45, "Ali has QR 7 and 80 dh. He buys the ball. How much money is left?", shop([("ball", "QR 3 and 45 dh")], s=110, fs=28), "Fewer: do only the riyals first: 7 − 3. Then do the dirhams."),
+            parts_of(B, 53, 30, True, "Act it out: build 53. Move 3 ten rods away. What is left?"),
+            bar_missing(C_, ("Way", "Children"), ["Bus", "Car", "Walk"], [4, 9, 7], 2, 2, 10, "children", "Say it first: the scale goes 2, 4, 6, 8, 10. Where is 7?")]
+
+
+def closer(src, a, b, v, tier):
+    from defs._g2_numberline import nl
+    m = (a + b) // 2; A = a if v < m else b; O = b if v < m else a; p, q = abs(v - A), abs(v - O)
+    return T(tier, P(src, f"Is {v} closer to {a} or {b}?", str(A), [NL(a, b, 10, labels=[a, m, b], marks=[v]), tb(["From", "How far"], [[f"{v} to {A}", f"{p}@1"], [f"{v} to {O}", f"{q}@2"], ["closer to", f"{A}@3"]], [f"From {v} to {A} is |{p}|.", f"From {v} to {O} is |{q}|.", f"{p} is less than {q}, so {v} is closer to [{A}]."], f"Halfway is {m}. Look at each side of it.", f"{v} is closer to {A}."), CMPB(str(O), q, str(A), p) if False else NL(a, b, 10, labels=[a, v, b], jumps=[[v, A, str(p)], [v, O, str(q)]])], f"the hundred that is closer to {v}", [f"Halfway between {a} and {b} is {m}.", f"{v} is {'before' if v < m else 'after'} halfway.", f"{v} is {p} from {A} and {q} from {O}. It is closer to {A}."], f"Numbers {'before' if v < m else 'after'} halfway are closer to {A}.", [f"Halfway is {m}.", f"{v} is {'before' if v < m else 'after'} halfway.", f"It is closer to {A}."], f"Circles {O}: does not look at halfway.", [f"Stand at {v} on a floor number line.", f"Count the steps to {a} and to {b}."], [f"Mark halfway: {m}.", f"Draw a jump from {v} to {a} and from {v} to {b}."], svg=nl(a, b, 10, labels="ends", arrows=[(v, str(v))], W=760, fs=24), work=choices([str(a), str(b)]), ask="What number is halfway?", keep=[{"k": "line", "lo": a, "hi": b, "step": 10, "lab": "ends", "half": m}, {"k": "line", "lo": a, "hi": b, "step": 10, "lab": "ends", "half": m, "pts": [[v, str(v), "b"]]}, OWN]))
+
+
+def halfway(src, a, b, tier):
+    from defs._g2_numberline import nl
+    m = (a + b) // 2; h = m - a
+    return T(tier, P(src, f"What number is halfway between {a} and {b}?", str(m), [NL(a, b, 50, labels=[a, m, b], jumps=[[a, m, f"+{h}"], [b, m, f"−{h}"]]), BAR([h, h], b - a) if False else tb(["Step", "Number"], [[f"{a} to {b}", f"{b - a}@1"], ["half of it", f"{h}@2"], ["halfway", f"{m}@3"]], [f"From {a} to {b} is |{b - a}|.", f"Half of {b - a} is |{h}|.", f"{a} + {h} = {m}. Halfway is [{m}]."], "Halfway is the same far from the 2 ends.", f"Halfway is {m}."), PV(m)], f"the number halfway between {a} and {b}", [f"From {a} to {b} is {b - a}.", f"Half of {b - a} is {h}.", f"{a} + {h} = {m}. Halfway is {m}."], "Halfway is the same far from the 2 ends.", [f"From {a} to {b} is {b - a}.", f"Half of it is {h}.", f"Halfway is {m}."], f"Writes {b - a}: that is how far it is from {a} to {b}.", ["Fold a strip of paper in half.", f"Write {a} and {b} at the ends. Write the middle number."], [f"Jump 100 from {a}. Jump back 100 from {b}.", "Look where the jumps meet."], svg=nl(a, b, 2, labels="ends", arrows=[(m, None)], W=760, fs=24), work="", ask="Is it the same far from each end?", keep=[OWN, OWN, DONE]))
+
+
+def off_cm(src, a, n, long, thing_, tier):
+    from defs._yb16 import on_ruler
+    e = a + n
+    return T(tier, P(src, f"The {thing_} does not start at 0. How long is it?", f"{n} cm", [{"k": "ruler", "unit": "cm", "length": long, "start": a, "end": e, "object": thing_}, BAR([a, "?"], e, answer=n), tb(["Look at", "Number"], [["start", f"{a}@1"], ["end", f"{e}@2"], ["length", f"{n} cm@3"]], [f"The {thing_} starts at |{a}|.", f"It ends at |{e}|.", f"{e} − {a} = {n}. It is [{n} cm] long."], "The length is the end number take away the start number.", f"It is {n} cm long.")], f"how long the {thing_} is", [f"The {thing_} starts at {a}.", f"It ends at {e}.", f"{e} − {a} = {n}. The {thing_} is {n} cm long."], "The length is from the start to the end.", [f"It starts at {a}.", f"Subtract: {e} − {a}.", f"It is {n} cm long."], f"Writes {e}: reads only the end.", [f"Put a strip on a ruler. Start at {a}. End at {e}.", "Move it to 0. Read the end again."], ["Draw a jump for each centimeter.", "Count the jumps."], svg=NC(on_ruler(n, n=long, kind=thing_, mm=False, ppc=48, h=30, start=a)), work=fr("{B} cm"), ask="Where does it start?", keep=K(3, f"{e} − {a} = [{n}] cm")))
+
+
+def hours(src, h, back, prompt, what, end, tier, wrong):
+    """1 day is 24 hours: add h more hours, or take h hours away"""
+    r = 24 - h if back else 24 + h; o = "−" if back else "+"
+    return T(tier, P(src, prompt, f"{r} hours", [BAR([h, "?"], 24, answer=r) if back else BAR([24, h], "?", answer=r), NL(0, 30, 1, labels=[0, 24, r, 30] if not back else [0, r, 24, 30], jumps=[[24, r, f"{o}{h}"]]), tb(["Part", "Hours"], [["1 day", "24@1"], ["take away" if back else "more", f"{h}@2"], ["answer", f"{r}@3"]], ["1 day is |24| hours.", f"{'Take away' if back else 'Add'} |{h}| hours.", f"24 {o} {h} = [{r}] hours."], "1 day is 24 hours.", end)], what, ["1 day is 24 hours.", f"{'Take away' if back else 'Add'} {h} hours: 24 {o} {h}.", f"24 {o} {h} = {r}. {end}"], "1 day is 24 hours.", ["1 day is 24 hours.", f"24 {o} {h} = {r}.", f"It is {r} hours."], wrong, ["Use 24 cubes for 1 day.", f"{'Take away' if back else 'Put'} {h} cubes{'' if back else ' next to them'}. Count."], ["Draw a long bar for 1 day. Write 24.", f"{'Cut off' if back else 'Add'} a small part for {h} hours."], svg=bm("1 day", [h, "?"], widths=[h, r], W=560, h=62) if back else bm("?", ["1 day", h], widths=[24, 5], W=560, h=62), work=fr("{B} hours"), ask="How many hours are in 1 day?", keep=[OWN, OWN, with_eq(OWN, f"24 {o} {h} = [{r}]", h=250)]))
+
+
+def d16():
+    E, A, S, D = "Estimate on a number line to 1,000", "Add and subtract 100s", "Subtract lengths", "Days and hours"
+    return [closer(E, 700, 800, 730, "Give the first step: halfway between 700 and 800 is 750."),
+            one_place(A, 357, "+", 400, hstack(svg.base10_hto(3, 5, 7, s=6), plus_sign(), svg.base10_hto(4, 0, 0, s=6), gap=14), "Say it first: 3 hundreds and 4 hundreds is 7 hundreds."),
+            sub(S, 75, 48, "Give the first step: exchange 1 ten. 15 − 8 = 7 ones.", story="A green ribbon is 75 cm. Dana cuts off 48 cm. How much ribbon is left?", what="how much ribbon is left", unit="cm", end="27 cm of ribbon is left."),
+            hours(D, 3, False, "A trip is 1 day and 3 hours. How many hours is the trip?", "how many hours the trip is", "The trip is 27 hours.", "Prerequisite first: 1 day is 24 hours. Then count on 3 more.", "Adds 1 + 3 = 4: does not change 1 day to 24 hours."),
+            one_place(A, 935, "−", 600, svg.base10_hto(9, 3, 5, s=5), "Act it out: build 935. Take away 6 hundred flats."),
+            hours(D, 9, True, "Noor sleeps 9 hours each day. How many hours of the day is Noor awake?", "how many hours Noor is awake", "Noor is awake for 15 hours.", "Give the first step: 1 day is 24 hours. Take away 9.", "Uses 12 hours for 1 day: 12 − 9 = 3."),
+            halfway(E, 500, 700, "Smaller: what is halfway between 5 and 7? Then use hundreds."),
+            off_cm(S, 3, 7, 12, "marker", "Act it out: put 1 finger at 3. Jump 1 cm at a time to 10. Count the jumps.")]
+
+
+def plus_sign():
+    return svg._svg(40, 60, '<text x="20" y="44" font-family="Andika, sans-serif" font-size="44" font-weight="700" text-anchor="middle">+</text>')
+
+
+def bond20(src, a, pic, prompt, tier):
+    b = 20 - a; f = a + 10 if a < 10 else a - 10; g = 10 - a % 10
+    return T(tier, P(src, prompt, str(b), [TF(a, b), PWT(20, [a, b], 1), NL(0, 20, 1, labels="all", jumps=[[a, 20, f"+{b}"]] if a > 10 else [[a, 10, f"+{10 - a}"], [10, 20, "+10"]])], f"the number that makes 20 with {a}", [f"The whole is 20. One part is {a}.", f"{a % 10} and {g} make 10, so {a} and {b} make 20.", f"{a} + {b} = 20. The missing part is {b}."], "The number bonds to 10 help with the number bonds to 20.", [f"{a % 10} and {g} make 10.", f"So {a} and {b} make 20.", f"The missing part is {b}."], f"Writes {b + 10}: {a} + {b + 10} is {a + b + 10}, not 20." if a > 10 else f"Writes {g}: {a} + {g} is only {a + g}.", [f"Put {a} counters on 2 ten frames.", "Fill the empty places. Count the new counters."], ["Draw 2 ten frames.", f"Draw {a} red dots. Draw blue dots to fill the frames."], svg=pic, work=fr(f"{a} + " + "{B} = 20"), ask="How many make a full 20?", keep=K(3, f"{a} + [{b}] = 20")))
+
+
+def across(src, a, op, b, via, tier, wrong):
+    """add or subtract tens across a hundred, with 2 jumps on a line"""
+    from defs._w07_g2 import enl
+    s = 1 if op == "+" else -1; r = a + s * b; j1 = abs(via - a); j2 = b - j1; w = "forward" if s > 0 else "back"; J = [(a, via, f"{op}{j1}"), (via, r, f"{op}{j2}")]
+    A, D_ = a // 10, b // 10; sp = [[a, via, f"{op}{j1}"], [via, r, f"{op}{j2}"]]; lo, hi = min(a, r), max(a, r); L = {"k": "line", "lo": lo, "hi": hi, "step": 10, "lab": [a, via, r]}
+    return T(tier, P(src, f"Use the jumps to {'add' if s > 0 else 'subtract'}: {a} {op} {b}.", str(r), [NL(lo, hi, 10, labels=sorted({a, via, r}), jumps=sp), COL("+" if s > 0 else "-", a, b), tb(["Jump", "Land on"], [[f"{op}{j1}", f"{via}@1"], [f"{op}{j2}", f"{r}@2"]], [f"{a} {op} {j1} = |{via}|.", f"{via} {op} {j2} = [{r}]."], "Jump to the hundred first. Then jump the other tens.", f"{a} {op} {b} = {r}.")], f"{a} {op} {b}", [f"Start at {a}. Break {b} into {j1} and {j2}.", f"Jump {w} {j1}: {a} {op} {j1} = {via}.", f"Jump {w} {j2} more: {via} {op} {j2} = {r}. The answer is {r}."], f"{b} is the same as {j1} and {j2}.", [f"First jump {j1}, to {via}.", f"Then jump {j2} more.", f"The answer is {r}."], wrong, [f"Build {a} with base 10 blocks.", f"{'Put in' if s > 0 else 'Take away'} {D_} ten rods. Exchange when you need to."], ["Draw the line and the 2 jumps.", "Write each number that you land on."], svg=enl([a, via, r], jumps=J, boxes=[r], Wd=620), work="", ask="Which hundred do we cross?", keep=[OWN, OWN, [dict(L, jumps=sp, ring=[r]), {"k": "eq", "rows": [f"{a} {op} {b} = [{r}]"]}]]))
+
+
+def pic_draw(src, head, cats, vals, i, tl, tier):
+    from defs._yb52 import pictogram
+    v = vals[i]; g = dict(cats=cats, vals=[None if k == i else x for k, x in enumerate(vals)], key="1 child", head=head, slots=max(vals), given=[("t", x) if tl else x for x in vals], ghead="Tally" if tl else "Number")
+    how = f"1 group of 5 and {v - 5} more is {v}" if tl and v > 5 else f"The number is {v}"
+    return T(tier, P(src, f"Draw the circles for {cats[i]}. How many circles do we draw?", f"{v} circles", [NL(0, 10, 1, labels="all", jumps=[[0, 5, "+5"], [5, v, f"+{v - 5}"]]), tb([head[0], "Circles"], [[c, f"{x}@1" if k == i else str(x)] for k, (c, x) in enumerate(zip(cats, vals))], [f"{cats[i]} has {v} children: draw [{v} circles]."], "1 circle is 1 child.", f"Draw {v} circles."), SB([[f"{c}: {x}", 0 if k == i else 1, f"The {c} row has no circles" if k == i else f"The {c} row has {x} circles"] for k, (c, x) in enumerate(zip(cats, vals))], ["draw circles", "done"], "Is the row [empty]?", f"{v} circles", "1 circle is 1 child.", f"Draw {v} circles.", "Draw:")], f"how many circles we draw for {cats[i]}", [f"Look at the key: 1 circle is 1 child.", f"Read the {'tally marks' if tl else 'number'} for {cats[i]}. {how}.", f"1 circle for each child: draw {v} circles."], "1 circle is 1 child, so the number of circles is the number of children.", ["1 circle is 1 child.", f"{cats[i]} has {v} children.", f"Draw {v} circles."], (f"Counts the group of 5 as 4: draws {v - 1} circles." if tl else f"Looks at the wrong row: draws {vals[i - 1]} circles."), [f"Put {v} counters in the row.", "Put them in a straight line. Count them."], ["Write the number next to the row.", "Draw 1 circle at a time. Count as you draw."], svg=NC(pictogram(**g)).replace(' data-write="1"', ""), work=fr("{B} circles"), ask="What does 1 circle show?", keep=[OWN, OWN, [{"k": "tab", "head": [head[0], "\u00a0" * 14 + head[1] + "\u00a0" * 14], "rows": [[c, "⬤ " * x] for c, x in zip(cats, vals)], "first": 1}, {"k": "eq", "rows": [f"[{v}] circles"]}]]))
+
+
+def longer(src, n1, a, n2, b, unit, tier, more=None):
+    """how much longer (b known), or the longer one when it is `more` longer"""
+    if more is None:
+        d = b - a; pr = f"The {n1} is {a} {unit}. The {n2} is {b} {unit}. How much longer is the {n2}?"; r = d; pic = bcmp(n1, a, n2, b, diff="?", W=420, h=56)
+        wd = col_words("−", b, a, f"The {n2} is {d} {unit} longer."); st = [f"Find the difference between the 2 bars: {b} − {a}."] + wd
+        tl = [COL("-", b, a), CMPB(n2, b, n1, a), BAR([a, "?"], b, answer=d)]; e = f"{b} − {a} = [{d}] {unit}"; w = f"Adds: {b} + {a} = {b + a} {unit}."; say = ["Longer by means the difference.", f"Subtract: {b} − {a}.", f"It is {d} {unit} longer."]
+    else:
+        r = a + more; pr = f"The {n1} is {a} {unit}. The {n2} is {more} {unit} longer. How long is the {n2}?"; pic = bcmp(n1, a, n2, "?", diff=more, W=420, h=56, wa=a, wb=r)
+        st = [f"The {n2} is longer, so add: {a} + {more}."] + col_words("+", a, more, f"The {n2} is {r} {unit}."); tl = [COL("+", a, more), B2(a, "+", more), BAR([a, more], "?", answer=r)]; e = f"{a} + {more} = [{r}] {unit}"; w = f"Subtracts: {a} − {more} = {a - more} {unit}."; say = [f"The {n2} is longer, so add.", f"{a} + {more} = {r}.", f"It is {r} {unit} long."]
+    return T(tier, P(src, pr, f"{r} {unit}", tl, f"how {'much longer' if more is None else 'long'} the {n2} is", st, "The 2 bars start at the same place. The extra part is the difference.", say, w, ["Make the 2 lengths with cubes or strips.", "Put them side by side. Look at the extra part."], ["Draw 2 bars that start at the same place.", "Write the numbers. Put ? where we do not know."], svg=pic, work=fr("{B} " + unit), ask="Which one is longer?", keep=K(len(st), e, 250)))
+
+
+def d17():
+    B, A, G, L = "Find and make number bonds to 20", "Add 10s across a 100", "Draw picture graphs (1-1)", "Solve 'longer by' problems using bar models"
+    from defs.k_find_and_make_number_bonds_to_20 import TF20
+    return [bond20(B, 13, TF20(13), "How many more make 20?", "Prerequisite first: 3 and 7 make 10. Then look at 13."),
+            across(A, 370, "+", 60, 400, "Point: put a finger on 370. Follow the jump to 400. Then jump 30 more.", "Writes 3130: puts 13 tens in the tens place."),
+            pic_draw(G, ("Way", "Number of children"), ["Bus", "Car", "Walk"], [5, 9, 3], 1, True, "Fewer: draw 5 circles for the group of 5 first. Then draw 4 more."),
+            longer(L, "string", 35, "ribbon", 53, "cm", "Give the first step: 3 ones are not enough to take 5. Exchange 1 ten."),
+            across(A, 593, "+", 40, 603, "Give the first step: 593 + 10 = 603. Then add 30 more.", "Writes 533: forgets that 13 tens is 1 hundred and 3 tens."),
+            pic_draw(G, ("Drink", "Number of children"), ["Milk", "Water", "Juice"], [3, 5, 7], 2, False, "Point: find Juice. Read the number. Draw 1 circle for each child."),
+            longer(L, "chair", 45, "table", 0, "cm", "Say it first: the table is longer, so its number is greater.", more=19),
+            bond20(B, 9, bm(20, [9, "?"], W=520, h=66), "The whole is 20. Find the missing part.", "Smaller: 9 and 1 make 10. Then 10 more make 20.")]
+
+
+def rd(q, d): return f"{q} {'riyal' if q == 1 else 'riyals'} and {d} dirhams"
+
+
+def to_rd(src, coins, tier):
+    n = sum(coins); q, d = divmod(n, 100); up = [sum(coins[:i + 1]) for i in range(len(coins))]
+    return T(tier, P(src, "How much money is there? Write it in riyals and dirhams.", rd(q, d), [CN([], coins), BAR([100, "?"], n, answer=d), tb(["Money", "Number"], [["all the coins", f"{n} dirhams@1"], [f"{q} riyal", "100 dirhams@2"], ["left", f"{d} dirhams@3"]], [f"Count the coins: |{n}| dirhams.", "|100| dirhams make 1 riyal.", f"{n} − 100 = {d}: [{rd(q, d)}]."], "100 dirhams make 1 riyal.", f"{rd(q, d)}.")], "the money in riyals and dirhams", [f"Count the coins: {', '.join(map(str, up))}. That is {n} dirhams.", "100 dirhams make 1 riyal.", f"{n} is 100 and {d}. That is {rd(q, d)}."], "100 dirhams make 1 riyal.", [f"There are {n} dirhams.", "100 dirhams make 1 riyal.", f"{rd(q, d)}."], f"Writes {n} riyals: the coins are dirhams.", ["Use play coins. Make a group of 100 dirhams.", "Exchange the group for 1 riyal."], ["Ring the coins that make 100.", "Write 1 riyal next to the ring."], svg=C(*coins), work=fr("{S} riyal and {S} dirhams"), ask="How many dirhams make 1 riyal?", keep=K(3, f"[{q}] riyal and [{d}] dirhams", 240)))
+
+
+def to_dh(src, q, d, notes, coins, tier):
+    n = 100 * q + d
+    return T(tier, P(src, "How much money is there in dirhams?", f"{n} dirhams", [CN(notes, coins), BAR([100 * q, d], "?", answer=n), tb(["Money", "Dirhams"], [[f"{q} riyals", f"{100 * q}@1"], [f"{d} dirhams", f"{d}@2"], ["in all", f"{n}@3"]], [f"{q} riyals is |{100 * q}| dirhams.", f"The coin is |{d}| dirhams.", f"{100 * q} + {d} = [{n}] dirhams."], "1 riyal is 100 dirhams.", f"{n} dirhams.")], "the money in dirhams", ["1 riyal is 100 dirhams.", f"{q} riyals is {100 * q} dirhams.", f"{100 * q} + {d} = {n}. There are {n} dirhams."], "1 riyal is 100 dirhams.", ["1 riyal is 100 dirhams.", f"{q} riyals is {100 * q} dirhams.", f"There are {n} dirhams."], f"Writes {q}{d}: 1 riyal is 100 dirhams, not 10.", ["Exchange each riyal note for 100 dirhams.", "Count the hundreds. Then add the coin."], ["Write 100 under each riyal note.", "Add the numbers."], svg=M(notes, coins), work=fr("{B} dirhams"), ask="How many dirhams is 1 riyal?", keep=K(3, f"{100 * q} + {d} = [{n}]", 240)))
+
+
+def tally_read(src, cats, vals, i, tier):
+    """i: the row to read, or None for all the children"""
+    from defs.g2_collect_and_represent_data import tchart
+    a = i is None; v = sum(vals) if a else vals[i]; s_ = " + ".join(map(str, vals)); u1 = vals[0] + vals[1]
+    st = [f"Count each row: {vals[0]}, {vals[1]} and {vals[2]}.", f"Add the first 2 rows: {vals[0]} + {vals[1]} = {u1}.", f"{u1} + {vals[2]} = {v}. There are {v} children in all."] if a else [f"Find the row for {cats[i]}.", f"1 group of 5 and {v - 5} more: 5 + {v - 5} = {v}.", f"{v} children chose {cats[i].lower()}."]
+    return T(tier, P(src, "How many children are there in all?" if a else f"How many children chose {cats[i].lower()}?", f"{v} children", [{"k": "tally", "cats": cats, "counts": vals}, BAR(vals, "?", answer=v) if a else NL(0, 10, 1, labels="all", jumps=[[0, 5, "+5"], [5, v, f"+{v - 5}"]]), tb(["Choice", "Children"], [[c, f"{x}@1" if a or k == i else str(x)] for k, (c, x) in enumerate(zip(cats, vals))] + ([["in all", f"{v}@2"]] if a else []), ["Count |each row|.", f"{s_} = [{v}]. There are {v} children."] if a else [f"The {cats[i]} row: 5 + {v - 5} = [{v}] children."], "A group of tally marks is 5.", f"{v} children.")], "how many children there are in all" if a else f"how many children chose {cats[i].lower()}", st, "The mark that goes across makes a group of 5.", ["Count every row.", "In all, so add.", f"There are {v} children."] if a else ["1 group is 5.", f"Count on {v - 5} more.", f"{v} children chose {cats[i].lower()}."], f"Adds only 2 rows: {u1}." if a else f"Counts the group of 5 as 4: writes {v - 1}.", ["Make each tally mark with a stick.", "Put 5 sticks in a group. Count."], ["Write 5 under each group.", "Write the total next to each row."], svg=tchart([(c, x, None) for c, x in zip(cats, vals)], total=False), work=fr("{B} children"), ask="How many marks are in 1 group?", keep=K(3, f"{s_} = [{v}]" if a else f"5 + {v - 5} = [{v}]", 260)))
+
+
+def cube_wall(src, w, h, tier):
+    from defs._cc_b6 import cubes
+    n = w * h; f = " + ".join([str(w)] * h)
+    return T(tier, P(src, "How many cubes make this shape?", f"{n} cubes", [AR(h, w), BAR([w] * h, "?", answer=n), NL(0, n, w, labels="all", jumps=[[w * i, w * i + w, f"+{w}"] for i in range(h)])], "how many cubes make the shape", [f"Count the rows of cubes: {h}.", f"Count the cubes in 1 row: {w}.", f"{f} = {n}. The shape has {n} cubes."], "Every row has the same number of cubes. No cube is hidden.", [f"There are {h} rows.", f"Each row has {w} cubes.", f"There are {n} cubes."], "Counts the squares on the top and the side too. Count each cube 1 time.", [f"Build the shape with cubes. Make {h} rows of {w}.", "Take it apart. Count the cubes."], ["Put a dot on the front of each cube.", "Write the number of cubes next to each row."], svg=cubes([(0, 0, 0, w, 1, h, "A")], s=50), work=fr("{B} cubes"), ask="How many cubes are in 1 row?", keep=K(3, f"{f} = [{n}]")))
+
+
+def cube_steps(src, rs, tier):
+    """rows of cubes that are not the same; rs: from the bottom"""
+    from defs._cc_b6 import cubes
+    n = sum(rs); f = " + ".join(map(str, rs)); names = ["bottom", "top"]
+    return T(tier, P(src, "How many cubes make this shape?", f"{n} cubes", [BAR(rs, "?", answer=n), NL(0, 10, 1, labels="all", jumps=[[0, rs[0], f"+{rs[0]}"], [rs[0], n, f"+{rs[1]}"]]), tb(["Row", "Cubes"], [["bottom", f"{rs[0]}@1"], ["top", f"{rs[1]}@2"], ["in all", f"{n}@3"]], [f"The bottom row has |{rs[0]}| cubes.", f"The top row has |{rs[1]}| cubes.", f"{f} = [{n}]. The shape has {n} cubes."], "Count each cube 1 time.", f"There are {n} cubes.")], "how many cubes make the shape", [f"Count the bottom row: {rs[0]}.", f"Count the top row: {rs[1]}.", f"{f} = {n}. The shape has {n} cubes."], "Count 1 row at a time. Count each cube 1 time.", [f"The bottom row has {rs[0]} cubes.", f"The top row has {rs[1]} cubes.", f"There are {n} cubes."], "Counts the squares on the top and the side too. Count each cube 1 time.", [f"Build the shape with cubes. Put {rs[0]} in a row. Put {rs[1]} on top.", "Take it apart. Count the cubes."], ["Put a dot on the front of each cube.", "Write the number of cubes next to each row."],
+             svg=cubes([(0, 0, i, w, 1, i + 1, "A") for i, w in enumerate(rs)], s=50), work=fr("{B} cubes"), ask="How many cubes are in each row?", keep=K(3, f"{f} = [{n}]")))
+
+
+def d18():
+    S, R, D, B = "Subtract 10s across a 100", "Convert riyals and dirhams", "Collect and represent data", "Make 3D shapes"
+    return [across(S, 330, "−", 50, 300, "Point: put a finger on 330. Follow the jump back to 300. Then jump back 20 more.", "Writes 380: adds 5 tens."),
+            to_rd(R, [50, 50, 50, 25], "Give the first step: 2 coins of 50 make 100. That is 1 riyal."),
+            tally_read(D, ["Cat", "Dog", "Fish"], [5, 9, 7], 1, "Prerequisite first: 1 group of tally marks is 5. Count on from 5."),
+            cube_wall(B, 3, 3, "Act it out: build 1 row of 3 cubes. Then make 2 more rows."),
+            to_dh(R, 3, 5, [1, 1, 1], [5], "Give the first step: 1 riyal is 100 dirhams. Count 100, 200, 300."),
+            tally_read(D, ["Bus", "Car", "Walk"], [5, 7, 3], None, "Fewer: add Bus and Walk first. Then add Car."),
+            cube_steps(B, [5, 2], "Fewer: cover the top row. Count the bottom row first."),
+            across(S, 515, "−", 40, 505, "Give the first step: 515 − 10 = 505. Then take away 30 more.", "Writes 511: takes 4 from the ones.")]
+
 
 CC = {1: "2.NBT.A.1, 2.NBT.B.7, 2.G.A.1, 2.MD.C.8", 2: "2.NBT.A.4, 2.NBT.B.5, 2.MD.C.7, 2.G.A.1", 3: "2.NBT.A.3, 2.OA.B.2, 2.MD.D.10, 2.MD.A.4", 4: "2.NBT.B.8, 2.NBT.B.7, 2.OA.C.4, 2.MD.C.8", 5: "2.NBT.A.1, 2.NBT.B.7, 2.MD.C.7, 2.OA.A.1",
       6: "2.NBT.A.4, 2.OA.B.2, 2.MD.A.1, 2.OA.C.4", 7: "2.NBT.A.3, 2.NBT.B.7, 2.MD.D.10, 2.G.A.1", 8: "2.NBT.A.1, 2.NBT.B.7, 2.OA.C.3, 2.MD.C.7", 9: "2.NBT.A.2, 2.NBT.B.7, 2.G.A.2, 2.MD.C.8",
-      10: "2.NBT.A.1, 2.NBT.B.7, 2.MD.A.1, 2.OA.C.4", 11: "2.MD.B.6, 2.OA.B.2, 2.MD.C.8, 2.MD.D.9", 12: "2.NBT.A.1, 2.NBT.B.7, 2.OA.A.1, 2.G.A.1", 13: "2.NBT.A.2, 2.NBT.B.6, 2.G.A.3, 2.MD.B.5"}
+      10: "2.NBT.A.1, 2.NBT.B.7, 2.MD.A.1, 2.OA.C.4", 11: "2.MD.B.6, 2.OA.B.2, 2.MD.C.8, 2.MD.D.9", 12: "2.NBT.A.1, 2.NBT.B.7, 2.OA.A.1, 2.G.A.1", 13: "2.NBT.A.2, 2.NBT.B.6, 2.G.A.3, 2.MD.B.5",
+      14: "2.NBT.A.2, 2.NBT.B.8, 2.MD.C.7, 2.OA.C.4", 15: "2.NBT.A.1, 2.MD.B.6, 2.MD.D.10, 2.MD.C.8", 16: "2.MD.B.6, 2.NBT.B.8, 2.MD.B.5, 2.MD.C.7", 17: "2.OA.B.2, 2.NBT.B.7, 2.MD.D.10, 2.MD.B.5", 18: "2.NBT.B.7, 2.MD.C.8, 2.MD.D.10, 2.G.A.1"}
 
 
 def make(n):
