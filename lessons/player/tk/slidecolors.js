@@ -38,7 +38,7 @@
       if (!n) return;
       const o = e.closest('[opacity]'); if (o && +o.getAttribute('opacity') < .3) return;
       const b = b0 || e.getBoundingClientRect(), w = b.width, h = b.height; if (w * h < 40 || w * h < A * .0004) return;
-      const t = { c, n, x: b.left, y: b.top, w, h, r: b.right, b: b.bottom };
+      const t = { c, n, e, x: b.left, y: b.top, w, h, r: b.right, b: b.bottom };
       // a part of the thing under it (the light side of a cube, an eye, the stripe of a ribbon) is not one more thing
       if (out.some(q => t.x >= q.x - 1 && t.y >= q.y - 1 && t.r <= q.r + 1 && t.b <= q.b + 1 && w * h < q.w * q.h * .995)) return;
       const k = Math.max(w, h) / Math.min(w, h); t.k = /^(circle|ellipse)$/.test(e.tagName) ? (k < 1.15 ? 'disc' : '') : e.tagName === 'rect' && k < 1.15 ? 'cube' : k > 1.5 ? 'bar' : ''; if (b0) t.k = ''; t.z = Math.max(w, h); t.g = e.tagName + (e.tagName === 'path' ? ' ' + (e.getAttribute('d') || '').replace(/[^a-z]/gi, '') : '');
@@ -327,9 +327,61 @@
   // tools whose counters or cubes stand for the things on the slide, and tools that show their lengths
   const COUNT = /^(tenframe|counters|countmat|dotcards|dice|partwhole|partmat|cube|equalgroups|array|factorpairs|sharemat|share|compare|matchline|storymat|factfamily)$/, LONG = /^(cube|barchart|barmodel|compare)$/;
   const MINE = /^(tenframe|counters|countmat|dotcards|dice|partwhole|partmat|factfamily|array|factorpairs)$/;      // the ones whose parts may all take one color, with a ring for the second
+  // the drawn steps of button 4 and up (tk/extrawork.js, extra_*.js): their counters and cubes, each color as one group. true: its colors are settled
+  const WORK = /^(objects|numbertrack|cubes|tenframe|counters|countmat|dotcards|cube|equalgroups|sharemat|share|compare|matchline)$/, ALIKE = { bear: 'teddy', teddy: 'teddy', ladybird: 'ladybug', leave: 'leaf' };
+  const stem = w => { const k = String(w).toLowerCase().replace(/[^a-z ]/g, '').trim().split(' ').pop().replace(/(ss|sh|ch|x)es$/, '$1').replace(/([^s])s$/, '$1').replace(/y$/, 'ie'); return ALIKE[k] || k; };
+  // the color of everything beside a name on the slide (Ali: 5 green cubes), '' = none or more than one
+  function rowCol(S, w) {
+    for (const v of S.S) for (const e of v.querySelectorAll('text')) { if (e.textContent.trim().toLowerCase() !== w) continue; const b = e.getBoundingClientRect(), y = (b.top + b.bottom) / 2, L = S.T.filter(t => t.x > b.right - 2 && t.y < y && t.b > y && t.h < b.height * 5 && light(t.c) < .86); if (L.length && L.every(t => t.n === L[0].n)) return L[0].c; }
+    return '';
+  }
+  // a counter, a cube or a tower of cubes, not a drawn apple or mug
+  const plain = g => { if (!g) return false; const L = [...g.querySelectorAll(SHAPES)]; return L.length < 3 || L.every(e => e.tagName === 'rect'); };
+  function learnWork(ctx, each) {
+    const S = read(); if (!S) return false;
+    const say = ctx.dplan.steps.map(z => String(z.say)).join(' ').replace(/<[^>]*>/g, ' ').toLowerCase(), G = [];      // G: the tool's colors, with the place and the row name of each
+    each(() => {
+      const v = picOf(ctx); if (!v || !v.querySelector('[data-wk]')) return; const T = (flat(v) || []).filter(t => (t.k === 'disc' || t.k === 'cube' && ctx.def.key !== 'numbertrack') && light(t.c) < .86 && plain(t.e.closest('[data-wk]'))), mx = Math.max(0, ...T.map(t => t.z)); if (!T.length) return;
+      const N = [...v.querySelectorAll('text')].map(e => ({ w: e.textContent.trim(), b: e.getBoundingClientRect() })).filter(q => /[a-z]{2}/i.test(q.w));
+      const now = []; T.filter(t => t.z > mx * .6).forEach(t => { let g = now.find(q => q.c === t.c); if (!g) now.push(g = { c: t.c, n: t.n, t: t.k, k: 0, L: [] }); g.k++; g.L.push(t); });
+      now.forEach(g => { const x = Math.min(...g.L.map(t => t.x)), y = Math.min(...g.L.map(t => t.y)), b = Math.max(...g.L.map(t => t.b)), e = Math.max(...g.L.map(t => t.r)), l = N.find(q => q.b.right <= x + 4 && (q.b.top + q.b.bottom) / 2 > y && (q.b.top + q.b.bottom) / 2 < b) || N.find(q => q.b.top > b - 4 && (q.b.left + q.b.right) / 2 > x && (q.b.left + q.b.right) / 2 < e && !N.some(z => z !== q && Math.abs(z.b.top - q.b.top) < 6 && z.b.right > x && z.b.left < e)); if (l) { g.lab = l.w.replace(/:?\s*\d*$/, '').toLowerCase(); g.w = stem(l.w.replace(/[:\d].*$/, '')); g.low = /^[a-z]{3,}s(?=:|$)/.test(l.w); } });
+      // two colors that touch (5 and 1 more on one ten frame) are two parts, not two groups
+      const touch = (g, h) => !g.L.every(p => h.L.every(q => Math.max(q.x - p.r, p.x - q.r, q.y - p.b, p.y - q.b) > mx * .2));
+      now.forEach(g => { let o = G.find(q => q.c === g.c); if (!o) G.push(o = { c: g.c, n: g.n, t: g.t, k: 0, by: new Set() }); o.k = Math.max(o.k, g.k); o.p = Math.min(...g.L.map(t => t.x + t.y * 9)); o.w = o.w || g.w; o.lab = o.lab || g.lab; o.low = o.low || g.low; now.forEach(h => { if (h !== g && touch(g, h)) o.by.add(h.c); }); });
+    });
+    if (!G.length || G.length > 6 || G.some(g => new RegExp(`\\b${g.n}\\b`).test(say))) return false;
+    const th = things().map(q => ({ c: q.c || listOf(q.k).own, k: q.n, w: q.k === 'apple' && name(q.c) === 'orange' ? 'orange' : stem(q.k) })).map(q => Object.assign(q, { n: name(q.c) })).filter(q => q.n), set = to => { const M = {}, W = {}; G.forEach((g, i) => { if (to[i] && to[i].c !== g.c) { M[g.c] = to[i].c; if (to[i].n !== g.n) W[g.n] = to[i].n; } }); if (Object.keys(M).length) { ctx.sl = { M, W }; paintVars(ctx); watch(ctx); } return true; };
+    // the rows have names: balls take the color of the slide's balls
+    const by = G.map(g => { const L = g.w ? th.filter(q => q.w === g.w) : []; const f = g.w === 'circle' ? S.disc : /^(cube|square)$/.test(g.w || '') ? S.cube : []; if (!L.length && f.length === 1) return f[0]; const c = !L.length && g.low ? colorOf(g.w) : ''; return L.length && L.every(q => q.n === L[0].n) ? L[0] : name(c) ? { c, n: name(c) } : null; }); if (by.every(Boolean)) return set(by);
+    // or the names stand on the slide too (Swim, Run, Jump; Ali, Sara): the color of that row or bar. A second color in one tower (2 more) stays apart
+    const main = G.filter((g, i) => g.lab && !G.some((h, j) => h.lab === g.lab && (h.k > g.k || h.k === g.k && j < i))), at = main.length > 1 && G.every(g => g.lab) ? barCols(main.map(g => g.lab)) || main.map(g => rowCol(S, g.lab)) : [];
+    const free = (g, L) => { if (!L.includes(g.n)) return g; const n = ['yellow', 'orange', 'blue', 'green'].find(x => !L.includes(x)); return { n, c: PAINT[n] }; };
+    if (at.length && at.every(Boolean)) { const L = at.map(c => name(c)); return set(G.map(g => { const i = main.indexOf(g); return i < 0 ? free(g, L) : { c: at[i], n: L[i] }; })); }
+    // a row of things that have no color on the slide (gray spoons, worms still to draw) keeps the tool's color
+    if (G.some((g, i) => g.low && !by[i])) { const L = by.filter(Boolean).map(q => q.n); return set(G.map((g, i) => by[i] || free(g, L))); }
+    // a ten and some ones: the rod and the cubes of the slide
+    const rod = byColor(S.bar.filter(q => q.n && !S.cube.some(z => z.n === q.n))), ones = S.cube.length !== 1 ? -1 : G.length === 2 && G[0].k === G[1].k ? (rod.length && G[0].k === S.cube[0].k ? +(S.cube[0].x < S.bar.find(q => q.n === rod[0].n).x === G[0].p > G[1].p) : -1) : G.map(g => g.k).lastIndexOf(S.cube[0].k); if (G.length === 2 && rod.length === 1 && ones >= 0 && G[1 - ones].k % 10 === 0) return set(G.map((g, i) => i === ones ? S.cube[0] : rod[0]));
+    const more = th.concat(byColor(alike(S.T, S.at || [])).filter(q => !th.some(g => g.n === q.n))), same = [S.cube, S.disc, more].find(L => L.length === G.length && G.every((g, i) => L[i].k === g.k)), only = G.length > 1 && new Set(G.map(g => g.k)).size === G.length ? G.map(g => more.filter(q => q.k === g.k)) : [];
+    if (same) return set(same); if (only.length && only.length === more.length && only.every(L => L.length === 1)) return set(only.map(L => L[0]));
+    // marbles and cubes: each kind has its own color
+    if (G.length === 2 && G[0].t !== G[1].t && S.disc.length === 1 && S.cube.length === 1) return set(G.map(g => S[g.t][0]));
+    let all = [S.disc, S.cube, th].flat(); if (all.length && G.length > 1) all.push(...S.bar.filter(q => q.n)); const sum = G.reduce((a, g) => a + g.k, 0), apart = G.every(g => !g.by.size);
+    // no counter, cube or known picture: things that look alike, but not the two fields the white sheep stand in
+    if (!all.length && S.dot.length) return false;
+    if (!all.length && S.like.length) { const wide = Math.max(...S.S.map(v => v.getBoundingClientRect().width)); if (Math.max(...S.like.map(t => t.w)) > wide * .3) return true; all = byColor(S.like); }
+    if (!all.length) return false;
+    // everything to count on the slide has one color. Parts that touch stay two colors: only the first one takes it
+    const one = all.every(q => q.n === all[0].n) ? all[0] : [S.cube, S.disc].map(L => L.find(q => q.k === sum && sum > 3)).find(Boolean);
+    if (one && light(one.c) > .86) return true;      // a pale box to write in
+    if (one && apart) return set(G.map(() => one));
+    if (one) { const on = []; return set(G.map(g => { if (on.some(h => h.by.has(g.c))) return free(g, [one.n]); on.push(g); return one; })); }
+    // as many as on the slide in all: each one can take its own color (3 beanbags: red, red, yellow). Or every color is one of the slide's already
+    if (S.disc.length > 1 && S.disc.reduce((a, q) => a + q.k, 0) === sum || th.length > 1 && th.reduce((a, q) => a + q.k, 0) === sum) return false;
+    return G.length > 1 && apart && G.every(g => all.some(q => q.n === g.n));
+  }
   // look at the tool's own steps (each: draw one step, quietly) and find its colors on the slide -> ctx.sl { M: { from: to }, W: { word: word } }
   function learn(ctx, each) {
-    ctx.sl = null; paintVars(ctx); const isN = COUNT.test(ctx.def.key), isL = LONG.test(ctx.def.key); if (!isN && !isL) return;
+    ctx.sl = null; paintVars(ctx); if (WORK.test(ctx.def.key) && /^x-/.test((ctx.dplan || {}).kind || '') && learnWork(ctx, each)) return; const isN = COUNT.test(ctx.def.key), isL = LONG.test(ctx.def.key); if (!isN && !isL) return;
     let S = read(); if (!S) return; if (/^(array|factorpairs)$/.test(ctx.def.key) && S.disc.length === 1 && S.disc[0].k === 1) S = Object.assign({}, S, { disc: [], like: [] });      // one circle round a number is not a counter
     // the colors the steps name for the slide's own things ("the yellow ball"), not for the tool's ("the red tower")
     const raw = ((ctx.dplan && ctx.dplan.steps) || []).map(z => String(z.say)).join(' ').replace(/<[^>]*>/g, ' ').replace(/\s+/g, ' '), text = raw.replace(ROLE, ''), said = new Set((text.toLowerCase().match(new RegExp(`\\b(${WORDS})\\b`, 'g')) || []));
