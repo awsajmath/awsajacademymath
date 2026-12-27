@@ -70,6 +70,13 @@ VCOLOR = {'standard': '#1f5fa8', 'priority': '#a86a00', 'essential': '#2e7d4f', 
 FORMS = (('pre', 'Pre-assessment', 'Before the unit'), ('post', 'Post-assessment', 'After the unit'))
 CAP = {'PK': 6, 'K': 8, 'G1': 8, 'G2': 8, 'G3': 8, 'G4': 8, 'G5': 8}       # about 8 minutes
 MIN_PER_ITEM = {'PK': 1.2, 'K': 1.0, 'G1': 1.0, 'G2': 1.0, 'G3': 1.0, 'G4': 1.0, 'G5': 1.0}
+
+
+def about_minutes(part2, part1, grade):
+    """the time on the key, for the whole paper. Part 1 has a stop rule, so with a Part 1 it is the longest time: "Up to about 17 minutes"
+    (the same words on the board: lessons/paper/paper.js timeOf)."""
+    return f'{"Up to about" if part1 else "About"} {(part1 + part2) * MIN_PER_ITEM[grade]:.0f} minutes'
+
 PAGE_CAP = {'PK': 5, 'K': 5, 'G1': 5, 'G2': 5, 'G3': 4, 'G4': 4, 'G5': 4}
 DESIGN_PAGES = {'PK': 3, 'K': 3, 'G1': 3, 'G2': 3, 'G3': 3, 'G4': 3, 'G5': 3}
 GNAME = {'PK': 'PK4', 'K': 'Kindergarten', 'G1': 'Grade 1', 'G2': 'Grade 2', 'G3': 'Grade 3', 'G4': 'Grade 4', 'G5': 'Grade 5'}
@@ -1993,7 +2000,7 @@ def notes_html(uid, tr, form, its, by, tw, untested, part1=None):
     when = ('Give it on the first day of the unit, before the first lesson.' if form == 'pre'
             else 'Give it on the last day of the unit, after the last lesson.')
     lead = (f'<p class="lead"><b>{VNAME[tr]}</b> ({VPACE[tr]} new lessons a week). This {fname.lower()} covers the {n_l} lessons of '
-            f'{uid} that {VNAME[tr]} teaches by W{tw[tr]:02d}, and nothing else.{samp} About {len(its) * MIN_PER_ITEM[g]:.0f} minutes. '
+            f'{uid} that {VNAME[tr]} teaches by W{tw[tr]:02d}, and nothing else.{samp} {about_minutes(len(its), k0, g)}. '
             f'{when} No timer, no calculator.</p>'
             f'<ul class="rules"><li><b>Three ways to take it</b> (one Google Form for all three): <b>Student online</b>: the student types their ID '
             f'and name and answers. <b>Teacher entered paper copy</b>: after the student finishes this paper copy, you type the student\'s ID and '
@@ -2006,7 +2013,7 @@ def notes_html(uid, tr, form, its, by, tw, untested, part1=None):
     if u.get('kind') == 'rung':
         lead = (f'<p class="lead"><b>Intervention pathway rung assessment</b>: {H.escape(u["name"])}. This {fname.lower()} covers only the Short '
                 f'path of the rung: its {n_l} lessons, and nothing '
-                f'else.{samp} About {len(its) * MIN_PER_ITEM[g]:.0f} minutes. '
+                f'else.{samp} {about_minutes(len(its), k0, g)}. '
                 f'{"Give it before the rung lessons start." if form == "pre" else "Give it after the last rung lesson."} No timer, no calculator.</p>'
                 + lead[lead.index('<ul class="rules">'):])
     title = f'{u.get("kind_title", "Unit assessment")}: {H.escape(u["name"])} · {VNAME[tr]} · {fname} · Key'
@@ -2191,7 +2198,7 @@ def forms_json(uid, plans, part1=None):
                                     items=[item_json(it) for it in P['forms'][form]])
             if form == 'pre' and part1 and part1.get('items'):
                 k0 = len(part1['items'])
-                v['forms'][form].update(part1_items=k0, paper_numbers=f'Part 1: 1 to {k0}; Part 2 (these items): {k0 + 1} to {k0 + len(P["forms"][form])}')
+                v['forms'][form].update(part1_items=k0, minutes=round((k0 + len(P['forms'][form])) * MIN_PER_ITEM[u['grade']]), paper_numbers=f'Part 1: 1 to {k0}; Part 2 (these items): {k0 + 1} to {k0 + len(P["forms"][form])}')
         out['versions'][tr] = v
     if part1 is not None:
         gt = part1.get('gate') or {}
@@ -2334,7 +2341,7 @@ def write_page():
             f'<h1>Unit assessments: three pacings, pre and post</h1><p class="sub">Lesson-focused tests for every unit, PK4 to Grade 5. Each version '
             f'covers only the lessons that pacing teaches in the unit (Standard pacing 4 new lessons a week, Priority 3, Essential 2). Every '
             f'question is a problem from one of those lessons, drawn with the lesson\'s own picture, with new numbers; the CCSS code is printed '
-            f'on every question. About 8 minutes each. Pre-assessments from Kindergarten up start with Part 1 (the same on the 3 pacings; PK has no grade below, and a unit whose key skills have no lower-grade question says so on its key): the unit\'s 2 to 4 key '
+            f'on every question. About 8 minutes each (a pre-assessment with Part 1: up to about 26 minutes, its key says how long). Pre-assessments from Kindergarten up start with Part 1 (the same on the 3 pacings; PK has no grade below, and a unit whose key skills have no lower-grade question says so on its key): the unit\'s 2 to 4 key '
             f'skills at the 3 grades below, one question per skill per grade, with a stop rule that gives the student\'s level on each skill. '
             f'Keys: answers, accepted forms, source lesson, read-aloud script, class record. '
             f'{tot["units"]} units, {tot["tests"]} assessments, {tot["items"]} questions ({tot["numbers"]} with new numbers), plus {{P1}} Part 1 questions. '

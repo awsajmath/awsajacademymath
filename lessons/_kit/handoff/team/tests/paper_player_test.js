@@ -25,16 +25,18 @@ const ok = (c, m) => { if (c) passes++; else { fails++; console.log('  FAIL', m)
 async function open(b, url) {
   const ctx = await b.newContext({ viewport: { width: 1366, height: 768 } });
   const p = await ctx.newPage(); p.errs = [];
-  p.on('console', m => { if (m.type() === 'error') p.errs.push(m.text()); });
+  p.on('console', m => { if (m.type() === 'error' && !/lessons\/(steps-write\/paper\.json|paper\/(sheet|extra)\.html)/.test((m.location() || {}).url || '')) p.errs.push(m.text()); });
   p.on('pageerror', e => p.errs.push(String(e)));
-  p.on('response', r => { if (r.status() >= 400) p.errs.push(r.status() + ' ' + r.url()); });
+  // pages the player asks for beside every lesson; an assessment has none of them, and nothing shows on the screen
+  const NONE = /\/lessons\/(steps-write\/paper\.json|paper\/(sheet|extra)\.html)/;
+  p.on('response', r => { if (r.status() >= 400 && !NONE.test(r.url())) p.errs.push(r.status() + ' ' + r.url()); });
   p.on('requestfailed', r => { if (!/fonts\.g|favicon/.test(r.url())) p.errs.push('failed ' + r.url()); });
   await p.goto(BASE + url, { waitUntil: 'load' });
   await p.waitForFunction(() => window.AwsajPaper && window.AwsajNav, null, { timeout: 15000 }).catch(() => { });
   await p.waitForTimeout(1200);
   return p;
 }
-const formItems = (rel, ver, form) => { const d = JSON.parse(fs.readFileSync(path.join(ROOT, rel), 'utf8')); return d.versions[ver].forms[form].items; };
+const formItems = (rel, ver, form) => { const d = JSON.parse(fs.readFileSync(path.join(ROOT, rel), 'utf8')); return (form === 'pre' && d.part1 ? d.part1.items : []).concat(d.versions[ver].forms[form].items); };   // a pre form starts with Part 1 (the earlier grades)
 const shown = p => p.evaluate(() => document.body.innerText);
 
 (async () => {
@@ -49,8 +51,8 @@ const shown = p => p.evaluate(() => document.body.innerText);
     const info = await p.evaluate(() => ({ slides: document.querySelectorAll('#stage section').length, q: document.querySelectorAll('#stage section[data-sec="Question"]').length,
       title: document.title, toc: ((window.AwsajNav || {}).toc || []).map(pt => pt.items.map(i => i.label)).flat() }));
     ok(info.slides === N + 1 && info.q === N, `${L}: title slide + ${N} question slides ${JSON.stringify(info)}`);
-    ok(info.toc.length === N && info.toc[0] === 'Question 1', `${L}: Contents lists the questions ${JSON.stringify(info.toc)}`);
-    ok(/Algebra: Pre-assessment/.test(info.title), `${L}: page title ${info.title}`);
+    ok(info.toc.length === N && /^(Part 1 · )?Question 1$/.test(info.toc[0]), `${L}: Contents lists the questions ${JSON.stringify(info.toc)}`);
+    ok(/Algebra: Version A/.test(info.title), `${L}: page title ${info.title}`);
     // every key-only value and field name is absent from the page and from window.LESSON
     const html = await p.evaluate(() => document.documentElement.innerHTML + JSON.stringify(window.LESSON));
     ok(!/answer_full|paper_answer|"accept"|pp-kd|pp-kp|pp-add|data-an|class="answer/.test(html), `${L}: no key fields in the page`);
@@ -94,11 +96,11 @@ const shown = p => p.evaluate(() => document.body.innerText);
         ok(await p.evaluate(S => document.querySelectorAll(S + ' .pp-step.pp-on').length, S) === st0.n - 1, `${L} Q${it.n}: Back a step`); }
       await p.click(S + ' .pp-kb [data-step="start"]'); await p.waitForTimeout(80);
       ok(await p.evaluate(S => document.querySelectorAll(S + ' .pp-step.pp-on').length === 0 && !document.querySelector(S).classList.contains('pp-done'), S), `${L} Q${it.n}: Start over`);
-      await p.click('#apHdrAns'); await p.waitForTimeout(120);
+      await p.click('#lyBot button:has-text("answer")'); await p.waitForTimeout(120);
       const a = await p.evaluate(S => ({ shown: !document.querySelector(S + ' .pp-ans').hidden, t: document.querySelector(S + ' .pp-ans').textContent.replace(/\s+/g, ''), steps: document.querySelectorAll(S + ' .pp-step.pp-on').length }), S);
       const want = String(it.paper_answer || it.answer).replace(/\s+/g, '');
       ok(a.shown && a.t.includes(want) && a.steps === 0, `${L} Q${it.n}: Show answer gives only the final answer ${JSON.stringify(a)} / ${want}`);
-      await p.click('#apHdrAns'); await p.waitForTimeout(80);
+      await p.click('#lyBot button:has-text("answer")'); await p.waitForTimeout(80);
       if (i < N - 1) { await p.keyboard.press('ArrowRight'); await p.waitForTimeout(150); }
     }
     ok(!p.errs.length, `${L}: no console errors ${JSON.stringify(p.errs.slice(0, 5))}`);

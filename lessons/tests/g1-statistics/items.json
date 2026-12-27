@@ -114,7 +114,7 @@
      "paper": "g1-statistics/standard-pre.pdf",
      "key": "g1-statistics/standard-pre-key.pdf",
      "pages": 3,
-     "minutes": 5,
+     "minutes": 7,
      "items": [
       {
        "id": "G1_MD_5-standard-pre-1",
@@ -625,7 +625,7 @@
      "paper": "g1-statistics/priority-pre.pdf",
      "key": "g1-statistics/priority-pre-key.pdf",
      "pages": 3,
-     "minutes": 5,
+     "minutes": 7,
      "items": [
       {
        "id": "G1_MD_5-priority-pre-1",
@@ -1151,7 +1151,7 @@
      "paper": "g1-statistics/essential-pre.pdf",
      "key": "g1-statistics/essential-pre-key.pdf",
      "pages": 3,
-     "minutes": 8,
+     "minutes": 10,
      "items": [
       {
        "id": "G1_MD_5-essential-pre-1",

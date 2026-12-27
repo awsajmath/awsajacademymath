@@ -109,7 +109,7 @@
      "paper": "g5-position-and-direction/standard-pre.pdf",
      "key": "g5-position-and-direction/standard-pre-key.pdf",
      "pages": 3,
-     "minutes": 5,
+     "minutes": 8,
      "items": [
       {
        "id": "G5_G_2-standard-pre-1",
@@ -586,7 +586,7 @@
      "paper": "g5-position-and-direction/priority-pre.pdf",
      "key": "g5-position-and-direction/priority-pre-key.pdf",
      "pages": 2,
-     "minutes": 3,
+     "minutes": 6,
      "items": [
       {
        "id": "G5_G_2-priority-pre-1",
@@ -905,7 +905,7 @@
      "paper": "g5-position-and-direction/essential-pre.pdf",
      "key": "g5-position-and-direction/essential-pre-key.pdf",
      "pages": 2,
-     "minutes": 3,
+     "minutes": 6,
      "items": [
       {
        "id": "G5_G_2-essential-pre-1",

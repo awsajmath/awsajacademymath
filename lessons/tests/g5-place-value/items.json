@@ -138,7 +138,7 @@
      "paper": "g5-place-value/standard-pre.pdf",
      "key": "g5-place-value/standard-pre-key.pdf",
      "pages": 4,
-     "minutes": 5,
+     "minutes": 11,
      "items": [
       {
        "id": "G5_NBT_1-standard-pre-1",
@@ -669,7 +669,7 @@
      "paper": "g5-place-value/priority-pre.pdf",
      "key": "g5-place-value/priority-pre-key.pdf",
      "pages": 4,
-     "minutes": 5,
+     "minutes": 11,
      "items": [
       {
        "id": "G5_NBT_1-priority-pre-1",
@@ -1227,7 +1227,7 @@
      "paper": "g5-place-value/essential-pre.pdf",
      "key": "g5-place-value/essential-pre-key.pdf",
      "pages": 4,
-     "minutes": 8,
+     "minutes": 14,
      "items": [
       {
        "id": "G5_NBT_1-essential-pre-1",

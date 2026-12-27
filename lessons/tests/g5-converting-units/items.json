@@ -145,7 +145,7 @@
      "paper": "g5-converting-units/standard-pre.pdf",
      "key": "g5-converting-units/standard-pre-key.pdf",
      "pages": 3,
-     "minutes": 5,
+     "minutes": 11,
      "items": [
       {
        "id": "G5_MD_1-standard-pre-1",
@@ -675,7 +675,7 @@
      "paper": "g5-converting-units/priority-pre.pdf",
      "key": "g5-converting-units/priority-pre-key.pdf",
      "pages": 3,
-     "minutes": 5,
+     "minutes": 11,
      "items": [
       {
        "id": "G5_MD_1-priority-pre-1",
@@ -1172,7 +1172,7 @@
      "paper": "g5-converting-units/essential-pre.pdf",
      "key": "g5-converting-units/essential-pre-key.pdf",
      "pages": 3,
-     "minutes": 3,
+     "minutes": 9,
      "items": [
       {
        "id": "G5_MD_1-essential-pre-1",
