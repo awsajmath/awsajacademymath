@@ -135,7 +135,7 @@ def formula():
     a, b, h = rng(3, 8), rng(2, 9), rng(2, 7)
     l = one((8, 'spider', 'legs'), (4, 'cat', 'legs'), (6, 'ant', 'legs'), (4, 'car', 'wheels'))
     j, v, d = rng(5, 9), rng(2, 9), rng(2, 4)
-    return [ask(f'P = 4t. t = {t}. P = □', 4 * t), ask(f'1 {l[1]} has {l[0]} {l[2]}. {l[2][0]} = □{l[1][0]}', l[0]),
+    return [ask(f'P = 4t. t = {t}. P = □', 4 * t), ask(f'1 {l[1]} has {l[0]} {l[2]}. {l[2][0].upper()} = □{l[1][0]}', l[0]),
             ask(f'c = {a}h + {b}. h = {h}. c = □', a * h + b), ask(f'QR {j} to join, QR {d} a visit. {v} visits: QR □', j + d * v)]
 
 
@@ -336,7 +336,7 @@ def simplify():
 
 def f_line():
     d1, d2 = pick([4, 5, 6, 8, 10], 2)
-    n1, n2 = rng(1, d1 - 1), rng(1, d2 - 1)
+    n1, n2 = (one(*[x for x in range(1, d) if gcd(x, d) == 1]) for d in (d1, d2))   # one name only
     b, m = one((3, 2), (4, 2), (5, 2), (2, 4), (3, 3), (2, 3))
     a = one(*[x for x in range(1, b) if gcd(x, b) == 1])
     c, e, g = one((6, 10, 2), (4, 10, 2), (2, 8, 2), (6, 8, 2), (4, 6, 2), (3, 9, 3), (3, 6, 3), (4, 8, 4), (2, 6, 2))
@@ -364,7 +364,7 @@ def f_area():
     a, b = sorted(pick(P, 2), key=lambda q: q[0] * q[2])
     c, d = sorted(pick([p for p in P if p not in (a, b)], 2), key=lambda q: q[1] * q[3])
 
-    def p(a, b, c, d): return pic('What fraction is shaded? □', f'{a * c}/{b * d}', 'g5FRect', a, b, c, d, say='The shaded area is / □.', how='Shaded parts over all the parts.')
+    def p(a, b, c, d): return pic('What fraction is orange? □', f'{a * c}/{b * d}', 'g5FRect', a, b, c, d, say='The orange area is / □.', how='Orange parts over all the parts.')
     return [p(*a), p(*b), [f'{c[0]}/{c[1]} × {c[2]}/{c[3]}', f'{c[0] * c[2]}/{c[1] * c[3]}'], [f'{d[0]}/{d[1]} × {d[2]}/{d[3]}', f'{d[0] * d[2]}/{d[1] * d[3]}']]
 
 
@@ -1047,7 +1047,7 @@ def area_per():
     a, b, c = until(lambda: (r(), r(), r()), lambda q: len(set(q)) == 3)
     sq, how = 'The area is / □ square cm.', 'Area: inside. Multiply.'
     return [pic('Area: how many square cm? □', a[0] * a[1], 'g5Rect', *a, f'{a[0]} cm', f'{a[1]} cm', say=sq, how=how), pic('Perimeter: how many cm? □', 2 * sum(a), 'g5Rect', *a, f'{a[0]} cm', f'{a[1]} cm', say='The perimeter is / □ cm.', how='Perimeter: around. Add every side.'),
-            pic('Perimeter: how many cm? □', 2 * sum(b), 'g5Rect', *b, f'{b[0]} cm', f'{b[1]} cm', say='The perimeter is / □ cm.', how='Perimeter: around. Add every side.'), pic('Width: how many cm? □', c[1], 'g5Rect', *c, f'{c[0]} cm', '?', f'{c[0] * c[1]} square cm', say='The width is / □ cm.', how='Divide the area by the length.')]
+            pic('Perimeter: how many cm? □', 2 * sum(b), 'g5Rect', *b, f'{b[0]} cm', f'{b[1]} cm', say='The perimeter is / □ cm.', how='Perimeter: around. Add every side.'), pic('Width: how many cm? □', c[1], 'g5Rect', *c, f'{c[0]} cm', '?', f'{c[0] * c[1]} cm²', say='The width is / □ cm.', how='Divide the area by the length.')]
 
 
 def para_area():
@@ -1067,7 +1067,7 @@ def tri_area(rt):
 
     def f(q, sl):
         x = 0 if rt else round(q[0] * .35, 2)
-        return pic('Area: how many square cm? □', q[0] * q[1] // 2, 'g5Tri2', q[0], q[1], x, f'{q[0]} cm', f'{q[1]} cm', f'{q[1] + 1} cm' if sl else '', say=s, how=how)
+        return pic('Area: how many square cm? □', q[0] * q[1] // 2, 'g5Tri2', q[0], q[1], x, f'{q[0]} cm', f'{q[1]} cm', f'{round((q[1] ** 2 + (q[0] - x) ** 2) ** .5)} cm' if sl else '', say=s, how=how)
     first = ask(f'Rectangle {b[0] * b[1]} cm². Triangle: half = □ cm²', b[0] * b[1] // 2) if rt else ask(f'{b[0]} × {b[1]} ÷ 2 = □', b[0] * b[1] // 2)
     return [first, f(a, 0), f(c, not rt), ask(f'Base {b[1] + 4} cm, height {2 * rt + 2} cm: area = □ cm²', (b[1] + 4) * (rt + 1))]
 
@@ -1134,7 +1134,7 @@ def reflect():
         z = 'x' if m == 'y' else 'y'
         return pic(f'Reflect A to {t.replace(chr(0x25A1), z)}: {z} = ? □', a if m == 'y' else b, 'g5XY', 4, 1, [[x, y, 'A']], {'mir': m}, say=f'The new point is / {t}.', how='Same distance, on the other side of the orange line.')
     x, y = until(lambda: (rng(-6, 6), rng(-6, 6)), lambda q: q[0] and q[1] and abs(q[0]) != abs(q[1]))
-    return [p('y'), p('x'), p('y'), ask(f'({N(x)}, {N(y)}) in the x-axis: ({N(x)}, □)', -y)]
+    return [p('y'), p('x'), p('y'), ask(f'({N(x)}, {N(y)}) across the x-axis: ({N(x)}, □)', -y)]
 
 
 def translate():
@@ -1205,8 +1205,8 @@ def composite():
         v = [a[0] * a[1] * w, b[0] * b[1] * w]
         if cub:
             return pic('How many cubes in all? □', sum(v), 'g5Comp', a, b, w, 0, say='The total is / □ cubes.', how='Find blue. Find orange. Then add.')
-        z = [one(12, 18, 24, 30, 36, 72, 48), one(6, 9, 12, 15, 24, 16)]
-        return pic('Volume: how many cm³? □', sum(z), 'g5Comp', [2, 3], [2, 1.5], w, [str(z[0]), str(z[1])], say='The volume is / □ cubic cm.', how='Add the 2 volumes.')
+        z = list(one((24, 12), (30, 15), (36, 18), (48, 24), (18, 9), (12, 6), (32, 16), (40, 20), (26, 13), (60, 30)))   # blue is drawn twice as big
+        return pic('Volume: how many cm³? □', sum(z), 'g5Comp', [2, 3], [2, 1.5], w, [f'{z[0]} cm³', f'{z[1]} cm³'], say='The volume is / □ cubic cm.', how='Add the 2 volumes.')
     a = [rng(3, 6), rng(2, 4), rng(2, 4)]
     s = [p(1), p(1), p(0), ask(f'{a[0]} × {a[1]} × {a[2]} = □', a[0] * a[1] * a[2])]
     return s if s[0] != s[1] and a not in ([3, 2, 4], [5, 3, 2]) else composite()
@@ -1675,7 +1675,7 @@ SPEC = {
     'g5-solve-1-step-equations': ('Solve 1-step equations', ['g5eq1', [3, 5], [6, 7], [4, 9]], eq1, ['y + 5 = 11. y = □', '3x = 21. x = □']),
     'g5-solve-2-step-equations': ('Solve 2-step equations', ['g5eq2', [2, 4, 2], [3, 6, 3]], eq2, ['3b + 4 = 19. b = □']),
     'g5-solve-multi-step-problems': ('What do I find first?', ['g5bags', [12, 16, 9], [10, 14, 6]], multi_steps, []),
-    'g5-solve-problems-with-coordinates': ('Find points with lines', ['g5rectpt', [-3, -2, 4, 3, 1], [-2, -4, 3, 2, 1]], coord_prob(1), []),
+    'g5-solve-problems-with-coordinates': ('Points and rectangles', ['g5rectpt', [-3, -2, 4, 3, 1], [-2, -4, 3, 2, 1]], coord_prob(1), []),
     'g5-solve-problems-with-division': ('Break apart to divide', ['div1', [4, 100, 40], [6, 100, 30]], div_ways, ['868 ÷ 4', '800 ÷ 4', '68 ÷ 4']),
     'g5-solve-problems-with-multiplication': ('Quick ways to multiply', ['g5x99', [63], [45]], mult_ways, ['53 × 99', '53 × 100']),
     'g5-solve-problems-with-two-unknowns': ('Find 2 unknown numbers', ['g5two', [13, 4], [8, 4], [17, 6]], unknowns, []),

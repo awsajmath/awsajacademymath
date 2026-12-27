@@ -59,7 +59,7 @@ window.AwsajNFCards && window.AwsajNFCards.add(k => {
   function xplot(d, c) {
     const w = 336, Q = i => 18 + i * (w - 36) / (c.length - 1), y = 104; let s = L(4, y, w - 4, y, 3);
     c.forEach((n, i) => { s += L(Q(i), y - 6, Q(i), y + 6, 3) + (i === 0 ? T(Q(i), y + 32, 0, 19) : i % d === 0 ? T(Q(i), y + 32, i / d, 19) : T(Q(i), y + 24, i, 16) + L(Q(i) - 8, y + 28, Q(i) + 8, y + 28, 2) + T(Q(i), y + 43, d, 16)); rep(n, j => { s += X(Q(i), y - 20 - j * 24, 8); }); });
-    return svg(w, y + 48, s);
+    return svg(w, y + 70, s + T(w / 2, y + 65, 'Length (inches)', 16, DB));
   }
 
   /* ---- written methods */
@@ -109,7 +109,7 @@ window.AwsajNFCards && window.AwsajNFCards.add(k => {
   function prot(d, left, mk) {
     const cx = 168, cy = 164, r = 160; let s = `<path d="M${cx - r} ${cy}A${r} ${r} 0 0 1 ${cx + r} ${cy}Z" fill="#F3F8FD" stroke="${INK}" stroke-width="2.5"/>`;
     for (let g = 0; g <= 180; g += 5) { const a = P(cx, cy, r, g), b = P(cx, cy, r - (g % 10 ? 6 : 11), g); s += L(...a, ...b, 1.6); }
-    for (let g = 0; g <= 180; g += 10) { const a = P(cx, cy, r - 22, g), b = P(cx, cy, r - 45, g), nd = g === 0 ? -7 : g === 180 ? -7 : 5; s += T(a[0], a[1] + nd, 180 - g, 12.5, '#5B6773') + T(b[0], b[1] + nd, g, 12.5, DB); }
+    for (let g = 0; g <= 180; g += 10) { const a = P(cx, cy, r - 22, g), b = P(cx, cy, r - (g === 0 ? 60 : g === 180 ? 67 : 45), g), nd = g === 0 ? -7 : g === 180 ? -7 : 5; s += T(a[0], a[1] + nd, 180 - g, 12.5, '#5B6773') + T(b[0], b[1] + nd, g, 12.5, DB); }
     const arm = P(cx, cy, r + 4, left ? 180 - d : d); s += L(cx, cy, left ? cx - r - 2 : cx + r + 2, cy, 5) + (mk ? '' : L(cx, cy, ...arm, 5, '#B23A00')) + C(cx, cy, 6, INK);
     (mk || []).forEach(m => { const p = P(cx, cy, r - 4, m[0]), q = P(cx, cy, r - 68, m[0]); s += C(p[0], p[1], 7, '#D32F2F') + C(q[0], q[1], 14, '#D32F2F') + T(q[0], q[1] + 7, m[1], 19, '#fff'); });
     return svg(336, 172, s);
@@ -178,13 +178,14 @@ window.AwsajNFCards && window.AwsajNFCards.add(k => {
   /* ---- grids, graphs, tables */
   // a coordinate grid x 0 to n, y 0 to m. o.p: points [x, y, name, color], o.poly: shapes, o.mx or o.my: a mirror line, o.go: walk [x, y] from 0, o.to: arrows [x, y, x, y], o.no: no numbers
   function xy(n, m, o) {
-    const z = Math.min(30, 300 / n, 150 / m), x0 = o.no ? 6 : 30, X2 = v => x0 + v * z, Y = v => ((o.p || []).some(p => p[2] && p[1] >= m) ? 24 : 10) + (m - v) * z; let s = '';
+    const z = Math.min(30, 300 / n, 150 / m), x0 = o.no ? 6 : o.ax ? 54 : 30, X2 = v => x0 + v * z, Y = v => ((o.p || []).some(p => p[2] && p[1] >= m) ? 24 : 10) + (m - v) * z; let s = '';
     rep(n + 1, i => { s += L(X2(i), Y(0), X2(i), Y(m), i || o.no ? 1.4 : 3.5, i || o.no ? '#9FB0C0' : INK) + (o.no ? '' : T(X2(i), Y(0) + 19, i, 14)); }); rep(m + 1, i => { s += L(X2(0), Y(i), X2(n), Y(i), i || o.no ? 1.4 : 3.5, i || o.no ? '#9FB0C0' : INK) + (o.no || !i ? '' : T(X2(0) - 9, Y(i) + 5, i, 14, INK, 'end')); });
     (o.poly || []).forEach(q => { s += `<polygon points="${q[0].map(p => X2(p[0]) + ',' + Y(p[1])).join(' ')}" fill="${q[1] || LB}" fill-opacity=".75" stroke="${INK}" stroke-width="3"/>`; if (q[2]) { const u = q[0].map(p => p[0]), v = q[0].map(p => p[1]); s += T(X2(sum(u) / u.length), Y(sum(v) / v.length) + (u.length < 4 ? 5 : 7), q[2], u.length < 4 ? 16 : 20); } });
     if (o.mx != null) s += L(X2(o.mx), Y(m) - 6, X2(o.mx), Y(0) + 3, 4, '#C62828', 'stroke-dasharray="9 8"'); if (o.my != null) s += L(X2(0) - 3, Y(o.my), X2(n) + 6, Y(o.my), 4, '#C62828', 'stroke-dasharray="9 8"');
     (o.to || []).forEach(q => { const a = [X2(q[0]), Y(q[1])], b = [X2(q[2]), Y(q[3])], g = Math.atan2(a[1] - b[1], b[0] - a[0]) * 180 / Math.PI, e = P(b[0], b[1], 12, g + 180); s += L(...a, ...e, 5, OR) + head(...b, g, 16, OR); });
     (o.p || []).forEach(p => { s += C(X2(p[0]), Y(p[1]), 7, p[3] || '#C62828') + (p[2] ? T(X2(p[0]) + (p[4] === 'l' ? -11 : 11), Y(p[1]) - 7, p[2], 19, p[3] || '#C62828', p[4] === 'l' ? 'end' : 'start') : ''); });
-    return svg(X2(n) + 26, Y(0) + (o.no ? 8 : 25), s);
+    if (o.ax) s += T((X2(0) + X2(n)) / 2, Y(0) + 41, o.ax[0], 17, DB) + `<g transform="translate(17 ${(Y(0) + Y(m)) / 2}) rotate(-90)">${T(0, 0, o.ax[1], 17, DB)}</g>`;
+    return svg(X2(n) + 26, Y(0) + (o.no ? 8 : o.ax ? 48 : 25), s);
   }
   // a line graph: x words, v values, scale by st; hot: the reading lines of this point
   function graph(x, v, st, top, hot, t) { const w = 236, h = 126, x0 = 52, y0 = 144, X2 = i => x0 + (i + .4) * w / x.length, Y = q => y0 - q / top * h; let s = ''; for (let q = 0; q <= top; q += st) s += L(x0, Y(q), x0 + w, Y(q), q ? 1.4 : 3.5, q ? '#9FB0C0' : INK) + T(x0 - 7, Y(q) + 5, N(q), 14, INK, 'end'); s += L(x0, y0, x0, y0 - h, 3.5); x.forEach((q, i) => { s += L(X2(i), y0, X2(i), y0 - h, 1.4, '#C3CEDA') + T(X2(i), y0 + 18, q, 15); }); s += `<polyline points="${v.map((q, i) => X2(i) + ',' + Y(q)).join(' ')}" fill="none" stroke="${BL}" stroke-width="4"/>` + v.map((q, i) => C(X2(i), Y(q), 6, BL)).join(''); (hot == null ? [] : [].concat(hot)).forEach(i => { s += L(X2(i), y0 - 2, X2(i), Y(v[i]) + 9, 4, OR) + L(X2(i) - 9, Y(v[i]), x0 + 4, Y(v[i]), 4, OR) + C(X2(i), Y(v[i]), 7, '#C62828'); }); return svg(x0 + w + 8, y0 + (t ? 40 : 26), s + (t ? T(x0 + w / 2, y0 + 36, t, 14) : '')); }

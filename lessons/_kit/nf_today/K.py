@@ -76,7 +76,7 @@ def one_step(lo, hi, dirs, ban=(), first=None):
         out = [[f'1 {"more" if d > 0 else "less"} than {n}', str(n + d)] for n, d in L]
         if first:
             n, d = L[0]
-            out[0] = pic('Take 1 away. How many now? □', n - 1, 'kgObj', n, 'redcube', 1, say='Now there are / □.', how='1 less: the number before.') if d < 0 else pic('Put 1 more. How many now? □', n + 1, 'kgFrame', n, 1, say='Now there are / □.', how='1 more: the next number.')
+            out[0] = pic('Take 1 away. How many now? □', n - 1, 'kgObj', n, 'redcube', 1, say='Now there are / □.', how='1 less: the number before.') if d < 0 else pic(f'{n} and 1 more. How many now? □', n + 1, 'kgFrame', n, 1, say='Now there are / □.', how='1 more: the next number.')
         return out
     return g
 
@@ -325,7 +325,7 @@ def order20():
         L = some(range(11, 21) if teen else [rng(0, 9), rng(10, 14), rng(15, 20)], 3)
         return L if sorted(L) != [16, 17, 18] else s(teen)
     def p(w, f, L):
-        return pic(f'Which is {w}? □', f(L), 'kgCards', L, say=f'□ / is {w}.', how='No ten is smaller. Then look at the ones.')
+        return pic(f'Which is {w}? □', f(L), 'kgCards', L, say=f'□ / is {w}.', how='Look at the tens first. Then the ones.')
     return [p('the smallest', min, s(0)), p('the greatest', max, s(1)), p('the smallest', min, s(1)), p('in the middle', lambda L: sorted(L)[1], s(one(0, 1)))]
 
 
@@ -759,7 +759,7 @@ def cut_ab(n):
     def g():
         def ab():
             sh = one('rect', 'square', 'circle')
-            x = [one(0, 1, 2) if sh != 'circle' else one(0, 1), 'x']
+            x = [one(0, 1, 2) if sh != 'circle' and (n == 2 or sh != 'rect') else one(0, 1), 'x']
             R.shuffle(x)
             return pic(f'Which is cut {w}?', 'BA'[x.index('x')], 'kgCutAB', sh, n, x, say=f'□ / is cut {w}.', how='The parts are equal.')
         def eq():
@@ -769,7 +769,7 @@ def cut_ab(n):
         def on():
             sh = one('rect', 'square', 'circle')
             k = one(1, 1, 2 if n == 2 else 3)
-            return pic('Is a half blue?' if n == 2 else 'Is a fourth blue?', yes(k == 1), 'kgCut', sh, n, one(0, 1), k, say='□.', how='Look for 1 of the equal parts.')
+            return pic('Is only half blue?' if n == 2 else 'Is only one fourth blue?', yes(k == 1), 'kgCut', sh, n, one(0, 1), k, say='□.', how='Look for 1 of the equal parts.')
         return [ab(), eq(), on(), ab()]
     return mix4(g)
 
@@ -779,11 +779,11 @@ def cut_yes(n):
     def g():
         def y(e):
             sh = one('rect', 'square', 'circle')
-            return pic(f'Is it cut {w}?', yes(e), 'kgCut', sh, n, 'x' if not e else one(0, 1) if sh == 'circle' else one(0, 1, 2), say='□.', how='Are the parts equal?')
+            return pic(f'Is it cut {w}?', yes(e), 'kgCut', sh, n, 'x' if not e else one(0, 1) if sh == 'circle' or n == 4 and sh == 'rect' else one(0, 1, 2), say='□.', how='Are the parts equal?')
         def on():
             sh = one('rect', 'square', 'circle')
             k = one(1, 1, 2)
-            return pic('Is half shaded?' if n == 2 else 'Is one fourth shaded?', yes(k == 1), 'kgCut', sh, n, one(0, 1), k, say='□.', how='Look for 1 of the equal parts.')
+            return pic('Is only half shaded?' if n == 2 else 'Is only one fourth shaded?', yes(k == 1), 'kgCut', sh, n, one(0, 1), k, say='□.', how='Look for 1 of the equal parts.')
         e = [True, False]
         R.shuffle(e)
         return [y(e[0]), y(e[1]), on(), y(one(True, False))]
@@ -823,7 +823,7 @@ def days():
 def months():
     a, b, c, d = some([i for i in range(1, 11) if i not in (4, 5)], 4)
     how = 'Say the months in order.'
-    return [pic('Which month is next?', MONTHS[a + 1] if a != 4 else 'June', 'kgMonths', [a - 1, a, a + 1], 2, say='Next is / □.', how=how), pic('Which month is missing?', MONTHS[b], 'kgMonths', [b - 1, b, b + 1], 1, say='□ / is missing.', how=how), pic('Which month is before?', MONTHS[c - 1], 'kgMonths', [c - 1, c, c + 1], 0, say='Before is / □.', how=how), pic('Which month is next?', MONTHS[d + 1], 'kgMonths', [d - 1, d, d + 1], 2, say='Next is / □.', how=how)]
+    return [pic('Which month is next?', MONTHS[a + 1] if a != 4 else 'June', 'kgMonths', [a - 1, a, a + 1], 2, say='Next is / □.', how=how), pic('Which month is missing?', MONTHS[b], 'kgMonths', [b - 1, b, b + 1], 1, say='□ / is missing.', how=how), pic(f'Which month is before {MONTHS[c]}?', MONTHS[c - 1], 'kgMonths', [c - 1, c, c + 1], 0, say='Before is / □.', how=how), pic('Which month is next?', MONTHS[d + 1], 'kgMonths', [d - 1, d, d + 1], 2, say='Next is / □.', how=how)]
 
 
 def units_time():
@@ -860,7 +860,7 @@ def coin_names():
     G = some([1, 5, 10, 25, 50], 3)
     if max(G) == 50 and sorted(G) == [5, 10, 50]:
         G = [25, 5, 1]
-    return [name(a), pic(f'How many {v} dh coins? □', n, 'kgCoins', L, say=f'There are / □ coins of {v} dirhams.', how='Look at the number.'), name(b), pic('Which is worth the most?', f'{max(G)} dh', 'kgCoins', G, say='It is / □.', how='The greatest number is worth the most.')]
+    return [name(a), pic(f'How many {v} dh coins? □', n, 'kgCoins', L, say=f'There are / □ coins of {v} ' + ('dirham.' if v == 1 else 'dirhams.'), how='Look at the number.'), name(b), pic('Which is worth the most?', f'{max(G)} dh', 'kgCoins', G, say='It is / □.', how='The greatest number is worth the most.')]
 
 
 def note_names():
@@ -1047,14 +1047,14 @@ COLS = ['red', 'blue', 'green', 'yellow']
 
 
 def odd3():
-    a, b = (FLATF, CURV) if R.random() < .5 else (CURV, FLATF)
-    if R.random() < .5:
-        x = one('cube', 'sphere', 'cylinder', 'cone')
-        a, b = [x, x, x], [y for y in ('cube', 'sphere', 'cylinder', 'cone') if y != x and {x, y} != {'cube', 'cylinder'}]
-    L = some(a, 3)
+    """three of one solid and one other; the colors are 2 and 2, so a color is never the odd one"""
+    x, y = one(*[(a, b) for a in ('cube', 'sphere', 'cylinder', 'cone') for b in ('cube', 'sphere', 'cylinder', 'cone') if a != b and {a, b} != {'cube', 'cylinder'}])
     i = rng(0, 3)
-    L.insert(i, one(*b))
-    return pic('Which is the odd one out?', 'ABCD'[i], 'kgOdd', [x + ' ' + one(*COLS) if len(set(a)) == 1 else x + ' blue' for x in L], say='□ / is the odd one out.', how='Three are the same in one way.')
+    L = [x] * 4
+    L[i] = y
+    c = some(COLS, 2) * 2
+    R.shuffle(c)
+    return pic('Which is the odd one out?', 'ABCD'[i], 'kgOdd', [f'{s} {k}' for s, k in zip(L, c)], say='□ / is the odd one out.', how='Three are the same shape.')
 
 
 def face(n):
