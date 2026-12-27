@@ -9,7 +9,7 @@ let fails = 0, passes = 0; const ok = (c, m) => { if (c) passes++; else { fails+
   const b = await chromium.launch();
   const start = async (mode, size) => {
     const p = await b.newPage({ viewport: size || { width: 1766, height: 830 } }); p.on('pageerror', e => ok(false, 'page error ' + e.message));
-    await p.addInitScript(() => localStorage.setItem('awsajNF:set', JSON.stringify({ sec: 'tap', count: 10, round: 'one', who: 'class', answer: 'paper', beeps3: false, scard: false, echoEnd: false, sound: 'off', oneBy: 1 })));
+    await p.addInitScript(() => localStorage.setItem('awsajNF:set', JSON.stringify({ sec: 'tap', count: 10, round: 'one', who: 'class', answer: 'paper', beeps3: false, scard: false, echoEnd: false, sound: 'off', oneBy: 1, tfirst: false })));
     await p.goto(`${B}/lessons/g1-measure-in-centimetres/index.html?layout=aplus&bar=simple`);
     await p.waitForFunction(() => window.AwsajNF && document.querySelector('#apNF') && document.querySelector('#aphdr #sbMoreBtn') && document.querySelector('#lyHow'), null, { timeout: 30000 }); await p.waitForTimeout(1500);
     await p.evaluate(() => window.AwsajNF.open('pick')); await p.waitForTimeout(400);

@@ -94,7 +94,7 @@
 .fdw .fdmix .mixrow b{font:700 15px Lexend,sans-serif}
 .fdw .fdmix .mixrow .ex{margin-left:auto;font-size:19px;padding:2px 10px;min-height:0}
 .fdw .fdmix.two{display:grid;grid-template-columns:1fr 1fr;gap:4px 18px}.fdw .fdmix.two>.fdk,.fdw .fdmix.two>.fds{grid-column:1/-1}.fdw .fdmix.two .mixrow{min-width:0}.fdw .fdmix.two .mixrow .ex{min-width:0;font-size:17px;flex:none}.fdw .fdl:has(.nftd){gap:10px}.fdw .fdl .nftd,.fdw .fdl:has(.nftd) .nftopic{margin-top:0!important}
-@media (max-height:800px){.fdw .fdl:has(.nftd){padding-top:12px;gap:8px}.fdw .fdl:has(.nftd) .fdgo{min-height:66px}.fdw .fdmix.two .mixrow b{font-size:14px;line-height:1.15}}
+@media (max-height:800px){.fdw .fdl:has(.nftd){padding-top:12px;gap:8px}.fdw .fdl:has(.nftd) .fdgo{min-height:66px}.fdw .fdmix.two .mixrow b{font-size:14px;line-height:1.15}.fdw .fdmix.two .mixrow{padding-top:3px;padding-bottom:3px;min-height:0;margin:0}.fdw .fdl:has(.nftd) .fdgo{position:sticky;bottom:-4px;z-index:2;flex:none}}
 .fdw .fdgo{display:flex;align-items:center;justify-content:space-between;gap:14px;width:100%;min-height:84px;padding:10px 22px;border:3px solid #1A1614;border-radius:12px;background:#F6C96A;box-shadow:5px 5px 0 #1A1614;color:#1A1614;cursor:pointer;text-align:left}
 .fdw .fdgo b{display:flex;align-items:center;gap:10px;font:800 28px/1.05 Archivo,Lexend,sans-serif}
 .fdw .fdgo b svg{width:30px;height:30px}

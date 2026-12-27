@@ -10,7 +10,7 @@ let fails = 0, passes = 0; const ok = (c, m) => { if (c) passes++; else { fails+
   const b = await chromium.launch();
   const start = async (set, lesson, size) => {
     const x = await b.newContext({ viewport: size || { width: 1766, height: 830 } }), p = await x.newPage(); p.on('pageerror', e => ok(false, 'page error ' + e.message));
-    await p.addInitScript(s => { window.print = () => { }; if (!localStorage.getItem('awsajNF:set')) localStorage.setItem('awsajNF:set', JSON.stringify(Object.assign({ sec: 7, count: 10, round: 'one', who: 'class', answer: 'paper', beeps3: false, scard: false, echoEnd: false, sound: 'off', oneBy: 1 }, s))); }, set || {});
+    await p.addInitScript(s => { window.print = () => { }; if (!localStorage.getItem('awsajNF:set')) localStorage.setItem('awsajNF:set', JSON.stringify(Object.assign({ sec: 7, count: 10, round: 'one', who: 'class', answer: 'paper', beeps3: false, scard: false, echoEnd: false, sound: 'off', oneBy: 1, tfirst: false }, s))); }, set || {});
     await p.goto(`${B}/lessons/${lesson || 'g1-measure-in-centimetres'}/index.html?layout=aplus&bar=simple`); await p.waitForFunction(() => window.AwsajNF && document.getElementById('apNF'), null, { timeout: 30000 }); await p.waitForTimeout(800);
     p.q = s => p.locator('#nfRoot ' + s); p.step = n => p.q(`[data-act=rdgo][data-s="${n}"]`).first().click();
     p.run = async () => { await p.evaluate(() => window.AwsajNF.open('run')); await p.q('.rdside iframe[srcdoc]').first().waitFor({ state: 'attached' }); };
