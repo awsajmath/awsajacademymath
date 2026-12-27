@@ -449,7 +449,7 @@
   "say": [
    "Pick a big number.",
    "Count the tens in it.",
-   "30 ÷ 10 = 3"
+   "50 ÷ 10 = 5"
   ],
   "answer": "30 ÷ 10 = 3 · 50 ÷ 10 = 5 · 100 ÷ 10 = 10. Card 8 does not fit. You need 80 for 8.",
   "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["? ÷ 10 = ?"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["? ÷ 10 = ?"]}], [{"k": "own"}, {"k": "eq", "rows": ["? ÷ 10 = ?"]}], [{"k": "own"}, {"k": "eq", "rows": ["30 ÷ 10 = 3", "50 ÷ 10 = 5", "100 ÷ 10 = 10"]}]]}

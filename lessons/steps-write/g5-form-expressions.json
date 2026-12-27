@@ -557,7 +557,7 @@
    "length 3a and width a"
   ],
   "answer": "Length 3a and width a · length 2a and width 2a. 1 length and 1 width always make 4a.",
-  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["length 3a and width ?"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["length 3a and width ?"]}], [{"k": "own"}, {"k": "eq", "rows": ["length 3a and width ?"]}], [{"k": "own"}, {"k": "eq", "rows": ["length 3a and width ?"]}], [{"k": "own", "marks": [["t", 320.0, 72, "3a", "r", 30], ["t", 320.0, 172, "3a", "r", 30], ["t", 176, 121.0, "a", "r", 30], ["t", 464, 121.0, "a", "r", 30]]}, {"k": "eq", "rows": ["length 3a and width a", "length 2a and width 2a"]}]]}
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["length 3a and width ?"]}]]], "write": [[{"k": "own", "marks": [["t", 320.0, 72, "3a", "r", 30], ["t", 320.0, 172, "3a", "r", 30]]}, {"k": "eq", "rows": ["3a + 3a = 6a"]}], [{"k": "own", "marks": [["t", 320.0, 72, "3a", "r", 30], ["t", 320.0, 172, "3a", "r", 30], ["ring", 156.2, 94.1, 42.6, 56.8], ["ring", 443.8, 94.1, 42.6, 56.8]]}, {"k": "eq", "rows": ["8a − 6a = 2a"]}], [{"k": "own", "marks": [["t", 320.0, 72, "3a", "r", 30], ["t", 320.0, 172, "3a", "r", 30], ["ring", 156.2, 94.1, 42.6, 56.8], ["ring", 443.8, 94.1, 42.6, 56.8]]}, {"k": "eq", "rows": ["2a ÷ 2 = ?"]}], [{"k": "own", "marks": [["t", 320.0, 72, "3a", "r", 30], ["t", 320.0, 172, "3a", "r", 30], ["t", 176, 121.0, "a", "r", 30], ["t", 464, 121.0, "a", "r", 30]]}, {"k": "eq", "rows": ["length 3a and width a", "length 2a and width 2a"]}]]}
  },
  "exit-0": {
   "asks": {"n": 4, "2": "How many bars of y show double y?"},

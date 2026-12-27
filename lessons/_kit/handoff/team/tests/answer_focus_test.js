@@ -2,6 +2,7 @@
 // answers, Exit ticket) and in the PDF view, moving to a problem shows no answer; Show answer shows the answer of the problem
 // in focus only; the next problem starts hidden; the button always says what the screen shows.
 //   python3 -m http.server PORT (repo root)   then   node lessons/_kit/handoff/team/tests/answer_focus_test.js PORT [lesson,lesson]
+require('./teacher_view.js');
 const { chromium } = require('playwright');
 const PORT = process.argv[2] || '8000', BASE = `http://127.0.0.1:${PORT}/`;
 const LESSONS = process.argv[3] ? process.argv[3].split(',') : ['g3-one-step-multiplication-and-division-word-problems', 'pk-sharing', 'g3-divide-by-10', 'g4-add-and-subtract-decimals-across-1'];

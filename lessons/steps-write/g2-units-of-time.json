@@ -624,10 +624,11 @@
   "say": [
    "Think of quick things first,",
    "then long things.",
-   "seconds: clap 5 times minutes:",
-   "eat lunch hours: sleep at night"
+   "seconds: clap 5 times",
+   "minutes: eat lunch",
+   "hours: sleep at night"
   ],
   "answer": "Seconds: clap 5 times minutes: eat lunch hours: sleep at night. Many answers. Each thing must fit its unit.",
-  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["seconds: clap 5 times minutes: ? hours: ?"]}]], "write": [{"k": "eq", "rows": ["seconds: clap 5 times minutes: ? hours: ?"]}, {"k": "eq", "rows": ["seconds: clap 5 times minutes: eat lunch hours: ?"]}, {"k": "eq", "rows": ["seconds: clap 5 times minutes: eat lunch hours: sleep at night"]}, {"k": "eq", "rows": ["seconds: clap 5 times minutes: eat lunch hours: sleep at night"]}]}
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["seconds: clap 5 times", "minutes: ?", "hours: ?"]}]], "write": [{"k": "eq", "rows": ["seconds: clap 5 times", "minutes: ?", "hours: ?"]}, {"k": "eq", "rows": ["seconds: clap 5 times", "minutes: eat lunch", "hours: ?"]}, {"k": "eq", "rows": ["seconds: clap 5 times", "minutes: eat lunch", "hours: sleep at night"]}, {"k": "eq", "rows": ["seconds: clap 5 times", "minutes: eat lunch", "hours: sleep at night"]}]}
  }
 }

@@ -271,7 +271,7 @@
    "All these shapes have 4 sides."
   ],
   "answer": "There are 3 to color. Count 4 sides on the new one.",
-  "pic": {"first": true, "see": [], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, {"k": "own", "marks": [["paint", "M12 38L92 38L92 118L12 118z", "y"], ["paint", "M222 20L274 20L274 136L222 136z", "y"], ["paint", "M438 22L494 78L438 134L382 78z", "y"], ["path", "M524 52h96v50h-96z", "r"]]}]}
+  "pic": {"first": true, "see": [], "write": [{"k": "own", "marks": [["t", 52.4, 77.3, "4", "k", 30], ["t", 155.3, 88, "3", "k", 30], ["t", 247.7, 77.3, "4", "k", 30], ["t", 331.1, 77.3, "0", "k", 30], ["t", 437.6, 77.3, "4", "k", 30]]}, {"k": "own", "marks": [["paint", "M12 38L92 38L92 118L12 118z", "y"], ["paint", "M222 20L274 20L274 136L222 136z", "y"], ["paint", "M438 22L494 78L438 134L382 78z", "y"]]}, {"k": "own", "marks": [["paint", "M12 38L92 38L92 118L12 118z", "y"], ["paint", "M222 20L274 20L274 136L222 136z", "y"], ["paint", "M438 22L494 78L438 134L382 78z", "y"], ["path", "M524 52h96v50h-96z", "r"]]}, {"k": "own", "marks": [["paint", "M12 38L92 38L92 118L12 118z", "y"], ["paint", "M222 20L274 20L274 136L222 136z", "y"], ["paint", "M438 22L494 78L438 134L382 78z", "y"], ["path", "M524 52h96v50h-96z", "r"]]}]}
  },
  "warm-0": {
   "goal": "We find: how many dots there are.",

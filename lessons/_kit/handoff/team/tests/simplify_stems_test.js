@@ -2,6 +2,7 @@
 // line), a "Say it" strip at the bottom (the general stem + this problem's ELL frame), the problem still large and
 // centered in the rest of the slide, nothing overlapping, two switches in More ("I can", "Say it"; Say it defaults on with the ELL group), remembered, pinnable; grid slides untouched.
 //   node lessons/_kit/handoff/team/tests/simplify_stems_test.js PORT
+require('./teacher_view.js');
 const PW = ['/opt/node22/lib/node_modules/playwright', '/opt/node-tools/node_modules/playwright', 'playwright'].find(p => { try { require.resolve(p); return true; } catch (e) { return false; } });
 const { chromium } = require(PW);
 const argv = process.argv.slice(2), si = argv.indexOf('--shots'), SHOTS = si >= 0 ? argv.splice(si, 2)[1] : '';
@@ -74,7 +75,7 @@ const meets = (a, b) => a && b && a.x < b.x + b.w && a.x + a.w > b.x && a.y < b.
     if (n) {
       const w = await p.evaluate(eval(GEO));
       await go(0, n); const wo = await p.evaluate(eval(GEO));
-      ok(!wo.layer, `${tag}: ?stems=0 hides them`);
+      ok(!wo.ican && !wo.say, `${tag}: ?stems=0 hides them`);
       if (w.ink && wo.ink) ok(w.ink.w * w.ink.h >= 0.6 * wo.ink.w * wo.ink.h, `${tag}: the problem keeps most of its size (${Math.round(100 * w.ink.w * w.ink.h / (wo.ink.w * wo.ink.h))}%)`);
       // two switches in More: "I can" line and "Say it" strip, each on its own, remembered over a reload
       const st = () => p.evaluate(() => ({ ican: !!document.querySelector('#stemLayer:not([hidden]) .st-ican'), say: !!document.querySelector('#stemLayer:not([hidden]) .st-say') }));

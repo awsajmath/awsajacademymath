@@ -400,7 +400,7 @@
    "There are 4 numbers."
   ],
   "answer": "0.538, 0.583, 0.835 and 0.853. There are 4.",
-  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["The numbers are ?."]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["The numbers are ?."]}], [{"k": "own"}, {"k": "eq", "rows": ["The numbers are ?."]}], [{"k": "own"}, {"k": "eq", "rows": ["The numbers are ?."]}], [{"k": "own"}, {"k": "eq", "rows": ["The numbers are ?."]}]]}
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["The numbers are ?."]}]]], "write": [[{"k": "own", "h": 90}, {"k": "pv", "cols": "O . t h th", "rows": ["0.___"]}], [{"k": "own", "h": 90}, {"k": "pv", "cols": "O . t h th", "rows": ["0.5__", "0.8__"]}], [{"k": "own", "h": 90}, {"k": "pv", "cols": "O . t h th", "rows": ["0.538", "0.583", "0.835", "0.853"]}], [{"k": "own", "h": 90}, {"k": "pv", "cols": "O . t h th", "rows": ["0.538", "0.583", "0.835", "0.853"]}, {"k": "eq", "rows": ["There are 4 numbers."]}]]}
  },
  "youdo-7": {
   "asks": {"n": 4, "2": "Which is a full column of hundredths: 0.1 or 0.07?"},

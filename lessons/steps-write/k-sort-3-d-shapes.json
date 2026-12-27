@@ -606,7 +606,8 @@
    "Look at the shape.",
    "Then look at the color.",
    "C can be",
-   "the odd one out too."
+   "the odd one out too.",
+   "C is blue."
   ],
   "answer": "C can be the odd one out too. C is blue. B is not a sphere. C is not red.",
   "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own", "marks": [["ring", 117.2, 14.5, 113.6, 95.9], ["ring", 456.3, 14.5, 113.6, 95.9]]}, {"k": "own", "marks": [["ring", 262, 9, 146, 106, "k"]]}, {"k": "own", "marks": [["ring", 262, 9, 146, 106, "k"], ["ring", 117.2, 140.6, 113.6, 95.9], ["ring", 287.6, 140.6, 113.6, 95.9]]}, {"k": "own", "marks": [["ring", 262, 9, 146, 106, "k"], ["ring", 432, 135, 146, 106, "k"]]}]}

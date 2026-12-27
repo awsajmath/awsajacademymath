@@ -3,6 +3,7 @@
 //    number-fluency.html has the site's black tip (a title for tips.js, or its own tip: the name chips, My Teaching pop-ups)
 //   python3 -m http.server PORT   (repo root)   then   node lessons/_kit/handoff/team/tests/howto_test.js PORT
 'use strict';
+require('./teacher_view.js');
 const PW = ['/opt/node22/lib/node_modules/playwright', '/opt/node-tools/node_modules/playwright', 'playwright'].find(p => { try { require.resolve(p); return true; } catch (e) { return false; } });
 const { chromium } = require(PW);
 const PORT = +(process.argv[2] || 8762), B = `http://127.0.0.1:${PORT}/`;

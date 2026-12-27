@@ -7,6 +7,7 @@
 // chip sits at the right end of the lesson-parts row; the toolbar is the bottom bar (Back, the count, Next, Clear, Show
 // answer) with the pens on the left rail; the bottom bar folds to a "Buttons" handle.
 //   node lessons/_kit/handoff/team/tests/simplify_coach_test.js PORT [--shots DIR]
+require('./teacher_view.js');
 const PW = ['/opt/node22/lib/node_modules/playwright', '/opt/node-tools/node_modules/playwright', 'playwright'].find(p => { try { require.resolve(p); return true; } catch (e) { return false; } });
 const { chromium } = require(PW);
 const argv = process.argv.slice(2), si = argv.indexOf('--shots'), SHOTS = si >= 0 ? argv.splice(si, 2)[1] : '';

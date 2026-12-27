@@ -330,7 +330,7 @@
    "Both shapes have parallel sides."
   ],
   "answer": "Both shapes have parallel sides. Squares, rectangles and other shapes with parallel sides are right.",
-  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, {"k": "own", "marks": [["path", "M66.15 60.15L250.77 60.15L250.77 198.62L66.15 198.62z", "r"], ["path", "M343.08 198.62L573.85 198.62L527.69 60.15L389.23 60.15z", "b"]]}]}
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own", "marks": [["path", "M66.15 60.15L250.77 60.15L250.77 198.62L66.15 198.62z", "r"]]}, {"k": "own", "marks": [["path", "M66.15 60.15L250.77 60.15L250.77 198.62L66.15 198.62z", "r"], ["path", "M343.08 198.62L573.85 198.62", "b"], ["path", "M389.23 60.15L527.69 60.15", "b"]]}, {"k": "own", "marks": [["path", "M66.15 60.15L250.77 60.15L250.77 198.62L66.15 198.62z", "r"], ["path", "M343.08 198.62L573.85 198.62", "b"], ["path", "M389.23 60.15L527.69 60.15", "b"], ["path", "M343.08 198.62L389.23 60.15", "b"], ["path", "M573.85 198.62L527.69 60.15", "b"]]}, {"k": "own", "marks": [["path", "M66.15 60.15L250.77 60.15L250.77 198.62L66.15 198.62z", "r"], ["path", "M343.08 198.62L573.85 198.62", "b"], ["path", "M389.23 60.15L527.69 60.15", "b"], ["path", "M343.08 198.62L389.23 60.15", "b"], ["path", "M573.85 198.62L527.69 60.15", "b"]]}]}
  },
  "warm-3": {
   "asks": {"n": 3, "1": "How can we count the seconds around the clock?"},
@@ -458,6 +458,6 @@
    "The third line is perpendicular to both."
   ],
   "answer": "The third line is perpendicular to both. Check: 2 lines never meet. The third makes square corners.",
-  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, {"k": "own", "marks": [["path", "M133.33 67.33L506.67 67.33", "b"], ["path", "M133.33 227.33L506.67 227.33", "b"], ["path", "M293.33 14L293.33 334", "r"], ["path", "M293.33 86L312 86L312 67.33", "k"], ["path", "M293.33 246L312 246L312 227.33", "k"]]}]}
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own", "marks": [["path", "M133.33 67.33L506.67 67.33", "b"], ["path", "M133.33 227.33L506.67 227.33", "b"]]}, {"k": "own", "marks": [["path", "M133.33 67.33L506.67 67.33", "b"], ["path", "M133.33 227.33L506.67 227.33", "b"], ["path", "M293.33 14L293.33 334", "r"]]}, {"k": "own", "marks": [["path", "M133.33 67.33L506.67 67.33", "b"], ["path", "M133.33 227.33L506.67 227.33", "b"], ["path", "M293.33 14L293.33 334", "r"], ["path", "M293.33 86L312 86L312 67.33", "k"], ["path", "M293.33 246L312 246L312 227.33", "k"]]}, {"k": "own", "marks": [["path", "M133.33 67.33L506.67 67.33", "b"], ["path", "M133.33 227.33L506.67 227.33", "b"], ["path", "M293.33 14L293.33 334", "r"], ["path", "M293.33 86L312 86L312 67.33", "k"], ["path", "M293.33 246L312 246L312 227.33", "k"]]}]}
  }
 }

@@ -416,11 +416,11 @@
   "say": [
    "The line is 1 diameter",
    "and then 1 more diameter.",
-   "diameters: 8 cm and 12 cm radii:",
-   "4 cm and 6 cm"
+   "diameters: 8 cm and 12 cm",
+   "radii: 4 cm and 6 cm"
   ],
   "answer": "Diameters: 8 cm and 12 cm radii: 4 cm and 6 cm · diameters: 14 cm and 6 cm radii: 7 cm and 3 cm. The 2 diameters add to 20. The 2 radii add to 10.",
-  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["diameters: ? cm and ? cm radii: ? cm and ? cm"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["diameters: ? cm and ? cm radii: ? cm and ? cm"]}], [{"k": "own"}, {"k": "eq", "rows": ["diameters: 8 cm and 12 cm radii: ? cm and ? cm"]}], {"k": "own"}, [{"k": "own", "marks": [["line", 104.0, 136, 272.0, 136, "r"], ["line", 280.0, 136, 536.0, 136, "g"], ["t", 188.0, 108, "8 cm", "r", 28], ["t", 408.0, 108, "12 cm", "g", 28]]}, {"k": "eq", "rows": ["diameters: 8 cm and 12 cm radii: 4 cm and 6 cm", "diameters: 14 cm and 6 cm radii: 7 cm and 3 cm"]}]]}
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["diameters: ? cm and ? cm radii: ? cm and ? cm"]}]]], "write": [[{"k": "own", "marks": [["line", 104, 136, 536, 136, "o"], ["ring", 275, 273, 90, 40]]}, {"k": "eq", "rows": ["diameters: ? cm and ? cm radii: ? cm and ? cm"]}], [{"k": "own", "marks": [["line", 104.0, 136, 272.0, 136, "r"], ["line", 280.0, 136, 536.0, 136, "g"], ["t", 188.0, 108, "8 cm", "r", 28], ["t", 408.0, 108, "12 cm", "g", 28]]}, {"k": "eq", "rows": ["diameters: 8 cm and 12 cm radii: ? cm and ? cm"]}], [{"k": "own", "marks": [["line", 104.0, 136, 272.0, 136, "r"], ["line", 280.0, 136, 536.0, 136, "g"], ["t", 188.0, 108, "8 cm", "r", 28], ["t", 408.0, 108, "12 cm", "g", 28], ["line", 188, 136, 188, 220, "k"], ["dot", 188, 136, "k"], ["t", 229, 176, "4 cm", "k", 24], ["line", 408, 136, 408, 264, "k"], ["dot", 408, 136, "k"], ["t", 449, 200, "6 cm", "k", 24]]}, {"k": "eq", "rows": ["diameters: 8 cm and 12 cm radii: 4 cm and 6 cm"]}], [{"k": "own", "marks": [["line", 104.0, 136, 272.0, 136, "r"], ["line", 280.0, 136, 536.0, 136, "g"], ["t", 188.0, 108, "8 cm", "r", 28], ["t", 408.0, 108, "12 cm", "g", 28], ["line", 188, 136, 188, 220, "k"], ["dot", 188, 136, "k"], ["t", 229, 176, "4 cm", "k", 24], ["line", 408, 136, 408, 264, "k"], ["dot", 408, 136, "k"], ["t", 449, 200, "6 cm", "k", 24]]}, {"k": "eq", "rows": ["diameters: 8 cm and 12 cm radii: 4 cm and 6 cm", "diameters: 14 cm and 6 cm radii: 7 cm and 3 cm"]}]]}
  },
  "warm-2": {
   "goal": "We find: 1 fifth of 40.",

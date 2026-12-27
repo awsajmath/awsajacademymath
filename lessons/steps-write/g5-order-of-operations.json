@@ -380,7 +380,7 @@
    "2 + 3 × 5 = 17"
   ],
   "answer": "2 + 3 × 5 = 17 · 3 + 2 × 5 = 13 · 5 + 2 × 3 = 11. The answers are 11, 13 and 17.",
-  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["2 + 3 × 5 = ?"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["2 + 3 × 5 = ?"]}], {"k": "own"}, {"k": "own"}, [{"k": "own"}, {"k": "eq", "rows": ["2 + 3 × 5 = 17", "3 + 2 × 5 = 13", "5 + 2 × 3 = 11"]}]]}
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["2 + 3 × 5 = ?"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["2 + 3 × 5 = ?", "3 × 5 = 15"]}], [{"k": "own"}, {"k": "eq", "rows": ["2 + 3 × 5 = ?", "2 + 15 = 17"]}], [{"k": "own"}, {"k": "eq", "rows": ["3 + 2 × 5 = ?", "5 + 2 × 3 = ?"]}], [{"k": "own"}, {"k": "eq", "rows": ["2 + 3 × 5 = 17", "3 + 2 × 5 = 13", "5 + 2 × 3 = 11"]}]]}
  },
  "youdo-7": {
   "goal": "We find: 2 ways that work.",

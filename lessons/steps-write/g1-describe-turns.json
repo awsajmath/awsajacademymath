@@ -469,6 +469,6 @@
    "half turn, then half turn"
   ],
   "answer": "Half turn, then half turn · quarter turn clockwise, then quarter turn counterclockwise. 2 full turns also work. Turn a pencil to check.",
-  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["?, then ?"]}]], "write": [{"k": "eq", "rows": ["?, then ?"]}, {"k": "eq", "rows": ["half turn, then half turn"]}, {"k": "eq", "rows": ["half turn, then half turn"]}, {"k": "eq", "rows": ["half turn, then half turn", "quarter turn clockwise, then quarter turn counterclockwise"]}]}
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["?, then ?"]}]], "write": [{"k": "eq", "rows": ["?, then ?"]}, {"k": "eq", "rows": ["half turn, then half turn"]}, {"k": "eq", "rows": ["half turn, then half turn"]}, {"k": "eq", "rows": ["half turn, then half turn", "quarter turn clockwise,", "then quarter turn counterclockwise"]}]}
  }
 }

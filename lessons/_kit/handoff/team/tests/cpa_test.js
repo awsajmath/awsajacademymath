@@ -7,6 +7,7 @@
 //   the last See it step; a chip opens at its stage; AwsajSteps.go(k) lands on Write it
 // - a later You Do: See it first, the "Make it if you need to" line opens the Make it steps
 // - no page errors
+require('./teacher_view.js');
 const { chromium } = require('playwright');
 const PORT = +(process.argv[2] || 8977);
 let pass = 0, fail = 0;

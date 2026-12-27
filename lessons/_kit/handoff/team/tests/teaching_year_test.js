@@ -4,6 +4,7 @@
 // "behind", no "lessons left" pop-up, no lesson on an assessment day, never two assessments on a day, none late or asked twice,
 // a start assessment before the first lesson of a strand, and each domain's assessment asked. A lesson and an assessment may
 // share a day only where a domain has more lessons and assessments than school days (6 days in the year, all pacings).
+require('./teacher_view.js');
 const { chromium } = require('playwright');
 const PORT = process.argv[2] || 8200, SHARED = 6;
 async function walk(mode) {

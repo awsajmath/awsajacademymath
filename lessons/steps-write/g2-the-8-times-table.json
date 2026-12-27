@@ -489,8 +489,8 @@
   "why": "Each group we take away is 8.",
   "say": [
    "1 group less is 8 less.",
-   "9 × 8",
-   "= 80 − 8 = 72"
+   "8 × 8",
+   "= 80 − 16 = 64"
   ],
   "answer": "9 × 8 = 80 − 8 = 72 · 8 × 8 = 80 − 16 = 64 · 7 × 8 = 80 − 24 = 56. Check: take away 8 for each group.",
   "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["? × 8 = 80 − 8 = ?"]}]], "write": [{"k": "eq", "rows": ["? × 8 = 80 − 8 = ?"]}, {"k": "eq", "rows": ["? × 8 = 80 − 8 = ?"]}, {"k": "eq", "rows": ["? × 8 = 80 − 8 = ?"]}, {"k": "eq", "rows": ["9 × 8 = 80 − 8 = 72", "8 × 8 = 80 − 16 = 64", "7 × 8 = 80 − 24 = 56"]}]}

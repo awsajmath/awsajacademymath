@@ -278,11 +278,11 @@
   ],
   "why": "Half of 200 mL is 100 mL.",
   "say": [
-   "Halfway between 200 and 400 is 300.",
-   "300 mL"
+   "Halfway between 400 and 600 is 500.",
+   "500 mL"
   ],
   "answer": "300 mL · 500 mL · 900 mL. Also 700 mL. 100 mL is halfway from 0 to 200.",
-  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["? mL"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["? mL"]}], [{"k": "own"}, {"k": "eq", "rows": ["? mL"]}], [{"k": "own"}, {"k": "eq", "rows": ["? mL"]}], [{"k": "own", "marks": [["fill", 252, 178.0, 186, 140.0, "b"], ["line", 253, 178.0, 437, 178.0, "b"]]}, {"k": "eq", "rows": ["300 mL", "500 mL", "900 mL"]}]]}
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["? mL"]}]]], "write": [[{"k": "own", "marks": [["arrow", 299.1, 262.8, 299.1, 209.5, "o"], ["t", 363.1, 236.1, "200 mL", "k", 30]]}, {"k": "eq", "rows": ["? mL"]}], [{"k": "own", "marks": [["ring", 137.6, 131.4, 106.5, 35.5], ["ring", 137.6, 188.2, 106.5, 35.5]]}, {"k": "eq", "rows": ["? mL"]}], [{"k": "own", "marks": [["arrow", 299.1, 205.9, 299.1, 181.1, "o"], ["t", 366.6, 191.7, "100 mL", "k", 30], ["ring", 137.6, 188.2, 106.5, 35.5]]}, {"k": "eq", "rows": ["? mL"]}], [{"k": "own", "marks": [["fill", 252, 178.0, 186, 140.0, "b"], ["line", 253, 178.0, 437, 178.0, "b"]]}, {"k": "eq", "rows": ["300 mL", "500 mL", "900 mL"]}]]}
  },
  "warm-2": {
   "goal": "We find: 64 + 29 = .",
@@ -518,6 +518,6 @@
    "1 L 400 mL"
   ],
   "answer": "1 L 400 mL. Check: the water is between 1 L and 2 L.",
-  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["? L ? mL"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["? L ? mL"]}], [{"k": "own"}, {"k": "eq", "rows": ["1 L ? mL"]}], {"k": "own"}, [{"k": "own", "marks": [["fill", 252, 121.19999999999999, 186, 196.8, "b"], ["line", 253, 121.19999999999999, 437, 121.19999999999999, "b"]]}, {"k": "eq", "rows": ["1 L 400 mL"]}]]}
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["? L ? mL"]}]]], "write": [[{"k": "own", "marks": [["arrow", 301.8, 320.2, 301.8, 293.6, "o"], ["t", 362.2, 304.3, "200 mL", "k", 30]]}, {"k": "eq", "rows": ["? L ? mL"]}], [{"k": "own", "marks": [["fill", 252, 178, 186, 140, "b"]]}, {"k": "eq", "rows": ["1 L ? mL"]}], [{"k": "own", "marks": [["fill", 252, 178, 186, 140, "b"], ["fill", 252, 121.2, 186, 56.8, "b"], ["line", 253, 121.2, 437, 121.2, "b"], ["t", 207.7, 149.8, "200", "k", 30], ["t", 207.7, 121.4, "400", "k", 30]]}, {"k": "eq", "rows": ["1 L ? mL"]}], [{"k": "own", "marks": [["fill", 252, 178, 186, 140, "b"], ["fill", 252, 121.2, 186, 56.8, "b"], ["line", 253, 121.2, 437, 121.2, "b"]]}, {"k": "eq", "rows": ["1 L 400 mL"]}]]}
  }
 }

@@ -4,6 +4,7 @@
    python3 -m http.server PORT   (at the repo root)   then   node lessons/_kit/handoff/team/tests/feedback_everywhere_test.js PORT [name]
    Notes are caught here: nothing is sent. (The print tabs open with no request catcher: Playwright holds their requests.) */
 'use strict';
+require('./teacher_view.js');
 const { chromium } = require('playwright'), PORT = process.argv[2] || 8123, B = `http://127.0.0.1:${PORT}/`, Q = '?layout=aplus&bar=simple';
 const W = (p, ms) => p.waitForTimeout(ms), les = (s, h) => 'lessons/' + s + '/' + Q + (h || ''), G3 = 'g3-identify-angles', X10 = 'g2-subtract-two-numbers-across-a-10';
 const tap = async (p, s) => { await p.locator(s).locator('visible=true').first().click({ timeout: 15000 }); await W(p, 700); };

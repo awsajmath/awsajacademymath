@@ -429,7 +429,7 @@
    "We say 22, 23, 24."
   ],
   "answer": "After 21: 22, 23, 24. After 26: 27, 28, 29.",
-  "pic": {"first": true, "see": [], "write": [{"k": "own"}, {"k": "own"}, {"k": "own", "marks": [["ring", 165.0, 1, 70, 86, "r"]]}]}
+  "pic": {"first": true, "see": [], "write": [{"k": "own", "marks": [["ring", 165.0, 1, 70, 86, "r"]]}, {"k": "own", "marks": [["ring", 165.0, 1, 70, 86, "r"], ["ring", 415.4, 26.6, 46.2, 35.5]]}, {"k": "own", "marks": [["ring", 165.0, 1, 70, 86, "r"]]}]}
  },
  "youdo-5": {
   "asks": {"n": 4, "2": "What do 20 and 3 make?"},

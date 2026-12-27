@@ -151,7 +151,7 @@ def tens_ones(i, t, o, c):
     """t lines (tens) and o dots (ones) in box i, the number under them"""
     x, y, w, h = Blank(2).box(i); a = x + w / 2 - (28 * t + 34 * min(o, 3)) / 2 + 14; b = a + 28 * t + 6
     return [['line', a + 28 * j, y + 30, a + 28 * j, y + 140, c] for j in range(t)] + [disc(b + 34 * (j % 3), y + 60 + 40 * (j // 3), 12, c) for j in range(o)] + [['t', x + w / 2, y + 186, 10 * t + o, 'k', 38]]
-P['g2-represent-numbers-to-100.y'] = lambda: tens_ones(0, 4, 2, 'r') + tens_ones(1, 1, 5, 'b')
+P['g2-represent-numbers-to-100.y'] = lambda: tens_ones(0, 4, 2, 'r') + tens_ones(1, 2, 4, 'b')
 
 
 def flat(x, y, s): return rect(x, y, 10 * s, 10 * s, '#8cc63f', sw=2) + ''.join(line(x + i * s, y, x + i * s, y + 10 * s, '#4d7a1c', .9) + line(x, y + i * s, x + 10 * s, y + i * s, '#4d7a1c', .9) for i in range(1, 10))

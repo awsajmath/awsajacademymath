@@ -469,7 +469,7 @@
   "why": "10 tens are 1 hundred.",
   "say": [
    "10 tens make 1 hundred.",
-   "10 more than 2,495 is 2,505."
+   "10 less than 3,607 is 3,597."
   ],
   "answer": "10 more than 2,495 is 2,505 · 10 less than 3,607 is 3,597. 10 more: start with 9 tens. 10 less: start with 0 tens.",
   "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["10 more than 2,495 is ?."]}]], "write": [{"k": "eq", "rows": ["10 more than 2,495 is ?."]}, {"k": "eq", "rows": ["10 more than 2,495 is 2,505."]}, {"k": "eq", "rows": ["10 more than 2,495 is 2,505."]}, {"k": "eq", "rows": ["10 more than 2,495 is 2,505.", "10 less than 3,607 is 3,597."]}]}

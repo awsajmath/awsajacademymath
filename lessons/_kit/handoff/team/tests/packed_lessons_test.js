@@ -6,6 +6,7 @@
 //  2. one lesson per grade in the player: same data after loading, same picture on 3 slides and with the Guide, no new errors
 //  3. the readers of other lessons' pages: Stations, the Short lesson, the print pack's sheet map
 //  4. load time, on a slow line with a slow computer (medians)
+require('./teacher_view.js');
 const fs = require('fs'), path = require('path'), http = require('http'), zlib = require('zlib'), vm = require('vm');
 const { chromium } = require('playwright');
 const [PLAIN, PACKED, SHOTS] = process.argv.slice(2);

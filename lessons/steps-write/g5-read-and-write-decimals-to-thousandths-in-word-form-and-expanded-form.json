@@ -243,7 +243,7 @@
    "six and forty-two thousandths = 6.042"
   ],
   "answer": "Six and forty-two thousandths = 6.042 · forty-two and six thousandths = 42.006. These are the only 2 ways.",
-  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["? = ?"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["? = ?"]}], [{"k": "own"}, {"k": "eq", "rows": ["? = ?"]}], [{"k": "own"}, {"k": "eq", "rows": ["? = ?"]}], [{"k": "own"}, {"k": "eq", "rows": ["six and forty-two thousandths = 6.042", "forty-two and six thousandths = 42.006"]}]]}
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["? = ?"]}]]], "write": [[{"k": "own", "h": 120}, {"k": "pv", "cols": "O . t h th", "rows": ["6.___"]}, {"k": "eq", "rows": ["six and ? = ?"]}], [{"k": "own", "h": 120}, {"k": "pv", "cols": "O . t h th", "rows": ["6.___"]}, {"k": "eq", "rows": ["six and forty-two thousandths = ?"]}], [{"k": "own", "h": 120}, {"k": "pv", "cols": "O . t h th", "rows": ["6.042"]}, {"k": "eq", "rows": ["six and forty-two thousandths = ?"]}], [{"k": "own"}, {"k": "eq", "rows": ["six and forty-two thousandths = 6.042", "forty-two and six thousandths = 42.006"]}]]}
  },
  "exit-0": {
   "asks": {"n": 4, "3": "What are the tenths, hundredths and thousandths digits?"},
@@ -519,6 +519,6 @@
    "4.006 = 4 + 0.006"
   ],
   "answer": "4.006 = 4 + 0.006 · 0.305 = 0.3 + 0.005. Check: only 2 digits are not 0. One is the thousandths.",
-  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["? = ? + ?"]}]], "write": [{"k": "eq", "rows": ["? = ? + ?"]}, {"k": "eq", "rows": ["? = 4 + ?"]}, {"k": "eq", "rows": ["? = 4 + ?"]}, {"k": "eq", "rows": ["4.006 = 4 + 0.006", "0.305 = 0.3 + 0.005"]}]}
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["? = ? + ?"]}]], "write": [[{"k": "pv", "cols": "O . t h th", "rows": ["_.__6"]}, {"k": "eq", "rows": ["? = ? + ?"]}], [{"k": "pv", "cols": "O . t h th", "rows": ["4.__6"]}, {"k": "eq", "rows": ["? = 4 + ?"]}], [{"k": "pv", "cols": "O . t h th", "rows": ["4.006"]}, {"k": "eq", "rows": ["? = 4 + ?"]}], {"k": "eq", "rows": ["4.006 = 4 + 0.006", "0.305 = 0.3 + 0.005"]}]}
  }
 }

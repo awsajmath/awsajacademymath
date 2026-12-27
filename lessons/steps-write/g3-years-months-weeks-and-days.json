@@ -479,8 +479,8 @@
    "21 + 3 = 24.",
    "3 weeks and 3 days"
   ],
-  "answer": "3 weeks and 3 days · 2 weeks and 10 days · 1 weeks and 17 days. Also 0 weeks and 24 days.",
-  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["? weeks and ? days"]}]], "write": [{"k": "eq", "rows": ["? weeks and ? days"]}, {"k": "eq", "rows": ["3 weeks and 3 days"]}, {"k": "eq", "rows": ["3 weeks and 3 days"]}, {"k": "eq", "rows": ["3 weeks and 3 days", "2 weeks and 10 days", "1 weeks and 17 days"]}]}
+  "answer": "3 weeks and 3 days · 2 weeks and 10 days · 0 weeks and 24 days. Also 1 week and 17 days.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["? weeks and ? days"]}]], "write": [{"k": "eq", "rows": ["? weeks and ? days"]}, {"k": "eq", "rows": ["3 weeks and 3 days"]}, {"k": "eq", "rows": ["3 weeks and 3 days"]}, {"k": "eq", "rows": ["3 weeks and 3 days", "2 weeks and 10 days", "0 weeks and 24 days"]}]}
  },
  "youdo-9": {
   "goal": "We find: all the answers that work.",
