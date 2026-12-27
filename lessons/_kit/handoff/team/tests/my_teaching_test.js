@@ -9,6 +9,7 @@
 // the stop pop-up (stop with the grade is suggested / keep going); the test days take over the card (domain test a must,
 // strand test again optional); ONE pop-up for all groups at a new domain; the link for another computer; a phone width.
 'use strict';
+require('./teacher_view.js');
 const PW = ['/opt/node22/lib/node_modules/playwright', '/opt/node-tools/node_modules/playwright', 'playwright'].find(p => { try { require.resolve(p); return true; } catch (e) { return false; } });
 const { chromium } = require(PW);
 const args = process.argv.slice(2), PORT = +(args.find(a => /^\d+$/.test(a)) || 8841), B = `http://127.0.0.1:${PORT}/`, SHOTS = args.find(a => !/^\d+$/.test(a));

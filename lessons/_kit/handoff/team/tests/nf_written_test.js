@@ -1,5 +1,6 @@
 // Written methods in Number Fluency (Tim 25 Dec): where it shows, the board step by step, the paper and its key
 //   node lessons/_kit/handoff/team/tests/nf_written_test.js PORT      (the math of every week: lessons/_kit/check_nfwritten.js)
+require('./teacher_view.js');
 const PW = ['/opt/node22/lib/node_modules/playwright', '/opt/node-tools/node_modules/playwright', 'playwright'].find(p => { try { require.resolve(p); return true; } catch (e) { return false; } });
 const { chromium } = require(PW), B = `http://localhost:${+(process.argv[2] || 8977)}`;
 let fails = 0, passes = 0; const ok = (c, m) => { if (c) passes++; else { fails++; console.log('  FAIL', m); } };

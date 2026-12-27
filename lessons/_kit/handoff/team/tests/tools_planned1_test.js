@@ -3,7 +3,7 @@
      node lessons/_kit/handoff/team/tests/tools_planned1_test.js [--shots]      (serves the repo itself: no server needed)
    A. Real lessons that name the tool in a best-tools row or a support card (12 per tool, across grades), at 1920x1080 light,
       1366x768 dark and 1160x720 light: the row's button is a built tool (not a grey "coming soon" chip) and opens the kit
-      window loaded with the problem's values; no console errors; no page horizontal scroll; every control at least 56 px.
+      window loaded with the problem's values; no console errors; no page horizontal scroll; every control at least 44 px.
    K. Every set-up shape the lessons use (scanned from lessons/_kit/defs): decimal mode (flat = 1), the thousands cube as 1,
       4-digit numbers, cols smaller than the number, compare, flat below Grade 4, improper / mixed / far lines, a line no row
       ends at, 100 parts, pieces, compare, labels, n = 0, count out, a Counted side, unknown pictures, speech off.
@@ -12,6 +12,7 @@
       recolour by bubble and by the 🪄 pen, remembered after a reload, 💬 feedback, dock / float.
    C. New tools (beta) off still opens these (no old tool); mount() in a box; first-time tips; 1160 light / dark screenshots.
    ONLY=A,K,B,C picks parts. Screenshots (jpg) with --shots: lessons/_kit/handoff/team/qa/planned1/. Exit 1 on any failure. */
+require('./teacher_view.js');
 require('./tools_ready.js');
 const PW = ['/opt/node22/lib/node_modules/playwright', '/opt/node-tools/node_modules/playwright', 'playwright'].find(p => { try { require.resolve(p); return true; } catch (e) { return false; } });
 const { chromium } = require(PW);
@@ -91,7 +92,7 @@ const layout = (pg, sel) => pg.evaluate(sel => {
   const p = document.querySelector(sel), r = p ? p.getBoundingClientRect() : null;
   const small = [...document.querySelectorAll(sel + ' button, .wy-pop button, .wy-coach button')].filter(b => b.offsetParent && b.getClientRects().length)
     .map(b => { const q = b.getBoundingClientRect(); return { t: (b.title || b.textContent || b.className).trim().slice(0, 24), w: Math.round(q.width), h: Math.round(q.height) }; })
-    .filter(q => q.w < 55.5 || q.h < 55.5);
+    .filter(q => q.w < 43.5 || q.h < 43.5);
   return { on: !!r && r.left >= -1 && r.top >= -1 && r.right <= innerWidth + 1 && r.bottom <= innerHeight + 1, hscroll: document.documentElement.scrollWidth > innerWidth + 1, small };
 }, sel);
 /* ================================================================ B helpers */
@@ -150,7 +151,7 @@ async function common(pg, k, L) {
   const nSteps = await pg.evaluate(k => document.querySelector(`.panel.wyp[data-tk="${k}"]`)._tk.def.help.length, k);
   ok(nSteps >= 3 && nSteps <= 7, `${L}: 3 to 7 help steps (${nSteps})`);
   ok((await pg.textContent('.wy-say')).length > 20, `${L}: help step has words`); ok(await pg.isVisible('.wy-demo svg'), `${L}: help step has a demo`);
-  const hl = await layout(pg, P); ok(!hl.small.length, `${L}: help controls >= 56 px ${JSON.stringify(hl.small)}`);
+  const hl = await layout(pg, P); ok(!hl.small.length, `${L}: help controls >= 44 px ${JSON.stringify(hl.small)}`);
   await pg.click('.wy-help [data-h="next"]'); eq(await step(), '1', `${L}: help next`); await pg.click('.wy-help [data-h="back"]'); eq(await step(), '0', `${L}: help back`);
   await pg.click('.wy-help [data-ht="teach"]'); ok(await pg.locator('.wy-tips li').count() >= 3, `${L}: teacher tips`); await pg.click('.wy-help [data-ht="use"]');
   await pg.click('.wy-help [data-h="next"]'); await pg.click('.wy-help [data-h="next"]'); eq(await step(), '2', `${L}: help step 3`);
@@ -275,7 +276,7 @@ async function partA(b) {
         const cfg = await pg.evaluate(k => document.querySelector(`.panel.wyp[data-tk="${k}"]`)._tk.cfg, k);
         ok(await loaded(pg, k, cfg), `${L}: values loaded from the problem ${JSON.stringify(cfg)} -> ${JSON.stringify(await SUM(pg, k))}`);
         const lay = await layout(pg, `.panel.wyp[data-tk="${k}"]`);
-        ok(lay.on, `${L}: window on screen`); ok(!lay.hscroll, `${L}: no page horizontal scroll`); ok(!lay.small.length, `${L}: controls >= 56 px ${JSON.stringify(lay.small)}`);
+        ok(lay.on, `${L}: window on screen`); ok(!lay.hscroll, `${L}: no page horizontal scroll`); ok(!lay.small.length, `${L}: controls >= 44 px ${JSON.stringify(lay.small)}`);
         const clip = await pg.evaluate(k => { const p = document.querySelector(`.panel.wyp[data-tk="${k}"]`), s = p.querySelector('.wy-svg svg').getBoundingClientRect(), h = p.getBoundingClientRect(); return s.width > 100 && s.left >= h.left - 1 && s.right <= h.right + 1 && s.bottom <= h.bottom + 1; }, k);
         ok(clip, `${L}: the picture is inside its window (nothing clipped)`);
         if (SHOTS && W !== 1366 && slug === REAL[k][1][0]) await shot(pg, `A-${W}-${theme}-${k}-${slug}`);

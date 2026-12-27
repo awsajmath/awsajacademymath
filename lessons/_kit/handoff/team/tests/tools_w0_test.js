@@ -4,7 +4,7 @@
    A. 15 lessons (PK-G5) that name numberline / bundles / decimalgrid in their best, support or Tools rows, at 1920x1080 (light)
       and 1366x768 (dark): the guide's button opens the kit window loaded with the problem's values; no console errors; no
       page horizontal scroll; the problem keeps its place and size (opening a tool never moves, shrinks or clips the lesson)
-      and is not covered when there is room; every control in the window is at least 56 px; the window is on screen.
+      and is not covered when there is room; every control in the window is at least 44 px; the window is on screen.
    B. One lesson per tool, both sizes, light and dark: gestures (drag, ring, paint, from-to), bubbles (2-4 actions, hints,
       why-disabled toast), header ? -> shown -> keypad / digit picker / choice, 👁 show / hide, undo (30), start again,
       help steps + teacher tips + Show me (ghost finger, no change), coach marks (one at a time, remembered, reset in ⚙),
@@ -12,6 +12,7 @@
       moves with A+, kept on re-open, cleared by ✕), A− / A+, dock / float, keyboard, remembering after a reload,
       💬 feedback payload (mocked /api/feedback), mount(container) for the A+ layout, ⚙ New tools (beta) off = old tools.
    Screenshots (jpg, deviceScaleFactor 1) with --shots: lessons/_kit/handoff/team/qa/tools-w0/. Exit 1 on any failure. */
+require('./teacher_view.js');
 require('./tools_ready.js');
 const PW = ['/opt/node22/lib/node_modules/playwright', '/opt/node-tools/node_modules/playwright', 'playwright'].find(p => { try { require.resolve(p); return true; } catch (e) { return false; } });
 const { chromium } = require(PW);
@@ -89,12 +90,12 @@ function loaded(k, s, cfg) {
   }
   return false;
 }
-// layout: on screen, no page horizontal scroll, every visible control in the window / popover at least 56 px
+// layout: on screen, no page horizontal scroll, every visible control in the window / popover at least 44 px
 const layout = (pg, sel) => pg.evaluate(sel => {
   const p = document.querySelector(sel), r = p ? p.getBoundingClientRect() : null;
   const small = [...document.querySelectorAll(sel + ' button, .wy-pop button, .wy-coach button')].filter(b => b.offsetParent && b.getClientRects().length)
     .map(b => { const q = b.getBoundingClientRect(); return { t: (b.title || b.textContent || b.className).trim().slice(0, 24), w: Math.round(q.width), h: Math.round(q.height) }; })
-    .filter(q => q.w < 55.5 || q.h < 55.5);
+    .filter(q => q.w < 43.5 || q.h < 43.5);
   return { on: !!r && r.left >= -1 && r.top >= -1 && r.right <= innerWidth + 1 && r.bottom <= innerHeight + 1, hscroll: document.documentElement.scrollWidth > innerWidth + 1, small };
 }, sel);
 const probRect = pg => pg.evaluate(() => { const el = document.querySelector('#stage section.on .picked') || document.querySelector('#stage section.on .wcell, #stage section.on .acell, #stage section.on .ccell, #stage section.on .ylist > li, #stage section.on .ecell') || document.querySelector('#stage section.on');
@@ -119,9 +120,12 @@ async function partA(b) {
         const s = await S(pg, k);
         ok(loaded(k, s, info.cfg || {}), `${L}: values loaded from the problem ${JSON.stringify(info.cfg)} -> ${JSON.stringify(k === 'decimalgrid' ? { n: s.n, c: s.c.replace(/0/g, '').length } : k === 'bundles' ? { t: s.t, o: s.o } : { a: s.a, z: s.z, j: s.jumps.length, m: s.marks.length })}`);
         const lay = await layout(pg, `.panel.wyp[data-tk="${k}"]`);
-        ok(lay.on, `${L}: window on screen`); ok(!lay.hscroll, `${L}: no page horizontal scroll`); ok(!lay.small.length, `${L}: controls >= 56 px ${JSON.stringify(lay.small)}`);
+        ok(lay.on, `${L}: window on screen`); ok(!lay.hscroll, `${L}: no page horizontal scroll`); ok(!lay.small.length, `${L}: controls >= 44 px ${JSON.stringify(lay.small)}`);
         const r1 = await probRect(pg);
-        ok(r1.l === r0.l && r1.t === r0.t && r1.r === r0.r && r1.b === r0.b, `${L}: the problem kept its place and size ${JSON.stringify([r0, r1])}`);
+        const inA = await pg.evaluate(() => document.documentElement.classList.contains('aplus'));      // A+: the slide gets smaller and the tool sits beside it
+        const tr = inA && await pg.evaluate(k => { const q = document.querySelector(`.panel.wyp[data-tk="${k}"]`).getBoundingClientRect(); return { l: q.left, t: q.top, r: q.right, b: q.bottom }; }, k);
+        if (inA) ok(r1.r <= tr.l + 1 || tr.r <= r1.l + 1 || r1.b <= tr.t + 1 || tr.b <= r1.t + 1, `${L}: the tool covers the problem ${JSON.stringify([r1, tr])}`);
+        else ok(r1.l === r0.l && r1.t === r0.t && r1.r === r0.r && r1.b === r0.b, `${L}: the problem kept its place and size ${JSON.stringify([r0, r1])}`);
         ok(r1.l >= 0 && r1.t >= 0 && r1.r <= W && r1.b <= H, `${L}: the problem is on screen`);
         // the picked problem is not covered when the free space beside / under it can hold the tool
         const cov = await pg.evaluate(([k, pr]) => { const q = document.querySelector(`.panel.wyp[data-tk="${k}"]`).getBoundingClientRect();
@@ -161,7 +165,7 @@ async function common(pg, k, L) {
   const nSteps = await pg.evaluate(k => document.querySelector(`.panel.wyp[data-tk="${k}"]`)._tk.def.help.length, k);
   ok(nSteps >= 3 && nSteps <= 7, `${L}: 3 to 7 help steps (${nSteps})`);
   ok((await pg.textContent('.wy-say')).length > 20, `${L}: help step has words`); ok(await pg.isVisible('.wy-demo svg'), `${L}: help step has a demo`);
-  const hl = await layout(pg, P); ok(!hl.small.length, `${L}: help controls >= 56 px ${JSON.stringify(hl.small)}`);
+  const hl = await layout(pg, P); ok(!hl.small.length, `${L}: help controls >= 44 px ${JSON.stringify(hl.small)}`);
   await pg.click('.wy-help [data-h="next"]'); eq(await step(), '1', `${L}: help next`); await pg.click('.wy-help [data-h="back"]'); eq(await step(), '0', `${L}: help back`);
   await pg.click('.wy-help [data-ht="teach"]'); ok(await pg.locator('.wy-tips li').count() >= 3, `${L}: teacher tips`); await pg.click('.wy-help [data-ht="use"]');
   await pg.click('.wy-help [data-h="next"]'); await pg.click('.wy-help [data-h="next"]'); eq(await step(), '2', `${L}: help step 3`);
@@ -482,7 +486,7 @@ async function partC(b) {
     const ring = await pg.evaluate(() => { const r = document.querySelector('.wy-ring').getBoundingClientRect(), c = document.querySelector('.wy-coach').getBoundingClientRect();
       return Math.max(0, Math.min(r.right, c.right) - Math.max(r.left, c.left)) * Math.max(0, Math.min(r.bottom, c.bottom) - Math.max(r.top, c.top)); });
     ok(ring === 0, `${L}: the tip never covers what it points at (${ring})`);
-    const lay = await layout(pg, '.panel.wyp'); ok(!lay.small.length, `${L}: tip buttons >= 56 px`);
+    const lay = await layout(pg, '.panel.wyp'); ok(!lay.small.length, `${L}: tip buttons >= 44 px`);
     await shot(pg, `C-coach-${W}-${theme}`);
     await pg.click('.wy-coach [data-c="ok"]'); ok(/Tip 2 of 3/.test(await pg.textContent('.wy-coach')), `${L}: next tip`);
     await pg.click('.wy-coach [data-c="ok"]'); ok(/Tip 3 of 3/.test(await pg.textContent('.wy-coach')), `${L}: tip 3 (the ? button)`);

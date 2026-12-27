@@ -7,6 +7,7 @@
 // document when off and keeps it when on; the presets set the switches and the document; the choices are remembered;
 // the 5 names are in the guide; no console errors. Dark: the panel fits, scrolls inside itself, 56 px targets, no errors.
 // --shots DIR writes the panel (light, dark) and one generated document at deviceScaleFactor 2.
+require('./teacher_view.js');
 const PW = ['/opt/node22/lib/node_modules/playwright', '/opt/node-tools/node_modules/playwright', 'playwright'].find(p => { try { require.resolve(p); return true; } catch (e) { return false; } });
 const { chromium } = require(PW);
 const fs = require('fs'), path = require('path');

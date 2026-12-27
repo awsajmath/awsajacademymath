@@ -4,6 +4,7 @@
 // tab. Every section's "Always show" switch moves it up into the Guide part. Print still prints every section of every note.
 //   node lessons/_kit/handoff/team/tests/guide_tabs_test.js [PORT] [--shots DIR] [slug ...]
 // Serves the repo root itself when no PORT is given.
+require('./teacher_view.js');
 const PW = ['/opt/node22/lib/node_modules/playwright', '/opt/node-tools/node_modules/playwright', 'playwright'].find(p => { try { require.resolve(p); return true; } catch (e) { return false; } });
 const { chromium } = require(PW);
 const http = require('http'), fs = require('fs'), path = require('path');

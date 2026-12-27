@@ -3,6 +3,7 @@
 // calendar level. Board round: a G3 lesson shows its level and the topic of the week strip; "Use the topic facts" makes
 // the topic the pick and "Back to the ladder" returns. Print: the topic strip sits in the sheet's foot without making it taller.
 //   node lessons/_kit/handoff/team/tests/nf_ccss_ladder_test.js PORT
+require('./teacher_view.js');
 const PW = ['/opt/node22/lib/node_modules/playwright', '/opt/node-tools/node_modules/playwright', 'playwright'].find(p => { try { require.resolve(p); return true; } catch (e) { return false; } });
 const { chromium } = require(PW);
 const fs = require('fs'), path = require('path');

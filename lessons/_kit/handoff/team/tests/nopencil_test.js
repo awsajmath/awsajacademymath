@@ -6,6 +6,7 @@
 // tap-to-answer board; the right tile / zone / drag shows ✓ and a wrong one does not; build opens its tool pre-loaded;
 // say and adult-checked points show the frame and the adult ✓; cards.pdf exists and holds every card the lesson needs;
 // no console errors. --shots DIR writes the screenshots (guide strip, the board in 4 modes, a cards page).
+require('./teacher_view.js');
 const PW = ['/opt/node22/lib/node_modules/playwright', '/opt/node-tools/node_modules/playwright', 'playwright'].find(p => { try { require.resolve(p); return true; } catch (e) { return false; } });
 const { chromium } = require(PW);
 const fs = require('fs'), path = require('path'), { execFileSync } = require('child_process');
@@ -55,7 +56,7 @@ function pdfText(file) {
       const ctx = await b.newContext({ viewport: { width: w, height: h } }), pg = await ctx.newPage();
       const errs = [];
       pg.on('pageerror', e => errs.push(String(e))); pg.on('console', m => { if (m.type() === 'error' && !/favicon|ERR_|Failed to load resource|tracker|feedback/i.test(m.text())) errs.push(m.text()); });
-      await pg.goto(`${BASE}${slug}/index.html?layout=${layout}`, { waitUntil: 'load' });
+      await pg.goto(`${BASE}${slug}/index.html?layout=${layout}&bar=${layout === 'aplus' ? 'simple' : 'full'}`, { waitUntil: 'load' });
       await pg.waitForFunction(() => window.AwsajNopencil && window.AwsajNav && window.AwsajNav.toc && (!document.documentElement.classList.contains('aplus') || (window.AwsajAplus && window.AwsajAplus.ready !== false)), null, { timeout: 15000 }).catch(() => { });
       await pg.waitForTimeout(600);
       const NP = (await pg.evaluate(() => window.AwsajNopencil && window.AwsajNopencil.NP)) || {};
@@ -80,7 +81,7 @@ function pdfText(file) {
           if (!it) return { none: 'no toc item' };
           N.go(it.slide, it.pick != null ? it.pick : -1);
           if (window.AwsajPlayer.guideOpen && !window.AwsajPlayer.guideOpen()) window.AwsajPlayer.guide(true);
-          await new Promise(r => setTimeout(r, 120));
+          for (let i = 0; i < 25; i++) { await new Promise(r => setTimeout(r, 120)); if (document.querySelector(`.np-strip[data-key="${k}"]`)) break; }      // the Guide fills in after the slide
           const s = [...document.querySelectorAll(`.np-strip[data-key="${k}"]`)].find(x => x.offsetParent !== null) || document.querySelector(`.np-strip[data-key="${k}"]`);
           if (!s) return { none: 'no strip' };
           const sup = s.parentElement && [...s.parentElement.children].find(c => c.matches('details.gsupport'));
@@ -104,8 +105,10 @@ function pdfText(file) {
         await pg.evaluate(k => { window.AwsajNopencil.close(); document.querySelectorAll('.panel').forEach(p => p.remove()); const b = document.getElementById('npBanner'); if (b) b.remove();
           let it = null; window.AwsajNav.toc.forEach(pt => pt.items.forEach(x => { if (!it && x.key === k) it = x; })); window.AwsajPlayer.nav.go(it.slide, it.pick != null ? it.pick : -1); }, k);
         await pg.waitForTimeout(80);
-        const btn = layout === 'aplus' ? '#apNp' : '#npBtn';
-        const vis = await pg.evaluate(s => { const b = document.querySelector(s); return !!b && !b.hidden && b.offsetParent !== null; }, btn);
+        // the one bar (A+): ✋ No writing access is in the More menu; the classic layout has its own button
+        const btn = layout === 'aplus' ? '#sbMore [data-mi="np"] .sb-mb' : '#npBtn';
+        if (layout === 'aplus' && await pg.evaluate(() => { const m = document.querySelector('#sbMore'); return !m || m.hidden; })) await pg.click('#sbMoreBtn');
+        const vis = await pg.evaluate(s => { const b = document.querySelector(s); return !!b && !b.hidden && !b.disabled && b.getClientRects().length > 0; }, btn);
         if (!vis) { bad.push(`${k}: no visible ✋`); continue; }
         await pg.click(btn);
         await pg.waitForTimeout(60);

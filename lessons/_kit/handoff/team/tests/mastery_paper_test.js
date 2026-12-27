@@ -1,6 +1,7 @@
 // Mastery Practice on paper (player/mastery.js pages, mastery.css): on every page of every lesson, sheet and answer key, no word
 // or number runs out of its box at the right or the foot, or over the next box (26 Dec audit: "6,051,542 + 2,161,37", the 5 cut off).
 //   node lessons/_kit/handoff/team/tests/mastery_paper_test.js PORT [part of a slug, or 1/4 for a quarter] [--list]
+require('./teacher_view.js');
 const { chromium } = require(['/opt/node22/lib/node_modules/playwright', 'playwright'].find(p => { try { require.resolve(p); return true; } catch (e) { return false; } }));
 const fs = require('fs'), path = require('path');
 const PORT = process.argv[2] || 8123, ONLY = process.argv[3] || '', LIST = process.argv.includes('--list'), DIR = path.join(__dirname, '../../../..');

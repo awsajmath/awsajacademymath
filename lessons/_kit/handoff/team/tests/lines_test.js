@@ -2,6 +2,7 @@
    each has its English and Arabic button, the buttons cover no words, and the slide and the box stay as they were.
    Run from the repo root with a server on PORT: node lessons/_kit/handoff/team/tests/lines_test.js PORT [part/parts | slug,slug]   (about 2 s a lesson)
    Then the taps, in the real player, on one lesson (part 1 or a named lesson). */
+require('./teacher_view.js');
 const fs = require('fs'), path = require('path'), { chromium } = require('playwright');
 const R = path.resolve(__dirname, '../../../../..') + '/lessons/', PORT = process.argv[2], A = process.argv[3] || '1/1';
 const all = fs.readdirSync(R).filter(s => /^(pk|k|g\d)-/.test(s) && fs.existsSync(R + s + '/index.html') && /data-sec="Learn"/.test(fs.readFileSync(R + s + '/index.html', 'utf8')));

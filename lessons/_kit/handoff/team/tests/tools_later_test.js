@@ -1,6 +1,7 @@
 // node tools_later_test.js [port] : a lesson's tools come after the lesson is ready (lessons/player/tk/later.js). The tool files are held back here, as on
 // slow internet: the lesson works, a tool tapped early opens by itself, the tabs of last time come back, and a tool file that never comes breaks nothing.
 'use strict';
+require('./teacher_view.js');
 const { execFileSync } = require('child_process'), path = require('path');
 const PW = ['/opt/node22/lib/node_modules/playwright', '/opt/node-tools/node_modules/playwright', 'playwright'].find(p => { try { require.resolve(p); return true; } catch (e) { return false; } });
 const PORT = process.argv[2] || 8977, B = `http://127.0.0.1:${PORT}/lessons/`;

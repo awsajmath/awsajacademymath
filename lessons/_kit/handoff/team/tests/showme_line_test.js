@@ -3,6 +3,7 @@
 // Checked: it opens with a plan of the right kind and the answer hidden; every step changes the picture or the words; the sums
 // in the words are right; the answer (from the lesson) is blue in the last step only; nothing is cut, on top of something else
 // or over the step card; stopping a motion leaves the end picture.
+require('./teacher_view.js');
 require('./tools_ready.js');
 const { chromium } = require(process.env.PW || '/opt/node-tools/node_modules/playwright');
 const PORT = process.argv[2] || 8000, W = +(process.env.W || 1366), H = +(process.env.H || 768);

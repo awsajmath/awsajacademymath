@@ -1,5 +1,6 @@
 // The Magic pen on a problem's second picture (<aw-more>, player.js, 23 Dec): one tap writes the right number in each
 // answer box, a color tap fills it, and Clear empties it. Run from the repo root: node .../more_pics_test.js [port]
+require('./teacher_view.js');
 const { chromium } = require('playwright');
 const port = process.argv[2] || 8000;
 const CASES = {                                // lesson: { prompt on the slide: the numbers, box by box }
