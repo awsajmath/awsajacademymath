@@ -349,8 +349,8 @@
   "why": "Area is the number of squares, not the number of rows.",
   "say": [
    "Fewer rows can still cover more squares.",
-   "A = 12 squares B",
-   "= 9 squares"
+   "A = 12 squares",
+   "B = 9 squares"
   ],
   "answer": "A = 12 squares B = 9 squares. Example: A has rows of 6. B has rows of 3.",
   "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["A = ? squares B = 9 squares"]}]]], "write": [[{"k": "own", "marks": [["fill", 93.125, 168.0, 123.75, 123.75, "y"], ["path", "M93.12 168h123.75v123.75h-123.75z", "r"], ["t", 155.0, 229.875, "B = 9", "k", 26]]}, {"k": "eq", "rows": ["A = ? squares B = 9 squares"]}], [{"k": "own", "marks": [["fill", 93.125, 168.0, 123.75, 123.75, "y"], ["path", "M93.12 168h123.75v123.75h-123.75z", "r"], ["t", 155.0, 229.875, "B = 9", "k", 26], ["t", 216, 85, "A > 9", "k", 30]]}, {"k": "eq", "rows": ["A = ? squares B = 9 squares"]}], [{"k": "own", "marks": [["fill", 93.125, 44.25, 247.5, 82.5, "y"], ["path", "M93.12 44.25h247.5v82.5h-247.5z", "r"], ["t", 216.875, 85.5, "A = 12", "k", 26], ["fill", 93.125, 168.0, 123.75, 123.75, "y"], ["path", "M93.12 168h123.75v123.75h-123.75z", "r"], ["t", 155.0, 229.875, "B = 9", "k", 26]]}, {"k": "eq", "rows": ["A = ? squares B = 9 squares"]}], [{"k": "own", "marks": [["fill", 93.125, 44.25, 247.5, 82.5, "y"], ["path", "M93.12 44.25h247.5v82.5h-247.5z", "r"], ["t", 216.875, 85.5, "A = 12", "k", 26], ["fill", 93.125, 168.0, 123.75, 123.75, "y"], ["path", "M93.12 168h123.75v123.75h-123.75z", "r"], ["t", 155.0, 229.875, "B = 9", "k", 26]]}, {"k": "eq", "rows": ["A = 12 squares B = 9 squares"]}]]}

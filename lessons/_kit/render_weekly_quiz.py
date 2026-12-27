@@ -1209,6 +1209,7 @@ def write_page():
             f'<div class="wrap"><table><tr><th>Grade</th><th>Pacing or pathway</th><th>Quizzes</th><th>Week (paper, key)</th></tr>{"".join(rows)}</table></div>'
             f'</main></body></html>')
     open(os.path.join(OUT, 'weekly-quizzes.html'), 'w', encoding='utf-8').write(page)
+    import add_sitefb; add_sitefb.add(os.path.join(OUT, 'weekly-quizzes.html'))     # Help and Feedback buttons: a rebuilt page keeps them
     json.dump(dict(about='Weekly quizzes: grade level (per grade, pacing and week) and pathway review-day quizzes (per strand, grade step '
                          'and week). Built by lessons/_kit/render_weekly_quiz.py. Not read by assess.js yet. The site serves one student PDF and one key PDF per '
                          'week (files); the HTML sources and items.json stay on GitHub (git_only).',

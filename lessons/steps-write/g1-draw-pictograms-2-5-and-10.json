@@ -240,6 +240,7 @@
   "say": [
    "Point to each circle.",
    "Count in 2s,",
+   "then 5s, then 10s.",
    "Red could have 8,",
    "20 or 40 votes."
   ],

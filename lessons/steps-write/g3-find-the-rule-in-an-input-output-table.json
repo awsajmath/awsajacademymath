@@ -308,8 +308,9 @@
   "say": [
    "A rule can add,",
    "subtract, multiply or divide.",
-   "In 4 → Rule:",
-   "multiply by 6 → Out 24"
+   "In 4 →",
+   "Rule: multiply by 6 →",
+   "Out 24"
   ],
   "answer": "In 4 → Rule: multiply by 6 → Out 24 · In 20 → Rule: add 4 → Out 24 · In 30 → Rule: subtract 6 → Out 24. Check: use the rule on the input. It must make 24.",
   "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["In 4 → Rule: ? → Out 24"]}]], "write": [{"k": "eq", "rows": ["In 4 → Rule: ? → Out 24"]}, {"k": "eq", "rows": ["In 4 → Rule: ? → Out 24"]}, {"k": "eq", "rows": ["In 4 → Rule: multiply by 6 → Out 24"]}, {"k": "eq", "rows": ["In 4 → Rule: multiply by 6 → Out 24", "In 20 → Rule: add 4 → Out 24", "In 30 → Rule: subtract 6 → Out 24"]}]}
@@ -399,8 +400,9 @@
   "say": [
    "1 pair",
    "can fit more than 1 rule.",
-   "Rule: multiply by 4 In 3 → Out",
-   "12 In 5 → Out 20"
+   "Rule: multiply by 4",
+   "In 3 → Out 12",
+   "In 5 → Out 20"
   ],
   "answer": "Rule: multiply by 4 In 3 → Out 12 In 5 → Out 20 · Rule: add 9 In 3 → Out 12 In 5 → Out 14. The 2 rules give different outputs for 5.",
   "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["Rule: ? In 3 → Out 12 In 5 → Out ?"]}]], "write": [{"k": "eq", "rows": ["Rule: ? In 3 → Out 12 In 5 → Out ?"]}, {"k": "eq", "rows": ["Rule: multiply by 4 In 3 → Out 12 In 5 → Out ?"]}, {"k": "eq", "rows": ["Rule: multiply by 4 In 3 → Out 12 In 5 → Out ?"]}, {"k": "eq", "rows": ["Rule: multiply by 4 In 3 → Out 12 In 5 → Out 20", "Rule: add 9 In 3 → Out 12 In 5 → Out 14"]}]}

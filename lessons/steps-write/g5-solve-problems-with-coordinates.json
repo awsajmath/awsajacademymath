@@ -689,10 +689,10 @@
   ],
   "why": "All points on a horizontal line have the same y.",
   "say": [
-   "On a horizontal line,",
-   "y stays the same.",
-   "horizontal: (0, −2),",
-   "(−4, −2)"
+   "On a vertical line,",
+   "x stays the same.",
+   "vertical: (3, 4),",
+   "(3, 0)"
   ],
   "answer": "Horizontal: (0, −2), (−4, −2) · vertical: (3, 4), (3, 0). Horizontal: y is −2. Vertical: x is 3.",
   "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["horizontal: (?, −2), (?, −2)"]}]], "write": [{"k": "eq", "rows": ["horizontal: (?, −2), (?, −2)"]}, {"k": "eq", "rows": ["horizontal: (0, −2), (−4, −2)"]}, {"k": "eq", "rows": ["horizontal: (0, −2), (−4, −2)"]}, {"k": "eq", "rows": ["horizontal: (0, −2), (−4, −2)", "vertical: (3, 4), (3, 0)"]}]}

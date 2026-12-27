@@ -705,7 +705,8 @@
     "Draw B with 4 rows of 3.",
     "So the areas are 6 and 12 squares."
    ],
-   "why": "2 times the rows gives 2 times the area."
+   "why": "2 times the rows gives 2 times the area.",
+   "echo": "A = [6] squares / B = [12] squares"
   }
  },
  "g4-calculate-a-fraction-of-a-quantity": {
@@ -730,7 +731,8 @@
     "2 parts of 6 make 12.",
     "So 2 fourths of 24 = 12."
    ],
-   "why": "The denominator tells how many equal parts there are."
+   "why": "The denominator tells how many equal parts there are.",
+   "echo": "[2/4] of 24 = 12"
   },
   "e": {
    "mode": "add",
@@ -752,7 +754,8 @@
     "4 × 3 = 12, and 12 is less than 20.",
     "So 3 fourths of 16 = 12."
    ],
-   "why": "Fourths need 4 equal parts."
+   "why": "Fourths need 4 equal parts.",
+   "echo": "3/4 of [16] = [12]"
   }
  },
  "g4-calculate-angles-around-a-point": {
@@ -892,7 +895,8 @@
     "Pick a Park time in between: 08:40.",
     "So the times are 08:10, 08:40 and 09:25."
    ],
-   "why": "The bus stops in order, so the times go up."
+   "why": "The bus stops in order, so the times go up.",
+   "echo": "School [08:10] / Park [08:40] / Library [09:25]"
   }
  },
  "g4-classify-angles": {
@@ -968,7 +972,8 @@
     "Factors of 9: 1, 3, 9.",
     "So the only common factor of 8 and 9 is 1."
    ],
-   "why": "Odd numbers do not have the factor 2."
+   "why": "Odd numbers do not have the factor 2.",
+   "echo": "8 and [9]"
   }
  },
  "g4-common-multiples": {
@@ -1184,7 +1189,8 @@
     "The first number must be less than 365,900.",
     "So 363,400 < 365,900 works."
    ],
-   "why": "The first different digit from the left tells which is greater."
+   "why": "The first different digit from the left tells which is greater.",
+   "echo": "36[3],400 < 3[6]5,900 < 370,000"
   },
   "e": {
    "mode": "swap",
@@ -1566,7 +1572,8 @@
     "The length is between 400 cm and 500 cm.",
     "So 450 cm works."
    ],
-   "why": "We can compare lengths in the same unit."
+   "why": "We can compare lengths in the same unit.",
+   "echo": "4,000 mm < [450] cm / < 5 m"
   }
  },
  "g4-convert-units-of-time": {
@@ -1928,7 +1935,8 @@
     "4.8 − 0.2 = 4.6, and 4.6 − 0.2 = 4.4.",
     "So 0.2 works: 4.4 is greater than 4."
    ],
-   "why": "3 jumps together must be less than 1."
+   "why": "3 jumps together must be less than 1.",
+   "echo": "Subtract 0.[2]: 5, [4.8], [4.6], [4.4]"
   }
  },
  "g4-decimals-up-to-2-decimal-places": {
@@ -2267,7 +2275,8 @@
     "Draw an 80° angle.",
     "So the angles are 50° and 80°."
    ],
-   "why": "The protractor measures the turn between the 2 lines."
+   "why": "The protractor measures the turn between the 2 lines.",
+   "echo": "Angle A = [50]° / Angle B = [80]°"
   },
   "e": {
    "mode": "swap",
@@ -2317,7 +2326,8 @@
     "So I divide by 2, then by 3.",
     "So 240 ÷ 6 = 240 ÷ 2 ÷ 3."
    ],
-   "why": "We can break the number we divide by into factors."
+   "why": "We can break the number we divide by into factors.",
+   "echo": "240 ÷ [6] / = 240 ÷ 2 ÷ [3]"
   }
  },
  "g4-efficient-strategies-for-adding-and-subtracting-decimals": {
@@ -2642,7 +2652,8 @@
     "2 whole squares are 4 half squares.",
     "So 8 whole and 4 half squares make 10 cm²."
    ],
-   "why": "2 halves make 1 whole."
+   "why": "2 halves make 1 whole.",
+   "echo": "[8] whole squares and [4] half squares"
   }
  },
  "g4-estimate-capacity": {
@@ -2763,7 +2774,8 @@
     "11 − 3 = 8, and 8 − 3 = 5.",
     "So the steps are 5, 8, 11, 14."
    ],
-   "why": "To go back 1 step, we take away what the step adds."
+   "why": "To go back 1 step, we take away what the step adds.",
+   "echo": "Steps 1 to 4: / [5], [8], [11], 14"
   },
   "e": {
    "mode": "swap",
@@ -2790,7 +2802,8 @@
     "Draw step 2 again and add 3 squares: 10.",
     "So the steps have 4, 7 and 10 squares."
    ],
-   "why": "The same number is added each time."
+   "why": "The same number is added each time.",
+   "echo": "Step 1: [4] / Step 2: [7] / Step 3: [10]"
   }
  },
  "g4-find-emergent-features-e-g-units-digit-cycle": {
@@ -2905,7 +2918,8 @@
     "1 × 4 = 4.",
     "So 1 third = 4 twelfths."
    ],
-   "why": "Splitting each part into 4 keeps the amount the same."
+   "why": "Splitting each part into 4 keeps the amount the same.",
+   "echo": "[1/3] = [4/12]"
   },
   "e": {
    "mode": "swap",
@@ -3096,7 +3110,8 @@
     "6 × 5 = 30.",
     "So 2 fifths of 30 is 12."
    ],
-   "why": "The whole has 5 equal parts."
+   "why": "The whole has 5 equal parts.",
+   "echo": "[2/5] of [30] is 12"
   }
  },
  "g4-follow-a-given-rule-to-extend-a-number-pattern": {
@@ -3143,7 +3158,8 @@
     "I can also multiply: 3 × 2 = 6.",
     "So the other pattern is 3, 6, 12, 24."
    ],
-   "why": "2 numbers can fit more than 1 rule."
+   "why": "2 numbers can fit more than 1 rule.",
+   "echo": "3, 6, [12], [24]"
   }
  },
  "g4-fraction-of-an-amount": {

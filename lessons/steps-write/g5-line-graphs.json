@@ -398,7 +398,8 @@
    "When the bike stops,",
    "the line is flat.",
    "The line is flat there.",
-   "Then go up"
+   "Then go up",
+   "to 20 km at 5 hours."
   ],
   "answer": "The line is flat there. Then go up to 20 km at 5 hours. The flat part is the stop. It is 1 hour long.",
   "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own", "marks": [["dot", 90, 284.0, "r"]]}, {"k": "own", "marks": [["dot", 90, 284.0, "r"], ["dot", 186, 236.0, "r"], ["dot", 282, 188.0, "r"], ["path", "M90 284L186 236L282 188", "r"]]}, {"k": "own", "marks": [["dot", 90, 284.0, "r"], ["dot", 186, 236.0, "r"], ["dot", 282, 188.0, "r"], ["dot", 378, 188.0, "r"], ["path", "M90 284L186 236L282 188H378", "r"]]}, {"k": "own", "marks": [["path", "M90 284L186 236L282 188L378 188L474 92L570 44", "r"], ["dot", 90, 284.0, "r"], ["dot", 186, 236.0, "r"], ["dot", 282, 188.0, "r"], ["dot", 378, 188.0, "r"], ["dot", 474, 92.0, "r"], ["dot", 570, 44.0, "r"]]}]}

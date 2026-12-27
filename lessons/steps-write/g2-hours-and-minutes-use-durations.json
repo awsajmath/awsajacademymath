@@ -199,8 +199,8 @@
   "why": "We count back from the end to find the start.",
   "say": [
    "Count back from 5:30.",
-   "Start: 5:00.",
-   "It lasts 30 minutes."
+   "Start: 4:45.",
+   "It lasts 45 minutes."
   ],
   "answer": "Start: 5:00. It lasts 30 minutes · Start: 5:10. It lasts 20 minutes · Start: 4:45. It lasts 45 minutes. Any time after 4:30 and before 5:30.",
   "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["Start: ?:?. It lasts ? minutes."]}]], "write": [{"k": "eq", "rows": ["Start: ?:?. It lasts ? minutes."]}, {"k": "eq", "rows": ["Start: 5:00. It lasts 30 minutes."]}, {"k": "eq", "rows": ["Start: 5:00. It lasts 30 minutes."]}, {"k": "eq", "rows": ["Start: 5:00. It lasts 30 minutes.", "Start: 5:10. It lasts 20 minutes.", "Start: 4:45. It lasts 45 minutes."]}]}

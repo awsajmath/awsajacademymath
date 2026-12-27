@@ -127,9 +127,10 @@
   ],
   "why": "Double means add the same number again.",
   "say": [
-   "Pick a card. Add the same number.",
+   "Pick a card.",
+   "Add the same number.",
    "Find that card.",
-   "Double 1 is 2."
+   "Double 5 is 10."
   ],
   "answer": "Double 1 is 2 · Double 2 is 4 · Double 5 is 10. These are all the ways. Use card 2 again.",
   "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["Double ? is ?."]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["Double ? is ?."]}], [{"k": "own"}, {"k": "eq", "rows": ["Double ? is ?."]}], [{"k": "own"}, {"k": "eq", "rows": ["Double ? is ?."]}], [{"k": "own"}, {"k": "eq", "rows": ["Double 1 is 2.", "Double 2 is 4.", "Double 5 is 10."]}]]}

@@ -457,6 +457,7 @@
   "say": [
    "From the 1st term",
    "to the 5th there",
+   "are 4 jumps.",
    "Add 6: 0, 6, 12, 18, 24"
   ],
   "answer": "Add 6: 0, 6, 12, 18, 24 · Add 9: 0, 9, 18, 27, 36. Also Add 7 (28) and Add 8 (32).",

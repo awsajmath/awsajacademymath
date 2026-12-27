@@ -606,9 +606,9 @@
   "why": "1 ten is the same as 10 ones.",
   "say": [
    "Break 1 ten into 10 ones.",
-   "4 tens and 3 ones"
+   "3 tens and 13 ones"
   ],
-  "answer": "4 tens and 3 ones · 3 tens and 13 ones · 1 tens and 33 ones. 2 tens and 23 ones works too.",
-  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["4 tens and 3 ones"]}]], "write": [{"k": "eq", "rows": ["4 tens and 3 ones"]}, {"k": "eq", "rows": ["4 tens and 3 ones"]}, {"k": "eq", "rows": ["4 tens and 3 ones"]}, {"k": "eq", "rows": ["4 tens and 3 ones", "3 tens and 13 ones", "1 tens and 33 ones"]}]}
+  "answer": "4 tens and 3 ones · 3 tens and 13 ones · 2 tens and 23 ones. 1 ten and 33 ones works too.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["4 tens and 3 ones"]}]], "write": [{"k": "eq", "rows": ["4 tens and 3 ones"]}, {"k": "eq", "rows": ["4 tens and 3 ones"]}, {"k": "eq", "rows": ["4 tens and 3 ones"]}, {"k": "eq", "rows": ["4 tens and 3 ones", "3 tens and 13 ones", "2 tens and 23 ones"]}]}
  }
 }

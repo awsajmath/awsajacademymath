@@ -208,7 +208,7 @@
   "say": [
    "Pick 2, 3 or 4 equal parts.",
    "Write 4 in each.",
-   "1/2 of 8 = 4"
+   "1/3 of 12 = 4"
   ],
   "answer": "1/2 of 8 = 4 · 1/3 of 12 = 4 · 1/4 of 16 = 4. More equal parts make a greater whole.",
   "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["1/? of ? = 4"]}]], "write": [{"k": "eq", "rows": ["1/? of ? = 4"]}, {"k": "eq", "rows": ["1/? of ? = 4"]}, {"k": "eq", "rows": ["1/? of ? = 4"]}, {"k": "eq", "rows": ["1/2 of 8 = 4", "1/3 of 12 = 4", "1/4 of 16 = 4"]}]}

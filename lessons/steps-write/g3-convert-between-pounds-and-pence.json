@@ -179,8 +179,8 @@
    "is the same as 100 dh.",
    "3 notes and 250 dh"
   ],
-  "answer": "3 notes and 250 dh · 5 notes and 50 dh · 1 notes and 450 dh. Also 4 and 150 dh, or 2 and 350 dh.",
-  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["? notes and ? dh"]}]], "write": [{"k": "eq", "rows": ["? notes and ? dh"]}, {"k": "eq", "rows": ["3 notes and ? dh"]}, {"k": "eq", "rows": ["3 notes and 250 dh"]}, {"k": "eq", "rows": ["3 notes and 250 dh", "5 notes and 50 dh", "1 notes and 450 dh"]}]}
+  "answer": "3 notes and 250 dh · 5 notes and 50 dh · 4 notes and 150 dh. Also 2 and 350 dh, or 1 and 450 dh.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["? notes and ? dh"]}]], "write": [{"k": "eq", "rows": ["? notes and ? dh"]}, {"k": "eq", "rows": ["3 notes and ? dh"]}, {"k": "eq", "rows": ["3 notes and 250 dh"]}, {"k": "eq", "rows": ["3 notes and 250 dh", "5 notes and 50 dh", "4 notes and 150 dh"]}]}
  },
  "exit-0": {
   "goal": "We find: QR 7 and 45 dh in dirhams.",
