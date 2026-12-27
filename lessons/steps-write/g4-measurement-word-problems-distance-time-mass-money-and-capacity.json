@@ -337,8 +337,8 @@
   "say": [
    "Add the 2 prices.",
    "Then find the change.",
-   "QR 20 − QR",
-   "7.50 − QR 8.00 = QR 4.50"
+   "QR 20 − QR 7.50",
+   "− QR 8.00 = QR 4.50"
   ],
   "answer": "QR 20 − QR 7.50 − QR 8.00 = QR 4.50 · QR 20 − QR 7.50 − QR 9.50 = QR 3 · QR 20 − QR 8.00 − QR 9.50 = QR 2.50. These are the only 3 ways. The pen costs too little.",
   "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["QR 20 − QR ? − QR ? = QR ?"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["QR 20 − QR ? − QR ? = QR ?"]}], [{"k": "own"}, {"k": "eq", "rows": ["QR 20 − QR 7.50 − QR 8.00 = QR ?"]}], {"k": "own"}, [{"k": "own"}, {"k": "eq", "rows": ["QR 20 − QR 7.50 − QR 8.00 = QR 4.50", "QR 20 − QR 7.50 − QR 9.50 = QR 3", "QR 20 − QR 8.00 − QR 9.50 = QR 2.50"]}]]}

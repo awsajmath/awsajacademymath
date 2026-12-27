@@ -468,7 +468,8 @@
    "Use 8 counters.",
    "Put some in each part.",
    "5 is a part.",
-   "3 is a part."
+   "3 is a part.",
+   "8 is the whole."
   ],
   "answer": "5 is a part. 3 is a part. 8 is the whole. Check: the 2 parts make 8. 0 and 8 also works.",
   "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["? is a part. ? is a part. 8 is the whole."]}]]], "write": [[{"k": "own", "marks": [["ring", 267.2, 2.7, 106.5, 106.5]]}, {"k": "eq", "rows": ["? is a part. ? is a part. 8 is the whole."]}], [{"k": "own", "marks": [["paint", "M138 172a14 14 0 1 0 28 0a14 14 0 1 0 -28 0z", "r"], ["paint", "M194 172a14 14 0 1 0 28 0a14 14 0 1 0 -28 0z", "r"], ["paint", "M166 200a14 14 0 1 0 28 0a14 14 0 1 0 -28 0z", "r"], ["paint", "M138 228a14 14 0 1 0 28 0a14 14 0 1 0 -28 0z", "r"], ["paint", "M194 228a14 14 0 1 0 28 0a14 14 0 1 0 -28 0z", "r"]]}, {"k": "eq", "rows": ["5 is a part. ? is a part. 8 is the whole."]}], [{"k": "own", "marks": [["paint", "M138 172a14 14 0 1 0 28 0a14 14 0 1 0 -28 0z", "r"], ["paint", "M194 172a14 14 0 1 0 28 0a14 14 0 1 0 -28 0z", "r"], ["paint", "M166 200a14 14 0 1 0 28 0a14 14 0 1 0 -28 0z", "r"], ["paint", "M138 228a14 14 0 1 0 28 0a14 14 0 1 0 -28 0z", "r"], ["paint", "M194 228a14 14 0 1 0 28 0a14 14 0 1 0 -28 0z", "r"], ["paint", "M418 220a14 14 0 1 0 28 0a14 14 0 1 0 -28 0z", "b"], ["paint", "M474 220a14 14 0 1 0 28 0a14 14 0 1 0 -28 0z", "b"], ["paint", "M446 174a14 14 0 1 0 28 0a14 14 0 1 0 -28 0z", "b"], ["t", 432, 220, "6", "k", 21], ["t", 488, 220, "7", "k", 21], ["t", 460, 174, "8", "k", 21]]}, {"k": "eq", "rows": ["5 is a part. ? is a part. 8 is the whole."]}], [{"k": "own", "marks": [["paint", "M138 172a14 14 0 1 0 28 0a14 14 0 1 0 -28 0z", "r"], ["paint", "M194 172a14 14 0 1 0 28 0a14 14 0 1 0 -28 0z", "r"], ["paint", "M166 200a14 14 0 1 0 28 0a14 14 0 1 0 -28 0z", "r"], ["paint", "M138 228a14 14 0 1 0 28 0a14 14 0 1 0 -28 0z", "r"], ["paint", "M194 228a14 14 0 1 0 28 0a14 14 0 1 0 -28 0z", "r"], ["paint", "M418 220a14 14 0 1 0 28 0a14 14 0 1 0 -28 0z", "b"], ["paint", "M474 220a14 14 0 1 0 28 0a14 14 0 1 0 -28 0z", "b"], ["paint", "M446 174a14 14 0 1 0 28 0a14 14 0 1 0 -28 0z", "b"]]}, {"k": "eq", "rows": ["5 is a part. 3 is a part. 8 is the whole."]}]]}
@@ -486,7 +487,8 @@
   "say": [
    "Find 2 cards that make another card.",
    "3 is a part.",
-   "4 is a part."
+   "4 is a part.",
+   "The whole is 7."
   ],
   "answer": "3 is a part. 4 is a part. The whole is 7 · 3 is a part. 5 is a part. The whole is 8. You can turn the 2 parts around.",
   "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["3 is a part. 4 is a part. The whole is ?."]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["3 is a part. 4 is a part. The whole is ?."]}], {"k": "own"}, {"k": "own"}, [{"k": "own"}, {"k": "eq", "rows": ["3 is a part. 4 is a part. The whole is 7.", "3 is a part. 5 is a part. The whole is 8."]}]]}

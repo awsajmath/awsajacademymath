@@ -106,7 +106,8 @@
     "20 − 15.50 = 4.50. That is less than QR 5.",
     "So Omar can buy the book and the cap."
    ],
-   "why": "The change is less than QR 5 when Omar spends more than QR 15."
+   "why": "The change is less than QR 5 when Omar spends more than QR 15.",
+   "echo": "QR 20 − QR [7.50] / − QR [8.00] = QR [4.50]"
   }
  },
  "g4-mental-strategies": {
@@ -1288,7 +1289,8 @@
     "So 5,240 = 4,000 + 1,200 + 40."
    ],
    "why": "The parts change, but the total stays the same.",
-   "one_line": true
+   "one_line": true,
+   "echo": "5,240 = [4,000] + [1,200] + [40]"
   },
   "e": {
    "mode": "swap",
@@ -1460,7 +1462,8 @@
     "Hexagon: 24 ÷ 6 = 4 cm.",
     "So the sides are 6 cm and 4 cm."
    ],
-   "why": "Perimeter is 1 side × the number of sides."
+   "why": "Perimeter is 1 side × the number of sides.",
+   "echo": "Square: 4 × [6] cm = [24] cm / Hexagon: 6 × [4] cm = [24] cm"
   }
  },
  "g4-perimeter-of-rectangles": {
@@ -1858,7 +1861,8 @@
     "28 − 15 = 13 girls. 13 is less than 15.",
     "So both rows work."
    ],
-   "why": "Each row shows 1 class."
+   "why": "Each row shows 1 class.",
+   "echo": "4A: [12] boys, [16] girls / 4B: [15] boys, [13] girls"
   }
  },
  "g4-read-and-interpret-timetables": {
@@ -2980,7 +2984,8 @@
     "Exchange 1 ten: 11 − 9 = 2.",
     "So 62,541 − 21,329 = 41,212."
    ],
-   "why": "When there are not enough ones, we use 1 ten."
+   "why": "When there are not enough ones, we use 1 ten.",
+   "echo": "[62,541] − [21,329] = [41,212]"
   },
   "e": {
    "mode": "add",
@@ -3102,7 +3107,8 @@
     "Now there are 4 hundredths and 14 thousandths.",
     "So 2 tenths + 4 hundredths + 14 thousandths works."
    ],
-   "why": "The parts change, but the total stays the same."
+   "why": "The parts change, but the total stays the same.",
+   "echo": "254/1000 = [2/10] + [4/100] + [14/1000]"
   }
  },
  "g4-thousandths-on-a-place-value-chart": {
@@ -3130,7 +3136,8 @@
     "Put 0 in the hundredths and 1 in the thousandths.",
     "So the number is 0.201."
    ],
-   "why": "0 holds the empty place."
+   "why": "0 holds the empty place.",
+   "echo": "[0.201]"
   },
   "e": {
    "mode": "add",
@@ -3182,7 +3189,8 @@
     "That is 1 too many down. Go 1 up.",
     "So 5 right, 3 down, then 2 left, 1 up works."
    ],
-   "why": "2 moves can make 1 translation."
+   "why": "2 moves can make 1 translation.",
+   "echo": "[5 right, 3 down]. / Then [2 left, 1 up]."
   },
   "e": {
    "mode": "add",
@@ -3285,7 +3293,8 @@
     "Girls: 12 − 6 = 6 for dog.",
     "So the numbers are 8, 10, 6 and 6."
    ],
-   "why": "Every row and column must add to its total."
+   "why": "Every row and column must add to its total.",
+   "echo": "Boys: [8] cat, [10] dog / Girls: [6] cat, [6] dog"
   },
   "e": {
    "mode": "add",
@@ -3336,7 +3345,8 @@
     "Start at 2. Count on 3: 3, 4, 5.",
     "So it can turn from 2 to 5."
    ],
-   "why": "90° is 1 of 4 equal parts of 360°."
+   "why": "90° is 1 of 4 equal parts of 360°.",
+   "echo": "from [2] to [5]"
   },
   "e": {
    "mode": "add",

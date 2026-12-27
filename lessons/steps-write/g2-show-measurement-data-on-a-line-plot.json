@@ -297,7 +297,8 @@
    "Start with 5 inches.",
    "Then do 7 inches.",
    "There are 8 X,",
-   "with 2 more at 7"
+   "with 2 more at 7",
+   "than at 5."
   ],
   "answer": "There are 8 X, with 2 more at 7 than at 5. Count: 8 X in all. The other X can go anywhere.",
   "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own", "marks": [["path", "M197 146l26 26m0 -26l-26 26", "r"]]}, {"k": "own", "marks": [["path", "M197 146l26 26m0 -26l-26 26", "r"], ["path", "M417 146l26 26m0 -26l-26 26", "r"], ["path", "M417 104l26 26m0 -26l-26 26", "r"], ["path", "M417 62l26 26m0 -26l-26 26", "r"]]}, {"k": "own", "marks": [["path", "M197 146l26 26m0 -26l-26 26", "r"], ["path", "M417 146l26 26m0 -26l-26 26", "r"], ["path", "M417 104l26 26m0 -26l-26 26", "r"], ["path", "M417 62l26 26m0 -26l-26 26", "r"], ["t", 241.4, 157.3, "1", "k", 30], ["t", 465.1, 157.3, "2", "k", 30], ["t", 465.1, 116.5, "3", "k", 30], ["t", 465.1, 73.9, "4", "k", 30]]}, {"k": "own", "marks": [["path", "M197 146l26 26m0 -26l-26 26", "r"], ["path", "M307 146l26 26m0 -26l-26 26", "r"], ["path", "M307 104l26 26m0 -26l-26 26", "r"], ["path", "M417 146l26 26m0 -26l-26 26", "r"], ["path", "M417 104l26 26m0 -26l-26 26", "r"], ["path", "M417 62l26 26m0 -26l-26 26", "r"], ["path", "M527 146l26 26m0 -26l-26 26", "r"], ["path", "M527 104l26 26m0 -26l-26 26", "r"]]}, {"k": "own", "marks": [["path", "M197 146l26 26m0 -26l-26 26", "r"], ["path", "M307 146l26 26m0 -26l-26 26", "r"], ["path", "M307 104l26 26m0 -26l-26 26", "r"], ["path", "M417 146l26 26m0 -26l-26 26", "r"], ["path", "M417 104l26 26m0 -26l-26 26", "r"], ["path", "M417 62l26 26m0 -26l-26 26", "r"], ["path", "M527 146l26 26m0 -26l-26 26", "r"], ["path", "M527 104l26 26m0 -26l-26 26", "r"]]}]}

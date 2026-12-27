@@ -960,7 +960,8 @@
     "Take the card 2.",
     "So a fourth of 8 is 2."
    ],
-   "why": "4 equal plates make fourths."
+   "why": "4 equal plates make fourths.",
+   "echo": "A fourth of [8] is [2]."
   },
   "e": {
    "mode": "add",
@@ -1554,7 +1555,8 @@
     "So the total is 9 both times."
    ],
    "why": "A new way to sort does not change the total.",
-   "note": "Slide 23 asks for the mistake, so it stays."
+   "note": "Slide 23 asks for the mistake, so it stays.",
+   "echo": "Group 1: [5] / Group 2: [4] / Total: [9]"
   }
  },
  "k-sort-objects": {

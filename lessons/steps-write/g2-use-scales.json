@@ -234,8 +234,8 @@
   "why": "The same place has a new value when the end changes.",
   "say": [
    "First find what each interval is worth.",
-   "0 to 100:",
-   "the arrow points to 75"
+   "0 to 200:",
+   "the arrow points to 150"
   ],
   "answer": "0 to 100: the arrow points to 75 · 0 to 200: the arrow points to 150 · 0 to 40: the arrow points to 30. Check: end ÷ 4 is 1 interval. The arrow is at 3.",
   "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["0 to ?: the arrow points to ?"]}]]], "write": [[{"k": "own", "marks": [["t", 124.3, 60.4, "1", "k", 30], ["t", 254.4, 60.4, "2", "k", 30], ["t", 384.5, 60.4, "3", "k", 30], ["t", 514.7, 60.4, "4", "k", 30]]}, {"k": "eq", "rows": ["0 to ?: the arrow points to ?"]}], [{"k": "own", "marks": [["t", 580.0, 138, 200, "b", 28]]}, {"k": "eq", "rows": ["0 to 200: the arrow points to ?"]}], [{"k": "own", "marks": [["t", 580.0, 138, 200, "b", 28], ["t", 450.0, 138, 150, "r", 28], ["t", 189.9, 138.5, "50", "k", 30], ["t", 319.6, 138.5, "100", "k", 30]]}, {"k": "eq", "rows": ["0 to 200: the arrow points to ?"]}], [{"k": "own", "marks": [["t", 580.0, 138, 200, "b", 28], ["t", 450.0, 138, 150, "r", 28]]}, {"k": "eq", "rows": ["0 to 100: the arrow points to 75", "0 to 200: the arrow points to 150", "0 to 40: the arrow points to 30"]}]]}

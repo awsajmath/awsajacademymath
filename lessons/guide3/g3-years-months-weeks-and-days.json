@@ -177,7 +177,7 @@
    "say": "3 weeks is 21 days. 21 + 3 = 24.",
    "ask": "How many days are in 2 weeks?",
    "look_for": {
-    "right": "3 weeks and 3 days · 2 weeks and 10 days · 1 weeks and 17 days. Also 0 weeks and 24 days.",
+    "right": "3 weeks and 3 days · 2 weeks and 10 days · 0 weeks and 24 days. Also 1 week and 17 days.",
     "mistake": "Uses 10 days in 1 week."
    }
   },
@@ -186,7 +186,7 @@
    "say": "Let's check your answers.",
    "ask": "How many leap jumps from 2020 to 2032?",
    "look_for": {
-    "right": "1: 35 · 2: 31; 30 · 3: False, 4 weeks = 28 days · 4: 14, 28, 42 · 5: Yes, 2032 − 2020 = 12 and 12 ÷ 4 = 3 · 6: 3 weeks and 3 days · 2 weeks and 10 days · 1 weeks and 17 days. Also 0 weeks and 24 days.",
+    "right": "1: 35 · 2: 31; 30 · 3: False, 4 weeks = 28 days · 4: 14, 28, 42 · 5: Yes, 2032 − 2020 = 12 and 12 ÷ 4 = 3 · 6: 3 weeks and 3 days · 2 weeks and 10 days · 0 weeks and 24 days. Also 1 week and 17 days.",
     "mistake": "Writes 31 days for June: does not check the list."
    }
   },

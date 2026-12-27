@@ -159,7 +159,7 @@
    "say": "A rod is 1 ten. A cube is 1 one.",
    "ask": "How many rods? How many cubes?",
    "look_for": {
-    "right": "3 tens 2 ones = 32 · 1 tens 4 ones = 14 · 4 tens 1 ones = 41. 23, 50 and 5 also work. Check: 5 pieces.",
+    "right": "3 tens 2 ones = 32 · 2 tens 3 ones = 23 · 5 tens 0 ones = 50. 14, 41 and 5 also work. Check: 5 pieces.",
     "mistake": "Counts each rod as 1 and writes 5."
    }
   },
@@ -168,7 +168,7 @@
    "say": "Mark your own work with a colored pen.",
    "ask": "How many tens are in 34?",
    "look_for": {
-    "right": "1: 7 tens 2 ones · 72 · 2: 3 tens 4 ones · 34 · 3: 5 tens 6 ones · 56 · 4: 3 tens 2 ones = 32 · 1 tens 4 ones = 14 · 4 tens 1 ones = 41. 23, 50 and 5 also work. Check: 5 pieces.",
+    "right": "1: 7 tens 2 ones · 72 · 2: 3 tens 4 ones · 34 · 3: 5 tens 6 ones · 56 · 4: 3 tens 2 ones = 32 · 2 tens 3 ones = 23 · 5 tens 0 ones = 50. 14, 41 and 5 also work. Check: 5 pieces.",
     "mistake": "Writes 65 for 56, swapping."
    }
   },

@@ -212,7 +212,7 @@
   "say": [
    "Look for 2 ones digits",
    "that make 10.",
-   "10 + 20 + 30 = 60"
+   "14 + 16 + 30 = 60"
   ],
   "answer": "10 + 20 + 30 = 60 · 14 + 16 + 30 = 60 · 16 + 20 + 24 = 60. The order can change.",
   "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["10 + ? + ? = 60"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["10 + ? + ? = 60"]}], [{"k": "own"}, {"k": "eq", "rows": ["10 + ? + 30 = 60"]}], [{"k": "own"}, {"k": "eq", "rows": ["10 + ? + 30 = 60"]}], [{"k": "own"}, {"k": "eq", "rows": ["10 + 20 + 30 = 60", "14 + 16 + 30 = 60", "16 + 20 + 24 = 60"]}]]}
