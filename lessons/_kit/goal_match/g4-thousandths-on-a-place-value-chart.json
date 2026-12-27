@@ -1,0 +1,591 @@
+{
+ "id": "G4_Thousandths_on_a_place_value_chart",
+ "module": "g4_thousandths_on_a_place_value_chart",
+ "gap": "The goal is to show and read numbers on a chart. The Exit asked to break apart in 2 ways, and no I Do showed how to draw a number.",
+ "swap": [
+  [
+   "youdo-3",
+   "youdo-8"
+  ]
+ ],
+ "new": {
+  "ido-1": {
+   "item": "dict(prompt=\"Draw counters to show 1.203.\", svg=pvd([\"\", \"\", \"\", \"\"], mode=\"blank\", cw=100), work=\"\", a=\"1 counter of 1, 2 counters of 0.1, 0 counters of 0.01, 3 counters of 0.001\", notes=\"Read the digits from the left: 1 one, 2 tenths, 0 hundredths, 3 thousandths. The hundredths column stays empty.\")",
+   "g": {
+    "intro": "In this problem we show a number on the chart.",
+    "teach": "Each digit tells how many counters go in its column. 0 hundredths: the column stays empty.",
+    "how": [
+     "1 one: draw 1 counter in the ones.",
+     "2 tenths: draw 2 counters.",
+     "0 hundredths: draw nothing.",
+     "3 thousandths: draw 3 counters."
+    ],
+    "say": "1.203 has [1] one, / [2] tenths, / [0] hundredths, / [3] *thousandths*. | The hundredths column / is [empty].",
+    "tier": "Smaller: show 1.2 first. Then add 3 thousandths.",
+    "watch": "Drawing 3 counters in the hundredths. Response: “Which column is the 3 in?”",
+    "concrete": [
+     "Take counters: 1, 0.1 and 0.001.",
+     "Put 1 one, 2 tenths and 3 thousandths on the chart.",
+     "Leave the hundredths empty."
+    ],
+    "visual": [
+     "Write 1, 2, 0, 3 under the columns.",
+     "Draw that many counters in each column."
+    ],
+    "words": "What does each digit tell us? What does the 0 tell us?",
+    "best": [
+     {
+      "k": "pvchart",
+      "cols": [
+       "O",
+       "t",
+       "h",
+       "th"
+      ],
+      "digits": "1.203"
+     },
+     {
+      "k": "numberline",
+      "from": "1.2",
+      "to": "1.21",
+      "step": 0.001,
+      "decimals": 3,
+      "labels": "ends",
+      "marks": [
+       "1.203"
+      ]
+     },
+     {
+      "k": "arrowcards",
+      "n": 1.203,
+      "split": true
+     }
+    ]
+   },
+   "g3": {
+    "say": "Each digit tells how many counters.",
+    "ask": "What do I draw in the hundredths column?",
+    "right": "1 one, 2 tenths, 0 hundredths, 3 thousandths",
+    "mistake": "Draws 3 in the hundredths: forgets that the 0 has a column."
+   },
+   "steps": {
+    "goal": "We show: 1.203 with counters.",
+    "steps": [
+     "The ones digit is 1. Draw 1 counter in the ones.",
+     "The tenths digit is 2. Draw 2 counters of 0.1.",
+     "The hundredths digit is 0. This column stays empty.",
+     "So draw 3 counters of 0.001 in the thousandths. The chart shows 1.203."
+    ],
+    "why": "Each digit tells how many counters go in its column.",
+    "say": [
+     "1 one, 2 tenths.",
+     "0 hundredths: empty.",
+     "3 thousandths."
+    ],
+    "answer": "1 one, 2 tenths, 0 hundredths and 3 thousandths.",
+    "keep": [
+     [
+      {
+       "k": "pv",
+       "cols": "O . t h th",
+       "rows": [
+        "1.203"
+       ],
+       "hl": [
+        "O"
+       ]
+      },
+      {
+       "k": "pv",
+       "cols": "O . t h th",
+       "cnt": [
+        {
+         "O": 1
+        }
+       ],
+       "hl": [
+        "O"
+       ]
+      }
+     ],
+     [
+      {
+       "k": "pv",
+       "cols": "O . t h th",
+       "rows": [
+        "1.203"
+       ],
+       "hl": [
+        "t"
+       ]
+      },
+      {
+       "k": "pv",
+       "cols": "O . t h th",
+       "cnt": [
+        {
+         "O": 1,
+         "t": 2
+        }
+       ],
+       "hl": [
+        "t"
+       ]
+      }
+     ],
+     [
+      {
+       "k": "pv",
+       "cols": "O . t h th",
+       "rows": [
+        "1.203"
+       ],
+       "hl": [
+        "h"
+       ]
+      },
+      {
+       "k": "pv",
+       "cols": "O . t h th",
+       "cnt": [
+        {
+         "O": 1,
+         "t": 2
+        }
+       ],
+       "hl": [
+        "h"
+       ]
+      }
+     ],
+     [
+      {
+       "k": "pv",
+       "cols": "O . t h th",
+       "rows": [
+        "1.203"
+       ],
+       "hl": [
+        "th"
+       ]
+      },
+      {
+       "k": "pv",
+       "cols": "O . t h th",
+       "cnt": [
+        {
+         "O": 1,
+         "t": 2,
+         "th": 3
+        }
+       ],
+       "hl": [
+        "th"
+       ]
+      }
+     ]
+    ],
+    "pic": {
+     "first": true,
+     "see": []
+    }
+   },
+   "materials": "decimal place value counters: 1 one, 2 tenths, 3 thousandths",
+   "draw": [
+    [
+     "paint",
+     "M35,81 a18,18 0 1,0 36,0 a18,18 0 1,0 -36,0 Z",
+     "y"
+    ],
+    [
+     "t",
+     53,
+     81,
+     "1",
+     "r",
+     15
+    ],
+    [
+     "paint",
+     "M113,81 a18,18 0 1,0 36,0 a18,18 0 1,0 -36,0 Z",
+     "y"
+    ],
+    [
+     "t",
+     131,
+     81,
+     "0.1",
+     "r",
+     15
+    ],
+    [
+     "paint",
+     "M157,81 a18,18 0 1,0 36,0 a18,18 0 1,0 -36,0 Z",
+     "y"
+    ],
+    [
+     "t",
+     175,
+     81,
+     "0.1",
+     "r",
+     15
+    ],
+    [
+     "paint",
+     "M313,61 a18,18 0 1,0 36,0 a18,18 0 1,0 -36,0 Z",
+     "y"
+    ],
+    [
+     "t",
+     331,
+     61,
+     "0.001",
+     "r",
+     13
+    ],
+    [
+     "paint",
+     "M357,61 a18,18 0 1,0 36,0 a18,18 0 1,0 -36,0 Z",
+     "y"
+    ],
+    [
+     "t",
+     375,
+     61,
+     "0.001",
+     "r",
+     13
+    ],
+    [
+     "paint",
+     "M335,101 a18,18 0 1,0 36,0 a18,18 0 1,0 -36,0 Z",
+     "y"
+    ],
+    [
+     "t",
+     353,
+     101,
+     "0.001",
+     "r",
+     13
+    ]
+   ]
+  },
+  "exit-1": {
+   "item": "dict(wide=True, prompt=\"Draw counters to show 1.324.\", svg=pvd([\"\", \"\", \"\", \"\"], mode=\"blank\", cw=100), work=\"\", a=\"1 counter of 1, 3 counters of 0.1, 2 counters of 0.01, 4 counters of 0.001\")",
+   "g": {
+    "intro": "In this problem we show a number on the chart.",
+    "teach": "Each digit tells how many counters go in its column: 1, 3, 2, 4.",
+    "how": [
+     "1 one: draw 1 counter.",
+     "3 tenths: draw 3. 2 hundredths: draw 2.",
+     "4 thousandths: draw 4."
+    ],
+    "say": "1.324 has [1] one, / [3] tenths, / [2] hundredths, / [4] *thousandths*.",
+    "tier": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+    "watch": "Drawing 324 as 3 ones, 2 tenths, 4 hundredths. Note it; reteach the point after the ones.",
+    "concrete": [
+     "Take counters: 1, 0.1, 0.01 and 0.001.",
+     "Put 1, 3, 2 and 4 of them on the chart."
+    ],
+    "visual": [
+     "Write 1, 3, 2, 4 under the columns.",
+     "Draw that many counters in each column."
+    ],
+    "words": "Which column is each digit in?",
+    "best": [
+     {
+      "k": "pvchart",
+      "cols": [
+       "O",
+       "t",
+       "h",
+       "th"
+      ],
+      "digits": "1.324"
+     },
+     {
+      "k": "numberline",
+      "from": "1.32",
+      "to": "1.33",
+      "step": 0.001,
+      "decimals": 3,
+      "labels": "ends",
+      "marks": [
+       "1.324"
+      ]
+     },
+     {
+      "k": "arrowcards",
+      "n": 1.324,
+      "split": true
+     }
+    ]
+   },
+   "g3": {
+    "say": "Work alone and show me what you learned today.",
+    "ask": "What is 6 tenths and 3 thousandths? How many counters go in each column?",
+    "right": "1: 0.603 · 2: 1 one, 3 tenths, 2 hundredths, 4 thousandths",
+    "mistake": "Writes 0.63: leaves out the 0 hundredths."
+   },
+   "steps": {
+    "goal": "We show: 1.324 with counters.",
+    "steps": [
+     "The ones digit is 1. Draw 1 counter in the ones.",
+     "The tenths digit is 3. Draw 3 counters of 0.1.",
+     "The hundredths digit is 2. Draw 2 counters of 0.01.",
+     "So draw 4 counters of 0.001 in the thousandths. The chart shows 1.324."
+    ],
+    "why": "Each digit tells how many counters go in its column.",
+    "say": [
+     "1 one, 3 tenths.",
+     "2 hundredths, 4 thousandths."
+    ],
+    "answer": "1 one, 3 tenths, 2 hundredths and 4 thousandths.",
+    "keep": [
+     [
+      {
+       "k": "pv",
+       "cols": "O . t h th",
+       "rows": [
+        "1.324"
+       ],
+       "hl": [
+        "O"
+       ]
+      },
+      {
+       "k": "pv",
+       "cols": "O . t h th",
+       "cnt": [
+        {
+         "O": 1
+        }
+       ],
+       "hl": [
+        "O"
+       ]
+      }
+     ],
+     [
+      {
+       "k": "pv",
+       "cols": "O . t h th",
+       "rows": [
+        "1.324"
+       ],
+       "hl": [
+        "t"
+       ]
+      },
+      {
+       "k": "pv",
+       "cols": "O . t h th",
+       "cnt": [
+        {
+         "O": 1,
+         "t": 3
+        }
+       ],
+       "hl": [
+        "t"
+       ]
+      }
+     ],
+     [
+      {
+       "k": "pv",
+       "cols": "O . t h th",
+       "rows": [
+        "1.324"
+       ],
+       "hl": [
+        "h"
+       ]
+      },
+      {
+       "k": "pv",
+       "cols": "O . t h th",
+       "cnt": [
+        {
+         "O": 1,
+         "t": 3,
+         "h": 2
+        }
+       ],
+       "hl": [
+        "h"
+       ]
+      }
+     ],
+     [
+      {
+       "k": "pv",
+       "cols": "O . t h th",
+       "rows": [
+        "1.324"
+       ],
+       "hl": [
+        "th"
+       ]
+      },
+      {
+       "k": "pv",
+       "cols": "O . t h th",
+       "cnt": [
+        {
+         "O": 1,
+         "t": 3,
+         "h": 2,
+         "th": 4
+        }
+       ],
+       "hl": [
+        "th"
+       ]
+      }
+     ]
+    ],
+    "pic": {
+     "first": true,
+     "see": []
+    }
+   },
+   "line": "Shows each digit with counters: 1, 3, 2, 4.",
+   "materials": "decimal place value counters: 1 one, 3 tenths, 2 hundredths, 4 thousandths",
+   "draw": [
+    [
+     "paint",
+     "M35,81 a18,18 0 1,0 36,0 a18,18 0 1,0 -36,0 Z",
+     "y"
+    ],
+    [
+     "t",
+     53,
+     81,
+     "1",
+     "r",
+     15
+    ],
+    [
+     "paint",
+     "M113,61 a18,18 0 1,0 36,0 a18,18 0 1,0 -36,0 Z",
+     "y"
+    ],
+    [
+     "t",
+     131,
+     61,
+     "0.1",
+     "r",
+     15
+    ],
+    [
+     "paint",
+     "M157,61 a18,18 0 1,0 36,0 a18,18 0 1,0 -36,0 Z",
+     "y"
+    ],
+    [
+     "t",
+     175,
+     61,
+     "0.1",
+     "r",
+     15
+    ],
+    [
+     "paint",
+     "M135,101 a18,18 0 1,0 36,0 a18,18 0 1,0 -36,0 Z",
+     "y"
+    ],
+    [
+     "t",
+     153,
+     101,
+     "0.1",
+     "r",
+     15
+    ],
+    [
+     "paint",
+     "M213,81 a18,18 0 1,0 36,0 a18,18 0 1,0 -36,0 Z",
+     "y"
+    ],
+    [
+     "t",
+     231,
+     81,
+     "0.01",
+     "r",
+     13
+    ],
+    [
+     "paint",
+     "M257,81 a18,18 0 1,0 36,0 a18,18 0 1,0 -36,0 Z",
+     "y"
+    ],
+    [
+     "t",
+     275,
+     81,
+     "0.01",
+     "r",
+     13
+    ],
+    [
+     "paint",
+     "M313,61 a18,18 0 1,0 36,0 a18,18 0 1,0 -36,0 Z",
+     "y"
+    ],
+    [
+     "t",
+     331,
+     61,
+     "0.001",
+     "r",
+     13
+    ],
+    [
+     "paint",
+     "M357,61 a18,18 0 1,0 36,0 a18,18 0 1,0 -36,0 Z",
+     "y"
+    ],
+    [
+     "t",
+     375,
+     61,
+     "0.001",
+     "r",
+     13
+    ],
+    [
+     "paint",
+     "M313,101 a18,18 0 1,0 36,0 a18,18 0 1,0 -36,0 Z",
+     "y"
+    ],
+    [
+     "t",
+     331,
+     101,
+     "0.001",
+     "r",
+     13
+    ],
+    [
+     "paint",
+     "M357,101 a18,18 0 1,0 36,0 a18,18 0 1,0 -36,0 Z",
+     "y"
+    ],
+    [
+     "t",
+     375,
+     101,
+     "0.001",
+     "r",
+     13
+    ]
+   ]
+  }
+ }
+}

@@ -62,7 +62,7 @@
     "steps": [
      "A: count in 5s from 12 to the long hand: 5, 10, 15, 20.",
      "The short hand has gone past 11. It is 20 minutes past 11.",
-     "B: count in 5s from the long hand to 12: 5, 10.",
+     "B: from the long hand to 12 is 5, 10 minutes.",
      "The short hand is nearly at 2. So it is 10 minutes to 2."
     ],
     "why": "On the right side we say past. On the left side we say to and the next hour.",

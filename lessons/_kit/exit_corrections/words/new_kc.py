@@ -7,10 +7,10 @@ from k_3 import P, hop, spot, CARS
 D = {}
 T = lambda a, b: [str(i) for i in range(a, b + 1)]
 
-D['k-1-more-and-1-less'] = [Q('1 more than 18 is 19', '19', [
-    W('17', 'Went back', 'Stepped back from 18. That is 1 less.', 'More: go to the big numbers.', [
-        S('Find 18', track(T(16, 20), [2]), '“Finger on **18**.”'), S('Step on 1', track(T(16, 20), [3], [(2, 3, '1 more')]), '“**More**: we go this way.”'),
-        S('Check with counters', fr('r' * 10, 'r' * 8 + 'y'), '“18 and 1 more. It is **19**.”')], ('What is 1 more than 12?', '13', '11'), use=TRACK)], short='1 more than 18'),
+D['k-1-more-and-1-less'] = [Q('1 more than 19 is 20', '20', [
+    W('18', 'Went back', 'Stepped back from 19. That is 1 less.', 'More: go to the big numbers.', [
+        S('Find 19', track(T(16, 20), [3]), '“Finger on **19**.”'), S('Step on 1', track(T(16, 20), [4], [(3, 4, '1 more')]), '“**More**: we go this way.”'),
+        S('Check with counters', fr('r' * 10, 'r' * 9 + 'y'), '“19 and 1 more. It is **20**.”')], ('What is 1 more than 12?', '13', '11'), use=TRACK)], short='1 more than 19'),
     Q('1 less than 16 is 15', '15', [
     W('17', 'Went on', 'Stepped on from 16. That is 1 more.', 'Less: go to the small numbers.', [
         S('Find 16', track(T(14, 18), [2]), '“Finger on **16**.”'), S('Step back 1', track(T(14, 18), [1], [(2, 1, '1 less')]), '“**Less**: we go this way.”'),

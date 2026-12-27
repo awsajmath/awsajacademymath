@@ -1,0 +1,85 @@
+{
+ "id": "G5_Round_decimals",
+ "module": "g5_round_decimals",
+ "gap": "The Exit rounds a number that is exactly halfway (22.745). No I Do shows the halfway rule.",
+ "new": {
+  "ido-1": {
+   "item": "dict(OLD, prompt=\"Round 5.45 to the nearest tenth.\", svg=line(5.4, 5.5, 0.01, 5.45, w=760, fs=34), work=AN(fr(\"5.45 rounds to {B}\"), \"5.5\"), a=\"5.5\", notes=\"5.45 is between 5.4 and 5.5. 5.45 is exactly halfway. Halfway rounds up: 5.5.\")",
+   "g": {
+    "intro": "In this problem we round a number that is exactly halfway.",
+    "teach": "5.45 is exactly halfway between 5.4 and 5.5. Halfway rounds up: 5.5.",
+    "how": [
+     "Ends: 5.4 and 5.5.",
+     "Halfway: 5.45. That is our number.",
+     "Halfway rounds up: 5.5."
+    ],
+    "say": "The ends are 5.4 and 5.5. / 5.45 is *exactly halfway*. / Halfway rounds up. | 5.45 rounds / to [5.5].",
+    "tier": "Smaller: 2.5 to the nearest whole number first (3). Then 5.45.",
+    "watch": "Writing 5.4. Response: “5.45 is exactly halfway. Halfway rounds up.”",
+    "concrete": [
+     "Put a strip of masking tape on the floor from 5.4 to 5.5, with 10 equal steps.",
+     "Stand on 5.45. Count the steps to each end: 5 and 5.",
+     "It is halfway, so walk up to 5.5."
+    ],
+    "visual": [
+     "Number line 5.4 to 5.5, marks every 0.01.",
+     "Dashed line at 5.45. Our number is on it.",
+     "Draw an arrow up to 5.5."
+    ],
+    "words": "It is the same distance to both ends. Halfway rounds up.",
+    "best": [
+     {
+      "k": "numberline",
+      "from": 5.4,
+      "to": 5.5,
+      "step": 0.01,
+      "marks": [
+       5.45
+      ]
+     },
+     {
+      "k": "zoomline",
+      "n": "5.45",
+      "round": "0.1"
+     },
+     {
+      "k": "pvchart",
+      "cols": [
+       "T",
+       "O",
+       "t",
+       "h",
+       "th"
+      ],
+      "digits": "5.45"
+     }
+    ]
+   },
+   "g3": {
+    "say": "5.45 is exactly halfway. Halfway rounds up.",
+    "ask": "Which end does 5.45 go to?",
+    "right": "5.5",
+    "mistake": "Writes 5.4: rounds the halfway 5 down, not up."
+   },
+   "steps": {
+    "goal": "We find: 5.45 rounded to the nearest tenth.",
+    "steps": [
+     "Circle the tenths digit: 4.",
+     "Underline its neighbor: 5. The neighbor decides.",
+     "Look at 5. Is it 4 or less, or 5 or more? || 5 is 5 or more. Up the score.",
+     "4 tenths and 1 more is how many? || 5 tenths.",
+     "The digit to the right of the tenths becomes 0, so we leave it off.",
+     "So 5.45 rounds to 5.5."
+    ],
+    "why": "5.45 is exactly halfway between 5.4 and 5.5. Halfway rounds up.",
+    "say": [
+     "5 is 5 or more.",
+     "Up the score.",
+     "5.45 rounds to 5.5."
+    ],
+    "answer": "5.45 rounds to 5.5."
+   },
+   "materials": "masking tape, 1 cone"
+  }
+ }
+}

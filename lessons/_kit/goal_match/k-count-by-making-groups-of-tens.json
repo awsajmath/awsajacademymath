@@ -10,7 +10,7 @@
  ],
  "new": {
   "exit-0": {
-   "item": "dict(OLD, svg=_pf.tenblocks(\"star\", 28, s=40, gap=5, per_row=3), work=AN(frs(GT, TOT), \"2\", \"8\", \"28\"), a=\"2; 8; 28\")",
+   "item": "dict(OLD, svg=_pf.tenblocks(\"star\", 28, s=40, gap=5, per_row=2), work=AN(frs(\"{B} tens\", \"{B} ones\", TOT), \"2\", \"8\", \"28\"), a=\"2; 8; 28\")",
    "g": {
     "intro": "In this problem we circle groups of ten.",
     "teach": "2 groups of ten and 8 more: 28.",
@@ -75,7 +75,142 @@
      "10 ones make 1 ten.",
      "2 tens and 8 ones is 28."
     ],
-    "answer": "2 tens and 8 ones is 28 in all."
+    "answer": "2 tens and 8 ones is 28 in all.",
+    "keep": [
+     {
+      "k": "own",
+      "marks": [
+       [
+        "ring",
+        1,
+        1,
+        230,
+        95,
+        "r"
+       ]
+      ],
+      "crop": [
+       -4,
+       -4,
+       486,
+       220.0
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "ring",
+        1,
+        1,
+        230,
+        95,
+        "r"
+       ],
+       [
+        "ring",
+        247,
+        1,
+        230,
+        95,
+        "r"
+       ]
+      ],
+      "crop": [
+       -4,
+       -4,
+       486,
+       220.0
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "ring",
+        1,
+        1,
+        230,
+        95,
+        "r"
+       ],
+       [
+        "ring",
+        247,
+        1,
+        230,
+        95,
+        "r"
+       ],
+       [
+        "t",
+        320,
+        161.0,
+        "8 ones",
+        "b",
+        28
+       ]
+      ],
+      "crop": [
+       -4,
+       -4,
+       486,
+       220.0
+      ]
+     },
+     [
+      {
+       "k": "own",
+       "marks": [
+        [
+         "ring",
+         1,
+         1,
+         230,
+         95,
+         "r"
+        ],
+        [
+         "ring",
+         247,
+         1,
+         230,
+         95,
+         "r"
+        ],
+        [
+         "t",
+         320,
+         161.0,
+         "8 ones",
+         "b",
+         28
+        ]
+       ],
+       "crop": [
+        -4,
+        -4,
+        486,
+        220.0
+       ],
+       "h": 190
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "eq",
+         "2 tens and 8 ones is {b:28}",
+         32
+        ]
+       ]
+      }
+     ]
+    ],
+    "pic": {
+     "first": true,
+     "see": []
+    }
    },
    "line": "Circles 2 tens, counts 8 ones: 28.",
    "materials": "28 cubes",

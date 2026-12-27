@@ -1,0 +1,219 @@
+{
+ "id": "G4_Points_lines_line_segments_and_rays",
+ "module": "g4_points_lines_segments_rays",
+ "gap": "The goal is to draw and name. The Exit did not ask for a name with letters.",
+ "new": {
+  "exit-0": {
+   "item": "dict(prompt=\"Circle the name. Write the letters.\", svg=figure(\"ray\", a=(255, 70), b=(75, 70), labs=(\"T\", \"M\")), work=NAMES() + AN(frame(BOX), \"TM\"), a=\"ray TM\")",
+   "g": {
+    "intro": "In this problem we name a figure.",
+    "teach": "1 endpoint and 1 arrow: a ray. The endpoint letter comes first: ray TM.",
+    "how": [
+     "Look at the ends: 1 endpoint and 1 arrow. It is a ray.",
+     "The endpoint is T. Write T first.",
+     "It goes through M: TM."
+    ],
+    "say": "1 endpoint, 1 arrow: / it is a [ray]. | The *endpoint* comes first. / It is ray [TM].",
+    "tier": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+    "watch": "Writing MT (reads left to right). Note it: the name starts at the endpoint.",
+    "concrete": [
+     "Put a sticky dot T on the desk and a dot M to the left of it.",
+     "Lay string from T through M and off the edge: it goes on."
+    ],
+    "visual": [
+     "Ring the endpoint T.",
+     "Ring the arrow past M.",
+     "Write T, then M."
+    ],
+    "words": "Look at the ends. Then start the name at the endpoint.",
+    "best": [
+     {
+      "k": "coordgrid",
+      "xmax": 6,
+      "ymax": 2,
+      "points": [
+       [
+        1,
+        1,
+        "M"
+       ],
+       [
+        5,
+        1,
+        "T"
+       ]
+      ]
+     },
+     {
+      "k": "sorter",
+      "items": [
+       "T",
+       "M"
+      ],
+      "groups": [
+       "stops (dot)",
+       "goes on (arrow)"
+      ],
+      "answers": [
+       0,
+       1
+      ],
+      "work": {
+       "do": "boxes",
+       "items": [
+        [
+         "word T",
+         0,
+         "The T end has a dot"
+        ],
+        [
+         "word M",
+         1,
+         "The M end has an arrow"
+        ]
+       ],
+       "boxes": [
+        "stops (dot)",
+        "goes on (arrow)"
+       ],
+       "ask": "Look at [each end]. A dot means it stops. An arrow means it goes on.",
+       "fin": "It starts at T and goes on past M. It is [ray TM].",
+       "why": "Say the endpoint first: T. Then say M.",
+       "echo": "This is ray <b>TM</b>.",
+       "eq": [
+        "The ray:",
+        "ray TM"
+       ],
+       "hot": 1,
+       "ans": "TM"
+      }
+     },
+     {
+      "k": "ruler",
+      "unit": "cm",
+      "length": 10,
+      "start": 0,
+      "end": 6,
+      "object": "stick",
+      "job": {
+       "kd": "ray",
+       "ask": "full",
+       "p": [
+        "T",
+        "M"
+       ],
+       "t": "line"
+      }
+     }
+    ]
+   },
+   "g3": {
+    "say": "Work alone and show me what you learned today.",
+    "ask": "Which letter comes first in the name?",
+    "right": "1: ray TM · 2: A straight segment from R to S, no arrows",
+    "mistake": "Writes MT: does not start at the endpoint."
+   },
+   "steps": {
+    "goal": "We find: the name of the figure.",
+    "boxes": [
+     "TM"
+    ],
+    "steps": [
+     "Look at the ends. There is 1 endpoint and 1 arrow.",
+     "1 endpoint and 1 arrow is a ray. Circle ray.",
+     "The ray starts at T. T comes first.",
+     "So write T, then M. It is ray TM."
+    ],
+    "why": "The name of a ray starts with its endpoint.",
+    "say": [
+     "1 endpoint and 1 arrow.",
+     "It is a ray.",
+     "The endpoint T comes first."
+    ],
+    "answer": "It is ray TM.",
+    "keep": [
+     {
+      "k": "own",
+      "marks": [
+       [
+        "ring",
+        239,
+        54,
+        32,
+        32,
+        "r"
+       ],
+       [
+        "ring",
+        22,
+        54,
+        36,
+        32,
+        "r"
+       ]
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "t",
+        150,
+        108,
+        "ray",
+        "r",
+        32
+       ]
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "ring",
+        233,
+        32,
+        44,
+        58,
+        "r"
+       ],
+       [
+        "t",
+        150,
+        108,
+        "ray T",
+        "r",
+        32
+       ]
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "t",
+        150,
+        108,
+        "ray TM",
+        "r",
+        32
+       ]
+      ]
+     }
+    ],
+    "pic": {
+     "first": true,
+     "see": []
+    }
+   },
+   "line": "Names a ray from its endpoint.",
+   "pick": [
+    2
+   ],
+   "show": [
+    "TM"
+   ],
+   "materials": "2 sticky dots, string"
+  }
+ }
+}

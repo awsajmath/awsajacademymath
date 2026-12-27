@@ -1,0 +1,256 @@
+{
+ "id": "G5_Reflections",
+ "module": "g5_reflections",
+ "gap": "The goal is to reflect points and shapes in the x-axis and the y-axis. The Exit asks only a shape in the x-axis.",
+ "new": {
+  "exit-0": {
+   "item": "dict(prompt=\"Reflect the triangle in the x-axis. Draw it. Then reflect P in the y-axis.\", svg=big_pic(qgrid(n=4, cell=44, fs=22, shapes=[([(1, 1), (3, 1), (1, 4)], BLU_F)], pts=[(-4, -2, \"P\")]), 5), work=AN(fr(\"P: ({B}, {B})\"), \"4\", \"−2\"), a=\"Triangle (1, −1), (3, −1), (1, −4). P moves to (4, −2).\")",
+   "g": {
+    "intro": "In this problem we reflect a triangle and a point.",
+    "teach": "In the x-axis, the triangle flips down: y changes sign. In the y-axis, P flips across: x changes sign.",
+    "how": [
+     "Triangle: the mirror is the x-axis. Flip each vertex down.",
+     "(1, 1) → (1, −1). (3, 1) → (3, −1). (1, 4) → (1, −4).",
+     "P: the mirror is the y-axis. 4 left goes to 4 right.",
+     "Write (4, −2)."
+    ],
+    "say": "In the x-axis, / *y changes sign*. | In the y-axis, / *x changes sign*. / P goes to [(4, −2)].",
+    "tier": "Reflect 1 vertex, (1, 1), first. Then the other 2.",
+    "watch": "Writing (−4, 2) for P. Response: “Which line is the mirror now? Go straight across it.”",
+    "concrete": [
+     "Put a pencil on the x-axis of a printed grid. Fold or use a small mirror.",
+     "Mark the 3 new vertices below. Join them.",
+     "Move the pencil to the y-axis. Count 4 squares past it for P."
+    ],
+    "visual": [
+     "Draw an arrow down from each vertex, the same distance past the x-axis.",
+     "Draw an arrow from P straight across the y-axis.",
+     "Join the 3 new vertices."
+    ],
+    "words": "Which line is the mirror? Same distance, on the other side.",
+    "best": [
+     {
+      "k": "quadgrid",
+      "pts": [
+       [
+        1,
+        1,
+        ""
+       ],
+       [
+        3,
+        1,
+        ""
+       ],
+       [
+        1,
+        4,
+        ""
+       ]
+      ],
+      "mv": "flip",
+      "line": "x-axis",
+      "wd": "math"
+     },
+     {
+      "k": "quadgrid",
+      "pts": [
+       [
+        -4,
+        -2,
+        "P"
+       ]
+      ],
+      "mv": "flip",
+      "line": "y-axis",
+      "wd": "math"
+     },
+     {
+      "k": "grid",
+      "cols": 8,
+      "rows": 8
+     }
+    ]
+   },
+   "g3": {
+    "say": "Do the exit ticket on your own, then check how you feel.",
+    "ask": "Which line is the mirror for the triangle? Which line is the mirror for P?",
+    "right": "Triangle at (1, −1), (3, −1), (1, −4). P moves to (4, −2).",
+    "mistake": "Writes (−4, 2) for P: uses the x-axis as the mirror again."
+   },
+   "steps": {
+    "goal": "We draw: the triangle after it flips. We find: where P goes.",
+    "steps": [
+     "The mirror is the x-axis. (1, 1) and (3, 1) are 1 above. Mark them 1 below.",
+     "(1, 4) is 4 above. Mark it 4 below.",
+     "Join the 3 new vertices.",
+     "For P the mirror is the y-axis. P is 4 left of it. Count 4 right of it.",
+     "So P goes to (4, −2)."
+    ],
+    "why": "A reflection keeps the same distance from the mirror, on the other side.",
+    "say": [
+     "x-axis: flip down.",
+     "y-axis: flip across.",
+     "P goes to (4, −2)."
+    ],
+    "answer": "Triangle (1, −1), (3, −1), (1, −4). P goes to (4, −2).",
+    "keep": [
+     {
+      "k": "own",
+      "marks": [
+       [
+        "arrow",
+        250,
+        162,
+        250,
+        246,
+        "r"
+       ],
+       [
+        "arrow",
+        338,
+        162,
+        338,
+        246,
+        "r"
+       ],
+       [
+        "dot",
+        250,
+        250,
+        "b"
+       ],
+       [
+        "dot",
+        338,
+        250,
+        "b"
+       ]
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "arrow",
+        250,
+        30,
+        250,
+        378,
+        "r"
+       ],
+       [
+        "dot",
+        250,
+        250,
+        "b"
+       ],
+       [
+        "dot",
+        338,
+        250,
+        "b"
+       ],
+       [
+        "dot",
+        250,
+        382,
+        "b"
+       ]
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "path",
+        "M250,250 L338,250 L250,382 Z",
+        "b"
+       ]
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "path",
+        "M250,250 L338,250 L250,382 Z",
+        "b"
+       ],
+       [
+        "arrow",
+        30,
+        294,
+        378,
+        294,
+        "o"
+       ],
+       [
+        "dot",
+        382,
+        294,
+        "r"
+       ]
+      ]
+     },
+     [
+      {
+       "k": "own",
+       "marks": [
+        [
+         "path",
+         "M250,250 L338,250 L250,382 Z",
+         "b"
+        ],
+        [
+         "dot",
+         382,
+         294,
+         "r"
+        ]
+       ],
+       "h": 300
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "eq",
+         "P goes to {b:(4, −2)}",
+         34
+        ]
+       ]
+      }
+     ]
+    ],
+    "pic": {
+     "first": true,
+     "see": []
+    },
+    "boxes": [
+     "4",
+     "−2"
+    ]
+   },
+   "line": "Triangle flipped down. P flipped across to (4, −2).",
+   "materials": "1 printed grid, 1 small mirror or tracing paper",
+   "draw": [
+    [
+     "path",
+     "M250,250 L338,250 L250,382 Z",
+     "b"
+    ],
+    [
+     "dot",
+     382,
+     294,
+     "r"
+    ]
+   ],
+   "show": [
+    "−2",
+    ""
+   ]
+  }
+ }
+}

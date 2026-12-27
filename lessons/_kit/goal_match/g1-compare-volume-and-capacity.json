@@ -274,7 +274,10 @@
     "pic": {
      "first": true,
      "see": []
-    }
+    },
+    "boxes": [
+     ">"
+    ]
    },
    "line": "Compares the water (A > B) and the capacity (pot).",
    "materials": "2 same cups with water, 1 pot, 1 mug",

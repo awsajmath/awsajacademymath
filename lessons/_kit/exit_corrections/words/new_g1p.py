@@ -40,16 +40,16 @@ D['g1-measure-in-kilograms'] = [Q('The pointer is 1 mark after 12: 13 kg', '13 k
         S('Start at the number before', step13(j=[(12, 13, '+ 1')]), '“The pointer has passed **12**. Count on from 12.”'),
         S('Say the mass', step13(m=[(13, '13 kg', 'r')]), '“1 mark after 12 is 13. The mass is **13 kg**.”')], ('A mark for each kg. The pointer is 1 mark before 8. Mass?', '7 kg', '9 kg'), use='a scale, a number line')])]
 
-_r = 'Rice 60 kg, sugar 20 kg. How much heavier?'
+_r = 'Rice 60 kg, sugar 10 kg. How much heavier?'
 D['g1-four-operations-with-mass'] = [g1_3.D['g1-four-operations-with-mass'][0], Q('70 kg is 40 kg heavier than 30 kg', '40 kg', [
     W('100 kg', 'Added', 'Added: **70 + 30 = 100**. That is the total, not how much heavier.', 'How much heavier: find the gap.', [
         S('Compare the 2 bags', BS('70 kg', '30 kg', 'l'), '“The rice is heavier. How much **more** is it?”'),
         S('Draw 2 bars', BM([(7, '70 kg', 'b')], [(3, '30 kg', 'y'), (4, '?', 'd')], l=['rice', 'flour']), '“Point to the gap. That is how much heavier.”'),
-        S('Subtract', BM([(7, '70 kg', 'b')], [(3, '30 kg', 'y'), (4, '40 kg', 'r')], l=['rice', 'flour']), '“70 − 30 = 40. The rice is **40 kg** heavier.”')], (_r, '40 kg', '80 kg'), use='7 cubes and 3 cubes'),
+        S('Subtract', BM([(7, '70 kg', 'b')], [(3, '30 kg', 'y'), (4, '40 kg', 'r')], l=['rice', 'flour']), '“70 − 30 = 40. The rice is **40 kg** heavier.”')], (_r, '50 kg', '70 kg'), use='7 cubes and 3 cubes'),
     W('4 kg', 'Forgot the tens', 'Took away **7 − 3 = 4** and wrote 4. But it is 4 **tens**.', '7 tens − 3 tens is 4 tens.', [
         S('Make 70', B(70), '“70 is 7 **tens**.”'),
         S('Take away 30', B(70, x={'t': 3}), '“30 is 3 tens. Take them away. **4 tens** are left.”'),
-        S('Write tens and ones', V(['4', '0'], hi=0), '“4 tens and 0 ones is 40. It is **40 kg** heavier.”')], (_r, '40 kg', '4 kg'), use=BLOCKS)], short='70 kg and 30 kg')]
+        S('Write tens and ones', V(['4', '0'], hi=0), '“4 tens and 0 ones is 40. It is **40 kg** heavier.”')], (_r, '50 kg', '5 kg'), use=BLOCKS)], short='70 kg and 30 kg')]
 
 
 # ================================================================ volume and capacity
@@ -102,15 +102,15 @@ D['g1-measure-in-litres'] = [Q('Each line is 5 L. The volume is 25 L', '5 L; 25 
         ('A pitcher goes up to 20 L. The water is level with 10. How much?', '10 L', '20 L'), use='a pitcher and water')], short='Read the volume'),
     g1_3.D['g1-measure-in-litres'][1]]
 
-_t = '4 bottles of 10 L. Share into 2 tanks. Each?'
+_t = '8 bottles of 10 L. Share into 2 tanks. Each?'
 D['g1-four-operations-with-volume-and-capacity'] = [g1_2.D['g1-four-operations-with-volume-and-capacity'][0], Q('6 × 10 L = 60 L. Each of 2 tanks: 30 L', '60 L; 30 L', [
     W('16 L; 8 L', 'Added 6 and 10', 'Added: **6 + 10 = 16**. But 6 is how many bottles.', 'Count 10 for each bottle.', [
         S('Draw the 6 bottles', G(1, 1, 1, 1, 1, 1, t='sq', w='10 L'), '“6 bottles. **10 L** in each one.”'),
         S('Count in 10s', NL(0, 60, 10, j=[(10 * i, 10 * i + 10, str(i + 1)) for i in range(6)]), '“10, 20, 30, 40, 50, **60**. The total is 60 L.”'),
         S('Share into 2 tanks', BM([(3, '30 L', 'b'), (3, '30 L', 'y')], top='60 L'), '“2 equal parts. The total is **60 L**. Each tank: **30 L**.”')],
-        (_t, '20 L', '7 L'), use='6 ten rods'),
+        (_t, '40 L', '9 L'), use='6 ten rods'),
     W('60 L; 58 L', 'Took away 2', 'Subtracted: **60 − 2 = 58**. But 2 is how many tanks.', 'Share: the same in each tank.', [
         S('Make 60', B(60), '“60 L is 6 tens.”'),
         S('Share into 2 tanks', G(3, 3, t='sq', w=['tank 1', 'tank 2']), '“1 square is 1 ten. **3 tens** in each tank.”'),
         S('Check', BM([(3, '30 L', 'b'), (3, '30 L', 'y')], top='60 L'), '“30 + 30 = 60. Each tank has **30 L**.”')],
-        (_t, '20 L', '38 L'), use='6 ten rods, 2 cups')], short='6 bottles, 2 tanks')]
+        (_t, '40 L', '78 L'), use='6 ten rods, 2 cups')], short='6 bottles, 2 tanks')]

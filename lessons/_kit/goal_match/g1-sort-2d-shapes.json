@@ -4,7 +4,7 @@
  "gap": "The goal is to sort and say the rule. The Exit asked only for the name of a triangle.",
  "new": {
   "exit-0": {
-   "item": "dict(wide=True, prompt=\"Sort into 2 groups. Write the letters. Write the rule.\", svg=(lambda C: C.W(__import__(\"defs._cc_b1\", fromlist=[\"cstack\"]).cstack(pics([(RECT, \"yellow\"), (HEX, \"pink\"), (C_HEX, \"blue\"), (KITE, \"green\")], size=100, per=4), C.tchart(heads=(\"Group 1\", \"Group 2\"), w=250, h=74), gap=6)))(__import__(\"defs._yb14_c\", fromlist=[\"S\"])), work=AN(frame(f\"{BOX} sides and {BOX} sides\"), \"4\", \"6\"), a=\"Group 1: A, D (4 sides) · Group 2: B, C (6 sides)\")",
+   "item": "dict(wide=True, prompt=\"Sort into 2 groups. Write the letters. Write the rule.\", svg=(lambda C: C.W(__import__(\"defs._cc_b1\", fromlist=[\"cstack\"]).cstack(pics([(RECT, \"yellow\"), (HEX, \"pink\"), (C_HEX, \"blue\"), (KITE, \"green\")], size=100, per=4), C.tchart(heads=(\"Group 1\", \"Group 2\"), w=250, h=74), gap=6)))(__import__(\"defs._yb14_c\", fromlist=[\"S\"])), work=AN(frame(f\"{BOX} sides and\") + frame(f\"{BOX} sides\"), \"4\", \"6\"), a=\"Group 1: A, D (4 sides) · Group 2: B, C (6 sides)\")",
    "g": {
     "intro": "In this problem we sort 4 shapes and write the rule.",
     "teach": "The rule is what is the same in each group. Count the sides.",

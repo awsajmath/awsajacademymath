@@ -1,0 +1,283 @@
+{
+ "id": "G4_Area_of_compound_shapes",
+ "module": "g4_area_of_compound_shapes",
+ "gap": "Question 2 had the same numbers and answer as I Do 3 (48 − 12 = 36), and no picture.",
+ "new": {
+  "exit-1": {
+   "item": "dict(wide=True, prompt=\"Find the area. Whole − cut-out.\", svg=tri([(0, 0), (6, 0), (6, 2), (10, 2), (10, 5), (0, 5)], s=30, fs=32, labels=[\"6 m\", \"2 m\", \"4 m\", \"3 m\", \"10 m\", \"5 m\"], dash=[((6, 0), (10, 0)), ((10, 0), (10, 2))]), work=AN(fr(\"{S} m²\"), \"42\"), a=\"50 − 8 = 42 m²\")",
+   "g": {
+    "intro": "In this problem we subtract a cut-out.",
+    "teach": "The whole rectangle is 10 × 5 = 50 m². The cut-out is 4 × 2 = 8 m². 50 − 8 = 42 m².",
+    "how": [
+     "Whole rectangle: 10 × 5 = 50.",
+     "Cut-out: 4 × 2 = 8.",
+     "Subtract: 50 − 8 = 42 m²."
+    ],
+    "say": "Whole rectangle / *take away* the cut-out. | 50 − 8 = [42]. / The area is [42] m².",
+    "tier": "Find the whole rectangle first: 5 rows of 10.",
+    "watch": "Writing 58 (adds). Response: “Is the corner still there?”",
+    "concrete": [
+     "Make a 10 by 5 rectangle of square tiles: 50.",
+     "Take away a 4 by 2 corner: 8 tiles.",
+     "Count the tiles left: 42."
+    ],
+    "visual": [
+     "Draw the whole 10 by 5 rectangle.",
+     "Shade the 4 by 2 cut-out and cross it out.",
+     "50 − 8 = 42 m²."
+    ],
+    "words": "The whole rectangle take away the missing part is the shape.",
+    "best": [
+     {
+      "k": "array",
+      "rows": 5,
+      "cols": 10,
+      "showTotal": true
+     },
+     {
+      "k": "grid",
+      "cols": 10,
+      "rows": 5
+     },
+     {
+      "k": "barmodel",
+      "mode": "partwhole",
+      "whole": 50,
+      "parts": [
+       8,
+       "?"
+      ]
+     }
+    ]
+   },
+   "g3": {
+    "say": "Work alone and show me what you learned today.",
+    "ask": "What is the area of each shape?",
+    "right": "1: 44 cm² · 2: 42 m²",
+    "mistake": "1: writes 64 cm²: multiplies 8 × 8 and forgets the missing corner."
+   },
+   "steps": {
+    "goal": "We find: the area of the shape.",
+    "steps": [
+     "The dashed lines show the whole rectangle: 10 m by 5 m.",
+     "The whole rectangle: 5 rows of 10: 10 × 5 = 50 m².",
+     "The cut-out: 2 rows of 4: 4 × 2 = 8 m².",
+     "So 50 − 8 = 42. The area is 42 m²."
+    ],
+    "why": "Find the whole area. Take away the part that is cut out.",
+    "say": [
+     "Find the whole area.",
+     "Take away the cut-out.",
+     "The area is 42 m²."
+    ],
+    "answer": "The area is 42 m².",
+    "keep": [
+     {
+      "k": "shape",
+      "shapes": [
+       {
+        "p": [
+         [
+          0,
+          0
+         ],
+         [
+          10,
+          0
+         ],
+         [
+          10,
+          5
+         ],
+         [
+          0,
+          5
+         ]
+        ],
+        "sides": [
+         "10 m",
+         "",
+         "",
+         "5 m"
+        ],
+        "cut": [
+         [
+          6,
+          3,
+          6,
+          5
+         ],
+         [
+          6,
+          3,
+          10,
+          3
+         ]
+        ]
+       }
+      ]
+     },
+     [
+      {
+       "k": "shape",
+       "shapes": [
+        {
+         "p": [
+          [
+           0,
+           0
+          ],
+          [
+           10,
+           0
+          ],
+          [
+           10,
+           5
+          ],
+          [
+           0,
+           5
+          ]
+         ],
+         "sides": [
+          "10 m",
+          "",
+          "",
+          "5 m"
+         ],
+         "cut": [
+          [
+           6,
+           3,
+           6,
+           5
+          ],
+          [
+           6,
+           3,
+           10,
+           3
+          ]
+         ],
+         "grid": true
+        }
+       ],
+       "h": 250
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "10 × 5 = 50 m²"
+       ]
+      }
+     ],
+     [
+      {
+       "k": "shape",
+       "shapes": [
+        {
+         "p": [
+          [
+           0,
+           0
+          ],
+          [
+           4,
+           0
+          ],
+          [
+           4,
+           2
+          ],
+          [
+           0,
+           2
+          ]
+         ],
+         "sides": [
+          "4 m",
+          "2 m"
+         ],
+         "grid": true,
+         "c": "o",
+         "t": "cut-out"
+        }
+       ],
+       "h": 220
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "4 × 2 = 8 m²"
+       ]
+      }
+     ],
+     [
+      {
+       "k": "shape",
+       "shapes": [
+        {
+         "p": [
+          [
+           0,
+           0
+          ],
+          [
+           10,
+           0
+          ],
+          [
+           10,
+           3
+          ],
+          [
+           6,
+           3
+          ],
+          [
+           6,
+           5
+          ],
+          [
+           0,
+           5
+          ]
+         ],
+         "sides": [
+          "10 m",
+          "3 m",
+          "4 m",
+          "2 m",
+          "6 m",
+          "5 m"
+         ]
+        }
+       ],
+       "h": 250
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "50 − 8 = 42 m²"
+       ]
+      }
+     ]
+    ],
+    "pic": {
+     "first": true,
+     "see": []
+    },
+    "boxes": [
+     "42"
+    ]
+   },
+   "line": "Whole − cut-out: 42 m².",
+   "materials": "50 square tiles or grid paper, scissors",
+   "show": [
+    "44",
+    "42"
+   ]
+  }
+ }
+}

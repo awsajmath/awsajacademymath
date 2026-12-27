@@ -107,3 +107,12 @@ D['k-recognise-equal-groups'] = [Q('5, 4 and 5 are not equal groups', '5, 4, 5. 
     W('5, 4, 5. Yes', 'Does not know equal yet', 'Counted right. But equal means the same number in each group.', 'Equal: the same number on each plate.', [
         S('Show equal groups', plates(5, 5, 5, w=['5', '5', '5']), '“The same number on each plate. This is **equal**.”'), S('Look at our picture', PL(w=['5', '4', '5']), '“5, 4, 5. Is it the same number?” (No)'),
         S('Find the plate with less', PL(w=['', '1 less', ''], hi=(1,)), '“This one has only 4. The groups are not equal: **No**.”')], ('Draw 3 boxes: 2 dots, 2 dots, 4 dots. Are the groups equal?', 'No', 'Yes'), use=k_3.PLATES)])]
+
+DN = [24, 22, 20, 18, 16]
+D['k-count-in-2s'] = [k_3.D['k-count-in-2s'][0], Q('24, 22, 20, 18, 16', '20, 18', [
+    W('24, 26', 'Counted up, not back', 'Added 2 after 22. But the numbers go down.', '24, 22: it gets smaller.', [
+        S('Look at 24 and 22', track([24, 22, '?', '?', 16], (0, 1)), '“24, then 22. Smaller. We go **back**.”'), S('Jump back 2', NL(16, 24, 1, W=280, j=[(24, 22, '− 2'), (22, 20, '− 2')]), '“22. Back 2. I land on **20**.”'),
+        S('Go back 2 again', track(DN, (2, 3)), '“24, 22, **20, 18**, 16.”')], ('Count back in 2s: 14, 12, ?, ?, 6', '10, 8', '14, 16'), use=LINE),
+    W('21, 20', 'Went back in 1s', 'Took away 1 each time, not 2.', 'Take away 2 each time.', [
+        S('Show 22 in 2s', k_3.P('rr rr rr rr|rr rr rr rr|rr rr rr', c=30), '“22 counters. All in **pairs**.”'), S('Take 1 pair away', k_3.P('rr rr rr rr|rr rr rr rr|rr rr rr', x=2, c=30), '“Take away **2**. 20 are left.”'),
+        S('Fill the track', track(DN, (2, 3)), '“24, 22, **20, 18**, 16.”')], ('Count back in 2s: 14, 12, ?, ?, 6', '10, 8', '11, 10'), use='counters in pairs')], short='Count back in 2s')]

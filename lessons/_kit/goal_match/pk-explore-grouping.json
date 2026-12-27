@@ -4,7 +4,7 @@
  "gap": "The Exit answer spoke of 7 pencils and pots that are not on the slide.",
  "new": {
   "exit-0": {
-   "item": "dict(OLD, a=\"3 fields (3 groups of 2; 6 sheep in all)\")",
+   "item": "dict(OLD, prompt=\"Put 2 sheep in each field. How many fields? Circle.\", a=\"3 fields (3 groups of 2; 6 sheep in all)\")",
    "num": {},
    "text": [
     [

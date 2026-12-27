@@ -1,0 +1,30 @@
+{
+ "id": "G5_Substitution",
+ "module": "g5_substitution",
+ "gap": "The Exit says “Show the substitution” but printed 5 × 6, so there was nothing to substitute.",
+ "new": {
+  "exit-0": {
+   "item": "dict(prompt=\"a = 6. Find the value of 5a + 2. Show the substitution.\", work=AN(frs(\"5 × {B} = {B}\", \"5a + 2 = {B}\"),\"6\",\"30\",\"32\"), a=\"5 × 6 = 30; 32\")",
+   "fix": [
+    [
+     "5 × 6 = [30].",
+     "5 × [6] = [30]."
+    ]
+   ],
+   "g3": {
+    "ask": "What number do you write for a?",
+    "right": "1: 5 × 6 = 30; 32 · 2: 24; 19",
+    "mistake": "Writes 58 for 1: puts 6 next to 5 and reads 56."
+   },
+   "show": [
+    "6",
+    "30",
+    "32",
+    "24",
+    "19"
+   ],
+   "line": "Writes 6 for a: 5 × 6 + 2 = 32.",
+   "materials": "32 counters, 5 linking cubes"
+  }
+ }
+}

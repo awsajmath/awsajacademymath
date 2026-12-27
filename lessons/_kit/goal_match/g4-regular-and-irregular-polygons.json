@@ -1,0 +1,343 @@
+{
+ "id": "G4_Regular_and_irregular_polygons",
+ "module": "g4_regular_and_irregular_polygons",
+ "gap": "Exit 2 was only words and gave away the answer to Exit 1 (equal). It now shows a polygon to check.",
+ "new": {
+  "exit-1": {
+   "item": "dict(wide=True, prompt=\"Each side is 4 cm. Regular or irregular? Circle.\", svg=tri([(0, 1.414), (1.414, 0), (3.414, 0), (4.828, 1.414), (3.414, 2.828), (1.414, 2.828)], s=75, ticks=[1] * 6, right=0), work=fr(REG), a=\"irregular\")",
+   "g": {
+    "intro": "In this problem we check a hexagon.",
+    "teach": "The 6 sides are the same. The angles are not: 2 are square corners and 4 are wider. So it is irregular.",
+    "how": [
+     "Sides: all 4 cm. Check.",
+     "Angles: the left corner is a right angle. The top corners are wider.",
+     "The angles are not equal. Circle irregular."
+    ],
+    "say": "The sides are equal. / The angles are [not equal]. | It is [irregular].",
+    "tier": "Put a paper corner on the left corner. Then on a top corner. The same?",
+    "watch": "Circling regular. Response: “The sides are equal. Now check the angles.”",
+    "concrete": [
+     "Make the hexagon with 6 equal straws.",
+     "Put a paper corner in the left corner: it fits.",
+     "Put it in a top corner: the angle is wider."
+    ],
+    "visual": [
+     "Draw the hexagon. Mark the equal sides.",
+     "Write 90° or 135° in each corner."
+    ],
+    "words": "Equal sides are not enough. Check the angles too.",
+    "best": [
+     {
+      "k": "shapes2d",
+      "shapes": [
+       {
+        "name": "hexagon",
+        "pts": "0 106,106 0,256 0,362 106,256 212,106 212"
+       }
+      ],
+      "show": [
+       "angles"
+      ]
+     },
+     {
+      "k": "angle",
+      "job": "angles",
+      "items": [
+       {
+        "l": "left",
+        "deg": 90,
+        "base": 0
+       },
+       {
+        "l": "top",
+        "deg": 135,
+        "base": 0
+       }
+      ],
+      "want": "label"
+     },
+     {
+      "k": "geoboard",
+      "size": 5,
+      "shapes": [
+       [
+        [
+         0,
+         2
+        ],
+        [
+         1,
+         3
+        ],
+        [
+         2,
+         3
+        ],
+        [
+         3,
+         2
+        ],
+        [
+         2,
+         1
+        ],
+        [
+         1,
+         1
+        ]
+       ]
+      ]
+     }
+    ]
+   },
+   "g3": {
+    "say": "Work alone and show me what you learned today.",
+    "ask": "What do we check in a regular polygon?",
+    "right": "1: equal; equal · 2: irregular",
+    "mistake": "2: Circles regular: checks the sides, not the angles."
+   },
+   "steps": {
+    "goal": "We decide: is this hexagon regular or irregular?",
+    "steps": [
+     "Check the sides. Each side is 4 cm. The sides are equal.",
+     "Check the angles. The left corner is a right angle: 90°.",
+     "The top corner is wider than 90°. The angles are not all equal.",
+     "So circle irregular."
+    ],
+    "why": "A regular polygon needs equal sides and equal angles.",
+    "say": [
+     "The sides are equal.",
+     "The angles are not equal.",
+     "It is irregular."
+    ],
+    "answer": "The hexagon is irregular.",
+    "keep": [
+     {
+      "k": "shape",
+      "shapes": [
+       {
+        "p": [
+         [
+          0,
+          1.414
+         ],
+         [
+          1.414,
+          2.828
+         ],
+         [
+          3.414,
+          2.828
+         ],
+         [
+          4.828,
+          1.414
+         ],
+         [
+          3.414,
+          0
+         ],
+         [
+          1.414,
+          0
+         ]
+        ],
+        "ticks": [
+         1,
+         1,
+         1,
+         1,
+         1,
+         1
+        ],
+        "sides": [
+         "4 cm",
+         "4 cm",
+         "4 cm",
+         "4 cm",
+         "4 cm",
+         "4 cm"
+        ]
+       }
+      ]
+     },
+     {
+      "k": "shape",
+      "shapes": [
+       {
+        "p": [
+         [
+          0,
+          1.414
+         ],
+         [
+          1.414,
+          2.828
+         ],
+         [
+          3.414,
+          2.828
+         ],
+         [
+          4.828,
+          1.414
+         ],
+         [
+          3.414,
+          0
+         ],
+         [
+          1.414,
+          0
+         ]
+        ],
+        "ticks": [
+         1,
+         1,
+         1,
+         1,
+         1,
+         1
+        ],
+        "right": [
+         0
+        ],
+        "ang": [
+         "90°",
+         "",
+         "",
+         "",
+         "",
+         ""
+        ]
+       }
+      ]
+     },
+     {
+      "k": "shape",
+      "shapes": [
+       {
+        "p": [
+         [
+          0,
+          1.414
+         ],
+         [
+          1.414,
+          2.828
+         ],
+         [
+          3.414,
+          2.828
+         ],
+         [
+          4.828,
+          1.414
+         ],
+         [
+          3.414,
+          0
+         ],
+         [
+          1.414,
+          0
+         ]
+        ],
+        "ticks": [
+         1,
+         1,
+         1,
+         1,
+         1,
+         1
+        ],
+        "ang": [
+         "90°",
+         "135°",
+         "135°",
+         "90°",
+         "135°",
+         "135°"
+        ]
+       }
+      ]
+     },
+     [
+      {
+       "k": "shape",
+       "shapes": [
+        {
+         "p": [
+          [
+           0,
+           1.414
+          ],
+          [
+           1.414,
+           2.828
+          ],
+          [
+           3.414,
+           2.828
+          ],
+          [
+           4.828,
+           1.414
+          ],
+          [
+           3.414,
+           0
+          ],
+          [
+           1.414,
+           0
+          ]
+         ],
+         "ticks": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+         ],
+         "ang": [
+          "90°",
+          "135°",
+          "135°",
+          "90°",
+          "135°",
+          "135°"
+         ]
+        }
+       ]
+      },
+      {
+       "k": "cards",
+       "items": [
+        "regular",
+        "irregular"
+       ],
+       "now": [
+        1
+       ]
+      }
+     ]
+    ],
+    "pic": {
+     "first": true,
+     "see": []
+    }
+   },
+   "line": "Checks the angles too: irregular.",
+   "materials": "6 equal straws, a paper corner",
+   "show": [
+    "equal",
+    "equal"
+   ],
+   "pick": [
+    1
+   ]
+  }
+ }
+}

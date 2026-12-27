@@ -1,0 +1,153 @@
+{
+ "id": "G4_Calculate_angles_around_a_point",
+ "module": "g4_calculate_angles_around_a_point",
+ "gap": "We Do 3 and You Do 5 split a given angle. That is not a point with a full turn and no I Do shows it.",
+ "swap": [
+  [
+   "youdo-4",
+   "youdo-9"
+  ]
+ ],
+ "new": {
+  "wedo-2": {
+   "item": "dict(prompt=\"Find angle n.\", svg=around([160, 95, 105], [160, 95, \"n\"]), work=AN(fr(\"n = {B}°\"), \"105\"), a=\"105 (160 + 95 = 255; 360 − 255 = 105)\")",
+   "g": {
+    "intro": "In this problem we know 2 angles around a point.",
+    "teach": "Add the known angles: 160 + 95 = 255. The full turn is 360°, so n = 360 − 255 = 105°.",
+    "how": [
+     "Add: 160 + 95 = 255.",
+     "Subtract from 360: 360 − 255 = 105.",
+     "Write 105."
+    ],
+    "say": "Angles around a point / make *360°*. | 160 + 95 = [255]. / 360° − [255]° = [105]°.",
+    "tier": "Give the sum 255°. Students do only 360 − 255.",
+    "watch": "Writing 200 (takes only 160). Response: “Add all the angles you know first.”",
+    "concrete": [
+     "Cut out a paper circle. Draw 160° and 95° from the center.",
+     "The 3 angles fill the circle: 360°.",
+     "The part that is left is 105°."
+    ],
+    "visual": [
+     "Draw a bar of 360. Parts: 160, 95 and n.",
+     "360 − 255 = 105."
+    ],
+    "words": "All the angles around a point make a full turn: 360°.",
+    "best": [
+     {
+      "k": "barmodel",
+      "mode": "partwhole",
+      "whole": 360,
+      "parts": [
+       160,
+       95,
+       "?"
+      ],
+      "unit": "°",
+      "answer": 105
+     },
+     {
+      "k": "angle",
+      "deg": 105
+     },
+     {
+      "k": "protractor",
+      "deg": 105
+     }
+    ]
+   },
+   "g3": {
+    "say": "Add the angles you know first. Then take the sum from 360°.",
+    "ask": "What do all 3 angles make?",
+    "right": "105",
+    "mistake": "Writes 200: takes only 160 from 360."
+   },
+   "steps": {
+    "goal": "We find: angle n around the point.",
+    "steps": [
+     "95°, 160° and n go all the way around a point: 360°.",
+     "Add the angles you know: 160° + 95° = 255°.",
+     "Take 255° from 360°.",
+     "So 360° − 255° = 105°. n = 105°."
+    ],
+    "why": "The angles around a point make a full turn, 360°. Check: all the angles add to 360°.",
+    "say": [
+     "A full turn is 360°.",
+     "160° + 95° = 255°.",
+     "360° − 255° = 105°."
+    ],
+    "answer": "n = 105°.",
+    "keep": [
+     [
+      {
+       "k": "angle",
+       "parts": [
+        [
+         360,
+         "360°",
+         "y"
+        ]
+       ],
+       "from": 90
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "full turn = 360°"
+       ]
+      }
+     ],
+     [
+      {
+       "k": "own",
+       "marks": [],
+       "h": 230
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "160° + 95° = 255°"
+       ]
+      }
+     ],
+     [
+      {
+       "k": "own",
+       "marks": [],
+       "h": 230
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "360° − 255° = ?"
+       ]
+      }
+     ],
+     [
+      {
+       "k": "own",
+       "marks": [],
+       "h": 230
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "360° − 255° = 105°"
+       ]
+      }
+     ]
+    ],
+    "pic": {
+     "first": true,
+     "see": []
+    },
+    "boxes": [
+     "105"
+    ]
+   },
+   "materials": "1 paper circle, scissors",
+   "show": [
+    "105"
+   ]
+  }
+ }
+}

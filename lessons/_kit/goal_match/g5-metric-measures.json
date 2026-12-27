@@ -1,0 +1,450 @@
+{
+ "id": "G5_Metric_measures",
+ "module": "g5_metric_measures",
+ "gap": "The Exit repeats We Do 1 (a glass) and asks only capacity. The I Do chooses units only for mass.",
+ "new": {
+  "ido-1": {
+   "item": "dict(wide=True, prompt=\"Write the best unit: m, km, g, t, mL or L.\", svg=objrow([\"pool\", \"car\", \"can\"], s=130, gap=70), work=AN(fr(\"length of a pool: {B}\") + fr(\"mass of a car: {B}\") + fr(\"capacity of a can: {B}\"), \"m\", \"t\", \"mL\"), a=\"pool: m. car: t. can: mL.\")",
+   "g": {
+    "intro": "In this problem we choose a unit for length, mass and capacity.",
+    "teach": "First ask: how long, how heavy, or how much it holds? Then: small unit or big unit?",
+    "how": [
+     "Pool: how long? m or km. A pool is shorter than a road: m.",
+     "Car: how heavy? g or t. Very heavy: t.",
+     "Can: how much does it hold? mL or L. Less than 1 L: mL."
+    ],
+    "say": "What do I *measure*? / Is it small or big? | Length of a pool: [m]. / Mass of a car: [t]. / A can holds [mL].",
+    "tier": "Choice of 2: the car only, with g or t. Ask, is it light or very heavy?",
+    "watch": "km for the pool. Response: “1 km is a 12-minute walk. Is the pool that long?”",
+    "concrete": [
+     "Put the unit cards in 3 groups: length, mass, capacity.",
+     "Take 1 big step: about 1 m. A pool is about 25 big steps.",
+     "Hold a can. It holds less than a 1 L bottle."
+    ],
+    "visual": [
+     "Draw 3 columns: Length, Mass, Capacity.",
+     "Write pool, car and can in the right column.",
+     "Write the unit next to each one."
+    ],
+    "words": "First the column. Then small or big.",
+    "best": [
+     {
+      "k": "datatable",
+      "title": "Metric units",
+      "cols": [
+       "Length",
+       "Mass",
+       "Capacity"
+      ],
+      "rows": [
+       "small",
+       "",
+       "",
+       "big"
+      ],
+      "data": [
+       [
+        "mm",
+        "g",
+        "mL"
+       ],
+       [
+        "cm",
+        "kg",
+        "L"
+       ],
+       [
+        "m",
+        "t",
+        ""
+       ],
+       [
+        "km",
+        "",
+        ""
+       ]
+      ]
+     },
+     {
+      "k": "convert",
+      "from": "t",
+      "to": "kg",
+      "factor": 1000,
+      "rows": [
+       1,
+       2
+      ]
+     },
+     {
+      "k": "convert",
+      "pair": "l-ml",
+      "rows": [
+       1,
+       2,
+       3
+      ]
+     }
+    ]
+   },
+   "g3": {
+    "say": "First I ask what I measure. Then I choose a small or a big unit.",
+    "ask": "What do we measure: length, mass or capacity?",
+    "right": "Pool: m. Car: t. Can: mL.",
+    "mistake": "Writes km for the pool: a km is 1,000 m, far too long."
+   },
+   "steps": {
+    "goal": "We decide: the best unit for each one.",
+    "steps": [
+     "Pool: how long? m or km. A pool is about 25 big steps: m.",
+     "Car: how heavy? g or t. A car is very heavy: t.",
+     "Can: how much does it hold? mL or L. It is less than 1 L: mL.",
+     "So write m, t and mL."
+    ],
+    "why": "First ask what we measure. Then choose the unit that fits the size.",
+    "say": [
+     "Length: a pool, m.",
+     "Very heavy: a car, t.",
+     "A can holds less than 1 L: mL."
+    ],
+    "answer": "Pool: m. Car: t. Can: mL.",
+    "keep": [
+     {
+      "k": "tab",
+      "head": [
+       "Thing",
+       "We ask",
+       "Unit"
+      ],
+      "rows": [
+       [
+        "pool",
+        "how long?",
+        "?"
+       ],
+       [
+        "car",
+        "",
+        ""
+       ],
+       [
+        "can",
+        "",
+        ""
+       ]
+      ],
+      "hr": [
+       0
+      ]
+     },
+     {
+      "k": "tab",
+      "head": [
+       "Thing",
+       "We ask",
+       "Unit"
+      ],
+      "rows": [
+       [
+        "pool",
+        "how long?",
+        "m"
+       ],
+       [
+        "car",
+        "how heavy?",
+        "?"
+       ],
+       [
+        "can",
+        "",
+        ""
+       ]
+      ],
+      "hr": [
+       1
+      ]
+     },
+     {
+      "k": "tab",
+      "head": [
+       "Thing",
+       "We ask",
+       "Unit"
+      ],
+      "rows": [
+       [
+        "pool",
+        "how long?",
+        "m"
+       ],
+       [
+        "car",
+        "how heavy?",
+        "t"
+       ],
+       [
+        "can",
+        "how much does it hold?",
+        "?"
+       ]
+      ],
+      "hr": [
+       2
+      ]
+     },
+     {
+      "k": "tab",
+      "head": [
+       "Thing",
+       "We ask",
+       "Unit"
+      ],
+      "rows": [
+       [
+        "pool",
+        "how long?",
+        "m"
+       ],
+       [
+        "car",
+        "how heavy?",
+        "t"
+       ],
+       [
+        "can",
+        "how much does it hold?",
+        "mL"
+       ]
+      ]
+     }
+    ],
+    "pic": {
+     "first": true,
+     "see": []
+    },
+    "boxes": [
+     "m",
+     "t",
+     "mL"
+    ]
+   },
+   "show": [
+    "m",
+    "t",
+    "mL"
+   ],
+   "materials": "9 unit cards, 1 can, 1 L bottle"
+  },
+  "exit-0": {
+   "item": "dict(wide=True, prompt=\"Write the best unit: cm, m, g, kg, mL or L.\", svg=objrow([\"book\", \"tank\"], s=150, gap=70), work=AN(fr(\"length of a book: {B}\") + fr(\"capacity of a fish tank: {B}\"), \"cm\", \"L\"), a=\"book: cm. fish tank: L.\")",
+   "g": {
+    "intro": "In this problem we choose a unit of length and a unit of capacity.",
+    "teach": "Length of a book: cm. Capacity of a fish tank: L.",
+    "how": [
+     "Book: how long? cm or m. Less than 1 m: cm.",
+     "Fish tank: how much does it hold? mL or L. It holds many bottles: L."
+    ],
+    "say": "What do I *measure*? / Is it small or big? | Length of a book: [cm]. / A fish tank holds [L].",
+    "tier": "Do the book only. Ask, is it longer or shorter than 1 m?",
+    "watch": "kg for the fish tank. Response: “Capacity is how much it holds.”",
+    "concrete": [
+     "Put a book next to a ruler: about 30 cm.",
+     "Hold a 1 L bottle. It takes many bottles to fill a fish tank."
+    ],
+    "visual": [
+     "Draw 3 columns: Length, Mass, Capacity.",
+     "Write book under Length and fish tank under Capacity.",
+     "Write the unit next to each one."
+    ],
+    "words": "First the column. Then small or big.",
+    "best": [
+     {
+      "k": "datatable",
+      "title": "Metric units",
+      "cols": [
+       "Length",
+       "Mass",
+       "Capacity"
+      ],
+      "rows": [
+       "small",
+       "",
+       "",
+       "big"
+      ],
+      "data": [
+       [
+        "mm",
+        "g",
+        "mL"
+       ],
+       [
+        "cm",
+        "kg",
+        "L"
+       ],
+       [
+        "m",
+        "t",
+        ""
+       ],
+       [
+        "km",
+        "",
+        ""
+       ]
+      ]
+     },
+     {
+      "k": "convert",
+      "pair": "m-cm",
+      "rows": [
+       1,
+       2,
+       3
+      ]
+     },
+     {
+      "k": "convert",
+      "pair": "l-ml",
+      "rows": [
+       1,
+       2,
+       3
+      ]
+     }
+    ]
+   },
+   "g3": {
+    "say": "Work on your own now.",
+    "ask": "What do we measure for each one?",
+    "right": "Book: cm. Fish tank: L.",
+    "mistake": "Writes kg for the fish tank: thinks of how heavy it is, not how much it holds."
+   },
+   "steps": {
+    "goal": "We decide: the best unit for each one.",
+    "steps": [
+     "Book: we ask how long. cm and m are for length.",
+     "A book is shorter than 1 m. Use cm.",
+     "Fish tank: we ask how much it holds. mL and L are for capacity.",
+     "So use L. It takes many 1 L bottles to fill a fish tank."
+    ],
+    "why": "First ask what we measure. Then choose the unit that fits the size.",
+    "say": [
+     "Length of a book: cm.",
+     "Capacity: how much it holds.",
+     "A fish tank: L."
+    ],
+    "answer": "Book: cm. Fish tank: L.",
+    "keep": [
+     {
+      "k": "tab",
+      "head": [
+       "Thing",
+       "We ask",
+       "Unit"
+      ],
+      "rows": [
+       [
+        "book",
+        "how long?",
+        "cm or m"
+       ],
+       [
+        "fish tank",
+        "",
+        ""
+       ]
+      ],
+      "hr": [
+       0
+      ]
+     },
+     {
+      "k": "tab",
+      "head": [
+       "Thing",
+       "We ask",
+       "Unit"
+      ],
+      "rows": [
+       [
+        "book",
+        "how long?",
+        "cm"
+       ],
+       [
+        "fish tank",
+        "",
+        ""
+       ]
+      ],
+      "hr": [
+       0
+      ]
+     },
+     {
+      "k": "tab",
+      "head": [
+       "Thing",
+       "We ask",
+       "Unit"
+      ],
+      "rows": [
+       [
+        "book",
+        "how long?",
+        "cm"
+       ],
+       [
+        "fish tank",
+        "how much does it hold?",
+        "mL or L"
+       ]
+      ],
+      "hr": [
+       1
+      ]
+     },
+     {
+      "k": "tab",
+      "head": [
+       "Thing",
+       "We ask",
+       "Unit"
+      ],
+      "rows": [
+       [
+        "book",
+        "how long?",
+        "cm"
+       ],
+       [
+        "fish tank",
+        "how much does it hold?",
+        "L"
+       ]
+      ],
+      "hr": [
+       1
+      ]
+     }
+    ],
+    "pic": {
+     "first": true,
+     "see": []
+    },
+    "boxes": [
+     "cm",
+     "L"
+    ]
+   },
+   "line": "cm and L: knows what is measured and chooses a unit that fits the size.",
+   "show": [
+    "cm",
+    "L"
+   ],
+   "materials": "1 book, 1 ruler, 1 L bottle"
+  }
+ }
+}

@@ -2,13 +2,289 @@
  "id": "K_Number_bonds_within_10",
  "module": "k_number_bonds_within_10",
  "gap": "The Exit asked for a missing part. The goal is to split a whole in different ways, and no I Do showed 2 ways.",
- "swap": [
-  [
-   "ido-1",
-   "wedo-2"
-  ]
- ],
  "new": {
+  "ido-1": {
+   "item": "dict(prompt=\"Find 2 ways to make 7.\", svg=crow(0, 0, 7, write=True), work=AN(two_sents(7), \"5\", \"2\", \"6\", \"1\"), a=\"Any 2 ways, e.g. 5 + 2 = 7, 6 + 1 = 7\", notes=\"Put 7 two-color counters in a row. Turn 2 over: 5 red, 2 yellow. SAY: '5 and 2 make 7. This is way 1.' Turn 1 back: 6 red, 1 yellow. SAY: '6 and 1 make 7 too. The parts change. The whole stays 7.'\")",
+   "g": {
+    "intro": "In this problem we split 7 into 2 parts, in 2 ways.",
+    "teach": "The parts change. The whole stays 7.",
+    "how": [
+     "Color some counters red. Color the rest yellow.",
+     "Count each color. Write the 2 parts.",
+     "Change the parts. Write a new way."
+    ],
+    "say": "The parts change. / The *whole stays* 7. | [5] + [2] = 7. / [6] + [1] = 7.",
+    "tier": "Find 1 way to make 3 first.",
+    "watch": "Writing the same way 2 times. Response: “Turn over 1 more counter. What are the parts now?”",
+    "concrete": [
+     "Put 7 two-color counters in a row.",
+     "Turn some over. Say the 2 parts.",
+     "Turn over 1 more. Say the new parts."
+    ],
+    "visual": [
+     "Draw 7 circles.",
+     "Color some red and the rest yellow.",
+     "Draw 7 more. Color a new way."
+    ],
+    "words": "5 and 2 make 7. Now I turn 1 counter. What are the parts now?",
+    "best": [
+     {
+      "k": "counters",
+      "n": 7,
+      "rows": 7
+     },
+     {
+      "k": "partwhole",
+      "whole": 7,
+      "parts": [
+       "?",
+       "?"
+      ],
+      "answers": [
+       5,
+       2
+      ]
+     },
+     {
+      "k": "partmat",
+      "whole": 7,
+      "parts": [
+       5,
+       2
+      ],
+      "start": "whole"
+     }
+    ]
+   },
+   "g3": {
+    "say": "I make 7 in 2 ways.",
+    "ask": "What are the parts? What is the whole?",
+    "right": "Any 2 ways, e.g. 5 + 2 = 7 and 6 + 1 = 7",
+    "mistake": "Writes the same way 2 times: 5 + 2 and 5 + 2."
+   },
+   "steps": {
+    "goal": "We find: 2 ways to make 7.",
+    "steps": [
+     "Way 1. Color 5 red. Color the rest yellow.",
+     "Count the parts: 5 red and 2 yellow.",
+     "Way 2. Color 6 red. 1 is yellow.",
+     "So 5 + 2 = 7 and 6 + 1 = 7."
+    ],
+    "why": "The parts change, but the whole stays 7. Any 2 ways are right.",
+    "say": [
+     "The parts change.",
+     "The whole stays 7.",
+     "5 + 2 = 7.",
+     "6 + 1 = 7."
+    ],
+    "answer": "For example, 5 + 2 = 7 and 6 + 1 = 7.",
+    "keep": [
+     {
+      "k": "gk",
+      "p": [
+       [
+        "cu",
+        [
+         [
+          5,
+          "r"
+         ],
+         [
+          2,
+          "y"
+         ]
+        ],
+        {
+         "per": 11
+        }
+       ]
+      ]
+     },
+     {
+      "k": "gk",
+      "p": [
+       [
+        "cu",
+        [
+         [
+          5,
+          "r"
+         ],
+         [
+          2,
+          "y"
+         ]
+        ],
+        {
+         "per": 11
+        }
+       ],
+       [
+        "eq",
+        "{b:5} + {b:2} = 7",
+        38
+       ]
+      ]
+     },
+     {
+      "k": "gk",
+      "p": [
+       [
+        "cu",
+        [
+         [
+          5,
+          "r"
+         ],
+         [
+          2,
+          "y"
+         ]
+        ],
+        {
+         "per": 11
+        }
+       ],
+       [
+        "eq",
+        "5 + 2 = 7",
+        38
+       ],
+       [
+        "cu",
+        [
+         [
+          6,
+          "r"
+         ],
+         [
+          1,
+          "y"
+         ]
+        ],
+        {
+         "per": 11
+        }
+       ],
+       [
+        "eq",
+        "[?] + [?] = 7",
+        38
+       ]
+      ]
+     },
+     {
+      "k": "gk",
+      "p": [
+       [
+        "cu",
+        [
+         [
+          5,
+          "r"
+         ],
+         [
+          2,
+          "y"
+         ]
+        ],
+        {
+         "per": 11
+        }
+       ],
+       [
+        "eq",
+        "{b:5} + {b:2} = 7",
+        38
+       ],
+       [
+        "cu",
+        [
+         [
+          6,
+          "r"
+         ],
+         [
+          1,
+          "y"
+         ]
+        ],
+        {
+         "per": 11
+        }
+       ],
+       [
+        "eq",
+        "{b:6} + {b:1} = 7",
+        38
+       ]
+      ]
+     }
+    ],
+    "pic": {
+     "first": true,
+     "see": []
+    }
+   },
+   "materials": "7 two-color counters",
+   "show": [
+    "5",
+    "2",
+    "6",
+    "1"
+   ],
+   "draw": [
+    [
+     "c",
+     24,
+     24,
+     20,
+     "r"
+    ],
+    [
+     "c",
+     72,
+     24,
+     20,
+     "r"
+    ],
+    [
+     "c",
+     120,
+     24,
+     20,
+     "r"
+    ],
+    [
+     "c",
+     168,
+     24,
+     20,
+     "r"
+    ],
+    [
+     "c",
+     216,
+     24,
+     20,
+     "r"
+    ],
+    [
+     "c",
+     264,
+     24,
+     20,
+     "y"
+    ],
+    [
+     "c",
+     312,
+     24,
+     20,
+     "y"
+    ]
+   ]
+  },
   "exit-0": {
    "item": "dict(wide=True, prompt=\"Find 2 ways to make 8.\", svg=crow(0, 0, 8, write=True), work=AN(two_sents(8), \"5\", \"3\", \"6\", \"2\"), a=\"Any 2 ways, e.g. 5 + 3 = 8, 6 + 2 = 8\")",
    "g": {
@@ -226,7 +502,11 @@
        ]
       ]
      }
-    ]
+    ],
+    "pic": {
+     "first": true,
+     "see": []
+    }
    },
    "line": "Finds 2 different ways to make 8, as 5 + 3 and 6 + 2.",
    "materials": "8 two-color counters",

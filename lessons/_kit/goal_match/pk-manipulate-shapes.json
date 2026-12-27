@@ -4,7 +4,7 @@
  "gap": "The goal is slide, turn and flip. The Exit asked only for a turn, and no You Do needed a flip.",
  "new": {
   "exit-0": {
-   "item": "dict(wide=True, prompt=\"Make the roof. Say how you move each shape.\", svg=side(pic([P(rect(0, 1, 4, 1.1), \"#f6e3c5\"), P(rect(0.72, 1.35, 0.56, 0.75), \"#8a5a2b\"), P(rect(2.7, 1.3, 0.6, 0.45), \"#cfe8ff\"), P([(0, 1), (2, 1), (1, 0)], PINK, kind=\"gap\"), P([(p[0] * 2 + 1, p[1] * 2) for p in PARA_F], TEAL, kind=\"gap\")], u=86), draw([P([(0, 0), (2, 0), (1, 1)], PINK)], u=86), draw([P(PARA, TEAL)], u=172), gap=36, write=True), work=\"\", a=\"Turn the triangle. Flip the blue shape.\")",
+   "item": "dict(wide=True, prompt=\"Make the roof. Say how you move each shape.\", svg=side(pic([P(rect(0, 1, 4, 1.1), \"#f6e3c5\"), P(rect(0.72, 1.35, 0.56, 0.75), \"#8a5a2b\"), P(rect(2.7, 1.3, 0.6, 0.45), \"#cfe8ff\"), P([(0, 1), (2, 1), (1, 0)], RED, kind=\"gap\"), P([(p[0] * 2 + 1, p[1] * 2) for p in PARA_F], BLU, kind=\"gap\")], u=86), draw([P([(0, 0), (2, 0), (1, 1)], RED)], u=86), draw([P(PARA, BLU)], u=172), gap=36, write=True), work=\"\", a=\"Turn the triangle. Flip the blue shape.\")",
    "g": {
     "intro": "In this problem we move 2 shapes to make the roof.",
     "teach": "Turn a shape or flip it over to make it fit. It is still the same shape.",
@@ -75,7 +75,7 @@
         {
          "o": {
           "n": "triangle",
-          "c": "pink",
+          "c": "red",
           "rot": 0,
           "ky": 0.525
          },
@@ -165,7 +165,7 @@
         {
          "o": {
           "n": "triangle",
-          "c": "pink",
+          "c": "red",
           "rot": 0,
           "ky": 0.525
          },
@@ -425,7 +425,7 @@
    ]
   },
   "youdo-1": {
-   "item": "dict(stars=1, prompt=\"Circle the shape you flip to fit.\", svg=stack(pic([P([(p[0] * 2, p[1] * 2) for p in PARA_F], TEAL, kind=\"gap\")], u=80), side(*[frame(s, pad=10) for s in (shp(\"circle\", 80), draw([P(PARA, TEAL)], u=160), shp(\"square\", 76))], gap=20), gap=26, write=True), a=\"the blue shape in the middle: flip it over, then it fits\")",
+   "item": "dict(stars=1, prompt=\"Circle the shape you flip to fit.\", svg=stack(pic([P([(p[0] * 2, p[1] * 2) for p in PARA_F], BLU, kind=\"gap\")], u=80), side(*[frame(s, pad=10) for s in (shp(\"circle\", 80), draw([P(PARA, BLU)], u=160), shp(\"square\", 76))], gap=20), gap=26, write=True), a=\"the blue shape in the middle: flip it over, then it fits\")",
    "g": {
     "intro": "In this problem we find the shape we flip to fit.",
     "teach": "The space leans one way. The blue shape leans the other way. Flip it over.",

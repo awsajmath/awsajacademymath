@@ -1,0 +1,200 @@
+{
+ "id": "G5_Circles",
+ "module": "g5_circles",
+ "gap": "The goal is to name the parts of a circle and use diameter = 2 × radius. The Exit only doubles and halves.",
+ "new": {
+  "exit-0": {
+   "item": "dict(prompt=\"Line A is 9 cm. What is line A? Circle. How long is line B?\", work=fixed(circ(r=110, pad=60, fs=44, lines=[dict(p1=(0, 0), p2=on(45), col=\"#1c1c1c\"), dict(p1=on(280), p2=on(100), col=\"#1c1c1c\")], labels=[(0.88, -0.86, \"A\"), (1.22, 0.24, \"B\")]), 32) + fr(pick(\"radius\", \"diameter\", \"center\")) + AN(fr(\"B = {B} cm\"), \"18\"), a=\"radius; line B is 18 cm\")",
+   "g": {
+    "intro": "In this problem we name a line in a circle. Then we find the length of the other line.",
+    "teach": "A radius goes from the center to the edge. A diameter goes edge to edge through the center: 2 × 9 = 18 cm.",
+    "how": [
+     "Line A: center to edge. It is a radius.",
+     "Line B: edge to edge through the center. It is a diameter.",
+     "Diameter = 2 × radius: 2 × 9 = 18."
+    ],
+    "say": "Line A is a [radius]. / Line B is a *diameter*. | 2 × 9 = [18]. / Line B is [18] cm.",
+    "tier": "Trace line A with a finger first. Where does it start?",
+    "watch": "Writing 9 (thinks all lines are the same length). Response: “How many radii fit on line B?”",
+    "concrete": [
+     "Fold a paper circle in half. Open it: the fold is a diameter.",
+     "Fold again. Each half of a fold is a radius.",
+     "Write 9 cm on each half of line B: 9 + 9 = 18 cm."
+    ],
+    "visual": [
+     "Draw a circle, a radius and a diameter.",
+     "Write 9 cm on the radius.",
+     "Write 9 and 9 on the 2 halves of the diameter."
+    ],
+    "words": "Does the line start at the center, or does it go edge to edge?",
+    "best": [
+     {
+      "k": "barmodel",
+      "mode": "equal",
+      "groups": 2,
+      "each": 9,
+      "total": "?",
+      "answer": 18,
+      "unit": "cm"
+     },
+     {
+      "k": "ruler",
+      "unit": "cm",
+      "length": 15,
+      "start": 0,
+      "end": 9,
+      "mm": true
+     },
+     {
+      "k": "equalgroups",
+      "groups": 2,
+      "each": 9,
+      "total": "?",
+      "answer": 18
+     }
+    ]
+   },
+   "g3": {
+    "say": "Do the exit ticket on your own, then check how you feel.",
+    "ask": "Where does line A start? What is half of 7?",
+    "right": "1: radius, 18 cm · 2: 3.5 m",
+    "mistake": "Circles diameter for line A: line A stops at the center."
+   },
+   "steps": {
+    "goal": "We find: the name of line A and the length of line B.",
+    "steps": [
+     "Line A goes from the center to the edge.",
+     "So line A is a radius. It is 9 cm.",
+     "Line B goes edge to edge through the center. It is a diameter: 2 radii.",
+     "So 2 × 9 = 18. Line B is 18 cm."
+    ],
+    "why": "2 radii of 9 cm go edge to edge through the center: 9 + 9 = 18.",
+    "say": [
+     "Line A is a radius.",
+     "Line B is a diameter.",
+     "2 × 9 = 18 cm."
+    ],
+    "answer": "Line A is a radius. Line B is 18 cm.",
+    "keep": [
+     {
+      "k": "own",
+      "marks": [
+       [
+        "line",
+        170,
+        170,
+        247.8,
+        92.2,
+        "r"
+       ]
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "line",
+        170,
+        170,
+        247.8,
+        92.2,
+        "r"
+       ],
+       [
+        "t",
+        196,
+        112,
+        "9",
+        "r",
+        36
+       ]
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "line",
+        61.7,
+        150.9,
+        278.3,
+        189.1,
+        "b"
+       ],
+       [
+        "t",
+        112,
+        196,
+        "9",
+        "b",
+        36
+       ],
+       [
+        "t",
+        224,
+        212,
+        "9",
+        "b",
+        36
+       ]
+      ]
+     },
+     [
+      {
+       "k": "own",
+       "marks": [
+        [
+         "line",
+         61.7,
+         150.9,
+         278.3,
+         189.1,
+         "b"
+        ],
+        [
+         "t",
+         112,
+         196,
+         "9",
+         "b",
+         36
+        ],
+        [
+         "t",
+         224,
+         212,
+         "9",
+         "b",
+         36
+        ]
+       ],
+       "h": 250
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "eq",
+         "2 × 9 = {b:18} cm",
+         38
+        ]
+       ]
+      }
+     ]
+    ],
+    "pic": {
+     "first": true,
+     "see": []
+    },
+    "boxes": [
+     "18"
+    ]
+   },
+   "line": "Names a radius. Knows the diameter is 2 × the radius: 18 cm.",
+   "materials": "1 paper circle to fold, 1 ruler",
+   "pick": [
+    0
+   ]
+  }
+ }
+}

@@ -1,0 +1,11 @@
+{
+ "id": "G4_Subtract_decimals_with_different_numbers_of_decimal_places",
+ "module": "g4_subtract_decimals_with_different_numbers_of_decimal_places",
+ "gap": "The Exit needs a placeholder 0 in the top number, then an exchange in columns. No I Do column problem had this.",
+ "swap": [
+  [
+   "ido-2",
+   "youdo-1"
+  ]
+ ]
+}

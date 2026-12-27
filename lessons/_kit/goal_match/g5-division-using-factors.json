@@ -1,0 +1,148 @@
+{
+ "id": "G5_Division_using_factors",
+ "module": "g5_division_using_factors",
+ "gap": "The exit asks students to pick a factor pair. Every You Do problem gives the pair.",
+ "new": {
+  "youdo-4": {
+   "item": "dict(stars=2, prompt=\"Use factors. Pick a factor pair.\", work=AN(frs(\"18 = {B} × {B}\", \"1,350 ÷ 18 = {B}\"), \"2\", \"9\", \"75\"), a=\"18 = 2 × 9: 1,350 ÷ 2 = 675, 675 ÷ 9 = 75. 3 × 6 works too.\")",
+   "g": {
+    "intro": "In this problem we pick a factor pair of 18, then divide 1,350 by 18.",
+    "teach": "18 = 2 × 9, so ÷ 2 and then ÷ 9 is the same as ÷ 18.",
+    "how": [
+     "Pick a factor pair of 18: 2 × 9.",
+     "1,350 ÷ 2 = 675.",
+     "675 ÷ 9 = 75.",
+     "Check: 75 × 18 = 1,350."
+    ],
+    "say": "18 = 2 × 9. / I divide by 2, / then by *9*. | 1,350 ÷ 2 = [675]. / [675] ÷ 9 = [75].",
+    "tier": "Give the pair 2 × 9. Student divides 2 times.",
+    "watch": "Using 10 and 8. Response: “10 + 8 = 18. Does 10 × 8 make 18?”",
+    "concrete": [
+     "Build 18 as an array: 2 rows of 9.",
+     "Share 1,350 (place value counters) into 2 equal groups: 675 each.",
+     "Share one group of 675 into 9 equal groups: 75 each."
+    ],
+    "visual": [
+     "Bar of 1,350 cut into 2 parts of 675.",
+     "Cut one part into 9: 75."
+    ],
+    "words": "Which 2 numbers multiply to make 18? Pick an easy pair.",
+    "best": [
+     {
+      "k": "array",
+      "rows": 2,
+      "cols": 9,
+      "showTotal": true
+     },
+     {
+      "k": "column",
+      "op": "÷",
+      "a": 675,
+      "b": 9,
+      "mode": "steps",
+      "layout": "short"
+     },
+     {
+      "k": "barmodel",
+      "mode": "share",
+      "total": 1350,
+      "groups": 2,
+      "each": "?",
+      "answer": 675
+     }
+    ]
+   },
+   "g3": {
+    "say": "Pick the pair that is easy for you.",
+    "ask": "Which factor pair of 18 will you use?",
+    "right": "18 = 2 × 9 (or 3 × 6). 1,350 ÷ 18 = 75",
+    "mistake": "Divides by 10, then by 8: 10 + 8 is 18, but 10 × 8 is 80."
+   },
+   "steps": {
+    "goal": "We find: 1,350 ÷ 18 with a factor pair.",
+    "steps": [
+     "Pick a factor pair of 18: 2 × 9 = 18.",
+     "Divide by 2 first, then by 9. Work out 1,350 ÷ 2.",
+     "1,350 ÷ 2 = 675. Now work out 675 ÷ 9.",
+     "So 675 ÷ 9 = 75. 1,350 ÷ 18 = 75."
+    ],
+    "why": "2 × 9 = 18, so ÷ 2 and then ÷ 9 is the same as ÷ 18. 3 × 6 works too.",
+    "say": [
+     "18 = 2 × 9.",
+     "1,350 ÷ 2 = 675.",
+     "675 ÷ 9 = 75."
+    ],
+    "answer": "18 = 2 × 9. 1,350 ÷ 18 = 75.",
+    "keep": [
+     {
+      "k": "tree",
+      "t": [
+       18,
+       2,
+       9
+      ]
+     },
+     [
+      {
+       "k": "tree",
+       "t": [
+        18,
+        2,
+        9
+       ]
+      },
+      {
+       "k": "mach",
+       "in": "1,350",
+       "ops": [
+        "÷ 2",
+        "÷ 9"
+       ],
+       "out": "?",
+       "mid": [
+        "?"
+       ]
+      }
+     ],
+     {
+      "k": "mach",
+      "in": "1,350",
+      "ops": [
+       "÷ 2",
+       "÷ 9"
+      ],
+      "out": "?",
+      "mid": [
+       "675"
+      ]
+     },
+     [
+      {
+       "k": "mach",
+       "in": "1,350",
+       "ops": [
+        "÷ 2",
+        "÷ 9"
+       ],
+       "out": "75",
+       "mid": [
+        "675"
+       ]
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "eq",
+         "1,350 ÷ 18 = {b:75}",
+         36
+        ]
+       ]
+      }
+     ]
+    ]
+   },
+   "materials": "18 counters, place value counters"
+  }
+ }
+}

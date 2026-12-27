@@ -1,11 +1,182 @@
 {
  "id": "PK_Visualise_from_different_positions",
  "module": "pk_visualise_from_different_positions",
- "gap": "A You Do asked for the top view: not the goal, and no I Do shows it. Now students practice what they can see from one side.",
+ "gap": "We Do 3 and You Do 2 asked for the top view: not the goal, and no I Do shows it. Now students say and find what they can see from one side.",
  "swap": [
   [
    "youdo-2",
    "youdo-1"
   ]
- ]
+ ],
+ "new": {
+  "wedo-2": {
+   "item": "dict(prompt=\"Find the duck. Explain: who can see it?\", svg=side(view([(\"house\", 130, 190, 170)], \"Ali sees\"), view([(\"house\", 130, 170, 150), (\"duck\", 120, 195, 70)], \"Sara sees\"), gap=40), work=\"\", a=\"Sara: “I can see the duck. It is in front of the house.” Ali: “I can't see the duck.” (The house is in the way.)\", notes=\"Hide a toy duck behind a toy house. Ali sits on one side, Sara on the other side. ASK Ali: 'Can you see the duck?' (no) ASK Sara: 'Can you see the duck? Where is it?' (in front of the house) Children move and check.\")",
+   "g": {
+    "intro": "In this problem we find who can see the duck.",
+    "teach": "For Ali, the house is in the way. Sara looks from the other side and sees the duck.",
+    "how": [
+     "Look at what Ali sees: no duck.",
+     "Look at what Sara sees.",
+     "Say: “Sara can see the duck.”"
+    ],
+    "say": "When I *move*, / I can see more. | Ali [can't see] / the duck. / Sara [can see] it.",
+    "tier": "Act it out: hide a real toy duck behind a box. The child walks to the other side.",
+    "watch": "Saying the duck is gone. Response: “It is still there. The house is in the way.”",
+    "concrete": [
+     "Put a toy duck behind a toy house or box.",
+     "Look from one side: no duck.",
+     "Walk to the other side: there it is."
+    ],
+    "visual": [
+     "Point to the house in the first picture.",
+     "Point to the duck in the second picture."
+    ],
+    "words": "Who can see the duck? What is in the way for Ali?",
+    "best": [
+     {
+      "k": "topview",
+      "job": "view",
+      "a": "duck",
+      "b": "house",
+      "ask": "hidden"
+     },
+     {
+      "k": "turns",
+      "job": "board",
+      "a": "duck",
+      "b": "house",
+      "hidden": true
+     }
+    ]
+   },
+   "g3": {
+    "say": "Look at what Ali and Sara see.",
+    "ask": "Who can see the duck? Where is it?",
+    "right": "Sara can. It is in front of the house. Ali can't.",
+    "mistake": "Says the duck is gone: does not look from the other side."
+   },
+   "steps": {
+    "goal": "We find: who can see the duck.",
+    "steps": [
+     "Look at the house.",
+     "What Ali sees: is there a duck?",
+     "No duck. What does Sara see?",
+     "So Sara can see the duck. Ali can't."
+    ],
+    "why": "For Ali, the house is in the way. Sara sees the other side.",
+    "say": [
+     "Ali can't see the duck.",
+     "Sara can see the duck."
+    ],
+    "answer": "Sara can see the duck. It is in front of the house. Ali can't see it.",
+    "keep": [
+     {
+      "k": "own",
+      "crop": [
+       0,
+       0,
+       604,
+       304
+      ]
+     },
+     {
+      "k": "own",
+      "crop": [
+       0,
+       0,
+       604,
+       304
+      ],
+      "marks": [
+       [
+        "t",
+        141,
+        290,
+        "?",
+        "k",
+        30
+       ]
+      ]
+     },
+     {
+      "k": "own",
+      "crop": [
+       0,
+       0,
+       604,
+       304
+      ],
+      "marks": [
+       [
+        "t",
+        141,
+        290,
+        "no duck",
+        "k",
+        28
+       ],
+       [
+        "t",
+        463,
+        290,
+        "?",
+        "k",
+        30
+       ]
+      ]
+     },
+     {
+      "k": "own",
+      "crop": [
+       0,
+       0,
+       604,
+       304
+      ],
+      "marks": [
+       [
+        "t",
+        141,
+        290,
+        "no duck",
+        "k",
+        28
+       ],
+       [
+        "ring",
+        402,
+        112,
+        106,
+        92,
+        "b"
+       ],
+       [
+        "t",
+        463,
+        290,
+        "I see it",
+        "b",
+        28
+       ]
+      ]
+     }
+    ],
+    "pic": {
+     "first": true,
+     "see": []
+    }
+   },
+   "draw": [
+    [
+     "ring",
+     402,
+     112,
+     106,
+     92,
+     "r"
+    ]
+   ],
+   "materials": "1 toy duck, 1 toy house or box"
+  }
+ }
 }

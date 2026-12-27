@@ -52,12 +52,35 @@
       "k": "scale",
       "mode": "balance",
       "left": [
+       "spoon"
+      ],
+      "right": [
+       "bottle"
+      ],
+      "task": {
+       "t": "heavy",
+       "a": "spoon",
+       "b": "bottle",
+       "h": 1,
+       "ask": "heavier"
+      }
+     },
+     {
+      "k": "scale",
+      "mode": "balance",
+      "left": [
        "ball"
       ],
       "right": [
-       "cup",
-       "cup"
-      ]
+       "melon"
+      ],
+      "task": {
+       "t": "heavy",
+       "a": "ball",
+       "b": "melon",
+       "h": 1,
+       "ask": "lighter"
+      }
      }
     ]
    },

@@ -1,0 +1,40 @@
+{
+ "id": "G4_Extend_growing_shape_patterns",
+ "module": "g4_extend_growing_shape_patterns",
+ "gap": "We Do 2 adds 2, then 3, then 4, and no I Do showed this kind. The Exit did not ask what is added each step, the first part of the goal.",
+ "swap": [
+  [
+   "ido-1",
+   "wedo-1"
+  ]
+ ],
+ "new": {
+  "exit-0": {
+   "item": "dict(OLD, svg=P(SR(\"line\", 3, a=3, b=-1, s=30, gap=24, draw_next=False), __import__(\"defs._w09_g3g4\", fromlist=[\"_wr\"])._wr(__import__(\"svg\")._svg(460, 44, \"<rect x=\\\"104\\\" y=\\\"3\\\" width=\\\"346\\\" height=\\\"38\\\" rx=\\\"8\\\" fill=\\\"none\\\" stroke=\\\"#888\\\" stroke-width=\\\"2\\\" stroke-dasharray=\\\"7 5\\\"/><text x=\\\"8\\\" y=\\\"30\\\" font-size=\\\"22\\\" font-weight=\\\"700\\\" font-family=\\\"Andika, sans-serif\\\" fill=\\\"#555\\\">Step 4</text>\"))), work=S(\"Each step adds □ squares.\", \"Step 4 has □ squares.\"), a=\"Adds 3. Step 4 has 11 squares (2, 5, 8, 11).\")",
+   "text": [
+    [
+     "Tier 2-3",
+     "Tier 2-3"
+    ]
+   ],
+   "g3": {
+    "say": "Work alone and show me what you learned today.",
+    "ask": "How many squares are added each step?",
+    "right": "Adds 3 · Step 4 has 11 squares (2, 5, 8, 11)",
+    "mistake": "Writes 10: adds 2 each step, not 3."
+   },
+   "steps_set": {
+    "goal": "We find: how many squares are added, and how many are in step 4.",
+    "boxes": [
+     "3",
+     "11"
+    ],
+    "answer": "Each step adds 3. Step 4 has 11 squares (2, 5, 8, 11)."
+   },
+   "show": [
+    "3",
+    "11"
+   ]
+  }
+ }
+}

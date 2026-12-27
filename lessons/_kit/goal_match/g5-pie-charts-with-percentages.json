@@ -1,0 +1,253 @@
+{
+ "id": "G5_Pie_charts_with_percentages",
+ "module": "g5_pie_charts_with_percentages",
+ "gap": "The goal is to read a pie chart, but the Exit had no pie chart and used the numbers and answers of I Do 2 and 3.",
+ "new": {
+  "exit-0": {
+   "item": "dict(wide=True, prompt=\"250 children chose a club. How many chose chess?\", svg=piechart([(\"Art\", 50), (\"Chess\", 30), (\"Football\", 20)], r=150, fs=40), work=AN(fr(\"{B} children\"), \"75\"), a=\"75\")",
+   "g": {
+    "intro": "In this problem we read a percent and find the part.",
+    "teach": "Chess is 30%. 10% of 250 is 25, so 30% is 75.",
+    "how": [
+     "Read the key. Chess is 30%.",
+     "Find 10%: 250 ÷ 10 = 25.",
+     "30% is 3 times 10%: 3 × 25 = 75."
+    ],
+    "say": "30% is / *3 groups* of 10%. | 10% of 250 = [25]. / 3 × [25] = [75] children.",
+    "tier": "Find 10% of 250 first. Then make 30%.",
+    "watch": "Writing 30. Response: “That is the percent. How many children is it?”",
+    "concrete": [
+     "Share 25 ten rods (250) into 10 equal piles: 25 in each. Each pile is 10%.",
+     "30% is 3 piles: 75."
+    ],
+    "visual": [
+     "Draw a bar of 250 split into 10 parts of 25.",
+     "Shade 3 parts for 30%: 75."
+    ],
+    "words": "What percent is chess? What is 10% of 250?",
+    "best": [
+     {
+      "k": "doublenumberline",
+      "top": {
+       "from": 0,
+       "to": 100,
+       "step": 10,
+       "label": "%"
+      },
+      "bottom": {
+       "from": 0,
+       "to": 250,
+       "step": 25,
+       "label": "children"
+      },
+      "pairs": [
+       [
+        30,
+        "?"
+       ]
+      ],
+      "answers": [
+       75
+      ]
+     },
+     {
+      "k": "barmodel",
+      "mode": "share",
+      "total": 250,
+      "groups": 10,
+      "each": "?",
+      "fits": "Find 30% of 250.",
+      "gets": 75
+     },
+     {
+      "k": "decimalgrid",
+      "shaded": 30
+     }
+    ]
+   },
+   "g3": {
+    "say": "Do the exit ticket on your own, then check how you feel.",
+    "ask": "What percent is chess? What is 10% of 250?",
+    "right": "1: 75 · 2: 140",
+    "mistake": "Writes 30: writes the percent, not the number of children."
+   },
+   "steps": {
+    "goal": "We find: how many children chose chess.",
+    "steps": [
+     "The whole circle is 100%: all 250 children. Chess is 30%.",
+     "Find 10% first: 250 ÷ 10 = 25.",
+     "30% is 3 times 10%. Multiply: 3 × 25.",
+     "So 3 × 25 = 75. 75 children chose chess."
+    ],
+    "why": "10% of 250 is 25, and 30% is 3 times 10%.",
+    "say": [
+     "10% of 250 is 25.",
+     "30% is 3 times 10%.",
+     "3 × 25 = 75."
+    ],
+    "answer": "75 children",
+    "keep": [
+     {
+      "k": "pie",
+      "pies": [
+       {
+        "parts": [
+         [
+          50,
+          "art 50%",
+          "b"
+         ],
+         [
+          30,
+          "chess 30%",
+          "y"
+         ],
+         [
+          20,
+          "football 20%",
+          "g"
+         ]
+        ],
+        "t": "250 children",
+        "ring": [
+         1
+        ]
+       }
+      ]
+     },
+     [
+      {
+       "k": "pie",
+       "pies": [
+        {
+         "parts": [
+          [
+           50,
+           "art 50%",
+           "b"
+          ],
+          [
+           30,
+           "chess 30%",
+           "y"
+          ],
+          [
+           20,
+           "football 20%",
+           "g"
+          ]
+         ],
+         "t": "250 children",
+         "ring": [
+          1
+         ]
+        }
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "10% of 250 = 25"
+       ]
+      }
+     ],
+     [
+      {
+       "k": "pie",
+       "pies": [
+        {
+         "parts": [
+          [
+           50,
+           "art 50%",
+           "b"
+          ],
+          [
+           30,
+           "chess 30%",
+           "y"
+          ],
+          [
+           20,
+           "football 20%",
+           "g"
+          ]
+         ],
+         "t": "250 children",
+         "ring": [
+          1
+         ]
+        }
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "30% = 3 × 10%",
+        "3 × 25 = ?"
+       ]
+      }
+     ],
+     [
+      {
+       "k": "pie",
+       "pies": [
+        {
+         "parts": [
+          [
+           50,
+           "art 50%",
+           "b"
+          ],
+          [
+           30,
+           "chess: 75",
+           "y"
+          ],
+          [
+           20,
+           "football 20%",
+           "g"
+          ]
+         ],
+         "t": "250 children",
+         "ring": [
+          1
+         ]
+        }
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "3 × 25 = 75"
+       ]
+      }
+     ]
+    ],
+    "pic": {
+     "first": true,
+     "see": []
+    }
+   },
+   "show": [
+    "75",
+    "140"
+   ],
+   "line": "75 children. Shows: reads a percent and finds the part.",
+   "materials": "25 ten rods, 1 paper circle"
+  },
+  "exit-1": {
+   "item": "dict(OLD, prompt=\"A 10% part is worth 14. Find the total.\", work=AN(fr(\"Total = {B}\"), \"140\"), a=\"140\")",
+   "num": {
+    "12": "14",
+    "120": "140",
+    "1.2": "1.4"
+   },
+   "show": [
+    "75",
+    "140"
+   ]
+  }
+ }
+}

@@ -30,8 +30,11 @@
     "words": "1 hand is 5. What is 5 more?",
     "best": [
      {
-      "k": "fingers",
-      "n": 5
+      "k": "equalgroups",
+      "groups": 4,
+      "each": 5,
+      "total": 20,
+      "item": "fingers"
      },
      {
       "k": "numberline",

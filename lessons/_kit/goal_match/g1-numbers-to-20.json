@@ -3,10 +3,7 @@
  "module": "g1_numbers_to_20",
  "gap": "The Exit was only 10 + 1. It did not ask students to read a number word. Now it asks both, and an I Do shows how to pick the word.",
  "swap": [
-  [
-   "ido-1",
-   "wedo-2"
-  ]
+  ["ido-1", "youdo-12"]
  ],
  "new": {
   "exit-0": {

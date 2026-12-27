@@ -31,9 +31,9 @@ D['pk-select-shapes-for-a-purpose'] = [Q('The triangle fits the tent', 'the tria
 def roof(tri='', leg='', low='', word=''):
     """The roof with 2 spaces. tri / leg = 1 the piece is in its space. low = 'tri' the triangle point down below, 'up' point up, 'leg' the blue shape as on the slide, 'over' after the flip."""
     T, L = pg((92, 6), (174, 84), (10, 84)), pg((96, 6), (258, 6), (340, 84), (178, 84))
-    s = path(T, PINK if tri else '#F3F4F6', 3) + path(L, TEAL if leg else '#F3F4F6', 3)
-    X = {'tri': (pg((10, 108), (174, 108), (92, 186)), PINK), 'up': (pg((92, 108), (174, 186), (10, 186)), PINK), 'leg': (pg((178, 108), (340, 108), (258, 186), (96, 186)), TEAL), 'over': (pg((96, 108), (258, 108), (340, 186), (178, 186)), TEAL)}
-    if low: s += path(X[low][0], X[low][1], 3) + (tx({'tri': 230, 'up': 230}.get(low, 48), 156, word, 26, RED) if word else '')
+    s = path(T, RED if tri else '#F3F4F6', 3) + path(L, BLUE if leg else '#F3F4F6', 3)
+    X = {'tri': (pg((10, 108), (174, 108), (92, 186)), RED), 'up': (pg((92, 108), (174, 186), (10, 186)), RED), 'leg': (pg((178, 108), (340, 108), (258, 186), (96, 186)), BLUE), 'over': (pg((96, 108), (258, 108), (340, 186), (178, 186)), BLUE)}
+    if low: s += path(X[low][0], X[low][1], 3) + (tx({'tri': 230, 'up': 230}.get(low, 48), 156, word, 26, INK) if word else '')
     return SV(350, 192 if low else 92, s)
 
 D['pk-manipulate-shapes'] = [Q('Turn the triangle. Flip the blue shape', 'turn, then flip', [

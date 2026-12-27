@@ -1,0 +1,719 @@
+{
+ "id": "G5_Translations",
+ "module": "g5_translations",
+ "gap": "The goal is to translate points and shapes. The Exit and the You Do move only points, and We Do 3 has no translation.",
+ "swap": [
+  [
+   "youdo-1",
+   "youdo-2"
+  ]
+ ],
+ "new": {
+  "exit-0": {
+   "item": "dict(prompt=\"Translate the triangle 3 squares left and 5 squares down.\", svg=GW(qgrid(-3, 5, -5, 4, cell=40, fs=24, shapes=[([(1, 1), (4, 1), (1, 3)], SH_A, \"\")])), work=\"\", a=\"New vertices (−2, −4), (1, −4), (−2, −2).\")",
+   "g": {
+    "intro": "In this problem we translate a triangle.",
+    "teach": "Every vertex moves the same way: 3 left and 5 down. The size does not change.",
+    "how": [
+     "Start at 1 vertex: (1, 1).",
+     "Count 3 left, 5 down: (−2, −4).",
+     "Move the other 2 vertices the same way.",
+     "Join the 3 new vertices."
+    ],
+    "say": "*Every vertex* moves / 3 left and 5 down. | The new vertices are / [(−2, −4)], [(1, −4)] / and [(−2, −2)].",
+    "tier": "Move 1 vertex only: (1, 1). Then the other 2.",
+    "watch": "Moving only 1 vertex. Response: “Every vertex moves the same way.”",
+    "concrete": [
+     "Trace the triangle on tracing paper.",
+     "Slide the paper 3 squares left and 5 squares down. Do not turn it.",
+     "Mark the 3 new vertices. Join them."
+    ],
+    "visual": [
+     "Mark each vertex with a dot.",
+     "Draw an arrow 3 left, then 5 down.",
+     "Join the new dots with a ruler."
+    ],
+    "words": "Pick 1 vertex. Count 3 left, then 5 down. Do the same for each vertex.",
+    "best": [
+     {
+      "k": "gridmap",
+      "job": "slide",
+      "pts": [
+       [
+        1,
+        1
+       ],
+       [
+        4,
+        1
+       ],
+       [
+        1,
+        3
+       ]
+      ],
+      "by": [
+       -3,
+       -5
+      ],
+      "x0": -5,
+      "x1": 5,
+      "y0": -5,
+      "y1": 5
+     },
+     {
+      "k": "grid",
+      "cols": 10,
+      "rows": 10
+     },
+     {
+      "k": "datatable",
+      "cols": [
+       "x − 3",
+       "y − 5"
+      ],
+      "rows": [
+       "(1, 1)",
+       "(4, 1)",
+       "(1, 3)"
+      ],
+      "data": [
+       [
+        "−2",
+        "−4"
+       ],
+       [
+        "1",
+        "−4"
+       ],
+       [
+        "−2",
+        "−2"
+       ]
+      ],
+      "corner": "Old vertex"
+     }
+    ]
+   },
+   "g3": {
+    "say": "Do the exit ticket on your own, then check how you feel.",
+    "ask": "Where does the vertex (1, 1) go?",
+    "right": "1: triangle at (−2, −4), (1, −4), (−2, −2) · 2: 4 squares right and 3 squares down",
+    "mistake": "Leaves a gap of 5 squares for 1: counts from the edge of the triangle, not from a vertex."
+   },
+   "steps": {
+    "goal": "We draw: the triangle after the move.",
+    "steps": [
+     "Start at the vertex (1, 1).",
+     "Count 3 squares left and 5 squares down. Mark (−2, −4).",
+     "Move (4, 1) and (1, 3) the same way. Mark (1, −4) and (−2, −2).",
+     "So join the 3 new vertices. It is the same size and faces the same way."
+    ],
+    "why": "Every vertex moves 3 left and 5 down, so the triangle keeps its size.",
+    "say": [
+     "Every vertex moves.",
+     "3 left and 5 down.",
+     "Same shape, same size."
+    ],
+    "answer": "New vertices (−2, −4), (1, −4), (−2, −2).",
+    "keep": [
+     {
+      "k": "own",
+      "marks": [
+       [
+        "dot",
+        203.2,
+        156,
+        "r"
+       ]
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "dot",
+        203.2,
+        156,
+        "r"
+       ],
+       [
+        "arrow",
+        203.2,
+        156,
+        83.2,
+        156,
+        "o"
+       ],
+       [
+        "arrow",
+        83.2,
+        156,
+        83.2,
+        356,
+        "g"
+       ],
+       [
+        "dot",
+        83.2,
+        356,
+        "r"
+       ]
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "dot",
+        83.2,
+        356,
+        "r"
+       ],
+       [
+        "dot",
+        203.2,
+        356,
+        "r"
+       ],
+       [
+        "dot",
+        83.2,
+        276,
+        "r"
+       ]
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "path",
+        "M83.2,356 L203.2,356 L83.2,276 Z",
+        "b"
+       ],
+       [
+        "dot",
+        83.2,
+        356,
+        "r"
+       ],
+       [
+        "dot",
+        203.2,
+        356,
+        "r"
+       ],
+       [
+        "dot",
+        83.2,
+        276,
+        "r"
+       ]
+      ]
+     }
+    ],
+    "pic": {
+     "first": true,
+     "see": []
+    }
+   },
+   "line": "A triangle of the same size at (−2, −4), (1, −4), (−2, −2).",
+   "materials": "1 grid, tracing paper, 1 ruler",
+   "draw": [
+    [
+     "path",
+     "M83.2,356 L203.2,356 L83.2,276 Z",
+     "b"
+    ]
+   ]
+  },
+  "ido-2": {
+   "item": "dict(prompt=\"Complete the translation from (−4, 1) to (2, −3).\", svg=None, work=AN(fr(\"{B} squares right and {B} squares down\"), \"6\", \"4\"), a=\"6 squares right and 4 squares down\")",
+   "g": {
+    "intro": "In this problem we describe a translation from 2 points.",
+    "teach": "The change in x is the move right or left. The change in y is the move up or down.",
+    "how": [
+     "x: −4 to 2. Count: 4 to get to 0, then 2 more. 6 right.",
+     "y: 1 to −3. Count: 1 to get to 0, then 3 more. 4 down."
+    ],
+    "say": "I count *x*, then *y*. / −4 to 2 is [6] right. | 1 to −3 is [4] down. / [6] right and [4] down.",
+    "tier": "Smaller: from (1, 1) to (3, 4) first. How many right? How many up?",
+    "watch": "Writing 2 right (4 − 2). Response: “Count across 0: −4 to 0, then 0 to 2.”",
+    "concrete": [
+     "Put a counter on (−4, 1) on a grid.",
+     "Slide it right to 2. Count the squares: 6.",
+     "Slide it down to −3. Count: 4."
+    ],
+    "visual": [
+     "Mark both points on a grid.",
+     "Draw an arrow right, then an arrow down.",
+     "Write 6 right and 4 down."
+    ],
+    "words": "Look at x first. Then look at y. Count the squares across 0.",
+    "best": [
+     {
+      "k": "numberline",
+      "from": -5,
+      "to": 5,
+      "step": 1,
+      "labels": "all",
+      "jumps": [
+       [
+        -4,
+        2,
+        "6 right"
+       ]
+      ]
+     },
+     {
+      "k": "numberline",
+      "from": -5,
+      "to": 5,
+      "step": 1,
+      "labels": "all",
+      "jumps": [
+       [
+        1,
+        -3,
+        "4 down"
+       ]
+      ]
+     },
+     {
+      "k": "grid",
+      "cols": 10,
+      "rows": 10
+     }
+    ]
+   },
+   "g3": {
+    "say": "First I look at x: −4 to 2. Then I look at y: 1 to −3.",
+    "ask": "How many squares from −4 to 2?",
+    "right": "6 squares right and 4 squares down",
+    "mistake": "Writes 2 right: does 4 − 2 and does not count across 0."
+   },
+   "steps": {
+    "goal": "We find: how many squares right and down.",
+    "steps": [
+     "Mark the 2 points: (−4, 1) and (2, −3).",
+     "x goes from −4 to 2: 4 squares to 0, then 2 more. That is 6 right.",
+     "y goes from 1 to −3: 1 square to 0, then 3 more. That is 4 down.",
+     "So the move is 6 squares right and 4 squares down."
+    ],
+    "why": "x changes when we move right or left. y changes when we move up or down.",
+    "say": [
+     "I count x, then y.",
+     "−4 to 2: 6 right.",
+     "1 to −3: 4 down."
+    ],
+    "answer": "6 squares right and 4 squares down",
+    "keep": [
+     {
+      "k": "grid",
+      "x": [
+       -5,
+       3
+      ],
+      "y": [
+       -4,
+       2
+      ],
+      "pts": [
+       [
+        -4,
+        1,
+        "",
+        "r"
+       ],
+       [
+        2,
+        -3,
+        "",
+        "b"
+       ]
+      ],
+      "arrows": []
+     },
+     {
+      "k": "grid",
+      "x": [
+       -5,
+       3
+      ],
+      "y": [
+       -4,
+       2
+      ],
+      "pts": [
+       [
+        -4,
+        1,
+        "",
+        "r"
+       ],
+       [
+        2,
+        -3,
+        "",
+        "b"
+       ]
+      ],
+      "arrows": [
+       [
+        -4,
+        1,
+        2,
+        1,
+        "6 right"
+       ]
+      ]
+     },
+     {
+      "k": "grid",
+      "x": [
+       -5,
+       3
+      ],
+      "y": [
+       -4,
+       2
+      ],
+      "pts": [
+       [
+        -4,
+        1,
+        "",
+        "r"
+       ],
+       [
+        2,
+        -3,
+        "",
+        "b"
+       ]
+      ],
+      "arrows": [
+       [
+        -4,
+        1,
+        2,
+        1,
+        "6 right"
+       ],
+       [
+        2,
+        1,
+        2,
+        -2.8,
+        "4 down"
+       ]
+      ]
+     },
+     [
+      {
+       "k": "grid",
+       "x": [
+        -5,
+        3
+       ],
+       "y": [
+        -4,
+        2
+       ],
+       "pts": [
+        [
+         -4,
+         1,
+         "",
+         "r"
+        ],
+        [
+         2,
+         -3,
+         "",
+         "b"
+        ]
+       ],
+       "arrows": [
+        [
+         -4,
+         1,
+         2,
+         1,
+         ""
+        ],
+        [
+         2,
+         1,
+         2,
+         -2.8,
+         ""
+        ]
+       ]
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "eq",
+         "{b:6} right, {b:4} down",
+         34
+        ]
+       ]
+      }
+     ]
+    ],
+    "pic": {
+     "first": true,
+     "see": []
+    },
+    "boxes": [
+     "6",
+     "4"
+    ]
+   },
+   "materials": "1 grid, 1 counter"
+  },
+  "wedo-2": {
+   "like": "ido-2",
+   "item": "dict(prompt=\"(−3, 4) is translated 5 squares right and 6 squares down. Write the new coordinates.\", svg=None, work=AN(XY, \"2\", \"−2\"), a=\"(2, −2)\")",
+   "g": {
+    "intro": "In this problem we translate a point.",
+    "teach": "Right adds to x. Down takes away from y.",
+    "how": [
+     "x: −3 + 5 = 2.",
+     "y: 4 − 6 = −2. Count down past 0.",
+     "Write (2, −2)."
+    ],
+    "say": "Right changes *x*. / Down changes *y*. | −3 + 5 = [2]. / 4 − 6 = [−2]. / The point is [(2, −2)].",
+    "tier": "Smaller: (1, 2) moves 2 right and 1 down first.",
+    "watch": "Writing (2, 2). Response: “From 4, go down 6. Do we pass 0?”",
+    "concrete": [
+     "Put a counter on (−3, 4) on a grid.",
+     "Slide it 5 right, then 6 down. Count aloud.",
+     "Read the new point: (2, −2)."
+    ],
+    "visual": [
+     "Mark (−3, 4).",
+     "Draw an arrow 5 right, then 6 down.",
+     "Write the new point."
+    ],
+    "words": "Which number changes when we go right? When we go down?",
+    "best": [
+     {
+      "k": "numberline",
+      "from": -5,
+      "to": 5,
+      "step": 1,
+      "labels": "all",
+      "jumps": [
+       [
+        -3,
+        2,
+        "5 right"
+       ]
+      ]
+     },
+     {
+      "k": "numberline",
+      "from": -5,
+      "to": 5,
+      "step": 1,
+      "labels": "all",
+      "jumps": [
+       [
+        4,
+        -2,
+        "6 down"
+       ]
+      ]
+     },
+     {
+      "k": "grid",
+      "cols": 10,
+      "rows": 10
+     }
+    ]
+   },
+   "g3": {
+    "say": "Move the counter with me: 5 right, then 6 down.",
+    "ask": "What is 4 − 6?",
+    "right": "(2, −2)",
+    "mistake": "Writes (2, 2): stops counting at 0 and goes back up."
+   },
+   "steps": {
+    "goal": "We find: the new coordinates after the move.",
+    "steps": [
+     "Mark (−3, 4). The move starts here.",
+     "5 right changes x: −3 + 5 = 2.",
+     "6 down changes y: 4 − 6 = −2. Count past 0.",
+     "So the new coordinates are (2, −2)."
+    ],
+    "why": "Right and left change only x. Up and down change only y.",
+    "say": [
+     "Right changes x.",
+     "Down changes y.",
+     "The new point is (2, −2)."
+    ],
+    "answer": "(2, −2)",
+    "keep": [
+     {
+      "k": "grid",
+      "x": [
+       -4,
+       3
+      ],
+      "y": [
+       -3,
+       5
+      ],
+      "pts": [
+       [
+        -3,
+        4,
+        "",
+        "r"
+       ]
+      ],
+      "arrows": []
+     },
+     {
+      "k": "grid",
+      "x": [
+       -4,
+       3
+      ],
+      "y": [
+       -3,
+       5
+      ],
+      "pts": [
+       [
+        -3,
+        4,
+        "",
+        "r"
+       ]
+      ],
+      "arrows": [
+       [
+        -3,
+        4,
+        2,
+        4,
+        "5 right"
+       ]
+      ]
+     },
+     {
+      "k": "grid",
+      "x": [
+       -4,
+       3
+      ],
+      "y": [
+       -3,
+       5
+      ],
+      "pts": [
+       [
+        -3,
+        4,
+        "",
+        "r"
+       ],
+       [
+        2,
+        -2,
+        "",
+        "b"
+       ]
+      ],
+      "arrows": [
+       [
+        -3,
+        4,
+        2,
+        4,
+        "5 right"
+       ],
+       [
+        2,
+        4,
+        2,
+        -1.8,
+        "6 down"
+       ]
+      ]
+     },
+     [
+      {
+       "k": "grid",
+       "x": [
+        -4,
+        3
+       ],
+       "y": [
+        -3,
+        5
+       ],
+       "pts": [
+        [
+         -3,
+         4,
+         "",
+         "r"
+        ],
+        [
+         2,
+         -2,
+         "",
+         "b"
+        ]
+       ],
+       "arrows": [
+        [
+         -3,
+         4,
+         2,
+         4,
+         ""
+        ],
+        [
+         2,
+         4,
+         2,
+         -1.8,
+         ""
+        ]
+       ]
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "eq",
+         "The new point is {b:(2, −2)}",
+         34
+        ]
+       ]
+      }
+     ]
+    ],
+    "pic": {
+     "first": true,
+     "see": []
+    },
+    "boxes": [
+     "2",
+     "−2"
+    ]
+   },
+   "materials": "1 grid, 1 counter",
+   "show": [
+    "−2"
+   ]
+  }
+ }
+}

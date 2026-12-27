@@ -1,0 +1,606 @@
+{
+ "id": "G4_Convert_between_metric_and_imperial_units",
+ "module": "g4_convert_between_metric_and_imperial_units",
+ "gap": "The goal is to convert between the units, but the Exit and the I Do only went one way, and the Exit answer (8 inches is 20 cm) was in You Do 4. Feet to inches is not the goal.",
+ "new": {
+  "ido-2": {
+   "item": "dict(wide=True, prompt=\"Go the other way. 1 inch ≈ 2.5 cm. Convert cm to inches.\", svg=dnl(\"inches\", \"cm\", [0, 2, 4, 6, 8, 10, None], [0, 5, 10, 15, 20, 25, 30]), work=AN(big(\"30 cm is about {B} inches\"), \"12\"), a=\"12 inches\", notes=\"2 inches is about 5 cm. 30 cm is 6 groups of 5 cm. 6 × 2 = 12 inches.\")",
+   "g": {
+    "intro": "In this problem we go the other way: cm to inches.",
+    "teach": "2 inches is about 5 cm. 30 cm is 6 groups of 5 cm, so it is 6 groups of 2 inches: 12 inches.",
+    "how": [
+     "1 inch ≈ 2.5 cm, so 2 inches ≈ 5 cm.",
+     "Count the 5s in 30 cm: 6.",
+     "6 groups of 2 inches: 6 × 2 = 12."
+    ],
+    "say": "*2 inches* is about 5 cm. / 30 cm is 6 groups of 5. | 6 × 2 = [12]. / 30 cm is about [12] inches.",
+    "tier": "Smaller: 10 cm first. It is 2 groups of 5 cm, so 4 inches.",
+    "watch": "Writing 75 (multiplies by 2.5). Response: “An inch is longer than a cm. Do we need more inches or fewer?”",
+    "concrete": [
+     "Lay a ruler with inches on one edge and cm on the other.",
+     "Find 30 cm. Read across to the inch edge: about 12 inches."
+    ],
+    "visual": [
+     "Double number line: cm below, 0 to 30 in 5s.",
+     "Inches on top, 0, 2, 4 and so on.",
+     "Read up from 30 cm: 12 inches."
+    ],
+    "words": "We go from cm to inches. Inches are longer, so the number gets smaller.",
+    "best": [
+     {
+      "k": "doublenumberline",
+      "top": {
+       "from": 0,
+       "to": 12,
+       "step": 2,
+       "label": "inches"
+      },
+      "bottom": {
+       "from": 0,
+       "to": 30,
+       "step": 5,
+       "label": "cm"
+      }
+     },
+     {
+      "k": "ratiotable",
+      "rows": [
+       "cm",
+       "inches"
+      ],
+      "pairs": [
+       [
+        5,
+        2
+       ],
+       [
+        10,
+        4
+       ],
+       [
+        30,
+        12
+       ]
+      ]
+     },
+     {
+      "k": "convert",
+      "from": "inches",
+      "to": "cm",
+      "factor": 2.5,
+      "rows": [
+       2,
+       4,
+       12
+      ]
+     }
+    ]
+   },
+   "steps": {
+    "goal": "We find: 30 cm ≈ ? inches.",
+    "steps": [
+     "Use the fact: 1 inch ≈ 2.5 cm. So 2 inches ≈ 5 cm.",
+     "Count in 5s to 30 cm. That is 6 jumps.",
+     "Each jump is 2 inches.",
+     "So 6 × 2 = 12. 30 cm ≈ 12 inches."
+    ],
+    "why": "An inch is longer than a cm, so there are fewer inches than cm.",
+    "say": [
+     "2 inches is about 5 cm.",
+     "30 cm is 6 jumps of 5.",
+     "6 × 2 = 12 inches."
+    ],
+    "answer": "30 cm ≈ 12 inches.",
+    "keep": [
+     {
+      "k": "tab",
+      "head": [
+       "inches",
+       "cm"
+      ],
+      "rows": [
+       [
+        "1",
+        "2.5"
+       ],
+       [
+        "2",
+        "5"
+       ]
+      ]
+     },
+     {
+      "k": "line",
+      "lo": 0,
+      "hi": 30,
+      "step": 5,
+      "jumps": [
+       [
+        0,
+        5,
+        "5"
+       ],
+       [
+        5,
+        10,
+        "5"
+       ],
+       [
+        10,
+        15,
+        "5"
+       ],
+       [
+        15,
+        20,
+        "5"
+       ],
+       [
+        20,
+        25,
+        "5"
+       ],
+       [
+        25,
+        30,
+        "5"
+       ]
+      ]
+     },
+     {
+      "k": "line",
+      "lo": 0,
+      "hi": 30,
+      "step": 5,
+      "jumps": [
+       [
+        0,
+        5,
+        "2 in"
+       ],
+       [
+        5,
+        10,
+        "2 in"
+       ],
+       [
+        10,
+        15,
+        "2 in"
+       ],
+       [
+        15,
+        20,
+        "2 in"
+       ],
+       [
+        20,
+        25,
+        "2 in"
+       ],
+       [
+        25,
+        30,
+        "2 in"
+       ]
+      ]
+     },
+     [
+      {
+       "k": "line",
+       "lo": 0,
+       "hi": 30,
+       "step": 5,
+       "jumps": [
+        [
+         0,
+         5,
+         "2 in"
+        ],
+        [
+         5,
+         10,
+         "2 in"
+        ],
+        [
+         10,
+         15,
+         "2 in"
+        ],
+        [
+         15,
+         20,
+         "2 in"
+        ],
+        [
+         20,
+         25,
+         "2 in"
+        ],
+        [
+         25,
+         30,
+         "2 in"
+        ]
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "6 × 2 = 12"
+       ]
+      }
+     ]
+    ],
+    "pic": {
+     "first": true,
+     "see": []
+    }
+   },
+   "g3": {
+    "say": "2 inches is about 5 cm. Count the 5s, then count in 2s.",
+    "ask": "Do we need more inches or fewer inches than cm?",
+    "right": "12 inches",
+    "mistake": "Writes 75: multiplies 30 by 2.5."
+   },
+   "show": [
+    "12",
+    "12"
+   ],
+   "materials": "1 ruler with inches and cm"
+  },
+  "exit-0": {
+   "item": "dict(wide=True, prompt=\"1 inch ≈ 2.5 cm. Convert.\", svg=dnl(\"inches\", \"cm\", [0, 2, 4, \"\", \"\", \"\", \"\", \"\"], [0, 5, 10, 15, 20, 25, 30, 35], w=470), work=AN(big(\"35 cm is about {B} inches\"), \"14\"), a=\"14 inches\")",
+   "g": {
+    "intro": "In this problem we go the other way: cm to inches.",
+    "teach": "2 inches is about 5 cm. 35 cm is 7 groups of 5 cm, so it is 7 groups of 2 inches: 14 inches.",
+    "how": [
+     "1 inch ≈ 2.5 cm, so 2 inches ≈ 5 cm.",
+     "Count the 5s in 35 cm: 7.",
+     "7 groups of 2 inches: 7 × 2 = 14."
+    ],
+    "say": "*2 inches* is about 5 cm. / 35 cm is 7 groups of 5. | 7 × 2 = [14]. / 35 cm is about [14] inches.",
+    "tier": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+    "watch": "Writing 87.5 (multiplies by 2.5). Response: “An inch is longer than a cm. Do we need more inches or fewer?”",
+    "concrete": [
+     "Lay a ruler with inches on one edge and cm on the other.",
+     "Find 35 cm. Read across to the inch edge: about 14 inches."
+    ],
+    "visual": [
+     "Double number line: cm below, 0 to 35 in 5s.",
+     "Inches on top, 0, 2, 4 and so on.",
+     "Read up from 35 cm: 14 inches."
+    ],
+    "words": "We go from cm to inches. Inches are longer, so the number gets smaller.",
+    "best": [
+     {
+      "k": "doublenumberline",
+      "top": {
+       "from": 0,
+       "to": 14,
+       "step": 2,
+       "label": "inches"
+      },
+      "bottom": {
+       "from": 0,
+       "to": 35,
+       "step": 5,
+       "label": "cm"
+      }
+     },
+     {
+      "k": "ratiotable",
+      "rows": [
+       "cm",
+       "inches"
+      ],
+      "pairs": [
+       [
+        5,
+        2
+       ],
+       [
+        10,
+        4
+       ],
+       [
+        35,
+        14
+       ]
+      ]
+     },
+     {
+      "k": "convert",
+      "from": "inches",
+      "to": "cm",
+      "factor": 2.5,
+      "rows": [
+       2,
+       4,
+       14
+      ]
+     }
+    ]
+   },
+   "steps": {
+    "goal": "We find: 35 cm ≈ ? inches.",
+    "steps": [
+     "Use the fact: 1 inch ≈ 2.5 cm. So 2 inches ≈ 5 cm.",
+     "Count in 5s to 35 cm. That is 7 jumps.",
+     "Each jump is 2 inches.",
+     "So 7 × 2 = 14. 35 cm ≈ 14 inches."
+    ],
+    "why": "An inch is longer than a cm, so there are fewer inches than cm.",
+    "say": [
+     "2 inches is about 5 cm.",
+     "35 cm is 7 jumps of 5.",
+     "7 × 2 = 14 inches."
+    ],
+    "answer": "35 cm ≈ 14 inches.",
+    "keep": [
+     {
+      "k": "tab",
+      "head": [
+       "inches",
+       "cm"
+      ],
+      "rows": [
+       [
+        "1",
+        "2.5"
+       ],
+       [
+        "2",
+        "5"
+       ]
+      ]
+     },
+     {
+      "k": "line",
+      "lo": 0,
+      "hi": 35,
+      "step": 5,
+      "jumps": [
+       [
+        0,
+        5,
+        "5"
+       ],
+       [
+        5,
+        10,
+        "5"
+       ],
+       [
+        10,
+        15,
+        "5"
+       ],
+       [
+        15,
+        20,
+        "5"
+       ],
+       [
+        20,
+        25,
+        "5"
+       ],
+       [
+        25,
+        30,
+        "5"
+       ],
+       [
+        30,
+        35,
+        "5"
+       ]
+      ]
+     },
+     {
+      "k": "line",
+      "lo": 0,
+      "hi": 35,
+      "step": 5,
+      "jumps": [
+       [
+        0,
+        5,
+        "2 in"
+       ],
+       [
+        5,
+        10,
+        "2 in"
+       ],
+       [
+        10,
+        15,
+        "2 in"
+       ],
+       [
+        15,
+        20,
+        "2 in"
+       ],
+       [
+        20,
+        25,
+        "2 in"
+       ],
+       [
+        25,
+        30,
+        "2 in"
+       ],
+       [
+        30,
+        35,
+        "2 in"
+       ]
+      ]
+     },
+     [
+      {
+       "k": "line",
+       "lo": 0,
+       "hi": 35,
+       "step": 5,
+       "jumps": [
+        [
+         0,
+         5,
+         "2 in"
+        ],
+        [
+         5,
+         10,
+         "2 in"
+        ],
+        [
+         10,
+         15,
+         "2 in"
+        ],
+        [
+         15,
+         20,
+         "2 in"
+        ],
+        [
+         20,
+         25,
+         "2 in"
+        ],
+        [
+         25,
+         30,
+         "2 in"
+        ],
+        [
+         30,
+         35,
+         "2 in"
+        ]
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "7 × 2 = 14"
+       ]
+      }
+     ]
+    ],
+    "pic": {
+     "first": true,
+     "see": []
+    }
+   },
+   "g3": {
+    "say": "Work alone and show me what you learned today.",
+    "ask": "About how many inches is 35 cm?",
+    "right": "1: 14 inches · 2: 4.4 lb",
+    "mistake": "Writes 87.5: multiplies 35 by 2.5."
+   },
+   "line": "Goes from cm to inches: 14 inches.",
+   "materials": "1 ruler with inches and cm"
+  },
+  "youdo-2": {
+   "item": "dict(OLD, prompt=\"Use the fact: 1 mile ≈ 1.6 km. Convert.\", work=AN(big(\"3 miles is about {B} km\"), \"4.8\"), a=\"4.8 km\")",
+   "g": {
+    "intro": "In this problem we change miles to km.",
+    "teach": "Each mile is about 1.6 km, so 3 miles is 3 groups of 1.6 km.",
+    "how": [
+     "Fact: 1 mile ≈ 1.6 km.",
+     "3 groups: 1.6, 3.2, 4.8.",
+     "3 miles ≈ 4.8 km."
+    ],
+    "say": "1 mile is *about 1.6 km*. / 3 miles is 3 groups of 1.6. | 1.6, 3.2, [4.8]. / 3 miles is about [4.8] km.",
+    "tier": "Smaller: 2 miles first. 1.6 + 1.6 = 3.2 km.",
+    "watch": "Writing 4.6 (3 + 1.6). Response: “3 groups of 1.6.”",
+    "concrete": [
+     "Make 3 cards “1 mile ≈ 1.6 km”.",
+     "Add the cards: 1.6, 3.2, 4.8."
+    ],
+    "visual": [
+     "Number line in 1.6s: 3 jumps from 0.",
+     "Land on 4.8."
+    ],
+    "words": "1 mile is about 1.6 km. More miles, more groups of 1.6.",
+    "best": [
+     {
+      "k": "convert",
+      "from": "miles",
+      "to": "km",
+      "factor": 1.6,
+      "rows": [
+       1,
+       2,
+       3
+      ]
+     },
+     {
+      "k": "doublenumberline",
+      "top": {
+       "from": 0,
+       "to": 3,
+       "step": 1,
+       "label": "miles"
+      },
+      "bottom": {
+       "from": 0,
+       "to": "4.8",
+       "step": "1.6",
+       "label": "km"
+      }
+     },
+     {
+      "k": "ratiotable",
+      "rows": [
+       "miles",
+       "km"
+      ],
+      "pairs": [
+       [
+        1,
+        "1.6"
+       ],
+       [
+        2,
+        "3.2"
+       ],
+       [
+        3,
+        "4.8"
+       ]
+      ]
+     }
+    ]
+   },
+   "g3": {
+    "say": "1 mile is about 1.6 km. Count 3 groups.",
+    "ask": "What is 1.6 + 1.6 + 1.6?",
+    "right": "4.8 km",
+    "mistake": "Writes 4.6: adds 3 and 1.6."
+   },
+   "steps": {
+    "goal": "We find: 3 miles ≈ ? km.",
+    "steps": [
+     "Use the fact: 1 mile ≈ 1.6 km.",
+     "3 miles is 3 steps of 1.6 km.",
+     "So 3 miles ≈ 3 × 1.6 = 4.8 km."
+    ],
+    "why": "Each mile is about 1.6 km, so 3 of them is about 4.8.",
+    "say": [
+     "1 mile ≈ 1.6 km.",
+     "Count on 1.6 each time.",
+     "3 miles ≈ 4.8 km."
+    ],
+    "answer": "3 miles ≈ 4.8 km."
+   },
+   "materials": "3 fact cards"
+  }
+ }
+}

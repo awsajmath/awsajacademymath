@@ -1,0 +1,11 @@
+{
+ "id": "G4_Subtract_two_mixed_numbers",
+ "module": "g4_subtract_two_mixed_numbers",
+ "gap": "Exit 2 breaks a whole, but You Do 1 to 3 never did.",
+ "swap": [
+  [
+   "youdo-1",
+   "youdo-9"
+  ]
+ ]
+}

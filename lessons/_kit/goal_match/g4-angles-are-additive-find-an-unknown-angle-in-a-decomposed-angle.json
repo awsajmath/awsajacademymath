@@ -1,0 +1,434 @@
+{
+ "id": "G4_Angles_are_additive",
+ "module": "g4_angles_are_additive",
+ "gap": "The Exit gave the number sentences, so students never chose to add or to subtract. No I Do showed how to choose.",
+ "new": {
+  "ido-2": {
+   "item": "dict(OLD, prompt=\"Write + or −. Find the missing angle.\", work=AN(EQ(\"120 {B} 85 = {B}\"), \"−\", \"35\"), a=\"120° − 85° = 35°\")",
+   "g": {
+    "intro": "In this problem we choose + or −. Then we find the missing angle.",
+    "teach": "The ? is a part. Whole take away the part we know: 120° − 85° = 35°.",
+    "how": [
+     "The whole is 120°.",
+     "The ? is a part. A part is smaller than the whole. Subtract.",
+     "120 − 85 = 35."
+    ],
+    "say": "The ? is a *part*. I subtract. | 120° − 85° = [35°].",
+    "tier": "Ask first: is the ? the whole or a part? Point to the whole arc. Then subtract.",
+    "watch": "Writing 205° (adds). Response: “Can a part be bigger than the whole?”",
+    "concrete": [
+     "Open the angle maker to 120°. That is the whole.",
+     "Lay paper angle 85° inside it from the vertex.",
+     "The gap left is the missing part: 35°."
+    ],
+    "visual": [
+     "Bar model: whole 120, parts 85 and ?.",
+     "120 − 85 = 35. Check: 85 + 35 = 120."
+    ],
+    "words": "Is the ? the whole or a part? Whole: add. Part: subtract.",
+    "best": [
+     {
+      "k": "angle",
+      "deg": 120,
+      "split": 85
+     },
+     {
+      "k": "barmodel",
+      "mode": "partwhole",
+      "whole": 120,
+      "parts": [
+       85,
+       "?"
+      ],
+      "unit": "°",
+      "answer": 35
+     },
+     {
+      "k": "protractor",
+      "deg": 120
+     }
+    ]
+   },
+   "steps": {
+    "goal": "We find: + or −, and the missing angle.",
+    "boxes": [
+     "−",
+     "35"
+    ],
+    "steps": [
+     "Find the ?. It is a part, not the whole.",
+     "The whole angle is 120°. A part is smaller, so subtract.",
+     "Take 85° from 120°.",
+     "So 120° − 85° = 35°. The missing angle is 35°."
+    ],
+    "why": "The 2 parts make the whole. Check: 85° + 35° = 120°.",
+    "say": [
+     "The ? is a part.",
+     "Whole take away the part: −.",
+     "120° − 85° = 35°."
+    ],
+    "answer": "120° − 85° = 35°. The missing angle is 35°.",
+    "keep": [
+     {
+      "k": "own"
+     },
+     [
+      {
+       "k": "angle",
+       "from": 0,
+       "parts": [
+        [
+         120,
+         "120°",
+         "y"
+        ]
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "whole = 120°"
+       ]
+      }
+     ],
+     [
+      {
+       "k": "angle",
+       "from": 0,
+       "parts": [
+        [
+         85,
+         "85°",
+         "b"
+        ],
+        [
+         35,
+         "?",
+         "y"
+        ]
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "120° − 85° = ?"
+       ]
+      }
+     ],
+     [
+      {
+       "k": "angle",
+       "from": 0,
+       "parts": [
+        [
+         85,
+         "85°",
+         "b"
+        ],
+        [
+         35,
+         "35°",
+         "y"
+        ]
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "120° − 85° = 35°"
+       ]
+      }
+     ]
+    ],
+    "pic": {
+     "first": true,
+     "see": []
+    }
+   },
+   "g3": {
+    "say": "Ask first: is the ? the whole or a part?",
+    "ask": "Do we add or subtract? How do you know?",
+    "right": "120° − 85° = 35°",
+    "mistake": "Writes 205°: adds the whole and the part."
+   },
+   "materials": "paper angles, 1 angle maker"
+  },
+  "exit-0": {
+   "item": "dict(OLD, prompt=\"Write + or −. Find the whole angle.\", work=AN(EQ(\"45 {B} 25 = {B}\"), \"+\", \"70\"), a=\"45° + 25° = 70°\")",
+   "g": {
+    "intro": "In this problem we choose + or −. Then we find the whole angle.",
+    "teach": "The ? is the whole angle. The parts do not overlap, so we add them.",
+    "how": [
+     "Find the ?. It is the whole angle.",
+     "The parts are 45° and 25°. Add.",
+     "45 + 25 = 70."
+    ],
+    "say": "The ? is the *whole*. I add. | 45° + 25° = [70°].",
+    "tier": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+    "watch": "Writing 20° (45 − 25). Response: “Is the ? the whole or a part?”",
+    "concrete": [
+     "Cut paper angles: 45°, 25°.",
+     "Put them together at one vertex: no gap, no overlap.",
+     "Read the whole: 70°."
+    ],
+    "visual": [
+     "Bar model: parts 45 and 25. The whole is ?.",
+     "Add the parts: 70°."
+    ],
+    "words": "Whole angle: put the parts together.",
+    "best": [
+     {
+      "k": "angle",
+      "deg": 70,
+      "split": 45
+     },
+     {
+      "k": "barmodel",
+      "mode": "partwhole",
+      "whole": "?",
+      "parts": [
+       45,
+       25
+      ],
+      "unit": "°",
+      "answer": 70
+     },
+     {
+      "k": "protractor",
+      "deg": 70
+     }
+    ]
+   },
+   "steps": {
+    "goal": "We find: + or −, and the whole angle.",
+    "boxes": [
+     "+",
+     "70"
+    ],
+    "steps": [
+     "Find the ?. It is the whole angle.",
+     "45° and 25° are the parts. They do not overlap. Add.",
+     "So 45° + 25° = 70°. The whole angle is 70°."
+    ],
+    "why": "The parts sit side by side with no gap. Together they make the whole angle.",
+    "say": [
+     "The ? is the whole.",
+     "Put the parts together: +.",
+     "45° + 25° = 70°."
+    ],
+    "answer": "45° + 25° = 70°. The whole angle is 70°.",
+    "keep": [
+     {
+      "k": "own"
+     },
+     [
+      {
+       "k": "angle",
+       "from": 0,
+       "parts": [
+        [
+         45,
+         "45°",
+         "b"
+        ],
+        [
+         25,
+         "25°",
+         "y"
+        ]
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "45° + 25° = ?"
+       ]
+      }
+     ],
+     [
+      {
+       "k": "angle",
+       "from": 0,
+       "parts": [
+        [
+         70,
+         "70°",
+         "g"
+        ]
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "45° + 25° = 70°"
+       ]
+      }
+     ]
+    ],
+    "pic": {
+     "first": true,
+     "see": []
+    }
+   },
+   "g3": {
+    "say": "Work alone and show me what you learned today.",
+    "ask": "Is the ? the whole or a part?",
+    "right": "1: +, 70° · 2: −, 60°",
+    "mistake": "Subtracts: writes 20°."
+   },
+   "line": "Chooses + for the whole.",
+   "materials": "2 paper angles"
+  },
+  "exit-1": {
+   "item": "dict(OLD, prompt=\"Write + or −. Find the missing angle.\", work=AN(EQ(\"90 {B} 30 = {B}\"), \"−\", \"60\"), a=\"90° − 30° = 60°\")",
+   "g": {
+    "intro": "In this problem we choose + or −. Then we find the missing angle.",
+    "teach": "The ? is a part. Whole take away the part we know: 90° − 30° = 60°.",
+    "how": [
+     "The whole is 90°. It is a square corner.",
+     "The ? is a part. A part is smaller than the whole. Subtract.",
+     "90 − 30 = 60."
+    ],
+    "say": "The ? is a *part*. I subtract. | 90° − 30° = [60°].",
+    "tier": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+    "watch": "Writing 120° (adds). Response: “Can a part be bigger than the whole?”",
+    "concrete": [
+     "A square corner card is 90°. That is the whole.",
+     "Lay paper angle 30° inside it from the vertex.",
+     "The gap left is the missing part: 60°."
+    ],
+    "visual": [
+     "Bar model: whole 90, parts 30 and ?.",
+     "90 − 30 = 60. Check: 30 + 60 = 90."
+    ],
+    "words": "Is the ? the whole or a part? Whole: add. Part: subtract.",
+    "best": [
+     {
+      "k": "angle",
+      "deg": 90,
+      "split": 30
+     },
+     {
+      "k": "barmodel",
+      "mode": "partwhole",
+      "whole": 90,
+      "parts": [
+       30,
+       "?"
+      ],
+      "unit": "°",
+      "answer": 60
+     },
+     {
+      "k": "protractor",
+      "deg": 90
+     }
+    ]
+   },
+   "steps": {
+    "goal": "We find: + or −, and the missing angle.",
+    "boxes": [
+     "−",
+     "60"
+    ],
+    "steps": [
+     "Find the ?. It is a part, not the whole.",
+     "The whole angle is 90°. A part is smaller, so subtract.",
+     "Take 30° from 90°.",
+     "So 90° − 30° = 60°. The missing angle is 60°."
+    ],
+    "why": "The 2 parts make the whole. Check: 30° + 60° = 90°.",
+    "say": [
+     "The ? is a part.",
+     "Whole take away the part: −.",
+     "90° − 30° = 60°."
+    ],
+    "answer": "90° − 30° = 60°. The missing angle is 60°.",
+    "keep": [
+     {
+      "k": "own"
+     },
+     [
+      {
+       "k": "angle",
+       "from": 0,
+       "parts": [
+        [
+         90,
+         "90°",
+         "y"
+        ]
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "whole = 90°"
+       ]
+      }
+     ],
+     [
+      {
+       "k": "angle",
+       "from": 0,
+       "parts": [
+        [
+         30,
+         "30°",
+         "b"
+        ],
+        [
+         60,
+         "?",
+         "y"
+        ]
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "90° − 30° = ?"
+       ]
+      }
+     ],
+     [
+      {
+       "k": "angle",
+       "from": 0,
+       "parts": [
+        [
+         30,
+         "30°",
+         "b"
+        ],
+        [
+         60,
+         "60°",
+         "y"
+        ]
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "90° − 30° = 60°"
+       ]
+      }
+     ]
+    ],
+    "pic": {
+     "first": true,
+     "see": []
+    }
+   },
+   "g3": {
+    "say": "Work alone and show me what you learned today.",
+    "ask": "Is the ? the whole or a part?",
+    "right": "1: +, 70° · 2: −, 60°",
+    "mistake": "Subtracts: writes 20°."
+   },
+   "line": "Chooses − for a missing part.",
+   "materials": "1 square corner card, 1 paper angle"
+  }
+ }
+}

@@ -1,0 +1,175 @@
+{
+ "id": "G4_Compare_and_order_fractions_greater_than_1",
+ "module": "g4_compare_order_fractions_greater_than_1",
+ "gap": "The goal is compare and order. The Exit only compared.",
+ "new": {
+  "exit-0": {
+   "item": "dict(wide=True, prompt=\"1. Compare. 2. Order.\", svg=__import__('defs._yb24', fromlist=['hstack']).hstack(cmp((5, 2), (9, 4), fs=48), order([('m', 3, 1, 4), ('m', 1, 5, 6), ('m', 2, 3, 8)]), gap=50), work=\"\", a=\"5/2 > 9/4. 1 5/6, 2 3/8, 3 1/4\")",
+   "g": {
+    "intro": "In this problem we compare 2 fractions, then order 3 mixed numbers.",
+    "teach": "Make the denominators the same: 5/2 = 10/4, so 5/2 > 9/4. For mixed numbers, compare the wholes first: 1, 2, 3.",
+    "how": [
+     "5 halves = 10 fourths. 10 fourths is more than 9 fourths.",
+     "Look at the wholes: 3, 1 and 2.",
+     "Fewest wholes first: 1 5/6, 2 3/8, 3 1/4."
+    ],
+    "say": "5 halves = [10] fourths. / 5 halves is [greater] / than 9 fourths. | I compare the *wholes*: / [1], [2], [3].",
+    "tier": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+    "watch": "Writing 5/2 < 9/4 because 9 is more than 5. Response: “Are the parts the same size?”",
+    "concrete": [
+     "Lay out 5/2 and 9/4 with fraction strips. Line up the left ends.",
+     "The longer row is greater.",
+     "Build the 3 mixed numbers. Count the whole strips."
+    ],
+    "visual": [
+     "Draw 2 rows of 3 bars. Shade 5/2 and 9/4.",
+     "Split each half into 2: 10 fourths.",
+     "Ring the wholes in 3 1/4, 1 5/6 and 2 3/8."
+    ],
+    "words": "Same-size parts first. For mixed numbers, wholes first.",
+    "best": [
+     {
+      "k": "fractionlines",
+      "dens": [
+       2,
+       4
+      ],
+      "marks": [
+       "5/2",
+       "9/4"
+      ],
+      "to": 3
+     },
+     {
+      "k": "numberline",
+      "from": 0,
+      "to": 4,
+      "den": 4,
+      "labels": "ends",
+      "marks": [
+       "9/4",
+       "5/2",
+       "3 1/4"
+      ]
+     },
+     {
+      "k": "fractionstrips",
+      "dens": [
+       1,
+       2,
+       4
+      ],
+      "line": "5/2"
+     }
+    ]
+   },
+   "g3": {
+    "say": "Work alone and show me what you learned today.",
+    "ask": "Which is greater, 5/2 or 9/4? Which mixed number is the smallest?",
+    "right": "5/2 > 9/4. 1 5/6, 2 3/8, 3 1/4",
+    "mistake": "Puts 3 1/4 first: looks at the fractions and not at the wholes."
+   },
+   "steps": {
+    "goal": "We find: the sign, then the order.",
+    "steps": [
+     "Split each half into 2 parts: 5/2 = 10/4.",
+     "10 fourths is more than 9 fourths. 5/2 > 9/4.",
+     "Now order. Count the wholes: 3, 1 and 2.",
+     "So the smallest is 1 5/6, then 2 3/8, then 3 1/4."
+    ],
+    "why": "Same-size parts are easy to compare. A mixed number with more wholes is greater.",
+    "say": [
+     "5 halves is 10 fourths.",
+     "Compare the wholes first.",
+     "1 whole, 2 wholes, 3 wholes."
+    ],
+    "answer": "5/2 > 9/4. Smallest first: 1 5/6, 2 3/8, 3 1/4.",
+    "keep": [
+     {
+      "k": "frac",
+      "items": [
+       [
+        5,
+        2,
+        "5/2",
+        "o",
+        2
+       ],
+       [
+        10,
+        4,
+        "10/4",
+        "o"
+       ]
+      ]
+     },
+     {
+      "k": "frac",
+      "items": [
+       [
+        10,
+        4,
+        "5/2 = 10/4",
+        "o"
+       ],
+       [
+        9,
+        4,
+        "9/4",
+        "g"
+       ]
+      ]
+     },
+     {
+      "k": "frac",
+      "items": [
+       [
+        13,
+        4,
+        "3 1/4",
+        "o"
+       ],
+       [
+        11,
+        6,
+        "1 5/6",
+        "g"
+       ],
+       [
+        19,
+        8,
+        "2 3/8",
+        "b"
+       ]
+      ]
+     },
+     {
+      "k": "eq",
+      "rows": [
+       "5/2 > 9/4",
+       "1 5/6 < 2 3/8 < 3 1/4"
+      ]
+     }
+    ]
+   },
+   "line": "Makes the parts the same size; orders by the wholes.",
+   "materials": "fraction strips: wholes, halves, fourths, sixths, eighths",
+   "show": {
+    "v": [
+     ">"
+    ],
+    "at": {
+     "4": "1",
+     "5": "5",
+     "6": "6",
+     "7": "2",
+     "8": "3",
+     "9": "8",
+     "10": "3",
+     "11": "1",
+     "12": "4"
+    }
+   }
+  }
+ }
+}

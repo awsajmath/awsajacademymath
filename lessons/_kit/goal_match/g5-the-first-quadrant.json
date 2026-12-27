@@ -1,0 +1,468 @@
+{
+ "id": "G5_The_first_quadrant",
+ "module": "g5_the_first_quadrant",
+ "gap": "The goal is to read and plot points. No I Do plots a point and the Exit does not ask it.",
+ "new": {
+  "ido-1": {
+   "item": "dict(prompt=\"B is on an axis. Write its coordinates. Then plot C (8, 5).\", svg=RG([(0, 8, \"B\")], write=True), work=AN(RGW((\"B\",)), \"0\", \"8\"), a=\"B (0, 8); C is across 8, up 5.\")",
+   "g": {
+    "intro": "In this problem we read a point on an axis. Then we plot a point.",
+    "teach": "B did not move across, so x is 0. To plot C, use the first number to go across and the second number to go up.",
+    "how": [
+     "B: 0 across, 8 up. Write (0, 8).",
+     "C (8, 5): start at 0. Go across 8.",
+     "Go up 5. Draw a dot. Write C."
+    ],
+    "say": "No move is *0*. / B is [(0, 8)]. | C: across [8], / then up [5]. / I draw a dot.",
+    "tier": "Plot (2, 1) first: across 2, up 1.",
+    "watch": "Plotting C at (5, 8). Response: “The first number is across. Go across 8 first.”",
+    "concrete": [
+     "Make a floor grid with tape. Stand at (0, 0).",
+     "B: do not walk across. Walk 8 up.",
+     "C: walk 8 across, then 5 up. Put a counter there."
+    ],
+    "visual": [
+     "Draw an arrow across to 8.",
+     "Draw an arrow up 5.",
+     "Draw a dot. Write C."
+    ],
+    "words": "Start at 0. The first number is across. The second number is up.",
+    "best": [
+     {
+      "k": "coordgrid",
+      "xmax": 10,
+      "ymax": 10,
+      "points": [
+       [
+        0,
+        8,
+        "B"
+       ],
+       [
+        8,
+        5,
+        "C"
+       ]
+      ],
+      "plot": true
+     },
+     {
+      "k": "gridmap",
+      "cols": 10,
+      "rows": 10,
+      "start": [
+       0,
+       0
+      ],
+      "goal": [
+       8,
+       5
+      ],
+      "mode": "arrows",
+      "coords": true
+     },
+     {
+      "k": "datatable",
+      "cols": [
+       "x (across)",
+       "y (up)"
+      ],
+      "rows": [
+       "B",
+       "C"
+      ],
+      "data": [
+       [
+        "?",
+        "?"
+       ],
+       [
+        "8",
+        "5"
+       ]
+      ],
+      "answers": [
+       0,
+       8
+      ]
+     }
+    ]
+   },
+   "g3": {
+    "say": "No move across is 0. To plot C, I go across 8, then up 5.",
+    "ask": "Which number tells me how far across?",
+    "right": "B (0, 8). C is across 8, up 5.",
+    "mistake": "Plots C at (5, 8): goes up first."
+   },
+   "steps": {
+    "goal": "We find: the coordinates of B, and where C (8, 5) goes.",
+    "steps": [
+     "B is on the y-axis. Do not go across: 0 across. Go up to 8.",
+     "So B is (0, 8).",
+     "C is (8, 5). Start at 0. Go 8 across.",
+     "Then go 5 up.",
+     "So draw a dot there. Write C."
+    ],
+    "why": "The first number tells across. The second number tells up.",
+    "say": [
+     "Across first, then up.",
+     "B is (0, 8).",
+     "C: across 8, up 5."
+    ],
+    "answer": "B (0, 8); C is across 8, up 5.",
+    "keep": [
+     {
+      "k": "own",
+      "marks": [
+       [
+        "arrow",
+        35.2,
+        325.6,
+        35.2,
+        91.60000000000002,
+        "g"
+       ]
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "ring",
+        20,
+        70,
+        46,
+        34,
+        "r"
+       ]
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "arrow",
+        35.2,
+        325.6,
+        275.2,
+        325.6,
+        "o"
+       ]
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "arrow",
+        35.2,
+        325.6,
+        275.2,
+        325.6,
+        "o"
+       ],
+       [
+        "arrow",
+        275.2,
+        325.6,
+        275.2,
+        179.60000000000002,
+        "g"
+       ]
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "arrow",
+        35.2,
+        325.6,
+        275.2,
+        325.6,
+        "o"
+       ],
+       [
+        "arrow",
+        275.2,
+        325.6,
+        275.2,
+        179.60000000000002,
+        "g"
+       ],
+       [
+        "dot",
+        275.2,
+        175.60000000000002,
+        "r"
+       ],
+       [
+        "t",
+        291.2,
+        165.60000000000002,
+        "C",
+        "r",
+        20
+       ]
+      ]
+     }
+    ],
+    "pic": {
+     "first": true,
+     "see": []
+    },
+    "boxes": [
+     "0",
+     "8"
+    ]
+   },
+   "materials": "1 big grid, 2 counters",
+   "draw": [
+    [
+     "dot",
+     275.2,
+     175.60000000000002,
+     "r"
+    ],
+    [
+     "t",
+     291.2,
+     165.60000000000002,
+     "C",
+     "r",
+     20
+    ]
+   ]
+  },
+  "exit-0": {
+   "item": "dict(prompt=\"Write the coordinates of A. Then plot B (2, 7).\", svg=RG([(9, 4, \"A\")], write=True), work=AN(RGW((\"A\",)), \"9\", \"4\"), a=\"A (9, 4); B is across 2, up 7.\")",
+   "g": {
+    "intro": "In this problem we read a point, then plot a point.",
+    "teach": "Go across first, then up. A is (9, 4). B is across 2, up 7.",
+    "how": [
+     "A: across 9, up 4. Write (9, 4).",
+     "B (2, 7): start at 0. Go across 2.",
+     "Go up 7. Draw a dot. Write B."
+    ],
+    "say": "Across first, / *then up*. | A is [(9, 4)]. / B: across [2], up [7].",
+    "tier": "Plot (1, 2) first: across 1, up 2.",
+    "watch": "Plotting B at (7, 2). Response: “The first number is across. Go across 2.”",
+    "concrete": [
+     "Make a floor grid with tape. Stand at (0, 0).",
+     "Walk 9 across, then 4 up. That is A.",
+     "Walk 2 across, then 7 up. Put a counter at B."
+    ],
+    "visual": [
+     "Trace across to 9, then up to A.",
+     "For B, draw an arrow across 2, then up 7.",
+     "Draw a dot. Write B."
+    ],
+    "words": "Across first, then up.",
+    "best": [
+     {
+      "k": "coordgrid",
+      "xmax": 10,
+      "ymax": 10,
+      "points": [
+       [
+        9,
+        4,
+        "A"
+       ],
+       [
+        2,
+        7,
+        "B"
+       ]
+      ],
+      "plot": true
+     },
+     {
+      "k": "gridmap",
+      "cols": 10,
+      "rows": 10,
+      "start": [
+       0,
+       0
+      ],
+      "goal": [
+       2,
+       7
+      ],
+      "mode": "arrows",
+      "coords": true
+     },
+     {
+      "k": "gridmap",
+      "cols": 10,
+      "rows": 10,
+      "start": [
+       0,
+       0
+      ],
+      "goal": [
+       9,
+       4
+      ],
+      "mode": "arrows",
+      "coords": true
+     }
+    ]
+   },
+   "g3": {
+    "say": "Do the exit ticket on your own, then check how you feel.",
+    "ask": "Which number is across? How far across is a point on the y-axis?",
+    "right": "1: A (9, 4); B is across 2, up 7 · 2: (0, 6)",
+    "mistake": "Plots B at (7, 2) for 1: goes up first, then across."
+   },
+   "steps": {
+    "goal": "We find: the coordinates of A, and where B (2, 7) goes.",
+    "steps": [
+     "Start at 0. Go 9 across to get under A. The first number is 9.",
+     "Go 4 up to A. The second number is 4. A is (9, 4).",
+     "B is (2, 7). Start at 0. Go 2 across.",
+     "Then go 7 up.",
+     "So draw a dot there. Write B."
+    ],
+    "why": "The first number tells across. The second number tells up.",
+    "say": [
+     "Across first, then up.",
+     "A is (9, 4).",
+     "B: across 2, up 7."
+    ],
+    "answer": "A (9, 4); B is across 2, up 7.",
+    "keep": [
+     {
+      "k": "own",
+      "marks": [
+       [
+        "arrow",
+        35.2,
+        325.6,
+        305.2,
+        325.6,
+        "o"
+       ]
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "arrow",
+        35.2,
+        325.6,
+        305.2,
+        325.6,
+        "o"
+       ],
+       [
+        "arrow",
+        305.2,
+        325.6,
+        305.2,
+        209.60000000000002,
+        "g"
+       ]
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "arrow",
+        35.2,
+        325.6,
+        95.2,
+        325.6,
+        "o"
+       ]
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "arrow",
+        35.2,
+        325.6,
+        95.2,
+        325.6,
+        "o"
+       ],
+       [
+        "arrow",
+        95.2,
+        325.6,
+        95.2,
+        119.60000000000002,
+        "g"
+       ]
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "arrow",
+        35.2,
+        325.6,
+        95.2,
+        325.6,
+        "o"
+       ],
+       [
+        "arrow",
+        95.2,
+        325.6,
+        95.2,
+        119.60000000000002,
+        "g"
+       ],
+       [
+        "dot",
+        95.2,
+        115.60000000000002,
+        "r"
+       ],
+       [
+        "t",
+        111.2,
+        105.60000000000002,
+        "B",
+        "r",
+        20
+       ]
+      ]
+     }
+    ],
+    "pic": {
+     "first": true,
+     "see": []
+    },
+    "boxes": [
+     "9",
+     "4"
+    ]
+   },
+   "line": "A (9, 4) and a dot across 2, up 7: reads and plots.",
+   "materials": "1 big grid, 2 counters",
+   "draw": [
+    [
+     "dot",
+     95.2,
+     115.60000000000002,
+     "r"
+    ],
+    [
+     "t",
+     111.2,
+     105.60000000000002,
+     "B",
+     "r",
+     20
+    ]
+   ]
+  }
+ }
+}

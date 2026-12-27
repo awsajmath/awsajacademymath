@@ -273,7 +273,7 @@
     "teach": "The group with some left over has more. The other group has fewer.",
     "how": [
      "Match 1 to 1.",
-     "1 strawberrie is left over. The strawberries have more: circle.",
+     "1 strawberry is left over. The strawberries have more: circle.",
      "The cookies have fewer: X."
     ],
     "say": "Left over has *more*. | 7 is [fewer] / than 8.",

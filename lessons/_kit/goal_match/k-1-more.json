@@ -150,7 +150,11 @@
        ]
       ]
      }
-    ]
+    ],
+    "pic": {
+     "first": true,
+     "see": []
+    }
    },
    "materials": "1 number track, 2 counters",
    "show": [

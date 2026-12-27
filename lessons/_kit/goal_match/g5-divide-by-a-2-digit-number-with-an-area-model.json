@@ -1,0 +1,396 @@
+{
+ "id": "G5_Divide_by_a_2digit_number_with_an_area_model",
+ "module": "g5_divide_by_a_2digit_number_with_an_area_model",
+ "gap": "The Exit gives an empty model. Each I Do gives the first part, so none shows how to choose it.",
+ "new": {
+  "ido-1": {
+   "item": "P(986, 29)",
+   "g": {
+    "intro": "We find 986 ÷ 29 with an empty area model.",
+    "teach": "Choose the first part: try tens. 29 × 40 = 1,160 is too big, so use 29 × 30 = 870.",
+    "how": [
+     "Try 29 × 40 = 1,160. It is more than 986: too big.",
+     "Use 29 × 30 = 870. Take it away: 116 left.",
+     "29 × 4 = 116. Take it away: 0 left.",
+     "Add the parts on top: 30 + 4 = 34."
+    ],
+    "say": "29 × 40 is *too big*. / I use 29 × [30] = 870. | [116] left. 29 × [4] = 116. / 986 ÷ 29 = [34].",
+    "tier": "Give the tens list first: 29 × 10 = 290, 29 × 20 = 580, 29 × 30 = 870.",
+    "watch": "A part too big (29 × 40 = 1,160 is more than 986). Response: “Is it more than 986? Try a smaller part.”",
+    "concrete": [
+     "Cut a paper rectangle and write 986 on it. Write 29 on its side.",
+     "Cut off a piece 29 by 30: it is 870. Write 116 on the rest.",
+     "The rest is 29 by 4. Add the numbers on top: 30 + 4 = 34."
+    ],
+    "visual": [
+     "List tens: 290, 580, 870, 1,160. Cross out 1,160.",
+     "Draw a rectangle with 29 on the side, split into 2 parts.",
+     "Take away each part in the What is left? column."
+    ],
+    "words": "Is this part too big? Take the biggest part that fits.",
+    "best": [
+     {
+      "k": "areamodel",
+      "mode": "divide",
+      "area": 986,
+      "b": 29,
+      "a": "?",
+      "answer": 34
+     },
+     {
+      "k": "barmodel",
+      "mode": "equal",
+      "groups": "?",
+      "each": 29,
+      "total": 986,
+      "answer": 34
+     },
+     {
+      "k": "column",
+      "op": "÷",
+      "a": 986,
+      "b": 29,
+      "layout": "long"
+     }
+    ]
+   },
+   "g3": {
+    "say": "I try 40: too big. So I use 30.",
+    "ask": "Is 29 × 40 more than 986?",
+    "right": "34 (30 + 4)",
+    "mistake": "Starts with 29 × 40 = 1,160: more than 986."
+   },
+   "steps": {
+    "goal": "We find: 986 ÷ 29.",
+    "steps": [
+     "Choose the first part. Count in tens: 29 × 30 = 870. 29 × 40 = 1,160 is too big.",
+     "So the first part is 30. Take 870 from 986.",
+     "116 is left. 29 × 4 = 116. Now 0 is left.",
+     "So add the parts on top: 30 + 4 = 34. 986 ÷ 29 = 34."
+    ],
+    "why": "29 × 30 and 29 × 4 together make 986, so 29 × 34 = 986.",
+    "say": [
+     "Try a part. Too big? Go smaller.",
+     "29 × 30 = 870.",
+     "29 × 4 = 116.",
+     "30 + 4 = 34."
+    ],
+    "answer": "986 ÷ 29 = 34.",
+    "keep": [
+     {
+      "k": "gk",
+      "p": [
+       [
+        "eq",
+        "29 × 20 = 580",
+        36
+       ],
+       [
+        "eq",
+        "29 × 30 = {b:870}",
+        36
+       ],
+       [
+        "eq",
+        "29 × 40 = {r:1,160} too big",
+        36
+       ]
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "t",
+        316,
+        46,
+        "30",
+        "b",
+        46
+       ],
+       [
+        "t",
+        316,
+        182,
+        "870",
+        "b",
+        44
+       ],
+       [
+        "t",
+        808,
+        134,
+        "870",
+        "b",
+        40
+       ]
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "t",
+        316,
+        46,
+        "30",
+        "b",
+        46
+       ],
+       [
+        "t",
+        316,
+        182,
+        "870",
+        "b",
+        44
+       ],
+       [
+        "t",
+        808,
+        134,
+        "870",
+        "b",
+        40
+       ],
+       [
+        "t",
+        808,
+        184,
+        "116",
+        "k",
+        40
+       ],
+       [
+        "t",
+        596,
+        46,
+        "4",
+        "b",
+        46
+       ],
+       [
+        "t",
+        596,
+        182,
+        "116",
+        "b",
+        44
+       ],
+       [
+        "t",
+        808,
+        232,
+        "116",
+        "b",
+        40
+       ],
+       [
+        "t",
+        808,
+        284,
+        "0",
+        "k",
+        40
+       ]
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "t",
+        316,
+        46,
+        "30",
+        "b",
+        46
+       ],
+       [
+        "t",
+        316,
+        182,
+        "870",
+        "b",
+        44
+       ],
+       [
+        "t",
+        808,
+        134,
+        "870",
+        "b",
+        40
+       ],
+       [
+        "t",
+        808,
+        184,
+        "116",
+        "k",
+        40
+       ],
+       [
+        "t",
+        596,
+        46,
+        "4",
+        "b",
+        46
+       ],
+       [
+        "t",
+        596,
+        182,
+        "116",
+        "b",
+        44
+       ],
+       [
+        "t",
+        808,
+        232,
+        "116",
+        "b",
+        40
+       ],
+       [
+        "t",
+        808,
+        284,
+        "0",
+        "k",
+        40
+       ],
+       [
+        "t",
+        259,
+        346,
+        "30",
+        "b",
+        40
+       ],
+       [
+        "t",
+        379,
+        346,
+        "4",
+        "b",
+        40
+       ],
+       [
+        "t",
+        501,
+        346,
+        "34",
+        "b",
+        40
+       ]
+      ]
+     }
+    ],
+    "pic": {
+     "first": true,
+     "see": []
+    },
+    "boxes": [
+     "34"
+    ]
+   },
+   "materials": "1 paper rectangle, scissors",
+   "show": [
+    "34"
+   ],
+   "draw": [
+    [
+     "t",
+     316,
+     46,
+     "30",
+     "b",
+     46
+    ],
+    [
+     "t",
+     316,
+     182,
+     "870",
+     "b",
+     44
+    ],
+    [
+     "t",
+     808,
+     134,
+     "870",
+     "b",
+     40
+    ],
+    [
+     "t",
+     808,
+     184,
+     "116",
+     "k",
+     40
+    ],
+    [
+     "t",
+     596,
+     46,
+     "4",
+     "b",
+     46
+    ],
+    [
+     "t",
+     596,
+     182,
+     "116",
+     "b",
+     44
+    ],
+    [
+     "t",
+     808,
+     232,
+     "116",
+     "b",
+     40
+    ],
+    [
+     "t",
+     808,
+     284,
+     "0",
+     "k",
+     40
+    ],
+    [
+     "t",
+     259,
+     346,
+     "30",
+     "b",
+     40
+    ],
+    [
+     "t",
+     379,
+     346,
+     "4",
+     "b",
+     40
+    ],
+    [
+     "t",
+     501,
+     346,
+     "34",
+     "b",
+     40
+    ]
+   ]
+  }
+ }
+}

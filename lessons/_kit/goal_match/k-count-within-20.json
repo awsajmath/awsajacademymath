@@ -216,7 +216,7 @@
    ]
   },
   "exit-0": {
-   "item": "dict(wide=True, prompt=\"Count the counters. Write the next 2 numbers.\", svg=frames20(17, cell=40), work=AN(fr(\"There are {B}.\") + fr(\"Next: {B}, {B}\"), \"17\", \"18\", \"19\"), a=\"There are 17. Next: 18, 19\")",
+   "item": "dict(wide=True, prompt=\"Count. Write the next 2 numbers.\", svg=frames20(17, cell=40), work=AN(fr(\"There are {B}.\") + fr(\"Next: {B}, {B}\"), \"17\", \"18\", \"19\"), a=\"There are 17. Next: 18, 19\")",
    "g": {
     "intro": "In this problem we count the counters. Then we count on 2 more.",
     "teach": "The full frame is 10. Count on to 17. Each next number is 1 more: 18, 19.",

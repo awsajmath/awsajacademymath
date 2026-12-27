@@ -83,7 +83,185 @@
      "Fatima has 2 more. Mo has 2 fewer.",
      "The difference is 2."
     ],
-    "answer": "Fatima has 2 more. Mo has 2 fewer. The difference between 5 and 3 is 2."
+    "answer": "Fatima has 2 more. Mo has 2 fewer. The difference between 5 and 3 is 2.",
+    "keep": [
+     {
+      "k": "own",
+      "marks": []
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "line",
+        133,
+        66,
+        133,
+        86,
+        "r"
+       ],
+       [
+        "line",
+        197,
+        66,
+        197,
+        86,
+        "r"
+       ],
+       [
+        "line",
+        261,
+        66,
+        261,
+        86,
+        "r"
+       ]
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "line",
+        133,
+        66,
+        133,
+        86,
+        "r"
+       ],
+       [
+        "line",
+        197,
+        66,
+        197,
+        86,
+        "r"
+       ],
+       [
+        "line",
+        261,
+        66,
+        261,
+        86,
+        "r"
+       ],
+       [
+        "ring",
+        288,
+        73,
+        137,
+        72,
+        "r"
+       ]
+      ]
+     },
+     [
+      {
+       "k": "own",
+       "marks": [
+        [
+         "line",
+         133,
+         66,
+         133,
+         86,
+         "r"
+        ],
+        [
+         "line",
+         197,
+         66,
+         197,
+         86,
+         "r"
+        ],
+        [
+         "line",
+         261,
+         66,
+         261,
+         86,
+         "r"
+        ],
+        [
+         "ring",
+         288,
+         73,
+         137,
+         72,
+         "r"
+        ]
+       ],
+       "h": 190
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "t",
+         "2 more. 2 fewer.",
+         "k",
+         30
+        ]
+       ]
+      }
+     ],
+     [
+      {
+       "k": "own",
+       "marks": [
+        [
+         "line",
+         133,
+         66,
+         133,
+         86,
+         "r"
+        ],
+        [
+         "line",
+         197,
+         66,
+         197,
+         86,
+         "r"
+        ],
+        [
+         "line",
+         261,
+         66,
+         261,
+         86,
+         "r"
+        ],
+        [
+         "ring",
+         288,
+         73,
+         137,
+         72,
+         "r"
+        ]
+       ],
+       "h": 190
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "t",
+         "The difference is 2.",
+         "b",
+         30
+        ]
+       ]
+      }
+     ]
+    ],
+    "pic": {
+     "first": true,
+     "see": []
+    }
    },
    "show": [
     "2",

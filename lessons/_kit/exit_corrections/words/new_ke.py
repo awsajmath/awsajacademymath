@@ -93,7 +93,7 @@ D['k-describe-position-left-and-right'] = [Q('Heart: right. Circle: 2nd square',
 D['k-describe-position-forwards-and-backwards'] = [Q('Car: backward 3. Bus: dot in the 5th square', 'backward, 3', [
     W('Circled forward', 'Did not look at the front', 'The car goes to the right. But its front points left. The back goes first.', 'Find the front of the car.', [
         S('Find the front', strip(6, [CAR(2, 1)], words=[(80, '← front', RED)]), '“Here is the light. The front is **this way**.”'), S('Move the car', strip(6, [CAR(5, 1)], jump=(2, 5)), '“1, 2, 3. The **back** goes first.”'),
-        S('Say the word', strip(6, [CAR(2, 1)], words=[(60, 'forward', INK), (260, 'backward', RED)]), '“The other way from the front: **backward**.”')], ('A car faces right. It moves left. Forward or backward?', 'backward', 'forward'), use='a toy car'),
+        S('Say the word', strip(6, [CAR(2, 1)], words=[(60, 'forward', INK), (260, 'backward', RED)]), '“The other way from the front: **backward**.”')], ('A car faces left. It moves left. Forward or backward?', 'forward', 'backward'), use='a toy car'),
     W('4 squares', 'Counted the start square', 'Said 1 on the car. We count only the squares it moves into.', 'The next square is 1.', [
         S('Find the start', strip(6, [CAR(2, 1)]), '“The car is here. This is not 1.”'), S('Jump and count', strip(6, [CAR(2, 1)], jump=(2, 5)), '“1, 2, **3** squares.”'),
         S('Say it', strip(6, [CAR(5, 1)], jump=(2, 5)), '“The car moves **backward 3** squares.”')], ('A car is in square 2. It moves to square 4. How many?', '2 squares', '3 squares'), use='a toy car and a paper track'),

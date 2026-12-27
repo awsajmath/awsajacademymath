@@ -1,0 +1,466 @@
+{
+ "id": "G5_Introduction_to_the_ratio_symbol",
+ "module": "g5_introduction_to_the_ratio_symbol",
+ "gap": "We Do 2 (double number line) and line 3 of You Do 5 ask for equal ratios. That is not the goal, and no I Do shows it.",
+ "new": {
+  "wedo-1": {
+   "like": "wedo-0",
+   "item": "dict(prompt=\"Write yellow : green. Then write how we say it.\", svg=crow([(2, GRN), (5, YEL)], r=28), work=AN(fr(\"{B} : {B}\"), \"5\", \"2\") + AN(fr(\"Say: “{B} to {B}”\"), \"5\", \"2\"), a=\"5 : 2. We say “5 to 2”.\")",
+   "g": {
+    "intro": "In this problem we write a ratio and say it.",
+    "teach": "Yellow is named first, so 5 is first: 5 : 2. We say “5 to 2”.",
+    "how": [
+     "Yellow is first. Count yellow: 5.",
+     "Count green: 2.",
+     "Write 5 : 2.",
+     "Say “5 to 2”."
+    ],
+    "say": "*Yellow* is named first. | yellow : green / = [5 : 2]. / I say “[5 to 2]”.",
+    "tier": "Point: put a yellow card and a green card over the numbers. Count yellow first.",
+    "watch": "Writing 2 : 5. Response: “Which color is named first?”",
+    "concrete": [
+     "Put out 5 yellow and 2 green cubes.",
+     "Put the yellow card first, then the green card.",
+     "Point and say: 5 to 2."
+    ],
+    "visual": [
+     "Write yellow above 5 and green above 2.",
+     "Write 5 : 2. Under the : write “to”."
+    ],
+    "words": "The order of the words is the order of the numbers. We read : as “to”.",
+    "best": [
+     {
+      "k": "objects",
+      "items": [
+       {
+        "kind": "cube",
+        "n": 5,
+        "color": "yellow"
+       },
+       {
+        "kind": "cube",
+        "n": 2,
+        "color": "green"
+       }
+      ]
+     },
+     {
+      "k": "datatable",
+      "cols": [
+       "yellow",
+       "green"
+      ],
+      "rows": [
+       "how many"
+      ],
+      "data": [
+       [
+        "?",
+        "?"
+       ]
+      ],
+      "answers": [
+       5,
+       2
+      ]
+     },
+     {
+      "k": "cube",
+      "towers": [
+       5,
+       2
+      ],
+      "work": {
+       "do": "ratio",
+       "names": [
+        "yellow",
+        "green"
+       ],
+       "vals": [
+        5,
+        2
+       ],
+       "cols": [
+        "y",
+        "g"
+       ]
+      }
+     }
+    ]
+   },
+   "g3": {
+    "say": "Which color is named first? Write that number first.",
+    "ask": "How do we say the two dots?",
+    "right": "5 : 2. We say “5 to 2”.",
+    "mistake": "Writes 2 : 5: counts the top row first, but yellow is named first."
+   },
+   "steps": {
+    "goal": "We find: yellow : green, and how to say it.",
+    "steps": [
+     "Yellow is named first. Count the yellow: 5.",
+     "Next is green. Count the green: 2.",
+     "Write the numbers in order: 5 : 2.",
+     "So yellow : green = 5 : 2. We say “5 to 2”."
+    ],
+    "why": "The order of the words is the order of the numbers. The two dots say “to”.",
+    "say": [
+     "Yellow first: 5.",
+     "Then green: 2.",
+     "5 to 2."
+    ],
+    "answer": "yellow : green = 5 : 2. We say “5 to 2”.",
+    "keep": [
+     {
+      "k": "gk",
+      "p": [
+       [
+        "col",
+        [
+         "cu",
+         [
+          [
+           2,
+           "e"
+          ]
+         ],
+         {
+          "per": 11
+         }
+        ],
+        [
+         "cu",
+         [
+          [
+           5,
+           "y"
+          ]
+         ],
+         {
+          "per": 11
+         }
+        ]
+       ],
+       [
+        "eq",
+        "yellow : green = {b:5} : ?",
+        36
+       ]
+      ]
+     },
+     {
+      "k": "gk",
+      "p": [
+       [
+        "col",
+        [
+         "cu",
+         [
+          [
+           2,
+           "g"
+          ]
+         ],
+         {
+          "per": 11
+         }
+        ],
+        [
+         "cu",
+         [
+          [
+           5,
+           "e"
+          ]
+         ],
+         {
+          "per": 11
+         }
+        ]
+       ],
+       [
+        "eq",
+        "yellow : green = 5 : {b:2}",
+        36
+       ]
+      ]
+     },
+     {
+      "k": "gk",
+      "p": [
+       [
+        "col",
+        [
+         "cu",
+         [
+          [
+           2,
+           "g"
+          ]
+         ],
+         {
+          "per": 11
+         }
+        ],
+        [
+         "cu",
+         [
+          [
+           5,
+           "y"
+          ]
+         ],
+         {
+          "per": 11
+         }
+        ]
+       ],
+       [
+        "eq",
+        "yellow : green = {b:5 : 2}",
+        36
+       ]
+      ]
+     },
+     {
+      "k": "tab",
+      "rows": [
+       [
+        "5",
+        ":",
+        "2"
+       ],
+       [
+        "5",
+        "to",
+        "2"
+       ]
+      ]
+     }
+    ],
+    "pic": {
+     "first": true,
+     "see": []
+    }
+   },
+   "materials": "5 yellow cubes, 2 green cubes, 2 color cards"
+  },
+  "youdo-6": {
+   "item": "dict(OLD, work=tf_rows(\"3 : 2 is read “3 to 2”.\", \"In 4 red to 6 blue, red : blue = 6 : 4.\", \"In 3 blue to 1 green, green : blue = 1 : 3.\"), a=\"True; False (4 : 6); True\")",
+   "g": {
+    "intro": "In this problem we decide true or false.",
+    "teach": "The : is read “to”. The first amount named is written first.",
+    "how": [
+     "Line 1: : is read “to”. True.",
+     "Line 2: red is first: 4 : 6. False.",
+     "Line 3: green is first: 1 : 3. True."
+    ],
+    "say": "*:* is read “to”. / The *order* matters. | 3 : 2 is 3 to 2: [true]. / red : blue = 6 : 4: [false]. / green : blue = 1 : 3: [true].",
+    "tier": "Fewer: do the first one only. Then line 2 with 4 red and 6 blue counters.",
+    "watch": "Calling line 3 false. Response: “Which color is named first after the comma?”",
+    "concrete": [
+     "Put out 4 red and 6 blue cubes. Say red first: 4 to 6.",
+     "Put out 3 blue and 1 green cube. Say green first: 1 to 3."
+    ],
+    "visual": [
+     "Write the color words above the numbers in each line.",
+     "Check the order."
+    ],
+    "words": "Read the color words in the ratio. Which one is first?",
+    "best": [
+     {
+      "k": "objects",
+      "items": [
+       {
+        "kind": "cube",
+        "n": 4,
+        "color": "red"
+       },
+       {
+        "kind": "cube",
+        "n": 6,
+        "color": "blue"
+       }
+      ]
+     },
+     {
+      "k": "objects",
+      "items": [
+       {
+        "kind": "cube",
+        "n": 1,
+        "color": "green"
+       },
+       {
+        "kind": "cube",
+        "n": 3,
+        "color": "blue"
+       }
+      ]
+     },
+     {
+      "k": "cube",
+      "towers": [
+       4,
+       6
+      ],
+      "work": {
+       "do": "ratio",
+       "names": [
+        "red",
+        "blue"
+       ],
+       "vals": [
+        4,
+        6
+       ],
+       "cols": [
+        "r",
+        "b"
+       ]
+      }
+     }
+    ]
+   },
+   "g3": {
+    "say": "Check the order every time.",
+    "ask": "Which color is named first in the ratio?",
+    "right": "True. False (4 : 6). True.",
+    "mistake": "Circles True for line 2: writes the blue number first."
+   },
+   "steps": {
+    "goal": "We decide: is each one true or false?",
+    "steps": [
+     "3 : 2 is read “3 to 2”. True.",
+     "Red is first: red : blue = 4 : 6, not 6 : 4. False.",
+     "Green is first. 1 green, 3 blue: green : blue = 1 : 3. True.",
+     "So circle True, False, True."
+    ],
+    "why": "The order of the words is the order of the numbers.",
+    "say": [
+     "The two dots say “to”.",
+     "Red first: 4 to 6.",
+     "Green first: 1 to 3."
+    ],
+    "answer": "True. False (red : blue = 4 : 6). True.",
+    "keep": [
+     {
+      "k": "tab",
+      "rows": [
+       [
+        "3",
+        ":",
+        "2"
+       ],
+       [
+        "3",
+        "to",
+        "2"
+       ]
+      ]
+     },
+     {
+      "k": "gk",
+      "p": [
+       [
+        "col",
+        [
+         "cu",
+         [
+          [
+           4,
+           "r"
+          ]
+         ],
+         {
+          "per": 11
+         }
+        ],
+        [
+         "cu",
+         [
+          [
+           6,
+           "b"
+          ]
+         ],
+         {
+          "per": 11
+         }
+        ]
+       ],
+       [
+        "eq",
+        "red : blue = {b:4 : 6}",
+        36
+       ]
+      ]
+     },
+     {
+      "k": "gk",
+      "p": [
+       [
+        "col",
+        [
+         "cu",
+         [
+          [
+           1,
+           "g"
+          ]
+         ],
+         {
+          "per": 11
+         }
+        ],
+        [
+         "cu",
+         [
+          [
+           3,
+           "b"
+          ]
+         ],
+         {
+          "per": 11
+         }
+        ]
+       ],
+       [
+        "eq",
+        "green : blue = {b:1 : 3}",
+        36
+       ]
+      ]
+     },
+     {
+      "k": "tab",
+      "rows": [
+       [
+        "line 1",
+        "True"
+       ],
+       [
+        "line 2",
+        "False"
+       ],
+       [
+        "line 3",
+        "True"
+       ]
+      ]
+     }
+    ],
+    "pic": {
+     "first": true,
+     "see": []
+    }
+   },
+   "pick": [
+    0,
+    3,
+    4
+   ],
+   "materials": "red, blue and green cubes"
+  }
+ }
+}

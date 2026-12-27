@@ -1,0 +1,236 @@
+{
+ "id": "G5_Problem_solving_across_strands",
+ "module": "g5_problem_solving_across_strands",
+ "gap": "The goal is to solve problems with more than 1 step. The first Exit problem had only 1 step.",
+ "new": {
+  "exit-0": {
+   "item": "dict(wide=True, prompt=\"3 tickets cost QR 7.50 each. Omar pays with QR 50. Find the change.\", work=AN(fr(\"QR {B}\"), \"27.50\"), a=\"QR 27.50 (3 × 7.50 = 22.50; 50 − 22.50 = 27.50)\")",
+   "g": {
+    "intro": "In this problem we find the total cost. Then we find the change.",
+    "teach": "2 steps: 3 × QR 7.50 = QR 22.50. Then 50 − 22.50 = QR 27.50.",
+    "how": [
+     "3 × 7 = 21. 3 × 0.50 = 1.50.",
+     "Total cost: QR 22.50.",
+     "Count up from 22.50 to 50: 0.50, then 27.",
+     "The change is QR 27.50."
+    ],
+    "say": "Step 1: 3 × 7.50 = [22.50]. | *Change* is what is left. / 50 − 22.50 = [27.50]. / The change is QR [27.50].",
+    "tier": "Smaller: 1 ticket. Pay QR 10 for QR 7.50. The change is QR 2.50.",
+    "watch": "Writing 22.50 (stops at the cost). Response: “That is the cost. How much does Omar get back?”",
+    "concrete": [
+     "Put out 3 sets of QR 7.50 in play money: QR 22.50.",
+     "Count up to QR 50: 1 coin of 50 dirhams, then QR 27."
+    ],
+    "visual": [
+     "Draw a bar for QR 50. Mark 3 parts of 7.50.",
+     "The part that is left is the change."
+    ],
+    "words": "First the cost. Then the change.",
+    "best": [
+     {
+      "k": "barmodel",
+      "mode": "partwhole",
+      "whole": 50,
+      "parts": [
+       7.5,
+       7.5,
+       7.5,
+       "?"
+      ],
+      "answer": 27.5,
+      "unit": "QR"
+     },
+     {
+      "k": "barmodel",
+      "mode": "equal",
+      "groups": 3,
+      "each": 7.5,
+      "total": 22.5
+     },
+     {
+      "k": "numberline",
+      "open": true,
+      "from": 22.5,
+      "to": 50,
+      "jumps": [
+       [
+        22.5,
+        23,
+        "+0.50"
+       ],
+       [
+        23,
+        50,
+        "+27"
+       ]
+      ]
+     }
+    ]
+   },
+   "g3": {
+    "ask": "What do we find first?",
+    "right": "1: QR 27.50 · 2: 165 cm (200 − 35)",
+    "mistake": "Writes QR 22.50 for 1: finds the cost and stops."
+   },
+   "steps": {
+    "goal": "We find: 3 × QR 7.50, then the change from QR 50.",
+    "steps": [
+     "Draw a bar. The whole is QR 50, the money paid. 3 parts are QR 7.50.",
+     "Find the cost: 3 × 7 = 21 and 3 × 0.50 = 1.50. The cost is QR 22.50.",
+     "Count up from the cost. QR 22.50 to QR 23 is 50 dh.",
+     "QR 23 to QR 50 is QR 27.",
+     "So the change is QR 27 and 50 dh: QR 27.50."
+    ],
+    "why": "First we find the total cost. Then we count up to the money paid.",
+    "say": [
+     "3 tickets cost QR 22.50.",
+     "Count up to QR 50.",
+     "The change is QR 27.50."
+    ],
+    "answer": "QR 27.50",
+    "pic": {
+     "first": true,
+     "see": []
+    },
+    "keep": [
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "parts": [
+         [
+          7.5,
+          "7.50",
+          "g"
+         ],
+         [
+          7.5,
+          "7.50",
+          "g"
+         ],
+         [
+          7.5,
+          "7.50",
+          "g"
+         ],
+         [
+          27.5,
+          "?",
+          "w"
+         ]
+        ],
+        "top": "QR 50"
+       }
+      ]
+     },
+     [
+      {
+       "k": "bar",
+       "rows": [
+        {
+         "parts": [
+          [
+           1,
+           "QR 7.50",
+           "g"
+          ],
+          [
+           1,
+           "QR 7.50",
+           "g"
+          ],
+          [
+           1,
+           "QR 7.50",
+           "g"
+          ]
+         ],
+         "top": "?"
+        }
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "21 + 1.50 = 22.50"
+       ]
+      }
+     ],
+     {
+      "k": "open",
+      "stops": [
+       "QR 22.50",
+       "QR 23",
+       "QR 50"
+      ],
+      "jumps": [
+       [
+        0,
+        1,
+        "50 dh"
+       ]
+      ]
+     },
+     {
+      "k": "open",
+      "stops": [
+       "QR 22.50",
+       "QR 23",
+       "QR 50"
+      ],
+      "jumps": [
+       [
+        0,
+        1,
+        "50 dh"
+       ],
+       [
+        1,
+        2,
+        "QR 27"
+       ]
+      ]
+     },
+     [
+      {
+       "k": "open",
+       "stops": [
+        "QR 22.50",
+        "QR 23",
+        "QR 50"
+       ],
+       "jumps": [
+        [
+         0,
+         1,
+         "50 dh"
+        ],
+        [
+         1,
+         2,
+         "QR 27"
+        ]
+       ]
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "eq",
+         "50 − 22.50 = {b:27.50}",
+         36
+        ]
+       ]
+      }
+     ]
+    ]
+   },
+   "line": "QR 27.50: does 2 steps, the cost and then the change.",
+   "materials": "play money: QR 50, 50 dirham coins",
+   "show": [
+    "27.50",
+    "165"
+   ]
+  }
+ }
+}

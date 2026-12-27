@@ -1,7 +1,7 @@
 {
  "id": "PK_Explore_height",
  "module": "pk_explore_height",
- "gap": "No We Do or You Do asked for short. They asked for taller and the same height, which is the next lesson.",
+ "gap": "No We Do or You Do asked for short. They asked for taller and the same height, which is the next lesson. We Do 4 asked for taller than my tower: no I Do shows it.",
  "swap": [
   [
    "youdo-2",
@@ -197,6 +197,148 @@
      28
     ]
    ]
+  },
+  "wedo-3": {
+   "item": "dict(prompt=\"Find the tall building. Find the short building.\", svg=heights([(\"building\", 230, ORG), (\"building\", 90, BLU)], gap=90), work=\"\", a=\"tall: the orange building; short: the blue building. “The orange building is tall. The blue building is short.”\", notes=\"ASK: 'Which building reaches up high?' A child points. All say: 'The orange building is tall.' ASK: 'Which one is short?' All say: 'The blue building is short.' Then children find 1 tall thing and 1 short thing in the room.\")",
+   "g": {
+    "intro": "In this problem we find a tall building and a short building.",
+    "teach": "Tall reaches up high. Short does not.",
+    "how": [
+     "Look from the bottom to the top.",
+     "Point to the tall building.",
+     "Point to the short building.",
+     "Say: “The orange building is tall. The blue building is short.”"
+    ],
+    "say": "*Tall* reaches up high. / *Short* does not. | The [orange] building / is tall. / The [blue] building / is short.",
+    "tier": "Find the tall building only. Then ask: is the blue one tall or short?",
+    "watch": "Saying big and small. Response: “For height we say tall and short.”",
+    "concrete": [
+     "Stand an orange tower of 7 and a blue tower of 2 side by side.",
+     "Put a hand on top of each.",
+     "High hand: tall. Low hand: short."
+    ],
+    "visual": [
+     "Draw a line across the top of each building.",
+     "Point to the high line: tall. The low line: short."
+    ],
+    "words": "Which one reaches up high? Which one does not?",
+    "best": [
+     {
+      "k": "unitmeasure",
+      "mode": "height",
+      "unit": "cubes",
+      "items": [
+       {
+        "name": "orange",
+        "len": 7,
+        "color": "orange"
+       },
+       {
+        "name": "blue",
+        "len": 2,
+        "color": "blue"
+       }
+      ]
+     },
+     {
+      "k": "matchline",
+      "a": 7,
+      "b": 2,
+      "mode": "towers"
+     },
+     {
+      "k": "cube",
+      "towers": [
+       7,
+       2
+      ]
+     }
+    ]
+   },
+   "g3": {
+    "say": "Look at the 2 buildings.",
+    "ask": "Which one is tall? Which one is short?",
+    "right": "Tall: the orange building. Short: the blue building.",
+    "mistake": "Swaps tall and short."
+   },
+   "steps": {
+    "goal": "We find: the tall building and the short building.",
+    "steps": [
+     "Look at the 2 buildings.",
+     "Go up. Which one reaches high?",
+     "So the orange building is tall. The blue building is short."
+    ],
+    "why": "Tall reaches up high. Short does not.",
+    "say": [
+     "Orange reaches up high.",
+     "The orange building is tall.",
+     "The blue building is short."
+    ],
+    "answer": "The orange building is tall. The blue building is short.",
+    "keep": [
+     {
+      "k": "own",
+      "marks": []
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "arrow",
+        128,
+        262,
+        128,
+        40,
+        "o"
+       ]
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "t",
+        135,
+        62,
+        "tall",
+        "b",
+        30
+       ],
+       [
+        "t",
+        211,
+        154,
+        "short",
+        "b",
+        30
+       ]
+      ]
+     }
+    ],
+    "pic": {
+     "first": true,
+     "see": []
+    }
+   },
+   "draw": [
+    [
+     "t",
+     135,
+     62,
+     "tall",
+     "r",
+     30
+    ],
+    [
+     "t",
+     211,
+     154,
+     "short",
+     "r",
+     30
+    ]
+   ],
+   "materials": "7 orange cubes, 2 blue cubes"
   }
  }
 }

@@ -1,0 +1,363 @@
+{
+ "id": "G5_Read_write_decimals_thousandths",
+ "module": "g5_read_write_decimals_thousandths",
+ "gap": "The goal is word form and expanded form. The Exit asked only for expanded form. No We Do or You Do had expanded form with fractions.",
+ "new": {
+  "youdo-1": {
+   "item": "dict(stars=1, prompt=\"Write 3.648 in expanded form with fractions.\", svg=\"\", work=AN(frame(f'3 × 1 + {BOX} × 1/10') + frame(f'+ {BOX} × 1/100') + frame(f'+ {BOX} × 1/1000'), \"6\", \"4\", \"8\"), a=\"3 × 1 + 6 × 1/10 + 4 × 1/100 + 8 × 1/1000\")",
+   "g": {
+    "intro": "In this problem we write 3.648 as digits times place values.",
+    "teach": "Each digit times its place value: 6 × 1/10, 4 × 1/100, 8 × 1/1000.",
+    "how": [
+     "Ones: 3 × 1.",
+     "Tenths: 6 × 1/10.",
+     "Hundredths: 4 × 1/100.",
+     "Thousandths: 8 × 1/1000."
+    ],
+    "say": "Each digit times / its *place value*. | [6] × 1 tenth, / [4] × 1 hundredth, / [8] × 1 thousandth.",
+    "tier": "Fewer: do the tenths only. Point to the column and say its digit.",
+    "watch": "Writing 4 × 1/10. Response: “Which column is the 4 in?”",
+    "concrete": [
+     "Use base 10 with the big cube as 1 whole: a flat is 1 tenth, a rod is 1 hundredth, a small cube is 1 thousandth.",
+     "Show 3.648: 3 big cubes, 6 flats, 4 rods, 8 small cubes."
+    ],
+    "visual": [
+     "Chart: 3, 6, 4, 8.",
+     "Write × 1/10, × 1/100 and × 1/1000 under the digits."
+    ],
+    "words": "Each digit times the value of its place.",
+    "best": [
+     {
+      "k": "pvchart",
+      "digits": "3.648",
+      "cols": [
+       "O",
+       "t",
+       "h",
+       "th"
+      ]
+     },
+     {
+      "k": "base10",
+      "a": "3.648",
+      "op": "show",
+      "whole": "cube"
+     },
+     {
+      "k": "numberline",
+      "from": 3.64,
+      "to": 3.65,
+      "step": 0.001,
+      "decimals": 3,
+      "labels": "ends",
+      "marks": [
+       3.648
+      ]
+     }
+    ]
+   },
+   "g3": {
+    "say": "Name the place of each digit. Each digit times its place.",
+    "ask": "Which place is the 4 in?",
+    "right": "6, 4, 8",
+    "mistake": "Writes 0.6, 0.04 and 0.008 in the boxes: the fraction already names the place."
+   },
+   "steps": {
+    "goal": "We find: 3.648 in expanded form with fractions.",
+    "steps": [
+     "Write 3.648 in a chart: 3 ones, 6 tenths, 4 hundredths, 8 thousandths.",
+     "6 tenths is 6 × 1/10.",
+     "4 hundredths is 4 × 1/100. 8 thousandths is 8 × 1/1000.",
+     "So the boxes are 6, 4 and 8."
+    ],
+    "why": "The digit says how many. The fraction names the place.",
+    "say": [
+     "Each digit times its place.",
+     "6 tenths, 4 hundredths, 8 thousandths."
+    ],
+    "answer": "3 × 1 + 6 × 1/10 + 4 × 1/100 + 8 × 1/1000",
+    "pic": {
+     "first": true,
+     "see": []
+    },
+    "keep": [
+     {
+      "k": "pv",
+      "cols": "O . t h th",
+      "rows": [
+       "3.648"
+      ]
+     },
+     [
+      {
+       "k": "pv",
+       "cols": "O . t h th",
+       "rows": [
+        "3.648"
+       ],
+       "hl": [
+        "t"
+       ],
+       "h": 170
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "6 × 1/10"
+       ]
+      }
+     ],
+     [
+      {
+       "k": "pv",
+       "cols": "O . t h th",
+       "rows": [
+        "3.648"
+       ],
+       "hl": [
+        "h",
+        "th"
+       ],
+       "h": 170
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "4 × 1/100 + 8 × 1/1000"
+       ],
+       "size": 30
+      }
+     ],
+     [
+      {
+       "k": "pv",
+       "cols": "O . t h th",
+       "rows": [
+        "3.648"
+       ],
+       "h": 170
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "eq",
+         "3 × 1 + {b:6} × 1/10 + {b:4} × 1/100 + {b:8} × 1/1000",
+         28
+        ]
+       ]
+      }
+     ]
+    ],
+    "boxes": [
+     "6",
+     "4",
+     "8"
+    ]
+   },
+   "materials": "1 place value chart, 12 counters",
+   "show": [
+    "6",
+    "4",
+    "8"
+   ]
+  },
+  "exit-0": {
+   "item": "dict(OLD, prompt=\"1. Write 5.093 in expanded form with fractions. 2. Write it in words.\", work=AN(frame('5 × 1') + frame(f'+ {BOX} × 1/10') + frame(f'+ {BOX} × 1/100') + frame(f'+ {BOX} × 1/1000') + frame(f'5 and {BOX} thousandths'), \"0\", \"9\", \"3\", \"93\"), a=\"5 × 1 + 0 × 1/10 + 9 × 1/100 + 3 × 1/1000; 5 and 93 thousandths\")",
+   "g": {
+    "intro": "In this problem we write 5.093 with fractions. Then we write it in words.",
+    "teach": "Each digit times its place value. The 0 holds the tenths place. In words, the last place names the decimal part.",
+    "how": [
+     "0 tenths: 0 × 1/10.",
+     "9 hundredths: 9 × 1/100.",
+     "3 thousandths: 3 × 1/1000.",
+     "Words: “five and ninety-three thousandths”."
+    ],
+    "say": "Each digit times / its *place value*. | [9] × 1 hundredth / + [3] × 1 thousandth. | 5 and [93] thousandths.",
+    "tier": "Fewer: do part 1 only. Point to each column and say its digit.",
+    "watch": "Writing 5 and 93 hundredths. Response: “Which place is the last digit in?”",
+    "concrete": [
+     "Use base 10 with the big cube as 1 whole: a rod is 1 hundredth, a small cube is 1 thousandth.",
+     "Show 5.093: 5 big cubes, 9 rods, 3 small cubes.",
+     "1 rod is 10 thousandths. 9 rods and 3 small cubes: 93 thousandths."
+    ],
+    "visual": [
+     "Chart: 5, 0, 9, 3.",
+     "Ring the last place: thousandths."
+    ],
+    "words": "Each digit times its place value. The last place gives the name.",
+    "best": [
+     {
+      "k": "pvchart",
+      "digits": "5.093",
+      "cols": [
+       "O",
+       "t",
+       "h",
+       "th"
+      ]
+     },
+     {
+      "k": "numberline",
+      "from": 5.09,
+      "to": 5.1,
+      "step": 0.001,
+      "decimals": 3,
+      "labels": "ends",
+      "marks": [
+       5.093
+      ]
+     },
+     {
+      "k": "base10",
+      "a": "5.093",
+      "op": "show",
+      "whole": "cube"
+     }
+    ]
+   },
+   "g3": {
+    "ask": "Which place is the last digit in?",
+    "right": "0, 9, 3 · 5 and 93 thousandths",
+    "mistake": "Writes 9 × 1/10: misses the 0 tenths."
+   },
+   "steps": {
+    "goal": "We find: 5.093 in expanded form with fractions, then in words.",
+    "steps": [
+     "Write 5.093 in a place value chart.",
+     "Each digit times its place: 0 × 1/10, 9 × 1/100, 3 × 1/1000.",
+     "Words: say the whole number, then “and”.",
+     "Read the digits after the point: 093 is 93. The last place is thousandths.",
+     "So the boxes are 0, 9, 3 and 93. In words: five and ninety-three thousandths."
+    ],
+    "why": "Each digit is worth that many of its place. 9 hundredths and 3 thousandths are 93 thousandths.",
+    "say": [
+     "Each digit times its place.",
+     "Whole number, then “and”.",
+     "Then say “thousandths”."
+    ],
+    "answer": "5 × 1 + 0 × 1/10 + 9 × 1/100 + 3 × 1/1000. Five and ninety-three thousandths.",
+    "pic": {
+     "first": true,
+     "see": []
+    },
+    "keep": [
+     {
+      "k": "pv",
+      "cols": "O . t h th",
+      "rows": [
+       "5.093"
+      ]
+     },
+     [
+      {
+       "k": "pv",
+       "cols": "O . t h th",
+       "rows": [
+        "5.093"
+       ],
+       "hl": [
+        "t",
+        "h",
+        "th"
+       ],
+       "h": 170
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "0 × 1/10 + 9 × 1/100",
+        "+ 3 × 1/1000"
+       ],
+       "size": 32
+      }
+     ],
+     [
+      {
+       "k": "pv",
+       "cols": "O . t h th",
+       "rows": [
+        "5.093"
+       ],
+       "hl": [
+        "O"
+       ],
+       "h": 170
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "5 and ..."
+       ]
+      }
+     ],
+     [
+      {
+       "k": "pv",
+       "cols": "O . t h th",
+       "rows": [
+        "5.093"
+       ],
+       "hl": [
+        "t",
+        "h",
+        "th"
+       ],
+       "h": 170
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "? thousandths"
+       ]
+      }
+     ],
+     [
+      {
+       "k": "pv",
+       "cols": "O . t h th",
+       "rows": [
+        "5.093"
+       ],
+       "h": 150
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "eq",
+         "5 × 1 + {b:0} × 1/10 + {b:9} × 1/100 + {b:3} × 1/1000",
+         28
+        ]
+       ]
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "eq",
+         "5 and {b:93} thousandths",
+         32
+        ]
+       ]
+      }
+     ]
+    ],
+    "boxes": [
+     "0",
+     "9",
+     "3",
+     "93"
+    ]
+   },
+   "line": "0, 9, 3 and 93 thousandths: writes both forms and keeps the 0 place.",
+   "materials": "1 place value chart, 12 counters",
+   "show": [
+    "0",
+    "9",
+    "3",
+    "93"
+   ]
+  }
+ }
+}

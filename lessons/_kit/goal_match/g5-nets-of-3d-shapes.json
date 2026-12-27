@@ -1,0 +1,243 @@
+{
+ "id": "G5_Nets_of_3D_shapes",
+ "module": "g5_nets_of_3d_shapes",
+ "gap": "The goal is to match a net to its 3D shape. The Exit shows no net: it asks for a number and repeats the shape of I Do 2.",
+ "new": {
+  "exit-0": {
+   "item": "(__import__(\"defs._yb71\", fromlist=[\"NETS\"]).NETS.update(ex_a=[(\"r\", 0, 0, 1, 1), (\"r\", 2, 0, 1, 1), (\"r\", 0, 1, 1, 1), (\"r\", 1, 1, 1, 1), (\"r\", 2, 1, 1, 1), (\"r\", 3, 1, 1, 1)], ex_b=[(\"r\", 0, 0, 1, 1), (\"r\", 1, 0, 1, 1), (\"r\", 2, 0, 1, 1), (\"r\", 2, 1, 1, 1), (\"r\", 3, 1, 1, 1), (\"r\", 4, 1, 1, 1)], ex_c=[(\"r\", 2, 0, 1, 1), (\"r\", 0, 1, 1, 1), (\"r\", 1, 1, 1, 1), (\"r\", 2, 1, 1, 1), (\"r\", 3, 1, 1, 1), (\"r\", 0, 2, 1, 1)], ex_d=[(\"r\", 1, 0, 3, 1), (\"r\", 1, 1, 3, 1), (\"r\", 1, 2, 3, 1), (\"r\", 1, 3, 3, 1), (\"r\", 0, 1, 1, 1), (\"r\", 4, 1, 1, 1)]) or 1) and dict(prompt=\"Circle all the nets that fold to make a cube.\", svg=nets_row([\"ex_a\", \"ex_b\", \"ex_c\"], per=3, cell=44, gap=34), work=choices([\"A\", \"B\", \"C\"]), a=\"B and C\")",
+   "g": {
+    "intro": "In this problem we find the nets of a cube.",
+    "teach": "6 squares is not enough. Each square must fold to a different face, with no overlap and no gap.",
+    "how": [
+     "Count: each has 6 squares.",
+     "A: the 2 top squares fold to the same place. No.",
+     "B: every square has its own face. Yes.",
+     "C: 1 square folds to the top, 1 to the bottom. Yes."
+    ],
+    "say": "A cube has [6] faces. / No 2 squares can *overlap*. | A does not close. / I circle [B] and [C].",
+    "tier": "Give a cut-out of net C only. Fold it: does it close?",
+    "watch": "Circling A: it has 6 squares. Response: “Where do the 2 top squares go when you fold?”",
+    "concrete": [
+     "Cut out each net from squared paper.",
+     "Fold it. Does it close with no overlap?",
+     "A does not close. B and C make a cube."
+    ],
+    "visual": [
+     "Draw net A. Mark the 2 squares on the same side of the row.",
+     "Both fold onto the same face.",
+     "Put a red cross on A."
+    ],
+    "words": "Count 6 squares. Then fold: does each square get its own face?",
+    "best": [
+     {
+      "k": "shapes3d",
+      "shape": "cube",
+      "show": [
+       "net"
+      ]
+     },
+     {
+      "k": "grid",
+      "cols": 8,
+      "rows": 6
+     },
+     {
+      "k": "shapes3d",
+      "shape": "cube",
+      "show": [
+       "faces2d"
+      ]
+     }
+    ]
+   },
+   "g3": {
+    "say": "Do the exit ticket on your own, then check how you feel.",
+    "ask": "Which 2 squares of net A fold to the same place? Which shapes do you see in net 2?",
+    "right": "1: B and C · 2: b) rectangular prism",
+    "mistake": "Circles A too: counts 6 squares and does not fold."
+   },
+   "steps": {
+    "goal": "We find: the nets that fold to make a cube.",
+    "steps": [
+     "A cube has 6 faces. Count the squares: each net has 6.",
+     "Fold A. The 2 top squares land on the same face. A is open at the bottom.",
+     "Fold B. Each square gets its own face.",
+     "Fold C. 1 square is the top and 1 is the bottom.",
+     "So circle B and C."
+    ],
+    "why": "Each face of the cube must be covered once: no overlap and no gap.",
+    "say": [
+     "6 squares.",
+     "No overlap and no gap.",
+     "B and C make a cube."
+    ],
+    "answer": "B and C fold to make a cube.",
+    "keep": [
+     {
+      "k": "own",
+      "marks": []
+     },
+     {
+      "k": "own",
+      "marks": []
+     },
+     {
+      "k": "own",
+      "marks": []
+     },
+     {
+      "k": "own",
+      "marks": []
+     },
+     {
+      "k": "own",
+      "marks": []
+     }
+    ],
+    "pic": {
+     "first": true,
+     "see": []
+    }
+   },
+   "line": "B and C: 6 squares that fold with no overlap.",
+   "materials": "squared paper, scissors, 1 cube",
+   "pick": [
+    1,
+    2,
+    4
+   ],
+   "show": []
+  },
+  "exit-1": {
+   "item": "(__import__(\"defs._yb71\", fromlist=[\"NETS\"]).NETS.update(ex_a=[(\"r\", 0, 0, 1, 1), (\"r\", 2, 0, 1, 1), (\"r\", 0, 1, 1, 1), (\"r\", 1, 1, 1, 1), (\"r\", 2, 1, 1, 1), (\"r\", 3, 1, 1, 1)], ex_b=[(\"r\", 0, 0, 1, 1), (\"r\", 1, 0, 1, 1), (\"r\", 2, 0, 1, 1), (\"r\", 2, 1, 1, 1), (\"r\", 3, 1, 1, 1), (\"r\", 4, 1, 1, 1)], ex_c=[(\"r\", 2, 0, 1, 1), (\"r\", 0, 1, 1, 1), (\"r\", 1, 1, 1, 1), (\"r\", 2, 1, 1, 1), (\"r\", 3, 1, 1, 1), (\"r\", 0, 2, 1, 1)], ex_d=[(\"r\", 1, 0, 3, 1), (\"r\", 1, 1, 3, 1), (\"r\", 1, 2, 3, 1), (\"r\", 1, 3, 3, 1), (\"r\", 0, 1, 1, 1), (\"r\", 4, 1, 1, 1)]) or 1) and dict(prompt=\"Which 3D shape does this net make? Circle.\", svg=net(\"ex_d\", cell=56), work=mc([\"cube\", \"cuboid\", \"triangular prism\"]), a=\"b) rectangular prism\")",
+   "g": {
+    "intro": "In this problem we match a net to its 3D shape.",
+    "teach": "Count the faces and look at their shapes: 4 long rectangles and 2 squares make a rectangular prism.",
+    "how": [
+     "Count the long rectangles: 4.",
+     "Count the squares: 2.",
+     "4 + 2 = 6 faces. No triangles.",
+     "The 2 squares close the ends: rectangular prism."
+    ],
+    "say": "4 rectangles make a tube. / 2 squares close the *ends*. | It makes a / [rectangular prism]. / I circle [b].",
+    "tier": "Count the shapes in the net first. Then name it.",
+    "watch": "Circling cube because it has 6 faces. Response: “Are all 6 faces squares?”",
+    "concrete": [
+     "Hold a real rectangular prism (a long box). Touch the 6 faces.",
+     "Cut out the net. Fold the 4 long rectangles into a tube.",
+     "Fold in the 2 squares: the box is closed."
+    ],
+    "visual": [
+     "Draw the net.",
+     "Color the 4 rectangles yellow and the 2 squares blue.",
+     "Draw the long box next to it."
+    ],
+    "words": "What shapes do you see? Which face is at each end?",
+    "best": [
+     {
+      "k": "shapes3d",
+      "shape": "cuboid",
+      "show": [
+       "net"
+      ]
+     },
+     {
+      "k": "datatable",
+      "cols": [
+       "Squares",
+       "Rectangles",
+       "Triangles"
+      ],
+      "rows": [
+       "cube",
+       "rectangular prism",
+       "triangular prism"
+      ],
+      "data": [
+       [
+        "6",
+        "0",
+        "0"
+       ],
+       [
+        "2",
+        "4",
+        "0"
+       ],
+       [
+        "0",
+        "3",
+        "2"
+       ]
+      ],
+      "corner": "3D shape"
+     },
+     {
+      "k": "shapes3d",
+      "shape": "cuboid",
+      "show": [
+       "faces2d"
+      ]
+     }
+    ]
+   },
+   "g3": {
+    "say": "Do the exit ticket on your own, then check how you feel.",
+    "ask": "Which 2 squares of net A fold to the same place? Which shapes do you see in net 2?",
+    "right": "1: B and C · 2: b) rectangular prism",
+    "mistake": "Circles A too: counts 6 squares and does not fold."
+   },
+   "steps": {
+    "goal": "We find: which 3D shape this net makes.",
+    "steps": [
+     "Count the long rectangles: 4.",
+     "Count the squares: 2.",
+     "4 + 2 = 6 faces. A cube has 6 squares, so it is not a cube.",
+     "There are no triangles, so it is not a triangular prism.",
+     "So circle b) rectangular prism."
+    ],
+    "why": "The 4 rectangles fold into a tube. The same square closes each end.",
+    "say": [
+     "4 long rectangles.",
+     "2 squares.",
+     "A rectangular prism."
+    ],
+    "answer": "b) rectangular prism",
+    "keep": [
+     {
+      "k": "own",
+      "marks": []
+     },
+     {
+      "k": "own",
+      "marks": []
+     },
+     {
+      "k": "own",
+      "marks": []
+     },
+     {
+      "k": "own",
+      "marks": []
+     },
+     {
+      "k": "own",
+      "marks": []
+     }
+    ],
+    "pic": {
+     "first": true,
+     "see": []
+    }
+   },
+   "line": "4 rectangles and 2 squares: a rectangular prism.",
+   "materials": "1 long box, squared paper, scissors",
+   "pick": [
+    1,
+    2,
+    4
+   ],
+   "show": []
+  }
+ }
+}

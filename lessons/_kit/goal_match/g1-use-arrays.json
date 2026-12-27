@@ -4,7 +4,7 @@
  "gap": "The Exit asked for the rows only. The lesson also reads the columns.",
  "new": {
   "exit-0": {
-   "item": "dict(OLD, prompt=\"How many counters?\", work=AN(eqs(\"Rows: 6 + 6 + 6 = {B}\", \"Columns: {S} × 3 = {B}\"), \"18\", \"6\", \"18\"), a=\"6 + 6 + 6 = 18 · 6 × 3 = 18\")",
+   "item": "dict(OLD, prompt=\"Read the rows. Then read the columns.\", work=AN(eqs(\"6 + 6 + 6 = {B}\", \"{S} × 3 = {B}\"), \"18\", \"6\", \"18\"), a=\"6 + 6 + 6 = 18 · 6 × 3 = 18\")",
    "g": {
     "intro": "In this problem we read the rows. Then we read the columns.",
     "teach": "3 rows of 6 and 6 columns of 3 are the same counters. The total is 18 both times.",

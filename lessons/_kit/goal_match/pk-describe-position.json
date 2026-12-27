@@ -271,8 +271,7 @@
     "how": [
      "Point to the seat.",
      "Teddy is lower down: under.",
-     "The cat is on top: on.",
-     "Then put a real teddy behind a box."
+     "The cat is on top: on."
     ],
     "say": "[Under] means / lower down. | [On] means / *on top*.",
     "tier": "Put a real teddy under a real chair. Say: under.",
@@ -413,7 +412,7 @@
     }
    },
    "line": "Says under and on for the right animal.",
-   "materials": "1 teddy, 1 toy cat, 1 chair, 1 box",
+   "materials": "1 teddy, 1 toy cat, 1 chair",
    "show": [
     "under",
     "on"

@@ -5,7 +5,7 @@
  "new": {
   "ido-1": {
    "like": "youdo-0",
-   "item": "dict(prompt=\"Count the vertices of a triangle-based pyramid.\", svg=mh(vsolid(\"tetra\", 190, \"orange\", dots=True), 26), work=AN(frame(f\"{SBOX} + {SBOX} = {SBOX}\"), \"3\", \"1\", \"4\"), a=\"3 at the bottom and 1 at the top. A triangle-based pyramid has 4 vertices.\", notes=\"Hold a triangle-based pyramid. Touch the 3 vertices at the bottom: 1, 2, 3. Then touch the top: 4.\")",
+   "item": "dict(prompt=\"Count the vertices of a triangle-based pyramid.\", svg=mh(vsolid(\"tetra\", 190, \"orange\", dots=True), 26), work=AN(frame(f\"{SBOX} + {SBOX} = {SBOX}\"), \"3\", \"1\", \"4\"), a=\"3 + 1 = 4 vertices\", notes=\"Hold a triangle-based pyramid. Touch the 3 vertices at the bottom: 1, 2, 3. Then touch the top: 4.\")",
    "g": {
     "intro": "In this problem we count the vertices of a pyramid.",
     "teach": "Count in parts: 3 at the bottom and 1 at the top is 4.",

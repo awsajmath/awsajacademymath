@@ -1,0 +1,436 @@
+{
+ "id": "G4_Lengths_and_angles_in_shapes",
+ "module": "g4_lengths_and_angles_in_shapes",
+ "gap": "Exit 2 had the same answers as I Do 3 (5 and 4). We Do 2 used angles of a triangle, which no I Do shows.",
+ "new": {
+  "exit-1": {
+   "item": "dict(wide=True, prompt=\"Find the missing lengths a and b.\", svg=lshape(\"4 cm\", \"2 cm\", \"a\", \"b\", \"11 cm\", \"8 cm\", cm=(4, 2, 11, 8, 36)), work=AN(frs(\"a = {B} cm\", \"b = {B} cm\"), \"7\", \"6\"), a=\"7; 6\")",
+   "g": {
+    "intro": "In this problem we find 2 missing lengths.",
+    "teach": "The 2 short sides make the long side across from them: a = 11 − 4 = 7 and b = 8 − 2 = 6.",
+    "how": [
+     "Look across: 4 and a make 11. a = 11 − 4 = 7.",
+     "Look up and down: 2 and b make 8. b = 8 − 2 = 6."
+    ],
+    "say": "*Whole − part* / for each length. | a: 11 − 4 = [7] cm. / b: 8 − 2 = [6] cm.",
+    "tier": "Find a only. Color 11 red, 4 orange and a green.",
+    "watch": "Writing a = 15 (adds). Response: “Is a longer or shorter than 11?”",
+    "concrete": [
+     "Draw the L on grid paper, 11 squares by 8 squares.",
+     "Count along the top part (4). Count on to 11: 7 more.",
+     "Count down the short side (2). Count on to 8: 6 more."
+    ],
+    "visual": [
+     "Bar model: 11 = 4 + a.",
+     "Bar model: 8 = 2 + b."
+    ],
+    "words": "The long side is the 2 short sides together.",
+    "best": [
+     {
+      "k": "barmodel",
+      "mode": "partwhole",
+      "whole": 11,
+      "parts": [
+       4,
+       "?"
+      ]
+     },
+     {
+      "k": "barmodel",
+      "mode": "partwhole",
+      "whole": 8,
+      "parts": [
+       2,
+       "?"
+      ]
+     },
+     {
+      "k": "grid",
+      "cols": 12,
+      "rows": 9
+     }
+    ]
+   },
+   "g3": {
+    "say": "Work alone and show me what you learned today.",
+    "ask": "What is angle a? What are lengths a and b?",
+    "right": "1: 62 · 2: a = 7, b = 6",
+    "mistake": "1: Writes 152: takes 28 from 180, not from 90."
+   },
+   "steps": {
+    "goal": "We find: the lengths a and b.",
+    "steps": [
+     "Look across. The bottom is 11 cm. 4 cm and a make the same length.",
+     "Whole take away part: 11 − 4 = 7. a = 7 cm.",
+     "Look up and down. The left side is 8 cm. 2 cm and b make the same length.",
+     "Whole take away part: 8 − 2 = 6. b = 6 cm.",
+     "So a = 7 cm and b = 6 cm."
+    ],
+    "why": "The 2 short sides together are as long as the side across from them.",
+    "say": [
+     "Whole take away part.",
+     "11 − 4 = 7.",
+     "8 − 2 = 6."
+    ],
+    "answer": "a = 7 cm, b = 6 cm.",
+    "keep": [
+     {
+      "k": "own",
+      "marks": [
+       [
+        "line",
+        141.8,
+        350.2,
+        537.8,
+        350.2,
+        "r"
+       ],
+       [
+        "line",
+        141.8,
+        62.2,
+        285.8,
+        62.2,
+        "o"
+       ],
+       [
+        "line",
+        285.8,
+        134.2,
+        537.8,
+        134.2,
+        "g"
+       ]
+      ],
+      "h": 260
+     },
+     [
+      {
+       "k": "own",
+       "marks": [
+        [
+         "line",
+         141.8,
+         350.2,
+         537.8,
+         350.2,
+         "r"
+        ],
+        [
+         "line",
+         141.8,
+         62.2,
+         285.8,
+         62.2,
+         "o"
+        ],
+        [
+         "line",
+         285.8,
+         134.2,
+         537.8,
+         134.2,
+         "g"
+        ]
+       ],
+       "h": 170
+      },
+      {
+       "k": "bar",
+       "rows": [
+        {
+         "parts": [
+          [
+           11,
+           "11 cm",
+           "r"
+          ]
+         ]
+        },
+        {
+         "parts": [
+          [
+           4,
+           "4 cm",
+           "o"
+          ],
+          [
+           7,
+           "a = 7 cm",
+           "g"
+          ]
+         ]
+        }
+       ]
+      }
+     ],
+     {
+      "k": "own",
+      "marks": [
+       [
+        "line",
+        141.8,
+        62.2,
+        141.8,
+        350.2,
+        "r"
+       ],
+       [
+        "line",
+        285.8,
+        62.2,
+        285.8,
+        134.2,
+        "o"
+       ],
+       [
+        "line",
+        537.8,
+        134.2,
+        537.8,
+        350.2,
+        "g"
+       ]
+      ],
+      "h": 260
+     },
+     [
+      {
+       "k": "own",
+       "marks": [
+        [
+         "line",
+         141.8,
+         62.2,
+         141.8,
+         350.2,
+         "r"
+        ],
+        [
+         "line",
+         285.8,
+         62.2,
+         285.8,
+         134.2,
+         "o"
+        ],
+        [
+         "line",
+         537.8,
+         134.2,
+         537.8,
+         350.2,
+         "g"
+        ]
+       ],
+       "h": 170
+      },
+      {
+       "k": "bar",
+       "rows": [
+        {
+         "parts": [
+          [
+           8,
+           "8 cm",
+           "r"
+          ]
+         ]
+        },
+        {
+         "parts": [
+          [
+           2,
+           "2 cm",
+           "o"
+          ],
+          [
+           6,
+           "b = 6 cm",
+           "g"
+          ]
+         ]
+        }
+       ]
+      }
+     ],
+     [
+      {
+       "k": "own",
+       "marks": [],
+       "h": 200
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "a = 11 − 4 = 7 cm",
+        "b = 8 − 2 = 6 cm"
+       ]
+      }
+     ]
+    ],
+    "pic": {
+     "first": true,
+     "see": []
+    },
+    "boxes": [
+     "7",
+     "6"
+    ]
+   },
+   "line": "Whole − part: a = 7 cm, b = 6 cm.",
+   "materials": "grid paper, 3 colored pencils",
+   "show": [
+    "62",
+    "7",
+    "6"
+   ]
+  },
+  "wedo-1": {
+   "item": "dict(prompt=\"Find angle a.\", svg=rect_diag(\"52°\", fs=40, w=190, h=243, ar=58), work=AN(fr(\"a = 90° − 52° = {B}°\"), \"38\"), a=\"38\")",
+   "g": {
+    "intro": "In this problem the diagonal splits the corner of a rectangle.",
+    "teach": "The corner is a right angle, 90°. 52° is one part, so a = 90 − 52 = 38°.",
+    "how": [
+     "The corner is 90°.",
+     "One part is 52°.",
+     "90 − 52 = 38."
+    ],
+    "say": "The corner is *90°*. / 52° is one part. | 90 − 52 = [38]. / a = [38]°.",
+    "tier": "Write 90° on the corner first. Students do 90 − 52.",
+    "watch": "Writing 128 (180 − 52). Response: “Is it a square corner or a straight line?”",
+    "concrete": [
+     "Take a paper corner: 90°.",
+     "Draw a line from the corner. One part is 52°.",
+     "The other part fills the rest of the corner."
+    ],
+    "visual": [
+     "Write 90° on the corner.",
+     "Bar model: 90 = 52 + ?. 90 − 52 = 38."
+    ],
+    "words": "The 2 parts make the 90° corner.",
+    "best": [
+     {
+      "k": "angle",
+      "deg": 90,
+      "split": 52
+     },
+     {
+      "k": "barmodel",
+      "mode": "partwhole",
+      "whole": 90,
+      "parts": [
+       52,
+       "?"
+      ]
+     },
+     {
+      "k": "protractor",
+      "deg": 90
+     }
+    ]
+   },
+   "g3": {
+    "say": "What fact do you know about the corner of a rectangle?",
+    "ask": "What do 52° and a make together?",
+    "right": "38",
+    "mistake": "Writes 128: takes 52 from 180, not from 90."
+   },
+   "steps": {
+    "goal": "We find: angle a.",
+    "steps": [
+     "52° and a fill the corner of the rectangle.",
+     "The corner is a right angle: 90°.",
+     "Take 52° from 90°.",
+     "So 90° − 52° = 38°. a = 38°."
+    ],
+    "why": "The 2 parts fill the right angle, 90°. Check: 52 + 38 = 90.",
+    "say": [
+     "A right angle is 90°.",
+     "90° − 52° = 38°."
+    ],
+    "answer": "a = 38°.",
+    "keep": [
+     {
+      "k": "own",
+      "marks": []
+     },
+     [
+      {
+       "k": "own",
+       "marks": [],
+       "h": 220
+      },
+      {
+       "k": "angle",
+       "parts": [
+        [
+         90,
+         "90°",
+         "y"
+        ]
+       ]
+      }
+     ],
+     [
+      {
+       "k": "angle",
+       "parts": [
+        [
+         52,
+         "52°",
+         "b"
+        ],
+        [
+         38,
+         "a = ?",
+         "y"
+        ]
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "90° − 52° = ?"
+       ]
+      }
+     ],
+     [
+      {
+       "k": "angle",
+       "parts": [
+        [
+         52,
+         "52°",
+         "b"
+        ],
+        [
+         38,
+         "38°",
+         "y"
+        ]
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "90° − 52° = 38°"
+       ]
+      }
+     ]
+    ],
+    "pic": {
+     "first": true,
+     "see": []
+    },
+    "boxes": [
+     "38"
+    ]
+   },
+   "materials": "1 paper corner, a pencil",
+   "show": [
+    "38"
+   ]
+  }
+ }
+}

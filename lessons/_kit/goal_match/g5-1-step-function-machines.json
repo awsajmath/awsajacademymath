@@ -1,0 +1,172 @@
+{
+ "id": "G5_1_step_function_machines",
+ "module": "g5_1_step_function_machines",
+ "gap": "The goal has 2 parts. The Exit asked only for the output, never for the input.",
+ "new": {
+  "exit-0": {
+   "item": "dict(wide=True, prompt=\"Find the output of machine A. Find the input of machine B. Work backward.\", svg=__import__('defs._g5_algebra',fromlist=['vstack']).vstack(machine(50,[\"× 2\"],\"?\"),machine(\"?\",[\"− 8\"],34),gap=34), work=AN(f'<p class=\"frame\">A: output = {BOX}</p><p class=\"frame\">B: input = {BOX}</p>',\"100\",\"42\"), a=\"A: 100. B: 42 (34 + 8)\")",
+   "g": {
+    "intro": "In this problem we find an output and an input.",
+    "teach": "Forward: do the rule, 50 × 2 = 100. Backward: do the inverse. The inverse of − 8 is + 8, so 34 + 8 = 42.",
+    "how": [
+     "A: do the rule. 50 × 2 = 100.",
+     "B: start at the output, 34.",
+     "The inverse of − 8 is + 8.",
+     "34 + 8 = 42. Check: 42 − 8 = 34."
+    ],
+    "say": "For the *output*, I do the rule. / For the *input*, I work backward. | 50 × 2 = [100]. / 34 + 8 = [42].",
+    "tier": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+    "watch": "Writing 26 for B (34 − 8). Response: “The machine took 8 away. How do we go back?”",
+    "concrete": [
+     "A: make 2 groups of 5 ten rods: 100.",
+     "B: show 34 with rods and cubes.",
+     "The machine took 8 away. Put 8 back: 42."
+    ],
+    "visual": [
+     "A: draw 2 bars of 50.",
+     "B: number line. Start at 34. Jump + 8 to 42."
+    ],
+    "words": "The machine took 8 away. To go back, we add 8.",
+    "best": [
+     {
+      "k": "functionmachine",
+      "input": "?",
+      "rules": [
+       "− 8"
+      ],
+      "output": 34,
+      "answer": 42
+     },
+     {
+      "k": "ruletable",
+      "rule": "− 8",
+      "inputs": [
+       "?"
+      ],
+      "outputs": [
+       34
+      ],
+      "answer": 42
+     },
+     {
+      "k": "numberline",
+      "from": 30,
+      "to": 45,
+      "jumps": [
+       [
+        34,
+        42,
+        "+ 8"
+       ]
+      ]
+     }
+    ]
+   },
+   "g3": {
+    "ask": "What is 50 × 2? How do we undo − 8?",
+    "right": "A: 100 · B: 42",
+    "mistake": "Writes 26 for B: does 34 − 8, not the inverse."
+   },
+   "steps": {
+    "goal": "We find: the output of A and the input of B.",
+    "steps": [
+     "Machine A: 50 goes in. Do the rule: 50 × 2 = 100.",
+     "Machine B: we know the output, 34. Start there and go back.",
+     "The inverse of − 8 is + 8. Work out 34 + 8.",
+     "So the output of A is 100 and the input of B is 42. Check: 42 − 8 = 34."
+    ],
+    "why": "Forward, we do the rule. Backward, we do the inverse.",
+    "say": [
+     "Forward: do the rule.",
+     "Backward: do the inverse.",
+     "100 and 42."
+    ],
+    "answer": "A: the output is 100. B: the input is 42.",
+    "keep": [
+     {
+      "k": "mach",
+      "in": "50",
+      "ops": [
+       "× 2"
+      ],
+      "out": "100"
+     },
+     {
+      "k": "mach",
+      "in": "?",
+      "ops": [
+       "− 8"
+      ],
+      "out": "34"
+     },
+     [
+      {
+       "k": "mach",
+       "in": "?",
+       "ops": [
+        "− 8"
+       ],
+       "out": "34",
+       "back": [
+        "+ 8"
+       ],
+       "h": 230
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "34 + 8 = ?"
+       ],
+       "size": 34
+      }
+     ],
+     [
+      {
+       "k": "mach",
+       "in": "50",
+       "ops": [
+        "× 2"
+       ],
+       "out": "100",
+       "h": 150
+      },
+      {
+       "k": "mach",
+       "in": "42",
+       "ops": [
+        "− 8"
+       ],
+       "out": "34",
+       "h": 150
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "eq",
+         "output = {b:100}",
+         30
+        ],
+        [
+         "eq",
+         "input = {b:42}",
+         30
+        ]
+       ]
+      }
+     ]
+    ],
+    "pic": {
+     "first": true,
+     "see": []
+    }
+   },
+   "show": [
+    "100",
+    "42"
+   ],
+   "line": "Does the rule for the output: 100. Does the inverse for the input: 42.",
+   "materials": "9 ten rods, 12 ones cubes"
+  }
+ }
+}

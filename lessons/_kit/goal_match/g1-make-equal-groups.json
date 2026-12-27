@@ -14,7 +14,7 @@
  ],
  "new": {
   "exit-0": {
-   "item": "dict(OLD, prompt=\"Ring groups of 4.\", svg=loose(20, per=8, r=20).replace('<svg ', '<svg data-write=\"1\" ', 1), work=AN(STEM, \"5\", \"4\"), a=\"5 equal groups of 4\")",
+   "item": "dict(OLD, prompt=\"Ring groups of 4.\", svg=loose(20, per=8, r=20).replace('<svg ', '<svg data-write=\"1\" ', 1), work=AN(fr(\"There are {B}\") + fr(\"equal groups\") + fr(\"of {B}.\"), \"5\", \"4\"), a=\"5 equal groups of 4\")",
    "g": {
     "intro": "In this problem we make equal groups of 4.",
     "teach": "Put 4 in every group. The first number is how many groups. The second is how many in each group.",

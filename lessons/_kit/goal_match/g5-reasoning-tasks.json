@@ -1,0 +1,138 @@
+{
+ "id": "G5_Reasoning_tasks",
+ "module": "g5_reasoning_tasks",
+ "gap": "The goal is to explain with examples and math words. The Exit asked students only to circle.",
+ "new": {
+  "exit-0": {
+   "item": "dict(OLD, prompt=\"The sum of 3 odd numbers is odd. Circle always, sometimes or never. Give an example.\", work=ASN + AN(fr(\"{B} + {B} + {B} = {B}\"), \"1\", \"3\", \"5\", \"9\"), a=\"always (for example, 1 + 3 + 5 = 9)\")",
+   "text": [
+    [
+     "Read the question aloud.",
+     "Point to the 4 boxes: “your example”."
+    ]
+   ],
+   "sections": {
+    "This shows": "Gives an example with 3 odd numbers and an odd sum.",
+    "Watch for": "Writing an example with an even number, like 2 + 3 + 5. Response: “Are all 3 numbers odd?”"
+   },
+   "g3": {
+    "ask": "Can you give an example? How many hundredths is 0.6?",
+    "right": "1: always, like 1 + 3 + 5 = 9 · 2: True, 60 and 58 hundredths",
+    "mistake": "Says never for 1: thinks every sum of odd numbers is even, as with 2."
+   },
+   "line": "always, with an example like 1 + 3 + 5 = 9.",
+   "show": [
+    "1",
+    "3",
+    "5",
+    "9",
+    "60",
+    "58"
+   ],
+   "pick": [
+    0,
+    3
+   ]
+  },
+  "exit-1": {
+   "item": "dict(OLD, prompt=\"0.6 is greater than 0.58. Circle True or False. Explain.\", work=TF + AN(fr(\"0.6 = {B} hundredths\") + fr(\"0.58 = {B} hundredths\"), \"60\", \"58\"), a=\"True (60 hundredths is more than 58 hundredths)\")",
+   "text": [],
+   "sections": {
+    "This shows": "Explains with hundredths: 60 is more than 58."
+   },
+   "steps": {
+    "goal": "We decide: is 0.6 greater than 0.58?",
+    "steps": [
+     "Write 0.6 as 0.60. A 0 at the end keeps the value.",
+     "0.60 is 60 hundredths. 0.58 is 58 hundredths.",
+     "So circle True. 60 hundredths is more than 58 hundredths."
+    ],
+    "why": "Hundredths are the same size, so we compare 60 and 58.",
+    "say": [
+     "Write 0.6 as 0.60.",
+     "60 hundredths and 58 hundredths.",
+     "It is True."
+    ],
+    "answer": "True. 0.6 = 60 hundredths and 0.58 = 58 hundredths.",
+    "pic": {
+     "first": true,
+     "see": []
+    },
+    "keep": [
+     {
+      "k": "pv",
+      "cols": "O . t h",
+      "rows": [
+       "0.60",
+       "0.58"
+      ],
+      "hl": [
+       "h"
+      ]
+     },
+     [
+      {
+       "k": "pv",
+       "cols": "O . t h",
+       "rows": [
+        "0.60",
+        "0.58"
+       ],
+       "hl": [
+        "t",
+        "h"
+       ],
+       "h": 230
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "60 hundredths",
+        "58 hundredths"
+       ],
+       "size": 30
+      }
+     ],
+     [
+      {
+       "k": "pv",
+       "cols": "O . t h",
+       "rows": [
+        "0.60",
+        "0.58"
+       ],
+       "hl": [
+        "t",
+        "h"
+       ],
+       "h": 230
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "eq",
+         "60 > 58, so 0.6 > 0.58",
+         34
+        ]
+       ]
+      }
+     ]
+    ]
+   },
+   "line": "True, with 60 hundredths and 58 hundredths.",
+   "show": [
+    "1",
+    "3",
+    "5",
+    "9",
+    "60",
+    "58"
+   ],
+   "pick": [
+    0,
+    3
+   ]
+  }
+ }
+}
