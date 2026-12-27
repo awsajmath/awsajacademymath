@@ -5,7 +5,7 @@
    comes by itself) or null. Rules are tried in order. The last words must hold the problem's whole answer.
      lots   { n, k, style, ask, one, L, miss, echo }   n equal groups of k, counted in ks. style: tower, plate, card (a number on it), coin
             ask: v how many in all, n how many groups, miss the missing numbers of the count, back count back, times "3 times as many", pick a number of the count
-     rows   { rows: [[name, n, color or thing]], ask: more | fewer | same | diff, fin }   lined up 1 to 1, the extra ones ringed */
+     xrows  { rows: [[name, n, color or thing]], ask: more | fewer | same | diff, fin }   lined up 1 to 1, the extra ones ringed */
 (function () {
   'use strict';
   const TK = window.AwsajTK, K = window.AwsajWork, SM = window.AwsajSM, CH = window.AwsajChart; if (!TK || !K || !SM || !CH || window.AwsajExtra) return;
@@ -46,7 +46,7 @@
   });
 
   /* ---- two or three amounts lined up 1 to 1 */
-  add('rows', w => {
+  add('xrows', w => {
     const R = w.rows, m = R.length, mx = Math.max(...R.map(r => r[1])), mn = Math.min(...R.map(r => r[1])), hi = R.findIndex(r => r[1] === mx), lo = R.findIndex(r => r[1] === mn), dif = mx - mn, ask = w.ask || 'more', nm = i => R[i][0]; if (m < 2 || m > 3 || mx > 20) return null;
     const S = [{ say: `Line them up, 1 to 1: ${ands(R.map(r => `${r[0]} ${y(r[1])}`))}.`, d: {} }, { say: dif ? `Match them. ${cap(nm(hi))} ${/s$/.test(nm(hi)) ? 'have' : 'has'} ${o(dif)} with no partner.` : 'Match them. Every one has a partner.', d: { l: 1 } }];
     const F = !dif ? `They are the ${a('same')}: ${mx} and ${mx}.` : ask === 'fewer' ? `${mn} is fewer than ${mx}. ${a(cap(nm(lo)))}: ${a('fewer')}.` : ask === 'diff' ? `${mx} − ${mn} = ${a(dif)}. The difference is ${a(dif)}.` : `${mx} is more than ${mn}. ${a(cap(nm(hi)))}: ${a('more')}.`;
@@ -78,7 +78,7 @@
   // equal groups
   API.add('equalgroups', (c, X) => { const q = x => typeof x === 'number'; let n = c.groups, k = c.each; if (!q(k)) return null; if (!q(n)) n = q(c.answer) ? c.answer : q(c.total) ? c.total / k : null; if (!Number.isInteger(n) || c.remainder) return null; return lots(c, X, n, k, k > 12 ? 'card' : 'plate'); });
   // counters in 2 rows to compare
-  API.add('counters', (c, X) => { const m = /(\d+) (?:[a-z]+ )?is (more|fewer) than (\d+)/i.exec(X.at); return m && +m[1] <= 20 && +m[3] <= 20 ? { do: 'rows', ask: m[2].toLowerCase(), rows: [['one', +m[1]], ['other', +m[3]]], fin: `${a(m[1])} is ${a(m[2])} than ${m[3]}.` } : null; });
+  API.add('counters', (c, X) => { const m = /(\d+) (?:[a-z]+ )?is (more|fewer) than (\d+)/i.exec(X.at); return m && +m[1] <= 20 && +m[3] <= 20 ? { do: 'xrows', ask: m[2].toLowerCase(), rows: [['one', +m[1]], ['other', +m[3]]], fin: `${a(m[1])} is ${a(m[2])} than ${m[3]}.` } : null; });
 
   /* ---- asked after the tool's own plan */
   const infoOf = P => { const p = CH.prob(P), m = /\/lessons\/(pk|k|g[1-5])-/.exec(location.pathname); return { t: p.t, at: p.at, ans: p.ans, grade: m ? m[1] : '', P }; };
@@ -90,14 +90,18 @@
     }
     return null;
   }
-  // One of the first three tools stays as it was when the new steps do not say every number of the answer (no steps are better than half the steps).
+  // One of the first three tools stays as it was when the new steps do not say every number, yes, no, true or false of the answer (no steps are better than half the steps).
   // Called once, by the last of these files
   const own = new Map(Object.values(TK.defs).map(d => [d, d.demo])), digits = t => String(t).replace(/<[^>]*>/g, ' ').replace(/(\d),(?=\d{3})/g, '$1').match(/\d+(?:\.\d+)?/g) || [];
   // (a sharing tool opens as equal groups, _noRedirect: it is the same button)
   const inRow = c => { try { const el = document.querySelector('#guideBody > .gbest-top[data-best], #guide > .gbest-top[data-best]'), me = JSON.stringify(c); return JSON.parse(el.dataset.best).slice(0, 3).some(b => JSON.stringify(b) === me || c._noRedirect && b.k !== c.k && ['total', 'each', 'groups'].every(k => b[k] === c[k] || typeof b[k] !== 'number' || typeof c[k] !== 'number') && (b.total === c.total || b.each === c.each)); } catch (e) { return false; } };
   API.guard = () => Object.values(TK.defs).forEach(def => { const now = def.demo, was = own.get(def); if (!now || now === was) return; def.demo = function (ctx, P) {
     const r = now.call(this, ctx, P); if (!r || ctx.part || !P || P.again || !inRow(ctx.loaded)) return r;
-    const said = digits(r.steps.map(x => x.say).join(' ') + ' ' + (r.eq ? r.eq(true) : '')); return digits(infoOf(P).at.replace(/\([^)]*\)/g, ' ')).every(n => said.includes(n)) ? r : was ? was.call(this, ctx, P) : null; }; });
+    try {
+      const all = r.steps.map(x => x.say).join(' ') + ' ' + (typeof r.eq === 'function' ? r.eq(true) : ''), said = digits(all), at = infoOf(P).at.replace(/\([^)]*\)/g, ' ');
+      if (digits(at).every(n => said.includes(n)) && (at.toLowerCase().match(/\b(?:yes|no|true|false|always|sometimes|never)\b/g) || []).every(w => new RegExp('\\b' + w + '\\b').test(all.toLowerCase()))) return r;
+    } catch (e) { return r; }
+    return was ? was.call(this, ctx, P) : null; }; });
   const seen = new Set();
   function wrap() { Object.values(TK.defs).forEach(def => { if (seen.has(def) || !rules[def.key]) return; seen.add(def); if (!def._wk) { K.tool(def); def._wk = 1; } const d0 = def.demo; def.demo = function (ctx, P) { return (d0 ? d0.call(this, ctx, P) : null) || plan(ctx, P); }; }); }
   wrap(); API.wrap = wrap;

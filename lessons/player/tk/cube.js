@@ -141,7 +141,7 @@
     ['note', 'read', 'controls'].forEach(k => { const f = def[k]; if (typeof f === 'function') def[k] = function (ctx) { const s = ctx && ctx.s; if (s && s.dm && s.dm.wk != null) { if (ctx.mode === 'show') return k === 'note' ? '' : []; } return f.apply(this, arguments); }; });
     return def;
   }
-  window.AwsajWork = { add: (n, f) => { kinds[n] = f; }, tool, move, kinds, make, HEX, NAME, INK, BLUE, GREEN, RED, GREY, y, o, g, a, end, range, W, E, ands, cap, pl, count, txt, wide, fit, T, cubeG, cube, box, line, thing, ring, pic, cloth, shirt };
+  window.AwsajWork = { add: (n, f) => { if (kinds[n]) console.warn('AwsajWork: two kinds of steps have the name ' + n); kinds[n] = f; }, tool, move, kinds, make, HEX, NAME, INK, BLUE, GREEN, RED, GREY, y, o, g, a, end, range, W, E, ands, cap, pl, count, txt, wide, fit, T, cubeG, cube, box, line, thing, ring, pic, cloth, shirt };
 })();
 
 /* The cube tool's `work` kinds (colors: a tower as letters from the bottom up, or a train from the left: 'ryry'; r b g y o p k = red blue
