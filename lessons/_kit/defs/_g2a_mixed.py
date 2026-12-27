@@ -628,7 +628,7 @@ def d11():
     from defs._yb19 import shop
     from defs._yb24 import vstack
     return [arrow_at(N, 30, 40, 10, 37, "Point: touch each mark. Say 31, 32, 33 ... Stop at the arrow.", "Writes 7: counts the spaces but does not start at 30.", "1"),
-            fast(D, 5, 6, "dbl", "Prerequisite first: 5 + 5 = 10. Then add 1 more."),
+            fast(D, 9, 10, "dbl", "Prerequisite first: 9 + 9 = 18. Then add 1 more."),
             add_money(M_, 3, 35, 5, 40, "Add the money. The top row is QR 3 and 35 dh. The next row is QR 5 and 40 dh.", vstack(M([1, 1, 1], [25, 10]), M([5], [25, 10, 5]), gap=14), "Fewer: add only the riyals first: 3 + 5. Then add only the dirhams."),
             xplot(L, "pencils", 5, 8, [5, 6, 6, 7, 7, 7, 7, 8], 7, "Point: put a finger on 7. Move it up. Count each X."),
             fast(D, 7, 8, "dbl", "Prerequisite first: 7 + 7 = 14. Then add 1 more."),

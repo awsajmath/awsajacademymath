@@ -21,11 +21,11 @@
   },
   {
    "n": 3,
-   "say": "We need to find 5 + 6.",
+   "say": "We need to find 9 + 10.",
    "ask": "How can we add fast?",
    "look_for": {
-    "right": "5 + 5 + 1 = 11",
-    "mistake": "Stops at the double: 5 + 5 = 10."
+    "right": "9 + 9 + 1 = 19",
+    "mistake": "Stops at the double: 9 + 9 = 18."
    }
   },
   {

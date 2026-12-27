@@ -52,19 +52,19 @@
   ]
  },
  "wedo-1": {
-  "goal": "We find: 5 + 6.",
+  "goal": "We find: 9 + 10.",
   "steps": [
-   "5 and 6 are neighbors. Use double 5.",
-   "5 + 5 = 10.",
-   "1 more than 10 is 11. 5 + 6 = 11."
+   "9 and 10 are neighbors. Use double 9.",
+   "9 + 9 = 18.",
+   "1 more than 18 is 19. 9 + 10 = 19."
   ],
   "why": "A double is easy to remember. A near double is 1 more.",
   "say": [
-   "Double 5 is 10.",
+   "Double 9 is 18.",
    "Then 1 more.",
-   "5 + 6 is 11."
+   "9 + 10 is 19."
   ],
-  "answer": "5 + 6 is 11.",
+  "answer": "9 + 10 is 19.",
   "keep": [
    {
     "k": "own"
@@ -77,7 +77,7 @@
     {
      "k": "eq",
      "rows": [
-      "5 + 5 = 10"
+      "9 + 9 = 18"
      ]
     }
    ],
@@ -89,7 +89,7 @@
     {
      "k": "eq",
      "rows": [
-      "10 + 1 = [11]"
+      "18 + 1 = [19]"
      ]
     }
    ]
