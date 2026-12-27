@@ -159,7 +159,7 @@
    "say": "Break 1 ten into 10 ones.",
    "ask": "What happens to the ones when you break 1 ten?",
    "look_for": {
-    "right": "4 tens and 3 ones · 3 tens and 13 ones · 1 tens and 33 ones. 2 tens and 23 ones works too.",
+    "right": "4 tens and 3 ones · 3 tens and 13 ones · 2 tens and 23 ones. 1 ten and 33 ones works too.",
     "mistake": "Takes away 1 ten but does not add 10 ones."
    }
   },
@@ -168,7 +168,7 @@
    "say": "Let's check your You Do answers.",
    "ask": "What goes with 40 to make 52?",
    "look_for": {
-    "right": "1: 40 and 6 · 2: 70 and 2 · 3: 12 · 4: 4 tens and 3 ones · 3 tens and 13 ones · 1 tens and 33 ones. 2 tens and 23 ones works too.",
+    "right": "1: 40 and 6 · 2: 70 and 2 · 3: 12 · 4: 4 tens and 3 ones · 3 tens and 13 ones · 2 tens and 23 ones. 1 ten and 33 ones works too.",
     "mistake": "Writes 2 for 3: uses the ones of 52. 40 + 12 = 52."
    }
   },

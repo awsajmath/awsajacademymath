@@ -471,8 +471,8 @@
    "Count the minutes to the next hour.",
    "4:52 is 8 minutes to 5."
   ],
-  "answer": "4:52 is 8 minutes to 5 · 4:57 is 3 minutes to 5 · 4:59 is 1 minutes to 5. The 2 numbers of minutes add to 60.",
-  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["4:52 is ? minutes to 5."]}]], "write": [{"k": "eq", "rows": ["4:52 is ? minutes to 5."]}, {"k": "eq", "rows": ["4:52 is 8 minutes to 5."]}, {"k": "eq", "rows": ["4:52 is 8 minutes to 5."]}, {"k": "eq", "rows": ["4:52 is 8 minutes to 5.", "4:57 is 3 minutes to 5.", "4:59 is 1 minutes to 5."]}]}
+  "answer": "4:52 is 8 minutes to 5 · 4:57 is 3 minutes to 5 · 4:58 is 2 minutes to 5. The 2 numbers of minutes add to 60.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["4:52 is ? minutes to 5."]}]], "write": [{"k": "eq", "rows": ["4:52 is ? minutes to 5."]}, {"k": "eq", "rows": ["4:52 is 8 minutes to 5."]}, {"k": "eq", "rows": ["4:52 is 8 minutes to 5."]}, {"k": "eq", "rows": ["4:52 is 8 minutes to 5.", "4:57 is 3 minutes to 5.", "4:58 is 2 minutes to 5."]}]}
  },
  "youdo-10": {
   "asks": {"n": 4, "1": "3 is 15 minutes. What minutes are the small marks after it?"},

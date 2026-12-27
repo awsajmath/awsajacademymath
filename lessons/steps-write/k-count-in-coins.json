@@ -414,6 +414,7 @@
   "say": [
    "Pick 1 dh,",
    "5 dh or 10 dh.",
+   "Count to 10.",
    "2 coins of 5 dh"
   ],
   "answer": "2 coins of 5 dh · 10 coins of 1 dh. 1 coin of 10 dh also works.",

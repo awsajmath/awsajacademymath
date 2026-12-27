@@ -250,8 +250,8 @@
   "why": "1 km = 1,000 m.",
   "say": [
    "Write Noor's distance in meters first.",
-   "Noor: 1 km 100 m Hamad:",
-   "700 m"
+   "Noor: 1 km 100 m",
+   "Hamad: 700 m"
   ],
   "answer": "Noor: 1 km 100 m Hamad: 700 m · Noor: 1 km 200 m Hamad: 800 m · Noor: 1 km 350 m Hamad: 950 m. Hamad runs more than 600 m but less than 1,000 m.",
   "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["Noor: 1 km 100 m Hamad: ? m"]}]], "write": [{"k": "eq", "rows": ["Noor: 1 km 100 m Hamad: ? m"]}, {"k": "eq", "rows": ["Noor: 1 km 100 m Hamad: ? m"]}, {"k": "eq", "rows": ["Noor: 1 km 100 m Hamad: 700 m"]}, {"k": "eq", "rows": ["Noor: 1 km 100 m Hamad: 700 m", "Noor: 1 km 200 m Hamad: 800 m", "Noor: 1 km 350 m Hamad: 950 m"]}]}

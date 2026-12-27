@@ -449,8 +449,8 @@
   "why": "A whole day has 24 hours, day and night.",
   "say": [
    "1 day is 24 hours.",
-   "sleep 10 + school",
-   "6 + other 8 = 1 day"
+   "sleep 10 + school 6",
+   "+ other 8 = 1 day"
   ],
   "answer": "Sleep 10 + school 6 + other 8 = 1 day · sleep 9 + school 5 + other 10 = 1 day. Check: the 3 numbers add to 24.",
   "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["sleep ? + school ? + other ? = 1 day"]}]], "write": [{"k": "eq", "rows": ["sleep ? + school ? + other ? = 1 day"]}, {"k": "eq", "rows": ["sleep 10 + school 6 + other ? = 1 day"]}, {"k": "eq", "rows": ["sleep 10 + school 6 + other 8 = 1 day"]}, {"k": "eq", "rows": ["sleep 10 + school 6 + other 8 = 1 day", "sleep 9 + school 5 + other 10 = 1 day"]}]}

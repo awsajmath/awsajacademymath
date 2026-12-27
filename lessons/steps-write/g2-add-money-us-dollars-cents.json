@@ -497,8 +497,9 @@
   "say": [
    "Add riyals to riyals",
    "and dirhams to dirhams.",
-   "QR 3",
-   "and 50 dh + QR 2"
+   "The prices are QR 3",
+   "and 50 dh,",
+   "QR 2 and 30 dh."
   ],
   "answer": "QR 3 and 50 dh + QR 2 and 30 dh = QR 5 and 80 dh · QR 4 and 20 dh + QR 1 and 60 dh = QR 5 and 80 dh. Check: add the riyals. Then add the dirhams.",
   "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["QR 3 and ? dh + QR 2 and ? dh = QR 5 and 80 dh"]}]], "write": [{"k": "eq", "rows": ["QR 3 and ? dh + QR 2 and ? dh = QR 5 and 80 dh"]}, {"k": "eq", "rows": ["QR 3 and 50 dh + QR 2 and 30 dh = QR 5 and 80 dh"]}, {"k": "eq", "rows": ["QR 3 and 50 dh + QR 2 and 30 dh = QR 5 and 80 dh"]}, {"k": "eq", "rows": ["QR 3 and 50 dh + QR 2 and 30 dh = QR 5 and 80 dh", "QR 4 and 20 dh + QR 1 and 60 dh = QR 5 and 80 dh"]}]}

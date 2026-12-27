@@ -475,8 +475,9 @@
   "say": [
    "Put 2 cards together",
    "to make your number.",
-   "1 less: 33 · My number:",
-   "34 · 1 more: 35"
+   "1 less: 33",
+   "My number: 34",
+   "1 more: 35"
   ],
   "answer": "1 less: 33 · My number: 34 · 1 more: 35. There are 6 numbers: 23, 24, 32, 34, 42, 43.",
   "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["1 less: ? · My number: 34 · 1 more: ?"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["1 less: ? · My number: 34 · 1 more: ?"]}], [{"k": "own"}, {"k": "eq", "rows": ["1 less: 33 · My number: 34 · 1 more: ?"]}], {"k": "own"}, [{"k": "own"}, {"k": "eq", "rows": ["1 less: 33 · My number: 34 · 1 more: 35"]}]]}

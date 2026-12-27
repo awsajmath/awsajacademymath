@@ -28,7 +28,8 @@
     "The stick ends at 6.",
     "So it starts at 2 and ends at 6."
    ],
-   "why": "The length is the number of inches from start to end."
+   "why": "The length is the number of inches from start to end.",
+   "echo": "Start at [2]. / End at [6]."
   },
   "e": {
    "mode": "swap",
@@ -132,7 +133,8 @@
     "300 g is 3 intervals. Count on 3 marks.",
     "So arrow B shows 1 kg 500 g."
    ],
-   "why": "3 intervals of 100 g are 300 g."
+   "why": "3 intervals of 100 g are 300 g.",
+   "echo": "A: 1 kg [200] g / B: 1 kg [500] g"
   },
   "e": {
    "mode": "add",
@@ -154,7 +156,8 @@
     "1,000 ÷ 5 = 200.",
     "So each interval is worth 200 g."
    ],
-   "why": "All the intervals together make 1,000 g."
+   "why": "All the intervals together make 1,000 g.",
+   "echo": "1,000 g ÷ [5] = [200] g"
   }
  },
  "g2-measure-perimeter": {
@@ -204,7 +207,8 @@
     "Pick a number between 60 and 70: 65.",
     "So 65 mm is longer than 6 cm and shorter than 7 cm."
    ],
-   "why": "1 cm is 10 mm."
+   "why": "1 cm is 10 mm.",
+   "echo": "6 cm < [65] mm / < 7 cm"
   },
   "e": {
    "mode": "add",
@@ -283,7 +287,8 @@
     "120 + 15 = 135.",
     "So 2 minutes and 15 seconds is 135 seconds."
    ],
-   "why": "1 minute is 60 seconds."
+   "why": "1 minute is 60 seconds.",
+   "echo": "[2] minutes and [15] seconds / = [135] seconds"
   }
  },
  "g2-multiples-of-10": {
@@ -406,7 +411,8 @@
     "Neither: the ones digit is not 5 or 0. Pick 72.",
     "So 65, 80 and 72 work."
    ],
-   "why": "The ones digit shows the multiples of 5 and 10."
+   "why": "The ones digit shows the multiples of 5 and 10.",
+   "echo": "5s, not 10s: [65] / 5s and 10s: [80] / neither: [72]"
   }
  },
  "g2-multiplication-equal-groups": {
@@ -687,7 +693,8 @@
     "24 is less than 40.",
     "So 3 bags have 24 dates."
    ],
-   "why": "Each new bag adds 8 dates."
+   "why": "Each new bag adds 8 dates.",
+   "echo": "[3] bags have [24] dates."
   }
  },
  "g2-non-unit-fractions-of-a-set-of-objects": {
@@ -845,7 +852,8 @@
     "Pick a start: 200. Count on 500.",
     "So the line goes from 200 to 700."
    ],
-   "why": "The intervals add to the length of the line."
+   "why": "The intervals add to the length of the line.",
+   "echo": "start [200], end [700]"
   }
  },
  "g2-odd-and-even-numbers": {
@@ -894,7 +902,8 @@
     "16 makes 2 equal parts: 8 and 8.",
     "So I could be 16. 16 = 8 + 8."
    ],
-   "why": "Every even number is a double."
+   "why": "Every even number is a double.",
+   "echo": "[16] = [8] + [8]"
   }
  },
  "g2-order-numbers-to-1000": {
@@ -1050,7 +1059,8 @@
     "12 is more than 8 and less than 16.",
     "So 3 rows of 4 works."
    ],
-   "why": "All 3 rows have the same number of squares."
+   "why": "All 3 rows have the same number of squares.",
+   "echo": "3 rows of [4] is [12] squares."
   }
  },
  "g2-partition-numbers-to-100": {
@@ -1060,11 +1070,11 @@
    "lines": [
     "{4} tens and {3} ones",
     "{3} tens and {13} ones",
-    "{1} tens and {33} ones"
+    "{2} tens and {23} ones"
    ],
    "test": "10*v[0]+v[1]==43 and v[0]>=0",
    "find": "[(t,43-10*t) for t in range(5)]",
-   "also": "2 tens and 23 ones works too.",
+   "also": "1 ten and 33 ones works too.",
    "say": "Break 1 ten into 10 ones.",
    "ask": "What happens to the ones when you break 1 ten?",
    "mistake": "Takes away 1 ten but does not add 10 ones.",
@@ -1074,7 +1084,8 @@
     "Now there are 3 tens. 10 + 3 = 13 ones.",
     "So 43 is 3 tens and 13 ones."
    ],
-   "why": "1 ten is the same as 10 ones."
+   "why": "1 ten is the same as 10 ones.",
+   "echo": "[3] tens and [13] ones"
   },
   "e": {
    "mode": "swap",
@@ -1152,7 +1163,8 @@
     "Put any digits in the hundreds and the ones: 3 and 2.",
     "So in 362, the 6 is worth 60."
    ],
-   "why": "The place of a digit tells its value."
+   "why": "The place of a digit tells its value.",
+   "echo": "In [362], / the 6 is worth 60."
   }
  },
  "g2-partition-the-whole": {
@@ -1261,7 +1273,8 @@
     "60 + 5 = 65.",
     "So the total is 65 dh. That is more than 50 dh."
    ],
-   "why": "Every coin has its own value."
+   "why": "Every coin has its own value.",
+   "echo": "[50] dh + [10] dh / + [5] dh = [65] dh"
   }
  },
  "g2-read-and-write-numbers-to-1000-in-words-numerals-and-expanded-form": {
@@ -1421,7 +1434,8 @@
     "3 × 4 = 12.",
     "So 12 dates are left."
    ],
-   "why": "The parts left and the parts eaten make the whole."
+   "why": "The parts left and the parts eaten make the whole.",
+   "echo": "Ali eats [2/5]. / [12] dates are left."
   },
   "e": {
    "mode": "add",
@@ -1544,7 +1558,8 @@
     "Write 24 for 3 children.",
     "So 24, 24, 24, 23 and 25 works."
    ],
-   "why": "The table shows which length comes most often."
+   "why": "The table shows which length comes most often.",
+   "echo": "Ali [24] Sara [24] Noor [24] / Hamad [23] Mona [25]"
   },
   "e": {
    "mode": "swap",
@@ -1590,7 +1605,8 @@
     "3 × 4 tens = 12 tens.",
     "So 3 × 40 = 120."
    ],
-   "why": "A fact with ones helps with tens."
+   "why": "A fact with ones helps with tens.",
+   "echo": "[3] × [40] = 120"
   },
   "e": {
    "mode": "swap",
@@ -1621,7 +1637,7 @@
    "p": "Draw 6 lines and dots altogether. Write the number. Find 2 ways.",
    "lines": [
     "{4} lines and {2} dots: {42}",
-    "{1} lines and {5} dots: {15}"
+    "{2} lines and {4} dots: {24}"
    ],
    "test": "v[0]+v[1]==6 and v[2]==10*v[0]+v[1]",
    "find": "[(t,6-t,10*t+6-t) for t in range(7)]",
@@ -1697,7 +1713,8 @@
     "That is 101 more. 230 + 101 = 331.",
     "So the number could be 331."
    ],
-   "why": "The same number of pieces can have different values."
+   "why": "The same number of pieces can have different values.",
+   "echo": "[331]"
   },
   "e": {
    "mode": "swap",
@@ -1757,7 +1774,8 @@
     "1 + 3 = 4.",
     "So a quarter turn and a three-quarter turn make 4 right angles."
    ],
-   "why": "4 right angles make a full turn."
+   "why": "4 right angles make a full turn.",
+   "echo": "[quarter turn] + [three-quarter turn]"
   }
  },
  "g2-roman-numerals-to-12": {
@@ -1837,7 +1855,8 @@
     "That is 3 groups of 4.",
     "So Omar has 3 times as many as Mona."
    ],
-   "why": "Times as many means equal groups."
+   "why": "Times as many means equal groups.",
+   "echo": "Mona [4]. / Omar has [3] times as many."
   },
   "e": {
    "mode": "swap",
@@ -2116,7 +2135,8 @@
     "30 − 12 = 18.",
     "So the string is 18 inches."
    ],
-   "why": "Shorter means the number is smaller."
+   "why": "Shorter means the number is smaller.",
+   "echo": "rope [30] in string [18] in"
   },
   "e": {
    "mode": "swap",
@@ -2139,7 +2159,8 @@
     "19 − 11 = 8.",
     "So the crayon is 8 cm shorter."
    ],
-   "why": "Subtract to find how much shorter."
+   "why": "Subtract to find how much shorter.",
+   "echo": "crayon [11] cm: [8] cm shorter"
   }
  },
  "g2-solve-two-step-word-problems-identifying-both-operations": {
@@ -2219,7 +2240,8 @@
     "The hundreds and the ones stay the same.",
     "So 352 + 30 = 382."
    ],
-   "why": "Adding tens changes the tens digit."
+   "why": "Adding tens changes the tens digit.",
+   "echo": "352 + [30] = [382]"
   },
   "e": {
    "mode": "swap",
@@ -2266,7 +2288,8 @@
     "3 more tens after 400 is 370.",
     "So 430 − 60 = 370."
    ],
-   "why": "Past the hundred, the hundreds digit changes."
+   "why": "Past the hundred, the hundreds digit changes.",
+   "echo": "430 − [60] = [370]"
   },
   "e": {
    "mode": "swap",
@@ -2514,7 +2537,8 @@
     "Count on QR 1 to QR 5.",
     "So QR 1 and 35 dh are left."
    ],
-   "why": "100 dirhams make 1 riyal."
+   "why": "100 dirhams make 1 riyal.",
+   "echo": "QR 5 − QR 3 and [65] dh / = QR 1 and [35] dh"
   }
  },
  "g2-subtract-two-numbers-across-a-10": {
@@ -2738,7 +2762,7 @@
    "lines": [
     "4:{52} is {8} minutes to 5.",
     "4:{57} is {3} minutes to 5.",
-    "4:{59} is {1} minutes to 5."
+    "4:{58} is {2} minutes to 5."
    ],
    "test": "v[0]+v[1]==60 and 50<v[0]<60",
    "find": "[(m,60-m) for m in range(51,60)]",
@@ -2802,7 +2826,8 @@
     "So 24 is in the 2s, the 4s and the 8s."
    ],
    "why": "8 is double 4, and 4 is double 2.",
-   "one_line": true
+   "one_line": true,
+   "echo": "[24] = [12] × 2 / = [6] × 4 / = [3] × 8"
   },
   "e": {
    "mode": "add",
@@ -2881,7 +2906,8 @@
     "3 more groups of 3 is 9.",
     "So 15 × 3 = 36 + 9 = 45."
    ],
-   "why": "Each new group of 3 adds 3."
+   "why": "Each new group of 3 adds 3.",
+   "echo": "[15] × 3 / = 36 + [9] = [45]"
   }
  },
  "g2-the-4-times-table": {
@@ -2951,7 +2977,8 @@
     "2 groups of 8 is 16.",
     "So 8 × 8 = 80 − 16 = 64."
    ],
-   "why": "Each group we take away is 8."
+   "why": "Each group we take away is 8.",
+   "echo": "[8] × 8 / = 80 − [16] = [64]"
   },
   "e": {
    "mode": "swap",
@@ -3001,7 +3028,8 @@
     "Now go the other way from N: W, S, E.",
     "So it can be a three-quarter turn counterclockwise too."
    ],
-   "why": "You can turn 2 ways to face the same place."
+   "why": "You can turn 2 ways to face the same place.",
+   "echo": "[three-quarter] turn [counterclockwise]"
   },
   "e": {
    "mode": "swap",
@@ -3079,7 +3107,8 @@
     "Break apart 9 into 5 and 4. Break apart 6 into 2 and 4.",
     "So Apple is 5 + 4 = 9 and Banana is 2 + 4 = 6."
    ],
-   "why": "A row total is all the children in that row."
+   "why": "A row total is all the children in that row.",
+   "echo": "Apple: [5] + [4] = [9] / Banana: [2] + [4] = [6]"
   }
  },
  "g2-understand-the-denominators-of-unit-fractions": {
@@ -3161,9 +3190,9 @@
    "slide": 18,
    "p": "A pizza is cut into fourths. Some fourths have olives. Find 3 ways.",
    "lines": [
-    "olives: {1} fourths   no olives: {3} fourths",
+    "olives: {1} fourth   no olives: {3} fourths",
     "olives: {2} fourths   no olives: {2} fourths",
-    "olives: {3} fourths   no olives: {1} fourths"
+    "olives: {3} fourths   no olives: {1} fourth"
    ],
    "test": "v[0]+v[1]==4 and v[0]>0",
    "find": "[(n,4-n) for n in range(1,5)]",
@@ -3224,7 +3253,8 @@
     "3 × 10 = 30, so the set has 30.",
     "So 1 third of 30 is 10."
    ],
-   "why": "All the equal parts together make the set."
+   "why": "All the equal parts together make the set.",
+   "echo": "[1/3] of [30] = 10"
   },
   "e": {
    "mode": "swap",
@@ -3254,7 +3284,8 @@
     "Both answers are whole numbers.",
     "So 12 works."
    ],
-   "why": "12 is in the 3s and in the 4s."
+   "why": "12 is in the 3s and in the 4s.",
+   "echo": "1/3 of [12] = [4] / 1/4 of [12] = [3]"
   }
  },
  "g2-units-of-time": {
@@ -3300,7 +3331,8 @@
     "So each thing has a unit that fits."
    ],
    "why": "Short things use small units. Long things use big units.",
-   "one_line": true
+   "one_line": true,
+   "echo": "seconds: [clap 5 times] / minutes: [eat lunch] / hours: [sleep at night]"
   }
  },
  "g2-use-am-and-pm": {
@@ -3325,7 +3357,8 @@
     "11:00 is before noon, so write a.m.",
     "So 11:00 a.m. can come between."
    ],
-   "why": "The day goes from a.m. to p.m. at noon."
+   "why": "The day goes from a.m. to p.m. at noon.",
+   "echo": "9:30 a.m., / [11:00 a.m.], / 1:15 p.m."
   },
   "e": {
    "mode": "add",
@@ -3345,7 +3378,8 @@
     "7:00 p.m. is in the evening. I do homework.",
     "So I eat breakfast at 7:00 a.m. and do homework at 7:00 p.m."
    ],
-   "why": "Each hour comes 1 time in a.m. and 1 time in p.m."
+   "why": "Each hour comes 1 time in a.m. and 1 time in p.m.",
+   "echo": "7:00 a.m.: [eat breakfast] / 7:00 p.m.: [do homework]"
   }
  },
  "g2-use-arrays": {
@@ -3399,7 +3433,8 @@
     "Count the 5 rows of 4: 4, 8, 12, 16, 20.",
     "So there could be 20 dots."
    ],
-   "why": "All the rows in an array are equal."
+   "why": "All the rows in an array are equal.",
+   "echo": "[5] × 4 = [20]"
   }
  },
  "g2-use-scales": {
@@ -3427,7 +3462,8 @@
     "The arrow is at the 3rd mark: 50, 100, 150.",
     "So the arrow points to 150."
    ],
-   "why": "The same place has a new value when the end changes."
+   "why": "The same place has a new value when the end changes.",
+   "echo": "0 to [200]: / the arrow points to [150]"
   },
   "e": {
    "mode": "add",
