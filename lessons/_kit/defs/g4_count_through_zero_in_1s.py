@@ -230,7 +230,7 @@ SUP = {
             "“Count the jumps, not the marks.”", [NL(-4, 5, back(4, 6))]),
         sup(["Floor line: test each sentence by standing and stepping.", "1 less than −3: step left from −3."], ["Mark −3, −4 and −5 on a line; count jumps from −5 to 0."],
             "“Less means move left on the line.”", [NL(-6, 6, marks=[-4, -5])]),
-        sup(["Give 3 riyal coins, then pay 5: she pays 3 and still needs 2 more.", "Write −2 for the 2 she owes."], ["Draw 5 jumps back from 3 on a line: land on −2."],
+        sup(["Give 3 QR 1 notes, then pay 5: she pays 3 and still needs 2 more.", "Write −2 for the 2 she owes."], ["Draw 5 jumps back from 3 on a line: land on −2."],
             "“Below 0 means she owes money.”", [NL(-3, 4, back(3, 5)), {"k": "coins", "bills": [1, 1, 1]}]),
     ],
     "exit": [

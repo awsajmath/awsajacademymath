@@ -106,4 +106,4 @@ async function openLessons(slugs, each, opt = {}) {
   await Promise.all(Array.from({ length: Math.min(opt.workers || 8, slugs.length) }, one));
   await b.close(); srv.close();
 }
-module.exports = { openLessons, ROOT };
+module.exports = { openLessons, serve, ROOT };

@@ -93,6 +93,8 @@
 .fdw .fdmix .mixrow .n{width:30px;height:30px;font-size:15px;flex:none}
 .fdw .fdmix .mixrow b{font:700 15px Lexend,sans-serif}
 .fdw .fdmix .mixrow .ex{margin-left:auto;font-size:19px;padding:2px 10px;min-height:0}
+.fdw .fdmix.two{display:grid;grid-template-columns:1fr 1fr;gap:4px 18px}.fdw .fdmix.two>.fdk,.fdw .fdmix.two>.fds{grid-column:1/-1}.fdw .fdmix.two .mixrow{min-width:0}.fdw .fdmix.two .mixrow .ex{min-width:0;font-size:17px;flex:none}.fdw .fdl:has(.nftd){gap:10px}.fdw .fdl .nftd,.fdw .fdl:has(.nftd) .nftopic{margin-top:0!important}
+@media (max-height:800px){.fdw .fdl:has(.nftd){padding-top:12px;gap:8px}.fdw .fdl:has(.nftd) .fdgo{min-height:66px}.fdw .fdmix.two .mixrow b{font-size:14px;line-height:1.15}.fdw .fdmix.two .mixrow{padding-top:3px;padding-bottom:3px;min-height:0;margin:0}.fdw .fdl:has(.nftd) .fdgo{position:sticky;bottom:-4px;z-index:2;flex:none}}
 .fdw .fdgo{display:flex;align-items:center;justify-content:space-between;gap:14px;width:100%;min-height:84px;padding:10px 22px;border:3px solid #1A1614;border-radius:12px;background:#F6C96A;box-shadow:5px 5px 0 #1A1614;color:#1A1614;cursor:pointer;text-align:left}
 .fdw .fdgo b{display:flex;align-items:center;gap:10px;font:800 28px/1.05 Archivo,Lexend,sans-serif}
 .fdw .fdgo b svg{width:30px;height:30px}
@@ -126,7 +128,7 @@
         <div class="fdh"><h2>Run a drill <em>today.</em></h2><span class="fds">${c.lesson ? 'Today’s round for <b>' + e(c.lesson) + '</b> · ' : ''}${e(c.gname)} · Level ${lvN} of ${N}</span></div>
         <div style="display:flex;align-items:center;gap:12px;flex-wrap:wrap"><span class="fdk" style="letter-spacing:.1em">Drill</span><div class="fdseg" role="group" aria-label="Which drill">${drills}</div>
           <span class="fds" style="font-size:14px">${c.drill === 'one' || c.drill === 'say' ? e(c.DRILLS[c.drill]) + ' is chosen (step by step has every drill).' : ''}</span></div>
-        <div class="fdmix"><div class="fdk" style="letter-spacing:.1em">${own ? e(c.title) : 'This lesson’s mix · Level ' + lvN}</div>${own ? '<div class="fds" style="font-size:14px">Your own pick. “This lesson’s mix” above has the lesson’s level.</div>' : skills}</div>${c.topic || ''}
+        ${c.first || ''}<div class="fdmix${c.first ? ' two' : ''}"><div class="fdk" style="letter-spacing:.1em">${own ? e(c.title) : c.then ? e(c.then) : 'This lesson’s mix · Level ' + lvN}</div>${own ? '<div class="fds" style="font-size:14px">Your own pick. “This lesson’s mix” above has the lesson’s level.</div>' : skills}</div>${c.topic || ''}
         <button type="button" class="fdgo" data-act="today"><b>${I('play')} Start with today’s choices</b><small>${e(c.line)}</small></button>
         <div class="fdsm"><button class="b sm" data-act="rdopen">${I('list')} Choose step by step</button><button class="b sm" data-act="play" data-who="class">${I('monitor')} Whole class</button><button class="b sm" data-act="play" data-who="one">${I('user')} One student</button><button class="b sm" data-tab="set">${I('timer')} Settings</button></div>
         <div class="fdnote">Nothing about students is saved. Tap <b>Lesson</b> at the top any time: the slide and the round both wait.</div>

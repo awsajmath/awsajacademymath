@@ -7,7 +7,7 @@
 #awHelpBtn span,.ah-q{display:grid;place-items:center;flex:none;border-radius:50%;background:#1A1614;color:#F6C96A;width:28px;height:28px;font:800 18px/1 Archivo,Arial,sans-serif}
 html.ah-low #awHelpBtn{right:auto;left:72px;bottom:86px}#awHelpBtn:hover{background:#FFD983}
 .ah-qb{display:inline-grid;place-items:center;flex:none;width:40px;height:40px;margin:0 6px;padding:0;border:2px solid #1A1614;border-radius:50%;background:#F6C96A!important;color:#1A1614!important;font:800 20px/1 Archivo,Arial,sans-serif!important;cursor:pointer;vertical-align:middle}
-.hm2-sbar .ah-qb{margin-left:auto}.fl-end .fe-in>.ah-qb{position:absolute;top:11px;right:246px;z-index:1;margin:0}
+.hm2-sbar .ah-qb{margin-left:auto}.cu-in>.ah-qb{position:absolute;top:16px;right:232px;z-index:1;margin:0}.fl-end .fe-in>.ah-qb{position:absolute;top:11px;right:246px;z-index:1;margin:0}
 .ah-dim{position:absolute;inset:0;background:rgba(20,16,12,.38)}
 .ah-side{position:absolute;top:0;right:0;bottom:0;width:min(470px,100%);display:flex;flex-direction:column;background:var(--cream);border-left:3px solid var(--ink)}
 .ah-h{flex:none;display:flex;align-items:center;gap:12px;padding:12px 14px 12px 18px;background:var(--ink);color:var(--cream)}
