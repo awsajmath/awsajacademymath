@@ -94,7 +94,9 @@
   // Called once, by the last of these files
   const own = new Map(Object.values(TK.defs).map(d => [d, d.demo])), digits = t => String(t).replace(/<[^>]*>/g, ' ').replace(/(\d),(?=\d{3})/g, '$1').match(/\d+(?:\.\d+)?/g) || [];
   // (a sharing tool opens as equal groups, _noRedirect: it is the same button)
-  const inRow = c => { try { const el = document.querySelector('#guideBody > .gbest-top[data-best], #guide > .gbest-top[data-best]'), me = JSON.stringify(c); return JSON.parse(el.dataset.best).slice(0, 3).some(b => JSON.stringify(b) === me || c._noRedirect && b.k !== c.k && ['total', 'each', 'groups'].every(k => b[k] === c[k] || typeof b[k] !== 'number' || typeof c[k] !== 'number') && (b.total === c.total || b.each === c.each)); } catch (e) { return false; } };
+  const inRow = c => { try {
+    const el = document.querySelector('#guideBody > .gbest-top[data-best], #guide > .gbest-top[data-best]'), me = JSON.stringify(c); if ([...el.querySelectorAll('.g3xt')].some(b => JSON.stringify(b._cfg) === me)) return false;
+    return JSON.parse(el.dataset.best).slice(0, 3).some(b => b.k === c.k || c._noRedirect && (b.total === c.total || b.each === c.each)); } catch (e) { return false; } };
   API.guard = () => Object.values(TK.defs).forEach(def => { const now = def.demo, was = own.get(def); if (!now || now === was) return; def.demo = function (ctx, P) {
     const r = now.call(this, ctx, P); if (!r || ctx.part || !P || P.again || !inRow(ctx.loaded)) return r;
     try {

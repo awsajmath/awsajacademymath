@@ -75,7 +75,7 @@ async function readProblem(q) {
       if (!z.parts[0]) { z.none = 'no Show me'; delete z.parts; }
     } catch (e) { z.err = String(e).slice(0, 200); }
     TK.live().forEach(c => { try { if (h.contains(c.root)) c.destroy(); } catch (e) { /* gone already */ } }); h.remove();
-    if (z.none) await tapped(z);
+    if (z.none && /^x/.test(z.at)) await tapped(z);
   }
   return o;
 }
