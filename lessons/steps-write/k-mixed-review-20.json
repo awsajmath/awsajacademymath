@@ -1,0 +1,401 @@
+{
+ "wedo-0": {
+  "goal": "We find: 3 + 1.",
+  "steps": [
+   "The sign is +. We add.",
+   "3 + 1 = 4. Write 4 under the line."
+  ],
+  "why": "We can write a number sentence from top to bottom.",
+  "say": [
+   "Look at the sign: add.",
+   "3 and 1.",
+   "The answer is 4."
+  ],
+  "answer": "The answer is 4.",
+  "keep": [
+   {
+    "k": "own",
+    "marks": [
+     [
+      "ring",
+      58,
+      84,
+      52,
+      56,
+      "y"
+     ]
+    ]
+   },
+   {
+    "k": "own",
+    "marks": [
+     [
+      "t",
+      150,
+      188,
+      "4",
+      "b",
+      59.2
+     ]
+    ]
+   }
+  ]
+ },
+ "wedo-1": {
+  "goal": "We find: which number 13 is closer to.",
+  "steps": [
+   "Halfway is 15. 13 is less than 15.",
+   "13 is closer to 10. Circle 10."
+  ],
+  "why": "15 is halfway between 10 and 20.",
+  "say": [
+   "Halfway is 15.",
+   "13 is less than 15.",
+   "13 is closer to 10."
+  ],
+  "answer": "13 is closer to 10.",
+  "keep": [
+   {
+    "k": "own",
+    "marks": [
+     [
+      "ring",
+      298,
+      94,
+      44,
+      44,
+      "y"
+     ]
+    ]
+   },
+   [
+    {
+     "k": "own",
+     "marks": [
+      [
+       "ring",
+       13,
+       94,
+       44,
+       44,
+       "y"
+      ]
+     ],
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "closer to [10]"
+     ]
+    }
+   ]
+  ]
+ },
+ "wedo-2": {
+  "goal": "We find: who is 4th in the line.",
+  "steps": [
+   "The one next to the flag is 1st.",
+   "Count: 1st, 2nd, 3rd, 4th. The sheep is 4th."
+  ],
+  "why": "4th means number 4 from the front.",
+  "say": [
+   "Start at the front.",
+   "Count to 4th.",
+   "4th is the sheep."
+  ],
+  "answer": "4th is the sheep.",
+  "keep": [
+   {
+    "k": "own",
+    "marks": [
+     [
+      "t",
+      140,
+      134,
+      "1",
+      "r",
+      30
+     ]
+    ]
+   },
+   [
+    {
+     "k": "own",
+     "marks": [
+      [
+       "t",
+       140,
+       134,
+       "1",
+       "r",
+       30
+      ],
+      [
+       "t",
+       244,
+       134,
+       "2",
+       "r",
+       30
+      ],
+      [
+       "t",
+       348,
+       134,
+       "3",
+       "r",
+       30
+      ],
+      [
+       "t",
+       452,
+       134,
+       "4",
+       "r",
+       30
+      ],
+      [
+       "ring",
+       408,
+       30,
+       88,
+       88,
+       "y"
+      ]
+     ],
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "4th: [sheep]"
+     ]
+    }
+   ]
+  ]
+ },
+ "wedo-3": {
+  "goal": "We find: which one holds more.",
+  "steps": [
+   "Count the cups: A holds 3. B holds 5.",
+   "5 is more than 3. B holds more. Circle B."
+  ],
+  "why": "More cups: it holds more.",
+  "say": [
+   "Count the cups.",
+   "5 is more than 3.",
+   "B holds more."
+  ],
+  "answer": "B holds more.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   {
+    "k": "own",
+    "marks": [
+     [
+      "ring",
+      -2.8,
+      168.1,
+      53.7,
+      53.8,
+      "r"
+     ]
+    ]
+   }
+  ]
+ },
+ "youdo-0": {
+  "goal": "We find: which one holds less.",
+  "steps": [
+   "Count the cups: A holds 7. B holds 4.",
+   "4 is less than 7. B holds less. Circle B."
+  ],
+  "why": "Fewer cups: it holds less.",
+  "say": [
+   "Count the cups.",
+   "4 is less than 7.",
+   "B holds less."
+  ],
+  "answer": "B holds less.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   {
+    "k": "own",
+    "marks": [
+     [
+      "ring",
+      -2.8,
+      168.1,
+      53.7,
+      53.8,
+      "r"
+     ]
+    ]
+   }
+  ]
+ },
+ "youdo-1": {
+  "goal": "We find: the place of the star.",
+  "steps": [
+   "Start at the front. The first one is 1st.",
+   "Count: 1st, 2nd, 3rd. The star is 3rd."
+  ],
+  "why": "We count places from the front.",
+  "say": [
+   "Start at the front.",
+   "Count to the star.",
+   "The star is 3rd."
+  ],
+  "answer": "The star is 3rd.",
+  "keep": [
+   {
+    "k": "own",
+    "marks": [
+     [
+      "t",
+      140,
+      134,
+      "1",
+      "r",
+      30
+     ]
+    ]
+   },
+   [
+    {
+     "k": "own",
+     "marks": [
+      [
+       "t",
+       140,
+       134,
+       "1",
+       "r",
+       30
+      ],
+      [
+       "t",
+       244,
+       134,
+       "2",
+       "r",
+       30
+      ],
+      [
+       "t",
+       348,
+       134,
+       "3",
+       "r",
+       30
+      ],
+      [
+       "ring",
+       304,
+       30,
+       88,
+       88,
+       "y"
+      ]
+     ],
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "the star: [3rd]"
+     ]
+    }
+   ]
+  ]
+ },
+ "youdo-2": {
+  "goal": "We find: the arrow at 18.",
+  "steps": [
+   "Halfway is 15. 18 is after 15.",
+   "Count on from 15 to 18. That is arrow B. Circle B."
+  ],
+  "why": "15 is halfway between 10 and 20.",
+  "say": [
+   "Halfway is 15.",
+   "18 is after 15.",
+   "18 is at arrow B."
+  ],
+  "answer": "18 is at arrow B.",
+  "keep": [
+   {
+    "k": "own",
+    "marks": [
+     [
+      "ring",
+      298,
+      126,
+      44,
+      44,
+      "y"
+     ]
+    ]
+   },
+   {
+    "k": "own",
+    "marks": [
+     [
+      "ring",
+      466.1,
+      1.7,
+      49.7,
+      48.6,
+      "r"
+     ]
+    ]
+   }
+  ]
+ },
+ "youdo-3": {
+  "goal": "We find: 5 − 3.",
+  "steps": [
+   "The sign is −. We take away.",
+   "5 − 3 = 2. Write 2 under the line."
+  ],
+  "why": "We can write a number sentence from top to bottom.",
+  "say": [
+   "Look at the sign: take away.",
+   "5 take away 3.",
+   "The answer is 2."
+  ],
+  "answer": "The answer is 2.",
+  "keep": [
+   {
+    "k": "own",
+    "marks": [
+     [
+      "ring",
+      58,
+      84,
+      52,
+      56,
+      "y"
+     ]
+    ]
+   },
+   {
+    "k": "own",
+    "marks": [
+     [
+      "t",
+      150,
+      188,
+      "2",
+      "b",
+      59.2
+     ]
+    ]
+   }
+  ]
+ }
+}

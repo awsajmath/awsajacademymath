@@ -1,0 +1,652 @@
+{
+ "wedo-0": {
+  "goal": "We find: how many pens in all.",
+  "steps": [
+   "There are 4 and 2. Put them together: add.",
+   "4 + 2 = 6. There are 6 pens in all."
+  ],
+  "why": "When we put groups together, we add.",
+  "say": [
+   "4 and 2 are the parts.",
+   "Put them together: add.",
+   "4 plus 2 is 6."
+  ],
+  "answer": "4 plus 2 is 6.",
+  "keep": [
+   {
+    "k": "own",
+    "marks": [
+     [
+      "ring",
+      15,
+      15,
+      268,
+      64,
+      "y"
+     ],
+     [
+      "ring",
+      361,
+      15,
+      132,
+      64,
+      "b"
+     ]
+    ]
+   },
+   [
+    {
+     "k": "own",
+     "marks": [
+      [
+       "t",
+       47,
+       47,
+       "1",
+       "r",
+       26
+      ],
+      [
+       "t",
+       115,
+       47,
+       "2",
+       "r",
+       26
+      ],
+      [
+       "t",
+       183,
+       47,
+       "3",
+       "r",
+       26
+      ],
+      [
+       "t",
+       251,
+       47,
+       "4",
+       "r",
+       26
+      ],
+      [
+       "t",
+       393,
+       47,
+       "5",
+       "r",
+       26
+      ],
+      [
+       "t",
+       461,
+       47,
+       "6",
+       "r",
+       26
+      ]
+     ],
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "4 + 2 = [6]"
+     ]
+    }
+   ]
+  ]
+ },
+ "wedo-1": {
+  "goal": "We find: how many cars there are now.",
+  "steps": [
+   "There are 7 cars. 1 goes away.",
+   "1 less than 7 is 6. Now there are 6 cars."
+  ],
+  "why": "1 less is the number before.",
+  "say": [
+   "Start with 7.",
+   "1 less than 7 is 6.",
+   "Now there are 6 cars."
+  ],
+  "answer": "Now there are 6 cars.",
+  "keep": [
+   {
+    "k": "own",
+    "marks": [
+     [
+      "x",
+      93.2,
+      93.2,
+      47.5,
+      47.5
+     ]
+    ]
+   },
+   [
+    {
+     "k": "own",
+     "marks": [
+      [
+       "t",
+       41,
+       41,
+       "1",
+       "r",
+       30
+      ],
+      [
+       "t",
+       117,
+       41,
+       "2",
+       "r",
+       30
+      ],
+      [
+       "t",
+       193,
+       41,
+       "3",
+       "r",
+       30
+      ],
+      [
+       "t",
+       269,
+       41,
+       "4",
+       "r",
+       30
+      ],
+      [
+       "t",
+       345,
+       41,
+       "5",
+       "r",
+       30
+      ],
+      [
+       "t",
+       41,
+       117,
+       "6",
+       "r",
+       30
+      ],
+      [
+       "x",
+       93.2,
+       93.2,
+       47.5,
+       47.5
+      ]
+     ],
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "[6] cars"
+     ]
+    }
+   ]
+  ]
+ },
+ "wedo-2": {
+  "goal": "We find: who has more.",
+  "steps": [
+   "Ali has 10 and 3: 13. Sara has 10 and 6: 16.",
+   "16 is greater than 13. Sara has 16, so Sara has more."
+  ],
+  "why": "Both have 1 full ten. Look at the ones.",
+  "say": [
+   "Ali has 13.",
+   "Sara has 16.",
+   "Sara has more: 16."
+  ],
+  "answer": "Sara has more: 16.",
+  "keep": [
+   {
+    "k": "own",
+    "marks": [
+     [
+      "t",
+      365,
+      25,
+      "11",
+      "r",
+      20
+     ],
+     [
+      "t",
+      403,
+      25,
+      "12",
+      "r",
+      20
+     ],
+     [
+      "t",
+      441,
+      25,
+      "13",
+      "r",
+      20
+     ],
+     [
+      "t",
+      365,
+      131,
+      "11",
+      "r",
+      20
+     ],
+     [
+      "t",
+      403,
+      131,
+      "12",
+      "r",
+      20
+     ],
+     [
+      "t",
+      441,
+      131,
+      "13",
+      "r",
+      20
+     ],
+     [
+      "t",
+      479,
+      131,
+      "14",
+      "r",
+      20
+     ],
+     [
+      "t",
+      517,
+      131,
+      "15",
+      "r",
+      20
+     ],
+     [
+      "t",
+      365,
+      169,
+      "16",
+      "r",
+      20
+     ]
+    ]
+   },
+   [
+    {
+     "k": "own",
+     "h": 190
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "16 is more than 13",
+      "[Sara]"
+     ]
+    }
+   ]
+  ]
+ },
+ "wedo-3": {
+  "goal": "We find: the shape that does not belong.",
+  "steps": [
+   "Look at the shapes: 3 of them are triangles.",
+   "C is a square. C does not belong. Circle C."
+  ],
+  "why": "Shapes in 1 group have the same name.",
+  "say": [
+   "3 shapes are triangles.",
+   "1 shape is a square.",
+   "C does not belong."
+  ],
+  "answer": "C does not belong.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   {
+    "k": "own",
+    "marks": [
+     [
+      "ring",
+      300.2,
+      -2.7,
+      51.7,
+      52.5,
+      "r"
+     ]
+    ]
+   }
+  ]
+ },
+ "youdo-0": {
+  "goal": "We find: how many balloons there are now.",
+  "steps": [
+   "There are 10 balloons. 1 goes away.",
+   "1 less than 10 is 9. Now there are 9 balloons."
+  ],
+  "why": "1 less is the number before.",
+  "say": [
+   "Start with 10.",
+   "1 less than 10 is 9.",
+   "Now there are 9 balloons."
+  ],
+  "answer": "Now there are 9 balloons.",
+  "keep": [
+   {
+    "k": "own",
+    "marks": [
+     [
+      "x",
+      321.2,
+      93.2,
+      47.5,
+      47.5
+     ]
+    ]
+   },
+   [
+    {
+     "k": "own",
+     "marks": [
+      [
+       "t",
+       41,
+       41,
+       "1",
+       "r",
+       30
+      ],
+      [
+       "t",
+       117,
+       41,
+       "2",
+       "r",
+       30
+      ],
+      [
+       "t",
+       193,
+       41,
+       "3",
+       "r",
+       30
+      ],
+      [
+       "t",
+       269,
+       41,
+       "4",
+       "r",
+       30
+      ],
+      [
+       "t",
+       345,
+       41,
+       "5",
+       "r",
+       30
+      ],
+      [
+       "t",
+       41,
+       117,
+       "6",
+       "r",
+       30
+      ],
+      [
+       "t",
+       117,
+       117,
+       "7",
+       "r",
+       30
+      ],
+      [
+       "t",
+       193,
+       117,
+       "8",
+       "r",
+       30
+      ],
+      [
+       "t",
+       269,
+       117,
+       "9",
+       "r",
+       30
+      ],
+      [
+       "x",
+       321.2,
+       93.2,
+       47.5,
+       47.5
+      ]
+     ],
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "[9] balloons"
+     ]
+    }
+   ]
+  ]
+ },
+ "youdo-1": {
+  "goal": "We find: the shape that does not belong.",
+  "steps": [
+   "Look at the shapes: 3 of them are rectangles.",
+   "D is a circle. D does not belong. Circle D."
+  ],
+  "why": "Shapes in 1 group have the same name.",
+  "say": [
+   "3 shapes are rectangles.",
+   "1 shape is a circle.",
+   "D does not belong."
+  ],
+  "answer": "D does not belong.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   {
+    "k": "own",
+    "marks": [
+     [
+      "ring",
+      434.2,
+      -2.7,
+      51.7,
+      52.5,
+      "r"
+     ]
+    ]
+   }
+  ]
+ },
+ "youdo-2": {
+  "goal": "We find: how many dates in all.",
+  "steps": [
+   "There are 8 and 2. Put them together: add.",
+   "8 + 2 = 10. There are 10 dates in all."
+  ],
+  "why": "When we put groups together, we add.",
+  "say": [
+   "8 and 2 are the parts.",
+   "Put them together: add.",
+   "8 plus 2 is 10."
+  ],
+  "answer": "8 plus 2 is 10.",
+  "keep": [
+   {
+    "k": "own",
+    "marks": [
+     [
+      "ring",
+      15,
+      15,
+      268,
+      132,
+      "y"
+     ],
+     [
+      "ring",
+      319,
+      49,
+      132,
+      64,
+      "b"
+     ]
+    ]
+   },
+   [
+    {
+     "k": "own",
+     "marks": [
+      [
+       "t",
+       47,
+       47,
+       "1",
+       "r",
+       26
+      ],
+      [
+       "t",
+       115,
+       47,
+       "2",
+       "r",
+       26
+      ],
+      [
+       "t",
+       183,
+       47,
+       "3",
+       "r",
+       26
+      ],
+      [
+       "t",
+       251,
+       47,
+       "4",
+       "r",
+       26
+      ],
+      [
+       "t",
+       47,
+       115,
+       "5",
+       "r",
+       26
+      ],
+      [
+       "t",
+       115,
+       115,
+       "6",
+       "r",
+       26
+      ],
+      [
+       "t",
+       183,
+       115,
+       "7",
+       "r",
+       26
+      ],
+      [
+       "t",
+       251,
+       115,
+       "8",
+       "r",
+       26
+      ],
+      [
+       "t",
+       351,
+       81,
+       "9",
+       "r",
+       26
+      ],
+      [
+       "t",
+       419,
+       81,
+       "10",
+       "r",
+       26
+      ]
+     ],
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "8 + 2 = [10]"
+     ]
+    }
+   ]
+  ]
+ },
+ "youdo-3": {
+  "goal": "We find: the sign between 19 and 14.",
+  "steps": [
+   "Look at the 2 numbers: 19 and 14.",
+   "19 is greater than 14. Write >."
+  ],
+  "why": "The open side of the sign is next to the greater number.",
+  "say": [
+   "Count each side.",
+   "The open side goes to the greater.",
+   "19 is greater than 14."
+  ],
+  "answer": "19 is greater than 14.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   {
+    "k": "own",
+    "marks": [
+     [
+      "t",
+      211,
+      166,
+      ">",
+      "b",
+      67.3
+     ]
+    ]
+   }
+  ]
+ }
+}

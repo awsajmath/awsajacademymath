@@ -1,0 +1,558 @@
+{
+ "wedo-0": {
+  "goal": "We find: the whole.",
+  "steps": [
+   "The parts are 6 and 3.",
+   "6 and 3 make 9. The whole is 9."
+  ],
+  "why": "The 2 parts make the whole.",
+  "say": [
+   "6 is a part.",
+   "3 is a part.",
+   "The whole is 9."
+  ],
+  "answer": "The whole is 9.",
+  "keep": [
+   {
+    "k": "own",
+    "marks": [
+     [
+      "ring",
+      11,
+      139,
+      102,
+      102,
+      "y"
+     ],
+     [
+      "ring",
+      187,
+      139,
+      102,
+      102,
+      "y"
+     ]
+    ]
+   },
+   {
+    "k": "own",
+    "marks": [
+     [
+      "t",
+      150,
+      56,
+      "9",
+      "b",
+      62.6
+     ]
+    ]
+   }
+  ]
+ },
+ "wedo-1": {
+  "goal": "We find: how many frogs there are.",
+  "steps": [
+   "Find the frogs. Do not count the birds.",
+   "Count: there are 7 frogs."
+  ],
+  "why": "We count only the frogs.",
+  "say": [
+   "Look for the frogs.",
+   "Count only those.",
+   "There are 7 frogs."
+  ],
+  "answer": "There are 7 frogs.",
+  "keep": [
+   {
+    "k": "own",
+    "marks": [
+     [
+      "ring",
+      7,
+      7,
+      68,
+      68,
+      "y"
+     ],
+     [
+      "ring",
+      83,
+      7,
+      68,
+      68,
+      "y"
+     ],
+     [
+      "ring",
+      235,
+      7,
+      68,
+      68,
+      "y"
+     ],
+     [
+      "ring",
+      311,
+      7,
+      68,
+      68,
+      "y"
+     ],
+     [
+      "ring",
+      83,
+      83,
+      68,
+      68,
+      "y"
+     ],
+     [
+      "ring",
+      235,
+      83,
+      68,
+      68,
+      "y"
+     ],
+     [
+      "ring",
+      311,
+      83,
+      68,
+      68,
+      "y"
+     ]
+    ]
+   },
+   [
+    {
+     "k": "own",
+     "marks": [
+      [
+       "t",
+       41,
+       41,
+       "1",
+       "r",
+       30
+      ],
+      [
+       "t",
+       117,
+       41,
+       "2",
+       "r",
+       30
+      ],
+      [
+       "t",
+       269,
+       41,
+       "3",
+       "r",
+       30
+      ],
+      [
+       "t",
+       345,
+       41,
+       "4",
+       "r",
+       30
+      ],
+      [
+       "t",
+       117,
+       117,
+       "5",
+       "r",
+       30
+      ],
+      [
+       "t",
+       269,
+       117,
+       "6",
+       "r",
+       30
+      ],
+      [
+       "t",
+       345,
+       117,
+       "7",
+       "r",
+       30
+      ]
+     ],
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "[7] frogs"
+     ]
+    }
+   ]
+  ]
+ },
+ "wedo-2": {
+  "goal": "We find: how many ones 18 has.",
+  "steps": [
+   "The first frame is full. That is 1 ten.",
+   "Count the yellow counters. 18 is 1 ten and 8 ones."
+  ],
+  "why": "10 ones make 1 ten.",
+  "say": [
+   "A full frame is 1 ten.",
+   "Count the yellow ones.",
+   "18 has 8 ones."
+  ],
+  "answer": "18 has 8 ones.",
+  "keep": [
+   {
+    "k": "own",
+    "marks": [
+     [
+      "ring",
+      5.6,
+      5.6,
+      228.8,
+      90.8,
+      "y"
+     ]
+    ]
+   },
+   [
+    {
+     "k": "own",
+     "marks": [
+      [
+       "t",
+       284,
+       28,
+       "1",
+       "r",
+       24
+      ],
+      [
+       "t",
+       330,
+       28,
+       "2",
+       "r",
+       24
+      ],
+      [
+       "t",
+       376,
+       28,
+       "3",
+       "r",
+       24
+      ],
+      [
+       "t",
+       422,
+       28,
+       "4",
+       "r",
+       24
+      ],
+      [
+       "t",
+       468,
+       28,
+       "5",
+       "r",
+       24
+      ],
+      [
+       "t",
+       284,
+       74,
+       "6",
+       "r",
+       24
+      ],
+      [
+       "t",
+       330,
+       74,
+       "7",
+       "r",
+       24
+      ],
+      [
+       "t",
+       376,
+       74,
+       "8",
+       "r",
+       24
+      ]
+     ],
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "18 = 10 + [8]"
+     ]
+    }
+   ]
+  ]
+ },
+ "wedo-3": {
+  "goal": "We find: which one is heavier.",
+  "steps": [
+   "Look at the scale. The watermelon side is down.",
+   "The heavier side goes down. The watermelon is heavier."
+  ],
+  "why": "The heavier side goes down.",
+  "say": [
+   "Look at the scale.",
+   "The heavier side goes down.",
+   "The watermelon is heavier."
+  ],
+  "answer": "The watermelon is heavier.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   [
+    {
+     "k": "own",
+     "h": 200
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "heavier:",
+      "[watermelon]"
+     ]
+    }
+   ]
+  ]
+ },
+ "youdo-0": {
+  "goal": "We find: how many sticks there are.",
+  "steps": [
+   "The bundle is 10. There are 7 more sticks.",
+   "10 and 7 make 17. There are 17 sticks."
+  ],
+  "why": "10 and 7 make 17.",
+  "say": [
+   "The bundle is 10.",
+   "Count on 7 more.",
+   "There are 17 sticks."
+  ],
+  "answer": "There are 17 sticks.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "10 + 7 = [17]"
+     ]
+    }
+   ]
+  ]
+ },
+ "youdo-1": {
+  "goal": "We find: the missing part.",
+  "steps": [
+   "The whole is 10. 1 part is 8.",
+   "8 and 2 make 10. The missing part is 2."
+  ],
+  "why": "The 2 parts make the whole.",
+  "say": [
+   "The whole is 10.",
+   "1 part is 8.",
+   "The missing part is 2."
+  ],
+  "answer": "The missing part is 2.",
+  "keep": [
+   {
+    "k": "own",
+    "marks": [
+     [
+      "ring",
+      99,
+      5,
+      102,
+      102,
+      "y"
+     ]
+    ]
+   },
+   {
+    "k": "own",
+    "marks": [
+     [
+      "t",
+      238,
+      190,
+      "2",
+      "b",
+      62.6
+     ]
+    ]
+   }
+  ]
+ },
+ "youdo-2": {
+  "goal": "We find: which one is lighter.",
+  "steps": [
+   "Look at the scale. The book side is down.",
+   "The lighter side goes up. The pencil is lighter."
+  ],
+  "why": "The heavier side goes down.",
+  "say": [
+   "Look at the scale.",
+   "The lighter side goes up.",
+   "The pencil is lighter."
+  ],
+  "answer": "The pencil is lighter.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   [
+    {
+     "k": "own",
+     "h": 200
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "lighter:",
+      "[pencil]"
+     ]
+    }
+   ]
+  ]
+ },
+ "youdo-3": {
+  "goal": "We find: how many red cars there are.",
+  "steps": [
+   "Find the red cars. Do not count the blue cars.",
+   "Count: there are 5 red cars."
+  ],
+  "why": "We count only the red cars.",
+  "say": [
+   "Look for the red cars.",
+   "Count only those.",
+   "There are 5 red cars."
+  ],
+  "answer": "There are 5 red cars.",
+  "keep": [
+   {
+    "k": "own",
+    "marks": [
+     [
+      "ring",
+      7,
+      7,
+      68,
+      68,
+      "y"
+     ],
+     [
+      "ring",
+      159,
+      7,
+      68,
+      68,
+      "y"
+     ],
+     [
+      "ring",
+      235,
+      7,
+      68,
+      68,
+      "y"
+     ],
+     [
+      "ring",
+      7,
+      83,
+      68,
+      68,
+      "y"
+     ],
+     [
+      "ring",
+      159,
+      83,
+      68,
+      68,
+      "y"
+     ]
+    ]
+   },
+   [
+    {
+     "k": "own",
+     "marks": [
+      [
+       "t",
+       41,
+       41,
+       "1",
+       "r",
+       30
+      ],
+      [
+       "t",
+       193,
+       41,
+       "2",
+       "r",
+       30
+      ],
+      [
+       "t",
+       269,
+       41,
+       "3",
+       "r",
+       30
+      ],
+      [
+       "t",
+       41,
+       117,
+       "4",
+       "r",
+       30
+      ],
+      [
+       "t",
+       193,
+       117,
+       "5",
+       "r",
+       30
+      ]
+     ],
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "[5] red cars"
+     ]
+    }
+   ]
+  ]
+ }
+}

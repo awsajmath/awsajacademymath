@@ -1,0 +1,660 @@
+{
+ "wedo-0": {
+  "goal": "We find: the other addition fact.",
+  "steps": [
+   "The parts are 6 and 3. The whole is 9.",
+   "Turn the parts around: 3 + 6 = 9."
+  ],
+  "why": "The whole stays the same when we turn the parts around.",
+  "say": [
+   "6 and 3 are the parts.",
+   "Turn them around.",
+   "3 plus 6 is 9."
+  ],
+  "answer": "3 plus 6 is 9.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   [
+    {
+     "k": "own",
+     "h": 190
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "6 + 3 = 9",
+      "[3] + [6] = [9]"
+     ]
+    }
+   ]
+  ]
+ },
+ "wedo-1": {
+  "goal": "We find: 1 more than 34.",
+  "steps": [
+   "The picture shows 34.",
+   "The number after 34 is 35. 1 more than 34 is 35."
+  ],
+  "why": "1 more is the number just after.",
+  "say": [
+   "Start at 34.",
+   "Go 1 on.",
+   "1 more than 34 is 35."
+  ],
+  "answer": "1 more than 34 is 35.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   {
+    "k": "gk",
+    "p": [
+     [
+      "nl",
+      33,
+      36,
+      1,
+      {
+       "j": [
+        [
+         34,
+         35,
+         "1 more",
+         1
+        ]
+       ],
+       "m": {
+        "35": "b"
+       }
+      }
+     ],
+     [
+      "eq",
+      "[35]"
+     ]
+    ]
+   }
+  ]
+ },
+ "wedo-2": {
+  "goal": "We find: how many more stars Sara has.",
+  "steps": [
+   "Match 1 to 1. 5 have a match.",
+   "3 are left over. Sara has 3 more."
+  ],
+  "why": "How many more is the difference.",
+  "say": [
+   "Match 1 to 1.",
+   "Count the extra ones.",
+   "Sara has 3 more."
+  ],
+  "answer": "Sara has 3 more.",
+  "keep": [
+   {
+    "k": "own",
+    "marks": [
+     [
+      "line",
+      138,
+      58,
+      138,
+      92,
+      "g"
+     ],
+     [
+      "line",
+      202,
+      58,
+      202,
+      92,
+      "g"
+     ],
+     [
+      "line",
+      266,
+      58,
+      266,
+      92,
+      "g"
+     ],
+     [
+      "line",
+      330,
+      58,
+      330,
+      92,
+      "g"
+     ],
+     [
+      "line",
+      394,
+      58,
+      394,
+      92,
+      "g"
+     ]
+    ]
+   },
+   [
+    {
+     "k": "own",
+     "marks": [
+      [
+       "line",
+       138,
+       58,
+       138,
+       92,
+       "g"
+      ],
+      [
+       "line",
+       202,
+       58,
+       202,
+       92,
+       "g"
+      ],
+      [
+       "line",
+       266,
+       58,
+       266,
+       92,
+       "g"
+      ],
+      [
+       "line",
+       330,
+       58,
+       330,
+       92,
+       "g"
+      ],
+      [
+       "line",
+       394,
+       58,
+       394,
+       92,
+       "g"
+      ],
+      [
+       "t",
+       458,
+       34,
+       "1",
+       "r",
+       28
+      ],
+      [
+       "t",
+       522,
+       34,
+       "2",
+       "r",
+       28
+      ],
+      [
+       "t",
+       586,
+       34,
+       "3",
+       "r",
+       28
+      ],
+      [
+       "ring",
+       429,
+       5,
+       186,
+       58,
+       "y"
+      ]
+     ],
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "[3] more"
+     ]
+    }
+   ]
+  ]
+ },
+ "wedo-3": {
+  "goal": "We find: how many cups fill the pitcher.",
+  "steps": [
+   "Touch each cup. Count.",
+   "The last number is 6. The pitcher holds 6 cups."
+  ],
+  "why": "Capacity is how much a thing can hold.",
+  "say": [
+   "Count the cups.",
+   "The last number tells how many.",
+   "The pitcher holds 6 cups."
+  ],
+  "answer": "The pitcher holds 6 cups.",
+  "keep": [
+   {
+    "k": "own",
+    "marks": [
+     [
+      "t",
+      288,
+      63.5,
+      "1",
+      "r",
+      30
+     ],
+     [
+      "t",
+      360,
+      63.5,
+      "2",
+      "r",
+      30
+     ],
+     [
+      "t",
+      432,
+      63.5,
+      "3",
+      "r",
+      30
+     ]
+    ]
+   },
+   [
+    {
+     "k": "own",
+     "marks": [
+      [
+       "t",
+       288,
+       63.5,
+       "1",
+       "r",
+       30
+      ],
+      [
+       "t",
+       360,
+       63.5,
+       "2",
+       "r",
+       30
+      ],
+      [
+       "t",
+       432,
+       63.5,
+       "3",
+       "r",
+       30
+      ],
+      [
+       "t",
+       288,
+       135.5,
+       "4",
+       "r",
+       30
+      ],
+      [
+       "t",
+       360,
+       135.5,
+       "5",
+       "r",
+       30
+      ],
+      [
+       "t",
+       432,
+       135.5,
+       "6",
+       "r",
+       30
+      ]
+     ],
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "[6] cups"
+     ]
+    }
+   ]
+  ]
+ },
+ "youdo-0": {
+  "goal": "We find: how many cups fill the bucket.",
+  "steps": [
+   "Touch each cup. Count.",
+   "The last number is 9. The bucket holds 9 cups."
+  ],
+  "why": "Capacity is how much a thing can hold.",
+  "say": [
+   "Count the cups.",
+   "The last number tells how many.",
+   "The bucket holds 9 cups."
+  ],
+  "answer": "The bucket holds 9 cups.",
+  "keep": [
+   {
+    "k": "own",
+    "marks": [
+     [
+      "t",
+      244,
+      44,
+      "1",
+      "r",
+      30
+     ],
+     [
+      "t",
+      316,
+      44,
+      "2",
+      "r",
+      30
+     ],
+     [
+      "t",
+      388,
+      44,
+      "3",
+      "r",
+      30
+     ]
+    ]
+   },
+   [
+    {
+     "k": "own",
+     "marks": [
+      [
+       "t",
+       244,
+       44,
+       "1",
+       "r",
+       30
+      ],
+      [
+       "t",
+       316,
+       44,
+       "2",
+       "r",
+       30
+      ],
+      [
+       "t",
+       388,
+       44,
+       "3",
+       "r",
+       30
+      ],
+      [
+       "t",
+       244,
+       116,
+       "4",
+       "r",
+       30
+      ],
+      [
+       "t",
+       316,
+       116,
+       "5",
+       "r",
+       30
+      ],
+      [
+       "t",
+       388,
+       116,
+       "6",
+       "r",
+       30
+      ],
+      [
+       "t",
+       244,
+       188,
+       "7",
+       "r",
+       30
+      ],
+      [
+       "t",
+       316,
+       188,
+       "8",
+       "r",
+       30
+      ],
+      [
+       "t",
+       388,
+       188,
+       "9",
+       "r",
+       30
+      ]
+     ],
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "[9] cups"
+     ]
+    }
+   ]
+  ]
+ },
+ "youdo-1": {
+  "goal": "We find: how many more apples Hamad has.",
+  "steps": [
+   "Match 1 to 1. 2 have a match.",
+   "5 are left over. Hamad has 5 more."
+  ],
+  "why": "How many more is the difference.",
+  "say": [
+   "Match 1 to 1.",
+   "Count the extra ones.",
+   "Hamad has 5 more."
+  ],
+  "answer": "Hamad has 5 more.",
+  "keep": [
+   {
+    "k": "own",
+    "marks": [
+     [
+      "line",
+      157,
+      58,
+      157,
+      92,
+      "g"
+     ],
+     [
+      "line",
+      221,
+      58,
+      221,
+      92,
+      "g"
+     ]
+    ]
+   },
+   [
+    {
+     "k": "own",
+     "marks": [
+      [
+       "line",
+       157,
+       58,
+       157,
+       92,
+       "g"
+      ],
+      [
+       "line",
+       221,
+       58,
+       221,
+       92,
+       "g"
+      ],
+      [
+       "t",
+       285,
+       34,
+       "1",
+       "r",
+       28
+      ],
+      [
+       "t",
+       349,
+       34,
+       "2",
+       "r",
+       28
+      ],
+      [
+       "t",
+       413,
+       34,
+       "3",
+       "r",
+       28
+      ],
+      [
+       "t",
+       477,
+       34,
+       "4",
+       "r",
+       28
+      ],
+      [
+       "t",
+       541,
+       34,
+       "5",
+       "r",
+       28
+      ],
+      [
+       "ring",
+       256,
+       5,
+       314,
+       58,
+       "y"
+      ]
+     ],
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "[5] more"
+     ]
+    }
+   ]
+  ]
+ },
+ "youdo-2": {
+  "goal": "We find: 1 less than 41.",
+  "steps": [
+   "The picture shows 41.",
+   "The number before 41 is 40. 1 less than 41 is 40."
+  ],
+  "why": "1 less is the number just before.",
+  "say": [
+   "Start at 41.",
+   "Go 1 back.",
+   "1 less than 41 is 40."
+  ],
+  "answer": "1 less than 41 is 40.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   {
+    "k": "gk",
+    "p": [
+     [
+      "nl",
+      39,
+      42,
+      1,
+      {
+       "j": [
+        [
+         41,
+         40,
+         "1 less",
+         1
+        ]
+       ],
+       "m": {
+        "40": "b"
+       }
+      }
+     ],
+     [
+      "eq",
+      "[40]"
+     ]
+    ]
+   }
+  ]
+ },
+ "youdo-3": {
+  "goal": "We find: the other addition fact.",
+  "steps": [
+   "The parts are 1 and 6. The whole is 7.",
+   "Turn the parts around: 6 + 1 = 7."
+  ],
+  "why": "The whole stays the same when we turn the parts around.",
+  "say": [
+   "1 and 6 are the parts.",
+   "Turn them around.",
+   "6 plus 1 is 7."
+  ],
+  "answer": "6 plus 1 is 7.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   [
+    {
+     "k": "own",
+     "h": 190
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "1 + 6 = 7",
+      "[6] + [1] = [7]"
+     ]
+    }
+   ]
+  ]
+ }
+}

@@ -1,0 +1,486 @@
+{
+ "wedo-0": {
+  "goal": "We find: how many dots in all.",
+  "steps": [
+   "There are 3 and 5. Put them together: add.",
+   "3 + 5 = 8. There are 8 dots in all."
+  ],
+  "why": "When we put groups together, we add.",
+  "say": [
+   "3 and 5 are the parts.",
+   "Put them together: add.",
+   "3 plus 5 is 8."
+  ],
+  "answer": "3 plus 5 is 8.",
+  "keep": [
+   {
+    "k": "own",
+    "marks": [
+     [
+      "ring",
+      24,
+      19,
+      150,
+      150,
+      "y"
+     ],
+     [
+      "ring",
+      214,
+      19,
+      150,
+      150,
+      "b"
+     ]
+    ]
+   },
+   [
+    {
+     "k": "own",
+     "marks": [
+      [
+       "t",
+       47,
+       42,
+       "1",
+       "r",
+       26
+      ],
+      [
+       "t",
+       99,
+       94,
+       "2",
+       "r",
+       26
+      ],
+      [
+       "t",
+       151,
+       146,
+       "3",
+       "r",
+       26
+      ],
+      [
+       "t",
+       237,
+       42,
+       "4",
+       "r",
+       26
+      ],
+      [
+       "t",
+       341,
+       42,
+       "5",
+       "r",
+       26
+      ],
+      [
+       "t",
+       289,
+       94,
+       "6",
+       "r",
+       26
+      ],
+      [
+       "t",
+       237,
+       146,
+       "7",
+       "r",
+       26
+      ],
+      [
+       "t",
+       341,
+       146,
+       "8",
+       "r",
+       26
+      ]
+     ],
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "3 + 5 = [8]"
+     ]
+    }
+   ]
+  ]
+ },
+ "wedo-1": {
+  "goal": "We find: the ten frame that shows 7.",
+  "steps": [
+   "A full top row is 5. Count on from 5.",
+   "Frame C has 7 counters. Circle C."
+  ],
+  "why": "A full row in a ten frame is 5.",
+  "say": [
+   "A full row is 5.",
+   "Count on from 5.",
+   "C shows 7."
+  ],
+  "answer": "C shows 7.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   {
+    "k": "own",
+    "marks": [
+     [
+      "ring",
+      527.2,
+      -2.7,
+      51.7,
+      52.5,
+      "r"
+     ]
+    ]
+   }
+  ]
+ },
+ "wedo-2": {
+  "goal": "We find: the group with the most.",
+  "steps": [
+   "The groups have 5, 8 and 6.",
+   "8 is the greatest. Circle B."
+  ],
+  "why": "The most is the greatest number.",
+  "say": [
+   "Count each group.",
+   "Find the greatest number.",
+   "B has the most."
+  ],
+  "answer": "B has the most.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   {
+    "k": "own",
+    "marks": [
+     [
+      "ring",
+      309.2,
+      -2.7,
+      51.7,
+      52.5,
+      "r"
+     ]
+    ]
+   }
+  ]
+ },
+ "wedo-3": {
+  "goal": "We find: where the cup is.",
+  "steps": [
+   "Find the cup. It is on the top shelf.",
+   "It is higher than the book. It is above the book."
+  ],
+  "why": "Above is higher. Below is lower.",
+  "say": [
+   "Find the cup.",
+   "It is higher.",
+   "It is above the book."
+  ],
+  "answer": "It is above the book.",
+  "keep": [
+   {
+    "k": "own",
+    "marks": [
+     [
+      "ring",
+      124,
+      26,
+      92,
+      92,
+      "y"
+     ]
+    ]
+   },
+   [
+    {
+     "k": "own",
+     "marks": [
+      [
+       "ring",
+       124,
+       26,
+       92,
+       92,
+       "y"
+      ]
+     ],
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "[above]"
+     ]
+    }
+   ]
+  ]
+ },
+ "youdo-0": {
+  "goal": "We find: the order of the numbers.",
+  "steps": [
+   "The smallest number is 2. Write it first.",
+   "The next is 5. The greatest is 8. Write 2, 5, 8."
+  ],
+  "why": "On a number line, smaller numbers come first.",
+  "say": [
+   "Find the smallest.",
+   "Then find the next one.",
+   "The order is 2, 5, 8."
+  ],
+  "answer": "The order is 2, 5, 8.",
+  "keep": [
+   {
+    "k": "gk",
+    "p": [
+     [
+      "nl",
+      0,
+      10,
+      1,
+      {
+       "m": {
+        "2": "b"
+       },
+       "l": 1
+      }
+     ]
+    ]
+   },
+   {
+    "k": "gk",
+    "p": [
+     [
+      "nl",
+      0,
+      10,
+      1,
+      {
+       "m": {
+        "2": "b",
+        "5": "b",
+        "8": "b"
+       },
+       "l": 1
+      }
+     ],
+     [
+      "eq",
+      "[2] , [5] , [8]"
+     ]
+    ]
+   }
+  ]
+ },
+ "youdo-1": {
+  "goal": "We find: how many cubes in all.",
+  "steps": [
+   "There are 6 and 2. Put them together: add.",
+   "6 + 2 = 8. There are 8 cubes in all."
+  ],
+  "why": "When we put groups together, we add.",
+  "say": [
+   "6 and 2 are the parts.",
+   "Put them together: add.",
+   "6 plus 2 is 8."
+  ],
+  "answer": "6 plus 2 is 8.",
+  "keep": [
+   {
+    "k": "own",
+    "marks": [
+     [
+      "ring",
+      7.8,
+      7.8,
+      336.4,
+      56.4,
+      "y"
+     ],
+     [
+      "ring",
+      343.8,
+      7.8,
+      112.4,
+      56.4,
+      "b"
+     ]
+    ]
+   },
+   [
+    {
+     "k": "own",
+     "marks": [
+      [
+       "t",
+       36,
+       36,
+       "1",
+       "r",
+       26
+      ],
+      [
+       "t",
+       92,
+       36,
+       "2",
+       "r",
+       26
+      ],
+      [
+       "t",
+       148,
+       36,
+       "3",
+       "r",
+       26
+      ],
+      [
+       "t",
+       204,
+       36,
+       "4",
+       "r",
+       26
+      ],
+      [
+       "t",
+       260,
+       36,
+       "5",
+       "r",
+       26
+      ],
+      [
+       "t",
+       316,
+       36,
+       "6",
+       "r",
+       26
+      ],
+      [
+       "t",
+       372,
+       36,
+       "7",
+       "r",
+       26
+      ],
+      [
+       "t",
+       428,
+       36,
+       "8",
+       "r",
+       26
+      ]
+     ],
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "6 + 2 = [8]"
+     ]
+    }
+   ]
+  ]
+ },
+ "youdo-2": {
+  "goal": "We find: where the ball is.",
+  "steps": [
+   "Find the ball. It is on the bottom shelf.",
+   "It is lower than the bear. It is below the bear."
+  ],
+  "why": "Above is higher. Below is lower.",
+  "say": [
+   "Find the ball.",
+   "It is lower.",
+   "It is below the bear."
+  ],
+  "answer": "It is below the bear.",
+  "keep": [
+   {
+    "k": "own",
+    "marks": [
+     [
+      "ring",
+      124,
+      148,
+      92,
+      92,
+      "y"
+     ]
+    ]
+   },
+   [
+    {
+     "k": "own",
+     "marks": [
+      [
+       "ring",
+       124,
+       148,
+       92,
+       92,
+       "y"
+      ]
+     ],
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "[below]"
+     ]
+    }
+   ]
+  ]
+ },
+ "youdo-3": {
+  "goal": "We find: the ten frame that shows 9.",
+  "steps": [
+   "A full top row is 5. Count on from 5.",
+   "Frame A has 9 counters. Circle A."
+  ],
+  "why": "A full row in a ten frame is 5.",
+  "say": [
+   "A full row is 5.",
+   "Count on from 5.",
+   "A shows 9."
+  ],
+  "answer": "A shows 9.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   {
+    "k": "own",
+    "marks": [
+     [
+      "ring",
+      75.2,
+      -2.7,
+      51.7,
+      52.5,
+      "r"
+     ]
+    ]
+   }
+  ]
+ }
+}

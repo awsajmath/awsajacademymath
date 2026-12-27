@@ -1,0 +1,803 @@
+{
+ "wedo-0": {
+  "goal": "We find: how many fruits in all.",
+  "steps": [
+   "There are 5 and 3. Put them together: add.",
+   "5 + 3 = 8. There are 8 fruits in all."
+  ],
+  "why": "When we put groups together, we add.",
+  "say": [
+   "5 and 3 are the parts.",
+   "Put them together: add.",
+   "5 plus 3 is 8."
+  ],
+  "answer": "5 plus 3 is 8.",
+  "keep": [
+   {
+    "k": "own",
+    "marks": [
+     [
+      "ring",
+      15,
+      15,
+      200,
+      132,
+      "y"
+     ],
+     [
+      "ring",
+      251,
+      49,
+      200,
+      64,
+      "b"
+     ]
+    ]
+   },
+   [
+    {
+     "k": "own",
+     "marks": [
+      [
+       "t",
+       47,
+       47,
+       "1",
+       "r",
+       26
+      ],
+      [
+       "t",
+       115,
+       47,
+       "2",
+       "r",
+       26
+      ],
+      [
+       "t",
+       183,
+       47,
+       "3",
+       "r",
+       26
+      ],
+      [
+       "t",
+       47,
+       115,
+       "4",
+       "r",
+       26
+      ],
+      [
+       "t",
+       115,
+       115,
+       "5",
+       "r",
+       26
+      ],
+      [
+       "t",
+       283,
+       81,
+       "6",
+       "r",
+       26
+      ],
+      [
+       "t",
+       351,
+       81,
+       "7",
+       "r",
+       26
+      ],
+      [
+       "t",
+       419,
+       81,
+       "8",
+       "r",
+       26
+      ]
+     ],
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "5 + 3 = [8]"
+     ]
+    }
+   ]
+  ]
+ },
+ "wedo-1": {
+  "goal": "We find: how many birds there are.",
+  "steps": [
+   "Touch each bird 1 time. Count.",
+   "The last number is 9. There are 9 birds."
+  ],
+  "why": "The last number we say tells how many.",
+  "say": [
+   "Touch and count.",
+   "The last number tells how many.",
+   "There are 9 birds."
+  ],
+  "answer": "There are 9 birds.",
+  "keep": [
+   {
+    "k": "own",
+    "marks": [
+     [
+      "t",
+      41,
+      41,
+      "1",
+      "r",
+      30
+     ],
+     [
+      "t",
+      117,
+      41,
+      "2",
+      "r",
+      30
+     ],
+     [
+      "t",
+      193,
+      41,
+      "3",
+      "r",
+      30
+     ],
+     [
+      "t",
+      269,
+      41,
+      "4",
+      "r",
+      30
+     ],
+     [
+      "t",
+      345,
+      41,
+      "5",
+      "r",
+      30
+     ]
+    ]
+   },
+   [
+    {
+     "k": "own",
+     "marks": [
+      [
+       "t",
+       41,
+       41,
+       "1",
+       "r",
+       30
+      ],
+      [
+       "t",
+       117,
+       41,
+       "2",
+       "r",
+       30
+      ],
+      [
+       "t",
+       193,
+       41,
+       "3",
+       "r",
+       30
+      ],
+      [
+       "t",
+       269,
+       41,
+       "4",
+       "r",
+       30
+      ],
+      [
+       "t",
+       345,
+       41,
+       "5",
+       "r",
+       30
+      ],
+      [
+       "t",
+       41,
+       117,
+       "6",
+       "r",
+       30
+      ],
+      [
+       "t",
+       117,
+       117,
+       "7",
+       "r",
+       30
+      ],
+      [
+       "t",
+       193,
+       117,
+       "8",
+       "r",
+       30
+      ],
+      [
+       "t",
+       269,
+       117,
+       "9",
+       "r",
+       30
+      ]
+     ],
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "[9] birds"
+     ]
+    }
+   ]
+  ]
+ },
+ "wedo-2": {
+  "goal": "We find: what Ali has: fewer or more.",
+  "steps": [
+   "Match 1 to 1.",
+   "Noor has 2 extra. Ali has fewer."
+  ],
+  "why": "Fewer means a smaller number. More means a bigger number.",
+  "say": [
+   "Match 1 to 1.",
+   "Look for extra ones.",
+   "Ali has fewer."
+  ],
+  "answer": "Ali has fewer.",
+  "keep": [
+   {
+    "k": "own",
+    "marks": [
+     [
+      "line",
+      138,
+      58,
+      138,
+      92,
+      "g"
+     ],
+     [
+      "line",
+      202,
+      58,
+      202,
+      92,
+      "g"
+     ],
+     [
+      "line",
+      266,
+      58,
+      266,
+      92,
+      "g"
+     ],
+     [
+      "line",
+      330,
+      58,
+      330,
+      92,
+      "g"
+     ],
+     [
+      "line",
+      394,
+      58,
+      394,
+      92,
+      "g"
+     ]
+    ]
+   },
+   [
+    {
+     "k": "own",
+     "marks": [
+      [
+       "line",
+       138,
+       58,
+       138,
+       92,
+       "g"
+      ],
+      [
+       "line",
+       202,
+       58,
+       202,
+       92,
+       "g"
+      ],
+      [
+       "line",
+       266,
+       58,
+       266,
+       92,
+       "g"
+      ],
+      [
+       "line",
+       330,
+       58,
+       330,
+       92,
+       "g"
+      ],
+      [
+       "line",
+       394,
+       58,
+       394,
+       92,
+       "g"
+      ],
+      [
+       "ring",
+       429,
+       5,
+       122,
+       58,
+       "y"
+      ]
+     ],
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "Ali: [fewer]"
+     ]
+    }
+   ]
+  ]
+ },
+ "wedo-3": {
+  "goal": "We find: the triangle.",
+  "steps": [
+   "Think of a triangle: it has 3 sides.",
+   "B is a triangle. Circle B."
+  ],
+  "why": "A triangle: it has 3 sides.",
+  "say": [
+   "What does a triangle look like?",
+   "Look at each shape.",
+   "B is a triangle."
+  ],
+  "answer": "B is a triangle.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   {
+    "k": "own",
+    "marks": [
+     [
+      "ring",
+      166.2,
+      -2.7,
+      51.7,
+      52.5,
+      "r"
+     ]
+    ]
+   }
+  ]
+ },
+ "youdo-0": {
+  "goal": "We find: how many camels there are.",
+  "steps": [
+   "Touch each camel 1 time. Count.",
+   "The last number is 6. There are 6 camels."
+  ],
+  "why": "The last number we say tells how many.",
+  "say": [
+   "Touch and count.",
+   "The last number tells how many.",
+   "There are 6 camels."
+  ],
+  "answer": "There are 6 camels.",
+  "keep": [
+   {
+    "k": "own",
+    "marks": [
+     [
+      "t",
+      41,
+      41,
+      "1",
+      "r",
+      30
+     ],
+     [
+      "t",
+      117,
+      41,
+      "2",
+      "r",
+      30
+     ],
+     [
+      "t",
+      193,
+      41,
+      "3",
+      "r",
+      30
+     ],
+     [
+      "t",
+      269,
+      41,
+      "4",
+      "r",
+      30
+     ],
+     [
+      "t",
+      345,
+      41,
+      "5",
+      "r",
+      30
+     ]
+    ]
+   },
+   [
+    {
+     "k": "own",
+     "marks": [
+      [
+       "t",
+       41,
+       41,
+       "1",
+       "r",
+       30
+      ],
+      [
+       "t",
+       117,
+       41,
+       "2",
+       "r",
+       30
+      ],
+      [
+       "t",
+       193,
+       41,
+       "3",
+       "r",
+       30
+      ],
+      [
+       "t",
+       269,
+       41,
+       "4",
+       "r",
+       30
+      ],
+      [
+       "t",
+       345,
+       41,
+       "5",
+       "r",
+       30
+      ],
+      [
+       "t",
+       41,
+       117,
+       "6",
+       "r",
+       30
+      ]
+     ],
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "[6] camels"
+     ]
+    }
+   ]
+  ]
+ },
+ "youdo-1": {
+  "goal": "We find: the name of the shape.",
+  "steps": [
+   "Look at the shape: it has 2 long, 2 short sides.",
+   "It is a rectangle. Circle rectangle."
+  ],
+  "why": "A rectangle: it has 2 long, 2 short sides.",
+  "say": [
+   "Look at the shape.",
+   "It has 2 long, 2 short sides.",
+   "It is a rectangle."
+  ],
+  "answer": "It is a rectangle.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "[rectangle]"
+     ]
+    }
+   ]
+  ]
+ },
+ "youdo-2": {
+  "goal": "We find: how many animals in all.",
+  "steps": [
+   "There are 2 and 7. Put them together: add.",
+   "2 + 7 = 9. There are 9 animals in all."
+  ],
+  "why": "When we put groups together, we add.",
+  "say": [
+   "2 and 7 are the parts.",
+   "Put them together: add.",
+   "2 plus 7 is 9."
+  ],
+  "answer": "2 plus 7 is 9.",
+  "keep": [
+   {
+    "k": "own",
+    "marks": [
+     [
+      "ring",
+      15,
+      49,
+      132,
+      64,
+      "y"
+     ],
+     [
+      "ring",
+      183,
+      15,
+      268,
+      132,
+      "b"
+     ]
+    ]
+   },
+   [
+    {
+     "k": "own",
+     "marks": [
+      [
+       "t",
+       47,
+       81,
+       "1",
+       "r",
+       26
+      ],
+      [
+       "t",
+       115,
+       81,
+       "2",
+       "r",
+       26
+      ],
+      [
+       "t",
+       215,
+       47,
+       "3",
+       "r",
+       26
+      ],
+      [
+       "t",
+       283,
+       47,
+       "4",
+       "r",
+       26
+      ],
+      [
+       "t",
+       351,
+       47,
+       "5",
+       "r",
+       26
+      ],
+      [
+       "t",
+       419,
+       47,
+       "6",
+       "r",
+       26
+      ],
+      [
+       "t",
+       215,
+       115,
+       "7",
+       "r",
+       26
+      ],
+      [
+       "t",
+       283,
+       115,
+       "8",
+       "r",
+       26
+      ],
+      [
+       "t",
+       351,
+       115,
+       "9",
+       "r",
+       26
+      ]
+     ],
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "2 + 7 = [9]"
+     ]
+    }
+   ]
+  ]
+ },
+ "youdo-3": {
+  "goal": "We find: what Sara has: fewer or more.",
+  "steps": [
+   "Match 1 to 1.",
+   "Sara has 2 extra. Sara has more."
+  ],
+  "why": "Fewer means a smaller number. More means a bigger number.",
+  "say": [
+   "Match 1 to 1.",
+   "Look for extra ones.",
+   "Sara has more."
+  ],
+  "answer": "Sara has more.",
+  "keep": [
+   {
+    "k": "own",
+    "marks": [
+     [
+      "line",
+      138,
+      58,
+      138,
+      92,
+      "g"
+     ],
+     [
+      "line",
+      202,
+      58,
+      202,
+      92,
+      "g"
+     ],
+     [
+      "line",
+      266,
+      58,
+      266,
+      92,
+      "g"
+     ],
+     [
+      "line",
+      330,
+      58,
+      330,
+      92,
+      "g"
+     ]
+    ]
+   },
+   [
+    {
+     "k": "own",
+     "marks": [
+      [
+       "line",
+       138,
+       58,
+       138,
+       92,
+       "g"
+      ],
+      [
+       "line",
+       202,
+       58,
+       202,
+       92,
+       "g"
+      ],
+      [
+       "line",
+       266,
+       58,
+       266,
+       92,
+       "g"
+      ],
+      [
+       "line",
+       330,
+       58,
+       330,
+       92,
+       "g"
+      ],
+      [
+       "ring",
+       365,
+       87,
+       122,
+       58,
+       "y"
+      ]
+     ],
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "Sara: [more]"
+     ]
+    }
+   ]
+  ]
+ }
+}

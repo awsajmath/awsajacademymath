@@ -1,0 +1,308 @@
+{
+ "wedo-0": {
+  "goal": "We find: the missing bond to 6.",
+  "steps": [
+   "In each row, red goes down 1 and yellow goes up 1.",
+   "This row has 4 red and 2 yellow. 4 + 2 = 6. Write 4 and 2."
+  ],
+  "why": "All the rows make 6.",
+  "say": [
+   "Red goes down 1.",
+   "Yellow goes up 1.",
+   "The missing numbers are 4 and 2."
+  ],
+  "answer": "The missing numbers are 4 and 2.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   {
+    "k": "own",
+    "marks": [
+     [
+      "t",
+      226,
+      182,
+      "4",
+      "b",
+      64.9
+     ],
+     [
+      "t",
+      326,
+      182,
+      "2",
+      "b",
+      64.9
+     ]
+    ]
+   }
+  ]
+ },
+ "wedo-1": {
+  "goal": "We find: how many tens and what number.",
+  "steps": [
+   "Count the bundles of 10. There are 7 tens.",
+   "Count in 10s: 10, 20, 30, 40, 50, 60, 70. 7 tens is 70."
+  ],
+  "why": "10 ones make 1 ten.",
+  "say": [
+   "There are 7 tens.",
+   "Count in 10s.",
+   "7 tens is 70."
+  ],
+  "answer": "7 tens is 70.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "7 tens = [70]"
+     ]
+    }
+   ]
+  ]
+ },
+ "wedo-2": {
+  "goal": "We find: which number 38 is closer to.",
+  "steps": [
+   "Halfway is 35. 38 is more than 35.",
+   "38 is closer to 40. Circle 40."
+  ],
+  "why": "35 is halfway between 30 and 40.",
+  "say": [
+   "Halfway is 35.",
+   "38 is more than 35.",
+   "38 is closer to 40."
+  ],
+  "answer": "38 is closer to 40.",
+  "keep": [
+   {
+    "k": "own",
+    "marks": [
+     [
+      "ring",
+      298,
+      94,
+      44,
+      44,
+      "y"
+     ]
+    ]
+   },
+   [
+    {
+     "k": "own",
+     "marks": [
+      [
+       "ring",
+       583,
+       94,
+       44,
+       44,
+       "y"
+      ]
+     ],
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "closer to [40]"
+     ]
+    }
+   ]
+  ]
+ },
+ "wedo-3": {
+  "goal": "We find: the name of the turn.",
+  "steps": [
+   "Start: the gray arrow points up. End: the red arrow points down.",
+   "It goes halfway around. It is a half turn."
+  ],
+  "why": "A half turn goes halfway around. A full turn goes all the way.",
+  "say": [
+   "Look at the start.",
+   "Follow the blue line.",
+   "It is a half turn."
+  ],
+  "answer": "It is a half turn.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "[half turn]"
+     ]
+    }
+   ]
+  ]
+ },
+ "youdo-0": {
+  "goal": "We find: how many tens and what number.",
+  "steps": [
+   "Count the bundles of 10. There are 9 tens.",
+   "Count in 10s: 10, 20, 30, 40, 50, 60, 70, 80, 90. 9 tens is 90."
+  ],
+  "why": "10 ones make 1 ten.",
+  "say": [
+   "There are 9 tens.",
+   "Count in 10s.",
+   "9 tens is 90."
+  ],
+  "answer": "9 tens is 90.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "9 tens = [90]"
+     ]
+    }
+   ]
+  ]
+ },
+ "youdo-1": {
+  "goal": "We find: the name of the turn.",
+  "steps": [
+   "Start: the gray arrow points left. End: the red arrow points up.",
+   "It goes a quarter of the way. It is a quarter turn."
+  ],
+  "why": "A half turn goes halfway around. A full turn goes all the way.",
+  "say": [
+   "Look at the start.",
+   "Follow the blue line.",
+   "It is a quarter turn."
+  ],
+  "answer": "It is a quarter turn.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "[quarter turn]"
+     ]
+    }
+   ]
+  ]
+ },
+ "youdo-2": {
+  "goal": "We find: the missing bond to 9.",
+  "steps": [
+   "In each row, red goes down 1 and yellow goes up 1.",
+   "This row has 5 red and 4 yellow. 5 + 4 = 9. Write 5 and 4."
+  ],
+  "why": "All the rows make 9.",
+  "say": [
+   "Red goes down 1.",
+   "Yellow goes up 1.",
+   "The missing numbers are 5 and 4."
+  ],
+  "answer": "The missing numbers are 5 and 4.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   {
+    "k": "own",
+    "marks": [
+     [
+      "t",
+      316,
+      110,
+      "5",
+      "b",
+      55.9
+     ],
+     [
+      "t",
+      416,
+      110,
+      "4",
+      "b",
+      55.9
+     ]
+    ]
+   }
+  ]
+ },
+ "youdo-3": {
+  "goal": "We find: which number 42 is closer to.",
+  "steps": [
+   "Halfway is 45. 42 is less than 45.",
+   "42 is closer to 40. Circle 40."
+  ],
+  "why": "45 is halfway between 40 and 50.",
+  "say": [
+   "Halfway is 45.",
+   "42 is less than 45.",
+   "42 is closer to 40."
+  ],
+  "answer": "42 is closer to 40.",
+  "keep": [
+   {
+    "k": "own",
+    "marks": [
+     [
+      "ring",
+      298,
+      94,
+      44,
+      44,
+      "y"
+     ]
+    ]
+   },
+   [
+    {
+     "k": "own",
+     "marks": [
+      [
+       "ring",
+       13,
+       94,
+       44,
+       44,
+       "y"
+      ]
+     ],
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "closer to [40]"
+     ]
+    }
+   ]
+  ]
+ }
+}

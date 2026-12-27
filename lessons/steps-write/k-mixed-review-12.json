@@ -1,0 +1,448 @@
+{
+ "wedo-0": {
+  "goal": "We find: how many marbles we cannot see.",
+  "steps": [
+   "The whole is 9. We see 4.",
+   "4 and 5 make 9. 5 marbles are in the cup."
+  ],
+  "why": "The part we see and the hidden part make the whole.",
+  "say": [
+   "The whole is 9.",
+   "I see 4.",
+   "There are 5 in the cup."
+  ],
+  "answer": "There are 5 in the cup.",
+  "keep": [
+   {
+    "k": "own",
+    "marks": [
+     [
+      "t",
+      229,
+      49,
+      "1",
+      "r",
+      26
+     ],
+     [
+      "t",
+      299,
+      49,
+      "2",
+      "r",
+      26
+     ],
+     [
+      "t",
+      369,
+      49,
+      "3",
+      "r",
+      26
+     ],
+     [
+      "t",
+      229,
+      119,
+      "4",
+      "r",
+      26
+     ]
+    ]
+   },
+   [
+    {
+     "k": "own",
+     "marks": [
+      [
+       "t",
+       229,
+       49,
+       "1",
+       "r",
+       26
+      ],
+      [
+       "t",
+       299,
+       49,
+       "2",
+       "r",
+       26
+      ],
+      [
+       "t",
+       369,
+       49,
+       "3",
+       "r",
+       26
+      ],
+      [
+       "t",
+       229,
+       119,
+       "4",
+       "r",
+       26
+      ]
+     ],
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "4 + [5] = 9"
+     ]
+    }
+   ]
+  ]
+ },
+ "wedo-1": {
+  "goal": "We find: 1 more than 14.",
+  "steps": [
+   "The picture shows 14.",
+   "The number after 14 is 15. 1 more than 14 is 15."
+  ],
+  "why": "1 more is the number just after.",
+  "say": [
+   "Start at 14.",
+   "Go 1 on.",
+   "1 more than 14 is 15."
+  ],
+  "answer": "1 more than 14 is 15.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   {
+    "k": "gk",
+    "p": [
+     [
+      "nl",
+      13,
+      16,
+      1,
+      {
+       "j": [
+        [
+         14,
+         15,
+         "1 more",
+         1
+        ]
+       ],
+       "m": {
+        "15": "b"
+       }
+      }
+     ],
+     [
+      "eq",
+      "[15]"
+     ]
+    ]
+   }
+  ]
+ },
+ "wedo-2": {
+  "goal": "We find: how many tens are in 20.",
+  "steps": [
+   "1 full frame is 1 ten.",
+   "2 frames are full. 20 is 2 tens."
+  ],
+  "why": "2 tens make 20.",
+  "say": [
+   "A full frame is 1 ten.",
+   "Count the full frames.",
+   "20 is 2 tens."
+  ],
+  "answer": "20 is 2 tens.",
+  "keep": [
+   {
+    "k": "own",
+    "marks": [
+     [
+      "ring",
+      5.6,
+      5.6,
+      228.8,
+      90.8,
+      "y"
+     ]
+    ]
+   },
+   [
+    {
+     "k": "own",
+     "marks": [
+      [
+       "ring",
+       5.6,
+       5.6,
+       228.8,
+       90.8,
+       "y"
+      ],
+      [
+       "ring",
+       261.6,
+       5.6,
+       228.8,
+       90.8,
+       "y"
+      ]
+     ],
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "20 = [2] tens"
+     ]
+    }
+   ]
+  ]
+ },
+ "wedo-3": {
+  "goal": "We find: how many cubes the apple is.",
+  "steps": [
+   "The scale is level. The 2 sides are the same.",
+   "There are 5 cubes. The apple is 5 cubes."
+  ],
+  "why": "A level scale means the same mass.",
+  "say": [
+   "Level means the same.",
+   "Count the cubes.",
+   "The apple is 5 cubes."
+  ],
+  "answer": "The apple is 5 cubes.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "the apple = [5] cubes"
+     ]
+    }
+   ]
+  ]
+ },
+ "youdo-0": {
+  "goal": "We find: how many more make 20.",
+  "steps": [
+   "There are 18 counters. 2 boxes are empty.",
+   "18 and 2 make 20. We need 2 more."
+  ],
+  "why": "2 full ten frames are 20.",
+  "say": [
+   "2 full frames are 20.",
+   "Count the empty boxes.",
+   "We need 2 more."
+  ],
+  "answer": "We need 2 more.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   [
+    {
+     "k": "own",
+     "marks": [
+      [
+       "t",
+       422,
+       74,
+       "1",
+       "r",
+       26
+      ],
+      [
+       "t",
+       468,
+       74,
+       "2",
+       "r",
+       26
+      ]
+     ],
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "18 + [2] = 20"
+     ]
+    }
+   ]
+  ]
+ },
+ "youdo-1": {
+  "goal": "We find: how many balls we cannot see.",
+  "steps": [
+   "The whole is 6. We see 3.",
+   "3 and 3 make 6. 3 balls are in the cup."
+  ],
+  "why": "The part we see and the hidden part make the whole.",
+  "say": [
+   "The whole is 6.",
+   "I see 3.",
+   "There are 3 in the cup."
+  ],
+  "answer": "There are 3 in the cup.",
+  "keep": [
+   {
+    "k": "own",
+    "marks": [
+     [
+      "t",
+      229,
+      109,
+      "1",
+      "r",
+      26
+     ],
+     [
+      "t",
+      299,
+      109,
+      "2",
+      "r",
+      26
+     ],
+     [
+      "t",
+      369,
+      109,
+      "3",
+      "r",
+      26
+     ]
+    ]
+   },
+   [
+    {
+     "k": "own",
+     "marks": [
+      [
+       "t",
+       229,
+       109,
+       "1",
+       "r",
+       26
+      ],
+      [
+       "t",
+       299,
+       109,
+       "2",
+       "r",
+       26
+      ],
+      [
+       "t",
+       369,
+       109,
+       "3",
+       "r",
+       26
+      ]
+     ],
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "3 + [3] = 6"
+     ]
+    }
+   ]
+  ]
+ },
+ "youdo-2": {
+  "goal": "We find: how many cubes the ball is.",
+  "steps": [
+   "The scale is level. The 2 sides are the same.",
+   "There are 7 cubes. The ball is 7 cubes."
+  ],
+  "why": "A level scale means the same mass.",
+  "say": [
+   "Level means the same.",
+   "Count the cubes.",
+   "The ball is 7 cubes."
+  ],
+  "answer": "The ball is 7 cubes.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "the ball = [7] cubes"
+     ]
+    }
+   ]
+  ]
+ },
+ "youdo-3": {
+  "goal": "We find: 1 less than 18.",
+  "steps": [
+   "The picture shows 18.",
+   "The number before 18 is 17. 1 less than 18 is 17."
+  ],
+  "why": "1 less is the number just before.",
+  "say": [
+   "Start at 18.",
+   "Go 1 back.",
+   "1 less than 18 is 17."
+  ],
+  "answer": "1 less than 18 is 17.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   {
+    "k": "gk",
+    "p": [
+     [
+      "nl",
+      16,
+      19,
+      1,
+      {
+       "j": [
+        [
+         18,
+         17,
+         "1 less",
+         1
+        ]
+       ],
+       "m": {
+        "17": "b"
+       }
+      }
+     ],
+     [
+      "eq",
+      "[17]"
+     ]
+    ]
+   }
+  ]
+ }
+}

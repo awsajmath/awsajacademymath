@@ -1,0 +1,506 @@
+{
+ "wedo-0": {
+  "goal": "We find: double 4.",
+  "steps": [
+   "Draw 4 more in the empty box.",
+   "4 + 4 = 8. Double 4 is 8."
+  ],
+  "why": "A double is the same number 2 times.",
+  "say": [
+   "There are 4.",
+   "Make the same again.",
+   "Double 4 is 8."
+  ],
+  "answer": "Double 4 is 8.",
+  "keep": [
+   {
+    "k": "own",
+    "marks": [
+     [
+      "dot",
+      53,
+      157,
+      "b"
+     ],
+     [
+      "dot",
+      131,
+      157,
+      "b"
+     ],
+     [
+      "dot",
+      209,
+      157,
+      "b"
+     ],
+     [
+      "dot",
+      287,
+      157,
+      "b"
+     ]
+    ]
+   },
+   [
+    {
+     "k": "own",
+     "marks": [
+      [
+       "dot",
+       53,
+       157,
+       "b"
+      ],
+      [
+       "dot",
+       131,
+       157,
+       "b"
+      ],
+      [
+       "dot",
+       209,
+       157,
+       "b"
+      ],
+      [
+       "dot",
+       287,
+       157,
+       "b"
+      ]
+     ],
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "4 + 4 = [8]"
+     ]
+    }
+   ]
+  ]
+ },
+ "wedo-1": {
+  "goal": "We find: the missing numbers.",
+  "steps": [
+   "Start at 80. Count on.",
+   "The missing numbers are 82, 85, 88."
+  ],
+  "why": "Each number is 1 more than the number before.",
+  "say": [
+   "Start at 80.",
+   "Count on.",
+   "The missing numbers are 82, 85, 88."
+  ],
+  "answer": "The missing numbers are 82, 85, 88.",
+  "keep": [
+   {
+    "k": "own",
+    "marks": [
+     [
+      "ring",
+      14,
+      35,
+      99,
+      42,
+      "y"
+     ]
+    ]
+   },
+   {
+    "k": "own",
+    "marks": [
+     [
+      "t",
+      149,
+      58,
+      "82",
+      "b",
+      31.1
+     ],
+     [
+      "t",
+      320,
+      58,
+      "85",
+      "b",
+      31.1
+     ],
+     [
+      "t",
+      491,
+      58,
+      "88",
+      "b",
+      31.1
+     ]
+    ]
+   }
+  ]
+ },
+ "wedo-2": {
+  "goal": "We find: how many oranges are left.",
+  "steps": [
+   "First there are 8. Take away 6.",
+   "8 − 6 = 2. 2 oranges are left."
+  ],
+  "why": "When some go away, we subtract.",
+  "say": [
+   "Start with 8.",
+   "Take away 6.",
+   "8 take away 6 is 2."
+  ],
+  "answer": "8 take away 6 is 2.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   [
+    {
+     "k": "own",
+     "marks": [
+      [
+       "t",
+       41,
+       41,
+       "1",
+       "r",
+       28
+      ],
+      [
+       "t",
+       117,
+       41,
+       "2",
+       "r",
+       28
+      ]
+     ],
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "8 − 6 = [2]"
+     ]
+    }
+   ]
+  ]
+ },
+ "wedo-3": {
+  "goal": "We find: the shape we can make.",
+  "steps": [
+   "1 stick is 1 side. 3 sticks make 3 sides.",
+   "A triangle has 3 sides. We can make a triangle."
+  ],
+  "why": "Sticks are the sides. Balls are the corners.",
+  "say": [
+   "3 sticks make 3 sides.",
+   "3 balls make 3 corners.",
+   "We can make a triangle."
+  ],
+  "answer": "We can make a triangle.",
+  "keep": [
+   {
+    "k": "own",
+    "marks": [
+     [
+      "t",
+      31,
+      88,
+      "1",
+      "r",
+      22
+     ],
+     [
+      "t",
+      65,
+      88,
+      "2",
+      "r",
+      22
+     ],
+     [
+      "t",
+      99,
+      88,
+      "3",
+      "r",
+      22
+     ]
+    ]
+   },
+   {
+    "k": "gk",
+    "p": [
+     [
+      "sh",
+      "triangle"
+     ],
+     [
+      "eq",
+      "[triangle]"
+     ]
+    ]
+   }
+  ]
+ },
+ "youdo-0": {
+  "goal": "We find: the missing numbers.",
+  "steps": [
+   "Start at 0. Count on in 10s.",
+   "The missing numbers are 30, 60, 90."
+  ],
+  "why": "Each number is 10 more than the number before.",
+  "say": [
+   "Start at 0.",
+   "Count on in 10s.",
+   "The missing numbers are 30, 60, 90."
+  ],
+  "answer": "The missing numbers are 30, 60, 90.",
+  "keep": [
+   {
+    "k": "own",
+    "marks": [
+     [
+      "ring",
+      14,
+      35,
+      156,
+      42,
+      "y"
+     ]
+    ]
+   },
+   {
+    "k": "own",
+    "marks": [
+     [
+      "t",
+      206,
+      58,
+      "30",
+      "b",
+      31.1
+     ],
+     [
+      "t",
+      377,
+      58,
+      "60",
+      "b",
+      31.1
+     ],
+     [
+      "t",
+      548,
+      58,
+      "90",
+      "b",
+      31.1
+     ]
+    ]
+   }
+  ]
+ },
+ "youdo-1": {
+  "goal": "We find: the shape we can make.",
+  "steps": [
+   "1 stick is 1 side. 6 sticks make 6 sides.",
+   "A hexagon has 6 sides. We can make a hexagon."
+  ],
+  "why": "Sticks are the sides. Balls are the corners.",
+  "say": [
+   "6 sticks make 6 sides.",
+   "6 balls make 6 corners.",
+   "We can make a hexagon."
+  ],
+  "answer": "We can make a hexagon.",
+  "keep": [
+   {
+    "k": "own",
+    "marks": [
+     [
+      "t",
+      31,
+      88,
+      "1",
+      "r",
+      22
+     ],
+     [
+      "t",
+      65,
+      88,
+      "2",
+      "r",
+      22
+     ],
+     [
+      "t",
+      99,
+      88,
+      "3",
+      "r",
+      22
+     ],
+     [
+      "t",
+      133,
+      88,
+      "4",
+      "r",
+      22
+     ],
+     [
+      "t",
+      167,
+      88,
+      "5",
+      "r",
+      22
+     ],
+     [
+      "t",
+      201,
+      88,
+      "6",
+      "r",
+      22
+     ]
+    ]
+   },
+   {
+    "k": "gk",
+    "p": [
+     [
+      "sh",
+      "hexagon"
+     ],
+     [
+      "eq",
+      "[hexagon]"
+     ]
+    ]
+   }
+  ]
+ },
+ "youdo-2": {
+  "goal": "We find: double 2.",
+  "steps": [
+   "Draw 2 more in the empty box.",
+   "2 + 2 = 4. Double 2 is 4."
+  ],
+  "why": "A double is the same number 2 times.",
+  "say": [
+   "There are 2.",
+   "Make the same again.",
+   "Double 2 is 4."
+  ],
+  "answer": "Double 2 is 4.",
+  "keep": [
+   {
+    "k": "own",
+    "marks": [
+     [
+      "dot",
+      53,
+      157,
+      "b"
+     ],
+     [
+      "dot",
+      131,
+      157,
+      "b"
+     ]
+    ]
+   },
+   [
+    {
+     "k": "own",
+     "marks": [
+      [
+       "dot",
+       53,
+       157,
+       "b"
+      ],
+      [
+       "dot",
+       131,
+       157,
+       "b"
+      ]
+     ],
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "2 + 2 = [4]"
+     ]
+    }
+   ]
+  ]
+ },
+ "youdo-3": {
+  "goal": "We find: how many birds are left.",
+  "steps": [
+   "First there are 9. Take away 6.",
+   "9 − 6 = 3. 3 birds are left."
+  ],
+  "why": "When some go away, we subtract.",
+  "say": [
+   "Start with 9.",
+   "Take away 6.",
+   "9 take away 6 is 3."
+  ],
+  "answer": "9 take away 6 is 3.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   [
+    {
+     "k": "own",
+     "marks": [
+      [
+       "t",
+       41,
+       41,
+       "1",
+       "r",
+       28
+      ],
+      [
+       "t",
+       117,
+       41,
+       "2",
+       "r",
+       28
+      ],
+      [
+       "t",
+       193,
+       41,
+       "3",
+       "r",
+       28
+      ]
+     ],
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "9 − 6 = [3]"
+     ]
+    }
+   ]
+  ]
+ }
+}

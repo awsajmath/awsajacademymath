@@ -1,0 +1,444 @@
+{
+ "wedo-0": {
+  "goal": "We find: how many more camels came.",
+  "steps": [
+   "Start at 2. Now there are 7.",
+   "Count on from 2 to 7: 5 more. 2 + 5 = 7."
+  ],
+  "why": "Count on from the part to the whole.",
+  "say": [
+   "Start with 2.",
+   "Count on to 7.",
+   "2 plus 5 is 7."
+  ],
+  "answer": "2 plus 5 is 7.",
+  "keep": [
+   {
+    "k": "own",
+    "marks": [
+     [
+      "t",
+      41,
+      41,
+      "1",
+      "r",
+      26
+     ],
+     [
+      "t",
+      117,
+      41,
+      "2",
+      "r",
+      26
+     ]
+    ]
+   },
+   {
+    "k": "gk",
+    "p": [
+     [
+      "nl",
+      0,
+      10,
+      1,
+      {
+       "j": [
+        [
+         2,
+         3,
+         "",
+         1
+        ],
+        [
+         3,
+         4,
+         "",
+         1
+        ],
+        [
+         4,
+         5,
+         "",
+         1
+        ],
+        [
+         5,
+         6,
+         "",
+         1
+        ],
+        [
+         6,
+         7,
+         "",
+         1
+        ]
+       ]
+      }
+     ],
+     [
+      "eq",
+      "2 + [5] = 7"
+     ]
+    ]
+   }
+  ]
+ },
+ "wedo-1": {
+  "goal": "We find: the number at the arrow.",
+  "steps": [
+   "Look at the number before the arrow: 15.",
+   "The number after 15 is 16. The arrow is at 16."
+  ],
+  "why": "The numbers on a line go in order.",
+  "say": [
+   "Before the arrow is 15.",
+   "Count on 1.",
+   "The arrow is at 16."
+  ],
+  "answer": "The arrow is at 16.",
+  "keep": [
+   {
+    "k": "own",
+    "marks": [
+     [
+      "ring",
+      298,
+      94,
+      44,
+      44,
+      "y"
+     ]
+    ]
+   },
+   {
+    "k": "own",
+    "marks": [
+     [
+      "t",
+      377,
+      118,
+      "16",
+      "b",
+      31.1
+     ]
+    ]
+   }
+  ]
+ },
+ "wedo-2": {
+  "goal": "We find: how many small triangles.",
+  "steps": [
+   "Touch each small triangle 1 time.",
+   "Count to 4. 4 triangles make the big triangle."
+  ],
+  "why": "Small shapes can make a big shape.",
+  "say": [
+   "Find the small triangles.",
+   "Count each one.",
+   "There are 4 small triangles."
+  ],
+  "answer": "There are 4 small triangles.",
+  "keep": [
+   {
+    "k": "own",
+    "marks": [
+     [
+      "t",
+      120,
+      74.3,
+      "1",
+      "r",
+      30
+     ]
+    ]
+   },
+   [
+    {
+     "k": "own",
+     "marks": [
+      [
+       "t",
+       120,
+       74.3,
+       "1",
+       "r",
+       30
+      ],
+      [
+       "t",
+       174,
+       167.8,
+       "2",
+       "r",
+       30
+      ],
+      [
+       "t",
+       66,
+       167.8,
+       "3",
+       "r",
+       30
+      ],
+      [
+       "t",
+       120,
+       136.7,
+       "4",
+       "r",
+       30
+      ]
+     ],
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "[4] triangles"
+     ]
+    }
+   ]
+  ]
+ },
+ "wedo-3": {
+  "goal": "We find: the glass with the most water.",
+  "steps": [
+   "The glasses are the same size.",
+   "The water in B is the highest. B has the most water."
+  ],
+  "why": "In the same glass, higher water is more water.",
+  "say": [
+   "Look at the water.",
+   "Find the highest.",
+   "Glass B has the most."
+  ],
+  "answer": "Glass B has the most.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   {
+    "k": "own",
+    "marks": [
+     [
+      "ring",
+      219.6,
+      184.8,
+      41.9,
+      38.4,
+      "r"
+     ]
+    ]
+   }
+  ]
+ },
+ "youdo-0": {
+  "goal": "We find: how many small squares.",
+  "steps": [
+   "Touch each small square 1 time.",
+   "Count to 6. 6 squares make the big rectangle."
+  ],
+  "why": "Small shapes can make a big shape.",
+  "say": [
+   "Find the small squares.",
+   "Count each one.",
+   "There are 6 small squares."
+  ],
+  "answer": "There are 6 small squares.",
+  "keep": [
+   {
+    "k": "own",
+    "marks": [
+     [
+      "t",
+      46,
+      46,
+      "1",
+      "r",
+      30
+     ]
+    ]
+   },
+   [
+    {
+     "k": "own",
+     "marks": [
+      [
+       "t",
+       46,
+       46,
+       "1",
+       "r",
+       30
+      ],
+      [
+       "t",
+       118,
+       46,
+       "2",
+       "r",
+       30
+      ],
+      [
+       "t",
+       190,
+       46,
+       "3",
+       "r",
+       30
+      ],
+      [
+       "t",
+       46,
+       118,
+       "4",
+       "r",
+       30
+      ],
+      [
+       "t",
+       118,
+       118,
+       "5",
+       "r",
+       30
+      ],
+      [
+       "t",
+       190,
+       118,
+       "6",
+       "r",
+       30
+      ]
+     ],
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "[6] squares"
+     ]
+    }
+   ]
+  ]
+ },
+ "youdo-1": {
+  "goal": "We find: the missing part.",
+  "steps": [
+   "The whole is 9. 1 part is 6.",
+   "6 and 3 make 9. The missing part is 3."
+  ],
+  "why": "The 2 parts make the whole.",
+  "say": [
+   "The whole is 9.",
+   "1 part is 6.",
+   "The missing part is 3."
+  ],
+  "answer": "The missing part is 3.",
+  "keep": [
+   {
+    "k": "own",
+    "marks": [
+     [
+      "ring",
+      99,
+      5,
+      102,
+      102,
+      "y"
+     ]
+    ]
+   },
+   {
+    "k": "own",
+    "marks": [
+     [
+      "t",
+      62,
+      190,
+      "3",
+      "b",
+      62.6
+     ]
+    ]
+   }
+  ]
+ },
+ "youdo-2": {
+  "goal": "We find: the glass with the least water.",
+  "steps": [
+   "The glasses are the same size.",
+   "The water in C is the lowest. C has the least water."
+  ],
+  "why": "In the same glass, higher water is more water.",
+  "say": [
+   "Look at the water.",
+   "Find the lowest.",
+   "Glass C has the least."
+  ],
+  "answer": "Glass C has the least.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   {
+    "k": "own",
+    "marks": [
+     [
+      "ring",
+      392.5,
+      184.8,
+      42.2,
+      38.4,
+      "r"
+     ]
+    ]
+   }
+  ]
+ },
+ "youdo-3": {
+  "goal": "We find: the number at the arrow.",
+  "steps": [
+   "Look at the number before the arrow: 12.",
+   "The number after 12 is 13. The arrow is at 13."
+  ],
+  "why": "The numbers on a line go in order.",
+  "say": [
+   "Before the arrow is 12.",
+   "Count on 1.",
+   "The arrow is at 13."
+  ],
+  "answer": "The arrow is at 13.",
+  "keep": [
+   {
+    "k": "own",
+    "marks": [
+     [
+      "ring",
+      127,
+      94,
+      44,
+      44,
+      "y"
+     ]
+    ]
+   },
+   {
+    "k": "own",
+    "marks": [
+     [
+      "t",
+      206,
+      118,
+      "13",
+      "b",
+      31.1
+     ]
+    ]
+   }
+  ]
+ }
+}

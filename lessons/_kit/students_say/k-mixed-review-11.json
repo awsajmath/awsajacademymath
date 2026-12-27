@@ -1,0 +1,13 @@
+{
+ "slug": "k-mixed-review-11",
+ "scripts": {
+  "4aeec09017": "Start at 5. / Jump on 4. | 5 plus 4 is [9].",
+  "9db4f495a0": "Count the counters. / Read the words. | The word is [five].",
+  "8eb6fe6c91": "Find the smallest. / Then find the next one. | The order is [9,] [14,] [18].",
+  "669eb5789a": "Touch each side 1 time. / Stop where you started. | It has [4] sides.",
+  "13f0cab77e": "Touch each side 1 time. / Stop where you started. | It has [6] sides.",
+  "8e4117e089": "Find the smallest. / Then find the next one. | The order is [11,] [17,] [20].",
+  "424293c94a": "A full row is 5. / Count on from 5. | [B] shows eight.",
+  "3f47ce252a": "Start at 7. / Jump on 2. | 7 plus 2 is [9]."
+ }
+}

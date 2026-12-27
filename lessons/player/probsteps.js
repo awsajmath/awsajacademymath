@@ -1383,7 +1383,9 @@
     }
     if (best && /[+×÷=]|\s[-−]\s|\bof\b/.test(P.replace(SEQ_RE, ' '))) best = null;   // a sum, not a list
     // no list in the words: a number track in the picture (its boxes in order, the empty ones to fill)
-    if (!best && src.pic && /count|missing|track|next|pattern|sequence|fill/i.test(P)) best = trackOf(src.pic);
+    // (a Kindergarten mixed review day has its own 2 short steps for a track)
+    const L = window.LESSON || {}, short = L.review && /^K_/.test(L.id || '');
+    if (!best && !short && src.pic && /count|missing|track|next|pattern|sequence|fill/i.test(P)) best = trackOf(src.pic);
     if (!best || best.length > 14) return null;
     const kn = best.map((v, i) => [i, v]).filter(x => x[1] != null);
     let d = null;

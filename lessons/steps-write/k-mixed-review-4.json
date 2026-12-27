@@ -1,0 +1,622 @@
+{
+ "wedo-0": {
+  "goal": "We find: how many birds in all.",
+  "steps": [
+   "There are 6 and 3. Put them together: add.",
+   "6 + 3 = 9. There are 9 birds in all."
+  ],
+  "why": "When we put groups together, we add.",
+  "say": [
+   "6 and 3 are the parts.",
+   "Put them together: add.",
+   "6 plus 3 is 9."
+  ],
+  "answer": "6 plus 3 is 9.",
+  "keep": [
+   {
+    "k": "own",
+    "marks": [
+     [
+      "ring",
+      15,
+      15,
+      200,
+      132,
+      "y"
+     ],
+     [
+      "ring",
+      293,
+      49,
+      200,
+      64,
+      "b"
+     ]
+    ]
+   },
+   [
+    {
+     "k": "own",
+     "marks": [
+      [
+       "t",
+       47,
+       47,
+       "1",
+       "r",
+       26
+      ],
+      [
+       "t",
+       115,
+       47,
+       "2",
+       "r",
+       26
+      ],
+      [
+       "t",
+       183,
+       47,
+       "3",
+       "r",
+       26
+      ],
+      [
+       "t",
+       47,
+       115,
+       "4",
+       "r",
+       26
+      ],
+      [
+       "t",
+       115,
+       115,
+       "5",
+       "r",
+       26
+      ],
+      [
+       "t",
+       183,
+       115,
+       "6",
+       "r",
+       26
+      ],
+      [
+       "t",
+       325,
+       81,
+       "7",
+       "r",
+       26
+      ],
+      [
+       "t",
+       393,
+       81,
+       "8",
+       "r",
+       26
+      ],
+      [
+       "t",
+       461,
+       81,
+       "9",
+       "r",
+       26
+      ]
+     ],
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "6 + 3 = [9]"
+     ]
+    }
+   ]
+  ]
+ },
+ "wedo-1": {
+  "goal": "We find: how many sheep there are now.",
+  "steps": [
+   "There are 4 sheep. There is 1 more.",
+   "1 more than 4 is 5. Now there are 5 sheep."
+  ],
+  "why": "1 more is the number after.",
+  "say": [
+   "Start with 4.",
+   "1 more than 4 is 5.",
+   "Now there are 5 sheep."
+  ],
+  "answer": "Now there are 5 sheep.",
+  "keep": [
+   {
+    "k": "own",
+    "marks": [
+     [
+      "ring",
+      361,
+      15,
+      64,
+      64,
+      "y"
+     ]
+    ]
+   },
+   [
+    {
+     "k": "own",
+     "marks": [
+      [
+       "t",
+       47,
+       47,
+       "1",
+       "r",
+       30
+      ],
+      [
+       "t",
+       115,
+       47,
+       "2",
+       "r",
+       30
+      ],
+      [
+       "t",
+       183,
+       47,
+       "3",
+       "r",
+       30
+      ],
+      [
+       "t",
+       251,
+       47,
+       "4",
+       "r",
+       30
+      ],
+      [
+       "t",
+       393,
+       47,
+       "5",
+       "r",
+       30
+      ]
+     ],
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "[5] sheep"
+     ]
+    }
+   ]
+  ]
+ },
+ "wedo-2": {
+  "goal": "We find: how many ones 16 has.",
+  "steps": [
+   "The first frame is full. That is 1 ten.",
+   "Count the yellow counters. 16 is 1 ten and 6 ones."
+  ],
+  "why": "10 ones make 1 ten.",
+  "say": [
+   "A full frame is 1 ten.",
+   "Count the yellow ones.",
+   "16 has 6 ones."
+  ],
+  "answer": "16 has 6 ones.",
+  "keep": [
+   {
+    "k": "own",
+    "marks": [
+     [
+      "ring",
+      5.6,
+      5.6,
+      228.8,
+      90.8,
+      "y"
+     ]
+    ]
+   },
+   [
+    {
+     "k": "own",
+     "marks": [
+      [
+       "t",
+       284,
+       28,
+       "1",
+       "r",
+       24
+      ],
+      [
+       "t",
+       330,
+       28,
+       "2",
+       "r",
+       24
+      ],
+      [
+       "t",
+       376,
+       28,
+       "3",
+       "r",
+       24
+      ],
+      [
+       "t",
+       422,
+       28,
+       "4",
+       "r",
+       24
+      ],
+      [
+       "t",
+       468,
+       28,
+       "5",
+       "r",
+       24
+      ],
+      [
+       "t",
+       284,
+       74,
+       "6",
+       "r",
+       24
+      ]
+     ],
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "16 = 10 + [6]"
+     ]
+    }
+   ]
+  ]
+ },
+ "wedo-3": {
+  "goal": "We find: how the things are sorted.",
+  "steps": [
+   "The left group: all red. The right group: all blue.",
+   "They are sorted by color. Circle color."
+  ],
+  "why": "The things in 1 group are the same in 1 way.",
+  "say": [
+   "Look at the left group.",
+   "Look at the right group.",
+   "They are sorted by color."
+  ],
+  "answer": "They are sorted by color.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "sorted by [color]"
+     ]
+    }
+   ]
+  ]
+ },
+ "youdo-0": {
+  "goal": "We find: how many stars there are now.",
+  "steps": [
+   "There are 8 stars. There is 1 more.",
+   "1 more than 8 is 9. Now there are 9 stars."
+  ],
+  "why": "1 more is the number after.",
+  "say": [
+   "Start with 8.",
+   "1 more than 8 is 9.",
+   "Now there are 9 stars."
+  ],
+  "answer": "Now there are 9 stars.",
+  "keep": [
+   {
+    "k": "own",
+    "marks": [
+     [
+      "ring",
+      361,
+      49,
+      64,
+      64,
+      "y"
+     ]
+    ]
+   },
+   [
+    {
+     "k": "own",
+     "marks": [
+      [
+       "t",
+       47,
+       47,
+       "1",
+       "r",
+       30
+      ],
+      [
+       "t",
+       115,
+       47,
+       "2",
+       "r",
+       30
+      ],
+      [
+       "t",
+       183,
+       47,
+       "3",
+       "r",
+       30
+      ],
+      [
+       "t",
+       251,
+       47,
+       "4",
+       "r",
+       30
+      ],
+      [
+       "t",
+       47,
+       115,
+       "5",
+       "r",
+       30
+      ],
+      [
+       "t",
+       115,
+       115,
+       "6",
+       "r",
+       30
+      ],
+      [
+       "t",
+       183,
+       115,
+       "7",
+       "r",
+       30
+      ],
+      [
+       "t",
+       251,
+       115,
+       "8",
+       "r",
+       30
+      ],
+      [
+       "t",
+       393,
+       81,
+       "9",
+       "r",
+       30
+      ]
+     ],
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "[9] stars"
+     ]
+    }
+   ]
+  ]
+ },
+ "youdo-1": {
+  "goal": "We find: how the things are sorted.",
+  "steps": [
+   "The left group: big bears. The right group: small bears.",
+   "They are sorted by size. Circle size."
+  ],
+  "why": "The things in 1 group are the same in 1 way.",
+  "say": [
+   "Look at the left group.",
+   "Look at the right group.",
+   "They are sorted by size."
+  ],
+  "answer": "They are sorted by size.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "sorted by [size]"
+     ]
+    }
+   ]
+  ]
+ },
+ "youdo-2": {
+  "goal": "We find: how many cars in all.",
+  "steps": [
+   "There are 4 and 4. Put them together: add.",
+   "4 + 4 = 8. There are 8 cars in all."
+  ],
+  "why": "When we put groups together, we add.",
+  "say": [
+   "4 and 4 are the parts.",
+   "Put them together: add.",
+   "4 plus 4 is 8."
+  ],
+  "answer": "4 plus 4 is 8.",
+  "keep": [
+   {
+    "k": "own",
+    "marks": [
+     [
+      "ring",
+      15,
+      15,
+      132,
+      132,
+      "y"
+     ],
+     [
+      "ring",
+      225,
+      15,
+      132,
+      132,
+      "b"
+     ]
+    ]
+   },
+   [
+    {
+     "k": "own",
+     "marks": [
+      [
+       "t",
+       47,
+       47,
+       "1",
+       "r",
+       26
+      ],
+      [
+       "t",
+       115,
+       47,
+       "2",
+       "r",
+       26
+      ],
+      [
+       "t",
+       47,
+       115,
+       "3",
+       "r",
+       26
+      ],
+      [
+       "t",
+       115,
+       115,
+       "4",
+       "r",
+       26
+      ],
+      [
+       "t",
+       257,
+       47,
+       "5",
+       "r",
+       26
+      ],
+      [
+       "t",
+       325,
+       47,
+       "6",
+       "r",
+       26
+      ],
+      [
+       "t",
+       257,
+       115,
+       "7",
+       "r",
+       26
+      ],
+      [
+       "t",
+       325,
+       115,
+       "8",
+       "r",
+       26
+      ]
+     ],
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "4 + 4 = [8]"
+     ]
+    }
+   ]
+  ]
+ },
+ "youdo-3": {
+  "goal": "We find: how many sticks there are.",
+  "steps": [
+   "The bundle is 10. There are 5 more sticks.",
+   "10 and 5 make 15. There are 15 sticks."
+  ],
+  "why": "10 and 5 make 15.",
+  "say": [
+   "The bundle is 10.",
+   "Count on 5 more.",
+   "There are 15 sticks."
+  ],
+  "answer": "There are 15 sticks.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "10 + 5 = [15]"
+     ]
+    }
+   ]
+  ]
+ }
+}

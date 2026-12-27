@@ -1,0 +1,458 @@
+{
+ "wedo-0": {
+  "goal": "We find: how many apples in all.",
+  "steps": [
+   "There are 5 and 2. Put them together: add.",
+   "5 + 2 = 7. There are 7 apples in all."
+  ],
+  "why": "When we put groups together, we add.",
+  "say": [
+   "5 and 2 are the parts.",
+   "Put them together: add.",
+   "5 plus 2 is 7."
+  ],
+  "answer": "5 plus 2 is 7.",
+  "keep": [
+   {
+    "k": "own",
+    "marks": [
+     [
+      "ring",
+      15,
+      15,
+      200,
+      132,
+      "y"
+     ],
+     [
+      "ring",
+      293,
+      49,
+      132,
+      64,
+      "b"
+     ]
+    ]
+   },
+   [
+    {
+     "k": "own",
+     "marks": [
+      [
+       "t",
+       47,
+       47,
+       "1",
+       "r",
+       26
+      ],
+      [
+       "t",
+       115,
+       47,
+       "2",
+       "r",
+       26
+      ],
+      [
+       "t",
+       183,
+       47,
+       "3",
+       "r",
+       26
+      ],
+      [
+       "t",
+       47,
+       115,
+       "4",
+       "r",
+       26
+      ],
+      [
+       "t",
+       115,
+       115,
+       "5",
+       "r",
+       26
+      ],
+      [
+       "t",
+       325,
+       81,
+       "6",
+       "r",
+       26
+      ],
+      [
+       "t",
+       393,
+       81,
+       "7",
+       "r",
+       26
+      ]
+     ],
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "5 + 2 = [7]"
+     ]
+    }
+   ]
+  ]
+ },
+ "wedo-1": {
+  "goal": "We find: the missing numbers.",
+  "steps": [
+   "Start at 66. Count on.",
+   "After 67 we say 68. The missing numbers are 68, 70, 71."
+  ],
+  "why": "Each number is 1 more.",
+  "say": [
+   "Start at 66.",
+   "Count on.",
+   "The missing numbers are 68, 70, 71."
+  ],
+  "answer": "The missing numbers are 68, 70, 71.",
+  "keep": [
+   {
+    "k": "own",
+    "marks": [
+     [
+      "ring",
+      2,
+      2,
+      152,
+      78,
+      "y"
+     ]
+    ]
+   },
+   {
+    "k": "own",
+    "marks": [
+     [
+      "t",
+      189,
+      41,
+      "68",
+      "b",
+      65
+     ],
+     [
+      "t",
+      337,
+      41,
+      "70",
+      "b",
+      65
+     ],
+     [
+      "t",
+      411,
+      41,
+      "71",
+      "b",
+      65
+     ]
+    ]
+   }
+  ]
+ },
+ "wedo-2": {
+  "goal": "We find: how many tens and ones.",
+  "steps": [
+   "1 bundle is 1 ten. 1 stick is 1 one.",
+   "Count: 4 tens and 3 ones."
+  ],
+  "why": "1 bundle is 1 ten.",
+  "say": [
+   "1 bundle is 1 ten.",
+   "1 stick is 1 one.",
+   "There are 4 tens and 3 ones."
+  ],
+  "answer": "There are 4 tens and 3 ones.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   [
+    {
+     "k": "own",
+     "h": 190
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "[4] tens",
+      "[3] ones"
+     ]
+    }
+   ]
+  ]
+ },
+ "wedo-3": {
+  "goal": "We find: the shape that can roll.",
+  "steps": [
+   "Round shapes roll. Shapes with only flat faces slide.",
+   "B is round all over. B can roll. Circle B."
+  ],
+  "why": "The faces tell us if a shape can roll.",
+  "say": [
+   "Flat faces slide.",
+   "Round shapes roll.",
+   "B can roll."
+  ],
+  "answer": "B can roll.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   {
+    "k": "own",
+    "marks": [
+     [
+      "ring",
+      198.2,
+      -2.7,
+      51.7,
+      52.5,
+      "r"
+     ]
+    ]
+   }
+  ]
+ },
+ "youdo-0": {
+  "goal": "We find: the shape that does not belong.",
+  "steps": [
+   "Look at the shapes: 3 of them are cones.",
+   "B is a cube. B does not belong. Circle B."
+  ],
+  "why": "Shapes in 1 group have the same name.",
+  "say": [
+   "3 shapes are cones.",
+   "1 shape is a cube.",
+   "B does not belong."
+  ],
+  "answer": "B does not belong.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   {
+    "k": "own",
+    "marks": [
+     [
+      "ring",
+      168.2,
+      -2.7,
+      51.7,
+      52.5,
+      "r"
+     ]
+    ]
+   }
+  ]
+ },
+ "youdo-1": {
+  "goal": "We find: how many tens and ones.",
+  "steps": [
+   "1 bundle is 1 ten. 1 stick is 1 one.",
+   "Count: 2 tens and 9 ones."
+  ],
+  "why": "1 bundle is 1 ten.",
+  "say": [
+   "1 bundle is 1 ten.",
+   "1 stick is 1 one.",
+   "There are 2 tens and 9 ones."
+  ],
+  "answer": "There are 2 tens and 9 ones.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   [
+    {
+     "k": "own",
+     "h": 190
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "[2] tens",
+      "[9] ones"
+     ]
+    }
+   ]
+  ]
+ },
+ "youdo-2": {
+  "goal": "We find: the missing numbers.",
+  "steps": [
+   "Start at 87. Count on.",
+   "After 88 we say 89. The missing numbers are 89, 90, 92."
+  ],
+  "why": "Each number is 1 more.",
+  "say": [
+   "Start at 87.",
+   "Count on.",
+   "The missing numbers are 89, 90, 92."
+  ],
+  "answer": "The missing numbers are 89, 90, 92.",
+  "keep": [
+   {
+    "k": "own",
+    "marks": [
+     [
+      "ring",
+      2,
+      2,
+      152,
+      78,
+      "y"
+     ]
+    ]
+   },
+   {
+    "k": "own",
+    "marks": [
+     [
+      "t",
+      189,
+      41,
+      "89",
+      "b",
+      65
+     ],
+     [
+      "t",
+      263,
+      41,
+      "90",
+      "b",
+      65
+     ],
+     [
+      "t",
+      411,
+      41,
+      "92",
+      "b",
+      65
+     ]
+    ]
+   }
+  ]
+ },
+ "youdo-3": {
+  "goal": "We find: how many stars are left.",
+  "steps": [
+   "First there are 8. Take away 1.",
+   "8 − 1 = 7. 7 stars are left."
+  ],
+  "why": "When some go away, we subtract.",
+  "say": [
+   "Start with 8.",
+   "Take away 1.",
+   "8 take away 1 is 7."
+  ],
+  "answer": "8 take away 1 is 7.",
+  "keep": [
+   {
+    "k": "own",
+    "marks": [
+     [
+      "x",
+      169.2,
+      93.2,
+      47.5,
+      47.5
+     ]
+    ]
+   },
+   [
+    {
+     "k": "own",
+     "marks": [
+      [
+       "x",
+       169.2,
+       93.2,
+       47.5,
+       47.5
+      ],
+      [
+       "t",
+       41,
+       41,
+       "1",
+       "r",
+       28
+      ],
+      [
+       "t",
+       117,
+       41,
+       "2",
+       "r",
+       28
+      ],
+      [
+       "t",
+       193,
+       41,
+       "3",
+       "r",
+       28
+      ],
+      [
+       "t",
+       269,
+       41,
+       "4",
+       "r",
+       28
+      ],
+      [
+       "t",
+       345,
+       41,
+       "5",
+       "r",
+       28
+      ],
+      [
+       "t",
+       41,
+       117,
+       "6",
+       "r",
+       28
+      ],
+      [
+       "t",
+       117,
+       117,
+       "7",
+       "r",
+       28
+      ]
+     ],
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "8 − 1 = [7]"
+     ]
+    }
+   ]
+  ]
+ }
+}

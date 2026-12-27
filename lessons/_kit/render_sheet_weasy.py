@@ -627,6 +627,10 @@ def _build_review(L, pdf_path, fc):
     items = [['wedo', i] for i in range(len(L['wedo']))] + [['youdo', i] for i in range(len(L['youdo']))]
     M = Measure(*_parts(L, extra=items), fc)
     level, t, pages, over = _plan(M, 2)
+    if len(pages) > 2:                                      # wide pictures pushed it past 2 pages: 2 problems in a row
+        M2 = Measure(*_parts(dict(L, review_half=True), extra=items), fc)
+        p2 = _plan(M2, 2)
+        if len(p2[2]) < len(pages): M, (level, t, pages, over) = M2, p2
     rep = _print(M, level, t, pages, fc, pdf_path, kid=True)
     rep.update(mstepCompact=False, cap=2, overCap=len(pages) > 2 or bool(over), youdo=list(range(len(L['youdo']))), wedo=list(range(len(L['wedo']))),
                exits=[], exitSmall=False, extra=[], extraPages=0, extraPdf=None, dropped=[])

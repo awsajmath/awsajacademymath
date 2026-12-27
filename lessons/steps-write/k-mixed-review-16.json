@@ -1,0 +1,679 @@
+{
+ "wedo-0": {
+  "goal": "We find: 6 − 3.",
+  "steps": [
+   "Start at 6. Make 3 jumps back.",
+   "You land on 3. 6 − 3 = 3."
+  ],
+  "why": "Taking away goes back on the line.",
+  "say": [
+   "Start at 6.",
+   "Jump back 3.",
+   "6 take away 3 is 3."
+  ],
+  "answer": "6 take away 3 is 3.",
+  "keep": [
+   {
+    "k": "own",
+    "marks": [
+     [
+      "ring",
+      355,
+      70,
+      44,
+      44,
+      "y"
+     ]
+    ]
+   },
+   [
+    {
+     "k": "own",
+     "marks": [
+      [
+       "ring",
+       355,
+       70,
+       44,
+       44,
+       "y"
+      ],
+      [
+       "path",
+       "M377.0 42Q348.5 -10 320.0 42",
+       "r"
+      ],
+      [
+       "path",
+       "M320.0 42Q291.5 -10 263.0 42",
+       "r"
+      ],
+      [
+       "path",
+       "M263.0 42Q234.5 -10 206.0 42",
+       "r"
+      ],
+      [
+       "ring",
+       184,
+       70,
+       44,
+       44,
+       "b"
+      ]
+     ],
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "6 − 3 = [3]"
+     ]
+    }
+   ]
+  ]
+ },
+ "wedo-1": {
+  "goal": "We find: how many tens and what number.",
+  "steps": [
+   "Count the ten frames. There are 3 tens.",
+   "Count in 10s: 10, 20, 30. 3 tens is 30."
+  ],
+  "why": "10 ones make 1 ten.",
+  "say": [
+   "There are 3 tens.",
+   "Count in 10s.",
+   "3 tens is 30."
+  ],
+  "answer": "3 tens is 30.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "3 tens = [30]"
+     ]
+    }
+   ]
+  ]
+ },
+ "wedo-2": {
+  "goal": "We find: the 2 parts and the whole.",
+  "steps": [
+   "5 balls are in the hoop. 4 are out.",
+   "5 and 4 make 9. There are 9 in all."
+  ],
+  "why": "The 2 parts make the whole.",
+  "say": [
+   "5 are in.",
+   "4 are out.",
+   "In all: 5 and 4 make 9."
+  ],
+  "answer": "In all: 5 and 4 make 9.",
+  "keep": [
+   [
+    {
+     "k": "own",
+     "marks": [
+      [
+       "t",
+       84,
+       89,
+       "1",
+       "r",
+       26
+      ],
+      [
+       "t",
+       150,
+       89,
+       "2",
+       "r",
+       26
+      ],
+      [
+       "t",
+       216,
+       89,
+       "3",
+       "r",
+       26
+      ],
+      [
+       "t",
+       84,
+       155,
+       "4",
+       "r",
+       26
+      ],
+      [
+       "t",
+       150,
+       155,
+       "5",
+       "r",
+       26
+      ],
+      [
+       "t",
+       351,
+       89,
+       "1",
+       "r",
+       26
+      ],
+      [
+       "t",
+       417,
+       89,
+       "2",
+       "r",
+       26
+      ],
+      [
+       "t",
+       351,
+       155,
+       "3",
+       "r",
+       26
+      ],
+      [
+       "t",
+       417,
+       155,
+       "4",
+       "r",
+       26
+      ]
+     ],
+     "h": 200
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "in [5]",
+      "out [4]"
+     ]
+    }
+   ],
+   [
+    {
+     "k": "own",
+     "marks": [
+      [
+       "t",
+       84,
+       89,
+       "1",
+       "r",
+       26
+      ],
+      [
+       "t",
+       150,
+       89,
+       "2",
+       "r",
+       26
+      ],
+      [
+       "t",
+       216,
+       89,
+       "3",
+       "r",
+       26
+      ],
+      [
+       "t",
+       84,
+       155,
+       "4",
+       "r",
+       26
+      ],
+      [
+       "t",
+       150,
+       155,
+       "5",
+       "r",
+       26
+      ],
+      [
+       "t",
+       351,
+       89,
+       "6",
+       "r",
+       26
+      ],
+      [
+       "t",
+       417,
+       89,
+       "7",
+       "r",
+       26
+      ],
+      [
+       "t",
+       351,
+       155,
+       "8",
+       "r",
+       26
+      ],
+      [
+       "t",
+       417,
+       155,
+       "9",
+       "r",
+       26
+      ]
+     ],
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "5 + 4 = [9]"
+     ]
+    }
+   ]
+  ]
+ },
+ "wedo-3": {
+  "goal": "We find: what comes next in the pattern.",
+  "steps": [
+   "Find the part that repeats: circle, square.",
+   "The last one is a square. Next is a circle."
+  ],
+  "why": "The same part comes again and again.",
+  "say": [
+   "Say the pattern.",
+   "Find the part that repeats.",
+   "Next is a circle."
+  ],
+  "answer": "Next is a circle.",
+  "keep": [
+   {
+    "k": "own",
+    "marks": [
+     [
+      "ring",
+      4,
+      4,
+      174,
+      84,
+      "y"
+     ]
+    ]
+   },
+   [
+    {
+     "k": "own",
+     "marks": [
+      [
+       "ring",
+       4,
+       4,
+       174,
+       84,
+       "y"
+      ],
+      [
+       "ring",
+       184,
+       4,
+       174,
+       84,
+       "b"
+      ],
+      [
+       "ring",
+       364,
+       4,
+       174,
+       84,
+       "y"
+      ]
+     ],
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "next: [circle]"
+     ]
+    }
+   ]
+  ]
+ },
+ "youdo-0": {
+  "goal": "We find: how many tens and what number.",
+  "steps": [
+   "Count the ten frames. There are 5 tens.",
+   "Count in 10s: 10, 20, 30, 40, 50. 5 tens is 50."
+  ],
+  "why": "10 ones make 1 ten.",
+  "say": [
+   "There are 5 tens.",
+   "Count in 10s.",
+   "5 tens is 50."
+  ],
+  "answer": "5 tens is 50.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "5 tens = [50]"
+     ]
+    }
+   ]
+  ]
+ },
+ "youdo-1": {
+  "goal": "We find: what comes next in the pattern.",
+  "steps": [
+   "Find the part that repeats: triangle, triangle, circle.",
+   "The last one is a triangle. Next is a triangle."
+  ],
+  "why": "The same part comes again and again.",
+  "say": [
+   "Say the pattern.",
+   "Find the part that repeats.",
+   "Next is a triangle."
+  ],
+  "answer": "Next is a triangle.",
+  "keep": [
+   {
+    "k": "own",
+    "marks": [
+     [
+      "ring",
+      4,
+      4,
+      264,
+      84,
+      "y"
+     ]
+    ]
+   },
+   [
+    {
+     "k": "own",
+     "marks": [
+      [
+       "ring",
+       4,
+       4,
+       264,
+       84,
+       "y"
+      ],
+      [
+       "ring",
+       274,
+       4,
+       264,
+       84,
+       "b"
+      ]
+     ],
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "next: [triangle]"
+     ]
+    }
+   ]
+  ]
+ },
+ "youdo-2": {
+  "goal": "We find: 9 − 2.",
+  "steps": [
+   "Start at 9. Make 2 jumps back.",
+   "You land on 7. 9 − 2 = 7."
+  ],
+  "why": "Taking away goes back on the line.",
+  "say": [
+   "Start at 9.",
+   "Jump back 2.",
+   "9 take away 2 is 7."
+  ],
+  "answer": "9 take away 2 is 7.",
+  "keep": [
+   {
+    "k": "own",
+    "marks": [
+     [
+      "ring",
+      526,
+      70,
+      44,
+      44,
+      "y"
+     ]
+    ]
+   },
+   [
+    {
+     "k": "own",
+     "marks": [
+      [
+       "ring",
+       526,
+       70,
+       44,
+       44,
+       "y"
+      ],
+      [
+       "path",
+       "M548.0 42Q519.5 -10 491.0 42",
+       "r"
+      ],
+      [
+       "path",
+       "M491.0 42Q462.5 -10 434.0 42",
+       "r"
+      ],
+      [
+       "ring",
+       412,
+       70,
+       44,
+       44,
+       "b"
+      ]
+     ],
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "9 − 2 = [7]"
+     ]
+    }
+   ]
+  ]
+ },
+ "youdo-3": {
+  "goal": "We find: the 2 parts and the whole.",
+  "steps": [
+   "2 bears are in the hoop. 5 are out.",
+   "2 and 5 make 7. There are 7 in all."
+  ],
+  "why": "The 2 parts make the whole.",
+  "say": [
+   "2 are in.",
+   "5 are out.",
+   "In all: 2 and 5 make 7."
+  ],
+  "answer": "In all: 2 and 5 make 7.",
+  "keep": [
+   [
+    {
+     "k": "own",
+     "marks": [
+      [
+       "t",
+       117,
+       122,
+       "1",
+       "r",
+       26
+      ],
+      [
+       "t",
+       183,
+       122,
+       "2",
+       "r",
+       26
+      ],
+      [
+       "t",
+       351,
+       56,
+       "1",
+       "r",
+       26
+      ],
+      [
+       "t",
+       417,
+       56,
+       "2",
+       "r",
+       26
+      ],
+      [
+       "t",
+       351,
+       122,
+       "3",
+       "r",
+       26
+      ],
+      [
+       "t",
+       417,
+       122,
+       "4",
+       "r",
+       26
+      ],
+      [
+       "t",
+       351,
+       188,
+       "5",
+       "r",
+       26
+      ]
+     ],
+     "h": 200
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "in [2]",
+      "out [5]"
+     ]
+    }
+   ],
+   [
+    {
+     "k": "own",
+     "marks": [
+      [
+       "t",
+       117,
+       122,
+       "1",
+       "r",
+       26
+      ],
+      [
+       "t",
+       183,
+       122,
+       "2",
+       "r",
+       26
+      ],
+      [
+       "t",
+       351,
+       56,
+       "3",
+       "r",
+       26
+      ],
+      [
+       "t",
+       417,
+       56,
+       "4",
+       "r",
+       26
+      ],
+      [
+       "t",
+       351,
+       122,
+       "5",
+       "r",
+       26
+      ],
+      [
+       "t",
+       417,
+       122,
+       "6",
+       "r",
+       26
+      ],
+      [
+       "t",
+       351,
+       188,
+       "7",
+       "r",
+       26
+      ]
+     ],
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "2 + 5 = [7]"
+     ]
+    }
+   ]
+  ]
+ }
+}

@@ -24,8 +24,17 @@ def plain(h):
     return re.sub(r'\s+', ' ', html.unescape(re.sub(r'</?[a-z][^>]*>', ' ', re.sub(r'<svg.*?</svg>|<style.*?</style>', ' ', h, flags=re.S)))).strip()
 
 
+def flat(t):
+    """a picture inside a picture (<svg> in <svg>) becomes a <g>, so <svg.*?</svg> takes the whole picture"""
+    n = [0]
+    def one(m):
+        if m[0] == '<svg': n[0] += 1; return '<g data-in="1"' if n[0] > 1 else m[0]
+        n[0] -= 1; return '</g>' if n[0] > 0 else m[0]
+    return re.sub(r'<svg(?=[ >])|</svg>', one, t)
+
+
 def slides(slug):
-    t = open(f'{LES}/{slug}/index.html', encoding='utf-8').read()
+    t = flat(open(f'{LES}/{slug}/index.html', encoding='utf-8').read())
     out = []
     for m in re.finditer(r'<section[^>]*data-sec="(?:We Do|You Do)".*?</section>', t, re.S):
         s = m.group(0)

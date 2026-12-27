@@ -1110,7 +1110,7 @@ def build_html(L, youdo=None, extra=None, wedo=None, exits=None, exit_small=Fals
         for c in cells:
             c = flatten_svgs(c)                             # nested pictures are sized as one drawing
             half, fits = _answers(c, G_, 84)
-            if not FULL.match(c) and (not fits or _needs_full(_num_space(c, G_), G_)):
+            if not L.get('review_half') and not FULL.match(c) and (not fits or _needs_full(_num_space(c, G_), G_)):
                 c = re.sub(r'class="((?:hasgrid )?)cell\b', r'class="\1cell full', c, count=1)
             if FULL.match(c):
                 if pend: out.append(pend); pend = []
@@ -1125,6 +1125,7 @@ def build_html(L, youdo=None, extra=None, wedo=None, exits=None, exit_small=Fals
         items = [('youdo', x) if isinstance(x, int) else tuple(x) for x in extra]
         def xcell(n, kind, i):
             p = L[kind][i]
+            if L.get('review_half'): p = dict(p, wide=False)      # a review sheet that ran past 2 pages: 2 problems in a row
             c = _plain(p, n + 1) if p.get('big') else _cell(p, n + 1, 'youdo', p.get('stars') if kind == 'youdo' and not L.get('review') else None)
             return _tag(c, f'{kind}-{i}')
         rs = rows([xcell(n, k, i) for n, (k, i) in enumerate(items)])
