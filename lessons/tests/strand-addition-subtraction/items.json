@@ -334,16 +334,17 @@
        ],
        "prompt": "Find the whole of the bar model.",
        "form_prompt": "Find the whole of the bar model.",
-       "help": "The parts are 50 and 30. Find the whole.",
+       "help": "The parts are 340 and 275. Find the whole.",
        "kind": "number",
        "choices": [],
-       "answer": "80",
+       "answer": "615",
        "accept": [
-        "80",
-        "eighty"
+        "615",
+        "six hundred fifteen",
+        "six hundred and fifteen"
        ],
-       "read_aloud": "The parts are 50 and 30. Find the whole.",
-       "picture": "A bar split into parts 50 and 30, with ? over the whole bar",
+       "read_aloud": "The parts are 340 and 275. Find the whole.",
+       "picture": "A bar split into parts 340 and 275, with ? over the whole bar",
        "image": "/lessons/tests/strand-addition-subtraction/paper/ADD-G3-A1.png",
        "source_lesson": "g3-solve-addition-and-subtraction-word-problems-within-1000-using-bar-models"
       },
@@ -406,22 +407,23 @@
        "id": "ADD-G4-A1",
        "n": 1,
        "ccss": [
-        "3.NBT.A.2"
+        "4.NBT.B.4"
        ],
-       "prompt": "Add 476 and 358.",
-       "form_prompt": "Add 476 and 358.",
-       "help": "Add 476 and 358. Use the column method. What is the total?",
+       "prompt": "Add 45,786 and 23,547.",
+       "form_prompt": "Add 45,786 and 23,547.",
+       "help": "Add 45,786 and 23,547. Use the column method. What is the total?",
        "kind": "number",
        "choices": [],
-       "answer": "834",
+       "answer": "69333",
        "accept": [
-        "834",
-        "eight hundred thirty-four",
-        "eight hundred thirty four",
-        "eight hundred and thirty-four"
+        "69333",
+        "69,333",
+        "sixty-nine thousand three hundred thirty-three",
+        "sixty nine thousand three hundred thirty three",
+        "sixty-nine thousand three hundred and thirty-three"
        ],
-       "read_aloud": "Add 476 and 358. Use the column method. What is the total?",
-       "picture": "No picture in the lesson: 476 + 358 = □ in big type worked on the squared grid",
+       "read_aloud": "Add 45,786 and 23,547. Use the column method. What is the total?",
+       "picture": "No picture in the lesson: 45,786 + 23,547 = □ in big type worked on the squared grid",
        "image": "/lessons/tests/strand-addition-subtraction/paper/ADD-G4-A1.png",
        "source_lesson": "g4-add-whole-numbers-with-more-than-four-digits"
       },
@@ -483,54 +485,46 @@
        "id": "ADD-G5-A1",
        "n": 1,
        "ccss": [
-        "4.NBT.B.4"
+        "5.NBT.B.7"
        ],
-       "prompt": "Add 3,648 and 2,795.",
-       "form_prompt": "Add 3,648 and 2,795.",
-       "help": "Add 3,648 and 2,795. Use the column method. What is the total?",
+       "prompt": "Add 13.45 and 2.78.",
+       "form_prompt": "Add 13.45 and 2.78.",
+       "help": "Add 13 point 4 5 and 2 point 7 8. Line up the decimal points. What is the total?",
        "kind": "number",
        "choices": [],
-       "answer": "6443",
+       "answer": "16.23",
        "accept": [
-        "6443",
-        "6,443",
-        "6 443",
-        "six thousand four hundred forty-three",
-        "six thousand four hundred forty three",
-        "six thousand four hundred and forty-three"
+        "16.23",
+        "16.230",
+        "sixteen and twenty-three hundredths",
+        "sixteen and twenty three hundredths"
        ],
-       "read_aloud": "Add 3,648 and 2,795. Use the column method. What is the total?",
-       "picture": "No picture in the lesson: 3,648 + 2,795 = □ written across in big type, worked in columns on the squared grid",
+       "read_aloud": "Add 13 point 4 5 and 2 point 7 8. Line up the decimal points. What is the total?",
+       "picture": "No picture: 13.45 + 2.78 = □ written across in big type, worked in columns on the squared grid",
        "image": "/lessons/tests/strand-addition-subtraction/paper/ADD-G5-A1.png",
-       "source_lesson": "g5-add-and-subtract-integers"
+       "source_lesson": "g5-add-and-subtract-decimals"
       },
       {
        "id": "ADD-G5-A2",
        "n": 2,
        "ccss": [
-        "4.NBT.B.4"
+        "5.NBT.B.7"
        ],
-       "prompt": "Find the money left: get QR 14,375 and QR 8,650, spend QR 16,000.",
-       "form_prompt": "Find the money left: get QR 14,375 and QR 8,650, spend QR 16,000.",
-       "help": "A club gets QR 14,375 in May. It gets QR 8,650 in June. Then it spends QR 16,000. How much money is left?",
+       "prompt": "Find the money left: get QR 43.75 and QR 28.50, spend QR 35.50.",
+       "form_prompt": "Find the money left: get QR 43.75 and QR 28.50, spend QR 35.50.",
+       "help": "Huda gets QR 43.75 on Sunday. Huda gets QR 28.50 on Monday. Then Huda spends QR 35.50. How much money is left?",
        "kind": "money",
        "choices": [],
-       "answer": "7025",
+       "answer": "36.75",
        "accept": [
-        "7,025",
-        "7025",
-        "7 025",
-        "QR 7,025",
-        "QR 7025",
-        "7,025 QR",
-        "7025 QR",
-        "seven thousand twenty-five",
-        "seven thousand and twenty-five"
+        "36.75",
+        "QR 36.75",
+        "36.75 QR"
        ],
-       "read_aloud": "A club gets QR 14,375 in May. It gets QR 8,650 in June. Then it spends QR 16,000. How much money is left?",
-       "picture": "No picture in the lesson: the story with an answer frame QR □",
+       "read_aloud": "Huda gets QR 43.75 on Sunday. Huda gets QR 28.50 on Monday. Then Huda spends QR 35.50. How much money is left?",
+       "picture": "No picture: the story with an answer frame QR □",
        "image": "/lessons/tests/strand-addition-subtraction/paper/ADD-G5-A2.png",
-       "source_lesson": "g5-add-and-subtract-integers"
+       "source_lesson": "g5-add-and-subtract-decimals"
       },
       {
        "id": "ADD-G5-A3",
@@ -865,16 +859,17 @@
        ],
        "prompt": "Find the whole of the bar model.",
        "form_prompt": "Find the whole of the bar model.",
-       "help": "The parts are 40 and 50. Find the whole.",
+       "help": "The parts are 425 and 386. Find the whole.",
        "kind": "number",
        "choices": [],
-       "answer": "90",
+       "answer": "811",
        "accept": [
-        "90",
-        "ninety"
+        "811",
+        "eight hundred eleven",
+        "eight hundred and eleven"
        ],
-       "read_aloud": "The parts are 40 and 50. Find the whole.",
-       "picture": "A bar split into parts 40 and 50, with ? over the whole bar",
+       "read_aloud": "The parts are 425 and 386. Find the whole.",
+       "picture": "A bar split into parts 425 and 386, with ? over the whole bar",
        "image": "/lessons/tests/strand-addition-subtraction/paper/ADD-G3-B1.png",
        "source_lesson": "g3-solve-addition-and-subtraction-word-problems-within-1000-using-bar-models"
       },
@@ -937,22 +932,23 @@
        "id": "ADD-G4-B1",
        "n": 1,
        "ccss": [
-        "3.NBT.A.2"
+        "4.NBT.B.4"
        ],
-       "prompt": "Add 587 and 265.",
-       "form_prompt": "Add 587 and 265.",
-       "help": "Add 587 and 265. Use the column method. What is the total?",
+       "prompt": "Add 56,478 and 27,365.",
+       "form_prompt": "Add 56,478 and 27,365.",
+       "help": "Add 56,478 and 27,365. Use the column method. What is the total?",
        "kind": "number",
        "choices": [],
-       "answer": "852",
+       "answer": "83843",
        "accept": [
-        "852",
-        "eight hundred fifty-two",
-        "eight hundred fifty two",
-        "eight hundred and fifty-two"
+        "83843",
+        "83,843",
+        "eighty-three thousand eight hundred forty-three",
+        "eighty three thousand eight hundred forty three",
+        "eighty-three thousand eight hundred and forty-three"
        ],
-       "read_aloud": "Add 587 and 265. Use the column method. What is the total?",
-       "picture": "No picture in the lesson: 587 + 265 = □ in big type worked on the squared grid",
+       "read_aloud": "Add 56,478 and 27,365. Use the column method. What is the total?",
+       "picture": "No picture in the lesson: 56,478 + 27,365 = □ in big type worked on the squared grid",
        "image": "/lessons/tests/strand-addition-subtraction/paper/ADD-G4-B1.png",
        "source_lesson": "g4-add-whole-numbers-with-more-than-four-digits"
       },
@@ -1014,53 +1010,46 @@
        "id": "ADD-G5-B1",
        "n": 1,
        "ccss": [
-        "4.NBT.B.4"
+        "5.NBT.B.7"
        ],
-       "prompt": "Add 5,476 and 1,858.",
-       "form_prompt": "Add 5,476 and 1,858.",
-       "help": "Add 5,476 and 1,858. Use the column method. What is the total?",
+       "prompt": "Add 24.56 and 3.87.",
+       "form_prompt": "Add 24.56 and 3.87.",
+       "help": "Add 24 point 5 6 and 3 point 8 7. Line up the decimal points. What is the total?",
        "kind": "number",
        "choices": [],
-       "answer": "7334",
+       "answer": "28.43",
        "accept": [
-        "7334",
-        "7,334",
-        "7 334",
-        "seven thousand three hundred thirty-four",
-        "seven thousand three hundred thirty four",
-        "seven thousand three hundred and thirty-four"
+        "28.43",
+        "28.430",
+        "twenty-eight and forty-three hundredths",
+        "twenty eight and forty three hundredths"
        ],
-       "read_aloud": "Add 5,476 and 1,858. Use the column method. What is the total?",
-       "picture": "No picture in the lesson: 5,476 + 1,858 = □ written across in big type, worked in columns on the squared grid",
+       "read_aloud": "Add 24 point 5 6 and 3 point 8 7. Line up the decimal points. What is the total?",
+       "picture": "No picture: 24.56 + 3.87 = □ written across in big type, worked in columns on the squared grid",
        "image": "/lessons/tests/strand-addition-subtraction/paper/ADD-G5-B1.png",
-       "source_lesson": "g5-add-and-subtract-integers"
+       "source_lesson": "g5-add-and-subtract-decimals"
       },
       {
        "id": "ADD-G5-B2",
        "n": 2,
        "ccss": [
-        "4.NBT.B.4"
+        "5.NBT.B.7"
        ],
-       "prompt": "Find the money left: get QR 11,860 and QR 9,540, spend QR 13,500.",
-       "form_prompt": "Find the money left: get QR 11,860 and QR 9,540, spend QR 13,500.",
-       "help": "A shop gets QR 11,860 in May. It gets QR 9,540 in June. Then it spends QR 13,500. How much money is left?",
+       "prompt": "Find the money left: get QR 52.25 and QR 19.50, spend QR 40.50.",
+       "form_prompt": "Find the money left: get QR 52.25 and QR 19.50, spend QR 40.50.",
+       "help": "Huda gets QR 52.25 on Sunday. Huda gets QR 19.50 on Monday. Then Huda spends QR 40.50. How much money is left?",
        "kind": "money",
        "choices": [],
-       "answer": "7900",
+       "answer": "31.25",
        "accept": [
-        "7,900",
-        "7900",
-        "7 900",
-        "QR 7,900",
-        "QR 7900",
-        "7,900 QR",
-        "7900 QR",
-        "seven thousand nine hundred"
+        "31.25",
+        "QR 31.25",
+        "31.25 QR"
        ],
-       "read_aloud": "A shop gets QR 11,860 in May. It gets QR 9,540 in June. Then it spends QR 13,500. How much money is left?",
-       "picture": "No picture in the lesson: the story with an answer frame QR □",
+       "read_aloud": "Huda gets QR 52.25 on Sunday. Huda gets QR 19.50 on Monday. Then Huda spends QR 40.50. How much money is left?",
+       "picture": "No picture: the story with an answer frame QR □",
        "image": "/lessons/tests/strand-addition-subtraction/paper/ADD-G5-B2.png",
-       "source_lesson": "g5-add-and-subtract-integers"
+       "source_lesson": "g5-add-and-subtract-decimals"
       },
       {
        "id": "ADD-G5-B3",

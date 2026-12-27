@@ -183,7 +183,7 @@
    "Check every jump.",
    "The rule is subtract 4."
   ],
-  "answer": "Rule: subtract 4. The next 2 terms are 19 and 15."
+  "answer": "Rule: subtract 4. The next 2 terms are 19 and 15.", "show": true
  },
  "ido-2": {
   "asks": {"n": 4, "3": "What is 2 times 3? What comes next?"},
