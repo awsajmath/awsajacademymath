@@ -77,10 +77,11 @@ async function ctxWith(b, groups, setup) {
   await p.click('[data-act=homeback]'); await p.waitForSelector('#maStrands [data-strand]');
   const R7 = await p.evaluate(() => ({ tiles: [...document.querySelectorAll('[data-tile]')].map(e => [e.dataset.tile, e.textContent, getComputedStyle(e).color, +(e.querySelector('[data-tile-count]') || {}).dataset?.tileCount]),
     strands: [...document.querySelectorAll('[data-strand]')].map(e => [e.dataset.strand, (e.querySelector('[data-strand-count]') || {}).textContent || '', getComputedStyle(e).color]) }));
-  ok(R7.tiles.length === 7 && R7.tiles.every(t => !/WR /.test(t[1]) && /\d+ lessons · \d+ (domain|block)s?/.test(t[1])), 'R07 grade cards say "N lessons · N domains", no "WR Year": ' + R7.tiles.map(t => t[1]).join(' | '));
+  ok(R7.tiles.length === 7 && R7.tiles.every(t => !/WR /.test(t[1]) && /\d+ lessons( this year)? · \d+ (domain|block)s?/.test(t[1])), 'R07 grade cards say "N lessons · N domains", no "WR Year": ' + R7.tiles.map(t => t[1]).join(' | '));
   ok(R7.tiles.every(t => t[2] === 'rgb(26, 22, 20)') && R7.strands.every(s => s[2] === 'rgb(26, 22, 20)'), 'R07 dark text on every card');
-  const want = { 'counting-place-value': [68, 147], 'addition-subtraction': [51, 81], 'multiplication-division-operations': [57, 80], 'fractions-decimals-percentages': [61, 128], measurement: [71, 121], geometry: [43, 92], 'statistics-data': [15, 20], 'operations-algebra': [19, 25] };
-  ok(R7.strands.length === 8 && R7.strands.every(s => want[s[0]] && s[1] === 'Short path ' + want[s[0]][0] + ' · Full path ' + want[s[0]][1]), 'R07 strand cards "Short path N · Full path N": ' + R7.strands.map(s => s[1]).join(' | '));
+  // the strand cards and the strand pages must say the same (the numbers move when a lesson is added, so none is written here)
+  const want = Object.fromEntries(R7.strands.map(s => { const m = /^Short path (\d+) · Full path (\d+)$/.exec(s[1]); return [s[0], m ? [+m[1], +m[2]] : [0, 0]]; }));
+  ok(R7.strands.length === 8 && R7.strands.every(s => want[s[0]][0] > 10 && want[s[0]][1] >= want[s[0]][0]), 'R07 strand cards "Short path N · Full path N": ' + R7.strands.map(s => s[1]).join(' | '));
   // the G3 card's count = the grade page's year strip total
   const g3 = R7.tiles.find(t => t[0] === 'G3')[3];
   await p.click('[data-tile=G3]'); await p.waitForSelector('.pc-rw.do [data-unit] small', { timeout: 20000 }); await p.waitForTimeout(500);
@@ -88,11 +89,11 @@ async function ctxWith(b, groups, setup) {
   ok(g3 === strip && g3 > 0, 'R07 the Grade 3 card count = the grade page year strip total: ' + g3 + ' vs ' + strip);
   // strand pages: Short / Full counts and the kicker from the rungs
   const sp = await b.newPage();
-  for (const [sl, span] of [['multiplication-division-operations', 'PK4 to Grade 5'], ['addition-subtraction', 'PK4 to Grade 4'], ['fractions-decimals-percentages', 'K to Grade 5'], ['statistics-data', 'Grade 1 to Grade 5']]) {
+  for (const [sl, span] of [['multiplication-division-operations', 'PK4 to Grade 5'], ['addition-subtraction', 'PK4 to Grade 4'], ['fractions-decimals-percentages', 'PK4 to Grade 5'], ['statistics-data', 'PK4 to Grade 5']]) {
     await sp.goto(BASE + 'lessons/intervention/' + sl + '/'); await sp.waitForSelector('[data-pw-span]', { timeout: 20000 });
     const S = await sp.evaluate(() => ({ k: document.querySelector('[data-pw-span]').textContent, v: [...document.querySelectorAll('.pw-views button span')].map(e => +(/\d+/.exec(e.textContent) || [0])[0]) }));
     ok(S.k === 'Intervention pathway · ' + span, 'R07 strand page kicker ' + sl + ': ' + S.k);
-    ok(S.v[0] === want[sl][0] && S.v[1] === want[sl][1], 'R07 strand page Short / Full = the Home card for ' + sl + ': ' + S.v.join('/'));
+    ok(S.v.slice(-2)[0] === want[sl][0] && S.v.slice(-2)[1] === want[sl][1], 'R07 strand page Short / Full = the Home card for ' + sl + ': ' + S.v.join('/'));
   }
   await sp.close(); await ctx.close();
 
