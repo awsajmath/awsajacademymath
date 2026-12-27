@@ -13,6 +13,8 @@ const PORT = +(process.argv[2] || 8977), B = `http://localhost:${PORT}`;
 let fails = 0, passes = 0;
 const ok = (c, m) => { if (c) passes++; else { fails++; console.log('  FAIL', m); } };
 const Q = '?layout=aplus&bar=simple';
+// the Unit button of the bottom bar opens the timeline
+const openUnit = async p => { if (await p.evaluate(() => { const e = document.getElementById('lyUnitPop'); return !!e && e.hidden; })) { await p.click('[aria-controls=lyUnitPop], #lyUnit, .ly-unit'); await p.waitForTimeout(500); } };
 const ready = p => p.waitForFunction(() => window.AwsajSeq && window.AwsajSeq.ready, null, { timeout: 30000 });
 const G = JSON.parse(fs.readFileSync(path.join(ROOT, 'home/sequence.json'), 'utf8'));
 const I = JSON.parse(fs.readFileSync(path.join(ROOT, 'home/sequence-intervention.json'), 'utf8'));
@@ -40,14 +42,13 @@ const geom = (p, sel) => p.evaluate(s => { const e = document.querySelector(s); 
     const p = await ctx.newPage(); p.on('pageerror', e => errs.push(e.message)); await p.setViewportSize({ width: w, height: h });
     await p.goto(`${B}/lessons/g2-turns-and-angles/index.html${Q}&pw=grade`); await ready(p); await p.waitForTimeout(1800);
     const tag = `${w}x${h}`;
-    // ---- the row: at the very bottom, under the tool bar, centred; this lesson at the centre
-    const row = await geom(p, '#seqbar'), vp = await geom(p, '#seqbar .sq-vp'), cur = await geom(p, '#seqbar .sq-i[aria-current]');
-    const pv = await geom(p, '#seqbar .sq-nav.pv'), nx = await geom(p, '#seqbar .sq-nav.nx'), sb = await geom(p, '#sbar'), wrap = await geom(p, '#wrap');
-    ok(row && row.d === 'flex' && Math.abs(row.b - h) < 1 && row.h <= 48 && row.w === w, `${tag}: a thin row at the very bottom ${JSON.stringify(row)}`);
-    ok(sb && Math.abs(sb.b - row.t) <= 1, `${tag}: the tool bar sits right on top of the row ${JSON.stringify(sb)}`);
-    ok(wrap && wrap.b <= row.t + 1, `${tag}: the slide area ends above the row (layout C: the tool bar is the side panel's foot, beside it) ${JSON.stringify(wrap)}`);
-    ok(vp && Math.abs(vp.cx - w / 2) <= 2, `${tag}: the strip is centred (${vp && vp.cx})`);
-    ok(cur && Math.abs(cur.cx - w / 2) <= 3, `${tag}: this lesson is at the centre (${cur && cur.cx})`);
+    // ---- in the lesson screen teachers see, the row is in the Unit pop-up: the Unit button in the bottom bar opens it
+    ok(!(await geom(p, '#seqbar')) || (await geom(p, '#seqbar')).h === 0, `${tag}: the row is put away until Unit is tapped`);
+    await openUnit(p);
+    const pop = await geom(p, '#lyUnitPop'), row = await geom(p, '#seqbar'), vp = await geom(p, '#seqbar .sq-vp'), cur = await geom(p, '#seqbar .sq-i[aria-current]');
+    const pv = await geom(p, '#seqbar .sq-nav.pv'), nx = await geom(p, '#seqbar .sq-nav.nx');
+    ok(pop && pop.l >= 0 && pop.r <= w && pop.b <= h && row && row.d === 'flex' && row.h >= 40 && row.l >= pop.l - 1 && row.r <= pop.r + 1, `${tag}: Unit opens the row, all of it on the screen ${JSON.stringify([pop, row])}`);
+    ok(cur && vp && Math.abs(cur.cx - vp.cx) <= 3, `${tag}: this lesson is at the centre of the row (${cur && cur.cx} / ${vp && vp.cx})`);
     ok(pv && nx && vp.l - pv.r >= 0 && vp.l - pv.r <= 12 && nx.l - vp.r >= 0 && nx.l - vp.r <= 12, `${tag}: ‹ and › right beside the strip`);
     const kinds = await p.evaluate(() => ['s', 'pre', 'post', 'x', 'l'].map(k => document.querySelectorAll(`#seqbar .sq-i[data-k="${k}"]`).length));
     ok(kinds.every(n => n > 0), `${tag}: lessons and all the assessments are there (strand, pre, post, CCSS) ${kinds}`);
@@ -82,7 +83,7 @@ const geom = (p, sel) => p.evaluate(s => { const e = document.querySelector(s); 
     ok(await p.evaluate(() => /make-3d-shapes/.test(location.pathname) && AwsajSeq.seq().kind === 'grade' && document.querySelector('#seqbar [aria-current]') !== null), 'the next lesson has the timeline, still the grade level pathway, centred on it');
     // a click on a dot goes there
     const dot = await p.evaluate(() => { const c = +document.querySelector('#seqbar [aria-current]').dataset.j; return `#seqbar .sq-i[data-j="${c - 1}"]`; });
-    await Promise.all([p.waitForURL(/turns-and-angles/, { timeout: 15000 }), p.click(dot)]);
+    await openUnit(p); await Promise.all([p.waitForURL(/turns-and-angles/, { timeout: 15000 }), p.click(dot)]);
     ok(new URL(p.url()).pathname.includes('turns-and-angles'), 'a click on a dot goes to that lesson');
     await p.close();
   }
@@ -91,7 +92,7 @@ const geom = (p, sel) => p.evaluate(s => { const e = document.querySelector(s); 
   let p = await page(`lessons/g2-draw-polygons/index.html${Q}&pw=grade`);
   const n = await p.evaluate(() => { const q = AwsajSeq.seq(), j = AwsajSeq.next(); return { k: q.items[j].it.k, h: AwsajSeq.href(j) }; });
   ok(n.k === 'post' && /lessons\/paper\/\?pdf=lessons\/tests\/g2-shape\/standard-post\.pdf/.test(n.h), 'the last lesson of a unit: › is the unit post-assessment (STOP) ' + JSON.stringify(n));
-  await Promise.all([p.waitForURL(/lessons\/paper\//, { timeout: 15000 }), p.click('#seqbar .sq-nav.nx')]); await ready(p); await p.waitForTimeout(1500);
+  await openUnit(p); await Promise.all([p.waitForURL(/lessons\/paper\//, { timeout: 15000 }), p.click('#seqbar .sq-nav.nx')]); await ready(p); await p.waitForTimeout(1500);
   let s = await p.evaluate(() => { const c = document.querySelector('#seqbar [aria-current]'); return { k: c && c.dataset.k, cx: c && c.getBoundingClientRect().left + c.getBoundingClientRect().width / 2 }; });
   ok(s.k === 'post' && Math.abs(s.cx - 683) <= 3, 'the post-assessment in the paper player: the timeline is centred on its diamond ' + JSON.stringify(s));
   ok(await p.evaluate(() => { const q = AwsajSeq.seq(), j = AwsajSeq.next(), pj = AwsajSeq.prev(); return j > q.cur && q.items[pj].it.k === 'l'; }), 'from the post-assessment, › goes on past the unit and ‹ back to its last lesson');

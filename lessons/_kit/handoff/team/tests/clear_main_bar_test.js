@@ -78,6 +78,8 @@ const point = async p => { for (let k = 0; k < 3 && (await tool(p)) !== 'point';
   for (const lay of ['aplus', 'classic']) {
     const T = `Clear on a slide (${lay})`;
     const p = await open(b, LES + '#slide=11', lay);
+    // the first We Do or later with two answer boxes (problems move when a lesson is changed)
+    await p.evaluate(() => { const i = AwsajPlayer.slides.findIndex(x => x.dataset.sec !== 'Learn' && x.querySelectorAll('.sbox').length > 1); if (i >= 0) AwsajPlayer.nav.go(i, -1); }); await wait(700);
     const S = '#stage section.on';
     const box = await mid(p, S + ' .sbox');
     ok(!!box, `${T}: an answer box on the slide`);
