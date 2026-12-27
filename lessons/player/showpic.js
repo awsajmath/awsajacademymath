@@ -112,11 +112,83 @@
     (d.p || []).forEach(i => ch[i] && ch[i].classList.add('mg-pick')); (d.x || []).forEach(i => ch[i] && ch[i].classList.add('mg-out'));
     return true;
   }
+  // a Check or Warm-up problem has no marks made ahead: its answer gets a red ring when it names exactly one of the choices on
+  // the problem (a choice box, "5 or 10?", picture A, "the middle cup"). Not certain: no ring, and false. clear() takes it away
+  const low = t => String(t || '').toLowerCase().replace(/[’‘`]/g, "'").replace(/−/g, '-').replace(/\s+/g, ' ').trim(), esc = t => t.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+  const POS = { left: 'l', right: 'r', middle: 'm', center: 'm', top: 't', bottom: 'b', first: 0, '1st': 0, second: 1, '2nd': 1, third: 2, '3rd': 2, fourth: 3, '4th': 3, last: 'z' };
+  function ringOne(p, ans) {
+    if (p.querySelector('.ringa, .ringb, .mgr, .mgq, .mg-pick, .mg-one, g[data-mg="pic"]')) return false;
+    const all = low(ans).replace(/^[= ]+/, ''), core = all.replace(/\([^)]*\)/g, ' ').replace(/^\s*[a-e]\)\s*/, '').replace(/^(?:picture|the|an?)\s+(?=\S)/, '').replace(/[.\s]+$/, '').trim(); if (!core) return false;
+    const ch = choices(p).filter(e => low(e.textContent).replace(/^\(?[a-e]\)\s*/, '') === core);
+    if (choices(p).length) { if (ch.length === 1 && choices(p).length > 1) ch[0].classList.add('mg-pick'); return ch.length === 1 && choices(p).length > 1; }
+    if (/^[<>=]$/.test(core) && p.querySelector('.sbox, .jbox')) return false;      // the sign is written in its box
+    // "A or B?" and Pre-K: the picture, not its name in the question
+    return /^[a-f]$/.test(core) || /^pk/.test(slug || '') ? ringPic(p, all, core) || ringWord(p, core) : ringWord(p, core) || ringPic(p, all, core);
+  }
+  // "Is 7 odd or even?": the answer in just one of the choices beside "or"
+  function ringWord(p, core) {
+    const at = []; let t = '', f = null; const put = (s, n, i) => { for (let k = 0; k < s.length; k++) { t += s[k]; at.push([n, i + k]); } };
+    const w = document.createTreeWalker(p, NodeFilter.SHOW_TEXT);
+    for (let n = w.nextNode(); n; n = w.nextNode()) { const e = n.parentElement; if (e.closest(UI + ', svg, style, script, template, .aval, .ylist .a, .jbox, .sbox, .mg-blank') || !e.offsetParent) { if (n.data.trim() && !/[/ ]$/.test(t)) put(' ', n, 0); continue; }
+      const q = e.closest('.sfrac'); if (q && q === f && n.data.trim()) put('/', n, 0); else if (t && !/\s$/.test(t) && (q !== f || e.closest('div') !== at[at.length - 1][0].parentElement.closest('div'))) put(' ', n, 0); f = q || null; if (!q || n.data.trim()) put(n.data, n, 0); }
+    const T = t.toLowerCase().replace(/[’‘`]/g, "'").replace(/[−]/g, '-').replace(/\s/g, ' '), hits = [];
+    const re = new RegExp('(?<![\\w/-]|\\d[.,])' + esc(core).replace(/ /g, ' +') + '(?![\\w/-]|[.,]\\d)', 'g');
+    for (const m of T.matchAll(/(?:^|[?:!]|\.(?=\s))((?:[^?:!.]|\.(?=\d)|:(?=\d))*?\S) +or +((?:[^?!.]|\.(?=\d))+)/g)) {
+      const b = m.index + m[0].length - m[2].length, a = m.index + m[0].indexOf(m[1]), O = []; let i = a;
+      m[1].split(/,(?!\d{3})/).forEach(s => { O.push([i, s]); i += s.length + 1; }); O.push([b, m[2]]);
+      const num = /^[\d., /-]+$/.test(core), last = O.length - 1;
+      O.forEach(([i, s], k) => { const h = [...s.matchAll(re)].filter(x => { const pre = s.slice(0, x.index).trim(), post = s.slice(x.index + x[0].length).trim(); return !num || (k === last ? !post && /^(?:to|the|by|at)?$/.test(pre) : !post); }); if (h.length === 1) hits.push([i + h[0].index, h[0][0].length]); else if (h.length) hits.push(0, 0); });
+    }
+    if (hits.length !== 1) return false;
+    const [i, n] = hits[0], r = document.createRange(), a = at[i], z = at[i + n - 1], fr = q => q[0].parentElement.closest('.sfrac');
+    if (fr(a)) r.setStartBefore(fr(a)); else r.setStart(a[0], a[1]); if (fr(z)) r.setEndAfter(fr(z)); else r.setEnd(z[0], z[1] + 1);
+    const s = document.createElement('span'); s.className = 'mg-one'; try { r.surroundContents(s); } catch (e) { return false; }
+    if (!s.firstElementChild) s.classList.add('mg-tok');      // plain words: a ring like the others (magic.js)
+    // words too long for one line of a narrow card break as they did before
+    const w0 = s.getBoundingClientRect(), pr = p.getBoundingClientRect(); if (w0.right > pr.right - 4 || w0.left < pr.left + 4) s.style.whiteSpace = 'normal';
+    // a comma or "?" after it gets a little room, when the line stays one line
+    const box = s.closest('div') || p, h = box.offsetHeight; if (/^[,.?!:;]/.test((s.nextSibling || {}).data || '')) { s.style.marginRight = '.16em'; if (box.offsetHeight !== h) s.style.marginRight = ''; }
+    return true;
+  }
+  // the picture's choice: its letter (A), its number or word, or its place ("the triangle (in the middle)")
+  function ringPic(p, all, core) {
+    const V = pics(p), v = V[0], ask = low([...p.querySelectorAll('.ctxt, .wtxt, .yq')].map(e => e.textContent).join(' ')); if (V.length !== 1 || !v.getScreenCTM()) return false;
+    const I = v.getScreenCTM().inverse(), box = e => { const r = e.getBoundingClientRect(), X = [r.left, r.right].map(x => I.a * x + I.e), Y = [r.top, r.bottom].map(y => I.d * y + I.f); return { e, x: X[0], y: Y[0], r: X[1], b: Y[1] }; };
+    const D = [...v.querySelectorAll(DRAWN)].filter(e => !e.closest('defs, clipPath, [data-mg]') && getComputedStyle(e).visibility !== 'hidden').map(box).filter(q => q.r - q.x + q.b - q.y > 1);
+    const S = D.reduce((s, q) => [Math.min(s[0], q.x), Math.min(s[1], q.y), Math.max(s[2], q.r), Math.max(s[3], q.b)], [1e9, 1e9, -1e9, -1e9]), W = S[2] - S[0], H = S[3] - S[1];
+    const T = D.filter(q => q.e.tagName === 'text' && q.e.textContent.trim()).map(q => Object.assign(q, { t: q.e.textContent.trim() })), row = Q => Q.length > 1 && Q.every(q => Math.abs(q.b - Q[0].b) < (q.b - q.y) * .4);
+    const mid = q => [(q.x + q.r) / 2, (q.y + q.b) / 2], has = (o, q) => { const [x, y] = mid(q); return x > o.x && x < o.r && y > o.y && y < o.b; };
+    const words = [...new Set(all.match(/\b(?:left|right|middle|center|top|bottom|first|second|third|fourth|last|1st|2nd|3rd|4th)\b/g) || [])].map(x => POS[x]), at = words.length === 1 && !/^\d+(?!\d|st|nd|rd|th)|\band\b/.test(core) && /circle|which/.test(ask) && !/^(?:color|draw|trace)\b/.test(ask) ? words[0] : null;
+    const long = (q, down) => down ? q.b - q.y : q.r - q.x;
+    const pick = (Q, down) => { const n = Q.length, z = Q.map(q => long(q, down)); if (Math.min(...z) < Math.max(...z) * .12) return null;      // a thin part is a line between a sample and its choices
+      const i = at === 'l' || at === 't' ? 0 : at === 'r' || at === 'b' || at === 'z' ? n - 1 : at === 'm' ? (n % 2 ? (n - 1) / 2 : -1) : at; if (n < 2 || i == null || i < 0 || i >= n || (/[lr]/.test(at) && down) || (/[tb]/.test(at) && !down)) return null; return Q[i]; };
+    // the parts that stand apart from each other, side by side or one under the other
+    const parts = down => { const [a, z] = down ? ['y', 'b'] : ['x', 'r'], o = []; D.filter(q => !(q.r - q.x > W * .9 && q.b - q.y > H * .9)).sort((q, s) => q[a] - s[a]).forEach(q => { const l = o[o.length - 1]; if (l && q[a] < l[z] + (down ? H : W) * .012) { l.x = Math.min(l.x, q.x); l.y = Math.min(l.y, q.y); l.r = Math.max(l.r, q.r); l.b = Math.max(l.b, q.b); } else o.push({ x: q.x, y: q.y, r: q.r, b: q.b }); }); return o; };
+    const L = T.filter(q => /^[A-F]$/.test(q.t)).sort((q, s) => q.x - s.x), names = new Set(L.map(q => q.t)), letter = /^[a-f]$/.test(core) && core.toUpperCase();
+    let q = null;
+    if (L.length > 1 && names.size === L.length) {
+      const l = letter ? L.find(x => x.t === letter) : at != null && row(L) ? pick(L, false) : null; if (!l) return false;
+      const cards = D.filter(o => o.e.tagName === 'rect' && has(o, l) && L.filter(x => has(o, x)).length === 1).sort((o, s) => (s.r - s.x) - (o.r - o.x)), G = [parts(false), parts(true)].find(P => P.length === L.length && P.every(o => L.filter(x => has(o, x)).length === 1));
+      // a small letter in front of its card: the ring goes round both
+      const next = x => D.filter(o => o.e.tagName === 'rect' && o.x > x.r - 2 && o.x - x.r < (x.b - x.y) * 2.2 && mid(x)[1] > o.y && mid(x)[1] < o.b && D.some(i => i !== o && has(o, i))).sort((o, s) => o.x - s.x)[0], F = L.map(next);
+      const f = F.every(Boolean) && new Set(F).size === L.length && F[L.indexOf(l)];
+      q = cards[0] || f && { x: Math.min(...D.filter(o => o === l || o.e.tagName === 'circle' && has(o, l)).map(o => o.x)), y: f.y, r: f.r, b: f.b } || (G && G.find(o => has(o, l))) || l;
+    } else if (!letter) {
+      const same = T.filter(x => low(x.t) === core), num = /^\d+$/.test(core), N = num ? T.filter(x => /^\d+$/.test(x.t)) : T;
+      if (same.length === 1 && /circle|which/.test(ask) && (num ? /\bcircle\b/.test(ask) && row(N) : /[a-z]{3}/.test(core) && row(N))) { const c = D.filter(o => /^(rect|circle)$/.test(o.e.tagName) && has(o, same[0]) && N.filter(x => has(o, x)).length === 1).sort((o, s) => (s.r - s.x) - (o.r - o.x)); q = c[0] || same[0]; }
+      else if (at != null && !T.some(x => x.t === '?')) { const X = parts(false), Y = parts(true); q = X.length > 1 && Y.length > 1 ? null : pick(X, false) || pick(Y, true); }
+    }
+    if (!q) return false;
+    const k = 1 / (v.getScreenCTM().a * 1600 / (p.closest('section').getBoundingClientRect().width || 1600)), g = 9 * k, d = document.createElementNS(NS, 'g');
+    d.setAttribute('data-mg', 'pic'); d.setAttribute('pointer-events', 'none'); d.innerHTML = svgOf([['ring', q.x - g, q.y - g, q.r - q.x + 2 * g, q.b - q.y + 2 * g, 'r']], 1.3 * k);
+    v.setAttribute('data-mg-over', JSON.stringify([v.getAttribute('style'), v.getAttribute('viewBox')])); v.style.overflow = 'visible'; v.appendChild(d); return true;
+  }
   function clear(root) {
+    root.querySelectorAll('.mg-one').forEach(e => { const b = e.parentNode; e.replaceWith(...e.childNodes); b.normalize(); });
     root.querySelectorAll('.mg-hid').forEach(e => e.classList.remove('mg-hid'));
     root.querySelectorAll('g[data-mg="pic"], .mg-word').forEach(g => g.remove());
     root.querySelectorAll('svg[data-mg-over]').forEach(v => { const [st, vb] = JSON.parse(v.getAttribute('data-mg-over')); [['style', st], ['viewBox', vb]].forEach(([k, x]) => x == null ? v.removeAttribute(k) : v.setAttribute(k, x)); v.removeAttribute('data-mg-over'); });
     root.querySelectorAll('.mg-out').forEach(x => x.classList.remove('mg-out'));
   }
-  window.AwsajShowPic = { DRAWN, draw, clear, hash, pics, choices, svgOf, ready, data: () => DATA };
+  window.AwsajShowPic = { DRAWN, draw, ringOne, clear, hash, pics, choices, svgOf, ready, data: () => DATA };
 })();
