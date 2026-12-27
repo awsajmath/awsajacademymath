@@ -174,15 +174,6 @@
   },
   {
    "n": 20,
-   "say": "Pick 2 colors. Take turns with them.",
-   "ask": "Which color comes next?",
-   "look_for": {
-    "right": "Both are striped, but the colors are different. Any colors work if the colors take turns.",
-    "mistake": "Colors the stripes with no pattern."
-   }
-  },
-  {
-   "n": 21,
    "say": "Look at the T-shirts.",
    "ask": "Which one has stripes?",
    "look_for": {
@@ -191,12 +182,21 @@
    }
   },
   {
-   "n": 22,
+   "n": 21,
    "say": "Look for the stars.",
    "ask": "Which one has stars?",
    "look_for": {
     "right": "The star pattern",
     "mistake": "Circles the pattern with no stars."
+   }
+  },
+  {
+   "n": 22,
+   "say": "Finish the stripes.",
+   "ask": "What color comes next?",
+   "look_for": {
+    "right": "The 4 dashed stripes colored in red",
+    "mistake": "Colors the white spaces too."
    }
   },
   {
@@ -219,11 +219,11 @@
   },
   {
    "n": 25,
-   "say": "Finish the stripes.",
-   "ask": "What color comes next?",
+   "say": "Pick 2 colors. Take turns with them.",
+   "ask": "Which color comes next?",
    "look_for": {
-    "right": "The 4 dashed stripes colored in red",
-    "mistake": "Colors the white spaces too."
+    "right": "Both are striped, but the colors are different. Any colors work if the colors take turns.",
+    "mistake": "Colors the stripes with no pattern."
    }
   }
  ]

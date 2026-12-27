@@ -183,15 +183,6 @@
   },
   {
    "n": 21,
-   "say": "Both numbers are 1 less on the right side.",
-   "ask": "Is the gap different?",
-   "look_for": {
-    "right": "True: both are 1 less, so the difference is the same, 4,654.",
-    "mistake": "Circles False because the numbers look different."
-   }
-  },
-  {
-   "n": 22,
    "say": "Count on from 1,894 to 1,902.",
    "ask": "How far is 1,894 from 1,900?",
    "look_for": {
@@ -200,12 +191,21 @@
    }
   },
   {
-   "n": 23,
+   "n": 22,
    "say": "Subtract 2,000, then add 1 back.",
    "ask": "Did we take away too many or too few?",
    "look_for": {
     "right": "27, then 28",
     "mistake": "Writes 26: subtracts 1 at the end."
+   }
+  },
+  {
+   "n": 23,
+   "say": "Both numbers are 1 less on the right side.",
+   "ask": "Is the gap different?",
+   "look_for": {
+    "right": "True: both are 1 less, so the difference is the same, 4,654.",
+    "mistake": "Circles False because the numbers look different."
    }
   },
   {

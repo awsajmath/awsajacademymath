@@ -210,42 +210,6 @@
   },
   {
    "n": 24,
-   "say": "The rod is 10.",
-   "ask": "What is 10 + 5?",
-   "look_for": {
-    "right": "10 + 5 = 15",
-    "mistake": "Counts the rod as 1 and writes 6."
-   }
-  },
-  {
-   "n": 25,
-   "say": "There is more than 1 answer.",
-   "ask": "Is 41 the same as 14?",
-   "look_for": {
-    "right": "1 ten and 4 ones, fourteen, 10 + 4",
-    "mistake": "Circles 41 too: swaps the tens and the ones."
-   }
-  },
-  {
-   "n": 26,
-   "say": "A full ten frame is 10.",
-   "ask": "What is 10 + 2?",
-   "look_for": {
-    "right": "12",
-    "mistake": "Writes 3, counting the frame as 1."
-   }
-  },
-  {
-   "n": 27,
-   "say": "A rod is worth 10.",
-   "ask": "What is 10 + 10?",
-   "look_for": {
-    "right": "False. Each rod is 1 ten. 2 tens is 20.",
-    "mistake": "Agrees with Lulwa that it is 2."
-   }
-  },
-  {
-   "n": 28,
    "say": "Write the ten first.",
    "ask": "What is fifteen in numerals?",
    "look_for": {
@@ -254,7 +218,7 @@
    }
   },
   {
-   "n": 29,
+   "n": 25,
    "say": "Add the ones first, then write the tens.",
    "ask": "What is 1 ten and 6 ones?",
    "look_for": {
@@ -263,16 +227,7 @@
    }
   },
   {
-   "n": 30,
-   "say": "Count the bundle of 10, then count on the other straws.",
-   "ask": "Is ten three a number name?",
-   "look_for": {
-    "right": "False. 1 ten and 3 ones is thirteen: 13.",
-    "mistake": "Agrees with Maha that it is ten three."
-   }
-  },
-  {
-   "n": 31,
+   "n": 26,
    "say": "Top row is 10, then count the bottom row.",
    "ask": "What is 10 + 8?",
    "look_for": {
@@ -281,7 +236,7 @@
    }
   },
   {
-   "n": 32,
+   "n": 27,
    "say": "Touch the rod for 10, then count on the cubes.",
    "ask": "What is 10 + 9?",
    "look_for": {
@@ -290,12 +245,57 @@
    }
   },
   {
-   "n": 33,
+   "n": 28,
+   "say": "The rod is 10.",
+   "ask": "What is 10 + 5?",
+   "look_for": {
+    "right": "10 + 5 = 15",
+    "mistake": "Counts the rod as 1 and writes 6."
+   }
+  },
+  {
+   "n": 29,
+   "say": "There is more than 1 answer.",
+   "ask": "Is 41 the same as 14?",
+   "look_for": {
+    "right": "1 ten and 4 ones, fourteen, 10 + 4",
+    "mistake": "Circles 41 too: swaps the tens and the ones."
+   }
+  },
+  {
+   "n": 30,
+   "say": "A full ten frame is 10.",
+   "ask": "What is 10 + 2?",
+   "look_for": {
+    "right": "12",
+    "mistake": "Writes 3, counting the frame as 1."
+   }
+  },
+  {
+   "n": 31,
+   "say": "Count the bundle of 10, then count on the other straws.",
+   "ask": "Is ten three a number name?",
+   "look_for": {
+    "right": "False. 1 ten and 3 ones is thirteen: 13.",
+    "mistake": "Agrees with Maha that it is ten three."
+   }
+  },
+  {
+   "n": 32,
    "say": "Add, then add again.",
    "ask": "What is 15 + 3?",
    "look_for": {
     "right": "18 riyals (10 + 5 = 15; 15 + 3 = 18)",
     "mistake": "Writes 15, forgetting the last 3 riyals."
+   }
+  },
+  {
+   "n": 33,
+   "say": "A rod is worth 10.",
+   "ask": "What is 10 + 10?",
+   "look_for": {
+    "right": "False. Each rod is 1 ten. 2 tens is 20.",
+    "mistake": "Agrees with Lulwa that it is 2."
    }
   },
   {

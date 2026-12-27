@@ -192,20 +192,20 @@
   },
   {
    "n": 22,
-   "say": "Tenths come first after the point. Then hundredths.",
-   "ask": "Which digit is the hundredths digit?",
-   "look_for": {
-    "right": "3.13 · 3.46 · 3.79. 3.02, 3.13, 3.24, 3.35, 3.46, 3.57, 3.68 or 3.79.",
-    "mistake": "Puts the hundredths digit first."
-   }
-  },
-  {
-   "n": 23,
    "say": "A 0 at the end does not change the value.",
    "ask": "Is 3 tenths equal to 0.03?",
    "look_for": {
     "right": "True. False (3 tenths = 0.3). True.",
     "mistake": "Says True: mixes up tenths and hundredths."
+   }
+  },
+  {
+   "n": 23,
+   "say": "Tenths come first after the point. Then hundredths.",
+   "ask": "Which digit is the hundredths digit?",
+   "look_for": {
+    "right": "3.13 · 3.46 · 3.79. 3.02, 3.13, 3.24, 3.35, 3.46, 3.57, 3.68 or 3.79.",
+    "mistake": "Puts the hundredths digit first."
    }
   },
   {

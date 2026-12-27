@@ -183,24 +183,6 @@
   },
   {
    "n": 21,
-   "say": "There can be more than one answer.",
-   "ask": "Where is the minute hand at half past?",
-   "look_for": {
-    "right": "A and C",
-    "mistake": "Circles only A, missing C."
-   }
-  },
-  {
-   "n": 22,
-   "say": "Use because in your answer.",
-   "ask": "Which number has the hour hand passed?",
-   "look_for": {
-    "right": "half past 12; it has passed 12 (it is between 12 and 1)",
-    "mistake": "Agrees with Mo that it is half past 1."
-   }
-  },
-  {
-   "n": 23,
    "say": "Read the number the hour hand has passed.",
    "ask": "What number has the hour hand passed?",
    "look_for": {
@@ -209,12 +191,30 @@
    }
   },
   {
-   "n": 24,
+   "n": 22,
+   "say": "There can be more than one answer.",
+   "ask": "Where is the minute hand at half past?",
+   "look_for": {
+    "right": "A and C",
+    "mistake": "Circles only A, missing C."
+   }
+  },
+  {
+   "n": 23,
    "say": "Check both hands.",
    "ask": "Where is the minute hand?",
    "look_for": {
     "right": "b) half past 5",
     "mistake": "Circles half past 6, reading the next number."
+   }
+  },
+  {
+   "n": 24,
+   "say": "Use because in your answer.",
+   "ask": "Which number has the hour hand passed?",
+   "look_for": {
+    "right": "half past 12; it has passed 12 (it is between 12 and 1)",
+    "mistake": "Agrees with Mo that it is half past 1."
    }
   },
   {

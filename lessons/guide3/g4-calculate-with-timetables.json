@@ -183,15 +183,6 @@
   },
   {
    "n": 21,
-   "say": "Count on to 08:00, then add the extra minutes.",
-   "ask": "How long is it from 07:45 to 08:20?",
-   "look_for": {
-    "right": "False. 07:45 to 08:00 is 15 min, then 20 min: 35 minutes.",
-    "mistake": "Agrees with Sara: subtracts like whole numbers."
-   }
-  },
-  {
-   "n": 22,
    "say": "Find the row first, then the column.",
    "ask": "When does Train 2 get to the Museum?",
    "look_for": {
@@ -200,12 +191,21 @@
    }
   },
   {
-   "n": 23,
+   "n": 22,
    "say": "Write both the hours and the minutes.",
    "ask": "What is the duration from 13:50 to 15:05?",
    "look_for": {
     "right": "10 min + 1 h + 5 min = 1 h 15 min",
     "mistake": "Writes 1 h 55 min: subtracts 1505 − 1350."
+   }
+  },
+  {
+   "n": 23,
+   "say": "Count on to 08:00, then add the extra minutes.",
+   "ask": "How long is it from 07:45 to 08:20?",
+   "look_for": {
+    "right": "False. 07:45 to 08:00 is 15 min, then 20 min: 35 minutes.",
+    "mistake": "Agrees with Sara: subtracts like whole numbers."
    }
   },
   {

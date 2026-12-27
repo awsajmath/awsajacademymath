@@ -183,15 +183,6 @@
   },
   {
    "n": 21,
-   "say": "Yousef says there are 2 improper fractions.",
-   "ask": "Is 6/6 improper?",
-   "look_for": {
-    "right": "No: there are 3, 6/6, 17/5 and 7/3.",
-    "mistake": "Leaves out 6/6: thinks the top must be greater."
-   }
-  },
-  {
-   "n": 22,
    "say": "Find how many wholes in each.",
    "ask": "How many halves make 1 whole?",
    "look_for": {
@@ -200,12 +191,21 @@
    }
   },
   {
-   "n": 23,
+   "n": 22,
    "say": "Count all the shaded parts.",
    "ask": "How many thirds are shaded?",
    "look_for": {
     "right": "8/3 and 12/5",
     "mistake": "Writes 8/9: counts all the parts as the bottom."
+   }
+  },
+  {
+   "n": 23,
+   "say": "Yousef says there are 2 improper fractions.",
+   "ask": "Is 6/6 improper?",
+   "look_for": {
+    "right": "No: there are 3, 6/6, 17/5 and 7/3.",
+    "mistake": "Leaves out 6/6: thinks the top must be greater."
    }
   },
   {

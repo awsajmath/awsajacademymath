@@ -183,20 +183,20 @@
   },
   {
    "n": 21,
-   "say": "The sides are equal. Now check the angles too.",
-   "ask": "Are all the angles equal?",
-   "look_for": {
-    "right": "Irregular. The sides are equal but the angles are not (60°, 150°).",
-    "mistake": "Circles regular: checks only the sides, not the angles."
-   }
-  },
-  {
-   "n": 22,
    "say": "Think about a rhombus.",
    "ask": "What makes a polygon regular?",
    "look_for": {
     "right": "b) all sides equal and all angles equal",
     "mistake": "Circles a): forgets the angles."
+   }
+  },
+  {
+   "n": 22,
+   "say": "The sides are equal. Now check the angles too.",
+   "ask": "Are all the angles equal?",
+   "look_for": {
+    "right": "Irregular. The sides are equal but the angles are not (60°, 150°).",
+    "mistake": "Circles regular: checks only the sides, not the angles."
    }
   },
   {

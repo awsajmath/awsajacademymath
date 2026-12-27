@@ -210,20 +210,20 @@
   },
   {
    "n": 24,
-   "say": "A third is 1 of 3 equal groups.",
-   "ask": "Do all 3 boxes have the same number of balls?",
-   "look_for": {
-    "right": "1/3 of 6 = 2 · 1/3 of 15 = 5. Any number works. Put the same number in each box.",
-    "mistake": "Draws the same number of red and blue balls."
-   }
-  },
-  {
-   "n": 25,
    "say": "Share 18 into 3 equal groups.",
    "ask": "How many are in each group?",
    "look_for": {
     "right": "6",
     "mistake": "Writes 9, finding half."
+   }
+  },
+  {
+   "n": 25,
+   "say": "A third is 1 of 3 equal groups.",
+   "ask": "Do all 3 boxes have the same number of balls?",
+   "look_for": {
+    "right": "1/3 of 6 = 2 · 1/3 of 15 = 5. Any number works. Put the same number in each box.",
+    "mistake": "Draws the same number of red and blue balls."
    }
   }
  ]

@@ -228,20 +228,20 @@
   },
   {
    "n": 26,
-   "say": "Check that the 2 halves make the whole.",
-   "ask": "What is 4 + 4?",
-   "look_for": {
-    "right": "No. 4 + 4 = 8, not 9. 9 cannot be shared into 2 equal groups.",
-    "mistake": "Agrees with Dana that half of 9 is 4."
-   }
-  },
-  {
-   "n": 27,
    "say": "Half of the number is 6.",
    "ask": "What is 6 + 6?",
    "look_for": {
     "right": "12",
     "mistake": "Writes 3, halving 6."
+   }
+  },
+  {
+   "n": 27,
+   "say": "Check that the 2 halves make the whole.",
+   "ask": "What is 4 + 4?",
+   "look_for": {
+    "right": "No. 4 + 4 = 8, not 9. 9 cannot be shared into 2 equal groups.",
+    "mistake": "Agrees with Dana that half of 9 is 4."
    }
   },
   {

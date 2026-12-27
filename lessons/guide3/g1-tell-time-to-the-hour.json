@@ -210,15 +210,6 @@
   },
   {
    "n": 24,
-   "say": "Count in 5s from 12 back to 7.",
-   "ask": "How many minutes from 7 to 12?",
-   "look_for": {
-    "right": "25",
-    "mistake": "Agrees with Rania: counts 35 minutes past, not minutes to."
-   }
-  },
-  {
-   "n": 25,
    "say": "Minute hand on 9 for quarter to.",
    "ask": "Where does the hour hand go?",
    "look_for": {
@@ -227,12 +218,21 @@
    }
   },
   {
-   "n": 26,
+   "n": 25,
    "say": "The minute hand tells the minutes. Pick any hour.",
    "ask": "How many minutes from 10 to 12 on the clock?",
    "look_for": {
     "right": "10 minutes to 4 · 10 minutes to 9 · 10 minutes to 12. Any hour from 1 to 12 works.",
     "mistake": "Writes 50 minutes to 4. The hand is 10 minutes from 12."
+   }
+  },
+  {
+   "n": 26,
+   "say": "Count in 5s from 12 back to 7.",
+   "ask": "How many minutes from 7 to 12?",
+   "look_for": {
+    "right": "25",
+    "mistake": "Agrees with Rania: counts 35 minutes past, not minutes to."
    }
   }
  ]

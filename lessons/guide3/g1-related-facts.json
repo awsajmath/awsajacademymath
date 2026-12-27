@@ -174,24 +174,6 @@
   },
   {
    "n": 20,
-   "say": "Both numbers must be tens.",
-   "ask": "Which fact has 2 tens numbers?",
-   "look_for": {
-    "right": "a) 40 + 50 = 90",
-    "mistake": "Circles b): changes only the 4 to tens, not the 5."
-   }
-  },
-  {
-   "n": 21,
-   "say": "Read the answer as tens.",
-   "ask": "What is 6 − 2?",
-   "look_for": {
-    "right": "True · False (60 − 20 = 40) · True",
-    "mistake": "Says True for 60 − 20 = 4."
-   }
-  },
-  {
-   "n": 22,
    "say": "Use the same 3 numbers.",
    "ask": "What goes with 4 to make 11?",
    "look_for": {
@@ -200,16 +182,7 @@
    }
   },
   {
-   "n": 23,
-   "say": "Dana says 700, so let's count the tens.",
-   "ask": "How many tens are there?",
-   "look_for": {
-    "right": "No. 5 tens + 2 tens = 7 tens = 70.",
-    "mistake": "Agrees with Dana that it is 700."
-   }
-  },
-  {
-   "n": 24,
+   "n": 21,
    "say": "Use the same 3 numbers.",
    "ask": "What goes with 5 to make 14?",
    "look_for": {
@@ -218,12 +191,39 @@
    }
   },
   {
-   "n": 25,
+   "n": 22,
    "say": "Ones first, then tens.",
    "ask": "What is 6 + 2?",
    "look_for": {
     "right": "8 · 80",
     "mistake": "Writes 8 for 60 + 20: forgets the tens."
+   }
+  },
+  {
+   "n": 23,
+   "say": "Both numbers must be tens.",
+   "ask": "Which fact has 2 tens numbers?",
+   "look_for": {
+    "right": "a) 40 + 50 = 90",
+    "mistake": "Circles b): changes only the 4 to tens, not the 5."
+   }
+  },
+  {
+   "n": 24,
+   "say": "Read the answer as tens.",
+   "ask": "What is 6 − 2?",
+   "look_for": {
+    "right": "True · False (60 − 20 = 40) · True",
+    "mistake": "Says True for 60 − 20 = 4."
+   }
+  },
+  {
+   "n": 25,
+   "say": "Dana says 700, so let's count the tens.",
+   "ask": "How many tens are there?",
+   "look_for": {
+    "right": "No. 5 tens + 2 tens = 7 tens = 70.",
+    "mistake": "Agrees with Dana that it is 700."
    }
   },
   {

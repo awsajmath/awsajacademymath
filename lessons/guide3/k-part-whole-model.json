@@ -165,20 +165,20 @@
   },
   {
    "n": 19,
-   "say": "Let's check Ebtisam's model.",
-   "ask": "Is Ebtisam right?",
-   "look_for": {
-    "right": "No.",
-    "mistake": "Says yes: does not see that 7 is bigger than 5."
-   }
-  },
-  {
-   "n": 20,
    "say": "Let's find a missing part.",
    "ask": "What is the other part?",
    "look_for": {
     "right": "4",
     "mistake": "Writes 8 (added 6 and 2)."
+   }
+  },
+  {
+   "n": 20,
+   "say": "Let's check Ebtisam's model.",
+   "ask": "Is Ebtisam right?",
+   "look_for": {
+    "right": "No.",
+    "mistake": "Says yes: does not see that 7 is bigger than 5."
    }
   },
   {

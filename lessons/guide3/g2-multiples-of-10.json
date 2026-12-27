@@ -192,33 +192,6 @@
   },
   {
    "n": 22,
-   "say": "Each jump on this line is 10.",
-   "ask": "What are the missing numbers?",
-   "look_for": {
-    "right": "330, 350, 370",
-    "mistake": "Writes 303: counts each jump as 1, not 10."
-   }
-  },
-  {
-   "n": 23,
-   "say": "Times 10 makes each digit 10 times bigger.",
-   "ask": "What is 42 × 10?",
-   "look_for": {
-    "right": "420 · 350 · 280",
-    "mistake": "Writes 402 for 42 × 10: puts the 0 in the middle."
-   }
-  },
-  {
-   "n": 24,
-   "say": "Think about the last digit.",
-   "ask": "What is the last digit of a multiple of 10?",
-   "look_for": {
-    "right": "250 = 25 × 10 · 570 = 57 × 10 · 720 = 72 × 10. Also 270, 520 and 750. The last digit must be 0.",
-    "mistake": "Puts 0 in the middle, like 205."
-   }
-  },
-  {
-   "n": 25,
    "say": "A multiple of 10 ends in 0.",
    "ask": "Which numbers are multiples of 10?",
    "look_for": {
@@ -227,7 +200,25 @@
    }
   },
   {
-   "n": 26,
+   "n": 23,
+   "say": "Each jump on this line is 10.",
+   "ask": "What are the missing numbers?",
+   "look_for": {
+    "right": "330, 350, 370",
+    "mistake": "Writes 303: counts each jump as 1, not 10."
+   }
+  },
+  {
+   "n": 24,
+   "say": "Times 10 makes each digit 10 times bigger.",
+   "ask": "What is 42 × 10?",
+   "look_for": {
+    "right": "420 · 350 · 280",
+    "mistake": "Writes 402 for 42 × 10: puts the 0 in the middle."
+   }
+  },
+  {
+   "n": 25,
    "say": "Find how many 10s make 50.",
    "ask": "How many packs are there?",
    "look_for": {
@@ -236,12 +227,21 @@
    }
   },
   {
-   "n": 27,
+   "n": 26,
    "say": "10 tens and 7 tens make 17 tens.",
    "ask": "What is 17 × 10?",
    "look_for": {
     "right": "100 · 70 · 170",
     "mistake": "Writes 70: forgets to add the 10 tens."
+   }
+  },
+  {
+   "n": 27,
+   "say": "Think about the last digit.",
+   "ask": "What is the last digit of a multiple of 10?",
+   "look_for": {
+    "right": "250 = 25 × 10 · 570 = 57 × 10 · 720 = 72 × 10. Also 270, 520 and 750. The last digit must be 0.",
+    "mistake": "Puts 0 in the middle, like 205."
    }
   }
  ]

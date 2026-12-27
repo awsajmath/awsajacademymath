@@ -174,24 +174,6 @@
   },
   {
    "n": 20,
-   "say": "Change 8 cm into mm, then add the 4 mm.",
-   "ask": "How many mm is 8 cm 4 mm?",
-   "look_for": {
-    "right": "84 mm",
-    "mistake": "Writes 804: puts a 0 between 8 and 4, as if 8 cm is 800 mm."
-   }
-  },
-  {
-   "n": 21,
-   "say": "Dana says 95 mm = 90 cm 5 mm, so let's check.",
-   "ask": "Is Dana right?",
-   "look_for": {
-    "right": "No. 90 mm = 9 cm, so 95 mm = 9 cm 5 mm",
-    "mistake": "Says Yes: thinks 90 mm is 90 cm."
-   }
-  },
-  {
-   "n": 22,
    "say": "1 cm is 10 mm, so 9 cm is 9 tens of mm.",
    "ask": "How many mm is 9 cm?",
    "look_for": {
@@ -200,12 +182,30 @@
    }
   },
   {
-   "n": 23,
+   "n": 21,
    "say": "10 mm make 1 cm.",
    "ask": "How many cm is 40 mm?",
    "look_for": {
     "right": "4",
     "mistake": "Writes 400: multiplies by 10 instead of dividing by 10."
+   }
+  },
+  {
+   "n": 22,
+   "say": "Change 8 cm into mm, then add the 4 mm.",
+   "ask": "How many mm is 8 cm 4 mm?",
+   "look_for": {
+    "right": "84 mm",
+    "mistake": "Writes 804: puts a 0 between 8 and 4, as if 8 cm is 800 mm."
+   }
+  },
+  {
+   "n": 23,
+   "say": "Dana says 95 mm = 90 cm 5 mm, so let's check.",
+   "ask": "Is Dana right?",
+   "look_for": {
+    "right": "No. 90 mm = 9 cm, so 95 mm = 9 cm 5 mm",
+    "mistake": "Says Yes: thinks 90 mm is 90 cm."
    }
   },
   {

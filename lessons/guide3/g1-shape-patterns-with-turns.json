@@ -210,24 +210,6 @@
   },
   {
    "n": 24,
-   "say": "One shape, turned each time.",
-   "ask": "What does a half turn look like?",
-   "look_for": {
-    "right": "any shape drawn up, down, up, down (a half turn each time)",
-    "mistake": "Draws a quarter turn each time."
-   }
-  },
-  {
-   "n": 25,
-   "say": "Turn your hand both ways and compare where it ends.",
-   "ask": "Where does a quarter turn counterclockwise end?",
-   "look_for": {
-    "right": "b) a three-quarter turn clockwise",
-    "mistake": "Circles a half turn."
-   }
-  },
-  {
-   "n": 26,
    "say": "Find the rule for the arrows and the triangles.",
    "ask": "Which way will the next arrow point?",
    "look_for": {
@@ -236,12 +218,30 @@
    }
   },
   {
-   "n": 27,
+   "n": 25,
    "say": "Look at how the house turns each time.",
    "ask": "Does the house turn clockwise or counterclockwise?",
    "look_for": {
     "right": "quarter; counterclockwise",
     "mistake": "Circles clockwise: does not check the way it turns."
+   }
+  },
+  {
+   "n": 26,
+   "say": "One shape, turned each time.",
+   "ask": "What does a half turn look like?",
+   "look_for": {
+    "right": "any shape drawn up, down, up, down (a half turn each time)",
+    "mistake": "Draws a quarter turn each time."
+   }
+  },
+  {
+   "n": 27,
+   "say": "Turn your hand both ways and compare where it ends.",
+   "ask": "Where does a quarter turn counterclockwise end?",
+   "look_for": {
+    "right": "b) a three-quarter turn clockwise",
+    "mistake": "Circles a half turn."
    }
   }
  ]

@@ -237,51 +237,6 @@
   },
   {
    "n": 27,
-   "say": "Sort the parts into hundreds, tens and ones.",
-   "ask": "What is the numeral for 40 + 7 + 900?",
-   "look_for": {
-    "right": "947",
-    "mistake": "Writes 479: writes the parts in the order given, not by place."
-   }
-  },
-  {
-   "n": 28,
-   "say": "Find what each digit in 805 is worth.",
-   "ask": "What is 805 in expanded form?",
-   "look_for": {
-    "right": "800 + 5",
-    "mistake": "Writes 800 + 50: thinks the 5 is in the tens place."
-   }
-  },
-  {
-   "n": 29,
-   "say": "Look at each part of 300 + 20 + 5.",
-   "ask": "How many hundreds does 325 have?",
-   "look_for": {
-    "right": "325 has 3 hundreds, 2 tens and 5 ones. 300 + 20 + 5 shows the same number.",
-    "mistake": "Writing 300, 20 and 5 in the boxes."
-   }
-  },
-  {
-   "n": 30,
-   "say": "A 0 gives no part.",
-   "ask": "Which digit gives no part?",
-   "look_for": {
-    "right": "306 = 300 + 6 · 470 = 400 + 70 · 902 = 900 + 2. The number has one 0: in the tens or the ones.",
-    "mistake": "Writes 3006 for 300 + 6."
-   }
-  },
-  {
-   "n": 31,
-   "say": "Find what each digit in 470 is worth.",
-   "ask": "Which 2 are the same as 470?",
-   "look_for": {
-    "right": "400 + 70 and four hundred seventy",
-    "mistake": "Circles four hundred seven: hears seven, not seventy."
-   }
-  },
-  {
-   "n": 32,
    "say": "Listen for the tens word in eight hundred forty.",
    "ask": "Which numeral is eight hundred forty?",
    "look_for": {
@@ -290,12 +245,57 @@
    }
   },
   {
-   "n": 33,
+   "n": 28,
+   "say": "Sort the parts into hundreds, tens and ones.",
+   "ask": "What is the numeral for 40 + 7 + 900?",
+   "look_for": {
+    "right": "947",
+    "mistake": "Writes 479: writes the parts in the order given, not by place."
+   }
+  },
+  {
+   "n": 29,
+   "say": "Find what each digit in 805 is worth.",
+   "ask": "What is 805 in expanded form?",
+   "look_for": {
+    "right": "800 + 5",
+    "mistake": "Writes 800 + 50: thinks the 5 is in the tens place."
+   }
+  },
+  {
+   "n": 30,
+   "say": "Look at each part of 300 + 20 + 5.",
+   "ask": "How many hundreds does 325 have?",
+   "look_for": {
+    "right": "325 has 3 hundreds, 2 tens and 5 ones. 300 + 20 + 5 shows the same number.",
+    "mistake": "Writing 300, 20 and 5 in the boxes."
+   }
+  },
+  {
+   "n": 31,
    "say": "Put each part in its place: hundreds, tens and ones.",
    "ask": "What is the numeral for 700 + 3?",
    "look_for": {
     "right": "703",
     "mistake": "Writes 73: leaves out the 0 that holds the tens place."
+   }
+  },
+  {
+   "n": 32,
+   "say": "A 0 gives no part.",
+   "ask": "Which digit gives no part?",
+   "look_for": {
+    "right": "306 = 300 + 6 · 470 = 400 + 70 · 902 = 900 + 2. The number has one 0: in the tens or the ones.",
+    "mistake": "Writes 3006 for 300 + 6."
+   }
+  },
+  {
+   "n": 33,
+   "say": "Find what each digit in 470 is worth.",
+   "ask": "Which 2 are the same as 470?",
+   "look_for": {
+    "right": "400 + 70 and four hundred seventy",
+    "mistake": "Circles four hundred seven: hears seven, not seventy."
    }
   }
  ]

@@ -175,15 +175,6 @@
   {
    "n": 20,
    "say": "Use the area model and the multiples list.",
-   "ask": "How many 14s fit in 4,760?",
-   "look_for": {
-    "right": "340 (300 + 40)",
-    "mistake": "Starts with 14 × 400 = 5,600: more than 4,760."
-   }
-  },
-  {
-   "n": 21,
-   "say": "Use the area model and the multiples list.",
    "ask": "How many 13s fit in 468?",
    "look_for": {
     "right": "36 (30 + 6)",
@@ -191,12 +182,21 @@
    }
   },
   {
-   "n": 22,
+   "n": 21,
    "say": "Use the area model and the multiples list.",
    "ask": "How many 22s fit in 704?",
    "look_for": {
     "right": "32 (30 + 2)",
     "mistake": "Starts with 22 × 40 = 880: more than 704."
+   }
+  },
+  {
+   "n": 22,
+   "say": "Use the area model and the multiples list.",
+   "ask": "How many 14s fit in 4,760?",
+   "look_for": {
+    "right": "340 (300 + 40)",
+    "mistake": "Starts with 14 × 400 = 5,600: more than 4,760."
    }
   },
   {

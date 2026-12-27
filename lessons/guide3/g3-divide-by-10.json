@@ -165,24 +165,6 @@
   },
   {
    "n": 19,
-   "say": "Maryam says 460 ÷ 10 = 406.",
-   "ask": "Where did the 4 hundreds go?",
-   "look_for": {
-    "right": "No, every digit moves: 46.",
-    "mistake": "Says yes: moves only the tens digit."
-   }
-  },
-  {
-   "n": 20,
-   "say": "Dana has 180 pencils in boxes of 10.",
-   "ask": "How many tens are in 180?",
-   "look_for": {
-    "right": "18 boxes",
-    "mistake": "Says 8 boxes: forgets the hundred makes 10 boxes."
-   }
-  },
-  {
-   "n": 21,
    "say": "Count the rows of 10 in the array.",
    "ask": "How many groups of 10 make 50?",
    "look_for": {
@@ -191,7 +173,7 @@
    }
   },
   {
-   "n": 22,
+   "n": 20,
    "say": "Let's split 230 into hundreds and tens first.",
    "ask": "How many tens are in 230?",
    "look_for": {
@@ -200,21 +182,39 @@
    }
   },
   {
-   "n": 23,
-   "say": "The 2 numbers have the same digits in different places.",
-   "ask": "How many tens are in 720?",
-   "look_for": {
-    "right": "27 and 72",
-    "mistake": "Writes 72 for both: does not check which digit is in the tens."
-   }
-  },
-  {
-   "n": 24,
+   "n": 21,
    "say": "In this problem we divide 30 by 10.",
    "ask": "How many tens in 30?",
    "look_for": {
     "right": "3",
     "mistake": "Writes 30 or 300."
+   }
+  },
+  {
+   "n": 22,
+   "say": "Maryam says 460 ÷ 10 = 406.",
+   "ask": "Where did the 4 hundreds go?",
+   "look_for": {
+    "right": "No, every digit moves: 46.",
+    "mistake": "Says yes: moves only the tens digit."
+   }
+  },
+  {
+   "n": 23,
+   "say": "Dana has 180 pencils in boxes of 10.",
+   "ask": "How many tens are in 180?",
+   "look_for": {
+    "right": "18 boxes",
+    "mistake": "Says 8 boxes: forgets the hundred makes 10 boxes."
+   }
+  },
+  {
+   "n": 24,
+   "say": "The 2 numbers have the same digits in different places.",
+   "ask": "How many tens are in 720?",
+   "look_for": {
+    "right": "27 and 72",
+    "mistake": "Writes 72 for both: does not check which digit is in the tens."
    }
   },
   {

@@ -192,6 +192,15 @@
   },
   {
    "n": 22,
+   "say": "12 is the whole, so find the missing part.",
+   "ask": "What goes with 5 to make 12?",
+   "look_for": {
+    "right": "5 + ? = 12 · ? = 7 black chairs",
+    "mistake": "Writes 17, adding."
+   }
+  },
+  {
+   "n": 23,
    "say": "14 is the whole, so find the missing part.",
    "ask": "What goes with 8 to make 14?",
    "look_for": {
@@ -200,21 +209,12 @@
    }
   },
   {
-   "n": 23,
+   "n": 24,
    "say": "15 is the whole, so find the missing part.",
    "ask": "What goes with 6 to make 15?",
    "look_for": {
     "right": "6 + ? = 15 · ? = 9 books",
     "mistake": "Writes 21, adding."
-   }
-  },
-  {
-   "n": 24,
-   "say": "Hamad added the 2 numbers, so let's check.",
-   "ask": "Can a part be more than the whole?",
-   "look_for": {
-    "right": "False · 5 + 9 = 14",
-    "mistake": "Agrees with Hamad: adds every number in the story."
    }
   },
   {
@@ -228,11 +228,11 @@
   },
   {
    "n": 26,
-   "say": "12 is the whole, so find the missing part.",
-   "ask": "What goes with 5 to make 12?",
+   "say": "Hamad added the 2 numbers, so let's check.",
+   "ask": "Can a part be more than the whole?",
    "look_for": {
-    "right": "5 + ? = 12 · ? = 7 black chairs",
-    "mistake": "Writes 17, adding."
+    "right": "False · 5 + 9 = 14",
+    "mistake": "Agrees with Hamad: adds every number in the story."
    }
   }
  ]

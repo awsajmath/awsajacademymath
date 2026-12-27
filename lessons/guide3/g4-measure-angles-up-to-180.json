@@ -174,15 +174,6 @@
   },
   {
    "n": 20,
-   "say": "Count up in 5s from the 0 on the arm.",
-   "ask": "What is the angle to the nearest 5°?",
-   "look_for": {
-    "right": "155°",
-    "mistake": "Writes 25°: reads the wrong scale."
-   }
-  },
-  {
-   "n": 21,
    "say": "Find the 0 on the arm.",
    "ask": "What is the angle?",
    "look_for": {
@@ -191,7 +182,7 @@
    }
   },
   {
-   "n": 22,
+   "n": 21,
    "say": "Use a square corner to check.",
    "ask": "Is the angle acute or obtuse?",
    "look_for": {
@@ -200,7 +191,25 @@
    }
   },
   {
+   "n": 22,
+   "say": "Use a real protractor and find the 0 on the arm.",
+   "ask": "What is the angle?",
+   "look_for": {
+    "right": "120°",
+    "mistake": "Writes 60: reads the wrong scale."
+   }
+  },
+  {
    "n": 23,
+   "say": "Count up in 5s from the 0 on the arm.",
+   "ask": "What is the angle to the nearest 5°?",
+   "look_for": {
+    "right": "155°",
+    "mistake": "Writes 25°: reads the wrong scale."
+   }
+  },
+  {
+   "n": 24,
    "say": "The angle is close to 90°, so check carefully.",
    "ask": "What is the angle?",
    "look_for": {
@@ -209,7 +218,7 @@
    }
   },
   {
-   "n": 24,
+   "n": 25,
    "say": "Acute angles are less than 90°.",
    "ask": "What mistake did Majid make?",
    "look_for": {
@@ -218,21 +227,12 @@
    }
   },
   {
-   "n": 25,
+   "n": 26,
    "say": "Start at the 0 on the arm. Read that scale.",
    "ask": "Which 0 is on your arm?",
    "look_for": {
     "right": "A and C: 110° · B and D: 140°. Only 2 ways. The other angles are 40° and 70°.",
     "mistake": "Reads the wrong scale: 70° for A and C."
-   }
-  },
-  {
-   "n": 26,
-   "say": "Use a real protractor and find the 0 on the arm.",
-   "ask": "What is the angle?",
-   "look_for": {
-    "right": "120°",
-    "mistake": "Writes 60: reads the wrong scale."
    }
   }
  ]

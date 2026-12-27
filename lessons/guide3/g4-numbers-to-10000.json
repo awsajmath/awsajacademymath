@@ -201,42 +201,6 @@
   },
   {
    "n": 23,
-   "say": "There can be more than 1 answer.",
-   "ask": "Which numbers have a 2 in the hundreds?",
-   "look_for": {
-    "right": "295, 8,216 and 1,207 (2,095 has 2 thousands).",
-    "mistake": "Circles 2,095: the 2 is in the thousands."
-   }
-  },
-  {
-   "n": 24,
-   "say": "Each part is one place.",
-   "ask": "What is the missing number?",
-   "look_for": {
-    "right": "5,000",
-    "mistake": "Writes 5: gives the digit."
-   }
-  },
-  {
-   "n": 25,
-   "say": "10 hundreds make 1 thousand.",
-   "ask": "What is 6,904 + 100?",
-   "look_for": {
-    "right": "7,004",
-    "mistake": "Writes 6,1004: does not exchange 10 hundreds for 1 thousand."
-   }
-  },
-  {
-   "n": 26,
-   "say": "A counter is worth more in a bigger place.",
-   "ask": "What number do 6 counters in the thousands make?",
-   "look_for": {
-    "right": "3,210 · 2,022 · 1,401. Check: the 4 digits add to 6. The thousands cannot be 0.",
-    "mistake": "Draws no counter in the thousands column."
-   }
-  },
-  {
-   "n": 27,
    "say": "Look at each place in 3,050.",
    "ask": "Why does 3,050 have a 0?",
    "look_for": {
@@ -245,12 +209,48 @@
    }
   },
   {
-   "n": 28,
+   "n": 24,
    "say": "Take away 1 hundred, then look at each place.",
    "ask": "What is 1,256 − 100?",
    "look_for": {
     "right": "1,156; the hundreds",
     "mistake": "Changes the tens: writes 1,246."
+   }
+  },
+  {
+   "n": 25,
+   "say": "There can be more than 1 answer.",
+   "ask": "Which numbers have a 2 in the hundreds?",
+   "look_for": {
+    "right": "295, 8,216 and 1,207 (2,095 has 2 thousands).",
+    "mistake": "Circles 2,095: the 2 is in the thousands."
+   }
+  },
+  {
+   "n": 26,
+   "say": "Each part is one place.",
+   "ask": "What is the missing number?",
+   "look_for": {
+    "right": "5,000",
+    "mistake": "Writes 5: gives the digit."
+   }
+  },
+  {
+   "n": 27,
+   "say": "10 hundreds make 1 thousand.",
+   "ask": "What is 6,904 + 100?",
+   "look_for": {
+    "right": "7,004",
+    "mistake": "Writes 6,1004: does not exchange 10 hundreds for 1 thousand."
+   }
+  },
+  {
+   "n": 28,
+   "say": "A counter is worth more in a bigger place.",
+   "ask": "What number do 6 counters in the thousands make?",
+   "look_for": {
+    "right": "3,210 · 2,022 · 1,401. Check: the 4 digits add to 6. The thousands cannot be 0.",
+    "mistake": "Draws no counter in the thousands column."
    }
   }
  ]

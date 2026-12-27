@@ -192,6 +192,15 @@
   },
   {
    "n": 22,
+   "say": "Add each place and check the answer.",
+   "ask": "Is 2.43 + 1.42 = 3.85 true?",
+   "look_for": {
+    "right": "True (3 ones, 8 tenths, 5 hundredths)",
+    "mistake": "Mixes up tenths and hundredths, gets 3.58 and circles False."
+   }
+  },
+  {
+   "n": 23,
    "say": "Start with the hundredths and exchange when you get 10 or more.",
    "ask": "What is 3.14 + 5.78?",
    "look_for": {
@@ -200,7 +209,7 @@
    }
   },
   {
-   "n": 23,
+   "n": 24,
    "say": "Add each pair and compare the total with 5.50.",
    "ask": "Which additions make 5.5?",
    "look_for": {
@@ -209,21 +218,12 @@
    }
   },
   {
-   "n": 24,
+   "n": 25,
    "say": "Add 1.62 + 1.18, then decide if Talal is right.",
    "ask": "Is Talal right about 1.62 + 1.18?",
    "look_for": {
     "right": "False. 1.62 + 1.18 = 2.80, and 2.80 = 2.8.",
     "mistake": "Agrees with Talal: thinks 2.80 and 2.8 are different numbers."
-   }
-  },
-  {
-   "n": 25,
-   "say": "Add each place and check the answer.",
-   "ask": "Is 2.43 + 1.42 = 3.85 true?",
-   "look_for": {
-    "right": "True (3 ones, 8 tenths, 5 hundredths)",
-    "mistake": "Mixes up tenths and hundredths, gets 3.58 and circles False."
    }
   },
   {

@@ -210,6 +210,15 @@
   },
   {
    "n": 24,
+   "say": "Fewest tens first, then the ones.",
+   "ask": "Which is smaller, 61 or 65?",
+   "look_for": {
+    "right": "56, 61, 65",
+    "mistake": "Writes 65 before 61: compares only the tens."
+   }
+  },
+  {
+   "n": 25,
    "say": "Same tens, so look at the ones.",
    "ask": "Which is greatest, 68, 64 or 61?",
    "look_for": {
@@ -218,21 +227,12 @@
    }
   },
   {
-   "n": 25,
+   "n": 26,
    "say": "Count the rods first.",
    "ask": "Which number is the smallest?",
    "look_for": {
     "right": "23, 45, 55, 18. Smallest: 18 (D). Greatest: 55 (C).",
     "mistake": "Picks A as smallest: D has more cubes, so looks bigger."
-   }
-  },
-  {
-   "n": 26,
-   "say": "Try it with numbers.",
-   "ask": "Is 19 greater than 31?",
-   "look_for": {
-    "right": "Sometimes. 24 > 21 (more ones, same tens), but 19 < 31 (more ones, fewer tens).",
-    "mistake": "Says Always: tries only numbers with the same tens, like 24 and 21."
    }
   },
   {
@@ -255,15 +255,6 @@
   },
   {
    "n": 29,
-   "say": "Fewest tens first, then the ones.",
-   "ask": "Which is smaller, 61 or 65?",
-   "look_for": {
-    "right": "56, 61, 65",
-    "mistake": "Writes 65 before 61: compares only the tens."
-   }
-  },
-  {
-   "n": 30,
    "say": "Write how many first.",
    "ask": "Which is the smallest number?",
    "look_for": {
@@ -272,21 +263,30 @@
    }
   },
   {
-   "n": 31,
-   "say": "The first card is the tens.",
-   "ask": "Which number has the fewest tens?",
-   "look_for": {
-    "right": "For example 24, 49, 92 (any 3 two-digit numbers from the cards, in order).",
-    "mistake": "Writes 24, 92, 49: puts them in order by the ones digit."
-   }
-  },
-  {
-   "n": 32,
+   "n": 30,
    "say": "A number with no tens is the smallest.",
    "ask": "Which is smallest, 9 or 29?",
    "look_for": {
     "right": "9, 29, 31, 36, 42",
     "mistake": "Puts 9 last because it has 1 digit."
+   }
+  },
+  {
+   "n": 31,
+   "say": "Try it with numbers.",
+   "ask": "Is 19 greater than 31?",
+   "look_for": {
+    "right": "Sometimes. 24 > 21 (more ones, same tens), but 19 < 31 (more ones, fewer tens).",
+    "mistake": "Says Always: tries only numbers with the same tens, like 24 and 21."
+   }
+  },
+  {
+   "n": 32,
+   "say": "The first card is the tens.",
+   "ask": "Which number has the fewest tens?",
+   "look_for": {
+    "right": "For example 24, 49, 92 (any 3 two-digit numbers from the cards, in order).",
+    "mistake": "Writes 24, 92, 49: puts them in order by the ones digit."
    }
   }
  ]

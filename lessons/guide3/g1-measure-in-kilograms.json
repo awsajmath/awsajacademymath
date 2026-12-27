@@ -192,24 +192,6 @@
   },
   {
    "n": 22,
-   "say": "Find the jump first.",
-   "ask": "What comes after 12 in 2s?",
-   "look_for": {
-    "right": "14; 18",
-    "mistake": "Writes 13, counting in 1s."
-   }
-  },
-  {
-   "n": 23,
-   "say": "Read the number on the scale.",
-   "ask": "What number is the pointer on?",
-   "look_for": {
-    "right": "b) 40 kg",
-    "mistake": "Circles 4 kg, forgetting the zero."
-   }
-  },
-  {
-   "n": 24,
    "say": "Think about heavy or light.",
    "ask": "Is a dog heavy or light?",
    "look_for": {
@@ -218,12 +200,30 @@
    }
   },
   {
-   "n": 25,
+   "n": 23,
    "say": "Add the weights.",
    "ask": "What is 2 + 1?",
    "look_for": {
     "right": "3 kg",
     "mistake": "Writes 2 kg, counting the weights."
+   }
+  },
+  {
+   "n": 24,
+   "say": "Find the jump first.",
+   "ask": "What comes after 12 in 2s?",
+   "look_for": {
+    "right": "14; 18",
+    "mistake": "Writes 13, counting in 1s."
+   }
+  },
+  {
+   "n": 25,
+   "say": "Read the number on the scale.",
+   "ask": "What number is the pointer on?",
+   "look_for": {
+    "right": "b) 40 kg",
+    "mistake": "Circles 4 kg, forgetting the zero."
    }
   },
   {
