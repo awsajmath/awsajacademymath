@@ -171,8 +171,8 @@ function judge(p, tool) {
   const k = content(core), w = content(ends), aw = content(all), hit = k.filter(x => w.includes(x));
   // letters of any kind ("a), b) and d)", "S", "p.m."): the same ones at the end
   if (!k.length) { const one = core.replace(/\b(?:and|circle|the|is|are|answer)\b/gi, ' ').match(/[a-z]+/gi) || []; if (one.length && one.every(x => new RegExp('\\b' + x + '\\b' + (x === 'a' ? '(?! [a-z]{3})' : '')).test(ends))) return { is: 'fits', why: '' }; }
-  // "a) (8, 3)": a choice with numbers that stand in the question too
-  if (!k.length && /^\W*[a-d]\) /i.test(tidy(key0)) && asked(key0).length > 1 && asked(key0).every(x => has(E, x))) return { is: 'fits', why: '' };
+  // points only ("(−3, 2)", "(1, −1) (3, −1)", "a) (8, 3)"): every number at the end, each with its own sign
+  if (!k.length && /\([^()]*\d[^()]*,[^()]*\d[^()]*\)/.test(key0)) { const pts = t => (tidy(t).match(/\( ?[−-]?\d+(?:\.\d+)? ?, ?[−-]?\d+(?:\.\d+)? ?\)/g) || []).map(x => x.replace(/[ ()]/g, '').replace(/-/g, '−')), want = pts(key0), got = pts(ends + ' ' + parts.map(x => x.eq || '').join(' ')); if (want.length && want.every(x => got.includes(x))) return { is: 'fits', why: '' }; }
   if (!k.length) return { is: 'read', why: 'the answer is a letter or a picture' };
   if (hit.length >= Math.max(1, k.length / 3)) return { is: 'fits', why: '' };
   return { is: 'read', why: k.some(x => aw.includes(x)) ? 'the answer is not in the last step' : 'the words of the answer are never said' };
