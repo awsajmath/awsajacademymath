@@ -748,7 +748,7 @@
  },
  "g4-multiples-of-10-100-and-1000": {
   "warm-2": {"k": 2, "ask": "Look at 8. Is it 4 or less, or 5 or more?", "n": 6, "step": "Look at 8. Is it 4 or less, or 5 or more? 8 is 5 or more. Up the score.", "w": "a3a64a32"},
-  "wedo-3": {"k": 2, "ask": "Jassim multiplies by 7. Is that sharing?", "n": 5, "step": "Jassim does 350 × 7. The number gets bigger. That is not sharing.", "w": "5bb9614d"},
+  "wedo-3": {"k": 2, "ask": "Jassim multiplies by 7. Is that sharing?", "n": 5, "step": "Jassim does 350 × 7. The number gets bigger. That is not sharing.", "w": "c0be1dfd"},
   "youdo-1": {"k": 1, "ask": "How many hundreds are in 200?", "n": 4, "step": "200 is 2 hundreds. 200 = 2 × 100.", "w": "927001f6"},
   "youdo-5": {"k": 2, "ask": "How many hundreds is 7 × 300?", "n": 4, "step": "7 × 300 is 21 hundreds: 2,100. True.", "w": "f45e69b2"}
  },

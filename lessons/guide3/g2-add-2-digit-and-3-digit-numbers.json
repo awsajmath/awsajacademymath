@@ -192,15 +192,6 @@
   },
   {
    "n": 22,
-   "say": "5 + 7 = 12 ones, so I write 2 and exchange 10 ones.",
-   "ask": "How much do Sara and Ali save altogether?",
-   "look_for": {
-    "right": "QR 192",
-    "mistake": "Writing QR 1812: writing 12 in full."
-   }
-  },
-  {
-   "n": 23,
    "say": "Add the tens first, then the ones.",
    "ask": "What is 346 + 48?",
    "look_for": {
@@ -209,12 +200,21 @@
    }
   },
   {
-   "n": 24,
+   "n": 23,
    "say": "Add the ones, then the tens, then the hundreds.",
    "ask": "How much do the bike and helmet cost altogether?",
    "look_for": {
     "right": "QR 807",
     "mistake": "Writes QR 707: forgets to exchange the 10 tens."
+   }
+  },
+  {
+   "n": 24,
+   "say": "6 + 9 = 15 ones, so exchange 10 ones for 1 ten.",
+   "ask": "How many beads does Mona have now?",
+   "look_for": {
+    "right": "355 beads",
+    "mistake": "Writing 345: not adding the exchanged ten."
    }
   },
   {
@@ -237,20 +237,20 @@
   },
   {
    "n": 27,
+   "say": "5 + 7 = 12 ones, so I write 2 and exchange 10 ones.",
+   "ask": "How much do Sara and Ali save altogether?",
+   "look_for": {
+    "right": "QR 192",
+    "mistake": "Writing QR 1812: writing 12 in full."
+   }
+  },
+  {
+   "n": 28,
    "say": "Exchange in the ones. Then exchange in the tens.",
    "ask": "Do your tens make 10 or more?",
    "look_for": {
     "right": "267 + 58 = 325. Check: the ones make an exchange. The tens do too.",
     "mistake": "Makes an exchange in the ones only."
-   }
-  },
-  {
-   "n": 28,
-   "say": "6 + 9 = 15 ones, so exchange 10 ones for 1 ten.",
-   "ask": "How many beads does Mona have now?",
-   "look_for": {
-    "right": "355 beads",
-    "mistake": "Writing 345: not adding the exchanged ten."
    }
   }
  ]

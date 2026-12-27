@@ -44,7 +44,7 @@ def stopwatch(txt, units=None, r=118, fs=None):
     for i, (p, u) in enumerate(zip(parts, units)):
         x = c - w / 2 + seg * (i + 0.5)
         b += T(x, cy + fs * 0.2 - 8, p, fs, fill=INK)
-        b += T(x, cy + fs * 0.2 + fs * 0.62, u, round(fs * 0.48), fill=BLU)
+        b += T(x, cy + fs * 0.2 + fs * 0.43, u, round(fs * 0.48), fill=BLU)
         if i < n - 1:
             b += T(c - w / 2 + seg * (i + 1), cy + fs * 0.12 - 8, ":", fs)
     return W(nc(svg._svg(2 * c, cy + r + 8, b)))

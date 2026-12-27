@@ -201,15 +201,6 @@
   },
   {
    "n": 23,
-   "say": "Look at each place in 3,050.",
-   "ask": "Why does 3,050 have a 0?",
-   "look_for": {
-    "right": "There are no hundreds. The 0 holds the place, so the 3 stays in the thousands (3,000).",
-    "mistake": "Says the 0 means nothing."
-   }
-  },
-  {
-   "n": 24,
    "say": "Take away 1 hundred, then look at each place.",
    "ask": "What is 1,256 − 100?",
    "look_for": {
@@ -218,7 +209,7 @@
    }
   },
   {
-   "n": 25,
+   "n": 24,
    "say": "There can be more than 1 answer.",
    "ask": "Which numbers have a 2 in the hundreds?",
    "look_for": {
@@ -227,7 +218,7 @@
    }
   },
   {
-   "n": 26,
+   "n": 25,
    "say": "Each part is one place.",
    "ask": "What is the missing number?",
    "look_for": {
@@ -236,7 +227,7 @@
    }
   },
   {
-   "n": 27,
+   "n": 26,
    "say": "10 hundreds make 1 thousand.",
    "ask": "What is 6,904 + 100?",
    "look_for": {
@@ -245,12 +236,21 @@
    }
   },
   {
-   "n": 28,
+   "n": 27,
    "say": "A counter is worth more in a bigger place.",
    "ask": "What number do 6 counters in the thousands make?",
    "look_for": {
     "right": "3,210 · 2,022 · 1,401. Check: the 4 digits add to 6. The thousands cannot be 0.",
     "mistake": "Draws no counter in the thousands column."
+   }
+  },
+  {
+   "n": 28,
+   "say": "Look at each place in 3,050.",
+   "ask": "Why does 3,050 have a 0?",
+   "look_for": {
+    "right": "There are no hundreds. The 0 holds the place, so the 3 stays in the thousands (3,000).",
+    "mistake": "Says the 0 means nothing."
    }
   }
  ]

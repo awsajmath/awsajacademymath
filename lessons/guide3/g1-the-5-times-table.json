@@ -174,24 +174,6 @@
   },
   {
    "n": 20,
-   "say": "Count the coins in 5s.",
-   "ask": "What is 5 × 5?",
-   "look_for": {
-    "right": "25 (25 dirhams)",
-    "mistake": "Writes 10, adding."
-   }
-  },
-  {
-   "n": 21,
-   "say": "Count how many 5s make 45.",
-   "ask": "What is 12 × 5?",
-   "look_for": {
-    "right": "60 · 9",
-    "mistake": "45 = 5 × __: writes 10: counts one 5 too many."
-   }
-  },
-  {
-   "n": 22,
    "say": "Each box is 5 more.",
    "ask": "What comes after 20 in 5s?",
    "look_for": {
@@ -200,7 +182,16 @@
    }
   },
   {
-   "n": 23,
+   "n": 21,
+   "say": "Count the coins in 5s.",
+   "ask": "What is 5 × 5?",
+   "look_for": {
+    "right": "25 (25 dirhams)",
+    "mistake": "Writes 10, adding."
+   }
+  },
+  {
+   "n": 22,
    "say": "Count the groups.",
    "ask": "Is 9 fives more than 6 fives?",
    "look_for": {
@@ -209,7 +200,7 @@
    }
   },
   {
-   "n": 24,
+   "n": 23,
    "say": "Look at how big each jump is.",
    "ask": "How big is each jump?",
    "look_for": {
@@ -218,21 +209,30 @@
    }
   },
   {
-   "n": 25,
-   "say": "Count 7 jumps.",
-   "ask": "What is 5 × 7?",
-   "look_for": {
-    "right": "No. 7 jumps of 5: 35.",
-    "mistake": "Says Yes: counts only 6 jumps to 30 and stops."
-   }
-  },
-  {
-   "n": 26,
+   "n": 24,
    "say": "Find each side first.",
    "ask": "What is 4 × 5 + 2 × 5?",
    "look_for": {
     "right": "= (both are 30)",
     "mistake": "Circles >: compares 6 with 4 and 2, not the totals."
+   }
+  },
+  {
+   "n": 25,
+   "say": "Count how many 5s make 45.",
+   "ask": "What is 12 × 5?",
+   "look_for": {
+    "right": "60 · 9",
+    "mistake": "45 = 5 × __: writes 10: counts one 5 too many."
+   }
+  },
+  {
+   "n": 26,
+   "say": "Count 7 jumps.",
+   "ask": "What is 5 × 7?",
+   "look_for": {
+    "right": "No. 7 jumps of 5: 35.",
+    "mistake": "Says Yes: counts only 6 jumps to 30 and stops."
    }
   },
   {

@@ -192,20 +192,20 @@
   },
   {
    "n": 22,
-   "say": "One X for each pencil in the table.",
-   "ask": "How many Xs go above 7?",
-   "look_for": {
-    "right": "5: 1 X · 7: 2 Xs",
-    "mistake": "Draws only 1 X above 7: misses that Noor and Dana are both 7."
-   }
-  },
-  {
-   "n": 23,
    "say": "Find 6 on the line, then count the Xs.",
    "ask": "How many sticks are 6 inches long?",
    "look_for": {
     "right": "2 sticks",
     "mistake": "Writes 6: gives the length, not the number of sticks."
+   }
+  },
+  {
+   "n": 23,
+   "say": "One X for each pencil in the table.",
+   "ask": "How many Xs go above 7?",
+   "look_for": {
+    "right": "5: 1 X · 7: 2 Xs",
+    "mistake": "Draws only 1 X above 7: misses that Noor and Dana are both 7."
    }
   },
   {

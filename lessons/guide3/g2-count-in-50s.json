@@ -201,24 +201,6 @@
   },
   {
    "n": 23,
-   "say": "In 50s we only say numbers ending in 50 or 00.",
-   "ask": "Which numbers do we say?",
-   "look_for": {
-    "right": "750, 350, 800, 950",
-    "mistake": "Circling 505 or 75 because they have a 5."
-   }
-  },
-  {
-   "n": 24,
-   "say": "Each mark is 50.",
-   "ask": "What numbers do the arrows point to?",
-   "look_for": {
-    "right": "700 · 850",
-    "mistake": "Writing 504: counting each mark as 1."
-   }
-  },
-  {
-   "n": 25,
    "say": "Count on 50 from 950 with care.",
    "ask": "What is 50 more than 950?",
    "look_for": {
@@ -227,12 +209,30 @@
    }
   },
   {
-   "n": 26,
+   "n": 24,
    "say": "Count the money in 50s.",
    "ask": "How many dirhams are there?",
    "look_for": {
     "right": "400 dirhams",
     "mistake": "Writing 8: counting the coins."
+   }
+  },
+  {
+   "n": 25,
+   "say": "Take away 50 each time.",
+   "ask": "What number comes before 600 on this track?",
+   "look_for": {
+    "right": "650, 500, 400, 350",
+    "mistake": "Writes 550 in the first box: counts on from 600, not back to it."
+   }
+  },
+  {
+   "n": 26,
+   "say": "In 50s we only say numbers ending in 50 or 00.",
+   "ask": "Which numbers do we say?",
+   "look_for": {
+    "right": "750, 350, 800, 950",
+    "mistake": "Circling 505 or 75 because they have a 5."
    }
   },
   {
@@ -255,29 +255,29 @@
   },
   {
    "n": 29,
-   "say": "Let's count on 50 from 950 and check Nasser's last number.",
-   "ask": "Is Nasser right?",
+   "say": "Each mark is 50.",
+   "ask": "What numbers do the arrows point to?",
    "look_for": {
-    "right": "No. After 950 comes 1,000.",
-    "mistake": "Writing 960 or 1,050 after 950."
+    "right": "700 · 850",
+    "mistake": "Writing 504: counting each mark as 1."
    }
   },
   {
    "n": 30,
-   "say": "Take away 50 each time.",
-   "ask": "What number comes before 600 on this track?",
-   "look_for": {
-    "right": "650, 500, 400, 350",
-    "mistake": "Writes 550 in the first box: counts on from 600, not back to it."
-   }
-  },
-  {
-   "n": 31,
    "say": "We say 0, 50, 100, 150, 200.",
    "ask": "What do you say after 100?",
    "look_for": {
     "right": "50, 150, 250, 350 and 450.",
     "mistake": "Writes 500. It has 5 hundreds, not 5 tens."
+   }
+  },
+  {
+   "n": 31,
+   "say": "Let's count on 50 from 950 and check Nasser's last number.",
+   "ask": "Is Nasser right?",
+   "look_for": {
+    "right": "No. After 950 comes 1,000.",
+    "mistake": "Writing 960 or 1,050 after 950."
    }
   }
  ]

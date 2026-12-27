@@ -222,7 +222,7 @@
    "say": "Pick the key first. Then add 3.",
    "ask": "Which object is longer?",
    "look_for": {
-    "right": "Brush 5 in key 2 in · brush 7 in key 4 in. Check: brush − key = 3 inches.",
+    "right": "The brush is 5 inches. Key 2 and brush 5, or key 4 and brush 7. Check: brush − key = 3 inches.",
     "mistake": "Makes the key 3 inches longer than the brush."
    }
   }

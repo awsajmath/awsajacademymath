@@ -156,20 +156,20 @@
   },
   {
    "n": 18,
-   "say": "Let's check Ali's bonds to 5.",
-   "ask": "Has Ali found them all?",
-   "look_for": {
-    "right": "No. Missing 5 + 0 = 5 and 0 + 5 = 5",
-    "mistake": "Says Yes: thinks 0 cannot be a part."
-   }
-  },
-  {
-   "n": 19,
    "say": "Let's complete the bonds to 2.",
    "ask": "What are the bonds to 2?",
    "look_for": {
     "right": "2 + 0, 1 + 1, 0 + 2",
     "mistake": "Stops before 0 + 2."
+   }
+  },
+  {
+   "n": 19,
+   "say": "Let's check Ali's bonds to 5.",
+   "ask": "Has Ali found them all?",
+   "look_for": {
+    "right": "No. Missing 5 + 0 = 5 and 0 + 5 = 5",
+    "mistake": "Says Yes: thinks 0 cannot be a part."
    }
   },
   {

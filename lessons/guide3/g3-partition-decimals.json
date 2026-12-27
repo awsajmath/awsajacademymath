@@ -201,15 +201,6 @@
   },
   {
    "n": 23,
-   "say": "Laith says the number is 3.4.",
-   "ask": "Which column has the 4 counters?",
-   "look_for": {
-    "right": "No: 0 tenths, 4 hundredths, so 3.04.",
-    "mistake": "Agrees with Laith: leaves out the 0 tenths."
-   }
-  },
-  {
-   "n": 24,
    "say": "Write 3 ones, 0 tenths and 4 hundredths.",
    "ask": "What goes in the tenths place?",
    "look_for": {
@@ -218,7 +209,7 @@
    }
   },
   {
-   "n": 25,
+   "n": 24,
    "say": "Tenths and hundredths are different columns.",
    "ask": "What number do the parts make?",
    "look_for": {
@@ -227,12 +218,21 @@
    }
   },
   {
-   "n": 26,
+   "n": 25,
    "say": "Find the parts that make 0.81.",
    "ask": "What is the missing part?",
    "look_for": {
     "right": "0.8",
     "mistake": "Writes 0.08: puts the 8 in the hundredths."
+   }
+  },
+  {
+   "n": 26,
+   "say": "Laith says the number is 3.4.",
+   "ask": "Which column has the 4 counters?",
+   "look_for": {
+    "right": "No: 0 tenths, 4 hundredths, so 3.04.",
+    "mistake": "Agrees with Laith: leaves out the 0 tenths."
    }
   },
   {

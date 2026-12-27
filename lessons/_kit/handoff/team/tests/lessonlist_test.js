@@ -102,7 +102,7 @@ async function desktop(b, g) {
 async function oneLine(b) {
   for (const W of [1600, 1000]) { const { ctx, p } = await open(b, W, 900); await grade(p, 'G3');
     const vis = () => p.evaluate(() => { const r = [...document.querySelectorAll('#maLessonList [data-lesson-row]:not(.big)')].find(x => x.querySelector('.ll-lb a')); return { b: [...r.querySelectorAll('.ll-gb > *')].filter(e => e.offsetParent && e.getBoundingClientRect().width).map(e => e.textContent.trim()).join('|'), h: Math.round(r.getBoundingClientRect().height), more: !!r.querySelector('[data-pc-more]').offsetParent }; });
-    const v = await vis(); ok(W === 1600 ? /PDF\|Slides.*Print\|HW.*(Mastery|Extra).*Group\|More resources/.test(v.b) && !v.more : /^PDF\|Slides/.test(v.b) && !/Print/.test(v.b) && v.more, `${W}: the row's buttons ${JSON.stringify(v)}`);
+    const v = await vis(); ok(W === 1600 ? /^PDF\|Slides\|Group\|.*Print\|HW\|.*(Mastery|Extra).*\|More resources/.test(v.b) && !v.more : /^PDF\|Slides/.test(v.b) && !/Print/.test(v.b) && v.more, `${W}: the row's buttons ${JSON.stringify(v)}`);
     ok(!/Answer key/.test(v.b), `${W}: Mastery Practice in place of Answer key`);
     if (W === 1000) { await p.click('#maLessonList [data-lesson-row]:not(.big) [data-pc-more]'); await p.waitForTimeout(100); const o = await vis(); ok(/Print/.test(o.b) && /Group/.test(o.b), `${W}: More opens the other buttons ${o.b}`); }
     await ctx.close(); }

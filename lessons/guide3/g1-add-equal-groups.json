@@ -165,6 +165,15 @@
   },
   {
    "n": 19,
+   "say": "2 plates means 2 numbers to add.",
+   "ask": "How many are on each plate?",
+   "look_for": {
+    "right": "6 + 6 = 12",
+    "mistake": "Writes 6 + 2 = 8, adding the plates."
+   }
+  },
+  {
+   "n": 20,
    "say": "Count in 10s.",
    "ask": "What is 10, 20, 30?",
    "look_for": {
@@ -173,21 +182,12 @@
    }
   },
   {
-   "n": 20,
+   "n": 21,
    "say": "Each coin is 10 dirhams, so count in 10s.",
    "ask": "How many dirhams are 6 coins of 10 dh?",
    "look_for": {
     "right": "10 + 10 + 10 + 10 + 10 + 10 = 60 · 60 dirhams",
     "mistake": "Writes 6 dirhams, counting the coins, not the 10s."
-   }
-  },
-  {
-   "n": 21,
-   "say": "2 plates means 2 numbers to add.",
-   "ask": "How many are on each plate?",
-   "look_for": {
-    "right": "6 + 6 = 12",
-    "mistake": "Writes 6 + 2 = 8, adding the plates."
    }
   },
   {
@@ -210,20 +210,20 @@
   },
   {
    "n": 24,
-   "say": "Equal groups must all be the same size.",
-   "ask": "Is every group the same?",
-   "look_for": {
-    "right": "No. One group has 3, not 2.",
-    "mistake": "Says Yes because most groups have 2."
-   }
-  },
-  {
-   "n": 25,
    "say": "Count each side and check the totals.",
    "ask": "What is 3 + 3 + 3 + 3 + 3?",
    "look_for": {
     "right": "True. Both make 15.",
     "mistake": "Says False because the additions look different."
+   }
+  },
+  {
+   "n": 25,
+   "say": "Equal groups must all be the same size.",
+   "ask": "Is every group the same?",
+   "look_for": {
+    "right": "No. One group has 3, not 2.",
+    "mistake": "Says Yes because most groups have 2."
    }
   },
   {
