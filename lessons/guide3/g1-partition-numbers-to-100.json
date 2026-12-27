@@ -201,33 +201,6 @@
   },
   {
    "n": 23,
-   "say": "Let's count the tens in 10s.",
-   "ask": "What are 6 tens worth?",
-   "look_for": {
-    "right": "60 · 3 (63 = 60 + 3)",
-    "mistake": "Writes 6, not 60: writes the digit, not its value."
-   }
-  },
-  {
-   "n": 24,
-   "say": "The whole is a 2-digit number.",
-   "ask": "What is 50 + 9?",
-   "look_for": {
-    "right": "59",
-    "mistake": "Writes 14, adding 5 and 9."
-   }
-  },
-  {
-   "n": 25,
-   "say": "The parts can swap places.",
-   "ask": "Is 5 + 40 the same as 45?",
-   "look_for": {
-    "right": "A, B and D",
-    "mistake": "Circles A and B only: thinks D is wrong because the parts swap."
-   }
-  },
-  {
-   "n": 26,
    "say": "Let's check what each one makes.",
    "ask": "What are 6 tens worth?",
    "look_for": {
@@ -236,7 +209,25 @@
    }
   },
   {
-   "n": 27,
+   "n": 24,
+   "say": "Let's count the tens in 10s.",
+   "ask": "What are 6 tens worth?",
+   "look_for": {
+    "right": "60 · 3 (63 = 60 + 3)",
+    "mistake": "Writes 6, not 60: writes the digit, not its value."
+   }
+  },
+  {
+   "n": 25,
+   "say": "The whole is a 2-digit number.",
+   "ask": "What is 50 + 9?",
+   "look_for": {
+    "right": "59",
+    "mistake": "Writes 14, adding 5 and 9."
+   }
+  },
+  {
+   "n": 26,
    "say": "Let's check what the 5 in 54 is worth.",
    "ask": "What are 5 tens worth?",
    "look_for": {
@@ -245,21 +236,30 @@
    }
   },
   {
-   "n": 28,
-   "say": "The first card is the tens.",
-   "ask": "What is 59 split into tens and ones?",
-   "look_for": {
-    "right": "For example 59 = 50 + 9 or 15 = 10 + 5.",
-    "mistake": "Makes 59 and writes 5 + 9: forgets 5 tens is 50."
-   }
-  },
-  {
-   "n": 29,
+   "n": 27,
    "say": "Find which part is the tens.",
    "ask": "What is 90 + 3?",
    "look_for": {
     "right": "No. 90 + 3 = 93",
     "mistake": "Agrees with Dana that it is 39."
+   }
+  },
+  {
+   "n": 28,
+   "say": "The parts can swap places.",
+   "ask": "Is 5 + 40 the same as 45?",
+   "look_for": {
+    "right": "A, B and D",
+    "mistake": "Circles A and B only: thinks D is wrong because the parts swap."
+   }
+  },
+  {
+   "n": 29,
+   "say": "The first card is the tens.",
+   "ask": "What is 59 split into tens and ones?",
+   "look_for": {
+    "right": "For example 59 = 50 + 9 or 15 = 10 + 5.",
+    "mistake": "Makes 59 and writes 5 + 9: forgets 5 tens is 50."
    }
   }
  ]

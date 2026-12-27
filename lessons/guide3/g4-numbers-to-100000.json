@@ -183,24 +183,6 @@
   },
   {
    "n": 21,
-   "say": "Each mark is worth 1,000.",
-   "ask": "What number does the arrow point to?",
-   "look_for": {
-    "right": "73,000",
-    "mistake": "Writes 70,003: counts in 1s."
-   }
-  },
-  {
-   "n": 22,
-   "say": "Find the value of the 3 in 30,060.",
-   "ask": "Is Hamad right?",
-   "look_for": {
-    "right": "False. 30,060 = 30,000 + 60: the 0s hold the thousands and hundreds.",
-    "mistake": "Circles True: leaves out a 0."
-   }
-  },
-  {
-   "n": 23,
    "say": "There are no tens, so write 0 in the tens place.",
    "ask": "How many tens are there?",
    "look_for": {
@@ -209,12 +191,30 @@
    }
   },
   {
-   "n": 24,
+   "n": 22,
    "say": "Read the part before the comma, say thousand, then read the rest.",
    "ask": "How do we read 42,163?",
    "look_for": {
     "right": "42,163",
     "mistake": "Reads it digit by digit: four, two, one, six, three."
+   }
+  },
+  {
+   "n": 23,
+   "say": "Each mark is worth 1,000.",
+   "ask": "What number does the arrow point to?",
+   "look_for": {
+    "right": "73,000",
+    "mistake": "Writes 70,003: counts in 1s."
+   }
+  },
+  {
+   "n": 24,
+   "say": "Find the value of the 3 in 30,060.",
+   "ask": "Is Hamad right?",
+   "look_for": {
+    "right": "False. 30,060 = 30,000 + 60: the 0s hold the thousands and hundreds.",
+    "mistake": "Circles True: leaves out a 0."
    }
   },
   {

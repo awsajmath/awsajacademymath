@@ -192,6 +192,15 @@
   },
   {
    "n": 22,
+   "say": "Think about a quarter of the way around the clock.",
+   "ask": "Is 15 minutes a quarter of an hour?",
+   "look_for": {
+    "right": "a) quarter past 9",
+    "mistake": "Circles quarter to 9."
+   }
+  },
+  {
+   "n": 23,
    "say": "Check both hands.",
    "ask": "How many minutes past is the 5?",
    "look_for": {
@@ -200,7 +209,7 @@
    }
   },
   {
-   "n": 23,
+   "n": 24,
    "say": "A time can have 2 names.",
    "ask": "Is 15 minutes past the same as quarter past?",
    "look_for": {
@@ -209,21 +218,12 @@
    }
   },
   {
-   "n": 24,
+   "n": 25,
    "say": "Quarter past: minute hand on 3. Half past: on 6.",
    "ask": "Where does the minute hand point?",
    "look_for": {
     "right": "Quarter past 4 = 15 minutes past 4 · half past 8 = 30 minutes past 8. Any hours from 1 to 12 are right.",
     "mistake": "Writes 3 minutes for quarter past and 6 for half past."
-   }
-  },
-  {
-   "n": 25,
-   "say": "Think about a quarter of the way around the clock.",
-   "ask": "Is 15 minutes a quarter of an hour?",
-   "look_for": {
-    "right": "a) quarter past 9",
-    "mistake": "Circles quarter to 9."
    }
   }
  ]

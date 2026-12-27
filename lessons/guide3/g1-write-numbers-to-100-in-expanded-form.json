@@ -192,42 +192,6 @@
   },
   {
    "n": 22,
-   "say": "Write what each digit in 52 is worth.",
-   "ask": "What is the 5 worth?",
-   "look_for": {
-    "right": "50 + 2",
-    "mistake": "Writes 5 + 2, not 50."
-   }
-  },
-  {
-   "n": 23,
-   "say": "Draw the tens as sticks and the ones as dots.",
-   "ask": "How many tens and ones are in 47?",
-   "look_for": {
-    "right": "4 tens and 7 ones; 40 + 7",
-    "mistake": "Draws 7 tens and 4 ones, swapping them."
-   }
-  },
-  {
-   "n": 24,
-   "say": "Find every way that makes 58.",
-   "ask": "Which ones equal 58?",
-   "look_for": {
-    "right": "50 + 8 and 8 + 50",
-    "mistake": "Misses 8 + 50, thinking the order must be tens first."
-   }
-  },
-  {
-   "n": 25,
-   "say": "Use tens and ones to explain.",
-   "ask": "What are 4 tens worth?",
-   "look_for": {
-    "right": "4 tens and 5 ones; 4 tens is 40, so 45 = 40 + 5",
-    "mistake": "Says 4 tens is 4."
-   }
-  },
-  {
-   "n": 26,
    "say": "Find the tens and the ones in 93.",
    "ask": "Which one equals 93?",
    "look_for": {
@@ -236,7 +200,7 @@
    }
   },
   {
-   "n": 27,
+   "n": 23,
    "say": "Write what each digit in 76 is worth.",
    "ask": "What is the 7 worth?",
    "look_for": {
@@ -245,12 +209,48 @@
    }
   },
   {
-   "n": 28,
+   "n": 24,
    "say": "Both digits are 6, but they are worth different amounts.",
    "ask": "What is each 6 worth?",
    "look_for": {
     "right": "60 + 6",
     "mistake": "Writes 6 + 6, missing that the first 6 is 60."
+   }
+  },
+  {
+   "n": 25,
+   "say": "Write what each digit in 52 is worth.",
+   "ask": "What is the 5 worth?",
+   "look_for": {
+    "right": "50 + 2",
+    "mistake": "Writes 5 + 2, not 50."
+   }
+  },
+  {
+   "n": 26,
+   "say": "Draw the tens as sticks and the ones as dots.",
+   "ask": "How many tens and ones are in 47?",
+   "look_for": {
+    "right": "4 tens and 7 ones; 40 + 7",
+    "mistake": "Draws 7 tens and 4 ones, swapping them."
+   }
+  },
+  {
+   "n": 27,
+   "say": "Find every way that makes 58.",
+   "ask": "Which ones equal 58?",
+   "look_for": {
+    "right": "50 + 8 and 8 + 50",
+    "mistake": "Misses 8 + 50, thinking the order must be tens first."
+   }
+  },
+  {
+   "n": 28,
+   "say": "Use tens and ones to explain.",
+   "ask": "What are 4 tens worth?",
+   "look_for": {
+    "right": "4 tens and 5 ones; 4 tens is 40, so 45 = 40 + 5",
+    "mistake": "Says 4 tens is 4."
    }
   },
   {

@@ -219,6 +219,15 @@
   },
   {
    "n": 25,
+   "say": "More than 1 on top is non-unit.",
+   "ask": "Which fraction has more than 1 on top?",
+   "look_for": {
+    "right": "2/3",
+    "mistake": "Circles 1/2: thinks the 2 on the bottom counts."
+   }
+  },
+  {
+   "n": 26,
    "say": "Count every apple, circled or not.",
    "ask": "How many apples are circled?",
    "look_for": {
@@ -227,7 +236,7 @@
    }
   },
   {
-   "n": 26,
+   "n": 27,
    "say": "The top number tells how many to shade.",
    "ask": "How many parts do we shade?",
    "look_for": {
@@ -236,21 +245,12 @@
    }
   },
   {
-   "n": 27,
+   "n": 28,
    "say": "Count the shaded parts. Then count all the parts.",
    "ask": "How many equal parts are there?",
    "look_for": {
     "right": "3/5. Check: equal parts, and the top number is more than 1.",
     "mistake": "Writes the parts not shaded on the bottom."
-   }
-  },
-  {
-   "n": 28,
-   "say": "More than 1 on top is non-unit.",
-   "ask": "Which fraction has more than 1 on top?",
-   "look_for": {
-    "right": "2/3",
-    "mistake": "Circles 1/2: thinks the 2 on the bottom counts."
    }
   }
  ]

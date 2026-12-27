@@ -174,15 +174,6 @@
   },
   {
    "n": 20,
-   "say": "Count the bags, then the apples in each bag.",
-   "ask": "How many are there altogether?",
-   "look_for": {
-    "right": "6 equal groups of 3. 3 + 3 + 3 + 3 + 3 + 3 = 18",
-    "mistake": "Writing 3 + 6 = 9: adding the two numbers."
-   }
-  },
-  {
-   "n": 21,
    "say": "Count each group to check they are the same.",
    "ask": "Is B equal or not equal?",
    "look_for": {
@@ -191,7 +182,25 @@
    }
   },
   {
+   "n": 21,
+   "say": "Count the counters in each group of A and B.",
+   "ask": "Is B equal or not equal?",
+   "look_for": {
+    "right": "A equal (5, 5, 5). B not equal (4, 5, 4): groups need the same number",
+    "mistake": "Calling B equal because it has 3 plates."
+   }
+  },
+  {
    "n": 22,
+   "say": "Count the bags, then the apples in each bag.",
+   "ask": "How many are there altogether?",
+   "look_for": {
+    "right": "6 equal groups of 3. 3 + 3 + 3 + 3 + 3 + 3 = 18",
+    "mistake": "Writing 3 + 6 = 9: adding the two numbers."
+   }
+  },
+  {
+   "n": 23,
    "say": "3 groups of 4 has 4 in each group.",
    "ask": "Which picture shows 3 groups of 4?",
    "look_for": {
@@ -200,7 +209,7 @@
    }
   },
   {
-   "n": 23,
+   "n": 24,
    "say": "Each group of 2 is one column.",
    "ask": "What is 2 + 2 + 2 + 2?",
    "look_for": {
@@ -209,21 +218,12 @@
    }
   },
   {
-   "n": 24,
+   "n": 25,
    "say": "Look at how many are in each group now.",
    "ask": "Which group has the most?",
    "look_for": {
     "right": "3 equal groups of 5 · 3 equal groups of 3. Any 3 groups with the same number are right.",
     "mistake": "Adds 1 to every group. Then they are still not equal."
-   }
-  },
-  {
-   "n": 25,
-   "say": "Count the counters in each group of A and B.",
-   "ask": "Is B equal or not equal?",
-   "look_for": {
-    "right": "A equal (5, 5, 5). B not equal (4, 5, 4): groups need the same number",
-    "mistake": "Calling B equal because it has 3 plates."
    }
   }
  ]

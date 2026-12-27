@@ -174,15 +174,6 @@
   },
   {
    "n": 20,
-   "say": "Bus A goes every 15 minutes. Bus B goes every 20 minutes.",
-   "ask": "Which time is in both lists?",
-   "look_for": {
-    "right": "10:00 (60 is the first common multiple of 15 and 20)",
-    "mistake": "Writes 9:35: adds 15 and 20."
-   }
-  },
-  {
-   "n": 21,
    "say": "Keep the same step each time.",
    "ask": "What are the common multiples of 3 and 9?",
    "look_for": {
@@ -191,12 +182,21 @@
    }
   },
   {
-   "n": 22,
+   "n": 21,
    "say": "Check both times tables, because one is not enough.",
    "ask": "Is 20 a common multiple of 4 and 6?",
    "look_for": {
     "right": "True (4 × 9, 9 × 4), False (20 is not in the 6 times table), True (3 × 10, 5 × 6)",
     "mistake": "Says True: checks only the 4 times table."
+   }
+  },
+  {
+   "n": 22,
+   "say": "Bus A goes every 15 minutes. Bus B goes every 20 minutes.",
+   "ask": "Which time is in both lists?",
+   "look_for": {
+    "right": "10:00 (60 is the first common multiple of 15 and 20)",
+    "mistake": "Writes 9:35: adds 15 and 20."
    }
   },
   {

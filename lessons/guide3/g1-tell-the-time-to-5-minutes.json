@@ -210,20 +210,20 @@
   },
   {
    "n": 24,
-   "say": "A clock has hours from 1 to 12.",
-   "ask": "Can 20 be the hour?",
-   "look_for": {
-    "right": "5 minutes past 10 · 10 minutes past 5 · 20 minutes past 10. 20 minutes past 5 also works. There are 4 times.",
-    "mistake": "Writes 5 minutes past 20. There is no 20 on the clock."
-   }
-  },
-  {
-   "n": 25,
    "say": "To means count back from the 12.",
    "ask": "Where does the long hand go?",
    "look_for": {
     "right": "Long hand on 10. Short hand nearly at 8.",
     "mistake": "Puts the long hand on 2."
+   }
+  },
+  {
+   "n": 25,
+   "say": "A clock has hours from 1 to 12.",
+   "ask": "Can 20 be the hour?",
+   "look_for": {
+    "right": "5 minutes past 10 · 10 minutes past 5 · 20 minutes past 10. 20 minutes past 5 also works. There are 4 times.",
+    "mistake": "Writes 5 minutes past 20. There is no 20 on the clock."
    }
   }
  ]

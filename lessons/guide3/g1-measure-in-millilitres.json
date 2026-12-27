@@ -210,20 +210,20 @@
   },
   {
    "n": 24,
-   "say": "Check the interval.",
-   "ask": "What is each line worth?",
-   "look_for": {
-    "right": "5; 25",
-    "mistake": "Agrees with Fatima that it is 21 mL."
-   }
-  },
-  {
-   "n": 25,
    "say": "Read the water level.",
    "ask": "What is each line worth?",
    "look_for": {
     "right": "85 mL",
     "mistake": "Writes 81 mL: counts the line after 80 as 1."
+   }
+  },
+  {
+   "n": 25,
+   "say": "Check the interval.",
+   "ask": "What is each line worth?",
+   "look_for": {
+    "right": "5; 25",
+    "mistake": "Agrees with Fatima that it is 21 mL."
    }
   },
   {

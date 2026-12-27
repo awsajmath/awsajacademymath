@@ -210,6 +210,15 @@
   },
   {
    "n": 24,
+   "say": "Divide 31 by 8, then look at the denominator.",
+   "ask": "What is 31/8 as a mixed number?",
+   "look_for": {
+    "right": "31 ÷ 8 = 3 r 7, so 31/8 = 3 7/8. No, the denominator stays 8.",
+    "mistake": "Writes 3 7/7: changes the denominator to the remainder."
+   }
+  },
+  {
+   "n": 25,
    "say": "Two half bottles make 1 liter.",
    "ask": "How many liters are there in all?",
    "look_for": {
@@ -218,21 +227,12 @@
    }
   },
   {
-   "n": 25,
+   "n": 26,
    "say": "Divide the numerator by the denominator.",
    "ask": "Which number goes on top, the greater or the smaller?",
    "look_for": {
     "right": "9/2 = 4 1/2 · 7/5 = 1 2/5. Also 5 halves, 7 halves, 9 fifths and 9 sevenths.",
     "mistake": "Puts the smaller card on top."
-   }
-  },
-  {
-   "n": 26,
-   "say": "Divide 31 by 8, then look at the denominator.",
-   "ask": "What is 31/8 as a mixed number?",
-   "look_for": {
-    "right": "31 ÷ 8 = 3 r 7, so 31/8 = 3 7/8. No, the denominator stays 8.",
-    "mistake": "Writes 3 7/7: changes the denominator to the remainder."
    }
   }
  ]

@@ -219,20 +219,20 @@
   },
   {
    "n": 25,
-   "say": "Both sides of the line must be the same.",
-   "ask": "How many sides must the shape have?",
-   "look_for": {
-    "right": "e.g. a hexagon with its middle on the line, the same on both sides",
-    "mistake": "Draws a shape that is not the same on both sides."
-   }
-  },
-  {
-   "n": 26,
    "say": "Fold it and check.",
    "ask": "Do the two sides match?",
    "look_for": {
     "right": "No. When I fold it, the two sides do not match.",
     "mistake": "Says Yes because it is a triangle."
+   }
+  },
+  {
+   "n": 26,
+   "say": "Both sides of the line must be the same.",
+   "ask": "How many sides must the shape have?",
+   "look_for": {
+    "right": "e.g. a hexagon with its middle on the line, the same on both sides",
+    "mistake": "Draws a shape that is not the same on both sides."
    }
   }
  ]

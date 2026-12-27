@@ -192,24 +192,6 @@
   },
   {
    "n": 22,
-   "say": "Work it out first, then circle.",
-   "ask": "What is 25 + 30?",
-   "look_for": {
-    "right": "b) 25 dh",
-    "mistake": "Circles 55 dh, the total."
-   }
-  },
-  {
-   "n": 23,
-   "say": "Add first. Then take away from 30.",
-   "ask": "How much do the 2 things cost in all?",
-   "look_for": {
-    "right": "6 + 12 = 18 · 30 − 18 = 12 · 6 + 9 = 15 · 30 − 15 = 15. You cannot buy the game and the bag. That is QR 32.",
-    "mistake": "Takes away only 1 price."
-   }
-  },
-  {
-   "n": 24,
    "say": "Total first, then change.",
    "ask": "What is 8 + 5?",
    "look_for": {
@@ -218,7 +200,16 @@
    }
   },
   {
-   "n": 25,
+   "n": 23,
+   "say": "Work it out first, then circle.",
+   "ask": "What is 25 + 30?",
+   "look_for": {
+    "right": "b) 25 dh",
+    "mistake": "Circles 55 dh, the total."
+   }
+  },
+  {
+   "n": 24,
    "say": "Take away in columns.",
    "ask": "What is 73 − 46?",
    "look_for": {
@@ -227,12 +218,21 @@
    }
   },
   {
-   "n": 26,
+   "n": 25,
    "say": "Take away one part at a time.",
    "ask": "What is 83 − 22?",
    "look_for": {
     "right": "QR 24 (83 − 22 = 61, 61 − 37 = 24)",
     "mistake": "Writes QR 61, forgetting Mona."
+   }
+  },
+  {
+   "n": 26,
+   "say": "Add first. Then take away from 30.",
+   "ask": "How much do the 2 things cost in all?",
+   "look_for": {
+    "right": "6 + 12 = 18 · 30 − 18 = 12 · 6 + 9 = 15 · 30 − 15 = 15. You cannot buy the game and the bag. That is QR 32.",
+    "mistake": "Takes away only 1 price."
    }
   }
  ]

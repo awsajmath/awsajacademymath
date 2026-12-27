@@ -201,6 +201,15 @@
   },
   {
    "n": 23,
+   "say": "Count across first, then up.",
+   "ask": "How many squares up is Y from X?",
+   "look_for": {
+    "right": "2 squares right and 5 squares up",
+    "mistake": "Writes only 5 squares up: forgets the 2 squares right."
+   }
+  },
+  {
+   "n": 24,
    "say": "Use the same corner on both rectangles.",
    "ask": "Where does the corner at (5, 4) go?",
    "look_for": {
@@ -209,7 +218,7 @@
    }
   },
   {
-   "n": 24,
+   "n": 25,
    "say": "Check each sentence on the grid.",
    "ask": "From C, which way is A?",
    "look_for": {
@@ -218,21 +227,12 @@
    }
   },
   {
-   "n": 25,
+   "n": 26,
    "say": "How far is it in all, right and up?",
    "ask": "How many squares right is B from A?",
    "look_for": {
     "right": "2 right and 3 up, then 4 right and 1 up · 5 right and 2 up, then 1 right and 2 up. The right moves add to 6. The up moves add to 4.",
     "mistake": "Goes 7 right and 5 up. Forgets to start at A."
-   }
-  },
-  {
-   "n": 26,
-   "say": "Count across first, then up.",
-   "ask": "How many squares up is Y from X?",
-   "look_for": {
-    "right": "2 squares right and 5 squares up",
-    "mistake": "Writes only 5 squares up: forgets the 2 squares right."
    }
   }
  ]

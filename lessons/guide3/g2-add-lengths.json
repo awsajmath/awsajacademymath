@@ -183,20 +183,20 @@
   },
   {
    "n": 21,
-   "say": "Change mm to cm, or cm to m, before you add.",
-   "ask": "Is 40 mm + 10 cm = 50 cm true or false?",
-   "look_for": {
-    "right": "False (14 cm). True (100 cm = 1 m).",
-    "mistake": "Circles True first: adds 40 and 10 without changing units."
-   }
-  },
-  {
-   "n": 22,
    "say": "Add the two ribbons to find the total.",
    "ask": "What is 26 cm + 14 cm?",
    "look_for": {
     "right": "40 cm",
     "mistake": "Writes 12 cm: subtracts instead of adding."
+   }
+  },
+  {
+   "n": 22,
+   "say": "Change mm to cm, or cm to m, before you add.",
+   "ask": "Is 40 mm + 10 cm = 50 cm true or false?",
+   "look_for": {
+    "right": "False (14 cm). True (100 cm = 1 m).",
+    "mistake": "Circles True first: adds 40 and 10 without changing units."
    }
   },
   {

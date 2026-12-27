@@ -192,15 +192,6 @@
   },
   {
    "n": 22,
-   "say": "Pick a number to take away. Then add 27.",
-   "ask": "Do you have enough ones, or must you exchange?",
-   "look_for": {
-    "right": "45 − 18 = 27 · 52 − 25 = 27. Check: the second number has more ones than the first.",
-    "mistake": "Writes 49 − 22 = 27. It needs no exchange."
-   }
-  },
-  {
-   "n": 23,
    "say": "Look at the ones in 65 − 29.",
    "ask": "What is 15 − 9?",
    "look_for": {
@@ -209,7 +200,7 @@
    }
   },
   {
-   "n": 24,
+   "n": 23,
    "say": "A part is missing, so take away.",
    "ask": "What is 71 − 34?",
    "look_for": {
@@ -218,12 +209,21 @@
    }
   },
   {
-   "n": 25,
+   "n": 24,
    "say": "Put together: add, and how many more: find the gap.",
    "ask": "What is 33 + 19?",
    "look_for": {
     "right": "52 altogether · Mo has 14 more",
     "mistake": "Writes 26 for how many more, taking 3 from 9."
+   }
+  },
+  {
+   "n": 25,
+   "say": "Pick a number to take away. Then add 27.",
+   "ask": "Do you have enough ones, or must you exchange?",
+   "look_for": {
+    "right": "45 − 18 = 27 · 52 − 25 = 27. Check: the second number has more ones than the first.",
+    "mistake": "Writes 49 − 22 = 27. It needs no exchange."
    }
   }
  ]

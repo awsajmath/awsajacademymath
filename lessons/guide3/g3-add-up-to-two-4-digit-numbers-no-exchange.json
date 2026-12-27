@@ -183,20 +183,20 @@
   },
   {
    "n": 21,
-   "say": "Use the total to find each missing digit.",
-   "ask": "What adds to 2 to make 5?",
-   "look_for": {
-    "right": "5,324 + 3,253 = 8,577: the missing digits are 3 (hundreds) and 5 (tens).",
-    "mistake": "Writes 9 (adding 2 + 7)."
-   }
-  },
-  {
-   "n": 22,
    "say": "Let's add 2,312 + 1,431 on the chart.",
    "ask": "How many thousands, hundreds, tens and ones are there in all?",
    "look_for": {
     "right": "3,743",
     "mistake": "Writes 2,312: counts only the top row of counters."
+   }
+  },
+  {
+   "n": 22,
+   "say": "Use the total to find each missing digit.",
+   "ask": "What adds to 2 to make 5?",
+   "look_for": {
+    "right": "5,324 + 3,253 = 8,577: the missing digits are 3 (hundreds) and 5 (tens).",
+    "mistake": "Writes 9 (adding 2 + 7)."
    }
   },
   {

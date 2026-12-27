@@ -165,15 +165,6 @@
   },
   {
    "n": 19,
-   "say": "Let's check Rania's idea.",
-   "ask": "Is Rania right?",
-   "look_for": {
-    "right": "False. 13 + 7 = 20.",
-    "mistake": "Circles True: sees 3 + 7 = 10, misses the tens."
-   }
-  },
-  {
-   "n": 20,
    "say": "Count the empty boxes.",
    "ask": "What is 17 + ___ = 20?",
    "look_for": {
@@ -182,7 +173,7 @@
    }
   },
   {
-   "n": 21,
+   "n": 20,
    "say": "Let's complete a bar model.",
    "ask": "What goes in the box?",
    "look_for": {
@@ -191,43 +182,7 @@
    }
   },
   {
-   "n": 22,
-   "say": "The first part is missing.",
-   "ask": "What goes in the box?",
-   "look_for": {
-    "right": "16",
-    "mistake": "Writes 6: uses 4 + 6 = 10, not 20."
-   }
-  },
-  {
-   "n": 23,
-   "say": "Let's choose the bond to 20.",
-   "ask": "Which makes 20?",
-   "look_for": {
-    "right": "b) 11 + 9",
-    "mistake": "Circles c (21)."
-   }
-  },
-  {
-   "n": 24,
-   "say": "Pick a big number. Find the card that makes 20.",
-   "ask": "How many more does 16 need to make 20?",
-   "look_for": {
-    "right": "16 + 4 = 20 · 18 + 2 = 20 · 13 + 7 = 20. These are all the pairs. Turned around is right too.",
-    "mistake": "Picks 13 and 4 and does not check the total."
-   }
-  },
-  {
-   "n": 25,
-   "say": "Here the 20 comes first.",
-   "ask": "What goes in the boxes?",
-   "look_for": {
-    "right": "1. 17.",
-    "mistake": "Writes 39: adds 20 and 19."
-   }
-  },
-  {
-   "n": 26,
+   "n": 21,
    "say": "Let's complete a bar model.",
    "ask": "What goes in the box?",
    "look_for": {
@@ -236,12 +191,57 @@
    }
   },
   {
-   "n": 27,
+   "n": 22,
+   "say": "Let's check Rania's idea.",
+   "ask": "Is Rania right?",
+   "look_for": {
+    "right": "False. 13 + 7 = 20.",
+    "mistake": "Circles True: sees 3 + 7 = 10, misses the tens."
+   }
+  },
+  {
+   "n": 23,
+   "say": "The first part is missing.",
+   "ask": "What goes in the box?",
+   "look_for": {
+    "right": "16",
+    "mistake": "Writes 6: uses 4 + 6 = 10, not 20."
+   }
+  },
+  {
+   "n": 24,
+   "say": "Let's choose the bond to 20.",
+   "ask": "Which makes 20?",
+   "look_for": {
+    "right": "b) 11 + 9",
+    "mistake": "Circles c (21)."
+   }
+  },
+  {
+   "n": 25,
    "say": "Let's continue a pattern.",
    "ask": "What goes with 11 to make 20?",
    "look_for": {
     "right": "9",
     "mistake": "Writes 8: copies the line above."
+   }
+  },
+  {
+   "n": 26,
+   "say": "Pick a big number. Find the card that makes 20.",
+   "ask": "How many more does 16 need to make 20?",
+   "look_for": {
+    "right": "16 + 4 = 20 · 18 + 2 = 20 · 13 + 7 = 20. These are all the pairs. Turned around is right too.",
+    "mistake": "Picks 13 and 4 and does not check the total."
+   }
+  },
+  {
+   "n": 27,
+   "say": "Here the 20 comes first.",
+   "ask": "What goes in the boxes?",
+   "look_for": {
+    "right": "1. 17.",
+    "mistake": "Writes 39: adds 20 and 19."
    }
   }
  ]

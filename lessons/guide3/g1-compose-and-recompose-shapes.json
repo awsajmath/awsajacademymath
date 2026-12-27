@@ -210,6 +210,15 @@
   },
   {
    "n": 24,
+   "say": "Count the bottom row, then go up.",
+   "ask": "How many cubes are there?",
+   "look_for": {
+    "right": "4 cubes",
+    "mistake": "Misses a hidden cube and writes 3."
+   }
+  },
+  {
+   "n": 25,
    "say": "Make halves first, then cut one half into 2 fourths.",
    "ask": "How many lines make 2 halves?",
    "look_for": {
@@ -218,7 +227,7 @@
    }
   },
   {
-   "n": 25,
+   "n": 26,
    "say": "Draw only 1 line, all the way across.",
    "ask": "How many half circles make a circle?",
    "look_for": {
@@ -227,7 +236,7 @@
    }
   },
   {
-   "n": 26,
+   "n": 27,
    "say": "Make the trapezoid first.",
    "ask": "Which line makes the trapezoid?",
    "look_for": {
@@ -236,21 +245,12 @@
    }
   },
   {
-   "n": 27,
+   "n": 28,
    "say": "Count the sides of Lulwa's shape.",
    "ask": "How many sides does Lulwa's shape have?",
    "look_for": {
     "right": "False. These 2 triangles make a larger triangle.",
     "mistake": "Says True because 2 triangles often make a square."
-   }
-  },
-  {
-   "n": 28,
-   "say": "Count the bottom row, then go up.",
-   "ask": "How many cubes are there?",
-   "look_for": {
-    "right": "4 cubes",
-    "mistake": "Misses a hidden cube and writes 3."
    }
   },
   {

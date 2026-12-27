@@ -201,6 +201,15 @@
   },
   {
    "n": 23,
+   "say": "Find the wholes left and keep the fraction.",
+   "ask": "How many wholes are left?",
+   "look_for": {
+    "right": "1 4/5",
+    "mistake": "Writes 4/5 or 1: drops one part."
+   }
+  },
+  {
+   "n": 24,
    "say": "Find the missing part in each model.",
    "ask": "What goes with 3 to make 4 3/4?",
    "look_for": {
@@ -209,7 +218,7 @@
    }
   },
   {
-   "n": 24,
+   "n": 25,
    "say": "Add the parts of each one to check.",
    "ask": "What is 1 + 3 5/8?",
    "look_for": {
@@ -218,21 +227,12 @@
    }
   },
   {
-   "n": 25,
+   "n": 26,
    "say": "Split 2 5/8 in three ways.",
    "ask": "Do your parts add to 2 5/8?",
    "look_for": {
     "right": "2 + 5/8, 1 + 1 5/8, 2 1/8 + 4/8",
     "mistake": "Writes 1 + 1 4/8: the parts make 2 4/8, not 2 5/8."
-   }
-  },
-  {
-   "n": 26,
-   "say": "Find the wholes left and keep the fraction.",
-   "ask": "How many wholes are left?",
-   "look_for": {
-    "right": "1 4/5",
-    "mistake": "Writes 4/5 or 1: drops one part."
    }
   }
  ]

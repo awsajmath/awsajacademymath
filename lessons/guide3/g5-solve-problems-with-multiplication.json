@@ -165,15 +165,6 @@
   },
   {
    "n": 19,
-   "say": "Check each one with a quick way.",
-   "ask": "Is 72 × 99 the same as 7,200 − 99?",
-   "look_for": {
-    "right": "True; False (72 × 99 = 7,200 − 72); True",
-    "mistake": "Saying True for 72 × 99 = 7,200 − 99."
-   }
-  },
-  {
-   "n": 20,
    "say": "2 steps: × 10, then halve.",
    "ask": "What is 86 × 5?",
    "look_for": {
@@ -182,12 +173,21 @@
    }
   },
   {
-   "n": 21,
+   "n": 20,
    "say": "Multiply by 10, then halve.",
    "ask": "What is 1,260 ÷ 2?",
    "look_for": {
     "right": "630",
     "mistake": "Writing 6,300: forgets to halve."
+   }
+  },
+  {
+   "n": 21,
+   "say": "Check each one with a quick way.",
+   "ask": "Is 72 × 99 the same as 7,200 − 99?",
+   "look_for": {
+    "right": "True; False (72 × 99 = 7,200 − 72); True",
+    "mistake": "Saying True for 72 × 99 = 7,200 − 99."
    }
   },
   {
@@ -210,20 +210,20 @@
   },
   {
    "n": 24,
-   "say": "Look for a factor of 32 that makes 100 with 25.",
-   "ask": "What is 4 × 25?",
-   "look_for": {
-    "right": "4; 4; 800. 32 = 8 × 4 and 4 × 25 = 100, so 32 × 25 = 8 × 100 = 800.",
-    "mistake": "Writing 8,000: adds too many zeros."
-   }
-  },
-  {
-   "n": 25,
    "say": "Split 1,010 into 1,000 and 10.",
    "ask": "What is 32 × 10?",
    "look_for": {
     "right": "32,320 boxes",
     "mistake": "Writing 32,032: uses 1 × 32 for the tens."
+   }
+  },
+  {
+   "n": 25,
+   "say": "Look for a factor of 32 that makes 100 with 25.",
+   "ask": "What is 4 × 25?",
+   "look_for": {
+    "right": "4; 4; 800. 32 = 8 × 4 and 4 × 25 = 100, so 32 × 25 = 8 × 100 = 800.",
+    "mistake": "Writing 8,000: adds too many zeros."
    }
   },
   {
