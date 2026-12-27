@@ -1234,6 +1234,8 @@
     'tk/pc.js', 'tk/geoboard.js', 'tk/paperfold.js', 'tk/partition.js', 'tk/matchline.js',
     // steps many tools can share, asked last (after every plan a tool has of its own)
     'tk/extra_keys.js', 'tk/extrawork.js', 'tk/extra_a_count.js', 'tk/extra_b_groups.js', 'tk/extra_c_parts.js', 'tk/extra_d_shapes.js', 'tk/extra_e_last.js',
+    // the last gaps of the first three tools: hand-written steps, one file for each grade
+    ...(GRADE ? [`tk/gaps/${GRADE}.js`, 'tk/gapsteps.js'] : []),
   ];
   if (!window.AwsajTK && document.readyState === 'loading') {
     const me = document.currentScript && document.currentScript.src, put = f => document.write('<script src="' + me.replace(/tools\.js(\?.*)?$/, f) + '"><\/script>');

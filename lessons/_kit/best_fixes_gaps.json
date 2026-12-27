@@ -944,6 +944,85 @@
      }
     }
    ]
+  },
+  {
+   "q": "youdo-1",
+   "pre": "ta-best=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 500, &quot;to&quot;: 600, &quot;step&quot;: 10, &quot;labels&quot;: &quot;ends&quot;, &quot;marks&quot;: [560]}]\"></div><h5>Teacher words</h5><p>“The same digits in new places. Left is greater: ×. Right is smaller: ÷.”</p></details>",
+   "post": "",
+   "add": [
+    {
+     "k": "arrowcards"
+    }
+   ]
+  },
+  {
+   "q": "youdo-1",
+   "pre": "\"></div><h5>Teacher words</h5><p>“The same digits in new places. Left is greater: ×. Right is smaller: ÷.”</p></details>",
+   "post": "</div><div class=\"gq\"><div class=\"gqh\">3 · ★★</div><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;pvchart&quot;,",
+   "add": [
+    {
+     "k": "arrowcards"
+    }
+   ]
+  },
+  {
+   "q": "wedo-0",
+   "pre": " &quot;levels&quot;: 1}, {&quot;k&quot;: &quot;pvchart&quot;, &quot;digits&quot;: &quot;27.5&quot;, &quot;cols&quot;: [&quot;T&quot;, &quot;O&quot;, &quot;t&quot;, &quot;h&quot;]}]\"></div><h5>Teacher words</h5><p>“The same digits in new places. Left is greater: ×. Right is smaller: ÷.”</p></details>",
+   "post": "",
+   "add": [
+    {
+     "k": "arrowcards"
+    }
+   ]
+  },
+  {
+   "q": "youdo-5",
+   "pre": ";T&quot;, &quot;O&quot;, &quot;t&quot;]}]\"></div><h5>Teacher words</h5><p>“Count the places for each one.”</p></details>",
+   "post": "",
+   "add": [
+    {
+     "k": "arrowcards"
+    }
+   ]
+  },
+  {
+   "q": "youdo-5",
+   "pre": ";T&quot;, &quot;O&quot;, &quot;t&quot;]}]\"></div><h5>Teacher words</h5><p>“Count the places for each one.”</p></details>",
+   "post": "</div><div class=\"gq\"><div class=\"gqh\">5 · ★★★</div><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;pvslide&quot;",
+   "add": [
+    {
+     "k": "arrowcards"
+    }
+   ]
+  },
+  {
+   "q": "youdo-6",
+   "pre": " words</h5><p>“The digits move left, then move right.”</p><h5>More ideas</h5><p>These are the only 2 ways.</p></details>",
+   "post": "",
+   "items": [
+    {
+     "old": {
+      "k": "barmodel",
+      "mode": "share",
+      "total": 460,
+      "groups": 10,
+      "each": 46
+     },
+     "new": {
+      "k": "functionmachine"
+     }
+    }
+   ]
+  },
+  {
+   "q": "warm-3",
+   "pre": "ngle&quot;, &quot;deg&quot;: 45}]\"></div><h5>Teacher words</h5><p>“Smaller than a square corner is acute.”</p></details>",
+   "post": "</div>",
+   "add": [
+    {
+     "k": "protractor"
+    }
+   ]
   }
  ],
  "g4-prime-numbers": [
@@ -1847,6 +1926,16 @@
      }
     }
    ]
+  },
+  {
+   "q": "youdo-11",
+   "pre": "><p>“The place of a digit tells its value.”</p><h5>More ideas</h5><p>Check: the 4 is to the left of the 9.</p></details>",
+   "post": "",
+   "add": [
+    {
+     "k": "numcards"
+    }
+   ]
   }
  ],
  "g2-number-line-to-1000": [
@@ -2363,6 +2452,186 @@
      }
     }
    ]
+  },
+  {
+   "q": "ido-1",
+   "pre": "&quot;show&quot;: &quot;?&quot;}]}]\"></div><h5>Teacher words</h5><p>“Half way between 600 and 700 is 650.”</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: &quot;number&quot;, &quot;prom",
+   "items": [
+    {
+     "old": {
+      "k": "estimateline",
+      "from": 600,
+      "to": 700,
+      "n": 650,
+      "half": true,
+      "ticks": "none"
+     },
+     "new": {
+      "k": "barmodel"
+     }
+    }
+   ]
+  },
+  {
+   "q": "wedo-3",
+   "pre": "p&quot;: 100, &quot;to&quot;: 900}]\"></div><h5>Teacher words</h5><p>“Half way between 500 and 900 is 700.”</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: &quot;number&quot;, &quot;prom",
+   "items": [
+    {
+     "old": {
+      "k": "estimateline",
+      "from": 500,
+      "to": 900,
+      "n": 700,
+      "half": true,
+      "ticks": "none"
+     },
+     "new": {
+      "k": "barmodel"
+     }
+    }
+   ]
+  },
+  {
+   "q": "exit-1",
+   "pre": "p&quot;: 100, &quot;to&quot;: 400}]\"></div><h5>Teacher words</h5><p>“Half way between 200 and 400 is 300.”</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: &quot;number&quot;, &quot;prom",
+   "items": [
+    {
+     "old": {
+      "k": "estimateline",
+      "from": 200,
+      "to": 400,
+      "n": 300,
+      "half": true,
+      "ticks": "none"
+     },
+     "new": {
+      "k": "barmodel"
+     }
+    }
+   ]
+  },
+  {
+   "q": "youdo-10",
+   "pre": "p&quot;: 100, &quot;to&quot;: 700}]\"></div><h5>Teacher words</h5><p>“Half way between 300 and 700 is 500.”</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: &quot;number&quot;, &quot;prom",
+   "items": [
+    {
+     "old": {
+      "k": "estimateline",
+      "from": 300,
+      "to": 700,
+      "n": 500,
+      "half": true,
+      "ticks": "none"
+     },
+     "new": {
+      "k": "barmodel"
+     }
+    }
+   ]
+  },
+  {
+   "q": "youdo-3",
+   "pre": "ep&quot;: 50, &quot;to&quot;: 400}]\"></div><h5>Teacher words</h5><p>“Half way between 300 and 400 is 350.”</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: &quot;number&quot;, &quot;prom",
+   "items": [
+    {
+     "old": {
+      "k": "estimateline",
+      "from": 300,
+      "to": 400,
+      "n": 350,
+      "half": true,
+      "ticks": "none"
+     },
+     "new": {
+      "k": "barmodel"
+     }
+    }
+   ]
+  },
+  {
+   "q": "wedo-4",
+   "pre": "t;show&quot;: &quot;?&quot;}], &quot;answer&quot;: 214}]\"></div><h5>Teacher words</h5><p>“Each jump is 1.”</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: &quot;number&quot;, &quot;prom",
+   "items": [
+    {
+     "old": {
+      "k": "estimateline",
+      "from": 210,
+      "to": 220,
+      "n": 214,
+      "half": true,
+      "ticks": "none"
+     },
+     "new": {
+      "k": "base10"
+     }
+    }
+   ]
+  },
+  {
+   "q": "youdo-11",
+   "pre": "t;show&quot;: &quot;?&quot;}], &quot;answer&quot;: 367}]\"></div><h5>Teacher words</h5><p>“Each jump is 1.”</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: &quot;number&quot;, &quot;prom",
+   "items": [
+    {
+     "old": {
+      "k": "estimateline",
+      "from": 360,
+      "to": 370,
+      "n": 367,
+      "half": true,
+      "ticks": "none"
+     },
+     "new": {
+      "k": "base10"
+     }
+    }
+   ]
+  },
+  {
+   "q": "youdo-6",
+   "pre": "quot;?&quot;}], &quot;answer&quot;: 60}]\"></div><h5>Teacher words</h5><p>“Count the gaps. Each gap is 20.”</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: &quot;number&quot;, &quot;prom",
+   "items": [
+    {
+     "old": {
+      "k": "estimateline",
+      "from": 0,
+      "to": 200,
+      "n": 60,
+      "half": true,
+      "ticks": "none"
+     },
+     "new": {
+      "k": "barmodel"
+     }
+    }
+   ]
+  },
+  {
+   "q": "youdo-8",
+   "pre": "&quot;show&quot;: &quot;?&quot;}]}]\"></div><h5>Teacher words</h5><p>“100 less: the hundreds go down by 1.”</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: &quot;number&quot;, &quot;prom",
+   "items": [
+    {
+     "old": {
+      "k": "estimateline",
+      "from": 0,
+      "to": 1000,
+      "n": 350,
+      "half": true,
+      "ticks": "none"
+     },
+     "new": {
+      "k": "base10"
+     }
+    }
+   ]
   }
  ],
  "g3-number-line-to-1000": [
@@ -2541,6 +2810,280 @@
         "150 and 950"
        ]
       }
+     }
+    }
+   ]
+  },
+  {
+   "q": "pre-2",
+   "pre": "100 ÷ 5 = 20.”</p><h5>More ideas</h5><p>Make a floor number line with tape; walk 1 step for each interval.</p></details>",
+   "post": "</div>",
+   "items": [
+    {
+     "old": {
+      "k": "estimateline",
+      "from": 0,
+      "to": 100,
+      "half": true,
+      "ticks": "none"
+     },
+     "new": {
+      "k": "equalgroups"
+     }
+    }
+   ]
+  },
+  {
+   "q": "ido-0",
+   "pre": "rks: 10 gaps.”</p><h5>More ideas</h5><p>Make a floor number line with tape; walk 1 step for each interval.</p></details>",
+   "post": "",
+   "items": [
+    {
+     "old": {
+      "k": "estimateline",
+      "from": 0,
+      "to": 1000,
+      "half": true,
+      "ticks": "none",
+      "n": 100
+     },
+     "new": {
+      "k": "barmodel"
+     }
+    }
+   ]
+  },
+  {
+   "q": "wedo-1",
+   "pre": "s</h5><p>“100 ÷ 10 = 10 each.”</p><h5>More ideas</h5><p>Draw a small arc over each gap and count the arcs.</p></details>",
+   "post": "",
+   "items": [
+    {
+     "old": {
+      "k": "estimateline",
+      "from": 300,
+      "to": 400,
+      "half": true,
+      "ticks": "none"
+     },
+     "new": {
+      "k": "barmodel"
+     }
+    }
+   ]
+  },
+  {
+   "q": "ido-2",
+   "pre": "rds</h5><p>“The arrow is between 2 marks: halfway.”</p><h5>More ideas</h5><p>Fold a strip to find halfway.</p></details>",
+   "post": "",
+   "items": [
+    {
+     "old": {
+      "k": "estimateline",
+      "from": 0,
+      "to": 1000,
+      "half": true,
+      "ticks": "none",
+      "n": 350
+     },
+     "new": {
+      "k": "countingstick"
+     }
+    }
+   ]
+  },
+  {
+   "q": "wedo-0",
+   "pre": "</h5><p>“Start at 500. Each interval is 100.”</p><h5>More ideas</h5><p>Count in 100s from 500 aloud first.</p></details>",
+   "post": "",
+   "items": [
+    {
+     "old": {
+      "k": "estimateline",
+      "from": 500,
+      "to": 1000,
+      "half": true,
+      "ticks": "none"
+     },
+     "new": {
+      "k": "countingstick"
+     }
+    }
+   ]
+  },
+  {
+   "q": "wedo-4",
+   "pre": "ot;: 50, &quot;labels&quot;: &quot;ends&quot;, &quot;marks&quot;: [{&quot;at&quot;: 550, &quot;show&quot;: &quot;?&quot;, &quot;answer&quot;: 550}]}]\"></div><h5>Teacher words</h5><p>“Half the difference, then add to the start.”</p><h5>More ideas</h5><p>Do 0 to 100 first: halfway is 50.</p></details>",
+   "post": "",
+   "items": [
+    {
+     "old": {
+      "k": "estimateline",
+      "from": 500,
+      "to": 600,
+      "n": 550,
+      "half": true,
+      "ticks": "none"
+     },
+     "new": {
+      "k": "barmodel"
+     }
+    }
+   ]
+  },
+  {
+   "q": "youdo-2",
+   "pre": "ot;: 50, &quot;labels&quot;: &quot;ends&quot;, &quot;marks&quot;: [{&quot;at&quot;: 750, &quot;show&quot;: &quot;?&quot;, &quot;answer&quot;: 750}]}]\"></div><h5>Teacher words</h5><p>“Half the difference, then add to the start.”</p><h5>More ideas</h5><p>Do 0 to 100 first: halfway is 50.</p></details>",
+   "post": "",
+   "items": [
+    {
+     "old": {
+      "k": "estimateline",
+      "from": 700,
+      "to": 800,
+      "n": 750,
+      "half": true,
+      "ticks": "none"
+     },
+     "new": {
+      "k": "barmodel"
+     }
+    }
+   ]
+  },
+  {
+   "q": "youdo-2",
+   "pre": "p>“Half the difference, then add to the start.”</p><h5>More ideas</h5><p>Do 0 to 100 first: halfway is 50.</p></details>",
+   "post": "</div><div class=\"gq\"><div class=\"gqh\">4 · ★★★</div><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;numberline&qu",
+   "items": [
+    {
+     "old": {
+      "k": "estimateline",
+      "from": 700,
+      "to": 800,
+      "n": 750,
+      "half": true,
+      "ticks": "none"
+     },
+     "new": {
+      "k": "barmodel"
+     }
+    }
+   ]
+  },
+  {
+   "q": "exit-1",
+   "pre": "rence, then add to 800.”</p><h5>More ideas</h5><p>Exit ticket: support only after the student tries alone.</p></details>",
+   "post": "</div>",
+   "items": [
+    {
+     "old": {
+      "k": "estimateline",
+      "from": 800,
+      "to": 900,
+      "n": 850,
+      "half": true,
+      "ticks": "none"
+     },
+     "new": {
+      "k": "barmodel"
+     }
+    }
+   ]
+  },
+  {
+   "q": "exit-0",
+   "pre": "“1,000 ÷ 10 = 100 each.”</p><h5>More ideas</h5><p>Exit ticket: support only after the student tries alone.</p></details>",
+   "post": "</div><div class=\"gq\"><div class=\"gqh\">Exit 2</div><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;numberline&quo",
+   "items": [
+    {
+     "old": {
+      "k": "estimateline",
+      "from": 0,
+      "to": 1000,
+      "n": 800,
+      "half": true,
+      "ticks": "none"
+     },
+     "new": {
+      "k": "barmodel"
+     }
+    }
+   ]
+  },
+  {
+   "q": "youdo-3",
+   "pre": "iv><h5>Teacher words</h5><p>“Each interval is 100.”</p><h5>More ideas</h5><p>Touch each mark as you count.</p></details>",
+   "post": "",
+   "items": [
+    {
+     "old": {
+      "k": "estimateline",
+      "from": 0,
+      "to": 500,
+      "half": true,
+      "ticks": "none"
+     },
+     "new": {
+      "k": "barmodel"
+     }
+    }
+   ]
+  },
+  {
+   "q": "youdo-4",
+   "pre": "\"></div><h5>Teacher words</h5><p>“The step is given: 250.”</p><h5>More ideas</h5><p>Fold 0 to 500 in half.</p></details>",
+   "post": "",
+   "items": [
+    {
+     "old": {
+      "k": "estimateline",
+      "from": 0,
+      "to": 1000,
+      "n": 250,
+      "half": true,
+      "ticks": "none"
+     },
+     "new": {
+      "k": "barmodel"
+     }
+    }
+   ]
+  },
+  {
+   "q": "youdo-5",
+   "pre": " 20. Check: do you reach 200?”</p><h5>More ideas</h5><p>Draw a small arc over each gap and count the arcs.</p></details>",
+   "post": "",
+   "items": [
+    {
+     "old": {
+      "k": "estimateline",
+      "from": 0,
+      "to": 200,
+      "half": true,
+      "ticks": "none"
+     },
+     "new": {
+      "k": "barmodel"
+     }
+    }
+   ]
+  },
+  {
+   "q": "youdo-7",
+   "pre": "p>“Equal intervals must make 1,000 in all.”</p><h5>More ideas</h5><p>Also 4 intervals of 250 and 20 of 50.</p></details>",
+   "post": "",
+   "items": [
+    {
+     "old": {
+      "k": "column",
+      "op": "x",
+      "a": 100,
+      "b": 10,
+      "mode": "steps"
+     },
+     "new": {
+      "k": "barmodel"
      }
     }
    ]
@@ -4935,6 +5478,16 @@
      ]
     }
    ]
+  },
+  {
+   "q": "pre-1",
+   "pre": "angle&quot;, &quot;deg&quot;: 50}]\"></div><h5>Teacher words</h5><p>“The 0 on the line tells us the scale.”</p></details>",
+   "post": "</div><div class=\"gq\"><div class=\"gqh\">Check 7</div><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;ruler&quot;, ",
+   "add": [
+    {
+     "k": "angle"
+    }
+   ]
   }
  ],
  "g4-measure-angles-up-to-180": [
@@ -5151,6 +5704,16 @@
       "why": "A rectangle has 4 square corners.",
       "echo": "<b>4 sides</b>, but not a rectangle."
      }
+    }
+   ]
+  },
+  {
+   "q": "youdo-7",
+   "pre": "nger.</li><li>Color any side that bends.</li></ol><h5>Teacher words</h5><p>“A curved side: not a polygon.”</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;say&quot;, &quot;prompt&quot;: &quot;Tell me your answer and ho",
+   "add": [
+    {
+     "k": "walkedge"
     }
    ]
   }
@@ -5733,6 +6296,16 @@
        "hot": 0
       }
      }
+    }
+   ]
+  },
+  {
+   "q": "youdo-7",
+   "pre": "square&quot;], &quot;show&quot;: [&quot;angles&quot;]}, {&quot;k&quot;: &quot;angle&quot;, &quot;deg&quot;: 61}]\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem we check Wafa.</p><h4>Teaching point</h4><p>A rhombus has 4 equal sides but angles ",
+   "add": [
+    {
+     "k": "geoboard"
     }
    ]
   }
@@ -7990,6 +8563,36 @@
      }
     }
    ]
+  },
+  {
+   "q": "pre-2",
+   "pre": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;shapes2d&quot;, &quot;shape&quot;: &quot;triangle&quot;}]\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem we choose a word.</p><h4>Teaching point</h4><p>Translate means slide: no turn, no f",
+   "add": [
+    {
+     "k": "quadgrid"
+    }
+   ]
+  },
+  {
+   "q": "wedo-3",
+   "pre": "oordgrid&quot;, &quot;xmax&quot;: 9, &quot;ymax&quot;: 6, &quot;points&quot;: [[1, 3], [3, 3], [3, 5], [1, 5]]}]\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem we check Amal.</p><h4>Teaching point</h4><p>The yellow shape is wider, so the verti",
+   "add": [
+    {
+     "k": "quadgrid"
+    }
+   ]
+  },
+  {
+   "q": "youdo-8",
+   "pre": "oordgrid&quot;, &quot;xmax&quot;: 9, &quot;ymax&quot;: 6, &quot;points&quot;: [[1, 2], [3, 2], [3, 5], [1, 5]]}]\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem we check Hamad.</p><h4>Teaching point</h4><p>The yellow shape is wider, so the vert",
+   "add": [
+    {
+     "k": "quadgrid"
+    }
+   ]
   }
  ],
  "g2-subtract-money-us-dollars-cents": [
@@ -8491,6 +9094,19 @@
       "A is at",
       "(3, 2) or (5, 3)"
      ]
+    }
+   ]
+  },
+  {
+   "q": "pre-1",
+   "pre": "[2, 2], &quot;coords&quot;: true, &quot;mode&quot;: &quot;arrows&quot;, &quot;route&quot;: &quot;3 right&quot;}]\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem we recall a translation.</p><h4>Teaching point</h4><p>A translation slides a shape;",
+   "add": [
+    {
+     "k": "quadgrid"
+    },
+    {
+     "k": "coordgrid"
     }
    ]
   }
@@ -9094,6 +9710,46 @@
        "2, 6, 6, 3"
       ]
      }
+    }
+   ]
+  },
+  {
+   "q": "wedo-0",
+   "pre": "t;rows&quot;: 10}, {&quot;k&quot;: &quot;ruler&quot;, &quot;unit&quot;: &quot;cm&quot;, &quot;length&quot;: 15}]\"></div>",
+   "post": "<h4>Introduce</h4><p>Talk first. Listen for: “Aisha is right because the day goes across and the distance goes up.”</p><",
+   "add": [
+    {
+     "k": "coordgrid"
+    }
+   ]
+  },
+  {
+   "q": "wedo-2",
+   "pre": "line&quot;, &quot;from&quot;: 50, &quot;to&quot;: 60, &quot;step&quot;: 1, &quot;labels&quot;: &quot;all&quot;}]\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem we check Dalal's point.</p><h4>Teaching point</h4><p>Each line is worth 10, so 51 i",
+   "add": [
+    {
+     "k": "numbertrack"
+    }
+   ]
+  },
+  {
+   "q": "wedo-3",
+   "pre": " &quot;all&quot;}, {&quot;k&quot;: &quot;ruler&quot;, &quot;unit&quot;: &quot;cm&quot;, &quot;length&quot;: 15}]\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem we check 3 sentences.</p><h4>Teaching point</h4><p>Time goes across; scales can go ",
+   "add": [
+    {
+     "k": "coordgrid"
+    }
+   ]
+  },
+  {
+   "q": "youdo-1",
+   "pre": "iv class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;coordgrid&quot;, &quot;xmax&quot;: 6, &quot;ymax&quot;: 6}]\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem we choose the axis.</p><h4>Teaching point</h4><p>★ Time goes across: horizontal.</p",
+   "add": [
+    {
+     "k": "coordgrid"
     }
    ]
   }
@@ -9845,6 +10501,36 @@
        "a) 1 g"
       ]
      }
+    }
+   ]
+  },
+  {
+   "q": "youdo-6",
+   "pre": "e mass is the 2 weights added together.”</p><h5>More ideas</h5><p>There are 3 masses: 30 g, 60 g and 70 g.</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;say&quot;, &quot;prompt&quot;: &quot;Tell me 1 answer that work",
+   "add": [
+    {
+     "k": "partwhole"
+    }
+   ]
+  },
+  {
+   "q": "youdo-7",
+   "pre": "e&quot;: 30, &quot;max&quot;: 100, &quot;step&quot;: 10, &quot;minor&quot;: 4, &quot;unit&quot;: &quot;g&quot;}]\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem we explain why.</p><h4>Teaching point</h4><p>Cubes can be different sizes; a gram i",
+   "add": [
+    {
+     "k": "balance"
+    }
+   ]
+  },
+  {
+   "q": "youdo-8",
+   "pre": "s the smaller number of grams.”</p><h5>More ideas</h5><p>Check: B is the greater number. Both are past 50.</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;say&quot;, &quot;prompt&quot;: &quot;Tell me 1 answer that work",
+   "add": [
+    {
+     "k": "numbertrack"
     }
    ]
   }
@@ -14764,6 +15450,36 @@
      }
     }
    ]
+  },
+  {
+   "q": "youdo-6",
+   "pre": "uot;rows&quot;: 5}]\"></div><h5>Teacher words</h5><p>“Build 9 whole squares, then parts make about 1 more.”</p></details>",
+   "post": "",
+   "add": [
+    {
+     "k": "grid"
+    }
+   ]
+  },
+  {
+   "q": "youdo-6",
+   "pre": "uot;rows&quot;: 5}]\"></div><h5>Teacher words</h5><p>“Build 9 whole squares, then parts make about 1 more.”</p></details>",
+   "post": "</div>",
+   "add": [
+    {
+     "k": "grid"
+    }
+   ]
+  },
+  {
+   "q": "exit-1",
+   "pre": "quot;, &quot;cols&quot;: 7, &quot;rows&quot;: 5}]\"></div><h5>Teacher words</h5><p>“Each square is 100 m².”</p></details>",
+   "post": "",
+   "add": [
+    {
+     "k": "barmodel"
+    }
+   ]
   }
  ],
  "g4-customary-capacity-cups-pints-quarts-and-gallons": [
@@ -14890,6 +15606,6282 @@
        ]
       ]
      }
+    }
+   ]
+  },
+  {
+   "q": "ido-0",
+   "pre": "ot;: &quot;quarts&quot;, &quot;answer&quot;: 4}]\"></div><h5>Teacher words</h5><p>“4 quarts fill 1 gallon.”</p></details>",
+   "post": "",
+   "items": [
+    {
+     "old": {
+      "k": "ratiotable",
+      "rows": [
+       "gal",
+       "qt"
+      ],
+      "pairs": [
+       [
+        1,
+        4
+       ]
+      ]
+     },
+     "new": {
+      "k": "barmodel"
+     }
+    }
+   ]
+  },
+  {
+   "q": "youdo-0",
+   "pre": "&quot;: &quot;qt-pt&quot;, &quot;rows&quot;: [1]}]\"></div><h5>Teacher words</h5><p>“2 pints fill 1 quart.”</p></details>",
+   "post": "",
+   "items": [
+    {
+     "old": {
+      "k": "ratiotable",
+      "rows": [
+       "qt",
+       "pt"
+      ],
+      "pairs": [
+       [
+        1,
+        2
+       ]
+      ]
+     },
+     "new": {
+      "k": "barmodel"
+     }
+    }
+   ]
+  },
+  {
+   "q": "youdo-0",
+   "pre": "&quot;: &quot;qt-pt&quot;, &quot;rows&quot;: [1]}]\"></div><h5>Teacher words</h5><p>“2 pints fill 1 quart.”</p></details>",
+   "post": "</div><div class=\"gq\"><div class=\"gqh\">2 · ★</div><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;convert&quot;, ",
+   "items": [
+    {
+     "old": {
+      "k": "ratiotable",
+      "rows": [
+       "qt",
+       "pt"
+      ],
+      "pairs": [
+       [
+        1,
+        2
+       ]
+      ]
+     },
+     "new": {
+      "k": "barmodel"
+     }
+    }
+   ]
+  },
+  {
+   "q": "ido-1",
+   "pre": ", &quot;rows&quot;: [1, 2, 3, 4]}]\"></div><h5>Teacher words</h5><p>“Each gallon is 4 quarts. Count in 4s.”</p></details>",
+   "post": "",
+   "items": [
+    {
+     "old": {
+      "k": "ratiotable",
+      "rows": [
+       "gal",
+       "qt"
+      ],
+      "pairs": [
+       [
+        1,
+        4
+       ],
+       [
+        2,
+        8
+       ],
+       [
+        3,
+        12
+       ],
+       [
+        4,
+        16
+       ]
+      ]
+     },
+     "new": {
+      "k": "barmodel"
+     }
+    }
+   ]
+  },
+  {
+   "q": "ido-2",
+   "pre": "quot;answer&quot;: 6}]\"></div><h5>Teacher words</h5><p>“Each quart is 2 pints. 3 quarts is 3 groups of 2.”</p></details>",
+   "post": "",
+   "items": [
+    {
+     "old": {
+      "k": "ratiotable",
+      "rows": [
+       "qt",
+       "pt"
+      ],
+      "pairs": [
+       [
+        1,
+        2
+       ],
+       [
+        2,
+        4
+       ],
+       [
+        3,
+        6
+       ]
+      ]
+     },
+     "new": {
+      "k": "barmodel"
+     }
+    }
+   ]
+  },
+  {
+   "q": "wedo-1",
+   "pre": " &quot;pt-c&quot;, &quot;rows&quot;: [1, 2, 3, 5]}]\"></div><h5>Teacher words</h5><p>“Each pint is 2 cups.”</p></details>",
+   "post": "",
+   "items": [
+    {
+     "old": {
+      "k": "ratiotable",
+      "rows": [
+       "pt",
+       "c"
+      ],
+      "pairs": [
+       [
+        1,
+        2
+       ],
+       [
+        2,
+        4
+       ],
+       [
+        3,
+        6
+       ],
+       [
+        5,
+        10
+       ]
+      ]
+     },
+     "new": {
+      "k": "barmodel"
+     }
+    }
+   ]
+  },
+  {
+   "q": "wedo-2",
+   "pre": "quarts&quot;, &quot;answer&quot;: 8}]\"></div><h5>Teacher words</h5><p>“2 gallons is 2 groups of 4 quarts.”</p></details>",
+   "post": "",
+   "items": [
+    {
+     "old": {
+      "k": "ratiotable",
+      "rows": [
+       "gal",
+       "qt"
+      ],
+      "pairs": [
+       [
+        1,
+        4
+       ],
+       [
+        2,
+        8
+       ]
+      ]
+     },
+     "new": {
+      "k": "barmodel"
+     }
+    }
+   ]
+  },
+  {
+   "q": "wedo-3",
+   "pre": "swer&quot;: 6}]\"></div><h5>Teacher words</h5><p>“A quart is bigger than a pint. 3 quarts make more pints.”</p></details>",
+   "post": "",
+   "items": [
+    {
+     "old": {
+      "k": "ratiotable",
+      "rows": [
+       "qt",
+       "pt"
+      ],
+      "pairs": [
+       [
+        1,
+        2
+       ],
+       [
+        3,
+        6
+       ]
+      ]
+     },
+     "new": {
+      "k": "barmodel"
+     }
+    }
+   ]
+  },
+  {
+   "q": "youdo-1",
+   "pre": "it&quot;: &quot;cups&quot;, &quot;answer&quot;: 8}]\"></div><h5>Teacher words</h5><p>“Each pint is 2 cups.”</p></details>",
+   "post": "",
+   "items": [
+    {
+     "old": {
+      "k": "ratiotable",
+      "rows": [
+       "pt",
+       "c"
+      ],
+      "pairs": [
+       [
+        1,
+        2
+       ],
+       [
+        4,
+        8
+       ]
+      ]
+     },
+     "new": {
+      "k": "barmodel"
+     }
+    }
+   ]
+  },
+  {
+   "q": "youdo-1",
+   "pre": "it&quot;: &quot;cups&quot;, &quot;answer&quot;: 8}]\"></div><h5>Teacher words</h5><p>“Each pint is 2 cups.”</p></details>",
+   "post": "</div><div class=\"gq\"><div class=\"gqh\">3 · ★</div><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;convert&quot;, ",
+   "items": [
+    {
+     "old": {
+      "k": "ratiotable",
+      "rows": [
+       "pt",
+       "c"
+      ],
+      "pairs": [
+       [
+        1,
+        2
+       ],
+       [
+        4,
+        8
+       ]
+      ]
+     },
+     "new": {
+      "k": "barmodel"
+     }
+    }
+   ]
+  },
+  {
+   "q": "youdo-2",
+   "pre": " &quot;qt-pt&quot;, &quot;rows&quot;: [1, 2, 4]}]\"></div><h5>Teacher words</h5><p>“Each quart is 2 pints.”</p></details>",
+   "post": "",
+   "items": [
+    {
+     "old": {
+      "k": "ratiotable",
+      "rows": [
+       "qt",
+       "pt"
+      ],
+      "pairs": [
+       [
+        1,
+        2
+       ],
+       [
+        2,
+        4
+       ],
+       [
+        4,
+        8
+       ]
+      ]
+     },
+     "new": {
+      "k": "barmodel"
+     }
+    }
+   ]
+  },
+  {
+   "q": "youdo-2",
+   "pre": " &quot;qt-pt&quot;, &quot;rows&quot;: [1, 2, 4]}]\"></div><h5>Teacher words</h5><p>“Each quart is 2 pints.”</p></details>",
+   "post": "</div><div class=\"gq\"><div class=\"gqh\">4 · ★★</div><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;convert&quot;,",
+   "items": [
+    {
+     "old": {
+      "k": "ratiotable",
+      "rows": [
+       "qt",
+       "pt"
+      ],
+      "pairs": [
+       [
+        1,
+        2
+       ],
+       [
+        2,
+        4
+       ],
+       [
+        4,
+        8
+       ]
+      ]
+     },
+     "new": {
+      "k": "barmodel"
+     }
+    }
+   ]
+  },
+  {
+   "q": "youdo-3",
+   "pre": "uarts&quot;, &quot;answer&quot;: 20}]\"></div><h5>Teacher words</h5><p>“5 gallons is 5 groups of 4 quarts.”</p></details>",
+   "post": "",
+   "items": [
+    {
+     "old": {
+      "k": "ratiotable",
+      "rows": [
+       "gal",
+       "qt"
+      ],
+      "pairs": [
+       [
+        1,
+        4
+       ],
+       [
+        5,
+        20
+       ]
+      ]
+     },
+     "new": {
+      "k": "barmodel"
+     }
+    }
+   ]
+  },
+  {
+   "q": "youdo-3",
+   "pre": "uarts&quot;, &quot;answer&quot;: 20}]\"></div><h5>Teacher words</h5><p>“5 gallons is 5 groups of 4 quarts.”</p></details>",
+   "post": "</div><div class=\"gq\"><div class=\"gqh\">5 · ★★</div><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;convert&quot;,",
+   "items": [
+    {
+     "old": {
+      "k": "ratiotable",
+      "rows": [
+       "gal",
+       "qt"
+      ],
+      "pairs": [
+       [
+        1,
+        4
+       ],
+       [
+        5,
+        20
+       ]
+      ]
+     },
+     "new": {
+      "k": "barmodel"
+     }
+    }
+   ]
+  },
+  {
+   "q": "exit-0",
+   "pre": "uot;: &quot;pints&quot;, &quot;answer&quot;: 12}]\"></div><h5>Teacher words</h5><p>“Each quart is 2 pints.”</p></details>",
+   "post": "</div><div class=\"gq\"><div class=\"gqh\">Exit 2</div><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;convert&quot;,",
+   "items": [
+    {
+     "old": {
+      "k": "ratiotable",
+      "rows": [
+       "qt",
+       "pt"
+      ],
+      "pairs": [
+       [
+        1,
+        2
+       ],
+       [
+        6,
+        12
+       ]
+      ]
+     },
+     "new": {
+      "k": "barmodel"
+     }
+    }
+   ]
+  },
+  {
+   "q": "exit-1",
+   "pre": "uot;gal-qt&quot;, &quot;rows&quot;: [1, 2, 3]}]\"></div><h5>Teacher words</h5><p>“Each gallon is 4 quarts.”</p></details>",
+   "post": "</div>",
+   "items": [
+    {
+     "old": {
+      "k": "ratiotable",
+      "rows": [
+       "gal",
+       "qt"
+      ],
+      "pairs": [
+       [
+        1,
+        4
+       ],
+       [
+        2,
+        8
+       ],
+       [
+        3,
+        12
+       ]
+      ]
+     },
+     "new": {
+      "k": "barmodel"
+     }
+    }
+   ]
+  },
+  {
+   "q": "youdo-5",
+   "pre": "t;, &quot;unit&quot;: &quot;pints&quot;}]\"></div><h5>Teacher words</h5><p>“Same unit first. Then compare.”</p></details>",
+   "post": "",
+   "items": [
+    {
+     "old": {
+      "k": "ratiotable",
+      "rows": [
+       "qt",
+       "pt"
+      ],
+      "pairs": [
+       [
+        1,
+        2
+       ],
+       [
+        3,
+        6
+       ]
+      ]
+     },
+     "new": {
+      "k": "barmodel"
+     }
+    }
+   ]
+  },
+  {
+   "q": "youdo-6",
+   "pre": "p>“It takes more small units to make the same amount.”</p><h5>More ideas</h5><p>These are the only 2 ways.</p></details>",
+   "post": "",
+   "add": [
+    {
+     "k": "barmodel"
+    },
+    {
+     "k": "equalgroups"
+    }
+   ]
+  },
+  {
+   "q": "youdo-6",
+   "pre": "p>“It takes more small units to make the same amount.”</p><h5>More ideas</h5><p>These are the only 2 ways.</p></details>",
+   "post": "</div>",
+   "add": [
+    {
+     "k": "barmodel"
+    },
+    {
+     "k": "equalgroups"
+    }
+   ]
+  },
+  {
+   "q": "youdo-7",
+   "pre": "her words</h5><p>“We can exchange 1 quart for 2 pints.”</p><h5>More ideas</h5><p>Also 1 quart and 6 pints.</p></details>",
+   "post": "",
+   "add": [
+    {
+     "k": "barmodel"
+    },
+    {
+     "k": "partwhole"
+    }
+   ]
+  }
+ ],
+ "g1-10s-on-the-number-line-to-100": [
+  {
+   "q": "youdo-15",
+   "pre": "er words</h5><p>“The line counts in 10s.”</p><h5>More ideas</h5><p>50, 60, 70, 80. Do not count 40 and 90.</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;say&quot;, &quot;prompt&quot;: &quot;Tell me 1 answer that work",
+   "add": [
+    {
+     "k": "bundles"
+    }
+   ]
+  }
+ ],
+ "g1-add-equal-groups": [
+  {
+   "q": "youdo-7",
+   "pre": "ls=\"[{&quot;k&quot;: &quot;equalgroups&quot;, &quot;groups&quot;: 3, &quot;each&quot;: 2, &quot;total&quot;: 6}]\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem we explain why it is not equal groups.</p><h4>Teaching point</h4><p>★★★ Assessment ",
+   "add": [
+    {
+     "k": "equalgroups"
+    }
+   ]
+  },
+  {
+   "q": "youdo-10",
+   "pre": "al when each one has the same number.”</p><h5>More ideas</h5><p>6 in each group works too: 6 + 6 + 6 = 18.</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;say&quot;, &quot;prompt&quot;: &quot;Tell me 1 answer that work",
+   "items": [
+    {
+     "old": {
+      "k": "coins",
+      "coins": [
+       10,
+       10
+      ]
+     },
+     "new": {
+      "k": "equalgroups"
+     }
+    }
+   ]
+  }
+ ],
+ "g1-choose-notes-and-coins": [
+  {
+   "q": "youdo-7",
+   "pre": "><p>“Each pair of notes makes an amount.”</p><h5>More ideas</h5><p>QR 15, QR 11, QR 10 and QR 6. 4 totals.</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;say&quot;, &quot;prompt&quot;: &quot;Tell me 1 answer that work",
+   "add": [
+    {
+     "k": "datatable"
+    }
+   ]
+  }
+ ],
+ "g1-compare-amounts-of-money": [
+  {
+   "q": "pre-0",
+   "pre": "gtools\" data-tools=\"[{&quot;k&quot;: &quot;coins&quot;, &quot;coins&quot;: [10, 10, 10], &quot;bills&quot;: []}]\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem we count coins.</p><h4>Teaching point</h4><p>3 coins of 10 dh: 10, 20, 30.</p><h4>H",
+   "items": [
+    {
+     "old": {
+      "k": "rod",
+      "n": 3
+     },
+     "new": {
+      "k": "bundles"
+     }
+    }
+   ]
+  },
+  {
+   "q": "pre-2",
+   "pre": " class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;coins&quot;, &quot;coins&quot;: [5], &quot;bills&quot;: [5]}]\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem we find the note.</p><h4>Teaching point</h4><p>Riyals (QR) are notes; dirhams (dh) ",
+   "add": [
+    {
+     "k": "sorter"
+    }
+   ]
+  },
+  {
+   "q": "wedo-2",
+   "pre": "ot;: [1], &quot;bills&quot;: [1]}, {&quot;k&quot;: &quot;compare&quot;, &quot;a&quot;: 23, &quot;b&quot;: 2300}]\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem we look at the units.</p><h4>Teaching point</h4><p>QR 23 is 23 riyal notes; 23 dh i",
+   "add": [
+    {
+     "k": "bundles"
+    }
+   ]
+  },
+  {
+   "q": "exit-1",
+   "pre": "0, 10, 10], &quot;bills&quot;: []}, {&quot;k&quot;: &quot;compare&quot;, &quot;a&quot;: 30, &quot;b&quot;: 300}]\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem we look at the units.</p><h4>Teaching point</h4><p>QR 3 is 300 dh: more than 30 dh.",
+   "add": [
+    {
+     "k": "bundles"
+    }
+   ]
+  },
+  {
+   "q": "youdo-6",
+   "pre": "</h5><p>“QR 1 is worth more than 40 dh.”</p><h5>More ideas</h5><p>1, 2, 3 and 4. Compare the riyals first.</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;say&quot;, &quot;prompt&quot;: &quot;Tell me 1 answer that work",
+   "add": [
+    {
+     "k": "numbertrack"
+    }
+   ]
+  },
+  {
+   "q": "exit-0",
+   "pre": " &quot;a&quot;: 4, &quot;b&quot;: 7}, {&quot;k&quot;: &quot;compare&quot;, &quot;a&quot;: 30, &quot;b&quot;: 3}]\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem we compare riyals and dirhams.</p><h4>Teaching point</h4><p>Riyals first (4 &lt; 7)",
+   "add": [
+    {
+     "k": "coins"
+    }
+   ]
+  },
+  {
+   "q": "youdo-5",
+   "pre": "s&quot;: [], &quot;bills&quot;: [2]}, {&quot;k&quot;: &quot;compare&quot;, &quot;a&quot;: 20, &quot;b&quot;: 2}]\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem we choose the greatest.</p><h4>Teaching point</h4><p>QR 5 is the most riyals; then ",
+   "add": [
+    {
+     "k": "datatable"
+    }
+   ]
+  },
+  {
+   "q": "youdo-8",
+   "pre": "Look at what each coin is worth.”</p><h5>More ideas</h5><p>Check: count the coins. Then count the dirhams.</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;say&quot;, &quot;prompt&quot;: &quot;Tell me 1 answer that work",
+   "add": [
+    {
+     "k": "datatable"
+    }
+   ]
+  }
+ ],
+ "g1-compare-objects": [
+  {
+   "q": "youdo-13",
+   "pre": "ords</h5><p>“Fewer tens makes a smaller number.”</p><h5>More ideas</h5><p>0, 1 and 2. 3 tens 8 ones is 38.</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;say&quot;, &quot;prompt&quot;: &quot;Tell me 1 answer that work",
+   "add": [
+    {
+     "k": "hundred"
+    }
+   ]
+  }
+ ],
+ "g1-count-edges-on-3d-shapes": [
+  {
+   "q": "pre-0",
+   "pre": "uot;cuboid&quot;]}]\"></div><h5>Teacher words</h5><p>“A face is a flat surface. A rectangular prism has 6.”</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: &quot;fingers&quot;, &quot;pro",
+   "items": [
+    {
+     "old": {
+      "k": "nets",
+      "shape": "cuboid"
+     },
+     "new": {
+      "k": "partwhole"
+     }
+    }
+   ]
+  },
+  {
+   "q": "pre-2",
+   "pre": "uot;], &quot;show&quot;: [&quot;faces&quot;]}]\"></div><h5>Teacher words</h5><p>“Curved surfaces can roll.”</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;point&quot;, &quot;prompt&quot;: &quot;Point to the shape that ",
+   "items": [
+    {
+     "old": {
+      "k": "nets",
+      "shape": "cube"
+     },
+     "new": {
+      "k": "sorter"
+     }
+    }
+   ]
+  },
+  {
+   "q": "ido-0",
+   "pre": "uot;edges&quot;]}]\"></div><h5>Teacher words</h5><p>“An edge is where 2 surfaces meet. Top, bottom, sides.”</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: &quot;number&quot;, &quot;prom",
+   "items": [
+    {
+     "old": {
+      "k": "nets",
+      "shape": "cuboid"
+     },
+     "new": {
+      "k": "counters"
+     }
+    }
+   ]
+  },
+  {
+   "q": "ido-1",
+   "pre": "&quot;: [&quot;edges&quot;]}]\"></div><h5>Teacher words</h5><p>“Count the bottom, then the edges going up.”</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: &quot;fingers&quot;, &quot;pro",
+   "items": [
+    {
+     "old": {
+      "k": "nets",
+      "shape": "square pyramid"
+     },
+     "new": {
+      "k": "counters"
+     }
+    }
+   ]
+  },
+  {
+   "q": "wedo-0",
+   "pre": "ces&quot;, &quot;faces&quot;]}]\"></div><h5>Teacher words</h5><p>“Edges are the lines where surfaces meet.”</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;point&quot;, &quot;prompt&quot;: &quot;Point to the cube that s",
+   "items": [
+    {
+     "old": {
+      "k": "nets",
+      "shape": "cube"
+     },
+     "new": {
+      "k": "sorter"
+     }
+    }
+   ]
+  },
+  {
+   "q": "wedo-1",
+   "pre": "t;show&quot;: [&quot;edges&quot;]}]\"></div><h5>Teacher words</h5><p>“Turn it. Count the hidden edges too.”</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: &quot;yesno&quot;, &quot;promp",
+   "items": [
+    {
+     "old": {
+      "k": "nets",
+      "shape": "cube"
+     },
+     "new": {
+      "k": "counters"
+     }
+    }
+   ]
+  },
+  {
+   "q": "youdo-0",
+   "pre": "&quot;, &quot;shapes&quot;: [&quot;cube&quot;]}]\"></div><h5>Teacher words</h5><p>“Top, bottom, sides: 12.”</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: &quot;number&quot;, &quot;prom",
+   "items": [
+    {
+     "old": {
+      "k": "nets",
+      "shape": "cube"
+     },
+     "new": {
+      "k": "counters"
+     }
+    }
+   ]
+  },
+  {
+   "q": "youdo-1",
+   "pre": "uot;, &quot;shapes&quot;: [&quot;cuboid&quot;]}]\"></div><h5>Teacher words</h5><p>“Top, bottom, sides: 12.”</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: &quot;number&quot;, &quot;prom",
+   "items": [
+    {
+     "old": {
+      "k": "nets",
+      "shape": "cuboid"
+     },
+     "new": {
+      "k": "counters"
+     }
+    }
+   ]
+  },
+  {
+   "q": "youdo-3",
+   "pre": "apes&quot;: [&quot;cube&quot;, &quot;cuboid&quot;]}]\"></div><h5>Teacher words</h5><p>“Both have 12 edges.”</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: &quot;yesno&quot;, &quot;promp",
+   "items": [
+    {
+     "old": {
+      "k": "nets",
+      "shape": "cube"
+     },
+     "new": {
+      "k": "counters"
+     }
+    }
+   ]
+  },
+  {
+   "q": "youdo-6",
+   "pre": "uare pyramid&quot;]}]\"></div><h5>Teacher words</h5><p>“Faces and edges are not the same. Count the edges.”</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: &quot;yesno&quot;, &quot;promp",
+   "items": [
+    {
+     "old": {
+      "k": "nets",
+      "shape": "square pyramid"
+     },
+     "new": {
+      "k": "counters"
+     }
+    }
+   ]
+  },
+  {
+   "q": "youdo-10",
+   "pre": " words</h5><p>“An edge is where 2 faces meet.”</p><h5>More ideas</h5><p>A has 12, C has 9, D has 12 edges.</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;say&quot;, &quot;prompt&quot;: &quot;Tell me 1 answer that work",
+   "items": [
+    {
+     "old": {
+      "k": "shapes2d",
+      "shapes": [
+       "hexagon"
+      ]
+     },
+     "new": {
+      "k": "datatable"
+     }
+    }
+   ]
+  },
+  {
+   "q": "exit-0",
+   "pre": "apes&quot;: [&quot;triangular prism&quot;]}]\"></div><h5>Teacher words</h5><p>“Front, back, long edges: 9.”</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: &quot;fingers&quot;, &quot;pro",
+   "items": [
+    {
+     "old": {
+      "k": "nets",
+      "shape": "triangular prism"
+     },
+     "new": {
+      "k": "counters"
+     }
+    }
+   ]
+  },
+  {
+   "q": "youdo-4",
+   "pre": "t;cylinder&quot;, &quot;cuboid&quot;]}]\"></div><h5>Teacher words</h5><p>“Edges can be straight or curved.”</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: &quot;fingers&quot;, &quot;pro",
+   "items": [
+    {
+     "old": {
+      "k": "nets",
+      "shape": "square pyramid"
+     },
+     "new": {
+      "k": "counters"
+     }
+    }
+   ]
+  },
+  {
+   "q": "youdo-5",
+   "pre": " [&quot;cube&quot;, &quot;triangular pyramid&quot;]}]\"></div><h5>Teacher words</h5><p>“12 is more than 6.”</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;point&quot;, &quot;prompt&quot;: &quot;Point to the shape that ",
+   "items": [
+    {
+     "old": {
+      "k": "nets",
+      "shape": "cube"
+     },
+     "new": {
+      "k": "numberline"
+     }
+    }
+   ]
+  },
+  {
+   "q": "exit-1",
+   "pre": "&quot;triangular prism&quot;]}]\"></div><h5>Teacher words</h5><p>“One shape with odd edges makes it False.”</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: &quot;word&quot;, &quot;prompt",
+   "items": [
+    {
+     "old": {
+      "k": "nets",
+      "shape": "cube"
+     },
+     "new": {
+      "k": "datatable"
+     }
+    }
+   ]
+  },
+  {
+   "q": "youdo-7",
+   "pre": "“Count the edges, then compare the numbers.”</p><h5>More ideas</h5><p>12 is more than 0. 9 is more than 8.</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;say&quot;, &quot;prompt&quot;: &quot;Tell me 1 answer that work",
+   "items": [
+    {
+     "old": {
+      "k": "shapes2d",
+      "shapes": [
+       "hexagon"
+      ]
+     },
+     "new": {
+      "k": "datatable"
+     }
+    }
+   ]
+  }
+ ],
+ "g1-count-faces-on-3d-shapes": [
+  {
+   "q": "pre-0",
+   "pre": "uot;hideNames&quot;: true}]\"></div><h5>Teacher words</h5><p>“All the faces of a cube are the same square.”</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;point&quot;, &quot;prompt&quot;: &quot;Point to a cube.&quot;, ",
+   "items": [
+    {
+     "old": {
+      "k": "nets",
+      "shape": "cube"
+     },
+     "new": {
+      "k": "sorter"
+     }
+    }
+   ]
+  },
+  {
+   "q": "ido-0",
+   "pre": ";faces&quot;, &quot;net&quot;]}]\"></div><h5>Teacher words</h5><p>“The net shows every face flat. 6 faces.”</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: &quot;fingers&quot;, &quot;pro",
+   "items": [
+    {
+     "old": {
+      "k": "nets",
+      "shape": "cuboid"
+     },
+     "new": {
+      "k": "partwhole"
+     }
+    }
+   ]
+  },
+  {
+   "q": "youdo-1",
+   "pre": "oid&quot;]}]\"></div><h5>Teacher words</h5><p>“Standing up or lying down, a rectangular prism has 6 faces.”</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: &quot;fingers&quot;, &quot;pro",
+   "items": [
+    {
+     "old": {
+      "k": "nets",
+      "shape": "cuboid"
+     },
+     "new": {
+      "k": "partwhole"
+     }
+    }
+   ]
+  },
+  {
+   "q": "youdo-0",
+   "pre": "apes&quot;: [&quot;cube&quot;]}]\"></div><h5>Teacher words</h5><p>“3 faces at the front, 3 at the back: 6.”</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: &quot;fingers&quot;, &quot;pro",
+   "items": [
+    {
+     "old": {
+      "k": "nets",
+      "shape": "cube"
+     },
+     "new": {
+      "k": "partwhole"
+     }
+    }
+   ]
+  },
+  {
+   "q": "wedo-0",
+   "pre": "ot;faces&quot;, &quot;net&quot;]}]\"></div><h5>Teacher words</h5><p>“The picture hides 3 faces. 3 + 3 = 6.”</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: &quot;yesno&quot;, &quot;promp",
+   "items": [
+    {
+     "old": {
+      "k": "nets",
+      "shape": "cube"
+     },
+     "new": {
+      "k": "partwhole"
+     }
+    }
+   ]
+  },
+  {
+   "q": "youdo-3",
+   "pre": "t;cuboid&quot;]}]\"></div><h5>Teacher words</h5><p>“A rectangular prism has 6 faces too. Khadija is wrong.”</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: &quot;yesno&quot;, &quot;promp",
+   "items": [
+    {
+     "old": {
+      "k": "nets",
+      "shape": "cube"
+     },
+     "new": {
+      "k": "partwhole"
+     }
+    }
+   ]
+  },
+  {
+   "q": "wedo-1",
+   "pre": "ot;: [&quot;faces2d&quot;]}]\"></div><h5>Teacher words</h5><p>“The faces are 2 triangles and 3 rectangles.”</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;say&quot;, &quot;prompt&quot;: &quot;Tell me the answers, then ",
+   "items": [
+    {
+     "old": {
+      "k": "nets",
+      "shape": "triangular prism"
+     },
+     "new": {
+      "k": "partwhole"
+     }
+    }
+   ]
+  },
+  {
+   "q": "exit-1",
+   "pre": "d&quot;]}]\"></div><h5>Teacher words</h5><p>“Do not forget the square face on the bottom. False: it has 5.”</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: &quot;word&quot;, &quot;prompt",
+   "items": [
+    {
+     "old": {
+      "k": "nets",
+      "shape": "square pyramid"
+     },
+     "new": {
+      "k": "partwhole"
+     }
+    }
+   ]
+  },
+  {
+   "q": "ido-1",
+   "pre": "uare pyramid&quot;}]\"></div><h5>Teacher words</h5><p>“Is it flat or curved? We count only the flat faces.”</p></details>",
+   "post": "",
+   "items": [
+    {
+     "old": {
+      "k": "nets",
+      "shape": "square pyramid"
+     },
+     "new": {
+      "k": "datatable"
+     }
+    }
+   ]
+  },
+  {
+   "q": "exit-0",
+   "pre": "uot;cuboid&quot;, &quot;cylinder&quot;]}]\"></div><h5>Teacher words</h5><p>“The curved side is not a face.”</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: &quot;fingers&quot;, &quot;pro",
+   "items": [
+    {
+     "old": {
+      "k": "nets",
+      "shape": "cuboid"
+     },
+     "new": {
+      "k": "datatable"
+     }
+    }
+   ]
+  },
+  {
+   "q": "youdo-4",
+   "pre": " &quot;triangular prism&quot;]}]\"></div><h5>Teacher words</h5><p>“Count every face, also the hidden ones.”</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: &quot;fingers&quot;, &quot;pro",
+   "items": [
+    {
+     "old": {
+      "k": "nets",
+      "shape": "cuboid"
+     },
+     "new": {
+      "k": "datatable"
+     }
+    }
+   ]
+  },
+  {
+   "q": "youdo-6",
+   "pre": " face is a flat side of a shape.”</p><h5>More ideas</h5><p>B, D and E have triangle faces. A and C do not.</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;say&quot;, &quot;prompt&quot;: &quot;Tell me 1 answer that work",
+   "add": [
+    {
+     "k": "sorter"
+    }
+   ]
+  }
+ ],
+ "g1-count-in-fractions-up-to-a-whole": [
+  {
+   "q": "warm-3",
+   "pre": "quot;numberline&quot;, &quot;from&quot;: 0, &quot;to&quot;: 100, &quot;step&quot;: 10, &quot;marks&quot;: [70]}]\"></div>",
+   "post": "<h4>Introduce</h4><p>In this box we read a number line.</p><h4>Teaching point</h4><p>This number line counts in 10s.</p>",
+   "add": [
+    {
+     "k": "numbertrack"
+    }
+   ]
+  }
+ ],
+ "g1-count-sides-on-2d-shapes": [
+  {
+   "q": "pre-0",
+   "pre": "le&quot;], &quot;hideNames&quot;: true}]\"></div><h5>Teacher words</h5><p>“A flat round shape is a circle.”</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;tap&quot;, &quot;card&quot;: &quot;word&quot;, &quot;prompt&quo",
+   "items": [
+    {
+     "old": {
+      "k": "geoboard",
+      "size": 5,
+      "shapes": [
+       [
+        [
+         0,
+         0
+        ],
+        [
+         3,
+         0
+        ],
+        [
+         3,
+         3
+        ],
+        [
+         0,
+         3
+        ]
+       ],
+       [
+        [
+         0,
+         4
+        ],
+        [
+         4,
+         4
+        ],
+        [
+         2,
+         0
+        ]
+       ]
+      ],
+      "show": [
+       "sides"
+      ]
+     },
+     "new": {
+      "k": "sorter"
+     }
+    }
+   ]
+  },
+  {
+   "q": "pre-1",
+   "pre": ">Say which line bends.</li></ol><h5>Teacher words</h5><p>“A curved line bends. A side is always straight.”</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;point&quot;, &quot;prompt&quot;: &quot;Point to the curved line",
+   "items": [
+    {
+     "old": {
+      "k": "geoboard",
+      "size": 5,
+      "shapes": [
+       [
+        [
+         0,
+         0
+        ],
+        [
+         3,
+         0
+        ],
+        [
+         3,
+         3
+        ],
+        [
+         0,
+         3
+        ]
+       ]
+      ],
+      "show": [
+       "sides"
+      ]
+     },
+     "new": {
+      "k": "ruler"
+     }
+    }
+   ]
+  }
+ ],
+ "g1-describe-movement": [
+  {
+   "q": "ido-1",
+   "pre": "de&quot;: [3]}]\"></div><h5>Teacher words</h5><p>“First 3 up. Then 2 right. Do not count the start square.”</p></details>",
+   "post": "",
+   "items": [
+    {
+     "old": {
+      "k": "numbertrack",
+      "from": 0,
+      "to": 6,
+      "marker": 0,
+      "hide": [
+       3
+      ]
+     },
+     "new": {
+      "k": "grid"
+     }
+    }
+   ]
+  },
+  {
+   "q": "wedo-0",
+   "pre": "ot;: 4}]\"></div><h5>Teacher words</h5><p>“We count the squares we move into, not the start. 3 squares up.”</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;say&quot;, &quot;prompt&quot;: &quot;Tell me how many squares a",
+   "items": [
+    {
+     "old": {
+      "k": "numbertrack",
+      "from": 0,
+      "to": 6,
+      "marker": 0
+     },
+     "new": {
+      "k": "grid"
+     }
+    }
+   ]
+  },
+  {
+   "q": "wedo-3",
+   "pre": "t;: 6, &quot;rows&quot;: 4}]\"></div><h5>Teacher words</h5><p>“Two moves make a route: 3 right, then 2 up.”</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: &quot;fingers&quot;, &quot;pro",
+   "items": [
+    {
+     "old": {
+      "k": "numbertrack",
+      "from": 0,
+      "to": 6,
+      "marker": 0
+     },
+     "new": {
+      "k": "grid"
+     }
+    }
+   ]
+  },
+  {
+   "q": "youdo-1",
+   "pre": ";: 4}]\"></div><h5>Teacher words</h5><p>“We count the squares we move into, not the start. 3 squares down.”</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: &quot;fingers&quot;, &quot;pro",
+   "items": [
+    {
+     "old": {
+      "k": "numbertrack",
+      "from": 0,
+      "to": 6,
+      "marker": 0
+     },
+     "new": {
+      "k": "grid"
+     }
+    }
+   ]
+  },
+  {
+   "q": "youdo-8",
+   "pre": ";: 6, &quot;rows&quot;: 4}]\"></div><h5>Teacher words</h5><p>“Two moves make a route: 4 left, then 2 down.”</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: &quot;fingers&quot;, &quot;pro",
+   "items": [
+    {
+     "old": {
+      "k": "numbertrack",
+      "from": 0,
+      "to": 6,
+      "marker": 0
+     },
+     "new": {
+      "k": "grid"
+     }
+    }
+   ]
+  },
+  {
+   "q": "youdo-5",
+   "pre": "id&quot;, &quot;cols&quot;: 6, &quot;rows&quot;: 4}]\"></div><h5>Teacher words</h5><p>“3 up, then 2 right.”</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: &quot;fingers&quot;, &quot;pro",
+   "items": [
+    {
+     "old": {
+      "k": "numbertrack",
+      "from": 0,
+      "to": 6,
+      "marker": 0
+     },
+     "new": {
+      "k": "grid"
+     }
+    }
+   ]
+  },
+  {
+   "q": "youdo-7",
+   "pre": "uot;k&quot;: &quot;grid&quot;, &quot;rows&quot;: 4}]\"></div><h5>Teacher words</h5><p>“1 up, then 3 right.”</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;build&quot;, &quot;prompt&quot;: &quot;Put a counter where it s",
+   "items": [
+    {
+     "old": {
+      "k": "numbertrack",
+      "from": 0,
+      "to": 6,
+      "marker": 0,
+      "hide": [
+       1
+      ]
+     },
+     "new": {
+      "k": "grid"
+     }
+    }
+   ]
+  },
+  {
+   "q": "exit-0",
+   "pre": "quot;k&quot;: &quot;grid&quot;, &quot;rows&quot;: 4}]\"></div><h5>Teacher words</h5><p>“2 left, then 1 up.”</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;build&quot;, &quot;prompt&quot;: &quot;Put a counter where it s",
+   "items": [
+    {
+     "old": {
+      "k": "numbertrack",
+      "from": 0,
+      "to": 6,
+      "marker": 0,
+      "hide": [
+       2
+      ]
+     },
+     "new": {
+      "k": "grid"
+     }
+    }
+   ]
+  },
+  {
+   "q": "exit-1",
+   "pre": ";cols&quot;: 5, &quot;rows&quot;: 3}]\"></div><h5>Teacher words</h5><p>“It faces down, so forward is down.”</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;tap&quot;, &quot;card&quot;: &quot;word&quot;, &quot;prompt&quo",
+   "items": [
+    {
+     "old": {
+      "k": "numbertrack",
+      "from": 0,
+      "to": 5,
+      "marker": 0,
+      "hide": [
+       1
+      ]
+     },
+     "new": {
+      "k": "grid"
+     }
+    }
+   ]
+  },
+  {
+   "q": "youdo-6",
+   "pre": ";rows&quot;: 4}]\"></div><h5>Teacher words</h5><p>“It faces up, so 2 forward is also 2 up. Both are right.”</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;tap&quot;, &quot;card&quot;: &quot;word&quot;, &quot;prompt&quo",
+   "items": [
+    {
+     "old": {
+      "k": "numbertrack",
+      "from": 0,
+      "to": 4,
+      "marker": 0,
+      "hide": [
+       2
+      ]
+     },
+     "new": {
+      "k": "grid"
+     }
+    }
+   ]
+  },
+  {
+   "q": "youdo-9",
+   "pre": " moves in a different order.”</p><h5>More ideas</h5><p>Longer ways also work. Check each move on the grid.</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;say&quot;, &quot;prompt&quot;: &quot;Tell me 1 answer that work",
+   "add": [
+    {
+     "k": "gridmap"
+    },
+    {
+     "k": "datatable"
+    }
+   ],
+   "items": [
+    {
+     "old": {
+      "k": "numbertrack",
+      "from": 0,
+      "to": 4
+     },
+     "new": {
+      "k": "grid"
+     }
+    }
+   ]
+  },
+  {
+   "q": "youdo-10",
+   "pre": "e are 4 directions, so there are 4 stops.”</p><h5>More ideas</h5><p>4 dots: 1 left, 1 right, 1 up, 1 down.</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;say&quot;, &quot;prompt&quot;: &quot;Point and tell me what you",
+   "add": [
+    {
+     "k": "gridmap"
+    },
+    {
+     "k": "datatable"
+    }
+   ],
+   "items": [
+    {
+     "old": {
+      "k": "numbertrack",
+      "from": 0,
+      "to": 6
+     },
+     "new": {
+      "k": "grid"
+     }
+    }
+   ]
+  }
+ ],
+ "g1-draw-pictograms-1-1": [
+  {
+   "q": "youdo-4",
+   "pre": "le&quot;, &quot;hideKey&quot;: true}]\"></div><h5>Teacher words</h5><p>“The key tells what 1 symbol shows.”</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;tap&quot;, &quot;card&quot;: &quot;word&quot;, &quot;prompt&quo",
+   "add": [
+    {
+     "k": "datatable"
+    }
+   ]
+  }
+ ],
+ "g1-equal-and-unequal-parts": [
+  {
+   "q": "pre-2",
+   "pre": ", &quot;color&quot;: &quot;blue&quot;}]}]\"></div><h5>Teacher words</h5><p>“Equal means the same: 3 and 3.”</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;point&quot;, &quot;prompt&quot;: &quot;Point to the 2 towers th",
+   "items": [
+    {
+     "old": {
+      "k": "numrods",
+      "rods": [
+       3,
+       5,
+       3
+      ]
+     },
+     "new": {
+      "k": "counters"
+     }
+    }
+   ]
+  },
+  {
+   "q": "youdo-2",
+   "pre": "li>Count the dots.</li></ol><h5>Teacher words</h5><p>“1 counter on each part. 5 parts, all the same size.”</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: &quot;fingers&quot;, &quot;pro",
+   "items": [
+    {
+     "old": {
+      "k": "geoboard",
+      "size": 5,
+      "shapes": [
+       [
+        [
+         2,
+         0
+        ],
+        [
+         4,
+         1
+        ],
+        [
+         3,
+         4
+        ],
+        [
+         1,
+         4
+        ],
+        [
+         0,
+         1
+        ]
+       ]
+      ],
+      "show": [
+       "sides"
+      ]
+     },
+     "new": {
+      "k": "partition"
+     }
+    }
+   ]
+  },
+  {
+   "q": "youdo-8",
+   "pre": " words</h5><p>“Equal parts are the same size.”</p><h5>More ideas</h5><p>Across, down, or corner to corner.</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;say&quot;, &quot;prompt&quot;: &quot;Point and tell me what you",
+   "items": [
+    {
+     "old": {
+      "k": "counters",
+      "n": 3,
+      "rows": 5
+     },
+     "new": {
+      "k": "paperfold"
+     }
+    }
+   ]
+  }
+ ],
+ "g1-estimate-numbers-on-a-number-line": [
+  {
+   "q": "pre-0",
+   "pre": "uot;planned&quot;: true}}\"></div><h5>Teacher words</h5><p>“1 jump to 10, 9 jumps to 0. 9 is closer to 10.”</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;tap&quot;, &quot;card&quot;: &quot;number&quot;, &quot;prompt&q",
+   "items": [
+    {
+     "old": {
+      "k": "estimateline",
+      "from": 0,
+      "to": 10,
+      "half": true,
+      "ticks": "none",
+      "n": 9
+     },
+     "new": {
+      "k": "tenframe"
+     }
+    }
+   ]
+  },
+  {
+   "q": "pre-1",
+   "pre": "w&quot;: &quot;?&quot;}]}]\"></div><h5>Teacher words</h5><p>“Halfway is the middle: 5 jumps from each end.”</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: &quot;fingers&quot;, &quot;pro",
+   "items": [
+    {
+     "old": {
+      "k": "estimateline",
+      "from": 0,
+      "to": 10,
+      "half": true,
+      "ticks": "none",
+      "n": 5
+     },
+     "new": {
+      "k": "tenframe"
+     }
+    }
+   ]
+  },
+  {
+   "q": "pre-2",
+   "pre": " &quot;show&quot;: &quot;?&quot;}]}]\"></div><h5>Teacher words</h5><p>“Each mark is 10 more. Count in 10s.”</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;tap&quot;, &quot;card&quot;: &quot;number&quot;, &quot;prompt&q",
+   "items": [
+    {
+     "old": {
+      "k": "estimateline",
+      "from": 0,
+      "to": 100,
+      "half": true,
+      "ticks": "none",
+      "n": 30
+     },
+     "new": {
+      "k": "bundles"
+     }
+    }
+   ]
+  },
+  {
+   "q": "ido-0",
+   "pre": ";: [[40, 50, &quot;+10&quot;]]}]\"></div><h5>Teacher words</h5><p>“45 is between 40 and 50. It is halfway.”</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: &quot;number&quot;, &quot;prom",
+   "items": [
+    {
+     "old": {
+      "k": "estimateline",
+      "from": 0,
+      "to": 100,
+      "half": true,
+      "ticks": "none",
+      "n": 45
+     },
+     "new": {
+      "k": "hundred"
+     }
+    }
+   ]
+  },
+  {
+   "q": "exit-0",
+   "pre": ";labels&quot;: &quot;all&quot;}]\"></div><h5>Teacher words</h5><p>“65 is between 60 and 70. It is halfway.”</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;build&quot;, &quot;prompt&quot;: &quot;Use a counter on the num",
+   "items": [
+    {
+     "old": {
+      "k": "estimateline",
+      "from": 0,
+      "to": 100,
+      "half": true,
+      "ticks": "none",
+      "n": 65
+     },
+     "new": {
+      "k": "hundred"
+     }
+    }
+   ]
+  },
+  {
+   "q": "ido-1",
+   "pre": "t;?&quot;}]}]\"></div><h5>Teacher words</h5><p>“58 is between 50 and 60. It is past halfway, closer to 60.”</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: &quot;number&quot;, &quot;prom",
+   "items": [
+    {
+     "old": {
+      "k": "estimateline",
+      "from": 0,
+      "to": 100,
+      "half": true,
+      "ticks": "none",
+      "n": 58
+     },
+     "new": {
+      "k": "hundred"
+     }
+    }
+   ]
+  },
+  {
+   "q": "wedo-0",
+   "pre": "uot;: 72, &quot;show&quot;: &quot;?&quot;}], &quot;step&quot;: 10, &quot;to&quot;: 100}]\"></div></details></p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;tap&quot;, &quot;card&quot;: &quot;number&quot;, &quot;prompt&q",
+   "items": [
+    {
+     "old": {
+      "k": "estimateline",
+      "from": 0,
+      "to": 100,
+      "half": true,
+      "ticks": "none",
+      "n": 72
+     },
+     "new": {
+      "k": "hundred"
+     }
+    }
+   ]
+  },
+  {
+   "q": "youdo-1",
+   "pre": "y between them.</li><li>Find the counter the arrow is closer to.</li></ol><div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;from&quot;: 0, &quot;k&quot;: &quot;numberline&quot;, &quot;labels&quot;: &quot;all&quot;, &quot;step&quot;: 10, &quot;to&quot;: 100}]\"></div></details></p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;tap&quot;, &quot;card&quot;: &quot;number&quot;, &quot;prompt&quot;: &quot;Point to the best estimate.&quot;, &quot;choices&quot;: [45, 52, 65], &quot;answer&quot;: 52, &quot;correct_when&quot;: &quot;Points to or taps 52 (or a number next to ",
+   "items": [
+    {
+     "old": {
+      "k": "estimateline",
+      "from": 0,
+      "to": 100,
+      "half": true,
+      "ticks": "none",
+      "n": 52
+     },
+     "new": {
+      "k": "hundred"
+     }
+    }
+   ]
+  },
+  {
+   "q": "youdo-2",
+   "pre": "y between them.</li><li>Find the counter the arrow is closer to.</li></ol><div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;from&quot;: 0, &quot;k&quot;: &quot;numberline&quot;, &quot;labels&quot;: &quot;all&quot;, &quot;step&quot;: 10, &quot;to&quot;: 100}]\"></div></details></p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;tap&quot;, &quot;card&quot;: &quot;number&quot;, &quot;prompt&quot;: &quot;Point to the best estimate.&quot;, &quot;choices&quot;: [75, 87, 95], &quot;answer&quot;: 87, &quot;correct_when&quot;: &quot;Points to or taps 87 (or a number next to ",
+   "items": [
+    {
+     "old": {
+      "k": "estimateline",
+      "from": 0,
+      "to": 100,
+      "half": true,
+      "ticks": "none",
+      "n": 87
+     },
+     "new": {
+      "k": "hundred"
+     }
+    }
+   ]
+  },
+  {
+   "q": "exit-1",
+   "pre": "all&quot;}]\"></div><h5>Teacher words</h5><p>“42 is between 40 and 50. It is before halfway, closer to 40.”</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;tap&quot;, &quot;card&quot;: &quot;number&quot;, &quot;prompt&q",
+   "items": [
+    {
+     "old": {
+      "k": "estimateline",
+      "from": 0,
+      "to": 100,
+      "half": true,
+      "ticks": "none",
+      "n": 42
+     },
+     "new": {
+      "k": "hundred"
+     }
+    }
+   ]
+  },
+  {
+   "q": "youdo-5",
+   "pre": " 50, 100]}]\"></div><h5>Teacher words</h5><p>“33 is between 30 and 40. It is before halfway, closer to 30.”</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: &quot;number&quot;, &quot;prom",
+   "items": [
+    {
+     "old": {
+      "k": "estimateline",
+      "from": 0,
+      "to": 100,
+      "half": true,
+      "ticks": "none",
+      "n": 33
+     },
+     "new": {
+      "k": "hundred"
+     }
+    }
+   ]
+  },
+  {
+   "q": "wedo-1",
+   "pre": "t;?&quot;}]}]\"></div><h5>Teacher words</h5><p>“28 is between 20 and 30. It is past halfway, closer to 30.”</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;tap&quot;, &quot;card&quot;: &quot;word&quot;, &quot;prompt&quo",
+   "items": [
+    {
+     "old": {
+      "k": "estimateline",
+      "from": 0,
+      "to": 100,
+      "half": true,
+      "ticks": "none",
+      "n": 22
+     },
+     "new": {
+      "k": "hundred"
+     }
+    }
+   ]
+  },
+  {
+   "q": "youdo-13",
+   "pre": "?&quot;}]}]\"></div><h5>Teacher words</h5><p>“12 is between 10 and 20. It is before halfway, closer to 10.”</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;tap&quot;, &quot;card&quot;: &quot;word&quot;, &quot;prompt&quo",
+   "items": [
+    {
+     "old": {
+      "k": "estimateline",
+      "from": 0,
+      "to": 100,
+      "half": true,
+      "ticks": "none",
+      "n": 18
+     },
+     "new": {
+      "k": "hundred"
+     }
+    }
+   ]
+  },
+  {
+   "q": "wedo-4",
+   "pre": "ot;show&quot;: &quot;?&quot;}]}]\"></div><h5>Teacher words</h5><p>“25 is between 20 and 30. It is halfway.”</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: &quot;word&quot;, &quot;prompt",
+   "items": [
+    {
+     "old": {
+      "k": "estimateline",
+      "from": 0,
+      "to": 100,
+      "half": true,
+      "ticks": "none",
+      "n": 35
+     },
+     "new": {
+      "k": "hundred"
+     }
+    }
+   ]
+  },
+  {
+   "q": "youdo-10",
+   "pre": "ot;show&quot;: &quot;?&quot;}]}]\"></div><h5>Teacher words</h5><p>“75 is between 70 and 80. It is halfway.”</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: &quot;word&quot;, &quot;prompt",
+   "items": [
+    {
+     "old": {
+      "k": "estimateline",
+      "from": 0,
+      "to": 100,
+      "half": true,
+      "ticks": "none",
+      "n": 85
+     },
+     "new": {
+      "k": "hundred"
+     }
+    }
+   ]
+  },
+  {
+   "q": "wedo-2",
+   "pre": "l><div class=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;from&quot;: 0, &quot;k&quot;: &quot;numberline&quot;, &quot;labels&quot;: &quot;all&quot;, &quot;step&quot;: 10, &quot;to&quot;: 100}]\"></div><h5>Teacher words</h5><p>“The tens tell us where to look. The ones tell us how far.”</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;build&quot;, &quot;prompt&quot;: &quot;Use a counter on the number line to show arrows to estimate 43, 97 and sixty-one.&quot;, &quot;correct_when&quot;: &quot;Builds it: 43: just past 40. 97: close to 100. 61: just past 60.&quot;, &quot;tool&",
+   "items": [
+    {
+     "old": {
+      "k": "estimateline",
+      "from": 0,
+      "to": 100,
+      "half": true,
+      "ticks": "none",
+      "n": 43
+     },
+     "new": {
+      "k": "hundred"
+     }
+    }
+   ]
+  },
+  {
+   "q": "youdo-12",
+   "pre": "l><div class=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;from&quot;: 0, &quot;k&quot;: &quot;numberline&quot;, &quot;labels&quot;: &quot;all&quot;, &quot;step&quot;: 10, &quot;to&quot;: 100}]\"></div><h5>Teacher words</h5><p>“The tens tell us where to look. The ones tell us how far.”</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;build&quot;, &quot;prompt&quot;: &quot;Use a counter on the number line to show arrows to estimate 82, 59 and seventy-one.&quot;, &quot;correct_when&quot;: &quot;Builds it: 82: just past 80. 59: close to 60. 71: just past 70.&quot;, &quot;tool",
+   "items": [
+    {
+     "old": {
+      "k": "estimateline",
+      "from": 0,
+      "to": 100,
+      "half": true,
+      "ticks": "none",
+      "n": 82
+     },
+     "new": {
+      "k": "hundred"
+     }
+    }
+   ]
+  },
+  {
+   "q": "youdo-7",
+   "pre": "uot;: 100}]\"></div><h5>Teacher words</h5><p>“23 is between 20 and 30. It is before halfway, closer to 20.”</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;build&quot;, &quot;prompt&quot;: &quot;Use a counter on the num",
+   "items": [
+    {
+     "old": {
+      "k": "estimateline",
+      "from": 0,
+      "to": 100,
+      "half": true,
+      "ticks": "none",
+      "n": 23
+     },
+     "new": {
+      "k": "hundred"
+     }
+    }
+   ]
+  },
+  {
+   "q": "youdo-3",
+   "pre": ";labels&quot;: &quot;all&quot;}]\"></div><h5>Teacher words</h5><p>“55 is between 50 and 60. It is halfway.”</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;build&quot;, &quot;prompt&quot;: &quot;Use a counter on the num",
+   "items": [
+    {
+     "old": {
+      "k": "estimateline",
+      "from": 0,
+      "to": 100,
+      "half": true,
+      "ticks": "none",
+      "n": 15
+     },
+     "new": {
+      "k": "hundred"
+     }
+    }
+   ]
+  },
+  {
+   "q": "youdo-6",
+   "pre": "quot;: [0, 50, 100]}]\"></div><h5>Teacher words</h5><p>“36 and 63 have the same digits but different tens.”</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;match&quot;, &quot;prompt&quot;: &quot;Match each number to its",
+   "items": [
+    {
+     "old": {
+      "k": "estimateline",
+      "from": 0,
+      "to": 100,
+      "half": true,
+      "ticks": "none",
+      "n": 36
+     },
+     "new": {
+      "k": "hundred"
+     }
+    }
+   ]
+  },
+  {
+   "q": "youdo-8",
+   "pre": ";: &quot;ends&quot;}]\"></div><h5>Teacher words</h5><p>“The paint covers 40 to 60. Any number there works.”</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;say&quot;, &quot;prompt&quot;: &quot;Tell me the answers, then ",
+   "items": [
+    {
+     "old": {
+      "k": "estimateline",
+      "from": 0,
+      "to": 100,
+      "half": true,
+      "ticks": "none",
+      "n": 40
+     },
+     "new": {
+      "k": "hundred"
+     }
+    }
+   ]
+  },
+  {
+   "q": "wedo-3",
+   "pre": "t;: 40}]\"></div><h5>Teacher words</h5><p>“This line starts at 30, not 0. Halfway between 30 and 40 is 35.”</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;tap&quot;, &quot;card&quot;: &quot;number&quot;, &quot;prompt&q",
+   "items": [
+    {
+     "old": {
+      "k": "estimateline",
+      "from": 30,
+      "to": 40,
+      "half": true,
+      "ticks": "none",
+      "n": 35
+     },
+     "new": {
+      "k": "hundred"
+     }
+    }
+   ]
+  },
+  {
+   "q": "youdo-11",
+   "pre": "&quot;}]\"></div><h5>Teacher words</h5><p>“This line starts at 80, not 0. Halfway between 80 and 90 is 85.”</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;tap&quot;, &quot;card&quot;: &quot;number&quot;, &quot;prompt&q",
+   "items": [
+    {
+     "old": {
+      "k": "estimateline",
+      "from": 80,
+      "to": 90,
+      "half": true,
+      "ticks": "none",
+      "n": 85
+     },
+     "new": {
+      "k": "hundred"
+     }
+    }
+   ]
+  },
+  {
+   "q": "youdo-0",
+   "pre": "tion.&quot;, &quot;planned&quot;: true}}\"></div><h5>Teacher words</h5><p>“Past halfway means more than 5.”</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;tap&quot;, &quot;card&quot;: &quot;number&quot;, &quot;prompt&q",
+   "items": [
+    {
+     "old": {
+      "k": "estimateline",
+      "from": 0,
+      "to": 10,
+      "half": true,
+      "ticks": "none",
+      "n": 5
+     },
+     "new": {
+      "k": "tenframe"
+     }
+    }
+   ]
+  },
+  {
+   "q": "youdo-4",
+   "pre": "}]\"></div><h5>Teacher words</h5><p>“Past halfway: closer to the end. Before halfway: closer to the start.”</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: &quot;number&quot;, &quot;prom",
+   "items": [
+    {
+     "old": {
+      "k": "estimateline",
+      "from": 30,
+      "to": 40,
+      "half": true,
+      "ticks": "none",
+      "n": 35
+     },
+     "new": {
+      "k": "hundred"
+     }
+    }
+   ]
+  },
+  {
+   "q": "youdo-14",
+   "pre": "h5><p>“Past halfway is closer to the next ten.”</p><h5>More ideas</h5><p>66, 67, 68 and 69. 65 is halfway.</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;say&quot;, &quot;prompt&quot;: &quot;Tell me 1 answer that work",
+   "add": [
+    {
+     "k": "hundred"
+    }
+   ]
+  },
+  {
+   "q": "youdo-9",
+   "pre": "uot;planned&quot;: true}}\"></div><h5>Teacher words</h5><p>“An estimate is a careful guess. Close is good.”</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: &quot;yesno&quot;, &quot;promp",
+   "items": [
+    {
+     "old": {
+      "k": "estimateline",
+      "from": 50,
+      "to": 60,
+      "half": true,
+      "ticks": "none",
+      "n": 55
+     },
+     "new": {
+      "k": "hundred"
+     }
+    }
+   ]
+  }
+ ],
+ "g1-find-a-half": [
+  {
+   "q": "youdo-6",
+   "pre": "s 2 equal groups with none left.”</p><h5>More ideas</h5><p>Only 12, 14 and 16 work. Use counters to check.</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;say&quot;, &quot;prompt&quot;: &quot;Tell me 1 answer that work",
+   "items": [
+    {
+     "old": {
+      "k": "shapes2d",
+      "shapes": [
+       "rectangle",
+       "circle"
+      ]
+     },
+     "new": {
+      "k": "numbertrack"
+     }
+    }
+   ]
+  },
+  {
+   "q": "youdo-9",
+   "pre": "</h5><p>“4 colored and 4 white are equal groups.”</p><h5>More ideas</h5><p>Any 4 of the 8 squares is half.</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;say&quot;, &quot;prompt&quot;: &quot;Point and tell me what you",
+   "add": [
+    {
+     "k": "grid"
+    }
+   ]
+  }
+ ],
+ "g1-find-a-quarter": [
+  {
+   "q": "youdo-6",
+   "pre": ">“A fourth is 1 of 4 equal groups.”</p><h5>More ideas</h5><p>Any number works if all 4 boxes are the same.</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;say&quot;, &quot;prompt&quot;: &quot;Tell me 1 answer that work",
+   "add": [
+    {
+     "k": "equalgroups"
+    }
+   ]
+  },
+  {
+   "q": "youdo-8",
+   "pre": "5>Teacher words</h5><p>“4 equal groups make the whole.”</p><h5>More ideas</h5><p>3 numbers: 12, 16 and 20.</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;say&quot;, &quot;prompt&quot;: &quot;Tell me 1 answer that work",
+   "add": [
+    {
+     "k": "equalgroups"
+    }
+   ]
+  }
+ ],
+ "g1-find-a-third": [
+  {
+   "q": "youdo-8",
+   "pre": "</h5><p>“A third is 1 of 3 equal groups.”</p><h5>More ideas</h5><p>Card 4 does not fit. You need 12 for 4.</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;say&quot;, &quot;prompt&quot;: &quot;Tell me 1 answer that work",
+   "add": [
+    {
+     "k": "numcards"
+    }
+   ]
+  },
+  {
+   "q": "youdo-7",
+   "pre": "he whole. 1 group is a third.”</p><h5>More ideas</h5><p>Any number works. Put the same number in each box.</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;say&quot;, &quot;prompt&quot;: &quot;Tell me 1 answer that work",
+   "add": [
+    {
+     "k": "equalgroups"
+    }
+   ]
+  }
+ ],
+ "g1-find-the-whole": [
+  {
+   "q": "warm-1",
+   "pre": "&quot;: 8, &quot;color&quot;: &quot;green&quot;}]}]\"></div><h5>Teacher words</h5><p>“Taller means higher.”</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;point&quot;, &quot;prompt&quot;: &quot;Point to the taller towe",
+   "add": [
+    {
+     "k": "counters"
+    }
+   ]
+  }
+ ],
+ "g1-lines-of-symmetry-on-shapes": [
+  {
+   "q": "ido-1",
+   "pre": "\"></div><h5>Teacher words</h5><p>“Start at the top, in the middle. Go straight down. Do both sides match?”</p></details>",
+   "post": "",
+   "items": [
+    {
+     "old": {
+      "k": "geoboard",
+      "size": 9,
+      "shapes": [
+       [
+        [
+         3,
+         1
+        ],
+        [
+         5,
+         1
+        ],
+        [
+         5,
+         3
+        ],
+        [
+         7,
+         3
+        ],
+        [
+         7,
+         5
+        ],
+        [
+         5,
+         5
+        ],
+        [
+         5,
+         7
+        ],
+        [
+         3,
+         7
+        ],
+        [
+         3,
+         5
+        ],
+        [
+         1,
+         5
+        ],
+        [
+         1,
+         3
+        ],
+        [
+         3,
+         3
+        ]
+       ]
+      ],
+      "show": [
+       "sides"
+      ],
+      "label": "Stretch a band straight down the middle: do both sides match?"
+     },
+     "new": {
+      "k": "symmetry"
+     }
+    }
+   ]
+  },
+  {
+   "q": "pre-1",
+   "pre": "uot;shapes2d&quot;, &quot;shapes&quot;: [&quot;right triangle&quot;], &quot;show&quot;: [&quot;symmetry&quot;]}]\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem we check if 2 halves are the same.</p><h4>Teaching point</h4><p>Two halves can matc",
+   "add": [
+    {
+     "k": "grid"
+    },
+    {
+     "k": "paperfold"
+    }
+   ]
+  },
+  {
+   "q": "ido-0",
+   "pre": "&quot;: &quot;shapes2d&quot;, &quot;shapes&quot;: [&quot;oval&quot;], &quot;show&quot;: [&quot;symmetry&quot;]}]\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem we fold an oval on a line.</p><h4>Teaching point</h4><p>Fold to test: both halves o",
+   "add": [
+    {
+     "k": "grid"
+    }
+   ]
+  },
+  {
+   "q": "wedo-3",
+   "pre": "t;: &quot;shapes2d&quot;, &quot;shapes&quot;: [&quot;pentagon&quot;], &quot;show&quot;: [&quot;symmetry&quot;]}]\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem we check if Rashid is right.</p><h4>Teaching point</h4><p>The outline can be symmet",
+   "add": [
+    {
+     "k": "shapes2d"
+    }
+   ]
+  },
+  {
+   "q": "youdo-9",
+   "pre": "ot;: &quot;shapes2d&quot;, &quot;shapes&quot;: [&quot;hexagon&quot;], &quot;show&quot;: [&quot;symmetry&quot;]}]\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem we check if Rashid is right.</p><h4>Teaching point</h4><p>The outline can be symmet",
+   "add": [
+    {
+     "k": "shapes2d"
+    }
+   ]
+  },
+  {
+   "q": "youdo-3",
+   "pre": "uot;circle&quot;, &quot;trapezoid&quot;, &quot;right triangle&quot;], &quot;show&quot;: [&quot;symmetry&quot;]}]\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem we check the lines Joud drew.</p><h4>Teaching point</h4><p>★★ Check Joud's lines: v",
+   "add": [
+    {
+     "k": "shapes2d"
+    }
+   ]
+  },
+  {
+   "q": "youdo-6",
+   "pre": " 2 sides match when you fold.”</p><h5>More ideas</h5><p>Check: 2 squares on each side, in matching places.</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;say&quot;, &quot;prompt&quot;: &quot;Point and tell me what you",
+   "items": [
+    {
+     "old": {
+      "k": "shapes2d",
+      "shapes": [
+       "hexagon",
+       "pentagon"
+      ]
+     },
+     "new": {
+      "k": "paperfold"
+     }
+    }
+   ]
+  },
+  {
+   "q": "youdo-7",
+   "pre": "ot;: &quot;shapes2d&quot;, &quot;shapes&quot;: [&quot;hexagon&quot;], &quot;show&quot;: [&quot;symmetry&quot;]}]\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem we draw a 6-sided symmetrical shape.</p><h4>Teaching point</h4><p>★★★ Design a 6-si",
+   "add": [
+    {
+     "k": "grid"
+    }
+   ]
+  }
+ ],
+ "g1-make-the-same-amount-us-dollars-cents": [
+  {
+   "q": "wedo-3",
+   "pre": "quot;: [1, 1, 1, 1, 1]}, {&quot;k&quot;: &quot;coins&quot;, &quot;bills&quot;: [], &quot;coins&quot;: [25, 25]}]\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem we check Wafa.</p><h4>Teaching point</h4><p>5 coins of 1 dh are 5 dh; 2 coins of 25",
+   "add": [
+    {
+     "k": "barmodel"
+    }
+   ]
+  }
+ ],
+ "g1-measure-in-centimetres": [
+  {
+   "q": "ido-0",
+   "pre": "l><h5>Teacher words</h5><p>“Bigger units give a smaller number. We need units that are all the same size.”</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: &quot;fingers&quot;, &quot;pro",
+   "items": [
+    {
+     "old": {
+      "k": "numrods",
+      "rods": [
+       8
+      ]
+     },
+     "new": {
+      "k": "grid"
+     }
+    }
+   ]
+  },
+  {
+   "q": "youdo-6",
+   "pre": "5><p>“We count only the cubes under the line.”</p><h5>More ideas</h5><p>Count the cubes under the line: 5.</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;say&quot;, &quot;prompt&quot;: &quot;Tell me 1 answer that work",
+   "add": [
+    {
+     "k": "counters"
+    }
+   ],
+   "items": [
+    {
+     "old": {
+      "k": "tenframe",
+      "count": 8
+     },
+     "new": {
+      "k": "numbertrack"
+     }
+    }
+   ]
+  },
+  {
+   "q": "exit-1",
+   "pre": "5>Teacher words</h5><p>“Length is the cubes we cover, from the start to the end. The line covers 6 cubes.”</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: &quot;fingers&quot;, &quot;pro",
+   "items": [
+    {
+     "old": {
+      "k": "tenframe",
+      "count": 2,
+      "count2": 6
+     },
+     "new": {
+      "k": "numbertrack"
+     }
+    }
+   ]
+  }
+ ],
+ "g1-missing-number-problems": [
+  {
+   "q": "youdo-4",
+   "pre": "away 5 more, the answer is the same.”</p><h5>More ideas</h5><p>Card 6 does not fit. There are only 2 ways.</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;say&quot;, &quot;prompt&quot;: &quot;Tell me 1 answer that work",
+   "add": [
+    {
+     "k": "numbertrack"
+    },
+    {
+     "k": "partwhole"
+    }
+   ]
+  }
+ ],
+ "g1-o-clock-and-half-past": [
+  {
+   "q": "warm-2",
+   "pre": "lockwise&quot;}]\"></div><h5>Teacher words</h5><p>“Clock hands go clockwise. This turn goes the other way.”</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: &quot;word&quot;, &quot;prompt",
+   "items": [
+    {
+     "old": {
+      "k": "fractioncircles",
+      "den": 4,
+      "shaded": 1
+     },
+     "new": {
+      "k": "numbertrack"
+     }
+    }
+   ]
+  },
+  {
+   "q": "pre-2",
+   "pre": "ot;12:00&quot;, &quot;hands&quot;: false}]\"></div><h5>Teacher words</h5><p>“6 is half way around from 12.”</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: &quot;fingers&quot;, &quot;pro",
+   "items": [
+    {
+     "old": {
+      "k": "fractioncircles",
+      "den": 2,
+      "shaded": 1
+     },
+     "new": {
+      "k": "turns"
+     }
+    },
+    {
+     "old": {
+      "k": "fractionbar",
+      "den": 2,
+      "shaded": 1
+     },
+     "new": {
+      "k": "numbertrack"
+     }
+    }
+   ]
+  },
+  {
+   "q": "ido-1",
+   "pre": "acher words</h5><p>“The long hand has gone half way around. The short hand has gone half way from 4 to 5.”</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;build&quot;, &quot;prompt&quot;: &quot;Move the clock hands to ",
+   "items": [
+    {
+     "old": {
+      "k": "fractioncircles",
+      "den": 2,
+      "shaded": 1
+     },
+     "new": {
+      "k": "turns"
+     }
+    },
+    {
+     "old": {
+      "k": "fractionbar",
+      "den": 2,
+      "shaded": 1
+     },
+     "new": {
+      "k": "timeline"
+     }
+    }
+   ]
+  },
+  {
+   "q": "youdo-3",
+   "pre": "cher words</h5><p>“The long hand has gone half way around. The short hand has gone half way from 9 to 10.”</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;build&quot;, &quot;prompt&quot;: &quot;Move the clock hands to ",
+   "items": [
+    {
+     "old": {
+      "k": "fractioncircles",
+      "den": 2,
+      "shaded": 1
+     },
+     "new": {
+      "k": "turns"
+     }
+    },
+    {
+     "old": {
+      "k": "fractionbar",
+      "den": 2,
+      "shaded": 1
+     },
+     "new": {
+      "k": "timeline"
+     }
+    }
+   ]
+  },
+  {
+   "q": "exit-0",
+   "pre": "acher words</h5><p>“The long hand has gone half way around. The short hand has gone half way from 6 to 7.”</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;build&quot;, &quot;prompt&quot;: &quot;Move the clock hands to ",
+   "items": [
+    {
+     "old": {
+      "k": "fractioncircles",
+      "den": 2,
+      "shaded": 1
+     },
+     "new": {
+      "k": "turns"
+     }
+    },
+    {
+     "old": {
+      "k": "fractionbar",
+      "den": 2,
+      "shaded": 1
+     },
+     "new": {
+      "k": "timeline"
+     }
+    }
+   ]
+  },
+  {
+   "q": "wedo-0",
+   "pre": "acher words</h5><p>“The long hand has gone half way around. The short hand has gone half way from 7 to 8.”</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;point&quot;, &quot;prompt&quot;: &quot;Point to the clock that ",
+   "items": [
+    {
+     "old": {
+      "k": "fractioncircles",
+      "den": 2,
+      "shaded": 1
+     },
+     "new": {
+      "k": "timeline"
+     }
+    }
+   ]
+  },
+  {
+   "q": "wedo-3",
+   "pre": "her words</h5><p>“The long hand has gone half way around. The short hand has gone half way from 11 to 12.”</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: &quot;word&quot;, &quot;prompt",
+   "items": [
+    {
+     "old": {
+      "k": "fractioncircles",
+      "den": 2,
+      "shaded": 1
+     },
+     "new": {
+      "k": "timeline"
+     }
+    }
+   ]
+  },
+  {
+   "q": "youdo-6",
+   "pre": "nute hand is on 12. At half past it is on 6.”</p><h5>More ideas</h5><p>The minute hand must be on 12 or 6.</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;say&quot;, &quot;prompt&quot;: &quot;Tell me 1 answer that work",
+   "add": [
+    {
+     "k": "turns"
+    },
+    {
+     "k": "timeline"
+    }
+   ]
+  },
+  {
+   "q": "youdo-4",
+   "pre": "time&quot;: &quot;10:30&quot;}]\"></div><h5>Teacher words</h5><p>“Half past always has the long hand on 6.”</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;point&quot;, &quot;prompt&quot;: &quot;Point to all the clocks ",
+   "items": [
+    {
+     "old": {
+      "k": "fractioncircles",
+      "den": 2,
+      "shaded": 1
+     },
+     "new": {
+      "k": "turns"
+     }
+    },
+    {
+     "old": {
+      "k": "fractionbar",
+      "den": 2,
+      "shaded": 1
+     },
+     "new": {
+      "k": "datatable"
+     }
+    }
+   ]
+  },
+  {
+   "q": "youdo-8",
+   "pre": "rds</h5><p>“Half past comes between one o'clock and the next.”</p><h5>More ideas</h5><p>There are 3 times.</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;say&quot;, &quot;prompt&quot;: &quot;Tell me 1 answer that work",
+   "add": [
+    {
+     "k": "timeline"
+    },
+    {
+     "k": "datatable"
+    }
+   ]
+  }
+ ],
+ "g1-odd-and-even-numbers": [
+  {
+   "q": "youdo-6",
+   "pre": "</h5><p>“The ones digit tells if a number is even.”</p><h5>More ideas</h5><p>4 numbers. 21 and 41 are odd.</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;say&quot;, &quot;prompt&quot;: &quot;Tell me 1 answer that work",
+   "items": [
+    {
+     "old": {
+      "k": "numbertrack",
+      "from": 10,
+      "to": 22
+     },
+     "new": {
+      "k": "sorter"
+     }
+    }
+   ]
+  }
+ ],
+ "g1-recognise-a-half": [
+  {
+   "q": "youdo-6",
+   "pre": "/h5><p>“A half is 1 of 2 equal parts.”</p><h5>More ideas</h5><p>The other corner-to-corner line works too.</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;say&quot;, &quot;prompt&quot;: &quot;Point and tell me what you",
+   "items": [
+    {
+     "old": {
+      "k": "counters",
+      "n": 2,
+      "rows": 5
+     },
+     "new": {
+      "k": "paperfold"
+     }
+    }
+   ]
+  },
+  {
+   "q": "youdo-7",
+   "pre": "><p>“Two equal shares make two halves.”</p><h5>More ideas</h5><p>Check: the 2 plates have the same number.</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;say&quot;, &quot;prompt&quot;: &quot;Tell me 1 answer that work",
+   "items": [
+    {
+     "old": {
+      "k": "grid"
+     },
+     "new": {
+      "k": "cube"
+     }
+    },
+    {
+     "old": {
+      "k": "shapes2d",
+      "shapes": [
+       "triangle"
+      ]
+     },
+     "new": {
+      "k": "equalgroups"
+     }
+    }
+   ]
+  }
+ ],
+ "g1-recognise-a-third": [
+  {
+   "q": "youdo-9",
+   "pre": " 1 of the 3 equal parts is 1 third.”</p><h5>More ideas</h5><p>There are 6 ways. Each bar has 1 white part.</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;say&quot;, &quot;prompt&quot;: &quot;Point and tell me what you",
+   "add": [
+    {
+     "k": "fractionbar"
+    }
+   ]
+  }
+ ],
+ "g1-recognise-the-equivalence-of-a-half-and-two-quarters": [
+  {
+   "q": "pre-0",
+   "pre": "ools=\"[{&quot;k&quot;: &quot;fractionbar&quot;, &quot;den&quot;: 2, &quot;shaded&quot;: 1, &quot;bars&quot;: 1}]\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem we name the shaded part of a circle.</p><h4>Teaching point</h4><p>Name 1 half.</p><",
+   "items": [
+    {
+     "old": {
+      "k": "fractionbar",
+      "den": 2,
+      "shaded": 1,
+      "bars": 1
+     },
+     "new": {
+      "k": "partition"
+     }
+    }
+   ]
+  },
+  {
+   "q": "ido-1",
+   "pre": ";: 1}, {&quot;k&quot;: &quot;fractionbar&quot;, &quot;den&quot;: 2, &quot;shaded&quot;: 1, &quot;bars&quot;: 1}]\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem we color <span class=\"sfrac\"><span class=\"fn\">2</span><span class=\"fd\">4</span></sp",
+   "items": [
+    {
+     "old": {
+      "k": "fractionbar",
+      "den": 4,
+      "shaded": 2,
+      "bars": 1
+     },
+     "new": {
+      "k": "fractionstrips"
+     }
+    },
+    {
+     "old": {
+      "k": "fractionbar",
+      "den": 2,
+      "shaded": 1,
+      "bars": 1
+     },
+     "new": {
+      "k": "partition"
+     }
+    }
+   ]
+  },
+  {
+   "q": "wedo-0",
+   "pre": ";: 1}, {&quot;k&quot;: &quot;fractionbar&quot;, &quot;den&quot;: 4, &quot;shaded&quot;: 2, &quot;bars&quot;: 1}]\"></div>",
+   "post": "<h4>Introduce</h4><p>Talk first. Listen for: “Amna is right because 2 small parts cover the same space as 1 half.”</p><h",
+   "items": [
+    {
+     "old": {
+      "k": "fractionbar",
+      "den": 2,
+      "shaded": 1,
+      "bars": 1
+     },
+     "new": {
+      "k": "fractionlines"
+     }
+    }
+   ]
+  },
+  {
+   "q": "youdo-6",
+   "pre": " 2 fourths, the same amount as 1 half.”</p><h5>More ideas</h5><p>There are 6 ways. Each way is 1 half too.</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;say&quot;, &quot;prompt&quot;: &quot;Point and tell me what you",
+   "items": [
+    {
+     "old": {
+      "k": "coins",
+      "coins": [
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1
+      ]
+     },
+     "new": {
+      "k": "partition"
+     }
+    }
+   ]
+  }
+ ],
+ "g1-solve-one-step-word-problems-within-20-using-bar-models": [
+  {
+   "q": "youdo-6",
+   "pre": "at are left make the whole.”</p><h5>More ideas</h5><p>Check: 8 and the birds that fly away make the whole.</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;say&quot;, &quot;prompt&quot;: &quot;Tell me 1 answer that work",
+   "add": [
+    {
+     "k": "barmodel"
+    }
+   ]
+  },
+  {
+   "q": "youdo-9",
+   "pre": "stays 6 when both numbers go up by the same amount.”</p><h5>More ideas</h5><p>Check: Omar minus Mona is 6.</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;say&quot;, &quot;prompt&quot;: &quot;Tell me 1 answer that work",
+   "add": [
+    {
+     "k": "barmodel"
+    }
+   ]
+  }
+ ],
+ "g1-sort-3d-shapes": [
+  {
+   "q": "youdo-0",
+   "pre": ";: true}]\"></div><h5>Teacher words</h5><p>“3 are pyramids with flat faces. The cone has a curved surface.”</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;point&quot;, &quot;prompt&quot;: &quot;Point to the odd one out",
+   "add": [
+    {
+     "k": "datatable"
+    }
+   ]
+  }
+ ],
+ "g1-tell-time-past-the-hour": [
+  {
+   "q": "youdo-8",
+   "pre": "number on the clock is 5 more minutes.”</p><h5>More ideas</h5><p>3 times. The minute hand is on 1, 2 or 3.</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;say&quot;, &quot;prompt&quot;: &quot;Tell me 1 answer that work",
+   "add": [
+    {
+     "k": "datatable"
+    }
+   ]
+  },
+  {
+   "q": "youdo-7",
+   "pre": "our is 15 minutes. Half an hour is 30 minutes.”</p><h5>More ideas</h5><p>Any hours from 1 to 12 are right.</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;say&quot;, &quot;prompt&quot;: &quot;Tell me 1 answer that work",
+   "add": [
+    {
+     "k": "fractioncircles"
+    }
+   ]
+  }
+ ],
+ "g1-tell-time-to-the-hour": [
+  {
+   "q": "youdo-6",
+   "pre": "st, we count the minutes to the next hour.”</p><h5>More ideas</h5><p>25, 15 and 10 minutes to 5 also work.</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;say&quot;, &quot;prompt&quot;: &quot;Tell me 1 answer that work",
+   "add": [
+    {
+     "k": "datatable"
+    }
+   ]
+  },
+  {
+   "q": "exit-1",
+   "pre": "jumps&quot;: [[60, 55, &quot;&quot;], [55, 50, &quot;&quot;], [50, 45, &quot;&quot;]], &quot;marks&quot;: [45]}]\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem we draw quarter to.</p><h4>Teaching point</h4><p>Minute hand on 9, hour hand just b",
+   "items": [
+    {
+     "old": {
+      "k": "base10",
+      "a": 60,
+      "b": 15,
+      "op": "-"
+     },
+     "new": {
+      "k": "turns"
+     }
+    }
+   ]
+  },
+  {
+   "q": "youdo-8",
+   "pre": "tells the minutes and the hour hand tells the hour.”</p><h5>More ideas</h5><p>Any hour from 1 to 12 works.</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;say&quot;, &quot;prompt&quot;: &quot;Tell me 1 answer that work",
+   "add": [
+    {
+     "k": "datatable"
+    }
+   ]
+  }
+ ],
+ "g2-add-and-subtract-capacity-and-volume": [
+  {
+   "q": "youdo-3",
+   "pre": "quot;: &quot;mL&quot;}, &quot;key&quot;: &quot;youdo-1&quot;}\"></div></div><div class=\"gq\"><div class=\"gqh\">3 · ★★</div>",
+   "post": "<h4>Introduce</h4><p>In this problem we subtract mixed units.</p><h4>Teaching point</h4><p>3 − 2 = 1 L. 600 − 400 = 200 ",
+   "add": [
+    {
+     "k": "barmodel"
+    }
+   ]
+  },
+  {
+   "q": "youdo-6",
+   "pre": "&quot;answer&quot;: 1, &quot;key&quot;: &quot;youdo-3&quot;}\"></div></div><div class=\"gq\"><div class=\"gqh\">4 · ★★★</div>",
+   "post": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;base10&quot;, &quot;a&quot;: 900}]\"></div><h4>Introduce</h4><p>In",
+   "add": [
+    {
+     "k": "partwhole"
+    }
+   ]
+  },
+  {
+   "q": "youdo-8",
+   "pre": "",
+   "post": "<h4>Introduce</h4><p>In this problem we subtract milliliters.</p><h4>Teaching point</h4><p>450 − 150 = 300 mL.</p><h4>Ho",
+   "add": [
+    {
+     "k": "barmodel"
+    }
+   ]
+  }
+ ],
+ "g2-add-and-subtract-mass": [
+  {
+   "q": "ido-1",
+   "pre": " &quot;step&quot;: 100, &quot;labels&quot;: &quot;all&quot;, &quot;jumps&quot;: [[400, 700, &quot;+300&quot;]]}]\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem we find the difference.</p><h4>Teaching point</h4><p>The difference is the gap betw",
+   "add": [
+    {
+     "k": "barmodel"
+    }
+   ]
+  }
+ ],
+ "g2-add-money-us-dollars-cents": [
+  {
+   "q": "youdo-8",
+   "pre": " riyals and the dirhams separately.”</p><h5>More ideas</h5><p>Check: add the riyals. Then add the dirhams.</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;say&quot;, &quot;prompt&quot;: &quot;Tell me 1 answer that work",
+   "add": [
+    {
+     "k": "partwhole"
+    }
+   ]
+  }
+ ],
+ "g2-calculate-perimeter": [
+  {
+   "q": "wedo-1",
+   "pre": "k&quot;: &quot;shapes2d&quot;, &quot;shape&quot;: &quot;rectangle&quot;, &quot;show&quot;: [&quot;sides&quot;]}]\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem we find who is right.</p><h4>Teaching point</h4><p>Reem added 2 sides only. Eman ad",
+   "add": [
+    {
+     "k": "barmodel"
+    }
+   ]
+  },
+  {
+   "q": "youdo-6",
+   "pre": "rent rectangles can have the same perimeter.”</p><h5>More ideas</h5><p>Also 5 cm by 4 cm and 8 cm by 1 cm.</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;say&quot;, &quot;prompt&quot;: &quot;Tell me 1 answer that work",
+   "items": [
+    {
+     "old": {
+      "k": "tenframe",
+      "count": 6,
+      "count2": 3
+     },
+     "new": {
+      "k": "geoboard"
+     }
+    }
+   ]
+  },
+  {
+   "q": "youdo-5",
+   "pre": "ot;k&quot;: &quot;shapes2d&quot;, &quot;shape&quot;: &quot;square&quot;, &quot;show&quot;: [&quot;sides&quot;]}]\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem we circle all the shapes with a perimeter of 16 cm.</p><h4>Teaching point</h4><p>a)",
+   "add": [
+    {
+     "k": "grid"
+    }
+   ]
+  },
+  {
+   "q": "youdo-7",
+   "pre": "erimeter is all the sides added together.”</p><h5>More ideas</h5><p>Also 6 sides of 4 cm. 8 sides of 3 cm.</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;say&quot;, &quot;prompt&quot;: &quot;Tell me 1 answer that work",
+   "items": [
+    {
+     "old": {
+      "k": "convert",
+      "pair": "cm-mm",
+      "rows": [
+       1,
+       2
+      ]
+     },
+     "new": {
+      "k": "barmodel"
+     }
+    }
+   ]
+  }
+ ],
+ "g2-collect-and-represent-data": [
+  {
+   "q": "youdo-6",
+   "pre": "5><p>“Each tally mark is 1 vote.”</p><h5>More ideas</h5><p>Check: 10 tally marks in all. Dog has the most.</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;say&quot;, &quot;prompt&quot;: &quot;Point and tell me what you",
+   "add": [
+    {
+     "k": "tally"
+    }
+   ]
+  }
+ ],
+ "g2-compare-and-order-unit-fractions": [
+  {
+   "q": "youdo-8",
+   "pre": "e parts in the whole means smaller parts.”</p><h5>More ideas</h5><p>First use 6 to 10. Then use 2, 3 or 4.</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;say&quot;, &quot;prompt&quot;: &quot;Tell me 1 answer that work",
+   "add": [
+    {
+     "k": "fractioncircles"
+    }
+   ]
+  }
+ ],
+ "g2-compare-lengths": [
+  {
+   "q": "wedo-2",
+   "pre": " 100, 110, 150]}]\"></div><h5>Teacher words</h5><p>“1 m is 100 cm. Longer than 1 m means more than 100 cm.”</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;tap&quot;, &quot;card&quot;: &quot;word&quot;, &quot;prompt&quo",
+   "items": [
+    {
+     "old": {
+      "k": "doublenumberline",
+      "top": {
+       "from": 0,
+       "to": 1,
+       "step": 1,
+       "label": "m"
+      },
+      "bottom": {
+       "from": 0,
+       "to": 100,
+       "step": 100,
+       "label": "cm"
+      },
+      "pairs": [
+       [
+        1,
+        100
+       ]
+      ]
+     },
+     "new": {
+      "k": "ruler"
+     }
+    }
+   ]
+  },
+  {
+   "q": "youdo-8",
+   "pre": "><p>“We can compare when the units are the same.”</p><h5>More ideas</h5><p>Any whole number from 61 to 69.</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;say&quot;, &quot;prompt&quot;: &quot;Tell me 1 answer that work",
+   "add": [
+    {
+     "k": "doublenumberline"
+    }
+   ]
+  },
+  {
+   "q": "youdo-7",
+   "pre": ">“We need the same unit to compare.”</p><h5>More ideas</h5><p>In order: 90 mm, 12 cm, 130 mm, 150 cm, 2 m.</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;say&quot;, &quot;prompt&quot;: &quot;Tell me 1 answer that work",
+   "add": [
+    {
+     "k": "numcards"
+    }
+   ]
+  }
+ ],
+ "g2-convert-pounds-and-pence-us-dollars-cents": [
+  {
+   "q": "wedo-2",
+   "pre": " &quot;dh&quot;}]\"></div><h5>Teacher words</h5><p>“Each 100 dh makes 1 riyal. What is left stays dirhams.”</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;tap&quot;, &quot;card&quot;: &quot;word&quot;, &quot;prompt&quo",
+   "add": [
+    {
+     "k": "coins"
+    }
+   ]
+  }
+ ],
+ "g2-count-in-fractions-on-a-number-line": [
+  {
+   "q": "youdo-9",
+   "pre": " words</h5><p>“8 equal jumps go from 0 to 1.”</p><h5>More ideas</h5><p>5 eighths, 6 eighths and 7 eighths.</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;say&quot;, &quot;prompt&quot;: &quot;Tell me 1 answer that work",
+   "add": [
+    {
+     "k": "fractionbar"
+    }
+   ]
+  }
+ ],
+ "g2-divide-a-2-digit-number-by-a-1-digit-number-no-exchange": [
+  {
+   "q": "youdo-6",
+   "pre": "s</h5><p>“We can divide the tens, then the ones.”</p><h5>More ideas</h5><p>Also 64 ÷ 2, 82 ÷ 2 and 86 ÷ 2.</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;say&quot;, &quot;prompt&quot;: &quot;Tell me 1 answer that work",
+   "items": [
+    {
+     "old": {
+      "k": "column",
+      "op": "÷",
+      "a": 62,
+      "b": 2,
+      "mode": "steps"
+     },
+     "new": {
+      "k": "base10"
+     }
+    }
+   ]
+  }
+ ],
+ "g2-divide-by-8": [
+  {
+   "q": "youdo-8",
+   "pre": "s</h5><p>“Numbers in the 8s count divide by 8 with none left.”</p><h5>More ideas</h5><p>32, 40, 48 and 56.</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;say&quot;, &quot;prompt&quot;: &quot;Tell me 1 answer that work",
+   "add": [
+    {
+     "k": "hundred"
+    }
+   ]
+  }
+ ],
+ "g2-equivalent-capacities-and-volumes-litres-and-millilitres": [
+  {
+   "q": "wedo-0",
+   "pre": "&quot;unit&quot;: &quot;mL&quot;}, {&quot;k&quot;: &quot;grid&quot;, &quot;cols&quot;: 10, &quot;rows&quot;: 6}]\"></div>",
+   "post": "<h4>Introduce</h4><p>Talk first. Listen for: “Sara is right because 350 + 650 = 1,000, and 1,000 mL is 1 L.”</p><h4>Teac",
+   "add": [
+    {
+     "k": "barmodel"
+    }
+   ]
+  },
+  {
+   "q": "youdo-4",
+   "pre": "&quot;unit&quot;: &quot;mL&quot;}, {&quot;k&quot;: &quot;grid&quot;, &quot;cols&quot;: 10, &quot;rows&quot;: 6}]\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem we read, then count on.</p><h4>Teaching point</h4><p>The pitcher has 450 mL; 450 + ",
+   "add": [
+    {
+     "k": "barmodel"
+    }
+   ]
+  },
+  {
+   "q": "wedo-2",
+   "pre": "ols=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 0, &quot;to&quot;: 1000, &quot;step&quot;: 100}]\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem we circle all that fit.</p><h4>Teaching point</h4><p>500 + 500 and 200 + 800 make 1",
+   "add": [
+    {
+     "k": "barmodel"
+    }
+   ]
+  },
+  {
+   "q": "youdo-8",
+   "pre": "ols=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 0, &quot;to&quot;: 1000, &quot;step&quot;: 100}]\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem we circle all that fit.</p><h4>Teaching point</h4><p>400 + 600 and 650 + 350 make 1",
+   "add": [
+    {
+     "k": "barmodel"
+    }
+   ]
+  },
+  {
+   "q": "youdo-5",
+   "pre": "ols=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 0, &quot;to&quot;: 1000, &quot;step&quot;: 100}]\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem we circle all that fit.</p><h4>Teaching point</h4><p>250 + 750, 800 + 200 and 1,000",
+   "add": [
+    {
+     "k": "barmodel"
+    }
+   ]
+  }
+ ],
+ "g2-equivalent-fractions-on-a-number-line": [
+  {
+   "q": "pre-2",
+   "pre": " 2, &quot;shaded&quot;: 1}, {&quot;k&quot;: &quot;fractionbar&quot;, &quot;den&quot;: 4, &quot;shaded&quot;: 2}]\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem we say what equivalent means.</p><h4>Teaching point</h4><p>Equivalent means the sam",
+   "items": [
+    {
+     "old": {
+      "k": "fractionbar",
+      "den": 2,
+      "shaded": 1
+     },
+     "new": {
+      "k": "fractioncircles"
+     }
+    }
+   ]
+  },
+  {
+   "q": "youdo-6",
+   "pre": "ls=\"[{&quot;k&quot;: &quot;fractionlines&quot;, &quot;dens&quot;: [2, 4], &quot;marks&quot;: [&quot;1/2&quot;]}]\"></div>",
+   "post": "<h4>Introduce</h4><p>Find Ebtisam's mistake.</p><h4>Teaching point</h4><p>The lines are not the same length, so 0 and 1 ",
+   "add": [
+    {
+     "k": "numberline"
+    }
+   ]
+  },
+  {
+   "q": "youdo-8",
+   "pre": "“Fractions at the same place are equivalent.”</p><h5>More ideas</h5><p>2 eighths, 4 eighths and 6 eighths.</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;say&quot;, &quot;prompt&quot;: &quot;Tell me 1 answer that work",
+   "add": [
+    {
+     "k": "fractioncircles"
+    }
+   ]
+  },
+  {
+   "q": "youdo-7",
+   "pre": "me number of parts on each side.”</p><h5>More ideas</h5><p>Any even number of parts works: 2, 4, 6, 8, 10.</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;say&quot;, &quot;prompt&quot;: &quot;Tell me 1 answer that work",
+   "add": [
+    {
+     "k": "paperfold"
+    }
+   ]
+  }
+ ],
+ "g2-equivalent-lengths-centimetres-and-millimetres": [
+  {
+   "q": "youdo-7",
+   "pre": "her words</h5><p>“We can compare when the units are the same.”</p><h5>More ideas</h5><p>81, 82, 83 and 84.</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;say&quot;, &quot;prompt&quot;: &quot;Tell me 1 answer that work",
+   "add": [
+    {
+     "k": "doublenumberline"
+    }
+   ]
+  }
+ ],
+ "g2-find-1-10-or-100-more-or-less": [
+  {
+   "q": "youdo-9",
+   "pre": "ith 0 tens, we need a ten from the hundreds.”</p><h5>More ideas</h5><p>Check: the first number has 0 tens.</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;say&quot;, &quot;prompt&quot;: &quot;Tell me 1 answer that work",
+   "add": [
+    {
+     "k": "arrowcards"
+    }
+   ]
+  }
+ ],
+ "g2-fractions-on-a-number-line": [
+  {
+   "q": "wedo-3",
+   "pre": "t;: 1, &quot;den&quot;: 4}, {&quot;k&quot;: &quot;fractionbar&quot;, &quot;den&quot;: 4, &quot;shaded&quot;: 0}]\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem we check for equal parts.</p><h4>Teaching point</h4><p>The gaps are different sizes",
+   "add": [
+    {
+     "k": "numberline"
+    }
+   ]
+  },
+  {
+   "q": "youdo-8",
+   "pre": "t;: 1, &quot;den&quot;: 5}, {&quot;k&quot;: &quot;fractionbar&quot;, &quot;den&quot;: 5, &quot;shaded&quot;: 0}]\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem we check for equal parts.</p><h4>Teaching point</h4><p>The gaps are different sizes",
+   "add": [
+    {
+     "k": "numberline"
+    }
+   ]
+  },
+  {
+   "q": "youdo-6",
+   "pre": "inator is the number of equal parts.”</p><h5>More ideas</h5><p>The parts are 1 more than the lines inside.</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;say&quot;, &quot;prompt&quot;: &quot;Tell me 1 answer that work",
+   "add": [
+    {
+     "k": "numberline"
+    },
+    {
+     "k": "fractionstrips"
+    }
+   ]
+  },
+  {
+   "q": "youdo-9",
+   "pre": "e inside makes 1 more part.”</p><h5>More ideas</h5><p>The number of parts is always 1 more than the lines.</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;say&quot;, &quot;prompt&quot;: &quot;Tell me 1 answer that work",
+   "add": [
+    {
+     "k": "numberline"
+    },
+    {
+     "k": "fractionstrips"
+    }
+   ]
+  }
+ ],
+ "g2-hours-and-minutes-use-durations": [
+  {
+   "q": "pre-1",
+   "pre": "uot;: &quot;5:00&quot;}, &quot;key&quot;: &quot;pre-0&quot;}\"></div></div><div class=\"gq\"><div class=\"gqh\">Check 6</div>",
+   "post": "<h4>Introduce</h4><p>In this problem we say the minutes in 1 hour.</p><h4>Teaching point</h4><p>The minute hand goes aro",
+   "add": [
+    {
+     "k": "barmodel"
+    }
+   ]
+  },
+  {
+   "q": "ido-2",
+   "pre": "ools=\"[{&quot;k&quot;: &quot;clock&quot;, &quot;time&quot;: &quot;7:15&quot;, &quot;to&quot;: &quot;8:45&quot;}]\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem we count back to the start time.</p><h4>Teaching point</h4><p>The end time is known",
+   "add": [
+    {
+     "k": "barmodel"
+    }
+   ]
+  },
+  {
+   "q": "exit-0",
+   "pre": "<div class=\"gq\"><div class=\"gqh\">Exit 1</div>",
+   "post": "<h4>Introduce</h4><p>In this problem we count on across the hour.</p><h4>Teaching point</h4><p>3:40 to 4:00 is 20; 25 mo",
+   "add": [
+    {
+     "k": "timeline"
+    },
+    {
+     "k": "barmodel"
+    }
+   ]
+  },
+  {
+   "q": "youdo-10",
+   "pre": "<p>“The 2 durations together make the whole time.”</p><h5>More ideas</h5><p>The 2 times add to 50 minutes.</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;say&quot;, &quot;prompt&quot;: &quot;Tell me 1 answer that work",
+   "items": [
+    {
+     "old": {
+      "k": "convert",
+      "pair": "h-min",
+      "rows": [
+       1,
+       2
+      ]
+     },
+     "new": {
+      "k": "barmodel"
+     }
+    }
+   ]
+  }
+ ],
+ "g2-hours-and-minutes-use-start-and-end-times": [
+  {
+   "q": "exit-0",
+   "pre": "<div class=\"gq\"><div class=\"gqh\">Exit 1</div>",
+   "post": "<h4>Introduce</h4><p>In this problem we count on across the hour.</p><h4>Teaching point</h4><p>7:35 to 8:00 is 25; 8:00 ",
+   "add": [
+    {
+     "k": "timeline"
+    }
+   ]
+  }
+ ],
+ "g2-measure-in-centimetres-and-millimetres": [
+  {
+   "q": "youdo-6",
+   "pre": "he length is the space between the 2 ends.”</p><h5>More ideas</h5><p>The glue stick starts at 1, not at 0.</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;say&quot;, &quot;prompt&quot;: &quot;Tell me the right answer.&",
+   "items": [
+    {
+     "old": {
+      "k": "tenframe",
+      "count": 5
+     },
+     "new": {
+      "k": "doublenumberline"
+     }
+    }
+   ]
+  },
+  {
+   "q": "youdo-10",
+   "pre": "</h5><p>“There are 10 mm in each centimeter.”</p><h5>More ideas</h5><p>6 cm and 1 mm, up to 6 cm and 9 mm.</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;say&quot;, &quot;prompt&quot;: &quot;Tell me 1 answer that work",
+   "add": [
+    {
+     "k": "doublenumberline"
+    }
+   ]
+  }
+ ],
+ "g2-measure-in-millimetres": [
+  {
+   "q": "youdo-6",
+   "pre": "\"></div><h5>Teacher words</h5><p>“Each small mark is 1 mm.”</p><h5>More ideas</h5><p>Also 27 mm and 52 mm.</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;say&quot;, &quot;prompt&quot;: &quot;Tell me 1 answer that work",
+   "add": [
+    {
+     "k": "doublenumberline"
+    }
+   ]
+  }
+ ],
+ "g2-measure-lengths-of-a-set-of-objects-to-the-nearest-whole-unit": [
+  {
+   "q": "pre-0",
+   "pre": ": 1, &quot;labels&quot;: &quot;all&quot;}]\"></div><h5>Teacher words</h5><p>“Start at 0. Count the spaces.”</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: &quot;fingers&quot;, &quot;pro",
+   "items": [
+    {
+     "old": {
+      "k": "estimateline",
+      "from": 0,
+      "to": 5,
+      "n": 4,
+      "half": true,
+      "ticks": "none"
+     },
+     "new": {
+      "k": "unitmeasure"
+     }
+    }
+   ]
+  },
+  {
+   "q": "pre-1",
+   "pre": "t;planned&quot;: true}}\"></div><h5>Teacher words</h5><p>“Before half way: go back. After half way: go on.”</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;tap&quot;, &quot;card&quot;: &quot;number&quot;, &quot;prompt&q",
+   "items": [
+    {
+     "old": {
+      "k": "estimateline",
+      "from": 3,
+      "to": 4,
+      "n": 3,
+      "half": true,
+      "ticks": "none"
+     },
+     "new": {
+      "k": "ruler"
+     }
+    }
+   ]
+  },
+  {
+   "q": "pre-2",
+   "pre": "&quot;marks&quot;: [5, 8]}]\"></div><h5>Teacher words</h5><p>“Line up the ends. The longer one sticks out.”</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: &quot;word&quot;, &quot;prompt",
+   "items": [
+    {
+     "old": {
+      "k": "estimateline",
+      "from": 0,
+      "to": 8,
+      "n": 5,
+      "half": true,
+      "ticks": "none"
+     },
+     "new": {
+      "k": "unitmeasure"
+     }
+    }
+   ]
+  },
+  {
+   "q": "ido-0",
+   "pre": "iv class=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 5, &quot;to&quot;: 6, &quot;step&quot;: &quot;1/2&quot;, &quot;labels&quot;: &quot;ends&quot;}]\"></div><h5>Teacher words</h5><p>“Find the 2 marks. Which one is the end closer to?”</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: &quot;fingers&quot;, &quot;prompt&quot;: &quot;Show the answer on your fingers or a card.&quot;, &quot;choices&quot;: [4, 5, 6], &quot;answer&quot;: 5, &quot;correct_when&quot;: &quot;Shows 5 inches (fingers or",
+   "items": [
+    {
+     "old": {
+      "k": "estimateline",
+      "from": 0,
+      "to": 7,
+      "n": 5,
+      "half": true,
+      "ticks": "none"
+     },
+     "new": {
+      "k": "unitmeasure"
+     }
+    }
+   ]
+  },
+  {
+   "q": "ido-1",
+   "pre": "iv class=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 7, &quot;to&quot;: 8, &quot;step&quot;: &quot;1/2&quot;, &quot;labels&quot;: &quot;ends&quot;}]\"></div><h5>Teacher words</h5><p>“Find the 2 marks. Which one is the end closer to?”</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: &quot;fingers&quot;, &quot;prompt&quot;: &quot;Show the answer on your fingers or a card.&quot;, &quot;choices&quot;: [7, 8, 9], &quot;answer&quot;: 8, &quot;correct_when&quot;: &quot;Shows 8 cm (fingers or the",
+   "items": [
+    {
+     "old": {
+      "k": "estimateline",
+      "from": 0,
+      "to": 10,
+      "n": 8,
+      "half": true,
+      "ticks": "none"
+     },
+     "new": {
+      "k": "unitmeasure"
+     }
+    }
+   ]
+  },
+  {
+   "q": "wedo-0",
+   "pre": "iv class=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 4, &quot;to&quot;: 5, &quot;step&quot;: &quot;1/2&quot;, &quot;labels&quot;: &quot;ends&quot;}]\"></div><h5>Teacher words</h5><p>“Find the 2 marks. Which one is the end closer to?”</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: &quot;fingers&quot;, &quot;prompt&quot;: &quot;Show the answer on your fingers or a card.&quot;, &quot;choices&quot;: [4, 5, 6], &quot;answer&quot;: 5, &quot;correct_when&quot;: &quot;Shows 5 inches (fingers or",
+   "items": [
+    {
+     "old": {
+      "k": "estimateline",
+      "from": 0,
+      "to": 6,
+      "n": 5,
+      "half": true,
+      "ticks": "none"
+     },
+     "new": {
+      "k": "unitmeasure"
+     }
+    }
+   ]
+  },
+  {
+   "q": "wedo-1",
+   "pre": "v class=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 9, &quot;to&quot;: 10, &quot;step&quot;: &quot;1/2&quot;, &quot;labels&quot;: &quot;ends&quot;}]\"></div><h5>Teacher words</h5><p>“Find the 2 marks. Which one is the end closer to?”</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: &quot;fingers&quot;, &quot;prompt&quot;: &quot;Show the answer on your fingers or a card.&quot;, &quot;choices&quot;: [8, 9, 10], &quot;answer&quot;: 9, &quot;correct_when&quot;: &quot;Shows 9 cm (fingers or th",
+   "items": [
+    {
+     "old": {
+      "k": "estimateline",
+      "from": 0,
+      "to": 11,
+      "n": 9,
+      "half": true,
+      "ticks": "none"
+     },
+     "new": {
+      "k": "unitmeasure"
+     }
+    }
+   ]
+  },
+  {
+   "q": "wedo-3",
+   "pre": ", &quot;labels&quot;: &quot;ends&quot;}]\"></div><h5>Teacher words</h5><p>“Is the end closer to 5 or to 6?”</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: &quot;yesno&quot;, &quot;promp",
+   "items": [
+    {
+     "old": {
+      "k": "estimateline",
+      "from": 5,
+      "to": 6,
+      "n": 5,
+      "half": true,
+      "ticks": "none"
+     },
+     "new": {
+      "k": "unitmeasure"
+     }
+    }
+   ]
+  },
+  {
+   "q": "youdo-0",
+   "pre": ";, &quot;to&quot;: 4}]\"></div><h5>Teacher words</h5><p>“Find the 2 marks. Which one is the end closer to?”</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: &quot;fingers&quot;, &quot;pro",
+   "items": [
+    {
+     "old": {
+      "k": "estimateline",
+      "from": 0,
+      "to": 5,
+      "n": 3,
+      "half": true,
+      "ticks": "none"
+     },
+     "new": {
+      "k": "unitmeasure"
+     }
+    }
+   ]
+  },
+  {
+   "q": "youdo-1",
+   "pre": "ool\" data-role=\"visual\" data-best=\"[{&quot;from&quot;: 6, &quot;k&quot;: &quot;numberline&quot;, &quot;labels&quot;: [6, 7], &quot;marks&quot;: [], &quot;step&quot;: &quot;1/2&quot;, &quot;to&quot;: 7}]\"></div><h5>Teacher words</h5><p>“Find the 2 marks. Which one is the end closer to?”</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: &quot;fingers&quot;, &quot;prompt&quot;: &quot;Show the answer on your fingers or a card.&quot;, &quot;choices&quot;: [5, 6, 7], &quot;answer&quot;: 6, &quot;correct_when&quot;: &quot;Shows 6 cm (fingers or the",
+   "items": [
+    {
+     "old": {
+      "k": "estimateline",
+      "from": 0,
+      "to": 8,
+      "n": 6,
+      "half": true,
+      "ticks": "none"
+     },
+     "new": {
+      "k": "unitmeasure"
+     }
+    }
+   ]
+  },
+  {
+   "q": "youdo-2",
+   "pre": ";, &quot;to&quot;: 5}]\"></div><h5>Teacher words</h5><p>“Find the 2 marks. Which one is the end closer to?”</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: &quot;fingers&quot;, &quot;pro",
+   "items": [
+    {
+     "old": {
+      "k": "estimateline",
+      "from": 0,
+      "to": 6,
+      "n": 5,
+      "half": true,
+      "ticks": "none"
+     },
+     "new": {
+      "k": "unitmeasure"
+     }
+    }
+   ]
+  },
+  {
+   "q": "youdo-4",
+   "pre": ";, &quot;to&quot;: 8}]\"></div><h5>Teacher words</h5><p>“Find the 2 marks. Which one is the end closer to?”</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: &quot;fingers&quot;, &quot;pro",
+   "items": [
+    {
+     "old": {
+      "k": "estimateline",
+      "from": 0,
+      "to": 9,
+      "n": 7,
+      "half": true,
+      "ticks": "none"
+     },
+     "new": {
+      "k": "unitmeasure"
+     }
+    }
+   ]
+  },
+  {
+   "q": "exit-0",
+   "pre": "ool\" data-role=\"visual\" data-best=\"[{&quot;from&quot;: 6, &quot;k&quot;: &quot;numberline&quot;, &quot;labels&quot;: [6, 7], &quot;marks&quot;: [], &quot;step&quot;: &quot;1/2&quot;, &quot;to&quot;: 7}]\"></div><h5>Teacher words</h5><p>“Find the 2 marks. Which one is the end closer to?”</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: &quot;fingers&quot;, &quot;prompt&quot;: &quot;Show the answer on your fingers or a card.&quot;, &quot;choices&quot;: [5, 6, 7], &quot;answer&quot;: 6, &quot;correct_when&quot;: &quot;Shows 6 inches (fingers or",
+   "items": [
+    {
+     "old": {
+      "k": "estimateline",
+      "from": 0,
+      "to": 8,
+      "n": 6,
+      "half": true,
+      "ticks": "none"
+     },
+     "new": {
+      "k": "unitmeasure"
+     }
+    }
+   ]
+  },
+  {
+   "q": "exit-1",
+   "pre": ", &quot;to&quot;: 10}]\"></div><h5>Teacher words</h5><p>“Find the 2 marks. Which one is the end closer to?”</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: &quot;fingers&quot;, &quot;pro",
+   "items": [
+    {
+     "old": {
+      "k": "estimateline",
+      "from": 0,
+      "to": 11,
+      "n": 10,
+      "half": true,
+      "ticks": "none"
+     },
+     "new": {
+      "k": "unitmeasure"
+     }
+    }
+   ]
+  },
+  {
+   "q": "ido-2",
+   "pre": "uot;marks&quot;: [3, 6, 2]}]\"></div><h5>Teacher words</h5><p>“One object at a time. Which mark is closer?”</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;point&quot;, &quot;prompt&quot;: &quot;Point to the length of e",
+   "items": [
+    {
+     "old": {
+      "k": "estimateline",
+      "from": 0,
+      "to": 7,
+      "n": 3,
+      "half": true,
+      "ticks": "none"
+     },
+     "new": {
+      "k": "unitmeasure"
+     }
+    }
+   ]
+  },
+  {
+   "q": "wedo-2",
+   "pre": "uot;marks&quot;: [4, 7, 8]}]\"></div><h5>Teacher words</h5><p>“One object at a time. Which mark is closer?”</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;point&quot;, &quot;prompt&quot;: &quot;Point to the length of e",
+   "items": [
+    {
+     "old": {
+      "k": "estimateline",
+      "from": 0,
+      "to": 10,
+      "n": 4,
+      "half": true,
+      "ticks": "none"
+     },
+     "new": {
+      "k": "unitmeasure"
+     }
+    }
+   ]
+  },
+  {
+   "q": "youdo-3",
+   "pre": " class=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 0, &quot;to&quot;: 6, &quot;step&quot;: 1, &quot;labels&quot;: &quot;all&quot;, &quot;marks&quot;: []}]\"></div><h5>Teacher words</h5><p>“One object at a time. Which mark is closer?”</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;point&quot;, &quot;prompt&quot;: &quot;Point to the length of each object to the nearest inch.&quot;, &quot;correct_when&quot;: &quot;Points to A: 3 in \\u00b7 B: 5 in \\u00b7 C: 4 in&quot;, &quot;tool&quot;: {&quot;k&quot;: &quot;ruler&quot;, &",
+   "items": [
+    {
+     "old": {
+      "k": "estimateline",
+      "from": 0,
+      "to": 6,
+      "n": 3,
+      "half": true,
+      "ticks": "none"
+     },
+     "new": {
+      "k": "unitmeasure"
+     }
+    }
+   ]
+  },
+  {
+   "q": "youdo-5",
+   "pre": "class=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 0, &quot;to&quot;: 10, &quot;step&quot;: 1, &quot;labels&quot;: &quot;all&quot;, &quot;marks&quot;: []}]\"></div><h5>Teacher words</h5><p>“One object at a time. Which mark is closer?”</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;point&quot;, &quot;prompt&quot;: &quot;Point to the length of each object to the nearest centimeter.&quot;, &quot;correct_when&quot;: &quot;Points to A: 3 cm \\u00b7 B: 9 cm \\u00b7 C: 7 cm&quot;, &quot;tool&quot;: {&quot;k&quot;: &quot;ruler&qu",
+   "items": [
+    {
+     "old": {
+      "k": "estimateline",
+      "from": 0,
+      "to": 10,
+      "n": 3,
+      "half": true,
+      "ticks": "none"
+     },
+     "new": {
+      "k": "unitmeasure"
+     }
+    }
+   ]
+  },
+  {
+   "q": "youdo-6",
+   "pre": "is the number of inches from start to end.”</p><h5>More ideas</h5><p>Start at 1 and end at 5 is right too.</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;say&quot;, &quot;prompt&quot;: &quot;Tell me 1 answer that work",
+   "add": [
+    {
+     "k": "unitmeasure"
+    }
+   ]
+  },
+  {
+   "q": "youdo-7",
+   "pre": "the nearest whole number for the length.”</p><h5>More ideas</h5><p>Each end is nearer to 5 than to 4 or 6.</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;say&quot;, &quot;prompt&quot;: &quot;Point and tell me what you",
+   "add": [
+    {
+     "k": "unitmeasure"
+    }
+   ]
+  }
+ ],
+ "g2-measure-mass-in-grams": [
+  {
+   "q": "youdo-6",
+   "pre": "h5><p>“Each mark is 10 g more than the last mark.”</p><h5>More ideas</h5><p>210 g, 220 g, 230 g and 240 g.</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;say&quot;, &quot;prompt&quot;: &quot;Tell me 1 answer that work",
+   "items": [
+    {
+     "old": {
+      "k": "equalgroups",
+      "groups": 5,
+      "each": 10,
+      "total": 50
+     },
+     "new": {
+      "k": "numberline"
+     }
+    }
+   ]
+  }
+ ],
+ "g2-measure-mass-in-kilograms-and-grams": [
+  {
+   "q": "youdo-2",
+   "pre": "&quot;: 5, &quot;max&quot;: 1000, &quot;step&quot;: 100, &quot;minor&quot;: 2, &quot;unit&quot;: &quot;g&quot;}]\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem we choose the unit.</p><h4>Teaching point</h4><p>A pencil is very light, so we use ",
+   "add": [
+    {
+     "k": "sorter"
+    }
+   ]
+  },
+  {
+   "q": "youdo-9",
+   "pre": "h5><p>“All the intervals together make 1,000 g.”</p><h5>More ideas</h5><p>4 intervals of 250 g also works.</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;say&quot;, &quot;prompt&quot;: &quot;Tell me 1 answer that work",
+   "items": [
+    {
+     "old": {
+      "k": "column",
+      "op": "÷",
+      "a": 1000,
+      "b": 5,
+      "mode": "steps"
+     },
+     "new": {
+      "k": "numberline"
+     }
+    }
+   ]
+  }
+ ],
+ "g2-measure-perimeter": [
+  {
+   "q": "pre-2",
+   "pre": "uot;, &quot;start&quot;: 0, &quot;end&quot;: 5, &quot;object&quot;: &quot;pencil&quot;, &quot;length&quot;: 10}]\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem we say where to start on a ruler.</p><h4>Teaching point</h4><p>We start at 0: the l",
+   "add": [
+    {
+     "k": "unitmeasure"
+    }
+   ]
+  },
+  {
+   "q": "exit-0",
+   "pre": "<div class=\"gq\"><div class=\"gqh\">Exit 1</div>",
+   "post": "<h4>Introduce</h4><p>In this problem we read the rulers and add.</p><h4>Teaching point</h4><p>5 + 2 + 5 + 2 = 14 cm.</p>",
+   "add": [
+    {
+     "k": "geoboard"
+    }
+   ]
+  },
+  {
+   "q": "youdo-4",
+   "pre": "quot;, &quot;start&quot;: 0, &quot;end&quot;: 6, &quot;object&quot;: &quot;stick&quot;, &quot;length&quot;: 10}]\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem we measure a real eraser.</p><h4>Teaching point</h4><p>Measure length and width fro",
+   "add": [
+    {
+     "k": "geoboard"
+    }
+   ]
+  },
+  {
+   "q": "wedo-1",
+   "pre": "quot;, &quot;start&quot;: 0, &quot;end&quot;: 8, &quot;object&quot;: &quot;stick&quot;, &quot;length&quot;: 15}]\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem we measure a real sticky note.</p><h4>Teaching point</h4><p>Measure from 0 at the c",
+   "add": [
+    {
+     "k": "barmodel"
+    }
+   ]
+  },
+  {
+   "q": "wedo-2",
+   "pre": "k&quot;: &quot;shapes2d&quot;, &quot;shape&quot;: &quot;rectangle&quot;, &quot;show&quot;: [&quot;sides&quot;]}]\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem we check Faisal's measuring.</p><h4>Teaching point</h4><p>Opposite sides of a recta",
+   "add": [
+    {
+     "k": "grid"
+    }
+   ]
+  }
+ ],
+ "g2-multiples-of-10": [
+  {
+   "q": "youdo-7",
+   "pre": "ends in 0 is made of tens only.”</p><h5>More ideas</h5><p>Also 270, 520 and 750. The last digit must be 0.</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;say&quot;, &quot;prompt&quot;: &quot;Tell me 1 answer that work",
+   "items": [
+    {
+     "old": {
+      "k": "multchart"
+     },
+     "new": {
+      "k": "numcards"
+     }
+    }
+   ]
+  }
+ ],
+ "g2-multiplication-equal-groups": [
+  {
+   "q": "youdo-6",
+   "pre": "s have the same number in each group.”</p><h5>More ideas</h5><p>4 groups of 3 and 6 groups of 2 also work.</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;say&quot;, &quot;prompt&quot;: &quot;Tell me 1 answer that work",
+   "add": [
+    {
+     "k": "sharemat"
+    }
+   ],
+   "items": [
+    {
+     "old": {
+      "k": "coins",
+      "coins": [
+       5,
+       5,
+       5,
+       5,
+       5,
+       5
+      ]
+     },
+     "new": {
+      "k": "equalgroups"
+     }
+    }
+   ]
+  },
+  {
+   "q": "youdo-7",
+   "pre": "ual when they have the same number.”</p><h5>More ideas</h5><p>Any 3 groups with the same number are right.</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;say&quot;, &quot;prompt&quot;: &quot;Tell me 1 answer that work",
+   "add": [
+    {
+     "k": "sharemat"
+    }
+   ],
+   "items": [
+    {
+     "old": {
+      "k": "coins",
+      "coins": [
+       5,
+       5,
+       5,
+       5,
+       5,
+       5
+      ]
+     },
+     "new": {
+      "k": "equalgroups"
+     }
+    }
+   ]
+  }
+ ],
+ "g2-related-calculations": [
+  {
+   "q": "wedo-1",
+   "pre": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;multchart&quot;}]\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem we use 1 fact for 3 facts.</p><h4>Teaching point</h4><p>5 × 7 = 35, so 5 × 70 = 350",
+   "items": [
+    {
+     "old": {
+      "k": "multchart"
+     },
+     "new": {
+      "k": "barmodel"
+     }
+    }
+   ]
+  },
+  {
+   "q": "youdo-5",
+   "pre": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;multchart&quot;}]\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem numbers are missing.</p><h4>Teaching point</h4><p>★★ 3 × 70 = 210 (21 tens); 240 ÷ ",
+   "items": [
+    {
+     "old": {
+      "k": "multchart"
+     },
+     "new": {
+      "k": "bundles"
+     }
+    }
+   ]
+  },
+  {
+   "q": "youdo-8",
+   "pre": "A fact with ones helps with tens.”</p><h5>More ideas</h5><p>6 × 20 works too. Think of facts that make 12.</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;say&quot;, &quot;prompt&quot;: &quot;Tell me 1 answer that work",
+   "items": [
+    {
+     "old": {
+      "k": "column",
+      "op": "x",
+      "a": 60,
+      "b": 2,
+      "mode": "steps"
+     },
+     "new": {
+      "k": "bundles"
+     }
+    }
+   ]
+  }
+ ],
+ "g2-scaling": [
+  {
+   "q": "youdo-6",
+   "pre": "es as many means equal groups.”</p><h5>More ideas</h5><p>3 cards (4 times) and 1 card (12 times) work too.</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;say&quot;, &quot;prompt&quot;: &quot;Tell me 1 answer that work",
+   "add": [
+    {
+     "k": "barmodel"
+    },
+    {
+     "k": "equalgroups"
+    }
+   ]
+  }
+ ],
+ "g2-show-measurement-data-on-a-line-plot": [
+  {
+   "q": "youdo-6",
+   "pre": "ords</h5><p>“Each X is 1 object.”</p><h5>More ideas</h5><p>Count: 8 X in all. The other X can go anywhere.</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;say&quot;, &quot;prompt&quot;: &quot;Point and tell me what you",
+   "add": [
+    {
+     "k": "lineplot"
+    }
+   ]
+  },
+  {
+   "q": "youdo-7",
+   "pre": " X is above the length of 1 object.”</p><h5>More ideas</h5><p>4 X are above 6, 7 or 8. The others are not.</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;say&quot;, &quot;prompt&quot;: &quot;Point and tell me what you",
+   "add": [
+    {
+     "k": "lineplot"
+    }
+   ]
+  }
+ ],
+ "g2-subtract-lengths": [
+  {
+   "q": "wedo-1",
+   "pre": "0, &quot;+30&quot;], [50, 54, &quot;+4&quot;]]}]\"></div><h5>Teacher words</h5><p>“Count on from 17 to 54.”</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: &quot;number&quot;, &quot;prom",
+   "items": [
+    {
+     "old": {
+      "k": "tenframe",
+      "count": 17,
+      "frames": 2
+     },
+     "new": {
+      "k": "barmodel"
+     }
+    }
+   ]
+  }
+ ],
+ "g2-subtract-two-numbers-across-a-100": [
+  {
+   "q": "warm-3",
+   "pre": "ot;, &quot;show&quot;: [&quot;faces&quot;]}]\"></div><h5>Teacher words</h5><p>“Count the hidden faces too.”</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: &quot;fingers&quot;, &quot;pro",
+   "items": [
+    {
+     "old": {
+      "k": "nets",
+      "shape": "cube"
+     },
+     "new": {
+      "k": "paperfold"
+     }
+    }
+   ]
+  }
+ ],
+ "g2-understand-the-numerators-of-non-unit-fractions": [
+  {
+   "q": "pre-0",
+   "pre": "<div class=\"gq\"><div class=\"gqh\">Check 5</div><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;fractionbar&quot;, &quot;den&quot;: 4, &quot;shaded&quot;: 1}]\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem we name a unit fraction.</p><h4>Teaching point</h4><p>1 of 4 equal parts is 1 fourth (quarter).</p><h4>How to do it</h4><ol><li>Count the equal parts: 4.</li><li>Count the shaded parts: 1.</li><li>1 fourth is shaded.</li></ol><h4>ELL access</h4><p>Students say: “",
+   "items": [
+    {
+     "old": {
+      "k": "fractionbar",
+      "den": 4,
+      "shaded": 1
+     },
+     "new": {
+      "k": "partition"
+     }
+    }
+   ]
+  },
+  {
+   "q": "ido-0",
+   "pre": "class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;fractionbar&quot;, &quot;den&quot;: 3, &quot;shaded&quot;: 2}]\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem we find the fraction of a circle.</p><h4>Teaching point</h4><p>3 equal parts make t",
+   "items": [
+    {
+     "old": {
+      "k": "fractionbar",
+      "den": 3,
+      "shaded": 2
+     },
+     "new": {
+      "k": "partition"
+     }
+    }
+   ]
+  },
+  {
+   "q": "youdo-1",
+   "pre": "class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;fractionbar&quot;, &quot;den&quot;: 5, &quot;shaded&quot;: 2}]\"></div>",
+   "post": "<h4>Introduce</h4><p>Write the fraction of the circle.</p><h4>Teaching point</h4><p>5 equal parts, 2 shaded: 2 fifths.</",
+   "items": [
+    {
+     "old": {
+      "k": "fractionbar",
+      "den": 5,
+      "shaded": 2
+     },
+     "new": {
+      "k": "partition"
+     }
+    }
+   ]
+  }
+ ],
+ "g2-understand-the-whole": [
+  {
+   "q": "pre-0",
+   "pre": "iv><h4>Introduce</h4><p>In this problem we check the parts are equal.</p><h4>Teaching point</h4><p>Halves, thirds and fourths (quarters) need equal parts. These parts are different sizes.</p><h4>ELL access</h4><p>Students say: “Halves, thirds, fourths / need *equal parts*. | The parts are [not] equal. / I say [No].”</p><h4>Tier 2-3 access</h4><p>Smaller: show 2 parts first, one big and one small. Ask, equal? Then the circle.</p><h4>Watch for</h4><p>Circling Yes (3 parts). Response: “Same size?”</p><h4>If stuck</h4><p>Gate: fold paper circles into equal parts first.</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;fractionbar&quot;, &quot;den&quot;: 3, &quot;shaded&quot;: 0}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Take a printed copy of the circle.</li><li>Cut out the 3 parts.</li><li>Lay one part on another.</li><li>Check if they match.</li></ol><div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;k&quot;: &quot;partition&quot;, &quot;shape&quot;: &quot;circle&quot;, &quot;parts&quot;: 3, &quot;unequal&quot;: true}]\"></div><h5>Visual</h5><ol><li>Point to the circle.</li><li>Point to each part.</li><li>Compare the sizes of the parts.</li></ol><div class=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;k&quot;: &quot;partition&quot;, &quot;shape&quot;: &quot;circle&quot;, &quot;parts&quot;: 3, &quot;unequal&quot;: true}]\"></div><h5>Teacher words</h5><p>“Equal parts match exactly.”</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: &quot;yesno&quot;, &quot;prompt&quot;: &quot;Show yes or no: are the parts of the circle equal?&quot;, &quot;choices&quot;: [&quot;yes&quot;, &quot;no&quot;], &quot;answer&quot;: &quot;no&quot;, &quot;correct_when&quot;: &quot;Shows no: No&quot;, &quot;tool&quot;: {&quot;k&quot;: &quot;fractionbar&quot;, &quot;den&quot;: 3, &quot;shaded&quot;: 0}, &quot;key&quot;: &quot;pre-0&quot;}\"></div></div><div class=\"gq\"><div class=\"gqh\">Check 6</div><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;fractionbar&quot;, &quot;den&quot;: 4, &quot;shaded&quot;: 1}]\"></div><h4>Introduce</h4><p>In this problem we count the equal parts.</p><h4>Teaching point</h4><p>The bar has 4 equal parts: they are fourths.</p><h4>ELL access</h4><p>Students say: “I count the *parts*, / not the lines. | The bar has [4] equal parts.”</p><h4>Tier 2-3 access</h4><p>Smaller: a bar of 2 equal parts first, then 4. Touch each part, not the lines.</p><h4>Watch for</h4><p>Writing 1 (the shaded part). Response: “Count ALL the parts.”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;fractionbar&quot;, &quot;den&quot;: 4, &quot;shaded&quot;: 1}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Fold a strip to match the bar.</li><li>Count the parts.</li></ol><div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;k&quot;: &quot;paperfold&quot;, &quot;shap",
+   "items": [
+    {
+     "old": {
+      "k": "fractionbar",
+      "den": 3,
+      "shaded": 0
+     },
+     "new": {
+      "k": "fractioncircles"
+     }
+    }
+   ]
+  },
+  {
+   "q": "youdo-8",
+   "pre": "/h5><p>“4 equal parts of 1 fourth make 1 whole.”</p><h5>More ideas</h5><p>Check: each shape has 4 squares.</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;say&quot;, &quot;prompt&quot;: &quot;Point and tell me what you",
+   "add": [
+    {
+     "k": "geoboard"
+    },
+    {
+     "k": "fractionbar"
+    }
+   ]
+  }
+ ],
+ "g2-unit-fractions-of-a-set-of-objects": [
+  {
+   "q": "youdo-7",
+   "pre": "p>“12 is in the 3s and in the 4s.”</p><h5>More ideas</h5><p>8 does not share by 3. 15 does not share by 4.</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;say&quot;, &quot;prompt&quot;: &quot;Tell me 1 answer that work",
+   "add": [
+    {
+     "k": "barmodel"
+    },
+    {
+     "k": "equalgroups"
+    }
+   ]
+  }
+ ],
+ "g2-what-is-perimeter": [
+  {
+   "q": "ido-0",
+   "pre": "ot;k&quot;: &quot;shapes2d&quot;, &quot;shape&quot;: &quot;square&quot;, &quot;show&quot;: [&quot;sides&quot;]}]\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem we find which shape has a perimeter.</p><h4>Teaching point</h4><p>Only a closed sha",
+   "add": [
+    {
+     "k": "sorter"
+    }
+   ]
+  },
+  {
+   "q": "wedo-2",
+   "pre": "ot;k&quot;: &quot;shapes2d&quot;, &quot;shape&quot;: &quot;square&quot;, &quot;show&quot;: [&quot;sides&quot;]}]\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem we circle all the closed shapes.</p><h4>Teaching point</h4><p>A and C are closed. B",
+   "add": [
+    {
+     "k": "sorter"
+    }
+   ]
+  },
+  {
+   "q": "youdo-2",
+   "pre": "ot;k&quot;: &quot;shapes2d&quot;, &quot;shape&quot;: &quot;square&quot;, &quot;show&quot;: [&quot;sides&quot;]}]\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem we find the closed shape.</p><h4>Teaching point</h4><p>Only B has no gap.</p><h4>Ho",
+   "add": [
+    {
+     "k": "sorter"
+    }
+   ]
+  },
+  {
+   "q": "youdo-8",
+   "pre": ";k&quot;: &quot;shapes2d&quot;, &quot;shape&quot;: &quot;pentagon&quot;, &quot;show&quot;: [&quot;sides&quot;]}]\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem we circle all the closed shapes.</p><h4>Teaching point</h4><p>B and C are closed. A",
+   "add": [
+    {
+     "k": "sorter"
+    }
+   ]
+  }
+ ],
+ "g3-add-up-to-two-4-digit-numbers-no-exchange": [
+  {
+   "q": "youdo-6",
+   "pre": "n when there is no exchange.”</p><h5>More ideas</h5><p>Check: the digits in each column add to 4, 7, 5, 8.</p></details>",
+   "post": "",
+   "add": [
+    {
+     "k": "column"
+    }
+   ]
+  },
+  {
+   "q": "youdo-6",
+   "pre": "n when there is no exchange.”</p><h5>More ideas</h5><p>Check: the digits in each column add to 4, 7, 5, 8.</p></details>",
+   "post": "</div>",
+   "add": [
+    {
+     "k": "column"
+    }
+   ]
+  }
+ ],
+ "g3-calculate-the-perimeter-of-rectilinear-shapes": [
+  {
+   "q": "youdo-6",
+   "pre": "es not change the perimeter.”</p><h5>More ideas</h5><p>The longest width and the longest height add to 10.</p></details>",
+   "post": "",
+   "add": [
+    {
+     "k": "geoboard"
+    },
+    {
+     "k": "walkedge"
+    }
+   ]
+  },
+  {
+   "q": "youdo-6",
+   "pre": "es not change the perimeter.”</p><h5>More ideas</h5><p>The longest width and the longest height add to 10.</p></details>",
+   "post": "</div>",
+   "add": [
+    {
+     "k": "geoboard"
+    },
+    {
+     "k": "walkedge"
+    }
+   ]
+  }
+ ],
+ "g3-compare-and-order-angles": [
+  {
+   "q": "ido-0",
+   "pre": "&quot;hideDeg&quot;: true}, {&quot;k&quot;: &quot;angle&quot;, &quot;deg&quot;: 120, &quot;hideDeg&quot;: true}]\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem we compare 2 angles.</p><h4>Teaching point</h4><p>B is obtuse, A is acute. Obtuse i",
+   "add": [
+    {
+     "k": "paperfold"
+    }
+   ]
+  },
+  {
+   "q": "youdo-0",
+   "pre": " &quot;hideDeg&quot;: true}, {&quot;k&quot;: &quot;angle&quot;, &quot;deg&quot;: 40, &quot;hideDeg&quot;: true}]\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem we compare 2 angles.</p><h4>Teaching point</h4><p>A is obtuse, B is acute: A is gre",
+   "add": [
+    {
+     "k": "paperfold"
+    }
+   ]
+  },
+  {
+   "q": "youdo-2",
+   "pre": "&quot;hideDeg&quot;: true}, {&quot;k&quot;: &quot;angle&quot;, &quot;deg&quot;: 110, &quot;hideDeg&quot;: true}]\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem the right angle is turned.</p><h4>Teaching point</h4><p>A is a right angle (turned)",
+   "add": [
+    {
+     "k": "paperfold"
+    }
+   ]
+  },
+  {
+   "q": "youdo-1",
+   "pre": "&quot;hideDeg&quot;: true}, {&quot;k&quot;: &quot;angle&quot;, &quot;deg&quot;: 115, &quot;hideDeg&quot;: true}]\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem both angles are obtuse.</p><h4>Teaching point</h4><p>Same kind: B turns less, so B ",
+   "add": [
+    {
+     "k": "paperfold"
+    }
+   ]
+  },
+  {
+   "q": "youdo-5",
+   "pre": " &quot;hideDeg&quot;: true}, {&quot;k&quot;: &quot;angle&quot;, &quot;deg&quot;: 30, &quot;hideDeg&quot;: true}]\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem both angles are acute.</p><h4>Teaching point</h4><p>Same kind, different sizes: B t",
+   "add": [
+    {
+     "k": "paperfold"
+    }
+   ]
+  },
+  {
+   "q": "ido-1",
+   "pre": " &quot;hideDeg&quot;: true}, {&quot;k&quot;: &quot;angle&quot;, &quot;deg&quot;: 80, &quot;hideDeg&quot;: true}]\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem we explain Faisal's mistake.</p><h4>Teaching point</h4><p>B turns more, so B is gre",
+   "add": [
+    {
+     "k": "paperfold"
+    }
+   ]
+  },
+  {
+   "q": "wedo-0",
+   "pre": " class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;angle&quot;, &quot;deg&quot;: 60, &quot;hideDeg&quot;: true}]\"></div>",
+   "post": "<h4>Introduce</h4><p>Talk first. Listen for: “Majid is right because the size of an angle is the turn, not the lines.”</",
+   "add": [
+    {
+     "k": "paperfold"
+    }
+   ]
+  },
+  {
+   "q": "exit-1",
+   "pre": " class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;angle&quot;, &quot;deg&quot;: 60, &quot;hideDeg&quot;: true}]\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem we check a statement.</p><h4>Teaching point</h4><p>Line length does not change the ",
+   "add": [
+    {
+     "k": "paperfold"
+    }
+   ]
+  },
+  {
+   "q": "wedo-1",
+   "pre": "&quot;hideDeg&quot;: true}, {&quot;k&quot;: &quot;angle&quot;, &quot;deg&quot;: 150, &quot;hideDeg&quot;: true}]\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem we find the greatest angle.</p><h4>Teaching point</h4><p>D is the widest obtuse tur",
+   "add": [
+    {
+     "k": "paperfold"
+    }
+   ]
+  },
+  {
+   "q": "ido-2",
+   "pre": "&quot;hideDeg&quot;: true}, {&quot;k&quot;: &quot;angle&quot;, &quot;deg&quot;: 130, &quot;hideDeg&quot;: true}]\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem we order 3 angles.</p><h4>Teaching point</h4><p>acute &lt; right &lt; obtuse, so B ",
+   "add": [
+    {
+     "k": "paperfold"
+    }
+   ]
+  },
+  {
+   "q": "youdo-3",
+   "pre": "&quot;hideDeg&quot;: true}, {&quot;k&quot;: &quot;angle&quot;, &quot;deg&quot;: 120, &quot;hideDeg&quot;: true}]\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem we order 3 angles.</p><h4>Teaching point</h4><p>B (acute), C (acute but wider), A (",
+   "add": [
+    {
+     "k": "paperfold"
+    }
+   ]
+  },
+  {
+   "q": "exit-0",
+   "pre": " &quot;hideDeg&quot;: true}, {&quot;k&quot;: &quot;angle&quot;, &quot;deg&quot;: 40, &quot;hideDeg&quot;: true}]\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem we order 3 angles.</p><h4>Teaching point</h4><p>C acute, A right, B obtuse.</p><h4>",
+   "add": [
+    {
+     "k": "paperfold"
+    }
+   ]
+  },
+  {
+   "q": "wedo-2",
+   "pre": " &quot;hideDeg&quot;: true}, {&quot;k&quot;: &quot;angle&quot;, &quot;deg&quot;: 20, &quot;hideDeg&quot;: true}]\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem we order from greatest to smallest.</p><h4>Teaching point</h4><p>B (obtuse), C (rig",
+   "add": [
+    {
+     "k": "paperfold"
+    }
+   ]
+  },
+  {
+   "q": "wedo-3",
+   "pre": " &quot;hideDeg&quot;: true}, {&quot;k&quot;: &quot;angle&quot;, &quot;deg&quot;: 75, &quot;hideDeg&quot;: true}]\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem we check a statement.</p><h4>Teaching point</h4><p>A and B are both acute, but B tu",
+   "add": [
+    {
+     "k": "paperfold"
+    }
+   ]
+  },
+  {
+   "q": "youdo-8",
+   "pre": "&quot;hideDeg&quot;: true}, {&quot;k&quot;: &quot;angle&quot;, &quot;deg&quot;: 150, &quot;hideDeg&quot;: true}]\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem we check a statement.</p><h4>Teaching point</h4><p>A and B are both obtuse, but B t",
+   "add": [
+    {
+     "k": "paperfold"
+    }
+   ]
+  },
+  {
+   "q": "youdo-7",
+   "pre": " class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;angle&quot;, &quot;deg&quot;: 90, &quot;hideDeg&quot;: true}]\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem we explain.</p><h4>Teaching point</h4><p>Obtuse angles are greater than a right ang",
+   "add": [
+    {
+     "k": "paperfold"
+    }
+   ]
+  }
+ ],
+ "g3-compare-areas": [
+  {
+   "q": "youdo-6",
+   "pre": "r of squares, not the number of rows.”</p><h5>More ideas</h5><p>Example: A has rows of 6. B has rows of 3.</p></details>",
+   "post": "",
+   "add": [
+    {
+     "k": "array"
+    }
+   ]
+  },
+  {
+   "q": "youdo-6",
+   "pre": "r of squares, not the number of rows.”</p><h5>More ideas</h5><p>Example: A has rows of 6. B has rows of 3.</p></details>",
+   "post": "</div>",
+   "add": [
+    {
+     "k": "array"
+    }
+   ]
+  }
+ ],
+ "g3-complete-a-symmetric-figure": [
+  {
+   "q": "wedo-3",
+   "pre": "ot;: &quot;shapes2d&quot;, &quot;shapes&quot;: [&quot;hexagon&quot;], &quot;show&quot;: [&quot;symmetry&quot;]}]\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem we use the stem.</p><h4>Teaching point</h4><p>A is 3 squares from the mirror line, ",
+   "add": [
+    {
+     "k": "paperfold"
+    }
+   ]
+  },
+  {
+   "q": "youdo-4",
+   "pre": "ot;: &quot;shapes2d&quot;, &quot;shapes&quot;: [&quot;hexagon&quot;], &quot;show&quot;: [&quot;symmetry&quot;]}]\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem we choose the name.</p><h4>Teaching point</h4><p>Reflect the 2 top vertices down: 6",
+   "add": [
+    {
+     "k": "paperfold"
+    }
+   ]
+  },
+  {
+   "q": "youdo-6",
+   "pre": "nce from the mirror line.”</p><h5>More ideas</h5><p>Check: 8 squares in all. Fold on the line: they match.</p></details>",
+   "post": "",
+   "add": [
+    {
+     "k": "symmetry"
+    },
+    {
+     "k": "paperfold"
+    }
+   ]
+  },
+  {
+   "q": "youdo-6",
+   "pre": "nce from the mirror line.”</p><h5>More ideas</h5><p>Check: 8 squares in all. Fold on the line: they match.</p></details>",
+   "post": "</div>",
+   "add": [
+    {
+     "k": "symmetry"
+    },
+    {
+     "k": "paperfold"
+    }
+   ]
+  },
+  {
+   "q": "youdo-7",
+   "pre": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;grid&quot;, &quot;cols&quot;: 8, &quot;rows&quot;: 3}]\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem we check Ali.</p><h4>Teaching point</h4><p>A reflection is the same distance from t",
+   "add": [
+    {
+     "k": "paperfold"
+    }
+   ]
+  },
+  {
+   "q": "youdo-8",
+   "pre": "fold on the mirror line.”</p><h5>More ideas</h5><p>Example: a rectangle and a rhombus. A square works too.</p></details>",
+   "post": "",
+   "add": [
+    {
+     "k": "symmetry"
+    },
+    {
+     "k": "geoboard"
+    }
+   ]
+  }
+ ],
+ "g3-convert-mixed-numbers-to-improper-fractions": [
+  {
+   "q": "youdo-6",
+   "pre": "5><p>“1 whole is 5 fifths, so 2 wholes are 10 fifths.”</p><h5>More ideas</h5><p>These are the only 3 ways.</p></details>",
+   "post": "",
+   "items": [
+    {
+     "old": {
+      "k": "tenframe",
+      "count": 10,
+      "count2": 3,
+      "frames": 2
+     },
+     "new": {
+      "k": "fractionbar"
+     }
+    }
+   ]
+  },
+  {
+   "q": "youdo-6",
+   "pre": "5><p>“1 whole is 5 fifths, so 2 wholes are 10 fifths.”</p><h5>More ideas</h5><p>These are the only 3 ways.</p></details>",
+   "post": "</div>",
+   "items": [
+    {
+     "old": {
+      "k": "tenframe",
+      "count": 10,
+      "count2": 3,
+      "frames": 2
+     },
+     "new": {
+      "k": "fractionbar"
+     }
+    }
+   ]
+  }
+ ],
+ "g3-describe-position-using-coordinates": [
+  {
+   "q": "pre-0",
+   "pre": "k&quot;: &quot;shapes2d&quot;, &quot;shape&quot;: &quot;rectangle&quot;, &quot;show&quot;: [&quot;sides&quot;]}]\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem we find the horizontal line.</p><h4>Teaching point</h4><p>Horizontal goes across, l",
+   "add": [
+    {
+     "k": "matchline"
+    }
+   ]
+  },
+  {
+   "q": "ido-1",
+   "pre": ";: &quot;A&quot;}]\"></div><h5>Teacher words</h5><p>“The first number tells how far across. Then we go up.”</p></details>",
+   "post": "",
+   "add": [
+    {
+     "k": "gridmap"
+    }
+   ]
+  },
+  {
+   "q": "exit-1",
+   "pre": "ot;rows&quot;: 6, &quot;items&quot;: [[4, 2, &quot;A&quot;], [2, 4, &quot;B&quot;]], &quot;start&quot;: [0, 0]}]\"></div>",
+   "post": "<h4>Introduce</h4><p>Find the point at (2, 4).</p><h4>Teaching point</h4><p>B: 2 across, 4 up.</p><h4>How to do it</h4><",
+   "add": [
+    {
+     "k": "gridmap"
+    }
+   ]
+  },
+  {
+   "q": "wedo-0",
+   "pre": "ols&quot;: 4, &quot;rows&quot;: 4, &quot;items&quot;: [[2, 3, &quot;hexagon&quot;]], &quot;start&quot;: [0, 0]}]\"></div>",
+   "post": "<h4>Introduce</h4><p>Talk first. Listen for: “Dana is right because the first number is how far across.”</p><h4>Teaching",
+   "add": [
+    {
+     "k": "gridmap"
+    }
+   ]
+  },
+  {
+   "q": "youdo-6",
+   "pre": "t;cols&quot;: 8, &quot;rows&quot;: 8, &quot;items&quot;: [[0, 8, &quot;star&quot;]], &quot;start&quot;: [0, 0]}]\"></div>",
+   "post": "<h4>Introduce</h4><p>Check who is right.</p><h4>Teaching point</h4><p>(0, 8): 0 across, 8 up. Sara is right.</p><h4>How ",
+   "add": [
+    {
+     "k": "gridmap"
+    }
+   ]
+  },
+  {
+   "q": "youdo-2",
+   "pre": "ot;coordgrid&quot;, &quot;xmax&quot;: 6, &quot;ymax&quot;: 6, &quot;points&quot;: [[5, 2, &quot;(5, 2)&quot;]]}]\"></div>",
+   "post": "<h4>Introduce</h4><p>Circle the right word.</p><h4>Teaching point</h4><p>The first number is the x-coordinate: across.</",
+   "add": [
+    {
+     "k": "gridmap"
+    }
+   ]
+  },
+  {
+   "q": "youdo-8",
+   "pre": "height have the same y-coordinate.”</p><h5>More ideas</h5><p>Check: the second number is the same 3 times.</p></details>",
+   "post": "",
+   "add": [
+    {
+     "k": "gridmap"
+    },
+    {
+     "k": "datatable"
+    }
+   ]
+  },
+  {
+   "q": "youdo-8",
+   "pre": "height have the same y-coordinate.”</p><h5>More ideas</h5><p>Check: the second number is the same 3 times.</p></details>",
+   "post": "</div>",
+   "add": [
+    {
+     "k": "gridmap"
+    },
+    {
+     "k": "datatable"
+    }
+   ]
+  },
+  {
+   "q": "youdo-7",
+   "pre": "ords</h5><p>“x is across and y is up.”</p><h5>More ideas</h5><p>(2, 0), (3, 1), (4, 2), (5, 3) and (6, 4).</p></details>",
+   "post": "",
+   "add": [
+    {
+     "k": "gridmap"
+    },
+    {
+     "k": "datatable"
+    }
+   ]
+  }
+ ],
+ "g3-divide-a-2-digit-number-by-10": [
+  {
+   "q": "youdo-7",
+   "pre": ">“Dividing by 10 moves every digit 1 place right.”</p><h5>More ideas</h5><p>61 cm, 62 cm, 63 cm and 64 cm.</p></details>",
+   "post": "",
+   "add": [
+    {
+     "k": "datatable"
+    }
+   ]
+  }
+ ],
+ "g3-measure-and-estimate-mass-and-liquid-volume-g-kg-ml-l": [
+  {
+   "q": "pre-0",
+   "pre": "eacher words</h5><p>“Each jump is 1 hundred.”</p><h5>More ideas</h5><p>Count in 1s: 1, 2, 3, then in 100s.</p></details>",
+   "post": "</div><div class=\"gq\"><div class=\"gqh\">Check 6</div><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;numberline&qu",
+   "items": [
+    {
+     "old": {
+      "k": "estimateline",
+      "from": 0,
+      "to": 500,
+      "half": true,
+      "ticks": "none"
+     },
+     "new": {
+      "k": "base10"
+     }
+    }
+   ]
+  },
+  {
+   "q": "pre-1",
+   "pre": "v><h5>Teacher words</h5><p>“50 more than 100 is 150.”</p><h5>More ideas</h5><p>Count in 50s: 50, 100, 150.</p></details>",
+   "post": "</div><div class=\"gq\"><div class=\"gqh\">Check 7</div><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;scale&quot;, ",
+   "items": [
+    {
+     "old": {
+      "k": "estimateline",
+      "from": 0,
+      "to": 300,
+      "half": true,
+      "ticks": "none"
+     },
+     "new": {
+      "k": "base10"
+     }
+    }
+   ]
+  },
+  {
+   "q": "pre-2",
+   "pre": "/li></ol><h5>Teacher words</h5><p>“Heavier means more mass.”</p><h5>More ideas</h5><p>Use a balance scale.</p></details>",
+   "post": "</div>",
+   "add": [
+    {
+     "k": "sorter"
+    }
+   ]
+  }
+ ],
+ "g4-find-emergent-features-e-g-units-digit-cycle": [
+  {
+   "q": "youdo-8",
+   "pre": "/h5><p>“Even + even is always even.”</p><h5>More ideas</h5><p>Start at an even number. Add an even number.</p></details>",
+   "post": "",
+   "add": [
+    {
+     "k": "numbertrack"
+    }
+   ]
+  },
+  {
+   "q": "youdo-8",
+   "pre": "/h5><p>“Even + even is always even.”</p><h5>More ideas</h5><p>Start at an even number. Add an even number.</p></details>",
+   "post": "</div>",
+   "add": [
+    {
+     "k": "numbertrack"
+    }
+   ]
+  }
+ ],
+ "g4-kilograms-and-kilometres": [
+  {
+   "q": "ido-0",
+   "pre": ", &quot;marks&quot;: [4000]}]\"></div><h5>Teacher words</h5><p>“1 kg is 1,000 g. 4 kg is 4 thousands of g.”</p></details>",
+   "post": "",
+   "items": [
+    {
+     "old": {
+      "k": "ratiotable",
+      "rows": [
+       "kg",
+       "g"
+      ],
+      "pairs": [
+       [
+        1,
+        1000
+       ],
+       [
+        2,
+        2000
+       ],
+       [
+        3,
+        3000
+       ],
+       [
+        4,
+        4000
+       ]
+      ]
+     },
+     "new": {
+      "k": "barmodel"
+     }
+    }
+   ]
+  },
+  {
+   "q": "ido-1",
+   "pre": "ks&quot;: [7000]}]\"></div><h5>Teacher words</h5><p>“How many 1,000s in 7,000? Fewer big units, so divide.”</p></details>",
+   "post": "",
+   "items": [
+    {
+     "old": {
+      "k": "ratiotable",
+      "rows": [
+       "km",
+       "m"
+      ],
+      "pairs": [
+       [
+        1,
+        1000
+       ],
+       [
+        2,
+        2000
+       ],
+       [
+        3,
+        3000
+       ],
+       [
+        4,
+        4000
+       ]
+      ]
+     },
+     "new": {
+      "k": "barmodel"
+     }
+    }
+   ]
+  },
+  {
+   "q": "youdo-0",
+   "pre": ", &quot;marks&quot;: [6000]}]\"></div><h5>Teacher words</h5><p>“1 kg is 1,000 g. 6 kg is 6 thousands of g.”</p></details>",
+   "post": "",
+   "items": [
+    {
+     "old": {
+      "k": "ratiotable",
+      "rows": [
+       "kg",
+       "g"
+      ],
+      "pairs": [
+       [
+        1,
+        1000
+       ],
+       [
+        2,
+        2000
+       ],
+       [
+        3,
+        3000
+       ],
+       [
+        4,
+        4000
+       ]
+      ]
+     },
+     "new": {
+      "k": "barmodel"
+     }
+    }
+   ]
+  },
+  {
+   "q": "youdo-0",
+   "pre": ", &quot;marks&quot;: [6000]}]\"></div><h5>Teacher words</h5><p>“1 kg is 1,000 g. 6 kg is 6 thousands of g.”</p></details>",
+   "post": "</div><div class=\"gq\"><div class=\"gqh\">2 · ★</div><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;convert&quot;, ",
+   "items": [
+    {
+     "old": {
+      "k": "ratiotable",
+      "rows": [
+       "kg",
+       "g"
+      ],
+      "pairs": [
+       [
+        1,
+        1000
+       ],
+       [
+        2,
+        2000
+       ],
+       [
+        3,
+        3000
+       ],
+       [
+        4,
+        4000
+       ]
+      ]
+     },
+     "new": {
+      "k": "barmodel"
+     }
+    }
+   ]
+  },
+  {
+   "q": "youdo-1",
+   "pre": "ks&quot;: [4000]}]\"></div><h5>Teacher words</h5><p>“How many 1,000s in 4,000? Fewer big units, so divide.”</p></details>",
+   "post": "",
+   "items": [
+    {
+     "old": {
+      "k": "ratiotable",
+      "rows": [
+       "km",
+       "m"
+      ],
+      "pairs": [
+       [
+        1,
+        1000
+       ],
+       [
+        2,
+        2000
+       ],
+       [
+        3,
+        3000
+       ],
+       [
+        4,
+        4000
+       ]
+      ]
+     },
+     "new": {
+      "k": "barmodel"
+     }
+    }
+   ]
+  },
+  {
+   "q": "youdo-1",
+   "pre": "ks&quot;: [4000]}]\"></div><h5>Teacher words</h5><p>“How many 1,000s in 4,000? Fewer big units, so divide.”</p></details>",
+   "post": "</div><div class=\"gq\"><div class=\"gqh\">3 · ★★</div><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;convert&quot;,",
+   "items": [
+    {
+     "old": {
+      "k": "ratiotable",
+      "rows": [
+       "km",
+       "m"
+      ],
+      "pairs": [
+       [
+        1,
+        1000
+       ],
+       [
+        2,
+        2000
+       ],
+       [
+        3,
+        3000
+       ],
+       [
+        4,
+        4000
+       ]
+      ]
+     },
+     "new": {
+      "k": "barmodel"
+     }
+    }
+   ]
+  },
+  {
+   "q": "exit-0",
+   "pre": ", &quot;marks&quot;: [5000]}]\"></div><h5>Teacher words</h5><p>“1 kg is 1,000 g. 5 kg is 5 thousands of g.”</p></details>",
+   "post": "</div><div class=\"gq\"><div class=\"gqh\">Exit 2</div><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;convert&quot;,",
+   "items": [
+    {
+     "old": {
+      "k": "ratiotable",
+      "rows": [
+       "kg",
+       "g"
+      ],
+      "pairs": [
+       [
+        1,
+        1000
+       ],
+       [
+        2,
+        2000
+       ],
+       [
+        5,
+        5000
+       ]
+      ]
+     },
+     "new": {
+      "k": "barmodel"
+     }
+    }
+   ]
+  },
+  {
+   "q": "exit-1",
+   "pre": "ks&quot;: [3000]}]\"></div><h5>Teacher words</h5><p>“How many 1,000s in 3,000? Fewer big units, so divide.”</p></details>",
+   "post": "</div>",
+   "items": [
+    {
+     "old": {
+      "k": "ratiotable",
+      "rows": [
+       "km",
+       "m"
+      ],
+      "pairs": [
+       [
+        1,
+        1000
+       ],
+       [
+        2,
+        2000
+       ],
+       [
+        3,
+        3000
+       ]
+      ]
+     },
+     "new": {
+      "k": "barmodel"
+     }
+    }
+   ]
+  },
+  {
+   "q": "wedo-0",
+   "pre": "quot;, &quot;rows&quot;: [3, 8, 5]}]\"></div><h5>Teacher words</h5><p>“kg to g: × 1,000. g to kg: ÷ 1,000.”</p></details>",
+   "post": "",
+   "items": [
+    {
+     "old": {
+      "k": "ratiotable",
+      "rows": [
+       "kg",
+       "g"
+      ],
+      "pairs": [
+       [
+        1,
+        1000
+       ],
+       [
+        2,
+        2000
+       ],
+       [
+        3,
+        3000
+       ],
+       [
+        4,
+        4000
+       ]
+      ]
+     },
+     "new": {
+      "k": "barmodel"
+     }
+    }
+   ]
+  },
+  {
+   "q": "wedo-1",
+   "pre": "uot;: &quot;ends&quot;, &quot;marks&quot;: [12000]}]\"></div><h5>Teacher words</h5><p>“Each km is 1,000 m.”</p></details>",
+   "post": "",
+   "items": [
+    {
+     "old": {
+      "k": "ratiotable",
+      "rows": [
+       "km",
+       "m"
+      ],
+      "pairs": [
+       [
+        1,
+        1000
+       ],
+       [
+        2,
+        2000
+       ],
+       [
+        3,
+        3000
+       ],
+       [
+        4,
+        4000
+       ]
+      ]
+     },
+     "new": {
+      "k": "functionmachine"
+     }
+    }
+   ]
+  },
+  {
+   "q": "wedo-2",
+   "pre": ": 100, &quot;marks&quot;: [2800, 3000]}]\"></div><h5>Teacher words</h5><p>“Same units first, then compare.”</p></details>",
+   "post": "",
+   "items": [
+    {
+     "old": {
+      "k": "ratiotable",
+      "rows": [
+       "kg",
+       "g"
+      ],
+      "pairs": [
+       [
+        1,
+        1000
+       ],
+       [
+        2,
+        2000
+       ],
+       [
+        3,
+        3000
+       ],
+       [
+        4,
+        4000
+       ]
+      ]
+     },
+     "new": {
+      "k": "barmodel"
+     }
+    }
+   ]
+  },
+  {
+   "q": "wedo-3",
+   "pre": "quot;rows&quot;: [1, 2, 3]}]\"></div><h5>Teacher words</h5><p>“Grams to kilograms: fewer units, so divide.”</p></details>",
+   "post": "",
+   "items": [
+    {
+     "old": {
+      "k": "ratiotable",
+      "rows": [
+       "kg",
+       "g"
+      ],
+      "pairs": [
+       [
+        1,
+        1000
+       ],
+       [
+        2,
+        2000
+       ],
+       [
+        3,
+        3000
+       ],
+       [
+        4,
+        4000
+       ]
+      ]
+     },
+     "new": {
+      "k": "functionmachine"
+     }
+    }
+   ]
+  },
+  {
+   "q": "youdo-3",
+   "pre": "ir&quot;: &quot;kg-g&quot;, &quot;rows&quot;: [2, 8]}]\"></div><h5>Teacher words</h5><p>“Kilo means 1,000.”</p></details>",
+   "post": "",
+   "items": [
+    {
+     "old": {
+      "k": "ratiotable",
+      "rows": [
+       "kg",
+       "g"
+      ],
+      "pairs": [
+       [
+        1,
+        1000
+       ],
+       [
+        2,
+        2000
+       ],
+       [
+        3,
+        3000
+       ],
+       [
+        4,
+        4000
+       ]
+      ]
+     },
+     "new": {
+      "k": "barmodel"
+     }
+    }
+   ]
+  },
+  {
+   "q": "youdo-3",
+   "pre": "ir&quot;: &quot;kg-g&quot;, &quot;rows&quot;: [2, 8]}]\"></div><h5>Teacher words</h5><p>“Kilo means 1,000.”</p></details>",
+   "post": "</div><div class=\"gq\"><div class=\"gqh\">4 · ★★★</div><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;base10&quot;,",
+   "items": [
+    {
+     "old": {
+      "k": "ratiotable",
+      "rows": [
+       "kg",
+       "g"
+      ],
+      "pairs": [
+       [
+        1,
+        1000
+       ],
+       [
+        2,
+        2000
+       ],
+       [
+        3,
+        3000
+       ],
+       [
+        4,
+        4000
+       ]
+      ]
+     },
+     "new": {
+      "k": "barmodel"
+     }
+    }
+   ]
+  },
+  {
+   "q": "youdo-7",
+   "pre": "ot;: 1, &quot;marks&quot;: [0.5]}]\"></div><h5>Teacher words</h5><p>“0.5 means half. Half of 1,000 is 500.”</p></details>",
+   "post": "",
+   "items": [
+    {
+     "old": {
+      "k": "ratiotable",
+      "rows": [
+       "kg",
+       "g"
+      ],
+      "pairs": [
+       [
+        1,
+        1000
+       ],
+       [
+        2,
+        2000
+       ],
+       [
+        3,
+        3000
+       ],
+       [
+        4,
+        4000
+       ]
+      ]
+     },
+     "new": {
+      "k": "barmodel"
+     }
+    }
+   ]
+  }
+ ],
+ "g4-numbers-to-100000": [
+  {
+   "q": "wedo-3",
+   "pre": "ot;step&quot;: 1000}]\"></div><h5>Teacher words</h5><p>“5 jumps from 60,000 to 65,000: each jump is 1,000.”</p></details>",
+   "post": "",
+   "items": [
+    {
+     "old": {
+      "k": "estimateline",
+      "from": 60000,
+      "to": 65000,
+      "n": "?",
+      "at": 62000,
+      "half": true,
+      "ticks": "all"
+     },
+     "new": {
+      "k": "arrowcards"
+     }
+    }
+   ]
+  },
+  {
+   "q": "youdo-10",
+   "pre": "ot;step&quot;: 1000}]\"></div><h5>Teacher words</h5><p>“5 jumps from 70,000 to 75,000: each jump is 1,000.”</p></details>",
+   "post": "",
+   "items": [
+    {
+     "old": {
+      "k": "estimateline",
+      "from": 70000,
+      "to": 75000,
+      "n": "?",
+      "at": 73000,
+      "half": true,
+      "ticks": "all"
+     },
+     "new": {
+      "k": "arrowcards"
+     }
+    }
+   ]
+  },
+  {
+   "q": "youdo-7",
+   "pre": "t;step&quot;: 1000}]\"></div><h5>Teacher words</h5><p>“10 jumps from 40,000 to 50,000: each jump is 1,000.”</p></details>",
+   "post": "",
+   "items": [
+    {
+     "old": {
+      "k": "estimateline",
+      "from": 40000,
+      "to": 50000,
+      "n": "?",
+      "at": 47000,
+      "half": true,
+      "ticks": "all"
+     },
+     "new": {
+      "k": "arrowcards"
+     }
+    }
+   ]
+  },
+  {
+   "q": "youdo-12",
+   "pre": "lace of a digit tells its value.”</p><h5>More ideas</h5><p>Check: 3 is in the thousands. 6 is in the tens.</p></details>",
+   "post": "",
+   "add": [
+    {
+     "k": "partwhole"
+    }
+   ]
+  },
+  {
+   "q": "youdo-12",
+   "pre": "lace of a digit tells its value.”</p><h5>More ideas</h5><p>Check: 3 is in the thousands. 6 is in the tens.</p></details>",
+   "post": "</div>",
+   "add": [
+    {
+     "k": "partwhole"
+    }
+   ]
+  }
+ ],
+ "g4-round-within-100000": [
+  {
+   "q": "youdo-11",
+   "pre": "er words</h5><p>“5 or more thousands rounds up.”</p><h5>More ideas</h5><p>It starts with 26, 27, 32 or 34.</p></details>",
+   "post": "",
+   "add": [
+    {
+     "k": "numcards"
+    }
+   ]
+  }
+ ],
+ "g4-subtract-whole-numbers-with-more-than-four-digits": [
+  {
+   "q": "warm-3",
+   "pre": "quot;planned&quot;: true}}\"></div><h5>Teacher words</h5><p>“1 hour is 60 minutes. 2 hours is 120 minutes.”</p></details>",
+   "post": "</div>",
+   "items": [
+    {
+     "old": {
+      "k": "ratiotable",
+      "rows": [
+       "h",
+       "min"
+      ],
+      "pairs": [
+       [
+        1,
+        60
+       ],
+       [
+        2,
+        120
+       ]
+      ]
+     },
+     "new": {
+      "k": "barmodel"
+     }
+    }
+   ]
+  }
+ ],
+ "g5-convert-metric-measures": [
+  {
+   "q": "pre-2",
+   "pre": "mm&quot;, &quot;rows&quot;: [1, 2, 3, 4]}]\"></div><h5>Teacher words</h5><p>“1 m is 100 cm. 1 cm is 10 mm.”</p></details>",
+   "post": "</div>",
+   "add": [
+    {
+     "k": "barmodel"
+    }
+   ]
+  },
+  {
+   "q": "ido-0",
+   "pre": "class=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;k&quot;: &quot;convert&quot;, &quot;pair&quot;: &quot;km-m&quot;, &quot;rows&quot;: [1, 2, 3, 4]}]\"></div><h5>Teacher words</h5><p>“The amount stays the same. Smaller units, so more of them: multiply. Bigger units, so fewer: divide.”</p></details>",
+   "post": "",
+   "items": [
+    {
+     "old": {
+      "k": "ratiotable",
+      "rows": [
+       "km",
+       "m"
+      ],
+      "pairs": [
+       [
+        1,
+        1000
+       ],
+       [
+        2,
+        2000
+       ],
+       [
+        3,
+        3000
+       ],
+       [
+        4,
+        4000
+       ]
+      ],
+      "moves": true
+     },
+     "new": {
+      "k": "barmodel"
+     }
+    }
+   ]
+  },
+  {
+   "q": "youdo-0",
+   "pre": "iv class=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;k&quot;: &quot;convert&quot;, &quot;pair&quot;: &quot;km-m&quot;, &quot;rows&quot;: [1, 2, 3]}]\"></div><h5>Teacher words</h5><p>“The amount stays the same. Smaller units, so more of them: multiply. Bigger units, so fewer: divide.”</p></details>",
+   "post": "",
+   "items": [
+    {
+     "old": {
+      "k": "ratiotable",
+      "rows": [
+       "km",
+       "m"
+      ],
+      "pairs": [
+       [
+        1,
+        1000
+       ],
+       [
+        2,
+        2000
+       ],
+       [
+        3,
+        3000
+       ]
+      ],
+      "moves": true
+     },
+     "new": {
+      "k": "barmodel"
+     }
+    }
+   ]
+  },
+  {
+   "q": "youdo-0",
+   "pre": "><p>“The amount stays the same. Smaller units, so more of them: multiply. Bigger units, so fewer: divide.”</p></details>",
+   "post": "</div><div class=\"gq\"><div class=\"gqh\">2 · ★★</div><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;pvchart&quot;,",
+   "items": [
+    {
+     "old": {
+      "k": "ratiotable",
+      "rows": [
+       "km",
+       "m"
+      ],
+      "pairs": [
+       [
+        1,
+        1000
+       ],
+       [
+        2,
+        2000
+       ],
+       [
+        3,
+        3000
+       ]
+      ],
+      "moves": true
+     },
+     "new": {
+      "k": "barmodel"
+     }
+    }
+   ]
+  },
+  {
+   "q": "youdo-1",
+   "pre": "ot;: {&quot;from&quot;: 0, &quot;to&quot;: 5000, &quot;step&quot;: 1000, &quot;label&quot;: &quot;g&quot;}, &quot;pairs&quot;: [[1, 1000], [5, 5000]]}]\"></div><h5>Teacher words</h5><p>“The amount stays the same. Smaller units, so more of them: multiply. Bigger units, so fewer: divide.”</p></details>",
+   "post": "",
+   "items": [
+    {
+     "old": {
+      "k": "ratiotable",
+      "rows": [
+       "kg",
+       "g"
+      ],
+      "pairs": [
+       [
+        1,
+        1000
+       ],
+       [
+        5,
+        5000
+       ]
+      ],
+      "moves": true
+     },
+     "new": {
+      "k": "barmodel"
+     }
+    }
+   ]
+  },
+  {
+   "q": "exit-0",
+   "pre": "><p>“The amount stays the same. Smaller units, so more of them: multiply. Bigger units, so fewer: divide.”</p></details>",
+   "post": "</div><div class=\"gq\"><div class=\"gqh\">Exit 2</div><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;convert&quot;,",
+   "items": [
+    {
+     "old": {
+      "k": "ratiotable",
+      "rows": [
+       "km",
+       "m"
+      ],
+      "pairs": [
+       [
+        1,
+        1000
+       ],
+       [
+        4,
+        4000
+       ]
+      ],
+      "moves": true
+     },
+     "new": {
+      "k": "functionmachine"
+     }
+    }
+   ]
+  },
+  {
+   "q": "youdo-2",
+   "pre": "ol><div class=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;k&quot;: &quot;convert&quot;, &quot;pair&quot;: &quot;cm-mm&quot;, &quot;rows&quot;: [8]}]\"></div><h5>Teacher words</h5><p>“The amount stays the same. Smaller units, so more of them: multiply. Bigger units, so fewer: divide.”</p></details>",
+   "post": "",
+   "items": [
+    {
+     "old": {
+      "k": "ratiotable",
+      "rows": [
+       "cm",
+       "mm"
+      ],
+      "pairs": [
+       [
+        8,
+        80
+       ]
+      ],
+      "moves": true
+     },
+     "new": {
+      "k": "functionmachine"
+     }
+    }
+   ]
+  },
+  {
+   "q": "wedo-1",
+   "pre": "ass=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;k&quot;: &quot;convert&quot;, &quot;pair&quot;: &quot;m-cm&quot;, &quot;rows&quot;: [1, 2, 2.5, 3]}]\"></div><h5>Teacher words</h5><p>“The amount stays the same. Smaller units, so more of them: multiply. Bigger units, so fewer: divide.”</p></details>",
+   "post": "",
+   "items": [
+    {
+     "old": {
+      "k": "ratiotable",
+      "rows": [
+       "m",
+       "cm"
+      ],
+      "pairs": [
+       [
+        1,
+        100
+       ],
+       [
+        2,
+        200
+       ],
+       [
+        2.5,
+        250
+       ],
+       [
+        3,
+        300
+       ]
+      ],
+      "moves": true
+     },
+     "new": {
+      "k": "functionmachine"
+     }
+    }
+   ]
+  },
+  {
+   "q": "wedo-0",
+   "pre": "i>1 kg = 1,000 g.</li></ol><div class=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;k&quot;: &quot;convert&quot;, &quot;pair&quot;: &quot;kg-g&quot;}]\"></div><h5>Teacher words</h5><p>“The amount stays the same. Smaller units, so more of them: multiply. Bigger units, so fewer: divide.”</p></details>",
+   "post": "",
+   "items": [
+    {
+     "old": {
+      "k": "ratiotable",
+      "rows": [
+       "kg",
+       "g"
+      ],
+      "pairs": [
+       [
+        1,
+        1000
+       ],
+       [
+        2,
+        2000
+       ],
+       [
+        3,
+        3000
+       ],
+       [
+        4,
+        4000
+       ]
+      ],
+      "moves": true
+     },
+     "new": {
+      "k": "functionmachine"
+     }
+    }
+   ]
+  },
+  {
+   "q": "ido-1",
+   "pre": "[1, 4.2]}]\"></div><h5>Teacher words</h5><p>“Can I compare cm with m? No. First I make the units the same.”</p></details>",
+   "post": "",
+   "items": [
+    {
+     "old": {
+      "k": "ratiotable",
+      "rows": [
+       "m",
+       "cm"
+      ],
+      "pairs": [
+       [
+        1,
+        100
+       ],
+       [
+        4,
+        400
+       ],
+       [
+        4.2,
+        420
+       ]
+      ],
+      "moves": true
+     },
+     "new": {
+      "k": "barmodel"
+     }
+    }
+   ]
+  },
+  {
+   "q": "exit-1",
+   "pre": "uot;: {&quot;from&quot;: 0, &quot;to&quot;: 200, &quot;step&quot;: 100, &quot;label&quot;: &quot;cm&quot;}, &quot;pairs&quot;: [[1, 100], [1.5, 150]]}]\"></div><h5>Teacher words</h5><p>“The amount stays the same. Smaller units, so more of them: multiply. Bigger units, so fewer: divide.”</p></details>",
+   "post": "</div>",
+   "items": [
+    {
+     "old": {
+      "k": "ratiotable",
+      "rows": [
+       "m",
+       "cm"
+      ],
+      "pairs": [
+       [
+        1,
+        100
+       ],
+       [
+        1.5,
+        150
+       ]
+      ],
+      "moves": true
+     },
+     "new": {
+      "k": "barmodel"
+     }
+    }
+   ]
+  },
+  {
+   "q": "wedo-2",
+   "pre": "ot;: [[1, 100], [1.5, 150]]}]\"></div><h5>Teacher words</h5><p>“Same unit first, then compare the numbers.”</p></details>",
+   "post": "",
+   "items": [
+    {
+     "old": {
+      "k": "ratiotable",
+      "rows": [
+       "m",
+       "cm"
+      ],
+      "pairs": [
+       [
+        1,
+        100
+       ],
+       [
+        1.5,
+        150
+       ]
+      ],
+      "moves": true
+     },
+     "new": {
+      "k": "barmodel"
+     }
+    }
+   ]
+  },
+  {
+   "q": "youdo-6",
+   "pre": "i>1 km = 1,000 m.</li></ol><div class=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;k&quot;: &quot;convert&quot;, &quot;pair&quot;: &quot;km-m&quot;}]\"></div><h5>Teacher words</h5><p>“The amount stays the same. Smaller units, so more of them: multiply. Bigger units, so fewer: divide.”</p></details>",
+   "post": "",
+   "items": [
+    {
+     "old": {
+      "k": "ratiotable",
+      "rows": [
+       "km",
+       "m"
+      ],
+      "pairs": [
+       [
+        1,
+        1000
+       ],
+       [
+        2,
+        2000
+       ],
+       [
+        3,
+        3000
+       ],
+       [
+        4,
+        4000
+       ]
+      ],
+      "moves": true
+     },
+     "new": {
+      "k": "barmodel"
+     }
+    }
+   ]
+  },
+  {
+   "q": "youdo-6",
+   "pre": "><p>“The amount stays the same. Smaller units, so more of them: multiply. Bigger units, so fewer: divide.”</p></details>",
+   "post": "</div><div class=\"gq\"><div class=\"gqh\">4 · ★★★</div><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;pvslide&quot;",
+   "items": [
+    {
+     "old": {
+      "k": "ratiotable",
+      "rows": [
+       "km",
+       "m"
+      ],
+      "pairs": [
+       [
+        1,
+        1000
+       ],
+       [
+        2,
+        2000
+       ],
+       [
+        3,
+        3000
+       ],
+       [
+        4,
+        4000
+       ]
+      ],
+      "moves": true
+     },
+     "new": {
+      "k": "barmodel"
+     }
+    }
+   ]
+  },
+  {
+   "q": "wedo-3",
+   "pre": "i>3 km = 3,000 m.</li></ol><div class=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;k&quot;: &quot;convert&quot;, &quot;pair&quot;: &quot;km-m&quot;}]\"></div><h5>Teacher words</h5><p>“The amount stays the same. Smaller units, so more of them: multiply. Bigger units, so fewer: divide.”</p></details>",
+   "post": "",
+   "items": [
+    {
+     "old": {
+      "k": "ratiotable",
+      "rows": [
+       "km",
+       "m"
+      ],
+      "pairs": [
+       [
+        1,
+        1000
+       ],
+       [
+        2,
+        2000
+       ],
+       [
+        3,
+        3000
+       ],
+       [
+        4,
+        4000
+       ]
+      ],
+      "moves": true
+     },
+     "new": {
+      "k": "functionmachine"
+     }
+    }
+   ]
+  },
+  {
+   "q": "youdo-8",
+   "pre": "i>4 L = 4,000 mL.</li></ol><div class=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;k&quot;: &quot;convert&quot;, &quot;pair&quot;: &quot;l-ml&quot;}]\"></div><h5>Teacher words</h5><p>“The amount stays the same. Smaller units, so more of them: multiply. Bigger units, so fewer: divide.”</p></details>",
+   "post": "",
+   "items": [
+    {
+     "old": {
+      "k": "ratiotable",
+      "rows": [
+       "L",
+       "ml"
+      ],
+      "pairs": [
+       [
+        1,
+        1000
+       ],
+       [
+        2,
+        2000
+       ],
+       [
+        3,
+        3000
+       ],
+       [
+        4,
+        4000
+       ]
+      ],
+      "moves": true
+     },
+     "new": {
+      "k": "functionmachine"
+     }
+    }
+   ]
+  },
+  {
+   "q": "youdo-9",
+   "pre": ">“A smaller unit needs a greater number.”</p><h5>More ideas</h5><p>Also 3 m = 3,000 mm and 3 t = 3,000 kg.</p></details>",
+   "post": "",
+   "items": [
+    {
+     "old": {
+      "k": "column",
+      "op": "x",
+      "a": 1000,
+      "b": 3,
+      "mode": "steps"
+     },
+     "new": {
+      "k": "functionmachine"
+     }
+    }
+   ]
+  },
+  {
+   "q": "youdo-9",
+   "pre": ">“A smaller unit needs a greater number.”</p><h5>More ideas</h5><p>Also 3 m = 3,000 mm and 3 t = 3,000 kg.</p></details>",
+   "post": "</div>",
+   "items": [
+    {
+     "old": {
+      "k": "column",
+      "op": "x",
+      "a": 1000,
+      "b": 3,
+      "mode": "steps"
+     },
+     "new": {
+      "k": "functionmachine"
+     }
+    }
+   ]
+  },
+  {
+   "q": "youdo-5",
+   "pre": "l><div class=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;k&quot;: &quot;convert&quot;, &quot;pair&quot;: &quot;m-cm&quot;, &quot;rows&quot;: [1.5]}]\"></div><h5>Teacher words</h5><p>“The amount stays the same. Smaller units, so more of them: multiply. Bigger units, so fewer: divide.”</p></details>",
+   "post": "",
+   "items": [
+    {
+     "old": {
+      "k": "ratiotable",
+      "rows": [
+       "m",
+       "cm"
+      ],
+      "pairs": [
+       [
+        1.5,
+        150
+       ]
+      ],
+      "moves": true
+     },
+     "new": {
+      "k": "barmodel"
+     }
+    }
+   ]
+  },
+  {
+   "q": "youdo-7",
+   "pre": "><div class=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;k&quot;: &quot;convert&quot;, &quot;pair&quot;: &quot;m-cm&quot;, &quot;rows&quot;: [1.05]}]\"></div><h5>Teacher words</h5><p>“The amount stays the same. Smaller units, so more of them: multiply. Bigger units, so fewer: divide.”</p></details>",
+   "post": "",
+   "items": [
+    {
+     "old": {
+      "k": "ratiotable",
+      "rows": [
+       "m",
+       "cm"
+      ],
+      "pairs": [
+       [
+        1.05,
+        105
+       ]
+      ],
+      "moves": true
+     },
+     "new": {
+      "k": "functionmachine"
+     }
+    }
+   ]
+  }
+ ],
+ "g5-multiply-and-divide-decimals-by-powers-of-10-written-with-exponents-10-1-10-2-10-3-and-explain-the-pattern": [
+  {
+   "q": "ido-2",
+   "pre": "git card 3 places right. The decimal point stays still.</li><li>Read the new number: 0.052.</li></ol><div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;k&quot;: &quot;pvchart&quot;, &quot;digits&quot;: &quot;52&quot;, &quot;cols&quot;: [&quot;T&quot;, &quot;O&quot;, &quot;t&quot;, &quot;h&quot;, &quot;th&quot;]}]\"></div><h5>Visual</h5><ol><li>Place value chart with 3 arrows right for each digit.</li><li>Write a 0 in any empty place before the decimal point.</li></ol><div class=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;k&quot;: &quot;multchart&quot;, &quot;col&quot;: 10}]\"></div><h5>Teacher words</h5><p>“The exponent 3 tells us to multiply or divide by 10 3 times.”</p></details>",
+   "post": "",
+   "items": [
+    {
+     "old": {
+      "k": "multchart",
+      "col": 10
+     },
+     "new": {
+      "k": "functionmachine"
+     }
+    }
+   ]
+  },
+  {
+   "q": "wedo-2",
+   "pre": "<li>Slide each digit card 2 places right. The decimal point stays still.</li><li>Read the new number: 3.8.</li></ol><div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;k&quot;: &quot;pvchart&quot;, &quot;digits&quot;: &quot;380&quot;, &quot;cols&quot;: [&quot;H&quot;, &quot;T&quot;, &quot;O&quot;, &quot;t&quot;]}]\"></div><h5>Visual</h5><ol><li>Place value chart with 2 arrows right for each digit.</li><li>Write a 0 in any empty place before the decimal point.</li></ol><div class=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;k&quot;: &quot;multchart&quot;, &quot;col&quot;: 10}]\"></div><h5>Teacher words</h5><p>“The exponent 2 tells us to multiply or divide by 10 2 times.”</p></details>",
+   "post": "",
+   "items": [
+    {
+     "old": {
+      "k": "multchart",
+      "col": 10
+     },
+     "new": {
+      "k": "functionmachine"
+     }
+    }
+   ]
+  },
+  {
+   "q": "youdo-8",
+   "pre": "<li>Slide each digit card 2 places right. The decimal point stays still.</li><li>Read the new number: 9.2.</li></ol><div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;k&quot;: &quot;pvchart&quot;, &quot;digits&quot;: &quot;920&quot;, &quot;cols&quot;: [&quot;H&quot;, &quot;T&quot;, &quot;O&quot;, &quot;t&quot;]}]\"></div><h5>Visual</h5><ol><li>Place value chart with 2 arrows right for each digit.</li><li>Write a 0 in any empty place before the decimal point.</li></ol><div class=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;k&quot;: &quot;multchart&quot;, &quot;col&quot;: 10}]\"></div><h5>Teacher words</h5><p>“The exponent 2 tells us to multiply or divide by 10 2 times.”</p></details>",
+   "post": "",
+   "items": [
+    {
+     "old": {
+      "k": "multchart",
+      "col": 10
+     },
+     "new": {
+      "k": "functionmachine"
+     }
+    }
+   ]
+  },
+  {
+   "q": "youdo-2",
+   "pre": "&quot;: 10}]\"></div><h5>Teacher words</h5><p>“The exponent 1 tells us to multiply or divide by 10 1 time.”</p></details>",
+   "post": "",
+   "items": [
+    {
+     "old": {
+      "k": "multchart",
+      "col": 10
+     },
+     "new": {
+      "k": "functionmachine"
+     }
+    }
+   ]
+  },
+  {
+   "q": "youdo-10",
+   "pre": "he same. Only their places change.”</p><h5>More ideas</h5><p>Also 0.036 × 10³, 360 ÷ 10¹ and 36,000 ÷ 10³.</p></details>",
+   "post": "",
+   "items": [
+    {
+     "old": {
+      "k": "multchart"
+     },
+     "new": {
+      "k": "functionmachine"
+     }
+    }
+   ]
+  },
+  {
+   "q": "youdo-10",
+   "pre": "he same. Only their places change.”</p><h5>More ideas</h5><p>Also 0.036 × 10³, 360 ÷ 10¹ and 36,000 ÷ 10³.</p></details>",
+   "post": "</div>",
+   "items": [
+    {
+     "old": {
+      "k": "multchart"
+     },
+     "new": {
+      "k": "functionmachine"
+     }
+    }
+   ]
+  },
+  {
+   "q": "youdo-7",
+   "pre": "and 1 place right is 1 place left.”</p><h5>More ideas</h5><p>The first exponent is 1 more than the second.</p></details>",
+   "post": "",
+   "items": [
+    {
+     "old": {
+      "k": "multchart"
+     },
+     "new": {
+      "k": "functionmachine"
+     }
+    }
+   ]
+  }
+ ],
+ "g5-multiply-by-10-100-and-1000": [
+  {
+   "q": "youdo-8",
+   "pre": " 1 place left.”</p><h5>More ideas</h5><p>Many answers work. Check that the product is between 100 and 500.</p></details>",
+   "post": "",
+   "add": [
+    {
+     "k": "arrowcards"
+    }
+   ]
+  },
+  {
+   "q": "youdo-8",
+   "pre": " 1 place left.”</p><h5>More ideas</h5><p>Many answers work. Check that the product is between 100 and 500.</p></details>",
+   "post": "</div>",
+   "add": [
+    {
+     "k": "arrowcards"
+    }
+   ]
+  },
+  {
+   "q": "youdo-9",
+   "pre": "p>“Tenths × 100 become tens.”</p><h5>More ideas</h5><p>The first number must have a 5 in the tenths place.</p></details>",
+   "post": "",
+   "add": [
+    {
+     "k": "arrowcards"
+    }
+   ]
+  }
+ ],
+ "k-recognise-coins": [
+  {
+   "q": "youdo-6",
+   "pre": " number on a coin means a greater value.”</p><h5>More ideas</h5><p>4 coins: 10 dh, 50 dh, 25 dh and 10 dh.</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;say&quot;, &quot;prompt&quot;: &quot;Point and tell me what you",
+   "add": [
+    {
+     "k": "numcards"
     }
    ]
   }

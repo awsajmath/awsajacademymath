@@ -1,0 +1,23 @@
+/* Show me steps for the first three tools that still had none (27 Dec, before the third audit). Asked last of all: only when every other plan gives
+   nothing, and only for a whole problem. The steps are data: AwsajGaps = { lesson: { mark: { tool: work } } }, one file for each grade
+   (tk/gaps/<grade>.js, made by lessons/_kit/gaps/build.js from the hand-written files beside it). mark = the problem's words and answer
+   (mark() below, the same as in extrawork.js), so a problem that changes loses its steps and never shows another problem's.
+   Problems of a lesson with the same words and answer (different pictures) are kept apart by their place: 'youdo-3@mark'.
+   work: a set-up of any kind of AwsajWork (cnt, bx, paper, bars, scene, face, jugs, strips, cards, lots, table ...). */
+(function () {
+  'use strict';
+  const TK = window.AwsajTK, K = window.AwsajWork, SM = window.AwsajSM; if (!TK || !K || !SM || window.AwsajGapSteps) return;
+  const slug = (/\/lessons\/([^/]+)/.exec(location.pathname) || [])[1] || '', mark = t => { let h = 5381; for (let i = 0; i < t.length; i++) h = ((h * 33) ^ t.charCodeAt(i)) >>> 0; return h.toString(36); };
+  const here = () => { const el = TK.slideEl(); if (!el) return null; const at = [...el.querySelectorAll('.answer, .ylist .a, .wansv')].map(x => TK.textOf(x, true)).join(' ').replace(/^\s*Answer\s*:?/i, '').trim();
+    const G = (window.AwsajGaps || {})[slug] || {}, m = mark((TK.textOf(el, false, true) + '|' + at).replace(/★/g, '').replace(/\s+/g, ' ').trim()); let q = ''; try { q = (window.AwsajPlayer.currentProblem() || {}).key || ''; } catch (e) { q = ''; }
+    return G[q + '@' + m] || G[m]; };
+  const inRow = k => { try { const el = document.querySelector('#guideBody > .gbest-top[data-best], #guide > .gbest-top[data-best]'); return JSON.parse(el.dataset.best).some(b => b.k === k); } catch (e) { return false; } };
+  function plan(ctx, P) {
+    if (ctx.part || !P || P.again) return null; let w = null; try { const G = here(); w = G && inRow(ctx.def.key) && G[ctx.def.key]; } catch (e) { w = null; } const p = w && K.make(w); if (!p) return null;
+    return SM.demo(ctx, { kind: 'x-' + w.do, eq: p.eq, steps: p.steps.map((x, i) => ({ say: x.say, run: S => { S.work = w; S.dm = { wk: i }; }, mo: K.move(p, i) })) });
+  }
+  // only the tools that have steps in this lesson are touched
+  const MINE = new Set(Object.values((window.AwsajGaps || {})[slug] || {}).flatMap(Object.keys));
+  [...MINE].map(k => TK.defs[k]).filter(Boolean).forEach(def => { if (!def._wk) { K.tool(def); def._wk = 1; } const d0 = def.demo; def.demo = function (ctx, P) { return (d0 ? d0.call(this, ctx, P) : null) || plan(ctx, P); }; });
+  window.AwsajGapSteps = { mark, here };
+})();
