@@ -209,10 +209,16 @@
   // the levels this problem has: Easier and Harder show only when there is one
   const levels = D => { let lo = D.lv, hi = D.lv; while (lo > D.lo && make(D, lo - 1)) lo--; while (hi < D.hi && make(D, hi + 1)) hi++; return { lo, hi }; };
   /* make(D, lv, seen): new numbers at level lv: { vals (one per number in the text), rows (the facts), lv, key } */
+  // 6:30 with the 2 hands mixed up is still 6:30, double 2 is also 2 more than 2: such numbers can't show the common mistake
+  function mistakeIsRight(p) {
+    const plain = t => String(t).replace(/<[^>]*>/g, '').replace(/,(?=\d{3})/g, '').replace(/^(?:QR|about) /, '').trim(), w = /^[A-Z][a-z]+(?: to)? (?:QR )?(\d[\d,.:\/]*(?: \d+\/\d+)?|[<>=])(?=(?: [a-zA-Z°]+)?[:.](?!\d)|$)/.exec(plain(p.talk && p.talk.no || ''));
+    if (!w || p.answers.length !== 1) return false; const v = w[1].replace(/[.:]$/, ''), a = plain(p.answers[0]); return a === v || a.startsWith(v + ' ') && /^[a-z° ]+$/.test(a.slice(v.length + 1));
+  }
   function make(D, lv, seen) {
     seen = seen || new Set(); let best = null;
     for (let t = 0; t < 60; t++) {
       const p = D.K ? D.K.make(D, lv) : D.kind === 'plain' ? makePlain(D, lv) : makeLink(D, lv); if (!p) continue; if (D.K) { p.kit = true; p.lv = lv; p.harder0 = D.harder; }
+      if (D.K ? mistakeIsRight(p) : p.rows.some(r => r.v && r.v.slice().sort((x, y) => x - y).join() === '2,2,4')) continue;      // 2 × 2 = 2 + 2: the common mistake would be the right answer
       if (!seen.has(p.key)) return p; best = best || p;
     }
     return best;
