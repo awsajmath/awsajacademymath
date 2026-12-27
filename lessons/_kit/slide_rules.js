@@ -130,6 +130,7 @@ function judgeSlide(s, next) {
     const said = new Set(), false0 = judge ? untrue(p.before).concat(...(p.pic || []).concat((p.ch || []).map(c => c[0])).map(untrue)) : [];
     if (/%/.test(p.before) && /\b(?:of|number|cost|price|full|whole)\b/i.test(p.before)) false0.pc = 1;      // "10% = 8" is short for 10% of the amount
     if (!p.boxes.some(b => b.point)) for (const [t, wrote] of untrue(list || beside ? line : after).concat(...(list || beside ? [] : p.drawn || []).map(d => untrue(d).map(x => [x[0], 0])))) { if (said.has(t) || (false0.pc && t.split(/[=<>]/).filter(x => /%/.test(x)).length === 1) || (!wrote && judge && (false0.some(x => x[0] === t) || !untrue(line).some(x => x[0] === t)))) continue; said.add(t); const half = line.match(/^(?:Answer: )?(\d+)\/(\d+)$/); if (half && t.endsWith('= ' + half[2])) say(p, 'empty', `the box over ${half[2]}. Answer: ${half[1]}/${half[2]}`); else say(p, 'sum', t); }
+    if (/\badd parentheses|write parentheses/i.test(p.before) && !beside) for (const m of after.matchAll(/Parentheses: ([^¶(]+?)(?= ¶|$)/g)) untrue(m[1]).forEach(x => say(p, 'sum', x[0] + ' (its parentheses are not written in)'));
     // 2 the boxes are filled, with the answer
     const spare = /find all|all the|every|\bways?\b/i.test(p.before) || /\bvary\b|\bany\b|e\.g\.|example/i.test(line);
     p.boxes.forEach(b => {
