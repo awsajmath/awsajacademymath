@@ -16,11 +16,13 @@
   const ask = s => tidy(s).replace(/ Circle it\.$/, '').replace(/([^.?]*_{3,})(?: \1)+/, '$1').replace(/\([a-z]\) ?_{3,}( ?\/$)?/g, '?').replace(/_{3,}( ?_{3,})*/g, '___').replace(/(\? )?___/g, (m, b) => (b ? m : '?'));
   const choose = s => tidy(s).replace(/\bCircle\b(?=\.| [a-z(<>=]| True)/g, 'Choose').replace(/\bWrite (?=<|odd)/g, 'Choose ');
 
+  // 2 ninths is not "2": the name of a fraction's parts is not a unit that may be left out
+  const PART = /^(?:half|halves|thirds?|fourths?|quarters?|fifths?|sixths?|sevenths?|eighths?|ninths?|tenths?|elevenths?|twelfths?|hundredths?|thousandths?)\b/i;
   // the ways a student may type a right answer: with or without commas, spaces, the unit, a leading 0
   function ways(a) {
     a = tidy(a); const out = new Set([a]), add = f => [...out].forEach(x => { const y = tidy(f(x)); if (y) out.add(y); });
     if (/^\d{1,3}(,\d{3})*(\.\d+)?$|^\d+(\.\d+)?$/.test(a)) { add(x => x.replace(/,/g, '')); if (/^\d{4,}$/.test(a)) add(x => x.replace(/\B(?=(\d{3})+$)/g, ',')); if (/^0\.\d/.test(a)) add(x => x.slice(1)); }
-    const u = /^((?:QR )?-?[\d,]+(?:\.\d+)?(?: \d+\/\d+)?) ?([a-zA-Z°%][a-zA-Z°²³%. ]*)$/.exec(a); if (u && !/^[ap]\.?m/.test(u[2])) { out.add(u[1]); out.add(u[1].replace(/,/g, '')); out.add(u[1].replace(/,/g, '') + ' ' + u[2]); out.add(u[1] + u[2]); }
+    const u = /^((?:QR )?-?[\d,]+(?:\.\d+)?(?: \d+\/\d+)?) ?([a-zA-Z°%][a-zA-Z°²³%. ]*)$/.exec(a); if (u && !/^[ap]\.?m/.test(u[2]) && !PART.test(u[2])) { out.add(u[1]); out.add(u[1].replace(/,/g, '')); out.add(u[1].replace(/,/g, '') + ' ' + u[2]); out.add(u[1] + u[2]); }
     if (/^QR /.test(a)) { out.add(a.slice(3)); out.add(a.slice(3).replace(/,/g, '')); }
     if (/^\d{1,2}:\d\d/.test(a)) { add(x => x.replace(/^0(?=\d:)/, '')); if (/[ap]\.m\.$/.test(a)) { add(x => x.replace(/ ?([ap])\.m\.$/, ' $1m')); add(x => x.replace(/ ([ap]m)$/, '$1')); add(x => x.replace(/ ?[ap]\.?m\.?$/, '')); } }
     if (/^\(.*,.*\)$/.test(a)) { add(x => x.replace(/, /g, ',')); add(x => x.replace(/[()]/g, '')); }
@@ -28,7 +30,14 @@
     if (/^−/.test(a)) add(x => x.replace(/−/g, '-'));
     const w = /^(multiply|divide) by (\d+)$|^(add|subtract|take away) (\d+)$/i.exec(a); if (w) { const m = w[2] || w[4]; ({ multiply: ['×', 'x', '*', 'times'], divide: ['÷', '/'], add: ['+', 'plus'], subtract: ['−', '-', 'minus'], 'take away': ['−', '-', 'minus'] })[(w[1] || w[3]).toLowerCase()].forEach(g => { out.add(g + ' ' + m); out.add(g + m); }); }
     if (/[a-z]-[a-z]|[a-z],/.test(a)) { add(x => x.replace(/,/g, '')); add(x => x.replace(/-/g, ' ')); }
+    const r = /^(\d[\d,]*) ?r ?(\d+)$/i.exec(a); if (r) [' r ', ' r', 'r', 'r ', ' R ', ' R', 'R', ' remainder '].forEach(x => out.add(r[1] + x + r[2]));      // 7 r 4, 7 r4, 7r4
+    if (/, /.test(a) && !/^\(/.test(a)) add(x => x.replace(/, /g, ','));      // a list typed with no spaces
     return [...out];
+  }
+  // the answers of the paper's key that fit the boxes one by one ("2; 7; 14" and "7; 2; 14"): each box takes what the key takes in its place
+  function perBox(it, many) {
+    const rows = [many].concat((it.accept || []).map(x => tidy(x).split(/\s*;\s*/).filter(Boolean)).filter(r => r.length === many.length));
+    return many.map((k, i) => [...new Set(rows.map(r => r[i]))]);
   }
 
   // a question with several blanks: the words before the blanks, then the line of the one blank that is asked for
@@ -72,7 +81,7 @@
   const boxes = (it, own, pics) => { const b = raw(it, own); return b && plain(it, own, pics, b).map((x, i) => Object.assign(x, { image: picOf(it, pics, i) })); };
   function raw(it, own) {
     if (/^answers vary/i.test(it.answer_full || it.answer || '')) return null;               // no key: the teacher marks it on paper
-    const hand = own && (own['#' + it.id] || own[it.prompt + ' | ' + (it.answer_full || it.paper_answer)]), withPic = a => a.map(b => pick(Object.assign({}, b), it.form_prompt)).map(b => (b.type === 'text' ? Object.assign(b, { keys: [...new Set(/\bcommas\b/.test(it.prompt) ? b.keys.slice(0, 1) : b.keys.flatMap(ways))] }) : b));
+    const hand = own && (own['#' + it.id] || own[it.prompt + ' | ' + (it.answer_full || it.paper_answer)]), withPic = a => a.map(b => pick(Object.assign({}, b), it.form_prompt)).map(b => (b.type === 'text' ? Object.assign(b, { keys: [...new Set(/\bcommas\b/.test(it.prompt) ? b.keys.slice(0, 1) : b.keys.flatMap(ways))].filter((k, i) => !i || /\d/.test(b.keys[0]) || !/^[\d:.,]+$/.test(k)) }) : b));
     if (hand) return withPic(hand);
     const a = tidy(it.answer), many = a.split(/\s*;\s*/).filter(Boolean), opts = (it.choices || []).map(tidy);
     if (!a || /\(Teacher: check/.test(it.form_prompt) || /^any\b/i.test(a)) return null;
@@ -82,7 +91,7 @@
       return withPic([{ q: ask(choose(it.form_prompt || it.prompt)), type: keys.length > 1 || /\ball the\b/i.test(it.prompt) ? 'many' : 'choice', options: opts, keys }]);
     }
     if (many.length > 1 && /from (smallest|least|greatest|largest) to/i.test(it.form_prompt) && !/\([a-z]\)/.test(it.form_prompt)) return withPic([{ q: tidy(it.form_prompt).replace(/with a ; between them/, 'with a comma between them'), type: 'text', keys: [many.join(', '), many.join(','), many.join(' '), many.join('; '), many.join(';')] }]);
-    if (many.length > 1) { const q = split(it, many); return q && withPic(many.map((k, i) => ({ q: q[i], type: 'text', keys: [k] }))); }
+    if (many.length > 1) { const q = split(it, many); const K = perBox(it, many); return q && withPic(many.map((k, i) => ({ q: q[i].replace(/Type r for the remainder\./, m => (/ r /.test(k) ? 'Type r for the remainder, like ' + (k === '5 r 1' ? '4 r 1' : '5 r 1') + '.' : '')).trim(), type: 'text', keys: K[i] }))); }
     return withPic([{ q: ask(tidy(it.form_prompt || it.prompt).replace(ORDER, '')).replace(/\bCircle(?= how many| the number\b)/, 'Type'), type: 'text', keys: [a].concat((it.accept || []).map(tidy).filter(Boolean)) }]);
   }
 

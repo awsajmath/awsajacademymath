@@ -7924,10 +7924,10 @@
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "6 frogs. 2; 4; 6",
+       "answer": "2; 4; 6",
        "accept": [
-        "6 frogs. 2; 4; 6",
-        "6 frogs. 2, 4, 6"
+        "2; 4; 6",
+        "2, 4, 6"
        ],
        "paper_answer": "6",
        "answer_full": "6 frogs. 2 + 4 = 6",
