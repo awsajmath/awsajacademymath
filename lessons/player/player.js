@@ -3072,7 +3072,7 @@
     const row = document.createElement('div'); row.className = 'gbrow'; el.appendChild(row);
     list.slice(0, sup ? 2 : 3).forEach((cfg, i) => {
       const t = TOOLS[cfg.k], m = meta[cfg.k] || {}, b = document.createElement('button');
-      b.type = 'button'; b.className = 'gbb' + (t ? '' : ' planned'); b.dataset.k = cfg.k;
+      b.type = 'button'; b.className = 'gbb' + (t ? '' : ' planned'); b.dataset.k = cfg.k; b._cfg = cfg;
       if (!sup) { const n = document.createElement('span'); n.className = 'gbn'; n.textContent = i + 1; b.appendChild(n); }
       const s = document.createElement('span'); s.className = 'gbt'; s.textContent = bestName(cfg, meta); b.appendChild(s);
       if (cfg.label && cfg.label !== s.textContent) { const l = document.createElement('small'); l.className = 'gbsub'; l.textContent = cfg.label; s.appendChild(l); }
@@ -3112,7 +3112,7 @@
       const S = window.AwsajStems, echo = !!(S && S.hasScript && S.hasScript());
       const g = [...host.querySelectorAll('.gtools')].find(out); if (!g && !echo) return;
       let l = []; try { l = JSON.parse((g && g.dataset.tools) || '[]'); } catch (e) { }
-      l = (Array.isArray(l) ? l : []).filter(c => c && TOOLS[c.k]).slice(0, 3); if (!l.length && !echo) return;
+      l = (Array.isArray(l) ? l : []).map(toolSwap).filter(c => c && TOOLS[c.k]).slice(0, 3); if (!l.length && !echo) return;
       el = document.createElement('div'); el.className = 'gbest'; el.dataset.src = 'tools'; el.dataset.best = JSON.stringify(l); el.dataset.copy = '1';
     }
     el.classList.add('gbest-top'); bestFill(el, label); put(el);
@@ -3134,10 +3134,14 @@
   const offNow = () => { const el = document.querySelector('#guide > .gbest-top, #guideBody > .gbest-top'), off = el ? bestOff(el) : []; if (!off.length) return [];
     let raw = []; try { raw = JSON.parse(el.dataset.best); } catch (e) { } const B = bestParse(el, true);
     return B.list.map((c, i) => ({ c, at: B.at[i] })).filter(x => off.includes(x.at)).map(x => ({ k: x.c.k, was: (raw[x.at] || x.c).k, name: bestName(x.c, B.meta) })); };
-  Object.assign(window.AwsajPlayer, { bestFill, bestParse, bestOff, offNow, rowMark, toolSwap });
+  // the other tools of the teacher notes, that join the row after Class echo (guide3.js): each has its own mark, made from its
+  // set-up, in the list of the row it joins (so a problem that moves to another place in the lesson keeps its marks). AWSAJ_ALL_TOOLS: the tool check looks at every one of them
+  const extraMark = cfg => 'x' + rowMark(JSON.stringify(cfg || {}));
+  const extraOff = cfg => { if (!cfg || window.AWSAJ_ALL_TOOLS) return false; const el = document.querySelector('#guide > .gbest-top, #guideBody > .gbest-top'), off = el ? bestOff(el) : []; return off.includes(extraMark(cfg)); };
+  Object.assign(window.AwsajPlayer, { bestFill, bestParse, bestOff, offNow, rowMark, toolSwap, extraMark, extraOff });
   // the list can arrive after the guide is drawn: the rows it names are drawn again
   if (PLAYER_DIR && !window.AwsajToolsOff) { const sc = document.createElement('script'); sc.src = PLAYER_DIR + 'toolsoff.js'; document.head.appendChild(sc);
-    sc.onload = () => { let n = 0; document.querySelectorAll('.gbest').forEach(el => { if (el.querySelector('.gbrow') && bestOff(el).length) { bestFill(el, el._lbl); n++; } }); if (n) try { window.AwsajStems.chip(); } catch (e) { } }; }
+    sc.onload = () => { let n = 0; document.querySelectorAll('.gbest').forEach(el => { if (el.querySelector('.gbrow') && bestOff(el).length) { bestFill(el, el._lbl); n++; } }); if (n) try { window.AwsajStems.chip(); } catch (e) { } if (n) try { window.AwsajGuide3.sched(); } catch (e) { } }; }
   // the tool kit came after the lesson (tk/later.js): the Rounding tool can now join the best tools row of a rounding problem
   window.addEventListener('awsaj:tools', () => { try {
     const R = window.AwsajRounding; if (!R || !TOOLS.rounding || ![...document.querySelectorAll('#guide .gbest')].some(el => bestParse(el).list.some(c => c.k === 'rounding') && !el.querySelector('.gbb[data-k="rounding"]'))) return;
@@ -3177,10 +3181,11 @@
     $('guideBody').querySelectorAll('.gtools').forEach(box => {
       let list = []; try { list = JSON.parse(box.dataset.tools || '[]'); } catch (e) { }
       box.innerHTML = '<span class="gtl">Tools:</span>';
-      list.forEach(cfg => {
+      list.map(toolSwap).forEach(cfg => {      // (a set-up of a tool with a new name opens the tool that does it now: percentgrid, venn, perimeter ...)
         const T = (window.AwsajPlayer || {}).TOOLS || {}, t = T[cfg.k], b = document.createElement('button');
         b.className = 'gtb'; b.textContent = t ? t[0] : cfg.k;          // the tool's name; its set-up label as a small line
         if (cfg.label && cfg.label !== b.textContent) { const l = document.createElement('small'); l.className = 'gbsub'; l.textContent = cfg.label; b.appendChild(l); b.title = cfg.label; }
+        b._cfg = cfg;                            // (the tool check and guide3.js joinTools read a button's set-up)
         if (t) b.onclick = () => t[1](cfg); else { b.disabled = true; b.title = 'Coming soon'; }
         box.appendChild(b);
       });

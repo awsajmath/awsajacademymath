@@ -611,7 +611,10 @@
     });
     if (k === 'tools') {                           // only tools that are not in Best tools, each once
       const seen = new Set(best.concat(P.offNow ? P.offNow().map(o => o.name) : []).map(norm)), dup = [];      // (a tool the check took off does not come back here)
-      body.querySelectorAll('.gtb, .gbb').forEach(b => { const n = norm(txt(b));
+      // a tool the check took off leaves the row too (player.js extraOff; it stays in the Tools drawer); the check itself sees every set-up of a tool
+      body.querySelectorAll('.gtb, .gbb').forEach(b => { let n = norm(txt(b));
+        if (P.extraOff && P.extraOff(b._cfg)) { addCls(b, 'g3hid'); return; }
+        if (window.AWSAJ_ALL_TOOLS && b._cfg && !best.some(x => norm(x) === n)) n += JSON.stringify(b._cfg);
         if (seen.has(n)) { addCls(b, 'g3hid'); const nm = txt(b).replace(/^[^A-Za-z0-9]+/, ''); if (best.some(x => norm(x) === n) && !dup.includes(nm)) dup.push(nm); } else seen.add(n); });
       body.querySelectorAll('.gtools, .gstool').forEach(g => { if (![...g.querySelectorAll('.gtb, .gbb')].some(b => !b.classList.contains('g3hid'))) addCls(g, 'g3hid'); });
       const live = [...body.querySelectorAll('.gtb, .gbb')].filter(b => !b.closest('.g3hid'));
@@ -671,7 +674,7 @@
       const c = document.createElement('button'), role = (b.closest('.gstool') || { dataset: {} }).dataset.role, off = b.classList.contains('planned');
       const name = b.querySelector('.gbt') || b, copy = name.cloneNode(true); copy.querySelectorAll('.gbsub, .gbn, .gbs').forEach(x => x.remove());
       const hand = role ? (role === 'visual' ? ['👁', 'Visual tool'] : ['✋', 'Concrete tool']) : null;
-      c.type = 'button'; c.className = 'g3own gbb g3xt' + (off ? ' planned' : ''); if (b.dataset.k) c.dataset.k = b.dataset.k;
+      c.type = 'button'; c.className = 'g3own gbb g3xt' + (off ? ' planned' : ''); if (b.dataset.k) c.dataset.k = b.dataset.k; c._cfg = b._cfg;
       c.innerHTML = '<span class="gbn"></span>' + (hand ? `<span class="g3xh" role="img" aria-label="${hand[1]}">${hand[0]}</span>` : '') + `<span class="gbt">${esc(txt(copy))}</span>` + (off ? '<span class="gbs">coming soon</span>' : '');
       if (b.title) c.title = b.title;
       c.onclick = e => { e.preventDefault(); e.stopPropagation();

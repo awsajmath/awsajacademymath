@@ -19,7 +19,7 @@ const esc = s => s.replace(/[.\/]/g, '\\$&'), has = (t, r) => new RegExp(`(?<![\
         const w = ms => new Promise(r => setTimeout(r, ms)), out = [];
         const see = () => { const L = document.querySelector('.ps-layer'); if (!L) return null; const s = AwsajSteps.state() || {}, x = L.querySelector('.ps-big .ps-w');
           return { ask: s.ask || null, stage: L.dataset.stage, end: L.classList.contains('ps-all') || L.classList.contains('cpa-know'), of: (L.querySelector('.ps-of') || {}).textContent, words: x ? x.textContent.trim() : '',
-            pic: [...L.querySelectorAll('.ps-parts svg text')].filter(t => !t.querySelector('text')).map(t => t.textContent.trim()), box: [...L.querySelectorAll('.ps-bx, .ps-ans, .ps-fill')].map(t => t.textContent.trim()).join('|') }; };
+            pic: [...L.querySelectorAll('.ps-parts svg text')].filter(t => !t.querySelector('text') && (!t.checkVisibility || t.checkVisibility({ opacityProperty: true, visibilityProperty: true }))).map(t => t.textContent.trim()), box: [...L.querySelectorAll('.ps-bx, .ps-ans, .ps-fill')].map(t => t.textContent.trim()).join('|') }; };
         await AwsajSteps.open(q); await w(120);
         for (let i = 0; i < 60; i++) { const v = see(); if (!v || v.end) break; out.push(v); AwsajSteps.next(); await w(40); }
         AwsajSteps.back(); await w(40); const back = see(); AwsajSteps.close(); return { out, back };
