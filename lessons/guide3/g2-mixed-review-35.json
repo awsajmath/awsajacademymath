@@ -1,0 +1,95 @@
+{
+ "slug": "g2-mixed-review-35",
+ "slides": [
+  {
+   "n": 1,
+   "say": "Today we solve 8 new problems from 4 old lessons.",
+   "ask": "What do we do first with a new problem?",
+   "look_for": {
+    "right": "We read it and say what we need to find.",
+    "mistake": "Adds the numbers before reading."
+   }
+  },
+  {
+   "n": 2,
+   "say": "We need to find how many counters go in the Car row.",
+   "ask": "What does 1 counter show?",
+   "look_for": {
+    "right": "8 counters",
+    "mistake": "Draws 7 counters: does not count again to check."
+   }
+  },
+  {
+   "n": 3,
+   "say": "We need to find the number in the picture.",
+   "ask": "Which pieces do we count first?",
+   "look_for": {
+    "right": "4 tens, 8 ones = 48",
+    "mistake": "Writes 84: mixes up the tens and the ones."
+   }
+  },
+  {
+   "n": 4,
+   "say": "We need to find how many inches are in 2 feet.",
+   "ask": "Which unit is longer?",
+   "look_for": {
+    "right": "24 inches",
+    "mistake": "Writes 14: adds 2 + 12."
+   }
+  },
+  {
+   "n": 5,
+   "say": "We need to find 320 − 50.",
+   "ask": "How far is the hundred?",
+   "look_for": {
+    "right": "270",
+    "mistake": "Stops at 300: forgets to jump 30 more."
+   }
+  },
+  {
+   "n": 6,
+   "say": "We need to find 640 − 80.",
+   "ask": "How far is the hundred?",
+   "look_for": {
+    "right": "560",
+    "mistake": "Stops at 600: forgets to jump 40 more."
+   }
+  },
+  {
+   "n": 7,
+   "say": "We need to find how many feet are in 4 yards.",
+   "ask": "Which unit is longer?",
+   "look_for": {
+    "right": "12 feet",
+    "mistake": "Writes 7: adds 4 + 3."
+   }
+  },
+  {
+   "n": 8,
+   "say": "We need to find the number in the picture.",
+   "ask": "Which pieces do we count first?",
+   "look_for": {
+    "right": "7 tens, 4 ones = 74",
+    "mistake": "Writes 47: mixes up the tens and the ones."
+   }
+  },
+  {
+   "n": 9,
+   "say": "We need to find how many counters go in the Blue row.",
+   "ask": "What does 1 counter show?",
+   "look_for": {
+    "right": "7 counters",
+    "mistake": "Draws 6 counters: does not count again to check."
+   }
+  },
+  {
+   "n": 10,
+   "say": "Check your work and fix 1 problem with a colored pen.",
+   "ask": "Which problem was hard for you?",
+   "look_for": {
+    "right": "5: 560 · 6: 12 feet · 7: 7 tens, 4 ones = 74 · 8: 7 counters",
+    "mistake": "Misses 2 problems from the same old lesson: teach that lesson again."
+   }
+  }
+ ]
+}

@@ -1,0 +1,306 @@
+{
+ "wedo-0": {
+  "asks": {"n": 3, "0": "How many cards are in 1 pack?"},
+  "goal": "We find: how many cards there are.",
+  "steps": [
+   "Count the packs: 7. Each pack has 50 cards.",
+   "Count in 50s: 50, 100, 150, 200, 250, 300, 350.",
+   "There are 350 cards."
+  ],
+  "why": "2 packs of 50 make 100.",
+  "say": [
+   "Each pack is 50.",
+   "Count in 50s: 7 packs.",
+   "There are 350 cards."
+  ],
+  "answer": "There are 350 cards.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   {
+    "k": "own"
+   },
+   [
+    {
+     "k": "own",
+     "h": 240
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "[350] cards"
+     ]
+    }
+   ]
+  ]
+ },
+ "wedo-1": {
+  "goal": "We find: 135 + 40.",
+  "steps": [
+   "40 is 4 tens. Only the tens change.",
+   "3 tens + 4 tens = 7 tens.",
+   "The hundreds and the ones stay the same. 135 + 40 = 175."
+  ],
+  "why": "40 has only tens, so the other digits stay the same.",
+  "say": [
+   "40 is 4 tens.",
+   "Only the tens change.",
+   "The answer is 175."
+  ],
+  "answer": "The answer is 175.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   {
+    "k": "own"
+   },
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "135 + 40 = [175]"
+     ]
+    }
+   ]
+  ]
+ },
+ "wedo-2": {
+  "asks": {"n": 3, "0": "Where is Thursday?"},
+  "goal": "We find: how many Thursdays are in July.",
+  "steps": [
+   "Find Thursday at the top.",
+   "Go down the column: 1, 8, 15, 22 and 29.",
+   "Count the dates: 5. There are 5 Thursdays."
+  ],
+  "why": "From one Thursday to the next is 1 week. That is 7 days.",
+  "say": [
+   "Find the Thursday column.",
+   "Count the dates in it.",
+   "There are 5 Thursdays."
+  ],
+  "answer": "There are 5 Thursdays.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   {
+    "k": "own"
+   },
+   [
+    {
+     "k": "own",
+     "h": 300
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "[5] Thursdays"
+     ]
+    }
+   ]
+  ]
+ },
+ "wedo-3": {
+  "asks": {"n": 3, "1": "Is each group the same?"},
+  "goal": "We find: the number of equal groups.",
+  "steps": [
+   "Count the dice: 3.",
+   "Count the dots on each one: 5. They are the same, so the groups are equal.",
+   "There are 3 equal groups of 5."
+  ],
+  "why": "Equal groups have the same number in each group.",
+  "say": [
+   "There are 3 dice.",
+   "Each one shows 5.",
+   "3 equal groups of 5."
+  ],
+  "answer": "3 equal groups of 5.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   {
+    "k": "own"
+   },
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "[3] equal groups of [5]"
+     ]
+    }
+   ]
+  ]
+ },
+ "youdo-0": {
+  "goal": "We find: 379 − 50.",
+  "steps": [
+   "50 is 5 tens. Only the tens change.",
+   "7 tens − 5 tens = 2 tens.",
+   "The hundreds and the ones stay the same. 379 − 50 = 329."
+  ],
+  "why": "50 has only tens, so the other digits stay the same.",
+  "say": [
+   "50 is 5 tens.",
+   "Only the tens change.",
+   "The answer is 329."
+  ],
+  "answer": "The answer is 329.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   {
+    "k": "own"
+   },
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "379 − 50 = [329]"
+     ]
+    }
+   ]
+  ]
+ },
+ "youdo-1": {
+  "goal": "We find: the date in 1 week.",
+  "steps": [
+   "Find May 5 on the calendar.",
+   "1 week is 7 days. Go down 1 row.",
+   "5 + 7 = 12. The date is May 12."
+  ],
+  "why": "1 week later is the same day of the week, 1 row down.",
+  "say": [
+   "1 week is 7 days.",
+   "5 + 7 = 12.",
+   "The date is May 12."
+  ],
+  "answer": "The date is May 12.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   {
+    "k": "own"
+   },
+   [
+    {
+     "k": "own",
+     "h": 300
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "5 + 7 = [12]"
+     ]
+    }
+   ]
+  ]
+ },
+ "youdo-2": {
+  "asks": {"n": 3, "0": "How many go in each group?"},
+  "goal": "We find: how many groups of 3 there are.",
+  "steps": [
+   "Ring 3 counters. That is 1 group.",
+   "Go on: 3, 6, 9, 12, 15. All 15 counters are in a ring.",
+   "Count the rings: 5. There are 5 groups of 3."
+  ],
+  "why": "Equal groups have the same number in each group.",
+  "say": [
+   "Put 3 in each group.",
+   "Use all 15 counters.",
+   "There are 5 groups."
+  ],
+  "answer": "There are 5 groups.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   {
+    "k": "grp",
+    "n": 5,
+    "each": 3
+   },
+   [
+    {
+     "k": "grp",
+     "n": 5,
+     "each": 3
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "[5] groups of 3"
+     ]
+    }
+   ]
+  ]
+ },
+ "youdo-3": {
+  "goal": "We find: the missing numbers when we count in 50s.",
+  "steps": [
+   "Each number is 50 more than the one before.",
+   "600 and 50 more is 650. 650 and 50 more is 700.",
+   "750 and 50 more is 800. The missing numbers are 650, 700 and 800."
+  ],
+  "why": "Add 50 each time.",
+  "say": [
+   "Count in 50s.",
+   "Add 50 each time.",
+   "650, 700, 800."
+  ],
+  "answer": "650, 700, 800.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   {
+    "k": "own"
+   },
+   {
+    "k": "own",
+    "marks": [
+     [
+      "t",
+      215,
+      41,
+      "650",
+      "b",
+      50.4
+     ],
+     [
+      "t",
+      301,
+      41,
+      "700",
+      "b",
+      50.4
+     ],
+     [
+      "t",
+      473,
+      41,
+      "800",
+      "b",
+      50.4
+     ]
+    ]
+   }
+  ]
+ }
+}

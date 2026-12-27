@@ -1,0 +1,13 @@
+{
+ "slug": "g2-mixed-review-2",
+ "scripts": {
+  "7b9788c09a": "The hundreds are the same. / 7 tens is more than 5. | [375] is greater than [357].",
+  "9e313991c4": "Start with the ones. / Not enough? Exchange. | The answer is [25].",
+  "6327aca12b": "Short hand: the hour. / Long hand: count in 5s. | [20] minutes past [7].",
+  "2f10604c34": "Count the flat faces. / Some are at the back. | [6] flat faces: a rectangular prism.",
+  "aa905e7a53": "Short hand: the hour. / Long hand: count in 5s. | [25] minutes to [4].",
+  "9e35e2a213": "Count the flat faces. / Some are at the back. | [2] flat faces: a cylinder.",
+  "fbb2d11224": "The hundreds are the same. / 9 tens is more than 1. | [591] is greater than [519].",
+  "c965a4a7a5": "Some go away, so subtract. / Not enough? Exchange. | The answer is [44] stickers."
+ }
+}

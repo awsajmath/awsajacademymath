@@ -1,0 +1,95 @@
+{
+ "slug": "k-mixed-review-9",
+ "slides": [
+  {
+   "n": 1,
+   "say": "Today we solve 8 new problems from 4 old lessons.",
+   "ask": "What do we do first?",
+   "look_for": {
+    "right": "We read it and say what we need to find.",
+    "mistake": "Adds the numbers before reading."
+   }
+  },
+  {
+   "n": 2,
+   "say": "We need to find how many dots in all.",
+   "ask": "What are the 2 parts?",
+   "look_for": {
+    "right": "3 + 5 = 8",
+    "mistake": "Counts 1 group only: 5."
+   }
+  },
+  {
+   "n": 3,
+   "say": "We need to find the ten frame that shows 7.",
+   "ask": "How many are in a full row?",
+   "look_for": {
+    "right": "C",
+    "mistake": "Picks a frame and does not count."
+   }
+  },
+  {
+   "n": 4,
+   "say": "We need to find the group with the most.",
+   "ask": "How can we find out?",
+   "look_for": {
+    "right": "B",
+    "mistake": "Circles the group with the fewest."
+   }
+  },
+  {
+   "n": 5,
+   "say": "We need to find where the cup is.",
+   "ask": "Which one is higher?",
+   "look_for": {
+    "right": "above",
+    "mistake": "Circles below: starts with the book."
+   }
+  },
+  {
+   "n": 6,
+   "say": "We need to find the order of the numbers.",
+   "ask": "Which number comes first when we count?",
+   "look_for": {
+    "right": "2, 5, 8",
+    "mistake": "Starts with the greatest: 8, 5, 2."
+   }
+  },
+  {
+   "n": 7,
+   "say": "We need to find how many cubes in all.",
+   "ask": "What are the 2 parts?",
+   "look_for": {
+    "right": "6 + 2 = 8",
+    "mistake": "Counts 1 group only: 6."
+   }
+  },
+  {
+   "n": 8,
+   "say": "We need to find where the ball is.",
+   "ask": "Which one is higher?",
+   "look_for": {
+    "right": "below",
+    "mistake": "Circles above: starts with the bear."
+   }
+  },
+  {
+   "n": 9,
+   "say": "We need to find the ten frame that shows 9.",
+   "ask": "How many are in a full row?",
+   "look_for": {
+    "right": "A",
+    "mistake": "Picks a frame and does not count."
+   }
+  },
+  {
+   "n": 10,
+   "say": "Check your work and fix 1 problem in color.",
+   "ask": "Which problem was hard for you?",
+   "look_for": {
+    "right": "5: 2, 5, 8 · 6: 6 + 2 = 8 · 7: below · 8: A",
+    "mistake": "Misses 2 problems from the same old lesson: teach that lesson again."
+   }
+  }
+ ]
+}

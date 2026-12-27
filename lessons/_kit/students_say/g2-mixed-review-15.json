@@ -1,0 +1,13 @@
+{
+ "slug": "g2-mixed-review-15",
+ "scripts": {
+  "bbb946ec1c": "75 is 7 tens and 5 ones. / 7 tens is 70. | The parts are [70] and [5].",
+  "1448251c00": "Jump the tens first. / Then jump the ones. | We land on [59].",
+  "fdcac8fd13": "The table says 5. / The scale goes up in 1s. | The bar goes up to [5].",
+  "59c407e071": "Take away the riyals first. / Then take away the dirhams. | [4] riyals and [45] dirhams are left.",
+  "8138f54343": "Jump the tens first. / Then jump the ones. | We land on [55].",
+  "3a03b028e5": "Take away the riyals first. / Then take away the dirhams. | [4] riyals and [35] dirhams are left.",
+  "973ab5e269": "53 is 5 tens and 3 ones. / Take 3 tens away. | The other part is [23].",
+  "1138a6baff": "The table says 7. / The scale goes up in 2s. | The bar goes up to [7]."
+ }
+}

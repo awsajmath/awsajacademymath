@@ -1,0 +1,457 @@
+{
+ "wedo-0": {
+  "asks": {"n": 6, "0": "What is 1 big square worth?"},
+  "goal": "We find: how many small squares there are in all.",
+  "steps": [
+   "Count the big squares: 5.",
+   "Count in 100s: 100, 200, 300, 400, 500.",
+   "5 hundreds is 500."
+  ],
+  "why": "10 rows of 10 make 100.",
+  "say": [
+   "There are 5 hundreds.",
+   "Count in 100s.",
+   "5 hundreds is 500."
+  ],
+  "answer": "5 hundreds is 500.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   {
+    "k": "own"
+   },
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "5 hundreds = [500]"
+     ]
+    }
+   ]
+  ]
+ },
+ "wedo-1": {
+  "goal": "We find: 759 − 325.",
+  "steps": [
+   "9 ones − 5 ones = 4 ones.",
+   "5 tens − 2 tens = 3 tens.",
+   "7 hundreds − 3 hundreds = 4 hundreds. The answer is 434."
+  ],
+  "why": "Every top digit is big enough, so we do not exchange.",
+  "say": [
+   "Start with the ones.",
+   "Every top digit is enough.",
+   "The answer is 434."
+  ],
+  "answer": "The answer is 434.",
+  "keep": [
+   {
+    "k": "col",
+    "op": "−",
+    "rows": [
+     "759",
+     "325"
+    ],
+    "heads": true,
+    "hi": [
+     0
+    ],
+    "ans": "__4"
+   },
+   {
+    "k": "col",
+    "op": "−",
+    "rows": [
+     "759",
+     "325"
+    ],
+    "heads": true,
+    "hi": [
+     1
+    ],
+    "ans": "_34"
+   },
+   {
+    "k": "col",
+    "op": "−",
+    "rows": [
+     "759",
+     "325"
+    ],
+    "heads": true,
+    "hi": [
+     2
+    ],
+    "ans": "434"
+   }
+  ]
+ },
+ "wedo-2": {
+  "goal": "We find: how many people are on the bus now.",
+  "steps": [
+   "Step 1: People get on, so add. 25 + 13 = 38.",
+   "Step 2: People get off, so subtract. 38 − 10 = 28.",
+   "28 people are on the bus."
+  ],
+  "why": "Do 1 step at a time. Use the answer of step 1 in step 2.",
+  "say": [
+   "Do step 1 first.",
+   "Use the answer in step 2.",
+   "28 people are on the bus."
+  ],
+  "answer": "28 people are on the bus.",
+  "keep": [
+   {
+    "k": "bar",
+    "rows": [
+     {
+      "parts": [
+       [
+        25,
+        "25",
+        "o"
+       ],
+       [
+        13,
+        "13",
+        "b"
+       ]
+      ],
+      "top": "38"
+     }
+    ]
+   },
+   {
+    "k": "bar",
+    "rows": [
+     {
+      "parts": [
+       [
+        10,
+        "10",
+        "o"
+       ],
+       [
+        28,
+        "28",
+        "b"
+       ]
+      ],
+      "top": "38"
+     }
+    ]
+   },
+   {
+    "k": "eq",
+    "rows": [
+     "25 + 13 = 38",
+     "38 − 10 = [28]"
+    ]
+   }
+  ]
+ },
+ "wedo-3": {
+  "asks": {"n": 3, "0": "What does a right angle look like?"},
+  "goal": "We find: all the right angles.",
+  "steps": [
+   "A right angle is a square corner, like the corner of a book.",
+   "A is smaller, B is right, C is bigger, D is right.",
+   "B and D are right angles. Circle B and D."
+  ],
+  "why": "A right angle can be turned. It is still a square corner.",
+  "say": [
+   "Use the corner of a book.",
+   "Does it fit?",
+   "B and D are right angles."
+  ],
+  "answer": "B and D are right angles.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   {
+    "k": "own"
+   },
+   {
+    "k": "own",
+    "marks": [
+     [
+      "ring",
+      262.3,
+      161.5,
+      45.7,
+      50.6,
+      "r"
+     ],
+     [
+      "ring",
+      727.1,
+      161.5,
+      45.7,
+      50.6,
+      "r"
+     ]
+    ]
+   }
+  ]
+ },
+ "youdo-0": {
+  "goal": "We find: how many cards they have in all.",
+  "steps": [
+   "Step 1: Ali has 5 more, so add. 17 + 5 = 22.",
+   "Step 2: Put them together, so add. 17 + 22 = 39.",
+   "They have 39 cards in all."
+  ],
+  "why": "Do 1 step at a time. Use the answer of step 1 in step 2.",
+  "say": [
+   "Do step 1 first.",
+   "Use the answer in step 2.",
+   "They have 39 cards in all."
+  ],
+  "answer": "They have 39 cards in all.",
+  "keep": [
+   {
+    "k": "bar",
+    "rows": [
+     {
+      "lab": "Sara",
+      "parts": [
+       [
+        17,
+        "17",
+        "o"
+       ]
+      ]
+     },
+     {
+      "lab": "Ali",
+      "parts": [
+       [
+        17,
+        "17",
+        "b"
+       ],
+       [
+        5,
+        "+5",
+        "g"
+       ]
+      ],
+      "under": [
+       [
+        0,
+        1,
+        "22"
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "k": "bar",
+    "rows": [
+     {
+      "parts": [
+       [
+        17,
+        "17",
+        "o"
+       ],
+       [
+        22,
+        "22",
+        "b"
+       ]
+      ],
+      "top": "39"
+     }
+    ]
+   },
+   {
+    "k": "eq",
+    "rows": [
+     "17 + 5 = 22",
+     "17 + 22 = [39]"
+    ]
+   }
+  ]
+ },
+ "youdo-1": {
+  "asks": {"n": 3, "1": "How can we check a corner?"},
+  "goal": "We find: how many right angles the shape has.",
+  "steps": [
+   "The shape has 4 corners.",
+   "Put the corner of a book in each corner.",
+   "It fits in 2 corners. The shape has 2 right angles."
+  ],
+  "why": "A right angle is a square corner.",
+  "say": [
+   "Check all 4 corners.",
+   "Use the corner of a book.",
+   "It has 2 right angles."
+  ],
+  "answer": "It has 2 right angles.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   {
+    "k": "own"
+   },
+   [
+    {
+     "k": "shape",
+     "shapes": [
+      {
+       "p": [
+        [
+         0,
+         0
+        ],
+        [
+         1,
+         0
+        ],
+        [
+         1.55,
+         -0.9
+        ],
+        [
+         0,
+         -0.9
+        ]
+       ],
+       "right": [
+        0,
+        3
+       ]
+      }
+     ]
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "[2] right angles"
+     ]
+    }
+   ]
+  ]
+ },
+ "youdo-2": {
+  "goal": "We find: how many hundreds and tens there are.",
+  "steps": [
+   "Count the tens: 13.",
+   "Ring 10 tens. They make 1 hundred.",
+   "13 − 10 = 3. There is 1 hundred and 3 tens."
+  ],
+  "why": "10 tens make 1 hundred.",
+  "say": [
+   "10 tens make 1 hundred.",
+   "3 tens are left.",
+   "1 hundred and 3 tens."
+  ],
+  "answer": "1 hundred and 3 tens.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   {
+    "k": "own"
+   },
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "[1] hundred and [3] tens"
+     ]
+    }
+   ]
+  ]
+ },
+ "youdo-3": {
+  "goal": "We find: how many dates are left.",
+  "steps": [
+   "Some go away, so subtract: 587 − 253.",
+   "7 ones − 3 ones = 4 ones.",
+   "8 tens − 5 tens = 3 tens.",
+   "5 hundreds − 2 hundreds = 3 hundreds. 334 dates are left."
+  ],
+  "why": "Every top digit is big enough, so we do not exchange.",
+  "say": [
+   "Some go away, so subtract.",
+   "Every top digit is enough.",
+   "The answer is 334 dates."
+  ],
+  "answer": "The answer is 334 dates.",
+  "keep": [
+   {
+    "k": "bar",
+    "rows": [
+     {
+      "parts": [
+       [
+        253,
+        "253",
+        "o"
+       ],
+       [
+        334,
+        "?",
+        "b"
+       ]
+      ],
+      "top": "587"
+     }
+    ]
+   },
+   {
+    "k": "col",
+    "op": "−",
+    "rows": [
+     "587",
+     "253"
+    ],
+    "heads": true,
+    "hi": [
+     0
+    ],
+    "ans": "__4"
+   },
+   {
+    "k": "col",
+    "op": "−",
+    "rows": [
+     "587",
+     "253"
+    ],
+    "heads": true,
+    "hi": [
+     1
+    ],
+    "ans": "_34"
+   },
+   {
+    "k": "col",
+    "op": "−",
+    "rows": [
+     "587",
+     "253"
+    ],
+    "heads": true,
+    "hi": [
+     2
+    ],
+    "ans": "334"
+   }
+  ]
+ }
+}

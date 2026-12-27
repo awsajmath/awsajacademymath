@@ -1,0 +1,426 @@
+{
+ "wedo-0": {
+  "goal": "We find: how many stickers Huda has now.",
+  "steps": [
+   "First: 5 × 6 = 30.",
+   "Next: 30 − 9 = 21.",
+   "The answer is 21 stickers."
+  ],
+  "why": "The first answer helps us find the second answer.",
+  "say": [
+   "There are 2 steps.",
+   "First, 5 × 6 = 30.",
+   "The answer is 21 stickers."
+  ],
+  "answer": "The answer is 21 stickers.",
+  "keep": [
+   {
+    "k": "bar",
+    "rows": [
+     {
+      "n": [
+       5,
+       6,
+       "6"
+      ],
+      "top": "30"
+     }
+    ]
+   },
+   {
+    "k": "bar",
+    "rows": [
+     {
+      "parts": [
+       [
+        9,
+        "9",
+        "o"
+       ],
+       [
+        21,
+        "?",
+        "b"
+       ]
+      ],
+      "top": "30"
+     }
+    ]
+   },
+   {
+    "k": "bar",
+    "rows": [
+     {
+      "parts": [
+       [
+        9,
+        "9",
+        "o"
+       ],
+       [
+        21,
+        "21",
+        "b"
+       ]
+      ],
+      "top": "30"
+     }
+    ]
+   }
+  ]
+ },
+ "wedo-1": {
+  "asks": {"n": 3, "0": "Is the same amount shaded in each row?"},
+  "goal": "We find: 2 more fractions that are the same as 2/3.",
+  "steps": [
+   "Read straight down the wall. The same amount is 4 parts of 6: 4/6.",
+   "Read down again: 8 parts of 12 is 8/12.",
+   "So 2/3 = 4/6 = 8/12."
+  ],
+  "why": "All the fractions in a family show the same amount.",
+  "say": [
+   "Read straight down.",
+   "The same amount is shaded.",
+   "It is also 4/6 and 8/12."
+  ],
+  "answer": "It is also 4/6 and 8/12.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   {
+    "k": "own"
+   },
+   {
+    "k": "own",
+    "marks": [
+     [
+      "t",
+      201.6,
+      181.4,
+      "4",
+      "b",
+      41.4
+     ],
+     [
+      "t",
+      305.1,
+      181.4,
+      "8",
+      "b",
+      41.4
+     ]
+    ]
+   }
+  ]
+ },
+ "wedo-2": {
+  "goal": "We find: how many dates there are in all.",
+  "steps": [
+   "There are 7 groups. Each group has 0.",
+   "Multiply: 7 × 0.",
+   "7 × 0 = 0. There are 0 dates."
+  ],
+  "why": "Any number of empty groups makes 0.",
+  "say": [
+   "7 groups of 0.",
+   "Empty groups make 0.",
+   "There are 0 dates."
+  ],
+  "answer": "There are 0 dates.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "7 × 0 = ?"
+     ]
+    }
+   ],
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "7 × 0 = [0]"
+     ]
+    }
+   ]
+  ]
+ },
+ "wedo-3": {
+  "goal": "We find: the time when it ends.",
+  "steps": [
+   "Start at 3:20.",
+   "Count on 35 minutes: 20 + 35 = 55.",
+   "It ends at 3:55 p.m."
+  ],
+  "why": "Count on from the start time to find the end time.",
+  "say": [
+   "Find the start time.",
+   "Count on 35 minutes.",
+   "It ends at 3:55 p.m."
+  ],
+  "answer": "It ends at 3:55 p.m.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   {
+    "k": "clock",
+    "times": [
+     "3:55"
+    ],
+    "names": [
+     "+35 minutes"
+    ],
+    "shade": [
+     20,
+     55
+    ]
+   },
+   {
+    "k": "clock",
+    "times": [
+     "3:55"
+    ],
+    "names": [
+     "3:55 p.m."
+    ],
+    "shade": [
+     20,
+     55
+    ]
+   }
+  ]
+ },
+ "youdo-0": {
+  "asks": {"n": 3, "0": "Is the same amount shaded in each row?"},
+  "goal": "We find: 2 more fractions that are the same as 1/2.",
+  "steps": [
+   "Read straight down the wall. The same amount is 2 parts of 4: 2/4.",
+   "Read down again: 4 parts of 8 is 4/8.",
+   "So 1/2 = 2/4 = 4/8."
+  ],
+  "why": "All the fractions in a family show the same amount.",
+  "say": [
+   "Read straight down.",
+   "The same amount is shaded.",
+   "It is also 2/4 and 4/8."
+  ],
+  "answer": "It is also 2/4 and 4/8.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   {
+    "k": "own"
+   },
+   {
+    "k": "own",
+    "marks": [
+     [
+      "t",
+      201.6,
+      181.4,
+      "2",
+      "b",
+      41.4
+     ],
+     [
+      "t",
+      305.1,
+      181.4,
+      "4",
+      "b",
+      41.4
+     ]
+    ]
+   }
+  ]
+ },
+ "youdo-1": {
+  "goal": "We find: how many students there are.",
+  "steps": [
+   "First: 3 × 8 = 24.",
+   "Next: 24 + 7 = 31.",
+   "The answer is 31 students."
+  ],
+  "why": "The first answer helps us find the second answer.",
+  "say": [
+   "There are 2 steps.",
+   "First, 3 × 8 = 24.",
+   "The answer is 31 students."
+  ],
+  "answer": "The answer is 31 students.",
+  "keep": [
+   {
+    "k": "bar",
+    "rows": [
+     {
+      "n": [
+       3,
+       8,
+       "8"
+      ],
+      "top": "24"
+     }
+    ]
+   },
+   {
+    "k": "bar",
+    "rows": [
+     {
+      "parts": [
+       [
+        24,
+        "24",
+        "o"
+       ],
+       [
+        7,
+        "7",
+        "b"
+       ]
+      ],
+      "top": "?"
+     }
+    ]
+   },
+   {
+    "k": "bar",
+    "rows": [
+     {
+      "parts": [
+       [
+        24,
+        "24",
+        "o"
+       ],
+       [
+        7,
+        "7",
+        "b"
+       ]
+      ],
+      "top": "31"
+     }
+    ]
+   }
+  ]
+ },
+ "youdo-2": {
+  "goal": "We find: how many minutes it takes.",
+  "steps": [
+   "Count from 4:50 to 5:00: 10 minutes.",
+   "Count from 5:00 to 5:15: 15 minutes.",
+   "10 + 15 = 25. It takes 25 minutes."
+  ],
+  "why": "Stop at the new hour. Then go on.",
+  "say": [
+   "First go to 5:00.",
+   "Then go on to 5:15.",
+   "It takes 25 minutes."
+  ],
+  "answer": "It takes 25 minutes.",
+  "keep": [
+   {
+    "k": "clock",
+    "times": [
+     "4:50"
+    ],
+    "names": [
+     "10 minutes to 5:00"
+    ],
+    "shade": [
+     50,
+     60
+    ]
+   },
+   {
+    "k": "clock",
+    "times": [
+     "5:15"
+    ],
+    "names": [
+     "15 minutes after 5:00"
+    ],
+    "shade": [
+     0,
+     15
+    ]
+   },
+   {
+    "k": "line",
+    "lo": 0,
+    "hi": 25,
+    "step": 5,
+    "lab": [
+     0,
+     10,
+     25
+    ],
+    "u": " min",
+    "jumps": [
+     [
+      0,
+      10,
+      "+10"
+     ],
+     [
+      10,
+      25,
+      "+15"
+     ]
+    ]
+   }
+  ]
+ },
+ "youdo-3": {
+  "goal": "We find: 23 × 1 and 23 × 0.",
+  "steps": [
+   "23 groups of 1 is 23: 23 × 1 = 23.",
+   "23 groups of 0 is 0: 23 × 0 = 0.",
+   "The answers are 23 and 0."
+  ],
+  "why": "Times 1: the number stays the same. Times 0: the answer is 0.",
+  "say": [
+   "Times 1: the number stays.",
+   "Times 0: the answer is 0.",
+   "The answers are 23 and 0."
+  ],
+  "answer": "The answers are 23 and 0.",
+  "keep": [
+   {
+    "k": "eq",
+    "rows": [
+     "23 × 1 = [23]"
+    ]
+   },
+   {
+    "k": "eq",
+    "rows": [
+     "23 × 1 = 23",
+     "23 × 0 = [0]"
+    ]
+   },
+   {
+    "k": "eq",
+    "rows": [
+     "23 × 1 = [23]",
+     "23 × 0 = [0]"
+    ]
+   }
+  ]
+ }
+}

@@ -1383,7 +1383,9 @@
     }
     if (best && /[+×÷=]|\s[-−]\s|\bof\b/.test(P.replace(SEQ_RE, ' '))) best = null;   // a sum, not a list
     // no list in the words: a number track in the picture (its boxes in order, the empty ones to fill)
-    if (!best && src.pic && /count|missing|track|next|pattern|sequence|fill/i.test(P)) best = trackOf(src.pic);
+    // (a Kindergarten mixed review day has its own 2 short steps for a track)
+    const L = window.LESSON || {}, short = L.review && /^K_/.test(L.id || '');
+    if (!best && !short && src.pic && /count|missing|track|next|pattern|sequence|fill/i.test(P)) best = trackOf(src.pic);
     if (!best || best.length > 14) return null;
     const kn = best.map((v, i) => [i, v]).filter(x => x[1] != null);
     let d = null;
@@ -3277,7 +3279,8 @@
     const lis = yl ? [...yl.querySelectorAll('.ylist > li')] : [], yas = ya ? [...ya.querySelectorAll('.ylist.ans > li')] : [];
     const single = sl('You Do', s => s.querySelector(':scope > .badge.pb') && !s.dataset.ms && !/^Extra Practice/.test(bar(s)));
     const yd = Object.keys(GP).filter(k => k.startsWith('youdo-') && /^You Do \d+/.test(GP[k].label));
-    yd.forEach(k => { const i = num(k, 'You Do'), key = 'youdo-' + k.split('-')[1];
+    const y0 = yd.length ? Math.min(...yd.map(k => num(k, 'You Do'))) : 0;   // a mixed review day numbers its You Do 5 to 8
+    yd.forEach(k => { const i = num(k, 'You Do') - y0, key = 'youdo-' + k.split('-')[1];
       if (lis.length === yd.length) at[key] = { el: lis[i], kind: 'row', ans: yas[i] ? (yas[i].querySelector('.a') || {}).textContent || '' : '', ansEl: yas[i] ? yas[i].querySelector('.a') : null, tpl: [...yl.querySelectorAll('template.ypop')][i] };
       else if (single.length === yd.length) at[key] = { el: single[i], kind: 'slide' }; });
     const ex = Object.keys(GP).filter(k => k.startsWith('exit-') && /^Exit \d+/.test(GP[k].label));
@@ -3600,7 +3603,7 @@
     papers = (async () => {
       const out = new Map();
       // only a lesson page has a parts.json (the paper player, lessons/paper/, does not: a 404 is a console error there)
-      if (!slug || /^papers?$/.test(slug) || !document.querySelector('#stage section[data-sec="Title"]')) return out;
+      if (!slug || (window.LESSON || {}).review || /^papers?$/.test(slug) || !document.querySelector('#stage section[data-sec="Title"]')) return out;
       try {
         const r = await fetch(DIR + '../papers/' + slug + '/parts.json'); if (!r.ok) return out;
         const d = await r.json(), files = [];
@@ -5407,7 +5410,7 @@
   }
   // the problem's number as the slide shows it
   // the number the class sees on the slide: Extra Practice 6 is key youdo-8, and showed a blue 9 (27 Dec)
-  function shortNum(it) { const lb = /^(?:You Do|Extra Practice|Exit) (\d+)/.exec(((((window.LESSON || {}).guideProblems || {})[it.q]) || {}).label || ''); if (lb) return lb[1]; const e = it.el.querySelector('.num, .qn, .pnum'), m = e && /\d+/.exec(e.textContent) || /^[a-z]+-(\d+)$/.exec(it.q); return !m ? '' : e && m[1] === undefined ? m[0] : String(+m[1] + 1); }
+  function shortNum(it) { const lb = /^(?:You Do|Extra Practice|Exit) (\d+)/.exec(((((window.LESSON || {}).guideProblems || {})[it.q]) || {}).label || ''); if (lb) return lb[1]; const e = it.el.querySelector((window.LESSON || {}).review ? '.badge.pb' : '.num, .qn, .pnum'), m = e && /\d+/.exec(e.textContent) || /^[a-z]+-(\d+)$/.exec(it.q); return !m ? '' : e && m[1] === undefined ? m[0] : String(+m[1] + 1); }
   // the part of the slide's room in sight: a slide that is zoomed in (Focus) runs on under the pens, the Guide and the bars, and the
   // window with it, so its buttons were cut off (26 Dec)
   function shortRoom(w) {

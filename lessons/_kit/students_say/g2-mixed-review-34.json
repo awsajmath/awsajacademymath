@@ -1,0 +1,13 @@
+{
+ "slug": "g2-mixed-review-34",
+ "scripts": {
+  "2aedd035fd": "280 + 20 = [300]. / 300 + 30 = [330]. | 280 + 50 = [330].",
+  "9d28727aab": "2 minutes is 120 seconds. / Add 20 more. | There are [140] seconds.",
+  "5b5a75bdc9": "Make 5 equal groups. / Put 1 in each group each time. | There are [4] stars in each group.",
+  "f1849b962b": "62 is close to 60. / 29 is close to 30. | It is about [90].",
+  "d9d38e437c": "78 is close to 80. / 41 is close to 40. | It is about [40].",
+  "514b647a78": "460 + 40 = [500]. / 500 + 30 = [530]. | 460 + 70 = [530].",
+  "2571eea591": "1 minute is 60 seconds. / Add 36 more. | There are [96] seconds.",
+  "b169717ecc": "Make 2 equal groups. / Put 1 in each group each time. | There are [8] counters in each group."
+ }
+}

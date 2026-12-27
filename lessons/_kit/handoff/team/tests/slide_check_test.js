@@ -20,6 +20,7 @@ case1('covered', {}, { covered: [{ why: 'covered', t: 'Faces', by: 'the answer p
 case1('wrongring', { before: 'Circle the greater area.', after: '', line: 'Answer: B (9 squares; A has 8)', rings: ['A'], ch: [['A', 1], ['B', 0]] });
 case1('', { before: 'Circle 2. Draw 2 jumps. 2 + 2 = □', after: '2 + 2 = ⟦4⟧', line: 'Answer: 2 + 2 = 4', rings: ['2'], pic: ['2', '4'] });      // the ring is part of the task
 case1('wrongring', { before: 'Read the scale. □ g', after: 'Read the scale. ⟦44⟧ g', line: 'Answer: 44 g', rings: ['40'] });
+case1('', { before: 'Work out 26 × 3.', after: 'Work out 26 × 3. ⟦78⟧', line: 'Answer: 60 + 18 = 78', rings: ['10'] });      // the counter that was exchanged
 case1('spare', { before: 'Measure your eraser. □ cm', after: 'Measure your eraser. □ cm', boxes: [{ got: '' }], line: 'Answer: Answers vary.' });
 case1('', { line: 'Answer: 10', rings: ['10'] }, { covered: [{ why: 'covered', t: '10', by: 'the answer picture' }] });      // a ring round a number that is still there
 const check = got => judgeLesson([{ n: 5, sec: 'Check', bar: 'Check', probs: [{ no: '6', before: '3/4 = □ eighths', after: `3/4 = ⟦${got}⟧ eighths`, boxes: [{ got }] }] }, { n: 6, sec: 'Check', bar: 'Check answers', probs: [{ no: '6', before: '', after: '', boxes: [], line: '6/8' }] }]).map(f => f.is).join();

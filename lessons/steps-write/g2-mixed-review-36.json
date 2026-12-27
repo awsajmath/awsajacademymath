@@ -1,0 +1,486 @@
+{
+ "wedo-0": {
+  "asks": {"n": 3, "1": "How much is 1 group of tally marks?"},
+  "goal": "We find: how many children chose blue.",
+  "steps": [
+   "Find the tally marks for blue.",
+   "Count the groups of 5: 5, 10. Then count on: 11, 12.",
+   "12 children chose blue."
+  ],
+  "why": "Each group with a line across is 5.",
+  "say": [
+   "Count the groups of 5.",
+   "Then count on in 1s.",
+   "12 children chose blue."
+  ],
+  "answer": "12 children chose blue.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "5 + 5 + 2 = [12]"
+     ]
+    }
+   ],
+   {
+    "k": "tab",
+    "head": [
+     "Color",
+     "Total"
+    ],
+    "rows": [
+     [
+      "Red",
+      ""
+     ],
+     [
+      "Blue",
+      "12"
+     ],
+     [
+      "Green",
+      ""
+     ]
+    ],
+    "hr": [
+     1
+    ]
+   }
+  ]
+ },
+ "wedo-1": {
+  "goal": "We find: how much shorter the shelf is.",
+  "steps": [
+   "Look at the 2 bars: 92 and 55. The ? is the difference.",
+   "Find the difference, so subtract: 92 − 55.",
+   "92 − 55 = 37. The shelf is 37 cm shorter."
+  ],
+  "why": "How much shorter is the difference between the 2 bars.",
+  "say": [
+   "Compare the 2 bars.",
+   "Find the difference, so subtract.",
+   "The difference is 37 cm."
+  ],
+  "answer": "The difference is 37 cm.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   {
+    "k": "col",
+    "op": "−",
+    "rows": [
+     "92",
+     "55"
+    ],
+    "heads": true,
+    "hi": [
+     1
+    ],
+    "ans": "37",
+    "ex": {
+     "0": "12",
+     "1": "8"
+    }
+   },
+   {
+    "k": "bar",
+    "rows": [
+     {
+      "lab": "Desk",
+      "parts": [
+       [
+        92,
+        "92",
+        "b"
+       ]
+      ]
+     },
+     {
+      "lab": "Shelf",
+      "parts": [
+       [
+        55,
+        "55",
+        "o"
+       ],
+       [
+        37,
+        "37",
+        "w",
+        "d"
+       ]
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "wedo-2": {
+  "goal": "We find: 246 + 30.",
+  "steps": [
+   "30 is 3 tens. Look at the tens in 246: 4.",
+   "4 tens + 3 tens = 7 tens.",
+   "The other digits stay the same. 246 + 30 = 276."
+  ],
+  "why": "We add tens, so only the tens digit changes.",
+  "say": [
+   "30 is 3 tens.",
+   "Add the tens: 7 tens.",
+   "246 + 30 = 276."
+  ],
+  "answer": "246 + 30 = 276.",
+  "keep": [
+   {
+    "k": "pv",
+    "cols": "H T O",
+    "rows": [
+     "246"
+    ],
+    "hl": [
+     "T"
+    ]
+   },
+   {
+    "k": "pv",
+    "cols": "H T O",
+    "rows": [
+     "246",
+     "276"
+    ],
+    "hl": [
+     "T"
+    ]
+   },
+   {
+    "k": "eq",
+    "rows": [
+     "246 + 30 = [276]"
+    ]
+   }
+  ]
+ },
+ "wedo-3": {
+  "asks": {"n": 3, "0": "How many cards are in 1 pack?"},
+  "goal": "We find: how many cards there are.",
+  "steps": [
+   "Each pack is 50. Count in 50s, 1 for each pack.",
+   "50, 100, 150, 200, 250, 300, 350, 400.",
+   "8 packs is 400 cards."
+  ],
+  "why": "2 packs of 50 make 100.",
+  "say": [
+   "Each pack is 50.",
+   "Count in 50s, 8 times.",
+   "There are 400 cards."
+  ],
+  "answer": "There are 400 cards.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   {
+    "k": "line",
+    "lo": 0,
+    "hi": 400,
+    "step": 50,
+    "lab": 50,
+    "jumps": [
+     [
+      0,
+      50,
+      ""
+     ],
+     [
+      50,
+      100,
+      ""
+     ],
+     [
+      100,
+      150,
+      ""
+     ],
+     [
+      150,
+      200,
+      ""
+     ],
+     [
+      200,
+      250,
+      ""
+     ],
+     [
+      250,
+      300,
+      ""
+     ],
+     [
+      300,
+      350,
+      ""
+     ],
+     [
+      350,
+      400,
+      ""
+     ]
+    ]
+   },
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "8 packs = [400] cards"
+     ]
+    }
+   ]
+  ]
+ },
+ "youdo-0": {
+  "goal": "We find: how long the black ribbon is.",
+  "steps": [
+   "The black ribbon is shorter, so subtract: 86 − 24.",
+   "6 − 4 = 2 ones. 8 − 2 = 6 tens.",
+   "86 − 24 = 62. The black ribbon is 62 cm."
+  ],
+  "why": "Shorter means less, so we subtract.",
+  "say": [
+   "It is shorter, so subtract.",
+   "Start with the ones.",
+   "The black ribbon is 62 cm."
+  ],
+  "answer": "The black ribbon is 62 cm.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   {
+    "k": "col",
+    "op": "−",
+    "rows": [
+     "86",
+     "24"
+    ],
+    "heads": true,
+    "hi": [
+     1
+    ],
+    "ans": "62"
+   },
+   {
+    "k": "bar",
+    "rows": [
+     {
+      "lab": "pink",
+      "parts": [
+       [
+        86,
+        "86",
+        "b"
+       ]
+      ]
+     },
+     {
+      "lab": "black",
+      "parts": [
+       [
+        62,
+        "62",
+        "o"
+       ],
+       [
+        24,
+        "24",
+        "w",
+        "d"
+       ]
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "youdo-1": {
+  "goal": "We find: the missing numbers.",
+  "steps": [
+   "The numbers go up by 50 each time.",
+   "500 and 50 more is 550.",
+   "650 and 50 more is 700. The missing numbers are 550 and 700."
+  ],
+  "why": "Each number is 50 more than the number before.",
+  "say": [
+   "Count in 50s.",
+   "500, then 550.",
+   "The numbers are 550 and 700."
+  ],
+  "answer": "The numbers are 550 and 700.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   {
+    "k": "line",
+    "lo": 450,
+    "hi": 700,
+    "step": 50,
+    "lab": 50,
+    "jumps": [
+     [
+      500,
+      550,
+      "+50"
+     ]
+    ]
+   },
+   {
+    "k": "own",
+    "marks": [
+     [
+      "t",
+      234,
+      36,
+      "550",
+      "b",
+      54.1
+     ],
+     [
+      "t",
+      510,
+      36,
+      "700",
+      "b",
+      54.1
+     ]
+    ]
+   }
+  ]
+ },
+ "youdo-2": {
+  "goal": "We find: how many children there are.",
+  "steps": [
+   "Count the tally marks. Tea has 8. Milk has 5. Juice has 11.",
+   "Put them together, so add: 8 + 5 + 11.",
+   "8 + 5 + 11 = 24. There are 24 children."
+  ],
+  "why": "In all and together mean add.",
+  "say": [
+   "Read each row.",
+   "Put them together, so add.",
+   "There are 24 children."
+  ],
+  "answer": "There are 24 children.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   {
+    "k": "bar",
+    "rows": [
+     {
+      "parts": [
+       [
+        8,
+        "8",
+        "o"
+       ],
+       [
+        5,
+        "5",
+        "b"
+       ],
+       [
+        11,
+        "11",
+        "g"
+       ]
+      ],
+      "top": "?"
+     }
+    ]
+   },
+   {
+    "k": "bar",
+    "rows": [
+     {
+      "parts": [
+       [
+        8,
+        "8",
+        "o"
+       ],
+       [
+        5,
+        "5",
+        "b"
+       ],
+       [
+        11,
+        "11",
+        "g"
+       ]
+      ],
+      "top": "24"
+     }
+    ]
+   }
+  ]
+ },
+ "youdo-3": {
+  "goal": "We find: 468 − 40.",
+  "steps": [
+   "40 is 4 tens. Look at the tens in 468: 6.",
+   "6 tens − 4 tens = 2 tens.",
+   "The other digits stay the same. 468 − 40 = 428."
+  ],
+  "why": "We subtract tens, so only the tens digit changes.",
+  "say": [
+   "40 is 4 tens.",
+   "Subtract the tens: 2 tens.",
+   "468 − 40 = 428."
+  ],
+  "answer": "468 − 40 = 428.",
+  "keep": [
+   {
+    "k": "pv",
+    "cols": "H T O",
+    "rows": [
+     "468"
+    ],
+    "hl": [
+     "T"
+    ]
+   },
+   {
+    "k": "pv",
+    "cols": "H T O",
+    "rows": [
+     "468",
+     "428"
+    ],
+    "hl": [
+     "T"
+    ]
+   },
+   {
+    "k": "eq",
+    "rows": [
+     "468 − 40 = [428]"
+    ]
+   }
+  ]
+ }
+}

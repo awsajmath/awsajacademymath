@@ -1,0 +1,95 @@
+{
+ "slug": "g3-mixed-review-22",
+ "slides": [
+  {
+   "n": 1,
+   "say": "Today we solve 8 new problems from 4 old lessons.",
+   "ask": "What do we do first with a new problem?",
+   "look_for": {
+    "right": "We read it and say what we need to find.",
+    "mistake": "Adds the numbers before reading."
+   }
+  },
+  {
+   "n": 2,
+   "say": "We need to find how many more squares make an area of 12.",
+   "ask": "How many squares do we have now?",
+   "look_for": {
+    "right": "5 squares",
+    "mistake": "Writes 12: does not count the squares we have."
+   }
+  },
+  {
+   "n": 3,
+   "say": "We need to find 3 × 80 and 240 ÷ 3.",
+   "ask": "What is the same in the 2 facts?",
+   "look_for": {
+    "right": "3 × 80 = 240; 240 ÷ 3 = 80",
+    "mistake": "Writes 24: forgets the tens."
+   }
+  },
+  {
+   "n": 4,
+   "say": "We need to find how many liters there are in all.",
+   "ask": "Are the groups equal?",
+   "look_for": {
+    "right": "6 × 5 = 30 liters",
+    "mistake": "Adds the 2 numbers: 6 + 5 = 11."
+   }
+  },
+  {
+   "n": 5,
+   "say": "We need to find how many muffins there are in all.",
+   "ask": "Which 2 numbers are easy to multiply first?",
+   "look_for": {
+    "right": "2 × 5 = 10; 10 × 3 = 30 muffins",
+    "mistake": "Stops at 10: uses only 2 of the numbers."
+   }
+  },
+  {
+   "n": 6,
+   "say": "We need to find how many are liters.",
+   "ask": "Do we know the whole or the 2 parts?",
+   "look_for": {
+    "right": "48 liters",
+    "mistake": "Adds: 85 + 37 = 122."
+   }
+  },
+  {
+   "n": 7,
+   "say": "We need to find 5 × 8 × 2.",
+   "ask": "Which 2 numbers are easy to multiply first?",
+   "look_for": {
+    "right": "5 × 2 = 10; 10 × 8 = 80",
+    "mistake": "Stops at 10: uses only 2 of the numbers."
+   }
+  },
+  {
+   "n": 8,
+   "say": "We need to find how many squares in each row.",
+   "ask": "Do we make more, or do we share?",
+   "look_for": {
+    "right": "18 ÷ 3 = 6 squares",
+    "mistake": "Multiplies or subtracts: 18 − 3 = 15."
+   }
+  },
+  {
+   "n": 9,
+   "say": "We need to find how many cups there are in all.",
+   "ask": "Are the groups equal?",
+   "look_for": {
+    "right": "4 × 70 = 280 cups",
+    "mistake": "Forgets the ten: 4 × 7 = 28."
+   }
+  },
+  {
+   "n": 10,
+   "say": "Check your work and fix 1 problem with a colored pen.",
+   "ask": "Which problem was hard for you?",
+   "look_for": {
+    "right": "5: 48 liters · 6: 5 × 2 = 10; 10 × 8 = 80 · 7: 18 ÷ 3 = 6 squares · 8: 4 × 70 = 280 cups",
+    "mistake": "Misses 2 problems from the same old lesson: teach that lesson again."
+   }
+  }
+ ]
+}

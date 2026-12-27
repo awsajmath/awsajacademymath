@@ -1,0 +1,95 @@
+{
+ "slug": "g2-mixed-review-2",
+ "slides": [
+  {
+   "n": 1,
+   "say": "Today we solve 8 new problems from 4 old lessons.",
+   "ask": "What do we do first with a new problem?",
+   "look_for": {
+    "right": "We read it and say what we need to find.",
+    "mistake": "Adds the numbers before reading."
+   }
+  },
+  {
+   "n": 2,
+   "say": "We need to find which sign goes between 375 and 357.",
+   "ask": "Which place do we look at first?",
+   "look_for": {
+    "right": "375 > 357",
+    "mistake": "Looks only at the ones: 7 is more than 5."
+   }
+  },
+  {
+   "n": 3,
+   "say": "We need to find 53 − 28.",
+   "ask": "Are there enough ones?",
+   "look_for": {
+    "right": "25",
+    "mistake": "Takes the small digit from the big digit in each column."
+   }
+  },
+  {
+   "n": 4,
+   "say": "We need to find the time on the clock.",
+   "ask": "Is the long hand on the past side or the to side?",
+   "look_for": {
+    "right": "20 minutes past 7",
+    "mistake": "Writes 4 minutes: reads the number, not the minutes."
+   }
+  },
+  {
+   "n": 5,
+   "say": "We need to find the number of flat faces and the name.",
+   "ask": "Which faces can we not see?",
+   "look_for": {
+    "right": "6 flat faces; rectangular prism",
+    "mistake": "Counts only the 3 faces it can see."
+   }
+  },
+  {
+   "n": 6,
+   "say": "We need to find the time on the clock.",
+   "ask": "Is the long hand on the past side or the to side?",
+   "look_for": {
+    "right": "25 minutes to 4",
+    "mistake": "Writes 7 minutes: reads the number, not the minutes."
+   }
+  },
+  {
+   "n": 7,
+   "say": "We need to find the number of flat faces and the name.",
+   "ask": "Which faces can we not see?",
+   "look_for": {
+    "right": "2 flat faces; cylinder",
+    "mistake": "Counts only the top: 1 flat face."
+   }
+  },
+  {
+   "n": 8,
+   "say": "We need to find which sign goes between 519 and 591.",
+   "ask": "Which place do we look at first?",
+   "look_for": {
+    "right": "519 < 591",
+    "mistake": "Looks only at the ones: 9 is more than 1."
+   }
+  },
+  {
+   "n": 9,
+   "say": "We need to find how many stickers are left.",
+   "ask": "Do we put together or take away?",
+   "look_for": {
+    "right": "44 stickers",
+    "mistake": "Takes the small digit from the big digit in each column."
+   }
+  },
+  {
+   "n": 10,
+   "say": "Check your work and fix 1 problem with a colored pen.",
+   "ask": "Which problem was hard for you?",
+   "look_for": {
+    "right": "5: 25 minutes to 4 · 6: 2 flat faces; cylinder · 7: 519 < 591 · 8: 44 stickers",
+    "mistake": "Misses 2 problems from the same old lesson: teach that lesson again."
+   }
+  }
+ ]
+}

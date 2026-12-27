@@ -273,7 +273,6 @@
   }
  },
  "wedo-2": {
-  "asks": {"n": 4, "2": "The shapes are different. Is looking again enough?"},
   "goal": "We decide: how can Dhiyab check?",
   "steps": [
    "The bottle and the pot are different shapes.",
@@ -387,7 +386,6 @@
   }
  },
  "exit-1": {
-  "asks": {"n": 4, "3": "One is taller and one is wider. Is looking enough?"},
   "goal": "We decide: how can Asma check?",
   "steps": [
    "The glasses are different shapes.",

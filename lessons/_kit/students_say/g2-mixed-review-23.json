@@ -1,0 +1,13 @@
+{
+ "slug": "g2-mixed-review-23",
+ "scripts": {
+  "0ef4dc7173": "6 hundreds, 4 tens, 8 ones. / 4 tens is 40. | The missing part is [40].",
+  "22d760f7b3": "4 groups of 4. / Count in 4s. | There are [16] apples.",
+  "ccdd982390": "Start with the ones. / 10 in a column? Exchange. | The answer is [284].",
+  "d4e8b43bfe": "It starts at 0. / It ends at 8. | It is [8] inches long.",
+  "c5fa65367d": "2 groups of 5. / Count in 5s. | There are [10] dates.",
+  "51b41c389b": "The 7 is in the tens. / 7 tens is 70. | The 7 is worth [70].",
+  "edea6be5d5": "It starts at 2. / It ends at 7. | It is [5] inches long.",
+  "b9c8242ef8": "Start with the ones. / 10 in a column? Exchange. | The answer is [416] stamps."
+ }
+}

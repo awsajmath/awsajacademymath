@@ -1,0 +1,479 @@
+{
+ "wedo-0": {
+  "asks": {"n": 3, "2": "What is the whole?"},
+  "goal": "We find: the 2 parts of 68.",
+  "steps": [
+   "Look at the tens and the ones.",
+   "6 tens is 60. The ones are 8.",
+   "68 = 60 + 8."
+  ],
+  "why": "The 2 parts together make the whole number.",
+  "say": [
+   "The whole is 68.",
+   "One part is 60.",
+   "68 is 60 and 8."
+  ],
+  "answer": "68 is 60 and 8.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "6 tens = [60]"
+     ]
+    }
+   ],
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "68 = 60 + [8]"
+     ]
+    }
+   ]
+  ]
+ },
+ "wedo-1": {
+  "goal": "We find: how long the 2 ribbons are together.",
+  "steps": [
+   "Put the 2 parts together, so add: 46 + 28.",
+   "6 + 8 = 14 ones. Write 4. Exchange 10 ones for 1 ten. 4 + 2 + 1 = 7 tens.",
+   "46 + 28 = 74. The answer is 74 cm."
+  ],
+  "why": "When we know the 2 parts, we add.",
+  "say": [
+   "Add the 2 parts.",
+   "Start with the ones.",
+   "The answer is 74 cm."
+  ],
+  "answer": "The answer is 74 cm.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   {
+    "k": "col",
+    "op": "+",
+    "rows": [
+     "46",
+     "28"
+    ],
+    "heads": true,
+    "hi": [
+     1
+    ],
+    "ans": "74",
+    "carry": {
+     "1": "1"
+    }
+   },
+   {
+    "k": "bar",
+    "rows": [
+     {
+      "parts": [
+       [
+        46,
+        "46",
+        "o"
+       ],
+       [
+        28,
+        "28",
+        "b"
+       ]
+      ],
+      "top": "74"
+     }
+    ]
+   }
+  ]
+ },
+ "wedo-2": {
+  "goal": "We find: 486 − 253.",
+  "steps": [
+   "6 − 3 = 3 ones.",
+   "8 − 5 = 3 tens.",
+   "4 − 2 = 2 hundreds. The answer is 233."
+  ],
+  "why": "Ones go under ones. Tens go under tens.",
+  "say": [
+   "Start with the ones.",
+   "Then do the tens.",
+   "The answer is 233."
+  ],
+  "answer": "The answer is 233.",
+  "keep": [
+   {
+    "k": "col",
+    "op": "−",
+    "rows": [
+     "486",
+     "253"
+    ],
+    "heads": true,
+    "hi": [
+     0
+    ],
+    "ans": "__3"
+   },
+   {
+    "k": "col",
+    "op": "−",
+    "rows": [
+     "486",
+     "253"
+    ],
+    "heads": true,
+    "hi": [
+     1
+    ],
+    "ans": "_33"
+   },
+   {
+    "k": "col",
+    "op": "−",
+    "rows": [
+     "486",
+     "253"
+    ],
+    "heads": true,
+    "hi": [
+     2
+    ],
+    "ans": "233"
+   }
+  ]
+ },
+ "wedo-3": {
+  "goal": "We find: how many more for Dog than for Fish.",
+  "steps": [
+   "Each circle is 1 child. Dog has 8. Fish has 3.",
+   "How many more, so subtract: 8 − 3.",
+   "8 − 3 = 5. The answer is 5 more."
+  ],
+  "why": "How many more is the difference.",
+  "say": [
+   "Dog has 8. Fish has 3.",
+   "Find the difference.",
+   "There are 5 more."
+  ],
+  "answer": "There are 5 more.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   {
+    "k": "bar",
+    "rows": [
+     {
+      "lab": "Dog",
+      "parts": [
+       [
+        8,
+        "8",
+        "b"
+       ]
+      ]
+     },
+     {
+      "lab": "Fish",
+      "parts": [
+       [
+        3,
+        "3",
+        "o"
+       ],
+       [
+        5,
+        "?",
+        "w",
+        "d"
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "k": "bar",
+    "rows": [
+     {
+      "lab": "Dog",
+      "parts": [
+       [
+        8,
+        "8",
+        "b"
+       ]
+      ]
+     },
+     {
+      "lab": "Fish",
+      "parts": [
+       [
+        3,
+        "3",
+        "o"
+       ],
+       [
+        5,
+        "5",
+        "w",
+        "d"
+       ]
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "youdo-0": {
+  "goal": "We find: how far Ali walks.",
+  "steps": [
+   "Put the 2 parts together, so add: 54 + 37.",
+   "4 + 7 = 11 ones. Write 1. Exchange 10 ones for 1 ten. 5 + 3 + 1 = 9 tens.",
+   "54 + 37 = 91. The answer is 91 m."
+  ],
+  "why": "When we know the 2 parts, we add.",
+  "say": [
+   "Add the 2 parts.",
+   "Start with the ones.",
+   "The answer is 91 m."
+  ],
+  "answer": "The answer is 91 m.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   {
+    "k": "col",
+    "op": "+",
+    "rows": [
+     "54",
+     "37"
+    ],
+    "heads": true,
+    "hi": [
+     1
+    ],
+    "ans": "91",
+    "carry": {
+     "1": "1"
+    }
+   },
+   {
+    "k": "bar",
+    "rows": [
+     {
+      "parts": [
+       [
+        54,
+        "54",
+        "o"
+       ],
+       [
+        37,
+        "37",
+        "b"
+       ]
+      ],
+      "top": "91"
+     }
+    ]
+   }
+  ]
+ },
+ "youdo-1": {
+  "goal": "We find: how many pencils are left.",
+  "steps": [
+   "Some go away, so subtract: 768 − 245.",
+   "8 − 5 = 3 ones.",
+   "6 − 4 = 2 tens.",
+   "7 − 2 = 5 hundreds. The answer is 523 pencils."
+  ],
+  "why": "Ones go under ones. Tens go under tens.",
+  "say": [
+   "Start with the ones.",
+   "Then do the tens.",
+   "The answer is 523 pencils."
+  ],
+  "answer": "The answer is 523 pencils.",
+  "keep": [
+   {
+    "k": "bar",
+    "rows": [
+     {
+      "parts": [
+       [
+        245,
+        "245",
+        "o"
+       ],
+       [
+        523,
+        "?",
+        "b"
+       ]
+      ],
+      "top": "768"
+     }
+    ]
+   },
+   {
+    "k": "col",
+    "op": "−",
+    "rows": [
+     "768",
+     "245"
+    ],
+    "heads": true,
+    "hi": [
+     0
+    ],
+    "ans": "__3"
+   },
+   {
+    "k": "col",
+    "op": "−",
+    "rows": [
+     "768",
+     "245"
+    ],
+    "heads": true,
+    "hi": [
+     1
+    ],
+    "ans": "_23"
+   },
+   {
+    "k": "col",
+    "op": "−",
+    "rows": [
+     "768",
+     "245"
+    ],
+    "heads": true,
+    "hi": [
+     2
+    ],
+    "ans": "523"
+   }
+  ]
+ },
+ "youdo-2": {
+  "goal": "We find: how many children there are.",
+  "steps": [
+   "Each circle is 1 child. Apple has 6. Pear has 7.",
+   "Put them together, so add: 6 + 7.",
+   "6 + 7 = 13. There are 13 children."
+  ],
+  "why": "In all and together mean add.",
+  "say": [
+   "Read each row.",
+   "Put them together, so add.",
+   "There are 13 children."
+  ],
+  "answer": "There are 13 children.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   {
+    "k": "bar",
+    "rows": [
+     {
+      "parts": [
+       [
+        6,
+        "6",
+        "o"
+       ],
+       [
+        7,
+        "7",
+        "b"
+       ]
+      ],
+      "top": "?"
+     }
+    ]
+   },
+   {
+    "k": "bar",
+    "rows": [
+     {
+      "parts": [
+       [
+        6,
+        "6",
+        "o"
+       ],
+       [
+        7,
+        "7",
+        "b"
+       ]
+      ],
+      "top": "13"
+     }
+    ]
+   }
+  ]
+ },
+ "youdo-3": {
+  "asks": {"n": 3, "2": "What is the whole?"},
+  "goal": "We find: the 2 parts of 42.",
+  "steps": [
+   "Look at the picture. 1 ten is now 10 ones.",
+   "3 tens is 30. Count the ones: 12.",
+   "42 = 30 + 12."
+  ],
+  "why": "The 2 parts together make the whole number.",
+  "say": [
+   "The whole is 42.",
+   "One part is 30.",
+   "42 is 30 and 12."
+  ],
+  "answer": "42 is 30 and 12.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "3 tens = [30]"
+     ]
+    }
+   ],
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "42 = 30 + [12]"
+     ]
+    }
+   ]
+  ]
+ }
+}

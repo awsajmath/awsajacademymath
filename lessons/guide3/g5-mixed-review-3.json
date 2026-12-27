@@ -1,0 +1,95 @@
+{
+ "slug": "g5-mixed-review-3",
+ "slides": [
+  {
+   "n": 1,
+   "say": "Today we solve 8 new problems from 4 old lessons.",
+   "ask": "What do we do first with a new problem?",
+   "look_for": {
+    "right": "We read it and say what we need to find.",
+    "mistake": "Adds the numbers before reading."
+   }
+  },
+  {
+   "n": 2,
+   "say": "We need to find the value of 24 ÷ 4 + 2 × 5.",
+   "ask": "Which part do we do first?",
+   "look_for": {
+    "right": "16",
+    "mistake": "Works from left to right only: 6 + 2 = 8, then 8 × 5 = 40."
+   }
+  },
+  {
+   "n": 3,
+   "say": "We need to find 0.6 × 0.7.",
+   "ask": "What whole numbers can we multiply first?",
+   "look_for": {
+    "right": "0.42",
+    "mistake": "Puts the point in the wrong place: writes 4.2."
+   }
+  },
+  {
+   "n": 4,
+   "say": "We need to find 1 1/2 + 2 3/8.",
+   "ask": "Are the parts the same size?",
+   "look_for": {
+    "right": "3 7/8",
+    "mistake": "Works with tops and bottoms: writes 3 4/10."
+   }
+  },
+  {
+   "n": 5,
+   "say": "We need to find 3.6 kilometers in meters.",
+   "ask": "Which unit is bigger?",
+   "look_for": {
+    "right": "3,600 m",
+    "mistake": "Divides, not multiplies."
+   }
+  },
+  {
+   "n": 6,
+   "say": "We need to find how far Huda walks in all.",
+   "ask": "Are the parts the same size?",
+   "look_for": {
+    "right": "4 1/4 km",
+    "mistake": "Works with tops and bottoms: writes 3 4/6."
+   }
+  },
+  {
+   "n": 7,
+   "say": "We need to find 4,500 grams in kilograms.",
+   "ask": "Which unit is bigger?",
+   "look_for": {
+    "right": "4.5 kg",
+    "mistake": "Multiplies: writes 4,500,000."
+   }
+  },
+  {
+   "n": 8,
+   "say": "We need to find how much the things cost in all.",
+   "ask": "Which part do we do first?",
+   "look_for": {
+    "right": "QR 61",
+    "mistake": "Adds first: 25 + 3 = 28, then 28 × 12 = 336."
+   }
+  },
+  {
+   "n": 9,
+   "say": "We need to find the area of the mat.",
+   "ask": "What whole numbers can we multiply first?",
+   "look_for": {
+    "right": "3.22 square m",
+    "mistake": "Puts the point in the wrong place: writes 32.2."
+   }
+  },
+  {
+   "n": 10,
+   "say": "Check your work and fix 1 problem with a colored pen.",
+   "ask": "Which problem was hard for you?",
+   "look_for": {
+    "right": "5: 4 1/4 km · 6: 4.5 kg · 7: QR 61 · 8: 3.22 square m",
+    "mistake": "Misses 2 problems from the same old lesson: teach that lesson again."
+   }
+  }
+ ]
+}

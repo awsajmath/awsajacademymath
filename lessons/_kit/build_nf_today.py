@@ -55,7 +55,7 @@ for g in sys.argv[1:] or ['PK', 'K', 'G1', 'G2', 'G3', 'G4', 'G5']:
         continue
     M = importlib.import_module(g)
     here = json.load(open(os.path.join(ROOT, 'lessons', 'player', 'fluency', g + '.json'), encoding='utf-8'))['lessons']
-    left = [s for s in here if s not in M.SPEC and s not in M.SKIP]
+    left = [s for s in here if s not in M.SPEC and s not in M.SKIP and "-mixed-review-" not in s]   # a review day has 4 skills: its round starts on the ladder
     d = build(M.SPEC)
     p = os.path.join(ROOT, 'lessons', 'player', 'fluency', 'today-' + g + '.json')
     with open(p, 'w', encoding='utf-8') as f:

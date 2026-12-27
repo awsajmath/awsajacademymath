@@ -1,0 +1,13 @@
+{
+ "slug": "g2-mixed-review-30",
+ "scripts": {
+  "3c6b05172a": "300 is 3 hundreds. / Add the hundreds: 7 hundreds. | 426 + 300 = [726].",
+  "03f0f87a98": "4 fourths make 1 whole. / 1 fourth is shaded. | [3] more fourths make 1 whole.",
+  "8d8ff5b96f": "Compare the 2 bars. / Find the difference, so subtract. | The difference is [26] cm.",
+  "924a7e4c84": "28 + 2 = [30]. / 30 + 4 = [34]. | 28 + 6 = [34].",
+  "e613034444": "3 equal parts are thirds. / Count the shaded parts. | [2] thirds are shaded.",
+  "dbf09b703d": "346 + 4 = [350]. / 350 + 4 = [354]. | 346 + 8 = [354].",
+  "d592497f92": "400 is 4 hundreds. / Subtract the hundreds: 4 hundreds. | 850 − 400 = [450].",
+  "2acc9d9668": "It is longer, so add. / Start with the ones. | The white ribbon is [61] cm."
+ }
+}

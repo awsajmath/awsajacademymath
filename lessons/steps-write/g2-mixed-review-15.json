@@ -1,0 +1,439 @@
+{
+ "wedo-0": {
+  "asks": {"n": 3, "0": "How many tens are there?"},
+  "goal": "We find: the parts of 75.",
+  "steps": [
+   "75 has 7 tens and 5 ones.",
+   "7 tens is 70. 5 ones is 5.",
+   "75 = 70 + 5. The parts are 70 and 5."
+  ],
+  "why": "The parts add up to 75.",
+  "say": [
+   "75 is 7 tens and 5 ones.",
+   "7 tens is 70.",
+   "The parts are 70 and 5."
+  ],
+  "answer": "The parts are 70 and 5.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   {
+    "k": "own"
+   },
+   [
+    {
+     "k": "own",
+     "h": 230,
+     "marks": [
+      [
+       "t",
+       286,
+       182,
+       "70",
+       "b",
+       48.4
+      ],
+      [
+       "t",
+       400,
+       182,
+       "5",
+       "b",
+       48.4
+      ]
+     ]
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "75 = [70] + [5]"
+     ]
+    }
+   ]
+  ]
+ },
+ "wedo-1": {
+  "goal": "We find: 35 + 24.",
+  "steps": [
+   "24 is 2 tens and 4 ones. Start at 35.",
+   "Jump forward 2 tens: 45, 55.",
+   "Jump forward 4 ones: 56, 57, 58, 59. 35 + 24 = 59."
+  ],
+  "why": "The tens and the ones can be separate jumps.",
+  "say": [
+   "Jump the tens first.",
+   "Then jump the ones.",
+   "We land on 59."
+  ],
+  "answer": "We land on 59.",
+  "keep": [
+   {
+    "k": "line",
+    "lo": 30,
+    "hi": 70,
+    "step": 5,
+    "lab": 10,
+    "pts": [
+     [
+      35,
+      "35",
+      "b"
+     ]
+    ]
+   },
+   {
+    "k": "line",
+    "lo": 30,
+    "hi": 70,
+    "step": 5,
+    "lab": 10,
+    "jumps": [
+     [
+      35,
+      45,
+      "+10"
+     ],
+     [
+      45,
+      55,
+      "+10"
+     ]
+    ]
+   },
+   [
+    {
+     "k": "line",
+     "lo": 30,
+     "hi": 70,
+     "step": 5,
+     "lab": 10,
+     "jumps": [
+      [
+       35,
+       45,
+       "+10"
+      ],
+      [
+       45,
+       55,
+       "+10"
+      ],
+      [
+       55,
+       59,
+       "+4"
+      ]
+     ]
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "35 + 24 = [59]"
+     ]
+    }
+   ]
+  ]
+ },
+ "wedo-2": {
+  "asks": {"n": 3, "0": "Where do we find the number?"},
+  "goal": "We find: the bar for Fish.",
+  "steps": [
+   "Find Fish in the table: 5.",
+   "The scale goes up in 1s. Find 5 on the scale.",
+   "Draw the bar for Fish up to 5. Make it as wide as the others."
+  ],
+  "why": "The top of the bar shows the number in the table.",
+  "say": [
+   "The table says 5.",
+   "The scale goes up in 1s.",
+   "The bar goes up to 5."
+  ],
+  "answer": "The bar goes up to 5.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   {
+    "k": "own"
+   },
+   [
+    {
+     "k": "chart",
+     "cats": [
+      "Cat",
+      "Bird",
+      "Fish"
+     ],
+     "vals": [
+      3,
+      7,
+      5
+     ],
+     "max": 8,
+     "step": 1
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "Fish: [5]"
+     ]
+    }
+   ]
+  ]
+ },
+ "wedo-3": {
+  "goal": "We find: how much money is left.",
+  "steps": [
+   "Take away the riyals: 6 − 2 = 4.",
+   "Take away the dirhams: 75 − 30 = 45.",
+   "There are 4 riyals and 45 dirhams left."
+  ],
+  "why": "Take riyals from riyals. Take dirhams from dirhams.",
+  "say": [
+   "Take away the riyals first.",
+   "Then take away the dirhams.",
+   "4 riyals and 45 dirhams are left."
+  ],
+  "answer": "4 riyals and 45 dirhams are left.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   {
+    "k": "own"
+   },
+   [
+    {
+     "k": "own",
+     "h": 260
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "[4] riyals and [45] dirhams"
+     ]
+    }
+   ]
+  ]
+ },
+ "youdo-0": {
+  "goal": "We find: 87 − 32.",
+  "steps": [
+   "32 is 3 tens and 2 ones. Start at 87.",
+   "Jump back 3 tens: 77, 67, 57.",
+   "Jump back 2 ones: 56, 55. 87 − 32 = 55."
+  ],
+  "why": "The tens and the ones can be separate jumps.",
+  "say": [
+   "Jump the tens first.",
+   "Then jump the ones.",
+   "We land on 55."
+  ],
+  "answer": "We land on 55.",
+  "keep": [
+   {
+    "k": "line",
+    "lo": 50,
+    "hi": 90,
+    "step": 5,
+    "lab": 10,
+    "pts": [
+     [
+      87,
+      "87",
+      "b"
+     ]
+    ]
+   },
+   {
+    "k": "line",
+    "lo": 50,
+    "hi": 90,
+    "step": 5,
+    "lab": 10,
+    "jumps": [
+     [
+      87,
+      77,
+      "−10"
+     ],
+     [
+      77,
+      67,
+      "−10"
+     ],
+     [
+      67,
+      57,
+      "−10"
+     ]
+    ]
+   },
+   [
+    {
+     "k": "line",
+     "lo": 50,
+     "hi": 90,
+     "step": 5,
+     "lab": 10,
+     "jumps": [
+      [
+       87,
+       77,
+       "−10"
+      ],
+      [
+       77,
+       67,
+       "−10"
+      ],
+      [
+       67,
+       57,
+       "−10"
+      ],
+      [
+       57,
+       55,
+       "−2"
+      ]
+     ]
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "87 − 32 = [55]"
+     ]
+    }
+   ]
+  ]
+ },
+ "youdo-1": {
+  "goal": "We find: how much money is left.",
+  "steps": [
+   "Take away the riyals: 7 − 3 = 4.",
+   "Take away the dirhams: 80 − 45 = 35.",
+   "There are 4 riyals and 35 dirhams left."
+  ],
+  "why": "Take riyals from riyals. Take dirhams from dirhams.",
+  "say": [
+   "Take away the riyals first.",
+   "Then take away the dirhams.",
+   "4 riyals and 35 dirhams are left."
+  ],
+  "answer": "4 riyals and 35 dirhams are left.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   {
+    "k": "own"
+   },
+   [
+    {
+     "k": "own",
+     "h": 260
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "[4] riyals and [35] dirhams"
+     ]
+    }
+   ]
+  ]
+ },
+ "youdo-2": {
+  "goal": "We find: the other part of 53.",
+  "steps": [
+   "53 has 5 tens and 3 ones.",
+   "30 is 3 tens. Take 3 tens away: 2 tens and 3 ones are left.",
+   "2 tens and 3 ones is 23. The other part is 23."
+  ],
+  "why": "The parts add up to 53.",
+  "say": [
+   "53 is 5 tens and 3 ones.",
+   "Take 3 tens away.",
+   "The other part is 23."
+  ],
+  "answer": "The other part is 23.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   {
+    "k": "own"
+   },
+   [
+    {
+     "k": "own",
+     "h": 230,
+     "marks": [
+      [
+       "t",
+       360,
+       182,
+       "23",
+       "b",
+       53.1
+      ]
+     ]
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "53 = 30 + [23]"
+     ]
+    }
+   ]
+  ]
+ },
+ "youdo-3": {
+  "asks": {"n": 3, "0": "Where do we find the number?"},
+  "goal": "We find: the bar for Walk.",
+  "steps": [
+   "Find Walk in the table: 7.",
+   "The scale goes up in 2s. 7 is halfway between 6 and 8.",
+   "Draw the bar for Walk up to 7. Make it as wide as the others."
+  ],
+  "why": "The top of the bar shows the number in the table.",
+  "say": [
+   "The table says 7.",
+   "The scale goes up in 2s.",
+   "The bar goes up to 7."
+  ],
+  "answer": "The bar goes up to 7.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   {
+    "k": "own"
+   },
+   [
+    {
+     "k": "chart",
+     "cats": [
+      "Bus",
+      "Car",
+      "Walk"
+     ],
+     "vals": [
+      4,
+      9,
+      7
+     ],
+     "max": 10,
+     "step": 2
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "Walk: [7]"
+     ]
+    }
+   ]
+  ]
+ }
+}

@@ -1,0 +1,95 @@
+{
+ "slug": "g2-mixed-review-9",
+ "slides": [
+  {
+   "n": 1,
+   "say": "Today we solve 8 new problems from 4 old lessons.",
+   "ask": "What do we do first with a new problem?",
+   "look_for": {
+    "right": "We read it and say what we need to find.",
+    "mistake": "Adds the numbers before reading."
+   }
+  },
+  {
+   "n": 2,
+   "say": "We need to find the missing numbers when we count in 5s.",
+   "ask": "How much more is each number?",
+   "look_for": {
+    "right": "45, 50, 60",
+    "mistake": "Counts in 1s: writes 41 after 40."
+   }
+  },
+  {
+   "n": 3,
+   "say": "We need to find 537 − 264.",
+   "ask": "Are there enough ones?",
+   "look_for": {
+    "right": "273",
+    "mistake": "Takes the small digit from the big digit in each column."
+   }
+  },
+  {
+   "n": 4,
+   "say": "We need to find how many squares there are in all.",
+   "ask": "Are the rows equal?",
+   "look_for": {
+    "right": "5 rows of 3; 15 in all",
+    "mistake": "Adds the 2 numbers: 5 + 3 = 8."
+   }
+  },
+  {
+   "n": 5,
+   "say": "We need to find the change.",
+   "ask": "Do we get money back or pay more?",
+   "look_for": {
+    "right": "3 riyals",
+    "mistake": "Adds: 10 + 7 = 17."
+   }
+  },
+  {
+   "n": 6,
+   "say": "We need to find how many squares there are in all.",
+   "ask": "Are the rows equal?",
+   "look_for": {
+    "right": "5 rows of 5; 25 in all",
+    "mistake": "Adds the 2 numbers: 5 + 5 = 10."
+   }
+  },
+  {
+   "n": 7,
+   "say": "We need to find the change.",
+   "ask": "Do we get money back or pay more?",
+   "look_for": {
+    "right": "45 dirhams",
+    "mistake": "Writes 55: takes 5 tens from 10 tens and forgets the 5 ones."
+   }
+  },
+  {
+   "n": 8,
+   "say": "We need to find the missing numbers when we count in 10s.",
+   "ask": "How much more is each number?",
+   "look_for": {
+    "right": "35, 55, 65",
+    "mistake": "Counts in 1s: writes 26 after 25."
+   }
+  },
+  {
+   "n": 9,
+   "say": "We need to find how many books are left.",
+   "ask": "Do we put together or take away?",
+   "look_for": {
+    "right": "373 books",
+    "mistake": "Takes the small digit from the big digit in each column."
+   }
+  },
+  {
+   "n": 10,
+   "say": "Check your work and fix 1 problem with a colored pen.",
+   "ask": "Which problem was hard for you?",
+   "look_for": {
+    "right": "5: 5 rows of 5; 25 in all · 6: 45 dirhams · 7: 35, 55, 65 · 8: 373 books",
+    "mistake": "Misses 2 problems from the same old lesson: teach that lesson again."
+   }
+  }
+ ]
+}

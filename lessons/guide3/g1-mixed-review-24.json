@@ -1,0 +1,95 @@
+{
+ "slug": "g1-mixed-review-24",
+ "slides": [
+  {
+   "n": 1,
+   "say": "Today we solve 8 new problems from 4 old lessons.",
+   "ask": "What do we do first with a new problem?",
+   "look_for": {
+    "right": "We read it and say what we need to find.",
+    "mistake": "Adds the numbers before reading."
+   }
+  },
+  {
+   "n": 2,
+   "say": "We need to find the number in the chart.",
+   "ask": "How much is 1 counter in the Tens box?",
+   "look_for": {
+    "right": "42",
+    "mistake": "Writes 6: counts all the counters as 1."
+   }
+  },
+  {
+   "n": 3,
+   "say": "We need to find how many cars there are.",
+   "ask": "Do we put together or take away?",
+   "look_for": {
+    "right": "13 cars",
+    "mistake": "Subtracts: 7 − 6 = 1."
+   }
+  },
+  {
+   "n": 4,
+   "say": "We need to find 28 + 5.",
+   "ask": "What is the next 10 after 28?",
+   "look_for": {
+    "right": "2; 3; 33",
+    "mistake": "Writes 35: adds all of 5 to 30."
+   }
+  },
+  {
+   "n": 5,
+   "say": "We need to find how many tally marks there are.",
+   "ask": "How many are in 1 full group?",
+   "look_for": {
+    "right": "14",
+    "mistake": "Writes 12: does not count the line across."
+   }
+  },
+  {
+   "n": 6,
+   "say": "We need to find 46 + 7.",
+   "ask": "What is the next 10 after 46?",
+   "look_for": {
+    "right": "4; 3; 53",
+    "mistake": "Writes 57: adds all of 7 to 50."
+   }
+  },
+  {
+   "n": 7,
+   "say": "We need to find how many more children like cats.",
+   "ask": "Do we put together or compare?",
+   "look_for": {
+    "right": "5 children",
+    "mistake": "Adds: 12 + 7 = 19."
+   }
+  },
+  {
+   "n": 8,
+   "say": "We need to find how many birds.",
+   "ask": "Is 16 a part or the whole?",
+   "look_for": {
+    "right": "9 birds",
+    "mistake": "Adds: 16 + 7 = 23."
+   }
+  },
+  {
+   "n": 9,
+   "say": "We need to find the number in the chart.",
+   "ask": "How much is 1 counter in the Tens box?",
+   "look_for": {
+    "right": "86",
+    "mistake": "Writes 14: counts all the counters as 1."
+   }
+  },
+  {
+   "n": 10,
+   "say": "Check your work and fix 1 problem with a colored pen.",
+   "ask": "Which problem was hard for you?",
+   "look_for": {
+    "right": "5: 4; 3; 53 · 6: 5 children · 7: 9 birds · 8: 86",
+    "mistake": "Misses 2 problems from the same old lesson: teach that lesson again."
+   }
+  }
+ ]
+}
