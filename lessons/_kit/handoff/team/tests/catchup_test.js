@@ -7,6 +7,7 @@
 //  - a check that asks 2 skills: 2 examples, each opens its Steps, then 3 problems (check_catchup.py says which)
 //  - the paper has the 3 or 4 problems and the check, numbered from 1; the key has an answer for each
 // usage: node catchup_test.js PORT [slug,slug,...]
+require('./teacher_view.js');
 const { chromium } = require('playwright');
 const fs = require('fs'), path = require('path'), ROOT = path.resolve(__dirname, '../../../../..');
 const PORT = process.argv[2] || 8000, BASE = `http://localhost:${PORT}/`, D = JSON.parse(fs.readFileSync(path.join(ROOT, 'lessons/intervention/catchup.json'), 'utf8'));

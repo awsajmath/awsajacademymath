@@ -87,7 +87,7 @@
     return svg(n * W + 6, 40 + p.d.length * 48, s);
   }
   // big number sentences: **blue**, ((circled))
-  const words = p => `<div class="tm-e"><div style="font-size:${Math.min(1, 8.5 / Math.max(1, ...p.l.map(x => (x.replace(/\*\*|\(\(|\)\)/g, '').length + (x.includes('((') ? 1.6 : 0)) * .53))).toFixed(2)}em">${p.l.map(x => `<div>${md(x).replace(/\(\((.+?)\)\)/g, '<i>$1</i>')}</div>`).join('')}</div></div>`;
+  const words = p => `<div class="tm-e"><div style="${p.l.length > 2 ? 'line-height:1.35;' : ''}font-size:${Math.min(1, 8.5 / Math.max(1, ...p.l.map(x => (x.replace(/\*\*|\(\(|\)\)/g, '').length + (x.includes('((') ? 1.6 : 0)) * .53))).toFixed(2)}em">${p.l.map(x => `<div>${md(x).replace(/\(\((.+?)\)\)/g, '<i>$1</i>')}</div>`).join('')}</div></div>`;
   const boxed = m => { const v = m.match(/viewBox="0 0 ([\d.]+) ([\d.]+)"[^>]*>([^]*)<\/svg>$/); return v ? [+v[1], +v[2], v[3]] : [10, 10, '']; };
   const pic = p => { const P = window.AwsajExitPics; if (p.k === 'b') { const [w, h, s] = blocks(p); return svg(w, h, s); }
     if (P && P.has(p.k)) { const d = P.draw(p, q => (P.has(q.k) ? P.draw(q, a => P.draw(a)) : boxed(pic(q)))); return d ? svg(Math.round(d[0]), Math.round(d[1]), d[2]) : ''; }

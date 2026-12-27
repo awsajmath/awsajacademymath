@@ -4,6 +4,7 @@
 // biggest picture is under 85% of the box's width and of its height: it could still grow).
 //   node picfill_audit.js PORT [out.jsonl] [--only=regex] [--jobs=6]      (A+ layout, 1366 x 768)
 // Prints the boxes checked and the hits, by kind.
+require('./teacher_view.js');
 const PW = ['/opt/node22/lib/node_modules/playwright', '/opt/node-tools/node_modules/playwright', 'playwright'].find(p => { try { require.resolve(p); return true; } catch (e) { return false; } });
 const { chromium } = require(PW);
 const fs = require('fs'), path = require('path');

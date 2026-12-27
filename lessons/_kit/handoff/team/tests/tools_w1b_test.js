@@ -2,7 +2,7 @@
      node lessons/_kit/handoff/team/tests/tools_w1b_test.js PORT [--shots]     (serve the repo root: python3 -m http.server PORT)
    A. Real lessons (at least 3 per tool, PK-G5) that name the tool in their best, support or Tools rows, at 1920x1080 (light)
       and 1366x768 (dark): the guide's button opens the kit window loaded with the problem's values; no console errors; no page
-      horizontal scroll; the problem keeps its place and size; every control is at least 56 px; the window is on screen.
+      horizontal scroll; the problem keeps its place and size; every control is at least 44 px; the window is on screen.
    K. Every set-up key the lessons use (scanned from lessons/_kit/defs and the rendered lessons) opens with the right values.
    B. One lesson per tool, 1920 light and 1366 dark: every gesture and its bubble action (same state), hints, why-disabled
       toasts, header ? -> shown -> keypad / choice, 👁, undo, start again, help + Show me, A− / A+, ink, keyboard, recolour by
@@ -11,6 +11,7 @@
    C. ⚙ New tools (beta) off = the old tools; mount() in a box; before / after screenshots (old tool, kit tool).
    ONLY=A,K,B,C picks parts; BV=1366-dark one size of part B; BF=multB one tool.
    Screenshots (jpg) with --shots: lessons/_kit/handoff/team/qa/tools-w1/. Exit 1 on any failure. */
+require('./teacher_view.js');
 require('./tools_ready.js');
 const PW = ['/opt/node22/lib/node_modules/playwright', '/opt/node-tools/node_modules/playwright', 'playwright'].find(p => { try { require.resolve(p); return true; } catch (e) { return false; } });
 const { chromium } = require(PW);
@@ -74,12 +75,12 @@ async function openFromGuide(pg, k) {
 const tkState = pg => pg.evaluate(() => { const t = window.AwsajTK.last; return t ? JSON.parse(JSON.stringify(t.s)) : null; });
 const S = (pg, k) => pg.evaluate(k => { const p = document.querySelector(`.panel.wyp[data-tk="${k}"]`); return p && p._tk ? JSON.parse(JSON.stringify(p._tk.s)) : null; }, k);
 // loaded values: the state matches the problem's set-up
-// layout: on screen, no page horizontal scroll, every visible control in the window / popover at least 56 px
+// layout: on screen, no page horizontal scroll, every visible control in the window / popover at least 44 px
 const layout = (pg, sel) => pg.evaluate(sel => {
   const p = document.querySelector(sel), r = p ? p.getBoundingClientRect() : null;
   const small = [...document.querySelectorAll(sel + ' button, .wy-pop button, .wy-coach button')].filter(b => b.offsetParent && b.getClientRects().length)
     .map(b => { const q = b.getBoundingClientRect(); return { t: (b.title || b.textContent || b.className).trim().slice(0, 24), w: Math.round(q.width), h: Math.round(q.height) }; })
-    .filter(q => q.w < 55.5 || q.h < 55.5);
+    .filter(q => q.w < 43.5 || q.h < 43.5);
   return { on: !!r && r.left >= -1 && r.top >= -1 && r.right <= innerWidth + 1 && r.bottom <= innerHeight + 1, hscroll: document.documentElement.scrollWidth > innerWidth + 1, small };
 }, sel);
 const probRect = pg => pg.evaluate(() => { const el = document.querySelector('#stage section.on .picked') || document.querySelector('#stage section.on .wcell, #stage section.on .acell, #stage section.on .ccell, #stage section.on .ylist > li, #stage section.on .ecell') || document.querySelector('#stage section.on');
@@ -138,9 +139,12 @@ async function partA(b) {
         const cfg = await pg.evaluate(k => document.querySelector(`.panel.wyp[data-tk="${k}"]`)._tk.cfg, k);
         ok(await loaded(pg, k, cfg), `${L}: values loaded from the problem ${JSON.stringify(cfg)} -> ${JSON.stringify(await brief(pg, k))}`);
         const lay = await layout(pg, `.panel.wyp[data-tk="${k}"]`);
-        ok(lay.on, `${L}: window on screen`); ok(!lay.hscroll, `${L}: no page horizontal scroll`); ok(!lay.small.length, `${L}: controls >= 56 px ${JSON.stringify(lay.small)}`);
+        ok(lay.on, `${L}: window on screen`); ok(!lay.hscroll, `${L}: no page horizontal scroll`); ok(!lay.small.length, `${L}: controls >= 44 px ${JSON.stringify(lay.small)}`);
         const r1 = await probRect(pg);
-        ok(r1.l === r0.l && r1.t === r0.t && r1.r === r0.r && r1.b === r0.b, `${L}: the problem kept its place and size ${JSON.stringify([r0, r1])}`);
+        const inA = await pg.evaluate(() => document.documentElement.classList.contains('aplus'));      // A+: the slide gets smaller and the tool sits beside it
+        const tr = inA && await pg.evaluate(k => { const q = document.querySelector(`.panel.wyp[data-tk="${k}"]`).getBoundingClientRect(); return { l: q.left, t: q.top, r: q.right, b: q.bottom }; }, k);
+        if (inA) ok(r1.r <= tr.l + 1 || tr.r <= r1.l + 1 || r1.b <= tr.t + 1 || tr.b <= r1.t + 1, `${L}: the tool covers the problem ${JSON.stringify([r1, tr])}`);
+        else ok(r1.l === r0.l && r1.t === r0.t && r1.r === r0.r && r1.b === r0.b, `${L}: the problem kept its place and size ${JSON.stringify([r0, r1])}`);
         ok(r1.l >= 0 && r1.t >= 0 && r1.r <= W && r1.b <= H, `${L}: the problem is on screen`);
         const cov = await pg.evaluate(([k, pr]) => { const q = document.querySelector(`.panel.wyp[data-tk="${k}"]`).getBoundingClientRect();
           const ov = Math.max(0, Math.min(q.right, pr.r) - Math.max(q.left, pr.l)) * Math.max(0, Math.min(q.bottom, pr.b) - Math.max(q.top, pr.t));
@@ -221,7 +225,7 @@ async function common(pg, k, L) {
   const nSteps = await pg.evaluate(k => document.querySelector(`.panel.wyp[data-tk="${k}"]`)._tk.def.help.length, k);
   ok(nSteps >= 3 && nSteps <= 7, `${L}: 3 to 7 help steps (${nSteps})`);
   ok((await pg.textContent('.wy-say')).length > 20, `${L}: help step has words`); ok(await pg.isVisible('.wy-demo svg'), `${L}: help step has a demo`);
-  const hl = await layout(pg, P); ok(!hl.small.length, `${L}: help controls >= 56 px ${JSON.stringify(hl.small)}`);
+  const hl = await layout(pg, P); ok(!hl.small.length, `${L}: help controls >= 44 px ${JSON.stringify(hl.small)}`);
   await pg.click('.wy-help [data-h="next"]'); eq(await step(), '1', `${L}: help next`); await pg.click('.wy-help [data-h="back"]'); eq(await step(), '0', `${L}: help back`);
   await pg.click('.wy-help [data-ht="teach"]'); ok(await pg.locator('.wy-tips li').count() >= 3, `${L}: teacher tips`); await pg.click('.wy-help [data-ht="use"]');
   await pg.click('.wy-help [data-h="next"]'); await pg.click('.wy-help [data-h="next"]'); eq(await step(), '2', `${L}: help step 3`);

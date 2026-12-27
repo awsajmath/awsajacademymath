@@ -5,6 +5,7 @@
 // year:   every grade, pacing and path (and the Intervention pathway's own dates), every school day of the year: the step, My
 //         Teaching's week, its next assessment and its dates agree, and no lesson comes before a required assessment.
 'use strict';
+require('./teacher_view.js');
 const { chromium } = require('playwright');
 const B = `http://127.0.0.1:${process.argv[2] || 8741}/`, only = process.argv[3] || '';
 let pass = 0, fail = 0; const bad = {}; const ok = (c, m, k) => { if (c) pass++; else { fail++; k = k || m; bad[k] = (bad[k] || 0) + 1; if (bad[k] <= 3) console.log('  FAIL ' + m); } };

@@ -2,6 +2,7 @@
 // pop-up with the lesson's full row and a link to its place in Lessons, "Open all groups" and back.
 //   python3 -m http.server PORT   (at the repo root)   then   node lessons/_kit/handoff/team/tests/home_row_test.js PORT
 'use strict';
+require('./teacher_view.js');
 const { chromium } = require('playwright');
 const PORT = process.argv[2] || '8741', BASE = `http://127.0.0.1:${PORT}/`;
 let pass = 0, fail = 0;

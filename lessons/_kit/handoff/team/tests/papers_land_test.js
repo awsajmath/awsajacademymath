@@ -3,6 +3,7 @@
 // and the deck carries LESSON.partsNav for the part bar. No console errors.
 //   python3 -m http.server PORT (repo root)   then   node lessons/_kit/handoff/team/tests/papers_land_test.js PORT [--all]
 // Default: every parts.json and its counts, plus 30 papers opened (spread over the grades); --all opens all of them.
+require('./teacher_view.js');
 const { chromium } = require('playwright');
 const fs = require('fs'), path = require('path');
 const PORT = +(process.argv.slice(2).find(a => /^\d+$/.test(a)) || 8982), ALL = process.argv.includes('--all');

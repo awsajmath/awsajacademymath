@@ -6,6 +6,7 @@
 //   node lessons/_kit/handoff/team/tests/exit_corrections_test.js [PORT] [shotsDir] [dataDir]   (a server on the repo root; 8841)
 //   dataDir = the folder build.py wrote for a few word files: checks only those lessons. shotsDir gets one picture of every page (.jpg) and the printed pages (.pdf).
 //   PART=2/4 does the second quarter of the lessons, so that 4 runs can share the work.
+require('./teacher_view.js');
 const PW = ['/opt/node22/lib/node_modules/playwright', '/opt/node-tools/node_modules/playwright', 'playwright'].find(p => { try { require.resolve(p); return true; } catch (e) { return false; } });
 const { chromium } = require(PW), fs = require('fs'), path = require('path'), { spawnSync } = require('child_process');
 const PORT = process.argv[2] || 8841, SHOTS = process.argv[3], ROOT = path.join(__dirname, '../../../../..'), SOME = process.argv[4], DIR = SOME || path.join(ROOT, 'lessons/exit-corrections'), [PN, PT] = (process.env.PART || '1/1').split('/').map(Number);

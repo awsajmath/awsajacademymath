@@ -15,6 +15,7 @@
 //  - every page: no console errors, nothing past the right edge of the screen, no sideways scroll
 // Screenshots -> lessons/_kit/handoff/team/qa/menus_a/ (site, plus the A+ player's Settings sheet and Lesson menu).
 'use strict';
+require('./teacher_view.js');
 const PW = ['/opt/node22/lib/node_modules/playwright', '/opt/node-tools/node_modules/playwright', 'playwright'].find(p => { try { require.resolve(p); return true; } catch (e) { return false; } });
 const { chromium } = require(PW);
 const path = require('path'), fs = require('fs');

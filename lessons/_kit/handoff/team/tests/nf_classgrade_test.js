@@ -5,6 +5,7 @@
 //   B: the clock, money and fraction facts in One at a time, Four boxes and One student: the words are as big as a number
 //      fact's, inside their card, beside or under the picture and never over it.
 //   node lessons/_kit/handoff/team/tests/nf_classgrade_test.js PORT [shots folder]
+require('./teacher_view.js');
 const PW = ['/opt/node22/lib/node_modules/playwright', '/opt/node-tools/node_modules/playwright', 'playwright'].find(p => { try { require.resolve(p); return true; } catch (e) { return false; } });
 const { chromium } = require(PW);
 const fs = require('fs'), path = require('path');

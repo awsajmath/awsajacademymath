@@ -1,5 +1,6 @@
 // Every fluency round asks for its time first, with no default (Tim, 25 Dec: "ask each time", choice A, 5 to 30 seconds or No timer).
 //   (server from the repo root on PORT)  node lessons/_kit/handoff/team/tests/nf_asktime_test.js [PORT]
+require('./teacher_view.js');
 const PW = ['/opt/node22/lib/node_modules/playwright', '/opt/node-tools/node_modules/playwright', 'playwright'].find(p => { try { require.resolve(p); return true; } catch (e) { return false; } });
 const { chromium } = require(PW), B = 'http://localhost:' + (process.argv[2] || 8123);
 let pass = 0, fail = 0; const ok = (c, m) => { if (c) pass++; else { fail++; console.log('FAIL', m); } };
