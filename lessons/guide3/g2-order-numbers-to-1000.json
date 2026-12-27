@@ -210,15 +210,6 @@
   },
   {
    "n": 24,
-   "say": "Both numbers are between 405 and 429.",
-   "ask": "Is your second number greater than your first?",
-   "look_for": {
-    "right": "405 , 412 , 420 , 429 · 405 , 409 , 427 , 429. Check: every number is greater than the one before it.",
-    "mistake": "Writes 2 numbers in the wrong order."
-   }
-  },
-  {
-   "n": 25,
    "say": "Compare the hundreds, then the tens, then the ones.",
    "ask": "What is the order, most first?",
    "look_for": {
@@ -227,21 +218,30 @@
    }
   },
   {
-   "n": 26,
-   "say": "99 has no hundreds, then compare the tens.",
-   "ask": "What is the order, smallest first?",
-   "look_for": {
-    "right": "99, 900, 909, 990. 99 has no hundreds; then compare the tens.",
-    "mistake": "Putting 99 last."
-   }
-  },
-  {
-   "n": 27,
+   "n": 25,
    "say": "Greater than 450 does not include 450.",
    "ask": "Which numbers are greater than 450?",
    "look_for": {
     "right": "504, 499 and 540",
     "mistake": "Circles 450: thinks equal to 450 counts as greater."
+   }
+  },
+  {
+   "n": 26,
+   "say": "Both numbers are between 405 and 429.",
+   "ask": "Is your second number greater than your first?",
+   "look_for": {
+    "right": "405 , 412 , 420 , 429 · 405 , 409 , 427 , 429. Check: every number is greater than the one before it.",
+    "mistake": "Writes 2 numbers in the wrong order."
+   }
+  },
+  {
+   "n": 27,
+   "say": "99 has no hundreds, then compare the tens.",
+   "ask": "What is the order, smallest first?",
+   "look_for": {
+    "right": "99, 900, 909, 990. 99 has no hundreds; then compare the tens.",
+    "mistake": "Putting 99 last."
    }
   }
  ]

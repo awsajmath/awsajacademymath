@@ -183,20 +183,20 @@
   },
   {
    "n": 21,
-   "say": "Share 2,000 m into 5 equal parts.",
-   "ask": "What is 2,000 ÷ 5?",
-   "look_for": {
-    "right": "400 m",
-    "mistake": "Writes 40 m: shares 200, not 2,000."
-   }
-  },
-  {
-   "n": 22,
    "say": "1 km is 1,000 m, then add the 600 m.",
    "ask": "What is 1,000 + 600?",
    "look_for": {
     "right": "1,600 m",
     "mistake": "Writes 1,000,600: puts the numbers side by side."
+   }
+  },
+  {
+   "n": 22,
+   "say": "Share 2,000 m into 5 equal parts.",
+   "ask": "What is 2,000 ÷ 5?",
+   "look_for": {
+    "right": "400 m",
+    "mistake": "Writes 40 m: shares 200, not 2,000."
    }
   },
   {

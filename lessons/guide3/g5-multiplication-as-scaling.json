@@ -210,6 +210,15 @@
   },
   {
    "n": 24,
+   "say": "Now try this one on your own.",
+   "ask": "Is 9/4 more or less than 1?",
+   "look_for": {
+    "right": "> ( 9/4 is greater than 1)",
+    "mistake": "Thinks a fraction always makes less."
+   }
+  },
+  {
+   "n": 25,
    "say": "Both products start with 4/5, so compare the other fractions.",
    "ask": "Which product is greater?",
    "look_for": {
@@ -218,7 +227,7 @@
    }
   },
   {
-   "n": 25,
+   "n": 26,
    "say": "Compare 2/3 with 1 before you find the height.",
    "ask": "Is Omar's plant taller or shorter?",
    "look_for": {
@@ -227,21 +236,12 @@
    }
   },
   {
-   "n": 26,
+   "n": 27,
    "say": "Let's try Khalid's idea with a fraction.",
    "ask": "Is Khalid right?",
    "look_for": {
     "right": "Khalid is wrong. For example 8 × 1/2 = 4, and 4 is less than 8.",
     "mistake": "Circles right: only thinks of whole numbers, like 2 × 8 = 16."
-   }
-  },
-  {
-   "n": 27,
-   "say": "Now try this one on your own.",
-   "ask": "Is 9/4 more or less than 1?",
-   "look_for": {
-    "right": "> ( 9/4 is greater than 1)",
-    "mistake": "Thinks a fraction always makes less."
    }
   }
  ]

@@ -183,33 +183,6 @@
   },
   {
    "n": 21,
-   "say": "Rami has more, so add.",
-   "ask": "What is 9 + 8?",
-   "look_for": {
-    "right": "9 + 8 = 17 stamps",
-    "mistake": "Writes 1, taking away."
-   }
-  },
-  {
-   "n": 22,
-   "say": "The extra piece of the long bar is the difference.",
-   "ask": "What is 16 − 9?",
-   "look_for": {
-    "right": "16 − 9 = 7 fewer oranges",
-    "mistake": "Writes 25, adding."
-   }
-  },
-  {
-   "n": 23,
-   "say": "The word more does not always mean add.",
-   "ask": "Who has more, Lina or Zain?",
-   "look_for": {
-    "right": "False · 11 − 4 = 7",
-    "mistake": "Adds because the story says more."
-   }
-  },
-  {
-   "n": 24,
    "say": "There is more than one right answer here.",
    "ask": "Who has more?",
    "look_for": {
@@ -218,12 +191,39 @@
    }
   },
   {
-   "n": 25,
+   "n": 22,
    "say": "Omar has more, so add.",
    "ask": "What is 8 + 4?",
    "look_for": {
     "right": "8 + 4 = 12 beads",
     "mistake": "Writes 4, taking away."
+   }
+  },
+  {
+   "n": 23,
+   "say": "Rami has more, so add.",
+   "ask": "What is 9 + 8?",
+   "look_for": {
+    "right": "9 + 8 = 17 stamps",
+    "mistake": "Writes 1, taking away."
+   }
+  },
+  {
+   "n": 24,
+   "say": "The extra piece of the long bar is the difference.",
+   "ask": "What is 16 − 9?",
+   "look_for": {
+    "right": "16 − 9 = 7 fewer oranges",
+    "mistake": "Writes 25, adding."
+   }
+  },
+  {
+   "n": 25,
+   "say": "The word more does not always mean add.",
+   "ask": "Who has more, Lina or Zain?",
+   "look_for": {
+    "right": "False · 11 − 4 = 7",
+    "mistake": "Adds because the story says more."
    }
   }
  ]

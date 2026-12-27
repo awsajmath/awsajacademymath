@@ -210,15 +210,6 @@
   },
   {
    "n": 24,
-   "say": "Find the perimeter of A and B.",
-   "ask": "What is 2 × (8 + 2)?",
-   "look_for": {
-    "right": "A: 20 cm, B: 20 cm; the perimeters are the same.",
-    "mistake": "Says they differ because the sides are different."
-   }
-  },
-  {
-   "n": 25,
    "say": "Take away the 2 lengths, then halve.",
    "ask": "What is 30 − 22?",
    "look_for": {
@@ -227,7 +218,7 @@
    }
   },
   {
-   "n": 26,
+   "n": 25,
    "say": "Let's find the calculation that adds all 4 sides.",
    "ask": "Which calculation is the perimeter?",
    "look_for": {
@@ -236,12 +227,21 @@
    }
   },
   {
-   "n": 27,
+   "n": 26,
    "say": "Khalid says 1 side is not enough to find the perimeter.",
    "ask": "Is Khalid right?",
    "look_for": {
     "right": "False: all 4 sides are 7 m, so the perimeter is 28 m.",
     "mistake": "Says true: does not see the shape is a square."
+   }
+  },
+  {
+   "n": 27,
+   "say": "Find the perimeter of A and B.",
+   "ask": "What is 2 × (8 + 2)?",
+   "look_for": {
+    "right": "A: 20 cm, B: 20 cm; the perimeters are the same.",
+    "mistake": "Says they differ because the sides are different."
    }
   },
   {

@@ -174,15 +174,6 @@
   },
   {
    "n": 20,
-   "say": "Add each pair and check if it makes 1,000 mL.",
-   "ask": "Which pairs make 1 L?",
-   "look_for": {
-    "right": "b) and d)",
-    "mistake": "Circles c): thinks 350 + 550 makes 1,000."
-   }
-  },
-  {
-   "n": 21,
    "say": "Half of 1,000 mL is 500 mL.",
    "ask": "How many mL is half a liter?",
    "look_for": {
@@ -191,12 +182,21 @@
    }
   },
   {
-   "n": 22,
+   "n": 21,
    "say": "Add 500 mL two times.",
    "ask": "What is 2 × 500 mL?",
    "look_for": {
     "right": "1,000",
     "mistake": "Writes 502: adds 2 + 500, not 2 groups of 500."
+   }
+  },
+  {
+   "n": 22,
+   "say": "Add each pair and check if it makes 1,000 mL.",
+   "ask": "Which pairs make 1 L?",
+   "look_for": {
+    "right": "b) and d)",
+    "mistake": "Circles c): thinks 350 + 550 makes 1,000."
    }
   },
   {
@@ -219,20 +219,20 @@
   },
   {
    "n": 25,
-   "say": "Split 1,000 mL into 4 equal parts.",
-   "ask": "Is 1 fourth of a liter the same as 250 mL?",
-   "look_for": {
-    "right": "True; 250",
-    "mistake": "Circles False: splits 100, not 1,000, into 4 and gets 25."
-   }
-  },
-  {
-   "n": 26,
    "say": "1 L is 1,000 mL.",
    "ask": "Is Sara right?",
    "look_for": {
     "right": "False; 1,000",
     "mistake": "Circles True: thinks 200 mL makes 1 L."
+   }
+  },
+  {
+   "n": 26,
+   "say": "Split 1,000 mL into 4 equal parts.",
+   "ask": "Is 1 fourth of a liter the same as 250 mL?",
+   "look_for": {
+    "right": "True; 250",
+    "mistake": "Circles False: splits 100, not 1,000, into 4 and gets 25."
    }
   },
   {

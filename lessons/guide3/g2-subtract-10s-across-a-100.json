@@ -174,15 +174,6 @@
   },
   {
    "n": 20,
-   "say": "Let's check which digit Yousef changed.",
-   "ask": "Is Yousef right?",
-   "look_for": {
-    "right": "No. Yousef took away 7 ones. 648 − 70 = 578",
-    "mistake": "Circles Yes: takes away 7 ones like Yousef, not 7 tens."
-   }
-  },
-  {
-   "n": 21,
    "say": "Jump back to 300 first, then take the rest.",
    "ask": "What is 340 − 60?",
    "look_for": {
@@ -191,7 +182,7 @@
    }
   },
   {
-   "n": 22,
+   "n": 21,
    "say": "Jump back to the hundred first, then take away the rest.",
    "ask": "What is 210 − 30?",
    "look_for": {
@@ -200,7 +191,25 @@
    }
   },
   {
+   "n": 22,
+   "say": "Work out 260 − 90, then look at each digit.",
+   "ask": "Which digits changed?",
+   "look_for": {
+    "right": "170 · the tens and the hundreds",
+    "mistake": "Circles only the tens: misses that 2 hundreds became 1."
+   }
+  },
+  {
    "n": 23,
+   "say": "Let's check which digit Yousef changed.",
+   "ask": "Is Yousef right?",
+   "look_for": {
+    "right": "No. Yousef took away 7 ones. 648 − 70 = 578",
+    "mistake": "Circles Yes: takes away 7 ones like Yousef, not 7 tens."
+   }
+  },
+  {
+   "n": 24,
    "say": "Count back 20 from 403 in 10s.",
    "ask": "Is 403 − 20 = 383 true?",
    "look_for": {
@@ -209,7 +218,7 @@
    }
   },
   {
-   "n": 24,
+   "n": 25,
    "say": "Work back: add 60 to 462.",
    "ask": "What is the missing digit?",
    "look_for": {
@@ -218,21 +227,12 @@
    }
   },
   {
-   "n": 25,
+   "n": 26,
    "say": "The 2 jumps make 80.",
    "ask": "Which jump goes to 200?",
    "look_for": {
     "right": "250 − 50 − 30 = 170 · 250 − 40 − 40 = 170 · 250 − 60 − 20 = 170. Turned around, like 30 then 50, is right too.",
     "mistake": "Makes jumps that add to 170."
-   }
-  },
-  {
-   "n": 26,
-   "say": "Work out 260 − 90, then look at each digit.",
-   "ask": "Which digits changed?",
-   "look_for": {
-    "right": "170 · the tens and the hundreds",
-    "mistake": "Circles only the tens: misses that 2 hundreds became 1."
    }
   }
  ]

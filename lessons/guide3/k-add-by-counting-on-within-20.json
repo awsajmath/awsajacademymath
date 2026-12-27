@@ -210,24 +210,6 @@
   },
   {
    "n": 24,
-   "say": "Pick how many jumps. Count on from 5.",
-   "ask": "How many jumps will you make?",
-   "look_for": {
-    "right": "5 + 2 = 7 · 5 + 3 = 8 · 5 + 5 = 10. Landing on 6 or 9 also works.",
-    "mistake": "Counts 5 as the first jump."
-   }
-  },
-  {
-   "n": 25,
-   "say": "Let's find the missing number.",
-   "ask": "What number is missing?",
-   "look_for": {
-    "right": "3",
-    "mistake": "Writes 8: copies the total."
-   }
-  },
-  {
-   "n": 26,
    "say": "First 2 birds, then 6 more come.",
    "ask": "Which number is greater?",
    "look_for": {
@@ -236,7 +218,7 @@
    }
   },
   {
-   "n": 27,
+   "n": 25,
    "say": "Ali and Maryam count on.",
    "ask": "Who is correct?",
    "look_for": {
@@ -245,12 +227,30 @@
    }
   },
   {
-   "n": 28,
+   "n": 26,
    "say": "Yousef and Lulwa start at different numbers.",
    "ask": "Who makes fewer jumps?",
    "look_for": {
     "right": "10. Lulwa (2 jumps, not 8).",
     "mistake": "Thinks the answers are different."
+   }
+  },
+  {
+   "n": 27,
+   "say": "Pick how many jumps. Count on from 5.",
+   "ask": "How many jumps will you make?",
+   "look_for": {
+    "right": "5 + 2 = 7 · 5 + 3 = 8 · 5 + 5 = 10. Landing on 6 or 9 also works.",
+    "mistake": "Counts 5 as the first jump."
+   }
+  },
+  {
+   "n": 28,
+   "say": "Let's find the missing number.",
+   "ask": "What number is missing?",
+   "look_for": {
+    "right": "3",
+    "mistake": "Writes 8: copies the total."
    }
   }
  ]

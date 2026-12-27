@@ -183,20 +183,20 @@
   },
   {
    "n": 21,
-   "say": "Make it out of 100 first.",
-   "ask": "Is Nouf right that 1/4 = 0.4?",
-   "look_for": {
-    "right": "No. 1/4 = 25/100 = 0.25. 0.4 is 4 tenths, which is 2/5.",
-    "mistake": "Agrees with Nouf: writes 0.4."
-   }
-  },
-  {
-   "n": 22,
    "say": "Change both to percentages, then compare.",
    "ask": "Which is larger, 3/10 or 25%?",
    "look_for": {
     "right": "3/10 = 30%. 3/10 is larger, because 30% is more than 25%.",
     "mistake": "Picks 25% because 25 is bigger than 3 or 10."
+   }
+  },
+  {
+   "n": 22,
+   "say": "Make it out of 100 first.",
+   "ask": "Is Nouf right that 1/4 = 0.4?",
+   "look_for": {
+    "right": "No. 1/4 = 25/100 = 0.25. 0.4 is 4 tenths, which is 2/5.",
+    "mistake": "Agrees with Nouf: writes 0.4."
    }
   },
   {

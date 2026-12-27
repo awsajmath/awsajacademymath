@@ -183,20 +183,20 @@
   },
   {
    "n": 21,
-   "say": "Work back from the 41 birds at the end.",
-   "ask": "How many birds were there at first?",
-   "look_for": {
-    "right": "41 + 20 = 61 · 61 − 16 = 45 birds at first",
-    "mistake": "Writes 37: adds 16 and takes away 20, not working back."
-   }
-  },
-  {
-   "n": 22,
    "say": "First find how many beads Amy has.",
    "ask": "How many beads do they have altogether?",
    "look_for": {
     "right": "+, + · 34 + 15 = 49 · 34 + 49 = 83",
     "mistake": "Answering 49: only Amy's beads."
+   }
+  },
+  {
+   "n": 22,
+   "say": "Work back from the 41 birds at the end.",
+   "ask": "How many birds were there at first?",
+   "look_for": {
+    "right": "41 + 20 = 61 · 61 − 16 = 45 birds at first",
+    "mistake": "Writes 37: adds 16 and takes away 20, not working back."
    }
   },
   {

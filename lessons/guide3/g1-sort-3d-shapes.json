@@ -183,24 +183,6 @@
   },
   {
    "n": 21,
-   "say": "Check every shape.",
-   "ask": "Does a cube roll?",
-   "look_for": {
-    "right": "No. The cube does not roll.",
-    "mistake": "Says Yes without checking the cube."
-   }
-  },
-  {
-   "n": 22,
-   "say": "Count both shapes.",
-   "ask": "How many faces does a cube have?",
-   "look_for": {
-    "right": "They both have 6 faces and 8 vertices (and 12 edges).",
-    "mistake": "Says the rectangular prism has more faces."
-   }
-  },
-  {
-   "n": 23,
    "say": "A curved surface helps it roll.",
    "ask": "Which one has a curved surface?",
    "look_for": {
@@ -209,12 +191,30 @@
    }
   },
   {
-   "n": 24,
+   "n": 22,
    "say": "Find the rule for this group.",
    "ask": "Does a cylinder have a curved surface?",
    "look_for": {
     "right": "C, the cylinder",
     "mistake": "Tick marks A, the prism: it is long like the cylinder."
+   }
+  },
+  {
+   "n": 23,
+   "say": "Check every shape.",
+   "ask": "Does a cube roll?",
+   "look_for": {
+    "right": "No. The cube does not roll.",
+    "mistake": "Says Yes without checking the cube."
+   }
+  },
+  {
+   "n": 24,
+   "say": "Count both shapes.",
+   "ask": "How many faces does a cube have?",
+   "look_for": {
+    "right": "They both have 6 faces and 8 vertices (and 12 edges).",
+    "mistake": "Says the rectangular prism has more faces."
    }
   },
   {

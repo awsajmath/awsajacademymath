@@ -201,24 +201,6 @@
   },
   {
    "n": 23,
-   "say": "I count the 100-counters.",
-   "ask": "How many hundreds make 1 thousand?",
-   "look_for": {
-    "right": "10 hundreds = 1 thousand",
-    "mistake": "Writes 10 hundreds = 10 thousand: copies the 10."
-   }
-  },
-  {
-   "n": 24,
-   "say": "Dhiyab has 9 stickers of 1,000 points.",
-   "ask": "How many stickers does Amir have?",
-   "look_for": {
-    "right": "9,000 points · 5,000 points",
-    "mistake": "Writes 4,000 for Amir: uses the 4 fewer as his stickers."
-   }
-  },
-  {
-   "n": 25,
    "say": "Let's check each picture for 3,000.",
    "ask": "How much is 3 hundreds?",
    "look_for": {
@@ -227,12 +209,30 @@
    }
   },
   {
-   "n": 26,
+   "n": 24,
+   "say": "I count the 100-counters.",
+   "ask": "How many hundreds make 1 thousand?",
+   "look_for": {
+    "right": "10 hundreds = 1 thousand",
+    "mistake": "Writes 10 hundreds = 10 thousand: copies the 10."
+   }
+  },
+  {
+   "n": 25,
    "say": "Let's group the hundreds into tens.",
    "ask": "How many groups of 10 hundreds?",
    "look_for": {
     "right": "60 hundreds = 6 thousands",
     "mistake": "Writes 60 thousands: does not group the hundreds."
+   }
+  },
+  {
+   "n": 26,
+   "say": "Dhiyab has 9 stickers of 1,000 points.",
+   "ask": "How many stickers does Amir have?",
+   "look_for": {
+    "right": "9,000 points · 5,000 points",
+    "mistake": "Writes 4,000 for Amir: uses the 4 fewer as his stickers."
    }
   },
   {

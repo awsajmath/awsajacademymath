@@ -183,6 +183,24 @@
   },
   {
    "n": 21,
+   "say": "The missing number comes first, so count on from 44 to 50.",
+   "ask": "What goes with 44 to make 50?",
+   "look_for": {
+    "right": "6",
+    "mistake": "Writes 94, adding 44 and 50."
+   }
+  },
+  {
+   "n": 22,
+   "say": "The next ten is bigger than the number.",
+   "ask": "What is the next 10 after 27?",
+   "look_for": {
+    "right": "30 · 20 · 50 · 90",
+    "mistake": "Writes 20, the 10 before."
+   }
+  },
+  {
+   "n": 23,
    "say": "The answer is the bond for the ones digit.",
    "ask": "What goes with 7 to make 10?",
    "look_for": {
@@ -191,30 +209,12 @@
    }
   },
   {
-   "n": 22,
-   "say": "Check the ones digit of 56.",
-   "ask": "What goes with 6 to make 10?",
-   "look_for": {
-    "right": "No. The bond to 10 for 6 is 4. 56 + 4 = 60.",
-    "mistake": "Says Yes: counts the 56 mark as a jump and gets 5."
-   }
-  },
-  {
-   "n": 23,
+   "n": 24,
    "say": "The missing number comes first, so find the bond for 3.",
    "ask": "What goes with 3 to make 10?",
    "look_for": {
     "right": "7",
     "mistake": "Writes 3, copying the ones digit."
-   }
-  },
-  {
-   "n": 24,
-   "say": "The missing number comes first, so count on from 44 to 50.",
-   "ask": "What goes with 44 to make 50?",
-   "look_for": {
-    "right": "6",
-    "mistake": "Writes 94, adding 44 and 50."
    }
   },
   {
@@ -237,11 +237,11 @@
   },
   {
    "n": 27,
-   "say": "The next ten is bigger than the number.",
-   "ask": "What is the next 10 after 27?",
+   "say": "Check the ones digit of 56.",
+   "ask": "What goes with 6 to make 10?",
    "look_for": {
-    "right": "30 · 20 · 50 · 90",
-    "mistake": "Writes 20, the 10 before."
+    "right": "No. The bond to 10 for 6 is 4. 56 + 4 = 60.",
+    "mistake": "Says Yes: counts the 56 mark as a jump and gets 5."
    }
   },
   {

@@ -210,20 +210,20 @@
   },
   {
    "n": 24,
-   "say": "Same top number: a smaller bottom number means a bigger fraction.",
-   "ask": "What could the missing denominator be?",
-   "look_for": {
-    "right": "6, 7, 8 or 9 (4/9, 4/8, 4/7, 4/6)",
-    "mistake": "Writes 11: makes the fraction too small."
-   }
-  },
-  {
-   "n": 25,
    "say": "Change all the fractions to twenty-fourths.",
    "ask": "What is the order from greatest?",
    "look_for": {
     "right": "10/12, 2/6, 1/4, 5/24",
     "mistake": "Puts 5/24 first: thinks the biggest bottom number is the greatest."
+   }
+  },
+  {
+   "n": 25,
+   "say": "Same top number: a smaller bottom number means a bigger fraction.",
+   "ask": "What could the missing denominator be?",
+   "look_for": {
+    "right": "6, 7, 8 or 9 (4/9, 4/8, 4/7, 4/6)",
+    "mistake": "Writes 11: makes the fraction too small."
    }
   }
  ]

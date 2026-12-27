@@ -459,6 +459,8 @@
     ctx.v.box.innerHTML = `<svg viewBox="0 0 ${W} ${H}" xmlns="${NS}" role="img" aria-label="Day bar">${g}</svg>`;
     size(ctx, W, H);
   }
+  // I to XII when the slide's clock has them (tk/slidecolors.js)
+  const hour = k => window.AwsajSlide && window.AwsajSlide.hour ? window.AwsajSlide.hour(k) : k;
   function drawDm(ctx, D) {
     if (D.bare) return drawBar(ctx, D);
     const r = D.day ? 176 : 196, cx = 280, cy = D.day ? 188 : D.out ? 262 : 206, W = 560, foot = D.day ? 194 : D.ft ? 92 : 8, H = 2 * cy - 8 + foot, C = D.sw || [];
@@ -474,7 +476,7 @@
     if (/h/.test(D.on)) g += hand(hA, r * 0.45, 17, 'ck-h', 'h', D.lit === 'h');
     if (/m/.test(D.on)) g += hand(mA, r * 0.66, 10, 'ck-m', 'm', D.lit === 'm');
     if (/s/.test(D.on)) g += `<g data-dh="s" transform="rotate(${(D.ss || 0) * 6} ${cx} ${cy})"><line x1="${cx}" y1="${cy + 26}" x2="${cx}" y2="${cy - r * 0.68}" stroke="#7b4fd1" stroke-width="5" stroke-linecap="round"/></g>`;
-    for (let k = 1; k <= 12; k++) { const p = at(k * 30, r * 0.79); if ((D.num || []).includes(k)) g += `<circle data-nm="${k}" cx="${p[0].toFixed(1)}" cy="${p[1].toFixed(1)}" r="27" fill="#ffe58a" stroke="#d4a514" stroke-width="3"/>`; g += `<text class="ck-num" x="${p[0].toFixed(1)}" y="${(p[1] + 1).toFixed(1)}" font-size="36" text-anchor="middle" dominant-baseline="middle">${k}</text>`; }
+    for (let k = 1; k <= 12; k++) { const p = at(k * 30, r * 0.79); if ((D.num || []).includes(k)) g += `<circle data-nm="${k}" cx="${p[0].toFixed(1)}" cy="${p[1].toFixed(1)}" r="27" fill="#ffe58a" stroke="#d4a514" stroke-width="3"/>`; g += `<text class="ck-num" x="${p[0].toFixed(1)}" y="${(p[1] + 1).toFixed(1)}" font-size="${isNaN(hour(k)) ? 29 : 36}" text-anchor="middle" dominant-baseline="middle">${hour(k)}</text>`; }
     g += `<circle class="ck-pin" cx="${cx}" cy="${cy}" r="11"/>`;
     // the 5s, counted round the rim: on from 12 (past), or back from 12 (to)
     if (D.five) { const [a, b] = D.five, back = b < a, c = back ? 'g' : 'o', n = Math.abs(b - a) / 5; for (let k = 1; k <= n; k++) { const p = at((back ? 60 - k * 5 : k * 5) * 6, r + 30);
@@ -663,7 +665,7 @@
       // the numbers are drawn after the hands (on top) and the minute hand stops inside their ring, so no number is ever covered
       for (let k = 1; k <= 12; k++) {
         const a = k * Math.PI / 6, nx = cx + Math.sin(a) * r * 0.8, ny = cy - Math.cos(a) * r * 0.8;
-        g += `<g data-num="${k}" data-c="${i}"><circle class="ck-numhit" cx="${nx}" cy="${ny}" r="${r * 0.13}"/><text class="ck-num" x="${nx}" y="${ny + 1}" font-size="${r * 0.17}" text-anchor="middle" dominant-baseline="middle">${k}</text></g>`;
+        g += `<g data-num="${k}" data-c="${i}"><circle class="ck-numhit" cx="${nx}" cy="${ny}" r="${r * 0.13}"/><text class="ck-num" x="${nx}" y="${ny + 1}" font-size="${r * (isNaN(hour(k)) ? 0.14 : 0.17)}" text-anchor="middle" dominant-baseline="middle">${hour(k)}</text></g>`;
       }
       g += `<circle class="ck-pin" cx="${cx}" cy="${cy}" r="${r * 0.05}"/>`;
       if (!showH) g += W2.qbox(cx, cy, 230, 66, hk(i), false, '', 26).replace('>?<', '>Show the hands<');

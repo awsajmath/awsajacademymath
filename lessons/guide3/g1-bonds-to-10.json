@@ -183,24 +183,6 @@
   },
   {
    "n": 21,
-   "say": "Check both sides, because the = sign can be first.",
-   "ask": "Does 3 + 6 make 10?",
-   "look_for": {
-    "right": "True, False, True",
-    "mistake": "Says True for 3 + 6, guessing it is a bond."
-   }
-  },
-  {
-   "n": 22,
-   "say": "Pick how many Sara eats. Find how many are left.",
-   "ask": "What goes with 4 to make 10?",
-   "look_for": {
-    "right": "Eats 4. Left: 6 · Eats 1. Left: 9 · Eats 8. Left: 2. The 2 numbers always make 10.",
-    "mistake": "Writes 10 left after Sara eats some."
-   }
-  },
-  {
-   "n": 23,
    "say": "Use the bond to 10 to help.",
    "ask": "What is the answer to each one?",
    "look_for": {
@@ -209,7 +191,7 @@
    }
   },
   {
-   "n": 24,
+   "n": 22,
    "say": "Use the bond to 10 to help.",
    "ask": "What is the answer to each one?",
    "look_for": {
@@ -218,12 +200,30 @@
    }
   },
   {
-   "n": 25,
+   "n": 23,
+   "say": "Check both sides, because the = sign can be first.",
+   "ask": "Does 3 + 6 make 10?",
+   "look_for": {
+    "right": "True, False, True",
+    "mistake": "Says True for 3 + 6, guessing it is a bond."
+   }
+  },
+  {
+   "n": 24,
    "say": "Check every card, because more than one is right.",
    "ask": "Does 1 + 9 make 10?",
    "look_for": {
     "right": "3 + 7, 8 + 2 and 1 + 9",
     "mistake": "Circles only one card and stops."
+   }
+  },
+  {
+   "n": 25,
+   "say": "Pick how many Sara eats. Find how many are left.",
+   "ask": "What goes with 4 to make 10?",
+   "look_for": {
+    "right": "Eats 4. Left: 6 · Eats 1. Left: 9 · Eats 8. Left: 2. The 2 numbers always make 10.",
+    "mistake": "Writes 10 left after Sara eats some."
    }
   }
  ]

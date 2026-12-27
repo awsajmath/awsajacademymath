@@ -210,6 +210,15 @@
   },
   {
    "n": 24,
+   "say": "The question mark is on the whole, so add.",
+   "ask": "What is 10 + 6?",
+   "look_for": {
+    "right": "16 − 6 = 10 · ? = 16",
+    "mistake": "Writes 4, taking away."
+   }
+  },
+  {
+   "n": 25,
    "say": "Rami added the 2 numbers, so let's check.",
    "ask": "Can a part be more than the whole?",
    "look_for": {
@@ -218,21 +227,12 @@
    }
   },
   {
-   "n": 25,
+   "n": 26,
    "say": "There is more than one right answer here.",
    "ask": "How many could go away?",
    "look_for": {
     "right": "Parts that make 14, like 14 − 5 = 9",
     "mistake": "Writes 2 parts that do not make 14."
-   }
-  },
-  {
-   "n": 26,
-   "say": "The question mark is on the whole, so add.",
-   "ask": "What is 10 + 6?",
-   "look_for": {
-    "right": "16 − 6 = 10 · ? = 16",
-    "mistake": "Writes 4, taking away."
    }
   }
  ]

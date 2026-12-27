@@ -201,6 +201,15 @@
   },
   {
    "n": 23,
+   "say": "Multiply 5 by 6, then add 1.",
+   "ask": "What is 5 1/6 as an improper fraction?",
+   "look_for": {
+    "right": "5 × 6 = 30, 30 + 1 = 31, so 31/6. The denominator stays 6.",
+    "mistake": "Writes 30/6: forgets to add the 1."
+   }
+  },
+  {
+   "n": 24,
    "say": "Look for what changes each time.",
    "ask": "What are the missing fractions?",
    "look_for": {
@@ -209,7 +218,7 @@
    }
   },
   {
-   "n": 24,
+   "n": 25,
    "say": "Count the full pizzas in 5s, then add the slices left.",
    "ask": "How many fifths are there?",
    "look_for": {
@@ -218,21 +227,12 @@
    }
   },
   {
-   "n": 25,
+   "n": 26,
    "say": "3 wholes are 15 fifths.",
    "ask": "How many fifths are in 3 wholes?",
    "look_for": {
     "right": "1, 2 and 3. With 4, the 2 sides are equal.",
     "mistake": "Writes 4, but then the 2 sides are equal."
-   }
-  },
-  {
-   "n": 26,
-   "say": "Multiply 5 by 6, then add 1.",
-   "ask": "What is 5 1/6 as an improper fraction?",
-   "look_for": {
-    "right": "5 × 6 = 30, 30 + 1 = 31, so 31/6. The denominator stays 6.",
-    "mistake": "Writes 30/6: forgets to add the 1."
    }
   }
  ]

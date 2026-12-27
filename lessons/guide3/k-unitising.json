@@ -165,15 +165,6 @@
   },
   {
    "n": 19,
-   "say": "Dana says the total is 6.",
-   "ask": "Is Dana right?",
-   "look_for": {
-    "right": "False. The total value is 12.",
-    "mistake": "Circles True: counts the counters, not the value."
-   }
-  },
-  {
-   "n": 20,
    "say": "Now try this one on your own.",
    "ask": "How many dots are on the counter?",
    "look_for": {
@@ -182,12 +173,21 @@
    }
   },
   {
-   "n": 21,
+   "n": 20,
    "say": "Now try this one on your own.",
    "ask": "How much is each counter worth?",
    "look_for": {
     "right": "3",
     "mistake": "Counts one counter 2 times."
+   }
+  },
+  {
+   "n": 21,
+   "say": "Dana says the total is 6.",
+   "ask": "Is Dana right?",
+   "look_for": {
+    "right": "False. The total value is 12.",
+    "mistake": "Circles True: counts the counters, not the value."
    }
   },
   {
@@ -210,6 +210,15 @@
   },
   {
    "n": 24,
+   "say": "Let's match a counter to a coin.",
+   "ask": "Which coin is the same as the counter?",
+   "look_for": {
+    "right": "the 1 dh coin",
+    "mistake": "Circles the 10 dh coin: picks the biggest."
+   }
+  },
+  {
+   "n": 25,
    "say": "Count in 2s, or count in 5s.",
    "ask": "Count in 5s. When do you get to 10?",
    "look_for": {
@@ -218,21 +227,12 @@
    }
   },
   {
-   "n": 25,
+   "n": 26,
    "say": "Let's find a total of 10.",
    "ask": "Which set has a total value of 10?",
    "look_for": {
     "right": "A (5, 10). B is 6.",
     "mistake": "Circles B (more counters)."
-   }
-  },
-  {
-   "n": 26,
-   "say": "Let's match a counter to a coin.",
-   "ask": "Which coin is the same as the counter?",
-   "look_for": {
-    "right": "the 1 dh coin",
-    "mistake": "Circles the 10 dh coin: picks the biggest."
    }
   }
  ]

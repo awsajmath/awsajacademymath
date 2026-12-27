@@ -183,24 +183,6 @@
   },
   {
    "n": 21,
-   "say": "Multiply by 3 first, then multiply that answer by 5.",
-   "ask": "What is 132 × 3, and then × 5?",
-   "look_for": {
-    "right": "132 × 3 = 396, 396 × 5 = 1,980",
-    "mistake": "Writes 1,056: finds 132 × 3 and 132 × 5, then adds them."
-   }
-  },
-  {
-   "n": 22,
-   "say": "Find each group's total first, then add the 2 totals.",
-   "ask": "How much do they raise altogether?",
-   "look_for": {
-    "right": "14 × 65 = 910. 6 × 70 = 420. 910 + 420 = QR 1,330.",
-    "mistake": "Writes QR 910: forgets to add the QR 420 from the 6 children."
-   }
-  },
-  {
-   "n": 23,
    "say": "Mark your own work with a colored pen.",
    "ask": "What is 41 × 99?",
    "look_for": {
@@ -209,12 +191,30 @@
    }
   },
   {
-   "n": 24,
+   "n": 22,
    "say": "5 days of 134 dinners means ×.",
    "ask": "How many dinners in 5 days?",
    "look_for": {
     "right": "670 dinners",
     "mistake": "Writes 139: adds 134 + 5 instead of multiplying."
+   }
+  },
+  {
+   "n": 23,
+   "say": "Multiply by 3 first, then multiply that answer by 5.",
+   "ask": "What is 132 × 3, and then × 5?",
+   "look_for": {
+    "right": "132 × 3 = 396, 396 × 5 = 1,980",
+    "mistake": "Writes 1,056: finds 132 × 3 and 132 × 5, then adds them."
+   }
+  },
+  {
+   "n": 24,
+   "say": "Find each group's total first, then add the 2 totals.",
+   "ask": "How much do they raise altogether?",
+   "look_for": {
+    "right": "14 × 65 = 910. 6 × 70 = 420. 910 + 420 = QR 1,330.",
+    "mistake": "Writes QR 910: forgets to add the QR 420 from the 6 children."
    }
   },
   {

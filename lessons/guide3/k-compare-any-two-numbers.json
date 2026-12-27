@@ -201,6 +201,15 @@
   },
   {
    "n": 23,
+   "say": "Let's write 2 signs.",
+   "ask": "Which sign: <, > or =?",
+   "look_for": {
+    "right": "61 > 59",
+    "mistake": "Writes 100 < 99: thinks 9s are big."
+   }
+  },
+  {
+   "n": 24,
    "say": "Let's choose the true sentence.",
    "ask": "Which is true?",
    "look_for": {
@@ -209,7 +218,7 @@
    }
   },
   {
-   "n": 24,
+   "n": 25,
    "say": "Let's circle the numbers greater than 45.",
    "ask": "Which numbers are greater than 45?",
    "look_for": {
@@ -218,7 +227,7 @@
    }
   },
   {
-   "n": 25,
+   "n": 26,
    "say": "Let's make a number with the cards 2 and 6.",
    "ask": "What goes in the box?",
    "look_for": {
@@ -227,21 +236,12 @@
    }
   },
   {
-   "n": 26,
+   "n": 27,
    "say": "Let's find a number between 48 and 61.",
    "ask": "What goes in the box?",
    "look_for": {
     "right": "Any number from 49 to 60",
     "mistake": "Writes 61: forgets it must be less than 61."
-   }
-  },
-  {
-   "n": 27,
-   "say": "Let's write 2 signs.",
-   "ask": "Which sign: <, > or =?",
-   "look_for": {
-    "right": "61 > 59",
-    "mistake": "Writes 100 < 99: thinks 9s are big."
    }
   }
  ]

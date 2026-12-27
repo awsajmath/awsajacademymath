@@ -147,24 +147,6 @@
   },
   {
    "n": 17,
-   "say": "An array is equal groups.",
-   "ask": "How many eggs in the box?",
-   "look_for": {
-    "right": "3 × 6 = 18 eggs",
-    "mistake": "Writes 9: adds rows and eggs."
-   }
-  },
-  {
-   "n": 18,
-   "say": "Omar has 4 equal bars. Ali has 1.",
-   "ask": "If Ali has 5, how many does Omar have?",
-   "look_for": {
-    "right": "Ali 5, Omar 20 · Ali 7, Omar 28 · Ali 2, Omar 8. Ali can have 1 to 7 marbles.",
-    "mistake": "Adds 4 more marbles, not 4 times as many."
-   }
-  },
-  {
-   "n": 19,
    "say": "We know the total and each piece.",
    "ask": "How many 5 cm pieces fit in 30 cm?",
    "look_for": {
@@ -173,7 +155,16 @@
    }
   },
   {
-   "n": 20,
+   "n": 18,
+   "say": "An array is equal groups.",
+   "ask": "How many eggs in the box?",
+   "look_for": {
+    "right": "3 × 6 = 18 eggs",
+    "mistake": "Writes 9: adds rows and eggs."
+   }
+  },
+  {
+   "n": 19,
    "say": "Share the ribbon into 5 equal pieces.",
    "ask": "How long is each piece?",
    "look_for": {
@@ -182,7 +173,7 @@
    }
   },
   {
-   "n": 21,
+   "n": 20,
    "say": "Each pack costs QR 3.",
    "ask": "How much for 5 packs?",
    "look_for": {
@@ -191,12 +182,21 @@
    }
   },
   {
-   "n": 22,
+   "n": 21,
    "say": "We know the total and each table.",
    "ask": "How many tables of 4 make 28?",
    "look_for": {
     "right": "28 ÷ 4 = 7 tables",
     "mistake": "Writes 24 tables: subtracts 4."
+   }
+  },
+  {
+   "n": 22,
+   "say": "Omar has 4 equal bars. Ali has 1.",
+   "ask": "If Ali has 5, how many does Omar have?",
+   "look_for": {
+    "right": "Ali 5, Omar 20 · Ali 7, Omar 28 · Ali 2, Omar 8. Ali can have 1 to 7 marbles.",
+    "mistake": "Adds 4 more marbles, not 4 times as many."
    }
   }
  ]

@@ -210,20 +210,20 @@
   },
   {
    "n": 24,
-   "say": "Split 75 into two parts that are multiples of 3.",
-   "ask": "What is 75 ÷ 3?",
-   "look_for": {
-    "right": "60 and 15 (both multiples of 3); 20 + 5 = 25",
-    "mistake": "Keeps 70 and 5: they are not multiples of 3."
-   }
-  },
-  {
-   "n": 25,
    "say": "Read each reason and think about dividing by 3.",
    "ask": "Why split 87 into 60 and 27?",
    "look_for": {
     "right": "a) both are multiples of 3",
     "mistake": "Circles b): but 27 is odd, and even does not help with ÷ 3."
+   }
+  },
+  {
+   "n": 25,
+   "say": "Split 75 into two parts that are multiples of 3.",
+   "ask": "What is 75 ÷ 3?",
+   "look_for": {
+    "right": "60 and 15 (both multiples of 3); 20 + 5 = 25",
+    "mistake": "Keeps 70 and 5: they are not multiples of 3."
    }
   },
   {

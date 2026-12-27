@@ -165,6 +165,15 @@
   },
   {
    "n": 19,
+   "say": "Count in 10s.",
+   "ask": "What is 10, 20, 30?",
+   "look_for": {
+    "right": "30",
+    "mistake": "Writes 3, counting the 10s."
+   }
+  },
+  {
+   "n": 20,
    "say": "Each coin is 10 dirhams, so count in 10s.",
    "ask": "How many dirhams are 6 coins of 10 dh?",
    "look_for": {
@@ -173,21 +182,12 @@
    }
   },
   {
-   "n": 20,
+   "n": 21,
    "say": "2 plates means 2 numbers to add.",
    "ask": "How many are on each plate?",
    "look_for": {
     "right": "6 + 6 = 12",
     "mistake": "Writes 6 + 2 = 8, adding the plates."
-   }
-  },
-  {
-   "n": 21,
-   "say": "Count in 10s.",
-   "ask": "What is 10, 20, 30?",
-   "look_for": {
-    "right": "30",
-    "mistake": "Writes 3, counting the 10s."
    }
   },
   {

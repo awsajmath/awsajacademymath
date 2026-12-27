@@ -192,6 +192,15 @@
   },
   {
    "n": 22,
+   "say": "Divide one place at a time, from the thousands.",
+   "ask": "What is 9,306 ÷ 3?",
+   "look_for": {
+    "right": "0 in the tens. 9,306 ÷ 3 = 3,102",
+    "mistake": "Writes 312: leaves out the 0."
+   }
+  },
+  {
+   "n": 23,
    "say": "There are no 7s in 4 thousands, so start with 49 hundreds.",
    "ask": "What is 4,914 ÷ 7?",
    "look_for": {
@@ -200,7 +209,7 @@
    }
   },
   {
-   "n": 23,
+   "n": 24,
    "say": "Equal parts means divide.",
    "ask": "What is one part of 7,365?",
    "look_for": {
@@ -209,21 +218,12 @@
    }
   },
   {
-   "n": 24,
+   "n": 25,
    "say": "Multiply back to find the first number.",
    "ask": "What is 1,212 × 2?",
    "look_for": {
     "right": "2,424 ÷ 2 = 1,212 · 3,636 ÷ 3 = 1,212 · 4,848 ÷ 4 = 1,212. Also ÷ 5, ÷ 6, ÷ 7, ÷ 8 or ÷ 1.",
     "mistake": "Divides 1,212 instead of multiplying."
-   }
-  },
-  {
-   "n": 25,
-   "say": "Divide one place at a time, from the thousands.",
-   "ask": "What is 9,306 ÷ 3?",
-   "look_for": {
-    "right": "0 in the tens. 9,306 ÷ 3 = 3,102",
-    "mistake": "Writes 312: leaves out the 0."
    }
   }
  ]

@@ -200,10 +200,11 @@
   const KITS = {};
   const kitName = type => { const k = KIT_OF.find(x => x[0].test(type || '')); return k ? k[1] : ''; };
   const kit = (name, K) => { KITS[name] = K; };
+  let FIN = null; const finisher = F => { FIN = F; };      // newnums/finish.js: Show answer finishes the new picture
   // at: { slug, q, type, params, grade, kind ('slide' or 'cell'), blocks: [{ tag, cls, html }], ans, note, intro }
   function readKit(at) {
     const K = KITS[kitName(at.type)]; if (!K) return null;
-    const D = K.read(at); return D && D.lv != null ? Object.assign(D, { K, at }) : null;
+    const D = K.read(at); if (!D || D.lv == null) return null; Object.assign(D, { K, at }); return FIN && (FIN.leave(D) || !make(D, D.lv)) ? null : D;
   }
 
   // the levels this problem has: Easier and Harder show only when there is one
@@ -214,11 +215,19 @@
     const plain = t => String(t).replace(/<[^>]*>/g, '').replace(/,(?=\d{3})/g, '').replace(/^(?:QR|about) /, '').trim(), w = /^[A-Z][a-z]+(?: to)? (?:QR )?(\d[\d,.:\/]*(?: \d+\/\d+)?|[<>=])(?=(?: [a-zA-Z°]+)?[:.](?!\d)|$)/.exec(plain(p.talk && p.talk.no || ''));
     if (!w || p.answers.length !== 1) return false; const v = w[1].replace(/[.:]$/, ''), a = plain(p.answers[0]); return a === v || a.startsWith(v + ' ') && /^[a-z° ]+$/.test(a.slice(v.length + 1));
   }
+  // "1 cubes", "a fourths": one thing has no s, and the lesson's own words do not say it
+  const ONES = /(?<![\d.,/] ?|[×÷+−=] )\b1 (?:halves|thirds|fourths|quarters|fifths|sixths|sevenths|eighths|ninths|tenths|hundredths|hours|minutes|plates|apples|pencils|counters|cubes|cookies|tens|ones|hundreds|thousands|groups|rows|friends|jumps|children|rods|parts|boxes|dots|people|boys|girls)\b|\b(?:an?|one) (?:halves|thirds|fourths|quarters|fifths|sixths|sevenths|eighths|ninths|tenths|hundredths)\b/i;
+  const bare = h => String(h).replace(/<svg[\s\S]*?<\/svg>/g, ' ').replace(/<span class="jbox"[\s\S]*?<\/span><\/span>(?:<span class="jp[^>]*><\/span>)*<\/span>/g, ' _ ').replace(/<[^>]*>/g, ' ').replace(/\s+/g, ' ');
+  const oneMany = (D, p) => { const own = D.at.blocks.map(b => b.html); return ONES.test(p.blocks.map((h, i) => bare(h == null ? own[i] : h)).join(' ; ')) && !ONES.test(own.map(bare).join(' ; ')); };
+  const ONE1 = /(?<![\d.,/] ?)\b1 (part|counter|dot|cube|ten|one|hundred|group|row|jump|hour|minute|half|third|fourth|fifth|sixth|seventh|eighth|ninth|tenth|hundredth|thousandth)s\b/g;      // the Guide too: 1 part, not 1 parts
+  const tidy = o => typeof o === 'string' ? o.replace(ONE1, '1 $1') : Array.isArray(o) ? o.map(tidy) : o && Object.getPrototypeOf(o) === Object.prototype ? Object.fromEntries(Object.entries(o).map(([k, v]) => [k, tidy(v)])) : o;
   function make(D, lv, seen) {
     seen = seen || new Set(); let best = null;
-    for (let t = 0; t < 60; t++) {
+    for (let t = 0; t < 120; t++) {
       const p = D.K ? D.K.make(D, lv) : D.kind === 'plain' ? makePlain(D, lv) : makeLink(D, lv); if (!p) continue; if (D.K) { p.kit = true; p.lv = lv; p.harder0 = D.harder; }
       if (D.K ? mistakeIsRight(p) : p.rows.some(r => r.v && r.v.slice().sort((x, y) => x - y).join() === '2,2,4')) continue;      // 2 × 2 = 2 + 2: the common mistake would be the right answer
+      if (D.K && oneMany(D, p)) continue; if (D.K) { p.talk = tidy(p.talk); if (p.plain) p.plain = tidy(p.plain); }
+      if (D.K && FIN && !FIN.finish(D, p)) continue;
       if (!seen.has(p.key)) return p; best = best || p;
     }
     return best;
@@ -426,8 +435,8 @@
   }
   // one line for the lists of problems ("Find the answers: 6 × 9 = 54; ...")
   const plainText = p => p.kit ? p.plain : p.rows.map(eq).join('; ');
-  const CORE = { readKit, kit, kitName, KIT_OF, fmt, pick, uniq, boxHTML, eqs, levels, tokens, write, read, make, answers, dots, note, lines3, steps, talk, plainText, tableOf };
-  if (typeof module !== 'undefined' && module.exports) { module.exports = CORE; KIT_OF.forEach(k => { try { require('./newnums/' + k[1] + '.js')(CORE); } catch (e) { if (e.code !== 'MODULE_NOT_FOUND') throw e; } }); return; }
+  const CORE = { readKit, kit, finisher, kitName, KIT_OF, fmt, pick, uniq, boxHTML, eqs, levels, tokens, write, read, make, answers, dots, note, lines3, steps, talk, plainText, tableOf };
+  if (typeof module !== 'undefined' && module.exports) { module.exports = CORE; KIT_OF.concat([[0, 'finish']]).forEach(k => { try { require('./newnums/' + k[1] + '.js')(CORE); } catch (e) { if (e.code !== 'MODULE_NOT_FOUND') throw e; } }); return; }
   if (window.AwsajNewNums) return;
 
   /* ================================================================ page */
@@ -609,11 +618,12 @@
     });
     const a = ab.querySelector('.aval, .a'); if (a) put(X, () => a.innerHTML, v => { a.innerHTML = v; }, (/^\s*=/.test(a.textContent) ? '= ' : '') + (p.answerHTML || ans.join('; ')));
   }
-  // what Show answer fills in on a changed slide (magic.js, showpic.js): the kit's own marks, or none
-  function marks(sec) { const X = Object.values(ON).find(x => x.p.kit && x.m.slide.kind === 'slide' && x.m.slide.el === sec); return X && X.p.marks ? Object.assign({ nn: true }, X.p.marks) : null; }
+  // what Show answer fills in on a changed slide, or on an exit ticket with one problem (magic.js, showpic.js): the kit's own marks, or none
+  function marks(sec) { const X = Object.values(ON).find(x => x.p.kit && (x.m.slide.kind === 'slide' ? x.m.slide.el === sec : x.m.slide.el.closest('section') === sec && sec.querySelectorAll('.wcell, .ccell, .ecell').length === 1)); return X && X.p.marks ? Object.assign({ nn: true }, X.p.marks) : null; }
   // the kits this lesson needs, before its buttons are made (regenbtns.js)
   function load(list) {
     const want = uniq(list.filter(m => /^(?:warm|pre|prereq|ido|wedo|youdo|exit)$/.test(m.part)).map(m => kitName(m.type)).filter(k => k && !KITS[k]));
+    if (want.length && !FIN) want.unshift('finish');
     return DIR && !L.paper ? Promise.all(want.map(k => new Promise(done => { const s = document.createElement('script'); s.src = DIR + 'newnums/' + k + '.js'; s.onload = done; s.onerror = done; document.head.appendChild(s); }))) : Promise.resolve();
   }
   const ownKey = D => D.K ? D.key || 'own' : D.kind === 'plain' ? D.rows.map(r => r.v.join(r.op)).join('|') : D.v.a + '|' + D.v.b;
