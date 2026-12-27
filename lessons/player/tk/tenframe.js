@@ -567,7 +567,7 @@
       s.f.forEach((c, i) => {
         if (!c) return; const [bx, by] = G.box(i), cx = bx + B / 2, cy = by + B / 2, r = B * 0.39, cc = s.col[i];
         g += `<g class="tf-ctr${sel.has(i) ? ' sel' : ''}" data-ctr="${i}"><rect class="hit" x="${bx + 4}" y="${by + 4}" width="${B - 8}" height="${B - 8}" rx="12"/>` +
-          `<circle cx="${cx}" cy="${cy}" r="${r}" class="tf-c${c}"${cc ? ` style="fill:${cc}"` : ''}/><ellipse class="tf-shine"${s._sm ? ' style="display:none"' : ''} cx="${cx - r * 0.32}" cy="${cy - r * 0.38}" rx="${r * 0.34}" ry="${r * 0.2}" transform="rotate(-30 ${cx - r * 0.32} ${cy - r * 0.38})"/></g>`;
+          `<circle cx="${cx}" cy="${cy}" r="${r}" class="tf-c${c}"${cc ? ` style="fill:${cc};stroke:rgba(0,0,0,.35)"` : ''}/><ellipse class="tf-shine"${s._sm ? ' style="display:none"' : ''} cx="${cx - r * 0.32}" cy="${cy - r * 0.38}" rx="${r * 0.34}" ry="${r * 0.2}" transform="rotate(-30 ${cx - r * 0.32} ${cy - r * 0.38})"/></g>`;
       });
       // Show me: a blue ring round a counter just put in (1 more), and the number each counter gets as it is counted
       if (s.ring) Object.keys(s.ring).forEach(k => { const i = +k; if (!s.f[i]) return; const [bx, by] = G.box(i);
