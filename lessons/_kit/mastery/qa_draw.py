@@ -34,6 +34,11 @@ def poly(v, lab, z=16, box=(2, 2, 216, 126), cols=None, fill='#fff', lit=(), ext
     o = f'<polygon points="{" ".join(f"{X(a)},{Y(b)}" for a, b in v)}" fill="{fill}" stroke="#222" stroke-width="{wide}" stroke-linejoin="round"/>'
     for i in range(n):
         if cols and cols[i]: (a, b), (c, d) = v[i], v[(i + 1) % n]; o += f'<path d="M{X(a)} {Y(b)}L{X(c)} {Y(d)}" stroke="{cols[i]}" stroke-width="4.5" stroke-linecap="round"/>'
+    def later(i):                                           # where the words of the flat sides after side i will stand
+        r = []
+        for j in range(i + 1, n):
+            if lab[j] and abs(nor[j][0]) < .4: g = .5 + (.17 if turn(j) < 0 else 0) - (.17 if turn((j + 1) % n) < 0 else 0); mx = X(v[j][0]) + (X(v[(j + 1) % n][0]) - X(v[j][0])) * g; q = Y(v[j][1]) + nor[j][1] * gap + (z * .75 if nor[j][1] > 0 else -1); w = tw(lab[j], z); r.append((mx - w / 2, q - z * .8, mx + w / 2, q + z * .12))
+        return r
     B = []; turn = lambda i: sg * ((v[i][0] - v[i - 1][0]) * (v[(i + 1) % n][1] - v[i][1]) - (v[i][1] - v[i - 1][1]) * (v[(i + 1) % n][0] - v[i][0]))
     for i, t in enumerate(lab):
         if not t: continue
@@ -41,6 +46,8 @@ def poly(v, lab, z=16, box=(2, 2, 216, 126), cols=None, fill='#fff', lit=(), ext
         A = 'start' if x > .4 else 'end' if x < -.4 else 'middle'
         px, py = mx_ + x * gap, my + y * gap + (z * .36 if abs(y) < .4 else z * .75 if y > 0 else -1 if abs(x) < .4 else z * .1)
         l = px if A == 'start' else px - w if A == 'end' else px - w / 2; B.append((l, py - z * .8, l + w, py + z * .12, i))
+        if not tight and abs(y) < .4 and any(l < q[2] and q[0] < l + w and B[-1][1] < q[3] and q[1] < B[-1][3] for q in B[:-1] + later(i)):      # the words of a short side stand on the words of the side next to it: go inside the shape
+            A = 'end' if x > .4 else 'start'; px = mx_ - x * gap; l = px if A == 'start' else px - w; B[-1] = (l, B[-1][1], l + w, B[-1][3], i)
         if i in lit: o += hl(round(l - 3, 1), round(py - z * .95, 1), round(w + 6, 1), round(z * 1.25, 1))
         o += tx(round(px, 1), round(py, 1), t, z, cols[i] if cols and cols[i] else '#111', A)
     if tight:
