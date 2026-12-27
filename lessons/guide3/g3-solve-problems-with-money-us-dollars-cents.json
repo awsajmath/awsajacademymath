@@ -228,11 +228,11 @@
   },
   {
    "n": 26,
-   "say": "Add QR 1 and 50 dh to the pen price.",
-   "ask": "How much is the book if the pen is QR 2?",
+   "say": "Add the riyals. Then add the dirhams.",
+   "ask": "What is 25 dh and 50 dh more?",
    "look_for": {
-    "right": "Pen: QR 2 and 25 dh book: QR 3 and 75 dh · pen: QR 3 and 0 dh book: QR 4 and 50 dh. The pen must cost less than QR 4 and 25 dh.",
-    "mistake": "Makes the 2 prices add to QR 1 and 50 dh."
+    "right": "Pen: QR 2 and 25 dh book: QR 3 and 75 dh · pen: QR 4 and 0 dh book: QR 5 and 50 dh. Any price works for the pen. Add QR 1 and 50 dh.",
+    "mistake": "Adds the riyals but forgets the dirhams."
    }
   }
  ]

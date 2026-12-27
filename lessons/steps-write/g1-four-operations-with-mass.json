@@ -377,21 +377,21 @@
   "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, [{"k": "own"}, {"k": "eq", "rows": ["50 g + 10 g = 60 g", "40 g + 20 g = 60 g", "30 g + 20 g + 10 g = 60 g"]}]]}
  },
  "youdo-7": {
-  "goal": "We decide: does 1 more 5 kg bag make it balance?",
+  "goal": "We find: 2 ways that work.",
   "steps": [
-   "One side: 12 + 8 = 20 kg.",
-   "1 more bag makes 4 bags of 5 kg.",
-   "Count in 5s: 5, 10, 15, 20. That is 20 kg.",
-   "So both sides are 20 kg. Circle True."
+   "Count in 5s: 5, 10, 15.",
+   "15 kg is more than 12 kg.",
+   "That is 3 bags.",
+   "So 3 bags are 15 kg."
   ],
-  "why": "Both sides have the same mass, 20 kg, and the balance is level.",
+  "why": "Each bag adds 5 kg more.",
   "say": [
-   "12 + 8 = 20.",
-   "4 bags of 5 is 20.",
-   "Both sides are the same."
+   "Count in 5s",
+   "to find the total mass.",
+   "3 bags = 15 kg"
   ],
-  "answer": "True. 12 kg + 8 kg = 20 kg and 4 bags of 5 kg = 20 kg.",
-  "keep": [{"k": "gk", "p": [["bar", [["", [[12, "12 kg", "b"], [8, "8 kg", "g"]]]], {"top": "20 kg"}]]}, {"k": "gk", "p": [["grp", 4, 1, {"t": "5 kg", "k": "box", "c": ["r", "r", "r", "b"], "lab": ["", "", "", "1 more"]}]]}, {"k": "gk", "p": [["nl", 0, 22, 1, {"j": [[0, 5, "+5"], [5, 10, "+5"], [10, 15, "+5"], [15, 20, "+5"]], "m": {"20": "b"}, "l": 5}]]}, {"k": "gk", "p": [["bal", "4 bags: 20 kg", "12 + 8 = 20 kg", 0], ["opt", ["True", "False"], {}]]}]
+  "answer": "3 bags = 15 kg · 4 bags = 20 kg. Any number of bags from 3 up works.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["? bags = 15 kg"]}]], "write": [{"k": "eq", "rows": ["? bags = 15 kg"]}, {"k": "eq", "rows": ["? bags = 15 kg"]}, {"k": "eq", "rows": ["3 bags = 15 kg"]}, {"k": "eq", "rows": ["3 bags = 15 kg", "4 bags = 20 kg"]}]}
  },
  "wedo-2": {
   "goal": "We find: the mass of 1 part of the cube.",
@@ -510,19 +510,18 @@
  "youdo-10": {
   "goal": "We find: 2 ways that work.",
   "steps": [
-   "Pick B: 2 kg.",
-   "A is 6 kg heavier: 2 + 6 = 8 kg.",
-   "8 + 2 = 10. 10 is less than 20.",
-   "So A is 8 kg and B is 2 kg."
+   "Pick a number for A. It must be more than 10: 12.",
+   "Find how many more make 20: 8.",
+   "12 kg is heavier than 8 kg.",
+   "So A is 12 kg and B is 8 kg."
   ],
-  "why": "Heavier by 6 kg means add 6.",
+  "why": "Half of 20 is 10, so the heavier bag is more than 10 kg.",
   "say": [
-   "Pick a small mass for B.",
-   "Add 6.",
-   "A 8 kg + B 2 kg",
-   "= 10 kg"
+   "Heavier means more kilograms.",
+   "A 12 kg + B 8 kg",
+   "= 20 kg"
   ],
-  "answer": "A 8 kg + B 2 kg = 10 kg · A 10 kg + B 4 kg = 14 kg. B can be 1, 2, 3, 4, 5 or 6 kg.",
-  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["A ? kg + B 2 kg = ? kg"]}]], "write": [{"k": "eq", "rows": ["A ? kg + B 2 kg = ? kg"]}, {"k": "eq", "rows": ["A 8 kg + B 2 kg = ? kg"]}, {"k": "eq", "rows": ["A 8 kg + B 2 kg = 10 kg"]}, {"k": "eq", "rows": ["A 8 kg + B 2 kg = 10 kg", "A 10 kg + B 4 kg = 14 kg"]}]}
+  "answer": "A 12 kg + B 8 kg = 20 kg · A 15 kg + B 5 kg = 20 kg. A can be any number from 11 to 19.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["A 12 kg + B ? kg = 20 kg"]}]], "write": [{"k": "eq", "rows": ["A 12 kg + B ? kg = 20 kg"]}, {"k": "eq", "rows": ["A 12 kg + B 8 kg = 20 kg"]}, {"k": "eq", "rows": ["A 12 kg + B 8 kg = 20 kg"]}, {"k": "eq", "rows": ["A 12 kg + B 8 kg = 20 kg", "A 15 kg + B 5 kg = 20 kg"]}]}
  }
 }

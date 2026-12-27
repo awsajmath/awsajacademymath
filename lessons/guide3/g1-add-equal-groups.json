@@ -228,11 +228,11 @@
   },
   {
    "n": 26,
-   "say": "Pick a number. Draw it 3 times.",
-   "ask": "Is the number the same in each group?",
+   "say": "Equal groups have the same number.",
+   "ask": "Which group has the most dots?",
    "look_for": {
-    "right": "4 + 4 + 4 = 12. Check: the 3 groups have the same number of dots.",
-    "mistake": "Draws 3 groups with different numbers."
+    "right": "5 + 5 + 5 = 15. 6 in each group works too: 6 + 6 + 6 = 18.",
+    "mistake": "Adds the same number of dots to each group."
    }
   }
  ]

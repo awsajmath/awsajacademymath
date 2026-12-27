@@ -362,45 +362,22 @@
   "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["A is about ?. B is about ?."]}]]], "write": [[{"k": "own", "marks": [["line", 320.4, 95.9, 320.4, 124.3, "o"], ["t", 320.4, 145.6, "750", "k", 30]]}, {"k": "eq", "rows": ["A is about ?. B is about ?."]}], [{"k": "own", "marks": [["arrow", 148.4, 52, 148.4, 102, "r"], ["t", 148.4, 30, "A", "r", 28], ["t", 148.4, 144, 600, "r", 24], ["line", 320.4, 95.9, 320.4, 124.3, "o"], ["t", 320.4, 145.6, "750", "k", 30]]}, {"k": "eq", "rows": ["A is about 600. B is about ?."]}], [{"k": "own", "marks": [["arrow", 148.4, 52, 148.4, 102, "r"], ["t", 148.4, 30, "A", "r", 28], ["t", 148.4, 144, 600, "r", 24], ["arrow", 491.6, 52, 491.6, 102, "b"], ["t", 491.6, 30, "B", "b", 28], ["t", 491.6, 144, 900, "b", 24], ["line", 320.4, 95.9, 320.4, 124.3, "o"], ["t", 320.4, 145.6, "750", "k", 30]]}, {"k": "eq", "rows": ["A is about 600. B is about ?."]}], [{"k": "own", "marks": [["arrow", 148.4, 52, 148.4, 102, "r"], ["t", 148.4, 30, "A", "r", 28], ["t", 148.4, 144, 600, "r", 24], ["arrow", 491.6, 52, 491.6, 102, "b"], ["t", 491.6, 30, "B", "b", 28], ["t", 491.6, 144, 900, "b", 24]]}, {"k": "eq", "rows": ["A is about 600. B is about 900."]}]]}
  },
  "youdo-9": {
-  "asks": {"n": 5, "3": "On the other line, is 400 before or past 250?"},
-  "goal": "We decide: where Huda's number goes on the other line.",
+  "asks": {"n": 4, "1": "How far is 400 from 500?"},
+  "goal": "We find: 2 ways that work.",
   "steps": [
-   "Huda's line goes from 0 to 1,000. Halfway is 500.",
-   "Huda's arrow is a little before halfway: about 400.",
-   "The other line goes from 0 to 500. Halfway is 250.",
-   "400 is past 250. It is 100 before 500.",
-   "So Huda's number is about 400. Draw it near 500."
+   "Find 400 and 500 on the line.",
+   "400 is 100 less than 500.",
+   "Go the same distance to the right: 600.",
+   "So 500 is halfway between 400 and 600."
   ],
-  "why": "The same number sits in a different place on a line with a different end.",
+  "why": "Halfway is the same distance from both numbers.",
   "say": [
-   "Estimate Huda's number.",
-   "Find halfway on 0 to 500.",
-   "Draw near 500."
+   "Both numbers",
+   "are the same distance from 500.",
+   "400 and 600"
   ],
-  "answer": "Huda's number is about 400. On the 0 to 500 line, draw it past halfway, close to 500.",
-  "pic": {
-   "fp": "4mirrl",
-   "make": [
-    ["Make a paper strip from 0 to 1,000. Mark every 100. Fold it to find 500.", {"k": "line", "lo": 0, "hi": 1000, "step": 100, "lab": [0, 500, 1000], "half": 500}],
-    ["Put a counter where Huda's arrow is. It is 1 mark before 500. What is the number?", {"k": "line", "lo": 0, "hi": 1000, "step": 100, "lab": [0, 500, 1000], "half": 500, "pts": [[400, "?", "o"]]}],
-    ["Make a strip from 0 to 500. It is the same length. Fold it to find 250.", [{"k": "line", "lo": 0, "hi": 1000, "step": 100, "lab": [0, 500, 1000], "pts": [[400, "?", "o"]]}, {"k": "line", "lo": 0, "hi": 500, "step": 50, "lab": [0, 250, 500], "half": 250}]],
-    ["Now put a counter on the new strip for the same number. Is it before or after 250?", [{"k": "line", "lo": 0, "hi": 1000, "step": 100, "lab": [0, 500, 1000], "pts": [[400, "?", "o"]]}, {"k": "line", "lo": 0, "hi": 500, "step": 50, "lab": [0, 100, 200, 250, 300, 500], "half": 250}]]
-   ],
-   "see": [
-    ["Look at the 2 lines. The top line ends at 1,000. The bottom line ends at 500.", {"k": "own", "marks": [["ring", 604, 108, 92, 42], ["ring", 634, 221, 64, 34]], "crop": [0, 0, 700, 278]}],
-    ["Top line: halfway is 500. Huda's arrow is a little before 500.", {"k": "own", "marks": [["line", 350, 68, 350, 108, "r"], ["t", 350, 126, "500", "r", 24]], "crop": [0, 0, 700, 278]}],
-    ["Mark the hundreds: 100, 200, 300. Count one more to the arrow.", {"k": "own", "marks": [["line", 350, 68, 350, 108, "r"], ["t", 350, 126, "500", "r", 24], ["line", 108.9, 78, 108.9, 98, "g"], ["line", 169.2, 78, 169.2, 98, "g"], ["line", 229.4, 78, 229.4, 98, "g"], ["t", 108.9, 126, "100", "g", 20], ["t", 169.2, 126, "200", "g", 20], ["t", 221.4, 126, "300", "g", 20]], "crop": [0, 0, 700, 278]}],
-    ["Bottom line: halfway is 250. Mark the hundreds here too.", {"k": "own", "marks": [["line", 350, 68, 350, 108, "r"], ["t", 350, 126, "500", "r", 24], ["line", 350, 182, 350, 222, "r"], ["t", 350, 240, "250", "r", 24], ["line", 160.4, 192, 160.4, 212, "g"], ["line", 286.8, 192, 286.8, 212, "g"], ["line", 413.2, 192, 413.2, 212, "g"], ["line", 539.6, 192, 539.6, 212, "g"], ["t", 160.4, 240, "100", "g", 20], ["t", 286.8, 240, "200", "g", 20]], "crop": [0, 0, 700, 278]}],
-    ["So write Huda's number. Then draw an arrow for it on the bottom line.", {"k": "own", "marks": [["line", 350, 68, 350, 108, "r"], ["t", 350, 126, "500", "r", 24], ["line", 350, 182, 350, 222, "r"], ["t", 350, 240, "250", "r", 24], ["t", 333.7, 30, "?", "r", 30], ["line", 160.4, 192, 160.4, 212, "g"], ["line", 286.8, 192, 286.8, 212, "g"], ["line", 413.2, 192, 413.2, 212, "g"], ["line", 539.6, 192, 539.6, 212, "g"], ["t", 160.4, 240, "100", "g", 20], ["t", 286.8, 240, "200", "g", 20]], "crop": [0, 0, 700, 278]}]
-   ],
-   "write": [
-    {"k": "own", "marks": [["line", 350, 68, 350, 108, "r"], ["t", 350, 126, "500", "r", 24]], "crop": [0, 0, 700, 278]},
-    {"k": "own", "marks": [["line", 350, 68, 350, 108, "r"], ["t", 350, 126, "500", "r", 24], ["line", 108.9, 78, 108.9, 98, "g"], ["line", 169.2, 78, 169.2, 98, "g"], ["line", 229.4, 78, 229.4, 98, "g"], ["t", 108.9, 126, "100", "g", 20], ["t", 169.2, 126, "200", "g", 20], ["t", 221.4, 126, "300", "g", 20]], "crop": [0, 0, 700, 278]},
-    {"k": "own", "marks": [["line", 350, 68, 350, 108, "r"], ["t", 350, 126, "500", "r", 24], ["line", 350, 182, 350, 222, "r"], ["t", 350, 240, "250", "r", 24]], "crop": [0, 0, 700, 278]},
-    {"k": "own", "marks": [["line", 350, 68, 350, 108, "r"], ["t", 350, 126, "500", "r", 24], ["line", 350, 182, 350, 222, "r"], ["t", 350, 240, "250", "r", 24], ["line", 160.4, 192, 160.4, 212, "g"], ["line", 286.8, 192, 286.8, 212, "g"], ["line", 413.2, 192, 413.2, 212, "g"], ["line", 539.6, 192, 539.6, 212, "g"], ["t", 160.4, 240, "100", "g", 20], ["t", 286.8, 240, "200", "g", 20], ["t", 413.2, 240, "300", "g", 20], ["path", "M539.6,192 Q603,150 666,192", "p"], ["t", 603, 156, "100", "p", 20]], "crop": [0, 0, 700, 278]},
-    {"k": "own", "marks": [["line", 350, 68, 350, 108, "r"], ["t", 350, 126, "500", "r", 24], ["line", 350, 182, 350, 222, "r"], ["t", 350, 240, "250", "r", 24], ["line", 160.4, 192, 160.4, 212, "g"], ["line", 286.8, 192, 286.8, 212, "g"], ["line", 413.2, 192, 413.2, 212, "g"], ["line", 539.6, 192, 539.6, 212, "g"], ["t", 160.4, 240, "100", "g", 20], ["t", 286.8, 240, "200", "g", 20], ["t", 413.2, 240, "300", "g", 20], ["t", 338, 30, "400", "b", 30], ["arrow", 539.6, 150, 539.6, 198, "b"], ["t", 539.6, 240, "400", "b", 26]], "crop": [0, 0, 700, 278]}
-   ]
-  }
+  "answer": "400 and 600 · 300 and 700. 200 and 800, 100 and 900, and 450 and 550 work too.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["400 and ?"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["400 and ?"]}], [{"k": "own"}, {"k": "eq", "rows": ["400 and ?"]}], {"k": "own"}, [{"k": "own", "marks": [["dot", 320.0, 112, "k"], ["path", "M320 108Q291.4 51.97 262.8 108M271.8 95L262.8 108L278.8 106", "r"], ["t", 291.4, 63.98400000000001, "100", "r", 24], ["path", "M320 108Q348.6 51.97 377.2 108M368.2 95L377.2 108L361.2 106", "r"], ["t", 348.6, 63.98400000000001, "100", "r", 24], ["arrow", 320.0, 40, 205.6, 40, "b"], ["arrow", 320.0, 40, 434.4, 40, "b"], ["t", 262.8, 20, "200", "b", 24], ["t", 377.2, 20, "200", "b", 24], ["ring", 239.8, 130, 46, 36, "r"], ["ring", 354.2, 130, 46, 36, "r"], ["ring", 182.6, 130, 46, 36, "b"], ["ring", 411.4, 130, 46, 36, "b"]]}, {"k": "eq", "rows": ["400 and 600", "300 and 700"]}]]}
  },
  "exit-1": {
   "asks": {"n": 5, "2": "Is 250 more or less than 500?"},

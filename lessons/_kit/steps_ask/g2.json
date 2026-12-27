@@ -470,7 +470,7 @@
   "youdo-0": {"k": 3, "ask": "How can we check that it is a triangle?", "n": 5, "step": "Check: 3 straight sides, and the shape is closed.", "w": "6e82324a"},
   "youdo-1": {"k": 3, "ask": "Can this shape be a square? Why?", "n": 5, "step": "The sides are not all equal. It is not a square.", "w": "7d9fcb9f"},
   "youdo-3": {"k": 4, "ask": "How can we check that it is a square?", "n": 6, "step": "Check: 4 sides, each 2 squares long.", "w": "6281b162"},
-  "youdo-6": {"k": 4, "ask": "How can we check that it is not a square?", "n": 6, "step": "Check: 4 sides, 4 right angles, long and short sides.", "w": "ac367956"},
+  "youdo-6": {"k": 1, "ask": "Must the top side be the same or different?", "n": 4, "step": "Draw a shorter side above it.", "w": "20865b61"},
   "exit-0": {"k": 4, "ask": "How can we check that it is a rectangle?", "n": 5, "step": "So check: 4 sides, 4 right angles, 5 long and 2 wide.", "w": "e0159bb1"},
   "youdo-2": {"k": 3, "ask": "Which 2 dots do we join to close the shape?", "n": 6, "step": "Join dot 3 back to dot 1.", "w": "ef50f2ef"},
   "youdo-4": {"k": 2, "ask": "How do we close the shape?", "n": 5, "step": "Join the last dot back to the first.", "w": "eb72f13e"},
@@ -541,7 +541,7 @@
   "exit-0": {"k": 2, "ask": "Is 934 more or less than 950?", "n": 4, "step": "934 is less than 950.", "w": "46a7b646"},
   "youdo-4": {"k": 2, "ask": "Is 501 more or less than 500?", "n": 4, "step": "501 is more than 500.", "w": "3e3f5be2"},
   "youdo-7": {"k": 2, "ask": "Is 599 before or after halfway?", "n": 4, "step": "599 is between 500 and 600, after halfway.", "w": "637b7189"},
-  "youdo-9": {"k": 3, "ask": "On the other line, is 400 before or past 250?", "n": 5, "step": "400 is past 250. It is 100 before 500.", "w": "c568e802"},
+  "youdo-9": {"k": 1, "ask": "How far is 400 from 500?", "n": 4, "step": "400 is 100 less than 500.", "w": "17dccc0c"},
   "exit-1": {"k": 2, "ask": "Is 250 more or less than 500?", "n": 5, "step": "250 is less than 500.", "w": "c1fed0eb"},
   "youdo-10": {"k": 3, "ask": "Which number is to the right of halfway?", "n": 4, "step": "So 200 is to the left. 600 is to the right.", "w": "477290d5"},
   "youdo-12": {"k": 3, "ask": "How far is 690 from 675 and from 700?", "n": 5, "step": "690 is 15 from 675. It is 10 from 700.", "w": "dff0bcf3"}
@@ -606,7 +606,7 @@
   "youdo-4": {"k": 3, "ask": "How many lines do we draw to make 4 parts?", "n": 4, "step": "So draw 3 lines, one at each dot. Now there are 4 equal parts.", "w": "582b6ebe"},
   "youdo-5": {"k": 1, "ask": "How many gaps from 0 is 1⁄5?", "n": 4, "step": "1/5 is 1 gap from 0.", "w": "d33d050d"},
   "youdo-8": {"k": 2, "ask": "Are the 5 gaps equal?", "n": 4, "step": "Gap 3 is short. Gap 2 is long.", "w": "7d77f0fc"},
-  "youdo-9": {"k": 2, "ask": "Each interval is 1 fifth. What fraction is the second line?", "n": 4, "step": "The second line is 2 fifths.", "w": "64bb6910"}
+  "youdo-9": {"k": 1, "ask": "How many equal parts do 3 lines make?", "n": 4, "step": "Count the equal parts: 4.", "w": "dc64dd77"}
  },
  "g2-horizontal-and-vertical": {
   "warm-1": {"k": 2, "ask": "How many jumps of 5 did we make?", "n": 4, "step": "Count the jumps: 7 jumps of 5.", "w": "e8f9f19e"},
@@ -722,7 +722,7 @@
   "wedo-0": {"k": 2, "ask": "Share 12 into 2 rows. How many are in each?", "n": 5, "step": "12 shared into 2 rows: 6 in each. 12 ÷ 2 = 6.", "w": "46af5aa3"},
   "youdo-0": {"k": 3, "ask": "Share 20 into 4 columns. How many are in each?", "n": 5, "step": "20 shared into 4 columns: 5 in each. 20 ÷ 4 = 5.", "w": "fcd97236"},
   "youdo-5": {"k": 2, "ask": "Can 30 × 60 be 180 too?", "n": 5, "step": "c) 30 × 60: both numbers are 10 times bigger. 1,800, not 180. False.", "w": "fc48bc68"},
-  "youdo-7": {"k": 2, "ask": "How many times as big as 40 × 3 is 40 × 30?", "n": 5, "step": "40 × 30 is 10 times as big as 40 × 3.", "w": "48fb8a12"},
+  "youdo-7": {"k": 1, "ask": "How many are in all the tens?", "n": 4, "step": "Each row is 30. Count all the tens: 60.", "w": "dec0190e"},
   "youdo-8": {"k": 2, "ask": "12 ÷ 4 = 3. What is 12 tens ÷ 4?", "n": 4, "step": "12 tens ÷ 4 = 3 tens.", "w": "57b58e5b"}
  },
  "g2-make-3d-shapes": {

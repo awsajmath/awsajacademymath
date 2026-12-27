@@ -201,11 +201,11 @@
   },
   {
    "n": 23,
-   "say": "Make 2 equal groups. Then make 4 equal groups.",
-   "ask": "How many are in 2 of the 4 groups?",
+   "say": "1 half and 2 fourths are the same amount.",
+   "ask": "How many dots are in 2 of the parts?",
    "look_for": {
-    "right": "1/2 of 4 = 2 · 2/4 of 4 = 2 · 1/2 of 16 = 8 · 2/4 of 16 = 8. Check: both answers are the same.",
-    "mistake": "Finds 1 fourth, not 2 fourths."
+    "right": "1/2 of 12 = 6 · 2/4 of 12 = 6. Any number works. The 2 answers are always the same.",
+    "mistake": "Counts the dots in 1 part for 2 fourths."
    }
   },
   {

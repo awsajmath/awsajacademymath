@@ -571,22 +571,22 @@
   "fill": ["(8, 8)"]
  },
  "youdo-13": {
-  "asks": {"n": 5, "2": "Where does (3, 1) go?"},
-  "goal": "We find: an answer that works.",
+  "asks": {"n": 4, "1": "What is the new x number?"},
+  "goal": "We find: 2 ways that work.",
   "steps": [
-   "Pick a move: 4 right and 2 up.",
-   "(1, 1) goes to (5, 3).",
-   "(3, 1) goes to (7, 3).",
-   "(1, 4) goes to (5, 6).",
-   "So the new vertices are (5, 3), (7, 3) and (5, 6)."
+   "A is at (1, 1).",
+   "Go 4 right: 1 + 4 = 5.",
+   "Go 2 up: 1 + 2 = 3.",
+   "So A is at (5, 3)."
   ],
-  "why": "Add to x to go right. Add to y to go up.",
+  "why": "Every vertex moves the same distance the same way.",
   "say": [
-   "Move every vertex the same way.",
+   "Right adds to x.",
+   "Up adds to y.",
    "4 right and 2 up:",
-   "(5, 3), (7, 3), (5, 6)"
+   "A is at (5, 3)"
   ],
-  "answer": "4 right and 2 up: (5, 3), (7, 3), (5, 6). It can move 1 to 5 right and 1 or 2 up.",
-  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["4 right and 2 up: (?, ?), (?, ?), (?, ?)"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["4 right and 2 up: (?, ?), (?, ?), (?, ?)"]}], [{"k": "own"}, {"k": "eq", "rows": ["4 right and 2 up: (5, 3), (?, 3), (5, ?)"]}], [{"k": "own"}, {"k": "eq", "rows": ["4 right and 2 up: (5, 3), (7, 3), (5, ?)"]}], {"k": "own"}, [{"k": "own", "marks": [["path", "M172 303.33L277.33 303.33L172 145.33z", "b"], ["path", "M382.67 198L488 198L382.67 40z", "r"], ["arrow", 288.9608868163323, 297.51955659183386, 476.3724465170011, 203.81377674149945, "k"], ["dot", 172.0, 303.3333333333333, "b"], ["dot", 382.66666666666663, 198.0, "r"], ["t", 346.66666666666663, 216.0, "(5, 3)", "r", 23], ["dot", 277.33333333333337, 303.3333333333333, "b"], ["dot", 488.0, 198.0, "r"], ["t", 534.0, 216.0, "(7, 3)", "r", 23], ["dot", 172.0, 145.33333333333331, "b"], ["dot", 382.66666666666663, 40.0, "r"], ["t", 426.66666666666663, 40.0, "(5, 6)", "r", 23]]}, {"k": "eq", "rows": ["4 right and 2 up: (5, 3), (7, 3), (5, 6)"]}]]}
+  "answer": "4 right and 2 up: A is at (5, 3) · 2 right and 1 up: A is at (3, 2). It can move 1 to 5 right and 1 or 2 up.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["? right and ? up: A is at (?, ?)"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["? right and ? up: A is at (?, ?)"]}], [{"k": "own"}, {"k": "eq", "rows": ["4 right and ? up: A is at (5, ?)"]}], {"k": "own"}, [{"k": "own", "marks": [["path", "M390 212L510 212L390 32z", "r"], ["dot", 390.0, 212.0, "r"], ["t", 452.0, 238.0, "A (5, 3)", "r", 24], ["arrow", 161.6275534829989, 326.18622325850055, 378.3724465170011, 217.81377674149945, "k"]]}, {"k": "eq", "rows": ["4 right and 2 up: A is at (5, 3)", "2 right and 1 up: A is at (3, 2)"]}]]}
  }
 }

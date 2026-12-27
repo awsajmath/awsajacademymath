@@ -20,5 +20,5 @@
   {"n": 18, "say": "Let's check our answers.", "ask": "How many dots on the empty plate?", "look_for": {"right": "1: 2 · 2: 3 · 3: 0 · 4: My friend sees 4 without counting. For zero dots, show the empty box.", "mistake": "Circles 1 for the empty plate, not 0."}},
   {"n": 19, "say": "Look at each plate, then show me.", "ask": "How many dots can you see?", "look_for": {"right": "5, then 0 (a closed hand).", "mistake": "Shows 1 finger for the empty plate."}},
   {"n": 20, "say": "Look at each plate, then draw a line.", "ask": "Which number goes with 4 dots?", "look_for": {"right": "4 dots to 4; 1 dot to 1.", "mistake": "Joins straight across: matches 4 dots to 1."}},
-  {"n": 21, "say": "Make a pattern you can see.", "ask": "Can you see 4?", "look_for": {"right": "4 dots (any pattern).", "mistake": "Draws 5 dots or keeps adding dots."}}
+  {"n": 21, "say": "I see 4. I see 4 here too.", "ask": "Can you see 4 without counting?", "look_for": {"right": "Any 2 patterns work. Each plate has 4 dots.", "mistake": "Draws the same pattern 2 times."}}
  ]}

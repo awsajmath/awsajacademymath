@@ -31,9 +31,31 @@ def rgb(c):
     return tuple(int(c[i:i + 2], 16) for i in (0, 2, 4)) if re.fullmatch(r'[0-9a-fA-F]{6}', c) else None
 
 
+CARD = '#fdf3d0'                                             # the challenge problems' charts were drawn with one card color for every heading
+WORD = re.compile(r'<text\b([^>]*)>\s*(' + '|'.join(sorted(NAME, key=len, reverse=True)) + r')\s*</text>')
+
+
+def cards(s):
+    """a chart whose headings all have the card color: each heading gets its place's tint"""
+    if CARD not in s: return s, 0
+    rows = {}
+    for m in WORD.finditer(s):
+        a = dict(AT.findall(m[1])); x, y = float(a.get('x') or 0), float(a.get('y') or 0)
+        for r in RECT.finditer(s):
+            b = dict(AT.findall(r[0]))
+            if b.get('fill') == CARD and 0 < x - float(b['x']) < float(b['width']) and 0 < y - float(b['y']) < float(b['height']): rows.setdefault(b['y'], []).append((float(b['x']), r[0], NAME[m[2]]))
+    n = 0
+    for r in rows.values():
+        r.sort(); k = [p for *_, p in r]
+        if k == ['H', 'T', 'O'] * 2: k = GROUPS[5::-1]
+        if len(set(k)) < 2: continue
+        for (_, rect, _), p in zip(r, k): s = s.replace(rect, rect.replace(CARD, TINT[p])); n += 1
+    return s, n
+
+
 def fix(s):
     """the svg with the right tints, and how many headings changed"""
-    rows = {}
+    s, n0 = cards(s); rows = {}
     for m in HEAD.finditer(s):
         a = dict(AT.findall(m[1])); f = rgb(a.get('fill', ''))
         if not f or max(f) - min(f) < 14 or min(f) < 120: continue           # no color, or a strong one with white words
@@ -61,7 +83,8 @@ def fix(s):
         if not t or t == a['fill'].lower(): return m[0]
         n += 1
         return m[0].replace('fill="' + a['fill'] + '"', 'fill="' + t + '"')
-    return (RECT.sub(one, s) if new else s), n
+    s = RECT.sub(one, s) if new else s
+    return s, n + n0
 
 
 def fix_text(t):

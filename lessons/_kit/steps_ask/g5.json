@@ -155,7 +155,7 @@
   "youdo-0": {"k": 3, "ask": "Which is greater: 6 thousands or 5 thousands?", "n": 5, "step": "6 is greater than 5.", "w": "63fee116"},
   "youdo-1": {"k": 2, "ask": "Which has fewer ten thousands: A or C?", "n": 4, "step": "A 6,503,102 and C 6,550,021: ten thousands 0 and 5.", "w": "f081e898"},
   "youdo-2": {"k": 1, "ask": "Is any column different?", "n": 3, "step": "Every column is the same.", "w": "150f0c42"},
-  "youdo-8": {"k": 2, "ask": "Which is greater: 5 ten thousands or 2 ten thousands?", "n": 4, "step": "5 is greater than 2.", "w": "f0d312e7"},
+  "youdo-8": {"k": 1, "ask": "Which digit can come next to make it more than 4,500,000?", "n": 4, "step": "The next digit must be 5 or more: use 6.", "w": "669f05bc"},
   "exit-0": {"k": 2, "ask": "Which is the first column that is different?", "n": 5, "step": "Compare the ten thousands: 1 and 8.", "w": "48ebc760"},
   "exit-1": {"k": 1, "ask": "Which 2 numbers have fewer digits?", "n": 5, "step": "B and D have 6 digits. A and C have 7. Fewer digits is smaller, so B and D come first.", "w": "3248d1ec"},
   "youdo-3": {"k": 3, "ask": "Which is less: 1 hundred or 2 hundreds?", "n": 5, "step": "1 is less than 2.", "w": "78198dad"},
@@ -383,7 +383,7 @@
   "youdo-2": {"k": 1, "ask": "Does 5 more mean + 5 or × 5?", "n": 3, "step": "Joud buys 5 more. 5 more means we add 5.", "w": "923ba161"},
   "youdo-3": {"k": 1, "ask": "How many groups of n is double n?", "n": 4, "step": "Double n: 2 groups of n.", "w": "a7edfc3f"},
   "exit-0": {"k": 2, "ask": "How many bars of y show double y?", "n": 4, "step": "Double y: draw 2 bars of y.", "w": "7db96913"},
-  "youdo-7": {"k": 2, "ask": "Which 2 sides can make 4a together?", "n": 4, "step": "Pick a and 3a.", "w": "039bfd38"}
+  "youdo-7": {"k": 1, "ask": "How much is left for the 2 short sides?", "n": 4, "step": "8a take away 6a leaves 2a.", "w": "d4c54f90"}
  },
  "g5-form-ordered-pairs-from-corresponding-terms": {
   "warm-1": {"k": 2, "ask": "Look at 5. Is it 4 or less, or 5 or more?", "n": 6, "step": "Look at 5. Is it 4 or less, or 5 or more? 5 is 5 or more. Up the score.", "w": "a623ae25"},

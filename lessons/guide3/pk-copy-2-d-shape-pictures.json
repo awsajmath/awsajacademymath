@@ -19,6 +19,6 @@
   {"n": 17, "say": "Let's check our answers.", "ask": "Which rocket is the same?", "look_for": {"right": "1: the house on the right · 2: the middle rocket · 3: Both houses have the same shapes and places. Check: 3 shapes, the same places in both.", "mistake": "Circles the rocket with the turned tip."}},
   {"n": 18, "say": "Copy the house and draw 2 missing shapes.", "ask": "What goes on top of the square?", "look_for": {"right": "A triangle roof on top of the square and a circle window.", "mistake": "Draws the triangle under the square: wrong place."}},
   {"n": 19, "say": "Now try this one on your own.", "ask": "What color is each part?", "look_for": {"right": "the copy colored to match: red bottom, brown mast, yellow sail", "mistake": "Uses the wrong color for a part."}},
-  {"n": 20, "say": "Draw the missing shape.", "ask": "Where does the head go?", "look_for": {"right": "A circle for the head, at the top next to the body.", "mistake": "Draws the head at the bottom."}},
-  {"n": 21, "say": "Pick your colors. Then make the next one the same.", "ask": "What color is this shape in your first house?", "look_for": {"right": "The 2 houses match. Any colors work. Each shape must match.", "mistake": "Uses the right colors on the wrong shapes."}}
+  {"n": 20, "say": "Same shapes, same places.", "ask": "Where is this shape in your copy?", "look_for": {"right": "Both pictures are the same. Any 2 shapes work. The 2 pictures must match.", "mistake": "Copies the shapes but puts them in different places."}},
+  {"n": 21, "say": "Same shapes, different places.", "ask": "Where can the triangle go now?", "look_for": {"right": "The 2 pictures are different. Check: all 4 shapes are in each picture.", "mistake": "Makes the same picture 2 times."}}
  ]}

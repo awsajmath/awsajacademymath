@@ -451,24 +451,22 @@
   }
  },
  "youdo-6": {
-  "asks": {"n": 6, "4": "How can we check that it is not a square?"},
-  "goal": "We find: a rectangle that is not a square.",
+  "asks": {"n": 4, "1": "Must the top side be the same or different?"},
+  "goal": "We find: one that works.",
   "steps": [
-   "Use a ruler. Join the dots with straight lines.",
-   "Draw a long side, 4 squares across.",
-   "Draw 2 short sides, 2 squares down, one from each end.",
-   "Join their ends with a long side, 4 squares across.",
-   "Check: 4 sides, 4 right angles, long and short sides.",
-   "So it is a rectangle that is not a square."
+   "Draw a long side at the bottom.",
+   "Draw a shorter side above it.",
+   "Join the ends with a ruler.",
+   "So the shape has 4 sides, and it is not a rectangle."
   ],
-  "why": "It has 4 right angles, and its 2 long sides are longer than its 2 short sides.",
+  "why": "Any closed shape with 4 straight sides has 4 vertices.",
   "say": [
-   "A rectangle has",
-   "2 pairs of equal sides.",
-   "2 long sides",
-   "and 2 short sides."
+   "4 sides and 4 vertices.",
+   "The shape has 4 sides,",
+   "and it is not a rectangle."
   ],
-  "answer": "I drew a rectangle with 2 long sides and 2 short sides, for example 4 by 2."
+  "answer": "Check: 4 straight sides. The corners are not all square.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, {"k": "own", "marks": [["path", "M70 214L320 214L220 64L120 64z", "r"], ["path", "M370 214L520 214L620 64L470 64z", "b"]]}]}
  },
  "youdo-7": {
   "asks": {"n": 4, "1": "Is every side of this shape straight?"},

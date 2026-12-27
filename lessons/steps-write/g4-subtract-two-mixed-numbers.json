@@ -401,22 +401,21 @@
   "fill": ["=1 9/14", "9/14"]
  },
  "youdo-6": {
-  "goal": "We find: all the answers that work.",
+  "goal": "We find: 2 ways that work.",
   "steps": [
-   "Break 1 whole into 6 sixths.",
-   "Pick 1 sixth. Now there are 7 sixths.",
-   "7 − 4 = 3, so take away 3 sixths.",
-   "So 5 and 1 sixth − 2 and 3 sixths = 2 and 4 sixths."
+   "Break a whole: 5 1/6 is 4 and 7 sixths.",
+   "4 − 2 = 2 wholes.",
+   "7 sixths − 3 sixths = 4 sixths.",
+   "So 5 1/6 − 2 3/6 = 2 4/6."
   ],
   "why": "1 whole is 6 sixths.",
   "say": [
-   "5 − 2 = 3,",
-   "but the answer has 2 wholes.",
+   "Break 1 whole into 6 sixths.",
    "5 1/6 − 2 3/6",
    "= 2 4/6"
   ],
-  "answer": "5 1/6 − 2 3/6 = 2 4/6 · 5 2/6 − 2 4/6 = 2 4/6 · 5 3/6 − 2 5/6 = 2 4/6. The second numerator is 2 more. These are the only 3 ways.",
-  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["5 1/6 − 2 ?/6 = 2 4/6"]}]], "write": [{"k": "eq", "rows": ["5 1/6 − 2 ?/6 = 2 4/6"]}, {"k": "eq", "rows": ["5 1/6 − 2 ?/6 = 2 4/6"]}, {"k": "eq", "rows": ["5 1/6 − 2 3/6 = 2 4/6"]}, {"k": "eq", "rows": ["5 1/6 − 2 3/6 = 2 4/6", "5 2/6 − 2 4/6 = 2 4/6", "5 3/6 − 2 5/6 = 2 4/6"]}]}
+  "answer": "5 1/6 − 2 3/6 = 2 4/6 · 5 2/6 − 2 4/6 = 2 4/6. 3 sixths and 5 sixths work too.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["5 1/6 − 2 ?/6 = 2 4/6"]}]], "write": [{"k": "eq", "rows": ["5 1/6 − 2 ?/6 = 2 4/6"]}, {"k": "eq", "rows": ["5 1/6 − 2 ?/6 = 2 4/6"]}, {"k": "eq", "rows": ["5 1/6 − 2 3/6 = 2 4/6"]}, {"k": "eq", "rows": ["5 1/6 − 2 3/6 = 2 4/6", "5 2/6 − 2 4/6 = 2 4/6"]}]}
  },
  "youdo-7": {
   "goal": "We find: 2 ways that work.",

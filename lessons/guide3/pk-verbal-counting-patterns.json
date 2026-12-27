@@ -22,5 +22,5 @@
   {"n": 20, "say": "Say what comes after 19 and after 29.", "ask": "What comes after 29?", "look_for": {"right": "20 and 30.", "mistake": "Says twenty-ten after 29."}},
   {"n": 21, "say": "Step back 1.", "ask": "What comes before 20?", "look_for": {"right": "19 (on the right).", "mistake": "Circles 21: goes forward, not back."}},
   {"n": 22, "say": "Count along the row to the gap.", "ask": "What is the missing number?", "look_for": {"right": "23 (on the right).", "mistake": "Circles 32: swaps the digits."}},
-  {"n": 23, "say": "Pick a card. Say the next number.", "ask": "What comes after 29?", "look_for": {"right": "After 19 comes 20 · After 29 comes 30 · After 30 comes 31. There are only 3 ways with these cards.", "mistake": "Says 20 comes after 29."}}
+  {"n": 23, "say": "After 29 comes 30.", "ask": "What do you say after 29?", "look_for": {"right": "19 and 20, 29 and 30, or 30 and 31.", "mistake": "Circles 20 and 29. Many numbers come between them."}}
  ]}

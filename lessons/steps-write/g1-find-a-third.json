@@ -343,20 +343,19 @@
  "youdo-7": {
   "goal": "We find: 2 ways that work.",
   "steps": [
-   "Draw 3 groups with 2 balls each.",
-   "1 group is red: 2 balls.",
-   "2 groups are blue: 4 balls.",
-   "So 2 red + 4 blue = 6 balls."
+   "Draw 2 red balls in the first box.",
+   "Draw 2 blue balls in each of the other boxes.",
+   "Count all the balls: 6.",
+   "So 1 third of 6 is 2."
   ],
-  "why": "A third is 1 of 3 equal groups.",
+  "why": "3 equal groups make the whole. 1 group is a third.",
   "say": [
-   "Draw 3 equal groups.",
-   "Color 1 group red.",
-   "2 red + 4 blue",
-   "= 6 balls"
+   "A third is 1",
+   "of 3 equal groups.",
+   "1/3 of 6 = 2"
   ],
-  "answer": "2 red + 4 blue = 6 balls · 5 red + 10 blue = 15 balls. Check: 3 equal groups. 1 is red and 2 are blue.",
-  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["2 red + ? blue = ? balls"]}]], "write": [{"k": "eq", "rows": ["2 red + ? blue = ? balls"]}, {"k": "eq", "rows": ["2 red + ? blue = ? balls"]}, {"k": "eq", "rows": ["2 red + 4 blue = ? balls"]}, {"k": "eq", "rows": ["2 red + 4 blue = 6 balls", "5 red + 10 blue = 15 balls"]}]}
+  "answer": "1/3 of 6 = 2 · 1/3 of 15 = 5. Any number works. Put the same number in each box.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["1/3 of ? = 2"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["1/3 of ? = 2"]}], [{"k": "own"}, {"k": "eq", "rows": ["1/3 of ? = 2"]}], {"k": "own"}, [{"k": "own", "marks": [["paint", "M57.95 93a18.72 18.72 0 1 0 37.44 0a18.72 18.72 0 1 0 -37.44 0z", "r"], ["paint", "M109.95 93a18.72 18.72 0 1 0 37.44 0a18.72 18.72 0 1 0 -37.44 0z", "r"], ["paint", "M275.28 93a18.72 18.72 0 1 0 37.44 0a18.72 18.72 0 1 0 -37.44 0z", "b"], ["paint", "M327.28 93a18.72 18.72 0 1 0 37.44 0a18.72 18.72 0 1 0 -37.44 0z", "b"], ["paint", "M492.61 93a18.72 18.72 0 1 0 37.44 0a18.72 18.72 0 1 0 -37.44 0z", "b"], ["paint", "M544.61 93a18.72 18.72 0 1 0 37.44 0a18.72 18.72 0 1 0 -37.44 0z", "b"]]}, {"k": "eq", "rows": ["1/3 of 6 = 2", "1/3 of 15 = 5"]}]]}
  },
  "warm-0": {
   "goal": "We find: 8 + 7 = ?",
