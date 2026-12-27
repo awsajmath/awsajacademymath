@@ -4,6 +4,7 @@
    - every clock has a blue hour hand and a red minute hand
    - on "What do I already know?" Show answer rings the right choice, and Hide takes it off
    - the Steps ring the right choice, and their pictures use the problem's own numbers */
+require('./teacher_view.js');
 const { chromium } = require('playwright'), fs = require('fs'), path = require('path'), PORT = process.argv[2] || 8123, L = path.join(__dirname, '../../../..');
 let pass = 0, fail = 0; const ok = (c, m) => { c ? pass++ : (fail++, console.log('FAIL', m)); };
 const page = s => fs.readFileSync(path.join(L, s, 'index.html'), 'utf8'), secs = t => t.match(/<section[ >][\s\S]*?<\/section>/g) || [];

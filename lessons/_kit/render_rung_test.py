@@ -697,6 +697,7 @@ def write_page():
             f'Built {time.strftime("%Y-%m-%d")}.</p><div class="wrap"><table><tr><th>Strand</th><th>Step</th><th>Files</th></tr>{"".join(rows)}</table></div>'
             f'<h2>Steps with no check</h2><p>{H.escape(", ".join(missing)) or "None."}</p></main></body></html>')
     open(os.path.join(OUT, 'rung-tests.html'), 'w', encoding='utf-8').write(page)
+    import add_sitefb; add_sitefb.add(os.path.join(OUT, 'rung-tests.html'))     # Help and Feedback buttons: a rebuilt page keeps them
     p = os.path.join(OUT, 'index.json')
     data = json.load(open(p, encoding='utf-8')) if os.path.isfile(p) else {}
     data['rung_tests'] = dict(about='Pathway step checks (rung assessments): per strand and grade step, pre (optional), post Form A, post Form B '
