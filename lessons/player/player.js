@@ -1077,9 +1077,9 @@
     inn.classList.remove('filltight'); inn.classList.add('fillrow');
     const want = Math.min(150, A.h / rows.length * 0.82), INK = 6;
     const meet = () => rows.some((li, i) => { const a = inkBox(li), b = rows[i + 1] && inkBox(rows[i + 1]); return a && (b ? a.y + a.h > b.y + INK : a.y + a.h > A.y + A.h + 2); });
-    for (k = 1; ; k = Math.max(0.5, k * 0.94)) {
+    for (k = 1; ; k *= 0.94) {
       set(); drawn.forEach(li => minis(li).forEach(v => { v.style.maxHeight = '40px'; v.dataset.fillmh = '1'; }));     // first the words alone
-      if (k <= 0.5 || (drawn.every(li => slideRect(li).h >= want) && !meet())) break;
+      if (k <= 0.42 || ((k <= 0.5 || drawn.every(li => slideRect(li).h >= want)) && !meet())) break;
     }
     drawn.forEach(li => { const h = slideRect(li).h * 0.94, m = li.querySelector('.ymini'), V = minis(li); let c = h / k;
       for (let n = 0; n < 4; n++) { V.forEach(v => { v.style.maxHeight = Math.floor(c) + 'px'; }); const i = inkBox(m); if (!i || i.h <= h + 2) break; c *= h / i.h; } });
