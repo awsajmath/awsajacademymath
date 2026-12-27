@@ -1,6 +1,11 @@
 import json,re,sys
 from collections import OrderedDict
 D=json.load(open('/tmp/js/data.json'))['PACING']; WD=[(k,v['days']) for k,v in D['weekDates'].items() if v['days']]
+# four Kindergarten lessons share two short names on the site; the spec tells them apart
+_REN={(6,8):'1 more, 1 less (within 50)',(12,5):'1 more, 1 less (within 100)',(6,5):'Break apart into tens and ones (within 50)',(12,3):'Break apart into tens and ones (within 100)'}
+for _w in D['grades']['K']['weeks']:
+    for _t in _w['t'].values():
+        for _i in _t.get('st',[]): _i['n']=_REN.get((_i.get('b'),_i.get('s')),_i['n'])
 def nz(s):
     s=s.lower().replace('partition','break apart').replace('pictogram','picture graph').replace('recognise','recognize').replace('metre','meter').replace('litre','liter').replace('take away','subtract')
     s=re.sub(r'\b(the|a|an|using|with|and|of|to|on|in)\b',' ',s); return re.sub(r'[^a-z0-9]+','',s)

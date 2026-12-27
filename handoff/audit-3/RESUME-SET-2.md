@@ -26,3 +26,13 @@ The owner's words: "I don't want any of our changes to change the order we are d
 - MAP: the site has it in week 25 for Grade 1 and week 32 for Grade 4. The plans use week 30 for Grade 1 and leave Grade 4 as on the site.
 - Lessons that the site repeats after the last domain test are left out (they were taught before).
 - Nothing goes on the site without the owner's yes.
+
+## Whole-year plans, weeks 1 to 38 (27 December, last version)
+The owner's words: "But the plan should be fro weeks 1-38 as I want the coherent order and we will use for next year too".
+- `set-2/plan/*.year.json`, made by `year.py`, shown by `yearshow.py`, checked by `yearcheck.py`. In all 21 lists the tests and lessons keep the site's order; only added lessons, and lessons the site taught after their domain test, are in new places.
+- Domain test weeks, now to new: Kindergarten 10, 13, 16 or 17, 20, 30 to 11, 14, 19, 23, 35. Grade 1: 8, 14, 19, 25 to 10, 18, 26, 35. Grade 2: 9 or 10, 23, 27 or 28, 31 to 13, 27, 31, 35. Grade 3: 15, 16, 19, 30 or 31, 32 to 15, 16, 20, 32, 35. Grade 4: no change. Grade 5: 10, 16, 21, 26, 29 to 14, 20, 26, 29, 33. PK4 has no domain tests; the Term 1 assessment stays in week 15.
+- MAP is in week 30 in every plan. The site shows it in week 25 for Grade 1 and week 32 for Grade 4.
+- After the last test on purpose: Grade 1 Temperature (no standard) and, in Grade 5, the three Grade 6 lessons and four end-of-year lessons.
+- `jan-change.json`: what classes would repeat or miss if this plan went on the site in January, in the middle of the year. Grade 5 is the worst: up to 15 repeated and 12 missed.
+- The `*.keep.json` plans (weeks 1 to 14 as on the site, new from week 15) stay as the choice for this school year.
+- Nothing goes on the site without the owner's yes.
