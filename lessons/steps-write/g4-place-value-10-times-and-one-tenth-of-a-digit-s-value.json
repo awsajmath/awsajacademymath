@@ -53,6 +53,7 @@
   "answer": "900 ÷ 10 = 90."
  },
  "pre-0": {
+  "asks": {"n": 3, "2": "How much are 4 hundreds worth?"},
   "goal": "We find: the value of the 4 in 3,482.",
   "steps": [
    "Find the 4 in 3,482.",
@@ -68,6 +69,7 @@
   "answer": "The 4 is worth 400."
  },
  "pre-1": {
+  "asks": {"n": 3, "2": "How many strips fill 1 hundred?"},
   "goal": "We find: how many tens make 1 hundred.",
   "steps": [
    "Split 1 hundred into tens. Each strip is 1 ten.",
@@ -156,6 +158,7 @@
   "answer": "2,000 ÷ 10 = 200."
  },
  "warm-1": {
+  "asks": {"n": 6, "2": "Look at 3. Is it 4 or less, or 5 or more?"},
   "goal": "We find: 46,382 rounded to the nearest 1,000.",
   "steps": [
    "Circle the thousands digit: 6.",
@@ -223,6 +226,7 @@
   }
  },
  "ido-0": {
+  "asks": {"n": 4, "3": "The 5 is 1 place to the left. How many times greater is it?"},
   "goal": "We find: how many times 50 is 500.",
   "steps": [
    "The 5 in 50 is 5 tens.",
@@ -256,6 +260,7 @@
   "fill": ["10", "10", "10"]
  },
  "wedo-0": {
+  "asks": {"n": 4, "2": "Is the 4 in 400 to the left or right of the 4 in 40?"},
   "goal": "We find: how many times 40 is 400.",
   "steps": [
    "The 4 in 40 is 4 tens.",
@@ -289,6 +294,7 @@
   "fill": ["10", "10", "10"]
  },
  "youdo-0": {
+  "asks": {"n": 4, "3": "1 place to the left: how many times greater is the 6?"},
   "goal": "We find: how many times 60 is 600.",
   "steps": [
    "The 6 in 60 is 6 tens.",
@@ -322,6 +328,7 @@
   "fill": ["10", "10", "10"]
  },
  "youdo-1": {
+  "asks": {"n": 4, "3": "8 thousands is how many times 8 hundreds?"},
   "goal": "We find: how many times 800 is 8,000.",
   "steps": [
    "The 8 in 800 is 8 hundreds.",
@@ -355,6 +362,7 @@
   "fill": ["10", "10", "10"]
  },
  "youdo-2": {
+  "asks": {"n": 4, "3": "7 tens is how many times 7 ones?"},
   "goal": "We find: how many times 7 is 70.",
   "steps": [
    "The 7 in 7 is 7 ones.",
@@ -388,6 +396,7 @@
   "fill": ["10", "10", "10"]
  },
  "youdo-10": {
+  "asks": {"n": 4, "2": "The 2 in 200 is how many places to the left?"},
   "goal": "We find: how many times 20 is 200.",
   "steps": [
    "The 2 in 20 is 2 tens.",
@@ -542,6 +551,7 @@
   }
  },
  "wedo-1": {
+  "asks": {"n": 4, "3": "How many times 4 is 40?"},
   "goal": "We find: how many times 4 is 40.",
   "steps": [
    "The left 4 is in the tens: 4 tens = 40.",
@@ -574,6 +584,7 @@
   }
  },
  "wedo-4": {
+  "asks": {"n": 4, "2": "How many places to the left is the 3 in 3,000?"},
   "goal": "We decide: is 3,000 equal to 100 times 300?",
   "steps": [
    "The 3 in 300 is 3 hundreds.",

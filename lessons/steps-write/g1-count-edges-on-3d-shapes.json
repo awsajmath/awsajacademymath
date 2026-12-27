@@ -16,6 +16,7 @@
   "answer": "8 + 5 = 13."
  },
  "warm-2": {
+  "asks": {"n": 7, "2": "What number is 6 tens?"},
   "goal": "We find: 6 tens and 3 ones = ?",
   "steps": [
    "Count the tens in 10s: 10, 20, 30, 40, 50, 60.",
@@ -31,6 +32,7 @@
   "answer": "6 tens and 3 ones is 63."
  },
  "warm-1": {
+  "asks": {"n": 8, "6": "How many corners do you count?"},
   "goal": "We find: how many vertices the hexagon has.",
   "steps": [
    "A vertex is a corner, where 2 sides meet.",
@@ -219,6 +221,7 @@
   "answer": "The missing number is 55."
  },
  "pre-1": {
+  "asks": {"n": 3, "1": "How many circle faces does A have?"},
   "goal": "We find: the cone.",
   "steps": [
    "A cone has 1 circle face and a point.",
@@ -242,6 +245,7 @@
   }
  },
  "pre-2": {
+  "asks": {"n": 3, "1": "Does A have only flat faces?"},
   "goal": "We find: the shape with a curved surface.",
   "steps": [
    "A curved surface bends. It is not flat.",
@@ -265,6 +269,7 @@
   }
  },
  "wedo-0": {
+  "asks": {"n": 3, "2": "Which parts are the edges: corners, flat parts or lines?"},
   "goal": "We find: the cube that shows its edges.",
   "steps": [
    "A has marks on the corners. They are vertices.",
@@ -451,6 +456,7 @@
   "fill": ["12", "6"]
  },
  "youdo-7": {
+  "asks": {"n": 4, "2": "Which is more: 12 edges or 0 edges?"},
   "goal": "We find: 2 ways that work.",
   "steps": [
    "A cube has 12 edges.",
@@ -535,6 +541,7 @@
   "pic": {"fp": "z6wggx", "first": true, "make": [["Take a paper cone. Touch the top.", {"k": "own", "marks": [["dot", 77, 14, "b"]], "crop": [-30, 0, 214, 176]}], ["Put a finger on the edge at the bottom.", {"k": "own", "marks": [["path", "M14 141.5A63 20.2 0 0 1 140 141.5A63 20.2 0 0 1 14 141.5Z", "r"]], "crop": [-30, 0, 214, 176]}], ["Run your finger all the way around the edge. Does it bend?", {"k": "own", "marks": [["path", "M14 141.5A63 20.2 0 0 1 140 141.5A63 20.2 0 0 1 14 141.5Z", "r"], ["arrow", 50, 172, 104, 172]], "crop": [-30, 0, 214, 176]}]], "see": [["Look at the cone. Find the flat circle at the bottom.", {"k": "own", "crop": [-30, 0, 214, 176]}], ["Trace the edge around the circle.", {"k": "own", "marks": [["path", "M14 141.5A63 20.2 0 0 1 140 141.5A63 20.2 0 0 1 14 141.5Z", "r"]], "crop": [-30, 0, 214, 176]}], ["Touch the top. It is a point, not an edge.", {"k": "own", "marks": [["dot", 77, 14, "b"]], "crop": [-30, 0, 214, 176]}], ["So count the curved edges. Write the number.", {"k": "own", "marks": [["path", "M14 141.5A63 20.2 0 0 1 140 141.5A63 20.2 0 0 1 14 141.5Z", "r"], ["t", 77, 100, "?", "o", 30]], "crop": [-30, 0, 214, 176]}]], "write": [{"k": "own", "marks": [["path", "M14 141.5A63 20.2 0 0 1 140 141.5A63 20.2 0 0 1 14 141.5Z", "r"]], "crop": [-30, 0, 214, 176]}, {"k": "own", "marks": [["dot", 77, 14, "b"]], "crop": [-30, 0, 214, 176]}, {"k": "own", "marks": [["path", "M14 141.5A63 20.2 0 0 1 140 141.5A63 20.2 0 0 1 14 141.5Z", "r"]], "crop": [-30, 0, 214, 176]}, {"k": "own", "marks": [["path", "M14 141.5A63 20.2 0 0 1 140 141.5A63 20.2 0 0 1 14 141.5Z", "b"], ["t", 77, 100, "1", "b", 46]], "crop": [-30, 0, 214, 176]}]}
  },
  "youdo-10": {
+  "asks": {"n": 4, "1": "How many edges does shape B have?"},
   "goal": "We find: all the answers that work.",
   "steps": [
    "A: 12 edges.",

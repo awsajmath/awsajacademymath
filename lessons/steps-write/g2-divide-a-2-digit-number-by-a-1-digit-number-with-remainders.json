@@ -15,6 +15,7 @@
   "answer": "Half of 16 = 8."
  },
  "warm-3": {
+  "asks": {"n": 3, "1": "Which is less: 4 tens or 5 tens?"},
   "goal": "We find: <, > or = for 345 and 354.",
   "steps": [
    "The hundreds are the same. Compare the tens: 4 and 5.",
@@ -267,6 +268,7 @@
   "answer": "35 + 24 = 59."
  },
  "pre-2": {
+  "asks": {"n": 3, "1": "Which number in the count is past 25?"},
   "goal": "We find: the multiple of 3 just below 25.",
   "steps": [
    "Count in 3s: 3, 6, 9, 12, 15, 18, 21, 24, 27.",
@@ -319,6 +321,7 @@
   "seePics": [-1, -1, -1, {"k": "gk", "p": [["grp", 8, 4, {"k": "ring"}], ["row", ["cu", [[2, "b"]], {"per": 11}], ["t", "less than 4?"]]]}, -1]
  },
  "wedo-3": {
+  "asks": {"n": 6, "4": "5 are left. Can we make 1 more group of 4?"},
   "goal": "We find: the remainder that is not possible when we divide by 4.",
   "steps": [
    "A remainder must be less than 4.",
@@ -337,6 +340,7 @@
   "keep": [-1, 0, 1, 2, 3, {"k": "gk", "p": [["opt", ["a) 1", "b) 3", ["c) 5", "now"]]], ["cu", [[4, "r"]], {"per": 4}], ["cu", [[1, "r"], [3, "e"]], {"per": 4}]]}]
  },
  "youdo-4": {
+  "asks": {"n": 6, "3": "4 are left. Can we make 1 more group of 4?"},
   "goal": "We find: all the remainders that are possible when we divide by 4.",
   "steps": [
    "A remainder must be less than 4.",
@@ -420,6 +424,7 @@
   "keep": [{"k": "gk", "p": [["cu", [[23, "r"]], {"per": 10}]]}, {"k": "grp", "n": 4, "each": 5, "left": 3}, [{"k": "grp", "n": 4, "each": 5, "left": 3}, {"k": "eq", "rows": ["3 is less than 5"]}], [{"k": "grp", "n": 4, "each": 5, "left": 3}, {"k": "eq", "rows": ["23 ÷ 5 = 4 r 3"]}, {"k": "gk", "p": [["opt", ["Yes", ["No", "now"]], {"per": 4}]]}]]
  },
  "youdo-8": {
+  "asks": {"n": 5, "2": "7 are left. Can we make 1 more group of 5?"},
   "goal": "We find: the remainder that is not possible when we divide by 5.",
   "steps": [
    "A remainder must be less than 5.",

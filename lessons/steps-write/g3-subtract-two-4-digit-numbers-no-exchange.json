@@ -16,6 +16,7 @@
   "answer": "8 − 3 = 5."
  },
  "warm-2": {
+  "asks": {"n": 3, "1": "How many dirhams do the coins make?"},
   "goal": "We find: the total of QR 10, QR 5, 50 dh and 25 dh.",
   "steps": [
    "Count on the notes: QR 10, QR 15.",
@@ -47,6 +48,7 @@
   "answer": "6 × 8 = 48."
  },
  "warm-1": {
+  "asks": {"n": 4, "1": "Which hour has the short hand gone past?"},
   "goal": "We find: what time the clock shows.",
   "steps": [
    "Count in 5s from 12 to the long hand: 5, 10, 15, 20, 25, 30, 35, 40, 45.",
@@ -302,6 +304,7 @@
   "answer": "8,061 − 3,060 = 5,001."
  },
  "warm-3": {
+  "asks": {"n": 4, "3": "Which fraction does the open side face?"},
   "goal": "We find: the sign between 3/8 and 5/8.",
   "steps": [
    "Draw 2 bars the same length, each in 8 equal parts.",
@@ -338,6 +341,7 @@
   "seePics": [{"k": "gk", "p": ["t", "Find how many tickets are for away fans.", "k", 26]}, {"k": "story", "nums": ["3,658", "3,443"], "q": "Find how many tickets are for away fans."}, {"k": "bar", "rows": [{"parts": [[3443, "3,443", "r"], [402.38, "?", "o", "d"]], "top": "3,658"}]}, [{"k": "bar", "rows": [{"parts": [[3443, "3,443", "r"], [402.38, "?", "o", "d"]], "top": "3,658"}]}, {"k": "eq", "rows": ["3,658 − 3,443 = ?"]}], {"k": "col", "op": "−", "rows": ["3,658", "3,443"], "ans": "?", "heads": true, "hi": [0]}, [{"k": "bar", "rows": [{"parts": [[3443, "3,443", "r"], [402.38, "?", "o", "d"]], "top": "3,658"}]}, {"k": "eq", "rows": ["3,658 − 3,443 = ?"]}]]
  },
  "pre-1": {
+  "asks": {"n": 3, "1": "Which digit of 4,562 goes in each column?"},
   "goal": "We find: the hundreds in 4,562.",
   "steps": [
    "Write 4,562 in a place value chart.",

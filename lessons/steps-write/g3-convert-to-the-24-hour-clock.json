@@ -33,6 +33,7 @@
   "keep": [{"k": "gk", "p": [["row", ["clk", 12, 0, {"a": [0, 60]}], ["t", "1 minute = 60 seconds", "k", 30]]]}, 0, {"k": "open", "stops": ["0", "60", "120", "?"], "jumps": [[0, 1, "60"], [1, 2, "60"], [2, 3, "60"]]}, {"k": "bar", "rows": [{"parts": [[60, "60", "g"], [60, "60", "g"], [60, "60", "g"]], "top": "180 seconds"}]}]
  },
  "ido-0": {
+  "asks": {"n": 4, "1": "How do we write the hour 8 with 2 digits?"},
   "goal": "We find: 8:45 a.m. on the 24-hour clock.",
   "steps": [
    "Find 8:45 a.m. on the day line. It is before 12 noon.",
@@ -65,6 +66,7 @@
   "answer": "8:45 p.m. is 20:45."
  },
  "ido-2": {
+  "asks": {"n": 4, "1": "What is midnight on the 24-hour clock?"},
   "goal": "We find: 12:41 a.m. on the 24-hour clock.",
   "steps": [
    "Find 12:41 a.m. on the day line. It is just after midnight.",
@@ -97,6 +99,7 @@
   "answer": "3:15 p.m. is 15:15."
  },
  "wedo-1": {
+  "asks": {"n": 4, "1": "It is a.m. Does the hour 7 change?"},
   "goal": "We find: 7:05 a.m. on the 24-hour clock.",
   "steps": [
    "Find 7:05 a.m. on the day line. It is before 12 noon.",
@@ -113,6 +116,7 @@
   "answer": "7:05 a.m. is 07:05."
  },
  "wedo-2": {
+  "asks": {"n": 5, "3": "What is wrong with 22:10?"},
   "goal": "We decide: is 10:22 a.m. the same as 22:10?",
   "steps": [
    "Hours come first, then minutes.",
@@ -144,6 +148,7 @@
   }
  },
  "wedo-3": {
+  "asks": {"n": 5, "1": "What time is 1 hour after 11:30 p.m.?"},
   "goal": "We find: the time 1 hour 15 minutes after 11:30 p.m., on the 24-hour clock.",
   "steps": [
    "Start at 11:30 p.m.",
@@ -178,6 +183,7 @@
   "answer": "4:00 p.m. is 16:00."
  },
  "youdo-1": {
+  "asks": {"n": 4, "1": "It is a.m. Do we add 12 to the hour?"},
   "goal": "We find: 9:30 a.m. on the 24-hour clock.",
   "steps": [
    "Find 9:30 a.m. on the day line. It is before 12 noon.",
@@ -227,6 +233,7 @@
   "fill": ["18"]
  },
  "youdo-3": {
+  "asks": {"n": 4, "2": "Is 02:35 a.m. or p.m.?"},
   "goal": "We decide: which time is 2:35 p.m.",
   "steps": [
    "It is p.m. Count on 12 hours: 2 + 12 = 14.",
@@ -244,6 +251,7 @@
   "keep": [1, 2, 3, {"k": "gk", "p": [["nl", 0, 24, 1, {"l": [0, 6, 9, 18, 21], "j": [[2, 14, "+12", 0]], "m": {"2": "r", "14": "b"}}], ["eq", "2 + 12 = {b:14}", 36], ["opt", ["a) 02:35", "b) 12:35", ["c) 14:35", "now"], "d) 20:35"], {"per": 4}]]}]
  },
  "youdo-4": {
+  "asks": {"n": 4, "1": "What is 12 noon on the 24-hour clock?"},
   "goal": "We find: 12:15 p.m. on the 24-hour clock.",
   "steps": [
    "Find 12:15 p.m. on the day line. It is just after 12 noon.",
@@ -260,6 +268,7 @@
   "answer": "12:15 p.m. is 12:15."
  },
  "youdo-5": {
+  "asks": {"n": 4, "2": "What time starts the day on the 24-hour clock?"},
   "goal": "We decide: is midnight 24:00?",
   "steps": [
    "Find midnight on the day line.",
@@ -295,6 +304,7 @@
   "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["?"]}]], "write": [{"k": "eq", "rows": ["?"]}, {"k": "eq", "rows": ["?"]}, {"k": "eq", "rows": ["?"]}, {"k": "eq", "rows": ["?"]}]}
  },
  "youdo-7": {
+  "asks": {"n": 4, "2": "What time do we get if we add 12?"},
   "boxes": ["08:00", "p.m."],
   "goal": "We decide: why ‘always add 12’ is wrong.",
   "steps": [
@@ -330,6 +340,7 @@
   "keep": [{"k": "line", "lo": 0, "hi": 24, "step": 1, "lab": [0, 12, 24], "pts": [[12, "noon", "g"], [17.833333333333332, "5:50 p.m.", "r"]], "jumps": []}, {"k": "line", "lo": 0, "hi": 24, "step": 1, "lab": [0, 5, 12, 17, 24], "pts": [[12, "noon", "g"]], "jumps": [[5, 17, "+12"]]}, {"k": "gk", "p": [["row", ["dig", "5:50"], ["t", "→", "k", 40], ["dig", "?:50"], {"gap": 30}]]}, {"k": "gk", "p": [["row", ["clk", 5, 50, {"lab": "5:50 p.m."}], ["t", "=", "k", 40], ["dig", "17:50"], {"gap": 30}]]}]
  },
  "exit-1": {
+  "asks": {"n": 4, "1": "How do we write the hour 6 with 2 digits?"},
   "goal": "We find: 6:10 a.m. on the 24-hour clock.",
   "steps": [
    "Find 6:10 a.m. on the day line. It is before 12 noon.",
@@ -364,6 +375,7 @@
   "answer": "7:40 p.m. is 19:40."
  },
  "youdo-9": {
+  "asks": {"n": 5, "2": "It is a.m. Does the hour 10 change?"},
   "goal": "We find: the morning time on the 24-hour clock.",
   "steps": [
    "Read the clock: 10:25.",
@@ -463,6 +475,7 @@
   "answer": "7 × 8 = 56."
  },
  "pre-2": {
+  "asks": {"n": 4, "1": "Which number has the short hand gone past?"},
   "goal": "We find: what time the clock shows.",
   "steps": [
    "Count in 5s from 12 to the long hand: 5, 10, 15.",
@@ -513,6 +526,7 @@
   "answer": "425 + 138 = 563."
  },
  "pre-0": {
+  "asks": {"n": 3, "1": "Is after 12 noon a.m. or p.m.?"},
   "goal": "We decide: a.m. or p.m. for 2:30, when school ends?",
   "steps": [
    "School ends after lunch.",

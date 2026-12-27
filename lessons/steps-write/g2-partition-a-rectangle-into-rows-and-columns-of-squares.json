@@ -14,6 +14,7 @@
   "answer": "12"
  },
  "warm-0": {
+  "asks": {"n": 5, "1": "Look at the short hand. Which hour does it point to?"},
   "goal": "We decide: which time the clock shows.",
   "steps": [
    "The long hand points to 12. That means o’clock.",
@@ -206,6 +207,7 @@
   "answer": "26 dirhams"
  },
  "warm-1": {
+  "asks": {"n": 4, "0": "How many tally marks are in a gate?"},
   "goal": "We find: how many tally marks there are.",
   "steps": [
    "Each gate is 5 marks: 4 marks and 1 across.",
@@ -263,6 +265,7 @@
   }
  },
  "pre-2": {
+  "asks": {"n": 4, "2": "Which is wider: part 1 or part 3?"},
   "goal": "We decide: are the parts the same size?",
   "steps": [
    "Part 1 is thin.",
@@ -445,6 +448,7 @@
   }
  },
  "youdo-6": {
+  "asks": {"n": 4, "2": "There are 2 rows of 8. How many squares is that?"},
   "goal": "We find: one that works.",
   "steps": [
    "Draw 1 row of 8 squares.",
@@ -528,6 +532,7 @@
   }
  },
  "wedo-2": {
+  "asks": {"n": 4, "2": "Which part is the widest?"},
   "goal": "We decide: are these same-size squares?",
   "steps": [
    "Look at the parts in the top row.",
@@ -559,6 +564,7 @@
   }
  },
  "youdo-4": {
+  "asks": {"n": 4, "2": "Put one part on the others. Does it fit exactly?"},
   "goal": "We decide: are these same-size squares?",
   "steps": [
    "Each part has 4 equal sides. The parts are squares.",

@@ -34,6 +34,7 @@
   "answer": "100 − 30 = 70."
  },
  "pre-1": {
+  "asks": {"n": 3, "1": "Start at 10. How do we count on with the other coins?"},
   "goal": "We find: the total of 10 dh, 10 dh, 10 dh and 5 dh.",
   "steps": [
    "Start with the biggest coin: 10 dh.",
@@ -49,6 +50,7 @@
   "answer": "The total is 35 dirhams."
  },
  "ido-1": {
+  "asks": {"n": 3, "1": "Start at 50. How do we count on with the other coins?"},
   "goal": "We find: how much money in all.",
   "steps": [
    "Start with the biggest coin: 50 dh.",
@@ -64,6 +66,7 @@
   "answer": "The total is 91 dirhams."
  },
  "ido-2": {
+  "asks": {"n": 3, "0": "Count only the notes. How many riyals are there?"},
   "goal": "We find: how much money in all.",
   "steps": [
    "Count on the notes: QR 5, QR 6.",
@@ -80,6 +83,7 @@
   "answer": "The total is 6 riyals and 66 dirhams."
  },
  "wedo-0": {
+  "asks": {"n": 3, "0": "Which coin do we start with?"},
   "goal": "We find: how much money in all.",
   "steps": [
    "Start with the biggest coin: 25 dh.",
@@ -95,6 +99,7 @@
   "answer": "The total is 75 dirhams."
  },
  "wedo-1": {
+  "asks": {"n": 3, "1": "We counted the notes. How do we count on the coins?"},
   "goal": "We find: how much money in all.",
   "steps": [
    "Count the QR 1 notes: QR 1, QR 2.",
@@ -111,6 +116,7 @@
   "answer": "The total is 2 riyals and 66 dirhams."
  },
  "youdo-0": {
+  "asks": {"n": 3, "1": "Start at 10. How do we count on with the other coins?"},
   "goal": "We find: how much money in all.",
   "steps": [
    "Start with the biggest coin: 10 dh.",
@@ -126,6 +132,7 @@
   "answer": "The total is 27 dirhams."
  },
  "youdo-3": {
+  "asks": {"n": 3, "0": "Count only the notes. How many riyals are there?"},
   "goal": "We find: how much money in all.",
   "steps": [
    "Count on the notes: QR 10, QR 15.",
@@ -158,6 +165,7 @@
   "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["?"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["?"]}], [{"k": "own"}, {"k": "eq", "rows": ["?"]}], [{"k": "own"}, {"k": "eq", "rows": ["?"]}], [{"k": "own"}, {"k": "eq", "rows": ["50 dh, 25 dh", "25 dh, 25 dh, 10 dh, 10 dh, 5 dh"]}]]}
  },
  "youdo-2": {
+  "asks": {"n": 2, "0": "Start with the biggest note. How do we count on?"},
   "goal": "We find: how much money in all.",
   "steps": [
    "Count on the notes: QR 5, QR 6, QR 7.",
@@ -172,6 +180,7 @@
   "answer": "The total is 7 riyals."
  },
  "ido-0": {
+  "asks": {"n": 5, "2": "1 riyal is 100 dirhams. How many dirhams are 5 riyals?"},
   "goal": "We find: the money with the greater value.",
   "steps": [
    "Read the units: QR 5 and 50 dh.",
@@ -205,6 +214,7 @@
   }
  },
  "wedo-2": {
+  "asks": {"n": 4, "3": "Which is more: 150 dirhams or 45 dirhams?"},
   "goal": "We find: who has more money.",
   "steps": [
    "Count Mo's coins in 50s: 50, 100, 150.",
@@ -255,6 +265,7 @@
   "answer": "Circle 50 dh and 25 dh."
  },
  "youdo-1": {
+  "asks": {"n": 4, "1": "How many dirhams are the same as 1 riyal?"},
   "goal": "We find: the money with the greater value.",
   "steps": [
    "Read the units: QR 1 and 50 dh.",
@@ -287,6 +298,7 @@
   }
  },
  "exit-0": {
+  "asks": {"n": 3, "1": "We counted the notes. How do we count on the coins?"},
   "goal": "We find: how much money in all.",
   "steps": [
    "Count on the notes: QR 5, QR 6, QR 7.",
@@ -321,6 +333,7 @@
   "answer": "Circle 50 dh and 10 dh."
  },
  "youdo-5": {
+  "asks": {"n": 4, "1": "Look at B. Are there 2 riyals and 35 dirhams?"},
   "goal": "We find: the set that shows 2 riyals and 35 dirhams.",
   "steps": [
    "Check C: 2 riyals. 25 + 5 = 30. C has 30 dirhams, not 35.",
@@ -494,6 +507,7 @@
   "box": ["25"]
  },
  "pre-2": {
+  "asks": {"n": 3, "1": "Which coin has the longer bar?"},
   "goal": "We find: the coin with the greater value.",
   "steps": [
    "Read each coin: 5 dirhams and 50 dirhams.",

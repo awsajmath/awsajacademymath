@@ -97,6 +97,7 @@
   "answer": "12 × 2 = 24."
  },
  "pre-2": {
+  "asks": {"n": 3, "1": "Is 18 in the 3s count?"},
   "goal": "We decide: is 18 a multiple of 3?",
   "steps": [
    "Count in 3s: 3, 6, 9, 12, 15, 18.",
@@ -179,6 +180,7 @@
   "answer": "8 × 6 = 48 and 48 ÷ 6 = 8."
  },
  "wedo-2": {
+  "asks": {"n": 6, "2": "Which of the choices are in the 6s count?"},
   "goal": "We find: all the multiples of 6.",
   "steps": [
    "Count in 6s: 6, 12, 18, 24, 30.",
@@ -199,6 +201,7 @@
   "makePics": [-1, {"k": "gk", "p": [["row", ["col", ["grid", 1, 6, {"f": [[0, 0, "r"], [0, 1, "r"], [0, 2, "r"], [0, 3, "r"], [0, 4, "r"], [0, 5, "r"]]}], ["t", "6", "k", 26]], ["col", ["grid", 1, 6, {"f": [[0, 0, "b"], [0, 1, "b"], [0, 2, "b"], [0, 3, "b"], [0, 4, "b"], [0, 5, "b"]]}], ["t", "12", "k", 26]], ["col", ["grid", 1, 6, {"f": [[0, 0, "r"], [0, 1, "r"], [0, 2, "r"], [0, 3, "r"], [0, 4, "r"], [0, 5, "r"]]}], ["t", "18", "k", 26]], ["col", ["grid", 1, 6, {"f": [[0, 0, "b"], [0, 1, "b"], [0, 2, "b"], [0, 3, "b"], [0, 4, "b"], [0, 5, "b"]]}], ["t", "24", "k", 26]], ["col", ["grid", 1, 6, {"f": [[0, 0, "r"], [0, 1, "r"], [0, 2, "r"], [0, 3, "r"], [0, 4, "r"], [0, 5, "r"]]}], ["t", "30", "k", 26]], {"gap": 14}]]}, [{"k": "line", "lo": 0, "hi": 30, "step": 6, "lab": [0, 6, 12, 18, 24, 30], "jumps": [[0, 6, "+6"], [6, 12, "+6"], [12, 18, "+6"], [18, 24, "+6"], [24, 30, "+6"]]}, {"k": "cards", "items": ["12", "15", "24", "27"], "w": 4}]]
  },
  "wedo-3": {
+  "asks": {"n": 6, "3": "Which number is in the 3s but not in the 6s?"},
   "goal": "We decide: are all multiples of 3 multiples of 6?",
   "steps": [
    "Count in 3s: 3, 6, 9, 12.",
@@ -266,6 +269,7 @@
   "answer": "10 × 6 = 60 and 10 × 9 = 90."
  },
  "youdo-3": {
+  "asks": {"n": 5, "3": "How many jumps of 9 did we make to 63?"},
   "goal": "We find: 36 ÷ 6 = ? and 63 ÷ 9 = ?",
   "steps": [
    "Count up in 6s to 36: 6, 12, 18, 24, 30, 36.",
@@ -301,6 +305,7 @@
   "answer": "6 × 6 is double 6 × 3, so we circle b."
  },
  "youdo-5": {
+  "asks": {"n": 5, "2": "Is 4 × 9 = 32 true? What did we count?"},
   "goal": "We decide: true or false, for each one.",
   "steps": [
    "6 × 6: 6, 12, 18, 24, 30, 36. True.",
@@ -404,6 +409,7 @@
   "pic": {"first": true, "make": [["Make 3 rows of 3 counters: 9.", {"k": "arr", "r": 3, "c": 3}], ["Make the same again beside it. Now it is 3 rows of 6. How many?", {"k": "arr", "r": 3, "c": 6, "cuts": [3]}], ["Make it a third time. Now it is 3 rows of 9. How many?", {"k": "arr", "r": 3, "c": 9, "cuts": [3, 6]}]], "see": [["Draw 3 rows of 3 dots. That is 9.", {"k": "arr", "r": 3, "c": 3, "top": "3 × 3 = 9"}], ["Draw the same again. 3 rows of 6 is double 9. How many?", {"k": "arr", "r": 3, "c": 6, "cuts": [3], "top": "3 × 6 = ?"}], ["Draw it a third time. 3 rows of 9 is triple 9. How many?", {"k": "arr", "r": 3, "c": 9, "cuts": [3, 6], "top": "3 × 9 = ?"}]], "write": [{"k": "arr", "r": 3, "c": 3, "top": "3 × 3 = 9"}, {"k": "arr", "r": 3, "c": 6, "cuts": [3], "top": "3 × 6 = 18"}, {"k": "arr", "r": 3, "c": 9, "cuts": [3, 6], "top": "3 × 9 = 27"}, {"k": "eq", "rows": ["3 × 6 = 18", "3 × 9 = 27"]}]}
  },
  "youdo-9": {
+  "asks": {"n": 5, "3": "How many jumps of 9 did we make to 45?"},
   "goal": "We find: 24 ÷ 6 = ? and 45 ÷ 9 = ?",
   "steps": [
    "Count up in 6s to 24: 6, 12, 18, 24.",

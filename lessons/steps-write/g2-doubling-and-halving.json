@@ -47,6 +47,7 @@
   "answer": "Half of 6 = 3."
  },
  "warm-2": {
+  "asks": {"n": 3, "1": "Count on from 10. What do we say for each coin?"},
   "goal": "We find: the total of 10 dh, 10 dh, 5 dh and 1 dh.",
   "steps": [
    "Start with the biggest coin: 10 dh.",
@@ -62,6 +63,7 @@
   "answer": "The total is 26 dirhams."
  },
  "warm-1": {
+  "asks": {"n": 9, "5": "We have 50. What do we say when we add a one?"},
   "goal": "We find: the number the tens and ones show.",
   "steps": [
    "Count the tens in 10s: 10, 20, 30, 40, 50.",
@@ -203,6 +205,7 @@
   "answer": "14 ÷ 2 = 7. Half of 4 = 2."
  },
  "warm-3": {
+  "asks": {"n": 3, "1": "Which hour has the short hand gone past?"},
   "goal": "We find: what time the clock shows.",
   "steps": [
    "The long hand points to 6. It has gone half way around: half past.",
@@ -303,6 +306,7 @@
   "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["? → ? → 3"]}]], "write": [{"k": "eq", "rows": ["? → ? → 3"]}, {"k": "eq", "rows": ["? → 6 → 3"]}, {"k": "eq", "rows": ["12 → 6 → 3"]}, {"k": "eq", "rows": ["12 → 6 → 3", "20 → 10 → 5"]}]}
  },
  "pre-2": {
+  "asks": {"n": 4, "3": "One part has 4 and one has 3. Are they the same?"},
   "goal": "We decide: are the 2 parts equal?",
   "steps": [
    "Count the first part. It has 4.",

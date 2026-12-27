@@ -858,6 +858,15 @@
   "grade G2: g2-add-and-subtract-100s, g2-add-and-subtract-10s, g2-add-and-subtract-1s, g2-add-within-20-pick-a-fast-way, g2-subtract-within-20-think-of-the-add-fact": "Add and subtract within 20; 1s, 10s and 100s",
   "grade G2: g2-add-and-subtract-1s, g2-add-within-20-pick-a-fast-way, g2-subtract-within-20-think-of-the-add-fact, k-near-doubles": "Add and subtract within 20; add and subtract 1s",
   "grade G2: g2-add-up-to-four-two-digit-numbers, g2-estimate-answers, g2-inverse-operations, g2-subtract-a-2-digit-number-from-a-3-digit-number": "Estimate, check, and add up to four numbers",
-  "grade G2: g2-apply-number-bonds-within-10, k-find-and-make-number-bonds-to-20": "Number bonds to 10 and to 20"
+  "grade G2: g2-apply-number-bonds-within-10, k-find-and-make-number-bonds-to-20": "Number bonds to 10 and to 20",
+  "grade G1: g1-add-three-1-digit-numbers": "Add three numbers",
+  "grade G5: g5-add-and-subtract-decimals, g5-divide-decimals-by-integers, g5-multiply-decimals-by-decimals, g5-multiply-decimals-by-integers": "Multiply and divide decimals; add and subtract",
+  "grade G5: g5-add-and-subtract-any-two-fractions, g5-add-mixed-numbers, g5-multi-step-problems, g5-subtract-mixed-numbers": "Add and subtract fractions; multi-step problems",
+  "grade G3: g2-compare-and-order-unit-fractions, g3-compare-and-order-non-unit-fractions, g3-understand-the-numerators-of-non-unit-fractions, g3-understand-the-whole": "Parts of a fraction; compare fractions",
+  "grade G3: g2-equivalent-fractions-as-bar-models, g3-equivalent-fraction-families, g3-equivalent-fractions-on-a-number-line, g3-understand-improper-fractions": "Improper and equivalent fractions",
+  "grade G2: g1-subtract-two-2-digit-numbers-across-a-10, g2-add-two-numbers-across-a-10, g2-add-two-numbers-across-a-100, g2-subtract-two-numbers-across-a-10, g2-subtract-two-numbers-no-exchange": "Add across a 10 or 100; subtract across a 10",
+  "grade G2: g2-add-2-digit-and-3-digit-numbers, g2-add-up-to-four-two-digit-numbers, g2-estimate-answers, g2-subtract-a-2-digit-number-from-a-3-digit-number, g2-subtract-two-numbers-across-a-100": "Subtract across a 100; estimate; add up to four numbers",
+  "grade G2: g2-inverse-operations": "Check your work with the inverse",
+  "grade G4: g3-multiply-a-2-digit-number-by-a-1-digit-number, g3-multiply-a-3-digit-number-by-a-1-digit-number, g4-multiply-a-2-digit-number-by-a-2-digit-number-area-model": "Multiply by 1-digit and 2-digit numbers"
  }
 }

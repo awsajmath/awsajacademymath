@@ -1,5 +1,6 @@
 {
  "warm-2": {
+  "asks": {"n": 3, "1": "How much do 50 dh and 25 dh make?"},
   "goal": "We find: the total of QR 1, 50 dh and 25 dh.",
   "steps": [
    "Start with the note: QR 1.",
@@ -124,6 +125,7 @@
   "answer": "There are 8 choices."
  },
  "pre-2": {
+  "asks": {"n": 4, "2": "Does 3 + 2 show equal groups?"},
   "goal": "We decide: which shows 3 groups of 2: 3 + 2 or 3 × 2?",
   "steps": [
    "Equal groups means multiply.",
@@ -303,6 +305,7 @@
   "answer": "There are 12 combinations."
  },
  "warm-1": {
+  "asks": {"n": 5, "3": "Where does the long hand point at 5:10?"},
   "goal": "We decide: which time the clock shows.",
   "steps": [
    "Count in 5s from 12 to the long hand: 5, 10, 15, 20, 25.",
@@ -440,6 +443,7 @@
   "answer": "3 × 6 = 18. We can make 18 ice creams."
  },
  "youdo-7": {
+  "asks": {"n": 5, "3": "What changes: the food or only the order?"},
   "goal": "We decide: are the 2 combinations the same?",
   "steps": [
    "First: the filling is cheese and the bread is white.",

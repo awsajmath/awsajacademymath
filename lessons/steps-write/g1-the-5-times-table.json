@@ -15,6 +15,7 @@
   "answer": "8 + 2 = 10."
  },
  "warm-1": {
+  "asks": {"n": 3, "1": "We have 10. What do we get with one more ten?"},
   "goal": "We find: how much money is 2 coins of 10 dh?",
   "steps": [
    "Each coin is 10 dh.",
@@ -30,6 +31,7 @@
   "answer": "The 2 coins make 20 dirhams."
  },
  "warm-2": {
+  "asks": {"n": 4, "2": "Which is more: 7 tens or 5 tens?"},
   "goal": "We find: the greater number, 75 or 57.",
   "steps": [
    "Look at the tens.",
@@ -117,6 +119,7 @@
   "answer": "5 + 5 + 5 = 15."
  },
  "ido-0": {
+  "asks": {"n": 4, "1": "Each hand has 5 fingers. How many on 3 hands?"},
   "goal": "We find: how many fingers? We count in 5s.",
   "steps": [
    "Each hand has 5 fingers.",
@@ -186,6 +189,7 @@
   "answer": "4 × 5 = 20."
  },
  "wedo-2": {
+  "asks": {"n": 5, "3": "Which is less: 7 groups of 5 or 8 groups of 5?"},
   "goal": "We decide: <, > or = for 7 × 5 and 5 × 8.",
   "steps": [
    "5 × 8 is the same as 8 × 5.",
@@ -204,6 +208,7 @@
   "answer": "7 × 5 < 5 × 8."
  },
  "wedo-3": {
+  "asks": {"n": 4, "2": "How many fives make 40?"},
   "goal": "We find: ? = 9 × 5 and 40 = 5 × ?",
   "steps": [
    "Count in 5s, 9 times: 5, 10, 15, 20, 25, 30, 35, 40, 45.",
@@ -221,6 +226,7 @@
   "answer": "45 = 9 × 5 and 40 = 5 × 8."
  },
  "youdo-0": {
+  "asks": {"n": 3, "1": "How many are in 2 rows of 5?"},
   "goal": "We find: how many stars?",
   "steps": [
    "There are 2 rows of 5.",
@@ -285,6 +291,7 @@
   "fill": ["20", "25"]
  },
  "youdo-3": {
+  "asks": {"n": 5, "2": "How much is 5 groups of 0?"},
   "goal": "We find: ? = 11 × 5, 35 = ? × 5, 5 × 0 = ?, 10 = 5 × ?",
   "steps": [
    "11 × 5: count in 5s, 11 times. We land on 55.",
@@ -303,6 +310,7 @@
   "answer": "55 = 11 × 5, 35 = 7 × 5, 5 × 0 = 0 and 10 = 5 × 2."
  },
  "youdo-4": {
+  "asks": {"n": 4, "3": "How big is each jump on the number line?"},
   "goal": "We find: which times-table the number line shows.",
   "steps": [
    "Look at the jumps: 0, 5, 10, 15.",
@@ -371,6 +379,7 @@
   "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["6 sandwiches cost ? dh. Change: ? dh"]}]], "write": [{"k": "eq", "rows": ["6 sandwiches cost ? dh. Change: ? dh"]}, {"k": "eq", "rows": ["6 sandwiches cost 30 dh. Change: ? dh"]}, {"k": "eq", "rows": ["6 sandwiches cost 30 dh. Change: 20 dh"]}, {"k": "eq", "rows": ["6 sandwiches cost 30 dh. Change: 20 dh", "9 sandwiches cost 45 dh. Change: 5 dh"]}]}
  },
  "youdo-7": {
+  "asks": {"n": 4, "1": "Where do we land after 7 jumps of 5?"},
   "goal": "We decide: is Asma right that 5 × 7 = 30?",
   "steps": [
    "5 × 7 is the same as 7 × 5.",
@@ -423,6 +432,7 @@
   "answer": "There are 25 dirhams. 5 × 5 = 25."
  },
  "youdo-8": {
+  "asks": {"n": 5, "3": "Which is more: 9 groups of 5 or 6 groups of 5?"},
   "goal": "We decide: <, > or = for 5 × 9 and 6 × 5.",
   "steps": [
    "5 × 9 is the same as 9 × 5.",
@@ -443,6 +453,7 @@
   "pic": {"fp": "3siggl", "first": true, "make": [["Make 9 rows of 5 counters.", {"k": "gk", "p": [["row", ["col", ["arr", 9, 5, {}], ["t", "9 groups of 5", "k", 24]]]]}], ["Next to it, make 6 rows of 5 counters.", {"k": "gk", "p": [["row", ["col", ["arr", 9, 5, {}], ["t", "9 groups of 5", "k", 24]], ["col", ["arr", 6, 5, {}], ["t", "6 groups of 5", "k", 24]], {"gap": 60}]]}], ["Which has more rows of 5?", {"k": "gk", "p": [["row", ["col", ["arr", 9, 5, {}], ["t", "9 groups of 5", "k", 24]], ["col", ["arr", 6, 5, {}], ["t", "6 groups of 5", "k", 24]], {"gap": 60}]]}]], "see": [["Turn 5 × 9 around. It is the same as 9 × 5.", {"k": "gk", "p": [["row", ["col", ["arr", 5, 9, {}], ["t", "5 × 9", "k", 24]], ["t", "=", "k", 40], ["col", ["arr", 9, 5, {}], ["t", "9 × 5", "k", 24]]]]}], ["9 × 5 is 9 groups of 5. 6 × 5 is 6 groups of 5.", {"k": "gk", "p": [["row", ["col", ["arr", 9, 5, {}], ["t", "9 groups of 5", "k", 24]], ["col", ["arr", 6, 5, {}], ["t", "6 groups of 5", "k", 24]], {"gap": 60}]]}], ["Every group has 5. Which side has more groups?", {"k": "gk", "p": [["row", ["col", ["arr", 9, 5, {}], ["t", "9 groups of 5", "k", 24]], ["col", ["arr", 6, 5, {}], ["t", "6 groups of 5", "k", 24]], {"gap": 60}]]}], ["So circle <, > or =.", {"k": "gk", "p": [["cmp", "9 fives", "6 fives", 36], ["opt", ["<", ">", "="], {}]]}]], "write": [{"k": "gk", "p": [["row", ["col", ["arr", 5, 9, {}], ["t", "5 × 9", "k", 24]], ["t", "=", "k", 40], ["col", ["arr", 9, 5, {}], ["t", "9 × 5", "k", 24]]]]}, {"k": "gk", "p": [["row", ["col", ["arr", 9, 5, {}], ["t", "9 groups of 5", "k", 24]]]]}, {"k": "gk", "p": [["row", ["col", ["arr", 9, 5, {}], ["t", "9 groups of 5", "k", 24]], ["col", ["arr", 6, 5, {}], ["t", "6 groups of 5", "k", 24]], {"gap": 60}]]}, {"k": "gk", "p": [["row", ["col", ["arr", 9, 5, {}], ["t", "9 groups: more", "k", 24]], ["col", ["arr", 6, 5, {}], ["t", "6 groups", "k", 24]], {"gap": 60}]]}, [{"k": "gk", "p": [["row", ["col", ["arr", 9, 5, {}], ["t", "5 × 9", "k", 24]], ["col", ["arr", 6, 5, {}], ["t", "6 × 5", "k", 24]], {"gap": 60}]]}, {"k": "eq", "rows": ["5 × 9 > 6 × 5"]}]]}
  },
  "youdo-9": {
+  "asks": {"n": 4, "2": "How many fives make 45?"},
   "goal": "We find: ? = 12 × 5 and 45 = 5 × ?",
   "steps": [
    "Count in 5s, 12 times: 5, 10, 15, 20, 25, 30, 35, 40, 45, 50, 55, 60.",

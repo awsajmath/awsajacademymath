@@ -1,5 +1,6 @@
 {
  "warm-1": {
+  "asks": {"n": 3, "1": "Which column is the 4 in?"},
   "goal": "We find: the value of the 4 in 347.",
   "steps": [
    "Find the 4 in 347.",
@@ -29,6 +30,7 @@
   "answer": "1 hundred = 10 tens."
  },
  "warm-3": {
+  "asks": {"n": 6, "2": "Look at 7. Is it 4 or less, or 5 or more?"},
   "goal": "We find: 47 rounded to the nearest 10.",
   "steps": [
    "Circle the tens digit: 4.",
@@ -313,6 +315,7 @@
   "answer": "58 + 36 = 94."
  },
  "pre-2": {
+  "asks": {"n": 4, "2": "Why do we start with the smallest place?"},
   "goal": "We decide: which column do we start with?",
   "steps": [
    "The ones are the smallest place.",
@@ -327,6 +330,7 @@
   "answer": "We start with the ones."
  },
  "wedo-1": {
+  "asks": {"n": 4, "1": "Which columns do not have enough in 435 − 136?"},
   "goal": "We find: which subtraction needs 2 exchanges?",
   "steps": [
    "a) 5 − 4, 3 − 2, 4 − 1. 0 exchanges.",

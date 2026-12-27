@@ -1,5 +1,6 @@
 {
  "ido-1": {
+  "asks": {"n": 4, "2": "Are the top and the bottom of D parallel?"},
   "goal": "We find: the shapes with parallel sides.",
   "steps": [
    "A: the top and the bottom are parallel. Yes.",
@@ -38,6 +39,7 @@
   }
  },
  "youdo-3": {
+  "asks": {"n": 4, "1": "Does B have any sides that never meet?"},
   "goal": "We find: all the shapes with parallel sides.",
   "steps": [
    "A: 2 pairs of parallel sides. Yes.",
@@ -71,6 +73,7 @@
   }
  },
  "youdo-2": {
+  "asks": {"n": 4, "1": "Does B have any parallel sides?"},
   "goal": "We find: the shape with no parallel sides.",
   "steps": [
    "A: the top and the bottom are parallel.",
@@ -103,6 +106,7 @@
   }
  },
  "ido-0": {
+  "asks": {"n": 4, "2": "How many pairs of sides meet at a right angle?"},
   "goal": "We find: the parallel pairs, the right angles and the perpendicular pairs.",
   "steps": [
    "The top and the bottom are parallel. The other 2 sides meet when we make them longer. Write 1.",
@@ -141,6 +145,7 @@
   }
  },
  "wedo-2": {
+  "asks": {"n": 4, "1": "How many pairs do 6 sides make?"},
   "goal": "We find: the parallel pairs and the right angles.",
   "steps": [
    "Each side is parallel to the side across from it.",
@@ -179,6 +184,7 @@
   }
  },
  "youdo-0": {
+  "asks": {"n": 4, "2": "How many corners does the paper corner fit?"},
   "goal": "We find: the parallel pairs and the right angles.",
   "steps": [
    "The top and the bottom are parallel.",
@@ -212,6 +218,7 @@
   }
  },
  "youdo-6": {
+  "asks": {"n": 4, "2": "Does the paper corner fit this shape?"},
   "goal": "We decide: do parallel sides always make right angles?",
   "steps": [
    "The top and the bottom are parallel.",
@@ -245,6 +252,7 @@
   }
  },
  "wedo-1": {
+  "asks": {"n": 4, "2": "C is turned. Does the paper corner still fit?"},
   "goal": "We find: the right triangles.",
   "steps": [
    "A: the paper corner fits. Yes.",
@@ -283,6 +291,7 @@
   }
  },
  "youdo-1": {
+  "asks": {"n": 4, "1": "Does the paper corner fit a corner of B?"},
   "goal": "We find: the right triangle.",
   "steps": [
    "A: every corner is too small. No.",
@@ -315,6 +324,7 @@
   }
  },
  "exit-1": {
+  "asks": {"n": 4, "2": "C is turned. Does the paper corner fit?"},
   "goal": "We find: the right triangle.",
   "steps": [
    "A: the paper corner does not fit. No.",
@@ -347,6 +357,7 @@
   }
  },
  "youdo-5": {
+  "asks": {"n": 4, "1": "Which shapes does the paper corner fit?"},
   "goal": "We find: all the shapes with perpendicular sides.",
   "steps": [
    "Perpendicular sides meet at a right angle.",
@@ -380,6 +391,7 @@
   }
  },
  "ido-2": {
+  "asks": {"n": 4, "2": "Does the paper corner fit any corner exactly?"},
   "goal": "We decide: is this a right triangle?",
   "steps": [
    "A right triangle has 1 right angle.",
@@ -416,6 +428,7 @@
   }
  },
  "wedo-0": {
+  "asks": {"n": 4, "1": "Which shapes go in the bottom row?"},
   "goal": "We find: the box for each shape.",
   "steps": [
    "Right angles: A and C have them. They go in the top row.",
@@ -460,6 +473,7 @@
   }
  },
  "wedo-3": {
+  "asks": {"n": 4, "1": "Pick 1 side. Does it meet the other 2 sides?"},
   "goal": "We decide: can a triangle have parallel sides?",
   "steps": [
    "Parallel sides never meet.",
@@ -497,6 +511,7 @@
   }
  },
  "exit-0": {
+  "asks": {"n": 3, "1": "Which one does the paper corner fit: A or B?"},
   "boxes": ["B"],
   "goal": "We find: a shape with parallel sides and no right angles.",
   "steps": [
@@ -527,6 +542,7 @@
   }
  },
  "youdo-4": {
+  "asks": {"n": 4, "2": "Which has 2 right angles: B or C?"},
   "goal": "We find: a shape with only 1 pair of parallel sides and 2 right angles.",
   "steps": [
    "A has 2 pairs of parallel sides. No.",
@@ -559,6 +575,7 @@
   }
  },
  "youdo-7": {
+  "asks": {"n": 4, "2": "How do we make the top and the bottom different?"},
   "goal": "We find how to draw a shape with 4 sides, 2 right angles and only 1 pair of parallel sides.",
   "steps": [
    "Draw 1 side straight up.",
@@ -596,6 +613,7 @@
   }
  },
  "warm-1": {
+  "asks": {"n": 3, "1": "Does this angle open more or less than a square corner?"},
   "goal": "We decide: is this angle acute?",
   "steps": [
    "A right angle is a square corner.",
@@ -625,6 +643,7 @@
   }
  },
  "pre-0": {
+  "asks": {"n": 3, "1": "Is the space at the right end the same?"},
   "goal": "We decide: are these lines parallel?",
   "steps": [
    "Look at the space at the left end.",
@@ -654,6 +673,7 @@
   }
  },
  "pre-1": {
+  "asks": {"n": 3, "1": "Does the paper corner fit this angle?"},
   "goal": "We decide: is this a right angle?",
   "steps": [
    "A right angle is a square corner.",
@@ -683,6 +703,7 @@
   }
  },
  "pre-2": {
+  "asks": {"n": 3, "1": "Does the paper corner fit where the lines meet?"},
   "goal": "We decide: are these lines perpendicular?",
   "steps": [
    "Perpendicular lines meet at a right angle.",
@@ -740,6 +761,7 @@
   }
  },
  "youdo-8": {
+  "asks": {"n": 4, "2": "Is this true for all 3 sides?"},
   "goal": "We decide: can a right triangle have parallel sides?",
   "steps": [
    "Parallel sides never meet.",
@@ -757,6 +779,7 @@
   "pic": {"fp": "10qkyms", "first": true, "make": [["Make a right triangle with 3 straws. The ends must touch.", {"k": "own"}], ["Pick up 2 straws. Where do they touch?", {"k": "own", "marks": [["line", 8.0, 8.0, 248.0, 198.0, "g"], ["line", 248.0, 198.0, 8.0, 198.0, "g"], ["dot", 248.0, 198.0, "r"]]}], ["Try to make 2 straws parallel. Can the 3 straws still close the shape?", {"k": "own", "marks": [["line", 8.0, 8.0, 248.0, 198.0, "g"], ["line", 248.0, 198.0, 8.0, 198.0, "g"]]}]], "see": [["Look at the triangle. Parallel sides never meet.", {"k": "own"}], ["Look at the red side. Does it meet the other 2 sides?", {"k": "own", "marks": [["line", 248.0, 198.0, 8.0, 198.0, "r"], ["dot", 248.0, 198.0, "r"], ["dot", 8.0, 198.0, "r"]]}], ["Look at another side. Does it meet the other 2 sides?", {"k": "own", "marks": [["line", 8.0, 8.0, 248.0, 198.0, "r"], ["dot", 8.0, 8.0, "r"], ["dot", 248.0, 198.0, "r"]]}], ["So look at the last side. Are any 2 sides parallel? Circle True or False.", {"k": "own", "marks": [["line", 8.0, 198.0, 8.0, 8.0, "r"], ["dot", 8.0, 198.0, "r"], ["dot", 8.0, 8.0, "r"]]}]], "w": [0, 1, 2, 3]}
  },
  "youdo-9": {
+  "asks": {"n": 4, "2": "How can we draw 4 sides with no parallel sides?"},
   "goal": "We find: one that works.",
   "steps": [
    "2 pairs: draw a rectangle.",

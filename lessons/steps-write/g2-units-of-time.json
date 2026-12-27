@@ -17,6 +17,7 @@
   "answer": "60 + 30 = 90."
  },
  "pre-0": {
+  "asks": {"n": 3, "1": "The second hand goes around once. How many seconds is that?"},
   "goal": "We find: the seconds in 1 minute.",
   "steps": [
    "The second hand goes around once in 1 minute.",
@@ -49,6 +50,7 @@
   "keep": [{"k": "gk", "p": [["row", ["clk", 12, 0, {"a": [0, 60]}], ["t", "1 minute = 60 seconds", "k", 30]]]}, 0, {"k": "gk", "p": [["b10", 0, 6, 0, {"a": [0, 6, 0], "lab": "6 tens + 6 tens = ? tens"}]]}, {"k": "bar", "rows": [{"parts": [[60, "60", "g"], [60, "60", "g"]], "top": "120 seconds"}]}]
  },
  "ido-0": {
+  "asks": {"n": 5, "1": "Is writing your name a quick job or a long job?"},
   "goal": "We decide: the unit for writing your name.",
   "steps": [
    "Writing your name is quick.",
@@ -64,6 +66,7 @@
   "answer": "It takes 30 seconds to write your name."
  },
  "ido-1": {
+  "asks": {"n": 4, "2": "Which is greater: 60 minutes or 24 minutes?"},
   "goal": "We decide: <, > or = for 1 hour and 24 minutes.",
   "steps": [
    "Change to the same unit: minutes.",
@@ -96,6 +99,7 @@
   }
  },
  "ido-2": {
+  "asks": {"n": 4, "2": "Put 60, 90 and 45 in order. Which is the least?"},
   "goal": "We find: the order, shortest first.",
   "steps": [
    "Change to the same unit: seconds.",
@@ -130,6 +134,7 @@
   "fill": ["C", "A", "B"]
  },
  "wedo-0": {
+  "asks": {"n": 5, "3": "Sleep at night is long. Which unit is for long times?"},
   "goal": "We decide: the unit for a night of sleep.",
   "steps": [
    "Sleep at night is long.",
@@ -145,6 +150,7 @@
   "answer": "Sara sleeps for 9 hours."
  },
  "wedo-1": {
+  "asks": {"n": 4, "2": "Which is greater: 100 minutes or 60 minutes?"},
   "goal": "We decide: <, > or = for 100 minutes and 1 hour.",
   "steps": [
    "Change to the same unit: minutes.",
@@ -177,6 +183,7 @@
   }
  },
  "wedo-2": {
+  "asks": {"n": 4, "2": "Which is shorter: 59 seconds or 60 seconds?"},
   "goal": "We decide: is Dalal correct?",
   "steps": [
    "Change to the same unit: seconds.",
@@ -209,6 +216,7 @@
   }
  },
  "wedo-3": {
+  "asks": {"n": 4, "2": "Which is the least: 60 or 100 or 120?"},
   "goal": "We find: the order, shortest first.",
   "steps": [
    "Change to the same unit: seconds.",
@@ -245,6 +253,7 @@
   "fill": ["C", "B", "A"]
  },
  "youdo-0": {
+  "asks": {"n": 5, "2": "Which units do not fit a shower? Why?"},
   "goal": "We decide: the unit for a shower.",
   "steps": [
    "A shower is not very quick, and not very long.",
@@ -310,6 +319,7 @@
   "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["1 minute and ? seconds = ? seconds"]}]], "write": [{"k": "eq", "rows": ["1 minute and ? seconds = ? seconds"]}, {"k": "eq", "rows": ["1 minute and 10 seconds = 70 seconds"]}, {"k": "eq", "rows": ["1 minute and 10 seconds = 70 seconds"]}, {"k": "eq", "rows": ["1 minute and 10 seconds = 70 seconds", "1 minute and 20 seconds = 80 seconds", "1 minute and 30 seconds = 90 seconds"]}]}
  },
  "exit-0": {
+  "asks": {"n": 4, "2": "Star jumps are quick. Which unit is for quick jobs?"},
   "boxes": ["seconds"],
   "fill": ["seconds"],
   "goal": "We decide: the unit for 5 star jumps.",
@@ -338,6 +348,7 @@
     ["So circle the unit that fits 5 quick jumps.", [{"k": "gk", "p": [["row", ["t", "star jumps", "k", 26], ["trk", ["1", "2", "3", "4", "5"]], {"gap": 16}]]}, {"k": "eq", "rows": ["10 ?"]}, {"k": "cards", "items": ["seconds", "minutes", "hours"]}]]]}
  },
  "youdo-1": {
+  "asks": {"n": 4, "1": "How many hours are in 1 day?"},
   "goal": "We decide: <, > or = for 1 day and 20 hours.",
   "steps": [
    "Change to the same unit: hours.",
@@ -370,6 +381,7 @@
   }
  },
  "youdo-2": {
+  "asks": {"n": 4, "2": "Which is longer: an hour or a few seconds?"},
   "goal": "We decide: which activity takes longer.",
   "steps": [
    "Eating a grape takes a few seconds.",
@@ -404,6 +416,7 @@
   }
  },
  "youdo-4": {
+  "asks": {"n": 5, "2": "1 hour is 60 minutes. Is 50 minutes more or less?"},
   "goal": "We decide: the longest time.",
   "steps": [
    "Change to minutes. 1 hour is 60 minutes.",
@@ -420,6 +433,7 @@
   "answer": "The longest time is 1 hour."
  },
  "youdo-5": {
+  "asks": {"n": 4, "1": "How many minutes is 60 seconds?"},
   "mid": {"2": ["=1 minute", null]},
   "goal": "We find: the order, shortest first.",
   "steps": [
@@ -474,6 +488,7 @@
   "keep": [0, {"k": "gk", "p": [["b10", 0, 6, 12], ["eq", "24 + 24 + 24 = [72]", 34]]}, {"k": "gk", "p": [["cmp", "72 hours", "70 hours"]]}, {"k": "gk", "p": [["eq", "72 > 70", 44], ["opt", [["True", "now"], "False"]]]}]
  },
  "exit-1": {
+  "asks": {"n": 4, "2": "Which is the least: 90 or 100 or 120?"},
   "goal": "We find: the order, shortest first.",
   "steps": [
    "Change to the same unit: seconds.",
@@ -540,6 +555,7 @@
   "answer": "73 − 28 = 45."
  },
  "warm-1": {
+  "asks": {"n": 3, "1": "Which hour has the short hand gone past?"},
   "goal": "We find: what time the clock shows.",
   "steps": [
    "Count in 5s from 12 to the long hand: 5, 10, 15, 20, 25.",
@@ -555,6 +571,7 @@
   "answer": "The time is 25 minutes past 4."
  },
  "pre-2": {
+  "asks": {"n": 5, "2": "How far does the long hand go in 1 hour?"},
   "goal": "We decide: which is longer, 1 minute or 1 hour?",
   "steps": [
    "In 1 minute, the long hand moves 1 small mark.",
@@ -571,6 +588,7 @@
   "answer": "1 hour is longer than 1 minute."
  },
  "youdo-8": {
+  "asks": {"n": 4, "1": "How many seconds are in 1 minute? And in 2 minutes?"},
   "goal": "We find: the order, shortest first.",
   "steps": [
    "Change to the same unit: seconds.",
@@ -594,6 +612,7 @@
   ]
  },
  "youdo-9": {
+  "asks": {"n": 4, "2": "What do we do that takes hours?"},
   "goal": "We find: an answer that works.",
   "steps": [
    "Seconds are very short: clap 5 times.",

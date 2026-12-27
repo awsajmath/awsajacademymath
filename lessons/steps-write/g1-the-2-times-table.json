@@ -18,6 +18,7 @@
   "answer": "5 + 6 = 11."
  },
  "warm-1": {
+  "asks": {"n": 3, "1": "How many sides does a triangle have?"},
   "goal": "We find: which shape is the triangle.",
   "steps": [
    "Count the sides of each shape.",
@@ -33,6 +34,7 @@
   "answer": "The triangle is the shape with 3 sides."
  },
  "warm-2": {
+  "asks": {"n": 4, "2": "Which line goes further?"},
   "goal": "We find: which line is longer.",
   "steps": [
    "Line up the starts of the lines.",
@@ -106,6 +108,7 @@
   "fill": ["3", "4"]
  },
  "pre-2": {
+  "asks": {"n": 3, "1": "How many groups of 2 are there?"},
   "goal": "We find: 2 + 2 + 2 written with ×.",
   "steps": [
    "Count the 2s: 1, 2, 3.",
@@ -209,6 +212,7 @@
   "fill": ["14"]
  },
  "wedo-1": {
+  "asks": {"n": 5, "3": "Count on in 2s from 12. What comes next?"},
   "goal": "We find: the missing numbers on the number line.",
   "steps": [
    "Start at 0. Each jump is 2.",
@@ -349,6 +353,7 @@
   "answer": "8 × 2 = 16."
  },
  "youdo-3": {
+  "asks": {"n": 4, "2": "How many 2s make 8?"},
   "goal": "We find: ? × 2 = 8",
   "steps": [
    "Count in 2s to 8: 2, 4, 6, 8.",
@@ -383,6 +388,7 @@
   "answer": "10 × 2 = 20."
  },
  "youdo-5": {
+  "asks": {"n": 6, "2": "Do we say 15 when we count in 2s?"},
   "goal": "We find: which numbers are in the 2 times table.",
   "steps": [
    "Count in 2s: 2, 4, 6, 8. We skip 7. No.",

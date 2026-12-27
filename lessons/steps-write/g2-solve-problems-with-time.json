@@ -1,5 +1,6 @@
 {
  "pre-0": {
+  "asks": {"n": 3, "1": "Count in 5s around the clock. Where do we stop?"},
   "goal": "We find: the minutes in 1 hour.",
   "steps": [
    "The long hand goes around once in 1 hour.",
@@ -15,6 +16,7 @@
   "answer": "1 hour = 60 minutes."
  },
  "pre-2": {
+  "asks": {"n": 3, "1": "Count in 5s around the clock. Where do we stop?"},
   "goal": "We find: the seconds in 1 minute.",
   "steps": [
    "The second hand goes around once in 1 minute.",
@@ -66,6 +68,7 @@
   "makePics": [-1, -1, {"k": "gk", "p": [["row", ["clk", 5, 0, {"a": [0, 20]}], ["t", "20 minutes later: ?", "k", 26], {"gap": 40}]]}]
  },
  "ido-2": {
+  "asks": {"n": 5, "1": "Which is less: 45 seconds or 1 minute?"},
   "goal": "We find: the order of the times, shortest first.",
   "steps": [
    "Change each time to minutes or seconds.",
@@ -126,6 +129,7 @@
   "keep": [0, 1, {"k": "gk", "p": [["nl", 745, 770, 25, {"j": [[745, 770, "+25 min", 1]], "m": {"745": "r", "770": "b"}, "n": {"745": "12:25", "770": "12:50"}}]]}]
  },
  "wedo-1": {
+  "asks": {"n": 4, "2": "How many jumps of 5 minutes did we make?"},
   "goal": "We find: how long the PE lesson lasts.",
   "steps": [
    "Start at 10:20.",
@@ -179,6 +183,7 @@
   "fill": ["40", "40"]
  },
  "wedo-3": {
+  "asks": {"n": 4, "2": "We added 10 minutes. How many more minutes do we need?"},
   "goal": "We find: the time the cake comes out.",
   "steps": [
    "Read the clock: 3:20.",
@@ -212,6 +217,7 @@
   "fill": ["3:50"]
  },
  "youdo-0": {
+  "asks": {"n": 5, "2": "How many days are in a week?"},
   "goal": "We decide: which has more hours, a day or a week.",
   "steps": [
    "A day is 24 hours.",
@@ -228,6 +234,7 @@
   "answer": "A week has more hours."
  },
  "youdo-1": {
+  "asks": {"n": 4, "2": "Is the short hand exactly on 10 at 10:40?"},
   "goal": "We find: where the hands go for 10:40.",
   "steps": [
    "10:40 is 40 minutes past 10.",
@@ -280,6 +287,7 @@
   "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["start 3:30 end 4:?"]}]], "write": [{"k": "eq", "rows": ["start 3:30 end 4:?"]}, {"k": "eq", "rows": ["start 3:30 end 4:?"]}, {"k": "eq", "rows": ["start 3:30 end 4:15"]}, {"k": "eq", "rows": ["start 3:30 end 4:15", "start 3:40 end 4:25", "start 3:20 end 4:05"]}]}
  },
  "exit-0": {
+  "asks": {"n": 4, "2": "We jumped 15 minutes. How many more make 30?"},
   "goal": "We find: the end time.",
   "steps": [
    "Start at 9:45 a.m.",
@@ -367,6 +375,7 @@
   "keep": [0, 1, 2, {"k": "gk", "p": [["bar", [["", [[60, "1 hour: 60", "r"], [10, "10", "b"]]]], {"top": "70 minutes"}], ["eq", "60 + 10 = {b:70}", 38], ["opt", [["True", "dim"], ["False", "now"]]]]}]
  },
  "youdo-7": {
+  "asks": {"n": 4, "0": "How many hours and minutes are in 75 minutes?"},
   "goal": "We find: 2 ways that work.",
   "steps": [
    "75 minutes is 1 hour and 15 minutes.",
@@ -413,6 +422,7 @@
   "answer": "7 × 5 = 35."
  },
  "warm-2": {
+  "asks": {"n": 4, "1": "The short hand is between 2 numbers. Which one is the hour?"},
   "goal": "We find: what time the clock shows.",
   "steps": [
    "Count in 5s from 12 to the long hand: 5, 10, 15, 20, 25, 30, 35.",
@@ -429,6 +439,7 @@
   "answer": "The time is 4:35."
  },
  "pre-1": {
+  "asks": {"n": 4, "1": "Which number has the short hand gone past?"},
   "goal": "We find: what time the clock shows.",
   "steps": [
    "Count in 5s from 12 to the long hand: 5, 10, 15, 20.",

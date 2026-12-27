@@ -62,6 +62,7 @@
   "answer": "1,000 − 473 = 527."
  },
  "exit-0": {
+  "asks": {"n": 4, "2": "Must the missing number be more or less than 275?"},
   "boxes": ["271", "271"],
   "goal": "We find: the missing number in 536 + 275 = 540 + ?.",
   "steps": [
@@ -81,6 +82,7 @@
   "keep": [{"k": "bal", "l": ["536", "275"], "r": ["540", "?"]}, [{"k": "bal", "l": ["536", "275"], "r": ["540", "?"]}, {"k": "gk", "p": [["eq", "536 + 4 = 540", 34]]}], [{"k": "bal", "l": ["536", "275"], "r": ["540", "?"]}, {"k": "gk", "p": [["eq", "536 → 540: + 4", 34], ["eq", "275 → ?: − 4", 34]]}], [{"k": "bal", "l": ["536", "275"], "r": ["540", "271"]}, {"k": "gk", "p": [["eq", "? = {b:271}", 34], ["eq", "811 = 811", 34]]}]]
  },
  "ido-1": {
+  "asks": {"n": 4, "2": "Must the missing number be more or less than 74?"},
   "boxes": ["75", "75"],
   "goal": "We find: the missing number in 47 + 74 = 46 + ?.",
   "steps": [
@@ -100,6 +102,7 @@
   "makePics": [[{"k": "gk", "p": [["row", ["pvc", [10, 1], [4, 7]], ["pvc", [10, 1], [7, 4]]]]}, {"k": "bal", "l": ["47", "74"], "r": [], "tilt": "l"}], [{"k": "gk", "p": [["pvc", [10, 1], [4, 6]]]}, {"k": "bal", "l": ["47", "74"], "r": ["46"], "tilt": "l"}], {"k": "bal", "l": ["47", "74"], "r": ["46", "?"]}]
  },
  "wedo-0": {
+  "asks": {"n": 4, "2": "How much more than 74 must the missing number be?"},
   "boxes": ["79", "79"],
   "goal": "We find: the missing number in 47 + 74 = 42 + ?.",
   "steps": [
@@ -119,6 +122,7 @@
   "makePics": [[{"k": "gk", "p": [["row", ["pvc", [10, 1], [4, 7]], ["pvc", [10, 1], [7, 4]]]]}, {"k": "bal", "l": ["47", "74"], "r": [], "tilt": "l"}], [{"k": "gk", "p": [["pvc", [10, 1], [4, 2]]]}, {"k": "bal", "l": ["47", "74"], "r": ["42"], "tilt": "l"}], {"k": "bal", "l": ["47", "74"], "r": ["42", "?"]}]
  },
  "wedo-1": {
+  "asks": {"n": 4, "2": "Must the missing number be more or less than 72?"},
   "boxes": ["70", "70"],
   "goal": "We find: the missing number in 98 + 72 = 100 + ?.",
   "steps": [
@@ -138,6 +142,7 @@
   "makePics": [[{"k": "gk", "p": [["row", ["pvc", [10, 1], [9, 8]], ["pvc", [10, 1], [7, 2]]]]}, {"k": "bal", "l": ["98", "72"], "r": [], "tilt": "l"}], [{"k": "gk", "p": [["pvc", [100, 10, 1], [1, 0, 0]]]}, {"k": "bal", "l": ["98", "72"], "r": ["100"], "tilt": "l"}], {"k": "bal", "l": ["98", "72"], "r": ["100", "?"]}]
  },
  "youdo-0": {
+  "asks": {"n": 4, "2": "35 is 1 less than 36. How must 45 change?"},
   "boxes": ["46", "46"],
   "goal": "We find: the missing number in 36 + 45 = 35 + ?.",
   "steps": [
@@ -155,6 +160,7 @@
   "answer": "36 + 45 = 35 + 46."
  },
  "youdo-1": {
+  "asks": {"n": 4, "2": "How much more than 28 must the missing number be?"},
   "boxes": ["31", "31"],
   "goal": "We find: the missing number in 53 + 28 = 50 + ?.",
   "steps": [
@@ -172,6 +178,7 @@
   "answer": "53 + 28 = 50 + 31."
  },
  "youdo-3": {
+  "asks": {"n": 4, "2": "100 is 5 less than 105. How must 783 change?"},
   "boxes": ["788", "788"],
   "goal": "We find: the missing number in 105 + 783 = 100 + ?.",
   "steps": [
@@ -298,6 +305,7 @@
   "answer": "9,996 − 5,016 = 10,000 − 5,020."
  },
  "wedo-2": {
+  "asks": {"n": 4, "1": "How much more is 100 than 99?"},
   "boxes": ["564", "564"],
   "goal": "We find: the missing number in 563 − 99 = ? − 100.",
   "steps": [
@@ -412,6 +420,7 @@
   "fill": ["20", "20"]
  },
  "ido-0": {
+  "asks": {"n": 5, "2": "Take 3,156 from 5,587. Which part is left?"},
   "goal": "We find: the 3 missing numbers.",
   "steps": [
    "The whole is 5,587. The parts are 2,431 and 3,156.",

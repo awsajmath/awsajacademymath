@@ -59,6 +59,7 @@
   "answer": "2/5 = 4/10"
  },
  "pre-2": {
+  "asks": {"n": 6, "4": "Which parts are bigger: sixths or twelfths?"},
   "goal": "We decide: which is smaller, 1/6 or 1/12.",
   "steps": [
    "Draw 2 bars the same length, in 6 and 12 equal parts.",
@@ -318,6 +319,7 @@
   "keep": [1, [{"k": "bar", "rows": [{"parts": [[1, null, "g"], [1, null, "o"], [1, null, "w"], [1, null, "w"], [1, null, "w"], [1, null, "w"], [1, null, "w"], [1, null, "w"], [1, null, "w"], [1, null, "w"], [1, null, "w"], [1, null, "w"]]}]}, {"k": "eq", "rows": ["1/6 ÷ 2 = ?/?"]}], 3, [{"k": "bar", "rows": [{"parts": [[1, null, "g"], [1, null, "o"], [1, null, "g"], [1, null, "o"], [1, null, "g"], [1, null, "o"], [1, null, "g"], [1, null, "o"], [1, null, "g"], [1, null, "o"], [1, null, "w"], [1, null, "w"], [1, null, "w"], [1, null, "w"], [1, null, "w"], [1, null, "w"]]}]}, {"k": "eq", "rows": ["5/8 ÷ 2 = ?/?"]}], [{"k": "bar", "rows": [{"parts": [[1, null, "g"], [1, null, "o"], [1, null, "w"], [1, null, "w"], [1, null, "w"], [1, null, "w"], [1, null, "w"], [1, null, "w"], [1, null, "w"], [1, null, "w"], [1, null, "w"], [1, null, "w"]]}]}, {"k": "eq", "rows": ["1/6 ÷ 2 = 1/12"]}, {"k": "bar", "rows": [{"parts": [[1, null, "g"], [1, null, "o"], [1, null, "g"], [1, null, "o"], [1, null, "g"], [1, null, "o"], [1, null, "g"], [1, null, "o"], [1, null, "g"], [1, null, "o"], [1, null, "w"], [1, null, "w"], [1, null, "w"], [1, null, "w"], [1, null, "w"], [1, null, "w"]]}]}, {"k": "eq", "rows": ["5/8 ÷ 2 = 5/16"]}]]
  },
  "warm-2": {
+  "asks": {"n": 3, "1": "Is 2 up the first number or the second number?"},
   "goal": "We find: the coordinates of the point.",
   "steps": [
    "3 right: the first number is 3.",
@@ -405,6 +407,7 @@
   }
  },
  "youdo-4": {
+  "asks": {"n": 4, "2": "How many twelfths make 1⁄6?"},
   "goal": "We decide: is each one true or false?",
   "steps": [
    "2/5 ÷ 4: 2/5 = 8/20. 8 ÷ 4 = 2. The answer is 2/20. True.",

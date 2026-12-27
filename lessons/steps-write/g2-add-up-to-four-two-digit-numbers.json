@@ -1,5 +1,6 @@
 {
  "warm-1": {
+  "asks": {"n": 3, "1": "Count in 5s all around the clock. Where do we stop?"},
   "goal": "We find: the minutes in 1 hour.",
   "steps": [
    "The long hand goes around once in 1 hour.",
@@ -15,6 +16,7 @@
   "answer": "1 hour = 60 minutes."
  },
  "wedo-3": {
+  "asks": {"n": 9, "3": "The tens make 80. What comes next when we count ones?"},
   "goal": "We find: how many dirhams in all.",
   "steps": [
    "The coins are 25, 25, 25 and 10 dh.",
@@ -49,6 +51,7 @@
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  },
  "warm-2": {
+  "asks": {"n": 5, "3": "What do we call 3 equal parts?"},
   "goal": "We decide: is each of the 3 equal parts a half, a third or a fourth?",
   "steps": [
    "Number the parts: 1, 2, 3.",
@@ -65,6 +68,7 @@
   "answer": "Each part is a third (1/3)."
  },
  "pre-0": {
+  "asks": {"n": 4, "2": "We said 8, 9, 10. How many more is that?"},
   "goal": "We find: 7 + ? = 10",
   "steps": [
    "The whole is 10. One part is 7.",
@@ -181,6 +185,7 @@
   "seePics": [{"k": "gk", "p": ["t", "Find how many flowers Noor plants.", "k", 26]}, {"k": "story", "nums": ["25", "32", "19"], "q": "Find how many flowers Noor plants."}, {"k": "bar", "rows": [{"parts": [[25, "25", "r"], [32, "32", "b"], [19, "19", "g"]], "top": "?"}]}, [{"k": "bar", "rows": [{"parts": [[25, "25", "r"], [32, "32", "b"], [19, "19", "g"]], "top": "?"}]}, {"k": "eq", "rows": ["25 + 32 + 19 = ?"]}], {"k": "col", "op": "+", "rows": ["25", "32", "19"], "ans": "?", "heads": true}, [{"k": "bar", "rows": [{"parts": [[25, "25", "r"], [32, "32", "b"], [19, "19", "g"]], "top": "?"}]}, {"k": "eq", "rows": ["25 + 32 + 19 = ?"]}]]
  },
  "warm-3": {
+  "asks": {"n": 3, "1": "How long is 12 m? Does it fit a bus?"},
   "goal": "We decide: cm or m for a bus?",
   "steps": [
    "12 cm is as long as a pencil. That is too short.",

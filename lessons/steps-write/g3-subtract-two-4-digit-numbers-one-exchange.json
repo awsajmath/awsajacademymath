@@ -1,5 +1,6 @@
 {
  "warm-1": {
+  "asks": {"n": 3, "1": "How many dirhams do the coins make?"},
   "goal": "We find: the total of QR 1, QR 1, 50 dh and 10 dh.",
   "steps": [
    "Count the QR 1 notes: QR 1, QR 2.",
@@ -31,6 +32,7 @@
   "answer": "1 ten = 10 ones."
  },
  "pre-2": {
+  "asks": {"n": 3, "2": "How many strips of 1 ten make 1 hundred?"},
   "goal": "We find: how many tens make 1 hundred.",
   "steps": [
    "Split 1 hundred into tens. Each strip is 1 ten.",
@@ -45,6 +47,7 @@
   "answer": "10 tens make 1 hundred."
  },
  "exit-1": {
+  "asks": {"n": 3, "2": "How many strips of 1 ten did we count?"},
   "goal": "We find: 1 hundred = ? tens.",
   "steps": [
    "Split 1 hundred into tens. Each strip is 1 ten.",
@@ -294,6 +297,7 @@
   "answer": "648 + 275 = 923."
  },
  "warm-2": {
+  "asks": {"n": 6, "2": "Look at 6. Is it 4 or less, or 5 or more?"},
   "goal": "We find: 462 rounded to the nearest 100.",
   "steps": [
    "Circle the hundreds digit: 4.",

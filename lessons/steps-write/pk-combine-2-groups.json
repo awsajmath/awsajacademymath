@@ -432,6 +432,7 @@
   }
  },
  "youdo-5": {
+  "asks": {"n": 4, "2": "Which other 2 groups make 5?"},
   "goal": "We find: 2 ways that work.",
   "steps": [
    "Count the groups: 3, 1, 2 and 4.",
@@ -500,6 +501,7 @@
   }
  },
  "youdo-6": {
+  "asks": {"n": 4, "2": "4 and how many more make 6?"},
   "goal": "We find: one that works.",
   "steps": [
    "Draw 4 fish in Bowl 1.",

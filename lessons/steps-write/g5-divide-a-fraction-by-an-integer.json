@@ -354,6 +354,7 @@
   }
  },
  "youdo-5": {
+  "asks": {"n": 4, "1": "Share 8 twelfths into 4. How many twelfths in each share?"},
   "goal": "We decide: is each one true or false?",
   "steps": [
    "6/7 ÷ 3: 6 ÷ 3 = 2. The answer is 2/7. True.",
@@ -402,6 +403,7 @@
   "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["?/11 ÷ 2 = 2/11"]}]], "write": [{"k": "eq", "rows": ["?/11 ÷ 2 = 2/11"]}, {"k": "eq", "rows": ["4/11 ÷ 2 = 2/11"]}, {"k": "eq", "rows": ["4/11 ÷ 2 = 2/11"]}, {"k": "eq", "rows": ["4/11 ÷ 2 = 2/11", "6/11 ÷ 3 = 2/11", "10/11 ÷ 5 = 2/11"]}]}
  },
  "pre-2": {
+  "asks": {"n": 3, "2": "Which number goes at the bottom: 3 or 5?"},
   "goal": "We find: what fraction of the bar is shaded.",
   "steps": [
    "The bar has 5 equal parts. They are fifths.",
