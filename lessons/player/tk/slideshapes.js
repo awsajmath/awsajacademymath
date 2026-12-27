@@ -126,17 +126,16 @@
     if (!col.length && !/^(shapes2d|patternblocks|paperfold)$/.test(key)) return null;
     const CC = [...new Set(col.map(t => t.c))], sh = { K: {}, F, mix: mix && CC.length === 1 ? CC[0] : '', no: new Set(), white: !col.length }, seen = {}; let hit = 0;
     if (mix && !sh.mix) return null;
-    each(() => { const v = picOf(ctx); if (!v) return; plan(ctx, sh, v).forEach(([t, c]) => { hit++; const n = t.c && S.name(t.c); if (window.AWSAJ_SSLOG && n && c && word(c) !== n) console.log('SEEN odd', t.c, t.sk, t.k, c, t.e.outerHTML.slice(0, 160)); if (n && c) (seen[n] = seen[n] || new Set()).add(word(c)); }); });
+    each(() => { const v = picOf(ctx); if (!v) return; plan(ctx, sh, v).forEach(([t, c]) => { hit++; const n = t.c && S.name(t.c); if (n && c) (seen[n] = seen[n] || new Set()).add(word(c)); }); });
     // a color the steps name must stay the color in the picture: its word changes too, or the shape keeps its color
     const W = {}, all = Object.keys(seen).filter(has); all.forEach(n => { const to = [...seen[n]]; if (to.length === 1 && to[0] === n) return; if (to.length !== 1 || to[0] === 'white' || new RegExp(`\\b${n}\\b`).test(prob) || all.some(m => m !== n && seen[m].has(to[0]))) sh.no.add(n); else W[n] = to[0]; });
     if (sh.no.size) Object.keys(W).forEach(n => { sh.no.add(n); delete W[n]; });
-    if (window.AWSAJ_SSLOG) console.log('SEEN', key, JSON.stringify(Object.keys(seen).map(n => [n, [...seen[n]]])));
     return hit ? { sh, W } : null;
   }
   const BOARD = /^#(fffdf7|f6f3ec|fffbea|fafbfc|fffefa)$/;
   // the tool's shapes in this picture and their new colors: [[shape, color]]
   function plan(ctx, sh, v) {
-    const key = ctx.def.key; let T = shapes(v, true).filter(t => !BOARD.test(t.c) && t.c !== '#1857b8' && (t.sk || /^(geoboard|symmetry|grid)$/.test(key))); if (/^(geoboard|tangram)$/.test(key)) T = T.filter(t => t.e.tagName === 'path'); if (key === 'shapehunt') T = T.filter(t => /^#(cfe3f7|d9f0d3)$/.test(t.c)); if (!T.length) return [];
+    const key = ctx.def.key; let T = shapes(v, true).filter(t => !BOARD.test(t.c) && t.c !== '#1857b8' && (t.sk || /^(geoboard|symmetry|grid)$/.test(key))); if (/^(geoboard|tangram)$/.test(key)) { const mp = Math.max(0, ...T.filter(t => t.e.tagName === 'path').map(t => t.a)); T = T.filter(t => t.e.tagName === 'path' || key === 'geoboard' && t.k === 'circle' && mp && t.a > mp * .4 && S.name(t.sk)); } if (key === 'shapehunt') T = T.filter(t => /^#(cfe3f7|d9f0d3)$/.test(t.c)); if (!T.length) return [];
     if (sh.mix && /^(geoboard|grid|walkedge)$/.test(key)) { const mx = Math.max(...T.map(t => t.a)); return T.filter(t => t.e.tagName !== 'rect' && t.a > mx * .25).map(t => [t, sh.mix]); }      // squares colored on a grid: the tool draws them as one shape
     if (sh.mix) return T.filter(t => fam(t.c)).map(t => [t, sh.mix]);      // shaded parts of a figure
     if (!/^(grid|walkedge|quadgrid)$/.test(key)) T = T.filter(t => t.c || idOf(t.e) && sh.F.every(f => f.c)); if (!T.length || T.length > 60) return [];
@@ -166,7 +165,7 @@
   function learnPart(ctx, R, each, has) {
     // answer cards and pictures of things have other colors: only parts next to parts, or a figure on its own
     let F = R.flat.filter(t => tinted(t.c)); const P = cut(R.flat).filter(t => tinted(t.c)); if (P.length) F = P; if (!F.length) return null;
-    const C = []; F.forEach(t => { const g = C.find(q => q.c === t.c); if (g) g.k++; else C.push({ c: t.c, k: 1 }); }); if (C.length > 2) return null;
+    const C = []; F.forEach(t => { const g = C.find(q => q.c === t.c); if (g) g.k++; else C.push({ c: t.c, k: 1 }); }); if (C.length > 2 || ctx.def.key === 'piegraph' && C.length < 2) return null;
     let O = 0, G = 0, both = false; each(() => { const v = picOf(ctx); if (!v) return; const L = parts(v), o = L.filter(t => t.f === 'o'), g = L.filter(t => t.f === 'g'); O = Math.max(O, o.length); G = Math.max(G, g.length); if (o.some(a => g.some(b => near(a.cy, b.cy, 4) && near(a.h, b.h, 4) && touch(a, b)))) both = true; });
     if (!O && !G) return null; const m = {};
     if (C.length === 1) { const c = C[0].c, two = O && G && (both || has('green') || has('orange')); m.o = c; m.g = two ? (light(c) > .82 ? strong(c, .62) : tint(c, .5)) : c; }
