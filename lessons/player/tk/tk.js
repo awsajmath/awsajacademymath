@@ -349,7 +349,7 @@
   function txtPx(ctx) { const W0 = window.innerWidth || 1366; return (W0 >= 1300 ? 18 : W0 >= 1100 ? 16 : 14) * (ctx.z || 1); }
   function fit(ctx) {
     const { v, def } = ctx, headH = HH(ctx);
-    const aw = v.host.clientWidth, ah = v.host.clientHeight - headH;
+    let aw = v.host.clientWidth, ah = v.host.clientHeight - headH;
     // narrow / compact / slim in A+ units: a room that grew with A+ keeps the header's layout (it does not wrap to more rows)
     // (its fixed margins grow the room a little more than z: 20 px of slack)
     const zr = Math.max(1, ctx.z || 1), rw = ctx.root.clientWidth / zr; ctx.root.classList.toggle('narrow', rw > 0 && rw < (zr > 1 ? 620 : 600)); ctx.root.classList.toggle('dmstack', rw > 0 && rw < 860); ctx.root.classList.toggle('compact', rw > 0 && rw < 1700);
@@ -361,6 +361,7 @@
     const rh = ctx.root.clientHeight / zr, low = (ctx.mode === 'show' || !!ctx.tr) && !!ctx.dplan && !all && rw > 0 && rw < 860 && rh > 0 && rh < 500; ctx.root.classList.toggle('wy-low', low);
     ctx.root.classList.toggle('wy-dmside', !all && !!(def.dmBeside && (ctx.mode === 'show' || ctx.tr) && ctx.dplan && rw >= 600 && rw < 860 && def.dmBeside(ctx)) || low && !ctx.tr && rw >= 540 && rh < 440);
     eqFit(ctx); wordsFit(ctx); allFit(ctx, all);
+    if (v.mrow.classList.contains('wy-eqrow')) { aw = v.host.clientWidth; ah = v.host.clientHeight - headH; }      // the equation took a row of its own
     if (!v.say.hidden || ctx.root.classList.contains('wy-sayon')) sayPlace(ctx);
     if (aw <= 0) return;
     if (ctx.v.bar.clientWidth !== ctx._bw) { ctx._bw = ctx.v.bar.clientWidth; barRow(ctx); }
@@ -1407,11 +1408,14 @@
   // side panel, Show me: a long equation is written smaller so it stays on one line beside the switch
   function eqFit(ctx) {
     const e = ctx.v.mrow.querySelector('.wy-eqn'); if (!e) return;
+    const m = ctx.v.mrow.classList; m.remove('wy-eqrow', 'wy-eqwrap');
     e.style.removeProperty('--eqs'); const r = ctx.root.classList;
     if (!e.firstChild || !r.contains('wy-dmon') || !r.contains('dmstack') || r.contains('narrow') || !e.clientWidth) return;
     e.style.justifyContent = 'flex-start';
     // the boxes' own edges do not get smaller, so it may take a second and third try
-    for (let i = 0, z = 1; i < 4 && e.scrollWidth > e.clientWidth && z > 0.55; i++) { z = Math.max(0.55, z * e.clientWidth / e.scrollWidth * 0.94); e.style.setProperty('--eqs', z.toFixed(3)); }
+    const small = lo => { for (let i = 0, z = 1; i < 4 && e.scrollWidth > e.clientWidth && z > lo; i++) { z = Math.max(lo, z * e.clientWidth / e.scrollWidth * 0.94); e.style.setProperty('--eqs', z.toFixed(3)); } return e.scrollWidth <= e.clientWidth; };
+    // still too long at the smallest size: its ends were cut off (27 Dec). It gets the first row to itself, the buttons the second; the longest ones go on to a second line there
+    if (!small(0.55)) { m.add('wy-eqrow'); e.style.removeProperty('--eqs'); if (!small(0.6)) m.add('wy-eqwrap'); }
     e.style.justifyContent = '';
   }
   /* the same number in a sister tool (Tim, 21 Dec: Base-ten blocks <-> Place value chart counters, "maybe it should be its
