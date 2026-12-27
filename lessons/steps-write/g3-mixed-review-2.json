@@ -1,0 +1,230 @@
+{
+ "wedo-0": {
+  "goal": "We find: the area.",
+  "steps": [
+   "The area is the space inside. There are 4 rows of 6 squares.",
+   "Rows of equal squares, so multiply: 4 × 6.",
+   "4 × 6 = 24. The area is 24 square cm."
+  ],
+  "why": "Area counts the squares inside. Each row has the same number.",
+  "say": [
+   "Area is the space inside.",
+   "4 rows of 6.",
+   "The area is 24 square cm."
+  ],
+  "answer": "The area is 24 square cm."
+ },
+ "wedo-1": {
+  "asks": {"n": 3, "0": "Which 2 hundreds is 368 between?"},
+  "goal": "We find: 368 rounded to the nearest 100.",
+  "steps": [
+   "368 is between 300 and 400.",
+   "Halfway is 350. 368 is closer to 400.",
+   "368 rounds to 400."
+  ],
+  "why": "5 or more goes up. 4 or less stays down.",
+  "say": [
+   "368 is between 300 and 400.",
+   "Halfway is 350.",
+   "368 rounds to 400."
+  ],
+  "answer": "368 rounds to 400."
+ },
+ "wedo-2": {
+  "asks": {"n": 3, "1": "Is the long hand on the past side or the to side?"},
+  "goal": "We find: the time on the clock.",
+  "steps": [
+   "The short hand is just past 4.",
+   "Count the minutes from 12 to the long hand: 23.",
+   "The time is 23 minutes past 4."
+  ],
+  "why": "On the right side we say past. On the left side we say to.",
+  "say": [
+   "Long hand: minutes.",
+   "Short hand: hours.",
+   "23 minutes past 4."
+  ],
+  "answer": "23 minutes past 4.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   {
+    "k": "clock",
+    "times": [
+     "4:23"
+    ],
+    "names": [
+     "23 minutes"
+    ],
+    "shade": [
+     0,
+     23
+    ]
+   },
+   {
+    "k": "clock",
+    "times": [
+     "4:23"
+    ],
+    "names": [
+     "23 minutes past 4"
+    ],
+    "shade": [
+     0,
+     23
+    ]
+   }
+  ]
+ },
+ "wedo-3": {
+  "goal": "We find: how many dates for each friend.",
+  "steps": [
+   "All the dates: 24. Equal groups: 4.",
+   "Share equally, so divide: 24 ÷ 4.",
+   "6 × 4 = 24, so 24 ÷ 4 = 6."
+  ],
+  "why": "To share equally is to divide.",
+  "say": [
+   "Share equally, so divide.",
+   "24 shared into 4 groups.",
+   "6 dates for each friend."
+  ],
+  "answer": "6 dates for each friend.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   {
+    "k": "own"
+   },
+   {
+    "k": "bar",
+    "rows": [
+     {
+      "n": [
+       4,
+       6,
+       "6"
+      ],
+      "top": "24"
+     }
+    ]
+   }
+  ]
+ },
+ "youdo-0": {
+  "goal": "We find: how many cards in each pile.",
+  "steps": [
+   "All the cards: 35. Equal groups: 5.",
+   "Share equally, so divide: 35 ÷ 5.",
+   "7 × 5 = 35, so 35 ÷ 5 = 7."
+  ],
+  "why": "To share equally is to divide.",
+  "say": [
+   "Share equally, so divide.",
+   "35 shared into 5 groups.",
+   "7 cards in each pile."
+  ],
+  "answer": "7 cards in each pile.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   {
+    "k": "own"
+   },
+   {
+    "k": "bar",
+    "rows": [
+     {
+      "n": [
+       5,
+       7,
+       "7"
+      ],
+      "top": "35"
+     }
+    ]
+   }
+  ]
+ },
+ "youdo-1": {
+  "asks": {"n": 3, "0": "Is the long hand on the past side or the to side?"},
+  "goal": "We find: the time on the clock.",
+  "steps": [
+   "The long hand is on the left side, so we say “to”. The next hour is 9.",
+   "Count the minutes from the long hand up to 12: 13.",
+   "The time is 13 minutes to 9."
+  ],
+  "why": "On the right side we say past. On the left side we say to.",
+  "say": [
+   "Long hand: minutes.",
+   "Short hand: hours.",
+   "13 minutes to 9."
+  ],
+  "answer": "13 minutes to 9.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   {
+    "k": "clock",
+    "times": [
+     "8:47"
+    ],
+    "names": [
+     "13 minutes"
+    ],
+    "shade": [
+     47,
+     60
+    ]
+   },
+   {
+    "k": "clock",
+    "times": [
+     "8:47"
+    ],
+    "names": [
+     "13 minutes to 9"
+    ],
+    "shade": [
+     47,
+     60
+    ]
+   }
+  ]
+ },
+ "youdo-2": {
+  "goal": "We find: the area.",
+  "steps": [
+   "The area is the space inside. There are 3 rows of 9 squares.",
+   "Rows of equal squares, so multiply: 3 × 9.",
+   "3 × 9 = 27. The area is 27 square m."
+  ],
+  "why": "Area counts the squares inside. Each row has the same number.",
+  "say": [
+   "Area is the space inside.",
+   "3 rows of 9.",
+   "The area is 27 square m."
+  ],
+  "answer": "The area is 27 square m."
+ },
+ "youdo-3": {
+  "asks": {"n": 3, "0": "Which 2 hundreds is 250 between?"},
+  "goal": "We find: 250 rounded to the nearest 100.",
+  "steps": [
+   "250 is between 200 and 300.",
+   "Halfway is 250. 250 is exactly halfway, so it goes up.",
+   "250 rounds to 300."
+  ],
+  "why": "5 or more goes up. 4 or less stays down.",
+  "say": [
+   "250 is between 200 and 300.",
+   "Halfway is 250.",
+   "250 rounds to 300."
+  ],
+  "answer": "250 rounds to 300."
+ }
+}

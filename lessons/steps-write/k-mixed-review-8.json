@@ -1,0 +1,458 @@
+{
+ "wedo-0": {
+  "goal": "We find: how many balloons are not red.",
+  "steps": [
+   "The whole is 8. The red part is 5.",
+   "8 − 5 = 3. 3 are not red."
+  ],
+  "why": "Whole take away part is the other part.",
+  "say": [
+   "The whole is 8.",
+   "The red part is 5.",
+   "8 take away 5 is 3."
+  ],
+  "answer": "8 take away 5 is 3.",
+  "keep": [
+   {
+    "k": "own",
+    "marks": [
+     [
+      "ring",
+      7,
+      7,
+      68,
+      68,
+      "y"
+     ],
+     [
+      "ring",
+      83,
+      7,
+      68,
+      68,
+      "y"
+     ],
+     [
+      "ring",
+      159,
+      7,
+      68,
+      68,
+      "y"
+     ],
+     [
+      "ring",
+      235,
+      7,
+      68,
+      68,
+      "y"
+     ],
+     [
+      "ring",
+      311,
+      7,
+      68,
+      68,
+      "y"
+     ]
+    ]
+   },
+   [
+    {
+     "k": "own",
+     "marks": [
+      [
+       "t",
+       41,
+       117,
+       "1",
+       "r",
+       28
+      ],
+      [
+       "t",
+       117,
+       117,
+       "2",
+       "r",
+       28
+      ],
+      [
+       "t",
+       193,
+       117,
+       "3",
+       "r",
+       28
+      ]
+     ],
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "8 − 5 = [3]"
+     ]
+    }
+   ]
+  ]
+ },
+ "wedo-1": {
+  "goal": "We find: the missing numbers.",
+  "steps": [
+   "Start at 10. Count on.",
+   "The missing numbers are 12, 15, 19."
+  ],
+  "why": "Each number is 1 more than the number before.",
+  "say": [
+   "Start at 10.",
+   "Count on.",
+   "The missing numbers are 12, 15, 19."
+  ],
+  "answer": "The missing numbers are 12, 15, 19.",
+  "keep": [
+   {
+    "k": "own",
+    "marks": [
+     [
+      "ring",
+      14,
+      35,
+      99,
+      42,
+      "y"
+     ]
+    ]
+   },
+   {
+    "k": "own",
+    "marks": [
+     [
+      "t",
+      149,
+      58,
+      "12",
+      "b",
+      31.1
+     ],
+     [
+      "t",
+      320,
+      58,
+      "15",
+      "b",
+      31.1
+     ],
+     [
+      "t",
+      548,
+      58,
+      "19",
+      "b",
+      31.1
+     ]
+    ]
+   }
+  ]
+ },
+ "wedo-2": {
+  "goal": "We find: how many sticks there are.",
+  "steps": [
+   "Count the bundles in 10s: 10, 20.",
+   "Count on the 4 ones. There are 24 sticks."
+  ],
+  "why": "Tens first, then ones.",
+  "say": [
+   "Count in 10s.",
+   "Then count the ones.",
+   "There are 24 sticks."
+  ],
+  "answer": "There are 24 sticks.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "20 + 4 = [24]"
+     ]
+    }
+   ]
+  ]
+ },
+ "wedo-3": {
+  "asks": {"n": 2, "0": "Where is the top of the water?"},
+  "goal": "We find: the word for the glass.",
+  "steps": [
+   "Look for the top of the water.",
+   "The water is close to the top. The glass is nearly full."
+  ],
+  "why": "Full: the water is at the top. Empty: there is no water.",
+  "say": [
+   "Look for the water.",
+   "The water is close to the top.",
+   "The glass is nearly full."
+  ],
+  "answer": "The glass is nearly full.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "[nearly full]"
+     ]
+    }
+   ]
+  ]
+ },
+ "youdo-0": {
+  "asks": {"n": 2, "0": "Where is the top of the water?"},
+  "goal": "We find: the word for the glass.",
+  "steps": [
+   "Look for the top of the water.",
+   "There is no water. The glass is empty."
+  ],
+  "why": "Full: the water is at the top. Empty: there is no water.",
+  "say": [
+   "Look for the water.",
+   "There is no water.",
+   "The glass is empty."
+  ],
+  "answer": "The glass is empty.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "[empty]"
+     ]
+    }
+   ]
+  ]
+ },
+ "youdo-1": {
+  "goal": "We find: how many sticks there are.",
+  "steps": [
+   "Count the bundles in 10s: 10, 20, 30.",
+   "Count on the 2 ones. There are 32 sticks."
+  ],
+  "why": "Tens first, then ones.",
+  "say": [
+   "Count in 10s.",
+   "Then count the ones.",
+   "There are 32 sticks."
+  ],
+  "answer": "There are 32 sticks.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "30 + 2 = [32]"
+     ]
+    }
+   ]
+  ]
+ },
+ "youdo-2": {
+  "goal": "We find: the missing numbers.",
+  "steps": [
+   "Start at 8. Count on.",
+   "The missing numbers are 11, 14, 16."
+  ],
+  "why": "Each number is 1 more than the number before.",
+  "say": [
+   "Start at 8.",
+   "Count on.",
+   "The missing numbers are 11, 14, 16."
+  ],
+  "answer": "The missing numbers are 11, 14, 16.",
+  "keep": [
+   {
+    "k": "own",
+    "marks": [
+     [
+      "ring",
+      14,
+      35,
+      156,
+      42,
+      "y"
+     ]
+    ]
+   },
+   {
+    "k": "own",
+    "marks": [
+     [
+      "t",
+      206,
+      58,
+      "11",
+      "b",
+      31.1
+     ],
+     [
+      "t",
+      377,
+      58,
+      "14",
+      "b",
+      31.1
+     ],
+     [
+      "t",
+      491,
+      58,
+      "16",
+      "b",
+      31.1
+     ]
+    ]
+   }
+  ]
+ },
+ "youdo-3": {
+  "goal": "We find: how many shirts are not blue.",
+  "steps": [
+   "The whole is 10. The blue part is 7.",
+   "10 − 7 = 3. 3 are not blue."
+  ],
+  "why": "Whole take away part is the other part.",
+  "say": [
+   "The whole is 10.",
+   "The blue part is 7.",
+   "10 take away 7 is 3."
+  ],
+  "answer": "10 take away 7 is 3.",
+  "keep": [
+   {
+    "k": "own",
+    "marks": [
+     [
+      "ring",
+      7,
+      7,
+      68,
+      68,
+      "y"
+     ],
+     [
+      "ring",
+      83,
+      7,
+      68,
+      68,
+      "y"
+     ],
+     [
+      "ring",
+      159,
+      7,
+      68,
+      68,
+      "y"
+     ],
+     [
+      "ring",
+      235,
+      7,
+      68,
+      68,
+      "y"
+     ],
+     [
+      "ring",
+      311,
+      7,
+      68,
+      68,
+      "y"
+     ],
+     [
+      "ring",
+      7,
+      83,
+      68,
+      68,
+      "y"
+     ],
+     [
+      "ring",
+      83,
+      83,
+      68,
+      68,
+      "y"
+     ]
+    ]
+   },
+   [
+    {
+     "k": "own",
+     "marks": [
+      [
+       "t",
+       193,
+       117,
+       "1",
+       "r",
+       28
+      ],
+      [
+       "t",
+       269,
+       117,
+       "2",
+       "r",
+       28
+      ],
+      [
+       "t",
+       345,
+       117,
+       "3",
+       "r",
+       28
+      ]
+     ],
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "10 − 7 = [3]"
+     ]
+    }
+   ]
+  ]
+ }
+}

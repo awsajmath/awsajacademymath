@@ -1,0 +1,512 @@
+{
+ "wedo-0": {
+  "goal": "We find: how many cubes in all.",
+  "steps": [
+   "There are 1 and 7. Put them together: add.",
+   "1 + 7 = 8. There are 8 cubes in all."
+  ],
+  "why": "When we put groups together, we add.",
+  "say": [
+   "1 and 7 are the parts.",
+   "Put them together: add.",
+   "1 plus 7 is 8."
+  ],
+  "answer": "1 plus 7 is 8.",
+  "keep": [
+   {
+    "k": "own",
+    "marks": [
+     [
+      "ring",
+      7.8,
+      7.8,
+      56.4,
+      56.4,
+      "y"
+     ],
+     [
+      "ring",
+      63.8,
+      7.8,
+      392.4,
+      56.4,
+      "b"
+     ]
+    ]
+   },
+   [
+    {
+     "k": "own",
+     "marks": [
+      [
+       "t",
+       36,
+       36,
+       "1",
+       "r",
+       26
+      ],
+      [
+       "t",
+       92,
+       36,
+       "2",
+       "r",
+       26
+      ],
+      [
+       "t",
+       148,
+       36,
+       "3",
+       "r",
+       26
+      ],
+      [
+       "t",
+       204,
+       36,
+       "4",
+       "r",
+       26
+      ],
+      [
+       "t",
+       260,
+       36,
+       "5",
+       "r",
+       26
+      ],
+      [
+       "t",
+       316,
+       36,
+       "6",
+       "r",
+       26
+      ],
+      [
+       "t",
+       372,
+       36,
+       "7",
+       "r",
+       26
+      ],
+      [
+       "t",
+       428,
+       36,
+       "8",
+       "r",
+       26
+      ]
+     ],
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "1 + 7 = [8]"
+     ]
+    }
+   ]
+  ]
+ },
+ "wedo-1": {
+  "goal": "We find: the number at the arrow.",
+  "steps": [
+   "Look at the number before the arrow: 6.",
+   "The number after 6 is 7. The arrow is at 7."
+  ],
+  "why": "The numbers on a line go in order.",
+  "say": [
+   "Before the arrow is 6.",
+   "Count on 1.",
+   "The arrow is at 7."
+  ],
+  "answer": "The arrow is at 7.",
+  "keep": [
+   {
+    "k": "own",
+    "marks": [
+     [
+      "ring",
+      355,
+      94,
+      44,
+      44,
+      "y"
+     ]
+    ]
+   },
+   {
+    "k": "own",
+    "marks": [
+     [
+      "t",
+      434,
+      118,
+      "7",
+      "b",
+      31.1
+     ]
+    ]
+   }
+  ]
+ },
+ "wedo-2": {
+  "asks": {"n": 2, "0": "How many tens are there?"},
+  "goal": "We find: the ones in 27.",
+  "steps": [
+   "27 has 2 tens. That is 20.",
+   "27 is 20 and 7. The missing part is 7."
+  ],
+  "why": "27 is 2 tens and 7 ones.",
+  "say": [
+   "The tens part is 20.",
+   "Count the ones.",
+   "The missing part is 7."
+  ],
+  "answer": "The missing part is 7.",
+  "keep": [
+   {
+    "k": "own",
+    "marks": [
+     [
+      "ring",
+      10,
+      138,
+      104,
+      104,
+      "y"
+     ]
+    ]
+   },
+   {
+    "k": "own",
+    "marks": [
+     [
+      "t",
+      238,
+      190,
+      "7",
+      "b",
+      39.9
+     ]
+    ]
+   }
+  ]
+ },
+ "wedo-3": {
+  "asks": {"n": 2, "0": "How many cubes is each one?"},
+  "goal": "We find: which one is heavier.",
+  "steps": [
+   "The book is 6 cubes. The ball is 3 cubes.",
+   "6 is more than 3. The book is heavier."
+  ],
+  "why": "More cubes means heavier.",
+  "say": [
+   "Count the cubes.",
+   "6 is more than 3.",
+   "The book is heavier."
+  ],
+  "answer": "The book is heavier.",
+  "keep": [
+   [
+    {
+     "k": "own",
+     "h": 190
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "book: 6 cubes",
+      "ball: 3 cubes"
+     ]
+    }
+   ],
+   [
+    {
+     "k": "own",
+     "h": 190
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "heavier:",
+      "[book]"
+     ]
+    }
+   ]
+  ]
+ },
+ "youdo-0": {
+  "asks": {"n": 2, "0": "How many tens are there?"},
+  "goal": "We find: the ones in 34.",
+  "steps": [
+   "34 has 3 tens. That is 30.",
+   "34 is 30 and 4. The missing part is 4."
+  ],
+  "why": "34 is 3 tens and 4 ones.",
+  "say": [
+   "The tens part is 30.",
+   "Count the ones.",
+   "The missing part is 4."
+  ],
+  "answer": "The missing part is 4.",
+  "keep": [
+   {
+    "k": "own",
+    "marks": [
+     [
+      "ring",
+      10,
+      138,
+      104,
+      104,
+      "y"
+     ]
+    ]
+   },
+   {
+    "k": "own",
+    "marks": [
+     [
+      "t",
+      238,
+      190,
+      "4",
+      "b",
+      38.4
+     ]
+    ]
+   }
+  ]
+ },
+ "youdo-1": {
+  "goal": "We find: how many bears in all.",
+  "steps": [
+   "There are 4 and 5. Put them together: add.",
+   "4 + 5 = 9. There are 9 bears in all."
+  ],
+  "why": "When we put groups together, we add.",
+  "say": [
+   "4 and 5 are the parts.",
+   "Put them together: add.",
+   "4 plus 5 is 9."
+  ],
+  "answer": "4 plus 5 is 9.",
+  "keep": [
+   {
+    "k": "own",
+    "marks": [
+     [
+      "ring",
+      15,
+      15,
+      200,
+      132,
+      "y"
+     ],
+     [
+      "ring",
+      293,
+      15,
+      200,
+      132,
+      "b"
+     ]
+    ]
+   },
+   [
+    {
+     "k": "own",
+     "marks": [
+      [
+       "t",
+       47,
+       47,
+       "1",
+       "r",
+       26
+      ],
+      [
+       "t",
+       115,
+       47,
+       "2",
+       "r",
+       26
+      ],
+      [
+       "t",
+       183,
+       47,
+       "3",
+       "r",
+       26
+      ],
+      [
+       "t",
+       47,
+       115,
+       "4",
+       "r",
+       26
+      ],
+      [
+       "t",
+       325,
+       47,
+       "5",
+       "r",
+       26
+      ],
+      [
+       "t",
+       393,
+       47,
+       "6",
+       "r",
+       26
+      ],
+      [
+       "t",
+       461,
+       47,
+       "7",
+       "r",
+       26
+      ],
+      [
+       "t",
+       325,
+       115,
+       "8",
+       "r",
+       26
+      ],
+      [
+       "t",
+       393,
+       115,
+       "9",
+       "r",
+       26
+      ]
+     ],
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "4 + 5 = [9]"
+     ]
+    }
+   ]
+  ]
+ },
+ "youdo-2": {
+  "asks": {"n": 2, "0": "How many cubes is each one?"},
+  "goal": "We find: which one is lighter.",
+  "steps": [
+   "The apple is 4 cubes. The watermelon is 9 cubes.",
+   "4 is less than 9. The apple is lighter."
+  ],
+  "why": "Fewer cubes means lighter.",
+  "say": [
+   "Count the cubes.",
+   "4 is less than 9.",
+   "The apple is lighter."
+  ],
+  "answer": "The apple is lighter.",
+  "keep": [
+   [
+    {
+     "k": "own",
+     "h": 190
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "apple: 4 cubes",
+      "watermelon: 9 cubes"
+     ]
+    }
+   ],
+   [
+    {
+     "k": "own",
+     "h": 190
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "lighter:",
+      "[apple]"
+     ]
+    }
+   ]
+  ]
+ },
+ "youdo-3": {
+  "goal": "We find: the missing numbers.",
+  "steps": [
+   "Start at 0. Count on.",
+   "The missing numbers are 2, 5, 8."
+  ],
+  "why": "Each number is 1 more than the number before.",
+  "say": [
+   "Start at 0.",
+   "Count on.",
+   "The missing numbers are 2, 5, 8."
+  ],
+  "answer": "The missing numbers are 2, 5, 8.",
+  "keep": [
+   {
+    "k": "own",
+    "marks": [
+     [
+      "ring",
+      14,
+      35,
+      99,
+      42,
+      "y"
+     ]
+    ]
+   },
+   {
+    "k": "own",
+    "marks": [
+     [
+      "t",
+      149,
+      58,
+      "2",
+      "b",
+      31.1
+     ],
+     [
+      "t",
+      320,
+      58,
+      "5",
+      "b",
+      31.1
+     ],
+     [
+      "t",
+      491,
+      58,
+      "8",
+      "b",
+      31.1
+     ]
+    ]
+   }
+  ]
+ }
+}

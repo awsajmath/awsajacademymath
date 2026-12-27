@@ -1,0 +1,13 @@
+{
+ "slug": "k-mixed-review-19",
+ "scripts": {
+  "74d389d5c0": "Red goes down 1. / Yellow goes up 1. | The missing numbers are [4] and [2].",
+  "e576ad0c14": "There are 7 tens. / Count in 10s. | [7] tens is [70].",
+  "cfd836baa4": "Halfway is 35. / 38 is more than 35. | 38 is closer to [40].",
+  "d7e23442d0": "Look at the start. / Follow the blue line. | It is a [half turn].",
+  "0993bb801e": "There are 9 tens. / Count in 10s. | [9] tens is [90].",
+  "334fefe135": "Look at the start. / Follow the blue line. | It is a [quarter turn].",
+  "4fe86534c6": "Red goes down 1. / Yellow goes up 1. | The missing numbers are [5] and [4].",
+  "9746ebf1e1": "Halfway is 45. / 42 is less than 45. | 42 is closer to [40]."
+ }
+}

@@ -1,0 +1,95 @@
+{
+ "slug": "g4-mixed-review-2",
+ "slides": [
+  {
+   "n": 1,
+   "say": "Today we solve 8 new problems from 4 old lessons.",
+   "ask": "What do we do first with a new problem?",
+   "look_for": {
+    "right": "We read it and say what we need to find.",
+    "mistake": "Adds the numbers before reading."
+   }
+  },
+  {
+   "n": 2,
+   "say": "We need to find 43 × 26.",
+   "ask": "What 2 parts do we multiply by?",
+   "look_for": {
+    "right": "1,118",
+    "mistake": "Multiplies by 2, not by 20: 43 × 2 = 86."
+   }
+  },
+  {
+   "n": 3,
+   "say": "We need to find which fraction is greater.",
+   "ask": "Are the parts the same size?",
+   "look_for": {
+    "right": "5/12 < 2/3",
+    "mistake": "Picks 5/12 because 5 and 12 are bigger numbers."
+   }
+  },
+  {
+   "n": 4,
+   "say": "We need to find angle a.",
+   "ask": "How many degrees are on a straight line?",
+   "look_for": {
+    "right": "115°",
+    "mistake": "Uses 360: 360 − 65 = 295."
+   }
+  },
+  {
+   "n": 5,
+   "say": "We need to find 638,415 rounded to the nearest 10,000.",
+   "ask": "Which 2 ten thousands is it between?",
+   "look_for": {
+    "right": "640,000",
+    "mistake": "Rounds to 630,000: does not check halfway."
+   }
+  },
+  {
+   "n": 6,
+   "say": "We need to find angle a.",
+   "ask": "How many degrees are on a straight line?",
+   "look_for": {
+    "right": "55°",
+    "mistake": "Forgets the square corner: 180 − 35 = 145."
+   }
+  },
+  {
+   "n": 7,
+   "say": "We need to find 452,700 rounded to the nearest 100,000.",
+   "ask": "Which 2 hundred thousands is it between?",
+   "look_for": {
+    "right": "500,000",
+    "mistake": "Rounds to 400,000: does not check halfway."
+   }
+  },
+  {
+   "n": 8,
+   "say": "We need to find how many chairs there are.",
+   "ask": "Are the groups equal?",
+   "look_for": {
+    "right": "918 chairs",
+    "mistake": "Multiplies by 3, not by 30: 27 × 3 = 81."
+   }
+  },
+  {
+   "n": 9,
+   "say": "We need to find who reads more.",
+   "ask": "Are the parts the same size?",
+   "look_for": {
+    "right": "Sara",
+    "mistake": "Picks 3/5 because 5 is more than 4."
+   }
+  },
+  {
+   "n": 10,
+   "say": "Check your work and fix 1 problem with a colored pen.",
+   "ask": "Which problem was hard for you?",
+   "look_for": {
+    "right": "5: 55° · 6: 500,000 · 7: 918 chairs · 8: Sara",
+    "mistake": "Misses 2 problems from the same old lesson: teach that lesson again."
+   }
+  }
+ ]
+}

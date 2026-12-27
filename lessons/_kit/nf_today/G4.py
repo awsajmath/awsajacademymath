@@ -944,7 +944,7 @@ def line_plot():
     k = until(plot8, lambda x: sum(x[cut + 1:]) and x not in (a, b))
     on = [i for i, x in enumerate(b) if x]
     p, q = until(lambda: (rng(5, 8), rng(1, 4)), lambda x: x != (6, 1))
-    w = pick([i for i, x in enumerate(a) if x])
+    w = pick([i for i, x in enumerate(a) if x and i < 8])
     return [pic(f'How many X are at {w}/8? □', a[w], 'g4X', [8, a], f'Find {w}/8 on the line. Count the X above it.'),
             pic(f'How many are longer than {cut}/8 inch? □', sum(k[cut + 1:]), 'g4X', [8, k], f'Count every X to the right of {cut}/8.'),
             pic('Longest take away shortest? □/8', on[-1] - on[0], 'g4X', [8, b], 'Find the last X and the first X. Take away.'),
@@ -1408,7 +1408,7 @@ def per_poly():
     (n, w), s = pick(POLY), rng(4, 12)
     t = lambda x: pic(f'Each side is {x[2]} cm. Perimeter? □ cm', x[0] * x[2], 'g4Shape', [x[1]], f'{x[0]} equal sides: {x[0]} × {x[2]}.')
     return [big('What is the perimeter? □ cm', ['Triangle with sides', f'{p[0]} cm, {p[1]} cm, {p[2]} cm'], sum(p), 'Add all the sides.'), t(x), t(y),
-            big('How long is 1 side? □ cm', [f'Regular {w}', f'perimeter {n * s} cm'], s, f'{n} equal sides: divide by {n}.')]
+            big('How long is 1 side? □ cm', ['Equilateral triangle' if w == 'triangle' else f'Regular {w}', f'perimeter {n * s} cm'], s, f'{n} equal sides: divide by {n}.')]
 
 
 def side_a(x): return pic('How long is side a? □ cm', x[0] - x[2], 'g4Ell', [*x, 'cm', [x[2], None, 'a', None, x[0], None]], 'Take the short part from the long side.')
@@ -1420,7 +1420,7 @@ def per_ell():
     return [side_a(a), side_b(b)] + [pic('What is the perimeter? □ cm', 2 * (v[0] + v[1]), 'g4Ell', [*v, 'cm'], 'Add all 6 sides.') for v in (d, e)]
 
 
-V = 'What is the volume? □ cm³'
+V = '1 cube = 1 cm³. The volume? □ cm³'
 LY = 'Cubes in 1 layer × layers.'
 
 
@@ -1447,7 +1447,7 @@ def cmp_volume():
 
 def est_volume():
     a, b, e = many(lambda: until(lambda: (rng(6, 12), rng(3, 8)), lambda x: x != (6, 4)), 3)
-    g = lambda x: big('About what volume? □ cm³', [f'1 layer: about {x[0]} cubes', f'about {x[1]} layers'], x[0] * x[1], LY)
+    g = lambda x: big('1 cube = 1 cm³. About what volume? □ cm³', [f'1 layer: about {x[0]} cubes', f'about {x[1]} layers'], x[0] * x[1], LY)
     return [box(rng(3, 5), 2, rng(2, 3)), g(a), g(b), g(e)]
 
 
@@ -1455,14 +1455,14 @@ def est_area():
     ar = lambda x: sum(x[0] + i * x[2] for i in range(x[1])) + x[1] * x[2] // 2
     a, b, d = many(lambda: until(lambda: (rng(2, 5), rng(1, 4), rng(1, 2)), lambda x: x[1] * x[2] % 2 == 0 and ar(x) != 11 and x[0] + x[1] * x[2] < 10), 3)
     w, h = rng(4, 12), one(4, 6, 8, 10)
-    t = lambda x: pic('What is the area? □ cm²', ar(x), 'g4Half', list(x), 'Count the whole squares. 2 halves make 1 whole.')
-    return [t(a), t(b), big('What is the area? □ cm²', [f'{w} whole squares', f'{h} half squares'], w + h // 2, f'{h} halves make {h // 2} wholes.'), t(d)]
+    t = lambda x: pic('1 square = 1 cm². The area? □ cm²', ar(x), 'g4Half', list(x), 'Count the whole squares. 2 halves make 1 whole.')
+    return [t(a), t(b), big('1 square = 1 cm². The area? □ cm²', [f'{w} whole squares', f'{h} half squares'], w + h // 2, f'{h} halves make {h // 2} wholes.'), t(d)]
 
 
 def est_capacity():
     a, d = sm([100, 150, 200, 250, 300, 400], 2)
     b, e = one(50, 100, 200, 250, 500), one(1000, 2000, 300)
-    t = lambda q, w, m: pic(f'{w} full. How much does it hold? □ mL', c(q * m), 'g4Glass', [q, f'{c(m)} mL'], f'{q} equal parts: {q} × {c(m)}.')
+    t = lambda q, w, m: pic(f'{w} full. How much when full? □ mL', c(q * m), 'g4Glass', [q, f'{c(m)} mL'], f'{q} equal parts: {q} × {c(m)}.')
     s = lambda q, w, m: big('What is the capacity? □ mL', [f'{w} full', f'{c(m)} mL inside'], c(q * m), f'{q} equal parts: {q} × {c(m)}.')
     return [t(2, 'Half', a), t(4, 'A quarter', b), s(2, 'Half', d), s(4, 'A quarter', e)]
 
@@ -1590,7 +1590,7 @@ def shape_ang():
     a, b = sm([x for x in range(22, 69) if x not in (28, 45)], 2)
     s = one(3, 4, 5, 6, 7, 8, 10, 11, 12)
     x = until(ell, lambda v: v[:2] != (9, 6))
-    return [[f'90° − {a}° = □°', str(90 - a)], fan('How big is angle a? □°', 90 - b, [b, 90 - b], [f'{b}°', 'a'], 'The corner is 90°. Take away the part you know.'),
+    return [[f'90° − {a}° = □°', str(90 - a)], fan('How big is angle a? □°', 90 - b, [b, 90 - b], [f'{b}°', 'a'], 'The corner is 90°. Take away the part you know.', '90°'),
             big('How long is 1 side? □ cm', ['A square', f'perimeter {4 * s} cm'], s, '4 equal sides: divide by 4.'), one(side_a, side_b)(x)]
 
 
@@ -1732,7 +1732,7 @@ def plot_graph():
         x, y = until(lambda: (rng(1, 6), rng(2, 6)), lambda z: abs(z[0] - z[1]) > 1)
         w = one('A', 'B')
         P = sorted([[x, y, w], [y, x, 'B' if w == 'A' else 'A']], key=lambda z: z[2])
-        return pic(f'Which is hour {x}, {y} cars? □', w, 'g4XY', [7, 7, {'p': P}], f'Go across to {x}. Then go up to {y}.')
+        return pic(f'Which is hour {x}, {y} cars? □', w, 'g4XY', [7, 7, {'p': P, 'ax': ['Hour', 'Cars']}], f'Go across to {x}. Then go up to {y}.')
     g, h = until(lambda: (f(), f()), lambda x: x[0][0] != x[1][0])
     return [q(a), g, q(b), h]
 

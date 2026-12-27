@@ -1,0 +1,778 @@
+{
+ "wedo-0": {
+  "goal": "We find: how many straws there are.",
+  "steps": [
+   "Count the groups of 10. There are 3 groups. That is 30.",
+   "There are 4 more.",
+   "30 + 4 = 34. There are 34 straws."
+  ],
+  "why": "Groups of 10 are fast to count.",
+  "say": [
+   "Count the tens first.",
+   "30 and 4 more.",
+   "There are 34 straws."
+  ],
+  "answer": "There are 34 straws.",
+  "keep": [
+   {
+    "k": "gk",
+    "p": [
+     [
+      "grp",
+      3,
+      10,
+      {
+       "lab": "10"
+      }
+     ]
+    ]
+   },
+   {
+    "k": "gk",
+    "p": [
+     [
+      "grp",
+      3,
+      10,
+      {
+       "lab": "10"
+      }
+     ],
+     [
+      "cu",
+      [
+       [
+        4,
+        "b"
+       ]
+      ]
+     ]
+    ]
+   },
+   [
+    {
+     "k": "gk",
+     "p": [
+      [
+       "grp",
+       3,
+       10,
+       {
+        "lab": "10"
+       }
+      ],
+      [
+       "cu",
+       [
+        [
+         4,
+         "b"
+        ]
+       ]
+      ]
+     ]
+    },
+    {
+     "k": "gk",
+     "p": [
+      [
+       "eq",
+       "30 + 4 = [34]",
+       34
+      ]
+     ]
+    }
+   ]
+  ]
+ },
+ "wedo-1": {
+  "goal": "We find: how many birds there are.",
+  "steps": [
+   "There are 8 birds. 4 more come.",
+   "Put the parts together: 8 + 4 = 12.",
+   "The answer is 12 birds."
+  ],
+  "why": "The bar shows the whole and the 2 parts.",
+  "say": [
+   "Tell the story.",
+   "Add: 8 + 4.",
+   "The answer is 12 birds."
+  ],
+  "answer": "The answer is 12 birds.",
+  "keep": [
+   {
+    "k": "gk",
+    "p": [
+     [
+      "bar",
+      [
+       [
+        "",
+        [
+         [
+          8,
+          8,
+          "b"
+         ],
+         [
+          4,
+          4,
+          "g"
+         ]
+        ]
+       ]
+      ],
+      {
+       "top": "?"
+      }
+     ]
+    ]
+   },
+   {
+    "k": "gk",
+    "p": [
+     [
+      "bar",
+      [
+       [
+        "",
+        [
+         [
+          8,
+          8,
+          "b"
+         ],
+         [
+          4,
+          4,
+          "g"
+         ]
+        ]
+       ]
+      ],
+      {
+       "top": "12"
+      }
+     ]
+    ]
+   },
+   [
+    {
+     "k": "gk",
+     "p": [
+      [
+       "bar",
+       [
+        [
+         "",
+         [
+          [
+           8,
+           8,
+           "b"
+          ],
+          [
+           4,
+           4,
+           "g"
+          ]
+         ]
+        ]
+       ],
+       {
+        "top": "12"
+       }
+      ]
+     ]
+    },
+    {
+     "k": "gk",
+     "p": [
+      [
+       "eq",
+       "8 + 4 = [12]",
+       34
+      ]
+     ]
+    }
+   ]
+  ]
+ },
+ "wedo-2": {
+  "goal": "We find: 12 − 5.",
+  "steps": [
+   "Get to 10: 12 − 2 = 10.",
+   "5 is 2 and 3. Take away 3 more.",
+   "10 − 3 = 7. So 12 − 5 = 7."
+  ],
+  "why": "It is easy to take away from 10.",
+  "say": [
+   "Get to 10 first.",
+   "5 is 2 and 3.",
+   "12 − 5 is 7."
+  ],
+  "answer": "12 − 5 is 7.",
+  "keep": [
+   {
+    "k": "gk",
+    "p": [
+     [
+      "tf",
+      10,
+      2,
+      {
+       "x": 2
+      }
+     ]
+    ]
+   },
+   {
+    "k": "gk",
+    "p": [
+     [
+      "tf",
+      10,
+      2,
+      {
+       "x": 5
+      }
+     ]
+    ]
+   },
+   [
+    {
+     "k": "gk",
+     "p": [
+      [
+       "tf",
+       10,
+       2,
+       {
+        "x": 5
+       }
+      ]
+     ]
+    },
+    {
+     "k": "gk",
+     "p": [
+      [
+       "eq",
+       "12 − 5 = [7]",
+       34
+      ]
+     ]
+    }
+   ]
+  ]
+ },
+ "wedo-3": {
+  "asks": {"n": 3, "0": "Which row do we need?"},
+  "goal": "We find: how many children like apples.",
+  "steps": [
+   "Find the row for apples.",
+   "Move across to the number: 12.",
+   "12 children like apples."
+  ],
+  "why": "Find the right row first. Then find the number.",
+  "say": [
+   "Find the word apples.",
+   "Move across.",
+   "12 children like apples."
+  ],
+  "answer": "12 children like apples.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   {
+    "k": "gk",
+    "p": [
+     [
+      "tbl",
+      [
+       [
+        "Fruit",
+        "Children"
+       ],
+       [
+        "apples",
+        "12"
+       ],
+       [
+        "dates",
+        "9"
+       ],
+       [
+        "mangoes",
+        "5"
+       ]
+      ],
+      {
+       "hl": [
+        [
+         1,
+         0
+        ],
+        [
+         1,
+         1
+        ]
+       ]
+      }
+     ]
+    ]
+   },
+   [
+    {
+     "k": "gk",
+     "p": [
+      [
+       "tbl",
+       [
+        [
+         "Fruit",
+         "Children"
+        ],
+        [
+         "apples",
+         "12"
+        ],
+        [
+         "dates",
+         "9"
+        ],
+        [
+         "mangoes",
+         "5"
+        ]
+       ],
+       {
+        "hl": [
+         [
+          1,
+          1
+         ]
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "k": "gk",
+     "p": [
+      [
+       "eq",
+       "[12] children",
+       34
+      ]
+     ]
+    }
+   ]
+  ]
+ },
+ "youdo-0": {
+  "goal": "We find: 14 − 8.",
+  "steps": [
+   "Get to 10: 14 − 4 = 10.",
+   "8 is 4 and 4. Take away 4 more.",
+   "10 − 4 = 6. So 14 − 8 = 6."
+  ],
+  "why": "It is easy to take away from 10.",
+  "say": [
+   "Get to 10 first.",
+   "8 is 4 and 4.",
+   "14 − 8 is 6."
+  ],
+  "answer": "14 − 8 is 6.",
+  "keep": [
+   {
+    "k": "gk",
+    "p": [
+     [
+      "tf",
+      10,
+      4,
+      {
+       "x": 4
+      }
+     ]
+    ]
+   },
+   {
+    "k": "gk",
+    "p": [
+     [
+      "tf",
+      10,
+      4,
+      {
+       "x": 8
+      }
+     ]
+    ]
+   },
+   [
+    {
+     "k": "gk",
+     "p": [
+      [
+       "tf",
+       10,
+       4,
+       {
+        "x": 8
+       }
+      ]
+     ]
+    },
+    {
+     "k": "gk",
+     "p": [
+      [
+       "eq",
+       "14 − 8 = [6]",
+       34
+      ]
+     ]
+    }
+   ]
+  ]
+ },
+ "youdo-1": {
+  "goal": "We find: how many more children like cats.",
+  "steps": [
+   "Read the table: cats 8, dogs 4.",
+   "How many more, so subtract: 8 − 4.",
+   "8 − 4 = 4. 4 more children like cats."
+  ],
+  "why": "Find the right row first. Then find the number.",
+  "say": [
+   "Read the 2 numbers.",
+   "8 − 4 = 4.",
+   "4 more like cats."
+  ],
+  "answer": "4 more like cats.",
+  "keep": [
+   {
+    "k": "gk",
+    "p": [
+     [
+      "tbl",
+      [
+       [
+        "Pet",
+        "Children"
+       ],
+       [
+        "cats",
+        "8"
+       ],
+       [
+        "dogs",
+        "4"
+       ],
+       [
+        "birds",
+        "6"
+       ]
+      ],
+      {
+       "hl": [
+        [
+         1,
+         1
+        ],
+        [
+         2,
+         1
+        ]
+       ]
+      }
+     ]
+    ]
+   },
+   {
+    "k": "gk",
+    "p": [
+     [
+      "bar",
+      [
+       [
+        "cats",
+        [
+         [
+          8,
+          8,
+          "b"
+         ]
+        ]
+       ],
+       [
+        "dogs",
+        [
+         [
+          4,
+          4,
+          "g"
+         ],
+         [
+          4,
+          4,
+          "e"
+         ]
+        ]
+       ]
+      ]
+     ]
+    ]
+   },
+   [
+    {
+     "k": "gk",
+     "p": [
+      [
+       "bar",
+       [
+        [
+         "cats",
+         [
+          [
+           8,
+           8,
+           "b"
+          ]
+         ]
+        ],
+        [
+         "dogs",
+         [
+          [
+           4,
+           4,
+           "g"
+          ],
+          [
+           4,
+           4,
+           "e"
+          ]
+         ]
+        ]
+       ]
+      ]
+     ]
+    },
+    {
+     "k": "gk",
+     "p": [
+      [
+       "eq",
+       "8 − 4 = [4]",
+       34
+      ]
+     ]
+    }
+   ]
+  ]
+ },
+ "youdo-2": {
+  "goal": "We find: how many stars there are.",
+  "steps": [
+   "Count the groups of 10. There are 5 groups. That is 50.",
+   "There are 2 more.",
+   "50 + 2 = 52. There are 52 stars."
+  ],
+  "why": "Groups of 10 are fast to count.",
+  "say": [
+   "Count the tens first.",
+   "50 and 2 more.",
+   "There are 52 stars."
+  ],
+  "answer": "There are 52 stars.",
+  "keep": [
+   {
+    "k": "gk",
+    "p": [
+     [
+      "grp",
+      5,
+      10,
+      {
+       "lab": "10"
+      }
+     ]
+    ]
+   },
+   {
+    "k": "gk",
+    "p": [
+     [
+      "grp",
+      5,
+      10,
+      {
+       "lab": "10"
+      }
+     ],
+     [
+      "cu",
+      [
+       [
+        2,
+        "b"
+       ]
+      ]
+     ]
+    ]
+   },
+   [
+    {
+     "k": "gk",
+     "p": [
+      [
+       "grp",
+       5,
+       10,
+       {
+        "lab": "10"
+       }
+      ],
+      [
+       "cu",
+       [
+        [
+         2,
+         "b"
+        ]
+       ]
+      ]
+     ]
+    },
+    {
+     "k": "gk",
+     "p": [
+      [
+       "eq",
+       "50 + 2 = [52]",
+       34
+      ]
+     ]
+    }
+   ]
+  ]
+ },
+ "youdo-3": {
+  "goal": "We find: how many grapes.",
+  "steps": [
+   "There are 14 grapes. 6 go away.",
+   "Take away: 14 − 6 = 8.",
+   "The answer is 8 grapes."
+  ],
+  "why": "The bar shows the whole and the 2 parts.",
+  "say": [
+   "Tell the story.",
+   "Subtract: 14 − 6.",
+   "The answer is 8 grapes."
+  ],
+  "answer": "The answer is 8 grapes.",
+  "keep": [
+   {
+    "k": "gk",
+    "p": [
+     [
+      "bar",
+      [
+       [
+        "",
+        [
+         [
+          6,
+          6,
+          "b"
+         ],
+         [
+          8,
+          "?",
+          "g"
+         ]
+        ]
+       ]
+      ],
+      {
+       "top": "14"
+      }
+     ]
+    ]
+   },
+   {
+    "k": "gk",
+    "p": [
+     [
+      "bar",
+      [
+       [
+        "",
+        [
+         [
+          6,
+          6,
+          "b"
+         ],
+         [
+          8,
+          8,
+          "g"
+         ]
+        ]
+       ]
+      ],
+      {
+       "top": "14"
+      }
+     ]
+    ]
+   },
+   [
+    {
+     "k": "gk",
+     "p": [
+      [
+       "bar",
+       [
+        [
+         "",
+         [
+          [
+           6,
+           6,
+           "b"
+          ],
+          [
+           8,
+           8,
+           "g"
+          ]
+         ]
+        ]
+       ],
+       {
+        "top": "14"
+       }
+      ]
+     ]
+    },
+    {
+     "k": "gk",
+     "p": [
+      [
+       "eq",
+       "14 − 6 = [8]",
+       34
+      ]
+     ]
+    }
+   ]
+  ]
+ }
+}

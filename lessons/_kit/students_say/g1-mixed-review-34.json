@@ -1,0 +1,13 @@
+{
+ "slug": "g1-mixed-review-34",
+ "scripts": {
+  "6307db7150": "Count the tens in A. / Count the tens in B. | Group [B] has more.",
+  "8d265586b9": "10 tens make 100. / We have 40. | [60] more make 100.",
+  "59c9cc532a": "There are 4 equal parts. / 3 parts are shaded. | It is [3/4].",
+  "223dfbcbf4": "A day is 24 hours. / 12 hours are gone. | There are [12] hours left.",
+  "439950498f": "10 tens make 100. / We have 80. | [20] more make 100.",
+  "a0bbcf9c0d": "There are 4 equal parts. / The top number is 3. | Color [3] parts.",
+  "3136a4c94b": "1 day is 24 hours. / Add 24 and 24. | 2 days are [48] hours.",
+  "7f36be6815": "Look at the tens first. / 32 is more than 29. | [32] is greater than [29]."
+ }
+}

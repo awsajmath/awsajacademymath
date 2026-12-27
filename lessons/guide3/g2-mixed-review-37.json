@@ -1,0 +1,95 @@
+{
+ "slug": "g2-mixed-review-37",
+ "slides": [
+  {
+   "n": 1,
+   "say": "Today we solve 8 new problems from 4 old lessons.",
+   "ask": "What do we do first with a new problem?",
+   "look_for": {
+    "right": "We read it and say what we need to find.",
+    "mistake": "Adds the numbers before reading."
+   }
+  },
+  {
+   "n": 2,
+   "say": "We need to find 40 + 20 and 400 + 200.",
+   "ask": "Are these ones, tens or hundreds?",
+   "look_for": {
+    "right": "60; 600",
+    "mistake": "Writes 6 each time: forgets the tens and the hundreds."
+   }
+  },
+  {
+   "n": 3,
+   "say": "We need to find the closer hundred.",
+   "ask": "What number is halfway?",
+   "look_for": {
+    "right": "500",
+    "mistake": "Picks 400: does not look at the middle."
+   }
+  },
+  {
+   "n": 4,
+   "say": "We need to find how many days are in 2 weeks.",
+   "ask": "How many days are in 1 week?",
+   "look_for": {
+    "right": "14 days",
+    "mistake": "Writes 9: adds 2 + 7."
+   }
+  },
+  {
+   "n": 5,
+   "say": "We need to find the length to the nearest inch.",
+   "ask": "Which 2 numbers is the end between?",
+   "look_for": {
+    "right": "6 inches",
+    "mistake": "Writes 5: does not look for the closer number."
+   }
+  },
+  {
+   "n": 6,
+   "say": "We need to find how many months old the baby is.",
+   "ask": "How many months are in 1 year?",
+   "look_for": {
+    "right": "16 months",
+    "mistake": "Writes 5: adds 1 + 4."
+   }
+  },
+  {
+   "n": 7,
+   "say": "We need to find the length to the nearest centimeter.",
+   "ask": "Which 2 numbers is the end between?",
+   "look_for": {
+    "right": "10 cm",
+    "mistake": "Writes 11: does not look for the closer number."
+   }
+  },
+  {
+   "n": 8,
+   "say": "We need to find the closer hundred.",
+   "ask": "What number is halfway?",
+   "look_for": {
+    "right": "600",
+    "mistake": "Picks 700: does not look at the middle."
+   }
+  },
+  {
+   "n": 9,
+   "say": "We need to find 80 − 60 and 800 − 600.",
+   "ask": "Are these ones, tens or hundreds?",
+   "look_for": {
+    "right": "20; 200",
+    "mistake": "Writes 2 each time: forgets the tens and the hundreds."
+   }
+  },
+  {
+   "n": 10,
+   "say": "Check your work and fix 1 problem with a colored pen.",
+   "ask": "Which problem was hard for you?",
+   "look_for": {
+    "right": "5: 16 months · 6: 10 cm · 7: 600 · 8: 20; 200",
+    "mistake": "Misses 2 problems from the same old lesson: teach that lesson again."
+   }
+  }
+ ]
+}

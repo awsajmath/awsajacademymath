@@ -1,0 +1,95 @@
+{
+ "slug": "g3-mixed-review-5",
+ "slides": [
+  {
+   "n": 1,
+   "say": "Today we solve 8 new problems from 4 old lessons.",
+   "ask": "What do we do first with a new problem?",
+   "look_for": {
+    "right": "We read it and say what we need to find.",
+    "mistake": "Adds the numbers before reading."
+   }
+  },
+  {
+   "n": 2,
+   "say": "We need to find 274 rounded to the nearest 10.",
+   "ask": "Which 2 tens is 274 between?",
+   "look_for": {
+    "right": "270",
+    "mistake": "Rounds to 280: does not check halfway."
+   }
+  },
+  {
+   "n": 3,
+   "say": "We need to find the 2 division facts for 7 × 8 = 56.",
+   "ask": "Which number is the total?",
+   "look_for": {
+    "right": "56 ÷ 7 = 8; 56 ÷ 8 = 7",
+    "mistake": "Writes 7 ÷ 56: puts the total last."
+   }
+  },
+  {
+   "n": 4,
+   "say": "We need to find the area of the whole rectangle.",
+   "ask": "Which 2 parts do you see?",
+   "look_for": {
+    "right": "4 × 5 = 20; 4 × 3 = 12; 20 + 12 = 32 square units",
+    "mistake": "Finds only 1 part."
+   }
+  },
+  {
+   "n": 5,
+   "say": "We need to find how many minutes it takes.",
+   "ask": "What time does it start?",
+   "look_for": {
+    "right": "35 minutes",
+    "mistake": "Writes 45: reads only the end time."
+   }
+  },
+  {
+   "n": 6,
+   "say": "We need to find how many minutes it takes.",
+   "ask": "What time does it start?",
+   "look_for": {
+    "right": "40 minutes",
+    "mistake": "Writes 55: reads only the end time."
+   }
+  },
+  {
+   "n": 7,
+   "say": "We need to find the area of the whole rectangle.",
+   "ask": "Which 2 parts do you see?",
+   "look_for": {
+    "right": "6 × 5 = 30; 6 × 2 = 12; 30 + 12 = 42 square units",
+    "mistake": "Finds only 1 part."
+   }
+  },
+  {
+   "n": 8,
+   "say": "We need to find 485 rounded to the nearest 10.",
+   "ask": "Which 2 tens is 485 between?",
+   "look_for": {
+    "right": "490",
+    "mistake": "Rounds to 480: does not check halfway."
+   }
+  },
+  {
+   "n": 9,
+   "say": "We need to find how many days there are in all.",
+   "ask": "Are the groups equal?",
+   "look_for": {
+    "right": "4 × 7 = 28 days",
+    "mistake": "Adds the 2 numbers: 4 + 7 = 11."
+   }
+  },
+  {
+   "n": 10,
+   "say": "Check your work and fix 1 problem with a colored pen.",
+   "ask": "Which problem was hard for you?",
+   "look_for": {
+    "right": "5: 40 minutes · 6: 6 × 5 = 30; 6 × 2 = 12; 30 + 12 = 42 square units · 7: 490 · 8: 4 × 7 = 28 days",
+    "mistake": "Misses 2 problems from the same old lesson: teach that lesson again."
+   }
+  }
+ ]
+}

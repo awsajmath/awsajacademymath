@@ -1,0 +1,374 @@
+{
+ "wedo-0": {
+  "goal": "We find: the number in the picture.",
+  "steps": [
+   "Count the hundreds: 3.",
+   "Count the tens: 5. Count the ones: 1.",
+   "3 hundreds, 5 tens and 1 one is 351."
+  ],
+  "why": "Each digit has its own place: hundreds, tens, ones.",
+  "say": [
+   "Count the hundreds first.",
+   "Then the tens, then the ones.",
+   "The number is 351."
+  ],
+  "answer": "The number is 351.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   {
+    "k": "own"
+   },
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "300 + 50 + 1 = [351]"
+     ]
+    }
+   ]
+  ]
+ },
+ "wedo-1": {
+  "goal": "We find: 347 + 235.",
+  "steps": [
+   "7 + 5 = 12 ones. Write 2. Exchange 10 ones for 1 ten.",
+   "4 + 3 + 1 = 8 tens.",
+   "3 + 2 = 5 hundreds. The answer is 582."
+  ],
+  "why": "10 in a column make 1 in the next column.",
+  "say": [
+   "Add the ones first.",
+   "10 ones or tens? Exchange.",
+   "The total is 582."
+  ],
+  "answer": "The total is 582.",
+  "keep": [
+   {
+    "k": "col",
+    "op": "+",
+    "rows": [
+     "347",
+     "235"
+    ],
+    "heads": true,
+    "hi": [
+     0
+    ],
+    "ans": "__2",
+    "carry": {
+     "1": "1"
+    }
+   },
+   {
+    "k": "col",
+    "op": "+",
+    "rows": [
+     "347",
+     "235"
+    ],
+    "heads": true,
+    "hi": [
+     1
+    ],
+    "ans": "_82",
+    "carry": {
+     "1": "1"
+    }
+   },
+   {
+    "k": "col",
+    "op": "+",
+    "rows": [
+     "347",
+     "235"
+    ],
+    "heads": true,
+    "hi": [
+     2
+    ],
+    "ans": "582",
+    "carry": {
+     "1": "1"
+    }
+   }
+  ]
+ },
+ "wedo-2": {
+  "asks": {"n": 3, "0": "Where do you start to count?"},
+  "goal": "We find: the number of sides and the name.",
+  "steps": [
+   "Put a dot on 1 side. Count all the way around: 5.",
+   "A shape with 5 straight sides is a pentagon.",
+   "It has 5 sides. It is a pentagon."
+  ],
+  "why": "The number of sides gives the name. The sides can be long or short.",
+  "say": [
+   "Count the sides.",
+   "The number gives the name.",
+   "5 sides make a pentagon."
+  ],
+  "answer": "5 sides make a pentagon.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   {
+    "k": "own"
+   },
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "[5] sides: pentagon"
+     ]
+    }
+   ]
+  ]
+ },
+ "wedo-3": {
+  "goal": "We find: how much money there is.",
+  "steps": [
+   "Count the notes: 5 + 1 = 6 riyals.",
+   "Count the coins. Start with the greatest: 25, 35.",
+   "There are 6 riyals and 35 dirhams."
+  ],
+  "why": "Notes are riyals. Coins are dirhams.",
+  "say": [
+   "Count the notes first.",
+   "Then count on with the coins.",
+   "6 riyals and 35 dirhams."
+  ],
+  "answer": "6 riyals and 35 dirhams.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   {
+    "k": "own"
+   },
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "[6] riyals and [35] dirhams"
+     ]
+    }
+   ]
+  ]
+ },
+ "youdo-0": {
+  "asks": {"n": 3, "1": "How many sides does each shape have?"},
+  "goal": "We find: all the shapes with 4 sides.",
+  "steps": [
+   "Count the sides of each shape.",
+   "A has 3, B has 4, C has 5, D has 4.",
+   "B and D have 4 sides. Circle B and D."
+  ],
+  "why": "Shapes with the same number of sides can look different.",
+  "say": [
+   "Count the sides of each shape.",
+   "They can look different.",
+   "B and D have 4 sides."
+  ],
+  "answer": "B and D have 4 sides.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   {
+    "k": "own"
+   },
+   {
+    "k": "own",
+    "marks": [
+     [
+      "ring",
+      247.2,
+      187.7,
+      49.6,
+      55.9,
+      "r"
+     ],
+     [
+      "ring",
+      655.7,
+      187.7,
+      49.6,
+      55.9,
+      "r"
+     ]
+    ]
+   }
+  ]
+ },
+ "youdo-1": {
+  "goal": "We find: how much money there is.",
+  "steps": [
+   "Count the notes: 1 + 1 + 1 = 3 riyals.",
+   "Count the coins. Start with the greatest: 50, 55, 56.",
+   "There are 3 riyals and 56 dirhams."
+  ],
+  "why": "Notes are riyals. Coins are dirhams.",
+  "say": [
+   "Count the notes first.",
+   "Then count on with the coins.",
+   "3 riyals and 56 dirhams."
+  ],
+  "answer": "3 riyals and 56 dirhams.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   {
+    "k": "own"
+   },
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "[3] riyals and [56] dirhams"
+     ]
+    }
+   ]
+  ]
+ },
+ "youdo-2": {
+  "goal": "We find: the number in the picture.",
+  "steps": [
+   "Find the hundreds counters. Count them: 5.",
+   "Count the tens: 1. Count the ones: 7.",
+   "5 hundreds, 1 ten and 7 ones is 517."
+  ],
+  "why": "Each digit has its own place: hundreds, tens, ones.",
+  "say": [
+   "Count the hundreds first.",
+   "Then the tens, then the ones.",
+   "The number is 517."
+  ],
+  "answer": "The number is 517.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   {
+    "k": "own"
+   },
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "500 + 10 + 7 = [517]"
+     ]
+    }
+   ]
+  ]
+ },
+ "youdo-3": {
+  "goal": "We find: how many animals there are in all.",
+  "steps": [
+   "The 2 groups go together, so add: 159 + 126.",
+   "9 + 6 = 15 ones. Write 5. Exchange 10 ones for 1 ten.",
+   "5 + 2 + 1 = 8 tens.",
+   "1 + 1 = 2 hundreds. There are 285 animals."
+  ],
+  "why": "10 in a column make 1 in the next column.",
+  "say": [
+   "Put together, so add.",
+   "10 ones or tens? Exchange.",
+   "The total is 285 animals."
+  ],
+  "answer": "The total is 285 animals.",
+  "keep": [
+   {
+    "k": "bar",
+    "rows": [
+     {
+      "parts": [
+       [
+        159,
+        "159",
+        "o"
+       ],
+       [
+        126,
+        "126",
+        "b"
+       ]
+      ],
+      "top": "?"
+     }
+    ]
+   },
+   {
+    "k": "col",
+    "op": "+",
+    "rows": [
+     "159",
+     "126"
+    ],
+    "heads": true,
+    "hi": [
+     0
+    ],
+    "ans": "__5",
+    "carry": {
+     "1": "1"
+    }
+   },
+   {
+    "k": "col",
+    "op": "+",
+    "rows": [
+     "159",
+     "126"
+    ],
+    "heads": true,
+    "hi": [
+     1
+    ],
+    "ans": "_85",
+    "carry": {
+     "1": "1"
+    }
+   },
+   {
+    "k": "col",
+    "op": "+",
+    "rows": [
+     "159",
+     "126"
+    ],
+    "heads": true,
+    "hi": [
+     2
+    ],
+    "ans": "285",
+    "carry": {
+     "1": "1"
+    }
+   }
+  ]
+ }
+}

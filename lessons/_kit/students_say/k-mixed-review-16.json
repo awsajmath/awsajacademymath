@@ -1,0 +1,13 @@
+{
+ "slug": "k-mixed-review-16",
+ "scripts": {
+  "7acef07703": "Start at 6. / Jump back 3. | 6 take away 3 is [3].",
+  "21f22ccf65": "There are 3 tens. / Count in 10s. | [3] tens is [30].",
+  "2c794acd1f": "5 are in. / 4 are out. | In all: [5] and [4] make [9].",
+  "f635d0f2f8": "Say the pattern. / Find the part that repeats. | Next is a [circle].",
+  "72a8268080": "There are 5 tens. / Count in 10s. | [5] tens is [50].",
+  "d2cb832207": "Say the pattern. / Find the part that repeats. | Next is a [triangle].",
+  "5a0b43304b": "Start at 9. / Jump back 2. | 9 take away 2 is [7].",
+  "e787336e08": "2 are in. / 5 are out. | In all: [2] and [5] make [7]."
+ }
+}

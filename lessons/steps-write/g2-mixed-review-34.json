@@ -1,0 +1,448 @@
+{
+ "wedo-0": {
+  "goal": "We find: 280 + 50.",
+  "steps": [
+   "Start at 280. Jump 20 to the next hundred: 300.",
+   "50 is 20 and 30. Jump 30 more: 300 + 30 = 330.",
+   "So 280 + 50 = 330."
+  ],
+  "why": "Stop at the hundred first. Then do the rest.",
+  "say": [
+   "280 + 20 = 300.",
+   "300 + 30 = 330.",
+   "280 + 50 = 330."
+  ],
+  "answer": "280 + 50 = 330.",
+  "keep": [
+   {
+    "k": "line",
+    "lo": 280,
+    "hi": 330,
+    "step": 10,
+    "lab": [
+     280,
+     300
+    ],
+    "jumps": [
+     [
+      280,
+      300,
+      "+20"
+     ]
+    ]
+   },
+   {
+    "k": "line",
+    "lo": 280,
+    "hi": 330,
+    "step": 10,
+    "lab": [
+     280,
+     300,
+     330
+    ],
+    "jumps": [
+     [
+      280,
+      300,
+      "+20"
+     ],
+     [
+      300,
+      330,
+      "+30"
+     ]
+    ]
+   },
+   {
+    "k": "own",
+    "marks": [
+     [
+      "t",
+      580,
+      115,
+      "330",
+      "b",
+      26
+     ]
+    ]
+   }
+  ]
+ },
+ "wedo-1": {
+  "goal": "We find: how many seconds there are.",
+  "steps": [
+   "1 minute is 60 seconds. 2 minutes is 60 + 60 = 120.",
+   "Add the 20 seconds: 120 + 20.",
+   "120 + 20 = 140. There are 140 seconds."
+  ],
+  "why": "Change the minutes to seconds first. Then add.",
+  "say": [
+   "2 minutes is 120 seconds.",
+   "Add 20 more.",
+   "There are 140 seconds."
+  ],
+  "answer": "There are 140 seconds.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   {
+    "k": "bar",
+    "rows": [
+     {
+      "parts": [
+       [
+        60,
+        "60",
+        "o"
+       ],
+       [
+        60,
+        "60",
+        "b"
+       ],
+       [
+        20,
+        "20",
+        "g"
+       ]
+      ],
+      "top": "?"
+     }
+    ]
+   },
+   {
+    "k": "bar",
+    "rows": [
+     {
+      "parts": [
+       [
+        60,
+        "60",
+        "o"
+       ],
+       [
+        60,
+        "60",
+        "b"
+       ],
+       [
+        20,
+        "20",
+        "g"
+       ]
+      ],
+      "top": "140"
+     }
+    ]
+   }
+  ]
+ },
+ "wedo-2": {
+  "goal": "We find: how many stars are in each group.",
+  "steps": [
+   "There are 20 stars. Make 5 equal groups.",
+   "Put 1 in each group. Go around until all 20 are gone.",
+   "There are 4 stars in each group."
+  ],
+  "why": "Equal groups have the same number.",
+  "say": [
+   "Make 5 equal groups.",
+   "Put 1 in each group each time.",
+   "There are 4 stars in each group."
+  ],
+  "answer": "There are 4 stars in each group.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   {
+    "k": "grp",
+    "n": 5,
+    "each": 1
+   },
+   {
+    "k": "grp",
+    "n": 5,
+    "each": 4
+   }
+  ]
+ },
+ "wedo-3": {
+  "goal": "We find: about how much 62 + 29 is.",
+  "steps": [
+   "62 is between 60 and 70. It is closer to 60.",
+   "29 is between 20 and 30. It is closer to 30.",
+   "60 + 30 = 90. The answer is about 90."
+  ],
+  "why": "Numbers that end in 0 are easy to add and subtract.",
+  "say": [
+   "62 is close to 60.",
+   "29 is close to 30.",
+   "It is about 90."
+  ],
+  "answer": "It is about 90.",
+  "keep": [
+   {
+    "k": "line",
+    "lo": 60,
+    "hi": 70,
+    "step": 1,
+    "lab": "ends",
+    "pts": [
+     [
+      62,
+      "62",
+      "r"
+     ]
+    ],
+    "ring": [
+     60
+    ]
+   },
+   {
+    "k": "line",
+    "lo": 20,
+    "hi": 30,
+    "step": 1,
+    "lab": "ends",
+    "pts": [
+     [
+      29,
+      "29",
+      "r"
+     ]
+    ],
+    "ring": [
+     30
+    ]
+   },
+   {
+    "k": "eq",
+    "rows": [
+     "62 + 29",
+     "60 + 30 = [90]"
+    ]
+   }
+  ]
+ },
+ "youdo-0": {
+  "goal": "We find: about how much 78 − 41 is.",
+  "steps": [
+   "78 is between 70 and 80. It is closer to 80.",
+   "41 is between 40 and 50. It is closer to 40.",
+   "80 − 40 = 40. The answer is about 40."
+  ],
+  "why": "Numbers that end in 0 are easy to add and subtract.",
+  "say": [
+   "78 is close to 80.",
+   "41 is close to 40.",
+   "It is about 40."
+  ],
+  "answer": "It is about 40.",
+  "keep": [
+   {
+    "k": "line",
+    "lo": 70,
+    "hi": 80,
+    "step": 1,
+    "lab": "ends",
+    "pts": [
+     [
+      78,
+      "78",
+      "r"
+     ]
+    ],
+    "ring": [
+     80
+    ]
+   },
+   {
+    "k": "line",
+    "lo": 40,
+    "hi": 50,
+    "step": 1,
+    "lab": "ends",
+    "pts": [
+     [
+      41,
+      "41",
+      "r"
+     ]
+    ],
+    "ring": [
+     40
+    ]
+   },
+   {
+    "k": "eq",
+    "rows": [
+     "78 − 41",
+     "80 − 40 = [40]"
+    ]
+   }
+  ]
+ },
+ "youdo-1": {
+  "goal": "We find: 460 + 70.",
+  "steps": [
+   "Start at 460. Jump 40 to the next hundred: 500.",
+   "70 is 40 and 30. Jump 30 more: 500 + 30 = 530.",
+   "So 460 + 70 = 530."
+  ],
+  "why": "Stop at the hundred first. Then do the rest.",
+  "say": [
+   "460 + 40 = 500.",
+   "500 + 30 = 530.",
+   "460 + 70 = 530."
+  ],
+  "answer": "460 + 70 = 530.",
+  "keep": [
+   {
+    "k": "line",
+    "lo": 460,
+    "hi": 530,
+    "step": 10,
+    "lab": [
+     460,
+     500
+    ],
+    "jumps": [
+     [
+      460,
+      500,
+      "+40"
+     ]
+    ]
+   },
+   {
+    "k": "line",
+    "lo": 460,
+    "hi": 530,
+    "step": 10,
+    "lab": [
+     460,
+     500,
+     530
+    ],
+    "jumps": [
+     [
+      460,
+      500,
+      "+40"
+     ],
+     [
+      500,
+      530,
+      "+30"
+     ]
+    ]
+   },
+   {
+    "k": "own",
+    "marks": [
+     [
+      "t",
+      580,
+      115,
+      "530",
+      "b",
+      26
+     ]
+    ]
+   }
+  ]
+ },
+ "youdo-2": {
+  "goal": "We find: how many seconds there are.",
+  "steps": [
+   "1 minute is 60 seconds.",
+   "Add the 36 seconds: 60 + 36.",
+   "60 + 36 = 96. There are 96 seconds."
+  ],
+  "why": "Change the minutes to seconds first. Then add.",
+  "say": [
+   "1 minute is 60 seconds.",
+   "Add 36 more.",
+   "There are 96 seconds."
+  ],
+  "answer": "There are 96 seconds.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   {
+    "k": "bar",
+    "rows": [
+     {
+      "parts": [
+       [
+        60,
+        "60",
+        "o"
+       ],
+       [
+        36,
+        "36",
+        "b"
+       ]
+      ],
+      "top": "?"
+     }
+    ]
+   },
+   {
+    "k": "bar",
+    "rows": [
+     {
+      "parts": [
+       [
+        60,
+        "60",
+        "o"
+       ],
+       [
+        36,
+        "36",
+        "b"
+       ]
+      ],
+      "top": "96"
+     }
+    ]
+   }
+  ]
+ },
+ "youdo-3": {
+  "goal": "We find: how many counters are in each group.",
+  "steps": [
+   "There are 16 counters. Make 2 equal groups.",
+   "Put 1 in each group. Go around until all 16 are gone.",
+   "There are 8 counters in each group."
+  ],
+  "why": "Equal groups have the same number.",
+  "say": [
+   "Make 2 equal groups.",
+   "Put 1 in each group each time.",
+   "There are 8 counters in each group."
+  ],
+  "answer": "There are 8 counters in each group.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   {
+    "k": "grp",
+    "n": 2,
+    "each": 1
+   },
+   {
+    "k": "grp",
+    "n": 2,
+    "each": 8
+   }
+  ]
+ }
+}

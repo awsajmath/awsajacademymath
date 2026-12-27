@@ -1,0 +1,95 @@
+{
+ "slug": "g5-mixed-review-1",
+ "slides": [
+  {
+   "n": 1,
+   "say": "Today we solve 8 new problems from 4 old lessons.",
+   "ask": "What do we do first with a new problem?",
+   "look_for": {
+    "right": "We read it and say what we need to find.",
+    "mistake": "Adds the numbers before reading."
+   }
+  },
+  {
+   "n": 2,
+   "say": "We need to find 14.6 + 3.75.",
+   "ask": "What do we line up?",
+   "look_for": {
+    "right": "18.35",
+    "mistake": "Lines up the last digits, not the points: 14.6 and 3.75."
+   }
+  },
+  {
+   "n": 3,
+   "say": "We need to find 213 × 34.",
+   "ask": "What 2 parts do we multiply by?",
+   "look_for": {
+    "right": "7,242",
+    "mistake": "Multiplies by 3, not by 30: 213 × 3 = 639."
+   }
+  },
+  {
+   "n": 4,
+   "say": "We need to find 1/4 + 3/5.",
+   "ask": "Are the parts the same size?",
+   "look_for": {
+    "right": "17/20",
+    "mistake": "Works with tops and bottoms: writes 4/9."
+   }
+  },
+  {
+   "n": 5,
+   "say": "We need to find the volume of the box.",
+   "ask": "Around, inside, or how many cubes fit?",
+   "look_for": {
+    "right": "120 cubic cm",
+    "mistake": "Adds the 3 numbers: 6 + 4 + 5 = 15."
+   }
+  },
+  {
+   "n": 6,
+   "say": "We need to find how much juice is left.",
+   "ask": "Are the parts the same size?",
+   "look_for": {
+    "right": "3/10 liter",
+    "mistake": "Subtracts tops and bottoms: writes 3/3."
+   }
+  },
+  {
+   "n": 7,
+   "say": "We need to find how many cubes fill the box.",
+   "ask": "Around, inside, or how many cubes fit?",
+   "look_for": {
+    "right": "108 cubes",
+    "mistake": "Adds the 3 numbers: 9 + 4 + 3 = 16."
+   }
+  },
+  {
+   "n": 8,
+   "say": "We need to find how much rope is left.",
+   "ask": "Do we put together or take away?",
+   "look_for": {
+    "right": "4.75 m",
+    "mistake": "Lines up the last digits, not the points: 8.2 and 3.45."
+   }
+  },
+  {
+   "n": 9,
+   "say": "We need to find how many pencils there are.",
+   "ask": "Are the groups equal?",
+   "look_for": {
+    "right": "5,670 pencils",
+    "mistake": "Multiplies by 4, not by 40: 126 × 4 = 504."
+   }
+  },
+  {
+   "n": 10,
+   "say": "Check your work and fix 1 problem with a colored pen.",
+   "ask": "Which problem was hard for you?",
+   "look_for": {
+    "right": "5: 3/10 liter · 6: 108 cubes · 7: 4.75 m · 8: 5,670 pencils",
+    "mistake": "Misses 2 problems from the same old lesson: teach that lesson again."
+   }
+  }
+ ]
+}

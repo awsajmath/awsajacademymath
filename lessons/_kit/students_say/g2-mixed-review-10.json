@@ -1,0 +1,13 @@
+{
+ "slug": "g2-mixed-review-10",
+ "scripts": {
+  "d9cd0e17e7": "Count the tens first. / Then count the ones. | The number is [73].",
+  "6e03ad8e19": "Add the ones first. / 10 ones or tens? Exchange. | The total is [395].",
+  "a771405bac": "It starts at 0. / Count the inches to the end. | It is [5] inches long.",
+  "86785a587a": "5 groups of 3. / Count in 3s. | There are [15] in all.",
+  "7aa377921c": "It starts at 3. / Count the inches to the end. | It is [4] inches long.",
+  "91a15cefcb": "7 groups of 5. / Count in 5s. | There are [35] in all.",
+  "6aacf6978d": "Count the tens first. / Then count the ones. | The number is [59].",
+  "ba6114a3c7": "Put together, so add. / 10 ones or tens? Exchange. | The total is [528] pens."
+ }
+}

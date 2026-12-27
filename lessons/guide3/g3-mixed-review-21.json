@@ -1,0 +1,95 @@
+{
+ "slug": "g3-mixed-review-21",
+ "slides": [
+  {
+   "n": 1,
+   "say": "Today we solve 8 new problems from 4 old lessons.",
+   "ask": "What do we do first with a new problem?",
+   "look_for": {
+    "right": "We read it and say what we need to find.",
+    "mistake": "Adds the numbers before reading."
+   }
+  },
+  {
+   "n": 2,
+   "say": "We need to find the number that goes with 7 to make 49.",
+   "ask": "Do we know the total?",
+   "look_for": {
+    "right": "7",
+    "mistake": "Subtracts: 49 − 7 = 42."
+   }
+  },
+  {
+   "n": 3,
+   "say": "We need to find 5:20 p.m. on the 24-hour clock.",
+   "ask": "Is it a.m. or p.m.?",
+   "look_for": {
+    "right": "17:20",
+    "mistake": "Writes 05:20: forgets to add 12."
+   }
+  },
+  {
+   "n": 4,
+   "say": "We need to find the fraction with 9 parts that is the same as 2/3.",
+   "ask": "Is the same amount shaded?",
+   "look_for": {
+    "right": "6/9",
+    "mistake": "Shades 2 parts: keeps the same top number."
+   }
+  },
+  {
+   "n": 5,
+   "say": "We need to find the 2 missing numbers in the 4 column.",
+   "ask": "What changes when we go down the column?",
+   "look_for": {
+    "right": "12 and 20",
+    "mistake": "Adds 1 to the number above: 9."
+   }
+  },
+  {
+   "n": 6,
+   "say": "We need to find the fraction with 12 parts that is the same as 1/4.",
+   "ask": "Is the same amount shaded?",
+   "look_for": {
+    "right": "3/12",
+    "mistake": "Shades 1 part: keeps the same top number."
+   }
+  },
+  {
+   "n": 7,
+   "say": "We need to find how many markers there are in all.",
+   "ask": "Are the groups equal?",
+   "look_for": {
+    "right": "9 × 7 = 63 markers",
+    "mistake": "Adds the 2 numbers: 9 + 7 = 16."
+   }
+  },
+  {
+   "n": 8,
+   "say": "We need to find if 5 × 7 is odd or even.",
+   "ask": "What is an odd number?",
+   "look_for": {
+    "right": "odd",
+    "mistake": "Circles even: does not check the 2 numbers."
+   }
+  },
+  {
+   "n": 9,
+   "say": "We need to find 8:50 p.m. on the 24-hour clock.",
+   "ask": "Is it a.m. or p.m.?",
+   "look_for": {
+    "right": "20:50",
+    "mistake": "Writes 08:50: forgets to add 12."
+   }
+  },
+  {
+   "n": 10,
+   "say": "Check your work and fix 1 problem with a colored pen.",
+   "ask": "Which problem was hard for you?",
+   "look_for": {
+    "right": "5: 3/12 · 6: 9 × 7 = 63 markers · 7: odd · 8: 20:50",
+    "mistake": "Misses 2 problems from the same old lesson: teach that lesson again."
+   }
+  }
+ ]
+}

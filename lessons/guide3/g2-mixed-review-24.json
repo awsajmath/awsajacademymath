@@ -1,0 +1,95 @@
+{
+ "slug": "g2-mixed-review-24",
+ "slides": [
+  {
+   "n": 1,
+   "say": "Today we solve 8 new problems from 4 old lessons.",
+   "ask": "What do we do first with a new problem?",
+   "look_for": {
+    "right": "We read it and say what we need to find.",
+    "mistake": "Adds the numbers before reading."
+   }
+  },
+  {
+   "n": 2,
+   "say": "We need to find 16 − 9.",
+   "ask": "What is the whole?",
+   "look_for": {
+    "right": "7",
+    "mistake": "Writes 8: counts 9 too when counting on."
+   }
+  },
+  {
+   "n": 3,
+   "say": "We need to find how many crayons are 6 inches long.",
+   "ask": "What does each X show?",
+   "look_for": {
+    "right": "4 crayons",
+    "mistake": "Writes 6: reads the length, not the X marks."
+   }
+  },
+  {
+   "n": 4,
+   "say": "We need to find how much money there is.",
+   "ask": "Do we put together or take away?",
+   "look_for": {
+    "right": "QR 6 and 75 dh",
+    "mistake": "Adds only the riyals: QR 6."
+   }
+  },
+  {
+   "n": 5,
+   "say": "We need to find the order of the 3 numbers.",
+   "ask": "Which column do we compare first?",
+   "look_for": {
+    "right": "204, 246, 264",
+    "mistake": "Writes 264 first: starts with the greatest number."
+   }
+  },
+  {
+   "n": 6,
+   "say": "We need to find the order of the 3 numbers.",
+   "ask": "Which column do we compare first?",
+   "look_for": {
+    "right": "830, 380, 308",
+    "mistake": "Writes 308 first: starts with the smallest number."
+   }
+  },
+  {
+   "n": 7,
+   "say": "We need to find 14 − 5.",
+   "ask": "What is the whole?",
+   "look_for": {
+    "right": "9",
+    "mistake": "Writes 10: counts 5 too when counting on."
+   }
+  },
+  {
+   "n": 8,
+   "say": "We need to find how many ribbons there are in all.",
+   "ask": "What does each X show?",
+   "look_for": {
+    "right": "6 ribbons",
+    "mistake": "Writes 13: adds the lengths on the line."
+   }
+  },
+  {
+   "n": 9,
+   "say": "We need to find how much money there is.",
+   "ask": "Do we put together or take away?",
+   "look_for": {
+    "right": "QR 14 and 75 dh",
+    "mistake": "Adds only the riyals: QR 14."
+   }
+  },
+  {
+   "n": 10,
+   "say": "Check your work and fix 1 problem with a colored pen.",
+   "ask": "Which problem was hard for you?",
+   "look_for": {
+    "right": "5: 830, 380, 308 · 6: 9 · 7: 6 ribbons · 8: QR 14 and 75 dh",
+    "mistake": "Misses 2 problems from the same old lesson: teach that lesson again."
+   }
+  }
+ ]
+}

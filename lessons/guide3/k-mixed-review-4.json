@@ -1,0 +1,95 @@
+{
+ "slug": "k-mixed-review-4",
+ "slides": [
+  {
+   "n": 1,
+   "say": "Today we solve 8 new problems from 4 old lessons.",
+   "ask": "What do we do first?",
+   "look_for": {
+    "right": "We read it and say what we need to find.",
+    "mistake": "Adds the numbers before reading."
+   }
+  },
+  {
+   "n": 2,
+   "say": "We need to find how many birds in all.",
+   "ask": "Do we put together or take away?",
+   "look_for": {
+    "right": "6 + 3 = 9",
+    "mistake": "Counts 1 group only: 6."
+   }
+  },
+  {
+   "n": 3,
+   "say": "We need to find how many sheep there are now.",
+   "ask": "Do we get more or less?",
+   "look_for": {
+    "right": "5 sheep",
+    "mistake": "Finds 1 less: 3."
+   }
+  },
+  {
+   "n": 4,
+   "say": "We need to find how many ones 16 has.",
+   "ask": "How many frames are full?",
+   "look_for": {
+    "right": "6 ones",
+    "mistake": "Writes 16: counts all the counters."
+   }
+  },
+  {
+   "n": 5,
+   "say": "We need to find how the things are sorted.",
+   "ask": "What is the same in 1 group?",
+   "look_for": {
+    "right": "color",
+    "mistake": "Looks at only 1 group."
+   }
+  },
+  {
+   "n": 6,
+   "say": "We need to find how many stars there are now.",
+   "ask": "Do we get more or less?",
+   "look_for": {
+    "right": "9 stars",
+    "mistake": "Finds 1 less: 7."
+   }
+  },
+  {
+   "n": 7,
+   "say": "We need to find how the things are sorted.",
+   "ask": "What is the same in 1 group?",
+   "look_for": {
+    "right": "size",
+    "mistake": "Looks at only 1 group."
+   }
+  },
+  {
+   "n": 8,
+   "say": "We need to find how many cars in all.",
+   "ask": "Do we put together or take away?",
+   "look_for": {
+    "right": "4 + 4 = 8",
+    "mistake": "Counts 1 group only: 4."
+   }
+  },
+  {
+   "n": 9,
+   "say": "We need to find how many sticks there are.",
+   "ask": "How many are in the bundle?",
+   "look_for": {
+    "right": "15 sticks",
+    "mistake": "Writes 6: counts the bundle as 1."
+   }
+  },
+  {
+   "n": 10,
+   "say": "Check your work and fix 1 problem in color.",
+   "ask": "Which problem was hard for you?",
+   "look_for": {
+    "right": "5: 9 stars · 6: size · 7: 4 + 4 = 8 · 8: 15 sticks",
+    "mistake": "Misses 2 problems from the same old lesson: teach that lesson again."
+   }
+  }
+ ]
+}

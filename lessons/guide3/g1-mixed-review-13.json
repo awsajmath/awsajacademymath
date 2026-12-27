@@ -1,0 +1,95 @@
+{
+ "slug": "g1-mixed-review-13",
+ "slides": [
+  {
+   "n": 1,
+   "say": "Today we solve 8 new problems from 4 old lessons.",
+   "ask": "What do we do first with a new problem?",
+   "look_for": {
+    "right": "We read it and say what we need to find.",
+    "mistake": "Adds the numbers before reading."
+   }
+  },
+  {
+   "n": 2,
+   "say": "We need to find the group with more cubes.",
+   "ask": "Which group has more full rows?",
+   "look_for": {
+    "right": "A",
+    "mistake": "Picks B: mixes up more and fewer."
+   }
+  },
+  {
+   "n": 3,
+   "say": "We need to find how many balloons are left.",
+   "ask": "Do we know the whole?",
+   "look_for": {
+    "right": "7 balloons",
+    "mistake": "Adds: 11 + 4 = 15."
+   }
+  },
+  {
+   "n": 4,
+   "say": "We need to find 1 fourth of 20.",
+   "ask": "Are the groups equal?",
+   "look_for": {
+    "right": "5 counters",
+    "mistake": "Takes 4 away: 20 − 4 = 16."
+   }
+  },
+  {
+   "n": 5,
+   "say": "We need to find the thing that is longer than the string.",
+   "ask": "Where does the string end?",
+   "look_for": {
+    "right": "A",
+    "mistake": "Picks C: mixes up longer and shorter."
+   }
+  },
+  {
+   "n": 6,
+   "say": "We need to find 1 fourth of 12.",
+   "ask": "Are the groups equal?",
+   "look_for": {
+    "right": "3 cars",
+    "mistake": "Takes 4 away: 12 − 4 = 8."
+   }
+  },
+  {
+   "n": 7,
+   "say": "We need to find the group with fewer cubes.",
+   "ask": "Which group has more full rows?",
+   "look_for": {
+    "right": "B",
+    "mistake": "Picks A: mixes up more and fewer."
+   }
+  },
+  {
+   "n": 8,
+   "say": "We need to find the thing that is shorter than the string.",
+   "ask": "Where does the string end?",
+   "look_for": {
+    "right": "C",
+    "mistake": "Picks A: mixes up longer and shorter."
+   }
+  },
+  {
+   "n": 9,
+   "say": "We need to find how many more books Khalid got.",
+   "ask": "Do we know the whole?",
+   "look_for": {
+    "right": "8 books",
+    "mistake": "Adds: 5 + 13 = 18."
+   }
+  },
+  {
+   "n": 10,
+   "say": "Check your work and fix 1 problem with a colored pen.",
+   "ask": "Which problem was hard for you?",
+   "look_for": {
+    "right": "5: 3 cars · 6: B · 7: C · 8: 8 books",
+    "mistake": "Misses 2 problems from the same old lesson: teach that lesson again."
+   }
+  }
+ ]
+}

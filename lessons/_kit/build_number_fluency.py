@@ -27,6 +27,12 @@ STRANDS = [['count', 'Counting and number sense', '#0F766E'], ['addsub', 'Additi
 OVERRIDE = {'G4-10': 'addsub', 'G3-10': 'muldiv', 'K-7': 'addsub'}
 
 
+def review_levels(g, top):
+    """a mixed review day (review_days.py) has the level of its school week: two weeks a level"""
+    with open(os.path.join(ROOT, 'lessons', 'index.json'), encoding='utf-8') as f: days = json.load(f).get('review_days', [])
+    return {x['path'].rstrip('/').split('/')[-1]: min(top, (x['week'] + 1) // 2) for x in days if x['grade'] == g}
+
+
 def strand(stage, name):
     if stage in OVERRIDE:
         return OVERRIDE[stage]
@@ -152,7 +158,7 @@ def main():
         sk_all = [skills[s] for s in order] + d.get('topic_skills', []) + nf_extra.extra(g)
         extras, wr_map = wr_extras(g, sk_all)
         # Extra skills go LAST: the print codes (numfluency.js encCode) number a grade's skills in this order
-        out = {'grade': g, 'levels': levels, 'skills': sk_all + extras, 'lessons': d['lessons']}
+        out = {'grade': g, 'levels': levels, 'skills': sk_all + extras, 'lessons': dict(d['lessons'], **review_levels(g, len(levels)))}
         if wr_map: out['wr_map'] = wr_map
         if d.get('topics'):   # the topic of the week strip (CCSS ladders): {weeks, name, ccss, review?, skills, lessons}
             out['topics'] = d['topics']

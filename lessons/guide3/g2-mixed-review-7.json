@@ -1,0 +1,95 @@
+{
+ "slug": "g2-mixed-review-7",
+ "slides": [
+  {
+   "n": 1,
+   "say": "Today we solve 8 new problems from 4 old lessons.",
+   "ask": "What do we do first with a new problem?",
+   "look_for": {
+    "right": "We read it and say what we need to find.",
+    "mistake": "Adds the numbers before reading."
+   }
+  },
+  {
+   "n": 2,
+   "say": "We need to find the number for five hundred seventy-three.",
+   "ask": "How many hundreds do we hear?",
+   "look_for": {
+    "right": "573",
+    "mistake": "Writes 50073: writes the words one after the other."
+   }
+  },
+  {
+   "n": 3,
+   "say": "We need to find 523 + 164.",
+   "ask": "Which column do we add first?",
+   "look_for": {
+    "right": "687",
+    "mistake": "Starts with the hundreds and mixes up the columns."
+   }
+  },
+  {
+   "n": 4,
+   "say": "We need to find how many more children chose apple.",
+   "ask": "Do we count 1 row or 2 rows?",
+   "look_for": {
+    "right": "7 − 3 = 4 more",
+    "mistake": "Adds the 2 rows: 7 + 3 = 10."
+   }
+  },
+  {
+   "n": 5,
+   "say": "We need to find how many more sides the pentagon needs.",
+   "ask": "How many sides does a pentagon have?",
+   "look_for": {
+    "right": "2 sides",
+    "mistake": "Draws 1 long side to close the shape: the shape then has 4 sides."
+   }
+  },
+  {
+   "n": 6,
+   "say": "We need to find how many pets there are in all.",
+   "ask": "Do we need 1 row, 2 rows or every row?",
+   "look_for": {
+    "right": "15 pets",
+    "mistake": "Adds only 2 rows: 5 + 3 = 8."
+   }
+  },
+  {
+   "n": 7,
+   "say": "We need to find how many more sides the hexagon needs.",
+   "ask": "How many sides does a hexagon have?",
+   "look_for": {
+    "right": "3 sides",
+    "mistake": "Draws 1 long side to close the shape: the shape then has 4 sides."
+   }
+  },
+  {
+   "n": 8,
+   "say": "We need to find the expanded form of 719.",
+   "ask": "What is each digit worth?",
+   "look_for": {
+    "right": "700 + 10 + 9",
+    "mistake": "Writes 7 + 1 + 9: does not look at the places."
+   }
+  },
+  {
+   "n": 9,
+   "say": "We need to find how many km the truck drives.",
+   "ask": "Do we put together or take away?",
+   "look_for": {
+    "right": "558 km",
+    "mistake": "Starts with the hundreds and mixes up the columns."
+   }
+  },
+  {
+   "n": 10,
+   "say": "Check your work and fix 1 problem with a colored pen.",
+   "ask": "Which problem was hard for you?",
+   "look_for": {
+    "right": "5: 15 pets · 6: 3 sides · 7: 700 + 10 + 9 · 8: 558 km",
+    "mistake": "Misses 2 problems from the same old lesson: teach that lesson again."
+   }
+  }
+ ]
+}

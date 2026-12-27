@@ -1,0 +1,584 @@
+{
+ "wedo-0": {
+  "asks": {"n": 3, "1": "Which number has the fewest tens?"},
+  "goal": "We find: the numbers in order, smallest first.",
+  "steps": [
+   "Look at the tens: 4 tens, 5 tens and 3 tens.",
+   "3 tens is the fewest. 39 is first.",
+   "4 tens is next, then 5 tens: 39, 45, 54."
+  ],
+  "why": "Look at the tens first. Same tens? Look at the ones.",
+  "say": [
+   "Look at the tens.",
+   "39 has the fewest tens.",
+   "The order is 39, 45, 54."
+  ],
+  "answer": "The order is 39, 45, 54.",
+  "keep": [
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "45: 4 tens",
+      "54: 5 tens"
+     ]
+    }
+   ],
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "first: 39"
+     ]
+    }
+   ],
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "[39], [45], [54]"
+     ]
+    }
+   ]
+  ]
+ },
+ "wedo-1": {
+  "goal": "We find: 29 + 5.",
+  "steps": [
+   "29 needs 1 more to make 30.",
+   "Break apart 5: 1 and 4.",
+   "30 + 4 = 34. So 29 + 5 = 34."
+  ],
+  "why": "It is easy to add to a ten.",
+  "say": [
+   "Go to 30 first.",
+   "Then add 4 more.",
+   "29 and 5 make 34."
+  ],
+  "answer": "29 and 5 make 34.",
+  "keep": [
+   {
+    "k": "gk",
+    "p": [
+     [
+      "nl",
+      27,
+      36,
+      1,
+      {
+       "j": [
+        [
+         29,
+         30,
+         "+1"
+        ]
+       ],
+       "l": [
+        29,
+        30
+       ]
+      }
+     ],
+     [
+      "eq",
+      "29 + 1 = 30"
+     ]
+    ]
+   },
+   {
+    "k": "gk",
+    "p": [
+     [
+      "nl",
+      27,
+      36,
+      1,
+      {
+       "j": [
+        [
+         29,
+         30,
+         "+1"
+        ]
+       ],
+       "l": [
+        29,
+        30
+       ]
+      }
+     ],
+     [
+      "eq",
+      "5 = 1 + 4"
+     ]
+    ]
+   },
+   {
+    "k": "gk",
+    "p": [
+     [
+      "nl",
+      27,
+      36,
+      1,
+      {
+       "j": [
+        [
+         29,
+         30,
+         "+1"
+        ],
+        [
+         30,
+         34,
+         "+4"
+        ]
+       ],
+       "l": [
+        29,
+        30,
+        34
+       ]
+      }
+     ],
+     [
+      "eq",
+      "29 + 5 = [34]"
+     ]
+    ]
+   }
+  ]
+ },
+ "wedo-2": {
+  "goal": "We find: one half of 14.",
+  "steps": [
+   "One half means 2 equal groups. Take 1 group.",
+   "Share 14 into 2 equal groups.",
+   "There are 7 in each group. One half of 14 is 7."
+  ],
+  "why": "2 groups of 7 make 14.",
+  "say": [
+   "Make 2 equal groups.",
+   "Take 1 group.",
+   "One half of 14 is 7."
+  ],
+  "answer": "One half of 14 is 7.",
+  "keep": [
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "2 equal groups"
+     ]
+    }
+   ],
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "2 groups of ?"
+     ]
+    }
+   ],
+   {
+    "k": "gk",
+    "p": [
+     [
+      "grp",
+      2,
+      7,
+      {}
+     ],
+     [
+      "eq",
+      "one half of 14 = [7]"
+     ]
+    ]
+   }
+  ]
+ },
+ "wedo-3": {
+  "goal": "We find: how many hours it is to 12 noon.",
+  "steps": [
+   "Start at 9 o’clock.",
+   "Count the hours: 10, 11, 12.",
+   "That is 3 hours."
+  ],
+  "why": "From 9 o’clock to 10 o’clock is 1 hour.",
+  "say": [
+   "Start at 9 o’clock.",
+   "Count on to 12.",
+   "It is 3 hours."
+  ],
+  "answer": "It is 3 hours.",
+  "keep": [
+   {
+    "k": "gk",
+    "p": [
+     [
+      "nl",
+      7,
+      13,
+      1,
+      {
+       "m": {
+        "9": "b"
+       }
+      }
+     ]
+    ]
+   },
+   {
+    "k": "gk",
+    "p": [
+     [
+      "nl",
+      7,
+      13,
+      1,
+      {
+       "j": [
+        [
+         9,
+         10,
+         "1"
+        ],
+        [
+         10,
+         11,
+         "2"
+        ]
+       ]
+      }
+     ]
+    ]
+   },
+   {
+    "k": "gk",
+    "p": [
+     [
+      "nl",
+      7,
+      13,
+      1,
+      {
+       "j": [
+        [
+         9,
+         10,
+         "1"
+        ],
+        [
+         10,
+         11,
+         "2"
+        ],
+        [
+         11,
+         12,
+         "3"
+        ]
+       ]
+      }
+     ],
+     [
+      "eq",
+      "[3] hours"
+     ]
+    ]
+   }
+  ]
+ },
+ "youdo-0": {
+  "goal": "We find: one half of 18.",
+  "steps": [
+   "One half means 2 equal groups. Take 1 group.",
+   "Share 18 into 2 equal groups.",
+   "There are 9 in each group. One half of 18 is 9."
+  ],
+  "why": "2 groups of 9 make 18.",
+  "say": [
+   "Make 2 equal groups.",
+   "Take 1 group.",
+   "One half of 18 is 9."
+  ],
+  "answer": "One half of 18 is 9.",
+  "keep": [
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "2 equal groups"
+     ]
+    }
+   ],
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "2 groups of ?"
+     ]
+    }
+   ],
+   {
+    "k": "gk",
+    "p": [
+     [
+      "grp",
+      2,
+      9,
+      {}
+     ],
+     [
+      "eq",
+      "one half of 18 = [9]"
+     ]
+    ]
+   }
+  ]
+ },
+ "youdo-1": {
+  "asks": {"n": 3, "1": "Which number has the most tens?"},
+  "goal": "We find: the numbers in order, greatest first.",
+  "steps": [
+   "Look at the tens: 1 ten, 7 tens and 7 tens.",
+   "71 and 77 have 7 tens. 7 ones is more than 1 one.",
+   "77 is first, then 71, then 17: 77, 71, 17."
+  ],
+  "why": "Look at the tens first. Same tens? Look at the ones.",
+  "say": [
+   "Look at the tens.",
+   "Same tens? Look at the ones.",
+   "The order is 77, 71, 17."
+  ],
+  "answer": "The order is 77, 71, 17.",
+  "keep": [
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "17: 1 tens",
+      "71: 7 tens"
+     ]
+    }
+   ],
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "first: 77"
+     ]
+    }
+   ],
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "[77], [71], [17]"
+     ]
+    }
+   ]
+  ]
+ },
+ "youdo-2": {
+  "asks": {"n": 3, "1": "What hour comes after 12 noon?"},
+  "goal": "We find: how many hours it is.",
+  "steps": [
+   "Start at 12 noon.",
+   "Count the hours: 1, 2, 3, 4, 5.",
+   "That is 5 hours."
+  ],
+  "why": "After 12 noon the clock starts again at 1.",
+  "say": [
+   "Start at 12 noon.",
+   "After 12 comes 1.",
+   "It is 5 hours."
+  ],
+  "answer": "It is 5 hours.",
+  "keep": [
+   [
+    {
+     "k": "own",
+     "h": 200
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "12 noon"
+     ]
+    }
+   ],
+   [
+    {
+     "k": "own",
+     "h": 200
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "1, 2, 3, 4, 5"
+     ]
+    }
+   ],
+   [
+    {
+     "k": "own",
+     "h": 200
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "[5] hours"
+     ]
+    }
+   ]
+  ]
+ },
+ "youdo-3": {
+  "goal": "We find: how many stamps there are.",
+  "steps": [
+   "35 needs 5 more to make 40.",
+   "Break apart 8: 5 and 3.",
+   "40 + 3 = 43. So 35 + 8 = 43."
+  ],
+  "why": "It is easy to add to a ten.",
+  "say": [
+   "Go to 40 first.",
+   "Then add 3 more.",
+   "35 and 8 make 43."
+  ],
+  "answer": "35 and 8 make 43.",
+  "keep": [
+   {
+    "k": "gk",
+    "p": [
+     [
+      "nl",
+      33,
+      45,
+      1,
+      {
+       "j": [
+        [
+         35,
+         40,
+         "+5"
+        ]
+       ],
+       "l": [
+        35,
+        40
+       ]
+      }
+     ],
+     [
+      "eq",
+      "35 + 5 = 40"
+     ]
+    ]
+   },
+   {
+    "k": "gk",
+    "p": [
+     [
+      "nl",
+      33,
+      45,
+      1,
+      {
+       "j": [
+        [
+         35,
+         40,
+         "+5"
+        ]
+       ],
+       "l": [
+        35,
+        40
+       ]
+      }
+     ],
+     [
+      "eq",
+      "8 = 5 + 3"
+     ]
+    ]
+   },
+   {
+    "k": "gk",
+    "p": [
+     [
+      "nl",
+      33,
+      45,
+      1,
+      {
+       "j": [
+        [
+         35,
+         40,
+         "+5"
+        ],
+        [
+         40,
+         43,
+         "+3"
+        ]
+       ],
+       "l": [
+        35,
+        40,
+        43
+       ]
+      }
+     ],
+     [
+      "eq",
+      "35 + 8 = [43]"
+     ]
+    ]
+   }
+  ]
+ }
+}

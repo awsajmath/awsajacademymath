@@ -1,0 +1,95 @@
+{
+ "slug": "g5-mixed-review-6",
+ "slides": [
+  {
+   "n": 1,
+   "say": "Today we solve 8 new problems from 4 old lessons.",
+   "ask": "What do we do first with a new problem?",
+   "look_for": {
+    "right": "We read it and say what we need to find.",
+    "mistake": "Adds the numbers before reading."
+   }
+  },
+  {
+   "n": 2,
+   "say": "We need to find 8.52 ÷ 4.",
+   "ask": "Which place do we divide first?",
+   "look_for": {
+    "right": "2.13",
+    "mistake": "Forgets the point: writes 213."
+   }
+  },
+  {
+   "n": 3,
+   "say": "We need to find 4 7/8 − 2 1/4.",
+   "ask": "Are the parts the same size?",
+   "look_for": {
+    "right": "2 5/8",
+    "mistake": "Forgets the parts: writes 2."
+   }
+  },
+  {
+   "n": 4,
+   "say": "We need to find the coordinates of D.",
+   "ask": "Do we go across or up first?",
+   "look_for": {
+    "right": "(9, 8)",
+    "mistake": "Writes (8, 9): goes up first."
+   }
+  },
+  {
+   "n": 5,
+   "say": "We need to find how the 2 values of the 6 compare.",
+   "ask": "What is each 6 worth?",
+   "look_for": {
+    "right": "10 times",
+    "mistake": "Says the 2 values are equal because both digits are 6."
+   }
+  },
+  {
+   "n": 6,
+   "say": "We need to find the coordinates of the shop.",
+   "ask": "Where do we start?",
+   "look_for": {
+    "right": "(6, 8)",
+    "mistake": "Starts at 0, not at the school: writes (4, 3)."
+   }
+  },
+  {
+   "n": 7,
+   "say": "We need to find how the 2 values of the 2 compare.",
+   "ask": "What is each 2 worth?",
+   "look_for": {
+    "right": "1/10 of 2",
+    "mistake": "Says the 2 values are equal because both digits are 2."
+   }
+  },
+  {
+   "n": 8,
+   "say": "We need to find how long each piece is.",
+   "ask": "Do we make more, or do we share?",
+   "look_for": {
+    "right": "1.9 m",
+    "mistake": "Forgets the point: writes 19."
+   }
+  },
+  {
+   "n": 9,
+   "say": "We need to find how much rice is left.",
+   "ask": "Are the parts the same size?",
+   "look_for": {
+    "right": "1 3/4 kg",
+    "mistake": "Takes the small part from the big part, and does not break a whole."
+   }
+  },
+  {
+   "n": 10,
+   "say": "Check your work and fix 1 problem with a colored pen.",
+   "ask": "Which problem was hard for you?",
+   "look_for": {
+    "right": "5: (6, 8) · 6: 1/10 of 2 · 7: 1.9 m · 8: 1 3/4 kg",
+    "mistake": "Misses 2 problems from the same old lesson: teach that lesson again."
+   }
+  }
+ ]
+}
