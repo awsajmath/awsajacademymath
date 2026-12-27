@@ -24,7 +24,6 @@
   "20007ab79c": "Fewer: draw the arrow for 22 only. Then 27.",
   "a9e02e0ded": "Give the first step: halfway is 30 is written. Ask, is 31 before or after 30?",
   "e321fd4c3a": "Smaller: count on from 40: 41, 42. Then point at the arrow.",
-  "e9eaf9b62f": "Fewer: do B only (on halfway, 40). Then A.",
   "e000e2f55e": "Choice of 2: cover one wrong arrow. Ask, which is just after 45?",
   "4418f05d39": "Fewer: do the first arrow only, close to 30. Then the second.",
   "c7751a701e": "Smaller: count the marks from 30 to 35 aloud first. Then write 1.",
@@ -32,6 +31,7 @@
   "d21146cbe8": "Smaller: count back from 50: 49, 48. Then point at the arrow.",
   "0db45a2c80": "Give the first step: 45 is marked. Ask, is 47 more or less than 45?",
   "7c7ebede61": "Do 1 way together. Then the student makes a different one.",
-  "5492eb2cb6": "Do 1 way together. Then the student makes a different one."
+  "5492eb2cb6": "Do 1 way together. Then the student makes a different one.",
+  "fc8ec368e8": "Do 1 way together. Then the student makes a different one."
  }
 }

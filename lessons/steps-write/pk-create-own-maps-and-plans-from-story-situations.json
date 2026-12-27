@@ -403,29 +403,20 @@
   }
  },
  "youdo-3": {
-  "goal": "We find: where the route ends.",
+  "goal": "We find: 2 ways that work.",
   "steps": [
-   "Follow the path to the end.",
-   "What place is here? You choose.",
-   "So here is 1 way: a park."
+   "Start at the child. Go over the trees to the house.",
+   "Start again. Go under the trees to the house.",
+   "So there are 2 ways to the house."
   ],
-  "why": "The route ends at the place you draw.",
+  "why": "There can be more than one way to a place.",
   "say": [
-   "Follow the path.",
-   "It led me to the park."
+   "Start here.",
+   "End at the house.",
+   "There are 2 ways to the house."
   ],
-  "answer": "My route ends at the park.",
-  "pic": {
-   "fp": "ps3jzm",
-   "first": true,
-   "see": [],
-   "write": [
-    {"k": "own", "crop": [-2, -2, 424, 424], "marks": [["path", "M82 151.2L346 151.2Q402 151.2 402 214.2Q402 277.2 346 277.2L127 277.2M132.4 282.3L125 277.2L132.4 272.1", "r"]]},
-    {"k": "own", "crop": [-2, -2, 424, 424], "marks": [["t", 127, 358, "?", "k", 30]]},
-    {"k": "own", "crop": [-2, -2, 424, 424], "marks": [["paint", "M76.4 365.8a50.599999999999994 31.049999999999997 0 1 0 101.19999999999999 0a50.599999999999994 31.049999999999997 0 1 0 -101.19999999999999 0Z", "g"], ["line", 83.3, 372.9, 93.7, 321.2, "r"], ["line", 124.7, 372.9, 114.3, 321.2, "r"], ["line", 93.7, 321.2, 114.3, 321.2, "r"], ["line", 104.0, 323.5, 104.0, 349.9, "k"], ["line", 98.2, 352.2, 109.8, 352.2, "k"], ["line", 139.7, 326.9, 139.7, 374.1, "b"], ["path", "M139.7 326.9Q155.8 333.9 171.8 374.1", "b"]]}
-   ]
-  },
-  "note": "Any place at the end of the path is right. The child says: It led me to ..."
+  "answer": "There are 2 ways to the house. Both lines start at the child and end at the house.",
+  "pic": {"first": true, "see": [], "write": [{"k": "own"}, {"k": "own"}, {"k": "own", "marks": [["path", "M108 120C200 30 420 20 498 118", "r"], ["path", "M108 180C200 270 420 280 498 180", "b"]]}]}
  },
  "youdo-4": {
   "asks": {"n": 4, "3": "What do I pass first, next, last?"},

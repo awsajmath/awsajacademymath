@@ -129,11 +129,11 @@
   },
   {
    "n": 15,
-   "say": "Add too many tens. Then take some away.",
-   "ask": "How many more tens do you need to get to 55?",
+   "say": "First add tens. Then take tens away.",
+   "ask": "What is 35 + 30? How many tens to go back to 55?",
    "look_for": {
-    "right": "35 + 30 − 10 = 55 · 35 + 50 − 30 = 55. The first number is always 20 more than the second.",
-    "mistake": "Adds and takes away the same tens. That gives 35."
+    "right": "35 + 30 − 10 = 55 · 35 + 40 − 20 = 55. Add 20 more than you take away.",
+    "mistake": "Writes 20 in the first line, because 35 + 20 = 55."
    }
   },
   {
@@ -141,7 +141,7 @@
    "say": "Mark your own work with a colored pen.",
    "ask": "How many balloons are in 6 packs of 10?",
    "look_for": {
-    "right": "1: 90 − 60 = 30 · 75 − 30 = 45 · 2: 31 + 20 = 51 · 17 + 50 = 67 · 3: 35 + 30 − 10 = 55 · 35 + 50 − 30 = 55. The first number is always 20 more than the second.",
+    "right": "1: 90 − 60 = 30 · 75 − 30 = 45 · 2: 31 + 20 = 51 · 17 + 50 = 67 · 3: 35 + 30 − 10 = 55 · 35 + 40 − 20 = 55. Add 20 more than you take away.",
     "mistake": "Writes 25 for 75 − 30, taking from the wrong digit."
    }
   },

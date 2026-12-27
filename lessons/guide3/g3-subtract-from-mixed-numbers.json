@@ -156,11 +156,11 @@
   },
   {
    "n": 18,
-   "say": "Take away 2 sevenths to get to 3.",
-   "ask": "How many sevenths do you take away to get to 3?",
+   "say": "Take away 2 sevenths first. Then you are at 3.",
+   "ask": "What is left after you take away 2 sevenths?",
    "look_for": {
-    "right": "3, 4, 5 and 6. With 2, the answer is 3.",
-    "mistake": "Writes 2, but then the answer is exactly 3."
+    "right": "3 2/7 − 3/7 = 2 6/7 · 3 2/7 − 5/7 = 2 4/7. 4 sevenths and 6 sevenths work too.",
+    "mistake": "Takes away 2 sevenths. The answer is exactly 3."
    }
   },
   {
@@ -168,7 +168,7 @@
    "say": "Let's check your answers.",
    "ask": "How did you split 7/9?",
    "look_for": {
-    "right": "1: 2 1/3 · 2: 5/8 · 3: 3 3/7 · 4 4/9 · 4: 3, 4, 5 and 6. With 2, the answer is 3.",
+    "right": "1: 2 1/3 · 2: 5/8 · 3: 3 3/7 · 4 4/9 · 4: 3 2/7 − 3/7 = 2 6/7 · 3 2/7 − 5/7 = 2 4/7. 4 sevenths and 6 sevenths work too.",
     "mistake": "Writes 2 5/9 for 4: takes 2 from 7 instead."
    }
   },
@@ -219,11 +219,11 @@
   },
   {
    "n": 25,
-   "say": "Break apart 6 ninths into 1 ninth and 5 ninths.",
-   "ask": "How many ninths from 2 back to 1 and 4 ninths?",
+   "say": "Break 1 whole into 9 ninths.",
+   "ask": "How many ninths are 1 whole and 1 ninth?",
    "look_for": {
-    "right": "2 1/9 − 6/9 = 1 4/9 · 2 2/9 − 7/9 = 1 4/9 · 2 3/9 − 8/9 = 1 4/9. These are the only 3 ways.",
-    "mistake": "Takes 1 from 6 and writes 5 ninths."
+    "right": "2 1/9 − 6/9 = 1 4/9 · 2 2/9 − 7/9 = 1 4/9. 3 ninths and 8 ninths work too.",
+    "mistake": "Writes 3, because 1 + 3 = 4."
    }
   },
   {

@@ -13,7 +13,7 @@
   "wedo-0": {"k": 3, "ask": "How many cylinders? How many spheres?", "n": 4, "step": "So I see 2 cylinders and 2 spheres.", "w": "2c4ad327"},
   "youdo-0": {"k": 2, "ask": "Which things have no flat part?", "n": 3, "step": "So the ball and orange are spheres.", "w": "77ca2edc"},
   "youdo-4": {"k": 2, "ask": "Which thing here has circle ends?", "n": 4, "step": "Find a cylinder: the can.", "w": "95369cec"},
-  "youdo-3": {"k": 2, "ask": "What shape is the front?", "n": 4, "step": "Draw the front. It is a rectangle.", "w": "645cf22a"}
+  "youdo-3": {"k": 1, "ask": "Which other thing is a sphere?", "n": 3, "step": "Find one more sphere: the orange.", "w": "9e198bef"}
  },
  "pk-add-more": {
   "youdo-4": {"k": 2, "ask": "5 and how many more make 8?", "n": 4, "step": "That is 3 more.", "w": "54466aca"}
@@ -127,7 +127,7 @@
   "wedo-1": {"k": 2, "ask": "How can we make the triangles fit?", "n": 4, "step": "Put on the triangles. Turn them to fit.", "w": "903ba2c3"},
   "youdo-4": {"k": 3, "ask": "What is the same in both houses?", "n": 4, "step": "So both houses have the same shapes and places.", "w": "f1355b61"},
   "youdo-1": {"k": 3, "ask": "What color must the sail be?", "n": 4, "step": "So color the sail yellow. The boats match.", "w": "7cbbab5e"},
-  "youdo-5": {"k": 1, "ask": "What color must the copy's roof be?", "n": 4, "step": "Look at the copy. Make its roof red.", "w": "21a171e1"}
+  "youdo-5": {"k": 1, "ask": "How can we make a different picture?", "n": 3, "step": "Now move the shapes to new places.", "w": "2b5fffde"}
  },
  "pk-copy-and-continue-patterns": {
   "ido-1": {"k": 1, "ask": "How can we check our colors?", "n": 3, "step": "Color the first 3. Look up. Match.", "w": "a9887a77"},
@@ -215,7 +215,7 @@
  "pk-explore-height": {
   "wedo-3": {"k": 1, "ask": "How can we make a taller tower?", "n": 3, "step": "Put cubes next to it. Go higher.", "w": "9551b887"},
   "youdo-4": {"k": 3, "ask": "Which towers are the same height?", "n": 4, "step": "So 2 are the same height and 1 is shorter.", "w": "e8a8a476"},
-  "youdo-3": {"k": 1, "ask": "Must we draw higher or lower?", "n": 3, "step": "Start on the ground. Draw higher.", "w": "59f40ed1"}
+  "youdo-3": {"k": 1, "ask": "Must a taller tower go higher or lower?", "n": 4, "step": "Color a tower that goes higher.", "w": "b5c96d84"}
  },
  "pk-explore-length": {
   "youdo-4": {"k": 1, "ask": "What long thing can you find?", "n": 4, "step": "A ruler is long. Draw it.", "w": "bfe7a889"},
@@ -284,7 +284,7 @@
   "youdo-6": {"k": 2, "ask": "What do 5 and 4 make?", "n": 4, "step": "Count them all: 9.", "w": "51416732"}
  },
  "pk-find-a-balance": {
-  "youdo-3": {"k": 1, "ask": "Does the cup need more or fewer cubes?", "n": 4, "step": "The cup is heavier, so it needs more than 3.", "w": "d0555480"},
+  "youdo-3": {"k": 1, "ask": "Does the cup need more or fewer cubes?", "n": 3, "step": "The cup is heavier. It needs more than 3.", "w": "fa4caf26"},
   "youdo-8": {"k": 1, "ask": "Which things need fewer than 4 cubes?", "n": 4, "step": "The ball needs 2 and the cup needs 3. That is fewer.", "w": "67e75ef3"}
  },
  "pk-give-instructions-to-build": {
@@ -329,7 +329,7 @@
   "youdo-2": {"k": 3, "ask": "Which has 2 long and 2 short sides?", "n": 4, "step": "So C is the rectangle. Circle it.", "w": "df5ba51a"},
   "youdo-6": {"k": 3, "ask": "What is the same about all 3 shapes?", "n": 4, "step": "So I have 3 shapes. Each one has 4 sides.", "w": "c7b9f4ed"},
   "exit-0": {"k": 2, "ask": "Which shapes have 4 sides?", "n": 3, "step": "So circle the square and the rectangle.", "w": "78e24a73"},
-  "youdo-3": {"k": 1, "ask": "What kind of line joins the dots?", "n": 4, "step": "Join 2 dots with a straight line.", "w": "4e45dfc4"},
+  "youdo-3": {"k": 1, "ask": "Which shapes have 4 sides?", "n": 4, "step": "Color each shape with 4 sides.", "w": "fdfd1a98"},
   "youdo-4": {"k": 2, "ask": "Which shape has 4 sides?", "n": 3, "step": "So A has 4 sides. It is the rectangle. Circle it.", "w": "cbc0ee05"},
   "youdo-5": {"k": 2, "ask": "Which shapes have 4 sides?", "n": 3, "step": "So color B and C.", "w": "f12c1e35"}
  },
@@ -373,7 +373,7 @@
   "pre-1": {"k": 2, "ask": "Which ten frame is full?", "n": 3, "step": "So the bottom frame is full. Circle it.", "w": "6bf469c5"},
   "youdo-6": {"k": 1, "ask": "7 and how many more make 10?", "n": 4, "step": "Count on: 8, 9, 10. Draw 3 dots here.", "w": "d0b959db"},
   "youdo-4": {"k": 2, "ask": "How many groups have 10?", "n": 3, "step": "So 2 groups have 10. Circle them.", "w": "39f208d8"},
-  "youdo-5": {"k": 2, "ask": "When do we stop drawing dots?", "n": 4, "step": "Keep counting. Stop at 10.", "w": "8de17f85"}
+  "youdo-5": {"k": 1, "ask": "How else can 10 dots look?", "n": 4, "step": "Draw 10 dots in a different way.", "w": "db7fe915"}
  },
  "pk-make-pairs-odd-and-even": {
   "pre-1": {"k": 2, "ask": "Which socks are the same color?", "n": 3, "step": "So the 2 red socks match. Circle them.", "w": "cf4e2f0d"},
@@ -536,14 +536,14 @@
   "wedo-3": {"k": 2, "ask": "Which number comes just before 30?", "n": 3, "step": "So we say 23, 24, 25, 26, 27, 28, 29, 30.", "w": "fb9ee730"},
   "wedo-4": {"k": 2, "ask": "Which number comes just before 25?", "n": 3, "step": "So we say 25, 24, 23, 22, 21, 20.", "w": "127a6fd9"},
   "youdo-5": {"k": 2, "ask": "What do 20 and 3 make?", "n": 4, "step": "Count on: 21, 22, 23.", "w": "6982343f"},
-  "youdo-4": {"k": 2, "ask": "Which number comes after 23?", "n": 4, "step": "After 23 comes 24.", "w": "e5cb05dd"}
+  "youdo-4": {"k": 1, "ask": "Which number comes after 21?", "n": 3, "step": "Say the next number: 22.", "w": "8fa682cf"}
  },
  "pk-verbal-counting-patterns": {
   "warm-1": {"k": 2, "ask": "Which sky has the moon?", "n": 3, "step": "So sky B is night. Circle it.", "w": "62ca73df"},
   "warm-2": {"k": 2, "ask": "Which pitcher has no water?", "n": 3, "step": "So pitcher B is empty. Circle it.", "w": "c2ea1b4d"},
   "wedo-4": {"k": 2, "ask": "Which number comes just before 32?", "n": 3, "step": "So we say 32, 31, 30, 29, 28, 27, 26.", "w": "f6b9680f"},
   "youdo-6": {"k": 2, "ask": "Which number comes after 19?", "n": 4, "step": "After 19 comes a new ten: 20. Then 21.", "w": "ee9f90d4"},
-  "youdo-5": {"k": 1, "ask": "Which number comes after 29?", "n": 4, "step": "Pick 29. After 29 comes 30.", "w": "9e094aa1"}
+  "youdo-5": {"k": 1, "ask": "Which number comes after 29?", "n": 3, "step": "Say the next number: 30.", "w": "929b351b"}
  },
  "pk-visualise-from-different-positions": {
   "warm-3": {"k": 3, "ask": "2 and how many more make 3?", "n": 4, "step": "So draw 1 more. 3 dates on each plate.", "w": "8147b38a"},

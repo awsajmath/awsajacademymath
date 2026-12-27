@@ -380,18 +380,18 @@
  "youdo-6": {
   "goal": "We find: 2 ways that work.",
   "steps": [
-   "Make a number with few ones: 42.",
-   "Take away a card bigger than 2 ones: 7.",
-   "Exchange 1 ten: 3 tens and 12 ones. 12 − 7 = 5.",
+   "Pick a digit less than 7: 2.",
+   "42 has 2 ones. That is not enough to take away 7.",
+   "Exchange 1 ten: 12 − 7 = 5 ones. 3 tens are left.",
    "So 42 − 7 = 35."
   ],
-  "why": "When the ones are not enough, we exchange 1 ten for 10 ones.",
+  "why": "Less than 7 ones means we need 1 more ten.",
   "say": [
-   "Pick a small ones digit.",
-   "Take away a bigger number.",
+   "We exchange when there",
+   "are not enough ones.",
    "42 − 7 = 35"
   ],
-  "answer": "42 − 7 = 35 · 74 − 8 = 66. Check: you do not have enough ones to take away.",
-  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["42 − ? = ?"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["42 − ? = ?"]}], [{"k": "own"}, {"k": "eq", "rows": ["42 − 7 = ?"]}], [{"k": "own"}, {"k": "eq", "rows": ["42 − 7 = ?"]}], [{"k": "own"}, {"k": "eq", "rows": ["42 − 7 = 35", "74 − 8 = 66"]}]]}
+  "answer": "42 − 7 = 35 · 45 − 7 = 38. 0, 1, 3, 4 and 6 work too. There are 7 ways.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["42 − 7 = ?"]}]], "write": [{"k": "eq", "rows": ["42 − 7 = ?"]}, {"k": "eq", "rows": ["42 − 7 = ?"]}, {"k": "eq", "rows": ["42 − 7 = ?"]}, {"k": "eq", "rows": ["42 − 7 = 35", "45 − 7 = 38"]}]}
  }
 }

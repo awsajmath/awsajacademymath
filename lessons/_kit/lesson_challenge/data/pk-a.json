@@ -911,23 +911,21 @@
  "pk-composition-to-10": {
   "y": {
    "mode": "add",
-   "p": "Use 2 plates. Circle all the wholes you can make.",
+   "p": "Circle 2 plates. Circle how many in all.",
    "draw": {
-    "pic": "3 plates with dots: 2 dots, 3 dots, 5 dots. Under them the numbers 4, 5, 6, 7, 8, 9, 10. Finished: 5, 7 and 8 are circled."
+    "pic": "3 plates with dots: 2 dots, 3 dots, 5 dots. Under them the numbers 5, 7, 8. Finished: the plates with 2 and 3 are circled, and 5 is circled."
    },
-   "find": "[a+b for a,b in ((2,3),(2,5),(3,5))]",
-   "count": 3,
-   "also": "There are 3 wholes. Use just 2 plates each time.",
-   "say": "Pick 2 plates. Count the whole. Then change a plate.",
-   "ask": "Which 2 plates have you not used together?",
-   "mistake": "Counts all 3 plates and circles 10.",
+   "open": "The number circled is how many dots are on the 2 plates.",
+   "also": "2 and 3 make 5. 2 and 5 make 7. 3 and 5 make 8.",
+   "say": "2 and 3 make 5.",
+   "ask": "How many dots on these 2 plates?",
+   "mistake": "Counts the dots on all 3 plates.",
    "steps": [
-    "2 and 3 make 5. Circle 5.",
-    "2 and 5 make 7. Circle 7.",
-    "3 and 5 make 8. Circle 8.",
-    "So the wholes are 5, 7 and 8."
+    "Circle the plate with 2 and the plate with 3.",
+    "Count all the dots on them: 1, 2, 3, 4, 5.",
+    "So 2 and 3 make 5."
    ],
-   "why": "New parts make a new whole."
+   "why": "The whole is all the dots in the 2 parts."
   }
  },
  "pk-conceptual-subitising": {
@@ -1160,23 +1158,21 @@
   },
   "e": {
    "mode": "add",
-   "p": "Color this house. Color the copy to match.",
+   "p": "Use these 4 shapes. Make 2 different pictures.",
    "draw": {
-    "pic": "2 houses side by side, the same, not colored. Each is made of a square, a triangle roof, a rectangle door and a circle window. Finished: in both houses the square is yellow, the roof is red, the door is blue and the window is green."
+    "pic": "On top a square, a triangle, a circle and a rectangle in a row. Under them 2 empty boxes. Finished: a house in the first box and a truck in the second box, each made with the 4 shapes."
    },
-   "open": "Each shape in the copy has the same color as that shape in the first house.",
-   "also": "Any colors work. Each shape must match.",
-   "say": "Pick your colors. Then make the next one the same.",
-   "ask": "What color is this shape in your first house?",
-   "mistake": "Uses the right colors on the wrong shapes.",
+   "open": "Each picture has a square, a triangle, a circle and a rectangle. The places are different.",
+   "also": "Check: all 4 shapes are in each picture.",
+   "say": "Same shapes, different places.",
+   "ask": "Where can the triangle go now?",
+   "mistake": "Makes the same picture 2 times.",
    "steps": [
-    "Color the first house. Make the roof red.",
-    "Look at the copy. Make its roof red.",
-    "Do each shape the same way.",
-    "So the 2 houses match."
+    "Put the triangle on the square. Add the rectangle and the circle.",
+    "Now move the shapes to new places.",
+    "So the 2 pictures are different."
    ],
-   "why": "In a copy, each shape matches.",
-   "note": "Slide 19 is the only problem where students draw a missing shape, as the Exit ticket asks. So this one is added."
+   "why": "The same shapes can make many pictures."
   }
  },
  "pk-copy-and-continue-patterns": {

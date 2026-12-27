@@ -286,20 +286,18 @@
  "youdo-7": {
   "goal": "We find: 2 ways that work.",
   "steps": [
-   "Put 2 in each of 4 parts.",
-   "2 + 2 + 2 + 2 = 8. The whole is 8.",
-   "Half of 8 is 4.",
-   "So half of 8 is 4 and a fourth of 8 is 2."
+   "Write 2 in each part.",
+   "Add the 4 parts: 2 + 2 + 2 + 2 = 8.",
+   "8 is less than 20.",
+   "So 1 fourth of 8 is 2."
   ],
-  "why": "2 fourths are the same as 1 half.",
+  "why": "The 4 parts are equal, so 4 times 1 part is the whole.",
   "say": [
-   "Start with 1 fourth.",
-   "Make 4 equal parts.",
-   "1/2 of 8 = 4",
-   "and 1/4 of 8 = 2"
+   "4 equal parts make the whole.",
+   "1/4 of 8 = 2"
   ],
-  "answer": "1/2 of 8 = 4 and 1/4 of 8 = 2 · 1/2 of 12 = 6 and 1/4 of 12 = 3. 16 and 20 work too. 10 does not share into 4 groups.",
-  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["1/2 of ? = 4 and 1/4 of ? = 2"]}]], "write": [{"k": "eq", "rows": ["1/2 of ? = 4 and 1/4 of ? = 2"]}, {"k": "eq", "rows": ["1/2 of 8 = 4 and 1/4 of 8 = 2"]}, {"k": "eq", "rows": ["1/2 of 8 = 4 and 1/4 of 8 = 2"]}, {"k": "eq", "rows": ["1/2 of 8 = 4 and 1/4 of 8 = 2", "1/2 of 12 = 6 and 1/4 of 12 = 3"]}]}
+  "answer": "1/4 of 8 = 2 · 1/4 of 12 = 3. 4 and 1, and 16 and 4, work too.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["1/4 of ? = 2"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["1/4 of ? = 2"]}], {"k": "own"}, {"k": "own"}, [{"k": "own", "marks": [["t", 95.0, 40, "2", "r", 38], ["t", 245.0, 40, "2", "r", 38], ["t", 395.0, 40, "2", "r", 38], ["t", 545.0, 40, "2", "r", 38], ["t", 95.0, 130, "3", "b", 38], ["t", 245.0, 130, "3", "b", 38], ["t", 395.0, 130, "3", "b", 38], ["t", 545.0, 130, "3", "b", 38]]}, {"k": "eq", "rows": ["1/4 of 8 = 2", "1/4 of 12 = 3"]}]]}
  },
  "exit-1": {
   "goal": "We find: the length of the race.",

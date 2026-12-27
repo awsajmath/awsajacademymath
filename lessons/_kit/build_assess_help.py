@@ -13,7 +13,7 @@ lessons/paper/paper.js reads it when the assessment is opened with &help=1.
 The source is lessons/_kit/assess_help/*.json: {"<fingerprint>": entry}. A question is found by its words, answer and
 picture, so a changed question loses its entry (it is then listed here): give it a new one.
 
-The new problems of the reteach page (lessons/reteach/) are in lessons/_kit/reteach/picks.json: {"<fingerprint>": pick},
+The new problems of the reteach page (lessons/reteach/) are in lessons/_kit/reteach/picks.json: {"<pick_key>": pick},
 written into the question's entry as "new". A pick is "r:youdo-3" (that lesson problem's match in regen_matches.json, new
 numbers), "s:0" or "t:0" (that skill or type of the lesson's Mastery Practice) or {"x": [[prompt, answer], [prompt, answer]]}
 (2 written problems). A question with no pick gets its own lesson problem's match, so a changed question still works.
@@ -80,6 +80,12 @@ def fingerprint(o, cell):
     return hashlib.sha1(key.encode()).hexdigest()[:12]
 
 
+def pick_key(o):
+    """The question by its words, answer and lesson, not its card: a new color or picture, or another place on the paper, keeps its new problems."""
+    key = json.dumps([plain(o['prompt']), str(o['answer']), str(o.get('answer_line')), lesson(o)], ensure_ascii=False)
+    return hashlib.sha1(key.encode()).hexdigest()[:12]
+
+
 def questions():
     """(folder, form, question, its card, fingerprint, grade) for every question of every assessment."""
     for f in sorted(glob.glob(os.path.join(TESTS, '*', 'items.json'))):
@@ -118,8 +124,10 @@ def main():
     for folder, form, o, _, fp, _ in questions():
         n += 1
         if fp in T:
-            out.setdefault(folder, {})[o['id']] = dict(T[fp], new=new[fp]) if fp in new else T[fp]
-            nopick += fp not in new
+            out.setdefault(folder, {})[o['id']] = dict(T[fp], new=new[pick_key(o)]) if pick_key(o) in new else T[fp]
+            nopick += pick_key(o) not in new
+            if pick_key(o) not in new and not folder.startswith('strand'):
+                print('no reteach pick:', pick_key(o), folder, o['id'], plain(o['prompt'])[:70])
             used.add(fp)
         else:
             missing.append((folder, form, o['id'], plain(o['prompt'])))

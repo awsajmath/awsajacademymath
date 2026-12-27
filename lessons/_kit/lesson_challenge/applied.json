@@ -127,6 +127,10 @@
 "y": {
 "q": "youdo-10",
 "mode": "add"
+},
+"e2": {
+"q": "youdo-7",
+"mode": "swap"
 }
 },
 "g1-calculate-with-money": {
@@ -565,6 +569,10 @@
 "e": {
 "q": "youdo-10",
 "mode": "add"
+},
+"e2": {
+"q": "youdo-7",
+"mode": "swap"
 }
 },
 "g1-four-operations-with-volume-and-capacity": {
@@ -610,6 +618,10 @@
 "g1-introduce-the-multiplication-symbol": {
 "y": {
 "q": "youdo-6",
+"mode": "swap"
+},
+"e2": {
+"q": "youdo-7",
 "mode": "swap"
 }
 },
@@ -787,6 +799,12 @@
 "mode": "swap"
 }
 },
+"g1-multiplication-sentences": {
+"e2": {
+"q": "youdo-7",
+"mode": "swap"
+}
+},
 "g1-non-unit-fractions": {
 "y": {
 "q": "youdo-10",
@@ -908,6 +926,10 @@
 },
 "e": {
 "q": "youdo-7",
+"mode": "swap"
+},
+"e2": {
+"q": "youdo-8",
 "mode": "swap"
 }
 },
@@ -1153,6 +1175,12 @@
 "e": {
 "q": "youdo-9",
 "mode": "add"
+}
+},
+"g1-word-problems-put-together-and-take-apart": {
+"y2": {
+"q": "youdo-3",
+"mode": "swap"
 }
 },
 "g1-write-numbers-to-100-in-expanded-form": {
@@ -1565,6 +1593,10 @@
 "e": {
 "q": "youdo-8",
 "mode": "add"
+},
+"y2": {
+"q": "youdo-6",
+"mode": "swap"
 }
 },
 "g2-equivalent-capacities-and-volumes-litres-and-millilitres": {
@@ -1644,6 +1676,10 @@
 },
 "e": {
 "q": "youdo-8",
+"mode": "swap"
+},
+"e2": {
+"q": "youdo-9",
 "mode": "swap"
 }
 },
@@ -1783,6 +1819,10 @@
 "e": {
 "q": "youdo-8",
 "mode": "add"
+},
+"e2": {
+"q": "youdo-7",
+"mode": "swap"
 }
 },
 "g2-make-3d-shapes": {
@@ -1862,6 +1902,10 @@
 },
 "e": {
 "q": "youdo-7",
+"mode": "swap"
+},
+"y2": {
+"q": "youdo-6",
 "mode": "swap"
 }
 },
@@ -3715,6 +3759,10 @@
 "e": {
 "q": "youdo-9",
 "mode": "add"
+},
+"e2": {
+"q": "youdo-7",
+"mode": "swap"
 }
 },
 "g3-subtract-two-4-digit-numbers-one-exchange": {
@@ -4150,6 +4198,12 @@
 },
 "e": {
 "q": "youdo-7",
+"mode": "swap"
+}
+},
+"g4-compare-volume": {
+"y2": {
+"q": "youdo-6",
 "mode": "swap"
 }
 },
@@ -4631,6 +4685,10 @@
 "e": {
 "q": "youdo-10",
 "mode": "add"
+},
+"e2": {
+"q": "youdo-7",
+"mode": "swap"
 }
 },
 "g4-multi-step-word-problems-divide-and-interpret-the-remainder": {
@@ -4931,6 +4989,12 @@
 "mode": "swap"
 }
 },
+"g4-problem-solving-with-coordinates": {
+"e2": {
+"q": "youdo-7",
+"mode": "swap"
+}
+},
 "g4-read-and-interpret-line-graphs": {
 "y": {
 "q": "youdo-10",
@@ -4997,6 +5061,12 @@
 "mode": "add"
 }
 },
+"g4-regular-and-irregular-polygons": {
+"y2": {
+"q": "youdo-6",
+"mode": "swap"
+}
+},
 "g4-roman-numerals-to-1000": {
 "y": {
 "q": "youdo-6",
@@ -5024,6 +5094,10 @@
 },
 "e": {
 "q": "youdo-7",
+"mode": "swap"
+},
+"y2": {
+"q": "youdo-6",
 "mode": "swap"
 }
 },
@@ -6385,6 +6459,12 @@
 "mode": "swap"
 }
 },
+"g5-shapes-same-area": {
+"e2": {
+"q": "youdo-7",
+"mode": "swap"
+}
+},
 "g5-short-division": {
 "y": {
 "q": "youdo-10",
@@ -6655,12 +6735,20 @@
 "e": {
 "q": "youdo-8",
 "mode": "swap"
+},
+"e2": {
+"q": "youdo-9",
+"mode": "swap"
 }
 },
 "k-1-more-and-1-less": {
 "y": {
 "q": "youdo-11",
 "mode": "add"
+},
+"e2": {
+"q": "youdo-9",
+"mode": "swap"
 }
 },
 "k-20-30-40-and-50": {
@@ -7030,6 +7118,10 @@
 },
 "e": {
 "q": "youdo-8",
+"mode": "swap"
+},
+"e2": {
+"q": "youdo-9",
 "mode": "swap"
 }
 },
@@ -7743,6 +7835,10 @@
 "y": {
 "q": "youdo-4",
 "mode": "add"
+},
+"e2": {
+"q": "youdo-3",
+"mode": "swap"
 }
 },
 "pk-add-more": {
@@ -7821,6 +7917,10 @@
 "y": {
 "q": "youdo-4",
 "mode": "add"
+},
+"e2": {
+"q": "youdo-3",
+"mode": "swap"
 }
 },
 "pk-compare-capacity-spring": {
@@ -7989,6 +8089,10 @@
 "e": {
 "q": "youdo-5",
 "mode": "add"
+},
+"e2": {
+"q": "youdo-3",
+"mode": "swap"
 }
 },
 "pk-copy-and-continue-patterns": {
@@ -8015,6 +8119,10 @@
 "y": {
 "q": "youdo-4",
 "mode": "add"
+},
+"e2": {
+"q": "youdo-3",
+"mode": "swap"
 }
 },
 "pk-create-own-maps-from-familiar-places": {
@@ -8167,6 +8275,10 @@
 "y": {
 "q": "youdo-4",
 "mode": "add"
+},
+"e2": {
+"q": "youdo-3",
+"mode": "swap"
 }
 },
 "pk-explore-length": {
@@ -8365,6 +8477,10 @@
 "y": {
 "q": "youdo-6",
 "mode": "add"
+},
+"e2": {
+"q": "youdo-3",
+"mode": "swap"
 }
 },
 "pk-identify-more-complex-patterns": {
@@ -8401,6 +8517,10 @@
 "y": {
 "q": "youdo-6",
 "mode": "add"
+},
+"e2": {
+"q": "youdo-5",
+"mode": "swap"
 }
 },
 "pk-make-pairs-odd-and-even": {
@@ -8447,6 +8567,10 @@
 "y": {
 "q": "youdo-4",
 "mode": "add"
+},
+"e2": {
+"q": "youdo-3",
+"mode": "swap"
 }
 },
 "pk-order-and-sequence-time": {
@@ -8609,12 +8733,20 @@
 "y": {
 "q": "youdo-5",
 "mode": "add"
+},
+"e2": {
+"q": "youdo-4",
+"mode": "swap"
 }
 },
 "pk-subitise-0-to-5": {
 "y": {
 "q": "youdo-5",
 "mode": "add"
+},
+"e2": {
+"q": "youdo-4",
+"mode": "swap"
 }
 },
 "pk-subitise-1-2-and-3": {
