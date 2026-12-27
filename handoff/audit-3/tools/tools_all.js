@@ -1,0 +1,5 @@
+// node tools_all.js LISTFILE OUT.jsonl WORKERS : every Best tool of every problem played to its last word (text), judged
+const fs=require('fs');const K='/tmp/a3/repo/lessons/_kit/';const {openLessons}=require('/tmp/a3/tool_open.js'),{judgeRow}=require(K+'tool_judge.js');
+const [I,O,W]=process.argv.slice(2);const have=new Set(fs.existsSync(O)?fs.readFileSync(O,'utf8').split('\n').filter(Boolean).map(l=>JSON.parse(l).slug):[]);
+const L=fs.readFileSync(I,'utf8').split('\n').filter(x=>x&&!have.has(x));const t0=Date.now();
+openLessons(L,(slug,r)=>{if(!r.fail)for(const p of r.problems){const X=p.tools.filter(t=>t.at==='x'),M=p.tools.filter(t=>t.at!=='x');const J=(M.length?judgeRow({...p,tools:M}):[]).concat(X.map(t=>judgeRow({...p,tools:[t]})[0]));p.tools.forEach((t,i)=>{t.is=J[i]&&J[i].is;t.why=J[i]&&J[i].why;t.cfg=JSON.stringify(t.cfg).slice(0,300)})}fs.appendFileSync(O,JSON.stringify({slug,...r})+'\n')},{workers:+W||4}).then(()=>{console.log('done',L.length,(Date.now()-t0)/1000);process.exit()});

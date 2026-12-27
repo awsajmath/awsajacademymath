@@ -1,0 +1,7 @@
+// static server for the packed published copy, port 8123, gzip like the real host
+const http=require('http'),fs=require('fs'),path=require('path'),zlib=require('zlib');const ROOT=process.argv[2],PORT=+process.argv[3]||8123;
+const T={'.html':'text/html; charset=utf-8','.js':'text/javascript; charset=utf-8','.json':'application/json','.css':'text/css','.svg':'image/svg+xml','.woff2':'font/woff2','.pdf':'application/pdf','.png':'image/png','.jpg':'image/jpeg','.mp3':'audio/mpeg','.m4a':'audio/mp4','.webp':'image/webp'};
+const C=new Map(),G=new Map();
+http.createServer((q,r)=>{let u=decodeURIComponent(q.url.split('?')[0]);if(u.endsWith('/'))u+='index.html';const p=path.join(ROOT,u);if(!p.startsWith(ROOT)){r.writeHead(403);return r.end()}
+ const hit=C.get(p);const send=b=>{const z=/\.(js|css|json|html|svg)$/.test(p)?(G.get(p)||(G.set(p,zlib.gzipSync(b,{level:6})),G.get(p))):null;if(z){r.writeHead(200,{'Content-Encoding':'gzip','Content-Type':T[path.extname(p)],'Cache-Control':'max-age=600'});return r.end(z)}r.writeHead(200,{'Content-Type':T[path.extname(p)]||'application/octet-stream','Accept-Ranges':'none','Cache-Control':'max-age=600'});r.end(b)};if(hit)return send(hit);
+ fs.stat(p,(e,s)=>{if(e){r.writeHead(404);return r.end('404')}if(s.isDirectory()){r.writeHead(301,{Location:q.url.split('?')[0]+'/'});return r.end()}fs.readFile(p,(e,b)=>{if(e){r.writeHead(500);return r.end()}if(b.length<3e6&&/\.(js|css|json)$/.test(p)&&/player|home|paper|tk/.test(p))C.set(p,b);send(b)})})}).listen(PORT,()=>console.log('up',PORT));
