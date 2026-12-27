@@ -4832,6 +4832,34 @@
      }
     }
    ]
+  },
+  {
+   "q": "wedo-2",
+   "pre": "quot;: 16}]\"></div><h5>Teacher words</h5><p>“The top arrow goes from 4 to 20. The bottom arrow goes back.”</p></details>",
+   "post": "",
+   "items": [
+    {
+     "old": {
+      "k": "barmodel",
+      "mode": "compare",
+      "bars": [
+       {
+        "label": "A",
+        "value": 4
+       },
+       {
+        "label": "B",
+        "value": 20
+       }
+      ],
+      "diff": "?",
+      "answer": 16
+     },
+     "new": {
+      "k": "barmodel"
+     }
+    }
+   ]
   }
  ],
  "g5-number-line-to-10000000": [
@@ -8690,6 +8718,28 @@
      },
      "new": {
       "k": "column"
+     }
+    }
+   ]
+  },
+  {
+   "q": "exit-0",
+   "pre": "&quot;], &quot;answer&quot;: 122}]\"></div><h5>Teacher words</h5><p>“Is it a straight line or a full turn?”</p></details>",
+   "post": "</div>",
+   "items": [
+    {
+     "old": {
+      "k": "barmodel",
+      "mode": "partwhole",
+      "whole": 180,
+      "parts": [
+       58,
+       "?"
+      ],
+      "answer": 122
+     },
+     "new": {
+      "k": "barmodel"
      }
     }
    ]
@@ -45984,21 +46034,6 @@
      }
     }
    ]
-  },
-  {
-   "q": "youdo-7",
-   "pre": "s</h5><p>“A common multiple is in both lists.”</p><h5>More ideas</h5><p>Use any 2 of 2, 3, 4, 6, 8 and 12.</p></details>",
-   "post": "",
-   "items": [
-    {
-     "old": {
-      "k": "numberline"
-     },
-     "new": {
-      "k": "numberline"
-     }
-    }
-   ]
   }
  ],
  "g5-compare-digit-values-a-digit-is-worth-10-times-the-place-to-its-right-and-1-10-of-the-place-to-its-left": [
@@ -46125,21 +46160,6 @@
      },
      "new": {
       "k": "datatable"
-     }
-    }
-   ]
-  },
-  {
-   "q": "exit-0",
-   "pre": "]\"></div><h5>Teacher words</h5><p>“What is this 8 worth? 1 place left is 10 times. 1 place right is 1/10.”</p></details>",
-   "post": "</div>",
-   "items": [
-    {
-     "old": {
-      "k": "arrowcards"
-     },
-     "new": {
-      "k": "arrowcards"
      }
     }
    ]
@@ -46532,38 +46552,6 @@
    ]
   },
   {
-   "q": "wedo-1",
-   "pre": ";, &quot;shaded&quot;: 60}]\"></div><h5>Teacher words</h5><p>“Tenths are over 10. Hundredths are over 100.”</p></details>",
-   "post": "",
-   "items": [
-    {
-     "old": {
-      "k": "decimalgrid",
-      "shaded": 60
-     },
-     "new": {
-      "k": "numberline"
-     }
-    }
-   ]
-  },
-  {
-   "q": "exit-1",
-   "pre": ";, &quot;shaded&quot;: 80}]\"></div><h5>Teacher words</h5><p>“Tenths are over 10. Hundredths are over 100.”</p></details>",
-   "post": "</div>",
-   "items": [
-    {
-     "old": {
-      "k": "decimalgrid",
-      "shaded": 80
-     },
-     "new": {
-      "k": "numberline"
-     }
-    }
-   ]
-  },
-  {
    "q": "wedo-2",
    "pre": ", &quot;answer&quot;: 125}]\"></div><h5>Teacher words</h5><p>“8 does not go into 100, but 8 × 125 = 1,000.”</p></details>",
    "post": "",
@@ -46607,6 +46595,38 @@
      },
      "new": {
       "k": "doublenumberline"
+     }
+    }
+   ]
+  },
+  {
+   "q": "wedo-1",
+   "pre": ";, &quot;shaded&quot;: 60}]\"></div><h5>Teacher words</h5><p>“Tenths are over 10. Hundredths are over 100.”</p></details>",
+   "post": "",
+   "items": [
+    {
+     "old": {
+      "k": "decimalgrid",
+      "shaded": 60
+     },
+     "new": {
+      "k": "decimalgrid"
+     }
+    }
+   ]
+  },
+  {
+   "q": "exit-1",
+   "pre": ";, &quot;shaded&quot;: 80}]\"></div><h5>Teacher words</h5><p>“Tenths are over 10. Hundredths are over 100.”</p></details>",
+   "post": "</div>",
+   "items": [
+    {
+     "old": {
+      "k": "decimalgrid",
+      "shaded": 80
+     },
+     "new": {
+      "k": "decimalgrid"
      }
     }
    ]
