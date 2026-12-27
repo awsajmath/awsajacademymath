@@ -119,7 +119,7 @@
   // tool colors [{ c, n, k }] against the slide's: the same numbers -> pairs [from, to]. Two with one number go in order
   function pair(t, s, said) {
     // (a color the steps name goes first: "3 are yellow" with 3 blue ones too)
-    const used = new Set(), P = []; t.forEach((g, a) => { const ok = (q, j) => !used.has(j) && q.k === g.k; let i = -1; if (a === t.length - 1) s.forEach((q, j) => { if (ok(q, j) && said.has(q.n) && (i < 0 || said.at(q.n) > said.at(s[i].n))) i = j; }); if (i < 0) i = s.findIndex(ok); if (i >= 0) { used.add(i); P.push([g, s[i]]); } });
+    const used = new Set(), P = []; t.forEach((g, a) => { const ok = (q, j) => !used.has(j) && q.k === g.k; let i = -1; if (a === t.length - 1 || t.filter(q => q.k === g.k).length === 1) s.forEach((q, j) => { if (ok(q, j) && said.has(q.n) && (i < 0 || said.at(q.n) > said.at(s[i].n))) i = j; }); if (i < 0) i = s.findIndex(ok); if (i >= 0) { used.add(i); P.push([g, s[i]]); } });
     const all = P.length === t.length; if (!P.length || !(all || P.some(([g]) => g.k > 1))) return null;
     return { P, score: P.length * 2 + (all ? 1 : 0) + (P.length === s.length ? 1 : 0), left: t.filter(g => !P.some(p => p[0] === g)) };
   }
@@ -145,6 +145,8 @@
     const R = [], take = r => { if (r) R.push(r); };
     // pictures of one kind count like counters of their color: 5 blue birds, 5 blue counters
     const th = things().map(q => ({ c: q.c, n: name(q.c), k: q.n })).filter(q => q.n), P = isN ? [S.disc, S.cube, th].filter(s => s.length) : [];
+    // "Color the others yellow": the steps say 3 are yellow, the slide has no yellow yet
+    [...text.matchAll(new RegExp(`(\\d+) (?:are|is) (${WORDS})\\b`, 'g'))].forEach(m => P.forEach((s, i) => { if (!s.some(q => q.n === m[2])) P[i] = s.concat({ c: PAINT[m[2]], n: m[2], k: +m[1] }); }));
     // everything to count on the slide has one color: then so have the tool's things, however many it shows (box A of two boxes)
     const all = P.flat(), one = all.length && all.every(q => q.n === all[0].n) ? all[0] : null;
     each(() => {
