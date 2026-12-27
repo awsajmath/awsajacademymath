@@ -22,12 +22,18 @@
         d.head.appendChild(st); pg.classList.add('cu1'); c.classList.add('cu2');
         const ns = c.querySelectorAll('.num'); if (ns.length === 1) ns[0].textContent = item.n;
         try { await d.fonts.ready; } catch (e) { } await new Promise(r => setTimeout(r, 30));
-        roomFor(d, c);
+        numberFirst(d, c); roomFor(d, c);
         const r = c.getBoundingClientRect(); let ans = ''; try { ans = (JSON.parse((d.getElementById('aw-key') || {}).textContent || '{}').q || {})[item.key] || ''; } catch (e) { }
         const ink = inkEnd(d, c), h = Math.max(r.height, ink + 1 * MM);                                     // a full box can run a little past its own edge
         res(Object.assign(item, { f, x: r.left, y: r.top, w: r.width, h, end: Math.min(h, ink + 6 * MM), ans: typeof ans === 'string' ? ans : [].concat(ans).join(', ') })); };
       f.onerror = () => res(null); f.src = src(item.code);
     });
+  }
+  // a column work box keeps its number in a corner made for the sheet's small circle: the words move over for this paper's big one
+  function numberFirst(d, c) {
+    const n = c.querySelector('.cband > .num'), b = n && n.parentElement; if (!n || d.defaultView.getComputedStyle(n).position !== 'absolute') return;
+    b.style.setProperty('box-sizing', 'border-box', 'important'); b.style.setProperty('min-height', '10.4mm', 'important'); b.style.setProperty('padding-left', '12.5mm', 'important');
+    n.style.setProperty('left', '1.5mm', 'important'); n.style.setProperty('top', '.7mm', 'important');
   }
   // a drawing taller than its place on the sheet runs into the words above and below it: this paper has room, so the box grows
   function roomFor(d, c) {
