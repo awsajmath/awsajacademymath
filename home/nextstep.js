@@ -50,8 +50,12 @@
   function blocks(g, X) {
     if (X.own) return ownBlocks(g, X);
     var S = W().schoolDays(), mv = g.moved || {}, G = (X.cal || {}).grades || {}, L = (G[g.follow + "|" + (g.pace || "Standard")] || []).filter(function (b) { return b.kind !== "enrich"; });
-    return L.map(function (b) { var xd = (b.t && S[b.t.exam]) || b.z, B = { id: b.id, name: b.name, a: b.a, z: b.z, s: b.s || [], end: b.end || "", t: b.t || {} };
-      B.domain = (b.end && mv[b.end]) || xd; B.retest0 = W().prevSchoolDay(xd); return B; });
+    var O = L.map(function (b) { var xd = (b.t && S[b.t.exam]) || b.z, B = { id: b.id, name: b.name, a: b.a, z: b.z, s: b.s || [], end: b.end || "", t: b.t || {} };
+      B.domain = (b.end && mv[b.end]) || xd; /* no domain assessment (PK4): the retest is on the last day */ B.x = xd; B.retest0 = b.end ? W().prevSchoolDay(xd) : b.z; return B; });
+    // a domain assessment long after its lessons (Grade 3 Base Ten): its retest goes before the end assessments of the domain in between
+    O.forEach(function (B) { if (!B.end || B.x <= B.z) return; var no = [], k = 0; O.forEach(function (P) { if (P !== B && P.end) no.push(P.x, W().prevSchoolDay(P.x)); });
+      while (k++ < 6 && no.indexOf(B.retest0) >= 0) B.retest0 = W().prevSchoolDay(B.retest0); });
+    return O;
   }
   // "The Intervention pathway itself" (set-up step 2, every group on Intervention): each strand has its own weeks (when.js slotOf),
   // the start assessment on the first day and the retest on the last; no grade's domain assessment. A strand begun late gets the
@@ -66,7 +70,7 @@
     return all.map(function (s) {
       var o = W().slotOf(s, all, S), a = o.a, z = o.z;
       if (s.id === g.strand) { var i = S.findIndex(function (d) { return d >= from; }), n = S.indexOf(z) - S.indexOf(a); if (i >= 0 && z < from) { a = S[i]; z = S[Math.min(S.length - 1, i + n)]; } else if (i >= 0 && a > from) a = S[i]; }
-      return { id: "p:" + s.id, name: s.name, a: a, z: z, s: [s.id], end: "", t: {}, own: 1, domain: z, retest0: W().prevSchoolDay(W().nextSchoolDay(z)) };
+      return { id: "p:" + s.id, name: s.name, a: a, z: z, s: [s.id], end: "", t: {}, own: 1, domain: z, retest0: z };
     });
   }
   // the strand an Intervention group works on in block b: the group's own strand once the teacher has set it for this block (or
@@ -95,6 +99,16 @@
     return last && (!settled(g, cur) || (cur.s.indexOf(g.strand) >= 0 && b.s.indexOf(g.strand) >= 0)) ? g.strand : "";
   }
 
+  // the start assessment's day in block B[c]: its first day (or the day the group was made, or got this strand), never on the
+  // day of an earlier domain's assessment (Grade 3 Base Ten's is on day 1 of Fractions). The same rule as home/teaching.js startDay
+  function startDay(g, B, c) {
+    var b = B[c], d = b.a > g.since ? b.a : g.since, w = g.was || [], u = "";
+    for (var i = w.length - 1; i >= 0 && w[i].u > b.a; i--) if (w[i].path !== g.path || w[i].strand !== g.strand) { u = w[i].u; break; }
+    if (u && u <= b.z && u > d && settled(g, b)) d = u;
+    for (var n = 0; n < 5 && B.some(function (k, j) { return j < c && k.end && k.domain === d; }); n++) d = W().nextSchoolDay(d);
+    return d;
+  }
+
   function plan(g, X) {
     var t = X.t || W().today(), gv = g.given || {}, B = blocks(g, X), sn = (X.cal || {}).sn || {}, nm = function (id) { return sn[id] || id; };
     if (!B.length) return null;
@@ -121,7 +135,7 @@
     if (!sGiven && b.a <= g.since && sl === g.strand && (X.gave || (b.a < g.since && L.some(function (q) { return (g.marks || {})[q.key]; })))) { sGiven = true; var preset = sKey; }
     var q = null, ix = -1, own = sl === g.strand;
     if (own) for (i = 0; i < L.length; i++) if (!isDone(g, X, L[i])) { q = L[i]; ix = i; break; }
-    var bothDone = !!gv[rKey] && (!b.end || !!gv[b.end]), sDate = (g.moved || {})[sKey] || (b.a > g.since ? b.a : g.since);
+    var bothDone = !!gv[rKey] && (!b.end || !!gv[b.end]), sDate = (g.moved || {})[sKey] || startDay(g, B, c);
     if (!r) {
       if (t < b.a) r = A("wait", { date: b.a, title: "Wait for " + b.name, why: "The first day is " + W().nice(b.a) + ". The strand assessment comes first.", req: false });
       else if (bothDone || (t > dd && t > b.z && !nx)) r = nx ? A("wait", { date: nx.a, req: false, title: (b.own ? "Strand" : "Domain") + " finished. Next: " + nx.name, why: "It starts " + W().nice(nx.a) + ". " + (nx.s.length && nx.s.indexOf(sl) < 0 ? "Give the strand assessment (Form A) before the first lesson." : "Check the start grade before the first lesson.") })
