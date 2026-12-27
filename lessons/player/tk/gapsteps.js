@@ -16,7 +16,8 @@
   // the name its steps are kept under: its own, or another name of the same tool that has no button of its own in the row (percent grid, decimal grid)
   const pick = (G, def, k) => { const N = names(def, k), row = N.filter(inRow); return !row.length ? null : k && G[k] ? k : !k && row.find(n => G[n]) || N.find(n => G[n] && !row.includes(n)); };
   // a button that is only a name ({ k: 'partwhole' }) was put in the row for these steps: they come before the tool's own example (6 + 4 = 10)
-  const bare = (def, k) => { try { const G = here(), n = G && pick(G, def, k); if (!n) return false; const el = document.querySelector('#guideBody > .gbest-top[data-best], #guide > .gbest-top[data-best]'), L = JSON.parse(el.dataset.best).filter(b => b.k === n);
+  // first: these steps mend steps the tool had, so they come first too
+  const bare = (def, k) => { try { const G = here(), n = G && pick(G, def, k); if (!n) return false; if (G[n].first) return true; const el = document.querySelector('#guideBody > .gbest-top[data-best], #guide > .gbest-top[data-best]'), L = JSON.parse(el.dataset.best).filter(b => b.k === n);
     return L.length > 0 && L.every(b => Object.keys(b).length === 1); } catch (e) { return false; } };
   function plan(ctx, P) {
     if (ctx.part || !P || P.again) return null; let w = null; try { const G = here(); const k = G && pick(G, ctx.def, ctx.key); w = k && G[k]; } catch (e) { w = null; } const p = w && K.make(w); if (!p) return null;

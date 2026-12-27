@@ -176,7 +176,7 @@
     const out = [], H = room(w, H0), n = w.hi - w.lo, u = (H - 130) / n, yv = v => 30 + (w.hi - v) * u, by = H - 50, v = d.v;
     out.push({ id: 'g', x: 460, y: 0, in: 'fade', g: `<rect x="-26" y="8" width="52" height="${by - 10}" rx="26" fill="#fff" stroke="${INK}" stroke-width="6"/><circle cy="${by}" r="42" fill="${RED}" stroke="${INK}" stroke-width="6"/>` + range(n + 1, i => `<path d="M30 ${yv(w.lo + i)}h${w.lo + i ? 26 : 44}" stroke="${INK}" stroke-width="${w.lo + i ? 4 : 8}"/>`).join('') }, { id: 'm' + v, x: 460, y: 0, g: `<rect x="-15" y="${yv(v)}" width="30" height="${by - yv(v)}" fill="${RED}"/>`, in: 'fade' });
     range(n + 1, i => { const x = w.lo + i, s = String(x).replace('-', '−'); out.push(T('k' + i, 550, yv(x), s, Math.min(44, u * .92), x === v ? BLUE : INK)); });
-    if (d.go) d.go.forEach(([f, t, words], i) => out.push({ id: 'a' + i, x: 0, y: 0, g: `<path d="M640 ${yv(f)}V${yv(t) - 22}" stroke="${i ? GREEN : OR}" stroke-width="13" stroke-linecap="round"/><path d="M640 ${yv(t)}l-22 -32h44Z" fill="${i ? GREEN : OR}"/>`, in: 'fade' }, T('at' + i, 680 + wide(words, 50) / 2, (yv(f) + yv(t)) / 2, words, 50, i ? GREEN : OR)));
+    if (d.go) d.go.forEach(([f, t, words], i) => out.push({ id: 'a' + i, x: 0, y: 0, g: `<path d="M640 ${yv(f)}V${yv(t) + (t > f ? 22 : -22)}" stroke="${i ? GREEN : OR}" stroke-width="13" stroke-linecap="round"/><path d="M640 ${yv(t)}l-22 ${t > f ? 32 : -32}h44Z" fill="${i ? GREEN : OR}"/>`, in: 'fade' }, T('at' + i, 680 + wide(words, 50) / 2, (yv(f) + yv(t)) / 2, words, 50, i ? GREEN : OR)));
     out.push(T('u', 340, 60, '°C', 56)); big(d, H0, out); return out; });
 
   /* ---- which steps for which problem */

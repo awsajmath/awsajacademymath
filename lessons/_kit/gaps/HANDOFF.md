@@ -8,17 +8,21 @@ Tim's rule: a Best tool must open with the problem's own numbers and work throug
 - 1,770 more problems (b1 to b8.js), all lessons that are not in lists/lessons-left.txt: written and checked with check.js, being published from the project thread.
 Do not edit a1 to b8.js. Use new file names (c1.js, c2.js, ...).
 
-## Left, in this order
-1. **Lesson slides of the 483 lessons in lists/lessons-left.txt** (their problems changed on 27 Dec, so they are counted again after that merge). Estimate: 2,000 to 2,500 problems.
-2. **Extra Practice** problems, if scan.js finds any it does not count with the slides.
-3. **Mastery pages** (problems whose key starts with `mastery`): estimate 1,500 to 2,500 problems. scan.js skips them; put `_m: { 'mastery-1': 1, ... }` in its `want` to play them.
-4. `sharemat` (Share and group) was left out of the lists on purpose: about 9 of 10 have steps when clicked. Click them with click.js and write the rest.
-5. lists/tools-to-mend.csv: single tools of the finished 2,727 problems that still have no Show me, or miss part of the answer.
-6. Old steps that helpers saw to be wrong (list at the end).
+## Done on 27 Dec, second project (c1 to c51.js)
+- **c1 to c29.js**: the 483 lessons of lists/lessons-left.txt. Counted in a real browser: 3,132 slide problems had a first-three tool with no steps, or a short row (968 of them Extra Practice). All written, read a second time, played. Live with PR 585.
+- **c31 to c40.js**: old steps that stopped before the whole answer (the list below, lists/tools-to-mend.csv where it still held, handoff/tool-check/LEFT_27DEC.md, and what the tool check found): about 700 tools on 446 problems. `swap(id, 'tool', 'tool', work)` (the same name twice) from c31.js on gives the data `first: 1`: gapsteps.js then asks these steps before the tool's own, and the button stays as it is.
+- **c42.js**: 30 rows that showed the same tool two times: the second one is another tool now.
+- **c43.js, c44.js**: a last count of all 1,090 lessons in a real browser (scan, then click) found 45 tools with no Show me in lessons of the first part: all written. Open tasks ("Find 2 ways") that showed only 1 way: mended.
+- **c45 to c50.js**: the last steps of 1,446 open or three-star problems were read in the lessons of the first part. About 515 tools that stopped too early or answered another question: mended. A tool that shows 1 way and says "Now find another way" was kept where the key does not list every way.
+- **Mastery**: 16 doubtful tools and about 900 sharemat were clicked in a real browser: all open their steps. 12,824 mastery rows show only 1 or 2 tools on purpose: they are left as they are.
+- The thermometer's upward arrows (extra_d_shapes.js) now point up.
+
+## Left
+See the last lines of this file ("Not done").
 
 ## How the steps work
 - `lessons/_kit/gaps/*.js`: hand-written files. They call `put / swap / add / off` (read `dsl.js`, 30 lines).
-- `build.js` makes `lessons/player/tk/gaps/<grade>.js` (data) and `marks.json`. `lessons/player/tk/gapsteps.js` asks that data LAST, only when a tool has no steps of its own, so older steps never change. A problem is found by a mark of its words and answer; if either changes it loses the steps, so finish word changes first.
+- `build.js` makes `lessons/player/tk/gaps/<grade>.js` (data) and `marks.json`. `lessons/player/tk/gapsteps.js` asks that data LAST, only when a tool has no steps of its own, so older steps never change (but see `first` above, and a button that is only a name, { k: 'partwhole' }). A problem is found by a mark of its words and answer; if either changes it loses the steps, so finish word changes first.
 - A changed row (swap, add, off) is a record in `lessons/_kit/best_fixes_gaps.json` (sixth list of `best_fixes_smd.py`). A row stands in SEVERAL guide notes of a lesson; `gaprows.py` finds all copies.
 
 ## Steps of the work (scratch folder WORK, outside the repo; run the kit from inside it; kit = lessons/_kit/gaps/kit)
@@ -46,9 +50,12 @@ Join the newest main; no conflict marks (`git grep -lE '^(<<<<<<< |>>>>>>> )'`);
 
 - A button with no numbers of its own ({ k: 'partwhole' }) used to open empty; gapsteps.js now loads it when its steps exist. If a tool still says none in play.js, look at `resolve()` in tk.js first.
 
-## Old steps seen to be wrong (not changed yet)
-**Also mend lists/tools-to-mend.csv (168 single tools of the finished problems): 23 have no Show me, 145 miss part of the answer, most of them older steps.** This list and the lines below are part 4 of Tim's prompt.
-**Also handoff/tool-check/LEFT_27DEC.md: 316 of the first three tools on 231 problems that are off because they miss part of the answer** (about half on the new two-question problems of 27 Dec). Skip any that the steps in this folder already mend.
+- `build.js` reads the files in number order (c9 before c31): when two files hold the same problem and tool, the later file wins.
+- A Why line that starts with "Check: a + b = c" is turned into other words by the player (tk.js): write "Check it: ...".
+- A real browser is not on every computer. Then: a check-only workflow on a branch of its own (contents: read, no secrets, never merged) that runs kit/scan.js, kit/play.js, kit/click.js or tool_check.js, 12 lessons a shard, and prints the results as notes on the run.
+- After a publish a browser that had the site open can show old player files for some time. GitHub Pages lets a browser keep a file for 10 minutes; Cloudflare asks it to check each time. The service worker (sw.js) shows its kept copy when the network is slow (over 10 seconds). Test in a fresh browser.
+
+## Old steps seen to be wrong: all mended in c31 to c40.js
 - g5-fractions-as-division ido-0 sharemat: shows 20 dates, not 22
 - g1-divide-by-5 youdo-7 equalgroups, array: "Now divide by 20"
 - g1-recognise-three-quarters youdo-9 paperfold: says red, the cubes are green
@@ -66,4 +73,10 @@ Join the newest main; no conflict marks (`git grep -lE '^(<<<<<<< |>>>>>>> )'`);
 - pk-how-many-did-i-take-away youdo-0 (extra_a_count.js): 10 to 8, the slide shows 8 to 6
 - pk-compare-capacity wedo-3 pour: says the wide glass, the key says the bottle
 - g1-choose-notes-and-coins youdo-7 numberline, g1-bonds-to-100-tens youdo-10 numberline, g1-compare-numbers youdo-14 base10: do not end on the whole answer
-- extra_d_shapes.js `therm`: upward arrows have their head upside down
+- extra_d_shapes.js `therm`: upward arrows (mended)
+
+## Not done
+- 12,824 short Mastery rows (1 or 2 tools) were left as they are.
+- Rows that show the same tool two times with different numbers (about 1,700 in all lessons) were left: only rows of this job with a doubled tool were changed.
+- Pictures of the new steps were judged on sheets drawn without a browser, so the font there is not the lesson's own. A sample was looked at on the live site.
+- The endings of open tasks ("Find 2 ways") were read for every lesson; the steps before them only where a helper mended them.
