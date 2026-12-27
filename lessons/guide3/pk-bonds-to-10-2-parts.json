@@ -14,7 +14,7 @@
   {"n": 12, "say": "3 strawberries are on one plate.", "ask": "3 and what make 10?", "look_for": {"right": "3 and 7 are a bond to 10.", "mistake": "Says 3: copies the part on the first plate."}},
   {"n": 13, "say": "Let's share them a different way.", "ask": "What are the 2 parts now?", "look_for": {"right": "8 and 2 are a bond to 10.", "mistake": "Says 7 and 2: misses a strawberry on the big plate."}},
   {"n": 14, "say": "10 cars go in 2 parking lots.", "ask": "How many in each parking lot?", "look_for": {"right": "9 and 1 are a bond to 10.", "mistake": "Says 8 and 1: misses a car in the big parking lot."}},
-  {"n": 15, "say": "Count the 4 counters, then draw more to make 10.", "ask": "How many counters do you draw?", "look_for": {"right": "4 counters drawn", "mistake": "Draws 4: copies the counters already in the frame."}},
+  {"n": 15, "say": "Count the 6 counters, then draw more to make 10.", "ask": "How many counters do you draw?", "look_for": {"right": "4 counters drawn", "mistake": "Draws 6: copies the counters already in the frame."}},
   {"n": 16, "say": "Now try this one on your own.", "ask": "How many more make 10?", "look_for": {"right": "3 counters drawn", "mistake": "Draws 10 more."}},
   {"n": 17, "say": "Use one color for each pair.", "ask": "Put this many on the ten frame. How many gaps?", "look_for": {"right": "7 and 3 make 10, and 4 and 6 make 10. 9 and 1 also make 10.", "mistake": "Colors 2 cards that are next to each other."}},
   {"n": 18, "say": "Let's check our answers.", "ask": "Is the ten frame full?", "look_for": {"right": "1: 4 counters drawn · 2: 3 counters drawn · 3: 7 and 3 make 10, and 4 and 6 make 10. 9 and 1 also make 10.", "mistake": "Draws too many, so some are outside the frame."}},

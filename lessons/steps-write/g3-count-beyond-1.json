@@ -351,7 +351,8 @@
    "2, 3 or 6 sixths."
   ],
   "answer": "1, 2, 3 or 6 sixths.",
-  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["?/6"]}]], "write": [{"k": "eq", "rows": ["?/6"]}, {"k": "eq", "rows": ["?/6"]}, {"k": "eq", "rows": ["?/6"]}, {"k": "eq", "rows": ["?/6"]}]}
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["?/6"]}]], "write": [{"k": "eq", "rows": ["?/6"]}, {"k": "eq", "rows": ["?/6"]}, {"k": "eq", "rows": ["?/6"]}, {"k": "eq", "rows": ["?/6"]}]},
+  "ask": "Count on from 1 in equal jumps. Land exactly on 2. Find all 4 jump sizes. // [1] sixth , [2] sixths , [3] sixths , [6] sixths"
  },
  "youdo-7": {
   "asks": {"n": 4, "2": "What is 2 eighths less than 1 and 6 eighths?"},
