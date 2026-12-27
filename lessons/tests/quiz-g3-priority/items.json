@@ -36,7 +36,13 @@
      "minutes": 3,
      "merged_weeks": [],
      "sampled_out": [],
-     "left_out": [],
+     "left_out": [
+      {
+       "slug": "g3-round-to-the-nearest-10-100-or-1000",
+       "title": "Round to the nearest 10, 100 or 1,000",
+       "why": "None of its lesson problems works as a written quiz question."
+      }
+     ],
      "lessons": [
       {
        "slug": "g3-round-to-the-nearest-10",
@@ -47,6 +53,11 @@
        "slug": "g3-round-to-the-nearest-100",
        "id": "G3_Round_to_the_nearest_100",
        "title": "Round to the nearest 100"
+      },
+      {
+       "slug": "g3-round-to-the-nearest-10-100-or-1000",
+       "id": "G3_Round_to_nearest_10_100_or_1000",
+       "title": "Round to the nearest 10, 100 or 1,000"
       }
      ],
      "gate": {
@@ -199,32 +210,26 @@
      "week": 2,
      "unit_week": 2,
      "block": "Number & Operations in Base Ten",
-     "subtitle": "Counting and place value · Addition and subtraction",
+     "subtitle": "Addition and subtraction",
      "paper": "quiz-g3-priority/w02.pdf",
      "key": "quiz-g3-priority/w02-key.pdf",
      "html": "quiz-g3-priority/w02.html",
      "key_html": "quiz-g3-priority/w02-key.html",
      "pages": 1,
-     "minutes": 4,
+     "minutes": 6,
      "merged_weeks": [],
      "sampled_out": [],
-     "left_out": [
-      {
-       "slug": "g3-round-to-the-nearest-10-100-or-1000",
-       "title": "Round to the nearest 10, 100 or 1,000",
-       "why": "None of its lesson problems works as a written quiz question."
-      }
-     ],
+     "left_out": [],
      "lessons": [
-      {
-       "slug": "g3-round-to-the-nearest-10-100-or-1000",
-       "id": "G3_Round_to_nearest_10_100_or_1000",
-       "title": "Round to the nearest 10, 100 or 1,000"
-      },
       {
        "slug": "g3-add-two-4-digit-numbers-one-exchange",
        "id": "G3_Add_two_4digit_numbers_one_exchange",
        "title": "Add two 3-digit numbers - one exchange"
+      },
+      {
+       "slug": "g3-add-two-4-digit-numbers-more-than-one-exchange",
+       "id": "G3_Add_two_4digit_numbers_more_than_one_exchange",
+       "title": "Add two 3-digit numbers - more than one exchange"
       }
      ],
      "gate": {
@@ -234,20 +239,14 @@
        {
         "level": "WARN",
         "where": "quiz-g3-priority W02",
-        "rule": "count",
-        "msg": "only 3 questions"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-g3-priority W02",
         "rule": "balance",
-        "msg": "1 on this week, 2 review (decision 3: 1 per new lesson + 2 review)"
+        "msg": "2 on this week, 2 review (decision 3: 1 per new lesson + 2 review)"
        },
        {
         "level": "WARN",
         "where": "quiz-g3-priority W02",
         "rule": "count",
-        "msg": "3 questions (aim 7)"
+        "msg": "4 questions (aim 7)"
        },
        {
         "level": "WARN",
@@ -257,7 +256,13 @@
        },
        {
         "level": "WARN",
-        "where": "quiz-g3-priority W02 3",
+        "where": "quiz-g3-priority W02 2",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-g3-priority W02 4",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
        }
@@ -318,6 +323,55 @@
       {
        "id": "quiz-g3-priority-w02-2",
        "n": 2,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "3.NBT.A.2"
+       ],
+       "prompt": "True or false? Circle one.",
+       "form_prompt": "True or false? 476 + 259 = 735",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "True",
+        "False"
+       ],
+       "answer": "True",
+       "accept": [
+        "True",
+        "true"
+       ],
+       "paper_answer": "True",
+       "answer_full": "True",
+       "points": 1,
+       "help": "True or false? Circle one.",
+       "read_aloud": "True or false? Circle one.",
+       "model_boxes": false,
+       "answer_line": "476 + 259 = 735 True False",
+       "scoring": "auto",
+       "picture": false,
+       "image": null,
+       "picture_ref": null,
+       "source_lesson": {
+        "id": "G3_Add_two_4digit_numbers_more_than_one_exchange",
+        "title": "Add two 3-digit numbers - more than one exchange",
+        "url": "/lessons/g3-add-two-4-digit-numbers-more-than-one-exchange/",
+        "slug": "g3-add-two-4-digit-numbers-more-than-one-exchange",
+        "week": "W02",
+        "problem": "You Do 6",
+        "helper": ""
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-g3-priority-w02-3",
+       "n": 3,
        "section": "review",
        "review_of": {
         "week": 1,
@@ -383,8 +437,8 @@
        "multi": true
       },
       {
-       "id": "quiz-g3-priority-w02-3",
-       "n": 3,
+       "id": "quiz-g3-priority-w02-4",
+       "n": 4,
        "section": "review",
        "review_of": {
         "week": 1,
@@ -433,7 +487,7 @@
        }
       }
      ],
-     "topic": "Add 3-digit numbers with one exchange"
+     "topic": "Add 3-digit numbers with exchanges"
     },
     "w03": {
      "name": "Week 3 quiz",
@@ -446,11 +500,21 @@
      "html": "quiz-g3-priority/w03.html",
      "key_html": "quiz-g3-priority/w03-key.html",
      "pages": 2,
-     "minutes": 4,
+     "minutes": 8,
      "merged_weeks": [],
      "sampled_out": [],
      "left_out": [],
      "lessons": [
+      {
+       "slug": "g3-subtract-two-4-digit-numbers-one-exchange",
+       "id": "G3_Subtract_two_4digit_numbers_one_exchange",
+       "title": "Subtract two 3-digit numbers - one exchange"
+      },
+      {
+       "slug": "g3-subtract-two-4-digit-numbers-more-than-one-exchange",
+       "id": "G3_Subtract_two_4_digit_numbers_more_than_one_exchange",
+       "title": "Subtract two 3-digit numbers - more than one exchange"
+      },
       {
        "slug": "g3-solve-addition-and-subtraction-word-problems-within-1000-using-bar-models",
        "id": "G3_Solve_addition_and_subtraction_word_problems_within_1000_using_bar_models",
@@ -459,25 +523,19 @@
      ],
      "gate": {
       "fail": 0,
-      "warn": 5,
+      "warn": 6,
       "findings": [
        {
         "level": "WARN",
         "where": "quiz-g3-priority W03",
         "rule": "count",
-        "msg": "only 3 questions"
+        "msg": "5 questions (aim 7)"
        },
        {
         "level": "WARN",
-        "where": "quiz-g3-priority W03",
-        "rule": "balance",
-        "msg": "1 on this week, 2 review (decision 3: 1 per new lesson + 2 review)"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-g3-priority W03",
-        "rule": "count",
-        "msg": "3 questions (aim 7)"
+        "where": "quiz-g3-priority W03 1",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
        },
        {
         "level": "WARN",
@@ -487,18 +545,124 @@
        },
        {
         "level": "WARN",
-        "where": "quiz-g3-priority W03 3",
+        "where": "quiz-g3-priority W03 2",
+        "rule": "repeat",
+        "msg": "the same as another assessment question (the lesson has no other)"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-g3-priority W03 4",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-g3-priority W03 5",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
        }
       ],
       "layout_fail": 0,
-      "layout_warn": 3
+      "layout_warn": 2
      },
      "items": [
       {
        "id": "quiz-g3-priority-w03-1",
        "n": 1,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "3.NBT.A.2"
+       ],
+       "prompt": "True or false? Circle one.",
+       "form_prompt": "True or false? Circle one.",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "True",
+       "accept": [
+        "True",
+        "true"
+       ],
+       "paper_answer": "True",
+       "answer_full": "True",
+       "points": 1,
+       "help": "True or false? Circle one.",
+       "read_aloud": "True or false? Circle one.",
+       "model_boxes": false,
+       "answer_line": "436 − 218 = 218 True False",
+       "scoring": "auto",
+       "picture": false,
+       "image": null,
+       "picture_ref": null,
+       "source_lesson": {
+        "id": "G3_Subtract_two_4digit_numbers_one_exchange",
+        "title": "Subtract two 3-digit numbers - one exchange",
+        "url": "/lessons/g3-subtract-two-4-digit-numbers-one-exchange/",
+        "slug": "g3-subtract-two-4-digit-numbers-one-exchange",
+        "week": "W03",
+        "problem": "You Do 6",
+        "helper": ""
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-g3-priority-w03-2",
+       "n": 2,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "3.NBT.A.2"
+       ],
+       "prompt": "Subtract 634 − 275.",
+       "form_prompt": "Subtract 634 − 275.",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "359",
+       "accept": [
+        "359"
+       ],
+       "paper_answer": "359",
+       "answer_full": "359",
+       "points": 1,
+       "help": "Subtract 634 − 275.",
+       "read_aloud": "Subtract 634 − 275.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-g3-priority/w03.html",
+        "cell": "youdo-1"
+       },
+       "source_lesson": {
+        "id": "G3_Subtract_two_4_digit_numbers_more_than_one_exchange",
+        "title": "Subtract two 3-digit numbers - more than one exchange",
+        "url": "/lessons/g3-subtract-two-4-digit-numbers-more-than-one-exchange/",
+        "slug": "g3-subtract-two-4-digit-numbers-more-than-one-exchange",
+        "week": "W03",
+        "problem": "Exit ticket 1",
+        "helper": "colm"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "same question as another assessment",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-g3-priority-w03-3",
+       "n": 3,
        "section": "week",
        "review_of": null,
        "ccss": [
@@ -526,7 +690,7 @@
        "image": null,
        "picture_ref": {
         "html": "quiz-g3-priority/w03.html",
-        "cell": "youdo-0"
+        "cell": "youdo-2"
        },
        "source_lesson": {
         "id": "G3_Solve_addition_and_subtraction_word_problems_within_1000_using_bar_models",
@@ -550,8 +714,8 @@
        }
       },
       {
-       "id": "quiz-g3-priority-w03-2",
-       "n": 2,
+       "id": "quiz-g3-priority-w03-4",
+       "n": 4,
        "section": "review",
        "review_of": {
         "week": 2,
@@ -599,8 +763,8 @@
        }
       },
       {
-       "id": "quiz-g3-priority-w03-3",
-       "n": 3,
+       "id": "quiz-g3-priority-w03-5",
+       "n": 5,
        "section": "review",
        "review_of": {
         "week": 1,
@@ -649,7 +813,7 @@
        }
       }
      ],
-     "topic": "Add and subtract word problems to 1,000"
+     "topic": "Subtract 3-digit numbers; word problems to 1,000"
     },
     "w04": {
      "name": "Week 4 quiz",
@@ -938,7 +1102,7 @@
      "html": "quiz-g3-priority/w05.html",
      "key_html": "quiz-g3-priority/w05-key.html",
      "pages": 2,
-     "minutes": 6,
+     "minutes": 8,
      "merged_weeks": [],
      "sampled_out": [],
      "left_out": [],
@@ -952,6 +1116,11 @@
        "slug": "g1-make-equal-groups-sharing",
        "id": "G1_Make_equal_groups_sharing",
        "title": "Make equal groups – sharing"
+      },
+      {
+       "slug": "g2-link-multiplication-and-division",
+       "id": "G2_Link_multiplication_and_division",
+       "title": "Link multiplication and division"
       }
      ],
      "gate": {
@@ -961,14 +1130,8 @@
        {
         "level": "WARN",
         "where": "quiz-g3-priority W05",
-        "rule": "balance",
-        "msg": "2 on this week, 2 review (decision 3: 1 per new lesson + 2 review)"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-g3-priority W05",
         "rule": "count",
-        "msg": "4 questions (aim 7)"
+        "msg": "5 questions (aim 7)"
        },
        {
         "level": "WARN",
@@ -987,10 +1150,16 @@
         "where": "quiz-g3-priority W05 4",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-g3-priority W05 5",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
        }
       ],
       "layout_fail": 0,
-      "layout_warn": 3
+      "layout_warn": 2
      },
      "items": [
       {
@@ -1093,6 +1262,53 @@
       {
        "id": "quiz-g3-priority-w05-3",
        "n": 3,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "3.OA.B.6",
+        "3.OA.C.7"
+       ],
+       "prompt": "Use 8 ÷ 2 = 4.",
+       "form_prompt": "Use 8 ÷ 2 = 4. 80 ÷ 2 = (a) ___ 80 ÷ 4 = (b) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "40; 20",
+       "accept": [
+        "40; 20",
+        "40, 20"
+       ],
+       "paper_answer": "20",
+       "answer_full": "40; 20",
+       "points": 1,
+       "help": "Use 8 ÷ 2 = 4. What is 80 divided by 2? What is 80 divided by 4?",
+       "read_aloud": "Use 8 ÷ 2 = 4. What is 80 divided by 2? What is 80 divided by 4?",
+       "model_boxes": false,
+       "answer_line": "80 ÷ 2 = ___ 80 ÷ 4 = ___",
+       "scoring": "auto",
+       "picture": false,
+       "image": null,
+       "picture_ref": null,
+       "source_lesson": {
+        "id": "G2_Link_multiplication_and_division",
+        "title": "Link multiplication and division",
+        "url": "/lessons/g2-link-multiplication-and-division/",
+        "slug": "g2-link-multiplication-and-division",
+        "week": "W05",
+        "problem": "Exit ticket 1",
+        "helper": ""
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-g3-priority-w05-4",
+       "n": 4,
        "section": "review",
        "review_of": {
         "week": 4,
@@ -1123,7 +1339,7 @@
        "image": null,
        "picture_ref": {
         "html": "quiz-g3-priority/w05.html",
-        "cell": "youdo-2"
+        "cell": "youdo-3"
        },
        "source_lesson": {
         "id": "G2_Multiplication_equal_groups",
@@ -1143,8 +1359,8 @@
        }
       },
       {
-       "id": "quiz-g3-priority-w05-4",
-       "n": 4,
+       "id": "quiz-g3-priority-w05-5",
+       "n": 5,
        "section": "review",
        "review_of": {
         "week": 1,
@@ -1193,7 +1409,7 @@
        }
       }
      ],
-     "topic": "Divide by grouping and sharing"
+     "topic": "Group and share; link multiply and divide"
     },
     "w06": {
      "name": "Week 2 quiz",
@@ -4304,10 +4520,232 @@
      ],
      "topic": "Multiply rules; two-step word problems"
     },
-    "w17": {
+    "w16": {
      "name": "Week 1 quiz",
-     "week": 17,
+     "week": 16,
      "unit_week": 1,
+     "block": "Number & Operations: Fractions",
+     "subtitle": "Fractions",
+     "paper": "quiz-g3-priority/w16.pdf",
+     "key": "quiz-g3-priority/w16-key.pdf",
+     "html": "quiz-g3-priority/w16.html",
+     "key_html": "quiz-g3-priority/w16-key.html",
+     "pages": 1,
+     "minutes": 4,
+     "merged_weeks": [],
+     "sampled_out": [],
+     "left_out": [],
+     "lessons": [
+      {
+       "slug": "g2-understand-the-denominators-of-unit-fractions",
+       "id": "G2_Understand_the_denominators_of_unit_fractions",
+       "title": "Understand the denominators of unit fractions"
+      }
+     ],
+     "gate": {
+      "fail": 0,
+      "warn": 6,
+      "findings": [
+       {
+        "level": "WARN",
+        "where": "quiz-g3-priority W16",
+        "rule": "count",
+        "msg": "only 3 questions"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-g3-priority W16",
+        "rule": "balance",
+        "msg": "1 on this week, 2 review (decision 3: 1 per new lesson + 2 review)"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-g3-priority W16",
+        "rule": "count",
+        "msg": "3 questions (aim 7)"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-g3-priority W16 1",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-g3-priority W16 2",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-g3-priority W16 3",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       }
+      ],
+      "layout_fail": 0,
+      "layout_warn": 1
+     },
+     "items": [
+      {
+       "id": "quiz-g3-priority-w16-1",
+       "n": 1,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "3.NF.A.1"
+       ],
+       "prompt": "Draw a circle. Split it into 4 equal parts (fourths).",
+       "form_prompt": "Draw a circle. Split it into 4 equal parts (fourths). (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "A circle cut by 2 lines through the middle",
+       "answer_full": "A circle cut by 2 lines through the middle (like a plus sign) into 4 equal parts.",
+       "points": 1,
+       "help": "Draw a circle. Split it into 4 equal parts (fourths).",
+       "read_aloud": "Draw a circle. Split it into 4 equal parts (fourths).",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-g3-priority/w16.html",
+        "cell": "youdo-0"
+       },
+       "source_lesson": {
+        "id": "G2_Understand_the_denominators_of_unit_fractions",
+        "title": "Understand the denominators of unit fractions",
+        "url": "/lessons/g2-understand-the-denominators-of-unit-fractions/",
+        "slug": "g2-understand-the-denominators-of-unit-fractions",
+        "week": "W16",
+        "problem": "Exit ticket 1",
+        "helper": "blank_draw"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-g3-priority-w16-2",
+       "n": 2,
+       "section": "review",
+       "review_of": {
+        "week": 14,
+        "gap": 2,
+        "lesson": "G3_Patterns_on_the_multiplication_table"
+       },
+       "ccss": [
+        "3.OA.D.9",
+        "3.OA.C.7"
+       ],
+       "prompt": "Circle even or odd.",
+       "form_prompt": "Is the product of 7 × 9 even or odd?",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "even",
+        "odd"
+       ],
+       "answer": "odd",
+       "accept": [
+        "odd"
+       ],
+       "paper_answer": "odd, odd: so the product is odd",
+       "answer_full": "odd, odd: so the product is odd (63)",
+       "points": 1,
+       "help": "Circle even or odd. Is it even or odd?",
+       "read_aloud": "Circle even or odd. Is it even or odd?",
+       "model_boxes": false,
+       "answer_line": "7 × 9 7 is ___ . 9 is ___ . So the product is even odd",
+       "scoring": "auto",
+       "picture": false,
+       "image": null,
+       "picture_ref": null,
+       "source_lesson": {
+        "id": "G3_Patterns_on_the_multiplication_table",
+        "title": "Patterns on the multiplication table",
+        "url": "/lessons/g3-patterns-on-the-multiplication-table/",
+        "slug": "g3-patterns-on-the-multiplication-table",
+        "week": "W14",
+        "problem": "You Do 6",
+        "helper": ""
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-g3-priority-w16-3",
+       "n": 3,
+       "section": "review",
+       "review_of": {
+        "week": 12,
+        "gap": 4,
+        "lesson": "G3_Correspondence_problems"
+       },
+       "ccss": [
+        "3.OA.A.3",
+        "3.OA.D.8"
+       ],
+       "prompt": "6 sandwiches. 2 drinks. How many meals?",
+       "form_prompt": "6 sandwiches. 2 drinks. How many meals? (a) ___ × (b) ___ = (c) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "6; 2; 12",
+       "accept": [
+        "6; 2; 12",
+        "6, 2, 12"
+       ],
+       "paper_answer": "6 × 2 = 12",
+       "answer_full": "6 × 2 = 12",
+       "points": 1,
+       "help": "6 sandwiches. 2 drinks. How many meals? What numbers are missing in the number sentence?",
+       "read_aloud": "6 sandwiches. 2 drinks. How many meals? What numbers are missing in the number sentence?",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": false,
+       "image": null,
+       "picture_ref": null,
+       "source_lesson": {
+        "id": "G3_Correspondence_problems",
+        "title": "Correspondence problems",
+        "url": "/lessons/g3-correspondence-problems/",
+        "slug": "g3-correspondence-problems",
+        "week": "W12",
+        "problem": "You Do 4",
+        "helper": ""
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      }
+     ],
+     "topic": "Unit fractions and denominators"
+    },
+    "w17": {
+     "name": "Week 2 quiz",
+     "week": 17,
+     "unit_week": 2,
      "block": "Number & Operations: Fractions",
      "subtitle": "Fractions",
      "paper": "quiz-g3-priority/w17.pdf",
@@ -4321,33 +4759,33 @@
      "left_out": [],
      "lessons": [
       {
-       "slug": "g2-understand-the-denominators-of-unit-fractions",
-       "id": "G2_Understand_the_denominators_of_unit_fractions",
-       "title": "Understand the denominators of unit fractions"
-      },
-      {
        "slug": "g3-understand-the-numerators-of-non-unit-fractions",
        "id": "G3_Understand_the_numerators_of_non_unit_fractions",
        "title": "Understand the numerators of non-unit fractions"
       },
       {
+       "slug": "g3-understand-the-whole",
+       "id": "G3_Understand_the_whole",
+       "title": "Understand the whole"
+      },
+      {
+       "slug": "g2-compare-and-order-unit-fractions",
+       "id": "G2_Compare_and_order_unit_fractions",
+       "title": "Compare and order unit fractions"
+      },
+      {
        "slug": "g3-compare-and-order-non-unit-fractions",
        "id": "G3_Compare_and_order_non_unit_fractions",
        "title": "Compare and order non-unit fractions"
-      },
-      {
-       "slug": "g3-understand-improper-fractions",
-       "id": "G3_Understand_improper_fractions",
-       "title": "Understand improper fractions"
       }
      ],
      "gate": {
       "fail": 0,
-      "warn": 5,
+      "warn": 4,
       "findings": [
        {
         "level": "WARN",
-        "where": "quiz-g3-priority W17 3",
+        "where": "quiz-g3-priority W17 2",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
        },
@@ -4356,12 +4794,6 @@
         "where": "quiz-g3-priority W17 4",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-g3-priority W17 4",
-        "rule": "repeat",
-        "msg": "the same as another assessment question (the lesson has no other)"
        },
        {
         "level": "WARN",
@@ -4383,56 +4815,6 @@
       {
        "id": "quiz-g3-priority-w17-1",
        "n": 1,
-       "section": "week",
-       "review_of": null,
-       "ccss": [
-        "3.NF.A.1"
-       ],
-       "prompt": "Write the denominator.",
-       "form_prompt": "Write the denominator. denominator: ___",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "4",
-       "accept": [
-        "4"
-       ],
-       "paper_answer": "Denominator 4",
-       "answer_full": "Denominator 4",
-       "points": 1,
-       "help": "Write the denominator.",
-       "read_aloud": "Write the denominator.",
-       "model_boxes": false,
-       "answer_line": "denominator: ___",
-       "scoring": "auto",
-       "picture": true,
-       "image": null,
-       "picture_ref": {
-        "html": "quiz-g3-priority/w17.html",
-        "cell": "youdo-0"
-       },
-       "source_lesson": {
-        "id": "G2_Understand_the_denominators_of_unit_fractions",
-        "title": "Understand the denominators of unit fractions",
-        "url": "/lessons/g2-understand-the-denominators-of-unit-fractions/",
-        "slug": "g2-understand-the-denominators-of-unit-fractions",
-        "week": "W17",
-        "problem": "You Do 2",
-        "helper": "BIG"
-       },
-       "how": "numbers changed",
-       "reuse": "a lesson problem no other assessment uses",
-       "numbers_changed": {
-        "5": "4"
-       },
-       "next": {
-        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
-        "most_miss": "Teach the lesson again to the whole class."
-       }
-      },
-      {
-       "id": "quiz-g3-priority-w17-2",
-       "n": 2,
        "section": "week",
        "review_of": null,
        "ccss": [
@@ -4460,7 +4842,7 @@
        "image": null,
        "picture_ref": {
         "html": "quiz-g3-priority/w17.html",
-        "cell": "youdo-1"
+        "cell": "youdo-0"
        },
        "source_lesson": {
         "id": "G3_Understand_the_numerators_of_non_unit_fractions",
@@ -4483,8 +4865,108 @@
        }
       },
       {
+       "id": "quiz-g3-priority-w17-2",
+       "n": 2,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "3.NF.A.1"
+       ],
+       "prompt": "Complete the part-whole model.",
+       "form_prompt": "Complete the part-whole model. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "5/10",
+       "answer_full": "5/10",
+       "points": 1,
+       "help": "Complete the part-whole model.",
+       "read_aloud": "Complete the part-whole model.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-g3-priority/w17.html",
+        "cell": "youdo-1"
+       },
+       "source_lesson": {
+        "id": "G3_Understand_the_whole",
+        "title": "Understand the whole",
+        "url": "/lessons/g3-understand-the-whole/",
+        "slug": "g3-understand-the-whole",
+        "week": "W17",
+        "problem": "You Do 6",
+        "helper": "pw"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
        "id": "quiz-g3-priority-w17-3",
        "n": 3,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "3.NF.A.1",
+        "3.NF.A.3.D"
+       ],
+       "prompt": "Use the bars. Write < or >.",
+       "form_prompt": "Use the bars. Write < or >.",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "<",
+       "accept": [
+        "<"
+       ],
+       "paper_answer": "1/8 < 1/3",
+       "answer_full": "1/8 < 1/3",
+       "points": 1,
+       "help": "Use the bars. Write < or >.",
+       "read_aloud": "Use the bars. Write < or >.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-g3-priority/w17.html",
+        "cell": "youdo-2"
+       },
+       "source_lesson": {
+        "id": "G2_Compare_and_order_unit_fractions",
+        "title": "Compare and order unit fractions",
+        "url": "/lessons/g2-compare-and-order-unit-fractions/",
+        "slug": "g2-compare-and-order-unit-fractions",
+        "week": "W17",
+        "problem": "You Do 2",
+        "helper": "pair"
+       },
+       "how": "numbers changed",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {
+        "4": "3",
+        "9": "8"
+       },
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-g3-priority-w17-4",
+       "n": 4,
        "section": "week",
        "review_of": null,
        "ccss": [
@@ -4513,7 +4995,7 @@
        "image": null,
        "picture_ref": {
         "html": "quiz-g3-priority/w17.html",
-        "cell": "youdo-2"
+        "cell": "youdo-3"
        },
        "source_lesson": {
         "id": "G3_Compare_and_order_non_unit_fractions",
@@ -4526,55 +5008,6 @@
        },
        "how": "as in the lesson, no number to change",
        "reuse": "a lesson problem no other assessment uses",
-       "numbers_changed": {},
-       "next": {
-        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
-        "most_miss": "Teach the lesson again to the whole class."
-       }
-      },
-      {
-       "id": "quiz-g3-priority-w17-4",
-       "n": 4,
-       "section": "week",
-       "review_of": null,
-       "ccss": [
-        "3.NF.A.1",
-        "3.NF.A.3.C"
-       ],
-       "prompt": "There are 4 quarters in 1 whole. Find the quarters in 3 wholes.",
-       "form_prompt": "There are 4 quarters in 1 whole. Find the quarters in 3 wholes. ___ quarters",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "12",
-       "accept": [
-        "12"
-       ],
-       "paper_answer": "12 quarters: 12/4",
-       "answer_full": "12 quarters: 12/4",
-       "points": 1,
-       "help": "There are 4 quarters in 1 whole. Find the quarters in 3 wholes. How many quarters?",
-       "read_aloud": "There are 4 quarters in 1 whole. Find the quarters in 3 wholes. How many quarters?",
-       "model_boxes": false,
-       "answer_line": "___ quarters",
-       "scoring": "auto",
-       "picture": true,
-       "image": null,
-       "picture_ref": {
-        "html": "quiz-g3-priority/w17.html",
-        "cell": "youdo-3"
-       },
-       "source_lesson": {
-        "id": "G3_Understand_improper_fractions",
-        "title": "Understand improper fractions",
-        "url": "/lessons/g3-understand-improper-fractions/",
-        "slug": "g3-understand-improper-fractions",
-        "week": "W17",
-        "problem": "Exit ticket 1",
-        "helper": "B"
-       },
-       "how": "as in the lesson, no number to change",
-       "reuse": "same question as another assessment",
        "numbers_changed": {},
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
@@ -4640,7 +5073,7 @@
         "lesson": "G3_Calculate_with_money"
        },
        "ccss": [
-        "3.OA.D.8"
+        "3.NBT.A.2"
        ],
        "prompt": "Add. QR 3 and 75 dh + QR 2 and 50 dh",
        "form_prompt": "Add. QR 3 and 75 dh + QR 2 and 50 dh QR (a) ___ and (b) ___ dh Type the answers in order, with a ; between them.",
@@ -4681,12 +5114,12 @@
        }
       }
      ],
-     "topic": "Parts of a fraction; compare; improper fractions"
+     "topic": "Parts of a fraction; compare fractions"
     },
     "w18": {
-     "name": "Week 2 quiz",
+     "name": "Week 3 quiz",
      "week": 18,
-     "unit_week": 2,
+     "unit_week": 3,
      "block": "Number & Operations: Fractions",
      "subtitle": "Fractions",
      "paper": "quiz-g3-priority/w18.pdf",
@@ -4694,11 +5127,16 @@
      "html": "quiz-g3-priority/w18.html",
      "key_html": "quiz-g3-priority/w18-key.html",
      "pages": 2,
-     "minutes": 8,
+     "minutes": 9,
      "merged_weeks": [],
      "sampled_out": [],
      "left_out": [],
      "lessons": [
+      {
+       "slug": "g3-understand-improper-fractions",
+       "id": "G3_Understand_improper_fractions",
+       "title": "Understand improper fractions"
+      },
       {
        "slug": "g2-equivalent-fractions-as-bar-models",
        "id": "G2_Equivalent_fractions_as_bar_models",
@@ -4717,14 +5155,8 @@
      ],
      "gate": {
       "fail": 0,
-      "warn": 7,
+      "warn": 8,
       "findings": [
-       {
-        "level": "WARN",
-        "where": "quiz-g3-priority W18",
-        "rule": "count",
-        "msg": "5 questions (aim 7)"
-       },
        {
         "level": "WARN",
         "where": "quiz-g3-priority W18 1",
@@ -4733,21 +5165,27 @@
        },
        {
         "level": "WARN",
-        "where": "quiz-g3-priority W18 2",
-        "rule": "numbers",
-        "msg": "no number to change: as the lesson has it"
+        "where": "quiz-g3-priority W18 1",
+        "rule": "repeat",
+        "msg": "the same as another assessment question (the lesson has no other)"
        },
        {
         "level": "WARN",
         "where": "quiz-g3-priority W18 2",
-        "rule": "repeat",
-        "msg": "the same as another assessment question (the lesson has no other)"
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
        },
        {
         "level": "WARN",
         "where": "quiz-g3-priority W18 3",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-g3-priority W18 3",
+        "rule": "repeat",
+        "msg": "the same as another assessment question (the lesson has no other)"
        },
        {
         "level": "WARN",
@@ -4760,15 +5198,70 @@
         "where": "quiz-g3-priority W18 5",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-g3-priority W18 6",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
        }
       ],
       "layout_fail": 0,
-      "layout_warn": 2
+      "layout_warn": 3
      },
      "items": [
       {
        "id": "quiz-g3-priority-w18-1",
        "n": 1,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "3.NF.A.1",
+        "3.NF.A.3.C"
+       ],
+       "prompt": "There are 4 quarters in 1 whole. Find the quarters in 3 wholes.",
+       "form_prompt": "There are 4 quarters in 1 whole. Find the quarters in 3 wholes. ___ quarters",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "12",
+       "accept": [
+        "12"
+       ],
+       "paper_answer": "12 quarters: 12/4",
+       "answer_full": "12 quarters: 12/4",
+       "points": 1,
+       "help": "There are 4 quarters in 1 whole. Find the quarters in 3 wholes. How many quarters?",
+       "read_aloud": "There are 4 quarters in 1 whole. Find the quarters in 3 wholes. How many quarters?",
+       "model_boxes": false,
+       "answer_line": "___ quarters",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-g3-priority/w18.html",
+        "cell": "youdo-0"
+       },
+       "source_lesson": {
+        "id": "G3_Understand_improper_fractions",
+        "title": "Understand improper fractions",
+        "url": "/lessons/g3-understand-improper-fractions/",
+        "slug": "g3-understand-improper-fractions",
+        "week": "W18",
+        "problem": "Exit ticket 1",
+        "helper": "B"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "same question as another assessment",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-g3-priority-w18-2",
+       "n": 2,
        "section": "week",
        "review_of": null,
        "ccss": [
@@ -4795,7 +5288,7 @@
        "image": null,
        "picture_ref": {
         "html": "quiz-g3-priority/w18.html",
-        "cell": "youdo-0"
+        "cell": "youdo-1"
        },
        "source_lesson": {
         "id": "G2_Equivalent_fractions_as_bar_models",
@@ -4815,8 +5308,8 @@
        }
       },
       {
-       "id": "quiz-g3-priority-w18-2",
-       "n": 2,
+       "id": "quiz-g3-priority-w18-3",
+       "n": 3,
        "section": "week",
        "review_of": null,
        "ccss": [
@@ -4844,7 +5337,7 @@
        "image": null,
        "picture_ref": {
         "html": "quiz-g3-priority/w18.html",
-        "cell": "youdo-1"
+        "cell": "youdo-2"
        },
        "source_lesson": {
         "id": "G3_Equivalent_fractions_on_a_number_line",
@@ -4864,8 +5357,8 @@
        }
       },
       {
-       "id": "quiz-g3-priority-w18-3",
-       "n": 3,
+       "id": "quiz-g3-priority-w18-4",
+       "n": 4,
        "section": "week",
        "review_of": null,
        "ccss": [
@@ -4895,7 +5388,7 @@
        "image": null,
        "picture_ref": {
         "html": "quiz-g3-priority/w18.html",
-        "cell": "youdo-2"
+        "cell": "youdo-3"
        },
        "source_lesson": {
         "id": "G3_Equivalent_fraction_families",
@@ -4915,8 +5408,8 @@
        }
       },
       {
-       "id": "quiz-g3-priority-w18-4",
-       "n": 4,
+       "id": "quiz-g3-priority-w18-5",
+       "n": 5,
        "section": "review",
        "review_of": {
         "week": 15,
@@ -4964,8 +5457,8 @@
        }
       },
       {
-       "id": "quiz-g3-priority-w18-5",
-       "n": 5,
+       "id": "quiz-g3-priority-w18-6",
+       "n": 6,
        "section": "review",
        "review_of": {
         "week": 14,
@@ -4996,7 +5489,7 @@
        "image": null,
        "picture_ref": {
         "html": "quiz-g3-priority/w18.html",
-        "cell": "youdo-4"
+        "cell": "youdo-5"
        },
        "source_lesson": {
         "id": "G3_Find_the_rule_in_an_input_output_table",
@@ -5016,7 +5509,7 @@
        }
       }
      ],
-     "topic": "Equivalent fractions"
+     "topic": "Improper and equivalent fractions"
     },
     "w20": {
      "name": "Week 1 quiz",

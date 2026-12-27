@@ -13,6 +13,8 @@
 @font-face{font-family:Lexend;src:url(lessons/player/fonts/lexend-700.woff) format('woff');font-weight:700;font-display:swap}
 @font-face{font-family:Andika;src:url(lessons/player/fonts/andika-400.woff) format('woff');font-weight:400;font-display:swap}
 @font-face{font-family:Andika;src:url(lessons/player/fonts/andika-700.woff) format('woff');font-weight:700;font-display:swap}
+/* the open panel has its own Help and Feedback at the top; these two sat over its Next button */
+html.nf-over :is(#awHelpBtn,#sfbBtn){display:none!important}
 </style>
 <!-- Number Fluency home page (Tim 19 Dec, mockup ux-audit 43 option A "Three big doors"). The drills, print and marking
      are the lesson player's own Number Fluency panel (lessons/player/numfluency.js, home mode: html data-nf="home"),
@@ -271,7 +273,7 @@ dialog .dcl button{height:48px;padding:0 22px;border:0;border-radius:10px;backgr
     var opts = LV.map(function (x) { return '<option value="' + x[0] + '"' + (x[0] === S.l ? ' selected' : '') + '>Level ' + x[0] + ' of ' + nL + '</option>'; }).join('');
     var run = -1, prev = null;
     var steps = LV.map(function (x, i) { if (x[1] !== prev) { run++; prev = x[1]; } return '<button data-l="' + x[0] + '" class="' + (x[0] === S.l ? 'on' : '') + '" style="height:' + (22 + Math.round(i * 82 / Math.max(1, nL - 1))) + 'px;background:' + RUNS[run % RUNS.length] + '" title="Level ' + x[0] + ': ' + esc(x[1]) + '">' + x[0] + '</button>'; }).join('');
-    var drills = [['paper', 'One at a time'], ['four', 'Four boxes'], ['chain', 'Chain'], ['say', 'Say it']];
+    var drills = [['paper', 'One at a time'], ['four', 'Four boxes'], ['chain', 'Chain'], ['say', 'Say it']].filter(function (d) { return d[0] !== 'chain' || st.chain; });
     document.getElementById('app').innerHTML =
       '<section class="poster"><div class="pg"><div class="prow"><span class="kick">Number fluency · daily · 2 minutes · PK4 to Grade 5</span><span class="sp"></span></div>' +
       '<div class="ptitle"><span class="bolt">' + SV(ZAP) + '</span><h1>Number<em>fluency.<small>Fast facts every day, with the whole class.</small></em></h1></div></div>' +
@@ -314,6 +316,7 @@ dialog .dcl button{height:48px;padding:0 22px;border:0;border-radius:10px;backgr
       '</div></section>';
     fitBoard();
   }
+  document.addEventListener('awsaj-nf-ready', function () { if (!NF.isOpen()) draw(); });   // the sheet files are in: now it is known if Chain fits this level
   function panel(tab, d) { return NF.open(tab).then(function () { if (d) NF.act(d); }); }
   document.addEventListener('click', function (e) {
     var b = e.target.closest('button'); if (!b || !document.getElementById('app').contains(b)) return;

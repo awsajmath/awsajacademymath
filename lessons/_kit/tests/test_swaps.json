@@ -11332,6 +11332,142 @@
 "skill": 1,
 "step": "pk-sort-objects-to-a-type"
 }
+},
+"u27-g3-split": {
+"student": "<div data-q=\"youdo-2\" class=\"cell full youdo\"><div class=\"qh\"><span class=\"ccss qc\">3.NF.A.2 · 3.NF.A.3.A</span><span class=\"num\">3</span><span class=\"prompt\">Split each quarter into 2 equal parts. Complete.</span></div><div class=\"vis\"><svg data-wp=\"3\" data-write=\"1\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 540 228\" width=\"540\" height=\"228\" style=\"max-height:none !important;max-width:none !important;width:526.185px;height:222.167px;margin-left:auto !important;margin-right:auto !important;min-height:30.0mm\"><g transform=\"translate(0,0) scale(1) translate(-0,-0)\"><line x1=\"16\" y1=\"20\" x2=\"524.0\" y2=\"20\" stroke=\"#222\" stroke-width=\"3\"/><line x1=\"30.0\" y1=\"4\" x2=\"30.0\" y2=\"36\" stroke=\"#222\" stroke-width=\"3\"/><text x=\"30.0\" y=\"76.0\" font-family=\"Andika, sans-serif\" font-size=\"30\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">4</text><line x1=\"150.0\" y1=\"9\" x2=\"150.0\" y2=\"31\" stroke=\"#222\" stroke-width=\"2\"/><line x1=\"270.0\" y1=\"9\" x2=\"270.0\" y2=\"31\" stroke=\"#222\" stroke-width=\"2\"/><line x1=\"390.0\" y1=\"9\" x2=\"390.0\" y2=\"31\" stroke=\"#222\" stroke-width=\"2\"/><line x1=\"510.0\" y1=\"4\" x2=\"510.0\" y2=\"36\" stroke=\"#222\" stroke-width=\"3\"/><text x=\"510.0\" y=\"76.0\" font-family=\"Andika, sans-serif\" font-size=\"30\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">5</text></g><g transform=\"translate(153.5,124) scale(1) translate(-0,-0)\"><text x=\"21.16\" y=\"67.0\" font-family=\"Andika, sans-serif\" font-size=\"45\" font-weight=\"700\" text-anchor=\"middle\">4</text><line x1=\"49.019999999999996\" y1=\"50.800000000000004\" x2=\"80.61999999999999\" y2=\"50.800000000000004\" stroke=\"#222\" stroke-width=\"2.5\"/><text x=\"64.82\" y=\"41.800000000000004\" font-family=\"Andika, sans-serif\" font-size=\"36\" font-weight=\"700\" text-anchor=\"middle\">3</text><text x=\"64.82\" y=\"86.08000000000001\" font-family=\"Andika, sans-serif\" font-size=\"36\" font-weight=\"700\" text-anchor=\"middle\">4</text><text x=\"114.22\" y=\"63.4\" font-family=\"Andika, sans-serif\" font-size=\"36\" font-weight=\"700\" text-anchor=\"middle\">=</text><text x=\"152.28\" y=\"67.0\" font-family=\"Andika, sans-serif\" font-size=\"45\" font-weight=\"700\" text-anchor=\"middle\">4</text><line x1=\"171.44\" y1=\"50.800000000000004\" x2=\"224.64\" y2=\"50.800000000000004\" stroke=\"#222\" stroke-width=\"2.5\"/><rect x=\"175.54\" y=\"8.0\" width=\"45.0\" height=\"37.800000000000004\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\" rx=\"3\"/><text x=\"198.04\" y=\"86.08000000000001\" font-family=\"Andika, sans-serif\" font-size=\"36\" font-weight=\"700\" text-anchor=\"middle\">8</text></g></svg></div></div>",
+"key": "<div data-q=\"youdo-2\" class=\"cell full youdo kr\"><div class=\"qh\"><span class=\"ccss qc\">3.NF.A.2 · 3.NF.A.3.A</span><span class=\"num\">3</span><span class=\"prompt\">Split each quarter into 2 equal parts. Complete.</span></div><div class=\"vis\"><svg data-wp=\"3\" data-write=\"1\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 540 228\" width=\"540\" height=\"228\" style=\"max-height:none !important;max-width:none !important;width:474.821px;height:200.480px;margin-left:auto !important;margin-right:auto !important;min-height:30.0mm\"><g transform=\"translate(0,0) scale(1) translate(-0,-0)\"><line x1=\"16\" y1=\"20\" x2=\"524.0\" y2=\"20\" stroke=\"#222\" stroke-width=\"3\"/><line x1=\"30.0\" y1=\"4\" x2=\"30.0\" y2=\"36\" stroke=\"#222\" stroke-width=\"3\"/><text x=\"30.0\" y=\"76.0\" font-family=\"Andika, sans-serif\" font-size=\"30\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">4</text><line x1=\"150.0\" y1=\"9\" x2=\"150.0\" y2=\"31\" stroke=\"#222\" stroke-width=\"2\"/><line x1=\"270.0\" y1=\"9\" x2=\"270.0\" y2=\"31\" stroke=\"#222\" stroke-width=\"2\"/><line x1=\"390.0\" y1=\"9\" x2=\"390.0\" y2=\"31\" stroke=\"#222\" stroke-width=\"2\"/><line x1=\"510.0\" y1=\"4\" x2=\"510.0\" y2=\"36\" stroke=\"#222\" stroke-width=\"3\"/><text x=\"510.0\" y=\"76.0\" font-family=\"Andika, sans-serif\" font-size=\"30\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">5</text></g><g transform=\"translate(153.5,124) scale(1) translate(-0,-0)\"><text x=\"21.16\" y=\"67.0\" font-family=\"Andika, sans-serif\" font-size=\"45\" font-weight=\"700\" text-anchor=\"middle\">4</text><line x1=\"49.019999999999996\" y1=\"50.800000000000004\" x2=\"80.61999999999999\" y2=\"50.800000000000004\" stroke=\"#222\" stroke-width=\"2.5\"/><text x=\"64.82\" y=\"41.800000000000004\" font-family=\"Andika, sans-serif\" font-size=\"36\" font-weight=\"700\" text-anchor=\"middle\">3</text><text x=\"64.82\" y=\"86.08000000000001\" font-family=\"Andika, sans-serif\" font-size=\"36\" font-weight=\"700\" text-anchor=\"middle\">4</text><text x=\"114.22\" y=\"63.4\" font-family=\"Andika, sans-serif\" font-size=\"36\" font-weight=\"700\" text-anchor=\"middle\">=</text><text x=\"152.28\" y=\"67.0\" font-family=\"Andika, sans-serif\" font-size=\"45\" font-weight=\"700\" text-anchor=\"middle\">4</text><line x1=\"171.44\" y1=\"50.800000000000004\" x2=\"224.64\" y2=\"50.800000000000004\" stroke=\"#222\" stroke-width=\"2.5\"/><rect x=\"175.54\" y=\"8.0\" width=\"45.0\" height=\"37.800000000000004\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\" rx=\"3\"/><text x=\"198.04\" y=\"86.08000000000001\" font-family=\"Andika, sans-serif\" font-size=\"36\" font-weight=\"700\" text-anchor=\"middle\">8</text></g></svg></div><div class=\"knote krow\">Answer: Each quarter splits into 2 eighths. <span class=\"mixw\">4</span>&nbsp;3/4 = <span class=\"mixw\">4</span>&nbsp;6/8</div></div>",
+"item": {
+"id": "G3_NF_1-priority-post-3",
+"n": 3,
+"ccss": [
+"3.NF.A.2",
+"3.NF.A.3.A"
+],
+"review": false,
+"ccss_label": "3.NF.A.2 · 3.NF.A.3.A",
+"prompt": "Split each quarter into 2 equal parts. Complete.",
+"form_prompt": "Split each quarter into 2 equal parts. Complete. 4 3/4 = 4 ___/8",
+"form": "as on paper",
+"kind": "number",
+"choices": [],
+"answer": "6",
+"accept": [
+"6",
+"6/8",
+"4 6/8"
+],
+"paper_answer": "Each quarter splits into 2 eighths",
+"answer_full": "Each quarter splits into 2 eighths. 4 3/4 = 4 6/8",
+"points": 1,
+"help": "Say: \"Split each quarter into 2 equal parts. Complete.\" Point to the picture. Do not read out numbers that are only in the picture.",
+"read_aloud": "Say: \"Split each quarter into 2 equal parts. Complete.\" Point to the picture. Do not read out numbers that are only in the picture.",
+"model_boxes": false,
+"answer_line": null,
+"scoring": "auto",
+"picture": true,
+"image": null,
+"source_lesson": {
+"id": "G3_Equivalent_fractions_on_a_number_line",
+"title": "Equivalent fractions on a number line",
+"url": "/lessons/g3-equivalent-fractions-on-a-number-line/",
+"week": "W18",
+"problem": "You Do 8",
+"helper": "P"
+},
+"how": "as in the lesson, no number to change",
+"numbers_changed": {}
+}
+},
+"u27-g5-mixed": {
+"student": "<div data-q=\"youdo-3\" class=\"cell full youdo\"><div class=\"qh\"><span class=\"ccss qc\">5.NF.A.1</span><span class=\"num\">4</span><span class=\"prompt\">Find the missing mixed number.</span></div><div class=\"vis\"><svg data-wp=\"4\" data-write=\"1\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 447 124\" width=\"447\" height=\"124\" style=\"max-height:none !important;max-width:none !important;width:671.874px;height:186.381px;min-height:0 !important;margin-left:auto !important;margin-right:auto !important;min-height:22.2mm\"><text x=\"23.64\" y=\"81.0\" font-family=\"Andika, sans-serif\" font-size=\"55\" font-weight=\"700\" text-anchor=\"middle\">1</text><line x1=\"56.58\" y1=\"61.2\" x2=\"92.98\" y2=\"61.2\" stroke=\"#222\" stroke-width=\"2.5\"/><text x=\"74.78\" y=\"50.2\" font-family=\"Andika, sans-serif\" font-size=\"44\" font-weight=\"700\" text-anchor=\"middle\">2</text><text x=\"74.78\" y=\"104.32\" font-family=\"Andika, sans-serif\" font-size=\"44\" font-weight=\"700\" text-anchor=\"middle\">5</text><text x=\"131.38\" y=\"76.6\" font-family=\"Andika, sans-serif\" font-size=\"44\" font-weight=\"700\" text-anchor=\"middle\">+</text><rect x=\"160.48000000000002\" y=\"23.800000000000004\" width=\"57.599999999999994\" height=\"74.8\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\" rx=\"3\"/><line x1=\"226.08\" y1=\"61.2\" x2=\"288.88\" y2=\"61.2\" stroke=\"#222\" stroke-width=\"2.5\"/><rect x=\"229.98000000000002\" y=\"10.0\" width=\"55.0\" height=\"46.2\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\" rx=\"3\"/><text x=\"257.48\" y=\"104.32\" font-family=\"Andika, sans-serif\" font-size=\"44\" font-weight=\"700\" text-anchor=\"middle\">10</text><text x=\"315.98\" y=\"76.6\" font-family=\"Andika, sans-serif\" font-size=\"44\" font-weight=\"700\" text-anchor=\"middle\">=</text><text x=\"358.71999999999997\" y=\"81.0\" font-family=\"Andika, sans-serif\" font-size=\"55\" font-weight=\"700\" text-anchor=\"middle\">4</text><line x1=\"391.66\" y1=\"61.2\" x2=\"428.06\" y2=\"61.2\" stroke=\"#222\" stroke-width=\"2.5\"/><text x=\"409.86\" y=\"50.2\" font-family=\"Andika, sans-serif\" font-size=\"44\" font-weight=\"700\" text-anchor=\"middle\">1</text><text x=\"409.86\" y=\"104.32\" font-family=\"Andika, sans-serif\" font-size=\"44\" font-weight=\"700\" text-anchor=\"middle\">2</text></svg></div></div>",
+"key": "<div data-q=\"youdo-3\" class=\"cell full youdo kr\"><div class=\"qh\"><span class=\"ccss qc\">5.NF.A.1</span><span class=\"num\">4</span><span class=\"prompt\">Find the missing mixed number.</span></div><div class=\"vis\"><svg data-wp=\"4\" data-write=\"1\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 447 124\" width=\"447\" height=\"124\" style=\"max-height:none !important;max-width:none !important;width:671.874px;height:186.381px;min-height:0 !important;margin-left:auto !important;margin-right:auto !important;min-height:22.2mm\"><text x=\"23.64\" y=\"81.0\" font-family=\"Andika, sans-serif\" font-size=\"55\" font-weight=\"700\" text-anchor=\"middle\">1</text><line x1=\"56.58\" y1=\"61.2\" x2=\"92.98\" y2=\"61.2\" stroke=\"#222\" stroke-width=\"2.5\"/><text x=\"74.78\" y=\"50.2\" font-family=\"Andika, sans-serif\" font-size=\"44\" font-weight=\"700\" text-anchor=\"middle\">2</text><text x=\"74.78\" y=\"104.32\" font-family=\"Andika, sans-serif\" font-size=\"44\" font-weight=\"700\" text-anchor=\"middle\">5</text><text x=\"131.38\" y=\"76.6\" font-family=\"Andika, sans-serif\" font-size=\"44\" font-weight=\"700\" text-anchor=\"middle\">+</text><rect x=\"160.48000000000002\" y=\"23.800000000000004\" width=\"57.599999999999994\" height=\"74.8\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\" rx=\"3\"/><line x1=\"226.08\" y1=\"61.2\" x2=\"288.88\" y2=\"61.2\" stroke=\"#222\" stroke-width=\"2.5\"/><rect x=\"229.98000000000002\" y=\"10.0\" width=\"55.0\" height=\"46.2\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\" rx=\"3\"/><text x=\"257.48\" y=\"104.32\" font-family=\"Andika, sans-serif\" font-size=\"44\" font-weight=\"700\" text-anchor=\"middle\">10</text><text x=\"315.98\" y=\"76.6\" font-family=\"Andika, sans-serif\" font-size=\"44\" font-weight=\"700\" text-anchor=\"middle\">=</text><text x=\"358.71999999999997\" y=\"81.0\" font-family=\"Andika, sans-serif\" font-size=\"55\" font-weight=\"700\" text-anchor=\"middle\">4</text><line x1=\"391.66\" y1=\"61.2\" x2=\"428.06\" y2=\"61.2\" stroke=\"#222\" stroke-width=\"2.5\"/><text x=\"409.86\" y=\"50.2\" font-family=\"Andika, sans-serif\" font-size=\"44\" font-weight=\"700\" text-anchor=\"middle\">1</text><text x=\"409.86\" y=\"104.32\" font-family=\"Andika, sans-serif\" font-size=\"44\" font-weight=\"700\" text-anchor=\"middle\">2</text></svg></div><div class=\"knote krow\">Answer: <span class=\"mixw\">3</span>&nbsp;1/10 (2/5 = 4/10, 1/2 = 5/10; 1 + 3 = 4; 4/10 + 1/10 = 5/10)</div></div>",
+"item": {
+"id": "G5_NF_1-priority-post-4",
+"n": 4,
+"ccss": [
+"5.NF.A.1"
+],
+"review": false,
+"ccss_label": "5.NF.A.1",
+"prompt": "Find the missing mixed number.",
+"form_prompt": "Find the missing mixed number.",
+"form": "as on paper",
+"kind": "fraction",
+"choices": [],
+"answer": "3 1/10",
+"accept": [
+"3 1/10"
+],
+"paper_answer": "3 1/10",
+"answer_full": "3 1/10 (2/5 = 4/10, 1/2 = 5/10; 1 + 3 = 4; 4/10 + 1/10 = 5/10)",
+"points": 1,
+"help": "Say: \"Find the missing mixed number.\" Point to the picture. Do not read out numbers that are only in the picture.",
+"read_aloud": "Say: \"Find the missing mixed number.\" Point to the picture. Do not read out numbers that are only in the picture.",
+"model_boxes": false,
+"answer_line": null,
+"scoring": "auto",
+"picture": true,
+"image": null,
+"source_lesson": {
+"id": "G5_Add_mixed_numbers",
+"title": "Add mixed numbers",
+"url": "/lessons/g5-add-mixed-numbers/",
+"week": "W11",
+"problem": "You Do 8",
+"helper": "E"
+},
+"how": "as in the lesson, no number to change",
+"numbers_changed": {}
+}
+},
+"u27-g5-part1": {
+"student": "<div data-q=\"youdo-5\" class=\"cell full youdo\"><div class=\"qh\"><span class=\"ccss qc\">4.NF.B.3</span><span class=\"num\">6</span><span class=\"prompt\">Find the missing mixed number.</span></div><div class=\"vis\"><svg data-wp=\"6\" data-write=\"1\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 462 130\" width=\"462\" height=\"130\" style=\"max-height:none !important;max-width:none !important;width:671.874px;height:189.055px;min-height:0 !important;margin-left:auto !important;margin-right:auto !important;min-height:22.5mm\"><text x=\"24.259999999999998\" y=\"84.5\" font-family=\"Andika, sans-serif\" font-size=\"58\" font-weight=\"700\" text-anchor=\"middle\">1</text><line x1=\"58.47\" y1=\"63.800000000000004\" x2=\"96.07\" y2=\"63.800000000000004\" stroke=\"#222\" stroke-width=\"2.5\"/><text x=\"77.27\" y=\"52.300000000000004\" font-family=\"Andika, sans-serif\" font-size=\"46\" font-weight=\"700\" text-anchor=\"middle\">2</text><text x=\"77.27\" y=\"108.88\" font-family=\"Andika, sans-serif\" font-size=\"46\" font-weight=\"700\" text-anchor=\"middle\">5</text><text x=\"135.67\" y=\"79.9\" font-family=\"Andika, sans-serif\" font-size=\"46\" font-weight=\"700\" text-anchor=\"middle\">+</text><rect x=\"165.32\" y=\"24.700000000000003\" width=\"60.39999999999999\" height=\"78.2\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\" rx=\"3\"/><line x1=\"233.71999999999994\" y1=\"63.800000000000004\" x2=\"298.91999999999996\" y2=\"63.800000000000004\" stroke=\"#222\" stroke-width=\"2.5\"/><rect x=\"237.56999999999994\" y=\"10.5\" width=\"57.5\" height=\"48.300000000000004\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\" rx=\"3\"/><text x=\"266.31999999999994\" y=\"108.88\" font-family=\"Andika, sans-serif\" font-size=\"46\" font-weight=\"700\" text-anchor=\"middle\">5</text><text x=\"326.56999999999994\" y=\"79.9\" font-family=\"Andika, sans-serif\" font-size=\"46\" font-weight=\"700\" text-anchor=\"middle\">=</text><text x=\"370.47999999999996\" y=\"84.5\" font-family=\"Andika, sans-serif\" font-size=\"58\" font-weight=\"700\" text-anchor=\"middle\">4</text><line x1=\"404.68999999999994\" y1=\"63.800000000000004\" x2=\"442.28999999999996\" y2=\"63.800000000000004\" stroke=\"#222\" stroke-width=\"2.5\"/><text x=\"423.48999999999995\" y=\"52.300000000000004\" font-family=\"Andika, sans-serif\" font-size=\"46\" font-weight=\"700\" text-anchor=\"middle\">4</text><text x=\"423.48999999999995\" y=\"108.88\" font-family=\"Andika, sans-serif\" font-size=\"46\" font-weight=\"700\" text-anchor=\"middle\">5</text></svg></div></div>",
+"key": "<div data-q=\"youdo-5\" class=\"cell full youdo kr\"><div class=\"qh\"><span class=\"ccss qc\">4.NF.B.3</span><span class=\"num\">6</span><span class=\"prompt\">Find the missing mixed number.</span></div><div class=\"vis\"><svg data-wp=\"6\" data-write=\"1\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 462 130\" width=\"462\" height=\"130\" style=\"max-height:none !important;max-width:none !important;width:671.874px;height:189.055px;min-height:0 !important;margin-left:auto !important;margin-right:auto !important;min-height:22.5mm\"><text x=\"24.259999999999998\" y=\"84.5\" font-family=\"Andika, sans-serif\" font-size=\"58\" font-weight=\"700\" text-anchor=\"middle\">1</text><line x1=\"58.47\" y1=\"63.800000000000004\" x2=\"96.07\" y2=\"63.800000000000004\" stroke=\"#222\" stroke-width=\"2.5\"/><text x=\"77.27\" y=\"52.300000000000004\" font-family=\"Andika, sans-serif\" font-size=\"46\" font-weight=\"700\" text-anchor=\"middle\">2</text><text x=\"77.27\" y=\"108.88\" font-family=\"Andika, sans-serif\" font-size=\"46\" font-weight=\"700\" text-anchor=\"middle\">5</text><text x=\"135.67\" y=\"79.9\" font-family=\"Andika, sans-serif\" font-size=\"46\" font-weight=\"700\" text-anchor=\"middle\">+</text><rect x=\"165.32\" y=\"24.700000000000003\" width=\"60.39999999999999\" height=\"78.2\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\" rx=\"3\"/><line x1=\"233.71999999999994\" y1=\"63.800000000000004\" x2=\"298.91999999999996\" y2=\"63.800000000000004\" stroke=\"#222\" stroke-width=\"2.5\"/><rect x=\"237.56999999999994\" y=\"10.5\" width=\"57.5\" height=\"48.300000000000004\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\" rx=\"3\"/><text x=\"266.31999999999994\" y=\"108.88\" font-family=\"Andika, sans-serif\" font-size=\"46\" font-weight=\"700\" text-anchor=\"middle\">5</text><text x=\"326.56999999999994\" y=\"79.9\" font-family=\"Andika, sans-serif\" font-size=\"46\" font-weight=\"700\" text-anchor=\"middle\">=</text><text x=\"370.47999999999996\" y=\"84.5\" font-family=\"Andika, sans-serif\" font-size=\"58\" font-weight=\"700\" text-anchor=\"middle\">4</text><line x1=\"404.68999999999994\" y1=\"63.800000000000004\" x2=\"442.28999999999996\" y2=\"63.800000000000004\" stroke=\"#222\" stroke-width=\"2.5\"/><text x=\"423.48999999999995\" y=\"52.300000000000004\" font-family=\"Andika, sans-serif\" font-size=\"46\" font-weight=\"700\" text-anchor=\"middle\">4</text><text x=\"423.48999999999995\" y=\"108.88\" font-family=\"Andika, sans-serif\" font-size=\"46\" font-weight=\"700\" text-anchor=\"middle\">5</text></svg></div><div class=\"knote krow\">Answer: <span class=\"mixw\">3</span>&nbsp;2/5 (1 + 3 = 4; 2/5 + 2/5 = 4/5)</div></div>",
+"item": {
+"id": "G5_NF_1-part1-G4-2",
+"n": 6,
+"ccss": [
+"4.NF.B.3"
+],
+"review": false,
+"ccss_label": "4.NF.B.3",
+"prompt": "Find the missing mixed number.",
+"form_prompt": "Find the missing mixed number. 1 2/5 + ___ = 4 4/5. Type it like this: 5 1/2.",
+"form": "rephrased",
+"kind": "text",
+"choices": [],
+"answer": "3 2/5",
+"accept": [
+"3 2/5",
+"3; 2/5",
+"3, 2/5",
+"3 and 2/5",
+"3 + 2/5"
+],
+"paper_answer": "3 2/5",
+"answer_full": "3 2/5 (1 + 3 = 4; 2/5 + 2/5 = 4/5)",
+"points": 1,
+"help": "Say: \"Find the missing mixed number.\" Point to the picture. Do not read out numbers that are only in the picture.",
+"read_aloud": "Say: \"Find the missing mixed number.\" Point to the picture. Do not read out numbers that are only in the picture.",
+"model_boxes": false,
+"answer_line": null,
+"scoring": "auto",
+"picture": true,
+"image": null,
+"source_lesson": {
+"id": "G4_Add_two_mixed_numbers",
+"title": "Add two mixed numbers",
+"url": "/lessons/g4-add-two-mixed-numbers/",
+"week": "W00",
+"problem": "You Do 8",
+"helper": "E"
+},
+"how": "as in the lesson, no number to change",
+"numbers_changed": {},
+"grade": "G4",
+"skill": 2,
+"rung": "g4-add-two-mixed-numbers"
+}
 }
 },
 "places": [
@@ -21725,17 +21861,17 @@
 {
 "dir": "g4-multiplication-and-division-b",
 "form": "priority-post",
-"n": "1",
+"n": "3",
 "was": "c2454ae46002",
 "q": "b45-g4-area1",
-"at": "1",
+"at": "3",
 "fit": [
-1,
-1
+0.66,
+0.8
 ],
 "kfit": [
-1,
-1
+0.6,
+0.75
 ],
 "week": "W09",
 "pacings": [
@@ -21749,17 +21885,17 @@
 {
 "dir": "g4-multiplication-and-division-b",
 "form": "priority-post",
-"n": "2",
+"n": "4",
 "was": "a4b2ae6b3777",
 "q": "b45-g4-area2",
-"at": "2",
+"at": "4",
 "fit": [
-1,
-1
+0.66,
+0.8
 ],
 "kfit": [
-1,
-1
+0.6,
+0.75
 ],
 "week": "W09",
 "pacings": [
@@ -23138,6 +23274,104 @@
 "E"
 ],
 "old": "the same question as on the Before form (25 Dec)",
+"refit": true
+},
+{
+"dir": "g3-fractions",
+"form": "priority-post",
+"n": "5",
+"was": "b9b632b3fa90",
+"q": "u27-g3-split",
+"at": "5",
+"fit": [
+0.66,
+0.8
+],
+"kfit": [
+0.66,
+0.8
+],
+"week": "W18",
+"pacings": null,
+"old": "the same question as on Version A (27 Dec)",
+"refit": true
+},
+{
+"dir": "g3-fractions",
+"form": "standard-post",
+"n": "5",
+"was": "b9b632b3fa90",
+"q": "u27-g3-split",
+"at": "5",
+"fit": [
+0.66,
+0.8
+],
+"kfit": [
+0.66,
+0.8
+],
+"week": "W18",
+"pacings": null,
+"old": "the same question as on Version A (27 Dec)"
+},
+{
+"dir": "g3-fractions",
+"form": "essential-post",
+"n": "3",
+"was": "b9b632b3fa90",
+"q": "u27-g3-split",
+"at": "3",
+"fit": [
+0.66,
+0.8
+],
+"kfit": [
+0.66,
+0.8
+],
+"week": "W18",
+"pacings": null,
+"old": "the same question as on Version A (27 Dec)"
+},
+{
+"dir": "g5-fractions-a",
+"form": "priority-post",
+"n": "2",
+"was": "572e7c46ba0f",
+"q": "u27-g5-mixed",
+"at": "2",
+"fit": [
+1.0,
+1.0
+],
+"kfit": [
+1.0,
+1.0
+],
+"week": "W11",
+"pacings": null,
+"old": "the same question as on Version A (27 Dec)",
+"refit": true
+},
+{
+"dir": "g5-fractions-a",
+"form": "priority-pre",
+"n": "6",
+"was": "4b29a171c0e7",
+"q": "u27-g5-part1",
+"at": "6",
+"fit": [
+1.0,
+1.0
+],
+"kfit": [
+1.0,
+1.0
+],
+"week": "W00",
+"pacings": null,
+"old": "Part 1 stays the same on the 3 pacings (27 Dec)",
 "refit": true
 }
 ]
