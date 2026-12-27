@@ -262,6 +262,7 @@
   "answer": "140 mL"
  },
  "youdo-6": {
+  "asks": {"n": 4, "2": "How many milliliters is each interval?"},
   "goal": "We find: 2 ways that work.",
   "steps": [
    "The top is 1,000 mL.",

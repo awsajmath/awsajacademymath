@@ -168,6 +168,7 @@
   }
  },
  "ido-1": {
+  "asks": {"n": 4, "2": "What do I do at night?"},
   "goal": "We find: the order, and what I do after play.",
   "steps": [
    "In the day I go to school first. Write 1.",
@@ -593,6 +594,7 @@
   }
  },
  "exit-0": {
+  "asks": {"n": 4, "1": "What do I do after I wake up?"},
   "goal": "We find: the order, and what I do after school.",
   "steps": [
    "The day starts. First I wake up. Write 1.",
@@ -650,7 +652,7 @@
   "pic": {"fp": "l1xox4", "make": [["Act out: wake up.", {"k": "own"}], ["What do you see in the sky then?", {"k": "own", "marks": [["ring", 112, 8, 46, 42]]}], ["Put the picture by one of these words.", [{"k": "own"}, {"k": "gk", "p": [["trk", ["morning", "afternoon", "evening"], {}]]}]]], "see": [["Point to the picture. Say its name.", {"k": "own"}], ["Look at the sky. Is it light or dark?", {"k": "own", "marks": [["ring", 112, 8, 46, 42]]}], ["Read the 3 words. When does the day start?", [{"k": "own", "marks": [["ring", 112, 8, 46, 42]]}, {"k": "gk", "p": [["tbl", [["morning", "The sun comes up."], ["afternoon", "The sun is high."], ["evening", "The sky gets dark."]]]]}]], ["So circle the word for wake up.", [{"k": "own"}, {"k": "gk", "p": [["opt", ["morning", "afternoon", "evening"]]]}]]]}
  },
  "youdo-10": {
-  "goal": "We find: one that works.",
+  "goal": "We find: 2 things I do before bed, in order.",
   "steps": [
    "Think: what do I do before bed?",
    "Draw: I eat dinner. I brush my teeth.",

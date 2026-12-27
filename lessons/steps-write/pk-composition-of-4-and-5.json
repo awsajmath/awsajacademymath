@@ -440,7 +440,7 @@
   "note": "Any 2 parts of 5 are right, for example 4 and 1."
  },
  "youdo-5": {
-  "goal": "We find: an answer that works.",
+  "goal": "We find: how many apples Sara has and how many Ali has.",
   "steps": [
    "Draw 1 apple for Sara.",
    "Count on to 4: 2, 3, 4.",
@@ -457,7 +457,7 @@
   "pic": {"first": true, "see": [], "write": [{"k": "own", "marks": [["paint", "M138.28 93a18.72 18.72 0 1 0 37.44 0a18.72 18.72 0 1 0 -37.44 0z", "r"]]}, {"k": "own", "marks": [["paint", "M138.28 93a18.72 18.72 0 1 0 37.44 0a18.72 18.72 0 1 0 -37.44 0z", "r"], ["t", 430.5, 92.3, "2", "k", 30], ["t", 483.8, 92.3, "3", "k", 30], ["t", 535.3, 92.3, "4", "k", 30]]}, {"k": "own", "marks": [["paint", "M138.28 93a18.72 18.72 0 1 0 37.44 0a18.72 18.72 0 1 0 -37.44 0z", "r"], ["paint", "M412.28 93a18.72 18.72 0 1 0 37.44 0a18.72 18.72 0 1 0 -37.44 0z", "y"], ["paint", "M464.28 93a18.72 18.72 0 1 0 37.44 0a18.72 18.72 0 1 0 -37.44 0z", "y"], ["paint", "M516.28 93a18.72 18.72 0 1 0 37.44 0a18.72 18.72 0 1 0 -37.44 0z", "y"]]}, {"k": "own", "marks": [["paint", "M138.28 93a18.72 18.72 0 1 0 37.44 0a18.72 18.72 0 1 0 -37.44 0z", "r"], ["paint", "M412.28 93a18.72 18.72 0 1 0 37.44 0a18.72 18.72 0 1 0 -37.44 0z", "y"], ["paint", "M464.28 93a18.72 18.72 0 1 0 37.44 0a18.72 18.72 0 1 0 -37.44 0z", "y"], ["paint", "M516.28 93a18.72 18.72 0 1 0 37.44 0a18.72 18.72 0 1 0 -37.44 0z", "y"]]}]}
  },
  "youdo-6": {
-  "goal": "We find: one that works.",
+  "goal": "We find: different parts that make the same whole.",
   "steps": [
    "Draw a line after 1 frog.",
    "The parts are 1 and 4.",

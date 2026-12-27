@@ -536,7 +536,7 @@
  },
  "youdo-7": {
   "asks": {"n": 4, "1": "Start at 0 and add 3. What are the y terms?"},
-  "goal": "We find: an answer that works.",
+  "goal": "We find: a rule for y and 4 ordered pairs to plot.",
   "steps": [
    "Pick a rule for y: Add 3.",
    "The y terms are 0, 3, 6, 9.",

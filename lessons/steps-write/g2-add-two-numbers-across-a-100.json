@@ -246,6 +246,7 @@
   "answer": "False. There is an exchange in the tens. 245 + 356 = 601."
  },
  "pre-0": {
+  "asks": {"n": 3, "2": "How many tens are there in all?"},
   "goal": "We find: 7 tens + 6 tens = ? tens",
   "steps": [
    "We know 7 + 6 = 13.",

@@ -166,6 +166,7 @@
   "answer": "Forty-one is 41."
  },
  "wedo-3": {
+  "asks": {"n": 4, "1": "What number comes just before 19?"},
   "goal": "We find: the missing numbers on the track.",
   "steps": [
    "Find the numbers we know: 19, 20, 21.",
@@ -222,6 +223,7 @@
   ]
  },
  "exit-0": {
+  "asks": {"n": 4, "1": "What number comes after 48?"},
   "goal": "We find: the missing numbers on both tracks.",
   "steps": [
    "Read the first track: 47, 48. It is 1 more each time.",
@@ -239,6 +241,7 @@
   "pic": {"first": true, "see": []}
  },
  "youdo-1": {
+  "asks": {"n": 5, "2": "What number comes after 46?"},
   "goal": "We find: the missing numbers on the track.",
   "steps": [
    "Read the track: 45, 46.",
@@ -255,6 +258,7 @@
   "answer": "The missing numbers are 47, 48 and 49."
  },
  "youdo-2": {
+  "asks": {"n": 4, "2": "What number comes after 34?"},
   "goal": "We find: the missing numbers on the track.",
   "steps": [
    "Read the track: 33, 34.",
@@ -270,6 +274,7 @@
   "answer": "The missing numbers are 35, 36, 37 and 38."
  },
  "youdo-3": {
+  "asks": {"n": 5, "3": "What number comes after 29?"},
   "goal": "We find: the missing numbers on the track.",
   "steps": [
    "Read the track: 26, 27.",

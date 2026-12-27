@@ -17,7 +17,7 @@
  },
  "youdo-6": {
   "asks": {"n": 4, "1": "Which numbers come when we add 5 each time?"},
-  "goal": "We find: an answer that works.",
+  "goal": "We find: 3 rules that put 24 in the pattern.",
   "steps": [
    "Try add 5.",
    "4, 9, 14, 19, 24.",
@@ -588,7 +588,7 @@
   }
  },
  "youdo-13": {
-  "goal": "We find: an answer that works.",
+  "goal": "We find: 2 different rules for a pattern with 3, 6.",
   "steps": [
    "From 3 to 6, I can add 3.",
    "6 + 3 = 9, and 9 + 3 = 12.",

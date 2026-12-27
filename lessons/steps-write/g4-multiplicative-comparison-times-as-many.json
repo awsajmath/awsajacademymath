@@ -503,7 +503,7 @@
   "ask": "Which bars show “24 is 3 times as many as 8”? {A|*B} // [24] = [3] × [8]"
  },
  "youdo-9": {
-  "goal": "We find: one that works.",
+  "goal": "We find: how many squares to color in Row A and Row B.",
   "steps": [
    "Color 4 squares in Row A.",
    "Row B needs 3 groups of 4.",

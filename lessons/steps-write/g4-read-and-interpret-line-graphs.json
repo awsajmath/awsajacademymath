@@ -275,7 +275,7 @@
   "fill": ["26", "26"]
  },
  "youdo-7": {
-  "goal": "We find: an answer that works.",
+  "goal": "We find: 3 heights the plant could be in week 4.",
   "steps": [
    "At week 3 the plant is 40 cm.",
    "It grows more than 10 cm. Pick 20 cm.",

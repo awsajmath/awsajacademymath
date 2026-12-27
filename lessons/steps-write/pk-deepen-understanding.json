@@ -387,7 +387,7 @@
  },
  "youdo-4": {
   "asks": {"n": 4, "3": "Which boat holds more marbles?"},
-  "goal": "We find: one that works.",
+  "goal": "We find: a bigger boat and more marbles to draw.",
   "steps": [
    "Count the marbles in this boat: 4.",
    "Draw a boat that is wider.",

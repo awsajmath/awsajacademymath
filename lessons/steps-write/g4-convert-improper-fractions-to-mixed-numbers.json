@@ -1,5 +1,6 @@
 {
  "warm-2": {
+  "asks": {"n": 4, "1": "What times 3 makes 51?"},
   "goal": "We decide: is 51 a prime number?",
   "steps": [
    "Try 2: 51 is odd. 2 does not work.",

@@ -416,7 +416,7 @@
   "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["312 + ? Estimate: 300 + 200 = 500"]}]], "write": [{"k": "eq", "rows": ["312 + ? Estimate: 300 + 200 = 500"]}, {"k": "eq", "rows": ["312 + 195 Estimate: 300 + 200 = 500"]}, {"k": "eq", "rows": ["312 + 195 Estimate: 300 + 200 = 500"]}, {"k": "eq", "rows": ["312 + 195 Estimate: 300 + 200 = 500", "289 + 230 Estimate: 300 + 200 = 500"]}]}
  },
  "youdo-7": {
-  "goal": "We find: an answer that works.",
+  "goal": "We find: 2 things that Sara can buy with QR 650.",
   "steps": [
    "96 is closest to 100.",
    "198 is closest to 200.",

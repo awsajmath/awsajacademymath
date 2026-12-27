@@ -446,7 +446,7 @@
   }
  },
  "youdo-6": {
-  "goal": "We find: an answer that works.",
+  "goal": "We find: 2 ways to break apart 756 to divide by 7.",
   "steps": [
    "7 × 100 = 700, so 700 is 1 part.",
    "756 − 700 = 56.",

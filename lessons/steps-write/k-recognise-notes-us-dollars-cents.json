@@ -278,6 +278,7 @@
   }
  },
  "wedo-2": {
+  "asks": {"n": 4, "2": "Which is greater, 5 or 10?"},
   "goal": "We find: the 2 notes, and which is worth more.",
   "steps": [
    "Read the number on A: 5. It is a QR 5 note.",
@@ -659,7 +660,7 @@
  },
  "youdo-10": {
   "asks": {"n": 4, "2": "Is 3 more or less than 5?"},
-  "goal": "We find: one that works.",
+  "goal": "We find: how many QR 1 notes are less than QR 5.",
   "steps": [
    "Draw 3 QR 1 notes.",
    "Count them: 1, 2, 3 riyals.",

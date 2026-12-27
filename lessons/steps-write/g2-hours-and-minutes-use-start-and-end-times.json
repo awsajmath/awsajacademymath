@@ -490,7 +490,7 @@
  },
  "youdo-8": {
   "asks": {"n": 4, "2": "Where is the long hand after 35 minutes?"},
-  "goal": "We find: an answer that works.",
+  "goal": "We find: a start time and a finish time 35 minutes apart.",
   "steps": [
    "Pick a start: 2:10. The long hand is at 2.",
    "Count on in 5s: 5, 10, 15, 20, 25, 30, 35.",

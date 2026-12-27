@@ -263,7 +263,9 @@
   "pre-1": {"k": 3, "ask": "What number is level with the top of the bar?", "n": 4, "step": "So the bar shows 6.", "w": "170f8afd"},
   "wedo-1": {"k": 3, "ask": "How many of the 13 dots have no partner?", "n": 6, "step": "7 of the 13 dots have no partner.", "w": "d40abee0"},
   "youdo-0": {"k": 1, "ask": "How much does the scale go up each time?", "n": 4, "step": "The scale goes up in 4s.", "w": "0adf36f2"},
-  "youdo-4": {"k": 5, "ask": "Which number does the open side face?", "n": 6, "step": "So the open side faces 12: 12 > 8.", "w": "13973303"}
+  "youdo-4": {"k": 5, "ask": "Which number does the open side face?", "n": 6, "step": "So the open side faces 12: 12 > 8.", "w": "13973303"},
+  "youdo-7": {"k": 1, "ask": "Which 2 fruits make 26 together?", "n": 4, "step": "20 + 6 = 26. That is banana and grape.", "w": "95fb05aa"},
+  "youdo-8": {"k": 2, "ask": "Which 2 days have a difference of 1?", "n": 4, "step": "5 − 4 = 1. That is Wednesday and Tuesday.", "w": "92640c72"}
  },
  "g3-complete-a-symmetric-figure": {
   "warm-2": {"k": 1, "ask": "How many minutes is it from 3:40 to 4:00?", "n": 4, "step": "Count on 20 minutes to 4:00.", "w": "d2c25131"},
@@ -476,7 +478,8 @@
   "warm-1": {"k": 3, "ask": "Which fraction is more than 1 whole?", "n": 5, "step": "5 fourths is more than 1 whole.", "w": "d1270001"},
   "warm-3": {"k": 1, "ask": "Which hour has the short hand gone past?", "n": 4, "step": "The short hand is between 9 and 10. It has gone past 9. That is the hour.", "w": "ee122b74"},
   "pre-1": {"k": 1, "ask": "How many ones make the same amount as 1 ten?", "n": 2, "step": "So 1 ten = 10 ones.", "w": "dc58b08d"},
-  "wedo-3": {"k": 2, "ask": "With 3 left, can we make another group of 4?", "n": 4, "step": "3 left: not enough for another group.", "w": "84f40e87"}
+  "wedo-3": {"k": 2, "ask": "With 3 left, can we make another group of 4?", "n": 4, "step": "3 left: not enough for another group.", "w": "84f40e87"},
+  "pre-2": {"k": 2, "ask": "What can we exchange 1 ten for?", "n": 5, "step": "Exchange 1 ten for 10 ones.", "w": "ddb66fad"}
  },
  "g3-divide-a-3-digit-number-by-a-1-digit-number": {
   "warm-1": {"k": 1, "ask": "Which is less: 3 tens or 5 tens?", "n": 3, "step": "3 is less than 5.", "w": "f3370a69"},
@@ -650,7 +653,9 @@
   "exit-0": {"k": 2, "ask": "Is 80 dh before or after halfway?", "n": 5, "step": "80 dh is more than 50 dh. It is after halfway.", "w": "20dcd5d7"},
   "exit-1": {"k": 1, "ask": "Does QR 2 and 70 dh round up or down?", "n": 4, "step": "QR 2 and 70 dh: 70 dh is after halfway. It is about QR 3.", "w": "557cb848"},
   "youdo-4": {"k": 2, "ask": "Is 50 dh before, at or after halfway?", "n": 5, "step": "It is halfway. Halfway rounds up.", "w": "c04d6c63"},
-  "youdo-5": {"k": 5, "ask": "How can we check on the number line?", "n": 7, "step": "Check on the number line. Each number goes to its nearer end. Halfway goes up.", "w": "9e4e54a7"}
+  "youdo-5": {"k": 5, "ask": "How can we check on the number line?", "n": 7, "step": "Check on the number line. Each number goes to its nearer end. Halfway goes up.", "w": "9e4e54a7"},
+  "youdo-6": {"k": 7, "ask": "What is the total of the rounded prices?", "n": 10, "step": "QR 6 + QR 2 + QR 4 = QR 12.", "w": "af3e7747"},
+  "wedo-2": {"k": 2, "ask": "Is the real cost more or less than the estimate?", "n": 4, "step": "We rounded both prices up. The real cost is a little less than the estimate.", "w": "76b2ba87"}
  },
  "g3-factor-pairs": {
   "wedo-3": {"k": 1, "ask": "Is 2 and a half a whole number?", "n": 3, "step": "Is 2 and a half a whole number? No.", "w": "45630023"},
@@ -666,7 +671,9 @@
   "exit-0": {"k": 1, "ask": "How many jumps of 5 get to 35?", "n": 4, "step": "5, 10, 15, 20, 25, 30, 35. That is 7 jumps.", "w": "13305850"},
   "youdo-7": {"k": 1, "ask": "How many factor pairs does 7 have?", "n": 4, "step": "Pairs of 7: 1 × 7 only. That is 1.", "w": "227e4b1e"},
   "youdo-9": {"k": 2, "ask": "Try 4, 5 and 6. Do they work? When do we stop?", "n": 4, "step": "4, 5 and 6 do not work. 7 is in a pair already. Stop.", "w": "4a4c2f9a"},
-  "ido-2": {"k": 1, "ask": "Which number does the arc from 2 join?", "n": 5, "step": "Follow the arc from 2. It joins 9.", "w": "0ce5e67c"}
+  "ido-2": {"k": 1, "ask": "Which number does the arc from 2 join?", "n": 5, "step": "Follow the arc from 2. It joins 9.", "w": "0ce5e67c"},
+  "wedo-0": {"k": 3, "ask": "What multiplication do 2 rows of 5 show?", "n": 5, "step": "That is 2 × 5 = 10.", "w": "f08802dc"},
+  "exit-1": {"k": 2, "ask": "Which number works after 2?", "n": 5, "step": "3 does not work. Try 4: 4 × 5 = 20.", "w": "2e39f3b3"}
  },
  "g3-find-1-10-100-1000-more-or-less": {
   "warm-3": {"k": 1, "ask": "Which hour has the short hand gone past?", "n": 4, "step": "The short hand is between 3 and 4. It has gone past 3. That is the hour.", "w": "debafd8d"},
@@ -683,7 +690,8 @@
   "youdo-8": {"k": 2, "ask": "Which 3 different numbers add to 11?", "n": 4, "step": "Pick 3 different numbers that add to 11: 2, 4 and 5.", "w": "c995e46e"}
  },
  "g3-find-the-rule-in-an-input-output-table": {
-  "warm-2": {"k": 1, "ask": "The short hand is between which 2 numbers?", "n": 4, "step": "The short hand is halfway between 3 and 4. It has gone past 3.", "w": "b528ef4c"}
+  "warm-2": {"k": 1, "ask": "The short hand is between which 2 numbers?", "n": 4, "step": "The short hand is halfway between 3 and 4. It has gone past 3.", "w": "b528ef4c"},
+  "pre-0": {"k": 1, "ask": "How many jumps is it from 8 to 12?", "n": 3, "step": "8, 9, 10, 11, 12. That is 4 jumps.", "w": "ce4ee14e"}
  },
  "g3-flexible-partitioning-of-numbers-to-10000": {
   "warm-1": {"k": 2, "ask": "Look at the other edge. Is it on the other line?", "n": 4, "step": "Look at the other edge. It is exactly on the other line.", "w": "4fdbf795"},
@@ -825,7 +833,8 @@
   "youdo-5": {"k": 3, "ask": "How do we find how many more 6 is than 4?", "n": 5, "step": "Subtract to find how many more.", "w": "7dd7c661"},
   "youdo-6": {"k": 2, "ask": "11 is not on the scale. Which 2 numbers is it between?", "n": 6, "step": "11 is halfway between 10 and 12.", "w": "5efa7456"},
   "exit-1": {"k": 2, "ask": "Does 4 children match the key?", "n": 3, "step": "So 1 circle is 2 children, not 4. Circle False.", "w": "61f3bedc"},
-  "youdo-9": {"k": 3, "ask": "Which number is level with the top of the Water bar?", "n": 4, "step": "So 35 children chose water.", "w": "afd354f0"}
+  "youdo-9": {"k": 3, "ask": "Which number is level with the top of the Water bar?", "n": 4, "step": "So 35 children chose water.", "w": "afd354f0"},
+  "youdo-8": {"k": 3, "ask": "How many children chose science?", "n": 4, "step": "So 2, 4, 6, 8, 10. 10 children chose science.", "w": "54001537"}
  },
  "g3-interpret-line-graphs": {
   "warm-1": {"k": 2, "ask": "Look at 7. Is it 4 or less, or 5 or more?", "n": 6, "step": "Look at 7. Is it 4 or less, or 5 or more? 7 is 5 or more. Up the score.", "w": "e553a0ac"},
@@ -990,6 +999,9 @@
   "youdo-0": {"k": 0, "ask": "Do we know the total?", "n": 3, "step": "7 groups of a number make 35.", "w": "9d966d1f"},
   "youdo-1": {"k": 0, "ask": "What is a factor?", "n": 3, "step": "A factor of 12 makes 12 with 0 left over.", "w": "ecbc3005"},
   "youdo-2": {"k": 0, "ask": "Where does it start on the ruler?", "n": 3, "step": "The ribbon starts at 0 and goes past 4 inches.", "w": "605f7839"}
+ },
+ "g3-mixed-review-27": {
+  "wedo-3": {"k": 2, "ask": "How many students are there?", "n": 3, "step": "20 ÷ 1 = 20. There are 20 students.", "w": "a856dd94"}
  },
  "g3-mixed-review-28": {
   "wedo-0": {"k": 0, "ask": "How many equal spaces are there from 0 to 1?", "n": 3, "step": "From 0 to 1 there are 4 equal spaces. Each space is 1/4.", "w": "e2395c15"},
@@ -1675,7 +1687,8 @@
   "exit-0": {"k": 3, "ask": "What fraction is shaded? What fraction is not shaded?", "n": 4, "step": "So shaded 7/10 and not shaded 3/10.", "w": "ff6ad77a"},
   "youdo-4": {"k": 1, "ask": "How much is each jump?", "n": 4, "step": "Each jump is 1 tenth.", "w": "edca1b23"},
   "youdo-5": {"k": 2, "ask": "Which picture has 10 parts that are not equal?", "n": 4, "step": "B has 10 parts, but they are not equal. No.", "w": "6af980ae"},
-  "exit-1": {"k": 3, "ask": "How many tenths come next? How many wholes is that?", "n": 4, "step": "So 10 tenths comes next. 10 tenths = 1.", "w": "d3a0a579"}
+  "exit-1": {"k": 3, "ask": "How many tenths come next? How many wholes is that?", "n": 4, "step": "So 10 tenths comes next. 10 tenths = 1.", "w": "d3a0a579"},
+  "warm-3": {"k": 1, "ask": "How many dots are in 1 row?", "n": 4, "step": "Count the dots in 1 row. There are 5 dots.", "w": "8b75b18a"}
  },
  "g3-tenths-on-a-number-line": {
   "pre-1": {"k": 1, "ask": "We have 9 tenths. How many tenths with 1 more?", "n": 3, "step": "1 more tenth makes 10 tenths.", "w": "b6d21ac7"},
@@ -1800,7 +1813,8 @@
   "exit-0": {"k": 3, "ask": "Count in 4s for 3 bars. Where do we stop?", "n": 4, "step": "So 4, 8, 12. There are 12 fourths in 3 wholes.", "w": "d96c3176"},
   "exit-1": {"k": 2, "ask": "Which numerators are the same as or more than the denominator?", "n": 4, "step": "5 is the same as 5, and 7 is more than 4. These are 1 whole or more.", "w": "a6e51317"},
   "youdo-4": {"k": 2, "ask": "What comes after 5⁄3? How many wholes is it?", "n": 5, "step": "After 5/3 comes 6/3. This is 2 wholes.", "w": "3e95e7f5"},
-  "youdo-8": {"k": 1, "ask": "In 6⁄6 the numbers are the same. Is it improper?", "n": 6, "step": "6/6: the numbers are the same. It is 1 whole. Improper.", "w": "f801b5f0"}
+  "youdo-8": {"k": 1, "ask": "In 6⁄6 the numbers are the same. Is it improper?", "n": 6, "step": "6/6: the numbers are the same. It is 1 whole. Improper.", "w": "f801b5f0"},
+  "warm-3": {"k": 1, "ask": "How many circles are in 1 row?", "n": 3, "step": "Count the circles in 1 row: 4.", "w": "ebff3ea7"}
  },
  "g3-understand-the-numerators-of-non-unit-fractions": {
   "warm-2": {"k": 1, "ask": "Which column is the 3 in?", "n": 3, "step": "The 3 is in the tens column.", "w": "3a8c1713"},

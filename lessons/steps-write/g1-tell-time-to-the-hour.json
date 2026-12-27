@@ -414,7 +414,7 @@
  },
  "youdo-6": {
   "asks": {"n": 4, "2": "The minute hand is on 8. How many minutes to 5?"},
-  "goal": "We find: an answer that works.",
+  "goal": "We find: 2 times between half past 4 and 5 o'clock.",
   "steps": [
    "After half past, we say minutes to the next hour.",
    "The next hour is 5 o'clock.",

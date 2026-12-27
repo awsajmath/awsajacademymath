@@ -381,6 +381,7 @@
   "fill": ["✓", "✗", "✓"]
  },
  "youdo-7": {
+  "asks": {"n": 4, "2": "Are 29 and 59 smaller or greater than 30 and 60?"},
   "goal": "We decide: is 29 × 59 more or less than 1,800?",
   "steps": [
    "29 rounds up to 30. 59 rounds up to 60.",

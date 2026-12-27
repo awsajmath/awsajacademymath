@@ -585,7 +585,7 @@
  },
  "youdo-13": {
   "asks": {"n": 4, "1": "Which of these numbers do we also say in 2s?"},
-  "goal": "We find: an answer that works.",
+  "goal": "We find: the numbers we say in both counts.",
   "steps": [
    "In 5s: 5, 10, 15, 20, 25, 30.",
    "In 2s you say 10, 20 and 30.",

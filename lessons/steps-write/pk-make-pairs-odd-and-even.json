@@ -483,7 +483,7 @@
  },
  "youdo-7": {
   "asks": {"n": 4, "1": "Is 5 even or odd?"},
-  "goal": "We find: one that works.",
+  "goal": "We find: an odd group and an even group to draw.",
   "steps": [
    "Draw 5 dots. Make pairs.",
    "There are 2 pairs and 1 left over. 5 is odd.",

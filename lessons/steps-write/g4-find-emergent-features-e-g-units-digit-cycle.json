@@ -717,7 +717,7 @@
   "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["Start at 2. Add ?."]}]], "write": [{"k": "eq", "rows": ["Start at 2. Add ?."]}, {"k": "eq", "rows": ["Start at 2. Add 6."]}, {"k": "eq", "rows": ["Start at 2. Add 6."]}, {"k": "eq", "rows": ["Start at 2. Add 6.", "Start at 4. Add 10.", "Start at 8. Add 2."]}]}
  },
  "youdo-9": {
-  "goal": "We find: an answer that works.",
+  "goal": "We find: 2 patterns with units digits 5, 0, 5, 0.",
   "steps": [
    "The first units digit is 5, so start at 5.",
    "The next units digit is 0. 5 + 5 = 10.",

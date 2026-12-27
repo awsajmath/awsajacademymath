@@ -1,5 +1,6 @@
 {
  "pre-1": {
+  "asks": {"n": 3, "1": "How many jumps of 6 make 24?"},
   "goal": "We decide: is 24 a multiple of 6?",
   "steps": [
    "Count in 6s: 6, 12, 18, 24.",

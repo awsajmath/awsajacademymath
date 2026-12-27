@@ -373,7 +373,7 @@
  },
  "youdo-3": {
   "asks": {"n": 4, "1": "Which other shape has a circle face?"},
-  "goal": "We find: an answer that works.",
+  "goal": "We find: all the shapes with a circle face.",
   "steps": [
    "The can has circle faces.",
    "The cone has 1 circle face.",
@@ -392,7 +392,7 @@
  },
  "youdo-4": {
   "asks": {"n": 4, "2": "Which shape has triangle faces?"},
-  "goal": "We find: one that works.",
+  "goal": "We find: a shape that has the face we draw.",
   "steps": [
    "Draw a triangle.",
    "Look for a shape with triangle faces.",

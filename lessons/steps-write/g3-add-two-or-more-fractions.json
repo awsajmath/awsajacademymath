@@ -489,7 +489,7 @@
   "fill": ["6"]
  },
  "youdo-7": {
-  "goal": "We find: an answer that works.",
+  "goal": "We find: 2 fractions with a total greater than 1.",
   "steps": [
    "Pick a denominator: 7.",
    "Pick numerators that add to more than 7: 5 and 6.",

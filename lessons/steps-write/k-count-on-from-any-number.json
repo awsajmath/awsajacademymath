@@ -101,6 +101,7 @@
   "fill": ["6", "7"]
  },
  "wedo-1": {
+  "asks": {"n": 4, "2": "What number comes after 5?"},
   "goal": "We find: the missing numbers on the track.",
   "steps": [
    "Read 3, 4, 5.",

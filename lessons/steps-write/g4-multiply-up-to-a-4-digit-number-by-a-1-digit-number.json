@@ -379,7 +379,7 @@
   }
  },
  "youdo-6": {
-  "goal": "We find: an answer that works.",
+  "goal": "We find: 2 prices that 1 laptop could have.",
   "steps": [
    "The total must be more than 4,500. Try 1,550.",
    "1,550 × 3 = 4,650.",

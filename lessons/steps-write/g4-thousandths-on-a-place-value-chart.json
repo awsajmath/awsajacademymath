@@ -1518,7 +1518,7 @@
    "n": 4,
    "1": "There are 0 tenths. What do we write after the point?"
   },
-  "goal": "We find: an answer that works.",
+  "goal": "We find: 3 numbers with 0 tenths and 4 thousandths.",
   "steps": [
    "The ones digit is 3.",
    "0 tenths: write 0 after the point.",

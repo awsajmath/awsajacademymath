@@ -52,6 +52,7 @@
   ]
  },
  "wedo-0": {
+  "asks": {"n": 4, "2": "What is 3 × 3?"},
   "goal": "We decide: is 9 a square number?",
   "steps": [
    "A square number makes a full square.",

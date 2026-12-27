@@ -388,7 +388,7 @@
   "keep": [{"k": "col", "op": "+", "rows": ["36", "27"], "ans": "??", "heads": true}, {"k": "col", "op": "+", "rows": ["36", "27"], "ans": "?3", "heads": true, "hi": [0], "carry": {"1": "1"}}, {"k": "col", "op": "+", "rows": ["36", "27"], "ans": "?3", "heads": true, "hi": [1], "carry": {"1": "1"}}, {"k": "col", "op": "+", "rows": ["36", "27"], "ans": "63", "heads": true, "carry": {"1": "1"}}]
  },
  "youdo-7": {
-  "goal": "We find: an answer that works.",
+  "goal": "We find: 3 different totals with 2 notes and 2 coins.",
   "steps": [
    "Pick QR 10 and QR 5: QR 15.",
    "50 dh + 50 dh = QR 1.",

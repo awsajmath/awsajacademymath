@@ -226,7 +226,7 @@
   "answer": "9 × 10 = 90."
  },
  "youdo-7": {
-  "goal": "We find: an answer that works.",
+  "goal": "We find: 2 ways Ali and Sara can have the bags.",
   "steps": [
    "Count in 10s to 60: 6 bags.",
    "Break apart 6: 4 and 2.",
@@ -399,7 +399,7 @@
   "pic": {"first": true, "see": []}
  },
  "youdo-6": {
-  "goal": "We find: an answer that works.",
+  "goal": "We find: 3 facts with answers between 40 and 80.",
   "steps": [
    "4 × 10 = 40. That is too small.",
    "5 × 10 = 50, 6 × 10 = 60 and 7 × 10 = 70.",

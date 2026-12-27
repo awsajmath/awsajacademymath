@@ -1,5 +1,6 @@
 {
  "pre-2": {
+  "asks": {"n": 4, "2": "What is 2 more than 6?"},
   "goal": "We find: the next number in 2s: 4, 6, ?",
   "steps": [
    "Read 4, 6.",

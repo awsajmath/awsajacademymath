@@ -1,5 +1,6 @@
 {
  "pre-0": {
+  "asks": {"n": 4, "2": "What is 2 more than 8?"},
   "goal": "We find: the next number in 2s: 6, 8, ?",
   "steps": [
    "Read 6, 8.",
@@ -15,6 +16,7 @@
   "answer": "The next number is 10."
  },
  "pre-1": {
+  "asks": {"n": 4, "2": "What is 5 more than 15?"},
   "goal": "We find: the next number in 5s: 10, 15, ?",
   "steps": [
    "Read 10, 15.",
@@ -447,7 +449,7 @@
  },
  "youdo-8": {
   "asks": {"n": 4, "1": "1 ball is 2 goals. How many balls make 12 goals?"},
-  "goal": "We find: one that works.",
+  "goal": "We find: how many goals Ali and Sara have.",
   "steps": [
    "1 ball is 2 goals.",
    "Count in 2s to 12: 2, 4, 6, 8, 10, 12. That is 6 balls.",

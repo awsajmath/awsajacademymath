@@ -171,6 +171,7 @@
   "answer": "100,000 more than 274,815 is 374,815."
  },
  "wedo-3": {
+  "asks": {"n": 5, "3": "What did Faisal forget to do?"},
   "goal": "We decide: is 100 less than 2,062 equal to 2,962?",
   "steps": [
    "Hundreds: 0. We cannot take 1 hundred.",
@@ -456,6 +457,7 @@
   "fill": ["50,000"]
  },
  "youdo-8": {
+  "asks": {"n": 5, "3": "What did Khalid forget to do?"},
   "goal": "We decide: is 100 less than 5,038 equal to 5,938?",
   "steps": [
    "Hundreds: 0. We cannot take 1 hundred.",

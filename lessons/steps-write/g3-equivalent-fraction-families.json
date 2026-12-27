@@ -514,7 +514,7 @@
  },
  "youdo-9": {
   "asks": {"n": 4, "2": "Each fourth is now 2 parts. How many parts are shaded?"},
-  "goal": "We find: an answer that works.",
+  "goal": "We find: 3 different fractions equal to 3 fourths.",
   "steps": [
    "Split each fourth into 2 equal parts.",
    "Now there are 8 parts in all.",

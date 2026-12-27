@@ -189,7 +189,7 @@
  },
  "youdo-6": {
   "asks": {"n": 4, "2": "What time is 15 minutes before 5:00?"},
-  "goal": "We find: an answer that works.",
+  "goal": "We find: 3 times when the show could start.",
   "steps": [
    "Pick how long: 45 minutes.",
    "Count back 30 minutes: 5:00.",

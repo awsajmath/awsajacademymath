@@ -1,5 +1,6 @@
 {
  "wedo-0": {
+  "asks": {"n": 2, "0": "How many boxes are empty?"},
   "goal": "We find: what goes with 6 for 10.",
   "steps": [
    "There are 6 counters. 4 boxes are empty.",
@@ -240,6 +241,7 @@
   ]
  },
  "youdo-1": {
+  "asks": {"n": 2, "0": "How many boxes are empty?"},
   "goal": "We find: what goes with 3 for 10.",
   "steps": [
    "There are 3 counters. 7 boxes are empty.",

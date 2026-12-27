@@ -557,7 +557,7 @@
   "pic": {"make": [["Make 5 kg with counters: 5 thousands. 5 kg = 5,000 g.", {"k": "pv", "cols": "Th H T O", "cnt": [{"Th": 5}]}], ["Exchange 1 thousand for 10 hundreds. Now you can take hundreds away.", {"k": "pv", "cols": "Th H T O", "cnt": [{"Th": 4, "H": 10}]}], ["6 days use 2,700 g. Take away 2 thousands and 7 hundreds. Count what is left.", {"k": "pv", "cols": "Th H T O", "cnt": [{"Th": 2, "H": 3}]}]], "see": [["Read the story two times. Circle 5 kg, 450 g and 6 days.", {"k": "story", "nums": ["5 kg", "450 g each day", "6 days"], "q": "How many grams of rice are left?"}], ["The units are different. Change kg to g: 5 kg = 5,000 g.", {"k": "bar", "rows": [{"top": "5,000 g", "n": [5, 1000, "1 kg", "w"]}]}], ["Find the rice used in 6 days: 6 × 450 = 2,700 g.", [{"k": "bar", "rows": [{"top": "2,700 g", "n": [6, 450, "450", "o"]}]}, {"k": "eq", "rows": ["6 × 450 = 2,700"]}]], ["So take 2,700 away from 5,000. Write how many grams are left.", [{"k": "bar", "rows": [{"top": "5,000 g", "parts": [[2700, "2,700 used", "o"], [2300, "?", "g"]]}]}, {"k": "eq", "rows": ["5,000 − 2,700 = ?"]}]]]}
  },
  "youdo-11": {
-  "goal": "We find: an answer that works.",
+  "goal": "We find: 2 ways that Sara can buy pens and books.",
   "steps": [
    "2 books: 2 × 4.75 = 9.50.",
    "3 pens: 3 × 2.50 = 7.50.",

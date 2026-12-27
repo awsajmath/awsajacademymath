@@ -193,7 +193,7 @@
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  },
  "youdo-6": {
-  "goal": "We find: an answer that works.",
+  "goal": "We find: 3 new points after moving 6 squares in all.",
   "steps": [
    "Break 6 into 2 moves: 4 right and 2 down.",
    "x: −2 + 4 = 2.",
@@ -362,7 +362,7 @@
  },
  "youdo-7": {
   "asks": {"n": 4, "3": "Where is each vertex after the move?"},
-  "goal": "We find: one that works.",
+  "goal": "We find: the new vertices of the triangle.",
   "steps": [
    "Start on the left side, near the top.",
    "Draw a triangle: (−4, 1), (−2, 1) and (−4, 4).",

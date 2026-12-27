@@ -1,5 +1,6 @@
 {
  "warm-1": {
+  "asks": {"n": 5, "2": "What is 10 more than 60?"},
   "goal": "We find: the next 2 numbers in 10s: 40, 50, 60, ?, ?",
   "steps": [
    "Read 40, 50, 60.",

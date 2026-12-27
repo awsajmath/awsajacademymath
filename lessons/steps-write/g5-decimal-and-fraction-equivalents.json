@@ -506,7 +506,7 @@
  },
  "youdo-9": {
   "asks": {"n": 4, "1": "What is 6 tenths in simplest form?"},
-  "goal": "We find: an answer that works.",
+  "goal": "We find: 3 different fractions that equal 0.6.",
   "steps": [
    "0.6 is 6 tenths.",
    "Divide the top and the bottom by 2: 3 fifths.",

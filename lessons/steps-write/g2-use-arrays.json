@@ -581,7 +581,7 @@
   "answer": "The rows are not equal. 3 × 7 = 21."
  },
  "youdo-9": {
-  "goal": "We find: one that works.",
+  "goal": "We find: 2 multiplications for an array with 2 more columns.",
   "steps": [
    "Pick 3 rows.",
    "3 + 2 = 5, so draw 5 columns.",

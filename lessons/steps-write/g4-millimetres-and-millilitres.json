@@ -474,7 +474,7 @@
   }
  },
  "youdo-8": {
-  "goal": "We find: an answer that works.",
+  "goal": "We find: 3 lengths that the rope could be.",
   "steps": [
    "Pick a length between 3 m and 4 m: 3.5 m.",
    "1 m is 1,000 mm.",

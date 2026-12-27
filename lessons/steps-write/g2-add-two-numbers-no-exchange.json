@@ -31,6 +31,7 @@
   "answer": "The total is 26 dirhams."
  },
  "pre-1": {
+  "asks": {"n": 3, "1": "How many do we count from 4 to 9?"},
   "goal": "We find: 4 + ? = 9",
   "steps": [
    "The whole is 9. One part is 4.",
@@ -391,7 +392,7 @@
   "fill": ["6", "3", "8"]
  },
  "youdo-6": {
-  "goal": "We find: an answer that works.",
+  "goal": "We find: 2 numbers with a total greater than 700.",
   "steps": [
    "Pick hundreds that make 7: 4 and 3.",
    "Pick tens that make less than 10: 2 and 6.",

@@ -335,6 +335,7 @@
   "pic": {"first": true, "see": []}
  },
  "youdo-8": {
+  "asks": {"n": 4, "3": "How many children chose science?"},
   "goal": "We find: how many children chose science.",
   "steps": [
    "Find the Science row. The key: 1 circle = 2.",

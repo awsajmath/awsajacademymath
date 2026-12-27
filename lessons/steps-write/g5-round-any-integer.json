@@ -57,6 +57,7 @@
   "answer": "427,241 rounds to 400,000."
  },
  "ido-2": {
+  "asks": {"n": 4, "2": "Is 6,420,000 before or after the midpoint?"},
   "goal": "We find: 6,420,000 rounded to the nearest 1,000,000, and why.",
   "steps": [
    "6,420,000 is between 6,000,000 and 7,000,000.",
@@ -573,7 +574,7 @@
  },
  "youdo-11": {
   "asks": {"n": 4, "1": "Must the number be less than or more than 65,000?"},
-  "goal": "We find: an answer that works.",
+  "goal": "We find: 3 whole numbers that round to 65,000 and to 60,000.",
   "steps": [
    "Nearest 1,000 is 65,000: from 64,500 to 65,499.",
    "Nearest 10,000 is 60,000: it must be less than 65,000.",

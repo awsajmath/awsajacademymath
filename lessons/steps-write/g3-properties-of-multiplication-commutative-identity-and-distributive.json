@@ -372,7 +372,7 @@
  },
  "youdo-8": {
   "asks": {"n": 4, "1": "Turn 3 rows of 4. What rows do we have now?"},
-  "goal": "We find: one that works.",
+  "goal": "We find: 2 multiplications for the same array of 12 dots.",
   "steps": [
    "Draw 3 rows of 4 dots. That is 12.",
    "Turn the array. Now it has 4 rows of 3.",

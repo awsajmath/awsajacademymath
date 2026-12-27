@@ -1935,7 +1935,7 @@
   }
  },
  "youdo-7": {
-  "goal": "We find: one that works.",
+  "goal": "We find: where 1 more square makes 2 different perimeters.",
   "steps": [
    "Each shape starts with a perimeter of 8 cm.",
    "Fill the corner of the first shape. It is now 2 by 2.",
@@ -2264,7 +2264,7 @@
   ]
  },
  "youdo-8": {
-  "goal": "We find: one that works.",
+  "goal": "We find: 2 shapes with 6 sides and a perimeter of 16 cm.",
   "steps": [
    "Draw a side 5 cm across. Go up 1 cm.",
    "Go back 3 cm. Go up 2 cm.",

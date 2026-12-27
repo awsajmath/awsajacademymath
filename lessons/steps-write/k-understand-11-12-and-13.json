@@ -545,7 +545,7 @@
  },
  "youdo-11": {
   "asks": {"n": 4, "2": "How can rods and cubes show 12?"},
-  "goal": "We find: one that works.",
+  "goal": "We find: 2 different ways to draw 12.",
   "steps": [
    "12 is 1 ten and 2 ones.",
    "Way 1: draw a full ten frame and 2 counters.",

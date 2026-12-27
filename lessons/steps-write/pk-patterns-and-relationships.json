@@ -403,7 +403,7 @@
  },
  "youdo-3": {
   "asks": {"n": 4, "2": "What is double 3?"},
-  "goal": "We find: one that works.",
+  "goal": "We find: a rod to draw that is double the length.",
   "steps": [
    "Draw a rod 3 squares long.",
    "Double means 3 squares and 3 more squares.",

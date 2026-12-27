@@ -18,6 +18,7 @@
   "answer": "10 bundles of 10 straws make 100."
  },
  "ido-0": {
+  "asks": {"n": 4, "1": "What number comes just after 99?"},
   "goal": "We find: what comes after 99 when we count on from 97?",
   "steps": [
    "Start at 97. Read 98, 99.",
@@ -99,6 +100,7 @@
   "fill": ["11", "4", "114"]
  },
  "wedo-0": {
+  "asks": {"n": 4, "1": "What number comes just after 101?"},
   "goal": "We find: the missing numbers when we count on from 98.",
   "steps": [
    "Read 98, 99, 100, 101.",
@@ -261,6 +263,7 @@
   "fill": ["104", "105", "106"]
  },
  "youdo-1": {
+  "asks": {"n": 5, "3": "What number comes after 119?"},
   "goal": "We find: the missing numbers when we count on to 120.",
   "steps": [
    "Read 115, 116.",
@@ -300,6 +303,7 @@
   ]
  },
  "exit-0": {
+  "asks": {"n": 5, "2": "What number comes after 99?"},
   "goal": "We find: the missing numbers when we count on from 96.",
   "steps": [
    "Read 96, 97.",
@@ -393,6 +397,7 @@
   "fill": ["118", "117", "116"]
  },
  "youdo-5": {
+  "asks": {"n": 5, "1": "What number comes after 109?"},
   "goal": "We find: the missing numbers on the track.",
   "steps": [
    "Read 108, 109.",

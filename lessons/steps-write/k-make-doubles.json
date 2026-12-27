@@ -181,6 +181,7 @@
   "answer": "Double 7 is 14."
  },
  "youdo-5": {
+  "asks": {"n": 4, "3": "How many dots are in each part?"},
   "goal": "We find: the same number twice that makes 8.",
   "steps": [
    "Draw a box with 2 equal parts.",
@@ -501,7 +502,7 @@
   ]
  },
  "youdo-9": {
-  "goal": "We find: an answer that works.",
+  "goal": "We find: 3 doubles that are less than 10.",
   "steps": [
    "Pick 2.",
    "Make the same again: 2 and 2.",

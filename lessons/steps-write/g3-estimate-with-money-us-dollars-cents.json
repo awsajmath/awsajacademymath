@@ -354,6 +354,7 @@
   "keep": [{"k": "rnd", "rd": {"kind": "list", "it": [["QR 3.60", 0], ["QR 4.45", 0], ["QR 4.50", 0], ["QR 3.49", 0]], "target": "QR 4"}, "at": "start"}, {"k": "rnd", "rd": {"kind": "list", "it": [["QR 3.60", 0], ["QR 4.45", 0], ["QR 4.50", 0], ["QR 3.49", 0]], "target": "QR 4"}, "at": 0}, {"k": "rnd", "rd": {"kind": "list", "it": [["QR 3.60", 0], ["QR 4.45", 0], ["QR 4.50", 0], ["QR 3.49", 0]], "target": "QR 4"}, "at": 1}, {"k": "rnd", "rd": {"kind": "list", "it": [["QR 3.60", 0], ["QR 4.45", 0], ["QR 4.50", 0], ["QR 3.49", 0]], "target": "QR 4"}, "at": 2}, {"k": "rnd", "rd": {"kind": "list", "it": [["QR 3.60", 0], ["QR 4.45", 0], ["QR 4.50", 0], ["QR 3.49", 0]], "target": "QR 4"}, "at": 3}, {"k": "rnd", "rd": {"kind": "list", "it": [["QR 3.60", 0], ["QR 4.45", 0], ["QR 4.50", 0], ["QR 3.49", 0]], "target": "QR 4"}, "at": 4}, {"k": "rnd", "rd": {"kind": "list", "it": [["QR 3.60", 0], ["QR 4.45", 0], ["QR 4.50", 0], ["QR 3.49", 0]], "target": "QR 4"}, "at": "end"}]
  },
  "youdo-6": {
+  "asks": {"n": 10, "7": "What is the total of the rounded prices?"},
   "goal": "We decide: is QR 12 enough for the 3 things?",
   "steps": [
    "QR 5.85: circle the ones digit, 5. Its neighbor is 8.",
@@ -377,7 +378,7 @@
   "keep": [{"k": "rnd", "rd": {"kind": "est", "it": [["QR 5.85", 0], ["QR 2.10", 0], ["QR 3.90", 0]], "op": "+"}, "at": 0}, {"k": "rnd", "rd": {"kind": "est", "it": [["QR 5.85", 0], ["QR 2.10", 0], ["QR 3.90", 0]], "op": "+"}, "at": 1}, {"k": "rnd", "rd": {"kind": "est", "it": [["QR 5.85", 0], ["QR 2.10", 0], ["QR 3.90", 0]], "op": "+"}, "at": 2}, {"k": "rnd", "rd": {"kind": "est", "it": [["QR 5.85", 0], ["QR 2.10", 0], ["QR 3.90", 0]], "op": "+"}, "at": 3}, {"k": "rnd", "rd": {"kind": "est", "it": [["QR 5.85", 0], ["QR 2.10", 0], ["QR 3.90", 0]], "op": "+"}, "at": 4}, {"k": "rnd", "rd": {"kind": "est", "it": [["QR 5.85", 0], ["QR 2.10", 0], ["QR 3.90", 0]], "op": "+"}, "at": 5}, {"k": "rnd", "rd": {"kind": "est", "it": [["QR 5.85", 0], ["QR 2.10", 0], ["QR 3.90", 0]], "op": "+"}, "at": 6}, {"k": "rnd", "rd": {"kind": "est", "it": [["QR 5.85", 0], ["QR 2.10", 0], ["QR 3.90", 0]], "op": "+"}, "at": 7}, {"k": "rnd", "rd": {"kind": "est", "it": [["QR 5.85", 0], ["QR 2.10", 0], ["QR 3.90", 0]], "op": "+"}, "at": 7}, {"k": "rnd", "rd": {"kind": "est", "it": [["QR 5.85", 0], ["QR 2.10", 0], ["QR 3.90", 0]], "op": "+"}, "at": "end"}]
  },
  "youdo-7": {
-  "goal": "We find: an answer that works.",
+  "goal": "We find: 3 prices that leave about QR 8 change.",
   "steps": [
    "20 − 8 = 12, so the price is about QR 12.",
    "QR 11 and 70 dh has more than 50 dh.",
@@ -426,6 +427,7 @@
   }
  },
  "wedo-2": {
+  "asks": {"n": 4, "2": "Is the real cost more or less than the estimate?"},
   "goal": "We decide: is QR 10 enough for the 2 things?",
   "steps": [
    "QR 6 and 95 dh is about QR 7.",

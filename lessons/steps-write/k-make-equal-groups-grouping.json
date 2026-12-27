@@ -246,7 +246,7 @@
  },
  "youdo-6": {
   "asks": {"n": 4, "1": "Does 7 have any left over?"},
-  "goal": "We find: an answer that works.",
+  "goal": "We decide: which numbers make groups of 2 with 0 left.",
   "steps": [
    "6 makes 3 groups of 2. Circle 6.",
    "7 has 1 left over.",

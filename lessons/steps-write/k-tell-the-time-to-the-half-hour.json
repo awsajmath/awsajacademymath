@@ -494,7 +494,7 @@
  },
  "youdo-9": {
   "asks": {"n": 4, "2": "Where does the hour hand go?"},
-  "goal": "We find: one that works.",
+  "goal": "We find: 2 different half past times to draw.",
   "steps": [
    "Pick half past 3.",
    "Draw the minute hand to 6.",

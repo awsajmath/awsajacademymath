@@ -157,7 +157,7 @@
   "mid": {"3": ["2"]}
  },
  "youdo-12": {
-  "goal": "We find: an answer that works.",
+  "goal": "We find: the 2 digits that leave no remainder.",
   "steps": [
    "12 × 30 = 360. What is left ends in 8.",
    "12 × 4 = 48 and 12 × 9 = 108 end in 8.",

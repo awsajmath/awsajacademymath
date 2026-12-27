@@ -502,7 +502,7 @@
   }
  },
  "youdo-6": {
-  "goal": "We find: one that works.",
+  "goal": "We find: side lengths for an L shape to draw.",
   "steps": [
    "Draw the long sides: 9 across and 6 up.",
    "Make a step at the top. The top parts are 4 and 5.",

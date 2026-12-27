@@ -486,7 +486,7 @@
  },
  "youdo-7": {
   "asks": {"n": 4, "2": "Line B is longer than line A. How much more?"},
-  "goal": "We find: one that works.",
+  "goal": "We find: how long to draw line B.",
   "steps": [
    "Start at 0. Draw line A to 2 inches.",
    "Start at 0 again. Go to 2 inches.",

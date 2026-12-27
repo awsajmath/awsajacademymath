@@ -3,7 +3,9 @@
   "warm-3": {"k": 2, "ask": "Look at 6. Is it 4 or less, or 5 or more?", "n": 6, "step": "Look at 6. Is it 4 or less, or 5 or more? 6 is 5 or more. Up the score.", "w": "531f3351"},
   "wedo-1": {"k": 2, "ask": "What are the next two hundreds digits?", "n": 4, "step": "Next the hundreds are 5, then 6.", "w": "e72a43f8"},
   "youdo-10": {"k": 1, "ask": "Which digit changes when we add 1,000?", "n": 4, "step": "The thousands digit goes up 1: 53,300.", "w": "7ba4807e"},
-  "youdo-7": {"k": 1, "ask": "What is 1 more ten than 6 tens?", "n": 4, "step": "Find the tens: 6. Add 1: 7.", "w": "7a39fb12"}
+  "youdo-7": {"k": 1, "ask": "What is 1 more ten than 6 tens?", "n": 4, "step": "Find the tens: 6. Add 1: 7.", "w": "7a39fb12"},
+  "wedo-3": {"k": 3, "ask": "What did Faisal forget to do?", "n": 5, "step": "Faisal did not exchange the thousand.", "w": "79b4c9b0"},
+  "youdo-8": {"k": 3, "ask": "What did Khalid forget to do?", "n": 5, "step": "Khalid did not exchange the thousand.", "w": "4fd78574"}
  },
  "g4-3d-shapes": {
   "warm-1": {"k": 1, "ask": "Is 130° more or less than a right angle?", "n": 3, "step": "130° is more than 90°.", "w": "2b6da1e2"},
@@ -69,6 +71,9 @@
   "warm-1": {"k": 2, "ask": "Look at 8. Is it 4 or less, or 5 or more?", "n": 6, "step": "Look at 8. Is it 4 or less, or 5 or more? 8 is 5 or more. Up the score.", "w": "e304236a"},
   "pre-1": {"k": 1, "ask": "How many equal parts make the whole when we say fifths?", "n": 3, "step": "Fifths: the whole has 5 equal parts.", "w": "ad9d306e"},
   "wedo-3": {"k": 1, "ask": "What is 1⁄6 of 30? Is the sentence true?", "n": 3, "step": "1/6 of 30: 30 ÷ 6 = 5. 5 = 5: true.", "w": "480b413c"}
+ },
+ "g4-calculate-angles-around-a-point": {
+  "wedo-3": {"k": 1, "ask": "What mistake did Jassim make?", "n": 4, "step": "Jassim used 180: 180 − 130 = 50. That is for a straight line.", "w": "eeb290f0"}
  },
  "g4-calculate-angles-on-a-straight-line": {
   "pre-0": {"k": 2, "ask": "How can we find 1 of 4 equal parts of 360°?", "n": 4, "step": "Share 360° into 4 equal parts: 360 ÷ 4.", "w": "d3b5cc11"},
@@ -297,7 +302,8 @@
  "g4-convert-improper-fractions-to-mixed-numbers": {
   "pre-0": {"k": 2, "ask": "How many equal parts are in the whole circle?", "n": 3, "step": "So 4 fourths make 1 whole.", "w": "f92f612b"},
   "pre-1": {"k": 2, "ask": "Which one has a whole number and a fraction?", "n": 4, "step": "2 1/3 has the whole number 2 and the fraction 1/3.", "w": "a051f1e0"},
-  "youdo-8": {"k": 1, "ask": "1 whole is 4 fourths. How many fourths are 2 wholes?", "n": 4, "step": "2 wholes are 8 fourths.", "w": "3045687d"}
+  "youdo-8": {"k": 1, "ask": "1 whole is 4 fourths. How many fourths are 2 wholes?", "n": 4, "step": "2 wholes are 8 fourths.", "w": "3045687d"},
+  "warm-2": {"k": 1, "ask": "What times 3 makes 51?", "n": 4, "step": "Try 3: 3 × 17 = 51.", "w": "8cd6f74a"}
  },
  "g4-convert-mixed-numbers-to-improper-fractions": {
   "pre-0": {"k": 2, "ask": "How many equal parts are in the whole circle?", "n": 3, "step": "So 6 sixths make one whole.", "w": "df716deb"},
@@ -336,7 +342,13 @@
   "youdo-2": {"k": 4, "ask": "What is 1 less than 0?", "n": 5, "step": "So −5, −4, −3, −2, −1, 0. The missing numbers are −3 and −1.", "w": "ef01a0e8"},
   "youdo-4": {"k": 4, "ask": "We are at 0. How many more jumps down do we need?", "n": 6, "step": "5 is 1 and 4. Jump down 4 more, 1 at a time, below 0.", "w": "7b118dfc"},
   "youdo-5": {"k": 1, "ask": "We are at 0. How many more do we count back?", "n": 3, "step": "6 is 4 and 2. There are 2 more to count.", "w": "4f066602"},
-  "youdo-9": {"k": 2, "ask": "Where is 0 in the count: first, last or inside?", "n": 4, "step": "0 is not first and not last.", "w": "5b721b71"}
+  "youdo-9": {"k": 2, "ask": "Where is 0 in the count: first, last or inside?", "n": 4, "step": "0 is not first and not last.", "w": "5b721b71"},
+  "exit-0": {"k": 1, "ask": "How do the numbers change in each box?", "n": 5, "step": "The numbers go down 1 for each box.", "w": "4cd55c92"},
+  "ido-0": {"k": 1, "ask": "Do the numbers go up or down?", "n": 5, "step": "The numbers go down 1 for each box.", "w": "ac965097"},
+  "ido-1": {"k": 1, "ask": "Do the numbers go up or down?", "n": 5, "step": "The numbers go up 1 for each box.", "w": "4a61540e"},
+  "wedo-0": {"k": 3, "ask": "What sign do we write for numbers below 0?", "n": 5, "step": "Below 0, the numbers are negative. Write the − sign.", "w": "48164b01"},
+  "youdo-0": {"k": 3, "ask": "What sign do we write for numbers below 0?", "n": 5, "step": "Below 0, the numbers are negative. Write the − sign.", "w": "0fd959f0"},
+  "youdo-7": {"k": 1, "ask": "How many counts are left after we reach 0?", "n": 3, "step": "5 − 3 = 2, and 2 counts are left.", "w": "616a4c01"}
  },
  "g4-count-through-zero-in-multiples": {
   "warm-2": {"k": 2, "ask": "Look at 7. Is it 4 or less, or 5 or more?", "n": 6, "step": "Look at 7. Is it 4 or less, or 5 or more? 7 is 5 or more. Up the score.", "w": "87269f8c"},
@@ -351,7 +363,9 @@
   "exit-0": {"k": 1, "ask": "How much do we go down from 8 to 4?", "n": 5, "step": "The numbers go down 4 for each box.", "w": "ab7ae111"},
   "exit-1": {"k": 1, "ask": "How much do the numbers go up each time?", "n": 5, "step": "The numbers go up 5 for each box.", "w": "7bbe8370"},
   "youdo-1": {"k": 1, "ask": "How much do we go up for each box?", "n": 5, "step": "The numbers go up 4 for each box.", "w": "2326ca5e"},
-  "youdo-2": {"k": 1, "ask": "How much more is each number than the one before?", "n": 5, "step": "The numbers go up 2 for each box.", "w": "04d6adcb"}
+  "youdo-2": {"k": 1, "ask": "How much more is each number than the one before?", "n": 5, "step": "The numbers go up 2 for each box.", "w": "04d6adcb"},
+  "pre-0": {"k": 2, "ask": "What number is 1 less than 0?", "n": 3, "step": "So 2, 1, 0, −1. The next number is −1.", "w": "50988c33"},
+  "youdo-3": {"k": 1, "ask": "How much do the numbers go down each time?", "n": 5, "step": "The numbers go down 6 for each box.", "w": "4e452ca5"}
  },
  "g4-cube-numbers": {
   "pre-0": {"k": 1, "ask": "How many are in 3 rows of 3?", "n": 3, "step": "3 × 3 is 3 rows of 3: 3, 6, 9.", "w": "10de1c0e"},
@@ -579,7 +593,10 @@
   "youdo-1": {"k": 2, "ask": "Do any numbers from 3 to 12 work?", "n": 4, "step": "3 to 12 do not work. 13 is in a pair already. Stop.", "w": "58c22cf0"},
   "youdo-2": {"k": 4, "ask": "Why can 70 not be a factor of 35?", "n": 6, "step": "3 and 10 leave a remainder. 70 is bigger than 35. No.", "w": "473ca9e9"},
   "youdo-6": {"k": 4, "ask": "Which numbers between 30 and 40 are left?", "n": 5, "step": "So Maryam's number could be 31 or 37.", "w": "eca47b75"},
-  "youdo-5": {"k": 2, "ask": "Is there a remainder when we divide 32 by 5?", "n": 5, "step": "32 ÷ 5 = 6 r 2. There is a remainder. False.", "w": "0e741033"}
+  "youdo-5": {"k": 2, "ask": "Is there a remainder when we divide 32 by 5?", "n": 5, "step": "32 ÷ 5 = 6 r 2. There is a remainder. False.", "w": "0e741033"},
+  "wedo-1": {"k": 1, "ask": "How many jumps of 6 land on 42?", "n": 3, "step": "We land on 42 after 7 jumps.", "w": "46297f38"},
+  "exit-0": {"k": 3, "ask": "Which number works after 3?", "n": 6, "step": "4 and 5 do not work. Try 6: 6 × 9 = 54.", "w": "bf74b931"},
+  "youdo-4": {"k": 2, "ask": "How many jumps of 7 land on 56?", "n": 4, "step": "We land on 56 after 8 jumps.", "w": "1e51a0bd"}
  },
  "g4-find-emergent-features-e-g-units-digit-cycle": {
   "warm-2": {"k": 2, "ask": "Look at 9. Is it 4 or less, or 5 or more?", "n": 6, "step": "Look at 9. Is it 4 or less, or 5 or more? 9 is 5 or more. Up the score.", "w": "e2415cee"},
@@ -737,7 +754,8 @@
   "youdo-3": {"k": 0, "ask": "Which place do we compare first?", "n": 3, "step": "Look at the ones: 3 and 3. They are the same.", "w": "89b94cdf"}
  },
  "g4-multi-step-word-problems-divide-and-interpret-the-remainder": {
-  "warm-3": {"k": 1, "ask": "Must the missing number be more or less than 38?", "n": 3, "step": "To keep the total the same, the missing number is 3 less than 38.", "w": "8504e4d4"}
+  "warm-3": {"k": 1, "ask": "Must the missing number be more or less than 38?", "n": 3, "step": "To keep the total the same, the missing number is 3 less than 38.", "w": "8504e4d4"},
+  "warm-1": {"k": 1, "ask": "How many jumps of 7 land on 42?", "n": 3, "step": "We land on 42 after 6 jumps.", "w": "a16c4c6b"}
  },
  "g4-multiples": {
   "warm-0": {"k": 2, "ask": "Look at 7. Is it 4 or less, or 5 or more?", "n": 6, "step": "Look at 7. Is it 4 or less, or 5 or more? 7 is 5 or more. Up the score.", "w": "39a20bfa"},
@@ -896,7 +914,8 @@
   "youdo-4": {"k": 2, "ask": "Does 0.698 have more or fewer tenths than 0.700?", "n": 5, "step": "0.71: hundredths 1 and 0. Greater. 0.698: tenths 6 and 7. Less.", "w": "6d74cbcc"},
   "youdo-5": {"k": 3, "ask": "Which has more hundredths: 0.25 or 0.205?", "n": 5, "step": "0.25 and 0.205: write 0.25 as 0.250. Hundredths: 5 and 0. 0.25 is greater. False.", "w": "ad5942ee"},
   "youdo-7": {"k": 1, "ask": "Which is more: 8 tenths or 7 tenths?", "n": 4, "step": "Tenths: 8 and 7. 8 tenths is more than 7 tenths.", "w": "33a7548e"},
-  "youdo-8": {"k": 1, "ask": "Which has fewer tenths: 3.125 or 3.2?", "n": 4, "step": "Compare the tenths: 1 tenth is less than 2 tenths.", "w": "609d3624"}
+  "youdo-8": {"k": 1, "ask": "Which has fewer tenths: 3.125 or 3.2?", "n": 4, "step": "Compare the tenths: 1 tenth is less than 2 tenths.", "w": "609d3624"},
+  "pre-0": {"k": 1, "ask": "Which is less, 6 or 8?", "n": 3, "step": "6 is less than 8.", "w": "d135cc92"}
  },
  "g4-order-and-compare-decimals-same-number-of-decimal-places": {
   "ido-0": {"k": 3, "ask": "Which is greater: 7 tenths or 1 tenth?", "n": 5, "step": "7 is greater than 1.", "w": "ae73a634"},
@@ -915,7 +934,9 @@
   "youdo-7": {"k": 1, "ask": "Which columns are the same in both numbers?", "n": 5, "step": "The ones and tenths are the same.", "w": "4fb23454"},
   "youdo-8": {"k": 3, "ask": "Is 0.583 less than 0.583?", "n": 5, "step": "Try 8: 0.583 is not less than 0.583. No.", "w": "d4e241fb"},
   "ido-1": {"k": 1, "ask": "Which of the 4 numbers is the smallest?", "n": 4, "step": "Compare the tenths of all 4: 0.481 has 4 tenths. It is the smallest.", "w": "a0fd3630"},
-  "exit-0": {"k": 1, "ask": "Which is more, 5 hundredths or 1 hundredth?", "n": 4, "step": "5 is more than 1: 0.756 > 0.719.", "w": "2557f660"}
+  "exit-0": {"k": 1, "ask": "Which is more, 5 hundredths or 1 hundredth?", "n": 4, "step": "5 is more than 1: 0.756 > 0.719.", "w": "2557f660"},
+  "pre-0": {"k": 1, "ask": "Which is less, 2 or 4?", "n": 3, "step": "2 is less than 4.", "w": "0646f12c"},
+  "pre-2": {"k": 0, "ask": "Which number has hundreds?", "n": 3, "step": "Only 205 has hundreds.", "w": "a77810d2"}
  },
  "g4-order-fractions-less-than-1": {
   "pre-0": {"k": 3, "ask": "Which is more: 3 parts or 9 parts?", "n": 5, "step": "Compare the shaded parts: 9 is more than 3.", "w": "e9cc5503"},
@@ -1038,7 +1059,8 @@
   "youdo-1": {"k": 2, "ask": "When can we stop looking for factors of 14?", "n": 5, "step": "3 to 6 do not work. 7 is in a pair already. Stop.", "w": "90a0b29c"},
   "youdo-2": {"k": 2, "ask": "Can 2 smaller numbers multiply to make 21?", "n": 5, "step": "21 = 3 × 7. 4 factors: 1, 3, 7, 21. False.", "w": "5c69c115"},
   "youdo-7": {"k": 1, "ask": "Does 2, 3 or 5 divide 13 exactly?", "n": 4, "step": "2, 3 and 5 do not divide 13.", "w": "cf3663d6"},
-  "exit-1": {"k": 2, "ask": "Are 4 and 10 prime? How do you know?", "n": 4, "step": "4 = 2 × 2. 10 = 2 × 5. Not prime.", "w": "057cd629"}
+  "exit-1": {"k": 2, "ask": "Are 4 and 10 prime? How do you know?", "n": 4, "step": "4 = 2 × 2. 10 = 2 × 5. Not prime.", "w": "057cd629"},
+  "exit-0": {"k": 3, "ask": "What are all the factors we found?", "n": 5, "step": "Count the factors: 1, 3, 5 and 15. A prime has exactly 2 factors.", "w": "0cbcec86"}
  },
  "g4-problem-solving-with-coordinates": {
   "warm-1": {"k": 2, "ask": "Look at 6. Is it 4 or less, or 5 or more?", "n": 6, "step": "Look at 6. Is it 4 or less, or 5 or more? 6 is 5 or more. Up the score.", "w": "e2f6bc02"},
@@ -1228,7 +1250,8 @@
   "pre-1": {"k": 2, "ask": "Look at 4. Is it 4 or less, or 5 or more?", "n": 6, "step": "Look at 4. Is it 4 or less, or 5 or more? 4 is 4 or less. Let it rest.", "w": "de76d87b"},
   "warm-1": {"k": 3, "ask": "Do we say 14 when we count in 3s?", "n": 6, "step": "14 is between 12 and 15. No.", "w": "08bba7a3"},
   "warm-3": {"k": 1, "ask": "What time is 10 minutes after 3:50?", "n": 4, "step": "3:50 and 10 minutes more is 4:00.", "w": "5692fdd9"},
-  "ido-2": {"k": 2, "ask": "How far is each estimate from 12,091?", "n": 4, "step": "12,100 is 9 away from 12,091. 12,000 is 91 away.", "w": "1797a5f8"}
+  "ido-2": {"k": 2, "ask": "How far is each estimate from 12,091?", "n": 4, "step": "12,100 is 9 away from 12,091. 12,000 is 91 away.", "w": "1797a5f8"},
+  "youdo-6": {"k": 1, "ask": "Which number can we pick that rounds to 30?", "n": 4, "step": "Pick a number that rounds to 30: 32.", "w": "d0805173"}
  },
  "g4-round-to-the-nearest-10-100-or-1000": {
   "pre-0": {"k": 2, "ask": "Look at 8. Is it 4 or less, or 5 or more?", "n": 6, "step": "Look at 8. Is it 4 or less, or 5 or more? 8 is 5 or more. Up the score.", "w": "c1fd34f6"},
@@ -1513,7 +1536,9 @@
   "youdo-4": {"k": 1, "ask": "Is A to the left or right of 0?", "n": 4, "step": "A is to the left of 0. The number has a minus sign.", "w": "a48afb11"},
   "youdo-5": {"k": 4, "ask": "We went down 4. How many more do we go down?", "n": 6, "step": "6 is 4 and 2. Jump down 2 more, 1 at a time, below 0.", "w": "2570d597"},
   "youdo-7": {"k": 2, "ask": "Which is greater: the number nearer 0 or further from 0?", "n": 4, "step": "The number nearer 0 is greater here.", "w": "759d1f8f"},
-  "youdo-8": {"k": 1, "ask": "Which is colder: −2 or −7?", "n": 4, "step": "−7 is farther below 0, so it is colder.", "w": "a6431bcb"}
+  "youdo-8": {"k": 1, "ask": "Which is colder: −2 or −7?", "n": 4, "step": "−7 is farther below 0, so it is colder.", "w": "a6431bcb"},
+  "pre-0": {"k": 2, "ask": "What number is 1 less than 1?", "n": 3, "step": "So 3, 2, 1, 0. The next number is 0.", "w": "7e5b5d62"},
+  "youdo-2": {"k": 3, "ask": "What sign do we write for numbers below 0?", "n": 5, "step": "Below 0, the numbers are negative. Write the − sign.", "w": "70d57cec"}
  },
  "g4-understand-percentages": {
   "pre-0": {"k": 2, "ask": "How many squares are there in the columns and extras together?", "n": 3, "step": "So 23 out of 100 are shaded.", "w": "c7566f6e"},

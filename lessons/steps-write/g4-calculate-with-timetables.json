@@ -283,7 +283,7 @@
  },
  "youdo-7": {
   "asks": {"n": 4, "1": "The trip takes 1 h 15 min. When does this bus get to the Library?"},
-  "goal": "We find: one that works.",
+  "goal": "We find: bus times that make a trip of 1 h 15 min.",
   "steps": [
    "Pick a start: 08:10.",
    "1 hour later is 09:10. 15 minutes more is 09:25.",

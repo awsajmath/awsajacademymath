@@ -426,7 +426,7 @@
   "ask": "A pencil costs 15 dh. Dana pays QR 1. Lulwa says: “The change is 95 dh.” True or false? Explain. {True|*False} // The change is [85] dh. I know because [15 + 85 = 100]."
  },
  "youdo-9": {
-  "goal": "We find: an answer that works.",
+  "goal": "We find: 2 prices that leave more than 50 dh change.",
   "steps": [
    "QR 1 is 100 dh.",
    "Pick a price: 30 dh.",

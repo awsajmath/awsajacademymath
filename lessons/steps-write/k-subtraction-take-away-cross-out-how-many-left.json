@@ -421,7 +421,7 @@
  },
  "youdo-7": {
   "asks": {"n": 4, "2": "How many have no cross?"},
-  "goal": "We find: an answer that works.",
+  "goal": "We find: how many there are now.",
   "steps": [
    "First there are 8 apples.",
    "Cross out 3 apples.",

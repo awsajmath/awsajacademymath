@@ -390,7 +390,8 @@
   }
  },
  "youdo-3": {
-  "goal": "We find: one that works.",
+  "asks": {"n": 3, "2": "Which cup holds more?"},
+  "goal": "We decide: which cup holds more.",
   "steps": [
    "Color a small cup.",
    "Look for a bigger cup.",
@@ -406,7 +407,7 @@
  },
  "youdo-4": {
   "asks": {"n": 4, "2": "How do we draw a bigger cup?"},
-  "goal": "We find: one that works.",
+  "goal": "We find: a bigger cup and a smaller cup to draw.",
   "steps": [
    "Look at the cup in the middle.",
    "Draw a smaller cup. It holds less.",

@@ -659,7 +659,7 @@
  },
  "youdo-10": {
   "asks": {"n": 4, "1": "Which factors can my number not have?"},
-  "goal": "We find: an answer that works.",
+  "goal": "We find: 3 numbers whose only common factor with 8 is 1.",
   "steps": [
    "Factors of 8: 1, 2, 4, 8.",
    "My number cannot have 2, 4 or 8 as a factor.",

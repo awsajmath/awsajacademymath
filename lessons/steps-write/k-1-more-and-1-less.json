@@ -340,6 +340,7 @@
   "keep": [0, 1, {"k": "gk", "p": [["nl", 9, 15, 1, {"j": [[12, 13, "1 more"]], "m": {"12": "b", "13": "b"}, "l": 1}], ["eq", "13 is 1 more than {b:12}.", 32], ["eq", "12 is 1 less than {b:13}.", 32]]}]
  },
  "youdo-9": {
+  "asks": {"n": 4, "1": "What number comes after 13?"},
   "goal": "We find: 2 ways that work.",
   "steps": [
    "Point to 13.",

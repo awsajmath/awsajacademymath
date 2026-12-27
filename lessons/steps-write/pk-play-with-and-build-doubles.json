@@ -373,7 +373,7 @@
   }
  },
  "youdo-3": {
-  "goal": "We find: an answer that works.",
+  "goal": "We find: 2 doubles that the cards make.",
   "steps": [
    "Try 2. 2 and 2 make 4. Card 4 is here.",
    "Try 3. 3 and 3 make 6. Card 6 is here.",
@@ -389,7 +389,7 @@
   "pic": {"first": true, "see": [], "write": [{"k": "own"}, {"k": "own"}, [{"k": "own"}, {"k": "eq", "rows": ["Double 2 is 4.", "Double 3 is 6."]}]]}
  },
  "youdo-4": {
-  "goal": "We find: one that works.",
+  "goal": "We find: a double to draw on both wings.",
   "steps": [
    "Draw 4 spots on one wing.",
    "Draw 4 spots on the other wing.",

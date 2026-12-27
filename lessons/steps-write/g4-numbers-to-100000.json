@@ -550,7 +550,7 @@
  },
  "youdo-12": {
   "asks": {"n": 4, "1": "The 6 is worth 60. Which place is it in?"},
-  "goal": "We find: an answer that works.",
+  "goal": "We find: 3 numbers that my 5-digit number could be.",
   "steps": [
    "3,000 means 3 in the thousands place.",
    "60 means 6 in the tens place.",

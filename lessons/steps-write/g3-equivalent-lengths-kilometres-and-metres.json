@@ -429,7 +429,7 @@
  },
  "youdo-9": {
   "asks": {"n": 4, "2": "How many m are in 3 km?"},
-  "goal": "We find: an answer that works.",
+  "goal": "We find: 3 lengths to write in 2 ways.",
   "steps": [
    "Pick more than 50 m and less than 500 m: 200 m.",
    "The length is 3 km 200 m.",

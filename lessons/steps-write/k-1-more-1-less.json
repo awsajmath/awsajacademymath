@@ -326,7 +326,8 @@
   "answer": "1 more than 34 is 35, and the ones digit changed."
  },
  "youdo-9": {
-  "goal": "We find: an answer that works.",
+  "asks": {"n": 4, "1": "What number comes after 35?"},
+  "goal": "We find: two numbers where one is 1 more.",
   "steps": [
    "Look at 35.",
    "Say the next number: 36.",
@@ -465,7 +466,7 @@
  },
  "youdo-11": {
   "asks": {"n": 4, "1": "What number is just before 34?"},
-  "goal": "We find: an answer that works.",
+  "goal": "We find: the numbers that are 1 less and 1 more.",
   "steps": [
    "Use cards 3 and 4. Make 34.",
    "Just before 34 is 33.",

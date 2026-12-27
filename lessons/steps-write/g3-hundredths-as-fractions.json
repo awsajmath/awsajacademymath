@@ -425,7 +425,7 @@
  },
  "youdo-9": {
   "asks": {"n": 4, "2": "Which number is between 30 and 40?"},
-  "goal": "We find: an answer that works.",
+  "goal": "We find: 3 fractions between 3 tenths and 4 tenths.",
   "steps": [
    "3 tenths = 30 hundredths.",
    "4 tenths = 40 hundredths.",

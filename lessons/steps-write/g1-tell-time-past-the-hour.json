@@ -461,7 +461,7 @@
  },
  "youdo-7": {
   "asks": {"n": 4, "1": "The minute hand is on 3. How many minutes past 4?"},
-  "goal": "We find: one that works.",
+  "goal": "We find: the minutes past for quarter past and half past.",
   "steps": [
    "Quarter past 4: the minute hand is on 3.",
    "Count in 5s: 5, 10, 15 minutes past 4.",
@@ -480,7 +480,7 @@
  },
  "youdo-8": {
   "asks": {"n": 4, "2": "The minute hand is on 3. How many minutes past 8?"},
-  "goal": "We find: an answer that works.",
+  "goal": "We find: times the bus can come, counting in 5s.",
   "steps": [
    "Minute hand on 1: 5 minutes past 8.",
    "On 2: 10 minutes past 8.",

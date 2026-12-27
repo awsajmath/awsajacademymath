@@ -445,7 +445,7 @@
  },
  "youdo-9": {
   "asks": {"n": 4, "2": "B is 600 mL. How much water can A have?"},
-  "goal": "We find: one that works.",
+  "goal": "We find: 2 amounts over half a liter, with more in A.",
   "steps": [
    "Half a liter is 500 mL.",
    "Color B to 600 mL.",

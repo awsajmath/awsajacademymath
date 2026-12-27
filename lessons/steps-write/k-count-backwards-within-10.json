@@ -15,6 +15,7 @@
   "answer": "The next number is 20."
  },
  "ido-0": {
+  "asks": {"n": 4, "1": "What is 1 less than 3?"},
   "goal": "We find: 5, 4, 3, ?, ?",
   "steps": [
    "Each tower is 1 cube less.",
@@ -110,6 +111,7 @@
   "fill": ["4"]
  },
  "wedo-1": {
+  "asks": {"n": 5, "2": "What is 1 less than 8?"},
   "goal": "We find: count back from 10. Write the numbers.",
   "steps": [
    "Read 10, 9, 8.",
@@ -306,6 +308,7 @@
   "keep": [{"k": "gk", "p": [["trk", ["5", "6", "?", "8", "9", "10"], {"now": 3}]]}, {"k": "line", "lo": 5, "hi": 10, "step": 1, "lab": [5, 6, 8, 9, 10], "jumps": [[8, 7, "−1"]], "ask": [7]}, {"k": "gk", "p": [["trk", ["5", "6", "?", "8", "9", "10"], {"now": 2}]]}, {"k": "gk", "p": [["trk", ["5", "6", "7", "8", "9", "10"], {"now": 2}]]}]
  },
  "youdo-3": {
+  "asks": {"n": 5, "2": "What is 1 less than 4?"},
   "goal": "We find: the missing numbers on the track.",
   "steps": [
    "Read 5, 4.",
@@ -338,6 +341,7 @@
   "answer": "Before 4 is 3."
  },
  "youdo-5": {
+  "asks": {"n": 5, "2": "What is 1 less than 8?"},
   "goal": "We find: the missing numbers on the track.",
   "steps": [
    "Read 9, 8.",
@@ -370,6 +374,7 @@
   "answer": "8 comes before 9."
  },
  "youdo-7": {
+  "asks": {"n": 6, "2": "What is 1 less than 7?"},
   "goal": "We find: count back from 7 to 3.",
   "steps": [
    "Start at 7.",
@@ -388,7 +393,7 @@
  },
  "youdo-8": {
   "asks": {"n": 4, "1": "Is the start greater or less than 6?"},
-  "goal": "We find: an answer that works.",
+  "goal": "We find: 2 numbers that Noor could start on.",
   "steps": [
    "Put a finger on 6.",
    "Noor comes back to 6 from a greater number.",

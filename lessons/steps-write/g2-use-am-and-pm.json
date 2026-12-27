@@ -282,7 +282,7 @@
  },
  "youdo-6": {
   "asks": {"n": 4, "2": "Is 11:00 in the morning a.m. or p.m.?"},
-  "goal": "We find: an answer that works.",
+  "goal": "We find: 3 times between 9:30 a.m. and 1:15 p.m.",
   "steps": [
    "The time must be after 9:30 in the morning.",
    "11:00 in the morning is after 9:30.",
@@ -516,7 +516,7 @@
  },
  "youdo-8": {
   "asks": {"n": 4, "2": "Is 7:00 p.m. in the morning or in the evening?"},
-  "goal": "We find: an answer that works.",
+  "goal": "We find: what I do at 7:00 in the morning and evening.",
   "steps": [
    "7:00 a.m. is in the morning.",
    "In the morning I eat breakfast.",

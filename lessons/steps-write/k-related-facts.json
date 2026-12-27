@@ -420,7 +420,7 @@
   "answer": "14 + 3 = 17. Circle 17."
  },
  "youdo-6": {
-  "goal": "We find: an answer that works.",
+  "goal": "We find: an addition and a subtraction with our number.",
   "steps": [
    "Pick 6.",
    "10 + 6 = 16. The whole is 16.",
@@ -438,7 +438,7 @@
  },
  "youdo-7": {
   "asks": {"n": 4, "1": "What is 8 take away 5?"},
-  "goal": "We find: an answer that works.",
+  "goal": "We find: the 3 other facts for 5 + 3 = 8.",
   "steps": [
    "Turn the parts around: 3 + 5 = 8.",
    "Start with the whole. Take away 5: 8 − 5 = 3.",

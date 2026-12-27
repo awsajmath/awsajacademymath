@@ -393,7 +393,7 @@
  },
  "youdo-3": {
   "asks": {"n": 4, "1": "Where else can the cat go?"},
-  "goal": "We find: one that works.",
+  "goal": "We find: a different place for the cat in each picture.",
   "steps": [
    "Draw a cat on the bench.",
    "Pick a new place: under the bench.",
@@ -410,7 +410,7 @@
  },
  "youdo-4": {
   "asks": {"n": 4, "2": "Where does the ball go now?"},
-  "goal": "We find: one that works.",
+  "goal": "We find: the same place for the ball in both pictures.",
   "steps": [
    "Draw a ball in front of the tree.",
    "Look at the second picture. Find the tree.",

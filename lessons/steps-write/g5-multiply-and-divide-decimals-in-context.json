@@ -378,7 +378,7 @@
   }
  },
  "youdo-6": {
-  "goal": "We find: an answer that works.",
+  "goal": "We find: a price for 1 key ring and the profit on 8.",
   "steps": [
    "Choose a price for 1: QR 0.90.",
    "Find the money for 8: 0.90 × 8 = 7.20.",

@@ -171,7 +171,7 @@
   "answer": "Bars to 3, 6, 4 and 1: Red 3, Blue 6, Yellow 4 and Green 1."
  },
  "youdo-6": {
-  "goal": "We find: one that works.",
+  "goal": "We find: how tall to draw the bar for each pet.",
   "steps": [
    "Pick Cat: 4 votes. Draw a bar up to 4.",
    "Dog has 2 more: 4 + 2 = 6.",
@@ -260,6 +260,7 @@
   "answer": "Red is 5."
  },
  "youdo-2": {
+  "asks": {"n": 4, "3": "How many children chose Rabbit?"},
   "goal": "We find: how many children chose Rabbit.",
   "steps": [
    "Find the Rabbit bar.",
@@ -455,7 +456,7 @@
   "fill": ["5"]
  },
  "youdo-7": {
-  "goal": "We find: an answer that works.",
+  "goal": "We find: 3 bars that show 15 votes in all.",
   "steps": [
    "Pick 2 bars: Run 4 and Swim 6. That is 10 votes.",
    "15 − 10 = 5 votes are left.",

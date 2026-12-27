@@ -300,7 +300,7 @@
  },
  "youdo-7": {
   "asks": {"n": 4, "2": "How do we get from 250 to 25?"},
-  "goal": "We find: an answer that works.",
+  "goal": "We find: both ways to make 25 from 2.5.",
   "steps": [
    "2.5 to 25 is 1 place left in all.",
    "Try × 10²: 2 places left. We get 250.",

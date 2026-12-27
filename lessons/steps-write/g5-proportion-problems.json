@@ -510,7 +510,7 @@
   "keep": [1, 2, 3, [{"k": "dline", "top": ["erasers", 0, 4, 12], "bot": ["QR", 0, 2, 6], "at": [0, 4, 12], "jumps": [[2, 1, "÷ 3"], [2, 1, "÷ 3", "b"]]}, {"k": "cards", "items": ["a) QR 3", "b) QR 0.50", "c) QR 18", "d) QR 2"], "now": [3]}]]
  },
  "youdo-10": {
-  "goal": "We find: an answer that works.",
+  "goal": "We find: 2 signs with a cheaper juice price for Shop B.",
   "steps": [
    "Shop A: 10 ÷ 5 = QR 2 for 1 juice.",
    "Shop B must be less than QR 2 for 1 juice. Choose QR 1.50.",

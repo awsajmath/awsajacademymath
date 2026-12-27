@@ -746,7 +746,7 @@
   "answer": "476 + 315 = 791."
  },
  "youdo-8": {
-  "goal": "We find: an answer that works.",
+  "goal": "We find: 3 cube numbers between 20 and 220.",
   "steps": [
    "Try 3³.",
    "3 × 3 = 9.",

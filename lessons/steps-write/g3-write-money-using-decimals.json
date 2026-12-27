@@ -272,7 +272,7 @@
   "keep": [{"k": "gk", "p": [["opt", ["a) QR 0.25", "b) 25 hundredths of QR 1", "c) QR 25", "d) QR 0.52"], {"per": 2}]]}, 0, 1, 2, 3, {"k": "gk", "p": [["t", "a) and b) are 25 dh. c) is 25 riyals. d) is 52 dh.", "n", 24], ["opt", ["a) QR 0.25", "b) 25 hundredths of QR 1", "c) QR 25", "d) QR 0.52"], {"per": 2, "z": 24}]]}]
  },
  "youdo-6": {
-  "goal": "We find: an answer that works.",
+  "goal": "We find: 3 amounts of money that Sara could have.",
   "steps": [
    "Pick 2 coins: 0.50 and 0.25.",
    "50 + 25 = 75 dh.",

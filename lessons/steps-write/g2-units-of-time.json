@@ -302,7 +302,7 @@
   }
  },
  "youdo-6": {
-  "goal": "We find: an answer that works.",
+  "goal": "We find: 3 times that Sara's run could take.",
   "steps": [
    "1 minute is 60 seconds.",
    "Pick 10 more seconds: 60 + 10 = 70.",
@@ -606,7 +606,7 @@
  },
  "youdo-9": {
   "asks": {"n": 4, "2": "What do we do that takes hours?"},
-  "goal": "We find: an answer that works.",
+  "goal": "We find: a thing I do in seconds, minutes and hours.",
   "steps": [
    "Seconds are very short: clap 5 times.",
    "Minutes are longer: eat lunch.",

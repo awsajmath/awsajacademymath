@@ -458,7 +458,7 @@
  },
  "youdo-6": {
   "asks": {"n": 4, "1": "What size could an angle a little smaller than 90° be?"},
-  "goal": "We find: one that works.",
+  "goal": "We find: 2 angles to draw near 90°, and about how big.",
   "steps": [
    "Think of a right angle. It is 90°.",
    "Close it a little: about 80°.",
@@ -561,7 +561,7 @@
   ]
  },
  "youdo-8": {
-  "goal": "We find: an answer that works.",
+  "goal": "We find: 3 good estimates for the angle.",
   "steps": [
    "A right angle is 90°.",
    "Half of 90° is 45°.",

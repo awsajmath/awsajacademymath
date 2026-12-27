@@ -444,7 +444,7 @@
   "mid": {"1": ["12", null, null, null]}
  },
  "youdo-7": {
-  "goal": "We find: an answer that works.",
+  "goal": "We find: 3 different values with 1 pair of parentheses.",
   "steps": [
    "Put ( ) around 8 − 2.",
    "8 − 2 = 6.",

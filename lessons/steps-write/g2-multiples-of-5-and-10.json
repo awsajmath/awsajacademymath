@@ -5129,7 +5129,7 @@
  },
  "youdo-6": {
   "asks": {"n": 4, "2": "Which ones digits can a number in the “neither” box not have?"},
-  "goal": "We find: an answer that works.",
+  "goal": "We find: a number greater than 50 for each box.",
   "steps": [
    "5s, not 10s: the ones digit is 5. Pick 65.",
    "5s and 10s: the ones digit is 0. Pick 80.",

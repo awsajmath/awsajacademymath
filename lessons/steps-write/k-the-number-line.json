@@ -338,6 +338,7 @@
   ]
  },
  "exit-0": {
+  "asks": {"n": 4, "2": "How many jumps is it from 4 to 9?"},
   "goal": "We find: the number 3, and the jumps from 4 to 9.",
   "steps": [
    "Start at 0. Count 0, 1, 2, 3. Circle 3.",
@@ -503,7 +504,7 @@
  },
  "youdo-8": {
   "asks": {"n": 4, "2": "Jump 3 left from 5. Where now?"},
-  "goal": "We find: an answer that works.",
+  "goal": "We find: 2 numbers that I can land on.",
   "steps": [
    "Start on 5. Jump right: 6, 7, 8.",
    "I land on 8.",

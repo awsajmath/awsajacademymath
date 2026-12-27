@@ -442,7 +442,7 @@
  },
  "youdo-8": {
   "asks": {"n": 4, "1": "Which 2 places are still empty?"},
-  "goal": "We find: an answer that works.",
+  "goal": "We find: 3 numbers with 4 tens, 0 tenths and 6 thousandths.",
   "steps": [
    "Put 4 in the tens. Put 0 in the tenths. Put 6 in the thousandths.",
    "The ones and the hundredths are empty.",

@@ -1,5 +1,6 @@
 {
  "warm-3": {
+  "asks": {"n": 5, "2": "What is 5 more than 15?"},
   "goal": "We find: the next 2 numbers in 5s: 5, 10, 15, ?, ?",
   "steps": [
    "Read 5, 10, 15.",

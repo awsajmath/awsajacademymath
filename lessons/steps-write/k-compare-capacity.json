@@ -444,7 +444,7 @@
  },
  "youdo-9": {
   "asks": {"n": 4, "2": "What number is less than 5?"},
-  "goal": "We find: an answer that works.",
+  "goal": "We find: how many cups B could hold.",
   "steps": [
    "A holds 5 cups.",
    "B holds less than 5 cups.",

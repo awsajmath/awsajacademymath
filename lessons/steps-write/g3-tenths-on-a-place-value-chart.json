@@ -280,7 +280,7 @@
  },
  "youdo-7": {
   "asks": {"n": 4, "2": "After the exchange, how many ones and tenths are there?"},
-  "goal": "We find: an answer that works.",
+  "goal": "We find: 3 different ways to make 3.2.",
   "steps": [
    "3.2 is 3 ones and 2 tenths.",
    "Exchange 1 one for 10 tenths.",
@@ -494,7 +494,7 @@
   "note": "The numbers are only in the card's picture; they are read from it and checked against the key."
  },
  "youdo-10": {
-  "goal": "We find: an answer that works.",
+  "goal": "We find: 3 decimals with a tenths digit 3 more than the ones.",
   "steps": [
    "Pick 2 ones.",
    "3 more than 2 is 5, so there are 5 tenths.",

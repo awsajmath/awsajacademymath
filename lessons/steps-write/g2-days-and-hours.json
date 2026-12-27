@@ -168,7 +168,7 @@
   "answer": "72 hours = 3 days."
  },
  "youdo-6": {
-  "goal": "We find: an answer that works.",
+  "goal": "We find: 3 numbers of hours the trip could take.",
   "steps": [
    "2 days: 24 + 24 = 48 hours.",
    "3 days: 48 + 24 = 72 hours.",

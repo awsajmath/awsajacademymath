@@ -275,7 +275,7 @@
  },
  "youdo-7": {
   "asks": {"n": 4, "1": "Where must the y-axis go in the rectangle?"},
-  "goal": "We find: one that works.",
+  "goal": "We find: the vertices of a rectangle that reflects onto itself.",
   "steps": [
    "The left half must land on the right half.",
    "So the y-axis goes through the middle.",

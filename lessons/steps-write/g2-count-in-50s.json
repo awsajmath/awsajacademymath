@@ -74,6 +74,7 @@
   ]
  },
  "wedo-0": {
+  "asks": {"n": 4, "2": "What is 50 more than 200?"},
   "goal": "We find: how many pencils? 50, 100, 150, 200, ?",
   "steps": [
    "Read the counts: 50, 100, 150, 200.",
@@ -90,6 +91,7 @@
   "answer": "There are 250 pencils."
  },
  "wedo-1": {
+  "asks": {"n": 5, "3": "What is 50 more than 300?"},
   "goal": "We find: the missing numbers on the track in 50s.",
   "steps": [
    "Start at 0. Jump +50 each box.",

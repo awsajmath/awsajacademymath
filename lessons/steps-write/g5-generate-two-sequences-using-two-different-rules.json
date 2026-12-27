@@ -446,7 +446,7 @@
  },
  "youdo-7": {
   "asks": {"n": 4, "1": "Add 6 each time from 0. What is the 5th term?"},
-  "goal": "We find: an answer that works.",
+  "goal": "We find: 2 adding rules with a 5th term that fits.",
   "steps": [
    "The 1st term is 0. The 5th term is 4 jumps later.",
    "Try Add 6: 0, 6, 12, 18, 24.",

@@ -286,7 +286,7 @@
   "keep": [-1, 2, {"k": "gk", "p": [["tbl", [["", "kg", "g"], ["flour", "3", "200"], ["sugar", "1", "600"], ["total", "4", "?"]], {"hl": [[1, 2], [2, 2], [3, 2]]}]]}, {"k": "gk", "p": [["tbl", [["", "kg", "g"], ["flour", "3", "200"], ["sugar", "1", "600"], ["total", "4", "800"]], {"hl": [[3, 1], [3, 2]]}], ["opt", ["2 kg 400 g", "4 kg 200 g", ["4 kg 800 g", "now"], "5 kg 800 g"], {"per": 2}]]}]
  },
  "youdo-6": {
-  "goal": "We find: an answer that works.",
+  "goal": "We find: 3 pairs of masses that are 500 g apart.",
   "steps": [
    "Pick the light bag: 200 g.",
    "The heavy bag is 500 g more.",

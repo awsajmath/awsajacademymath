@@ -245,6 +245,7 @@
   "answer": "The arrow points to 3."
  },
  "exit-0": {
+  "asks": {"n": 4, "2": "What number does the arrow point to?"},
   "goal": "We find: the number at the arrow, and 1 more.",
   "steps": [
    "The line starts at 10. Each mark is 1 more.",
@@ -385,7 +386,7 @@
  },
  "youdo-8": {
   "asks": {"n": 4, "2": "What number is 1 before 10?"},
-  "goal": "We find: one that works.",
+  "goal": "We find: 2 numbers greater than 5 for our arrows.",
   "steps": [
    "Count the marks from 0 to 5.",
    "The next mark is 6. Draw an arrow.",
@@ -616,7 +617,7 @@
  },
  "youdo-13": {
   "asks": {"n": 4, "2": "What number comes after 17?"},
-  "goal": "We find: an answer that works.",
+  "goal": "We find: 3 hidden numbers in a row.",
   "steps": [
    "Cover 3 numbers. I see 14 and then 18.",
    "Count on from 14: 15, 16, 17.",

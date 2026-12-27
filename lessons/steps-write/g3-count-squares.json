@@ -445,7 +445,7 @@
  },
  "youdo-8": {
   "asks": {"n": 4, "1": "We have 1 square. How many more make 5?"},
-  "goal": "We find: an answer that works.",
+  "goal": "We find: a shape to draw with an area of 5 squares.",
   "steps": [
    "2 half squares make 1 square.",
    "I need 4 more squares to make 5.",

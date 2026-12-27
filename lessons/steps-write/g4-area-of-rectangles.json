@@ -292,7 +292,7 @@
   "answer": "a), b) and d) have an area of 24 square cm."
  },
  "youdo-7": {
-  "goal": "We find: one that works.",
+  "goal": "We find: two rectangles where B is 2 times A.",
   "steps": [
    "Draw A with 2 rows of 3. The area is 6 squares.",
    "2 × 6 = 12, so B has 12 squares.",

@@ -299,6 +299,7 @@
   "answer": "34 + 25 = 59."
  },
  "warm-3": {
+  "asks": {"n": 4, "2": "How many more than 60 is 86?"},
   "goal": "We find: 86 − ? = 60",
   "steps": [
    "We take away the gap between 60 and 86.",

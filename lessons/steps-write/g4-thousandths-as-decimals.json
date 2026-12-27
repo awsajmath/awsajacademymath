@@ -504,7 +504,7 @@
  },
  "youdo-9": {
   "asks": {"n": 4, "1": "Which card can be the tenths?"},
-  "goal": "We find: an answer that works.",
+  "goal": "We find: 2 ways to make a sum less than 0.5.",
   "steps": [
    "5 tenths or 7 tenths is too much.",
    "Use 2 for the tenths.",

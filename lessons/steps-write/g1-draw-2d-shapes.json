@@ -398,7 +398,7 @@
  },
  "youdo-7": {
   "asks": {"n": 4, "3": "What can we call a shape like this?"},
-  "goal": "We find: one that works.",
+  "goal": "We find: 2 different shapes to draw with 4 sides.",
   "steps": [
    "Draw 4 dots.",
    "Join them with 4 straight lines.",

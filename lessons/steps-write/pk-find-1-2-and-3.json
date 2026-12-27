@@ -444,7 +444,7 @@
  },
  "youdo-5": {
   "asks": {"n": 3, "1": "Which things make a group of 3?"},
-  "goal": "We find: an answer that works.",
+  "goal": "We find: a group of 2 and a group of 3.",
   "steps": [
    "Count the balls: 1, 2. Circle them.",
    "Count the apples: 1, 2, 3. Color them.",
@@ -460,7 +460,7 @@
  },
  "youdo-6": {
   "asks": {"n": 4, "1": "How else can we show 2?"},
-  "goal": "We find: one that works.",
+  "goal": "We find: 2 different cards to draw that show 2.",
   "steps": [
    "Draw 2 dots on the first card.",
    "Draw 2 fish on the second card.",

@@ -429,6 +429,7 @@
   "answer": "The number is 526."
  },
  "youdo-8": {
+  "asks": {"n": 4, "1": "How far do we jump back from 759 to 753?"},
   "goal": "We find: the missing numbers in 759 − ? = 753 and 231 + ? = 238.",
   "steps": [
    "Only the ones digits change. Look at them.",

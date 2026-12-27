@@ -362,7 +362,7 @@
   "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["15 < ? ÷ 4 < 20"]}]], "write": [{"k": "eq", "rows": ["15 < ? ÷ 4 < 20"]}, {"k": "eq", "rows": ["15 < ? ÷ 4 < 20"]}, {"k": "eq", "rows": ["15 < ? ÷ 4 < 20"]}, {"k": "eq", "rows": ["15 < 64 ÷ 4 < 20", "15 < 68 ÷ 4 < 20", "15 < 72 ÷ 4 < 20", "15 < 76 ÷ 4 < 20"]}]}
  },
  "youdo-7": {
-  "goal": "We find: an answer that works.",
+  "goal": "We find: 2 different ways to break apart 72.",
   "steps": [
    "Break apart 72 into 40 and 32.",
    "40 ÷ 4 = 10.",

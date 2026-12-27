@@ -2284,7 +2284,7 @@
   "ask": "43 + 25 = 68. Use it. Add in columns. // 430 + 250 = [680]"
  },
  "youdo-8": {
-  "goal": "We find: an answer that works.",
+  "goal": "We find: matching additions with ones, tens and hundreds.",
   "steps": [
    "Pick a fact: 3 + 4 = 7.",
    "Say it in tens: 3 tens + 4 tens = 7 tens.",

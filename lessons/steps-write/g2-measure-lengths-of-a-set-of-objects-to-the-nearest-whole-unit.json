@@ -467,7 +467,7 @@
  },
  "youdo-7": {
   "asks": {"n": 4, "1": "Line 1 stops before 5. Where can line 2 stop?"},
-  "goal": "We find: one that works.",
+  "goal": "We find: 2 different lines to draw, each about 5 cm long.",
   "steps": [
    "Start line 1 at 0. Stop a little before 5.",
    "Start line 2 at 0. Stop a little after 5.",

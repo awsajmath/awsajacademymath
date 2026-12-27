@@ -503,7 +503,7 @@
  },
  "youdo-11": {
   "asks": {"n": 4, "2": "10 is done. How many more to 15?"},
-  "goal": "We find: an answer that works.",
+  "goal": "We find: the ten and the ones in the number.",
   "steps": [
    "Pick 15.",
    "Fill the first ten frame: 10.",

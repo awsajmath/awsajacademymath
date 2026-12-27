@@ -420,7 +420,7 @@
   "ask": "Maryam says 10 − 2 = 9. True or false? {True|*False} // 10 − 2 = [8]"
  },
  "youdo-9": {
-  "goal": "We find: an answer that works.",
+  "goal": "We find: an addition and a subtraction that make 5.",
   "steps": [
    "Pick 1 to add. 1 before 5 is 4. 4 + 1 = 5.",
    "Pick 2 to take away.",

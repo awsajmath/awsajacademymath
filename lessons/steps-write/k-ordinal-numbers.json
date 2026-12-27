@@ -689,6 +689,7 @@
   }
  },
  "exit-0": {
+  "asks": {"n": 4, "1": "Which one is 3rd in line?"},
   "goal": "We find: the 3rd one and the last one.",
   "steps": [
    "Start at the front. The flag shows the front.",
@@ -725,7 +726,7 @@
  },
  "youdo-9": {
   "asks": {"n": 4, "2": "What position is the last box?"},
-  "goal": "We find: one that works.",
+  "goal": "We find: where the circles go in a row of 5 shapes.",
   "steps": [
    "Start at the front. Count 1st, 2nd.",
    "Draw a circle in the 2nd box.",

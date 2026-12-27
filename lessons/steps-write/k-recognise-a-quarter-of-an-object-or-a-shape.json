@@ -443,7 +443,7 @@
  },
  "youdo-9": {
   "asks": {"n": 4, "2": "How else can we make 4 equal parts?"},
-  "goal": "We find: an answer that works.",
+  "goal": "We find: different ways to cut a square into fourths.",
   "steps": [
    "Draw 1 line down the middle.",
    "Draw 1 line across the middle. There are 4 equal parts.",
@@ -461,7 +461,7 @@
  },
  "youdo-10": {
   "asks": {"n": 4, "2": "How can we make the others different?"},
-  "goal": "We find: one that works.",
+  "goal": "We find: 3 different ways to color one fourth.",
   "steps": [
    "Each rectangle has 4 equal parts.",
    "Color the 1st part in the first rectangle.",

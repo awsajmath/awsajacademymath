@@ -513,7 +513,7 @@
  },
  "youdo-7": {
   "asks": {"n": 4, "2": "What kind of side can close this shape?"},
-  "goal": "We find: one that works.",
+  "goal": "We find: 2 shapes with 1 horizontal side and 1 vertical side.",
   "steps": [
    "Draw a horizontal side: straight across.",
    "Draw a vertical side: straight down from one end.",

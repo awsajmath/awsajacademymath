@@ -16,6 +16,7 @@
   "answer": "1 ten = 10 ones."
  },
  "pre-2": {
+  "asks": {"n": 5, "2": "What can we exchange 1 ten for?"},
   "goal": "We find: 73 = 60 + ?",
   "steps": [
    "73 = 70 + 3.",

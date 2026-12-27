@@ -268,7 +268,7 @@
  },
  "youdo-6": {
   "asks": {"n": 4, "1": "How many tenths are 80 hundredths?"},
-  "goal": "We find: an answer that works.",
+  "goal": "We find: 3 different fractions that equal 80%.",
   "steps": [
    "80% is 80 out of 100.",
    "80 hundredths = 8 tenths.",

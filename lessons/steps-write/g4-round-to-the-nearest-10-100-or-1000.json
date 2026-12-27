@@ -576,7 +576,7 @@
  },
  "youdo-12": {
   "asks": {"n": 4, "1": "Which of these numbers also round to 700?"},
-  "goal": "We find: an answer that works.",
+  "goal": "We find: 3 numbers that round to 650 and to 700.",
   "steps": [
    "Numbers from 645 to 654 round to 650.",
    "To round to 700, the number must be 650 or more.",
@@ -593,7 +593,7 @@
  },
  "youdo-13": {
   "asks": {"n": 4, "2": "Is 298 closer to 200 or 300?"},
-  "goal": "We find: an answer that works.",
+  "goal": "We find: 3 numbers that round to the same answer both ways.",
   "steps": [
    "Pick a number close to 300: 298.",
    "Nearest 10: 298 is closer to 300 than to 290.",

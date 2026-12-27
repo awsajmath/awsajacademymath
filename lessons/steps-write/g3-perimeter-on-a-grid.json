@@ -109,7 +109,7 @@
   "answer": "The perimeter is 18 cm."
  },
  "youdo-6": {
-  "goal": "We find: one that works.",
+  "goal": "We find: 2 rectangles to draw, with perimeters 4 cm apart.",
   "steps": [
    "Draw A: 3 cm by 2 cm. 3 + 2 + 3 + 2 = 10 cm.",
    "B must be 10 + 4 = 14 cm.",

@@ -336,7 +336,7 @@
  },
  "youdo-7": {
   "asks": {"n": 4, "3": "How do we write 43 hundredths as a decimal?"},
-  "goal": "We find: an answer that works.",
+  "goal": "We find: a fraction and a decimal for the shaded part.",
   "steps": [
    "Shade 4 full columns. That is 40 squares.",
    "Shade 3 more squares: 43 squares.",

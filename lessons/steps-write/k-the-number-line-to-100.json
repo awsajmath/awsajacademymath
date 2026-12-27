@@ -104,6 +104,7 @@
   "answer": "The arrows point to 73, 79 and 81."
  },
  "ido-2": {
+  "asks": {"n": 4, "2": "Is 72 more or less than 50?"},
   "goal": "We find: the missing numbers, and the arrow for 72.",
   "steps": [
    "The line goes from 0 to 100. It goes up in 10s.",
@@ -308,7 +309,7 @@
  },
  "youdo-6": {
   "asks": {"n": 4, "1": "Count from 80. Where is the arrow?"},
-  "goal": "We find: one that works.",
+  "goal": "We find: 2 numbers between 80 and 90 for our arrows.",
   "steps": [
    "Draw an arrow at a mark.",
    "Count from 80: 81, 82, 83.",

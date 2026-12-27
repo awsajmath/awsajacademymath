@@ -35,6 +35,7 @@
   "answer": "8 × 7 = 56."
  },
  "ido-1": {
+  "asks": {"n": 5, "1": "What are the coordinates of B?"},
   "goal": "We find: the coordinates of B, and where C (8, 5) goes.",
   "steps": [
    "B is on the y-axis. Do not go across: 0 across. Go up to 8.",
@@ -6693,7 +6694,7 @@
    "n": 4,
    "3": "We have 3 corners of the square. Where is the last one?"
   },
-  "goal": "We find: one that works.",
+  "goal": "We find: the other 3 corners of 2 different squares.",
   "steps": [
    "Start at (4, 4). Choose sides of 3.",
    "Go across 3: (7, 4).",
@@ -9058,6 +9059,7 @@
   }
  },
  "exit-0": {
+  "asks": {"n": 5, "1": "What are the coordinates of A?"},
   "goal": "We find: the coordinates of A, and where B (2, 7) goes.",
   "steps": [
    "Start at 0. Go 9 across to get under A. The first number is 9.",

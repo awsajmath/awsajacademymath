@@ -103,7 +103,7 @@
  },
  "youdo-7": {
   "asks": {"n": 4, "2": "The tree is the whole. What are 2 of its parts?"},
-  "goal": "We find: an answer that works.",
+  "goal": "We find: a whole thing to draw and 2 of its parts.",
   "steps": [
    "Pick a whole thing: a tree.",
    "Draw the tree.",

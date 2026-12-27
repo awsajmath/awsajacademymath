@@ -456,7 +456,7 @@
  },
  "youdo-5": {
   "asks": {"n": 4, "2": "How many more make 8?"},
-  "goal": "We find: one that works.",
+  "goal": "We find: 2 parts that make the whole 8.",
   "steps": [
    "The whole is 8.",
    "Draw 5 counters in one part.",

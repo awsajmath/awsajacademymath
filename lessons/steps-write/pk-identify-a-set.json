@@ -466,7 +466,7 @@
  },
  "youdo-6": {
   "asks": {"n": 4, "2": "Which colors must the second set be?"},
-  "goal": "We find: one that works.",
+  "goal": "We find: 2 sets that match, with 3 colors.",
   "steps": [
    "Color the first set red, blue and yellow.",
    "Look at the first set.",

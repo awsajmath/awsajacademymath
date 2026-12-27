@@ -177,6 +177,7 @@
   "answer": "The long hand points to 12. The short hand points to 1."
  },
  "exit-0": {
+  "asks": {"n": 4, "1": "What time does the first clock show?"},
   "goal": "We find: the time, and the hands for 11 o’clock.",
   "steps": [
    "First clock: the long hand is on 12. That means o’clock.",
@@ -364,7 +365,7 @@
  },
  "youdo-6": {
   "asks": {"n": 4, "1": "Where can the hour hand point?"},
-  "goal": "We find: an answer that works.",
+  "goal": "We find: a time when the minute hand is on 12.",
   "steps": [
    "The minute hand is on 12. It is an o’clock time.",
    "The hour hand can point to any number.",
@@ -507,7 +508,7 @@
  },
  "youdo-9": {
   "asks": {"n": 4, "2": "Where does the hour hand go?"},
-  "goal": "We find: one that works.",
+  "goal": "We find: 2 o'clock times when I am at school.",
   "steps": [
    "I am at school at 9 o’clock.",
    "Draw the minute hand to 12.",

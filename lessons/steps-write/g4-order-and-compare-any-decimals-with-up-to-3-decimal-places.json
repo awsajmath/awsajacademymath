@@ -1,5 +1,6 @@
 {
  "pre-0": {
+  "asks": {"n": 3, "1": "Which is less, 6 or 8?"},
   "goal": "We find: < or > for 965 and 987.",
   "steps": [
    "The hundreds are the same. Compare the tens: 6 and 8.",

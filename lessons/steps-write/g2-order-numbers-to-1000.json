@@ -484,7 +484,7 @@
  },
  "youdo-8": {
   "asks": {"n": 4, "2": "Which is the smallest: 8, 2 or 5 hundreds?"},
-  "goal": "We find: an answer that works.",
+  "goal": "We find: numbers to make with 3 cards, smallest to greatest.",
   "steps": [
    "Make 3 numbers: 852, 258 and 528.",
    "Look at the hundreds: 8, 2 and 5.",

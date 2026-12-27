@@ -713,7 +713,7 @@
  },
  "youdo-10": {
   "asks": {"n": 4, "2": "Which number can we pick between 10 and 20?"},
-  "goal": "We find: an answer that works.",
+  "goal": "We find: 3 numbers that the missing numerator could be.",
   "steps": [
    "1 hundredth = 10 thousandths.",
    "2 hundredths = 20 thousandths.",

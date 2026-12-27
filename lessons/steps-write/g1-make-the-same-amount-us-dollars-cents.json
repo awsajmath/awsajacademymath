@@ -1,5 +1,6 @@
 {
  "warm-2": {
+  "asks": {"n": 5, "2": "What is 2 more than 16?"},
   "goal": "We find: the next 2 numbers in 2s: 12, 14, 16, ?, ?",
   "steps": [
    "Read 12, 14, 16.",
@@ -282,7 +283,7 @@
  },
  "youdo-6": {
   "asks": {"n": 4, "2": "Which coins are the same as one 10 dh coin?"},
-  "goal": "We find: one that works.",
+  "goal": "We find: 3 ways to make 35 dh with coins.",
   "steps": [
    "Start with 25 dh. 10 more is needed.",
    "One 10 dh coin makes 35 dh: 25 + 10.",

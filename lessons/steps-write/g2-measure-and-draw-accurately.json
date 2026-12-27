@@ -328,7 +328,7 @@
   "keep": [{"k": "gk", "p": [["ruler", 10, {"o": [0, 1, "10 mm"], "u": "cm", "mm": 1}]]}, 0, {"k": "gk", "p": [["bar", [["", [[10, "10", "r"], [10, "10", "r"], [10, "10", "r"], [10, "10", "r"], [10, "10", "r"], [10, "10", "r"], [10, "10", "r"], [10, "10", "r"]]]], {"top": "80 mm", "under": "8 cm"}]]}, 3, {"k": "gk", "p": [["ruler", 10, {"o": [0, 8, "80 mm"], "u": "cm", "mm": 1}]]}]
  },
  "youdo-6": {
-  "goal": "We find: an answer that works.",
+  "goal": "We find: a rectangle to draw that is 2 cm longer than wide.",
   "steps": [
    "Pick the width: 4 cm.",
    "The length is 2 cm more: 4 + 2 = 6.",
@@ -345,7 +345,7 @@
   "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["? cm long and 4 cm wide"]}]]], "write": [[{"k": "own", "marks": [["path", "M414 65v152", "r"], ["t", 462, 141, "4 cm", "k", 28]]}, {"k": "eq", "rows": ["? cm long and 4 cm wide"]}], [{"k": "own", "marks": [["path", "M186 65h228", "r"], ["path", "M414 65v152", "r"], ["t", 300, 41, "6 cm", "k", 28], ["t", 462, 141, "4 cm", "k", 28]]}, {"k": "eq", "rows": ["? cm long and 4 cm wide"]}], [{"k": "own", "marks": [["path", "M186 65h228", "r"], ["path", "M414 65v152", "r"], ["t", 300, 41, "6 cm", "k", 28], ["t", 462, 141, "4 cm", "k", 28], ["dot", 187.3, 65.7, "r"], ["dot", 414.5, 65.7, "r"]]}, {"k": "eq", "rows": ["? cm long and 4 cm wide"]}], [{"k": "own", "marks": [["path", "M186 65h228", "r"], ["path", "M414 65v152", "r"], ["path", "M414 217h-228v-152", "r"], ["t", 300, 41, "6 cm", "k", 28], ["t", 462, 141, "4 cm", "k", 28]]}, {"k": "eq", "rows": ["6 cm long and 4 cm wide"]}]]}
  },
  "youdo-7": {
-  "goal": "We find: an answer that works.",
+  "goal": "We find: 2 lines that are 10 cm long together.",
   "steps": [
    "Pick line A: 6 cm.",
    "10 − 6 = 4.",

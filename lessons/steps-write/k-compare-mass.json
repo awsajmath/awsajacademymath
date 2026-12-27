@@ -66,6 +66,7 @@
   "note": "The numbers are only in the picture; they are taken from the guide and key."
  },
  "ido-1": {
+  "asks": {"n": 4, "3": "Which one is heavier?"},
   "goal": "We find: how many cubes, and which is heavier.",
   "steps": [
    "Count the cubes for the pear: 4.",
@@ -170,6 +171,7 @@
   "note": "The numbers are only in the picture; they are taken from the guide and key."
  },
  "exit-0": {
+  "asks": {"n": 4, "3": "Which one is lighter?"},
   "goal": "We find: how many cubes, and which is lighter.",
   "steps": [
    "Count the cubes for the can: 5.",
@@ -356,7 +358,7 @@
  },
  "youdo-6": {
   "asks": {"n": 4, "1": "What is lighter than a book?"},
-  "goal": "We find: one that works.",
+  "goal": "We find: 1 lighter thing and 1 heavier thing to draw.",
   "steps": [
    "Think of a book in my hand.",
    "A pencil is lighter. Draw it.",
@@ -512,7 +514,8 @@
   "pic": {"fp": "43zu3o", "make": [["Build the car's tower. Use 5 cubes.", {"k": "own", "crop": [0, 0, 310, 296]}], ["Build a tower of 5 for the melon too.", {"k": "own", "crop": [90, 20, 480, 314], "marks": [["fill", -200, -200, 1040, 750, "w"], ["fill", -200, -200, 1040, 750, "w"], ["fill", -200, -200, 1040, 750, "w"], ["fill", 197, 250, 40, 40, "r"], ["path", "M197,250 h40 v40 h-40 Z", "k"], ["fill", 197, 210, 40, 40, "r"], ["path", "M197,210 h40 v40 h-40 Z", "k"], ["fill", 197, 170, 40, 40, "r"], ["path", "M197,170 h40 v40 h-40 Z", "k"], ["fill", 197, 130, 40, 40, "r"], ["path", "M197,130 h40 v40 h-40 Z", "k"], ["fill", 197, 90, 40, 40, "r"], ["path", "M197,90 h40 v40 h-40 Z", "k"], ["fill", 417, 250, 40, 40, "r"], ["path", "M417,250 h40 v40 h-40 Z", "k"], ["fill", 417, 210, 40, 40, "r"], ["path", "M417,210 h40 v40 h-40 Z", "k"], ["fill", 417, 170, 40, 40, "r"], ["path", "M417,170 h40 v40 h-40 Z", "k"], ["fill", 417, 130, 40, 40, "r"], ["path", "M417,130 h40 v40 h-40 Z", "k"], ["fill", 417, 90, 40, 40, "r"], ["path", "M417,90 h40 v40 h-40 Z", "k"], ["t", 217, 316, "car", "k", 34], ["t", 437, 316, "melon", "k", 34]]}], ["The melon is heavier. What do you change?", {"k": "own", "crop": [90, 20, 480, 314], "marks": [["fill", -200, -200, 1040, 750, "w"], ["fill", -200, -200, 1040, 750, "w"], ["fill", -200, -200, 1040, 750, "w"], ["fill", 197, 250, 40, 40, "r"], ["path", "M197,250 h40 v40 h-40 Z", "k"], ["fill", 197, 210, 40, 40, "r"], ["path", "M197,210 h40 v40 h-40 Z", "k"], ["fill", 197, 170, 40, 40, "r"], ["path", "M197,170 h40 v40 h-40 Z", "k"], ["fill", 197, 130, 40, 40, "r"], ["path", "M197,130 h40 v40 h-40 Z", "k"], ["fill", 197, 90, 40, 40, "r"], ["path", "M197,90 h40 v40 h-40 Z", "k"], ["fill", 417, 250, 40, 40, "r"], ["path", "M417,250 h40 v40 h-40 Z", "k"], ["fill", 417, 210, 40, 40, "r"], ["path", "M417,210 h40 v40 h-40 Z", "k"], ["fill", 417, 170, 40, 40, "r"], ["path", "M417,170 h40 v40 h-40 Z", "k"], ["fill", 417, 130, 40, 40, "r"], ["path", "M417,130 h40 v40 h-40 Z", "k"], ["fill", 417, 90, 40, 40, "r"], ["path", "M417,90 h40 v40 h-40 Z", "k"], ["t", 217, 316, "car", "k", 34], ["t", 437, 316, "melon", "k", 34], ["t", 437, 66, "?", "b", 36]]}]], "see": [["Count the car's cubes.", {"k": "own", "crop": [0, -24, 638, 320], "marks": [["t", 226, 171, "1", "w", 23], ["t", 226, 137, "2", "w", 23], ["t", 226, 103, "3", "w", 23], ["t", 226, 69, "4", "w", 23], ["t", 226, 35, "5", "w", 23]]}], ["Now look at the melon. The melon is heavier.", {"k": "own", "crop": [0, -24, 638, 320], "marks": [["t", 226, 171, "1", "w", 23], ["t", 226, 137, "2", "w", 23], ["t", 226, 103, "3", "w", 23], ["t", 226, 69, "4", "w", 23], ["t", 226, 35, "5", "w", 23], ["path", "M368,114 h76 v72 h-76 Z", "b"]]}], ["Draw 5 cubes. Now it is the same as the car.", {"k": "own", "crop": [0, -24, 638, 320], "marks": [["t", 226, 171, "1", "w", 23], ["t", 226, 137, "2", "w", 23], ["t", 226, 103, "3", "w", 23], ["t", 226, 69, "4", "w", 23], ["t", 226, 35, "5", "w", 23], ["path", "M539,154 h34 v34 h-34 Z", "k"], ["t", 556, 171, "1", "k", 23], ["path", "M539,120 h34 v34 h-34 Z", "k"], ["t", 556, 137, "2", "k", 23], ["path", "M539,86 h34 v34 h-34 Z", "k"], ["t", 556, 103, "3", "k", 23], ["path", "M539,52 h34 v34 h-34 Z", "k"], ["t", 556, 69, "4", "k", 23], ["path", "M539,18 h34 v34 h-34 Z", "k"], ["t", 556, 35, "5", "k", 23]]}], ["Heavier means more cubes. Is 5 enough?", {"k": "own", "crop": [0, -24, 638, 320], "marks": [["t", 226, 171, "1", "w", 23], ["t", 226, 137, "2", "w", 23], ["t", 226, 103, "3", "w", 23], ["t", 226, 69, "4", "w", 23], ["t", 226, 35, "5", "w", 23], ["path", "M539,154 h34 v34 h-34 Z", "k"], ["t", 556, 171, "1", "k", 23], ["path", "M539,120 h34 v34 h-34 Z", "k"], ["t", 556, 137, "2", "k", 23], ["path", "M539,86 h34 v34 h-34 Z", "k"], ["t", 556, 103, "3", "k", 23], ["path", "M539,52 h34 v34 h-34 Z", "k"], ["t", 556, 69, "4", "k", 23], ["path", "M539,18 h34 v34 h-34 Z", "k"], ["t", 556, 35, "5", "k", 23], ["t", 556, -3, "?", "b", 23]]}], ["So draw more cubes than the car has.", {"k": "own", "crop": [0, -24, 638, 320], "marks": [["t", 556, 166, "?", "b", 29]]}]], "write": [{"k": "own", "crop": [0, -24, 638, 320], "marks": [["t", 226, 171, "1", "w", 23], ["t", 226, 137, "2", "w", 23], ["t", 226, 103, "3", "w", 23], ["t", 226, 69, "4", "w", 23], ["t", 226, 35, "5", "w", 23]]}, {"k": "own", "crop": [0, -24, 638, 320], "marks": [["t", 226, 171, "1", "w", 23], ["t", 226, 137, "2", "w", 23], ["t", 226, 103, "3", "w", 23], ["t", 226, 69, "4", "w", 23], ["t", 226, 35, "5", "w", 23], ["path", "M368,114 h76 v72 h-76 Z", "b"]]}, {"k": "own", "crop": [0, -24, 638, 320], "marks": [["t", 226, 171, "1", "w", 23], ["t", 226, 137, "2", "w", 23], ["t", 226, 103, "3", "w", 23], ["t", 226, 69, "4", "w", 23], ["t", 226, 35, "5", "w", 23], ["path", "M539,154 h34 v34 h-34 Z", "k"], ["t", 556, 171, "1", "k", 23], ["path", "M539,120 h34 v34 h-34 Z", "k"], ["t", 556, 137, "2", "k", 23], ["path", "M539,86 h34 v34 h-34 Z", "k"], ["t", 556, 103, "3", "k", 23], ["path", "M539,52 h34 v34 h-34 Z", "k"], ["t", 556, 69, "4", "k", 23], ["path", "M539,18 h34 v34 h-34 Z", "k"], ["t", 556, 35, "5", "k", 23], ["t", 556, -3, "?", "b", 23]]}, {"k": "own", "crop": [0, -24, 638, 320], "marks": [["t", 226, 171, "1", "w", 23], ["t", 226, 137, "2", "w", 23], ["t", 226, 103, "3", "w", 23], ["t", 226, 69, "4", "w", 23], ["t", 226, 35, "5", "w", 23], ["path", "M539,154 h34 v34 h-34 Z", "b"], ["t", 556, 171, "1", "b", 23], ["path", "M539,120 h34 v34 h-34 Z", "b"], ["t", 556, 137, "2", "b", 23], ["path", "M539,86 h34 v34 h-34 Z", "b"], ["t", 556, 103, "3", "b", 23], ["path", "M539,52 h34 v34 h-34 Z", "b"], ["t", 556, 69, "4", "b", 23], ["path", "M539,18 h34 v34 h-34 Z", "b"], ["t", 556, 35, "5", "b", 23], ["path", "M539,-16 h34 v34 h-34 Z", "b"], ["t", 556, 1, "6", "b", 23]]}]}
  },
  "youdo-9": {
-  "goal": "We find: an answer that works.",
+  "asks": {"n": 4, "2": "How many cubes does the book have now?"},
+  "goal": "We find: how many cubes the book and the can have.",
   "steps": [
    "Draw 2 cubes for the can.",
    "Draw 2 cubes for the book too.",

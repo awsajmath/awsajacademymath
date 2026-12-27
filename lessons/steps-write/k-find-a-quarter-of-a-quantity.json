@@ -314,7 +314,7 @@
  },
  "youdo-6": {
   "asks": {"n": 4, "2": "How many are in each group?"},
-  "goal": "We find: an answer that works.",
+  "goal": "We decide: which sets we can share into 4 equal groups.",
   "steps": [
    "Look at C: 8 counters.",
    "Put 1 in each of 4 groups. Then put 1 more in each.",
@@ -501,7 +501,7 @@
  },
  "youdo-9": {
   "asks": {"n": 4, "3": "What is a fourth of 8?"},
-  "goal": "We find: one that works.",
+  "goal": "We find: a fourth of the number.",
   "steps": [
    "Draw 2 dots in each box.",
    "Count all the dots: 8.",

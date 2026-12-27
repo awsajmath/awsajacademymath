@@ -256,6 +256,7 @@
   "keep": [{"k": "gk", "p": [["pw", "10", ["?", "8"]]]}, 0, {"k": "gk", "p": [["tf", 8, 0, {"e": 1}]]}, [{"k": "gk", "p": [["tf", 8, 2]]}, {"k": "eq", "rows": ["2 + 8 = 10"]}]]
  },
  "wedo-3": {
+  "asks": {"n": 4, "1": "How many more does 4 need to make 10?"},
   "goal": "We find: 2 cards that make 10.",
   "steps": [
    "Try 5. It needs 5 more. There is no other 5.",
@@ -389,7 +390,7 @@
   }
  },
  "youdo-6": {
-  "goal": "We find: one that works.",
+  "goal": "We find: how many red and yellow counters make 10.",
   "steps": [
    "Draw 7 red counters.",
    "Fill the frame with yellow: 3 counters.",

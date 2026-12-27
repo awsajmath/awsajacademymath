@@ -373,6 +373,7 @@
   }
  },
  "wedo-3": {
+  "asks": {"n": 4, "1": "What mistake did Jassim make?"},
   "goal": "We decide: is it true that x is 50°?",
   "steps": [
    "The angles go all the way around a point. The sum is 360°.",

@@ -465,7 +465,7 @@
  },
  "youdo-9": {
   "asks": {"n": 4, "1": "3 of the 5 counters are ones. Where do the others go?"},
-  "goal": "We find: an answer that works.",
+  "goal": "We find: 2 numbers to make with 5 counters and 0 tenths.",
   "steps": [
    "Put 3 counters in the ones.",
    "Put the other 2 counters in the hundredths.",

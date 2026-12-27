@@ -467,7 +467,7 @@
   }
  },
  "youdo-8": {
-  "goal": "We find: one that works.",
+  "goal": "We find: 3 function machines with an output of 30.",
   "steps": [
    "Pick a rule: × 6.",
    "Work backward from the output: 30 ÷ 6 = 5.",

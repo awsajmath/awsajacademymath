@@ -969,6 +969,7 @@
   }
  },
  "ido-1": {
+  "asks": {"n": 5, "3": "How many dots are in 1 column?"},
   "goal": "We draw: 2 rows of 3. We find: how many columns.",
   "steps": [
    "Draw 1 row of 3 dots. A row goes across.",
@@ -8833,7 +8834,7 @@
  },
  "youdo-5": {
   "asks": {"n": 4, "2": "How many dots are in each column?"},
-  "goal": "We find: one that works.",
+  "goal": "We find: how many there are in all.",
   "steps": [
    "Draw a row of 5 dots. That starts 5 columns.",
    "Draw 1 more row of 5.",
@@ -8851,6 +8852,7 @@
   "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["5 columns of ?. ? in all."]}]]], "write": [[{"k": "own", "marks": [["paint", "M147 88a25 25 0 1 0 50 0a25 25 0 1 0 -50 0z", "r"], ["paint", "M221 88a25 25 0 1 0 50 0a25 25 0 1 0 -50 0z", "r"], ["paint", "M295 88a25 25 0 1 0 50 0a25 25 0 1 0 -50 0z", "r"], ["paint", "M369 88a25 25 0 1 0 50 0a25 25 0 1 0 -50 0z", "r"], ["paint", "M443 88a25 25 0 1 0 50 0a25 25 0 1 0 -50 0z", "r"]]}, {"k": "eq", "rows": ["5 columns of ?. ? in all."]}], [{"k": "own", "marks": [["paint", "M147 88a25 25 0 1 0 50 0a25 25 0 1 0 -50 0z", "r"], ["paint", "M221 88a25 25 0 1 0 50 0a25 25 0 1 0 -50 0z", "r"], ["paint", "M295 88a25 25 0 1 0 50 0a25 25 0 1 0 -50 0z", "r"], ["paint", "M369 88a25 25 0 1 0 50 0a25 25 0 1 0 -50 0z", "r"], ["paint", "M443 88a25 25 0 1 0 50 0a25 25 0 1 0 -50 0z", "r"], ["paint", "M147 162a25 25 0 1 0 50 0a25 25 0 1 0 -50 0z", "r"], ["paint", "M221 162a25 25 0 1 0 50 0a25 25 0 1 0 -50 0z", "r"], ["paint", "M295 162a25 25 0 1 0 50 0a25 25 0 1 0 -50 0z", "r"], ["paint", "M369 162a25 25 0 1 0 50 0a25 25 0 1 0 -50 0z", "r"], ["paint", "M443 162a25 25 0 1 0 50 0a25 25 0 1 0 -50 0z", "r"]]}, {"k": "eq", "rows": ["5 columns of ?. ? in all."]}], [{"k": "own", "marks": [["paint", "M147 88a25 25 0 1 0 50 0a25 25 0 1 0 -50 0z", "r"], ["paint", "M221 88a25 25 0 1 0 50 0a25 25 0 1 0 -50 0z", "r"], ["paint", "M295 88a25 25 0 1 0 50 0a25 25 0 1 0 -50 0z", "r"], ["paint", "M369 88a25 25 0 1 0 50 0a25 25 0 1 0 -50 0z", "r"], ["paint", "M443 88a25 25 0 1 0 50 0a25 25 0 1 0 -50 0z", "r"], ["paint", "M147 162a25 25 0 1 0 50 0a25 25 0 1 0 -50 0z", "r"], ["paint", "M221 162a25 25 0 1 0 50 0a25 25 0 1 0 -50 0z", "r"], ["paint", "M295 162a25 25 0 1 0 50 0a25 25 0 1 0 -50 0z", "r"], ["paint", "M369 162a25 25 0 1 0 50 0a25 25 0 1 0 -50 0z", "r"], ["paint", "M443 162a25 25 0 1 0 50 0a25 25 0 1 0 -50 0z", "r"], ["ring", 141, 57, 62, 136], ["ring", 215, 57, 62, 136], ["ring", 289, 57, 62, 136], ["ring", 363, 57, 62, 136], ["ring", 437, 57, 62, 136]]}, {"k": "eq", "rows": ["5 columns of 2. ? in all."]}], [{"k": "own", "marks": [["paint", "M147 88a25 25 0 1 0 50 0a25 25 0 1 0 -50 0z", "r"], ["paint", "M221 88a25 25 0 1 0 50 0a25 25 0 1 0 -50 0z", "r"], ["paint", "M295 88a25 25 0 1 0 50 0a25 25 0 1 0 -50 0z", "r"], ["paint", "M369 88a25 25 0 1 0 50 0a25 25 0 1 0 -50 0z", "r"], ["paint", "M443 88a25 25 0 1 0 50 0a25 25 0 1 0 -50 0z", "r"], ["paint", "M147 162a25 25 0 1 0 50 0a25 25 0 1 0 -50 0z", "r"], ["paint", "M221 162a25 25 0 1 0 50 0a25 25 0 1 0 -50 0z", "r"], ["paint", "M295 162a25 25 0 1 0 50 0a25 25 0 1 0 -50 0z", "r"], ["paint", "M369 162a25 25 0 1 0 50 0a25 25 0 1 0 -50 0z", "r"], ["paint", "M443 162a25 25 0 1 0 50 0a25 25 0 1 0 -50 0z", "r"]]}, {"k": "eq", "rows": ["5 columns of 2. 10 in all."]}]]}
  },
  "exit-0": {
+  "asks": {"n": 5, "3": "How many dots are in 1 column?"},
   "goal": "We draw: 2 rows of 4. We find: how many columns.",
   "steps": [
    "Draw 1 row of 4 dots. A row goes across.",

@@ -277,7 +277,7 @@
   "fill": ["45"]
  },
  "youdo-6": {
-  "goal": "We find: an answer that works.",
+  "goal": "We find: 2 ways to choose the percents Ali could pay.",
   "steps": [
    "10% of 800 is 80. 5% is 40.",
    "200 is 80 + 80 + 40. That is 25%.",

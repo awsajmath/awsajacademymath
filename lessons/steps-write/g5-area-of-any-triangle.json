@@ -492,7 +492,7 @@
   }
  },
  "youdo-7": {
-  "goal": "We find: one that works.",
+  "goal": "We find: 2 triangles with base 6 and area 12 squares.",
   "steps": [
    "6 × height ÷ 2 = 12, so 6 × height = 24.",
    "6 × 4 = 24, so the height is 4.",

@@ -512,7 +512,7 @@
   "fill": ["match"]
  },
  "youdo-8": {
-  "goal": "We find: one that works.",
+  "goal": "We find: a pattern with 2 lines of symmetry.",
   "steps": [
    "Draw 1 line down the middle and 1 across the middle.",
    "Color 2 squares in one corner part.",

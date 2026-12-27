@@ -297,7 +297,7 @@
   "answer": "The missing inputs are 4 and 11."
  },
  "youdo-12": {
-  "goal": "We find: an answer that works.",
+  "goal": "We find: 3 different rules that make the output 24.",
   "steps": [
    "Pick an input: 4.",
    "4 × 6 = 24.",
@@ -389,7 +389,7 @@
   "answer": "The missing inputs are 7 and 14."
  },
  "youdo-7": {
-  "goal": "We find: an answer that works.",
+  "goal": "We find: 2 different rules that change 3 into 12.",
   "steps": [
    "3 + 9 = 12, so the rule can be add 9.",
    "3 × 4 = 12, so the rule can be multiply by 4.",
@@ -458,6 +458,7 @@
   "answer": "10 more than 386 is 396."
  },
  "pre-0": {
+  "asks": {"n": 3, "1": "How many jumps is it from 8 to 12?"},
   "goal": "We find: 8 + ? = 12",
   "steps": [
    "Start at 8. Count up to 12.",

@@ -359,7 +359,7 @@
   "ask": "Amir counts: 12, 13, 14, 15, 17, 18. What number is missing? Circle it. // {19|11|*16}"
  },
  "youdo-8": {
-  "goal": "We find: one that works.",
+  "goal": "We find: how many there are in all.",
   "steps": [
    "Fill 1 ten frame: 10.",
    "Draw 3 more dots.",

@@ -439,7 +439,7 @@
   "pic": {"fp": "1h6xvx4", "first": true, "make": [["Count out 14 counters.", {"k": "gk", "p": [["cu", [[14, "r"]], {}]]}], ["Put 4 counters in a group. Then make another group of 4.", {"k": "gk", "p": [["row", ["grp", 2, 4, {"k": "ring"}], ["cu", [[6, "b"]], {"per": 5}], {"gap": 30}]]}], ["Can you make 1 more group of 4? How many are left over?", {"k": "gk", "p": [["row", ["grp", 3, 4, {"k": "ring"}], ["cu", [[2, "b"]], {"per": 5}], {"gap": 30}]]}]], "see": [["14 is an even number: it makes pairs.", {"k": "gk", "p": [["cu", [[14, "r"]], {"per": 7}]]}], ["Circle a group of 4. Look at the ones left.", {"k": "gk", "p": [["row", ["grp", 1, 4, {"k": "ring"}], ["cu", [[10, "b"]], {"per": 5}], {"gap": 30}]]}], ["Circle 2 more groups of 4.", {"k": "gk", "p": [["row", ["grp", 3, 4, {"k": "ring"}], ["cu", [[2, "b"]], {"per": 5}], {"gap": 30}]]}], ["So look at the counters left over. Is Mo right? Circle Yes or No.", {"k": "gk", "p": [["row", ["grp", 3, 4, {"k": "ring"}], ["cu", [[2, "b"]], {}], {"gap": 30}], ["eq", "[?] left over", 36]]}]], "write": [{"k": "gk", "p": [["cu", [[14, "r"]], {"per": 7}]]}, {"k": "gk", "p": [["row", ["grp", 3, 4, {"k": "ring", "lab": ["4", "8", "12"]}], ["cu", [[2, "b"]], {"per": 5}], {"gap": 30}]]}, {"k": "gk", "p": [["row", ["grp", 3, 4, {"k": "ring"}], ["cu", [[2, "b"]], {}], {"gap": 30}], ["eq", "3 groups, 2 left over", 32]]}, {"k": "gk", "p": [["row", ["grp", 3, 4, {"k": "ring"}], ["cu", [[2, "b"]], {}], {"gap": 30}], ["eq", "14 = 3 groups of 4 and 2 left over", 28]]}]}
  },
  "youdo-9": {
-  "goal": "We find: one that works.",
+  "goal": "We find: 2 different divisions by 4 to color and write.",
   "steps": [
    "Color 5 squares in 1 row.",
    "Color 3 more rows of 5.",

@@ -433,7 +433,7 @@
  },
  "youdo-5": {
   "asks": {"n": 4, "1": "What is 1 less than 5?"},
-  "goal": "We find: an answer that works.",
+  "goal": "We find: 2 towers where one is 1 less.",
   "steps": [
    "Count the cubes: 4, 1, 5 and 2.",
    "Start with 5. Take 1 away: 4.",
@@ -500,7 +500,7 @@
   }
  },
  "youdo-6": {
-  "goal": "We find: one that works.",
+  "goal": "We find: how many fish are left after we cross out 1.",
   "steps": [
    "Draw 5 fish.",
    "Cross out 1 fish.",

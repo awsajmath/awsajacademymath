@@ -322,7 +322,7 @@
   "answer": "The total volume is 20 L."
  },
  "youdo-6": {
-  "goal": "We find: an answer that works.",
+  "goal": "We find: how much water is in A and in B.",
   "steps": [
    "Pick A: 50 mL.",
    "70 − 50 = 20. B has 20 mL.",

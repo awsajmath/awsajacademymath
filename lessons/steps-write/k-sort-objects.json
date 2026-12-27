@@ -69,7 +69,7 @@
  },
  "youdo-7": {
   "asks": {"n": 4, "2": "What can we draw in group 2?"},
-  "goal": "We find: one that works.",
+  "goal": "We find: 3 things to draw in each group, and our rule.",
   "steps": [
    "Pick a rule: color.",
    "Draw 3 red dots in group 1.",
@@ -7060,7 +7060,7 @@
  },
  "youdo-10": {
   "asks": {"n": 4, "1": "What else is an apple?"},
-  "goal": "We find: an answer that works.",
+  "goal": "We find: 3 things that go together, and our rule.",
   "steps": [
    "A is an apple.",
    "B and C are apples too.",

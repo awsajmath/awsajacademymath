@@ -706,7 +706,7 @@
  },
  "youdo-10": {
   "asks": {"n": 4, "2": "How do we write 2 x parts in a short way?"},
-  "goal": "We find: one that works.",
+  "goal": "We find: an equation with a whole of 25.",
   "steps": [
    "Draw a long bar. Write 25 for the whole.",
    "Cut it into x, x and 5.",

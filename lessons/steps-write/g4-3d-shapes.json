@@ -318,7 +318,7 @@
   "fill": ["no"]
  },
  "youdo-6": {
-  "goal": "We find: an answer that works.",
+  "goal": "We find: 3 shapes with fewer than 7 vertices.",
   "steps": [
    "Think of a shape: a triangular prism.",
    "Count the vertices: 3 at each end.",

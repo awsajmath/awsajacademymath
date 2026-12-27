@@ -118,7 +118,7 @@
   "answer": "2. Double 2 is 4."
  },
  "youdo-4": {
-  "goal": "We find: an answer that works.",
+  "goal": "We find: 3 doubles that the cards can make.",
   "steps": [
    "Pick card 5.",
    "5 + 5 = 10.",
@@ -456,7 +456,7 @@
   "keep": [{"k": "gk", "p": [["cu", [[4, "r"], [4, "b"]], {"per": 4}], ["eq", "{r:4} + {b:4}", 44]]}, 1, 2, {"k": "gk", "p": [["cu", [[4, "r"], [4, "b"]], {"per": 4}], ["eq", "{r:4} + {b:4} = [8]", 44]]}]
  },
  "youdo-7": {
-  "goal": "We find: one that works.",
+  "goal": "We find: the double of the dots in one box.",
   "steps": [
    "Draw 3 dots.",
    "Draw 3 more dots.",

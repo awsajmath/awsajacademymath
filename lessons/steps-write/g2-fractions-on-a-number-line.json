@@ -419,7 +419,7 @@
  },
  "youdo-6": {
   "asks": {"n": 4, "3": "There are 4 equal gaps. What fraction is each interval?"},
-  "goal": "We find: an answer that works.",
+  "goal": "We find: the fraction that each interval shows on both lines.",
   "steps": [
    "Pick 4 equal parts.",
    "Draw 3 lines inside 0 and 1.",
@@ -523,7 +523,7 @@
  },
  "youdo-9": {
   "asks": {"n": 4, "1": "How many equal parts do 3 lines make?"},
-  "goal": "We find: an answer that works.",
+  "goal": "We find: how many lines to draw and each interval's name.",
   "steps": [
    "Look at the line. 3 lines are inside 0 and 1.",
    "Count the equal parts: 4.",

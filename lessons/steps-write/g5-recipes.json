@@ -495,7 +495,7 @@
   "fill": ["100", "1", "150"]
  },
  "youdo-8": {
-  "goal": "We find: an answer that works.",
+  "goal": "We find: 3 other amounts of rice, for whole cups and people.",
   "steps": [
    "Start with 6 people and 4 cups.",
    "Divide both by 2.",

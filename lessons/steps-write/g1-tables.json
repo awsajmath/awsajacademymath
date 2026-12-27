@@ -234,7 +234,7 @@
   "pic": {"fp": "lhjyu2", "make": [["Make a cube train for apple: 7 cubes.", {"k": "bar", "rows": [{"lab": "apple", "parts": [[1, "", "r"], [1, "", "r"], [1, "", "r"], [1, "", "r"], [1, "", "r"], [1, "", "r"], [1, "", "r"]]}]}], ["Make a train for each row. Start at the same line.", {"k": "bar", "rows": [{"lab": "apple", "parts": [[1, "", "r"], [1, "", "r"], [1, "", "r"], [1, "", "r"], [1, "", "r"], [1, "", "r"], [1, "", "r"]]}, {"lab": "banana", "parts": [[1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"]]}, {"lab": "orange", "parts": [[1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"]]}, {"lab": "grapes", "parts": [[1, "", "p"], [1, "", "p"], [1, "", "p"], [1, "", "p"], [1, "", "p"]]}]}], ["Now find the shortest train. Which one is it?", [{"k": "bar", "rows": [{"lab": "apple", "parts": [[1, "", "r"], [1, "", "r"], [1, "", "r"], [1, "", "r"], [1, "", "r"], [1, "", "r"], [1, "", "r"]]}, {"lab": "banana", "parts": [[1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"]]}, {"lab": "orange", "parts": [[1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"]]}, {"lab": "grapes", "parts": [[1, "", "p"], [1, "", "p"], [1, "", "p"], [1, "", "p"], [1, "", "p"]]}]}, {"k": "cards", "items": ["apple", "banana", "orange", "grapes"], "w": 4}]]], "see": [["Look at the table. Point to each number. Read it.", {"k": "own", "marks": [["path", "M194 56H350V258H194Z", "o"]]}], ["The number is how many children. 7 children chose apple. Draw the bar.", [{"k": "own", "marks": [["ring", 196, 57, 152, 46]], "h": 170}, {"k": "chart", "as": "bar", "cats": ["apple", "banana", "orange", "grapes"], "vals": [7, 0, 0, 0], "max": 10, "step": 2}]], ["Draw a bar for each row.", [{"k": "own", "marks": [["path", "M194 56H350V258H194Z", "o"]], "h": 170}, {"k": "chart", "as": "bar", "cats": ["apple", "banana", "orange", "grapes"], "vals": [7, 4, 9, 5], "max": 10, "step": 2}]], ["“Least popular” means the smallest number of children. Look for the shortest bar.", [{"k": "own", "h": 170}, {"k": "chart", "as": "bar", "cats": ["apple", "banana", "orange", "grapes"], "vals": [7, 4, 9, 5], "max": 10, "step": 2}]], ["So circle the word under that bar.", [{"k": "chart", "as": "bar", "cats": ["apple", "banana", "orange", "grapes"], "vals": [7, 4, 9, 5], "max": 10, "step": 2}, {"k": "cards", "items": ["apple", "banana", "orange", "grapes"], "w": 4}]]]}
  },
  "youdo-6": {
-  "goal": "We find: an answer that works.",
+  "goal": "We find: how many children chose each fruit.",
   "steps": [
    "Apple is the biggest. Pick 9.",
    "20 − 9 = 11 children are left.",
@@ -526,7 +526,7 @@
   "fill": ["5", "5"]
  },
  "youdo-8": {
-  "goal": "We find: an answer that works.",
+  "goal": "We find: 2 true sentences about the table.",
   "steps": [
    "Pick orange and banana.",
    "Orange is 9. Banana is 4.",

@@ -1,5 +1,6 @@
 {
  "warm-1": {
+  "asks": {"n": 3, "1": "How many jumps of 7 land on 42?"},
   "goal": "We decide: is 7 a factor of 42?",
   "steps": [
    "Count in 7s: 7, 14, 21, 28, 35, 42.",

@@ -57,6 +57,7 @@
   "pic": {"make": [["Take 18 counters. Make 2 equal rows. How many are in each row?", {"k": "arr", "r": 2, "c": 9, "as": "dot", "side": "2", "top": "?"}], ["There are 9 in each row. 2 and 9 are a factor pair.", {"k": "arr", "r": 2, "c": 9, "as": "dot", "side": "2", "top": "9"}], ["Look at ? ÷ 6 = 3. The first number makes 3 rows of 6. Make 3 rows of 6.", [{"k": "arr", "r": 3, "c": 6, "as": "dot", "side": "3", "top": "6"}, {"k": "gk", "p": [["eq", "[?] ÷ 6 = 3", 36]]}]], ["Count all the counters. How many are there?", [{"k": "arr", "r": 3, "c": 6, "as": "dot", "side": "3", "top": "6"}, {"k": "gk", "p": [["eq", "3 × 6 = [?]", 36]]}]]], "see": [["Look at 2 × ? = 18. Find 2 on the factor rainbow.", [{"k": "open", "stops": ["1", "2", "3", "6", "9", "18"], "jumps": [[0, 5], [1, 4], [2, 3]]}, {"k": "gk", "p": [["eq", "2 × [?] = 18", 36]]}]], ["Follow the arc from 2. Which number does it join?", [{"k": "open", "stops": ["1", "2", "3", "6", "9", "18"], "jumps": [[1, 4]]}, {"k": "gk", "p": [["eq", "2 × [?] = 18", 36]]}]], ["Look at ? ÷ 6 = 3. Find the arc that joins 3 and 6.", [{"k": "open", "stops": ["1", "2", "3", "6", "9", "18"], "jumps": [[2, 3]]}, {"k": "gk", "p": [["eq", "[?] ÷ 6 = 3", 36]]}]], ["So multiply 3 and 6 to find the first number. Then write the 2 missing numbers.", [{"k": "open", "stops": ["1", "2", "3", "6", "9", "18"], "jumps": [[2, 3]]}, {"k": "gk", "p": [["eq", "3 × 6 = [?]", 36]]}]]]}
  },
  "wedo-0": {
+  "asks": {"n": 5, "3": "What multiplication do 2 rows of 5 show?"},
   "goal": "We find: the factor pairs of 10.",
   "steps": [
    "Read the first array: 1 row of 10.",
@@ -272,6 +273,7 @@
   "keep": [{"k": "line", "lo": 0, "hi": 35, "step": 5, "lab": [0, 5, 10, 15, 20, 25, 30, 35], "jumps": [[0, 5, "5"], [5, 10, "5"], [10, 15, "5"], [15, 20, "5"], [20, 25, "5"], [25, 30, "5"], [30, 35, "5"]]}, {"k": "line", "lo": 0, "hi": 35, "step": 5, "lab": [0, 5, 10, 15, 20, 25, 30, 35], "jumps": [[0, 5, "5"], [5, 10, "5"], [10, 15, "5"], [15, 20, "5"], [20, 25, "5"], [25, 30, "5"], [30, 35, "5"], [0, 5, "1", "b"], [5, 10, "2", "b"], [10, 15, "3", "b"], [15, 20, "4", "b"], [20, 25, "5", "b"], [25, 30, "6", "b"], [30, 35, "7", "b"]]}, {"k": "arr", "r": 8, "c": 4, "as": "dot", "top": "8 rows of 4"}, {"k": "eq", "rows": ["5 × 7 = 35", "32 ÷ 4 = 8"]}]
  },
  "exit-1": {
+  "asks": {"n": 5, "2": "Which number works after 2?"},
   "goal": "We find: the factor pairs of 20 for the rainbow.",
   "steps": [
    "Go in order. Start at 1: 1 × 20 = 20.",
@@ -456,7 +458,7 @@
   "answer": "The factor pairs of 21 are 1 × 21 and 3 × 7."
  },
  "youdo-10": {
-  "goal": "We find: an answer that works.",
+  "goal": "We find: 2 numbers that have exactly 2 factor pairs.",
   "steps": [
    "Try 10.",
    "1 × 10 = 10 and 2 × 5 = 10.",

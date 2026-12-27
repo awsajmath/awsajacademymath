@@ -315,7 +315,7 @@
   }
  },
  "youdo-7": {
-  "goal": "We find: an answer that works.",
+  "goal": "We find: 3 lengths in inches that the rope could be.",
   "steps": [
    "2 yards = 6 feet. 6 × 12 = 72 inches.",
    "7 × 12 = 84 inches.",

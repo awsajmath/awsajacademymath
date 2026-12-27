@@ -449,7 +449,7 @@
  },
  "youdo-6": {
   "asks": {"n": 4, "2": "There are 2 rows of 8. How many squares is that?"},
-  "goal": "We find: one that works.",
+  "goal": "We find: 2 different rectangles with 16 squares.",
   "steps": [
    "Draw 1 row of 8 squares.",
    "Draw 1 more row of 8 under it.",

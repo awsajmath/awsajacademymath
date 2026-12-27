@@ -537,7 +537,7 @@
  },
  "youdo-8": {
   "asks": {"n": 5, "3": "Can we fold the heart another way and still match?"},
-  "goal": "We find: one that works.",
+  "goal": "We find: 2 different shapes with exactly 1 line of symmetry.",
   "steps": [
    "Draw a shape with 2 matching halves: a heart.",
    "Draw the line down the middle.",

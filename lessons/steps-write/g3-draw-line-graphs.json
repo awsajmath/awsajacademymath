@@ -402,7 +402,7 @@
  },
  "youdo-6": {
   "asks": {"n": 4, "2": "9 is halfway between which 2 numbers on the scale?"},
-  "goal": "We find: an answer that works.",
+  "goal": "We find: heights for days 1, 2 and 3 on the graph.",
   "steps": [
    "Pick heights that go up from 2 to 12: 4, 6, 9.",
    "Plot (0, 2), (1, 4), (2, 6), (3, 9) and (4, 12).",

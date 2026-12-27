@@ -291,6 +291,7 @@
   "answer": "1/2 of 60 = 30."
  },
  "youdo-7": {
+  "asks": {"n": 4, "1": "How many are in each of 4 equal groups?"},
   "goal": "We find: 2 ways that work.",
   "steps": [
    "Try 12. Share it into 3 equal groups: 4.",

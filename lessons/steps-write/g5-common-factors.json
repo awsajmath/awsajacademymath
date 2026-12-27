@@ -19,6 +19,7 @@
   "answer": "2, 4 and 8 are factors of 16."
  },
  "pre-1": {
+  "asks": {"n": 3, "1": "How many jumps of 7 land on 21?"},
   "goal": "We decide: is 7 a factor of 21?",
   "steps": [
    "Count in 7s: 7, 14, 21.",
@@ -345,6 +346,7 @@
   "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["? and ?"]}]], "write": [{"k": "eq", "rows": ["? and ?"]}, {"k": "eq", "rows": ["12 and 18"]}, {"k": "eq", "rows": ["12 and 18"]}, {"k": "eq", "rows": ["12 and 18", "24 and 30", "12 and 36"]}]}
  },
  "exit-0": {
+  "asks": {"n": 5, "2": "Which number works after 2?"},
   "goal": "We find: all the factors of 28.",
   "steps": [
    "Go in order. Start at 1: 1 × 28 = 28.",
@@ -468,7 +470,7 @@
  },
  "youdo-7": {
   "asks": {"n": 4, "2": "Which multiples of 4 also have the factor 3?"},
-  "goal": "We find: an answer that works.",
+  "goal": "We find: 3 numbers that my number could be.",
   "steps": [
    "My number has the factor 4: 4, 8, 12, 16, 20, 24, 28.",
    "Factors of 12: 1, 2, 3, 4, 6, 12.",

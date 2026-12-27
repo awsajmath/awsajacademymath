@@ -429,7 +429,7 @@
   }
  },
  "youdo-6": {
-  "goal": "We find: an answer that works.",
+  "goal": "We find: 2 subtractions from 8 that land below 4.",
   "steps": [
    "Pick 3. It is less than 4.",
    "Jump back from 8: 7, 6, 5, 4, 3.",

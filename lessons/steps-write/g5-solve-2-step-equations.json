@@ -478,7 +478,7 @@
   "fill": ["6"]
  },
  "youdo-7": {
-  "goal": "We find: an answer that works.",
+  "goal": "We find: 3 equations with the answer n = 5.",
   "steps": [
    "Choose 3n. 3 × 5 = 15.",
    "How far is it from 15 to 17? 2.",

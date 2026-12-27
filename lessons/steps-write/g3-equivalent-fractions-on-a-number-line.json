@@ -229,7 +229,7 @@
  },
  "youdo-6": {
   "asks": {"n": 4, "2": "How many tenths line up with 2 fifths?"},
-  "goal": "We find: an answer that works.",
+  "goal": "We find: 3 points between 2 and 3, in fifths and tenths.",
   "steps": [
    "There are 5 fifths and 10 tenths from 2 to 3.",
    "Each fifth splits into 2 tenths.",

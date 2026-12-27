@@ -282,7 +282,7 @@
   "pic": {"first": true, "see": []}
  },
  "youdo-4": {
-  "goal": "We find: an answer that works.",
+  "goal": "We find: 2 numbers of pens that Omar could give away.",
   "steps": [
    "5 boxes of 10 is 50 pens.",
    "Pick 3 pens to give away.",

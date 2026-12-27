@@ -399,7 +399,7 @@
  },
  "youdo-4": {
   "asks": {"n": 4, "1": "Is the low thing heavy or light?"},
-  "goal": "We find: an answer that works.",
+  "goal": "We find: 2 things to draw so one side is low.",
   "steps": [
    "Look at the balance. The left side is low.",
    "Draw a heavy object there: a brick.",

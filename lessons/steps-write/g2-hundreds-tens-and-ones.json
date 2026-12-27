@@ -538,7 +538,7 @@
  },
  "youdo-11": {
   "asks": {"n": 4, "1": "Which 2 digits add to 6?"},
-  "goal": "We find: an answer that works.",
+  "goal": "We find: 3 numbers that my number could be.",
   "steps": [
    "The number starts with 4.",
    "Pick 2 digits that add to 6: 4 and 2.",

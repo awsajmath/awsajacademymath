@@ -384,7 +384,7 @@
   "fill": ["2,660", "2,660"]
  },
  "youdo-6": {
-  "goal": "We find: an answer that works.",
+  "goal": "We find: 2 numbers with an estimate of 60,000, and their product.",
   "steps": [
    "Choose an estimate: 2,000 × 30 = 60,000.",
    "Pick numbers near these: 2,104 and 29.",

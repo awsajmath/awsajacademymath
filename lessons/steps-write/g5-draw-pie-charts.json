@@ -440,7 +440,7 @@
   "fill": ["10", "15", "10"]
  },
  "youdo-8": {
-  "goal": "We find: one that works.",
+  "goal": "We find: 4 different angles that add to 360°.",
   "steps": [
    "360 − 90 = 270° is left.",
    "Pick 120° and 100°. They add to 220°.",

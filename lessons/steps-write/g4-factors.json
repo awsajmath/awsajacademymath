@@ -89,6 +89,7 @@
   "answer": "The factors of 22 are 1, 2, 11 and 22."
  },
  "wedo-1": {
+  "asks": {"n": 3, "1": "How many jumps of 6 land on 42?"},
   "goal": "We decide: is 6 a factor of 42?",
   "steps": [
    "Count in 6s: 6, 12, 18, 24, 30, 36, 42.",
@@ -286,6 +287,7 @@
   }
  },
  "exit-0": {
+  "asks": {"n": 6, "3": "Which number works after 3?"},
   "goal": "We find: all the factors of 54.",
   "steps": [
    "Go in order. Start at 1: 1 × 54 = 54.",
@@ -334,6 +336,7 @@
     ["So circle Yes or No: is Amal right?", [{"k": "eq", "rows": ["1 × 17 = 17", "factors: 1 and 17"]}, {"k": "gk", "p": [["opt", ["Yes", "No"], {"per": 2}]]}]]]}
  },
  "youdo-4": {
+  "asks": {"n": 4, "2": "How many jumps of 7 land on 56?"},
   "goal": "We decide: is 7 a factor of 56?",
   "steps": [
    "Count in 7s: 7, 14, 21, 28, 35, 42.",

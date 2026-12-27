@@ -1,5 +1,6 @@
 {
  "warm-1": {
+  "asks": {"n": 4, "2": "What is 3 more than 9?"},
   "goal": "We find: 3, 6, 9, ?",
   "steps": [
    "Count in 3s. Each jump is +3.",
@@ -232,7 +233,7 @@
   "fill": ["2", "6"]
  },
  "youdo-6": {
-  "goal": "We find: an answer that works.",
+  "goal": "We find: the numbers that are 10 less and 10 more.",
   "steps": [
    "Use cards 5 and 7. Make 57.",
    "10 less is 1 ten less: 47.",
@@ -509,7 +510,7 @@
   "answer": "10 more than 54 is 64. 10 less than 54 is 44. 10 more than 18 is 28. 10 less than 71 is 61."
  },
  "youdo-10": {
-  "goal": "We find: an answer that works.",
+  "goal": "We find: 3 numbers where 10 more has 8 tens.",
   "steps": [
    "10 more has 8 tens.",
    "1 ten less than 8 tens is 7 tens.",

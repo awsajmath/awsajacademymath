@@ -145,7 +145,7 @@
   "answer": "0.35 and 0.86."
  },
  "youdo-4": {
-  "goal": "We find: an answer that works.",
+  "goal": "We find: 3 decimals with hundredths 2 more than the tenths.",
   "steps": [
    "Pick a tenths digit: 1.",
    "1 + 2 = 3, so the hundredths digit is 3.",
@@ -542,7 +542,7 @@
   "fill": ["0", "8"]
  },
  "youdo-8": {
-  "goal": "We find: an answer that works.",
+  "goal": "We find: 3 decimals we can make with 4 counters.",
   "steps": [
    "Put 1 counter in the Tenths column.",
    "Put the other 3 in the Hundredths column.",

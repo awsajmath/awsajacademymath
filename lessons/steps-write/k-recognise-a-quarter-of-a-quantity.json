@@ -15,6 +15,7 @@
   "answer": "The next number is 8."
  },
  "exit-0": {
+  "asks": {"n": 4, "1": "Are the groups in B equal?"},
   "goal": "We find: which shows fourths, A or B.",
   "steps": [
    "Count each plate in A: 5, 5, 5, 5. Equal.",
@@ -62,6 +63,7 @@
   }
  },
  "ido-0": {
+  "asks": {"n": 5, "1": "Are the groups in B equal?"},
   "goal": "We find: which shows fourths, A or B.",
   "steps": [
    "A has 4 groups: 2, 4, 3, 3. They are not equal.",
@@ -589,7 +591,7 @@
  },
  "youdo-10": {
   "asks": {"n": 4, "1": "How can we make the plates equal?"},
-  "goal": "We find: one that works.",
+  "goal": "We find: how many more counters make 4 equal groups.",
   "steps": [
    "Look at the plates: 3, 2, 3 and 1.",
    "Draw more to make 3 on each plate.",

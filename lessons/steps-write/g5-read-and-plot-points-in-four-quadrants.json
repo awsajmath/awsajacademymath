@@ -453,7 +453,7 @@
  },
  "youdo-6": {
   "asks": {"n": 4, "2": "We need 2 more vertices. Which axis do we go past now?"},
-  "goal": "We find: one that works.",
+  "goal": "We find: the 4 vertices of a rectangle across all quadrants.",
   "steps": [
    "Start in the 1st quadrant: (4, 2).",
    "Go left past the y-axis: (−3, 2).",

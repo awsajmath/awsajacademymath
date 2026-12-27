@@ -331,7 +331,7 @@
  },
  "youdo-5": {
   "asks": {"n": 4, "2": "How many more from 4 to 9?"},
-  "goal": "We find: an answer that works.",
+  "goal": "We find: the whole and the other part.",
   "steps": [
    "Pick 9 for the whole.",
    "One part is 4.",

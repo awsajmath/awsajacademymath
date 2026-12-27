@@ -224,6 +224,7 @@
   "fill": ["60", "80", "480"]
  },
  "wedo-2": {
+  "asks": {"n": 5, "3": "What is 0.9 × 7?"},
   "goal": "We decide: is each new fact true or false?",
   "steps": [
    "Start with the fact: 9 × 7 = 63. So 63 ÷ 7 = 9.",
@@ -536,7 +537,7 @@
   "keep": [{"k": "bar", "rows": [{"parts": [[65, "65", "b"], [65, "65", "b"], [65, "65", "b"], [65, "65", "b"], [65, "65", "b"]], "top": "325"}]}, {"k": "bar", "rows": [{"parts": [[65, "65", "b"], [65, "65", "b"], [65, "65", "b"], [65, "65", "b"], [65, "65", "b"], [65, "65", "y"]], "top": "?"}]}, {"k": "eq", "rows": ["325 + 65 = ?"]}, {"k": "eq", "rows": ["65 × 6 = 325 + 65 = 390"]}]
  },
  "youdo-8": {
-  "goal": "We find: an answer that works.",
+  "goal": "We find: 3 new facts from 40 × 15 = 600.",
   "steps": [
    "Change 40 to 41.",
    "41 × 15 has 1 more group of 15.",

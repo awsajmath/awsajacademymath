@@ -421,7 +421,7 @@
  },
  "youdo-6": {
   "asks": {"n": 4, "2": "What is 1 more fifth than 2 fifths?"},
-  "goal": "We find: one that works.",
+  "goal": "We find: the fraction we color and the next fraction.",
   "steps": [
    "The bar has 5 equal parts.",
    "I color 2 parts: 2 fifths.",

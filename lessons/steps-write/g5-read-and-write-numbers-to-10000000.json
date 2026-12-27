@@ -603,7 +603,7 @@
  },
  "youdo-10": {
   "asks": {"n": 4, "2": "Where do the 3 and the 2 go? What fills the other columns?"},
-  "goal": "We find: one that works.",
+  "goal": "We find: 2 numbers over 1,000,000 with only 4 words.",
   "steps": [
    "Use 2 words for the millions: three million.",
    "Use 2 more words: two hundred.",
@@ -621,7 +621,7 @@
  },
  "youdo-11": {
   "asks": {"n": 4, "2": "How do we write twelve with 3 digits?"},
-  "goal": "We find: one that works.",
+  "goal": "We find: 3 numbers with names that end in \"thousand, twelve\".",
   "steps": [
    "Half a million is 500,000.",
    "Choose 600 thousands. It is more than 500 thousands.",

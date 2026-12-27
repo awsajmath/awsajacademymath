@@ -681,7 +681,7 @@
   }
  },
  "youdo-10": {
-  "goal": "We find: an answer that works.",
+  "goal": "We find: both ways to make an answer less than 1.",
   "steps": [
    "Change to eighths: 7, 4 and 2 eighths.",
    "7 + 4 = 11 eighths. This is too much, so use − first.",

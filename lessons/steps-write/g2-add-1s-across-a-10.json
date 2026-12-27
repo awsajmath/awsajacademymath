@@ -251,6 +251,7 @@
   "answer": "43 + 5 = 48."
  },
  "pre-0": {
+  "asks": {"n": 3, "1": "How many jumps is it from 27 to 30?"},
   "goal": "We find: 27 + ? = 30",
   "steps": [
    "Start at 27. Count up to 30.",

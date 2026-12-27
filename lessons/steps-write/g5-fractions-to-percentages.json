@@ -278,7 +278,7 @@
   "answer": "1/5, 2/10 and 20/100 equal 20%."
  },
  "youdo-7": {
-  "goal": "We find: an answer that works.",
+  "goal": "We find: what percentage of the square each color is.",
   "steps": [
    "Color 3 columns red: 3 tenths = 30%.",
    "Color 4 columns blue: 2 fifths = 40%.",

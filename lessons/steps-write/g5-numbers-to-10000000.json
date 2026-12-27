@@ -355,7 +355,7 @@
  },
  "youdo-8": {
   "asks": {"n": 4, "2": "How many columns are empty? What goes in them?"},
-  "goal": "We find: an answer that works.",
+  "goal": "We find: 2 numbers to make with 5,000,000 and 3 more cards.",
   "steps": [
    "Pick 70,000, 400 and 6.",
    "Put 5 in millions, 7 in ten thousands, 4 in hundreds and 6 in ones.",

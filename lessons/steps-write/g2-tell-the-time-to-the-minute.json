@@ -461,7 +461,7 @@
  },
  "youdo-9": {
   "asks": {"n": 4, "1": "How many minutes are there from 52 to 60?"},
-  "goal": "We find: an answer that works.",
+  "goal": "We find: 3 times between 4:50 and 5:00, each in 2 ways.",
   "steps": [
    "Pick 4:52.",
    "Count on from 52 to 60. That is 8 minutes.",

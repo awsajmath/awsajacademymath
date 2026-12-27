@@ -249,6 +249,7 @@
   "answer": "Draw 22 before 25, 27 after 25."
  },
  "exit-0": {
+  "asks": {"n": 4, "2": "Is 38 left or right of halfway?"},
   "goal": "We decide: where 38 goes.",
   "steps": [
    "The line goes from 30 to 40.",
@@ -451,7 +452,7 @@
  },
  "youdo-8": {
   "asks": {"n": 4, "1": "Where can the arrow near 30 go?"},
-  "goal": "We find: one that works.",
+  "goal": "We find: the numbers for an arrow near 20 and near 30.",
   "steps": [
    "Draw an arrow just after 20. It is about 21.",
    "Draw an arrow a little before 30.",

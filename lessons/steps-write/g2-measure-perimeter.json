@@ -419,7 +419,7 @@
   "note": "3 cm by 3 cm (a square) is also correct. Any way of turning the rectangles is correct."
  },
  "youdo-8": {
-  "goal": "We find: an answer that works.",
+  "goal": "We find: 3 widths that the rectangle could have.",
   "steps": [
    "The 2 long sides are 6 + 6 = 12.",
    "Try a width of 2: 2 + 2 = 4.",

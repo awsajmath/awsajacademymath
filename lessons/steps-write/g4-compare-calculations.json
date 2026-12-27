@@ -472,7 +472,7 @@
   }
  },
  "youdo-6": {
-  "goal": "We find: an answer that works.",
+  "goal": "We find: 3 numbers that make the sentence true.",
   "steps": [
    "520 is 10 less than 530.",
    "240 + 10 = 250 makes both sides equal.",

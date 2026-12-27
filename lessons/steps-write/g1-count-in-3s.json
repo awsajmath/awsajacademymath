@@ -35,6 +35,7 @@
   "answer": "The missing numbers are 45, 42, 39, 36, 33 and 30."
  },
  "ido-2": {
+  "asks": {"n": 5, "1": "What is 3 more than 36?"},
   "goal": "We find: the next 3 numbers. Count in 3s: 30, 33, 36, ?, ?, ?",
   "steps": [
    "Start at 36. Each jump is +3.",

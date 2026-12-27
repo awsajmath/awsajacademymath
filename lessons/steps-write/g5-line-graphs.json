@@ -371,7 +371,7 @@
  },
  "youdo-6": {
   "asks": {"n": 4, "3": "What does the line look like when the bike stops?"},
-  "goal": "We find: one that works.",
+  "goal": "We find: a line graph to draw for the bike ride.",
   "steps": [
    "Start at 0 hours and 0 km.",
    "Go up to 8 km at 2 hours.",

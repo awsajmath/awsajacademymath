@@ -423,7 +423,7 @@
  },
  "youdo-9": {
   "asks": {"n": 4, "2": "Share 8 between 2 plates. How many on each?"},
-  "goal": "We find: one that works.",
+  "goal": "We find: a division by 2 that matches our 2 plates.",
   "steps": [
    "Draw 4 counters on each plate.",
    "Count all: 8 counters.",

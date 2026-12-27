@@ -427,7 +427,7 @@
   "note": "Answer key text is garbled ('It has 5 vertices. It could be a 4 or 5.'); entry follows the guide: 4 or 5 vertices, e.g. a square (4) or a pentagon (5)."
  },
  "youdo-7": {
-  "goal": "We find: one that works.",
+  "goal": "We find: 2 shapes to draw with 10 vertices in all.",
   "steps": [
    "Draw a square: 4 vertices.",
    "4 + 6 = 10. I need 6 more.",

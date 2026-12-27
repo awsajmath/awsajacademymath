@@ -2857,7 +2857,7 @@
  },
  "youdo-6": {
   "asks": {"n": 4, "2": "Where must the belt stop?"},
-  "goal": "We find: one that works.",
+  "goal": "We find: a belt length between the book and the string.",
   "steps": [
    "Start the belt at the left line.",
    "Go past the end of the book.",
@@ -3461,7 +3461,7 @@
  },
  "youdo-8": {
   "asks": {"n": 4, "1": "How can we make a path that is longer?"},
-  "goal": "We find: an answer that works.",
+  "goal": "We find: 2 paths to draw that are longer than the string.",
   "steps": [
    "Go from start to end.",
    "Make a big bend up. That is path 1.",

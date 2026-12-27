@@ -536,7 +536,7 @@
  },
  "youdo-10": {
   "asks": {"n": 4, "1": "The 3 is worth 300. Which column does it go in?"},
-  "goal": "We find: an answer that works.",
+  "goal": "We find: 3 numbers we can make with the cards.",
   "steps": [
    "70,000 is in the ten thousands column. Put 7 there.",
    "300 is in the hundreds column. Put 3 there.",

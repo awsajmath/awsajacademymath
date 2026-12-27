@@ -304,7 +304,7 @@
   "answer": "3 × 8 = 24 is true, 7 × 4 = 24 is false, and 10 × 8 = 80 is true."
  },
  "youdo-6": {
-  "goal": "We find: an answer that works.",
+  "goal": "We find: 3 numbers in the 2s, 4s and 8s.",
   "steps": [
    "Start with the 8s: 3 × 8 = 24.",
    "Double the 3 for the 4s: 6 × 4 = 24.",

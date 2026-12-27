@@ -213,7 +213,7 @@
   "answer": "The area is 28 square m."
  },
  "youdo-7": {
-  "goal": "We find: one that works.",
+  "goal": "We find: 2 rectangles with a total area of 20.",
   "steps": [
    "Break apart 20 into 12 and 8.",
    "Draw A: 2 rows of 6 squares. The area is 12.",

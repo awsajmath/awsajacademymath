@@ -249,7 +249,7 @@
   "makePics": [-1, {"k": "open", "stops": ["QR 8 and 75 dh", "QR 10"], "jumps": []}, {"k": "gk", "p": [["mon", ["c25"], {}], ["t", "QR 8 and 75 dh → QR 9", "b", 30]]}, {"k": "gk", "p": [["mon", ["c25", "n1"], {}], ["t", "QR 8 and 75 dh → QR 10", "b", 30]]}, {"k": "gk", "p": [["mon", ["c25", "n1"], {}], ["t", "?", "r", 40]]}]
  },
  "youdo-7": {
-  "goal": "We find: an answer that works.",
+  "goal": "We find: the cost and the change for 2 ways to buy.",
   "steps": [
    "Pick the pen and the cap.",
    "QR 1 and 30 dh + QR 3 = QR 4 and 30 dh.",
@@ -390,7 +390,7 @@
  },
  "youdo-6": {
   "asks": {"n": 4, "3": "You pay QR 10. What is the change for this price?"},
-  "goal": "We find: an answer that works.",
+  "goal": "We find: 2 prices that leave between QR 2 and QR 3 change.",
   "steps": [
    "If the price is QR 7, the change is QR 3.",
    "If the price is QR 8, the change is QR 2.",

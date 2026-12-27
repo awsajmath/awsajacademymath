@@ -392,7 +392,7 @@
   }
  },
  "youdo-7": {
-  "goal": "We find: an answer that works.",
+  "goal": "We find: how much water is in each jug.",
   "steps": [
    "Put 200 mL in the first jug.",
    "Put 300 mL in the next jug. That is 500 mL.",

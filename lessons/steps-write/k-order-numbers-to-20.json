@@ -68,6 +68,7 @@
   "seePics": [{"k": "bar", "rows": [{"parts": [[5, "5", "r"], [1, "1", "b"]], "top": "?"}]}]
  },
  "exit-0": {
+  "asks": {"n": 5, "1": "Which number is the greatest?"},
   "goal": "We find: 18, 14 and 20 in order, both ways.",
   "steps": [
    "Look at the 3 numbers: 18, 14 and 20.",

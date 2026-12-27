@@ -1,5 +1,6 @@
 {
  "pre-0": {
+  "asks": {"n": 4, "2": "What is 5 more than 15?"},
   "goal": "We find: the next number in 5s: 5, 10, 15, ?",
   "steps": [
    "Read 5, 10, 15.",
@@ -211,6 +212,7 @@
   "answer": "2 + 2 + 2 = 6."
  },
  "wedo-0": {
+  "asks": {"n": 6, "3": "How do we write 2 groups of 3 with ×?"},
   "goal": "We find: the groups sentence and the multiplication and the addition.",
   "steps": [
    "Count the groups: 2.",
@@ -232,6 +234,7 @@
   "seePics": [-1, [{"k": "grp", "n": 2, "each": 3, "as": "dot", "c": "g", "names": ["3", " "]}, {"k": "eq", "rows": ["3, ?"]}], [{"k": "grp", "n": 2, "each": 3, "as": "dot", "c": "g", "names": ["3", " "]}, {"k": "eq", "rows": ["2 groups of 3", "2 × 3 = ?", "3 + 3 = ?"], "size": 30}]]
  },
  "wedo-1": {
+  "asks": {"n": 6, "3": "How do we write 3 groups of 6 with ×?"},
   "goal": "We find: the groups sentence and the multiplication and the addition.",
   "steps": [
    "Count the groups: 3.",
@@ -253,6 +256,7 @@
   "seePics": [-1, [{"k": "grp", "n": 3, "each": 6, "as": "dot", "c": "r", "names": ["6", "12", " "]}, {"k": "eq", "rows": ["6, 12, ?"]}], [{"k": "grp", "n": 3, "each": 6, "as": "dot", "c": "r", "names": ["6", "12", " "]}, {"k": "eq", "rows": ["3 groups of 6", "3 × 6 = ?", "6 + 6 + 6 = ?"], "size": 30}]]
  },
  "youdo-0": {
+  "asks": {"n": 5, "3": "How do we write 4 groups of 5 with ×?"},
   "goal": "We find: the groups sentence and the multiplication.",
   "steps": [
    "Count the groups: 4.",
@@ -273,6 +277,7 @@
   "seePics": [-1, [{"k": "grp", "n": 4, "each": 5, "as": "dot", "c": "b", "names": ["5", "10", "15", " "]}, {"k": "eq", "rows": ["5, 10, 15, ?"]}], [{"k": "grp", "n": 4, "each": 5, "as": "dot", "c": "b", "names": ["5", "10", "15", " "]}, {"k": "eq", "rows": ["4 groups of 5", "4 × 5 = ?"], "size": 32}]]
  },
  "youdo-1": {
+  "asks": {"n": 4, "2": "What addition shows the 2 groups?"},
   "goal": "We find: the addition and the multiplication.",
   "steps": [
    "Count the groups: 2.",
@@ -394,6 +399,7 @@
   "keep": [{"k": "own", "crop": [0, -2, 248, 104], "marks": [["t", 38.6, 90, "4", "k", 32], ["t", 123.8, 90, "4", "k", 32], ["t", 209, 90, "4", "k", 32]]}, [{"k": "own", "crop": [0, -2, 248, 104], "marks": [["t", 38.6, 90, "4", "k", 32], ["t", 123.8, 90, "4", "k", 32], ["t", 209, 90, "4", "k", 32], ["t", 81, 90, "+", "k", 32], ["t", 166, 90, "+", "k", 32]]}, {"k": "gk", "p": [["eq", "4 + 4 + 4 = [?]", 36]]}], [{"k": "own", "crop": [0, -2, 248, 104], "marks": [["t", 38.6, 90, "1", "b", 32], ["t", 123.8, 90, "2", "b", 32], ["t", 209, 90, "3", "b", 32]]}, {"k": "gk", "p": [["eq", "4 + 4 + 4 = {b:12}", 36]]}, {"k": "gk", "p": [["eq", "3 × 4 = {b:12}", 36]]}]]
  },
  "youdo-8": {
+  "asks": {"n": 6, "3": "How do we write 5 groups of 3 with ×?"},
   "goal": "We find: the groups sentence and the multiplication and the addition.",
   "steps": [
    "Count the groups: 5.",

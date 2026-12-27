@@ -513,7 +513,8 @@
   }
  },
  "youdo-6": {
-  "goal": "We find: one that works.",
+  "asks": {"n": 4, "1": "How many gaps are there?"},
+  "goal": "We find: 2 pairs of cards that make 10.",
   "steps": [
    "Pick 7. Put 7 counters on a ten frame.",
    "Count the gaps: 3. Color 7 and 3 red.",

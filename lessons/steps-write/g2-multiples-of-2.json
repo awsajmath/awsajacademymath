@@ -547,6 +547,7 @@
   ]
  },
  "youdo-8": {
+  "asks": {"n": 4, "1": "How many groups of 2 are there?"},
   "goal": "We find: how many groups of 2 in 16 counters.",
   "steps": [
    "Make groups of 2: 2, 4, 6, 8, 10, 12, 14, 16.",

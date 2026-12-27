@@ -30,7 +30,7 @@
   "answer": "1 m is longer than 1 cm."
  },
  "youdo-8": {
-  "goal": "We find: an answer that works.",
+  "goal": "We find: 3 lengths in inches that the rope could be.",
   "steps": [
    "1 foot = 12 inches.",
    "2 feet: 12 + 12 = 24 inches.",
@@ -447,7 +447,7 @@
  },
  "youdo-9": {
   "asks": {"n": 4, "2": "How many rulers in a line make 6 feet?"},
-  "goal": "We find: an answer that works.",
+  "goal": "We find: 2 things to name: one in inches, one in feet.",
   "steps": [
    "6 inches is half of a 1 foot ruler.",
    "A pencil is about 6 inches.",

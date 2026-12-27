@@ -269,7 +269,7 @@
  },
  "youdo-6": {
   "asks": {"n": 4, "3": "How do we write 7 tenths as a decimal?"},
-  "goal": "We find: an answer that works.",
+  "goal": "We find: a fraction and a decimal for each shaded bar.",
   "steps": [
    "Each bar has 10 equal parts.",
    "Shade 7 parts. That is more than 5.",

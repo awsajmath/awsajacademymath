@@ -607,7 +607,7 @@
  },
  "youdo-11": {
   "asks": {"n": 4, "2": "The ones digit is 1. What is the tens digit?"},
-  "goal": "We find: an answer that works.",
+  "goal": "We find: 3 numbers with 4 hundreds and 2 more tens than ones.",
   "steps": [
    "Write 4 in the hundreds.",
    "Pick the ones: 1.",

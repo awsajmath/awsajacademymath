@@ -91,6 +91,7 @@
   }
  },
  "warm-3": {
+  "asks": {"n": 3, "1": "How many circles are in 1 row?"},
   "goal": "We find: a multiplication for the circles.",
   "steps": [
    "Count the rows: 3.",

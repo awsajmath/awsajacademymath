@@ -268,7 +268,7 @@
  },
  "youdo-6": {
   "asks": {"n": 4, "2": "How much more than 400 mL is halfway?"},
-  "goal": "We find: an answer that works.",
+  "goal": "We find: 3 volumes that are halfway between 2 marks.",
   "steps": [
    "Each interval is 200 mL.",
    "Pick 2 marks: 400 mL and 600 mL.",
@@ -503,7 +503,7 @@
  },
  "youdo-10": {
   "asks": {"n": 4, "2": "How many mL do 2 more marks make?"},
-  "goal": "We find: an answer that works.",
+  "goal": "We find: a volume between 1 L and 2 L to shade.",
   "steps": [
    "Each mark is 200 mL.",
    "Shade up to 1 L.",

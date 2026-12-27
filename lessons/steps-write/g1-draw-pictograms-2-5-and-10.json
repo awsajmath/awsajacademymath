@@ -1,5 +1,6 @@
 {
  "pre-0": {
+  "asks": {"n": 4, "2": "What is 10 more than 30?"},
   "goal": "We find: the next number in 10s: 20, 30, ?",
   "steps": [
    "Read 20, 30.",
@@ -15,6 +16,7 @@
   "answer": "The next number is 40."
  },
  "pre-1": {
+  "asks": {"n": 4, "2": "What is 5 more than 20?"},
   "goal": "We find: the next number in 5s: 15, 20, ?",
   "steps": [
    "Read 15, 20.",

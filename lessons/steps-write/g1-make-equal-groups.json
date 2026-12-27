@@ -1,5 +1,6 @@
 {
  "warm-2": {
+  "asks": {"n": 4, "2": "What is 5 more than 15?"},
   "goal": "We find: the next number in 5s: 10, 15, ?",
   "steps": [
    "Read 10, 15.",
@@ -593,7 +594,7 @@
  },
  "youdo-9": {
   "asks": {"n": 4, "2": "We pick 5 for each group. What do we draw?"},
-  "goal": "We find: an answer that works.",
+  "goal": "We find: how many equal groups and how many in each.",
   "steps": [
    "Pick 3 for the groups. Draw 3 circles.",
    "Pick 5 for each group.",

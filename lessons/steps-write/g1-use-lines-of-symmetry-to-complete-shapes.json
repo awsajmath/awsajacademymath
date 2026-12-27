@@ -1,5 +1,6 @@
 {
  "warm-3": {
+  "asks": {"n": 4, "2": "What is 2 more than 6?"},
   "goal": "We find: the next number in 2s: 2, 4, 6, ?",
   "steps": [
    "Read 2, 4, 6.",
@@ -302,7 +303,7 @@
  },
  "youdo-6": {
   "asks": {"n": 4, "2": "A vertex is 2 squares left. Where is its match?"},
-  "goal": "We find: one that works.",
+  "goal": "We find: a shape to draw where both sides match.",
   "steps": [
    "Draw half a house left of the line.",
    "Mark a vertex 2 squares left of the line.",
@@ -471,7 +472,7 @@
  },
  "youdo-9": {
   "asks": {"n": 4, "0": "How far does the top side go on each side?"},
-  "goal": "We find: one that works.",
+  "goal": "We find: a shape with 4 sides and matching halves.",
   "steps": [
    "Look at the top side. It goes 2 squares out on each side.",
    "Go down 3 squares from each end.",

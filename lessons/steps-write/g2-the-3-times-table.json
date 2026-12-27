@@ -180,6 +180,7 @@
   }
  },
  "ido-1": {
+  "asks": {"n": 5, "2": "How many jumps of 3 make 24?"},
   "goal": "We find: ? × 3 = 21, 24 ÷ 3 = ?, 3 × ? = 36",
   "steps": [
    "Count in 3s to 21: 3, 6, 9, 12, 15, 18, 21.",
@@ -489,7 +490,7 @@
   "answer": "The missing value is 18."
  },
  "youdo-6": {
-  "goal": "We find: an answer that works.",
+  "goal": "We find: 3 division facts to make with the cards.",
   "steps": [
    "I know 6 × 3 = 18.",
    "Use the cards 6, 3 and 18.",

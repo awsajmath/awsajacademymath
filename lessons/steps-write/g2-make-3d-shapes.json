@@ -564,7 +564,7 @@
   "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["cube and ?: ? straws"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["cube and ?: ? straws"]}], [{"k": "own"}, {"k": "eq", "rows": ["cube and ?: 18 straws"]}], {"k": "own"}, [{"k": "own"}, {"k": "eq", "rows": ["cube and triangular pyramid: 18 straws", "triangular prism and square-based pyramid: 17 straws", "triangular prism and triangular prism: 18 straws"]}]]}
  },
  "youdo-9": {
-  "goal": "We find: an answer that works.",
+  "goal": "We find: 2 different rectangular prisms to build with 8 cubes.",
   "steps": [
    "Make 1 row of 4 cubes.",
    "Make 1 more row of 4 next to it.",

@@ -1,5 +1,6 @@
 {
  "warm-1": {
+  "asks": {"n": 5, "2": "What is 100 more than 300?"},
   "goal": "We find: the next 2 numbers in 100s: 100, 200, 300, ?, ?",
   "steps": [
    "Read 100, 200, 300.",
@@ -264,7 +265,7 @@
   "answer": "Circle b) 550 dh."
  },
  "youdo-6": {
-  "goal": "We find: an answer that works.",
+  "goal": "We find: how much money the 3 cards make, in 2 ways.",
   "steps": [
    "Pick 3 cards: QR 1, 50 dh and 25 dh.",
    "50 + 25 = 75 dh. That is QR 1 and 75 dh.",

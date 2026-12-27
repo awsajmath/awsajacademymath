@@ -440,7 +440,7 @@
  },
  "youdo-4": {
   "asks": {"n": 4, "1": "What comes just after 11?"},
-  "goal": "We find: one that works.",
+  "goal": "We find: a number to draw and the number after it.",
   "steps": [
    "Draw 1 more counter in the first box: 11.",
    "After 11 comes 12.",
@@ -458,7 +458,7 @@
  },
  "youdo-5": {
   "asks": {"n": 4, "2": "Which number comes after 11?"},
-  "goal": "We find: one that works.",
+  "goal": "We find: 3 cards that we can count in order.",
   "steps": [
    "Start with 10.",
    "After 10 comes 11.",

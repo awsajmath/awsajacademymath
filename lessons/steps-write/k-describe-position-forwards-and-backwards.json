@@ -61,6 +61,7 @@
   "answer": "10 and 3 more is 13."
  },
  "exit-0": {
+  "asks": {"n": 4, "0": "Which way does the car move to the dot?"},
   "goal": "We find: how the car moves, and where the bus stops.",
   "steps": [
    "The car faces left. The dot is the other way: backward.",
@@ -532,7 +533,7 @@
  },
  "youdo-10": {
   "asks": {"n": 4, "3": "How many squares did the car move?"},
-  "goal": "We find: an answer that works.",
+  "goal": "We find: how far the car moves forward.",
   "steps": [
    "The front of the car points right.",
    "Move 1, 2, 3 squares.",

@@ -520,7 +520,7 @@
   "fill": ["more"]
  },
  "youdo-8": {
-  "goal": "We find: one that works.",
+  "goal": "We find: how many boys and girls are in each class.",
   "steps": [
    "4A: pick 12 boys.",
    "28 − 12 = 16 girls. 16 is more than 12.",

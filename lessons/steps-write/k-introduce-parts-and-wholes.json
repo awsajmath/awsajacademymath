@@ -531,7 +531,7 @@
  },
  "youdo-6": {
   "asks": {"n": 4, "2": "How many dots in both parts?"},
-  "goal": "We find: an answer that works.",
+  "goal": "We find: the other part and the whole.",
   "steps": [
    "Draw 2 dots in one part.",
    "Draw 4 dots in the other part.",

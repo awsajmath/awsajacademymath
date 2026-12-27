@@ -473,7 +473,7 @@
   "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["2 squares right, then ? square ?"]}]]], "write": [[{"k": "own", "marks": [["path", "M239 263H345", "r"]]}, {"k": "eq", "rows": ["2 squares right, then ? square ?"]}], [{"k": "own", "marks": [["path", "M239 263L357 263L357 219M367 233L357 219L347 233", "r"]]}, {"k": "eq", "rows": ["2 squares right, then ? square ?"]}], [{"k": "own", "marks": [["path", "M239 263L357 263L357 219M367 233L357 219L347 233", "r"], ["ring", 330.2, 159.4, 56.8, 56.8]]}, {"k": "eq", "rows": ["2 squares right, then ? square ?"]}], [{"k": "own", "marks": [["path", "M239 263L357 263L357 219M367 233L357 219L347 233", "r"], ["path", "M209 233L209 189L325 189M311 179L325 189L311 199", "b"]]}, {"k": "eq", "rows": ["2 squares right, then 1 square up", "1 square up, then 2 squares right"]}]]}
  },
  "youdo-10": {
-  "goal": "We find: an answer that works.",
+  "goal": "We find: every place where the counter can stop.",
   "steps": [
    "Move 2 squares left. Draw a dot.",
    "Go back. Move 2 squares right. Draw a dot.",
