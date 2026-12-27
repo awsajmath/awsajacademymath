@@ -755,8 +755,8 @@
       const K = Object.assign({}, T.K, { eq, steps: T.K.steps.map(d => Object.assign({}, d, { say: d.why ? fin(d) : tellTk(d.s) })) }), pl = placeDemo(S0, K); if (!pl) return null;
       TK.hand.counts(pl.steps, S0, BA, { ones: 'blocks', given: T.make ? SP('y', T.make) : undefined }); return Object.assign(pl, { steps: pl.steps.map((st, i) => Object.assign(st, { anim: moveBlocks(i) })) });
     }
-    // steps with the same trays keep the same places on the board; solo: each step is laid out by itself
-    const L = T.st.concat(T.end), sig = (o, i) => T.solo ? i : o.T.map(t => t.op ? 'o' : 't').join(''), hd = L.some(o => o.T.some(t => t.t)) ? 1 : 0, ft = L.some(o => o.T.some(t => t.f)) ? 1 : 0;
+    // steps with the same trays keep the same places on the board; solo (all, or one step): laid out by itself
+    const L = T.st.concat(T.end), sig = (o, i) => T.solo || o.solo ? 's' + i : o.T.map(t => t.op ? 'o' : 't').join(''), hd = L.some(o => o.T.some(t => t.t)) ? 1 : 0, ft = L.some(o => o.T.some(t => t.f)) ? 1 : 0;
     const lay = L.map((o, i) => { const G = L.filter((x, k) => sig(x, k) === sig(o, i)); return { mx: o.T.map((t, k) => t.op ? { op: 1 } : { w: t.w || 1, n: G.reduce((m, x) => { const n = x.T[k].n || {}; Object.keys(n).forEach(e => { m[e] = Math.max(m[e] || 0, n[e]); }); return m; }, {}) }), g: T.g && T.g.reduce((a, x) => a + x, 0) === o.T.length ? T.g : null, off: T.off || 0, hd, ft }; });
     return { eq, steps: L.map((o, i) => ({ say: o.why ? fin(o) : tellTk(o.s), hi: [], run: S => { S.tl = Object.assign({ T: o.T }, lay[i]); }, anim: tellAnim(i ? L[i - 1].T : null) })) };
   }
