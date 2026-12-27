@@ -9,7 +9,7 @@
 (function () {
   'use strict';
   const TK = window.AwsajTK; if (!TK || window.AwsajSlide) return;
-  const ART = window.AwsajSlideArt || {}, INK = '#1d2733';
+  const ART = window.AwsajSlideArt || {}, INK = '#1d2733', BLACK = '#1d2733';
   /* ---------------- colors */
   const PAINT = { red: '#d62828', blue: '#2f6fd1', green: '#3f9b3a', yellow: '#f2c300', orange: '#f28c28', purple: '#7b4bb7', pink: '#e85d9a', brown: '#8a5a2b' };      // the slides' own
   const hex = c => { let m; if (!c || c === 'none') return ''; if ((m = /^#([0-9a-f]{3})$/i.exec(c))) return '#' + [...m[1]].map(x => x + x).join('').toLowerCase(); if (/^#[0-9a-f]{6}$/i.test(c)) return c.toLowerCase();
@@ -18,6 +18,7 @@
   const light = h => { const [r, g, b] = rgb(h); return (r * .299 + g * .587 + b * .114) / 255; };
   const tint = (h, k) => '#' + rgb(h).map(v => Math.round(v + (255 - v) * k).toString(16).padStart(2, '0')).join('');
   const dark = h => '#' + rgb(h).map(v => Math.round(v * .55).toString(16).padStart(2, '0')).join('');
+  const darker = h => { let k = .6, c = h; while (light(c) > .3 && k > .1) { c = '#' + rgb(h).map(v => Math.round(v * k).toString(16).padStart(2, '0')).join(''); k -= .1; } return c; };
   // the word for a color, '' for white, black, gray and pale ones (paper, frames, ink)
   function name(h) {
     h = hex(h); if (!h) return ''; const [r, g, b] = rgb(h).map(v => v / 255), mx = Math.max(r, g, b), mn = Math.min(r, g, b), d = mx - mn, L = (mx + mn) / 2; if (d < .16 || L > .87 || L < .14) return '';
@@ -40,7 +41,7 @@
       const t = { c, n, x: b.left, y: b.top, w, h, r: b.right, b: b.bottom };
       // a part of the thing under it (the light side of a cube, an eye, the stripe of a ribbon) is not one more thing
       if (out.some(q => t.x >= q.x - 1 && t.y >= q.y - 1 && t.r <= q.r + 1 && t.b <= q.b + 1 && w * h < q.w * q.h * .995)) return;
-      const k = Math.max(w, h) / Math.min(w, h); t.k = /^(circle|ellipse)$/.test(e.tagName) ? (k < 1.15 ? 'disc' : '') : e.tagName === 'rect' && k < 1.15 ? 'cube' : k > 1.5 ? 'bar' : ''; if (b0) t.k = ''; t.z = Math.max(w, h);
+      const k = Math.max(w, h) / Math.min(w, h); t.k = /^(circle|ellipse)$/.test(e.tagName) ? (k < 1.15 ? 'disc' : '') : e.tagName === 'rect' && k < 1.15 ? 'cube' : k > 1.5 ? 'bar' : ''; if (b0) t.k = ''; t.z = Math.max(w, h); t.g = e.tagName + (e.tagName === 'path' ? ' ' + (e.getAttribute('d') || '').replace(/[^a-z]/gi, '') : '');
       out.push(t);
     });
     return out;
@@ -48,6 +49,24 @@
   // counters or cubes by color: [{ c, n, k: how many }], the first drawn first. Things much smaller than the others are left out
   function sets(T, kind) {
     const L = T.filter(t => t.k === kind), mx = Math.max(0, ...L.map(t => t.z)), G = []; L.filter(t => t.z > mx * .6).forEach(t => { const g = G.find(q => q.n === t.n); if (g) g.k++; else G.push({ c: t.c, n: t.n, k: 1, x: t.x, y: t.y }); }); return G;
+  }
+  // the same shape in the same size, again and again (dates, candles, wavy counters): one thing each. The kind with most paint is the thing, not its leaf or its shine
+  // (B: places that are taken, by a picture we know: 3 stars beside 5 fish)
+  function alike(T, B) {
+    const hit = (t, q) => t.x < q.r - 1 && t.r > q.x + 1 && t.y < q.b - 1 && t.b > q.y + 1; if (B) T = T.filter(t => !B.some(q => hit(t, q)));
+    const G = []; T.forEach(t => { const g = G.find(q => q.g === t.g && Math.abs(q.w - t.w) < q.w * .12 && Math.abs(q.h - t.h) < q.h * .12 && (q.p !== 'rect' || q.n === t.n)); if (g) { g.L.push(t); g.A += t.w * t.h; } else G.push({ g: t.g, p: t.g.split(' ')[0], n: t.n, w: t.w, h: t.h, L: [t], A: t.w * t.h }); });
+    const out = [], R = G.filter(g => g.L.length > 1 && g.L.length < 31).sort((a, z) => z.A - a.A);
+    R.forEach(g => { if (g.A > R[0].A * .25 && !g.L.some(t => out.some(q => hit(t, q)))) out.push(...g.L); }); return out;
+  }
+  const byColor = L => { const G = []; L.forEach(t => { const g = G.find(q => q.n === t.n); if (g) g.k++; else G.push({ c: t.c, n: t.n, k: 1 }); }); return G; };
+  // black dots (dice, dominoes, a ladybug's spots): alike, on a white card or when the problem says dots or spots. Never eyes and wheels
+  const DOTS = /\b(dots?|spots?|dic?e|domino(es)?)\b/i;
+  function blackDots(S, text) {
+    const L = [], says = DOTS.test(text);
+    S.forEach(s => s.querySelectorAll('circle').forEach(e => { if (e.closest('defs, clipPath, mask, pattern, symbol, marker')) return; const f = hex(getComputedStyle(e).fill); if (!f || light(f) > .2) return; const b = e.getBoundingClientRect(); if (b.width < 5) return;
+      if (!says) { const x = b.left + b.width / 2, y = b.top + b.height / 2, on = [...s.querySelectorAll('rect,circle,ellipse,path,polygon')].filter(q => q !== e && !(q.compareDocumentPosition(e) & 2)).filter(q => { const z = q.getBoundingClientRect(); return x > z.left && x < z.right && y > z.top && y < z.bottom && z.width > b.width * 2 && hex(getComputedStyle(q).fill); }).pop(), c = on && hex(getComputedStyle(on).fill); if (!on || on.tagName !== 'rect' || light(c) < .9) return; }
+      L.push(b.width); }));
+    if (!L.length) return []; const mx = Math.max(...L), n = L.filter(w => w > mx * .85).length; return n === L.length || says ? [{ c: BLACK, n: 'black', k: n }] : [];
   }
   // ribbons, worms, trains, towers, flowers: things to compare, one color each. Shapes that touch are one thing, in the color it has most of:
   // [{ c, n, k: length or height }], from the top (from the left when they stand)
@@ -68,7 +87,7 @@
     // a problem on a slide with several is kept off the screen: its pictures are measured on a copy, 600 wide, that nobody sees
     let box = null; S.forEach((s, i) => { if (s.getBoundingClientRect().width || !s.getAttribute('viewBox')) return; const k = s.cloneNode(true), v = s.getAttribute('viewBox').split(/[ ,]+/); k.style.cssText = `position:absolute;left:0;top:0;width:600px;height:${600 * v[3] / v[2]}px;max-width:none;max-height:none`; if (!box) { box = document.createElement('div'); box.style.cssText = 'position:fixed;left:0;top:0;width:0;height:0;overflow:hidden;visibility:hidden;pointer-events:none'; box.setAttribute('aria-hidden', 'true'); document.body.appendChild(box); } box.appendChild(k); S[i] = k; });
     const T = []; let seen = false; S.forEach(s => { const f = flat(s); if (f) { seen = true; T.push(...f); } }); if (!seen) { if (box) box.remove(); return null; }
-    const old = R0 && R0.box; R0 = { el, key, S, T, box, disc: sets(T, 'disc'), cube: sets(T, 'cube'), bar: bars(T), art: {} }; if (old) old.remove(); return R0;
+    const old = R0 && R0.box; R0 = { el, key, S, T, box, disc: sets(T, 'disc'), cube: sets(T, 'cube'), bar: bars(T), like: alike(T), art: {} }; R0.dot = R0.disc.length || R0.cube.length ? [] : blackDots(S, el.textContent || ''); if (old) old.remove(); return R0;
   }
   /* ---------------- 1. things */
   // a thing's drawing as a list of shapes and places, without size and color: the same drawing on the slide has the same list
@@ -78,7 +97,7 @@
   function listOf(k) {
     if (LIST[k]) return LIST[k]; const d = document.createElement('div'); d.style.cssText = 'position:absolute;left:0;top:0;width:200px;height:200px;visibility:hidden;pointer-events:none';
     d.innerHTML = `<svg viewBox="0 0 100 100" width="200" height="200">${ART[k][1].replace(/§/g, '#0a0b0c')}</svg>`; document.body.appendChild(d);
-    const E = [...d.querySelectorAll('rect,circle,ellipse,polygon,path,line')], L = shapeList(E); d.remove(); return LIST[k] = { L: L || [], at: E.findIndex(e => e.getAttribute('fill') === '#0a0b0c') };
+    const E = [...d.querySelectorAll('rect,circle,ellipse,polygon,path,line')], L = shapeList(E); let own = '', A = .2; (L || []).forEach((q, i) => { const c = hex(E[i].getAttribute('fill') || getComputedStyle(E[i]).fill); if (q[3] * q[4] > A && name(c)) { A = q[3] * q[4]; own = c; } }); d.remove(); return LIST[k] = { L: L || [], own, at: E.findIndex(e => e.getAttribute('fill') === '#0a0b0c') };
   }
   // the color this thing has on the slide ('' = it is not there)
   function colorOf(k) {
@@ -93,11 +112,21 @@
     S.S.forEach(s => { const E = [...s.querySelectorAll('rect,circle,ellipse,polygon,path,line')].filter(e => !e.closest('defs, clipPath')); if (E.length > 1200) return; const used = new Set();
       Object.keys(ART).map(k => [k, listOf(k)]).filter(q => q[1].L.length > 1).sort((a, b) => b[1].L.length - a[1].L.length).forEach(([k, { L, at }]) => { const n = L.length, tags = L.map(q => q[0]).join();
         for (let i = 0; i + n <= E.length; i++) { if (used.has(i) || E[i].tagName !== L[0][0] || used.has(i + n - 1)) continue; const G = E.slice(i, i + n); if (G.map(e => e.tagName).join() !== tags) continue; const g = shapeList(G); if (!g || !near(g, L)) continue;
-          const c = at < 0 ? '' : hex(G[at].getAttribute('fill')), o = out.find(q => q.k === k && q.c === c); if (o) o.n++; else out.push({ k, n: 1, c }); for (let j = i; j < i + n; j++) used.add(j); i += n - 1; } }); });
+          const c = at < 0 ? '' : hex(G[at].getAttribute('fill')), o = out.find(q => q.k === k && q.c === c); if (o) o.n++; else out.push({ k, n: 1, c }); (S.each = S.each || []).push({ k, c, e: E[i] }); const B = G.map(e => e.getBoundingClientRect()); (S.at = S.at || []).push({ x: Math.min(...B.map(b => b.left)), y: Math.min(...B.map(b => b.top)), r: Math.max(...B.map(b => b.right)), b: Math.max(...B.map(b => b.bottom)) }); for (let j = i; j < i + n; j++) used.add(j); i += n - 1; } }); });
     return S.th = out;
   }
   // the one kind of picture on the slide, when there are n of it (for a counting tool that has no picture named)
   const oneKind = n => { const t = things(), k = [...new Set(t.map(q => q.k))]; return k.length === 1 && t.reduce((a, q) => a + q.n, 0) === n ? k[0] : ''; };
+  // the picture a counting tool uses for its n things. One the slide or the problem has stays; else the slide's own: its one kind when there are n of
+  // it, or plain counters when it shows n dots or counters (stars for the 3 dots of a die are not the same thing)
+  function kindFor(k, n) {
+    const S = read(); k = String(k || 'counter').toLowerCase(); if (!S) return k; const T = things(), q = k in ALIAS ? ALIAS[k] : k, b = q.replace(/s$/, ''); if (T.some(t => t.k === q) || (k !== 'counter' && b && probText(S).toLowerCase().includes(b.slice(0, 5)))) return k;
+    const o = oneKind(n) || oneKind(2 * n); if (o) return o; if (k === 'counter' || T.length || !ART[q]) return k; const sum = L => L.reduce((a, g) => a + g.k, 0); return sum(S.disc) === n || sum(S.dot) === n || /\b(fingers?|dots?|counters?)\b/i.test(probText(S)) ? 'counter' : k;
+  }
+  // the color of n cubes or counters: the set of n on the slide, or the color the problem names ("Count only the yellow cubes")
+  function setCol(k, n) { const S = read(); if (!S || !/^(cube|counter)s?$/.test(k)) return ''; const A = /^cube/.test(k) ? S.cube : S.disc, L = A.filter(g => g.k === n), t = probText(S).toLowerCase(), N = A.filter(q => new RegExp(`\\b${q.n} ${k}`).test(t)), g = N.length === 1 ? N[0] : L.length === 1 ? L[0] : null; return g ? g.c : ''; }
+  // the colors of the things of one kind, one by one, when they are not all the same (5 beanbags in 5 colors)
+  function eachOf(k) { const S = read(); if (!S) return null; things(); k = k in ALIAS ? ALIAS[k] : k; const L = (S.each || []).filter(t => t.k === k && t.c).sort((a, b) => a.e.compareDocumentPosition(b.e) & 4 ? -1 : 1).map(t => t.c === ART[k][0] ? t.c.slice(0, 6) + (t.c[6] === 'f' ? 'e' : (parseInt(t.c[6], 16) + 1).toString(16)) : t.c); return new Set(L).size > 1 ? L : null; }      // (one step off the drawing's own color: art() takes that one for "none asked")
   const ALIAS = { mug: 'cup', bear: 'teddy', tin: 'can', ladybird: 'ladybug', candy: 'sweet', starfish: '', palmtree: 'palm' };
   const kit = {}; [['red', '#e5484d #e53935 #e04b3c'], ['blue', '#3b7dd8 #3b82f6 #4a90e2 #1e6fd9'], ['green', '#2fb36b #3fae5a #5cb85c'], ['yellow', '#f5c518 #fdd835 #f5d04a'], ['orange', '#f28c28 #f5a623'], ['purple', '#9b59b6'], ['pink', '#ec7fb0 #ec4f9b'], ['brown', '#9c6b3f #a9713d #c98d4a']].forEach(([n, l]) => l.split(' ').forEach(h => { kit[h] = PAINT[n]; }));
   // the colors the kit gives a thing when nobody asks for one: they count as 'no color asked'
@@ -114,14 +143,22 @@
   const I2 = (window.AwsajTools2 || {}).ICON; if (I2) Object.keys(I2).forEach(k => { if (icons[k]) I2[k] = icons[k]; });
   /* ---------------- 2. colors */
   // the kit's soft and strong shades of its two part colors, which change together
-  const SOFT = { '#e07a1f': ['#fbe3cf', '#ffd8b5', '#ffe3c7'], '#1e8a4c': ['#d8efdf', '#cdeedb', '#d3f1df'] };
-  const WORDS = 'red|blue|green|yellow|orange|purple|pink|brown', ROLE = new RegExp(`\\b(?:${WORDS})(?= (?:tower|train|cube|block|counter)s?\\b)|(?<=\\bCount the )(?:${WORDS})(?= (?:ones ?)?:)`, 'gi');
+  const SOFT = { '#e07a1f': ['#fbe3cf', '#ffd8b5', '#ffe3c7', '#fff1e3', '#fdeedc'], '#1e8a4c': ['#d8efdf', '#cdeedb', '#d3f1df', '#e6f6ec', '#e6f4df'], '#7b4fd1': ['#e6dcfa', '#e6dcfa', '#f1ebfd'] };
+  // the part-whole mat's own shades of the two (counters, edges, the ones that came later)
+  const MAT = { '#e07a1f': [['#f2a154', 0], ['#d9822b', 0], ['#f9cfa0', .5]], '#1e8a4c': [['#8cc47c', 0], ['#4e9a3e', 0]] };
+  const WORDS = 'red|blue|green|yellow|orange|purple|pink|brown', ROLE = new RegExp(`\\b(?:${WORDS})(?= (?:tower|train|cube|block|counter)s?\\b)|(?<=\\bCount the )(?:${WORDS})(?= ?(?:ones ?)?:)|(?<=\\b(?:counters?|it) )(?:${WORDS})(?=\\.)|(?<=\\bThe )(?:${WORDS})(?= ones? (?:is|are) the other part)`, 'gi');
   // tool colors [{ c, n, k }] against the slide's: the same numbers -> pairs [from, to]. Two with one number go in order
   function pair(t, s, said) {
     // (a color the steps name goes first: "3 are yellow" with 3 blue ones too)
     const used = new Set(), P = []; t.forEach((g, a) => { const ok = (q, j) => !used.has(j) && q.k === g.k; let i = -1; if (a === t.length - 1 || t.filter(q => q.k === g.k).length === 1) s.forEach((q, j) => { if (ok(q, j) && said.has(q.n) && (i < 0 || said.at(q.n) > said.at(s[i].n))) i = j; }); if (i < 0) i = s.findIndex(ok); if (i >= 0) { used.add(i); P.push([g, s[i]]); } });
     const all = P.length === t.length; if (!P.length || !(all || P.some(([g]) => g.k > 1))) return null;
     return { P, score: P.length * 2 + (all ? 1 : 0) + (P.length === s.length ? 1 : 0), left: t.filter(g => !P.some(p => p[0] === g)) };
+  }
+  // the parts a part-whole model shows, from its numbers (its picture shows each counter twice: in the whole and in the part)
+  const PARTC = ['#e07a1f', '#1e8a4c', '#7b4fd1', '#c99a06'];
+  function partsOf(ctx) {
+    const s = ctx.s, W1 = window.AwsajW1; let v = []; try { v = ctx.def.key === 'partmat' ? [s.a, s.b] : W1.solvePW(s.whole, s.parts, s.st || {}).parts.map(p => p.v); } catch (e) { return []; }
+    v = v.map(x => x == null || x === '' ? NaN : +x); return v.length > 1 && v.length < 5 && v.every(x => Number.isInteger(x) && x >= 0 && x <= 20) && v.some(Boolean) ? v.map((k, i) => ({ c: PARTC[i], n: name(PARTC[i]), k })).filter(g => g.k) : [];
   }
   // lengths: as many of them, and longer is longer in both
   function rank(t, s) {
@@ -132,59 +169,115 @@
     const one = t.length === 2 && S[0].n === S[1].n, c = cmp(t, 0, 1); if (one && !c && t[0].n === t[1].n) return null;
     return { P: t.map((g, i) => [g, S[i]]), score: 9, left: [], say: one && c ? [c > 0 ? 'taller' : 'shorter', c > 0 ? 'shorter' : 'taller'] : null };
   }
+  // the words of the problem, without its answer
+  const probText = S => { if (S.txt == null) { const k = S.el.cloneNode(true); k.querySelectorAll('.answer, .a, .aval, .wansv, svg, button, style, script').forEach(e => e.remove()); S.txt = (k.textContent || '').replace(/\s+/g, ' '); } return S.txt; };
   const picOf = ctx => ctx.v && ctx.v.box && ctx.v.box.querySelector('svg');
   // tools whose counters or cubes stand for the things on the slide, and tools that show their lengths
-  const COUNT = /^(tenframe|counters|countmat|dotcards|dice|partwhole|partmat|cube|equalgroups|array|sharemat|share|compare|matchline|storymat|numbertrack)$/, LONG = /^(cube|matchline|unitmeasure|barchart|barmodel|compare)$/;
+  const COUNT = /^(tenframe|counters|countmat|dotcards|dice|partwhole|partmat|cube|equalgroups|array|sharemat|share|compare|matchline|storymat|factfamily)$/, LONG = /^(cube|matchline|unitmeasure|barchart|barmodel|compare)$/;
+  const MINE = /^(tenframe|counters|countmat|dotcards|dice|partwhole|partmat|factfamily|array)$/;      // the ones whose parts may all take one color, with a ring for the second
   // look at the tool's own steps (each: draw one step, quietly) and find its colors on the slide -> ctx.sl { M: { from: to }, W: { word: word } }
   function learn(ctx, each) {
     ctx.sl = null; paintVars(ctx); const isN = COUNT.test(ctx.def.key), isL = LONG.test(ctx.def.key); if (!isN && !isL) return;
     const S = read(); if (!S) return;
     // the colors the steps name for the slide's own things ("the yellow ball"), not for the tool's ("the red tower")
-    const text = ((ctx.dplan && ctx.dplan.steps) || []).map(z => String(z.say)).join(' ').replace(/<[^>]*>/g, ' ').replace(/\s+/g, ' ').replace(ROLE, ''), said = new Set((text.toLowerCase().match(new RegExp(`\\b(${WORDS})\\b`, 'g')) || []));
+    const raw = ((ctx.dplan && ctx.dplan.steps) || []).map(z => String(z.say)).join(' ').replace(/<[^>]*>/g, ' ').replace(/\s+/g, ' '), text = raw.replace(ROLE, ''), said = new Set((text.toLowerCase().match(new RegExp(`\\b(${WORDS})\\b`, 'g')) || []));
     said.at = n => text.toLowerCase().lastIndexOf(n);
     const R = [], take = r => { if (r) R.push(r); };
     // pictures of one kind count like counters of their color: 5 blue birds, 5 blue counters
-    const th = things().map(q => ({ c: q.c, n: name(q.c), k: q.n })).filter(q => q.n), P = isN ? [S.disc, S.cube, th].filter(s => s.length) : [];
+    const th = things().map(q => { const c = q.c || listOf(q.k).own; return { c, n: name(c), k: q.n }; }).filter(q => q.n), like = isN ? byColor(S.like) : []; if (th.length && isN) th.push(...byColor(alike(S.T, S.at || [])).filter(q => !th.some(g => g.n === q.n)));
+    const P = isN ? [S.disc, S.cube, th].filter(s => s.length) : [], mine = MINE.test(ctx.def.key);
+    // no counter, cube or known picture: things that look alike (5 dates, 7 wavy counters); then black dots
+    const guess = isN && !P.length && like.length && !things().length && !S.dot.length; if (guess) P.push(like); if (mine && S.dot.length) { if (/^(dice|dotcards)$/.test(ctx.def.key)) P.length = 0; if (!P.length) P.push(S.dot); }
     // "Color the others yellow": the steps say 3 are yellow, the slide has no yellow yet
     [...text.matchAll(new RegExp(`(\\d+) (?:are|is) (${WORDS})\\b`, 'g'))].forEach(m => P.forEach((s, i) => { if (!s.some(q => q.n === m[2])) P[i] = s.concat({ c: PAINT[m[2]], n: m[2], k: +m[1] }); }));
+    // the problem's own words: "Color 6 red, 2 yellow, 2 blue" (nothing has a color on the slide yet)
+    const asked = mine ? (el => { const L = []; [...el.matchAll(new RegExp(`\\b(\\d+) (${WORDS})\\b`, 'gi'))].forEach(m => { const n = m[2].toLowerCase(); if (!L.some(q => q.n === n)) L.push({ c: PAINT[n], n, k: +m[1] }); }); return L; })(probText(S)) : [];
+    if (asked.length) { if (!P.length) P.push(asked); else P.forEach((s, i) => { const x = asked.filter(q => !s.some(g => g.n === q.n)); if (x.length) P[i] = s.concat(x); }); }
     // everything to count on the slide has one color: then so have the tool's things, however many it shows (box A of two boxes)
-    const all = P.flat(), one = all.length && all.every(q => q.n === all[0].n) ? all[0] : null;
+    const all = P.flat(), one = all.length && all.every(q => q.n === all[0].n) ? all[0] : null, pw = /^(partwhole|partmat|factfamily)$/.test(ctx.def.key), rows = ctx.def.key === 'array' && !/\b(split|add the parts)\b/i.test(raw);      // rows are seen without a ring; 5 columns and 1 more are not
+    // the slide's things one by one, in the order they are drawn: 4 red and 2 yellow stay 4 and 2 on a ten frame that counts 5 and 1
+    const row = mine && ctx.def.key !== 'countmat' && !one && P.length && !/\b(each|every|equal) groups?\b/i.test(raw) ? [S.T.filter(t => t.k === 'disc'), S.T.filter(t => t.k === 'cube'), S.like, (S.each || []).filter(t => t.c).sort((a, b) => a.e.compareDocumentPosition(b.e) & 4 ? -1 : 1)].map(L => { const mx = Math.max(0, ...L.map(t => t.z || 0)); return L.filter(t => (t.z || 0) >= mx * .6).map(t => t.c); }).filter(L => L.length > 1 && L.length < 21) : [];
+    // "Make 5 counters green. The blue ones are the other part.": these two need 2 colors, and here blue is not the answer's
+    const ANS = '#1857b8', split = /\b(counters?|it) green\./.test(raw);
+    const TC = new Set(), match = t => { if (!split) t = t.filter(g => g.c !== ANS); if (!t.length || t.length > 4) return; t.forEach(g => TC.add(g.c)); const n = t.reduce((a, g) => a + g.k, 0), own = split || t.some(g => said.has(g.n));
+      P.forEach(s => { let r = pair(t, s, said); if (guess && r && r.left.length) r = null; take(r);      // (4 arrows and 5 + 4 counters: the arrows are not the counters)
+        if (!mine) { if (t.length === 2 && s.length === 1 && n === s[0].k) take({ P: t.map(g => [g, s[0]]), score: 4, left: [] }); return; }
+        // things of one color on the slide, in parts in the tool (6 and 4 of the 10 strawberries; 4 balls and 1 more): the parts have that color too
+        if (one && t.length > 1 && !own && (r || s.some(q => (guess ? q.k === n || q.k === n * 2 : q.k >= n) || (rows && !guess && q.k > 1) || (pw && (q.k === n || t.some(g => g.k === q.k)))))) take({ P: t.map(g => [g, one]), score: 12, left: [], same: true, ring: rows ? [] : t.slice(1).map(g => g.c) });
+        // one color on the slide has as many as the tool shows in all (3 rows of 5 beside 15 red and 15 blue)
+        const g1 = !one && !own && t.length > 1 && !(r && !r.left.length) && s.find(q => q.k === n && n > 3); if (g1) take({ P: t.map(g => [g, g1]), score: 7, left: [], same: true, ring: rows ? [] : t.slice(1).map(g => g.c) });
+        // two plates with 2 red and 3 yellow each: the tool shows one of them
+        [2, 3, 4].forEach(m => { if (!r && t.length > 1 && t.length === s.length) { const z = pair(t.map(g => Object.assign({}, g, { k: g.k * m })), s, said); if (z && !z.left.length) take(Object.assign(z, { P: z.P.map(([g, q]) => [t.find(x => x.c === g.c), q]), score: 5 })); } }); });
+      if (one && t.length === 1 && !(guess && one.k !== t[0].k) && !(S.dot.length && S.dot[0].k === t[0].k && one.k !== t[0].k && one.n !== 'black')) take({ P: [[t[0], one]], score: 1, left: [] });
+      const o = n > 1 && (split ? t.length === 1 : !own) && row.find(L => L.length === n); if (o) take({ P: [], O: o, of: t.map(g => g.c), score: t.length * 2, left: [] });
+    };
+    if (isN && pw) match(partsOf(ctx));
     each(() => {
       const v = picOf(ctx), T = v && flat(v); if (!T) return;
       const d = sets(T, 'disc'), q = sets(T, 'cube'), b = bars(T);
-      P.forEach(s => [d, q].forEach(t => { if (!t.length || t.length > 4) return; take(pair(t, s, said));
-        // the slide's one color, split into two parts by the tool (5 and 4 of the 9 red dots): both parts are red
-        if (t.length === 2 && s.length === 1 && t[0].k + t[1].k === s[0].k) take({ P: t.map(g => [g, s[0]]), score: 4, left: [] }); }));
-      if (one) [d, q].forEach(t => { if (t.length === 1) take({ P: [[t[0], one]], score: 1, left: [] }); });
+      if (isN) [d, q].forEach(t => { if (!pw || (t.length === 1 && !PARTC.includes(t[0].c))) match(t); });
       if (isL && S.bar.length > 1 && S.bar.length < 7) { if (q.length > 1) take(rank(q, S.bar)); if (b.length > 1 && !q.length) take(rank(b, S.bar)); }
     });
     if (!R.length) return; R.sort((a, b) => b.score - a.score);
-    const M = {}, W = {}, seen = new Set(), on = [], put = (g, c, n) => { if (seen.has(g.c)) return; seen.add(g.c); on.push(n); if (g.c === c) return; M[g.c] = c; if (g.n !== n) W[g.n] = n; (SOFT[g.c] || []).forEach((h, i) => { M[h] = tint(c, i === 1 ? .68 : .8); }); };
+    const M = {}, W = {}, seen = new Set(), on = [], put = (g, c, n) => { if (seen.has(g.c)) return; seen.add(g.c); on.push(n); if (g.c === c) return; M[g.c] = c; if (g.n !== n) W[g.n] = n; (SOFT[g.c] || []).forEach((h, i) => { M[h] = tint(c, i === 1 ? .68 : i > 2 ? .84 : .8); }); const HT = { '#e07a1f': '#8a4308', '#1e8a4c': '#0f5a2f' }[g.c]; if (HT) M[HT] = darker(c); if (ctx.def.key === 'partmat') (MAT[g.c] || []).forEach(([h, k]) => { M[h] = k ? tint(c, k) : c; }); };
+    // a row of the slide's own colors, counter by counter: the words' number boxes are gray then, not orange and green
+    const rowOf = R[0].O || (R.find(q => q.O) || {}).O, inRow = () => { const of = [...new Set(R.filter(q => q.O === rowOf).flatMap(q => q.of))].filter(c => !seen.has(c)); if (!rowOf || !of.length || (!R[0].O && of.some(c => R.some(q => !q.O && q.P.some(p => p[0].c === c))))) return null;
+      const z = { O: rowOf, of, box: {}, M: {} }; of.slice().forEach(h => { z.box[h] = '#7d8a99'; (SOFT[h] || []).forEach(x => { z.M[x] = '#eef1f5'; }); }); if (pw) Object.assign(z.M, { '#d9822b': '#7d8a99', '#4e9a3e': '#7d8a99' }); if (ctx.def.key === 'partmat') of.push('#f2a154', '#8cc47c', '#f9cfa0'); return z; };
+    if (R[0].O) { ctx.sl = Object.assign({ W: {} }, inRow()); paintVars(ctx); watch(ctx); return; }
     // the best match first; a later step may show one more color
-    R.forEach(r => r.P.forEach(([g, s], i) => { if (seen.has(g.c)) return; put(g, s.c, s.n); if (r.say) W[g.n] = r.say[i]; }));
+    R.forEach(r => !r.O && r.P.forEach(([g, s], i) => { if (seen.has(g.c)) return; put(g, s.c, s.n); if (r.say) W[g.n] = r.say[i]; }));
     // a color of the tool that is not on the slide must not look like one that is
     R[0].left.forEach(g => { if (!seen.has(g.c) && on.includes(g.n)) { const n = ['green', 'yellow', 'orange', 'purple'].find(x => !on.includes(x)); put(g, PAINT[n], n); } });
+    // "How many blue make 10?": one color of the problem is not on the slide, one part of the tool has none yet
+    if (mine) { const q = [...new Set((probText(S).toLowerCase().match(new RegExp(`\\b(${WORDS})\\b`, 'g')) || []))].filter(n => !on.includes(n)), u = PARTC.filter(c => TC.has(c) && !seen.has(c)); if (q.length === 1 && u.length === 1 && on.length && !R[0].same) put({ c: u[0], n: name(u[0]) }, PAINT[q[0]], q[0]); }
     // a color the steps name and the tool draws is the set-up's own ("the yellow ball"): no change
     if (!/^(tenframe|counters|countmat|dotcards|dice|partwhole|partmat|compare)$/.test(ctx.def.key) && Object.keys(W).some(n => said.has(n))) { paintVars(ctx); return; }
-    if (Object.keys(M).length) ctx.sl = { M, W }; paintVars(ctx);
+    // the second part in the first part's color: a ring marks it, and "Count the green" says "Count the new ones"
+    const ring = {}, more = {}; const first = R.filter(q => q.ring).map(q => q.P[0][0].c); R.forEach(q => (q.ring || []).forEach(c => { if (first.includes(c)) return; if (!pw) ring[c] = 1; more[name(c)] = 1; }));
+    if (Object.keys(M).length) ctx.sl = { M, W, ring, more, same: R.some(q => q.same) }; let C = null; if (M[ANS]) { C = M[ANS]; delete M[ANS]; ctx.sl.C = C; }
+    const z = inRow(); if (z) ctx.sl = { M: Object.assign(z.M, M), W, ring, more, O: z.O, of: z.of, C, box: Object.assign(z.box, M) };
+    paintVars(ctx); if (ctx.sl) watch(ctx);
+  }
     // a moving step draws its own pictures between two draws of the tool: they get the colors before they are seen
-    if (ctx.sl && !ctx._slo && window.MutationObserver) { ctx._slo = new MutationObserver(() => { if (ctx.sl) paint(ctx); ctx._slo.takeRecords(); }); ctx._slo.observe(ctx.v.box, { childList: true, subtree: true }); }
+  function watch(ctx) {
+    if (!ctx._slo && window.MutationObserver) { ctx._slo = new MutationObserver(() => { if (ctx.sl) paint(ctx); ctx._slo.takeRecords(); }); ctx._slo.observe(ctx.v.box, { childList: true, subtree: true }); }
   }
   // the number boxes in the words (orange and green parts) take the new colors by css (tk.css, .wy-slo and .wy-slg)
   function paintVars(ctx) {
-    const M = (ctx.sl || {}).M || {}, r = ctx.root; [['o', '#e07a1f'], ['g', '#1e8a4c']].forEach(([k, h]) => { r.classList.toggle('wy-sl' + k, !!M[h]); if (M[h]) { r.style.setProperty('--sl-' + k, tint(M[h], .68)); r.style.setProperty('--sl-' + k + 'b', M[h]); r.style.setProperty('--sl-' + k + 't', light(M[h]) > .55 ? '#8a6300' : M[h]); } });
+    const M = (ctx.sl || {}).box || (ctx.sl || {}).M || {}, r = ctx.root; [['o', '#e07a1f'], ['g', '#1e8a4c'], ['p', '#7b4fd1']].forEach(([k, h]) => { r.classList.toggle('wy-sl' + k, !!M[h]); if (M[h]) { r.style.setProperty('--sl-' + k, tint(M[h], .68)); r.style.setProperty('--sl-' + k + 'b', M[h]); r.style.setProperty('--sl-' + k + 't', light(M[h]) > .55 ? '#8a6300' : M[h]); } });
   }
+  const rest = A => A[A.length - 1].slice(A[A.length - 2] + A[0].length);
   // the tool's words: "the red tower" -> "the pink tower"
-  const words = (ctx, h) => { const W = ctx.sl && ctx.sl.W; return !W || typeof h !== 'string' ? h : h.replace(new RegExp(`(\\bCount the (?:<[^>]*>)*)(${WORDS})\\b(?=(?:<[^>]*>)*(?: ones)?(?:<[^>]*>)* ?:)|\\b(${WORDS})\\b(?=(?:<[^>]*>)* (?:<[^>]*>)*(?:tower|train|cube|block|counter)s?\\b)`, 'gi'), (m, a, b, c) => { const w0 = b || c, w = W[w0.toLowerCase()]; return !w ? m : (a || '') + (w0[0] < 'a' ? w[0].toUpperCase() + w.slice(1) : w); }); };
+  const COLW = new RegExp(`(\\bCount the (?:<[^>]*>)*)(${WORDS})\\b(?=(?:<[^>]*>)*(?: ones)?(?:<[^>]*>)* ?:)|\\b(${WORDS})\\b(?=(?:<[^>]*>)* (?:<[^>]*>)*(tower|train|cube|block|counter|part|row|dot)s?\\b)|(?<=\\b(?:counters?|it) )(${WORDS})(?=\\.)|(?<=\\bThe )(${WORDS})(?= ones? (?:is|are) the other part)`, 'gi'), ORDER = { orange: 'first', green: 'second', purple: 'third' };
+  function words(ctx, h) {
+    const sl = ctx.sl, W = sl && sl.W; if (!W || typeof h !== 'string') return h;
+    return h.replace(COLW, function (m, a, b, c, d, e, g) {
+      const w0 = b || c || e || g, k = w0.toLowerCase(), cap = w => w0[0] < 'a' ? w[0].toUpperCase() + w.slice(1) : w;
+      // both parts have one color (or every counter its own): "the second part", "the new ones"
+      if ((sl.same || sl.O) && /^(part|row)$/i.test(d || '') && ORDER[k]) return cap(ORDER[k]);
+      if ((sl.more || {})[k] || (sl.O && k === 'green')) return b ? a + (/^(?:<[^>]*>)* ones/.test(rest(arguments)) ? 'new' : 'new ones') : cap('other');
+      const w = W[k]; return !w ? m : (a || '') + cap(w);
+    });
+  }
+  // a label of the tool that names a color ("Red 4, Yellow 6")
+  const label = (ctx, w) => { const sl = ctx.sl, k = w.toLowerCase(); if (!sl) return w; if (sl.same || sl.O) return k === 'red' ? 'Part 1' : 'Part 2'; const n = (sl.W || {})[k]; return n ? n[0].toUpperCase() + n.slice(1) : w; };
+  // a counter of the second part, when both parts have one color: a wide dark ring (a black dot is gray)
+  function mark(e, c) { if (c === BLACK) { e.style.fill = '#66717e'; return; } const r = e.getBBox().width / 2; if (r < 8) return; e.style.stroke = INK; e.style.strokeWidth = String(Math.round(r * .2 * 10) / 10); }
   // the tool's picture, after each draw
   function paint(ctx) {
     const M = ctx.sl && ctx.sl.M, v = M && picOf(ctx); if (!v) return; const lit = [];
     // read all the colors first, then write them (they may come from an attribute, a style or a css class)
-    const E = [...v.querySelectorAll('rect,circle,ellipse,polygon,polyline,path,line,text,tspan')].filter(e => !e._sl && !e.closest('defs, clipPath, .pw-c.ans, .pw-lab, .pw-arrow, .pw-arrowh')).map(e => { const q = getComputedStyle(e); return [e, hex(q.fill), hex(q.stroke)]; });
-    E.forEach(([e, f, k]) => { e._sl = 1; const c = M[f]; if (c) { const w = /^(text|tspan)$/.test(e.tagName); e.style.fill = w && light(c) > .55 ? dark(c) : c; if (light(c) > .55 && !w) lit.push(e); if (k && !M[k] && name(k) && name(k) !== 'blue' && k !== f && light(k) < light(f)) e.style.stroke = dark(c); } if (M[k]) e.style.stroke = M[k]; });
+    const E = [...v.querySelectorAll('rect,circle,ellipse,polygon,polyline,path,line,text,tspan')].filter(e => (!e._sl || ctx.sl.O) && !e.closest('defs, clipPath, .pw-lab, .pw-arrow, .pw-arrowh')).map(e => { const q = getComputedStyle(e); return [e, e._f0 || (e._f0 = hex(q.fill)), hex(q.stroke)]; });
+    // counter by counter, in the slide's order (a part-whole model: the whole from the first one, each part from its own)
+    const O = ctx.sl.O, of = ctx.sl.of; if (O) { const at = {}, base = { w: 0 }; if (ctx.def.key === 'partwhole') { let n = 0; partsOf(ctx).forEach((g, i) => { base['p' + i] = n; n += g.k; }); }
+      E.forEach(([e, f, k]) => { if (!/^(circle|rect)$/.test(e.tagName) || !of.includes(f)) return; e._sl = 1; const p = (e.closest('[data-c]') || { dataset: {} }).dataset.c || 'w', i = (base[p] || 0) + (at[p] = (at[p] || 0) + 1) - 1, c = O[i] || (of.includes(f) && '#7d8a99'); if (!c) return; if (e.style.fill !== c) e.style.fill = c; if (k) e.style.stroke = dark(c); if (light(c) > .55) lit.push(e); }); }
+    const ring = ctx.sl.ring || {}, rings = [];
+    E.forEach(([e, f, k]) => { if (e._sl) return; e._sl = 1; const an = e.matches('.pw-c.ans'); if (an) k = ''; const c = M[f] || (ctx.sl.C && f === '#1857b8' && e.tagName === 'circle' ? ctx.sl.C : ''); if (c) { const w = /^(text|tspan)$/.test(e.tagName); e.style.fill = w && light(c) > .55 ? dark(c) : c; if (light(c) > .55 && !w) lit.push(e); if (k && !M[k] && name(k) && name(k) !== 'blue' && k !== f && light(k) < light(f)) e.style.stroke = dark(c); } if (M[k]) e.style.stroke = M[k]; if (ring[f] && !Object.keys(ctx.s.ring || {}).length && /^(circle|rect)$/.test(e.tagName)) rings.push([e, c || f]); });
+    // a counter with its number on it needs no ring
+    if (rings.length) { const N = [...v.querySelectorAll('text')].map(t => { const b = t.getBoundingClientRect(); return [b.left + b.width / 2, b.top + b.height / 2]; }); rings.forEach(([e, c]) => { const b = e.getBoundingClientRect(); if (c === BLACK || !N.some(([x, y]) => x > b.left && x < b.right && y > b.top && y < b.bottom)) mark(e, c); }); }
     v.querySelectorAll('text').forEach(t => { if (t._slw || t.querySelector('tspan')) return; t._slw = 1; const a = t.textContent, b = words(ctx, a); if (a !== b) t.textContent = b; });      // once for each text: a second time would turn red and blue back
     // a white number on a color that is now light is hard to read
     if (lit.length) { const B = E.filter(q => q[1] && !/^(text|tspan)$/.test(q[0].tagName)).map(q => [q[0], q[0].getBoundingClientRect()]); v.querySelectorAll('text').forEach(t => { if (hex(getComputedStyle(t).fill) !== '#ffffff') return; const b = t.getBoundingClientRect(), x = b.left + b.width / 2, y = b.top + b.height / 2; const on = B.filter(([, q]) => x > q.left && x < q.right && y > q.top && y < q.bottom).pop(); if (on && lit.includes(on[0])) { t.style.fill = INK; t.style.stroke = 'none'; } }); }
   }
-  window.AwsajSlide = { art, has, things, oneKind, main, icons, colorOf, name, read, learn, paint, words, PAINT, flat, barsOf: bars };
+  window.AwsajSlide = { art, has, things, oneKind, kindFor, eachOf, setCol, main, icons, colorOf, name, read, learn, paint, words, label, PAINT, flat, barsOf: bars };
 })();
