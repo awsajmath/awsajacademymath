@@ -152,6 +152,8 @@ function judge(p, tool) {
   if (/^[<>=]+$/.test(signs)) {
     const eq = parts.map(x => (x.eq + ' ' + x.steps[x.steps.length - 1]).match(/[<>=]/g) || []);
     if (parts.length >= signs.length ? [...signs].every((c, i) => eq[i].includes(c)) : signs.length === 1 && eq[0].includes(signs)) return { is: 'fits', why: '' };
+    // one Show me for all the pairs: its line on top holds every sign, in order ("1 week < 8 days , 12 months = 1 year")
+    if (signs.length > 1 && parts.length === 1 && (parts[0].eq.match(/[<>=]/g) || []).join('') === signs) return { is: 'fits', why: '' };
     // the same pair may be said the other way round (the tool puts the greater number first)
     if (signs.length === 1 && given.length >= 2 && /[<>]/.test(signs) && eq[0].some(c => /[<>]/.test(c))) return { is: 'fits', why: '' };
     if (signs.length === 1 && signs !== '=' && given.length >= 2 && given.slice(0, 2).every(x => has(N, x)) && /greater|less|more|fewer/i.test(ends)) return { is: 'fits', why: '' };
