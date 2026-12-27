@@ -17,6 +17,8 @@ const PORT = argv.shift();
 if (!/^\d+$/.test(PORT || '')) { console.error('usage: print_builder_test.js PORT [--shots DIR] [slug ...]'); process.exit(2); }
 const BASE = `http://localhost:${PORT}/lessons/`;
 const LESSONS = argv.length ? argv : ['pk-1-less', 'g2-add-10s-across-a-100', 'g5-miles-and-kilometres'];
+// the Support tab's own words for two of them (Tim, 14 Dec: the supports have a tab of their own)
+const GUIDE = { 'Additional supports': 'Support', 'Concrete/visual access': 'Concrete/visual' };
 const NAMES = ['Additional supports', 'ELL access', 'Tier 2-3 access', 'Concrete/visual access', 'No writing access'];
 // teacher wording switch -> what it controls in the document
 const TW_SEC = { warm: ['Warm-up', 'Check'], ido: ['Learn', 'I Do'], wedo: ['We Do'], youdo: ['You Do'], exit: ['Exit'], xp: ['XP'] };
@@ -77,7 +79,7 @@ async function lessonLight(b, slug) {
   }
   // No writing access shows in the guide only where the lesson has a no-pencil way (PK to G2 today; none in G5)
   const hasNP = /nopencil|No writing access/i.test(fs.readFileSync(path.join(ROOT, 'lessons', slug, 'index.html'), 'utf8'));
-  NAMES.filter(n => hasNP || n !== 'No writing access').forEach(n => ok((text + guideTxt).includes(n), `${slug}: "${n}" in the guide`));
+  NAMES.filter(n => hasNP || n !== 'No writing access').forEach(n => { const w = GUIDE[n] || n; ok((text + guideTxt).toLowerCase().includes(w.toLowerCase()), `${slug}: "${w}" in the guide`); });
   ok(!/Visual \/ concrete support|No-pencil way|ELL \/ Tier 2\b/.test(guideTxt), `${slug}: no old support labels in the guide`);
 
   await openPanel(p);

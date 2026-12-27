@@ -1565,13 +1565,11 @@
    "mode": "swap",
    "slide": 24,
    "p": "The brush is 3 inches longer than the key. Complete the table. Find 2 ways.",
-   "lines": [
-    "brush {5} in   key {2} in",
-    "brush {7} in   key {4} in"
-   ],
-   "test": "v[0]==v[1]+3 and v[1]>0",
    "find": "[(k+3,k) for k in range(1,10)]",
-   "also": "Check: brush − key = 3 inches.",
+   "draw": {
+    "pic": "A table with 3 columns, Object, Way 1 (in) and Way 2 (in), and 2 rows: brush, key. The number cells are empty. Finished picture: brush 5 and 7, key 2 and 4."
+   },
+   "also": "Key 2 and brush 5, or key 4 and brush 7. Check: brush − key = 3 inches.",
    "say": "Pick the key first. Then add 3.",
    "ask": "Which object is longer?",
    "mistake": "Makes the key 3 inches longer than the brush.",
@@ -1581,7 +1579,8 @@
     "2 + 3 = 5.",
     "So the brush is 5 inches."
    ],
-   "why": "Longer means the number is greater."
+   "why": "Longer means the number is greater.",
+   "echo": "The key is [2] inches. / The brush is [5] inches."
   }
  },
  "g2-related-calculations": {

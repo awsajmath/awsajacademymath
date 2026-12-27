@@ -183,15 +183,6 @@
   },
   {
    "n": 21,
-   "say": "The car moves backward.",
-   "ask": "Where does the car stop?",
-   "look_for": {
-    "right": "a dot in the 5th square",
-    "mistake": "Draws the dot to the left: goes the way the car faces."
-   }
-  },
-  {
-   "n": 22,
    "say": "Now try this one on your own.",
    "ask": "Where is the bus after 2 squares?",
    "look_for": {
@@ -200,7 +191,7 @@
    }
   },
   {
-   "n": 23,
+   "n": 22,
    "say": "The bus moves 3 squares backward.",
    "ask": "Where does the bus stop?",
    "look_for": {
@@ -209,25 +200,7 @@
    }
   },
   {
-   "n": 24,
-   "say": "Go past the dot. Then come back to it.",
-   "ask": "How many squares back to the dot?",
-   "look_for": {
-    "right": "Forward 3, backward 1 · Forward 4, backward 2. Forward 5, backward 3 also works.",
-    "mistake": "Stops on the dot and does not go backward."
-   }
-  },
-  {
-   "n": 25,
-   "say": "Let's find the front of the car and the bus.",
-   "ask": "Do they go the same way?",
-   "look_for": {
-    "right": "No. They face different ways.",
-    "mistake": "Circles Yes: thinks forward is always the same way."
-   }
-  },
-  {
-   "n": 26,
+   "n": 23,
    "say": "Let's find the square number.",
    "ask": "Which square does it stop on?",
    "look_for": {
@@ -236,12 +209,39 @@
    }
   },
   {
-   "n": 27,
+   "n": 24,
    "say": "Let's check Hamad's idea.",
    "ask": "Is Hamad right?",
    "look_for": {
     "right": "False. The bus faces left, so backward is to the right.",
     "mistake": "Thinks backward is always to the left."
+   }
+  },
+  {
+   "n": 25,
+   "say": "The car moves backward.",
+   "ask": "Where does the car stop?",
+   "look_for": {
+    "right": "a dot in the 5th square",
+    "mistake": "Draws the dot to the left: goes the way the car faces."
+   }
+  },
+  {
+   "n": 26,
+   "say": "Go past the dot. Then come back to it.",
+   "ask": "How many squares back to the dot?",
+   "look_for": {
+    "right": "Forward 3, backward 1 · Forward 4, backward 2. Forward 5, backward 3 also works.",
+    "mistake": "Stops on the dot and does not go backward."
+   }
+  },
+  {
+   "n": 27,
+   "say": "Let's find the front of the car and the bus.",
+   "ask": "Do they go the same way?",
+   "look_for": {
+    "right": "No. They face different ways.",
+    "mistake": "Circles Yes: thinks forward is always the same way."
    }
   }
  ]

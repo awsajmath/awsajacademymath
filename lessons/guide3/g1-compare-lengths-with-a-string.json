@@ -192,15 +192,6 @@
   },
   {
    "n": 22,
-   "say": "Look where Hamad starts the string.",
-   "ask": "Where must the string start?",
-   "look_for": {
-    "right": "end; longer",
-    "mistake": "Circles middle: copies what Hamad did."
-   }
-  },
-  {
-   "n": 23,
    "say": "Show me what you know on your own.",
    "ask": "Which one is shorter than the string?",
    "look_for": {
@@ -209,7 +200,7 @@
    }
   },
   {
-   "n": 24,
+   "n": 23,
    "say": "The string was on path A, and now it is straight.",
    "ask": "Is the straight string shorter than path B?",
    "look_for": {
@@ -218,12 +209,21 @@
    }
   },
   {
-   "n": 25,
+   "n": 24,
    "say": "This time, start with the longest.",
    "ask": "Which one is longer than the string?",
    "look_for": {
     "right": "C, B, A",
     "mistake": "Writes A, B, C: starts with the shortest."
+   }
+  },
+  {
+   "n": 25,
+   "say": "Look where Hamad starts the string.",
+   "ask": "Where must the string start?",
+   "look_for": {
+    "right": "end; longer",
+    "mistake": "Circles middle: copies what Hamad did."
    }
   },
   {

@@ -29,9 +29,11 @@ async function open(b, url, layout) {
   await wait(1500);
   return p;
 }
-const mid = (p, sel) => p.evaluate(s => { const e = document.querySelector(s); if (!e) return null; const r = e.getBoundingClientRect(); return r.width ? [r.left + r.width / 2, r.top + r.height / 2] : null; }, sel);
+const mid = (p, sel) => p.evaluate(s => { const e = [...document.querySelectorAll(s)].find(x => x.getBoundingClientRect().width); if (!e) return null; const r = e.getBoundingClientRect(); return r.width ? [r.left + r.width / 2, r.top + r.height / 2] : null; }, sel);
 const tap = async (p, pt) => { await p.mouse.click(pt[0], pt[1]); await wait(300); };
 // press a bar button where the bar has it, else the same pen's own button on the A+ rail (layout C)
+// Clear: at the foot of the screen in the lesson screen teachers see
+const clear = p => p.evaluate(() => [...document.querySelectorAll('[data-sb=clear]')].find(e => e.getBoundingClientRect().width).click());
 const sbPress = id => { const b = document.querySelector(`#sbar [data-sb="${id}"]`); if (b && b.offsetWidth) return b.click();
   const k = { pen: 'pen', eraser: 'eraser', mgcolor: 'color', mganswer: 'answer', hl: 'hl' }[id]; const e = document.querySelector(`#apTeach [data-ink="${k}"]`) || document.querySelector(`#bar [data-tool="${k}"]`); if (e) e.click(); };
 const tool = p => p.evaluate(() => window.AwsajPlayer.tool());
@@ -77,7 +79,9 @@ const point = async p => { for (let k = 0; k < 3 && (await tool(p)) !== 'point';
   /* ---------------- 2. a slide: pen, highlighter, Magic color, Magic answer; Clear; one Undo (A+, then classic) */
   for (const lay of ['aplus', 'classic']) {
     const T = `Clear on a slide (${lay})`;
-    const p = await open(b, LES + '#slide=11', lay);
+    const p = await open(b, 'lessons/g2-add-10s-across-a-100/index.html', lay);
+    // a problem slide with an answer box that shows (problems move when a lesson is changed)
+    await p.evaluate(async () => { for (let i = 0; i < AwsajPlayer.slides.length; i++) { const x = AwsajPlayer.slides[i]; if (x.dataset.sec === 'Learn' || !x.querySelector('.sbox')) continue; AwsajPlayer.nav.go(i, -1); await new Promise(r => setTimeout(r, 600)); if ([...x.querySelectorAll('.sbox')].some(e => e.getBoundingClientRect().width)) return; } }); await wait(700);
     const S = '#stage section.on';
     const box = await mid(p, S + ' .sbox');
     ok(!!box, `${T}: an answer box on the slide`);
@@ -104,7 +108,7 @@ const point = async p => { for (let k = 0; k < 3 && (await tool(p)) !== 'point';
     ok(m0.fill >= 1, `${T}: a Magic color fill (${JSON.stringify(m0)})`);
     ok(m0.ans >= 1, `${T}: a Magic answer shown (${JSON.stringify(m0)})`);
     // Clear on the bar
-    await p.click('#sbar [data-sb=clear]'); await wait(500);
+    await clear(p); await wait(500);
     const ink1 = await inkPx(p), m1 = await magic(p);
     ok(ink1 === 0, `${T}: Clear: no ink left (${ink1} px)`);
     ok(m1.fill === 0 && m1.ans === 0, `${T}: Clear: no Magic marks left (${JSON.stringify(m1)})`);
@@ -121,7 +125,7 @@ const point = async p => { for (let k = 0; k < 3 && (await tool(p)) !== 'point';
   {
     const T = 'Clear on a PDF page';
     const p = await open(b, SHEET);
-    await p.click('#sbar #sbView [data-v=pdf]'); await wait(3500);
+    await p.evaluate(() => [...document.querySelectorAll('[data-v=pdf], #aphdr button.pdf')].find(e => e.getBoundingClientRect().width).click()); await wait(3500);
     ok(await p.evaluate(() => window.AwsajPlayer.nav.mode() === 'sheet'), `${T}: the PDF view is open`);
     // the first answer box on a sheet page, on screen
     const pt = await p.evaluate(() => {
@@ -146,7 +150,7 @@ const point = async p => { for (let k = 0; k < 3 && (await tool(p)) !== 'point';
       await p.evaluate(sbPress, 'mgcolor'); await wait(300);
       const m0 = await magic(p);
       ok(m0.fill >= 1, `${T}: a Magic color fill on the page (${JSON.stringify(m0)})`);
-      await p.click('#sbar [data-sb=clear]'); await wait(500);
+      await clear(p); await wait(500);
       const ink1 = await inkPx(p), m1 = await magic(p);
       ok(ink1 === 0 && m1.fill === 0 && m1.ans === 0 && !p.dialogs, `${T}: Clear: nothing left, no pop-up (${ink1} px, ${JSON.stringify(m1)})`);
     }

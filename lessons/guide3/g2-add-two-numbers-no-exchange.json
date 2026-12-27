@@ -183,15 +183,6 @@
   },
   {
    "n": 21,
-   "say": "Add each column to find the missing digits.",
-   "ask": "What are the missing digits?",
-   "look_for": {
-    "right": "Ones: 2 + 4 = 6 · Tens: 6 + 3 = 9 · Hundreds: 5 + 2 = 7 · 562 + 234 = 796",
-    "mistake": "Writing 8 in the ones: adding 2 + 6."
-   }
-  },
-  {
-   "n": 22,
    "say": "Look at each column to see if any sum is 10 or more.",
    "ask": "What is 524 + 373?",
    "look_for": {
@@ -200,7 +191,7 @@
    }
   },
   {
-   "n": 23,
+   "n": 22,
    "say": "Add 2 bricks side by side to find the brick above.",
    "ask": "What is the top brick?",
    "look_for": {
@@ -209,7 +200,25 @@
    }
   },
   {
+   "n": 23,
+   "say": "Add the ones, then the tens, then the hundreds.",
+   "ask": "What is the total?",
+   "look_for": {
+    "right": "789",
+    "mistake": "Writing 0 in the ones for 0 + 9."
+   }
+  },
+  {
    "n": 24,
+   "say": "Add each column to find the missing digits.",
+   "ask": "What are the missing digits?",
+   "look_for": {
+    "right": "Ones: 2 + 4 = 6 · Tens: 6 + 3 = 9 · Hundreds: 5 + 2 = 7 · 562 + 234 = 796",
+    "mistake": "Writing 8 in the ones: adding 2 + 6."
+   }
+  },
+  {
+   "n": 25,
    "say": "Add 2 bricks side by side to find the brick above.",
    "ask": "What is the top brick?",
    "look_for": {
@@ -218,21 +227,12 @@
    }
   },
   {
-   "n": 25,
+   "n": 26,
    "say": "Break apart each digit of 568.",
    "ask": "Which 2 digits make 8 ones?",
    "look_for": {
     "right": "325 + 243 = 568 · 416 + 152 = 568. Hundreds make 5, tens make 6, ones make 8.",
     "mistake": "Makes the ones add to 18. That is an exchange."
-   }
-  },
-  {
-   "n": 26,
-   "say": "Add the ones, then the tens, then the hundreds.",
-   "ask": "What is the total?",
-   "look_for": {
-    "right": "789",
-    "mistake": "Writing 0 in the ones for 0 + 9."
    }
   }
  ]

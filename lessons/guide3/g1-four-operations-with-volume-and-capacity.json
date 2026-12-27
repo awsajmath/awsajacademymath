@@ -174,20 +174,20 @@
   },
   {
    "n": 20,
-   "say": "Do one step at a time.",
-   "ask": "What is 60 + 18?",
-   "look_for": {
-    "right": "78 mL; 78 − 40 = 38 mL",
-    "mistake": "Stops at 78 mL and forgets he drinks 40 mL."
-   }
-  },
-  {
-   "n": 21,
    "say": "Compare: find the gap, subtract.",
    "ask": "What is 70 − 20?",
    "look_for": {
     "right": "50 mL",
     "mistake": "Writes 90 mL, adding."
+   }
+  },
+  {
+   "n": 21,
+   "say": "Do one step at a time.",
+   "ask": "What is 60 + 18?",
+   "look_for": {
+    "right": "78 mL; 78 − 40 = 38 mL",
+    "mistake": "Stops at 78 mL and forgets he drinks 40 mL."
    }
   },
   {
@@ -219,20 +219,20 @@
   },
   {
    "n": 25,
-   "say": "Do one step at a time.",
-   "ask": "What is 12 − 7?",
-   "look_for": {
-    "right": "False. 12 − 7 = 5, 5 + 6 = 11 L.",
-    "mistake": "Agrees with Hamad: adds 7 + 6 and forgets the 12 L."
-   }
-  },
-  {
-   "n": 26,
    "say": "Share equally means divide.",
    "ask": "What is 50 ÷ 2?",
    "look_for": {
     "right": "b) 25 mL (50 ÷ 2)",
     "mistake": "Circles 100 mL, doubling."
+   }
+  },
+  {
+   "n": 26,
+   "say": "Do one step at a time.",
+   "ask": "What is 12 − 7?",
+   "look_for": {
+    "right": "False. 12 − 7 = 5, 5 + 6 = 11 L.",
+    "mistake": "Agrees with Hamad: adds 7 + 6 and forgets the 12 L."
    }
   },
   {

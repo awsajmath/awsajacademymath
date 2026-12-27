@@ -219,20 +219,20 @@
   },
   {
    "n": 25,
-   "say": "Make QR 6 with notes. Then add coins.",
-   "ask": "What can you add to QR 6?",
-   "look_for": {
-    "right": "QR 6 and 25 dh. QR 6 and any coins less than 100 dh works.",
-    "mistake": "Adds QR 1 more. That makes QR 7."
-   }
-  },
-  {
-   "n": 26,
    "say": "Look at the riyals only.",
    "ask": "What is QR 10 + QR 1?",
    "look_for": {
     "right": "QR 5",
     "mistake": "Writes QR 6, forgetting the QR 1 note."
+   }
+  },
+  {
+   "n": 26,
+   "say": "Make QR 6 with notes. Then add coins.",
+   "ask": "What can you add to QR 6?",
+   "look_for": {
+    "right": "QR 6 and 25 dh. QR 6 and any coins less than 100 dh works.",
+    "mistake": "Adds QR 1 more. That makes QR 7."
    }
   }
  ]
