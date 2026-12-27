@@ -493,8 +493,8 @@
   "say": [
    "Add the kilograms.",
    "Then add the grams.",
-   "1 kg 100 g + 1 kg",
-   "700 g = 2 kg 800 g"
+   "1 kg 100 g + 1 kg 700 g",
+   "= 2 kg 800 g"
   ],
   "answer": "1 kg 100 g + 1 kg 700 g = 2 kg 800 g · 1 kg 100 g + 2 kg 200 g = 3 kg 300 g · 1 kg 700 g + 2 kg 200 g = 3 kg 900 g. The 3 kg 300 g bag is too heavy for every pair.",
   "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["1 kg 100 g + 1 kg 700 g = 2 kg ? g"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["1 kg 100 g + 1 kg 700 g = 2 kg ? g"]}], [{"k": "own"}, {"k": "eq", "rows": ["1 kg 100 g + 1 kg 700 g = 2 kg ? g"]}], {"k": "own"}, [{"k": "own"}, {"k": "eq", "rows": ["1 kg 100 g + 1 kg 700 g = 2 kg 800 g", "1 kg 100 g + 2 kg 200 g = 3 kg 300 g", "1 kg 700 g + 2 kg 200 g = 3 kg 900 g"]}]]}

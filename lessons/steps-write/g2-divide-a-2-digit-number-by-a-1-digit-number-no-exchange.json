@@ -166,9 +166,9 @@
   ],
   "why": "We can divide the tens, then the ones.",
   "say": [
-   "60 ÷ 2 is 30,",
-   "so 62 works.",
-   "62 ÷ 2 = 31"
+   "60 ÷ 2 is 30.",
+   "8 ÷ 2 is 4.",
+   "68 ÷ 2 = 34"
   ],
   "answer": "62 ÷ 2 = 31 · 68 ÷ 2 = 34 · 84 ÷ 2 = 42. Also 64 ÷ 2, 82 ÷ 2 and 86 ÷ 2.",
   "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["? ÷ 2 = ?"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["? ÷ 2 = ?"]}], [{"k": "own"}, {"k": "eq", "rows": ["? ÷ 2 = ?"]}], [{"k": "own"}, {"k": "eq", "rows": ["? ÷ 2 = ?"]}], [{"k": "own"}, {"k": "eq", "rows": ["62 ÷ 2 = 31", "68 ÷ 2 = 34", "84 ÷ 2 = 42"]}]]}

@@ -677,7 +677,7 @@
   "say": [
    "45 is halfway.",
    "Look left of it.",
-   "41 goes left of 45."
+   "43 goes left of 45."
   ],
   "answer": "41 goes left of 45 · 43 goes left of 45 · 44 goes left of 45. 0 and 2 also work.",
   "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["4? goes left of 45."]}]]], "write": [[{"k": "own", "marks": [["ring", 297.4, 88.7, 46.2, 35.5]]}, {"k": "eq", "rows": ["4? goes left of 45."]}], [{"k": "own", "marks": [["arrow", 308, 40.8, 47, 40.8, "o"]]}, {"k": "eq", "rows": ["4? goes left of 45."]}], [{"k": "own", "marks": [["dot", 205.6, 70, "b"], ["t", 205.6, 36, "43", "b", 28]]}, {"k": "eq", "rows": ["4? goes left of 45."]}], [{"k": "own", "marks": [["dot", 91.2, 70, "r"], ["t", 91.2, 36, "41", "r", 28], ["dot", 205.6, 70, "b"], ["t", 205.6, 36, "43", "b", 28], ["dot", 262.8, 70, "g"], ["t", 262.8, 36, "44", "g", 28]]}, {"k": "eq", "rows": ["41 goes left of 45.", "43 goes left of 45.", "44 goes left of 45."]}]]}

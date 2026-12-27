@@ -518,6 +518,7 @@
   "say": [
    "The number must be",
    "in the 3s",
+   "and the 4s.",
    "12"
   ],
   "answer": "12 · 48 · 84. 12, 24, 48 or 84.",

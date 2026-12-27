@@ -383,11 +383,12 @@
   "say": [
    "360° ÷ 36",
    "= 10° for each child.",
-   "football: 20 children, 200° swimming:",
-   "10 children, 100° running: 6 children, 60°"
+   "football: 20 children, 200°",
+   "swimming: 10 children, 100°",
+   "running: 6 children, 60°"
   ],
   "answer": "Football: 20 children, 200° swimming: 10 children, 100° running: 6 children, 60° · football: 24 children, 240° swimming: 8 children, 80° running: 4 children, 40°. Check: children add to 36. Degrees add to 360.",
-  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["football: 20 children, ?° swimming: ? children, ?° running: ? children, ?°"]}]], "write": [{"k": "eq", "rows": ["football: 20 children, ?° swimming: ? children, ?° running: ? children, ?°"]}, {"k": "eq", "rows": ["football: 20 children, ?° swimming: 10 children, ?° running: 6 children, ?°"]}, {"k": "eq", "rows": ["football: 20 children, ?° swimming: 10 children, ?° running: 6 children, ?°"]}, {"k": "eq", "rows": ["football: 20 children, 200° swimming: 10 children, 100° running: 6 children, 60°", "football: 24 children, 240° swimming: 8 children, 80° running: 4 children, 40°"]}]}
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["football: 20 children, ?°", "swimming: ? children, ?°", "running: ? children, ?°"]}]], "write": [{"k": "eq", "rows": ["football: 20 children, ?°", "swimming: ? children, ?°", "running: ? children, ?°"]}, {"k": "eq", "rows": ["football: 20 children, ?°", "swimming: 10 children, ?°", "running: 6 children, ?°"]}, {"k": "eq", "rows": ["football: 20 children, ?°", "swimming: 10 children, ?°", "running: 6 children, ?°"]}, {"k": "eq", "rows": ["football: 20 children, 200°", "swimming: 10 children, 100°", "running: 6 children, 60°", "football: 24 children, 240°", "swimming: 8 children, 80°", "running: 4 children, 40°"]}]}
  },
  "youdo-7": {
   "goal": "We find: why Omar's pie chart is wrong.",

@@ -478,8 +478,8 @@
   "say": [
    "List the pairs in order.",
    "Then multiply.",
-   "a = 3,",
-   "b = 7 a = 4,"
+   "a = 3, b = 7",
+   "a = 4, b = 6"
   ],
   "answer": "A = 3, b = 7 a = 4, b = 6 · a = 5, b = 5 a = 6, b = 4 · a = 7, b = 3. 5 pairs. 2 and 8 make only 16.",
   "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["a = 3, b = 7 a = ?, b = ?"]}]], "write": [{"k": "eq", "rows": ["a = 3, b = 7 a = ?, b = ?"]}, {"k": "eq", "rows": ["a = 3, b = 7 a = ?, b = ?"]}, {"k": "eq", "rows": ["a = 3, b = 7 a = 4, b = 6"]}, {"k": "eq", "rows": ["a = 3, b = 7 a = 4, b = 6", "a = 5, b = 5 a = 6, b = 4", "a = 7, b = 3"]}]}

@@ -694,6 +694,7 @@
   "say": [
    "Check both numbers.",
    "Can you divide by 2,",
+   "3, 5 or 7?",
    "13 and 31"
   ],
   "answer": "13 and 31 · 17 and 71. Also 37 and 73, and 79 and 97.",

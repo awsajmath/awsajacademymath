@@ -515,8 +515,8 @@
   "why": "Each new group of 3 adds 3.",
   "say": [
    "1 more group is 3 more.",
-   "13 × 3",
-   "= 36 + 3 = 39"
+   "15 × 3",
+   "= 36 + 9 = 45"
   ],
   "answer": "13 × 3 = 36 + 3 = 39 · 15 × 3 = 36 + 9 = 45 · 20 × 3 = 36 + 24 = 60. Check: add 3 for each new group.",
   "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["? × 3 = 36 + 3 = ?"]}]], "write": [{"k": "eq", "rows": ["? × 3 = 36 + 3 = ?"]}, {"k": "eq", "rows": ["? × 3 = 36 + 3 = ?"]}, {"k": "eq", "rows": ["? × 3 = 36 + 3 = ?"]}, {"k": "eq", "rows": ["13 × 3 = 36 + 3 = 39", "15 × 3 = 36 + 9 = 45", "20 × 3 = 36 + 24 = 60"]}]}

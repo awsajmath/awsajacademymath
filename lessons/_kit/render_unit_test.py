@@ -2344,6 +2344,7 @@ def write_page():
             f'<p class="muted">Alignment report: <a href="ALIGNMENT.md">ALIGNMENT.md</a>.</p></main></body></html>')
     page = page.replace('{P1}', str(tot.get('p1', 0)))
     open(os.path.join(OUT, 'unit-tests.html'), 'w', encoding='utf-8').write(page)
+    import add_sitefb; add_sitefb.add(os.path.join(OUT, 'unit-tests.html'))     # Help and Feedback buttons: a rebuilt page keeps them
     p = os.path.join(OUT, 'index.json')
     data = json.load(open(p, encoding='utf-8')) if os.path.isfile(p) else {}
     data['unit_tests'] = dict(

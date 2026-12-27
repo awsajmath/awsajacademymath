@@ -284,7 +284,8 @@
     "Check: 3 L 500 mL + 2 L 400 mL.",
     "So the tanks have 3 L 500 mL and 2 L 400 mL."
    ],
-   "why": "We add liters to liters and milliliters to milliliters."
+   "why": "We add liters to liters and milliliters to milliliters.",
+   "echo": "[3] L [500] mL + [2] L [400] mL / = 5 L 900 mL"
   },
   "e": {
    "mode": "swap",
@@ -307,7 +308,8 @@
     "So the cups have 200 mL, 300 mL and 500 mL."
    ],
    "why": "1 L is the same as 1,000 mL.",
-   "one_line": true
+   "one_line": true,
+   "echo": "[200] mL + [300] mL / + [500] mL = 1 L"
   }
  },
  "g2-add-and-subtract-mass": {
@@ -363,7 +365,8 @@
     "100 g + 700 g = 800 g.",
     "So the total is 2 kg 800 g. It is less than 4 kg."
    ],
-   "why": "We add kilograms to kilograms and grams to grams."
+   "why": "We add kilograms to kilograms and grams to grams.",
+   "echo": "[1] kg [100] g + [1] kg [700] g / = [2] kg [800] g"
   }
  },
  "g2-add-and-subtract-within-100-on-a-number-line-jumps-of-tens-and-ones": {
@@ -743,7 +746,8 @@
     "30 + 30 = 60.",
     "So 14 + 16 + 30 = 60."
    ],
-   "why": "Making a 10 in the ones helps us add."
+   "why": "Making a 10 in the ones helps us add.",
+   "echo": "[14] + [16] + [30] = 60"
   },
   "e": {
    "mode": "add",
@@ -1055,7 +1059,8 @@
     "Pick a number between 60 and 70: 64.",
     "So 6 cm < 64 mm < 7 cm."
    ],
-   "why": "We can compare when the units are the same."
+   "why": "We can compare when the units are the same.",
+   "echo": "6 cm < [64] mm / < 7 cm"
   },
   "e": {
    "mode": "swap",
@@ -1086,7 +1091,8 @@
     "9 is less than 12. 12 is less than 150.",
     "So 90 mm < 12 cm < 150 cm."
    ],
-   "why": "We need the same unit to compare."
+   "why": "We need the same unit to compare.",
+   "echo": "[90 mm] < [12 cm] / < [150 cm]"
   }
  },
  "g2-compare-mass": {
@@ -1167,7 +1173,8 @@
     "7 tens is more than 2 tens: 672.",
     "So the numbers are 672, 726 and 762."
    ],
-   "why": "If the hundreds are the same, the tens tell us."
+   "why": "If the hundreds are the same, the tens tell us.",
+   "echo": "The numbers are [672], / [726] and [762]."
   }
  },
  "g2-compare-units-inches-feet-yards-and-centimetres": {
@@ -1478,7 +1485,8 @@
     "So 10 + 6 + 8 = 24 hours."
    ],
    "why": "A whole day has 24 hours, day and night.",
-   "one_line": true
+   "one_line": true,
+   "echo": "sleep [10] + school [6] / + other [8] = 1 day"
   }
  },
  "g2-divide-a-2-digit-number-by-a-1-digit-number-flexible-partitioning": {
@@ -1549,7 +1557,7 @@
    "test": "v[0]==2*v[1] and v[1]>30 and v[0] in [10*a+b for a,b in it.permutations((2,4,6,8),2)]",
    "find": "[10*a+b for a,b in it.permutations((2,4,6,8),2) if (10*a+b)//2>30]",
    "also": "Also 64 ÷ 2, 82 ÷ 2 and 86 ÷ 2.",
-   "say": "60 ÷ 2 is 30, so 62 works.",
+   "say": "60 ÷ 2 is 30. 8 ÷ 2 is 4.",
    "ask": "How many tens do you need?",
    "mistake": "Uses 4 for the tens. 48 ÷ 2 is only 24.",
    "steps": [
@@ -1558,7 +1566,8 @@
     "60 ÷ 2 = 30 and 8 ÷ 2 = 4.",
     "So 68 ÷ 2 = 34."
    ],
-   "why": "We can divide the tens, then the ones."
+   "why": "We can divide the tens, then the ones.",
+   "echo": "[68] ÷ 2 = [34]"
   },
   "e": {
    "mode": "swap",
@@ -1961,7 +1970,8 @@
     "So she could pour out 200 mL, then 400 mL."
    ],
    "why": "All the parts together make 1 L.",
-   "one_line": true
+   "one_line": true,
+   "echo": "[200] mL + [400] mL / + 400 mL = 1 L"
   },
   "e": {
    "mode": "add",
@@ -2041,7 +2051,8 @@
     "Shade 4 of 8 parts.",
     "So 4 eighths = 1 half."
    ],
-   "why": "Half of the parts is always 1 half of the bar."
+   "why": "Half of the parts is always 1 half of the bar.",
+   "echo": "[4/8]"
   }
  },
  "g2-equivalent-fractions-on-a-number-line": {
@@ -2087,7 +2098,8 @@
     "2 fourths is in line with 1 half.",
     "So 4 equal parts work."
    ],
-   "why": "There must be the same number of parts on each side."
+   "why": "There must be the same number of parts on each side.",
+   "echo": "[4] equal parts"
   }
  },
  "g2-equivalent-lengths-centimetres-and-millimetres": {
@@ -2119,7 +2131,8 @@
     "5 cm = 50 mm. 50 + 8 = 58.",
     "So 5 cm 8 mm = 58 mm."
    ],
-   "why": "Each centimeter is 10 mm."
+   "why": "Each centimeter is 10 mm.",
+   "echo": "[5] cm [8] mm = [58] mm"
   },
   "e": {
    "mode": "swap",
@@ -2242,7 +2255,8 @@
     "The 2 bags make 700 g: 200 + 500.",
     "So 300 g + 200 g + 500 g = 1 kg."
    ],
-   "why": "1,000 grams make 1 kilogram."
+   "why": "1,000 grams make 1 kilogram.",
+   "echo": "300 g + [200] g / + [500] g = 1 kg"
   }
  },
  "g2-estimate-answers": {
@@ -2265,7 +2279,8 @@
     "300 + 200 = 500.",
     "So the numbers could be 312 and 195."
    ],
-   "why": "We use the closest hundreds to estimate."
+   "why": "We use the closest hundreds to estimate.",
+   "echo": "[312] + [195] / Estimate: 300 + 200 = 500"
   },
   "e": {
    "mode": "add",
@@ -2295,7 +2310,8 @@
     "100 + 200 = 300. That is less than 650.",
     "So Sara can buy the things for QR 96 and QR 198."
    ],
-   "why": "An estimate shows quickly if the money is enough."
+   "why": "An estimate shows quickly if the money is enough.",
+   "echo": "[96] + [198] / Estimate: [100] + [200] = [300]"
   }
  },
  "g2-estimate-on-a-number-line-to-1000": {
@@ -2631,7 +2647,8 @@
     "Count back 15 minutes more: 4:45.",
     "So the show starts at 4:45 p.m."
    ],
-   "why": "We count back from the end to find the start."
+   "why": "We count back from the end to find the start.",
+   "echo": "Start: [4]:[45]. / It lasts [45] minutes."
   },
   "e": {
    "mode": "add",
@@ -2676,7 +2693,8 @@
     "15 minutes later is 7:00. 5 more is 7:05.",
     "So the movie is from 5:45 to 7:05."
    ],
-   "why": "The duration is the time from start to end."
+   "why": "The duration is the time from start to end.",
+   "echo": "From [5]:[45] p.m. / to [7]:[05] p.m."
   },
   "e": {
    "mode": "add",
@@ -3101,7 +3119,8 @@
     "Say it in hundreds: 3 hundreds + 4 hundreds.",
     "So 30 + 40 = 70 and 300 + 400 = 700."
    ],
-   "why": "Tens and hundreds work the same way as ones."
+   "why": "Tens and hundreds work the same way as ones.",
+   "echo": "[30] + [40] = [70]"
   },
   "e": {
    "mode": "add",
@@ -3285,7 +3304,7 @@
    "test": "v[0]%200==100 and v[0]<1000",
    "find": "[n for n in range(100,1000,200)]",
    "also": "Also 700 mL. 100 mL is halfway from 0 to 200.",
-   "say": "Halfway between 200 and 400 is 300.",
+   "say": "Halfway between 400 and 600 is 500.",
    "ask": "Which 2 marks will you use?",
    "mistake": "Writes 200 or 400. Those are marks.",
    "steps": [
@@ -3294,7 +3313,8 @@
     "Halfway is 100 mL more than 400.",
     "So there could be 500 mL."
    ],
-   "why": "Half of 200 mL is 100 mL."
+   "why": "Half of 200 mL is 100 mL.",
+   "echo": "[500] mL"
   },
   "e": {
    "mode": "add",
@@ -3344,7 +3364,8 @@
     "Count in 200s: 200, 400, 600, 800, 1,000.",
     "So 5 intervals are 200 mL each."
    ],
-   "why": "All the intervals together make 1,000 mL."
+   "why": "All the intervals together make 1,000 mL.",
+   "echo": "5 intervals of [200] mL"
   },
   "e": {
    "mode": "swap",
@@ -3418,7 +3439,8 @@
     "The cm stay the same: 4 cm.",
     "So line B is 4 cm and 7 mm."
    ],
-   "why": "5 mm is half of a centimeter."
+   "why": "5 mm is half of a centimeter.",
+   "echo": "A: [4] cm and [2] mm / B: [4] cm and [7] mm"
   }
  },
  "g2-measure-in-metres-and-centimetres": {
@@ -3530,7 +3552,8 @@
     "15 + 10 = 25.",
     "So A is 15 mm and B is 25 mm."
    ],
-   "why": "There are 10 mm in 1 cm."
+   "why": "There are 10 mm in 1 cm.",
+   "echo": "A = [15] mm / B = [25] mm"
   }
  }
 }

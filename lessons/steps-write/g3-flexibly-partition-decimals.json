@@ -138,7 +138,7 @@
   "why": "1 tenth is the same as 10 hundredths.",
   "say": [
    "Exchange 1 tenth for 10 hundredths.",
-   "1.64 = 1 + 0.6 + 0.04"
+   "1.64 = 1 + 0.5 + 0.14"
   ],
   "answer": "1.64 = 1 + 0.6 + 0.04 · 1.64 = 1 + 0.5 + 0.14. Check: the 3 parts add to 1.64.",
   "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["1.64 = 1 + ? + ?"]}]], "write": [{"k": "eq", "rows": ["1.64 = 1 + ? + ?"]}, {"k": "eq", "rows": ["1.64 = 1 + 0.6 + 0.04"]}, {"k": "eq", "rows": ["1.64 = 1 + 0.6 + 0.04"]}, {"k": "eq", "rows": ["1.64 = 1 + 0.6 + 0.04", "1.64 = 1 + 0.5 + 0.14"]}]}
@@ -548,7 +548,7 @@
   "why": "When one part is 1 tenth less, the other is 1 tenth more.",
   "say": [
    "Look at the tenths and the hundredths.",
-   "0.6 + 0.08 = 0.68"
+   "0.5 + 0.18 = 0.68"
   ],
   "answer": "0.6 + 0.08 = 0.68 · 0.5 + 0.18 = 0.68 · 0.4 + 0.28 = 0.68. 0.8 and 0.06 are not used.",
   "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, [{"k": "own"}, {"k": "eq", "rows": ["0.6 + 0.08 = 0.68", "0.5 + 0.18 = 0.68", "0.4 + 0.28 = 0.68"]}]]}

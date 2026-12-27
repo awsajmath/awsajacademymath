@@ -514,6 +514,7 @@
   "say": [
    "Color Row A.",
    "Then color it 3 times",
+   "in Row B.",
    "Row B 12",
    "= 3 × Row A 4"
   ],

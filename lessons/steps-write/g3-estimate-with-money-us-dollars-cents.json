@@ -496,7 +496,8 @@
    "Pick 2 whole riyals",
    "that make QR 9 first.",
    "QR 4",
-   "and 80 dh + QR 3"
+   "and 80 dh + QR 3",
+   "and 90 dh"
   ],
   "answer": "QR 4 and 80 dh + QR 3 and 90 dh · QR 6 and 20 dh + QR 2 and 75 dh. 50 dh or more rounds up. Check: the riyals make 9.",
   "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["QR 4 and ? dh + QR ? and ? dh"]}]], "write": [{"k": "eq", "rows": ["QR 4 and ? dh + QR ? and ? dh"]}, {"k": "eq", "rows": ["QR 4 and 80 dh + QR ? and ? dh"]}, {"k": "eq", "rows": ["QR 4 and 80 dh + QR 3 and 90 dh"]}, {"k": "eq", "rows": ["QR 4 and 80 dh + QR 3 and 90 dh", "QR 6 and 20 dh + QR 2 and 75 dh"]}]}

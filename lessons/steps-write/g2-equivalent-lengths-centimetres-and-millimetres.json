@@ -258,7 +258,7 @@
   "why": "Each centimeter is 10 mm.",
   "say": [
    "5 cm is 50 mm.",
-   "5 cm 3 mm = 53 mm"
+   "5 cm 8 mm = 58 mm"
   ],
   "answer": "5 cm 3 mm = 53 mm · 5 cm 8 mm = 58 mm · 8 cm 3 mm = 83 mm. Also 8 cm 5 mm = 85 mm.",
   "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["5 cm ? mm = ? mm"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["5 cm ? mm = ? mm"]}], [{"k": "own"}, {"k": "eq", "rows": ["5 cm ? mm = ? mm"]}], [{"k": "own"}, {"k": "eq", "rows": ["5 cm ? mm = ? mm"]}], [{"k": "own"}, {"k": "eq", "rows": ["5 cm 3 mm = 53 mm", "5 cm 8 mm = 58 mm", "8 cm 3 mm = 83 mm"]}]]}

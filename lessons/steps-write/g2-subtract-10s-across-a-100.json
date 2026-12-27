@@ -484,7 +484,7 @@
   "why": "Past the hundred, the hundreds digit changes.",
   "say": [
    "Jump back to 400 first.",
-   "430 − 40 = 390"
+   "430 − 60 = 370"
   ],
   "answer": "430 − 40 = 390 · 430 − 60 = 370 · 430 − 90 = 340. 50, 70 and 80 work too. 430 − 30 is exactly 400.",
   "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["430 − ? = ?"]}]], "write": [{"k": "eq", "rows": ["430 − ? = ?"]}, {"k": "eq", "rows": ["430 − ? = ?"]}, {"k": "eq", "rows": ["430 − ? = ?"]}, {"k": "eq", "rows": ["430 − 40 = 390", "430 − 60 = 370", "430 − 90 = 340"]}]}

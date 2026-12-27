@@ -159,7 +159,7 @@
    "say": "A line is 1 ten. A dot is 1 one.",
    "ask": "What is each line worth?",
    "look_for": {
-    "right": "4 lines and 2 dots: 42 · 1 lines and 5 dots: 15. 6, 15, 24, 33, 42, 51 or 60.",
+    "right": "4 lines and 2 dots: 42 · 2 lines and 4 dots: 24. 6, 15, 24, 33, 42, 51 or 60.",
     "mistake": "Counts the lines and dots and writes 6."
    }
   },
@@ -168,7 +168,7 @@
    "say": "Let's check your You Do answers.",
    "ask": "What is the number in problem 3?",
    "look_for": {
-    "right": "1: 56 · 2: 3 tens and 7 ones. 37. · 3: 64 · 4: 4 lines and 2 dots: 42 · 1 lines and 5 dots: 15. 6, 15, 24, 33, 42, 51 or 60.",
+    "right": "1: 56 · 2: 3 tens and 7 ones. 37. · 3: 64 · 4: 4 lines and 2 dots: 42 · 2 lines and 4 dots: 24. 6, 15, 24, 33, 42, 51 or 60.",
     "mistake": "Writes 46 for 3: writes the ones digit first."
    }
   },
