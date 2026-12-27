@@ -117,10 +117,25 @@
   const NOT = '(?! (?:dashed|line|dot|arrow|cubes))';
   function learn(ctx, each) {
     ctx.sl = null; vars(ctx); const key = ctx.def.key, R = read(); if (!R) return; const said = saidOf(ctx), has = n => new RegExp(`\\b${n}\\b${NOT}`).test(said), prob = ((R.r.el.textContent || '') + '').toLowerCase();
-    let ss = null; if (key === 'angle') ss = learnAngle(ctx, R, each) || learnShape(ctx, R, each, has, prob); else if (PART.test(key)) ss = learnPart(ctx, R, each, has); else { const f = SHAPE.test(key) && learnShape(ctx, R, each, has, prob), s = SOLID.test(key) && learnSolid(ctx, R, each, has); if (f || s) ss = Object.assign({ W: {} }, f, s); }
+    let ss = /^(areamodel|array|grid)$/.test(key) ? learnCut(ctx, R, each) : null; if (ss || key === 'array') { /* found, or not a picture for the rules below */ } else if (key === 'angle') ss = learnAngle(ctx, R, each) || learnShape(ctx, R, each, has, prob); else if (PART.test(key)) ss = learnPart(ctx, R, each, has); else { const f = SHAPE.test(key) && learnShape(ctx, R, each, has, prob), s = SOLID.test(key) && learnSolid(ctx, R, each, has); if (f || s) ss = Object.assign({ W: {} }, f, s); }
     if (!ss) return; ctx.sl = Object.assign({ M: {}, W: {} }, ss, { ss: true }); vars(ctx);
     if (!ctx._slo && window.MutationObserver) { ctx._slo = new MutationObserver(() => { if (ctx.sl) S.paint(ctx); ctx._slo.takeRecords(); }); ctx._slo.observe(ctx.v.box, { childList: true, subtree: true }); }
   }
+  /* ---------------- 1a. one figure cut in two colors (area A and area B): a part takes the slide's color at the same place */
+  function learnCut(ctx, R, each) {
+    const F = R.flat.filter(t => tinted(t.c)), C = [...new Set(F.map(t => t.c))]; if (C.length !== 2 || C[0] === C[1]) return null; const B = frame(F);
+    if (F.some(t => F.length > 1 && !F.some(q => q !== t && touch(t, q))) || F.reduce((a, t) => a + t.w * t.h, 0) < (B.r - B.x) * (B.b - B.y) * .5) return null;
+    const cp = { F, B }, V = { o: new Set(), g: new Set() }; let hit = 0;
+    each(() => { const v = picOf(ctx); if (!v) return; const L = cutParts(v), two = L.some(t => fam(t.c) === 'o') && L.some(t => fam(t.c) === 'g'); placed(cp, L).forEach(([t, c]) => { hit++; if (two) V[fam(t.c)].add(c); }); });
+    if (!hit) return null; const one = V.o.size === 1 && V.g.size === 1 && [...V.o][0] !== [...V.g][0]; return { cp, W: {}, box: one ? { o: [...V.o][0], g: [...V.g][0] } : null };
+  }
+  const frame = L => ({ x: Math.min(...L.map(t => t.x)), y: Math.min(...L.map(t => t.y)), r: Math.max(...L.map(t => t.r)), b: Math.max(...L.map(t => t.b)) });
+  const cutParts = v => shapes(v, true).filter(t => fam(t.c) && t.a > 60);
+  function placed(cp, L) {
+    if (!L.length) return []; const b = frame(L), B = cp.B; if (Math.abs(Math.log((b.r - b.x) / (b.b - b.y) * (B.b - B.y) / (B.r - B.x))) > .5) return [];
+    return L.map(t => { if (t.w > (b.r - b.x) * .95 && t.h > (b.b - b.y) * .95) return null; const x = B.x + (t.cx - b.x) / (b.r - b.x) * (B.r - B.x), y = B.y + (t.cy - b.y) / (b.b - b.y) * (B.b - B.y), f = cp.F.find(q => x >= q.x - 1 && x <= q.r + 1 && y >= q.y - 1 && y <= q.b + 1); return f ? [t, f.c] : null; }).filter(Boolean);
+  }
+  const paintCut = (ctx, v) => placed(ctx.sl.cp, cutParts(v)).forEach(([t, c]) => { if (!t.e._ssf) t.e._ssf = t.c; t.e.style.fill = c; if (t.sk && fam(t.sk)) t.e.style.stroke = dim(c, .45); });
   /* ---------------- 1. flat shapes */
   function learnShape(ctx, R, each, has, prob) {
     const key = ctx.def.key, F = R.flat, flatSol = /^(shapes2d|patternblocks)$/.test(key) ? R.sol : []; if (!F.length && !flatSol.length) return null; const col = F.filter(t => tinted(t.c)), P = cut(F), mix = P.length > 1 && P.some(t => tinted(t.c)) && P.some(t => !t.c);
@@ -230,8 +245,9 @@
   function vars(ctx) { const m = (ctx.sl || {}).pt || (ctx.sl || {}).box || {}, r = ctx.root; ['o', 'g', 'p'].forEach(k => { const c = m[k]; r.classList.toggle('wy-sl' + k, !!c); if (c) { r.style.setProperty('--sl-' + k, light(c) > .75 ? c : tint(c, .62)); r.style.setProperty('--sl-' + k + 'b', strong(c, .5)); r.style.setProperty('--sl-' + k + 't', strong(c, .38)); } }); }
   { const e = document.createElement('style'); e.textContent = '.wyt.wy-slp .dm-p { background: var(--sl-p); border-color: var(--sl-pb); }'; document.head.appendChild(e); }
   const mine = k => k === 'angle' || SHAPE.test(k) || PART.test(k) || SOLID.test(k), L0 = S.learn, P0 = S.paint, W0 = S.words;
-  S.learn = (ctx, each) => mine(ctx.def.key) ? learn(ctx, each) : L0(ctx, each);
-  S.paint = ctx => { if (!ctx.sl || !ctx.sl.ss) return P0(ctx); const v = picOf(ctx); if (!v) return; if (ctx.sl.pt) paintPart(ctx, v); if (ctx.sl.ang) paintAngle(ctx, v); if (ctx.sl.sh) paintShape(ctx, v); if (ctx.sl.sol || ctx.sl.vol) paintSolid(ctx, v); };
+  // an array takes the slide's two areas first; else its counters belong to slidecolors.js
+  S.learn = (ctx, each) => { if (mine(ctx.def.key)) return learn(ctx, each); if (ctx.def.key === 'array') { learn(ctx, each); if (ctx.sl) return; } return L0(ctx, each); };
+  S.paint = ctx => { if (!ctx.sl || !ctx.sl.ss) return P0(ctx); const v = picOf(ctx); if (!v) return; if (ctx.sl.pt) paintPart(ctx, v); if (ctx.sl.ang) paintAngle(ctx, v); if (ctx.sl.cp) paintCut(ctx, v); if (ctx.sl.sh) paintShape(ctx, v); if (ctx.sl.sol || ctx.sl.vol) paintSolid(ctx, v); };
   S.words = (ctx, h) => { if (!ctx.sl || !ctx.sl.ss) return W0(ctx, h); const W = ctx.sl.W || {}, k = Object.keys(W); return !k.length || typeof h !== 'string' ? h : h.replace(new RegExp(`\\b(${k.join('|')})\\b${NOT}(?![^<]*>)`, 'gi'), m => { const w = W[m.toLowerCase()]; return m[0] < 'a' ? w[0].toUpperCase() + w.slice(1) : w; }); };
   /* ---------------- 4. the slide's order and outlines */
   const N4 = { square: ['square'], rectangle: ['rectangle'], rhombus: ['rhombus', 'square'], parallelogram: ['parallelogram'], trapezium: ['trapezoid'], kite: ['kite'], quadrilateral: ['4c', 'trapezoid', 'kite', 'parallelogram'] }, NC = { pentagon: 5, house: 5, hexagon: 6, octagon: 8, star: 10 };
