@@ -307,7 +307,7 @@ def about():
     a, b, c, d = pick([10, 20, 30, 40, 50, 70, 80], 4)
     x, y = a + rng(1, 9), b + one(1, 2, 3, 7, 8, 9)
     z = d + one(1, 2, 8, 9)
-    q = [f'{x} is between {a} and □', str(a + 10)]
+    q = [f'{x} is between the tens {a} and □', str(a + 10)]
     return [q] + mix(*[P('Which ten is closer? □', n // 10 * 10 + (10 if n % 10 > 5 else 0), 'Ticks', 0, 100, 10, n, 10, say='The arrow is closer to / □.', how='Find halfway. Which ten is closer?') for n in (y, z)]) + [P('It is halfway. What number? □', c + 5, 'Ticks', 0, 100, 10, c + 5, 10, say='It is about / □.', how=f'Halfway between {c} and {c + 10}.')]
 
 
@@ -618,6 +618,8 @@ def sharing():
 
 # fractions
 def cutp(sh, d, n, bad=0, q=None, a=None):
+    if d == 4 and n == 2 and not q:   # 2/4 is 1/2 too: ask for the fourths
+        return P('How many fourths are shaded? □', 2, 'Cut', sh, d, n, bad, say='□ fourths / are shaded.', how='Count the shaded parts.')
     q = q or 'What fraction is shaded? □'
     say = f'{n} of {d} equal parts / {"is" if n == 1 else "are"} shaded: □.' if 'fraction' in q else 'It is / □.' if a not in ('yes', 'no') else '□, / the parts are ' + ('not equal.' if bad else 'equal.')
     return P(q, a or f'{n}/{d}', 'Cut', sh, d, n, bad, say=say, how='Count all the parts. Count the shaded parts.' if 'fraction' in q else 'Are the parts the same size?')
@@ -684,7 +686,7 @@ def see_34():
     y = cutp(one(0, 2), 4, 3, 0, q, 'yes')
     n = one(cutp(0, 4, 3, 1, q, 'no'), cutp(1, 4, 3, 1, q, 'no'), cutp(one(0, 1), 4, 2, 0, q, 'no'), cutp(one(0, 1), 4, 1, 0, q, 'no'))
     if n[2]['g']['v'][3] == 0:
-        n[2]['g']['say'] = '□, / it is not 3 parts.'
+        n[2]['g']['say'] = '□, / 3 parts are not shaded.' if n[2]['g']['v'][2] == 1 else '□, / only 2 parts are shaded.'
     a = one(['Three fourths = □/4', '3'], ['3 of 4 equal parts = □/4', '3'], ['1/4, 2/4, □', '3/4'])
     return mix(y, n) + [cutp(0, 4, one(1, 2)), a]
 
@@ -706,7 +708,7 @@ def half_two_q():
     L = [['1/2 = □/4', '2'], ['2/4 = 1/□', '2'], cutp(one(0, 1), 4, 2, 0, 'It is 2/4. What half is the same? □/2', '1')]
     x = one(*L)
     if len(x) > 2:
-        x[0] = 'How many halves is this? □'
+        x[0] = 'How many halves are shaded? □'
         x[2]['g'].update(say='2 fourths / is □ half.', how='2 of 4 parts is the same as 1 of 2.')
     return [x, [f'1/2 of {a} = □', str(a // 2)], [f'2/4 of {a} = □', str(a // 2)], [f'2/4 of {b}' + (' = □' if b < 20 else ''), str(b // 2)]]
 
@@ -878,7 +880,7 @@ def quarter():
 
 
 def past(h, m, u=0):
-    return ck(h, m, f'{m} minutes past what hour? □', h, f'It is {m} minutes / past □.', 'The short hand is past the hour.', 1) if u else ck(h, m, f'How many minutes past {h}? □', m, f'It is □ minutes / past {h}.', 'Count in 5s from 12.', 1)
+    return ck(h, m, f'{m} minutes past what hour? □', h, f'It is {m} minutes / past □.', 'The short hand is past the hour.', 1) if u and (h, m) != (1, 5) else ck(h, m, f'How many minutes past {h}? □', m, f'It is □ minutes / past {h}.', 'Count in 5s from 12.', 1)
 
 
 def to_hour(h, k):
@@ -916,12 +918,12 @@ def hours():
     c, d = one((10, 7), (9, 7), (10, 6), (9, 6), (11, 7), (10, 5))
     w = one(['12 at night: noon or midnight?', 'midnight'], ['12 in the day: noon or midnight?', 'noon'])
     u = one(['Sleep at night: seconds, minutes or hours?', 'hours'], ['A school day: seconds, minutes or hours?', 'hours'], ['Half a day = □ hours', '12'], ['The hour hand goes around □ times in a day', '2'])
-    return [w, u, [f'24 hours − {a} hours = □ hours', str(24 - a)], [f'Sleep {c} hours. School {d} hours. Left: □ hours', str(24 - c - d)]]
+    return [w, u, [f'24 hours − {a} hours = □ hours', str(24 - a)], [f'24 hours. Sleep {c}. School {d}. Left: □ hours', str(24 - c - d)]]
 
 
 # graphs and tables
 FL = ['mint', 'lemon', 'vanilla', 'mango', 'date', 'apple', 'banana', 'pear']
-SP = ['tennis', 'football', 'running', 'rugby', 'swimming']
+SP = ['tennis', 'soccer', 'running', 'rugby', 'swimming']
 
 
 def block():
@@ -1086,7 +1088,7 @@ def position():
     L, M = [a, b, c], [d, e, f]
     u = one(0, 1)
     x = P(f'What is just {s[0]} of the {SHAPE[b]}?', SHAPE[L[s[1]]], 'RowJ', L, say='It is the / □.', how=f'Find the {SHAPE[b]}. Look {s[0]}.')
-    y = P(f'Is the {SHAPE[g if u else h]} above or below?', 'above' if u else 'below', 'Stack', g, h, say='It is / □.', how='Above is higher. Below is lower.')
+    y = P(f'Is the {SHAPE[g if u else h]} above or below the {SHAPE[h if u else g]}?', 'above' if u else 'below', 'Stack', g, h, say='It is / □.', how='Above is higher. Below is lower.')
     z = P(f'What is between the {SHAPE[d]} and the {SHAPE[f]}?', SHAPE[e], 'RowW', M, say='It is the / □.', how='Between is in the middle.')
     k = one(0, 1)
     w = P(f'Is the {SHAPE[M[2 * k]]} left or right of the {SHAPE[e]}?', 'right' if k else 'left', 'RowW', M, say='It is on the / □.', how=f'Find the {SHAPE[e]}.')
@@ -1126,8 +1128,8 @@ def moves():
     gb = (6, 4, 2, 3 if b == 0 else 0, [[b, m]])
     gc = (6, 3, 0 if c == 1 else 5, 2 if d == 0 else 0, [[c, x], [d, y]])
     s = lambda k, w: f'It moves / □ {"square" if k == 1 else "squares"} {w}.'  # noqa: E731
-    return [P(f'How many squares {D4[a]}? □', n, 'Grid', *ga, say=s(n, D4[a]), how='Count the jumps, not the start.'), P('Up, down, left or right?', D4[b], 'Grid', *gb, say='It moves / □.', how='Go from the counter to the star.'),
-            P(f'How many squares {D4[c]}? □', x, 'Grid', *gc, say=s(x, D4[c]), how=f'It goes {D4[c]} first.'), P(f'Then how many squares {D4[d]}? □', y, 'Grid', *gc, say=s(y, D4[d]), how=f'It goes {D4[d]} next.')]
+    return [P(f'How many squares to the {D4[a]}? □', n, 'Grid', *ga, say=s(n, D4[a]), how='Count the jumps, not the start.'), P('It moves to the star. Which way?', D4[b], 'Grid', *gb, say='It moves / □.', how='Go from the counter to the star.'),
+            P(f'How many squares to the {D4[c]}? □', x, 'Grid', *gc, say=s(x, D4[c]), how=f'It goes {D4[c]} first.'), P(f'Then how many squares {D4[d]}? □', y, 'Grid', *gc, say=s(y, D4[d]), how=f'It goes {D4[d]} next.')]
 
 
 def route():
@@ -1252,7 +1254,7 @@ SPEC.update({
     'g1-interpret-pictograms-2-5-and-10': ('Read a picture graph', ['g1Graph', [['Ali', 'Omar', 'Majid'], [2, 4, 5], 2, 'goals', 2, 0], [['Ali', 'Omar', 'Majid'], [3, 1, 6], 2, 'goals', 2, 0]], lambda: picto(5), []),
     'g1-draw-pictograms-1-1': ('How many circles to draw?', ['g1Draw', [1, 8, 'votes'], [1, 3, 'votes']], draw_picto, ['1 circle = 1 vote. 8 votes = □ circles']),
     'g1-draw-pictograms-2-5-and-10': ('How many circles to draw?', ['g1Draw', [5, 25, 'votes'], [10, 30, 'votes']], draw_picto_n, []),
-    'g1-tables': ('Read a table', ['g1Tab', [['football', 'tennis', 'running'], [16, 8, 3], 0, 1], [['football', 'tennis', 'running'], [14, 9, 2], 0, 1]], tables, []),
+    'g1-tables': ('Read a table', ['g1Tab', [['soccer', 'tennis', 'running'], [16, 8, 3], 0, 1], [['soccer', 'tennis', 'running'], [14, 9, 2], 0, 1]], tables, []),
     'g1-make-tally-charts': ('Count tally marks', ['g1Tally', [17], [12]], tallies, []),
     'g1-count-sides-on-2d-shapes': ('Count the sides', ['g1Sides', [16], [15]], sides, []),
     'g1-count-vertices-on-2d-shapes': ('Count the vertices', ['g1Verts', [12], [7]], verts, []),
