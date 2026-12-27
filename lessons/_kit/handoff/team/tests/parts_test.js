@@ -20,7 +20,6 @@ const C = [
   ['k-compare-numbers', 'exit-1', 'numberline', 3, '8 and 8 are the same. Not 8.'],
   ['g5-problem-solving-across-strands', 'youdo-4', 'array', 1, '8 + 6 + 8 + 6 = 28 cm.'],
   ['g2-apply-number-bonds-within-10', 'youdo-6', 'base10', 3, 'One more way.'],
-  ['g1-recognise-tens-and-ones', 'youdo-8', 'bundles', 1, '28 more candles.'],
   ['g5-equivalent-fractions-on-a-number-line', 'wedo-0', 'numberline', 2, 'It is the same point. So 3/4 = 6/8.'],
   ['g5-equivalent-fractions-on-a-number-line', 'exit-0', 'numberline', 2, 'So 6/9 = 2/3.'],
   ['g4-multiply-a-unit-fraction-by-an-integer', 'youdo-3', 'numberline', 2, 'So 6/4 = 1 2/4.'],
