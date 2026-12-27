@@ -385,7 +385,7 @@
    "30 mm + 5 cm",
    "= 8 cm"
   ],
-  "answer": "30 mm + 5 cm = 8 cm · 50 mm + 3 cm = 8 cm · 10 mm + 7 cm = 8 cm. Also 20 and 6, 40 and 4, 60 and 2.",
+  "answer": "30 mm + 5 cm = 8 cm · 50 mm + 3 cm = 8 cm · 10 mm + 7 cm = 8 cm. Also 20 and 6, 40 and 4, 60 and 2, 70 and 1.",
   "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["? mm + ? cm = 8 cm"]}]], "write": [{"k": "eq", "rows": ["? mm + ? cm = 8 cm"]}, {"k": "eq", "rows": ["? mm + 5 cm = 8 cm"]}, {"k": "eq", "rows": ["30 mm + 5 cm = 8 cm"]}, {"k": "eq", "rows": ["30 mm + 5 cm = 8 cm", "50 mm + 3 cm = 8 cm", "10 mm + 7 cm = 8 cm"]}]}
  },
  "youdo-1": {
