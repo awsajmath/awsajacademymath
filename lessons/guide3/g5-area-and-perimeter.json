@@ -166,10 +166,10 @@
   {
    "n": 19,
    "say": "Do the exit ticket on your own, then check how you feel.",
-   "ask": "What is the perimeter of 7 cm by 4 cm?",
+   "ask": "Where can we split the shape?",
    "look_for": {
-    "right": "Area: 28 square cm. Perimeter: 22 cm.",
-    "mistake": "Adding only 2 sides: 11 cm."
+    "right": "Area: 40 square cm. Perimeter: 34 cm.",
+    "mistake": "Writes 70 for the area: does 10 × 7, as if it is 1 full rectangle."
    }
   },
   {

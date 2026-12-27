@@ -1,0 +1,214 @@
+{
+ "id": "G1_Numbers_to_20",
+ "module": "g1_numbers_to_20",
+ "gap": "The Exit was only 10 + 1. It did not ask students to read a number word. Now it asks both, and an I Do shows how to pick the word.",
+ "swap": [
+  ["ido-1", "youdo-12"]
+ ],
+ "new": {
+  "exit-0": {
+   "item": "dict(OLD, prompt=\"Count. Then circle the word.\", svg=nc(tfn(12, cell=80, per=1)), work=AN(big(\"10 + {B} = {B}\"), \"2\", \"12\") + choices([\"twenty\", \"two\", \"twelve\"]), a=\"10 + 2 = 12 · twelve\")",
+   "g": {
+    "intro": "In this problem we make a number from 1 ten and ones. Then we find its word.",
+    "teach": "The full frame is 10. 2 more is 12. The word for 12 is twelve.",
+    "how": [
+     "The full frame is 10.",
+     "Count on 2 more: 11, 12.",
+     "Write 2 and 12.",
+     "Circle twelve."
+    ],
+    "say": "The full frame / is *1 ten*. | 10 + 2 = [12]. / 12 is [twelve].",
+    "tier": "Count 10 and 1 more first. Then 10 and 2 more.",
+    "watch": "Circling twenty. Response: “Twenty is 2 tens. How many tens do you see?”",
+    "concrete": [
+     "Fill a ten frame with 10 counters.",
+     "Put 2 counters on the next frame.",
+     "Say 10, 11, 12. Find the word card twelve."
+    ],
+    "visual": [
+     "Point to the full ten frame: 10.",
+     "Point to the 2 counters: 11, 12.",
+     "Write 12. Match it to twelve."
+    ],
+    "words": "1 ten and 2 ones is 12, twelve.",
+    "best": [
+     {
+      "k": "tenframe",
+      "count": 10,
+      "frames": 2,
+      "count2": 2
+     },
+     {
+      "k": "rekenrek",
+      "beads": 20,
+      "show": 12
+     },
+     {
+      "k": "partwhole",
+      "whole": 12,
+      "parts": [
+       10,
+       2
+      ]
+     }
+    ]
+   },
+   "g3": {
+    "say": "Show me what you learned today on your own.",
+    "ask": "What number comes after 10, 11?",
+    "right": "10 + 2 = 12; twelve",
+    "mistake": "Circles twenty: hears “twe” and does not count the tens."
+   },
+   "steps": {
+    "goal": "We find: 10 + ? = ? and the word.",
+    "steps": [
+     "The full frame is 10.",
+     "There are 2 more counters.",
+     "Count on from 10: 11, 12.",
+     "So 10 + 2 = 12. The word is twelve."
+    ],
+    "why": "1 ten and 2 ones is 12. Twenty is 2 tens.",
+    "say": [
+     "The full frame is 10.",
+     "2 more: 11, 12.",
+     "12 is twelve."
+    ],
+    "answer": "10 + 2 = 12. Circle twelve.",
+    "keep": [
+     [
+      {
+       "k": "own",
+       "marks": [
+        [
+         "ring",
+         2,
+         2,
+         404,
+         164
+        ]
+       ],
+       "h": 270
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "eq",
+         "10 + ? = ?",
+         38
+        ]
+       ]
+      }
+     ],
+     [
+      {
+       "k": "own",
+       "marks": [
+        [
+         "ring",
+         4,
+         178,
+         160,
+         80
+        ]
+       ],
+       "h": 270
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "eq",
+         "10 + 2 = ?",
+         38
+        ]
+       ]
+      }
+     ],
+     [
+      {
+       "k": "own",
+       "h": 200
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "nl",
+         8,
+         14,
+         1,
+         {
+          "j": [
+           [
+            10,
+            11,
+            "+1"
+           ],
+           [
+            11,
+            12,
+            "+1"
+           ]
+          ],
+          "m": {
+           "10": "r",
+           "12": "?"
+          },
+          "l": [
+           8,
+           9,
+           10,
+           11,
+           13,
+           14
+          ]
+         }
+        ]
+       ]
+      }
+     ],
+     [
+      {
+       "k": "own",
+       "h": 230
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "eq",
+         "10 + 2 = {b:12}",
+         38
+        ],
+        [
+         "opt",
+         [
+          "twenty",
+          "two",
+          [
+           "twelve",
+           "now"
+          ]
+         ],
+         {
+          "per": 3
+         }
+        ]
+       ]
+      }
+     ]
+    ],
+    "pic": {
+     "first": true,
+     "see": []
+    }
+   },
+   "line": "1 ten and 2 ones: 12, twelve.",
+   "materials": "2 ten frames, 12 counters",
+   "pick": [
+    2
+   ]
+  }
+ }
+}

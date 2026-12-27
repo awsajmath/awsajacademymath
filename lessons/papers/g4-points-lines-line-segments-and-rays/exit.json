@@ -21,24 +21,24 @@
   {
    "id": "G4_Points_lines_line_segments_and_rays-exit-1",
    "n": 1,
-   "prompt": "Circle the ray.",
+   "prompt": "Circle the name. Write the letters.",
    "kind": "text",
-   "answer_line": "A B C",
-   "read_aloud": "Say: \"Circle the ray.\" Point to the picture.",
+   "answer_line": "line line segment ray\nLetters: ___",
+   "read_aloud": "Say: \"Circle the name. Write the letters.\" Point to the picture.",
    "ccss": "4.G.A.1",
    "source_lesson": {
     "title": "Points, lines, line segments and rays",
     "url": "lessons/g4-points-lines-line-segments-and-rays/",
     "problem": "Exit 1"
    },
-   "answer": "C",
-   "answer_full": "C",
-   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 212\" width=\"330\" height=\"212\"><text x=\"20.0\" y=\"44.2\" font-family=\"Andika, sans-serif\" font-size=\"34\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\" >A</text><svg x=\"50\" y=\"0.0\" width=\"280.0\" height=\"64.0\" viewBox=\"0 0 280 64\"><line x1=\"26.0\" y1=\"32.0\" x2=\"234.0\" y2=\"32.0\" stroke=\"#222\" stroke-width=\"4\"/><path d=\"M240.0,32.0 L223.8,39.8 L223.8,24.2 Z\" fill=\"#222\"/><path d=\"M20.0,32.0 L36.2,24.2 L36.2,39.8 Z\" fill=\"#222\"/><circle cx=\"60.0\" cy=\"32.0\" r=\"7\" fill=\"#222\"/><circle cx=\"200.0\" cy=\"32.0\" r=\"7\" fill=\"#222\"/></svg><text x=\"20.0\" y=\"118.2\" font-family=\"Andika, sans-serif\" font-size=\"34\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\" >B</text><svg x=\"50\" y=\"74.0\" width=\"280.0\" height=\"64.0\" viewBox=\"0 0 280 64\"><line x1=\"40\" y1=\"32\" x2=\"220\" y2=\"32\" stroke=\"#222\" stroke-width=\"4\"/><circle cx=\"40.0\" cy=\"32.0\" r=\"7\" fill=\"#222\"/><circle cx=\"220.0\" cy=\"32.0\" r=\"7\" fill=\"#222\"/></svg><text x=\"20.0\" y=\"192.2\" font-family=\"Andika, sans-serif\" font-size=\"34\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\" >C</text><svg x=\"50\" y=\"148.0\" width=\"280.0\" height=\"64.0\" viewBox=\"0 0 280 64\"><line x1=\"40\" y1=\"32\" x2=\"234.0\" y2=\"32.0\" stroke=\"#222\" stroke-width=\"4\"/><path d=\"M240.0,32.0 L223.8,39.8 L223.8,24.2 Z\" fill=\"#222\"/><circle cx=\"40.0\" cy=\"32.0\" r=\"7\" fill=\"#222\"/><circle cx=\"200.0\" cy=\"32.0\" r=\"7\" fill=\"#222\"/></svg></svg>",
-   "work": "<p class=\"choices\"><span class=\"ch\">A</span><span class=\"ch\">B</span><span class=\"ch\">C</span></p>",
+   "answer": "ray TM",
+   "answer_full": "ray TM",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 120\" width=\"300\" height=\"120\"><line x1=\"255\" y1=\"70\" x2=\"41.0\" y2=\"70.0\" stroke=\"#222\" stroke-width=\"4\"/><path d=\"M35.0,70.0 L51.2,62.2 L51.2,77.8 Z\" fill=\"#222\"/><circle cx=\"255.0\" cy=\"70.0\" r=\"7\" fill=\"#222\"/><text x=\"255.0\" y=\"50.0\" font-family=\"Andika, sans-serif\" font-size=\"28\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\" >T</text><circle cx=\"75.0\" cy=\"70.0\" r=\"7\" fill=\"#222\"/><text x=\"75.0\" y=\"50.0\" font-family=\"Andika, sans-serif\" font-size=\"28\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\" >M</text></svg>",
+   "work": "<p class=\"choices\"><span class=\"ch\">line</span><span class=\"ch\">line segment</span><span class=\"ch\">ray</span></p><p class=\"frame\">Letters: <span class=\"box\" data-an=\"TM\"></span></p>",
    "teacher": {
-    "introduce": "Circle the ray.",
-    "ell": "Read aloud. Frame: “___ is a ray.”",
-    "tier2": "Cover two figures at a time."
+    "introduce": "In this problem we name a figure.",
+    "ell": "Students say: “1 endpoint, 1 arrow: / it is a [ray]. | The *endpoint* comes first. / It is ray [TM].”",
+    "tier2": "Exit: no change to the task. Read it aloud; answer by pointing or saying."
    }
   },
   {

@@ -84,11 +84,11 @@
   },
   {
    "n": 10,
-   "say": "Volume is length × width × height.",
-   "ask": "Which 3 numbers multiply to 24?",
+   "say": "Add the costs, then subtract from QR 350.",
+   "ask": "How much is left?",
    "look_for": {
-    "right": "for example 2 × 3 × 4 and 1 × 4 × 6",
-    "mistake": "Adding the 3 numbers to make 24."
+    "right": "Yes. QR 14 is left (300 + 36 = 336; 350 − 336 = 14)",
+    "mistake": "Subtracting only the fence: QR 50."
    }
   },
   {
@@ -175,10 +175,10 @@
   {
    "n": 20,
    "say": "Do the exit ticket on your own, then check how you feel.",
-   "ask": "What fraction is 5 out of 20?",
+   "ask": "What is the cost? What fraction is 4 out of 20?",
    "look_for": {
-    "right": "1: 30 cm³ · 2: 1/4",
-    "mistake": "Writes 5/15 for 2: puts the part over the rest, not over the whole 20."
+    "right": "1: Cost QR 45 · Left QR 55 · 2: 1/5",
+    "mistake": "Writes 31.50 for the cost: adds 30 and 1.50."
    }
   },
   {
@@ -210,11 +210,11 @@
   },
   {
    "n": 24,
-   "say": "Add the costs, then subtract from QR 350.",
-   "ask": "How much is left?",
+   "say": "Volume is length × width × height.",
+   "ask": "Which 3 numbers multiply to 24?",
    "look_for": {
-    "right": "Yes. QR 14 is left (300 + 36 = 336; 350 − 336 = 14)",
-    "mistake": "Subtracting only the fence: QR 50."
+    "right": "for example 2 × 3 × 4 and 1 × 4 × 6",
+    "mistake": "Adding the 3 numbers to make 24."
    }
   },
   {

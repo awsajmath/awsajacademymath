@@ -47,21 +47,23 @@
   "answer": "9 × 8 = 72."
  },
  "exit-0": {
-  "goal": "We find: angle a on the straight line.",
+  "goal": "We find: angle a and angle b.",
   "steps": [
-   "58° and a are on a straight line.",
-   "A straight line is 180°.",
-   "Take 58° from 180°.",
-   "So 180° − 58° = 122°. a = 122°."
+   "58° and a are on a straight line. A straight line is 180°.",
+   "180° − 58° = 122°. a = 122°.",
+   "140°, 105° and b go around a point. A full turn is 360°.",
+   "Add the angles you know: 140° + 105° = 245°.",
+   "So 360° − 245° = 115°. b = 115°."
   ],
-  "why": "The angles on a straight line make a half turn, 180°. Check: all the angles add to 180°.",
+  "why": "A straight line is half a turn, 180°. A full turn is 360°.",
   "say": [
-   "Angles on a line make 180°.",
-   "180° − 58° = 122°."
+   "Straight line: 180 − 58 = 122.",
+   "140 + 105 = 245.",
+   "Full turn: 360 − 245 = 115."
   ],
-  "answer": "a = 122°.",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
-  "keep": [{"k": "own"}, [{"k": "own", "marks": [["line", 26, 158.6, 366, 158.6, "o"]], "h": 200}, {"k": "gk", "p": [["eq", "straight line = 180°", 38]]}], [{"k": "own", "marks": [["line", 26, 158.6, 366, 158.6, "o"]], "h": 200}, {"k": "gk", "p": [["eq", "180° − 58° = [?]", 38]]}], [{"k": "own", "marks": [["line", 26, 158.6, 366, 158.6, "o"]], "h": 190}, {"k": "gk", "p": [["eq", "180° − 58° = {b:122°}", 38], ["eq", "a = {b:122°}", 38]]}]]
+  "answer": "a = 122° and b = 115°.",
+  "keep": [[{"k": "angle", "from": 0, "parts": [[58, "58°", "b"], [122, "a", "y"]]}, {"k": "eq", "rows": ["straight line = 180°"], "size": 32}], [{"k": "angle", "from": 0, "parts": [[58, "58°", "b"], [122, "122°", "y"]]}, {"k": "eq", "rows": ["180° − 58° = 122°"], "size": 32}], [{"k": "angle", "from": 0, "parts": [[140, "140°", "b"], [105, "105°", "g"], [115, "b", "y"]]}, {"k": "eq", "rows": ["full turn = 360°"], "size": 32}], [{"k": "angle", "from": 0, "parts": [[140, "140°", "b"], [105, "105°", "g"], [115, "b", "y"]]}, {"k": "eq", "rows": ["140° + 105° = 245°"], "size": 32}], [{"k": "angle", "from": 0, "parts": [[140, "140°", "b"], [105, "105°", "g"], [115, "115°", "y"]]}, {"k": "eq", "rows": ["360° − 245° = 115°"], "size": 32}]],
+  "pic": {"first": true, "see": []}
  },
  "exit-1": {
   "goal": "We find: angle a around the point.",

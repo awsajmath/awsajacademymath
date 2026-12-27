@@ -39,6 +39,7 @@
   "58a233f766": "A rod is *1 ten*. / A cube is 1 one. | 10 + 9 = [19].",
   "a7e6804ccf": "The full frame / is *1 ten*. / 5 more ones. | 10 + 5 = [15].",
   "8a0dc7d069": "The first frame is full. / That is 10. | 10 + [4] = [14]",
-  "b4951c8aa2": "More than 6 *ones*: / start with 7 ones. | [17], [18], [19]"
+  "b4951c8aa2": "More than 6 *ones*: / start with 7 ones. | [17], [18], [19]",
+  "b11eb5aad3": "The full frame / is *1 ten*. | 10 + 2 = [12]. / 12 is [twelve]."
  }
 }

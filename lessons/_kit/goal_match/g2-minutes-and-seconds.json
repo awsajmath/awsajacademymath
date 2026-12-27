@@ -1,0 +1,249 @@
+{
+ "id": "G2_Minutes_and_seconds",
+ "module": "g2_minutes_and_seconds",
+ "gap": "The Exit takes out more than one 60. The I Do took out only one, and no You Do changed seconds to minutes.",
+ "swap": [
+  [
+   "youdo-0",
+   "youdo-4"
+  ]
+ ],
+ "new": {
+  "ido-2": {
+   "item": "dict(OLD, prompt=\"Change 135 seconds to minutes and seconds.\", svg=bar60([60, 60, 15], top=\"135 seconds\", w=560), work=fr(\"135 seconds = {B} minutes and {B} seconds\"), a=\"2 minutes and 15 seconds\", notes=\"Count in 60s: 60, 120. That is 2 minutes. 135 − 120 = 15 seconds left.\")",
+   "g": {
+    "intro": "In this problem we change seconds to minutes and seconds.",
+    "teach": "Count the 60s. Each 60 is 1 minute. The rest is seconds.",
+    "how": [
+     "Count in 60s: 60, 120. Stop: 180 is too big.",
+     "2 jumps of 60: 2 minutes.",
+     "135 − 120 = 15 seconds are left."
+    ],
+    "say": "I count in *60s*: / 60, 120. | That is [2] minutes. / [15] seconds are left.",
+    "tier": "Give 60 and 120. The student counts the minutes, then finds what is left.",
+    "watch": "Writing 1 minute and 35 seconds. Response: “How many seconds are in 1 minute: 60 or 100?”",
+    "concrete": [
+     "Lay a strip of 60, then one more: 120.",
+     "A third strip is too long.",
+     "Lay a strip of 15. Count: 2 minutes and 15 seconds."
+    ],
+    "visual": [
+     "Point to the 2 bars of 60: 60, 120.",
+     "Point to the short bar: 15.",
+     "Write 2 minutes and 15 seconds."
+    ],
+    "words": "How many 60s fit in 135? What is left?",
+    "best": [
+     {
+      "k": "convert",
+      "pair": "min-s",
+      "rows": [
+       1,
+       2
+      ]
+     },
+     {
+      "k": "barmodel",
+      "mode": "partwhole",
+      "whole": 135,
+      "parts": [
+       60,
+       60,
+       "?"
+      ],
+      "unit": "seconds",
+      "answer": 15
+     },
+     {
+      "k": "numberline",
+      "from": 0,
+      "to": 180,
+      "step": 60,
+      "labels": "all",
+      "jumps": [
+       [
+        0,
+        60,
+        "1 min"
+       ],
+       [
+        60,
+        120,
+        "2 min"
+       ]
+      ],
+      "marks": [
+       135
+      ]
+     }
+    ]
+   },
+   "g3": {
+    "say": "I take out as many 60s as I can. Then I look at what is left.",
+    "ask": "How many 60s fit in 135?",
+    "right": "2 minutes and 15 seconds",
+    "mistake": "Writes 1 minute and 35 seconds: takes out 100, not 60s."
+   },
+   "steps": {
+    "goal": "We find: 135 seconds in minutes and seconds.",
+    "steps": [
+     "1 minute is 60 seconds.",
+     "Count in 60s: 60, 120. That is 2 minutes.",
+     "135 − 120 = 15 seconds are left.",
+     "So 135 seconds = 2 minutes and 15 seconds."
+    ],
+    "why": "2 groups of 60 is 120, and 15 more is 135.",
+    "say": [
+     "Count in 60s: 60, 120.",
+     "That is 2 minutes.",
+     "15 seconds are left."
+    ],
+    "answer": "135 seconds = 2 minutes and 15 seconds.",
+    "keep": [
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "parts": [
+         [
+          60,
+          "60",
+          "b"
+         ],
+         [
+          75,
+          "",
+          "n"
+         ]
+        ],
+        "top": "135 seconds",
+        "lab": ""
+       }
+      ]
+     },
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "parts": [
+         [
+          60,
+          "60",
+          "b"
+         ],
+         [
+          60,
+          "60",
+          "b"
+         ],
+         [
+          15,
+          "?",
+          "n"
+         ]
+        ],
+        "under": [
+         [
+          0,
+          2,
+          "2 minutes"
+         ]
+        ],
+        "top": "135 seconds"
+       }
+      ]
+     },
+     [
+      {
+       "k": "bar",
+       "rows": [
+        {
+         "parts": [
+          [
+           60,
+           "60",
+           "b"
+          ],
+          [
+           60,
+           "60",
+           "b"
+          ],
+          [
+           15,
+           "15",
+           "y"
+          ]
+         ],
+         "under": [
+          [
+           0,
+           2,
+           "120"
+          ]
+         ],
+         "top": "135 seconds"
+        }
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "135 − 120 = 15"
+       ]
+      }
+     ],
+     [
+      {
+       "k": "bar",
+       "rows": [
+        {
+         "parts": [
+          [
+           60,
+           "60",
+           "b"
+          ],
+          [
+           60,
+           "60",
+           "b"
+          ],
+          [
+           15,
+           "15",
+           "y"
+          ]
+         ],
+         "under": [
+          [
+           0,
+           2,
+           "2 minutes"
+          ]
+         ],
+         "top": "135 seconds"
+        }
+       ]
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "eq",
+         "{b:2} minutes and {b:15} seconds",
+         32
+        ]
+       ]
+      }
+     ]
+    ],
+    "pic": {
+     "first": true,
+     "see": []
+    }
+   },
+   "materials": "paper strips: 2 of 60 and 1 of 15"
+  }
+ }
+}

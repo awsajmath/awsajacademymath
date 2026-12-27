@@ -45,7 +45,7 @@
    "n": 2,
    "prompt": "Fill in each blank.",
    "kind": "text",
-   "answer_line": "7 × ___ = 77\n24 ÷ ___ = 8",
+   "answer_line": "7 × ⟦11⟧ = 77\n63 ÷ ⟦9⟧ = 7",
    "read_aloud": "Say: \"Fill in each blank.\"",
    "ccss": "3.OA.B.6, 3.OA.C.7",
    "source_lesson": {
@@ -53,13 +53,13 @@
     "url": "lessons/g3-7-times-table-and-division-facts/",
     "problem": "Exit 2"
    },
-   "answer": "11; 3",
-   "answer_full": "11; 3",
-   "work": "<p class=\"frame\">7 × <span class=\"box\"></span> = 77</p><p class=\"frame\">24 ÷ <span class=\"box\"></span> = 8</p>",
+   "answer": "11; 9",
+   "answer_full": "11; 9",
+   "work": "<p class=\"frame\">7 × <span class=\"box\" data-an=\"11\"></span> = 77</p><p class=\"frame\">63 ÷ <span class=\"box\" data-an=\"9\"></span> = 7</p>",
    "teacher": {
-    "introduce": "In this problem we find unknown factors.",
-    "ell": "Read aloud.",
-    "tier2": "Read aloud."
+    "introduce": "In this problem we find missing numbers in 7s facts.",
+    "ell": "Students say: “*Divide undoes multiply*. | 7 × [11] = 77. / 63 ÷ [9] = 7.”",
+    "tier2": "Do 7 × ? = 70 first. Then 1 more 7."
    }
   }
  ]

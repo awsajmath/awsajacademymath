@@ -114,22 +114,22 @@
   "answer": "3 1/4"
  },
  "exit-0": {
-  "goal": "We find: 3 4/7 + 2/7.",
+  "goal": "We find: 3 4/7 + 5.",
   "steps": [
-   "3 4/7 is 3 wholes and 4 sevenths. 2/7 is 2 sevenths.",
-   "Keep the 3 wholes.",
-   "Put the sevenths together: 4 + 2 = 6 sevenths.",
-   "So 3 4/7 + 2/7 = 3 6/7."
+   "3 4/7 is 3 wholes and 4 sevenths. 5 is 5 wholes.",
+   "Put the wholes together: 3 + 5 = 8.",
+   "Keep the 4 sevenths.",
+   "So 3 4/7 + 5 = 8 4/7."
   ],
-  "why": "Parts of the same size add like whole numbers, and the wholes stay.",
+  "why": "Wholes add to wholes, and the fraction part stays the same.",
   "say": [
-   "Keep the 3 wholes.",
-   "4 + 2 = 6 sevenths.",
-   "The answer is 3 6/7."
+   "Wholes with wholes.",
+   "3 + 5 = 8.",
+   "The fraction stays."
   ],
-  "answer": "3 6/7",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
-  "keep": [{"k": "frac", "items": [[25, 7, "3 4/7", "o"], [2, 7, "2/7", "g"]]}, [{"k": "frac", "items": [[21, 7, "3", "o"]]}, {"k": "eq", "rows": ["3 4/7 + 2/7 = 3 ?/7"]}], [{"k": "bar", "rows": [{"parts": [[1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "g"], [1, "", "g"], [1, "", "w"]]}]}, {"k": "eq", "rows": ["4/7 + 2/7 = 6/7"]}], [{"k": "frac", "items": [[21, 7, "3", "o"]]}, {"k": "bar", "rows": [{"parts": [[1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "g"], [1, "", "g"], [1, "", "w"]]}]}, {"k": "eq", "rows": ["3 4/7 + 2/7 = 3 6/7"]}]]
+  "answer": "8 4/7",
+  "pic": {"first": true, "see": []},
+  "keep": [{"k": "frac", "items": [[25, 7, "3 4/7", "o"], [35, 7, "5", "g"]], "h": 230}, [{"k": "frac", "items": [[21, 7, "3", "o"], [35, 7, "5", "g"]], "h": 230}, {"k": "eq", "rows": ["3 + 5 = 8"]}], [{"k": "frac", "items": [[4, 7, "4/7", "o"]], "h": 230}, {"k": "eq", "rows": ["8 wholes and 4/7"]}], [{"k": "bar", "rows": [{"parts": [[1, "1", "o"], [1, "1", "o"], [1, "1", "o"], [1, "1", "g"], [1, "1", "g"], [1, "1", "g"], [1, "1", "g"], [1, "1", "g"]]}]}, {"k": "frac", "items": [[4, 7, "4/7", "o"]], "h": 230}, {"k": "eq", "rows": ["3 4/7 + 5 = 8 4/7"]}]]
  },
  "ido-1": {
   "goal": "We find: 4 1/7 + 4/7.",

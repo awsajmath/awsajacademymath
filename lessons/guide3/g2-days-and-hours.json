@@ -102,11 +102,11 @@
   },
   {
    "n": 12,
-   "say": "A day starts in the morning and ends in the evening.",
-   "ask": "What comes first?",
+   "say": "Let’s change the days to hours together.",
+   "ask": "How many hours are 2 days? Is 50 more?",
    "look_for": {
-    "right": "evening 4, morning 1, midday 2, afternoon 3",
-    "mistake": "Putting evening before afternoon."
+    "right": "48 hours. Yes: 50 is more than 48.",
+    "mistake": "Circles No: compares 50 and 2 days without changing the units."
    }
   },
   {
@@ -120,11 +120,11 @@
   },
   {
    "n": 14,
-   "say": "Think about when 11 o'clock can happen.",
-   "ask": "Is Omar right?",
+   "say": "72 hours is 3 days. We use it to find 144 hours.",
+   "ask": "How many 72s make 144?",
    "look_for": {
-    "right": "We cannot tell (11 a.m. or 11 p.m.)",
-    "mistake": "Circles Omar is right: thinks 11 o'clock is always at night."
+    "right": "6 days",
+    "mistake": "Writes 2: counts the 72s, not the days."
    }
   },
   {
@@ -166,9 +166,9 @@
   {
    "n": 19,
    "say": "Work alone, then check how you feel.",
-   "ask": "How many hours are in 4 days?",
+   "ask": "How many days are 120 hours? How many hours are 4 days?",
    "look_for": {
-    "right": "1: 24; 7 · 2: 96",
+    "right": "1: 24; 5 · 2: 96",
     "mistake": "2: writes 28: adds 24 + 4, not 24 four times."
    }
   },

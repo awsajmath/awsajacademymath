@@ -1,0 +1,429 @@
+{
+ "id": "G5_Solve_problems_with_multiplication",
+ "module": "g5_solve_problems_with_multiplication",
+ "gap": "The goal is to choose a quick way and solve word problems. The Exit gives the way and has no story, and no I Do has a story or a choice.",
+ "new": {
+  "ido-1": {
+   "item": "dict(prompt=\"A helmet costs QR 63. A shop buys 99 helmets. Circle the quick way. Find the total cost.\", work=mc([\"63 × 100 − 99\", \"63 × 100 − 63\"]) + AN(fr(\"QR {B}\"), \"6,237\"), a=\"b) 63 × 100 − 63; QR 6,237\", multistep=True)",
+   "g": {
+    "intro": "In this problem we choose a quick way for a story.",
+    "teach": "99 is 1 less than 100. So find 63 × 100, then take away 1 group of 63.",
+    "how": [
+     "The story: 99 groups of QR 63.",
+     "63 × 100 = 6,300. That is 1 helmet too many.",
+     "Take away the cost of 1 helmet: QR 63. Circle b).",
+     "6,300 − 63 = 6,237."
+    ],
+    "say": "99 is *1 less* than 100. / I take away 1 group of [63]. | 63 × 100 = [6,300]. / 6,300 − 63 = [6,237]. / It costs QR [6,237].",
+    "tier": "Smaller: 9 pens at QR 5 first. 5 × 10 = 50, then 50 − 5 = 45.",
+    "watch": "Circling a), − 99. Response: “How much does 1 helmet cost?”",
+    "concrete": [
+     "Show QR 63 on a place value chart.",
+     "100 helmets: each digit moves 2 places. QR 6,300.",
+     "Give back 1 helmet: take away QR 63."
+    ],
+    "visual": [
+     "Draw a bar for 100 helmets: QR 6,300.",
+     "Cross out 1 helmet: QR 63.",
+     "The rest is 99 helmets: QR 6,237."
+    ],
+    "words": "100 helmets is 1 too many. What do we take away?",
+    "best": [
+     {
+      "k": "barmodel",
+      "mode": "partwhole",
+      "whole": 6300,
+      "parts": [
+       "?",
+       63
+      ],
+      "answer": 6237
+     },
+     {
+      "k": "column",
+      "op": "×",
+      "a": "63",
+      "b": "99",
+      "mode": "steps"
+     },
+     {
+      "k": "areamodel",
+      "a": 63,
+      "b": 99,
+      "split": "place"
+     }
+    ]
+   },
+   "g3": {
+    "say": "99 is near 100. I buy 100 helmets, then give 1 back.",
+    "ask": "What do we take away: 99 or 63? Why?",
+    "right": "63. It is the cost of 1 helmet. QR 6,237",
+    "mistake": "Circles a): takes away 99, the number of helmets."
+   },
+   "steps": {
+    "goal": "We find: the total cost of 99 helmets.",
+    "steps": [
+     "99 helmets at QR 63 each: 63 × 99. 99 is 1 less than 100.",
+     "100 helmets cost 63 × 100 = QR 6,300.",
+     "That is 1 helmet too many. Take away 63. Circle b).",
+     "So 6,300 − 63 = 6,237. The total cost is QR 6,237."
+    ],
+    "why": "99 groups of 63 is 1 group of 63 less than 100 groups.",
+    "say": [
+     "Think of 100 helmets.",
+     "Take away 1 helmet: QR 63.",
+     "The total is QR 6,237."
+    ],
+    "answer": "b) 63 × 100 − 63. The total cost is QR 6,237.",
+    "pic": {
+     "make": [
+      [
+       "Show QR 63 with counters: 6 tens and 3 ones.",
+       {
+        "k": "pv",
+        "cols": "Th H T O",
+        "cnt": [
+         {
+          "T": 6,
+          "O": 3
+         }
+        ]
+       }
+      ]
+     ],
+     "see": [
+      [
+       "The whole bar is 100 helmets. The red part is 1 helmet.",
+       {
+        "k": "bar",
+        "rows": [
+         {
+          "parts": [
+           [
+            88,
+            "99 helmets"
+           ],
+           [
+            12,
+            "1",
+            "r"
+           ]
+          ],
+          "top": "100 helmets"
+         }
+        ]
+       }
+      ]
+     ]
+    },
+    "keep": [
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "parts": [
+         [
+          88,
+          "99 helmets"
+         ],
+         [
+          12,
+          "1",
+          "r"
+         ]
+        ],
+        "top": "100 helmets"
+       }
+      ]
+     },
+     [
+      {
+       "k": "bar",
+       "rows": [
+        {
+         "parts": [
+          [
+           88,
+           "99 helmets"
+          ],
+          [
+           12,
+           "1",
+           "r"
+          ]
+         ],
+         "top": "100 helmets: 6,300"
+        }
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "63 × 100 = 6,300"
+       ],
+       "size": 34
+      }
+     ],
+     [
+      {
+       "k": "bar",
+       "rows": [
+        {
+         "parts": [
+          [
+           88,
+           "99 helmets: ?"
+          ],
+          [
+           12,
+           "63",
+           "r"
+          ]
+         ],
+         "top": "100 helmets: 6,300"
+        }
+       ]
+      },
+      {
+       "k": "cards",
+       "items": [
+        "a) 63 × 100 − 99",
+        "b) 63 × 100 − 63"
+       ],
+       "w": 1,
+       "now": [
+        1
+       ]
+      }
+     ],
+     [
+      {
+       "k": "bar",
+       "rows": [
+        {
+         "parts": [
+          [
+           88,
+           "99 helmets: 6,237"
+          ],
+          [
+           12,
+           "63",
+           "r"
+          ]
+         ],
+         "top": "100 helmets: 6,300"
+        }
+       ]
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "eq",
+         "6,300 − 63 = {b:6,237}",
+         34
+        ]
+       ]
+      }
+     ]
+    ]
+   },
+   "materials": "1 place value chart, play money",
+   "pick": [
+    1
+   ]
+  },
+  "exit-0": {
+   "item": "dict(prompt=\"A box has 57 dates. How many dates are in 99 boxes? Circle the quick way. Find the answer.\", work=mc([\"57 × 100 + 57\", \"57 × 100 − 99\", \"57 × 100 − 57\"]) + AN(fr(\"{B} dates\"), \"5,643\"), a=\"c) 57 × 100 − 57; 5,643 dates\", multistep=True)",
+   "g": {
+    "intro": "In this problem we choose a quick way for a story.",
+    "teach": "99 boxes is 1 box less than 100 boxes. So 5,700 − 57 = 5,643.",
+    "how": [
+     "The story: 99 groups of 57.",
+     "57 × 100 = 5,700. That is 1 box too many.",
+     "Take away 1 box: 57. Circle c).",
+     "5,700 − 57 = 5,643."
+    ],
+    "say": "99 is *1 less* than 100. / I take away 1 box: [57]. | 57 × 100 = [5,700]. / 5,700 − 57 = [5,643] dates.",
+    "tier": "Smaller: 9 boxes of 6 dates first. 6 × 10 = 60, then 60 − 6 = 54.",
+    "watch": "Circling b), − 99. Response: “How many dates are in 1 box?”",
+    "concrete": [
+     "Show 57 on a place value chart.",
+     "100 boxes: each digit moves 2 places. 5,700.",
+     "Take 1 box away: 57 dates."
+    ],
+    "visual": [
+     "Draw a bar for 100 boxes: 5,700.",
+     "Cross out 1 box: 57.",
+     "The rest is 99 boxes: 5,643."
+    ],
+    "words": "100 boxes is 1 too many. What do we take away?",
+    "best": [
+     {
+      "k": "barmodel",
+      "mode": "partwhole",
+      "whole": 5700,
+      "parts": [
+       "?",
+       57
+      ],
+      "answer": 5643
+     },
+     {
+      "k": "column",
+      "op": "×",
+      "a": "57",
+      "b": "99",
+      "mode": "steps"
+     },
+     {
+      "k": "areamodel",
+      "a": 57,
+      "b": 99,
+      "split": "place"
+     }
+    ]
+   },
+   "g3": {
+    "ask": "Which way is quick? How many dates in all?",
+    "right": "c) 57 × 100 − 57; 5,643 dates",
+    "mistake": "Circles b) and writes 5,601: takes away 99, not 1 box of 57."
+   },
+   "steps": {
+    "goal": "We find: how many dates are in 99 boxes.",
+    "steps": [
+     "99 boxes of 57 dates: 57 × 99. 99 is 1 less than 100.",
+     "100 boxes have 57 × 100 = 5,700 dates.",
+     "That is 1 box too many. Take away 57. Circle c).",
+     "So 5,700 − 57 = 5,643. There are 5,643 dates."
+    ],
+    "why": "99 groups of 57 is 1 group of 57 less than 100 groups.",
+    "say": [
+     "Think of 100 boxes.",
+     "Take away 1 box: 57.",
+     "There are 5,643 dates."
+    ],
+    "answer": "c) 57 × 100 − 57. There are 5,643 dates.",
+    "keep": [
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "parts": [
+         [
+          88,
+          "99 boxes"
+         ],
+         [
+          12,
+          "1",
+          "r"
+         ]
+        ],
+        "top": "100 boxes"
+       }
+      ]
+     },
+     [
+      {
+       "k": "bar",
+       "rows": [
+        {
+         "parts": [
+          [
+           88,
+           "99 boxes"
+          ],
+          [
+           12,
+           "1",
+           "r"
+          ]
+         ],
+         "top": "100 boxes: 5,700"
+        }
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "57 × 100 = 5,700"
+       ],
+       "size": 34
+      }
+     ],
+     [
+      {
+       "k": "bar",
+       "rows": [
+        {
+         "parts": [
+          [
+           88,
+           "99 boxes: ?"
+          ],
+          [
+           12,
+           "57",
+           "r"
+          ]
+         ],
+         "top": "100 boxes: 5,700"
+        }
+       ]
+      },
+      {
+       "k": "cards",
+       "items": [
+        "a) 57 × 100 + 57",
+        "b) 57 × 100 − 99",
+        "c) 57 × 100 − 57"
+       ],
+       "w": 1,
+       "now": [
+        2
+       ]
+      }
+     ],
+     [
+      {
+       "k": "bar",
+       "rows": [
+        {
+         "parts": [
+          [
+           88,
+           "99 boxes: 5,643"
+          ],
+          [
+           12,
+           "57",
+           "r"
+          ]
+         ],
+         "top": "100 boxes: 5,700"
+        }
+       ]
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "eq",
+         "5,700 − 57 = {b:5,643}",
+         34
+        ]
+       ]
+      }
+     ]
+    ]
+   },
+   "line": "c) and 5,643 dates: takes away 1 group of 57.",
+   "materials": "1 place value chart, counters",
+   "pick": [
+    2
+   ]
+  }
+ }
+}

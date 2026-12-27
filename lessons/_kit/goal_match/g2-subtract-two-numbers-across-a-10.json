@@ -1,0 +1,108 @@
+{
+ "id": "G2_Subtract_two_numbers_across_a_10",
+ "module": "g2_subtract_two_numbers_across_10",
+ "gap": "The Exit was a 2-digit subtraction (62 − 18). The lesson is 3-digit subtraction in columns.",
+ "new": {
+  "exit-0": {
+   "item": "dict(OLD, prompt=\"Work out 462 − 218. Show the exchange.\", svg=cm(\"462\", \"218\", M), work=\"\", a=\"Exchange: 5 tens 12 ones · 12 − 8 = 4 · 5 − 1 = 4 · 4 − 2 = 2 · 244\")",
+   "g": {
+    "intro": "In this problem we work out 462 − 218 in columns on our own.",
+    "teach": "There are not enough ones in 462. 1 ten is 10 ones, so 462 is also 4 hundreds, 5 tens and 12 ones.",
+    "how": [
+     "Ones: 2 − 8? Not enough. Exchange 1 ten.",
+     "12 − 8 = 4.",
+     "Tens: 5 − 1 = 4.",
+     "Hundreds: 4 − 2 = 2. Read 244."
+    ],
+    "say": "2 − 8: not enough. / I *exchange* 1 ten / for 10 ones. | 12 − 8 = [4]. 5 − 1 = [4]. / 4 − 2 = [2]. / 462 − 218 = [244].",
+    "tier": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+    "watch": "Writing 256 (8 − 2 = 6). Response: “Take the bottom from the top. Not enough? Exchange.”",
+    "concrete": [
+     "Build 462: 4 flats, 6 rods and 2 cubes.",
+     "Exchange 1 rod for 10 cubes.",
+     "Take away 2 flats, 1 rod and 8 cubes. Count: 244."
+    ],
+    "visual": [
+     "Cross out the 6. Write 5 over it.",
+     "Write a small 1 by the 2: 12 ones.",
+     "Subtract the ones, the tens, the hundreds."
+    ],
+    "words": "Not enough ones? Exchange 1 ten for 10 ones.",
+    "best": [
+     {
+      "k": "base10",
+      "a": 462,
+      "b": 218,
+      "op": "-"
+     },
+     {
+      "k": "column",
+      "op": "-",
+      "a": 462,
+      "b": 218
+     },
+     {
+      "k": "pvchart",
+      "digits": 462
+     }
+    ]
+   },
+   "g3": {
+    "say": "Work alone, then check how you feel.",
+    "ask": "What is 462 − 218?",
+    "right": "5 tens 12 ones · 12 − 8 = 4 · 5 − 1 = 4 · 4 − 2 = 2 · 244",
+    "mistake": "Writes 256: does 8 − 2, no exchange."
+   },
+   "steps": {
+    "goal": "We find: 462 − 218.",
+    "steps": [
+     "Ones: 2 is less than 8. Not enough ones.",
+     "Exchange 1 ten for 10 ones. Now 5 tens and 12 ones.",
+     "Ones: 12 − 8 = 4. Tens: 5 − 1 = 4.",
+     "Hundreds: 4 − 2 = 2.",
+     "So 462 − 218 = 244."
+    ],
+    "why": "Exchanging 1 ten for 10 ones keeps the number the same, so we can take away.",
+    "say": [
+     "Not enough ones: exchange.",
+     "12 − 8 = 4. 5 − 1 = 4.",
+     "462 − 218 = 244."
+    ],
+    "answer": "462 − 218 = 244."
+   },
+   "line": "462 − 218 = 244. Shows: exchanges 1 ten, then subtracts in order.",
+   "materials": "base-ten blocks: 4 flats, 6 rods, 12 cubes",
+   "show": [
+    "2",
+    "4",
+    "4"
+   ],
+   "draw": [
+    [
+     "line",
+     109,
+     106,
+     133,
+     78,
+     "r"
+    ],
+    [
+     "t",
+     121,
+     60,
+     "5",
+     "r",
+     24
+    ],
+    [
+     "t",
+     156,
+     86,
+     "1",
+     "r",
+     22
+    ]
+   ]
+  }
+ }
+}

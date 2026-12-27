@@ -29,6 +29,7 @@
   "506093c4d8": "Choice of 2: 4 ounces or 4 pounds? Ask, is a laptop like slices of bread or bags of sugar?",
   "0f52c3303d": "Choice of 2: 5 ounces or 5 pounds? Ask, is an apple light or heavy?",
   "e6f838802b": "Give the first number. The student finds the rest, then tries a different first number.",
-  "c793192a3b": "Show 2 answers: 1 that works and 1 that does not. Ask, which one works? Then find 1 more."
+  "c793192a3b": "Show 2 answers: 1 that works and 1 that does not. Ask, which one works? Then find 1 more.",
+  "3b49ea4297": "Exit: no change to the task. Read it aloud; answer by pointing or saying."
  }
 }

@@ -115,22 +115,21 @@
   "answer": "2,315 = 2,000 + 200 + 110 + 5."
  },
  "youdo-0": {
-  "asks": {"n": 5, "2": "We need 12 ones but have only 2. What can we exchange?"},
-  "goal": "We find: the missing part in 3,472 = 3,000 + 400 + ? + 12.",
+  "goal": "We find: the missing part in 4,628 = 4,000 + 500 + ? + 8.",
   "steps": [
-   "3,472 is 3 thousands, 4 hundreds, 7 tens and 2 ones.",
-   "12 needs 12 ones. There are only 2.",
-   "Exchange 1 ten for 10 ones.",
-   "7 tens take away 1 ten leaves 6 tens.",
-   "So 3,472 = 3,000 + 400 + 60 + 12."
+   "4,628 is 4 thousands, 6 hundreds, 2 tens and 8 ones.",
+   "500 uses 5 of the 6 hundreds. 1 hundred is left. Exchange it for 10 tens.",
+   "10 tens and 2 tens make 12 tens.",
+   "So the missing part is 120."
   ],
-  "why": "1 ten is the same as 10 ones. The parts change, the whole stays the same.",
+  "why": "1 hundred is the same as 10 tens. The parts change, the whole stays the same.",
   "say": [
-   "Exchange 1 ten for 10 ones.",
-   "Now 6 tens.",
-   "The whole stays 3,472."
+   "Exchange 1 hundred for 10 tens.",
+   "Now 12 tens.",
+   "The whole stays 4,628."
   ],
-  "answer": "The missing part is 60. 3,472 = 3,000 + 400 + 60 + 12."
+  "answer": "The missing part is 120. 4,628 = 4,000 + 500 + 120 + 8.",
+  "pic": {"first": 1, "see": [["Look at 4,628. How many hundreds?", {"k": "gk", "p": [["pvc", [1000, 100, 10, 1], [4, 6, 2, 8]]]}], ["Exchange 1 hundred for 10 tens.", {"k": "gk", "p": [["pvc", [1000, 100, 10, 1], [4, 6, 2, 8], {"x": [0, 1, 0, 0], "a": [0, 0, 10, 0]}]]}]], "write": [{"k": "gk", "p": [["pvc", [1000, 100, 10, 1], [4, 6, 2, 8]]]}, {"k": "gk", "p": [["pvc", [1000, 100, 10, 1], [4, 6, 2, 8], {"x": [0, 1, 0, 0], "a": [0, 0, 10, 0]}]]}, {"k": "gk", "p": [["pvc", [1000, 100, 10, 1], [4, 5, 12, 8]]]}, {"k": "eq", "rows": ["4,628 = 4,000 + 500 + [120] + 8"]}]}
  },
  "youdo-1": {
   "asks": {"n": 4, "1": "How much are 32 tens?"},
@@ -168,23 +167,22 @@
   "answer": "The missing part is 1,100. 4,136 = 3,000 + 1,100 + 30 + 6."
  },
  "exit-0": {
-  "goal": "We find: the missing part in 2,339 = 2,000 + 300 + ? + 19.",
+  "goal": "We find: the missing part in each way.",
   "steps": [
-   "2,339 is 2 thousands, 3 hundreds, 3 tens and 9 ones.",
-   "19 needs 19 ones. There are only 9.",
-   "Exchange 1 ten for 10 ones.",
-   "3 tens take away 1 ten. How many tens are left?",
-   "So 2,339 = 2,000 + 300 + 20 + 19."
+   "5,846 is 5 thousands, 8 hundreds, 4 tens and 6 ones. The first missing part is 4 tens: 40.",
+   "The second way has 700. That is 1 hundred less.",
+   "Exchange 1 hundred for 10 tens.",
+   "Now 10 tens and 4 tens make 14 tens: 140.",
+   "So the missing parts are 40 and 140."
   ],
-  "why": "1 ten is the same as 10 ones. The parts change, the whole stays the same.",
+  "why": "1 hundred is the same as 10 tens. The parts change, the whole stays the same.",
   "say": [
-   "Exchange 1 ten for 10 ones.",
-   "Now 2 tens.",
-   "The whole stays 2,339."
+   "Exchange 1 hundred for 10 tens.",
+   "Now 14 tens.",
+   "The whole stays 5,846."
   ],
-  "answer": "The missing part is 20. 2,339 = 2,000 + 300 + 20 + 19.",
-  "note": "The Exit key is empty; the answer is worked out from the card's numbers.",
-  "keep": [{"k": "gk", "p": [["pvc", [1000, 100, 10, 1], [2, 3, 3, 9]]]}, {"k": "gk", "p": [["bar", [["need", [[19, "19 ones", "y"]]], ["have", [[9, "9 ones", "r"], [10, "?", "e"]]]]]]}, {"k": "gk", "p": [["pvc", [1000, 100, 10, 1], [2, 3, 3, 9], {"x": [0, 0, 1, 0], "a": [0, 0, 0, 10]}]]}, {"k": "gk", "p": [["pvc", [1000, 100, 10, 1], [2, 3, 2, 19]]]}, {"k": "eq", "rows": ["2,339 = 2,000 + 300 + 20 + 19"]}]
+  "answer": "5,846 = 5,000 + 800 + 40 + 6 and 5,846 = 5,000 + 700 + 140 + 6.",
+  "keep": [{"k": "gk", "p": [["pvc", [1000, 100, 10, 1], [5, 8, 4, 6]]]}, {"k": "eq", "rows": ["8 hundreds = 7 hundreds + 1 hundred"]}, {"k": "gk", "p": [["pvc", [1000, 100, 10, 1], [5, 8, 4, 6], {"x": [0, 1, 0, 0], "a": [0, 0, 10, 0]}]]}, {"k": "gk", "p": [["pvc", [1000, 100, 10, 1], [5, 7, 14, 6]]]}, {"k": "eq", "rows": ["5,846 = 5,000 + 800 + [40] + 6", "5,846 = 5,000 + 700 + [140] + 6"]}]
  },
  "youdo-2": {
   "goal": "We find: 1,000 + 1,300 + 40 + 2 = ?",

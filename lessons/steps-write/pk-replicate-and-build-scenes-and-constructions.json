@@ -374,28 +374,22 @@
   }
  },
  "exit-0": {
-  "goal": "We find: the cat behind the tree.",
+  "goal": "We find: the same place for the ball.",
   "steps": [
-   "Look at both pictures.",
-   "Look at each cat. Is the tree in front?",
-   "So this cat is behind the tree. Circle it."
+   "Look at the first picture. Find the ball.",
+   "What is on each side of it?",
+   "The tree and the house. Find them here.",
+   "So draw the ball in between."
   ],
-  "why": "Behind means at the back. The tree is in front.",
+  "why": "A copy has the same things in the same places.",
   "say": [
-   "The tree is in front.",
-   "The cat is behind the tree."
+   "The tree is on this side.",
+   "The house is on that side.",
+   "The ball is in between."
   ],
-  "answer": "The cat is behind the tree in the picture on the right.",
-  "pic": {
-   "fp": "1s4tjmm",
-   "first": true,
-   "see": [],
-   "write": [
-    {"k": "own", "crop": [-10, -10, 944, 282]},
-    {"k": "own", "crop": [-10, -10, 944, 282], "marks": [["oval", 104, 146, 66, 70], ["oval", 638, 108, 66, 70]]},
-    {"k": "own", "crop": [-10, -10, 944, 282], "marks": [["path", "M493 -3h420a14 14 0 0 1 14 14v240a14 14 0 0 1 -14 14h-420a14 14 0 0 1 -14 -14v-240a14 14 0 0 1 14 -14Z", "b"]]}
-   ]
-  }
+  "answer": "The ball is in between the tree and the house.",
+  "keep": [{"k": "own", "crop": [-4, -4, 828, 260], "marks": [["oval", 171, 150, 60, 60]]}, {"k": "own", "crop": [-4, -4, 828, 260], "marks": [["oval", 171, 150, 60, 60], ["ring", 33, 46, 112, 164], ["ring", 231, 76, 140, 136]]}, {"k": "own", "crop": [-4, -4, 828, 260], "marks": [["ring", 461, 46, 112, 164], ["ring", 659, 76, 140, 136], ["t", 629, 180, "?", "k", 40]]}, {"k": "own", "crop": [-4, -4, 828, 260], "marks": [["paint", "M608 180a21 21 0 1 0 42 0a21 21 0 1 0 -42 0Z", "y", 1], ["paint", "M608 180Q629 166.3 650 180Q629 166.3 608 180Z", "y", 1], ["oval", 599, 150, 60, 60, "b"]]}],
+  "pic": {"first": true, "see": []}
  },
  "youdo-3": {
   "asks": {"n": 4, "1": "Where else can the cat go?"},

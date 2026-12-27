@@ -1,0 +1,527 @@
+{
+ "id": "PK_Take_away",
+ "module": "pk_take_away",
+ "gap": "The buns were crossed out already in both I Do problems and on the Exit, so students only counted what was left. In You Do they must draw the X.",
+ "new": {
+  "ido-1": {
+   "item": "dict(prompt=\"First 8 buns. Take away 3: draw an X on 3. How many are left?\", svg=group(\"bun\", 8, s=80, per=4), work=\"\", a=\"5. “Now there are 5 left.”\", notes=\"Count the buns: 8. SAY: 'I take 3 away.' Draw 1 X at a time: '1, 2, 3. Stop.' Touch only the buns with no X: '1, 2, 3, 4, 5.' All say: 'Now there are 5 left.'\")",
+   "g": {
+    "intro": "In this problem we take away 3 buns from 8.",
+    "teach": "Draw an X on the ones we take away. Then count the ones left.",
+    "how": [
+     "Count the buns: 8.",
+     "Draw an X on 3 buns.",
+     "Count the buns with no X: 5."
+    ],
+    "say": "*Take away* / makes it less. | 8 take away 3. / Now [5] left.",
+    "tier": "Fewer: first 4, take away 1. Then 8 take away 3.",
+    "watch": "Counting all 8 again. Response: “Count only the ones with no X.”",
+    "concrete": [
+     "Put 8 real buns (or counters) on a ten frame.",
+     "Take 3 away: push them to the side.",
+     "Count the ones that stay: 5."
+    ],
+    "visual": [
+     "Draw an X on 3 buns.",
+     "Count the buns with no X: 5."
+    ],
+    "words": "Take 3 away. How many are left?",
+    "best": [
+     {
+      "k": "tenframe",
+      "count": 8
+     },
+     {
+      "k": "storymat",
+      "scene": "plate",
+      "item": "bun",
+      "start": 8,
+      "change": 3,
+      "action": "leave"
+     },
+     {
+      "k": "numbertrack",
+      "from": 10,
+      "to": 0,
+      "marker": 8
+     }
+    ]
+   },
+   "g3": {
+    "say": "First 8 buns. Take away 3.",
+    "ask": "How many are left?",
+    "right": "5 are left.",
+    "mistake": "Says 3: counts the ones taken away."
+   },
+   "steps": {
+    "goal": "We find: how many buns are left.",
+    "steps": [
+     "First there were 8 buns.",
+     "Take 3 away. Draw an X on 3 buns.",
+     "Count the buns with no X. How many?",
+     "So 5 buns are left."
+    ],
+    "why": "We cross out what is taken away. Then we count what is left.",
+    "say": [
+     "8 buns. Take away 3.",
+     "Count what is left.",
+     "5 buns are left."
+    ],
+    "answer": "5 buns are left.",
+    "keep": [
+     {
+      "k": "own",
+      "marks": []
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "x",
+        99.0,
+        99.0,
+        74,
+        74
+       ],
+       [
+        "x",
+        191.0,
+        99.0,
+        74,
+        74
+       ],
+       [
+        "x",
+        283.0,
+        99.0,
+        74,
+        74
+       ]
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "x",
+        99.0,
+        99.0,
+        74,
+        74
+       ],
+       [
+        "x",
+        191.0,
+        99.0,
+        74,
+        74
+       ],
+       [
+        "x",
+        283.0,
+        99.0,
+        74,
+        74
+       ],
+       [
+        "t",
+        44,
+        54,
+        "1",
+        "b",
+        34
+       ],
+       [
+        "t",
+        136,
+        54,
+        "2",
+        "b",
+        34
+       ],
+       [
+        "t",
+        228,
+        54,
+        "3",
+        "b",
+        34
+       ],
+       [
+        "t",
+        320,
+        54,
+        "4",
+        "b",
+        34
+       ],
+       [
+        "t",
+        44,
+        146,
+        "?",
+        "b",
+        34
+       ]
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "x",
+        99.0,
+        99.0,
+        74,
+        74
+       ],
+       [
+        "x",
+        191.0,
+        99.0,
+        74,
+        74
+       ],
+       [
+        "x",
+        283.0,
+        99.0,
+        74,
+        74
+       ],
+       [
+        "t",
+        44,
+        54,
+        "1",
+        "b",
+        34
+       ],
+       [
+        "t",
+        136,
+        54,
+        "2",
+        "b",
+        34
+       ],
+       [
+        "t",
+        228,
+        54,
+        "3",
+        "b",
+        34
+       ],
+       [
+        "t",
+        320,
+        54,
+        "4",
+        "b",
+        34
+       ],
+       [
+        "t",
+        44,
+        146,
+        "5",
+        "b",
+        34
+       ]
+      ]
+     }
+    ],
+    "pic": {
+     "first": true,
+     "see": []
+    }
+   },
+   "draw": [
+    [
+     "x",
+     99.0,
+     99.0,
+     74,
+     74
+    ],
+    [
+     "x",
+     191.0,
+     99.0,
+     74,
+     74
+    ],
+    [
+     "x",
+     283.0,
+     99.0,
+     74,
+     74
+    ]
+   ],
+   "materials": "8 counters or toy buns"
+  },
+  "exit-0": {
+   "item": "dict(OLD, prompt=\"First 7 buns. Draw an X on 3. Circle how many are left.\", svg=side(plate(7, \"bun\", s=66, per=4), cards([3, 4, 7], w=96, h=110, fs=66, gap=40), gap=60), a=\"X on 3 buns; 4 are left\")",
+   "g": {
+    "intro": "In this problem we take away 3 buns from 7.",
+    "teach": "Draw an X on the ones we take away. Then count the ones left.",
+    "how": [
+     "Count the buns: 7.",
+     "Draw an X on 3 buns.",
+     "Count the buns with no X: 4.",
+     "Circle 4."
+    ],
+    "say": "*Take away* / makes it less. | 7 take away 3. / Now [4] left.",
+    "tier": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+    "watch": "Circling 3. Note it; do not correct during the exit ticket.",
+    "concrete": [
+     "Put 7 real buns (or counters) on a ten frame.",
+     "Take 3 away: push them to the side.",
+     "Count the ones that stay: 4."
+    ],
+    "visual": [
+     "Draw an X on 3 buns.",
+     "Count the buns with no X: 4."
+    ],
+    "words": "Take 3 away. How many are left?",
+    "best": [
+     {
+      "k": "tenframe",
+      "count": 7
+     },
+     {
+      "k": "storymat",
+      "scene": "plate",
+      "item": "bun",
+      "start": 7,
+      "change": 3,
+      "action": "leave"
+     },
+     {
+      "k": "numbertrack",
+      "from": 10,
+      "to": 0,
+      "marker": 7
+     }
+    ]
+   },
+   "g3": {
+    "say": "First 7 buns. Take away 3.",
+    "ask": "How many are left?",
+    "right": "4 are left.",
+    "mistake": "Circles 3: counts the ones taken away."
+   },
+   "steps": {
+    "goal": "We find: how many buns are left.",
+    "steps": [
+     "First there were 7 buns.",
+     "Take 3 away. Draw an X on 3 buns.",
+     "Count the buns with no X. How many?",
+     "So 4 buns are left. Circle 4."
+    ],
+    "why": "We cross out what is taken away. Then we count what is left.",
+    "say": [
+     "7 buns. Take away 3.",
+     "Count what is left.",
+     "4 buns are left."
+    ],
+    "answer": "4 buns are left.",
+    "keep": [
+     {
+      "k": "own",
+      "marks": []
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "x",
+        52.0,
+        120.0,
+        60,
+        60
+       ],
+       [
+        "x",
+        130.0,
+        120.0,
+        60,
+        60
+       ],
+       [
+        "x",
+        208.0,
+        120.0,
+        60,
+        60
+       ]
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "x",
+        52.0,
+        120.0,
+        60,
+        60
+       ],
+       [
+        "x",
+        130.0,
+        120.0,
+        60,
+        60
+       ],
+       [
+        "x",
+        208.0,
+        120.0,
+        60,
+        60
+       ],
+       [
+        "t",
+        82,
+        82,
+        "1",
+        "b",
+        34
+       ],
+       [
+        "t",
+        160,
+        82,
+        "2",
+        "b",
+        34
+       ],
+       [
+        "t",
+        238,
+        82,
+        "3",
+        "b",
+        34
+       ],
+       [
+        "t",
+        316,
+        82,
+        "?",
+        "b",
+        34
+       ]
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "x",
+        52.0,
+        120.0,
+        60,
+        60
+       ],
+       [
+        "x",
+        130.0,
+        120.0,
+        60,
+        60
+       ],
+       [
+        "x",
+        208.0,
+        120.0,
+        60,
+        60
+       ],
+       [
+        "t",
+        82,
+        82,
+        "1",
+        "b",
+        34
+       ],
+       [
+        "t",
+        160,
+        82,
+        "2",
+        "b",
+        34
+       ],
+       [
+        "t",
+        238,
+        82,
+        "3",
+        "b",
+        34
+       ],
+       [
+        "t",
+        316,
+        82,
+        "4",
+        "b",
+        34
+       ],
+       [
+        "ring",
+        600,
+        50,
+        108,
+        122,
+        "b"
+       ]
+      ]
+     }
+    ],
+    "pic": {
+     "first": true,
+     "see": []
+    }
+   },
+   "draw": [
+    [
+     "x",
+     52.0,
+     120.0,
+     60,
+     60
+    ],
+    [
+     "x",
+     130.0,
+     120.0,
+     60,
+     60
+    ],
+    [
+     "x",
+     208.0,
+     120.0,
+     60,
+     60
+    ],
+    [
+     "ring",
+     600,
+     49,
+     108,
+     122,
+     "r"
+    ]
+   ],
+   "materials": "7 counters or toy buns",
+   "line": "Takes 3 away and counts the ones left: 4. Note who circles 3."
+  }
+ }
+}

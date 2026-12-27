@@ -23,7 +23,7 @@
    "n": 1,
    "prompt": "Complete.",
    "kind": "text",
-   "answer_line": "1 day = ___ hours\n1 week = ___ days",
+   "answer_line": "1 day = ___ hours\n120 hours = ___ days",
    "read_aloud": "Say: \"Complete.\"",
    "ccss": "2.MD.C.7",
    "source_lesson": {
@@ -31,13 +31,13 @@
     "url": "lessons/g2-days-and-hours/",
     "problem": "Exit 1"
    },
-   "answer": "24; 7",
-   "answer_full": "24; 7",
-   "work": "<p class=\"frame\">1 day = <span class=\"box\"></span> hours</p><p class=\"frame\">1 week = <span class=\"box\"></span> days</p>",
+   "answer": "24; 5",
+   "answer_full": "24; 5",
+   "work": "<p class=\"frame\">1 day = <span class=\"box\"></span> hours</p><p class=\"frame\">120 hours = <span class=\"box\"></span> days</p>",
    "teacher": {
-    "introduce": "In this problem we write 2 facts.",
-    "ell": "Read the question aloud.",
-    "tier2": "Read aloud; no prompting."
+    "introduce": "In this problem we write the hours in 1 day. Then we change hours to days.",
+    "ell": "Students say: “1 day is [24] hours. | I count in *24s* to 120. / 120 hours is [5] days.”",
+    "tier2": "Do 48 hours first: 24, 48. That is 2 days."
    }
   },
   {

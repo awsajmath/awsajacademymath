@@ -1,0 +1,239 @@
+{
+ "id": "K_The_number_line_to_100",
+ "module": "k_the_number_line_to_100",
+ "gap": "We Do asks where a number goes on a line with the middle marked. No I Do showed it.",
+ "new": {
+  "ido-2": {
+   "item": "dict(wide=True, prompt=\"Complete the line. Circle the arrow for 72.\", svg=nl(0, 100, 10, labels=[0, 20, 40, 50, 70, 80, 90, 100], boxes=(10, 30, 60), red=[50], arrows=[(28, \"A\"), (52, \"B\"), (72, \"C\")], W=640, fs=24), work=choices([\"A\", \"B\", \"C\"]), a=\"10, 30, 60. 72 is at C.\", notes=\"Count in 10s: 10, 20, 30, 40, 50, 60. Then find 50, the middle. 72 is more than 50, so go right. 72 is just after 70: C.\")",
+   "g": {
+    "intro": "In this problem we count in 10s. Then we find where 72 goes.",
+    "teach": "The line goes up in 10s. 50 is the middle. 72 is more than 50, so it is to the right.",
+    "how": [
+     "Count in 10s. Write 10, 30, 60.",
+     "Find 50, the middle.",
+     "72 is more than 50. Go right.",
+     "72 is just after 70. Circle C."
+    ],
+    "say": "I count *in 10s*. / [10], 20, [30] ... [60]. | 72 is more than 50. / It is [right] of the middle. | 72 is at [C].",
+    "tier": "First: is 72 less or more than 50? Point left or right.",
+    "watch": "Circling B. Response: “B is close to 50. Is 72 close to 50?”",
+    "concrete": [
+     "Lay 10 ten rods in a line. Count: 10, 20 ... 100.",
+     "Put a cone at 50, the middle.",
+     "Count 7 rods and 2 cubes: 72."
+    ],
+    "visual": [
+     "Point to each mark. Count in 10s.",
+     "Put a finger on 50.",
+     "Go right to 70, then a little more."
+    ],
+    "words": "Is 72 less or more than 50?",
+    "best": [
+     {
+      "k": "numberline",
+      "from": 0,
+      "to": 100,
+      "step": 10,
+      "labels": "all",
+      "marks": [
+       {
+        "at": 10,
+        "show": "?",
+        "answer": 10
+       },
+       {
+        "at": 30,
+        "show": "?",
+        "answer": 30
+       },
+       {
+        "at": 60,
+        "show": "?",
+        "answer": 60
+       }
+      ]
+     },
+     {
+      "k": "numberline",
+      "from": 0,
+      "to": 100,
+      "step": 10,
+      "labels": "all",
+      "marks": [
+       50,
+       72
+      ]
+     },
+     {
+      "k": "hundred",
+      "shade": [
+       10,
+       30,
+       60,
+       72
+      ]
+     }
+    ]
+   },
+   "g3": {
+    "say": "I count in 10s. Then I look for 72.",
+    "ask": "Is 72 left or right of the middle?",
+    "right": "10, 30, 60. 72 is at C.",
+    "mistake": "Circles B: does not look at 50 first."
+   },
+   "steps": {
+    "goal": "We find: the missing numbers, and the arrow for 72.",
+    "steps": [
+     "The line goes from 0 to 100. It goes up in 10s.",
+     "Count in 10s: 10, 20, 30, 40, 50, 60. Write 10, 30, 60.",
+     "50 is the middle. 72 is more than 50. Go right.",
+     "So 72 goes just after 70. Circle C."
+    ],
+    "why": "72 is 7 tens and 2 more, so it is just after 70.",
+    "say": [
+     "I count in 10s.",
+     "72 is right of the middle.",
+     "72 is at C."
+    ],
+    "answer": "10, 30, 60. 72 is at C.",
+    "keep": [
+     {
+      "k": "own",
+      "marks": []
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "t",
+        91.19999999999999,
+        127,
+        "10",
+        "b",
+        26
+       ],
+       [
+        "t",
+        205.6,
+        127,
+        "30",
+        "b",
+        26
+       ],
+       [
+        "t",
+        377.2,
+        127,
+        "60",
+        "b",
+        26
+       ]
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "t",
+        91.19999999999999,
+        127,
+        "10",
+        "b",
+        26
+       ],
+       [
+        "t",
+        205.6,
+        127,
+        "30",
+        "b",
+        26
+       ],
+       [
+        "t",
+        377.2,
+        127,
+        "60",
+        "b",
+        26
+       ],
+       [
+        "ring",
+        299,
+        106,
+        42,
+        40,
+        "r"
+       ],
+       [
+        "arrow",
+        330,
+        64,
+        398,
+        64,
+        "b"
+       ]
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "t",
+        91.19999999999999,
+        127,
+        "10",
+        "b",
+        26
+       ],
+       [
+        "t",
+        205.6,
+        127,
+        "30",
+        "b",
+        26
+       ],
+       [
+        "t",
+        377.2,
+        127,
+        "60",
+        "b",
+        26
+       ],
+       [
+        "ring",
+        403,
+        0,
+        86,
+        46,
+        "r"
+       ]
+      ]
+     }
+    ],
+    "pic": {
+     "first": true,
+     "see": []
+    }
+   },
+   "materials": "10 ten rods, 2 cubes, 1 cone",
+   "show": [
+    "10",
+    "30",
+    "60"
+   ],
+   "draw": [
+    [
+     "ring",
+     405,
+     1,
+     82,
+     44,
+     "r"
+    ]
+   ]
+  }
+ }
+}

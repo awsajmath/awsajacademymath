@@ -52,28 +52,22 @@
   "note": "Other right answers: next to the yellow circle, above the purple circle."
  },
  "ido-1": {
-  "goal": "We find: where the blue square is.",
+  "goal": "We find: 2 ways to say where the yellow circle is.",
   "steps": [
-   "Find the blue square.",
+   "Find the yellow circle.",
+   "Look up. The square is above it.",
+   "So the circle is below the square.",
    "Look at each side. What is there?",
-   "So it is between the red triangle and yellow circle."
+   "So it is between the triangle and rectangle."
   ],
-  "why": "Between means 1 shape is on each side.",
+  "why": "We can use a different shape to help.",
   "say": [
-   "Triangle here. Circle here.",
-   "The square is between them."
+   "Below the orange square.",
+   "Between the triangle and the rectangle."
   ],
-  "answer": "The blue square is between the red triangle and the yellow circle.",
-  "pic": {
-   "fp": "85l1qu",
-   "first": true,
-   "see": [],
-   "write": [
-    {"k": "own", "crop": [-2, -2, 414, 284], "marks": [["ring", 149, 19, 112, 112]]},
-    {"k": "own", "crop": [-2, -2, 414, 284], "marks": [["ring", 149, 19, 112, 112], ["arrow", 190, 85, 112, 85, "k"], ["arrow", 222, 85, 298, 85, "k"]]},
-    {"k": "own", "crop": [-2, -2, 414, 284], "marks": [["ring", 149, 19, 112, 112, "b"], ["ring", 11, 18, 128, 114], ["oval", 280, 20, 110, 110]]}
-   ]
-  }
+  "answer": "The yellow circle is below the orange square. It is between the blue triangle and the green rectangle.",
+  "keep": [{"k": "own", "marks": [["oval", 154, 154, 102, 102]]}, {"k": "own", "marks": [["oval", 154, 154, 102, 102], ["arrow", 205, 175, 205, 100, "k"]]}, {"k": "own", "marks": [["oval", 154, 154, 102, 102, "b"], ["ring", 152, 22, 106, 106]]}, {"k": "own", "marks": [["oval", 154, 154, 102, 102], ["arrow", 178, 205, 110, 205, "k"], ["arrow", 232, 205, 300, 205, "k"]]}, {"k": "own", "marks": [["oval", 154, 154, 102, 102, "b"], ["ring", 14, 146, 122, 118], ["ring", 296, 137, 78, 136]]}],
+  "pic": {"first": true, "see": []}
  },
  "pre-0": {
   "goal": "We find: the rectangle.",

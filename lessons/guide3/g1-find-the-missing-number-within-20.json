@@ -174,11 +174,11 @@
   },
   {
    "n": 20,
-   "say": "The whole is 12, so find the missing part.",
-   "ask": "What goes with 9 to make 12?",
+   "say": "Show me what you learned today on your own.",
+   "ask": "Is the ? the whole or a part?",
    "look_for": {
-    "right": "9 + 3 = 12 · ? = 3",
-    "mistake": "Writes 21, adding the 2 numbers."
+    "right": "9 + 7 = 16 · 12 − 3 = 9",
+    "mistake": "Writes 6 in ? − 3 = 9: takes away. The whole is missing, so add."
    }
   },
   {

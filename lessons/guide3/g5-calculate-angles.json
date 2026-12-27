@@ -183,11 +183,11 @@
   },
   {
    "n": 21,
-   "say": "Do the exit ticket on your own, then check how you feel.",
-   "ask": "What is 180 − 58?",
+   "say": "First say the fact: 180° or 360°.",
+   "ask": "Which one is a straight line? Which one is a full turn?",
    "look_for": {
-    "right": "a = 180° − 58° = 122°",
-    "mistake": "Taking from 90°: 32°."
+    "right": "a = 122° · b = 115°",
+    "mistake": "Writes a = 32°: takes 58 from 90, not from 180."
    }
   },
   {

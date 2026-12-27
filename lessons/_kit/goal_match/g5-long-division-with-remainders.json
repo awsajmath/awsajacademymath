@@ -1,0 +1,382 @@
+{
+ "id": "G5_Long_division_with_remainders",
+ "module": "g5_long_division_with_remainders",
+ "gap": "The goal is also to say what the remainder means. The exit asked only for the division.",
+ "new": {
+  "exit-0": {
+   "item": "dict(OLD, prompt=\"834 people go by bus. 1 bus has 18 seats. How many buses are needed?\", work=AN(fr(\"{B} buses\"), \"47\"), a=\"46 r 6, so 47 buses\")",
+   "g": {
+    "intro": "In this problem we find how many buses 834 people need.",
+    "teach": "834 ÷ 18 = 46 r 6. 46 buses are full. The 6 people left need 1 more bus: 47.",
+    "how": [
+     "83 ÷ 18 = 4, 11 left. Bring down 4: 114.",
+     "114 ÷ 18 = 6, 6 left: 46 r 6.",
+     "The 6 are people. They need a bus too.",
+     "46 + 1 = 47 buses."
+    ],
+    "say": "The 6 left are *people*. / They need a bus too. | 834 ÷ 18 = [46 r 6]. / We need [47] buses.",
+    "tier": "Smaller: 20 people, 6 seats on 1 bus. 3 r 2, so 4 buses.",
+    "watch": "Writing 46 buses. Response: “Where do the last 6 people sit?”",
+    "concrete": [
+     "Take 20 counters (people) and cups (buses).",
+     "Put 6 in each cup: 3 full cups and 2 left.",
+     "The 2 left need 1 more cup: 4. Now do the same with 834 and 18."
+    ],
+    "visual": [
+     "Write the multiples of 18: 18, 36, 54, 72, 90, 108.",
+     "Draw 46 full buses as 1 long bar, then 1 bus with 6 people."
+    ],
+    "words": "What are the 6 that are left? What do they need?",
+    "best": [
+     {
+      "k": "column",
+      "op": "÷",
+      "a": 834,
+      "b": 18,
+      "mode": "steps"
+     },
+     {
+      "k": "equalgroups",
+      "groups": 46,
+      "each": 18,
+      "total": 834,
+      "remainder": 6,
+      "item": "people"
+     },
+     {
+      "k": "pvchart",
+      "digits": "834",
+      "cols": [
+       "H",
+       "T",
+       "O"
+      ]
+     }
+    ]
+   },
+   "g3": {
+    "say": "Show me what you learned today.",
+    "ask": "What does the remainder mean here?",
+    "right": "46 r 6, so 47 buses",
+    "mistake": "Writes 46 buses: leaves out the 6 people who are left."
+   },
+   "steps": {
+    "goal": "We find: how many buses 834 people need.",
+    "steps": [
+     "18 does not go into 8. Use 83: 18 × 4 = 72. Write 4 in the tens.",
+     "83 − 72 = 11. Bring down the 4: 114.",
+     "18 × 6 = 108. Write 6 in the ones. 114 − 108 = 6 left.",
+     "834 ÷ 18 = 46 r 6. 46 buses are full. 6 people have no seat.",
+     "So 46 + 1 = 47. 47 buses are needed."
+    ],
+    "why": "Everyone needs a seat. The 6 people who are left need 1 more bus.",
+    "say": [
+     "46 buses are full.",
+     "6 people are left.",
+     "They need 1 more bus."
+    ],
+    "answer": "834 ÷ 18 = 46 r 6. 47 buses are needed.",
+    "keep": [
+     {
+      "k": "tab",
+      "head": [
+       "",
+       "H",
+       "T",
+       "O"
+      ],
+      "rows": [
+       [
+        "answer",
+        "",
+        "4",
+        ""
+       ],
+       [
+        "18 )",
+        "8",
+        "3",
+        "4"
+       ],
+       [
+        "− 18 × 4",
+        "7",
+        "2",
+        ""
+       ]
+      ],
+      "first": true
+     },
+     {
+      "k": "tab",
+      "head": [
+       "",
+       "H",
+       "T",
+       "O"
+      ],
+      "rows": [
+       [
+        "answer",
+        "",
+        "4",
+        ""
+       ],
+       [
+        "18 )",
+        "8",
+        "3",
+        "4"
+       ],
+       [
+        "− 18 × 4",
+        "7",
+        "2",
+        ""
+       ],
+       [
+        "",
+        "1",
+        "1",
+        "4"
+       ]
+      ],
+      "first": true
+     },
+     {
+      "k": "tab",
+      "head": [
+       "",
+       "H",
+       "T",
+       "O"
+      ],
+      "rows": [
+       [
+        "answer",
+        "",
+        "4",
+        "6"
+       ],
+       [
+        "18 )",
+        "8",
+        "3",
+        "4"
+       ],
+       [
+        "− 18 × 4",
+        "7",
+        "2",
+        ""
+       ],
+       [
+        "",
+        "1",
+        "1",
+        "4"
+       ],
+       [
+        "− 18 × 6",
+        "1",
+        "0",
+        "8"
+       ],
+       [
+        "left",
+        "",
+        "",
+        "6"
+       ]
+      ],
+      "first": true
+     },
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "parts": [
+         [
+          70,
+          "46 full buses",
+          "b"
+         ],
+         [
+          22,
+          "6 left",
+          "y"
+         ]
+        ],
+        "top": "834 people"
+       }
+      ]
+     },
+     [
+      {
+       "k": "bar",
+       "rows": [
+        {
+         "parts": [
+          [
+           70,
+           "46 full buses",
+           "b"
+          ],
+          [
+           22,
+           "1 more",
+           "g"
+          ]
+         ],
+         "top": "834 people"
+        }
+       ]
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "eq",
+         "46 + 1 = {b:47} buses",
+         36
+        ]
+       ]
+      }
+     ]
+    ]
+   },
+   "line": "46 r 6, so 47 buses: divides, then says what the remainder means.",
+   "materials": "squared paper, 20 counters, 4 cups",
+   "draw": [
+    [
+     "t",
+     134,
+     134,
+     "7",
+     "r",
+     45.0
+    ],
+    [
+     "t",
+     186,
+     134,
+     "2",
+     "r",
+     45.0
+    ],
+    [
+     "t",
+     134,
+     186,
+     "1",
+     "r",
+     45.0
+    ],
+    [
+     "t",
+     186,
+     186,
+     "1",
+     "r",
+     45.0
+    ],
+    [
+     "t",
+     238,
+     186,
+     "4",
+     "r",
+     45.0
+    ],
+    [
+     "t",
+     134,
+     238,
+     "1",
+     "r",
+     45.0
+    ],
+    [
+     "t",
+     186,
+     238,
+     "0",
+     "r",
+     45.0
+    ],
+    [
+     "t",
+     238,
+     238,
+     "8",
+     "r",
+     45.0
+    ],
+    [
+     "t",
+     238,
+     290,
+     "6",
+     "r",
+     45.0
+    ],
+    [
+     "t",
+     82,
+     134,
+     "−",
+     "r",
+     45.0
+    ],
+    [
+     "t",
+     82,
+     238,
+     "−",
+     "r",
+     45.0
+    ],
+    [
+     "line",
+     108,
+     160,
+     212,
+     160,
+     "r"
+    ],
+    [
+     "line",
+     108,
+     264,
+     264,
+     264,
+     "r"
+    ],
+    [
+     "t",
+     186,
+     30,
+     "4",
+     "r",
+     45
+    ],
+    [
+     "t",
+     238,
+     30,
+     "6",
+     "r",
+     45
+    ],
+    [
+     "t",
+     342,
+     30,
+     "6",
+     "r",
+     45
+    ]
+   ]
+  }
+ }
+}

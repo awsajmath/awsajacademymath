@@ -344,22 +344,22 @@
   "seePics": [-1, {"k": "angle", "angles": [{"parts": [[90, "90°"]], "t": "right angle"}, {"parts": [[89, "89°"]], "t": "89°: ?"}, {"parts": [[180, "180°"]], "t": "straight line"}]}, [{"k": "angle", "angles": [{"parts": [[90, "90°"]], "t": "right angle"}, {"parts": [[89, "89°"]], "t": "89°: ?"}, {"parts": [[180, "180°"]], "t": "straight line"}]}, {"k": "gk", "p": [["opt", ["acute", "right", "obtuse", "reflex"], {"per": 4}]]}]]
  },
  "exit-0": {
-  "asks": {"n": 5, "3": "Is 122° more or less than a straight line?"},
-  "goal": "We decide: the type of a 122° angle.",
+  "asks": {"n": 4, "2": "Is 75° more or less than a right angle?"},
+  "goal": "We find: the size of the angle and its type.",
   "steps": [
-   "A right angle is 90°. A straight line is 180°.",
-   "Compare 122° with 90°: 122° is more.",
-   "Compare 122° with 180°: 122° is less.",
-   "So 122° is obtuse. Circle obtuse."
+   "Find the 0 on the right. Use the scale that starts at that 0.",
+   "Count up in 10s along that scale. The arm is halfway between 70 and 80: 75°.",
+   "Compare 75° with a right angle, 90°. It is less than 90°.",
+   "So the angle is 75°. It is acute."
   ],
-  "why": "An obtuse angle is more than 90° and less than 180°.",
+  "why": "Acute is less than 90°. Obtuse is between 90° and 180°.",
   "say": [
-   "Compare with 90°.",
-   "122 is more than 90.",
-   "122° is obtuse."
+   "I start at the 0.",
+   "The angle is 75°.",
+   "Less than 90°: acute."
   ],
-  "answer": "Obtuse. 122° is more than 90°.",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the card."
+  "answer": "The angle is 75°. It is acute.",
+  "keep": [{"k": "angle", "parts": [[75, "?"]], "from": 0, "prot": true}, {"k": "angle", "parts": [[75, "75°"]], "from": 0, "prot": true}, {"k": "angle", "angles": [{"parts": [[75, "75°"]], "t": "75°: ?"}, {"parts": [[90, "90°"]], "t": "right angle"}]}, [{"k": "angle", "angles": [{"parts": [[75, "75°"]], "t": "acute"}]}, {"k": "gk", "p": [["opt", [["acute", "now"], "right", "obtuse", "reflex"], {"per": 4, "z": 34}]]}]]
  },
  "youdo-7": {
   "asks": {"n": 5, "1": "Is 140° smaller or bigger than a square corner?"},

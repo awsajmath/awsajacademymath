@@ -184,10 +184,10 @@
   {
    "n": 21,
    "say": "Do the exit ticket on your own, then check how you feel.",
-   "ask": "What fraction is blue?",
+   "ask": "How many parts are in each whole?",
    "look_for": {
-    "right": "5; 2/5",
-    "mistake": "Writes 2/3: uses green as the whole, not 2 + 3 = 5."
+    "right": "Blue is 3/10. red : white = 5 : 3",
+    "mistake": "Writes 3/7 for blue: uses the green parts as the whole."
    }
   },
   {

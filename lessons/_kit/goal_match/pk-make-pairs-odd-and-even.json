@@ -1,0 +1,382 @@
+{
+ "id": "PK_Make_pairs_odd_and_even",
+ "module": "pk_make_pairs_odd_and_even",
+ "gap": "The Exit showed only 6 cubes, and Show answer circled even and odd. All easy You Do problems asked only for pairs.",
+ "swap": [
+  [
+   "youdo-2",
+   "youdo-5"
+  ]
+ ],
+ "new": {
+  "exit-0": {
+   "item": "dict(OLD, prompt=\"Make pairs. Circle the even group. Which is odd?\", svg=side(tenframe(5, \"cube\", s=60, order=\"pair\"), tenframe(8, \"cube\", s=60, order=\"pair\"), gap=50), a=\"8 is even: the group on the right. “5 is odd. One is left over.”\")",
+   "g": {
+    "intro": "In this problem we make pairs in 2 groups.",
+    "teach": "All have a partner: even. One is left over: odd.",
+    "how": [
+     "Make pairs in each group.",
+     "No cube is left over: 8 is even. Circle it.",
+     "1 cube is left over: 5 is odd."
+    ],
+    "say": "All have a partner: / [8] is *even*. | One left over: / [5] is *odd*.",
+    "tier": "4 cubes and 3 cubes first. Which has 1 left over?",
+    "watch": "Circling the group of 5. Response: “Make the pairs. Is 1 cube left over?”",
+    "concrete": [
+     "Put out 5 cubes and 8 cubes.",
+     "Make pairs in each group.",
+     "Look for the cube with no partner."
+    ],
+    "visual": [
+     "Draw a loop around each pair.",
+     "Point to the cube with no partner."
+    ],
+    "words": "Which group is even? Which group is odd? How do you know?",
+    "best": [
+     {
+      "k": "counters",
+      "n": 8,
+      "color": "red",
+      "rows": 2
+     },
+     {
+      "k": "counters",
+      "n": 5,
+      "color": "red",
+      "rows": 2
+     },
+     {
+      "k": "matchline",
+      "a": 3,
+      "b": 2,
+      "kind_a": "counter",
+      "kind_b": "counter"
+     }
+    ]
+   },
+   "g3": {
+    "say": "Make pairs in both groups.",
+    "ask": "Which group is even? Which is odd?",
+    "right": "8 is even: circled. “5 is odd. One is left over.”",
+    "mistake": "Circles 5: does not look for the one left over."
+   },
+   "steps": {
+    "goal": "We find: which group is even and which group is odd.",
+    "steps": [
+     "Loop the pairs. 5 cubes: 2 pairs.",
+     "1 cube is left over. Is 5 odd or even?",
+     "5 is odd. Now loop the 8 cubes.",
+     "So 8 is even. 4 pairs, none left over."
+    ],
+    "why": "Even: all have a partner. Odd: 1 is left over.",
+    "say": [
+     "5: one left over. Odd.",
+     "8: all have a partner. Even."
+    ],
+    "answer": "8 is even: 4 pairs. 5 is odd: 2 pairs and 1 left over.",
+    "pic": {
+     "first": true,
+     "see": []
+    },
+    "keep": [
+     {
+      "k": "own",
+      "marks": [
+       [
+        "ring",
+        9,
+        8,
+        50,
+        112,
+        "y"
+       ],
+       [
+        "ring",
+        69,
+        8,
+        50,
+        112,
+        "y"
+       ]
+      ],
+      "crop": [
+       -8,
+       -8,
+       682,
+       176.0
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "ring",
+        9,
+        8,
+        50,
+        112,
+        "y"
+       ],
+       [
+        "ring",
+        69,
+        8,
+        50,
+        112,
+        "y"
+       ],
+       [
+        "ring",
+        129,
+        9,
+        50,
+        50,
+        "r"
+       ]
+      ],
+      "crop": [
+       -8,
+       -8,
+       682,
+       176.0
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "ring",
+        9,
+        8,
+        50,
+        112,
+        "y"
+       ],
+       [
+        "ring",
+        69,
+        8,
+        50,
+        112,
+        "y"
+       ],
+       [
+        "ring",
+        129,
+        9,
+        50,
+        50,
+        "r"
+       ],
+       [
+        "t",
+        154,
+        146,
+        "odd",
+        "k",
+        30
+       ],
+       [
+        "ring",
+        367,
+        8,
+        50,
+        112,
+        "y"
+       ],
+       [
+        "ring",
+        427,
+        8,
+        50,
+        112,
+        "y"
+       ],
+       [
+        "ring",
+        487,
+        8,
+        50,
+        112,
+        "y"
+       ],
+       [
+        "ring",
+        547,
+        8,
+        50,
+        112,
+        "y"
+       ]
+      ],
+      "crop": [
+       -8,
+       -8,
+       682,
+       176.0
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "ring",
+        9,
+        8,
+        50,
+        112,
+        "y"
+       ],
+       [
+        "ring",
+        69,
+        8,
+        50,
+        112,
+        "y"
+       ],
+       [
+        "ring",
+        129,
+        9,
+        50,
+        50,
+        "r"
+       ],
+       [
+        "t",
+        154,
+        146,
+        "odd",
+        "k",
+        30
+       ],
+       [
+        "ring",
+        367,
+        8,
+        50,
+        112,
+        "y"
+       ],
+       [
+        "ring",
+        427,
+        8,
+        50,
+        112,
+        "y"
+       ],
+       [
+        "ring",
+        487,
+        8,
+        50,
+        112,
+        "y"
+       ],
+       [
+        "ring",
+        547,
+        8,
+        50,
+        112,
+        "y"
+       ],
+       [
+        "ring",
+        354,
+        -4,
+        316,
+        136,
+        "b"
+       ],
+       [
+        "t",
+        512,
+        150,
+        "even",
+        "b",
+        30
+       ]
+      ],
+      "crop": [
+       -8,
+       -8,
+       682,
+       176.0
+      ]
+     }
+    ]
+   },
+   "materials": "13 cubes",
+   "draw": [
+    [
+     "ring",
+     9,
+     8,
+     50,
+     112,
+     "y"
+    ],
+    [
+     "ring",
+     69,
+     8,
+     50,
+     112,
+     "y"
+    ],
+    [
+     "ring",
+     367,
+     8,
+     50,
+     112,
+     "y"
+    ],
+    [
+     "ring",
+     427,
+     8,
+     50,
+     112,
+     "y"
+    ],
+    [
+     "ring",
+     487,
+     8,
+     50,
+     112,
+     "y"
+    ],
+    [
+     "ring",
+     547,
+     8,
+     50,
+     112,
+     "y"
+    ],
+    [
+     "ring",
+     129,
+     9,
+     50,
+     50,
+     "r"
+    ],
+    [
+     "ring",
+     354,
+     -4,
+     316,
+     136,
+     "r"
+    ]
+   ],
+   "line": "Makes pairs, circles 8 for even and says 5 is odd."
+  }
+ }
+}

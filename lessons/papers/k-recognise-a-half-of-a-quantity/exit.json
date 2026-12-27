@@ -21,24 +21,24 @@
   {
    "id": "K_Recognise_a_half_of_a_quantity-exit-1",
    "n": 1,
-   "prompt": "12 grapes are split into 2 groups of 6. Is each group half?",
+   "prompt": "Which shows halves? Circle A or B.",
    "kind": "text",
-   "answer_line": "Yes No",
-   "read_aloud": "Say: \"12 grapes are split into 2 groups of 6. Is each group half?\" Point to the picture.",
+   "answer_line": "A B\nEach group is half of ⟦12⟧.",
+   "read_aloud": "Say: \"Which shows halves? Circle A or B.\" Point to the picture.",
    "ccss": "",
    "source_lesson": {
     "title": "Recognize a half of a quantity",
     "url": "lessons/k-recognise-a-half-of-a-quantity/",
     "problem": "Exit 1"
    },
-   "answer": "Yes. 2 equal groups of 6.",
-   "answer_full": "Yes. 2 equal groups of 6.",
-   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 580 70\" width=\"580\" height=\"70\"><circle cx=\"28.0\" cy=\"34.0\" r=\"15.1\" fill=\"#7cc16b\" stroke=\"#222\" stroke-width=\"2.2\"/><circle cx=\"74.0\" cy=\"34.0\" r=\"15.1\" fill=\"#7cc16b\" stroke=\"#222\" stroke-width=\"2.2\"/><circle cx=\"120.0\" cy=\"34.0\" r=\"15.1\" fill=\"#7cc16b\" stroke=\"#222\" stroke-width=\"2.2\"/><circle cx=\"166.0\" cy=\"34.0\" r=\"15.1\" fill=\"#7cc16b\" stroke=\"#222\" stroke-width=\"2.2\"/><circle cx=\"212.0\" cy=\"34.0\" r=\"15.1\" fill=\"#7cc16b\" stroke=\"#222\" stroke-width=\"2.2\"/><circle cx=\"258.0\" cy=\"34.0\" r=\"15.1\" fill=\"#7cc16b\" stroke=\"#222\" stroke-width=\"2.2\"/><rect x=\"4.0\" y=\"8\" width=\"278.0\" height=\"52\" rx=\"26.0\" fill=\"none\" stroke=\"#d12f2f\" stroke-width=\"3.4\"/><circle cx=\"322.0\" cy=\"34.0\" r=\"15.1\" fill=\"#7cc16b\" stroke=\"#222\" stroke-width=\"2.2\"/><circle cx=\"368.0\" cy=\"34.0\" r=\"15.1\" fill=\"#7cc16b\" stroke=\"#222\" stroke-width=\"2.2\"/><circle cx=\"414.0\" cy=\"34.0\" r=\"15.1\" fill=\"#7cc16b\" stroke=\"#222\" stroke-width=\"2.2\"/><circle cx=\"460.0\" cy=\"34.0\" r=\"15.1\" fill=\"#7cc16b\" stroke=\"#222\" stroke-width=\"2.2\"/><circle cx=\"506.0\" cy=\"34.0\" r=\"15.1\" fill=\"#7cc16b\" stroke=\"#222\" stroke-width=\"2.2\"/><circle cx=\"552.0\" cy=\"34.0\" r=\"15.1\" fill=\"#7cc16b\" stroke=\"#222\" stroke-width=\"2.2\"/><rect x=\"298.0\" y=\"8\" width=\"278.0\" height=\"52\" rx=\"26.0\" fill=\"none\" stroke=\"#d12f2f\" stroke-width=\"3.4\"/></svg>",
-   "work": "<p class=\"choices\"><span class=\"ch\">Yes</span><span class=\"ch\">No</span></p>",
+   "answer": "A. Each group is half of 12.",
+   "answer_full": "A. Each group is half of 12.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 646.0 158.0\" width=\"646.0\" height=\"158.0\"><g transform=\"translate(60.0,4.0)\"><circle data-cell=\"0\" cx=\"28.0\" cy=\"34.0\" r=\"15.1\" fill=\"#7cc16b\" stroke=\"#222\" stroke-width=\"2.2\"/><circle data-cell=\"0\" cx=\"74.0\" cy=\"34.0\" r=\"15.1\" fill=\"#7cc16b\" stroke=\"#222\" stroke-width=\"2.2\"/><circle data-cell=\"0\" cx=\"120.0\" cy=\"34.0\" r=\"15.1\" fill=\"#7cc16b\" stroke=\"#222\" stroke-width=\"2.2\"/><circle data-cell=\"0\" cx=\"166.0\" cy=\"34.0\" r=\"15.1\" fill=\"#7cc16b\" stroke=\"#222\" stroke-width=\"2.2\"/><circle data-cell=\"0\" cx=\"212.0\" cy=\"34.0\" r=\"15.1\" fill=\"#7cc16b\" stroke=\"#222\" stroke-width=\"2.2\"/><circle data-cell=\"0\" cx=\"258.0\" cy=\"34.0\" r=\"15.1\" fill=\"#7cc16b\" stroke=\"#222\" stroke-width=\"2.2\"/><rect data-cell=\"0\" x=\"4.0\" y=\"8\" width=\"278.0\" height=\"52\" rx=\"26.0\" fill=\"none\" stroke=\"#d12f2f\" stroke-width=\"3.4\"/><circle data-cell=\"0\" cx=\"322.0\" cy=\"34.0\" r=\"15.1\" fill=\"#7cc16b\" stroke=\"#222\" stroke-width=\"2.2\"/><circle data-cell=\"0\" cx=\"368.0\" cy=\"34.0\" r=\"15.1\" fill=\"#7cc16b\" stroke=\"#222\" stroke-width=\"2.2\"/><circle data-cell=\"0\" cx=\"414.0\" cy=\"34.0\" r=\"15.1\" fill=\"#7cc16b\" stroke=\"#222\" stroke-width=\"2.2\"/><circle data-cell=\"0\" cx=\"460.0\" cy=\"34.0\" r=\"15.1\" fill=\"#7cc16b\" stroke=\"#222\" stroke-width=\"2.2\"/><circle data-cell=\"0\" cx=\"506.0\" cy=\"34.0\" r=\"15.1\" fill=\"#7cc16b\" stroke=\"#222\" stroke-width=\"2.2\"/><circle data-cell=\"0\" cx=\"552.0\" cy=\"34.0\" r=\"15.1\" fill=\"#7cc16b\" stroke=\"#222\" stroke-width=\"2.2\"/><rect data-cell=\"0\" x=\"298.0\" y=\"8\" width=\"278.0\" height=\"52\" rx=\"26.0\" fill=\"none\" stroke=\"#d12f2f\" stroke-width=\"3.4\"/></g><text x=\"26.0\" y=\"53.4\" font-family=\"Andika, sans-serif\" font-size=\"40\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">A</text><g transform=\"translate(60.0,84.0)\"><circle data-cell=\"0\" cx=\"28.0\" cy=\"34.0\" r=\"15.1\" fill=\"#7cc16b\" stroke=\"#222\" stroke-width=\"2.2\"/><circle data-cell=\"0\" cx=\"74.0\" cy=\"34.0\" r=\"15.1\" fill=\"#7cc16b\" stroke=\"#222\" stroke-width=\"2.2\"/><circle data-cell=\"0\" cx=\"120.0\" cy=\"34.0\" r=\"15.1\" fill=\"#7cc16b\" stroke=\"#222\" stroke-width=\"2.2\"/><circle data-cell=\"0\" cx=\"166.0\" cy=\"34.0\" r=\"15.1\" fill=\"#7cc16b\" stroke=\"#222\" stroke-width=\"2.2\"/><circle data-cell=\"0\" cx=\"212.0\" cy=\"34.0\" r=\"15.1\" fill=\"#7cc16b\" stroke=\"#222\" stroke-width=\"2.2\"/><circle data-cell=\"0\" cx=\"258.0\" cy=\"34.0\" r=\"15.1\" fill=\"#7cc16b\" stroke=\"#222\" stroke-width=\"2.2\"/><circle data-cell=\"0\" cx=\"304.0\" cy=\"34.0\" r=\"15.1\" fill=\"#7cc16b\" stroke=\"#222\" stroke-width=\"2.2\"/><circle data-cell=\"0\" cx=\"350.0\" cy=\"34.0\" r=\"15.1\" fill=\"#7cc16b\" stroke=\"#222\" stroke-width=\"2.2\"/><rect data-cell=\"0\" x=\"4.0\" y=\"8\" width=\"370.0\" height=\"52\" rx=\"26.0\" fill=\"none\" stroke=\"#d12f2f\" stroke-width=\"3.4\"/><circle data-cell=\"0\" cx=\"414.0\" cy=\"34.0\" r=\"15.1\" fill=\"#7cc16b\" stroke=\"#222\" stroke-width=\"2.2\"/><circle data-cell=\"0\" cx=\"460.0\" cy=\"34.0\" r=\"15.1\" fill=\"#7cc16b\" stroke=\"#222\" stroke-width=\"2.2\"/><circle data-cell=\"0\" cx=\"506.0\" cy=\"34.0\" r=\"15.1\" fill=\"#7cc16b\" stroke=\"#222\" stroke-width=\"2.2\"/><circle data-cell=\"0\" cx=\"552.0\" cy=\"34.0\" r=\"15.1\" fill=\"#7cc16b\" stroke=\"#222\" stroke-width=\"2.2\"/><rect data-cell=\"0\" x=\"390.0\" y=\"8\" width=\"186.0\" height=\"52\" rx=\"26.0\" fill=\"none\" stroke=\"#d12f2f\" stroke-width=\"3.4\"/></g><text x=\"26.0\" y=\"133.4\" font-family=\"Andika, sans-serif\" font-size=\"40\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">B</text></svg>",
+   "work": "<p class=\"choices\"><span class=\"ch\">A</span><span class=\"ch\">B</span></p><p class=\"frame\">Each group is half of <span class=\"box\" data-an=\"12\"></span>.</p>",
    "teacher": {
-    "introduce": "In this problem 12 grapes in 2 groups of 6.",
-    "ell": "Read the problem aloud.",
-    "tier2": "No prompting."
+    "introduce": "In this problem we find the halves.",
+    "ell": "Students say: “Halves are / 2 *equal* groups. | 6 and 6 are equal. / I circle [A]. | Each group / is half of [12].”",
+    "tier2": "Show 2 and 2, then 3 and 1. Which shows halves?"
    }
   },
   {

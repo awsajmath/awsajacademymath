@@ -498,45 +498,44 @@
  "exit-0": {
   "goal": "We find: how much the heart rate falls.",
   "steps": [
-   "Read the 2 heart rates: 100 at minute 8 and 95 at minute 9.",
-   "Mark 100 and 95 on a number line. 95 is less, so the heart rate falls.",
-   "Subtract to find how much it falls: 100 − 95.",
+   "Minute 8: go up to the point. Go across to the side: 100.",
+   "Minute 9: go up to the point. Go across: halfway between 90 and 100. It is 95.",
+   "The line goes down. Subtract: 100 − 95.",
    "So 100 − 95 = 5. The heart rate falls by 5."
   ],
-  "why": "The difference between the 2 numbers tells how much it falls.",
+  "why": "The difference between the 2 readings tells how much it falls.",
   "say": [
-   "100 at minute 8.",
-   "95 at minute 9.",
-   "100 − 95 = 5."
+   "Minute 8 is 100.",
+   "Minute 9 is 95.",
+   "It falls by 5."
   ],
-  "answer": "100 − 95 = 5.",
-  "keep": [{"k": "tab", "head": ["minute", "heart rate"], "rows": [["8", "100"], ["9", "95"]]}, {"k": "line", "lo": 90, "hi": 102, "step": 1, "lab": [90, 95, 100], "pts": [[100, "minute 8", "r"], [95, "minute 9", "b"]]}, [{"k": "line", "lo": 90, "hi": 102, "step": 1, "lab": [90, 95, 100], "pts": [[100, "", "r"], [95, "", "b"]], "jumps": [[100, 95, "?"]]}, {"k": "eq", "rows": ["100 − 95 = ?"]}], [{"k": "line", "lo": 90, "hi": 102, "step": 1, "lab": [90, 95, 100], "pts": [[100, "", "r"], [95, "", "b"]], "jumps": [[100, 95, "− 5"]]}, {"k": "eq", "rows": ["100 − 95 = 5"]}]],
-  "pic": {"fp": "1ug812j", "make": [
-    ["Each cube is 5 beats. Make 100 for minute 8: 20 cubes.", {"k": "bar", "rows": [{"n": [20, 5, "5", "o"], "lab": "minute 8", "top": "100"}]}],
-    ["Make 95 for minute 9: 19 cubes.", {"k": "bar", "rows": [{"n": [20, 5, "5", "o"], "lab": "minute 8", "top": "100"}, {"n": [19, 5, "5", "g"], "lab": "minute 9", "top": "95"}]}],
-    ["Line up the 2 rows. How much longer is minute 8?", {"k": "bar", "rows": [{"n": [20, 5, "5", "o"], "lab": "minute 8", "top": "100"}, {"parts": [[5, "5", "g"], [5, "5", "g"], [5, "5", "g"], [5, "5", "g"], [5, "5", "g"], [5, "5", "g"], [5, "5", "g"], [5, "5", "g"], [5, "5", "g"], [5, "5", "g"], [5, "5", "g"], [5, "5", "g"], [5, "5", "g"], [5, "5", "g"], [5, "5", "g"], [5, "5", "g"], [5, "5", "g"], [5, "5", "g"], [5, "5", "g"], [5, "", "w", "d"]], "lab": "minute 9", "under": [[19, 19, "?"]]}]}]], "see": [
-    ["Read the 2 heart rates.", {"k": "tab", "rows": [["8", "100"], ["9", "95"]], "head": ["minute", "heart rate"]}],
-    ["Mark 100 on a number line. Where is 95?", {"k": "line", "lo": 90, "hi": 102, "step": 1, "lab": [90, 100], "pts": [[100, "minute 8", "r"]], "ask": [95]}],
-    ["95 is less than 100, so the heart rate falls. Jump back.", {"k": "line", "lo": 90, "hi": 102, "step": 1, "lab": [90, 95, 100], "pts": [[100, "minute 8", "r"], [95, "minute 9", "b"]], "jumps": [[100, 95, "?", "b"]]}],
-    ["So subtract. Write how much it falls.", [{"k": "line", "lo": 90, "hi": 102, "step": 1, "lab": [90, 95, 100], "pts": [[100, "minute 8", "r"], [95, "minute 9", "b"]], "jumps": [[100, 95, "?", "b"]]}, {"k": "eq", "rows": ["100 − 95 = ?"]}]]]}
+  "answer": "100 − 95 = 5. It falls by 5.",
+  "keep": [{"k": "own", "marks": [["line", 441.2, 198, 441.2, 63, "b"], ["line", 441.2, 63, 133.8, 63, "b"], ["dot", 441.2, 63, "b"]]}, {"k": "own", "marks": [["line", 518, 198, 518, 69.8, "b"], ["line", 518, 69.8, 133.8, 69.8, "b"], ["dot", 518, 69.8, "b"]]}, [{"k": "own", "marks": [["ring", 420, 42, 118, 48, "r"]], "h": 260}, {"k": "eq", "rows": ["100 − 95 = ?"]}], [{"k": "own", "marks": [["ring", 420, 42, 118, 48, "r"]], "h": 260}, {"k": "eq", "rows": ["100 − 95 = 5"]}]],
+  "pic": {"first": true, "see": []},
+  "boxes": [
+   "100",
+   "95",
+   "5"
+  ]
  },
  "exit-1": {
-  "asks": {"n": 5, "3": "Is there a point between 2 and 3 minutes?"},
-  "goal": "We decide: can we read the exact heart rate at 2 and a half minutes?",
+  "asks": {"n": 4, "2": "Is there a point at 4 and a half minutes?"},
+  "goal": "We decide: can we read the exact heart rate at 4 and a half minutes?",
   "steps": [
-   "Look at the heart rate graph. There is a point at each full minute.",
-   "Find the points at 2 minutes and at 3 minutes.",
-   "2 and a half minutes is between them. There is no point there.",
-   "So circle No. There is no point at 2 and a half minutes. We can only estimate."
+   "Look at the graph. There is a point at each full minute.",
+   "Find the points at 4 minutes and at 5 minutes.",
+   "4 and a half minutes is between them. There is no point there.",
+   "So circle No. There is no point there. We can only estimate."
   ],
   "why": "The line between 2 points only shows about how it changed.",
   "say": [
    "There is a point at each minute.",
-   "No point at 2 and a half.",
+   "No point at 4 and a half.",
    "We can only estimate."
   ],
   "answer": "No. There is no point there, so we can only estimate.",
-  "keep": [{"k": "cards", "items": ["Yes", "No"]}, {"k": "chart", "as": "line", "max": 120, "step": 20, "xl": "time (minutes)", "yl": "heart rate", "cats": ["0", "1", "2", "3", "4", "5"], "vals": [60, 70, 75, 85, 100, 110]}, {"k": "chart", "as": "line", "max": 120, "step": 20, "xl": "time (minutes)", "yl": "heart rate", "cats": ["0", "1", "2", "3", "4", "5"], "vals": [60, 70, 75, 85, 100, 110], "hl": [2, 3]}, [{"k": "line", "lo": 2, "hi": 3, "step": 0.5, "lab": [2, 3], "pts": [[2, "point", "b"], [3, "point", "b"]], "ask": [2.5]}], [{"k": "chart", "as": "line", "max": 120, "step": 20, "xl": "time (minutes)", "yl": "heart rate", "cats": ["0", "1", "2", "3", "4", "5"], "vals": [60, 70, 75, 85, 100, 110], "hl": [2, 3], "h": 230}, {"k": "cards", "items": ["Yes", "No"], "now": [1], "dim": [0]}]]
+  "keep": [{"k": "chart", "as": "line", "max": 120, "step": 20, "xl": "time (minutes)", "yl": "heart rate", "cats": ["4", "5", "6", "7", "8", "9"], "vals": [100, 110, 110, 110, 100, 95]}, {"k": "chart", "as": "line", "max": 120, "step": 20, "xl": "time (minutes)", "yl": "heart rate", "cats": ["4", "5", "6", "7", "8", "9"], "vals": [100, 110, 110, 110, 100, 95], "hl": [0, 1]}, {"k": "line", "lo": 4, "hi": 5, "step": 0.5, "lab": [4, 5], "pts": [[4, "point", "b"], [5, "point", "b"]], "ask": [4.5]}, [{"k": "line", "lo": 4, "hi": 5, "step": 0.5, "lab": [4, 5], "pts": [[4, "point", "b"], [5, "point", "b"]], "ask": [4.5]}, {"k": "cards", "items": ["Yes", "No"], "now": [1]}]],
+  "pic": {"first": true, "see": []}
  },
  "youdo-8": {
   "goal": "We decide: is the sunflower 40 cm at week 2?",

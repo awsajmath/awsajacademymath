@@ -84,11 +84,11 @@
   },
   {
    "n": 10,
-   "say": "Change 1 L to 1,000 mL first.",
-   "ask": "How much water is left?",
+   "say": "This has 2 steps. First the cups, then what is left.",
+   "ask": "What do we find first?",
    "look_for": {
-    "right": "600 mL (1 L = 1,000 mL)",
-    "mistake": "Writes 399: takes 1 from 400, mixes up L and mL."
+    "right": "700 mL (2 × 150 = 300, 1,000 − 300 = 700)",
+    "mistake": "Writes 300 mL: finds the cups and stops."
    }
   },
   {
@@ -177,7 +177,7 @@
    "say": "Work alone and show me what you learned today.",
    "ask": "How much juice is left?",
    "look_for": {
-    "right": "1: 400 mL (3 × 200 = 600, 1,000 − 600 = 400) · 2: 6:55 a.m.",
+    "right": "1: 400 mL (3 × 200 = 600, 1,000 − 600 = 400) · 2: 9:55 a.m.",
     "mistake": "Writes 997: takes 3 from 1,000 instead of 600 mL."
    }
   },

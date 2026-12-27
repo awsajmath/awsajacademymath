@@ -45,25 +45,24 @@
   {
    "id": "G3_Comparison_sum_and_difference-exit-2",
    "n": 2,
-   "prompt": "How many hours of sun on Monday and Tuesday in all?",
-   "kind": "number",
-   "answer_line": "___ hours",
-   "read_aloud": "Say: \"How many hours of sun on Monday and Tuesday in all?\" Point to the picture.",
+   "prompt": "How many points in all?",
+   "kind": "text",
+   "answer_line": "⟦21⟧ points",
+   "read_aloud": "Say: \"How many points in all?\" Point to the picture.",
    "ccss": "3.MD.B.3",
    "source_lesson": {
     "title": "Comparison, sum and difference",
     "url": "lessons/g3-comparison-sum-and-difference/",
     "problem": "Exit 2"
    },
-   "answer": "11",
-   "answer_full": "11",
-   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 586 302\" width=\"586\" height=\"302\"><line x1=\"96\" y1=\"248.0\" x2=\"578\" y2=\"248.0\" stroke=\"#b9c6d3\" stroke-width=\"1.6\"/><text x=\"86.0\" y=\"260.2\" font-family=\"Andika, sans-serif\" font-size=\"34\" font-weight=\"400\" fill=\"#222\" text-anchor=\"end\">0</text><line x1=\"96\" y1=\"190.5\" x2=\"578\" y2=\"190.5\" stroke=\"#b9c6d3\" stroke-width=\"1.6\"/><text x=\"86.0\" y=\"202.7\" font-family=\"Andika, sans-serif\" font-size=\"34\" font-weight=\"400\" fill=\"#222\" text-anchor=\"end\">2</text><line x1=\"96\" y1=\"133.0\" x2=\"578\" y2=\"133.0\" stroke=\"#b9c6d3\" stroke-width=\"1.6\"/><text x=\"86.0\" y=\"145.2\" font-family=\"Andika, sans-serif\" font-size=\"34\" font-weight=\"400\" fill=\"#222\" text-anchor=\"end\">4</text><line x1=\"96\" y1=\"75.5\" x2=\"578\" y2=\"75.5\" stroke=\"#b9c6d3\" stroke-width=\"1.6\"/><text x=\"86.0\" y=\"87.7\" font-family=\"Andika, sans-serif\" font-size=\"34\" font-weight=\"400\" fill=\"#222\" text-anchor=\"end\">6</text><line x1=\"96\" y1=\"18.0\" x2=\"578\" y2=\"18.0\" stroke=\"#b9c6d3\" stroke-width=\"1.6\"/><text x=\"86.0\" y=\"30.2\" font-family=\"Andika, sans-serif\" font-size=\"34\" font-weight=\"400\" fill=\"#222\" text-anchor=\"end\">8</text><rect x=\"118\" y=\"46.8\" width=\"70\" height=\"201.2\" fill=\"#5fb5ee\" stroke=\"#222\" stroke-width=\"2.4\" data-cell=\"0\"/><text x=\"153.0\" y=\"292.0\" font-family=\"Andika, sans-serif\" font-size=\"34\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">Mon</text><rect x=\"210\" y=\"133.0\" width=\"70\" height=\"115.0\" fill=\"#f6a04d\" stroke=\"#222\" stroke-width=\"2.4\" data-cell=\"0\"/><text x=\"245.0\" y=\"292.0\" font-family=\"Andika, sans-serif\" font-size=\"34\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">Tue</text><rect x=\"302\" y=\"104.2\" width=\"70\" height=\"143.8\" fill=\"#8fd18a\" stroke=\"#222\" stroke-width=\"2.4\" data-cell=\"0\"/><text x=\"337.0\" y=\"292.0\" font-family=\"Andika, sans-serif\" font-size=\"34\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">Wed</text><text x=\"429.0\" y=\"292.0\" font-family=\"Andika, sans-serif\" font-size=\"34\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">Thu</text><rect x=\"486\" y=\"161.8\" width=\"70\" height=\"86.2\" fill=\"#c59be6\" stroke=\"#222\" stroke-width=\"2.4\" data-cell=\"0\"/><text x=\"521.0\" y=\"292.0\" font-family=\"Andika, sans-serif\" font-size=\"34\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">Fri</text><line x1=\"96\" y1=\"12\" x2=\"96\" y2=\"248.0\" stroke=\"#222\" stroke-width=\"3\"/><line x1=\"96\" y1=\"248.0\" x2=\"578\" y2=\"248.0\" stroke=\"#222\" stroke-width=\"3\"/><text x=\"29\" y=\"133.0\" font-family=\"Andika, sans-serif\" font-size=\"32\" font-weight=\"700\" text-anchor=\"middle\" transform=\"rotate(-90 29 133.0)\">Hours of sun</text></svg>",
-   "work": "<p class=\"frame\"><span class=\"box\"></span> hours</p>",
-   "boxes": 2,
+   "answer": "12 + 9 = 21",
+   "answer_full": "12 + 9 = 21",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 432 248\" width=\"432\" height=\"248\"><rect x=\"4\" y=\"6\" width=\"424\" height=\"80\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\" data-cell=\"0\"/><line x1=\"120\" y1=\"6\" x2=\"120\" y2=\"86\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"60.0\" y=\"58.2\" font-family=\"Andika, sans-serif\" font-size=\"34\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">Red</text><circle data-cell=\"0\" cx=\"164.0\" cy=\"46.0\" r=\"30\" fill=\"#f6a04d\" stroke=\"#222\" stroke-width=\"2.2\"/><circle data-cell=\"0\" cx=\"236.0\" cy=\"46.0\" r=\"30\" fill=\"#f6a04d\" stroke=\"#222\" stroke-width=\"2.2\"/><circle data-cell=\"0\" cx=\"308.0\" cy=\"46.0\" r=\"30\" fill=\"#f6a04d\" stroke=\"#222\" stroke-width=\"2.2\"/><rect x=\"4\" y=\"86\" width=\"424\" height=\"80\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\" data-cell=\"0\"/><line x1=\"120\" y1=\"86\" x2=\"120\" y2=\"166\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"60.0\" y=\"138.2\" font-family=\"Andika, sans-serif\" font-size=\"34\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">Blue</text><circle data-cell=\"0\" cx=\"164.0\" cy=\"126.0\" r=\"30\" fill=\"#f6a04d\" stroke=\"#222\" stroke-width=\"2.2\"/><circle data-cell=\"0\" cx=\"236.0\" cy=\"126.0\" r=\"30\" fill=\"#f6a04d\" stroke=\"#222\" stroke-width=\"2.2\"/><path d=\"M308.0,126.0 L308.0,96.0 A30,30 0 0 1 338.0,126.0 Z\" fill=\"#f6a04d\" stroke=\"#222\" stroke-width=\"2.2\"/><text x=\"106.0\" y=\"218.2\" font-family=\"Andika, sans-serif\" font-size=\"34\" font-weight=\"700\" fill=\"#222\" text-anchor=\"end\">Key:</text><circle data-cell=\"0\" cx=\"164.0\" cy=\"206.0\" r=\"30\" fill=\"#f6a04d\" stroke=\"#222\" stroke-width=\"2.2\"/><text x=\"210.0\" y=\"218.2\" font-family=\"Andika, sans-serif\" font-size=\"34\" font-weight=\"700\" fill=\"#222\" text-anchor=\"start\">= 4 points</text></svg>",
+   "work": "<p class=\"frame\"><span class=\"box\" data-an=\"21\"></span> points</p>",
    "teacher": {
-    "introduce": "In this problem we find a total.",
-    "ell": "Read aloud.",
-    "tier2": "Read aloud."
+    "introduce": "In this problem we find a total from a picture graph.",
+    "ell": "Students say: “1 circle is 4 points. / *In all* means add. | 12 + 9 = [21]. / [21] points in all.”",
+    "tier2": "Exit: no change to the task. Read it aloud; answer by pointing or saying."
    }
   }
  ]

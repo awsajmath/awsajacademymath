@@ -102,11 +102,11 @@
   },
   {
    "n": 12,
-   "say": "Fold each shape in your head and check the halves.",
-   "ask": "Which shapes have a line of symmetry?",
+   "say": "Each vertex has a partner the same distance from the line.",
+   "ask": "How many squares is the middle vertex from the line?",
    "look_for": {
-    "right": "B, C and E (rectangle, house, hexagon)",
-    "mistake": "Circles D: thinks the slanted shape folds into 2 matching halves."
+    "right": "New vertices 1, 2 and 1 squares right of the line. It is a hexagon.",
+    "mistake": "Draws the same half again: a copy, not a mirror."
    }
   },
   {

@@ -75,11 +75,11 @@
   },
   {
    "n": 9,
-   "say": "The digits move 1 place to the right.",
-   "ask": "What is 210 ÷ 10?",
+   "say": "÷ 100: every digit moves 2 places right. Write 0 in the empty places.",
+   "ask": "Which places are empty?",
    "look_for": {
-    "right": "21",
-    "mistake": "Writing 2.1 by moving 2 places."
+    "right": "0.032. Every digit moves 2 places to the right.",
+    "mistake": "Writes 0.32: moves the digits only 1 place."
    }
   },
   {
@@ -111,11 +111,11 @@
   },
   {
    "n": 13,
-   "say": "Divide by 2, then by 10.",
-   "ask": "What is 40.8 ÷ 20?",
+   "say": "Do not guess. Move the digits, then compare.",
+   "ask": "How many places do the digits move for ÷ 100?",
    "look_for": {
-    "right": "20.4, then 2.04",
-    "mistake": "Writes 20.4: divides by 2 and forgets to divide by 10."
+    "right": "No. 0.045: every digit moves 2 places right, not 1.",
+    "mistake": "Circles Yes: moves the digits only 1 place."
    }
   },
   {

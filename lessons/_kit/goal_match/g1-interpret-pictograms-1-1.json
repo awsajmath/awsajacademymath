@@ -1,0 +1,595 @@
+{
+ "id": "G1_Interpret_pictograms_1_1",
+ "module": "g1_interpret_pictograms_1_1",
+ "gap": "The goal is how many more and how many in all. The Exit asked only which has the most, and no I Do asked how many in all.",
+ "new": {
+  "ido-1": {
+   "item": "dict(prompt=\"How many more children chose cheese than egg? How many children in all?\", svg=SAND, work=AN(fr(\"{B} more\")+fr(\"{B} in all\"),\"2\",\"15\"), a=\"7 − 5 = 2 more; 7 + 5 + 3 + 0 = 15 in all\", notes=\"How many more: match the rows. The extra squares in the cheese row are the answer. In all means every row. Add 7, 5, 3 and 0.\")",
+   "g": {
+    "intro": "In this problem we find how many more. Then we find how many in all.",
+    "teach": "How many more: find the extra squares, 7 − 5 = 2. In all: add every row, 7 + 5 + 3 + 0 = 15.",
+    "how": [
+     "Write the number for each row: 7, 5, 3, 0.",
+     "How many more? 7 − 5 = 2.",
+     "In all? 7 + 5 = 12. 12 + 3 = 15.",
+     "Write 2 and 15."
+    ],
+    "say": "*How many more?* I subtract. / 7 − 5 = [2]. | *In all?* I add every row. / 7 + 5 + 3 + 0 = [15].",
+    "tier": "Fewer: how many more only. Match the cheese and egg squares.",
+    "watch": "Writing 12 more (adds). Response: “How many more: find the extra squares.”",
+    "concrete": [
+     "Put a cube on each square. Make a tower for each row.",
+     "Stand the cheese and egg towers side by side: 2 extra cubes.",
+     "Join all the towers. Count: 15 cubes."
+    ],
+    "visual": [
+     "Write the number at the end of each row.",
+     "Draw a ring around the 2 extra squares.",
+     "Draw a bar with parts 7, 5 and 3."
+    ],
+    "words": "More: find the extra part. In all: put all the rows together.",
+    "best": [
+     {
+      "k": "pictogram",
+      "mode": "picture",
+      "cats": [
+       "cheese",
+       "egg",
+       "chicken",
+       "tuna"
+      ],
+      "vals": [
+       7,
+       5,
+       3,
+       0
+      ],
+      "key": 1,
+      "unit": "children",
+      "icon": "square"
+     },
+     {
+      "k": "barmodel",
+      "mode": "compare",
+      "bars": [
+       {
+        "label": "cheese",
+        "value": 7
+       },
+       {
+        "label": "egg",
+        "value": 5
+       }
+      ],
+      "diff": "?",
+      "answer": 2
+     },
+     {
+      "k": "barmodel",
+      "mode": "partwhole",
+      "whole": "?",
+      "parts": [
+       7,
+       5,
+       3
+      ],
+      "answer": 15
+     }
+    ]
+   },
+   "g3": {
+    "say": "How many more: subtract. In all: add every row.",
+    "ask": "Do we add or subtract to find how many more?",
+    "right": "2 more; 15 in all",
+    "mistake": "Writes 12 more: adds the 2 rows."
+   },
+   "steps": {
+    "goal": "We find: how many more chose cheese, and how many children in all.",
+    "steps": [
+     "Count each row: 7, 5, 3 and 0.",
+     "How many more? Find the extra squares in the cheese row.",
+     "Subtract: 7 − 5 = 2. 2 more chose cheese than egg.",
+     "In all? Add every row: 7 + 5 = 12. 12 + 3 = 15.",
+     "So 2 more chose cheese than egg. There are 15 children in all."
+    ],
+    "why": "More is the extra part. In all is every row together.",
+    "say": [
+     "7 − 5 = 2. 2 more.",
+     "7 + 5 + 3 + 0 = 15.",
+     "15 children in all."
+    ],
+    "answer": "2 more chose cheese than egg. 15 children in all.",
+    "keep": [
+     {
+      "k": "own",
+      "marks": [
+       [
+        "t",
+        536,
+        158,
+        "7",
+        "k",
+        30
+       ],
+       [
+        "t",
+        536,
+        218,
+        "5",
+        "k",
+        30
+       ],
+       [
+        "t",
+        536,
+        278,
+        "3",
+        "k",
+        30
+       ],
+       [
+        "t",
+        536,
+        338,
+        "0",
+        "k",
+        30
+       ]
+      ],
+      "crop": [
+       0,
+       0,
+       560,
+       372
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "t",
+        536,
+        158,
+        "7",
+        "k",
+        30
+       ],
+       [
+        "t",
+        536,
+        218,
+        "5",
+        "k",
+        30
+       ],
+       [
+        "t",
+        536,
+        278,
+        "3",
+        "k",
+        30
+       ],
+       [
+        "t",
+        536,
+        338,
+        "0",
+        "k",
+        30
+       ],
+       [
+        "ring",
+        404,
+        134,
+        96,
+        50,
+        "r"
+       ]
+      ],
+      "crop": [
+       0,
+       0,
+       560,
+       372
+      ]
+     },
+     [
+      {
+       "k": "bar",
+       "rows": [
+        {
+         "lab": "cheese",
+         "parts": [
+          [
+           7,
+           "7",
+           "b"
+          ]
+         ]
+        },
+        {
+         "lab": "egg",
+         "parts": [
+          [
+           5,
+           "5",
+           "y"
+          ],
+          [
+           2,
+           "2 more",
+           "g"
+          ]
+         ]
+        }
+       ]
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "eq",
+         "7 − 5 = {b:2}",
+         38
+        ]
+       ]
+      }
+     ],
+     [
+      {
+       "k": "bar",
+       "rows": [
+        {
+         "parts": [
+          [
+           7,
+           "7",
+           "b"
+          ],
+          [
+           5,
+           "5",
+           "y"
+          ],
+          [
+           3,
+           "3",
+           "g"
+          ]
+         ],
+         "top": "?"
+        }
+       ]
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "eq",
+         "12 + 3 = {b:15}",
+         38
+        ]
+       ]
+      }
+     ],
+     {
+      "k": "own",
+      "marks": [
+       [
+        "t",
+        536,
+        158,
+        "7",
+        "k",
+        30
+       ],
+       [
+        "t",
+        536,
+        218,
+        "5",
+        "k",
+        30
+       ],
+       [
+        "t",
+        536,
+        278,
+        "3",
+        "k",
+        30
+       ],
+       [
+        "t",
+        536,
+        338,
+        "0",
+        "k",
+        30
+       ],
+       [
+        "ring",
+        404,
+        134,
+        96,
+        50,
+        "r"
+       ]
+      ],
+      "crop": [
+       0,
+       0,
+       560,
+       372
+      ]
+     }
+    ],
+    "pic": {
+     "first": true,
+     "see": []
+    }
+   },
+   "materials": "15 cubes in 3 colors"
+  },
+  "exit-0": {
+   "item": "dict(wide=True, prompt=\"How many more had rice than salad? How many teachers in all?\", svg=LUNCH, work=AN(fr(\"{B} more\")+fr(\"{B} in all\"),\"4\",\"11\"), a=\"6 − 2 = 4 more; 3 + 6 + 2 = 11 in all\")",
+   "g": {
+    "intro": "In this problem we find how many more. Then we find how many in all.",
+    "teach": "How many more: 6 − 2 = 4. In all: add every row, 3 + 6 + 2 = 11.",
+    "how": [
+     "Count each row: 3, 6, 2.",
+     "How many more? 6 − 2 = 4.",
+     "In all? 3 + 6 + 2 = 11."
+    ],
+    "say": "*How many more?* I subtract. / 6 − 2 = [4]. | *In all?* I add every row. / 3 + 6 + 2 = [11].",
+    "tier": "First task: write the number for each row.",
+    "watch": "Writing 8 more (adds). Response: “How many more: find the extra part.”",
+    "concrete": [
+     "Put a cube on each triangle. Make 3 towers.",
+     "Stand the rice and salad towers side by side: 4 extra.",
+     "Join the 3 towers. Count: 11."
+    ],
+    "visual": [
+     "Write the number at the end of each row.",
+     "Draw a ring around the 4 extra rice triangles.",
+     "Draw a bar with parts 3, 6 and 2."
+    ],
+    "words": "More: find the extra part. In all: every row together.",
+    "best": [
+     {
+      "k": "pictogram",
+      "mode": "picture",
+      "cats": [
+       "fish",
+       "rice",
+       "salad"
+      ],
+      "vals": [
+       3,
+       6,
+       2
+      ],
+      "key": 1,
+      "unit": "teachers",
+      "icon": "triangle"
+     },
+     {
+      "k": "barmodel",
+      "mode": "compare",
+      "bars": [
+       {
+        "label": "rice",
+        "value": 6
+       },
+       {
+        "label": "salad",
+        "value": 2
+       }
+      ],
+      "diff": "?",
+      "answer": 4
+     },
+     {
+      "k": "barmodel",
+      "mode": "partwhole",
+      "whole": "?",
+      "parts": [
+       3,
+       6,
+       2
+      ],
+      "answer": 11
+     }
+    ]
+   },
+   "g3": {
+    "say": "Show me what you learned today on your own.",
+    "ask": "How many triangles are in each row?",
+    "right": "4 more; 11 in all",
+    "mistake": "Writes 8 more: adds rice and salad."
+   },
+   "steps": {
+    "goal": "We find: how many more had rice, and how many teachers in all.",
+    "steps": [
+     "Count each row: 3, 6 and 2.",
+     "Rice is 6 and salad is 2. Subtract: 6 − 2 = 4.",
+     "In all: add every row. 3 + 6 = 9. 9 + 2 = 11.",
+     "So 4 more had rice than salad. There are 11 teachers in all."
+    ],
+    "why": "More is the extra part. In all is every row together.",
+    "say": [
+     "6 − 2 = 4. 4 more.",
+     "3 + 6 + 2 = 11.",
+     "11 teachers in all."
+    ],
+    "answer": "4 more had rice than salad. 11 teachers in all.",
+    "keep": [
+     {
+      "k": "own",
+      "marks": [
+       [
+        "t",
+        474,
+        158,
+        "3",
+        "k",
+        30
+       ],
+       [
+        "t",
+        474,
+        218,
+        "6",
+        "k",
+        30
+       ],
+       [
+        "t",
+        474,
+        278,
+        "2",
+        "k",
+        30
+       ]
+      ],
+      "crop": [
+       0,
+       0,
+       500,
+       312
+      ]
+     },
+     [
+      {
+       "k": "bar",
+       "rows": [
+        {
+         "lab": "rice",
+         "parts": [
+          [
+           6,
+           "6",
+           "b"
+          ]
+         ]
+        },
+        {
+         "lab": "salad",
+         "parts": [
+          [
+           2,
+           "2",
+           "y"
+          ],
+          [
+           4,
+           "4 more",
+           "g"
+          ]
+         ]
+        }
+       ]
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "eq",
+         "6 − 2 = {b:4}",
+         38
+        ]
+       ]
+      }
+     ],
+     [
+      {
+       "k": "bar",
+       "rows": [
+        {
+         "parts": [
+          [
+           3,
+           "3",
+           "b"
+          ],
+          [
+           6,
+           "6",
+           "y"
+          ],
+          [
+           2,
+           "2",
+           "g"
+          ]
+         ],
+         "top": "?"
+        }
+       ]
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "eq",
+         "9 + 2 = {b:11}",
+         38
+        ]
+       ]
+      }
+     ],
+     {
+      "k": "own",
+      "marks": [
+       [
+        "t",
+        474,
+        158,
+        "3",
+        "k",
+        30
+       ],
+       [
+        "t",
+        474,
+        218,
+        "6",
+        "k",
+        30
+       ],
+       [
+        "t",
+        474,
+        278,
+        "2",
+        "k",
+        30
+       ],
+       [
+        "ring",
+        240,
+        194,
+        194,
+        50,
+        "r"
+       ]
+      ],
+      "crop": [
+       0,
+       0,
+       500,
+       312
+      ]
+     }
+    ],
+    "pic": {
+     "first": true,
+     "see": []
+    }
+   },
+   "line": "Subtracts for how many more: 4. Adds every row for in all: 11.",
+   "materials": "11 cubes in 3 colors"
+  }
+ }
+}

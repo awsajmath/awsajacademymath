@@ -1,0 +1,329 @@
+{
+ "id": "G5_Mixed_questions_with_fractions",
+ "module": "g5_mixed_questions_with_fractions",
+ "gap": "The goal is to choose the operation. No I Do chooses one, and Exit 2 gives the calculation.",
+ "swap": [
+  [
+   "youdo-6",
+   "youdo-5"
+  ]
+ ],
+ "new": {
+  "ido-1": {
+   "like": "wedo-1",
+   "item": "dict(prompt=\"Rice: 1 1/2 cups. Omar makes 1/2 of the recipe. How much rice does he need? Circle, then find the answer.\", work=mc([\"1 1/2 + 1/2\", \"1 1/2 − 1/2\", \"1/2 × 1 1/2\"]) + AN(fr(\"{F} cup\"), \"3\", \"4\"), a=\"c) 1/2 × 1 1/2 = 3/4 cup\")",
+   "g": {
+    "intro": "In this problem we choose the operation for a story.",
+    "teach": "“1 half of” means × 1 half. 1 half × 3 halves = 3 fourths.",
+    "how": [
+     "Read the story. What do we find? Half of 1 and 1 half cups.",
+     "“Of” means multiply. Circle c).",
+     "1 and 1 half = 3 halves.",
+     "1 half × 3 halves = 3 fourths."
+    ],
+    "say": "Half *of* the recipe: / I [multiply]. | 1 half × 3 halves / = [3 fourths]. / Omar needs [3 fourths] cup.",
+    "tier": "Smaller: half of 1 cup first (1 half cup). Then half of 1 and 1 half cups.",
+    "watch": "Circling b), 1 and 1 half − 1 half. Response: “Half of the recipe, or take away half a cup?”",
+    "concrete": [
+     "Show 1 and 1 half cups with fraction strips: 3 halves.",
+     "Fold each half into 2: 6 fourths.",
+     "Take half of them: 3 fourths."
+    ],
+    "visual": [
+     "Draw a bar of 3 halves.",
+     "Cut each half into 2 parts: 6 fourths.",
+     "Shade 3 of the 6 parts."
+    ],
+    "words": "What does the story do? Join, take away, or find a part of an amount?",
+    "best": [
+     {
+      "k": "fractionbar",
+      "den": 4,
+      "shaded": 3,
+      "bars": 1
+     },
+     {
+      "k": "mixedfrac",
+      "whole": 1,
+      "num": 1,
+      "den": 2
+     },
+     {
+      "k": "numberline",
+      "from": 0,
+      "to": 2,
+      "den": 4,
+      "labels": "ends",
+      "marks": [
+       {
+        "at": "3/4",
+        "show": "?",
+        "answer": "3/4"
+       }
+      ]
+     }
+    ]
+   },
+   "g3": {
+    "say": "First I choose the operation. Omar makes part of the recipe, so I multiply.",
+    "ask": "Do we add, subtract or multiply? How do you know?",
+    "right": "c) Multiply: 1/2 × 1 1/2 = 3/4 cup",
+    "mistake": "Circles b): takes away 1/2 cup, but Omar makes half of the recipe."
+   },
+   "steps": {
+    "goal": "We find: the operation, then the rice Omar needs.",
+    "steps": [
+     "Omar makes 1/2 of the recipe. “Of” means multiply. Circle c).",
+     "Write the mixed number as a fraction: 1 1/2 = 3/2.",
+     "Split every half into 2: that makes 6 fourths. Half of them is 3 fourths.",
+     "So 1/2 × 3/2 = 3/4. Omar needs 3/4 cup of rice."
+    ],
+    "why": "Half of 6 fourths is 3 fourths.",
+    "say": [
+     "“Of” means multiply.",
+     "1 1/2 is 3 halves.",
+     "Half of it is 3/4 cup."
+    ],
+    "answer": "c) 1/2 × 1 1/2. Omar needs 3/4 cup of rice.",
+    "keep": [
+     {
+      "k": "cards",
+      "items": [
+       "1 1/2 + 1/2",
+       "1 1/2 − 1/2",
+       "1/2 × 1 1/2"
+      ],
+      "now": [
+       2
+      ]
+     },
+     [
+      {
+       "k": "frac",
+       "items": [
+        [
+         3,
+         2,
+         "3/2"
+        ]
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "1 1/2 = 3/2"
+       ]
+      }
+     ],
+     [
+      {
+       "k": "frac",
+       "items": [
+        [
+         3,
+         2,
+         "6 fourths",
+         "o",
+         2
+        ]
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "half of 6 fourths = ?"
+       ]
+      }
+     ],
+     [
+      {
+       "k": "frac",
+       "items": [
+        [
+         3,
+         4,
+         "3/4",
+         "b"
+        ]
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "1/2 × 3/2 = 3/4"
+       ]
+      }
+     ]
+    ],
+    "pic": {
+     "first": true,
+     "see": []
+    }
+   },
+   "pick": [
+    2
+   ],
+   "materials": "fraction strips: halves and fourths"
+  },
+  "wedo-1": {
+   "like": "ido-1",
+   "item": "dict(OLD)",
+   "num": {},
+   "g3": {
+    "say": "Same numbers, different order. What do we do first in each line?",
+    "ask": "Which part do we do first: + or ×?",
+    "right": "4 and 2 2/3",
+    "mistake": "Writes 4 for both: works from left to right in line 2."
+   }
+  },
+  "exit-1": {
+   "like": "youdo-3",
+   "item": "dict(wide=True, prompt=\"Milk: 1 3/4 cups. Mona makes 1/2 of the recipe. How much milk does she need?\", work=AN(fr(\"{F} cup\"), \"7\", \"8\"), a=\"7/8 cup (1/2 × 7/4)\")",
+   "g": {
+    "intro": "In this problem we choose the operation, then solve.",
+    "teach": "“1 half of” means × 1 half. 1 half × 7 fourths = 7 eighths.",
+    "how": [
+     "Half of the recipe: multiply by 1 half.",
+     "1 and 3 fourths = 7 fourths.",
+     "1 half × 7 fourths = 7 eighths."
+    ],
+    "say": "Half *of* the recipe: / I [multiply]. | 1 and 3 fourths = [7 fourths]. / 1 half × 7 fourths / = [7 eighths] cup.",
+    "tier": "Smaller: half of 1 cup, then half of 3 fourths of a cup.",
+    "watch": "Writing 1 and 1 fourth (takes away 1 half). Response: “Half of the recipe, or take away half a cup?”",
+    "concrete": [
+     "Show 1 and 3 fourths cups with strips: 7 fourths.",
+     "Fold each fourth into 2: 14 eighths.",
+     "Take half of them: 7 eighths."
+    ],
+    "visual": [
+     "Draw a bar of 7 fourths.",
+     "Cut each fourth into 2 parts: 14 eighths.",
+     "Shade 7 of the 14 parts."
+    ],
+    "words": "What does the story do? Join, take away, or find a part of an amount?",
+    "best": [
+     {
+      "k": "fractionbar",
+      "den": 8,
+      "shaded": 7,
+      "bars": 1
+     },
+     {
+      "k": "mixedfrac",
+      "whole": 1,
+      "num": 3,
+      "den": 4
+     },
+     {
+      "k": "numberline",
+      "from": 0,
+      "to": 2,
+      "den": 8,
+      "labels": "ends",
+      "marks": [
+       {
+        "at": "7/8",
+        "show": "?",
+        "answer": "7/8"
+       }
+      ]
+     }
+    ]
+   },
+   "g3": {
+    "say": "Read each story. Choose +, −, × or ÷. Then work it out on your own.",
+    "ask": "Which operation did you choose for each story? Why?",
+    "right": "1: 4 1/2 m · 2: 7/8 cup",
+    "mistake": "Writes 1 1/4 for 2: takes away 1/2 cup and does not find half of the recipe."
+   },
+   "steps": {
+    "goal": "We find: the milk for half of the recipe.",
+    "steps": [
+     "Mona makes 1/2 of the recipe. “Of” means multiply: 1/2 × 1 3/4.",
+     "Write the mixed number as a fraction: 1 3/4 = 7/4.",
+     "Split every fourth into 2: that makes 14 eighths. Half of them is 7 eighths.",
+     "So 1/2 × 7/4 = 7/8. Mona needs 7/8 cup of milk."
+    ],
+    "why": "Half of 14 eighths is 7 eighths.",
+    "say": [
+     "“Of” means multiply.",
+     "1 3/4 is 7 fourths.",
+     "Half of it is 7/8 cup."
+    ],
+    "answer": "Mona needs 7/8 cup of milk.",
+    "keep": [
+     {
+      "k": "eq",
+      "rows": [
+       "1/2 of 1 3/4",
+       "1/2 × 1 3/4"
+      ]
+     },
+     [
+      {
+       "k": "frac",
+       "items": [
+        [
+         7,
+         4,
+         "7/4"
+        ]
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "1 3/4 = 7/4"
+       ]
+      }
+     ],
+     [
+      {
+       "k": "frac",
+       "items": [
+        [
+         7,
+         4,
+         "14 eighths",
+         "o",
+         2
+        ]
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "half of 14 eighths = ?"
+       ]
+      }
+     ],
+     [
+      {
+       "k": "frac",
+       "items": [
+        [
+         7,
+         8,
+         "7/8",
+         "b"
+        ]
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "1/2 × 7/4 = 7/8"
+       ]
+      }
+     ]
+    ],
+    "pic": {
+     "first": true,
+     "see": []
+    }
+   },
+   "line": "7 eighths cup: chooses × for “half of” and multiplies a mixed number.",
+   "materials": "fraction strips: fourths and eighths"
+  }
+ }
+}

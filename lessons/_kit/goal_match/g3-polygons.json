@@ -1,0 +1,537 @@
+{
+ "id": "G3_Polygons",
+ "module": "g3_polygons",
+ "gap": "The goal says if a polygon is regular. The Exit only asks if the sides are equal, and the I Do says it is regular.",
+ "new": {
+  "ido-1": {
+   "item": "dict(OLD, prompt=\"Name the shape. Is it regular? Then find the perimeter.\", work=AN(fr(\"It is a {B}.\"), \"hexagon\") + RI + AN(fr(\"{B} × 3 = {B} cm\"), \"6\", \"18\"), a=\"hexagon; regular; 6 × 3 = 18 cm\")",
+   "g": {
+    "intro": "In this problem we name a polygon. We check if it is regular. Then we find its perimeter.",
+    "teach": "Regular means all sides equal AND all angles equal. If one check fails, it is irregular.",
+    "how": [
+     "Count the sides: 6. It is a hexagon.",
+     "Check the sides: all equal. Check the angles: all equal. It is regular.",
+     "6 sides of 3 cm: 6 × 3 = 18 cm."
+    ],
+    "say": "It has [6] sides: a [hexagon]. | All *sides* are equal. / All *angles* are equal. / It is [regular]. / 6 × 3 = [18] cm.",
+    "tier": "First name it only. Put a finger on 1 side and count each side once.",
+    "watch": "Checking only the sides. Response: “Now check the angles too.”",
+    "concrete": [
+     "Lay a 3 cm straw on each side. All sides match.",
+     "Cut out 1 corner. Lay it on the other corners. All angles match.",
+     "Put 6 straws end to end: 18 cm."
+    ],
+    "visual": [
+     "Write 1 to 6 on the sides.",
+     "Point to the marks: the same mark means equal sides.",
+     "Write 3 on every side. Count in 3s: 18."
+    ],
+    "words": "How many sides? Are all the sides equal? Are all the angles equal?",
+    "best": [
+     {
+      "k": "shapes2d",
+      "shapes": [
+       "hexagon"
+      ],
+      "show": [
+       "sides",
+       "angles"
+      ]
+     },
+     {
+      "k": "array",
+      "rows": 6,
+      "cols": 3,
+      "showTotal": true
+     },
+     {
+      "k": "countingstick",
+      "step": 3,
+      "ask": [
+       6
+      ]
+     }
+    ]
+   },
+   "g3": {
+    "say": "In this problem we name a polygon and check if it is regular.",
+    "ask": "Are all the sides equal? Are all the angles equal?",
+    "right": "hexagon, regular, 6 × 3 = 18 cm",
+    "mistake": "Checks only the sides: regular needs equal angles too."
+   },
+   "pick": [
+    0
+   ],
+   "show": [
+    "hexagon"
+   ],
+   "steps": {
+    "boxes": [
+     "hexagon",
+     "6",
+     "18"
+    ],
+    "goal": "We find: the name, if it is regular, and the perimeter.",
+    "steps": [
+     "Count the sides: 6. A shape with 6 sides is a hexagon.",
+     "Check the sides: all equal. Check the angles: all equal. It is regular.",
+     "Every side is 3 cm. 6 sides of 3 cm: 6 × 3 = 18.",
+     "So it is a regular hexagon. The perimeter is 18 cm."
+    ],
+    "why": "All the sides and all the angles are equal, so it is regular.",
+    "say": [
+     "6 sides: a hexagon.",
+     "Equal sides and equal angles: regular.",
+     "6 × 3 = 18 cm."
+    ],
+    "answer": "It is a hexagon. It is regular. 6 × 3 = 18 cm.",
+    "pic": {
+     "first": true,
+     "see": []
+    },
+    "keep": [
+     {
+      "k": "shape",
+      "shapes": [
+       {
+        "reg": 6,
+        "nums": true
+       }
+      ]
+     },
+     [
+      {
+       "k": "shape",
+       "shapes": [
+        {
+         "reg": 6,
+         "ticks": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+         ]
+        }
+       ]
+      },
+      {
+       "k": "tab",
+       "rows": [
+        [
+         "sides equal?",
+         "yes"
+        ],
+        [
+         "angles equal?",
+         "yes"
+        ]
+       ]
+      }
+     ],
+     [
+      {
+       "k": "bar",
+       "rows": [
+        {
+         "n": [
+          6,
+          3,
+          "3 cm",
+          "b"
+         ]
+        }
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "6 × 3 = 18"
+       ]
+      }
+     ],
+     [
+      {
+       "k": "shape",
+       "shapes": [
+        {
+         "reg": 6,
+         "ticks": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+         ],
+         "t": "regular hexagon"
+        }
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "6 × 3 = 18 cm"
+       ]
+      }
+     ]
+    ]
+   },
+   "materials": "6 straws of 3 cm"
+  },
+  "exit-0": {
+   "item": "dict(OLD, prompt=\"Name the shape. Is it regular?\", svg=pshape([(.5, 0), (1.7, 0), (2.2, .5), (2.2, 1), (1.7, 1.5), (.5, 1.5), (0, 1), (0, .5)], 80), work=AN(fr(\"It is an {B}.\"), \"octagon\") + RI, a=\"octagon; irregular\")",
+   "g": {
+    "intro": "In this problem we name a polygon and check if it is regular.",
+    "teach": "8 sides: octagon. The sides are not all equal, so it is irregular.",
+    "how": [
+     "Count each side once: 8. It is an octagon.",
+     "Check the sides: some are long, some are short.",
+     "Not all sides are equal: irregular."
+    ],
+    "say": "8 sides: [octagon]. | The *sides* are not all equal. / It is [irregular].",
+    "tier": "First name it only. Mark the side where you start.",
+    "watch": "Circling regular (all octagons are the same). Note it.",
+    "concrete": [
+     "Put a counter on each side: 8.",
+     "Lay a paper strip on the top side. Mark its length.",
+     "Try the strip on the other sides. It does not fit them all."
+    ],
+    "visual": [
+     "Number the sides 1 to 8.",
+     "Trace a long side and a short side."
+    ],
+    "words": "How many sides? Are all the sides equal?",
+    "best": [
+     {
+      "k": "geoboard",
+      "size": 6,
+      "shapes": [
+       [
+        [
+         1,
+         0
+        ],
+        [
+         4,
+         0
+        ],
+        [
+         5,
+         1
+        ],
+        [
+         5,
+         2
+        ],
+        [
+         4,
+         3
+        ],
+        [
+         1,
+         3
+        ],
+        [
+         0,
+         2
+        ],
+        [
+         0,
+         1
+        ]
+       ]
+      ],
+      "show": [
+       "sides",
+       "angles"
+      ]
+     },
+     {
+      "k": "shapes2d",
+      "shapes": [
+       {
+        "name": "octagon",
+        "regular": false
+       }
+      ],
+      "show": [
+       "sides",
+       "angles"
+      ]
+     },
+     {
+      "k": "patternblocks",
+      "job": "count",
+      "items": [
+       {
+        "n": "octagon"
+       }
+      ],
+      "by": "sides",
+      "also": "On the slide some sides are long and some are short: *irregular*."
+     }
+    ]
+   },
+   "g3": {
+    "say": "Do the exit ticket on your own.",
+    "ask": "How many sides? Are they all equal?",
+    "right": "1: octagon; irregular · 2: 25",
+    "mistake": "Circles regular for 1: does not check if the sides are equal."
+   },
+   "pick": [
+    1
+   ],
+   "show": [
+    "octagon"
+   ],
+   "steps": {
+    "boxes": [
+     "octagon"
+    ],
+    "goal": "We find: the name of the polygon, and if it is regular.",
+    "steps": [
+     "Put a finger on one side. Count each side once: 8.",
+     "8 straight sides: an octagon.",
+     "Check the sides. This side is long. This side is short. Not all equal.",
+     "So it is an octagon. It is irregular."
+    ],
+    "why": "Regular needs all sides equal. These sides are not all equal.",
+    "say": [
+     "8 sides: octagon.",
+     "The sides are not all equal.",
+     "It is irregular."
+    ],
+    "answer": "It is an octagon. It is irregular.",
+    "pic": {
+     "first": true,
+     "see": []
+    },
+    "keep": [
+     {
+      "k": "own",
+      "marks": [
+       [
+        "t",
+        106.0,
+        35.0,
+        "1",
+        "b",
+        26
+       ],
+       [
+        "t",
+        159.3,
+        46.6,
+        "2",
+        "b",
+        26
+       ],
+       [
+        "t",
+        177.0,
+        78.0,
+        "3",
+        "b",
+        26
+       ],
+       [
+        "t",
+        159.3,
+        109.4,
+        "4",
+        "b",
+        26
+       ],
+       [
+        "t",
+        106.0,
+        121.0,
+        "5",
+        "b",
+        26
+       ],
+       [
+        "t",
+        52.7,
+        109.4,
+        "6",
+        "b",
+        26
+       ],
+       [
+        "t",
+        35.0,
+        78.0,
+        "7",
+        "b",
+        26
+       ],
+       [
+        "t",
+        52.7,
+        46.6,
+        "8",
+        "b",
+        26
+       ]
+      ]
+     },
+     [
+      {
+       "k": "own",
+       "marks": [
+        [
+         "t",
+         106.0,
+         35.0,
+         "1",
+         "b",
+         26
+        ],
+        [
+         "t",
+         159.3,
+         46.6,
+         "2",
+         "b",
+         26
+        ],
+        [
+         "t",
+         177.0,
+         78.0,
+         "3",
+         "b",
+         26
+        ],
+        [
+         "t",
+         159.3,
+         109.4,
+         "4",
+         "b",
+         26
+        ],
+        [
+         "t",
+         106.0,
+         121.0,
+         "5",
+         "b",
+         26
+        ],
+        [
+         "t",
+         52.7,
+         109.4,
+         "6",
+         "b",
+         26
+        ],
+        [
+         "t",
+         35.0,
+         78.0,
+         "7",
+         "b",
+         26
+        ],
+        [
+         "t",
+         52.7,
+         46.6,
+         "8",
+         "b",
+         26
+        ]
+       ],
+       "h": 230
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "8 sides: octagon"
+       ],
+       "size": 34
+      }
+     ],
+     [
+      {
+       "k": "own",
+       "marks": [
+        [
+         "line",
+         58.0,
+         18,
+         154.0,
+         18,
+         "r"
+        ],
+        [
+         "line",
+         194.0,
+         58.0,
+         194.0,
+         98,
+         "b"
+        ]
+       ],
+       "h": 230
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "row",
+         [
+          "t",
+          "long",
+          "r",
+          34
+         ],
+         [
+          "t",
+          "short",
+          "b",
+          34
+         ],
+         {
+          "gap": 40
+         }
+        ]
+       ]
+      }
+     ],
+     [
+      {
+       "k": "own",
+       "h": 230
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "opt",
+         [
+          "regular",
+          [
+           "irregular",
+           "now"
+          ]
+         ],
+         {
+          "per": 2
+         }
+        ]
+       ]
+      }
+     ]
+    ]
+   },
+   "line": "Names a polygon by its sides and checks if it is regular.",
+   "materials": "8 counters, a paper strip"
+  }
+ }
+}

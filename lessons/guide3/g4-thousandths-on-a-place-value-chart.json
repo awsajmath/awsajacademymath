@@ -75,11 +75,11 @@
   },
   {
    "n": 9,
-   "say": "I exchange 1 hundredth for 10 thousandths. 10 + 4 = 14.",
-   "ask": "0.164 = 0.1 + 0.05 + what?",
+   "say": "Each digit tells how many counters.",
+   "ask": "What do I draw in the hundredths column?",
    "look_for": {
-    "right": "0.014 (way 1: 0.06 + 0.004; part 1: 0.502)",
-    "mistake": "Writes 0.004: forgets the other hundredth."
+    "right": "1 one, 2 tenths, 0 hundredths, 3 thousandths",
+    "mistake": "Draws 3 in the hundredths: forgets that the 0 has a column."
    }
   },
   {
@@ -93,11 +93,11 @@
   },
   {
    "n": 11,
-   "say": "Let's split 0.016 into hundredths and thousandths.",
-   "ask": "What is the missing part?",
+   "say": "We write one digit in each column.",
+   "ask": "Which column is empty?",
    "look_for": {
-    "right": "0.006; 16 thousandths",
-    "mistake": "Writes 0.6: puts the 6 in the tenths."
+    "right": "2.048",
+    "mistake": "Writes 2.48: leaves out the 0 tenths."
    }
   },
   {
@@ -138,11 +138,11 @@
   },
   {
    "n": 16,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "What number is on the chart in problem 1?",
+   "say": "Look at which column each digit is in.",
+   "ask": "How many counters go in each column?",
    "look_for": {
-    "right": "0.005. 0.02.",
-    "mistake": "Writes 253: leaves out the 0 ones and the point."
+    "right": "4 counters of 0.1, 0 counters of 0.01, 9 counters of 0.001",
+    "mistake": "Draws 9 hundredths, not 9 thousandths."
    }
   },
   {
@@ -159,35 +159,35 @@
    "say": "Mark your own work with a colored pen.",
    "ask": "What number is on the chart in problem 1?",
    "look_for": {
-    "right": "1: 0.253 · 2: 0.507 · 3: 0.005. 0.02. · 4: 0.111 · 0.201 · 0.030. There are 10 ways. Check: the 3 digits add to 3.",
+    "right": "1: 0.253 · 2: 0.507 · 3: 4 counters of 0.1, 0 counters of 0.01, 9 counters of 0.001 · 4: 0.111 · 0.201 · 0.030. There are 10 ways. Check: the 3 digits add to 3.",
     "mistake": "Writes 253: leaves out the 0 ones and the point."
    }
   },
   {
    "n": 19,
    "say": "Work alone and show me what you learned today.",
-   "ask": "What is 6 tenths and 3 thousandths?",
+   "ask": "What is 6 tenths and 3 thousandths? How many counters go in each column?",
    "look_for": {
-    "right": "1: 0.603 · 2: 0.04 + 0.008. 0.018.",
+    "right": "1: 0.603 · 2: 1 one, 3 tenths, 2 hundredths, 4 thousandths",
     "mistake": "Writes 0.63: leaves out the 0 hundredths."
    }
   },
   {
    "n": 20,
-   "say": "Look at which column each digit is in.",
-   "ask": "How many counters go in each column?",
-   "look_for": {
-    "right": "4 counters of 0.1, 0 counters of 0.01, 9 counters of 0.001",
-    "mistake": "Draws 9 hundredths, not 9 thousandths."
-   }
-  },
-  {
-   "n": 21,
    "say": "Put one digit in each column, even a 0.",
    "ask": "What digit goes in each column?",
    "look_for": {
     "right": "Ones 1, tenths 0, hundredths 5, thousandths 7",
     "mistake": "Leaves the tenths column empty."
+   }
+  },
+  {
+   "n": 21,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What number is on the chart in problem 1?",
+   "look_for": {
+    "right": "0.005. 0.02.",
+    "mistake": "Writes 253: leaves out the 0 ones and the point."
    }
   },
   {

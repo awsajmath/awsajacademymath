@@ -8,7 +8,7 @@
   {"n": 6, "say": "Let's check what we know.", "ask": "How do you count the sides?", "look_for": {"right": "5: 5 · 6: 4 · 7: triangle", "mistake": "Counts a side twice and says 6."}},
   {"n": 7, "say": "Check the equal sides, the right angles and the parallel sides, then name it.", "ask": "What does parallel mean?", "look_for": {"right": "Lines that never meet.", "mistake": "Thinks parallel means the same length."}},
   {"n": 8, "say": "I check each shape for 4 straight sides.", "ask": "Which shape is a quadrilateral?", "look_for": {"right": "A Yes; B No; C No", "mistake": "Says yes to a shape with a curved side."}},
-  {"n": 9, "say": "I check the right angles and the sides.", "ask": "Are all 4 sides equal?", "look_for": {"right": "rectangle", "mistake": "Says square: does not check the sides."}},
+  {"n": 9, "say": "In this problem we find the parallelogram with no right angles.", "ask": "Which shape has right angles? How many pairs of sides have arrows?", "look_for": {"right": "C", "mistake": "Circles B: it has only 1 pair of parallel sides."}},
   {"n": 10, "say": "I check the sides and the angles.", "ask": "Does it have right angles?", "look_for": {"right": "rhombus", "mistake": "Says square: 4 equal sides but no right angles."}},
   {"n": 11, "say": "Talk to your partner about who is right and why.", "ask": "Which shapes have 4 sides?", "look_for": {"right": "Mariam: A, B, D, F", "mistake": "Saad: leaves out the slanted shape."}},
   {"n": 12, "say": "Let's look for parallel sides.", "ask": "How many pairs of parallel sides?", "look_for": {"right": "trapezoid", "mistake": "Picks parallelogram: thinks 1 pair of parallel sides is enough."}},

@@ -1,0 +1,31 @@
+{
+ "id": "K_Partition_into_tens_and_ones",
+ "module": "k_partition_into_tens_and_ones",
+ "gap": "The Exit number 35 was already in We Do 3.",
+ "new": {
+  "exit-0": {
+   "item": "dict(OLD, prompt=\"Break apart 37 into tens and ones.\", svg=pwm(37, None, None, r=50, fs=40, write=True), work=AN(fr(\"{B} tens and {B} ones\"), \"3\", \"7\"), a=\"30 and 7; 3 tens and 7 ones\")",
+   "num": {
+    "35": "37",
+    "5": "7"
+   },
+   "g3": {
+    "say": "Show me what you learned today.",
+    "ask": "What goes in the boxes?",
+    "right": "30 and 7; 3 tens and 7 ones",
+    "mistake": "Writes 3 and 7 in the parts."
+   },
+   "show": {
+    "v": [
+     "3",
+     "7"
+    ],
+    "at": {
+     "1": "30",
+     "2": "7"
+    }
+   },
+   "line": "Breaks apart by value: 30 and 7."
+  }
+ }
+}

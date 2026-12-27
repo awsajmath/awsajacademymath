@@ -505,30 +505,22 @@
   "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own", "marks": [["t", 92, 22, "1", "r", 25], ["t", 345, 22, "2", "r", 25], ["t", 92, 118, "3", "r", 25], ["t", 345, 118, "4", "r", 25]]}, {"k": "own", "marks": [["ring", 321, 1, 251, 87], ["ring", 68, 95, 251, 88]]}, {"k": "own", "marks": [["ring", 68, 95, 251, 88]]}, [{"k": "own"}, {"k": "eq", "rows": ["1 foot > 1 inch", "1 yard > 1 foot", "1 inch > 1 centimeter"]}]]}
  },
  "exit-0": {
-  "asks": {"n": 4, "2": "Where does the brush end on the centimeter ruler?"},
-  "goal": "We find: the length of the brush in inches and in centimeters.",
+  "asks": {"n": 4, "3": "Which number is bigger: 5 or 13?"},
+  "goal": "We find: the length in 2 units, and which number is bigger.",
   "steps": [
-   "Look at the start of the brush. It lines up with 0 on each ruler.",
-   "Look at the end of the brush. Read the inches ruler: 5 inches.",
-   "Read the centimeter ruler: about 13 cm.",
-   "So the brush is 5 inches long. That is about 13 cm."
+   "Look at the start of the brush. It is at 0 on both rulers.",
+   "Read the inch ruler at the end: 5 inches.",
+   "Read the cm ruler at the end: about 13 cm.",
+   "So 13 is bigger than 5. Circle centimeters."
   ],
-  "why": "The brush has 1 length. Inches are longer than centimeters, so we need fewer inches.",
+  "why": "A centimeter is smaller than an inch, so we need more centimeters.",
   "say": [
-   "Start at 0.",
-   "Read the end of the brush.",
-   "5 inches is about 13 cm."
+   "5 inches.",
+   "About 13 centimeters.",
+   "The smaller unit gives the bigger number."
   ],
-  "answer": "5 inches and about 13 cm.",
-  "keep": [{"k": "own", "marks": [["ring", 8.0, 65.0, 28, 30], ["ring", 10.0, 124.0, 24, 24]]}, {"k": "own", "marks": [["ring", 287.0, 64.0, 30, 32]]}, {"k": "own", "marks": [["ring", 295.6, 124.0, 26, 24]]}, [{"k": "own", "marks": [["ring", 287.0, 64.0, 30, 32], ["ring", 295.6, 124.0, 26, 24]]}, {"k": "eq", "rows": ["5 inches is about 13 cm"]}]],
-  "pic": {"fp": "13mrahz", "make": [
-    ["Cut a paper strip as long as the brush.", [{"k": "own", "crop": [19, 4, 286, 30]}, {"k": "bar", "rows": [{"parts": [[280, "strip", "y"]]}]}]],
-    ["Put the strip at 0 on the inch ruler. Read its end.", {"k": "rule", "hi": 6, "unit": "in", "obj": [0, 5, "strip"]}],
-    ["Put the strip at 0 on the cm ruler. Which mark is nearest?", {"k": "rule", "hi": 15, "unit": "cm", "obj": [0, 12.7, "strip"]}]], "see": [
-    ["How long is the brush? There are 2 rulers.", {"k": "own"}],
-    ["Look at the start. It is at 0 on both rulers.", {"k": "own", "marks": [["line", 22, 19, 22, 126, "b"], ["ring", 10, 66, 24, 28], ["ring", 10, 126, 24, 24]]}],
-    ["Look at the end on the inch ruler. What number is it?", [{"k": "own", "marks": [["line", 302, 19, 302, 64, "r"], ["ring", 288, 65, 28, 30]]}, {"k": "eq", "rows": ["? inches"]}]],
-    ["Look at the end on the cm ruler. Which number is nearest?", [{"k": "own", "marks": [["line", 302, 19, 302, 64, "r"], ["line", 302, 96, 302, 127, "r"], ["ring", 274, 125, 48, 25]]}, {"k": "eq", "rows": ["? cm"]}]],
-    ["So write the inches and the nearest centimeter.", [{"k": "own", "marks": [["line", 302, 19, 302, 64, "r"], ["line", 302, 96, 302, 127, "r"]]}, {"k": "eq", "rows": ["? inches", "? cm"]}]]]}
+  "answer": "5 inches and about 13 cm. Centimeters give the bigger number.",
+  "keep": [{"k": "own", "marks": [["ring", 8, 65, 28, 30, "r"], ["ring", 10, 124, 24, 24, "r"]]}, {"k": "own", "marks": [["ring", 287, 64, 30, 32, "r"]]}, {"k": "own", "marks": [["ring", 287, 64, 30, 32, "r"], ["ring", 295.6, 124, 26, 24, "r"]]}, [{"k": "own", "marks": [["ring", 287, 64, 30, 32, "r"], ["ring", 295.6, 124, 26, 24, "r"]]}, {"k": "eq", "rows": ["13 > 5"]}]],
+  "pic": {"first": true, "see": []}
  }
 }

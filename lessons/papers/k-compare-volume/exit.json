@@ -21,24 +21,23 @@
   {
    "id": "K_Compare_volume-exit-1",
    "n": 1,
-   "prompt": "A is nearly full. B is nearly empty. A has ___ water than B. Circle the word.",
+   "prompt": "A or B: circle more water. C or D: circle less water.",
    "kind": "text",
-   "answer_line": "more less",
-   "read_aloud": "Say: \"A is nearly full. B is nearly empty. A has ___ water than B. Circle the word.\" Point to the picture.",
+   "answer_line": "",
+   "read_aloud": "Say: \"A or B: circle more water. C or D: circle less water.\" Point to the picture.",
    "ccss": "K.MD.A.2",
    "source_lesson": {
     "title": "Compare volume",
     "url": "lessons/k-compare-volume/",
     "problem": "Exit 1"
    },
-   "answer": "more",
-   "answer_full": "more",
-   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 304.0 223.0\" width=\"304.0\" height=\"223.0\"><svg x=\"0\" y=\"0\" width=\"127.0\" height=\"223.0\" viewBox=\"0 0 127 223\"><svg x=\"0.0\" y=\"0.0\" width=\"127.0\" height=\"179.0\" viewBox=\"0 0 127.0 179.0\"><rect x=\"12\" y=\"34.6\" width=\"99.5\" height=\"134.4\" fill=\"#8cc8f0\" data-cell=\"0\"/><path d=\"M10,10 L10,171.0 L113.5,171.0 L113.5,10\" fill=\"none\" stroke=\"#222\" stroke-width=\"3.4\"/></svg><text x=\"63.5\" y=\"213.0\" font-family=\"Andika, sans-serif\" font-size=\"30\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">A</text></svg><svg x=\"177.0\" y=\"0\" width=\"127.0\" height=\"223.0\" viewBox=\"0 0 127 223\"><svg x=\"0.0\" y=\"0.0\" width=\"127.0\" height=\"179.0\" viewBox=\"0 0 127.0 179.0\"><rect x=\"12\" y=\"152.4\" width=\"99.5\" height=\"16.6\" fill=\"#8cc8f0\" data-cell=\"0\"/><path d=\"M10,10 L10,171.0 L113.5,171.0 L113.5,10\" fill=\"none\" stroke=\"#222\" stroke-width=\"3.4\"/></svg><text x=\"63.5\" y=\"213.0\" font-family=\"Andika, sans-serif\" font-size=\"30\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">B</text></svg></svg>",
-   "work": "<p class=\"choices\"><span class=\"ch\">more</span><span class=\"ch\">less</span></p>",
+   "answer": "More: B. Less: C.",
+   "answer_full": "More: B. Less: C.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 570.0 188.0\" width=\"570.0\" height=\"188.0\"><svg x=\"0\" y=\"0\" width=\"240.0\" height=\"188.0\" viewBox=\"0 0 240.0 188.0\"><svg x=\"0\" y=\"0\" width=\"105.0\" height=\"188.0\" viewBox=\"0 0 105 188\"><svg x=\"0.0\" y=\"0.0\" width=\"105.0\" height=\"144.0\" viewBox=\"0 0 105.0 144.0\"><rect x=\"12\" y=\"82.0\" width=\"77.0\" height=\"52.0\" fill=\"#8cc8f0\" data-cell=\"0\"/><path d=\"M10,10 L10,136.0 L91.0,136.0 L91.0,10\" fill=\"none\" stroke=\"#222\" stroke-width=\"3.4\"/></svg><text x=\"52.5\" y=\"178.0\" font-family=\"Andika, sans-serif\" font-size=\"30\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">A</text></svg><svg x=\"135.0\" y=\"0\" width=\"105.0\" height=\"188.0\" viewBox=\"0 0 105 188\"><svg x=\"0.0\" y=\"0.0\" width=\"105.0\" height=\"144.0\" viewBox=\"0 0 105.0 144.0\"><rect x=\"12\" y=\"28.0\" width=\"77.0\" height=\"106.0\" fill=\"#8cc8f0\" data-cell=\"0\"/><path d=\"M10,10 L10,136.0 L91.0,136.0 L91.0,10\" fill=\"none\" stroke=\"#222\" stroke-width=\"3.4\"/></svg><text x=\"52.5\" y=\"178.0\" font-family=\"Andika, sans-serif\" font-size=\"30\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">B</text></svg></svg><svg x=\"330.0\" y=\"0\" width=\"240.0\" height=\"188.0\" viewBox=\"0 0 240.0 188.0\"><svg x=\"0\" y=\"0\" width=\"105.0\" height=\"188.0\" viewBox=\"0 0 105 188\"><svg x=\"0.0\" y=\"0.0\" width=\"105.0\" height=\"144.0\" viewBox=\"0 0 105.0 144.0\"><rect x=\"12\" y=\"100.0\" width=\"77.0\" height=\"34.0\" fill=\"#8cc8f0\" data-cell=\"0\"/><path d=\"M10,10 L10,136.0 L91.0,136.0 L91.0,10\" fill=\"none\" stroke=\"#222\" stroke-width=\"3.4\"/></svg><text x=\"52.5\" y=\"178.0\" font-family=\"Andika, sans-serif\" font-size=\"30\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">C</text></svg><svg x=\"135.0\" y=\"0\" width=\"105.0\" height=\"188.0\" viewBox=\"0 0 105 188\"><svg x=\"0.0\" y=\"0.0\" width=\"105.0\" height=\"144.0\" viewBox=\"0 0 105.0 144.0\"><rect x=\"12\" y=\"58.0\" width=\"77.0\" height=\"76.0\" fill=\"#8cc8f0\" data-cell=\"0\"/><path d=\"M10,10 L10,136.0 L91.0,136.0 L91.0,10\" fill=\"none\" stroke=\"#222\" stroke-width=\"3.4\"/></svg><text x=\"52.5\" y=\"178.0\" font-family=\"Andika, sans-serif\" font-size=\"30\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">D</text></svg></svg></svg>",
    "teacher": {
-    "introduce": "In this problem we compare nearly full and nearly empty.",
-    "ell": "Read the sentence aloud.",
-    "tier2": "Read aloud; no prompting."
+    "introduce": "In this problem we find more water. Then we find less water.",
+    "ell": "Students say: “*Higher* water is more. / Circle [B]. | *Lower* water is less. / Circle [C].”",
+    "tier2": "First task: look at A and B only."
    }
   },
   {

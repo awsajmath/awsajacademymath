@@ -1,0 +1,297 @@
+{
+ "id": "G1_Compare_volume_and_capacity",
+ "module": "g1_compare_volume_and_capacity",
+ "gap": "The Exit compared only the water. It never asked which container can hold more.",
+ "new": {
+  "exit-0": {
+   "item": "dict(wide=True, prompt=\"1. Write &lt;, &gt; or =. 2. Circle the one with the greater capacity.\", svg=__import__(\"defs._yb67\", fromlist=[\"hrow\"]).hrow([labeled([glass(0.8), glass(0.4)], gap=30), labeled([glass(0, \"pot\"), glass(0, \"mug\")], gap=40).replace(\">A</text>\", \">pot</text>\").replace(\">B</text>\", \">mug</text>\")], gap=70), work=AN(SYM, \"&gt;\") + '<p class=\"frame\"><span class=\"pick\">pot</span> <span class=\"pick\">mug</span></p>', a=\"A > B; pot\")",
+   "g": {
+    "intro": "In this problem we compare the water. Then we compare the capacity.",
+    "teach": "A has more water: A > B. Capacity is the most it can hold. The pot holds more than the mug.",
+    "how": [
+     "Look at the water in A and B. A is higher.",
+     "Write >. The open side is by A.",
+     "Think: fill the pot and the mug. Which holds more?",
+     "Circle pot."
+    ],
+    "say": "A has *more* water. / A [>] B. | *Capacity* is / the most it can hold. / The [pot] can hold more.",
+    "tier": "Say more or less for A first. Then write the sign.",
+    "watch": "Writing <. Response: “The open side goes to more water.”",
+    "concrete": [
+     "Pour water in 2 same cups: a lot in A, a little in B.",
+     "Fill a mug with water. Pour it into a pot.",
+     "Is the pot full? No. The pot holds more."
+    ],
+    "visual": [
+     "Draw a line across from the water in A to B.",
+     "Draw arrows from the mug into the pot."
+    ],
+    "words": "A has more water. The pot can hold more.",
+    "best": [
+     {
+      "k": "jug",
+      "scale": false,
+      "jugs": [
+       0.8,
+       0.4
+      ]
+     },
+     {
+      "k": "pourfill",
+      "container": "glass",
+      "cups": 4,
+      "task": {
+       "t": "glass",
+       "g": [
+        0.8,
+        0.4
+       ],
+       "ask": "more",
+       "pick": [
+        0
+       ],
+       "cups": 10,
+       "ans": [
+        "write >"
+       ],
+       "fin": "8 cups is more than 4 cups. A [a:>] B.",
+       "why": "Count the same small cups for each glass.",
+       "echo": "*8* is more than *4*.",
+       "h": "A, B:",
+       "show": "A > B"
+      }
+     },
+     {
+      "k": "pourfill",
+      "container": "pot",
+      "cups": 6,
+      "task": {
+       "t": "cups",
+       "p": [
+        [
+         "pot",
+         6,
+         "pot"
+        ],
+        [
+         "mug",
+         1,
+         "mug"
+        ]
+       ],
+       "ans": "pot",
+       "tail": ""
+      }
+     }
+    ]
+   },
+   "g3": {
+    "say": "Show me what you learned today on your own.",
+    "ask": "Which has more water? Which can hold more?",
+    "right": "1: A > B · 2: pot",
+    "mistake": "Writes A < B: the open side is by the one with less."
+   },
+   "steps": {
+    "goal": "We find: the sign for A and B. Then which can hold more: the pot or the mug.",
+    "steps": [
+     "A and B are the same glass. Look at the water.",
+     "A has more water. B has less.",
+     "Write >. The open side is by A: A > B.",
+     "Capacity is the most it can hold. Look at the pot and the mug.",
+     "So circle pot. It can hold more than the mug."
+    ],
+    "why": "The water shows how much is in it now. The size shows how much it can hold.",
+    "say": [
+     "A has more water: A > B.",
+     "The pot can hold more."
+    ],
+    "answer": "A > B. The pot has the greater capacity.",
+    "keep": [
+     {
+      "k": "own",
+      "marks": [
+       [
+        "ring",
+        7,
+        4,
+        104,
+        152,
+        "b"
+       ],
+       [
+        "ring",
+        151,
+        4,
+        104,
+        152,
+        "b"
+       ]
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "line",
+        14,
+        42.8,
+        104,
+        42.8,
+        "r"
+       ],
+       [
+        "line",
+        158,
+        96.4,
+        248,
+        96.4,
+        "r"
+       ],
+       [
+        "t",
+        59,
+        100,
+        "more",
+        "b",
+        28
+       ],
+       [
+        "t",
+        203,
+        65,
+        "less",
+        "b",
+        28
+       ]
+      ]
+     },
+     [
+      {
+       "k": "own",
+       "marks": [
+        [
+         "line",
+         14,
+         42.8,
+         104,
+         42.8,
+         "r"
+        ],
+        [
+         "line",
+         158,
+         96.4,
+         248,
+         96.4,
+         "r"
+        ],
+        [
+         "t",
+         59,
+         100,
+         "more",
+         "b",
+         28
+        ],
+        [
+         "t",
+         203,
+         65,
+         "less",
+         "b",
+         28
+        ]
+       ],
+       "h": 210
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "eq",
+         "A {b:>} B",
+         44
+        ]
+       ]
+      }
+     ],
+     {
+      "k": "own",
+      "marks": [
+       [
+        "ring",
+        338,
+        32,
+        176,
+        126,
+        "b"
+       ],
+       [
+        "ring",
+        572,
+        52,
+        118,
+        106,
+        "b"
+       ]
+      ]
+     },
+     [
+      {
+       "k": "own",
+       "marks": [
+        [
+         "ring",
+         338,
+         32,
+         176,
+         126,
+         "r"
+        ]
+       ],
+       "h": 210
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "opt",
+         [
+          [
+           "pot",
+           "now"
+          ],
+          "mug"
+         ],
+         {
+          "per": 4
+         }
+        ]
+       ]
+      }
+     ]
+    ],
+    "pic": {
+     "first": true,
+     "see": []
+    },
+    "boxes": [
+     ">"
+    ]
+   },
+   "line": "Compares the water (A > B) and the capacity (pot).",
+   "materials": "2 same cups with water, 1 pot, 1 mug",
+   "show": {
+    "v": [
+     ">"
+    ],
+    "pick": [
+     0
+    ]
+   },
+   "pick": [
+    0
+   ]
+  }
+ }
+}

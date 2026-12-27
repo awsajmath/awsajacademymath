@@ -84,11 +84,11 @@
   },
   {
    "n": 10,
-   "say": "There are 5 spaces, so divide by 5.",
-   "ask": "What number does the arrow point to?",
+   "say": "Label the marks first.",
+   "ask": "Where does 550,000 go?",
    "look_for": {
-    "right": "2,000; 64,000",
-    "mistake": "Writes 62,000: divides by 10, so counts each space as 1,000."
+    "right": "Arrow halfway between 500,000 and 600,000",
+    "mistake": "Puts the arrow on 500,000."
    }
   },
   {
@@ -184,10 +184,10 @@
   {
    "n": 21,
    "say": "Work alone and show me what you learned today.",
-   "ask": "What is each interval worth?",
+   "ask": "What number is at the arrow? Where is 720,000?",
    "look_for": {
-    "right": "20,000",
-    "mistake": "Writes 16,000: divides 80,000 by the 5 marks, not the 4 spaces."
+    "right": "760,000; arrow at the first mark after 700,000",
+    "mistake": "Writes 730,000: counts each interval as 10,000."
    }
   },
   {
@@ -237,11 +237,11 @@
   },
   {
    "n": 27,
-   "say": "Label the marks first.",
-   "ask": "Where does 550,000 go?",
+   "say": "There are 5 spaces, so divide by 5.",
+   "ask": "What number does the arrow point to?",
    "look_for": {
-    "right": "Arrow halfway between 500,000 and 600,000",
-    "mistake": "Puts the arrow on 500,000."
+    "right": "2,000; 64,000",
+    "mistake": "Writes 62,000: divides by 10, so counts each space as 1,000."
    }
   },
   {

@@ -28,6 +28,7 @@
   "0fa65c508c": "Give the first step: 90 + 37 = 127 is written. Student finds 180 − 127.",
   "2d7849d50b": "Give the first step: 65 + 45 = 110 is written. Student finds 180 − 110.",
   "68a7e17a53": "Show 2 answers: 1 that works and 1 that does not. Ask, which one works? Then find 1 more.",
-  "9f17416080": "Give the first number. The student finds the rest, then tries a different first number."
+  "9f17416080": "Give the first number. The student finds the rest, then tries a different first number.",
+  "8a23cb406e": "Exit: no change to the task. Read it aloud; answer by pointing or saying."
  }
 }

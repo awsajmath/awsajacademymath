@@ -64,23 +64,23 @@
   "answer": "There are 10 counters."
  },
  "exit-0": {
-  "asks": {"n": 4, "1": "How many are in each group?"},
-  "goal": "We find: how many groups, and how many in each.",
+  "asks": {"n": 4, "2": "How many rings do you count?"},
+  "goal": "We make: groups of 4. Then we count the groups.",
   "steps": [
-   "Count the groups: 5. There are 5 groups.",
-   "Count 1 group: 4. Each group has 4.",
-   "The first number is the groups. The second is in each.",
+   "Ring 4 counters. That is 1 group.",
+   "Ring the next 4. Do it again and again.",
+   "Count the rings: 5 groups.",
    "So there are 5 equal groups of 4."
   ],
-  "why": "We count the groups first, then how many are in 1 group.",
+  "why": "Every ring has 4, so the groups are equal.",
   "say": [
-   "I count the groups first.",
-   "Then how many in each.",
+   "I ring 4 each time.",
+   "I count the rings: 5.",
    "5 equal groups of 4."
   ],
   "answer": "There are 5 equal groups of 4.",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
-  "keep": [{"k": "own", "marks": [["t", 60, 138, "1", "b", 30], ["t", 186, 138, "2", "b", 30], ["t", 312, 138, "3", "b", 30], ["t", 438, 138, "4", "b", 30], ["t", 564, 138, "5", "b", 30]], "crop": [0, 0, 624, 160]}, [{"k": "own", "marks": [["ring", 2, 2, 116, 116]]}, {"k": "gk", "p": [["eq", "1 group: {b:4}", 38]]}], [{"k": "own", "h": 130}, {"k": "gk", "p": [["eq", "{r:5} groups, {b:4} in each", 38]]}], [{"k": "own", "h": 130}, {"k": "gk", "p": [["eq", "{b:5} equal groups of {b:4}", 38]]}]]
+  "keep": [{"k": "own", "marks": [["ring", 10, 10, 196, 46, "b"]]}, {"k": "own", "marks": [["ring", 10, 10, 196, 46, "b"], ["ring", 210, 10, 196, 46, "b"], ["ring", 10, 60, 196, 46, "b"], ["ring", 210, 60, 196, 46, "b"], ["ring", 10, 110, 196, 46, "b"]]}, {"k": "own", "marks": [["ring", 10, 10, 196, 46, "b"], ["ring", 210, 10, 196, 46, "b"], ["ring", 10, 60, 196, 46, "b"], ["ring", 210, 60, 196, 46, "b"], ["ring", 10, 110, 196, 46, "b"], ["t", 33, 43, "1", "k", 28], ["t", 233, 43, "2", "k", 28], ["t", 33, 93, "3", "k", 28], ["t", 233, 93, "4", "k", 28], ["t", 33, 143, "5", "k", 28]]}, [{"k": "own", "marks": [["ring", 10, 10, 196, 46, "b"], ["ring", 210, 10, 196, 46, "b"], ["ring", 10, 60, 196, 46, "b"], ["ring", 210, 60, 196, 46, "b"], ["ring", 10, 110, 196, 46, "b"], ["t", 33, 43, "1", "k", 28], ["t", 233, 43, "2", "k", 28], ["t", 33, 93, "3", "k", 28], ["t", 233, 93, "4", "k", 28], ["t", 33, 143, "5", "k", 28]]}, {"k": "gk", "p": [["eq", "{b:5} equal groups of {b:4}", 36]]}]],
+  "pic": {"first": true, "see": []}
  },
  "ido-0": {
   "asks": {"n": 4, "3": "3 groups have 5 in each. How do we say it?"},
@@ -137,24 +137,6 @@
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  },
  "youdo-0": {
-  "asks": {"n": 4, "2": "Which comes first: the groups, or how many in each?"},
-  "goal": "We find: how many groups, and how many in each.",
-  "steps": [
-   "Count the plates: 5. There are 5 groups.",
-   "Count 1 plate: 2. Each group has 2.",
-   "The first number is the groups. The second is in each.",
-   "So there are 5 equal groups of 2."
-  ],
-  "why": "We count the groups first, then how many are in 1 group.",
-  "say": [
-   "I count the groups first.",
-   "Then how many in each.",
-   "5 equal groups of 2."
-  ],
-  "answer": "There are 5 equal groups of 2.",
-  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
- },
- "youdo-1": {
   "asks": {"n": 4, "2": "What does the first number tell us?"},
   "goal": "We find: how many groups, and how many in each.",
   "steps": [
@@ -170,6 +152,24 @@
    "2 equal groups of 5."
   ],
   "answer": "There are 2 equal groups of 5.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "youdo-1": {
+  "asks": {"n": 4, "2": "Which comes first: the groups, or how many in each?"},
+  "goal": "We find: how many groups, and how many in each.",
+  "steps": [
+   "Count the plates: 5. There are 5 groups.",
+   "Count 1 plate: 2. Each group has 2.",
+   "The first number is the groups. The second is in each.",
+   "So there are 5 equal groups of 2."
+  ],
+  "why": "We count the groups first, then how many are in 1 group.",
+  "say": [
+   "I count the groups first.",
+   "Then how many in each.",
+   "5 equal groups of 2."
+  ],
+  "answer": "There are 5 equal groups of 2.",
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  },
  "warm-1": {
@@ -320,41 +320,26 @@
   }
  },
  "youdo-4": {
-  "goal": "We find: how many equal groups of 2 there are.",
+  "asks": {"n": 4, "1": "Does B show 4 groups of 3?"},
+  "goal": "We decide: which pictures show 4 equal groups of 3?",
   "steps": [
-   "Draw a ring around 2 counters.",
-   "Do it again with the next 2. Stop when none are left.",
-   "Count the rings: 1, 2, 3, 4 and 1 more.",
-   "So there are 5 rings. There are 5 equal groups of 2."
+   "A: 4 groups, 3 in each. Yes.",
+   "B: 3 groups, 4 in each. No.",
+   "C: 4 groups, 3 in each. Yes.",
+   "So circle A and C."
   ],
-  "why": "Each ring has 2, so the groups are equal.",
+  "why": "The first number tells how many groups. The next number tells how many in each.",
   "say": [
-   "Ring 2 each time.",
-   "Count the rings.",
-   "5 equal groups of 2."
+   "Count the groups.",
+   "Count 1 group.",
+   "A and C match."
   ],
-  "answer": "There are 5 equal groups of 2.",
-  "pic": {
-   "fp": "116s825",
-   "make": [
-    ["Put out 10 counters.", {"k": "gk", "p": [["cu", [[10, "r"]], {"per": 13}]]}],
-    ["Put 2 counters on a plate. This is 1 group.", {"k": "gk", "p": [["cu", [[8, "r"]], {"per": 11}], ["grp", 1, 2, {"k": "ring"}]]}],
-    ["Put the next 2 counters on a new plate.", {"k": "gk", "p": [["cu", [[6, "r"]], {"per": 11}], ["grp", 2, 2, {"k": "ring"}]]}],
-    ["Keep going until no counters are left. Count the plates.", {"k": "gk", "p": [["cu", [[6, "r"]], {"per": 11}], ["grp", 2, 2, {"k": "ring"}]]}]
-   ],
-   "see": [
-    ["Look at the counters. We make groups of 2.", {"k": "own"}],
-    ["Touch 2 counters. Draw a ring around them. This is 1 group.", {"k": "own", "marks": [["path", "M10 6H98V56H10Z", "r"]], "crop": [-4, -6, 484, 74]}],
-    ["Touch the next 2 counters. Draw a ring.", {"k": "own", "marks": [["path", "M10 6H98V56H10Z", "r"], ["path", "M102 6H190V56H102Z", "r"]], "crop": [-4, -6, 484, 74]}],
-    ["So ring the other counters. Count your rings. Write how many groups.", [{"k": "own", "marks": [["path", "M10 6H98V56H10Z", "r"], ["path", "M102 6H190V56H102Z", "r"]], "crop": [-4, -6, 484, 74]}, {"k": "eq", "rows": ["There are ? equal groups of 2."]}]]
-   ],
-   "write": [
-    {"k": "own", "marks": [["path", "M10 6H98V56H10Z", "r"]], "crop": [-4, -6, 484, 74]},
-    {"k": "own", "marks": [["path", "M10 6H98V56H10Z", "r"], ["path", "M102 6H190V56H102Z", "r"]], "crop": [-4, -6, 484, 74]},
-    {"k": "own", "marks": [["path", "M10 6H98V56H10Z", "r"], ["path", "M102 6H190V56H102Z", "r"], ["path", "M194 6H282V56H194Z", "r"], ["path", "M286 6H374V56H286Z", "r"], ["path", "M378 6H466V56H378Z", "r"], ["t", 54.0, 80, "1", "b", 26], ["t", 146.0, 80, "2", "b", 26], ["t", 238.0, 80, "3", "b", 26], ["t", 330.0, 80, "4", "b", 26], ["t", 422.0, 80, "?", "b", 26]], "crop": [-4, -6, 484, 106]},
-    [{"k": "own", "marks": [["path", "M10 6H98V56H10Z", "r"], ["path", "M102 6H190V56H102Z", "r"], ["path", "M194 6H282V56H194Z", "r"], ["path", "M286 6H374V56H286Z", "r"], ["path", "M378 6H466V56H378Z", "r"], ["t", 54.0, 80, "1", "b", 26], ["t", 146.0, 80, "2", "b", 26], ["t", 238.0, 80, "3", "b", 26], ["t", 330.0, 80, "4", "b", 26], ["t", 422.0, 80, "5", "b", 26]], "crop": [-4, -6, 484, 106]}, {"k": "gk", "p": [["eq", "There are {b:5} equal groups of 2.", 30]]}]
-   ]
-  }
+  "answer": "A and C.",
+  "pic": {"fp": "1t1dz8e", "make": [["We want 4 groups. Put out 4 plates.", {"k": "grp", "n": 4, "each": 3, "done": 0}], ["Put 3 counters on the first plate.", {"k": "grp", "n": 4, "each": 3, "done": 1}], ["Put 3 counters on each plate.", {"k": "grp", "n": 4, "each": 3}], ["Look at your plates. Which pictures show the same groups?", {"k": "own"}]], "see": [["Look at A, B and C. We want 4 groups with 3 in each.", {"k": "own"}], ["Look at A. Count the groups. Then count 1 group.", {"k": "own", "marks": [["t", 213, 194, "? groups", "r", 34], ["t", 213, 255.2, "? in each", "r", 34]], "crop": [0, 0, 1100, 290]}], ["A has 4 groups. Each group has 3.", {"k": "own", "marks": [["t", 213, 194, "4 groups", "b", 34], ["t", 213, 255.2, "3 in each", "b", 34]], "crop": [0, 0, 1100, 290]}], ["Look at B. Count the groups. Then count 1 group.", {"k": "own", "marks": [["t", 213, 194, "4 groups", "b", 34], ["t", 213, 255.2, "3 in each", "b", 34], ["t", 618, 194, "? groups", "r", 34], ["t", 618, 255.2, "? in each", "r", 34]], "crop": [0, 0, 1100, 290]}], ["B has 3 groups. Each group has 4.", {"k": "own", "marks": [["t", 213, 194, "4 groups", "b", 34], ["t", 213, 255.2, "3 in each", "b", 34], ["t", 618, 194, "3 groups", "b", 34], ["t", 618, 255.2, "4 in each", "b", 34]], "crop": [0, 0, 1100, 290]}], ["So count C the same way. Circle all that show 4 groups of 3.", {"k": "own", "marks": [["t", 213, 194, "4 groups", "b", 34], ["t", 213, 255.2, "3 in each", "b", 34], ["t", 618, 194, "3 groups", "b", 34], ["t", 618, 255.2, "4 in each", "b", 34], ["t", 943, 194, "? groups", "r", 34], ["t", 943, 255.2, "? in each", "r", 34]], "crop": [0, 0, 1100, 290]}]]},
+  "fill": [
+   "4",
+   "3"
+  ]
  },
  "wedo-1": {
   "asks": {"n": 4, "1": "We need groups of 2. How many counters go on each plate?"},
@@ -505,39 +490,21 @@
   }
  },
  "youdo-3": {
-  "asks": {"n": 4, "1": "Does B show 4 groups of 3?"},
-  "goal": "We decide: which pictures show 4 equal groups of 3?",
+  "goal": "We find: how many equal groups of 2 there are.",
   "steps": [
-   "A: 4 groups, 3 in each. Yes.",
-   "B: 3 groups, 4 in each. No.",
-   "C: 4 groups, 3 in each. Yes.",
-   "So circle A and C."
+   "Draw a ring around 2 counters.",
+   "Do it again with the next 2. Stop when none are left.",
+   "Count the rings: 1, 2, 3, 4 and 1 more.",
+   "So there are 5 rings. There are 5 equal groups of 2."
   ],
-  "why": "The first number tells how many groups. The next number tells how many in each.",
+  "why": "Each ring has 2, so the groups are equal.",
   "say": [
-   "Count the groups.",
-   "Count 1 group.",
-   "A and C match."
+   "Ring 2 each time.",
+   "Count the rings.",
+   "5 equal groups of 2."
   ],
-  "answer": "A and C.",
-  "pic": {
-   "fp": "1t1dz8e",
-   "make": [
-    ["We want 4 groups. Put out 4 plates.", {"k": "grp", "n": 4, "each": 3, "done": 0}],
-    ["Put 3 counters on the first plate.", {"k": "grp", "n": 4, "each": 3, "done": 1}],
-    ["Put 3 counters on each plate.", {"k": "grp", "n": 4, "each": 3}],
-    ["Look at your plates. Which pictures show the same groups?", {"k": "own"}]
-   ],
-   "see": [
-    ["Look at A, B and C. We want 4 groups with 3 in each.", {"k": "own"}],
-    ["Look at A. Count the groups. Then count 1 group.", {"k": "own", "marks": [["t", 213, 194, "? groups", "r", 34], ["t", 213, 255.2, "? in each", "r", 34]], "crop": [0, 0, 1100, 290]}],
-    ["A has 4 groups. Each group has 3.", {"k": "own", "marks": [["t", 213, 194, "4 groups", "b", 34], ["t", 213, 255.2, "3 in each", "b", 34]], "crop": [0, 0, 1100, 290]}],
-    ["Look at B. Count the groups. Then count 1 group.", {"k": "own", "marks": [["t", 213, 194, "4 groups", "b", 34], ["t", 213, 255.2, "3 in each", "b", 34], ["t", 618, 194, "? groups", "r", 34], ["t", 618, 255.2, "? in each", "r", 34]], "crop": [0, 0, 1100, 290]}],
-    ["B has 3 groups. Each group has 4.", {"k": "own", "marks": [["t", 213, 194, "4 groups", "b", 34], ["t", 213, 255.2, "3 in each", "b", 34], ["t", 618, 194, "3 groups", "b", 34], ["t", 618, 255.2, "4 in each", "b", 34]], "crop": [0, 0, 1100, 290]}],
-    ["So count C the same way. Circle all that show 4 groups of 3.", {"k": "own", "marks": [["t", 213, 194, "4 groups", "b", 34], ["t", 213, 255.2, "3 in each", "b", 34], ["t", 618, 194, "3 groups", "b", 34], ["t", 618, 255.2, "4 in each", "b", 34], ["t", 943, 194, "? groups", "r", 34], ["t", 943, 255.2, "? in each", "r", 34]], "crop": [0, 0, 1100, 290]}]
-   ]
-  },
-  "fill": ["4", "3"]
+  "answer": "There are 5 equal groups of 2.",
+  "pic": {"fp": "116s825", "make": [["Put out 10 counters.", {"k": "gk", "p": [["cu", [[10, "r"]], {"per": 13}]]}], ["Put 2 counters on a plate. This is 1 group.", {"k": "gk", "p": [["cu", [[8, "r"]], {"per": 11}], ["grp", 1, 2, {"k": "ring"}]]}], ["Put the next 2 counters on a new plate.", {"k": "gk", "p": [["cu", [[6, "r"]], {"per": 11}], ["grp", 2, 2, {"k": "ring"}]]}], ["Keep going until no counters are left. Count the plates.", {"k": "gk", "p": [["cu", [[6, "r"]], {"per": 11}], ["grp", 2, 2, {"k": "ring"}]]}]], "see": [["Look at the counters. We make groups of 2.", {"k": "own"}], ["Touch 2 counters. Draw a ring around them. This is 1 group.", {"k": "own", "marks": [["path", "M10 6H98V56H10Z", "r"]], "crop": [-4, -6, 484, 74]}], ["Touch the next 2 counters. Draw a ring.", {"k": "own", "marks": [["path", "M10 6H98V56H10Z", "r"], ["path", "M102 6H190V56H102Z", "r"]], "crop": [-4, -6, 484, 74]}], ["So ring the other counters. Count your rings. Write how many groups.", [{"k": "own", "marks": [["path", "M10 6H98V56H10Z", "r"], ["path", "M102 6H190V56H102Z", "r"]], "crop": [-4, -6, 484, 74]}, {"k": "eq", "rows": ["There are ? equal groups of 2."]}]]], "write": [{"k": "own", "marks": [["path", "M10 6H98V56H10Z", "r"]], "crop": [-4, -6, 484, 74]}, {"k": "own", "marks": [["path", "M10 6H98V56H10Z", "r"], ["path", "M102 6H190V56H102Z", "r"]], "crop": [-4, -6, 484, 74]}, {"k": "own", "marks": [["path", "M10 6H98V56H10Z", "r"], ["path", "M102 6H190V56H102Z", "r"], ["path", "M194 6H282V56H194Z", "r"], ["path", "M286 6H374V56H286Z", "r"], ["path", "M378 6H466V56H378Z", "r"], ["t", 54.0, 80, "1", "b", 26], ["t", 146.0, 80, "2", "b", 26], ["t", 238.0, 80, "3", "b", 26], ["t", 330.0, 80, "4", "b", 26], ["t", 422.0, 80, "?", "b", 26]], "crop": [-4, -6, 484, 106]}, [{"k": "own", "marks": [["path", "M10 6H98V56H10Z", "r"], ["path", "M102 6H190V56H102Z", "r"], ["path", "M194 6H282V56H194Z", "r"], ["path", "M286 6H374V56H286Z", "r"], ["path", "M378 6H466V56H378Z", "r"], ["t", 54.0, 80, "1", "b", 26], ["t", 146.0, 80, "2", "b", 26], ["t", 238.0, 80, "3", "b", 26], ["t", 330.0, 80, "4", "b", 26], ["t", 422.0, 80, "5", "b", 26]], "crop": [-4, -6, 484, 106]}, {"k": "gk", "p": [["eq", "There are {b:5} equal groups of 2.", 30]]}]]}
  },
  "youdo-5": {
   "goal": "We find: how to make the groups equal.",

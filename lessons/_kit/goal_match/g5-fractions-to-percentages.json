@@ -1,0 +1,120 @@
+{
+ "id": "G5_Fractions_to_percentages",
+ "module": "g5_fractions_to_percentages",
+ "gap": "The Exit (9 tenths, × 10) was easier than I Do 2 and the You Do. Extra Practice asks 9 tenths two more times.",
+ "new": {
+  "exit-0": {
+   "item": "dict(OLD, prompt=\"Change 7/25 to a percentage.\", work=AN(fr(f'{sf(7, 25)} = {sf(\"{B}\", 100)} = {{B}}%'), \"28\", \"28\"), a=\"7/25 = 28/100 = 28%\")",
+   "g": {
+    "intro": "In this problem we change 7 twenty-fifths to a percentage.",
+    "teach": "25 × 4 = 100, so multiply top and bottom by 4: 7 × 4 = 28. 28 hundredths = 28%.",
+    "how": [
+     "What times 25 makes 100? 4.",
+     "Multiply the top by 4 too: 7 × 4 = 28.",
+     "28 out of 100 is 28%."
+    ],
+    "say": "25 × 4 = 100. / I multiply *top and bottom* / by 4. | [28] hundredths = [28]%.",
+    "tier": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+    "watch": "Writing 7%. Note it; reteach “the same × on the top”.",
+    "concrete": [
+     "Lay a 100 square. Split it into 25 equal parts (4 squares each).",
+     "Shade 7 of the parts.",
+     "Count the shaded squares: 7 × 4 = 28. 28 out of 100 = 28%."
+    ],
+    "visual": [
+     "Draw the fraction with × 4 arrows on the top and the bottom.",
+     "Shade 28 squares of a hundred square."
+    ],
+    "words": "25 × 4 = 100, so each part is 4 squares. The same × on the top.",
+    "best": [
+     {
+      "k": "percentgrid",
+      "shaded": 28
+     },
+     {
+      "k": "decimalgrid",
+      "grid": 100,
+      "shaded": 28
+     },
+     {
+      "k": "fractionbar",
+      "den": 25,
+      "shaded": 7
+     }
+    ]
+   },
+   "g3": {
+    "ask": "What is 7/25 as a percent?",
+    "right": "28 hundredths = 28%.",
+    "mistake": "Writes 7%: multiplies the bottom by 4 but not the top."
+   },
+   "steps": {
+    "boxes": [
+     "28",
+     "28"
+    ],
+    "goal": "We find: 7/25 as a percentage.",
+    "steps": [
+     "Make the denominator 100: 25 × 4 = 100.",
+     "Multiply the top by 4 too: 7 × 4 = 28.",
+     "Percent means out of 100.",
+     "So 7/25 = 28/100 = 28%."
+    ],
+    "why": "25 × 4 = 100, so 7/25 is 28 hundredths.",
+    "say": [
+     "Make the denominator 100.",
+     "7/25 is 28/100.",
+     "That is 28%."
+    ],
+    "answer": "7/25 = 28/100 = 28%.",
+    "pic": {
+     "first": true,
+     "see": []
+    },
+    "keep": [
+     {
+      "k": "eq",
+      "rows": [
+       "25 × 4 = 100",
+       "7/25 = ?/100"
+      ],
+      "size": 36
+     },
+     {
+      "k": "eq",
+      "rows": [
+       "7 × 4 = 28",
+       "7/25 = 28/100"
+      ],
+      "size": 36
+     },
+     {
+      "k": "sq100",
+      "n": 28,
+      "names": [
+       "28 out of 100"
+      ]
+     },
+     [
+      {
+       "k": "sq100",
+       "n": 28,
+       "names": [
+        "28%"
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "7/25 = 28/100 = 28%"
+       ],
+       "size": 34
+      }
+     ]
+    ]
+   },
+   "line": "28%: multiplies the top and the bottom by 4.",
+   "materials": "hundred square, colored pencil"
+  }
+ }
+}

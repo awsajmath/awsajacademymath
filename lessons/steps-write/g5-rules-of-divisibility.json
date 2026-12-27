@@ -455,49 +455,22 @@
   "fill": [null, "Yes", "No"]
  },
  "wedo-3": {
-  "goal": "We decide: which boxes get a check mark for 36 and 93?",
+  "goal": "We find: are 36 and 93 divisible by 2, by 3 and by 6?",
   "steps": [
-   "36: 3 + 6 = 9. 9 is divisible by 3. Check ÷ 3.",
-   "93: 9 + 3 = 12. 12 is divisible by 3. Check ÷ 3.",
-   "36 ÷ 4 = 9. Check ÷ 4 for 36.",
-   "93 ÷ 4 = 23 r 1. 93 gets no tick mark for ÷ 4.",
-   "÷ 12 needs both ÷ 3 and ÷ 4.",
-   "So 36 gets 3 tick marks: ÷ 3, ÷ 4, ÷ 12. 93 gets 1 tick mark: ÷ 3."
+   "÷ 2: the ones digit must be even. 36 ends in 6: yes. 93 ends in 3: no.",
+   "÷ 3: add the digits. 3 + 6 = 9: yes. 9 + 3 = 12: yes.",
+   "÷ 6: it must be divisible by 2 and by 3.",
+   "So 36 is divisible by 6. 93 is not."
   ],
-  "why": "12 = 3 × 4. A number is divisible by 12 when it is divisible by 3 and by 4.",
+  "why": "6 = 2 × 3, so both rules must work.",
   "say": [
-   "Digit sum for ÷ 3.",
-   "4 equal parts for ÷ 4.",
-   "÷ 12 needs both."
+   "36 is even. 93 is odd.",
+   "Both digit sums are in the 3s.",
+   "Only 36 is divisible by 6."
   ],
-  "answer": "36: ÷ 3, ÷ 4 and ÷ 12. 93: only ÷ 3.",
-  "pic": {
-   "fp": "1yfi51p",
-   "make": [
-    ["Take 36 counters. Make 3 equal rows. Do any counters stay?", {"k": "arr", "r": 3, "c": 12, "as": "dot", "side": "3 rows"}],
-    ["Now make 4 equal rows with the 36 counters. Do any stay?", {"k": "arr", "r": 4, "c": 9, "as": "dot", "side": "4 rows"}],
-    ["Now start 12 equal groups with the 36 counters. Put 3 in each. Do they fit?", {"k": "grp", "n": 12, "each": 3, "done": 4}],
-    ["Take 93 counters. Make 3 equal rows. Do any stay?", {"k": "arr", "r": 3, "c": 31, "as": "dot", "side": "3 rows"}],
-    ["Now make 4 equal rows with the 93 counters. Do any stay? Look below the rows.", [{"k": "arr", "r": 4, "c": 23, "as": "dot", "side": "4 rows"}, {"k": "arr", "r": 1, "c": 1, "as": "dot"}]]
-   ],
-   "see": [
-    ["Look at the table. We test 36 and 93 for ÷ 3, ÷ 4 and ÷ 12.", {"k": "own", "marks": []}],
-    ["÷ 3: add the digits of each number.", [{"k": "own", "marks": [["path", "M134,54 H230 V154 H134 Z", "r"]], "h": 150}, {"k": "eq", "rows": ["3 + 6 = ?", "9 + 3 = ?"]}]],
-    ["The digit sums are 9 and 12. Do jumps of 3 land on 9? On 12?", [{"k": "own", "marks": [["path", "M134,54 H230 V154 H134 Z", "r"]], "h": 150}, {"k": "line", "lo": 0, "hi": 12, "step": 1, "lab": 3, "jumps": [[0, 3, "3"], [3, 6, "3"]], "ring": [9, 12]}]],
-    ["÷ 4: try to share 36 and 93 into 4 equal parts. How many in each part?", [{"k": "own", "marks": [["path", "M230,54 H326 V154 H230 Z", "r"]], "h": 150}, {"k": "bar", "rows": [{"lab": "36", "n": [4, 9, "?"]}, {"lab": "93", "n": [4, 23.25, "?"]}]}]],
-    ["36 makes 4 parts of 9. 93 makes 4 parts of 23, and 1 is left over.", [{"k": "own", "marks": [["path", "M230,54 H326 V154 H230 Z", "r"]], "h": 150}, {"k": "bar", "rows": [{"lab": "36", "n": [4, 9, "9"]}, {"lab": "93", "parts": [[23, "23"], [23, "23"], [23, "23"], [23, "23"], [1, "", "r"]], "under": [[4, 4, "1 left over"]]}]}]],
-    ["÷ 12 needs ÷ 3 and ÷ 4. Look along each row.", {"k": "own", "marks": [["path", "M326,54 H422 V154 H326 Z", "r"], ["arrow", 150, 94, 320, 94, "p"], ["arrow", 150, 144, 320, 144, "p"]]}],
-    ["So put a check mark in each box that works.", {"k": "own", "marks": []}]
-   ],
-   "write": [
-    [{"k": "own", "marks": [["path", "M134,54 H230 V154 H134 Z", "r"]], "h": 150}, {"k": "eq", "rows": ["3 + 6 = ?", "9 + 3 = ?"]}],
-    [{"k": "own", "marks": [["path", "M134,54 H230 V154 H134 Z", "r"]], "h": 150}, {"k": "line", "lo": 0, "hi": 12, "step": 1, "lab": 3, "jumps": [[0, 3, "3"], [3, 6, "3"]], "ring": [9, 12]}],
-    [{"k": "own", "marks": [["path", "M230,54 H326 V154 H230 Z", "r"]], "h": 150}, {"k": "bar", "rows": [{"lab": "36", "n": [4, 9, "9"]}, {"lab": "93", "parts": [[23, "23"], [23, "23"], [23, "23"], [23, "23"], [1, "", "r"]], "under": [[4, 4, "1 left over"]]}]}],
-    [{"k": "own", "marks": [["path", "M230,54 H326 V154 H230 Z", "r"]], "h": 150}, {"k": "bar", "rows": [{"lab": "36", "n": [4, 9, "9"]}, {"lab": "93", "parts": [[23, "23"], [23, "23"], [23, "23"], [23, "23"], [1, "", "r"]], "under": [[4, 4, "1 left over"]]}]}],
-    {"k": "own", "marks": [["path", "M326,54 H422 V154 H326 Z", "r"], ["arrow", 150, 94, 320, 94, "p"], ["arrow", 150, 144, 320, 144, "p"]]},
-    {"k": "own", "marks": [["path", "M169,80 l9,10 l18,-22", "b"], ["path", "M265,80 l9,10 l18,-22", "b"], ["path", "M361,80 l9,10 l18,-22", "b"], ["path", "M169,130 l9,10 l18,-22", "b"]]}
-   ]
-  }
+  "answer": "36: ÷2 yes, ÷3 yes, ÷6 yes. 93: ÷2 no, ÷3 yes, ÷6 no.",
+  "pic": {"make": [["Take 36 counters. Make 6 equal rows. Is any counter left over?", {"k": "arr", "r": 6, "c": 6}]], "see": [["Look at the ones digits. Which number is even?", {"k": "cards", "items": ["36", "93"]}], ["Add the digits of each number.", {"k": "eq", "rows": ["3 + 6 = ?", "9 + 3 = ?"], "size": 34}]]},
+  "keep": [{"k": "tab", "head": ["", "÷ 2?", "÷ 3?", "÷ 6?"], "rows": [["36", "✓", "", ""], ["93", "✗", "", ""]], "first": true}, [{"k": "tab", "head": ["", "÷ 2?", "÷ 3?", "÷ 6?"], "rows": [["36", "✓", "✓", ""], ["93", "✗", "✓", ""]], "first": true}], [{"k": "tab", "head": ["", "÷ 2?", "÷ 3?", "÷ 6?"], "rows": [["36", "✓", "✓", "?"], ["93", "✗", "✓", "?"]], "first": true}, {"k": "eq", "rows": ["÷ 6: ÷ 2 AND ÷ 3"], "size": 32}], {"k": "tab", "head": ["", "÷ 2?", "÷ 3?", "÷ 6?"], "rows": [["36", "✓", "✓", "✓"], ["93", "✗", "✓", "✗"]], "first": true}]
  },
  "youdo-3": {
   "goal": "We decide: is 7,425 divisible by 3, by 9 and by 5?",

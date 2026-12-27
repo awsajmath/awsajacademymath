@@ -34,6 +34,7 @@
   "be9900a97e": "The *comma* splits / thousands from ones. / After the comma is 619. | Three hundred fifty-two thousand, / [six hundred nineteen].",
   "bd808ad1ca": "*0s hold* the places. | 402 thousand, 18 / is [402,018].",
   "30c78472e7": "We do not write / a part for a 0. | [506,100] = [500,000] + [6,000] + [100]",
-  "aa13e7edfd": "The word thousand / is where the comma goes. | three hundred [five] thousand, [forty] = [305,040]"
+  "aa13e7edfd": "The word thousand / is where the comma goes. | three hundred [five] thousand, [forty] = [305,040]",
+  "9220913cb3": "The *0s* get no part. | [500,000] + [8,000] / + [60] + [1]. | 402 thousand, 18 / is [402,018]."
  }
 }

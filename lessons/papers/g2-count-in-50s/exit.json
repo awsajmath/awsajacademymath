@@ -21,27 +21,24 @@
   {
    "id": "G2_Count_in_50s-exit-1",
    "n": 1,
-   "prompt": "Count in 50s. Fill in the track.",
+   "prompt": "Count on in 50s. Then count back.",
    "kind": "text",
    "answer_line": "",
-   "read_aloud": "Say: \"Count in 50s. Fill in the track.\" Point to the picture.",
+   "read_aloud": "Say: \"Count on in 50s. Then count back.\" Point to the picture.",
    "ccss": "2.NBT.A.2",
    "source_lesson": {
     "title": "Count in 50s",
     "url": "lessons/g2-count-in-50s/",
     "problem": "Exit 1"
    },
-   "answer": "100, 250, 300, 400",
-   "answer_full": "100, 250, 300, 400",
-   "svg": "<svg data-write=\"1\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 638 64\" width=\"638\" height=\"64\"><rect x=\"4\" y=\"4\" width=\"70\" height=\"56\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.2\"/><text x=\"39.0\" y=\"41.0\" font-family=\"Andika, sans-serif\" font-size=\"25.0\" text-anchor=\"middle\">50</text><rect x=\"74\" y=\"4\" width=\"70\" height=\"56\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.2\"/><rect x=\"144\" y=\"4\" width=\"70\" height=\"56\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.2\"/><text x=\"179.0\" y=\"41.0\" font-family=\"Andika, sans-serif\" font-size=\"25.0\" text-anchor=\"middle\">150</text><rect x=\"214\" y=\"4\" width=\"70\" height=\"56\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.2\"/><text x=\"249.0\" y=\"41.0\" font-family=\"Andika, sans-serif\" font-size=\"25.0\" text-anchor=\"middle\">200</text><rect x=\"284\" y=\"4\" width=\"70\" height=\"56\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.2\"/><rect x=\"354\" y=\"4\" width=\"70\" height=\"56\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.2\"/><rect x=\"424\" y=\"4\" width=\"70\" height=\"56\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.2\"/><text x=\"459.0\" y=\"41.0\" font-family=\"Andika, sans-serif\" font-size=\"25.0\" text-anchor=\"middle\">350</text><rect x=\"494\" y=\"4\" width=\"70\" height=\"56\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.2\"/><rect x=\"564\" y=\"4\" width=\"70\" height=\"56\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.2\"/><text x=\"599.0\" y=\"41.0\" font-family=\"Andika, sans-serif\" font-size=\"25.0\" text-anchor=\"middle\">450</text></svg>",
-   "work": "<div class=\"vis\"></div>",
+   "answer": "500, 550 · 250, 200",
+   "answer_full": "500, 550 · 250, 200",
+   "svg": "<svg data-write=\"1\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 428.0 166.0\" width=\"428.0\" height=\"166.0\"><svg x=\"0\" y=\"0\" width=\"428.0\" height=\"70.0\" viewBox=\"0 0 428 70\"><rect x=\"4\" y=\"4\" width=\"84\" height=\"62\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.2\"/><text x=\"46.0\" y=\"45.8\" font-family=\"Andika, sans-serif\" font-size=\"30.0\" text-anchor=\"middle\">400</text><rect x=\"88\" y=\"4\" width=\"84\" height=\"62\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.2\"/><text x=\"130.0\" y=\"45.8\" font-family=\"Andika, sans-serif\" font-size=\"30.0\" text-anchor=\"middle\">450</text><rect x=\"172\" y=\"4\" width=\"84\" height=\"62\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.2\"/><rect x=\"256\" y=\"4\" width=\"84\" height=\"62\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.2\"/><rect x=\"340\" y=\"4\" width=\"84\" height=\"62\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.2\"/><text x=\"382.0\" y=\"45.8\" font-family=\"Andika, sans-serif\" font-size=\"30.0\" text-anchor=\"middle\">600</text></svg><svg x=\"0\" y=\"96.0\" width=\"428.0\" height=\"70.0\" viewBox=\"0 0 428 70\"><rect x=\"4\" y=\"4\" width=\"84\" height=\"62\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.2\"/><text x=\"46.0\" y=\"45.8\" font-family=\"Andika, sans-serif\" font-size=\"30.0\" text-anchor=\"middle\">350</text><rect x=\"88\" y=\"4\" width=\"84\" height=\"62\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.2\"/><text x=\"130.0\" y=\"45.8\" font-family=\"Andika, sans-serif\" font-size=\"30.0\" text-anchor=\"middle\">300</text><rect x=\"172\" y=\"4\" width=\"84\" height=\"62\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.2\"/><rect x=\"256\" y=\"4\" width=\"84\" height=\"62\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.2\"/><rect x=\"340\" y=\"4\" width=\"84\" height=\"62\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.2\"/><text x=\"382.0\" y=\"45.8\" font-family=\"Andika, sans-serif\" font-size=\"30.0\" text-anchor=\"middle\">150</text></svg></svg>",
    "inline_answer": true,
    "teacher": {
-    "introduce": "In this problem we count in 50s and fill the track.",
-    "say": "“Read it yourself. Count in 50s.”",
-    "ell": "Read the prompt aloud. Point to the first box.",
-    "tier2": "Allow the line marked in 50s.",
-    "if_stuck": "Reteach the prerequisite: count in 5s, then in 50s. 2 fifties make 100: put coins of 50 dh in pairs."
+    "introduce": "In this problem we count on in 50s. Then we count back in 50s.",
+    "ell": "Students say: “Count on: *50 more*. / 400, 450, [500], [550], 600. | Count back: *50 less*. / 350, 300, [250], [200], 150.”",
+    "tier2": "Do 50, 100, ? first. Then 200, 150, ?."
    }
   },
   {

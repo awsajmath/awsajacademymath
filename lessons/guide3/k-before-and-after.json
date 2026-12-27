@@ -75,11 +75,11 @@
   },
   {
    "n": 9,
-   "say": "Let's order 3 pictures.",
-   "ask": "What happens first, next and last?",
+   "say": "I say the day in order. Then I look for after.",
+   "ask": "What is first? What comes after play?",
    "look_for": {
-    "right": "school 3, wake up 1, breakfast 2",
-    "mistake": "Writes 1, 2, 3 left to right, so school gets 1."
+    "right": "bed 3, school 1, play 2 · go to bed",
+    "mistake": "Circles school: mixes up before and after."
    }
   },
   {
@@ -129,11 +129,11 @@
   },
   {
    "n": 15,
-   "say": "Now try this one on your own.",
+   "say": "Let's order 3 pictures.",
    "ask": "What happens first, next and last?",
    "look_for": {
-    "right": "breakfast 2, school 3, wake up 1",
-    "mistake": "Numbers the pictures from left to right."
+    "right": "bed 3, play 2, wake up 1",
+    "mistake": "Writes 1 for bed: numbers the pictures left to right."
    }
   },
   {
@@ -150,17 +150,17 @@
    "say": "Mark your work with a colored pen.",
    "ask": "Which problems did you get right?",
    "look_for": {
-    "right": "1: wake up · 2: breakfast 2, school 3, wake up 1 · 3: Any 2 things before bed. 1 is what happens first.",
+    "right": "1: wake up · 2: bed 3, play 2, wake up 1 · 3: Any 2 things before bed. 1 is what happens first.",
     "mistake": "3: writes 1, 2, 3 left to right, so breakfast gets 1."
    }
   },
   {
    "n": 18,
    "say": "Show me what you learned today.",
-   "ask": "What do I do before school?",
+   "ask": "What is first? What do I do after school?",
    "look_for": {
-    "right": "wake up",
-    "mistake": "Circles go to bed: mixes up before and after."
+    "right": "school 2, bed 3, wake up 1 · go to bed",
+    "mistake": "Circles wake up: mixes up before and after."
    }
   },
   {
@@ -228,11 +228,11 @@
   },
   {
    "n": 26,
-   "say": "Let's order 3 pictures.",
+   "say": "Now try this one on your own.",
    "ask": "What happens first, next and last?",
    "look_for": {
-    "right": "bed 3, play 2, wake up 1",
-    "mistake": "Writes 1 for bed: numbers the pictures left to right."
+    "right": "breakfast 2, school 3, wake up 1",
+    "mistake": "Numbers the pictures from left to right."
    }
   },
   {

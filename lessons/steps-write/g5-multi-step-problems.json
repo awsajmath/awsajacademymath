@@ -606,42 +606,23 @@
   }
  },
  "youdo-7": {
-  "goal": "We find: how far Saad walks in all.",
+  "goal": "We find: how much water there is now.",
   "steps": [
-   "Make fourths: 1 1/2 = 1 2/4.",
-   "Add the fourths: 2/4 + 3/4 = 5/4.",
-   "4 fourths make 1 whole: 5/4 = 1 1/4.",
-   "So 1 + 1 1/4 = 2 1/4. Saad walks 2 1/4 km in all."
+   "Mo has 2 1/4 L. Mo pours out 5/8 L, then adds 1/2 L.",
+   "Make eighths: 2 1/4 = 18/8 and 1/2 = 4/8.",
+   "Step 1: 18/8 − 5/8 = 13/8.",
+   "Step 2: 13/8 + 4/8 = 17/8.",
+   "So 17/8 = 2 1/8. There are 2 1/8 L now."
   ],
-  "why": "We make the parts the same size. Then 4 fourths make a new whole.",
+  "why": "Pour out means less water. Add means more water. We do the steps in order.",
   "say": [
-   "Make fourths.",
-   "Add the fourths.",
-   "4 fourths make 1 whole."
+   "Make eighths.",
+   "Pour out: subtract.",
+   "Then add."
   ],
-  "answer": "Saad walks 2 1/4 km in all.",
-  "pic": {
-   "fp": "8js3lu",
-   "make": [
-    ["Make a floor line from 0 to 3 km. Walk 1 1/2 from 0. Stop there.", {"k": "line", "lo": 0, "hi": 3, "step": 0.25, "lab": 1, "jumps": [[0, 1.5, "1 1/2"]]}],
-    ["Now walk 3/4 more. Each small space is 1/4. Go to 2 first. How many fourths is it?", {"k": "line", "lo": 0, "hi": 3, "step": 0.25, "lab": 1, "pts": [[1.5, "1 1/2", "o"]], "jumps": [[1.5, 2, "?/4"]]}],
-    ["It is 2 fourths. You need 3 fourths. Walk the last part. Where do you stop?", {"k": "line", "lo": 0, "hi": 3, "step": 0.25, "lab": 1, "pts": [[1.5, "1 1/2", "o"]], "jumps": [[1.5, 2, "2/4"]]}]
-   ],
-   "see": [
-    ["Read the story two times. Circle 1 1/2 and 3/4.", {"k": "own", "marks": [["ring", 180, 8, 70, 76], ["ring", 272, 98, 38, 76]]}],
-    ["Saad walks 1 1/2 km, then 3/4 km more. Put the 2 parts in one bar.", [{"k": "own", "marks": [], "h": 125}, {"k": "bar", "rows": [{"parts": [[6, "1 1/2 km", "o"], [3, "3/4 km", "g"]], "top": "? km"}]}]],
-    ["Make fourths, so we can add. 1/2 = ?/4", [{"k": "own", "marks": [["ring", 180, 8, 70, 76]], "h": 125}, {"k": "frac", "items": [[1, 2, "1/2 = ?/4", "o", 2], [3, 4, "3/4", "g"]]}]],
-    ["1/2 = 2/4. Now add the fourths: 2 + 3 = ?", [{"k": "own", "marks": [["ring", 180, 8, 70, 76]], "h": 125}, {"k": "frac", "items": [[1, 2, "1/2 = 2/4", "o", 2], [3, 4, "3/4", "g"]]}]],
-    ["2 + 3 = 5. We have 1 whole and 5 fourths.", [{"k": "own", "marks": [], "h": 125}, {"k": "bar", "rows": [{"parts": [[4, "1", "o"], [2, "2/4", "o"], [3, "3/4", "g"]], "top": "? km", "under": [[1, 2, "5/4"]]}]}]],
-    ["So make 1 whole from 4 of the fourths. Write how far in all.", [{"k": "own", "marks": [], "h": 125}, {"k": "bar", "rows": [{"parts": [[4, "1", "o"], [2, "2/4", "o"], [3, "3/4", "g"]], "top": "? km", "under": [[1, 2, "5/4"]]}]}]]
-   ],
-   "write": [
-    [{"k": "own", "marks": [["ring", 180, 8, 70, 76]], "h": 125}, {"k": "frac", "items": [[1, 2, "1/2 = 2/4", "o", 2], [3, 4, "3/4", "g"]]}],
-    [{"k": "own", "marks": [], "h": 125}, {"k": "bar", "rows": [{"parts": [[4, "1", "o"], [2, "2/4", "o"], [3, "3/4", "g"]], "top": "? km", "under": [[1, 2, "5/4"]]}]}],
-    [{"k": "own", "marks": [], "h": 125}, {"k": "bar", "rows": [{"parts": [[4, "1", "o"], [2, "2/4", "o"], [2, "2/4", "g"], [1, "1/4", "g"]], "top": "? km", "under": [[1, 2, "1"]]}]}],
-    [{"k": "own", "marks": [], "h": 125}, {"k": "bar", "rows": [{"parts": [[4, "1", "o"], [2, "2/4", "o"], [2, "2/4", "g"], [1, "1/4", "g"]], "top": "2 1/4 km", "under": [[1, 2, "1"]]}]}, {"k": "gk", "p": [["eq", "1 1/2 + 3/4 = {b:2 1/4}", 38]]}]
-   ]
-  }
+  "answer": "There are 2 1/8 L now",
+  "keep": [{"k": "bar", "rows": [{"parts": [[180, "2 1/4", "b"]], "top": "Mo has"}]}, [{"k": "bar", "rows": [{"parts": [[180, "18/8", "b"]], "top": "Mo has"}]}, {"k": "eq", "rows": ["2 1/4 = 9/4 = 18/8"], "size": 36}], [{"k": "bar", "rows": [{"parts": [[130, "13/8", "b"], [50, "5/8", "y", "x"]], "top": "18/8 L"}]}, {"k": "eq", "rows": ["18/8 − 5/8 = 13/8"], "size": 36}], [{"k": "bar", "rows": [{"parts": [[130, "13/8", "b"], [40, "4/8", "g"]], "top": "17/8 L"}]}, {"k": "eq", "rows": ["13/8 + 4/8 = 17/8"], "size": 36}], [{"k": "frac", "items": [[17, 8, "17/8", "b"]]}, {"k": "gk", "p": [["eq", "17/8 = {b:2 1/8} L", 36]]}]],
+  "pic": {"first": true, "see": []}
  },
  "youdo-8": {
   "goal": "We find: 2 ways that work.",
@@ -744,20 +725,22 @@
     ["So jump back 6/12. Write where you land.", [{"k": "own", "marks": [["t", 348.5, 48, "?", "r", 30], ["t", 403.7, 25, "?", "r", 26], ["t", 403.7, 71, "?", "r", 26]], "h": 120}, {"k": "line", "lo": 0, "hi": 2.5, "step": 0.08333333333333333, "lab": [0, 1, 2], "jumps": [[2.0833333333333335, 1.5833333333333333, "− 6/12"]], "pts": [[2.0833333333333335, "2 1/12"], [1.5833333333333333, "?"]]}, {"k": "eq", "rows": ["2 1/12 − 6/12 = ?"]}]]]}
  },
  "exit-1": {
-  "goal": "We find: how much more water than milk Noor drinks.",
+  "goal": "We find: how much ribbon is left.",
   "steps": [
-   "Water is 3/4 cup. Milk is 1/5 cup. How much more: subtract 3/4 − 1/5.",
-   "Use twentieths: 20 is a multiple of 4 and 5.",
-   "Change each: 3/4 = 15/20 and 1/5 = 4/20.",
-   "So 15/20 − 4/20 = 11/20. Noor drinks 11/20 cup more water than milk."
+   "Noor has 1 3/4 m. Noor uses 1/2 m and 1/3 m. Take both away.",
+   "Make twelfths: 1 3/4 = 21/12, 1/2 = 6/12, 1/3 = 4/12.",
+   "Step 1: 21/12 − 6/12 = 15/12.",
+   "Step 2: 15/12 − 4/12 = 11/12.",
+   "So 11/12 m of ribbon is left."
   ],
-  "why": "We can only subtract parts of the same size, so we change both to twentieths.",
+  "why": "We can only subtract parts of the same size, so we change all to twelfths.",
   "say": [
-   "Subtract to find how much more.",
-   "Use twentieths.",
-   "11/20 cup more."
+   "2 steps: subtract, subtract.",
+   "Use twelfths.",
+   "11/12 m is left."
   ],
-  "answer": "11/20 cup more water",
-  "keep": [[{"k": "bar", "rows": [{"lab": "water", "parts": [[15, "3/4 cup", "b"]]}, {"lab": "milk", "parts": [[4, "1/5 cup", "y"], [11, "?", "w", "d"]]}]}, {"k": "eq", "rows": ["3/4 − 1/5 = ?"]}], [{"k": "bar", "rows": [{"lab": "water", "parts": [[15, "3/4 cup", "b"]]}, {"lab": "milk", "parts": [[4, "1/5 cup", "y"], [11, "?", "w", "d"]]}]}, {"k": "eq", "rows": ["4 × 5 = 20: twentieths"]}], [{"k": "bar", "rows": [{"lab": "water", "parts": [[15, "15/20", "b"]]}, {"lab": "milk", "parts": [[4, "4/20", "y"], [11, "?", "w", "d"]]}]}, {"k": "eq", "rows": ["3/4 = 15/20", "1/5 = 4/20"]}], [{"k": "bar", "rows": [{"lab": "water", "parts": [[15, "15/20", "b"]]}, {"lab": "milk", "parts": [[4, "4/20", "y"], [11, "11/20", "w", "d"]]}]}, {"k": "gk", "p": [["eq", "15/20 − 4/20 = {b:11/20}", 36], ["eq", "{b:11/20} cup more water", 36]]}]]
+  "answer": "11/12 m of ribbon is left",
+  "keep": [{"k": "bar", "rows": [{"parts": [[60, "1/2", "y"], [40, "1/3", "g"], [110, "?", "b"]], "top": "1 3/4 m"}]}, [{"k": "bar", "rows": [{"parts": [[60, "6/12", "y"], [40, "4/12", "g"], [110, "?", "b"]], "top": "21/12 m"}]}, {"k": "eq", "rows": ["1 3/4 = 7/4 = 21/12"], "size": 36}], [{"k": "bar", "rows": [{"parts": [[60, "6/12", "y", "x"], [150, "15/12", "b"]], "top": "21/12 m"}]}, {"k": "eq", "rows": ["21/12 − 6/12 = 15/12"], "size": 36}], [{"k": "bar", "rows": [{"parts": [[60, "6/12", "y", "x"], [40, "4/12", "g", "x"], [110, "11/12", "b"]], "top": "21/12 m"}]}, {"k": "eq", "rows": ["15/12 − 4/12 = 11/12"], "size": 36}], [{"k": "bar", "rows": [{"parts": [[60, "6/12", "y", "x"], [40, "4/12", "g", "x"], [110, "11/12", "b"]], "top": "21/12 m"}]}, {"k": "gk", "p": [["eq", "{b:11/12} m is left", 36]]}]],
+  "pic": {"first": true, "see": []}
  }
 }

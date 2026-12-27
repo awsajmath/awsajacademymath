@@ -1,0 +1,168 @@
+{
+ "id": "G5_Multiply_up_to_a_4_digit_number_by_a_2_digit_number",
+ "module": "g5_multiply_up_to_a_4_digit_number_by_a_2_digit_number",
+ "gap": "The goal is a 4-digit number by a 2-digit number. The Exit uses a 3-digit number.",
+ "new": {
+  "exit-0": {
+   "item": "dict(OLD, prompt=\"Find 2,316 × 42. Complete the column method.\", svg=G(2316, 42), a=\"4,632; 92,640; 97,272\")",
+   "g": {
+    "intro": "In this problem we use the column method.",
+    "teach": "42 is 40 and 2. 2,316 × 2 = 4,632. 2,316 × 40 = 92,640. Add: 97,272.",
+    "how": [
+     "Ones row: 2,316 × 2 = 4,632.",
+     "Tens row: write 0 first. 2,316 × 40 = 92,640.",
+     "Add the 2 rows: 97,272."
+    ],
+    "say": "I multiply by the *ones*, / then by the *tens*. / A 0 holds the ones. | 2,316 × 2 = [4,632]. / 2,316 × 40 = [92,640]. / 2,316 × 42 = [97,272].",
+    "tier": "Smaller: 316 × 42 first (632 + 12,640 = 13,272).",
+    "watch": "Writing 9,264 in the tens row (no 0). Response: “We multiply by 40, not by 4.”",
+    "concrete": [
+     "Split 42 into 4 tens and 2 ones.",
+     "Ones part: 2 groups of 2,316 = 4,632.",
+     "Tens part: 40 groups of 2,316 = 92,640.",
+     "Put the 2 parts together: 97,272."
+    ],
+    "visual": [
+     "Draw an area model: 2,316 along the top, 40 and 2 down the side.",
+     "Write 92,640 and 4,632 in the 2 parts. Add them."
+    ],
+    "words": "42 is 40 and 2. Multiply by each part, then add.",
+    "best": [
+     {
+      "k": "areamodel",
+      "a": 2316,
+      "b": 42,
+      "split": "place"
+     },
+     {
+      "k": "column",
+      "op": "×",
+      "a": "2316",
+      "b": "42",
+      "mode": "steps"
+     },
+     {
+      "k": "pvchart",
+      "digits": "2316",
+      "cols": [
+       "Th",
+       "H",
+       "T",
+       "O"
+      ]
+     }
+    ]
+   },
+   "g3": {
+    "ask": "What is 2,316 × 40?",
+    "right": "1: 4,632; 92,640; 97,272 · 2: 2,580",
+    "mistake": "Writes 13,896: forgets the 0 in 92,640."
+   },
+   "steps": {
+    "goal": "We find: 2,316 × 42.",
+    "steps": [
+     "Write 2,316 with 42 under it. Line up the ones.",
+     "Ones row: 2,316 × 2 = 4,632.",
+     "Tens row: write 0 first. 2,316 × 40 = 92,640.",
+     "Add the 2 rows: 4,632 + 92,640.",
+     "So 4,632 + 92,640 = 97,272. 2,316 × 42 = 97,272."
+    ],
+    "why": "42 is 40 and 2. 2,316 × 42 is 2,316 × 2 plus 2,316 × 40.",
+    "say": [
+     "Ones row first.",
+     "Then a 0 and the tens.",
+     "Add the 2 rows."
+    ],
+    "answer": "4,632 + 92,640 = 97,272. 2,316 × 42 = 97,272.",
+    "keep": [
+     {
+      "k": "col",
+      "op": "×",
+      "rows": [
+       "2,316",
+       "42"
+      ],
+      "ans": ""
+     },
+     {
+      "k": "col",
+      "op": "×",
+      "rows": [
+       "2,316",
+       "42"
+      ],
+      "ans": "4,632"
+     },
+     {
+      "k": "col",
+      "op": "×",
+      "rows": [
+       "2,316",
+       "42"
+      ],
+      "ans": "92,640",
+      "more": [
+       "4,632"
+      ]
+     },
+     {
+      "k": "col",
+      "op": "×",
+      "rows": [
+       "2,316",
+       "42"
+      ],
+      "ans": "?",
+      "more": [
+       "4,632",
+       "92,640"
+      ]
+     },
+     [
+      {
+       "k": "col",
+       "op": "×",
+       "rows": [
+        "2,316",
+        "42"
+       ],
+       "ans": "97,272",
+       "more": [
+        "4,632",
+        "92,640"
+       ]
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "eq",
+         "2,316 × 42 = {b:97,272}",
+         36
+        ]
+       ]
+      }
+     ]
+    ]
+   },
+   "show": [
+    "4",
+    "6",
+    "3",
+    "2",
+    "9",
+    "2",
+    "6",
+    "4",
+    "0",
+    "9",
+    "7",
+    "2",
+    "7",
+    "2"
+   ],
+   "line": "97,272: ones row, a 0 and the tens row, then adds.",
+   "materials": "1 place value chart, counters"
+  }
+ }
+}

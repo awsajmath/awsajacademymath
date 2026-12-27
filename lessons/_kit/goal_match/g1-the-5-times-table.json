@@ -1,0 +1,1091 @@
+{
+ "id": "G1_The_5_times_table",
+ "module": "g1_the_5_times_table",
+ "gap": "The Exit asked □ × 5 = 15, but 3 × 5 = 15 is I Do 1. You Do 3 used × 0 and We Do 3 used 5 × 8 for 8 × 5; no I Do shows them.",
+ "new": {
+  "wedo-2": {
+   "item": "dict(OLD, work=big(\"7 × 5 &nbsp;?&nbsp; 8 × 5\") + choices([\"<\", \">\", \"=\"]), a=\"< (7 fives is less than 8 fives)\", notes=\"ASK: '7 groups of 5 or 8 groups of 5: which is more?' (8.) So 7 × 5 < 8 × 5.\")",
+   "g": {
+    "intro": "In this problem we compare 7 × 5 and 8 × 5.",
+    "teach": "Each group is 5. 7 groups of 5 is less than 8 groups of 5.",
+    "how": [
+     "7 × 5 is 7 fives: 35.",
+     "8 × 5 is 8 fives: 40.",
+     "35 is less than 40. Circle <."
+    ],
+    "say": "7 *fives* is [35]. / 8 *fives* is [40]. | 7 × 5 is [less than] 8 × 5.",
+    "tier": "Smaller: 2 × 5 and 3 × 5. Hold up hands.",
+    "watch": "Circling >. Response: “Which has more fives?”",
+    "concrete": [
+     "Put out 7 towers of 5 cubes.",
+     "Put out 8 towers of 5 cubes under them.",
+     "Which line is shorter?"
+    ],
+    "visual": [
+     "Draw 7 jumps of 5: 35.",
+     "Draw 8 jumps of 5: 40."
+    ],
+    "words": "How many fives on each side? Which side has fewer fives?",
+    "best": [
+     {
+      "k": "compare",
+      "a": 35,
+      "b": 40
+     },
+     {
+      "k": "numberline",
+      "from": 0,
+      "to": 40,
+      "step": 5,
+      "labels": "all",
+      "jumps": [
+       [
+        0,
+        5,
+        "+5"
+       ],
+       [
+        5,
+        10,
+        "+5"
+       ],
+       [
+        10,
+        15,
+        "+5"
+       ],
+       [
+        15,
+        20,
+        "+5"
+       ],
+       [
+        20,
+        25,
+        "+5"
+       ],
+       [
+        25,
+        30,
+        "+5"
+       ],
+       [
+        30,
+        35,
+        "+5"
+       ],
+       [
+        35,
+        40,
+        "+5"
+       ]
+      ]
+     },
+     {
+      "k": "multchart",
+      "col": 5,
+      "upTo": 12
+     }
+    ]
+   },
+   "g3": {
+    "say": "Count the fives on each side.",
+    "ask": "Which side has more fives?",
+    "right": "< : 35 is less than 40",
+    "mistake": "Circles =: sees × 5 on both sides."
+   },
+   "steps": {
+    "goal": "We decide: is 7 × 5 less than, more than or equal to 8 × 5?",
+    "steps": [
+     "7 × 5 is 7 jumps of 5: 35.",
+     "8 × 5 is 8 jumps of 5: 40.",
+     "35 is less than 40.",
+     "So 7 × 5 < 8 × 5. Circle <."
+    ],
+    "why": "7 fives is 1 five less than 8 fives.",
+    "say": [
+     "7 fives is 35.",
+     "8 fives is 40.",
+     "35 is less than 40."
+    ],
+    "answer": "7 × 5 < 8 × 5",
+    "keep": [
+     {
+      "k": "gk",
+      "p": [
+       [
+        "nl",
+        0,
+        40,
+        5,
+        {
+         "j": [
+          [
+           0,
+           5,
+           "1",
+           0
+          ],
+          [
+           5,
+           10,
+           "2",
+           0
+          ],
+          [
+           10,
+           15,
+           "3",
+           0
+          ],
+          [
+           15,
+           20,
+           "4",
+           0
+          ],
+          [
+           20,
+           25,
+           "5",
+           0
+          ],
+          [
+           25,
+           30,
+           "6",
+           0
+          ],
+          [
+           30,
+           35,
+           "7",
+           0
+          ]
+         ],
+         "m": {
+          "35": "r"
+         },
+         "l": 5
+        }
+       ]
+      ]
+     },
+     {
+      "k": "gk",
+      "p": [
+       [
+        "nl",
+        0,
+        40,
+        5,
+        {
+         "j": [
+          [
+           0,
+           5,
+           "1",
+           0
+          ],
+          [
+           5,
+           10,
+           "2",
+           0
+          ],
+          [
+           10,
+           15,
+           "3",
+           0
+          ],
+          [
+           15,
+           20,
+           "4",
+           0
+          ],
+          [
+           20,
+           25,
+           "5",
+           0
+          ],
+          [
+           25,
+           30,
+           "6",
+           0
+          ],
+          [
+           30,
+           35,
+           "7",
+           0
+          ],
+          [
+           35,
+           40,
+           "8",
+           0
+          ]
+         ],
+         "m": {
+          "40": "b"
+         },
+         "l": 5
+        }
+       ]
+      ]
+     },
+     {
+      "k": "gk",
+      "p": [
+       [
+        "nl",
+        0,
+        40,
+        5,
+        {
+         "m": {
+          "35": "r",
+          "40": "b"
+         },
+         "l": 5
+        }
+       ]
+      ]
+     },
+     {
+      "k": "gk",
+      "p": [
+       [
+        "eq",
+        "7 × 5 {r:<} 8 × 5",
+        44
+       ],
+       [
+        "eq",
+        "35 {r:<} 40",
+        36
+       ]
+      ]
+     }
+    ],
+    "pic": {
+     "first": true,
+     "see": []
+    },
+    "boxes": [
+     "<"
+    ]
+   },
+   "materials": "15 towers of 5 cubes",
+   "pick": [
+    0
+   ]
+  },
+  "youdo-3": {
+   "item": "dict(OLD, work=AN(eqs(\"{S} = 11 × 5\", \"35 = {S} × 5\"), \"55\", \"7\"), a=\"55 · 7\")",
+   "g": {
+    "intro": "In this problem we find 2 missing numbers.",
+    "teach": "11 × 5 is 11 fives. For 35, count how many fives make 35.",
+    "how": [
+     "Count 11 fives: 55.",
+     "Count in 5s to 35. Count the jumps: 7."
+    ],
+    "say": "I *count in 5s*. | [55] = 11 × 5. / 35 = [7] × 5.",
+    "tier": "Give a number line in 5s to 60.",
+    "watch": "Writing 40 (35 + 5). Response: “How many fives make 35?”",
+    "concrete": [
+     "Make 11 towers of 5 cubes. Count in 5s: 55.",
+     "Put out 5s until you reach 35. Count them: 7."
+    ],
+    "visual": [
+     "Draw 11 jumps of 5.",
+     "Count the jumps to 35."
+    ],
+    "words": "11 fives: how many? 35: how many fives?",
+    "best": [
+     {
+      "k": "numberline",
+      "from": 0,
+      "to": 55,
+      "step": 5,
+      "labels": "all",
+      "jumps": [
+       [
+        0,
+        5,
+        "+5"
+       ],
+       [
+        5,
+        10,
+        "+5"
+       ],
+       [
+        10,
+        15,
+        "+5"
+       ],
+       [
+        15,
+        20,
+        "+5"
+       ],
+       [
+        20,
+        25,
+        "+5"
+       ],
+       [
+        25,
+        30,
+        "+5"
+       ],
+       [
+        30,
+        35,
+        "+5"
+       ],
+       [
+        35,
+        40,
+        "+5"
+       ],
+       [
+        40,
+        45,
+        "+5"
+       ],
+       [
+        45,
+        50,
+        "+5"
+       ],
+       [
+        50,
+        55,
+        "+5"
+       ]
+      ]
+     },
+     {
+      "k": "multchart",
+      "col": 5,
+      "upTo": 12
+     },
+     {
+      "k": "equalgroups",
+      "groups": "?",
+      "each": 5,
+      "total": 35,
+      "answer": 7
+     }
+    ]
+   },
+   "g3": {
+    "say": "Count in 5s. Count the jumps.",
+    "ask": "How many fives make 35?",
+    "right": "55 · 7",
+    "mistake": "Writes 40 for the second: adds 5."
+   },
+   "steps": {
+    "goal": "We find: ? = 11 × 5 and 35 = ? × 5.",
+    "steps": [
+     "11 × 5: count in 5s, 11 times.",
+     "5, 10, 15, 20, 25, 30, 35, 40, 45, 50, 55.",
+     "35: count the jumps of 5 to 35: 7 jumps.",
+     "So 55 = 11 × 5 and 35 = 7 × 5."
+    ],
+    "why": "11 jumps of 5 land on 55. 7 jumps of 5 land on 35.",
+    "say": [
+     "11 fives make 55.",
+     "7 fives make 35."
+    ],
+    "answer": "55 = 11 × 5 and 35 = 7 × 5.",
+    "keep": [
+     {
+      "k": "gk",
+      "p": [
+       [
+        "nl",
+        0,
+        55,
+        5,
+        {
+         "j": [
+          [
+           0,
+           5,
+           "1",
+           0
+          ],
+          [
+           5,
+           10,
+           "2",
+           0
+          ],
+          [
+           10,
+           15,
+           "3",
+           0
+          ],
+          [
+           15,
+           20,
+           "4",
+           0
+          ],
+          [
+           20,
+           25,
+           "5",
+           0
+          ],
+          [
+           25,
+           30,
+           "6",
+           0
+          ],
+          [
+           30,
+           35,
+           "7",
+           0
+          ],
+          [
+           35,
+           40,
+           "8",
+           0
+          ],
+          [
+           40,
+           45,
+           "9",
+           0
+          ],
+          [
+           45,
+           50,
+           "10",
+           0
+          ],
+          [
+           50,
+           55,
+           "11",
+           0
+          ]
+         ],
+         "m": {
+          "55": "?"
+         },
+         "l": [
+          0
+         ]
+        }
+       ]
+      ]
+     },
+     [
+      {
+       "k": "gk",
+       "p": [
+        [
+         "nl",
+         0,
+         55,
+         5,
+         {
+          "j": [
+           [
+            0,
+            5,
+            "1",
+            0
+           ],
+           [
+            5,
+            10,
+            "2",
+            0
+           ],
+           [
+            10,
+            15,
+            "3",
+            0
+           ],
+           [
+            15,
+            20,
+            "4",
+            0
+           ],
+           [
+            20,
+            25,
+            "5",
+            0
+           ],
+           [
+            25,
+            30,
+            "6",
+            0
+           ],
+           [
+            30,
+            35,
+            "7",
+            0
+           ],
+           [
+            35,
+            40,
+            "8",
+            0
+           ],
+           [
+            40,
+            45,
+            "9",
+            0
+           ],
+           [
+            45,
+            50,
+            "10",
+            0
+           ],
+           [
+            50,
+            55,
+            "11",
+            0
+           ]
+          ],
+          "m": {
+           "55": "b"
+          },
+          "l": 5
+         }
+        ]
+       ]
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "eq",
+         "{b:55} = 11 × 5",
+         36
+        ]
+       ]
+      }
+     ],
+     {
+      "k": "gk",
+      "p": [
+       [
+        "nl",
+        0,
+        55,
+        5,
+        {
+         "j": [
+          [
+           0,
+           5,
+           "1",
+           0
+          ],
+          [
+           5,
+           10,
+           "2",
+           0
+          ],
+          [
+           10,
+           15,
+           "3",
+           0
+          ],
+          [
+           15,
+           20,
+           "4",
+           0
+          ],
+          [
+           20,
+           25,
+           "5",
+           0
+          ],
+          [
+           25,
+           30,
+           "6",
+           0
+          ],
+          [
+           30,
+           35,
+           "7",
+           0
+          ]
+         ],
+         "m": {
+          "35": "r"
+         },
+         "l": 5
+        }
+       ]
+      ]
+     },
+     {
+      "k": "gk",
+      "p": [
+       [
+        "eq",
+        "{b:55} = 11 × 5",
+        40
+       ],
+       [
+        "eq",
+        "35 = {b:7} × 5",
+        40
+       ]
+      ]
+     }
+    ],
+    "pic": {
+     "first": true,
+     "see": []
+    }
+   },
+   "materials": "11 towers of 5 cubes"
+  },
+  "exit-0": {
+   "item": "dict(OLD, work=AN(eqs(\"10 × 5 = {B}\", \"{B} × 5 = 60\"), \"50\", \"12\"), a=\"50 · 12\")",
+   "g": {
+    "intro": "In this problem we find 2 missing numbers.",
+    "teach": "10 fives make 50. For 60, count how many fives.",
+    "how": [
+     "Count 10 fives: 50.",
+     "Count in 5s to 60. Count the jumps: 12."
+    ],
+    "say": "I *count in 5s*. | 10 × 5 = [50]. / [12] × 5 = 60.",
+    "tier": "Give a number line in 5s to 60.",
+    "watch": "Writing 65 (60 + 5). Response: “How many fives make 60?”",
+    "concrete": [
+     "Put out 10 towers of 5 cubes. Count in 5s: 50.",
+     "Put out more towers until you reach 60.",
+     "Count the towers: 12."
+    ],
+    "visual": [
+     "Jump 10 times in 5s. Read the number.",
+     "Keep jumping to 60. Count the jumps."
+    ],
+    "words": "10 fives: how many? 60: how many fives?",
+    "best": [
+     {
+      "k": "numberline",
+      "from": 0,
+      "to": 60,
+      "step": 5,
+      "labels": "all",
+      "jumps": [
+       [
+        0,
+        5,
+        "+5"
+       ],
+       [
+        5,
+        10,
+        "+5"
+       ],
+       [
+        10,
+        15,
+        "+5"
+       ],
+       [
+        15,
+        20,
+        "+5"
+       ],
+       [
+        20,
+        25,
+        "+5"
+       ],
+       [
+        25,
+        30,
+        "+5"
+       ],
+       [
+        30,
+        35,
+        "+5"
+       ],
+       [
+        35,
+        40,
+        "+5"
+       ],
+       [
+        40,
+        45,
+        "+5"
+       ],
+       [
+        45,
+        50,
+        "+5"
+       ],
+       [
+        50,
+        55,
+        "+5"
+       ],
+       [
+        55,
+        60,
+        "+5"
+       ]
+      ]
+     },
+     {
+      "k": "multchart",
+      "col": 5,
+      "upTo": 12
+     },
+     {
+      "k": "countingstick",
+      "step": 5,
+      "hide": true
+     }
+    ]
+   },
+   "g3": {
+    "say": "Show me what you learned today on your own.",
+    "ask": "How many fives make 60?",
+    "right": "50 · 12",
+    "mistake": "Writes 65 for the second: adds 5."
+   },
+   "steps": {
+    "goal": "We find: 10 × 5 = ? and ? × 5 = 60",
+    "steps": [
+     "10 × 5: count in 5s, 10 times.",
+     "5, 10, 15, 20, 25, 30, 35, 40, 45, 50.",
+     "60: keep jumping in 5s to 60. Count the jumps: 12.",
+     "So 10 × 5 = 50 and 12 × 5 = 60."
+    ],
+    "why": "10 jumps of 5 land on 50. 2 more jumps land on 60.",
+    "say": [
+     "10 × 5 = 50.",
+     "55, 60: 2 more jumps.",
+     "12 × 5 = 60."
+    ],
+    "answer": "10 × 5 = 50 and 12 × 5 = 60.",
+    "keep": [
+     {
+      "k": "gk",
+      "p": [
+       [
+        "nl",
+        0,
+        60,
+        5,
+        {
+         "j": [
+          [
+           0,
+           5,
+           "1",
+           0
+          ],
+          [
+           5,
+           10,
+           "2",
+           0
+          ],
+          [
+           10,
+           15,
+           "3",
+           0
+          ],
+          [
+           15,
+           20,
+           "4",
+           0
+          ],
+          [
+           20,
+           25,
+           "5",
+           0
+          ],
+          [
+           25,
+           30,
+           "6",
+           0
+          ],
+          [
+           30,
+           35,
+           "7",
+           0
+          ],
+          [
+           35,
+           40,
+           "8",
+           0
+          ],
+          [
+           40,
+           45,
+           "9",
+           0
+          ],
+          [
+           45,
+           50,
+           "10",
+           0
+          ]
+         ],
+         "m": {
+          "50": "?"
+         },
+         "l": [
+          0
+         ]
+        }
+       ]
+      ]
+     },
+     [
+      {
+       "k": "gk",
+       "p": [
+        [
+         "nl",
+         0,
+         60,
+         5,
+         {
+          "j": [
+           [
+            0,
+            5,
+            "1",
+            0
+           ],
+           [
+            5,
+            10,
+            "2",
+            0
+           ],
+           [
+            10,
+            15,
+            "3",
+            0
+           ],
+           [
+            15,
+            20,
+            "4",
+            0
+           ],
+           [
+            20,
+            25,
+            "5",
+            0
+           ],
+           [
+            25,
+            30,
+            "6",
+            0
+           ],
+           [
+            30,
+            35,
+            "7",
+            0
+           ],
+           [
+            35,
+            40,
+            "8",
+            0
+           ],
+           [
+            40,
+            45,
+            "9",
+            0
+           ],
+           [
+            45,
+            50,
+            "10",
+            0
+           ]
+          ],
+          "m": {
+           "50": "b"
+          },
+          "l": 5
+         }
+        ]
+       ]
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "eq",
+         "10 × 5 = {b:50}",
+         36
+        ]
+       ]
+      }
+     ],
+     {
+      "k": "gk",
+      "p": [
+       [
+        "nl",
+        0,
+        60,
+        5,
+        {
+         "j": [
+          [
+           0,
+           5,
+           "1",
+           0
+          ],
+          [
+           5,
+           10,
+           "2",
+           0
+          ],
+          [
+           10,
+           15,
+           "3",
+           0
+          ],
+          [
+           15,
+           20,
+           "4",
+           0
+          ],
+          [
+           20,
+           25,
+           "5",
+           0
+          ],
+          [
+           25,
+           30,
+           "6",
+           0
+          ],
+          [
+           30,
+           35,
+           "7",
+           0
+          ],
+          [
+           35,
+           40,
+           "8",
+           0
+          ],
+          [
+           40,
+           45,
+           "9",
+           0
+          ],
+          [
+           45,
+           50,
+           "10",
+           0
+          ],
+          [
+           50,
+           55,
+           "11",
+           0
+          ],
+          [
+           55,
+           60,
+           "12",
+           0
+          ]
+         ],
+         "m": {
+          "60": "r"
+         },
+         "l": 5
+        }
+       ]
+      ]
+     },
+     {
+      "k": "gk",
+      "p": [
+       [
+        "eq",
+        "10 × 5 = {b:50}",
+        40
+       ],
+       [
+        "eq",
+        "{b:12} × 5 = 60",
+        40
+       ]
+      ]
+     }
+    ],
+    "pic": {
+     "first": true,
+     "see": []
+    }
+   },
+   "line": "50 and 12: counts how many fives.",
+   "materials": "12 towers of 5 cubes"
+  }
+ }
+}

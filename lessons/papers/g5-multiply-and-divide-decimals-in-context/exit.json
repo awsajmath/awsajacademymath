@@ -21,45 +21,46 @@
   {
    "id": "G5_Multiply_and_divide_decimals_in_context-exit-1",
    "n": 1,
-   "prompt": "7 rods have a total length of 0.84 m. How long is one rod?",
+   "prompt": "7 rods are 0.84 m long in all. Finish the bar. How long is 1 rod?",
    "kind": "text",
-   "answer_line": "___ ÷ ___ = ___ m",
-   "read_aloud": "Say: \"7 rods have a total length of 0.84 m. How long is one rod?\"",
+   "answer_line": "× ÷\n1 rod = ⟦0.12⟧ m",
+   "read_aloud": "Say: \"7 rods are 0.84 m long in all. Finish the bar. How long is 1 rod?\" Point to the picture.",
    "ccss": "5.NBT.B.7",
    "source_lesson": {
     "title": "Multiply and divide decimals in context",
     "url": "lessons/g5-multiply-and-divide-decimals-in-context/",
     "problem": "Exit 1"
    },
-   "answer": "0.84 ÷ 7 = 0.12 m",
-   "answer_full": "0.84 ÷ 7 = 0.12 m",
-   "work": "<p class=\"frame\"><span class=\"box\"></span> ÷ <span class=\"box\"></span> = <span class=\"box\"></span> m</p>",
+   "answer": "÷. 0.84 ÷ 7 = 0.12 m",
+   "answer_full": "÷. 0.84 ÷ 7 = 0.12 m",
+   "svg": "<svg data-write=\"1\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 536 114\" width=\"536\" height=\"114\"><rect x=\"8.0\" y=\"46\" width=\"520.0\" height=\"60\" fill=\"#9ecbe8\" stroke=\"#222\" stroke-width=\"2.5\"/><text x=\"268.0\" y=\"83.2\" font-family=\"Andika, sans-serif\" font-size=\"20\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\"></text><path d=\"M 8.0 24.0 L 8.0 36.0 L 528.0 36.0 L 528.0 24.0\" fill=\"none\" stroke=\"#222\" stroke-width=\"2.5\"/><rect x=\"198.0\" y=\"0\" width=\"140\" height=\"34\" fill=\"white\"/><text x=\"268.0\" y=\"26.0\" font-family=\"Andika, sans-serif\" font-size=\"22\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">&nbsp;</text></svg>",
+   "work": "<p class=\"choices\"><span class=\"ch\">×</span><span class=\"ch\">÷</span></p><p class=\"frame\">1 rod = <span class=\"box\" data-an=\"0.12\"></span> m</p>",
    "teacher": {
-    "introduce": "In this problem we find the length of one rod.",
-    "ell": "Read it aloud. Point to “one rod”.",
-    "tier2": "Bar model mat allowed. No other help."
+    "introduce": "In this problem we draw a bar and choose × or ÷.",
+    "ell": "Students say: “One *part* is missing, / so I [divide]. | 0.84 ÷ 7 = [0.12]. / One rod is [0.12] m.”",
+    "tier2": "Exit: no change to the task. Read it aloud; answer by pointing or saying."
    }
   },
   {
    "id": "G5_Multiply_and_divide_decimals_in_context-exit-2",
    "n": 2,
-   "prompt": "A bottle of milk costs QR 1.09. How much do 5 bottles cost?",
+   "prompt": "1 bottle of milk costs QR 1.09. How much do 5 bottles cost?",
    "kind": "text",
-   "answer_line": "___ × ___ = QR ___",
-   "read_aloud": "Say: \"A bottle of milk costs QR 1.09. How much do 5 bottles cost?\"",
+   "answer_line": "× ÷\n5 bottles = QR ⟦5.45⟧",
+   "read_aloud": "Say: \"1 bottle of milk costs QR 1.09. How much do 5 bottles cost?\"",
    "ccss": "5.NBT.B.7",
    "source_lesson": {
     "title": "Multiply and divide decimals in context",
     "url": "lessons/g5-multiply-and-divide-decimals-in-context/",
     "problem": "Exit 2"
    },
-   "answer": "QR 1.09 × 5 = QR 5.45",
-   "answer_full": "QR 1.09 × 5 = QR 5.45",
-   "work": "<p class=\"frame\"><span class=\"box\"></span> × <span class=\"box\"></span> = QR <span class=\"box\"></span></p>",
+   "answer": "×. QR 1.09 × 5 = QR 5.45",
+   "answer_full": "×. QR 1.09 × 5 = QR 5.45",
+   "work": "<p class=\"choices\"><span class=\"ch\">×</span><span class=\"ch\">÷</span></p><p class=\"frame\">5 bottles = QR <span class=\"box\" data-an=\"5.45\"></span></p>",
    "teacher": {
-    "introduce": "In this problem we find the cost of 5 bottles.",
-    "ell": "Read it aloud. Teach “bottle”.",
-    "tier2": "Allow squared paper."
+    "introduce": "In this problem we choose × or ÷ and find the cost of 5 bottles.",
+    "ell": "Students say: “The *whole* is missing, / so I [multiply]. | QR 1.09 × 5 = QR [5.45].”",
+    "tier2": "Exit: no change to the task. Read it aloud; answer by pointing or saying."
    }
   }
  ]

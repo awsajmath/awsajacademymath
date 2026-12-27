@@ -1,0 +1,440 @@
+{
+ "id": "PK_Describe_position",
+ "module": "pk_describe_position",
+ "gap": "The goal has 5 position words. The I Do showed only under and between, and the Exit asked only for under.",
+ "new": {
+  "ido-1": {
+   "item": "dict(wide=True, prompt=\"Where is teddy in each picture?\", svg=stack(side(F(pos(\"teddy\", \"in\", \"box\", W=210, H=210, s=92)), F(pos(\"teddy\", \"on\", \"box\", W=210, H=210, s=82)), F(pos(\"teddy\", \"behind\", \"box\", W=210, H=210, s=100)), F(pos(\"teddy\", \"between\", \"cones\", W=210, H=210, s=76)), gap=16), svg._svg(20, 46, ''), gap=4), a=\"in the box, on the box, behind the box, between the cones\", notes=\"Use a real teddy, a box and 2 cones. Move teddy. Say it each time: 'Teddy is in the box. Teddy is on the box. Teddy is behind the box. Teddy is between the cones.' Children do the action and say the word.\")",
+   "g": {
+    "intro": "In this problem we say where teddy is in 4 pictures.",
+    "teach": "In: inside. On: on top. Behind: at the back. Between: in the middle of 2 things.",
+    "how": [
+     "Picture 1: inside. Say in.",
+     "Picture 2: on top. Say on.",
+     "Picture 3: at the back. Say behind.",
+     "Picture 4: in the middle. Say between."
+    ],
+    "say": "*In* the box. / On the box. | [Behind] the box. / [Between] the cones.",
+    "tier": "2 pictures only: in and on. Use a real box.",
+    "watch": "Mixing in and on. Response: “Is teddy inside, or on top?”",
+    "concrete": [
+     "Put a real teddy in a box, then on it.",
+     "Put teddy behind the box.",
+     "Put teddy between 2 cones."
+    ],
+    "visual": [
+     "Point to each picture.",
+     "Say the word and do the action."
+    ],
+    "words": "Where is teddy now? How do you know?",
+    "best": [
+     {
+      "k": "placescene",
+      "scene": "classroom",
+      "items": [
+       [
+        "teddy",
+        "in",
+        "box"
+       ],
+       [
+        "teddy",
+        "on",
+        "box"
+       ],
+       [
+        "teddy",
+        "behind",
+        "box"
+       ]
+      ],
+      "ask": "behind",
+      "hide": true
+     },
+     {
+      "k": "placescene",
+      "scene": "park",
+      "items": [
+       [
+        "teddy",
+        "between",
+        "cones"
+       ]
+      ],
+      "ask": "between",
+      "hide": true
+     },
+     {
+      "k": "position",
+      "obj": "teddy",
+      "hide": true
+     }
+    ]
+   },
+   "g3": {
+    "say": "Look at teddy. I say where teddy is.",
+    "ask": "Where is teddy now?",
+    "right": "In the box, on the box, behind the box, between the cones.",
+    "mistake": "Says on for in: does not see that teddy is inside."
+   },
+   "steps": {
+    "goal": "We find: where teddy is in each picture.",
+    "steps": [
+     "Teddy is inside. Teddy is in the box.",
+     "Teddy is on top. Teddy is on the box.",
+     "Teddy is at the back. Teddy is behind the box.",
+     "So here teddy is between the 2 cones."
+    ],
+    "why": "Each word tells a different place.",
+    "say": [
+     "In the box. On the box.",
+     "Behind the box.",
+     "Between the cones."
+    ],
+    "answer": "Teddy is in the box, on the box, behind the box and between the cones.",
+    "keep": [
+     {
+      "k": "own",
+      "marks": [
+       [
+        "ring",
+        1.0,
+        2,
+        230.0,
+        228.0
+       ],
+       [
+        "t",
+        116.0,
+        258.0,
+        "in",
+        "b",
+        27
+       ]
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "t",
+        116.0,
+        258.0,
+        "in",
+        "b",
+        27
+       ],
+       [
+        "ring",
+        249.0,
+        2,
+        230.0,
+        228.0
+       ],
+       [
+        "t",
+        364.0,
+        258.0,
+        "on",
+        "b",
+        27
+       ]
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "t",
+        116.0,
+        258.0,
+        "in",
+        "b",
+        27
+       ],
+       [
+        "t",
+        364.0,
+        258.0,
+        "on",
+        "b",
+        27
+       ],
+       [
+        "ring",
+        497.0,
+        2,
+        230.0,
+        228.0
+       ],
+       [
+        "t",
+        612.0,
+        258.0,
+        "behind",
+        "b",
+        27
+       ]
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "t",
+        116.0,
+        258.0,
+        "in",
+        "b",
+        27
+       ],
+       [
+        "t",
+        364.0,
+        258.0,
+        "on",
+        "b",
+        27
+       ],
+       [
+        "t",
+        612.0,
+        258.0,
+        "behind",
+        "b",
+        27
+       ],
+       [
+        "ring",
+        745.0,
+        2,
+        230.0,
+        228.0
+       ],
+       [
+        "t",
+        860.0,
+        258.0,
+        "between",
+        "b",
+        27
+       ]
+      ]
+     }
+    ],
+    "pic": {
+     "first": true,
+     "see": []
+    }
+   },
+   "materials": "1 teddy, 1 box, 2 cones",
+   "draw": [
+    [
+     "t",
+     116.0,
+     258.0,
+     "in",
+     "r",
+     27
+    ],
+    [
+     "t",
+     364.0,
+     258.0,
+     "on",
+     "r",
+     27
+    ],
+    [
+     "t",
+     612.0,
+     258.0,
+     "behind",
+     "r",
+     27
+    ],
+    [
+     "t",
+     860.0,
+     258.0,
+     "between",
+     "r",
+     27
+    ]
+   ]
+  },
+  "exit-0": {
+   "item": "dict(wide=True, prompt=\"Teddy is ___ the chair. The cat is ___ the chair.\", svg=pos(\"teddy\", \"under\", \"chair\", W=440, H=270).replace('</svg>', pkpic(\"cat\", 236, 113, 88) + '</svg>'), work=\"\", a=\"Teddy is under the chair. The cat is on the chair.\")",
+   "g": {
+    "intro": "In this problem we say where teddy is and where the cat is.",
+    "teach": "Under: lower down. On: on top.",
+    "how": [
+     "Point to the seat.",
+     "Teddy is lower down: under.",
+     "The cat is on top: on."
+    ],
+    "say": "[Under] means / lower down. | [On] means / *on top*.",
+    "tier": "Put a real teddy under a real chair. Say: under.",
+    "watch": "Saying “there”. Response: “Is teddy on top, or lower down?”",
+    "concrete": [
+     "Put a real teddy under a chair.",
+     "Put a toy cat on the chair.",
+     "Say where each one is."
+    ],
+    "visual": [
+     "Point to the seat.",
+     "Point down to teddy. Point up to the cat."
+    ],
+    "words": "Where is teddy? Where is the cat?",
+    "best": [
+     {
+      "k": "placescene",
+      "scene": "classroom",
+      "items": [
+       [
+        "teddy",
+        "under",
+        "chair"
+       ],
+       [
+        "cat",
+        "on",
+        "chair"
+       ]
+      ],
+      "ask": "under",
+      "hide": true
+     },
+     {
+      "k": "topview",
+      "job": "which",
+      "obj": "teddy",
+      "base": "chair",
+      "show": [
+       "under"
+      ],
+      "want": "under"
+     },
+     {
+      "k": "position",
+      "obj": "teddy",
+      "hide": true
+     }
+    ]
+   },
+   "g3": {
+    "say": "Look at teddy and the cat.",
+    "ask": "Where is teddy? Where is the cat?",
+    "right": "Teddy is under the chair. The cat is on the chair.",
+    "mistake": "Says teddy is on the chair: mixes up on and under."
+   },
+   "steps": {
+    "goal": "We find: where teddy is and where the cat is.",
+    "steps": [
+     "Point to the seat of the chair.",
+     "Teddy is lower down. Teddy is under the chair.",
+     "Look at the cat. Is it on top?",
+     "So the cat is on the chair."
+    ],
+    "why": "Under means lower down. On means on top.",
+    "say": [
+     "Teddy is under the chair.",
+     "The cat is on the chair."
+    ],
+    "answer": "Teddy is under the chair. The cat is on the chair.",
+    "keep": [
+     {
+      "k": "own",
+      "marks": [
+       [
+        "ring",
+        82,
+        146,
+        284,
+        28
+       ]
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "ring",
+        168,
+        168,
+        104,
+        96,
+        "b"
+       ]
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "ring",
+        186,
+        60,
+        100,
+        94
+       ]
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "ring",
+        168,
+        168,
+        104,
+        96,
+        "b"
+       ],
+       [
+        "ring",
+        186,
+        60,
+        100,
+        94,
+        "b"
+       ]
+      ]
+     }
+    ],
+    "boxes": [
+     "under",
+     "on"
+    ],
+    "pic": {
+     "first": true,
+     "see": []
+    }
+   },
+   "line": "Says under and on for the right animal.",
+   "materials": "1 teddy, 1 toy cat, 1 chair",
+   "show": [
+    "under",
+    "on"
+   ],
+   "draw": [
+    [
+     "ring",
+     168,
+     168,
+     104,
+     96,
+     "r"
+    ],
+    [
+     "ring",
+     186,
+     60,
+     100,
+     94,
+     "b"
+    ]
+   ]
+  }
+ }
+}

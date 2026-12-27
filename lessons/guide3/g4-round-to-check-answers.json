@@ -138,11 +138,11 @@
   },
   {
    "n": 16,
-   "say": "Round each number, then subtract.",
-   "ask": "What is the estimate?",
+   "say": "Round each number, then add.",
+   "ask": "Is Amna right?",
    "look_for": {
-    "right": "True. 5,000 + 3,000 = 8,000. (Actual 7,930.)",
-    "mistake": "Writes 6,000: rounds 2,950 down to 2,000."
+    "right": "8,000. No: 18,066 is much too big.",
+    "mistake": "Says Yes: does not estimate."
    }
   },
   {
@@ -168,7 +168,7 @@
    "say": "Mark your own work with a colored pen.",
    "ask": "What is your estimate for problem 1?",
    "look_for": {
-    "right": "1: 4,000 + 2,000 = 6,000 · 2: True. 5,000 + 3,000 = 8,000. (Actual 7,930.) · 3: 32 + 41 → 30 + 40 · 18 + 52 → 20 + 50. Check: round each number. The 2 tens add to 70. · 4: 3,912 + 5,104 → 4,000 + 5,000 = 9,000 · 2,385 + 6,821 → 2,000 + 7,000 = 9,000. Check: round each number. Then add.",
+    "right": "1: 4,000 + 2,000 = 6,000 · 2: 7,000 + 1,000 = 8,000. No: 18,066 is much too big. (Actual 8,066.) · 3: 32 + 41 → 30 + 40 · 18 + 52 → 20 + 50. Check: round each number. The 2 tens add to 70. · 4: 3,912 + 5,104 → 4,000 + 5,000 = 9,000 · 2,385 + 6,821 → 2,000 + 7,000 = 9,000. Check: round each number. Then add.",
     "mistake": "Writes 3,000 for 3,912: rounds down."
    }
   },
@@ -210,11 +210,11 @@
   },
   {
    "n": 24,
-   "say": "Round each number, then add.",
-   "ask": "Is Amna right?",
+   "say": "Round each number, then subtract.",
+   "ask": "What is the estimate?",
    "look_for": {
-    "right": "8,000. No: 18,066 is much too big.",
-    "mistake": "Says Yes: does not estimate."
+    "right": "True. 5,000 + 3,000 = 8,000. (Actual 7,930.)",
+    "mistake": "Writes 6,000: rounds 2,950 down to 2,000."
    }
   },
   {

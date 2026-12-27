@@ -1,0 +1,239 @@
+{
+ "id": "PK_Sort_objects_to_a_type",
+ "module": "pk_sort_objects_to_a_type",
+ "gap": "The goal is to sort. The Exit and all 3 easy You Do problems asked only to circle 1 kind of thing. Now students put things in 2 groups.",
+ "swap": [
+  [
+   "youdo-2",
+   "youdo-3"
+  ]
+ ],
+ "new": {
+  "exit-0": {
+   "item": "dict(wide=True, prompt=\"Sort: cars and not cars. Draw lines.\", svg=stack(row([(\"car\", BLU), (\"ball\", RED), (\"teddy\", None), (\"car\", RED)], s=92, gap=48), side(stack(hoop(w=250, h=112), frame(one(\"car\", 62, GRN), pad=6), gap=8), stack(hoop(w=250, h=112), frame(one(\"car\", 62, GRN), pad=6).replace('</svg>', '<path d=\"M14 14L72 72M72 14L14 72\" stroke=\"#C62828\" stroke-width=\"6\" stroke-linecap=\"round\"/></svg>'), gap=8), gap=60), gap=56), work=\"\", a=\"2 cars in the car hoop; the ball and teddy in the other hoop. “These are cars. These are not cars.”\")",
+   "g": {
+    "intro": "In this problem we sort 4 toys into 2 hoops.",
+    "teach": "1 rule: is it a car? Yes: this hoop. No: the other hoop.",
+    "how": [
+     "Point to a toy. Is it a car?",
+     "Yes: draw a line to the car hoop.",
+     "No: draw a line to the other hoop.",
+     "Say: “These are cars. These are not cars.”"
+    ],
+    "say": "*One rule*. / Is it a car? | These are [cars]. / These are [not] cars.",
+    "tier": "2 toys first: 1 car and 1 ball.",
+    "watch": "Putting the red ball with the red car. Response: “Is a ball a car?”",
+    "concrete": [
+     "Put 2 toy cars, a ball and a teddy on the floor.",
+     "Put out 2 hoops.",
+     "Ask for each toy: “Is it a car?”"
+    ],
+    "visual": [
+     "Point to each toy.",
+     "Draw a line to its hoop."
+    ],
+    "words": "Is it a car? Which hoop?",
+    "best": [
+     {
+      "k": "venn",
+      "rules": [
+       "car"
+      ],
+      "items": [
+       "car",
+       "ball",
+       "teddy",
+       "car"
+      ],
+      "type": "venn"
+     },
+     {
+      "k": "objects",
+      "items": [
+       {
+        "kind": "car",
+        "n": 2
+       },
+       {
+        "kind": "ball",
+        "n": 1,
+        "color": "red"
+       },
+       {
+        "kind": "teddy",
+        "n": 1
+       }
+      ],
+      "label": "Picture counters: 2 cars, 2 not cars"
+     },
+     {
+      "k": "matchline",
+      "a": 2,
+      "b": 2,
+      "kind_a": "counter",
+      "kind_b": "counter",
+      "work": {
+       "do": "ask",
+       "q": "Is it a car?",
+       "of": [
+        "car",
+        "red ball",
+        "teddy",
+        "car"
+       ],
+       "yes": [
+        0,
+        3
+       ],
+       "boxes": [
+        "cars",
+        "not cars"
+       ],
+       "fin": "[2 are cars]. [2 are not cars].",
+       "wh": "We asked the same question every time.",
+       "echo": "These are <b>cars</b>. These are <b>not cars</b>.",
+       "eq": [
+        "Cars:",
+        "2"
+       ],
+       "hot": 2,
+       "names": [
+        "car",
+        "ball",
+        "teddy",
+        "car"
+       ]
+      }
+     }
+    ]
+   },
+   "g3": {
+    "say": "Sort the toys and tell me your rule.",
+    "ask": "Which toys are cars? Which are not?",
+    "right": "2 cars in one hoop. The ball and teddy in the other.",
+    "mistake": "Puts the red ball with the red car: looks at color."
+   },
+   "steps": {
+    "goal": "We find: which hoop each toy goes in.",
+    "steps": [
+     "Look at the first toy. Is it a car?",
+     "Yes. It goes here. Is the ball a car?",
+     "No. It goes here. Where does teddy go?",
+     "So these are cars. These are not cars."
+    ],
+    "why": "We ask 1 question for every toy: is it a car?",
+    "say": [
+     "These are cars.",
+     "These are not cars."
+    ],
+    "answer": "2 toys are cars. The ball and teddy are not cars.",
+    "keep": [
+     {
+      "k": "own",
+      "marks": [
+       [
+        "ring",
+        26.0,
+        4,
+        104,
+        92.0
+       ]
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "path",
+        "M78 98L89 202",
+        "b"
+       ],
+       [
+        "ring",
+        168.0,
+        2,
+        100,
+        96.0
+       ]
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "path",
+        "M78 98L89 202",
+        "b"
+       ],
+       [
+        "path",
+        "M218 98L407 202",
+        "b"
+       ],
+       [
+        "ring",
+        308.0,
+        2,
+        100,
+        96.0
+       ]
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "path",
+        "M78 98L89 202",
+        "b"
+       ],
+       [
+        "path",
+        "M218 98L407 202",
+        "b"
+       ],
+       [
+        "path",
+        "M358 98L477 202",
+        "b"
+       ],
+       [
+        "path",
+        "M498 98L179 202",
+        "b"
+       ]
+      ]
+     }
+    ],
+    "pic": {
+     "first": true,
+     "see": []
+    }
+   },
+   "line": "Sorts by 1 rule: 2 cars, 2 not cars.",
+   "materials": "2 toy cars, 1 ball, 1 teddy, 2 hoops",
+   "draw": [
+    [
+     "path",
+     "M78 98L89 202",
+     "r"
+    ],
+    [
+     "path",
+     "M218 98L407 202",
+     "r"
+    ],
+    [
+     "path",
+     "M358 98L477 202",
+     "r"
+    ],
+    [
+     "path",
+     "M498 98L179 202",
+     "r"
+    ]
+   ]
+  }
+ }
+}

@@ -156,11 +156,11 @@
   },
   {
    "n": 18,
-   "say": "6 × 8 = 48, so 6,000 × 8 = 48,000.",
-   "ask": "What is 300 × 90?",
+   "say": "Check each one with a fact, then count the zeros.",
+   "ask": "Which sentences are true?",
    "look_for": {
-    "right": "6,000 × 8 = 48,000 · 300 × 90: 2,700, then 27,000",
-    "mistake": "Writes 2,700 for 300 × 90: forgets the × 10 step."
+    "right": "False (1,800). True. True.",
+    "mistake": "Says True for 60 × 30 = 180: forgets a 0."
    }
   },
   {
@@ -177,7 +177,7 @@
    "say": "Mark your own work with a colored pen.",
    "ask": "What did you get for each problem?",
    "look_for": {
-    "right": "1: 14, then 140 · 2: 10 · 2 and 100 · 1,000 · 3: b) 7 × 5 × 100 = 3,500 · 4: 6,000 × 8 = 48,000 · 300 × 90: 2,700, then 27,000 · 5: 40 × 600 = 24,000 · 80 × 300 = 24,000 · 30 × 800 = 24,000. Also 60 × 400. Check: the first digits make 24.",
+    "right": "1: 14, then 140 · 2: 10 · 2 and 100 · 1,000 · 3: b) 7 × 5 × 100 = 3,500 · 4: False (1,800). True. True. · 5: 40 × 600 = 24,000 · 80 × 300 = 24,000 · 30 × 800 = 24,000. Also 60 × 400. Check: the first digits make 24.",
     "mistake": "Picks a) 7 × 5 × 10 for 7 × 500: makes 7 × 50."
    }
   },
@@ -201,11 +201,11 @@
   },
   {
    "n": 23,
-   "say": "Check each one with a fact, then count the zeros.",
-   "ask": "Which sentences are true?",
+   "say": "6 × 8 = 48, so 6,000 × 8 = 48,000.",
+   "ask": "What is 300 × 90?",
    "look_for": {
-    "right": "False (1,800). True. True.",
-    "mistake": "Says True for 60 × 30 = 180: forgets a 0."
+    "right": "6,000 × 8 = 48,000 · 300 × 90: 2,700, then 27,000",
+    "mistake": "Writes 2,700 for 300 × 90: forgets the × 10 step."
    }
   },
   {

@@ -1,0 +1,108 @@
+{
+ "id": "G1_Measure_in_metres",
+ "module": "g1_measure_in_metres",
+ "gap": "“To the nearest meter” was in We Do 3 and You Do 5. It is a new idea, no I Do shows it and it is not the goal.",
+ "swap": [
+  [
+   "youdo-4",
+   "youdo-5"
+  ]
+ ],
+ "new": {
+  "wedo-2": {
+   "item": "dict(OLD, prompt=\"Find the length of the wall.\", svg=tape_pic(\"wall\", 5, 6, P=70), work=AN(M, \"5\"), a=\"5 m\")",
+   "g": {
+    "intro": "In this problem we measure a wall with a meter tape.",
+    "teach": "The wall starts at 0 m. Read the number at the other end: 5 m.",
+    "how": [
+     "The wall starts at 0 m.",
+     "Go to the other end of the wall.",
+     "Read the number: 5.",
+     "Write 5 m."
+    ],
+    "say": "The wall *starts* at 0 m. / It *ends* at [5] m. | The wall is [5] m long.",
+    "tier": "Count big steps: 1 m, 2 m, 3 m, 4 m, 5 m.",
+    "watch": "Writing 6 m (the end of the tape). Response: “Where does the wall end?”",
+    "concrete": [
+     "Lay 5 meter sticks end to end on the floor. No gaps.",
+     "Count: 1 m, 2 m, 3 m, 4 m, 5 m."
+    ],
+    "visual": [
+     "Follow the red line down from the end of the wall.",
+     "Read 5 m."
+    ],
+    "words": "Where does the wall start? Where does it end?",
+    "best": [
+     {
+      "k": "numberline",
+      "from": 0,
+      "to": 6,
+      "labels": "all",
+      "jumps": [
+       [
+        0,
+        1,
+        "1 m"
+       ],
+       [
+        1,
+        2,
+        "1 m"
+       ],
+       [
+        2,
+        3,
+        "1 m"
+       ],
+       [
+        3,
+        4,
+        "1 m"
+       ],
+       [
+        4,
+        5,
+        "1 m"
+       ]
+      ]
+     },
+     {
+      "k": "equalgroups",
+      "groups": 5,
+      "each": 1,
+      "total": "?",
+      "answer": 5
+     },
+     {
+      "k": "array",
+      "rows": 5,
+      "cols": 1
+     }
+    ]
+   },
+   "g3": {
+    "say": "Start at 0 m. Read the number where the wall ends.",
+    "ask": "Where does the wall end?",
+    "right": "5 m",
+    "mistake": "Writes 6 m: reads the end of the tape."
+   },
+   "steps": {
+    "goal": "We find: how long the wall is.",
+    "steps": [
+     "The wall starts at 0 m.",
+     "Count each meter: 1, 2, 3, 4, 5.",
+     "The wall ends at 5 m.",
+     "So the wall is 5 m long."
+    ],
+    "why": "There are 5 meters from 0 m to 5 m.",
+    "say": [
+     "Start at 0 m.",
+     "The wall ends at 5 m.",
+     "It is 5 m long."
+    ],
+    "answer": "The wall is 5 m long."
+   },
+   "materials": "5 meter sticks or a meter tape"
+  }
+ }
+}

@@ -66,11 +66,11 @@
   },
   {
    "n": 8,
-   "say": "Let's count hands in 5s.",
-   "ask": "What do we say for each hand?",
+   "say": "Each hand is 5. Count with me.",
+   "ask": "What comes after 5? What comes after 15?",
    "look_for": {
-    "right": "10, 15",
-    "mistake": "Says 6 for the second hand."
+    "right": "10 and 20",
+    "mistake": "Writes 6: counts 1 more, not 5 more."
    }
   },
   {
@@ -93,11 +93,11 @@
   },
   {
    "n": 11,
-   "say": "Let's count back.",
-   "ask": "What are the missing numbers?",
+   "say": "Read the track. Count in 5s.",
+   "ask": "What comes after 30? What comes after 40?",
    "look_for": {
-    "right": "20, 10",
-    "mistake": "Writes 35: counts on, not back."
+    "right": "35 and 45",
+    "mistake": "Writes 31: counts 1 more, not 5 more."
    }
   },
   {

@@ -75,11 +75,11 @@
   },
   {
    "n": 9,
-   "say": "I change 6 km 200 m to 6,200 m. Now both distances are in meters.",
-   "ask": "Which place is different?",
+   "say": "The thousands tell me the kilometers. The rest is meters.",
+   "ask": "How many thousands are in 6,020?",
    "look_for": {
-    "right": "The hundreds: 6,200 is greater.",
-    "mistake": "Circles 6,020 m: does not change the units first."
+    "right": "6,200 m; 6 km 20 m. 6 km 200 m is greater.",
+    "mistake": "Writes 6 km 200 m for 6,020 m: does not see the 0 hundreds."
    }
   },
   {
@@ -157,10 +157,10 @@
   {
    "n": 18,
    "say": "Do the exit ticket on your own.",
-   "ask": "Is 5 km 600 m more than 5,060 m?",
+   "ask": "How many kilometers are in 8,400 m?",
    "look_for": {
-    "right": "1: 1,000 · 2: a) 5 km 600 m (5,600 m)",
-    "mistake": "Writes 100 meters in 1 kilometer: mixes it up with 1 m = 100 cm."
+    "right": "1: 8 km 400 m · 2: a) 5 km 600 m (5,600 m)",
+    "mistake": "Writes 8 km 4 m: reads the 4 hundreds as 4."
    }
   },
   {

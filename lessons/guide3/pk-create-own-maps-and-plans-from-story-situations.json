@@ -8,7 +8,7 @@
   {"n": 6, "say": "Let's check our answers.", "ask": "What comes first: egg or chick?", "look_for": {"right": "5: the shop · 6: the egg, at the top", "mistake": "Circles the chick: does not know the chick comes from the egg."}},
   {"n": 7, "say": "A story map shows the route in order.", "ask": "What does finally mean?", "look_for": {"right": "Finally is the last part.", "mistake": "Thinks finally means first."}},
   {"n": 8, "say": "I read the story map.", "ask": "Where is Red Riding Hood going?", "look_for": {"right": "To Grandma's house at the end of the path.", "mistake": "Points to the wolf: stops before the end of the path."}},
-  {"n": 9, "say": "I tell the route in order.", "ask": "What comes first?", "look_for": {"right": "Trees, ducks, wolf, Grandma's house, in that order.", "mistake": "Says the wolf before the ducks: skips along the path."}},
+  {"n": 9, "say": "Listen to the story. Draw the map.", "ask": "What comes first? What comes next?", "look_for": {"right": "First the river, then the cave.", "mistake": "Draws the cave first: not in order."}},
   {"n": 10, "say": "Talk to your partner about who is right and why.", "ask": "What comes after the ducks?", "look_for": {"right": "Jassim: The wolf.", "mistake": "Aisha: goes back on the path."}},
   {"n": 11, "say": "Now Red Riding Hood goes to the park.", "ask": "Where do we draw the park?", "look_for": {"right": "At the end of the path, in the dashed box.", "mistake": "Draws the park at the start."}},
   {"n": 12, "say": "Let's follow the bear hunt map.", "ask": "Where does the map lead?", "look_for": {"right": "To the cave.", "mistake": "Stops at the forest."}},
@@ -17,7 +17,7 @@
   {"n": 15, "say": "Now try this one on your own.", "ask": "What do we see next on the way?", "look_for": {"right": "the mud", "mistake": "Picks what comes before the river."}},
   {"n": 16, "say": "Walk along the path with your finger.", "ask": "What comes first? What comes next?", "look_for": {"right": "I pass the tree, the duck and the river. Any 3 things work. The story follows the path.", "mistake": "Tells the story in a different order from the path."}},
   {"n": 17, "say": "Let's check our answers.", "ask": "What comes after the river?", "look_for": {"right": "1: a line along the path to Grandma's house · 2: the mud · 3: I pass the tree, the duck and the river. Any 3 things work. The story follows the path.", "mistake": "Circles the grass: picks what comes before the river."}},
-  {"n": 18, "say": "Follow the map path to the end.", "ask": "Where does the map lead?", "look_for": {"right": "To the park.", "mistake": "Names the shop as the end."}},
+  {"n": 18, "say": "Listen to the story. Draw the map.", "ask": "What comes first? What comes next?", "look_for": {"right": "First the tree, then the house.", "mistake": "Draws the house first: not in order."}},
   {"n": 19, "say": "Follow the map.", "ask": "Where does the map lead?", "look_for": {"right": "The cave.", "mistake": "Circles the tree in the forest."}},
   {"n": 20, "say": "Start here. End at the house.", "ask": "Can you go another way?", "look_for": {"right": "There are 2 ways to the house. Both lines start at the child and end at the house.", "mistake": "Draws the same line 2 times."}}
  ]}

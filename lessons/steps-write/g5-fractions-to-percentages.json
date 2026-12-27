@@ -193,22 +193,26 @@
   "fill": ["36", "36"]
  },
  "exit-0": {
-  "goal": "We find: 9 tenths as a percentage.",
-  "steps": [
-   "9/10: make the denominator 100. 10 × 10 = 100.",
-   "Multiply the top by 10 too.",
-   "Percent means out of 100.",
-   "So 9/10 = 90/100 = 90%."
+  "boxes": [
+   "28",
+   "28"
   ],
-  "why": "10 × 10 = 100, so 9 tenths is 90 hundredths.",
+  "goal": "We find: 7/25 as a percentage.",
+  "steps": [
+   "Make the denominator 100: 25 × 4 = 100.",
+   "Multiply the top by 4 too: 7 × 4 = 28.",
+   "Percent means out of 100.",
+   "So 7/25 = 28/100 = 28%."
+  ],
+  "why": "25 × 4 = 100, so 7/25 is 28 hundredths.",
   "say": [
    "Make the denominator 100.",
-   "9 tenths is 90 hundredths.",
-   "That is 90%."
+   "7/25 is 28/100.",
+   "That is 28%."
   ],
-  "answer": "9/10 = 90/100 = 90%.",
-  "note": "Empty Exit key; the answer is worked out from the guide.",
-  "keep": [-1, -1, -1, -1]
+  "answer": "7/25 = 28/100 = 28%.",
+  "pic": {"first": true, "see": []},
+  "keep": [{"k": "eq", "rows": ["25 × 4 = 100", "7/25 = ?/100"], "size": 36}, {"k": "eq", "rows": ["7 × 4 = 28", "7/25 = 28/100"], "size": 36}, {"k": "sq100", "n": 28, "names": ["28 out of 100"]}, [{"k": "sq100", "n": 28, "names": ["28%"]}, {"k": "eq", "rows": ["7/25 = 28/100 = 28%"], "size": 34}]]
  },
  "youdo-1": {
   "goal": "We find: 9 tenths on the hundred square, as a percent.",

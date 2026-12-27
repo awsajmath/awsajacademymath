@@ -75,11 +75,11 @@
   },
   {
    "n": 9,
-   "say": "Find 1/5 of 30, then 3/5.",
-   "ask": "How many chose blue?",
+   "say": "First read the fraction. Then find that fraction of the total.",
+   "ask": "How many equal parts? How many are red?",
    "look_for": {
-    "right": "18",
-    "mistake": "Writing 6, only 1 fifth."
+    "right": "2/5 of 30 = 12",
+    "mistake": "Writes 1/3: counts 3 colors, not 5 equal parts."
    }
   },
   {
@@ -147,11 +147,11 @@
   },
   {
    "n": 17,
-   "say": "Now try this one on your own.",
-   "ask": "How many people have 2 TVs?",
+   "say": "First read the fraction. Then find that fraction of the total.",
+   "ask": "How many equal parts? How many are 2 TVs?",
    "look_for": {
-    "right": "360",
-    "mistake": "Counts the parts, not the people."
+    "right": "3/10 of 1,200 = 360",
+    "mistake": "Writes 1/4: counts 4 colors, not 10 equal parts."
    }
   },
   {
@@ -177,17 +177,17 @@
    "say": "Check your answers and fix any mistakes.",
    "ask": "What fraction chose grapes?",
    "look_for": {
-    "right": "1: a) banana · 2: 2/8 = 1/4 · 3: less than a fourth ( 1/8 ) · 4: 360 · 5: School A 10, School B 20. No: the totals are different, so 1/4 is a different number. · 6: 1 part is left for green. Red is 1, 2 or 3 parts. Blue is 3 or more.",
+    "right": "1: a) banana · 2: 2/8 = 1/4 · 3: less than a fourth ( 1/8 ) · 4: 3/10 of 1,200 = 360 · 5: School A 10, School B 20. No: the totals are different, so 1/4 is a different number. · 6: 1 part is left for green. Red is 1, 2 or 3 parts. Blue is 3 or more.",
     "mistake": "Writes 2: counts the grape parts but does not write them out of 8 parts."
    }
   },
   {
    "n": 21,
-   "say": "Do the exit ticket on your own, then check how you feel.",
-   "ask": "How many children have 1 TV?",
+   "say": "First read the fraction. Then find that fraction of the total.",
+   "ask": "How many equal parts? How many are 1 TV?",
    "look_for": {
-    "right": "60",
-    "mistake": "Writing 20, only 1 fifth."
+    "right": "3/5 of 100 = 60",
+    "mistake": "Writes 1/3: counts 3 colors, not 5 equal parts."
    }
   },
   {

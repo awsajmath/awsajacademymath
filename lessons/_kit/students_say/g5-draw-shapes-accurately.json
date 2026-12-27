@@ -28,6 +28,7 @@
   "486b2f34d4": "The angles in a triangle / *sum to 180* degrees. | 180 − 30 − 80 = [70]. / The 3rd angle should be [70], / not 80.",
   "57409fd4c6": "The 3 angles *make 180* degrees. | 110 + 85 = [195], / more than 180. / It is [false].",
   "76efd2a1a4": "Choose the base angles first. / Then draw. | [40]° + [60]° + 80° = 180°",
-  "d5f33640a6": "The 4 sides add to 16. | [6] + [2] + [6] + [2] / = 16"
+  "d5f33640a6": "The 4 sides add to 16. | [6] + [2] + [6] + [2] / = 16",
+  "8a67fdd7f6": "I count [7] squares across. / I count [3] squares down. | All 4 corners / are *right angles*."
  }
 }

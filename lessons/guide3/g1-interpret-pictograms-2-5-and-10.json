@@ -75,11 +75,11 @@
   },
   {
    "n": 9,
-   "say": "Find each total, then the gap.",
-   "ask": "What is 10 − 4?",
+   "say": "1 circle is 10. Half a circle is 5.",
+   "ask": "What is half a circle worth?",
    "look_for": {
-    "right": "10 − 4 = 6 more",
-    "mistake": "Writes 3, finding the gap in circles, not goals."
+    "right": "35 − 20 = 15 more",
+    "mistake": "Reads apple as 40: counts half a circle as 10."
    }
   },
   {
@@ -157,10 +157,10 @@
   {
    "n": 18,
    "say": "Show me what you learned today on your own.",
-   "ask": "What is each triangle worth?",
+   "ask": "What is 1 triangle worth? What is half a triangle worth?",
    "look_for": {
-    "right": "20 children",
-    "mistake": "Writes 4: counts each triangle as 1."
+    "right": "juice 45; 25 more",
+    "mistake": "Writes 50: counts half a triangle as 10."
    }
   },
   {

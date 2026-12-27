@@ -75,11 +75,11 @@
   },
   {
    "n": 9,
-   "say": "0.5 = 0.500. Now all 4 numbers have 3 decimal places.",
-   "ask": "What is the order from smallest?",
+   "say": "I start at the left. The first different column decides.",
+   "ask": "Which column do I look at first?",
    "look_for": {
-    "right": "0.481, 0.5, 0.516, 0.518",
-    "mistake": "Puts 0.5 first: thinks fewer digits is less."
+    "right": "0.518 > 0.516. 0.481, 0.516, 0.518, 0.520",
+    "mistake": "Puts 0.520 before 0.518: looks at the thousandths first."
    }
   },
   {
@@ -157,10 +157,10 @@
   {
    "n": 18,
    "say": "Work alone and show me what you learned today.",
-   "ask": "What is the order from smallest?",
+   "ask": "Which column decides? What is the order from smallest?",
    "look_for": {
-    "right": "1: >. =. · 2: 0.172, 0.209, 0.379, 0.693",
-    "mistake": "1: Writes < for 0.4 and 0.40: thinks more digits make a bigger number."
+    "right": "1: >. <. · 2: 0.172, 0.209, 0.379, 0.693",
+    "mistake": "1: Writes 2.416 > 2.461: looks at the thousandths first."
    }
   },
   {

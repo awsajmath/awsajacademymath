@@ -43,24 +43,24 @@
   {
    "id": "G5_Common_multiples-exit-2",
    "n": 2,
-   "prompt": "Nia plays every 4 days. Kim plays every 6 days. They both play today. In how many days will they next play on the same day?",
+   "prompt": "Nia plays every 4 days. Khadija plays every 10 days. They both play today. In how many days will they next play on the same day?",
    "kind": "number",
-   "answer_line": "___ days",
-   "read_aloud": "Say: \"Nia plays every 4 days. Kim plays every 6 days. They both play today. In how many days will they next play on the same day?\"",
+   "answer_line": "⟦20⟧ days",
+   "read_aloud": "Say: \"Nia plays every 4 days. Khadija plays every 10 days. They both play today. In how many days will they next play on the same day?\"",
    "ccss": "4.OA.B.4, 6.NS.B.4",
    "source_lesson": {
     "title": "Common multiples",
     "url": "lessons/g5-common-multiples/",
     "problem": "Exit 2"
    },
-   "answer": "12 days",
-   "answer_full": "12 days",
-   "work": "<p class=\"frame\"><span class=\"box\"></span> days</p>",
+   "answer": "20 days",
+   "answer_full": "20 days",
+   "work": "<p class=\"frame\" style=\"line-height:10mm\"><span class=\"box sm\" data-an=\"20\"></span> days</p>",
    "boxes": 2,
    "teacher": {
-    "introduce": "In this problem we find when Nia and Kim next play on the same day.",
-    "ell": "Read it aloud. Teach “every 4 days”.",
-    "tier2": "Allow a calendar strip to mark."
+    "introduce": "In this problem we find when Nia and Khadija next play on the same day.",
+    "ell": "Students say: “I find the *first common multiple* / of 4 and 10. | They play again / in [20] days.”",
+    "tier2": "Smaller: every 2 days and every 5 days first (10 days)."
    }
   }
  ]

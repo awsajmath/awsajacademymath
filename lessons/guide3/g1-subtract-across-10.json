@@ -138,11 +138,11 @@
   },
   {
    "n": 16,
-   "say": "Take the bottom number away from the top number.",
-   "ask": "Which number is on top?",
+   "say": "Solve each one, then look at the answers.",
+   "ask": "What is the same about the answers?",
    "look_for": {
-    "right": "6 · 7 · 7",
-    "mistake": "Writes 4 for 14 − 8: takes the 4 away from 8."
+    "right": "7 · 7 · 7. The answers are all 7.",
+    "mistake": "Writes 13 − 6 = 8: counts back 5, not 6."
    }
   },
   {
@@ -168,17 +168,17 @@
    "say": "Mark your own work with a colored pen.",
    "ask": "What is 15 − 5?",
    "look_for": {
-    "right": "1: 10; 8 · 2: 6 · 7 · 7 · 3: True. 17 − 7 = 10, 10 − 1 = 9. · 4: 15 − 5 = 10 · 10 − 3 = 7 · 13 − 3 = 10 · 10 − 5 = 5. Check: the 2 numbers you take away make 8.",
+    "right": "1: 10; 8 · 2: 7 · 7 · 7. The answers are all 7. · 3: True. 17 − 7 = 10, 10 − 1 = 9. · 4: 15 − 5 = 10 · 10 − 3 = 7 · 13 − 3 = 10 · 10 − 5 = 5. Check: the 2 numbers you take away make 8.",
     "mistake": "1: writes 10: stops at 10 and forgets to take 2 more."
    }
   },
   {
    "n": 20,
    "say": "Show me what you learned today on your own.",
-   "ask": "What is 13 − 3?",
+   "ask": "What do I take away first to get to 10?",
    "look_for": {
-    "right": "1: 8 (13 − 3 = 10, 10 − 2 = 8) · 2: 8 · 3 · 8",
-    "mistake": "Writes 12 for 13 − 5, taking 3 from 5."
+    "right": "1: 8 (13 − 3 = 10, 10 − 2 = 8) · 2: 12 − 2 = 10, 10 − 5 = 5",
+    "mistake": "2: writes 10 − 7 = 3, taking away all 7 again."
    }
   },
   {
@@ -210,11 +210,11 @@
   },
   {
    "n": 24,
-   "say": "Solve each one, then look at the answers.",
-   "ask": "What is the same about the answers?",
+   "say": "Take the bottom number away from the top number.",
+   "ask": "Which number is on top?",
    "look_for": {
-    "right": "7 · 7 · 7. The answers are all 7.",
-    "mistake": "Writes 13 − 6 = 8: counts back 5, not 6."
+    "right": "6 · 7 · 7",
+    "mistake": "Writes 4 for 14 − 8: takes the 4 away from 8."
    }
   },
   {

@@ -21,24 +21,24 @@
   {
    "id": "G2_Recognise_and_describe_3D_shapes-exit-1",
    "n": 1,
-   "prompt": "Count the faces, edges and vertices.",
+   "prompt": "Name the shape. Count.",
    "kind": "text",
-   "answer_line": "___ faces\n___ edges\n___ vertices",
-   "read_aloud": "Say: \"Count the faces, edges and vertices.\" Point to the picture.",
+   "answer_line": "It is a ___\nFaces ___ Edges ___\nVertices ___",
+   "read_aloud": "Say: \"Name the shape. Count.\" Point to the picture.",
    "ccss": "",
    "source_lesson": {
     "title": "Recognize and describe 3D shapes",
     "url": "lessons/g2-recognise-and-describe-3d-shapes/",
     "problem": "Exit 1"
    },
-   "answer": "6 faces, 12 edges, 8 vertices",
-   "answer_full": "6 faces, 12 edges, 8 vertices",
-   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 238 174\" width=\"238\" height=\"174\"><polygon points=\"224.0,126.2 224.0,46.2 175.9,80.1 175.9,160.1\" fill=\"#3b71a6\" stroke=\"#222\" stroke-width=\"3.2\" stroke-linejoin=\"round\"/><polygon points=\"14.0,127.9 175.9,160.1 175.9,80.1 14.0,47.9\" fill=\"#589cdf\" stroke=\"#222\" stroke-width=\"3.2\" stroke-linejoin=\"round\"/><polygon points=\"62.1,14.0 224.0,46.2 175.9,80.1 14.0,47.9\" fill=\"#95c1eb\" stroke=\"#222\" stroke-width=\"3.2\" stroke-linejoin=\"round\"/><line x1=\"62.1\" y1=\"94.0\" x2=\"62.1\" y2=\"14.0\" stroke=\"#1d2a36\" stroke-opacity=\"0.55\" stroke-width=\"2.4\" stroke-dasharray=\"7 6\"/><line x1=\"62.1\" y1=\"94.0\" x2=\"14.0\" y2=\"127.9\" stroke=\"#1d2a36\" stroke-opacity=\"0.55\" stroke-width=\"2.4\" stroke-dasharray=\"7 6\"/><line x1=\"62.1\" y1=\"94.0\" x2=\"224.0\" y2=\"126.2\" stroke=\"#1d2a36\" stroke-opacity=\"0.55\" stroke-width=\"2.4\" stroke-dasharray=\"7 6\"/></svg>",
-   "work": "<p class=\"frame\"><span class=\"box\"></span> faces</p><p class=\"frame\"><span class=\"box\"></span> edges</p><p class=\"frame\"><span class=\"box\"></span> vertices</p>",
+   "answer": "rectangular prism; 6 faces, 12 edges, 8 vertices",
+   "answer_full": "rectangular prism; 6 faces, 12 edges, 8 vertices",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"-30 0 298 174\" width=\"298\" height=\"174\"><polygon points=\"224.0,126.2 224.0,46.2 175.9,80.1 175.9,160.1\" fill=\"#3b71a6\" stroke=\"#222\" stroke-width=\"3.2\" stroke-linejoin=\"round\"/><polygon points=\"14.0,127.9 175.9,160.1 175.9,80.1 14.0,47.9\" fill=\"#589cdf\" stroke=\"#222\" stroke-width=\"3.2\" stroke-linejoin=\"round\"/><polygon points=\"62.1,14.0 224.0,46.2 175.9,80.1 14.0,47.9\" fill=\"#95c1eb\" stroke=\"#222\" stroke-width=\"3.2\" stroke-linejoin=\"round\"/><line x1=\"62.1\" y1=\"94.0\" x2=\"62.1\" y2=\"14.0\" stroke=\"#1d2a36\" stroke-opacity=\"0.55\" stroke-width=\"2.4\" stroke-dasharray=\"7 6\"/><line x1=\"62.1\" y1=\"94.0\" x2=\"14.0\" y2=\"127.9\" stroke=\"#1d2a36\" stroke-opacity=\"0.55\" stroke-width=\"2.4\" stroke-dasharray=\"7 6\"/><line x1=\"62.1\" y1=\"94.0\" x2=\"224.0\" y2=\"126.2\" stroke=\"#1d2a36\" stroke-opacity=\"0.55\" stroke-width=\"2.4\" stroke-dasharray=\"7 6\"/></svg>",
+   "work": "<p class=\"frame\">It is a <span class=\"box\"></span></p><p class=\"frame\">Faces <span class=\"box\"></span> Edges <span class=\"box\"></span></p><p class=\"frame\">Vertices <span class=\"box\"></span></p>",
    "teacher": {
-    "introduce": "In this problem we describe a rectangular prism.",
-    "ell": "Read the question aloud.",
-    "tier2": "Allow a real box."
+    "introduce": "In this problem we name a 3D shape. Then we count its parts.",
+    "ell": "Students say: “It is a / [rectangular prism]. | [6] faces, [12] edges, / [8] vertices.”",
+    "tier2": "Do the name first. Then count only the faces."
    }
   },
   {

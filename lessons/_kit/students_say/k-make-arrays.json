@@ -24,6 +24,8 @@
   "9a7d006e10": "Each plate is a *row*. / 5 apples in each row. | [4] rows of 5. / 5, 10, 15, [20]. / [20] in all.",
   "38f7a470f9": "*Columns* go down. | There are [4] columns / of 3.",
   "81fde89bde": "Use 12 dots each time. / Make the *rows* equal. | [3] rows of [4]",
-  "cde50801bb": "Draw 5 *columns*. / Put the same number in each. | 5 columns of [2]. / [10] in all."
+  "cde50801bb": "Draw 5 *columns*. / Put the same number in each. | 5 columns of [2]. / [10] in all.",
+  "fc12466149": "*Rows* go across. / 2 rows of 3. | *Columns* go down. / [3] columns of [2].",
+  "dfd1d6c042": "*Rows* go across. / 2 rows of 4. | *Columns* go down. / [4] columns of [2]."
  }
 }

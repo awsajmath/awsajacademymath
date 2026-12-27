@@ -463,35 +463,22 @@
  "wedo-1": {
   "goal": "We find: angle a.",
   "steps": [
-   "Each corner of an equilateral triangle is 60°.",
-   "2 triangle corners meet at angle a.",
-   "So 60 + 60 = 120. Angle a = 120°."
+   "52° and a fill the corner of the rectangle.",
+   "The corner is a right angle: 90°.",
+   "Take 52° from 90°.",
+   "So 90° − 52° = 38°. a = 38°."
   ],
-  "why": "A big angle is made of the small angles inside it. Add them.",
+  "why": "The 2 parts fill the right angle, 90°. Check: 52 + 38 = 90.",
   "say": [
-   "Each corner is 60 degrees.",
-   "2 corners meet at a.",
-   "60 and 60 is 120."
+   "A right angle is 90°.",
+   "90° − 52° = 38°."
   ],
-  "answer": "Angle a = 120°.",
-  "pic": {
-   "fp": "19s9ntq",
-   "make": [
-    ["Take 2 triangle blocks. All the sides are equal. All the corners are 60°.", {"k": "shape", "shapes": [{"p": [[0, 0], [4, 0], [2, 3.4641016151377544]], "ang": ["60°", "60°", "60°"]}, {"p": [[0, 0], [4, 0], [2, 3.4641016151377544]], "ang": ["60°", "60°", "60°"]}]}],
-    ["Put them together like the picture. Point to corner a.", {"k": "own", "marks": [["fill", -10, -10, 440, 280, "w"], ["path", "M100.6,194.2 L300.6,194.2 L200.6,21 Z", "o"], ["path", "M203.6,21 L400.6,21 L302.6,191 Z", "g"], ["path", "M260.6,194.2 A40,40 0 0 1 320.6,159.6", "r"], ["t", 300, 220, "a", "r", 32]], "crop": [60, 0, 380, 245]}]
-   ],
-   "see": [
-    ["The shape is 2 equilateral triangles. Point to angle a. It goes over 2 triangles.", {"k": "own", "marks": []}],
-    ["Trace one triangle. All 3 corners of an equilateral triangle are 60°.", {"k": "own", "marks": [["path", "M100.6,194.2 L300.6,194.2 L200.6,21 Z", "o"]]}],
-    ["Trace the next triangle too. Both triangles have a corner at a. Write 60° in each.", {"k": "own", "marks": [["path", "M100.6,194.2 L300.6,194.2 L200.6,21 Z", "o"], ["path", "M200.6,21 L400.6,21 L300.6,194.2 Z", "g"], ["t", 240, 174, "60°", "o", 22], ["t", 302, 130, "60°", "g", 22]]}],
-    ["So put the 2 corners together. Add them and write angle a.", [{"k": "own", "marks": [["path", "M100.6,194.2 L300.6,194.2 L200.6,21 Z", "o"], ["path", "M200.6,21 L400.6,21 L300.6,194.2 Z", "g"]], "h": 150}, {"k": "angle", "from": 60, "parts": [[60, "60°", "g"], [60, "60°", "o"]]}]]
-   ],
-   "write": [
-    {"k": "own", "marks": [["path", "M100.6,194.2 L300.6,194.2 L200.6,21 Z", "o"], ["path", "M200.6,21 L400.6,21 L300.6,194.2 Z", "g"], ["t", 240, 174, "60°", "o", 22], ["t", 302, 130, "60°", "g", 22]]},
-    [{"k": "own", "marks": [["path", "M100.6,194.2 L300.6,194.2 L200.6,21 Z", "o"], ["path", "M200.6,21 L400.6,21 L300.6,194.2 Z", "g"]], "h": 150}, {"k": "angle", "from": 60, "parts": [[60, "60°", "g"], [60, "60°", "o"]]}],
-    [{"k": "own", "marks": [["path", "M100.6,194.2 L300.6,194.2 L200.6,21 Z", "o"], ["path", "M200.6,21 L400.6,21 L300.6,194.2 Z", "g"]], "h": 150}, {"k": "angle", "angles": [{"from": 60, "parts": [[60, "60°", "g"], [60, "60°", "o"]]}, {"from": 60, "parts": [[120, "120°", "b"]], "t": "a"}]}, {"k": "gk", "p": [["eq", "60 + 60 = 120, so a = {b:120°}", 34]]}]
-   ]
-  }
+  "answer": "a = 38°.",
+  "keep": [{"k": "own", "marks": []}, [{"k": "own", "marks": [], "h": 220}, {"k": "angle", "parts": [[90, "90°", "y"]]}], [{"k": "angle", "parts": [[52, "52°", "b"], [38, "a = ?", "y"]]}, {"k": "eq", "rows": ["90° − 52° = ?"]}], [{"k": "angle", "parts": [[52, "52°", "b"], [38, "38°", "y"]]}, {"k": "eq", "rows": ["90° − 52° = 38°"]}]],
+  "pic": {"first": true, "see": []},
+  "boxes": [
+   "38"
+  ]
  },
  "youdo-4": {
   "goal": "We find: angle a.",
@@ -578,29 +565,25 @@
  "exit-1": {
   "goal": "We find: the lengths a and b.",
   "steps": [
-   "Look across. The bottom is 9 cm. The top parts are 4 cm and a. They are the same length together.",
-   "Take the part from the whole to find a: 9 − 4.",
-   "Look up and down. The left side is 6 cm. The right parts are 2 cm and b.",
-   "Take the part from the whole to find b: 6 − 2.",
-   "So 9 − 4 = 5 and 6 − 2 = 4. a = 5 cm and b = 4 cm."
+   "Look across. The bottom is 11 cm. 4 cm and a make the same length.",
+   "Whole take away part: 11 − 4 = 7. a = 7 cm.",
+   "Look up and down. The left side is 8 cm. 2 cm and b make the same length.",
+   "Whole take away part: 8 − 2 = 6. b = 6 cm.",
+   "So a = 7 cm and b = 6 cm."
   ],
   "why": "The 2 short sides together are as long as the side across from them.",
   "say": [
    "Whole take away part.",
-   "9 − 4 = 5.",
-   "6 − 2 = 4."
+   "11 − 4 = 7.",
+   "8 − 2 = 6."
   ],
-  "answer": "a = 5 cm, b = 4 cm.",
-  "keep": [{"k": "own", "h": 260, "marks": [["line", 141.8, 326.2, 537.8, 326.2, "r"], ["line", 141.8, 62.2, 317.8, 62.2, "o"], ["line", 317.8, 150.2, 537.8, 150.2, "g"]]}, [{"k": "own", "h": 150, "marks": [["line", 141.8, 326.2, 537.8, 326.2, "r"], ["line", 141.8, 62.2, 317.8, 62.2, "o"], ["line", 317.8, 150.2, 537.8, 150.2, "g"]]}, {"k": "bar", "rows": [{"parts": [[9, "9 cm", "r"]]}, {"parts": [[4, "4 cm", "o"], [5, "a = ?", "g"]]}]}], {"k": "own", "h": 260, "marks": [["line", 141.8, 62.2, 141.8, 326.2, "r"], ["line", 317.8, 62.2, 317.8, 150.2, "o"], ["line", 537.8, 150.2, 537.8, 326.2, "g"]]}, [{"k": "own", "h": 150, "marks": [["line", 141.8, 62.2, 141.8, 326.2, "r"], ["line", 317.8, 62.2, 317.8, 150.2, "o"], ["line", 537.8, 150.2, 537.8, 326.2, "g"]]}, {"k": "bar", "rows": [{"parts": [[6, "6 cm", "r"]]}, {"parts": [[2, "2 cm", "o"], [4, "b = ?", "g"]]}]}], [{"k": "own", "h": 170}, {"k": "eq", "rows": ["a = 9 − 4 = 5 cm", "b = 6 − 2 = 4 cm"], "size": 32}]],
-  "pic": {"fp": "1bx2chp", "make": [
-    ["Build the L with 1 cm squares: 9 across the bottom, 6 up the left.", {"k": "grid", "x": [-1, 10], "y": [-1, 7], "noax": 1, "polys": [{"p": [[0, 0], [9, 0], [9, 4], [4, 4], [4, 6], [0, 6]], "c": "b"}], "arrows": [[0, -0.5, 9, -0.5, "9"], [-0.5, 0, -0.5, 6, "6"]]}],
-    ["Look across. The top is 4 squares. Count the squares under a.", [{"k": "grid", "x": [-1, 10], "y": [-1, 7], "noax": 1, "polys": [{"p": [[0, 0], [9, 0], [9, 4], [4, 4], [4, 6], [0, 6]], "c": "b"}], "arrows": [[0, -0.5, 9, -0.5, "9"], [0, 6.5, 4, 6.5, "4"], [4, 4.5, 9, 4.5, "a"]]}, {"k": "eq", "rows": ["4 + ? = 9"]}]],
-    ["Look up and down. The upper right is 2 squares. Count the squares for b.", [{"k": "grid", "x": [-1, 10], "y": [-1, 7], "noax": 1, "polys": [{"p": [[0, 0], [9, 0], [9, 4], [4, 4], [4, 6], [0, 6]], "c": "b"}], "arrows": [[-0.5, 0, -0.5, 6, "6"], [4.5, 4, 4.5, 6, "2"], [9.5, 0, 9.5, 4, "b"]]}, {"k": "eq", "rows": ["2 + ? = 6"]}]]], "see": [
-    ["Look at the L. a goes across. b goes up and down.", {"k": "own"}],
-    ["Look across. 4 cm and a together are as long as 9 cm.", {"k": "own", "marks": [["line", 141.8, 326.2, 537.8, 326.2, "r"], ["line", 141.8, 62.2, 317.8, 62.2, "o"], ["line", 317.8, 150.2, 537.8, 150.2, "g"]]}],
-    ["Draw it with bars. 9 cm is the whole. What is a?", [{"k": "own", "marks": [["line", 141.8, 326.2, 537.8, 326.2, "r"], ["line", 141.8, 62.2, 317.8, 62.2, "o"], ["line", 317.8, 150.2, 537.8, 150.2, "g"]], "h": 170}, {"k": "bar", "rows": [{"parts": [[9, "9 cm", "r"]]}, {"parts": [[4, "4 cm", "o"], [5, "a = ?", "g"]]}]}]],
-    ["Look up and down. 6 cm is the whole. What is b?", [{"k": "own", "marks": [["line", 141.8, 62.2, 141.8, 326.2, "r"], ["line", 317.8, 62.2, 317.8, 150.2, "o"], ["line", 537.8, 150.2, 537.8, 326.2, "g"]], "h": 170}, {"k": "bar", "rows": [{"parts": [[6, "6 cm", "r"]]}, {"parts": [[2, "2 cm", "o"], [4, "b = ?", "g"]]}]}]],
-    ["So take the part from the whole. Write a and b.", [{"k": "own", "h": 170}, {"k": "eq", "rows": ["a = 9 − 4 = ? cm", "b = 6 − 2 = ? cm"], "size": 32}]]]}
+  "answer": "a = 7 cm, b = 6 cm.",
+  "keep": [{"k": "own", "marks": [["line", 141.8, 350.2, 537.8, 350.2, "r"], ["line", 141.8, 62.2, 285.8, 62.2, "o"], ["line", 285.8, 134.2, 537.8, 134.2, "g"]], "h": 260}, [{"k": "own", "marks": [["line", 141.8, 350.2, 537.8, 350.2, "r"], ["line", 141.8, 62.2, 285.8, 62.2, "o"], ["line", 285.8, 134.2, 537.8, 134.2, "g"]], "h": 170}, {"k": "bar", "rows": [{"parts": [[11, "11 cm", "r"]]}, {"parts": [[4, "4 cm", "o"], [7, "a = 7 cm", "g"]]}]}], {"k": "own", "marks": [["line", 141.8, 62.2, 141.8, 350.2, "r"], ["line", 285.8, 62.2, 285.8, 134.2, "o"], ["line", 537.8, 134.2, 537.8, 350.2, "g"]], "h": 260}, [{"k": "own", "marks": [["line", 141.8, 62.2, 141.8, 350.2, "r"], ["line", 285.8, 62.2, 285.8, 134.2, "o"], ["line", 537.8, 134.2, 537.8, 350.2, "g"]], "h": 170}, {"k": "bar", "rows": [{"parts": [[8, "8 cm", "r"]]}, {"parts": [[2, "2 cm", "o"], [6, "b = 6 cm", "g"]]}]}], [{"k": "own", "marks": [], "h": 200}, {"k": "eq", "rows": ["a = 11 − 4 = 7 cm", "b = 8 − 2 = 6 cm"]}]],
+  "pic": {"first": true, "see": []},
+  "boxes": [
+   "7",
+   "6"
+  ]
  },
  "youdo-8": {
   "goal": "We find: 3 ways that work.",

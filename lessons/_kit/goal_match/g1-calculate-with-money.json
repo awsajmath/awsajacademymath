@@ -1,0 +1,468 @@
+{
+ "id": "G1_Calculate_with_money",
+ "module": "g1_calculate_with_money",
+ "gap": "We Do 3 asked how much is left. No I Do shows it and it is not the goal. The Exit used the same 30 dh and 22 dh as I Do 2.",
+ "new": {
+  "wedo-2": {
+   "item": "dict(prompt=\"Who has more money? How much more?\", svg=named_rows([(\"Huda\", money_svg(coins=[25, 10, 10])), (\"Majid\", money_svg(coins=[50]))]), work=AN(fr(\"50 − 45 = {B} dh\"), \"5\"), a=\"Majid 50 dh, Huda 45 dh. Majid has 5 dh more.\")",
+   "g": {
+    "intro": "In this problem we compare Huda's and Majid's money.",
+    "teach": "Majid has 1 coin, but it is worth more. Count the value. Then count up from 45 to 50.",
+    "how": [
+     "Count Huda: 25, 35, 45.",
+     "Majid has 50.",
+     "50 is more: Majid.",
+     "Count up 45 to 50: 5."
+    ],
+    "say": "I count the *value*. / Huda [45] dh. / Majid [50] dh. | [50] − [45] = [5]. / Majid has [5] dh more.",
+    "tier": "Count Huda only: 25, 35, 45. Then ask: is 50 more than 45?",
+    "watch": "Saying Huda (3 coins). Response: “Count the value, not the coins.”",
+    "concrete": [
+     "Give Huda 25 dh, 10 dh and 10 dh. Give Majid 50 dh.",
+     "Say each value.",
+     "Count on from 45 to 50: 5."
+    ],
+    "visual": [
+     "Draw 2 bars: 50 and 45.",
+     "The gap is 5 dh."
+    ],
+    "words": "Who has more? How much more? Find the gap.",
+    "best": [
+     {
+      "k": "barmodel",
+      "mode": "compare",
+      "bars": [
+       {
+        "label": "Majid",
+        "value": 50
+       },
+       {
+        "label": "Huda",
+        "value": 45
+       }
+      ],
+      "diff": "?",
+      "unit": "dh"
+     },
+     {
+      "k": "coins",
+      "coins": [
+       25,
+       10,
+       10
+      ]
+     },
+     {
+      "k": "numberline",
+      "from": 40,
+      "to": 50,
+      "step": 1,
+      "labels": "all",
+      "jumps": [
+       [
+        45,
+        50,
+        "+5"
+       ]
+      ]
+     }
+    ]
+   },
+   "g3": {
+    "say": "More coins is not more money. Count the value.",
+    "ask": "Is 3 coins always more than 1 coin?",
+    "right": "Majid · 5 dh",
+    "mistake": "Says Huda: counts the coins, not the value."
+   },
+   "steps": {
+    "goal": "We find: who has more money, and how much more.",
+    "steps": [
+     "Huda: 25, 35, 45. Huda has 45 dh.",
+     "Majid has 50 dh. 50 is more than 45.",
+     "How much more? Count on from 45 to 50.",
+     "So 50 − 45 = 5. Majid has 5 dh more."
+    ],
+    "why": "The gap from 45 to 50 is how much more.",
+    "say": [
+     "Huda has 45 dh.",
+     "Majid has 50 dh.",
+     "Majid has 5 dh more."
+    ],
+    "answer": "Majid has 5 dh more than Huda.",
+    "keep": [
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "lab": "Huda",
+        "parts": [
+         [
+          25,
+          "25",
+          "b"
+         ],
+         [
+          10,
+          "10",
+          "b"
+         ],
+         [
+          10,
+          "10",
+          "b"
+         ]
+        ]
+       }
+      ]
+     },
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "lab": "Huda",
+        "parts": [
+         [
+          45,
+          "45 dh",
+          "b"
+         ]
+        ]
+       },
+       {
+        "lab": "Majid",
+        "parts": [
+         [
+          50,
+          "50 dh",
+          "r"
+         ]
+        ]
+       }
+      ]
+     },
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "lab": "Huda",
+        "parts": [
+         [
+          45,
+          "45 dh",
+          "b"
+         ],
+         [
+          5,
+          "?",
+          "y",
+          "d"
+         ]
+        ]
+       },
+       {
+        "lab": "Majid",
+        "parts": [
+         [
+          50,
+          "50 dh",
+          "r"
+         ]
+        ]
+       }
+      ]
+     },
+     [
+      {
+       "k": "bar",
+       "rows": [
+        {
+         "lab": "Huda",
+         "parts": [
+          [
+           45,
+           "45 dh",
+           "b"
+          ],
+          [
+           5,
+           "5",
+           "y"
+          ]
+         ]
+        },
+        {
+         "lab": "Majid",
+         "parts": [
+          [
+           50,
+           "50 dh",
+           "r"
+          ]
+         ]
+        }
+       ],
+       "h": 200
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "eq",
+         "50 − 45 = {b:5} dh",
+         36
+        ]
+       ]
+      }
+     ]
+    ],
+    "pic": {
+     "first": true,
+     "see": []
+    }
+   },
+   "materials": "play coins: 50 dh, 25 dh, two 10 dh"
+  },
+  "exit-1": {
+   "item": "dict(OLD, prompt=\"Omar has 40 dh. Sara has 34 dh. How much more does Omar have?\", work=AN(fr(\"40 dh − 34 dh = {B} dh\"), \"6\"), a=\"6 dh\")",
+   "g": {
+    "intro": "In this problem we find how much more.",
+    "teach": "How much more is the gap. Count up from 34 to 40: 6 dh.",
+    "how": [
+     "Read it two times. Class echo: teacher reads, class says it back.",
+     "Circle 40 and 34.",
+     "Draw 2 bars: 40 and 34.",
+     "Count up from 34 to 40: 6.",
+     "Check: 34 + 6 = 40."
+    ],
+    "say": "I *count up* / from 34 to 40. | 40 − 34 = [6]. / Omar has [6 dh] more.",
+    "tier": "First find 10 − 4. Then 40 − 34.",
+    "watch": "Writing 74 (added). Response: “How much more: find the gap.”",
+    "concrete": [
+     "Give Omar 40 dh and Sara 34 dh in play coins.",
+     "Count on from 34 to 40."
+    ],
+    "visual": [
+     "Draw 2 bars: 40 and 34.",
+     "Count on from the short bar to the long bar."
+    ],
+    "words": "How much more? Find the gap.",
+    "best": [
+     {
+      "k": "barmodel",
+      "mode": "compare",
+      "bars": [
+       {
+        "label": "Omar",
+        "value": 40
+       },
+       {
+        "label": "Sara",
+        "value": 34
+       }
+      ],
+      "diff": "?",
+      "unit": "dh"
+     },
+     {
+      "k": "numberline",
+      "from": 30,
+      "to": 40,
+      "step": 1,
+      "labels": "all",
+      "jumps": [
+       [
+        34,
+        40,
+        "+6"
+       ]
+      ]
+     },
+     {
+      "k": "numbertrack",
+      "from": 34,
+      "to": 40,
+      "marker": 34
+     }
+    ]
+   },
+   "g3": {
+    "say": "Show me what you learned today on your own.",
+    "ask": "Who has more? How much more?",
+    "right": "1: QR 9 · 2: 6 dh",
+    "mistake": "Writes 74 dh: adds to find how much more."
+   },
+   "steps": {
+    "goal": "We find: how much more Omar has than Sara.",
+    "steps": [
+     "Draw 2 bars: Omar 40 dh, Sara 34 dh.",
+     "How much more? Find the gap.",
+     "Count on from 34 to 40: 6 jumps of 1.",
+     "So 40 dh − 34 dh = 6 dh. Omar has 6 dh more."
+    ],
+    "why": "The gap from 34 to 40 is how much more.",
+    "say": [
+     "Start at 34.",
+     "Count on to 40.",
+     "Omar has 6 dh more."
+    ],
+    "answer": "6 dh",
+    "keep": [
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "lab": "Omar",
+        "parts": [
+         [
+          40,
+          "40 dh",
+          "r"
+         ]
+        ]
+       },
+       {
+        "lab": "Sara",
+        "parts": [
+         [
+          34,
+          "34 dh",
+          "b"
+         ]
+        ]
+       }
+      ]
+     },
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "lab": "Omar",
+        "parts": [
+         [
+          40,
+          "40 dh",
+          "r"
+         ]
+        ]
+       },
+       {
+        "lab": "Sara",
+        "parts": [
+         [
+          34,
+          "34 dh",
+          "b"
+         ],
+         [
+          6,
+          "?",
+          "y",
+          "d"
+         ]
+        ]
+       }
+      ]
+     },
+     {
+      "k": "gk",
+      "p": [
+       [
+        "nl",
+        33,
+        41,
+        1,
+        {
+         "j": [
+          [
+           34,
+           35,
+           "+1"
+          ],
+          [
+           35,
+           36,
+           "+1"
+          ],
+          [
+           36,
+           37,
+           "+1"
+          ],
+          [
+           37,
+           38,
+           "+1"
+          ],
+          [
+           38,
+           39,
+           "+1"
+          ],
+          [
+           39,
+           40,
+           "+1"
+          ]
+         ],
+         "m": {
+          "34": "r"
+         },
+         "l": 1
+        }
+       ]
+      ]
+     },
+     [
+      {
+       "k": "bar",
+       "rows": [
+        {
+         "lab": "Omar",
+         "parts": [
+          [
+           40,
+           "40 dh",
+           "r"
+          ]
+         ]
+        },
+        {
+         "lab": "Sara",
+         "parts": [
+          [
+           34,
+           "34 dh",
+           "b"
+          ],
+          [
+           6,
+           "6",
+           "y"
+          ]
+         ]
+        }
+       ],
+       "h": 200
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "eq",
+         "40 dh − 34 dh = {b:6 dh}",
+         36
+        ]
+       ]
+      }
+     ]
+    ],
+    "pic": {
+     "first": true,
+     "see": []
+    }
+   },
+   "line": "6 dh: finds how much more, does not add.",
+   "materials": "play coins: seven 10 dh, four 1 dh"
+  }
+ }
+}

@@ -183,11 +183,11 @@
   },
   {
    "n": 21,
-   "say": "In this problem we choose a scale.",
-   "ask": "Which scale reaches 60 with equal jumps?",
+   "say": "Do the exit ticket on your own.",
+   "ask": "Where do you go first, across or up?",
    "look_for": {
-    "right": "b) 10s",
-    "mistake": "Chooses 1s: needs 60 lines, too many to draw."
+    "right": "Points (1, 20), (2, 50), (3, 40), (4, 60), joined with a ruler.",
+    "mistake": "Goes to the wrong line: puts hour 2 at 40, not 50."
    }
   },
   {

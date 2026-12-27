@@ -211,10 +211,10 @@
   {
    "n": 24,
    "say": "Do the exit ticket on your own.",
-   "ask": "What are 3 × 5 and 2 × 6?",
+   "ask": "What goes with corn?",
    "look_for": {
-    "right": "1: 4 × 5 = 20 · 2: Aisha",
-    "mistake": "Says they are the same: adds 3 + 5 and 2 + 6."
+    "right": "1: 4 × 5 = 20 · 2: rice + egg, corn + fish, corn + beef; 6",
+    "mistake": "Writes 5 meals: adds 2 + 3."
    }
   },
   {

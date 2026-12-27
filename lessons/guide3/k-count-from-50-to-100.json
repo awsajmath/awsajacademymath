@@ -84,11 +84,11 @@
   },
   {
    "n": 10,
-   "say": "Let's count back from 70 and on from 71.",
-   "ask": "What numbers are missing?",
+   "say": "Let's count backward from 75.",
+   "ask": "What numbers do you say?",
    "look_for": {
-    "right": "68, 69, 70, 71, 72, 73, 74",
-    "mistake": "Writes 60 before 70: takes away 10, not 1."
+    "right": "72, 71, 70",
+    "mistake": "Writes 76, 77: counts forward, not backward."
    }
   },
   {
@@ -129,11 +129,11 @@
   },
   {
    "n": 15,
-   "say": "Let's count backward from 75.",
-   "ask": "What numbers do you say?",
+   "say": "Let's count back from 70 and on from 71.",
+   "ask": "What numbers are missing?",
    "look_for": {
-    "right": "72, 71, 70",
-    "mistake": "Writes 76, 77: counts forward, not backward."
+    "right": "68, 69, 70, 71, 72, 73, 74",
+    "mistake": "Writes 60 before 70: takes away 10, not 1."
    }
   },
   {
@@ -168,8 +168,8 @@
    "say": "Show me what you learned today.",
    "ask": "What numbers are missing?",
    "look_for": {
-    "right": "59, 60, 61, 62, 63",
-    "mistake": "Skips 60: goes from 59 to 61."
+    "right": "59, 60, 61 · 86, 85, 84",
+    "mistake": "Writes 88, 89, 90 after 87: counts forward again."
    }
   },
   {

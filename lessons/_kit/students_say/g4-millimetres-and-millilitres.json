@@ -29,6 +29,7 @@
   "3f9e9482ed": "m to mm, / I *multiply* by 1,000. / mm to m, I divide. | [2,000] mm, / [6,000] mm, / and [9] m.",
   "3fc2fa4120": "Small unit to big unit, / I *divide* by 1,000. | 24,500 ÷ 1,000 = [24.5]. / 24,500 mm = [24.5] m.",
   "ade17f579e": "Change liters to milliliters first. | [2,000] mL + [1,250] mL / = [3,250] mL",
-  "4be4aa54c0": "1 m is 1,000 mm. | [3.5] m = [3,500] mm"
+  "4be4aa54c0": "1 m is 1,000 mm. | [3.5] m = [3,500] mm",
+  "6e468c9691": "Small unit to big unit, / I *divide* by 1,000. | 3,500 ÷ 1,000 = [3.5]. / 3,500 mm = [3.5] m."
  }
 }

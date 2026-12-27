@@ -138,35 +138,20 @@
   "answer": "False. 1 more than 5 is 6."
  },
  "wedo-4": {
-  "asks": {"n": 4, "3": "What number is just before 5?"},
-  "goal": "We find: the number that 1 more makes 5.",
+  "goal": "We find: 1 more than 1.",
   "steps": [
-   "Find 5 on the track.",
-   "Our number is just before 5.",
-   "Count back 1 from 5.",
-   "So 1 more than 4 is 5. Write 4."
+   "Find 1 on the track.",
+   "Jump 1 box to the right.",
+   "So 1 more than 1 is 2."
   ],
-  "why": "4 comes just before 5, so 1 more than 4 is 5.",
+  "why": "The next number on the track is 1 more.",
   "say": [
-   "Go back 1 from 5.",
-   "1 more than 4 is 5."
+   "I jump 1 box right.",
+   "1 more than 1 is 2."
   ],
-  "answer": "1 more than 4 is 5.",
-  "pic": {
-   "fp": "45kdy5",
-   "make": [
-    ["Put 5 counters on a ten frame.", {"k": "gk", "p": [["tf", 5], ["t", "5"]]}],
-    ["Take 1 counter off. Count what is left.", {"k": "gk", "p": [["tf", 5, 0, {"x": 1}]]}],
-    ["Put it back. 1 more makes 5 again.", {"k": "gk", "p": [["tf", 4, 1], ["t", "1 more makes 5"]]}]
-   ],
-   "see": [
-    ["Find 5 on the track.", {"k": "own"}],
-    ["5 is 1 more than our number. Go back 1.", {"k": "own", "crop": [0, -50, 288, 126], "marks": [["fill", 77, 7, 64, 60, "w"], ["t", 109.0, 37.0, "?", "b", 26], ["path", "M175.0 0 Q144.0 -40 113.0 0 M124.0 -5 L113.0 0 L114.0 -12", "r"], ["t", 144.0, -34, "back 1", "r", 18]]}],
-    ["Check: go on 1. Do you land on 5?", {"k": "own", "crop": [0, -50, 288, 126], "marks": [["fill", 77, 7, 64, 60, "w"], ["t", 109.0, 37.0, "?", "b", 26], ["path", "M113.0 0 Q144.0 -40 175.0 0 M164.0 -5 L175.0 0 L174.0 -12", "r"], ["t", 144.0, -34, "1 more", "r", 18]]}],
-    ["So write the missing number.", {"k": "gk", "p": [["eq", "1 more than [?] is 5", 38]]}]
-   ]
-  },
-  "fill": ["4"]
+  "answer": "1 more than 1 is 2.",
+  "keep": [{"k": "gk", "p": [["trk", ["0", "1", "2", "3", "4"], {"now": 1, "per": 5}]]}, {"k": "gk", "p": [["trk", ["0", "1", "2", "3", "4"], {"now": 1, "per": 5}], ["cu", [[1, "r"], [1, "y"]]], ["eq", "1 and 1 more", 38]]}, {"k": "gk", "p": [["trk", ["0", "1", "2", "3", "4"], {"now": 2, "per": 5}], ["eq", "1 more than 1 is {b:2}", 38]]}],
+  "pic": {"first": true, "see": []}
  },
  "youdo-0": {
   "goal": "We find: 1 more than 3.",

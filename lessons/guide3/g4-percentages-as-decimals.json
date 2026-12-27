@@ -175,10 +175,10 @@
   {
    "n": 20,
    "say": "Work alone and show me what you learned today.",
-   "ask": "What are 30% and 7% as decimals?",
+   "ask": "What is 2% as a decimal? What is 0.7 as a percent?",
    "look_for": {
-    "right": "1: 0.3 (or 0.30). 0.07. · 2: = and =",
-    "mistake": "Writes 0.7 for 7%: mixes up tenths and hundredths."
+    "right": "1: 0.38. 0.02. · 2: 70%. 9%.",
+    "mistake": "Writes 0.2 for 2%: mixes up tenths and hundredths."
    }
   },
   {

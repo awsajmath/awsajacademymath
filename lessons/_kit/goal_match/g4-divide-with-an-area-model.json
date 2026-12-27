@@ -1,0 +1,392 @@
+{
+ "id": "G4_Divide_with_an_area_model",
+ "module": "g4_divide_with_an_area_model",
+ "gap": "The first Exit answer (24 = 20 + 4) was the same as in I Do 1, where the model is filled in.",
+ "new": {
+  "exit-0": {
+   "item": "dict(P(87, 3), **{k: v for k, v in OLD.items() if k not in (\"prompt\", \"svg\", \"work\", \"a\")})",
+   "g": {
+    "intro": "We find 87 ÷ 3 with an area model.",
+    "teach": "87 is the area and 3 is the side. We find the other side in easy parts: 20, 9.",
+    "how": [
+     "Write 3 on the side and 87 for the area.",
+     "3 × 20 = 60. Take it away: 27 left.",
+     "3 × 9 = 27. Take it away: 0 left.",
+     "Add the parts on top: 20 + 9 = 29."
+    ],
+    "say": "3 × 20 = 60. / *Take it away*: [27] left. / 3 × [9] = 27. | 20 + [9] = [29]. / 87 ÷ 3 = [29].",
+    "tier": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+    "watch": "Writing 84 (87 − 3). Response: “Divide: how many groups of 3?”",
+    "concrete": [
+     "Build 87 with base 10 rods (tens) and unit cubes (ones).",
+     "Share them into 3 equal rows: rods first, then cubes (exchange when you need to).",
+     "One row has 29."
+    ],
+    "visual": [
+     "Draw a rectangle with 3 on the side.",
+     "Split it into 2 parts: 20, 9 on top.",
+     "Take away each part in the What is left? column."
+    ],
+    "words": "3 times what fits? Take it away. Add the parts on top.",
+    "best": [
+     {
+      "k": "areamodel",
+      "mode": "divide",
+      "area": 87,
+      "b": 3,
+      "a": "?",
+      "answer": 29
+     },
+     {
+      "k": "multchart",
+      "col": 3
+     },
+     {
+      "k": "pvchart",
+      "cols": [
+       "H",
+       "T",
+       "O"
+      ],
+      "digits": "87"
+     }
+    ]
+   },
+   "g3": {
+    "say": "Do the exit ticket on your own.",
+    "ask": "What part did you take away first in 87 ÷ 3?",
+    "right": "1: 29 (20 + 9) · 2: 69 (60 + 9)",
+    "mistake": "Starts with 3 × 30 = 90: more than 87."
+   },
+   "steps": {
+    "goal": "We find: 87 ÷ 3 = ?",
+    "steps": [
+     "Write 3 on the side and 87 inside.",
+     "Tens of 3: count in 30s: 30, 60. Take 60 away. 27 is left.",
+     "3 × 9 = 27. Take 27 away. Nothing is left.",
+     "So 20 + 9 = 29. 87 ÷ 3 = 29."
+    ],
+    "why": "We take away the biggest groups of 3 first. The parts on top add to the answer.",
+    "say": [
+     "Take away big groups of 3.",
+     "Add the parts on top.",
+     "87 ÷ 3 = 29."
+    ],
+    "answer": "87 ÷ 3 = 29.",
+    "keep": [
+     {
+      "k": "area",
+      "w": [
+       29
+      ],
+      "h": [
+       3
+      ],
+      "wl": [
+       "?"
+      ],
+      "cells": [
+       [
+        "87"
+       ]
+      ]
+     },
+     [
+      {
+       "k": "area",
+       "w": [
+        20,
+        9
+       ],
+       "h": [
+        3
+       ],
+       "wl": [
+        "20",
+        "?"
+       ],
+       "cells": [
+        [
+         "60",
+         "?"
+        ]
+       ]
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "eq",
+         "87 − 60 = 27",
+         34
+        ]
+       ]
+      }
+     ],
+     [
+      {
+       "k": "area",
+       "w": [
+        20,
+        9
+       ],
+       "h": [
+        3
+       ],
+       "wl": [
+        "20",
+        "9"
+       ],
+       "cells": [
+        [
+         "60",
+         "27"
+        ]
+       ]
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "eq",
+         "87 − 60 = 27",
+         34
+        ],
+        [
+         "eq",
+         "27 − 27 = 0",
+         34
+        ]
+       ]
+      }
+     ],
+     [
+      {
+       "k": "area",
+       "w": [
+        20,
+        9
+       ],
+       "h": [
+        3
+       ],
+       "wl": [
+        "20",
+        "9"
+       ],
+       "cells": [
+        [
+         "60",
+         "27"
+        ]
+       ]
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "eq",
+         "20 + 9 = {b:29}",
+         36
+        ],
+        [
+         "eq",
+         "87 ÷ 3 = {b:29}",
+         36
+        ]
+       ]
+      }
+     ]
+    ],
+    "pic": {
+     "first": true,
+     "see": []
+    }
+   },
+   "line": "Splits a 2-digit number into 20 and 9.",
+   "materials": "base 10 rods and unit cubes",
+   "draw": {
+    "0": [
+     [
+      "t",
+      299,
+      46,
+      "20",
+      "r",
+      42
+     ],
+     [
+      "t",
+      579,
+      46,
+      "9",
+      "r",
+      42
+     ],
+     [
+      "t",
+      299,
+      182,
+      "60",
+      "r",
+      42
+     ],
+     [
+      "t",
+      579,
+      182,
+      "27",
+      "r",
+      42
+     ],
+     [
+      "t",
+      259,
+      342,
+      "20",
+      "r",
+      42
+     ],
+     [
+      "t",
+      379,
+      342,
+      "9",
+      "r",
+      42
+     ],
+     [
+      "t",
+      502,
+      342,
+      "29",
+      "r",
+      42
+     ],
+     [
+      "t",
+      833,
+      133,
+      "60",
+      "r",
+      32
+     ],
+     [
+      "t",
+      833,
+      182,
+      "27",
+      "r",
+      32
+     ],
+     [
+      "t",
+      833,
+      231,
+      "27",
+      "r",
+      32
+     ],
+     [
+      "t",
+      842,
+      280,
+      "0",
+      "r",
+      32
+     ]
+    ],
+    "1": [
+     [
+      "t",
+      316,
+      46,
+      "60",
+      "r",
+      42
+     ],
+     [
+      "t",
+      596,
+      46,
+      "9",
+      "r",
+      42
+     ],
+     [
+      "t",
+      316,
+      182,
+      "300",
+      "r",
+      42
+     ],
+     [
+      "t",
+      596,
+      182,
+      "45",
+      "r",
+      42
+     ],
+     [
+      "t",
+      259,
+      342,
+      "60",
+      "r",
+      42
+     ],
+     [
+      "t",
+      379,
+      342,
+      "9",
+      "r",
+      42
+     ],
+     [
+      "t",
+      502,
+      342,
+      "69",
+      "r",
+      42
+     ],
+     [
+      "t",
+      823,
+      133,
+      "300",
+      "r",
+      32
+     ],
+     [
+      "t",
+      833,
+      182,
+      "45",
+      "r",
+      32
+     ],
+     [
+      "t",
+      833,
+      231,
+      "45",
+      "r",
+      32
+     ],
+     [
+      "t",
+      842,
+      280,
+      "0",
+      "r",
+      32
+     ]
+    ]
+   }
+  }
+ }
+}

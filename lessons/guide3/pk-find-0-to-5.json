@@ -17,7 +17,7 @@
   {"n": 15, "say": "Look at each plate.", "ask": "Which plate has 0 dates?", "look_for": {"right": "The empty plate (in the middle).", "mistake": "Circles the plate with 1 date."}},
   {"n": 16, "say": "Pick a number. Count as you draw.", "ask": "How many dots will you draw?", "look_for": {"right": "4 dots match the number 4. If you circle 0, draw no dots.", "mistake": "Draws dots and does not stop at the number."}},
   {"n": 17, "say": "Let's check our answers.", "ask": "Which plate has 0 dates?", "look_for": {"right": "1: 2 · 2: the empty plate (in the middle) · 3: 4 dots match the number 4. If you circle 0, draw no dots.", "mistake": "Circles a plate that has dates."}},
-  {"n": 18, "say": "Find the card that shows zero.", "ask": "Which card shows zero?", "look_for": {"right": "The empty card.", "mistake": "Says 1 for the blank card."}},
+  {"n": 18, "say": "Count each card. Draw a line to its number.", "ask": "How many are on each card?", "look_for": {"right": "3 dots to 3. The empty card to 0. 4 fingers to 4.", "mistake": "Matches the empty card to another number: thinks a card must have dots."}},
   {"n": 19, "say": "Touch each dot and count.", "ask": "How many dots?", "look_for": {"right": "5", "mistake": "Counts a dot twice and circles 6."}},
   {"n": 20, "say": "Now try this one on your own.", "ask": "How many ducks did you touch?", "look_for": {"right": "4", "mistake": "Counts one duck 2 times."}},
   {"n": 21, "say": "Match the cards with the same amount.", "ask": "Where does the empty card go?", "look_for": {"right": "2 fingers to 2; the empty card to 0.", "mistake": "Matches the empty card to 2."}},

@@ -1,18 +1,20 @@
 {
  "ido-0": {
-  "goal": "We find: 10, 20, ?, ?, ? on the bead string.",
+  "goal": "We count in 10s to 50 and back.",
   "steps": [
-   "Each color block is 10 beads: 1 ten.",
-   "Count the first 2 blocks in 10s: 10, 20.",
-   "Jump +10 each time: 30, 40, 50.",
-   "So 10, 20, 30, 40, 50."
+   "Each block is 10 beads.",
+   "1 more ten each time: 10, 20, 30, 40, 50.",
+   "Now count back from 50. 1 ten less is 40.",
+   "So back is 50, 40, 30, 20, 10."
   ],
-  "why": "Each block is 1 more ten, and 5 blocks make 50.",
+  "why": "Counting on adds 1 ten. Counting back takes away 1 ten.",
   "say": [
-   "Each block is 1 ten.",
-   "10, 20, 30, 40, 50."
+   "10, 20, 30, 40, 50.",
+   "50, 40, 30, 20, 10."
   ],
-  "answer": "The missing numbers are 30, 40 and 50."
+  "answer": "10, 20, 30, 40, 50. Back: 50, 40, 30, 20, 10.",
+  "pic": {"first": true, "see": []},
+  "keep": [{"k": "own", "marks": [["ring", 4, 0, 226, 30], ["ring", 228, 0, 226, 30]]}, {"k": "own", "marks": [["t", 224, 142, "30", "b", 30], ["t", 312, 142, "40", "b", 30], ["t", 400, 142, "50", "b", 30]]}, {"k": "own", "marks": [["t", 224, 142, "30", "b", 30], ["t", 312, 142, "40", "b", 30], ["t", 400, 142, "50", "b", 30], ["arrow", 80, 250, 136, 250, "r"]]}, {"k": "own", "marks": [["t", 224, 142, "30", "b", 30], ["t", 312, 142, "40", "b", 30], ["t", 400, 142, "50", "b", 30], ["t", 224, 216, "30", "b", 30], ["t", 312, 216, "20", "b", 30], ["t", 400, 216, "10", "b", 30]]}]
  },
  "wedo-0": {
   "goal": "We find: the missing numbers on the track.",
@@ -146,21 +148,21 @@
   "answer": "The missing numbers are 30, 40 and 50."
  },
  "exit-0": {
-  "goal": "We find: the missing numbers when we count in 10s.",
+  "goal": "We find: the missing numbers, on and back.",
   "steps": [
-   "Read the track: it starts at 10. We count in 10s.",
-   "Each step is 1 ten more. Jump +10.",
-   "Jump from 10: 20. Jump again: 30.",
-   "Check: 1 ten more than 30 is 40.",
-   "So the gaps are 20 and 30."
+   "Top track: 1 more ten each time.",
+   "10, 20, 30, 40, 50. Write 20 and 40.",
+   "Next track: 1 ten less each time.",
+   "So 50, 40, 30, 20, 10. Write 40 and 30."
   ],
-  "why": "Counting in 10s: 10, 20, 30, 40, 50.",
+  "why": "On is 1 more ten. Back is 1 ten less.",
   "say": [
-   "Count in 10s:",
-   "1 ten more each time.",
-   "10, 20, 30, 40, 50."
+   "10, 20, 30, 40, 50.",
+   "50, 40, 30, 20, 10."
   ],
-  "answer": "The missing numbers are 20 and 30."
+  "answer": "Top: 20 and 40. Back: 40 and 30.",
+  "pic": {"first": true, "see": []},
+  "keep": [{"k": "gk", "p": [["trk", ["10", "?", "30", "?", "50"], {"now": 0, "per": 5}], ["eq", "1 more ten", 34]]}, {"k": "gk", "p": [["trk", ["10", "20", "30", "40", "50"], {"now": 4, "per": 5}]]}, {"k": "gk", "p": [["trk", ["50", "?", "?", "20", "10"], {"now": 0, "per": 5}], ["eq", "1 ten less", 34]]}, {"k": "gk", "p": [["trk", ["10", "20", "30", "40", "50"], {"now": 4, "per": 5}], ["trk", ["50", "40", "30", "20", "10"], {"now": 4, "per": 5}]]}]
  },
  "youdo-2": {
   "asks": {"n": 4, "3": "How many full ten frames are there?"},

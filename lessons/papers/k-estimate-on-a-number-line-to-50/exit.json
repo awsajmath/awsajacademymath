@@ -21,26 +21,24 @@
   {
    "id": "K_Estimate_on_a_number_line_to_50-exit-1",
    "n": 1,
-   "prompt": "Where does 38 go? Circle.",
+   "prompt": "Draw an arrow to 38.",
    "kind": "text",
-   "answer_line": "left of 35 right of 35",
-   "read_aloud": "Say: \"Where does 38 go? Circle.\" Point to the picture.",
+   "answer_line": "Halfway is ⟦35⟧.",
+   "read_aloud": "Say: \"Draw an arrow to 38.\" Point to the picture.",
    "ccss": "K.CC.A.2, 1.NBT.A.1",
    "source_lesson": {
     "title": "Estimate on a number line to 50",
     "url": "lessons/k-estimate-on-a-number-line-to-50/",
     "problem": "Exit 1"
    },
-   "answer": "right of 35",
-   "answer_full": "right of 35",
-   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 80\" width=\"600\" height=\"80\"><line x1=\"18.0\" y1=\"22\" x2=\"582.0\" y2=\"22\" stroke=\"#222\" stroke-width=\"3\"/><line x1=\"34.0\" y1=\"9\" x2=\"34.0\" y2=\"35\" stroke=\"#222\" stroke-width=\"2.8\"/><line x1=\"300.0\" y1=\"9\" x2=\"300.0\" y2=\"35\" stroke=\"#222\" stroke-width=\"2.8\"/><line x1=\"566.0\" y1=\"9\" x2=\"566.0\" y2=\"35\" stroke=\"#222\" stroke-width=\"2.8\"/><line x1=\"300.0\" y1=\"5\" x2=\"300.0\" y2=\"39\" stroke=\"#d12f2f\" stroke-width=\"3.4\"/><text x=\"34.0\" y=\"67\" font-family=\"Andika, sans-serif\" font-size=\"26\" fill=\"#222\" text-anchor=\"middle\">30</text><text x=\"300.0\" y=\"67\" font-family=\"Andika, sans-serif\" font-size=\"26\" fill=\"#222\" text-anchor=\"middle\">35</text><text x=\"566.0\" y=\"67\" font-family=\"Andika, sans-serif\" font-size=\"26\" fill=\"#222\" text-anchor=\"middle\">40</text></svg>",
-   "work": "<p class=\"choices\"><span class=\"ch\">left of 35</span><span class=\"ch\">right of 35</span></p>",
+   "answer": "Halfway is 35. 38 goes right of halfway, near 40.",
+   "answer_full": "Halfway is 35. 38 goes right of halfway, near 40.",
+   "svg": "<svg data-write=\"1\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 116\" width=\"600\" height=\"116\"><line x1=\"18.0\" y1=\"58\" x2=\"582.0\" y2=\"58\" stroke=\"#222\" stroke-width=\"3\"/><line x1=\"34.0\" y1=\"45\" x2=\"34.0\" y2=\"71\" stroke=\"#222\" stroke-width=\"2.8\"/><line x1=\"300.0\" y1=\"45\" x2=\"300.0\" y2=\"71\" stroke=\"#222\" stroke-width=\"2.8\"/><line x1=\"566.0\" y1=\"45\" x2=\"566.0\" y2=\"71\" stroke=\"#222\" stroke-width=\"2.8\"/><line x1=\"300.0\" y1=\"41\" x2=\"300.0\" y2=\"75\" stroke=\"#d12f2f\" stroke-width=\"3.4\"/><text x=\"34.0\" y=\"103\" font-family=\"Andika, sans-serif\" font-size=\"26\" fill=\"#222\" text-anchor=\"middle\">30</text><text x=\"566.0\" y=\"103\" font-family=\"Andika, sans-serif\" font-size=\"26\" fill=\"#222\" text-anchor=\"middle\">40</text></svg>",
+   "work": "<p class=\"frame\">Halfway is <span class=\"box\" data-an=\"35\"></span>.</p>",
    "teacher": {
-    "introduce": "In this problem we find where 38 goes.",
-    "say": "“Read it yourself. Find halfway first.”",
-    "ell": "Read the question aloud.",
-    "tier2": "Read aloud; allow a 30 to 40 line.",
-    "if_stuck": "Reteach the prerequisite: left and right on 0 to 10. Stand on 5 on a floor number line, walk to 7: right is bigger."
+    "introduce": "In this problem we draw an arrow to 38.",
+    "ell": "Students say: “*Halfway* is [35]. | 38 is more than 35. / It goes [right], / near [40].”",
+    "tier2": "First task: is 38 left or right of the red mark?"
    }
   },
   {

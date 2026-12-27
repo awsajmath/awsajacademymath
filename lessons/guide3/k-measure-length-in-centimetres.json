@@ -102,20 +102,20 @@
   },
   {
    "n": 12,
-   "say": "Let's find the nearest cm.",
-   "ask": "How long is it to the nearest cm?",
+   "say": "Look at the start first.",
+   "ask": "Does it start at 0? How long is it?",
    "look_for": {
-    "right": "about 5 cm (nearer to 5 than to 6)",
-    "mistake": "Writes 6 (the next number)."
+    "right": "5 cm",
+    "mistake": "Writes 8: reads the end but the start is 3."
    }
   },
   {
    "n": 13,
-   "say": "Let's find how long Nasser's line could be.",
-   "ask": "Which length could it be?",
+   "say": "Put your pencil on 0.",
+   "ask": "Where do we start? Where do we stop?",
    "look_for": {
-    "right": "8 cm (8 or 9 cm are both right)",
-    "mistake": "Circles 11: checks longer than 7 cm only."
+    "right": "A line from 0 to 7",
+    "mistake": "Starts at 1: the line is too short."
    }
   },
   {

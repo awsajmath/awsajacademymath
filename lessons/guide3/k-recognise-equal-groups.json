@@ -184,9 +184,9 @@
   {
    "n": 21,
    "say": "Show me what you learned today.",
-   "ask": "Are the groups equal?",
+   "ask": "How many in each group? Are they equal?",
    "look_for": {
-    "right": "No",
+    "right": "5, 4, 5. No.",
     "mistake": "Circles Yes: does not count the middle plate."
    }
   },

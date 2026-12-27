@@ -1,0 +1,545 @@
+{
+ "id": "G4_Calculate_a_fraction_of_a_quantity",
+ "module": "g4_calculate_a_fraction_of_a_quantity",
+ "gap": "The Exit gave the divide step, and We Do 3 needed 4/8 = 1/2, which no I Do shows.",
+ "new": {
+  "wedo-2": {
+   "item": "dict(prompt=\"Rashid says 2/7 of 28 is 14. Is Rashid right? Explain.\", work=yes_no() + AN(fr(\"2/7 of 28 = {B}\"), \"8\") + lines(1), a=\"No. 28 ÷ 7 = 4, and 2 × 4 = 8.\", notes=\"ASK: “Which number tells how many equal parts?” 7. Rashid divided by the numerator, 2.\")",
+   "g": {
+    "intro": "In this problem we check Rashid's answer.",
+    "teach": "The denominator tells the equal parts. 28 ÷ 7 = 4, and 2 parts are 2 × 4 = 8. Rashid divided by 2.",
+    "how": [
+     "Divide by the denominator: 28 ÷ 7 = 4.",
+     "Take 2 parts: 2 × 4 = 8.",
+     "14 is not right. Circle No."
+    ],
+    "say": "Divide by the *denominator*. | 28 ÷ 7 = [4]. / 2 × 4 = [8]. | Rashid is [not right]. / He divided by 2.",
+    "tier": "Give the first step: 1 seventh of 28 is 4. Student finds 2 sevenths.",
+    "watch": "Agreeing with Rashid. Response: “14 is half of 28. Is 2 sevenths a half?”",
+    "concrete": [
+     "Take 28 counters and 7 cups.",
+     "Share them: 4 in each cup.",
+     "Lift 2 cups: 8 counters."
+    ],
+    "visual": [
+     "Draw a bar for 28 in 7 equal parts.",
+     "Write 4 in each part.",
+     "Shade 2 parts: 8."
+    ],
+    "words": "Which number tells how many equal parts?",
+    "best": [
+     {
+      "k": "barmodel",
+      "mode": "share",
+      "total": 28,
+      "groups": 7,
+      "each": "?",
+      "answer": 4
+     },
+     {
+      "k": "fractionofset",
+      "total": 28,
+      "num": 2,
+      "den": 7
+     },
+     {
+      "k": "barbuilder",
+      "story": "Rashid says 2/7 of 28 is 14. Is Rashid right?",
+      "target": {
+       "k": "barmodel",
+       "mode": "share",
+       "total": 28,
+       "groups": 7,
+       "each": "?",
+       "answer": 4
+      }
+     }
+    ]
+   },
+   "g3": {
+    "say": "We check with a bar in 7 equal parts.",
+    "ask": "What did Rashid divide by?",
+    "right": "No. 2/7 of 28 = 8",
+    "mistake": "Says yes: divides by the numerator, 28 ÷ 2 = 14."
+   },
+   "steps": {
+    "goal": "We decide: is 2/7 of 28 equal to 14?",
+    "steps": [
+     "Draw a bar for 28 in 7 equal parts.",
+     "Find 1 part: 28 ÷ 7 = 4.",
+     "2/7 is 2 parts: 2 × 4 = 8.",
+     "So 2/7 of 28 = 8. Rashid is not right. Circle No."
+    ],
+    "why": "The denominator 7 tells the equal parts. Rashid divided by 2.",
+    "say": [
+     "1 part: 28 ÷ 7 = 4.",
+     "2 parts: 2 × 4 = 8.",
+     "Rashid is not right."
+    ],
+    "answer": "No. 2/7 of 28 = 8.",
+    "keep": [
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "parts": [
+         [
+          1,
+          "?",
+          "w"
+         ],
+         [
+          1,
+          "?",
+          "w"
+         ],
+         [
+          1,
+          "?",
+          "w"
+         ],
+         [
+          1,
+          "?",
+          "w"
+         ],
+         [
+          1,
+          "?",
+          "w"
+         ],
+         [
+          1,
+          "?",
+          "w"
+         ],
+         [
+          1,
+          "?",
+          "w"
+         ]
+        ],
+        "top": "28"
+       }
+      ]
+     },
+     [
+      {
+       "k": "bar",
+       "rows": [
+        {
+         "parts": [
+          [
+           1,
+           "4",
+           "o"
+          ],
+          [
+           1,
+           "",
+           "w"
+          ],
+          [
+           1,
+           "",
+           "w"
+          ],
+          [
+           1,
+           "",
+           "w"
+          ],
+          [
+           1,
+           "",
+           "w"
+          ],
+          [
+           1,
+           "",
+           "w"
+          ],
+          [
+           1,
+           "",
+           "w"
+          ]
+         ],
+         "top": "28"
+        }
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "28 ÷ 7 = 4"
+       ]
+      }
+     ],
+     [
+      {
+       "k": "bar",
+       "rows": [
+        {
+         "parts": [
+          [
+           1,
+           "4",
+           "o"
+          ],
+          [
+           1,
+           "4",
+           "o"
+          ],
+          [
+           1,
+           "",
+           "w"
+          ],
+          [
+           1,
+           "",
+           "w"
+          ],
+          [
+           1,
+           "",
+           "w"
+          ],
+          [
+           1,
+           "",
+           "w"
+          ],
+          [
+           1,
+           "",
+           "w"
+          ]
+         ],
+         "top": "28"
+        }
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "2 × 4 = 8"
+       ]
+      }
+     ],
+     [
+      {
+       "k": "bar",
+       "rows": [
+        {
+         "parts": [
+          [
+           1,
+           "4",
+           "o"
+          ],
+          [
+           1,
+           "4",
+           "o"
+          ],
+          [
+           1,
+           "",
+           "w"
+          ],
+          [
+           1,
+           "",
+           "w"
+          ],
+          [
+           1,
+           "",
+           "w"
+          ],
+          [
+           1,
+           "",
+           "w"
+          ],
+          [
+           1,
+           "",
+           "w"
+          ]
+         ],
+         "top": "28"
+        }
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "2/7 of 28 = 8"
+       ]
+      }
+     ]
+    ],
+    "pic": {
+     "first": true,
+     "see": []
+    }
+   },
+   "materials": "28 counters, 7 cups",
+   "pick": [
+    1
+   ]
+  },
+  "exit-0": {
+   "item": "dict(wide=True, prompt=\"Find 3/5 of 30.\", work=AN(frs(\"1/5 of 30 = {B}\", \"3/5 of 30 = {B}\"), \"6\", \"18\"), a=\"6. 18.\")",
+   "g": {
+    "intro": "In this problem we find 3 fifths of 30.",
+    "teach": "1 fifth is 30 ÷ 5 = 6. 3 fifths is 3 × 6 = 18.",
+    "how": [
+     "Divide by the denominator: 30 ÷ 5 = 6.",
+     "Multiply by the numerator: 3 × 6 = 18."
+    ],
+    "say": "I find *1 fifth* first. | 30 ÷ 5 = [6]. / 3 × 6 = [18]. | 3 fifths of 30 is [18].",
+    "tier": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+    "watch": "Writing 10 (30 ÷ 3). Note it; reteach dividing by the denominator.",
+    "concrete": [
+     "Take 30 counters and 5 cups.",
+     "Share them 1 at a time: 6 in each cup.",
+     "Lift 3 cups: 3 × 6 = 18."
+    ],
+    "visual": [
+     "Draw a bar for 30. Cut it into 5 equal parts.",
+     "Write 6 in each part.",
+     "Shade 3 parts: 18."
+    ],
+    "words": "The 5 tells the equal parts. The 3 tells how many parts we take.",
+    "best": [
+     {
+      "k": "barmodel",
+      "mode": "share",
+      "total": 30,
+      "groups": 5,
+      "each": "?",
+      "answer": 6
+     },
+     {
+      "k": "fractionofset",
+      "total": 30,
+      "num": 3,
+      "den": 5
+     },
+     {
+      "k": "barbuilder",
+      "story": "Find 3/5 of 30.",
+      "target": {
+       "k": "barmodel",
+       "mode": "share",
+       "total": 30,
+       "groups": 5,
+       "each": "?",
+       "answer": 6
+      }
+     }
+    ]
+   },
+   "g3": {
+    "say": "Work alone and show me what you learned today.",
+    "ask": "What is 1/5 of 30? What is 3/5 of 30?",
+    "right": "6. 18.",
+    "mistake": "Writes 6 two times: forgets to multiply by 3."
+   },
+   "steps": {
+    "goal": "We find: 3/5 of 30.",
+    "steps": [
+     "Draw a bar for 30 in 5 equal parts.",
+     "Find 1 part: 30 ÷ 5 = 6.",
+     "3/5 is 3 parts: 3 × 6 = 18.",
+     "So 1/5 of 30 = 6. 3/5 of 30 = 18."
+    ],
+    "why": "1 part is 6, and 3/5 is 3 parts: 3 × 6 = 18.",
+    "say": [
+     "1 part: 30 ÷ 5 = 6.",
+     "3 parts: 3 × 6 = 18.",
+     "3/5 of 30 is 18."
+    ],
+    "answer": "1/5 of 30 = 6. 3/5 of 30 = 18.",
+    "keep": [
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "parts": [
+         [
+          1,
+          "?",
+          "w"
+         ],
+         [
+          1,
+          "?",
+          "w"
+         ],
+         [
+          1,
+          "?",
+          "w"
+         ],
+         [
+          1,
+          "?",
+          "w"
+         ],
+         [
+          1,
+          "?",
+          "w"
+         ]
+        ],
+        "top": "30"
+       }
+      ]
+     },
+     [
+      {
+       "k": "bar",
+       "rows": [
+        {
+         "parts": [
+          [
+           1,
+           "6",
+           "o"
+          ],
+          [
+           1,
+           "",
+           "w"
+          ],
+          [
+           1,
+           "",
+           "w"
+          ],
+          [
+           1,
+           "",
+           "w"
+          ],
+          [
+           1,
+           "",
+           "w"
+          ]
+         ],
+         "top": "30"
+        }
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "30 ÷ 5 = 6"
+       ]
+      }
+     ],
+     [
+      {
+       "k": "bar",
+       "rows": [
+        {
+         "parts": [
+          [
+           1,
+           "6",
+           "o"
+          ],
+          [
+           1,
+           "6",
+           "o"
+          ],
+          [
+           1,
+           "6",
+           "o"
+          ],
+          [
+           1,
+           "",
+           "w"
+          ],
+          [
+           1,
+           "",
+           "w"
+          ]
+         ],
+         "top": "30"
+        }
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "3 × 6 = 18"
+       ]
+      }
+     ],
+     [
+      {
+       "k": "bar",
+       "rows": [
+        {
+         "parts": [
+          [
+           1,
+           "6",
+           "o"
+          ],
+          [
+           1,
+           "6",
+           "o"
+          ],
+          [
+           1,
+           "6",
+           "o"
+          ],
+          [
+           1,
+           "",
+           "w"
+          ],
+          [
+           1,
+           "",
+           "w"
+          ]
+         ],
+         "top": "30"
+        }
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "1/5 of 30 = 6",
+        "3/5 of 30 = 18"
+       ]
+      }
+     ]
+    ],
+    "pic": {
+     "first": true,
+     "see": []
+    }
+   },
+   "line": "Divides by the denominator, then multiplies: 6, 18.",
+   "materials": "30 counters, 5 cups"
+  }
+ }
+}

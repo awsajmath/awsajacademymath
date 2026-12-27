@@ -44,24 +44,23 @@
   {
    "id": "G3_Properties_of_multiplication-exit-2",
    "n": 2,
-   "prompt": "4 × (7 + 5) = 48. Do not work it out. Complete.",
-   "kind": "number",
-   "answer_line": "(4 × 7) + (4 × 5) = ___",
-   "read_aloud": "Say: \"4 × (7 + 5) = 48. Do not work it out. Complete.\"",
+   "prompt": "6 × 8 = 48. Complete.",
+   "kind": "text",
+   "answer_line": "8 × 6 = ⟦48⟧\n37 × 1 = ⟦37⟧",
+   "read_aloud": "Say: \"6 × 8 = 48. Complete.\"",
    "ccss": "3.OA.B.5",
    "source_lesson": {
     "title": "Properties of multiplication: commutative, identity and distributive",
     "url": "lessons/g3-properties-of-multiplication-commutative-identity-and-distributive/",
     "problem": "Exit 2"
    },
-   "answer": "48",
-   "answer_full": "48",
-   "work": "<p class=\"big\">(4 × 7) + (4 × 5) = <span class=\"box sm\"></span></p>",
-   "boxes": 2,
+   "answer": "48 · 37",
+   "answer_full": "48 · 37",
+   "work": "<p class=\"big\">8 × 6 = <span class=\"box sm\" data-an=\"48\"></span></p><p class=\"big\">37 × 1 = <span class=\"box sm\" data-an=\"37\"></span></p>",
    "teacher": {
-    "introduce": "In this problem we use the distributive property without working it out.",
-    "ell": "Read the parentheses aloud: “4 times 7 plus 5.”",
-    "tier2": "Read aloud; give a 4 by 12 grid to split."
+    "introduce": "In this problem we use 2 properties: commutative and identity.",
+    "ell": "Students say: “I *switch* the factors. / The product is the same. | 8 × 6 = [48]. / 37 × 1 = [37].”",
+    "tier2": "Exit: no change to the task. Read it aloud; answer by pointing or saying."
    }
   }
  ]

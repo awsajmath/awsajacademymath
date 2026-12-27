@@ -1,0 +1,205 @@
+{
+ "id": "G2_Compare_angles",
+ "module": "g2_compare_angles",
+ "gap": "The Exit had only 2 choices and never asked for obtuse.",
+ "new": {
+  "exit-0": {
+   "item": "dict(wide=True, prompt=\"Write acute or obtuse for each angle.\", svg=W(lettered([clock(10, 0), clock(5, 0)], gap=60)), work=fr(\"A is {B}\") + fr(\"B is {B}\"), a=\"A is acute. B is obtuse.\")",
+   "g": {
+    "intro": "In this problem we name 2 angles between clock hands.",
+    "teach": "Hold the checker on the hands. Smaller is acute. Greater is obtuse.",
+    "how": [
+     "A: the hands are inside the checker. Acute.",
+     "B: the hands go past the checker. Obtuse.",
+     "Write the 2 words."
+    ],
+    "say": "*Smaller* than a right angle: / A is [acute]. | *Greater* than a right angle: / B is [obtuse].",
+    "tier": "Ask first: which clock has the bigger angle, A or B?",
+    "watch": "Swapping the 2 words. Response: “Is it smaller or greater than the checker?”",
+    "concrete": [
+     "Set a clock to 10:00. Hold the checker on the hands.",
+     "Set it to 5:00. Hold the checker on the hands.",
+     "Say smaller or greater each time."
+    ],
+    "visual": [
+     "Trace a square corner on clock A, from 9 to 12.",
+     "Trace a square corner on clock B, from 12 to 3.",
+     "Look where the blue hand is."
+    ],
+    "words": "Smaller than the checker: acute. Greater: obtuse.",
+    "best": [
+     {
+      "k": "clock",
+      "time": "10:00"
+     },
+     {
+      "k": "clock",
+      "time": "5:00"
+     },
+     {
+      "k": "angle",
+      "deg": 150,
+      "hideDeg": true
+     }
+    ]
+   },
+   "g3": {
+    "say": "Work alone, then check how you feel.",
+    "ask": "Which angle is greater than a right angle?",
+    "right": "A is acute. B is obtuse.",
+    "mistake": "Swaps the words: writes obtuse for A and acute for B."
+   },
+   "steps": {
+    "goal": "We decide: acute or obtuse for each clock.",
+    "steps": [
+     "A: put a paper corner on the hands. The hour hand is inside. Smaller.",
+     "Smaller than a right angle is acute.",
+     "B: put a paper corner on the hands. The hour hand is outside. Greater.",
+     "So A is acute and B is obtuse."
+    ],
+    "why": "Acute is smaller than a square corner. Obtuse is greater.",
+    "say": [
+     "Smaller: acute.",
+     "Greater: obtuse."
+    ],
+    "answer": "A is acute. B is obtuse.",
+    "boxes": [
+     "acute",
+     "obtuse"
+    ],
+    "keep": [
+     {
+      "k": "own",
+      "marks": [
+       [
+        "path",
+        "M100,100 V30 H30 V100 Z",
+        "g"
+       ],
+       [
+        "path",
+        "M100,62 A38,38 0 0 0 67,81",
+        "r"
+       ]
+      ]
+     },
+     [
+      {
+       "k": "own",
+       "marks": [
+        [
+         "path",
+         "M100,100 V30 H30 V100 Z",
+         "g"
+        ],
+        [
+         "path",
+         "M100,62 A38,38 0 0 0 67,81",
+         "r"
+        ]
+       ],
+       "h": 230
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "t",
+         "A: acute",
+         "b",
+         28
+        ]
+       ]
+      }
+     ],
+     {
+      "k": "own",
+      "marks": [
+       [
+        "path",
+        "M360,100 V30 H430 V100 Z",
+        "g"
+       ],
+       [
+        "path",
+        "M360,62 A38,38 0 0 1 379,132.9",
+        "r"
+       ]
+      ]
+     },
+     [
+      {
+       "k": "own",
+       "marks": [
+        [
+         "path",
+         "M100,100 V30 H30 V100 Z",
+         "g"
+        ],
+        [
+         "path",
+         "M100,62 A38,38 0 0 0 67,81",
+         "r"
+        ],
+        [
+         "path",
+         "M360,100 V30 H430 V100 Z",
+         "g"
+        ],
+        [
+         "path",
+         "M360,62 A38,38 0 0 1 379,132.9",
+         "r"
+        ]
+       ],
+       "h": 230
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "t",
+         "A: acute.  B: obtuse.",
+         "b",
+         28
+        ]
+       ]
+      }
+     ]
+    ],
+    "pic": {
+     "first": true,
+     "see": []
+    }
+   },
+   "line": "Names both: 10:00 acute, 5:00 obtuse.",
+   "materials": "1 paper corner, 1 geared clock",
+   "show": [
+    "acute",
+    "obtuse"
+   ],
+   "draw": [
+    [
+     "path",
+     "M100,100 V30 H30 V100 Z",
+     "g"
+    ],
+    [
+     "path",
+     "M100,62 A38,38 0 0 0 67,81",
+     "r"
+    ],
+    [
+     "path",
+     "M360,100 V30 H430 V100 Z",
+     "g"
+    ],
+    [
+     "path",
+     "M360,62 A38,38 0 0 1 379,132.9",
+     "r"
+    ]
+   ]
+  }
+ }
+}

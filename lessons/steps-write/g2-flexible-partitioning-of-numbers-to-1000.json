@@ -181,23 +181,23 @@
   "answer": "The missing part is 160. 365 = 200 + 160 + 5."
  },
  "exit-0": {
-  "goal": "We find: the missing part in 345 = 100 + ? + 5.",
+  "goal": "We find: the missing part in 345 = 200 + ? + 5.",
   "steps": [
    "345 is 3 hundreds, 4 tens and 5 ones.",
-   "100 uses 1 of the 3 hundreds. 2 hundreds are left.",
-   "Exchange them for 20 tens.",
-   "20 tens and 4 tens make 24 tens.",
-   "So 345 = 100 + 240 + 5."
+   "200 uses 2 of the 3 hundreds. 1 hundred is left.",
+   "Exchange it for 10 tens.",
+   "10 tens and 4 tens make 14 tens.",
+   "So 345 = 200 + 140 + 5."
   ],
-  "why": "1 hundred is the same as 10 tens, so 2 hundreds is 20 tens. The parts change, the whole stays the same.",
+  "why": "1 hundred is the same as 10 tens. The parts change, the whole stays the same.",
   "say": [
-   "Exchange 2 hundreds for 20 tens.",
-   "Now 24 tens.",
+   "Exchange 1 hundred for 10 tens.",
+   "Now 14 tens.",
    "The whole stays 345."
   ],
-  "answer": "The missing part is 240. 345 = 100 + 240 + 5.",
-  "note": "The Exit key is empty; the answer is worked out from the card's numbers.",
-  "keep": [{"k": "gk", "p": [["b10", 3, 4, 5, {"lab": "345"}]]}, {"k": "gk", "p": [["row", ["b10", 1, 0, 0, {"lab": "100"}], ["b10", 2, 4, 0, {"lab": "?"}], ["b10", 0, 0, 5, {"lab": "5"}], {"gap": 36}]]}, {"k": "gk", "p": [["row", ["b10", 2, 0, 0, {"lab": "2 hundreds"}], ["t", "=", "k", 40], ["b10", 0, 20, 0, {"lab": "20 tens"}], {"gap": 36}]]}, {"k": "gk", "p": [["b10", 0, 20, 0, {"a": [0, 4, 0]}]]}, {"k": "gk", "p": [["row", ["b10", 1, 0, 0, {"lab": "100"}], ["b10", 0, 24, 0, {"lab": "240"}], ["b10", 0, 0, 5, {"lab": "5"}], {"gap": 36}]]}]
+  "answer": "The missing part is 140. 345 = 200 + 140 + 5.",
+  "keep": [{"k": "gk", "p": [["b10", 3, 4, 5, {"lab": "345"}]]}, {"k": "gk", "p": [["row", ["b10", 2, 0, 0, {"lab": "200"}], ["b10", 1, 4, 0, {"lab": "?"}], ["b10", 0, 0, 5, {"lab": "5"}], {"gap": 36}]]}, {"k": "gk", "p": [["row", ["b10", 1, 0, 0, {"lab": "1 hundred"}], ["t", "=", "k", 40], ["b10", 0, 10, 0, {"lab": "10 tens"}], {"gap": 36}]]}, {"k": "gk", "p": [["b10", 0, 10, 0, {"a": [0, 4, 0]}]]}, {"k": "gk", "p": [["row", ["b10", 2, 0, 0, {"lab": "200"}], ["b10", 0, 14, 0, {"lab": "140"}], ["b10", 0, 0, 5, {"lab": "5"}], {"gap": 36}]]}],
+  "pic": {"first": true, "see": []}
  },
  "youdo-3": {
   "goal": "We find: the missing part in 243 = 100 + ? + 3.",

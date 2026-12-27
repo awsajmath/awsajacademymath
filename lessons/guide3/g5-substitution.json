@@ -9,7 +9,7 @@
   {"n": 6, "say": "Check your answers and check the ones you got right.", "ask": "What is 3 × 5 + 1?", "look_for": {"right": "5: 15 · 6: b) 4 × x · 7: 16", "mistake": "Writing 18 for problem 7: does 5 + 1 first."}},
   {"n": 7, "say": "Cover the letter and write its value, then calculate.", "ask": "What does 3a mean?", "look_for": {"right": "3 × a", "mistake": "Thinks 3a means 3 + a."}},
   {"n": 8, "say": "Put 5 in place of a.", "ask": "What is 2a + 1 when a = 5?", "look_for": {"right": "11", "mistake": "Writing 26: reads 2a as 25."}},
-  {"n": 9, "say": "Put 10 in place of x.", "ask": "What is 2 × 10 + 1?", "look_for": {"right": "14; 21", "mistake": "Writing 13 for 2x + 1: does 2 + 10 + 1."}},
+  {"n": 9, "say": "I put 10 in place of x. I multiply first.", "ask": "What does 2x mean?", "look_for": {"right": "14; 19", "mistake": "Writes 1 for 2x − 1: does 2 − 1 and loses the x."}},
   {"n": 10, "say": "Find 3t and 4g, then add.", "ask": "What is 4 × 6?", "look_for": {"right": "15; 24; 39", "mistake": "Writing 18: does 3 + 5 + 4 + 6."}},
   {"n": 11, "say": "Talk to your partner about who is right and why.", "ask": "What is 3 × 4?", "look_for": {"right": "Khalid: 12; 13", "mistake": "Hessa: reads 3a as 34."}},
   {"n": 12, "say": "5a means 5 × a.", "ask": "What is 5 × 10?", "look_for": {"right": "5 · 25 · 50", "mistake": "Writing 51 for a = 1: reads 5a as 51."}},
@@ -24,7 +24,7 @@
   {"n": 21, "say": "2p means 2 × p. Choose p first.", "ask": "If p is 7, what is 2p?", "look_for": {"right": "P = 7, q = 6 · p = 5, q = 10 · p = 9, q = 2. p can be 1 to 9.", "mistake": "Uses p + q = 20."}},
   {"n": 22, "say": "Check Dhiyab's value for a against the problem.", "ask": "What is 3 × 4 + 1?", "look_for": {"right": "13 · False: the value of a is given as 4", "mistake": "Saying True: thinks a letter is always 1."}},
   {"n": 23, "say": "Check your answers and fix any mistakes.", "ask": "What is y × y when y = 8?", "look_for": {"right": "1: 15 · 2: 24 · 3: 14 · 4: 11 · 5: 2y, y + 8 and 24 − y · 6: 17 · 7: P = 7, q = 6 · p = 5, q = 10 · p = 9, q = 2. p can be 1 to 9. · 8: 13", "mistake": "Circling y × y for 5: thinks it is 8 + 8."}},
-  {"n": 24, "say": "Do the exit ticket on your own, then check how you feel.", "ask": "What is 2 × 12?", "look_for": {"right": "1: 30; 32 · 2: 24; 19", "mistake": "Writing 7 for 2: does 12 − 5 and forgets the 2."}},
+  {"n": 24, "say": "Do the exit ticket on your own, then check how you feel.", "ask": "What number do you write for a?", "look_for": {"right": "1: 5 × 6 = 30; 32 · 2: 24; 19", "mistake": "Writes 58 for 1: puts 6 next to 5 and reads 56."}},
   {"n": 25, "say": "c is 7. Find the value of 5c − 8.", "ask": "What does 5c mean?", "look_for": {"right": "35; 27", "mistake": "Writes 49: puts 5 and 7 side by side as 57."}},
   {"n": 26, "say": "x is 3 and y is 9. Find 4x + 2y.", "ask": "Which part do we work out first?", "look_for": {"right": "12; 18; 30", "mistake": "Writes 42: swaps the values of x and y."}},
   {"n": 27, "say": "Put a number in place of k. Find the cost.", "ask": "What is the cost when k = 5?", "look_for": {"right": "6, 7, 8 and 9. They cost QR 23, 26, 29, 32.", "mistake": "Writes 5 and 10, but these cost exactly 20 and 35."}}

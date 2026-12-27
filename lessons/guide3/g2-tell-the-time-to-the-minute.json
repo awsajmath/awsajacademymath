@@ -174,11 +174,11 @@
   },
   {
    "n": 20,
-   "say": "Work alone, then check how you feel.",
-   "ask": "What time is it?",
+   "say": "Show me what you learned today on your own.",
+   "ask": "What time is it on clock A? How many minutes to the next hour on clock B?",
    "look_for": {
-    "right": "18 minutes past 6",
-    "mistake": "Writes 15 or 20: rounds to a 5s number."
+    "right": "A: 18 minutes past 6 · B: 11 minutes to 8",
+    "mistake": "Writes 11 minutes to 7 for B: names the hour just gone."
    }
   },
   {

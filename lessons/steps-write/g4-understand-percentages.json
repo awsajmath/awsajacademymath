@@ -80,20 +80,26 @@
   "note": "The numbers are only in the picture; they are taken from the guide and key."
  },
  "ido-1": {
-  "goal": "We find: the percent that is shaded.",
+  "goal": "We show: 40% of the bar.",
   "steps": [
-   "The whole bar is 100%.",
-   "It has 10 equal parts: share 100% into 10 equal parts.",
-   "Count the shaded parts. Count in 10s.",
-   "So each part is 10%, and 6 parts are 60%."
+   "The whole bar is 100%. It has 10 equal parts.",
+   "100 ÷ 10 = 10. Each part is 10%.",
+   "Count in 10s to 40: 10, 20, 30, 40. That is 4 parts.",
+   "So 40% is 4 parts. Shade 4 parts."
   ],
-  "why": "10 equal parts of 100% are 10% each, so 6 parts are 60%, not 6%.",
+  "why": "Each part is 10%, so 4 parts are 40%.",
   "say": [
    "The bar is 100%.",
    "Each part is 10%.",
-   "6 parts are 60%."
+   "4 parts are 40%."
   ],
-  "answer": "Each part is 10%. 6 parts are 60%, not 6%."
+  "answer": "Each part is 10%. 40% is 4 parts.",
+  "keep": [{"k": "bar", "rows": [{"parts": [[1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"]], "top": "100%"}]}, {"k": "bar", "rows": [{"parts": [[1, "10%", "w"], [1, "10%", "w"], [1, "10%", "w"], [1, "10%", "w"], [1, "10%", "w"], [1, "10%", "w"], [1, "10%", "w"], [1, "10%", "w"], [1, "10%", "w"], [1, "10%", "w"]], "top": "100%"}]}, [{"k": "bar", "rows": [{"parts": [[1, "10%", "w"], [1, "10%", "w"], [1, "10%", "w"], [1, "10%", "w"], [1, "10%", "w"], [1, "10%", "w"], [1, "10%", "w"], [1, "10%", "w"], [1, "10%", "w"], [1, "10%", "w"]], "top": "100%"}]}, {"k": "eq", "rows": ["10, 20, 30, 40"]}], [{"k": "bar", "rows": [{"parts": [[1, "10%", "b"], [1, "10%", "b"], [1, "10%", "b"], [1, "10%", "b"], [1, "10%", "w"], [1, "10%", "w"], [1, "10%", "w"], [1, "10%", "w"], [1, "10%", "w"], [1, "10%", "w"]], "top": "100%"}]}, {"k": "eq", "rows": ["40% = 4 parts"]}]],
+  "pic": {"first": true, "see": []},
+  "boxes": [
+   "10",
+   "4"
+  ]
  },
  "wedo-0": {
   "asks": {"n": 4, "3": "How many 10s and 1s are in 74?"},
@@ -248,22 +254,24 @@
   "keep": [-1, -1, -1]
  },
  "exit-1": {
-  "asks": {"n": 4, "1": "The whole bar is 100%. How much is each part?"},
-  "goal": "We find: the percent shaded when 3 of 10 parts are shaded.",
+  "goal": "We show: 80% of the bar.",
   "steps": [
-   "The bar is 100%. It has 10 equal parts.",
-   "Each part is 10%.",
-   "Count the 3 shaded parts in 10s.",
-   "So 30% is shaded."
+   "The whole bar is 100%. It has 10 equal parts.",
+   "100 ÷ 10 = 10. Each part is 10%.",
+   "Count in 10s to 80: that is 8 parts.",
+   "So 80% is 8 parts. Shade 8 parts."
   ],
-  "why": "Each part is 10%, so 3 parts are 30%.",
+  "why": "Each part is 10%, so 8 parts are 80%.",
   "say": [
    "Each part is 10%.",
-   "3 parts are 30%."
+   "8 parts are 80%."
   ],
-  "answer": "30% is shaded.",
-  "note": "Empty Exit key; the answer is worked out from the guide.",
-  "keep": [-1, -1, -1, -1]
+  "answer": "80% is 8 parts.",
+  "keep": [{"k": "bar", "rows": [{"parts": [[1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"]], "top": "100%"}]}, {"k": "bar", "rows": [{"parts": [[1, "10%", "w"], [1, "10%", "w"], [1, "10%", "w"], [1, "10%", "w"], [1, "10%", "w"], [1, "10%", "w"], [1, "10%", "w"], [1, "10%", "w"], [1, "10%", "w"], [1, "10%", "w"]], "top": "100%"}]}, [{"k": "bar", "rows": [{"parts": [[1, "10%", "w"], [1, "10%", "w"], [1, "10%", "w"], [1, "10%", "w"], [1, "10%", "w"], [1, "10%", "w"], [1, "10%", "w"], [1, "10%", "w"], [1, "10%", "w"], [1, "10%", "w"]], "top": "100%"}]}, {"k": "eq", "rows": ["10, 20, 30, 40, 50, 60, 70, 80"], "size": 30}], [{"k": "bar", "rows": [{"parts": [[1, "10%", "b"], [1, "10%", "b"], [1, "10%", "b"], [1, "10%", "b"], [1, "10%", "b"], [1, "10%", "b"], [1, "10%", "b"], [1, "10%", "b"], [1, "10%", "w"], [1, "10%", "w"]], "top": "100%"}]}, {"k": "eq", "rows": ["80% = 8 parts"]}]],
+  "pic": {"first": true, "see": []},
+  "boxes": [
+   "8"
+  ]
  },
  "youdo-1": {
   "asks": {"n": 4, "3": "How many squares are in the shaded columns?"},

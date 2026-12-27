@@ -75,11 +75,11 @@
   },
   {
    "n": 9,
-   "say": "Let's halve twice.",
+   "say": "Let's share 8 counters onto 4 plates.",
    "ask": "What is a fourth of 8?",
    "look_for": {
-    "right": "2 (half of 8 is 4, half of 4 is 2)",
-    "mistake": "Stops at half (4)."
+    "right": "2 on each plate. A fourth of 8 is 2.",
+    "mistake": "Puts 3 on some plates and 1 on others."
    }
   },
   {
@@ -93,11 +93,11 @@
   },
   {
    "n": 11,
-   "say": "Let's share 8 counters onto 4 plates.",
+   "say": "Let's halve twice.",
    "ask": "What is a fourth of 8?",
    "look_for": {
-    "right": "2 on each plate. A fourth of 8 is 2.",
-    "mistake": "Puts 3 on some plates and 1 on others."
+    "right": "2 (half of 8 is 4, half of 4 is 2)",
+    "mistake": "Stops at half (4)."
    }
   },
   {
@@ -184,10 +184,10 @@
   {
    "n": 21,
    "say": "Show me what you learned today.",
-   "ask": "What is a fourth of 16?",
+   "ask": "How many are on each plate? What is a fourth of 20?",
    "look_for": {
-    "right": "4",
-    "mistake": "Writes 8: shares into 2 groups, not 4."
+    "right": "5 on each plate. A fourth of 20 is 5.",
+    "mistake": "Writes 10: shares into 2 groups, not 4."
    }
   },
   {

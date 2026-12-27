@@ -23,7 +23,7 @@
    "n": 1,
    "prompt": "Subtract the money.",
    "kind": "text",
-   "answer_line": "QR 6 and 75 dh −\nQR 2 and 40 dh =\nQR  ___ and ___  dh",
+   "answer_line": "QR 7 and 30 dh −\nQR 2 and 70 dh =\nQR  ⟦4⟧ and ⟦60⟧  dh",
    "read_aloud": "Say: \"Subtract the money.\"",
    "ccss": "2.MD.C.8",
    "source_lesson": {
@@ -31,13 +31,13 @@
     "url": "lessons/g2-subtract-money-us-dollars-cents/",
     "problem": "Exit 1"
    },
-   "answer": "QR 4 and 35 dh",
-   "answer_full": "QR 4 and 35 dh",
-   "work": "<p class=\"frame\">QR&nbsp;6&nbsp;and&nbsp;75&nbsp;dh −</p><p class=\"frame\">QR&nbsp;2&nbsp;and&nbsp;40&nbsp;dh =</p><p class=\"frame\">QR&nbsp;<span class=\"box sm\"></span> and <span class=\"box sm\"></span>&nbsp;dh</p>",
+   "answer": "QR 4 and 60 dh",
+   "answer_full": "QR 4 and 60 dh",
+   "work": "<p class=\"frame\">QR 7 and 30 dh −</p><p class=\"frame\">QR 2 and 70 dh =</p><p class=\"frame\">QR&nbsp;<span class=\"box sm\" data-an=\"4\"></span> and <span class=\"box sm\" data-an=\"60\"></span>&nbsp;dh</p>",
    "teacher": {
-    "introduce": "In this problem we subtract 2 amounts.",
-    "ell": "Read the question aloud.",
-    "tier2": "Read aloud."
+    "introduce": "In this problem there are not enough dirhams.",
+    "ell": "Students say: “30 dirhams is less / than 70 dirhams. / I *exchange* 1 riyal / for 100 dirhams. | 6 − 2 = [4] riyals. / 130 − 70 = [60] dirhams.”",
+    "tier2": "Do the exchange together: QR 6 and 130 dh. Then subtract."
    }
   },
   {

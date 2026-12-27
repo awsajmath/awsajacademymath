@@ -1,0 +1,281 @@
+{
+ "id": "K_Find_a_half_of_a_quantity",
+ "module": "k_find_a_half_of_a_quantity",
+ "gap": "The goal is to share into 2 equal groups. The Exit asked for no sharing.",
+ "new": {
+  "exit-1": {
+   "item": "dict(wide=True, prompt=\"Share 8 cookies into 2 equal groups.\", svg=share_h(8, 2, \"cookie\"), work=AN(HALF(8), \"4\"), a=\"4 on each plate. Half of 8 is 4.\")",
+   "g": {
+    "intro": "In this problem we share 8 cookies into 2 equal groups.",
+    "teach": "Share 8: 4 and 4. 1 group is half, so half of 8 is 4.",
+    "how": [
+     "Draw 1 dot on each plate. Go on until 8.",
+     "Check: 4 and 4, equal.",
+     "Count 1 plate: 4."
+    ],
+    "say": "Share into / 2 *equal* groups. | 1 group is half. / Half of 8 is [4].",
+    "tier": "Share 2 cookies first: 1 and 1.",
+    "watch": "Writing 8 (counts all). Response: “Half is 1 plate. Count 1 plate.”",
+    "concrete": [
+     "Give 2 plates and 8 counters.",
+     "Put 1 on each plate, again and again.",
+     "Count 1 plate: 4."
+    ],
+    "visual": [
+     "Point to a cookie. Draw 1 dot on a plate.",
+     "Take turns: this plate, that plate.",
+     "Count the dots on 1 plate: 4."
+    ],
+    "words": "1 for you, 1 for me. Are the 2 groups equal?",
+    "best": [
+     {
+      "k": "fractionofset",
+      "total": 8,
+      "num": 1,
+      "den": 2,
+      "answer": 4
+     },
+     {
+      "k": "equalgroups",
+      "groups": 2,
+      "each": 4,
+      "total": 8,
+      "item": "counters"
+     },
+     {
+      "k": "barmodel",
+      "mode": "share",
+      "total": 8,
+      "groups": 2,
+      "each": "?",
+      "answer": 4
+     }
+    ]
+   },
+   "g3": {
+    "say": "Show me what you learned today.",
+    "ask": "What is half of 20? What is half of 8?",
+    "right": "1: Half of 20 is 10. · 2: 4 on each plate. Half of 8 is 4.",
+    "mistake": "Writes 20 or 8: counts all, not 1 group."
+   },
+   "steps": {
+    "goal": "We find: half of 8 cookies.",
+    "steps": [
+     "Count the cookies: 8.",
+     "Put 1 on each plate. Go on until none are left.",
+     "Check: 4 and 4. The groups are equal.",
+     "So half of 8 is 4."
+    ],
+    "why": "8 makes 2 equal groups of 4, and 1 group is half.",
+    "say": [
+     "Share into 2 equal groups.",
+     "1 group is half.",
+     "Half of 8 is 4."
+    ],
+    "answer": "4 on each plate. Half of 8 is 4.",
+    "pic": {
+     "first": true,
+     "see": []
+    },
+    "keep": [
+     {
+      "k": "own",
+      "marks": [
+       [
+        "ring",
+        4,
+        6,
+        162,
+        92
+       ]
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "paint",
+        "M307.0 40.0a9 9 0 1 0 18 0a9 9 0 1 0 -18 0Z",
+        "r"
+       ],
+       [
+        "paint",
+        "M421.0 40.0a9 9 0 1 0 18 0a9 9 0 1 0 -18 0Z",
+        "r"
+       ]
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "paint",
+        "M307.0 40.0a9 9 0 1 0 18 0a9 9 0 1 0 -18 0Z",
+        "r"
+       ],
+       [
+        "paint",
+        "M335.0 40.0a9 9 0 1 0 18 0a9 9 0 1 0 -18 0Z",
+        "r"
+       ],
+       [
+        "paint",
+        "M307.0 68.0a9 9 0 1 0 18 0a9 9 0 1 0 -18 0Z",
+        "r"
+       ],
+       [
+        "paint",
+        "M335.0 68.0a9 9 0 1 0 18 0a9 9 0 1 0 -18 0Z",
+        "r"
+       ],
+       [
+        "paint",
+        "M421.0 40.0a9 9 0 1 0 18 0a9 9 0 1 0 -18 0Z",
+        "r"
+       ],
+       [
+        "paint",
+        "M449.0 40.0a9 9 0 1 0 18 0a9 9 0 1 0 -18 0Z",
+        "r"
+       ],
+       [
+        "paint",
+        "M421.0 68.0a9 9 0 1 0 18 0a9 9 0 1 0 -18 0Z",
+        "r"
+       ],
+       [
+        "paint",
+        "M449.0 68.0a9 9 0 1 0 18 0a9 9 0 1 0 -18 0Z",
+        "r"
+       ]
+      ]
+     },
+     [
+      {
+       "k": "own",
+       "marks": [
+        [
+         "paint",
+         "M307.0 40.0a9 9 0 1 0 18 0a9 9 0 1 0 -18 0Z",
+         "r"
+        ],
+        [
+         "paint",
+         "M335.0 40.0a9 9 0 1 0 18 0a9 9 0 1 0 -18 0Z",
+         "r"
+        ],
+        [
+         "paint",
+         "M307.0 68.0a9 9 0 1 0 18 0a9 9 0 1 0 -18 0Z",
+         "r"
+        ],
+        [
+         "paint",
+         "M335.0 68.0a9 9 0 1 0 18 0a9 9 0 1 0 -18 0Z",
+         "r"
+        ],
+        [
+         "paint",
+         "M421.0 40.0a9 9 0 1 0 18 0a9 9 0 1 0 -18 0Z",
+         "r"
+        ],
+        [
+         "paint",
+         "M449.0 40.0a9 9 0 1 0 18 0a9 9 0 1 0 -18 0Z",
+         "r"
+        ],
+        [
+         "paint",
+         "M421.0 68.0a9 9 0 1 0 18 0a9 9 0 1 0 -18 0Z",
+         "r"
+        ],
+        [
+         "paint",
+         "M449.0 68.0a9 9 0 1 0 18 0a9 9 0 1 0 -18 0Z",
+         "r"
+        ],
+        [
+         "ring",
+         279,
+         3,
+         102,
+         102
+        ]
+       ]
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "eq",
+         "Half of 8 is {b:4}",
+         34
+        ]
+       ]
+      }
+     ]
+    ]
+   },
+   "draw": [
+    [
+     "c",
+     316.0,
+     40.0,
+     9,
+     "r"
+    ],
+    [
+     "c",
+     344.0,
+     40.0,
+     9,
+     "r"
+    ],
+    [
+     "c",
+     316.0,
+     68.0,
+     9,
+     "r"
+    ],
+    [
+     "c",
+     344.0,
+     68.0,
+     9,
+     "r"
+    ],
+    [
+     "c",
+     430.0,
+     40.0,
+     9,
+     "r"
+    ],
+    [
+     "c",
+     458.0,
+     40.0,
+     9,
+     "r"
+    ],
+    [
+     "c",
+     430.0,
+     68.0,
+     9,
+     "r"
+    ],
+    [
+     "c",
+     458.0,
+     68.0,
+     9,
+     "r"
+    ]
+   ],
+   "line": "Shares 8 into 2 equal groups and counts 1 group: 4.",
+   "materials": "2 plates, 8 counters"
+  }
+ }
+}

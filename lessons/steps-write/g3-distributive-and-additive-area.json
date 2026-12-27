@@ -33,12 +33,16 @@
   "answer": "The area is 28 square units."
  },
  "ido-2": {
-  "boxes": ["12", "9", "21"],
-  "goal": "We find: the area of the shape.",
+  "boxes": [
+   "12",
+   "9",
+   "21"
+  ],
+  "goal": "We find: the area of the L shape.",
   "steps": [
-   "The red line splits the shape into 2 rectangles, A and B.",
-   "A is 2 rows of 6. Count in 6s: 6, 12. 6 × 2 = 12.",
-   "B is 3 rows of 3. Count in 3s: 3, 6, 9. 3 × 3 = 9.",
+   "It is not 1 rectangle. Draw a line to make 2 rectangles, A and B.",
+   "A is 2 rows of 6: 6 × 2 = 12.",
+   "B is 3 rows of 3: 3 × 3 = 9.",
    "So 12 + 9 = 21. The area is 21 square units."
   ],
   "why": "The 2 rectangles cover the whole shape. Add the 2 areas.",
@@ -47,7 +51,9 @@
    "Find each area.",
    "Add the 2 areas."
   ],
-  "answer": "The area is 21 square units."
+  "answer": "The area is 21 square units.",
+  "keep": [{"k": "own", "marks": [["line", 70, 106, 160, 106, "r"], ["t", 160, 76, "A", "n", 28], ["t", 115.0, 150, "B", "n", 28]]}, [{"k": "own", "marks": [["line", 70, 106, 160, 106, "r"], ["fill", 70, 46, 180, 60, "b"], ["t", 160, 76, "A", "n", 28], ["t", 115.0, 150, "B", "n", 28]], "h": 240}, {"k": "eq", "rows": ["6 × 2 = 12"]}], [{"k": "own", "marks": [["line", 70, 106, 160, 106, "r"], ["fill", 70, 106, 90, 90, "o"], ["t", 160, 76, "A", "n", 28], ["t", 115.0, 150, "B", "n", 28]], "h": 240}, {"k": "eq", "rows": ["6 × 2 = 12", "3 × 3 = 9"]}], [{"k": "own", "marks": [["line", 70, 106, 160, 106, "r"], ["fill", 70, 46, 180, 60, "b"], ["fill", 70, 106, 90, 90, "o"], ["t", 160, 76, "A", "n", 28], ["t", 115.0, 150, "B", "n", 28]], "h": 240}, {"k": "eq", "rows": ["12 + 9 = 21"]}]],
+  "pic": {"first": true, "see": []}
  },
  "wedo-1": {
   "boxes": ["10", "6", "16"],
@@ -151,11 +157,16 @@
   "keep": [{"k": "own"}, [{"k": "own", "marks": [["ring", 70, 46, 170, 136]], "h": 240}, {"k": "eq", "rows": ["4 × 5 = 20"], "size": 36}], [{"k": "own", "marks": [["ring", 240, 46, 102, 136]], "h": 240}, {"k": "eq", "rows": ["4 × 5 = 20", "4 × 3 = 12"], "size": 36}], [{"k": "own", "h": 240}, {"k": "gk", "p": [["eq", "20 + 12 = {b:32} square units", 36]]}]]
  },
  "exit-1": {
-  "goal": "We find: the area of the shape.",
+  "boxes": [
+   "12",
+   "12",
+   "24"
+  ],
+  "goal": "We find: the area of the L shape.",
   "steps": [
-   "The red line splits the shape into 2 rectangles, A and B.",
-   "A is 2 rows of 6. Count in 6s: 6, 12. 6 × 2 = 12.",
-   "B is 3 rows of 4. Count in 4s: 4, 8, 12. 4 × 3 = 12.",
+   "It is not 1 rectangle. Draw a line to make 2 rectangles, A and B.",
+   "A is 2 rows of 6: 6 × 2 = 12.",
+   "B is 3 rows of 4: 4 × 3 = 12.",
    "So 12 + 12 = 24. The area is 24 square cm."
   ],
   "why": "The 2 rectangles cover the whole shape. Add the 2 areas.",
@@ -165,8 +176,8 @@
    "Add the 2 areas."
   ],
   "answer": "The area is 24 square cm.",
-  "note": "The answer key is empty. The answer (24 square cm) is worked out from the card's numbers.",
-  "keep": [{"k": "own"}, [{"k": "own", "marks": [["ring", 70, 46, 180, 60]], "h": 250}, {"k": "eq", "rows": ["6 × 2 = 12"], "size": 36}], [{"k": "own", "marks": [["ring", 70, 106, 120, 90]], "h": 250}, {"k": "eq", "rows": ["6 × 2 = 12", "4 × 3 = 12"], "size": 36}], [{"k": "own", "h": 250}, {"k": "gk", "p": [["eq", "12 + 12 = {b:24} square cm", 36]]}]]
+  "keep": [{"k": "own", "marks": [["line", 70, 106, 190, 106, "r"], ["t", 160, 76, "A", "n", 28], ["t", 130.0, 150, "B", "n", 28]]}, [{"k": "own", "marks": [["line", 70, 106, 190, 106, "r"], ["fill", 70, 46, 180, 60, "b"], ["t", 160, 76, "A", "n", 28], ["t", 130.0, 150, "B", "n", 28]], "h": 240}, {"k": "eq", "rows": ["6 × 2 = 12"]}], [{"k": "own", "marks": [["line", 70, 106, 190, 106, "r"], ["fill", 70, 106, 120, 90, "o"], ["t", 160, 76, "A", "n", 28], ["t", 130.0, 150, "B", "n", 28]], "h": 240}, {"k": "eq", "rows": ["6 × 2 = 12", "4 × 3 = 12"]}], [{"k": "own", "marks": [["line", 70, 106, 190, 106, "r"], ["fill", 70, 46, 180, 60, "b"], ["fill", 70, 106, 120, 90, "o"], ["t", 160, 76, "A", "n", 28], ["t", 130.0, 150, "B", "n", 28]], "h": 240}, {"k": "eq", "rows": ["12 + 12 = 24"]}]],
+  "pic": {"first": true, "see": []}
  },
  "youdo-2": {
   "boxes": ["10", "8", "18"],

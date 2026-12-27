@@ -75,11 +75,11 @@
   },
   {
    "n": 9,
-   "say": "Find the gap between the two rows.",
-   "ask": "What is 7 − 5?",
+   "say": "How many more: subtract. In all: add every row.",
+   "ask": "Do we add or subtract to find how many more?",
    "look_for": {
-    "right": "7 − 5 = 2 more",
-    "mistake": "Writes 12, adding the rows."
+    "right": "2 more; 15 in all",
+    "mistake": "Writes 12 more: adds the 2 rows."
    }
   },
   {
@@ -157,10 +157,10 @@
   {
    "n": 18,
    "say": "Show me what you learned today on your own.",
-   "ask": "Which row is the longest?",
+   "ask": "How many triangles are in each row?",
    "look_for": {
-    "right": "rice",
-    "mistake": "Circles the shortest row."
+    "right": "4 more; 11 in all",
+    "mistake": "Writes 8 more: adds rice and salad."
    }
   },
   {

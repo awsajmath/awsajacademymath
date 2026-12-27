@@ -44,23 +44,23 @@
   {
    "id": "G4_Measurement_word_problems-exit-2",
    "n": 2,
-   "prompt": "School starts at 7:15 a.m. Fatima comes 20 minutes early. Find the time Fatima comes.",
+   "prompt": "A class trip starts at 8:20 a.m. It is 1 hour 35 minutes long. Find the end time.",
    "kind": "text",
-   "answer_line": "___ a.m.",
-   "read_aloud": "Say: \"School starts at 7:15 a.m. Fatima comes 20 minutes early. Find the time Fatima comes.\"",
+   "answer_line": "⟦9:55⟧ a.m.",
+   "read_aloud": "Say: \"A class trip starts at 8:20 a.m. It is 1 hour 35 minutes long. Find the end time.\"",
    "ccss": "4.MD.A.2",
    "source_lesson": {
     "title": "Measurement word problems: distance, time, mass, money and capacity",
     "url": "lessons/g4-measurement-word-problems-distance-time-mass-money-and-capacity/",
     "problem": "Exit 2"
    },
-   "answer": "6:55 a.m.",
-   "answer_full": "6:55 a.m.",
-   "work": "<p class=\"frame\"><span class=\"box\"></span> a.m.</p>",
+   "answer": "9:55 a.m.",
+   "answer_full": "9:55 a.m.",
+   "work": "<p class=\"frame\"><span class=\"box\" data-an=\"9:55\"></span> a.m.</p>",
    "teacher": {
-    "introduce": "We find when Fatima comes.",
-    "ell": "Read the problem aloud once.",
-    "tier2": "Allow a real clock."
+    "introduce": "We find when the trip ends.",
+    "ell": "Students say: “Time *passing*: / jump 1 hour, / then 35 minutes. | 1 hour: [9:20]. / 35 minutes more: [9:55] a.m.”",
+    "tier2": "Exit: no change to the task. Read it aloud; answer by pointing or saying."
    }
   }
  ]

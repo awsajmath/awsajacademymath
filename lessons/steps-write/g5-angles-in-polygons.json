@@ -394,35 +394,20 @@
  "ido-2": {
   "goal": "We find: angle a.",
   "steps": [
-   "The pentagon is regular. The 5 angles are equal.",
-   "The 5 angles share 540°: 540 ÷ 5.",
-   "500 ÷ 5 = 100 and 40 ÷ 5 = 8.",
-   "So a = 100 + 8 = 108°."
+   "A pentagon has 5 sides. 5 − 2 = 3 triangles.",
+   "Find the sum: 3 × 180° = 540°.",
+   "The pentagon is regular. The 5 equal angles share 540°.",
+   "So 540° ÷ 5 = 108°. a = 108°."
   ],
   "why": "Equal angles share the sum equally.",
   "say": [
+   "3 triangles: 540 degrees.",
    "All 5 angles are equal.",
-   "540 shared by 5 is 108.",
-   "a is 108 degrees."
+   "540 ÷ 5 = 108."
   ],
-  "answer": "540° ÷ 5 = 108°.",
-  "pic": {
-   "fp": "1anwml0",
-   "make": [
-    ["Cut out a regular pentagon. Trace angle a. Put it on the other 4 angles. They all match.", {"k": "own", "marks": [["path", "M66.5,243.6 L92.5,243.6 A26,26 0 0 0 58.5,218.9 Z", "o"], ["path", "M210.5,243.6 L218.5,218.9 A26,26 0 0 0 184.5,243.6 Z", "o"], ["path", "M255,106.6 L234.0,91.3 A26,26 0 0 0 247.0,131.3 Z", "o"], ["path", "M138.5,22 L117.5,37.3 A26,26 0 0 0 159.5,37.3 Z", "o"], ["path", "M22,106.6 L30.0,131.3 A26,26 0 0 0 43.0,91.3 Z", "o"]]}],
-    ["Make 540 with counters: 5 hundreds and 4 tens. We share it into 5 equal groups.", {"k": "pv", "cols": "H T O", "cnt": [{"H": 5, "T": 4}]}],
-    ["Share the 5 hundreds. Each group gets 1 hundred. The 4 tens are left.", [{"k": "pv", "cols": "H T O", "cnt": [{"T": 4}]}, {"k": "cards", "items": [["100", "angle 1"], ["100", "angle 2"], ["100", "angle 3"], ["100", "angle 4"], ["100", "angle 5"]], "w": 5}]],
-    ["Exchange the 4 tens for 40 ones. Share the ones into 5 groups. How many are in each group?", [{"k": "arr", "r": 4, "c": 10, "as": "dot", "top": "40 ones"}, {"k": "cards", "items": [["100 + ?", "angle 1"], ["100 + ?", "angle 2"], ["100 + ?", "angle 3"], ["100 + ?", "angle 4"], ["100 + ?", "angle 5"]], "w": 5}]]
-   ],
-   "see": [
-    ["Look at the small marks. All the sides are equal. Regular means all 5 angles are equal too.", {"k": "own", "marks": [["path", "M66.5,243.6 L92.5,243.6 A26,26 0 0 0 58.5,218.9 Z", "o"], ["path", "M210.5,243.6 L218.5,218.9 A26,26 0 0 0 184.5,243.6 Z", "o"], ["path", "M255,106.6 L234.0,91.3 A26,26 0 0 0 247.0,131.3 Z", "o"], ["path", "M138.5,22 L117.5,37.3 A26,26 0 0 0 159.5,37.3 Z", "o"], ["path", "M22,106.6 L30.0,131.3 A26,26 0 0 0 43.0,91.3 Z", "o"]]}],
-    ["The 5 angles add to 540°. Draw a bar for 540. Cut it into 5 equal parts.", [{"k": "own", "marks": [["path", "M66.5,243.6 L92.5,243.6 A26,26 0 0 0 58.5,218.9 Z", "o"], ["path", "M210.5,243.6 L218.5,218.9 A26,26 0 0 0 184.5,243.6 Z", "o"], ["path", "M255,106.6 L234.0,91.3 A26,26 0 0 0 247.0,131.3 Z", "o"], ["path", "M138.5,22 L117.5,37.3 A26,26 0 0 0 159.5,37.3 Z", "o"], ["path", "M22,106.6 L30.0,131.3 A26,26 0 0 0 43.0,91.3 Z", "o"]], "h": 150}, {"k": "bar", "rows": [{"n": [5, 108, "a"], "top": "540°"}]}]],
-    ["Split 540 into 500 and 40. Share 500 into 5 parts: 100 each.", [{"k": "own", "marks": [["path", "M66.5,243.6 L92.5,243.6 A26,26 0 0 0 58.5,218.9 Z", "o"], ["path", "M210.5,243.6 L218.5,218.9 A26,26 0 0 0 184.5,243.6 Z", "o"], ["path", "M255,106.6 L234.0,91.3 A26,26 0 0 0 247.0,131.3 Z", "o"], ["path", "M138.5,22 L117.5,37.3 A26,26 0 0 0 159.5,37.3 Z", "o"], ["path", "M22,106.6 L30.0,131.3 A26,26 0 0 0 43.0,91.3 Z", "o"]], "h": 150}, {"k": "bar", "rows": [{"n": [5, 100, "100"], "top": "500"}, {"parts": [[40, "40", "g"]]}], "fit": true}]],
-    ["Now share the last 40 into 5 parts.", [{"k": "own", "marks": [["path", "M66.5,243.6 L92.5,243.6 A26,26 0 0 0 58.5,218.9 Z", "o"], ["path", "M210.5,243.6 L218.5,218.9 A26,26 0 0 0 184.5,243.6 Z", "o"], ["path", "M255,106.6 L234.0,91.3 A26,26 0 0 0 247.0,131.3 Z", "o"], ["path", "M138.5,22 L117.5,37.3 A26,26 0 0 0 159.5,37.3 Z", "o"], ["path", "M22,106.6 L30.0,131.3 A26,26 0 0 0 43.0,91.3 Z", "o"]], "h": 150}, {"k": "bar", "rows": [{"n": [5, 100, "100"], "top": "500"}, {"n": [5, 8, "?", "g"], "top": "40"}], "fit": true}]],
-    ["So put the 2 parts of 1 angle together. Write a.", [{"k": "own", "marks": [["path", "M66.5,243.6 L92.5,243.6 A26,26 0 0 0 58.5,218.9 Z", "o"], ["path", "M210.5,243.6 L218.5,218.9 A26,26 0 0 0 184.5,243.6 Z", "o"], ["path", "M255,106.6 L234.0,91.3 A26,26 0 0 0 247.0,131.3 Z", "o"], ["path", "M138.5,22 L117.5,37.3 A26,26 0 0 0 159.5,37.3 Z", "o"], ["path", "M22,106.6 L30.0,131.3 A26,26 0 0 0 43.0,91.3 Z", "o"]], "h": 150}, {"k": "bar", "rows": [{"n": [5, 108, "100 + ?"], "top": "540°"}]}]]
-   ]
-  },
-  "fill": ["8", "8", "8", "8", "8"]
+  "answer": "3 × 180° = 540°. 540° ÷ 5 = 108°.",
+  "keep": [[{"k": "shape", "shapes": [{"reg": 5, "cut": [[0, 2], [0, 3]]}], "h": 210}, {"k": "eq", "rows": ["5 − 2 = 3 triangles"]}], [{"k": "shape", "shapes": [{"reg": 5, "cut": [[0, 2], [0, 3]]}], "h": 210}, {"k": "eq", "rows": ["3 × 180° = 540°"]}], [{"k": "own", "marks": [], "h": 230}, {"k": "bar", "rows": [{"n": [5, 108, "a", "b"], "top": "540°"}]}], [{"k": "own", "marks": [], "h": 230}, {"k": "bar", "rows": [{"n": [5, 108, "108°", "b"], "top": "540°"}]}]],
+  "pic": {"first": true, "see": []}
  },
  "wedo-0": {
   "goal": "We find: the triangles and the angle sums for 7 and 8 sides.",
@@ -560,21 +545,22 @@
   }
  },
  "exit-0": {
-  "goal": "We find: the sum of the angles in an octagon.",
+  "goal": "We find: the sum of the angles in a polygon with 11 sides.",
   "steps": [
-   "An octagon has 8 sides.",
-   "Draw lines from 1 corner to the other corners. They make 8 − 2 = 6 triangles.",
-   "The angles in each triangle add to 180°. Find 6 × 180°.",
-   "So 8 − 2 = 6 triangles and 6 × 180° = 1,080°."
+   "The polygon has 11 sides.",
+   "Draw lines from 1 corner to the other corners. They make 11 − 2 = 9 triangles.",
+   "The angles in each triangle add to 180°. Find 9 × 180°.",
+   "So 9 × 180° = 900° + 720° = 1,620°."
   ],
-  "why": "The 6 triangles fill the octagon, so their angles make the angles of the octagon.",
+  "why": "The 9 triangles fill the polygon, so their angles make the angles of the polygon.",
   "say": [
-   "8 sides make 6 triangles.",
+   "11 sides make 9 triangles.",
    "Each triangle is 180°.",
-   "6 × 180° = 1,080°."
+   "9 × 180° = 1,620°."
   ],
-  "answer": "8 − 2 = 6 triangles. 6 × 180° = 1,080°.",
-  "keep": [{"k": "shape", "shapes": [{"reg": 8, "t": "8 sides"}]}, [{"k": "shape", "shapes": [{"reg": 8, "cut": [[0, 2], [0, 3], [0, 4], [0, 5], [0, 6]]}], "h": 210}, {"k": "eq", "rows": ["8 − 2 = 6 triangles"]}], [{"k": "shape", "shapes": [{"reg": 8, "cut": [[0, 2], [0, 3], [0, 4], [0, 5], [0, 6]], "t": "180° in each triangle"}], "h": 210}, {"k": "eq", "rows": ["6 × 180° = ?"]}], [{"k": "shape", "shapes": [{"reg": 8, "cut": [[0, 2], [0, 3], [0, 4], [0, 5], [0, 6]]}], "h": 210}, {"k": "eq", "rows": ["8 − 2 = 6 triangles", "6 × 180° = 1,080°"]}]]
+  "answer": "11 − 2 = 9 triangles. 9 × 180° = 1,620°.",
+  "keep": [{"k": "shape", "shapes": [{"reg": 11, "t": "11 sides"}]}, [{"k": "shape", "shapes": [{"reg": 11, "cut": [[0, 2], [0, 3], [0, 4], [0, 5], [0, 6], [0, 7], [0, 8], [0, 9]]}], "h": 210}, {"k": "eq", "rows": ["11 − 2 = 9 triangles"]}], [{"k": "shape", "shapes": [{"reg": 11, "t": "180° in each triangle", "cut": [[0, 2], [0, 3], [0, 4], [0, 5], [0, 6], [0, 7], [0, 8], [0, 9]]}], "h": 210}, {"k": "eq", "rows": ["9 × 180° = ?"]}], [{"k": "shape", "shapes": [{"reg": 11, "cut": [[0, 2], [0, 3], [0, 4], [0, 5], [0, 6], [0, 7], [0, 8], [0, 9]]}], "h": 210}, {"k": "eq", "rows": ["9 × 180° = 1,620°"]}]],
+  "pic": {"first": true, "see": []}
  },
  "exit-1": {
   "goal": "We find: angle a in the regular octagon.",

@@ -178,24 +178,27 @@
   "answer": "53 + 28 = 50 + 31."
  },
  "youdo-3": {
-  "asks": {"n": 4, "2": "100 is 5 less than 105. How must 783 change?"},
-  "boxes": ["788", "788"],
-  "goal": "We find: the missing number in 105 + 783 = 100 + ?.",
+  "asks": {"n": 4, "1": "How much more is 2,542 than 2,342?"},
+  "boxes": [
+   "876",
+   "876"
+  ],
+  "goal": "We find: the missing number in 2,342 − 676 = 2,542 − ?.",
   "steps": [
-   "Both sides must be the same. The scale is level.",
-   "100 is 5 less than 105.",
-   "To keep the total the same, the missing number must be 5 more than 783.",
-   "So 105 + 783 = 100 + 788. Check: both sides make 888."
+   "Both sides must be the same: 2,342 − 676 and 2,542 − ?.",
+   "2,542 is 200 more than 2,342.",
+   "To keep the difference the same, the number you take away must be 200 more than 676.",
+   "So 2,342 − 676 = 2,542 − 876. Check: both sides make 1,666."
   ],
-  "why": "One number goes up and the other goes down by the same. The total stays the same.",
+  "why": "Both numbers change by the same. The difference stays the same.",
   "say": [
-   "100 is 5 less than 105.",
+   "2,542 is 200 more than 2,342.",
    "The other number changes the same.",
-   "The missing number is 788."
+   "The missing number is 876."
   ],
-  "answer": "105 + 783 = 100 + 788.",
-  "keep": [0, 2, 3, [{"k": "bar", "rows": [{"parts": [[105, "105", "b"], [783, "783", "g"]]}, {"parts": [[100, "100", "b"], [788, "788", "y"]]}]}, {"k": "eq", "rows": ["105 + 783 = 100 + 788"]}]],
-  "makePics": [[{"k": "gk", "p": [["row", ["pvc", [100, 10, 1], [1, 0, 5]], ["pvc", [100, 10, 1], [7, 8, 3]]]]}, {"k": "bal", "l": ["105", "783"], "r": [], "tilt": "l"}], [{"k": "gk", "p": [["pvc", [100, 10, 1], [1, 0, 0]]]}, {"k": "bal", "l": ["105", "783"], "r": ["100"], "tilt": "l"}], {"k": "bal", "l": ["105", "783"], "r": ["100", "?"]}]
+  "answer": "2,342 − 676 = 2,542 − 876.",
+  "keep": [{"k": "eq", "rows": ["2,342 − 676 = 2,542 − ?"]}, 1, 2, {"k": "eq", "rows": ["2,342 − 676 = 1,666", "2,542 − 876 = 1,666"], "size": 34}],
+  "makePics": [{"k": "gk", "p": [["pvc", [1000, 100, 10, 1], [2, 3, 4, 2], {"lab": "2,342"}], ["t", "take away 676", "k", 26]]}, {"k": "gk", "p": [["pvc", [1000, 100, 10, 1], [2, 3, 4, 2], {"lab": "2,342"}], ["t", "2,342 − 676", "k", 26], ["pvc", [1000, 100, 10, 1], [2, 5, 4, 2], {"lab": "2,542"}], ["t", "2,542", "k", 26]]}, {"k": "gk", "p": [["pvc", [1000, 100, 10, 1], [1, 6, 6, 6], {"lab": "1,666"}], ["t", "1,666 left", "k", 26], ["pvc", [1000, 100, 10, 1], [2, 5, 4, 2], {"lab": "2,542"}], ["t", "2,542 − ?", "k", 26]]}]
  },
  "youdo-7": {
   "goal": "We find: 3 ways that work.",
@@ -269,23 +272,27 @@
   "answer": "75 − 39 = 76 − 40."
  },
  "youdo-4": {
-  "boxes": ["876", "876"],
-  "goal": "We find: the missing number in 2,342 − 676 = 2,542 − ?.",
+  "asks": {"n": 4, "2": "100 is 5 less than 105. How must 783 change?"},
+  "boxes": [
+   "788",
+   "788"
+  ],
+  "goal": "We find: the missing number in 105 + 783 = 100 + ?.",
   "steps": [
-   "Both sides must be the same: 2,342 − 676 and 2,542 − ?.",
-   "2,542 is 200 more than 2,342.",
-   "To keep the difference the same, the number you take away must be 200 more than 676.",
-   "So 2,342 − 676 = 2,542 − 876. Check: both sides make 1,666."
+   "Both sides must be the same. The scale is level.",
+   "100 is 5 less than 105.",
+   "To keep the total the same, the missing number must be 5 more than 783.",
+   "So 105 + 783 = 100 + 788. Check: both sides make 888."
   ],
-  "why": "Both numbers change by the same. The difference stays the same.",
+  "why": "One number goes up and the other goes down by the same. The total stays the same.",
   "say": [
-   "2,542 is 200 more than 2,342.",
+   "100 is 5 less than 105.",
    "The other number changes the same.",
-   "The missing number is 876."
+   "The missing number is 788."
   ],
-  "answer": "2,342 − 676 = 2,542 − 876.",
-  "keep": [{"k": "eq", "rows": ["2,342 − 676 = 2,542 − ?"]}, 1, 2, {"k": "eq", "rows": ["2,342 − 676 = 1,666", "2,542 − 876 = 1,666"], "size": 34}],
-  "makePics": [{"k": "gk", "p": [["pvc", [1000, 100, 10, 1], [2, 3, 4, 2], {"lab": "2,342"}], ["t", "take away 676", "k", 26]]}, {"k": "gk", "p": [["pvc", [1000, 100, 10, 1], [2, 3, 4, 2], {"lab": "2,342"}], ["t", "2,342 − 676", "k", 26], ["pvc", [1000, 100, 10, 1], [2, 5, 4, 2], {"lab": "2,542"}], ["t", "2,542", "k", 26]]}, {"k": "gk", "p": [["pvc", [1000, 100, 10, 1], [1, 6, 6, 6], {"lab": "1,666"}], ["t", "1,666 left", "k", 26], ["pvc", [1000, 100, 10, 1], [2, 5, 4, 2], {"lab": "2,542"}], ["t", "2,542 − ?", "k", 26]]}]
+  "answer": "105 + 783 = 100 + 788.",
+  "keep": [0, 2, 3, [{"k": "bar", "rows": [{"parts": [[105, "105", "b"], [783, "783", "g"]]}, {"parts": [[100, "100", "b"], [788, "788", "y"]]}]}, {"k": "eq", "rows": ["105 + 783 = 100 + 788"]}]],
+  "makePics": [[{"k": "gk", "p": [["row", ["pvc", [100, 10, 1], [1, 0, 5]], ["pvc", [100, 10, 1], [7, 8, 3]]]]}, {"k": "bal", "l": ["105", "783"], "r": [], "tilt": "l"}], [{"k": "gk", "p": [["pvc", [100, 10, 1], [1, 0, 0]]]}, {"k": "bal", "l": ["105", "783"], "r": ["100"], "tilt": "l"}], {"k": "bal", "l": ["105", "783"], "r": ["100", "?"]}]
  },
  "youdo-5": {
   "boxes": ["5,020", "5,020"],

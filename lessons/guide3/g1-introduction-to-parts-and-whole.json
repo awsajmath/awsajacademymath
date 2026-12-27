@@ -166,10 +166,10 @@
   {
    "n": 19,
    "say": "Show me what you learned today on your own.",
-   "ask": "What is 4 + 3?",
+   "ask": "Which number is the whole? Which are the parts?",
    "look_for": {
     "right": "The whole is 7. The parts are 4 and 3.",
-    "mistake": "Writes 4: picks a part, not the whole."
+    "mistake": "Writes 4 as the whole: picks a part."
    }
   },
   {

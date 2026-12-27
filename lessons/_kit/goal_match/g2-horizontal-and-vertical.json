@@ -1,0 +1,399 @@
+{
+ "id": "G2_Horizontal_and_vertical",
+ "module": "g2_horizontal_and_vertical",
+ "gap": "The Exit had no lines to look at and nothing to draw. No I Do showed how to draw a line.",
+ "new": {
+  "exit-0": {
+   "item": "dict(wide=True, prompt=\"Which line is vertical? Draw a horizontal line.\", svg=__import__(\"defs._yb24\", fromlist=[\"hstack\"]).hstack(lineset([\"s\", \"h\", \"v\"], box=90, gap=14), grid(5, 4, 40), gap=50), work=fr(\"Line {B}\"), a=\"C; a line straight across\")",
+   "g": {
+    "intro": "In this problem we find a vertical line. Then we draw a horizontal line.",
+    "teach": "Vertical goes straight up and down. Horizontal goes straight across.",
+    "how": [
+     "A slopes. B goes across. C goes up and down.",
+     "Write C.",
+     "Draw straight across on a grid line."
+    ],
+    "say": "*Vertical* is up and down. / Line [C]. | *Horizontal* is across. / I draw [across].",
+    "tier": "Ask with a hand first: “Show me up and down.” Then find the line.",
+    "watch": "Writing B and drawing a line down (swaps the words). Response: “Which way does the horizon go?”",
+    "concrete": [
+     "Hang a string with a weight: vertical. Match it to C.",
+     "Lay a ruler flat on the grid.",
+     "Draw along it: horizontal."
+    ],
+    "visual": [
+     "Trace C with a finger: up and down.",
+     "Start on a corner of the grid.",
+     "Go straight across a grid line."
+    ],
+    "words": "Up and down, or across?",
+    "best": [
+     {
+      "k": "shapes2d",
+      "shapes": [
+       "square"
+      ],
+      "task": {
+       "t": "way",
+       "items": [
+        "-0.8 0.6 0.8 -0.6",
+        "-1 0 1 0",
+        "0 -1 0 1"
+       ],
+       "want": "v"
+      }
+     },
+     {
+      "k": "sortcircles",
+      "items": [
+       "across",
+       "up and down"
+      ],
+      "rules": [
+       "horizontal",
+       "vertical"
+      ],
+      "task": {
+       "t": "sort",
+       "items": [
+        "slanted line",
+        "across line",
+        "up line"
+       ],
+       "by": "hv",
+       "boxes": [
+        "vertical",
+        "horizontal",
+        "neither"
+       ],
+       "ans": 0,
+       "fin": "{C} is vertical",
+       "why": "It goes straight up and down.",
+       "echo": "<b>Vertical</b> goes up and down."
+      }
+     }
+    ]
+   },
+   "g3": {
+    "say": "Work alone, then check how you feel.",
+    "ask": "Which line goes up and down? Which way is horizontal?",
+    "right": "C; a line straight across",
+    "mistake": "Swaps the 2 words: writes B and draws a line down."
+   },
+   "steps": {
+    "goal": "We find: the vertical line. Then we draw a horizontal line.",
+    "steps": [
+     "Vertical is straight up and down. A slopes. B goes across.",
+     "C goes up and down. C is vertical.",
+     "Horizontal is straight across. Start on a corner of the grid.",
+     "So line C is vertical, and the new line goes straight across."
+    ],
+    "why": "Vertical goes up and down. Horizontal goes across.",
+    "say": [
+     "Vertical is up and down: C.",
+     "Horizontal is across.",
+     "I draw across."
+    ],
+    "answer": "Line C. A horizontal line goes straight across.",
+    "boxes": [
+     "C"
+    ],
+    "keep": [
+     {
+      "k": "own",
+      "marks": [
+       [
+        "x",
+        24,
+        39,
+        50,
+        50
+       ]
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "ring",
+        226,
+        20,
+        62,
+        128,
+        "r"
+       ]
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "ring",
+        226,
+        20,
+        62,
+        128,
+        "r"
+       ],
+       [
+        "dot",
+        402,
+        86,
+        "r"
+       ]
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "ring",
+        226,
+        20,
+        62,
+        128,
+        "r"
+       ],
+       [
+        "line",
+        402,
+        86,
+        522,
+        86,
+        "r"
+       ]
+      ]
+     }
+    ],
+    "pic": {
+     "first": true,
+     "see": []
+    }
+   },
+   "line": "Finds C (up and down) and draws a line straight across.",
+   "materials": "1 ruler, a string with a weight",
+   "show": [
+    "C"
+   ],
+   "draw": [
+    [
+     "line",
+     402,
+     86,
+     522,
+     86,
+     "r"
+    ]
+   ]
+  },
+  "ido-1": {
+   "item": "dict(wide=True, prompt=\"Which lines are vertical? Draw a vertical line.\", svg=__import__(\"defs._yb24\", fromlist=[\"hstack\"]).hstack(lineset([\"vs\", \"d\", \"v\"], box=90, gap=14), grid(5, 4, 40), gap=50), work=fr(\"Lines {B} and {B}\"), a=\"A and C; a line straight up and down\", notes=\"A and C go straight up and down. B slopes. To draw: start on a corner. Go straight down a grid line.\")",
+   "g": {
+    "intro": "In this problem we find vertical lines. Then we draw one.",
+    "teach": "Vertical lines go straight up and down. They can be long or short.",
+    "how": [
+     "Move a hand up and down.",
+     "A and C go straight up and down. B slopes.",
+     "Start on a corner of the grid.",
+     "Draw straight down on a grid line."
+    ],
+    "say": "*Vertical* lines / go straight up and down. | [A] and [C] are vertical. / I draw [down].",
+    "tier": "Choice of 2: show only A and B. Which one goes straight up and down?",
+    "watch": "Writing B. Response: “Is the top right above the bottom?”",
+    "concrete": [
+     "Hang a string with a weight: it is vertical.",
+     "Hold it next to A and C. They match.",
+     "Lay a ruler up and down on the grid. Draw along it."
+    ],
+    "visual": [
+     "Trace A and C with a finger.",
+     "Put a dot on a corner of the grid.",
+     "Go straight down a grid line."
+    ],
+    "words": "The top is right above the bottom: vertical.",
+    "best": [
+     {
+      "k": "shapes2d",
+      "shapes": [
+       "square"
+      ],
+      "task": {
+       "t": "way",
+       "items": [
+        "0 -0.45 0 0.45",
+        "-0.5 -0.9 0.5 0.9",
+        "0 -1 0 1"
+       ],
+       "want": "v"
+      }
+     },
+     {
+      "k": "sortcircles",
+      "items": [
+       "across",
+       "up and down"
+      ],
+      "rules": [
+       "horizontal",
+       "vertical"
+      ],
+      "task": {
+       "t": "sort",
+       "items": [
+        "small up line",
+        "slanted line",
+        "up line"
+       ],
+       "by": "hv",
+       "boxes": [
+        "vertical",
+        "horizontal",
+        "neither"
+       ],
+       "ans": 0,
+       "fin": "{A} and {C} are vertical",
+       "why": "Long or short, it does not matter.",
+       "echo": "<b>Vertical</b> goes up and down."
+      }
+     }
+    ]
+   },
+   "g3": {
+    "say": "I look for lines that go straight up and down. Then I draw one.",
+    "ask": "Is the top right above the bottom?",
+    "right": "A and C; a line straight up and down",
+    "mistake": "Writes B: a line that slopes is not vertical."
+   },
+   "steps": {
+    "goal": "We find: the vertical lines. Then we draw one.",
+    "steps": [
+     "Vertical means straight up and down. B slopes. No.",
+     "A and C go straight up and down. Yes.",
+     "Start on a corner of the grid.",
+     "So A and C are vertical, and the new line goes straight down."
+    ],
+    "why": "Vertical lines go straight up and down. They can be long or short.",
+    "say": [
+     "Vertical is up and down.",
+     "A and C are vertical.",
+     "I draw straight down."
+    ],
+    "answer": "A and C. A vertical line goes straight up and down.",
+    "boxes": [
+     "A",
+     "C"
+    ],
+    "keep": [
+     {
+      "k": "own",
+      "marks": [
+       [
+        "x",
+        128,
+        39,
+        50,
+        50
+       ]
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "ring",
+        18,
+        20,
+        62,
+        128,
+        "r"
+       ],
+       [
+        "ring",
+        226,
+        20,
+        62,
+        128,
+        "r"
+       ]
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "ring",
+        18,
+        20,
+        62,
+        128,
+        "r"
+       ],
+       [
+        "ring",
+        226,
+        20,
+        62,
+        128,
+        "r"
+       ],
+       [
+        "dot",
+        442,
+        46,
+        "r"
+       ]
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "ring",
+        18,
+        20,
+        62,
+        128,
+        "r"
+       ],
+       [
+        "ring",
+        226,
+        20,
+        62,
+        128,
+        "r"
+       ],
+       [
+        "line",
+        442,
+        46,
+        442,
+        166,
+        "r"
+       ]
+      ]
+     }
+    ],
+    "pic": {
+     "first": true,
+     "see": []
+    }
+   },
+   "materials": "1 ruler, a string with a weight",
+   "show": [
+    "A",
+    "C"
+   ],
+   "draw": [
+    [
+     "line",
+     442,
+     46,
+     442,
+     166,
+     "r"
+    ]
+   ]
+  }
+ }
+}

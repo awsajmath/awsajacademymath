@@ -21,10 +21,10 @@
   {
    "id": "PK_Match_pictures_and_objects-exit-1",
    "n": 1,
-   "prompt": "Find the card that matches. Say: “The ball matches the picture.”",
+   "prompt": "Find the card that matches. Say: “The ___ matches the picture.”",
    "kind": "text",
    "answer_line": "",
-   "read_aloud": "Say: \"Find the card that matches. Say: “The ball matches the picture.”\" Point to the picture.",
+   "read_aloud": "Say: \"Find the card that matches. Say: “The ___ matches the picture.”\" Point to the picture.",
    "ccss": "K.MD.B.3 (readiness)",
    "source_lesson": {
     "title": "Match pictures and objects",
@@ -37,10 +37,8 @@
    "inline_answer": true,
    "teacher": {
     "introduce": "Here is a ball. Find its picture card.",
-    "say": "“Find the card that matches. Say: The ball matches the picture.”",
-    "ell": "Frame: “The ___ matches the picture.”",
-    "tier2": "Allow the child to hold a real ball next to each card.",
-    "if_stuck": "Reteach the prerequisite: match 2 real objects first. Put a spoon next to a spoon: “Same.”"
+    "ell": "Students say: “The picture / shows the *same* thing. | The [ball] matches / the picture.”",
+    "tier2": "Show a real ball and 2 cards. Which card shows a ball?"
    }
   }
  ]

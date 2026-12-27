@@ -84,11 +84,11 @@
   },
   {
    "n": 10,
-   "say": "Count only the children who wrote 9.",
-   "ask": "How many children wrote 9 inches?",
+   "say": "Count each length and cross it off as you go.",
+   "ask": "How many are 6 inches?",
    "look_for": {
-    "right": "3 children",
-    "mistake": "Writing 4: all the children."
+    "right": "4: 1 · 5: 1 · 6: 3",
+    "mistake": "Writes 2 for 6: misses one of the three 6s."
    }
   },
   {
@@ -120,11 +120,11 @@
   },
   {
    "n": 14,
-   "say": "Count each length and cross it off as you go.",
-   "ask": "How many are 6 inches?",
+   "say": "Count only the children who wrote 9.",
+   "ask": "How many children wrote 9 inches?",
    "look_for": {
-    "right": "4: 1 · 5: 1 · 6: 3",
-    "mistake": "Writes 2 for 6: misses one of the three 6s."
+    "right": "3 children",
+    "mistake": "Writing 4: all the children."
    }
   },
   {

@@ -21,23 +21,25 @@
   {
    "id": "G4_Customary_length_and_weight-exit-1",
    "n": 1,
-   "prompt": "Complete. Use 1 foot = 12 inches and 1 pound = 16 ounces.",
-   "kind": "text",
-   "answer_line": "5 feet = ___ inches\n3 pounds = ___ ounces",
-   "read_aloud": "Say: \"Complete. Use 1 foot = 12 inches and 1 pound = 16 ounces.\"",
+   "prompt": "Complete the table. Then convert. 1 pound = 16 ounces.",
+   "kind": "number",
+   "answer_line": "5 pounds = ⟦80⟧ ounces",
+   "read_aloud": "Say: \"Complete the table. Then convert. 1 pound = 16 ounces.\" Point to the picture.",
    "ccss": "4.MD.A.1",
    "source_lesson": {
     "title": "Customary length and weight - inches, feet, yards, ounces and pounds",
     "url": "lessons/g4-customary-length-and-weight-inches-feet-yards-ounces-and-pounds/",
     "problem": "Exit 1"
    },
-   "answer": "60 · 48",
-   "answer_full": "60 · 48",
-   "work": "<p class=\"frame\">5 feet = <span class=\"box\"></span> inches</p><p class=\"frame\">3 pounds = <span class=\"box\"></span> ounces</p>",
+   "answer": "108 · 80",
+   "answer_full": "108 · 80",
+   "svg": "<svg data-write=\"1\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 356 138\" width=\"356\" height=\"138\"><rect x=\"3\" y=\"3\" width=\"130\" height=\"66\" fill=\"#dcebfa\" stroke=\"#222\" stroke-width=\"2.4\"/><text x=\"68.0\" y=\"46.0\" font-family=\"Andika, sans-serif\" font-size=\"27\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">feet</text><rect x=\"133\" y=\"3\" width=\"110\" height=\"66\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.4\"/><text x=\"188.0\" y=\"47.5\" font-family=\"Andika, sans-serif\" font-size=\"32\" font-weight=\"400\" fill=\"#222\" text-anchor=\"middle\">1</text><rect x=\"243\" y=\"3\" width=\"110\" height=\"66\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.4\"/><text x=\"298.0\" y=\"47.5\" font-family=\"Andika, sans-serif\" font-size=\"32\" font-weight=\"400\" fill=\"#222\" text-anchor=\"middle\">9</text><rect x=\"3\" y=\"69\" width=\"130\" height=\"66\" fill=\"#dcebfa\" stroke=\"#222\" stroke-width=\"2.4\"/><text x=\"68.0\" y=\"112.0\" font-family=\"Andika, sans-serif\" font-size=\"27\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">inches</text><rect x=\"133\" y=\"69\" width=\"110\" height=\"66\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.4\"/><text x=\"188.0\" y=\"113.5\" font-family=\"Andika, sans-serif\" font-size=\"32\" font-weight=\"400\" fill=\"#222\" text-anchor=\"middle\">12</text><rect x=\"243\" y=\"69\" width=\"110\" height=\"66\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.4\"/></svg>",
+   "work": "<p class=\"frame\">5 pounds = <span class=\"box\" data-an=\"80\"></span> ounces</p>",
+   "boxes": 3,
    "teacher": {
-    "introduce": "In this problem we change feet to inches and pounds to ounces.",
-    "ell": "Read each line aloud once.",
-    "tier2": "Allow a ruler to hold up against a door."
+    "introduce": "In this problem we fill in a table. Then we change pounds to ounces.",
+    "ell": "Students say: “Big to small: / I *multiply*. | 9 × 12 = [108] inches. / 5 × 16 = [80] ounces.”",
+    "tier2": "Exit: no change to the task. Read it aloud; answer by pointing or saying."
    }
   },
   {

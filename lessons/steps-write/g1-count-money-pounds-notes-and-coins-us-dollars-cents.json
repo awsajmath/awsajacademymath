@@ -256,21 +256,21 @@
   }
  },
  "youdo-5": {
-  "goal": "We find: how much money Amna and Ali have in all.",
+  "goal": "We find: how much money in all.",
   "steps": [
-   "Write 45 + 38 in columns.",
-   "Ones: 5 + 8 = 13. Write 3. Exchange 10 ones for 1 ten.",
-   "Tens: 4 + 3 + 1 = 8.",
-   "So they have QR 83 in all."
+   "Start with the biggest note: QR 50.",
+   "Count on: 60, 65, 66. Then 1 more.",
+   "So the total is QR 67."
   ],
-  "why": "10 ones make 1 ten. The new ten goes in the tens column.",
+  "why": "We count what each note is worth.",
   "say": [
-   "Ones: 13. Exchange.",
-   "Tens: 8.",
-   "They have QR 83."
+   "Biggest first.",
+   "Count on: 50, 60, 65, 66, 67.",
+   "It is QR 67."
   ],
-  "answer": "They have QR 83 in all.",
-  "keep": [{"k": "col", "op": "+", "rows": ["45", "38"], "ans": "??", "heads": true}, {"k": "col", "op": "+", "rows": ["45", "38"], "ans": "?3", "heads": true, "hi": [0], "carry": {"1": "1"}}, {"k": "col", "op": "+", "rows": ["45", "38"], "ans": "?3", "heads": true, "hi": [1], "carry": {"1": "1"}}, {"k": "col", "op": "+", "rows": ["45", "38"], "ans": "83", "heads": true, "carry": {"1": "1"}}]
+  "answer": "The total is QR 67.",
+  "keep": [{"k": "gk", "p": [["row", ["mon", ["n50"], {"lab": "50"}]]]}, {"k": "gk", "p": [["row", ["mon", ["n50"], {"lab": "50"}], ["mon", ["n10"], {"lab": "60"}], ["mon", ["n5"], {"lab": "65"}], ["mon", ["n1"], {"lab": "66"}], ["mon", ["n1"], {"lab": "?"}], {"gap": 18}]]}, [{"k": "gk", "p": [["row", ["mon", ["n50"], {"lab": "50"}], ["mon", ["n10"], {"lab": "60"}], ["mon", ["n5"], {"lab": "65"}], ["mon", ["n1"], {"lab": "66"}], ["mon", ["n1"], {"lab": "67"}], {"gap": 18}]]}, {"k": "gk", "p": [["eq", "{b:QR 67}", 36]]}]],
+  "pic": {"first": true, "see": []}
  },
  "youdo-6": {
   "asks": {"n": 4, "2": "Which is more: QR 16 or QR 15?"},

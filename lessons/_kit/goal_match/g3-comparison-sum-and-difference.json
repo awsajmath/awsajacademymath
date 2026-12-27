@@ -1,0 +1,499 @@
+{
+ "id": "G3_Comparison_sum_and_difference",
+ "module": "g3_comparison_sum_and_difference",
+ "gap": "No I Do shows a picture graph, and a quarter circle for 1 point is never taught. The exit uses only the bar graph of the I Do.",
+ "new": {
+  "ido-1": {
+   "item": "dict(prompt=\"How many points in all?\", svg=picgraph([\"Red\", \"Blue\", \"Green\"], [8, 10, 5], key=4, what=\"point\", per=4, lab_w=120, col=\"#5fb5ee\"), work=AN(fr(\"{B} + {B} + {B} = {B} points\"), \"8\", \"10\", \"5\", \"23\"), a=\"8 + 10 + 5 = 23 points\")",
+   "g": {
+    "intro": "In this problem we find a total from a picture graph.",
+    "teach": "1 circle is 4 points. Half a circle is 2. A quarter of a circle is 1.",
+    "how": [
+     "Red: 4 + 4 = 8.",
+     "Blue: 4 + 4 + 2 = 10.",
+     "Green: 4 + 1 = 5.",
+     "In all: 8 + 10 + 5 = 23."
+    ],
+    "say": "1 circle is 4 points. / A *quarter* is 1 point. / *In all* means add. | 8 + 10 + 5 = [23]. / [23] points in all.",
+    "tier": "Read the Red row first: 2 whole circles, 4 + 4 = 8.",
+    "watch": "Counting a quarter circle as 4. Response: “It is 1 of 4 equal parts of the circle. How many points?”",
+    "concrete": [
+     "Put 4 counters on each whole circle.",
+     "Put 2 counters on the half circle, 1 on the quarter.",
+     "Count each row: 8, 10, 5.",
+     "Push the rows together: 23."
+    ],
+    "visual": [
+     "Write 4 in each whole circle, 2 in the half, 1 in the quarter.",
+     "Write the total next to each row: 8, 10, 5.",
+     "Add the 3 totals."
+    ],
+    "words": "What is a whole circle? A half? A quarter? Then add.",
+    "best": [
+     {
+      "k": "picturegraph",
+      "mode": "picture",
+      "cats": [
+       "Red",
+       "Blue",
+       "Green"
+      ],
+      "vals": [
+       8,
+       10,
+       5
+      ],
+      "key": 4,
+      "unit": "points"
+     },
+     {
+      "k": "barchart",
+      "cats": [
+       "Red",
+       "Blue",
+       "Green"
+      ],
+      "vals": [
+       8,
+       10,
+       5
+      ],
+      "step": 2
+     },
+     {
+      "k": "datatable",
+      "cols": [
+       "Total"
+      ],
+      "rows": [
+       "Red",
+       "Blue",
+       "Green"
+      ],
+      "data": [
+       [
+        8
+       ],
+       [
+        10
+       ],
+       [
+        5
+       ]
+      ]
+     }
+    ]
+   },
+   "g3": {
+    "say": "First I read the key. Then I find each row. In all means add.",
+    "ask": "How many points is a quarter circle?",
+    "right": "8 + 10 + 5 = 23 points",
+    "mistake": "Counts circles, not points: writes 7 or 8."
+   },
+   "steps": {
+    "goal": "We find: how many points in all.",
+    "steps": [
+     "Read the key: 1 circle is 4 points. Half is 2. A quarter is 1.",
+     "Red: 4 + 4 = 8.",
+     "Blue: 4 + 4 + 2 = 10.",
+     "Green: 4 + 1 = 5.",
+     "So 8 + 10 + 5 = 23 points in all."
+    ],
+    "why": "In all means we put the 3 rows together.",
+    "say": [
+     "Red is 8.",
+     "Blue is 10.",
+     "Green is 5.",
+     "23 points in all."
+    ],
+    "answer": "8 + 10 + 5 = 23 points in all.",
+    "keep": [
+     {
+      "k": "own",
+      "marks": [
+       [
+        "ring",
+        34,
+        248,
+        350,
+        76
+       ]
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "t",
+        164,
+        46,
+        "4",
+        "k",
+        36
+       ],
+       [
+        "t",
+        236,
+        46,
+        "4",
+        "k",
+        36
+       ],
+       [
+        "t",
+        400,
+        46,
+        "8",
+        "r",
+        36
+       ]
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "t",
+        164,
+        126,
+        "4",
+        "k",
+        36
+       ],
+       [
+        "t",
+        236,
+        126,
+        "4",
+        "k",
+        36
+       ],
+       [
+        "t",
+        322,
+        126,
+        "2",
+        "k",
+        28
+       ],
+       [
+        "t",
+        400,
+        46,
+        "8",
+        "r",
+        36
+       ],
+       [
+        "t",
+        400,
+        126,
+        "10",
+        "r",
+        36
+       ]
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "t",
+        164,
+        206,
+        "4",
+        "k",
+        36
+       ],
+       [
+        "t",
+        248,
+        194,
+        "1",
+        "k",
+        24
+       ],
+       [
+        "t",
+        400,
+        46,
+        "8",
+        "r",
+        36
+       ],
+       [
+        "t",
+        400,
+        126,
+        "10",
+        "r",
+        36
+       ],
+       [
+        "t",
+        400,
+        206,
+        "5",
+        "r",
+        36
+       ]
+      ]
+     },
+     [
+      {
+       "k": "own",
+       "marks": [
+        [
+         "t",
+         400,
+         46,
+         "8",
+         "r",
+         36
+        ],
+        [
+         "t",
+         400,
+         126,
+         "10",
+         "r",
+         36
+        ],
+        [
+         "t",
+         400,
+         206,
+         "5",
+         "r",
+         36
+        ]
+       ],
+       "h": 230
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "8 + 10 + 5 = 23"
+       ]
+      }
+     ]
+    ],
+    "pic": {
+     "first": true,
+     "see": []
+    }
+   },
+   "materials": "counters, 1 paper circle cut into 4 equal parts"
+  },
+  "exit-1": {
+   "item": "dict(prompt=\"How many points in all?\", svg=picgraph([\"Red\", \"Blue\"], [12, 9], key=4, what=\"point\", per=4, lab_w=120), work=AN(fr(\"{B} points\"), \"21\"), a=\"12 + 9 = 21\")",
+   "g": {
+    "intro": "In this problem we find a total from a picture graph.",
+    "teach": "Red is 12. Blue is 4 + 4 + 1 = 9. 12 + 9 = 21.",
+    "how": [
+     "Read the key: 1 circle is 4 points.",
+     "Red: 4 + 4 + 4 = 12.",
+     "Blue: 4 + 4 + 1 = 9.",
+     "Add: 12 + 9 = 21."
+    ],
+    "say": "1 circle is 4 points. / *In all* means add. | 12 + 9 = [21]. / [21] points in all.",
+    "tier": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+    "watch": "Writing 24 (counts the quarter as 4). Response: “How much of the circle is there?”",
+    "concrete": [
+     "Put 4 counters on each whole circle, 1 on the quarter.",
+     "Count Red: 12. Count Blue: 9.",
+     "Put them together: 21."
+    ],
+    "visual": [
+     "Write 4 in each whole circle, 1 in the quarter.",
+     "Write 12 and 9 next to the rows.",
+     "Add."
+    ],
+    "words": "Read each row. Then add.",
+    "best": [
+     {
+      "k": "picturegraph",
+      "mode": "picture",
+      "cats": [
+       "Red",
+       "Blue"
+      ],
+      "vals": [
+       12,
+       9
+      ],
+      "key": 4,
+      "unit": "points"
+     },
+     {
+      "k": "barchart",
+      "cats": [
+       "Red",
+       "Blue"
+      ],
+      "vals": [
+       12,
+       9
+      ],
+      "step": 2
+     },
+     {
+      "k": "datatable",
+      "cols": [
+       "Total"
+      ],
+      "rows": [
+       "Red",
+       "Blue"
+      ],
+      "data": [
+       [
+        12
+       ],
+       [
+        9
+       ]
+      ]
+     }
+    ]
+   },
+   "g3": {
+    "say": "Do the exit ticket on your own.",
+    "ask": "What is 5 − 3? What is a quarter circle?",
+    "right": "1: 2 · 2: 21",
+    "mistake": "Writes 24 for 2: counts the quarter circle as 4 points."
+   },
+   "steps": {
+    "goal": "We find: how many points in all.",
+    "steps": [
+     "Read the key: 1 circle is 4 points. A quarter is 1.",
+     "Red: 4 + 4 + 4 = 12.",
+     "Blue: 4 + 4 + 1 = 9.",
+     "So 12 + 9 = 21 points in all."
+    ],
+    "why": "In all means we put the 2 rows together.",
+    "say": [
+     "Red is 12.",
+     "Blue is 9.",
+     "12 + 9 = 21."
+    ],
+    "answer": "12 + 9 = 21 points.",
+    "keep": [
+     {
+      "k": "own",
+      "marks": [
+       [
+        "ring",
+        34,
+        168,
+        350,
+        76
+       ]
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "t",
+        164,
+        46,
+        "4",
+        "k",
+        36
+       ],
+       [
+        "t",
+        236,
+        46,
+        "4",
+        "k",
+        36
+       ],
+       [
+        "t",
+        308,
+        46,
+        "4",
+        "k",
+        36
+       ]
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "t",
+        164,
+        46,
+        "4",
+        "k",
+        36
+       ],
+       [
+        "t",
+        236,
+        46,
+        "4",
+        "k",
+        36
+       ],
+       [
+        "t",
+        308,
+        46,
+        "4",
+        "k",
+        36
+       ],
+       [
+        "t",
+        164,
+        126,
+        "4",
+        "k",
+        36
+       ],
+       [
+        "t",
+        236,
+        126,
+        "4",
+        "k",
+        36
+       ],
+       [
+        "t",
+        320,
+        114,
+        "1",
+        "k",
+        24
+       ]
+      ]
+     },
+     [
+      {
+       "k": "own",
+       "marks": [],
+       "h": 190
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "12 + 9 = 21"
+       ]
+      }
+     ]
+    ],
+    "pic": {
+     "first": true,
+     "see": []
+    }
+   },
+   "line": "Reads 2 rows of a picture graph and adds: 21.",
+   "materials": "counters"
+  }
+ }
+}

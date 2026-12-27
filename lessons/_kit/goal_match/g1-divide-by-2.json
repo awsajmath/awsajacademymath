@@ -1,0 +1,825 @@
+{
+ "id": "G1_Divide_by_2",
+ "module": "g1_divide_by_2",
+ "gap": "The Exit was 16 ÷ 2, already in You Do 2, and never asked students to share. No I Do or You Do shared into 2 groups.",
+ "swap": [
+  [
+   "youdo-3",
+   "youdo-4"
+  ]
+ ],
+ "new": {
+  "ido-1": {
+   "item": "dict(wide=True, prompt=\"Share 10 counters onto 2 plates. Draw them.\", svg=uniq(empty_plates(2, r=90)), work=AN(fr(\"10 ÷ 2 = {B}\"), \"5\"), a=\"5 on each plate. 10 ÷ 2 = 5.\")",
+   "g": {
+    "intro": "In this problem we share onto 2 plates.",
+    "teach": "Give 1 to each plate in turn. Each plate gets the same number.",
+    "how": [
+     "Draw 1 dot on each plate.",
+     "Do it again until you draw 10.",
+     "Count 1 plate: 5."
+    ],
+    "say": "*Divide* is / sharing equally. | 10 shared by 2 / is [5] each. / 10 ÷ 2 = [5].",
+    "tier": "Smaller: share 4 onto 2 plates first (2 each). Then 10.",
+    "watch": "Unequal plates. Response: “Are the groups equal?”",
+    "concrete": [
+     "Put out 2 plates.",
+     "Deal 10 counters one at a time: 1 for you, 1 for you.",
+     "Count 1 plate."
+    ],
+    "visual": [
+     "Point to the 2 plates.",
+     "Draw 1 dot on each plate, again and again, until 10.",
+     "Count the dots on 1 plate."
+    ],
+    "words": "Share equally. Each gets 5.",
+    "best": [
+     {
+      "k": "sharemat",
+      "total": 10,
+      "groups": 2,
+      "mode": "share"
+     },
+     {
+      "k": "equalgroups",
+      "groups": 2,
+      "each": 5,
+      "total": "?",
+      "answer": 10
+     },
+     {
+      "k": "array",
+      "rows": 2,
+      "cols": 5
+     }
+    ]
+   },
+   "g3": {
+    "say": "Give 1 to each plate, again and again.",
+    "ask": "How many are on each plate?",
+    "right": "5 on each plate. 10 ÷ 2 = 5.",
+    "mistake": "Puts more on one plate than the other."
+   },
+   "steps": {
+    "goal": "We find: how many on each plate when we share 10 onto 2 plates.",
+    "steps": [
+     "Draw 1 dot on each plate.",
+     "Do it again and again. Stop at 10 dots.",
+     "Count 1 plate: 5.",
+     "So there are 5 on each plate. 10 ÷ 2 = 5."
+    ],
+    "why": "5 + 5 = 10, so each of the 2 plates gets 5.",
+    "say": [
+     "Divide is sharing equally.",
+     "10 shared by 2 is 5 each.",
+     "10 ÷ 2 = 5."
+    ],
+    "answer": "There are 5 on each plate. 10 ÷ 2 = 5.",
+    "keep": [
+     {
+      "k": "own",
+      "marks": [
+       [
+        "paint",
+        "M59 58a11 11 0 1 0 22 0a11 11 0 1 0 -22 0Z",
+        "r"
+       ],
+       [
+        "paint",
+        "M269 58a11 11 0 1 0 22 0a11 11 0 1 0 -22 0Z",
+        "r"
+       ]
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "paint",
+        "M59 58a11 11 0 1 0 22 0a11 11 0 1 0 -22 0Z",
+        "r"
+       ],
+       [
+        "paint",
+        "M89 58a11 11 0 1 0 22 0a11 11 0 1 0 -22 0Z",
+        "r"
+       ],
+       [
+        "paint",
+        "M119 58a11 11 0 1 0 22 0a11 11 0 1 0 -22 0Z",
+        "r"
+       ],
+       [
+        "paint",
+        "M74 88a11 11 0 1 0 22 0a11 11 0 1 0 -22 0Z",
+        "r"
+       ],
+       [
+        "paint",
+        "M104 88a11 11 0 1 0 22 0a11 11 0 1 0 -22 0Z",
+        "r"
+       ],
+       [
+        "paint",
+        "M269 58a11 11 0 1 0 22 0a11 11 0 1 0 -22 0Z",
+        "r"
+       ],
+       [
+        "paint",
+        "M299 58a11 11 0 1 0 22 0a11 11 0 1 0 -22 0Z",
+        "r"
+       ],
+       [
+        "paint",
+        "M329 58a11 11 0 1 0 22 0a11 11 0 1 0 -22 0Z",
+        "r"
+       ],
+       [
+        "paint",
+        "M284 88a11 11 0 1 0 22 0a11 11 0 1 0 -22 0Z",
+        "r"
+       ],
+       [
+        "paint",
+        "M314 88a11 11 0 1 0 22 0a11 11 0 1 0 -22 0Z",
+        "r"
+       ]
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "paint",
+        "M59 58a11 11 0 1 0 22 0a11 11 0 1 0 -22 0Z",
+        "r"
+       ],
+       [
+        "paint",
+        "M89 58a11 11 0 1 0 22 0a11 11 0 1 0 -22 0Z",
+        "r"
+       ],
+       [
+        "paint",
+        "M119 58a11 11 0 1 0 22 0a11 11 0 1 0 -22 0Z",
+        "r"
+       ],
+       [
+        "paint",
+        "M74 88a11 11 0 1 0 22 0a11 11 0 1 0 -22 0Z",
+        "r"
+       ],
+       [
+        "paint",
+        "M104 88a11 11 0 1 0 22 0a11 11 0 1 0 -22 0Z",
+        "r"
+       ],
+       [
+        "paint",
+        "M269 58a11 11 0 1 0 22 0a11 11 0 1 0 -22 0Z",
+        "r"
+       ],
+       [
+        "paint",
+        "M299 58a11 11 0 1 0 22 0a11 11 0 1 0 -22 0Z",
+        "r"
+       ],
+       [
+        "paint",
+        "M329 58a11 11 0 1 0 22 0a11 11 0 1 0 -22 0Z",
+        "r"
+       ],
+       [
+        "paint",
+        "M284 88a11 11 0 1 0 22 0a11 11 0 1 0 -22 0Z",
+        "r"
+       ],
+       [
+        "paint",
+        "M314 88a11 11 0 1 0 22 0a11 11 0 1 0 -22 0Z",
+        "r"
+       ],
+       [
+        "ring",
+        52,
+        38,
+        96,
+        70,
+        "b"
+       ]
+      ]
+     },
+     [
+      {
+       "k": "own",
+       "marks": [
+        [
+         "paint",
+         "M59 58a11 11 0 1 0 22 0a11 11 0 1 0 -22 0Z",
+         "r"
+        ],
+        [
+         "paint",
+         "M89 58a11 11 0 1 0 22 0a11 11 0 1 0 -22 0Z",
+         "r"
+        ],
+        [
+         "paint",
+         "M119 58a11 11 0 1 0 22 0a11 11 0 1 0 -22 0Z",
+         "r"
+        ],
+        [
+         "paint",
+         "M74 88a11 11 0 1 0 22 0a11 11 0 1 0 -22 0Z",
+         "r"
+        ],
+        [
+         "paint",
+         "M104 88a11 11 0 1 0 22 0a11 11 0 1 0 -22 0Z",
+         "r"
+        ],
+        [
+         "paint",
+         "M269 58a11 11 0 1 0 22 0a11 11 0 1 0 -22 0Z",
+         "r"
+        ],
+        [
+         "paint",
+         "M299 58a11 11 0 1 0 22 0a11 11 0 1 0 -22 0Z",
+         "r"
+        ],
+        [
+         "paint",
+         "M329 58a11 11 0 1 0 22 0a11 11 0 1 0 -22 0Z",
+         "r"
+        ],
+        [
+         "paint",
+         "M284 88a11 11 0 1 0 22 0a11 11 0 1 0 -22 0Z",
+         "r"
+        ],
+        [
+         "paint",
+         "M314 88a11 11 0 1 0 22 0a11 11 0 1 0 -22 0Z",
+         "r"
+        ]
+       ]
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "eq",
+         "10 ÷ 2 = {b:5}",
+         36
+        ]
+       ]
+      }
+     ]
+    ],
+    "pic": {
+     "first": true,
+     "see": []
+    }
+   },
+   "draw": [
+    [
+     "paint",
+     "M59 58a11 11 0 1 0 22 0a11 11 0 1 0 -22 0Z",
+     "r"
+    ],
+    [
+     "paint",
+     "M89 58a11 11 0 1 0 22 0a11 11 0 1 0 -22 0Z",
+     "r"
+    ],
+    [
+     "paint",
+     "M119 58a11 11 0 1 0 22 0a11 11 0 1 0 -22 0Z",
+     "r"
+    ],
+    [
+     "paint",
+     "M74 88a11 11 0 1 0 22 0a11 11 0 1 0 -22 0Z",
+     "r"
+    ],
+    [
+     "paint",
+     "M104 88a11 11 0 1 0 22 0a11 11 0 1 0 -22 0Z",
+     "r"
+    ],
+    [
+     "paint",
+     "M269 58a11 11 0 1 0 22 0a11 11 0 1 0 -22 0Z",
+     "r"
+    ],
+    [
+     "paint",
+     "M299 58a11 11 0 1 0 22 0a11 11 0 1 0 -22 0Z",
+     "r"
+    ],
+    [
+     "paint",
+     "M329 58a11 11 0 1 0 22 0a11 11 0 1 0 -22 0Z",
+     "r"
+    ],
+    [
+     "paint",
+     "M284 88a11 11 0 1 0 22 0a11 11 0 1 0 -22 0Z",
+     "r"
+    ],
+    [
+     "paint",
+     "M314 88a11 11 0 1 0 22 0a11 11 0 1 0 -22 0Z",
+     "r"
+    ]
+   ],
+   "materials": "10 counters, 2 plates"
+  },
+  "youdo-1": {
+   "item": "dict(stars=1, wide=True, prompt=\"Draw jumps of 2 from 0 to 18. Count the jumps.\", svg=uniq(jline(18, 2, 0, w=560)).replace('<svg ', '<svg data-write=\"1\" ', 1), work=AN(fr(\"18 ÷ 2 = {B}\"), \"9\"), a=\"9 jumps. 18 ÷ 2 = 9.\")",
+   "g": {
+    "intro": "In this problem we draw jumps of 2.",
+    "teach": "Each jump is 1 group of 2. Count the jumps, not the numbers.",
+    "how": [
+     "Start at 0.",
+     "Jump 2 each time: 2, 4, 6, 8 ... 18.",
+     "Count the jumps: 9.",
+     "Write 18 ÷ 2 = 9."
+    ],
+    "say": "Each jump is / *1 group of 2*. | [9] jumps of 2 / make 18. / 18 ÷ 2 = [9].",
+    "tier": "Smaller: jumps of 2 to 8 first (4 jumps). Then to 18.",
+    "watch": "Counting the numbers. Response: “Count the jumps.”",
+    "concrete": [
+     "Put a counter on 0 on your desk number line, 0 to 18.",
+     "Move it in jumps of 2 to 18.",
+     "Count the jumps."
+    ],
+    "visual": [
+     "Draw jumps of 2 from 0 to 18.",
+     "Count the jumps."
+    ],
+    "words": "9 jumps of 2 make 18.",
+    "best": [
+     {
+      "k": "numberline",
+      "from": 0,
+      "to": 18,
+      "step": 1,
+      "labels": [
+       0,
+       2,
+       4,
+       6,
+       8,
+       10,
+       12,
+       14,
+       16,
+       18
+      ],
+      "jumps": []
+     },
+     {
+      "k": "equalgroups",
+      "groups": "?",
+      "each": 2,
+      "total": 18,
+      "answer": 9
+     },
+     {
+      "k": "countingstick",
+      "step": 2,
+      "hide": true
+     }
+    ]
+   },
+   "g3": {
+    "say": "Each jump is 2.",
+    "ask": "How many jumps of 2 make 18?",
+    "right": "9 jumps. 18 ÷ 2 = 9.",
+    "mistake": "Writes 18: reads the end number, not the jumps."
+   },
+   "steps": {
+    "goal": "We find: 18 ÷ 2 = ?",
+    "steps": [
+     "Start at 0.",
+     "Draw jumps of 2: 2, 4, 6, 8, 10.",
+     "Keep jumping: 12, 14, 16, 18.",
+     "Count the jumps: 9.",
+     "So there are 9 jumps. 18 ÷ 2 = 9."
+    ],
+    "why": "9 jumps of 2 land on 18. 9 × 2 = 18.",
+    "say": [
+     "Each jump is 1 group of 2.",
+     "9 jumps of 2 make 18.",
+     "18 ÷ 2 = 9."
+    ],
+    "answer": "There are 9 jumps. 18 ÷ 2 = 9."
+   },
+   "materials": "number line 0 to 18, 1 counter"
+  },
+  "exit-0": {
+   "item": "dict(wide=True, prompt=\"Put 20 in groups of 2. Draw or jump. Then share 16 onto 2 plates.\", svg=uniq(empty_plates(2, r=92)), work=AN(frs(\"20 ÷ 2 = {B}\", \"16 ÷ 2 = {B}\"), \"10\", \"8\"), a=\"20 ÷ 2 = 10 · 16 ÷ 2 = 8\")",
+   "g": {
+    "intro": "In this problem we divide by 2 in both ways.",
+    "teach": "Groups of 2: how many groups? Share onto 2 plates: how many on each plate? We write ÷ 2 for both.",
+    "how": [
+     "Draw 20 dots or jump in 2s to 20.",
+     "Count the groups of 2: 10.",
+     "Share 16: 1 for you, 1 for you.",
+     "Count 1 plate: 8."
+    ],
+    "say": "Groups of 2: / 20 ÷ 2 = [10] groups. | I *share* 16. / 16 ÷ 2 = [8] on each plate.",
+    "tier": "Give 20 counters, then 16 counters and 2 plates.",
+    "watch": "Writing 14 for 16 ÷ 2 (takes away 2). Response: “Share all 16. Is it the same on each plate?”",
+    "concrete": [
+     "Put 20 counters in pairs. Count the pairs: 10.",
+     "Deal 16 counters onto 2 plates.",
+     "Count 1 plate: 8."
+    ],
+    "visual": [
+     "Draw 20 dots. Ring 2 at a time.",
+     "Draw dots on the 2 plates, 1 at a time, up to 16."
+    ],
+    "words": "Groups of 2: how many groups? 2 plates: how many on each?",
+    "best": [
+     {
+      "k": "equalgroups",
+      "groups": 10,
+      "each": 2,
+      "total": 20
+     },
+     {
+      "k": "sharemat",
+      "total": 16,
+      "groups": 2,
+      "mode": "share"
+     },
+     {
+      "k": "numberline",
+      "from": 0,
+      "to": 20,
+      "labels": [
+       0,
+       2,
+       4,
+       6,
+       8,
+       10,
+       12,
+       14,
+       16,
+       18,
+       20
+      ],
+      "jumps": [
+       [
+        0,
+        2,
+        "2"
+       ],
+       [
+        2,
+        4,
+        "2"
+       ],
+       [
+        4,
+        6,
+        "2"
+       ],
+       [
+        6,
+        8,
+        "2"
+       ],
+       [
+        8,
+        10,
+        "2"
+       ],
+       [
+        10,
+        12,
+        "2"
+       ],
+       [
+        12,
+        14,
+        "2"
+       ],
+       [
+        14,
+        16,
+        "2"
+       ],
+       [
+        16,
+        18,
+        "2"
+       ],
+       [
+        18,
+        20,
+        "2"
+       ]
+      ]
+     }
+    ]
+   },
+   "g3": {
+    "say": "Show me what you learned today on your own.",
+    "ask": "How many groups of 2? How many on each plate?",
+    "right": "10 groups · 8 on each plate",
+    "mistake": "Writes 14 for 16 ÷ 2: takes away 2."
+   },
+   "steps": {
+    "goal": "We find: 20 ÷ 2 with groups of 2. Then 16 ÷ 2 with sharing.",
+    "steps": [
+     "Put 20 in groups of 2.",
+     "Count the groups: 10. 20 ÷ 2 = 10.",
+     "Share 16 onto 2 plates, 1 at a time.",
+     "So there are 8 on each plate. 16 ÷ 2 = 8."
+    ],
+    "why": "10 groups of 2 make 20. 2 groups of 8 make 16.",
+    "say": [
+     "Groups of 2: 10 groups.",
+     "Share onto 2 plates.",
+     "8 on each plate."
+    ],
+    "answer": "20 ÷ 2 = 10 and 16 ÷ 2 = 8.",
+    "keep": [
+     {
+      "k": "arr",
+      "r": 2,
+      "c": 10,
+      "as": "dot",
+      "hc": [
+       0,
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9
+      ]
+     },
+     [
+      {
+       "k": "arr",
+       "r": 2,
+       "c": 10,
+       "as": "dot",
+       "cuts": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+       ],
+       "h": 150
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "eq",
+         "20 ÷ 2 = {b:10} groups",
+         36
+        ]
+       ]
+      }
+     ],
+     {
+      "k": "own",
+      "marks": [
+       [
+        "paint",
+        "M47 60.400000000000006a10 10 0 1 0 20 0a10 10 0 1 0 -20 0Z",
+        "r"
+       ],
+       [
+        "paint",
+        "M77 60.400000000000006a10 10 0 1 0 20 0a10 10 0 1 0 -20 0Z",
+        "r"
+       ],
+       [
+        "paint",
+        "M107 60.400000000000006a10 10 0 1 0 20 0a10 10 0 1 0 -20 0Z",
+        "r"
+       ],
+       [
+        "paint",
+        "M261 60.400000000000006a10 10 0 1 0 20 0a10 10 0 1 0 -20 0Z",
+        "r"
+       ],
+       [
+        "paint",
+        "M291 60.400000000000006a10 10 0 1 0 20 0a10 10 0 1 0 -20 0Z",
+        "r"
+       ],
+       [
+        "paint",
+        "M321 60.400000000000006a10 10 0 1 0 20 0a10 10 0 1 0 -20 0Z",
+        "r"
+       ]
+      ]
+     },
+     [
+      {
+       "k": "own",
+       "marks": [
+        [
+         "paint",
+         "M47 60.400000000000006a10 10 0 1 0 20 0a10 10 0 1 0 -20 0Z",
+         "r"
+        ],
+        [
+         "paint",
+         "M77 60.400000000000006a10 10 0 1 0 20 0a10 10 0 1 0 -20 0Z",
+         "r"
+        ],
+        [
+         "paint",
+         "M107 60.400000000000006a10 10 0 1 0 20 0a10 10 0 1 0 -20 0Z",
+         "r"
+        ],
+        [
+         "paint",
+         "M137 60.400000000000006a10 10 0 1 0 20 0a10 10 0 1 0 -20 0Z",
+         "r"
+        ],
+        [
+         "paint",
+         "M47 88.4a10 10 0 1 0 20 0a10 10 0 1 0 -20 0Z",
+         "r"
+        ],
+        [
+         "paint",
+         "M77 88.4a10 10 0 1 0 20 0a10 10 0 1 0 -20 0Z",
+         "r"
+        ],
+        [
+         "paint",
+         "M107 88.4a10 10 0 1 0 20 0a10 10 0 1 0 -20 0Z",
+         "r"
+        ],
+        [
+         "paint",
+         "M137 88.4a10 10 0 1 0 20 0a10 10 0 1 0 -20 0Z",
+         "r"
+        ],
+        [
+         "paint",
+         "M261 60.400000000000006a10 10 0 1 0 20 0a10 10 0 1 0 -20 0Z",
+         "r"
+        ],
+        [
+         "paint",
+         "M291 60.400000000000006a10 10 0 1 0 20 0a10 10 0 1 0 -20 0Z",
+         "r"
+        ],
+        [
+         "paint",
+         "M321 60.400000000000006a10 10 0 1 0 20 0a10 10 0 1 0 -20 0Z",
+         "r"
+        ],
+        [
+         "paint",
+         "M351 60.400000000000006a10 10 0 1 0 20 0a10 10 0 1 0 -20 0Z",
+         "r"
+        ],
+        [
+         "paint",
+         "M261 88.4a10 10 0 1 0 20 0a10 10 0 1 0 -20 0Z",
+         "r"
+        ],
+        [
+         "paint",
+         "M291 88.4a10 10 0 1 0 20 0a10 10 0 1 0 -20 0Z",
+         "r"
+        ],
+        [
+         "paint",
+         "M321 88.4a10 10 0 1 0 20 0a10 10 0 1 0 -20 0Z",
+         "r"
+        ],
+        [
+         "paint",
+         "M351 88.4a10 10 0 1 0 20 0a10 10 0 1 0 -20 0Z",
+         "r"
+        ]
+       ]
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "eq",
+         "16 ÷ 2 = {b:8} on each plate",
+         36
+        ]
+       ]
+      }
+     ]
+    ],
+    "pic": {
+     "first": true,
+     "see": []
+    }
+   },
+   "line": "10 groups and 8 on each plate: groups of 2 and sharing into 2.",
+   "materials": "20 counters, 2 paper plates",
+   "draw": [
+    [
+     "paint",
+     "M47 60.400000000000006a10 10 0 1 0 20 0a10 10 0 1 0 -20 0Z",
+     "r"
+    ],
+    [
+     "paint",
+     "M77 60.400000000000006a10 10 0 1 0 20 0a10 10 0 1 0 -20 0Z",
+     "r"
+    ],
+    [
+     "paint",
+     "M107 60.400000000000006a10 10 0 1 0 20 0a10 10 0 1 0 -20 0Z",
+     "r"
+    ],
+    [
+     "paint",
+     "M137 60.400000000000006a10 10 0 1 0 20 0a10 10 0 1 0 -20 0Z",
+     "r"
+    ],
+    [
+     "paint",
+     "M47 88.4a10 10 0 1 0 20 0a10 10 0 1 0 -20 0Z",
+     "r"
+    ],
+    [
+     "paint",
+     "M77 88.4a10 10 0 1 0 20 0a10 10 0 1 0 -20 0Z",
+     "r"
+    ],
+    [
+     "paint",
+     "M107 88.4a10 10 0 1 0 20 0a10 10 0 1 0 -20 0Z",
+     "r"
+    ],
+    [
+     "paint",
+     "M137 88.4a10 10 0 1 0 20 0a10 10 0 1 0 -20 0Z",
+     "r"
+    ],
+    [
+     "paint",
+     "M261 60.400000000000006a10 10 0 1 0 20 0a10 10 0 1 0 -20 0Z",
+     "r"
+    ],
+    [
+     "paint",
+     "M291 60.400000000000006a10 10 0 1 0 20 0a10 10 0 1 0 -20 0Z",
+     "r"
+    ],
+    [
+     "paint",
+     "M321 60.400000000000006a10 10 0 1 0 20 0a10 10 0 1 0 -20 0Z",
+     "r"
+    ],
+    [
+     "paint",
+     "M351 60.400000000000006a10 10 0 1 0 20 0a10 10 0 1 0 -20 0Z",
+     "r"
+    ],
+    [
+     "paint",
+     "M261 88.4a10 10 0 1 0 20 0a10 10 0 1 0 -20 0Z",
+     "r"
+    ],
+    [
+     "paint",
+     "M291 88.4a10 10 0 1 0 20 0a10 10 0 1 0 -20 0Z",
+     "r"
+    ],
+    [
+     "paint",
+     "M321 88.4a10 10 0 1 0 20 0a10 10 0 1 0 -20 0Z",
+     "r"
+    ],
+    [
+     "paint",
+     "M351 88.4a10 10 0 1 0 20 0a10 10 0 1 0 -20 0Z",
+     "r"
+    ]
+   ]
+  }
+ }
+}

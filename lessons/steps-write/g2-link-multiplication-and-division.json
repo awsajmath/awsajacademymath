@@ -230,21 +230,23 @@
   "keep": [0, 1, {"k": "gk", "p": [["row", ["b10", 0, 2, 0, {}], ["b10", 0, 2, 0, {}], ["b10", 0, 2, 0, {}], ["b10", 0, 2, 0, {}], {"gap": 30}], ["eq", "8 tens ÷ 4 = 2 tens", 32]]}, {"k": "gk", "p": [["row", ["b10", 0, 2, 0, {"lab": "20"}], ["b10", 0, 2, 0, {"lab": "20"}], ["b10", 0, 2, 0, {"lab": "20"}], ["b10", 0, 2, 0, {"lab": "20"}], {"gap": 30}], ["eq", "80 ÷ 4 = {b:20}", 38], ["opt", ["a) 2", "b) 20", "c) 200", "d) 320"], {}]]}]
  },
  "wedo-2": {
-  "goal": "We decide: is 240 ÷ 80 = 30?",
+  "asks": {"n": 4, "1": "160 is 16 tens. What is 16 tens ÷ 4?"},
+  "goal": "We decide: is 160 ÷ 4 = 4 true or false?",
   "steps": [
-   "24 ÷ 8 = 3.",
-   "240 is 24 tens. 80 is 8 tens.",
-   "24 tens has 3 groups of 8 tens: 80, 160, 240.",
-   "So circle False. 240 ÷ 80 = 3, not 30."
+   "Use a fact you know: 16 ÷ 4 = 4.",
+   "160 is 16 tens. 16 tens ÷ 4 = 4 tens.",
+   "4 tens is 40, not 4.",
+   "So circle False. 160 ÷ 4 = 40."
   ],
-  "why": "Both numbers are tens, and the number of groups stays the same.",
+  "why": "We share 16 tens, not 16 ones. Each group gets 4 tens.",
   "say": [
-   "24 ÷ 8 = 3.",
-   "24 tens ÷ 8 tens = 3.",
-   "240 ÷ 80 = 3."
+   "16 ÷ 4 = 4.",
+   "16 tens ÷ 4 = 4 tens.",
+   "160 ÷ 4 = 40. False."
   ],
-  "answer": "False. 24 ÷ 8 = 3 and 240 ÷ 80 = 3.",
-  "keep": [{"k": "gk", "p": [["grp", 3, 8, {"k": "ring"}], ["eq", "24 ÷ 8 = 3", 38]]}, 1, {"k": "gk", "p": [["row", ["b10", 0, 8, 0, {"lab": "80"}], ["b10", 0, 8, 0, {"lab": "160"}], ["b10", 0, 8, 0, {"lab": "240"}], {"gap": 30}]]}, {"k": "gk", "p": [["row", ["b10", 0, 8, 0, {"lab": "80"}], ["b10", 0, 8, 0, {"lab": "80"}], ["b10", 0, 8, 0, {"lab": "80"}], {"gap": 30}], ["eq", "240 ÷ 80 = {b:3}", 38], ["opt", ["True", "False"], {}]]}]
+  "answer": "False. 16 ÷ 4 = 4 and 160 ÷ 4 = 40.",
+  "keep": [[{"k": "grp", "n": 4, "each": 4}, {"k": "eq", "rows": ["16 ÷ 4 = 4"]}], {"k": "gk", "p": [["col", ["b10", 0, 4, 0, {}], ["b10", 0, 4, 0, {}], ["b10", 0, 4, 0, {}], ["b10", 0, 4, 0, {}]], ["eq", "16 tens ÷ 4 = {b:4 tens}", 34]]}, {"k": "gk", "p": [["b10", 0, 4, 0, {}], ["eq", "4 tens = {b:40}", 40]]}, {"k": "gk", "p": [["eq", "160 ÷ 4 = {b:40}", 42], ["opt", ["True", ["False", "now"]], {"per": 4}]]}],
+  "pic": {"first": true, "see": []}
  },
  "youdo-1": {
   "goal": "We find: 5 × 40 = ? and 50 × 4 = ?",
@@ -315,37 +317,22 @@
   "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["2 × ? = ?"]}]]], "write": [[{"k": "own", "marks": [["paint", "M168 72a42 42 0 1 0 84 0a42 42 0 1 0 -84 0z", "y"], ["t", 210, 72, "10", "k", 36], ["paint", "M278 72a42 42 0 1 0 84 0a42 42 0 1 0 -84 0z", "y"], ["t", 320, 72, "10", "k", 36], ["paint", "M388 72a42 42 0 1 0 84 0a42 42 0 1 0 -84 0z", "y"], ["t", 430, 72, "10", "k", 36], ["paint", "M168 178a42 42 0 1 0 84 0a42 42 0 1 0 -84 0z", "y"], ["t", 210, 178, "10", "k", 36], ["paint", "M278 178a42 42 0 1 0 84 0a42 42 0 1 0 -84 0z", "y"], ["t", 320, 178, "10", "k", 36], ["paint", "M388 178a42 42 0 1 0 84 0a42 42 0 1 0 -84 0z", "y"], ["t", 430, 178, "10", "k", 36]]}, {"k": "eq", "rows": ["2 × ? = ?"]}], [{"k": "own", "marks": [["paint", "M168 72a42 42 0 1 0 84 0a42 42 0 1 0 -84 0z", "y"], ["t", 210, 72, "10", "k", 36], ["paint", "M278 72a42 42 0 1 0 84 0a42 42 0 1 0 -84 0z", "y"], ["t", 320, 72, "10", "k", 36], ["paint", "M388 72a42 42 0 1 0 84 0a42 42 0 1 0 -84 0z", "y"], ["t", 430, 72, "10", "k", 36], ["paint", "M168 178a42 42 0 1 0 84 0a42 42 0 1 0 -84 0z", "y"], ["t", 210, 178, "10", "k", 36], ["paint", "M278 178a42 42 0 1 0 84 0a42 42 0 1 0 -84 0z", "y"], ["t", 320, 178, "10", "k", 36], ["paint", "M388 178a42 42 0 1 0 84 0a42 42 0 1 0 -84 0z", "y"], ["t", 430, 178, "10", "k", 36], ["t", 511.3, 72.8, "30", "k", 30], ["t", 511.3, 179.3, "60", "k", 30]]}, {"k": "eq", "rows": ["2 × 30 = ?"]}], [{"k": "own", "marks": [["paint", "M168 72a42 42 0 1 0 84 0a42 42 0 1 0 -84 0z", "y"], ["t", 210, 72, "10", "k", 36], ["paint", "M278 72a42 42 0 1 0 84 0a42 42 0 1 0 -84 0z", "y"], ["t", 320, 72, "10", "k", 36], ["paint", "M388 72a42 42 0 1 0 84 0a42 42 0 1 0 -84 0z", "y"], ["t", 430, 72, "10", "k", 36], ["paint", "M168 178a42 42 0 1 0 84 0a42 42 0 1 0 -84 0z", "y"], ["t", 210, 178, "10", "k", 36], ["paint", "M278 178a42 42 0 1 0 84 0a42 42 0 1 0 -84 0z", "y"], ["t", 320, 178, "10", "k", 36], ["paint", "M388 178a42 42 0 1 0 84 0a42 42 0 1 0 -84 0z", "y"], ["t", 430, 178, "10", "k", 36]]}, {"k": "eq", "rows": ["2 × 30 = 60"]}], [{"k": "own", "marks": [["paint", "M168 72a42 42 0 1 0 84 0a42 42 0 1 0 -84 0z", "y"], ["t", 210, 72, "10", "k", 36], ["paint", "M278 72a42 42 0 1 0 84 0a42 42 0 1 0 -84 0z", "y"], ["t", 320, 72, "10", "k", 36], ["paint", "M388 72a42 42 0 1 0 84 0a42 42 0 1 0 -84 0z", "y"], ["t", 430, 72, "10", "k", 36], ["paint", "M168 178a42 42 0 1 0 84 0a42 42 0 1 0 -84 0z", "y"], ["t", 210, 178, "10", "k", 36], ["paint", "M278 178a42 42 0 1 0 84 0a42 42 0 1 0 -84 0z", "y"], ["t", 320, 178, "10", "k", 36], ["paint", "M388 178a42 42 0 1 0 84 0a42 42 0 1 0 -84 0z", "y"], ["t", 430, 178, "10", "k", 36]]}, {"k": "eq", "rows": ["2 × 30 = 60", "60 ÷ 2 = 30"]}]]}
  },
  "ido-1": {
-  "asks": {"n": 4, "2": "Share 12 tens into 3 rows. How many tens in each?"},
   "goal": "We find: 3 × 40 and 120 ÷ 3.",
   "steps": [
-   "1 row is 4 tens. That is 40.",
-   "3 rows: 40, 80, 120. 3 × 40 = 120.",
+   "Use the fact: 3 × 4 = 12.",
+   "3 × 4 tens = 12 tens. So 3 × 40 = 120.",
    "Share 12 tens into 3 rows. Each row has 4 tens.",
    "So 3 × 40 = 120 and 120 ÷ 3 = 40."
   ],
-  "why": "Division undoes multiplication. The same 12 tens show both facts.",
+  "why": "The fact is the same, but each counter is 10. Division undoes multiplication.",
   "say": [
-   "3 groups of 40 is 120.",
-   "120 ÷ 3 = 40.",
-   "12 tens in 3 rows."
+   "3 × 4 = 12.",
+   "3 × 4 tens = 12 tens.",
+   "120 ÷ 3 = 40."
   ],
   "answer": "3 × 40 = 120 and 120 ÷ 3 = 40.",
-  "pic": {
-   "fp": "zg6jsa",
-   "make": [
-    ["Take ten rods. Put down 1 row of 4 rods. 4 tens is 40.", {"k": "gk", "p": [["row", ["b10", 0, 4, 0, {"lab": "40"}], {"gap": 60}]]}],
-    ["Make 3 rows of 4 rods. This is 3 × 40. Count on in 40s: 40, 80, and one more row.", {"k": "gk", "p": [["row", ["b10", 0, 4, 0, {"lab": "40"}], {"gap": 60}], ["row", ["b10", 0, 4, 0, {"lab": "80"}], {"gap": 60}], ["row", ["b10", 0, 4, 0, {"lab": "?"}], {"gap": 60}]]}],
-    ["Push all 12 rods together. Now share them into 3 equal groups. Put 1 rod in each group.", {"k": "gk", "p": [["b10", 0, 9, 0, {"lab": "rods to share"}], ["row", ["b10", 0, 1, 0, {"lab": "group 1"}], ["b10", 0, 1, 0, {"lab": "group 2"}], ["b10", 0, 1, 0, {"lab": "group 3"}]]]}],
-    ["Put 1 more rod in each group. Go on until all the rods are gone. How many are in each group?", {"k": "gk", "p": [["b10", 0, 6, 0, {"lab": "rods to share"}], ["row", ["b10", 0, 2, 0, {"lab": "group 1"}], ["b10", 0, 2, 0, {"lab": "group 2"}], ["b10", 0, 2, 0, {"lab": "group 3"}]]]}]
-   ],
-   "see": [
-    ["Look at the counters. Each counter is 10. There are 3 rows.", {"k": "own"}],
-    ["Look at 1 row: 10, 20, 30, 40. 1 row is 40.", {"k": "own", "marks": [["path", "M40,38 H182 V76 H40 Z", "r"], ["t", 384, 57, "40", "n", 24]], "crop": [0, 0, 430, 170]}],
-    ["3 × 40 is 3 rows. Count on in 40s: 40, 80, and one more row.", {"k": "own", "marks": [["path", "M40,38 H182 V76 H40 Z", "r"], ["path", "M40,82 H182 V120 H40 Z", "r"], ["path", "M40,126 H182 V164 H40 Z", "r"], ["t", 384, 57, "40", "n", 24], ["t", 384, 101, "80", "n", 24], ["t", 384, 145, "?", "n", 24]], "crop": [0, 0, 430, 170]}],
-    ["120 ÷ 3 shares the same counters into 3 rows. Look at 1 row again.", {"k": "own", "marks": [["path", "M40,38 H182 V76 H40 Z", "g"], ["t", 384, 57, "?", "n", 24]], "crop": [0, 0, 430, 170]}],
-    ["So write the two answers. The same picture shows both facts.", [{"k": "own", "h": 170}, {"k": "eq", "rows": ["3 × 40 = ?", "120 ÷ 3 = ?"]}]]
-   ]
-  }
+  "keep": [[{"k": "arr", "r": 3, "c": 4}, {"k": "eq", "rows": ["3 × 4 = 12"]}], {"k": "gk", "p": [["col", ["b10", 0, 4, 0, {"lab": "40"}], ["b10", 0, 4, 0, {"lab": "40"}], ["b10", 0, 4, 0, {"lab": "40"}]], ["eq", "3 × 4 tens = {b:12 tens}", 34]]}, {"k": "gk", "p": [["col", ["b10", 0, 4, 0, {"lab": "40"}], ["b10", 0, 4, 0, {"lab": "40"}], ["b10", 0, 4, 0, {"lab": "40"}]], ["eq", "12 tens ÷ 3 = {b:4 tens}", 34]]}, {"k": "gk", "p": [["eq", "3 × 40 = {b:120}", 44], ["eq", "120 ÷ 3 = {b:40}", 44]]}],
+  "pic": {"first": true, "see": []}
  },
  "exit-1": {
   "goal": "We decide: is 120 ÷ 4 = 3 true or false?",
@@ -384,30 +371,22 @@
   }
  },
  "exit-0": {
-  "goal": "We find: 80 ÷ 2 and 80 ÷ 4.",
+  "goal": "We find: 2 × 70 and 14 ÷ 2.",
   "steps": [
-   "Read the fact: 8 ÷ 2 = 4. Then 8 ÷ 4 = 2.",
-   "80 is 8 tens. Share 8 tens into 2 groups: 4 tens in each group.",
-   "Share 8 tens into 4 groups: 2 tens in each group.",
-   "So 80 ÷ 2 = 40 and 80 ÷ 4 = 20."
+   "Read the fact: 2 × 7 = 14. That is 2 rows of 7.",
+   "70 is 7 tens. 2 × 7 tens = 14 tens. 2 × 70 = 140.",
+   "Share 14 into 2 rows. Each row has 7.",
+   "So 2 × 70 = 140 and 14 ÷ 2 = 7."
   ],
-  "why": "8 tens work like 8 ones. The answer is in tens.",
+  "why": "14 tens is 140. Division undoes multiplication.",
   "say": [
-   "8 ÷ 2 = 4.",
-   "80 is 8 tens.",
-   "Now say it in tens."
+   "2 × 7 = 14.",
+   "2 × 7 tens = 14 tens.",
+   "14 ÷ 2 = 7."
   ],
-  "answer": "80 ÷ 2 = 40 and 80 ÷ 4 = 20.",
-  "keep": [[{"k": "grp", "n": 2, "each": 4}, {"k": "eq", "rows": ["8 ÷ 2 = 4", "8 ÷ 4 = 2"]}], [{"k": "grp", "n": 2, "each": 0, "as": "txt", "t": "4 tens"}, {"k": "eq", "rows": ["8 tens ÷ 2 = 4 tens"]}], [{"k": "grp", "n": 4, "each": 0, "as": "txt", "t": "2 tens"}, {"k": "eq", "rows": ["8 tens ÷ 4 = 2 tens"]}], [{"k": "bar", "rows": [{"n": [2, 40, "40", "r"], "top": "80"}, {"n": [4, 20, "20", "b"]}]}, {"k": "eq", "rows": ["80 ÷ 2 = 40", "80 ÷ 4 = 20"]}]],
-  "pic": {"fp": "mab0g6", "make": [
-    ["Put 8 cubes in 2 equal groups: 4 in each group.", [{"k": "grp", "n": 2, "each": 4, "as": "cube"}, {"k": "eq", "rows": ["8 ÷ 2 = 4"]}]],
-    ["Change each cube to a ten rod. How many in each group?", [{"k": "gk", "p": [["row", ["b10", 0, 4, 0, {"lab": "?"}], ["b10", 0, 4, 0, {"lab": "?"}], {"gap": 90}]]}, {"k": "eq", "rows": ["80 ÷ 2 = ?"]}]],
-    ["Now put 8 cubes in 4 equal groups: 2 in each group.", [{"k": "grp", "n": 4, "each": 2, "as": "cube"}, {"k": "eq", "rows": ["8 ÷ 4 = 2"]}]],
-    ["Change each cube to a ten rod. How many in each group?", [{"k": "gk", "p": [["row", ["b10", 0, 2, 0, {"lab": "?"}], ["b10", 0, 2, 0, {"lab": "?"}], ["b10", 0, 2, 0, {"lab": "?"}], ["b10", 0, 2, 0, {"lab": "?"}], {"gap": 70}]]}, {"k": "eq", "rows": ["80 ÷ 4 = ?"]}]]], "see": [
-    ["We know 8 ÷ 2 = 4. Now draw 80. It is 8 tens.", [{"k": "bar", "rows": [{"n": [8, 10, "10", "y"], "top": "80 = 8 tens"}]}, {"k": "eq", "rows": ["8 ÷ 2 = 4"]}]],
-    ["Cut 80 into 2 equal parts. How many tens in each part?", [{"k": "bar", "rows": [{"n": [8, 10, "10", "y"], "top": "80 = 8 tens"}, {"n": [2, 40, "? tens", "r"]}]}, {"k": "eq", "rows": ["8 tens ÷ 2 = ? tens"]}]],
-    ["Now cut 80 into 4 equal parts. How many tens in each?", [{"k": "bar", "rows": [{"n": [8, 10, "10", "y"], "top": "80 = 8 tens"}, {"n": [2, 40, "4 tens", "r"]}, {"n": [4, 20, "? tens", "b"]}]}, {"k": "eq", "rows": ["8 tens ÷ 4 = ? tens"]}]],
-    ["So change the tens to numbers. Write the 2 answers.", [{"k": "bar", "rows": [{"n": [8, 10, "10", "y"], "top": "80 = 8 tens"}, {"n": [2, 40, "4 tens", "r"]}, {"n": [4, 20, "2 tens", "b"]}]}, {"k": "eq", "rows": ["80 ÷ 2 = ?", "80 ÷ 4 = ?"]}]]]}
+  "answer": "2 × 70 = 140 and 14 ÷ 2 = 7.",
+  "keep": [[{"k": "arr", "r": 2, "c": 7}, {"k": "eq", "rows": ["2 × 7 = 14"]}], {"k": "gk", "p": [["col", ["b10", 0, 7, 0, {"lab": "70"}], ["b10", 0, 7, 0, {"lab": "70"}]], ["eq", "2 × 7 tens = {b:14 tens}", 34]]}, [{"k": "grp", "n": 2, "each": 7}, {"k": "eq", "rows": ["14 ÷ 2 = 7"]}], {"k": "gk", "p": [["eq", "2 × 70 = {b:140}", 44], ["eq", "14 ÷ 2 = {b:7}", 44]]}],
+  "pic": {"first": true, "see": []}
  },
  "youdo-8": {
   "asks": {"n": 4, "2": "12 ÷ 4 = 3. What is 12 tens ÷ 4?"},

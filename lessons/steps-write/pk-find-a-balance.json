@@ -316,52 +316,39 @@
   }
  },
  "exit-0": {
-  "goal": "We find: how many cubes weigh the same as the plum.",
-  "steps": [
-   "Look. The scale is balanced.",
-   "Touch each cube. Count. How many?",
-   "So the plum weighs 3 cubes. Circle 3."
-  ],
-  "why": "Balanced means both sides weigh the same.",
-  "say": [
-   "The scale is balanced.",
-   "1, 2, 3. 3 cubes."
-  ],
-  "answer": "The plum weighs the same as 3 cubes.",
-  "pic": {
-   "fp": "14svc49",
-   "first": true,
-   "see": [],
-   "write": [
-    {"k": "own", "crop": [-6, 42, 680, 208]},
-    {"k": "own", "crop": [-6, 42, 680, 208], "marks": [["t", 279, 157, "1", "k", 24], ["t", 279, 115, "2", "k", 24], ["t", 279, 73, "?", "k", 15]]},
-    {"k": "own", "crop": [-6, 42, 680, 208], "marks": [["t", 279, 157, "1", "k", 24], ["t", 279, 115, "2", "k", 24], ["t", 279, 73, "3", "b", 32], ["path", "M520 85h36a14 14 0 0 1 14 14v50a14 14 0 0 1 -14 14h-36a14 14 0 0 1 -14 -14v-50a14 14 0 0 1 14 -14Z", "b"]]}
-   ]
-  }
- },
- "ido-1": {
-  "goal": "We find: the scale that is balanced.",
+  "goal": "We find: the scale that is balanced, and its cubes.",
   "steps": [
    "Look at the 2 scales.",
    "Look at the yellow lines. Which is flat?",
-   "So the scale on the right is balanced."
+   "This one is balanced. Count the cubes.",
+   "So the plum is 3 cubes."
   ],
-  "why": "Balanced means both sides weigh the same. The line is flat.",
+  "why": "Balanced means both sides have the same mass.",
   "say": [
    "This line is flat.",
-   "This scale is balanced."
+   "1, 2, 3 cubes."
   ],
-  "answer": "The scale on the right is balanced. The other scale tips.",
-  "pic": {
-   "fp": "17t4fx4",
-   "first": true,
-   "see": [],
-   "write": [
-    {"k": "own", "crop": [-6, 38, 704, 198]},
-    {"k": "own", "crop": [-6, 38, 704, 198], "marks": [["paint", "M112 154.8L230 128.4L230 136.4L112 162.8Z", "y", 1], ["paint", "M475 145.4L594 145.4L594 153.4L475 153.4Z", "y", 1]]},
-    {"k": "own", "crop": [-6, 38, 704, 198], "marks": [["paint", "M475 145.4L594 145.4L594 153.4L475 153.4Z", "y", 1], ["path", "M375 43h296a14 14 0 0 1 14 14v158a14 14 0 0 1 -14 14h-296a14 14 0 0 1 -14 -14v-158a14 14 0 0 1 14 -14Z", "b"]]}
-   ]
-  }
+  "answer": "The scale on the right is balanced. The plum is 3 cubes.",
+  "pic": {"first": true, "see": []},
+  "keep": [{"k": "own", "marks": [], "crop": [-8, -8, 718, 248]}, {"k": "own", "marks": [["paint", "M75 166.3L256 125.8L256 133.8L75 174.3Z", "y", 1], ["paint", "M446 148L627 148L627 156L446 156Z", "y", 1]], "crop": [-8, -8, 718, 248]}, {"k": "own", "marks": [["paint", "M446 148L627 148L627 156L446 156Z", "y", 1], ["ring", 372, 38, 328, 191, "b"], ["t", 627.4, 148.6, "1", "k", 30], ["t", 627.4, 109.9, "2", "k", 30], ["t", 627.4, 71.3, "?", "k", 30]], "crop": [-8, -8, 718, 248]}, {"k": "own", "marks": [["ring", 372, 38, 328, 191, "b"], ["t", 627.4, 148.6, "1", "k", 30], ["t", 627.4, 109.9, "2", "k", 30], ["t", 627.4, 71.3, "3", "b", 36]], "crop": [-8, -8, 718, 248]}]
+ },
+ "ido-1": {
+  "goal": "We find: how many cubes balance the banana.",
+  "steps": [
+   "2 cubes. The line tips. Not balanced.",
+   "Add 1 cube. 3 cubes. Is it balanced?",
+   "No. Add 1 more cube. Look at the line.",
+   "So 4 cubes balance the banana."
+  ],
+  "why": "The line is flat when both sides have the same mass.",
+  "say": [
+   "Not flat: add 1 cube.",
+   "Flat: stop.",
+   "4 cubes."
+  ],
+  "answer": "4 cubes balance the banana. The mass of the banana is 4 cubes.",
+  "pic": {"first": true, "see": []},
+  "keep": [{"k": "own", "marks": [["paint", "M63.000000000000014 151.29999999999998L210.60000000000002 117.89999999999999L210.60000000000002 125.89999999999999L63.000000000000014 159.29999999999998Z", "y", 1], ["t", 210, 45, "2", "k", 34]], "crop": [-8, -8, 885, 231]}, {"k": "own", "marks": [["paint", "M360.59999999999997 161.2L508.2 127.8L508.2 135.8L360.59999999999997 169.2Z", "y", 1], ["t", 508, 24, "3", "k", 34]], "crop": [-8, -8, 885, 231]}, {"k": "own", "marks": [["paint", "M658 126L806 126L806 134L658 134Z", "y", 1]], "crop": [-8, -8, 885, 231]}, {"k": "own", "marks": [["paint", "M658 126L806 126L806 134L658 134Z", "y", 1], ["ring", 600, 30, 270, 172, "b"], ["t", 806, 58, "4", "b", 34]], "crop": [-8, -8, 885, 231]}]
  },
  "youdo-1": {
   "goal": "We find: the scale that is balanced.",

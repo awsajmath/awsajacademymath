@@ -1,0 +1,584 @@
+{
+ "id": "K_Recognise_and_name_3D_shapes",
+ "module": "k_recognise_and_name_3d_shapes",
+ "gap": "The Exit asked 1 of the 6 names, the same shape as We Do 1. No I Do named the cone and the pyramid.",
+ "new": {
+  "ido-1": {
+   "item": "dict(wide=True, prompt=\"Draw a line to match.\", svg=match3([(\"cylinder\", \"green\"), (\"cuboid\", \"orange\"), (\"cone\", \"yellow\"), (\"pyramid\", \"purple\")], [\"tent\", \"can\", \"hat\", \"box\"], size=88, gap=30), a=\"cylinder to can, rectangular prism to box, cone to hat, pyramid to tent\", notes=\"Name each shape: cylinder, rectangular prism, cone, pyramid. Then find the thing with the same shape.\")",
+   "g": {
+    "intro": "In this problem we name 4 shapes and match them to real things.",
+    "teach": "A can is a cylinder. A box is a rectangular prism. A party hat is a cone. A tent is a pyramid.",
+    "how": [
+     "Say the name of each shape.",
+     "Cylinder: 2 circle ends. Match it to the can.",
+     "Rectangular prism: flat faces. Match it to the box.",
+     "Cone: 1 circle and a point: the hat. Pyramid: flat faces and a point: the tent."
+    ],
+    "say": "A can is a [cylinder]. / A box is a / [rectangular prism]. | A hat is a [cone]. / A tent is a [pyramid].",
+    "tier": "Fewer: match only the cone and the cylinder first.",
+    "watch": "Matching the cone to the tent (both have a point). Response: “Feel the side. Is it curved or flat?”",
+    "concrete": [
+     "Put a can, a box, a party hat and a paper tent on the table.",
+     "Put each solid next to its thing.",
+     "Feel each pair. Say the name."
+    ],
+    "visual": [
+     "Point to each shape. Say its name.",
+     "Find the thing with the same shape.",
+     "Draw a line from dot to dot."
+    ],
+    "words": "What is this shape? What thing has the same shape?",
+    "best": [
+     {
+      "k": "shapes3d",
+      "shapes": [
+       "cylinder",
+       "cuboid",
+       "cone",
+       "square pyramid"
+      ],
+      "show": [
+       "faces"
+      ]
+     },
+     {
+      "k": "shapes3d",
+      "shapes": [
+       "cylinder",
+       "cuboid",
+       "cone",
+       "square pyramid"
+      ],
+      "show": [
+       "faces2d"
+      ]
+     },
+     {
+      "k": "sorter",
+      "items": [
+       "can",
+       "box",
+       "party hat",
+       "tent"
+      ],
+      "groups": [
+       "has a point",
+       "no point"
+      ]
+     }
+    ]
+   },
+   "g3": {
+    "say": "I say the name. Then I find the thing.",
+    "ask": "What is the name of this shape?",
+    "right": "cylinder to can, rectangular prism to box, cone to hat, pyramid to tent",
+    "mistake": "Matches the cone to the tent: both have a point."
+   },
+   "steps": {
+    "goal": "We find: the thing that matches each shape.",
+    "steps": [
+     "The cylinder has 2 circle ends. Match the can.",
+     "The rectangular prism has flat faces. Match the box.",
+     "The cone has 1 circle and a point. Match the hat.",
+     "The pyramid has flat faces and a point. Match the tent.",
+     "So a can is a cylinder, a box is a rectangular prism, a hat is a cone and a tent is a pyramid."
+    ],
+    "why": "Things around us have the same shapes as the solids.",
+    "say": [
+     "A can is a cylinder.",
+     "A box is a rectangular prism.",
+     "A hat is a cone.",
+     "A tent is a pyramid."
+    ],
+    "answer": "The cylinder matches the can. The rectangular prism matches the box. The cone matches the hat. The pyramid matches the tent.",
+    "keep": [
+     {
+      "k": "own",
+      "marks": [
+       [
+        "ring",
+        11,
+        2,
+        108,
+        106
+       ],
+       [
+        "line",
+        65,
+        122,
+        195,
+        210,
+        "r"
+       ]
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "ring",
+        141,
+        2,
+        108,
+        106
+       ],
+       [
+        "line",
+        65,
+        122,
+        195,
+        210,
+        "b"
+       ],
+       [
+        "line",
+        195,
+        122,
+        455,
+        210,
+        "r"
+       ]
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "ring",
+        271,
+        2,
+        108,
+        106
+       ],
+       [
+        "line",
+        65,
+        122,
+        195,
+        210,
+        "b"
+       ],
+       [
+        "line",
+        195,
+        122,
+        455,
+        210,
+        "b"
+       ],
+       [
+        "line",
+        325,
+        122,
+        325,
+        210,
+        "r"
+       ]
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "ring",
+        401,
+        2,
+        108,
+        106
+       ],
+       [
+        "line",
+        65,
+        122,
+        195,
+        210,
+        "b"
+       ],
+       [
+        "line",
+        195,
+        122,
+        455,
+        210,
+        "b"
+       ],
+       [
+        "line",
+        325,
+        122,
+        325,
+        210,
+        "b"
+       ],
+       [
+        "line",
+        455,
+        122,
+        65,
+        210,
+        "r"
+       ]
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "line",
+        65,
+        122,
+        195,
+        210,
+        "b"
+       ],
+       [
+        "line",
+        195,
+        122,
+        455,
+        210,
+        "b"
+       ],
+       [
+        "line",
+        325,
+        122,
+        325,
+        210,
+        "b"
+       ],
+       [
+        "line",
+        455,
+        122,
+        65,
+        210,
+        "b"
+       ]
+      ]
+     }
+    ],
+    "pic": {
+     "first": true,
+     "see": []
+    }
+   },
+   "materials": "1 can, 1 box, 1 party hat, 1 paper tent",
+   "draw": [
+    [
+     "line",
+     65,
+     122,
+     195,
+     210,
+     "r"
+    ],
+    [
+     "line",
+     195,
+     122,
+     455,
+     210,
+     "r"
+    ],
+    [
+     "line",
+     325,
+     122,
+     325,
+     210,
+     "r"
+    ],
+    [
+     "line",
+     455,
+     122,
+     65,
+     210,
+     "r"
+    ]
+   ]
+  },
+  "exit-0": {
+   "item": "dict(wide=True, prompt=\"Circle the cone and the pyramid.\", svg=row3([(\"cylinder\", \"teal\"), (\"cone\", \"teal\"), (\"cube\", \"teal\"), (\"pyramid\", \"teal\"), (\"sphere\", \"teal\")], size=80), a=\"cone: B · pyramid: D\")",
+   "g": {
+    "intro": "In this problem we find 2 shapes by name.",
+    "teach": "A cone has 1 flat circle and a point. A pyramid has flat faces and a point.",
+    "how": [
+     "Say the name of each shape.",
+     "Find the cone: B. Circle it.",
+     "Find the pyramid: D. Circle it."
+    ],
+    "say": "The *cone* is [B]. / It has a circle and a point. | The *pyramid* is [D]. / It has flat faces and a point.",
+    "tier": "Find the cone first. Then find the pyramid.",
+    "watch": "Circling the cylinder for the cone (both have a circle). Response: “A cone has a point. Find the point.”",
+    "concrete": [
+     "Put out a cylinder, a cone, a cube, a pyramid and a ball.",
+     "Say “cone”. Students hold it up.",
+     "Say “pyramid”. Students hold it up."
+    ],
+    "visual": [
+     "Point to each shape. Say its name.",
+     "Find the 2 shapes with a point.",
+     "Curved side: cone. Flat faces: pyramid."
+    ],
+    "words": "Which one is the cone? Which one is the pyramid?",
+    "best": [
+     {
+      "k": "shapes3d",
+      "shapes": [
+       "cylinder",
+       "cone",
+       "cube",
+       "square pyramid",
+       "sphere"
+      ],
+      "show": [
+       "faces"
+      ]
+     },
+     {
+      "k": "shapes3d",
+      "shapes": [
+       "cylinder",
+       "cone",
+       "cube",
+       "square pyramid",
+       "sphere"
+      ],
+      "show": [
+       "faces2d"
+      ]
+     },
+     {
+      "k": "sorter",
+      "items": [
+       "A cylinder",
+       "B cone",
+       "C cube",
+       "D pyramid",
+       "E sphere"
+      ],
+      "groups": [
+       "has a point at the top",
+       "no point at the top"
+      ]
+     }
+    ]
+   },
+   "g3": {
+    "say": "Show me what you learned today.",
+    "ask": "Which one is the cone? Which one is the pyramid?",
+    "right": "cone: B · pyramid: D",
+    "mistake": "Circles A for the cone: a cylinder has circles too, but no point."
+   },
+   "steps": {
+    "goal": "We find: the cone and the pyramid.",
+    "steps": [
+     "Say each name: cylinder, cone, cube, pyramid, sphere.",
+     "A cone has a circle and a point. B is the cone.",
+     "A pyramid has flat faces and a point. D is the pyramid.",
+     "So circle B, the cone, and D, the pyramid."
+    ],
+    "why": "Both have a point. The cone has a curved side. The pyramid has flat faces.",
+    "say": [
+     "The cone is B.",
+     "It has a circle and a point.",
+     "The pyramid is D.",
+     "It has flat faces and a point."
+    ],
+    "answer": "B is the cone. D is the pyramid.",
+    "keep": [
+     {
+      "k": "own",
+      "marks": [
+       [
+        "t",
+        61,
+        158,
+        "cylinder",
+        "k",
+        22
+       ],
+       [
+        "t",
+        183,
+        158,
+        "cone",
+        "k",
+        22
+       ],
+       [
+        "t",
+        305,
+        158,
+        "cube",
+        "k",
+        22
+       ],
+       [
+        "t",
+        427,
+        158,
+        "pyramid",
+        "k",
+        22
+       ],
+       [
+        "t",
+        549,
+        158,
+        "sphere",
+        "k",
+        22
+       ]
+      ],
+      "crop": [
+       0,
+       0,
+       610,
+       174
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "ring",
+        131,
+        2,
+        104,
+        136,
+        "r"
+       ],
+       [
+        "t",
+        183,
+        158,
+        "cone",
+        "k",
+        22
+       ]
+      ],
+      "crop": [
+       0,
+       0,
+       610,
+       174
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "ring",
+        131,
+        2,
+        104,
+        136,
+        "b"
+       ],
+       [
+        "t",
+        183,
+        158,
+        "cone",
+        "k",
+        22
+       ],
+       [
+        "ring",
+        375,
+        2,
+        104,
+        136,
+        "r"
+       ],
+       [
+        "t",
+        427,
+        158,
+        "pyramid",
+        "k",
+        22
+       ]
+      ],
+      "crop": [
+       0,
+       0,
+       610,
+       174
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "ring",
+        131,
+        2,
+        104,
+        136,
+        "r"
+       ],
+       [
+        "t",
+        183,
+        158,
+        "cone",
+        "k",
+        22
+       ],
+       [
+        "ring",
+        375,
+        2,
+        104,
+        136,
+        "r"
+       ],
+       [
+        "t",
+        427,
+        158,
+        "pyramid",
+        "k",
+        22
+       ]
+      ],
+      "crop": [
+       0,
+       0,
+       610,
+       174
+      ]
+     }
+    ],
+    "pic": {
+     "first": true,
+     "see": []
+    }
+   },
+   "line": "Knows the names cone and pyramid.",
+   "materials": "5 solids: cylinder, cone, cube, pyramid, sphere",
+   "draw": [
+    [
+     "ring",
+     131,
+     2,
+     104,
+     136,
+     "r"
+    ],
+    [
+     "ring",
+     375,
+     2,
+     104,
+     136,
+     "r"
+    ]
+   ]
+  }
+ }
+}

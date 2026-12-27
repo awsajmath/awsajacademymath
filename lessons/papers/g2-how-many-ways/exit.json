@@ -21,23 +21,24 @@
   {
    "id": "G2_How_many_ways-exit-1",
    "n": 1,
-   "prompt": "Rashid has 6 hats and 2 scarves. How many combinations? Write a multiplication.",
+   "prompt": "2 shirts. 4 shorts. Complete the table.",
    "kind": "text",
-   "answer_line": "___ × ___ = ___",
-   "read_aloud": "Say: \"Rashid has 6 hats and 2 scarves. How many combinations? Write a multiplication.\"",
+   "answer_line": "⟦8⟧ ways",
+   "read_aloud": "Say: \"2 shirts. 4 shorts. Complete the table.\" Point to the picture.",
    "ccss": "3.OA.A.3",
    "source_lesson": {
     "title": "How many ways?",
     "url": "lessons/g2-how-many-ways/",
     "problem": "Exit 1"
    },
-   "answer": "6 × 2 = 12",
-   "answer_full": "6 × 2 = 12",
-   "work": "<p class=\"frame\"><span class=\"box\"></span> × <span class=\"box\"></span> = <span class=\"box\"></span></p>",
+   "answer": "black + red, black + blue, black + green, black + gray. 8 ways (2 × 4 = 8).",
+   "answer_full": "black + red, black + blue, black + green, black + gray. 8 ways (2 × 4 = 8).",
+   "svg": "<svg data-write=\"1\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 432 198\" width=\"432\" height=\"198\"><g transform=\"translate(0.0,0.0)\"><rect x=\"4\" y=\"4\" width=\"100\" height=\"38\" fill=\"#e9eef4\" stroke=\"#555\" stroke-width=\"2\"/><text x=\"54.0\" y=\"31.6\" font-family=\"Andika, sans-serif\" font-size=\"22\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">Shirt</text><rect x=\"104\" y=\"4\" width=\"100\" height=\"38\" fill=\"#e9eef4\" stroke=\"#555\" stroke-width=\"2\"/><text x=\"154.0\" y=\"31.6\" font-family=\"Andika, sans-serif\" font-size=\"22\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">Shorts</text><rect x=\"4\" y=\"42\" width=\"100\" height=\"38\" fill=\"white\" stroke=\"#555\" stroke-width=\"2\"/><text x=\"54.0\" y=\"69.6\" font-family=\"Andika, sans-serif\" font-size=\"24\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">white</text><rect x=\"104\" y=\"42\" width=\"100\" height=\"38\" fill=\"white\" stroke=\"#555\" stroke-width=\"2\"/><text x=\"154.0\" y=\"69.6\" font-family=\"Andika, sans-serif\" font-size=\"24\" font-weight=\"400\" fill=\"#222\" text-anchor=\"middle\">red</text><rect x=\"4\" y=\"80\" width=\"100\" height=\"38\" fill=\"white\" stroke=\"#555\" stroke-width=\"2\"/><text x=\"54.0\" y=\"107.6\" font-family=\"Andika, sans-serif\" font-size=\"24\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">white</text><rect x=\"104\" y=\"80\" width=\"100\" height=\"38\" fill=\"white\" stroke=\"#555\" stroke-width=\"2\"/><text x=\"154.0\" y=\"107.6\" font-family=\"Andika, sans-serif\" font-size=\"24\" font-weight=\"400\" fill=\"#222\" text-anchor=\"middle\">blue</text><rect x=\"4\" y=\"118\" width=\"100\" height=\"38\" fill=\"white\" stroke=\"#555\" stroke-width=\"2\"/><text x=\"54.0\" y=\"145.6\" font-family=\"Andika, sans-serif\" font-size=\"24\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">white</text><rect x=\"104\" y=\"118\" width=\"100\" height=\"38\" fill=\"white\" stroke=\"#555\" stroke-width=\"2\"/><text x=\"154.0\" y=\"145.6\" font-family=\"Andika, sans-serif\" font-size=\"24\" font-weight=\"400\" fill=\"#222\" text-anchor=\"middle\">green</text><rect x=\"4\" y=\"156\" width=\"100\" height=\"38\" fill=\"white\" stroke=\"#555\" stroke-width=\"2\"/><text x=\"54.0\" y=\"183.6\" font-family=\"Andika, sans-serif\" font-size=\"24\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">white</text><rect x=\"104\" y=\"156\" width=\"100\" height=\"38\" fill=\"white\" stroke=\"#555\" stroke-width=\"2\"/><text x=\"154.0\" y=\"183.6\" font-family=\"Andika, sans-serif\" font-size=\"24\" font-weight=\"400\" fill=\"#222\" text-anchor=\"middle\">gray</text></g><g transform=\"translate(224.0,0.0)\"><rect x=\"4\" y=\"4\" width=\"100\" height=\"38\" fill=\"#e9eef4\" stroke=\"#555\" stroke-width=\"2\"/><text x=\"54.0\" y=\"31.6\" font-family=\"Andika, sans-serif\" font-size=\"22\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">Shirt</text><rect x=\"104\" y=\"4\" width=\"100\" height=\"38\" fill=\"#e9eef4\" stroke=\"#555\" stroke-width=\"2\"/><text x=\"154.0\" y=\"31.6\" font-family=\"Andika, sans-serif\" font-size=\"22\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">Shorts</text><rect x=\"4\" y=\"42\" width=\"100\" height=\"38\" fill=\"white\" stroke=\"#555\" stroke-width=\"2\"/><text x=\"54.0\" y=\"69.6\" font-family=\"Andika, sans-serif\" font-size=\"24\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">black</text><rect x=\"104\" y=\"42\" width=\"100\" height=\"38\" fill=\"white\" stroke=\"#555\" stroke-width=\"2\"/><rect x=\"4\" y=\"80\" width=\"100\" height=\"38\" fill=\"white\" stroke=\"#555\" stroke-width=\"2\"/><text x=\"54.0\" y=\"107.6\" font-family=\"Andika, sans-serif\" font-size=\"24\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">black</text><rect x=\"104\" y=\"80\" width=\"100\" height=\"38\" fill=\"white\" stroke=\"#555\" stroke-width=\"2\"/><rect x=\"4\" y=\"118\" width=\"100\" height=\"38\" fill=\"white\" stroke=\"#555\" stroke-width=\"2\"/><text x=\"54.0\" y=\"145.6\" font-family=\"Andika, sans-serif\" font-size=\"24\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">black</text><rect x=\"104\" y=\"118\" width=\"100\" height=\"38\" fill=\"white\" stroke=\"#555\" stroke-width=\"2\"/><rect x=\"4\" y=\"156\" width=\"100\" height=\"38\" fill=\"white\" stroke=\"#555\" stroke-width=\"2\"/><text x=\"54.0\" y=\"183.6\" font-family=\"Andika, sans-serif\" font-size=\"24\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">black</text><rect x=\"104\" y=\"156\" width=\"100\" height=\"38\" fill=\"white\" stroke=\"#555\" stroke-width=\"2\"/></g></svg>",
+   "work": "<p class=\"frame\"><span class=\"box\" data-an=\"8\"></span> ways</p>",
    "teacher": {
-    "introduce": "In this problem we write a multiplication for Rashid's hats and scarves.",
-    "ell": "Read the story aloud.",
-    "tier2": "Allow a quick table."
+    "introduce": "In this problem we find all the ways to pick 1 shirt and 1 pair of shorts.",
+    "ell": "Students say: “Every shirt goes with / *all 4* shorts. | Black: [red, blue, green, gray]. / There are [8] ways.”",
+    "tier2": "Read the 4 white rows aloud. Then point to the first black row."
    }
   },
   {

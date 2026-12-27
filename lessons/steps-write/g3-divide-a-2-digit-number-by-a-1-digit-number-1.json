@@ -161,19 +161,20 @@
  "wedo-3": {
   "goal": "We find: 68 ÷ 4 = ?",
   "steps": [
-   "60 is 6 tens. Share 4 of the tens into 4 groups.",
-   "Exchange the 2 tens left: now 20 ones. Count in 4s to 20.",
-   "8 ÷ 4: count in 4s to 8: 4, 8.",
-   "So 60 ÷ 4 = 15 and 8 ÷ 4 = 2. 68 ÷ 4 = 15 + 2 = 17."
+   "68 is 40 and 28. Both parts divide by 4.",
+   "40 ÷ 4: share 4 tens into 4 groups. 1 ten each: 10.",
+   "28 ÷ 4: count in 4s to 28. 7 jumps: 7.",
+   "So 68 ÷ 4 = 10 + 7 = 17."
   ],
-  "why": "We split 68 into parts that 4 divides. We divide each part, then add the answers.",
+  "why": "We split 68 into parts that 4 divides. We divide each part, then add.",
   "say": [
    "Split into parts.",
    "Divide each part by 4.",
-   "Add the answers.",
-   "68 ÷ 4 = 17."
+   "10 + 7 = 17."
   ],
-  "answer": "68 ÷ 4 = 17."
+  "answer": "68 ÷ 4 = 17.",
+  "keep": [{"k": "own", "marks": []}, [{"k": "own", "marks": [["ring", 44, 166, 78, 58]], "h": 230}, {"k": "grp", "n": 4, "each": 1, "as": "txt", "t": "10"}], [{"k": "own", "marks": [["t", 83, 193, "10", "k", 25], ["ring", 164, 166, 78, 58]], "h": 230}, {"k": "line", "lo": 0, "hi": 28, "step": 4, "lab": [0, 4, 8, 12, 16, 20, 24, 28], "jumps": [[0, 4, "+4"], [4, 8, "+4"], [8, 12, "+4"], [12, 16, "+4"], [16, 20, "+4"], [20, 24, "+4"], [24, 28, "+4"], [0, 4, "1", "b"], [4, 8, "2", "b"], [8, 12, "3", "b"], [12, 16, "4", "b"], [16, 20, "5", "b"], [20, 24, "6", "b"], [24, 28, "7", "b"]], "h": 200}], {"k": "own", "marks": [["t", 83, 196, "10", "k", 34], ["t", 203, 196, "7", "k", 34], ["t", 33, 261, "10", "b", 34], ["t", 125, 261, "7", "b", 34], ["t", 235, 261, "17", "b", 34]]}],
+  "pic": {"first": true, "see": []}
  },
  "youdo-0": {
   "goal": "We find: 86 ÷ 2 = ?",
@@ -245,23 +246,23 @@
   "answer": "92 ÷ 4 = 23."
  },
  "exit-0": {
-  "goal": "We find: 63 ÷ 3 = ?",
+  "goal": "We find: 78 ÷ 3 = ?",
   "steps": [
-   "63 is 60 and 3.",
-   "60 is 6 tens. Count in 3s to 6: 3, 6.",
-   "3 ones: share them into 3 groups.",
-   "So 60 ÷ 3 = 20 and 3 ÷ 3 = 1. 63 ÷ 3 = 20 + 1 = 21."
+   "Share 7 tens into 3 groups: 2 tens each. 1 ten is left.",
+   "6 tens is 60. The 1 ten and 8 ones make 18. So 78 is 60 and 18.",
+   "60 ÷ 3 = 20.",
+   "18 ÷ 3 = 6. Count in 3s to 18: 6 jumps.",
+   "So 78 ÷ 3 = 20 + 6 = 26."
   ],
-  "why": "We split 63 into parts that 3 divides. We divide each part, then add the answers.",
+  "why": "3 divides 60 and 3 divides 18. We divide each part, then add.",
   "say": [
-   "Split into parts.",
+   "78 is 60 and 18.",
    "Divide each part by 3.",
-   "Add the answers.",
-   "63 ÷ 3 = 21."
+   "20 + 6 = 26."
   ],
-  "answer": "63 ÷ 3 = 21.",
-  "note": "The Exit key is empty; the answer is worked out from the card's numbers.",
-  "keep": [{"k": "own", "marks": [["t", 83, 100, "60", "k", 34], ["t", 203, 100, "3", "k", 34]]}, [{"k": "own", "marks": [["t", 83, 100, "60", "k", 34], ["t", 203, 100, "3", "k", 34], ["ring", 44, 166, 78, 58]], "h": 230}, {"k": "grp", "n": 3, "each": 2, "as": "txt", "t": "10"}], [{"k": "own", "marks": [["t", 83, 100, "60", "k", 34], ["t", 203, 100, "3", "k", 34], ["t", 83, 196, "20", "k", 34], ["ring", 164, 166, 78, 58]], "h": 230}, {"k": "grp", "n": 3, "each": 1, "as": "txt", "t": "1"}], {"k": "own", "marks": [["t", 83, 100, "60", "k", 34], ["t", 203, 100, "3", "k", 34], ["t", 83, 196, "20", "k", 34], ["t", 203, 196, "1", "k", 34], ["t", 33, 261, "20", "b", 34], ["t", 125, 261, "1", "b", 34], ["t", 235, 261, "21", "b", 34]]}]
+  "answer": "78 ÷ 3 = 26.",
+  "keep": [{"k": "gk", "p": [["row", ["b10", 0, 2, 0, {"lab": "group 1"}], ["b10", 0, 2, 0, {"lab": "group 2"}], ["b10", 0, 2, 0, {"lab": "group 3"}], ["b10", 0, 1, 8, {"lab": "left"}], {"gap": 34}]]}, {"k": "own", "marks": [["t", 83, 100, "60", "k", 34], ["t", 203, 100, "18", "k", 34]]}, [{"k": "own", "marks": [["t", 83, 97, "60", "k", 25], ["t", 203, 97, "18", "k", 25], ["ring", 44, 166, 78, 58]], "h": 230}, {"k": "grp", "n": 3, "each": 2, "as": "txt", "t": "10"}], [{"k": "own", "marks": [["t", 83, 97, "60", "k", 25], ["t", 203, 97, "18", "k", 25], ["t", 83, 193, "20", "k", 25], ["ring", 164, 166, 78, 58]], "h": 230}, {"k": "line", "lo": 0, "hi": 18, "step": 3, "lab": [0, 3, 6, 9, 12, 15, 18], "jumps": [[0, 3, "+3"], [3, 6, "+3"], [6, 9, "+3"], [9, 12, "+3"], [12, 15, "+3"], [15, 18, "+3"], [0, 3, "1", "b"], [3, 6, "2", "b"], [6, 9, "3", "b"], [9, 12, "4", "b"], [12, 15, "5", "b"], [15, 18, "6", "b"]], "h": 200}], {"k": "own", "marks": [["t", 83, 100, "60", "k", 34], ["t", 203, 100, "18", "k", 34], ["t", 83, 196, "20", "k", 34], ["t", 203, 196, "6", "k", 34], ["t", 33, 261, "20", "b", 34], ["t", 125, 261, "6", "b", 34], ["t", 235, 261, "26", "b", 34]]}],
+  "pic": {"first": true, "see": []}
  },
  "youdo-5": {
   "goal": "We find: how many beads each friend gets.",

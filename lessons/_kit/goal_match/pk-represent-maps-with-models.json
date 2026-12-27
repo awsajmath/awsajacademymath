@@ -1,0 +1,249 @@
+{
+ "id": "PK_Represent_maps_with_models",
+ "module": "pk_represent_maps_with_models",
+ "gap": "The goal is to build a model of a map. The Exit asked only to circle the house 2 times.",
+ "new": {
+  "exit-0": {
+   "item": "dict(wide=True, prompt=\"Draw the tree on the model. Use the map.\", svg=side(caption(_map(SCHOOL, W=330, H=220), \"map\", fs=24), caption(_model([SCHOOL[1], SCHOOL[2]], W=330, H=220), \"model\", fs=24), gap=36, write=True), work=\"\", a=\"a tree at the top, next to the house. “The tree is next to the house.”\")",
+   "g": {
+    "intro": "In this problem we put the tree on the model.",
+    "teach": "Each thing on the model goes in the same place as on the map.",
+    "how": [
+     "Find the tree on the map.",
+     "See what it is next to: the house.",
+     "Find the house on the model.",
+     "Draw the tree next to it."
+    ],
+    "say": "Map and model: / the *same place*. | The tree is / [next to] the house.",
+    "tier": "Put a toy tree on a real tray first. Then draw it.",
+    "watch": "Drawing the tree by the pond. Response: “Look at the map. What is it next to?”",
+    "concrete": [
+     "Put a toy house and a blue pond on a tray.",
+     "Look at the map. Find the tree.",
+     "Put the toy tree next to the house."
+    ],
+    "visual": [
+     "Point to the tree on the map.",
+     "Point to the same place on the model.",
+     "Draw the tree."
+    ],
+    "words": "Where is the tree on the map? Put it in the same place.",
+    "best": [
+     {
+      "k": "gridmap",
+      "job": "same",
+      "cols": 4,
+      "rows": 3,
+      "map": [
+       [
+        0,
+        2,
+        "tree"
+       ],
+       [
+        1.3,
+        2,
+        "house"
+       ],
+       [
+        2.8,
+        0,
+        "ducks"
+       ]
+      ],
+      "models": [],
+      "ask": "build",
+      "put": [
+       "tree"
+      ],
+      "near": {
+       "tree": "house"
+      }
+     },
+     {
+      "k": "topview",
+      "items": [
+       [
+        1,
+        3,
+        "tree"
+       ],
+       [
+        3,
+        3,
+        "house"
+       ],
+       [
+        5,
+        1,
+        "ducks"
+       ]
+      ],
+      "cols": 8,
+      "rows": 5,
+      "view": "both",
+      "copy": true,
+      "words": true
+     },
+     {
+      "k": "placescene",
+      "scene": "park",
+      "items": [
+       [
+        "tree",
+        "next to",
+        "house"
+       ]
+      ],
+      "ask": "next to",
+      "above": true
+     }
+    ]
+   },
+   "g3": {
+    "say": "Use the map. Draw the tree on the model.",
+    "ask": "Where does the tree go?",
+    "right": "At the top, next to the house.",
+    "mistake": "Draws the tree by the pond."
+   },
+   "steps": {
+    "goal": "We find: where the tree goes on the model.",
+    "steps": [
+     "Look at the map. Find the tree.",
+     "What is the tree next to?",
+     "The house. Find the house on the model.",
+     "So draw the tree next to the house."
+    ],
+    "why": "The model has the same places as the map.",
+    "say": [
+     "Look at the map.",
+     "The tree is next to the house.",
+     "Draw it in the same place."
+    ],
+    "answer": "The tree goes at the top, next to the house.",
+    "keep": [
+     {
+      "k": "own",
+      "crop": [
+       -4,
+       -4,
+       704,
+       266
+      ],
+      "marks": [
+       [
+        "ring",
+        43,
+        34,
+        62,
+        74
+       ]
+      ]
+     },
+     {
+      "k": "own",
+      "crop": [
+       -4,
+       -4,
+       704,
+       266
+      ],
+      "marks": [
+       [
+        "ring",
+        43,
+        34,
+        62,
+        74
+       ],
+       [
+        "ring",
+        116,
+        28,
+        84,
+        82
+       ]
+      ]
+     },
+     {
+      "k": "own",
+      "crop": [
+       -4,
+       -4,
+       704,
+       266
+      ],
+      "marks": [
+       [
+        "ring",
+        479,
+        30,
+        84,
+        82
+       ],
+       [
+        "t",
+        443,
+        74,
+        "?",
+        "k",
+        36
+       ]
+      ]
+     },
+     {
+      "k": "own",
+      "crop": [
+       -4,
+       -4,
+       704,
+       266
+      ],
+      "marks": [
+       [
+        "paint",
+        "M439.5 74h8.2v32.3h-8.2Z",
+        "o",
+        1
+       ],
+       [
+        "paint",
+        "M419.8 65.5a23.8 23.8 0 1 0 47.6 0a23.8 23.8 0 1 0 -47.6 0Z",
+        "g",
+        1
+       ],
+       [
+        "ring",
+        411,
+        34,
+        65,
+        78,
+        "b"
+       ]
+      ]
+     }
+    ],
+    "pic": {
+     "first": true,
+     "see": []
+    }
+   },
+   "materials": "a tray, 1 toy tree, 1 toy house, 1 blue plate",
+   "line": "Draws the tree next to the house, in the same place as on the map.",
+   "draw": [
+    [
+     "paint",
+     "M439.5 74h8.2v32.3h-8.2Z",
+     "o",
+     1
+    ],
+    [
+     "paint",
+     "M419.8 65.5a23.8 23.8 0 1 0 47.6 0a23.8 23.8 0 1 0 -47.6 0Z",
+     "g",
+     1
+    ]
+   ]
+  }
+ }
+}

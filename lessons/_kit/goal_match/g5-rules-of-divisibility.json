@@ -1,0 +1,246 @@
+{
+ "id": "G5_Rules_of_divisibility",
+ "module": "g5_rules_of_divisibility",
+ "gap": "We Do 4 asks for a rule for 12. The goal does not have 12 and no I Do shows it.",
+ "new": {
+  "wedo-3": {
+   "item": "dict(OLD, prompt=\"Check the boxes.\", svg=tick_table([36, 93], [2, 3, 6]), a=\"36: ÷2 ✓, ÷3 ✓, ÷6 ✓. 93: ÷2 ✗, ÷3 ✓, ÷6 ✗.\")",
+   "g": {
+    "intro": "In this problem we check 36 and 93 for 2, 3 and 6.",
+    "teach": "A number is divisible by 6 when it is divisible by 2 AND by 3.",
+    "how": [
+     "÷ 2: is it even? 36 yes, 93 no.",
+     "÷ 3: add the digits. 3 + 6 = 9 yes. 9 + 3 = 12 yes.",
+     "÷ 6: both must be yes. 36 yes, 93 no."
+    ],
+    "say": "÷ 6 needs *2 rules*: / even, and digit sum in the 3s. | 36 is divisible by 6: [yes]. / 93 is divisible by 6: [no].",
+    "tier": "Fewer: check 36 only. Is it even? Is 3 + 6 in the 3s?",
+    "watch": "Checking ÷ 6 for 93 because ÷ 3 works. Response: “Is 93 even?”",
+    "concrete": [
+     "Take 36 counters. Make 2 equal rows, then 3, then 6. All work.",
+     "Take 93 counters. 3 equal rows work. 2 rows leave 1 over."
+    ],
+    "visual": [
+     "Draw the table.",
+     "Write a check or an X in each box.",
+     "Look at ÷ 2 and ÷ 3 before you do ÷ 6."
+    ],
+    "words": "Even? Digit sum? Now ÷ 6: are both yes?",
+    "best": [
+     {
+      "k": "venn",
+      "rules": [
+       "divisible by 2",
+       "divisible by 3"
+      ],
+      "items": [
+       36,
+       93
+      ],
+      "type": "venn"
+     },
+     {
+      "k": "column",
+      "op": "÷",
+      "a": "36",
+      "b": "6",
+      "mode": "steps"
+     },
+     {
+      "k": "multchart",
+      "col": 6
+     }
+    ]
+   },
+   "g3": {
+    "say": "For 6 we need 2 rules: even, and the digit sum is in the 3s.",
+    "ask": "Is 93 divisible by 6? How do you know?",
+    "right": "36: yes, yes, yes. 93: no, yes, no.",
+    "mistake": "Checks ÷ 6 for 93: uses only the rule for 3."
+   },
+   "steps": {
+    "goal": "We find: are 36 and 93 divisible by 2, by 3 and by 6?",
+    "steps": [
+     "÷ 2: the ones digit must be even. 36 ends in 6: yes. 93 ends in 3: no.",
+     "÷ 3: add the digits. 3 + 6 = 9: yes. 9 + 3 = 12: yes.",
+     "÷ 6: it must be divisible by 2 and by 3.",
+     "So 36 is divisible by 6. 93 is not."
+    ],
+    "why": "6 = 2 × 3, so both rules must work.",
+    "say": [
+     "36 is even. 93 is odd.",
+     "Both digit sums are in the 3s.",
+     "Only 36 is divisible by 6."
+    ],
+    "answer": "36: ÷2 yes, ÷3 yes, ÷6 yes. 93: ÷2 no, ÷3 yes, ÷6 no.",
+    "pic": {
+     "make": [
+      [
+       "Take 36 counters. Make 6 equal rows. Is any counter left over?",
+       {
+        "k": "arr",
+        "r": 6,
+        "c": 6
+       }
+      ]
+     ],
+     "see": [
+      [
+       "Look at the ones digits. Which number is even?",
+       {
+        "k": "cards",
+        "items": [
+         "36",
+         "93"
+        ]
+       }
+      ],
+      [
+       "Add the digits of each number.",
+       {
+        "k": "eq",
+        "rows": [
+         "3 + 6 = ?",
+         "9 + 3 = ?"
+        ],
+        "size": 34
+       }
+      ]
+     ]
+    },
+    "keep": [
+     {
+      "k": "tab",
+      "head": [
+       "",
+       "÷ 2?",
+       "÷ 3?",
+       "÷ 6?"
+      ],
+      "rows": [
+       [
+        "36",
+        "✓",
+        "",
+        ""
+       ],
+       [
+        "93",
+        "✗",
+        "",
+        ""
+       ]
+      ],
+      "first": true
+     },
+     [
+      {
+       "k": "tab",
+       "head": [
+        "",
+        "÷ 2?",
+        "÷ 3?",
+        "÷ 6?"
+       ],
+       "rows": [
+        [
+         "36",
+         "✓",
+         "✓",
+         ""
+        ],
+        [
+         "93",
+         "✗",
+         "✓",
+         ""
+        ]
+       ],
+       "first": true
+      }
+     ],
+     [
+      {
+       "k": "tab",
+       "head": [
+        "",
+        "÷ 2?",
+        "÷ 3?",
+        "÷ 6?"
+       ],
+       "rows": [
+        [
+         "36",
+         "✓",
+         "✓",
+         "?"
+        ],
+        [
+         "93",
+         "✗",
+         "✓",
+         "?"
+        ]
+       ],
+       "first": true
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "÷ 6: ÷ 2 AND ÷ 3"
+       ],
+       "size": 32
+      }
+     ],
+     {
+      "k": "tab",
+      "head": [
+       "",
+       "÷ 2?",
+       "÷ 3?",
+       "÷ 6?"
+      ],
+      "rows": [
+       [
+        "36",
+        "✓",
+        "✓",
+        "✓"
+       ],
+       [
+        "93",
+        "✗",
+        "✓",
+        "✗"
+       ]
+      ],
+      "first": true
+     }
+    ]
+   },
+   "materials": "counters, 1 multiplication chart",
+   "draw": [
+    [
+     "path",
+     "M169,80 l9,10 l18,-22",
+     "r"
+    ],
+    [
+     "path",
+     "M265,80 l9,10 l18,-22",
+     "r"
+    ],
+    [
+     "path",
+     "M361,80 l9,10 l18,-22",
+     "r"
+    ],
+    [
+     "path",
+     "M265,130 l9,10 l18,-22",
+     "r"
+    ]
+   ]
+  }
+ }
+}

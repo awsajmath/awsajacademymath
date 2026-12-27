@@ -84,11 +84,11 @@
   },
   {
    "n": 10,
-   "say": "I count the squares in each of the 4 parts.",
-   "ask": "Is each part 1/4 of the area?",
+   "say": "Count the squares, then split them into 4 equal groups.",
+   "ask": "How many squares in each part?",
    "look_for": {
-    "right": "No: the parts have 1, 2, 2 and 3 squares.",
-    "mistake": "Says yes because there are 4 parts."
+    "right": "Each part has 4 squares; shade 1 part.",
+    "mistake": "Makes parts of 3, 4, 4 and 5 squares: draws lines without counting."
    }
   },
   {
@@ -175,10 +175,10 @@
   {
    "n": 20,
    "say": "Do the exit ticket on your own.",
-   "ask": "What is 1 of 3 equal parts?",
+   "ask": "How many squares are in each part?",
    "look_for": {
-    "right": "1: 1 third · 2: Equal, 3 squares in each part",
-    "mistake": "Writes 3: names the number of parts, not the fraction."
+    "right": "1: 6 parts of 2 squares, 1 sixth · 2: Equal, 3 squares in each part",
+    "mistake": "Writes 6: names the number of parts, not the fraction."
    }
   },
   {
@@ -192,11 +192,11 @@
   },
   {
    "n": 22,
-   "say": "Count the squares, then split them into 4 equal groups.",
-   "ask": "How many squares in each part?",
+   "say": "I count the squares in each of the 4 parts.",
+   "ask": "Is each part 1/4 of the area?",
    "look_for": {
-    "right": "Each part has 4 squares; shade 1 part.",
-    "mistake": "Makes parts of 3, 4, 4 and 5 squares: draws lines without counting."
+    "right": "No: the parts have 1, 2, 2 and 3 squares.",
+    "mistake": "Says yes because there are 4 parts."
    }
   },
   {

@@ -1,0 +1,11 @@
+{
+ "id": "G5_Area_of_any_triangle",
+ "module": "g5_area_of_any_triangle",
+ "gap": "We Do 4 and You Do 3 work back from the area, but no I Do showed that.",
+ "swap": [
+  [
+   "ido-2",
+   "wedo-3"
+  ]
+ ]
+}

@@ -1,0 +1,285 @@
+{
+ "id": "G5_Fraction_of_an_amount",
+ "module": "g5_fraction_of_an_amount",
+ "gap": "We Do 4 asks for a fraction of what is left (a second step no I Do shows, and not the goal) with no picture.",
+ "new": {
+  "wedo-3": {
+   "item": "dict(prompt=\"Dana has QR 120. She spends 3/4 of it. How much is left?\", svg=fbar(4, \"QR 120\", parts=[None] * 4, w=480), work=AN(fr(f\"She spends QR {BOX}\"), \"90\") + AN(fr(f\"QR {BOX} is left.\"), \"30\"), a=\"120 ÷ 4 = 30. 30 × 3 = 90. She spends QR 90. QR 30 is left.\")",
+   "g": {
+    "intro": "In this problem we find a fraction of an amount of money.",
+    "teach": "1 part: 120 ÷ 4 = 30. 3 parts: 30 × 3 = 90. 120 − 90 = 30 is left.",
+    "how": [
+     "120 ÷ 4 = 30. Write 30 in each part.",
+     "3 parts: 30 × 3 = 90. Dana spends QR 90.",
+     "120 − 90 = 30. QR 30 is left."
+    ],
+    "say": "1 part: 120 ÷ 4 = [30]. / I need *3 parts*. | 30 × 3 = [90]. / 120 − 90 = [30]. / QR [30] is left.",
+    "tier": "Give the first step: 1 part is 30 is written. Student finds 3 parts.",
+    "watch": "Writing 40 (120 ÷ 3). Response: “How many equal parts in the whole? 4.”",
+    "concrete": [
+     "Take QR 120 in play notes. Exchange for 12 tens.",
+     "Share into 4 equal piles: QR 30 each.",
+     "Take 3 piles away: QR 90. 1 pile is left: QR 30."
+    ],
+    "visual": [
+     "Draw a bar of 120 in 4 equal parts. Write 30 in each.",
+     "Cross out 3 parts: 90.",
+     "1 part is left: 30."
+    ],
+    "words": "One fourth is QR 30. She spends 3 parts. How many parts are left?",
+    "best": [
+     {
+      "k": "fractionofset",
+      "total": 120,
+      "num": 3,
+      "den": 4,
+      "answer": 90
+     },
+     {
+      "k": "barmodel",
+      "mode": "share",
+      "total": 120,
+      "groups": 4,
+      "each": 30
+     },
+     {
+      "k": "fractionbar",
+      "den": 4,
+      "shaded": 3,
+      "bars": 1
+     }
+    ]
+   },
+   "g3": {
+    "say": "Draw the bar for QR 120. First find 1 part.",
+    "ask": "What is 1 part? How many parts does Dana spend?",
+    "right": "She spends QR 90. QR 30 is left.",
+    "mistake": "Writes 90 for what is left: that is what she spends."
+   },
+   "steps": {
+    "goal": "We find: how much Dana spends, then how much is left.",
+    "steps": [
+     "The whole is QR 120. It has 4 equal parts.",
+     "Find 1 part: 120 ÷ 4 = 30.",
+     "She spends 3 parts: 3 × 30 = 90.",
+     "So 120 − 90 = 30. QR 30 is left."
+    ],
+    "why": "3 parts are spent, so 1 part of 30 is left.",
+    "say": [
+     "1 part: 120 ÷ 4 = 30.",
+     "3 parts: QR 90.",
+     "1 part is left: QR 30."
+    ],
+    "answer": "She spends QR 90. QR 30 is left.",
+    "keep": [
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "lab": "",
+        "parts": [
+         [
+          1,
+          "?",
+          "w"
+         ],
+         [
+          1,
+          "?",
+          "w"
+         ],
+         [
+          1,
+          "?",
+          "w"
+         ],
+         [
+          1,
+          "?",
+          "w"
+         ]
+        ],
+        "top": "QR 120"
+       }
+      ]
+     },
+     [
+      {
+       "k": "bar",
+       "rows": [
+        {
+         "lab": "",
+         "parts": [
+          [
+           1,
+           "30",
+           "b"
+          ],
+          [
+           1,
+           "30",
+           "b"
+          ],
+          [
+           1,
+           "30",
+           "b"
+          ],
+          [
+           1,
+           "30",
+           "b"
+          ]
+         ],
+         "top": "QR 120"
+        }
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "120 ÷ 4 = 30"
+       ]
+      }
+     ],
+     [
+      {
+       "k": "bar",
+       "rows": [
+        {
+         "lab": "",
+         "parts": [
+          [
+           1,
+           "30",
+           "o"
+          ],
+          [
+           1,
+           "30",
+           "o"
+          ],
+          [
+           1,
+           "30",
+           "o"
+          ],
+          [
+           1,
+           "30",
+           "w"
+          ]
+         ],
+         "top": "QR 120",
+         "under": [
+          [
+           0,
+           2,
+           "spends 90"
+          ]
+         ]
+        }
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "3 × 30 = 90"
+       ]
+      }
+     ],
+     [
+      {
+       "k": "bar",
+       "rows": [
+        {
+         "lab": "",
+         "parts": [
+          [
+           1,
+           "30",
+           "o"
+          ],
+          [
+           1,
+           "30",
+           "o"
+          ],
+          [
+           1,
+           "30",
+           "o"
+          ],
+          [
+           1,
+           "30",
+           "g"
+          ]
+         ],
+         "top": "QR 120",
+         "under": [
+          [
+           0,
+           2,
+           "spends 90"
+          ],
+          [
+           3,
+           3,
+           "left"
+          ]
+         ]
+        }
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "120 − 90 = 30"
+       ]
+      }
+     ]
+    ],
+    "pic": {
+     "first": true,
+     "see": []
+    }
+   },
+   "materials": "play notes: 12 tens",
+   "draw": [
+    [
+     "t",
+     66,
+     118,
+     "30",
+     "r",
+     28
+    ],
+    [
+     "t",
+     186,
+     118,
+     "30",
+     "r",
+     28
+    ],
+    [
+     "t",
+     306,
+     118,
+     "30",
+     "r",
+     28
+    ],
+    [
+     "t",
+     426,
+     118,
+     "30",
+     "r",
+     28
+    ]
+   ]
+  }
+ }
+}

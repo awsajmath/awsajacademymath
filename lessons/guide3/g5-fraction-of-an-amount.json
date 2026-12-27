@@ -14,7 +14,7 @@
   {"n": 11, "say": "Talk to your partner about who is right and why.", "ask": "What is 2/3 of 36?", "look_for": {"right": "Mariam: 36 ÷ 3 = 12. 12 × 2 = 24.", "mistake": "Rashid: stops at 1 part."}},
   {"n": 12, "say": "Divide by 5, then multiply by 4.", "ask": "What is 4/5 of 300?", "look_for": {"right": "300 ÷ 5 = 60. 60 × 4 = 240.", "mistake": "Writing 60, only 1 part."}},
   {"n": 13, "say": "Divide by 10, then multiply by 7.", "ask": "What is 7/10 of 490 g?", "look_for": {"right": "490 ÷ 10 = 49. 49 × 7 = 343 g.", "mistake": "Writes 49 g: finds 1/10 and does not multiply by 7."}},
-  {"n": 14, "say": "Find half first, then a fourth of what is left.", "ask": "How much does Dana have now?", "look_for": {"right": "1/2 of 120 = 60, so 60 is left. 1/4 of 60 = 15. 60 − 15 = QR 45.", "mistake": "Taking 1/4 of 120 instead of 1/4 of 60."}},
+  {"n": 14, "say": "Draw the bar for QR 120. First find 1 part.", "ask": "What is 1 part? How many parts does Dana spend?", "look_for": {"right": "She spends QR 90. QR 30 is left.", "mistake": "Writes 90 for what is left: that is what she spends."}},
   {"n": 15, "say": "Now try this one on your own.", "ask": "How much is 1 of the 4 equal parts?", "look_for": {"right": "7", "mistake": "Writes 4: does not divide 28 by 4."}},
   {"n": 16, "say": "Now try this one on your own.", "ask": "How much is 1 part?", "look_for": {"right": "60", "mistake": "Finds 1 part and stops."}},
   {"n": 17, "say": "Pick the first number. Find 3 fourths of it.", "ask": "What is 3 fourths of 8?", "look_for": {"right": "3/4 of 8 = 1/2 of 12 · 3/4 of 16 = 1/2 of 24 · 3/4 of 40 = 1/2 of 60. Check: find both answers. They must be the same.", "mistake": "Writes the same number in both boxes."}},

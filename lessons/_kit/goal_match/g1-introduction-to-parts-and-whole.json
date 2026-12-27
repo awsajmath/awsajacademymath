@@ -1,0 +1,216 @@
+{
+ "id": "G1_Introduction_to_parts_and_whole",
+ "module": "g1_introduction_to_parts_and_whole",
+ "gap": "The Exit asked only for the whole. The goal is the whole and the parts.",
+ "new": {
+  "exit-0": {
+   "item": "dict(OLD, prompt=\"Look at the model. Complete.\", work=AN(SENT(), \"7\", \"4\", \"3\"), a=\"The whole is 7. The parts are 4 and 3.\")",
+   "g": {
+    "intro": "In this problem we find the whole and the parts.",
+    "teach": "The whole is the top circle: 7. The parts are under it: 4 and 3.",
+    "how": [
+     "Find the whole at the top: 7.",
+     "Find the 2 parts under it: 4 and 3.",
+     "Write the 3 numbers."
+    ],
+    "say": "The *whole* is [7]. | The *parts* are / [4] and [3].",
+    "tier": "Point to the whole first. Then point to the 2 parts.",
+    "watch": "Writing 4 as the whole. Response: “Which circle has both parts in it?”",
+    "concrete": [
+     "Make a tower of 4 cubes in one color and 3 cubes in another.",
+     "Snap them together. Count the whole tower: 7.",
+     "Snap it apart: the 2 colors are the parts, 4 and 3."
+    ],
+    "visual": [
+     "Point to the big circle at the top. Write “whole”.",
+     "Point to the 2 circles under it. Write “part” 2 times."
+    ],
+    "words": "The parts join to make the whole: 4 and 3 make 7.",
+    "best": [
+     {
+      "k": "partwhole",
+      "whole": 7,
+      "parts": [
+       4,
+       3
+      ]
+     },
+     {
+      "k": "partmat",
+      "whole": 7,
+      "parts": [
+       4,
+       3
+      ],
+      "start": "whole"
+     },
+     {
+      "k": "cube",
+      "count": 7
+     }
+    ]
+   },
+   "g3": {
+    "say": "Show me what you learned today on your own.",
+    "ask": "Which number is the whole? Which are the parts?",
+    "right": "The whole is 7. The parts are 4 and 3.",
+    "mistake": "Writes 4 as the whole: picks a part."
+   },
+   "steps": {
+    "goal": "We find: the whole and the parts.",
+    "steps": [
+     "Look at the 2 circles at the bottom. These are the parts.",
+     "The parts join at the top. The top circle is the whole.",
+     "So the whole is 7. The parts are 4 and 3."
+    ],
+    "why": "The parts join to make the whole: 4 + 3 = 7.",
+    "say": [
+     "The whole is 7.",
+     "The parts are 4 and 3."
+    ],
+    "answer": "The whole is 7. The parts are 4 and 3.",
+    "keep": [
+     {
+      "k": "own",
+      "marks": [
+       [
+        "t",
+        -16,
+        97,
+        "part",
+        "r",
+        28
+       ],
+       [
+        "t",
+        146,
+        97,
+        "part",
+        "r",
+        28
+       ]
+      ],
+      "crop": [
+       -34,
+       -4,
+       198,
+       136
+      ],
+      "h": 300
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "t",
+        -16,
+        97,
+        "part",
+        "r",
+        28
+       ],
+       [
+        "t",
+        146,
+        97,
+        "part",
+        "r",
+        28
+       ],
+       [
+        "arrow",
+        22,
+        62,
+        38,
+        32
+       ],
+       [
+        "arrow",
+        108,
+        62,
+        92,
+        32
+       ],
+       [
+        "t",
+        118,
+        18,
+        "whole",
+        "b",
+        28
+       ]
+      ],
+      "crop": [
+       -34,
+       -4,
+       198,
+       136
+      ],
+      "h": 300
+     },
+     [
+      {
+       "k": "own",
+       "marks": [
+        [
+         "ring",
+         36,
+         1,
+         58,
+         58
+        ],
+        [
+         "t",
+         -16,
+         97,
+         "part",
+         "r",
+         28
+        ],
+        [
+         "t",
+         146,
+         97,
+         "part",
+         "r",
+         28
+        ],
+        [
+         "t",
+         118,
+         18,
+         "whole",
+         "b",
+         28
+        ]
+       ],
+       "crop": [
+        -34,
+        -4,
+        198,
+        136
+       ],
+       "h": 300
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "eq",
+         "whole {b:7}, parts {b:4} and {b:3}",
+         32
+        ]
+       ]
+      }
+     ]
+    ],
+    "pic": {
+     "first": true,
+     "see": []
+    }
+   },
+   "line": "Reads the model: the whole is 7, the parts are 4 and 3.",
+   "materials": "7 cubes in 2 colors"
+  }
+ }
+}

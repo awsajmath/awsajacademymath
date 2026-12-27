@@ -177,23 +177,6 @@
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  },
  "youdo-1": {
-  "asks": {"n": 4, "1": "How many squares from the line are (3, 3) and (3, 7)?"},
-  "goal": "We find: the vertices of the reflected rectangle.",
-  "steps": [
-   "(1, 3) and (1, 7) are 4 squares left of the line. Count 4 right of it.",
-   "(3, 3) and (3, 7) are 2 squares left of the line. Count 2 right of it.",
-   "Each new vertex stays in the same row.",
-   "So the image vertices are (9, 3), (7, 3), (7, 7), (9, 7)."
-  ],
-  "why": "A reflection is a flip: each vertex is the same distance from the mirror line on the other side.",
-  "say": [
-   "Same distance from the line.",
-   "On the other side."
-  ],
-  "answer": "Image vertices (9, 3), (7, 3), (7, 7), (9, 7).",
-  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
- },
- "youdo-2": {
   "asks": {"n": 4, "2": "Does each new vertex stay in its row or its column?"},
   "goal": "We find: the vertices of the reflected square.",
   "steps": [
@@ -209,6 +192,23 @@
    "(4, 5) goes to (4, 3)."
   ],
   "answer": "Image vertices (4, 3), (6, 3), (6, 1), (4, 1).",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "youdo-2": {
+  "asks": {"n": 4, "1": "How many squares from the line are (3, 3) and (3, 7)?"},
+  "goal": "We find: the vertices of the reflected rectangle.",
+  "steps": [
+   "(1, 3) and (1, 7) are 4 squares left of the line. Count 4 right of it.",
+   "(3, 3) and (3, 7) are 2 squares left of the line. Count 2 right of it.",
+   "Each new vertex stays in the same row.",
+   "So the image vertices are (9, 3), (7, 3), (7, 7), (9, 7)."
+  ],
+  "why": "A reflection is a flip: each vertex is the same distance from the mirror line on the other side.",
+  "say": [
+   "Same distance from the line.",
+   "On the other side."
+  ],
+  "answer": "Image vertices (9, 3), (7, 3), (7, 7), (9, 7).",
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  },
  "youdo-4": {
@@ -455,21 +455,23 @@
   }
  },
  "exit-0": {
-  "goal": "We decide: where is the image?",
+  "asks": {"n": 4, "1": "How far is each vertex from the line?"},
+  "goal": "We find: the image of the triangle.",
   "steps": [
-   "Draw the vertical line. The vertex is 3 squares left of it.",
-   "The image is on the other side of the line: on the right.",
-   "The image is the same distance from the line. How many squares is that?",
-   "So count 3 squares right. Circle 3 squares right of the line."
+   "The line is horizontal. Count down from each vertex to the line.",
+   "(2, 6) and (6, 6) are 2 squares above. Mark 2 squares below.",
+   "(6, 5) is 1 square above. Mark 1 square below.",
+   "So join the 3 marks. That is the image."
   ],
-  "why": "A reflection is the same distance from the line, on the other side.",
+  "why": "A reflection is a flip. Each vertex and its image are the same distance from the line.",
   "say": [
-   "The other side: right.",
-   "The same distance: 3.",
-   "3 squares right."
+   "The line is horizontal.",
+   "2 above, so 2 below.",
+   "1 above, so 1 below."
   ],
-  "answer": "3 squares right of the line",
-  "keep": [{"k": "cards", "items": ["3 squares right of the line", "3 squares left of the line", "6 squares right of the line"], "w": 1}, {"k": "grid", "x": [-7, 7], "y": [0, 4], "noax": true, "mirror": "x=0", "pts": [[-3, 2, "vertex", "r"]], "arrows": [[0, 1, -3, 1, "3"]]}, [{"k": "grid", "x": [-7, 7], "y": [0, 4], "noax": true, "mirror": "x=0", "pts": [[-3, 2, "vertex", "r"]], "arrows": []}, {"k": "cards", "items": ["3 squares right of the line", "3 squares left of the line", "6 squares right of the line"], "dim": [1], "w": 1}], [{"k": "grid", "x": [-7, 7], "y": [0, 4], "noax": true, "mirror": "x=0", "pts": [[-3, 2, "vertex", "r"]], "arrows": [[0, 1, -3, 1, "3"], [0, 1, 3, 1, "?"]]}], [{"k": "grid", "x": [-7, 7], "y": [0, 4], "noax": true, "mirror": "x=0", "pts": [[-3, 2, "vertex", "r"], [3, 2, "image", "b"]], "arrows": [[0, 1, -3, 1, "3"], [0, 1, 3, 1, "3"]]}, {"k": "cards", "items": ["3 squares right of the line", "3 squares left of the line", "6 squares right of the line"], "now": [0], "dim": [1, 2], "w": 1}]]
+  "answer": "The image vertices are (2, 2), (6, 2) and (6, 3).",
+  "keep": [{"k": "own", "marks": [["dot", 106.2, 93.6, "r"], ["dot", 226.2, 93.6, "r"], ["dot", 226.2, 123.6, "r"], ["arrow", 106.2, 93.6, 106.2, 153.6, "r"], ["t", 90.2, 131.6, "2", "r", 28]]}, {"k": "own", "marks": [["arrow", 106.2, 93.6, 106.2, 153.6, "r"], ["arrow", 106.2, 153.6, 106.2, 213.6, "r"], ["dot", 106.2, 213.6, "b"], ["dot", 226.2, 213.6, "b"], ["t", 90.2, 131.6, "2", "r", 28], ["t", 90.2, 191.6, "2", "r", 28]]}, {"k": "own", "marks": [["dot", 106.2, 213.6, "b"], ["dot", 226.2, 213.6, "b"], ["arrow", 226.2, 123.6, 226.2, 153.6, "r"], ["arrow", 226.2, 153.6, 226.2, 183.6, "r"], ["dot", 226.2, 183.6, "b"], ["t", 242.2, 146.6, "1", "r", 28], ["t", 242.2, 176.6, "1", "r", 28]]}, {"k": "own", "marks": [["path", "M106.2,213.6 L226.2,213.6 L226.2,183.6 Z", "r"]]}],
+  "pic": {"first": true, "see": []}
  },
  "exit-1": {
   "goal": "We decide: which coordinate stays the same?",

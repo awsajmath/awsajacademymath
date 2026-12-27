@@ -1,0 +1,211 @@
+{
+ "id": "G3_Find_1_10_100_1000_more_or_less",
+ "module": "g3_find_more_or_less",
+ "gap": "We Do 2 and You Do need 10 less with 0 tens (exchange 1 hundred). No I Do showed an exchange when we go back.",
+ "new": {
+  "ido-1": {
+   "item": "dict(prompt=\"Find the missing numbers.\", svg=write(PVB(4, 9, 0, 7)), work=AN(f'<p class=\"frame\">{BOX} is 100 more than 4,907</p><p class=\"frame\">4,907 is 10 more than {BOX}</p>', \"5,007\", \"4,897\"), a=\"5,007 and 4,897\", notes=\"9 hundreds and 1 hundred make 10 hundreds: exchange for 1 thousand, 5,007. 4,907 is 10 more, so go back 10. There are 0 tens: exchange 1 hundred for 10 tens. Take 1 ten away: 4,897.\")",
+   "g": {
+    "intro": "In this problem we find 100 more. Then we go back 10 to find the start number.",
+    "teach": "10 hundreds make 1 thousand. No tens to take away? Exchange 1 hundred for 10 tens.",
+    "how": [
+     "9 hundreds + 1 hundred = 10 hundreds. Exchange them for 1 thousand: 5,007.",
+     "4,907 is 10 more than the missing number. Go back 10.",
+     "0 tens: exchange 1 hundred for 10 tens. Take 1 ten away.",
+     "8 hundreds and 9 tens: 4,897."
+    ],
+    "say": "10 hundreds make 1 thousand. / 100 more is [5,007]. | 10 more: I go *back* 10. / I exchange 1 hundred. / The number is [4,897].",
+    "tier": "Smaller: 10 less than 107 first. 0 tens: exchange 1 hundred. That is 97.",
+    "watch": "Writing 4,917 for the last line. Response: “4,907 is the bigger number. Is the missing number bigger or smaller?”",
+    "concrete": [
+     "Build 4,907 with place value counters.",
+     "Add one 100 counter. Exchange 10 hundreds for 1 thousand: 5,007.",
+     "Build 4,907 again. Exchange 1 hundred for 10 tens. Take 1 ten away: 4,897."
+    ],
+    "visual": [
+     "Point to the 9 hundreds. Draw 1 more and ring all 10.",
+     "Draw 4,907 again. Cross out 1 hundred and draw 10 tens.",
+     "Cross out 1 ten: 4,897."
+    ],
+    "words": "Which number is bigger? Are there tens to take away? What can I exchange?",
+    "best": [
+     {
+      "k": "base10",
+      "a": 4907,
+      "b": 10,
+      "op": "-",
+      "cols": [
+       "Th",
+       "H",
+       "T",
+       "O"
+      ]
+     },
+     {
+      "k": "base10",
+      "a": 4907,
+      "b": 100,
+      "op": "+",
+      "cols": [
+       "Th",
+       "H",
+       "T",
+       "O"
+      ]
+     },
+     {
+      "k": "pvchart",
+      "cols": [
+       "Th",
+       "H",
+       "T",
+       "O"
+      ],
+      "digits": 4907
+     }
+    ]
+   },
+   "g3": {
+    "say": "4,907 is 10 more than my number, so I go back 10. There are 0 tens. I exchange 1 hundred.",
+    "ask": "Is the missing number bigger or smaller than 4,907?",
+    "right": "5,007; smaller: 4,897",
+    "mistake": "Writes 4,917: adds 10, does not go back."
+   },
+   "steps": {
+    "goal": "We find: ? is 100 more than 4,907, and 4,907 is 10 more than ?.",
+    "steps": [
+     "Add 1 hundred to 4,907. 10 hundreds: exchange them for 1 thousand. 100 more is 5,007.",
+     "4,907 is 10 more than the missing number. The missing number is smaller. Go back 10.",
+     "4,907 has 0 tens. Exchange 1 hundred for 10 tens.",
+     "Take 1 ten away: 9 tens are left.",
+     "So 100 more than 4,907 is 5,007, and 4,907 is 10 more than 4,897."
+    ],
+    "why": "10 less undoes 10 more. Check: 4,897 + 10 = 4,907.",
+    "say": [
+     "10 more: go back 10.",
+     "0 tens: exchange 1 hundred.",
+     "The number is 4,897."
+    ],
+    "answer": "100 more than 4,907 is 5,007. 4,907 is 10 more than 4,897.",
+    "pic": {
+     "first": true,
+     "see": []
+    },
+    "keep": [
+     {
+      "k": "pv",
+      "cols": "Th H T O",
+      "rows": [
+       [
+        "start",
+        "4,907"
+       ],
+       [
+        "+ 100",
+        "5,007"
+       ]
+      ],
+      "same": true,
+      "hl": [
+       "Th",
+       "H"
+      ]
+     },
+     {
+      "k": "pv",
+      "cols": "Th H T O",
+      "rows": [
+       [
+        "number",
+        "????"
+       ],
+       [
+        "+ 10",
+        "4,907"
+       ]
+      ],
+      "same": true
+     },
+     {
+      "k": "gk",
+      "p": [
+       [
+        "pvc",
+        [
+         1000,
+         100,
+         10,
+         1
+        ],
+        [
+         4,
+         9,
+         0,
+         7
+        ],
+        {
+         "x": [
+          0,
+          1,
+          0,
+          0
+         ],
+         "a": [
+          0,
+          0,
+          10,
+          0
+         ]
+        }
+       ]
+      ]
+     },
+     {
+      "k": "gk",
+      "p": [
+       [
+        "pvc",
+        [
+         1000,
+         100,
+         10,
+         1
+        ],
+        [
+         4,
+         8,
+         10,
+         7
+        ],
+        {
+         "x": [
+          0,
+          0,
+          1,
+          0
+         ]
+        }
+       ]
+      ]
+     },
+     {
+      "k": "gk",
+      "p": [
+       [
+        "eq",
+        "4,907 + 100 = {b:5,007}",
+        36
+       ],
+       [
+        "eq",
+        "{b:4,897} + 10 = 4,907",
+        36
+       ]
+      ]
+     }
+    ]
+   },
+   "materials": "place value counters, a Th | H | T | O chart mat"
+  }
+ }
+}

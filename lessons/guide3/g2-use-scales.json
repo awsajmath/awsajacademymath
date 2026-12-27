@@ -84,11 +84,11 @@
   },
   {
    "n": 10,
-   "say": "The end number is 200, not 100.",
-   "ask": "What is each interval worth?",
+   "say": "This scale starts at 100, not 0.",
+   "ask": "What number does the arrow point to?",
    "look_for": {
-    "right": "40",
-    "mistake": "Writes 20: does 100 ÷ 5."
+    "right": "150",
+    "mistake": "Writes 50: starts counting at 0."
    }
   },
   {
@@ -111,11 +111,11 @@
   },
   {
    "n": 13,
-   "say": "This scale starts at 100, not 0.",
-   "ask": "What number does the arrow point to?",
+   "say": "The end number is 200, not 100.",
+   "ask": "What is each interval worth?",
    "look_for": {
-    "right": "150",
-    "mistake": "Writes 50: starts counting at 0."
+    "right": "40",
+    "mistake": "Writes 20: does 100 ÷ 5."
    }
   },
   {
@@ -166,10 +166,10 @@
   {
    "n": 19,
    "say": "Work alone, then check how you feel.",
-   "ask": "What is each interval worth?",
+   "ask": "How many gaps are there? How many gaps to the arrow?",
    "look_for": {
-    "right": "20",
-    "mistake": "Writes 5 or 25: counts the gaps or marks only."
+    "right": "30; 90",
+    "mistake": "Writes 40: counts the 3 marks inside, not the 4 gaps."
    }
   },
   {

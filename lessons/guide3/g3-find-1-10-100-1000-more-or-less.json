@@ -75,11 +75,11 @@
   },
   {
    "n": 9,
-   "say": "4,907 is 1,000 more than my number, so I go back 1,000.",
+   "say": "4,907 is 10 more than my number, so I go back 10. There are 0 tens. I exchange 1 hundred.",
    "ask": "Is the missing number bigger or smaller than 4,907?",
    "look_for": {
-    "right": "5,007; smaller: 3,907",
-    "mistake": "Writes 5,907: adds 1,000, does not go back."
+    "right": "5,007; smaller: 4,897",
+    "mistake": "Writes 4,917: adds 10, does not go back."
    }
   },
   {

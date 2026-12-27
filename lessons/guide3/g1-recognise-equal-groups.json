@@ -175,10 +175,10 @@
   {
    "n": 20,
    "say": "Show me what you learned today on your own.",
-   "ask": "How many groups do you draw?",
+   "ask": "How do you know the groups are equal?",
    "look_for": {
-    "right": "3 circles with 2 in each · 3 · 2 · 6",
-    "mistake": "Draws 2 groups of 3."
+    "right": "B · 3 · 4 · 12",
+    "mistake": "Circles A: does not count the last group."
    }
   },
   {

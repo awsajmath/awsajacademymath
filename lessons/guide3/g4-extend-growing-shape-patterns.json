@@ -75,11 +75,11 @@
   },
   {
    "n": 9,
-   "say": "Each step adds a column of 2.",
-   "ask": "How many squares are in step 4 and step 5?",
+   "say": "Count the new squares in each step.",
+   "ask": "How many are added each step?",
    "look_for": {
-    "right": "Each step adds a column of 2. Step 4: 8, step 5: 10",
-    "mistake": "Adds 1 each step: writes 7 and 8."
+    "right": "+ 2, then + 3, then + 4: step 4 has 10",
+    "mistake": "Adds 2 every time: writes 8 for step 4."
    }
   },
   {
@@ -102,11 +102,11 @@
   },
   {
    "n": 12,
-   "say": "Count the new squares in each step.",
-   "ask": "How many are added each step?",
+   "say": "Each step adds a column of 2.",
+   "ask": "How many squares are in step 4 and step 5?",
    "look_for": {
-    "right": "+ 2, then + 3, then + 4: step 4 has 10",
-    "mistake": "Adds 2 every time: writes 8 for step 4."
+    "right": "Each step adds a column of 2. Step 4: 8, step 5: 10",
+    "mistake": "Adds 1 each step: writes 7 and 8."
    }
   },
   {
@@ -193,9 +193,9 @@
   {
    "n": 22,
    "say": "Work alone and show me what you learned today.",
-   "ask": "How many squares are in step 4?",
+   "ask": "How many squares are added each step?",
    "look_for": {
-    "right": "11 (2, 5, 8, 11: adds 3)",
+    "right": "Adds 3 · Step 4 has 11 squares (2, 5, 8, 11)",
     "mistake": "Writes 10: adds 2 each step, not 3."
    }
   },

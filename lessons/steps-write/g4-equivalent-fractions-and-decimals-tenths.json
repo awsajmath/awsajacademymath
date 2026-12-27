@@ -160,21 +160,25 @@
   "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["2 ?/10 = ?"]}]], "write": [{"k": "eq", "rows": ["2 ?/10 = ?"]}, {"k": "eq", "rows": ["2 6/10 = ?"]}, {"k": "eq", "rows": ["2 6/10 = ?"]}, {"k": "eq", "rows": ["2 6/10 = 2.6", "2 7/10 = 2.7", "2 9/10 = 2.9"]}]}
  },
  "exit-0": {
-  "goal": "We find: 3/10 as a decimal.",
+  "asks": {"n": 3, "1": "How many tenths is 0.8?"},
+  "goal": "We find: 0.8 as a fraction.",
   "steps": [
-   "3/10 is 3 tenths.",
-   "Tenths go in the first place after the decimal point.",
-   "There are no ones, so write 0 in the ones place.",
-   "So 3/10 = 0.3."
+   "Read 0.8 in the chart. The 8 is in the tenths place.",
+   "0.8 is 8 tenths: 8 of 10 equal parts.",
+   "So 0.8 = 8/10."
   ],
-  "why": "3 tenths is 3 of 10 equal parts.",
+  "why": "Tenths means 10 equal parts in 1 whole, so the denominator is 10.",
   "say": [
-   "Tenths go 1 place after the point.",
-   "3/10 is 0.3."
+   "0.8 is 8 tenths.",
+   "Tenths: the denominator is 10."
   ],
-  "answer": "3/10 = 0.3.",
-  "note": "Empty Exit key; the answer is worked out from the guide.",
-  "keep": [-1, -1, -1, -1]
+  "answer": "0.8 = 8/10.",
+  "keep": [{"k": "pv", "cols": "O . t", "rows": ["0.8"], "hl": ["t"]}, [{"k": "frac", "items": [[8, 10]]}, {"k": "eq", "rows": ["0.8 = 8 tenths"]}], [{"k": "frac", "items": [[8, 10]]}, {"k": "eq", "rows": ["0.8 = 8/10"]}]],
+  "pic": {"first": true, "see": []},
+  "boxes": [
+   "8",
+   "10"
+  ]
  },
  "exit-1": {
   "goal": "We find: 2 7/10 as a decimal.",

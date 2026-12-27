@@ -21,23 +21,23 @@
   {
    "id": "G4_Multiply_a_mixed_number_by_an_integer-exit-1",
    "n": 1,
-   "prompt": "Multiply 1 1/7 × 3. Break apart first.",
+   "prompt": "Multiply 2 2/3 × 2. Break apart first.",
    "kind": "text",
-   "answer_line": "1 1/7 × 3 = ___ ___ / ___",
-   "read_aloud": "Say: \"Multiply 1 1/7 × 3. Break apart first.\"",
+   "answer_line": "2 2/3 × 2 = ⟦5⟧ ⟦1⟧ / ⟦3⟧",
+   "read_aloud": "Say: \"Multiply 2 2/3 × 2. Break apart first.\"",
    "ccss": "4.NF.B.4",
    "source_lesson": {
     "title": "Multiply a mixed number by an integer",
     "url": "lessons/g4-multiply-a-mixed-number-by-an-integer/",
     "problem": "Exit 1"
    },
-   "answer": "3 3/7",
-   "answer_full": "3 3/7",
-   "work": "<p class=\"frame\">1 1/7 × 3 = <span class=\"box\"></span><span class=\"sfrac fbox\"><span class=\"fn\"><span class=\"box\"></span></span><span class=\"fd\"><span class=\"box\"></span></span></span></p>",
+   "answer": "5 1/3 (4 + 4/3 = 4 + 1 1/3)",
+   "answer_full": "5 1/3 (4 + 4/3 = 4 + 1 1/3)",
+   "work": "<p class=\"frame\">2 2/3 × 2 = <span class=\"box\" data-an=\"5\"></span><span class=\"sfrac fbox\"><span class=\"fn\"><span class=\"box\" data-an=\"1\"></span></span><span class=\"fd\"><span class=\"box\" data-an=\"3\"></span></span></span></p>",
    "teacher": {
-    "introduce": "In this problem we break apart and multiply.",
-    "ell": "Read it aloud.",
-    "tier2": "Allow a part-whole tree."
+    "introduce": "In this problem we multiply both parts. The fraction part is more than 1.",
+    "ell": "Students say: “I multiply *both parts*. | 2 × 2 = [4]. / 2 thirds × 2 = [4] thirds / = [1 and 1 third]. | 4 + 1 and 1 third / = [5 and 1 third].”",
+    "tier2": "Exit: no change to the task. Read it aloud; answer by pointing or saying."
    }
   },
   {

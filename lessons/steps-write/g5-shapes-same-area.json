@@ -241,38 +241,22 @@
   "answer": "3,462 rounds to 3,000."
  },
  "ido-2": {
-  "mid": {"1": ["12"], "2": ["6"], "3": ["4"]},
-  "goal": "We find: every rectangle with area 12 cm².",
+  "goal": "We find: 2 different rectangles with an area of 16 cm².",
   "steps": [
-   "1 row: 12 ÷ 1 = 12. The pair is 1 × 12.",
-   "2 rows: 12 ÷ 2 = 6. The pair is 2 × 6.",
-   "3 rows: 12 ÷ 3 = 4. The pair is 3 × 4.",
-   "4 rows is 4 × 3. We have it already. Stop.",
-   "So the rectangles are 1 × 12, 2 × 6 and 3 × 4."
+   "Area = length × width. Find 2 numbers that multiply to make 16.",
+   "2 × 8 = 16. Draw 2 rows of 8 squares.",
+   "Find a different pair: 4 × 4 = 16. Draw 4 rows of 4 squares.",
+   "So 2 cm by 8 cm and 4 cm by 4 cm have the same area: 16 cm²."
   ],
-  "why": "Each factor pair of 12 makes a rectangle with 12 squares.",
+  "why": "2 × 8 and 4 × 4 both make 16 squares. A square is a rectangle too.",
   "say": [
-   "Start with 1 row.",
-   "Try 2 rows, then 3 rows.",
-   "Stop when a pair repeats."
+   "Find a factor pair of 16.",
+   "Draw the rows.",
+   "16 squares in each."
   ],
-  "answer": "1 × 12, 2 × 6 and 3 × 4 (in cm).",
-  "pic": {
-   "fp": "a6bxhz",
-   "make": [
-    ["Take 12 square tiles. Each tile is 1 cm². Put them all in 1 row.", {"k": "arr", "r": 1, "c": 12, "as": "sq"}],
-    ["Push the 12 tiles into 2 equal rows. Count the tiles in 1 row.", {"k": "arr", "r": 2, "c": 6, "as": "sq"}],
-    ["Push the 12 tiles into 3 equal rows. Count the tiles in 1 row.", {"k": "arr", "r": 3, "c": 4, "as": "sq"}],
-    ["Count all the tiles again. It is still 12. The area is the same each time.", {"+": 1}]
-   ],
-   "see": [
-    ["Draw 12 squares in 1 row. The rectangle is 1 cm tall. How long is it?", {"k": "shape", "shapes": [{"p": [[0, 0], [12, 0], [12, 1], [0, 1]], "grid": true, "sides": ["? cm", "", "", "1 cm"], "t": "12 cm²"}]}],
-    ["Draw 12 squares in 2 rows. It is 2 cm tall. How long is it?", {"k": "shape", "shapes": [{"p": [[0, 0], [6, 0], [6, 2], [0, 2]], "grid": true, "sides": ["? cm", "", "", "2 cm"], "t": "12 cm²", "c": "o"}]}],
-    ["Draw 12 squares in 3 rows. It is 3 cm tall. How long is it?", {"k": "shape", "shapes": [{"p": [[0, 0], [4, 0], [4, 3], [0, 3]], "grid": true, "sides": ["? cm", "", "", "3 cm"], "t": "12 cm²", "c": "g"}]}],
-    ["Try 4 rows. It is the 3-row rectangle turned. You have it already. Stop here.", {"k": "shape", "shapes": [{"p": [[0, 0], [4, 0], [4, 3], [0, 3]], "grid": true, "t": "3 rows", "c": "g"}, {"p": [[0, 0], [3, 0], [3, 4], [0, 4]], "grid": true, "t": "4 rows", "c": "n"}]}],
-    ["So count how long each rectangle is. Write the missing numbers.", [{"k": "shape", "shapes": [{"p": [[0, 0], [12, 0], [12, 1], [0, 1]], "grid": true, "t": "1 row"}, {"p": [[0, 0], [6, 0], [6, 2], [0, 2]], "grid": true, "t": "2 rows", "c": "o"}, {"p": [[0, 0], [4, 0], [4, 3], [0, 3]], "grid": true, "t": "3 rows", "c": "g"}]}, {"k": "eq", "rows": ["1 × ? = 12", "2 × ? = 12", "3 × ? = 12"]}]]
-   ]
-  }
+  "answer": "2 cm by 8 cm and 4 cm by 4 cm. (1 cm by 16 cm is also right.)",
+  "pic": {"first": true, "see": []},
+  "keep": [[{"k": "grid", "x": [0, 16], "y": [0, 5], "noax": true, "polys": []}, {"k": "eq", "rows": ["? × ? = 16"], "size": 36}], [{"k": "grid", "x": [0, 16], "y": [0, 5], "noax": true, "polys": [{"p": [[1, 1], [9, 1], [9, 3], [1, 3]], "c": "b", "t": "2 by 8"}]}, {"k": "eq", "rows": ["2 × 8 = 16"], "size": 34}], [{"k": "grid", "x": [0, 16], "y": [0, 5], "noax": true, "polys": [{"p": [[1, 1], [9, 1], [9, 3], [1, 3]], "c": "b", "t": "2 by 8"}, {"p": [[11, 1], [15, 1], [15, 5], [11, 5]], "c": "g", "t": "4 by 4"}]}, {"k": "eq", "rows": ["4 × 4 = 16"], "size": 34}], [{"k": "grid", "x": [0, 16], "y": [0, 5], "noax": true, "polys": [{"p": [[1, 1], [9, 1], [9, 3], [1, 3]], "c": "b", "t": "16 cm²"}, {"p": [[11, 1], [15, 1], [15, 5], [11, 5]], "c": "g", "t": "16 cm²"}]}, {"k": "eq", "rows": ["2 × 8 = 16", "4 × 4 = 16"], "size": 32}]]
  },
  "pre-2": {
   "goal": "We find: the factor pairs of 8.",
@@ -502,21 +486,21 @@
   }
  },
  "exit-1": {
-  "asks": {"n": 4, "1": "Which pairs of numbers multiply to make 12?"},
-  "goal": "We find: 2 different rectangles with an area of 12 cm².",
+  "goal": "We find: 2 different rectangles with an area of 18 cm².",
   "steps": [
-   "Area = length × width. Find 2 numbers that multiply to make 12.",
-   "Use factor pairs of 12: 4 × 3 and 6 × 2.",
-   "Draw the first one: 4 squares long and 3 squares wide. It has 12 squares.",
-   "So draw 4 cm by 3 cm and 6 cm by 2 cm. Both have an area of 12 cm²."
+   "Area = length × width. Find 2 numbers that multiply to make 18.",
+   "Use factor pairs of 18: 3 × 6 and 2 × 9.",
+   "Draw the first one: 3 rows of 6 squares. It has 18 squares.",
+   "So draw 3 cm by 6 cm and 2 cm by 9 cm. Both have an area of 18 cm²."
   ],
-  "why": "4 × 3 and 6 × 2 both make 12 squares.",
+  "why": "3 × 6 and 2 × 9 both make 18 squares.",
   "say": [
-   "Factor pairs of 12.",
-   "4 by 3 and 6 by 2.",
-   "12 squares in each."
+   "Factor pairs of 18.",
+   "3 by 6 and 2 by 9.",
+   "18 squares in each."
   ],
-  "answer": "For example: 4 cm by 3 cm and 6 cm by 2 cm.",
-  "keep": [[{"k": "grid", "x": [0, 16], "y": [0, 5], "noax": true, "polys": []}, {"k": "eq", "rows": ["? × ? = 12"], "size": 36}], [{"k": "grid", "x": [0, 16], "y": [0, 5], "noax": true, "polys": []}, {"k": "eq", "rows": ["4 × 3 = 12", "6 × 2 = 12"], "size": 32}], [{"k": "grid", "x": [0, 16], "y": [0, 5], "noax": true, "polys": [{"p": [[1, 1], [5, 1], [5, 4], [1, 4]], "c": "b", "t": "4 by 3"}]}, {"k": "eq", "rows": ["4 × 3 = 12"], "size": 36}], [{"k": "grid", "x": [0, 16], "y": [0, 5], "noax": true, "polys": [{"p": [[1, 1], [5, 1], [5, 4], [1, 4]], "c": "b", "t": "4 by 3"}, {"p": [[7, 1], [13, 1], [13, 3], [7, 3]], "c": "g", "t": "6 by 2"}]}, {"k": "eq", "rows": ["4 × 3 = 12", "6 × 2 = 12"], "size": 32}]]
+  "answer": "For example: 3 cm by 6 cm and 2 cm by 9 cm.",
+  "pic": {"first": true, "see": []},
+  "keep": [[{"k": "grid", "x": [0, 18], "y": [0, 5], "noax": true, "polys": []}, {"k": "eq", "rows": ["? × ? = 18"], "size": 36}], [{"k": "grid", "x": [0, 18], "y": [0, 5], "noax": true, "polys": []}, {"k": "eq", "rows": ["3 × 6 = 18", "2 × 9 = 18"], "size": 32}], [{"k": "grid", "x": [0, 18], "y": [0, 5], "noax": true, "polys": [{"p": [[1, 1], [7, 1], [7, 4], [1, 4]], "c": "b", "t": "3 by 6"}]}, {"k": "eq", "rows": ["3 × 6 = 18"], "size": 36}], [{"k": "grid", "x": [0, 18], "y": [0, 5], "noax": true, "polys": [{"p": [[1, 1], [7, 1], [7, 4], [1, 4]], "c": "b", "t": "3 by 6"}, {"p": [[8, 1], [17, 1], [17, 3], [8, 3]], "c": "g", "t": "2 by 9"}]}, {"k": "eq", "rows": ["3 × 6 = 18", "2 × 9 = 18"], "size": 32}]]
  }
 }

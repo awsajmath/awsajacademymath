@@ -75,11 +75,11 @@
   },
   {
    "n": 9,
-   "say": "99 is 1 less than 100.",
-   "ask": "What is 6,300 − 63?",
+   "say": "99 is near 100. I buy 100 helmets, then give 1 back.",
+   "ask": "What do we take away: 99 or 63? Why?",
    "look_for": {
-    "right": "6,300; 6,300 − 63 = 6,237",
-    "mistake": "Writing 6,201: takes away 99."
+    "right": "63. It is the cost of 1 helmet. QR 6,237",
+    "mistake": "Circles a): takes away 99, the number of helmets."
    }
   },
   {
@@ -157,10 +157,10 @@
   {
    "n": 18,
    "say": "Do the exit ticket on your own, then check how you feel.",
-   "ask": "What is 5,300 − 53?",
+   "ask": "Which way is quick? How many dates in all?",
    "look_for": {
-    "right": "5,300; 5,247",
-    "mistake": "Writing 5,299: takes away 1."
+    "right": "c) 57 × 100 − 57; 5,643 dates",
+    "mistake": "Circles b) and writes 5,601: takes away 99, not 1 box of 57."
    }
   },
   {

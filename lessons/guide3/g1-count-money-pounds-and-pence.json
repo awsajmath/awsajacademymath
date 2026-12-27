@@ -102,11 +102,11 @@
   },
   {
    "n": 12,
-   "say": "Look at the riyals only.",
-   "ask": "What goes with QR 10 to make QR 15?",
+   "say": "Sort first. Count the riyals, then the dirhams.",
+   "ask": "Which pieces are riyals?",
    "look_for": {
-    "right": "QR 5",
-    "mistake": "Writes 50 dh, looking at the dirhams."
+    "right": "QR 25 and 40 dh",
+    "mistake": "Writes 65: adds the riyals and dirhams as one number."
    }
   },
   {

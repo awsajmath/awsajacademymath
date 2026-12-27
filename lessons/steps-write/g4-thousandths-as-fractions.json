@@ -650,22 +650,29 @@
   "fill": ["2", "2", "352"]
  },
  "exit-0": {
-  "asks": {"n": 4, "1": "What are the tenths, hundredths and thousandths digits?"},
-  "goal": "We find: the parts of 243/1000.",
+  "goal": "We find: the shaded fraction and its parts.",
   "steps": [
-   "243 thousandths is 0.243. Write it in a place value chart.",
-   "The tenths digit is 2. The hundredths digit is 4. The thousandths digit is 3.",
-   "Add the 3 parts: 2 tenths, 4 hundredths and 3 thousandths.",
-   "So 243/1000 = 2/10 + 4/100 + 3/1000."
+   "The whole has 1,000 thin parts. 3 full columns are 300 parts.",
+   "2 full boxes are 20 parts.",
+   "There are 6 more thin parts: 300 + 20 + 6 = 326. The fraction is 326/1000.",
+   "So 326/1000 = 3/10 + 2/100 + 6/1000."
   ],
-  "why": "Each digit gives 1 part: tenths, hundredths, thousandths.",
+  "why": "1 column is 1 tenth, 1 box is 1 hundredth and 1 thin part is 1 thousandth.",
   "say": [
-   "2 tenths.",
-   "4 hundredths.",
-   "3 thousandths."
+   "3 columns: 3 tenths.",
+   "2 boxes: 2 hundredths.",
+   "6 thin parts: 6 thousandths."
   ],
-  "answer": "243/1000 = 2/10 + 4/100 + 3/1000",
-  "keep": [[{"k": "eq", "rows": ["243/1000 = 243 thousandths"], "size": 30}, {"k": "pv", "cols": "O . t h th", "rows": ["0.243"]}], {"k": "pv", "cols": "O . t h th", "rows": ["0.243"], "hl": ["t", "h", "th"]}, [{"k": "pv", "cols": "O . t h th", "rows": ["0.243"], "hl": ["t", "h", "th"]}, {"k": "eq", "rows": ["2 tenths + 4 hundredths + 3 thousandths"], "size": 26}], [{"k": "pv", "cols": "O . t h th", "rows": ["0.243"]}, {"k": "eq", "rows": ["243/1000 = 2/10 + 4/100 + 3/1000"]}]]
+  "answer": "326/1000 = 3/10 + 2/100 + 6/1000.",
+  "boxes": [
+   "326",
+   "1000",
+   "3",
+   "2",
+   "6"
+  ],
+  "keep": [[{"k": "own", "marks": []}, {"k": "eq", "rows": ["3 columns = 300"]}], [{"k": "own", "marks": []}, {"k": "eq", "rows": ["2 boxes = 20"]}], [{"k": "own", "marks": []}, {"k": "eq", "rows": ["300 + 20 + 6 = 326"]}], [{"k": "own", "marks": []}, {"k": "eq", "rows": ["326/1000 = 3/10 + 2/100 + 6/1000"], "size": 28}]],
+  "pic": {"first": true, "see": []}
  },
  "youdo-8": {
   "goal": "We find: the missing thousandths.",

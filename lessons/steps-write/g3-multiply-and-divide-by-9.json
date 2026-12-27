@@ -127,23 +127,24 @@
   "answer": "There are 4 groups, so 4 × 9 = 36."
  },
  "ido-1": {
-  "asks": {"n": 5, "3": "We know 3 × 9 = 27. Which divide facts go with it?"},
   "goal": "We find: the 4 facts in the fact family for the array.",
   "steps": [
-   "Count the rows: 3. In each row: 9.",
-   "Count in 9s, 3 times: 9, 18, 27.",
-   "3 × 9 = 27. Turn it: 9 × 3 = 27.",
+   "Start with a 10s fact: 3 × 10 = 30.",
+   "9 is 1 less than 10. Take 1 from each row: 30 − 3 = 27.",
+   "So 3 × 9 = 27. Turn it: 9 × 3 = 27.",
    "Divide undoes multiply: 27 ÷ 3 = 9, 27 ÷ 9 = 3.",
    "So 3 × 9 = 27, 9 × 3 = 27, 27 ÷ 3 = 9, 27 ÷ 9 = 3."
   ],
-  "why": "3 rows of 9 is 27, so 27 splits back into 3 and 9.",
+  "why": "3 rows of 9 is 3 less than 3 rows of 10.",
   "say": [
-   "3 rows of 9 is 27.",
-   "9 × 3 = 27.",
+   "3 × 10 = 30.",
+   "30 − 3 = 27.",
    "27 ÷ 3 = 9.",
    "27 ÷ 9 = 3."
   ],
-  "answer": "3 × 9 = 27, 9 × 3 = 27, 27 ÷ 3 = 9, 27 ÷ 9 = 3."
+  "answer": "3 × 9 = 27, 9 × 3 = 27, 27 ÷ 3 = 9, 27 ÷ 9 = 3.",
+  "keep": [[{"k": "arr", "r": 3, "c": 10, "h": 180}, {"k": "eq", "rows": ["3 × 10 = 30"]}], [{"k": "arr", "r": 3, "c": 10, "hc": [9], "h": 180}, {"k": "eq", "rows": ["30 − 3 = 27"]}], [{"k": "arr", "r": 9, "c": 3, "h": 230}, {"k": "eq", "rows": ["3 × 9 = 27", "9 × 3 = 27"]}], [{"k": "arr", "r": 3, "c": 9, "h": 180}, {"k": "eq", "rows": ["27 ÷ 3 = 9", "27 ÷ 9 = 3"]}], [{"k": "arr", "r": 3, "c": 9, "h": 140}, {"k": "gk", "p": [["eq", "3 × 9 = {b:27}", 28], ["eq", "9 × 3 = {b:27}", 28], ["eq", "27 ÷ 3 = {b:9}", 28], ["eq", "27 ÷ 9 = {b:3}", 28]]}]],
+  "pic": {"first": true, "see": []}
  },
  "wedo-0": {
   "asks": {"n": 5, "1": "Do we multiply or divide to share equally?"},

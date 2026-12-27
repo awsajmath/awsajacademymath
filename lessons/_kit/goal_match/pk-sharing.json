@@ -1,0 +1,11 @@
+{
+ "id": "PK_Sharing",
+ "module": "pk_sharing",
+ "gap": "We Do 2 and We Do 3 ask for a left over. No I Do showed a share with a left over.",
+ "swap": [
+  [
+   "ido-1",
+   "wedo-2"
+  ]
+ ]
+}

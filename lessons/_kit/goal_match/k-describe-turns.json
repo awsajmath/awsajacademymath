@@ -1,0 +1,494 @@
+{
+ "id": "K_Describe_turns",
+ "module": "k_describe_turns",
+ "gap": "The goal has 4 turns. The I Do showed 2, and the Exit asked only for a quarter turn.",
+ "new": {
+  "ido-1": {
+   "item": "dict(wide=True, prompt=\"How many quarter turns? Count them.\", svg=named([turn(\"up\", 0.5, s=170), turn(\"up\", 0.75, s=170), turn(\"up\", 1, s=170)], [\"half turn\", \"three-quarter turn\", \"full turn\"], gap=80), work=AN(fr(\"half: {B} &nbsp; three-quarter: {B} &nbsp; full: {B}\"), \"2\", \"3\", \"4\"), a=\"half: 2, three-quarter: 3, full: 4\", notes=\"Follow the blue arrow. Count the quarter turns. 2 is a half turn. 3 is a three-quarter turn. 4 is a full turn.\")",
+   "g": {
+    "intro": "In this problem we count quarter turns.",
+    "teach": "2 quarter turns make a half turn. 3 make a three-quarter turn. 4 make a full turn.",
+    "how": [
+     "Put a finger on the start: up.",
+     "Follow the blue arrow. Count each quarter turn.",
+     "Say the name of the turn."
+    ],
+    "say": "2 quarters: / a [half] turn. | 3 quarters: / a [three-quarter] turn. | 4 quarters: / a [full] turn.",
+    "tier": "Do 1 quarter turn first. Then 2.",
+    "watch": "Saying a full turn is no turn. Response: “Follow the arrow. It goes all the way around.”",
+    "concrete": [
+     "Put a paper arrow on the desk. Point it up.",
+     "Turn it 2 quarters: half. Then 3: three-quarter.",
+     "Turn it 4 quarters: full. It is back at the start."
+    ],
+    "visual": [
+     "Follow each blue arrow with a finger.",
+     "Say 1, 2, 3, 4 for the quarter turns.",
+     "Write the number in the box."
+    ],
+    "words": "Count the quarter turns. The number tells you the name.",
+    "best": [
+     {
+      "k": "turns",
+      "start": "up",
+      "turn": 3,
+      "dir": "clockwise",
+      "end": true,
+      "hide": true
+     },
+     {
+      "k": "clock",
+      "time": "12:00",
+      "to": "12:45"
+     },
+     {
+      "k": "fractioncircles",
+      "den": 4,
+      "shaded": 3
+     }
+    ]
+   },
+   "g3": {
+    "say": "I follow the blue arrow and count the quarter turns.",
+    "ask": "How many quarter turns make a full turn?",
+    "right": "half: 2 · three-quarter: 3 · full: 4",
+    "mistake": "Says 1 for three-quarter: looks only at the start and the end."
+   },
+   "steps": {
+    "goal": "We find: how many quarter turns are in each turn.",
+    "steps": [
+     "Start at the top. Follow the blue arrow: 1, 2. A half turn.",
+     "Go on: 1, 2, 3. A three-quarter turn.",
+     "All the way around: 1, 2, 3, 4. A full turn.",
+     "So half is 2, three-quarter is 3, full is 4."
+    ],
+    "why": "A full turn is 4 quarter turns.",
+    "say": [
+     "2 quarters: a half turn.",
+     "3 quarters: a three-quarter turn.",
+     "4 quarters: a full turn."
+    ],
+    "answer": "half: 2, three-quarter: 3, full: 4",
+    "pic": {
+     "first": true,
+     "see": []
+    },
+    "keep": [
+     {
+      "k": "own",
+      "marks": [
+       [
+        "t",
+        129,
+        53,
+        "1",
+        "b",
+        30
+       ],
+       [
+        "t",
+        129,
+        125,
+        "2",
+        "b",
+        30
+       ]
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "t",
+        129,
+        53,
+        "1",
+        "b",
+        30
+       ],
+       [
+        "t",
+        129,
+        125,
+        "2",
+        "b",
+        30
+       ],
+       [
+        "t",
+        387,
+        53,
+        "1",
+        "b",
+        30
+       ],
+       [
+        "t",
+        387,
+        125,
+        "2",
+        "b",
+        30
+       ],
+       [
+        "t",
+        315,
+        125,
+        "3",
+        "b",
+        30
+       ]
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "t",
+        129,
+        53,
+        "1",
+        "b",
+        30
+       ],
+       [
+        "t",
+        129,
+        125,
+        "2",
+        "b",
+        30
+       ],
+       [
+        "t",
+        387,
+        53,
+        "1",
+        "b",
+        30
+       ],
+       [
+        "t",
+        387,
+        125,
+        "2",
+        "b",
+        30
+       ],
+       [
+        "t",
+        315,
+        125,
+        "3",
+        "b",
+        30
+       ],
+       [
+        "t",
+        645,
+        53,
+        "1",
+        "b",
+        30
+       ],
+       [
+        "t",
+        645,
+        125,
+        "2",
+        "b",
+        30
+       ],
+       [
+        "t",
+        573,
+        125,
+        "3",
+        "b",
+        30
+       ],
+       [
+        "t",
+        573,
+        53,
+        "4",
+        "b",
+        30
+       ]
+      ]
+     },
+     [
+      {
+       "k": "own",
+       "marks": [
+        [
+         "t",
+         129,
+         53,
+         "1",
+         "b",
+         30
+        ],
+        [
+         "t",
+         129,
+         125,
+         "2",
+         "b",
+         30
+        ],
+        [
+         "t",
+         387,
+         53,
+         "1",
+         "b",
+         30
+        ],
+        [
+         "t",
+         387,
+         125,
+         "2",
+         "b",
+         30
+        ],
+        [
+         "t",
+         315,
+         125,
+         "3",
+         "b",
+         30
+        ],
+        [
+         "t",
+         645,
+         53,
+         "1",
+         "b",
+         30
+        ],
+        [
+         "t",
+         645,
+         125,
+         "2",
+         "b",
+         30
+        ],
+        [
+         "t",
+         573,
+         125,
+         "3",
+         "b",
+         30
+        ],
+        [
+         "t",
+         573,
+         53,
+         "4",
+         "b",
+         30
+        ]
+       ],
+       "h": 190
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "eq",
+         "half {b:2}   three-quarter {b:3}   full {b:4}",
+         28
+        ]
+       ]
+      }
+     ]
+    ]
+   },
+   "materials": "1 paper arrow"
+  },
+  "exit-0": {
+   "item": "dict(wide=True, prompt=\"What turn is it?\", svg=T_(\"left\", 0.75), work=mc([\"quarter turn\", \"half turn\", \"three-quarter turn\", \"full turn\"]), a=\"c) three-quarter turn\")",
+   "g": {
+    "intro": "In this problem we name a turn.",
+    "teach": "3 quarter turns make a three-quarter turn.",
+    "how": [
+     "Start at the gray arrow: left.",
+     "Follow the blue arrow. Count: 1, 2, 3.",
+     "Circle three-quarter turn."
+    ],
+    "say": "I count the quarters: / 1, 2, [3]. | It is a / [three-quarter] turn.",
+    "tier": "Do 1 quarter turn first. Say: a quarter turn.",
+    "watch": "Circling quarter turn (looks at start and end). Response: “Follow the blue arrow. Count.”",
+    "concrete": [
+     "Put a paper arrow on the desk. Point it left.",
+     "Turn it the way the blue arrow goes.",
+     "Count each quarter turn: 1, 2, 3."
+    ],
+    "visual": [
+     "Put a finger on the gray arrow.",
+     "Follow the blue arrow to the red arrow.",
+     "Count the quarter turns: 1, 2, 3."
+    ],
+    "words": "Where does it start? How many quarter turns?",
+    "best": [
+     {
+      "k": "turns",
+      "start": "left",
+      "turn": 3,
+      "dir": "clockwise",
+      "end": true,
+      "hide": true
+     },
+     {
+      "k": "clock",
+      "time": "12:00",
+      "to": "12:45"
+     },
+     {
+      "k": "fractioncircles",
+      "den": 4,
+      "shaded": 3
+     }
+    ]
+   },
+   "g3": {
+    "say": "Show me what you learned today.",
+    "ask": "How many quarter turns? What turn is it?",
+    "right": "c) three-quarter turn",
+    "mistake": "Circles a) quarter turn: looks only at the start and the end."
+   },
+   "steps": {
+    "goal": "We decide: what turn is it.",
+    "steps": [
+     "The gray arrow is the start: left.",
+     "Follow the blue arrow. Count the quarter turns: 1, 2, 3.",
+     "3 quarters is a three-quarter turn.",
+     "So circle c) three-quarter turn."
+    ],
+    "why": "The arrow goes around 3 of the 4 quarters.",
+    "say": [
+     "Follow the blue arrow.",
+     "1, 2, 3 quarters.",
+     "It is a three-quarter turn."
+    ],
+    "answer": "c) three-quarter turn.",
+    "keep": [
+     {
+      "k": "own",
+      "marks": [
+       [
+        "ring",
+        30,
+        80,
+        64,
+        38
+       ]
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "t",
+        59,
+        59,
+        "1",
+        "b",
+        30
+       ],
+       [
+        "t",
+        139,
+        59,
+        "2",
+        "b",
+        30
+       ],
+       [
+        "t",
+        139,
+        139,
+        "3",
+        "b",
+        30
+       ]
+      ]
+     },
+     [
+      {
+       "k": "own",
+       "marks": [
+        [
+         "t",
+         59,
+         59,
+         "1",
+         "b",
+         30
+        ],
+        [
+         "t",
+         139,
+         59,
+         "2",
+         "b",
+         30
+        ],
+        [
+         "t",
+         139,
+         139,
+         "3",
+         "b",
+         30
+        ]
+       ],
+       "h": 200
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "t",
+         "3 quarters",
+         "b",
+         30
+        ]
+       ]
+      }
+     ],
+     {
+      "k": "gk",
+      "p": [
+       [
+        "opt",
+        [
+         "a) quarter turn",
+         "b) half turn",
+         [
+          "c) three-quarter turn",
+          "now"
+         ],
+         "d) full turn"
+        ],
+        {
+         "per": 2
+        }
+       ]
+      ]
+     }
+    ]
+   },
+   "line": "Counts 3 quarter turns and names a three-quarter turn.",
+   "materials": "1 paper arrow",
+   "pick": [
+    2
+   ]
+  }
+ }
+}

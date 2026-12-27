@@ -21,25 +21,24 @@
   {
    "id": "G5_1_step_function_machines-exit-1",
    "n": 1,
-   "prompt": "Find the output. Input 50, rule × 2.",
-   "kind": "number",
-   "answer_line": "The output is ___",
-   "read_aloud": "Say: \"Find the output. Input 50, rule × 2.\" Point to the picture.",
+   "prompt": "Find the output of machine A. Find the input of machine B. Work backward.",
+   "kind": "text",
+   "answer_line": "A: output = ⟦100⟧\nB: input = ⟦42⟧",
+   "read_aloud": "Say: \"Find the output of machine A. Find the input of machine B. Work backward.\" Point to the picture.",
    "ccss": "5.OA.A.2",
    "source_lesson": {
     "title": "1-step function machines",
     "url": "lessons/g5-1-step-function-machines/",
     "problem": "Exit 1"
    },
-   "answer": "100",
-   "answer_full": "100",
-   "svg": "<svg data-write=\"1\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 102\" width=\"340\" height=\"102\"><rect x=\"4\" y=\"24\" width=\"84\" height=\"72\" rx=\"5\" fill=\"#fff\" stroke=\"#2f6fd0\" stroke-width=\"2.6\"/><text x=\"46.0\" y=\"17\" font-family=\"Andika, sans-serif\" font-size=\"16\" font-weight=\"400\" fill=\"#2f6fd0\" text-anchor=\"middle\">Input</text><text x=\"46.0\" y=\"70.8\" font-family=\"Andika, sans-serif\" font-size=\"30\" font-weight=\"400\" fill=\"#222\" text-anchor=\"middle\">50</text><line x1=\"92\" y1=\"60.0\" x2=\"114\" y2=\"60.0\" stroke=\"#2f6fd0\" stroke-width=\"4\"/><polygon points=\"112,52.0 124,60.0 112,68.0\" fill=\"#2f6fd0\"/><rect x=\"128\" y=\"24\" width=\"84\" height=\"72\" rx=\"5\" fill=\"#fdeebd\" stroke=\"#222\" stroke-width=\"2.6\"/><text x=\"170.0\" y=\"70.8\" font-family=\"Andika, sans-serif\" font-size=\"30\" font-weight=\"400\" fill=\"#222\" text-anchor=\"middle\">× 2</text><line x1=\"216\" y1=\"60.0\" x2=\"238\" y2=\"60.0\" stroke=\"#2f6fd0\" stroke-width=\"4\"/><polygon points=\"236,52.0 248,60.0 236,68.0\" fill=\"#2f6fd0\"/><rect x=\"252\" y=\"24\" width=\"84\" height=\"72\" rx=\"5\" fill=\"#fff\" stroke=\"#d62828\" stroke-width=\"2.6\"/><text x=\"294.0\" y=\"17\" font-family=\"Andika, sans-serif\" font-size=\"16\" font-weight=\"400\" fill=\"#d62828\" text-anchor=\"middle\">Output</text></svg>",
-   "work": "<p class=\"frame\">The output is <span class=\"box\"></span></p>",
-   "boxes": 3,
+   "answer": "A: 100. B: 42 (34 + 8)",
+   "answer_full": "A: 100. B: 42 (34 + 8)",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 394.0 238.0\" width=\"394.0\" height=\"238.0\"><g transform=\"translate(0.0,0)\"><g transform=\"translate(0,0.0)\"><text x=\"20\" y=\"74\" font-size=\"40\" font-weight=\"700\" text-anchor=\"middle\" font-family=\"Andika,Lexend,sans-serif\" fill=\"#1c1c1c\">A</text></g><g transform=\"translate(54.0,0.0)\"><rect x=\"4\" y=\"24\" width=\"84\" height=\"72\" rx=\"5\" fill=\"#fff\" stroke=\"#2f6fd0\" stroke-width=\"2.6\"/><text x=\"46.0\" y=\"17\" font-family=\"Andika, sans-serif\" font-size=\"16\" font-weight=\"400\" fill=\"#2f6fd0\" text-anchor=\"middle\">Input</text><text x=\"46.0\" y=\"70.8\" font-family=\"Andika, sans-serif\" font-size=\"30\" font-weight=\"400\" fill=\"#222\" text-anchor=\"middle\">50</text><line x1=\"92\" y1=\"60.0\" x2=\"114\" y2=\"60.0\" stroke=\"#2f6fd0\" stroke-width=\"4\"/><polygon points=\"112,52.0 124,60.0 112,68.0\" fill=\"#2f6fd0\"/><rect x=\"128\" y=\"24\" width=\"84\" height=\"72\" rx=\"5\" fill=\"#fdeebd\" stroke=\"#222\" stroke-width=\"2.6\"/><text x=\"170.0\" y=\"70.8\" font-family=\"Andika, sans-serif\" font-size=\"30\" font-weight=\"400\" fill=\"#222\" text-anchor=\"middle\">× 2</text><line x1=\"216\" y1=\"60.0\" x2=\"238\" y2=\"60.0\" stroke=\"#2f6fd0\" stroke-width=\"4\"/><polygon points=\"236,52.0 248,60.0 236,68.0\" fill=\"#2f6fd0\"/><rect x=\"252\" y=\"24\" width=\"84\" height=\"72\" rx=\"5\" fill=\"#fff\" stroke=\"#d62828\" stroke-width=\"2.6\"/><text x=\"294.0\" y=\"17\" font-family=\"Andika, sans-serif\" font-size=\"16\" font-weight=\"400\" fill=\"#d62828\" text-anchor=\"middle\">Output</text><text x=\"294.0\" y=\"70.8\" font-family=\"Andika, sans-serif\" font-size=\"30\" font-weight=\"400\" fill=\"#222\" text-anchor=\"middle\">?</text></g></g><g transform=\"translate(0.0,136.0)\"><g transform=\"translate(0,0.0)\"><text x=\"20\" y=\"74\" font-size=\"40\" font-weight=\"700\" text-anchor=\"middle\" font-family=\"Andika,Lexend,sans-serif\" fill=\"#1c1c1c\">B</text></g><g transform=\"translate(54.0,0.0)\"><rect x=\"4\" y=\"24\" width=\"84\" height=\"72\" rx=\"5\" fill=\"#fff\" stroke=\"#2f6fd0\" stroke-width=\"2.6\"/><text x=\"46.0\" y=\"17\" font-family=\"Andika, sans-serif\" font-size=\"16\" font-weight=\"400\" fill=\"#2f6fd0\" text-anchor=\"middle\">Input</text><text x=\"46.0\" y=\"70.8\" font-family=\"Andika, sans-serif\" font-size=\"30\" font-weight=\"400\" fill=\"#222\" text-anchor=\"middle\">?</text><line x1=\"92\" y1=\"60.0\" x2=\"114\" y2=\"60.0\" stroke=\"#2f6fd0\" stroke-width=\"4\"/><polygon points=\"112,52.0 124,60.0 112,68.0\" fill=\"#2f6fd0\"/><rect x=\"128\" y=\"24\" width=\"84\" height=\"72\" rx=\"5\" fill=\"#fdeebd\" stroke=\"#222\" stroke-width=\"2.6\"/><text x=\"170.0\" y=\"70.8\" font-family=\"Andika, sans-serif\" font-size=\"30\" font-weight=\"400\" fill=\"#222\" text-anchor=\"middle\">− 8</text><line x1=\"216\" y1=\"60.0\" x2=\"238\" y2=\"60.0\" stroke=\"#2f6fd0\" stroke-width=\"4\"/><polygon points=\"236,52.0 248,60.0 236,68.0\" fill=\"#2f6fd0\"/><rect x=\"252\" y=\"24\" width=\"84\" height=\"72\" rx=\"5\" fill=\"#fff\" stroke=\"#d62828\" stroke-width=\"2.6\"/><text x=\"294.0\" y=\"17\" font-family=\"Andika, sans-serif\" font-size=\"16\" font-weight=\"400\" fill=\"#d62828\" text-anchor=\"middle\">Output</text><text x=\"294.0\" y=\"70.8\" font-family=\"Andika, sans-serif\" font-size=\"30\" font-weight=\"400\" fill=\"#222\" text-anchor=\"middle\">34</text></g></g></svg>",
+   "work": "<p class=\"frame\">A: output = <span class=\"box\" data-an=\"100\"></span></p><p class=\"frame\">B: input = <span class=\"box\" data-an=\"42\"></span></p>",
    "teacher": {
-    "introduce": "In this problem we find the output.",
-    "ell": "Read the stem aloud once: “The output is ___.” No new words.",
-    "tier2": "Allow doubling: 50 and 50. Times table square on the table."
+    "introduce": "In this problem we find an output and an input.",
+    "ell": "Students say: “For the *output*, I do the rule. / For the *input*, I work backward. | 50 × 2 = [100]. / 34 + 8 = [42].”",
+    "tier2": "Exit: no change to the task. Read it aloud; answer by pointing or saying."
    }
   },
   {

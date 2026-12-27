@@ -1,0 +1,11 @@
+{
+ "id": "G3_Calculate_with_money",
+ "module": "g3_calculate_with_money",
+ "gap": "The Exit subtracts from whole riyals. No You Do problem practices this.",
+ "swap": [
+  [
+   "youdo-1",
+   "youdo-4"
+  ]
+ ]
+}

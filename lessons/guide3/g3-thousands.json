@@ -84,11 +84,11 @@
   },
   {
    "n": 10,
-   "say": "Group the 30 hundreds into tens.",
-   "ask": "How many thousands are 30 hundreds?",
+   "say": "1 frame is 10 hundreds. That is 1 thousand.",
+   "ask": "How many frames make 3,000?",
    "look_for": {
-    "right": "3 thousands · 3,000",
-    "mistake": "Writes 30,000: does not group the hundreds."
+    "right": "10 · 30",
+    "mistake": "Writes 3: gives the thousands, not the hundreds."
    }
   },
   {

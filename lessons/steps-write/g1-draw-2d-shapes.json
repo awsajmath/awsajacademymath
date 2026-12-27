@@ -1,23 +1,22 @@
 {
  "exit-0": {
-  "asks": {"n": 5, "4": "What do we call a shape with 5 straight sides?"},
-  "goal": "We find: a shape with 5 straight sides and its name.",
+  "asks": {"n": 4, "3": "How many vertices do you count?"},
+  "goal": "We find: a shape with 5 straight sides, and its vertices.",
   "steps": [
-   "Use a ruler. Join the dots with straight lines.",
-   "Count each side as you draw: 1, 2, 3, 4, 5.",
-   "Join back to the start.",
-   "Check: 5 straight sides, 5 vertices.",
-   "So it is a pentagon."
+   "Use a ruler. Draw the first straight side: 1.",
+   "Draw more sides: 2, 3, 4.",
+   "Side 5 joins back to the start.",
+   "So count the vertices: 1, 2, 3, 4, 5. It has 5 vertices."
   ],
-  "why": "Any shape with 5 straight sides is a pentagon.",
+  "why": "5 straight sides meet at 5 vertices.",
   "say": [
-   "5 sides",
-   "means 5 vertices.",
-   "It is a pentagon."
+   "5 straight sides.",
+   "Join to the start.",
+   "It has 5 vertices."
   ],
-  "answer": "It is a pentagon.",
-  "note": "Answer key is blank; answer (pentagon) taken from the guide.",
-  "keep": [{"k": "gk", "p": [["grid", 10, 6, {"d": [[5, 1], [8, 3], [7, 5], [3, 5], [2, 3]], "a": [[5, 1, 8, 3]]}]]}, {"k": "gk", "p": [["grid", 10, 6, {"d": [[5, 1], [8, 3], [7, 5], [3, 5], [2, 3]], "a": [[5, 1, 8, 3], [8, 3, 7, 5], [7, 5, 3, 5], [3, 5, 2, 3]]}]]}, {"k": "gk", "p": [["grid", 10, 6, {"d": [[5, 1], [8, 3], [7, 5], [3, 5], [2, 3]], "p": [[[[5, 1], [8, 3], [7, 5], [3, 5], [2, 3]], "b"]]}]]}, {"k": "gk", "p": [["grid", 10, 6, {"d": [[5, 1], [8, 3], [7, 5], [3, 5], [2, 3]], "p": [[[[5, 1], [8, 3], [7, 5], [3, 5], [2, 3]], "b"]]}]]}, {"k": "gk", "p": [["grid", 10, 6, {"d": [[5, 1], [8, 3], [7, 5], [3, 5], [2, 3]], "p": [[[[5, 1], [8, 3], [7, 5], [3, 5], [2, 3]], "b"]]}]]}]
+  "answer": "A shape with 5 straight sides. It has 5 vertices.",
+  "keep": [{"k": "own", "marks": [["line", 162, 42, 252, 102, "r"]]}, {"k": "own", "marks": [["line", 162, 42, 252, 102, "r"], ["line", 252, 102, 222, 162, "r"], ["line", 222, 162, 102, 162, "r"], ["line", 102, 162, 72, 102, "r"]]}, {"k": "own", "marks": [["line", 162, 42, 252, 102, "r"], ["line", 252, 102, 222, 162, "r"], ["line", 222, 162, 102, 162, "r"], ["line", 102, 162, 72, 102, "r"], ["line", 72, 102, 162, 42, "r"]]}, {"k": "own", "marks": [["line", 162, 42, 252, 102, "r"], ["line", 252, 102, 222, 162, "r"], ["line", 222, 162, 102, 162, "r"], ["line", 102, 162, 72, 102, "r"], ["line", 72, 102, 162, 42, "r"], ["dot", 162, 42, "b"], ["dot", 252, 102, "b"], ["dot", 222, 162, "b"], ["dot", 102, 162, "b"], ["dot", 72, 102, "b"], ["t", 162, 30, "1", "b", 24], ["t", 266, 102, "2", "b", 24], ["t", 232, 186, "3", "b", 24], ["t", 92, 186, "4", "b", 24], ["t", 56, 102, "5", "b", 24]]}],
+  "pic": {"first": true, "see": []}
  },
  "exit-1": {
   "asks": {"n": 4, "2": "The side lengths are the same. Are the rectangles the same?"},
@@ -343,23 +342,22 @@
   "answer": "For example, a 2 by 2 and a 4 by 4 square: each square has 4 sides."
  },
  "youdo-4": {
-  "asks": {"n": 5, "3": "Each hexagon has 6 sides. How many vertices does it have?"},
-  "goal": "We find: 2 different hexagons, and how many sides each has.",
+  "asks": {"n": 5, "0": "A shape has 8 vertices. How many sides does it have?"},
+  "goal": "We find: a shape with 8 vertices and its name.",
   "steps": [
-   "Draw a hexagon. Count each side: 1 to 6.",
-   "Draw a different one: bigger, or a new shape.",
-   "Count each side again: 1 to 6.",
-   "Count the vertices of each: 6.",
-   "So each hexagon has 6 sides and 6 vertices."
+   "8 vertices means 8 sides.",
+   "Use a ruler. Draw and check off each side: 1 to 8.",
+   "Join back to the start.",
+   "Check: 8 sides and 8 vertices.",
+   "So it is an octagon."
   ],
-  "why": "Both shapes have 6 straight sides, so both are hexagons.",
+  "why": "A shape with 8 vertices has 8 straight sides, so it is an octagon.",
   "say": [
-   "Any shape with",
-   "6 straight sides",
-   "is a hexagon.",
-   "Each has 6 sides and 6 vertices."
+   "8 vertices",
+   "means 8 sides.",
+   "It is an octagon."
   ],
-  "answer": "Each hexagon has 6 sides and 6 vertices."
+  "answer": "It is an octagon."
  },
  "youdo-5": {
   "asks": {"n": 5, "3": "How many sides does a triangle have? Is it 4?"},
@@ -380,22 +378,23 @@
   "answer": "No, Saad is not right: it has 4 sides, so it is not a triangle."
  },
  "youdo-6": {
-  "asks": {"n": 5, "0": "A shape has 8 vertices. How many sides does it have?"},
-  "goal": "We find: a shape with 8 vertices and its name.",
+  "asks": {"n": 5, "3": "Each hexagon has 6 sides. How many vertices does it have?"},
+  "goal": "We find: 2 different hexagons, and how many sides each has.",
   "steps": [
-   "8 vertices means 8 sides.",
-   "Use a ruler. Draw and check off each side: 1 to 8.",
-   "Join back to the start.",
-   "Check: 8 sides and 8 vertices.",
-   "So it is an octagon."
+   "Draw a hexagon. Count each side: 1 to 6.",
+   "Draw a different one: bigger, or a new shape.",
+   "Count each side again: 1 to 6.",
+   "Count the vertices of each: 6.",
+   "So each hexagon has 6 sides and 6 vertices."
   ],
-  "why": "A shape with 8 vertices has 8 straight sides, so it is an octagon.",
+  "why": "Both shapes have 6 straight sides, so both are hexagons.",
   "say": [
-   "8 vertices",
-   "means 8 sides.",
-   "It is an octagon."
+   "Any shape with",
+   "6 straight sides",
+   "is a hexagon.",
+   "Each has 6 sides and 6 vertices."
   ],
-  "answer": "It is an octagon."
+  "answer": "Each hexagon has 6 sides and 6 vertices."
  },
  "youdo-7": {
   "asks": {"n": 4, "3": "What can we call a shape like this?"},

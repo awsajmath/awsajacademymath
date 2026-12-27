@@ -84,11 +84,11 @@
   },
   {
    "n": 10,
-   "say": "12:41 a.m. is just after midnight.",
-   "ask": "Where does the day start on the 24-hour clock?",
+   "say": "In this problem we write 2 times that start with 12.",
+   "ask": "Which time is just after noon?",
    "look_for": {
-    "right": "00:41",
-    "mistake": "Writes 12:41 or 24:41: forgets midnight is 00."
+    "right": "12:41 a.m. = 00:41. 12:41 p.m. = 12:41",
+    "mistake": "Writes 24:41 for 12:41 p.m.: adds 12, but noon is already 12."
    }
   },
   {
@@ -120,11 +120,11 @@
   },
   {
    "n": 14,
-   "say": "It is 11:30 p.m., and we add 1 hour 15 minutes.",
-   "ask": "What time is it 30 minutes after 11:30 p.m.?",
+   "say": "In this problem we write 2 times that start with 12.",
+   "ask": "Which time is just after noon?",
    "look_for": {
-    "right": "00:45",
-    "mistake": "Writes 24:45: forgets midnight is 00:00."
+    "right": "12:20 a.m. = 00:20. 12:20 p.m. = 12:20",
+    "mistake": "Writes 24:20 for 12:20 p.m.: adds 12, but noon is already 12."
    }
   },
   {

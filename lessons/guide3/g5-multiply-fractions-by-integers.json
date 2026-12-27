@@ -129,11 +129,11 @@
   },
   {
    "n": 15,
-   "say": "Work it out first, then find it.",
-   "ask": "What is your answer?",
+   "say": "Multiply the whole, then the fraction.",
+   "ask": "What is 2 1/5 × 3?",
    "look_for": {
-    "right": "a) 4 1/2 ( 18/4 = 4 2/4 = 4 1/2 )",
-    "mistake": "Circling 18 over 24."
+    "right": "2 × 3 = 6; 1/5 × 3 = 3/5 ; 2 1/5 × 3 = 6 3/5",
+    "mistake": "Writing 6 1/5 by not multiplying the fraction."
    }
   },
   {
@@ -159,7 +159,7 @@
    "say": "Check your answers and fix any mistakes.",
    "ask": "Is 12/8 equal to 1 1/2?",
    "look_for": {
-    "right": "1: 6/7 · 2: a) 4 1/2 ( 18/4 = 4 2/4 = 4 1/2 ) · 3: True. 12/8 = 1 4/8 = 1 1/2 . · 4: 3/7 × 6 = 2 4/7 · 2/7 × 9 = 2 4/7 · 6/7 × 3 = 2 4/7. The 2 numbers multiply to 18.",
+    "right": "1: 6/7 · 2: 2 × 3 = 6; 1/5 × 3 = 3/5; 2 1/5 × 3 = 6 3/5 · 3: True. 12/8 = 1 4/8 = 1 1/2 . · 4: 3/7 × 6 = 2 4/7 · 2/7 × 9 = 2 4/7 · 6/7 × 3 = 2 4/7. The 2 numbers multiply to 18.",
     "mistake": "Saying false because 12/8 looks bigger."
    }
   },
@@ -210,11 +210,11 @@
   },
   {
    "n": 24,
-   "say": "Multiply the whole, then the fraction.",
-   "ask": "What is 2 1/5 × 3?",
+   "say": "Work it out first, then find it.",
+   "ask": "What is your answer?",
    "look_for": {
-    "right": "2 × 3 = 6; 1/5 × 3 = 3/5 ; 2 1/5 × 3 = 6 3/5",
-    "mistake": "Writing 6 1/5 by not multiplying the fraction."
+    "right": "a) 4 1/2 ( 18/4 = 4 2/4 = 4 1/2 )",
+    "mistake": "Circling 18 over 24."
    }
   },
   {

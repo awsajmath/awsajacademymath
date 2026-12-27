@@ -210,23 +210,23 @@
   "seePics": [-1, {"k": "bar", "rows": [{"parts": [[1, "QR 1", "r"], [1, "QR 1", "b"], [4, "QR 4", "g"]], "lab": "riyals", "top": "?"}, {"parts": [[50, "50 dh", "r"], [50, "50 dh", "b"], [25, "25 dh", "g"]], "lab": "dirhams"}], "fit": true}, {"k": "bar", "rows": [{"parts": [[1, "QR 1", "r"], [1, "QR 1", "b"], [4, "QR 4", "g"]], "lab": "riyals", "top": "QR 6"}, {"parts": [[50, "50 dh", "r"], [50, "50 dh", "b"], [25, "25 dh", "g"]], "lab": "dirhams", "top": "?"}], "fit": true}, {"k": "bar", "rows": [{"parts": [[6, "QR 6", "b"], [1, "QR 1", "g"]], "lab": "riyals", "top": "?"}, {"parts": [[100, "100 dh", "g"], [25, "25 dh", "b"]], "lab": "dirhams", "under": [[0, 0, "= QR 1"]]}], "fit": true}]
  },
  "wedo-1": {
-  "goal": "We find: QR 15 and 50 dh ÷ 5 = ?",
+  "goal": "We find: how much more the bat costs than the ball.",
   "steps": [
-   "Draw a bar model: QR 15 and 50 dh in 5 equal parts.",
-   "Share the riyals: QR 15 ÷ 5 = QR 3. Count in 5s: 5, 10, 15.",
-   "Share the dirhams: 50 dh ÷ 5 = 10 dh.",
-   "So each friend gets QR 3 and 10 dh."
+   "Draw a number line from QR 3 and 60 dh to QR 7 and 25 dh.",
+   "Jump from QR 3 and 60 dh to QR 4: 40 dh.",
+   "Jump from QR 4 to QR 7: QR 3.",
+   "Jump from QR 7 to QR 7 and 25 dh: 25 dh.",
+   "So 40 dh + 25 dh = 65 dh. The bat costs QR 3 and 65 dh more."
   ],
-  "why": "Share equally means each part is the same. We share the riyals, then the dirhams.",
+  "why": "The difference is the gap from the smaller price up to the bigger price.",
   "say": [
-   "5 equal parts.",
-   "Share riyals, then dirhams.",
-   "QR 3 and 10 dh each."
+   "Count up from the smaller.",
+   "Add the jumps.",
+   "QR 3 and 65 dh more."
   ],
-  "answer": "QR 3 and 10 dh",
-  "keep": [0, 1, 2, {"k": "bar", "rows": [{"parts": [[1, "QR 3", "r"], [1, "QR 3", "r"], [1, "QR 3", "r"], [1, "QR 3", "r"], [1, "QR 3", "r"]], "lab": "riyals", "top": "QR 15"}, {"parts": [[1, "10 dh", "b"], [1, "10 dh", "b"], [1, "10 dh", "b"], [1, "10 dh", "b"], [1, "10 dh", "b"]], "lab": "dirhams", "top": "50 dh"}], "fit": true}],
-  "seePics": [-1, {"k": "bar", "rows": [{"parts": [[1, "?", "y", "d"], [1, "?", "y", "d"], [1, "?", "y", "d"], [1, "?", "y", "d"], [1, "?", "y", "d"]], "lab": "riyals", "top": "QR 15"}, {"parts": [[1, "", "y", "d"], [1, "", "y", "d"], [1, "", "y", "d"], [1, "", "y", "d"], [1, "", "y", "d"]], "lab": "dirhams", "top": "50 dh"}], "fit": true}, {"k": "bar", "rows": [{"parts": [[1, "QR 3", "r"], [1, "QR 3", "r"], [1, "QR 3", "r"], [1, "QR 3", "r"], [1, "QR 3", "r"]], "lab": "riyals", "top": "QR 15"}, {"parts": [[1, "?", "y", "d"], [1, "?", "y", "d"], [1, "?", "y", "d"], [1, "?", "y", "d"], [1, "?", "y", "d"]], "lab": "dirhams", "top": "50 dh"}], "fit": true}],
-  "makePics": [-1, {"k": "gk", "p": [["grp", 5, 1, {"k": "box", "t": " ", "lab": ["pile 1", "pile 2", "pile 3", "pile 4", "pile 5"]}]]}, {"k": "gk", "p": [["mon", ["n1", "n1", "n1", "n1", "n1", "n1", "n1", "n1", "n1", "n1", "n1", "n1", "n1", "n1", "n1"], {}]]}, {"k": "gk", "p": [["row", ["t", "pile 1", "k", 26], ["mon", ["n1", "n1", "n1"], {}]], ["row", ["t", "pile 2", "k", 26], ["mon", ["n1", "n1", "n1"], {}]], ["row", ["t", "pile 3", "k", 26], ["mon", ["n1", "n1", "n1"], {}]], ["row", ["t", "pile 4", "k", 26], ["mon", ["n1", "n1", "n1"], {}]], ["row", ["t", "pile 5", "k", 26], ["mon", ["n1", "n1", "n1"], {}]]]}, {"k": "gk", "p": [["mon", ["c10", "c10", "c10", "c10", "c10"], {}]]}, {"k": "gk", "p": [["row", ["t", "pile 1", "k", 26], ["mon", ["n1", "n1", "n1", "c10"], {}]], ["row", ["t", "pile 2", "k", 26], ["mon", ["n1", "n1", "n1", "c10"], {}]], ["row", ["t", "pile 3", "k", 26], ["mon", ["n1", "n1", "n1", "c10"], {}]], ["row", ["t", "pile 4", "k", 26], ["mon", ["n1", "n1", "n1", "c10"], {}]], ["row", ["t", "pile 5", "k", 26], ["mon", ["n1", "n1", "n1", "c10"], {}]]]}, {"k": "gk", "p": [["mon", ["n1", "n1", "n1", "c10"], {}], ["t", "?", "r", 40]]}]
+  "answer": "The bat costs QR 3 and 65 dh more.",
+  "pic": {"first": true, "see": []},
+  "keep": [{"k": "gk", "p": [["nl", 1, 50, 7, {"j": [], "m": {"8": "r", "22": "k", "29": "k", "43": "b"}, "n": {"8": "QR 3 and 60 dh", "22": "QR 4", "29": "QR 7", "43": "QR 7 and 25 dh"}, "l": [8]}]]}, {"k": "gk", "p": [["nl", 1, 50, 7, {"j": [[8, 22, "40 dh", 1]], "m": {"8": "r", "22": "k", "29": "k", "43": "b"}, "n": {"8": "QR 3 and 60 dh", "22": "QR 4", "29": "QR 7", "43": "QR 7 and 25 dh"}, "l": [8]}]]}, {"k": "gk", "p": [["nl", 1, 50, 7, {"j": [[8, 22, "40 dh", 1], [22, 29, "QR 3", 1]], "m": {"8": "r", "22": "k", "29": "k", "43": "b"}, "n": {"8": "QR 3 and 60 dh", "22": "QR 4", "29": "QR 7", "43": "QR 7 and 25 dh"}, "l": [8]}]]}, {"k": "gk", "p": [["nl", 1, 50, 7, {"j": [[8, 22, "40 dh", 1], [22, 29, "QR 3", 1], [29, 43, "25 dh", 1]], "m": {"8": "r", "22": "k", "29": "k", "43": "b"}, "n": {"8": "QR 3 and 60 dh", "22": "QR 4", "29": "QR 7", "43": "QR 7 and 25 dh"}, "l": [8]}]]}, {"k": "gk", "p": [["nl", 1, 50, 7, {"j": [[8, 22, "40 dh", 1], [22, 29, "QR 3", 1], [29, 43, "25 dh", 1]], "m": {"8": "r", "22": "k", "29": "k", "43": "b"}, "n": {"8": "QR 3 and 60 dh", "22": "QR 4", "29": "QR 7", "43": "QR 7 and 25 dh"}, "l": [8]}], ["t", "The jumps together: QR 3 and 65 dh", "k", 26]]}]
  },
  "exit-1": {
   "goal": "We find: QR 2 and 50 dh + QR 2 and 50 dh + QR 3 and 75 dh = ?",

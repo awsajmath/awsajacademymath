@@ -175,10 +175,10 @@
   {
    "n": 20,
    "say": "Show me what you learned today.",
-   "ask": "What is the total?",
+   "ask": "How many balls? How many bears? What is the total?",
    "look_for": {
-    "right": "balls 4, bears 3, total 7",
-    "mistake": "Writes 4 for the total: copies a group, does not add."
+    "right": "balls 6, bears 3, total 9",
+    "mistake": "Writes 6 for the total: copies a group."
    }
   },
   {

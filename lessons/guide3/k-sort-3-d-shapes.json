@@ -66,11 +66,11 @@
   },
   {
    "n": 8,
-   "say": "I sort by surface. Then I look for the one that is different.",
-   "ask": "Which one is the odd one out? Why?",
+   "say": "I sort the shapes. Then I say my rule.",
+   "ask": "What is my rule? Which one is the odd one out?",
    "look_for": {
-    "right": "D. It has no curved surface.",
-    "mistake": "Says none: looks at color, not shape."
+    "right": "only flat faces: D · curved surface: A, B, C · by shape. D is the odd one out.",
+    "mistake": "Says by color: but all the shapes are green."
    }
   },
   {
@@ -166,10 +166,10 @@
   {
    "n": 19,
    "say": "Show me what you learned today.",
-   "ask": "Which one is the odd one out?",
+   "ask": "Which letters go in each hoop? What is the rule?",
    "look_for": {
-    "right": "C, the cube",
-    "mistake": "Circles a cone: does not compare the shapes."
+    "right": "only flat faces: A, D · curved surface: B, C · by shape",
+    "mistake": "Writes A, B in one hoop and C, D in the other: sorts by color."
    }
   },
   {

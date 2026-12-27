@@ -28,22 +28,28 @@
   "answer": "8 × 12 = 96."
  },
  "exit-0": {
-  "asks": {"n": 4, "2": "From here, how far down is T? What is its y-coordinate?"},
-  "goal": "We find: the coordinates of T.",
+  "asks": {"n": 5, "1": "What are the coordinates of T?"},
+  "goal": "We find: the coordinates of T, and where V (−2, 5) goes.",
   "steps": [
-   "Start at 0. Go 3 left on the x-axis. Left of 0 is negative.",
-   "Now you are right above T. The x-coordinate is −3.",
-   "Then go down 4 to T. Down from 0 is negative. The y-coordinate is −4.",
-   "So T is (−3, −4): across first, then up or down."
+   "Start at 0. Go 3 left. Then go 4 down to T.",
+   "So T is (−3, −4). Left and down are negative.",
+   "V is (−2, 5). −2 is negative, so go 2 left.",
+   "5 is positive, so go 5 up.",
+   "So draw a dot there. Write V."
   ],
-  "why": "Across first, then up or down: the first number is always x.",
+  "why": "The first number is across. The second number is up or down.",
   "say": [
    "Across first, then up or down.",
-   "Left 3, down 4.",
-   "T is at (−3, −4)."
+   "T is (−3, −4).",
+   "V: left 2, up 5."
   ],
-  "answer": "(−3, −4)",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+  "answer": "T (−3, −4); V is left 2, up 5.",
+  "keep": [{"k": "own", "marks": [["arrow", 308, 308, 164, 308, "o"], ["arrow", 164, 308, 164, 500, "g"]]}, {"k": "own", "marks": [["arrow", 308, 308, 164, 308, "o"], ["arrow", 164, 308, 164, 500, "g"]]}, {"k": "own", "marks": [["arrow", 308, 308, 212, 308, "o"]]}, {"k": "own", "marks": [["arrow", 308, 308, 212, 308, "o"], ["arrow", 212, 308, 212, 68, "g"]]}, {"k": "own", "marks": [["arrow", 308, 308, 212, 308, "o"], ["arrow", 212, 308, 212, 68, "g"], ["dot", 212, 68, "r"], ["t", 176, 58, "V", "r", 34]]}],
+  "pic": {"first": true, "see": []},
+  "boxes": [
+   "−3",
+   "−4"
+  ]
  },
  "ido-0": {
   "asks": {"n": 4, "2": "How far up is A? What is its y-coordinate?"},
@@ -82,22 +88,28 @@
   "pic": {"fp": "1p7smih", "make": [["Stand at 0 on a floor grid. The x-axis goes across. The y-axis goes up and down.", {"k": "grid", "x": [-6, 6], "y": [-6, 6], "pts": [[0, 0, "you"]]}], ["The first number is −4. Walk 4 steps left.", {"k": "grid", "x": [-6, 6], "y": [-6, 6], "arrows": [[0, 0, -4, 0, "4 left"]], "pts": [[-4, 0, ""]]}], ["The second number is 5. Walk 5 steps up. Which part of the grid are you in?", {"k": "grid", "x": [-6, 6], "y": [-6, 6], "arrows": [[0, 0, -4, 0, "4 left"], [-4, 0, -4, 5, "5 up"]], "pts": [[-4, 5, "you"]]}]], "see": [["The axes cut the grid into 4 quadrants. The 1st is right and up. Count round to the left.", {"k": "grid", "x": [-6, 6], "y": [-6, 6], "polys": [{"p": [[0, 0], [6, 0], [6, 6], [0, 6]], "c": "o", "t": "1st"}, {"p": [[0, 0], [-6, 0], [-6, 6], [0, 6]], "c": "g", "t": "2nd"}, {"p": [[0, 0], [-6, 0], [-6, -6], [0, -6]], "c": "p", "t": "3rd"}, {"p": [[0, 0], [6, 0], [6, -6], [0, -6]], "c": "y", "t": "4th"}]}], ["Now find (−4, 5). x is −4. Negative x is left of 0. Go 4 left.", {"k": "grid", "x": [-6, 6], "y": [-6, 6], "arrows": [[0, 0, -4, 0, "4 left"]]}], ["y is 5. Positive y is up. Go 5 up and mark the point.", {"k": "grid", "x": [-6, 6], "y": [-6, 6], "arrows": [[0, 0, -4, 0, "4 left"], [-4, 0, -4, 5, "5 up"]], "pts": [[-4, 5, "(−4, 5)"]]}], ["So find this part on the first grid. Circle the name of the quadrant.", {"+": 1}]]}
  },
  "ido-2": {
-  "asks": {"n": 4, "2": "How far down is C? Is y positive or negative?"},
-  "goal": "We find: the coordinates of C.",
+  "asks": {"n": 5, "1": "What are the coordinates of C?"},
+  "goal": "We find: the coordinates of C, and where S (4, −5) goes.",
   "steps": [
-   "Start at 0. Go 2 left on the x-axis. Left of 0 is negative.",
-   "Now you are right above C. The x-coordinate is −2.",
-   "Then go down 3 to C. Down from 0 is negative. The y-coordinate is −3.",
-   "So C is (−2, −3): across first, then up or down."
+   "Start at 0. Go 2 left. Then go 3 down to C.",
+   "So C is (−2, −3). Left and down are negative.",
+   "S is (4, −5). Start at 0. Go 4 right.",
+   "−5 is negative, so go 5 down.",
+   "So draw a dot there. Write S."
   ],
-  "why": "Across first, then up or down: the first number is always x.",
+  "why": "The first number is across. The second number is up or down.",
   "say": [
    "Across first, then up or down.",
-   "Left 2, down 3.",
-   "C is at (−2, −3)."
+   "C is (−2, −3).",
+   "S: right 4, down 5."
   ],
-  "answer": "(−2, −3)",
-  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+  "answer": "C (−2, −3); S is right 4, down 5.",
+  "keep": [{"k": "own", "marks": [["arrow", 308, 308, 212, 308, "o"], ["arrow", 212, 308, 212, 452, "g"]]}, {"k": "own", "marks": [["arrow", 308, 308, 212, 308, "o"], ["arrow", 212, 308, 212, 452, "g"]]}, {"k": "own", "marks": [["arrow", 308, 308, 500, 308, "o"]]}, {"k": "own", "marks": [["arrow", 308, 308, 500, 308, "o"], ["arrow", 500, 308, 500, 548, "g"]]}, {"k": "own", "marks": [["arrow", 308, 308, 500, 308, "o"], ["arrow", 500, 308, 500, 548, "g"], ["dot", 500, 548, "r"], ["t", 536, 538, "S", "r", 34]]}],
+  "pic": {"first": true, "see": []},
+  "boxes": [
+   "−2",
+   "−3"
+  ]
  },
  "pre-1": {
   "asks": {"n": 3, "1": "We are right under A. How many squares up is A?"},

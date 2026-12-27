@@ -231,22 +231,25 @@
   "answer": "Ali faces west."
  },
  "youdo-4": {
-  "goal": "We find: how many degrees the minute hand turns from 3 to 9.",
+  "asks": {"n": 6, "4": "Is 179° more or less than 180°?"},
+  "goal": "We decide: the name of each angle.",
   "steps": [
-   "From 3 to 9 is a half turn: 2 right angles.",
-   "Each right angle is 90°.",
-   "Add: 90 + 90.",
-   "So 90 + 90 = 180. The minute hand turns 180°."
+   "Acute is less than 90°. Right is 90°. Obtuse is between 90° and 180°.",
+   "45° is less than 90°: acute.",
+   "90° is exactly 90°: right.",
+   "120° is between 90° and 180°: obtuse.",
+   "179° is between 90° and 180°: obtuse.",
+   "So 45° acute, 90° right, 120° obtuse, 179° obtuse."
   ],
-  "why": "3 to 9 is a half turn, 2 right angles of 90° each.",
+  "why": "A right angle is 90° and a straight line is 180°, so we compare each angle with them.",
   "say": [
-   "3 to 9 is a half turn.",
-   "It turns 180°."
+   "Compare with 90°.",
+   "90° is right.",
+   "179° is still obtuse."
   ],
-  "answer": "It turns 180°.",
-  "keep": [{"k": "own", "marks": [["path", "M120.0,120.0 L188.2,120.0 A68.2,68.2 0 0 1 120.0,188.2 Z", "o"], ["t", 148.0, 148.0, "1", "k", 28], ["path", "M120.0,120.0 L120.0,188.2 A68.2,68.2 0 0 1 51.8,120.0 Z", "o"], ["t", 92.0, 148.0, "2", "k", 28]], "h": 330}, {"k": "own", "marks": [["path", "M120.0,120.0 L188.2,120.0 A68.2,68.2 0 0 1 120.0,188.2 Z", "o"], ["t", 148.0, 148.0, "90°", "k", 28], ["path", "M120.0,120.0 L120.0,188.2 A68.2,68.2 0 0 1 51.8,120.0 Z", "o"], ["t", 92.0, 148.0, "90°", "k", 28]], "h": 330}, [{"k": "own", "marks": [["path", "M120.0,120.0 L188.2,120.0 A68.2,68.2 0 0 1 120.0,188.2 Z", "o"], ["t", 148.0, 148.0, "90°", "k", 28], ["path", "M120.0,120.0 L120.0,188.2 A68.2,68.2 0 0 1 51.8,120.0 Z", "o"], ["t", 92.0, 148.0, "90°", "k", 28]], "h": 330}, {"k": "eq", "rows": ["90° + 90° = ?"]}], [{"k": "own", "marks": [["path", "M120.0,120.0 L188.2,120.0 A68.2,68.2 0 0 1 120.0,188.2 Z", "o"], ["t", 148.0, 148.0, "90°", "k", 28], ["path", "M120.0,120.0 L120.0,188.2 A68.2,68.2 0 0 1 51.8,120.0 Z", "o"], ["t", 92.0, 148.0, "90°", "k", 28]], "h": 330}, {"k": "eq", "rows": ["90° + 90° = 180°"]}]],
-  "seePics": [-1, {"k": "own", "marks": [["path", "M120.0,120.0 L188.2,120.0 A68.2,68.2 0 0 1 120.0,188.2 Z", "o"], ["t", 148.0, 148.0, "90°", "k", 28], ["path", "M120.0,120.0 L120.0,188.2 A68.2,68.2 0 0 1 51.8,120.0 Z", "o"], ["t", 92.0, 148.0, "90°", "k", 28]], "h": 330}, [{"k": "own", "marks": [["path", "M120.0,120.0 L188.2,120.0 A68.2,68.2 0 0 1 120.0,188.2 Z", "o"], ["t", 148.0, 148.0, "90°", "k", 28], ["path", "M120.0,120.0 L120.0,188.2 A68.2,68.2 0 0 1 51.8,120.0 Z", "o"], ["t", 92.0, 148.0, "90°", "k", 28]], "h": 330}, {"k": "eq", "rows": ["90° + 90° = ?"]}], {"k": "eq", "rows": ["the hand turns ?"]}],
-  "makePics": [-1, {"k": "own", "marks": [["path", "M120.0,120.0 L188.2,120.0 A68.2,68.2 0 0 1 120.0,188.2 Z", "o"], ["t", 148.0, 148.0, "1", "k", 28], ["path", "M120.0,120.0 L120.0,188.2 A68.2,68.2 0 0 1 51.8,120.0 Z", "o"], ["t", 92.0, 148.0, "2", "k", 28]], "h": 330}]
+  "answer": "45° acute, 90° right, 120° obtuse, 179° obtuse.",
+  "keep": [0, {"k": "angle", "angles": [{"parts": [[45, "45°"]], "t": "acute"}, {"parts": [[90, "90°"]], "t": "square corner"}]}, {"k": "angle", "angles": [{"parts": [[90, "90°"]], "t": "right"}]}, {"k": "angle", "angles": [{"parts": [[90, "90°"]], "t": "right angle"}, {"parts": [[120, "120°"]], "t": "obtuse"}, {"parts": [[180, "180°"]], "t": "straight line"}]}, {"k": "angle", "angles": [{"parts": [[90, "90°"]], "t": "right angle"}, {"parts": [[179, "179°"]], "t": "obtuse"}, {"parts": [[180, "180°"]], "t": "straight line"}]}, {"k": "angle", "angles": [{"parts": [[45, ""]], "t": "45° acute"}, {"parts": [[90, ""]], "t": "90° right"}, {"parts": [[120, ""]], "t": "120° obtuse"}, {"parts": [[179, ""]], "t": "179° obtuse"}]}],
+  "seePics": [-1, {"k": "angle", "angles": [{"parts": [[45, ""]], "t": "45°"}, {"parts": [[90, ""]], "t": "90°"}, {"parts": [[120, ""]], "t": "120°"}, {"parts": [[179, ""]], "t": "179°"}]}, {"k": "angle", "angles": [{"parts": [[45, ""]], "t": "45°: ?"}, {"parts": [[90, ""]], "t": "90°: ?"}, {"parts": [[120, ""]], "t": "120°: ?"}, {"parts": [[179, ""]], "t": "179°: ?"}]}]
  },
  "youdo-6": {
   "goal": "We find: 3 ways that work.",
@@ -284,25 +287,22 @@
   "answer": "456 + 375 = 831."
  },
  "youdo-3": {
-  "asks": {"n": 6, "4": "Is 179° more or less than 180°?"},
-  "goal": "We decide: the name of each angle.",
+  "goal": "We find: how many degrees the minute hand turns from 3 to 9.",
   "steps": [
-   "Acute is less than 90°. Right is 90°. Obtuse is between 90° and 180°.",
-   "45° is less than 90°: acute.",
-   "90° is exactly 90°: right.",
-   "120° is between 90° and 180°: obtuse.",
-   "179° is between 90° and 180°: obtuse.",
-   "So 45° acute, 90° right, 120° obtuse, 179° obtuse."
+   "From 3 to 9 is a half turn: 2 right angles.",
+   "Each right angle is 90°.",
+   "Add: 90 + 90.",
+   "So 90 + 90 = 180. The minute hand turns 180°."
   ],
-  "why": "A right angle is 90° and a straight line is 180°, so we compare each angle with them.",
+  "why": "3 to 9 is a half turn, 2 right angles of 90° each.",
   "say": [
-   "Compare with 90°.",
-   "90° is right.",
-   "179° is still obtuse."
+   "3 to 9 is a half turn.",
+   "It turns 180°."
   ],
-  "answer": "45° acute, 90° right, 120° obtuse, 179° obtuse.",
-  "keep": [0, {"k": "angle", "angles": [{"parts": [[45, "45°"]], "t": "acute"}, {"parts": [[90, "90°"]], "t": "square corner"}]}, {"k": "angle", "angles": [{"parts": [[90, "90°"]], "t": "right"}]}, {"k": "angle", "angles": [{"parts": [[90, "90°"]], "t": "right angle"}, {"parts": [[120, "120°"]], "t": "obtuse"}, {"parts": [[180, "180°"]], "t": "straight line"}]}, {"k": "angle", "angles": [{"parts": [[90, "90°"]], "t": "right angle"}, {"parts": [[179, "179°"]], "t": "obtuse"}, {"parts": [[180, "180°"]], "t": "straight line"}]}, {"k": "angle", "angles": [{"parts": [[45, ""]], "t": "45° acute"}, {"parts": [[90, ""]], "t": "90° right"}, {"parts": [[120, ""]], "t": "120° obtuse"}, {"parts": [[179, ""]], "t": "179° obtuse"}]}],
-  "seePics": [-1, {"k": "angle", "angles": [{"parts": [[45, ""]], "t": "45°"}, {"parts": [[90, ""]], "t": "90°"}, {"parts": [[120, ""]], "t": "120°"}, {"parts": [[179, ""]], "t": "179°"}]}, {"k": "angle", "angles": [{"parts": [[45, ""]], "t": "45°: ?"}, {"parts": [[90, ""]], "t": "90°: ?"}, {"parts": [[120, ""]], "t": "120°: ?"}, {"parts": [[179, ""]], "t": "179°: ?"}]}]
+  "answer": "It turns 180°.",
+  "keep": [{"k": "own", "marks": [["path", "M120.0,120.0 L188.2,120.0 A68.2,68.2 0 0 1 120.0,188.2 Z", "o"], ["t", 148.0, 148.0, "1", "k", 28], ["path", "M120.0,120.0 L120.0,188.2 A68.2,68.2 0 0 1 51.8,120.0 Z", "o"], ["t", 92.0, 148.0, "2", "k", 28]], "h": 330}, {"k": "own", "marks": [["path", "M120.0,120.0 L188.2,120.0 A68.2,68.2 0 0 1 120.0,188.2 Z", "o"], ["t", 148.0, 148.0, "90°", "k", 28], ["path", "M120.0,120.0 L120.0,188.2 A68.2,68.2 0 0 1 51.8,120.0 Z", "o"], ["t", 92.0, 148.0, "90°", "k", 28]], "h": 330}, [{"k": "own", "marks": [["path", "M120.0,120.0 L188.2,120.0 A68.2,68.2 0 0 1 120.0,188.2 Z", "o"], ["t", 148.0, 148.0, "90°", "k", 28], ["path", "M120.0,120.0 L120.0,188.2 A68.2,68.2 0 0 1 51.8,120.0 Z", "o"], ["t", 92.0, 148.0, "90°", "k", 28]], "h": 330}, {"k": "eq", "rows": ["90° + 90° = ?"]}], [{"k": "own", "marks": [["path", "M120.0,120.0 L188.2,120.0 A68.2,68.2 0 0 1 120.0,188.2 Z", "o"], ["t", 148.0, 148.0, "90°", "k", 28], ["path", "M120.0,120.0 L120.0,188.2 A68.2,68.2 0 0 1 51.8,120.0 Z", "o"], ["t", 92.0, 148.0, "90°", "k", 28]], "h": 330}, {"k": "eq", "rows": ["90° + 90° = 180°"]}]],
+  "seePics": [-1, {"k": "own", "marks": [["path", "M120.0,120.0 L188.2,120.0 A68.2,68.2 0 0 1 120.0,188.2 Z", "o"], ["t", 148.0, 148.0, "90°", "k", 28], ["path", "M120.0,120.0 L120.0,188.2 A68.2,68.2 0 0 1 51.8,120.0 Z", "o"], ["t", 92.0, 148.0, "90°", "k", 28]], "h": 330}, [{"k": "own", "marks": [["path", "M120.0,120.0 L188.2,120.0 A68.2,68.2 0 0 1 120.0,188.2 Z", "o"], ["t", 148.0, 148.0, "90°", "k", 28], ["path", "M120.0,120.0 L120.0,188.2 A68.2,68.2 0 0 1 51.8,120.0 Z", "o"], ["t", 92.0, 148.0, "90°", "k", 28]], "h": 330}, {"k": "eq", "rows": ["90° + 90° = ?"]}], {"k": "eq", "rows": ["the hand turns ?"]}],
+  "makePics": [-1, {"k": "own", "marks": [["path", "M120.0,120.0 L188.2,120.0 A68.2,68.2 0 0 1 120.0,188.2 Z", "o"], ["t", 148.0, 148.0, "1", "k", 28], ["path", "M120.0,120.0 L120.0,188.2 A68.2,68.2 0 0 1 51.8,120.0 Z", "o"], ["t", 92.0, 148.0, "2", "k", 28]], "h": 330}]
  },
  "exit-0": {
   "goal": "We find: the degrees from 12 to 6, and in a three-quarter turn.",
@@ -366,36 +366,23 @@
   }
  },
  "wedo-3": {
-  "asks": {"n": 5, "2": "Is 200° less than 180°?"},
-  "goal": "We find: the angle greater than 90° and less than 180°.",
+  "asks": {"n": 4, "2": "How many quarter turns is it from 3 to 12?"},
+  "goal": "We find: how many degrees the minute hand turns from 3 to 12.",
   "steps": [
-   "45° is less than 90°. No.",
-   "90° is equal to 90°, not greater. No.",
-   "200° is greater than 180°. No.",
-   "135° is greater than 90° and less than 180°. Yes.",
-   "So circle c) 135°."
+   "A quarter turn is 90°. 3 to 6 is 1 quarter turn.",
+   "6 to 9 is 1 more quarter turn. 90 + 90 = 180.",
+   "9 to 12 is 1 more quarter turn. 180 + 90 = 270.",
+   "So 3 to 12 is 270°. Circle c)."
   ],
-  "why": "An angle between 90° and 180° is wider than a square corner. It is not a straight line yet.",
+  "why": "3 to 12 is 3 of the 4 quarters of the clock.",
   "say": [
-   "Greater than 90°.",
-   "Less than 180°.",
-   "Both must be true."
+   "3 quarter turns.",
+   "90 + 90 + 90 = 270.",
+   "It turns 270°."
   ],
-  "answer": "135° is greater than 90° and less than 180°.",
-  "pic": {
-   "fp": "uwsxg3",
-   "make": [
-    ["Put a paper corner on the protractor. It is 90°.", {"k": "angle", "parts": [[90, "90°"]], "prot": true}],
-    ["Open the angle maker until it is a straight line. It is 180°.", {"k": "angle", "parts": [[180, "180°"]], "prot": true}],
-    ["Make each angle on the card. Is it wider than the corner, and not as wide as the straight line?", {"k": "angle", "angles": [{"parts": [[45, ""]], "t": "a) 45°"}, {"parts": [[90, ""]], "t": "b) 90°"}, {"parts": [[135, ""]], "t": "c) 135°"}, {"parts": [[200, ""]], "t": "d) 200°"}]}]
-   ],
-   "see": [
-    ["Draw a line from 0° to 360°. Shade the part between 90° and 180°.", {"k": "line", "lo": 0, "hi": 360, "step": 10, "lab": 90, "shade": [[90, 180]], "u": "°"}],
-    ["Put 45° and 90° on the line. 90 is on the edge. It is not greater than 90.", {"k": "line", "lo": 0, "hi": 360, "step": 10, "lab": 90, "shade": [[90, 180]], "u": "°", "pts": [[45, "45"], [90, "90"]]}],
-    ["Put 135° and 200° on the line. Look where each dot is.", {"k": "line", "lo": 0, "hi": 360, "step": 10, "lab": 90, "shade": [[90, 180]], "u": "°", "pts": [[45, "45"], [90, "90"], [135, "135", "g"], [200, "200", "g"]]}],
-    ["So circle the angle inside the shaded part, not on the edge.", [{"k": "line", "lo": 0, "hi": 360, "step": 10, "lab": 90, "shade": [[90, 180]], "u": "°", "pts": [[45, "45"], [90, "90"], [135, "135", "g"], [200, "200", "g"]]}, {"k": "cards", "items": ["a) 45°", "b) 90°", "c) 135°", "d) 200°"]}]]
-   ]
-  }
+  "answer": "c) 270°",
+  "keep": [{"k": "own", "marks": [["path", "M120 120L230 120A110 110 0 0 1 120 230Z", "g"]]}, [{"k": "own", "marks": [["path", "M120 120L230 120A110 110 0 0 1 10 120Z", "g"]]}, {"k": "eq", "rows": ["90 + 90 = 180"]}], [{"k": "own", "marks": [["path", "M120 120L230 120A110 110 0 1 1 120 10Z", "g"]]}, {"k": "eq", "rows": ["180 + 90 = 270"]}], [{"k": "own", "marks": [["path", "M120 120L230 120A110 110 0 1 1 120 10Z", "g"]]}, {"k": "eq", "rows": ["270°"]}]],
+  "pic": {"first": true, "see": []}
  },
  "youdo-5": {
   "asks": {"n": 4, "1": "How many degrees are in 4 right angles?"},

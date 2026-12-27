@@ -1,0 +1,269 @@
+{
+ "id": "G4_Percentages_as_decimals",
+ "module": "g4_percentages_as_decimals",
+ "gap": "The Exit did not ask students to write a decimal as a percent. Both signs in Exit 2 were =, and 30% and 7% were in the lesson already.",
+ "new": {
+  "exit-0": {
+   "item": "dict(OLD, prompt=\"Write each percent as a decimal.\", work=AN(fr(\"38% = {B}&nbsp;&nbsp;&nbsp; 2% = {B}\"), \"0.38\", \"0.02\"), a=\"0.38. 0.02.\")",
+   "g": {
+    "intro": "In this problem we write percents as decimals.",
+    "teach": "38% is 38 hundredths: 0.38. 2% is 2 hundredths: 0.02.",
+    "how": [
+     "Say “out of 100”.",
+     "38 hundredths: 0.38.",
+     "2 hundredths: 0 tenths, so write 0.02."
+    ],
+    "say": "*Percent* means / out of 100. | 38% = [0.38]. | 2% = [0.02]. / The 0 holds the tenths.",
+    "tier": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+    "watch": "Writing 0.2 for 2%. Note it; reteach the 0 in the tenths place.",
+    "concrete": [
+     "Cover 38 squares on a hundred square: 3 columns and 8 squares.",
+     "Cover 2 squares on another one."
+    ],
+    "visual": [
+     "Shade 38 squares and 2 squares.",
+     "Write 0.38 and 0.02 in a chart."
+    ],
+    "words": "38 out of 100 is 0.38. 2 out of 100 is 0.02.",
+    "best": [
+     {
+      "k": "percentgrid",
+      "shaded": 38
+     },
+     {
+      "k": "decimalgrid",
+      "shaded": 2
+     },
+     {
+      "k": "pvchart",
+      "cols": [
+       "O",
+       "t",
+       "h"
+      ],
+      "digits": "0.38"
+     }
+    ]
+   },
+   "g3": {
+    "say": "Work alone and show me what you learned today.",
+    "ask": "What is 2% as a decimal? What is 0.7 as a percent?",
+    "right": "1: 0.38. 0.02. · 2: 70%. 9%.",
+    "mistake": "Writes 0.2 for 2%: mixes up tenths and hundredths."
+   },
+   "steps": {
+    "goal": "We find: 38% and 2% as decimals.",
+    "steps": [
+     "Percent means out of 100. Each square is 1 out of 100.",
+     "38% is 38 hundredths: 3 full columns and 8 squares.",
+     "2% is 2 hundredths. There is no full column: 0 tenths.",
+     "So 38% = 0.38 and 2% = 0.02."
+    ],
+    "why": "Each percent is that many hundredths.",
+    "say": [
+     "Percent means out of 100.",
+     "38% is 0.38.",
+     "2% is 0.02."
+    ],
+    "answer": "38% = 0.38 and 2% = 0.02.",
+    "keep": [
+     {
+      "k": "sq100",
+      "n": [
+       38,
+       2
+      ],
+      "names": [
+       "38%",
+       "2%"
+      ]
+     },
+     [
+      {
+       "k": "sq100",
+       "n": 38,
+       "names": [
+        "38%"
+       ]
+      },
+      {
+       "k": "pv",
+       "cols": "O . t h",
+       "rows": [
+        "0.38"
+       ]
+      }
+     ],
+     [
+      {
+       "k": "sq100",
+       "n": 2,
+       "names": [
+        "2%"
+       ]
+      },
+      {
+       "k": "pv",
+       "cols": "O . t h",
+       "rows": [
+        "0.02"
+       ],
+       "hl": [
+        "t"
+       ]
+      }
+     ],
+     {
+      "k": "sq100",
+      "n": [
+       38,
+       2
+      ],
+      "names": [
+       "38% = 0.38",
+       "2% = 0.02"
+      ]
+     }
+    ],
+    "pic": {
+     "first": true,
+     "see": []
+    },
+    "boxes": [
+     "0.38",
+     "0.02"
+    ]
+   },
+   "line": "Changes percents to decimals: 0.38 and 0.02.",
+   "materials": "2 hundred squares, counters"
+  },
+  "exit-1": {
+   "item": "dict(OLD, prompt=\"Write each decimal as a percent.\", work=AN(frs(\"0.7 = {B}%\", \"0.09 = {B}%\"), \"70\", \"9\"), a=\"70%. 9%.\")",
+   "g": {
+    "intro": "In this problem we write decimals as percents.",
+    "teach": "0.7 is 7 tenths: 70 hundredths, 70%. 0.09 is 9 hundredths: 9%.",
+    "how": [
+     "0.7: 7 full columns are 70 squares.",
+     "70 out of 100 is 70%.",
+     "0.09: 9 squares out of 100 is 9%."
+    ],
+    "say": "0.7 is 7 tenths, / *70 hundredths*. | 0.7 = [70]%. / 0.09 = [9]%.",
+    "tier": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+    "watch": "Writing 7% for 0.7. Note it; reteach “7 tenths is 70 hundredths”.",
+    "concrete": [
+     "Cover 7 columns on a hundred square: 70 squares.",
+     "Cover 9 squares on another one."
+    ],
+    "visual": [
+     "Shade 7 full columns: 70 squares.",
+     "Shade 9 squares."
+    ],
+    "words": "How many squares out of 100?",
+    "best": [
+     {
+      "k": "decimalgrid",
+      "shaded": 70
+     },
+     {
+      "k": "percentgrid",
+      "shaded": 9
+     },
+     {
+      "k": "pvchart",
+      "cols": [
+       "O",
+       "t",
+       "h"
+      ],
+      "digits": "0.70"
+     }
+    ]
+   },
+   "g3": {
+    "say": "Work alone and show me what you learned today.",
+    "ask": "What is 2% as a decimal? What is 0.7 as a percent?",
+    "right": "1: 0.38. 0.02. · 2: 70%. 9%.",
+    "mistake": "Writes 0.2 for 2%: mixes up tenths and hundredths."
+   },
+   "steps": {
+    "goal": "We find: 0.7 and 0.09 as percents.",
+    "steps": [
+     "Percent means out of 100. We need hundredths.",
+     "0.7 is 7 tenths: 7 full columns. That is 70 squares out of 100.",
+     "0.09 is 9 hundredths: 9 squares out of 100.",
+     "So 0.7 = 70% and 0.09 = 9%."
+    ],
+    "why": "Each decimal is that many hundredths.",
+    "say": [
+     "0.7 is 70 hundredths.",
+     "0.09 is 9 hundredths."
+    ],
+    "answer": "0.7 = 70% and 0.09 = 9%.",
+    "keep": [
+     {
+      "k": "sq100",
+      "n": [
+       70,
+       9
+      ],
+      "names": [
+       "0.7",
+       "0.09"
+      ]
+     },
+     [
+      {
+       "k": "sq100",
+       "n": 70,
+       "names": [
+        "0.7"
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "7/10 = 70/100"
+       ]
+      }
+     ],
+     [
+      {
+       "k": "sq100",
+       "n": 9,
+       "names": [
+        "0.09"
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "9/100"
+       ]
+      }
+     ],
+     {
+      "k": "sq100",
+      "n": [
+       70,
+       9
+      ],
+      "names": [
+       "0.7 = 70%",
+       "0.09 = 9%"
+      ]
+     }
+    ],
+    "pic": {
+     "first": true,
+     "see": []
+    },
+    "boxes": [
+     "70",
+     "9"
+    ]
+   },
+   "line": "Changes decimals to percents: 70% and 9%.",
+   "materials": "2 hundred squares, counters"
+  }
+ }
+}

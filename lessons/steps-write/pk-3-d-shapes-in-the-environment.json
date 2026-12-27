@@ -359,28 +359,21 @@
   }
  },
  "exit-0": {
-  "goal": "We find: the cylinder.",
+  "goal": "We find: the cube and the cylinder.",
   "steps": [
-   "Look at the 3 things.",
-   "Look at the tops. Which is a flat circle?",
-   "So the can is a cylinder. Circle it."
+   "Look at the 4 things.",
+   "Which has all square faces?",
+   "The block is a cube. Which has 2 circles?",
+   "So the drum is a cylinder."
   ],
-  "why": "A cylinder has a curved side and flat circle ends.",
+  "why": "A cube has square faces. A cylinder has 2 circle faces.",
   "say": [
-   "The top is a flat circle.",
-   "The can is a cylinder."
+   "The block is a cube.",
+   "The drum is a cylinder."
   ],
-  "answer": "The can is the cylinder.",
-  "pic": {
-   "fp": "2rdbrn",
-   "first": true,
-   "see": [],
-   "write": [
-    {"k": "own", "crop": [-10, -10, 618, 178]},
-    {"k": "own", "crop": [-10, -10, 618, 178], "marks": [["oval", 49, 2, 60, 28], ["oval", 256, 2.6999999999999993, 86, 36], ["oval", 503, 6, 32, 28]]},
-    {"k": "own", "crop": [-10, -10, 618, 178], "marks": [["path", "M265 -2h68a14 14 0 0 1 14 14v133a14 14 0 0 1 -14 14h-68a14 14 0 0 1 -14 -14v-133a14 14 0 0 1 14 -14Z", "b"]]}
-   ]
-  }
+  "answer": "The white block is a cube. The drum is a cylinder.",
+  "keep": [{"k": "own", "marks": []}, {"k": "own", "marks": [["ring", 170, -1, 140, 140], ["ring", 526, -1, 106, 140]]}, {"k": "own", "marks": [["ring", 170, -1, 140, 140, "b"]]}, {"k": "own", "marks": [["ring", 170, -1, 140, 140, "b"], ["x", 356, 18, 106, 104]]}],
+  "pic": {"first": true, "see": []}
  },
  "youdo-1": {
   "goal": "We find: the cylinder.",

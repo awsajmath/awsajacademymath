@@ -1,0 +1,379 @@
+{
+ "id": "PK_Explore_sharing",
+ "module": "pk_explore_sharing",
+ "gap": "The goal is to share. The Exit asked only if 5 and 2 is fair; the sharing was not on the slide.",
+ "new": {
+  "exit-0": {
+   "item": "dict(wide=True, prompt=\"Share the 8 apples. Make it fair. Draw them.\", svg=to_share(8, 2, \"apple\", who=\"child\", s=50, ws=100, w=230, per=8), work=\"\", a=\"4 apples on each plate. “It is fair because we have the same.”\")",
+   "g": {
+    "intro": "In this problem we share 8 apples. We make it fair.",
+    "teach": "One for you, one for me. Fair means the same number on each plate.",
+    "how": [
+     "Put 1 apple on each plate.",
+     "Do it again until none are left.",
+     "Count each plate: 4 and 4.",
+     "Say why it is fair."
+    ],
+    "say": "One for you, / *one for me*. | [4] and [4]. / It is fair because / we have the [same].",
+    "tier": "Share 2 apples first: 1 and 1. Then share 8.",
+    "watch": "Putting 5 and 3. Response: “Count each plate. Is it the same?”",
+    "concrete": [
+     "Put 8 counters and 2 plates out.",
+     "Give 1 to each plate, then again.",
+     "Stop when none are left. Count: 4 and 4."
+    ],
+    "visual": [
+     "Cross out 2 apples.",
+     "Draw 1 on each plate.",
+     "Do it again. Count each plate: 4."
+    ],
+    "words": "One for you, one for me. How do you know it is fair?",
+    "best": [
+     {
+      "k": "equalgroups",
+      "groups": 2,
+      "each": 4,
+      "total": 8,
+      "item": "apples"
+     },
+     {
+      "k": "counters",
+      "n": 8,
+      "color": "red",
+      "rows": 2
+     },
+     {
+      "k": "matchline",
+      "a": 4,
+      "b": 4,
+      "kind_a": "apple",
+      "kind_b": "apple"
+     }
+    ]
+   },
+   "g3": {
+    "say": "Share the 8 apples. Make it fair.",
+    "ask": "How many on each plate? Is it fair?",
+    "right": "4 and 4. It is fair: we have the same.",
+    "mistake": "Draws 5 and 3: does not share one at a time."
+   },
+   "steps": {
+    "goal": "We find: how to share 8 apples so it is fair.",
+    "steps": [
+     "Look at the 8 apples.",
+     "Draw 1 apple on each plate.",
+     "Go on: 1 more on each. Any left?",
+     "So each plate has 4. It is fair."
+    ],
+    "why": "One for you, one for me, gives the same to each.",
+    "say": [
+     "One for you, one for me.",
+     "4 and 4.",
+     "It is fair."
+    ],
+    "answer": "4 apples on each plate. It is fair because we have the same.",
+    "keep": [
+     {
+      "k": "own",
+      "marks": []
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "x",
+        12,
+        12,
+        34,
+        38
+       ],
+       [
+        "x",
+        74,
+        12,
+        34,
+        38
+       ],
+       [
+        "paint",
+        "M49 222a16 16 0 1 0 32 0a16 16 0 1 0 -32 0Z",
+        "r",
+        1
+       ],
+       [
+        "paint",
+        "M309 222a16 16 0 1 0 32 0a16 16 0 1 0 -32 0Z",
+        "r",
+        1
+       ]
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "x",
+        12,
+        12,
+        34,
+        38
+       ],
+       [
+        "x",
+        74,
+        12,
+        34,
+        38
+       ],
+       [
+        "x",
+        136,
+        12,
+        34,
+        38
+       ],
+       [
+        "x",
+        198,
+        12,
+        34,
+        38
+       ],
+       [
+        "x",
+        260,
+        12,
+        34,
+        38
+       ],
+       [
+        "x",
+        322,
+        12,
+        34,
+        38
+       ],
+       [
+        "paint",
+        "M49 222a16 16 0 1 0 32 0a16 16 0 1 0 -32 0Z",
+        "r",
+        1
+       ],
+       [
+        "paint",
+        "M85 222a16 16 0 1 0 32 0a16 16 0 1 0 -32 0Z",
+        "r",
+        1
+       ],
+       [
+        "paint",
+        "M121 222a16 16 0 1 0 32 0a16 16 0 1 0 -32 0Z",
+        "r",
+        1
+       ],
+       [
+        "paint",
+        "M309 222a16 16 0 1 0 32 0a16 16 0 1 0 -32 0Z",
+        "r",
+        1
+       ],
+       [
+        "paint",
+        "M345 222a16 16 0 1 0 32 0a16 16 0 1 0 -32 0Z",
+        "r",
+        1
+       ],
+       [
+        "paint",
+        "M381 222a16 16 0 1 0 32 0a16 16 0 1 0 -32 0Z",
+        "r",
+        1
+       ]
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "x",
+        12,
+        12,
+        34,
+        38
+       ],
+       [
+        "x",
+        74,
+        12,
+        34,
+        38
+       ],
+       [
+        "x",
+        136,
+        12,
+        34,
+        38
+       ],
+       [
+        "x",
+        198,
+        12,
+        34,
+        38
+       ],
+       [
+        "x",
+        260,
+        12,
+        34,
+        38
+       ],
+       [
+        "x",
+        322,
+        12,
+        34,
+        38
+       ],
+       [
+        "x",
+        384,
+        12,
+        34,
+        38
+       ],
+       [
+        "x",
+        446,
+        12,
+        34,
+        38
+       ],
+       [
+        "paint",
+        "M49 222a16 16 0 1 0 32 0a16 16 0 1 0 -32 0Z",
+        "r",
+        1
+       ],
+       [
+        "paint",
+        "M85 222a16 16 0 1 0 32 0a16 16 0 1 0 -32 0Z",
+        "r",
+        1
+       ],
+       [
+        "paint",
+        "M121 222a16 16 0 1 0 32 0a16 16 0 1 0 -32 0Z",
+        "r",
+        1
+       ],
+       [
+        "paint",
+        "M157 222a16 16 0 1 0 32 0a16 16 0 1 0 -32 0Z",
+        "r",
+        1
+       ],
+       [
+        "paint",
+        "M309 222a16 16 0 1 0 32 0a16 16 0 1 0 -32 0Z",
+        "r",
+        1
+       ],
+       [
+        "paint",
+        "M345 222a16 16 0 1 0 32 0a16 16 0 1 0 -32 0Z",
+        "r",
+        1
+       ],
+       [
+        "paint",
+        "M381 222a16 16 0 1 0 32 0a16 16 0 1 0 -32 0Z",
+        "r",
+        1
+       ],
+       [
+        "paint",
+        "M417 222a16 16 0 1 0 32 0a16 16 0 1 0 -32 0Z",
+        "r",
+        1
+       ],
+       [
+        "t",
+        119,
+        262,
+        "4",
+        "b",
+        34
+       ],
+       [
+        "t",
+        379,
+        262,
+        "4",
+        "b",
+        34
+       ]
+      ]
+     }
+    ],
+    "pic": {
+     "first": true,
+     "see": []
+    }
+   },
+   "materials": "8 counters, 2 plates",
+   "line": "Shares one at a time: 4 and 4. Says it is fair because it is the same.",
+   "draw": [
+    [
+     "paint",
+     "M49 222a16 16 0 1 0 32 0a16 16 0 1 0 -32 0Z",
+     "r",
+     1
+    ],
+    [
+     "paint",
+     "M85 222a16 16 0 1 0 32 0a16 16 0 1 0 -32 0Z",
+     "r",
+     1
+    ],
+    [
+     "paint",
+     "M121 222a16 16 0 1 0 32 0a16 16 0 1 0 -32 0Z",
+     "r",
+     1
+    ],
+    [
+     "paint",
+     "M157 222a16 16 0 1 0 32 0a16 16 0 1 0 -32 0Z",
+     "r",
+     1
+    ],
+    [
+     "paint",
+     "M309 222a16 16 0 1 0 32 0a16 16 0 1 0 -32 0Z",
+     "r",
+     1
+    ],
+    [
+     "paint",
+     "M345 222a16 16 0 1 0 32 0a16 16 0 1 0 -32 0Z",
+     "r",
+     1
+    ],
+    [
+     "paint",
+     "M381 222a16 16 0 1 0 32 0a16 16 0 1 0 -32 0Z",
+     "r",
+     1
+    ],
+    [
+     "paint",
+     "M417 222a16 16 0 1 0 32 0a16 16 0 1 0 -32 0Z",
+     "r",
+     1
+    ]
+   ]
+  }
+ }
+}

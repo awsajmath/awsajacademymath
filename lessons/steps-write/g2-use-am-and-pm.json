@@ -80,21 +80,27 @@
   "answer": "The time is 3:10."
  },
  "wedo-3": {
-  "asks": {"n": 4, "2": "How far has the short hand gone past 7 at 7:40?"},
-  "goal": "We find: where the hands go for 7:40 a.m.",
+  "asks": {"n": 4, "2": "Is lunch at 1:00 before noon or after noon?"},
+  "goal": "We find: a.m. or p.m. for 5:00 and for 1:00.",
   "steps": [
-   "7:40 is 40 minutes past 7.",
-   "Count in 5s from 12: 5, 10, 15, 20, 25, 30, 35, 40. Stop there.",
-   "The short hand has gone more than half way to the next number.",
-   "So draw both hands: the long hand points to 8, and the short hand is between 7 and 8."
+   "a.m. is from midnight to 12 noon. p.m. is after 12 noon.",
+   "The sun comes up in the morning. 5:00 is before noon.",
+   "Lunch at 1:00 is just after noon.",
+   "So write 5:00 a.m. and 1:00 p.m."
   ],
-  "why": "40 minutes past 7: the long hand counts the minutes, and the short hand has gone past 7.",
+  "why": "The morning is before noon. Lunch at 1:00 is after noon.",
   "say": [
-   "The long hand shows the minutes.",
-   "The short hand shows the hour.",
-   "Draw 7:40 a.m."
+   "Morning is before noon.",
+   "1:00 is after noon.",
+   "5:00 a.m. and 1:00 p.m."
   ],
-  "answer": "The long hand points to 8. The short hand is between 7 and 8."
+  "answer": "The sun comes up at 5:00 a.m. We eat lunch at 1:00 p.m.",
+  "keep": [{"k": "line", "lo": 0, "hi": 24, "step": 1, "lab": [0, 12, 24], "shade": [[0, 12, "y"], [12, 24, "b"]], "pts": [[6, "a.m.", "o"], [12, "noon", "g"], [18, "p.m.", "b"]]}, {"k": "line", "lo": 0, "hi": 24, "step": 1, "lab": [0, 12, 24], "shade": [[0, 12, "y"], [12, 24, "b"]], "pts": [[5, "sun", "r"], [12, "noon", "g"]]}, {"k": "line", "lo": 0, "hi": 24, "step": 1, "lab": [0, 12, 24], "shade": [[0, 12, "y"], [12, 24, "b"]], "pts": [[5, "sun", "r"], [12, "noon", "g"], [13, "lunch", "r"]]}, [{"k": "line", "lo": 0, "hi": 24, "step": 1, "lab": [0, 12, 24], "shade": [[0, 12, "y"], [12, 24, "b"]], "pts": [[5, "sun", "r"], [12, "noon", "g"], [13, "lunch", "r"]]}, {"k": "eq", "rows": ["5:00 a.m.", "1:00 p.m."]}]],
+  "pic": {"first": true, "see": []},
+  "boxes": [
+   "a.m.",
+   "p.m."
+  ]
  },
  "youdo-5": {
   "asks": {"n": 5, "3": "It is morning. Do we write a.m. or p.m.?"},
@@ -486,32 +492,27 @@
   }
  },
  "exit-0": {
-  "asks": {"n": 4, "2": "Is 8:00 in the morning before or after 12 noon?"},
-  "goal": "We decide: is breakfast at 8:00 a.m. or p.m.?",
+  "asks": {"n": 4, "1": "Is breakfast before noon or after noon?"},
+  "goal": "We find: a.m. or p.m. for breakfast at 8:00 and for dinner at 7:00.",
   "steps": [
-   "Find the clue: breakfast. We eat breakfast in the morning.",
    "a.m. is from midnight to 12 noon. p.m. is after 12 noon.",
-   "Find 8:00 in the morning on the day line. It is before 12 noon.",
-   "So circle a.m. Breakfast is at 8:00 a.m."
+   "Breakfast is in the morning. 8:00 is before noon.",
+   "Dinner is in the evening. 7:00 is after noon.",
+   "So write 8:00 a.m. for breakfast and 7:00 p.m. for dinner."
   ],
-  "why": "Breakfast is in the morning. The morning is before 12 noon, so it is a.m.",
+  "why": "The morning is before noon. The evening is after noon.",
   "say": [
    "Breakfast is in the morning.",
-   "Morning is a.m.",
-   "8:00 a.m."
+   "Dinner is in the evening.",
+   "8:00 a.m. and 7:00 p.m."
   ],
-  "answer": "8:00 a.m.",
-  "keep": [[{"k": "gk", "p": [["row", ["clk", 8, 0, {}], ["t", "breakfast", "k", 34], {"gap": 30}]]}], {"k": "line", "lo": 0, "hi": 24, "step": 1, "lab": [0, 12, 24], "shade": [[0, 12, "y"], [12, 24, "b"]], "pts": [[6, "a.m.", "o"], [12, "noon", "g"], [18, "p.m.", "b"]]}, {"k": "line", "lo": 0, "hi": 24, "step": 1, "lab": [0, 8, 12, 24], "shade": [[0, 12, "y"]], "pts": [[8, "8:00", "r"], [12, "noon", "g"]]}, [{"k": "gk", "p": [["row", ["clk", 8, 0, {}], ["t", "breakfast", "k", 34], {"gap": 30}]], "h": 230}, {"k": "gk", "p": [["opt", [["a.m.", "now"], "p.m."], {"per": 2}]]}]],
-  "pic": {"fp": "19tx2gf", "make": [
-    ["Set a clock to 8:00.", {"k": "gk", "p": [["clk", 8, 0, {"lab": "8:00"}]]}],
-    ["Take a day strip. Fold it in the middle. The fold is noon.", {"k": "gk", "p": [["nl", 0, 24, 1, {"l": [0, 12, 24], "n": {"0": "midnight", "12": "noon", "24": "midnight"}}]]}],
-    ["8:00 comes 2 times in 1 day. Put a counter on each 8:00.", {"k": "gk", "p": [["nl", 0, 24, 1, {"l": [0, 12, 24], "n": {"0": "midnight", "12": "noon", "24": "midnight", "8": "8:00", "20": "8:00"}, "m": {"8": "r", "20": "r"}}]]}],
-    ["Which 8:00 is breakfast? Is it before noon or after noon?", [{"k": "gk", "p": [["row", ["em", "🍳", "breakfast", 60], ["clk", 8, 0, {"r": 56}], {"gap": 40}]]}, {"k": "gk", "p": [["nl", 0, 24, 1, {"l": [0, 12, 24], "n": {"0": "midnight", "12": "noon", "24": "midnight", "8": "?", "20": "?"}, "m": {"8": "?", "20": "?"}}]]}]]], "see": [
-    ["Look at the clock. You eat breakfast at 8:00.", {"k": "gk", "p": [["row", ["em", "🍳", "breakfast", 60], ["clk", 8, 0, {"r": 56}], {"gap": 40}]]}],
-    ["Draw 1 day: midnight, noon, midnight.", [{"k": "gk", "p": [["row", ["em", "🍳", "breakfast", 60], ["clk", 8, 0, {"r": 56}], {"gap": 40}]]}, {"k": "gk", "p": [["nl", 0, 24, 1, {"l": [0, 12, 24], "n": {"0": "midnight", "12": "noon", "24": "midnight"}}]]}]],
-    ["a.m. is before noon. p.m. is after noon.", [{"k": "gk", "p": [["row", ["em", "🍳", "breakfast", 60], ["clk", 8, 0, {"r": 56}], {"gap": 40}]]}, {"k": "gk", "p": [["nl", 0, 24, 1, {"l": [0, 12, 24], "n": {"0": "midnight", "12": "noon", "24": "midnight"}, "j": [[0, 12, "a.m."], [12, 24, "p.m."]]}]]}]],
-    ["Breakfast is in the morning. Put a dot at 8:00 in the morning.", [{"k": "gk", "p": [["row", ["em", "🍳", "breakfast", 60], ["clk", 8, 0, {"r": 56}], {"gap": 40}]]}, {"k": "gk", "p": [["nl", 0, 24, 1, {"l": [0, 12, 24], "n": {"0": "midnight", "12": "noon", "24": "midnight", "8": "8:00"}, "m": {"8": "r"}, "j": [[0, 12, "a.m."], [12, 24, "p.m."]]}]]}]],
-    ["So is the dot before noon or after noon? Circle a.m. or p.m.", [{"k": "gk", "p": [["nl", 0, 24, 1, {"l": [0, 12, 24], "n": {"0": "midnight", "12": "noon", "24": "midnight", "8": "8:00"}, "m": {"8": "r"}, "j": [[0, 12, "a.m."], [12, 24, "p.m."]]}]]}, {"k": "cards", "items": ["a.m.", "p.m."]}]]]}
+  "answer": "Breakfast is at 8:00 a.m. Dinner is at 7:00 p.m.",
+  "keep": [{"k": "line", "lo": 0, "hi": 24, "step": 1, "lab": [0, 12, 24], "shade": [[0, 12, "y"], [12, 24, "b"]], "pts": [[6, "a.m.", "o"], [12, "noon", "g"], [18, "p.m.", "b"]]}, {"k": "line", "lo": 0, "hi": 24, "step": 1, "lab": [0, 12, 24], "shade": [[0, 12, "y"], [12, 24, "b"]], "pts": [[8, "breakfast", "r"], [12, "noon", "g"]]}, {"k": "line", "lo": 0, "hi": 24, "step": 1, "lab": [0, 12, 24], "shade": [[0, 12, "y"], [12, 24, "b"]], "pts": [[8, "breakfast", "r"], [12, "noon", "g"], [19, "dinner", "r"]]}, [{"k": "line", "lo": 0, "hi": 24, "step": 1, "lab": [0, 12, 24], "shade": [[0, 12, "y"], [12, 24, "b"]], "pts": [[8, "breakfast", "r"], [12, "noon", "g"], [19, "dinner", "r"]]}, {"k": "eq", "rows": ["8:00 a.m.", "7:00 p.m."]}]],
+  "pic": {"first": true, "see": []},
+  "boxes": [
+   "a.m.",
+   "p.m."
+  ]
  },
  "youdo-8": {
   "asks": {"n": 4, "2": "Is 7:00 p.m. in the morning or in the evening?"},

@@ -129,20 +129,20 @@
   },
   {
    "n": 15,
-   "say": "Start at 1 star and go as far as you can.",
-   "ask": "How many groups of 2 are there?",
+   "say": "Each ring is 1 group.",
+   "ask": "How many rings are there?",
    "look_for": {
-    "right": "5 equal groups of 2",
-    "mistake": "Writes 2 equal groups of 5, swapping."
+    "right": "2 equal groups of 5",
+    "mistake": "Writes 5 equal groups of 2, swapping."
    }
   },
   {
    "n": 16,
-   "say": "4 groups of 3 means 4 groups with 3 in each.",
-   "ask": "Which pictures show 4 groups of 3?",
+   "say": "Ring 2 each time.",
+   "ask": "How many groups of 2 are there?",
    "look_for": {
-    "right": "A and C",
-    "mistake": "Circles only A: stops after finding one picture of 4 groups of 3."
+    "right": "5 equal groups of 2",
+    "mistake": "Rings some groups of 3: does not count 2 each time."
    }
   },
   {
@@ -159,17 +159,17 @@
    "say": "Mark your own work with a colored pen.",
    "ask": "How many dates are there in all?",
    "look_for": {
-    "right": "1: 5 equal groups of 2 · 2: A and C · 3: There are 4 equal groups of 3 · There are 2 equal groups of 6. 3 groups of 4 and 6 groups of 2 also work.",
+    "right": "1: 2 equal groups of 5 · 2: 5 equal groups of 2 · 3: There are 4 equal groups of 3 · There are 2 equal groups of 6. 3 groups of 4 and 6 groups of 2 also work.",
     "mistake": "Circles only A: stops after finding one picture of 4 groups of 3."
    }
   },
   {
    "n": 19,
    "say": "Show me what you learned today on your own.",
-   "ask": "How many groups are there?",
+   "ask": "How many in each ring? How many rings?",
    "look_for": {
     "right": "5 equal groups of 4",
-    "mistake": "Writes 4 equal groups of 5, swapping."
+    "mistake": "Writes 4 equal groups of 5: swaps the numbers."
    }
   },
   {
@@ -183,11 +183,11 @@
   },
   {
    "n": 21,
-   "say": "Each ring is 1 group.",
-   "ask": "How many rings are there?",
+   "say": "Start at 1 star and go as far as you can.",
+   "ask": "How many groups of 2 are there?",
    "look_for": {
-    "right": "2 equal groups of 5",
-    "mistake": "Writes 5 equal groups of 2, swapping."
+    "right": "5 equal groups of 2",
+    "mistake": "Writes 2 equal groups of 5, swapping."
    }
   },
   {
@@ -210,11 +210,11 @@
   },
   {
    "n": 24,
-   "say": "Ring 2 each time.",
-   "ask": "How many groups of 2 are there?",
+   "say": "4 groups of 3 means 4 groups with 3 in each.",
+   "ask": "Which pictures show 4 groups of 3?",
    "look_for": {
-    "right": "5 equal groups of 2",
-    "mistake": "Rings some groups of 3: does not count 2 each time."
+    "right": "A and C",
+    "mistake": "Circles only A: stops after finding one picture of 4 groups of 3."
    }
   },
   {

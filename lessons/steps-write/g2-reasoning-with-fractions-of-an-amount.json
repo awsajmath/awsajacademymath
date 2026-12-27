@@ -202,44 +202,22 @@
   "fill": ["3", "11"]
  },
  "wedo-3": {
-  "goal": "We find: how much each child gets.",
+  "goal": "We find: how many balloons in all.",
   "steps": [
-   "Shared equally between 2 is half. Split 170 into 100 and 70.",
-   "Halve the 100: 100 ÷ 2 = 50.",
-   "Halve the 70: 70 ÷ 2 = 35.",
-   "So 50 + 35 = 85. Each child gets 85 riyals."
+   "3 parts are red. They are 9 balloons.",
+   "Find 1 part: 9 ÷ 3 = 3.",
+   "All parts are equal. The last part is 3 too.",
+   "So 3 + 3 + 3 + 3 = 12. There are 12 balloons."
   ],
-  "why": "Check: 85 + 85 = 170.",
+  "why": "Check: 3 parts of 3 is 9 red balloons.",
   "say": [
-   "Half of 100 is 50.",
-   "Half of 70 is 35.",
-   "Each child gets 85 riyals."
+   "9 is 3 parts.",
+   "1 part is 3.",
+   "The whole is 12."
   ],
-  "answer": "Each child gets 85 riyals.",
-  "pic": {
-   "fp": "157n8xh",
-   "make": [
-    ["Make QR 170: 1 note of 100 and 7 notes of 10.", {"k": "gk", "p": [["mon", ["n100"]], ["mon", ["n10", "n10", "n10", "n10", "n10", "n10", "n10"]]]}],
-    ["Share the QR 100 first. Exchange it for 2 equal notes. 100 ÷ 2 = ?", {"k": "gk", "p": [["row", ["mon", ["n100"]], ["t", "=", "n", 34], ["mon", [], {"q": 1}], ["mon", [], {"q": 1}], {"gap": 14}], ["mon", ["n10", "n10", "n10", "n10", "n10", "n10", "n10"]]]}],
-    ["100 ÷ 2 = 50. Give each child QR 50.", {"k": "gk", "p": [["row", ["col", ["t", "child 1", "n", 20], ["mon", ["n50"]]], ["col", ["t", "child 2", "n", 20], ["mon", ["n50"]]], {"gap": 40}], ["t", "still to share", "n", 20], ["mon", ["n10", "n10", "n10", "n10", "n10", "n10", "n10"]]]}],
-    ["Now the 7 tens. Give each child 3 tens. 1 ten is left.", {"k": "gk", "p": [["row", ["col", ["t", "child 1", "n", 20], ["mon", ["n50"]], ["mon", ["n10", "n10", "n10"]]], ["col", ["t", "child 2", "n", 20], ["mon", ["n50"]], ["mon", ["n10", "n10", "n10"]]], {"gap": 40}], ["t", "still to share", "n", 20], ["mon", ["n10"]]]}],
-    ["Exchange the last ten for 2 fives. Share them. How much does each child get?", {"k": "gk", "p": [["row", ["col", ["t", "child 1", "n", 20], ["mon", ["n50"]], ["mon", ["n10", "n10", "n10"]]], ["col", ["t", "child 2", "n", 20], ["mon", ["n50"]], ["mon", ["n10", "n10", "n10"]]], {"gap": 40}], ["t", "still to share", "n", 20], ["mon", ["n5", "n5"]]]}]
-   ],
-   "see": [
-    ["Read the story two times. The bar is 170 riyals. Each part is for 1 child.", {"k": "own", "marks": [["fill", 14, 90, 194, 52, "w"], ["fill", 224, 90, 194, 52, "w"], ["t", 111, 176, "child 1", "n", 24], ["t", 321, 176, "child 2", "n", 24]], "crop": [0, 20, 432, 172]}],
-    ["Split 170 into 100 and 70. First halve the 100. 100 ÷ 2 = ?", [{"k": "own", "marks": [["fill", 14, 90, 194, 52, "w"], ["fill", 224, 90, 194, 52, "w"], ["t", 111, 116, "?", "n", 30], ["t", 321, 116, "?", "n", 30], ["t", 111, 176, "child 1", "n", 24], ["t", 321, 176, "child 2", "n", 24]], "crop": [0, 20, 432, 172], "h": 170}, {"k": "bar", "rows": [{"parts": [[100, "100", "o"], [70, "70", "w"]]}]}]],
-    ["100 ÷ 2 = 50. Write 50 for each child.", [{"k": "own", "marks": [["fill", 14, 90, 194, 52, "w"], ["fill", 224, 90, 194, 52, "w"], ["t", 111, 116, "50", "n", 30], ["t", 321, 116, "50", "n", 30], ["t", 111, 176, "child 1", "n", 24], ["t", 321, 176, "child 2", "n", 24]], "crop": [0, 20, 432, 172], "h": 170}, {"k": "bar", "rows": [{"parts": [[100, "100", "o"], [70, "70", "w"]]}]}]],
-    ["Now halve the 70. 70 ÷ 2 = ?", [{"k": "own", "marks": [["fill", 14, 90, 194, 52, "w"], ["fill", 224, 90, 194, 52, "w"], ["t", 111, 116, "50 + ?", "n", 30], ["t", 321, 116, "50 + ?", "n", 30], ["t", 111, 176, "child 1", "n", 24], ["t", 321, 176, "child 2", "n", 24]], "crop": [0, 20, 432, 172], "h": 170}, {"k": "bar", "rows": [{"parts": [[100, "100", "w"], [70, "70", "g"]]}]}]],
-    ["70 ÷ 2 = 35. Write 35 for each child.", [{"k": "own", "marks": [["fill", 14, 90, 194, 52, "w"], ["fill", 224, 90, 194, 52, "w"], ["t", 111, 116, "50 + 35", "n", 30], ["t", 321, 116, "50 + 35", "n", 30], ["t", 111, 176, "child 1", "n", 24], ["t", 321, 176, "child 2", "n", 24]], "crop": [0, 20, 432, 172], "h": 170}, {"k": "bar", "rows": [{"parts": [[100, "100", "w"], [70, "70", "g"]]}]}]],
-    ["So add the 2 numbers in one part. Write how much each child gets.", {"k": "own", "marks": [["fill", 14, 90, 194, 52, "w"], ["fill", 224, 90, 194, 52, "w"], ["t", 111, 116, "50 + 35", "n", 30], ["t", 321, 116, "50 + 35", "n", 30], ["t", 111, 176, "child 1", "n", 24], ["t", 321, 176, "child 2", "n", 24]], "crop": [0, 20, 432, 172]}]
-   ],
-   "write": [
-    [{"k": "own", "marks": [["fill", 14, 90, 194, 52, "w"], ["fill", 224, 90, 194, 52, "w"], ["t", 111, 116, "?", "n", 30], ["t", 321, 116, "?", "n", 30], ["t", 111, 176, "child 1", "n", 24], ["t", 321, 176, "child 2", "n", 24]], "crop": [0, 20, 432, 172], "h": 170}, {"k": "bar", "rows": [{"parts": [[100, "100", "o"], [70, "70", "w"]]}]}],
-    [{"k": "own", "marks": [["fill", 14, 90, 194, 52, "w"], ["fill", 224, 90, 194, 52, "w"], ["t", 111, 116, "50", "n", 30], ["t", 321, 116, "50", "n", 30], ["t", 111, 176, "child 1", "n", 24], ["t", 321, 176, "child 2", "n", 24]], "crop": [0, 20, 432, 172], "h": 170}, {"k": "bar", "rows": [{"parts": [[100, "100", "o"], [70, "70", "w"]]}]}],
-    [{"k": "own", "marks": [["fill", 14, 90, 194, 52, "w"], ["fill", 224, 90, 194, 52, "w"], ["t", 111, 116, "50 + 35", "n", 30], ["t", 321, 116, "50 + 35", "n", 30], ["t", 111, 176, "child 1", "n", 24], ["t", 321, 176, "child 2", "n", 24]], "crop": [0, 20, 432, 172], "h": 170}, {"k": "bar", "rows": [{"parts": [[100, "100", "w"], [70, "70", "g"]]}]}],
-    [{"k": "own", "marks": [["fill", 14, 90, 194, 52, "w"], ["fill", 224, 90, 194, 52, "w"], ["t", 111, 116, "85", "b", 36], ["t", 321, 116, "85", "b", 36], ["t", 111, 176, "child 1", "n", 24], ["t", 321, 176, "child 2", "n", 24]], "crop": [0, 20, 432, 172], "h": 210}, {"k": "gk", "p": [["eq", "50 + 35 = {b:85}", 36]]}]
-   ]
-  }
+  "answer": "There are 12 balloons in all.",
+  "keep": [{"k": "bar", "rows": [{"parts": [[1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "y"]], "top": "?", "under": [[0, 2, "9 red"]]}]}, [{"k": "bar", "rows": [{"parts": [[1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "y"]], "top": "?", "under": [[0, 2, "9 red"]]}]}, {"k": "eq", "rows": ["9 ÷ 3 = 3"]}], {"k": "bar", "rows": [{"parts": [[1, "3", "b"], [1, "3", "b"], [1, "3", "b"], [1, "3", "y"]], "top": "?", "under": [[0, 2, "9 red"]]}]}, [{"k": "bar", "rows": [{"parts": [[1, "3", "b"], [1, "3", "b"], [1, "3", "b"], [1, "3", "y"]], "top": "12", "under": [[0, 2, "9 red"]]}]}, {"k": "eq", "rows": ["3 + 3 + 3 + 3 = 12"]}]],
+  "pic": {"first": true, "see": []}
  },
  "youdo-0": {
   "goal": "We find: how many dates are left.",
@@ -276,21 +254,24 @@
   "fill": ["9", "9"]
  },
  "youdo-3": {
-  "goal": "We find: how many cakes are plain.",
+  "goal": "We find: how much money Ali had.",
   "steps": [
-   "Draw a bar for 18 in 3 equal parts.",
-   "Find 1 part: 18 ÷ 3 = 6.",
-   "2 parts have icing. 1 part is plain.",
-   "So 6 cakes are plain."
+   "Ali spends 1 part. 30 riyals is the other 3 parts.",
+   "Find 1 part: 30 ÷ 3 = 10.",
+   "The whole is 4 equal parts.",
+   "So 4 × 10 = 40. Circle a) 40."
   ],
-  "why": "3 parts of 6 make 18; 1 part, 6 cakes, is plain.",
+  "why": "Check: 40 − 10 = 30. That is the money left.",
   "say": [
-   "1 part: 18 ÷ 3 = 6.",
-   "1 part is plain.",
-   "6 cakes are plain."
+   "30 riyals is 3 parts.",
+   "1 part is 10 riyals.",
+   "Ali had 40 riyals."
   ],
-  "answer": "6 cakes are plain.",
-  "keep": [2, 3, 2, {"k": "gk", "p": [["bar", [["", [[6, "icing", "o"], [6, "icing", "o"], [6, "6 plain", "b"]]]], {"top": "18 cakes"}], ["eq", "18 ÷ 3 = {b:6}", 38]]}]
+  "answer": "Ali had a) 40 riyals.",
+  "pic": {"fp": "1h9pib1", "make": [["Take QR 30: 3 notes of QR 10. This is the money Ali has left.", {"k": "gk", "p": [["mon", ["n10", "n10", "n10"]]]}], ["Ali spent 1 of 4 parts. 3 parts are left. Share the notes. 30 ÷ 3 = ?", {"k": "gk", "p": [["row", ["col", ["t", "part 1", "n", 20], ["mon", [], {"q": 1}]], ["col", ["t", "part 2", "n", 20], ["mon", [], {"q": 1}]], ["col", ["t", "part 3", "n", 20], ["mon", [], {"q": 1}]], {"gap": 40}], ["t", "still to share", "n", 20], ["mon", ["n10", "n10", "n10"]]]}], ["30 ÷ 3 = 10. Each part is QR 10.", {"k": "gk", "p": [["row", ["col", ["t", "part 1", "n", 20], ["mon", ["n10"]]], ["col", ["t", "part 2", "n", 20], ["mon", ["n10"]]], ["col", ["t", "part 3", "n", 20], ["mon", ["n10"]]], {"gap": 40}]]}], ["Put back the part Ali spent. It is the same size. How much is it in all?", {"k": "gk", "p": [["row", ["col", ["t", "spent", "n", 20], ["mon", [], {"q": 1}]], ["col", ["t", "part 1", "n", 20], ["mon", ["n10"]]], ["col", ["t", "part 2", "n", 20], ["mon", ["n10"]]], ["col", ["t", "part 3", "n", 20], ["mon", ["n10"]]], {"gap": 40}]]}]], "see": [["Read the story two times. Point to the 30 riyals that are left.", {"k": "own", "marks": [["ring", 184.5, 177, 168, 48]]}], ["1/4 is spent: the blue part. The other 3 parts are 30 riyals.", {"k": "own", "marks": [["ring", 5, 76, 107, 80], ["t", 58.5, 178, "spent", "n", 26]]}], ["How much is 1 part? 30 ÷ 3 = ?", {"k": "own", "marks": [["t", 163.5, 116, "?", "n", 30]]}], ["30 ÷ 3 = 10. Write 10 in each white part.", {"k": "own", "marks": [["t", 163.5, 116, "10", "n", 30], ["t", 268.5, 116, "10", "n", 30], ["t", 373.5, 116, "10", "n", 30]]}], ["All parts are equal. The blue part is 10 too.", {"k": "own", "marks": [["t", 58.5, 116, "10", "n", 30], ["t", 163.5, 116, "10", "n", 30], ["t", 268.5, 116, "10", "n", 30], ["t", 373.5, 116, "10", "n", 30]]}], ["So add all 4 parts. Circle how much Ali had.", [{"k": "own", "marks": [["t", 58.5, 116, "10", "n", 30], ["t", 163.5, 116, "10", "n", 30], ["t", 268.5, 116, "10", "n", 30], ["t", 373.5, 116, "10", "n", 30]], "h": 170}, {"k": "cards", "items": ["a) 40", "b) 120", "c) 10", "d) 30"]}]]]},
+  "fill": [
+   "40"
+  ]
  },
  "youdo-6": {
   "goal": "We find: 3 ways that work.",
@@ -310,23 +291,23 @@
   "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["Ali eats 1/5. ? dates are left."]}]], "write": [{"k": "eq", "rows": ["Ali eats 1/5. ? dates are left."]}, {"k": "eq", "rows": ["Ali eats 1/5. ? dates are left."]}, {"k": "eq", "rows": ["Ali eats 1/5. ? dates are left."]}, {"k": "eq", "rows": ["Ali eats 1/5. 16 dates are left.", "Ali eats 2/5. 12 dates are left.", "Ali eats 4/5. 4 dates are left."]}]}
  },
  "exit-0": {
-  "goal": "We find: how many cakes are plain.",
+  "goal": "We find: how many cakes are plain, and how many cakes in all.",
   "steps": [
-   "Draw a bar for 15 in 5 equal parts.",
-   "Find 1 part: 15 ÷ 5 = 3.",
-   "2 parts have icing. 3 parts are plain.",
-   "3 parts: 3 + 3 + 3 = 9.",
-   "So 9 cakes are plain."
+   "2 parts have icing. They are 10 cakes.",
+   "Find 1 part: 10 ÷ 2 = 5.",
+   "All parts are equal. Write 5 in each part.",
+   "Plain is 3 parts: 5 + 5 + 5 = 15.",
+   "So 15 cakes are plain. In all: 10 + 15 = 25 cakes."
   ],
-  "why": "2 parts, 6 cakes, have icing, and 15 − 6 = 9 are plain.",
+  "why": "5 equal parts of 5 make 25. 25 − 10 = 15.",
   "say": [
-   "1 part: 15 ÷ 5 = 3.",
-   "3 parts are plain.",
-   "9 cakes are plain."
+   "10 cakes are 2 parts.",
+   "1 part is 5 cakes.",
+   "15 plain. 25 in all."
   ],
-  "answer": "9 cakes are plain.",
-  "note": "Exit answer key and guide are empty; 9 is worked out (15 ÷ 5 = 3, 3 plain parts).",
-  "keep": [-1, -1, -1, -1, [{"k": "bar", "rows": [{"parts": [[3, "3", "b"], [3, "3", "b"], [3, "3", "y"], [3, "3", "y"], [3, "3", "y"]], "top": "15 cakes", "under": [[0, 1, "icing"], [2, 4, "9 plain"]]}]}, {"k": "gk", "p": [["eq", "3 + 3 + 3 = {b:9}", 34]]}]]
+  "answer": "15 cakes are plain. There are 25 cakes in all.",
+  "keep": [{"k": "bar", "rows": [{"parts": [[1, "", "b"], [1, "", "b"], [1, "", "y"], [1, "", "y"], [1, "", "y"]], "top": "", "under": [[0, 1, "10 cakes"]]}]}, [{"k": "bar", "rows": [{"parts": [[1, "5", "b"], [1, "5", "b"], [1, "", "y"], [1, "", "y"], [1, "", "y"]], "top": "", "under": [[0, 1, "10 cakes"]]}]}, {"k": "eq", "rows": ["10 ÷ 2 = 5"]}], {"k": "bar", "rows": [{"parts": [[1, "5", "b"], [1, "5", "b"], [1, "5", "y"], [1, "5", "y"], [1, "5", "y"]], "top": "", "under": [[0, 1, "10 cakes"]]}]}, [{"k": "bar", "rows": [{"parts": [[1, "5", "b"], [1, "5", "b"], [1, "5", "y"], [1, "5", "y"], [1, "5", "y"]], "top": "", "under": [[0, 1, "10 cakes"], [2, 4, "15 plain"]]}]}, {"k": "eq", "rows": ["5 + 5 + 5 = 15"]}], [{"k": "bar", "rows": [{"parts": [[1, "5", "b"], [1, "5", "b"], [1, "5", "y"], [1, "5", "y"], [1, "5", "y"]], "top": "25 cakes in all", "under": [[0, 1, "10 cakes"], [2, 4, "15 plain"]]}]}, {"k": "eq", "rows": ["10 + 15 = 25"]}]],
+  "pic": {"first": true, "see": []}
  },
  "youdo-1": {
   "goal": "We find: how far Noor has left to walk.",
@@ -446,38 +427,22 @@
   "fill": ["12"]
  },
  "youdo-5": {
-  "goal": "We find: how much money Ali had.",
+  "goal": "We find: how many cakes are plain.",
   "steps": [
-   "Ali spends 1 part. 30 riyals is the other 3 parts.",
-   "Find 1 part: 30 ÷ 3 = 10.",
-   "The whole is 4 equal parts.",
-   "So 4 × 10 = 40. Circle a) 40."
+   "Draw a bar for 18 in 3 equal parts.",
+   "Find 1 part: 18 ÷ 3 = 6.",
+   "2 parts have icing. 1 part is plain.",
+   "So 6 cakes are plain."
   ],
-  "why": "Check: 40 − 10 = 30. That is the money left.",
+  "why": "3 parts of 6 make 18; 1 part, 6 cakes, is plain.",
   "say": [
-   "30 riyals is 3 parts.",
-   "1 part is 10 riyals.",
-   "Ali had 40 riyals."
+   "1 part: 18 ÷ 3 = 6.",
+   "1 part is plain.",
+   "6 cakes are plain."
   ],
-  "answer": "Ali had a) 40 riyals.",
-  "pic": {
-   "fp": "1h9pib1",
-   "make": [
-    ["Take QR 30: 3 notes of QR 10. This is the money Ali has left.", {"k": "gk", "p": [["mon", ["n10", "n10", "n10"]]]}],
-    ["Ali spent 1 of 4 parts. 3 parts are left. Share the notes. 30 ÷ 3 = ?", {"k": "gk", "p": [["row", ["col", ["t", "part 1", "n", 20], ["mon", [], {"q": 1}]], ["col", ["t", "part 2", "n", 20], ["mon", [], {"q": 1}]], ["col", ["t", "part 3", "n", 20], ["mon", [], {"q": 1}]], {"gap": 40}], ["t", "still to share", "n", 20], ["mon", ["n10", "n10", "n10"]]]}],
-    ["30 ÷ 3 = 10. Each part is QR 10.", {"k": "gk", "p": [["row", ["col", ["t", "part 1", "n", 20], ["mon", ["n10"]]], ["col", ["t", "part 2", "n", 20], ["mon", ["n10"]]], ["col", ["t", "part 3", "n", 20], ["mon", ["n10"]]], {"gap": 40}]]}],
-    ["Put back the part Ali spent. It is the same size. How much is it in all?", {"k": "gk", "p": [["row", ["col", ["t", "spent", "n", 20], ["mon", [], {"q": 1}]], ["col", ["t", "part 1", "n", 20], ["mon", ["n10"]]], ["col", ["t", "part 2", "n", 20], ["mon", ["n10"]]], ["col", ["t", "part 3", "n", 20], ["mon", ["n10"]]], {"gap": 40}]]}]
-   ],
-   "see": [
-    ["Read the story two times. Point to the 30 riyals that are left.", {"k": "own", "marks": [["ring", 184.5, 177, 168, 48]]}],
-    ["1/4 is spent: the blue part. The other 3 parts are 30 riyals.", {"k": "own", "marks": [["ring", 5, 76, 107, 80], ["t", 58.5, 178, "spent", "n", 26]]}],
-    ["How much is 1 part? 30 ÷ 3 = ?", {"k": "own", "marks": [["t", 163.5, 116, "?", "n", 30]]}],
-    ["30 ÷ 3 = 10. Write 10 in each white part.", {"k": "own", "marks": [["t", 163.5, 116, "10", "n", 30], ["t", 268.5, 116, "10", "n", 30], ["t", 373.5, 116, "10", "n", 30]]}],
-    ["All parts are equal. The blue part is 10 too.", {"k": "own", "marks": [["t", 58.5, 116, "10", "n", 30], ["t", 163.5, 116, "10", "n", 30], ["t", 268.5, 116, "10", "n", 30], ["t", 373.5, 116, "10", "n", 30]]}],
-    ["So add all 4 parts. Circle how much Ali had.", [{"k": "own", "marks": [["t", 58.5, 116, "10", "n", 30], ["t", 163.5, 116, "10", "n", 30], ["t", 268.5, 116, "10", "n", 30], ["t", 373.5, 116, "10", "n", 30]], "h": 170}, {"k": "cards", "items": ["a) 40", "b) 120", "c) 10", "d) 30"]}]]
-   ]
-  },
-  "fill": ["40"]
+  "answer": "6 cakes are plain.",
+  "keep": [{"k": "bar", "rows": [{"parts": [[1, "", "w"], [1, "", "w"], [1, "", "w"]], "top": "18 cakes"}]}, [{"k": "bar", "rows": [{"parts": [[1, "6", "w"], [1, "6", "w"], [1, "6", "w"]], "top": "18 cakes"}]}, {"k": "eq", "rows": ["18 ÷ 3 = 6"]}], {"k": "bar", "rows": [{"parts": [[1, "6", "b"], [1, "6", "b"], [1, "6", "y"]], "top": "18 cakes", "under": [[0, 1, "icing"], [2, 2, "plain"]]}]}, {"k": "bar", "rows": [{"parts": [[1, "6", "b"], [1, "6", "b"], [1, "6", "y"]], "top": "18 cakes", "under": [[0, 1, "icing"], [2, 2, "6 plain"]]}]}],
+  "pic": {"first": true, "see": []}
  },
  "youdo-2": {
   "goal": "We find: 3/5 of 10 + 1/5 of 10.",

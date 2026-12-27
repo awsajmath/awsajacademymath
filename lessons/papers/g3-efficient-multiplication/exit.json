@@ -43,23 +43,23 @@
   {
    "id": "G3_Efficient_multiplication-exit-2",
    "n": 2,
-   "prompt": "Work out 26 × 5. Do 26 × 10, then halve.",
+   "prompt": "Find 26 × 5. Choose a way. Say why.",
    "kind": "text",
-   "answer_line": "26 × 10 = ___\nHalf of ___ = ___",
-   "read_aloud": "Say: \"Work out 26 × 5. Do 26 × 10, then halve.\"",
+   "answer_line": "26 × 10, then halve 13 × 10\n26 × 5 = ⟦130⟧\nI chose it because ___.",
+   "read_aloud": "Say: \"Find 26 × 5. Choose a way. Say why.\"",
    "ccss": "3.OA.B.5",
    "source_lesson": {
     "title": "Efficient multiplication",
     "url": "lessons/g3-efficient-multiplication/",
     "problem": "Exit 2"
    },
-   "answer": "260, half is 130",
-   "answer_full": "260, half is 130",
-   "work": "<p class=\"frame\">26 × 10 = <span class=\"box\"></span></p><p class=\"frame\">Half of <span class=\"box\"></span> = <span class=\"box\"></span></p>",
+   "answer": "130, with a reason (it is 1 easy fact)",
+   "answer_full": "130, with a reason (it is 1 easy fact)",
+   "work": "<p class=\"choices\"><span class=\"ch\">26 × 10, then halve</span><span class=\"ch\">13 × 10</span></p><p class=\"frame\">26 × 5 = <span class=\"box\" data-an=\"130\"></span></p><p class=\"frame\">I chose it because ___.</p>",
    "teacher": {
-    "introduce": "Multiply by 10, then halve.",
-    "ell": "Read the task aloud once.",
-    "tier2": "No prompting."
+    "introduce": "In this problem we choose a way to work out 26 × 5. Then we say why.",
+    "ell": "Students say: “I chose [13 × 10]. / 13 × 10 = [130]. | I chose it *because* / it is [1 easy fact].”",
+    "tier2": "Exit: no change to the task. Read it aloud; answer by pointing or saying."
    }
   }
  ]

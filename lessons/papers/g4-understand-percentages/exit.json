@@ -44,25 +44,25 @@
   {
    "id": "G4_Understand_percentages-exit-2",
    "n": 2,
-   "prompt": "A bar has 10 equal parts. 3 parts are shaded. What percent is shaded?",
+   "prompt": "Shade 80% of the bar.",
    "kind": "number",
-   "answer_line": "___ %",
-   "read_aloud": "Say: \"A bar has 10 equal parts. 3 parts are shaded. What percent is shaded?\" Point to the picture.",
+   "answer_line": "80% is ⟦8⟧ parts.",
+   "read_aloud": "Say: \"Shade 80% of the bar.\" Point to the picture.",
    "ccss": "4.NF.C.6, 6.RP.A.3",
    "source_lesson": {
     "title": "Understand percentages",
     "url": "lessons/g4-understand-percentages/",
     "problem": "Exit 2"
    },
-   "answer": "30% (not 3%)",
-   "answer_full": "30% (not 3%)",
-   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 440 62\" width=\"440\" height=\"62\"><rect x=\"8.0\" y=\"8\" width=\"42.4\" height=\"46\" fill=\"#bfe0f5\" stroke=\"#222\" stroke-width=\"2.4\"/><rect x=\"50.4\" y=\"8\" width=\"42.4\" height=\"46\" fill=\"#bfe0f5\" stroke=\"#222\" stroke-width=\"2.4\"/><rect x=\"92.8\" y=\"8\" width=\"42.4\" height=\"46\" fill=\"#bfe0f5\" stroke=\"#222\" stroke-width=\"2.4\"/><rect x=\"135.2\" y=\"8\" width=\"42.4\" height=\"46\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.4\"/><rect x=\"177.6\" y=\"8\" width=\"42.4\" height=\"46\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.4\"/><rect x=\"220.0\" y=\"8\" width=\"42.4\" height=\"46\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.4\"/><rect x=\"262.4\" y=\"8\" width=\"42.4\" height=\"46\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.4\"/><rect x=\"304.8\" y=\"8\" width=\"42.4\" height=\"46\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.4\"/><rect x=\"347.2\" y=\"8\" width=\"42.4\" height=\"46\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.4\"/><rect x=\"389.6\" y=\"8\" width=\"42.4\" height=\"46\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.4\"/></svg>",
-   "work": "<p class=\"frame\"><span class=\"box\"></span>%</p>",
+   "answer": "80% is 8 parts.",
+   "answer_full": "80% is 8 parts.",
+   "svg": "<svg data-write=\"1\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 440 76\" width=\"440\" height=\"76\"><rect x=\"8.0\" y=\"8\" width=\"42.4\" height=\"60\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.4\"/><rect x=\"50.4\" y=\"8\" width=\"42.4\" height=\"60\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.4\"/><rect x=\"92.8\" y=\"8\" width=\"42.4\" height=\"60\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.4\"/><rect x=\"135.2\" y=\"8\" width=\"42.4\" height=\"60\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.4\"/><rect x=\"177.6\" y=\"8\" width=\"42.4\" height=\"60\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.4\"/><rect x=\"220.0\" y=\"8\" width=\"42.4\" height=\"60\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.4\"/><rect x=\"262.4\" y=\"8\" width=\"42.4\" height=\"60\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.4\"/><rect x=\"304.8\" y=\"8\" width=\"42.4\" height=\"60\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.4\"/><rect x=\"347.2\" y=\"8\" width=\"42.4\" height=\"60\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.4\"/><rect x=\"389.6\" y=\"8\" width=\"42.4\" height=\"60\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.4\"/></svg>",
+   "work": "<p class=\"frame\">80% is <span class=\"box\" data-an=\"8\"></span> parts.</p>",
    "boxes": 2,
    "teacher": {
-    "introduce": "In this problem we read a 10-part bar.",
-    "ell": "Read it aloud.",
-    "tier2": "Allow a hundred square."
+    "introduce": "In this problem we shade 80% of a bar.",
+    "ell": "Students say: “Each part is *10%*. | 10, 20, 30, 40, / 50, 60, 70, [80]. | 80% is [8] parts.”",
+    "tier2": "Exit: no change to the task. Read it aloud; answer by pointing or saying."
    }
   }
  ]

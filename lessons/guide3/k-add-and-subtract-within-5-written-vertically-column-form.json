@@ -202,10 +202,10 @@
   {
    "n": 23,
    "say": "Show me what you learned today.",
-   "ask": "What is 4 + 1?",
+   "ask": "What is 4 + 1? What is 3 − 2?",
    "look_for": {
-    "right": "5",
-    "mistake": "Writes 41: copies the digits."
+    "right": "5 · 1",
+    "mistake": "Writes 5 for 3 − 2: adds, does not look at the sign."
    }
   },
   {

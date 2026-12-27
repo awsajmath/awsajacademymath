@@ -34,6 +34,7 @@
   "bef763d5b7": "I count the *spaces*: 6. / 300,000 ÷ 6 = [50,000]. | The arrow points to [200,000]. / It is [false].",
   "094e5ca047": "Each *interval* is 50,000. / I count up / to the arrow. | The arrow points / to [300,000].",
   "4555d9518b": "Equal jumps from 0 / must land on 300,000. | Each interval is worth [100,000]. / The arrow is at mark [3].",
-  "412ea278d0": "Go the same distance / to the left and to the right. | [400,000] and [600,000]"
+  "412ea278d0": "Go the same distance / to the left and to the right. | [400,000] and [600,000]",
+  "11c3da4eb0": "Each interval is [20,000]. | 3 *intervals* on is [760,000]. / 1 interval on is [720,000]."
  }
 }

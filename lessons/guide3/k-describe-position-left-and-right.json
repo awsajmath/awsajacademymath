@@ -166,10 +166,10 @@
   {
    "n": 19,
    "say": "Show me what you learned today.",
-   "ask": "Is it left or right?",
+   "ask": "Is the heart left or right? Where does the circle stop?",
    "look_for": {
-    "right": "left",
-    "mistake": "Circles right: mixes up left and right."
+    "right": "right · a circle in the 2nd square",
+    "mistake": "Moves the circle to the 3rd square: counts the start square."
    }
   },
   {

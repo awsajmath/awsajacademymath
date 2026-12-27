@@ -33,37 +33,40 @@
   "answer": "60 − 30 = 30."
  },
  "exit-1": {
-  "goal": "We find: how much water in 4 bottles of 2 L.",
+  "asks": {"n": 4, "3": "How many tens does each tank get?"},
+  "goal": "We find: how much is in all. Then how much is in each tank.",
   "steps": [
-   "There are 4 bottles. Each has 2 L.",
-   "Count in 2s, 4 times: 2, 4, 6, 8.",
-   "That is 4 jumps.",
-   "So 4 × 2 = 8. There is 8 L in all."
+   "There are 6 bottles. Each has 10 L.",
+   "Count in 10s: 10, 20, 30, 40, 50, 60. The total is 60 L.",
+   "60 is 6 tens. Share 6 tens into 2 equal parts.",
+   "So each tank has 3 tens. That is 30 L."
   ],
-  "why": "4 equal groups of 2 L make 8 L.",
+  "why": "30 and 30 make 60, so the 2 tanks are equal.",
   "say": [
-   "2, 4, 6, 8.",
-   "4 × 2 = 8.",
-   "There is 8 L."
+   "6 × 10 = 60 L.",
+   "Share 6 tens into 2.",
+   "Each tank has 30 L."
   ],
-  "answer": "There is 8 L in all.",
-  "note": "Empty Exit answer key; the answer is from the guide.",
-  "keep": [{"k": "gk", "p": [["grp", 4, 1, {"k": "box", "t": "2 L", "lab": "bottle"}]]}, [{"k": "gk", "p": [["grp", 4, 1, {"k": "box", "t": "2 L", "lab": ["2", "4", "6", "8"]}]]}], [{"k": "line", "lo": 0, "hi": 10, "step": 2, "jumps": [[0, 2, "1"], [2, 4, "2"], [4, 6, "3"], [6, 8, "4"]]}, {"k": "gk", "p": [["eq", "4 × 2 = [?]", 36]]}], [{"k": "line", "lo": 0, "hi": 10, "step": 2, "jumps": [[0, 2, "+2 L"], [2, 4, "+2 L"], [4, 6, "+2 L"], [6, 8, "+2 L"]], "ring": [8]}, {"k": "gk", "p": [["eq", "4 × 2 L = {b:8 L}", 36]]}]]
+  "answer": "The total is 60 L. Each tank has 30 L.",
+  "keep": [{"k": "gk", "p": [["grp", 6, 1, {"k": "box", "t": "10 L", "lab": "bottle"}]]}, [{"k": "gk", "p": [["grp", 6, 1, {"k": "box", "t": "10 L", "lab": ["10", "20", "30", "40", "50", "60"]}]]}, {"k": "gk", "p": [["eq", "6 × 10 L = {b:60 L}", 36]]}], {"k": "gk", "p": [["b10", 0, 6, 0, {"lab": "6 tens: share into 2"}]]}, {"k": "gk", "p": [["bar", [["tank 1", [[10, "10", "r"], [10, "10", "r"], [10, "10", "r"]]], ["tank 2", [[10, "10", "b"], [10, "10", "b"], [10, "10", "b"]]]], {}], ["eq", "each tank: {b:30 L}", 36]]}]
  },
  "ido-2": {
-  "goal": "We find: the total volume of 3 bottles of 2 L.",
+  "asks": {"n": 4, "3": "How many tens does each tank get?"},
+  "goal": "We find: how much is in all. Then how much is in each tank.",
   "steps": [
-   "Saad pours 3 bottles. Each has 2 L.",
-   "Count in 2s, 3 times: 2, 4, 6.",
-   "That is 3 jumps.",
-   "So 3 × 2 = 6. The total volume is 6 L."
+   "There are 4 bottles. Each has 10 L.",
+   "Count in 10s: 10, 20, 30, 40. The total is 40 L.",
+   "40 is 4 tens. Share 4 tens into 2 equal parts.",
+   "So each tank has 2 tens. That is 20 L."
   ],
-  "why": "3 equal groups of 2 L make 6 L.",
+  "why": "20 and 20 make 40, so the 2 tanks are equal.",
   "say": [
-   "2, 4, 6.",
-   "3 × 2 = 6 L."
+   "4 × 10 = 40 L.",
+   "Share 4 tens into 2.",
+   "Each tank has 20 L."
   ],
-  "answer": "The total volume is 6 L."
+  "answer": "The total is 40 L. Each tank has 20 L.",
+  "keep": [{"k": "gk", "p": [["grp", 4, 1, {"k": "box", "t": "10 L", "lab": "bottle"}]]}, [{"k": "gk", "p": [["grp", 4, 1, {"k": "box", "t": "10 L", "lab": ["10", "20", "30", "40"]}]]}, {"k": "gk", "p": [["eq", "4 × 10 L = {b:40 L}", 36]]}], {"k": "gk", "p": [["b10", 0, 4, 0, {"lab": "4 tens: share into 2"}]]}, {"k": "gk", "p": [["bar", [["tank 1", [[10, "10", "r"], [10, "10", "r"]]], ["tank 2", [[10, "10", "b"], [10, "10", "b"]]]], {}], ["eq", "each tank: {b:20 L}", 36]]}]
  },
  "wedo-1": {
   "goal": "We find: the total volume of milk in 4 bottles of 5 L.",
