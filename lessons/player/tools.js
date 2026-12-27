@@ -1233,9 +1233,7 @@
     // planned tools, batch C (tk/pc.js: shared helpers and styles for these tools; each registers its own new key)
     'tk/pc.js', 'tk/geoboard.js', 'tk/paperfold.js', 'tk/partition.js', 'tk/matchline.js',
     // steps many tools can share, asked last (after every plan a tool has of its own)
-    'tk/extra_keys.js', 'tk/extrawork.js', 'tk/extra_a_count.js', 'tk/extra_b_groups.js', 'tk/extra_c_parts.js', 'tk/extra_d_shapes.js', 'tk/extra_e_last.js',
-    // the last gaps of the first three tools: hand-written steps, one file for each grade
-    ...(GRADE ? [`tk/gaps/${GRADE}.js`, 'tk/gapsteps.js'] : []),
+    'tk/extra_keys.js', 'tk/extrawork.js', 'tk/extra_a_count.js', 'tk/extra_b_groups.js', 'tk/extra_c_parts.js', 'tk/extra_d_shapes.js', 'tk/extra_f_line.js', 'tk/extra_f_line2.js', 'tk/extra_f_place.js', 'tk/extra_f_ten.js', 'tk/extra_f_array.js', 'tk/extra_e_last.js', ...(GRADE ? [`tk/gaps/${GRADE}.js`, 'tk/gapsteps.js'] : []),
   ];
   if (!window.AwsajTK && document.readyState === 'loading') {
     const me = document.currentScript && document.currentScript.src, put = f => document.write('<script src="' + me.replace(/tools\.js(\?.*)?$/, f) + '"><\/script>');
