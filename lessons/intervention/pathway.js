@@ -577,7 +577,7 @@ window.AwsajStrandCol = window.AwsajStrandCol || {
     // re-audit 20 Dec (R07): the grades this strand's ladder really covers (from its rungs), e.g. "PK4 to Grade 4", "K to Grade 5"
     const spanNm = g => (g === 'PK' ? 'PK4' : g === 'K' ? 'K' : GNAME[g] || g), rg = (s.rungs || []).map(r => r.grade).filter(Boolean);
     const span = rg.length ? (rg.length === 1 ? spanNm(rg[0]) : spanNm(rg[0]) + ' to ' + spanNm(rg[rg.length - 1])) : 'PK4 to Grade 5';
-    const views = `<div class="pw-views" role="group" aria-label="Which lessons">${nCU ? `<button type="button" data-view="catch" aria-pressed="${cuOn}"><b>Catch-up path</b><span>${plural(nCU, 'short lesson')}</span></button>` : ''}<button type="button" data-view="crit" aria-pressed="${!full && !cuOn}"><b>Short path</b><span>${plural(nLP, 'key lesson')}</span></button><button type="button" data-view="full" aria-pressed="${full}"><b>Full path</b><span>all ${plural(nLA, 'lesson')}</span></button></div>`;
+    const views = `<div class="pw-views" role="group" aria-label="Which lessons">${nCU ? `<button type="button" data-view="catch" aria-pressed="${cuOn}" title="Short version of each lesson, about 15 minutes. For 1 or 2 grades behind."><b>Catch-up path</b><span>${plural(nCU, 'short lesson')}</span></button>` : ''}<button type="button" data-view="crit" aria-pressed="${!full && !cuOn}" title="Whole lessons, key ones only. For 3 or more grades behind."><b>Short path</b><span>${plural(nLP, 'key lesson')}</span></button><button type="button" data-view="full" aria-pressed="${full}" title="Every lesson. After a step check that is not passed yet."><b>Full path</b><span>all ${plural(nLA, 'lesson')}</span></button></div>`;
     const poster = `<header class="pwp" data-pw-poster="${esc(s.id)}" style="--sc:${COLP[0]};--sc-ink:${COLP[1]}"><div class="pwp-l">` +
       `<div class="pwp-k mono" data-pw-span>Intervention pathway · ${esc(span)}</div><h2 class="pwp-t" data-strand-name="${esc(s.id)}"><b>${esc(nm[0])}</b>${nm.length > 1 ? `<i>${esc(nm.slice(1).join(' ').toLowerCase())}.</i>` : ''}</h2>` +
       (s.about ? `<p class="pwp-ab">${esc(US(s.about))}</p>` : '') +
@@ -881,10 +881,13 @@ window.AwsajStrandCol = window.AwsajStrandCol || {
     if (!Array.isArray(gs) || !gs.some(g => g && g.path === 'iv')) return;
     const key = el.__nsKey;
     nsLoad(ctx.root).then(() => window.AwsajNext && window.AwsajNext.load(ctx.root)).then(X => { const N = window.AwsajNext; if (!N || !X || !X.cal || el.__nsKey !== key) return;
-      const mine = g => { if (g.strand === ctx.s.id) return true; const r = N.now(g, X); return !!r && r.strand === ctx.s.id; };
-      N.groupsOn('').filter(mine).reverse().forEach(g => { const box = document.createElement('div'); el.prepend(box);
+      const mine = g => { if (g.path !== 'iv') return N.stillOf(g).some(x => x.s === ctx.s.id); if (g.strand === ctx.s.id) return true; const r = N.now(g, X); return !!r && r.strand === ctx.s.id; };
+      // a group that moved to the grade level pathway shows here too while its retest or domain assessment is still to give
+      const all = (N.groupsOn('').concat(gs.filter(g => g && g.name && N.note(g)))).filter(mine), top = (all.find(g => g.path === 'iv' && g.strand === ctx.s.id) || {}).id;
+      all.reverse().forEach(g => { const box = document.createElement('div'); el.prepend(box);
         // the lessons under it open on the group's own path (Catch-up, Short or Full)
-        let way = ''; const onStep = (r, g1) => { const w = r && g1 && g1.way && g1.strand === ctx.s.id && !/^#catch/.test(location.hash) ? N.wayOf(g1) : ''; if (!w || w === way) return; way = w; const b = el.querySelector(`.pw-views [data-view=${VIEW_OF[w]}]`); if (b && el.dataset.view !== VIEW_OF[w]) b.click(); };
+        // (with 2 or more groups: the top one's, then the one whose path changes). After a step check that is not passed yet: the Full path
+        let way = ''; const onStep = (r, g1) => { const w = r && g1 && g1.strand === ctx.s.id && !/^#catch/.test(location.hash) ? (r.extra ? 'full' : N.wayOf(g1)) : ''; if (!w || w === way) return; const first = !way; way = w; if (first && g.id !== top) return; const b = el.querySelector(`.pw-views [data-view=${VIEW_OF[w]}]`); if (b && el.dataset.view !== VIEW_OF[w]) b.click(); };
         el.__nsStop.push(N.mount(box, g.id, { root: ctx.root, onStep })); }); });
   }
   // mount a strand's ladder in el (the home app); returns a promise

@@ -43,10 +43,10 @@
   {
    "id": "G2_Two_step_word_problems-exit-2",
    "n": 2,
-   "prompt": "Sara has 34 beads. Amy has 15 more than Sara. How many beads do they have altogether?",
+   "prompt": "Sara has 34 beads. Noor has 15 more than Sara. How many beads do they have altogether?",
    "kind": "text",
    "answer_line": "",
-   "read_aloud": "Say: \"Sara has 34 beads. Amy has 15 more than Sara. How many beads do they have altogether?\" Point to the picture.",
+   "read_aloud": "Say: \"Sara has 34 beads. Noor has 15 more than Sara. How many beads do they have altogether?\" Point to the picture.",
    "ccss": "2.OA.A.1",
    "source_lesson": {
     "title": "Solve two-step word problems identifying both operations",
@@ -58,7 +58,7 @@
    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 270 136\" width=\"270\" height=\"136\"><text x=\"6\" y=\"44\" font-family=\"Andika, sans-serif\" font-size=\"26\" font-weight=\"700\">Step 1</text><circle data-cell=\"0\" cx=\"150\" cy=\"34\" r=\"26\" fill=\"white\" stroke=\"#333\" stroke-width=\"2.5\"/><text x=\"150\" y=\"46\" font-family=\"Andika, sans-serif\" font-size=\"34\" font-weight=\"700\" text-anchor=\"middle\">+</text><circle data-cell=\"0\" cx=\"226\" cy=\"34\" r=\"26\" fill=\"white\" stroke=\"#333\" stroke-width=\"2.5\"/><text x=\"226\" y=\"46\" font-family=\"Andika, sans-serif\" font-size=\"34\" font-weight=\"700\" text-anchor=\"middle\">−</text><text x=\"6\" y=\"108\" font-family=\"Andika, sans-serif\" font-size=\"26\" font-weight=\"700\">Step 2</text><circle data-cell=\"0\" cx=\"150\" cy=\"98\" r=\"26\" fill=\"white\" stroke=\"#333\" stroke-width=\"2.5\"/><text x=\"150\" y=\"110\" font-family=\"Andika, sans-serif\" font-size=\"34\" font-weight=\"700\" text-anchor=\"middle\">+</text><circle data-cell=\"0\" cx=\"226\" cy=\"98\" r=\"26\" fill=\"white\" stroke=\"#333\" stroke-width=\"2.5\"/><text x=\"226\" y=\"110\" font-family=\"Andika, sans-serif\" font-size=\"34\" font-weight=\"700\" text-anchor=\"middle\">−</text></svg>",
    "teacher": {
     "introduce": "In this problem we compare, then find altogether.",
-    "ell": "Frame: “Amy has ___. Altogether ___.”",
+    "ell": "Frame: “Noor has ___. Altogether ___.”",
     "tier2": "Allow cube towers."
    }
   }

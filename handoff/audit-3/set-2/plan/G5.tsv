@@ -1,0 +1,140 @@
+D	NBT	Number and Operations in Base Ten
+T	Strand assessment: Counting and Place Value
+T	Unit pre-assessment: Place Value
+L	SPE	Numbers to 1,000,000
+L	SPE	Numbers to 10,000,000
+L	SPE	Read and write numbers to 10,000,000
+L	SPE	Powers of 10
+L	SP	Number line to 10,000,000
+L	SPE	Compare and order any integers	move SPE:W28
+L	SP	Round any integer	move SP:W29
+T	Unit post-assessment: Place Value
+T	Strand assessment: Multiplication and Division
+T	Unit pre-assessment: Four Operations
+L	S	Multiply by 10, 100 and 1,000
+L	S	Divide by 10, 100 and 1,000
+L	S	Multiply up to a 4-digit number by a 1-digit number
+L	SPE	Multiply a 3-digit number by a 2-digit number	2:PE
+L	SPE	Multiply up to a 4-digit number by a 2-digit number
+L	SPE	Solve problems with multiplication
+L	SPE	Short division
+L	SP	Division using factors
+L	SPE	Divide by a 2-digit number with an area model
+L	SPE	Introduction to long division	2:PE
+L	SPE	Long division with remainders	2:E
+L	SPE	Solve problems with division
+L	SP	Reason from known facts
+T	Unit post-assessment: Four Operations
+T	Strand assessment: Fractions, Decimals and Percentages
+T	Unit pre-assessment: Decimals
+L	SPE	Thousandths as fractions	new G4
+L	SPE	Place value within 1
+L	SPE	Place value - integers and decimals
+L	SPE	Compare digit values: a digit is worth 10 times the place to its right and 1/10 of the place to its left
+L	SPE	Read and write decimals to thousandths in word form and expanded form
+L	SPE	Order and compare any decimals with up to 3 decimal places
+L	SPE	Round to the nearest whole number	new G4
+L	SPE	Round decimals
+L	SPE	Use known facts to add and subtract decimals within 1	move SP:W34	add E
+L	SPE	Complements to 1	move SP:W35	add E
+L	SP	Add and subtract decimals across 1	move SP:W36
+L	SPE	Add decimals with the same number of decimal places
+L	SPE	Subtract decimals with the same number of decimal places
+L	SPE	Add decimals with different numbers of decimal places	move SP:W36	add E
+L	SPE	Subtract decimals with different numbers of decimal places	move SP:W37	add E
+L	SP	Efficient strategies for adding and subtracting decimals	move SP:W37
+L	SP	Add and subtract decimals
+L	SP	Decimal sequences	move SP:W38
+L	SPE	Multiply and divide decimals by powers of 10 written with exponents (10^1, 10^2, 10^3) and explain the pattern
+L	S	Multiply and divide decimals - missing values	move S:W37
+L	SPE	Multiply decimals by integers
+L	SPE	Multiply decimals by decimals	2:E
+L	SPE	Divide decimals by integers
+L	SPE	Divide by a decimal	2:E
+L	S	Multiply and divide decimals in context
+T	Unit post-assessment: Decimals
+X	Domain assessment
+D	NF	Number and Operations: Fractions
+T	Strand assessment: Fractions, Decimals and Percentages (again)
+T	Unit pre-assessment: Fractions A
+L	SPE	Equivalent fractions and simplifying	new
+L	SPE	Add and subtract simple fractions
+L	SPE	Add and subtract any two fractions	2:PE
+L	SPE	Add mixed numbers
+L	SPE	Subtract mixed numbers	2:PE
+L	SPE	Multi-step problems
+T	Unit post-assessment: Fractions A
+T	Unit pre-assessment: Fractions B
+L	SPE	Fractions as division
+L	SP	Decimal and fraction equivalents
+L	SPE	Multiply fractions by integers
+L	SPE	Fraction of an amount
+L	S	Fraction of an amount - find the whole
+L	SPE	Multiply fractions by fractions	2:PE
+L	SPE	Find the area of a rectangle with fractional side lengths
+L	SPE	Multiplication as scaling
+L	SPE	Divide a fraction by an integer	2:E
+L	S	Divide any fraction by an integer
+L	SPE	Divide a whole number by a unit fraction	2:E
+L	SPE	Mixed questions with fractions
+L	S	Add or multiply?
+T	Unit post-assessment: Fractions B
+X	Domain assessment
+D	MD	Measurement and Data
+T	Strand assessment: Measurement
+T	Unit pre-assessment: Converting Units
+L	SP	Metric measures
+L	SPE	Convert metric measures	2:E
+L	SPE	Calculate with metric measures
+L	S	Miles and kilometers
+L	SPE	Convert customary units of length (inches, feet, yards, miles)
+L	SPE	Convert customary units of weight and capacity	2:P
+T	Unit post-assessment: Converting Units
+T	Unit pre-assessment: Area, Perimeter and Volume
+L	SPE	Cubic centimeters
+L	SPE	Volume - counting cubes
+L	SPE	Volume of a rectangular prism	2:PE
+L	SPE	Volume of composite solids	2:E
+T	Unit post-assessment: Area, Perimeter and Volume
+L	SPE	Fraction line plots	2:PE
+L	SP	The mean
+X	Domain assessment
+D	G	Geometry
+T	Strand assessment: Geometry
+T	Unit pre-assessment: Position and Direction
+L	SPE	Read and plot coordinates
+L	SPE	The first quadrant
+L	SPE	Problem solving with coordinates
+L	SPE	Line graphs	add E
+L	SP	Draw line graphs
+T	Unit post-assessment: Position and Direction
+T	Unit pre-assessment: Shape
+L	SPE	Regular and irregular polygons	new G4
+L	SPE	Classify two-dimensional figures in a hierarchy	2:PE
+T	Unit post-assessment: Shape
+X	Domain assessment
+D	OA	Operations and Algebraic Thinking
+T	Strand assessment: Operations and Algebra
+T	Unit pre-assessment: Operations and Algebra
+L	SPE	Order of operations
+L	SPE	Evaluate expressions with parentheses, brackets and braces
+L	SPE	Write and interpret numerical expressions (words to expressions, expressions to words)	2:E
+L	SPE	1-step function machines
+L	SP	2-step function machines
+L	SPE	Form ordered pairs from corresponding terms
+L	SPE	Generate two sequences using two different rules
+L	SP	Mental calculations and estimation	move P:W32
+T	Unit post-assessment: Operations and Algebra
+X	Domain assessment
+D	G6	Ready for Grade 6 (no test)
+L	SPE	Solve ratio problems with a ratio table
+L	SPE	Find a percent of a number with a percent bar
+L	SPE	Solve one-step equations with a bar model
+D	REV	After the last test
+T	Review	SPE
+L	S	Consolidation of arithmetic
+L	S	Problem solving across strands
+T	Review	SPE
+L	S	Reasoning tasks
+T	Review	SPE
+L	S	End-of-year investigation projects

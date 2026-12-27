@@ -985,9 +985,9 @@ def record_html(U, its, title):
     pcols = ''.join(f'<th>{nm}<br>/ {sum(it.get("points", 1) for it in its if it["part"] == p)}</th>' for p, nm in parts)
     tot = sum(it.get('points', 1) for it in its)
     body = ''.join(f'<tr><td class="nm"></td>{"<td></td>" * (len(its) + len(parts) + 2)}</tr>' for _ in range(20))
-    return (f'<div class="pg"><h1>{title}: class record<small>1 point per item (Explain 0, 1 or 2). Band: 80% and up secure, '
-            f'50-79% developing, under 50% reteach.</small></h1>'
-            f'<table class="rec"><tr><th class="nm">Student (first name or number)</th>{cols}{pcols}<th>Total<br>/ {tot}</th><th>Band</th></tr>{body}</table></div>')
+    return (f'<div class="pg"><h1>{title}: class record<small>1 point per item (Explain 0, 1 or 2). Level: Target 80% or more, '
+            f'Approaching 60 to 79%, Emerging 59% or less.</small></h1>'
+            f'<table class="rec"><tr><th class="nm">Student (first name or number)</th>{cols}{pcols}<th>Total<br>/ {tot}</th><th>Level</th></tr>{body}</table></div>')
 
 
 def scoring_html(U, which):
@@ -1002,7 +1002,7 @@ def scoring_html(U, which):
                 'Compare with the pre-assessment skill by skill (growth).</li>')
     return (f'<p class="lead">{when} {ra}No timer. Students may not use a calculator.</p><ul class="rules">'
             f'<li><b>Score:</b> 1 point per item; an item with 2 or more boxes scores 1 only when every box is right. '
-            f'Explain: 0, 1 or 2.</li>{grouping}<li><b>Unit score</b> = points / total: 80%+ secure, 50-79% developing, under 50% reteach.</li></ul>')
+            f'Explain: 0, 1 or 2.</li>{grouping}<li><b>Unit score</b> = points / total: Target 80% or more, Approaching 60 to 79%, Emerging 59% or less.</li></ul>')
 
 
 def render_notes(html_body, pdf_path, fc):
@@ -1097,7 +1097,7 @@ def ladder_cover(L, rungs, key=False):
             f'the top rung, or 25 minutes (K-G2: two sittings).</li>'
             f'<li>Rungs 1-4 (K and G1): the teacher reads every item; the student may point, say or write.</li>'
             f'<li>Print only the rungs you need: each rung is one page.</li></ol>'
-            f'<div class="res">Skills stop at: <span style="width:120mm">&nbsp;</span><br>Secure up to: <span style="width:120mm">&nbsp;</span><br>'
+            f'<div class="res">Skills stop at: <span style="width:120mm">&nbsp;</span><br>At Target up to: <span style="width:120mm">&nbsp;</span><br>'
             f'Next to teach: <span style="width:118mm">&nbsp;</span></div>')
 
 

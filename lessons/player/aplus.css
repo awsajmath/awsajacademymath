@@ -393,7 +393,7 @@ html.aplus #apScrim.on{opacity:1;pointer-events:auto}
 html.aplus #apSet{position:fixed;inset:0;z-index:75;background:var(--c-scrim);display:none;align-items:center;justify-content:center}
 html.aplus #apSet.on{display:flex}
 /* the old panels the new layout still uses, in its colors */
-html.aplus .navpop{top:calc(var(--ap-hdr) + 6px)!important;z-index:70}
+html.aplus .navpop{top:calc(var(--ap-hdr) + 6px)!important;max-height:calc(100vh - var(--ap-hdr) - 14px);z-index:70}
 html.aplus #notes{bottom:calc(var(--ap-bar) + 8px);z-index:45}
 html.aplus #toast{bottom:calc(var(--ap-bar) + 14px)}
 html.aplus[data-theme=dark] #toast{background:#E6EBF0;color:#0F1419}

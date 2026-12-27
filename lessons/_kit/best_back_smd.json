@@ -22912,12 +22912,12 @@
        -1
       ],
       "say": [
-       "Dev says each row needs a {different} key picture. Read the key.",
+       "Majid says each row needs a {different} key picture. Read the key.",
        "Bus: 3 pictures. |3 children|. Car: 5 pictures. ~5 children~.",
        "The same picture works in both rows. [False]. // One key is for the whole graph. // One *key* for all the rows."
       ],
       "eq": [
-       "Dev is right?",
+       "Majid is right?",
        "False"
       ],
       "ans": "False"

@@ -739,7 +739,8 @@
     let twOn = false, twQ = null, twId = null;
     function canWide(w) { return !!w && w.where === 'tab' && !NOT_WIDE.has(w.k) && catPlace(w.k) !== 'overlay' && !S.two && !window.AWSAJ_TOOL_NARROW && innerWidth > 900; }
     function isWide(w) { return canWide(w) && twId === w.id; }
-    function wide(id) { twId = id; render(); schedule(); }
+    // the Steps window goes away when the tool goes large: it would cover the left half of the tool
+    function wide(id) { if (id && window.AwsajSteps && window.AwsajSteps.close) window.AwsajSteps.close(); twId = id; render(); schedule(); }
     function placeTitle(w, st) { return canWide(w) ? (st ? 'Back to the slide' : 'Larger window') : st ? 'Back into its tab' : `Bigger: ${catPlace(w.k) === 'overlay' ? 'on the problem' : EDGE_NAME[edgeOf(w.k)]}`; }
     function toolWide() {
       const w = isTool(S.active) ? W[kOf(S.active)] : null, on = isWide(w) && !folded();

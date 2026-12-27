@@ -30,6 +30,8 @@ B = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, B)
 import copy_rules as CR
 import key_slides as KS
+import true_sums as TS
+import homework_answers as HA
 
 SITE = os.path.dirname(B)
 FILE = os.path.join(B, 'copies.json')
@@ -126,6 +128,11 @@ def paper(h):
 
 
 def lesson(slug):
+    try: return whole(slug)
+    except (ValueError, KeyError, IndexError, AttributeError) as e: return slug, {}, [('page', 'slide', f'the page can not be read ({type(e).__name__}: {str(e)[:80]})', '', '')]
+
+
+def whole(slug):
     """(slug, {key: the problem and the marks of its copies}, [(key, copy, what is wrong, the slide, the copy)])"""
     t = read(slug, 'index.html'); L = lesson_data(t); GP = L.get('guideProblems') or {}
     at, bad = slides(t, GP); W = json.loads(read('steps-write', slug + '.json')) if os.path.exists(os.path.join(SITE, 'steps-write', slug + '.json')) else {}
@@ -136,7 +143,9 @@ def lesson(slug):
             h = read(slug, f); m = re.search(r'id="aw-key">(.*?)</script>', h, re.S)
             K = json.loads(m[1].replace('<\\/', '</'))['q'] if m else {}
             for q, p in paper(h).items(): P[name, q] = (*p, K.get(q, ''))
+    known = {}
     for k, v in at.items():
+        known[k] = strict(k, v, W.get(k) or {}, GP[k].get('html') or '', P, out)
         v['paper'] = mark([P.get((name, k)) for name in ('sheet', 'extra')]) if ('sheet', k) in P or ('extra', k) in P else ''
         show = v['w'] + (' → ' + v['a'] if v['a'] else '')
         e, note = W.get(k), GP[k].get('html') or ''
@@ -154,11 +163,93 @@ def lesson(slug):
         for name in ('sheet', 'extra'):
             if (name, k) not in P: continue
             w, d, key = P[name, k]
-            if not CR.same_problem(w, d, v['w'], v['d'] + ' ' + v['a']): out.append((k, name, 'the paper asks something else', show, w))
+            if out[-1:] and out[-1][:2] == (k, name): pass
+            elif not CR.same_problem(w, d, v['w'], v['d'] + ' ' + v['a']): out.append((k, name, 'the paper asks something else', show, w))
             elif v['a'] and KS.value(key) != KS.value(v['a']):
                 why = CR.reaches(v['a'], v['w'], key + ' ' + v['w'], key) if key else 'no answer on the key'
                 if why: out.append((k, 'key', why, show, key))
-    return slug, at, out
+    return slug, at, out + mastery(slug) + reteach(slug, at, t)
+
+
+def strict(k, v, e, note, P, out):
+    """one wrong number, word or sum in a copy that is right for the rest (audit 3, D33). Adds to out."""
+    w, a, d = v['w'], v['a'], v['d']; num = CR.numbers; show = w + (' → ' + a if a else '')
+    papers = [(n, *P[n, k]) for n in ('sheet', 'extra') if (n, k) in P]
+    many = CR.OPEN.search(a) or re.search(r'(?i)\balso\b|ways|\bFind \d\b', a + w); doubt = TS.doubt(w)
+    words = KS.text(re.sub(r'<div class="(?:gtools|gstool)[^>]*>', '', note)); say = said(e)
+    slide = num(' '.join((w, a, d, ' , '.join(v['b'])))); keys = num(' '.join(' '.join(p[1:]) for p in papers))
+    add = lambda copy, why, text: any(o[:2] == (k, copy) for o in out) or out.append((k, copy, why, show, text))
+    def sums(copy, text):
+        if not doubt:
+            for bad, right in TS.false_sums(text): add(copy, f'"{bad}" is not true: {right}', text)
+    r = HA.work_out({'prompt': w, 'answer': a}) if a else None
+    if r and not isinstance(r[0], tuple):
+        for f in HA.look({'prompt': w, 'answer': a}): add('slide', f[0], a)
+    sums('slide', a)
+    if v['b'] and a and not many:
+        x = num(' , '.join(v['b'])) - num(' '.join((w, a, d, say, words))) - keys
+        if x and not all(n in ''.join(re.findall(r'\d', a)) for n in x): add('boxes', 'a box fills with ' + ', '.join(sorted(x)), ' · '.join(v['b']))
+    if e and a:
+        last = str(e.get('answer') or ''); x = [] if many else CR.stray(last, a, slide | keys | num(words))
+        if x: add('steps', 'the answer line says ' + ', '.join(x), last)
+        for t in [e.get('goal'), *(e.get('steps') or []), e.get('why'), last]: sums('steps', str(t or ''))
+    if a and not many:
+        m = re.search(r'(?s)<h4>How to do it</h4>(.*?)</[ou]l>', note); li = re.sub(r'^\d\. ', '', KS.text(re.split('<li>', m[1])[-1])) if m else ''
+        x = CR.stray(li, a, slide | keys | num(say + ' ' + words.replace(li, ' ', 1))) if li else []
+        if x and not num(li) & num(a): add('guide', 'the last step of How to do it says ' + ', '.join(x), li)
+        m = re.search(r'Students say: (.*?)”', words); ends = (re.findall(r'\[([^\]]*)\]', m[1]) or [''])[-1] if m else ''
+        x = CR.stray(ends, a, slide | keys | num(say + ' ' + words.replace(m[1], ' ', 1))) if ends else []
+        if x and not num(ends) & num(a): add('guide', 'the class says ' + ', '.join(x), m[1])
+    for t in TS.guide_parts(note): sums('guide', TS.plain(t))
+    for name, pw, pd, key in papers:
+        x = CR.other_numbers(pw, pd, w, d, a); y = CR.other_picture(pd, d); z = CR.swapped_word(pw, w)
+        if x: add(name, f'the paper says {", ".join(x[0])}, the slide says {", ".join(x[1])}', pw)
+        elif y: add(name, f'the picture says {", ".join(y[0])}, on the slide it says {", ".join(y[1])}', pd)
+        elif z: add(name, f'the paper says "{z[0]}", the slide says "{z[1]}"', pw)
+        if key and a and not many:
+            x = num(key) - slide - num(pw + ' ' + pd) - num(say) - num(words)
+            if x: add('key', 'the key says ' + ', '.join(sorted(x)), key)
+        sums('key', key)
+
+
+def problems(x):
+    """every question of a mastery.js."""
+    if isinstance(x, dict):
+        if 'atext' in x and 'text' in x: yield x
+        for y in x.values(): yield from problems(y)
+    elif isinstance(x, list):
+        for y in x: yield from problems(y)
+
+
+def mastery(slug):
+    """Mastery Practice: the answers that can be worked out, and every number sentence of the steps."""
+    if not os.path.exists(os.path.join(SITE, slug, 'mastery.js')): return []
+    t = read(slug, 'mastery.js'); D = json.JSONDecoder().raw_decode(t[t.index('{'):])[0]; out = []
+    for n, q in enumerate(problems(D)):
+        a, text = str(q['atext']), H.unescape(re.sub(r'<[^>]+>', ' ', str(q['text']))); why = [f[0] for f in HA.look({'prompt': text, 'answer': a}) if f[1] == 'worked out']
+        x = CR.numbers(a) - CR.numbers(' '.join(map(str, [text, *(y for w in ('how', 'say', 'see', 'make', 'sum', 'finish') for y in (q.get(w) or []))])))
+        if not why and x and len(a) < 12: why = [f'the answer {a} is not in its steps']
+        if not why and not TS.doubt(text): why = [f'"{b}" is not true: {r}' for h in [*q.get('how', []), a] for b, r in TS.false_sums(H.unescape(str(h)))]
+        if why: out.append((f'mastery-{n + 1}', 'mastery', why[0], text, a))
+    return out
+
+
+EXITS = {}
+
+
+def reteach(slug, at, page):
+    """the Exit ticket corrections page: its right answers are on the lesson's Exit slide, and its sums are true."""
+    f = 'g' + slug[1] if slug[0] == 'g' else slug.split('-')[0]
+    if f not in EXITS: EXITS[f] = json.loads(read('exit-corrections', f + '.json')) if os.path.exists(os.path.join(SITE, 'exit-corrections', f + '.json')) else {}
+    out = []; has = CR.numbers(' '.join(KS.text(x) + ' ' + drawn(x) + ' ' + ' '.join(boxes(x)) for x in re.findall(r'(?s)<section\b[^>]*data-sec="Exit"[^>]*>(.*?)</section>', page)) + ' ' + ' '.join(v['w'] + ' ' + v['a'] for k, v in at.items() if k.startswith('exit')))
+    for n, z in enumerate(EXITS[f].get(slug) or []):
+        a = str(z.get('a') or ''); x = CR.numbers(a) - has
+        if x and not CR.OPEN.search(a): out.append((f'exit-{n}', 'reteach', 'the right answer says ' + ', '.join(sorted(x)) + ', which is not on the Exit slide', z.get('q') or '', a))
+        else:
+            for t in [z.get('q') or ''] + [s.get('say', '') for g in z.get('wrong', []) for s in g.get('steps', [])]:
+                bad = [] if TS.doubt(str(z.get('q') or '')) else TS.false_sums(t.replace('**', ''))
+                if bad: out.append((f'exit-{n}', 'reteach', f'"{bad[0][0]}" is not true: {bad[0][1]}', z.get('q') or '', t)); break
+    return out
 
 
 def order_free(a):
@@ -193,8 +284,12 @@ def tests(R, only):
             if slug not in write: write[slug] = json.loads(read('steps-write', slug + '.json'))
             w = write[slug].get(q)
         if w and a and not order_free(a):
-            why = CR.reaches(a, ask, said(w), str(w.get('answer') or ''))
-            if why: out.append((folder, o['id'], 'help', 'its steps: ' + why, ask + ' → ' + a, str(w.get('answer') or '')))
+            last = str(w.get('answer') or ''); why = CR.reaches(a, ask, said(w), last)
+            if not why and not CR.OPEN.search(a) and CR.numbers(a) - CR.numbers(last):
+                x = CR.stray(last, a, CR.numbers(' '.join((ask, drawn(card), ' '.join(map(str, w.get('steps') or [])), ' '.join(boxes(card))))))
+                if x: why = 'the answer line says ' + ', '.join(x)
+            if not why and not TS.doubt(ask): why = next((f'"{b}" is not true: {g}' for t in [*(w.get('steps') or []), w.get('why'), last] for b, g in TS.false_sums(str(t or ''))), '')
+            if why: out.append((folder, o['id'], 'help', 'its steps: ' + why, ask + ' → ' + a, last))
     return n, out
 
 

@@ -91,14 +91,14 @@ def paced(notes, folder):
 
 
 def once(notes):
-    """a domain key names the standards that have only 1 question: one missed question is too little to say Not yet."""
+    """a domain key names the standards that have only 1 question: one missed question is too little to give a level."""
     notes = re.sub(r'<li class="one">.*?</li>', '', notes, flags=re.S)
     ccss = [re.findall(r'[A-Z\d]+\.[A-Z]+\.[A-Z]\.\d+', re.findall(r'<td[^>]*>(.*?)</td>', r, re.S)[3])
             for r in re.findall(r'<tr><td class="n">.*?</tr>', notes, re.S) if 'class="ans"' in r]
     every = re.findall(r'[A-Z\d]+\.[A-Z]+\.[A-Z]\.\d+', re.search(r'<b>Standards on this assessment:</b>(.*?)</li>', notes, re.S)[1])
     one = [c for c in every if sum(c in q for q in ccss) == 1]
     if not one: return notes
-    return notes.replace('else Not yet.</li>', f'else Not yet.</li><li class="one"><b>Only 1 question:</b> {", ".join(one)}. If a student misses '
+    return notes.replace('Emerging 59% or less.</li>', f'Emerging 59% or less.</li><li class="one"><b>Only 1 question:</b> {", ".join(one)}. If a student misses '
                          f'{"it" if len(one) == 1 else "one of these"}, write “Look again” and ask one more like it before you decide.</li>', 1)
 
 

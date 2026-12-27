@@ -43,10 +43,10 @@
   {
    "id": "G4_Multiplicative_comparison_word_problems-exit-2",
    "n": 2,
-   "prompt": "Lily has QR 28. That is 4 times as much as Sam has. How much does Sam have?",
+   "prompt": "Huda has QR 28. That is 4 times as much as Sam has. How much does Sam have?",
    "kind": "text",
    "answer_line": "28 = 4 × s, s = ___\nSam has QR ___",
-   "read_aloud": "Say: \"Lily has QR 28. That is 4 times as much as Sam has. How much does Sam have?\"",
+   "read_aloud": "Say: \"Huda has QR 28. That is 4 times as much as Sam has. How much does Sam have?\"",
    "ccss": "4.OA.A.2",
    "source_lesson": {
     "title": "Multiplicative comparison word problems: how many times as many? (unknown multiplier)",

@@ -756,12 +756,12 @@ html.aplus #apNav .sh-chip{margin-top:12px;margin-left:6px}
         row(1, 'needs more help', `<td class="w-all" rowspan="2"><b>All together</b>Warm-up</td>` + you(teach(T)) + own('On their own', `Exit ticket, ${youDo2 ? 'You Do 2, ' : ''}then ${more}`)) +
         row(2, 'works well alone', own('On their own', 'Yesterday\'s Mastery Practice, back page') + you(teach(T) + ', then the exit ticket'))
       : `<tr><th></th><th>13 min</th><th>13 min</th><th>13 min</th></tr>` +
-        row('A', 'needs the most help', you(teach(T)) + own('Practice today', `You Do 1, exit ticket, then ${more}`) + own('Review', rev)) +
-        row('B', '', own('Review', rev) + you(teach(T)) + own('Practice today', `You Do 1, exit ticket, then ${more}`)) +
-        row('C', 'works well alone', own('Review', rev) + own('Mastery', 'Yesterday\'s Mastery Practice, back page') + you(teach(T) + '. Exit ticket at the end'));
+        row(1, 'needs the most help', you(teach(T)) + own('Practice today', `You Do 1, exit ticket, then ${more}`) + own('Review', rev)) +
+        row(2, '', own('Review', rev) + you(teach(T)) + own('Practice today', `You Do 1, exit ticket, then ${more}`)) +
+        row(3, 'works well alone', own('Review', rev) + own('Mastery', 'Yesterday\'s Mastery Practice, back page') + you(teach(T) + '. Exit ticket at the end'));
     return `<div class="wh-h"><b>Who does what: ${g} groups</b><button type="button" class="wh-x" data-whx="1">Close</button></div><table>${body}</table>` +
       `<p><span class="wh-k"><i class="y"></i>With you</span><span class="wh-k"><i></i>On their own, or with the instructional assistant</span></p>` +
-      `<p>${g === 2 ? 'Fits in 45 minutes, with 3 minutes for moving.' : 'Fits in 45 minutes, with 2 minutes for moving each time. No whole-class start. Group C does You Do 1 the next day.'} Minutes are a guide.</p>`;
+      `<p>${g === 2 ? 'Fits in 45 minutes, with 3 minutes for moving.' : 'Fits in 45 minutes, with 2 minutes for moving each time. No whole-class start. Group 3 does You Do 1 the next day.'} Minutes are a guide.</p>`;
   }
   let whoAt = null;
   function whoClose() { const w = $('#shWho'); if (w) w.remove(); if (whoAt) whoAt.removeAttribute('aria-expanded'); whoAt = null; const b = $('#partbar [data-who]'); if (b) b.removeAttribute('aria-expanded'); }
@@ -785,7 +785,7 @@ html.aplus #apNav .sh-chip{margin-top:12px;margin-left:6px}
   /* The end of a group's turn (second audit, 26 Dec: Next did nothing there, and the next group opened on the exit ticket).
      endlesson.js shows the card; here: which group it is, its last slide, and the next group from slide 1. The number of turns
      done is kept for this tab and lesson, so a lesson opened again for the next group knows its name. */
-  const TURNK = 'awsajShortTurn:' + SLUG, GN = i => 'Group ' + (G() === 3 ? 'ABC'[i] : i + 1);
+  const TURNK = 'awsajShortTurn:' + SLUG, GN = i => 'Group ' + (i + 1);      // the same names as on the Stations timer
   const turnsDone = () => { try { const t = JSON.parse(sessionStorage.getItem(TURNK) || 'null'); return t && t.g === G() && t.d < G() ? t.d : 0; } catch (e) { return 0; } };
   const setTurns = d => { try { sessionStorage.setItem(TURNK, JSON.stringify({ g: G(), d })); } catch (e) { } };
   let turn = 0;

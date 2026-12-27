@@ -353,14 +353,14 @@ def notes_html(E, form, its, P):
             f'About {round(len(its) * MIN_PER[g])} minutes. {when} No timer, no calculator.</p>'
             f'<ul class="rules"><li>{ra}Point to the pictures; do not read out numbers that are only in a picture.</li>'
             f'<li><b>Score:</b> 1 point per question; a question with 2 or more boxes scores 1 only when every box is right. '
-            f'<b>Per standard:</b> Secure 80% or more, Developing 50% or more, else Not yet.</li>'
+            f'<b>Per standard:</b> Target 80% or more, Approaching 60 to 79%, Emerging 59% or less.</li>'
             f'<li><b>Standards on this assessment:</b> {", ".join(st["covered"])}.</li>'
             + (f'<li><b>Taught in the block but not on this assessment:</b><ul>{miss}</ul></li>' if miss else '') + '</ul>')
     title = f'Domain assessment: {H.escape(DNAME[E["domain"]])} · {fname} · Key'
     cols = ''.join(f'<th>{n}</th>' for n in range(1, len(its) + 1))
     body = ''.join(f'<tr><td class="nm"></td>{"<td></td>" * (len(its) + 2)}</tr>' for _ in range(18))
     rec = (f'<div class="pg"><h1>{title}: class record<small>1 point per question. First names or class numbers only.</small></h1>'
-           f'<table class="rec"><tr><th class="nm">Student (first name or number)</th>{cols}<th>Score<br>/ {len(its)}</th><th>Band</th></tr>{body}</table></div>')
+           f'<table class="rec"><tr><th class="nm">Student (first name or number)</th>{cols}<th>Score<br>/ {len(its)}</th><th>Level</th></tr>{body}</table></div>')
     return (f'<h1>{title}<small>{RU.GNAME[g]} · {E["slug"]} · answers, accepted forms, CCSS, pacings, source lessons, read-aloud</small></h1>'
             f'{lead}<table class="kt">{head}{"".join(rows)}</table>{rec}')
 

@@ -32,7 +32,28 @@
   function setStart(strand, grade) { if (!okG(grade)) return; const o = read(), g = group(strand); o.start[gid(strand) + '|' + strand] = [grade, okG((g || {}).start)]; write(o); }
   // the path of a strand from its starting grade: [{ grade, slug }], and the lesson to teach now (the first one not passed)
   const list = (data, strand) => { const d = ((data || {}).strands || {})[strand] || {}; return ORDER.filter(g => d[g]).flatMap(g => d[g].map(slug => ({ grade: g, slug }))); };
-  function now(data, strand) { const L = list(data, strand), s = ORDER.indexOf(start(strand)); return L.find(x => ORDER.indexOf(x.grade) >= s && state(strand, x.slug) !== 'p') || null; }
-  function next(data, strand, slug) { const L = list(data, strand), i = L.findIndex(x => x.slug === slug); return L.slice(i + 1).find(x => state(strand, x.slug) !== 'p') || null; }
-  window.AwsajCatchStore = { KEY, ORDER, groups, group, setGroup, state, mark, start, setStart, list, now, next };
+  // the group's own grade is the end of its path, the same as the next step card (home/nextstep.js); no end with no group, or on the
+  // Intervention pathway's own dates (set-up step 2, every group on Intervention)
+  function end(strand) {
+    const g = group(strand), all = json('awsaj_my_teaching_v1').groups; if (!g || !okG(g.follow) || (json('awsaj_setup_v2').sched === 'pathway' && all.every(x => x && x.path === 'iv'))) return '';
+    return ORDER[Math.max(ORDER.indexOf(g.follow), ORDER.indexOf(start(strand)))];
+  }
+  // the first lesson of L (from place i) not passed or taught yet: { x } or { stop: "check", grade } (a group that started 3 or more grades
+  // behind passes the step check of a grade first) or { stop: "end", grade }
+  function find(L, strand, i) {
+    const g = group(strand), e = end(strand), s = ORDER.indexOf(start(strand)), M = part((g || {}).marks), done = x => state(strand, x.slug) === 'p' || !!M[x.slug];
+    const T = L.filter(x => ORDER.indexOf(x.grade) >= s && (!e || ORDER.indexOf(x.grade) <= ORDER.indexOf(e))), k = T.findIndex(x => L.indexOf(x) >= i && !done(x)), x = T[k], p = x ? T[k - 1] : T[T.length - 1];
+    if (e && p && (!x || p.grade !== x.grade) && ORDER.indexOf(g.follow) - Math.max(0, s) >= 3 && !part(g.given)['post:' + strand + ':' + p.grade] && done(p)) return { stop: 'check', grade: p.grade };
+    return x ? { x } : { stop: 'end', grade: e };
+  }
+  const now = (data, strand) => find(list(data, strand), strand, 0).x || null;
+  const next = (data, strand, slug) => { const L = list(data, strand); return find(L, strand, L.findIndex(x => x.slug === slug) + 1).x || null; };
+  // what comes when there is no next lesson, in words; the same step as the card on Home, My Teaching and the strand page
+  const GN = { PK: 'PK4', K: 'Kindergarten', G1: 'Grade 1', G2: 'Grade 2', G3: 'Grade 3', G4: 'Grade 4', G5: 'Grade 5' };
+  function after(data, strand, slug) {
+    const L = list(data, strand), r = find(L, strand, slug ? L.findIndex(x => x.slug === slug) + 1 : 0);
+    if (r.stop === 'check') return `The ${GN[r.grade]} lessons are done. Give the ${GN[r.grade]} step check next.`;
+    return group(strand) ? `Every lesson${r.grade ? ' up to ' + GN[r.grade] : ''} is passed. The next step card says what to do now.` : 'Every lesson is passed. Practice until the strand retest.';
+  }
+  window.AwsajCatchStore = { KEY, ORDER, groups, group, setGroup, state, mark, start, setStart, list, now, next, after, end };
 })();

@@ -1,0 +1,166 @@
+D	NBT	Number and Operations in Base Ten
+T	Strand assessment: Counting and Place Value
+T	Unit pre-assessment: Place Value
+L	SP	Thousands
+L	SPE	Numbers to 10,000
+L	SPE	Numbers to 100,000
+L	SPE	Numbers to 1,000,000
+L	SP	Read and write numbers to 1,000,000
+L	SP	Powers of 10
+L	SPE	Place value: 10 times and one tenth of a digit's value
+L	SP	10 / 100 / 1,000 / 10,000 / 100,000 more or less
+L	SPE	Break apart numbers to 1,000,000
+L	SP	Number line to 1,000,000
+L	SP	Compare and order numbers to 100,000
+L	SPE	Compare and order numbers to 1,000,000
+L	SPE	Round to the nearest 10, 100 or 1,000
+L	SP	Round within 100,000
+L	SPE	Round within 1,000,000
+T	Unit post-assessment: Place Value
+T	Strand assessment: Addition and Subtraction
+T	Unit pre-assessment: Addition and Subtraction
+L	SP	Mental strategies
+L	SPE	Add whole numbers with more than four digits
+L	SPE	Subtract whole numbers with more than four digits
+L	SP	Round to check answers
+L	SP	Inverse operations (addition and subtraction)
+L	SPE	Multi-step addition and subtraction problems	2:E
+L	SP	Compare calculations
+T	Unit post-assessment: Addition and Subtraction
+T	Strand assessment: Multiplication and Division
+T	Unit pre-assessment: Multiplication and Division B
+L	SPE	Multiply by 10, 100 and 1,000
+L	S	Divide by 10, 100 and 1,000
+L	SPE	Multiply and divide multiples of 10 using basic facts (e.g., 90 x 50, 300 ÷ 30)
+L	SPE	Multiply a 2-digit number by a 1-digit number
+L	SPE	Multiply a 3-digit number by a 1-digit number
+L	SPE	Multiply up to a 4-digit number by a 1-digit number	move P:W38
+L	SPE	Multiply a 2-digit number by a 2-digit number (area model)	2:E
+L	SPE	Multiply a 2-digit number by a 2-digit number	move P:W38	2:E
+L	SPE	Divide a 2-digit number by a 1-digit number - with remainders
+L	SPE	Divide with an area model
+L	SPE	Divide a 3-digit number by a 1-digit number
+L	S	Short division
+L	SPE	Divide a 4-digit number by a 1-digit number	move P:W38	2:E
+L	S	Divide with remainders
+L	S	Efficient division
+T	Unit post-assessment: Multiplication and Division B
+X	Domain assessment
+D	NF	Number and Operations: Fractions
+T	Strand assessment: Fractions, Decimals and Percentages
+T	Unit pre-assessment: Fractions A
+L	SPE	Find fractions equivalent to a unit fraction
+L	SPE	Find fractions equivalent to a non-unit fraction
+L	SPE	Recognize equivalent fractions
+L	SPE	Convert improper fractions to mixed numbers	2:E
+L	SPE	Convert mixed numbers to improper fractions
+L	SPE	Compare fractions less than 1	2:E
+L	SPE	Order fractions less than 1
+L	SP	Compare and order fractions greater than 1
+L	SPE	Decompose a fraction into a sum of fractions (equations and drawings)
+L	SPE	Add and subtract fractions with the same denominator
+L	SPE	Add fractions within 1
+L	SP	Add fractions with total greater than 1
+L	SP	Add two or more fractions
+L	SPE	Subtract two fractions
+L	SP	Subtract fractions
+L	SP	Add to a mixed number
+L	SPE	Add two mixed numbers
+L	SP	Subtract from a mixed number
+L	SP	Subtract from a mixed number - breaking the whole
+L	SPE	Subtract two mixed numbers	2:E
+T	Unit post-assessment: Fractions A
+T	Unit pre-assessment: Fractions B	S
+L	SPE	Multiply a unit fraction by an integer
+L	SPE	Multiply a non-unit fraction by an integer
+L	S	Multiply a mixed number by an integer
+L	S	Calculate a fraction of a quantity
+L	S	Fraction of an amount
+L	S	Find the whole
+L	S	Use fractions as operators
+T	Unit post-assessment: Fractions B	S
+T	Unit pre-assessment: Decimals (tenths and hundredths)
+L	S	Tenths as fractions
+L	SPE	Tenths as decimals	add PE
+L	S	Tenths on a place value chart
+L	SPE	Tenths on a number line
+L	SPE	Hundredths as fractions
+L	SPE	Add tenths and hundredths (rename tenths as hundredths)
+L	S	Hundredths as decimals
+L	S	Hundredths on a place value chart
+L	SPE	Decimals up to 2 decimal places
+L	SPE	Equivalent fractions and decimals (tenths)
+L	SPE	Equivalent fractions and decimals (hundredths)
+L	SPE	Equivalent fractions and decimals
+L	S	Halves and quarters as decimals
+L	SPE	Compare decimals
+L	S	Order decimals
+T	Unit post-assessment: Decimals (tenths and hundredths)
+X	Domain assessment
+D	G	Geometry
+T	Strand assessment: Geometry
+T	Unit pre-assessment: Shape
+L	SPE	Points, lines, line segments and rays
+L	SPE	Understand angles as turns
+L	SPE	Identify angles
+L	SPE	Classify angles
+L	SPE	Understand and use degrees
+L	SPE	Measure angles up to 180°	2:E
+L	SPE	Draw lines and angles accurately
+L	SPE	Parallel and perpendicular
+L	SP	Regular and irregular polygons
+L	SPE	Sort shapes by lines and angles
+L	SPE	Lines of symmetry
+L	SP	Lengths and angles in shapes
+X	Domain assessment
+D	MD	Measurement and Data
+L	S	Estimate angles
+L	SPE	Angles are additive: find an unknown angle in a decomposed angle
+L	SP	Calculate angles around a point
+L	S	Calculate angles on a straight line
+T	Unit post-assessment: Shape
+T	Strand assessment: Measurement
+T	Unit pre-assessment: Perimeter and Area	S
+L	SPE	Perimeter of rectangles
+L	SPE	Area of rectangles
+L	S	Area of compound shapes
+L	S	Estimate area	move S:W37
+T	Strand assessment and unit pre-assessment: Statistics and Data (one day)	SP
+L	SP	Read and interpret schedules
+L	SPE	Line plots with fractions
+T	Unit pre-assessment: Converting Units
+L	SPE	Write money using decimals
+L	S	Metric measures
+L	SPE	Kilograms and kilometers
+L	SPE	Millimeters and milliliters
+L	SPE	Convert units of length
+L	SPE	Convert units of time
+L	SPE	Customary capacity: cups, pints, quarts and gallons
+L	SPE	Customary length and weight - inches, feet, yards, ounces and pounds
+L	SP	Convert between metric and customary units
+L	SPE	Measurement word problems: distance, time, mass, money and capacity	2:E
+L	SP	Calculate with schedules
+T	Unit post-assessment: Converting Units
+X	Domain assessment
+D	OA	Operations and Algebraic Thinking
+T	Strand assessment: Multiplication and Division (again)
+T	Unit pre-assessment: Multiplication and Division A
+L	SPE	Multiples
+L	SPE	Factors
+L	SPE	Prime numbers
+L	SP	Multiples of 10, 100 and 1,000
+L	SPE	Multiplicative comparison: times as many
+L	SPE	Multiplicative comparison word problems: how many times as many? (unknown multiplier)	2:E
+L	S	Find missing numbers
+L	SPE	Solve problems with multiplication
+L	SPE	Solve problems with multiplication and division
+L	SP	Read and interpret tables
+L	S	Two-way tables
+T	Unit post-assessment: Multiplication and Division A
+T	Strand assessment and unit pre-assessment: Operations and Algebra (one day)
+L	SPE	Extend growing shape patterns
+L	SPE	Find emergent features (e.g., units digit cycle)
+L	SPE	Follow a given rule to extend a number pattern
+L	SPE	Multi-step word problems: divide and interpret the remainder	2:E
+T	Unit post-assessment: Operations and Algebra
+X	Domain assessment

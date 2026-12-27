@@ -819,12 +819,12 @@
  "wedo-3": {
   "mid": {"1": ["65"]},
   "boxes": ["65", "8 r 1", "9"],
-  "goal": "We find: how many pots Mrs Rose needs.",
+  "goal": "We find: how many pots Mona needs.",
   "steps": [
    "First find all the crayons. 13 × 5 = 65.",
    "Put 8 crayons in each pot. 65 ÷ 8 = 8 r 1.",
    "8 pots are full. 1 crayon is left over. It needs a pot too.",
-   "So 8 + 1 = 9. Mrs Rose needs 9 pots."
+   "So 8 + 1 = 9. Mona needs 9 pots."
   ],
   "why": "Every crayon needs a pot, so the left over crayon needs 1 more pot.",
   "say": [
@@ -832,9 +832,9 @@
    "65 ÷ 8 is 8, remainder 1.",
    "The last crayon needs a pot too."
   ],
-  "answer": "13 × 5 = 65 and 65 ÷ 8 = 8 r 1. Mrs Rose needs 9 pots.",
+  "answer": "13 × 5 = 65 and 65 ÷ 8 = 8 r 1. Mona needs 9 pots.",
   "pic": {
-   "fp": "1bvhxo5",
+   "fp": "1a3tcp9",
    "make": [
     [
      "13 packs, 5 crayons in each. Put down 13 groups of 5 counters. How many crayons?",
@@ -1171,7 +1171,7 @@
      ]
     ],
     [
-     "So write how many pots Mrs Rose needs for all 65 crayons.",
+     "So write how many pots Mona needs for all 65 crayons.",
      [
       {
        "k": "own",

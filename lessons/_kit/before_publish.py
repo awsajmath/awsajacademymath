@@ -1,0 +1,105 @@
+#!/usr/bin/env python3
+"""The last check before the site goes live (27 Dec 2026). Both publish workflows run it BEFORE they publish: when it stops, nothing is
+published and the site keeps its last good version. It says in plain words which page, which question and what is wrong.
+
+  python3 lessons/_kit/before_publish.py               all of it (about 3 minutes; the last part needs Playwright)
+  python3 lessons/_kit/before_publish.py --no-player   without the browser: run this before each merge
+  python3 lessons/_kit/before_publish.py --only homework,copies     some parts: files, homework, copies, publish, player
+
+  files      every script can be read, every file that a page needs is there, the packed data opens      player_check.js --files
+  homework   every homework, warm-up and Quick Facts answer that can be worked out is right               homework_answers.py
+  copies     every copy of a problem (sheet, key, Steps, Guide, test help, Mastery) says what its slide says   check_copies.py --check
+  publish    file count, size, packed files up to date, no marks of an unfinished join                    publish.py --check
+  player     lessons of each grade, the home page, a sheet and a homework open, and Show answer works      player_check.js"""
+import csv, json, os, re, subprocess, sys, tempfile, time
+
+B = os.path.dirname(os.path.abspath(__file__))
+ROOT = os.path.dirname(os.path.dirname(B))
+sys.path.insert(0, B)
+PUSH = 'then push again. The site still shows the last good version.'
+PARTS = ('files', 'homework', 'copies', 'publish', 'player')
+SECTION = {'warm': 'Warm-up', 'pre': 'Check', 'ido': 'I Do', 'wedo': 'We Do', 'youdo': 'You Do', 'exit': 'Exit ticket', 'mastery': 'Mastery Practice'}
+COPY = {'slide': 'the answer on the slide', 'boxes': 'the answer boxes on the slide', 'sheet': 'the student sheet', 'extra': 'the Extra Practice page', 'key': 'the printed answer key', 'steps': 'Steps', 'guide': 'the Guide note', 'tools': 'a Best tool',
+        'help': 'its Show me', 'mastery': 'Mastery Practice', 'reteach': 'the Exit ticket corrections', 'pdf': 'the printed PDF'}
+FILE = {'slide': 'lessons/{0}/index.html', 'boxes': 'lessons/{0}/index.html', 'guide': 'lessons/{0}/index.html', 'tools': 'lessons/{0}/index.html', 'sheet': 'lessons/{0}/sheet.html', 'extra': 'lessons/{0}/extra.html', 'key': 'lessons/{0}/sheet.html (or extra.html)',
+        'steps': 'lessons/steps-write/{0}.json', 'help': 'lessons/tests/help/{0}.json', 'mastery': 'lessons/{0}/mastery.js (made by lessons/_kit/mastery/)', 'reteach': 'lessons/_kit/exit_corrections/words/', 'pdf': 'lessons/{0}/'}
+
+
+def run(*cmd):
+    r = subprocess.run(cmd, cwd=ROOT, capture_output=True, text=True)
+    return r.returncode, r.stdout, r.stderr
+
+
+def broke(what, out, err):
+    return [f'STOPPED. The check "{what}" could not finish: {((err or out).strip().split(chr(10)) or ["?"])[-1][:300]}. Look at the log above, mend it, {PUSH}']
+
+
+def node(*a):
+    code, out, err = run('node', os.path.join(B, 'player_check.js'), '--root', ROOT, *a)
+    L = [x for x in out.split('\n') if x.startswith('STOPPED.')]
+    print('\n'.join(x for x in out.split('\n') if x and not x.startswith('STOPPED.')))
+    return L if L or not code else broke('does the site open', out, err)
+
+
+def files(): return node('--files')
+def player(): return node()
+
+
+def homework():
+    import homework_answers as HA
+    L, n = HA.faults()
+    print(f'homework: {n["all"]} answers looked at ({n["worked out"]} worked out), {len(L)} wrong')
+    return ['STOPPED. ' + HA.message(f) + f'. Mend the key (and its steps), run python3 lessons/_kit/publish.py --write, {PUSH}' for f in L]
+
+
+def label(where, k):
+    """youdo-3 of a lesson as a teacher sees it: You Do 4."""
+    try:
+        import check_copies as C
+        return C.lesson_data(C.read(where, 'index.html'))['guideProblems'][k]['label'].replace('★', '').strip()
+    except (KeyError, OSError, ValueError): pass
+    m = re.match(r'([a-z]+)-(\d+)$', k)
+    return f'{SECTION[m[1]]} {int(m[2]) + (m[1] != "mastery")}' if m and m[1] in SECTION else k
+
+
+def copies():
+    t = os.path.join(tempfile.mkdtemp(), 'copies.csv'); code, out, err = run(sys.executable, os.path.join(B, 'check_copies.py'), '--check', '--csv', t)
+    print('\n'.join(x for x in out.split('\n') if x.startswith('copies:')))
+    if not os.path.exists(t): return broke('do the copies match', out, err)
+    L = []; one = lambda s, n: ' '.join(re.sub(r'<[^>]+>', ' ', s).split())[:n]
+    for where, k, copy, why, slide, text in list(csv.reader(open(t, encoding='utf-8-sig')))[1:]:
+        test = copy == 'help'; f = FILE.get(copy, 'lessons/{0}/').format(where)
+        L.append(f'STOPPED. {"Assessment" if test else "Lesson"} {where}, {k if test else label(where, k)}: {one(slide, 140)}. In {COPY.get(copy, copy)}: {one(why, 160)}.' + (f' It reads: "{one(text, 120)}".' if text else '')
+                 + f' File: {f}. Mend it{"" if "not true" in why or copy in ("slide", "mastery", "reteach") else " so that it matches the slide"}{" and print its PDF again" if copy in ("sheet", "extra", "pdf") else ""}, run python3 lessons/_kit/check_copies.py, commit its copies.json too, {PUSH}')
+    return L
+
+
+def publish():
+    code, out, err = run(sys.executable, os.path.join(B, 'publish.py'), '--check')
+    print(out.strip())
+    if not code: return []
+    bad = [x for x in out.split('\n') if re.search(r'OUT OF DATE|LEFT IN|\bOVER$|left off the site', x)]
+    return [f'STOPPED. {x.strip()}. Do that, {PUSH}' for x in bad] or broke('is the site ready to publish', out, err)
+
+
+def main(A):
+    only = A[A.index('--only') + 1].split(',') if '--only' in A else [p for p in PARTS if not (p == 'player' and '--no-player' in A)]
+    faults, git = [], 'GITHUB_ACTIONS' in os.environ
+    for p in PARTS:
+        if p not in only: continue
+        t = time.time()
+        try: L = globals()[p]()
+        except Exception as e:                                       # a check that breaks is a stop, never a pass
+            import traceback; traceback.print_exc(); L = broke(p, '', f'{type(e).__name__}: {e}')
+        print(f'{p}: {"OK" if not L else str(len(L)) + " to mend"} ({time.time() - t:.0f} seconds)', flush=True); faults += L
+    print()
+    for f in faults: print(f)
+    if git:
+        for f in faults[:10]: print('::error title=Not published::' + f.replace('%', '%25'))
+        with open(os.environ.get('GITHUB_STEP_SUMMARY', os.devnull), 'a', encoding='utf-8') as s:
+            s.write('## Not published\n\n' + '\n'.join('- ' + f.replace('<', '&lt;') for f in faults[:200]) + '\n' if faults else 'Checked before publishing: all right.\n')
+    print(f'NOT PUBLISHED: {len(faults)} thing{"s" if len(faults) > 1 else ""} to mend. The site still shows the last good version.' if faults else 'All right: this version can be published.')
+    return 1 if faults else 0
+
+
+if __name__ == '__main__': sys.exit(main(sys.argv[1:]))

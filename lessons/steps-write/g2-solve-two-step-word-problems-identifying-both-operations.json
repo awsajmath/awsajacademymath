@@ -226,24 +226,24 @@
   "keep": [{"k": "story", "nums": ["46 books", "18 taken", "25 put back"], "q": "How many books now?"}, {"k": "bar", "rows": [{"lab": "Step 1", "parts": [[18, "18", "r"], [28, "?", "b"]], "top": "46"}]}, [{"k": "bar", "rows": [{"lab": "Step 1", "parts": [[18, "18", "r"], [28, "?", "b"]], "top": "46"}]}, {"k": "eq", "rows": ["46 − 18 = ?"]}], {"k": "bar", "rows": [{"lab": "Step 2", "parts": [[28, "28", "b"], [25, "25", "g"]], "top": "?"}]}, [{"k": "bar", "rows": [{"lab": "Step 2", "parts": [[28, "28", "b"], [25, "25", "g"]], "top": "?"}]}, {"k": "eq", "rows": ["28 + 25 = ?"]}], [{"k": "bar", "rows": [{"lab": "Step 2", "parts": [[28, "28", "b"], [25, "25", "g"]], "top": "53"}]}, {"k": "eq", "rows": ["46 − 18 = 28", "28 + 25 = 53"]}]]
  },
  "exit-1": {
-  "goal": "We find: how many beads Sara and Amy have altogether.",
+  "goal": "We find: how many beads Sara and Noor have altogether.",
   "steps": [
    "Read the story two times.",
    "Circle 34 and 15.",
-   "Draw a Compare bar. Sara’s bar is 34. Amy’s bar is the same and 15 more. Both bars together are the ? box.",
-   "Step 1: Amy’s bar is missing. It is 34 and 15 more: add. 34 + 15 = 49.",
+   "Draw a Compare bar. Sara’s bar is 34. Noor’s bar is the same and 15 more. Both bars together are the ? box.",
+   "Step 1: Noor’s bar is missing. It is 34 and 15 more: add. 34 + 15 = 49.",
    "Step 2: both bars together are the whole. The whole is missing.",
    "So 34 + 49 = 83. Add, then add. They have 83 beads altogether."
   ],
-  "why": "Amy’s bar is Sara’s bar and 15 more. Then both bars make the whole. Check: 83 − 49 = 34.",
+  "why": "Noor’s bar is Sara’s bar and 15 more. Then both bars make the whole. Check: 83 − 49 = 34.",
   "say": [
    "Step 1: 34 + 15 = 49.",
    "Step 2: 34 + 49 = 83.",
    "They have 83 beads."
   ],
   "answer": "+, +. 34 + 15 = 49. 34 + 49 = 83.",
-  "keep": [0, 1, 2, [{"k": "gk", "p": [["bar", [["Sara", [[34, "34", "r"]]], ["Amy", [[49, "49", "b"]]]], {"right": "?"}]]}, {"k": "eq", "rows": ["34 + 15 = 49"]}], [{"k": "gk", "p": [["bar", [["Sara", [[34, "34", "r"]]], ["Amy", [[49, "49", "b"]]]], {"right": "?"}]]}, {"k": "eq", "rows": ["34 + 49 = ?"]}], [{"k": "gk", "p": [["bar", [["Sara", [[34, "34", "r"]]], ["Amy", [[49, "49", "b"]]]], {"right": "83"}]]}, {"k": "eq", "rows": ["34 + 49 = 83"]}]],
-  "seePics": [{"k": "gk", "p": ["t", "Find how many beads Sara and Amy have altogether.", "k", 26]}, {"k": "story", "nums": ["34", "15"], "q": "Find how many beads Sara and Amy have altogether."}, {"k": "gk", "p": [["bar", [["Sara", [[34, "34", "r"]]], ["Amy", [[34, "34", "r"], [15, "15", "b"]]]], {"right": "?"}]]}, [{"k": "gk", "p": [["bar", [["Sara", [[34, "34", "r"]]], ["Amy", [[34, "34", "r"], [15, "15", "b"]]]], {"right": "?"}]]}, {"k": "eq", "rows": ["34 _ 15"]}, {"k": "cards", "items": ["+", "−"], "w": 2}], [{"k": "gk", "p": [["bar", [["Sara", [[34, "34", "r"]]], ["Amy", [[49, "Step 1", "y"]]]], {"right": "?"}]]}, {"k": "eq", "rows": ["34 _ _"]}, {"k": "cards", "items": ["+", "−"], "w": 2}], {"k": "col", "op": "", "rows": ["34", "15"], "ans": "?", "heads": true, "hi": [0]}, [{"k": "gk", "p": [["bar", [["Sara", [[34, "34", "r"]]], ["Amy", [[34, "34", "r"], [15, "15", "b"]]]], {"right": "?"}]]}, {"k": "eq", "rows": ["34 _ 15 = ?", "34 _ _ = ?"]}]]
+  "keep": [0, 1, 2, [{"k": "gk", "p": [["bar", [["Sara", [[34, "34", "r"]]], ["Noor", [[49, "49", "b"]]]], {"right": "?"}]]}, {"k": "eq", "rows": ["34 + 15 = 49"]}], [{"k": "gk", "p": [["bar", [["Sara", [[34, "34", "r"]]], ["Noor", [[49, "49", "b"]]]], {"right": "?"}]]}, {"k": "eq", "rows": ["34 + 49 = ?"]}], [{"k": "gk", "p": [["bar", [["Sara", [[34, "34", "r"]]], ["Noor", [[49, "49", "b"]]]], {"right": "83"}]]}, {"k": "eq", "rows": ["34 + 49 = 83"]}]],
+  "seePics": [{"k": "gk", "p": ["t", "Find how many beads Sara and Noor have altogether.", "k", 26]}, {"k": "story", "nums": ["34", "15"], "q": "Find how many beads Sara and Noor have altogether."}, {"k": "gk", "p": [["bar", [["Sara", [[34, "34", "r"]]], ["Noor", [[34, "34", "r"], [15, "15", "b"]]]], {"right": "?"}]]}, [{"k": "gk", "p": [["bar", [["Sara", [[34, "34", "r"]]], ["Noor", [[34, "34", "r"], [15, "15", "b"]]]], {"right": "?"}]]}, {"k": "eq", "rows": ["34 _ 15"]}, {"k": "cards", "items": ["+", "−"], "w": 2}], [{"k": "gk", "p": [["bar", [["Sara", [[34, "34", "r"]]], ["Noor", [[49, "Step 1", "y"]]]], {"right": "?"}]]}, {"k": "eq", "rows": ["34 _ _"]}, {"k": "cards", "items": ["+", "−"], "w": 2}], {"k": "col", "op": "", "rows": ["34", "15"], "ans": "?", "heads": true, "hi": [0]}, [{"k": "gk", "p": [["bar", [["Sara", [[34, "34", "r"]]], ["Noor", [[34, "34", "r"], [15, "15", "b"]]]], {"right": "?"}]]}, {"k": "eq", "rows": ["34 _ 15 = ?", "34 _ _ = ?"]}]]
  },
  "warm-1": {
   "goal": "We find: 10 more than 46.",

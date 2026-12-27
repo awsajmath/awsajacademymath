@@ -66,10 +66,11 @@ def main(a):
         if any([p.wait() for p in [subprocess.Popen(['node', os.path.join(K, 'form_question_pictures.js'), a[0], d, str(i), '4'] + only) for i in range(4)]]): return 1
     with Pool(4) as p: got = p.map(tidy, sorted(glob.glob(os.path.join(d, '*.png'))), chunksize=20)
     os.makedirs(os.path.join(OUT, 'img'), exist_ok=True)
-    m, none = {}, 0
+    with open(os.path.join(OUT, 'pictures.json')) as h: mini = {k: v for k, v in json.load(h).items() if k.startswith('MIN_')}   # the minimal help papers': minimal_tests/forms.py makes them
+    m, none = dict(mini), 0
     if only:                                                                # the pictures of the other folders stay
         now, redo = ids(), ids(only)
-        with open(os.path.join(OUT, 'pictures.json')) as h: m = {k: v for k, v in json.load(h).items() if k.split('/')[0] in now - redo}
+        with open(os.path.join(OUT, 'pictures.json')) as h: m = {k: v for k, v in json.load(h).items() if k.split('/')[0] in now - redo} | mini
     for f in glob.glob(os.path.join(OUT, 'img', '*.png')):
         if os.path.basename(f)[:-4] not in m.values(): os.remove(f)
     for i, b in got:

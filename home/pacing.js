@@ -18,7 +18,7 @@
   const GO = ['PK', 'K', 'G1', 'G2', 'G3', 'G4', 'G5'];
   const plural = (n, w) => n + ' ' + w + (n === 1 ? '' : 's');
   const short = iso => { if (!iso) return ''; const a = iso.split('-').map(Number); return a[2] + ' ' + M[a[1] - 1]; };
-  const span = (a, z) => (!a ? '' : a === z || !z ? short(a) : short(a) + ' to ' + short(z));
+  const span = (a, z) => (!a ? '' : a === z || !z ? short(a) : short(a) + ' to ' + short(z).replace(' ', '\u00a0'));
   const stTxt = t => String(t || '').replace(/\*/g, '').replace(/(\d) x (\d)/g, '$1 \u00d7 $2');
   const wks = w => (w[0] === w[1] ? w[0] : w[0] + '\u2013' + w[1]);
 
@@ -170,7 +170,7 @@
     const bar = (t, s, r) => h('div', { className: 'pc-bar' }, h('h2', null, t), h('span', null, s), r || null);
     const nowBtn = h('button', { type: 'button', className: 'pc-now', 'data-gp-thisweek': wkNow, onClick: toNow }, 'Go to this week');
     const domCells = h('div', { className: 'pc-cells' + (B.length > 9 ? ' many' : ''), lang: 'en' }, B.map(q => h('button', { key: q.c, type: 'button', className: 'pc-cell' + (q === b ? ' on' : ''), style: vars(q), 'data-unit': q.c, 'aria-pressed': q === b, onClick: () => choose(q.c) },
-      h('span', { className: 'k' }, q.code, h('em', { className: q.stat }, STX[q.stat])), h('b', null, q.name), h('small', null, h('strong', null, span(q.d0, q.d1)), wks(q.w) + ' \u00b7 ' + plural(q.n, 'lesson')))));
+      h('span', { className: 'k' }, q.code, h('em', { className: q.stat }, STX[q.stat])), h('b', null, q.name), h('small', null, h('strong', null, span(q.d0, q.d1)), ' ', wks(q.w) + ' \u00b7 ' + plural(q.n, 'lesson')))));
     const unitCells = (q, all) => { const id = uid(q); return h('div', { className: 'pc-cells' }, q.units.map(u => h('button', { key: u.id, type: 'button', className: 'pc-cell' + (id === u.id ? ' on' : ''), 'data-gp-unit': u.id, 'aria-pressed': id === u.id, onClick: () => pickU(q.c, u.id) },
       h('span', { className: 'n' }, u.k), wkChip(hasNow(u.rows) || (!hasNow(q.rows) && maWn(u.w[0]) <= now && now <= maWn(u.w[1]))), h('b', null, u.name), h('small', null, uline(u)))),
       all && q.others.length ? h('button', { type: 'button', className: 'pc-cell' + (id === 'other' ? ' on' : ''), 'data-gp-unit': 'other', 'aria-pressed': id === 'other', onClick: () => pickU(q.c, 'other') }, h('span', { className: 'n' }, '+'), wkChip(hasNow(q.others)), h('b', null, q.units.length ? 'More lessons' : 'All lessons'), h('small', null, plural(q.others.length, 'lesson') + (q.units.length ? ' \u00b7 reviews and extras' : ''))) : null,

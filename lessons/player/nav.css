@@ -231,5 +231,5 @@ html.printpop :is(#xbOv,#shBox){z-index:9100}html.printpop #toast{z-index:9300}
 .pm-nfm+.pm-nfg{margin-top:4px}
 
 a.pm-chip.pm-key{display:inline-flex;align-items:center;gap:6px;text-decoration:none;color:#1F4E8C}
-/* the Print button stays in sight while the rows scroll */
-#navPrintBox .pp-go{position:sticky;bottom:0;z-index:2}
+/* the Print button stays in sight in a foot of its own while the rows scroll */
+#navPrintBox .npb{flex:1 1 auto;min-height:0}#navPrintBox .pp-foot{flex:none;padding:0 12px 8px;border-top:2px solid #c9d6ea;background:inherit}#navPrintBox .pp-foot .pp-go{margin:8px 0 0}

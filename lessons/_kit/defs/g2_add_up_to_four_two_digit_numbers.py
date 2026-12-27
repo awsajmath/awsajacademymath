@@ -83,8 +83,8 @@ L = dict(
         dict(stars=3, prompt="Circle all the sums that are equal to 60.", svg="",
              work=mc(["20 + 25 + 15", "30 + 14 + 16", "25 + 25 + 5", "11 + 19 + 30"]),
              a="20 + 25 + 15, 30 + 14 + 16 and 11 + 19 + 30 (25 + 25 + 5 = 55)"),
-        dict(stars=3, prompt="Ray says 26 + 14 + 35 = 65. Is Ray right? Explain why.", svg="",
-             work=eqn("26 + 14 + 35 = {B}") + frame("Ray is not right because") + lines(2), a="No. Tens 60, ones 6 + 4 + 5 = 15. 75. Ray forgot the ten made by the ones"),
+        dict(stars=3, prompt="Hamad says 26 + 14 + 35 = 65. Is Hamad right? Explain why.", svg="",
+             work=eqn("26 + 14 + 35 = {B}") + frame("Hamad is not right because") + lines(2), a="No. Tens 60, ones 6 + 4 + 5 = 15. 75. Hamad forgot the ten made by the ones"),
     ],
     exit=[
         dict(wide=True, prompt="Find 34 + 12 + 21 + 23.",
@@ -219,9 +219,9 @@ for p, g in zip(L["youdo"], [
     _gd(point="Spot the lost ten.",
         steps="1. Add the tens: 60. 2. Add the ones: 15. 3. Compare with 65.",
         tell="“Check the ones. Did they make a new ten?”",
-        ell="Frame: “Ray forgot ___.”",
+        ell="Frame: “Hamad forgot ___.”",
         tier2="Build it with base 10.",
-        watch="Agreeing with Ray. Response: “6 + 4 + 5: how many ones?”",
+        watch="Agreeing with Hamad. Response: “6 + 4 + 5: how many ones?”",
         reveals="Understands the new ten from the ones."),
 ]): p["guide"] = g
 for p, g in zip(L["exit"], [
@@ -308,7 +308,7 @@ upgrade(L, {
              tell="“There can be more than 1 answer. Check them all.”", ell="Teach “all”: more than 1. Frame: “___ is equal to 60.”",
              tier2="Base 10 for each sum, one at a time.", watch="Circling only the first one. Response: “Check every sum.”",
              tools=[BUN(60)], reveals="Adds three numbers flexibly and checks each one."),
-        dict(intro="In this problem we explain Ray's mistake.", tools=[BUN(26), BUN(14), BUN(35)]),
+        dict(intro="In this problem we explain Hamad's mistake.", tools=[BUN(26), BUN(14), BUN(35)]),
     ],
     "exit": [
         dict(intro="In this problem we add 4 numbers.", steps=["Ones: 4 + 2 + 1 + 3 = 10.", "Tens: 80.", "80 + 10 = 90."], tools=[BUN(90)]),
@@ -361,7 +361,7 @@ for p, s in zip(L["prereq"] + L["ido"] + L["wedo"] + L["youdo"] + L["exit"], [
     (["Build each sum with rods and cubes.", "Look for a 10 in the cubes.", "Keep the sums that are 6 rods exactly."],
      ["Draw a number line 0 to 60.", "Jump each sum: 20 + 25 + 15 lands on 60.", "25 + 25 + 5 lands on 55."], "“Check every sum. More than 1 can be right.”", [BUN(60), NL(0, 60, [[0, 20, "+20"], [20, 45, "+25"], [45, 60, "+15"]])]),
     (["Build 26, 14 and 35.", "Push the cubes together: 15. Swap 10 for a rod.", "Count: 7 rods and 5 cubes: 75, not 65."],
-     ["Draw sticks and dots.", "Ring 6 dots and 4 dots: a new ten.", "Tens 60 + 10 = 70, and 5: 75."], "“Ray forgot the new ten from the ones.”", [BUN(26), BUN(14), BUN(35), {"k": "tenframe", "count": 6, "count2": 4}]),
+     ["Draw sticks and dots.", "Ring 6 dots and 4 dots: a new ten.", "Tens 60 + 10 = 70, and 5: 75."], "“Hamad forgot the new ten from the ones.”", [BUN(26), BUN(14), BUN(35), {"k": "tenframe", "count": 6, "count2": 4}]),
     (["Build 34, 12, 21, 23.", "The cubes make 10: swap for a rod.", "Count 9 rods: 90."],
      ["Draw sticks and dots.", "Tens 80. Ones 4 + 2 + 1 + 3 = 10.", "80 + 10 = 90."], "“10 ones is 1 ten.”", [BUN(34), BUN(12), BUN(21), BUN(23)]),
     (["Build 19, 11, 36.", "Put 9 cubes and 1 cube on a ten frame: full. Swap for a rod.", "6 rods and 6 cubes: 66."],
@@ -509,7 +509,7 @@ set_nopencil(L, {
         dict(mode='tap', card='number', prompt='Point to the answer to 13 + 24 + 16 + 21.', choices=[64, 74, 614, 84], answer=74, correct_when='Points to or taps 74: 74 (ones 3 + 4 + 6 + 1 = 14: write 4, move 1 ten. Tens 1 + 2 + 1 + 2 + 1 = 7)', tool={'k': 'bundles', 'tens': 1, 'ones': 3}),
         dict(mode='hold_up', card='number', prompt='Show the answer with your number cards.', choices=[75, 76, 77], answer=76, correct_when='Shows 76 flowers after the steps: Tens 20 + 30 + 10 = 60. Ones 5 + 2 + 9 = 16. 60 + 16 = 76 flowers', tool={'k': 'bundles', 'tens': 7, 'ones': 6}),
         dict(mode='tap', card='word', prompt='Point to all the sums that are equal to 60.', choices=['20 + 25 + 15', '30 + 14 + 16', '25 + 25 + 5', '11 + 19 + 30'], answers=['20 + 25 + 15', '30 + 14 + 16', '11 + 19 + 30'], correct_when='Points to 20 + 25 + 15, 30 + 14 + 16 and 11 + 19 + 30 (25 + 25 + 5 = 55)', tool={'k': 'bundles', 'tens': 6, 'ones': 0}),
-        dict(mode='hold_up', card='yesno', prompt='Show yes or no: is Ray right?', choices=['yes', 'no'], answer='no', correct_when='Shows no: No. Tens 60, ones 6 + 4 + 5 = 15. 75. Ray forgot the ten made by the ones', tool={'k': 'bundles', 'tens': 2, 'ones': 6}),
+        dict(mode='hold_up', card='yesno', prompt='Show yes or no: is Hamad right?', choices=['yes', 'no'], answer='no', correct_when='Shows no: No. Tens 60, ones 6 + 4 + 5 = 15. 75. Hamad forgot the ten made by the ones', tool={'k': 'bundles', 'tens': 2, 'ones': 6}),
     ],
     "exit": [
         dict(mode='hold_up', card='number', prompt='Show the answer to 34 + 12 + 21 + 23 with your number cards.', choices=[80, 90, 100], answer=90, correct_when='Shows 90 (the number cards): Tens 30 + 10 + 20 + 20 = 80. Ones 4 + 2 + 1 + 3 = 10. 90', tool={'k': 'bundles', 'tens': 9, 'ones': 0}),
