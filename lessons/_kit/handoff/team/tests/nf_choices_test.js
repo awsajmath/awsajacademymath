@@ -2,6 +2,7 @@
 //  - Chain is offered on every level where the board can make three chains, and on no other; a saved Chain never ends on an empty screen
 //  - PK4 and K: the page shows the drill that starts
 //  - Say it and One student start with the answer hidden
+//  - every problem number of a round fits in the top bar, with 10, 20 and 30 problems, on a small laptop
 //  - "Type a code" on Print takes the whole code and brings the same sheet back; a wrong code says so
 //  - on the Number Fluency page the Help and Feedback buttons of the page are not over the panel; Help explains the screen that is open
 const { chromium } = require('playwright'), B = `http://127.0.0.1:${process.argv[2] || 8000}/`;
@@ -34,6 +35,12 @@ let good = 0, bad = 0; const ok = (c, m) => { if (c) good++; else { bad++; conso
       for (const [g, who] of [['K', 'class'], ['G2', 'one']]) { const p = await open(g, 3, who === 'one' ? { oneBy: 1, scard: false, beeps3: false } : { oneBy: 1, scard: false, beeps3: false, answer: 'say', kSay: 1 });
         await p.evaluate(w => AwsajNF.open('mix').then(() => AwsajNF.act({ act: 'play', who: w })), who); await p.waitForFunction(`${S}.querySelector('[data-act=asksec]')`); await tap(p, '[data-act=asksec][data-v=tap]'); await p.waitForFunction(`${S}.querySelector('[data-act=hideans]')`);
         const t = () => p.evaluate(`${S}.querySelector('[data-act=hideans]').innerText`); ok(/•••/.test(await t()) && /tap to show/.test(await t()), `${g} ${who}: the answer starts hidden`); await tap(p, '[data-act=hideans]'); ok(!/•••/.test(await t()), `${g} ${who}: one tap shows it`); await p.context().close(); }
+    },
+    async dots() {
+      for (const w of [1280, 1366, 1920]) for (const n of [10, 20, 30]) { const p = await open('K', 3, { oneBy: 1, scard: false, beeps3: false, answer: 'say', kSay: 1, count: n }); await p.setViewportSize({ width: w, height: 768 });
+        await p.evaluate(() => AwsajNF.open('mix').then(() => AwsajNF.act({ act: 'play', who: 'class' }))); await p.waitForFunction(`${S}.querySelector('[data-act=asksec]')`); await tap(p, '[data-act=asksec][data-v=tap]'); await p.waitForFunction(`${S}.querySelector('[data-act=hideans]')`);
+        const cut = await p.evaluate(`(() => { const s = ${S}.querySelector('.steps'), b = s.getBoundingClientRect(), N = [...s.querySelectorAll('.n')]; return [N.length, N.filter(e => { const r = e.getBoundingClientRect(); return r.right > b.right + 1 || r.bottom > b.bottom + 1 || r.top < b.top - 1; }).length]; })()`);
+        ok(cut[0] === n && !cut[1], `${w} wide, ${n} problems: ${cut[0]} numbers, ${cut[1]} cut off`); await p.context().close(); }
     },
     async code() {
       const p = await open('G3', 8), chip = () => p.evaluate(`${S}.querySelector('.pcodechip').innerText`), type = async v => { await p.locator('.pcode').click(); await p.keyboard.type(v); await p.keyboard.press('Enter'); await p.waitForTimeout(700); };

@@ -511,24 +511,23 @@
        "id": "FDP-G5-A1",
        "n": 1,
        "ccss": [
-        "4.NF.A.1"
+        "5.NF.B.4"
        ],
-       "prompt": "Simplify 6/8.",
-       "form_prompt": "Simplify 6/8.",
-       "help": "Simplify six eighths. Write it in its simplest form.",
+       "prompt": "Multiply 2/5 by 2/3.",
+       "form_prompt": "Multiply 2/5 by 2/3.",
+       "help": "Multiply two fifths by two thirds. Use the grid. What is the product?",
        "kind": "fraction",
        "choices": [],
-       "answer": "3/4",
+       "answer": "4/15",
        "accept": [
-        "3/4",
-        "3 / 4",
-        "three quarters",
-        "three fourths"
+        "4/15",
+        "4 / 15",
+        "four fifteenths"
        ],
-       "read_aloud": "Simplify six eighths. Write it in its simplest form.",
-       "picture": "Two fraction bars the same length: a bar of eighths with 6 shaded, labeled 6/8, above a bar of quarters with 3 shaded, labeled ?; below: 6/8 = ___/___",
+       "read_aloud": "Multiply two fifths by two thirds. Use the grid. What is the product?",
+       "picture": "A rectangle grid, 5 columns by 3 rows, with 2/5 of the width and 2/3 of the height shaded; below: 2/5 × 2/3 = ___/___",
        "image": "/lessons/tests/strand-fractions-decimals-percentages/paper/FDP-G5-A1.png",
-       "source_lesson": "g5-equivalent-fractions-and-simplifying"
+       "source_lesson": "g5-multiply-fractions-by-fractions"
       },
       {
        "id": "FDP-G5-A2",
@@ -1067,23 +1066,23 @@
        "id": "FDP-G5-B1",
        "n": 1,
        "ccss": [
-        "4.NF.A.1"
+        "5.NF.B.4"
        ],
-       "prompt": "Simplify 4/6.",
-       "form_prompt": "Simplify 4/6.",
-       "help": "Simplify four sixths. Write it in its simplest form.",
+       "prompt": "Multiply 3/5 by 3/4.",
+       "form_prompt": "Multiply 3/5 by 3/4.",
+       "help": "Multiply three fifths by three fourths. Use the grid. What is the product?",
        "kind": "fraction",
        "choices": [],
-       "answer": "2/3",
+       "answer": "9/20",
        "accept": [
-        "2/3",
-        "2 / 3",
-        "two thirds"
+        "9/20",
+        "9 / 20",
+        "nine twentieths"
        ],
-       "read_aloud": "Simplify four sixths. Write it in its simplest form.",
-       "picture": "Two fraction bars the same length: a bar of sixths with 4 shaded, labeled 4/6, above a bar of thirds with 2 shaded, labeled ?; below: 4/6 = ___/___",
+       "read_aloud": "Multiply three fifths by three fourths. Use the grid. What is the product?",
+       "picture": "A rectangle grid, 5 columns by 4 rows, with 3/5 of the width and 3/4 of the height shaded; below: 3/5 × 3/4 = ___/___",
        "image": "/lessons/tests/strand-fractions-decimals-percentages/paper/FDP-G5-B1.png",
-       "source_lesson": "g5-equivalent-fractions-and-simplifying"
+       "source_lesson": "g5-multiply-fractions-by-fractions"
       },
       {
        "id": "FDP-G5-B2",
