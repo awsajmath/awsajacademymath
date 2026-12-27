@@ -1,0 +1,13 @@
+{
+ "slug": "g5-mixed-review-3",
+ "scripts": {
+  "e264a9cf00": "Do × and ÷ first. / Then + and −, left to right. | The answer is [16].",
+  "be4d858c16": "6 × 7 = [42]. / Tenths times tenths is hundredths. | The answer is [0.42].",
+  "61b2bdb3f3": "Use 8 equal parts. / Add the wholes and the parts. | The answer is [3] [7/8].",
+  "12a520c410": "1 km is 1,000 m. / Multiply by 1,000. | 3.6 km is [3,600] m.",
+  "62ad00dd20": "Use 4 equal parts. / Add the wholes and the parts. | The answer is [4] [1/4] km.",
+  "1c619d39bb": "1,000 g is 1 kg. / Divide by 1,000. | 4,500 g is [4.5] kg.",
+  "2e277ba724": "Do × and ÷ first. / Then + and −, left to right. | They cost QR [61].",
+  "c9e9d9887a": "23 × 14 = [322]. / Tenths times tenths is hundredths. | The area is [3.22] square m."
+ }
+}

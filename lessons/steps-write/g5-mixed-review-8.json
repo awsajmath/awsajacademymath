@@ -1,0 +1,606 @@
+{
+ "wedo-0": {
+  "goal": "We find: 782 ÷ 34.",
+  "steps": [
+   "The area is 782 and the side is 34. Tens: 34 × 20 = 680.",
+   "What is left? 782 − 680 = 102. Ones: 34 × 3 = 102.",
+   "20 + 3 = 23. The answer is 23."
+  ],
+  "why": "The missing side of the rectangle is the answer.",
+  "say": [
+   "34 × 20 = 680.",
+   "102 is left. Take 3 groups.",
+   "The answer is 23."
+  ],
+  "answer": "The answer is 23.",
+  "keep": [
+   {
+    "k": "area",
+    "w": [
+     20,
+     3
+    ],
+    "h": [
+     34
+    ],
+    "wl": [
+     "20",
+     "?"
+    ],
+    "cells": [
+     [
+      "680",
+      ""
+     ]
+    ]
+   },
+   {
+    "k": "area",
+    "w": [
+     20,
+     3
+    ],
+    "h": [
+     34
+    ],
+    "wl": [
+     "20",
+     "3"
+    ],
+    "cells": [
+     [
+      "680",
+      "102"
+     ]
+    ]
+   },
+   [
+    {
+     "k": "area",
+     "w": [
+      20,
+      3
+     ],
+     "h": [
+      34
+     ],
+     "wl": [
+      "20",
+      "3"
+     ],
+     "cells": [
+      [
+       "680",
+       "102"
+      ]
+     ]
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "20 + 3 = [23]"
+     ]
+    }
+   ]
+  ]
+ },
+ "wedo-1": {
+  "goal": "We find: the shaded area.",
+  "steps": [
+   "Area is length times width: 3/4 × 5/7.",
+   "Top: 3 × 5 = 15. Bottom: 4 × 7 = 28.",
+   "3/4 × 5/7 = 15/28. The area is 15/28 square m."
+  ],
+  "why": "1 whole is cut into 28 equal parts. We take 15.",
+  "say": [
+   "Multiply the top numbers.",
+   "Multiply the bottom numbers.",
+   "The area is 15/28 square m."
+  ],
+  "answer": "The area is 15/28 square m.",
+  "keep": [
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "3/4 × 5/7"
+     ]
+    }
+   ],
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "3 × 5 = [15], 4 × 7 = [28]"
+     ]
+    }
+   ],
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "3/4 × 5/7 = [15/28]"
+     ]
+    }
+   ]
+  ]
+ },
+ "wedo-2": {
+  "goal": "We find: 7 feet in inches.",
+  "steps": [
+   "1 foot is 12 inches.",
+   "Big unit to small unit, so multiply: 7 × 12.",
+   "7 × 12 = 84. 7 feet is 84 inches."
+  ],
+  "why": "The smaller the unit, the more we need.",
+  "say": [
+   "1 foot is 12 inches.",
+   "Multiply by 12.",
+   "7 feet is 84 inches."
+  ],
+  "answer": "7 feet is 84 inches.",
+  "keep": [
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "1 foot = 12 inches"
+     ]
+    }
+   ],
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "7 × 12"
+     ]
+    }
+   ],
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "7 × 12 = [84]"
+     ]
+    }
+   ]
+  ]
+ },
+ "wedo-3": {
+  "goal": "We find: how far the car goes in 4 hours.",
+  "steps": [
+   "Find 4 hours at the bottom.",
+   "Go up to the line.",
+   "Go across to the scale: 80. The car goes 80 km."
+  ],
+  "why": "Go up to the line. Then go across to the scale.",
+  "say": [
+   "Find 4 hours.",
+   "Go up. Then go across.",
+   "The car goes 80 km."
+  ],
+  "answer": "The car goes 80 km.",
+  "keep": [
+   {
+    "k": "chart",
+    "as": "line",
+    "cats": [
+     "0",
+     "1",
+     "2",
+     "3",
+     "4",
+     "5"
+    ],
+    "vals": [
+     0,
+     20,
+     60,
+     60,
+     80,
+     100
+    ],
+    "max": 100,
+    "step": 20,
+    "xl": "Time (hours)",
+    "yl": "Distance (km)",
+    "read": [],
+    "hl": []
+   },
+   {
+    "k": "chart",
+    "as": "line",
+    "cats": [
+     "0",
+     "1",
+     "2",
+     "3",
+     "4",
+     "5"
+    ],
+    "vals": [
+     0,
+     20,
+     60,
+     60,
+     80,
+     100
+    ],
+    "max": 100,
+    "step": 20,
+    "xl": "Time (hours)",
+    "yl": "Distance (km)",
+    "read": [],
+    "hl": [
+     4
+    ]
+   },
+   {
+    "k": "chart",
+    "as": "line",
+    "cats": [
+     "0",
+     "1",
+     "2",
+     "3",
+     "4",
+     "5"
+    ],
+    "vals": [
+     0,
+     20,
+     60,
+     60,
+     80,
+     100
+    ],
+    "max": 100,
+    "step": 20,
+    "xl": "Time (hours)",
+    "yl": "Distance (km)",
+    "read": [
+     4
+    ],
+    "hl": [
+     4
+    ]
+   }
+  ]
+ },
+ "youdo-0": {
+  "goal": "We find: the area of the mat.",
+  "steps": [
+   "Area is length times width: 5/6 × 1/2.",
+   "Top: 5 × 1 = 5. Bottom: 6 × 2 = 12.",
+   "5/6 × 1/2 = 5/12. The area is 5/12 square m."
+  ],
+  "why": "1 whole is cut into 12 equal parts. We take 5.",
+  "say": [
+   "Multiply the top numbers.",
+   "Multiply the bottom numbers.",
+   "The area is 5/12 square m."
+  ],
+  "answer": "The area is 5/12 square m.",
+  "keep": [
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "5/6 × 1/2"
+     ]
+    }
+   ],
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "5 × 1 = [5], 6 × 2 = [12]"
+     ]
+    }
+   ],
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "5/6 × 1/2 = [5/12]"
+     ]
+    }
+   ]
+  ]
+ },
+ "youdo-1": {
+  "goal": "We find: how much the plant grows from week 2 to week 5.",
+  "steps": [
+   "Read week 2: 4 cm. Read week 5: 20 cm.",
+   "How much it grows means subtract.",
+   "20 − 4 = 16. The plant grows 16 cm."
+  ],
+  "why": "Go up to the line. Then go across to the scale.",
+  "say": [
+   "Week 2 is 4 cm.",
+   "Week 5 is 20 cm.",
+   "The plant grows 16 cm."
+  ],
+  "answer": "The plant grows 16 cm.",
+  "keep": [
+   {
+    "k": "chart",
+    "as": "line",
+    "cats": [
+     "1",
+     "2",
+     "3",
+     "4",
+     "5",
+     "6"
+    ],
+    "vals": [
+     0,
+     4,
+     12,
+     16,
+     20,
+     24
+    ],
+    "max": 24,
+    "step": 4,
+    "xl": "Time (weeks)",
+    "yl": "Height (cm)",
+    "read": [
+     1,
+     4
+    ],
+    "hl": [
+     1,
+     4
+    ]
+   },
+   {
+    "k": "chart",
+    "as": "line",
+    "cats": [
+     "1",
+     "2",
+     "3",
+     "4",
+     "5",
+     "6"
+    ],
+    "vals": [
+     0,
+     4,
+     12,
+     16,
+     20,
+     24
+    ],
+    "max": 24,
+    "step": 4,
+    "xl": "Time (weeks)",
+    "yl": "Height (cm)",
+    "read": [
+     1,
+     4
+    ],
+    "hl": [
+     1,
+     4
+    ]
+   },
+   [
+    {
+     "k": "chart",
+     "as": "line",
+     "cats": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6"
+     ],
+     "vals": [
+      0,
+      4,
+      12,
+      16,
+      20,
+      24
+     ],
+     "max": 24,
+     "step": 4,
+     "xl": "Time (weeks)",
+     "yl": "Height (cm)",
+     "read": [
+      1,
+      4
+     ],
+     "hl": [
+      1,
+      4
+     ]
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "20 − 4 = [16]"
+     ]
+    }
+   ]
+  ]
+ },
+ "youdo-2": {
+  "goal": "We find: 108 feet in yards.",
+  "steps": [
+   "3 feet is 1 yard.",
+   "Small unit to big unit, so divide: 108 ÷ 3.",
+   "108 ÷ 3 = 36. 108 feet is 36 yards."
+  ],
+  "why": "The smaller the unit, the more we need.",
+  "say": [
+   "3 feet is 1 yard.",
+   "Divide by 3.",
+   "108 feet is 36 yards."
+  ],
+  "answer": "108 feet is 36 yards.",
+  "keep": [
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "3 feet = 1 yard"
+     ]
+    }
+   ],
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "108 ÷ 3"
+     ]
+    }
+   ],
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "108 ÷ 3 = [36]"
+     ]
+    }
+   ]
+  ]
+ },
+ "youdo-3": {
+  "goal": "We find: how many eggs are in each tray.",
+  "steps": [
+   "Share equally, so divide: 648 ÷ 27. Tens: 27 × 20 = 540.",
+   "What is left? 648 − 540 = 108. Ones: 27 × 4 = 108.",
+   "20 + 4 = 24. There are 24 eggs in each tray."
+  ],
+  "why": "The missing side of the rectangle is the answer.",
+  "say": [
+   "27 × 20 = 540.",
+   "108 is left. Take 4 groups.",
+   "There are 24 eggs in each tray."
+  ],
+  "answer": "There are 24 eggs in each tray.",
+  "keep": [
+   {
+    "k": "area",
+    "w": [
+     20,
+     4
+    ],
+    "h": [
+     27
+    ],
+    "wl": [
+     "20",
+     "?"
+    ],
+    "cells": [
+     [
+      "540",
+      ""
+     ]
+    ]
+   },
+   {
+    "k": "area",
+    "w": [
+     20,
+     4
+    ],
+    "h": [
+     27
+    ],
+    "wl": [
+     "20",
+     "4"
+    ],
+    "cells": [
+     [
+      "540",
+      "108"
+     ]
+    ]
+   },
+   [
+    {
+     "k": "area",
+     "w": [
+      20,
+      4
+     ],
+     "h": [
+      27
+     ],
+     "wl": [
+      "20",
+      "4"
+     ],
+     "cells": [
+      [
+       "540",
+       "108"
+      ]
+     ]
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "20 + 4 = [24]"
+     ]
+    }
+   ]
+  ]
+ }
+}

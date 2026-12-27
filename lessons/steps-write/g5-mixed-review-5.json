@@ -1,0 +1,526 @@
+{
+ "wedo-0": {
+  "goal": "We find: 672 ÷ 21.",
+  "steps": [
+   "Tens: 21 × 30 = 630. 672 − 630 = 42.",
+   "Ones: 21 × 2 = 42. 42 − 42 = 0.",
+   "30 + 2 = 32. The answer is 32."
+  ],
+  "why": "We take away the tens groups first, then the ones groups.",
+  "say": [
+   "21 × 30 = 630.",
+   "42 is left. Take 2 groups.",
+   "The answer is 32."
+  ],
+  "answer": "The answer is 32.",
+  "keep": [
+   [
+    {
+     "k": "area",
+     "w": [
+      30,
+      2
+     ],
+     "h": [
+      21
+     ],
+     "wl": [
+      "30",
+      "?"
+     ],
+     "cells": [
+      [
+       "630",
+       ""
+      ]
+     ]
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "672 − 630 = [42]"
+     ]
+    }
+   ],
+   [
+    {
+     "k": "area",
+     "w": [
+      30,
+      2
+     ],
+     "h": [
+      21
+     ],
+     "wl": [
+      "30",
+      "2"
+     ],
+     "cells": [
+      [
+       "630",
+       "42"
+      ]
+     ]
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "42 − 42 = [0]"
+     ]
+    }
+   ],
+   [
+    {
+     "k": "area",
+     "w": [
+      30,
+      2
+     ],
+     "h": [
+      21
+     ],
+     "wl": [
+      "30",
+      "2"
+     ],
+     "cells": [
+      [
+       "630",
+       "42"
+      ]
+     ]
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "672 ÷ 21 = [32]"
+     ]
+    }
+   ]
+  ]
+ },
+ "wedo-1": {
+  "goal": "We find: 3/5 × 4.",
+  "steps": [
+   "3/5 × 4 is 4 groups of 3/5.",
+   "Multiply the top number: 3 × 4 = 12. That is 12/5.",
+   "12 ÷ 5 = 2 r 2, so 12/5 = 2 2/5."
+  ],
+  "why": "The size of the parts does not change, so the bottom number stays the same.",
+  "say": [
+   "4 groups of 3/5.",
+   "3 × 4 = 12.",
+   "The answer is 2 2/5."
+  ],
+  "answer": "The answer is 2 2/5.",
+  "keep": [
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "4 groups of 3/5"
+     ]
+    }
+   ],
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "3 × 4 = [12]"
+     ]
+    }
+   ],
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "12/5 = [2 2/5]"
+     ]
+    }
+   ]
+  ]
+ },
+ "wedo-2": {
+  "goal": "We find: the volume of the solid.",
+  "steps": [
+   "The solid is 2 prisms. A: 3 × 2 × 5 = 30.",
+   "B: 4 × 2 × 2 = 16.",
+   "30 + 16 = 46. The volume is 46 cubic cm."
+  ],
+  "why": "The 2 parts do not overlap, so we add them.",
+  "say": [
+   "A is 30 cubic cm.",
+   "B is 16 cubic cm.",
+   "The volume is 46 cubic cm."
+  ],
+  "answer": "The volume is 46 cubic cm.",
+  "keep": [
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "A: 3 × 2 × 5 = [30]"
+     ]
+    }
+   ],
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "B: 4 × 2 × 2 = [16]"
+     ]
+    }
+   ],
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "30 + 16 = [46]"
+     ]
+    }
+   ]
+  ]
+ },
+ "wedo-3": {
+  "goal": "We find: the value of 4 × [9 − (2 + 3)].",
+  "steps": [
+   "Inside first: 2 + 3 = 5.",
+   "Then the brackets: 9 − 5 = 4.",
+   "Then multiply: 4 × 4 = 16. The answer is 16."
+  ],
+  "why": "Work from the inside out.",
+  "say": [
+   "Start with the inside.",
+   "Then the next brackets.",
+   "The answer is 16."
+  ],
+  "answer": "The answer is 16.",
+  "keep": [
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "2 + 3 = [5]"
+     ]
+    }
+   ],
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "9 − 5 = [4]"
+     ]
+    }
+   ],
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "4 × 4 = [16]"
+     ]
+    }
+   ]
+  ]
+ },
+ "youdo-0": {
+  "goal": "We find: the volume of the solid.",
+  "steps": [
+   "The solid is 2 prisms. A: 6 × 3 × 2 = 36.",
+   "B: 3 × 3 × 1 = 9.",
+   "36 + 9 = 45. The volume is 45 cubic cm."
+  ],
+  "why": "The 2 parts do not overlap, so we add them.",
+  "say": [
+   "A is 36 cubic cm.",
+   "B is 9 cubic cm.",
+   "The volume is 45 cubic cm."
+  ],
+  "answer": "The volume is 45 cubic cm.",
+  "keep": [
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "A: 6 × 3 × 2 = [36]"
+     ]
+    }
+   ],
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "B: 3 × 3 × 1 = [9]"
+     ]
+    }
+   ],
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "36 + 9 = [45]"
+     ]
+    }
+   ]
+  ]
+ },
+ "youdo-1": {
+  "goal": "We find: the value of 50 − [(7 + 5) × 3].",
+  "steps": [
+   "Inside first: 7 + 5 = 12.",
+   "Then the brackets: 12 × 3 = 36.",
+   "Then subtract: 50 − 36 = 14. The answer is 14."
+  ],
+  "why": "Work from the inside out.",
+  "say": [
+   "Start with the inside.",
+   "Then the next brackets.",
+   "The answer is 14."
+  ],
+  "answer": "The answer is 14.",
+  "keep": [
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "7 + 5 = [12]"
+     ]
+    }
+   ],
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "12 × 3 = [36]"
+     ]
+    }
+   ],
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "50 − 36 = [14]"
+     ]
+    }
+   ]
+  ]
+ },
+ "youdo-2": {
+  "goal": "We find: how many liters 3 bottles hold.",
+  "steps": [
+   "7/10 × 3 is 3 groups of 7/10.",
+   "Multiply the top number: 7 × 3 = 21. That is 21/10.",
+   "21 ÷ 10 = 2 r 1, so 21/10 = 2 1/10 liters."
+  ],
+  "why": "The size of the parts does not change, so the bottom number stays the same.",
+  "say": [
+   "3 groups of 7/10.",
+   "7 × 3 = 21.",
+   "The answer is 2 1/10 liters."
+  ],
+  "answer": "The answer is 2 1/10 liters.",
+  "keep": [
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "3 groups of 7/10"
+     ]
+    }
+   ],
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "7 × 3 = [21]"
+     ]
+    }
+   ],
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "21/10 = [2 1/10]"
+     ]
+    }
+   ]
+  ]
+ },
+ "youdo-3": {
+  "goal": "We find: how many chairs are in each row.",
+  "steps": [
+   "Share equally, so divide: 525 ÷ 15.",
+   "Tens: 15 × 30 = 450. 525 − 450 = 75.",
+   "Ones: 15 × 5 = 75. 75 − 75 = 0.",
+   "30 + 5 = 35. There are 35 chairs in each row."
+  ],
+  "why": "We take away the tens groups first, then the ones groups.",
+  "say": [
+   "15 × 30 = 450.",
+   "75 is left. Take 5 groups.",
+   "There are 35 chairs in each row."
+  ],
+  "answer": "There are 35 chairs in each row.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   [
+    {
+     "k": "area",
+     "w": [
+      30,
+      5
+     ],
+     "h": [
+      15
+     ],
+     "wl": [
+      "30",
+      "?"
+     ],
+     "cells": [
+      [
+       "450",
+       ""
+      ]
+     ]
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "525 − 450 = [75]"
+     ]
+    }
+   ],
+   [
+    {
+     "k": "area",
+     "w": [
+      30,
+      5
+     ],
+     "h": [
+      15
+     ],
+     "wl": [
+      "30",
+      "5"
+     ],
+     "cells": [
+      [
+       "450",
+       "75"
+      ]
+     ]
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "75 − 75 = [0]"
+     ]
+    }
+   ],
+   [
+    {
+     "k": "area",
+     "w": [
+      30,
+      5
+     ],
+     "h": [
+      15
+     ],
+     "wl": [
+      "30",
+      "5"
+     ],
+     "cells": [
+      [
+       "450",
+       "75"
+      ]
+     ]
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "525 ÷ 15 = [35]"
+     ]
+    }
+   ]
+  ]
+ }
+}
