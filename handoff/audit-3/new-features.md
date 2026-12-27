@@ -13,7 +13,7 @@ Same nine areas, same scale, same words (works / works with a fault / broken). N
 | F102 | Challenge problem Steps draw as they speak, every grade | 510, 517, 534 | 4 |
 | F103 | Best tools show the slide's own things and colors | 528, 551, 575 | 4 |
 | F104 | Show me steps for five tools that had none, and the rest of the tools finished after it | 560 and later | 4 |
-| F105 | Tool buttons 4 and up sorted, and tools that do not suit a problem swapped | 564, 569 | 4 |
+| F105 | Tool buttons 4 and up sorted, and tools that do not suit a problem swapped | 564, 569, 582 | 4 |
 | F106 | One step and problem number in the Steps window and the Guide | 571 | 4 |
 | F107 | Stacked fractions in Class echo | 576 | 2 |
 | F108 | Must say: the same minutes, next lesson, place colors, slide numbers, answer key box in Print | 515 | 2, 5 |
@@ -31,3 +31,7 @@ Same nine areas, same scale, same words (works / works with a fault / broken). N
 | F120 | Extra files and How we teach pages in place of four old pages | 500 | Lead |
 | F121 | Packed lesson slides: does every slide still open, fast and slow connection | 508 | Lead |
 | F122 | The answer slide check and the copy check: do they find a fault you plant in a scratch copy? | 502, 511, 514 | Lead |
+
+## Reported by a builder, not checked. Look here first
+- With a tool open, the Focus band sat a little too low on `g2-convert-pounds-and-pence-us-dollars-cents`, You Do 5. Seen once. Try it on other slides and other tools too.
+- F105 was finished in PR 582: about 2,900 extra tool buttons mended and 2,437 taken off their rows. Another 316 of the first three tools are off, on 231 problems, listed in `handoff/tool-check/LEFT_27DEC.md`. Check that no problem lost a tool it needs.
