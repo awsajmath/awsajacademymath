@@ -1648,21 +1648,31 @@
     put.forEach(([s, v]) => { showSlot(s, v, true); s.setAttribute('data-mg-rev', '1'); });
     return true;
   }
+  // the choices that the answer names, or none when it does not name them exactly
+  function rightPills(pills, a) {
+    const main = flat(noParen(a)), bare = t => t.replace(/^\(?[a-e]\)\s*/, ''), txt = pills.map(c => norm(textOf(c)));
+    // "a) 2 × 7" for the choice 2 × 7 or the choice a, and "(0, 0)": the answer names one choice exactly
+    const m = /^([a-e])\)\s*(.+)$/.exec(String(a).trim()), one = [m ? m[2] : String(a), m ? m[1] : ''].map(w => w && pills.filter((c, i) => txt[i] === norm(w))).find(r => r && r.length === 1);
+    if (one) return one;
+    // the same words said another way: "the egg, at the top" for egg, "5 quarters" for 5 fourths (quarters)
+    const plain = t => norm(String(t).replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/\(.*$|,(?!\d{3}).*$/, '')).replace(/^the /, '').replace(/quarter/g, 'fourth'), same = pills.filter(c => plain(textOf(c)) === plain(a));
+    if (same.length === 1) return same;
+    const want = main.split(/\s*(?:,(?!\d{3})|;|\band\b)\s*/i).map(norm).filter(Boolean), it = items(a);
+    const right = pills.filter((c, i) => txt[i] && (it.includes(txt[i]) || it.includes(bare(txt[i])))), got = right.map(c => norm(textOf(c)));
+    return !right.length || right.length === pills.length || new Set(got).size !== got.length || right.length !== want.length ? [] : right;
+  }
+  // the answers slides (Warm-up answers, Check answers): the right choice has a red ring while its answer shows (player.css .mg-key)
+  function ringKeys() {
+    document.querySelectorAll('#stage :is(.acell, .ccell)').forEach(c => {
+      const v = c.querySelector('.aval'), pills = [...c.querySelectorAll('.sch, .spick')]; if (!v || !pills.length) return;
+      rightPills(pills, textOf(v).trim().replace(/^=\s*/, '')).forEach(x => x.classList.add('mg-key'));
+    });
+  }
   function cellShow(p, S) {
     const a = probAns(S || { kind: 'slide' }, p); if (!a) return false;
     const main = flat(noParen(a)), sq = s => String(s).replace(/\s+/g, '').toLowerCase();
     const pills = [...p.querySelectorAll('.sch, .spick')].filter(x => !x.closest('.wansv'));
-    if (pills.length) {
-      const bare = t => t.replace(/^\(?[a-e]\)\s*/, ''), txt = pills.map(c => norm(textOf(c)));
-      const want = main.split(/\s*(?:,(?!\d{3})|;|\band\b)\s*/i).map(norm).filter(Boolean), it = items(a);
-      const right = pills.filter((c, i) => txt[i] && (it.includes(txt[i]) || it.includes(bare(txt[i]))));
-      // "a) 2 × 7" for the choice 2 × 7 or the choice a, and "(0, 0)": the answer names one choice exactly
-      const m = /^([a-e])\)\s*(.+)$/.exec(String(a).trim()), one = [m ? m[2] : String(a), m ? m[1] : ''].map(w => w && pills.filter((c, i) => txt[i] === norm(w))).find(r => r && r.length === 1);
-      if (one) { one[0].classList.add('mg-pick'); return true; }
-      const got = right.map(c => norm(textOf(c)));
-      if (!right.length || right.length === pills.length || new Set(got).size !== got.length || right.length !== want.length) return false;
-      right.forEach(c => c.classList.add('mg-pick')); return true;
-    }
+    if (pills.length) { const right = rightPills(pills, a); right.forEach(c => c.classList.add('mg-pick')); return right.length > 0; }
     if (wholeFrac(slotsIn(p), main)) return true;
     const R = solve(p, a, false), all = [...R.boxes, ...R.cells]; if (!all.length) return false;
     let v = all.map(s => R.vals.get(s) || ''), unit = false;
@@ -1755,7 +1765,7 @@
     if (keyUrl()) { if (onQuestion()) location.assign(keyUrl() + '&reveal=1#slide=' + (cur() + 1)); return false; }
     const S = ansScope(); if (!S) return false;
     // an answers slide (Warm-up, Check, You Do answers): the answer in focus, or every answer at once, then hidden again
-    if (S.steps) { const on = S.steps.some(x => x.classList.contains('stephide')); S.steps.forEach(x => x.classList.toggle('stephide', !on)); return on; }
+    if (S.steps) { ringKeys(); const on = S.steps.some(x => x.classList.contains('stephide')); S.steps.forEach(x => x.classList.toggle('stephide', !on)); return on; }
     if (S.parts) {
       const was = partsOn(S), on = !ansShown();
       showParts(S, S.one < 0 ? (on ? S.all.map((c, i) => i) : []) : on ? [...was, S.one] : was.filter(i => i !== S.one)); return on;
@@ -1803,5 +1813,5 @@
   }
   window.AwsajMagic = { set: setMagic, off, mode: () => mode, color: () => col, setColor: pickCol, trans: () => trans, setTrans, transMax: () => T_MAX, eraseAt,
     ans: { has: ansHas, shown: ansShown, toggle: ansToggle, reset: ansReset, one: oneAt, cellShow, cellHide: hideIn }, stepsAnswer, audit, auditSlide, slideKey, slotsIn, shapesIn, solve, sheetAns, slideAns, clear: clearHere, clearRoot: clearMarks };
-  sync();
+  ringKeys(); sync();
 })();
