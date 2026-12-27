@@ -58,7 +58,7 @@
   const ALIAS = { trees: 'forest', palm: 'palms', children: 'child', 'palm tree': 'palms', 'palm trees': 'palms', playground: 'slide' };
   function pic(kind, x, y, s) {
     const k0 = lc(kind), k = ALIAS[k0] || k0, T2 = (window.AwsajTools2 || {}).ICON || {};
-    const c = COL[k] || (P1 ? P1.kindCol(k) : '#e53935');
+    const c = (OWN[k] && window.AwsajSlide && window.AwsajSlide.shapeCol(k)) || COL[k] || (P1 ? P1.kindCol(k) : '#e53935');
     let body = (window.AwsajSlide && window.AwsajSlide.art(k, c)) || (OWN[k] ? OWN[k](c) : T2[k] ? T2[k](c) : null);
     if (body) return `<svg x="${x}" y="${y}" width="${s}" height="${s}" viewBox="0 0 100 100" overflow="visible">${body}</svg>`;
     if (P1 && P1.hasKind(k)) return P1.pic(k, c, x, y, s);
