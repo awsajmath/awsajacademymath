@@ -34,7 +34,7 @@
   // house wording: no em dashes, never "test" (the word in a note: "check")
   const tidy = s => String(s || '').replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&amp;/g, '&').replace(/\b(start (?:at|with|from)) [★☆]+/gi, '$1 the star').replace(/[★☆]+\s*/g, '').replace(/\s*[—–]\s*/g, ', ').replace(/\bTest\b/g, 'Check').replace(/\btest\b/g, 'check').replace(/\s+/g, ' ').trim();
   // a line's html: its fractions (4/7, the mixed number 3 3/4 as 3 beside 3/4) stacked like the slide (Tim, 10 Dec)
-  const frHtml = s => esc(s).replace(/(^|[^\d/.,])(\d+)\s*\/\s*(\d+)(?![\d/])/g, (m, a, n, d) => `${a}<span class="g3fr" aria-label="${n}/${d}"><span class="g3fn">${n}</span><span class="g3fd">${d}</span></span>`);
+  const frHtml = s => esc(s).replace(/(^|[^\d/.,])(\d+)\s*\/\s*(\d+)(?![\d/])/g, (m, a, n, d) => `${a}<span class="g3fr" aria-label="${n}/${d}"><span class="g3fn">${n}</span><span class="g3fd">${d}</span></span>`).replace(/(\d+) (<span class="g3fr"[^>]*><span class="g3fn">\d+<\/span><span class="g3fd">\d+<\/span><\/span>)/g, '<span class="st-mx">$1 $2</span>');      // 5 2/3 stays on one line
   // SAY is spoken: a decimal is read with its place value (4.62 "4 and 62 hundredths", 0.6 "6 tenths"); money as written
   const PLACE = ['', 'tenth', 'hundredth', 'thousandth'];
   const sayDec = s => String(s || '').replace(/(^|[^\d.,])((?:QR|AED|Dh|dh|\$|£|€)\s*)?(\d+)\.(\d{1,3})(?!\d|[.,]\d|\s*(?:dirhams?|fils|dh|AED|QR)\b)/g, (m, a, cur, w, f) => {
