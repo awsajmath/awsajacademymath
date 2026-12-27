@@ -1759,6 +1759,8 @@
     all.forEach((s, i) => { if (!s.hasAttribute('data-mg-on')) showSlot(s, v[i], unit); s.setAttribute('data-mg-rev', '1'); });
     return true;
   }
+  // "1/2 = [ ]/4", answer 2/4: the box holds the 2 and the 4 stands on the slide, so the answer is all there
+  const partDone = (p, kd, a) => { const f = a.trim().match(/^(\d+)\/(\d+)$/), t = ' ' + prompt(p).replace(/[^\d]+/g, ' ') + ' '; return !!f && (kd === f[1] && t.includes(` ${f[2]} `) || kd === f[2] && t.includes(` ${f[1]} `)); };
   function revealIn(S) {
     let n = 0;
     S.probs.forEach(p => {
@@ -1777,7 +1779,7 @@
       if (S.kind === 'slide' && !slots.length && !ringed && p.querySelector('.sch, .spick')) ringed = cellShow(p, S);      // Check slides: the right word or number in a box gets the ring, as on the Warm-up
       // boxes with one place for each digit hold their answer already (it shows now): no line too, when they hold all of it
       const kd = S.kind === 'slide' ? [...p.querySelectorAll('.jbox .kd.ans')].map(k => k.textContent).join('') : '';
-      if (!slots.length && !ringed && !(kd && kd.replace(/\D/g, '') === noParen(a).replace(/\D/g, '') && (noParen(a).match(/[a-z]+/gi) || []).every(w => new RegExp('\\b' + w, 'i').test(textOf(p))))) {        // no box to write in: the answer under the problem
+      if (!slots.length && !ringed && !(kd && (kd.replace(/\D/g, '') === noParen(a).replace(/\D/g, '') || partDone(p, kd, noParen(a))) && (noParen(a).match(/[a-z]+/gi) || []).every(w => new RegExp('\\b' + w, 'i').test(textOf(p))))) {        // no box to write in: the answer under the problem
         const d = p.ownerDocument, note = d.createElement('div');
         note.className = 'mg-note'; note.dataset.mg = 'note'; note.textContent = 'Answer: ' + a;
         (p.matches('section') ? (p.querySelector('.u, .frame, .say, p') || p).parentNode : p).appendChild(note);
