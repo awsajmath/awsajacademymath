@@ -151,7 +151,7 @@
   const pen = E => E.map(e => e.tagName === 'path' ? (e.getAttribute('d') || '').replace(/[^a-z]|e-?\d/gi, '').toUpperCase() : '').join();      // how its lines go (M L Q Z): a shirt and a bowl have so few shapes that others pass for them
   const LIST = {};
   function listOf(k) {
-    if (LIST[k]) return LIST[k]; const d = document.createElement('div'); d.style.cssText = 'position:absolute;left:0;top:0;width:200px;height:200px;visibility:hidden;pointer-events:none';
+    if (!ART[k]) k = 'solid ' + k; if (LIST[k]) return LIST[k]; if (!ART[k]) return { L: [], own: '', pen: '', at: -1 }; const d = document.createElement('div'); d.style.cssText = 'position:absolute;left:0;top:0;width:200px;height:200px;visibility:hidden;pointer-events:none';
     d.innerHTML = `<svg viewBox="0 0 100 100" width="200" height="200">${ART[k][1].replace(/§/g, '#0a0b0c')}</svg>`; document.body.appendChild(d);
     const E = [...d.querySelectorAll('rect,circle,ellipse,polygon,path,line')], L = shapeList(E); let own = '', A = .2; (L || []).forEach((q, i) => { const c = hex(E[i].getAttribute('fill') || getComputedStyle(E[i]).fill); if (q[3] * q[4] > A && name(c)) { A = q[3] * q[4]; own = c; } }); d.remove(); return LIST[k] = { L: L || [], own, pen: pen(E), at: E.findIndex(e => e.getAttribute('fill') === '#0a0b0c') };
   }
@@ -204,7 +204,7 @@
     const B = R.un.map(e => { const b = e.getBoundingClientRect(), st = getComputedStyle(e), f = hex(st.fill); return { e, b, z: b.width * b.height, f, s: hex(st.stroke), o: f || hex(st.stroke) }; }).filter(q => q.z > Math.max(60, V * .0012) && q.o && Math.min(q.b.width, q.b.height) > 6);
     const hold = (q, i, f) => B.some((r, j) => j > i && f(r) && r.z < q.z * .8 && r.b.left + r.b.width / 2 > q.b.left && r.b.left + r.b.width / 2 < q.b.right && r.b.top + r.b.height / 2 > q.b.top && r.b.top + r.b.height / 2 < q.b.bottom), L = B.filter((q, i) => !hold(q, i, r => !name(q.f) || name(r.f) && name(r.f) !== name(q.f))).map((q, i) => ({ k: shapeName(q.e), c: q.f || '#ffffff', z: q.z, cube: hold(q, B.indexOf(q), r => shapeName(r.e) === 'square'), b: q.b })).filter(q => q.k), mx = Math.max(0, ...L.map(q => q.z));
     const F = L.filter(q => SKIN.test(q.c)), by = q => F.some(f => f !== q && q.b.left < f.b.right && q.b.right > f.b.left && q.b.top < f.b.bottom + 3 && q.b.bottom > f.b.top - 3);
-    return R.sh = L.length > 40 ? [] : L.filter(q => q.z > mx * .06 && !F.includes(q) && !by(q));
+    return R.sh = L.length > 40 ? [] : L.filter(q => (q.z > mx * .06 || /^(star|heart)$/.test(q.k)) && !F.includes(q) && !by(q));
   }
   // the color of the slide's triangle ('' = there is none): c = the color asked for ("the red triangle"), the i-th of them when there are n
   function shapeCol(k, c, i, n) {
@@ -219,9 +219,9 @@
     const o = oneKind(n) || oneKind(2 * n); if (o) return o; if (k === 'counter' || T.length || !ART[q]) return k; const sum = L => L.reduce((a, g) => a + g.k, 0); return sum(S.disc) === n || sum(S.dot) === n || /\b(fingers?|dots?|counters?)\b/i.test(probText(S)) ? 'counter' : k;
   }
   // the color of n cubes or counters: the set of n on the slide, or the color the problem names ("Count only the yellow cubes")
-  function setCol(k, n) { const S = read(); if (!S || !/^(cube|counter)s?$/.test(k)) return ''; const A = /^cube/.test(k) ? S.cube : S.disc, L = A.filter(g => g.k === n), t = probText(S).toLowerCase(), N = A.filter(q => new RegExp(`\\b${q.n} ${k}`).test(t)), g = N.length === 1 ? N[0] : L.length === 1 ? L[0] : null; return g ? g.c : ''; }
+  function setCol(k, n) { const S = read(); if (!S || !/^(cube|counter)s?$/.test(k)) return ''; const A = /^cube/.test(k) ? S.cube : S.disc, L = A.filter(g => g.k === n), t = probText(S).toLowerCase(), N = A.filter(q => new RegExp(`\\b${q.n} ${k}`).test(t)), g = N.length === 1 ? N[0] : L.length === 1 ? L[0] : null; if (g || A.length || /^counter/.test(k)) return g ? g.c : ''; const Q = things().filter(q => q.k === 'cube'); return Q.length === 1 ? Q[0].c : ''; }
   // the colors of the things of one kind, one by one, when they are not all the same (5 beanbags in 5 colors)
-  function eachOf(k) { const S = read(); if (!S) return null; things(); k = k in ALIAS ? ALIAS[k] : k; const L = (S.each || []).filter(t => t.k === k && t.c).sort((a, b) => a.e.compareDocumentPosition(b.e) & 4 ? -1 : 1).map(t => t.c === ART[k][0] ? t.c.slice(0, 6) + (t.c[6] === 'f' ? 'e' : (parseInt(t.c[6], 16) + 1).toString(16)) : t.c); return new Set(L).size > 1 ? L : null; }      // (one step off the drawing's own color: art() takes that one for "none asked")
+  function eachOf(k) { const S = read(); if (!S) return null; things(); k = k in ALIAS ? ALIAS[k] : k; const L = (S.each || []).filter(t => t.k === k && t.c).sort((a, b) => a.e.compareDocumentPosition(b.e) & 4 ? -1 : 1).map(t => t.c === (ART[k] || [])[0] ? t.c.slice(0, 6) + (t.c[6] === 'f' ? 'e' : (parseInt(t.c[6], 16) + 1).toString(16)) : t.c); return new Set(L).size > 1 ? L : null; }      // (one step off the drawing's own color: art() takes that one for "none asked")
   const ALIAS = { mug: 'cup', bear: 'teddy', tin: 'can', ladybird: 'ladybug', candy: 'sweet', starfish: '', palmtree: 'palm' };
   const kit = {}; [['red', '#e5484d #e53935 #e04b3c'], ['blue', '#3b7dd8 #3b82f6 #4a90e2 #1e6fd9'], ['green', '#2fb36b #3fae5a #5cb85c'], ['yellow', '#f5c518 #fdd835 #f5d04a'], ['orange', '#f28c28 #f5a623'], ['purple', '#9b59b6'], ['pink', '#ec7fb0 #ec4f9b'], ['brown', '#9c6b3f #a9713d #c98d4a']].forEach(([n, l]) => l.split(' ').forEach(h => { kit[h] = PAINT[n]; }));
   // the colors the kit gives a thing when nobody asks for one: they count as 'no color asked'
@@ -257,14 +257,18 @@
      L: [{ kind, n, color, size }] -> the same list with the slide's things, or null (no change) */
   const word = k => String(k == null ? '' : k).toLowerCase(), key = k => { k = word(k); return k in ALIAS ? ALIAS[k] : k; };
   function instead(L) {
-    const R = read(); if (!R || !L.length) return null; const t = things().filter(q => has(q.k)), num = q => +q.n || 1, sum = l => l.reduce((a, q) => a + num(q), 0), n = sum(L), N = sum(t), is = q => t.some(z => z.k === key(q.kind)), as = q => ({ kind: q.k, n: q.n, color: q.c }), kinds = [...new Set(t.map(q => q.k))];
+    const R = read(); if (!R || !L.length) return null; const t = things().filter(q => has(q.k)), num = q => +q.n || 1, sum = l => l.reduce((a, q) => a + num(q), 0), n = sum(L), N = sum(t), is = q => t.some(z => z.k === key(q.kind)) || /^(star|heart)$/.test(word(q.kind)) && !!shapeCol(word(q.kind)), as = q => ({ kind: q.k, n: q.n, color: q.c }), kinds = [...new Set(t.map(q => q.k))];
     if (t.length) {
-      if (L.every(is)) return L.length > 1 && n < N && N <= 12 && kinds.length > new Set(L.map(q => key(q.kind))).size && L.every(q => t.some(z => z.k === key(q.kind) && z.n === num(q))) ? t.map(as) : null;      // the slide has a duck too
+      const hue = q => name(kit[hex(q.color)] || PAINT[word(q.color)] || q.color);
+      // yellow apples in the set-up, red ones on the slide, and the problem asks for no color: red
+      const txt = probText(R).toLowerCase(), paintAs = q => { const w = hue(q), z = t.filter(x => x.k === key(q.kind)), c = z.length === 1 ? z[0].c : z.length ? '' : shapeCol(word(q.kind)); return !q.color || !c || name(c) === w || L.filter(x => key(x.kind) === key(q.kind)).length > 1 || new RegExp(`\\b${w}\\b`).test(txt) ? q : Object.assign({}, q, { color: c }); };
+      if (L.every(is)) return L.some(q => paintAs(q) !== q) && !(L.length > 1 && n < N) ? L.map(paintAs) : L.length > 1 && n < N && N <= 12 && kinds.length > new Set(L.map(q => key(q.kind))).size && L.every(q => t.some(z => z.k === key(q.kind) && z.n === num(q))) ? t.map(as) : null;      // the slide has a duck too
       if (t.length === 1) return L.map(q => Object.assign({}, q, { kind: t[0].k, color: t[0].c }));      // two balls, a big and a small one: two dogs
       // each of its things is one of the slide's: the same kind, or as many of them (and the same color, if there is a choice)
-      const free = t.slice(), take = f => { const i = free.findIndex(f); return i < 0 ? null : free.splice(i, 1)[0]; }, M = L.map(q => take(z => z.k === key(q.kind) && z.n === num(q))), hue = q => name(kit[hex(q.color)] || PAINT[word(q.color)] || q.color);
+      const free = t.slice(), take = f => { const i = free.findIndex(f); return i < 0 ? null : free.splice(i, 1)[0]; }, M = L.map(q => take(z => z.k === key(q.kind) && z.n === num(q)));
       [q => z => z.n === num(q) && name(z.c) === hue(q), q => z => z.n === num(q)].forEach(f => L.forEach((q, i) => { M[i] = M[i] || take(f(q)); }));
       if (M.every(Boolean)) return L.length > 1 && N <= 12 ? t.map(as) : M.map((q, i) => Object.assign({}, L[i], as(q)));
+      if (L.length > t.length) return M.some(Boolean) ? L.map((q, i) => M[i] ? Object.assign({}, q, as(M[i])) : q) : null;      // a group with no picture we know stays
       return (L.length > 1 || n === 1 || n === N) && N <= 12 ? t.map(as) : null;
     }
     if (!L.every(q => /^(cube|counter|ball)$/.test(word(q.kind)))) return null;
@@ -436,5 +440,7 @@
     // a white number on a color that is now light is hard to read
     if (lit.length) { const B = E.filter(q => q[1] && !/^(text|tspan)$/.test(q[0].tagName)).map(q => [q[0], q[0].getBoundingClientRect()]); v.querySelectorAll('text').forEach(t => { if (hex(getComputedStyle(t).fill) !== '#ffffff') return; const b = t.getBoundingClientRect(), x = b.left + b.width / 2, y = b.top + b.height / 2; const on = B.filter(([, q]) => x > q.left && x < q.right && y > q.top && y < q.bottom).pop(); if (on && lit.includes(on[0])) { t.style.fill = INK; t.style.stroke = 'none'; } }); }
   }
-  window.AwsajSlide = { art, has, solid, things, shapes, shapeCol, oneOf, instead, others, story, FLAT, found, oneKind, kindFor, eachOf, setCol, main, icons, colorOf, name, read, learn, paint, words, label, PAINT, flat, barsOf: bars, tint, dark, light, circles, pieces, solidCol, longs: n => { const S = read(); return S ? longs(S, n) : []; }, match, cut };
+  // the one color of all the cubes and counters on the slide ('' = there are more, or none)
+  function hue() { const S = read(); if (!S) return ''; const a = [S.disc, S.cube].flat(), L = a.length ? a : byColor(S.like); return L.length && L.every(q => q.n && q.n === L[0].n) ? L[0].c : ''; }
+  window.AwsajSlide = { hue, art, has, solid, things, shapes, shapeCol, oneOf, instead, others, story, FLAT, found, oneKind, kindFor, eachOf, setCol, main, icons, colorOf, name, read, learn, paint, words, label, PAINT, flat, barsOf: bars, tint, dark, light, circles, pieces, solidCol, longs: n => { const S = read(); return S ? longs(S, n) : []; }, match, cut };
 })();
