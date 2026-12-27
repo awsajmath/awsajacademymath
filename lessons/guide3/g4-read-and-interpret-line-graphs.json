@@ -174,15 +174,6 @@
   },
   {
    "n": 20,
-   "say": "Go up from week 2 to the line, then across to the scale.",
-   "ask": "What height is the line at week 2?",
-   "look_for": {
-    "right": "No. At week 2 it is 35 cm.",
-    "mistake": "Says Yes: reads the big line above the point, which is 40 cm."
-   }
-  },
-  {
-   "n": 21,
    "say": "Mark your own work with a colored pen.",
    "ask": "What is the height at week 5?",
    "look_for": {
@@ -191,12 +182,21 @@
    }
   },
   {
-   "n": 22,
+   "n": 21,
    "say": "Fewest means the lowest point on the line.",
    "ask": "Which month has the lowest point?",
    "look_for": {
     "right": "a) Jan",
     "mistake": "Circles May because the line goes down at the end, but Jan is lower."
+   }
+  },
+  {
+   "n": 22,
+   "say": "Go up from week 2 to the line, then across to the scale.",
+   "ask": "What height is the line at week 2?",
+   "look_for": {
+    "right": "No. At week 2 it is 35 cm.",
+    "mistake": "Says Yes: reads the big line above the point, which is 40 cm."
    }
   },
   {
@@ -219,20 +219,20 @@
   },
   {
    "n": 25,
-   "say": "Read week 3 first. Then add.",
-   "ask": "How tall is the plant at week 3?",
-   "look_for": {
-    "right": "Week 4: 60 cm · Week 4: 55 cm · Week 4: 65 cm. Any height between 50 cm and 70 cm.",
-    "mistake": "Plots 20 cm, not 20 cm more than week 3."
-   }
-  },
-  {
-   "n": 26,
    "say": "Check each sentence on the graph.",
    "ask": "Which sentences are true?",
    "look_for": {
     "right": "a), c) and d)",
     "mistake": "Circles b): reads week 3 (60 cm), not week 4 (70 cm)."
+   }
+  },
+  {
+   "n": 26,
+   "say": "Read week 3 first. Then add.",
+   "ask": "How tall is the plant at week 3?",
+   "look_for": {
+    "right": "Week 4: 60 cm · Week 4: 55 cm · Week 4: 65 cm. Any height between 50 cm and 70 cm.",
+    "mistake": "Plots 20 cm, not 20 cm more than week 3."
    }
   }
  ]

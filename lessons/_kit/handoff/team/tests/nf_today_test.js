@@ -2,6 +2,7 @@
 // lesson's skill, no timer; then the time is asked; then the ladder. Every sum of every grade: lessons/_kit/check_nf_today.js;
 // every set on screen: nf_today_look.js PORT all. This test plays the rounds, and looks at every 8th lesson of each grade.
 //   (server from the repo root on PORT)  node lessons/_kit/handoff/team/tests/nf_today_test.js [PORT] [rounds | 1366 | 1920]   (one part only)
+require('./teacher_view.js');
 const PW = ['/opt/node22/lib/node_modules/playwright', '/opt/node-tools/node_modules/playwright', 'playwright'].find(p => { try { require.resolve(p); return true; } catch (e) { return false; } });
 const PART = process.argv[3] || '';
 const { chromium } = require(PW), fs = require('fs'), path = require('path'), ROOT = path.join(__dirname, '../../../../..'), B = 'http://localhost:' + (process.argv[2] || 8123);

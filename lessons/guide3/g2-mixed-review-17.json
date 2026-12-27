@@ -1,0 +1,95 @@
+{
+ "slug": "g2-mixed-review-17",
+ "slides": [
+  {
+   "n": 1,
+   "say": "Today we solve 8 new problems from 4 old lessons.",
+   "ask": "What do we do first with a new problem?",
+   "look_for": {
+    "right": "We read it and say what we need to find.",
+    "mistake": "Adds the numbers before reading."
+   }
+  },
+  {
+   "n": 2,
+   "say": "We need to find the number that makes 20 with 13.",
+   "ask": "How many make a full 20?",
+   "look_for": {
+    "right": "7",
+    "mistake": "Writes 17: 13 + 17 is 30, not 20."
+   }
+  },
+  {
+   "n": 3,
+   "say": "We need to find 370 + 60.",
+   "ask": "Which hundred do we cross?",
+   "look_for": {
+    "right": "430",
+    "mistake": "Writes 3130: puts 13 tens in the tens place."
+   }
+  },
+  {
+   "n": 4,
+   "say": "We need to find how many circles we draw for Car.",
+   "ask": "What does 1 circle show?",
+   "look_for": {
+    "right": "9 circles",
+    "mistake": "Counts the group of 5 as 4: draws 8 circles."
+   }
+  },
+  {
+   "n": 5,
+   "say": "We need to find how much longer the ribbon is.",
+   "ask": "Which one is longer?",
+   "look_for": {
+    "right": "18 cm",
+    "mistake": "Adds: 53 + 35 = 88 cm."
+   }
+  },
+  {
+   "n": 6,
+   "say": "We need to find 593 + 40.",
+   "ask": "Which hundred do we cross?",
+   "look_for": {
+    "right": "633",
+    "mistake": "Writes 533: forgets that 13 tens is 1 hundred and 3 tens."
+   }
+  },
+  {
+   "n": 7,
+   "say": "We need to find how many circles we draw for Juice.",
+   "ask": "What does 1 circle show?",
+   "look_for": {
+    "right": "7 circles",
+    "mistake": "Looks at the wrong row: draws 5 circles."
+   }
+  },
+  {
+   "n": 8,
+   "say": "We need to find how long the table is.",
+   "ask": "Which one is longer?",
+   "look_for": {
+    "right": "64 cm",
+    "mistake": "Subtracts: 45 − 19 = 26 cm."
+   }
+  },
+  {
+   "n": 9,
+   "say": "We need to find the number that makes 20 with 9.",
+   "ask": "How many make a full 20?",
+   "look_for": {
+    "right": "11",
+    "mistake": "Writes 1: 9 + 1 is only 10."
+   }
+  },
+  {
+   "n": 10,
+   "say": "Check your work and fix 1 problem with a colored pen.",
+   "ask": "Which problem was hard for you?",
+   "look_for": {
+    "right": "5: 633 · 6: 7 circles · 7: 64 cm · 8: 11",
+    "mistake": "Misses 2 problems from the same old lesson: teach that lesson again."
+   }
+  }
+ ]
+}

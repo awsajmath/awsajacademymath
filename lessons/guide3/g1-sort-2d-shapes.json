@@ -183,6 +183,15 @@
   },
   {
    "n": 21,
+   "say": "Count the sides in each group.",
+   "ask": "How many sides does a hexagon have?",
+   "look_for": {
+    "right": "Yes. The triangles have 3 sides. The hexagons have 6 sides.",
+    "mistake": "Says No because the shapes are different sizes."
+   }
+  },
+  {
+   "n": 22,
    "say": "A circle has 0 straight sides.",
    "ask": "How many sides does a circle have?",
    "look_for": {
@@ -191,7 +200,7 @@
    }
   },
   {
-   "n": 22,
+   "n": 23,
    "say": "Make them really different.",
    "ask": "How many vertices does a 4-sided shape have?",
    "look_for": {
@@ -200,21 +209,12 @@
    }
   },
   {
-   "n": 23,
+   "n": 24,
    "say": "Pick a rule about the shape, not the color.",
    "ask": "How many sides do your shapes have?",
    "look_for": {
     "right": "e.g. 3 sides: A, C, E · 4 sides: B, D, F",
     "mistake": "Sorts by big and small, so the rule is not about sides."
-   }
-  },
-  {
-   "n": 24,
-   "say": "Count the sides in each group.",
-   "ask": "How many sides does a hexagon have?",
-   "look_for": {
-    "right": "Yes. The triangles have 3 sides. The hexagons have 6 sides.",
-    "mistake": "Says No because the shapes are different sizes."
    }
   }
  ]

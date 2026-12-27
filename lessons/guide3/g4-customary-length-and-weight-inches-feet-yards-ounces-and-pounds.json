@@ -201,6 +201,15 @@
   },
   {
    "n": 23,
+   "say": "All 4 choices use the number 4, so think about the unit.",
+   "ask": "Which is the best estimate for a laptop?",
+   "look_for": {
+    "right": "b) 4 pounds",
+    "mistake": "Circles a) 4 ounces: does not picture how heavy an ounce is."
+   }
+  },
+  {
+   "n": 24,
    "say": "Change to the same unit before you compare.",
    "ask": "Which sign goes between 3 pounds and 50 ounces?",
    "look_for": {
@@ -209,7 +218,7 @@
    }
   },
   {
-   "n": 24,
+   "n": 25,
    "say": "Each foot is 12 inches, so multiply by 12.",
    "ask": "What are the missing numbers?",
    "look_for": {
@@ -218,21 +227,12 @@
    }
   },
   {
-   "n": 25,
+   "n": 26,
    "say": "1 yard is 3 feet.",
    "ask": "How many feet is 4 yards?",
    "look_for": {
     "right": "4 yards = 5 feet + 7 feet · 4 yards = 3 feet + 9 feet · 4 yards = 6 feet + 6 feet. Check: the 2 pieces add to 12 feet.",
     "mistake": "Makes the 2 pieces add to 4."
-   }
-  },
-  {
-   "n": 26,
-   "say": "All 4 choices use the number 4, so think about the unit.",
-   "ask": "Which is the best estimate for a laptop?",
-   "look_for": {
-    "right": "b) 4 pounds",
-    "mistake": "Circles a) 4 ounces: does not picture how heavy an ounce is."
    }
   }
  ]

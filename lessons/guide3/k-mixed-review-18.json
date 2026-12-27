@@ -1,0 +1,95 @@
+{
+ "slug": "k-mixed-review-18",
+ "slides": [
+  {
+   "n": 1,
+   "say": "Today we solve 8 new problems from 4 old lessons.",
+   "ask": "What do we do first?",
+   "look_for": {
+    "right": "We read it and say what we need to find.",
+    "mistake": "Adds the numbers before reading."
+   }
+  },
+  {
+   "n": 2,
+   "say": "We need to find how many more camels came.",
+   "ask": "Do we know the whole?",
+   "look_for": {
+    "right": "2 + 5 = 7",
+    "mistake": "Adds 2 and 7. 7 is the whole."
+   }
+  },
+  {
+   "n": 3,
+   "say": "We need to find the number at the arrow.",
+   "ask": "What number comes before the arrow?",
+   "look_for": {
+    "right": "16",
+    "mistake": "Writes 15: reads the number before."
+   }
+  },
+  {
+   "n": 4,
+   "say": "We need to find how many small triangles.",
+   "ask": "Which small shape do you see?",
+   "look_for": {
+    "right": "4 triangles",
+    "mistake": "Counts the big triangle too: 5."
+   }
+  },
+  {
+   "n": 5,
+   "say": "We need to find the glass with the most water.",
+   "ask": "Are the glasses the same size?",
+   "look_for": {
+    "right": "B",
+    "mistake": "Circles the glass with the least."
+   }
+  },
+  {
+   "n": 6,
+   "say": "We need to find how many small squares.",
+   "ask": "Which small shape do you see?",
+   "look_for": {
+    "right": "6 squares",
+    "mistake": "Counts the big rectangle too: 7."
+   }
+  },
+  {
+   "n": 7,
+   "say": "We need to find the missing part.",
+   "ask": "Do we need a part or the whole?",
+   "look_for": {
+    "right": "3",
+    "mistake": "Adds 9 and 6. A part is smaller than the whole."
+   }
+  },
+  {
+   "n": 8,
+   "say": "We need to find the glass with the least water.",
+   "ask": "Are the glasses the same size?",
+   "look_for": {
+    "right": "C",
+    "mistake": "Circles the glass with the most."
+   }
+  },
+  {
+   "n": 9,
+   "say": "We need to find the number at the arrow.",
+   "ask": "What number comes before the arrow?",
+   "look_for": {
+    "right": "13",
+    "mistake": "Writes 12: reads the number before."
+   }
+  },
+  {
+   "n": 10,
+   "say": "Check your work and fix 1 problem in color.",
+   "ask": "Which problem was hard for you?",
+   "look_for": {
+    "right": "5: 6 squares · 6: 3 · 7: C · 8: 13",
+    "mistake": "Misses 2 problems from the same old lesson: teach that lesson again."
+   }
+  }
+ ]
+}

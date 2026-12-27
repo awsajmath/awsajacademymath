@@ -471,7 +471,7 @@
   "say": [
    "1 tenth",
    "is the same as 10 hundredths.",
-   "0.45 = 4 tenths and 5 hundredths"
+   "0.45 = 3 tenths and 15 hundredths"
   ],
   "answer": "0.45 = 4 tenths and 5 hundredths · 0.45 = 3 tenths and 15 hundredths · 0.45 = 2 tenths and 25 hundredths. Also 1 and 35, or 0 and 45.",
   "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["0.45 = 4 tenths and 5 hundredths"]}]], "write": [{"k": "eq", "rows": ["0.45 = 4 tenths and 5 hundredths"]}, {"k": "eq", "rows": ["0.45 = 4 tenths and 5 hundredths"]}, {"k": "eq", "rows": ["0.45 = 4 tenths and 5 hundredths"]}, {"k": "eq", "rows": ["0.45 = 4 tenths and 5 hundredths", "0.45 = 3 tenths and 15 hundredths", "0.45 = 2 tenths and 25 hundredths"]}]}

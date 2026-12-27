@@ -1,0 +1,13 @@
+{
+ "slug": "g1-mixed-review-22",
+ "scripts": {
+  "44a1f7a06f": "Look at the tens first. / 64 is more than 46. | [64] is greater than [46].",
+  "6b2798da7d": "6 + 8 = [14]. / Take away one part. | 14 − 8 is [6].",
+  "cc875883cb": "Start at 1 vertex. / Go around. Count each one. | It has [4] vertices.",
+  "a2fc132d83": "Start at the first one. / Stop at the end. | It is [6] paper clips long.",
+  "703bf91069": "Count the vertices. / We want 6 vertices. | Circle [C].",
+  "c13e3c4161": "Start at the first one. / Stop at the end. | It is [8] paper clips long.",
+  "40ad5417c5": "Look at the tens first. / 59 is more than 56. | [56] is less than [59].",
+  "7bc5cd154d": "4 + 12 = [16]. / Take away one part. | 16 − 12 is [4]."
+ }
+}

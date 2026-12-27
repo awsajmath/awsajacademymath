@@ -345,7 +345,7 @@
   "say": [
    "Divide the hundreds,",
    "the tens and the ones by 3.",
-   "369 ÷ 3 = 123"
+   "639 ÷ 3 = 213"
   ],
   "answer": "369 ÷ 3 = 123 · 639 ÷ 3 = 213 · 963 ÷ 3 = 321. Also 396 ÷ 3 = 132, 693 ÷ 3 = 231, 936 ÷ 3 = 312.",
   "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["? ÷ 3 = ?"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["? ÷ 3 = ?"]}], [{"k": "own"}, {"k": "eq", "rows": ["? ÷ 3 = ?"]}], [{"k": "own"}, {"k": "eq", "rows": ["? ÷ 3 = ?"]}], [{"k": "own"}, {"k": "eq", "rows": ["369 ÷ 3 = 123", "639 ÷ 3 = 213", "963 ÷ 3 = 321"]}]]}

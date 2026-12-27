@@ -75,7 +75,8 @@
       return ball(r, '#FFE9C7', '#F2CF97') + `<clipPath id="${id}"><path d="${d}"/></clipPath><path d="${d}" fill="#F27C66"/><g clip-path="url(#${id})"><path d="${d}" transform="translate(${f2(-3 * k)} ${f2(-3 * k)})" fill="#FFA08C"/></g>`
         + `<path d="${rid}" fill="none" stroke="#C9503B" stroke-width="${f2(2 * k)}" stroke-linecap="round"/><path d="${d}" fill="none" ${ln(r)}/>`
         + `<path d="M${f2(-8 * k)} ${f2(15 * k)}H${f2(8 * k)}L${f2(5 * k)} ${f2(20 * k)}H${f2(-5 * k)}Z" fill="#F27C66" ${ln(r, 0.06)}/>` + shine(r); },
-    dot: r => ball(r, '#5DADF5', '#3A86D6') + shine(r),
+    // a plain circle, in the color of the slide's circles
+    dot: r => { let c = ''; try { c = (window.AwsajSlide && (window.AwsajSlide.circles() || {}).c) || ''; } catch (e) { /* blue */ } return (c ? ball(r, c, c) : ball(r, '#5DADF5', '#3A86D6')) + shine(r); },
   };
   const NOUN = { coin: 'coin', ball: 'ball', kid: 'child', book: 'book', pear: 'pear', apple: 'apple', sticker: 'sticker', shell: 'shell', dot: 'circle' };
   // one picture (or part of one) at x, y. f < 1: a pie piece; the rest is a light dashed ghost so it reads as a cut piece

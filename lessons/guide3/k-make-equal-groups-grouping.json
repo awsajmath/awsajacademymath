@@ -192,11 +192,11 @@
   },
   {
    "n": 22,
-   "say": "Draw the counters. Circle groups of 2.",
-   "ask": "Is 1 counter left over?",
+   "say": "Let's circle groups of 10.",
+   "ask": "How many groups of 10 are there?",
    "look_for": {
-    "right": "6, 8 and 10. 7 and 9 have 1 left over.",
-    "mistake": "Circles 7. 7 makes 3 groups of 2 and 1 left over."
+    "right": "3",
+    "mistake": "Writes 30: counts the counters, not the groups."
    }
   },
   {
@@ -210,11 +210,11 @@
   },
   {
    "n": 24,
-   "say": "Let's circle groups of 10.",
-   "ask": "How many groups of 10 are there?",
+   "say": "Draw the counters. Circle groups of 2.",
+   "ask": "Is 1 counter left over?",
    "look_for": {
-    "right": "3",
-    "mistake": "Writes 30: counts the counters, not the groups."
+    "right": "6, 8 and 10. 7 and 9 have 1 left over.",
+    "mistake": "Circles 7. 7 makes 3 groups of 2 and 1 left over."
    }
   }
  ]

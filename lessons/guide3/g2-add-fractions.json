@@ -201,20 +201,20 @@
   },
   {
    "n": 23,
-   "say": "1, 2 and 4 make 7 eighths.",
-   "ask": "Which 3 numbers add to 7?",
-   "look_for": {
-    "right": "1/8 + 2/8 + 4/8 = 7/8 · 3/8 + 3/8 + 1/8 = 7/8. The 3 numerators add to 7.",
-    "mistake": "Makes all the numbers add to 8."
-   }
-  },
-  {
-   "n": 24,
    "say": "Add the numerators and keep the denominator.",
    "ask": "Is it true or false?",
    "look_for": {
     "right": "False. The total is 3 fifths: add the numerators, keep the denominator.",
     "mistake": "Circles True: adds the denominators too, 5 + 5 = 10."
+   }
+  },
+  {
+   "n": 24,
+   "say": "1, 2 and 4 make 7 eighths.",
+   "ask": "Which 3 numbers add to 7?",
+   "look_for": {
+    "right": "1/8 + 2/8 + 4/8 = 7/8 · 3/8 + 3/8 + 1/8 = 7/8. The 3 numerators add to 7.",
+    "mistake": "Makes all the numbers add to 8."
    }
   }
  ]

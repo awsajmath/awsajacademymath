@@ -1,0 +1,95 @@
+{
+ "slug": "g3-mixed-review-16",
+ "slides": [
+  {
+   "n": 1,
+   "say": "Today we solve 8 new problems from 4 old lessons.",
+   "ask": "What do we do first with a new problem?",
+   "look_for": {
+    "right": "We read it and say what we need to find.",
+    "mistake": "Adds the numbers before reading."
+   }
+  },
+  {
+   "n": 2,
+   "say": "We need to find how many minutes there are.",
+   "ask": "How many minutes are in 1 hour?",
+   "look_for": {
+    "right": "300 minutes",
+    "mistake": "Uses 100 minutes for 1 hour: 500."
+   }
+  },
+  {
+   "n": 3,
+   "say": "We need to find the shaded fraction.",
+   "ask": "How many equal parts are there in all?",
+   "look_for": {
+    "right": "5/6",
+    "mistake": "Writes 5/1: compares shaded with not shaded."
+   }
+  },
+  {
+   "n": 4,
+   "say": "We need to find 456 + 318.",
+   "ask": "Which column do we add first?",
+   "look_for": {
+    "right": "774",
+    "mistake": "Forgets to add the exchanged 1."
+   }
+  },
+  {
+   "n": 5,
+   "say": "We need to find how many oranges in each basket.",
+   "ask": "Do we make more, or do we share?",
+   "look_for": {
+    "right": "36 ÷ 4 = 9 oranges",
+    "mistake": "Multiplies or subtracts: 36 − 4 = 32."
+   }
+  },
+  {
+   "n": 6,
+   "say": "We need to find how many people come in all.",
+   "ask": "Do we put together or take away?",
+   "look_for": {
+    "right": "636 people",
+    "mistake": "Forgets to add the exchanged 1."
+   }
+  },
+  {
+   "n": 7,
+   "say": "We need to find how many minutes there are.",
+   "ask": "How many minutes are in 1 hour?",
+   "look_for": {
+    "right": "135 minutes",
+    "mistake": "Uses 100 minutes for 1 hour: 215."
+   }
+  },
+  {
+   "n": 8,
+   "say": "We need to find 32 ÷ 4.",
+   "ask": "How many equal groups do we need?",
+   "look_for": {
+    "right": "32 ÷ 2 = 16; 16 ÷ 2 = 8; 32 ÷ 4 = 8",
+    "mistake": "Halves only 1 time: 16."
+   }
+  },
+  {
+   "n": 9,
+   "say": "We need to find the fraction Maryam eats.",
+   "ask": "How many equal parts are there in all?",
+   "look_for": {
+    "right": "3/10",
+    "mistake": "Writes 3/7: compares with the pieces that are left."
+   }
+  },
+  {
+   "n": 10,
+   "say": "Check your work and fix 1 problem with a colored pen.",
+   "ask": "Which problem was hard for you?",
+   "look_for": {
+    "right": "5: 636 people · 6: 135 minutes · 7: 32 ÷ 2 = 16; 16 ÷ 2 = 8; 32 ÷ 4 = 8 · 8: 3/10",
+    "mistake": "Misses 2 problems from the same old lesson: teach that lesson again."
+   }
+  }
+ ]
+}

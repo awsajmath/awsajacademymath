@@ -1,0 +1,13 @@
+{
+ "slug": "g5-mixed-review-1",
+ "scripts": {
+  "3eef3561fa": "Line up the points. / Start with the smallest place. | The answer is [18.35].",
+  "dc10489eb9": "Multiply by the ones. / Then multiply by the tens. | The answer is [7,242].",
+  "ed4d915042": "Use 20 equal parts. / 5 + 12 = [17]. | The answer is [17/20].",
+  "148b3cba2e": "1 layer is 24 cubes. / 5 layers of 24. | The volume is [120] cubic cm.",
+  "7852665905": "Use 10 equal parts. / 8 − 5 = [3]. | The answer is [3/10] liter.",
+  "ef9ba7500b": "1 layer is 36 cubes. / 3 layers of 36. | [108] cubes fill the box.",
+  "c98a69a4f0": "Line up the points. / Start with the smallest place. | [4.75] m is left.",
+  "9a14139b8e": "Multiply by the ones. / Then multiply by the tens. | There are [5,670] pencils."
+ }
+}

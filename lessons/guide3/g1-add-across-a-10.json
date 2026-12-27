@@ -183,29 +183,29 @@
   },
   {
    "n": 21,
-   "say": "Fill the ten, and what is left goes in the box.",
-   "ask": "For 8 + 7, how many are left after 8 + 2?",
-   "look_for": {
-    "right": "1 · 5 · 3",
-    "mistake": "Writes 7 in the box for 8 + 7, not taking away the 2."
-   }
-  },
-  {
-   "n": 22,
-   "say": "Jump to 30 first. Then jump 2 more.",
-   "ask": "How far is your start from 30?",
-   "look_for": {
-    "right": "27 + 5 = 32 · 24 + 8 = 32. Any start from 23 to 29 works.",
-    "mistake": "Starts at 30 or more, so there is no jump past 30."
-   }
-  },
-  {
-   "n": 23,
    "say": "Make 20 first, then add the rest.",
    "ask": "What goes with 18 to make 20?",
    "look_for": {
     "right": "22 (make 20 first)",
     "mistake": "Writes 21, counting 18 again."
+   }
+  },
+  {
+   "n": 22,
+   "say": "Split 6 so that 9 makes 10 first.",
+   "ask": "What goes with 9 to make 10?",
+   "look_for": {
+    "right": "9 + 1 = 10, 10 + 5 = 15",
+    "mistake": "Writes 10 + 6 = 16, forgetting 1 was used."
+   }
+  },
+  {
+   "n": 23,
+   "say": "Fill the ten, and what is left goes in the box.",
+   "ask": "For 8 + 7, how many are left after 8 + 2?",
+   "look_for": {
+    "right": "1 · 5 · 3",
+    "mistake": "Writes 7 in the box for 8 + 7, not taking away the 2."
    }
   },
   {
@@ -246,11 +246,11 @@
   },
   {
    "n": 28,
-   "say": "Split 6 so that 9 makes 10 first.",
-   "ask": "What goes with 9 to make 10?",
+   "say": "Jump to 30 first. Then jump 2 more.",
+   "ask": "How far is your start from 30?",
    "look_for": {
-    "right": "9 + 1 = 10, 10 + 5 = 15",
-    "mistake": "Writes 10 + 6 = 16, forgetting 1 was used."
+    "right": "27 + 5 = 32 · 24 + 8 = 32. Any start from 23 to 29 works.",
+    "mistake": "Starts at 30 or more, so there is no jump past 30."
    }
   }
  ]

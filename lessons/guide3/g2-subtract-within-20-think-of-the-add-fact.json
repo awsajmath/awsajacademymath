@@ -193,6 +193,15 @@
   {
    "n": 22,
    "say": "Think of the add fact with 8.",
+   "ask": "What goes with 8 to make 16?",
+   "look_for": {
+    "right": "8 + 8 = 16 · 16 − 8 = 8",
+    "mistake": "Writes 9 or 7: loses count."
+   }
+  },
+  {
+   "n": 23,
+   "say": "Think of the add fact with 8.",
    "ask": "What goes with 8 to make 17?",
    "look_for": {
     "right": "17 − 8 = 9",
@@ -200,7 +209,7 @@
    }
   },
   {
-   "n": 23,
+   "n": 24,
    "say": "Think of the add fact with 8.",
    "ask": "What goes with 8 to make 15?",
    "look_for": {
@@ -209,7 +218,7 @@
    }
   },
   {
-   "n": 24,
+   "n": 25,
    "say": "Check the add fact first.",
    "ask": "What is 7 + 6?",
    "look_for": {
@@ -218,7 +227,7 @@
    }
   },
   {
-   "n": 25,
+   "n": 26,
    "say": "Start both facts with the whole.",
    "ask": "Which number is the whole?",
    "look_for": {
@@ -227,21 +236,12 @@
    }
   },
   {
-   "n": 26,
+   "n": 27,
    "say": "The 2 parts make 14.",
    "ask": "If one part is 9, what is the other part?",
    "look_for": {
     "right": "9 + 5 = 14, so 14 − 9 = 5 · 8 + 6 = 14, so 14 − 8 = 6. Check: the 2 parts add to 14.",
     "mistake": "Writes 2 parts that do not add to 14."
-   }
-  },
-  {
-   "n": 27,
-   "say": "Think of the add fact with 8.",
-   "ask": "What goes with 8 to make 16?",
-   "look_for": {
-    "right": "8 + 8 = 16 · 16 − 8 = 8",
-    "mistake": "Writes 9 or 7: loses count."
    }
   }
  ]

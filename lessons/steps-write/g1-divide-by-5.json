@@ -377,8 +377,8 @@
   "say": [
    "Pick B first.",
    "Then draw 1 more group.",
-   "A: 25 ÷ 5 = 5 · B:",
-   "20 ÷ 5 = 4"
+   "A: 25 ÷ 5 = 5",
+   "B: 20 ÷ 5 = 4"
   ],
   "answer": "A: 25 ÷ 5 = 5 · B: 20 ÷ 5 = 4 · A: 40 ÷ 5 = 8 · B: 35 ÷ 5 = 7. Check: A's first number is 5 more than B's.",
   "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["A: ? ÷ 5 = 5 · B: 20 ÷ 5 = 4"]}]], "write": [{"k": "eq", "rows": ["A: ? ÷ 5 = 5 · B: 20 ÷ 5 = 4"]}, {"k": "eq", "rows": ["A: ? ÷ 5 = 5 · B: 20 ÷ 5 = 4"]}, {"k": "eq", "rows": ["A: 25 ÷ 5 = 5 · B: 20 ÷ 5 = 4"]}, {"k": "eq", "rows": ["A: 25 ÷ 5 = 5 · B: 20 ÷ 5 = 4", "A: 40 ÷ 5 = 8 · B: 35 ÷ 5 = 7"]}]}

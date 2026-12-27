@@ -1,0 +1,13 @@
+{
+ "slug": "g2-mixed-review-28",
+ "lines": {
+  "6db8316219": "Fewer: count only the notes first. Then count the coins.",
+  "3e949e94cf": "Fewer: do only the ones first. Then stop and check.",
+  "0df0030220": "Fewer: count only the first 2 groups, 3 + 3 = 6. Then go on.",
+  "80888f5b6c": "Prerequisite first: count the 10 spaces. Say 0, 10, 20 and point.",
+  "4dfd3f05b7": "Prerequisite first: count the 10 spaces. Say 40, 42, 44 and point.",
+  "681a6bb0b1": "Fewer: count only the first 2 groups, 2 + 2 = 4. Then go on.",
+  "85d749c57c": "Fewer: count only the notes first. Then count the coins.",
+  "739a79ea5a": "Give the first step: write 426 − 181 in the H, T, O chart."
+ }
+}

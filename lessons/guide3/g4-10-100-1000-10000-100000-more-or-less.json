@@ -192,42 +192,15 @@
   },
   {
    "n": 22,
-   "say": "There are 0 hundreds, so we exchange 1 thousand for 10 hundreds.",
-   "ask": "What is 100 less than 5,038?",
+   "say": "100 less changes the hundreds digit, from 9 to 8.",
+   "ask": "What is 100 less than 83,950?",
    "look_for": {
-    "right": "False. 4,938",
-    "mistake": "Agrees with Khalid: writes 9 hundreds but does not take 1 from the thousands."
+    "right": "83,850",
+    "mistake": "Writes 83,940: takes 1 from the tens, not the hundreds."
    }
   },
   {
    "n": 23,
-   "say": "1,000 lives in the thousands, and 9 thousands and 1 more make 10 thousands.",
-   "ask": "Which number is 1,000 more than 69,300?",
-   "look_for": {
-    "right": "c) 70,300",
-    "mistake": "Picks a) 69,400: adds 100, not 1,000."
-   }
-  },
-  {
-   "n": 24,
-   "say": "10,000 lives in the ten thousands, so only that digit changes.",
-   "ask": "What are 10,000 more and 10,000 less than 64,309?",
-   "look_for": {
-    "right": "74,309; 54,309",
-    "mistake": "Changes the thousands: writes 65,309 and 63,309."
-   }
-  },
-  {
-   "n": 25,
-   "say": "100 more makes 10 hundreds, so we exchange more than once.",
-   "ask": "What is 100 more than 199,950?",
-   "look_for": {
-    "right": "200,050",
-    "mistake": "Does not exchange: writes 1,991,050."
-   }
-  },
-  {
-   "n": 26,
    "say": "Add 100 to each number and look for a 9 in the hundreds.",
    "ask": "Which numbers change the thousands digit?",
    "look_for": {
@@ -236,12 +209,39 @@
    }
   },
   {
-   "n": 27,
-   "say": "100 less changes the hundreds digit, from 9 to 8.",
-   "ask": "What is 100 less than 83,950?",
+   "n": 24,
+   "say": "1,000 lives in the thousands, and 9 thousands and 1 more make 10 thousands.",
+   "ask": "Which number is 1,000 more than 69,300?",
    "look_for": {
-    "right": "83,850",
-    "mistake": "Writes 83,940: takes 1 from the tens, not the hundreds."
+    "right": "c) 70,300",
+    "mistake": "Picks a) 69,400: adds 100, not 1,000."
+   }
+  },
+  {
+   "n": 25,
+   "say": "There are 0 hundreds, so we exchange 1 thousand for 10 hundreds.",
+   "ask": "What is 100 less than 5,038?",
+   "look_for": {
+    "right": "False. 4,938",
+    "mistake": "Agrees with Khalid: writes 9 hundreds but does not take 1 from the thousands."
+   }
+  },
+  {
+   "n": 26,
+   "say": "10,000 lives in the ten thousands, so only that digit changes.",
+   "ask": "What are 10,000 more and 10,000 less than 64,309?",
+   "look_for": {
+    "right": "74,309; 54,309",
+    "mistake": "Changes the thousands: writes 65,309 and 63,309."
+   }
+  },
+  {
+   "n": 27,
+   "say": "100 more makes 10 hundreds, so we exchange more than once.",
+   "ask": "What is 100 more than 199,950?",
+   "look_for": {
+    "right": "200,050",
+    "mistake": "Does not exchange: writes 1,991,050."
    }
   },
   {

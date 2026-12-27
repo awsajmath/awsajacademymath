@@ -183,20 +183,20 @@
   },
   {
    "n": 21,
-   "say": "Yousef says 30 sevenths = 3 and 9 sevenths.",
-   "ask": "Can 9 sevenths make another whole?",
-   "look_for": {
-    "right": "No. 4 r 2, so 4 and 2 sevenths.",
-    "mistake": "Says Yousef is finished: leaves a fraction bigger than 1."
-   }
-  },
-  {
-   "n": 22,
    "say": "Each full bar is 1 whole.",
    "ask": "What size are the parts?",
    "look_for": {
     "right": "3 and 2 thirds",
     "mistake": "Writes 3 and 2 elevenths: changes the denominator."
+   }
+  },
+  {
+   "n": 22,
+   "say": "Yousef says 30 sevenths = 3 and 9 sevenths.",
+   "ask": "Can 9 sevenths make another whole?",
+   "look_for": {
+    "right": "No. 4 r 2, so 4 and 2 sevenths.",
+    "mistake": "Says Yousef is finished: leaves a fraction bigger than 1."
    }
   },
   {

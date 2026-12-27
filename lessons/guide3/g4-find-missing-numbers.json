@@ -183,15 +183,6 @@
   },
   {
    "n": 21,
-   "say": "Find both totals and compare them.",
-   "ask": "Is Maryam right?",
-   "look_for": {
-    "right": "No. 62 + 45 = 107, not 113. It is 62 + 51.",
-    "mistake": "Agrees with Maryam: moves both numbers down 3."
-   }
-  },
-  {
-   "n": 22,
    "say": "Look at how 53 changes, then change 28 the opposite way.",
    "ask": "What is 53 + 28 = 50 + □?",
    "look_for": {
@@ -200,12 +191,21 @@
    }
   },
   {
-   "n": 23,
+   "n": 22,
    "say": "Minus sign means a difference, so move both the same way.",
    "ask": "What is 75 − 39 = 76 − □?",
    "look_for": {
     "right": "40",
     "mistake": "Writes 38: moves the numbers opposite ways."
+   }
+  },
+  {
+   "n": 23,
+   "say": "Find both totals and compare them.",
+   "ask": "Is Maryam right?",
+   "look_for": {
+    "right": "No. 62 + 45 = 107, not 113. It is 62 + 51.",
+    "mistake": "Agrees with Maryam: moves both numbers down 3."
    }
   },
   {

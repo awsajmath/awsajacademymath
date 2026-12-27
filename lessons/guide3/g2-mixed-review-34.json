@@ -1,0 +1,95 @@
+{
+ "slug": "g2-mixed-review-34",
+ "slides": [
+  {
+   "n": 1,
+   "say": "Today we solve 8 new problems from 4 old lessons.",
+   "ask": "What do we do first with a new problem?",
+   "look_for": {
+    "right": "We read it and say what we need to find.",
+    "mistake": "Adds the numbers before reading."
+   }
+  },
+  {
+   "n": 2,
+   "say": "We need to find 280 + 50.",
+   "ask": "How far is the next hundred?",
+   "look_for": {
+    "right": "330",
+    "mistake": "Stops at 300: forgets to jump 30 more."
+   }
+  },
+  {
+   "n": 3,
+   "say": "We need to find how many seconds there are.",
+   "ask": "How many seconds are in 1 minute?",
+   "look_for": {
+    "right": "140 seconds",
+    "mistake": "Writes 22: adds 2 + 20."
+   }
+  },
+  {
+   "n": 4,
+   "say": "We need to find how many stars are in each group.",
+   "ask": "How many groups do we make?",
+   "look_for": {
+    "right": "4 stars",
+    "mistake": "Subtracts: 20 − 5 = 15."
+   }
+  },
+  {
+   "n": 5,
+   "say": "We need to find about how much 62 + 29 is.",
+   "ask": "Do we need the exact answer?",
+   "look_for": {
+    "right": "60 + 30 = 90",
+    "mistake": "Works out the exact answer: 62 + 29 = 91."
+   }
+  },
+  {
+   "n": 6,
+   "say": "We need to find about how much 78 − 41 is.",
+   "ask": "Do we need the exact answer?",
+   "look_for": {
+    "right": "80 − 40 = 40",
+    "mistake": "Works out the exact answer: 78 − 41 = 37."
+   }
+  },
+  {
+   "n": 7,
+   "say": "We need to find 460 + 70.",
+   "ask": "How far is the next hundred?",
+   "look_for": {
+    "right": "530",
+    "mistake": "Stops at 500: forgets to jump 30 more."
+   }
+  },
+  {
+   "n": 8,
+   "say": "We need to find how many seconds there are.",
+   "ask": "How many seconds are in 1 minute?",
+   "look_for": {
+    "right": "96 seconds",
+    "mistake": "Writes 37: adds 1 + 36."
+   }
+  },
+  {
+   "n": 9,
+   "say": "We need to find how many counters are in each group.",
+   "ask": "How many groups do we make?",
+   "look_for": {
+    "right": "8 counters",
+    "mistake": "Subtracts: 16 − 2 = 14."
+   }
+  },
+  {
+   "n": 10,
+   "say": "Check your work and fix 1 problem with a colored pen.",
+   "ask": "Which problem was hard for you?",
+   "look_for": {
+    "right": "5: 80 − 40 = 40 · 6: 530 · 7: 96 seconds · 8: 8 counters",
+    "mistake": "Misses 2 problems from the same old lesson: teach that lesson again."
+   }
+  }
+ ]
+}

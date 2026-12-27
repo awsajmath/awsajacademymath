@@ -174,20 +174,20 @@
   },
   {
    "n": 20,
+   "say": "Half a circle is half the key.",
+   "ask": "What is half of 10?",
+   "look_for": {
+    "right": "15 (10 and half of 10)",
+    "mistake": "Writes 11, counting the half circle as 1."
+   }
+  },
+  {
+   "n": 21,
    "say": "Read both half circles.",
    "ask": "What is 25 − 15?",
    "look_for": {
     "right": "25 − 15 = 10 more",
     "mistake": "Writes 1: finds the gap in circles, not children."
-   }
-  },
-  {
-   "n": 21,
-   "say": "Always read the key.",
-   "ask": "What is 1 symbol worth?",
-   "look_for": {
-    "right": "No. 1 symbol = 2 big cats: 2, 4, 6, 8 tigers.",
-    "mistake": "Agrees with Esraa that 4 symbols are 4 tigers."
    }
   },
   {
@@ -210,11 +210,11 @@
   },
   {
    "n": 24,
-   "say": "Half a circle is half the key.",
-   "ask": "What is half of 10?",
+   "say": "Always read the key.",
+   "ask": "What is 1 symbol worth?",
    "look_for": {
-    "right": "15 (10 and half of 10)",
-    "mistake": "Writes 11, counting the half circle as 1."
+    "right": "No. 1 symbol = 2 big cats: 2, 4, 6, 8 tigers.",
+    "mistake": "Agrees with Esraa that 4 symbols are 4 tigers."
    }
   },
   {

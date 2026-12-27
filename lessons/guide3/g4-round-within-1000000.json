@@ -201,6 +201,15 @@
   },
   {
    "n": 23,
+   "say": "A number rounded to 1,000 ends in 000.",
+   "ask": "What does 46,538 round to?",
+   "look_for": {
+    "right": "c) 47,000",
+    "mistake": "Circles a) 46,500: keeps the hundreds digit."
+   }
+  },
+  {
+   "n": 24,
    "say": "Look one column to the right for each place.",
    "ask": "What is 432,442 to each place?",
    "look_for": {
@@ -209,7 +218,7 @@
    }
   },
   {
-   "n": 24,
+   "n": 25,
    "say": "350,000 is halfway, so it rounds up.",
    "ask": "Which number rounds to 300,000?",
    "look_for": {
@@ -218,21 +227,12 @@
    }
   },
   {
-   "n": 25,
+   "n": 26,
    "say": "Find the digit that decides each one.",
    "ask": "Which sentence is true?",
    "look_for": {
     "right": "True; False (800,000)",
     "mistake": "Circles True for both because of the 9s."
-   }
-  },
-  {
-   "n": 26,
-   "say": "Look at the ten thousands digit.",
-   "ask": "What is halfway between 600,000 and 700,000?",
-   "look_for": {
-    "right": "0, 1, 2, 3 and 4. 653,000 rounds to 700,000.",
-    "mistake": "Writes 5, but 653,000 rounds up to 700,000."
    }
   },
   {
@@ -246,11 +246,11 @@
   },
   {
    "n": 28,
-   "say": "A number rounded to 1,000 ends in 000.",
-   "ask": "What does 46,538 round to?",
+   "say": "Look at the ten thousands digit.",
+   "ask": "What is halfway between 600,000 and 700,000?",
    "look_for": {
-    "right": "c) 47,000",
-    "mistake": "Circles a) 46,500: keeps the hundreds digit."
+    "right": "0, 1, 2, 3 and 4. 653,000 rounds to 700,000.",
+    "mistake": "Writes 5, but 653,000 rounds up to 700,000."
    }
   },
   {

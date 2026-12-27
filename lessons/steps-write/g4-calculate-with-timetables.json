@@ -294,8 +294,9 @@
   "say": [
    "The Park time",
    "is between the other 2 times.",
-   "School 08:10 Park",
-   "08:40 Library 09:25"
+   "School 08:10",
+   "Park 08:40",
+   "Library 09:25"
   ],
   "answer": "School 08:10 Park 08:40 Library 09:25. Check: School to Library is 1 h 15 min.",
   "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["School 08:10 Park ? Library ?"]}]], "write": [{"k": "eq", "rows": ["School 08:10 Park ? Library ?"]}, {"k": "eq", "rows": ["School 08:10 Park ? Library 09:25"]}, {"k": "eq", "rows": ["School 08:10 Park 08:40 Library 09:25"]}, {"k": "eq", "rows": ["School 08:10 Park 08:40 Library 09:25"]}]}

@@ -1,0 +1,95 @@
+{
+ "slug": "k-mixed-review-19",
+ "slides": [
+  {
+   "n": 1,
+   "say": "Today we solve 8 new problems from 4 old lessons.",
+   "ask": "What do we do first?",
+   "look_for": {
+    "right": "We read it and say what we need to find.",
+    "mistake": "Adds the numbers before reading."
+   }
+  },
+  {
+   "n": 2,
+   "say": "We need to find the missing bond to 6.",
+   "ask": "What changes in each row?",
+   "look_for": {
+    "right": "4 and 2",
+    "mistake": "Does not look at the row above."
+   }
+  },
+  {
+   "n": 3,
+   "say": "We need to find how many tens and what number.",
+   "ask": "How many are in each group?",
+   "look_for": {
+    "right": "7 tens = 70",
+    "mistake": "Writes 7 for the number: counts tens as ones."
+   }
+  },
+  {
+   "n": 4,
+   "say": "We need to find which number 38 is closer to.",
+   "ask": "What number is halfway?",
+   "look_for": {
+    "right": "40",
+    "mistake": "Circles 30: does not look for halfway."
+   }
+  },
+  {
+   "n": 5,
+   "say": "We need to find the name of the turn.",
+   "ask": "Where does the arrow start?",
+   "look_for": {
+    "right": "half turn",
+    "mistake": "Says quarter turn."
+   }
+  },
+  {
+   "n": 6,
+   "say": "We need to find how many tens and what number.",
+   "ask": "How many are in each group?",
+   "look_for": {
+    "right": "9 tens = 90",
+    "mistake": "Writes 9 for the number: counts tens as ones."
+   }
+  },
+  {
+   "n": 7,
+   "say": "We need to find the name of the turn.",
+   "ask": "Where does the arrow start?",
+   "look_for": {
+    "right": "quarter turn",
+    "mistake": "Says half turn."
+   }
+  },
+  {
+   "n": 8,
+   "say": "We need to find the missing bond to 9.",
+   "ask": "What changes in each row?",
+   "look_for": {
+    "right": "5 and 4",
+    "mistake": "Does not look at the row above."
+   }
+  },
+  {
+   "n": 9,
+   "say": "We need to find which number 42 is closer to.",
+   "ask": "What number is halfway?",
+   "look_for": {
+    "right": "40",
+    "mistake": "Circles 50: does not look for halfway."
+   }
+  },
+  {
+   "n": 10,
+   "say": "Check your work and fix 1 problem in color.",
+   "ask": "Which problem was hard for you?",
+   "look_for": {
+    "right": "5: 9 tens = 90 · 6: quarter turn · 7: 5 and 4 · 8: 40",
+    "mistake": "Misses 2 problems from the same old lesson: teach that lesson again."
+   }
+  }
+ ]
+}

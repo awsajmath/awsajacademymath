@@ -192,20 +192,20 @@
   },
   {
    "n": 22,
-   "say": "Noor says 8 ninths − 2 ninths = 6 over 0.",
-   "ask": "Is Noor right?",
-   "look_for": {
-    "right": "No: the answer is 6 ninths.",
-    "mistake": "Agrees with Noor and subtracts the denominators."
-   }
-  },
-  {
-   "n": 23,
    "say": "Shade 7 parts, then cross out 4.",
    "ask": "How many ninths are left?",
    "look_for": {
     "right": "3 ninths",
     "mistake": "Writes 7 ninths: crosses out parts that are not shaded."
+   }
+  },
+  {
+   "n": 23,
+   "say": "Noor says 8 ninths − 2 ninths = 6 over 0.",
+   "ask": "Is Noor right?",
+   "look_for": {
+    "right": "No: the answer is 6 ninths.",
+    "mistake": "Agrees with Noor and subtracts the denominators."
    }
   },
   {

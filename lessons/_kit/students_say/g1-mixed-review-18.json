@@ -1,0 +1,13 @@
+{
+ "slug": "g1-mixed-review-18",
+ "scripts": {
+  "43572996f9": "Look at the tens first. / More tens is a greater number. | 85 is greater than [58].",
+  "e86947165e": "9 and 5 make 14. / The other side is 14 too. | The missing number is [4].",
+  "8b98068da0": "Up, right, down. / Turn 1 more time: left. | The answer is arrow [A].",
+  "4ba34dbaa6": "Get to 10 first. / Then take away 5 more. | 13 − 8 = [5].",
+  "6ea1996528": "Right, left, right, left, right. / After right comes left. | The answer is arrow [C].",
+  "70dbb95cf4": "Look at the tens first. / Same tens? Look at the ones. | [35] is equal to [35].",
+  "a0cd464682": "Get to 10 first. / Then take away 4 more. | 11 − 5 = [6].",
+  "1f811f268b": "7 and 6 make 13. / The other side is 13 too. | The missing number is [5]."
+ }
+}

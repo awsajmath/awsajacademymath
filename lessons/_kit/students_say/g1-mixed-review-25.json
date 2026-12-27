@@ -1,0 +1,13 @@
+{
+ "slug": "g1-mixed-review-25",
+ "scripts": {
+  "601df08d68": "There are 5 tens. / There are 4 ones. | The number is [54].",
+  "e6f47e1a30": "The whole is 13. / One part is 8. | The other part is [5].",
+  "95e33cceff": "Count the sides. / We want 4 sides. | Circle [A] and [C].",
+  "a68f3e2362": "The long hand is at 12. / The short hand tells the hour. | It is [4] o’clock.",
+  "fd45c86961": "The long hand is at 6. / The short hand tells the hour. | It is half past [8].",
+  "2e6aee9eda": "Count the sides. / We want 3 sides. | Circle [B] and [C].",
+  "b619e9d63d": "There are 3 tens. / There are 6 ones. | The number is [36].",
+  "7c978b313c": "The whole is missing. / Put the 2 parts together. | The whole is [12]."
+ }
+}

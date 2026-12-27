@@ -159,7 +159,7 @@
    "say": "Break 1 ten into 10 ones.",
    "ask": "What happens to the ones when you break 1 ten?",
    "look_for": {
-    "right": "4 tens and 3 ones · 3 tens and 13 ones · 1 tens and 33 ones. 2 tens and 23 ones works too.",
+    "right": "4 tens and 3 ones · 3 tens and 13 ones · 2 tens and 23 ones. 1 ten and 33 ones works too.",
     "mistake": "Takes away 1 ten but does not add 10 ones."
    }
   },
@@ -168,7 +168,7 @@
    "say": "Let's check your You Do answers.",
    "ask": "What goes with 40 to make 52?",
    "look_for": {
-    "right": "1: 40 and 6 · 2: 70 and 2 · 3: 12 · 4: 4 tens and 3 ones · 3 tens and 13 ones · 1 tens and 33 ones. 2 tens and 23 ones works too.",
+    "right": "1: 40 and 6 · 2: 70 and 2 · 3: 12 · 4: 4 tens and 3 ones · 3 tens and 13 ones · 2 tens and 23 ones. 1 ten and 33 ones works too.",
     "mistake": "Writes 2 for 3: uses the ones of 52. 40 + 12 = 52."
    }
   },
@@ -201,6 +201,15 @@
   },
   {
    "n": 23,
+   "say": "Find the tens and the ones in 39.",
+   "ask": "What are the parts of 39?",
+   "look_for": {
+    "right": "30 and 9",
+    "mistake": "Writes 3 and 9: gives the digits, not 30 and 9."
+   }
+  },
+  {
+   "n": 24,
    "say": "58 is 5 tens and 8 ones.",
    "ask": "Which is the same as 58?",
    "look_for": {
@@ -209,21 +218,12 @@
    }
   },
   {
-   "n": 24,
+   "n": 25,
    "say": "Break 1 ten into 10 ones to start.",
    "ask": "What is 62 = 50 + what?",
    "look_for": {
     "right": "12; 30",
     "mistake": "Writes 2: keeps the old ones, but 50 + 2 is 52."
-   }
-  },
-  {
-   "n": 25,
-   "say": "15 is 1 ten and 5 ones.",
-   "ask": "What is 30 and 1 more ten?",
-   "look_for": {
-    "right": "45 = 30 + 15 · 65 = 50 + 15 · 25 = 10 + 15. All the wholes have 5 ones: 25, 35, 45 and more.",
-    "mistake": "Forgets the ten in 15: 30 + 15 = 35."
    }
   },
   {
@@ -237,29 +237,29 @@
   },
   {
    "n": 27,
-   "say": "Find the tens and the ones in 39.",
-   "ask": "What are the parts of 39?",
-   "look_for": {
-    "right": "30 and 9",
-    "mistake": "Writes 3 and 9: gives the digits, not 30 and 9."
-   }
-  },
-  {
-   "n": 28,
-   "say": "16 ones is 1 ten and 6 ones.",
-   "ask": "What do 1 ten and 16 ones make?",
-   "look_for": {
-    "right": "1 ten and 16 ones make 26: 16 ones is 1 ten and 6 ones",
-    "mistake": "Says 17: counts the ten as 1 one."
-   }
-  },
-  {
-   "n": 29,
    "say": "Add the two parts and check they make 45.",
    "ask": "Is 45 = 20 + 15 true?",
    "look_for": {
     "right": "True; False (35); True",
     "mistake": "Circles True for 45 = 20 + 15: sees the 5s match and does not add."
+   }
+  },
+  {
+   "n": 28,
+   "say": "15 is 1 ten and 5 ones.",
+   "ask": "What is 30 and 1 more ten?",
+   "look_for": {
+    "right": "45 = 30 + 15 · 65 = 50 + 15 · 25 = 10 + 15. All the wholes have 5 ones: 25, 35, 45 and more.",
+    "mistake": "Forgets the ten in 15: 30 + 15 = 35."
+   }
+  },
+  {
+   "n": 29,
+   "say": "16 ones is 1 ten and 6 ones.",
+   "ask": "What do 1 ten and 16 ones make?",
+   "look_for": {
+    "right": "1 ten and 16 ones make 26: 16 ones is 1 ten and 6 ones",
+    "mistake": "Says 17: counts the ten as 1 one."
    }
   }
  ]

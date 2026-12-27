@@ -1,0 +1,95 @@
+{
+ "slug": "g2-mixed-review-23",
+ "slides": [
+  {
+   "n": 1,
+   "say": "Today we solve 8 new problems from 4 old lessons.",
+   "ask": "What do we do first with a new problem?",
+   "look_for": {
+    "right": "We read it and say what we need to find.",
+    "mistake": "Adds the numbers before reading."
+   }
+  },
+  {
+   "n": 2,
+   "say": "We need to find the missing part of 648.",
+   "ask": "Which part is missing: hundreds, tens or ones?",
+   "look_for": {
+    "right": "40",
+    "mistake": "Writes 4: 4 tens is 40, not 4."
+   }
+  },
+  {
+   "n": 3,
+   "say": "We need to find how many apples there are.",
+   "ask": "Are the groups equal?",
+   "look_for": {
+    "right": "4 groups of 4 = 16",
+    "mistake": "Writes 8: adds 4 + 4."
+   }
+  },
+  {
+   "n": 4,
+   "say": "We need to find 246 + 38.",
+   "ask": "Which column is first?",
+   "look_for": {
+    "right": "284",
+    "mistake": "Forgets the exchanged 1: 274."
+   }
+  },
+  {
+   "n": 5,
+   "say": "We need to find the length of the pencil.",
+   "ask": "Where does it start on the ruler?",
+   "look_for": {
+    "right": "8 inches",
+    "mistake": "Writes 9: counts the marks, not the spaces."
+   }
+  },
+  {
+   "n": 6,
+   "say": "We need to find how many dates there are.",
+   "ask": "Are the groups equal?",
+   "look_for": {
+    "right": "2 groups of 5 = 10",
+    "mistake": "Writes 7: adds 2 + 5."
+   }
+  },
+  {
+   "n": 7,
+   "say": "We need to find the value of the 7 in 274.",
+   "ask": "Which column is the 7 in?",
+   "look_for": {
+    "right": "70",
+    "mistake": "Picks 7: does not look at the column."
+   }
+  },
+  {
+   "n": 8,
+   "say": "We need to find the length of the ribbon.",
+   "ask": "Where does it start on the ruler?",
+   "look_for": {
+    "right": "5 inches",
+    "mistake": "Writes 7: reads only the end."
+   }
+  },
+  {
+   "n": 9,
+   "say": "We need to find how many stamps Ali has now.",
+   "ask": "Do we put together or take away?",
+   "look_for": {
+    "right": "416 stamps",
+    "mistake": "Forgets the exchanged 1: 316."
+   }
+  },
+  {
+   "n": 10,
+   "say": "Check your work and fix 1 problem with a colored pen.",
+   "ask": "Which problem was hard for you?",
+   "look_for": {
+    "right": "5: 2 groups of 5 = 10 · 6: 70 · 7: 5 inches · 8: 416 stamps",
+    "mistake": "Misses 2 problems from the same old lesson: teach that lesson again."
+   }
+  }
+ ]
+}

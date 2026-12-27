@@ -1,0 +1,444 @@
+{
+ "wedo-0": {
+  "goal": "We find: how many frogs are left.",
+  "steps": [
+   "First there are 7. Take away 3.",
+   "7 − 3 = 4. 4 frogs are left."
+  ],
+  "why": "When some go away, we subtract.",
+  "say": [
+   "Start with 7.",
+   "Take away 3.",
+   "7 take away 3 is 4."
+  ],
+  "answer": "7 take away 3 is 4.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   [
+    {
+     "k": "own",
+     "marks": [
+      [
+       "t",
+       41,
+       41,
+       "1",
+       "r",
+       28
+      ],
+      [
+       "t",
+       117,
+       41,
+       "2",
+       "r",
+       28
+      ],
+      [
+       "t",
+       193,
+       41,
+       "3",
+       "r",
+       28
+      ],
+      [
+       "t",
+       269,
+       41,
+       "4",
+       "r",
+       28
+      ]
+     ],
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "7 − 3 = [4]"
+     ]
+    }
+   ]
+  ]
+ },
+ "wedo-1": {
+  "asks": {"n": 2, "0": "Do the numbers get smaller?"},
+  "goal": "We find: the missing numbers.",
+  "steps": [
+   "Start at 9. Count back.",
+   "After 8 we say 7. The missing numbers are 7, 6, 5."
+  ],
+  "why": "Counting back goes down 1 each time.",
+  "say": [
+   "Start at 9.",
+   "Count back.",
+   "The missing numbers are 7, 6, 5."
+  ],
+  "answer": "The missing numbers are 7, 6, 5.",
+  "keep": [
+   {
+    "k": "own",
+    "marks": [
+     [
+      "ring",
+      2,
+      2,
+      152,
+      78,
+      "y"
+     ]
+    ]
+   },
+   {
+    "k": "own",
+    "marks": [
+     [
+      "t",
+      189,
+      41,
+      "7",
+      "b",
+      65
+     ],
+     [
+      "t",
+      263,
+      41,
+      "6",
+      "b",
+      65
+     ],
+     [
+      "t",
+      337,
+      41,
+      "5",
+      "b",
+      65
+     ]
+    ]
+   }
+  ]
+ },
+ "wedo-2": {
+  "asks": {"n": 2, "1": "Does one side have more?"},
+  "goal": "We find: the sign between 5 and 5.",
+  "steps": [
+   "Look at the 2 numbers: 5 and 5.",
+   "5 is equal to 5. Write =."
+  ],
+  "why": "The = sign means the 2 sides are the same.",
+  "say": [
+   "Count each side.",
+   "The 2 sides are the same.",
+   "5 is equal to 5."
+  ],
+  "answer": "5 is equal to 5.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   {
+    "k": "own",
+    "marks": [
+     [
+      "t",
+      170,
+      224,
+      "=",
+      "b",
+      68.3
+     ]
+    ]
+   }
+  ]
+ },
+ "wedo-3": {
+  "asks": {"n": 2, "0": "Where do we start?"},
+  "goal": "We find: where the star is.",
+  "steps": [
+   "Put a finger on the ball.",
+   "Go left to the star. The star is to the left."
+  ],
+  "why": "We start at the ball.",
+  "say": [
+   "Start at the ball.",
+   "Go to the star.",
+   "It is to the left."
+  ],
+  "answer": "It is to the left.",
+  "keep": [
+   {
+    "k": "own",
+    "marks": [
+     [
+      "ring",
+      346,
+      10,
+      72,
+      72,
+      "y"
+     ]
+    ]
+   },
+   [
+    {
+     "k": "own",
+     "marks": [
+      [
+       "ring",
+       346,
+       10,
+       72,
+       72,
+       "y"
+      ],
+      [
+       "arrow",
+       344,
+       46,
+       166,
+       46,
+       "r"
+      ]
+     ],
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "to the [left]"
+     ]
+    }
+   ]
+  ]
+ },
+ "youdo-0": {
+  "asks": {"n": 2, "0": "Where do we start?"},
+  "goal": "We find: where the cat is.",
+  "steps": [
+   "Put a finger on the dog.",
+   "Go right to the cat. The cat is to the right."
+  ],
+  "why": "We start at the dog.",
+  "say": [
+   "Start at the dog.",
+   "Go to the cat.",
+   "It is to the right."
+  ],
+  "answer": "It is to the right.",
+  "keep": [
+   {
+    "k": "own",
+    "marks": [
+     [
+      "ring",
+      178,
+      10,
+      72,
+      72,
+      "y"
+     ]
+    ]
+   },
+   [
+    {
+     "k": "own",
+     "marks": [
+      [
+       "ring",
+       178,
+       10,
+       72,
+       72,
+       "y"
+      ],
+      [
+       "arrow",
+       252,
+       46,
+       430,
+       46,
+       "r"
+      ]
+     ],
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "to the [right]"
+     ]
+    }
+   ]
+  ]
+ },
+ "youdo-1": {
+  "asks": {"n": 2, "1": "Which side has more?"},
+  "goal": "We find: the sign between 8 and 4.",
+  "steps": [
+   "Look at the 2 numbers: 8 and 4.",
+   "8 is greater than 4. Write >."
+  ],
+  "why": "The open side of the sign is next to the greater number.",
+  "say": [
+   "Count each side.",
+   "The open side goes to the greater.",
+   "8 is greater than 4."
+  ],
+  "answer": "8 is greater than 4.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   {
+    "k": "own",
+    "marks": [
+     [
+      "t",
+      250,
+      236,
+      ">",
+      "b",
+      56.8
+     ]
+    ]
+   }
+  ]
+ },
+ "youdo-2": {
+  "asks": {"n": 2, "0": "Do the numbers get smaller?"},
+  "goal": "We find: the missing numbers.",
+  "steps": [
+   "Start at 7. Count back.",
+   "After 6 we say 5. The missing numbers are 5, 4, 2."
+  ],
+  "why": "Counting back goes down 1 each time.",
+  "say": [
+   "Start at 7.",
+   "Count back.",
+   "The missing numbers are 5, 4, 2."
+  ],
+  "answer": "The missing numbers are 5, 4, 2.",
+  "keep": [
+   {
+    "k": "own",
+    "marks": [
+     [
+      "ring",
+      2,
+      2,
+      152,
+      78,
+      "y"
+     ]
+    ]
+   },
+   {
+    "k": "own",
+    "marks": [
+     [
+      "t",
+      189,
+      41,
+      "5",
+      "b",
+      65
+     ],
+     [
+      "t",
+      263,
+      41,
+      "4",
+      "b",
+      65
+     ],
+     [
+      "t",
+      411,
+      41,
+      "2",
+      "b",
+      65
+     ]
+    ]
+   }
+  ]
+ },
+ "youdo-3": {
+  "goal": "We find: how many pears are left.",
+  "steps": [
+   "First there are 10. Take away 5.",
+   "10 − 5 = 5. 5 pears are left."
+  ],
+  "why": "When some go away, we subtract.",
+  "say": [
+   "Start with 10.",
+   "Take away 5.",
+   "10 take away 5 is 5."
+  ],
+  "answer": "10 take away 5 is 5.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   [
+    {
+     "k": "own",
+     "marks": [
+      [
+       "t",
+       41,
+       41,
+       "1",
+       "r",
+       28
+      ],
+      [
+       "t",
+       117,
+       41,
+       "2",
+       "r",
+       28
+      ],
+      [
+       "t",
+       193,
+       41,
+       "3",
+       "r",
+       28
+      ],
+      [
+       "t",
+       269,
+       41,
+       "4",
+       "r",
+       28
+      ],
+      [
+       "t",
+       345,
+       41,
+       "5",
+       "r",
+       28
+      ]
+     ],
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "10 − 5 = [5]"
+     ]
+    }
+   ]
+  ]
+ }
+}

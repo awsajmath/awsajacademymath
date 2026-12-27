@@ -421,10 +421,10 @@
   "why": "All the parts together make 1 whole.",
   "say": [
    "4 fourths make 1 whole pizza.",
-   "olives: 1 fourths no olives: 3 fourths"
+   "olives: 1 fourth no olives: 3 fourths"
   ],
-  "answer": "Olives: 1 fourths no olives: 3 fourths · olives: 2 fourths no olives: 2 fourths · olives: 3 fourths no olives: 1 fourths. If all 4 fourths have olives, 0 have no olives.",
-  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["olives: ? fourths no olives: ? fourths"]}]], "write": [{"k": "eq", "rows": ["olives: ? fourths no olives: ? fourths"]}, {"k": "eq", "rows": ["olives: 1 fourths no olives: ? fourths"]}, {"k": "eq", "rows": ["olives: 1 fourths no olives: 3 fourths"]}, {"k": "eq", "rows": ["olives: 1 fourths no olives: 3 fourths", "olives: 2 fourths no olives: 2 fourths", "olives: 3 fourths no olives: 1 fourths"]}]}
+  "answer": "Olives: 1 fourths no olives: 3 fourths · olives: 2 fourths no olives: 2 fourths · olives: 3 fourths no olives: 1 fourth. If all 4 fourths have olives, 0 have no olives.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["olives: ? fourths no olives: ? fourths"]}]], "write": [{"k": "eq", "rows": ["olives: ? fourths no olives: ? fourths"]}, {"k": "eq", "rows": ["olives: 1 fourth no olives: ? fourths"]}, {"k": "eq", "rows": ["olives: 1 fourth no olives: 3 fourths"]}, {"k": "eq", "rows": ["olives: 1 fourth no olives: 3 fourths", "olives: 2 fourths no olives: 2 fourths", "olives: 3 fourths no olives: 1 fourth"]}]}
  },
  "youdo-7": {
   "asks": {"n": 4, "2": "4 of 4 parts are shaded. Is any part white?"},

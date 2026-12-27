@@ -183,6 +183,15 @@
   },
   {
    "n": 21,
+   "say": "2 tickets is half of 4 tickets.",
+   "ask": "What do 2 tickets cost?",
+   "look_for": {
+    "right": "QR 10",
+    "mistake": "Writing QR 18 by taking away 2."
+   }
+  },
+  {
+   "n": 22,
    "say": "Find the crayons in 1 box first.",
    "ask": "How many crayons are in 7 boxes?",
    "look_for": {
@@ -191,21 +200,12 @@
    }
   },
   {
-   "n": 22,
+   "n": 23,
    "say": "4 erasers is a third of 12 erasers.",
    "ask": "What do 4 erasers cost?",
    "look_for": {
     "right": "d) QR 2",
     "mistake": "Chooses a) QR 3: halves QR 6, but 4 erasers are a third of 12."
-   }
-  },
-  {
-   "n": 23,
-   "say": "2 tickets is half of 4 tickets.",
-   "ask": "What do 2 tickets cost?",
-   "look_for": {
-    "right": "QR 10",
-    "mistake": "Writing QR 18 by taking away 2."
    }
   },
   {

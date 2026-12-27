@@ -192,11 +192,11 @@
   },
   {
    "n": 22,
-   "say": "Pick the groups of 10 first.",
-   "ask": "How many groups of 10 make 60?",
+   "say": "Count the groups in tens.",
+   "ask": "How many groups of 10 are there?",
    "look_for": {
-    "right": "6 groups of 10 and 8 more is 68 · 8 groups of 10 and 4 more is 84. 64 and 86 also work. 46 and 48 are too small.",
-    "mistake": "Puts 4 for the groups of 10. That is only 40."
+    "right": "5 groups of 10 and 8 more. 58.",
+    "mistake": "Writes 13, adding 5 and 8."
    }
   },
   {
@@ -219,20 +219,20 @@
   },
   {
    "n": 25,
-   "say": "Check if the last row is full.",
-   "ask": "How many full rows of 10 are there?",
+   "say": "Count in tens.",
+   "ask": "How many is 8 groups of 10?",
    "look_for": {
-    "right": "56",
-    "mistake": "Counts the last row as 10."
+    "right": "True. False: 8 groups of 10 is 80.",
+    "mistake": "Says True for 8 groups of 10 is 18."
    }
   },
   {
    "n": 26,
-   "say": "Count the groups in tens.",
-   "ask": "How many groups of 10 are there?",
+   "say": "Pick the groups of 10 first.",
+   "ask": "How many groups of 10 make 60?",
    "look_for": {
-    "right": "5 groups of 10 and 8 more. 58.",
-    "mistake": "Writes 13, adding 5 and 8."
+    "right": "6 groups of 10 and 8 more is 68 · 8 groups of 10 and 4 more is 84. 64 and 86 also work. 46 and 48 are too small.",
+    "mistake": "Puts 4 for the groups of 10. That is only 40."
    }
   },
   {
@@ -246,11 +246,11 @@
   },
   {
    "n": 28,
-   "say": "Count in tens.",
-   "ask": "How many is 8 groups of 10?",
+   "say": "Check if the last row is full.",
+   "ask": "How many full rows of 10 are there?",
    "look_for": {
-    "right": "True. False: 8 groups of 10 is 80.",
-    "mistake": "Says True for 8 groups of 10 is 18."
+    "right": "56",
+    "mistake": "Counts the last row as 10."
    }
   },
   {

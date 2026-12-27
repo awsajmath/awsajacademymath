@@ -174,15 +174,6 @@
   },
   {
    "n": 20,
-   "say": "Look at the part each child colors.",
-   "ask": "Can a fourth be any of the 4 parts?",
-   "look_for": {
-    "right": "Yes. Any 1 of the 4 equal parts is a fourth.",
-    "mistake": "Says only one of them is right."
-   }
-  },
-  {
-   "n": 21,
    "say": "Check the size of each part, then count the shaded part.",
    "ask": "Are the 4 parts equal?",
    "look_for": {
@@ -191,7 +182,7 @@
    }
   },
   {
-   "n": 22,
+   "n": 21,
    "say": "Count the parts first.",
    "ask": "How many equal parts are there?",
    "look_for": {
@@ -200,34 +191,7 @@
    }
   },
   {
-   "n": 23,
-   "say": "Check if part of it or all of it is shaded.",
-   "ask": "Is all of it shaded?",
-   "look_for": {
-    "right": "D. one whole",
-    "mistake": "Circles one fourth: sees 4 parts and says fourth."
-   }
-  },
-  {
-   "n": 24,
-   "say": "Make the 4 parts the same size.",
-   "ask": "How many lines do you draw?",
-   "look_for": {
-    "right": "2 lines (or 3 lines down): 4 equal parts, 1 colored.",
-    "mistake": "Draws 4 lines and makes 5 parts."
-   }
-  },
-  {
-   "n": 25,
-   "say": "Check the size of each part.",
-   "ask": "Are the parts the same size?",
-   "look_for": {
-    "right": "No. The parts are not equal.",
-    "mistake": "Agrees with Laith because there are 4 parts."
-   }
-  },
-  {
-   "n": 26,
+   "n": 22,
    "say": "The parts must be equal.",
    "ask": "Are the 4 parts the same size?",
    "look_for": {
@@ -236,12 +200,48 @@
    }
   },
   {
-   "n": 27,
+   "n": 23,
    "say": "Count the parts, then the shaded parts.",
    "ask": "How many parts are shaded?",
    "look_for": {
     "right": "C. one fourth",
     "mistake": "Circles one half: thinks any 1 shaded part is a half."
+   }
+  },
+  {
+   "n": 24,
+   "say": "Look at the part each child colors.",
+   "ask": "Can a fourth be any of the 4 parts?",
+   "look_for": {
+    "right": "Yes. Any 1 of the 4 equal parts is a fourth.",
+    "mistake": "Says only one of them is right."
+   }
+  },
+  {
+   "n": 25,
+   "say": "Check if part of it or all of it is shaded.",
+   "ask": "Is all of it shaded?",
+   "look_for": {
+    "right": "D. one whole",
+    "mistake": "Circles one fourth: sees 4 parts and says fourth."
+   }
+  },
+  {
+   "n": 26,
+   "say": "Make the 4 parts the same size.",
+   "ask": "How many lines do you draw?",
+   "look_for": {
+    "right": "2 lines (or 3 lines down): 4 equal parts, 1 colored.",
+    "mistake": "Draws 4 lines and makes 5 parts."
+   }
+  },
+  {
+   "n": 27,
+   "say": "Check the size of each part.",
+   "ask": "Are the parts the same size?",
+   "look_for": {
+    "right": "No. The parts are not equal.",
+    "mistake": "Agrees with Laith because there are 4 parts."
    }
   },
   {

@@ -599,7 +599,7 @@
   "say": [
    "The rule can add,",
    "or it can multiply.",
-   "3, 6, 9, 12"
+   "3, 6, 12, 24"
   ],
   "answer": "3, 6, 9, 12 · 3, 6, 12, 24. The rules are add 3 and multiply by 2.",
   "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["3, 6, ?, ?"]}]], "write": [{"k": "eq", "rows": ["3, 6, ?, ?"]}, {"k": "eq", "rows": ["3, 6, 9, 12"]}, {"k": "eq", "rows": ["3, 6, 9, 12"]}, {"k": "eq", "rows": ["3, 6, 9, 12", "3, 6, 12, 24"]}]}

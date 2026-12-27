@@ -1,0 +1,705 @@
+{
+ "wedo-0": {
+  "asks": {"n": 2, "0": "Do we go on or back?"},
+  "goal": "We find: 8 − 4.",
+  "steps": [
+   "Start at 8. Make 4 jumps back.",
+   "You land on 4. 8 − 4 = 4."
+  ],
+  "why": "Taking away goes back on the line.",
+  "say": [
+   "Start at 8.",
+   "Jump back 4.",
+   "8 take away 4 is 4."
+  ],
+  "answer": "8 take away 4 is 4.",
+  "keep": [
+   {
+    "k": "own",
+    "marks": [
+     [
+      "ring",
+      469,
+      70,
+      44,
+      44,
+      "y"
+     ]
+    ]
+   },
+   [
+    {
+     "k": "own",
+     "marks": [
+      [
+       "ring",
+       469,
+       70,
+       44,
+       44,
+       "y"
+      ],
+      [
+       "path",
+       "M491.0 42Q462.5 -10 434.0 42",
+       "r"
+      ],
+      [
+       "path",
+       "M434.0 42Q405.5 -10 377.0 42",
+       "r"
+      ],
+      [
+       "path",
+       "M377.0 42Q348.5 -10 320.0 42",
+       "r"
+      ],
+      [
+       "path",
+       "M320.0 42Q291.5 -10 263.0 42",
+       "r"
+      ],
+      [
+       "ring",
+       241,
+       70,
+       44,
+       44,
+       "b"
+      ]
+     ],
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "8 − 4 = [4]"
+     ]
+    }
+   ]
+  ]
+ },
+ "wedo-1": {
+  "asks": {"n": 2, "0": "Do the numbers get greater?"},
+  "goal": "We find: the missing numbers.",
+  "steps": [
+   "Start at 27. Count on.",
+   "After 28 we say 29. The missing numbers are 29, 30, 32."
+  ],
+  "why": "Each number is 1 more.",
+  "say": [
+   "Start at 27.",
+   "Count on.",
+   "The missing numbers are 29, 30, 32."
+  ],
+  "answer": "The missing numbers are 29, 30, 32.",
+  "keep": [
+   {
+    "k": "own",
+    "marks": [
+     [
+      "ring",
+      2,
+      2,
+      152,
+      78,
+      "y"
+     ]
+    ]
+   },
+   {
+    "k": "own",
+    "marks": [
+     [
+      "t",
+      189,
+      41,
+      "29",
+      "b",
+      65
+     ],
+     [
+      "t",
+      263,
+      41,
+      "30",
+      "b",
+      65
+     ],
+     [
+      "t",
+      411,
+      41,
+      "32",
+      "b",
+      65
+     ]
+    ]
+   }
+  ]
+ },
+ "wedo-2": {
+  "asks": {"n": 2, "0": "Is the ten frame full?"},
+  "goal": "We find: how many more make 10.",
+  "steps": [
+   "There are 8 counters. 2 boxes are empty.",
+   "8 and 2 make 10. We need 2 more."
+  ],
+  "why": "A full ten frame is 10.",
+  "say": [
+   "A full frame is 10.",
+   "Count the empty boxes.",
+   "We need 2 more."
+  ],
+  "answer": "We need 2 more.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   [
+    {
+     "k": "own",
+     "marks": [
+      [
+       "t",
+       222,
+       98,
+       "1",
+       "r",
+       34
+      ],
+      [
+       "t",
+       284,
+       98,
+       "2",
+       "r",
+       34
+      ]
+     ],
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "8 + [2] = 10"
+     ]
+    }
+   ]
+  ]
+ },
+ "wedo-3": {
+  "goal": "We find: each group and the total.",
+  "steps": [
+   "There are 4 cats and 3 dogs.",
+   "4 and 3 make 7. The total is 7."
+  ],
+  "why": "The total is all of them together.",
+  "say": [
+   "There are 4 cats.",
+   "There are 3 dogs.",
+   "4, 3: the total is 7."
+  ],
+  "answer": "4, 3: the total is 7.",
+  "keep": [
+   [
+    {
+     "k": "own",
+     "marks": [
+      [
+       "t",
+       41,
+       41,
+       "1",
+       "r",
+       30
+      ],
+      [
+       "t",
+       193,
+       41,
+       "2",
+       "r",
+       30
+      ],
+      [
+       "t",
+       345,
+       41,
+       "3",
+       "r",
+       30
+      ],
+      [
+       "t",
+       117,
+       117,
+       "4",
+       "r",
+       30
+      ],
+      [
+       "t",
+       117,
+       41,
+       "1",
+       "r",
+       30
+      ],
+      [
+       "t",
+       269,
+       41,
+       "2",
+       "r",
+       30
+      ],
+      [
+       "t",
+       41,
+       117,
+       "3",
+       "r",
+       30
+      ]
+     ],
+     "h": 200
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "[4] cats",
+      "[3] dogs"
+     ]
+    }
+   ],
+   [
+    {
+     "k": "own",
+     "marks": [
+      [
+       "t",
+       41,
+       41,
+       "1",
+       "r",
+       30
+      ],
+      [
+       "t",
+       117,
+       41,
+       "2",
+       "r",
+       30
+      ],
+      [
+       "t",
+       193,
+       41,
+       "3",
+       "r",
+       30
+      ],
+      [
+       "t",
+       269,
+       41,
+       "4",
+       "r",
+       30
+      ],
+      [
+       "t",
+       345,
+       41,
+       "5",
+       "r",
+       30
+      ],
+      [
+       "t",
+       41,
+       117,
+       "6",
+       "r",
+       30
+      ],
+      [
+       "t",
+       117,
+       117,
+       "7",
+       "r",
+       30
+      ]
+     ],
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "4 + 3 = [7]"
+     ]
+    }
+   ]
+  ]
+ },
+ "youdo-0": {
+  "asks": {"n": 2, "0": "Do the numbers get greater?"},
+  "goal": "We find: the missing numbers.",
+  "steps": [
+   "Start at 43. Count on.",
+   "After 44 we say 45. The missing numbers are 45, 47, 48."
+  ],
+  "why": "Each number is 1 more.",
+  "say": [
+   "Start at 43.",
+   "Count on.",
+   "The missing numbers are 45, 47, 48."
+  ],
+  "answer": "The missing numbers are 45, 47, 48.",
+  "keep": [
+   {
+    "k": "own",
+    "marks": [
+     [
+      "ring",
+      2,
+      2,
+      152,
+      78,
+      "y"
+     ]
+    ]
+   },
+   {
+    "k": "own",
+    "marks": [
+     [
+      "t",
+      189,
+      41,
+      "45",
+      "b",
+      65
+     ],
+     [
+      "t",
+      337,
+      41,
+      "47",
+      "b",
+      65
+     ],
+     [
+      "t",
+      411,
+      41,
+      "48",
+      "b",
+      65
+     ]
+    ]
+   }
+  ]
+ },
+ "youdo-1": {
+  "goal": "We find: each group and the total.",
+  "steps": [
+   "There are 2 bananas and 6 apples.",
+   "2 and 6 make 8. The total is 8."
+  ],
+  "why": "The total is all of them together.",
+  "say": [
+   "There are 2 bananas.",
+   "There are 6 apples.",
+   "2, 6: the total is 8."
+  ],
+  "answer": "2, 6: the total is 8.",
+  "keep": [
+   [
+    {
+     "k": "own",
+     "marks": [
+      [
+       "t",
+       193,
+       41,
+       "1",
+       "r",
+       30
+      ],
+      [
+       "t",
+       41,
+       117,
+       "2",
+       "r",
+       30
+      ],
+      [
+       "t",
+       41,
+       41,
+       "1",
+       "r",
+       30
+      ],
+      [
+       "t",
+       117,
+       41,
+       "2",
+       "r",
+       30
+      ],
+      [
+       "t",
+       269,
+       41,
+       "3",
+       "r",
+       30
+      ],
+      [
+       "t",
+       345,
+       41,
+       "4",
+       "r",
+       30
+      ],
+      [
+       "t",
+       117,
+       117,
+       "5",
+       "r",
+       30
+      ],
+      [
+       "t",
+       193,
+       117,
+       "6",
+       "r",
+       30
+      ]
+     ],
+     "h": 200
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "[2] bananas",
+      "[6] apples"
+     ]
+    }
+   ],
+   [
+    {
+     "k": "own",
+     "marks": [
+      [
+       "t",
+       41,
+       41,
+       "1",
+       "r",
+       30
+      ],
+      [
+       "t",
+       117,
+       41,
+       "2",
+       "r",
+       30
+      ],
+      [
+       "t",
+       193,
+       41,
+       "3",
+       "r",
+       30
+      ],
+      [
+       "t",
+       269,
+       41,
+       "4",
+       "r",
+       30
+      ],
+      [
+       "t",
+       345,
+       41,
+       "5",
+       "r",
+       30
+      ],
+      [
+       "t",
+       41,
+       117,
+       "6",
+       "r",
+       30
+      ],
+      [
+       "t",
+       117,
+       117,
+       "7",
+       "r",
+       30
+      ],
+      [
+       "t",
+       193,
+       117,
+       "8",
+       "r",
+       30
+      ]
+     ],
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "2 + 6 = [8]"
+     ]
+    }
+   ]
+  ]
+ },
+ "youdo-2": {
+  "goal": "We find: 10 − 7.",
+  "steps": [
+   "Start at 10. Make 7 jumps back.",
+   "You land on 3. 10 − 7 = 3."
+  ],
+  "why": "Taking away goes back on the line.",
+  "say": [
+   "Start at 10.",
+   "Jump back 7.",
+   "10 take away 7 is 3."
+  ],
+  "answer": "10 take away 7 is 3.",
+  "keep": [
+   {
+    "k": "own",
+    "marks": [
+     [
+      "ring",
+      583,
+      70,
+      44,
+      44,
+      "y"
+     ]
+    ]
+   },
+   [
+    {
+     "k": "own",
+     "marks": [
+      [
+       "ring",
+       583,
+       70,
+       44,
+       44,
+       "y"
+      ],
+      [
+       "path",
+       "M605.0 42Q576.5 -10 548.0 42",
+       "r"
+      ],
+      [
+       "path",
+       "M548.0 42Q519.5 -10 491.0 42",
+       "r"
+      ],
+      [
+       "path",
+       "M491.0 42Q462.5 -10 434.0 42",
+       "r"
+      ],
+      [
+       "path",
+       "M434.0 42Q405.5 -10 377.0 42",
+       "r"
+      ],
+      [
+       "path",
+       "M377.0 42Q348.5 -10 320.0 42",
+       "r"
+      ],
+      [
+       "path",
+       "M320.0 42Q291.5 -10 263.0 42",
+       "r"
+      ],
+      [
+       "path",
+       "M263.0 42Q234.5 -10 206.0 42",
+       "r"
+      ],
+      [
+       "ring",
+       184,
+       70,
+       44,
+       44,
+       "b"
+      ]
+     ],
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "10 − 7 = [3]"
+     ]
+    }
+   ]
+  ]
+ },
+ "youdo-3": {
+  "goal": "We find: how many fingers are up.",
+  "steps": [
+   "1 hand has 5 fingers. The other hand has 5 fingers.",
+   "5 and 5 make 10. There are 10 fingers."
+  ],
+  "why": "2 hands have 10 fingers.",
+  "say": [
+   "5 on this hand.",
+   "5 on that hand.",
+   "There are 10 fingers."
+  ],
+  "answer": "There are 10 fingers.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "5 + 5 = [10]"
+     ]
+    }
+   ]
+  ]
+ }
+}

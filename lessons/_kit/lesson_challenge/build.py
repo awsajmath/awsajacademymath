@@ -180,6 +180,7 @@ def script(d, words=()):
     for w in sorted(words, key=len, reverse=True):
         m = re.search(r'\b' + re.escape(w) + r's?\b', idea, re.I)
         if m and len(w) > 2: idea = idea[:m.start()] + '*' + m[0] + '*' + idea[m.end():]; break
+    if d.get('echo'): return idea + ' | ' + d['echo']                # the answer the Steps make, written by hand (chunks and blanks too)
     line = next((l for l in d.get('lines') or [] if '{' in l and '{ }' not in l and '{}' not in l), None)
     if line:
         t = re.sub(r'\[([^\[\]]*\{[^\]]*)\]', lambda m: '⟦' + re.sub(r'[{}]', '', m[1]) + '⟧', line)
@@ -261,6 +262,18 @@ def guide(d, q, grade, mat, tools, words=()):
 
 
 # ---------- the Steps ----------
+WIDE = 54   # letters in a row under the picture: a longer row gets so small that nobody can read it, or it is cut off
+def broken(rows):
+    """long rows on 2 or more lines: cut at each label (Cats: ... Dogs: ...), or 1 time near the middle"""
+    out = []
+    for r in rows:
+        if len(re.findall(r'[a-z]:', r)) > 1: out += re.split(r' (?=(?:[a-z]+|Hexagon):)', r); continue
+        at = [m.start() for m in re.finditer(r'(?<=[a-z.,]) (?=[A-Z]|then )| (?=and less than |than a |= )|(?<=:) (?=\d)', r)] if len(r) > 36 else []
+        if at: c = min(at, key=lambda x: abs(x - len(r) / 2)); out += [r[:c], r[c + 1:]]
+        else: out.append(r)
+    return out
+
+
 def steps(d, svg, marks, grade):
     s = samples(d); lines = [l for l in d.get('lines') or [] if not choices(l)][:3]
     goal = intro(d).replace('In this problem we find ', 'We find: ').replace('In this problem we make our own.', 'We find: our own problem that works.')
@@ -272,6 +285,7 @@ def steps(d, svg, marks, grade):
         num = lambda x: last or bool(x) and bool(re.search(r'(?<![\w.,])' + re.escape(x) + r'(?![\w]|[.,]\d)', seen))
         rows = [row(l, num if k == 0 else (lambda x: last)) for k, l in enumerate(lines)]
         rows = rows[:1] if not last else rows
+        if any(len(row(l, lambda x: 1)) > WIDE for l in lines): rows = broken(rows)
         pic = []
         if svg: pic.append(dict({'k': 'own'}, **({'marks': marks} if last and marks else {})))
         if rows and ('?' in rows[0] or last or not svg): pic.append({'k': 'eq', 'rows': [r for r in rows if r]})
@@ -518,6 +532,7 @@ def change(lessons):
         L['_challenge'] = True; L['youdo'] = list(L['youdo'])
         for q, mode, p in ids:
             i = int(q[6:]); p = dict(p)
+            if mode == 'swap' and i >= len(L['youdo']): continue                   # only some def files are loaded (mixed_review_build.py)
             if mode == 'swap':
                 p.update({x: y for x, y in L['youdo'][i].items() if x in ('extra', 'xp_for')}); L['youdo'][i] = p
             elif len(L['youdo']) == i: L['youdo'].append(p)

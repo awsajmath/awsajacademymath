@@ -219,20 +219,20 @@
   },
   {
    "n": 25,
-   "say": "With 4 parts, 2 fourths is at halfway.",
-   "ask": "Is there a mark in the middle of your line?",
-   "look_for": {
-    "right": "2 equal parts · 4 equal parts · 6 equal parts. Any even number of parts works: 2, 4, 6, 8, 10.",
-    "mistake": "Uses 3 or 5 parts. Then no mark is at halfway."
-   }
-  },
-  {
-   "n": 26,
    "say": "The lines must be the same length to compare.",
    "ask": "Why must the number lines be the same length?",
    "look_for": {
     "right": "So 0 and 1 line up and we can compare the fractions.",
     "mistake": "Circling so the lines look nice."
+   }
+  },
+  {
+   "n": 26,
+   "say": "With 4 parts, 2 fourths is at halfway.",
+   "ask": "Is there a mark in the middle of your line?",
+   "look_for": {
+    "right": "2 equal parts · 4 equal parts · 6 equal parts. Any even number of parts works: 2, 4, 6, 8, 10.",
+    "mistake": "Uses 3 or 5 parts. Then no mark is at halfway."
    }
   }
  ]

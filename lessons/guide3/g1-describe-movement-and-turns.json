@@ -183,15 +183,6 @@
   },
   {
    "n": 21,
-   "say": "Check that you reach the star.",
-   "ask": "Which way is forward at the start?",
-   "look_for": {
-    "right": "up 2 squares, then right 3 squares to the star",
-    "mistake": "Turns left instead of right."
-   }
-  },
-  {
-   "n": 22,
    "say": "Start at 1 star and go as far as you can.",
    "ask": "How many squares does the token move forward?",
    "look_for": {
@@ -200,16 +191,16 @@
    }
   },
   {
-   "n": 23,
-   "say": "Do each step and see where it ends.",
-   "ask": "Which way does the token face after turning left?",
+   "n": 22,
+   "say": "Check that you reach the star.",
+   "ask": "Which way is forward at the start?",
    "look_for": {
-    "right": "Yes. 2 squares up, then 2 squares right. That is the house.",
-    "mistake": "Turns the wrong way and says No."
+    "right": "up 2 squares, then right 3 squares to the star",
+    "mistake": "Turns left instead of right."
    }
   },
   {
-   "n": 24,
+   "n": 23,
    "say": "Find which way it faces first.",
    "ask": "Which way does the token turn?",
    "look_for": {
@@ -218,7 +209,7 @@
    }
   },
   {
-   "n": 25,
+   "n": 24,
    "say": "Try the 2 turns with your body.",
    "ask": "Which way do you face after the 2 turns?",
    "look_for": {
@@ -227,12 +218,21 @@
    }
   },
   {
-   "n": 26,
+   "n": 25,
    "say": "Find which way it faces first.",
    "ask": "Which way does the token turn?",
    "look_for": {
     "right": "3 squares forward, turn left, 2 squares forward",
     "mistake": "Writes turn right, mixing up left and right."
+   }
+  },
+  {
+   "n": 26,
+   "say": "Do each step and see where it ends.",
+   "ask": "Which way does the token face after turning left?",
+   "look_for": {
+    "right": "Yes. 2 squares up, then 2 squares right. That is the house.",
+    "mistake": "Turns the wrong way and says No."
    }
   },
   {

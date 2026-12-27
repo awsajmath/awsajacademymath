@@ -374,8 +374,9 @@
   "say": [
    "QR 1 is 100 dh.",
    "Count up to 100.",
-   "2 of 50 dh · 0",
-   "of 25 dh · 0 of 10 dh"
+   "1 of 50 dh",
+   "2 of 25 dh",
+   "0 of 10 dh"
   ],
   "answer": "2 of 50 dh · 0 of 25 dh · 0 of 10 dh · 1 of 50 dh · 2 of 25 dh · 0 of 10 dh · 1 of 50 dh · 0 of 25 dh · 5 of 10 dh. 4 of 25 dh works. 0 means none of that coin.",
   "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["? of 50 dh · ? of 25 dh · ? of 10 dh"]}]], "write": [{"k": "eq", "rows": ["? of 50 dh · ? of 25 dh · ? of 10 dh"]}, {"k": "eq", "rows": ["? of 50 dh · ? of 25 dh · ? of 10 dh"]}, {"k": "eq", "rows": ["? of 50 dh · ? of 25 dh · ? of 10 dh"]}, {"k": "eq", "rows": ["2 of 50 dh · 0 of 25 dh · 0 of 10 dh", "1 of 50 dh · 2 of 25 dh · 0 of 10 dh", "1 of 50 dh · 0 of 25 dh · 5 of 10 dh"]}]}

@@ -102,3 +102,5 @@ html.aplus #apLessonMenu .ap-mm.np-mm>.np-hand{flex:0 0 24px;width:24px;font-siz
 .np-ch i.np-a{font-weight:700;text-decoration:underline}
 .np-ref.np-small svg,.np-ref.np-small img{max-height:24vh;width:auto;max-width:100%}
 .np-stepq{font-size:24px;margin:2px 0 10px}
+/* a problem with no picture: its own words, large */
+.np-qw{margin:10px auto 14px;text-align:center;font-size:44px;font-weight:700;line-height:1.3}

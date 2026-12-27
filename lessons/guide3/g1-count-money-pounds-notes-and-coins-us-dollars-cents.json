@@ -210,20 +210,20 @@
   },
   {
    "n": 24,
-   "say": "Count the 10s first. Then count on in 5s.",
-   "ask": "How much more to make QR 40?",
-   "look_for": {
-    "right": "3 notes of QR 10 and 2 notes of QR 5 · 2 notes of QR 10 and 4 notes of QR 5 · 1 note of QR 10 and 6 notes of QR 5. 4 and 0, or 0 and 8, also work.",
-    "mistake": "Uses 1 note of QR 5 for QR 10."
-   }
-  },
-  {
-   "n": 25,
    "say": "Count the value in each set.",
    "ask": "How much is in A?",
    "look_for": {
     "right": "A (QR 12). B has QR 11.",
     "mistake": "Picks B: thinks the QR 10 note must make more."
+   }
+  },
+  {
+   "n": 25,
+   "say": "Count the 10s first. Then count on in 5s.",
+   "ask": "How much more to make QR 40?",
+   "look_for": {
+    "right": "3 notes of QR 10 and 2 notes of QR 5 · 2 notes of QR 10 and 4 notes of QR 5 · 1 note of QR 10 and 6 notes of QR 5. 4 and 0, or 0 and 8, also work.",
+    "mistake": "Uses 1 note of QR 5 for QR 10."
    }
   }
  ]

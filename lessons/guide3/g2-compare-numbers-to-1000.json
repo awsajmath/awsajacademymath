@@ -183,20 +183,20 @@
   },
   {
    "n": 21,
-   "say": "Compare the hundreds, not the number of counters.",
-   "ask": "Which number is greater?",
-   "look_for": {
-    "right": "A (203 > 198)",
-    "mistake": "Choosing B because it has more counters."
-   }
-  },
-  {
-   "n": 22,
    "say": "The hundreds are the same, so compare the tens.",
    "ask": "Which sign goes between 614 and 641?",
    "look_for": {
     "right": "614 < 641",
     "mistake": "Writes > because 4 ones is more than 1 one."
+   }
+  },
+  {
+   "n": 22,
+   "say": "Compare the hundreds, not the number of counters.",
+   "ask": "Which number is greater?",
+   "look_for": {
+    "right": "A (203 > 198)",
+    "mistake": "Choosing B because it has more counters."
    }
   },
   {

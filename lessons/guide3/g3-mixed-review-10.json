@@ -1,0 +1,95 @@
+{
+ "slug": "g3-mixed-review-10",
+ "slides": [
+  {
+   "n": 1,
+   "say": "Today we solve 8 new problems from 4 old lessons.",
+   "ask": "What do we do first with a new problem?",
+   "look_for": {
+    "right": "We read it and say what we need to find.",
+    "mistake": "Adds the numbers before reading."
+   }
+  },
+  {
+   "n": 2,
+   "say": "We need to find 386 + 247.",
+   "ask": "Which column do we add first?",
+   "look_for": {
+    "right": "633",
+    "mistake": "Forgets to add the exchanged 1."
+   }
+  },
+  {
+   "n": 3,
+   "say": "We need to find the 2 division facts for 4 × 8 = 32.",
+   "ask": "Which number is the total?",
+   "look_for": {
+    "right": "32 ÷ 4 = 8; 32 ÷ 8 = 4",
+    "mistake": "Writes 4 ÷ 32: puts the total last."
+   }
+  },
+  {
+   "n": 4,
+   "say": "We need to find the shaded fraction.",
+   "ask": "How many equal parts are there in all?",
+   "look_for": {
+    "right": "1/8",
+    "mistake": "Writes 1/7: counts only the white parts."
+   }
+  },
+  {
+   "n": 5,
+   "say": "We need to find the shape with an area of 7 square units.",
+   "ask": "Around the shape, or inside the shape?",
+   "look_for": {
+    "right": "C",
+    "mistake": "Picks B because it looks big."
+   }
+  },
+  {
+   "n": 6,
+   "say": "We need to find how many wheels there are in all.",
+   "ask": "Are the groups equal?",
+   "look_for": {
+    "right": "9 × 4 = 36 wheels",
+    "mistake": "Adds the 2 numbers: 9 + 4 = 13."
+   }
+  },
+  {
+   "n": 7,
+   "say": "We need to find the area of the shape.",
+   "ask": "Around the shape, or inside the shape?",
+   "look_for": {
+    "right": "13 square units",
+    "mistake": "Counts the edges, not the squares."
+   }
+  },
+  {
+   "n": 8,
+   "say": "We need to find how many trees there are in all.",
+   "ask": "Do we put together or take away?",
+   "look_for": {
+    "right": "732 trees",
+    "mistake": "Forgets to add the exchanged 1."
+   }
+  },
+  {
+   "n": 9,
+   "say": "We need to find the fraction Sara takes.",
+   "ask": "How many equal parts are there in all?",
+   "look_for": {
+    "right": "1/5",
+    "mistake": "Writes 1/4: counts the pieces that are left."
+   }
+  },
+  {
+   "n": 10,
+   "say": "Check your work and fix 1 problem with a colored pen.",
+   "ask": "Which problem was hard for you?",
+   "look_for": {
+    "right": "5: 9 × 4 = 36 wheels · 6: 13 square units · 7: 732 trees · 8: 1/5",
+    "mistake": "Misses 2 problems from the same old lesson: teach that lesson again."
+   }
+  }
+ ]
+}

@@ -1,0 +1,95 @@
+{
+ "slug": "k-mixed-review-13",
+ "slides": [
+  {
+   "n": 1,
+   "say": "Today we solve 8 new problems from 4 old lessons.",
+   "ask": "What do we do first?",
+   "look_for": {
+    "right": "We read it and say what we need to find.",
+    "mistake": "Adds the numbers before reading."
+   }
+  },
+  {
+   "n": 2,
+   "say": "We need to find double 3.",
+   "ask": "Are the 2 parts the same?",
+   "look_for": {
+    "right": "3 + 3 = 6",
+    "mistake": "Adds 2: writes 5."
+   }
+  },
+  {
+   "n": 3,
+   "say": "We need to find how many dates in all.",
+   "ask": "How many are in each box?",
+   "look_for": {
+    "right": "40 dates",
+    "mistake": "Writes 4: counts the boxes only."
+   }
+  },
+  {
+   "n": 4,
+   "say": "We need to find if there are enough apples.",
+   "ask": "Is anyone left out?",
+   "look_for": {
+    "right": "no",
+    "mistake": "Looks at the pictures and does not match."
+   }
+  },
+  {
+   "n": 5,
+   "say": "We need to find which way the car goes.",
+   "ask": "Where is the front of the car?",
+   "look_for": {
+    "right": "forward",
+    "mistake": "Circles backward: does not look for the front."
+   }
+  },
+  {
+   "n": 6,
+   "say": "We need to find the missing numbers.",
+   "ask": "Do the numbers get greater?",
+   "look_for": {
+    "right": "20, 40",
+    "mistake": "Counts in 1s: writes 11."
+   }
+  },
+  {
+   "n": 7,
+   "say": "We need to find which way the car goes.",
+   "ask": "Where is the front of the car?",
+   "look_for": {
+    "right": "backward",
+    "mistake": "Circles forward: does not look for the front."
+   }
+  },
+  {
+   "n": 8,
+   "say": "We need to find double 5.",
+   "ask": "Are the 2 parts the same?",
+   "look_for": {
+    "right": "5 + 5 = 10",
+    "mistake": "Adds 2: writes 7."
+   }
+  },
+  {
+   "n": 9,
+   "say": "We need to find if there are enough bones.",
+   "ask": "Is anyone left out?",
+   "look_for": {
+    "right": "yes",
+    "mistake": "Looks at the pictures and does not match."
+   }
+  },
+  {
+   "n": 10,
+   "say": "Check your work and fix 1 problem in color.",
+   "ask": "Which problem was hard for you?",
+   "look_for": {
+    "right": "5: 20, 40 · 6: backward · 7: 5 + 5 = 10 · 8: yes",
+    "mistake": "Misses 2 problems from the same old lesson: teach that lesson again."
+   }
+  }
+ ]
+}

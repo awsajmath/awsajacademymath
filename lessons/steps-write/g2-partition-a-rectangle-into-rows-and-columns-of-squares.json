@@ -666,7 +666,7 @@
   "say": [
    "Add the 3 rows.",
    "Then check the total.",
-   "3 rows of 3 is 9 squares."
+   "3 rows of 4 is 12 squares."
   ],
   "answer": "3 rows of 3 is 9 squares · 3 rows of 4 is 12 squares · 3 rows of 5 is 15 squares. These are the only 3 ways.",
   "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["3 rows of ? is ? squares."]}]]], "write": [[{"k": "own", "marks": [["fill", 320, 3, 314, 78.5, "y"], ["t", 358.6, 42.6, "1", "k", 30], ["t", 436.7, 42.6, "2", "k", 30], ["t", 516.6, 42.6, "3", "k", 30], ["t", 594.7, 42.6, "4", "k", 30], ["path", "M320 3h314v78.5h-314z", "b"]]}, {"k": "eq", "rows": ["3 rows of ? is ? squares."]}], [{"k": "own", "marks": [["fill", 320, 3, 314, 78.5, "y"], ["fill", 320, 81.5, 314, 157, "y"], ["path", "M320 3h314v235.5h-314z", "b"], ["t", 475.8, 42.6, "4", "k", 30], ["t", 475.8, 120.7, "4", "k", 30], ["t", 475.8, 198.8, "4", "k", 30]]}, {"k": "eq", "rows": ["3 rows of ? is ? squares."]}], [{"k": "own", "marks": [["fill", 320, 3, 314, 78.5, "y"], ["fill", 320, 81.5, 314, 157, "y"], ["path", "M320 3h314v235.5h-314z", "b"], ["t", 475.8, 120.7, "12", "k", 30]]}, {"k": "eq", "rows": ["3 rows of ? is ? squares."]}], [{"k": "own", "marks": [["fill", 6, 3, 235.5, 235.5, "y"], ["path", "M6 3h235.5v235.5h-235.5z", "r"], ["t", 123.75, 120.75, "3 rows of 3", "k", 26], ["fill", 320, 3, 314, 78.5, "y"], ["fill", 320, 81.5, 314, 157, "y"], ["path", "M320 3h314v235.5h-314z", "b"], ["t", 477, 120.75, "3 rows of 4", "k", 26]]}, {"k": "eq", "rows": ["3 rows of 3 is 9 squares.", "3 rows of 4 is 12 squares.", "3 rows of 5 is 15 squares."]}]]}

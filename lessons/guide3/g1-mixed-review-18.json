@@ -1,0 +1,95 @@
+{
+ "slug": "g1-mixed-review-18",
+ "slides": [
+  {
+   "n": 1,
+   "say": "Today we solve 8 new problems from 4 old lessons.",
+   "ask": "What do we do first with a new problem?",
+   "look_for": {
+    "right": "We read it and say what we need to find.",
+    "mistake": "Adds the numbers before reading."
+   }
+  },
+  {
+   "n": 2,
+   "say": "We need to find the sign.",
+   "ask": "Which has more tens?",
+   "look_for": {
+    "right": "85 > 58",
+    "mistake": "Writes <: the small side must look at 58."
+   }
+  },
+  {
+   "n": 3,
+   "say": "We need to find the missing number.",
+   "ask": "What does = mean?",
+   "look_for": {
+    "right": "4",
+    "mistake": "Writes 14: that is the total of the left side."
+   }
+  },
+  {
+   "n": 4,
+   "say": "We need to find the arrow that comes next.",
+   "ask": "Where does the last arrow point?",
+   "look_for": {
+    "right": "A",
+    "mistake": "Picks B: starts the pattern again too soon."
+   }
+  },
+  {
+   "n": 5,
+   "say": "We need to find 13 − 8.",
+   "ask": "How many do we take away to get to 10?",
+   "look_for": {
+    "right": "5",
+    "mistake": "Stops at 10: takes away only 3."
+   }
+  },
+  {
+   "n": 6,
+   "say": "We need to find the arrow that comes next.",
+   "ask": "Where does the last arrow point?",
+   "look_for": {
+    "right": "C",
+    "mistake": "Picks B: does the last arrow again."
+   }
+  },
+  {
+   "n": 7,
+   "say": "We need to find the sign.",
+   "ask": "Which has more tens?",
+   "look_for": {
+    "right": "30 + 5 = 35",
+    "mistake": "Looks only at 30 and 35: says <."
+   }
+  },
+  {
+   "n": 8,
+   "say": "We need to find how many pears are left.",
+   "ask": "How many do we take away to get to 10?",
+   "look_for": {
+    "right": "6 pears",
+    "mistake": "Stops at 10: takes away only 1."
+   }
+  },
+  {
+   "n": 9,
+   "say": "We need to find the missing number.",
+   "ask": "What does = mean?",
+   "look_for": {
+    "right": "5",
+    "mistake": "Writes 13: that is the total of the left side."
+   }
+  },
+  {
+   "n": 10,
+   "say": "Check your work and fix 1 problem with a colored pen.",
+   "ask": "Which problem was hard for you?",
+   "look_for": {
+    "right": "5: C · 6: 30 + 5 = 35 · 7: 6 pears · 8: 5",
+    "mistake": "Misses 2 problems from the same old lesson: teach that lesson again."
+   }
+  }
+ ]
+}

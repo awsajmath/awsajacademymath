@@ -201,6 +201,15 @@
   },
   {
    "n": 23,
+   "say": "Each plate gets the same.",
+   "ask": "How many on each plate?",
+   "look_for": {
+    "right": "2 plates with 6 counters on each",
+    "mistake": "Draws 6 plates of 2: swaps the groups and the number in each."
+   }
+  },
+  {
+   "n": 24,
    "say": "Ring 2 each time.",
    "ask": "How many groups of 2 are there?",
    "look_for": {
@@ -209,7 +218,7 @@
    }
   },
   {
-   "n": 24,
+   "n": 25,
    "say": "Move a counter from the biggest group.",
    "ask": "How many should be in each group?",
    "look_for": {
@@ -218,21 +227,12 @@
    }
   },
   {
-   "n": 25,
+   "n": 26,
    "say": "Count the groups in each picture.",
    "ask": "How many groups does A have?",
    "look_for": {
     "right": "3 groups of 5; 5 groups of 3 (different groups)",
     "mistake": "Agrees with Mo because both make 15."
-   }
-  },
-  {
-   "n": 26,
-   "say": "Each plate gets the same.",
-   "ask": "How many on each plate?",
-   "look_for": {
-    "right": "2 plates with 6 counters on each",
-    "mistake": "Draws 6 plates of 2: swaps the groups and the number in each."
    }
   },
   {

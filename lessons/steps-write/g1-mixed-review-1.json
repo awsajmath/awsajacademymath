@@ -1,0 +1,511 @@
+{
+ "wedo-0": {
+  "goal": "We find: how many cubes.",
+  "steps": [
+   "Count the tens: 5. 5 tens are 50.",
+   "Count the ones: 3.",
+   "50 and 3 make 53. There are 53 cubes."
+  ],
+  "why": "10 ones make 1 ten.",
+  "say": [
+   "5 tens are 50.",
+   "3 more ones.",
+   "There are 53 cubes."
+  ],
+  "answer": "There are 53 cubes.",
+  "keep": [
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "5 tens = 50"
+     ]
+    }
+   ],
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "5 tens = 50",
+      "3 ones = 3"
+     ]
+    }
+   ],
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "50 + 3 = [53]"
+     ]
+    }
+   ]
+  ]
+ },
+ "wedo-1": {
+  "goal": "We find: 9 + 7.",
+  "steps": [
+   "9 needs 1 more to make 10.",
+   "Break apart 7: 1 and 6.",
+   "10 + 6 = 16. So 9 + 7 = 16."
+  ],
+  "why": "It is easy to add to 10.",
+  "say": [
+   "Make 10 first.",
+   "9 and 1 make 10.",
+   "9 and 7 make 16."
+  ],
+  "answer": "9 and 7 make 16.",
+  "keep": [
+   {
+    "k": "gk",
+    "p": [
+     [
+      "tf",
+      9,
+      1,
+      {
+       "f": 1
+      }
+     ],
+     [
+      "eq",
+      "9 + 1 = 10"
+     ]
+    ]
+   },
+   {
+    "k": "gk",
+    "p": [
+     [
+      "tf",
+      9,
+      1,
+      {
+       "f": 1
+      }
+     ],
+     [
+      "eq",
+      "7 = 1 + 6"
+     ]
+    ]
+   },
+   {
+    "k": "gk",
+    "p": [
+     [
+      "tf",
+      9,
+      7
+     ],
+     [
+      "eq",
+      "9 + 7 = [16]"
+     ]
+    ]
+   }
+  ]
+ },
+ "wedo-2": {
+  "asks": {"n": 3, "0": "Where do we start to count?"},
+  "goal": "We find: how many sides the shape has.",
+  "steps": [
+   "Start at 1 side. Make a mark on it.",
+   "Go around the shape: 1, 2, 3, 4, 5.",
+   "The shape has 5 sides."
+  ],
+  "why": "A side is a straight line. Count each side 1 time.",
+  "say": [
+   "Mark the first side.",
+   "Go all the way around.",
+   "The shape has 5 sides."
+  ],
+  "answer": "The shape has 5 sides.",
+  "keep": [
+   {
+    "k": "gk",
+    "p": [
+     [
+      "sh",
+      [
+       [
+        0,
+        45
+       ],
+       [
+        50,
+        0
+       ],
+       [
+        100,
+        45
+       ],
+       [
+        100,
+        100
+       ],
+       [
+        0,
+        100
+       ]
+      ],
+      {
+       "c": "b",
+       "z": 190
+      }
+     ]
+    ]
+   },
+   {
+    "k": "gk",
+    "p": [
+     [
+      "sh",
+      [
+       [
+        0,
+        45
+       ],
+       [
+        50,
+        0
+       ],
+       [
+        100,
+        45
+       ],
+       [
+        100,
+        100
+       ],
+       [
+        0,
+        100
+       ]
+      ],
+      {
+       "c": "b",
+       "z": 190,
+       "n": 1
+      }
+     ]
+    ]
+   },
+   {
+    "k": "gk",
+    "p": [
+     [
+      "sh",
+      [
+       [
+        0,
+        45
+       ],
+       [
+        50,
+        0
+       ],
+       [
+        100,
+        45
+       ],
+       [
+        100,
+        100
+       ],
+       [
+        0,
+        100
+       ]
+      ],
+      {
+       "c": "b",
+       "z": 170,
+       "n": 1
+      }
+     ],
+     [
+      "eq",
+      "[5] sides"
+     ]
+    ]
+   }
+  ]
+ },
+ "wedo-3": {
+  "asks": {"n": 3, "0": "Where is the long hand?"},
+  "goal": "We find: the time on the clock.",
+  "steps": [
+   "The long hand is on 12. So it is o’clock.",
+   "The short hand is on 9.",
+   "It is 9 o’clock."
+  ],
+  "why": "The long hand on 12 means o’clock.",
+  "say": [
+   "Long hand on 12: o’clock.",
+   "The short hand shows the hour.",
+   "It is 9 o’clock."
+  ],
+  "answer": "It is 9 o’clock.",
+  "keep": [
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "long hand: 12"
+     ]
+    }
+   ],
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "short hand: 9"
+     ]
+    }
+   ],
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "[9] o’clock"
+     ]
+    }
+   ]
+  ]
+ },
+ "youdo-0": {
+  "goal": "We find: how many balls there are.",
+  "steps": [
+   "8 needs 2 more to make 10.",
+   "Break apart 5: 2 and 3.",
+   "10 + 3 = 13. So 5 + 8 = 13."
+  ],
+  "why": "It is easy to add to 10.",
+  "say": [
+   "Make 10 first.",
+   "8 and 2 make 10.",
+   "5 and 8 make 13."
+  ],
+  "answer": "5 and 8 make 13.",
+  "keep": [
+   {
+    "k": "gk",
+    "p": [
+     [
+      "tf",
+      8,
+      2,
+      {
+       "f": 1
+      }
+     ],
+     [
+      "eq",
+      "8 + 2 = 10"
+     ]
+    ]
+   },
+   {
+    "k": "gk",
+    "p": [
+     [
+      "tf",
+      8,
+      2,
+      {
+       "f": 1
+      }
+     ],
+     [
+      "eq",
+      "5 = 2 + 3"
+     ]
+    ]
+   },
+   {
+    "k": "gk",
+    "p": [
+     [
+      "tf",
+      8,
+      5
+     ],
+     [
+      "eq",
+      "5 + 8 = [13]"
+     ]
+    ]
+   }
+  ]
+ },
+ "youdo-1": {
+  "goal": "We find: how many straws.",
+  "steps": [
+   "Count the tens: 7. 7 tens are 70.",
+   "Count the ones: 5.",
+   "70 and 5 make 75. There are 75 straws."
+  ],
+  "why": "10 ones make 1 ten.",
+  "say": [
+   "7 tens are 70.",
+   "5 more ones.",
+   "There are 75 straws."
+  ],
+  "answer": "There are 75 straws.",
+  "keep": [
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "7 tens = 70"
+     ]
+    }
+   ],
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "7 tens = 70",
+      "5 ones = 5"
+     ]
+    }
+   ],
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "70 + 5 = [75]"
+     ]
+    }
+   ]
+  ]
+ },
+ "youdo-2": {
+  "asks": {"n": 3, "0": "Where is the long hand?"},
+  "goal": "We find: the time on the clock.",
+  "steps": [
+   "The long hand is on 6. So it is half past.",
+   "The short hand is past 3. It is not at 4 yet.",
+   "It is half past 3."
+  ],
+  "why": "The long hand on 6 means half past.",
+  "say": [
+   "Long hand on 6: half past.",
+   "The short hand is past 3.",
+   "It is half past 3."
+  ],
+  "answer": "It is half past 3.",
+  "keep": [
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "long hand: 6"
+     ]
+    }
+   ],
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "short hand: past 3"
+     ]
+    }
+   ],
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "half past [3]"
+     ]
+    }
+   ]
+  ]
+ },
+ "youdo-3": {
+  "asks": {"n": 3, "0": "How many sides do we look for?"},
+  "goal": "We find: the shape with 3 sides.",
+  "steps": [
+   "Count the sides of each shape.",
+   "A has 4 sides. B has 6 sides.",
+   "C has 3 sides. The answer is C."
+  ],
+  "why": "A shape with 3 straight sides is a triangle.",
+  "say": [
+   "Count the sides.",
+   "3 sides: a triangle.",
+   "The answer is shape C."
+  ],
+  "answer": "The answer is shape C.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   {
+    "k": "own"
+   },
+   {
+    "k": "own",
+    "marks": [
+     [
+      "ring",
+      373.1,
+      139.3,
+      41.8,
+      45.2,
+      "r"
+     ]
+    ]
+   }
+  ]
+ }
+}

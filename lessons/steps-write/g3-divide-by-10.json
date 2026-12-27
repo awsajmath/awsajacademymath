@@ -284,7 +284,8 @@
   "say": [
    "QR 1",
    "is the same as 10 coins",
-   "3 notes and 4 coins"
+   "of 10 dh.",
+   "2 notes and 14 coins"
   ],
   "answer": "3 notes and 4 coins · 2 notes and 14 coins · 1 note and 24 coins. Also 0 notes and 34 coins. There are 4 ways.",
   "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["3 notes and 4 coins"]}]], "write": [{"k": "eq", "rows": ["3 notes and 4 coins"]}, {"k": "eq", "rows": ["3 notes and 4 coins"]}, {"k": "eq", "rows": ["3 notes and 4 coins"]}, {"k": "eq", "rows": ["3 notes and 4 coins", "2 notes and 14 coins", "1 note and 24 coins"]}]}
