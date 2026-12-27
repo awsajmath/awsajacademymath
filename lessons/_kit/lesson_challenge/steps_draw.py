@@ -42,7 +42,7 @@ def main(check):
     D = load(os.path.join(HERE, 'steps_draw.json')); A = load(os.path.join(HERE, 'applied.json')); n, other = 0, []
     for slug in sorted({k.rsplit('.', 1)[0] for k in D}):
         f = os.path.join(WRITE, slug + '.json'); S = load(f); was = json.dumps(S)
-        for p in 'ye':
+        for p in A.get(slug, {}):
             d = D.get(f'{slug}.{p}'); e = S.get((A.get(slug, {}).get(p) or {}).get('q'))
             if not d: continue
             w = e and draw(e, d)
