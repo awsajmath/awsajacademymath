@@ -1510,7 +1510,8 @@
               t.placeOf && window.AwsajWhen ? h("small", { className: "hm2-lline", "data-hm2-lline": 1 }, AwsajWhen.lessonLine(t.placeOf(v, q, I.qday), { noWeek: true, cap: true, inDomain: !v.iv })) : null,
               h("div", { className: "hm2-abtns" }, cl && typeof maRowBtns === "function" ? maRowBtns(cl, ["sheet", "open", "group"]) : null))
             : !v.C ? h("small", null, "This group's pathway is not set yet.") : h(React.Fragment, null,
-              I.test ? h("b", { className: "hm2-at", "data-hm2-testday": I.test.key }, I.test.name) : h("small", { "data-hm2-free": 1 }, I.free),
+              I.test ? h(React.Fragment, null, h("b", { className: "hm2-at", "data-hm2-testday": I.test.key }, I.test.name),
+                  I.test.files && I.test.files.paper ? h("div", { className: "hm2-abtns" }, h("a", { className: "ll-b ll-pdf", "data-hm2-testpaper": I.test.key, href: I.test.files.paper, target: "_blank", rel: "noreferrer", title: "The paper (PDF) to print: " + I.test.name }, Ic("play", 16), "Paper")) : null) : h("small", { "data-hm2-free": 1 }, I.free),
               I.nl ? h("small", { className: "hm2-lline", "data-hm2-nextl": I.nl.q.key }, "Next lesson " + niceD(I.nl.d) + ": " + I.nl.q.x.title) : null)),
       h("div", { className: "hm2-asec up", "data-hm2-up": 1 },
         h("p", { className: "mono hm2-ak" }, "Upcoming assessment"),
@@ -1593,13 +1594,15 @@
         var g = I.g, q = I.q, x = I.A.up, due = x && x.date <= td, sub = cls ? gradeOf(g.grade).name : I.v.iv ? "Intervention" : gradeOf(g.grade).name;
         // an assessment day: its name on top, once; "Next" is then the next lesson, and the button opens the paper
         var ad = !cls && !I.ended && I.test && x && I.test.key === x.key, pap = ad && x.files && x.files.paper;
-        var note = I.ended ? "" : [ad ? (x.req ? "Required \u00b7 " : "") + niceD(x.date) + (x.date === td ? " (today)" : "") : (q || I.test) && I.qday !== day ? niceD(I.qday) : "", I.nl && !ad ? "Next lesson " + niceD(I.nl.d) + ": " + I.nl.q.x.title : "", due && !ad && (cls || x.date !== td) ? (x.date === td ? "Today: " : "To give: ") + x.name : I.later ? "Strand assessment not given yet" : ""].filter(Boolean).join(" \u00b7 ");
+        // the day's own assessment is not the next required one (a unit assessment, or a class with no groups): its name is on top, so the button opens ITS paper; the next lesson stays in the line under it
+        var own = !ad && !I.ended && !q && I.test && I.test.files && I.test.files.paper ? I.test : null;
+        var note = I.ended ? "" : [ad ? (x.req ? "Required \u00b7 " : "") + niceD(x.date) + (x.date === td ? " (today)" : "") : own ? (own.req ? "Required" : "Suggested") + " \u00b7 " + niceD(I.qday) + (I.qday === td ? " (today)" : "") : (q || I.test) && I.qday !== day ? niceD(I.qday) : "", I.nl && !ad ? "Next lesson " + niceD(I.nl.d) + ": " + I.nl.q.x.title : "", due && !ad && !(own && (own.key === x.key || !cls)) && (cls || x.date !== td) ? (x.date === td ? "Today: " : "To give: ") + x.name : I.later ? "Strand assessment not given yet" : ""].filter(Boolean).join(" \u00b7 ");
         // S07 A: Intervention = the strand's short name + the starting grade, on the strand colour; the full words in the hover tip
         var ivs = !cls && I.v.iv && g.strand, from = ivs && g.start ? gradeOf(g.start).name : "", sfull = ivs ? strandNm(props.D, g.strand) : "";
         var tip = ivs ? g.name + " \u00b7 Intervention \u00b7 " + sfull + (from ? ", from " + from : "") : "Open the full card: today's lesson, the next assessment and Your path";
         // S06 A: each row's next assessment (S02: the next REQUIRED one), with its tag, day and Paper
         var xd = niceD(x && x.date) + (x && x.date < td ? " (not marked given yet)" : "");
-        var nx = ad ? (I.nl ? h("div", { className: "hm2-rnx one", "data-hm2-rnl": I.nl.q.key, title: "Next lesson " + niceD(I.nl.d) + ": " + I.nl.q.x.title }, "Next: ", h("b", null, I.nl.q.x.title), " \u00b7 " + niceD(I.nl.d)) : null) : !cls && !I.ended && x ? h("div", { className: "hm2-rnx", "data-hm2-rnx": g.id, title: "Next assessment: " + (x.req ? "required" : "suggested") + ", " + x.name + " \u00b7 " + xd },
+        var nx = ad ? (I.nl ? h("div", { className: "hm2-rnx one", "data-hm2-rnl": I.nl.q.key, title: "Next lesson " + niceD(I.nl.d) + ": " + I.nl.q.x.title }, "Next: ", h("b", null, I.nl.q.x.title), " \u00b7 " + niceD(I.nl.d)) : null) : !cls && !I.ended && x ? h("div", { className: "hm2-rnx" + (x.date < td ? " late" : ""), "data-hm2-rnx": g.id, title: "Next assessment: " + (x.req ? "required" : "suggested") + ", " + x.name + " \u00b7 " + xd },
           h("span", { className: "hm2-rnxk" }, x.date === td ? "Today" : "Next", x.date === td ? null : h("span", { className: "hm2-rnxw" }, " assessment"), ":"),
           window.AwsajWhen ? AwsajWhen.Tag(h, !!x.req) : null, h("span", { className: "hm2-rnxt" }, h("b", null, x.name), h("span", { className: "hm2-rnxs" }, "\u00b7"), h("span", { className: "hm2-rnxd" }, xd)),
           x.files && x.files.paper ? h("a", { className: "hm2-rnxp", href: x.files.paper, target: "_blank", rel: "noreferrer", title: "The paper (PDF) to print" }, Ic("play", 13), "Paper") : null) : null;
@@ -1621,6 +1624,7 @@
           h("div", { className: "hm2-rl" }, h("b", null, I.ended ? "Unit finished: check my groups" : q ? q.x.title : I.test ? I.test.name : I.v.C ? I.free : "Pathway not set yet"), note ? h("small", null, note) : null, nx),
           I.ended ? h("button", { type: "button", className: "hm2-black", "data-act": "checkgroups", onClick: function () { openSetup2(0, "check"); } }, "Check")
             : pap ? h("a", { className: "hm2-black", "data-hm2-paper": g.id, href: pap, target: "_blank", rel: "noreferrer", title: "The paper (PDF) to print: " + x.name }, "Paper")
+            : own ? h("a", { className: "hm2-black", "data-hm2-paper": g.id, href: own.files.paper, target: "_blank", rel: "noreferrer", title: "The paper (PDF) to print: " + own.name }, "Paper")
             : q || I.nl ? h("button", { type: "button", className: "hm2-black", "data-hm2-lessonbtn": g.id, "data-glance-pop": 1, "aria-haspopup": "dialog", "aria-expanded": !!(pop && pop.I.g.id === g.id), title: "This lesson's PDF, Slides, practice and help",
               onClick: function (e) { var at = e.currentTarget; ps[1](pop && pop.I.g.id === g.id ? null : { at: at, I: I, q: q || I.nl.q, day: q ? I.qday : I.nl.d }); } }, q ? "Lesson" : "Next lesson") : null);
       }), cls ? h("button", { type: "button", className: "hm2-rc hm2-radd", "data-act": "makegroups", onClick: function () { openSetup2(props.step); } }, h("b", null, props.step === 3 ? "+ Make groups" : "Continue the set-up \u203a"), h("small", null, "Up to 3 groups, each with its own lessons")) : null),
