@@ -40,6 +40,8 @@
   const MARK_CSS = `.mg-host{position:relative!important}
 .mg-a{position:absolute;left:0;top:0;right:0;bottom:0;display:flex;align-items:center;justify-content:center;font-family:Andika,'Comic Sans MS',sans-serif;font-weight:700;color:${ANS};white-space:nowrap;pointer-events:none;line-height:1;z-index:3;overflow:visible}
 [data-mg-red] .mg-a{color:#c62828}:is(section,.wcell,.acell,.ccell,.ecell,li)[data-mg-rev="1"] .jbox .kd.ans{visibility:visible}#stage .ansoff .jbox .kd.ans{visibility:hidden}${DOTS} .jbox .kd.ans{visibility:visible}${DOTS} .jbox>.jp.ans::after{background:#c62828;border-color:#c62828}${DOTS} .jbox>.jp:not(.ans)::after{visibility:hidden}#stage .ansoff .jbox>.jp.ans::after{background:#fff;border-color:#333}#stage .ansoff .jbox>.jp::after{visibility:visible}#stage .ansoff aw-why{--why:hidden}.answer .lpoff{display:none}[data-mg-red] svg [data-mg="txt"]{fill:#c62828}
+.wcell.wshow .mga{visibility:visible}
+.mg-fr{display:inline-flex;flex-direction:column;align-items:center;vertical-align:middle;line-height:1.02;font-size:.78em;margin:0 .12em;text-align:center}.mg-fr>span{padding:0 .1em}.mg-fr>span+span{border-top:.08em solid currentColor}
 .mg-a.inl{position:static;display:inline-block;margin-left:.25em;font-size:1em}
 .mg-a.blank{background:rgba(255,255,255,.85);border-radius:4px}
 .mg-circ{position:relative!important}
@@ -1340,6 +1342,11 @@
     for (let q = h * 0.42; q > fs * 1.15; q *= 0.92) { span.style.fontSize = q + 'px'; const b = r.getBoundingClientRect(); if (b.width <= W * 0.94 && b.height <= B.height * 0.94) return; }
     span.style.whiteSpace = ''; span.style.fontSize = fs + 'px';
   }
+  // words with a fraction in them ("1/2 > 1/3"): the top number stands over the bottom number, as everywhere on the slides
+  function fracText(e, v) {
+    const d = e.ownerDocument; e.textContent = '';
+    String(v).split(/(\d+\/\d+)(?![\d/])/).forEach((x, i) => { if (i % 2) { const f = d.createElement('span'); f.className = 'mg-fr'; x.split('/').forEach(n => { const s = d.createElement('span'); s.textContent = n; f.appendChild(s); }); e.appendChild(f); } else if (x) e.appendChild(d.createTextNode(x)); });
+  }
   function showSlot(slot, v, like) {            // like: the picture's own numbers set the size (Show answer)
     const d = slot.ownerDocument;
     slot.setAttribute('data-mg-on', '1');
@@ -1389,9 +1396,14 @@
       return;
     }
     slot.classList.add('mg-host');
-    const s = d.createElement('span'); s.className = 'mg-a' + (slot.matches('.mg-blank') ? ' blank' : ''); s.textContent = v; slot.appendChild(s);
+    const s = d.createElement('span'); s.className = 'mg-a' + (slot.matches('.mg-blank') ? ' blank' : ''); fracText(s, v); slot.appendChild(s);
     if (like && !slot.matches('.mg-blank')) growTo(slot, s, v);
     fitText(slot, s, like); slot._mg = s;
+    if (s.querySelector('.mg-fr')) {      // a stacked fraction: the box is taller while its answer shows; what stands round it does not move
+      const h = slot.offsetHeight, c = getComputedStyle(slot), m = [parseFloat(c.marginTop) || 0, parseFloat(c.marginBottom) || 0]; slot._mgh = ['height', 'marginTop', 'marginBottom'].map(k => [k, slot.style[k]]);
+      slot.style.height = h * 1.5 + 'px'; slot.style.marginTop = m[0] - h * .25 + 'px'; slot.style.marginBottom = m[1] - h * .25 + 'px';
+      const f = parseFloat(s.style.fontSize) || 0, q = slot.clientHeight * .54; if (f > q) s.style.fontSize = q + 'px';
+    }
   }
   // a word or a long number in a small box of a sentence: the box gets wider while its answer shows, so the answer is easy to read
   function growTo(slot, s, v) {
@@ -1409,7 +1421,8 @@
     slot._mgw = undefined;
   }
   function hideSlot(slot) {
-    slot.removeAttribute('data-mg-on'); if (slot._mgw !== undefined) { slot.style.width = slot._mgw; slot._mgw = undefined; }
+    slot.removeAttribute('data-mg-on'); if (slot._mgh) { slot._mgh.forEach(([k, v]) => { slot.style[k] = v; }); slot._mgh = null; }
+    if (slot._mgw !== undefined) { slot.style.width = slot._mgw; slot._mgw = undefined; }
     [].concat(slot._mg || []).forEach(x => x.remove()); slot._mg = null; (slot._mgq || []).forEach(q => { q.style.visibility = ''; }); slot._mgq = null;
     slot.querySelectorAll && slot.querySelectorAll('.mg-a').forEach(x => x.remove());
     if (slot.nextSibling && slot.nextSibling.dataset && slot.nextSibling.dataset.mg === 'txt') slot.nextSibling.remove();
@@ -1753,6 +1766,8 @@
     if (p.matches('.wcell') && p.querySelector('.ringa, .ringb')) return true;      // the page holds the answer drawn: it shows now (MARK_CSS)
     const r = ringOne(p, a); return cellFill(p, a) || r;
   }
+  // a warm-up problem that holds its answer in its own boxes: its drawn number track fills too
+  const cellTrack = p => { const a = probAns({ kind: 'slide' }, p); return !!a && cellFill(p, String(a).trim().replace(/^=\s*/, '')); };
   function cellFill(p, a) {
     const main = flat(noParen(a)), sq = s => String(s).replace(/\s+/g, '').toLowerCase();
     const pills = [...p.querySelectorAll('.sch, .spick')].filter(x => !x.closest('.wansv'));
@@ -1800,7 +1815,7 @@
       const kd = S.kind === 'slide' ? [...p.querySelectorAll('.jbox .kd.ans')].map(k => k.textContent).join('') : '';
       if (!slots.length && !ringed && !(kd && (kd.replace(/\D/g, '') === noParen(a).replace(/\D/g, '') || partDone(p, kd, noParen(a))) && (noParen(a).match(/[a-z]+/gi) || []).every(w => new RegExp('\\b' + w, 'i').test(textOf(p))))) {        // no box to write in: the answer under the problem
         const d = p.ownerDocument, note = d.createElement('div');
-        note.className = 'mg-note'; note.dataset.mg = 'note'; note.textContent = 'Answer: ' + a;
+        note.className = 'mg-note'; note.dataset.mg = 'note'; const words = d.createElement('span'); fracText(words, 'Answer: ' + a); note.appendChild(words);
         (p.matches('section') ? (p.querySelector('.u, .frame, .say, p') || p).parentNode : p).appendChild(note);
       }
       n++;
@@ -1904,6 +1919,6 @@
     setTimeout(rv, 400);
   }
   window.AwsajMagic = { set: setMagic, off, mode: () => mode, color: () => col, setColor: pickCol, trans: () => trans, setTrans, transMax: () => T_MAX, eraseAt,
-    ans: { has: ansHas, shown: ansShown, toggle: ansToggle, reset: ansReset, one: oneAt, cellShow, cellHide: hideIn }, stepsAnswer, audit, auditSlide, slideKey, slotsIn, shapesIn, solve, sheetAns, slideAns, clear: clearHere, clearRoot: clearMarks };
+    ans: { has: ansHas, shown: ansShown, toggle: ansToggle, reset: ansReset, one: oneAt, cellShow, cellTrack, fracText, cellHide: hideIn }, stepsAnswer, audit, auditSlide, slideKey, slotsIn, shapesIn, solve, sheetAns, slideAns, clear: clearHere, clearRoot: clearMarks };
   ringKeys(); sync();
 })();
