@@ -1927,6 +1927,7 @@
   // leaving a slide: its answers hide again (as the answer line does)
   function ansReset() {
     // each problem first, then the slide: a problem's mark is not one of the slide's filled boxes
+    document.querySelectorAll('#stage [data-mg-red="1"]').forEach(hideIn);      // the red numbers and rings of the answers slides
     [PROB_SEL, 'section, .ypi, #ydpop'].forEach(q => document.querySelectorAll('#stage [data-mg-rev="1"], #ydpop [data-mg-rev="1"]').forEach(r => { if (r.matches(q)) hideIn(r); }));
     document.querySelectorAll('#stage .ansoff, #stage .lpoff').forEach(x => x.classList.remove('ansoff', 'lpoff'));
   }
