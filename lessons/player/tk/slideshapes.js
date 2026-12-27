@@ -48,9 +48,9 @@
   // the closed shapes of a picture: [{ e, c color ('' = only an outline), k kind, P corners, x, y, w, h, lt letter }]. tool: a tool's picture, not the slide's
   function shapes(svg, tool) {
     const V = svg.getBoundingClientRect(), A = V.width * V.height; if (!A) return []; let L = [];
-    const E = [...svg.querySelectorAll(Q)]; if (E.length > 700) return [];
+    const E = [...svg.querySelectorAll(Q)]; if (E.length > (tool ? 700 : 1500)) return [];
     E.forEach(e => {
-      if (e.closest('defs, clipPath, mask, pattern, symbol, marker, [data-tt], [data-ring], .pw-c')) return; const st = getComputedStyle(e), f0 = e._ssf || hex(st.fill), sk = hex(st.stroke); if (!f0 && (tool || !sk || st.strokeDasharray !== 'none')) return;
+      if (e.closest('defs, clipPath, mask, pattern, symbol, marker, [data-tt], [data-ring], .pw-c, .sh-handle')) return; const st = getComputedStyle(e), f0 = e._ssf || hex(st.fill), sk = hex(st.stroke); if (!f0 && (tool || !sk || st.strokeDasharray !== 'none')) return;
       if (f0 && light(f0) > .93 && st.strokeDasharray !== 'none') return;      // an empty place, to be filled
       if (e.tagName === 'rect' && +e.getAttribute('rx') > (tool ? 5 : 4)) return;
       const b = e.getBoundingClientRect(), w = b.width, h = b.height; if (w * h < A * .0011 || Math.min(w, h) < Math.max(w, h) * .06 || w * h < 30) return; const o = e.closest('[opacity]'); if (!tool && o && +o.getAttribute('opacity') < .3) return;
@@ -60,12 +60,13 @@
       const d = L.find(q => near(q.x, t.x, 2) && near(q.y, t.y, 2) && near(q.w, w, 3) && near(q.h, h, 3)); if (d) { if (t.c) Object.assign(d, t, { sk: sk || d.sk }); return; } L.push(t);
     });
     const mx = Math.max(0, ...L.map(t => t.a)), T = [...svg.querySelectorAll('text')].map(t => { const b = t.getBoundingClientRect(); return { t: t.textContent.trim(), x: b.left + b.width / 2, y: b.top + b.height / 2, h: b.height }; }).filter(t => t.t);
-    L = L.filter(t => t.a > mx * (tool ? .02 : .012));
+    L = L.filter(t => t.a > mx * (tool ? .02 : .005) && !(t.c && t.c !== '#ffffff' && light(t.c) < .2 && !S.name(t.c)));
     // a number in its circle or box is not a shape of the problem
+    if (!tool && L.some(t => tinted(t.c))) L = L.filter(t => t.c || t.P || !(S.name(t.sk) || T.some(q => near(q.x, t.cx, 6) && near(q.y, t.cy, 8) && q.h > t.h * .4)));
     if (tool) L = L.filter(t => !((t.sk === '#1857b8' && t.e.tagName !== 'polygon' ? !t.c || t.k === 'curve' : t.a < mx * .14 && /^(circle|square|rectangle|curve)$/.test(t.k)) && T.some(q => near(q.x, t.cx, 6) && near(q.y, t.cy, 6) && q.h > t.h * .5)));
     // a frame, a card or a hoop round other shapes; a whole that is cut into parts
     const inn = (q, t) => q !== t && q.x >= t.x - 2 && q.y >= t.y - 2 && q.r <= t.r + 2 && q.b <= t.b + 2 && q.a < t.a * .93;
-    L.forEach(t => { const I = L.filter(q => inn(q, t)); t.box = I.length && (!tinted(t.c) || I.length > 1 && I.reduce((a, q) => a + q.a, 0) > t.a * .6 || I.some(q => q.a > t.a * .1) && light(t.c) > .9); });
+    L.forEach(t => { const I = L.filter(q => inn(q, t)); t.box = I.length && !(t.k === 'curve' && tinted(t.c) && light(t.c) < .93) && (!tinted(t.c) || I.length > 1 && I.reduce((a, q) => a + q.a, 0) > t.a * .6 || I.some(q => q.a > t.a * .1) && light(t.c) > .9); });
     L = L.filter(t => !t.box);
     const AB = T.filter(t => /^[A-H]$/.test(t.t)); if (AB.length > 1) L.forEach(t => { const q = AB.map(z => ({ z, d: Math.hypot(z.x - t.cx, z.y - t.cy) })).sort((a, b) => a.d - b.d)[0]; if (q.d < Math.max(t.w, t.h) * .55 + 50 && !L.some(o => o !== t && Math.hypot(q.z.x - o.cx, q.z.y - o.cy) < q.d - 1)) t.lt = q.z.t; });
     return L;
@@ -125,7 +126,7 @@
     if (!col.length && !/^(shapes2d|patternblocks|paperfold)$/.test(key)) return null;
     const CC = [...new Set(col.map(t => t.c))], sh = { K: {}, F, mix: mix && CC.length === 1 ? CC[0] : '', no: new Set(), white: !col.length }, seen = {}; let hit = 0;
     if (mix && !sh.mix) return null;
-    each(() => { const v = picOf(ctx); if (!v) return; plan(ctx, sh, v).forEach(([t, c]) => { hit++; const n = t.c && S.name(t.c); if (n && c) (seen[n] = seen[n] || new Set()).add(word(c)); }); });
+    each(() => { const v = picOf(ctx); if (!v) return; plan(ctx, sh, v).forEach(([t, c]) => { hit++; const n = t.c && S.name(t.c); if (window.AWSAJ_SSLOG && n && c && word(c) !== n) console.log('SEEN odd', t.c, t.sk, t.k, c, t.e.outerHTML.slice(0, 160)); if (n && c) (seen[n] = seen[n] || new Set()).add(word(c)); }); });
     // a color the steps name must stay the color in the picture: its word changes too, or the shape keeps its color
     const W = {}, all = Object.keys(seen).filter(has); all.forEach(n => { const to = [...seen[n]]; if (to.length === 1 && to[0] === n) return; if (to.length !== 1 || to[0] === 'white' || new RegExp(`\\b${n}\\b`).test(prob) || all.some(m => m !== n && seen[m].has(to[0]))) sh.no.add(n); else W[n] = to[0]; });
     if (sh.no.size) Object.keys(W).forEach(n => { sh.no.add(n); delete W[n]; });
@@ -135,12 +136,15 @@
   const BOARD = /^#(fffdf7|f6f3ec|fffbea|fafbfc|fffefa)$/;
   // the tool's shapes in this picture and their new colors: [[shape, color]]
   function plan(ctx, sh, v) {
-    const key = ctx.def.key; let T = shapes(v, true).filter(t => !BOARD.test(t.c) && t.c !== '#1857b8' && (t.sk || /^(geoboard|symmetry)$/.test(key))); if (key === 'geoboard') T = T.filter(t => t.e.tagName === 'path'); if (key === 'shapehunt') T = T.filter(t => /^#(cfe3f7|d9f0d3)$/.test(t.c)); if (!T.length) return [];
+    const key = ctx.def.key; let T = shapes(v, true).filter(t => !BOARD.test(t.c) && t.c !== '#1857b8' && (t.sk || /^(geoboard|symmetry|grid)$/.test(key))); if (/^(geoboard|tangram)$/.test(key)) T = T.filter(t => t.e.tagName === 'path'); if (key === 'shapehunt') T = T.filter(t => /^#(cfe3f7|d9f0d3)$/.test(t.c)); if (!T.length) return [];
+    if (sh.mix && /^(geoboard|grid|walkedge)$/.test(key)) { const mx = Math.max(...T.map(t => t.a)); return T.filter(t => t.e.tagName !== 'rect' && t.a > mx * .25).map(t => [t, sh.mix]); }      // squares colored on a grid: the tool draws them as one shape
     if (sh.mix) return T.filter(t => fam(t.c)).map(t => [t, sh.mix]);      // shaded parts of a figure
     if (!/^(grid|walkedge|quadgrid)$/.test(key)) T = T.filter(t => t.c || idOf(t.e) && sh.F.every(f => f.c)); if (!T.length || T.length > 60) return [];
     if (sh.white) T = T.filter(t => !fam(t.c) || key === 'patternblocks' && light(t.c) < .75);
+    if (key === 'areamodel' && T.length !== sh.F.filter(f => tinted(f.c)).length) return [];
+    const pt = t => fam(t.c) || key === 'paperfold' && t.c === '#dbe8fb';
     const ids = T.map(t => { const i = idOf(t.e); return i ? i + '/' + t.k : ''; }), free = T.filter((t, i) => !ids[i] || !(ids[i] in sh.K)); let m = new Map(); if (free.length) m = pairs(free, sh.F);
-    return T.map((t, i) => { const j = free.indexOf(t); let c = j < 0 ? sh.K[ids[i]] : m.has(j) ? m.get(j).c || '#ffffff' : null; if (j >= 0 && c && ids[i]) sh.K[ids[i]] = c; return c ? [t, c] : null; }).filter(Boolean);
+    return T.map((t, i) => { const j = free.indexOf(t); let c = j < 0 ? sh.K[ids[i]] : m.has(j) ? m.get(j).c || '#ffffff' : null; if (j >= 0 && c && ids[i]) sh.K[ids[i]] = c; return c ? [t, c] : null; }).filter(Boolean).map((q, i, A) => { const f = A.find(z => pt(z[0]) && z[0].k === q[0].k && near(z[0].a, q[0].a, q[0].a * .1)); return f && pt(q[0]) && T.length < sh.F.length && word(f[1]) !== word(q[1]) ? [q[0], f[1]] : q; });      // 2 parts of one cut shape: one color
   }
   function paintShape(ctx, v) {
     const sh = ctx.sl.sh, done = []; plan(ctx, sh, v).forEach(([t, c]) => {
@@ -173,7 +177,7 @@
   function parts(v) { const V = v.getBoundingClientRect(), L = []; v.querySelectorAll(Q).forEach(e => { if (e.closest('defs, clipPath')) return; const f = fam(e._ssf || hex(getComputedStyle(e).fill)); if (!f) return; const b = e.getBoundingClientRect(); if (b.width * b.height < V.width * V.height * .0004) return; L.push({ e, f, cy: b.top + b.height / 2, x: b.left, y: b.top, r: b.right, b: b.bottom, h: b.height }); }); return L; }
   function paintPart(ctx, v) {
     const m = ctx.sl.pt, big = [], E = [...v.querySelectorAll('rect,circle,ellipse,polygon,polyline,path,line,text,tspan')].filter(e => !e._ssp && !e.closest('defs, clipPath')).map(e => { const s = getComputedStyle(e); return [e, hex(s.fill), hex(s.stroke)]; });
-    E.forEach(([e, f, k]) => { e._ssp = 1; const a = fam(f), b = fam(k), txt = /^(text|tspan)$/.test(e.tagName), L = f && hsl(f)[2];
+    E.forEach(([e, f, k]) => { e._ssp = 1; const a = fam(f), b = fam(k), txt = /^(text|tspan)$/.test(e.tagName), L = f && hsl(f)[2]; if (e.tagName === 'rect' && getComputedStyle(e).strokeDasharray !== 'none') return;
       if (a) { const c = m[a]; e._ssf = f; e.style.fill = txt || L < .5 && e.tagName !== 'rect' ? strong(c, .38) : L > .895 ? tint(c, .7) : c; if (!txt && L >= .5) big.push([e, c, e.getBoundingClientRect()]); }
       if (b && !txt) e.style.stroke = strong(m[b], .42); });
     const D = big.filter(q => light(q[1]) < .5); if (D.length) v.querySelectorAll('text, line[stroke-linecap]').forEach(t => { const st = getComputedStyle(t), b = t.getBoundingClientRect(), x = b.left + b.width / 2, y = b.top + b.height / 2, d = D.find(q => x > q[2].left && x < q[2].right && y > q[2].top && y < q[2].bottom); if (!d) return; if (t.tagName === 'text') t.style.fill = '#fff'; else if (light(hex(st.stroke) || '#ffffff') < .35 && b.width < d[2].width * .8 && b.height < d[2].height * .5) t.style.stroke = '#fff'; });
@@ -181,7 +185,7 @@
   /* ---------------- 3. solids */
   const K3 = k => String(k || '').toLowerCase().replace('rectangular prism', 'cuboid').replace(/(square|triangular)(-based)? pyramid|tetrahedron/, 'pyramid').trim();
   function learnSolid(ctx, R, each, has) {
-    const L = R.sol; if (!L.length) return null; if (ctx.def.key === 'volume') { const n = new Set(L.map(s => s.n)); return n.size === 1 ? { vol: L.slice().sort((a, b) => b.els.length - a.els.length)[0].tone } : null; }
+    const L = R.sol; if (!L.length) return null; if (ctx.def.key === 'volume') { const n = new Set(L.map(s => s.n)); if (n.size !== 1) return null; const T = L.slice().sort((a, b) => b.els.length - a.els.length)[0].tone; return { vol: T, box: { o: T[1], g: tint(T[1], .55) } }; }
     return { sol: L, keep: has('orange') || has('green') };
   }
   function solidFor(ctx, names) { const L = ctx.sl.sol, used = new Set(), one = L.every(s => s.n === L[0].n); return names.map(n => { const k = K3(n); let j = L.findIndex((s, i) => !used.has(i) && s.k === k); if (j < 0 && /^(cube|cuboid)$/.test(k)) j = L.findIndex((s, i) => !used.has(i) && /^(cube|cuboid)$/.test(s.k)); if (j >= 0) { used.add(j); return L[j]; } return L.find(s => s.k === k) || (one || names.length === 1 && L.length === 1 ? L[0] : null); }); }
@@ -192,12 +196,12 @@
     const X = D.map(g => { const E = [...g.querySelectorAll('[data-f]')].filter(e => !e.hasAttribute('fill-opacity')).map(e => { const f = e._ssf || (e._ssf = hex(getComputedStyle(e).fill)); return [e, f, f === hex(e.dataset.b) ? 'b' : fam(f) || 'x']; }); return { E, m: [...new Set(E.map(q => q[2]))] }; });
     const teach = ctx.sl.keep || X.some(x => x.m.length > 1);      // orange and green faces that the steps talk about
     X.forEach((x, i) => { const s = Z[i]; if (!s || !x.E.length || teach && x.m[0] !== 'b' || x.m.length > 1) return; const mx = Math.max(...x.E.map(q => light(q[1])));
-      x.E.forEach(([e, f]) => { const k = e.tagName === 'circle' ? 1 : light(f) / mx, c = k > .985 && x.E.length > 1 ? tint(s.c, x.E.length < 5 ? .3 : .12) : dim(s.c, 1 - (1 - k) * 2.3); e.style.fill = c; if (hex(getComputedStyle(e).stroke) && e.tagName !== 'circle') e.style.stroke = c; });
+      x.E.forEach(([e, f]) => { const k = e.tagName === 'circle' ? 1 : light(f) / mx, c = k > .985 && x.E.length > 1 ? tint(s.c, x.E.length < 5 ? .3 : .12) : dim(s.c, 1 - (1 - k) * 1.6); e.style.fill = c; if (hex(getComputedStyle(e).stroke) && e.tagName !== 'circle') e.style.stroke = c; });
       D[i].querySelectorAll('path[stroke="#5b6877"]').forEach(e => { e.style.stroke = light(s.c) < .45 ? '#dfe6ee' : '#3a4654'; }); });
   }
   /* ---------------- the hooks */
   // the number boxes in the steps' words take the parts' colors (tk.css, .wy-slo and .wy-slg)
-  function vars(ctx) { const m = (ctx.sl || {}).pt || {}, r = ctx.root; ['o', 'g'].forEach(k => { const c = m[k]; r.classList.toggle('wy-sl' + k, !!c); if (c) { r.style.setProperty('--sl-' + k, light(c) > .75 ? c : tint(c, .62)); r.style.setProperty('--sl-' + k + 'b', strong(c, .5)); r.style.setProperty('--sl-' + k + 't', strong(c, .38)); } }); }
+  function vars(ctx) { const m = (ctx.sl || {}).pt || (ctx.sl || {}).box || {}, r = ctx.root; ['o', 'g'].forEach(k => { const c = m[k]; r.classList.toggle('wy-sl' + k, !!c); if (c) { r.style.setProperty('--sl-' + k, light(c) > .75 ? c : tint(c, .62)); r.style.setProperty('--sl-' + k + 'b', strong(c, .5)); r.style.setProperty('--sl-' + k + 't', strong(c, .38)); } }); }
   const mine = k => SHAPE.test(k) || PART.test(k) || SOLID.test(k), L0 = S.learn, P0 = S.paint, W0 = S.words;
   S.learn = (ctx, each) => mine(ctx.def.key) ? learn(ctx, each) : L0(ctx, each);
   S.paint = ctx => { if (!ctx.sl || !ctx.sl.ss) return P0(ctx); const v = picOf(ctx); if (!v) return; if (ctx.sl.pt) paintPart(ctx, v); if (ctx.sl.sh) paintShape(ctx, v); if (ctx.sl.sol || ctx.sl.vol) paintSolid(ctx, v); };
