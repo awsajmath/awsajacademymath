@@ -210,20 +210,20 @@
   },
   {
    "n": 24,
-   "say": "Find both answers first, then compare.",
-   "ask": "Which is more: 3/4 of 20 or 2/3 of 24?",
-   "look_for": {
-    "right": "15 and 16. 2/3 of 24 is more.",
-    "mistake": "Compares the fractions only: picks 3/4 of 20 because 3/4 is bigger."
-   }
-  },
-  {
-   "n": 25,
    "say": "Divide by 5, then multiply by 3.",
    "ask": "Is 3/5 of 15 equal to 5?",
    "look_for": {
     "right": "False. 15 ÷ 5 = 3, 3 × 3 = 9. 3/5 is more than half, so it must be more than 7.",
     "mistake": "Circles True: divides 15 by 3."
+   }
+  },
+  {
+   "n": 25,
+   "say": "Find both answers first, then compare.",
+   "ask": "Which is more: 3/4 of 20 or 2/3 of 24?",
+   "look_for": {
+    "right": "15 and 16. 2/3 of 24 is more.",
+    "mistake": "Compares the fractions only: picks 3/4 of 20 because 3/4 is bigger."
    }
   },
   {

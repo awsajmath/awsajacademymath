@@ -210,20 +210,20 @@
   },
   {
    "n": 24,
-   "say": "5 intervals of 2 tenths make 10 tenths.",
-   "ask": "How many tenths are there from 3 to 4?",
-   "look_for": {
-    "right": "10 intervals. Each interval is 0.1 · 5 intervals. Each interval is 0.2 · 2 intervals. Each interval is 0.5. These are the only 3 ways with 2 or more intervals.",
-    "mistake": "Writes 0.5 for 5 intervals."
-   }
-  },
-  {
-   "n": 25,
    "say": "The line goes from 4 to 5 in 5 equal intervals.",
    "ask": "What is each interval worth?",
    "look_for": {
     "right": "0.2; 4.4",
     "mistake": "Writes 4.2 in the box: counts each jump as 0.1."
+   }
+  },
+  {
+   "n": 25,
+   "say": "5 intervals of 2 tenths make 10 tenths.",
+   "ask": "How many tenths are there from 3 to 4?",
+   "look_for": {
+    "right": "10 intervals. Each interval is 0.1 · 5 intervals. Each interval is 0.2 · 2 intervals. Each interval is 0.5. These are the only 3 ways with 2 or more intervals.",
+    "mistake": "Writes 0.5 for 5 intervals."
    }
   }
  ]
