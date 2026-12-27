@@ -142,7 +142,7 @@ function judgeSlide(s, next) {
     // 3 the warm-up and Check boxes agree with their answers slide
     if (next && next.probs[k] && next.probs[k].line && next.probs[k].no === p.no) {
       const key = next.probs[k].line, have = nums(key), html = [...after.matchAll(/(?:\d+ )?(?:⟦[^⟧]*⟧|\d+)\/(?:⟦[^⟧]*⟧|\d+)|⟦[^⟧]*⟧/g)].filter(m => m[0].includes('⟦')).map(m => m[0]).flatMap(nums), mine = html.concat((p.wrote || []).flatMap(nums).filter(x => !have.some(h => h.split(/[ /]/).includes(x))));
-      if (have.length && mine.length && !/(?:halves|thirds?|fourths?|fifths?|sixths?|sevenths?|eighths?|ninths?|tenths?|twelfths?)\b/.test(key) && !have.some(h => /:/.test(h) && h.split(':').join() === mine.join()) && !p.boxes.some(b => b.point || (b.an && /:/.test(b.an)))) { const no = mine.filter(x => !have.some(h => h === x || h.replace(/^\d+ /, '') === x || +h === +x)); if (no.length === mine.length || (no.length && have.some(h => h.includes('/')))) say(p, 'box', `shows ${mine.join(' and ')}, the answers slide says ${cut(key.replace(/^= /, ''), 60)}`); }
+      if (have.length && mine.length && !/(?:halves|thirds?|fourths?|fifths?|sixths?|sevenths?|eighths?|ninths?|tenths?|twelfths?)\b/.test(key) && !have.some(h => /:/.test(h) && h.split(':').join() === mine.join()) && !p.boxes.some(b => b.point || (b.an && /:/.test(b.an)))) { const no = mine.filter(x => !have.some(h => h === x || h.replace(/^\d+ /, '') === x || +h === +x || (h.split('/')[0] === x && /□ ?(?:[a-z]+s\b|\/)/.test(p.before)))); if (no.length === mine.length || (no.length && have.some(h => h.includes('/')))) say(p, 'box', `shows ${mine.join(' and ')}, the answers slide says ${cut(key.replace(/^= /, ''), 60)}`); }
     }
     // 4 the right choice is ringed
     if (p.ch && !list) {

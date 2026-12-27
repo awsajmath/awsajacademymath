@@ -22,6 +22,8 @@ case1('', { before: 'Circle 2. Draw 2 jumps. 2 + 2 = □', after: '2 + 2 = ⟦4�
 case1('wrongring', { before: 'Read the scale. □ g', after: 'Read the scale. ⟦44⟧ g', line: 'Answer: 44 g', rings: ['40'] });
 case1('spare', { before: 'Measure your eraser. □ cm', after: 'Measure your eraser. □ cm', boxes: [{ got: '' }], line: 'Answer: Answers vary.' });
 case1('', { line: 'Answer: 10', rings: ['10'] }, { covered: [{ why: 'covered', t: '10', by: 'the answer picture' }] });      // a ring round a number that is still there
+const check = got => judgeLesson([{ n: 5, sec: 'Check', bar: 'Check', probs: [{ no: '6', before: '3/4 = □ eighths', after: `3/4 = ⟦${got}⟧ eighths`, boxes: [{ got }] }] }, { n: 6, sec: 'Check', bar: 'Check answers', probs: [{ no: '6', before: '', after: '', boxes: [], line: '6/8' }] }]).map(f => f.is).join();
+ok(check('6') === '', 'the box 6 eighths against the answers slide 6/8: ' + check('6')); ok(check('8').includes('box'), 'the box 8 eighths against 6/8 was not found');
 (async () => {
   if (process.argv[2] !== 'rules') {
     // a real lesson as it is, and the same lesson with a wrong answer and an empty box
