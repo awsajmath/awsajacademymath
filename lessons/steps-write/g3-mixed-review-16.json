@@ -122,6 +122,7 @@
   ]
  },
  "wedo-1": {
+  "asks": {"n": 3, "0": "How many equal parts are there in all?"},
   "goal": "We find: the shaded fraction.",
   "steps": [
    "Count all the equal parts: 6. That is the bottom number.",
@@ -480,6 +481,7 @@
   ]
  },
  "youdo-3": {
+  "asks": {"n": 3, "0": "How many equal parts are there in all?"},
   "goal": "We find: the fraction Maryam eats.",
   "steps": [
    "Count all the equal pieces: 10. That is the bottom number.",

@@ -157,6 +157,7 @@
   ]
  },
  "wedo-2": {
+  "asks": {"n": 2, "0": "How many tens are there?"},
   "goal": "We find: the ones in 27.",
   "steps": [
    "27 has 2 tens. That is 20.",
@@ -199,6 +200,7 @@
   ]
  },
  "wedo-3": {
+  "asks": {"n": 2, "0": "How many cubes is each one?"},
   "goal": "We find: which one is heavier.",
   "steps": [
    "The book is 6 cubes. The ball is 3 cubes.",
@@ -241,6 +243,7 @@
   ]
  },
  "youdo-0": {
+  "asks": {"n": 2, "0": "How many tens are there?"},
   "goal": "We find: the ones in 34.",
   "steps": [
    "34 has 3 tens. That is 30.",
@@ -406,6 +409,7 @@
   ]
  },
  "youdo-2": {
+  "asks": {"n": 2, "0": "How many cubes is each one?"},
   "goal": "We find: which one is lighter.",
   "steps": [
    "The apple is 4 cubes. The watermelon is 9 cubes.",

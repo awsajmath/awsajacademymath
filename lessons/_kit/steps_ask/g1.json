@@ -1389,8 +1389,8 @@
   "youdo-1": {"k": 1, "ask": "Which group has more full rows?", "n": 3, "step": "Count B: 4 rows of 10 and 9 more. That is 49.", "w": "04cc3d8a"},
   "youdo-2": {"k": 0, "ask": "Where does the string end?", "n": 3, "step": "All start at the same line. Find the end of the string.", "w": "aebb77bd"}
  },
- "g1-mixed-review-14": {
-  "wedo-0": {"k": 0, "ask": "How many pears are on 1 plate?", "n": 3, "step": "Each plate has 3. Count in 3s.", "w": "57c5205e"}
+ "g1-mixed-review-15": {
+  "wedo-3": {"k": 0, "ask": "How many pears are on 1 plate?", "n": 3, "step": "Each plate has 3. Count in 3s.", "w": "57c5205e"}
  },
  "g1-mixed-review-16": {
   "wedo-0": {"k": 0, "ask": "How much is 1 mark?", "n": 3, "step": "The line goes from 0 to 100. Each mark is 10.", "w": "7659380b"},

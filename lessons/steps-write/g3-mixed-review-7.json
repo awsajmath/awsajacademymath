@@ -15,6 +15,7 @@
   "answer": "They cost 43 riyals."
  },
  "wedo-1": {
+  "asks": {"n": 3, "0": "What is each mark worth?"},
   "goal": "We find: the mass of the bag.",
   "steps": [
    "The dial goes up to 1,000 g. Each long mark is 100 g.",
@@ -45,6 +46,7 @@
   "answer": "63 ÷ 7 = 9."
  },
  "wedo-3": {
+  "asks": {"n": 3, "1": "Are the parts the same size?"},
   "goal": "We find: which fraction is greater.",
   "steps": [
    "Look at the bars for 1/4 and 1/10.",
@@ -173,6 +175,7 @@
   ]
  },
  "youdo-1": {
+  "asks": {"n": 3, "0": "Do we know the total?"},
   "goal": "We find: the number that goes with 9 to make 45.",
   "steps": [
    "9 groups of a number make 45.",
@@ -203,6 +206,7 @@
   "answer": "Noor has 18 riyals left."
  },
  "youdo-3": {
+  "asks": {"n": 3, "0": "What is each mark worth?"},
   "goal": "We find: the mass of the watermelon.",
   "steps": [
    "The needle is past 2 kg. Each small mark is 100 g.",

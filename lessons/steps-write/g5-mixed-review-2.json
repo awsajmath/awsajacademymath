@@ -101,6 +101,7 @@
   ]
  },
  "wedo-1": {
+  "asks": {"n": 3, "0": "Which 2 hundredths is it between?"},
   "goal": "We find: 4.736 rounded to the nearest hundredth.",
   "steps": [
    "4.736 is between 4.73 and 4.74.",
@@ -222,6 +223,7 @@
   ]
  },
  "wedo-3": {
+  "asks": {"n": 3, "0": "Do we go across or up first?"},
   "goal": "We find: the coordinates of A.",
   "steps": [
    "Start at 0. Go across to A: 3.",
@@ -297,6 +299,7 @@
   ]
  },
  "youdo-0": {
+  "asks": {"n": 3, "0": "Which 2 tenths is it between?"},
   "goal": "We find: 3.28 rounded to the nearest tenth.",
   "steps": [
    "3.28 is between 3.2 and 3.3.",
@@ -365,6 +368,7 @@
   ]
  },
  "youdo-1": {
+  "asks": {"n": 3, "0": "Do we go across or up first?"},
   "goal": "We find: the letter at (8, 5).",
   "steps": [
    "Start at 0. Go 8 across.",

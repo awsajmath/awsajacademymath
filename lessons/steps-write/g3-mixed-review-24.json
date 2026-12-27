@@ -59,6 +59,7 @@
   ]
  },
  "wedo-1": {
+  "asks": {"n": 3, "0": "What is special about an isosceles triangle?"},
   "goal": "We find: the triangle with 2 equal sides.",
   "steps": [
    "An isosceles triangle has 2 equal sides.",
@@ -160,6 +161,7 @@
   ]
  },
  "wedo-3": {
+  "asks": {"n": 3, "1": "Are the parts the same size?"},
   "goal": "We find: which fraction is greater.",
   "steps": [
    "Look at the bars for 2/3 and 2/8.",
@@ -195,6 +197,7 @@
   ]
  },
  "youdo-0": {
+  "asks": {"n": 3, "0": "What is a right angle?"},
   "goal": "We find: all the right triangles.",
   "steps": [
    "A right triangle has 1 square corner (a right angle).",
@@ -252,6 +255,7 @@
   ]
  },
  "youdo-1": {
+  "asks": {"n": 3, "1": "Are the parts the same size?"},
   "goal": "We find: which fraction is greater.",
   "steps": [
    "Look at the bars for 3/8 and 7/8.",

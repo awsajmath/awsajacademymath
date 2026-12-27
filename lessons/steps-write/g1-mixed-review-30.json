@@ -1,5 +1,6 @@
 {
  "wedo-0": {
+  "asks": {"n": 3, "1": "How many ones are there now?"},
   "goal": "We find: the ones that go with 30 to make 44.",
   "steps": [
    "The rods are 3 tens. That is 30.",
@@ -569,6 +570,7 @@
   ]
  },
  "youdo-3": {
+  "asks": {"n": 3, "1": "How many ones are there now?"},
   "goal": "We find: the ones that go with 40 to make 62.",
   "steps": [
    "The rods are 4 tens. That is 40.",

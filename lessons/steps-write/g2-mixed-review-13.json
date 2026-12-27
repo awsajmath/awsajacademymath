@@ -1,5 +1,6 @@
 {
  "wedo-0": {
+  "asks": {"n": 3, "0": "What is 1 space worth?"},
   "goal": "We find: the number at the arrow.",
   "steps": [
    "The line goes from 0 to 1,000. It has 10 equal spaces.",
@@ -350,6 +351,7 @@
   ]
  },
  "youdo-2": {
+  "asks": {"n": 3, "0": "What is 1 space worth?"},
   "goal": "We find: the number at the arrow.",
   "steps": [
    "The line goes from 750 to 760. It has 10 equal spaces.",

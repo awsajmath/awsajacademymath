@@ -150,6 +150,7 @@
   ]
  },
  "wedo-1": {
+  "asks": {"n": 3, "0": "What numbers do we say when we count in 3s?"},
   "goal": "We find: all the multiples of 3.",
   "steps": [
    "Count in 3s: 12, 15, 18, 21, 24, 27, 30.",

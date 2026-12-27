@@ -1,5 +1,6 @@
 {
  "wedo-0": {
+  "asks": {"n": 3, "0": "Which place do we look at first?"},
   "goal": "We find: the order from smallest to greatest.",
   "steps": [
    "Look at the hundreds: 5, 3 and 5. 3 hundreds is the least, so 351 is first.",
@@ -142,6 +143,7 @@
   ]
  },
  "wedo-2": {
+  "asks": {"n": 3, "0": "Where does it start?"},
   "goal": "We find: how long the crayon is.",
   "steps": [
    "The crayon starts at 0.",
@@ -212,6 +214,7 @@
   ]
  },
  "youdo-0": {
+  "asks": {"n": 3, "1": "Is it more than 1 meter?"},
   "goal": "We find: how tall the plant is.",
   "steps": [
    "Go across from the top of the plant to the meter stick.",
@@ -282,6 +285,7 @@
   ]
  },
  "youdo-2": {
+  "asks": {"n": 3, "0": "Which place do we look at first?"},
   "goal": "We find: the order from greatest to smallest.",
   "steps": [
    "Look at the hundreds: 7, 0 and 7. 97 has no hundreds, so it is last.",

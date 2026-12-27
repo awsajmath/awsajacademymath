@@ -36,6 +36,7 @@
   ]
  },
  "wedo-1": {
+  "asks": {"n": 3, "0": "How many equal parts are there in all?"},
   "goal": "We find: the fraction of the area that is shaded.",
   "steps": [
    "Count the equal parts: 4. That is the bottom number.",

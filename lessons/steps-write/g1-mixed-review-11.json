@@ -120,6 +120,7 @@
   ]
  },
  "wedo-2": {
+  "asks": {"n": 3, "1": "Is there a curved side?"},
   "goal": "We find: the shape that can roll.",
   "steps": [
    "Look for a curved side.",
@@ -156,6 +157,7 @@
   ]
  },
  "wedo-3": {
+  "asks": {"n": 3, "0": "What does 1 circle show?"},
   "goal": "We find: how many circles to draw.",
   "steps": [
    "The key says 1 circle is 1 child.",
@@ -200,6 +202,7 @@
   ]
  },
  "youdo-0": {
+  "asks": {"n": 3, "0": "Which number is the whole?"},
   "goal": "We find: the missing number.",
   "steps": [
    "13 is the whole. 9 is 1 part.",
@@ -373,6 +376,7 @@
   ]
  },
  "youdo-3": {
+  "asks": {"n": 3, "0": "Can it roll?"},
   "goal": "We find: how many shapes have only flat faces.",
   "steps": [
    "Look for the curved shapes: the cone and the sphere.",

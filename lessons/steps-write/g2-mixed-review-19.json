@@ -131,6 +131,7 @@
   ]
  },
  "wedo-2": {
+  "asks": {"n": 3, "0": "Is the long hand on the past side or the to side?"},
   "goal": "We find: the time on the clock.",
   "steps": [
    "The long hand is on 2. It is on the right side, so we say “past”.",
@@ -234,6 +235,7 @@
   ]
  },
  "youdo-0": {
+  "asks": {"n": 3, "0": "Is the long hand on the past side or the to side?"},
   "goal": "We find: the time on the clock.",
   "steps": [
    "The long hand is on 8. It is on the left side, so we say “to”.",

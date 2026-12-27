@@ -1,5 +1,6 @@
 {
  "wedo-0": {
+  "asks": {"n": 3, "0": "How much is 1 space?"},
   "goal": "We find: the number at the arrow.",
   "steps": [
    "The line goes from 200 to 300. It has 10 equal spaces.",
@@ -174,6 +175,7 @@
   ]
  },
  "wedo-3": {
+  "asks": {"n": 3, "1": "What does the scale go up in?"},
   "goal": "We find: the top of the Wind bar.",
   "steps": [
    "Find Wind in the table: 6.",
@@ -309,6 +311,7 @@
   ]
  },
  "youdo-1": {
+  "asks": {"n": 3, "1": "What does the scale go up in?"},
   "goal": "We find: the top of the Dates bar.",
   "steps": [
    "Find Dates in the table: 7.",
@@ -387,6 +390,7 @@
   ]
  },
  "youdo-2": {
+  "asks": {"n": 3, "0": "How much is 1 space?"},
   "goal": "We find: the number at the arrow.",
   "steps": [
    "The line goes from 600 to 800. It has 10 equal spaces.",

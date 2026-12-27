@@ -170,6 +170,7 @@
   ]
  },
  "wedo-3": {
+  "asks": {"n": 3, "0": "Which hand shows the hour?"},
   "goal": "We find: the time in numbers.",
   "steps": [
    "The short hand is past 2. The hour is 2.",
@@ -301,6 +302,7 @@
   ]
  },
  "youdo-1": {
+  "asks": {"n": 3, "0": "Which hand shows the hour?"},
   "goal": "We find: the time in numbers.",
   "steps": [
    "The short hand is past 10. The hour is 10.",

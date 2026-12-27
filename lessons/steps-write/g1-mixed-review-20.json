@@ -1,5 +1,6 @@
 {
  "wedo-0": {
+  "asks": {"n": 3, "0": "Which blocks are tens?"},
   "goal": "We find: the tens and the ones in 46.",
   "steps": [
    "Count the rods. There are 4 tens.",
@@ -132,6 +133,7 @@
   ]
  },
  "wedo-2": {
+  "asks": {"n": 3, "0": "What is a side?"},
   "goal": "We find: how many sides the shape has.",
   "steps": [
    "A side is a straight line. Put a dot on the first one.",
@@ -281,6 +283,7 @@
   ]
  },
  "wedo-3": {
+  "asks": {"n": 3, "1": "Are the parts equal?"},
   "goal": "We find: the shape that shows one half.",
   "steps": [
    "Look at the parts of each shape.",
@@ -348,6 +351,7 @@
   ]
  },
  "youdo-0": {
+  "asks": {"n": 3, "0": "What do we count on each shape?"},
   "goal": "We find: the shape with 4 sides.",
   "steps": [
    "Count the sides of each shape.",
@@ -465,6 +469,7 @@
   ]
  },
  "youdo-2": {
+  "asks": {"n": 3, "0": "What is the whole?"},
   "goal": "We find: the other part of 82.",
   "steps": [
    "The whole is 82. One part is 80.",

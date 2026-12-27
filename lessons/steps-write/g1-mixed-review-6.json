@@ -113,6 +113,7 @@
   ]
  },
  "wedo-2": {
+  "asks": {"n": 3, "1": "Are the 2 parts the same size?"},
   "goal": "We find: the shape that shows one half.",
   "steps": [
    "One half is 1 of 2 equal parts.",
@@ -149,6 +150,7 @@
   ]
  },
  "wedo-3": {
+  "asks": {"n": 3, "0": "Do they start at the same line?"},
   "goal": "We find: the longer one.",
   "steps": [
    "Both start at the same line.",
@@ -360,6 +362,7 @@
   ]
  },
  "youdo-3": {
+  "asks": {"n": 3, "0": "How many equal parts are there?"},
   "goal": "We find: the fraction.",
   "steps": [
    "The rectangle has 2 equal parts.",

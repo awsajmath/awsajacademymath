@@ -180,6 +180,7 @@
   ]
  },
  "wedo-3": {
+  "asks": {"n": 3, "0": "Which 2 numbers is the end between?"},
   "goal": "We find: the length to the nearest inch.",
   "steps": [
    "The pencil starts at 0. It ends between 5 and 6.",
@@ -282,6 +283,7 @@
   ]
  },
  "youdo-1": {
+  "asks": {"n": 3, "0": "Which 2 numbers is the end between?"},
   "goal": "We find: the length to the nearest centimeter.",
   "steps": [
    "The straw starts at 0. It ends between 10 and 11.",

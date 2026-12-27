@@ -227,6 +227,7 @@
   ]
  },
  "wedo-3": {
+  "asks": {"n": 3, "0": "How many pears are on 1 plate?"},
   "goal": "We find: how many pears there are.",
   "steps": [
    "Each plate has 3. Count in 3s.",

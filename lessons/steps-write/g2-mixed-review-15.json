@@ -1,5 +1,6 @@
 {
  "wedo-0": {
+  "asks": {"n": 3, "0": "How many tens are there?"},
   "goal": "We find: the parts of 75.",
   "steps": [
    "75 has 7 tens and 5 ones.",
@@ -135,6 +136,7 @@
   ]
  },
  "wedo-2": {
+  "asks": {"n": 3, "0": "Where do we find the number?"},
   "goal": "We find: the bar for Fish.",
   "steps": [
    "Find Fish in the table: 5.",
@@ -388,6 +390,7 @@
   ]
  },
  "youdo-3": {
+  "asks": {"n": 3, "0": "Where do we find the number?"},
   "goal": "We find: the bar for Walk.",
   "steps": [
    "Find Walk in the table: 7.",

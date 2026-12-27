@@ -1,5 +1,6 @@
 {
  "wedo-0": {
+  "asks": {"n": 3, "1": "Which has more tens?"},
   "goal": "We find: the sign.",
   "steps": [
    "85 has 8 tens. 58 has 5 tens.",
@@ -111,6 +112,7 @@
   ]
  },
  "wedo-2": {
+  "asks": {"n": 3, "0": "Where does the last arrow point?"},
   "goal": "We find: the arrow that comes next.",
   "steps": [
    "The arrows point up, right, down.",
@@ -215,6 +217,7 @@
   ]
  },
  "youdo-0": {
+  "asks": {"n": 3, "0": "Where does the last arrow point?"},
   "goal": "We find: the arrow that comes next.",
   "steps": [
    "The arrows point right, left, right, left, right.",

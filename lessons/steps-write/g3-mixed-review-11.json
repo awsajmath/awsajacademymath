@@ -1,5 +1,6 @@
 {
  "wedo-0": {
+  "asks": {"n": 3, "0": "Which hand shows the hour?"},
   "goal": "We find: the digital time.",
   "steps": [
    "The short hand is just past 7. The hour is 7.",
@@ -275,6 +276,7 @@
   ]
  },
  "youdo-2": {
+  "asks": {"n": 3, "0": "Which hand shows the hour?"},
   "goal": "We find: the digital time.",
   "steps": [
    "The short hand is nearly at 5. The hour is 4.",

@@ -1,5 +1,6 @@
 {
  "wedo-0": {
+  "asks": {"n": 3, "0": "How many ones are in 67?"},
   "goal": "We find: the missing part.",
   "steps": [
    "67 is the whole.",
@@ -120,6 +121,7 @@
   ]
  },
  "wedo-2": {
+  "asks": {"n": 3, "1": "How many circle faces does it have?"},
   "goal": "We find: the cylinder.",
   "steps": [
    "A cylinder looks like a can.",
@@ -262,6 +264,7 @@
   ]
  },
  "youdo-1": {
+  "asks": {"n": 3, "0": "Is it flat, or can we hold it?"},
   "goal": "We find: how many shapes are 3D.",
   "steps": [
    "2D shapes are flat. 3D shapes are solid.",
@@ -359,6 +362,7 @@
   ]
  },
  "youdo-3": {
+  "asks": {"n": 3, "0": "How many tens are in 95?"},
   "goal": "We find: the missing part.",
   "steps": [
    "95 is the whole.",

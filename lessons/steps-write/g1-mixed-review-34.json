@@ -1,5 +1,6 @@
 {
  "wedo-0": {
+  "asks": {"n": 3, "0": "How many tens are in each group?"},
   "goal": "We find: the group with more straws.",
   "steps": [
    "Group A has 2 tens and 4 ones. That is 24.",
@@ -73,6 +74,7 @@
   ]
  },
  "wedo-1": {
+  "asks": {"n": 3, "1": "What is the whole?"},
   "goal": "We find: how many more make 100.",
   "steps": [
    "4 rows are yellow. That is 40.",
@@ -191,6 +193,7 @@
   ]
  },
  "wedo-3": {
+  "asks": {"n": 3, "0": "How many hours are in 1 day?"},
   "goal": "We find: how many hours are left in the day.",
   "steps": [
    "The whole day is 24 hours. 12 are gone.",
@@ -276,6 +279,7 @@
   ]
  },
  "youdo-0": {
+  "asks": {"n": 3, "1": "What is the whole?"},
   "goal": "We find: how many more make 100.",
   "steps": [
    "8 rows are yellow. That is 80.",
@@ -344,6 +348,7 @@
   ]
  },
  "youdo-1": {
+  "asks": {"n": 3, "1": "What does the top number tell us?"},
   "goal": "We find: how many parts to color.",
   "steps": [
    "The square has 4 equal parts.",
@@ -467,6 +472,7 @@
   ]
  },
  "youdo-3": {
+  "asks": {"n": 2, "0": "Which part do we look at first?"},
   "goal": "We find: which number is greater, 32 or 29.",
   "steps": [
    "Look at the tens first: 3 tens and 2 tens.",

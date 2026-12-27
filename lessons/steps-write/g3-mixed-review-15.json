@@ -79,6 +79,7 @@
   ]
  },
  "wedo-1": {
+  "asks": {"n": 3, "0": "Do we know the total?"},
   "goal": "We find: the number that goes with 6 to make 42.",
   "steps": [
    "6 groups of a number make 42.",
@@ -187,6 +188,7 @@
   ]
  },
  "wedo-3": {
+  "asks": {"n": 3, "0": "Around the shape, or inside the shape?"},
   "goal": "We find: which shape has the greater area.",
   "steps": [
    "The area is the number of squares inside.",
@@ -370,6 +372,7 @@
   ]
  },
  "youdo-2": {
+  "asks": {"n": 3, "0": "Around the shape, or inside the shape?"},
   "goal": "We find: the order of the 3 areas.",
   "steps": [
    "The area is the number of squares inside.",

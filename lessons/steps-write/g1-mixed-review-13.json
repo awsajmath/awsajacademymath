@@ -1,5 +1,6 @@
 {
  "wedo-0": {
+  "asks": {"n": 3, "1": "Which group has more full rows?"},
   "goal": "We find: the group with more cubes.",
   "steps": [
    "Count A: 3 rows of 10 and 5 more. That is 35.",
@@ -177,6 +178,7 @@
   ]
  },
  "wedo-3": {
+  "asks": {"n": 3, "0": "Where does the string end?"},
   "goal": "We find: the thing that is longer than the string.",
   "steps": [
    "All start at the same line. Find the end of the string.",
@@ -268,6 +270,7 @@
   ]
  },
  "youdo-1": {
+  "asks": {"n": 3, "1": "Which group has more full rows?"},
   "goal": "We find: the group with fewer cubes.",
   "steps": [
    "Count A: 5 rows of 10 and 1 more. That is 51.",
@@ -322,6 +325,7 @@
   ]
  },
  "youdo-2": {
+  "asks": {"n": 3, "0": "Where does the string end?"},
   "goal": "We find: the thing that is shorter than the string.",
   "steps": [
    "All start at the same line. Find the end of the string.",

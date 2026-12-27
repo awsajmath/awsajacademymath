@@ -131,6 +131,7 @@
   ]
  },
  "wedo-2": {
+  "asks": {"n": 3, "0": "Which 2 riyals is it between?"},
   "goal": "We find: QR 6 and 85 dh rounded to the nearest riyal.",
   "steps": [
    "QR 6 and 85 dh is between QR 6 and QR 7.",
@@ -182,6 +183,7 @@
   ]
  },
  "wedo-3": {
+  "asks": {"n": 3, "0": "Do we make more, or do we make groups?"},
   "goal": "We find: 370 ÷ 10.",
   "steps": [
    "370 is 3 hundreds and 7 tens. That is 37 tens.",
