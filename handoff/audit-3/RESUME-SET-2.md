@@ -17,3 +17,12 @@ D5 questions in Steps come where the answer is found (player/probsteps.js askEar
 ## Next
 1. `git diff 073db93c --stat` and read each area above. 2. Print again any PDF older than its html (`set-2/reprint.sh`; cards.pdf loses its footer, see COMMON.md). 3. Checks: check_copies.py, build_assess_help.py --check, steps_ask.py --check, publish.py --write then --check, showmore_test.js, form tests, next_step tests, before_publish.py. 4. A second reader for each area. 5. Browser tests on GitHub on a check-only branch, before and after. 6. Draft pull request, before and after pictures, then ask "Should this set go live?". 7. The calendar plans go in only after the owner's yes: they change the page data in index.html (PACING), home/calendar.js (_kit/build_calendar.js) and home/sequence.json (home/build_sequence.js).
 Tools without a browser: `set-2/gc.js` (tool steps of a gaps file as text), `set-2/shim.js` with `fake_playwright.js` (jsdom in place of playwright), `set-2/COMMON.md` (rules for helpers), `set-2/plan/` (the grade plans: spec files, pack and show scripts).
+
+## January plans, second version (27 December, late evening)
+The owner's words: "I don't want any of our changes to change the order we are doing things, I don't want our domain test order or unit orders ect to change." This replaces the first version (jan.json files, janplan.py, janshow.py), which put Operations before MAP. Do not use the first version.
+- Use `set-2/plan/*.keep.json` (one a grade), made by `keep.py`, shown by `keepshow.py`, checked by `keepcheck.py`: the order of every domain test, strand test, unit test and lesson from the site is the same in all 21 lists.
+- Grade 4, Grade 5 and Pre-K: no domain test moves. Grade 4 and Pre-K only lose the mixed review.
+- Kindergarten: Measurement 16 or 17 to 18, Geometry 20 to 25, Operations 30 to 35. Grade 1: Measurement 19 to 23, Operations 25 to 35. Grade 2: Measurement 23 to 26, Geometry 27 or 28 to 31, Operations 31 to 35. Grade 3: Measurement 30 or 31 to 33, Geometry 32 to 35.
+- MAP: the site has it in week 25 for Grade 1 and week 32 for Grade 4. The plans use week 30 for Grade 1 and leave Grade 4 as on the site.
+- Lessons that the site repeats after the last domain test are left out (they were taught before).
+- Nothing goes on the site without the owner's yes.
