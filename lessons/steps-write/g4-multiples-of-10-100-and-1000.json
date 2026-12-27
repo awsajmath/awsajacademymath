@@ -459,6 +459,7 @@
   "fill": ["32"]
  },
  "wedo-3": {
+  "asks": {"n": 5, "2": "Jassim multiplies by 7. Is that sharing?"},
   "goal": "We decide: who is right, Jassim or Badr?",
   "steps": [
    "÷ 70 is ÷ 10 and then ÷ 7.",
