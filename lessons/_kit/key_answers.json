@@ -1,4 +1,12 @@
 {
+ "g1-compare-volume-and-capacity/sheet/wedo-2": {
+  "a": "pour each into the same glass",
+  "p": "dhiyabsaysthetallbottlehasmorewaterthanthepothowcandhiyabcheckcircleitpoureachintothesameglasslookagain"
+ },
+ "g2-non-unit-fractions-of-a-set-of-objects/sheet/ido-2": {
+  "a": "No. 40 ÷ 5 = 8. 3 × 8 = 24. 3/5 of 40 = 24.",
+  "p": "find35of40is10ineachpartright35of40"
+ },
  "g3-subtract-from-mixed-numbers/sheet/pre-2": {
   "a": "1/6",
   "p": "56−466"
@@ -15,9 +23,21 @@
   "a": "60; 80; 480",
   "p": "use6×848"
  },
+ "g5-short-division/extra/youdo-11": {
+  "a": "352 ÷ 4 = 88 · 534 ÷ 2 = 267. Also 532 ÷ 4 = 133 and 354 ÷ 2 = 177. Only 4 ways work.",
+  "p": "useeachcardoncemakeadivisionwithnoremainderfind2ways÷÷"
+ },
  "g5-vertically-opposite-angles/extra/youdo-7": {
   "a": "a = 160°, b = 20° · a = 155°, b = 25°. a is more than 150° and less than 180°.",
   "p": "the2anglesmarkedaaddtomorethan300whatcouldaandbbefind2waysabab"
+ },
+ "k-build-and-draw-shapes/extra/youdo-7": {
+  "a": "for example a rectangle 4 dots by 3 dots",
+  "p": "drawashapewith4sidesitisnotasquare"
+ },
+ "k-build-and-draw-shapes/sheet/wedo-2": {
+  "a": "any square, for example 3 dots by 3 dots",
+  "p": "drawasquareusethedots"
  },
  "k-sort-objects/extra/youdo-7": {
   "a": "Like 3 red dots and 3 yellow dots: color.",
