@@ -14,7 +14,7 @@
   {"n": 12, "say": "Look for new groups.", "ask": "Is it still 6?", "look_for": {"right": "3 here and 3 here: 6 in all.", "mistake": "Counts one color only and says 3."}},
   {"n": 13, "say": "Count each mat, then push them together.", "ask": "How many in all?", "look_for": {"right": "3 here and 4 here: 7 in all.", "mistake": "Says 4, the bigger mat."}},
   {"n": 14, "say": "Count the fish, then the starfish.", "ask": "How many in all?", "look_for": {"right": "5 here and 3 here: 8 in all.", "mistake": "Loses track and counts the fish again."}},
-  {"n": 15, "say": "Count both mats.", "ask": "How many in all?", "look_for": {"right": "4", "mistake": "Circles 4, one mat only."}},
+  {"n": 15, "say": "Count both mats.", "ask": "How many in all?", "look_for": {"right": "4", "mistake": "Circles 3: counts one mat only."}},
   {"n": 16, "say": "Now try this one on your own.", "ask": "How many are in each group?", "look_for": {"right": "5", "mistake": "Counts only 1 group."}},
   {"n": 17, "say": "Put some fish in each bowl. Count them all.", "ask": "How many here? How many there? How many in all?", "look_for": {"right": "4 and 2 make 6. 1 and 5, 3 and 3 also work.", "mistake": "Draws 6 fish in each bowl."}},
   {"n": 18, "say": "Let's check our answers.", "ask": "How do you know it is 4?", "look_for": {"right": "1: 4 · 2: 5 · 3: 4 and 2 make 6. 1 and 5, 3 and 3 also work.", "mistake": "Circles the number of one mat."}},
