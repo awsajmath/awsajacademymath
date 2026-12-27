@@ -12,7 +12,7 @@ const PW = ['/opt/node22/lib/node_modules/playwright', '/opt/node-tools/node_mod
 const { chromium } = require(PW), fs = require('fs'), path = require('path');
 const PORT = +(process.argv[2] || 8977), ALL = process.argv[3] === 'all', N = +(ALL ? 9999 : process.argv[3] || 25), SEED = +(process.argv[4] || 1), SHOTS = process.argv[5] || '', PART = (process.argv[6] || '1/1').split('/').map(Number);
 const ROOT = path.join(__dirname, '../../../../..'), wait = ms => new Promise(r => setTimeout(r, ms));
-let s0 = SEED * 7919; const rnd = () => { s0 = (s0 * 1103515245 + 12345) % 2147483648; return s0 / 2147483648; };
+let fin = 0; let s0 = SEED * 7919; const rnd = () => { s0 = (s0 * 1103515245 + 12345) % 2147483648; return s0 / 2147483648; };
 const shuffle = a => { for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(rnd() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
 
 // every Grade 3 problem with these buttons (which of them change in the slide is asked in the lesson itself)
@@ -72,9 +72,13 @@ const HTML = q => { const m = AwsajRegen.list.find(m => m.q === q), c = m.slide.
     await p.evaluate(([q, k]) => { const m = AwsajRegen.list.find(m => m.q === q); m.cl.querySelector('[data-pm="' + k + '"]').click(); }, [q, top ? 'same' : 'harder']); await wait(700);
     if (await p.evaluate(() => [...document.querySelectorAll('.rgv, .rgw')].some(e => e.offsetWidth > 300))) bad('the window opened');
     const now = await p.evaluate(READ, q); if (now.t === was.t && await p.evaluate(PIC, q) === wasPic) bad('the slide did not change'); if (/□|▢/.test(was.t) && !/□/.test(now.t)) bad('an answer shows before Show answer: ' + now.t);
+    // the parts that finish the picture (newnums/finish.js) wait for Show answer, and the ? goes away with it
+    const FIN = q => { const e = AwsajRegen.list.find(m => m.q === q).slide.el, vis = x => getComputedStyle(x).visibility === 'visible'; return { a: [...e.querySelectorAll('.nqa')].map(vis), q: [...e.querySelectorAll('.nq')].map(vis) }; };
+    { const F = await p.evaluate(FIN, q); if (F.a.some(x => x) || F.q.some(x => !x)) bad('the finished picture shows before Show answer'); if (F.a.length) fin++; }
     const guide = await p.evaluate(GUIDE), ans = await p.evaluate(q => AwsajNewNums.core.answers(AwsajNewNums.problem(q)), q);
     const [i0, i1] = await pen(.62); if (i1 !== i0 + 1) bad(`the pen did not write (${i0} to ${i1})`); if (i0 !== ink0[1] - 1 && i0 !== 0) bad('the old pen line is still on the new problem');
     try { await p.evaluate(ANSWER); } catch (e) { bad('Show answer crashed: ' + e.message.slice(0, 120)); } await wait(350);
+    { const F = await p.evaluate(FIN, q); if (F.a.some(x => !x) || F.q.some(x => x)) bad('Show answer does not finish the picture'); }
     const shown = await p.evaluate(READ, q); if (SHOTS) await p.screenshot({ path: `${SHOTS}/${slug}-${q}.png` });
     if (/□/.test(shown.t)) bad('an answer box is empty: ' + shown.t);
     const tr = truths(shown.t); if (!KIT && truths(wasA.t).length && !tr.length && !/rows of/.test(shown.t)) bad('no number sentence: ' + shown.t); const claims = await p.evaluate(q => (AwsajNewNums.problem(q).claims || []).map(c => String(c).replace(/[\s,]/g, '')), q);      // a sentence that is false on purpose (True or False)
@@ -101,5 +105,5 @@ const HTML = q => { const m = AwsajRegen.list.find(m => m.q === q), c = m.slide.
     await p.close();
   }
   fails.forEach(f => console.log('  FAIL', f));
-  console.log(`${rows.length} problems, ${rows.filter(r => r.harder).length} truly harder, ${fails.length} faults`); await b.close(); process.exit(fails.length || rows.filter(r => r.harder === false).length > rows.length * .12 ? 1 : 0);
+  console.log(`${rows.length} problems, ${rows.filter(r => r.harder).length} truly harder, ${fin} with a finished picture, ${fails.length} faults`); await b.close(); process.exit(fails.length || rows.filter(r => r.harder === false).length > rows.length * .12 ? 1 : 0);
 })();

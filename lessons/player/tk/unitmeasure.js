@@ -316,7 +316,7 @@
   }
   const tx = (t, x, yy, fs, c, an, dt) => `<text x="${x.toFixed(1)}" y="${(yy + 1).toFixed(1)}" font-size="${fs.toFixed(1)}" font-weight="800" fill="${c || INK}" text-anchor="${an || 'middle'}" dominant-baseline="middle"${dt || ''}>${esc(t)}</text>`, fit = (t, w, m) => Math.max(15, Math.min(m, w / (String(t).length * 0.56 + 0.3)));
   const uTxt = (Z, v) => Z.un === 'cm' ? `${v} cm` : Z.un === 'm' ? `${v} m` : Z.un === 'inch' ? `${v} in` : String(v);
-  const cube = (Z, x, y, w, hh, t, i, k, gr) => `<g data-cu="${i}"${k != null ? ` data-k="${k}"` : ''}>${Z.un === 'cup' ? `<path d="M${(x + w * 0.12).toFixed(1)} ${y}L${(x + w * 0.24).toFixed(1)} ${y + hh}H${(x + w * 0.76).toFixed(1)}L${(x + w * 0.88).toFixed(1)} ${y}" fill="#8ec9f5" stroke="${INK}" stroke-width="4" stroke-linejoin="round"/>` : Z.un === 'clip' ? `<rect x="${x + 4}" y="${y + hh * 0.2}" width="${w - 8}" height="${hh * 0.6}" rx="${hh * 0.3}" fill="#fff" stroke="#5f6f80" stroke-width="5"/>` : `<rect x="${x.toFixed(1)}" y="${y.toFixed(1)}" width="${w.toFixed(1)}" height="${hh.toFixed(1)}" rx="3" fill="${gr === 'r' ? '#f6b3ad' : gr ? '#cdeedb' : k % 2 ? '#ffe9d3' : '#ffd8b5'}" stroke="${gr === 'r' ? '#b3261e' : gr ? '#1e8a4c' : '#e07a1f'}" stroke-width="3"/>`}${t != null ? tx(t, x + w / 2, y + hh / 2, fit(t, w - 4, Math.min(30, hh * 0.7))) : ''}</g>`;
+  const cube = (Z, x, y, w, hh, t, i, k, gr) => `<g data-cu="${i}"${k != null ? ` data-k="${k}"` : ''}>${Z.un === 'cup' ? `<path d="M${(x + w * 0.12).toFixed(1)} ${y}L${(x + w * 0.24).toFixed(1)} ${y + hh}H${(x + w * 0.76).toFixed(1)}L${(x + w * 0.88).toFixed(1)} ${y}" fill="#8ec9f5" stroke="${INK}" stroke-width="4" stroke-linejoin="round"/>` : Z.un === 'clip' ? `<rect x="${x + 4}" y="${y + hh * 0.2}" width="${w - 8}" height="${hh * 0.6}" rx="${hh * 0.3}" fill="#fff" stroke="#5f6f80" stroke-width="5"/>` : `<rect x="${x.toFixed(1)}" y="${y.toFixed(1)}" width="${w.toFixed(1)}" height="${hh.toFixed(1)}" rx="3" fill="${!gr && Z.uc ? Z.uc[k % 2] : gr === 'r' ? '#f6b3ad' : gr ? '#cdeedb' : k % 2 ? '#ffe9d3' : '#ffd8b5'}" stroke="${gr === 'r' ? '#b3261e' : gr ? '#1e8a4c' : Z.uc ? INK : '#e07a1f'}" stroke-width="3"/>`}${t != null ? tx(t, x + w / 2, y + hh / 2, fit(t, w - 4, Math.min(30, hh * 0.7))) : ''}</g>`;
   // the thing that is filled, by its name: centred at cx, standing on yb, H high
   function vess(n, cx, yb, H, win) {
     const k = /tall/.test(n) ? [22, 1] : /big/.test(n) ? [40, 1] : /tub/.test(n) ? [58, 0.62] : /bowl/.test(n) ? [54, 0.5, 'b'] : /mug/.test(n) ? [22, 0.46, 'h'] : /(?:jug|pitcher)/.test(n) ? [36, 0.95, 'h'] : /bottle/.test(n) ? [24, 1, 'n'] : /bucket/.test(n) ? [48, 0.9, 't'] : [26, 0.6], w = k[0], h = H * k[1], y = yb - h, st = `fill="#eef6fd" stroke="${win ? BL : INK}" stroke-width="${win ? 7 : 4}" stroke-linejoin="round"`;
@@ -324,7 +324,9 @@
   }
   // a balance: the heavier side goes down (tip 0: level, 1: the second thing is down)
   function drawBal(Z) {
-    const [p, q] = Z.it, d = Z.tip ? 46 : 0, side = (x, y, z, r, i) => `<g data-side="${i}"><line x1="${x}" y1="${y}" x2="${x - 74}" y2="${y + 92}" stroke="${INK}" stroke-width="3"/><line x1="${x}" y1="${y}" x2="${x + 74}" y2="${y + 92}" stroke="${INK}" stroke-width="3"/><rect x="${x - r[0] / 2}" y="${y + 90 - r[1]}" width="${r[0]}" height="${r[1]}" rx="8" fill="${z.c}" stroke="${Z.tip && i ? BL : INK}" stroke-width="${Z.tip && i ? 7 : 3}"/><path d="M${x - 86} ${y + 92}H${x + 86}Q${x} ${y + 128} ${x - 86} ${y + 92}Z" fill="#dfe6ee" stroke="${INK}" stroke-width="4"/>${tx(cap(z.n), x, y + 142, fit(z.n, 220, 28), Z.tip && i ? BL : INK)}</g>`;
+    // the slide's own two things on its scale: the lower one is the heavy one
+    let M = []; try { const S = window.AwsajSlide, L = S.read().S.map(v => S.pieces(v).filter(g => g.n && g.n !== 'gray' && g.E.length < 90)).filter(L => L.length === 2); if (L.length === 1) { const [a, b] = L[0].sort((x, y) => x.b - y.b); if (b.b - a.b > Math.max(a.w, a.h, b.w, b.h) * .08) M = [a, b]; } } catch (e) { M = []; }
+    const [p, q] = Z.it, d = Z.tip ? 46 : 0, own = (x, y, i) => { const m = M[i]; if (!m) return ''; const k = Math.min(86 / Math.max(M[0].h, M[1].h), 120 / Math.max(M[0].w, M[1].w)), w = m.w * k, h = m.h * k; return window.AwsajSlide.cut(m, x - w / 2, y + 91 - h, w, h); }, side = (x, y, z, r, i) => `<g data-side="${i}"><line x1="${x}" y1="${y}" x2="${x - 74}" y2="${y + 92}" stroke="${INK}" stroke-width="3"/><line x1="${x}" y1="${y}" x2="${x + 74}" y2="${y + 92}" stroke="${INK}" stroke-width="3"/>${own(x, y, i) || `<rect x="${x - r[0] / 2}" y="${y + 90 - r[1]}" width="${r[0]}" height="${r[1]}" rx="8" fill="${z.c}" stroke="${Z.tip && i ? BL : INK}" stroke-width="${Z.tip && i ? 7 : 3}"/>`}<path d="M${x - 86} ${y + 92}H${x + 86}Q${x} ${y + 128} ${x - 86} ${y + 92}Z" fill="#dfe6ee" stroke="${INK}" stroke-width="4"/>${tx(cap(z.n), x, y + 142, fit(z.n, 220, 28), Z.tip && i ? BL : INK)}</g>`;
     return `<path d="M300 66V270M230 274H370" stroke="${INK}" stroke-width="9" stroke-linecap="round"/><line data-beam="1" x1="130" y1="${66 - d}" x2="470" y2="${66 + d}" stroke="${INK}" stroke-width="10" stroke-linecap="round"/><circle cx="300" cy="66" r="11" fill="#fff" stroke="${INK}" stroke-width="5"/>` + side(130, 66 - d, p, [76, 66], 0) + side(470, 66 + d, q, [38, 34], 1);
   }
   // two things, and the word that fits each one
@@ -340,12 +342,13 @@
     return (m[1] ? tx(m[1], L + w / 2 - 2, y, fs, c) : '') + tx(m[2], L + w + bw / 2 + 1, y - f * 0.56, f, c) + `<line x1="${L + w + 1}" y1="${y}" x2="${L + w + bw + 1}" y2="${y}" stroke="${c || INK}" stroke-width="3"/>` + tx(m[3], L + w + bw / 2 + 1, y + f * 0.58, f, c);
   }
   const lw = (t, fs) => /\//.test(t) ? (/ /.test(t) ? fs * 1.5 : fs * 0.8) : t.length * fs * 0.58;
+  let MS = [];      // the slide's own things for the rows of drawSp
   function drawSp(Z) {
     let g = '', Y = 0; const many = Z.sp.length > 1;
     Z.sp.forEach((r, ri) => {
       const pn = r.pin && r.pin.length, X0 = r.lo != null ? 46 : 12, X1 = r.lo != null ? 554 : 588, u = r.of ? Math.min((X1 - X0) / r.of, 190) : (X1 - X0) / r.n, X = k => X0 + k * u, frp = pn && r.pin.some(p => /\//.test(p[1])), yp = Y + 4, ph = frp ? 56 : 40, y0 = Y + (pn ? ph + 30 : r.thing ? (many ? 58 : 74) : 8), ch = many ? 50 : 88, yb = y0 + ch; g += `<g data-row="${ri}">`;
       if (r.ln != null) g += `<circle cx="${X0 + 6}" cy="${Y + 44}" r="12" fill="#b3261e"/>${r.ln ? `<line data-ln="1" x1="${X0 + 6}" y1="${Y + 44}" x2="${X0 + r.len * u}" y2="${Y + 44}" stroke="${BL}" stroke-width="12"/>` : ''}`;
-      else if (r.thing) { const w = r.len * u, h = many ? 44 : 54, t = Y + 4, pt = Math.min(30, w * 0.2), c = /crayon/.test(r.thing) ? '#8ec9f5' : '#f2d14b'; g += `<g data-th="${ri}"><path d="M${X0} ${t}H${X0 + w - pt}L${X0 + w} ${t + h / 2}L${X0 + w - pt} ${t + h}H${X0}Z" fill="${c}" stroke="${INK}" stroke-width="3" stroke-linejoin="round"/>${tx(cap(r.thing), X0 + (w - pt) / 2, t + h / 2, fit(r.thing, w - pt - 8, 28))}</g>`; }
+      else if (r.thing) { const w = r.len * u, h = many ? 44 : 54, t = Y + 4, pt = Math.min(30, w * 0.2), m = Z.sp.length === MS.length && MS[ri], c = m && m.n ? m.c : /crayon/.test(r.thing) ? '#8ec9f5' : '#f2d14b'; g += `<g data-th="${ri}"><path d="M${X0} ${t}H${X0 + w - pt}L${X0 + w} ${t + h / 2}L${X0 + w - pt} ${t + h}H${X0}Z" fill="${c}" stroke="${INK}" stroke-width="3" stroke-linejoin="round"/>${tx(cap(r.thing), X0 + (w - pt) / 2, t + h / 2, fit(r.thing, w - pt - 8, 28))}</g>`; }
       for (let k = 0; k < r.n; k++) g += `<g data-cell="${k}"><rect x="${X(k)}" y="${y0}" width="${u}" height="${ch}" fill="#fff" stroke="#7b8896" stroke-width="3"/></g>`;
       (r.seg || []).forEach(([p, q, c], si) => { for (let k = Math.floor(p + 1e-9); k < q - 1e-9; k++) { const l = Math.max(p, k), e = Math.min(q, k + 1); g += `<rect data-sg="${si}" data-c="${c}" x="${X(l).toFixed(1)}" y="${y0}" width="${((e - l) * u).toFixed(1)}" height="${ch}" fill="${c === 'w' ? '#eaf0f6' : SC[c][0]}" stroke="${SC[c][1]}" stroke-width="3"/>`; } });
       if (r.cut) for (let k = 1; k < r.cut; k++) g += `<line data-cut="1" x1="${X(r.n - 1 + k / r.cut)}" y1="${y0}" x2="${X(r.n - 1 + k / r.cut)}" y2="${yb}" stroke="${INK}" stroke-width="3" stroke-dasharray="6 5"/>`;
@@ -385,15 +388,34 @@
     if (m === 4) { for (let i = b.from || 0; i < b.v.length; i++) q.grow(A(`[data-col="${i}"]`), { ms: 700, from: b.v[i] < 0 ? 'top' : 'bottom' }).fade(A(`[data-vl="${i}"]`)); return q; }
     if (b.dash != null && m === 2) return q.draw(A('[data-dash]'), { ms: 900 }); return q.light(A((b.win || []).map(i => `[data-bk="${i}"]`).join() || '[data-bk]'));
   }
+  // the slide's own things for this tool's things (tk/slidecolors.js): one for each item, or none. "Draw a longer one": only the first is on the slide
+  function mine(ctx) {
+    const S = window.AwsajSlide, k = ctx.dplan || ctx.loaded; if (!S || !S.match || !ctx.s.it.length) return []; if (ctx._umk === k && ctx._umm) return ctx._umm;
+    const I = ctx.s.it, L = I.map(x => x.len); let M = null; try { M = S.match(L, I.map(x => x.name)); if (!M && I.length === 2 && /^(my|new|your) /i.test(I[1].name)) M = S.match(L.slice(0, 1), []); } catch (e) { M = null; }
+    if (k) { ctx._umk = k; ctx._umm = M || []; } return M || [];
+  }
+  // the things that only the steps name (A and B): by name, when their lengths fit the slide's things
+  function named(ctx) {
+    const p = ctx._ump, S = window.AwsajSlide; if (!p || !p.steps || !S || !S.match) return null; if (ctx._umn && ctx._umn.p === p) return ctx._umn.O; let O = null; const V = {}, Q = p.steps.flatMap(x => (x.D && x.D.it) || []), more = Q.some(q => q.i >= ctx.s.it.length); Q.forEach(q => { if ((q.i == null || more) && !q.pcs && q.v > 0) V[q.n] = q.v; });
+    const N = Object.keys(V); if (N.length > 1) try { const M = S.match(N.map(n => V[n]), N, true); if (M && M.every(m => m.n)) { O = {}; N.forEach((n, i) => { O[n] = M[i]; }); } } catch (e) { O = null; } ctx._umn = { p, O }; return O;
+  }
+  // two things and the string between them
+  function stringOf(ctx, j) {
+    if (ctx._umj && ctx._umj.j === ctx.dplan) return ctx._umj; const O = {}, X = [[j.L[0][0], j.L[0][1]], ['string', j.s], [j.L[1][0], j.L[1][1]]]; try { const M = window.AwsajSlide.match(X.map(x => x[1]), []); if (M && M.every(m => m.n)) X.forEach((x, i) => { O[x[0]] = M[i]; }); } catch (e) { /* its own colors */ }
+    O.j = ctx.dplan; return ctx._umj = O;
+  }
   function drawDm(ctx, Z) {
-    if (Z.sp || Z.bl) { const [g0, H0] = Z.sp ? drawSp(Z) : drawBl(Z), svg0 = `<svg viewBox="0 0 600 ${H0}" xmlns="${NS}" role="img" aria-label="Measure">${g0}</svg>`; if (ctx._anim || ctx._dmp !== svg0 || !ctx.svg || !ctx.svg() || !ctx.svg().hasAttribute('data-dmp')) { ctx.v.box.innerHTML = svg0.replace('<svg ', '<svg data-dmp="1" '); ctx._dmp = svg0; } return size(ctx, 600, H0); }
-    const T = Z.it, n = T.length, mx = Math.max(...T.map(x => x.v), 1); let g = '', HH;
+    if (Z.sp || Z.bl) { MS = []; if (Z.sp && Z.sp.every(r => r.thing) && window.AwsajSlide && window.AwsajSlide.match) try { MS = window.AwsajSlide.match(Z.sp.map(r => r.len), []) || []; } catch (e) { MS = []; } const [g0, H0] = Z.sp ? drawSp(Z) : drawBl(Z), svg0 = `<svg viewBox="0 0 600 ${H0}" xmlns="${NS}" role="img" aria-label="Measure">${g0}</svg>`; if (ctx._anim || ctx._dmp !== svg0 || !ctx.svg || !ctx.svg() || !ctx.svg().hasAttribute('data-dmp')) { ctx.v.box.innerHTML = svg0.replace('<svg ', '<svg data-dmp="1" '); ctx._dmp = svg0; } return size(ctx, 600, H0); }
+    // the cubes that measure have the color of the slide's cubes
+    if ((Z.un === 'cube' || Z.un === 'cm' || !Z.un) && !Z.uc && window.AwsajSlide && window.AwsajSlide.read) { const R = window.AwsajSlide.read(), q = R && R.cube; if (q && q.length === 1 && q[0].k > 1) Z = Object.assign({}, Z, { uc: [window.AwsajSlide.tint(q[0].c, .55), window.AwsajSlide.tint(q[0].c, .7)] }); }
+    const jS = (ctx.s.job || {}).t === 'string' && !Z.wt ? stringOf(ctx, ctx.s.job) : null, MN = Z.wt ? [] : mine(ctx), JN = Z.wt || jS ? null : named(ctx), lone1 = MN.length < ctx.s.it.length && MN[0], T = Z.it.map(q => { const m = jS && jS[q.n] || JN && JN[q.n] || q.i != null && !q.pcs && MN[q.i]; return m && m.n ? Object.assign({}, q, { c: m.c, m }) : lone1 && q.i === 1 && window.AwsajSlide.name(q.c) === lone1.n ? Object.assign({}, q, { c: lone1.n === 'blue' ? '#f59e42' : '#3b7dd8' }) : q; }), n = T.length, mx = Math.max(...T.map(x => x.v), 1); let g = '', HH;
     if (!Z.h) {
       const X0 = Z.un === 'cup' ? 140 : 24, off = Z.off || [], xo = Math.max(0, ...off.map(v => v / 40)), u = Math.min(72, (576 - X0) / Math.max(mx + xo, 4), Z.num ? 505 / mx : 99), nmH = T.some(x => x.n.length > 1) ? 34 : 4, bh = Z.nb ? 0 : n > 4 ? 26 : n > 3 && Z.cu ? 30 : n > 2 ? 44 : 60, ch = Z.cu ? Math.max(38, Math.min(u, 54)) : 0, row = nmH + bh + (Z.cu ? ch + 4 : 0) + (n > 4 ? 0 : n > 2 ? 8 : 16) + (Z.un === 'cup' && n < 3 ? 20 : 0), y0 = 6; HH = y0 + n * row + (Z.big ? Math.min(2 * u, 70) + 6 : 0) + (Z.mix ? 64 : 0) + (Z.dot && !Z.cu ? 20 : 0);
       if (Z.ga) g += `<line data-ga="1" x1="${X0}" y1="2" x2="${X0}" y2="${Math.max(HH, 150)}" stroke="#d4a514" stroke-width="6"/>`;
       T.forEach((q, i) => {
         const x = X0 + (off[i] || 0) / 40 * u, w = q.v * u, y = y0 + i * row, by = y + nmH, win = Z.win && Z.win.includes(i), pt = /pencil|crayon|marker|\bpen\b/.test(q.n) ? Math.min(26, w * 0.2) : 0; g += `<g data-dmi="${i}">`;
         if (Z.ghost || Z.nb) { /* the thing to draw is not there yet */ } else if (q.pcs) { const pw = w / q.pcs; for (let k = 0; k < q.pcs; k++) g += cube(Z, x + k * pw, by, pw, bh, k + 1, i, k, /^red/.test(q.n) ? 'r' : 0); }
+        else if (q.m && (Z.h ? 0 : 1) && window.AwsajSlide.cut) { const ch0 = Math.max(12, Math.min(bh, w * q.m.h / q.m.w)); g += `<g data-bar="${i}">${window.AwsajSlide.cut(q.m, x, by + (bh - ch0) / 2, w, ch0) || `<rect x="${x}" y="${by}" width="${w}" height="${bh}" rx="12" fill="${q.c}" stroke="${INK}" stroke-width="3"/>`}${win ? `<rect x="${x - 4}" y="${by - 3}" width="${w + 8}" height="${bh + 6}" rx="8" fill="none" stroke="${BL}" stroke-width="6"/>` : ''}</g>`; }
         else g += `<g data-bar="${i}">${pt ? `<path d="M${x} ${by}H${x + w - pt}L${x + w} ${by + bh / 2}L${x + w - pt} ${by + bh}H${x}Z" fill="${q.c}" stroke="${win ? BL : INK}" stroke-width="${win ? 7 : 3}" stroke-linejoin="round"/>` : `<rect x="${x}" y="${/line|string/.test(q.n) ? by + bh / 2 - 9 : by}" width="${w}" height="${/line|string/.test(q.n) ? 18 : bh}" rx="${/ribbon|bar|rod|^.$/.test(q.n) ? 4 : 12}" fill="${q.c}" stroke="${win ? BL : INK}" stroke-width="${win ? 7 : 3}"/>`}</g>`;
         if (Z.un === 'cup') g += vess(q.n, 70, y + row - 14, Math.min(92, row - 16), win); if (q.n.length > 1) g += tx(cap(q.n), Z.dash != null && Z.dash >= 0 && x + 6 < X0 + Z.dash * u && x + 6 + q.n.length * 15 > X0 + Z.dash * u ? X0 + Z.dash * u + 10 : x + 6, y + 17, 26, win ? BL : INK, 'start'); else g += `<circle cx="${x + 26}" cy="${by + bh / 2}" r="18" fill="#fff" stroke="${win ? BL : INK}" stroke-width="3"/>${tx(q.n, x + 26, by + bh / 2, 25)}`;
         if (Z.cu && Z.cu[i]) { for (let k = 0; k < (Z.cuN != null && Z.cuI === i ? Z.cuN : q.v); k++) g += cube(Z, x + k * u, by + bh + 4, u, ch, Z.box || (Z.tens ? (u < 36 ? null : (k + 1) * 10) : k + 1), i, k); if (!(Z.cuN != null && Z.cuI === i) && (n > 1 || Z.ans) && !q.self && !(Z.nb && Z.num) && !Z.tens && !Z.box) { const t = uTxt(Z, q.v) + (Z.ans && Z.un === 'cube' && !Z.big ? (q.v === 1 ? ' cube' : ' cubes') : Z.ans && Z.un === 'clip' ? ' clips' : ''), hi = Z.ans || Z.at === i || win; if (!Z.big) { const fs = 28, tw = t.length * 17 + 22, cx = q.n.length > 1 ? Math.max(Math.min(x + w - tw / 2, 590 - tw / 2), x + q.n.length * 16 + 26 + tw / 2) : x + w - tw / 2 - 8 > x + 46 + tw / 2 ? x + w - tw / 2 - 8 : x + w + tw / 2 + 8, cy = q.n.length > 1 ? y + 16 : by + bh / 2; g += `<g data-ct="${i}"><rect x="${cx - tw / 2}" y="${cy - 17}" width="${tw}" height="34" rx="8" fill="#fff" stroke="${hi ? BL : INK}" stroke-width="3"/>${tx(t, cx, cy, fs, hi ? BL : INK)}</g>`; } } }
@@ -414,7 +436,7 @@
       T.forEach((q, i) => {
         const cx = 10 + gap * (i + 0.5), x = cx - w / 2, hh = q.v * u, win = Z.win && Z.win.includes(i), up = Z.off && Z.off[i] ? Z.off[i] / 40 * u : 0; g += `<g data-dmi="${i}">`;
         if (Z.wt) { const iw = w - 12; g += hh && Z.line !== i ? `<rect data-wa="${i}" x="${x + 6}" y="${B - hh}" width="${iw}" height="${hh}" fill="${q.c}"/>` : ''; if (Z.tops && (hh || Z.line === i)) g += `<line data-top="${i}" x1="${x - 14}" y1="${B - hh - 1}" x2="${x + w + 14}" y2="${B - hh - 1}" stroke="#e07a1f" stroke-width="6"/>`; g += `<path d="M${x} ${B - TH - 8}V${B}H${x + w}V${B - TH - 8}" fill="none" stroke="${win ? BL : INK}" stroke-width="${win ? 9 : 5}"/>`; }
-        else { const seg = Z.twr; g += `<g data-bar="${i}">`; const ball = /ball|apple/.test(q.n); if (ball) g += `<circle cx="${cx}" cy="${B - hh / 2 - up}" r="${hh / 2}" fill="${q.c}" stroke="${win ? BL : INK}" stroke-width="${win ? 8 : 4}"/>`; else if (seg) for (let k = 0; k < q.v; k++) g += `<g${Z.cu && Z.cu[i] ? ` data-cu="${i}"` : ''}><rect x="${x}" y="${B - (k + 1) * u - up}" width="${w}" height="${u}" rx="3" fill="${q.c}" stroke="${INK}" stroke-width="3"/>${Z.cu && Z.cu[i] ? `<circle cx="${cx}" cy="${B - (k + 0.5) * u - up}" r="${Math.min(17, u * 0.46)}" fill="#fff"/>${tx(String(k + 1), cx, B - (k + 0.5) * u - up, Math.min(26, u * 0.72))}` : ''}</g>`; else g += `<rect x="${x}" y="${B - hh - up}" width="${w}" height="${hh}" rx="8" fill="${q.c}" stroke="${INK}" stroke-width="3"/>`; if (win && !ball) g += `<rect x="${x - 4}" y="${B - hh - 4}" width="${w + 8}" height="${hh + 5}" rx="6" fill="none" stroke="${BL}" stroke-width="7"/>`; g += '</g>'; }
+        else { const seg = Z.twr; g += `<g data-bar="${i}">`; const cw = q.m && !seg ? Math.min(gap * 0.84, hh * q.m.w / q.m.h) : 0, own = cw && window.AwsajSlide.cut(q.m, cx - cw / 2, B - hh - up, cw, hh), ball = !own && /ball|apple/.test(q.n); if (own) g += own + (win ? `<rect x="${cx - cw / 2 - 5}" y="${B - hh - 4}" width="${cw + 10}" height="${hh + 5}" rx="8" fill="none" stroke="${BL}" stroke-width="7"/>` : ''); else if (ball) g += `<circle cx="${cx}" cy="${B - hh / 2 - up}" r="${hh / 2}" fill="${q.c}" stroke="${win ? BL : INK}" stroke-width="${win ? 8 : 4}"/>`; else if (seg) for (let k = 0; k < q.v; k++) g += `<g${Z.cu && Z.cu[i] ? ` data-cu="${i}"` : ''}><rect x="${x}" y="${B - (k + 1) * u - up}" width="${w}" height="${u}" rx="3" fill="${q.c}" stroke="${INK}" stroke-width="3"/>${Z.cu && Z.cu[i] ? `<circle cx="${cx}" cy="${B - (k + 0.5) * u - up}" r="${Math.min(17, u * 0.46)}" fill="#fff"/>${tx(String(k + 1), cx, B - (k + 0.5) * u - up, Math.min(26, u * 0.72))}` : ''}</g>`; else g += `<rect x="${x}" y="${B - hh - up}" width="${w}" height="${hh}" rx="8" fill="${q.c}" stroke="${INK}" stroke-width="3"/>`; if (win && !ball && !own) g += `<rect x="${x - 4}" y="${B - hh - 4}" width="${w + 8}" height="${hh + 5}" rx="6" fill="none" stroke="${BL}" stroke-width="7"/>`; g += '</g>'; }
         g += tx(cap(q.n), cx, B + 26, fit(q.n, gap - 6, 28), win ? BL : INK);
         if (Z.num) g += `<g data-num="1"><circle cx="${cx}" cy="${B - (Z.wt ? TH + 16 : hh + 22)}" r="17" fill="#dbe8fb" stroke="${BL}" stroke-width="4"/>${tx(String(i + 1), cx, B - (Z.wt ? TH + 16 : hh + 22), 24, BL)}</g>`;
         else if (Z.cu && Z.cu[i] && (n > 1 || Z.ans)) g += `<g data-ct="${i}">${tx(uTxt(Z, q.v) + (Z.ans && Z.un === 'cube' ? ' cubes' : ''), cx, B - hh - 20, 30, Z.ans || Z.at === i || win ? BL : INK)}</g>`;
@@ -467,7 +489,7 @@
   function demo(ctx, Pb) {
     if (!ctx.start || !SM) return null; const s = JSON.parse(ctx.start); let p = null; try { const I0 = SM.info(Pb); if (s.q) Object.assign(I0, { text: s.q, low: SM.lower(s.q) }); p = s.job ? jobOf(s, I0) : planOf(s, I0); } catch (e) { p = null; if (window.__jobErr) window.__jobErr(e); }
     if (p) p.steps = p.steps.filter(Boolean);
-    const Y = window.AwsajTry, pl = p && SM.demo(ctx, { kind: p.kind, eq: p.eq, steps: p.steps.map(x => ({ say: x.say, run: S => { S.dm = x.D; }, mo: moveDm(x.D) })) });
+    ctx._ump = p || null; const Y = window.AwsajTry, pl = p && SM.demo(ctx, { kind: p.kind, eq: p.eq, steps: p.steps.map(x => ({ say: x.say, run: S => { S.dm = x.D; }, mo: moveDm(x.D) })) });
     return pl && Y ? Y.on(ctx, pl, p, tryOf(p, Y), { names: ((p.steps[0].D || {}).it || []).map(x => x.n) }) : pl;
   }
   const def = {
@@ -530,7 +552,7 @@
       if (ctx.s.dm && ctx.mode === 'show') return drawDm(ctx, ctx.s.dm);
       const rm = ctx.room ? ctx.room() : { w: 0, h: 0 };
       Object.defineProperty(ctx.s, '_ra', { value: rm.w > 40 && rm.h > 40 ? rm.w / rm.h : 0, writable: true, configurable: true, enumerable: false });
-      const { s, v } = ctx, L = lay(s), u = L.u, B = L.B, BASE = L.base, sel = ctx.sel || {}, tz = ctx.z || 1, pi = this.pickI(ctx);
+      const { s, v } = ctx, L = lay(s), u = L.u, B = L.B, BASE = L.base, sel = ctx.sel || {}, tz = ctx.z || 1, pi = this.pickI(ctx), MN = mine(ctx);
       let g = '', H;
       // the count by each name: "8 cubes" or a "?" (tap to show), only while the units are out
       const cnt = (x, y, w, i, o) => s.units ? W3.qbox(x, y, w, 52, 'u' + i, ctx.shown('u' + i), uw(s, fmtL(o.len)), Math.min(30 * Math.min(tz, 1.2), w / 6.5 * 1.7)) : '';
@@ -538,7 +560,7 @@
         H = L.H;
         g += `<line class="um-start" x1="${X0}" y1="4" x2="${X0}" y2="${H - 4}"/>`;
         s.it.forEach((o, i) => {
-          const y = this.rowY(s, i), x = X0 + s.off[i], w = o.len * u, c = s.col['i' + i] || o.c;
+          const y = this.rowY(s, i), x = X0 + s.off[i], w = o.len * u, c = s.col['i' + i] || (MN[i] && MN[i].n ? MN[i].c : o.c);
           g += `<text class="w3-ink" x="${X0 - 12}" y="${y + B / 2}" font-size="${Math.min(34 * Math.min(tz, 1.3), (X0 - 18) / Math.max(4, o.name.length) * 1.8)}" text-anchor="end" dominant-baseline="middle" font-weight="700">${esc(o.name)}</text>`;
           g += cnt(X0 / 2 - 2, y + B + 6 + u / 2, X0 - 16, i, o);
           g += `<g data-it="${i}"><rect class="w3-hit${pi === i ? ' sel' : ''}" x="${x - 6}" y="${y}" width="${w + 12}" height="${B}" rx="10"/><rect class="um-bar" x="${x}" y="${y + 8}" width="${w}" height="${B - 16}" rx="10" style="fill:${c}"/></g>`;
@@ -549,7 +571,7 @@
         H = L.H; const gap = 840 / s.it.length;
         g += `<line class="um-floor" x1="30" y1="${BASE}" x2="870" y2="${BASE}"/>`;
         s.it.forEach((o, i) => {
-          const cx = 30 + gap * (i + 0.5), yb = BASE - s.off[i], n = Math.round(o.len), c = s.col['i' + i] || o.c, top = yb - n * u;
+          const cx = 30 + gap * (i + 0.5), yb = BASE - s.off[i], n = Math.round(o.len), c = s.col['i' + i] || (MN[i] && MN[i].n ? MN[i].c : o.c), top = yb - n * u;
           if (s.off[i]) g += `<rect class="um-box" x="${cx - u}" y="${yb}" width="${2 * u}" height="${s.off[i]}"/>`;
           g += `<g data-it="${i}"><rect class="w3-hit${pi === i ? ' sel' : ''}" x="${cx - u / 2 - 8}" y="${top - 4}" width="${u + 16}" height="${n * u + 8}" rx="8"/>`;
           for (let k = 0; k < n; k++) g += `<rect class="um-tw" x="${cx - u / 2}" y="${yb - (k + 1) * u}" width="${u}" height="${u}" style="fill:${c}"/>`;
