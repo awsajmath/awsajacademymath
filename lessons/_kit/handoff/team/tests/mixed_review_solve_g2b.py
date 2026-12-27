@@ -155,7 +155,7 @@ def solve(q, s, body):
     if has(r"pencils are 8 inches"): t, _ = table(s); return sum(v == [8] for v in t.values())
     if has(r"have a dog than a fish"): c = circles(s); return c["Dog"] - c["Fish"]
     if has(r"chose apple or pear"): c = circles(s); return c["Apple"] + c["Pear"]
-    if has(r"How many circles do we draw for (\w+)"):
+    if has(r"How many counters do we draw for (\w+)"):
         w = re.search(r"draw for (\w+)", q)[1]; c = circles(s) if "Tally" not in s else {}
         if "Tally" in s: return len(tags(re.search(r"<g transform.*?</g>", s, re.S)[0], "line"))
         given = {t: int(n) for t, n in zip(W, W[1:]) if n.isdigit()}; assert c.pop(w) == 0 and all(given[k] == v for k, v in c.items()); return given[w]

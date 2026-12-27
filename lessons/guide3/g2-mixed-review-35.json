@@ -12,11 +12,11 @@
   },
   {
    "n": 2,
-   "say": "We need to find how many circles go in the Car row.",
-   "ask": "What does 1 circle show?",
+   "say": "We need to find how many counters go in the Car row.",
+   "ask": "What does 1 counter show?",
    "look_for": {
-    "right": "8 circles",
-    "mistake": "Draws 7 circles: does not count again to check."
+    "right": "8 counters",
+    "mistake": "Draws 7 counters: does not count again to check."
    }
   },
   {
@@ -75,11 +75,11 @@
   },
   {
    "n": 9,
-   "say": "We need to find how many circles go in the Blue row.",
-   "ask": "What does 1 circle show?",
+   "say": "We need to find how many counters go in the Blue row.",
+   "ask": "What does 1 counter show?",
    "look_for": {
-    "right": "7 circles",
-    "mistake": "Draws 6 circles: does not count again to check."
+    "right": "7 counters",
+    "mistake": "Draws 6 counters: does not count again to check."
    }
   },
   {
@@ -87,7 +87,7 @@
    "say": "Check your work and fix 1 problem with a colored pen.",
    "ask": "Which problem was hard for you?",
    "look_for": {
-    "right": "5: 560 · 6: 12 feet · 7: 7 tens, 4 ones = 74 · 8: 7 circles",
+    "right": "5: 560 · 6: 12 feet · 7: 7 tens, 4 ones = 74 · 8: 7 counters",
     "mistake": "Misses 2 problems from the same old lesson: teach that lesson again."
    }
   }

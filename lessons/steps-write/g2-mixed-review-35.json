@@ -1,17 +1,17 @@
 {
  "wedo-0": {
-  "goal": "We find: how many circles go in the Car row.",
+  "goal": "We find: how many counters go in the Car row.",
   "steps": [
    "Read the number for Car: 8 children.",
-   "1 circle is 1 child, so draw 8 circles for Car."
+   "1 counter is 1 child, so draw 8 counters for Car."
   ],
-  "why": "Each circle stands for 1 child.",
+  "why": "Each counter stands for 1 child.",
   "say": [
    "Car has 8 children.",
-   "1 circle for each child.",
-   "Draw 8 circles."
+   "1 counter for each child.",
+   "Draw 8 counters."
   ],
-  "answer": "Draw 8 circles.",
+  "answer": "Draw 8 counters.",
   "keep": [
    {
     "k": "own"
@@ -20,7 +20,7 @@
     "k": "tab",
     "head": [
      "Travel",
-     "Circles"
+     "Counters"
     ],
     "rows": [
      [
@@ -382,18 +382,18 @@
   ]
  },
  "youdo-3": {
-  "goal": "We find: how many circles go in the Blue row.",
+  "goal": "We find: how many counters go in the Blue row.",
   "steps": [
    "Count the tally marks for Blue: 7 children.",
-   "1 circle is 1 child, so draw 7 circles for Blue."
+   "1 counter is 1 child, so draw 7 counters for Blue."
   ],
-  "why": "Each circle stands for 1 child.",
+  "why": "Each counter stands for 1 child.",
   "say": [
    "Blue has 7 children.",
-   "1 circle for each child.",
-   "Draw 7 circles."
+   "1 counter for each child.",
+   "Draw 7 counters."
   ],
-  "answer": "Draw 7 circles.",
+  "answer": "Draw 7 counters.",
   "keep": [
    {
     "k": "own"
@@ -402,7 +402,7 @@
     "k": "tab",
     "head": [
      "Color",
-     "Circles"
+     "Counters"
     ],
     "rows": [
      [
