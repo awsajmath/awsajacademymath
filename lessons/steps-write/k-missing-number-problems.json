@@ -329,7 +329,7 @@
    "3 + 2 = 5"
   ],
   "answer": "3 + 2 = 5 · 3 + 4 = 7. Any number in the box works. Count on from 3.",
-  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["3 + ? = ?"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["3 + ? = ?"]}], [{"k": "own"}, {"k": "eq", "rows": ["3 + 2 = ?"]}], {"k": "own"}, [{"k": "own", "marks": [["paint", "M433 116a24 24 0 1 0 48 0a24 24 0 1 0 -48 0z", "r"], ["paint", "M503 116a24 24 0 1 0 48 0a24 24 0 1 0 -48 0z", "r"]]}, {"k": "eq", "rows": ["3 + 2 = 5", "3 + 4 = 7"]}]]}
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["3 + ? = ?"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["3 + ? = ?"]}], [{"k": "own", "marks": [["paint", "M433 116a24 24 0 1 0 48 0a24 24 0 1 0 -48 0z", "r"], ["paint", "M503 116a24 24 0 1 0 48 0a24 24 0 1 0 -48 0z", "r"]]}, {"k": "eq", "rows": ["3 + 2 = ?"]}], [{"k": "own", "marks": [["paint", "M433 116a24 24 0 1 0 48 0a24 24 0 1 0 -48 0z", "r"], ["paint", "M503 116a24 24 0 1 0 48 0a24 24 0 1 0 -48 0z", "r"], ["t", 457, 116, "4", "k", 34], ["t", 527, 116, "5", "k", 34]]}, {"k": "eq", "rows": ["3 + 2 = ?"]}], [{"k": "own", "marks": [["paint", "M433 116a24 24 0 1 0 48 0a24 24 0 1 0 -48 0z", "r"], ["paint", "M503 116a24 24 0 1 0 48 0a24 24 0 1 0 -48 0z", "r"]]}, {"k": "eq", "rows": ["3 + 2 = 5", "3 + 4 = 7"]}]]}
  },
  "exit-0": {
   "goal": "We find: 2 + ? = 9 on the number line",

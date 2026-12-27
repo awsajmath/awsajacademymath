@@ -416,7 +416,7 @@
    "6 cm Day 3: 9 cm"
   ],
   "answer": "Day 1: 4 cm Day 2: 6 cm Day 3: 9 cm. Check: every point is higher than the last point.",
-  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, [{"k": "own", "marks": [["path", "M92 241L220.5 196L349 151L477.5 83.5L606 16", "r"], ["dot", 220.5, 196.00000000000003, "r"], ["dot", 349.0, 151.0, "r"], ["dot", 477.5, 83.5, "r"]]}, {"k": "eq", "rows": ["Day 1: 4 cm Day 2: 6 cm Day 3: 9 cm"]}]]}
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own", "marks": [["ring", 52.4, 179.3, 46.2, 35.5], ["ring", 52.4, 133.2, 46.2, 35.5], ["t", 71.9, 85.2, "9", "k", 30]]}, {"k": "own", "marks": [["dot", 220.5, 196.00000000000003, "r"], ["dot", 349.0, 151.0, "r"], ["dot", 477.5, 83.5, "r"]]}, {"k": "own", "marks": [["dot", 220.5, 196.00000000000003, "r"], ["dot", 349.0, 151.0, "r"], ["dot", 477.5, 83.5, "r"], ["ring", 52.4, 88.8, 46.2, 35.5], ["ring", 52.4, 42.6, 46.2, 35.5], ["line", 93.2, 84.3, 478.5, 84.3, "o"]]}, [{"k": "own", "marks": [["path", "M92 241L220.5 196L349 151L477.5 83.5L606 16", "r"], ["dot", 220.5, 196.00000000000003, "r"], ["dot", 349.0, 151.0, "r"], ["dot", 477.5, 83.5, "r"]]}, {"k": "eq", "rows": ["Day 1: 4 cm Day 2: 6 cm Day 3: 9 cm"]}]]}
  },
  "exit-1": {
   "asks": {"n": 3, "1": "How far up do we go for hour 3 and hour 4?"},

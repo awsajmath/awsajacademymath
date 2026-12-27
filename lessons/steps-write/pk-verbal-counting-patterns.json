@@ -482,7 +482,7 @@
    "30 comes just after 29."
   ],
   "answer": "19 and 20, 29 and 30, or 30 and 31.",
-  "pic": {"first": true, "see": [], "write": [{"k": "own"}, {"k": "own"}, {"k": "own", "marks": [["ring", 285.0, 1, 70, 86, "r"], ["ring", 365.0, 1, 70, 86, "r"]]}]}
+  "pic": {"first": true, "see": [], "write": [{"k": "own", "marks": [["ring", 285.0, 1, 70, 86, "r"]]}, {"k": "own", "marks": [["ring", 285.0, 1, 70, 86, "r"], ["ring", 365.0, 1, 70, 86, "r"]]}, {"k": "own", "marks": [["ring", 285.0, 1, 70, 86, "r"], ["ring", 365.0, 1, 70, 86, "r"]]}]}
  },
  "youdo-6": {
   "asks": {"n": 4, "2": "Which number comes after 19?"},

@@ -507,7 +507,7 @@
    "164 and 316"
   ],
   "answer": "164 and 316 · 2,650 and 4,063. Check: the first 6 is 1 place more to the left.",
-  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["? and 316"]}]], "write": [{"k": "eq", "rows": ["? and 316"]}, {"k": "eq", "rows": ["? and 316"]}, {"k": "eq", "rows": ["164 and 316"]}, {"k": "eq", "rows": ["164 and 316", "2,650 and 4,063"]}]}
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["? and 316"]}]], "write": [[{"k": "pv", "cols": "H T O", "rows": ["316"], "ring": [[0, "O"]]}, {"k": "eq", "rows": ["? and 316"]}], [{"k": "pv", "cols": "H T O", "rows": ["316"], "ring": [[0, "O"]]}, {"k": "eq", "rows": ["10 × 6 = 60"]}], [{"k": "pv", "cols": "H T O", "rows": ["164", "316"], "ring": [[0, "T"]]}, {"k": "eq", "rows": ["164 and 316"]}], [{"k": "pv", "cols": "H T O", "rows": ["164", "316"], "ring": [[0, "T"], [1, "O"]]}, {"k": "eq", "rows": ["164 and 316", "2,650 and 4,063"]}]]}
  },
  "youdo-2": {
   "asks": {"n": 4, "2": "Can 800 be 1⁄10 of 80?"},
@@ -692,6 +692,6 @@
    "7,442"
   ],
   "answer": "7,442 · 4,472 · 2,744. Also 4,427, 7,244 and 2,447. The 4s are side by side.",
-  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["?"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["?"]}], [{"k": "own"}, {"k": "eq", "rows": ["?"]}], [{"k": "own"}, {"k": "eq", "rows": ["?"]}], [{"k": "own"}, {"k": "eq", "rows": ["7,442", "4,472", "2,744"]}]]}
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["?"]}]]], "write": [[{"k": "own", "h": 90}, {"k": "pv", "cols": "Th H T O", "rows": ["__4_"]}], [{"k": "own", "h": 90}, {"k": "pv", "cols": "Th H T O", "rows": ["_44_"]}], [{"k": "own", "h": 90}, {"k": "pv", "cols": "Th H T O", "rows": ["7442"]}], [{"k": "own"}, {"k": "eq", "rows": ["7,442", "4,472", "2,744"]}]]}
  }
 }

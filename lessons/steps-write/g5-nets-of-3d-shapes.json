@@ -672,6 +672,6 @@
    "in the row."
   ],
   "answer": "Draw the new square under any square in the row. Put the square under any 1 of the 4 squares.",
-  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, {"k": "own", "marks": [["paint", "M56 148h48v48h-48z", "r"], ["paint", "M488 148h48v48h-48z", "r"]]}]}
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own", "marks": [["ring", 52, 95, 202, 57], ["ring", 389, 95, 202, 57]]}, {"k": "own", "marks": [["ring", 51, 46, 58, 58], ["ring", 388, 46, 58, 58]]}, {"k": "own", "marks": [["t", 153, 174, "?", "k", 34], ["t", 490, 174, "?", "k", 34]]}, {"k": "own", "marks": [["paint", "M56 148h48v48h-48z", "r"], ["paint", "M488 148h48v48h-48z", "r"]]}]}
  }
 }

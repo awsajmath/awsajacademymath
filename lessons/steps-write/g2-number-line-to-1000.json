@@ -354,7 +354,7 @@
    "start 0, end 500"
   ],
   "answer": "Start 0, end 500 · start 200, end 700 · start 500, end 1,000. The end is always 500 more than the start.",
-  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["start ?, end ?"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["start ?, end ?"]}], [{"k": "own"}, {"k": "eq", "rows": ["start ?, end 500"]}], [{"k": "own"}, {"k": "eq", "rows": ["start ?, end 500"]}], [{"k": "own", "marks": [["t", 60.0, 78, 200, "r", 28], ["t", 580.0, 78, 700, "r", 28]]}, {"k": "eq", "rows": ["start 0, end 500", "start 200, end 700", "start 500, end 1,000"]}]]}
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["start ?, end ?"]}]]], "write": [[{"k": "own", "marks": [["t", 87.1, 11, "1", "k", 22], ["t", 139.2, 11, "2", "k", 22], ["t", 191.2, 11, "3", "k", 22], ["t", 243.2, 11, "4", "k", 22], ["t", 295.2, 11, "5", "k", 22], ["t", 347.3, 11, "6", "k", 22], ["t", 399.3, 11, "7", "k", 22], ["t", 451.3, 11, "8", "k", 22], ["t", 503.3, 11, "9", "k", 22], ["t", 555.3, 11, "10", "k", 22]]}, {"k": "eq", "rows": ["start ?, end ?"]}], [{"k": "own", "marks": [["t", 320, 62, "10 × 50 = 500", "k", 28]]}, {"k": "eq", "rows": ["start ?, end ?"]}], [{"k": "own", "marks": [["t", 60.0, 78, 200, "r", 28], ["arrow", 74, 12, 570, 12, "o"], ["t", 320, 62, "+500", "k", 28]]}, {"k": "eq", "rows": ["start 200, end ?"]}], [{"k": "own", "marks": [["t", 60.0, 78, 200, "r", 28], ["t", 580.0, 78, 700, "r", 28]]}, {"k": "eq", "rows": ["start 0, end 500", "start 200, end 700", "start 500, end 1,000"]}]]}
  },
  "youdo-8": {
   "goal": "We find: the number at B.",
@@ -518,6 +518,6 @@
    "start 400, end 600"
   ],
   "answer": "Start 400, end 600 · start 200, end 800 · start 0, end 1,000. 300 and 700 works too. Both jumps to 500 are equal.",
-  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["start ?, end ?"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["start ?, end ?"]}], [{"k": "own"}, {"k": "eq", "rows": ["start 400, end ?"]}], {"k": "own"}, [{"k": "own", "marks": [["t", 60.0, 78, 400, "r", 28], ["t", 580.0, 78, 600, "r", 28]]}, {"k": "eq", "rows": ["start 400, end 600", "start 200, end 800", "start 0, end 1,000"]}]]}
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["start ?, end ?"]}]]], "write": [[{"k": "own", "marks": [["ring", 291.1, 60.8, 56.8, 37.3]]}, {"k": "eq", "rows": ["start ?, end ?"]}], [{"k": "own", "marks": [["t", 60.0, 78, 400, "r", 28], ["arrow", 307.1, 11.1, 67.4, 11.1, "o"], ["t", 198.8, 60.8, "−100", "k", 30]]}, {"k": "eq", "rows": ["start 400, end ?"]}], [{"k": "own", "marks": [["t", 60.0, 78, 400, "r", 28], ["t", 580.0, 78, 600, "r", 28], ["arrow", 330.2, 11.1, 571.7, 11.1, "o"], ["t", 443.8, 60.8, "+100", "k", 30]]}, {"k": "eq", "rows": ["start 400, end ?"]}], [{"k": "own", "marks": [["t", 60.0, 78, 400, "r", 28], ["t", 580.0, 78, 600, "r", 28]]}, {"k": "eq", "rows": ["start 400, end 600", "start 200, end 800", "start 0, end 1,000"]}]]}
  }
 }

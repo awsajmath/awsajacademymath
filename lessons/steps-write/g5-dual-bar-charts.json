@@ -316,7 +316,7 @@
    "Grade 4: 8 Grade 5: 12"
   ],
   "answer": "Grade 4: 8 Grade 5: 12. Check: the bars add to 20. Grade 5 is taller.",
-  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["Grade 4: ? Grade 5: ?"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["Grade 4: ? Grade 5: ?"]}], [{"k": "own"}, {"k": "eq", "rows": ["Grade 4: ? Grade 5: 12"]}], {"k": "own"}, [{"k": "own", "marks": [["fill", 260.0, 188.0, 70, 136.0, "g"], ["paint", "M330 324V120h70V324z", "g"], ["path", "M260 324V188h70V324z", "k"], ["path", "M330 324V120h70V324z", "k"], ["t", 295.0, 170.0, 8, "r", 26], ["t", 365.0, 102.0, 12, "r", 26]]}, {"k": "eq", "rows": ["Grade 4: 8 Grade 5: 12"]}]]}
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["Grade 4: ? Grade 5: ?"]}]]], "write": [[{"k": "own", "marks": [["line", 200, 154, 455, 154, "o"], ["ring", 156, 138, 44, 32]]}, {"k": "eq", "rows": ["Grade 4: ? Grade 5: ?"]}], [{"k": "own", "marks": [["ring", 156, 104, 44, 32]]}, {"k": "eq", "rows": ["Grade 4: ? Grade 5: 12"]}], [{"k": "own", "marks": [["ring", 156, 104, 44, 32], ["ring", 156, 172, 44, 32]]}, {"k": "eq", "rows": ["Grade 4: 8 Grade 5: 12"]}], [{"k": "own", "marks": [["fill", 260.0, 188.0, 70, 136.0, "g"], ["paint", "M330 324V120h70V324z", "g"], ["path", "M260 324V188h70V324z", "k"], ["path", "M330 324V120h70V324z", "k"], ["t", 295.0, 170.0, 8, "r", 26], ["t", 365.0, 102.0, 12, "r", 26]]}, {"k": "eq", "rows": ["Grade 4: 8 Grade 5: 12"]}]]}
  },
  "pre-1": {
   "goal": "We find: the next number in 2s.",
@@ -537,6 +537,6 @@
    "Jan: 500 − 300 = 200"
   ],
   "answer": "Jan: 500 − 300 = 200 · Mar: 600 − 400 = 200 · May: 1,000 − 800 = 200. In March there are more children than adults.",
-  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["?: 500 − 300 = 200"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["?: 500 − 300 = 200"]}], [{"k": "own"}, {"k": "eq", "rows": ["?: 500 − 300 = 200"]}], [{"k": "own"}, {"k": "eq", "rows": ["?: 500 − 300 = 200"]}], [{"k": "own", "marks": [["ring", 115.6, 334, 72, 38, "r"], ["ring", 330.0, 334, 72, 38, "r"], ["ring", 544.4000000000001, 334, 72, 38, "r"]]}, {"k": "eq", "rows": ["Jan: 500 − 300 = 200", "Mar: 600 − 400 = 200", "May: 1,000 − 800 = 200"]}]]}
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["?: 500 − 300 = 200"]}]]], "write": [[{"k": "own", "marks": [["ring", 102, 173, 56, 34], ["ring", 146, 221, 56, 34]]}, {"k": "eq", "rows": ["?: 500 − 300 = ?"]}], [{"k": "own", "marks": [["ring", 115.6, 334, 72, 38, "r"]]}, {"k": "eq", "rows": ["Jan: 500 − 300 = 200"]}], [{"k": "own", "marks": [["ring", 115.6, 334, 72, 38, "r"], ["x", 235, 335, 48, 38], ["x", 448, 335, 48, 38]]}, {"k": "eq", "rows": ["Jan: 500 − 300 = 200"]}], [{"k": "own", "marks": [["ring", 115.6, 334, 72, 38, "r"], ["ring", 330.0, 334, 72, 38, "r"], ["ring", 544.4000000000001, 334, 72, 38, "r"]]}, {"k": "eq", "rows": ["Jan: 500 − 300 = 200", "Mar: 600 − 400 = 200", "May: 1,000 − 800 = 200"]}]]}
  }
 }
