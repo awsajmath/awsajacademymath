@@ -1209,7 +1209,7 @@
   // which stay selectable with ⚙ "New tools (beta)" off), in this order. A new tool file goes in this list
   const GRADE = (location.pathname.match(/\/lessons\/(pk|k|g[1-5])-[^/]+\/(?:index\.html)?$/) || [])[1];
   const TK_FILES = [
-    'tk/tk.js', 'tk/slideart.js', 'tk/slidecolors.js', 'tk/slideshapes.js', 'tk/hop.js', 'tk/motion.js', 'tk/fracplan.js', 'tk/chartplan.js', 'tk/chartplan2.js', 'tk/numberline.js', 'tk/bundles.js', 'tk/decimalgrid.js',
+    'tk/tk.js', 'tk/slideart.js', 'tk/slidecolors.js', 'tk/slideshapes.js', 'tk/hop.js', 'tk/motion.js', 'tk/fracplan.js', 'tk/chartplan.js', 'tk/chartplan2.js', 'tk/extraplans.js', 'tk/numberline.js', 'tk/bundles.js', 'tk/decimalgrid.js',
     // wave 1, part A (tk/w1a.js: shared helpers and styles for these tools)
     'tk/probparts.js', 'tk/ownparts.js', ...(GRADE ? [`tk/own/${GRADE}.js`] : []), 'tk/keyparts.js', 'tk/showmore.js', 'tk/more/line.js', ...[['g4', 'line_g4'], ['g2 g3', 'line_g23'], ['pk k g1', 'line_gk1'], ['g5', 'line_g5']].filter(x => !GRADE || x[0].split(' ').includes(GRADE)).map(x => `tk/more/${x[1]}.js`), 'tk/more/pvchart.js', 'tk/more/base10.js', 'tk/more/array.js', 'tk/more/stick.js', 'tk/w1a.js', 'tk/pvchart.js', 'tk/tenframe.js', 'tk/fractionbar.js', 'tk/partwhole.js', 'tk/barmodel_show.js', 'tk/barmodel.js', 'tk/column.js',
     // wave 1 part B: multiplication chart, array, equal groups, 2D shapes
@@ -1232,6 +1232,8 @@
     'tk/pb.js', 'tk/pb_arrowcards.js', 'tk/pb_countingstick.js', 'tk/pb_sharemat.js', 'tk/pb_partmat.js',
     // planned tools, batch C (tk/pc.js: shared helpers and styles for these tools; each registers its own new key)
     'tk/pc.js', 'tk/geoboard.js', 'tk/paperfold.js', 'tk/partition.js', 'tk/matchline.js',
+    // steps many tools can share, asked last (after every plan a tool has of its own)
+    'tk/extra_keys.js', 'tk/extrawork.js', 'tk/extra_a_count.js', 'tk/extra_b_groups.js', 'tk/extra_c_parts.js', 'tk/extra_d_shapes.js', 'tk/extra_e_last.js',
   ];
   if (!window.AwsajTK && document.readyState === 'loading') {
     const me = document.currentScript && document.currentScript.src, put = f => document.write('<script src="' + me.replace(/tools\.js(\?.*)?$/, f) + '"><\/script>');
