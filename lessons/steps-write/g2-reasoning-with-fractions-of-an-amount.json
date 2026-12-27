@@ -303,8 +303,8 @@
   "why": "The parts left and the parts eaten make the whole.",
   "say": [
    "First find 1 fifth of 20.",
-   "Ali eats 1/5.",
-   "16 dates are left."
+   "Ali eats 2/5.",
+   "12 dates are left."
   ],
   "answer": "Ali eats 1/5. 16 dates are left · Ali eats 2/5. 12 dates are left · Ali eats 4/5. 4 dates are left. 3 fifths leaves 8 dates.",
   "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["Ali eats 1/5. ? dates are left."]}]], "write": [{"k": "eq", "rows": ["Ali eats 1/5. ? dates are left."]}, {"k": "eq", "rows": ["Ali eats 1/5. ? dates are left."]}, {"k": "eq", "rows": ["Ali eats 1/5. ? dates are left."]}, {"k": "eq", "rows": ["Ali eats 1/5. 16 dates are left.", "Ali eats 2/5. 12 dates are left.", "Ali eats 4/5. 4 dates are left."]}]}

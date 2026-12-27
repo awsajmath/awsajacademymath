@@ -277,8 +277,8 @@
   "say": [
    "Add the 2 prices.",
    "Then subtract from QR 10.",
-   "Total: QR 7 and 25 dh Left:",
-   "QR 2 and 75 dh"
+   "Total: QR 7 and 25 dh",
+   "Left: QR 2 and 75 dh"
   ],
   "answer": "Total: QR 7 and 25 dh Left: QR 2 and 75 dh · Total: QR 5 and 75 dh Left: QR 4 and 25 dh. Pen and notebook, or pen and ruler. These are the only 2.",
   "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["Total: QR ? and ? dh Left: QR ? and ? dh"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["Total: QR ? and ? dh Left: QR ? and ? dh"]}], [{"k": "own"}, {"k": "eq", "rows": ["Total: QR 7 and 25 dh Left: QR 2 and ? dh"]}], {"k": "own"}, [{"k": "own"}, {"k": "eq", "rows": ["Total: QR 7 and 25 dh Left: QR 2 and 75 dh", "Total: QR 5 and 75 dh Left: QR 4 and 25 dh"]}]]}
@@ -423,8 +423,9 @@
   "why": "100 dh = QR 1.",
   "say": [
    "100 dh make 1 more riyal.",
-   "QR 3",
-   "and 50 dh + QR 2"
+   "QR 3 and 50 dh",
+   "+ QR 2 and 70 dh",
+   "is QR 6 and 20 dh."
   ],
   "answer": "QR 3 and 50 dh + QR 2 and 70 dh = QR 6 and 20 dh · QR 1 and 80 dh + QR 4 and 40 dh = QR 6 and 20 dh. Riyals add to 5. Dirhams add to 120. Each is under 100.",
   "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["QR ? and ? dh + QR ? and ? dh = QR 6 and 20 dh"]}]], "write": [{"k": "eq", "rows": ["QR ? and ? dh + QR ? and ? dh = QR 6 and 20 dh"]}, {"k": "eq", "rows": ["QR ? and 50 dh + QR ? and 70 dh = QR 6 and 20 dh"]}, {"k": "eq", "rows": ["QR 3 and 50 dh + QR 2 and 70 dh = QR 6 and 20 dh"]}, {"k": "eq", "rows": ["QR 3 and 50 dh + QR 2 and 70 dh = QR 6 and 20 dh", "QR 1 and 80 dh + QR 4 and 40 dh = QR 6 and 20 dh"]}]}

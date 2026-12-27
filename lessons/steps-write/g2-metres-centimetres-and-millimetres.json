@@ -308,8 +308,8 @@
   "why": "1 cm is 10 mm.",
   "say": [
    "Change the cm to mm first.",
-   "6 cm < 61",
-   "mm < 7 cm"
+   "6 cm < 65 mm",
+   "< 7 cm"
   ],
   "answer": "6 cm < 61 mm < 7 cm · 6 cm < 65 mm < 7 cm · 6 cm < 68 mm < 7 cm. Any whole number from 61 to 69 is right.",
   "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["6 cm < ? mm < 7 cm"]}]], "write": [{"k": "eq", "rows": ["6 cm < ? mm < 7 cm"]}, {"k": "eq", "rows": ["6 cm < ? mm < 7 cm"]}, {"k": "eq", "rows": ["6 cm < ? mm < 7 cm"]}, {"k": "eq", "rows": ["6 cm < 61 mm < 7 cm", "6 cm < 65 mm < 7 cm", "6 cm < 68 mm < 7 cm"]}]}

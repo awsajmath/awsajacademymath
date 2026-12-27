@@ -506,8 +506,8 @@
   "why": "We can compare lengths in the same unit.",
   "say": [
    "Change all the lengths to cm.",
-   "4,000 mm < 450",
-   "cm < 5 m"
+   "4,000 mm < 450 cm",
+   "< 5 m"
   ],
   "answer": "4,000 mm < 450 cm < 5 m · 4,000 mm < 401 cm < 5 m · 4,000 mm < 490 cm < 5 m. Any length between 400 cm and 500 cm.",
   "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["4,000 mm < ? cm < 5 m"]}]], "write": [{"k": "eq", "rows": ["4,000 mm < ? cm < 5 m"]}, {"k": "eq", "rows": ["4,000 mm < ? cm < 5 m"]}, {"k": "eq", "rows": ["4,000 mm < ? cm < 5 m"]}, {"k": "eq", "rows": ["4,000 mm < 450 cm < 5 m", "4,000 mm < 401 cm < 5 m", "4,000 mm < 490 cm < 5 m"]}]}

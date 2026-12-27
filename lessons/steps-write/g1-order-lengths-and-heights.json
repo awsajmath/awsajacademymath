@@ -441,8 +441,7 @@
   "why": "In order, C is after A and before B.",
   "say": [
    "C is between A and B.",
-   "A = 16 m · B",
-   "= 20 m"
+   "C = 17, 18 or 19 m"
   ],
   "answer": "A = 16 m · B = 20 m · C = 17, 18 or 19 m. There are 3 answers. 16 and 20 do not work.",
   "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own", "marks": [["line", 61.2, 99.9, 579.7, 99.9, "o"]]}, {"k": "own", "marks": [["line", 260.1, 52, 579.7, 52, "o"]]}, {"k": "own", "marks": [["line", 61.2, 99.9, 579.7, 99.9, "o"], ["line", 260.1, 52, 579.7, 52, "o"]]}, [{"k": "own", "marks": [["t", 520, 46, "17, 18 or 19 m", "r", 28]]}, {"k": "eq", "rows": ["A = 16 m · B = 20 m", "C = 17, 18 or 19 m"]}]]}

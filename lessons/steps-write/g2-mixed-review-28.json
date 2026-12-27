@@ -1,0 +1,426 @@
+{
+ "wedo-0": {
+  "goal": "We find: how much money there is.",
+  "steps": [
+   "Count the notes: 5 + 1 + 1 + 1 = 8 riyals.",
+   "Count the coins: 25 + 10 + 5 = 40 dirhams.",
+   "There are 8 riyals and 40 dirhams."
+  ],
+  "why": "Notes are riyals. Coins are dirhams.",
+  "say": [
+   "The notes make 8 riyals.",
+   "The coins make 40 dirhams.",
+   "8 riyals and 40 dirhams."
+  ],
+  "answer": "8 riyals and 40 dirhams.",
+  "keep": [
+   {
+    "k": "money",
+    "items": [
+     "QR 5",
+     "QR 1",
+     "QR 1",
+     "QR 1"
+    ]
+   },
+   {
+    "k": "money",
+    "items": [
+     "25 dh",
+     "10 dh",
+     "5 dh"
+    ]
+   },
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "[8] riyals and [40] dirhams"
+     ]
+    }
+   ]
+  ]
+ },
+ "wedo-1": {
+  "goal": "We find: 638 − 275.",
+  "steps": [
+   "8 − 5 = 3 ones.",
+   "3 tens is not enough to take 7. Exchange: 13 − 7 = 6.",
+   "5 − 2 = 3 hundreds. The answer is 363."
+  ],
+  "why": "When there are not enough, exchange 1 from the next column.",
+  "say": [
+   "Start with the ones.",
+   "Not enough? Exchange.",
+   "The answer is 363."
+  ],
+  "answer": "The answer is 363.",
+  "keep": [
+   {
+    "k": "col",
+    "op": "−",
+    "rows": [
+     "638",
+     "275"
+    ],
+    "heads": true,
+    "hi": [
+     0
+    ],
+    "ans": "__3"
+   },
+   {
+    "k": "col",
+    "op": "−",
+    "rows": [
+     "638",
+     "275"
+    ],
+    "heads": true,
+    "hi": [
+     1
+    ],
+    "ans": "_63",
+    "ex": {
+     "1": "13",
+     "2": "5"
+    }
+   },
+   {
+    "k": "col",
+    "op": "−",
+    "rows": [
+     "638",
+     "275"
+    ],
+    "heads": true,
+    "hi": [
+     2
+    ],
+    "ans": "363",
+    "ex": {
+     "1": "13",
+     "2": "5"
+    }
+   }
+  ]
+ },
+ "wedo-2": {
+  "goal": "We find: how many toy cars there are.",
+  "steps": [
+   "There are 4 equal groups of 3.",
+   "Add the groups: 3 + 3 + 3 + 3.",
+   "3 + 3 + 3 + 3 = 12. There are 12 toy cars."
+  ],
+  "why": "Every group has the same number, so we add the same number again.",
+  "say": [
+   "4 groups of 3.",
+   "Count in 3s.",
+   "There are 12 toy cars."
+  ],
+  "answer": "There are 12 toy cars.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "3 + 3 + 3 + 3"
+     ]
+    }
+   ],
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "3 + 3 + 3 + 3 = [12]"
+     ]
+    }
+   ]
+  ]
+ },
+ "wedo-3": {
+  "asks": {"n": 3, "0": "How much is 1 space?"},
+  "goal": "We find: the number at the arrow.",
+  "steps": [
+   "The line goes from 0 to 100. It has 10 equal spaces.",
+   "Each space is 10.",
+   "Start at 0. Count 7 spaces in 10s. The arrow is at 70."
+  ],
+  "why": "Find how much 1 space is. Then count the spaces.",
+  "say": [
+   "Each space is 10.",
+   "Count in 10s from 0.",
+   "The arrow is at 70."
+  ],
+  "answer": "The arrow is at 70.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   {
+    "k": "line",
+    "lo": 0,
+    "hi": 100,
+    "step": 10,
+    "lab": "ends",
+    "jumps": [
+     [
+      0,
+      10,
+      "+10"
+     ]
+    ]
+   },
+   {
+    "k": "own",
+    "marks": [
+     [
+      "t",
+      434.4,
+      23,
+      "70",
+      "b",
+      28.1
+     ]
+    ]
+   }
+  ]
+ },
+ "youdo-0": {
+  "asks": {"n": 3, "0": "How much is 1 space?"},
+  "goal": "We find: the number at the arrow.",
+  "steps": [
+   "The line goes from 40 to 60. It has 10 equal spaces.",
+   "Each space is 2.",
+   "Start at 40. Count 7 spaces in 2s. The arrow is at 54."
+  ],
+  "why": "Find how much 1 space is. Then count the spaces.",
+  "say": [
+   "Each space is 2.",
+   "Count in 2s from 40.",
+   "The arrow is at 54."
+  ],
+  "answer": "The arrow is at 54.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   {
+    "k": "line",
+    "lo": 40,
+    "hi": 60,
+    "step": 2,
+    "lab": "ends",
+    "jumps": [
+     [
+      40,
+      42,
+      "+2"
+     ]
+    ]
+   },
+   {
+    "k": "own",
+    "marks": [
+     [
+      "t",
+      434.4,
+      23,
+      "54",
+      "b",
+      28.1
+     ]
+    ]
+   }
+  ]
+ },
+ "youdo-1": {
+  "goal": "We find: how many eggs there are.",
+  "steps": [
+   "There are 6 equal groups of 2.",
+   "Add the groups: 2 + 2 + 2 + 2 + 2 + 2.",
+   "2 + 2 + 2 + 2 + 2 + 2 = 12. There are 12 eggs."
+  ],
+  "why": "Every group has the same number, so we add the same number again.",
+  "say": [
+   "6 groups of 2.",
+   "Count in 2s.",
+   "There are 12 eggs."
+  ],
+  "answer": "There are 12 eggs.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "2 + 2 + 2 + 2 + 2 + 2"
+     ]
+    }
+   ],
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "2 + 2 + 2 + 2 + 2 + 2 = [12]"
+     ]
+    }
+   ]
+  ]
+ },
+ "youdo-2": {
+  "goal": "We find: how much money there is.",
+  "steps": [
+   "Count the notes: 10 + 1 + 1 = 12 riyals.",
+   "Count the coins: 50 + 25 + 5 = 80 dirhams.",
+   "There are 12 riyals and 80 dirhams."
+  ],
+  "why": "Notes are riyals. Coins are dirhams.",
+  "say": [
+   "The notes make 12 riyals.",
+   "The coins make 80 dirhams.",
+   "12 riyals and 80 dirhams."
+  ],
+  "answer": "12 riyals and 80 dirhams.",
+  "keep": [
+   {
+    "k": "money",
+    "items": [
+     "QR 10",
+     "QR 1",
+     "QR 1"
+    ]
+   },
+   {
+    "k": "money",
+    "items": [
+     "50 dh",
+     "25 dh",
+     "5 dh"
+    ]
+   },
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "[12] riyals and [80] dirhams"
+     ]
+    }
+   ]
+  ]
+ },
+ "youdo-3": {
+  "goal": "We find: how many sheep are left.",
+  "steps": [
+   "Some go away, so subtract: 426 − 181.",
+   "6 − 1 = 5 ones.",
+   "2 tens is not enough to take 8. Exchange: 12 − 8 = 4.",
+   "3 − 1 = 2 hundreds. The answer is 245 sheep."
+  ],
+  "why": "When there are not enough, exchange 1 from the next column.",
+  "say": [
+   "Start with the ones.",
+   "Not enough? Exchange.",
+   "The answer is 245 sheep."
+  ],
+  "answer": "The answer is 245 sheep.",
+  "keep": [
+   {
+    "k": "bar",
+    "rows": [
+     {
+      "parts": [
+       [
+        181,
+        "181",
+        "o"
+       ],
+       [
+        245,
+        "?",
+        "b"
+       ]
+      ],
+      "top": "426"
+     }
+    ]
+   },
+   {
+    "k": "col",
+    "op": "−",
+    "rows": [
+     "426",
+     "181"
+    ],
+    "heads": true,
+    "hi": [
+     0
+    ],
+    "ans": "__5"
+   },
+   {
+    "k": "col",
+    "op": "−",
+    "rows": [
+     "426",
+     "181"
+    ],
+    "heads": true,
+    "hi": [
+     1
+    ],
+    "ans": "_45",
+    "ex": {
+     "1": "12",
+     "2": "3"
+    }
+   },
+   {
+    "k": "col",
+    "op": "−",
+    "rows": [
+     "426",
+     "181"
+    ],
+    "heads": true,
+    "hi": [
+     2
+    ],
+    "ans": "245",
+    "ex": {
+     "1": "12",
+     "2": "3"
+    }
+   }
+  ]
+ }
+}

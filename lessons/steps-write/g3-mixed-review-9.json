@@ -1,0 +1,263 @@
+{
+ "wedo-0": {
+  "asks": {"n": 3, "0": "What is each mark worth?"},
+  "goal": "We find: how much water there is.",
+  "steps": [
+   "The pitcher holds 1,000 mL. Each mark is 100 mL.",
+   "Start at 500. Count 2 marks: 600, 700.",
+   "The water is at 700 mL."
+  ],
+  "why": "Read the numbers on the scale. Then count the marks between them.",
+  "say": [
+   "Look at the numbers.",
+   "Count the marks.",
+   "It shows 700 mL."
+  ],
+  "answer": "It shows 700 mL.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   {
+    "k": "own"
+   },
+   [
+    {
+     "k": "own",
+     "h": 300
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "[700 mL]"
+     ]
+    }
+   ]
+  ]
+ },
+ "wedo-1": {
+  "goal": "We find: 347 + 228.",
+  "steps": [
+   "7 + 8 = 15 ones. Write 5. Exchange 10 ones for 1 ten.",
+   "4 + 2 + 1 = 7 tens.",
+   "3 + 2 = 5 hundreds. The answer is 575."
+  ],
+  "why": "10 ones make 1 ten. 10 tens make 1 hundred.",
+  "say": [
+   "Add the ones first.",
+   "10 in a column? Exchange.",
+   "The total is 575."
+  ],
+  "answer": "The total is 575."
+ },
+ "wedo-2": {
+  "asks": {"n": 3, "0": "How many are in each row?"},
+  "goal": "We find: a multiplication fact and a division fact.",
+  "steps": [
+   "There are 4 rows of 6 counters.",
+   "4 rows of 6 make 24: 4 × 6 = 24.",
+   "24 in 4 equal rows is 6 in each row: 24 ÷ 4 = 6."
+  ],
+  "why": "Division undoes multiplication.",
+  "say": [
+   "4 rows of 6 make 24.",
+   "24 in 4 rows.",
+   "24 ÷ 4 = 6."
+  ],
+  "answer": "24 ÷ 4 = 6.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "4 × 6 = [24]"
+     ]
+    }
+   ],
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "24 ÷ 4 = [6]"
+     ]
+    }
+   ]
+  ]
+ },
+ "wedo-3": {
+  "goal": "We find: how many more chose red than blue.",
+  "steps": [
+   "Read the bars: red is 18 and blue is 10.",
+   "How many more, so subtract: 18 − 10.",
+   "18 − 10 = 8. 8 more children chose red."
+  ],
+  "why": "How many more is the difference.",
+  "say": [
+   "Read the 2 bars.",
+   "How many more, so subtract.",
+   "The answer is 8 children."
+  ],
+  "answer": "The answer is 8 children."
+ },
+ "youdo-0": {
+  "asks": {"n": 3, "0": "Do we know the total?"},
+  "goal": "We find: the number that makes both facts true.",
+  "steps": [
+   "5 times a number makes 45.",
+   "Count in 5s to 45: that is 9 jumps. 5 × 9 = 45.",
+   "So 45 ÷ 5 = 9."
+  ],
+  "why": "The same number goes in both boxes.",
+  "say": [
+   "5 times what makes 45?",
+   "5 × 9 = 45.",
+   "45 ÷ 5 = 9."
+  ],
+  "answer": "45 ÷ 5 = 9."
+ },
+ "youdo-1": {
+  "goal": "We find: how many books Sara and Ali read.",
+  "steps": [
+   "Read the bars: Sara is 30 and Ali is 15.",
+   "Put them together, so add: 30 + 15.",
+   "30 + 15 = 45. There are 45 books."
+  ],
+  "why": "Altogether means both bars.",
+  "say": [
+   "Read the 2 bars.",
+   "Put them together, so add.",
+   "The answer is 45 books."
+  ],
+  "answer": "The answer is 45 books."
+ },
+ "youdo-2": {
+  "goal": "We find: how many children come in all.",
+  "steps": [
+   "The 2 groups go together, so add: 164 + 253.",
+   "4 + 3 = 7 ones.",
+   "6 + 5 = 11 tens. Write 1. Exchange 10 tens for 1 hundred.",
+   "1 + 2 + 1 = 4 hundreds. There are 417 children."
+  ],
+  "why": "10 ones make 1 ten. 10 tens make 1 hundred.",
+  "say": [
+   "Add the ones first.",
+   "10 in a column? Exchange.",
+   "The total is 417 children."
+  ],
+  "answer": "The total is 417 children.",
+  "keep": [
+   {
+    "k": "bar",
+    "rows": [
+     {
+      "parts": [
+       [
+        164,
+        "164",
+        "o"
+       ],
+       [
+        253,
+        "253",
+        "b"
+       ]
+      ],
+      "top": "?"
+     }
+    ]
+   },
+   {
+    "k": "col",
+    "op": "+",
+    "rows": [
+     "164",
+     "253"
+    ],
+    "heads": true,
+    "hi": [
+     0
+    ],
+    "ans": "__7"
+   },
+   {
+    "k": "col",
+    "op": "+",
+    "rows": [
+     "164",
+     "253"
+    ],
+    "heads": true,
+    "hi": [
+     1
+    ],
+    "ans": "_17",
+    "carry": {
+     "2": "1"
+    }
+   },
+   {
+    "k": "col",
+    "op": "+",
+    "rows": [
+     "164",
+     "253"
+    ],
+    "heads": true,
+    "hi": [
+     2
+    ],
+    "ans": "417",
+    "carry": {
+     "2": "1"
+    }
+   }
+  ]
+ },
+ "youdo-3": {
+  "asks": {"n": 3, "0": "What is each mark worth?"},
+  "goal": "We find: how much water there is.",
+  "steps": [
+   "From 300 to 400 there are 2 spaces. Each mark is 50 mL.",
+   "Start at 300. Count 1 mark: 350.",
+   "The water is at 350 mL."
+  ],
+  "why": "Read the numbers on the scale. Then count the marks between them.",
+  "say": [
+   "Look at the numbers.",
+   "Count the marks.",
+   "It shows 350 mL."
+  ],
+  "answer": "It shows 350 mL.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   {
+    "k": "own"
+   },
+   [
+    {
+     "k": "own",
+     "h": 300
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "[350 mL]"
+     ]
+    }
+   ]
+  ]
+ }
+}

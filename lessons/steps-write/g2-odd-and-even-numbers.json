@@ -351,7 +351,7 @@
   "why": "Every even number is a double.",
   "say": [
    "An even number has 2 equal parts.",
-   "14 = 7 + 7"
+   "16 = 8 + 8"
   ],
   "answer": "14 = 7 + 7 · 16 = 8 + 8 · 20 = 10 + 10. 18 = 9 + 9 works too.",
   "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["? = ? + ?"]}]], "write": [{"k": "eq", "rows": ["? = ? + ?"]}, {"k": "eq", "rows": ["? = ? + ?"]}, {"k": "eq", "rows": ["? = ? + ?"]}, {"k": "eq", "rows": ["14 = 7 + 7", "16 = 8 + 8", "20 = 10 + 10"]}]}

@@ -159,7 +159,7 @@
    "say": "Count the minutes to the next hour.",
    "ask": "How many minutes from 52 to 60?",
    "look_for": {
-    "right": "4:52 is 8 minutes to 5 · 4:57 is 3 minutes to 5 · 4:59 is 1 minutes to 5. The 2 numbers of minutes add to 60.",
+    "right": "4:52 is 8 minutes to 5 · 4:57 is 3 minutes to 5 · 4:58 is 2 minutes to 5. The 2 numbers of minutes add to 60.",
     "mistake": "Writes 4:08 for 8 minutes to 5."
    }
   },
@@ -168,7 +168,7 @@
    "say": "Let's check your You Do answers.",
    "ask": "Is problem 3 true or false?",
    "look_for": {
-    "right": "1: 12 minutes past 2 · 2: 4 minutes to 9 · 3: True. 35 + 25 = 60 · 4: 4:52 is 8 minutes to 5 · 4:57 is 3 minutes to 5 · 4:59 is 1 minutes to 5. The 2 numbers of minutes add to 60.",
+    "right": "1: 12 minutes past 2 · 2: 4 minutes to 9 · 3: True. 35 + 25 = 60 · 4: 4:52 is 8 minutes to 5 · 4:57 is 3 minutes to 5 · 4:58 is 2 minutes to 5. The 2 numbers of minutes add to 60.",
     "mistake": "Says 4 minutes to 8 for 2: names the hour just gone."
    }
   },

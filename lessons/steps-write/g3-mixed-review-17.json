@@ -1,0 +1,499 @@
+{
+ "wedo-0": {
+  "goal": "We find: the 2 division facts for 8 × 3 = 24.",
+  "steps": [
+   "The total is 24. It goes first when we divide.",
+   "24 shared into 8 equal groups: 24 ÷ 8 = 3.",
+   "24 shared into 3 equal groups: 24 ÷ 3 = 8."
+  ],
+  "why": "Multiplication and division use the same 3 numbers.",
+  "say": [
+   "The total goes first.",
+   "24 ÷ 8 = 3.",
+   "24 ÷ 3 = 8."
+  ],
+  "answer": "24 ÷ 3 = 8.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   [
+    {
+     "k": "arr",
+     "r": 8,
+     "c": 3,
+     "rcuts": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "24 ÷ 8 = [3]"
+     ]
+    }
+   ],
+   [
+    {
+     "k": "arr",
+     "r": 8,
+     "c": 3,
+     "cuts": [
+      1,
+      2
+     ]
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "24 ÷ 3 = [8]"
+     ]
+    }
+   ]
+  ]
+ },
+ "wedo-1": {
+  "goal": "We find: how many dots we draw.",
+  "steps": [
+   "Read the key: 1 dot is 5 children.",
+   "Make groups of 5, so divide: 30 ÷ 5.",
+   "30 ÷ 5 = 6. Draw 6 dots."
+  ],
+  "why": "Each dot is 5 children, not 1.",
+  "say": [
+   "1 dot is 5.",
+   "Count in 5s to 30.",
+   "We draw 6 dots."
+  ],
+  "answer": "We draw 6 dots.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   {
+    "k": "tab",
+    "head": [
+     "",
+     "Dots"
+    ],
+    "rows": [
+     [
+      "Bus",
+      "●●●●"
+     ],
+     [
+      "Car",
+      "?"
+     ],
+     [
+      "Walk",
+      "●●●"
+     ]
+    ],
+    "first": true
+   },
+   [
+    {
+     "k": "tab",
+     "head": [
+      "",
+      "Dots"
+     ],
+     "rows": [
+      [
+       "Bus",
+       "●●●●"
+      ],
+      [
+       "Car",
+       "●●●●●●"
+      ],
+      [
+       "Walk",
+       "●●●"
+      ]
+     ],
+     "first": true
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "30 ÷ 5 = [6]"
+     ]
+    }
+   ]
+  ]
+ },
+ "wedo-2": {
+  "goal": "We find: the number at the arrow.",
+  "steps": [
+   "There are 5 equal spaces from 0 to 100.",
+   "Each space is 100 ÷ 5 = 20.",
+   "Count 3 spaces in 20s. The arrow points to 60."
+  ],
+  "why": "Find what 1 space is worth first. Then count.",
+  "say": [
+   "5 equal spaces.",
+   "Each space is 20.",
+   "The arrow is at 60."
+  ],
+  "answer": "The arrow is at 60.",
+  "keep": [
+   {
+    "k": "line",
+    "lo": 0,
+    "hi": 100,
+    "step": 20,
+    "lab": "ends"
+   },
+   {
+    "k": "line",
+    "lo": 0,
+    "hi": 100,
+    "step": 20,
+    "lab": "ends",
+    "jumps": [
+     [
+      0,
+      20,
+      "+20"
+     ],
+     [
+      20,
+      40,
+      "+20"
+     ],
+     [
+      40,
+      60,
+      "+20"
+     ]
+    ]
+   },
+   {
+    "k": "line",
+    "lo": 0,
+    "hi": 100,
+    "step": 20,
+    "lab": "ends",
+    "jumps": [
+     [
+      0,
+      20,
+      "+20"
+     ],
+     [
+      20,
+      40,
+      "+20"
+     ],
+     [
+      40,
+      60,
+      "+20"
+     ]
+    ],
+    "pts": [
+     [
+      60,
+      "60",
+      "b"
+     ]
+    ]
+   }
+  ]
+ },
+ "wedo-3": {
+  "asks": {"n": 3, "0": "Do we make more, or do we make groups?"},
+  "goal": "We find: 370 ÷ 10.",
+  "steps": [
+   "370 is 3 hundreds and 7 tens. That is 37 tens.",
+   "Each digit moves 1 place to the right.",
+   "370 ÷ 10 = 37."
+  ],
+  "why": "Dividing by 10 makes each digit 10 times smaller.",
+  "say": [
+   "370 is 37 tens.",
+   "Each digit moves 1 place right.",
+   "370 ÷ 10 = 37."
+  ],
+  "answer": "370 ÷ 10 = 37.",
+  "keep": [
+   {
+    "k": "eq",
+    "rows": [
+     "370 ÷ 10 = ?"
+    ]
+   },
+   {
+    "k": "pv",
+    "cols": "H T O",
+    "rows": [
+     "370",
+     "37"
+    ],
+    "move": [
+     0,
+     1
+    ]
+   },
+   [
+    {
+     "k": "pv",
+     "cols": "H T O",
+     "rows": [
+      "370",
+      "37"
+     ],
+     "move": [
+      0,
+      1
+     ]
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "370 ÷ 10 = [37]"
+     ]
+    }
+   ]
+  ]
+ },
+ "youdo-0": {
+  "goal": "We find: how many dots we draw.",
+  "steps": [
+   "Read the key: 1 dot is 10 votes.",
+   "Make groups of 10, so divide: 70 ÷ 10.",
+   "70 ÷ 10 = 7. Draw 7 dots."
+  ],
+  "why": "Each dot is 10 votes, not 1.",
+  "say": [
+   "1 dot is 10.",
+   "Count in 10s to 70.",
+   "We draw 7 dots."
+  ],
+  "answer": "We draw 7 dots.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   {
+    "k": "tab",
+    "head": [
+     "",
+     "Dots"
+    ],
+    "rows": [
+     [
+      "Apple",
+      "●●●●"
+     ],
+     [
+      "Mango",
+      "●●●●●●"
+     ],
+     [
+      "Date",
+      "?"
+     ]
+    ],
+    "first": true
+   },
+   [
+    {
+     "k": "tab",
+     "head": [
+      "",
+      "Dots"
+     ],
+     "rows": [
+      [
+       "Apple",
+       "●●●●"
+      ],
+      [
+       "Mango",
+       "●●●●●●"
+      ],
+      [
+       "Date",
+       "●●●●●●●"
+      ]
+     ],
+     "first": true
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "70 ÷ 10 = [7]"
+     ]
+    }
+   ]
+  ]
+ },
+ "youdo-1": {
+  "goal": "We find: how many bags there are.",
+  "steps": [
+   "There are 160 in all. Make groups of 10, so divide: 160 ÷ 10.",
+   "Each digit moves 1 place to the right.",
+   "160 ÷ 10 = 16. There are 16 bags."
+  ],
+  "why": "Dividing by 10 makes each digit 10 times smaller.",
+  "say": [
+   "160 is 16 tens.",
+   "Each digit moves 1 place right.",
+   "There are 16 bags."
+  ],
+  "answer": "There are 16 bags.",
+  "keep": [
+   {
+    "k": "eq",
+    "rows": [
+     "160 ÷ 10 = ?"
+    ]
+   },
+   {
+    "k": "pv",
+    "cols": "H T O",
+    "rows": [
+     "160",
+     "16"
+    ],
+    "move": [
+     0,
+     1
+    ]
+   },
+   [
+    {
+     "k": "pv",
+     "cols": "H T O",
+     "rows": [
+      "160",
+      "16"
+     ],
+     "move": [
+      0,
+      1
+     ]
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "160 ÷ 10 = [16]"
+     ]
+    }
+   ]
+  ]
+ },
+ "youdo-2": {
+  "goal": "We find: how many arms there are in all.",
+  "steps": [
+   "There are 5 equal groups of 8.",
+   "Equal groups, so multiply: 5 × 8.",
+   "5 × 8 = 40. There are 40 arms."
+  ],
+  "why": "Every group has the same number, so we can multiply.",
+  "say": [
+   "5 groups of 8.",
+   "Equal groups, so multiply.",
+   "There are 40 arms."
+  ],
+  "answer": "There are 40 arms."
+ },
+ "youdo-3": {
+  "goal": "We find: the number at the arrow.",
+  "steps": [
+   "There are 5 equal spaces from 0 to 1,000.",
+   "Each space is 1,000 ÷ 5 = 200.",
+   "Count 4 spaces in 200s. The arrow points to 800."
+  ],
+  "why": "Find what 1 space is worth first. Then count.",
+  "say": [
+   "5 equal spaces.",
+   "Each space is 200.",
+   "The arrow is at 800."
+  ],
+  "answer": "The arrow is at 800.",
+  "keep": [
+   {
+    "k": "line",
+    "lo": 0,
+    "hi": 1000,
+    "step": 200,
+    "lab": "ends"
+   },
+   {
+    "k": "line",
+    "lo": 0,
+    "hi": 1000,
+    "step": 200,
+    "lab": "ends",
+    "jumps": [
+     [
+      0,
+      200,
+      "+200"
+     ],
+     [
+      200,
+      400,
+      "+200"
+     ],
+     [
+      400,
+      600,
+      "+200"
+     ],
+     [
+      600,
+      800,
+      "+200"
+     ]
+    ]
+   },
+   {
+    "k": "line",
+    "lo": 0,
+    "hi": 1000,
+    "step": 200,
+    "lab": "ends",
+    "jumps": [
+     [
+      0,
+      200,
+      "+200"
+     ],
+     [
+      200,
+      400,
+      "+200"
+     ],
+     [
+      400,
+      600,
+      "+200"
+     ],
+     [
+      600,
+      800,
+      "+200"
+     ]
+    ],
+    "pts": [
+     [
+      800,
+      "800",
+      "b"
+     ]
+    ]
+   }
+  ]
+ }
+}

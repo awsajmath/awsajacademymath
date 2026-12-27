@@ -30,7 +30,8 @@ def fr_txt(x, y, n, d, fs=22, fill=INK, w="700"):
 
 # ---------------------------------------------------------------- place value
 PV_HEAD = {"Th": "Thousands", "H": "Hundreds", "T": "Tens", "O": "Ones", "t": "Tenths", "h": "Hundredths", "th": "Thousandths"}
-PV_FILL = {"Th": "#e8def8", "H": "#d9ecf9", "T": "#dff2d8", "O": "#fff3c4", "t": "#fde0c8", "h": "#f9d6e2", "th": "#e2e2f6"}
+from model_colors import DEC_TINT, PV_TINT
+PV_FILL = {**PV_TINT, **DEC_TINT}                              # one color for each place (place_colors.py)
 
 
 def pv(cols, digits=None, cw=104, rh=62, fs=34, hfs=16, arrows=None, blank=(), point=True):

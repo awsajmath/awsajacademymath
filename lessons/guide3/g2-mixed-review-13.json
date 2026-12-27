@@ -1,0 +1,95 @@
+{
+ "slug": "g2-mixed-review-13",
+ "slides": [
+  {
+   "n": 1,
+   "say": "Today we solve 8 new problems from 4 old lessons.",
+   "ask": "What do we do first with a new problem?",
+   "look_for": {
+    "right": "We read it and say what we need to find.",
+    "mistake": "Adds the numbers before reading."
+   }
+  },
+  {
+   "n": 2,
+   "say": "We need to find the number at the arrow.",
+   "ask": "What is 1 space worth?",
+   "look_for": {
+    "right": "900",
+    "mistake": "Writes 9: counts the spaces in 1s."
+   }
+  },
+  {
+   "n": 3,
+   "say": "We need to find 31 + 14 + 22.",
+   "ask": "How many numbers do we add?",
+   "look_for": {
+    "right": "67",
+    "mistake": "Leaves out the last number: 45."
+   }
+  },
+  {
+   "n": 4,
+   "say": "We need to find how many more thirds make 1 whole.",
+   "ask": "How many parts make the whole?",
+   "look_for": {
+    "right": "1 third",
+    "mistake": "Counts the shaded parts: 2."
+   }
+  },
+  {
+   "n": 5,
+   "say": "We need to find how long the 2 ribbons are in all.",
+   "ask": "Do we put together or take away?",
+   "look_for": {
+    "right": "91 cm",
+    "mistake": "Forgets to add the exchanged 1."
+   }
+  },
+  {
+   "n": 6,
+   "say": "We need to find how many more fourths make 1 whole.",
+   "ask": "How many parts make the whole?",
+   "look_for": {
+    "right": "3 fourths",
+    "mistake": "Counts the shaded part: 1."
+   }
+  },
+  {
+   "n": 7,
+   "say": "We need to find how tall the plant is now.",
+   "ask": "Do we put together or take away?",
+   "look_for": {
+    "right": "54 cm",
+    "mistake": "Forgets to add the exchanged 1."
+   }
+  },
+  {
+   "n": 8,
+   "say": "We need to find the number at the arrow.",
+   "ask": "What is 1 space worth?",
+   "look_for": {
+    "right": "753",
+    "mistake": "Writes 780: counts in 10s, not in 1s."
+   }
+  },
+  {
+   "n": 9,
+   "say": "We need to find how many dates there are in all.",
+   "ask": "How many numbers do we add?",
+   "look_for": {
+    "right": "74 dates",
+    "mistake": "Leaves out the last number: 53."
+   }
+  },
+  {
+   "n": 10,
+   "say": "Check your work and fix 1 problem with a colored pen.",
+   "ask": "Which problem was hard for you?",
+   "look_for": {
+    "right": "5: 3 fourths · 6: 54 cm · 7: 753 · 8: 74 dates",
+    "mistake": "Misses 2 problems from the same old lesson: teach that lesson again."
+   }
+  }
+ ]
+}

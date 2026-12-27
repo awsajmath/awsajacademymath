@@ -25,6 +25,8 @@
       if (ans.length !== cells.length) return;
       cells.forEach((c, k) => { if (c.querySelector('.wansv') || c.querySelector('.kd.ans')) return;      /* the answer boxes fill in: no answer line too */ const v = document.createElement('div'); v.className = 'wansv'; v.innerHTML = ans[k]; c.appendChild(v); });
       s.dataset.wans = cells.length;
+      // a box that changes its size after its answer shows (the slide is laid out again): the answer finds its place again (27 Dec)
+      if (window.ResizeObserver) { const ro = new ResizeObserver(E => E.forEach(e => { const c = e.target, v = c.querySelector('.wansv'); if (v && c.classList.contains('wshow') && v.style.display !== 'none') place(c, v); })); cells.forEach(c => ro.observe(c)); }
     });
   }
   /* The answer never covers its problem: it goes in the problem's own empty box, or rings the right card (magic.js cellShow);

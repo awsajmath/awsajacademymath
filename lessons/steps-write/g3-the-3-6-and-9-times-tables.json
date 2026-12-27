@@ -437,9 +437,9 @@
   ],
   "why": "Multiplication and division are related facts.",
   "say": [
-   "5 groups of 3 is 15,",
-   "so 15 ÷ 3 = 5.",
-   "15 ÷ 3 = 5"
+   "5 groups of 9 is 45,",
+   "so 45 ÷ 9 = 5.",
+   "45 ÷ 9 = 5"
   ],
   "answer": "15 ÷ 3 = 5 · 30 ÷ 6 = 5 · 45 ÷ 9 = 5. 30 is double 15. 45 is 15 + 30.",
   "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["15 ÷ 3 = 5"]}]], "write": [{"k": "eq", "rows": ["15 ÷ 3 = 5"]}, {"k": "eq", "rows": ["15 ÷ 3 = 5"]}, {"k": "eq", "rows": ["15 ÷ 3 = 5"]}, {"k": "eq", "rows": ["15 ÷ 3 = 5", "30 ÷ 6 = 5", "45 ÷ 9 = 5"]}]}

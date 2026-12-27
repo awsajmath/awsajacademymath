@@ -400,8 +400,8 @@
   "say": [
    "Add the riyals.",
    "Then add the dirhams.",
-   "pen: QR 2 and 25 dh book:",
-   "QR 3 and 75 dh"
+   "pen: QR 2 and 25 dh",
+   "book: QR 3 and 75 dh"
   ],
   "answer": "Pen: QR 2 and 25 dh book: QR 3 and 75 dh · pen: QR 4 and 0 dh book: QR 5 and 50 dh. Any price works for the pen. Add QR 1 and 50 dh.",
   "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["pen: QR 2 and 25 dh book: QR ? and ? dh"]}]], "write": [{"k": "eq", "rows": ["pen: QR 2 and 25 dh book: QR ? and ? dh"]}, {"k": "eq", "rows": ["pen: QR 2 and 25 dh book: QR 3 and ? dh"]}, {"k": "eq", "rows": ["pen: QR 2 and 25 dh book: QR 3 and 75 dh"]}, {"k": "eq", "rows": ["pen: QR 2 and 25 dh book: QR 3 and 75 dh", "pen: QR 4 and 0 dh book: QR 5 and 50 dh"]}]}

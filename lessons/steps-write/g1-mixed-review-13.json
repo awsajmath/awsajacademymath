@@ -1,0 +1,402 @@
+{
+ "wedo-0": {
+  "asks": {"n": 3, "1": "Which group has more full rows?"},
+  "goal": "We find: the group with more cubes.",
+  "steps": [
+   "Count A: 3 rows of 10 and 5 more. That is 35.",
+   "Count B: 2 rows of 10 and 7 more. That is 27.",
+   "3 tens is more than 2 tens. The answer is A."
+  ],
+  "why": "Each full row is 10. Look at the tens first.",
+  "say": [
+   "Count the full rows of 10.",
+   "Look at the tens first.",
+   "The answer is A."
+  ],
+  "answer": "The answer is A.",
+  "keep": [
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "A: 35"
+     ]
+    }
+   ],
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "B: 27"
+     ]
+    }
+   ],
+   {
+    "k": "own",
+    "marks": [
+     [
+      "ring",
+      92.1,
+      109.3,
+      41.8,
+      45.2,
+      "r"
+     ]
+    ]
+   }
+  ]
+ },
+ "wedo-1": {
+  "goal": "We find: how many balloons are left.",
+  "steps": [
+   "11 is the whole. 4 is the part that pops.",
+   "Find the other part: 11 − 4.",
+   "11 − 4 = 7. 7 balloons are left."
+  ],
+  "why": "Whole take away 1 part leaves the other part.",
+  "say": [
+   "11 is the whole.",
+   "Take away 4.",
+   "7 balloons are left."
+  ],
+  "answer": "7 balloons are left.",
+  "keep": [
+   [
+    {
+     "k": "own",
+     "h": 190
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "4 + ? = 11"
+     ]
+    }
+   ],
+   [
+    {
+     "k": "own",
+     "h": 190
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "11 − 4 = ?"
+     ]
+    }
+   ],
+   [
+    {
+     "k": "own",
+     "h": 190
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "11 − 4 = [7]"
+     ]
+    }
+   ]
+  ]
+ },
+ "wedo-2": {
+  "goal": "We find: 1 fourth of 20.",
+  "steps": [
+   "1 fourth means 4 equal groups. Take 1 group.",
+   "Share 20 into 4 equal groups.",
+   "There are 5 in each group. 1 fourth of 20 is 5."
+  ],
+  "why": "4 groups of 5 make 20.",
+  "say": [
+   "Make 4 equal groups.",
+   "Take 1 group.",
+   "1 fourth of 20 is 5."
+  ],
+  "answer": "1 fourth of 20 is 5.",
+  "keep": [
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "4 equal groups"
+     ]
+    }
+   ],
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "4 groups of ?"
+     ]
+    }
+   ],
+   {
+    "k": "gk",
+    "p": [
+     [
+      "grp",
+      4,
+      5,
+      {}
+     ],
+     [
+      "eq",
+      "1 fourth of 20 = [5]"
+     ]
+    ]
+   }
+  ]
+ },
+ "wedo-3": {
+  "asks": {"n": 3, "0": "Where does the string end?"},
+  "goal": "We find: the thing that is longer than the string.",
+  "steps": [
+   "All start at the same line. Find the end of the string.",
+   "The belt is shorter than the string.",
+   "The scarf is longer than the string. The answer is A."
+  ],
+  "why": "We can use a string to compare 2 things.",
+  "say": [
+   "Find the end of the string.",
+   "Look for more than the string.",
+   "The answer is A."
+  ],
+  "answer": "The answer is A.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   {
+    "k": "own"
+   },
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "[A]"
+     ]
+    }
+   ]
+  ]
+ },
+ "youdo-0": {
+  "goal": "We find: 1 fourth of 12.",
+  "steps": [
+   "1 fourth means 4 equal groups. Take 1 group.",
+   "Share 12 into 4 equal groups.",
+   "There are 3 in each group. 1 fourth of 12 is 3."
+  ],
+  "why": "4 groups of 3 make 12.",
+  "say": [
+   "Make 4 equal groups.",
+   "Take 1 group.",
+   "1 fourth of 12 is 3."
+  ],
+  "answer": "1 fourth of 12 is 3.",
+  "keep": [
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "4 equal groups"
+     ]
+    }
+   ],
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "4 groups of ?"
+     ]
+    }
+   ],
+   {
+    "k": "gk",
+    "p": [
+     [
+      "grp",
+      4,
+      3,
+      {}
+     ],
+     [
+      "eq",
+      "1 fourth of 12 = [3]"
+     ]
+    ]
+   }
+  ]
+ },
+ "youdo-1": {
+  "asks": {"n": 3, "1": "Which group has more full rows?"},
+  "goal": "We find: the group with fewer cubes.",
+  "steps": [
+   "Count A: 5 rows of 10 and 1 more. That is 51.",
+   "Count B: 4 rows of 10 and 9 more. That is 49.",
+   "5 tens is more than 4 tens. The answer is B."
+  ],
+  "why": "Each full row is 10. Look at the tens first.",
+  "say": [
+   "Count the full rows of 10.",
+   "Look at the tens first.",
+   "The answer is B."
+  ],
+  "answer": "The answer is B.",
+  "keep": [
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "A: 51"
+     ]
+    }
+   ],
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "B: 49"
+     ]
+    }
+   ],
+   {
+    "k": "own",
+    "marks": [
+     [
+      "ring",
+      400.1,
+      163.3,
+      41.8,
+      45.2,
+      "r"
+     ]
+    ]
+   }
+  ]
+ },
+ "youdo-2": {
+  "asks": {"n": 3, "0": "Where does the string end?"},
+  "goal": "We find: the thing that is shorter than the string.",
+  "steps": [
+   "All start at the same line. Find the end of the string.",
+   "The rope is longer than the string.",
+   "The pen is shorter than the string. The answer is C."
+  ],
+  "why": "We can use a string to compare 2 things.",
+  "say": [
+   "Find the end of the string.",
+   "Look for less than the string.",
+   "The answer is C."
+  ],
+  "answer": "The answer is C.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   {
+    "k": "own"
+   },
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "[C]"
+     ]
+    }
+   ]
+  ]
+ },
+ "youdo-3": {
+  "goal": "We find: how many more books Khalid got.",
+  "steps": [
+   "13 is the whole. 5 is 1 part.",
+   "Find the other part: 5 + ? = 13.",
+   "5 + 8 = 13. Khalid got 8 more books."
+  ],
+  "why": "Count on from 5 to 13 to find the other part.",
+  "say": [
+   "13 is the whole.",
+   "Count on from 5 to 13.",
+   "Khalid got 8 books."
+  ],
+  "answer": "Khalid got 8 books.",
+  "keep": [
+   [
+    {
+     "k": "own",
+     "h": 190
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "5 + ? = 13"
+     ]
+    }
+   ],
+   [
+    {
+     "k": "own",
+     "h": 190
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "13 − 5 = ?"
+     ]
+    }
+   ],
+   [
+    {
+     "k": "own",
+     "h": 190
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "5 + [8] = 13"
+     ]
+    }
+   ]
+  ]
+ }
+}

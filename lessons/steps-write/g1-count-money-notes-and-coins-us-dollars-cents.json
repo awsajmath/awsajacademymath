@@ -397,8 +397,9 @@
   "say": [
    "Add the 2 notes.",
    "The coins make QR 1.",
-   "QR 10 + QR 5 + 50",
-   "dh + 50 dh = QR 16"
+   "QR 10 + QR 5",
+   "+ 50 dh + 50 dh",
+   "= QR 16"
   ],
   "answer": "QR 10 + QR 5 + 50 dh + 50 dh = QR 16 · QR 10 + QR 1 + 50 dh + 50 dh = QR 12 · QR 50 + QR 5 + 50 dh + 50 dh = QR 56. The totals can be QR 7, 12, 16, 52, 56 or 61.",
   "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["QR 10 + QR 5 + 50 dh + 50 dh = QR ?"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["QR 10 + QR 5 + 50 dh + 50 dh = QR ?"]}], [{"k": "own"}, {"k": "eq", "rows": ["QR 10 + QR 5 + 50 dh + 50 dh = QR ?"]}], {"k": "own"}, [{"k": "own"}, {"k": "eq", "rows": ["QR 10 + QR 5 + 50 dh + 50 dh = QR 16", "QR 10 + QR 1 + 50 dh + 50 dh = QR 12", "QR 50 + QR 5 + 50 dh + 50 dh = QR 56"]}]]}

@@ -240,7 +240,7 @@
   "say": [
    "1 fifth is the same length",
    "as 2 tenths.",
-   "2 1/5 = 2 2/10"
+   "2 2/5 = 2 4/10"
   ],
   "answer": "2 1/5 = 2 2/10 · 2 2/5 = 2 4/10 · 2 3/5 = 2 6/10. Also 2 and 4 fifths = 2 and 8 tenths.",
   "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["2 ?/5 = 2 2/10"]}]], "write": [{"k": "eq", "rows": ["2 ?/5 = 2 2/10"]}, {"k": "eq", "rows": ["2 ?/5 = 2 2/10"]}, {"k": "eq", "rows": ["2 ?/5 = 2 2/10"]}, {"k": "eq", "rows": ["2 1/5 = 2 2/10", "2 2/5 = 2 4/10", "2 3/5 = 2 6/10"]}]}

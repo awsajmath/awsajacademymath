@@ -1,0 +1,95 @@
+{
+ "slug": "g1-mixed-review-20",
+ "slides": [
+  {
+   "n": 1,
+   "say": "Today we solve 8 new problems from 4 old lessons.",
+   "ask": "What do we do first with a new problem?",
+   "look_for": {
+    "right": "We read it and say what we need to find.",
+    "mistake": "Adds the numbers before reading."
+   }
+  },
+  {
+   "n": 2,
+   "say": "We need to find the tens and the ones in 46.",
+   "ask": "Which blocks are tens?",
+   "look_for": {
+    "right": "4 tens and 6 ones",
+    "mistake": "Mixes up the digits: 6 tens and 4 ones."
+   }
+  },
+  {
+   "n": 3,
+   "say": "We need to find 8 + 5.",
+   "ask": "How many more does 8 need to make 10?",
+   "look_for": {
+    "right": "2; 3; 13",
+    "mistake": "Writes 10 + 5 = 15: adds all of 5 again."
+   }
+  },
+  {
+   "n": 4,
+   "say": "We need to find how many sides the shape has.",
+   "ask": "What is a side?",
+   "look_for": {
+    "right": "6 sides",
+    "mistake": "Writes 7: counts the first one 2 times."
+   }
+  },
+  {
+   "n": 5,
+   "say": "We need to find the shape that shows one half.",
+   "ask": "Are the parts equal?",
+   "look_for": {
+    "right": "B",
+    "mistake": "Picks A: the 2 parts are not equal."
+   }
+  },
+  {
+   "n": 6,
+   "say": "We need to find the shape with 4 sides.",
+   "ask": "What do we count on each shape?",
+   "look_for": {
+    "right": "C",
+    "mistake": "Picks by the size or the color."
+   }
+  },
+  {
+   "n": 7,
+   "say": "We need to find the fraction that is shaded.",
+   "ask": "How many equal parts are there?",
+   "look_for": {
+    "right": "1 of 2 equal parts",
+    "mistake": "Writes 1 of 1: does not count the shaded part."
+   }
+  },
+  {
+   "n": 8,
+   "say": "We need to find the other part of 82.",
+   "ask": "What is the whole?",
+   "look_for": {
+    "right": "2",
+    "mistake": "Writes 82: copies the whole."
+   }
+  },
+  {
+   "n": 9,
+   "say": "We need to find 6 + 7.",
+   "ask": "How many more does 6 need to make 10?",
+   "look_for": {
+    "right": "4; 3; 13",
+    "mistake": "Writes 10 + 7 = 17: adds all of 7 again."
+   }
+  },
+  {
+   "n": 10,
+   "say": "Check your work and fix 1 problem with a colored pen.",
+   "ask": "Which problem was hard for you?",
+   "look_for": {
+    "right": "5: C · 6: 1 of 2 equal parts · 7: 2 · 8: 4; 3; 13",
+    "mistake": "Misses 2 problems from the same old lesson: teach that lesson again."
+   }
+  }
+ ]
+}

@@ -1,0 +1,13 @@
+{
+ "slug": "k-mixed-review-10",
+ "scripts": {
+  "9ae3f6109e": "Start at 8. / Jump back 4. | 8 take away 4 is [4].",
+  "90658d6c8c": "Start at 27. / Count on. | The missing numbers are [29,] [30,] [32].",
+  "ef7dbc23b9": "A full frame is 10. / Count the empty boxes. | We need [2] more.",
+  "167fa58b27": "There are 4 cats. / There are 3 dogs. | 4, [3]: the total is [7].",
+  "ac79986957": "Start at 43. / Count on. | The missing numbers are [45,] [47,] [48].",
+  "9b2c62922e": "There are 2 bananas. / There are 6 apples. | 2, [6]: the total is [8].",
+  "3524263d46": "Start at 10. / Jump back 7. | 10 take away 7 is [3].",
+  "13e4a81982": "5 on this hand. / 5 on that hand. | There are [10] fingers."
+ }
+}

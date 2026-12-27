@@ -1,0 +1,400 @@
+{
+ "wedo-0": {
+  "asks": {"n": 8, "0": "Which side is the tens?"},
+  "goal": "We find: the number.",
+  "steps": [
+   "Tens: 4. Ones: 9.",
+   "4 tens are 40. 9 ones are 9.",
+   "The number is 49."
+  ],
+  "why": "The tens go first. The ones go last.",
+  "say": [
+   "4 tens are 40.",
+   "9 ones are 9.",
+   "The number is 49."
+  ],
+  "answer": "The number is 49.",
+  "keep": [
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "4 tens",
+      "9 ones"
+     ]
+    }
+   ],
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "40 + 9"
+     ]
+    }
+   ],
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "40 + 9 = [49]"
+     ]
+    }
+   ]
+  ]
+ },
+ "wedo-1": {
+  "goal": "We find: how many children there are now.",
+  "steps": [
+   "More children come, so we add.",
+   "Write 7 + 9.",
+   "7 + 9 = 16. There are 16 children now."
+  ],
+  "why": "More come, so the number gets bigger.",
+  "say": [
+   "More come. We add.",
+   "7 + 9 = 16.",
+   "There are 16 children now."
+  ],
+  "answer": "There are 16 children now.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "7 + 9 = ?"
+     ]
+    }
+   ],
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "7 + 9 = [16]"
+     ]
+    }
+   ]
+  ]
+ },
+ "wedo-2": {
+  "goal": "We find: the whole.",
+  "steps": [
+   "The long bar is all of it. That is the whole.",
+   "The short bars are the parts: 6 and 9.",
+   "6 and 9 make 15. The whole is 15."
+  ],
+  "why": "The whole is all the parts together.",
+  "say": [
+   "The whole is all of it.",
+   "The parts are 6 and 9.",
+   "The whole is 15."
+  ],
+  "answer": "The whole is 15.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   [
+    {
+     "k": "own",
+     "h": 190
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "6 + 9"
+     ]
+    }
+   ],
+   [
+    {
+     "k": "own",
+     "h": 190
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "6 + 9 = [15]"
+     ]
+    }
+   ]
+  ]
+ },
+ "wedo-3": {
+  "asks": {"n": 8, "0": "How many marks are in 1 full group?"},
+  "goal": "We find: how many tally marks there are.",
+  "steps": [
+   "Each group with a line across is 5.",
+   "Count the groups in 5s: 5, 10, 15.",
+   "Count on 4 more: 16, 17, 18, 19. There are 19."
+  ],
+  "why": "Groups of 5 are fast to count.",
+  "say": [
+   "Count in 5s: 5, 10, 15.",
+   "Count on 4 more.",
+   "There are 19 marks."
+  ],
+  "answer": "There are 19 marks.",
+  "keep": [
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "1 group = 5"
+     ]
+    }
+   ],
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "5, 10, 15"
+     ]
+    }
+   ],
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "15 + 4 = [19]"
+     ]
+    }
+   ]
+  ]
+ },
+ "youdo-0": {
+  "goal": "We find: how many more shirts are blue.",
+  "steps": [
+   "Count the marks. Blue has 13. Red has 7.",
+   "How many more? Find 13 − 7.",
+   "13 − 7 = 6. There are 6 more blue shirts."
+  ],
+  "why": "How many more means find the difference.",
+  "say": [
+   "Blue has 13. Red has 7.",
+   "Find the difference.",
+   "There are 6 more blue shirts."
+  ],
+  "answer": "There are 6 more blue shirts.",
+  "keep": [
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "13 and 7"
+     ]
+    }
+   ],
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "13 − 7 = ?"
+     ]
+    }
+   ],
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "13 − 7 = [6]"
+     ]
+    }
+   ]
+  ]
+ },
+ "youdo-1": {
+  "goal": "We find: the 2 parts.",
+  "steps": [
+   "The top circle is the whole: 11.",
+   "The 2 circles under it are the parts.",
+   "The parts are 4 and 7."
+  ],
+  "why": "The parts together make the whole.",
+  "say": [
+   "11 is the whole.",
+   "The parts make the whole.",
+   "The parts are 4 and 7."
+  ],
+  "answer": "The parts are 4 and 7.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "11 = 4 + 7"
+     ]
+    }
+   ],
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "[4] and [7]"
+     ]
+    }
+   ]
+  ]
+ },
+ "youdo-2": {
+  "goal": "We find: how many birds are left.",
+  "steps": [
+   "Birds fly away, so we subtract.",
+   "Write 17 − 8.",
+   "17 − 8 = 9. 9 birds are left."
+  ],
+  "why": "Some go away, so the number gets smaller.",
+  "say": [
+   "Birds fly away. We subtract.",
+   "17 − 8 = 9.",
+   "9 birds are left."
+  ],
+  "answer": "9 birds are left.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "17 − 8 = ?"
+     ]
+    }
+   ],
+   {
+    "k": "gk",
+    "p": [
+     [
+      "tf",
+      17,
+      0,
+      {
+       "x": 8
+      }
+     ],
+     [
+      "eq",
+      "17 − 8 = [9]"
+     ]
+    ]
+   }
+  ]
+ },
+ "youdo-3": {
+  "asks": {"n": 7, "0": "Which side is the tens?"},
+  "goal": "We find: the number.",
+  "steps": [
+   "The tens go first: 8 tens. Then 3 ones.",
+   "8 tens are 80. 3 ones are 3.",
+   "The number is 83."
+  ],
+  "why": "The tens go first. The ones go last.",
+  "say": [
+   "8 tens are 80.",
+   "3 ones are 3.",
+   "The number is 83."
+  ],
+  "answer": "The number is 83.",
+  "keep": [
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "8 tens",
+      "3 ones"
+     ]
+    }
+   ],
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "80 + 3"
+     ]
+    }
+   ],
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "80 + 3 = [83]"
+     ]
+    }
+   ]
+  ]
+ }
+}

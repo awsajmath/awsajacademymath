@@ -4,6 +4,7 @@
    - every clock has a blue hour hand and a red minute hand
    - on "What do I already know?" Show answer rings the right choice, and Hide takes it off
    - the Steps ring the right choice, and their pictures use the problem's own numbers */
+require('./teacher_view.js');
 const { chromium } = require('playwright'), fs = require('fs'), path = require('path'), PORT = process.argv[2] || 8123, L = path.join(__dirname, '../../../..');
 let pass = 0, fail = 0; const ok = (c, m) => { c ? pass++ : (fail++, console.log('FAIL', m)); };
 const page = s => fs.readFileSync(path.join(L, s, 'index.html'), 'utf8'), secs = t => t.match(/<section[ >][\s\S]*?<\/section>/g) || [];
@@ -30,7 +31,7 @@ pass++;
     const a = await got(), z = await got(); ok(a === want, `${s} slide 5: ringed ${a}, not ${want}`); ok(z === '', `${s} slide 5: a ring stays after Hide`); await p.evaluate(() => AwsajPlayer.nav.go(5)); await p.waitForTimeout(400);
     const key = () => p.evaluate(() => [...AwsajPlayer.slides[5].querySelectorAll('.sch')].filter(e => getComputedStyle(e).boxShadow.includes('198, 40, 40')).map(e => e.textContent.trim()).join());
     const q = await key(); await p.evaluate(() => AwsajPlayer.answer.toggle()); await p.waitForTimeout(300); const w = await key(); ok(q === '' && w === want, `${s} slide 6: ringed "${q}" before and "${w}" after Show answer, not ${want}`); }),
-  ...STEPS.map(([s, q, want]) => async p => { await open(p, s); await p.evaluate(() => { window.AWSAJ_ASK_OFF = true; }); await p.evaluate(q => AwsajSteps.open(q), q); await p.waitForTimeout(900);
+  ...STEPS.map(([s, q, want]) => async p => { await open(p, s); await p.evaluate(() => { window.AWSAJ_ASK_OFF = true; }); await p.evaluate(q => AwsajSteps.open(q), q); await p.waitForFunction(() => /\S/.test((document.querySelector('.ps-layer') || {}).innerText || ''), null, { timeout: 30000 }); await p.waitForTimeout(900);
     for (let i = 0; i < 9; i++) { const last = await p.evaluate(() => /Done/.test((document.querySelector('.ps-layer') || {}).innerText || '')); if (last) break; await p.evaluate(() => AwsajSteps.next()); await p.waitForTimeout(350); }
     const r = await p.evaluate(w => [...document.querySelectorAll('.ps-layer *')].filter(e => !e.children.length && e.textContent.trim() === w).map(e => { let x = e, c = ''; for (let i = 0; i < 3 && x; i++) { c += ' ' + (x.getAttribute('class') || ''); x = x.parentElement; } return c; }), want); ok(r.some(c => /\b(on|right|ring|pick|yes|ans)\b|-(on|r|right|ring|ok)\b/.test(c)), `${s} ${q}: ${want} has no ring (${r.join(' | ')})`); })];
   await Promise.all([0, 1, 2, 3].map(async () => { const p = await tab(); while (jobs.length) { const j = jobs.shift(); try { await j(p); } catch (e) { ok(false, String(e).slice(0, 160)); } } }));

@@ -1359,6 +1359,196 @@
   "pre-2": {"k": 1, "ask": "How many ones make 1 ten?", "n": 2, "step": "So 1 ten = 10 ones.", "w": "dc58b08d"},
   "youdo-5": {"k": 3, "ask": "Is the whole missing, or is a part missing?", "n": 6, "step": "A part is missing. Find it from 34 and 17.", "w": "6d0f9c9a"}
  },
+ "g1-mixed-review-1": {
+  "wedo-2": {"k": 0, "ask": "Where do we start to count?", "n": 3, "step": "Start at 1 side. Make a mark on it.", "w": "83169d2a"},
+  "wedo-3": {"k": 0, "ask": "Where is the long hand?", "n": 3, "step": "The long hand is on 12. So it is o’clock.", "w": "29f39475"},
+  "youdo-2": {"k": 0, "ask": "Where is the long hand?", "n": 3, "step": "The long hand is on 6. So it is half past.", "w": "6f3c4f71"},
+  "youdo-3": {"k": 0, "ask": "How many sides do we look for?", "n": 3, "step": "Count the sides of each shape.", "w": "69d47417"}
+ },
+ "g1-mixed-review-10": {
+  "wedo-2": {"k": 1, "ask": "Are the 4 parts the same size?", "n": 3, "step": "A has 3 equal parts. B has parts that are not equal.", "w": "735416db"},
+  "wedo-3": {"k": 1, "ask": "Which one goes on the most?", "n": 3, "step": "A is 5 cubes. B is 11 cubes. C is 7 cubes.", "w": "5e0c142f"},
+  "youdo-1": {"k": 1, "ask": "Which one has the fewest cubes?", "n": 3, "step": "3 is the fewest. B is the shortest.", "w": "58c35857"}
+ },
+ "g1-mixed-review-11": {
+  "wedo-2": {"k": 1, "ask": "Is there a curved side?", "n": 3, "step": "A and C have only flat faces. They do not roll.", "w": "d7860fc2"},
+  "wedo-3": {"k": 0, "ask": "What does 1 circle show?", "n": 3, "step": "The key says 1 circle is 1 child.", "w": "d4c6a53b"},
+  "youdo-0": {"k": 0, "ask": "Which number is the whole?", "n": 3, "step": "13 is the whole. 9 is 1 part.", "w": "dda53158"},
+  "youdo-3": {"k": 0, "ask": "Can it roll?", "n": 3, "step": "Look for the curved shapes: the cone and the sphere.", "w": "c5bd4c27"}
+ },
+ "g1-mixed-review-12": {
+  "wedo-1": {"k": 1, "ask": "What does 3 need to make 10?", "n": 3, "step": "3 needs 7 more to make 10.", "w": "290fc479"},
+  "wedo-2": {"k": 0, "ask": "Where do we start to count?", "n": 3, "step": "Put a mark on 1 small shape.", "w": "a60bade2"},
+  "youdo-0": {"k": 0, "ask": "How many minutes are in 1 hour?", "n": 3, "step": "1 hour is 60 minutes.", "w": "e5fe7536"},
+  "youdo-1": {"k": 0, "ask": "Where do we start to count?", "n": 3, "step": "Put a mark on 1 small shape.", "w": "1ce1d978"},
+  "youdo-2": {"k": 1, "ask": "What does 5 need to make 10?", "n": 3, "step": "5 needs 5 more to make 10.", "w": "b502abe1"}
+ },
+ "g1-mixed-review-13": {
+  "wedo-0": {"k": 1, "ask": "Which group has more full rows?", "n": 3, "step": "Count B: 2 rows of 10 and 7 more. That is 27.", "w": "b78782ba"},
+  "wedo-3": {"k": 0, "ask": "Where does the string end?", "n": 3, "step": "All start at the same line. Find the end of the string.", "w": "216da539"},
+  "youdo-1": {"k": 1, "ask": "Which group has more full rows?", "n": 3, "step": "Count B: 4 rows of 10 and 9 more. That is 49.", "w": "04cc3d8a"},
+  "youdo-2": {"k": 0, "ask": "Where does the string end?", "n": 3, "step": "All start at the same line. Find the end of the string.", "w": "aebb77bd"}
+ },
+ "g1-mixed-review-14": {
+  "wedo-0": {"k": 0, "ask": "How many pears are on 1 plate?", "n": 3, "step": "Each plate has 3. Count in 3s.", "w": "57c5205e"}
+ },
+ "g1-mixed-review-16": {
+  "wedo-0": {"k": 0, "ask": "How much is 1 mark?", "n": 3, "step": "The line goes from 0 to 100. Each mark is 10.", "w": "7659380b"},
+  "youdo-1": {"k": 0, "ask": "How much is 1 mark?", "n": 3, "step": "The line goes from 50 to 100. Each mark is 10.", "w": "14cdac6a"}
+ },
+ "g1-mixed-review-17": {
+  "wedo-0": {"k": 1, "ask": "Is the arrow before or after 50?", "n": 3, "step": "The arrow is before 50. So it is less than 50.", "w": "09e75402"},
+  "wedo-2": {"k": 0, "ask": "How many parts are colored?", "n": 3, "step": "3 fourths is 3 of 4 equal parts.", "w": "3f1f4710"},
+  "youdo-3": {"k": 1, "ask": "Is the arrow before or after 50?", "n": 3, "step": "The arrow is after 50. So it is more than 50.", "w": "4883fe36"}
+ },
+ "g1-mixed-review-18": {
+  "wedo-0": {"k": 1, "ask": "Which has more tens?", "n": 3, "step": "8 tens is more than 5 tens.", "w": "414c4d6a"},
+  "wedo-2": {"k": 0, "ask": "Where does the last arrow point?", "n": 3, "step": "The arrows point up, right, down.", "w": "657347c7"},
+  "youdo-0": {"k": 0, "ask": "Where does the last arrow point?", "n": 3, "step": "The arrows point right, left, right, left, right.", "w": "2c674b03"}
+ },
+ "g1-mixed-review-19": {
+  "youdo-3": {"k": 1, "ask": "Do all the sides meet?", "n": 3, "step": "A has 4 sides. B is open: the sides do not meet.", "w": "19dfb49c"}
+ },
+ "g1-mixed-review-2": {
+  "wedo-0": {"k": 0, "ask": "Which side is the tens?", "n": 8, "step": "Count the tens. 10.", "w": "d19fcea4"},
+  "wedo-3": {"k": 0, "ask": "How many marks are in 1 full group?", "n": 8, "step": "A gate is 5.", "w": "4a4d3d98"},
+  "youdo-3": {"k": 0, "ask": "Which side is the tens?", "n": 7, "step": "Count the tens. 10.", "w": "b1866373"}
+ },
+ "g1-mixed-review-20": {
+  "wedo-0": {"k": 0, "ask": "Which blocks are tens?", "n": 3, "step": "Count the rods. There are 4 tens.", "w": "5aa24345"},
+  "wedo-2": {"k": 0, "ask": "What is a side?", "n": 3, "step": "A side is a straight line. Put a dot on the first one.", "w": "010e3e51"},
+  "wedo-3": {"k": 1, "ask": "Are the parts equal?", "n": 3, "step": "A: 2 parts, not equal. B: 2 equal parts. C: 3 equal parts.", "w": "a86b02f3"},
+  "youdo-0": {"k": 0, "ask": "What do we count on each shape?", "n": 3, "step": "Count the sides of each shape.", "w": "77f5b68d"},
+  "youdo-2": {"k": 0, "ask": "What is the whole?", "n": 3, "step": "The whole is 82. One part is 80.", "w": "50314c88"}
+ },
+ "g1-mixed-review-21": {
+  "wedo-3": {"k": 0, "ask": "Which row do we need?", "n": 3, "step": "Find the row for apples.", "w": "999a3c54"}
+ },
+ "g1-mixed-review-22": {
+  "wedo-0": {"k": 0, "ask": "Which part do we look at first?", "n": 2, "step": "Look at the tens first: 6 tens and 4 tens.", "w": "ac251b1b"},
+  "wedo-2": {"k": 0, "ask": "What is a vertex?", "n": 3, "step": "A vertex is a corner. Put a dot on the first one.", "w": "c81677bb"},
+  "youdo-0": {"k": 0, "ask": "What do we count on each shape?", "n": 3, "step": "Count the vertices of each shape.", "w": "3105824b"},
+  "youdo-2": {"k": 0, "ask": "Which part do we look at first?", "n": 3, "step": "Look at the tens first: 5 tens and 5 tens.", "w": "7deb00e7"}
+ },
+ "g1-mixed-review-23": {
+  "wedo-2": {"k": 1, "ask": "How many parts are shaded?", "n": 3, "step": "A: 1 of 2 parts. B: 3 of 4 parts. C: 1 of 4 parts.", "w": "002710c8"},
+  "youdo-2": {"k": 0, "ask": "Do they start at the same line?", "n": 3, "step": "They all start at the same line.", "w": "ff05a7c1"}
+ },
+ "g1-mixed-review-24": {
+  "wedo-3": {"k": 0, "ask": "How many are in 1 full group?", "n": 7, "step": "A gate is 5.", "w": "e2d01412"}
+ },
+ "g1-mixed-review-25": {
+  "wedo-1": {"k": 0, "ask": "Do we know the whole?", "n": 3, "step": "The whole is 13. One part is 8.", "w": "2d82fdf1"},
+  "wedo-2": {"k": 0, "ask": "What do we count on each shape?", "n": 3, "step": "Count the sides of each shape.", "w": "855166d0"},
+  "wedo-3": {"k": 1, "ask": "Which hand tells the hour?", "n": 3, "step": "The short hand is at 4.", "w": "de8e75ab"},
+  "youdo-0": {"k": 1, "ask": "Which hand tells the hour?", "n": 3, "step": "The short hand is just past 8.", "w": "cbc9f334"},
+  "youdo-1": {"k": 0, "ask": "What do we count on each shape?", "n": 3, "step": "Count the sides of each shape.", "w": "943315cb"}
+ },
+ "g1-mixed-review-26": {
+  "wedo-0": {"k": 0, "ask": "How big is each jump?", "n": 3, "step": "The line starts at 0 and ends at 100. Each jump is 10.", "w": "b8f49f30"},
+  "wedo-2": {"k": 1, "ask": "Are the parts the same size?", "n": 3, "step": "A: not equal. B: 4 equal parts. C: not equal.", "w": "e9fa21b7"},
+  "wedo-3": {"k": 0, "ask": "Which blocks do we count?", "n": 3, "step": "Find the word tennis.", "w": "537ce222"},
+  "youdo-3": {"k": 0, "ask": "Are the parts the same size?", "n": 3, "step": "Look: all the parts are the same size.", "w": "22c2c43e"}
+ },
+ "g1-mixed-review-27": {
+  "wedo-0": {"k": 0, "ask": "Which number is the smallest?", "n": 3, "step": "Look at the tens. 26 is the smallest.", "w": "8c66982b"},
+  "youdo-1": {"k": 0, "ask": "Which number is the greatest?", "n": 3, "step": "Look at the tens. 43 is the greatest.", "w": "ab633766"},
+  "youdo-2": {"k": 1, "ask": "Can it stand flat on the desk?", "n": 3, "step": "A: 6 flat faces. B: no flat faces. C: 2 flat faces.", "w": "dfc18551"}
+ },
+ "g1-mixed-review-28": {
+  "wedo-3": {"k": 0, "ask": "Where does the crayon end?", "n": 2, "step": "Count the tens. 10. 1 ten.", "w": "04c06e85"},
+  "youdo-0": {"k": 1, "ask": "How many equal parts are fourths?", "n": 3, "step": "A: 3 equal parts. B: 4 equal parts. C: 4 parts, not equal.", "w": "70017d1d"}
+ },
+ "g1-mixed-review-29": {
+  "wedo-1": {"k": 1, "ask": "Which shapes have a round part?", "n": 3, "step": "A: it has a curved surface. B: all flat. C: it has a curved surface.", "w": "c61ba797"},
+  "wedo-3": {"k": 0, "ask": "Which row do we count?", "n": 3, "step": "Each circle is 1 child.", "w": "3ad379b7"},
+  "youdo-1": {"k": 1, "ask": "Is it round or flat?", "n": 3, "step": "A: all flat. B: all flat. C: round, it rolls.", "w": "b7d1aff9"}
+ },
+ "g1-mixed-review-3": {
+  "wedo-0": {"k": 0, "ask": "Which has more tens?", "n": 3, "step": "Both numbers have 5 tens.", "w": "baccc7b5"},
+  "youdo-1": {"k": 1, "ask": "Which has more tens?", "n": 3, "step": "2 tens is less than 4 tens.", "w": "dd38ba8c"},
+  "youdo-3": {"k": 0, "ask": "Which number is the whole?", "n": 3, "step": "14 is the whole. 5 and 9 are the parts.", "w": "2d50acea"}
+ },
+ "g1-mixed-review-30": {
+  "wedo-0": {"k": 1, "ask": "How many ones are there now?", "n": 3, "step": "Count the cubes: 14 ones.", "w": "d17ade93"},
+  "youdo-3": {"k": 1, "ask": "How many ones are there now?", "n": 3, "step": "Count the cubes: 22 ones.", "w": "6009a64f"}
+ },
+ "g1-mixed-review-31": {
+  "wedo-0": {"k": 0, "ask": "Where does the line start?", "n": 3, "step": "The line starts at 40. Each jump is 1.", "w": "8b2327ec"},
+  "wedo-1": {"k": 1, "ask": "Which small shapes do you see?", "n": 3, "step": "Count the triangles: 1, 2, 3, 4, 5, 6.", "w": "85fcd77d"},
+  "wedo-2": {"k": 2, "ask": "What is the whole?", "n": 3, "step": "6 + 4 = 10. The answer is 4.", "w": "39fe1ee7"},
+  "wedo-3": {"k": 1, "ask": "Which line is the shortest?", "n": 3, "step": "The shortest is B: 4. The longest is C: 9.", "w": "3f13e7fc"},
+  "youdo-0": {"k": 2, "ask": "What is the whole?", "n": 3, "step": "2 + 8 = 10. The answer is 8.", "w": "3194a617"},
+  "youdo-1": {"k": 1, "ask": "Which line is the longest?", "n": 3, "step": "The longest is B: 10. The shortest is C: 5.", "w": "671774b5"},
+  "youdo-2": {"k": 1, "ask": "Which small shapes do you see?", "n": 3, "step": "Count the squares: 1, 2, 3, 4.", "w": "716e4801"},
+  "youdo-3": {"k": 0, "ask": "Where does the line start?", "n": 3, "step": "The line starts at 80. Each jump is 1.", "w": "f448e78a"}
+ },
+ "g1-mixed-review-32": {
+  "wedo-2": {"k": 1, "ask": "How many equal groups do we make?", "n": 3, "step": "One fourth means 4 equal groups.", "w": "e3bb3b40"},
+  "wedo-3": {"k": 0, "ask": "How far does the long hand go?", "n": 3, "step": "The long hand goes halfway around the clock.", "w": "3886aedb"},
+  "youdo-1": {"k": 0, "ask": "How far does the long hand go?", "n": 3, "step": "The long hand goes all the way around the clock.", "w": "bf03c9a7"}
+ },
+ "g1-mixed-review-33": {
+  "wedo-0": {"k": 0, "ask": "How much are the tens?", "n": 3, "step": "The tens: 7 tens is 70.", "w": "f97286d6"},
+  "wedo-1": {"k": 1, "ask": "Is it flat or solid?", "n": 3, "step": "A: 2 circle faces. B: 1 circle face and a point. C: a flat shape.", "w": "daf7e41e"},
+  "wedo-3": {"k": 0, "ask": "How much is 1 circle?", "n": 3, "step": "1 circle is 1 vote.", "w": "725bb0f7"},
+  "youdo-2": {"k": 1, "ask": "Can we pick it up like a ball or a box?", "n": 3, "step": "A: solid, like a ball. B: solid, like a box. C: flat.", "w": "7423450a"}
+ },
+ "g1-mixed-review-34": {
+  "wedo-0": {"k": 0, "ask": "How many tens are in each group?", "n": 3, "step": "Group A has 2 tens and 4 ones. That is 24.", "w": "3f4b3f52"},
+  "wedo-1": {"k": 1, "ask": "What is the whole?", "n": 3, "step": "Jump on 60 to 100.", "w": "6c021456"},
+  "wedo-3": {"k": 0, "ask": "How many hours are in 1 day?", "n": 3, "step": "The whole day is 24 hours. 12 are gone.", "w": "a4611e9a"},
+  "youdo-0": {"k": 1, "ask": "What is the whole?", "n": 3, "step": "Jump on 20 to 100.", "w": "ba565ba3"},
+  "youdo-1": {"k": 1, "ask": "What does the top number tell us?", "n": 3, "step": "The top number of 3/4 tells how many parts to color.", "w": "925890ad"},
+  "youdo-3": {"k": 0, "ask": "Which part do we look at first?", "n": 2, "step": "Look at the tens first: 3 tens and 2 tens.", "w": "e37cae2a"}
+ },
+ "g1-mixed-review-35": {
+  "wedo-0": {"k": 0, "ask": "Which word tells the tens?", "n": 7, "step": "Count the tens. 10.", "w": "6eb9e182"},
+  "wedo-2": {"k": 1, "ask": "What changes each time?", "n": 3, "step": "Each time it makes a quarter turn. Next it points left.", "w": "33764493"},
+  "wedo-3": {"k": 0, "ask": "Where does the string end?", "n": 3, "step": "They all start at the same line. Look at the end of the string.", "w": "668b3b81"},
+  "youdo-0": {"k": 1, "ask": "What changes each time?", "n": 3, "step": "Each time it makes a half turn. Next it points down.", "w": "bb94efa9"},
+  "youdo-1": {"k": 0, "ask": "Where does the string end?", "n": 3, "step": "They all start at the same line. Look at the end of the string.", "w": "4e506f2e"},
+  "youdo-2": {"k": 1, "ask": "Are there tens or ones?", "n": 3, "step": "Fourteen is 14. Four is 4.", "w": "175351af"}
+ },
+ "g1-mixed-review-36": {
+  "wedo-0": {"k": 0, "ask": "How many are in 1 group?", "n": 3, "step": "Each group has 3 counters.", "w": "bd9bb081"},
+  "youdo-1": {"k": 1, "ask": "What is a vertex?", "n": 3, "step": "A: 5 vertices. B: 8 vertices. C: no vertices.", "w": "a0466879"}
+ },
+ "g1-mixed-review-4": {
+  "wedo-0": {"k": 0, "ask": "How many fingers are on 1 hand?", "n": 3, "step": "Each hand is 5. Count in 5s.", "w": "76615295"},
+  "wedo-2": {"k": 1, "ask": "Are all the parts the same size?", "n": 3, "step": "A and C have small parts and big parts.", "w": "569066d9"},
+  "wedo-3": {"k": 0, "ask": "Where do we start to count?", "n": 3, "step": "The cubes start and stop with the ribbon.", "w": "59ec1920"},
+  "youdo-1": {"k": 0, "ask": "Do the clips have gaps?", "n": 3, "step": "The clips start and stop with the brush.", "w": "d68e8396"},
+  "youdo-3": {"k": 0, "ask": "Are the parts the same size?", "n": 3, "step": "All the parts are the same size.", "w": "71860aa2"}
+ },
+ "g1-mixed-review-5": {
+  "wedo-0": {"k": 0, "ask": "How many tens are there?", "n": 3, "step": "57 has 5 tens and 7 ones.", "w": "bef240b1"},
+  "wedo-2": {"k": 1, "ask": "How many sides does a triangle have?", "n": 3, "step": "A and B have 3 sides. They are triangles.", "w": "7d99d352"},
+  "wedo-3": {"k": 1, "ask": "What does 1 block show?", "n": 3, "step": "Go up to the top of the blocks.", "w": "1b40372c"},
+  "youdo-0": {"k": 0, "ask": "What do we count: sides or shapes?", "n": 3, "step": "Count the sides of each shape: 4, 5, 4, 3, 4.", "w": "266e62fd"}
+ },
+ "g1-mixed-review-6": {
+  "wedo-2": {"k": 1, "ask": "Are the 2 parts the same size?", "n": 3, "step": "A has parts that are not equal. C has 3 equal parts.", "w": "19f805d9"},
+  "wedo-3": {"k": 0, "ask": "Do they start at the same line?", "n": 3, "step": "Both start at the same line.", "w": "1129cbcc"},
+  "youdo-3": {"k": 0, "ask": "How many equal parts are there?", "n": 3, "step": "The rectangle has 2 equal parts.", "w": "92e74ec3"}
+ },
+ "g1-mixed-review-7": {
+  "wedo-0": {"k": 0, "ask": "How many ones are in 67?", "n": 3, "step": "67 is the whole.", "w": "31764d28"},
+  "wedo-2": {"k": 1, "ask": "How many circle faces does it have?", "n": 3, "step": "It has 2 circle faces. It can roll.", "w": "0e74dab0"},
+  "youdo-1": {"k": 0, "ask": "Is it flat, or can we hold it?", "n": 3, "step": "2D shapes are flat. 3D shapes are solid.", "w": "540016b8"},
+  "youdo-3": {"k": 0, "ask": "How many tens are in 95?", "n": 3, "step": "95 is the whole.", "w": "9be6ae15"}
+ },
+ "g1-mixed-review-8": {
+  "wedo-0": {"k": 1, "ask": "Which number has the fewest tens?", "n": 3, "step": "3 tens is the fewest. 39 is first.", "w": "a45a8b8b"},
+  "youdo-1": {"k": 1, "ask": "Which number has the most tens?", "n": 3, "step": "71 and 77 have 7 tens. 7 ones is more than 1 one.", "w": "a293d0a0"},
+  "youdo-2": {"k": 1, "ask": "What hour comes after 12 noon?", "n": 3, "step": "Count the hours: 1, 2, 3, 4, 5.", "w": "2669d91b"}
+ },
+ "g1-mixed-review-9": {
+  "wedo-2": {"k": 0, "ask": "Where do 2 sides meet?", "n": 3, "step": "A vertex is a corner. Put a dot on 1 corner.", "w": "f2184201"},
+  "wedo-3": {"k": 0, "ask": "Do the cubes have gaps?", "n": 5, "step": "Count the tens. 10. 1 ten.", "w": "1843076b"},
+  "youdo-1": {"k": 1, "ask": "Where do we stop to count?", "n": 3, "step": "Count the cubes up to the top of the plant: 7.", "w": "25e8e4d1"},
+  "youdo-3": {"k": 1, "ask": "How many corners do we look for?", "n": 3, "step": "B has 4 vertices. C has 6 vertices.", "w": "e845c0e7"}
+ },
  "g1-multiplication-sentences": {
   "warm-2": {"k": 2, "ask": "10 is more than 5. Which coin is more than 10?", "n": 4, "step": "25 is more than 10.", "w": "5b9c36d7"},
   "pre-0": {"k": 1, "ask": "How many groups? How many in each group?", "n": 3, "step": "That is 4 groups of 3.", "w": "aaf58cab"},

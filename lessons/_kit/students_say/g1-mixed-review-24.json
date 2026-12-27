@@ -1,0 +1,13 @@
+{
+ "slug": "g1-mixed-review-24",
+ "scripts": {
+  "571a75fa62": "There are 4 tens. / There are 2 ones. | The number is [42].",
+  "96eb096d03": "Tell the story. / Add: 6 + 7. | The answer is [13] cars.",
+  "41e149f42e": "Jump to 30 first. / Jump 3 more. | We land on [33].",
+  "9b62b0011d": "Count in 5s. / Then count 4 more. | There are [14] marks.",
+  "17871e11df": "Jump to 50 first. / Jump 3 more. | We land on [53].",
+  "3f5730f0aa": "Count the 2 rows. / 12 − 7 = [5]. | [5] more like cats.",
+  "cc3a6484f6": "Tell the story. / Subtract: 16 − 7. | The answer is [9] birds.",
+  "2bed367463": "There are 8 tens. / There are 6 ones. | The number is [86]."
+ }
+}

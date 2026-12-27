@@ -805,7 +805,7 @@
   "say": [
    "The tens digit",
    "must be 5 or 8.",
-   "8 tens and 3 ones = 83"
+   "5 tens and 3 ones = 53"
   ],
   "answer": "8 tens and 3 ones = 83 · 5 tens and 8 ones = 58 · 5 tens and 3 ones = 53. 85 also works. There are 4 numbers.",
   "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["? tens and ? ones = ?"]}]]], "write": [[{"k": "own", "marks": [["ring", 284.9, -1.6, 74.6, 88.8], ["ring", 363.1, -1.6, 74.6, 88.8]]}, {"k": "eq", "rows": ["? tens and ? ones = ?"]}], [{"k": "own", "marks": [["ring", 363.1, -1.6, 74.6, 88.8], ["ring", 206.8, -1.6, 74.6, 88.8]]}, {"k": "eq", "rows": ["8 tens and 3 ones = 83"]}], [{"k": "own", "marks": [["ring", 284.9, -1.6, 74.6, 88.8], ["ring", 363.1, -1.6, 74.6, 88.8]]}, {"k": "eq", "rows": ["5 tens and 8 ones = 58"]}], [{"k": "own", "marks": []}, {"k": "eq", "rows": ["8 tens and 3 ones = 83", "5 tens and 8 ones = 58", "5 tens and 3 ones = 53"]}]]}

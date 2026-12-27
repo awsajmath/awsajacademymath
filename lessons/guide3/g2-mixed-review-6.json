@@ -1,0 +1,95 @@
+{
+ "slug": "g2-mixed-review-6",
+ "slides": [
+  {
+   "n": 1,
+   "say": "Today we solve 8 new problems from 4 old lessons.",
+   "ask": "What do we do first with a new problem?",
+   "look_for": {
+    "right": "We read it and say what we need to find.",
+    "mistake": "Adds the numbers before reading."
+   }
+  },
+  {
+   "n": 2,
+   "say": "We need to find the order from smallest to greatest.",
+   "ask": "Which place do we look at first?",
+   "look_for": {
+    "right": "351, 513, 531",
+    "mistake": "Writes 351, 531, 513: does not compare the tens."
+   }
+  },
+  {
+   "n": 3,
+   "say": "We need to find 13 − 6.",
+   "ask": "Which number is the whole?",
+   "look_for": {
+    "right": "6 + 7 = 13; 13 − 6 = 7",
+    "mistake": "Counts back and says 8: starts to count at 13."
+   }
+  },
+  {
+   "n": 4,
+   "say": "We need to find how long the crayon is.",
+   "ask": "Where does it start?",
+   "look_for": {
+    "right": "7 cm",
+    "mistake": "Counts the marks, not the spaces: 8 cm."
+   }
+  },
+  {
+   "n": 5,
+   "say": "We need to find how many apples there are in all.",
+   "ask": "Are the groups equal?",
+   "look_for": {
+    "right": "5 groups of 4; 20 in all",
+    "mistake": "Adds the 2 numbers: 5 + 4 = 9."
+   }
+  },
+  {
+   "n": 6,
+   "say": "We need to find how tall the plant is.",
+   "ask": "Is it more than 1 meter?",
+   "look_for": {
+    "right": "1 m and 70 cm",
+    "mistake": "Writes 70 cm: forgets the 1 m."
+   }
+  },
+  {
+   "n": 7,
+   "say": "We need to find how many berries there are in all.",
+   "ask": "Are the groups equal?",
+   "look_for": {
+    "right": "3 groups of 6; 18 in all",
+    "mistake": "Adds the 2 numbers: 3 + 6 = 9."
+   }
+  },
+  {
+   "n": 8,
+   "say": "We need to find the order from greatest to smallest.",
+   "ask": "Which place do we look at first?",
+   "look_for": {
+    "right": "790, 709, 97",
+    "mistake": "Puts 97 first: looks only at the first digit, 9."
+   }
+  },
+  {
+   "n": 9,
+   "say": "We need to find how many birds are left.",
+   "ask": "Which number is the whole?",
+   "look_for": {
+    "right": "8 birds",
+    "mistake": "Counts back and says 9: starts to count at 15."
+   }
+  },
+  {
+   "n": 10,
+   "say": "Check your work and fix 1 problem with a colored pen.",
+   "ask": "Which problem was hard for you?",
+   "look_for": {
+    "right": "5: 1 m and 70 cm · 6: 3 groups of 6; 18 in all · 7: 790, 709, 97 · 8: 8 birds",
+    "mistake": "Misses 2 problems from the same old lesson: teach that lesson again."
+   }
+  }
+ ]
+}

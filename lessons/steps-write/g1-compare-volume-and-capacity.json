@@ -273,7 +273,6 @@
   }
  },
  "wedo-2": {
-  "asks": {"n": 4, "2": "The shapes are different. Is looking again enough?"},
   "goal": "We decide: how can Dhiyab check?",
   "steps": [
    "The bottle and the pot are different shapes.",
@@ -387,7 +386,6 @@
   }
  },
  "exit-1": {
-  "asks": {"n": 4, "3": "One is taller and one is wider. Is looking enough?"},
   "goal": "We decide: how can Asma check?",
   "steps": [
    "The glasses are different shapes.",
@@ -523,6 +521,6 @@
    "and less than the bucket."
   ],
   "answer": "The bottle holds more than the cup and less than the bucket. A jug, a bowl or a pot also works.",
-  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own", "marks": [["paint", "M230 236V144Q230 120 249 114V96h26V114Q294 120 294 144V236z", "b"], ["paint", "M245 82h34v14h-34z", "r"], ["t", 262, 258, "bottle", "k", 26]]}, {"k": "own", "marks": [["paint", "M230 236V144Q230 120 249 114V96h26V114Q294 120 294 144V236z", "b"], ["paint", "M245 82h34v14h-34z", "r"], ["t", 262, 258, "bottle", "k", 26], ["ring", 401.2, 1.8, 216.6, 234.4]]}, [{"k": "own", "marks": [["paint", "M230 236V144Q230 120 249 114V96h26V114Q294 120 294 144V236z", "b"], ["paint", "M245 82h34v14h-34z", "r"], ["t", 262, 258, "bottle", "k", 26]]}, {"k": "eq", "rows": ["The bottle holds more than the cup and less than the bucket."]}]]}
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own", "marks": [["paint", "M230 236V144Q230 120 249 114V96h26V114Q294 120 294 144V236z", "b"], ["paint", "M245 82h34v14h-34z", "r"], ["t", 262, 258, "bottle", "k", 26]]}, {"k": "own", "marks": [["paint", "M230 236V144Q230 120 249 114V96h26V114Q294 120 294 144V236z", "b"], ["paint", "M245 82h34v14h-34z", "r"], ["t", 262, 258, "bottle", "k", 26], ["ring", 401.2, 1.8, 216.6, 234.4]]}, [{"k": "own", "marks": [["paint", "M230 236V144Q230 120 249 114V96h26V114Q294 120 294 144V236z", "b"], ["paint", "M245 82h34v14h-34z", "r"], ["t", 262, 258, "bottle", "k", 26]]}, {"k": "eq", "rows": ["The bottle holds more than the cup", "and less than the bucket."]}]]}
  }
 }

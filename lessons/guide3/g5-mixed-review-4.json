@@ -1,0 +1,95 @@
+{
+ "slug": "g5-mixed-review-4",
+ "slides": [
+  {
+   "n": 1,
+   "say": "Today we solve 8 new problems from 4 old lessons.",
+   "ask": "What do we do first with a new problem?",
+   "look_for": {
+    "right": "We read it and say what we need to find.",
+    "mistake": "Adds the numbers before reading."
+   }
+  },
+  {
+   "n": 2,
+   "say": "We need to find 2,316 × 24.",
+   "ask": "What 2 parts do we multiply by?",
+   "look_for": {
+    "right": "55,584",
+    "mistake": "Multiplies by 2, not by 20: 2,316 × 2 = 4,632."
+   }
+  },
+  {
+   "n": 3,
+   "say": "We need to find which number is greater.",
+   "ask": "Which place do we compare first?",
+   "look_for": {
+    "right": "4.305 < 4.35",
+    "mistake": "Writes >: thinks 305 is more than 35."
+   }
+  },
+  {
+   "n": 4,
+   "say": "We need to find how many 1/5s are in 4.",
+   "ask": "How many parts are in 1 whole?",
+   "look_for": {
+    "right": "20",
+    "mistake": "Makes the number smaller: writes 4/5."
+   }
+  },
+  {
+   "n": 5,
+   "say": "We need to find the mean of 8, 3 and 10.",
+   "ask": "How many numbers are there?",
+   "look_for": {
+    "right": "7",
+    "mistake": "Stops at the total: writes 21."
+   }
+  },
+  {
+   "n": 6,
+   "say": "We need to find the order from smallest to greatest.",
+   "ask": "Which place do we compare first?",
+   "look_for": {
+    "right": "0.805, 0.85, 0.9",
+    "mistake": "Puts 0.9 first because it has fewer digits."
+   }
+  },
+  {
+   "n": 7,
+   "say": "We need to find the mean number of pages.",
+   "ask": "How many numbers are there?",
+   "look_for": {
+    "right": "14 pages",
+    "mistake": "Stops at the total: writes 56."
+   }
+  },
+  {
+   "n": 8,
+   "say": "We need to find how many toys it makes.",
+   "ask": "Are the groups equal?",
+   "look_for": {
+    "right": "45,600 toys",
+    "mistake": "Multiplies by 3, not by 30: 1,425 × 3 = 4,275."
+   }
+  },
+  {
+   "n": 9,
+   "say": "We need to find how many pieces there are.",
+   "ask": "How many parts are in 1 whole?",
+   "look_for": {
+    "right": "18 pieces",
+    "mistake": "Makes the number smaller: writes 3/6."
+   }
+  },
+  {
+   "n": 10,
+   "say": "Check your work and fix 1 problem with a colored pen.",
+   "ask": "Which problem was hard for you?",
+   "look_for": {
+    "right": "5: 0.805, 0.85, 0.9 · 6: 14 pages · 7: 45,600 toys · 8: 18 pieces",
+    "mistake": "Misses 2 problems from the same old lesson: teach that lesson again."
+   }
+  }
+ ]
+}

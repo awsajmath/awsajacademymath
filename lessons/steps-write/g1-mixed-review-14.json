@@ -1,0 +1,477 @@
+{
+ "wedo-0": {
+  "asks": {"n": 3, "0": "How many pears are on 1 plate?"},
+  "goal": "We find: how many pears there are.",
+  "steps": [
+   "Each plate has 3. Count in 3s.",
+   "3, 6, 9, 12, 15, 18, 21.",
+   "7 plates have 21 pears."
+  ],
+  "why": "Every plate has the same number, so we can count in 3s.",
+  "say": [
+   "Count in 3s.",
+   "Say 1 number for each plate.",
+   "There are 21 pears."
+  ],
+  "answer": "There are 21 pears.",
+  "keep": [
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "3, 6, 9 ..."
+     ]
+    }
+   ],
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "3, 6, 9, 12, 15, 18, 21"
+     ]
+    }
+   ],
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "7 plates: [21] pears"
+     ]
+    }
+   ]
+  ]
+ },
+ "wedo-1": {
+  "goal": "We find: 10 more than 57.",
+  "steps": [
+   "57 has 5 tens and 7 ones.",
+   "10 more is 1 ten more: 6 tens.",
+   "The ones stay the same. 10 more than 57 is 67."
+  ],
+  "why": "Only the tens change. The ones stay the same.",
+  "say": [
+   "10 more is 1 ten more.",
+   "The ones stay the same.",
+   "The answer is 67."
+  ],
+  "answer": "The answer is 67.",
+  "keep": [
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "5 tens"
+     ]
+    }
+   ],
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "6 tens"
+     ]
+    }
+   ],
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "57 + 10 = [67]"
+     ]
+    }
+   ]
+  ]
+ },
+ "wedo-2": {
+  "goal": "We find: the fraction.",
+  "steps": [
+   "Count all the equal parts: 6.",
+   "1 part is colored.",
+   "1 of 6 equal parts is 1/6."
+  ],
+  "why": "The bottom number tells how many equal parts there are.",
+  "say": [
+   "There are 6 equal parts.",
+   "1 part is colored.",
+   "The fraction is 1/6."
+  ],
+  "answer": "The fraction is 1/6.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "6 equal parts"
+     ]
+    }
+   ],
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "[1/6]"
+     ]
+    }
+   ]
+  ]
+ },
+ "wedo-3": {
+  "goal": "We find: 7 + 3.",
+  "steps": [
+   "Start with the greater number: 7.",
+   "Count on 3: 8, 9, 10.",
+   "7 + 3 = 10."
+  ],
+  "why": "Start with the greater number. It is faster.",
+  "say": [
+   "Start at 7.",
+   "Count on 3 more.",
+   "The sum is 10."
+  ],
+  "answer": "The sum is 10.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   {
+    "k": "gk",
+    "p": [
+     [
+      "nl",
+      0,
+      10,
+      1,
+      {
+       "j": [
+        [
+         7,
+         8,
+         ""
+        ],
+        [
+         8,
+         9,
+         ""
+        ],
+        [
+         9,
+         10,
+         ""
+        ]
+       ]
+      }
+     ]
+    ]
+   },
+   {
+    "k": "gk",
+    "p": [
+     [
+      "nl",
+      0,
+      10,
+      1,
+      {
+       "j": [
+        [
+         7,
+         8,
+         ""
+        ],
+        [
+         8,
+         9,
+         ""
+        ],
+        [
+         9,
+         10,
+         ""
+        ]
+       ]
+      }
+     ],
+     [
+      "eq",
+      "7 + 3 = [10]"
+     ]
+    ]
+   }
+  ]
+ },
+ "youdo-0": {
+  "goal": "We find: 10 less than 91.",
+  "steps": [
+   "91 has 9 tens and 1 one.",
+   "10 less is 1 ten less: 8 tens.",
+   "The ones stay the same. 10 less than 91 is 81."
+  ],
+  "why": "Only the tens change. The ones stay the same.",
+  "say": [
+   "10 less is 1 ten less.",
+   "The ones stay the same.",
+   "The answer is 81."
+  ],
+  "answer": "The answer is 81.",
+  "keep": [
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "9 tens"
+     ]
+    }
+   ],
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "8 tens"
+     ]
+    }
+   ],
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "91 − 10 = [81]"
+     ]
+    }
+   ]
+  ]
+ },
+ "youdo-1": {
+  "goal": "We find: how many animals there are.",
+  "steps": [
+   "Start with the greater number: 5.",
+   "Count on 3: 6, 7, 8.",
+   "3 + 5 = 8. There are 8 animals."
+  ],
+  "why": "Start with the greater number. It is faster.",
+  "say": [
+   "Start at 5.",
+   "Count on 3 more.",
+   "The sum is 8."
+  ],
+  "answer": "The sum is 8.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   {
+    "k": "gk",
+    "p": [
+     [
+      "nl",
+      0,
+      10,
+      1,
+      {
+       "j": [
+        [
+         5,
+         6,
+         ""
+        ],
+        [
+         6,
+         7,
+         ""
+        ],
+        [
+         7,
+         8,
+         ""
+        ]
+       ]
+      }
+     ]
+    ]
+   },
+   {
+    "k": "gk",
+    "p": [
+     [
+      "nl",
+      0,
+      10,
+      1,
+      {
+       "j": [
+        [
+         5,
+         6,
+         ""
+        ],
+        [
+         6,
+         7,
+         ""
+        ],
+        [
+         7,
+         8,
+         ""
+        ]
+       ]
+      }
+     ],
+     [
+      "eq",
+      "3 + 5 = [8]"
+     ]
+    ]
+   }
+  ]
+ },
+ "youdo-2": {
+  "goal": "We find: the 2 missing numbers.",
+  "steps": [
+   "Count in 3s: each number is 3 more.",
+   "3 more than 48 is 51.",
+   "3 more than 54 is 57."
+  ],
+  "why": "We add 3 each time.",
+  "say": [
+   "Add 3 each time.",
+   "48 and 3 more is 51.",
+   "The numbers are 51 and 57."
+  ],
+  "answer": "The numbers are 51 and 57.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   {
+    "k": "gk",
+    "p": [
+     [
+      "trk",
+      [
+       45,
+       48,
+       51,
+       54,
+       "?"
+      ],
+      {
+       "now": 2
+      }
+     ]
+    ]
+   },
+   {
+    "k": "own",
+    "marks": [
+     [
+      "t",
+      270,
+      44,
+      "51",
+      "b",
+      65.9
+     ],
+     [
+      "t",
+      486,
+      44,
+      "57",
+      "b",
+      65.9
+     ]
+    ]
+   }
+  ]
+ },
+ "youdo-3": {
+  "goal": "We find: the fraction.",
+  "steps": [
+   "Count all the equal parts: 8.",
+   "1 part is colored.",
+   "1 of 8 equal parts is 1/8."
+  ],
+  "why": "The bottom number tells how many equal parts there are.",
+  "say": [
+   "There are 8 equal parts.",
+   "1 part is colored.",
+   "The fraction is 1/8."
+  ],
+  "answer": "The fraction is 1/8.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "8 equal parts"
+     ]
+    }
+   ],
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "[1/8]"
+     ]
+    }
+   ]
+  ]
+ }
+}

@@ -117,7 +117,7 @@
   "why": "2 halves make 1 whole.",
   "say": [
    "2 half squares make 1 whole square.",
-   "9 whole squares and 2 half squares"
+   "8 whole squares and 4 half squares"
   ],
   "answer": "9 whole squares and 2 half squares · 8 whole squares and 4 half squares · 6 whole squares and 8 half squares. Check: 2 half squares make 1 whole square.",
   "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["? whole squares and ? half squares"]}]], "write": [{"k": "eq", "rows": ["? whole squares and ? half squares"]}, {"k": "eq", "rows": ["? whole squares and 2 half squares"]}, {"k": "eq", "rows": ["? whole squares and 2 half squares"]}, {"k": "eq", "rows": ["9 whole squares and 2 half squares", "8 whole squares and 4 half squares", "6 whole squares and 8 half squares"]}]}

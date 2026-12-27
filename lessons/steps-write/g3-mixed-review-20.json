@@ -1,0 +1,587 @@
+{
+ "wedo-0": {
+  "goal": "We find: the perimeter of the shape.",
+  "steps": [
+   "There are 5 sides: 5, 5, 4, 8 and 4.",
+   "Add each side once: 5 + 5 + 4 + 8 + 4.",
+   "The perimeter is 26 cm."
+  ],
+  "why": "The perimeter is all the way around the shape.",
+  "say": [
+   "Go all the way around.",
+   "Add each side once.",
+   "The perimeter is 26 cm."
+  ],
+  "answer": "The perimeter is 26 cm.",
+  "keep": [
+   {
+    "k": "shape",
+    "shapes": [
+     {
+      "p": [
+       [
+        0,
+        4
+       ],
+       [
+        4,
+        7
+       ],
+       [
+        8,
+        4
+       ],
+       [
+        8,
+        0
+       ],
+       [
+        0,
+        0
+       ]
+      ],
+      "sides": [
+       "5 cm",
+       "5 cm",
+       "4 cm",
+       "8 cm",
+       "4 cm"
+      ],
+      "trace": [
+       0
+      ]
+     }
+    ]
+   },
+   {
+    "k": "shape",
+    "shapes": [
+     {
+      "p": [
+       [
+        0,
+        4
+       ],
+       [
+        4,
+        7
+       ],
+       [
+        8,
+        4
+       ],
+       [
+        8,
+        0
+       ],
+       [
+        0,
+        0
+       ]
+      ],
+      "sides": [
+       "5 cm",
+       "5 cm",
+       "4 cm",
+       "8 cm",
+       "4 cm"
+      ],
+      "trace": [
+       0,
+       1,
+       2,
+       3,
+       4
+      ]
+     }
+    ]
+   },
+   [
+    {
+     "k": "shape",
+     "shapes": [
+      {
+       "p": [
+        [
+         0,
+         4
+        ],
+        [
+         4,
+         7
+        ],
+        [
+         8,
+         4
+        ],
+        [
+         8,
+         0
+        ],
+        [
+         0,
+         0
+        ]
+       ],
+       "sides": [
+        "5 cm",
+        "5 cm",
+        "4 cm",
+        "8 cm",
+        "4 cm"
+       ],
+       "trace": [
+        0,
+        1,
+        2,
+        3,
+        4
+       ]
+      }
+     ]
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "[26] cm"
+     ]
+    }
+   ]
+  ]
+ },
+ "wedo-1": {
+  "asks": {"n": 3, "0": "What numbers do we say when we count in 3s?"},
+  "goal": "We find: all the multiples of 3.",
+  "steps": [
+   "Count in 3s: 12, 15, 18, 21, 24, 27, 30.",
+   "Circle the numbers that we say.",
+   "The multiples of 3 are 12, 21 and 30."
+  ],
+  "why": "A multiple of 3 makes equal groups of 3 with 0 left over.",
+  "say": [
+   "Count in 3s.",
+   "Circle the numbers we say.",
+   "12, 21 and 30."
+  ],
+  "answer": "12, 21 and 30.",
+  "keep": [
+   {
+    "k": "line",
+    "lo": 12,
+    "hi": 30,
+    "step": 3
+   },
+   {
+    "k": "line",
+    "lo": 12,
+    "hi": 30,
+    "step": 3,
+    "pts": [
+     [
+      12,
+      "12",
+      "b"
+     ],
+     [
+      21,
+      "21",
+      "b"
+     ],
+     [
+      30,
+      "30",
+      "b"
+     ]
+    ]
+   },
+   [
+    {
+     "k": "line",
+     "lo": 12,
+     "hi": 30,
+     "step": 3,
+     "pts": [
+      [
+       12,
+       "12",
+       "b"
+      ],
+      [
+       21,
+       "21",
+       "b"
+      ],
+      [
+       30,
+       "30",
+       "b"
+      ]
+     ]
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "circle [12] [21] [30]"
+     ]
+    }
+   ]
+  ]
+ },
+ "wedo-2": {
+  "asks": {"n": 3, "1": "Are the parts the same size?"},
+  "goal": "We find: which fraction is greater.",
+  "steps": [
+   "Look at the bars for 2/3 and 2/8.",
+   "Both have 2 parts. Thirds are bigger parts than eighths.",
+   "2/3 is greater than 2/8."
+  ],
+  "why": "The longer shaded part is the greater fraction.",
+  "say": [
+   "Look at the shaded parts.",
+   "The longer part is greater.",
+   "2/3 is greater than 2/8."
+  ],
+  "answer": "2/3 is greater than 2/8.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   {
+    "k": "own"
+   },
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "[2/3] > 2/8"
+     ]
+    }
+   ]
+  ]
+ },
+ "wedo-3": {
+  "goal": "We find: how many tables there are.",
+  "steps": [
+   "There are 48 in all. There are 8 at each table.",
+   "Make equal groups of 8, so divide: 48 ÷ 8.",
+   "6 × 8 = 48, so 48 ÷ 8 = 6. There are 6 tables."
+  ],
+  "why": "We know the total and the size of 1 group. We divide.",
+  "say": [
+   "48 in all.",
+   "Groups of 8, so divide.",
+   "There are 6 tables."
+  ],
+  "answer": "There are 6 tables.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   {
+    "k": "own"
+   },
+   {
+    "k": "bar",
+    "rows": [
+     {
+      "n": [
+       6,
+       8,
+       "8"
+      ],
+      "top": "48"
+     }
+    ]
+   }
+  ]
+ },
+ "youdo-0": {
+  "asks": {"n": 3, "1": "Are the parts the same size?"},
+  "goal": "We find: which fraction is greater.",
+  "steps": [
+   "Look at the bars for 3/8 and 7/8.",
+   "All the parts are eighths. 7 parts is more than 3 parts.",
+   "7/8 is greater than 3/8."
+  ],
+  "why": "The longer shaded part is the greater fraction.",
+  "say": [
+   "Look at the shaded parts.",
+   "The longer part is greater.",
+   "7/8 is greater than 3/8."
+  ],
+  "answer": "7/8 is greater than 3/8.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   {
+    "k": "own"
+   },
+   {
+    "k": "own",
+    "marks": [
+     [
+      "t",
+      150.1,
+      243.2,
+      "<",
+      "b",
+      57.8
+     ]
+    ]
+   }
+  ]
+ },
+ "youdo-1": {
+  "goal": "We find: the length of the missing side.",
+  "steps": [
+   "Add the sides we know: 8 + 9 + 6 = 23.",
+   "The perimeter is 30. Subtract: 30 − 23 = 7.",
+   "The missing side is 7 m."
+  ],
+  "why": "All the sides together make the perimeter.",
+  "say": [
+   "Add the sides we know.",
+   "Subtract from the perimeter.",
+   "The missing side is 7 m."
+  ],
+  "answer": "The missing side is 7 m.",
+  "keep": [
+   {
+    "k": "shape",
+    "shapes": [
+     {
+      "p": [
+       [
+        0.6,
+        5.96992462263972
+       ],
+       [
+        8.535395748279381,
+        6.984564617016805
+       ],
+       [
+        9,
+        0
+       ],
+       [
+        0,
+        0
+       ]
+      ],
+      "sides": [
+       "8 m",
+       "?",
+       "9 m",
+       "6 m"
+      ],
+      "trace": [
+       0,
+       2,
+       3
+      ]
+     }
+    ]
+   },
+   {
+    "k": "bar",
+    "rows": [
+     {
+      "parts": [
+       [
+        8,
+        "8",
+        "o"
+       ],
+       [
+        9,
+        "9",
+        "b"
+       ],
+       [
+        6,
+        "6",
+        "g"
+       ],
+       [
+        7,
+        "?",
+        "p"
+       ]
+      ],
+      "top": "30"
+     }
+    ]
+   },
+   [
+    {
+     "k": "shape",
+     "shapes": [
+      {
+       "p": [
+        [
+         0.6,
+         5.96992462263972
+        ],
+        [
+         8.535395748279381,
+         6.984564617016805
+        ],
+        [
+         9,
+         0
+        ],
+        [
+         0,
+         0
+        ]
+       ],
+       "sides": [
+        "8 m",
+        "7 m",
+        "9 m",
+        "6 m"
+       ],
+       "trace": [
+        0,
+        1,
+        2,
+        3
+       ]
+      }
+     ]
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "[7] m"
+     ]
+    }
+   ]
+  ]
+ },
+ "youdo-2": {
+  "goal": "We find: how many beads for each child.",
+  "steps": [
+   "All the beads: 64. Equal groups: 8.",
+   "Share equally, so divide: 64 ÷ 8.",
+   "8 × 8 = 64, so 64 ÷ 8 = 8."
+  ],
+  "why": "To share equally is to divide.",
+  "say": [
+   "Share equally, so divide.",
+   "64 shared into 8 groups.",
+   "8 beads for each child."
+  ],
+  "answer": "8 beads for each child.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   {
+    "k": "own"
+   },
+   {
+    "k": "bar",
+    "rows": [
+     {
+      "n": [
+       8,
+       8,
+       "8"
+      ],
+      "top": "64"
+     }
+    ]
+   }
+  ]
+ },
+ "youdo-3": {
+  "goal": "We find: the 2 missing numbers.",
+  "steps": [
+   "Each number is 3 more than the one before.",
+   "36 + 3 = 39.",
+   "42 + 3 = 45. The missing numbers are 39 and 45."
+  ],
+  "why": "When we count in 3s, we add 3 each time.",
+  "say": [
+   "Add 3 each time.",
+   "Look at the number before.",
+   "The numbers are 39 and 45."
+  ],
+  "answer": "The numbers are 39 and 45.",
+  "keep": [
+   {
+    "k": "line",
+    "lo": 33,
+    "hi": 45,
+    "step": 3,
+    "jumps": [
+     [
+      33,
+      36,
+      "+3"
+     ]
+    ]
+   },
+   {
+    "k": "line",
+    "lo": 33,
+    "hi": 45,
+    "step": 3,
+    "jumps": [
+     [
+      33,
+      36,
+      "+3"
+     ],
+     [
+      36,
+      39,
+      "+3"
+     ]
+    ]
+   },
+   [
+    {
+     "k": "line",
+     "lo": 33,
+     "hi": 45,
+     "step": 3,
+     "jumps": [
+      [
+       33,
+       36,
+       "+3"
+      ],
+      [
+       36,
+       39,
+       "+3"
+      ],
+      [
+       39,
+       42,
+       "+3"
+      ],
+      [
+       42,
+       45,
+       "+3"
+      ]
+     ]
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "[39] and [45]"
+     ]
+    }
+   ]
+  ]
+ }
+}

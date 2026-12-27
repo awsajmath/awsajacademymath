@@ -1,0 +1,13 @@
+{
+ "slug": "k-mixed-review-5",
+ "scripts": {
+  "7128d02550": "Start with 7. / Take away 3. | 7 take away 3 is [4].",
+  "5bfea143d6": "Start at 9. / Count back. | The missing numbers are [7,] [6,] [5].",
+  "83e79983b6": "Count each side. / The 2 sides are the same. | 5 is [equal to] 5.",
+  "6f00ecd95a": "Start at the ball. / Go to the star. | It is to the [left].",
+  "25d96e789b": "Start at the dog. / Go to the cat. | It is to the [right].",
+  "a703d45027": "Count each side. / The open side goes to the greater. | 8 is [greater than] 4.",
+  "0e5c425868": "Start at 7. / Count back. | The missing numbers are [5,] [4,] [2].",
+  "d4eb6fcadf": "Start with 10. / Take away 5. | 10 take away 5 is [5]."
+ }
+}
