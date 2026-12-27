@@ -1693,6 +1693,7 @@ h1{font:700 22px Andika,Lexend,sans-serif;text-align:center;margin:6px 0 0}.gl{f
     if (!noBeep) SND.next();
     const f = G.list[G.i], nm = pickName(f.pick), sk = f.td ? 'Today’s skill: ' + TODAY.name : (cache[f.pick.g].v && skillOf(cache[f.pick.g].v, f.s) || {}).name || nm.t;
     const say = G.mode !== 'paper', seat = G.mode === 'say' ? (G.i % SET.seats) + 1 : 0;
+    if (G.ansAt !== G.i) { G.ansAt = G.i; G.showAns = false; }   // each new problem starts with its answer hidden (audit 3)
     const manual = SET.sec === 'tap' || !!f.td;
     let h = top(subOf()) + `<div class="stage" style="position:relative"><div class="pc tapp" title="${G.paused ? 'Tap to go on' : 'Tap to pause and change the round'}"><span class="n s84">${G.i + 1}</span>${f.back != null ? '' : `<span class="sk">${esc(sk)}</span>`}${seat ? `<span class="seat">Seat ${seat}</span>` : ''}${f.back != null ? `<span class="again${seat ? ' low' : ''}">${I('redo')} Again: this one came back from problem ${f.back + 1}</span>` : ''}<div class="bigf fact">${factHTML(f, false)}</div>
       ${G.mode === 'paper' && SET.beepEach && !manual ? `<span class="note chip" style="background:#FFF4DC;color:#5A3D00;border:1.5px solid #E8D2A8;font-size:16px">${I('vol')} Loud beep when the next problem comes</span>` : ''}</div>`;
