@@ -1,0 +1,95 @@
+{
+ "slug": "g2-mixed-review-19",
+ "slides": [
+  {
+   "n": 1,
+   "say": "Today we solve 8 new problems from 4 old lessons.",
+   "ask": "What do we do first with a new problem?",
+   "look_for": {
+    "right": "We read it and say what we need to find.",
+    "mistake": "Adds the numbers before reading."
+   }
+  },
+  {
+   "n": 2,
+   "say": "We need to find the number in the picture.",
+   "ask": "Which pieces do we count first?",
+   "look_for": {
+    "right": "246",
+    "mistake": "Writes 264: mixes up the tens and the ones."
+   }
+  },
+  {
+   "n": 3,
+   "say": "We need to find 348 + 226.",
+   "ask": "Which column is first?",
+   "look_for": {
+    "right": "574",
+    "mistake": "Forgets the exchanged 1: 564."
+   }
+  },
+  {
+   "n": 4,
+   "say": "We need to find the time on the clock.",
+   "ask": "Is the long hand on the past side or the to side?",
+   "look_for": {
+    "right": "10 minutes past 4",
+    "mistake": "Writes 2 minutes: reads the big number, not the minutes."
+   }
+  },
+  {
+   "n": 5,
+   "say": "We need to find how many children are left.",
+   "ask": "Do we put together or take away?",
+   "look_for": {
+    "right": "18 children",
+    "mistake": "Adds: 46 + 28 = 74."
+   }
+  },
+  {
+   "n": 6,
+   "say": "We need to find the time on the clock.",
+   "ask": "Is the long hand on the past side or the to side?",
+   "look_for": {
+    "right": "20 minutes to 7",
+    "mistake": "Writes 20 minutes to 6: uses the hour before."
+   }
+  },
+  {
+   "n": 7,
+   "say": "We need to find how many stickers Sara got.",
+   "ask": "Do we put together or take away?",
+   "look_for": {
+    "right": "26 stickers",
+    "mistake": "Adds: 34 + 60 = 94."
+   }
+  },
+  {
+   "n": 8,
+   "say": "We need to find the number in the picture.",
+   "ask": "Which pieces do we count first?",
+   "look_for": {
+    "right": "408",
+    "mistake": "Writes 480: mixes up the tens and the ones."
+   }
+  },
+  {
+   "n": 9,
+   "say": "We need to find how many children there are.",
+   "ask": "Do we put together or take away?",
+   "look_for": {
+    "right": "382 children",
+    "mistake": "Forgets the exchanged 1: 372."
+   }
+  },
+  {
+   "n": 10,
+   "say": "Check your work and fix 1 problem with a colored pen.",
+   "ask": "Which problem was hard for you?",
+   "look_for": {
+    "right": "5: 20 minutes to 7 · 6: 26 stickers · 7: 408 · 8: 382 children",
+    "mistake": "Misses 2 problems from the same old lesson: teach that lesson again."
+   }
+  }
+ ]
+}

@@ -1,0 +1,427 @@
+{
+ "wedo-0": {
+  "goal": "We find: 64 − 28.",
+  "steps": [
+   "4 ones is not enough to take 8. Exchange: 14 − 8 = 6.",
+   "5 − 2 = 3 tens. The answer is 36."
+  ],
+  "why": "When there are not enough, exchange 1 from the next column.",
+  "say": [
+   "Start with the ones.",
+   "Not enough? Exchange.",
+   "The answer is 36."
+  ],
+  "answer": "The answer is 36.",
+  "keep": [
+   {
+    "k": "col",
+    "op": "−",
+    "rows": [
+     "64",
+     "28"
+    ],
+    "heads": true,
+    "hi": [
+     0
+    ],
+    "ans": "_6",
+    "ex": {
+     "0": "14",
+     "1": "5"
+    }
+   },
+   {
+    "k": "col",
+    "op": "−",
+    "rows": [
+     "64",
+     "28"
+    ],
+    "heads": true,
+    "hi": [
+     1
+    ],
+    "ans": "36",
+    "ex": {
+     "0": "14",
+     "1": "5"
+    }
+   }
+  ]
+ },
+ "wedo-1": {
+  "goal": "We find: how much change you get.",
+  "steps": [
+   "You pay 50. The cost is 36. Change is the money you get back.",
+   "Count up: 36 + 4 = 40. 40 + 10 = 50.",
+   "4 + 10 = 14. The change is 14 riyals."
+  ],
+  "why": "Count up from the cost to the money you pay.",
+  "say": [
+   "Start at the cost.",
+   "Count up to what you pay.",
+   "The change is 14 riyals."
+  ],
+  "answer": "The change is 14 riyals.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   {
+    "k": "line",
+    "lo": 30,
+    "hi": 50,
+    "step": 1,
+    "lab": [
+     36,
+     40,
+     50
+    ],
+    "jumps": [
+     [
+      36,
+      40,
+      "+4"
+     ],
+     [
+      40,
+      50,
+      "+10"
+     ]
+    ]
+   },
+   {
+    "k": "bar",
+    "rows": [
+     {
+      "parts": [
+       [
+        36,
+        "36",
+        "o"
+       ],
+       [
+        14,
+        "14",
+        "b"
+       ]
+      ],
+      "top": "50"
+     }
+    ]
+   }
+  ]
+ },
+ "wedo-2": {
+  "goal": "We find: which number is greater.",
+  "steps": [
+   "The hundreds are the same: 4 and 4.",
+   "Compare the tens: 3 tens is less than 6 tens.",
+   "The open side of the sign goes next to 463. 436 is less than 463."
+  ],
+  "why": "Compare the hundreds first. If they are the same, compare the tens.",
+  "say": [
+   "Start with the hundreds.",
+   "Compare the tens.",
+   "436 is less than 463."
+  ],
+  "answer": "436 is less than 463.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   {
+    "k": "pv",
+    "cols": "H T O",
+    "rows": [
+     "436",
+     "463"
+    ],
+    "hl": [
+     "T"
+    ]
+   },
+   {
+    "k": "eq",
+    "rows": [
+     "436 [<] 463"
+    ],
+    "size": 48
+   }
+  ]
+ },
+ "wedo-3": {
+  "goal": "We find: how many counters there are.",
+  "steps": [
+   "There are 4 rows. Each row has 5.",
+   "Add the rows: 5 + 5 + 5 + 5.",
+   "5 + 5 + 5 + 5 = 20. There are 20 counters."
+  ],
+  "why": "Every row in an array has the same number.",
+  "say": [
+   "4 rows of 5.",
+   "Count in 5s.",
+   "There are 20 counters."
+  ],
+  "answer": "There are 20 counters.",
+  "keep": [
+   {
+    "k": "arr",
+    "r": 4,
+    "c": 5,
+    "hr": [
+     0,
+     1,
+     2,
+     3
+    ]
+   },
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "5 + 5 + 5 + 5"
+     ]
+    }
+   ],
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "5 + 5 + 5 + 5 = [20]"
+     ]
+    }
+   ]
+  ]
+ },
+ "youdo-0": {
+  "goal": "We find: how many counters there are.",
+  "steps": [
+   "There are 2 rows. Each row has 3.",
+   "Add the rows: 3 + 3.",
+   "3 + 3 = 6. There are 6 counters."
+  ],
+  "why": "Every row in an array has the same number.",
+  "say": [
+   "2 rows of 3.",
+   "Count in 3s.",
+   "There are 6 counters."
+  ],
+  "answer": "There are 6 counters.",
+  "keep": [
+   {
+    "k": "arr",
+    "r": 2,
+    "c": 3,
+    "hr": [
+     0,
+     1
+    ]
+   },
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "3 + 3"
+     ]
+    }
+   ],
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "3 + 3 = [6]"
+     ]
+    }
+   ]
+  ]
+ },
+ "youdo-1": {
+  "goal": "We find: how many dates are left.",
+  "steps": [
+   "Some go away, so subtract: 82 − 47.",
+   "2 ones is not enough to take 7. Exchange: 12 − 7 = 5.",
+   "7 − 4 = 3 tens. The answer is 35 dates."
+  ],
+  "why": "When there are not enough, exchange 1 from the next column.",
+  "say": [
+   "Start with the ones.",
+   "Not enough? Exchange.",
+   "The answer is 35 dates."
+  ],
+  "answer": "The answer is 35 dates.",
+  "keep": [
+   {
+    "k": "bar",
+    "rows": [
+     {
+      "parts": [
+       [
+        47,
+        "47",
+        "o"
+       ],
+       [
+        35,
+        "?",
+        "b"
+       ]
+      ],
+      "top": "82"
+     }
+    ]
+   },
+   {
+    "k": "col",
+    "op": "−",
+    "rows": [
+     "82",
+     "47"
+    ],
+    "heads": true,
+    "hi": [
+     0
+    ],
+    "ans": "_5",
+    "ex": {
+     "0": "12",
+     "1": "7"
+    }
+   },
+   {
+    "k": "col",
+    "op": "−",
+    "rows": [
+     "82",
+     "47"
+    ],
+    "heads": true,
+    "hi": [
+     1
+    ],
+    "ans": "35",
+    "ex": {
+     "0": "12",
+     "1": "7"
+    }
+   }
+  ]
+ },
+ "youdo-2": {
+  "goal": "We find: how much change you get.",
+  "steps": [
+   "You pay 100. The cost is 64. Change is the money you get back.",
+   "Count up: 64 + 6 = 70. 70 + 30 = 100.",
+   "6 + 30 = 36. The change is 36 dh."
+  ],
+  "why": "Count up from the cost to the money you pay.",
+  "say": [
+   "Start at the cost.",
+   "Count up to what you pay.",
+   "The change is 36 dh."
+  ],
+  "answer": "The change is 36 dh.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   {
+    "k": "line",
+    "lo": 60,
+    "hi": 100,
+    "step": 2,
+    "lab": [
+     64,
+     70,
+     100
+    ],
+    "jumps": [
+     [
+      64,
+      70,
+      "+6"
+     ],
+     [
+      70,
+      100,
+      "+30"
+     ]
+    ]
+   },
+   {
+    "k": "bar",
+    "rows": [
+     {
+      "parts": [
+       [
+        64,
+        "64",
+        "o"
+       ],
+       [
+        36,
+        "36",
+        "b"
+       ]
+      ],
+      "top": "100"
+     }
+    ]
+   }
+  ]
+ },
+ "youdo-3": {
+  "goal": "We find: which number is greater.",
+  "steps": [
+   "The hundreds are the same: 5 and 5.",
+   "Compare the tens: 2 tens is more than 1 ten.",
+   "The open side of the sign goes next to 528. 528 is greater than 519."
+  ],
+  "why": "Compare the hundreds first. If they are the same, compare the tens.",
+  "say": [
+   "Start with the hundreds.",
+   "Compare the tens.",
+   "528 is greater than 519."
+  ],
+  "answer": "528 is greater than 519.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   {
+    "k": "pv",
+    "cols": "H T O",
+    "rows": [
+     "528",
+     "519"
+    ],
+    "hl": [
+     "T"
+    ]
+   },
+   {
+    "k": "eq",
+    "rows": [
+     "528 [>] 519"
+    ],
+    "size": 48
+   }
+  ]
+ }
+}

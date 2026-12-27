@@ -1,0 +1,379 @@
+{
+ "wedo-0": {
+  "goal": "We find: 24 + 36 + 15.",
+  "steps": [
+   "Add the tens: 20 + 30 + 10 = 60.",
+   "Add the ones: 4 + 6 + 5 = 15. 4 and 6 make 10.",
+   "60 + 15 = 75."
+  ],
+  "why": "Look for ones that make 10. It is a fast way.",
+  "say": [
+   "The tens make 60.",
+   "The ones make 15.",
+   "60 + 15 = 75."
+  ],
+  "answer": "60 + 15 = 75.",
+  "keep": [
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "tens: [60]"
+     ]
+    }
+   ],
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "ones: [15]"
+     ]
+    }
+   ],
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "60 + 15 = [75]"
+     ]
+    }
+   ]
+  ]
+ },
+ "wedo-1": {
+  "goal": "We find: the length of the brush.",
+  "steps": [
+   "The brush starts at 0 on the ruler.",
+   "The end of the brush is at 14.",
+   "The brush is 14 cm long."
+  ],
+  "why": "Start at 0. Read the number at the end.",
+  "say": [
+   "It starts at 0.",
+   "It ends at 14.",
+   "It is 14 cm long."
+  ],
+  "answer": "It is 14 cm long.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   {
+    "k": "rule",
+    "hi": 15,
+    "unit": "cm",
+    "obj": [
+     0,
+     14,
+     "?"
+    ]
+   },
+   {
+    "k": "rule",
+    "hi": 15,
+    "unit": "cm",
+    "obj": [
+     0,
+     14,
+     "14 cm"
+    ]
+   }
+  ]
+ },
+ "wedo-2": {
+  "goal": "We find: the number of sides and the name.",
+  "steps": [
+   "Put a dot on 1 side. Count around: 6 sides.",
+   "A shape with 6 sides is a hexagon."
+  ],
+  "why": "The number of sides gives a shape its name.",
+  "say": [
+   "Count the sides.",
+   "The number gives the name.",
+   "6 sides make a hexagon."
+  ],
+  "answer": "6 sides make a hexagon.",
+  "keep": [
+   {
+    "k": "shape",
+    "shapes": [
+     {
+      "reg": 6,
+      "sides": [
+       "1",
+       "2",
+       "3",
+       "4",
+       "5",
+       "6"
+      ]
+     }
+    ]
+   },
+   [
+    {
+     "k": "own",
+     "h": 260
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "[6] sides: [hexagon]"
+     ]
+    }
+   ]
+  ]
+ },
+ "wedo-3": {
+  "goal": "We find: the number that goes with 36 to make 100.",
+  "steps": [
+   "The whole is 100. One part is 36.",
+   "Jump to the next ten: 36 + 4 = 40. Then 40 + 60 = 100.",
+   "4 + 60 = 64. So 36 + 64 = 100."
+  ],
+  "why": "Go to the next ten first. Then go to 100.",
+  "say": [
+   "36 and 4 is 40.",
+   "40 and 60 is 100.",
+   "36 and 64 make 100."
+  ],
+  "answer": "36 and 64 make 100.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   {
+    "k": "line",
+    "lo": 30,
+    "hi": 100,
+    "step": 2,
+    "lab": [
+     36,
+     40,
+     100
+    ],
+    "jumps": [
+     [
+      36,
+      40,
+      "+4"
+     ],
+     [
+      40,
+      100,
+      "+60"
+     ]
+    ]
+   },
+   {
+    "k": "eq",
+    "rows": [
+     "36 + [64] = 100"
+    ]
+   }
+  ]
+ },
+ "youdo-0": {
+  "goal": "We find: the number that goes with 82 to make 100.",
+  "steps": [
+   "The whole is 100. One part is 82.",
+   "Jump to the next ten: 82 + 8 = 90. Then 90 + 10 = 100.",
+   "8 + 10 = 18. So 82 + 18 = 100."
+  ],
+  "why": "Go to the next ten first. Then go to 100.",
+  "say": [
+   "82 and 8 is 90.",
+   "90 and 10 is 100.",
+   "82 and 18 make 100."
+  ],
+  "answer": "82 and 18 make 100.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   {
+    "k": "line",
+    "lo": 80,
+    "hi": 100,
+    "step": 1,
+    "lab": [
+     82,
+     90,
+     100
+    ],
+    "jumps": [
+     [
+      82,
+      90,
+      "+8"
+     ],
+     [
+      90,
+      100,
+      "+10"
+     ]
+    ]
+   },
+   {
+    "k": "eq",
+    "rows": [
+     "82 + [18] = 100"
+    ]
+   }
+  ]
+ },
+ "youdo-1": {
+  "goal": "We find: 12 + 28 + 31 + 14.",
+  "steps": [
+   "Add the tens: 10 + 20 + 30 + 10 = 70.",
+   "Add the ones: 2 + 8 + 1 + 4 = 15. 2 and 8 make 10.",
+   "70 + 15 = 85."
+  ],
+  "why": "Look for ones that make 10. It is a fast way.",
+  "say": [
+   "The tens make 70.",
+   "The ones make 15.",
+   "70 + 15 = 85."
+  ],
+  "answer": "70 + 15 = 85.",
+  "keep": [
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "tens: [70]"
+     ]
+    }
+   ],
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "ones: [15]"
+     ]
+    }
+   ],
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "70 + 15 = [85]"
+     ]
+    }
+   ]
+  ]
+ },
+ "youdo-2": {
+  "goal": "We find: the height of the plant.",
+  "steps": [
+   "The top of the plant is past the 1 m mark.",
+   "Count up in 10s from 1 m: 10, 20, 30, 40.",
+   "The plant is 1 m and 40 cm tall."
+  ],
+  "why": "1 m is 100 cm. Each mark after 1 m is 10 cm more.",
+  "say": [
+   "The plant is taller than 1 m.",
+   "It is 40 cm more.",
+   "It is 1 m and 40 cm."
+  ],
+  "answer": "It is 1 m and 40 cm.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   {
+    "k": "line",
+    "lo": 0,
+    "hi": 200,
+    "step": 10,
+    "lab": 50,
+    "jumps": [
+     [
+      100,
+      140,
+      "+40 cm"
+     ]
+    ]
+   },
+   [
+    {
+     "k": "own",
+     "h": 300
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "[1] m and [40] cm"
+     ]
+    }
+   ]
+  ]
+ },
+ "youdo-3": {
+  "goal": "We find: the number of sides and the name.",
+  "steps": [
+   "Put a dot on 1 side. Count around: 5 sides.",
+   "A shape with 5 sides is a pentagon."
+  ],
+  "why": "The number of sides gives a shape its name.",
+  "say": [
+   "Count the sides.",
+   "The number gives the name.",
+   "5 sides make a pentagon."
+  ],
+  "answer": "5 sides make a pentagon.",
+  "keep": [
+   {
+    "k": "shape",
+    "shapes": [
+     {
+      "reg": 5,
+      "sides": [
+       "1",
+       "2",
+       "3",
+       "4",
+       "5"
+      ]
+     }
+    ]
+   },
+   [
+    {
+     "k": "own",
+     "h": 260
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "[5] sides: [pentagon]"
+     ]
+    }
+   ]
+  ]
+ }
+}

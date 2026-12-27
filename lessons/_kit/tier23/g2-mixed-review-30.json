@@ -1,0 +1,13 @@
+{
+ "slug": "g2-mixed-review-30",
+ "lines": {
+  "3c6b05172a": "Fewer: add only 1 hundred at a time. Count on in 100s, 3 times.",
+  "03f0f87a98": "Fewer: count all the parts first: 4. Then count the shaded part: 1.",
+  "8d8ff5b96f": "Smaller: compare 6 cubes and 3 cubes first. Which row is longer?",
+  "924a7e4c84": "Fewer: do only the first jump. 28 + 2 = 30. Then do the second jump.",
+  "e613034444": "Prerequisite first: count the equal parts of the circle: 1, 2, 3.",
+  "dbf09b703d": "Fewer: do only the first jump. 346 + 4 = 350. Then do the second jump.",
+  "d592497f92": "Fewer: take away only 1 hundred at a time. Count back in 100s, 4 times.",
+  "2acc9d9668": "Choice of 2: is the white ribbon longer or shorter? Then add or subtract."
+ }
+}

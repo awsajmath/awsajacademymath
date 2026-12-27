@@ -1,0 +1,510 @@
+{
+ "wedo-0": {
+  "goal": "We find: how much longer the pencil is.",
+  "steps": [
+   "The pencil is 12 cm. The crayon is 8 cm.",
+   "Find the difference, so subtract: 12 − 8.",
+   "12 − 8 = 4. The pencil is 4 cm longer."
+  ],
+  "why": "How much longer is the difference between the 2 lengths.",
+  "say": [
+   "Read the 2 lengths.",
+   "Find the difference.",
+   "It is 4 cm longer."
+  ],
+  "answer": "It is 4 cm longer.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   {
+    "k": "bar",
+    "rows": [
+     {
+      "lab": "pencil",
+      "parts": [
+       [
+        12,
+        "12 cm",
+        "b"
+       ]
+      ]
+     },
+     {
+      "lab": "crayon",
+      "parts": [
+       [
+        8,
+        "8 cm",
+        "o"
+       ],
+       [
+        4,
+        "?",
+        "w",
+        "d"
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "k": "bar",
+    "rows": [
+     {
+      "lab": "pencil",
+      "parts": [
+       [
+        12,
+        "12 cm",
+        "b"
+       ]
+      ]
+     },
+     {
+      "lab": "crayon",
+      "parts": [
+       [
+        8,
+        "8 cm",
+        "o"
+       ],
+       [
+        4,
+        "4 cm",
+        "w",
+        "d"
+       ]
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "wedo-1": {
+  "goal": "We find: how many more for Swim than for Jump.",
+  "steps": [
+   "The scale goes up in 2s. Swim has 12. Jump has 6.",
+   "How many more, so subtract: 12 − 6.",
+   "12 − 6 = 6. The answer is 6 more."
+  ],
+  "why": "How many more is the difference.",
+  "say": [
+   "Swim has 12. Jump has 6.",
+   "Find the difference.",
+   "There are 6 more."
+  ],
+  "answer": "There are 6 more.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   {
+    "k": "bar",
+    "rows": [
+     {
+      "lab": "Swim",
+      "parts": [
+       [
+        12,
+        "12",
+        "b"
+       ]
+      ]
+     },
+     {
+      "lab": "Jump",
+      "parts": [
+       [
+        6,
+        "6",
+        "o"
+       ],
+       [
+        6,
+        "?",
+        "w",
+        "d"
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "k": "bar",
+    "rows": [
+     {
+      "lab": "Swim",
+      "parts": [
+       [
+        12,
+        "12",
+        "b"
+       ]
+      ]
+     },
+     {
+      "lab": "Jump",
+      "parts": [
+       [
+        6,
+        "6",
+        "o"
+       ],
+       [
+        6,
+        "6",
+        "w",
+        "d"
+       ]
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "wedo-2": {
+  "goal": "We find: the value of each digit in 278.",
+  "steps": [
+   "2 hundreds is 200.",
+   "7 tens is 70. 8 ones is 8.",
+   "278 = 200 + 70 + 8."
+  ],
+  "why": "Expanded form shows the value of each digit.",
+  "say": [
+   "2 hundreds is 200.",
+   "7 tens is 70.",
+   "278 is 200 + 70 + 8."
+  ],
+  "answer": "278 is 200 + 70 + 8.",
+  "keep": [
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "2 hundreds = [200]"
+     ]
+    }
+   ],
+   [
+    {
+     "k": "own",
+     "h": 200
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "7 tens = [70]",
+      "8 ones = [8]"
+     ]
+    }
+   ],
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "278 = [200] + [70] + [8]"
+     ]
+    }
+   ]
+  ]
+ },
+ "wedo-3": {
+  "goal": "We find: 4 + 7.",
+  "steps": [
+   "Start with the greater number, 7. It needs 3 to make 10.",
+   "Break apart 4: 3 and 1.",
+   "7 + 3 = 10. 10 + 1 = 11. So 4 + 7 = 11."
+  ],
+  "why": "It is easy to add to 10.",
+  "say": [
+   "7 and 3 make 10.",
+   "1 more are left.",
+   "4 + 7 = 11."
+  ],
+  "answer": "4 + 7 = 11.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   {
+    "k": "eq",
+    "rows": [
+     "4 = 3 + 1"
+    ]
+   },
+   {
+    "k": "gk",
+    "p": [
+     [
+      "tf",
+      7,
+      4,
+      {}
+     ],
+     [
+      "eq",
+      "10 + 1 = [11]",
+      38
+     ]
+    ]
+   }
+  ]
+ },
+ "youdo-0": {
+  "goal": "We find: 6 + 8.",
+  "steps": [
+   "Start with the greater number, 8. It needs 2 to make 10.",
+   "Break apart 6: 2 and 4.",
+   "8 + 2 = 10. 10 + 4 = 14. So 6 + 8 = 14."
+  ],
+  "why": "It is easy to add to 10.",
+  "say": [
+   "8 and 2 make 10.",
+   "4 more are left.",
+   "6 + 8 = 14."
+  ],
+  "answer": "6 + 8 = 14.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   {
+    "k": "eq",
+    "rows": [
+     "6 = 2 + 4"
+    ]
+   },
+   {
+    "k": "gk",
+    "p": [
+     [
+      "tf",
+      8,
+      6,
+      {}
+     ],
+     [
+      "eq",
+      "10 + 4 = [14]",
+      38
+     ]
+    ]
+   }
+  ]
+ },
+ "youdo-1": {
+  "goal": "We find: the number for the words.",
+  "steps": [
+   "Four hundred is 400.",
+   "Sixty is 60. Two is 2.",
+   "400 + 60 + 2 = 462. The number is 462."
+  ],
+  "why": "The first word tells the hundreds. Then come the tens and the ones.",
+  "say": [
+   "Four hundred is 400.",
+   "Sixty is 60. Two is 2.",
+   "The number is 462."
+  ],
+  "answer": "The number is 462.",
+  "keep": [
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "four hundred = [400]"
+     ]
+    }
+   ],
+   [
+    {
+     "k": "own",
+     "h": 120
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "sixty = [60]",
+      "two = [2]"
+     ]
+    }
+   ],
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "400 + 60 + 2 = [462]"
+     ]
+    }
+   ]
+  ]
+ },
+ "youdo-2": {
+  "goal": "We find: how much longer the straw is.",
+  "steps": [
+   "The straw is 14 cm. The paintbrush is 11 cm.",
+   "Find the difference, so subtract: 14 − 11.",
+   "14 − 11 = 3. The straw is 3 cm longer."
+  ],
+  "why": "How much longer is the difference between the 2 lengths.",
+  "say": [
+   "Read the 2 lengths.",
+   "Find the difference.",
+   "It is 3 cm longer."
+  ],
+  "answer": "It is 3 cm longer.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   {
+    "k": "bar",
+    "rows": [
+     {
+      "lab": "straw",
+      "parts": [
+       [
+        14,
+        "14 cm",
+        "b"
+       ]
+      ]
+     },
+     {
+      "lab": "paintbrush",
+      "parts": [
+       [
+        11,
+        "11 cm",
+        "o"
+       ],
+       [
+        3,
+        "?",
+        "w",
+        "d"
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "k": "bar",
+    "rows": [
+     {
+      "lab": "straw",
+      "parts": [
+       [
+        14,
+        "14 cm",
+        "b"
+       ]
+      ]
+     },
+     {
+      "lab": "paintbrush",
+      "parts": [
+       [
+        11,
+        "11 cm",
+        "o"
+       ],
+       [
+        3,
+        "3 cm",
+        "w",
+        "d"
+       ]
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "youdo-3": {
+  "goal": "We find: how many books there are.",
+  "steps": [
+   "The scale goes up in 1s. Ali has 10. Mona has 4. Omar has 7.",
+   "Put them together, so add: 10 + 4 + 7.",
+   "10 + 4 + 7 = 21. There are 21 books."
+  ],
+  "why": "In all and together mean add.",
+  "say": [
+   "Read each bar.",
+   "Put them together, so add.",
+   "There are 21 books."
+  ],
+  "answer": "There are 21 books.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   {
+    "k": "bar",
+    "rows": [
+     {
+      "parts": [
+       [
+        10,
+        "10",
+        "o"
+       ],
+       [
+        4,
+        "4",
+        "b"
+       ],
+       [
+        7,
+        "7",
+        "g"
+       ]
+      ],
+      "top": "?"
+     }
+    ]
+   },
+   {
+    "k": "bar",
+    "rows": [
+     {
+      "parts": [
+       [
+        10,
+        "10",
+        "o"
+       ],
+       [
+        4,
+        "4",
+        "b"
+       ],
+       [
+        7,
+        "7",
+        "g"
+       ]
+      ],
+      "top": "21"
+     }
+    ]
+   }
+  ]
+ }
+}

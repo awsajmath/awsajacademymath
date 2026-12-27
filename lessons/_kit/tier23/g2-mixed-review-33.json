@@ -1,0 +1,13 @@
+{
+ "slug": "g2-mixed-review-33",
+ "lines": {
+  "85006ab2a9": "Prerequisite first: count the 10 spaces. Say 200, 210, 220 and point.",
+  "fd1a799316": "Give the first step: there are 0 ones. Exchange 1 ten for 10 ones.",
+  "7a4af252f0": "Fewer: do only the first jump. 42 − 2 = 40. Then do the second jump.",
+  "161ff34113": "Prerequisite first: count up the scale in 2s and point: 0, 2, 4, 6.",
+  "43dff0f158": "Fewer: take away the tens first, 72 − 20 = 52. Then take away 6.",
+  "255ca6f4b8": "Prerequisite first: count up the scale in 1s and point: 0, 1, 2, 3.",
+  "0680ec3449": "Prerequisite first: count the 10 spaces. Say 600, 620, 640 and point.",
+  "8fcb3290a1": "Fewer: do only the first jump. 264 − 4 = 260. Then do the second jump."
+ }
+}
