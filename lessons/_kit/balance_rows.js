@@ -74,7 +74,7 @@ ${INSIDE}
     if (GROW) for (const c of mine) {
       const P = pics(c), v = P.length === 1 && P[0].closest('.vis'); if (!v || bad(c)) continue;
       const s = P[0], S = R(s), n = parseFloat(s.getAttribute('width')) || s.viewBox.baseVal.width, had = s.style.cssText;
-      const k = Math.min((R(v).height - 8) / S.height, R(c).width * .9 / S.width, n * 1.05 / S.width); if (!(k > 1.15)) continue;
+      const k = Math.min((R(v).height - 8) / S.height, R(c).width * .9 / S.width, (R(v).width - 6) / S.width, n * 1.05 / S.width); if (!(k > 1.15)) continue;
       size(s, k); if (bad(c) || R(s).bottom > R(v).bottom + 1) { s.style.cssText = had; delete out.svg[s.dataset.wp]; }
     }
     if (!GROW) for (const c of mine) {                                            // a small picture grows, up to its own size

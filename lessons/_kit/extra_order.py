@@ -9,7 +9,8 @@ on the paper too"). In each lesson:
      built from the def files. Rows get the room they need, pages are filled again, and extra.pdf is printed
 
   python3 extra_order.py [slug ...]          python3 extra_order.py --check      1 if a lesson is out of order or its paper is different
-  --slides: only the slides. --paper: only the papers whose order or numbers are not those of the slides. --print: only the PDFs of the lessons named
+  --slides: only the slides. --paper: only the papers whose order or numbers are not those of the slides. --print: only the PDFs of the lessons named.
+  --fit: papers that run over as the printer lays them out get room
 Run add_keys.py after it (the answer key goes by the problem ids)."""
 import collections, glob, json, os, re, subprocess, sys
 from concurrent.futures import ProcessPoolExecutor, ThreadPoolExecutor
@@ -95,6 +96,9 @@ full = lambda c: ' full' in re.search(r'class="([^"]*)"', c)[1]
 wide = lambda c: c if full(c) else CELL.sub(r'class="\1cell full', c, count=1)
 def head(c, n, s):
     c = re.sub(r'(<span class="num">)\d+', rf'\g<1>{n}', c, count=1); st = f'<span class="stars">{"★" * s}</span>'
+    if 'class="cband chead"' in c[:400]:                               # squared paper under the question: the stars stand in its line; 4 columns are as wide as the page
+        if 'class="stars"' not in c[:900]: c = c.replace('<div class="cpr">', f'<div class="cpr">{st} ', 1)
+        if full(c) and 'flex:none' not in c[:300]: c = re.sub(r'^(<div [^>]*?style=")', r'\1flex:none;width:709px;', c, count=1).replace('<div class="csub">', f'<div class="csub" style="flex:none;width:{709 // max(1, c.count(chr(34) + "csub" + chr(34)))}px">')
     return re.sub(r'<span class="stars">★*</span>', st, c, count=1) if 'class="stars"' in c[:900] else re.sub(r'(<span class="num">\d+</span>)', rf'\1{st}', c, count=1)
 
 
@@ -133,17 +137,20 @@ def shell(x, pages, hint=None):
     return x[:a] + out + x[end:]
 
 
-def paginate(rows, need, k=(1, .9)):
+def room(x): return min([FULL] + [float(h) for h in re.findall(r'class="pbody fill" style="height:([\d.]+)px', x)])      # a title of 2 lines leaves less
+
+
+def paginate(rows, need, k=(1, .9), full=FULL):
     """rows on pages by the room they need (a little less when that saves a page); each page is filled, but not more than its problems can use"""
     def pack(k):
         pages, cur, used = [], [], BAR
         for r, h in zip(rows, need):
-            if cur and used + h * k > FULL: pages.append(cur); cur, used = [], 0
-            cur.append((min(h, FULL), r)); used += h * k
+            if cur and used + h * k > full: pages.append(cur); cur, used = [], 0
+            cur.append((min(h, full), r)); used += h * k
         return pages + [cur]
     pages = min((pack(x) for x in k), key=len); out = []
     for n, P in enumerate(pages):
-        bar = 0 if n else BAR; tot = sum(h for h, _ in P); k = (FULL - bar) / tot; k = min(k, 1.7)
+        bar = 0 if n else BAR; tot = sum(h for h, _ in P); k = (full - bar) / tot; k = min(k, 1.7)
         P = [[h * k, r] for h, r in P]; P[0][0] += bar; out.append(P)
     return out
 
@@ -164,9 +171,10 @@ def same(slug, t=None):
     return on == [(r['q'], r['n'], r['s']) for r in S]
 
 
-def lay(job):
+BY = {}                                                                # {slug: lesson of the def files}; the helpers below share it
+def lay(slug):
     """a paper in the new order, its rows as high as they were guessed"""
-    slug, L = job; f = os.path.join(LES, slug, 'extra.html'); S = slides(slug, read(os.path.join(LES, slug, 'index.html'))); x = read(f)
+    L = BY.get(slug); f = os.path.join(LES, slug, 'extra.html'); S = slides(slug, read(os.path.join(LES, slug, 'index.html'))); x = read(f)
     try: R, new = rows_of(slug, L, S)
     except Exception as e: return slug, f'{type(e).__name__}: {e}', None
     y = shell(x, [[(FULL, r)] for r in R]); css = re.search(r'<link rel="stylesheet" href="\.\./(styles/[\w-]+\.css)"', y)
@@ -176,24 +184,56 @@ def lay(job):
     write(f, y); return slug, None, new
 
 
+path = lambda s: os.path.join(LES, s, 'extra.html')
+ids = lambda s: ','.join(re.findall(r'data-q="([\w-]+)"', read(path(s))))
+def split(s, need, k=(1, .9)):
+    x = read(path(s)); R = []
+    for q in re.finditer(r'<div style="height:[\d.]+px" data-bi="\d+"[^>]*>', x):
+        b = x[q.start():F.end_of(x, q.start())]; R.append([b[slice(*XN.cell_at(b, y))] for y in re.findall(r'data-q="([\w-]+)"', b)])
+    write(path(s), shell(x, paginate(R, need, k, room(x))))
+
+
+def settle(todo, need):
+    """prints the papers; the printer can need more room than the browser: those problems get it, then again"""
+    late = todo
+    for turn in range(5):
+        with ProcessPoolExecutor(4) as ex: seen = dict(zip(late, ex.map(printed_over, late, chunksize=4)))
+        prints([s for s in late if seen[s] is None]); late = [s for s in late if seen[s] is not None]
+        if not late: break
+        print(f'  turn {turn + 1}:', {s: ({q: round(o) for q, o in seen[s][0].items()}, *seen[s][1:]) for s in late}, flush=True)
+        for s in late:
+            o, small, broad = seen[s]; x = read(path(s))
+            for wp, k in small.items():
+                x = re.sub(rf'(<svg\b[^>]*data-wp="{wp}"[^>]*?[; "]width:)([\d.]+)(px[^>]*?;height:)([\d.]+)', lambda m: f'{m[1]}{float(m[2]) * k:.1f}{m[3]}{float(m[4]) * k:.1f}', x, count=1)
+            write(path(s), x); Q = [re.findall(r'data-q="([\w-]+)"', b) for b in re.split(r'(?=<div style="height:[\d.]+px" data-bi=)', read(path(s)))[1:]]
+            need[s] = [h + max([o[q] * 1.25 + 4 for q in row if q in o] + [0]) for h, row in zip(need[s], Q)]
+            for i in reversed([i for i, row in enumerate(Q) if len(row) == 2 and set(row) & broad and not small]):      # words or boxes that do not fit in half a row: each problem gets a row
+                x = read(path(s)); a, b = (XN.cell_at(x, q) for q in Q[i]); x = x[:a[0]] + wide(x[slice(*a)]) + '</div></div><div style="height:9px" data-bi="99" class="blk  grow"><div class="row ">' + wide(x[slice(*b)]) + x[b[1]:]
+                write(path(s), x); need[s][i:i + 1] = [need[s][i]] * 2
+            split(s, need[s], (1,))
+        list(node('balance_rows.js', [f'{path(s)}@{ids(s)}' for s in late], *(['--grow'] if not turn else [])))
+    for s in late: print('  NOT PRINTED', s, seen[s])
+
+
+def fit(slugs):
+    """papers that do not fit as the printer lays them out are put right"""
+    with ProcessPoolExecutor(4) as ex: bad = [s for s, r in zip(slugs, ex.map(printed_over, slugs, chunksize=4)) if r]
+    print(len(bad), 'papers to put right', flush=True)
+    if bad: settle(bad, {os.path.basename(os.path.dirname(d['f'])): d['need'] for d in map(json.loads, node('measure_rows.js', [path(s) for s in bad]))})
+
+
 def papers(slugs):
     import lessons as LS, build as BU
-    by = BU.by_folder(LS.LESSONS, slugs); fresh_ids = {}; todo = []
+    BY.update(BU.by_folder(LS.LESSONS, slugs)); fresh_ids = {}; todo = []
     with ProcessPoolExecutor(4) as ex:
-        for s, bad, new in ex.map(lay, [(s, by.get(s)) for s in slugs], chunksize=4):
+        for s, bad, new in ex.map(lay, slugs, chunksize=4):
             if bad: print('  NOT DONE', s, bad)
             else: todo.append(s); fresh_ids[s] = new
     if not todo: return
-    path = lambda s: os.path.join(LES, s, 'extra.html'); need = {}
+    need = {}
     for l in node('measure_rows.js', [path(s) for s in todo]):
         d = json.loads(l); need[os.path.basename(os.path.dirname(d['f']))] = d['need']
-    def split(s, need, k=(1, .9)):
-        x = read(path(s)); R = []
-        for q in re.finditer(r'<div style="height:[\d.]+px" data-bi="\d+"[^>]*>', x):
-            b = x[q.start():F.end_of(x, q.start())]; R.append([b[slice(*XN.cell_at(b, y))] for y in re.findall(r'data-q="([\w-]+)"', b)])
-        write(path(s), shell(x, paginate(R, need, k)))
     for s in todo: split(s, need[s])
-    ids = lambda s: ','.join(re.findall(r'data-q="([\w-]+)"', read(path(s))))
     for turn in range(3):                                              # a row that is still too low gets more room, on the next page when this one is full
         over = {}
         for l in node('balance_rows.js', [f'{path(s)}@{ids(s)}' for s in (todo if not turn else again)]):
@@ -206,7 +246,41 @@ def papers(slugs):
             need[s] = [min(FULL, h * 1.35) if set(q) & set(qs) else h for h, q in zip(need[s], Q)]; split(s, need[s], (1,))
     for s in again: print('  STILL OVER', s, over[s])
     list(node('balance_rows.js', [f'{path(s)}@{ids(s)}' for s in todo], '--grow'))
-    prints(todo); print(len(todo), 'papers,', sum(map(len, fresh_ids.values())), 'problems that were only on the board')
+    settle(todo, need)
+    print(len(todo), 'papers,', sum(map(len, fresh_ids.values())), 'problems that were only on the board')
+
+
+def printed_over(slug):
+    """how the printer lays the paper out: None when it fits, else ({problem id: how much its row must grow}, {picture: times its size}, {problems too wide for half a row})"""
+    import render_sheet_weasy as RW, answer_boxes as AB
+    from weasyprint import HTML
+    from weasyprint.text.fonts import FontConfiguration
+    f = os.path.join(LES, slug, 'extra.html'); h = read(f); out, small, broad, bad = {}, {}, set(), False
+    if AB.NOTES_AT in h: h = h[:h.index(AB.NOTES_AT)] + h[h.rindex('</body>'):]
+    with RW._patched(): doc = HTML(string=h, base_url=os.path.dirname(f) + '/').render(font_config=FontConfiguration())
+    def pics(b):
+        for c in getattr(b, 'children', None) or []:
+            e = getattr(c, 'element', None)
+            if e is not None and e.get('data-wp') and isinstance(c.width, (int, float)): yield e.get('data-wp'), c
+            else: yield from pics(c)
+    for pg in doc.pages:
+        B = list(RW._first_boxes(pg._page_box))
+        for b, el, _ in B:
+            if 'pbody' in RW._classes(el): body = b; high = RW._bottom(b) - b.content_box_y() - b.height > 2; bad |= high
+            q = el.get('data-q')
+            if q is None: continue
+            L, R, top, end = b.border_box_x(), b.border_box_x() + b.border_width(), b.border_box_y(), b.border_box_y() + b.border_height()
+            o = RW._bottom(b) - end
+            row = [c for c, e, _ in B if e.get('data-q') is not None and abs(c.border_box_y() - top) < 3]; room_ = body.width / max(1, len(row)) - (6 if len(row) > 1 else 0)
+            if R > body.position_x + body.width + 8 or b.border_width() > room_ + 20: broad.add(q)
+            words = [c.position_y + c.height for c, e, _ in B if 'qh' in RW._classes(e) and top - 1 < c.position_y < end and L - 1 < c.position_x < R]
+            for wp, p in pics(b):
+                if p.width > room_ - 10: small[wp] = min(.95, (room_ - 24) / p.width); broad.discard(q); continue
+                if p.width > b.border_width() - 6 or p.position_x < L - 1 or p.position_x + p.width > R + 1: small[wp] = min(.95, (b.border_width() - 20) / p.width) if p.width > b.border_width() - 6 else .8
+                if words and p.position_y < max(words) - 8 and p.width > 160: o = max(o, 2 * (max(words) - p.position_y))
+            if high: o = max(o, b.border_height() - min(c.border_height() for c in row))                     # a problem that made its own box higher than the row
+            if o > 2: out[q] = o
+    return (out, small, broad) if bad or out or small or broad else None
 
 
 def prints(slugs):
@@ -217,6 +291,7 @@ def prints(slugs):
 def main():
     a = sys.argv[1:]; S = [s for s in a if s[0] != '-'] or sorted(os.path.basename(os.path.dirname(f)) for f in glob.glob(os.path.join(LES, '*', 'extra.html')))
     if '--print' in a: return prints(S)
+    if '--fit' in a: return fit(S)
     if '--check' in a:
         bad = []
         for s in S:
@@ -231,7 +306,9 @@ def main():
             if isinstance(r, str): print('  NOT DONE', s, r)
             elif r is not None: n += 1; moves[s] = r
         materials({s: m for s, m in moves.items() if m}); print(n, 'lessons: slides in order')
-    if '--slides' not in a: papers([s for s in S if not same(s)])
+    if '--slides' not in a:
+        T = [s for s in S if not same(s)]
+        for i in range(0, len(T), 80): print(f'{i} of {len(T)}', flush=True); papers(T[i:i + 80])
 
 
 if __name__ == '__main__': sys.exit(main())
